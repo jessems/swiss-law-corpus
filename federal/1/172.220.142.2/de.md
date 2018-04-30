@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/192"
 title: "Vorsorgereglement vom 3. Dezember 2007 des Vorsorgewerks ETH-Bereich für die Professorinnen und Professoren der ETH (VR-ETH 2)"
 short: "VR-ETH 2"
 lang: "de"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/192/20170101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2012-192-20170101-de-pdf-a.pdf"
+version: "2018-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/192/20180501/de/pdf-a/fedlex-data-admin-ch-eli-cc-2012-192-20180501-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Vorsorgereglement
 des Vorsorgewerks ETH-Bereich für die Professorinnen
 und Professoren der ETH
 (VR-ETH 2)
-vom 3. Dezember 2007 (Stand am 1. Januar 2017)
+vom 3. Dezember 2007 (Stand am 1. Mai 2018)
 
 Das paritätische Organ des Vorsorgewerks ETH-Bereich (PO ETH),
 gestützt auf Artikel 32c Absatz 3 des Bundespersonalgesetzes vom 24. März 20001,
@@ -131,8 +131,8 @@ die Heirat oder die Wiederverheiratung, die Eintragung einer Partnerschaft
 gemäss PartG oder das Eingehen einer Lebenspartnerschaft im Falle eines
 Anspruches auf Ehegatten- oder Lebenspartnerrente;
 
-Vorsorgereglement des Vorsorgewerks ETH-Bereich
-für die Professorinnen und Professoren der ETH
+Vorsorgewerks ETH-Bereich für die Professorinnen und
+Professoren der ETH. Vorsorgereglement
 
 172.220.142.2
 
@@ -148,9 +148,10 @@ den Tod der versicherten oder der rentenbeziehenden Person.
 3 Versicherte
 
 und Rentenbeziehende mit Anspruch auf Invalidenleistungen von
-PUBLICA haben darüber hinaus die anrechenbaren Einkünfte nach Artikel 77
-Absätze 2 und 34, deren Veränderungen sowie Änderungen des Invaliditätsgrades
-und der Rentenhöhe unverzüglich und unaufgefordert schriftlich zu melden.5
+PUBLICA haben darüber hinaus die anrechenbaren Leistungen und Einkünfte nach
+Artikel 77 Absatz 1, deren Veränderungen sowie Änderungen des Invaliditätsgrades
+und der Rentenhöhe unverzüglich und unaufgefordert schriftlich zu melden.4
+
 4 Ansprüche
 
 gegenüber anderen Versicherungen oder Haftpflichtigen sind
@@ -189,14 +190,12 @@ Informationspflicht von PUBLICA, Persönlicher Ausweis
 Ausweis. Dieser enthält die für sie massgebenden Angaben über die berufliche
 Vorsorge. Die Versicherten erhalten mindestens einmal pro Jahr einen persönlichen
 Ausweis zugestellt.
-4
-5
 
-Nach der Genehmigung durch den BR eingefügt im Sinne einer Berichtigung nach
-Art. 10 Abs. 1 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512).
-Fassung gemäss Ziff. I der Beschlüsse des PO ETH vom 31. März/10. Mai 2011,
-genehmigt vom ETH-Rat am 6./7. Juli 2011 und vom BR genehmigt am 19. Okt. 2011,
-in Kraft seit 1. Juli 2012 (AS 2012 2119).
+4
+
+Fassung gemäss Ziff. I des Beschlusses des PO ETH vom 30. Nov. 2017, genehmigt vom
+ETH-Rat am 13./14. Dez. 2017 und vom BR am 25. April 2018, in Kraft seit 1. Mai 2018
+(AS 2018 2485).
 
 3
 
@@ -245,13 +244,13 @@ darf nicht durch einen neuen gesundheitlichen Vorbehalt geschmälert werden.
 3 PUBLICA erhebt in den Fällen nach Absatz 1 bei der zu versichernden Person den
 
 Gesundheitszustand mittels Fragebogen. Lässt die Auskunft ein erhöhtes Versicherungsrisiko vermuten, so ordnet PUBLICA innert drei Monaten seit Eintreffen der
-Auskunft bei ihrem ärztlichen Dienst eine Gesundheitsprüfung an.6
+Auskunft bei ihrem ärztlichen Dienst eine Gesundheitsprüfung an.5
 4 Erfolgt eine Gesundheitsprüfung, so übernimmt PUBLICA ab dem Zeitpunkt der
 
 Begründung oder Änderung des Versicherungsverhältnisses bis zum Vorliegen des
 Berichts des ärztlichen Dienstes eine provisorische Deckung gemäss Absatz 6. Nach
 Eingang des Arztberichts entscheidet PUBLICA rückwirkend über die definitive
-6
+5
 
 4
 
@@ -259,13 +258,13 @@ Fassung gemäss Ziff. I des Beschlusses des PO ETH vom 1. Dez. 2016, genehmigt v
 ETH-Rat am 7. Dez. 2016 und vom BR genehmigt am 10. Mai 2017, in Kraft seit
 1. Jan. 2017 (AS 2017 3301).
 
-Vorsorgereglement des Vorsorgewerks ETH-Bereich
-für die Professorinnen und Professoren der ETH
+Vorsorgewerks ETH-Bereich für die Professorinnen und
+Professoren der ETH. Vorsorgereglement
 
 172.220.142.2
 
 Deckung mit oder ohne Vorbehalt. PUBLICA informiert die versicherte Person über
-den Vorbehalt.7
+den Vorbehalt.6
 5 Die versicherte Person ist in jedem Fall verpflichtet, PUBLICA über einen von
 
 einer früheren Vorsorgeeinrichtung angebrachten noch bestehenden Gesundheitsvorbehalt zu informieren.
@@ -308,7 +307,7 @@ Nicht zu versichernde Personen
 
 Nicht in die Versicherung bei PUBLICA aufgenommen werden angestellte Personen:
 
-7
+6
 
 a.
 
@@ -329,7 +328,7 @@ ETH-Rat am 7. Dez. 2016 und vom BR genehmigt am 10. Mai 2017, in Kraft seit
 
 Bundesrat und Bundesverwaltung
 
-bbis.8die nach Artikel 26a BVG bei der leistungspflichtigen Vorsorgeeinrichtung
+bbis.7die nach Artikel 26a BVG bei der leistungspflichtigen Vorsorgeeinrichtung
 provisorisch weiterversichert werden;
 c.
 
@@ -352,34 +351,34 @@ a.
 mit der Beendigung des Arbeitsverhältnisses, sofern zu diesem Zeitpunkt
 kein Anspruch auf Alters- oder Invalidenleistungen fällig wird;
 
-b.9 bei Vollendung des 65. Altersjahres, unter Vorbehalt von Artikel 18b.
-c.10 …
+b.8 bei Vollendung des 65. Altersjahres, unter Vorbehalt von Artikel 18b.
+c.9 …
 2 Für die Risiken Tod und Invalidität bleibt die betreffende Person während eines
 
 Monats nach Beendigung des Arbeitsverhältnisses bei PUBLICA versichert. Die
 Leistungen entsprechen jenen, die bei Beendigung des Arbeitsverhältnisses versichert waren. Wird vorher ein neues Vorsorgeverhältnis begründet, so ist die neue
 Vorsorgeeinrichtung zuständig.
-Art. 18a11
+Art. 18a10
 
 Aufrechterhalten des Vorsorgeschutzes bei unbezahltem Urlaub
 
 Während eines unbezahlten oder teilweise bezahlten Urlaubs kann die versicherte
 Person unter Berücksichtigung von Artikel 29 und nach Massgabe der arbeitsrechtlichen Bestimmungen den bisherigen Versicherungsschutz ganz oder teilweise aufrechterhalten.
-Art. 18b12
+Art. 18b11
 
 Weiterführung der Altersvorsorge nach Vollendung
 des 65. Altersjahres
 
 Bei Fortsetzung des Arbeitsverhältnisses nach dem vollendeten 65. Altersjahr wird
 die Altersvorsorge der versicherten Person bis zur Beendigung des Arbeitsverhältnisses, höchstens aber bis zur Vollendung des 70. Altersjahres weitergeführt. Auf
+7
 8
+
 9
 
 10
 
 11
-
-12
 
 6
 
@@ -395,14 +394,14 @@ seit 1. Juli 2012 (AS 2012 2119).
 Eingefügt durch Ziff. I der Beschlüsse des PO ETH vom 31. März/10. Mai 2011, genehmigt vom ETH-Rat am 6./7. Juli 2011 und vom BR genehmigt am 19. Okt. 2011, in Kraft
 seit 1. Juli 2012 (AS 2012 2119).
 
-Vorsorgereglement des Vorsorgewerks ETH-Bereich
-für die Professorinnen und Professoren der ETH
+Vorsorgewerks ETH-Bereich für die Professorinnen und
+Professoren der ETH. Vorsorgereglement
 
 172.220.142.2
 
 Verlangen der versicherten Person kann auf die Weiterführung der Altersvorsorge
 verzichtet werden.
-Art. 18c13
+Art. 18c12
 
 Weiterführung der Vorsorge bei Verminderung
 des massgebenden Jahreslohnes
@@ -430,7 +429,7 @@ einheitlichen Grundsätzen unter Beachtung der Bestimmungen des BVG und seiner
 Ausführungsbestimmungen festzulegen.
 3 Der massgebende Jahreslohn darf das AHV-pflichtige Einkommen der versicher-
 
-ten Person nicht übersteigen. Vorbehalten bleiben die Artikel 18a und 18c.14
+ten Person nicht übersteigen. Vorbehalten bleiben die Artikel 18a und 18c.13
 Art. 20
 
 Versicherter Verdienst
@@ -441,6 +440,10 @@ den Koordinationsbetrag.
 2 Der Koordinationsbetrag entspricht 30 Prozent des massgebenden Jahreslohnes,
 
 höchstens aber dem unteren Grenzbetrag nach Artikel 8 Absatz 1 BVG.
+3 Bei einer teilinvaliden versicherten Person gilt für die Berechnung des versicherten
+
+Verdienstes Artikel 21 sinngemäss.14
+12
 
 13
 
@@ -450,6 +453,9 @@ Eingefügt durch Ziff. I der Beschlüsse des PO ETH vom 31. März/10. Mai 2011, 
 seit 1. Juli 2012 (AS 2012 2119).
 Fassung gemäss Ziff. I der Beschlüsse des PO ETH vom 31. März/10. Mai 2011, genehmigt vom ETH-Rat am 6./7. Juli 2011 und vom BR genehmigt am 19. Okt. 2011, in Kraft
 seit 1. Juli 2012 (AS 2012 2119).
+Fassung gemäss Ziff. I des Beschlusses des PO ETH vom 1. Dez. 2016, genehmigt vom
+ETH-Rat am 7. Dez. 2016 und vom BR genehmigt am 10. Mai 2017, in Kraft seit
+1. Jan. 2017 (AS 2017 3301).
 
 7
 
@@ -457,13 +463,10 @@ seit 1. Juli 2012 (AS 2012 2119).
 
 Bundesrat und Bundesverwaltung
 
-3 Bei einer teilinvaliden versicherten Person gilt für die Berechnung des versicherten
-
-Verdienstes Artikel 21 sinngemäss.15
 4 Als Bemessungsgrundlage für den höchsten beibehaltenen versicherten Verdienst
 
-gilt der versicherte Verdienst, der unmittelbar vor einer Reduktion galt.16
-Art. 2117
+gilt der versicherte Verdienst, der unmittelbar vor einer Reduktion galt.15
+Art. 2116
 
 Teilzeitbeschäftigung
 
@@ -494,28 +497,6 @@ Sparbeiträge
 
 ben. Sie werden nach Alter gestaffelt. Die Summe der Sparbeiträge gemäss Absatz 2
 bilden die jeweiligen Altersgutschriften.
-
-15
-
-16
-
-17
-
-8
-
-Fassung gemäss Ziff. I des Beschlusses des PO ETH vom 1. Dez. 2016, genehmigt vom
-ETH-Rat am 7. Dez. 2016 und vom BR genehmigt am 10. Mai 2017, in Kraft seit
-1. Jan. 2017 (AS 2017 3301).
-Eingefügt durch Ziff. I der Beschlüsse des PO ETH vom 31. März/10. Mai 2011, genehmigt vom ETH-Rat am 6./7. Juli 2011 und vom BR genehmigt am 19. Okt. 2011, in Kraft
-seit 1. Juli 2012 (AS 2012 2119).
-Fassung gemäss Ziff. I des Beschlusses des PO ETH vom 24. März 2012, vom BR
-genehmigt am 15. März 2013 und in Kraft seit 1. Jan. 2013 (AS 2013 999).
-
-172.220.142.2
-
-Vorsorgereglement des Vorsorgewerks ETH-Bereich
-für die Professorinnen und Professoren der ETH
-
 2 Es gelten folgende Sparbeiträge:
 Altersstaffelung
 (Beitragsklasse)
@@ -547,7 +528,27 @@ Total (%)
 15,60
 19,05
 29,50
-37,05.18
+37,05.17
+
+15
+
+16
+17
+
+8
+
+Eingefügt durch Ziff. I der Beschlüsse des PO ETH vom 31. März/10. Mai 2011, genehmigt vom ETH-Rat am 6./7. Juli 2011 und vom BR genehmigt am 19. Okt. 2011, in Kraft
+seit 1. Juli 2012 (AS 2012 2119).
+Fassung gemäss Ziff. I des Beschlusses des PO ETH vom 24. März 2012, vom BR
+genehmigt am 15. März 2013 und in Kraft seit 1. Jan. 2013 (AS 2013 999).
+Fassung gemäss Beilage des Beschlusses des PO ETH vom 25. Nov. 2013, genehmigt
+vom ETH-Rat am 26. Sept. 2013, vom BR genehmigt am 8. Okt. 2014 und in Kraft seit
+1. Jan. 2015 (AS 2014 3429).
+
+172.220.142.2
+
+Vorsorgewerks ETH-Bereich für die Professorinnen und
+Professoren der ETH. Vorsorgereglement
 
 3 Das Alter für die Festlegung der Sparbeiträge und damit der Altersgutschriften
 
@@ -582,8 +583,8 @@ Freiwilliger Sparbeitrag (%)
 
 cherte Person gewählt hat, die Änderung des Planes oder den vollständigen Verzicht
 darauf. Die Mutation wird jeweils auf den ersten Tag des Folgemonats nach der
-Meldung wirksam.19
-3 …20
+Meldung wirksam.18
+3 …19
 4 Grundlage für die Festsetzung des freiwilligen Sparbeitrags ist der versicherte
 
 Verdienst der versicherten Person.
@@ -592,28 +593,8 @@ Verdienst der versicherten Person.
 separaten Sparkonto (ZP-Konto) gutgeschrieben. Vorbezüge im Rahmen der Wohneigentumsförderung (Art. 92) oder Übertragungen infolge Scheidung (Art. 99 Abs. 2
 erster Satz) vermindern das ZP-Konto entsprechend. Für die Führung des ZP-Kontos
 gelten die gleichen Regeln wie für die Führung des Altersguthabens (Art. 36). Der
-
-18
-
-19
-20
-
-Fassung gemäss Beilage des Beschlusses des PO ETH vom 25. Nov. 2013, genehmigt
-vom ETH-Rat am 26. Sept. 2013, vom BR genehmigt am 8. Okt. 2014 und in Kraft seit
-1. Jan. 2015 (AS 2014 3429).
-Fassung gemäss Ziff. I des Beschlusses des PO ETH vom 24. März 2012, vom BR
-genehmigt am 15. März 2013 und in Kraft seit 1. Jan. 2013 (AS 2013 999).
-Aufgehoben durch Ziff. I des Beschlusses des PO ETH vom 24. März 2012, vom BR
-genehmigt am 15. März 2013 und mit Wirkung seit 1. Jan. 2013 (AS 2013 999).
-
-9
-
-172.220.142.2
-
-Bundesrat und Bundesverwaltung
-
 Zinssatz für die freiwilligen Sparbeiträge beziehungsweise für das ZP-Konto ist in
-Anhang 1 festgelegt.21
+Anhang 1 festgelegt.20
 Art. 26
 
 Risikoprämie
@@ -625,8 +606,26 @@ erhoben, welche in Prozenten des versicherten Lohnes bemessen wird. Der Prozents
 
 Der Anteil der versicherten Person an der Risikoprämie beträgt, unabhängig davon,
 in welchem Plan sie versichert ist, 0,75 Prozent des versicherten Verdienstes. Die
+18
+19
+20
+
+Fassung gemäss Ziff. I des Beschlusses des PO ETH vom 24. März 2012, vom BR
+genehmigt am 15. März 2013 und in Kraft seit 1. Jan. 2013 (AS 2013 999).
+Aufgehoben durch Ziff. I des Beschlusses des PO ETH vom 24. März 2012, vom BR
+genehmigt am 15. März 2013 und mit Wirkung seit 1. Jan. 2013 (AS 2013 999).
+Fassung gemäss Ziff. I des Beschlusses des PO ETH vom 1. Dez. 2016, genehmigt vom
+ETH-Rat am 7. Dez. 2016 und vom BR genehmigt am 10. Mai 2017, in Kraft seit
+1. Jan. 2017 (AS 2017 3301).
+
+9
+
+172.220.142.2
+
+Bundesrat und Bundesverwaltung
+
 Höhe der vom Arbeitgeber zu bezahlenden Risikoprämie beträgt mindestens
-0,75 Prozent.22
+0,75 Prozent.21
 Art. 27
 
 Bezahlung der Sparbeiträge und der Risikoprämie
@@ -663,29 +662,11 @@ versicherten Person für die Sparbeiträge (Art. 24 und Art. 25);
 
 5 Artikel 28 bleibt vorbehalten.
 
-21
-
-22
-
-10
-
-Fassung gemäss Ziff. I des Beschlusses des PO ETH vom 1. Dez. 2016, genehmigt vom
-ETH-Rat am 7. Dez. 2016 und vom BR genehmigt am 10. Mai 2017, in Kraft seit
-1. Jan. 2017 (AS 2017 3301).
-Fassung gemäss Beilage des Beschlusses des PO ETH vom 25. Nov. 2013, genehmigt
-vom ETH-Rat am 26. Sept. 2013, vom BR genehmigt am 8. Okt. 2014 und in Kraft seit
-1. Jan. 2015 (AS 2014 3429).
-
-Vorsorgereglement des Vorsorgewerks ETH-Bereich
-für die Professorinnen und Professoren der ETH
-
 Art. 28
-
-172.220.142.2
 
 Beitrags- und Prämienpflicht bei untermonatigem Ein- und Austritt,
 unbezahltem Urlaub, Weiterführung der Vorsorge bei Verminderung
-des massgebenden Jahreslohnes sowie Tod23
+des massgebenden Jahreslohnes sowie Tod22
 
 1 Erfolgt die Aufnahme der versicherten Person in die Versicherung vor dem 15. des
 
@@ -698,7 +679,25 @@ Austritt der versicherten Person am 15. des Monats oder später, ist der ganze M
 3 Die Regelung nach den Absätzen 1 und 2 gilt bei unbezahltem Urlaub (Art. 29)
 
 und Weiterführung der Vorsorge bei Verminderung des massgebenden Jahreslohnes
-(Art. 29a) sinngemäss.24
+(Art. 29a) sinngemäss.23
+
+21
+
+22
+
+10
+
+Fassung gemäss Beilage des Beschlusses des PO ETH vom 25. Nov. 2013, genehmigt
+vom ETH-Rat am 26. Sept. 2013, vom BR genehmigt am 8. Okt. 2014 und in Kraft seit
+1. Jan. 2015 (AS 2014 3429).
+Fassung gemäss Ziff. I der Beschlüsse des PO ETH vom 31. März/10. Mai 2011, genehmigt vom ETH-Rat am 6./7. Juli 2011 und vom BR genehmigt am 19. Okt. 2011, in Kraft
+seit 1. Juli 2012 (AS 2012 2119).
+
+Vorsorgewerks ETH-Bereich für die Professorinnen und
+Professoren der ETH. Vorsorgereglement
+
+172.220.142.2
+
 4 Beim Tod der versicherten Person ist der Beitrag für den gesamten Monat geschul-
 
 det.
@@ -715,7 +714,7 @@ Urlaubs aufrechterhalten, indem sie nebst den eigenen Sparbeiträgen und der Ris
 Führt sie die Versicherung nur für die Risiken Tod und Invalidität weiter, wird das
 vorhandene Altersguthaben und das ZP-Konto bis zur Beendigung des Urlaubs
 verzinst (vgl. Anhang 1).
-Art. 29a25
+Art. 29a24
 
 Sparbeiträge und Risikoprämie im Falle der Weiterführung der
 Vorsorge bei Verminderung des massgebenden Jahreslohnes
@@ -725,25 +724,6 @@ Vorsorge bei Verminderung des massgebenden Jahreslohnes
 ihre Vorsorge nach Artikel 18c weiter, so hat sie für die Weiterversicherung des
 bisherigen versicherten Verdienstes nebst den eigenen Sparbeiträgen und der Risikoprämie auch die Sparbeiträge und die Risikoprämie des Arbeitgebers zu bezahlen
 (Art. 24 und 26).
-23
-
-24
-
-25
-
-Fassung gemäss Ziff. I der Beschlüsse des PO ETH vom 31. März/10. Mai 2011, genehmigt vom ETH-Rat am 6./7. Juli 2011 und vom BR genehmigt am 19. Okt. 2011, in Kraft
-seit 1. Juli 2012 (AS 2012 2119).
-Fassung gemäss Ziff. I der Beschlüsse des PO ETH vom 31. März/10. Mai 2011, genehmigt vom ETH-Rat am 6./7. Juli 2011 und vom BR genehmigt am 19. Okt. 2011, in Kraft
-seit 1. Juli 2012 (AS 2012 2119).
-Eingefügt durch Ziff. I der Beschlüsse des PO ETH vom 31. März/10. Mai 2011, genehmigt vom ETH-Rat am 6./7. Juli 2011 und vom BR genehmigt am 19. Okt. 2011, in Kraft
-seit 1. Juli 2012 (AS 2012 2119).
-
-11
-
-172.220.142.2
-
-Bundesrat und Bundesverwaltung
-
 2 Eine allfällige finanzielle Beteiligung des Arbeitgebers an der Weiterführung der
 
 Vorsorge erfolgt nach Massgabe der arbeitsrechtlichen Vorschriften.
@@ -753,20 +733,40 @@ Eingebrachte Austrittsleistungen
 
 Austrittsleistungen anderer Vorsorgeeinrichtungen und Guthaben bei Freizügigkeitseinrichtungen müssen bei Aufnahme in PUBLICA überwiesen werden. Sie werden
 in vollem Umfang dem Altersguthaben der versicherten Person gutgeschrieben.
-Art. 3126
+Art. 3125
+
+23
+
+24
+
+25
+
+Fassung gemäss Ziff. I der Beschlüsse des PO ETH vom 31. März/10. Mai 2011, genehmigt vom ETH-Rat am 6./7. Juli 2011 und vom BR genehmigt am 19. Okt. 2011, in Kraft
+seit 1. Juli 2012 (AS 2012 2119).
+Eingefügt durch Ziff. I der Beschlüsse des PO ETH vom 31. März/10. Mai 2011, genehmigt vom ETH-Rat am 6./7. Juli 2011 und vom BR genehmigt am 19. Okt. 2011, in Kraft
+seit 1. Juli 2012 (AS 2012 2119).
+Aufgehoben durch Ziff. I des Beschlusses des PO ETH vom 1. Dez. 2016, genehmigt
+vom ETH-Rat am 7. Dez. 2016 und vom BR genehmigt am 10. Mai 2017, mit Wirkung
+seit 1. Jan. 2017 (AS 2017 3301).
+
+11
+
+172.220.142.2
 Art. 32
 
-Einkauf – allgemeine Bestimmungen27
+Bundesrat und Bundesverwaltung
+
+Einkauf – allgemeine Bestimmungen26
 
 1 Der Einkauf in die reglementarischen Leistungen ist unter Vorbehalt von Absatz 4
 
 innerhalb der vom BVG festgelegten Grenzen gemäss Anhang 3 möglich. Massgebend sind, unter Vorbehalt von Artikel 32b Absatz 2 das Alter und der versicherte
-Verdienst im Zeitpunkt des Einkaufs.28
-2 …29
+Verdienst im Zeitpunkt des Einkaufs.27
+2 …28
 3 Bezügerinnen und Bezüger von Altersleistungen können sich nur so weit in regle-
 
 mentarische Leistungen einkaufen, als diese den Vorsorgeschutz, wie er vor dem
-Eintritt des Vorsorgefalls Alter bestanden hat, übersteigen. Vorbehalten bleibt Artikel 32c Absätze 2 und 6 Buchstabe c.30
+Eintritt des Vorsorgefalls Alter bestanden hat, übersteigen.29
 4 Einkäufe, die nach Eintritt der Arbeitsunfähigkeit getätigt wurden, die zur Invali-
 
 dität geführt hat, werden rückabgewickelt (Art. 57 Abs. 3).
@@ -775,6 +775,22 @@ dität geführt hat, werden rückabgewickelt (Art. 57 Abs. 3).
 erst vorgenommen werden, wenn die Vorbezüge zurückbezahlt sind. Ist eine Rückzahlung des Vorbezugs gemäss Artikel 93 Absatz 2 Buchstabe a nicht mehr zulässig,
 können Einkäufe getätigt werden, soweit sie zusammen mit den Vorbezügen die
 gemäss dem vorliegenden Reglement maximalen Leistungen nicht überschreiten.
+Art. 32a30
+
+Einkauf mit Einmaleinlage bis zur Vollendung des 65. Altersjahres
+
+Die versicherte Person kann im Rahmen von Artikel 32 innerhalb von 90 Tagen ab
+Aufnahme in die Versicherung die Höhe des ersten Einkaufs frei bestimmen. Nach
+Ablauf dieser Frist beträgt der Mindestbetrag für einen Einkauf 5000 Franken. Ist
+die verbleibende mögliche Einkaufssumme geringer als 5000 Franken, so ist die
+gesamte Summe in einer Zahlung zu entrichten.
+Art. 32b31
+
+Einkauf mit Einmaleinlage nach Vollendung des 65. Altersjahres
+
+1 Ein Einkauf nach Vollendung des 65. Altersjahres ist im Rahmen von Artikel 32
+
+möglich, wenn die versicherte Person:
 
 26
 
@@ -786,11 +802,10 @@ gemäss dem vorliegenden Reglement maximalen Leistungen nicht überschreiten.
 
 30
 
+31
+
 12
 
-Aufgehoben durch Ziff. I des Beschlusses des PO ETH vom 1. Dez. 2016, genehmigt
-vom ETH-Rat am 7. Dez. 2016 und vom BR genehmigt am 10. Mai 2017, mit Wirkung
-seit 1. Jan. 2017 (AS 2017 3301).
 Fassung gemäss Ziff. I der Beschlüsse des PO ETH vom 31. März/10. Mai 2011, genehmigt vom ETH-Rat am 6./7. Juli 2011 und vom BR genehmigt am 19. Okt. 2011, in Kraft
 seit 1. Juli 2012 (AS 2012 2119).
 Fassung gemäss Ziff. I der Beschlüsse des PO ETH vom 31. März/10. Mai 2011, genehmigt vom ETH-Rat am 6./7. Juli 2011 und vom BR genehmigt am 19. Okt. 2011, in Kraft
@@ -798,30 +813,19 @@ seit 1. Juli 2012 (AS 2012 2119).
 Aufgehoben durch Ziff. I der Beschlüsse des PO ETH vom 31. März/10. Mai 2011,
 genehmigt vom ETH-Rat am 6./7. Juli 2011 und vom BR genehmigt am 19. Okt. 2011,
 mit Wirkung seit 1. Juli 2012 (AS 2012 2119).
-Fassung gemäss Ziff. I der Beschlüsse des PO ETH vom 31. März/10. Mai 2011, genehmigt vom ETH-Rat am 6./7. Juli 2011 und vom BR genehmigt am 19. Okt. 2011, in Kraft
-seit 1. Juli 2012, zweiter Satz seit 1. Jan. 2013 (AS 2012 2119).
+Fassung gemäss Ziff. I des Beschlusses des PO ETH vom 30. Nov. 2017, genehmigt vom
+ETH-Rat am 13./14. Dez. 2017 und vom BR am 25. April 2018, in Kraft seit 1. Mai 2018
+(AS 2018 2485).
+Eingefügt durch Ziff. I der Beschlüsse des PO ETH vom 31. März/10. Mai 2011, genehmigt vom ETH-Rat am 6./7. Juli 2011 und vom BR genehmigt am 19. Okt. 2011, in Kraft
+seit 1. Juli 2012 (AS 2012 2119).
+Eingefügt durch Ziff. I der Beschlüsse des PO ETH vom 31. März/10. Mai 2011, genehmigt vom ETH-Rat am 6./7. Juli 2011 und vom BR genehmigt am 19. Okt. 2011, in Kraft
+seit 1. Juli 2012 (AS 2012 2119).
 
-Vorsorgereglement des Vorsorgewerks ETH-Bereich
-für die Professorinnen und Professoren der ETH
-
-Art. 32a31
+Vorsorgewerks ETH-Bereich für die Professorinnen und
+Professoren der ETH. Vorsorgereglement
 
 172.220.142.2
 
-Einkauf mit Einmaleinlage bis zur Vollendung des 65. Altersjahres
-
-Die versicherte Person kann im Rahmen von Artikel 32 innerhalb von 90 Tagen ab
-Aufnahme in die Versicherung die Höhe des ersten Einkaufs frei bestimmen. Nach
-Ablauf dieser Frist beträgt der Mindestbetrag für einen Einkauf 5000 Franken. Ist
-die verbleibende mögliche Einkaufssumme geringer als 5000 Franken, so ist die
-gesamte Summe in einer Zahlung zu entrichten.
-Art. 32b32
-
-Einkauf mit Einmaleinlage nach Vollendung des 65. Altersjahres
-
-1 Ein Einkauf nach Vollendung des 65. Altersjahres ist im Rahmen von Artikel 32
-
-möglich, wenn die versicherte Person:
 a.
 
 sich bei Vollendung des 65. Altersjahres nicht vollständig eingekauft hat;
@@ -847,89 +851,7 @@ c.
 
 das im Zeitpunkt des Einkaufs vorhandene Altersguthaben.
 
-Art. 32c33
-
-Einkauf mit Ratenzahlungen
-
-1 Der Einkauf kann im Rahmen von Artikel 32 auch durch monatliche Ratenzahlun-
-
-gen erfolgen.
-2 Die Laufzeit der Ratenzahlungen dauert, unter Vorbehalt von Absatz 6, längstens
-
-bis zur Vollendung des 60. Altersjahres der versicherten Person. Leistet die versicherte Person eine Einmalzahlung oder wünscht sie eine Erhöhung der Raten, so
-wird die Laufzeit der Ratenzahlungen entsprechend reduziert. Mehrere Ratenzahlungen können nicht parallel laufen.
-3 Die Raten setzen sich zusammen aus:
-
-a.
-
-31
-
-32
-
-33
-
-der Tilgung der Einkaufssumme in der Höhe von mindestens 250 Franken
-pro Monat;
-
-Eingefügt durch Ziff. I der Beschlüsse des PO ETH vom 31. März/10. Mai 2011, genehmigt vom ETH-Rat am 6./7. Juli 2011 und vom BR genehmigt am 19. Okt. 2011, in Kraft
-seit 1. Juli 2012 (AS 2012 2119).
-Eingefügt durch Ziff. I der Beschlüsse des PO ETH vom 31. März/10. Mai 2011, genehmigt vom ETH-Rat am 6./7. Juli 2011 und vom BR genehmigt am 19. Okt. 2011, in Kraft
-seit 1. Juli 2012 (AS 2012 2119).
-Eingefügt durch Ziff. III Abs. 2 der Beschlüsse des PO ETH vom 31. März/10. Mai 2011,
-genehmigt vom ETH-Rat am 6./7. Juli 2011 und vom BR genehmigt am 19. Okt. 2011, in
-Kraft seit 1. Jan. 2013 (AS 2012 2119).
-
-13
-
-172.220.142.2
-
-Bundesrat und Bundesverwaltung
-
-b.
-
-dem variablen Zins (Anhang 1) auf der Restschuld; und
-
-c.
-
-der variablen, vollen Risikoprämie (Anhang 1a) zur Schuldentilgung im Invaliditäts- oder Todesfall.
-
-4 Das paritätische Organ legt jeweils Ende Jahr für das kommende Jahr den Zinssatz
-
-und den Risikoprämiensatz fest. Grundlage für die jährliche Festsetzung des Zinses
-und der Risikoprämie bildet die jeweils Anfang Jahr ausstehende Restschuld.
-5 Entscheidet sich die versicherte Person für Ratenzahlungen, so werden in einer
-
-Vereinbarung zwischen PUBLICA und der versicherten Person die Einzelheiten
-festgehalten.
-6 Die Ratenzahlung wird gestoppt:
-
-a.
-
-wenn die versicherte Person dies wünscht;
-
-b.
-
-wenn die versicherte Person einen Vorbezug tätigen will;
-
-c.
-
-bei Bezug der Altersrente vor Vollendung des 60. Altersjahres;
-
-d.
-
-bei Beginn des Anspruchs der versicherten Person auf Invalidenleistungen;
-oder
-
-e.
-
-bei Beginn des Anspruchs auf Hinterlassenenleistungen infolge Tods der
-versicherten Person.
-
-7 Für
-
-die Erstellung der Vereinbarung und deren Änderungen kann PUBLICA
-Verwaltungskosten erheben. Diese werden im Kostenreglement festgehalten und der
-versicherten Person auf Verlangen vorgängig mitgeteilt.
+Art. 32c32
 Art. 33
 
 Erhöhung der Altersrente bei Rücktritt vor Vollendung
@@ -958,21 +880,28 @@ Massnahmen bei Unterdeckung
 
 BVG, sind vom paritätischen Organ unter Beachtung der gesetzlichen Vorschriften
 Sanierungsmassnahmen umzusetzen.
-14
-
-Vorsorgereglement des Vorsorgewerks ETH-Bereich
-für die Professorinnen und Professoren der ETH
-
-172.220.142.2
-
 2 Das
 
 paritätische Organ kann vom Arbeitgeber, von den Versicherten und, im
 Rahmen von Artikel 65d Absatz 3 Buchstabe b BVG, von den Rentenbeziehenden
 befristet einen Sanierungsbeitrag erheben, sofern andere Massnahmen nicht zum
+
+32
+
+Eingefügt durch Ziff. III Abs. 2 der Beschlüsse des PO ETH vom 31. März/10. Mai 2011,
+genehmigt vom ETH-Rat am 6./7. Juli 2011 und vom BR genehmigt am 19. Okt. 2011
+(AS 2012 2119). Aufgehoben durch Ziff. I des Beschlusses des PO ETH vom 30. Nov.
+2017, genehmigt vom ETH-Rat am 13./14. Dez. 2017 und vom BR am 25. April 2018,
+mit Wirkung seit 1. Mai 2018 (AS 2018 2485).
+
+13
+
+172.220.142.2
+
+Bundesrat und Bundesverwaltung
+
 Ziel führen. Der Beitrag des Arbeitgebers muss mindestens so hoch sein wie die
 Summe der Beiträge der Versicherten.
-
 3 Ein Sanierungsbeitrag kann nur mit Zustimmung des Arbeitgebers erhoben wer-
 
 den, soweit damit überobligatorische Leistungen finanziert werden.
@@ -1029,12 +958,6 @@ b.
 
 bei den Rentenbeziehenden monatlich von der Rente.
 
-15
-
-172.220.142.2
-
-Bundesrat und Bundesverwaltung
-
 6. Kapitel: Leistungen
 1. Abschnitt: Altersleistungen
 Art. 36
@@ -1044,6 +967,11 @@ Altersguthaben
 1 Für jede versicherte Person wird ein individuelles Altersguthaben gebildet.
 2 Das Altersguthaben setzt sich zusammen aus:
 
+14
+
+Vorsorgewerks ETH-Bereich für die Professorinnen und
+Professoren der ETH. Vorsorgereglement
+
 a.
 
 den Altersgutschriften nach Artikel 24;
@@ -1052,10 +980,12 @@ b.
 
 den eingebrachten Austrittsleistungen nach Artikel 30;
 
-c.34 den Beträgen, die nach Artikel 99 Absatz 1 infolge Scheidung gutgeschrieben worden sind;
-d.35 den Einkäufen nach den Artikeln 32a und 32b;
-dbis.36 der Einkaufssumme nach Artikel 32c; Absatz 3 Buchstabe c bleibt vorbehalten;
-dter.37 den Wiedereinkäufen nach Scheidung nach Artikel 99 Absatz 2 dritter
+172.220.142.2
+
+c.33 den Beträgen, die nach Artikel 99 Absatz 1 infolge Scheidung gutgeschrieben worden sind;
+d.34 den Einkäufen nach den Artikeln 32a und 32b;
+dbis.35 …
+dter.36 den Wiedereinkäufen nach Scheidung nach Artikel 99 Absatz 2 dritter
 Satz;
 e.
 
@@ -1081,8 +1011,12 @@ a.
 
 Vorbezüge im Rahmen der Wohneigentumsförderung oder aus der Pfandverwertung des Vorsorgeguthabens erzielte Erlöse (Art. 91);
 
-b.38 der Anteil der Austrittsleistung, der infolge Scheidung zugunsten des berechtigten Ehegatten oder der berechtigten Ehegattin übertragen wurde
+b.37 der Anteil der Austrittsleistung, der infolge Scheidung zugunsten des berechtigten Ehegatten oder der berechtigten Ehegattin übertragen wurde
 (Art. 99 Abs. 2 erster Satz);
+c.38 …
+
+33
+
 34
 
 35
@@ -1093,29 +1027,34 @@ b.38 der Anteil der Austrittsleistung, der infolge Scheidung zugunsten des berec
 
 38
 
-16
-
 Fassung gemäss Ziff. I des Beschlusses des PO ETH vom 1. Dez. 2016, genehmigt vom
 ETH-Rat am 7. Dez. 2016 und vom BR genehmigt am 10. Mai 2017, in Kraft seit
 1. Jan. 2017 (AS 2017 3301).
 Fassung gemäss Ziff. I der Beschlüsse des PO ETH vom 31. März/10. Mai 2011, genehmigt vom ETH-Rat am 6./7. Juli 2011 und vom BR genehmigt am 19. Okt. 2011, in Kraft
 seit 1. Juli 2012 (AS 2012 2119).
 Eingefügt durch Ziff. III Abs. 2 der Beschlüsse des PO ETH vom 31. März/10. Mai 2011,
-genehmigt vom ETH-Rat am 6./7. Juli 2011 und vom BR genehmigt am 19. Okt. 2011, in
-Kraft seit 1. Jan. 2013 (AS 2012 2119).
+genehmigt vom ETH-Rat am 6./7. Juli 2011 und vom BR genehmigt am 19. Okt. 2011
+(AS 2012 2119). Aufgehoben durch Ziff. I des Beschlusses des PO ETH vom 30. Nov.
+2017, genehmigt vom ETH-Rat am 13./14. Dez. 2017 und vom BR am 25. April 2018,
+mit Wirkung seit 1. Mai 2018 (AS 2018 2485).
 Eingefügt durch Ziff. I des Beschlusses des PO ETH vom 1. Dez. 2016, genehmigt vom
 ETH-Rat am 7. Dez. 2016 und vom BR genehmigt am 10. Mai 2017, in Kraft seit
 1. Jan. 2017 (AS 2017 3301).
 Fassung gemäss Ziff. I des Beschlusses des PO ETH vom 1. Dez. 2016, genehmigt vom
 ETH-Rat am 7. Dez. 2016 und vom BR genehmigt am 10. Mai 2017, in Kraft seit
 1. Jan. 2017 (AS 2017 3301).
+Eingefügt durch Ziff. III Abs. 2 der Beschlüsse des PO ETH vom 31. März/10. Mai 2011,
+genehmigt vom ETH-Rat am 6./7. Juli 2011 und vom BR genehmigt am 19. Okt. 2011
+(AS 2012 2119). Aufgehoben durch Ziff. des Beschlusses des PO ETH vom 30. Nov.
+2017, genehmigt vom ETH-Rat am 13./14. Dez. 2017 und vom BR am 25. April 2018,
+mit Wirkung seit 1. Mai 2018 (AS 2018 2485).
 
-Vorsorgereglement des Vorsorgewerks ETH-Bereich
-für die Professorinnen und Professoren der ETH
+15
 
 172.220.142.2
 
-c.39 die nach dem Stopp der Ratenzahlung nach Artikel 32c Absatz 6 Buchstaben a–c verbleibende Restschuld.
+Bundesrat und Bundesverwaltung
+
 4 Die Altersgutschriften werden im laufenden Jahr ohne Zins dem Altersguthaben
 
 gutgeschrieben.
@@ -1150,30 +1089,26 @@ eine Altersrente und hat sie das 70. Altersjahr noch nicht vollendet, so kann si
 der Altersrente verlangen, dass ihr die Austrittsleistung an die Vorsorgeeinrichtung
 des neuen Arbeitgebers überwiesen wird. Wenn sie das 65. Altersjahr noch nicht
 vollendet hat und als arbeitslos gemeldet ist oder eine selbstständige Erwerbstätigkeit aufnimmt, kann sie statt der Altersrente die Überweisung der Austrittsleistung
-an eine Freizügigkeitseinrichtung verlangen (Art. 84).40
+an eine Freizügigkeitseinrichtung verlangen (Art. 84).39
 4 Die
 
 versicherte Person muss die Überweisung der Austrittsleistung spätestens
 30 Tage vor der Beendigung des Arbeitsverhältnisses schriftlich PUBLICA beantragen. Erfolgt der Antrag weniger als 30 Tage vor Beendigung des Arbeitsverhältnisses oder nach dessen Beendigung, so können der versicherten Person die dafür
+vorgesehenen Verwaltungskosten in Rechnung gestellt werden, sofern das Kostenreglement dies vorsieht.
 
 39
 
-40
+16
 
-Eingefügt durch Ziff. III Abs. 2 der Beschlüsse des PO ETH vom 31. März/10. Mai 2011,
-genehmigt vom ETH-Rat am 6./7. Juli 2011 und vom BR genehmigt am 19. Okt. 2011, in
-Kraft seit 1. Jan. 2013 (AS 2012 2119).
 Fassung gemäss Ziff. I der Beschlüsse des PO ETH vom 31. März/10. Mai 2011, genehmigt vom ETH-Rat am 6./7. Juli 2011 und vom BR genehmigt am 19. Okt. 2011, in Kraft
 seit 1. Juli 2012 (AS 2012 2119).
 
-17
+Vorsorgewerks ETH-Bereich für die Professorinnen und
+Professoren der ETH. Vorsorgereglement
+
+Art. 38
 
 172.220.142.2
-
-Bundesrat und Bundesverwaltung
-
-vorgesehenen Verwaltungskosten in Rechnung gestellt werden, sofern das Kostenreglement dies vorsieht.
-Art. 38
 
 Teilpensionierung
 
@@ -1184,16 +1119,16 @@ Reduktion des Beschäftigungsgrads. Der Teilpensionierungsgrad entspricht der
 Reduktion des Beschäftigungsgrades.
 2 Die versicherte Person kann nach dem vollendeten 60. Altersjahr ein oder mehrere
 
-Male eine Teilaltersleistung verlangen.41
+Male eine Teilaltersleistung verlangen.40
 3 Das Altersguthaben sowie ein allfälliges Guthaben auf einem ZP-Konto (Art. 25)
 
 werden bei Teilpensionierung anteilmässig in eine Teilaltersleistung nach Artikel 39
 umgewandelt. Die verbleibenden Teile des Altersguthabens und des Guthabens auf
 dem ZP-Konto werden weitergeführt. Der verbleibende versicherte Verdienst wird
-gemäss den Bestimmungen für die Teilzeitbeschäftigung (Art. 21) berechnet.42
+gemäss den Bestimmungen für die Teilzeitbeschäftigung (Art. 21) berechnet.41
 4 Hat eine versicherte Person bei Beendigung des Arbeitsverhältnisses Anspruch auf
 
-eine Teilaltersrente und hat sie das 70. Altersjahr noch nicht vollendet, so gilt Artikel 37 Absätze 3 und 4 sinngemäss. Vorbehalten bleibt die Weiterführung der Vorsorge nach Artikel 18c.43
+eine Teilaltersrente und hat sie das 70. Altersjahr noch nicht vollendet, so gilt Artikel 37 Absätze 3 und 4 sinngemäss. Vorbehalten bleibt die Weiterführung der Vorsorge nach Artikel 18c.42
 Art. 39
 
 Altersrente
@@ -1201,7 +1136,7 @@ Altersrente
 1 Die Altersleistung wird, vorbehältlich Artikel 40, als Rente ausbezahlt.
 2 Der Betrag der jährlichen Altersrente bestimmt sich nach dem im Zeitpunkt der
 Pensionierung vorhandenen Altersguthaben nach Artikel 36, erhöht um ein allfälliges Guthaben aus dem ZP-Konto (Art. 25), multipliziert mit dem für das Pensionierungsalter massgebenden Umwandlungssatz im Zeitpunkt der Pensionierung gemäss
-Anhang 4; bei Scheidung vorbehalten ist Artikel 99 Absätze 4 und 5.44
+Anhang 4; bei Scheidung vorbehalten ist Artikel 99 Absätze 4 und 5.43
 3 Der Umwandlungssatz wird auf den Monat genau ermittelt.
 
 Art. 40
@@ -1211,15 +1146,15 @@ Kapitalbezug
 1 Bei Altersrücktritt können bis zu 50 Prozent der Summe aus dem Altersguthaben
 
 nach Artikel 36 sowie aus einem allfälligen Guthaben aus dem ZP-Konto (Art. 25)
+als einmalige Kapitalabfindung bezogen werden. Erfolgt die Meldung des Kapitalbezugs weniger als drei Monate vor dem Rücktritt, werden der versicherten Person
+
+40
+
 41
 
 42
 
 43
-
-44
-
-18
 
 Fassung gemäss Ziff. I der Beschlüsse des PO ETH vom 31. März/10. Mai 2011, genehmigt vom ETH-Rat am 6./7. Juli 2011 und vom BR genehmigt am 19. Okt. 2011, in Kraft
 seit 1. Juli 2012 (AS 2012 2119).
@@ -1231,12 +1166,12 @@ Fassung gemäss Ziff. I des Beschlusses des PO ETH vom 1. Dez. 2016, genehmigt v
 ETH-Rat am 7. Dez. 2016 und vom BR genehmigt am 10. Mai 2017, in Kraft seit
 1. Jan. 2017 (AS 2017 3301).
 
-Vorsorgereglement des Vorsorgewerks ETH-Bereich
-für die Professorinnen und Professoren der ETH
+17
 
 172.220.142.2
 
-als einmalige Kapitalabfindung bezogen werden. Erfolgt die Meldung des Kapitalbezugs weniger als drei Monate vor dem Rücktritt, werden der versicherten Person
+Bundesrat und Bundesverwaltung
+
 die Verwaltungskosten gemäss Kostenreglement in Rechnung gestellt. Die Überweisung der Kapitalabfindung erfolgt nach Bezahlung des Verwaltungskostenbeitrages.
 2 Wünscht die versicherte Person bei Altersrücktritt mehr als die 50 Prozent nach
 
@@ -1244,12 +1179,12 @@ Absatz 1 als einmalige Kapitalabfindung zu beziehen, so muss die Meldung zum
 Bezug dieser Kapitalabfindung spätestens ein Jahr vor dem Altersrücktritt schriftlich
 bei PUBLICA eingegangen sein. Die maximal mögliche Höhe der Kapitalabfindung
 beträgt 100 Prozent des beim Altersrücktritt vorhandenen Guthabens nach Absatz 1.
-Die Meldung des Kapitalbezugs ist bis ein Jahr vor dem Altersrücktritt widerruflich.45
+Die Meldung des Kapitalbezugs ist bis ein Jahr vor dem Altersrücktritt widerruflich.44
 2bis Wird das Arbeitsverhältnis einer versicherten Person, die eine Kapitalabfindung
 beziehen kann, ohne deren Verschulden durch den Arbeitgeber aufgelöst, so kann
 die versicherte Person den Kapitalbezug oder die einmalige Änderung eines bereits
 gemeldeten Kapitalbezugs bis zum Altersrücktritt melden. Für die Bezahlung der
-Verwaltungskosten gilt Absatz 1 sinngemäss.46
+Verwaltungskosten gilt Absatz 1 sinngemäss.45
 3 Bei verheirateten versicherten Personen setzt der Bezug einer Kapitalabfindung die
 
 schriftliche Zustimmung des Ehegatten oder der Ehegattin mittels beglaubigter
@@ -1259,11 +1194,10 @@ oder die Ehegattin bei PUBLICA die Zustimmungserklärung persönlich unter Vorla
 
 damit versicherten übrigen Leistungen mit Ausnahme der Überbrückungsrente
 gekürzt.
-5 Wurden Einkäufe (Art. 32, 32a, 32b, 32c und 33) getätigt, so dürfen die daraus
-resultierenden Leistungen innerhalb der nächsten drei Jahre nicht in Kapitalform aus
-der Vorsorge zurückgezogen werden. Von der Begrenzung ausgenommen sind die
-Wiedereinkäufe im Fall der Scheidung nach Artikel 22d FZG.47
+5 Wurden Einkäufe (Art. 32, 32a, 32b und 33) getätigt, so dürfen die daraus resultie-
 
+renden Leistungen innerhalb der nächsten drei Jahre nicht in Kapitalform aus der
+Vorsorge zurückgezogen werden. Von der Begrenzung ausgenommen sind die Wiedereinkäufe im Fall der Scheidung nach Artikel 22d FZG.46
 Art. 41
 
 Anspruch auf Alters-Kinderrente
@@ -1277,24 +1211,26 @@ könnte.
 jährlich und unaufgefordert ein Ausbildungsnachweis zu erbringen. Ohne diesen
 Nachweis wird die Auszahlung der Alters-Kinderrente eingestellt.
 
+44
 45
 46
-47
+
+18
 
 Fassung gemäss Ziff. I des Beschlusses des PO ETH vom 24. März 2012, vom BR
 genehmigt am 15. März 2013 und in Kraft seit 1. Jan. 2013 (AS 2013 999).
 Eingefügt durch Ziff. I des Beschlusses des PO ETH vom 24. März 2012, vom BR
 genehmigt am 15. März 2013 und in Kraft seit 1. Jan. 2013 (AS 2013 999).
-Fassung gemäss Ziff. I des Beschlusses des PO ETH vom 1. Dez. 2016, genehmigt vom
-ETH-Rat am 7. Dez. 2016 und vom BR genehmigt am 10. Mai 2017, in Kraft seit
-1. Jan. 2017 (AS 2017 3301).
+Fassung gemäss Ziff. I des Beschlusses des PO ETH vom 30. Nov. 2017, genehmigt vom
+ETH-Rat am 13./14. Dez. 2017 und vom BR am 25. April 2018, in Kraft seit 1. Mai 2018
+(AS 2018 2485).
 
-19
+Vorsorgewerks ETH-Bereich für die Professorinnen und
+Professoren der ETH. Vorsorgereglement
+
+Art. 4247
 
 172.220.142.2
-Art. 4248
-
-Bundesrat und Bundesverwaltung
 
 Höhe der Alters-Kinderrente
 
@@ -1332,9 +1268,7 @@ von PUBLICA im Zeitpunkt des Todes eine Alters- oder Invalidenrente erhielt (Art
 
 jedem Fall als einmalige Kapitalabfindung in nachstehender Reihenfolge ausbezahlt:
 
-48
-
-20
+47
 
 a.
 
@@ -1371,10 +1305,11 @@ Fassung gemäss Ziff. I des Beschlusses des PO ETH vom 1. Dez. 2016, genehmigt v
 ETH-Rat am 7. Dez. 2016 und vom BR genehmigt am 10. Mai 2017, in Kraft seit
 1. Jan. 2017 (AS 2017 3301).
 
-Vorsorgereglement des Vorsorgewerks ETH-Bereich
-für die Professorinnen und Professoren der ETH
+19
 
 172.220.142.2
+
+Bundesrat und Bundesverwaltung
 
 3 Die Kapitalabfindung steht mehreren Anspruchsberechtigten derselben Begünstig-
 
@@ -1420,11 +1355,11 @@ a.
 
 die Ehe mindestens zehn Jahre gedauert hat; und
 
-b.49 ihm oder ihr infolge Scheidung eine Rente nach Artikel 124e Absatz 1 oder
+b.48 ihm oder ihr infolge Scheidung eine Rente nach Artikel 124e Absatz 1 oder
 126 Absatz 1 ZGB zugesprochen worden ist.
 5bis Der Anspruch des geschiedenen Ehegatten oder der geschiedenen Ehegattin nach
 Absatz 5 besteht, solange die infolge Scheidung zugesprochene Rente geschuldet
-gewesen wäre.50
+gewesen wäre.49
 6 Die Höhe der Ehegattenrente für den geschiedenen Ehegatten oder die geschiedene
 
 Ehegattin richtet sich nach Artikel 46 Absatz 3.
@@ -1432,9 +1367,11 @@ Ehegattin richtet sich nach Artikel 46 Absatz 3.
 
 schiedenen Ehegatten oder die geschiedene Ehegattin nicht.
 
+48
+
 49
 
-50
+20
 
 Fassung gemäss Ziff. I des Beschlusses des PO ETH vom 1. Dez. 2016, genehmigt vom
 ETH-Rat am 7. Dez. 2016 und vom BR genehmigt am 10. Mai 2017, in Kraft seit
@@ -1443,12 +1380,12 @@ Eingefügt durch Ziff. I des Beschlusses des PO ETH vom 1. Dez. 2016, genehmigt 
 ETH-Rat am 7. Dez. 2016 und vom BR genehmigt am 10. Mai 2017, in Kraft seit
 1. Jan. 2017 (AS 2017 3301).
 
-21
+Vorsorgewerks ETH-Bereich für die Professorinnen und
+Professoren der ETH. Vorsorgereglement
 
-172.220.142.2
 Art. 45
 
-Bundesrat und Bundesverwaltung
+172.220.142.2
 
 Anspruch auf Lebenspartnerrente
 
@@ -1492,9 +1429,6 @@ PUBLICA zugestellt wurde.
 
 spruchs geprüft. Auf Verlangen von PUBLICA hat der überlebende Lebenspartner
 oder die überlebende Lebenspartnerin PUBLICA die notwendigen Angaben zuzustellen. Dazu gehören namentlich:
-
-22
-
 a.
 
 der Nachweis der Wohngemeinde, mit welchem der gemeinsame Wohnsitz
@@ -1509,15 +1443,14 @@ Bestätigungen über den Zivilstand beider Lebenspartner oder Lebenspartnerinnen
 c.
 
 Informationen betreffend die gemeinsamen Kinder;
-
-d.
-
-weitere Dokumente wie Scheidungsurteile oder Rentenverfügungen.
-
-Vorsorgereglement des Vorsorgewerks ETH-Bereich
-für die Professorinnen und Professoren der ETH
+21
 
 172.220.142.2
+d.
+
+Bundesrat und Bundesverwaltung
+
+weitere Dokumente wie Scheidungsurteile oder Rentenverfügungen.
 
 7 Der Anspruch erlischt:
 
@@ -1570,19 +1503,21 @@ rente gemäss BVG (BVG-Minimalleistung).
 
 leistungen der AHV den Anspruch aus dem Scheidungsurteil übersteigt. Hinterlassenenrenten der AHV werden dabei nur so weit angerechnet, als sie höher sind als
 ein eigener Anspruch auf eine Invalidenrente der IV oder eine Altersrente der
-AHV.51
-51
+AHV.50
+50
+
+22
 
 Fassung gemäss Ziff. I des Beschlusses des PO ETH vom 1. Dez. 2016, genehmigt vom
 ETH-Rat am 7. Dez. 2016 und vom BR genehmigt am 10. Mai 2017, in Kraft seit
 1. Jan. 2017 (AS 2017 3301).
 
-23
+Vorsorgewerks ETH-Bereich für die Professorinnen und
+Professoren der ETH. Vorsorgereglement
 
-172.220.142.2
 Art. 47
 
-Bundesrat und Bundesverwaltung
+172.220.142.2
 
 Anspruch auf Waisenrente
 
@@ -1620,7 +1555,7 @@ a.
 
 beim Tod einer versicherten Person, die das 65. Altersjahr noch nicht erreicht hat: einen Sechstel der versicherten Invalidenrente;
 
-b.52 beim Tod einer Person, die eine Alters- oder Invalidenrente bezieht: einen
+b.51 beim Tod einer Person, die eine Alters- oder Invalidenrente bezieht: einen
 Sechstel der laufenden Altersrente oder der versicherten Invalidenrente; bei
 Scheidung vorbehalten ist Artikel 99 Absatz 6 zweiter Satz;
 c.
@@ -1637,24 +1572,24 @@ Anspruch auf Todesfallkapital
 
 und 45, so zahlt PUBLICA ein Todesfallkapital aus. Anspruchsberechtigt sind,
 unabhängig vom Erbrecht, in nachstehender Reihenfolge:
-a.
 
-52
+51
 
-24
-
-natürliche Personen, die von der versicherten Person in erheblichem Masse
-unterstützt worden sind;
 Fassung gemäss Ziff. I des Beschlusses des PO ETH vom 1. Dez. 2016, genehmigt vom
 ETH-Rat am 7. Dez. 2016 und vom BR genehmigt am 10. Mai 2017, in Kraft seit
 1. Jan. 2017 (AS 2017 3301).
 
-Vorsorgereglement des Vorsorgewerks ETH-Bereich
-für die Professorinnen und Professoren der ETH
+23
 
 172.220.142.2
+a.
 
-b.53 die Person, die mit der versicherten Person in den letzten fünf Jahren vor
+Bundesrat und Bundesverwaltung
+
+natürliche Personen, die von der versicherten Person in erheblichem Masse
+unterstützt worden sind;
+
+b.52 die Person, die mit der versicherten Person in den letzten fünf Jahren vor
 dem Tod ununterbrochen eine Lebenspartnerschaft geführt hat oder die für
 den Unterhalt eines oder mehrerer gemeinsamer Kinder aufkommen muss,
 sofern die Anspruchsvoraussetzungen nach Artikel 45 Absätze 2 und 3 erfüllt sind;
@@ -1688,12 +1623,14 @@ Art. 51
 
 Invalidität
 
-1 …54
+1 …53
 2 Anspruch auf Invalidenleistungen hat die versicherte Person, die:
+
+52
 
 53
 
-54
+24
 
 a.
 
@@ -1704,20 +1641,21 @@ versichert war (Art. 23 Bst. a BVG);
 b.
 
 infolge eines Geburtsgebrechens bei Aufnahme einer Erwerbstätigkeit mindestens zu 20 Prozent, aber weniger als zu 40 Prozent arbeitsunfähig war
-und bei Erhöhung der Arbeitsunfähigkeit, deren Ursache zur Invalidität geführt hat, auf mindestens 40 Prozent versichert war (Art. 23 Bst. b BVG);
-oder
+und bei Erhöhung der Arbeitsunfähigkeit, deren Ursache zur Invalidität ge-
 
 Fassung gemäss Ziff. I der Beschlüsse des PO ETH vom 31. März/10. Mai 2011, genehmigt vom ETH-Rat am 6./7. Juli 2011 und vom BR genehmigt am 19. Okt. 2011, in Kraft
 seit 1. Juli 2012 (AS 2012 2119).
 Aufgehoben durch Ziff. I des Beschlusses des PO ETH vom 24. März 2012, vom BR
 genehmigt am 15. März 2013 und mit Wirkung seit 1. Jan. 2013 (AS 2013 999).
 
-25
+Vorsorgewerks ETH-Bereich für die Professorinnen und
+Professoren der ETH. Vorsorgereglement
 
 172.220.142.2
-c.
 
-Bundesrat und Bundesverwaltung
+führt hat, auf mindestens 40 Prozent versichert war (Art. 23 Bst. b BVG);
+oder
+c.
 
 als Minderjährige invalid (Art. 8 Abs. 2 ATSG) wurde und deshalb bei Aufnahme einer Erwerbstätigkeit mindestens zu 20 Prozent, aber weniger als zu
 40 Prozent arbeitsunfähig war und bei Erhöhung der Arbeitsunfähigkeit, deren Ursache zur Invalidität geführt hat, auf mindestens 40 Prozent versichert
@@ -1731,7 +1669,7 @@ auch die zumutbare Tätigkeit in einem anderen Beruf oder Aufgabenbereich berüc
 
 nur entstehen, wenn die Arbeitsunfähigkeit, die zur Invalidität geführt hat, vor der
 Pensionierung eingetreten ist.
-Art. 5255
+Art. 5254
 
 Anspruchsbeginn und -ende
 
@@ -1744,7 +1682,7 @@ entsprechenden Bestimmungen des IVG (Art. 26 Abs. 1 BVG).
 
 IV voraus. Sie beginnt nach Ablauf des Anspruchs der invaliden Person auf die
 Lohnfortzahlung durch den Arbeitgeber.
-Art. 52a56
+Art. 52a55
 
 Ende des Anspruchs
 
@@ -1758,7 +1696,7 @@ b.
 im Umfang, in dem sie die Erwerbsfähigkeit wieder erlangt, unter Vorbehalt
 von Artikel 52b Absätze 1 und 2.
 
-Art. 52b57
+Art. 52b56
 
 Anspruch bei Herabsetzung oder Aufhebung der IV-Rente
 
@@ -1768,16 +1706,9 @@ aufgehoben, so bleibt die rentenbeziehende Person während drei Jahren zu den
 gleichen Bedingungen versichert, sofern sie vor der Herabsetzung oder der Aufhebung der IV-Rente an Massnahmen zu Wiedereingliederung teilgenommen hat oder
 die IV-Rente wegen der Wiederaufnahme einer Erwerbstätigkeit oder Erhöhung des
 Beschäftigungsgrades herabgesetzt oder aufgehoben wurde (Art. 26a Abs. 1 BVG).
-2 Der
-
-Versicherungsschutz und der Leistungsanspruch bleiben aufrechterhalten,
-solange die rentenbeziehende Person eine Übergangsleistung nach Artikel 32 IVG
-
+54
 55
 56
-57
-
-26
 
 Fassung gemäss Ziff. I des Beschlusses des PO ETH vom 24. März 2012, vom BR
 genehmigt am 15. März 2013 und in Kraft seit 1. Jan. 2013 (AS 2013 999).
@@ -1786,13 +1717,19 @@ genehmigt am 15. März 2013 und in Kraft seit 1. Jan. 2013 (AS 2013 999).
 Eingefügt durch Ziff. I des Beschlusses des PO ETH vom 24. März 2012, vom BR
 genehmigt am 15. März 2013 und in Kraft seit 1. Jan. 2013 (AS 2013 999).
 
-Vorsorgereglement des Vorsorgewerks ETH-Bereich
-für die Professorinnen und Professoren der ETH
+25
 
 172.220.142.2
 
+Bundesrat und Bundesverwaltung
+
+2 Der
+
+Versicherungsschutz und der Leistungsanspruch bleiben aufrechterhalten,
+solange die rentenbeziehende Person eine Übergangsleistung nach Artikel 32 IVG
 bezieht, auch wenn die dreijährige Frist nach Absatz 1 abgelaufen ist (Art. 26a
 Abs. 2 BVG).
+
 3 Während der Weiterversicherung und Aufrechterhaltung des Leistungsanspruchs
 
 wird die Invalidenrente entsprechend dem verminderten Invaliditätsgrad gekürzt,
@@ -1802,7 +1739,7 @@ jedoch nur so weit, wie die Kürzung durch ein Zusatzeinkommen der rentenbeziehe
 bestimmungen der Änderung vom 18. März 2011 des IVG herabgesetzt oder aufgehoben, so vermindert sich oder endet der Anspruch auf Invalidenleistungen auf den
 Zeitpunkt, ab dem der rentenbeziehenden Person eine herabgesetzte oder keine
 IV-Rente ausgerichtet wird.
-Art. 5358
+Art. 5357
 
 Befreiung von der Bezahlung der Sparbeiträge und der Risikoprämie
 
@@ -1827,7 +1764,7 @@ Anspruchs auf die Invalidenrente werden berücksichtigt.
 
 Teil des gemäss Absatz 2 gebildeten Altersguthabens, der durch das Erlöschen des
 Anspruchs auf die Invalidenrente wieder aktiv wird; bei Scheidung vorbehalten ist
-Artikel 99 Absatz 3 erster Satz.59
+Artikel 99 Absatz 3 erster Satz.58
 Art. 55
 
 Behandlung des Guthabens aus dem ZP-Konto (Art. 25) bei
@@ -1836,9 +1773,10 @@ Invalidität
 1 Bei Teilinvalidität kann die anspruchsberechtigte Person das geäufnete Guthaben
 
 aus dem ZP-Konto (Art. 25):
-
+57
 58
-59
+
+26
 
 Fassung gemäss Ziff. I des Beschlusses des PO ETH vom 24. März 2012, vom BR
 genehmigt am 15. März 2013 und in Kraft seit 1. Jan. 2013 (AS 2013 999).
@@ -1846,11 +1784,10 @@ Fassung gemäss Ziff. I des Beschlusses des PO ETH vom 1. Dez. 2016, genehmigt v
 ETH-Rat am 7. Dez. 2016 und vom BR genehmigt am 10. Mai 2017, in Kraft seit
 1. Jan. 2017 (AS 2017 3301).
 
-27
+Vorsorgewerks ETH-Bereich für die Professorinnen und
+Professoren der ETH. Vorsorgereglement
 
 172.220.142.2
-
-Bundesrat und Bundesverwaltung
 
 a.
 
@@ -1897,7 +1834,7 @@ Berechnung der Invalidenrente
 1 Die ganze Invalidenrente wird nach dem für das ordentliche AHV-Rentenalter
 
 geltenden Umwandlungssatz (Anhang 4) berechnet. Als Altersguthaben werden
-dabei, bei Scheidung unter Vorbehalt von Artikel 99 Absatz 3, angerechnet:60
+dabei, bei Scheidung unter Vorbehalt von Artikel 99 Absatz 3, angerechnet:59
 a.
 
 das Altersguthaben nach Artikel 36, das die versicherte Person bis zum Beginn des Anspruchs auf die Invalidenleistung erworben hat;
@@ -1918,19 +1855,17 @@ die versicherte Person das 64. Altersjahr vollendet hat.
 2 Das Alter für die Festlegung der Verzinsung entspricht bei der Hochrechnung
 
 (Projektion) gemäss Absatz 1 Buchstabe c der Differenz zwischen dem laufenden
-
-60
-
-28
+59
 
 Fassung gemäss Ziff. I des Beschlusses des PO ETH vom 1. Dez. 2016, genehmigt vom
 ETH-Rat am 7. Dez. 2016 und vom BR genehmigt am 10. Mai 2017, in Kraft seit
 1. Jan. 2017 (AS 2017 3301).
 
-Vorsorgereglement des Vorsorgewerks ETH-Bereich
-für die Professorinnen und Professoren der ETH
+27
 
 172.220.142.2
+
+Bundesrat und Bundesverwaltung
 
 Kalenderjahr und dem Geburtsjahr der versicherten Person. Artikel 36 Absätze 4
 und 5 wird angewendet.
@@ -1959,7 +1894,7 @@ den-Kinderrente für jedes Kind, das im Falle ihres Todes eine Waisenrente beans
 jährlich und unaufgefordert ein Ausbildungsnachweis zu erbringen. Ohne diesen
 Nachweis wird die Auszahlung der Invaliden-Kinderrente eingestellt.
 
-Art. 5961
+Art. 5960
 
 Höhe der Invaliden-Kinderrente
 
@@ -1975,29 +1910,29 @@ Anspruch
 1 Bezügerinnen und Bezüger einer Altersrente haben vom Beginn des Bezugs der
 
 Altersrente bis zum ordentlichen AHV-Alter Anspruch auf eine Überbrückungsrente.
+2 Die versicherte Person muss PUBLICA spätestens drei Monate vor dem Beginn
 
-61
+des Bezugs der Altersrente mitteilen, ob sie eine volle, eine halbe oder gar keine
+Überbrückungsrente beziehen will.
+60
+
+28
 
 Fassung gemäss Ziff. I des Beschlusses des PO ETH vom 1. Dez. 2016, genehmigt vom
 ETH-Rat am 7. Dez. 2016 und vom BR genehmigt am 10. Mai 2017, in Kraft seit
 1. Jan. 2017 (AS 2017 3301).
 
-29
+Vorsorgewerks ETH-Bereich für die Professorinnen und
+Professoren der ETH. Vorsorgereglement
 
 172.220.142.2
 
-Bundesrat und Bundesverwaltung
-
-2 Die versicherte Person muss PUBLICA spätestens drei Monate vor dem Beginn
-
-des Bezugs der Altersrente mitteilen, ob sie eine volle, eine halbe oder gar keine
-Überbrückungsrente beziehen will.
 3 Der Arbeitgeber und die versicherte Person müssen ihre in den arbeitsrechtlichen
 Vorschriften festgelegten Anteile an der Finanzierung der effektiv verlangten Überbrückungsrente bis spätestens zu deren Beginn an PUBLICA vergüten.
 4 Die versicherte Person teilt PUBLICA spätestens drei Monate vor dem Bezug der
 
 Überbrückungsrente mit, nach welchem der folgenden Berechnungsgrundsätze sie
-ihren Anteil finanzieren will:62
+ihren Anteil finanzieren will:61
 a.
 
 mit einer sofort beginnenden lebenslänglichen Kürzung der Altersrente, auf
@@ -2013,7 +1948,7 @@ mit einem Auskauf der Kürzung (Anhang 5, Tabelle 2).
 
 4bis Trifft die Mitteilung der versicherten Person weniger als drei Monate vor dem
 
-Bezug der Überbrückungsrente bei PUBLICA ein, so werden ihr die Verwaltungskosten gemäss Kostenreglement in Rechnung gestellt.63
+Bezug der Überbrückungsrente bei PUBLICA ein, so werden ihr die Verwaltungskosten gemäss Kostenreglement in Rechnung gestellt.62
 5 Stirbt die rentenbeziehende Person, die sich für die Finanzierung nach Absatz 4
 
 Buchstabe b entschieden hat, vor Erreichen des AHV-Alters, so werden die Hinterlassenenleistungen versicherungstechnisch gekürzt (Anhang 6, Ziffer II).
@@ -2039,29 +1974,30 @@ Anspruch
 1 Versicherte Personen haben bei Berufsinvalidität Anspruch auf Berufsinvaliden-
 
 leistung, wenn:
-a.
-62
-63
 
-30
+61
+62
+
+a.
 
 sie das 50. Altersjahr vollendet haben;
-Fassung gemäss Ziff. I des Beschlusses des PO ETH vom 24. März 2012, vom BR
-genehmigt am 15. März 2013 und in Kraft seit 1. Jan. 2013 (AS 2013 999).
-Eingefügt durch Ziff. I des Beschlusses des PO ETH vom 24. März 2012, vom BR
-genehmigt am 15. März 2013 und in Kraft seit 1. Jan. 2013 (AS 2013 999).
-
-Vorsorgereglement des Vorsorgewerks ETH-Bereich
-für die Professorinnen und Professoren der ETH
-
-172.220.142.2
 
 b.
 
 ein rechtskräftiger Entscheid der IV vorliegt, wonach kein Anspruch oder
 nur ein Teilanspruch auf eine Rente besteht; und
 
+Fassung gemäss Ziff. I des Beschlusses des PO ETH vom 24. März 2012, vom BR
+genehmigt am 15. März 2013 und in Kraft seit 1. Jan. 2013 (AS 2013 999).
+Eingefügt durch Ziff. I des Beschlusses des PO ETH vom 24. März 2012, vom BR
+genehmigt am 15. März 2013 und in Kraft seit 1. Jan. 2013 (AS 2013 999).
+
+29
+
+172.220.142.2
 c.
+
+Bundesrat und Bundesverwaltung
 
 Eingliederungsmassnahmen ohne Verschulden der versicherten Person erfolglos geblieben sind.
 
@@ -2111,16 +2047,17 @@ Artikel 47 Absatz 3 nicht mehr erfüllt sind. Artikel 47 Absatz 4 gilt auch für
 
 Beitrags- und Prämienbefreiung entsprechend dem Berufsinvaliditätsgrad (Art. 63
 Abs. 6) und betreffend die Äufnung des Altersguthabens der berufsinvaliden Person.
-31
-
-172.220.142.2
-
-Bundesrat und Bundesverwaltung
-
 10 Der Arbeitgeber überweist PUBLICA das notwendige Deckungskapital für die
 Finanzierung der Leistungen infolge Berufsinvalidität.
 
+30
+
+Vorsorgewerks ETH-Bereich für die Professorinnen und
+Professoren der ETH. Vorsorgereglement
+
 Art. 63
+
+172.220.142.2
 
 Art und Höhe der Berufsinvalidenleistung
 
@@ -2144,7 +2081,7 @@ PUBLICA den durchschnittlichen Beschäftigungsgrad.
 4 Die volle Kinderrente zur Berufsinvalidenleistung entspricht einem Sechstel der
 
 vollen Berufsinvalidenrente; bei Scheidung vorbehalten ist Artikel 99 Absatz 6
-erster Satz.64
+erster Satz.63
 5 Anspruch auf Berufsinvalidenleistung besteht im Umfang des Berufsinvaliditäts-
 
 grades.
@@ -2163,19 +2100,6 @@ Anspruch auf eine lebenslängliche Altersrente und eine vom Arbeitgeber finanzie
 Überbrückungsrente gemäss Artikel 61. Die Höhe der Altersrente richtet sich nach
 Artikel 63 Absatz 2. Für die Finanzierung der Altersrente und der Überbrückungsrente findet Artikel 62 Absatz 10 sinngemäss Anwendung.
 
-64
-
-32
-
-Fassung gemäss Ziff. I des Beschlusses des PO ETH vom 1. Dez. 2016, genehmigt vom
-ETH-Rat am 7. Dez. 2016 und vom BR genehmigt am 10. Mai 2017, in Kraft seit
-1. Jan. 2017 (AS 2017 3301).
-
-Vorsorgereglement des Vorsorgewerks ETH-Bereich
-für die Professorinnen und Professoren der ETH
-
-172.220.142.2
-
 8. Kapitel: Gemeinsame Bestimmungen zu den Leistungen
 Art. 65
 
@@ -2184,6 +2108,19 @@ Beschränkung der Ansprüche
 1 Ansprüche, die über dieses Reglement hinausgehen, insbesondere Ansprüche auf
 
 ungebundene Mittel des Vorsorgewerks ETH-Bereich oder von PUBLICA können
+
+63
+
+Fassung gemäss Ziff. I des Beschlusses des PO ETH vom 1. Dez. 2016, genehmigt vom
+ETH-Rat am 7. Dez. 2016 und vom BR genehmigt am 10. Mai 2017, in Kraft seit
+1. Jan. 2017 (AS 2017 3301).
+
+31
+
+172.220.142.2
+
+Bundesrat und Bundesverwaltung
+
 im Rahmen der Versicherung nach diesem Reglement nicht geltend gemacht werden. Die Bestimmungen über die Teilliquidation bleiben vorbehalten.
 2 Im Falle eines Austritts eines Teils der Destinatäre aus dem Vorsorgewerk ETH-
 
@@ -2234,18 +2171,20 @@ des Anspruchsbeginns Geltung hatten.
 2 Ändern sich die Leistungsvoraussetzungen nach der erstmaligen Zusprechung der
 
 Leistung, so werden die Leistungsansprüche gestützt auf die im Zeitpunkt der erneuten Beurteilung des Anspruchs geltenden Bestimmungen beurteilt.
-33
-
-172.220.142.2
 Art. 69
-
-Bundesrat und Bundesverwaltung
 
 Vorleistungspflicht von PUBLICA
 
 Wird PUBLICA vorleistungspflichtig, weil die für die Leistungserbringung zuständige Vorsorgeeinrichtung noch nicht feststeht und die berechtigte Person zuletzt bei
 PUBLICA versichert war (Art. 26 Abs. 4 BVG), so beschränkt sich der Anspruch
 auf die BVG-Mindestleistungen. Stellt sich später heraus, dass PUBLICA nicht
+32
+
+Vorsorgewerks ETH-Bereich für die Professorinnen und
+Professoren der ETH. Vorsorgereglement
+
+172.220.142.2
+
 leistungspflichtig ist, werden die vorgeleisteten Beträge bei der leistungspflichtigen
 Vorsorgeeinrichtung samt Zins zurückgefordert.
 Art. 70
@@ -2275,7 +2214,7 @@ nimmt PUBLICA die Berichtigung vor.
 2 Hat PUBLICA zu tiefe Rentenleistungen erbracht, so leistet sie die infolge Berich-
 
 tigung erforderliche Nachzahlung unverzüglich ohne Zins. Wird PUBLICA in
-Verzug gesetzt, so bezahlt sie Verzugszinsen nach Anhang 1.65
+Verzug gesetzt, so bezahlt sie Verzugszinsen nach Anhang 1.64
 Art. 72
 
 Rückerstattung von zu Unrecht bezogenen Leistungen
@@ -2296,19 +2235,18 @@ Verjährung
 Verjährung von Rückforderungsansprüchen richtet sich nach Artikel 35a
 
 BVG.
-65
 
-34
+64
 
 Fassung gemäss Ziff. I des Beschlusses des PO ETH vom 24. März 2012, vom BR
 genehmigt am 15. März 2013 und in Kraft seit 1. Jan. 2013 (AS 2013 999).
 
-Vorsorgereglement des Vorsorgewerks ETH-Bereich
-für die Professorinnen und Professoren der ETH
-
-Art. 74
+33
 
 172.220.142.2
+Art. 74
+
+Bundesrat und Bundesverwaltung
 
 Lebensbescheinigung
 
@@ -2336,113 +2274,41 @@ hat oder sich einer Eingliederungsmassnahme der IV widersetzt.
 2 In Härtefällen kann die Kürzung der Leistungen ganz oder teilweise unterbleiben.
 
 Die Kassenkommission regelt die Einzelheiten in einem Härtefallreglement.
-Art. 77
+Art. 7765
 
 Überentschädigung
 
-1 Die
+1 Für die Überentschädigungsberechnung sind die Artikel 34a BVG sowie 24, 24a
 
-Hinterlassenen- und Invalidenleistungen von PUBLICA werden gekürzt,
-soweit sie zusammen mit anderen anrechenbaren Einkünften gleicher Art und
-Zweckbestimmung 100 Prozent des mutmasslich entgangenen Verdienstes übersteigen.66
+und 25 BVV 2 anwendbar. Abweichend von Artikel 34a Absatz 1 BVG dürfen die
+Hinterlassenen-, Invaliden- und Berufsinvalidenleistungen von PUBLICA zusammen mit anderen Leistungen gleicher Art und Zweckbestimmung sowie weiteren
+anrechenbaren Einkünften 100 Prozent des mutmasslich entgangenen Verdienstes
+nicht übersteigen.
+2 Die Hinterlassenenleistungen von PUBLICA und die zusätzlichen anrechenbaren
 
-1bis Wird infolge Scheidung eine Invalidenrente geteilt, so wird der Rentenanteil, der
-dem berechtigten Ehegatten oder der berechtigten Ehegattin zugesprochen wurde,
-bei der Berechnung einer allfälligen Kürzung der Leistungen von PUBLICA weiterhin angerechnet.67
-2 Als anrechenbare Einkünfte im Sinne von Absatz 1 gelten:
+Einkünfte der Hinterlassenen nach Artikel 24 BVV 2 werden gesamthaft berücksichtigt. Einmalige Kapitalabfindungen werden in versicherungstechnisch gleichwertige
+Renten umgewandelt. Die Kürzung wird proportional auf die einzelnen Renten
+angerechnet.
+3 Der infolge Überentschädigung nicht ausbezahlte Teil der Leistungen verfällt dem
 
-66
+Vorsorgewerk ETH-Bereich.
 
-67
+65
 
-a.
+34
 
-Leistungen der AHV und IV;
+Fassung gemäss Ziff. I des Beschlusses des PO ETH vom 30. Nov. 2017, genehmigt vom
+ETH-Rat am 13./14. Dez. 2017 und vom BR am 25. April 2018, in Kraft seit 1. Mai 2018
+(AS 2018 2485).
 
-b.
-
-Leistungen der MV;
-
-Fassung gemäss Ziff. I der Beschlüsse des PO ETH vom 31. März/10. Mai 2011, genehmigt vom ETH-Rat am 6./7. Juli 2011 und vom BR genehmigt am 19. Okt. 2011, in Kraft
-seit 1. Juli 2012 (AS 2012 2119).
-Eingefügt durch Ziff. I des Beschlusses des PO ETH vom 1. Dez. 2016, genehmigt vom
-ETH-Rat am 7. Dez. 2016 und vom BR genehmigt am 10. Mai 2017, in Kraft seit
-1. Jan. 2017 (AS 2017 3301).
-
-35
+Vorsorgewerks ETH-Bereich für die Professorinnen und
+Professoren der ETH. Vorsorgereglement
 
 172.220.142.2
 
-Bundesrat und Bundesverwaltung
+4 In Härtefällen kann PUBLICA ganz oder teilweise auf die Kürzung von Leistun-
 
-c.
-
-Leistungen der UV;
-
-d.
-
-Leistungen von in- und ausländischen Sozialversicherungen;
-
-e.
-
-Leistungen aus beruflicher Vorsorge;
-
-f.
-
-Leistungen von privaten Versicherungen, an deren Kosten der Arbeitgeber
-mindestens zur Hälfte beigetragen hat;
-
-g.68 weiterhin erzielte oder zumutbarerweise noch erzielbare Erwerbs- oder Ersatzeinkommen von Bezügerinnen und Bezügern von Invalidenleistungen,
-mit Ausnahme des Zusatzeinkommens, das während der Teilnahme an Massnahmen zur Wiedereingliederung nach Artikel 8a IVG erzielt wird.
-3 Nach Erreichen des AHV-Alters gelten auch Altersleistungen in- und ausländi-
-
-scher Sozialversicherungen und Vorsorgeeinrichtungen als anrechenbare Einkünfte.
-PUBLICA kürzt ihre Leistungen, soweit sie zusammen mit anderen anrechenbaren
-Einkünften 100 Prozent des Betrages übersteigen, der bei einer Überentschädigungsberechnung unmittelbar vor dem Erreichen des AHV-Alters als mutmasslich
-entgangener Verdienst zu betrachten war. Die teuerungsbedingte Anpassung dieses
-Betrages zwischen dem Erreichen des AHV-Alters und dem Berechnungszeitpunkt
-richtet sich sinngemäss nach der Verordnung vom 16. September 198769 über die
-Anpassung der laufenden Hinterlassenen- und Invalidenrenten an die Preisentwicklung.70
-4 Leistungen aus privaten Versicherungen, für welche die versicherte Person die
-
-Prämien selber bezahlt hat, Hilflosenentschädigungen, Abfindungen, Genugtuungssummen und ähnliche Leistungen werden nicht als anrechenbare Einkünfte angerechnet.
-5 Die Hinterlassenenleistungen von PUBLICA und die zusätzlichen anrechenbaren
-
-Einkünfte der Hinterlassenen nach Absatz 2 oder 3 werden gesamthaft berücksichtigt. Allfällige einmalige Kapitalabfindungen werden in versicherungstechnisch
-gleichwertige Renten umgewandelt. Die Kürzung wird proportional auf die einzelnen Renten angerechnet.71
-6 Der infolge Überentschädigung nicht ausbezahlte Teil der versicherten Leistungen
-
-verfällt dem Vorsorgewerk ETH-Bereich.
-7 Kürzt oder verweigert die UV, die MV oder die AHV/IV die Leistungen infolge
-
-grobfahrlässigem oder vorsätzlichem Verhalten der versicherten Person, so werden
-für die Festsetzung der Leistungen von PUBLICA die ungekürzten Leistungen nach
-UVG, MVG oder AHVG/IVG berücksichtigt.
-
-68
-69
-70
-
-71
-
-36
-
-Fassung gemäss Ziff. I des Beschlusses des PO ETH vom 24. März 2012, vom BR
-genehmigt am 15. März 2013 und in Kraft seit 1. Jan. 2013 (AS 2013 999).
-SR 831.426.3
-Fassung gemäss Ziff. I der Beschlüsse des PO ETH vom 31. März/10. Mai 2011, genehmigt vom ETH-Rat am 6./7. Juli 2011 und vom BR genehmigt am 19. Okt. 2011, in Kraft
-seit 1. Juli 2012 (AS 2012 2119).
-Fassung gemäss Ziff. I der Beschlüsse des PO ETH vom 31. März/10. Mai 2011, genehmigt vom ETH-Rat am 6./7. Juli 2011 und vom BR genehmigt am 19. Okt. 2011, in Kraft
-seit 1. Juli 2012 (AS 2012 2119).
-
-Vorsorgereglement des Vorsorgewerks ETH-Bereich
-für die Professorinnen und Professoren der ETH
-
-172.220.142.2
-
-8 In Härtefällen kann die Kürzung von Leistungen von PUBLICA ganz oder teil-
-
-weise unterbleiben. Die Kassenkommission regelt die Einzelheiten in einem Härtefallreglement.
+gen verzichten. Die Kassenkommission regelt die Einzelheiten in einem Härtefallreglement.
 Art. 78
 
 Ansprüche gegenüber haftpflichtigen Dritten
@@ -2492,7 +2358,7 @@ Form der Erhaltung des Vorsorgeschutzes
 verhältnis an, so wird ihre Austrittsleistung an die Vorsorgeeinrichtung ihres neuen
 Arbeitgebers überwiesen.
 
-37
+35
 
 172.220.142.2
 
@@ -2561,10 +2427,10 @@ schen Union, nach Island oder nach Norwegen und untersteht sie in diesem Staat
 weiterhin der obligatorischen Versicherung für das Alter und gegen die Risiken Tod
 und Invalidität, so kann sie die Barauszahlung im Umfang des bis zum Austritt aus
 PUBLICA erworbenen Altersguthabens nach Artikel 15 BVG nicht verlangen.
-38
+36
 
-Vorsorgereglement des Vorsorgewerks ETH-Bereich
-für die Professorinnen und Professoren der ETH
+Vorsorgewerks ETH-Bereich für die Professorinnen und
+Professoren der ETH. Vorsorgereglement
 
 172.220.142.2
 
@@ -2583,7 +2449,7 @@ gesetzliche Auszahlungsbeschränkungen vorbehalten.
 Art. 84
 
 Anspruch bei ganzer oder teilweiser Beendigung des
-Arbeitsverhältnisses nach Vollendung des 60. Altersjahres72
+Arbeitsverhältnisses nach Vollendung des 60. Altersjahres66
 
 1 Wird das Arbeitsverhältnis einer versicherten Person nach Vollendung des 60. und
 
@@ -2595,7 +2461,7 @@ a.
 der Überweisung der Austrittsleistung an die Vorsorgeeinrichtung des neuen
 Arbeitgebers; oder
 
-abis.73 der Überweisung der Austrittsleitung an eine Freizügigkeitseinrichtung,
+abis.67 der Überweisung der Austrittsleitung an eine Freizügigkeitseinrichtung,
 wenn sie als arbeitslos gemeldet ist oder eine selbständige Erwerbstätigkeit
 aufnimmt; oder
 b.
@@ -2605,13 +2471,13 @@ dem Bezug der Altersleistungen.
 2 Versicherte Personen, die das 65. Altersjahr vollendet haben, können die Überwei-
 
 sung der Austrittsleistung nach Absatz 1 Buchstabe a nur verlangen, wenn sie nach
-dem Reglement der Vorsorgeeinrichtung des neuen Arbeitgebers in die Versicherung aufgenommen werden und ihre Vorsorge nach Artikel 33b BVG weiterführen.74
+dem Reglement der Vorsorgeeinrichtung des neuen Arbeitgebers in die Versicherung aufgenommen werden und ihre Vorsorge nach Artikel 33b BVG weiterführen.68
 
-72
+66
 
-73
+67
 
-74
+68
 
 Fassung gemäss Ziff. I der Beschlüsse des PO ETH vom 31. März/10. Mai 2011, genehmigt vom ETH-Rat am 6./7. Juli 2011 und vom BR genehmigt am 19. Okt. 2011, in Kraft
 seit 1. Juli 2012 (AS 2012 2119).
@@ -2620,10 +2486,10 @@ seit 1. Juli 2012 (AS 2012 2119).
 Fassung gemäss Ziff. I der Beschlüsse des PO ETH vom 31. März/10. Mai 2011, genehmigt vom ETH-Rat am 6./7. Juli 2011 und vom BR genehmigt am 19. Okt. 2011, in Kraft
 seit 1. Juli 2012 (AS 2012 2119).
 
-39
+37
 
 172.220.142.2
-Art. 84a75
+Art. 84a69
 
 Bundesrat und Bundesverwaltung
 
@@ -2654,8 +2520,8 @@ mindestens Anspruch auf die Austrittsleistung nach Artikel 17 FZG beziehungsweis
 2 Der Mindestbetrag nach Artikel 17 FZG setzt sich unter Abzug von Vorbezügen
 
 für Wohneigentum, von den aus der Pfandverwertung des Vorsorgeguthabens erzielten Erlösen und von Auszahlungen infolge Scheidung zusammen aus der Summe
-der:76
-a.77 von der versicherten Person eingebrachten Austrittsleistungen und geleisteten Einkäufe, beides samt Zinsen;
+der:70
+a.71 von der versicherten Person eingebrachten Austrittsleistungen und geleisteten Einkäufe, beides samt Zinsen;
 b.
 
 während der Beitragsdauer von der versicherten Person geleisteten Sparbeiträge (Art. 24 und 25) mit Zins, erhöht um einen Zuschlag von 4 Prozent pro
@@ -2666,18 +2532,17 @@ c.
 allfälligen vom Arbeitgeber geleisteten Einkäufen nach Artikel 87 samt
 Zins.
 
-2bis Hat die versicherte Person einen Teil der Einkaufssumme noch nicht beglichen,
-so wird die noch ausstehende Einkaufssumme von der Austrittsleistung nach Absatz 1 abgezogen.78
+2bis …72
 
-75
+69
 
-76
+70
 
-77
+71
 
-78
+72
 
-40
+38
 
 Eingefügt durch Beilage des Beschlusses des PO ETH vom 25. Nov. 2013, genehmigt
 vom ETH-Rat am 26. Sept. 2013, vom BR genehmigt am 8. Okt. 2014 und in Kraft seit
@@ -2686,25 +2551,28 @@ Fassung gemäss Ziff. I der Beschlüsse des PO ETH vom 31. März/10. Mai 2011, g
 seit 1. Juli 2012 (AS 2012 2119).
 Fassung gemäss Ziff. I der Beschlüsse des PO ETH vom 31. März/10. Mai 2011, genehmigt vom ETH-Rat am 6./7. Juli 2011 und vom BR genehmigt am 19. Okt. 2011, in Kraft
 seit 1. Juli 2012 (AS 2012 2119).
-Eingefügt durch Ziff. I der Beschlüsse des PO ETH vom 31. März/10. Mai 2011, genehmigt vom ETH-Rat am 6./7. Juli 2011 und vom BR genehmigt am 19. Okt. 2011, in Kraft
-seit 1. Juli 2012 (AS 2012 2119).
+Eingefügt durch Ziff. I der Beschlüsse des PO ETH vom 31. März/10. Mai 2011,
+genehmigt vom ETH-Rat am 6./7. Juli 2011 und vom BR genehmigt am 19. Okt. 2011
+(AS 2012 2119). Aufgehoben durch Ziff. I des Beschlusses des PO ETH vom 30. Nov.
+2017, genehmigt vom ETH-Rat am 13./14. Dez. 2017 und vom BR am 25. April 2018,
+mit Wirkung seit 1. Mai 2018 (AS 2018 2485).
 
-Vorsorgereglement des Vorsorgewerks ETH-Bereich
-für die Professorinnen und Professoren der ETH
+Vorsorgewerks ETH-Bereich für die Professorinnen und
+Professoren der ETH. Vorsorgereglement
 
 172.220.142.2
 
 3 Der Zinssatz für die Verzinsung nach Absatz 2 richtet sich nach dem FZG. Wäh-
 
-rend der Dauer einer Unterdeckung kann er auf den Zinssatz mit dem die Altersguthaben verzinst werden, herabgesetzt werden.79
+rend der Dauer einer Unterdeckung kann er auf den Zinssatz mit dem die Altersguthaben verzinst werden, herabgesetzt werden.73
 4 Die allenfalls zur Behebung einer Unterdeckung erhobenen Beiträge (Art. 34)
 
-werden nicht angerechnet (Art. 17 Abs. 2 Bst. f FZG).80
+werden nicht angerechnet (Art. 17 Abs. 2 Bst. f FZG).74
 5 Für Sparbeiträge, die die versicherte Person bei unbezahltem Urlaub nach Arti-
 
 kel 18a oder bei der Weiterführung der Altersvorsorge nach Artikel 18c geleistet
 hat, wird kein Zuschlag von 4 Prozent pro Altersjahr ab dem 20. Altersjahr nach
-Absatz 2 Buchstabe b berechnet (Art. 17 Abs. 6 FZG).81
+Absatz 2 Buchstabe b berechnet (Art. 17 Abs. 6 FZG).75
 Art. 86
 
 Berichtigung von Austrittsleistungen
@@ -2729,13 +2597,13 @@ Informationen im Freizügigkeitsfall
 Die versicherte Person und die neue Vorsorgeeinrichtung beziehungsweise die Freizügigkeitseinrichtung oder die Stiftung Auffangeinrichtung erhalten von PUBLICA
 im Freizügigkeitsfall folgende Informationen:
 
-79
+73
 
-80
+74
 
-81
+75
 
-82
+76
 
 a.
 
@@ -2749,7 +2617,7 @@ c.
 
 die Höhe des Altersguthabens gemäss Artikel 15 BVG;
 
-d.82
+d.76
 
 Informationen betreffend Vorbezüge für die Wohneigentumsförderung gemäss den Artikeln 91–97;
 
@@ -2763,7 +2631,7 @@ Fassung gemäss Ziff. I des Beschlusses des PO ETH vom 1. Dez. 2016, genehmigt v
 ETH-Rat am 7. Dez. 2016 und vom BR genehmigt am 10. Mai 2017, in Kraft seit
 1. Jan. 2017 (AS 2017 3301).
 
-41
+39
 
 172.220.142.2
 e.
@@ -2772,13 +2640,13 @@ Bundesrat und Bundesverwaltung
 
 Informationen betreffend die Verpfändung des Anspruchs auf Vorsorgeleistungen gemäss den Artikeln 91 und 94;
 
-f.83 gegebenenfalls die Höhe des Altersguthabens bei Vollendung des 50. Altersjahres;
+f.77 gegebenenfalls die Höhe des Altersguthabens bei Vollendung des 50. Altersjahres;
 g.
 
 gegebenenfalls die Höhe des Altersguthabens bei Heirat beziehungsweise
 am 1. Januar 1995;
 
-h.84 Informationen betreffend Beträge, die nach Artikel 99 Absatz 1 infolge
+h.78 Informationen betreffend Beträge, die nach Artikel 99 Absatz 1 infolge
 Scheidung übertragen worden sind.
 Art. 89
 
@@ -2816,11 +2684,11 @@ Betrag bis zur Höhe ihrer Austrittsleistung verpfänden.
 Vorbezug und Verpfändung zur Finanzierung von Wohneigentum kann
 PUBLICA Verwaltungsgebühren erheben. Diese werden im Kostenreglement festgehalten und der versicherten Personen auf Verlangen vorgängig mitgeteilt.
 
-83
+77
 
-84
+78
 
-42
+40
 
 Fassung gemäss Ziff. I des Beschlusses des PO ETH vom 1. Dez. 2016, genehmigt vom
 ETH-Rat am 7. Dez. 2016 und vom BR genehmigt am 10. Mai 2017, in Kraft seit
@@ -2829,8 +2697,8 @@ Fassung gemäss Ziff. I des Beschlusses des PO ETH vom 1. Dez. 2016, genehmigt v
 ETH-Rat am 7. Dez. 2016 und vom BR genehmigt am 10. Mai 2017, in Kraft seit
 1. Jan. 2017 (AS 2017 3301).
 
-Vorsorgereglement des Vorsorgewerks ETH-Bereich
-für die Professorinnen und Professoren der ETH
+Vorsorgewerks ETH-Bereich für die Professorinnen und
+Professoren der ETH. Vorsorgereglement
 
 Art. 92
 
@@ -2849,7 +2717,7 @@ von ähnlichen Beteiligungen.
 
 gemacht werden. Hat die versicherte Person vor der Aufnahme bei PUBLICA bei
 einer anderen Vorsorgeeinrichtung einen Vorbezug getätigt, so sind die seither
-vergangenen Jahre anzurechnen.85
+vergangenen Jahre anzurechnen.79
 4 Die versicherte Person darf bis zum 50. Altersjahr einen Betrag bis zur Höhe der
 
 Austrittsleistung beziehen.
@@ -2892,18 +2760,18 @@ beim Tod der versicherten Person keine Vorsorgeleistung fällig wird.
 
 2 Der vorbezogene Betrag kann zurückbezahlt werden bis:
 
-85
+79
 
 Fassung gemäss Ziff. I der Beschlüsse des PO ETH vom 31. März/10. Mai 2011, genehmigt vom ETH-Rat am 6./7. Juli 2011 und vom BR genehmigt am 19. Okt. 2011, in Kraft
 seit 1. Juli 2012 (AS 2012 2119).
 
-43
+41
 
 172.220.142.2
 
 Bundesrat und Bundesverwaltung
 
-a.86 zur Vollendung des 62. Altersjahres;
+a.80 zur Vollendung des 62. Altersjahres;
 b.
 
 zum Eintritt eines anderen Vorsorgefalles; oder
@@ -2912,13 +2780,12 @@ c.
 
 zur Barauszahlung der Austrittsleistung.
 
-3 Bezahlt
+3 Bezahlt die versicherte Person den Vorbezug zurück, so wird der entsprechende
 
-die versicherte Person den Vorbezug zurück, wird der entsprechende
 Betrag valutagerecht dem Altersguthaben nach Artikel 36 Absatz 2 Buchstabe e
-gutgeschrieben. Der Mindestbetrag für die Rückzahlung beträgt 20 000 Franken. Ist
+gutgeschrieben. Der Mindestbetrag für die Rückzahlung beträgt 10 000 Franken. Ist
 der ausstehende Vorbezug kleiner als der Mindestbetrag, so ist die Rückzahlung in
-einem einzigen Betrag zu leisten.
+einem einzigen Betrag zu leisten.81
 Art. 94
 
 Verpfändung
@@ -2963,16 +2830,20 @@ machen, so hat sie PUBLICA die Vertragsdokumente über Erwerb, Erstellung von
 Wohneigentum oder Amortisation von Hypothekardarlehen, das Reglement beziehungsweise den Miet- oder Darlehensvertrag beim Erwerb von Anteilscheinen mit
 dem Wohnbauträger und die entsprechenden Urkunden bei ähnlichen Beteiligungen
 einzureichen.
+80
 
-86
+81
 
-44
+42
 
 Fassung gemäss Ziff. I der Beschlüsse des PO ETH vom 31. März/10. Mai 2011, genehmigt vom ETH-Rat am 6./7. Juli 2011 und vom BR genehmigt am 19. Okt. 2011, in Kraft
 seit 1. Juli 2012 (AS 2012 2119).
+Fassung gemäss Ziff. I des Beschlusses des PO ETH vom 30. Nov. 2017, genehmigt vom
+ETH-Rat am 13./14. Dez. 2017 und vom BR am 25. April 2018, in Kraft seit 1. Mai 2018
+(AS 2018 2485).
 
-Vorsorgereglement des Vorsorgewerks ETH-Bereich
-für die Professorinnen und Professoren der ETH
+Vorsorgewerks ETH-Bereich für die Professorinnen und
+Professoren der ETH. Vorsorgereglement
 
 Art. 96
 
@@ -2994,13 +2865,13 @@ pfändeten Vorsorgeguthabens.
 möglich oder zumutbar, so erstellt PUBLICA eine Prioritätenordnung, die der Aufsichtsbehörde zur Kenntnis zu bringen ist.
 Art. 97
 
-Vorsorgerechtliche Auswirkungen87
+Vorsorgerechtliche Auswirkungen82
 
-1 Bei Auszahlung eines Vorbezuges oder Verwertung eines Pfandes werden das
+1 Bei der Auszahlung eines Vorbezuges oder Verwertung eines Pfandes werden ein
 
-Altersguthaben und das allfällige Guthaben aus dem ZP-Konto um den betreffenden
-Betrag reduziert und die versicherten Leistungen entsprechend herabgesetzt. Das
-Altersguthaben nach BVG wird ebenfalls im selben Verhältnis gekürzt.
+Guthaben aus dem ZP-Konto und, soweit erforderlich, das Altersguthaben um den
+betreffenden Betrag reduziert und die versicherten Leistungen entsprechend herabgesetzt. Das Altersguthaben nach BVG wird im selben Verhältnis wie die Summe
+aus dem Altersguthaben und einem Guthaben aus dem ZP-Konto herabgesetzt.83
 2 Um eine Einbusse des Vorsorgeschutzes durch eine Leistungskürzung bei Tod
 
 oder Invalidität zu vermeiden, informiert PUBLICA die versicherte Person über die
@@ -3008,38 +2879,38 @@ Möglichkeiten einer Risikoversicherung bei einer Privatversicherung.
 3 Bezahlt die versicherte Person den Vorbezug oder die Auszahlung wegen einer
 
 Pfandverwertung zurück, so wird der entsprechende Betrag valutagerecht entsprechend der Herabsetzung nach Absatz 1 gutgeschrieben. Das Altersguthaben nach
-BVG wird im selben Verhältnis wie bei der Herabsetzung nach Absatz 1 erhöht.88
+BVG wird im selben Verhältnis wie bei der Herabsetzung nach Absatz 1 erhöht.84
+
+82
+
+83
+
+84
+
+Fassung gemäss Ziff. I des Beschlusses des PO ETH vom 1. Dez. 2016, genehmigt vom
+ETH-Rat am 7. Dez. 2016 und vom BR genehmigt am 10. Mai 2017, in Kraft seit
+1. Jan. 2017 (AS 2017 3301).
+Fassung gemäss Ziff. I des Beschlusses des PO ETH vom 30. Nov. 2017, genehmigt vom
+ETH-Rat am 13./14. Dez. 2017 und vom BR am 25. April 2018, in Kraft seit 1. Mai 2018
+(AS 2018 2485).
+Eingefügt durch Ziff. I des Beschlusses des PO ETH vom 1. Dez. 2016, genehmigt vom
+ETH-Rat am 7. Dez. 2016 und vom BR genehmigt am 10. Mai 2017, in Kraft seit
+1. Jan. 2017 (AS 2017 3301).
+
+43
+
+172.220.142.2
+
+Bundesrat und Bundesverwaltung
 
 11. Kapitel: Scheidung
-Art. 9889
+Art. 9885
 
 Vorsorgeausgleich
 
 Für den Vorsorgeausgleich bei Scheidung gelten die entsprechenden Bestimmungen
 des ZGB, der ZPO, des BVG und des FZG samt Ausführungsbestimmungen.
-
-87
-
-88
-
-89
-
-Fassung gemäss Ziff. I des Beschlusses des PO ETH vom 1. Dez. 2016, genehmigt vom
-ETH-Rat am 7. Dez. 2016 und vom BR genehmigt am 10. Mai 2017, in Kraft seit
-1. Jan. 2017 (AS 2017 3301).
-Eingefügt durch Ziff. I des Beschlusses des PO ETH vom 1. Dez. 2016, genehmigt vom
-ETH-Rat am 7. Dez. 2016 und vom BR genehmigt am 10. Mai 2017, in Kraft seit
-1. Jan. 2017 (AS 2017 3301).
-Fassung gemäss Ziff. I des Beschlusses des PO ETH vom 1. Dez. 2016, genehmigt vom
-ETH-Rat am 7. Dez. 2016 und vom BR genehmigt am 10. Mai 2017, in Kraft seit
-1. Jan. 2017 (AS 2017 3301).
-
-45
-
-172.220.142.2
-Art. 9990
-
-Bundesrat und Bundesverwaltung
+Art. 9986
 
 Vorsorgerechtliche Auswirkungen
 
@@ -3051,8 +2922,8 @@ nach BVG und dem Altersguthaben nach diesem Reglement gutgeschrieben.
 2 Ein zulasten einer versicherten Person infolge Scheidung übertragener Anteil der
 
 Austrittsleistung wird von einem Guthaben aus dem ZP-Konto und, soweit erforderlich, vom Altersguthaben abgezogen. Das Altersguthaben nach BVG wird im selben
-Verhältnis wie das Altersguthaben nach diesem Reglement herabgesetzt. Die versicherte Person kann sich im Rahmen der übertragenen Austrittsleistung wieder einkaufen; bei einem Wiedereinkauf wird das Altersguthaben nach BVG im selben
-Verhältnis wie bei der Herabsetzung erhöht. Artikel 32 Absatz 4 ist anwendbar.
+Verhältnis wie die Summe aus dem Altersguthaben und einem Guthaben aus dem
+ZP-Konto herabgesetzt. Die versicherte Person kann sich im Rahmen der übertragenen Austrittsleistung wieder einkaufen; bei einem Wiedereinkauf wird das Altersguthaben nach BVG im selben Verhältnis wie bei der Herabsetzung erhöht. Artikel 32 Absatz 4 ist anwendbar.87
 3 Wird infolge Scheidung ein Anteil der Austrittsleistung einer invaliden versicherten Person zugunsten des berechtigten Ehegatten oder der berechtigten Ehegattin
 übertragen, so führt dies zu einer Reduktion der Austrittsleistung. Diese berechnet
 sich nach Artikel 54 Absatz 3. Die Kürzung der Invalidenrente der verpflichteten
@@ -3066,6 +2937,30 @@ Altersrente beziehungsweise wird von der versicherten Invalidenrente nach Artike
 löst keinen Anspruch der berechtigten Person auf weitere Leistungen von PUBLICA
 aus. Spätestens vor der ersten jährlichen Rentenübertragung an die Vorsorge- oder
 Freizügigkeitseinrichtung der berechtigten Person kann diese mit PUBLICA vereinbaren, dass der Rentenanteil in Kapitalform überwiesen wird.
+
+85
+
+86
+
+87
+
+44
+
+Fassung gemäss Ziff. I des Beschlusses des PO ETH vom 1. Dez. 2016, genehmigt vom
+ETH-Rat am 7. Dez. 2016 und vom BR genehmigt am 10. Mai 2017, in Kraft seit
+1. Jan. 2017 (AS 2017 3301).
+Fassung gemäss Ziff. I des Beschlusses des PO ETH vom 1. Dez. 2016, genehmigt vom
+ETH-Rat am 7. Dez. 2016 und vom BR genehmigt am 10. Mai 2017, in Kraft seit
+1. Jan. 2017 (AS 2017 3301).
+Fassung gemäss Ziff. I des Beschlusses des PO ETH vom 30. Nov. 2017, genehmigt vom
+ETH-Rat am 13./14. Dez. 2017 und vom BR am 25. April 2018, in Kraft seit 1. Mai 2018
+(AS 2018 2485).
+
+Vorsorgewerks ETH-Bereich für die Professorinnen und
+Professoren der ETH. Vorsorgereglement
+
+172.220.142.2
+
 5 Tritt
 
 während des Scheidungsverfahrens der Vorsorgefall Alter ein, so nimmt
@@ -3075,19 +2970,6 @@ PUBLICA eine Kürzung der Leistungen nach Artikel 19g FZV vor.
 
 te zur Berufsinvalidenleistung, der im Zeitpunkt der Einleitung des Scheidungsverfahrens besteht, wird vom Vorsorgeausgleich nicht berührt. Wurde eine Kinderrente
 nicht berührt, so wird die Waisenrente auf den gleichen Grundlagen berechnet.
-
-90
-
-46
-
-Fassung gemäss Ziff. I des Beschlusses des PO ETH vom 1. Dez. 2016, genehmigt vom
-ETH-Rat am 7. Dez. 2016 und vom BR genehmigt am 10. Mai 2017, in Kraft seit
-1. Jan. 2017 (AS 2017 3301).
-
-Vorsorgereglement des Vorsorgewerks ETH-Bereich
-für die Professorinnen und Professoren der ETH
-
-172.220.142.2
 
 12. Kapitel: Rechtspflege
 Art. 100
@@ -3104,14 +2986,14 @@ beim Bundesgericht angefochten werden (Art. 86 Abs. 1 Bst. d BGG).
 
 13. Kapitel: Schlussbestimmungen
 1. Abschnitt: Übergangsbestimmungen
-Art. 10191
+Art. 10188
 Art. 102
 
 Versicherungsleistungen nach bisherigem Recht
 
 1 Alle
 
-unter bisherigem Recht entstandenen Renten, festen Zuschläge, Überbrückungsrenten und IV-Ersatzrenten werden betragsmässig überführt.92
+unter bisherigem Recht entstandenen Renten, festen Zuschläge, Überbrückungsrenten und IV-Ersatzrenten werden betragsmässig überführt.89
 
 2 Die Kürzung der Altersrente infolge Bezugs einer nach bisherigem Recht aus-
 
@@ -3120,14 +3002,25 @@ gerichteten Überbrückungsrente richtet sich nach bisherigem Recht (Anhang 7).
 
 unter bisherigem Recht entstandene Renten, die nach Absatz 1 überführt
 worden sind, gilt das vorliegende Reglement in Bezug auf:
-
-91
-
-92
-
 a.
 
+88
+
+89
+
 die Anpassung der Renten an die Preisentwicklung (Art. 75);
+
+Aufgehoben durch Ziff. I des Beschlusses des PO ETH vom 1. Dez. 2016, genehmigt
+vom ETH-Rat am 7. Dez. 2016 und vom BR genehmigt am 10. Mai 2017, mit Wirkung
+seit 1. Jan. 2017 (AS 2017 3301).
+Fassung gemäss Ziff. I der Beschlüsse des PO ETH vom 31. März/10. Mai 2011, genehmigt vom ETH-Rat am 6./7. Juli 2011 und vom BR genehmigt am 19. Okt. 2011, in Kraft
+seit 1. Juli 2012 (AS 2012 2119).
+
+45
+
+172.220.142.2
+
+Bundesrat und Bundesverwaltung
 
 b.
 
@@ -3148,26 +3041,13 @@ e.
 
 die Überentschädigungsberechnung (Art. 77):
 1. beim Tod der rentenbeziehenden Person,
-Aufgehoben durch Ziff. I des Beschlusses des PO ETH vom 1. Dez. 2016, genehmigt
-vom ETH-Rat am 7. Dez. 2016 und vom BR genehmigt am 10. Mai 2017, mit Wirkung
-seit 1. Jan. 2017 (AS 2017 3301).
-Fassung gemäss Ziff. I der Beschlüsse des PO ETH vom 31. März/10. Mai 2011, genehmigt vom ETH-Rat am 6./7. Juli 2011 und vom BR genehmigt am 19. Okt. 2011, in Kraft
-seit 1. Juli 2012 (AS 2012 2119).
-
-47
-
-172.220.142.2
-2.
-3.
+2. wenn die rentenbeziehende Person das ordentliche AHV-Alter erreicht,
+oder
+3. bei der Neuberechnung des Leistungsanspruchs durch die MV, UV oder
+eine andere Sozialversicherung.90
 
 Art. 103
 
-Bundesrat und Bundesverwaltung
-
-wenn die rentenbeziehende Person das ordentliche AHV-Alter erreicht,
-oder
-bei der Neuberechnung des Leistungsanspruchs durch die MV, UV oder
-eine andere Sozialversicherung.93
 Fester Zuschlag, Überbrückungsrente und IV-Ersatzrente nach
 bisherigem Recht
 
@@ -3202,37 +3082,28 @@ entsprechend dem noch bestehenden Berufsinvaliditätsgrad Anspruch auf eine
 IV-Ersatzrente nach diesem Reglement. Dasselbe gilt, wenn die Person keinen
 Anspruch auf einen festen Zuschlag hatte und der Anspruch auf eine IV-Rente
 erstmals und mit Wirkung nach dem Inkrafttreten dieses Reglements herabgesetzt
-wird.94
-3 Wird der Berufsinvaliditätsgrad infolge eines Entscheides der IV oder des ärztli-
+wird.91
 
-chen Dienstes95 mit Wirkung nach dem Inkrafttreten dieses Reglements herabgesetzt, so wird die Höhe der unter bisherigem Recht entstandenen IV-Ersatzrente
-entsprechend der Herabsetzung des Berufsinvaliditätsgrades gekürzt.96
+90
 
-93
+91
 
-94
-
-95
-
-96
-
-48
+46
 
 Fassung gemäss Ziff. I der Beschlüsse des PO ETH vom 31. März/10. Mai 2011, genehmigt vom ETH-Rat am 6./7. Juli 2011 und vom BR genehmigt am 19. Okt. 2011, in Kraft
 seit 1. Juli 2012 (AS 2012 2119).
 Fassung gemäss Ziff. I der Beschlüsse des PO ETH vom 31. März/10. Mai 2011, genehmigt vom ETH-Rat am 6./7. Juli 2011 und vom BR genehmigt am 19. Okt. 2011, in Kraft
 seit 1. Juli 2012 (AS 2012 2119).
-Ausdruck gemäss Ziff. I des Beschlusses des PO ETH vom 1. Dez. 2016, genehmigt vom
-ETH-Rat am 7. Dez. 2016 und vom BR genehmigt am 10. Mai 2017, in Kraft seit
-1. Jan. 2017 (AS 2017 3301). Diese Änd. wurde im ganzen Erlass berücksichtigt.
-Fassung gemäss Ziff. I der Beschlüsse des PO ETH vom 31. März/10. Mai 2011, genehmigt vom ETH-Rat am 6./7. Juli 2011 und vom BR genehmigt am 19. Okt. 2011, in Kraft
-seit 1. Juli 2012 (AS 2012 2119).
 
-Vorsorgereglement des Vorsorgewerks ETH-Bereich
-für die Professorinnen und Professoren der ETH
+Vorsorgewerks ETH-Bereich für die Professorinnen und
+Professoren der ETH. Vorsorgereglement
 
 172.220.142.2
 
+3 Wird der Berufsinvaliditätsgrad infolge eines Entscheides der IV oder des ärztli-
+
+chen Dienstes92 mit Wirkung nach dem Inkrafttreten dieses Reglements herabgesetzt, so wird die Höhe der unter bisherigem Recht entstandenen IV-Ersatzrente
+entsprechend der Herabsetzung des Berufsinvaliditätsgrades gekürzt.93
 4 Der Anspruch auf die IV-Ersatzrente nach bisherigem Recht erlischt beim Tod,
 
 spätestens aber bei Erreichen des ordentlichen AHV-Alters der rentenbeziehenden
@@ -3256,11 +3127,11 @@ und den Umfang (Art. 62 und 56) des Rentenanspruchs. Ebenfalls Anwendung
 findet es in Bezug auf den Beginn (Art. 62 und 52) und die Berechnung (Art. 63
 und 57) des aus einer Erhöhung des Invaliditäts- oder Berufsinvaliditätsgrades
 resultierenden Leistungsanspruchs, sofern diese Erhöhung nach dem Inkrafttreten
-dieses Reglements Wirkung entfaltet.97
+dieses Reglements Wirkung entfaltet.94
 4 Für die Invaliden- oder Berufsinvalidenrenten gemäss den Absätzen 1 und 2 findet
 
 dieses Reglement Anwendung in Bezug auf das Ende des Rentenanspruchs (Art. 62
-Abs. 6 und 52a).98
+Abs. 6 und 52a).95
 5 Wird
 
 der Anspruch auf eine Invaliden- oder Berufsinvalidenrente gemäss den
@@ -3269,9 +3140,35 @@ Wirkung nach dem Inkrafttreten dieses Reglements herabgesetzt, so wird der Betra
 der Rente entsprechend der Herabsetzung des Anspruchs gekürzt. Wenn die IV mit
 Wirkung nach dem Inkrafttreten dieses Reglements erstmals eine Rente zuspricht
 oder erstmals den Rentenanspruch ändert, so bleibt der Betrag der Invalidenrente,
-auf die der Anspruch vor dem 1. Juni 2003 entstanden ist, unverändert.99
+auf die der Anspruch vor dem 1. Juni 2003 entstanden ist, unverändert.96
 
-Art. 105100
+92
+
+93
+
+94
+
+95
+96
+
+Ausdruck gemäss Ziff. I des Beschlusses des PO ETH vom 1. Dez. 2016, genehmigt vom
+ETH-Rat am 7. Dez. 2016 und vom BR genehmigt am 10. Mai 2017, in Kraft seit
+1. Jan. 2017 (AS 2017 3301). Diese Änd. wurde im ganzen Erlass berücksichtigt.
+Fassung gemäss Ziff. I der Beschlüsse des PO ETH vom 31. März/10. Mai 2011, genehmigt vom ETH-Rat am 6./7. Juli 2011 und vom BR genehmigt am 19. Okt. 2011, in Kraft
+seit 1. Juli 2012 (AS 2012 2119).
+Fassung gemäss Ziff. I der Beschlüsse des PO ETH vom 31. März/10. Mai 2011, genehmigt vom ETH-Rat am 6./7. Juli 2011 und vom BR genehmigt am 19. Okt. 2011, in Kraft
+seit 1. Juli 2012 (AS 2012 2119).
+Fassung gemäss Ziff. I des Beschlusses des PO ETH vom 24. März 2012, vom BR
+genehmigt am 15. März 2013 und in Kraft seit 1. Jan. 2013 (AS 2013 999).
+Fassung gemäss Ziff. I der Beschlüsse des PO ETH vom 31. März/10. Mai 2011, genehmigt vom ETH-Rat am 6./7. Juli 2011 und vom BR genehmigt am 19. Okt. 2011, in Kraft
+seit 1. Juli 2012 (AS 2012 2119).
+
+47
+
+172.220.142.2
+Art. 10597
+
+Bundesrat und Bundesverwaltung
 
 Wiedereingliederung von Bezügerinnen und Bezügern
 einer überführten Invalidenrente
@@ -3279,25 +3176,6 @@ einer überführten Invalidenrente
 Wird eine Person, die eine vor dem 1. Juni 2003 entstandene Invalidenrente oder
 eine vor dem 1. Juli 2008 entstandene PUBLICA-Berufsinvalidenrente oder
 PUBLICA-Invalidenrente (Art. 104 Abs. 1 oder 2) bezieht, mit Wirkung nach dem
-97
-
-Fassung gemäss Ziff. I der Beschlüsse des PO ETH vom 31. März/10. Mai 2011, genehmigt vom ETH-Rat am 6./7. Juli 2011 und vom BR genehmigt am 19. Okt. 2011, in Kraft
-seit 1. Juli 2012 (AS 2012 2119).
-98
-Fassung gemäss Ziff. I des Beschlusses des PO ETH vom 24. März 2012, vom BR
-genehmigt am 15. März 2013 und in Kraft seit 1. Jan. 2013 (AS 2013 999).
-99
-Fassung gemäss Ziff. I der Beschlüsse des PO ETH vom 31. März/10. Mai 2011, genehmigt vom ETH-Rat am 6./7. Juli 2011 und vom BR genehmigt am 19. Okt. 2011, in Kraft
-seit 1. Juli 2012 (AS 2012 2119).
-100 Fassung gemäss Ziff. I der Beschlüsse des PO ETH vom 31. März/10. Mai 2011, genehmigt vom ETH-Rat am 6./7. Juli 2011 und vom BR genehmigt am 19. Okt. 2011, in Kraft
-seit 1. Juli 2012 (AS 2012 2119).
-
-49
-
-172.220.142.2
-
-Bundesrat und Bundesverwaltung
-
 Inkrafttreten dieses Reglements wiedereingegliedert, so wird auf den Vortag des
 Inkrafttretens dieses Reglements eine Austrittsleistung nach Artikel 46 PKBV 1
 beziehungsweise Artikel 27 Absatz 3 PKBV 2 berechnet. Dieser Betrag wird in dem
@@ -3307,13 +3185,13 @@ Abs. 3).
 Art. 106
 
 Wiederbeschäftigung von Bezügerinnen und Bezüger
-einer überführten Altersrente101
+einer überführten Altersrente98
 
 1 Wird eine Person, welche eine Altersrente gestützt auf das bis am 30. Juni 2008
 gültig gewesene Recht bezieht, wieder im ETH-Bereich (ETH-Rat, ETHZ, EPFL,
 PSI, WSL, EMPA, EAWAG) beschäftigt, und erfüllt sie die Voraussetzungen für
 die Versicherung bei PUBLICA, so wird sie erneut bei PUBLICA versichert. In
-diesem Fall hört ihr Rentenanspruch im Umfang des versicherten Verdienstes auf.102
+diesem Fall hört ihr Rentenanspruch im Umfang des versicherten Verdienstes auf.99
 2 Das im Zeitpunkt der Wiederanstellung noch vorhandene Deckungskapital wird
 
 nach versicherungstechnischen Grundsätzen als Eintrittsleistung gutgeschrieben.
@@ -3337,6 +3215,26 @@ kel 106 Absatz 3 nicht berücksichtigt und verfällt.
 
 Vorbezügen für die Wohneigentumsförderung oder Einlagen infolge Scheidung
 beeinflussen den Garantieanspruch nicht.
+97
+
+98
+
+99
+
+48
+
+Fassung gemäss Ziff. I der Beschlüsse des PO ETH vom 31. März/10. Mai 2011, genehmigt vom ETH-Rat am 6./7. Juli 2011 und vom BR genehmigt am 19. Okt. 2011, in Kraft
+seit 1. Juli 2012 (AS 2012 2119).
+Fassung gemäss Ziff. I der Beschlüsse des PO ETH vom 31. März/10. Mai 2011, genehmigt vom ETH-Rat am 6./7. Juli 2011 und vom BR genehmigt am 19. Okt. 2011, in Kraft
+seit 1. Juli 2012 (AS 2012 2119).
+Fassung gemäss Ziff. I der Beschlüsse des PO ETH vom 31. März/10. Mai 2011, genehmigt vom ETH-Rat am 6./7. Juli 2011 und vom BR genehmigt am 19. Okt. 2011, in Kraft
+seit 1. Juli 2012 (AS 2012 2119).
+
+Vorsorgewerks ETH-Bereich für die Professorinnen und
+Professoren der ETH. Vorsorgereglement
+
+172.220.142.2
+
 4 Nach dem Inkrafttreten dieses Reglements getätigte Vorbezüge für Wohneigentum,
 
 Erlöse aus der Verwertung verpfändeter Vorsorgeguthaben und Auszahlungen
@@ -3345,24 +3243,10 @@ infolge Scheidung führen zu einer versicherungstechnischen Kürzung des Garanti
 
 reduziert und erfolgt vor dem Rücktritt eine vollständige Rückerstattung oder ein
 vollständiger Wiedereinkauf, so lebt der ursprüngliche Garantieanspruch wieder
-101
-
-Fassung gemäss Ziff. I der Beschlüsse des PO ETH vom 31. März/10. Mai 2011, genehmigt vom ETH-Rat am 6./7. Juli 2011 und vom BR genehmigt am 19. Okt. 2011, in Kraft
-seit 1. Juli 2012 (AS 2012 2119).
-102 Fassung gemäss Ziff. I der Beschlüsse des PO ETH vom 31. März/10. Mai 2011, genehmigt vom ETH-Rat am 6./7. Juli 2011 und vom BR genehmigt am 19. Okt. 2011, in Kraft
-seit 1. Juli 2012 (AS 2012 2119).
-
-50
-
-Vorsorgereglement des Vorsorgewerks ETH-Bereich
-für die Professorinnen und Professoren der ETH
-
-172.220.142.2
-
 auf. Ansonsten erfolgt eine versicherungstechnische Kürzung des ursprünglichen
 Garantieanspruchs im Umfang der nicht erfolgten Rückerstattung oder des nicht
 erfolgten Wiedereinkaufs.
-Art. 107a103
+Art. 107a100
 
 Übergangsbestimmung zu den Änderungen vom 31. März und
 10. Mai 2011
@@ -3378,7 +3262,7 @@ Kürzung der nach dem Inkrafttreten der Änderungen vom 31. März und
 10. Mai 2011 entstandenen Hinterlassenenrenten richtet sich sinngemäss nach Artikel 102 Absatz 3 Buchstabe b, sofern eine Person, die eine zwischen dem 1. Juli
 2008 und dem Inkrafttreten dieser Änderungen entstandene Altersrente bezieht, vor
 Erreichen des AHV-Alters stirbt.
-Art. 107b104
+Art. 107b101
 
 Übergangsbestimmung zur Änderung vom 25. November 2013
 
@@ -3392,7 +3276,21 @@ sich sinngemäss nach Artikel 102 Absatz 2.
 entstandenen Hinterlassenenrenten richtet sich sinngemäss nach Artikel 102 Absatz 3 Buchstabe b, sofern eine Person, die eine zwischen dem 1. Juli 2012 und dem
 Inkrafttreten dieser Änderung entstandene Altersrente bezieht, vor Erreichen des
 AHV-Alters stirbt.
-Art. 107c105
+
+100
+
+Fassung gemäss Ziff. I der Beschlüsse des PO ETH vom 31. März/10. Mai 2011, genehmigt vom ETH-Rat am 6./7. Juli 2011 und vom BR genehmigt am 19. Okt. 2011, in Kraft
+seit 1. Juli 2012 (AS 2012 2119).
+101 Eingefügt durch Beilage des Beschlusses des PO ETH vom 25. Nov. 2013, genehmigt
+vom ETH-Rat am 26. Sept. 2013, vom BR genehmigt am 8. Okt. 2014 und in Kraft seit
+1. Jan. 2015 (AS 2014 3429).
+
+49
+
+172.220.142.2
+Art. 107c102
+
+Bundesrat und Bundesverwaltung
 
 Übergangsbestimmungen zur Änderung vom 1. Dezember 2016
 
@@ -3402,24 +3300,7 @@ vom 1. Dezember 2016 infolge Scheidung eine Rente oder eine Kapitalabfindung
 für eine lebenslängliche Rente zugesprochen wurde, haben Anspruch auf Hinterlassenenleistungen nach bisherigem Recht.
 2 Nach Inkrafttreten dieser Änderung infolge Scheidung zugunsten der versicherten
 
-Person übertragene Anteile der Austrittsleistung oder als lebenslange Rente bezie103
-
-Fassung gemäss Ziff. I der Beschlüsse des PO ETH vom 31. März/10. Mai 2011, genehmigt vom ETH-Rat am 6./7. Juli 2011 und vom BR genehmigt am 19. Okt. 2011, in Kraft
-seit 1. Juli 2012 (AS 2012 2119).
-104 Eingefügt durch Beilage des Beschlusses des PO ETH vom 25. Nov. 2013, genehmigt
-vom ETH-Rat am 26. Sept. 2013, vom BR genehmigt am 8. Okt. 2014 und in Kraft seit
-1. Jan. 2015 (AS 2014 3429).
-105 Eingefügt durch Ziff. I des Beschlusses des PO ETH vom 1. Dez. 2016, genehmigt vom
-ETH-Rat am 7. Dez. 2016 und vom BR genehmigt am 10. Mai 2017, in Kraft seit
-1. Jan. 2017 (AS 2017 3301).
-
-51
-
-172.220.142.2
-
-Bundesrat und Bundesverwaltung
-
-hungsweise in Kapitalform übertragene Rentenanteile beeinflussen den Garantieanspruch nach Artikel 107 nicht.
+Person übertragene Anteile der Austrittsleistung oder als lebenslange Rente beziehungsweise in Kapitalform übertragene Rentenanteile beeinflussen den Garantieanspruch nach Artikel 107 nicht.
 3 Nach Inkrafttreten dieser Änderung infolge Scheidung zugunsten des berechtigten
 
 Ehegatten oder der berechtigten Ehegattin übertragene Anteile der Austrittsleistung
@@ -3427,7 +3308,9 @@ führen zu einer versicherungstechnischen Kürzung des Garantieanspruchs nach
 Artikel 107.
 4 Für die vor dem 1. Juli 2008 entstandenen Renten, die nach Artikel 102 Absatz 1
 
-betragsmässig überführt worden sind, gilt in Bezug auf die Reduktion der Austrittsleistung und der Leistungen infolge Scheidung Artikel 99 Absätze 3 bis 5.
+betragsmässig überführt worden sind, gilt in Bezug auf die Reduktion der Austrittsleistung und der Leistungen infolge Scheidung Artikel 99 Absätze 3–5. Die Kürzung
+dieser Renten wird mit den im Zeitpunkt der Rechtskraft des Scheidungsurteils
+geltenden technischen Grundlagen berechnet.103
 
 2. Abschnitt: Inkrafttreten
 Art. 108
@@ -3437,18 +3320,27 @@ Art. 108
 dar. Sie bedürfen zu ihrer Gültigkeit der Zustimmung der Vertragspartner des Anschlussvertrags und des paritätischen Organs sowie der Genehmigung durch den
 Bundesrat.
 
-52
+102
 
-Vorsorgereglement des Vorsorgewerks ETH-Bereich
-für die Professorinnen und Professoren der ETH
+Eingefügt durch Ziff. I des Beschlusses des PO ETH vom 1. Dez. 2016, genehmigt vom
+ETH-Rat am 7. Dez. 2016 und vom BR genehmigt am 10. Mai 2017, in Kraft seit
+1. Jan. 2017 (AS 2017 3301).
+103 Fassung gemäss Ziff. I des Beschlusses des PO ETH vom 30. Nov. 2017, genehmigt vom
+ETH-Rat am 13./14. Dez. 2017 und vom BR am 25. April 2018, in Kraft seit 1. Mai 2018
+(AS 2018 2485).
+
+50
+
+Vorsorgewerks ETH-Bereich für die Professorinnen und
+Professoren der ETH. Vorsorgereglement
 
 172.220.142.2
 
-Anhang 1106
+Anhang 1104
 (Art. 8)
 
 Zinsen
-Stand 2017107
+Stand 2017105
 
 Art. 24 und 36
 
@@ -3470,13 +3362,6 @@ Urlaub
 
 1,00 %
 
-Art. 32c Abs. 3
-Bst. b
-
-Zins auf der Restschuld
-
-2,00 %
-
 Art. 71
 
 Verzugszins bei Nachzahlungen von Leistungen
@@ -3485,7 +3370,7 @@ Verzugszins bei Nachzahlungen von Leistungen
 
 Art. 72
 
-Zins bei Rückerstattung,
+Zins bei Rückerstattung
 Verzugszins bei Rückerstattung
 
 1,00 %
@@ -3529,41 +3414,36 @@ Zins bei Rücküberweisung der Austrittsleistung
 
 Der BVG-Mindestzins im Jahr 2017 beträgt: 1,00 %.
 
-106
+104
 
-Fassung gemäss Ziff. II Abs. 1 des Beschlusses des PO ETH vom 1. Dez. 2016, genehmigt vom ETH-Rat am 7. Dez. 2016 und vom BR genehmigt am 10. Mai 2017, in Kraft
-seit 1. Jan. 2017 (AS 2017 3301).
-107 Die aktuellen Zinssätze sind auf der Homepage von PUBLICA abrufbar.
+Fassung gemäss Ziff. II Abs. 2 des Beschlusses des PO ETH vom 30. Nov. 2017, genehmigt vom ETH-Rat am 13./14. Dez. 2017 und vom BR am 25. April 2018, in Kraft seit 1.
+Mai 2018 (AS 2018 2485).
+105 Die aktuellen Zinssätze sind auf der Homepage von PUBLICA abrufbar.
 
-53
+51
 
 172.220.142.2
 
 Bundesrat und Bundesverwaltung
 
-Anhang 1a108
-(Art. 32c Abs. 3 Bst. c)
+Anhang 1a106
 
-Risikoprämie
-Die Risikoprämie zur Schuldentilgung im Invaliditäts- oder Todesfall beträgt
-2 Prozent (Stand 2015).
+106
 
-108
-
-54
+52
 
 Eingefügt durch Ziff. II Abs. 3 der Beschlüsse des PO ETH vom 31. März/10. Mai 2011,
 genehmigt vom ETH-Rat am 6./7. Juli 2011 und vom BR genehmigt am 19. Okt. 2011
-(AS 2012 2119). Fassung gemäss Beilage des Beschlusses des PO ETH vom
-25. Nov. 2013, genehmigt vom ETH-Rat am 26. Sept. 2013, vom BR genehmigt am
-8. Okt. 2014 und in Kraft seit 1. Jan. 2015 (AS 2014 3429).
+(AS 2012 2119). Aufgehoben durch Ziff. II ABs. 1 des Beschlusses des PO ETH vom
+30. Nov. 2017, genehmigt vom ETH-Rat am 13./14. Dez. 2017 und vom BR am 25. April
+2018, mit Wirkung seit 1. Mai 2018 (AS 2018 2485).
 
 172.220.142.2
 
-Vorsorgereglement des Vorsorgewerks ETH-Bereich
-für die Professorinnen und Professoren der ETH
+Vorsorgewerks ETH-Bereich für die Professorinnen und
+Professoren der ETH. Vorsorgereglement
 
-Anhang 2109
+Anhang 2107
 (Art. 27 Abs. 2)
 
 Sparbeitrag (Art. 24) und Risikoprämie (Art. 26)
@@ -3629,7 +3509,7 @@ des Arbeitgebers
 
 23,70
 
-109
+107
 
 zuzüglich
 Risikoprämie
@@ -3641,13 +3521,13 @@ Fassung gemäss Beilage des Beschlusses des PO ETH vom 25. Nov. 2013, genehmigt
 vom ETH-Rat am 26. Sept. 2013, vom BR genehmigt am 8. Okt. 2014 und in Kraft seit
 1. Jan. 2015 (AS 2014 3429).
 
-55
+53
 
 172.220.142.2
 
 Bundesrat und Bundesverwaltung
 
-Anhang 3110
+Anhang 3108
 (Art. 32)
 
 Tabelle Einkauf
@@ -3708,6 +3588,11 @@ Alter max. AGH
 61
 62
 63
+64
+
+108
+
+54
 
 15.60%
 31.20%
@@ -3751,11 +3636,7 @@ Alter max. AGH
 1095.96%
 1154.93%
 1215.08%
-
-64 1276.43%
-110
-
-56
+1276.43%
 
 22
 23
@@ -3799,6 +3680,7 @@ Alter max. AGH
 61
 62
 63
+64
 
 16.60%
 33.20%
@@ -3842,8 +3724,7 @@ Alter max. AGH
 1142.76%
 1203.67%
 1265.79%
-
-64 1329.16%
+1329.16%
 
 22
 23
@@ -3887,6 +3768,7 @@ Alter max. AGH
 61
 62
 63
+64
 
 17.60%
 35.20%
@@ -3930,15 +3812,14 @@ Alter max. AGH
 1189.57%
 1252.41%
 1316.51%
-
-64 1381.89%
+1381.89%
 
 Fassung gemäss Beilage des Beschlusses des PO ETH vom 25. Nov. 2013, genehmigt
 vom ETH-Rat am 26. Sept. 2013, vom BR genehmigt am 8. Okt. 2014 und in Kraft seit
 1. Jan. 2015 (AS 2014 3429).
 
-Vorsorgereglement des Vorsorgewerks ETH-Bereich
-für die Professorinnen und Professoren der ETH
+Vorsorgewerks ETH-Bereich für die Professorinnen und
+Professoren der ETH. Vorsorgereglement
 
 Kader_2 (kein ZP)
 
@@ -3955,13 +3836,15 @@ Alter max. AGH
 Alter max. AGH
 (in % vV)
 
-65 1339.01%
+65
 
-65 1393.79%
+1339.01% 65
+
+1393.79% 65
 
 172.220.142.2
 
-65 1448.57%
+1448.57%
 
 Beispiel:
 Mann, geboren am 15. Mai 1955, versicherter Verdienst = Fr. 200 000.–, ohne ZP-Konto:
@@ -3969,13 +3852,13 @@ Datum der Berechnung: 31. Dezember 2015
 erworbenes Altersguthaben Fr. 650 000.–  BVG Alter = 60  Satz = 1038,15 %
  max. Einkauf = 1038,15 % × 200 000 – 650 000 = Fr. 1 426 300.–.
 
-57
+55
 
 172.220.142.2
 
 Bundesrat und Bundesverwaltung
 
-Anhang 4111
+Anhang 4109
 (Art. 39, 46 und 57)
 
 Umwandlungssätze
@@ -4017,9 +3900,9 @@ Frauen*
 
 * Art. 41a Abs. 2 BPG
 
-111
+109
 
-58
+56
 
 Fassung gemäss Beilage des Beschlusses des PO ETH vom 25. Nov. 2013, genehmigt
 vom ETH-Rat am 26. Sept. 2013, vom BR genehmigt am 8. Okt. 2014 und in Kraft seit
@@ -4027,16 +3910,17 @@ vom ETH-Rat am 26. Sept. 2013, vom BR genehmigt am 8. Okt. 2014 und in Kraft sei
 
 172.220.142.2
 
-Vorsorgereglement des Vorsorgewerks ETH-Bereich
-für die Professorinnen und Professoren der ETH
+Vorsorgewerks ETH-Bereich für die Professorinnen und
+Professoren der ETH. Vorsorgereglement
 
-Anhang 5112
+Anhang 5110
 (Art. 60 Abs. 4 Bst. a und c)
 
 Überbrückungsrente
 Kürzung der monatlichen Altersrente beim Bezug der Überbrückungsrente
 (ÜR) und Auskauf der Rentenkürzung – sofort beginnende lebenslängliche
 Kürzung
+
 Tabelle 1:
 Sofort beginnende lebenslängliche Kürzung der Altersrente
 (Art. 60 Abs. 4 Bst. a)
@@ -4046,6 +3930,7 @@ Alter bei
 Bezugsbeginn
 
 Monat
+
 60
 61
 62
@@ -4107,6 +3992,20 @@ Monat
 31.30
 0.00
 
+Alter bei
+Bezugsbeginn
+
+Monat
+
+110
+
+60
+61
+62
+63
+64
+65
+
 6
 
 7
@@ -4161,25 +4060,11 @@ Monat
 4.45
 0.00
 
-Alter bei
-Bezugsbeginn
-
-Monat
-
-112
-
-60
-61
-62
-63
-64
-65
-
 Fassung gemäss Beilage des Beschlusses des PO ETH vom 25. Nov. 2013, genehmigt
 vom ETH-Rat am 26. Sept. 2013, vom BR genehmigt am 8. Okt. 2014 und in Kraft seit
 1. Jan. 2015 (AS 2014 3429).
 
-59
+57
 
 172.220.142.2
 
@@ -4191,6 +4076,7 @@ Alter bei
 Bezugsbeginn
 
 Monat
+
 60
 61
 62
@@ -4245,6 +4131,17 @@ Monat
 32.40
 0.00
 
+Alter bei
+Bezugsbeginn
+
+Monat
+
+60
+61
+62
+63
+64
+
 6
 
 7
@@ -4293,16 +4190,6 @@ Monat
 4.65
 0.00
 
-Alter bei
-Bezugsbeginn
-
-Monat
-60
-61
-62
-63
-64
-
 Erklärung:
 1. Die Beträge in den Tabellen entsprechen der Rentenkürzung pro 1000 Franken
 bezogener Überbrückungsrente, wenn die Bezügerin oder der Bezüger die Überbrückungsrente voll selbst finanziert.
@@ -4316,7 +4203,7 @@ finanziert 50 Prozent der gesamten Kosten.
 Berechnung:
 Betrag gemäss Tabelle 1a oder b × Anteil des Arbeitnehmers × (ÜR pro Monat/1000) = lebenslängliche Kürzung der Altersrente pro Monat.
 
-60
+58
 
 a.
 
@@ -4328,8 +4215,8 @@ b.
 AHV-Alter 64:
 197.35 × 0.5 × 2.32 = Fr. 228.95
 
-Vorsorgereglement des Vorsorgewerks ETH-Bereich
-für die Professorinnen und Professoren der ETH
+Vorsorgewerks ETH-Bereich für die Professorinnen und
+Professoren der ETH. Vorsorgereglement
 
 172.220.142.2
 
@@ -4381,13 +4268,13 @@ b.
 AHV-Alter 64:
 19.099 × 228.95 × 12 = Fr. 52 472.60
 
-61
+59
 
 172.220.142.2
 
 Bundesrat und Bundesverwaltung
 
-Anhang 6113
+Anhang 6111
 
 Überbrückungsrente
 Kürzung der monatlichen Altersrente beim Bezug der Überbrückungsrente
@@ -4403,6 +4290,7 @@ Alter bei
 Bezugsbeginn
 
 Monat
+
 60
 61
 62
@@ -4469,9 +4357,9 @@ Bezugsbeginn
 
 Monat
 
-113
+111
 
-62
+60
 
 60
 61
@@ -4540,8 +4428,8 @@ vom ETH-Rat am 26. Sept. 2013, vom BR genehmigt am 8. Okt. 2014 und in Kraft sei
 
 172.220.142.2
 
-Vorsorgereglement des Vorsorgewerks ETH-Bereich
-für die Professorinnen und Professoren der ETH
+Vorsorgewerks ETH-Bereich für die Professorinnen und
+Professoren der ETH. Vorsorgereglement
 
 b) AHV-Alter 64
 
@@ -4702,8 +4590,7 @@ a.
 
 AHV-Alter 65:
 304.70 × 0.5 × 2.32 = Fr. 353.45
-
-63
+61
 
 172.220.142.2
 b.
@@ -4714,9 +4601,8 @@ AHV-Alter 64:
 246.95 × 0.5 × 2.32 = Fr. 286.45
 
 II. Kürzung der Hinterlassenenrenten (Art. 60 Abs. 5)
-Reduktion der aufgeschobenen Kürzung pro Jahr (für die
-Differenz zwischen dem ordentlichen AHV-Rentenalter
-und dem Alter bei Tod)
+Reduktion der aufgeschobenen Kürzung pro Jahr (für
+die Differenz zwischen dem ordentlichen AHVRentenalter und dem Alter bei Tod)
 Alter bei Rentenbeginn
 60
 61
@@ -4751,14 +4637,14 @@ Fr. 3787.45.
 B. Berechnung/Kürzung der Waisenrente:
 Die Waisenrente beträgt einen Sechstel der gekürzten Altersrente, also Fr. 946.85.
 
-64
+62
 
 172.220.142.2
 
-Vorsorgereglement des Vorsorgewerks ETH-Bereich
-für die Professorinnen und Professoren der ETH
+Vorsorgewerks ETH-Bereich für die Professorinnen und
+Professoren der ETH. Vorsorgereglement
 
-Anhang 7114
+Anhang 7112
 (Art. 102 Abs. 2, 107a Abs. 1 und 107b Abs. 1)
 
 Überbrückungsrente
@@ -4891,7 +4777,7 @@ Bezugsbeginn
 
 Monat
 
-114
+112
 
 60
 61
@@ -4904,7 +4790,7 @@ Fassung gemäss Beilage des Beschlusses des PO ETH vom 25. Nov. 2013, genehmigt
 vom ETH-Rat am 26. Sept. 2013, vom BR genehmigt am 8. Okt. 2014 und in Kraft seit
 1. Jan. 2015 (AS 2014 3429).
 
-65
+63
 
 172.220.142.2
 
@@ -5048,7 +4934,7 @@ Berechnung:
 Faktor gemäss Tabellen a und b × (ÜR pro Monat/1000) = lebenslängliche Kürzung
 der Altersrente pro Monat.
 
-66
+64
 
 a.
 
@@ -5060,8 +4946,8 @@ b.
 
 172.220.142.2
 
-Vorsorgereglement des Vorsorgewerks ETH-Bereich
-für die Professorinnen und Professoren der ETH
+Vorsorgewerks ETH-Bereich für die Professorinnen und
+Professoren der ETH. Vorsorgereglement
 
 II. Bei Erreichen des AHV-Alters beginnende lebenslängliche Kürzung
 der zwischen dem 1. Juli 2008 und dem 30. Juni 2012 entstandenen
@@ -5135,6 +5021,17 @@ Monat
 39.10
 0.00
 
+Alter bei
+Bezugsbeginn
+
+Monat
+60
+61
+62
+63
+64
+65
+
 6
 
 7
@@ -5189,29 +5086,12 @@ Monat
 5.60
 0.00
 
-Alter bei
-Bezugsbeginn
-
-Monat
-60
-61
-62
-63
-64
-65
-
-67
-
-172.220.142.2
-
-Bundesrat und Bundesverwaltung
-
 b) AHV-Alter 64
-Monat
 
 Alter bei
 Bezugsbeginn
 
+Monat
 60
 61
 62
@@ -5265,6 +5145,12 @@ Bezugsbeginn
 105.35
 38.15
 0.00
+
+65
+
+172.220.142.2
+
+Bundesrat und Bundesverwaltung
 
 Monat
 
@@ -5340,15 +5226,8 @@ Betrag gemäss Tabelle a oder b × Anteil des Arbeitnehmers × (ÜR pro Monat/10
 = lebenslängliche Kürzung der Altersrente pro Monat.
 a.
 
-68
-
 AHV-Alter 65:
 368.20 × 0.5 × 2.21 = Fr. 406.85
-
-172.220.142.2
-
-Vorsorgereglement des Vorsorgewerks ETH-Bereich
-für die Professorinnen und Professoren der ETH
 
 b.
 
@@ -5362,6 +5241,13 @@ monatlichen Altersrente wegen bezogener Überbrückungsrente
 (Art. 107b Abs. 1)
 Tabelle:
 a) AHV-Alter 65
+
+66
+
+172.220.142.2
+
+Vorsorgewerks ETH-Bereich für die Professorinnen und
+Professoren der ETH. Vorsorgereglement
 
 Alter bei
 Bezugsbeginn
@@ -5493,18 +5379,12 @@ Monat
 64
 65
 
-69
-
-172.220.142.2
-
-Bundesrat und Bundesverwaltung
-
 b) AHV-Alter 64
-Monat
 
 Alter bei
 Bezugsbeginn
 
+Monat
 60
 61
 62
@@ -5558,6 +5438,12 @@ Bezugsbeginn
 103.05
 37.40
 0.00
+
+67
+
+172.220.142.2
+
+Bundesrat und Bundesverwaltung
 
 Monat
 
@@ -5632,7 +5518,7 @@ Berechnung:
 Betrag gemäss Tabelle a oder b × Anteil des Arbeitnehmers × (ÜR pro Monat/1000)
 = lebenslängliche Kürzung der Altersrente pro Monat.
 
-70
+68
 
 a.
 
@@ -5644,30 +5530,27 @@ b.
 AHV-Alter 64:
 271.95 × 0.5 × 2.32 = Fr. 315.45
 
-Vorsorgereglement des Vorsorgewerks ETH-Bereich
-für die Professorinnen und Professoren der ETH
+Vorsorgewerks ETH-Bereich für die Professorinnen und
+Professoren der ETH. Vorsorgereglement
 
 172.220.142.2
 
-Anhang 8115
+Anhang 8113
 (Art. 5)
 
 Glossar und Abkürzungsverzeichnis
-Barwert
-(Art. 49)
+Barwert (Art. 49)
 
-Auf den Zeitpunkt des Todes der versicherten Person berechnetes
-notwendiges Kapital für die Ausrichtung der Waisenrente.
+Auf den Zeitpunkt des Todes der versicherten Person berechnetes notwendiges Kapital für die Ausrichtung der Waisenrente.
 
 Rente
 
 Jahresrente
 
-versicherte
-Person
+versicherte Person
 
-aktive versicherte Person, d.h. Person, bei der der Vorsorgefall Alter,
-Tod oder Invalidität noch nicht eingetreten ist.
+aktive versicherte Person, d.h. Person, bei der der Vorsorgefall
+Alter, Tod oder Invalidität noch nicht eingetreten ist.
 
 AHV
 
@@ -5698,8 +5581,7 @@ EVK-Statuten Verordnung vom 2. März 1987 über die Eidgenössische Versicherung
 FZG
 
 Bundesgesetz vom 17. Dezember 1993 über die Freizügigkeit in der
-beruflichen Alters-, Hinterlassenen- und Invalidenvorsorge
-(Freizügigkeitsgesetz), SR 831.42
+beruflichen Alters-, Hinterlassenen- und Invalidenvorsorge (Freizügigkeitsgesetz), SR 831.42
 
 FZV
 
@@ -5719,11 +5601,7 @@ MV
 
 Militärversicherung
 
-PartG
-
-Bundesgesetz vom 18. Juni 2004 über die eingetragene Partnerschaft
-
-115
+113
 
 Fassung gemäss Ziff. II Abs. 2 der Beschlüsse des PO ETH vom 31. März/10. Mai 2011,
 genehmigt vom ETH-Rat am 6./7. Juli 2011 und vom BR genehmigt am 19. Okt. 2011
@@ -5731,15 +5609,17 @@ genehmigt vom ETH-Rat am 6./7. Juli 2011 und vom BR genehmigt am 19. Okt. 2011
 1. Dez. 2016, genehmigt vom ETH-Rat am 7. Dez. 2016 und vom BR genehmigt am
 10. Mai 2017, in Kraft seit 1. Jan. 2017 (AS 2017 3301).
 
-71
+69
 
 172.220.142.2
+PartG
 
 Bundesrat und Bundesverwaltung
 
+Bundesgesetz vom 18. Juni 2004 über die eingetragene Partnerschaft
 gleichgeschlechtlicher Paare (Partnerschaftsgesetz), SR 211.231
-PKB-Statuten Verordnung vom 24. August 1994 über die Pensionskasse des
-Bundes, AS 1995 533
+
+PKB-Statuten Verordnung vom 24. August 1994 über die Pensionskasse des Bundes, AS 1995 533
 PKBV 1
 
 Verordnung vom 25. April 2001 über die Versicherung im Kernplan
@@ -5749,25 +5629,31 @@ PKBV 2
 
 Verordnung vom 25. April 2001 über die Versicherung im Ergänzungsplan der Pensionskasse des Bundes, AS 2001 2358
 
-ProfessorenVerordnung
-
+Professoren-Verordnung
 Verordnung des ETH-Rates vom 18. September 2003 über die
 Professorinnen und Professoren der Eidgenössischen Technischen
 Hochschulen, SR 172.220.113
-
-PUBLICAGesetz
-
+PUBLICA-Gesetz
 Bundesgesetz vom 20. Dezember 2006 über die Pensionskasse des
 Bundes PUBLICA, SR 172.222.1 (AS 2007 2239)
-
 PVO ETH
 
-Personalverordnung ETH-Bereich vom 15. März 2001,
+Personalverordnung
 SR 172.220.113
 
 ÜR
 
 Überbrückungsrente
+
+ETH-Bereich
+
+vom
+
+15.
+
+März
+
+2001,
 
 UV
 
@@ -5790,4 +5676,4 @@ ZPO
 Schweizerische Zivilprozessordnung vom 19. Dezember 2008,
 SR 272
 
-72
+70
