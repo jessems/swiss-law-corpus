@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 5 10"
 title: "Loi sur les allocations familiales"
 lang: "fr"
-version: "2014-06-01"
-source: "https://www.lexfind.ch/tolv/170646/fr"
+version: "2018-05-01"
+source: "https://www.lexfind.ch/tolv/170647/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30966"
 format: "pdf"
 ---
@@ -303,6 +303,8 @@ b) 4 membres désignés par les partenaires sociaux en fonction de leurs compét
 des associations patronales genevoises et 2 pour la Communauté genevoise d’action syndicale;
 c) 1 représentant du département (21).
 5 Le fonds est exonéré des impôts cantonaux et communaux.
+6 Les articles 10, 11, 14 à l'exception de l'alinéa 4, 15 à 17, 19 à 24, 25 à l’exception de l’alinéa 3, 27 à 29 et 51 à l’exception de l’alinéa 1 de la loi sur l’organisation des institutions de
+droit public, du 22 septembre 2017, s’appliquent.(22)
 Art. 32(13) Compétences et fonctionnement du conseil d'administration du fonds cantonal de compensation
 1 Le conseil d'administration veille à l'équilibre financier du fonds de compensation en constituant une réserve adéquate de couverture des risques de fluctuation.
 2 Il est chargé de collecter les données à l'intention des autorités fédérales.
@@ -338,9 +340,9 @@ de la procédure.
 4 La décision sur opposition doit être rendue dans un délai approprié. Elle est écrite et motivée. Elle mentionne expressément le délai de recours et l'autorité auprès de laquelle il peut
 être formé recours.
 Art. 38A(16) Recours et action
+
 1 Les décisions sur opposition, et celles contre lesquelles la voie de l’opposition n’est pas ouverte, peuvent faire l’objet d’un recours auprès de la chambre des assurances sociales de
 la Cour de justice, dans un délai de 30 jours à partir de leur notification.
-
 2 La chambre des assurances sociales de la Cour de justice, saisie par la voie d’action directe, statue sur les différends entre caisses d’allocations familiales relatifs à l’application de la
 présente loi.
 Art. 38B(9) Révision et reconsidération
@@ -469,6 +471,7 @@ L sur les allocations familiales
 16.11.2012
 13.03.2014
 15.05.2014
+22.09.2017
 
 01.01.2011
 31.08.2010
@@ -478,6 +481,7 @@ L sur les allocations familiales
 01.01.2013
 01.06.2014
 15.05.2014
+01.05.2018
 
 Modifications et commentaire :
 a. ad 2/1b, 28 : (entrée en vigueur différée)
@@ -506,3 +510,4 @@ a. : 9, 31/7, 42
 19. n.t. : 2/c, 2/d, 27/2
 20. a. : 31/6
 21. n.t. : rectification selon 7C/1, B 2 05 (15/1, 31/4c)
+22. n. : 31/6
