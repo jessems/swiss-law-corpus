@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/192"
 title: "Verordnung vom 6. März 2000 über eine leistungsabhängige Schwerverkehrsabgabe (Schwerverkehrsabgabeverordnung, SVAV)"
 short: "SVAV"
 lang: "de"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/192/20180101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-192-20180101-de-pdf-a.pdf"
+version: "2018-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/192/20180501/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-192-20180501-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 über eine leistungsabhängige Schwerverkehrsabgabe
 (Schwerverkehrsabgabeverordnung, SVAV)
-vom 6. März 2000 (Stand am 1. Januar 2018)
+vom 6. März 2000 (Stand am 1. Mai 2018)
 
 Der Schweizerische Bundesrat,
 gestützt auf das Schwerverkehrsabgabegesetz vom 19. Dezember 19971 (SVAG)
@@ -195,19 +195,22 @@ l.
 Raupenfahrzeuge (Art. 28 VTS);
 
 m. Transportachsen.
-2 Die Eidgenössische Zollverwaltung (Zollverwaltung) kann in begründeten Fällen,
+2 Die Eidgenössische Zollverwaltung (EZV)16 kann in begründeten Fällen, insbe-
 
-insbesondere mit Rücksicht auf staatsvertragliche Regelungen, aus humanitären
-Gründen oder für gemeinnützige nicht kommerzielle Fahrten, weitere Ausnahmen
-bewilligen.
-Art. 416
+sondere mit Rücksicht auf staatsvertragliche Regelungen, aus humanitären Gründen
+oder für gemeinnützige nicht kommerzielle Fahrten, weitere Ausnahmen bewilligen.
+Art. 417
 
 Pauschale Abgabeerhebung
 
 1 Für die nachfolgenden Fahrzeuge wird die Abgabe pauschal erhoben. Sie beträgt
 
 jährlich für:
-Franken
+a.18 schwere Motorwagen für den Personentransport, schwere Personenwagen, Personentransport- und Wohnanhänger mit je einem
+Gesamtgewicht von über 3,5 t
+b.
+c.19
+d.20
 
 13
 14
@@ -216,27 +219,23 @@ Franken
 17
 18
 19
+20
 
-a.17
-
-schwere Motorwagen für den Personentransport, schwere Personenwagen, Personentransport- und Wohnanhänger mit je einem
-Gesamtgewicht von über 3,5 t
+Franken
 
 650
-
-b.
 
 Gesellschaftswagen und Gelenkbusse mit einem Gesamtgewicht
 von über 3,5 t bis höchstens 8,5 t
 
 2200
 
-c.18 Gesellschaftswagen und Gelenkbusse mit einem Gesamtgewicht
+Gesellschaftswagen und Gelenkbusse mit einem Gesamtgewicht
 von über 8,5 t bis höchstens 19,5 t
 
 3300
 
-d.19 Gesellschaftswagen und Gelenkbusse mit einem Gesamtgewicht
+Gesellschaftswagen und Gelenkbusse mit einem Gesamtgewicht
 von über 19,5 t bis höchstens 26 t
 
 4400
@@ -245,6 +244,8 @@ Fassung gemäss Ziff. I der V vom 28. Sept. 2007, in Kraft seit 1. Jan. 2008
 (AS 2007 5011).
 SR 741.522
 SR 741.41
+Ausdruck gemäss Ziff. I der V vom 9. März 2018, in Kraft seit 1. Mai 2018
+(AS 2018 1521). Diese Änderung wurde im ganzen Text berücksichtigt.
 Fassung gemäss Ziff. I der V vom 15. Sept. 2004, in Kraft seit 1. Jan. 2005
 (AS 2004 4525).
 Fassung gemäss Ziff. I der V vom 27. Jan. 2016, in Kraft seit 1. März 2016
@@ -279,13 +280,14 @@ g.
 Motorfahrzeuge des Schausteller- und Zirkusgewerbes, die ausschliesslich Schausteller- oder Zirkusmaterial transportieren oder
 der Abgabe nicht unterliegende Anhänger ziehen, pro 100 kg Gesamtgewicht
 
-8.20
+8.21
 
 2 Für der Abgabe unterliegende Anhänger, die von Motorfahrzeugen gezogen wer-
 
 den, die keiner Abgabe bzw. der pauschalen Abgabeerhebung unterliegen, wird die
 Abgabe in Form einer Pauschalen auf dem Zugfahrzeug erhoben. Sie beträgt jährlich
 für:
+
 Franken
 
 a.
@@ -297,9 +299,9 @@ mit einer Anhängelast von mehr als 3,5 t pro 100 kg Anhängelast
 22
 
 Motorkarren, Traktoren sowie Motorfahrzeuge für den Sachentransport mit einer Höchstgeschwindigkeit bis 45 km/h mit einer
-Anhängelast von mehr als 3,5 t pro 100 kg Anhängelast21
+Anhängelast von mehr als 3,5 t pro 100 kg Anhängelast22
 
-11.22
+11.23
 
 3 Für provisorisch immatrikulierte Fahrzeuge, die zur Ausfuhr bestimmt sind, wird
 
@@ -313,10 +315,8 @@ b.
 andere Fahrzeuge: 70 Franken für einen Tag, 200 Franken für jeweils drei
 Tage.
 
-4 Die
+4 Die EZV24 kann in Einzelfällen für weitere Fahrzeuge die pauschale Abgabeerhebung vorsehen.
 
-Zollverwaltung kann in Einzelfällen für weitere Fahrzeuge die pauschale
-Abgabeerhebung vorsehen.
 Art. 5
 
 Zuständigkeiten
@@ -324,16 +324,15 @@ Zuständigkeiten
 Soweit diese Verordnung nichts anderes bestimmt, sind für deren Vollzug zuständig:
 a.
 
-20
 21
 22
+23
+24
 
 4
 
-die Zollverwaltung für:
+die EZV für:
 1. Fahrzeuge des Bundes,
-2. der leistungsabhängigen Abgabeerhebung unterliegende inländische
-Fahrzeuge, soweit es sich um die Veranlagung und den Bezug der Abgabe handelt,
 
 Fassung gemäss Ziff. I der V vom 12. Sept. 2007, in Kraft seit 1. Jan. 2008
 (AS 2007 4695).
@@ -341,14 +340,19 @@ Fassung gemäss Ziff. I der V vom 12. Sept. 2007, in Kraft seit 1. Jan. 2008
 (AS 2007 4695).
 Fassung gemäss Ziff. I der V vom 12. Sept. 2007, in Kraft seit 1. Jan. 2008
 (AS 2007 4695).
+Ausdruck gemäss Ziff. I der V vom 9. März 2018, in Kraft seit 1. Mai 2018
+(AS 2018 1521). Diese Änderung wurde im ganzen Text berücksichtigt.
 
 Schwerverkehrsabgabeverordnung
 
+2.
 3.
 b.
 
 641.811
 
+der leistungsabhängigen Abgabeerhebung unterliegende inländische
+Fahrzeuge, soweit es sich um die Veranlagung und den Bezug der Abgabe handelt,
 ausländische Fahrzeuge, einschliesslich der Nachbelastung der Abgabe
 für provisorisch immatrikulierte Fahrzeuge nach Artikel 4 Absatz 3;
 
@@ -363,7 +367,7 @@ Art. 6
 
 Grenzübertritt
 
-Fahrzeuge, die der Abgabe unterliegen, haben die von der Zollverwaltung bezeichneten Grenzübergangsstellen zu benützen.
+Fahrzeuge, die der Abgabe unterliegen, haben die von der EZV bezeichneten Grenzübergangsstellen zu benützen.
 
 2. Kapitel: Sonderregelungen
 1. Abschnitt: Fahrzeuge des öffentlichen Verkehrs
@@ -373,13 +377,13 @@ Art. 7
 ausserhalb dieses Verkehrs gefahrenen Kilometer pauschal erhoben. Sie berechnet
 sich nach dem prozentualen Anteil der ausserhalb des Linienverkehrs gefahrenen
 Kilometer an der gesamten Fahrleistung.
-2 Halterinnen und Halter von Fahrzeugen des Linienverkehrs müssen der Zollver-
+2 Halterinnen und Halter von Fahrzeugen des Linienverkehrs müssen der EZV im
 
-waltung im ersten Quartal des auf die Abgabeperiode folgenden Jahres eine Deklaration über die Verwendung und die dabei gefahrenen Kilometer der eingesetzten
-Fahrzeuge einreichen.
-3 Bleibt die Deklaration aus, so erhebt die Zollverwaltung die volle Abgabe für die
+ersten Quartal des auf die Abgabeperiode folgenden Jahres eine Deklaration über die
+Verwendung und die dabei gefahrenen Kilometer der eingesetzten Fahrzeuge einreichen.
+3 Bleibt die Deklaration aus, so erhebt die EZV die volle Abgabe für die ganze
 
-ganze Periode.
+Periode.
 
 2. Abschnitt: Fahrten im unbegleiteten kombinierten Verkehr
 Art. 8
@@ -389,8 +393,6 @@ Im unbegleiteten kombinierten Verkehr eingesetzte Fahrzeuge
 1 Halterinnen und Halter von der Abgabe unterliegenden Fahrzeugen, mit denen
 
 Fahrten im unbegleiteten kombinierten Verkehr (UKV) ausgeführt werden, erhalten
-für die Fahrten im Vor- und Nachlauf des UKV von der Zollverwaltung auf Antrag
-eine Rückerstattung.
 
 5
 
@@ -398,9 +400,11 @@ eine Rückerstattung.
 
 Steuern
 
+für die Fahrten im Vor- und Nachlauf des UKV von der EZV auf Antrag eine Rückerstattung.
 2 Pro Ladebehälter oder Sattelanhänger, der von der Strasse auf die Bahn oder das
 
 Schiff oder von der Bahn oder dem Schiff auf die Strasse umgeschlagen wird, beträgt die Rückerstattung:
+
 Franken
 
 a.
@@ -420,15 +424,15 @@ für Ladebehälter oder Sattelanhänger mit einer Länge von
 für Ladebehälter oder Sattelanhänger mit einer Länge von
 über 6,1 m
 
-33.23
+33.25
 
 3 Der Rückerstattungsantrag ist zusammen mit der Deklaration nach Artikel 22 an
 
-die Zollverwaltung zu richten.
+die EZV zu richten.
 4 Der Rückerstattungsbetrag darf die gesamte Abgabe der im UKV eingesetzten
 
 Fahrzeuge der Antragstellerin oder des Antragstellers pro Abgabeperiode nicht
-übersteigen.24
+übersteigen.26
 Art. 9
 
 Fahrten im UKV: Anforderungen
@@ -438,19 +442,19 @@ Fahrten im UKV: Anforderungen
 mit Ladebehältern (Container, Wechselaufbauten) oder mit Sattelanhängern zwischen dem Verlade- oder Entladeort und einem Umschlagsbahnhof oder Rheinhafen
 ausgeführt werden, ohne dass das Ladegut beim Übergang vom einen zum anderen
 Verkehrsträger das Transportgefäss wechselt.
-2 …25
+2 …27
 
-Art. 1026
+Art. 1028
 
 Fahrten im UKV: Pflichten und Verfahren
 
 Das Eidgenössische Finanzdepartement (EFD) regelt im Zusammenhang mit den
 Fahrten im Vor- und Nachlauf des UKV:
 
-23
-24
 25
 26
+27
+28
 
 6
 
@@ -476,7 +480,7 @@ Schwerverkehrsabgabeverordnung
 
 641.811
 
-3. Abschnitt:27
+3. Abschnitt:29
 Transporte von Rohholz, offener Milch und landwirtschaftlichen
 Nutztieren
 Art. 11
@@ -485,11 +489,12 @@ Transport von Rohholz
 
 1 Für Fahrzeuge, mit denen ausschliesslich Rohholz transportiert wird, beträgt die
 
-Abgabe 75 Prozent der Ansätze nach den Artikeln 4 Absätze 1 Buchstabe f und 2
-Buchstabe a und b, 14 Absatz 1, 14a Absatz 1 sowie 14b Absatz 1.
+Abgabe 75 Prozent der Ansätze nach den Artikeln 4 Absätze 1 Buchstabe f und
+2 Buchstabe a und b, 14 Absatz 1 und 14a Absatz 1.30
 2 Für Fahrzeuge, mit denen nicht ausschliesslich Rohholz transportiert wird, gewährt
 
-die Zollverwaltung auf Antrag eine Rückerstattung von 2.10 Franken pro m3 transportiertes Rohholz. Der Rückerstattungsbetrag darf höchstens 25 Prozent der gesamten Abgabe pro Fahrzeug und Periode betragen.
+die EZV auf Antrag eine Rückerstattung von 2.10 Franken pro m3 transportiertes
+Rohholz. Der Rückerstattungsbetrag darf höchstens 25 Prozent der gesamten Abgabe pro Fahrzeug und Periode betragen.
 3 Als Rohholz gilt namentlich Waldrundholz, Industrie-, Energie- und Restholz. Das
 
 EFD umschreibt diese Begriffe näher.
@@ -504,20 +509,21 @@ b.
 
 das Rückerstattungsverfahren.
 
-Art. 12
+Art. 1231
 
 Transporte von offener Milch und landwirtschaftlichen Nutztieren
 
-1 Für
+Für die folgenden Fahrzeuge beträgt die Abgabe 75 Prozent der Ansätze nach den
+Artikeln 14 Absatz 1 und 14a Absatz 1:
+a.
 
-Milch-Tankfahrzeuge, mit denen ausschliesslich offene Milch transportiert
-wird, beträgt die Abgabe 75 Prozent der Ansätze nach den Artikeln 14 Absatz 1, 14a
-Absatz 1 sowie 14b Absatz 1.
+Milch-Transportfahrzeuge, mit denen ausschliesslich offene Milch transportiert wird;
 
-2 Für Viehtransportfahrzeuge, ausgenommen Pferdetransportfahrzeuge, mit denen
+b.
 
-ausschliesslich landwirtschaftliche Nutztiere transportiert werden, beträgt die Abgabe 75 Prozent der Ansätze nach den Artikeln 14 Absatz 1, 14a Absatz 1 sowie 14b
-Absatz 1.
+Viehtransportfahrzeuge, ausgenommen Pferdetransportfahrzeuge, mit denen
+ausschliesslich landwirtschaftliche Nutztiere transportiert werden.
+
 Art. 12a
 
 Transport von ausschliesslich Rohholz, offener Milch und
@@ -529,33 +535,42 @@ für die Vergünstigung
 wenn die Halterin oder der Halter:
 a.
 
-die Vergünstigung bei jeder Inverkehrsetzung des Fahrzeugs bei der Oberzolldirektion beantragt; und
+29
+30
+31
+32
 
+die Vergünstigung bei jeder Inverkehrsetzung des Fahrzeugs bei der EZV32
+beantragt; und
+Fassung gemäss Ziff. I der V vom 27. Jan. 2016, in Kraft seit 1. März 2016
+(AS 2016 513).
+Fassung gemäss Ziff. I der V vom 9. März 2018, in Kraft seit 1. Mai 2018
+(AS 2018 1521).
+Fassung gemäss Ziff. I der V vom 9. März 2018, in Kraft seit 1. Mai 2018
+(AS 2018 1521).
+Ausdruck gemäss Ziff. I der V vom 9. März 2018, in Kraft seit 1. Mai 2018
+(AS 2018 1521). Die Änderung wurde im ganzen Text berücksichtigt.
+
+7
+
+641.811
 b.
+
+Steuern
 
 sich verpflichtet, das Fahrzeug ausschliesslich für den in Artikel 11 Absatz 1
 oder Artikel 12 genannten Zweck zu verwenden.
 
 2 Die Halterin oder der Halter muss sämtliche für die Vergünstigung wesentlichen
 
-Unterlagen und Belege während fünf Jahren aufbewahren. Sie oder er muss der
-27
+Unterlagen und Belege während fünf Jahren aufbewahren. Sie oder er muss der EZV
+auf deren Verlangen die Einhaltung der Verpflichtung nach Absatz 1 Buchstabe b
+nachweisen.
+3 Stellt die EZV fest, dass das Fahrzeug nicht pflichtgemäss verwendet wird, so
 
-Fassung gemäss Ziff. I der V vom 27. Jan. 2016, in Kraft seit 1. März 2016
-(AS 2016 513).
+entzieht sie die Vergünstigung.
 
-7
-
-641.811
-
-Steuern
-
-Oberzolldirektion auf deren Verlangen die Einhaltung der Verpflichtung nach Absatz 1 Buchstabe b nachweisen.
-3 Stellt die Oberzolldirektion fest, dass das Fahrzeug nicht pflichtgemäss verwendet
-
-wird, so entzieht sie die Vergünstigung.
-
-3. Kapitel: Massgebendes Gewicht und Tarif28
+3. Kapitel: Massgebendes Gewicht und Tarif33
 Art. 13
 
 Massgebendes Gewicht
@@ -576,22 +591,20 @@ dessen Gesamtgewicht massgebend.
 das Gesamtgewicht des Zugfahrzeugs und dasjenige des Anhängers addiert.
 5 Bei einem Fahrzeug, das unter verschiedenen Fahrzeugarten bzw. Karosserien zum
 
-Verkehr zugelassen ist, bemisst sich die Abgabe nach dem höchsten in Frage kommenden Gesamtgewicht. Die Oberzolldirektion kann in besonderen Fällen ein anderes massgebendes Gewicht festsetzen.
+Verkehr zugelassen ist, bemisst sich die Abgabe nach dem höchsten in Frage kommenden Gesamtgewicht. Die EZV kann in besonderen Fällen ein anderes massgebendes Gewicht festsetzen.
 6 Bei Motorfahrzeugen, die nach Artikel 15 Absatz 5 vom Erfassungsgeräteobligato-
 
 rium ausgenommen sind, ist das höchstzulässige Gesamtzugsgewicht massgebend.
 7 Überschreitet das nach den Absätzen 1–6 berechnete massgebende Gewicht das
 
-höchstzulässige Betriebsgewicht (Art. 67 VRV29) oder das nach Fahrzeugausweis
-höchstzulässige Gesamt- oder Gesamtzugsgewicht (Art. 7 Abs. 4 und 6 VTS30), so
-ist das tiefere der beiden letztgenannten Gewichte massgebend.31
-8 Das massgebende Gewicht beträgt höchstens 40 t.32
+höchstzulässige Betriebsgewicht (Art. 67 VRV34) oder das nach Fahrzeugausweis
+höchstzulässige Gesamt- oder Gesamtzugsgewicht (Art. 7 Abs. 4 und 6 VTS35), so
+ist das tiefere der beiden letztgenannten Gewichte massgebend.36
 
-28
-29
-30
-31
-32
+33
+34
+35
+36
 
 8
 
@@ -601,16 +614,34 @@ SR 741.11
 SR 741.41
 Fassung gemäss Ziff. I der V vom 27. Jan. 2016, in Kraft seit 1. März 2016
 (AS 2016 513).
-Eingefügt durch Ziff. I der V vom 27. Jan. 2016, in Kraft seit 1. März 2016
-(AS 2016 513).
 
 Schwerverkehrsabgabeverordnung
 
-Art. 14
-
 641.811
 
-Tarif für Fahrzeuge, die der leistungsabhängigen Abgabe unterliegen33
+8 Das massgebende Gewicht beträgt höchstens 40 t.37
+
+Art. 13a38
+
+Massgebendes Gewicht von Kombinationen zweier ausländischer
+Fahrzeuge mit interoperablem Erfassungsgerät
+
+Bei Kombinationen zweier ausländischer Fahrzeuge, die nach Artikel 26a mit einem
+interoperablen Erfassungsgerät ausgerüstet sind, ist folgendes Gewicht massgebend:
+a.
+
+das höchstzulässige Gesamtzugsgewicht, wenn bei der Deklaration des
+massgebenden Gewichts das Gesamtgewicht des Anhängers nicht angegeben
+wird;
+
+b.
+
+das Gewicht nach Artikel 13 Absatz 3 beziehungsweise Absatz 4, wenn bei
+der Deklaration des massgebenden Gewichts das Gesamtgewicht des Anhängers angegeben wird.
+
+Art. 14
+
+Tarif für Fahrzeuge, die der leistungsabhängigen Abgabe unterliegen39
 
 1 Für Fahrzeuge, die der leistungsabhängigen Abgabe unterliegen, beträgt die Abga-
 
@@ -625,7 +656,7 @@ b.
 
 c.
 
-2,28 Rappen für die Abgabekategorie 3.34
+2,28 Rappen für die Abgabekategorie 3.40
 
 2 Für die Einteilung in die Abgabekategorien ist Anhang 1 massgebend. Kann die
 
@@ -635,32 +666,22 @@ werden, so ist die Abgabekategorie 1 anwendbar.
 
 tens sieben Jahren in dieser Abgabekategorie eingereiht. Die Frist beginnt mit dem
 Zeitpunkt, in dem die jeweilige Emissionsklasse für die erste Inverkehrsetzung von
-Neufahrzeugen gemäss den Anhängen 2 und 5 VTS35 sowie der Verordnung vom
-19. Juni 199536 über technische Anforderungen an Transportmotorwagen und deren
-Anhänger obligatorisch wird.37
-Art. 14a38
+Neufahrzeugen gemäss den Anhängen 2 und 5 VTS41 sowie der Verordnung vom
+19. Juni 199542 über technische Anforderungen an Transportmotorwagen und deren
+Anhänger obligatorisch wird.43
 
-Rabatt für mit Partikelfiltersystem nachgerüstete Fahrzeuge
-
-1 Für schwere und leichte Motorwagen der Emissionsklassen EURO II/EURO 2 und
-
-EURO III/EURO 3, die nachweislich mit einem Partikelfiltersystem nachgerüstet
-worden sind und zusätzlich die Anforderungen nach Anhang 1a erfüllen, beträgt die
-Abgabe pro gefahrenen Kilometer und Tonne massgebendes Gewicht 2,79 Rappen.39
-2 Die Zollverwaltung kann die Einhaltung des Partikelgrenzwertes bei Fahrzeugen
-
-nach Absatz 1 überprüfen.
-Art. 14b40
-
-33
-34
-35
-36
 37
 38
 39
 40
+41
+42
+43
 
+Eingefügt durch Ziff. I der V vom 27. Jan. 2016, in Kraft seit 1. März 2016
+(AS 2016 513).
+Eingefügt durch Ziff. I der V vom 9. März 2018, in Kraft seit 1. Mai 2018
+(AS 2018 1521).
 Fassung gemäss Ziff. I der V vom 1. Juni 2012, in Kraft seit 1. Juli 2012
 (AS 2012 3423).
 Fassung gemäss Ziff. I der V vom 1. Juni 2012, in Kraft seit 1. Juli 2012
@@ -669,33 +690,41 @@ SR 741.41
 SR 741.412
 Eingefügt durch Ziff. I der V vom 1. Juni 2012, in Kraft seit 1. Juli 2012
 (AS 2012 3423).
-Eingefügt durch Ziff. I der V vom 23. Nov. 2011, in Kraft seit 1. Jan. 2012
-(AS 2011 5947).
-Fassung gemäss Ziff. I der V vom 23. Sept. 2016, in Kraft seit 1. Jan. 2017
-(AS 2016 3275).
-Eingefügt durch Ziff. I der V vom 1. Juni 2012 (AS 2012 3423). Aufgehoben durch
-Ziff. I der V vom 23. Sept. 2016, mit Wirkung seit 1. Jan. 2017 (AS 2016 3275).
 
 9
 
 641.811
+Art. 14a44
 
 Steuern
 
-4. Kapitel: Leistungsabhängige Abgabeerhebung
+Rabatt für mit Partikelfiltersystem nachgerüstete Fahrzeuge
+
+1 Für schwere und leichte Motorwagen der Emissionsklassen EURO II/EURO 2 und
+
+EURO III/EURO 3, die nachweislich mit einem Partikelfiltersystem nachgerüstet
+worden sind und zusätzlich die Anforderungen nach Anhang 1a erfüllen, beträgt die
+Abgabe pro gefahrenen Kilometer und Tonne massgebendes Gewicht 2,79 Rappen.45
+2 Die EZV kann die Einhaltung des Partikelgrenzwertes bei Fahrzeugen nach Absatz
+
+1 überprüfen.
+Art. 14b46
+
+4. Kapitel:
+Leistungsabhängige Abgabeerhebung bei inländischen
+Motorfahrzeugen47
 1. Abschnitt: Inländische Fahrzeuge
 Art. 15
 
 Ausrüstung
 
-1 Die Abgabe wird mit einem von der Zollverwaltung zugelassenen elektronischen
+1 Die Abgabe wird mit einem von der EZV zugelassenen elektronischen Messgerät
 
-Messgerät ermittelt. Dieses besteht aus dem im Fahrzeug eingebauten Fahrtschreiber
-oder Wegimpulsaufnehmer sowie einem Erfassungsgerät, das die massgebende
-Fahrleistung ermittelt und registriert.41
+ermittelt. Dieses besteht aus dem im Fahrzeug eingebauten Fahrtschreiber oder
+Wegimpulsaufnehmer sowie einem Erfassungsgerät, das die massgebende Fahrleistung ermittelt und registriert.48
 2 Die zulässigen Fehlergrenzen für den Fahrtschreiber richten sich nach den Best-
 
-immungen über den Einbau von Fahrtschreibern (Art. 100 Abs. 2 VTS42).
+immungen über den Einbau von Fahrtschreibern (Art. 100 Abs. 2 VTS49).
 3 Mit dem Erfassungsgerät sind auf Kosten der Halterin oder des Halters folgende
 
 im Inland immatrikulierte (inländische) Fahrzeuge auszurüsten:
@@ -711,51 +740,57 @@ Transportanhängern zugelassen sind.
 4 Vom Erfassungsgeräteobligatorium ausgenommen sind Motorfahrzeuge, die der
 
 pauschalen Abgabeerhebung unterliegen.
-5 Die Zollverwaltung kann weitere Motorfahrzeuge vom Erfassungsgeräteobligato-
 
-rium ausnehmen.
-6 Motorfahrzeuge, die vom Erfassungsgeräteobligatorium ausgenommen sind, müs-
-
-sen mit einem von der Zollverwaltung zugelassenen, funktionstüchtigen elektronischen Identifikationsmittel ausgerüstet werden. Die Zollverwaltung entscheidet über
-Ausnahmen.
-7 Motorfahrzeuge, die nicht der Abgabe unterliegen, können auf Antrag der Halterin
-
-oder des Halters mit dem elektronischen Identifikationsmittel ausgerüstet werden.
-Das EFD kann das Identifikationsmittel für weitere Fahrzeugkategorien vorschreiben.
-Art. 15a43
-
-Kostenlose Abgabe des Erfassungsgeräts
-
-1 Für die Erstausrüstung gibt die Oberzolldirektion den Halterinnen und Haltern für
-
-jedes der Einbaupflicht unterliegende Motorfahrzeug ein Erfassungsgerät kostenlos
-ab. Ebenfalls kostenlos ist der Ersatz defekter Erfassungsgeräte.
-2 Erfassungsgeräte, die nicht mehr benötigt werden, sind der Oberzolldirektion oder
-
-einer von der Oberzolldirektion bezeichneten Stelle zurückzugeben.
-3 Die Halterin oder der Halter trägt die Kosten für den Einbau des Erfassungsgeräts
-
-in das Motorfahrzeug.
-41
-42
-43
+44
+45
+46
+47
+48
+49
 
 10
 
+Eingefügt durch Ziff. I der V vom 23. Nov. 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 5947).
+Fassung gemäss Ziff. I der V vom 23. Sept. 2016, in Kraft seit 1. Jan. 2017
+(AS 2016 3275).
+Eingefügt durch Ziff. I der V vom 1. Juni 2012 (AS 2012 3423). Aufgehoben durch
+Ziff. I der V vom 23. Sept. 2016, mit Wirkung seit 1. Jan. 2017 (AS 2016 3275).
+Fassung gemäss Ziff. I der V vom 9. März 2018, in Kraft seit 1. Mai 2018
+(AS 2018 1521).
 Fassung gemäss Ziff. I der V vom 27. Jan. 2016, in Kraft seit 1. März 2016
 (AS 2016 513).
 SR 741.41
-Eingefügt durch Ziff. I der V vom 15. Sept. 2004, in Kraft seit 1. Jan. 2005
-(AS 2004 4525).
 
 Schwerverkehrsabgabeverordnung
 
 641.811
 
-4 Die
+5 Die EZV kann weitere Motorfahrzeuge vom Erfassungsgeräteobligatorium aus-
 
-Oberzolldirektion kann sich beim Ersatz defekter oder nicht reparierbarer
-Erfassungsgeräte an den entstehenden Werkstattkosten beteiligen.
+nehmen.
+6 und 7
+
+…50
+
+Art. 15a51
+
+Kostenlose Abgabe des Erfassungsgeräts
+
+1 Für die Erstausrüstung gibt die EZV den Halterinnen und Haltern für jedes der
+
+Einbaupflicht unterliegende Motorfahrzeug ein Erfassungsgerät leihweise ab. Die
+Kosten für den Ersatz defekter Erfassungsgeräte trägt die EZV.52
+2 Erfassungsgeräte, die nicht mehr benötigt werden, sind der EZV oder einer von der
+
+EZV bezeichneten Stelle zurückzugeben. Die EZV stellt nicht zurückgegebene oder
+beschädigte Erfassungsgeräte der Halterin oder dem Halter in Rechnung.53
+3 Die Halterin oder der Halter trägt die Kosten für den Einbau des Erfassungsgeräts
+
+in das Motorfahrzeug.
+4 Die EZV kann sich beim Ersatz defekter oder nicht reparierbarer Erfassungsgeräte
+
+an den entstehenden Werkstattkosten beteiligen.
 Art. 16
 
 Einbau, Prüfung und Inbetriebnahme des Messgeräts
@@ -766,19 +801,44 @@ Für den Einbau, die Prüfung und die Inbetriebnahme des Erfassungsgeräts ist d
 Halterin oder der Halter verantwortlich.
 2 Der Einbau und die Inbetriebnahme des Erfassungsgeräts sind durch Montage-
 
-stellen vorzunehmen, die von der Zollverwaltung ermächtigt werden. Die Montagestellen führen bei der Inbetriebnahme sowie bei jeder Nachprüfung die Konformitätsbewertung des vollständigen Messgeräts durch und stellen gegen eine Gebühr
-die erforderlichen Konformitätsausweise aus.44
-3 Die Halterin oder der Halter muss das Erfassungsgerät mit einer von der Zollver-
+stellen vorzunehmen, die von der EZV ermächtigt werden. Die Montagestellen
+führen bei der Inbetriebnahme sowie bei jeder Nachprüfung die Konformitätsbewertung des vollständigen Messgeräts durch und stellen gegen eine Gebühr
+die erforderlichen Konformitätsausweise aus.54
+3 Die Halterin oder der Halter muss das Erfassungsgerät mit einer von der EZV
 
-waltung abgegebenen Chipkarte initialisieren oder initialisieren lassen.
-4 Die kantonale Vollzugsbehörde bzw. Betriebe und Organisationen, die zur Nach-
-
-prüfung ermächtigt sind, kontrollieren bei den periodischen Fahrzeugprüfungen die
-Anhängersensorik des Erfassungsgeräts.
+abgegebenen Chipkarte initialisieren oder initialisieren lassen.
+4 …55
 5 Wird ein der Einbaupflicht unterliegendes Motorfahrzeug nicht mit einem Erfas-
 
 sungsgerät ausgerüstet, so verweigert die kantonale Vollzugsbehörde die Zulassung
 des betreffenden Motorfahrzeugs.
+
+50
+51
+52
+53
+54
+55
+
+Aufgehoben durch Ziff. I der V vom 9. März 2018, mit Wirkung seit 1. Mai 2018
+(AS 2018 1521).
+Eingefügt durch Ziff. I der V vom 15. Sept. 2004, in Kraft seit 1. Jan. 2005
+(AS 2004 4525).
+Fassung gemäss Ziff. I der V vom 9. März 2018, in Kraft seit 1. Mai 2018
+(AS 2018 1521).
+Fassung gemäss Ziff. I der V vom 9. März 2018, in Kraft seit 1. Mai 2018
+(AS 2018 1521).
+Fassung gemäss Ziff. I der V vom 27. Jan. 2016, in Kraft seit 1. März 2016
+(AS 2016 513).
+Aufgehoben durch Ziff. I der V vom 9. März 2018, mit Wirkung seit 1. Mai 2018
+(AS 2018 1521).
+
+11
+
+641.811
+
+Steuern
+
 6 Das EFD regelt:
 
 a.
@@ -793,11 +853,11 @@ die Anforderungen an und die Kontrolle von Montagestellen, die Erfassungsgeräte
 c.
 
 das Zulassungsverfahren für die Anerkennung von Montagestellen durch die
-Zollverwaltung;
+EZV;
 
 d.
 
-das Zulassungsverfahren für die Anerkennung von Stellen, die für die Abgabe von Prägezeichen zuständig sind, durch die Zollverwaltung.45
+das Zulassungsverfahren für die Anerkennung von Stellen, die für die Abgabe von Prägezeichen zuständig sind, durch die EZV.56
 
 Art. 17
 
@@ -805,30 +865,13 @@ Anhänger
 
 1 Führt das Motorfahrzeug einen Anhänger mit, so muss die Fahrzeugführerin oder
 
-der Fahrzeugführer alle für die Veranlagung erforderlichen Angaben am Erfassungsgerät deklarieren. Die Oberzolldirektion bezeichnet die erforderlichen Angaben.46
-
-44
-45
-46
-
-Fassung gemäss Ziff. I der V vom 27. Jan. 2016, in Kraft seit 1. März 2016
-(AS 2016 513).
-Fassung gemäss Ziff. I der V vom 27. Jan. 2016, in Kraft seit 1. März 2016
-(AS 2016 513).
-Fassung gemäss Ziff. I der V vom 27. Jan. 2016, in Kraft seit 1. März 2016
-(AS 2016 513).
-
-11
-
-641.811
-
-Steuern
-
+der Fahrzeugführer alle für die Veranlagung erforderlichen Angaben am Erfassungsgerät deklarieren. Die EZV bezeichnet die erforderlichen Angaben.57
 2 Für jeden Anhänger mit einem Gesamtgewicht von über 3,5 t mit Ausnahme der
 
-landwirtschaftlichen Anhänger stellt die Zollverwaltung eine Chipkarte aus, die alle
-für die Erfassung erforderlichen Daten enthält. Für landwirtschaftliche Anhänger
-sowie Anhänger mit einem Gesamtgewicht bis 3,5 t wird die Chipkarte nur in besonderen Fällen oder auf Antrag der Halterin oder des Halters ausgestellt.
+landwirtschaftlichen Anhänger stellt die EZV eine Chipkarte aus, die alle für die
+Erfassung erforderlichen Daten enthält. Für landwirtschaftliche Anhänger sowie
+Anhänger mit einem Gesamtgewicht bis 3,5 t wird die Chipkarte nur in besonderen
+Fällen oder auf Antrag der Halterin oder des Halters ausgestellt.
 3 Die Abgabe für mitgeführte Anhänger ist von der Halterin oder vom Halter des
 
 Zugfahrzeugs zu deklarieren und zu bezahlen.
@@ -841,26 +884,48 @@ Ausfall des Messgeräts
 tionstüchtig ist.
 2 Bei einem Defekt oder Ausfall ist das Gerät unverzüglich von einer Montagestelle
 
-reparieren oder ersetzen zu lassen.47
+reparieren oder ersetzen zu lassen.58
 3 Bei Verdacht auf Gerätefehler ist das Gerät von einer Montagestelle auf Funkti-
 
-onstüchtigkeit kontrollieren zu lassen.48
-4 Wird ein defektes Messgerät innerhalb einer von der Zollverwaltung festgesetzten
+onstüchtigkeit kontrollieren zu lassen.59
+4 Wird ein defektes Messgerät innerhalb einer von der EZV festgesetzten Frist nicht
 
-Frist nicht repariert, so entzieht die kantonale Vollzugsbehörde den Fahrzeugausweis und die Kontrollschilder des betreffenden Motorfahrzeugs. Wechselschilder
-dürfen für nicht betroffene Fahrzeuge weiter verwendet werden.
-5 Die Zollverwaltung haftet nicht für die Auswirkungen technischer Störungen der
+repariert, so entzieht die kantonale Vollzugsbehörde den Fahrzeugausweis und die
+Kontrollschilder des betreffenden Motorfahrzeugs. Wechselschilder dürfen für nicht
+betroffene Fahrzeuge weiter verwendet werden.
 
-elektronischen Hilfsmittel.
+56
+57
+58
+59
+
+12
+
+Fassung gemäss Ziff. I der V vom 27. Jan. 2016, in Kraft seit 1. März 2016
+(AS 2016 513).
+Fassung gemäss Ziff. I der V vom 27. Jan. 2016, in Kraft seit 1. März 2016
+(AS 2016 513).
+Fassung gemäss Ziff. I der V vom 7. März 2008, in Kraft seit 1. April 2008
+(AS 2008 769).
+Fassung gemäss Ziff. I der V vom 7. März 2008, in Kraft seit 1. April 2008
+(AS 2008 769).
+
+Schwerverkehrsabgabeverordnung
+
+641.811
+
+5 Die EZV haftet nicht für die Auswirkungen technischer Störungen der elektroni-
+
+schen Hilfsmittel.
 Art. 19
 
 Aufzeichnungsformular an Stelle des Erfassungsgeräts
 
 1 Nebst dem Erfassungsgerät muss die Fahrzeugführerin oder der Fahrzeugführer
 
-stets ein Aufzeichnungsformular mitführen, das bei Ausfall oder bei Fehlfunktionen
-bzw. Fehlermeldungen des Messgeräts zu verwenden ist. Das Formular wird von
-den Vollzugsbehörden abgegeben.
+stets ein Aufzeichnungsformular mitführen, das bei Ausfall, Fehlfunktionen oder
+Fehlermeldungen des Messgeräts zu verwenden ist. Das Formular wird von der EZV
+zur Verfügung gestellt.60
 2 Führt das Motorfahrzeug einen Anhänger mit, so ist dessen Gesamtgewicht auf
 
 dem Formular zu deklarieren.
@@ -871,25 +936,9 @@ Art. 20
 
 Fahrtenbuch
 
-1 In Motorfahrzeugen, welche die Zollverwaltung vom Erfassungsgeräteobligato-
+1 In Motorfahrzeugen, welche die EZV vom Erfassungsgeräteobligatorium ausge-
 
-rium ausgenommen hat, ist ein Fahrtenbuch zu verwenden. Dieses wird von den
-Vollzugsbehörden abgegeben.
-
-47
-48
-
-12
-
-Fassung gemäss Ziff. I der V vom 7. März 2008, in Kraft seit 1. April 2008
-(AS 2008 769).
-Fassung gemäss Ziff. I der V vom 7. März 2008, in Kraft seit 1. April 2008
-(AS 2008 769).
-
-Schwerverkehrsabgabeverordnung
-
-641.811
-
+nommen hat, ist ein Fahrtenbuch zu verwenden. Dieses wird von den Vollzugsbehörden abgegeben.
 2 Die Halterin oder der Halter muss dafür sorgen, dass die Fahrzeugführerin oder der
 
 Fahrzeugführer die vorgeschriebenen Aufzeichnungen vornimmt.
@@ -911,13 +960,27 @@ Art. 22
 
 Deklaration
 
-1 Die abgabepflichtige Person muss der Zollverwaltung die für die Berechnung der
+1 Die abgabepflichtige Person muss der EZV die für die Berechnung der Abgabe
 
-Abgabe erforderlichen Angaben innerhalb von 20 Tagen nach Ablauf der Abgabeperiode deklarieren.
-1bis Ersucht die abgabepflichtige Person um Berechnung der Abgabe aufgrund des
-tieferen Gewichts nach Artikel 13 Absatz 7, so muss sie dem Gesuch Kopien der
-gültigen Fahrzeugausweise beilegen. Andernfalls wird die Abgabe aufgrund des
-massgebenden Gewichts nach Artikel 13 Absätze 1–6 erhoben.49
+erforderlichen Angaben innerhalb von 20 Tagen nach Ablauf der Abgabeperiode
+deklarieren.
+1bis Soll die Berechnung der Abgabe aufgrund des tieferen Gewichts nach Artikel 13
+Absatz 7 erfolgen, so muss die abgabepflichtige Person für jede Abgabeperiode ein
+Gesuch einreichen. Dieses ist innerhalb von 20 Tagen nach Ablauf der jeweiligen
+Abgabeperiode einzureichen. Wird innerhalb dieser Frist kein Gesuch eingereicht,
+
+60
+
+Fassung gemäss Ziff. I der V vom 9. März 2018, in Kraft seit 1. Mai 2018
+(AS 2018 1521).
+
+13
+
+641.811
+
+Steuern
+
+so wird die Abgabe aufgrund des massgebenden Gewichts nach Artikel 13 Absätze 1–6 berechnet.61
 2 Für Motorfahrzeuge mit Erfassungsgerät sind die durch dieses Gerät ermittelten
 
 Kilometer massgebend. Sind Fehlermeldungen aufgetreten oder sind nach Auffassung der abgabepflichtigen Person die Daten des Erfassungsgeräts aus anderen
@@ -939,105 +1002,286 @@ Veranlagung
 1 Die Abgabe wird auf Grund der von der abgabepflichtigen Person eingereichten
 
 elektronischen oder schriftlichen Deklaration veranlagt.
-2 Die Zollverwaltung kann weitere Beweismittel verlangen.
+2 Die EZV kann weitere Beweismittel verlangen.
 3 Unterbleibt die Deklaration, ist sie lückenhaft oder widersprüchlich oder macht die
 
-Zollverwaltung Feststellungen, die im Widerspruch zur Deklaration stehen, so
-nimmt sie die Veranlagung nach pflichtgemässem Ermessen vor.
-49
-
-Eingefügt durch Ziff. I der V vom 27. Jan. 2016, in Kraft seit 1. März 2016
-(AS 2016 513).
-
-13
-
-641.811
+EZV Feststellungen, die im Widerspruch zur Deklaration stehen, so nimmt sie die
+Veranlagung nach pflichtgemässem Ermessen vor.
 Art. 24
-
-Steuern
 
 Abgabeperiode
 
-1 Abgabeperiode
-
-ist der Kalendermonat. Das EFD kann die Abgabeperiode auf
-höchstens drei Monate verlängern.
-
+1 Abgabeperiode ist der Kalendermonat.62
 2 Wird ein Fahrzeug im Laufe eines Monats in Verkehr gesetzt, so endet die Abga-
 
-beperiode am Monatsende.50
+beperiode am Monatsende.63
 3 Bei der Ausserverkehrsetzung des Fahrzeugs endet die Abgabeperiode am Tag der
 
 Annullierung des Fahrzeugausweises.
-4 In besonderen Fällen kann die Zollverwaltung eine andere Abgabeperiode festset-
+4 …64
 
-zen.
-Art. 2551
+61
+62
+63
+64
+
+14
+
+Eingefügt durch Ziff. I der V vom 27. Jan. 2016 (AS 2016 513). Fassung gemäss Ziff. I
+der V vom 9. März 2018, in Kraft seit 1. Mai 2018 (AS 2018 1521).
+Fassung gemäss Ziff. I der V vom 9. März 2018, in Kraft seit 1. Mai 2018
+(AS 2018 1521).
+Fassung gemäss Ziff. I der V vom 7. März 2008, in Kraft seit 1. April 2008
+(AS 2008 769).
+Aufgehoben durch Ziff. I der V vom 9. März 2018, mit Wirkung seit 1. Mai 2018
+(AS 2018 1521).
+
+Schwerverkehrsabgabeverordnung
+
+Art. 2565
+
+641.811
 
 Bezug der Abgabe
 
 1 Die
 
-Zollverwaltung stellt der abgabepflichtigen Person eine Veranlagungsverfügung zu.
+EZV stellt der abgabepflichtigen Person eine Veranlagungsverfügung in
+Papierform oder elektronisch zu.
 
-2 Die Abgabe wird 60 Tage nach Ende der Abgabeperiode fällig. Kann die Abgabe
-
-bis zu diesem Datum nicht definitiv festgesetzt werden, so erhält die abgabepflichtige Person eine provisorische Veranlagungsverfügung. Grundlage dafür ist der
-mutmasslich geschuldete Betrag.
+2 Die Abgabe wird 60 Tage nach Ende der Abgabeperiode fällig.
 3 Der
 
-definitiv oder provisorisch festgesetzte Abgabebetrag ist innerhalb von
-30 Tagen ab Ausstellung der Veranlagungsverfügung zu bezahlen. Wird die Frist
-nicht eingehalten oder ergibt sich bei einer provisorischen Verfügung nachträglich
-eine Differenz zugunsten oder zulasten der abgabepflichtigen Person, so ist der
-ausstehende oder zu viel bezahlte Betrag zu verzinsen. Die Verzinsung richtet sich
-nach dem Anhang zur Verordnung vom 10. Dezember 199252 über Fälligkeit und
-Verzinsung der direkten Bundessteuer.
+festgesetzte Abgabebetrag ist innerhalb von 30 Tagen ab Ausstellung der
+Veranlagungsverfügung zu bezahlen. Wird die Frist nicht eingehalten, so ist der
+ausstehende Betrag zu verzinsen.
 
-2. Abschnitt: Ausländische Fahrzeuge
-Art. 26
+4 Das EFD legt die Zinssätze fest.
+5 Es legt zudem fest:
 
-Fahrzeuge mit Erfassungsgerät
+a.
 
-1 Im Ausland immatrikulierte (ausländische) Motorfahrzeuge, die der Abgabe unter-
+in welchen Fällen kein Verzugszins erhoben wird;
 
-liegen, können mit einem von der Zollverwaltung zugelassenen Erfassungsgerät
-ausgerüstet werden.
-2 Die Fahrzeugführerin oder der Fahrzeugführer muss das Erfassungsgerät mit einer
+b.
 
-von der Zollverwaltung abgegebenen Chipkarte sofort nach Erhalt, jedoch spätestens
-vor der nächsten Einfahrt in die Schweiz initialisieren oder initialisieren lassen. Auf
-Antrag kann die Zollverwaltung eine Chipkarte für den Anhänger ausstellen.
+bis zu welchem Betrag geringfügige Verzugszinsen nicht erhoben und Vergütungszinsen nicht ausbezahlt werden.
 
-50
-51
-52
+4a. Kapitel:
+Leistungsabhängige Abgabeerhebung bei ausländischen
+Motorfahrzeugen66
+1. Abschnitt:67 Grundsatz
+Art. 25a
+Wer für ein im Ausland immatrikuliertes Motorfahrzeug (ausländisches Motorfahrzeug) abgabepflichtig ist, kann die für die Erhebung der Abgabe erforderlichen
+Daten wie folgt erfassen:
 
-14
+65
+66
+67
 
-Fassung gemäss Ziff. I der V vom 7. März 2008, in Kraft seit 1. April 2008
-(AS 2008 769).
-Fassung gemäss Ziff. I der V vom 7. März 2008, in Kraft seit 1. April 2008
-(AS 2008 769).
-SR 642.124
+a.
 
-Schwerverkehrsabgabeverordnung
+mit einem von der EZV zugelassenen Erfassungsgerät;
+
+b.
+
+mit einem interoperablen Erfassungsgerät eines europäischen Dienstes zur
+elektronischen Erhebung von Strassenbenützungsgebühren (European
+Electronic Toll Service; EETS-Anbieter); oder
+
+c.
+
+ohne Erfassungsgerät.
+
+Fassung gemäss Ziff. I der V vom 9. März 2018, in Kraft seit 1. Mai 2018
+(AS 2018 1521).
+Eingefügt durch Ziff. I der V vom 9. März 2018, in Kraft seit 1. Mai 2018
+(AS 2018 1521).
+Eingefügt durch Ziff. I der V vom 9. März 2018, in Kraft seit 1. Mai 2018
+(AS 2018 1521).
+
+15
 
 641.811
 
-3 Im Übrigen gelten die Artikel 15–19, 21, 22 Absätze 1bis und 2, 23 Absatz 3 sowie
-25 Absatz 1.53
-4 Für Motorfahrzeuge, deren Erfassungsgerät bei der Einfahrt in die Schweiz defekt
+Steuern
+
+2. Abschnitt:
+Motorfahrzeuge mit von der EZV zugelassenem Erfassungsgerät68
+Art. 2669
+
+Fahrzeuge mit Erfassungsgerät
+
+1 Die Fahrzeugführerin oder der Fahrzeugführer muss das von der EZV zugelassene
+
+Erfassungsgerät mit einer von der EZV abgegebenen Chipkarte sofort nach Erhalt,
+jedoch spätestens vor der nächsten Einfahrt in die Schweiz initialisieren oder initialisieren lassen. Auf Antrag kann die EZV eine Chipkarte für den Anhänger ausstellen.
+2 Im Übrigen gelten die Artikel 15–19, 21, 22 Absätze 1bis und 2, 23 Absatz 3 sowie
+25 Absatz 1.
+3 Für Motorfahrzeuge, deren Erfassungsgerät bei der Einfahrt in die Schweiz defekt
 
 ist, gelten die Artikel 27 und 28.
-Art. 27
 
-Fahrzeuge ohne Erfassungsgerät
+3. Abschnitt:70
+Motorfahrzeuge mit interoperablem Erfassungsgerät
+eines EETS-Anbieters
+Art. 26a
 
-1 Für Motorfahrzeuge ohne Erfassungsgerät muss die Fahrzeugführerin oder der
+Grundsatz
 
-Fahrzeugführer bei der Ein- und Ausfahrt die zur Erhebung der Abgabe erforderlichen Daten deklarieren. Für die Distanzermittlung ist der Fahrtschreiber massgebend.
-2 Im Übrigen gilt Artikel 22 Absatz 1bis.54
+1 Mit der Erfassung der für die Erhebung der Abgabe erforderlichen Daten und der
+
+Entrichtung der Abgabe kann ein EETS-Anbieter beauftragt werden, wenn:
+a.
+
+der EETS-Anbieter von der EZV zur Erbringung des Dienstes in der
+Schweiz zugelassen ist; und
+
+b.
+
+die abgabepflichtige Person im Motorfahrzeug ein Erfassungsgerät des
+beauftragten EETS-Anbieters installiert hat.
+
+2 Die
+
+Fahrzeugführerin oder der Fahrzeugführer muss bei der Einfahrt in die
+Schweiz nachweisen, dass der EETS-Anbieter mit der Fahrleistungserfassung und
+der Abgabeentrichtung beauftragt ist.
+
+3 Die Abgabeforderung erlischt mit der Bezahlung der Abgabe an die EZV.
+
+Art. 26b
+
+Zulassung von EETS-Anbietern
+
+1 Die EZV erteilt einem EETS-Anbieter die Zulassung, wenn dieser:
+
+a.
+
+68
+69
+70
+
+16
+
+in einem Mitgliedstaat des Europäischen Wirtschaftsraumes oder in der
+Schweiz niedergelassen ist;
+
+Fassung gemäss Ziff. I der V vom 9. März 2018, in Kraft seit 1. Mai 2018
+(AS 2018 1521).
+Fassung gemäss Ziff. I der V vom 9. März 2018, in Kraft seit 1. Mai 2018
+(AS 2018 1521).
+Eingefügt durch Ziff. I der V vom 9. März 2018, in Kraft seit 1. Mai 2018
+(AS 2018 1521).
+
+Schwerverkehrsabgabeverordnung
+
+b.
+
+641.811
+
+nachweist, dass er die technischen und betrieblichen Vorgaben des EFD
+erfüllt;
+
+c.
+
+die geforderte Sicherheit zur Sicherstellung der Abgabe leistet;
+
+d.
+
+ein Zustellungsdomizil in der Schweiz bezeichnet.
+
+2 Das EFD legt die technischen und betrieblichen Vorgaben fest.
+3 Die EZV kann eine Zulassung sistieren oder entziehen, wenn der EETS-Anbieter
+die Voraussetzung für die Zulassungserteilung nicht mehr vollumfänglich erfüllt.
+
+Art. 26c
+
+Pflichten der EETS-Anbieter
+
+1 Die EETS-Anbieter müssen:
+
+a.
+
+die abgabepflichtigen Personen und die Motorfahrzeuge, für die diese die
+Abgabe schulden, registrieren;
+
+b.
+
+der abgabepflichtigen Person ein Erfassungsgerät abgeben;
+
+c.
+
+die Fahrleistung der Motorfahrzeuge, für die die Abgabe geschuldet ist,
+erfassen;
+
+d.
+
+die für die Erhebung der Abgabe erforderlichen Daten an die EZV übermitteln;
+
+e.
+
+die Abgabe innerhalb der Zahlungsfrist der EZV bezahlen.
+
+2 Die Zulassung kann mit weiteren Auflagen verbunden werden.
+3 Die EETS-Anbieter erhalten für ihre Dienstleistungen gegenüber der EZV zur
+
+Erfassung und Übermittlung der Daten und zur Entrichtung der Abgabe ein Entgelt.
+Das EFD bestimmt dessen Höhe. Es kann eine Bezugsprovision vorsehen.
+Art. 26d
+
+Pflichten der abgabepflichtigen Person
+
+1 Die Fahrzeugführerin oder der Fahrzeugführer muss dafür sorgen, dass das Erfas-
+
+sungsgerät dauernd funktionstüchtig ist.
+2 Die
+
+abgabepflichtige Person muss sicherstellen, dass die dem EETS-Anbieter
+übermittelten und für die Erhebung der Abgabe erforderlichen Daten korrekt sind.
+
+3 Für Motorfahrzeuge, deren Erfassungsgerät bei der Einfahrt in die Schweiz defekt
+
+ist, gelten die Artikel 27 und 28.
+4 Stellt die Fahrzeugführerin oder der Fahrzeugführer während der Fahrt in der
+
+Schweiz einen Defekt des Erfassungsgerätes fest, so muss sie oder er diesen Umstand bei der Ausfahrt aus der Schweiz bei einer besetzten Zolldienststelle melden.
+Art. 26e
+
+Veranlagung
+
+1 Der EETS-Anbieter übermittelt die für die Erhebung der Abgabe erforderlichen
+
+Daten an die EZV.
+2 Artikel 23 gilt sinngemäss.
+
+17
+
+641.811
+
+Steuern
+
+3 Die EZV eröffnet die Veranlagungsverfügung der abgabepflichtigen Person in
+
+Papierform oder elektronisch. Der EETS-Anbieter gilt als zustellungsbevollmächtigt.
+Art. 26f
+
+Rechnungsstellung
+
+Die EZV stellt dem EETS-Anbieter die Summe aller Abgaben in Rechnung, die für
+die mit seinen Geräten erfassten Fahrten veranlagt wurde. Die Rechnungstellung
+erfolgt höchstens einmal wöchentlich.
+
+4. Abschnitt: Motorfahrzeuge ohne Erfassungsgerät71
+Art. 2772
+
+Pflichten der Fahrzeugführerinnen und -führer
+
+1 Die Fahrzeugführerin oder der Fahrzeugführer muss die zur Erhebung der Abgabe
+
+erforderlichen Daten bei der Einfahrt und bei der Ausfahrt deklarieren. Für die
+Distanzermittlung ist der Fahrtschreiber massgebend.
+2 Im Übrigen gelten die Artikel 22 Absatz 1bis und 23 Absatz 3.
 
 Art. 28
 
@@ -1052,11 +1296,8 @@ Fahrt im Inland als massgebendes Gewicht.
 so ist dies vor der Weiterfahrt auf dem entsprechenden Aufzeichnungsformular zu
 deklarieren. Als Bemessungsgrundlage gilt das höchste während des Aufenthalts im
 Inland erreichte Gesamtgewicht der Fahrzeugkombination.
-3 Wird der Anhänger in kontrollierter Umgebung abgestellt bzw. angekuppelt und
+3 …73
 
-liegt darüber eine schriftliche Bestätigung vor, so wird die Abgabe nach der Fahrleistung und dem jeweils massgebenden Gewicht erhoben. Die Zollverwaltung
-bezeichnet die Areale, die als kontrollierte Umgebung gelten, und die Stellen, die
-Bestätigungen erteilen dürfen.
 Art. 29
 
 Bezug der Abgabe
@@ -1065,27 +1306,55 @@ Bezug der Abgabe
 
 ten. Ein im Voraus bekannter Abgabebetrag kann bereits bei der Einfahrt erhoben
 werden.
-2 Für die Bezahlung der Abgabe können Debit- und Kreditkarten angenommen wer-
+2 Die EZV bezeichnet die zulässigen Zahlungsmittel und die dafür eingerichteten
 
-den. Die Zollverwaltung bezeichnet die zulässigen Zahlungsmittel und die zuständigen Zolldienststellen.
-3 Die Zollverwaltung kann unter Vorbehalt des Widerrufs Zahlungserleichterungen
+Zolldienststellen. Für die Bezahlung der Abgabe können insbesondere Debit-, Kredit
+und Tankkarten angenommen werden.74
+71
+72
+73
+74
 
-oder Zahlungsfristen gewähren. Sie kann die Gewährung von der Stellung einer
-Sicherheit abhängig machen.
+18
 
-53
-54
+Eingefügt durch Ziff. I der V vom 9. März 2018, in Kraft seit 1. Mai 2018
+(AS 2018 1521).
+Fassung gemäss Ziff. I der V vom 9. März 2018, in Kraft seit 1. Mai 2018
+(AS 2018 1521).
+Aufgehoben durch Ziff. I der V vom 9. März 2018, mit Wirkung seit 1. Mai 2018
+(AS 2018 1521).
+Fassung gemäss Ziff. I der V vom 9. März 2018, in Kraft seit 1. Mai 2018
+(AS 2018 1521).
 
-Fassung gemäss Ziff. I der V vom 27. Jan. 2016, in Kraft seit 1. März 2016
-(AS 2016 513).
-Eingefügt durch Ziff. I der V vom 27. Jan. 2016, in Kraft seit 1. März 2016
-(AS 2016 513).
-
-15
+Schwerverkehrsabgabeverordnung
 
 641.811
 
-Steuern
+2bis Die EZV kann für den Bezug der Abgabe Anbieter von Tankkarten beiziehen,
+wenn diese:
+
+a.
+
+in einem Mitgliedstaat des Europäischen Wirtschaftsraumes oder in der
+Schweiz niedergelassen sind;
+
+b.
+
+nachweisen, dass sie die technischen und betrieblichen Vorgaben des EFD
+erfüllen; und
+
+c.
+
+die geforderte Sicherheit zur Sicherstellung der Abgabe leisten.75
+
+2ter Das EFD legt die technischen und betrieblichen Vorgaben fest.76
+2quater Anbieter von Tankkarten erhalten für ihre Dienstleistungen gegenüber der
+EZV zum Bezug der Abgabe ein Entgelt. Das EFD bestimmt dessen Höhe. Es kann
+eine Bezugsprovision vorsehen.77
+3 Die EZV kann unter Vorbehalt des Widerrufs Zahlungserleichterungen oder Zah-
+
+lungsfristen gewähren. Sie kann die Gewährung von der Stellung einer Sicherheit
+abhängig machen.
 
 5. Kapitel: Pauschale Abgabeerhebung
 1. Abschnitt: Inländische Fahrzeuge
@@ -1115,7 +1384,23 @@ für weitere Zeit erhoben wurden, zurück.
 3 Bei Fahrzeugen mit Wechselschildern muss die Abgabe nur für das Fahrzeug mit
 
 dem höchsten Abgabesatz bezahlt werden.
+75
+76
+77
+
+Eingefügt durch Ziff. I der V vom 9. März 2018, in Kraft seit 1. Mai 2018
+(AS 2018 1521).
+Eingefügt durch Ziff. I der V vom 9. März 2018, in Kraft seit 1. Mai 2018
+(AS 2018 1521).
+Eingefügt durch Ziff. I der V vom 9. März 2018, in Kraft seit 1. Mai 2018
+(AS 2018 1521).
+
+19
+
+641.811
 Art. 32
+
+Steuern
 
 Rückerstattung bei Ausserverkehrsetzung
 
@@ -1129,12 +1414,12 @@ Rückerstattung für Auslandfahrten
 Halterin oder der Halter Anspruch auf die Rückerstattung von 1/360 der Jahresabgabe. Für Tage, an denen das Fahrzeug im Ausland und in der Schweiz verkehrt, besteht Anspruch auf den halben Rückerstattungsbetrag.
 2 Rückerstattungsgesuche
 
-sind innerhalb eines Jahres nach Ablauf der Abgabeperiode mit den entsprechenden Fahrtenkontrollen der Zollverwaltung einzureichen.
-Diese kann weitere Beweismittel verlangen.
+sind innerhalb eines Jahres nach Ablauf der Abgabeperiode mit den entsprechenden Fahrtenkontrollen der EZV einzureichen. Diese
+kann weitere Beweismittel verlangen.
 
 3 Beträge unter 50 Franken je Gesuch werden nicht zurückerstattet.
 
-Art. 33a55
+Art. 33a78
 
 Rückerstattung bei Miete für die Armee oder den Zivilschutz
 
@@ -1142,23 +1427,12 @@ Rückerstattung bei Miete für die Armee oder den Zivilschutz
 
 nachweislich für einen Zweck nach Artikel 3 Absatz 1 Buchstabe a oder abis verkehrt, hat die Halterin oder der Halter Anspruch auf die Rückerstattung von 1/360 der
 Jahresabgabe. Für Tage, an denen das Fahrzeug sowohl für einen solchen Zweck
-55
-
-16
-
-Eingefügt durch Ziff. I der V vom 27. Jan. 2016, in Kraft seit 1. März 2016
-(AS 2016 513).
-
-Schwerverkehrsabgabeverordnung
-
-641.811
-
 wie auch als der pauschalen Abgabe unterliegendes Fahrzeug verkehrt, besteht
 Anspruch auf den halben Rückerstattungsbetrag.
 2 Rückerstattungsgesuche
 
 sind innerhalb eines Jahres nach Ablauf der Abgabeperiode mit den entsprechenden Fahrtenkontrollen, Mietverträgen, Übernahme- und
-Übergabeprotokollen sowie mit Angabe des Verwendungszwecks der Zollverwaltung einzureichen. Diese kann weitere Beweismittel verlangen.
+Übergabeprotokollen sowie mit Angabe des Verwendungszwecks der EZV einzureichen. Diese kann weitere Beweismittel verlangen.
 
 3 Beträge unter 50 Franken je Gesuch werden nicht zurückerstattet.
 
@@ -1186,9 +1460,20 @@ d.
 
 ein Jahr.
 
-2 Zahlungsnachweis ist ein Ausweis der Zollverwaltung. Die Fahrzeugführerin oder
+2 Zahlungsnachweis ist ein Ausweis der EZV. Die Fahrzeugführerin oder der Fahr-
 
-der Fahrzeugführer muss diesen den Kontrollorganen auf Verlangen vorweisen.
+zeugführer muss diesen den Kontrollorganen auf Verlangen vorweisen.
+78
+
+20
+
+Eingefügt durch Ziff. I der V vom 27. Jan. 2016, in Kraft seit 1. März 2016
+(AS 2016 513).
+
+Schwerverkehrsabgabeverordnung
+
+641.811
+
 3 Abgabepflichtige Personen ohne gültigen Zahlungsnachweis müssen sich bei einer
 
 besetzten Zolldienststelle anmelden.
@@ -1213,21 +1498,15 @@ c.
 
 je 9 Prozent für einen bis elf aufeinander folgende Monate.
 
-2 Wird der Zahlungsnachweis vor Ablauf der Abgabeperiode der Zollverwaltung
+2 Wird der Zahlungsnachweis vor Ablauf der Abgabeperiode der EZV zurückgege-
 
-zurückgegeben, so besteht Anspruch auf anteilmässige Rückerstattung der Abgabe.
+ben, so besteht Anspruch auf anteilmässige Rückerstattung der Abgabe.
 3 Beträge bis 50 Franken werden nicht zurückerstattet.
-
-17
-
-641.811
-
-Steuern
 
 6. Kapitel: Solidarhaftung
 Art. 36
 
-Solidarisch haftbare Personen56
+Solidarisch haftbare Personen79
 
 1 Neben der Halterin oder dem Halter sind für die Abgabe sowie für allfällige Zinsen
 
@@ -1236,9 +1515,13 @@ a.
 
 die Halterin oder der Halter eines Zugfahrzeugs für einen mitgeführten fremden Anhänger;
 
-b. 57 die Halterin oder der Halter eines Anhängers, wenn die Halterin oder der
+b. 80 die Halterin oder der Halter eines Anhängers, wenn die Halterin oder der
 Halter des Zugfahrzeugs zahlungsunfähig ist oder erfolglos gemahnt wurde:
 im Umfang des Gesamtgewichts des Anhängers für die mit diesem zurückgelegten Kilometer;
+
+79
+80
+
 c.
 
 die Teilhaberinnen und Teilhaber einer einfachen Gesellschaft, Kollektivoder Kommanditgesellschaft im Rahmen ihrer zivilrechtlichen Haftbarkeit;
@@ -1253,8 +1536,19 @@ e.
 für die Abgabe einer juristischen Person, die ihren Sitz ohne Liquidation ins
 Ausland verlegt: die Organe persönlich bis zum Betrag des reinen Vermögens der juristischen Person.
 
-1bis Neben der Halterin oder dem Halter sind für die Abgabe sowie für allfällige
-Zinsen und Gebühren unter Vorbehalt der Artikel 36a und 36b solidarisch haftbar:
+Eingefügt durch Ziff. I der V vom 7. März 2008, in Kraft seit 1. April 2008
+(AS 2008 769).
+Fassung gemäss Ziff. I der V vom 7. März 2008, in Kraft seit 1. April 2008
+(AS 2008 769).
+
+21
+
+641.811
+
+Steuern
+
+1bis Neben der Halterin oder dem Halter sind für die leistungsabhängige Schwerverkehrsabgabe sowie für in diesem Zusammenhang anfallende allfällige Zinsen und
+Gebühren unter Vorbehalt der Artikel 36a und 36b solidarisch haftbar:81
 
 a.
 
@@ -1268,41 +1562,21 @@ b.
 die Eigentümerin oder der Eigentümer, die Vermieterin oder der Vermieter,
 die Leasinggeberin oder der Leasinggeber eines Anhängers, wenn dessen
 Halterin oder Halter zahlungsunfähig ist oder erfolglos gemahnt wurde: im
-Umfang des Gesamtgewichts des Anhängers für die mit diesem zurückgelegten Kilometer.58
+Umfang des Gesamtgewichts des Anhängers für die mit diesem zurückgelegten Kilometer.82
 
 2 Die abgabepflichtigen und die solidarisch haftbaren Personen müssen alle massge-
 
-benden Geschäftsunterlagen nach Artikel 962 des Obligationenrechts59 aufbewahren. Ist die Abgabeforderung nach Ablauf der Aufbewahrungsfrist noch nicht verjährt, so sind die Akten bis zum Eintritt der Verjährung aufzubewahren.
-56
-57
-58
-59
+benden Geschäftsunterlagen nach Artikel 962 des Obligationenrechts83 aufbewahren. Ist die Abgabeforderung nach Ablauf der Aufbewahrungsfrist noch nicht verjährt, so sind die Akten bis zum Eintritt der Verjährung aufzubewahren.
+Art. 36a84
 
-18
-
-Eingefügt durch Ziff. I der V vom 7. März 2008, in Kraft seit 1. April 2008
-(AS 2008 769).
-Fassung gemäss Ziff. I der V vom 7. März 2008, in Kraft seit 1. April 2008
-(AS 2008 769).
-Eingefügt durch Ziff. I der V vom 7. März 2008, in Kraft seit 1. April 2008
-(AS 2008 769).
-SR 220
-
-Schwerverkehrsabgabeverordnung
-
-Art. 36a60
-
-641.811
-
-Anfrage bei der Oberzolldirektion
+Anfrage bei der EZV
 
 1 Die nach Artikel 36 Absatz 1bis solidarisch haftbare Person, die einer Drittperson
 
 ein Zugfahrzeug oder einen Anhänger (Fahrzeug) zum Gebrauch überlassen will,
-kann im Rahmen des Vertragsabschlusses bei der Oberzolldirektion anfragen, ob die
-Drittperson (Vertragspartei) oder die Halterin oder der Halter des Fahrzeugs, falls es
-sich nicht um dieselbe Person handelt, zahlungsunfähig ist oder erfolglos gemahnt
-wurde.61
+kann im Rahmen des Vertragsabschlusses bei der EZV anfragen, ob die Drittperson
+(Vertragspartei) oder die Halterin oder der Halter des Fahrzeugs, falls es sich nicht
+um dieselbe Person handelt, zahlungsunfähig ist oder erfolglos gemahnt wurde.85
 2 Die Anfrage muss enthalten:
 
 a.
@@ -1316,27 +1590,45 @@ die Angaben zum Fahrzeug; und
 
 c.
 
-die schriftliche Einwilligung der Vertragspartei und gegebenenfalls der Halterin oder des Halters in die Auskunftserteilung durch die Oberzolldirektion.
+die schriftliche Einwilligung der Vertragspartei und gegebenenfalls der Halterin oder des Halters in die Auskunftserteilung durch die EZV.
 
 3 Falls die Vertragspartei oder gegebenenfalls die Halterin oder der Halter zahlungs-
 
-unfähig ist oder erfolglos gemahnt wurde, weist die Oberzolldirektion in ihrer Antwort die anfragende Person darauf hin, dass sie mit Vertragsabschluss solidarisch
-haftbar wird für die von diesem Zeitpunkt an geschuldeten Abgaben sowie allfällige
-Zinsen und Gebühren für das Fahrzeug.
-Art. 36b62
+unfähig ist oder erfolglos gemahnt wurde, weist die EZV in ihrer Antwort die anfragende Person darauf hin, dass sie mit Vertragsabschluss solidarisch haftbar wird für
+die von diesem Zeitpunkt an geschuldeten Abgaben sowie allfällige Zinsen und
+Gebühren für das Fahrzeug.
+81
+82
+83
+84
+85
 
-Spätere Mitteilung der Oberzolldirektion
+22
 
-Stellt die Oberzolldirektion nach Inverkehrsetzung des Fahrzeugs nach Artikel 36a
-Absatz 2 Buchstabe b fest, dass die Halterin oder der Halter zahlungsunfähig ist oder
-erfolglos gemahnt wurde, und erwägt sie, die nach Artikel 36 Absatz 1bis solidarisch
-haftbare Person der Solidarhaftung zu unterstellen, so teilt sie dieser Person schriftlich mit, dass sie für künftige Abgaben sowie für allfällige Zinsen und Gebühren für
-das Fahrzeug solidarisch haftet, wenn:
+Fassung gemäss Ziff. I der V vom 9. März 2018, in Kraft seit 1. Mai 2018
+(AS 2018 1521).
+Eingefügt durch Ziff. I der V vom 7. März 2008, in Kraft seit 1. April 2008
+(AS 2008 769).
+SR 220
+Eingefügt durch Ziff. I der V vom 7. März 2008, in Kraft seit 1. April 2008
+(AS 2008 769).
+Fassung gemäss Ziff. I der V vom 27. Jan. 2016, in Kraft seit 1. März 2016
+(AS 2016 513).
 
-60
-61
-62
+Schwerverkehrsabgabeverordnung
 
+Art. 36b86
+
+641.811
+
+Spätere Mitteilung der EZV
+
+Stellt die EZV nach Inverkehrsetzung des Fahrzeugs nach Artikel 36a Absatz 2
+Buchstabe b fest, dass die Halterin oder der Halter zahlungsunfähig ist oder erfolglos
+gemahnt wurde, und erwägt sie, die nach Artikel 36 Absatz 1bis solidarisch haftbare
+Person der Solidarhaftung zu unterstellen, so teilt sie dieser Person schriftlich mit,
+dass sie für künftige Abgaben sowie für allfällige Zinsen und Gebühren für das
+Fahrzeug solidarisch haftet, wenn:
 a.
 
 sie den Vertrag nicht innerhalb von 60 Tagen kündigt; oder
@@ -1344,19 +1636,6 @@ sie den Vertrag nicht innerhalb von 60 Tagen kündigt; oder
 b.
 
 alle ausstehenden Abgaben und allfällige Zinsen und Gebühren für das Fahrzeug nicht innerhalb von 60 Tagen vollständig bezahlt werden.
-
-Eingefügt durch Ziff. I der V vom 7. März 2008, in Kraft seit 1. April 2008
-(AS 2008 769).
-Fassung gemäss Ziff. I der V vom 27. Jan. 2016, in Kraft seit 1. März 2016
-(AS 2016 513).
-Eingefügt durch Ziff. I der V vom 7. März 2008, in Kraft seit 1. April 2008
-(AS 2008 769).
-
-19
-
-641.811
-
-Steuern
 
 7. Kapitel: Verwendung der Abgabe
 Art. 37
@@ -1371,22 +1650,47 @@ Verteilung des Anteils der Kantone
 
 1 10 Prozent des Kantonsanteils gelten als Mittel, die den Kantonen nach Artikel 19a
 
-des Schwerverkehrsabgabegesetzes vom 19. Dezember 199763 aus der Erhöhung der
-Abgabe ab 2008 zusätzlich zustehen.64
+des Schwerverkehrsabgabegesetzes vom 19. Dezember 199787 aus der Erhöhung der
+Abgabe ab 2008 zusätzlich zustehen.88
 2 13,5 Prozent des Kantonsanteils werden nach Artikel 39 vorab auf die Kantone mit
 
 Berg- und Randgebieten verteilt. Als Berg- und Randgebiete gelten die Regionen
-nach Anhang 2.65
+nach Anhang 2.89
 3 Die verbleibenden 76,5 Prozent des Kantonsanteils werden nach dem Verteilungs-
 
-schlüssel in Artikel 40 auf alle Kantone verteilt.66
-4 …67
+schlüssel in Artikel 40 auf alle Kantone verteilt.90
+4 …91
 
 Art. 39
 
 Verteilung auf Kantone mit Berg- und Randgebieten
 
 1 Massgebend für die Berechnung ist die besondere Betroffenheit:
+
+86
+87
+88
+89
+90
+91
+
+Eingefügt durch Ziff. I der V vom 7. März 2008, in Kraft seit 1. April 2008
+(AS 2008 769).
+SR 641.81
+Fassung gemäss Ziff. I der V vom 22. Nov. 2017, in Kraft seit 1. Jan. 2018
+(AS 2017 6789).
+Fassung gemäss Ziff. I der V vom 19. Aug. 2009, in Kraft seit 1. Jan. 2010
+(AS 2009 4333).
+Fassung gemäss Ziff. I der V vom 19. Aug. 2009, in Kraft seit 1. Jan. 2010
+(AS 2009 4333).
+Eingefügt durch Ziff. I der V vom 12. Sept. 2007 (AS 2007 4695). Aufgehoben durch
+Ziff. I der V vom 22. Nov. 2017, mit Wirkung seit 1. Jan. 2018 (AS 2017 6789).
+
+23
+
+641.811
+
+Steuern
 
 a.
 
@@ -1403,40 +1707,14 @@ des Strassengütertransportgewerbes in Berg- und Randgebieten.
 2 Alle drei Indikatoren werden gleich gewichtet.
 3 Die Berechnung erfolgt periodisch, mindestens aber alle zehn Jahre, nach dem
 
-Modell in Anhang 3.68
-
-63
-64
-65
-66
-67
-68
-
-20
-
-SR 641.81
-Fassung gemäss Ziff. I der V vom 22. Nov. 2017, in Kraft seit 1. Jan. 2018
-(AS 2017 6789).
-Fassung gemäss Ziff. I der V vom 19. Aug. 2009, in Kraft seit 1. Jan. 2010
-(AS 2009 4333).
-Fassung gemäss Ziff. I der V vom 19. Aug. 2009, in Kraft seit 1. Jan. 2010
-(AS 2009 4333).
-Eingefügt durch Ziff. I der V vom 12. Sept. 2007 (AS 2007 4695). Aufgehoben durch
-Ziff. I der V vom 22. Nov. 2017, mit Wirkung seit 1. Jan. 2018 (AS 2017 6789).
-Fassung gemäss Ziff. I der V vom 19. Aug. 2009, in Kraft seit 1. Jan. 2010
-(AS 2009 4333).
-
-Schwerverkehrsabgabeverordnung
-
+Modell in Anhang 3.92
 Art. 40
-
-641.811
 
 Verteilungsschlüssel für den verbleibenden Anteil
 
 1 Der verbleibende Anteil der Kantone am Reinertrag wird wie folgt auf diese ver-
 
-teilt (vgl. Berechnungsmodell Anhang 4):69
+teilt (vgl. Berechnungsmodell Anhang 4):93
 a.
 
 20 Prozent nach Strassenlänge:
@@ -1465,42 +1743,45 @@ keine Hauptstrassen ablösen;
 b.
 
 das Hauptstrassennetz nach Anhang 2 der Verordnung vom 7. November
-200770 über die Verwendung der zweckgebundenen Mineralölsteuer
+200794 über die Verwendung der zweckgebundenen Mineralölsteuer
 (MinVV);
 
 c.
 
 die Kantonsstrassen, abzüglich der Hauptstrassen und der geplanten Nationalstrassen, die Hauptstrassen ablösen, sowie die übrigen dem Motorfahrzeugverkehr geöffneten Strassen nach den Erhebungen des Bundesamtes
-für Statistik.71
+für Statistik.95
 
-3 Bezüglich der Strassenlasten gilt Artikel 30 MinVV.72
+3 Bezüglich der Strassenlasten gilt Artikel 30 MinVV.96
 4 Massgebend für die Zahl der Wohnbevölkerung ist die letzte Erhebung über die
 
-mittlere Wohnbevölkerung.73
-5 Massgebend für die steuerliche Belastung des Motorfahrzeugverkehrs durch die
+mittlere Wohnbevölkerung.97
+92
+93
+94
+95
+96
+97
 
-Kantone ist der Totalindex der Motorfahrzeugsteuern. Die Eidgenössische Steuerverwaltung ermittelt diese Indexzahl jährlich.74
+24
 
-69
-70
-71
-72
-73
-74
-
+Fassung gemäss Ziff. I der V vom 19. Aug. 2009, in Kraft seit 1. Jan. 2010
+(AS 2009 4333).
 Fassung gemäss Ziff. I der V vom 19. Aug. 2009, in Kraft seit 1. Jan. 2010
 (AS 2009 4333).
 SR 725.116.21
 Fassung gemäss Art. 35 der V vom 7. Nov. 2007 über die Verwendung der zweckgebundenen Mineralölsteuer, in Kraft seit 1. Jan. 2008 (AS 2007 5987).
 Fassung gemäss Art. 35 der V vom 7. Nov. 2007 über die Verwendung der zweckgebundenen Mineralölsteuer, in Kraft seit 1. Jan. 2008 (AS 2007 5987).
 Eingefügt durch Art. 35 der V vom 7. Nov. 2007 über die Verwendung der zweckgebundenen Mineralölsteuer, in Kraft seit 1. Jan. 2008 (AS 2007 5987).
-Eingefügt durch Art. 35 der V vom 7. Nov. 2007 über die Verwendung der zweckgebundenen Mineralölsteuer, in Kraft seit 1. Jan. 2008 (AS 2007 5987).
 
-21
+Schwerverkehrsabgabeverordnung
 
 641.811
 
-Steuern
+5 Massgebend für die steuerliche Belastung des Motorfahrzeugverkehrs durch die
+
+Kantone ist der Totalindex der Motorfahrzeugsteuern. Die EZV ermittelt diese
+Indexzahl gestützt auf die Angaben der Eidgenössischen Finanzverwaltung und des
+Bundesamtes für Statistik jährlich.98
 
 8. Kapitel: Kontrollen
 Art. 41
@@ -1522,11 +1803,11 @@ Nachprüfungen von Messgeräten verfügen.
 mitwirken. Den Vollzugsbehörden sind auf Verlangen alle Auskünfte zu geben und
 alle Bücher, Geschäftspapiere und Urkunden vorzulegen sowie Einblick in die elektronisch verarbeiteten Daten zu gewähren, die für den Vollzug dieser Verordnung
 von Bedeutung sind.
-Art. 4275
+Art. 4299
 
 Kontrolleinrichtungen
 
-Die Zollverwaltung kann ortsfeste und mobile Kontrolleinrichtungen betreiben.
+Die EZV kann ortsfeste und mobile Kontrolleinrichtungen betreiben.
 Art. 43
 
 Beweissicherung
@@ -1539,41 +1820,41 @@ Ausschluss der Haftung
 
 Wertminderungen und Kosten, die durch Kontrollen entstehen, werden nicht entschädigt.
 
+98
+
+99
+
+Eingefügt durch Art. 35 der V vom 7. Nov. 2007 über die Verwendung der zweckgebundenen Mineralölsteuer (AS 2007 5987). Fassung gemäss Ziff. I der V vom
+9. März 2018, in Kraft seit 1. Mai 2018 (AS 2018 1521).
+Fassung gemäss Ziff. I der V vom 27. Jan. 2016, in Kraft seit 1. März 2016
+(AS 2016 513).
+
+25
+
+641.811
+
+Steuern
+
 9. Kapitel: Schlussbestimmungen
 1. Abschnitt: Vollzug
 Art. 45
 
 Allgemeines
 
-1 Die
+1 Die kantonalen Vollzugsbehörden melden der EZV laufend die zur Erhebung der
 
-kantonalen Vollzugsbehörden melden der Zollverwaltung laufend die zur
-Erhebung der Abgabe erforderlichen Daten.
-
-2 Die Oberzolldirektion erlässt die zum Vollzug erforderlichen Weisungen.
+Abgabe erforderlichen Daten.
+2 Die EZV erlässt die zum Vollzug erforderlichen Weisungen.
 3 Die zu erhebende Abgabe beträgt mindestens 5 Franken.
+4 Für besondere Aufwendungen erheben die Vollzugsbehörden Gebühren nach ihren
 
-75
-
-22
-
-Fassung gemäss Ziff. I der V vom 27. Jan. 2016, in Kraft seit 1. März 2016
-(AS 2016 513).
-
-Schwerverkehrsabgabeverordnung
-
-641.811
-
-4 Für besondere Aufwendungen, namentlich für den Entzug von Kontrollschildern
-
-und für Mahnungen, erheben die Vollzugsbehörden Gebühren nach ihren jeweiligen
-Bestimmungen.
+jeweiligen Bestimmungen.100
 5 Die Vollzugsbehörden sind für ihren Aufwand beim Vollzug des SVAG und dieser
 
 Verordnung zu entschädigen. Das EFD regelt die Einzelheiten.
 6 Soweit das SVAG und diese Verordnung nichts anderes bestimmen, gelten für die
 
-von der Zollverwaltung zu vollziehenden Bestimmungen die Vorschriften der Zollgesetzgebung.
+von der EZV zu vollziehenden Bestimmungen die Vorschriften der Zollgesetzgebung.
 Art. 46
 
 Beiträge an Schwerverkehrskontrollen
@@ -1590,9 +1871,9 @@ Art. 47
 
 Vereinbarungen
 
-1 Die Zollverwaltung kann mit einzelnen abgabepflichtigen Personen Vereinbarun-
+1 Die EZV kann mit einzelnen abgabepflichtigen Personen Vereinbarungen treffen,
 
-gen treffen, welche die Veranlagung der Abgabe vereinfachen, namentlich über:
+welche die Veranlagung der Abgabe vereinfachen, namentlich über:
 a.
 
 das Deklarationsverfahren;
@@ -1612,6 +1893,18 @@ Sicherheitsleistung
 
 Vollzugsbehörden können Abgaben, Zinsen und Kosten, auch solche, die
 weder rechtskräftig festgesetzt noch fällig sind, sicherstellen lassen, wenn:
+
+100
+
+26
+
+Fassung gemäss Ziff. I der V vom 9. März 2018, in Kraft seit 1. Mai 2018
+(AS 2018 1521).
+
+Schwerverkehrsabgabeverordnung
+
+641.811
+
 a.
 
 deren Bezahlung als gefährdet erscheint;
@@ -1623,30 +1916,21 @@ die abgabepflichtige Person mit der Zahlung der Abgabe in Verzug ist.
 2 Die Sicherstellungsverfügung hat den Rechtsgrund der Sicherstellung, den sicher-
 
 zustellenden Betrag und die Stelle, welche die Sicherheiten entgegennimmt, anzugeben; sie gilt als Arrestbefehl im Sinne von Artikel 274 des Bundesgesetzes vom
-11. April 188976 über Schuldbetreibung und Konkurs.
+11. April 1889101 über Schuldbetreibung und Konkurs.
 3 Die Beschwerde gegen Sicherstellungsverfügungen richtet sich nach Artikel 23
 
 SVAG. Sie hat keine aufschiebende Wirkung.
-
-76
-
-SR 281.1
-
-23
-
-641.811
 Art. 49
-
-Steuern
 
 Abrechnung und Kontrollführung
 
-1 Zentrale Abrechnungs- und Kontrollstelle ist die Oberzolldirektion.
-2 Die Kantone rechnen periodisch mit der Oberzolldirektion nach deren Weisungen
-ab. Am Ende des Rechnungsjahres ist ein definitiver Abschluss zu erstellen.
+1 Zentrale Abrechnungs- und Kontrollstelle ist die EZV.
+2 Die Kantone rechnen periodisch mit der EZV nach deren Weisungen ab. Am Ende
+
+des Rechnungsjahres ist ein definitiver Abschluss zu erstellen.
 3 Das Rechnungsjahr ist das Kalenderjahr.
 
-Art. 5077
+Art. 50102
 
 Zahlungsverzug
 
@@ -1654,7 +1938,7 @@ Zahlungsverzug
 
 zahlungen oder Sicherheitsleistungen oder werden von den Vollzugsbehörden angeordnete Sicherungsmassnahmen durch die Halterin oder den Halter nicht umgesetzt,
 so wird die Halterin oder der Halter gemahnt; bleibt die Mahnung erfolglos, so kann
-die Zollverwaltung zusätzlich zu den Massnahmen nach Artikel 14a SVAG:
+die EZV zusätzlich zu den Massnahmen nach Artikel 14a SVAG:
 a.
 
 die Weiterfahrt mit dem Fahrzeug verweigern; oder
@@ -1667,7 +1951,11 @@ verhältnismässig ist.
 2 Wird die Abgabe für ein ausländisches Fahrzeug nicht bezahlt, unterbleiben Vor-
 
 auszahlungen oder Sicherheitsleistungen oder werden von den Vollzugsbehörden
-angeordnete Sicherungsmassnahmen durch die Halterin oder den Halter nicht umgesetzt, so kann die Zollverwaltung:
+angeordnete Sicherungsmassnahmen durch die Halterin oder den Halter nicht umgesetzt, so kann die EZV:
+
+101
+102
+
 a.
 
 die Weiterfahrt mit dem Fahrzeug verweigern; oder
@@ -1677,33 +1965,28 @@ b.
 das Fahrzeug beschlagnahmen, soweit dies unter den gegebenen Umständen
 verhältnismässig ist.
 
-Art. 50a78
+SR 281.1
+Fassung gemäss Ziff. I der V vom 27. Jan. 2016, in Kraft seit 1. März 2016
+(AS 2016 513).
+
+27
+
+641.811
+Art. 50a103
+
+Steuern
 
 Verweigerung und Entzug von Fahrzeugausweis und
 Kontrollschildern
 
-1 In den Fällen nach Artikel 14a SVAG kann die Oberzolldirektion die kantonale
-Vollzugsbehörde anweisen, den Fahrzeugausweis und die Kontrollschilder zu verweigern oder zu entziehen.
+1 In den Fällen nach Artikel 14a SVAG kann die EZV die kantonale Vollzugsbehörde anweisen, den Fahrzeugausweis und die Kontrollschilder zu verweigern oder zu
+entziehen.
 2 Nach einem Entzug des Fahrzeugausweises und der Kontrollschilder dürfen Wech-
 
 selschilder für nicht betroffene Fahrzeuge weiterverwendet werden.
 3 Die Beschwerde gegen Verfügungen der kantonalen Vollzugsbehörde richtet sich
 
-nach Artikel 23 SVAG. Sie hat keine aufschiebende Wirkung.
-
-77
-78
-
-24
-
-Fassung gemäss Ziff. I der V vom 27. Jan. 2016, in Kraft seit 1. März 2016
-(AS 2016 513).
-Eingefügt durch Ziff. I der V vom 7. März 2008, in Kraft seit 1. April 2008
-(AS 2008 769).
-
-Schwerverkehrsabgabeverordnung
-
-641.811
+nach Artikel 23 SVAG. Sie hat keine aufschiebende Wirkung.104
 
 2. Abschnitt: Revision und Erlass
 Art. 51
@@ -1711,7 +1994,7 @@ Art. 51
 Revision
 
 Die Revision von Verfügungen und Beschwerdeentscheiden richtet sich nach den
-Artikeln 66–68 des Verwaltungsverfahrensgesetzes vom 20. Dezember 196879.
+Artikeln 66–68 des Verwaltungsverfahrensgesetzes vom 20. Dezember 1968105.
 Art. 52
 
 Erlass der Abgabe
@@ -1725,34 +2008,48 @@ a.
 
 die kantonalen Vollzugsbehörden für die von ihnen veranlagten Fahrzeuge;
 
-b.
-
-die Oberzolldirektion für die von ihr veranlagten inländischen und ausländischen Fahrzeuge;
-
-c.
-
-die Zollkreisdirektionen für die übrigen ausländischen Fahrzeuge.
-
+b.106 die EZV für die von ihr veranlagten inländischen und ausländischen Fahrzeuge;
+c.107 …
 3 Es können nur rechtskräftig festgesetzte Abgabenbeträge erlassen werden.
 4 Wird in einem Beschwerdeverfahren gegen die Abgabenfestsetzung gleichzeitig
 
 ein Erlassgesuch gestellt, so wird das Beschwerdeverfahren sistiert, bis über das
 Erlassgesuch definitiv entschieden ist.
 
+103
+104
+105
+106
+107
+
+28
+
+Eingefügt durch Ziff. I der V vom 7. März 2008, in Kraft seit 1. April 2008
+(AS 2008 769).
+Fassung gemäss Ziff. I der V vom 9. März 2018, in Kraft seit 1. Mai 2018
+(AS 2018 1521).
+SR 172.021
+Fassung gemäss Ziff. I der V vom 9. März 2018, in Kraft seit 1. Mai 2018
+(AS 2018 1521).
+Aufgehoben durch Ziff. I der V vom 9. März 2018, mit Wirkung seit 1. Mai 2018
+(AS 2018 1521).
+
+Schwerverkehrsabgabeverordnung
+
+641.811
+
 3. Abschnitt: Datenschutz
 Art. 53
 
 Beschaffung von Daten
 
-1 Die
+1 Die EZV beschafft die Identitätsdaten und die Adressen sowie die Angaben über
 
-Zollverwaltung beschafft die Identitätsdaten und die Adressen sowie die
-Angaben über die Zahlungsverbindungen der abgabepflichtigen Personen.
-
+die Zahlungsverbindungen der abgabepflichtigen Personen.
 2 Die
 
 von den kantonalen Vollzugsbehörden und den Zollämtern übermittelten
-Daten werden von der Zollverwaltung zentral bearbeitet.
+Daten werden von der EZV zentral bearbeitet.
 Art. 54
 
 Datensicherheit
@@ -1766,17 +2063,7 @@ Die Vollzugsbehörden dürfen Daten, die Rückschlüsse auf bestimmte Personen
 zulassen, nur weitergeben:
 a.
 
-79
-
 zur Erfüllung gesetzlicher Aufgaben an Stellen des Bundes und der Kantone;
-
-SR 172.021
-
-25
-
-641.811
-
-Steuern
 
 b.
 
@@ -1808,18 +2095,26 @@ Aufhebung bisherigen Rechts
 Es werden aufgehoben:
 a.
 
-die Verordnung vom 23. Dezember 199980 über den Einbau von Geräten für
-den Vollzug des Schwerverkehrsabgabegesetzes im Jahr 2000;
+108
 
+die Verordnung vom 23. Dezember 1999108 über den Einbau von Geräten
+für den Vollzug des Schwerverkehrsabgabegesetzes im Jahr 2000;
+[AS 2000 341 937]
+
+29
+
+641.811
 b.
 
-die Verordnung vom 25. Juni 199781 über die Umladestationen des kombinierten Verkehrs.
+Steuern
+
+die Verordnung vom 25. Juni 1997109 über die Umladestationen des kombinierten Verkehrs.
 
 Art. 59
 
 Änderung bisherigen Rechts
 
-…82
+…110
 
 5. Abschnitt: Übergangsbestimmungen
 Art. 60
@@ -1829,35 +2124,21 @@ Zollausschlussgebiet Samnaun
 Inländische und ausländische Fahrzeuge, die der leistungsabhängigen Abgabeerhebung unterliegen, sowie vom Ausland direkt in die Talschaften Samnaun und
 Sampuoir einfahrende ausländische Fahrzeuge, die der pauschalen Abgabeerhebung
 unterliegen, sind bis zur Eröffnung eines Zollamts auf dem Gebiet dieser Talschaften von der Schwerverkehrsabgabe ausgenommen.
-
-80
-81
-82
-
-26
-
-[AS 2000 341 937]
-[AS 1997 1633, 1998 1648 2051]
-Die Änderungen können unter AS 2000 1170 konsultiert werden.
-
-Schwerverkehrsabgabeverordnung
-
-Art. 6183
-
-641.811
+Art. 61111
 
 Verwendung des Erfassungsgeräts
 
-Die von der Oberzolldirektion kostenlos abgegebenen Erfassungsgeräte dürfen
-weder verschenkt noch verkauft, vermietet oder ausgeliehen werden. Widerhandlungen werden mit Busse bis 5000 Franken geahndet.
-Art. 6284
-Art. 62a85
+Die von der EZV kostenlos abgegebenen Erfassungsgeräte dürfen weder verschenkt
+noch verkauft, vermietet oder ausgeliehen werden. Widerhandlungen werden mit
+Busse bis 5000 Franken geahndet.
+Art. 62112
+Art. 62a113
 
 Fahrzeuge der Abgabekategorie 2
 
 Fahrzeuge der Abgabekategorie 2 (EURO 3) werden bis zum 31. Dezember 2008
 zum Tarif der Abgabekategorie 3 veranlagt.
-Art. 62b86
+Art. 62b114
 
 Solidarhaftung
 
@@ -1865,36 +2146,44 @@ Die Solidarhaftung der Eigentümerin oder des Eigentümers, der Vermieterin oder
 des Vermieters, der Leasinggeberin oder des Leasinggebers nach Artikel 36 Absatz 1bis gilt nur für Verträge, die nach Inkrafttreten der Änderung vom 7. März 2008
 dieser Verordnung abgeschlossen worden sind.
 
+109
+110
+111
+
+[AS 1997 1633, 1998 1648 2051]
+Die Änderungen können unter AS 2000 1170 konsultiert werden.
+Fassung gemäss Ziff. I der V vom 15. Sept. 2004, in Kraft seit 1. Jan. 2005
+(AS 2004 4525).
+112 Aufgehoben durch Ziff. I der V vom 15. Sept. 2004, mit Wirkung seit 1. Jan. 2005
+(AS 2004 4525).
+113 Eingefügt durch Ziff. I der V vom 12. Sept. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 4695).
+114 Eingefügt durch Ziff I der V vom 7. März 2008, in Kraft seit 1. April 2008
+(AS 2008 769 1653).
+
+30
+
+Schwerverkehrsabgabeverordnung
+
+641.811
+
 6. Abschnitt: Inkrafttreten
 Art. 63
 Diese Verordnung tritt am 1. Januar 2001 in Kraft.
 
-83
-84
-85
-86
-
-Fassung gemäss Ziff. I der V vom 15. Sept. 2004, in Kraft seit 1. Jan. 2005
-(AS 2004 4525).
-Aufgehoben durch Ziff. I der V vom 15. Sept. 2004, mit Wirkung seit 1. Jan. 2005
-(AS 2004 4525).
-Eingefügt durch Ziff. I der V vom 12. Sept. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 4695).
-Eingefügt durch Ziff I der V vom 7. März 2008, in Kraft seit 1. April 2008
-(AS 2008 769 1653).
-
-27
+31
 
 641.811
 
 Steuern
 
-Anhang 187
+Anhang 1115
 (Art. 14)
 
 Abgabekategorien
 Die vollständigen Titel und Fundstellen der Rechtsvorschriften der EU sowie die
-Titel der UNECE-Reglemente und ihre Ergänzungen sind in Anhang 2 VTS88 aufgelistet.
+Titel der UNECE-Reglemente und ihre Ergänzungen sind in Anhang 2 VTS116
+aufgelistet.
 Die Stelle, bei der die UNECE-Reglemente eingesehen und bezogen werden können, ist in Artikel 3a Absatz 2 VTS genannt.
 
 1
@@ -1906,19 +2195,20 @@ Abgabekategorie 1
 –
 –
 
-87
-88
-89
+1.2
 
-28
+Abgabekategorie 2
+–
+–
+
+115
 
 EURO I / EURO 1, EURO 0 oder vorher
 EURO II / EURO 2
 EURO III / EURO 3
 Die massgebenden Abgasvorschriften sind nachfolgend aufgelistet:
-– Norm A (FAV 289 ab 1.10.1993) mit nachstehenden Grenzwerten:
-CO ≤ 4,0 / HC ≤ 1,1 / NOx ≤ 7,0 g/kWh / Partikel ≤ 0,15 / Partikel
-≤ 0,25 g/kWh für Motoren ≤ 0,7 l/Zyl. und > 3000/min
+– Norm A (FAV 2117 ab 1.10.1993) mit nachstehenden Grenzwerten: CO ≤ 4,0 / HC ≤ 1,1 / NOx ≤ 7,0 g/kWh / Partikel ≤ 0,15 /
+Partikel ≤ 0,25 g/kWh für Motoren ≤ 0,7 l/Zyl. und > 3000/min
 – Richtlinie 88/77/EWG in der Fassung der Richtlinie 91/542/EWG
 Grenzwerte Zeile B oder in der Fassung der Richtlinie 96/1/EG
 – Richtlinie 70/220/EWG in der Fassung der Richtlinie 96/69/EG
@@ -1934,38 +2224,43 @@ Grenzwerte Zeile A
 – UNECE-Reglement Nr. 83 Änderung 05 Grenzwerte Zeile A
 Die Abgabekategorie 1 gilt für Fahrzeuge, die weder die Kriterien der
 Abgabekategorie 2 noch diejenigen der Abgabekategorie 3 erfüllen.
+EURO IV / EURO 4
+EURO V / EURO 5
+Die massgebenden Abgasvorschriften sind nachfolgend aufgelistet:
 
 Fassung gemäss Ziff. II der V vom 23. Sept. 2016, in Kraft seit 1. Jan. 2017
 (AS 2016 3275).
-SR 741.41
-Verordnung vom 22. Okt. 1986 über die Abgasemissionen schwerer Motorwagen
+116 SR 741.41
+117 Verordnung vom 22. Okt. 1986 über die Abgasemissionen schwerer Motorwagen
 (AS 1986 1866, 1987 223, 1989 496, 1993 240, 1994 167, 1995 4425)
+
+32
 
 Schwerverkehrsabgabeverordnung
 
-1.2
+–
 
-Abgabekategorie 2
+–
+–
+–
+–
 –
 –
 
 1.3
 
-EURO IV / EURO 4
-EURO V / EURO 5
-Die massgebenden Abgasvorschriften sind nachfolgend aufgelistet:
-– Richtlinie 88/77/EWG in der Fassung der Richtlinie 1999/96/EG
+Richtlinie 88/77/EWG in der Fassung der Richtlinie 1999/96/EG
 Grenzwerte Zeile B1 und folgende oder in der Fassung der Richtlinie 2001/27/EG Grenzwerte Zeile B1 (inkl. Gasmotoren) und
 folgende
-– Richtlinie 70/220/EWG in der Fassung der Richtlinie 98/69/EG
+Richtlinie 70/220/EWG in der Fassung der Richtlinie 98/69/EG
 Grenzwerte Zeile B
-– Richtlinie 2005/55/EG in der ursprünglichen Fassung
-– Verordnung (EG) Nr. 715/2007 in der Fassung der Verordnung
+Richtlinie 2005/55/EG in der ursprünglichen Fassung
+Verordnung (EG) Nr. 715/2007 in der Fassung der Verordnung
 (EG) Nr. 692/2008 Grenzwerte Tabelle 1
-– UNECE-Reglement Nr. 49 Änderung 03 Grenzwerte Zeile B1 und
+UNECE-Reglement Nr. 49 Änderung 03 Grenzwerte Zeile B1 und
 folgende oder Änderung 04 Grenzwerte Zeile B1 (inkl. Gasmotoren) oder Änderung 05 Grenzwerte Zeile B1
-– UNECE-Reglement Nr. 83 Änderung 05 Grenzwerte Zeile B
-– UNECE-Reglement Nr. 83 Änderung 06
+UNECE-Reglement Nr. 83 Änderung 05 Grenzwerte Zeile B
+UNECE-Reglement Nr. 83 Änderung 06
 
 Abgabekategorie 3
 –
@@ -2000,16 +2295,7 @@ Die massgebenden Abgasvorschriften sind nachfolgend aufgelistet:
 Grenzwerte Zeile B oder in der Fassung der Richtlinie 96/1/EG
 – UNECE-Reglement Nr. 83 Änderung 04
 – UNECE-Reglement Nr. 49 Änderung 02 Grenzwerte Zeile B
-
-29
-
-641.811
-
-Steuern
-
-–
-
-Richtlinie 70/220/EWG in der Fassung der Richtlinie 98/69/EG
+– Richtlinie 70/220/EWG in der Fassung der Richtlinie 98/69/EG
 Grenzwerte Zeile A
 – Richtlinie 88/77/EWG in der Fassung der Richtlinie 1999/96/EG
 Grenzwerte Zeile A oder in der Fassung der Richtlinie
@@ -2017,6 +2303,12 @@ Grenzwerte Zeile A oder in der Fassung der Richtlinie
 – UNECE-Reglement Nr. 83 Änderung 05 Grenzwerte Zeile A
 – UNECE-Reglement Nr. 49 Änderung 03 Grenzwerte Zeile A oder
 Änderung 04 Grenzwerte Zeile A
+33
+
+641.811
+
+Steuern
+
 Die Abgabekategorie 1 gilt für Fahrzeuge, die weder die Kriterien der
 Abgabekategorie 2 noch diejenigen der Abgabekategorie 3 erfüllen.
 
@@ -2031,7 +2323,7 @@ Abgabekategorie 2
 Abgabekategorie 3
 –
 
-30
+34
 
 EURO IV / EURO 4
 EURO V / EURO 5
@@ -2047,7 +2339,6 @@ Grenzwerte Zeile B1 und folgende oder in der Fassung der Richtlinie 2001/27/EG G
 – UNECE-Reglement Nr. 83 Änderung 06
 – UNECE-Reglement Nr. 49 Änderung 03 Grenzwerte Zeile B1 und
 folgende oder Änderung 04 Grenzwerte Zeile B1 und folgende oder Änderung 05 Grenzwerte Zeile B1
-
 EURO VI / EURO 6 oder später
 Die massgebenden Abgasvorschriften sind nachfolgend aufgelistet:
 – Verordnung (EG) Nr. 715/2007 in der Fassung der Verordnung
@@ -2061,7 +2352,7 @@ Die Emissionsklasse EURO VI / EURO 6 bleibt mindestens bis 31. Dezember 2020 in 
 Schwerverkehrsabgabeverordnung
 
 641.811
-Anhang 1a90
+Anhang 1a118
 (Art. 14a)
 
 Anforderungen an Motorwagen, die mit Partikelfiltersystem
@@ -2079,34 +2370,32 @@ Bei inländischen Motorwagen der Emissionsklassen EURO II / EURO 2 und
 EURO III / EURO 3 muss das nachträglich eingebaute Partikelfiltersystem
 mindestens die Partikelgrenzwerte von Motorwagen der Emissionsklasse
 EURO IV / EURO 4 erreichen.
-Zudem sind die Filterliste91 des Bundesamts für Umwelt und das Merkblatt
-des Bundesamts für Strassen betreffend den nachträglichen Einbau von Partikelfiltern92 zu berücksichtigen.
+Zudem sind die Filterliste119 des Bundesamts für Umwelt und das Merkblatt
+des Bundesamts für Strassen betreffend den nachträglichen Einbau von Partikelfiltern120 zu berücksichtigen.
 Bei ausländischen Motorwagen der Emissionsklassen EURO II / EURO 2
 und EURO III / EURO 3 muss das eingebaute Partikelfiltersystem dasselbe
 Niveau der Partikelminderung wie bei inländischen Motorwagen erreichen.
 
 c.
 
-90
-91
-92
-
 Es ist nachzuweisen, dass das Partikelfiltersystem die Anforderungen nach
 Buchstabe b erfüllt. Der Nachweis wird erbracht durch einen entsprechenden
 Eintrag im Fahrzeugausweis oder in der Zulassungsbescheinigung beziehungsweise durch eine andere gleichwertige, von den nationalen Verkehrszulassungsbehörden ausgestellte Bestätigung. Der Nachweis ist im Motorfahrzeug mitzuführen.
 
+118
+
 Eingefügt durch Ziff. II Abs. 2 der V vom 23. Nov. 2011, in Kraft seit 1. Jan. 2012
 (AS 2011 5947).
-www.bafu.admin.ch/partikelfilterliste/index.html
-Merkblatt betreffend den nachträglichen Einbau von Partikelfiltern vom 4. April 2006.
+119 www.bafu.admin.ch/partikelfilterliste/index.html
+120 Merkblatt betreffend den nachträglichen Einbau von Partikelfiltern vom 4. April 2006.
 
-31
+35
 
 641.811
 
 Steuern
 
-Anhang 293
+Anhang 2121
 (Art. 38 Abs. 2)
 
 Zugehörigkeit der Gemeinden zum Berg- und Randgebiet
@@ -2248,9 +2537,9 @@ Sarganserland
 3101–3105
 1608, 1618, 1624, 3291–3298, 3311, 3316
 
-93
+121
 
-32
+36
 
 Fassung gemäss Ziff. II Abs. 1 der V vom 19. Aug. 2009, in Kraft seit 1. Jan. 2010
 (AS 2009 4333).
@@ -2438,13 +2727,13 @@ Jura
 6501–6511
 6701–6728, 6741–6759, 6771–6806
 
-33
+37
 
 641.811
 
 Steuern
 
-Anhang 394
+Anhang 3122
 (Art. 39 Abs. 3)
 
 Kantonsanteile
@@ -2577,9 +2866,10 @@ Total
 55
 
 * Beispielrechnung
-94
 
-34
+122
+
+38
 
 Fassung gemäss Ziff. II Abs. 1 der V vom 19. Aug. 2009, in Kraft seit 1. Jan. 2010
 (AS 2009 4333). Vormals: Anhang 2.
@@ -2588,7 +2878,7 @@ Fassung gemäss Ziff. II Abs. 1 der V vom 19. Aug. 2009, in Kraft seit 1. Jan. 2
 
 Schwerverkehrsabgabeverordnung
 
-Anhang 495
+Anhang 4123
 (Art. 40 Abs. 1)
 
 Kantonsanteile an der leistungsabhängigen Schwerverkehrsabgabe*
@@ -2611,9 +2901,9 @@ ZG
 FR
 SO
 
-95
+123
 
-35
+39
 
 192
 494
@@ -2978,7 +3268,7 @@ Total
 
 * Beispielrechnung
 
-36
+40
 
 Strassenausgaben netto
 in 1000 Fr.
