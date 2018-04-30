@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "172.200"
 title: "Verordnung über das Personal des Staates Wallis"
 lang: "fr"
-version: "2011-07-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/172.200/versions/2357/show_as_json"
+version: "2018-05-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/172.200/versions/2414/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32193"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Ordonnance<br>sur le personnel de l'Etat du Valais
 
 (OcPers)
 
-du 22.06.2011 (état 01.07.2011)
+du 22.06.2011 (état 01.05.2018)
 
 Le Conseil d'Etat du canton du Valais
 
@@ -321,13 +321,15 @@ ordonne:
 
 ###### Art. 33 Lieu de travail
 
-<sup>1</sup> Un lieu de travail est attribué à chaque employé.
+<sup>1</sup> Un lieu de travail est attribué à chaque employé. Ce dernier doit figurer dans la décision d’engagement. \*
 
 <sup>2</sup> Si l’activité l’exige, plusieurs lieux de travail peuvent être attribués à un employé. Ces derniers doivent figurer dans la décision d’engagement.
 
-<sup>3</sup> Le lieu de travail peut être modifié conformément à l’article 54 alinéa 3 LcPers, ce par décision complémentaire de l’autorité d’engagement.
+<sup>2<sup>bis</sup></sup> Si les besoins organisationnels du service l’exigent, une adaptation des lieux de travail multiples au sein d’un même service relève d’une décision de la compétence du chef de service. \*
 
-<sup>4</sup> Un lieu de travail devient habituel dès que la durée prévisible d’activité en ce lieu dépasse le mois.
+<sup>3</sup> En cas de transfert d’un employé, l’article 54 alinéa 3 LcPers s’applique pour la modification du lieu de travail. \*
+
+<sup>4</sup> … \*
 
 ###### Art. 34 Protection de la personnalité
 
@@ -473,9 +475,17 @@ RCV BO/Abl. 26/2011
 | Adoption | Entrée en vigueur | Elément | Modification | Source publication |
 |---|---|---|---|---|
 | 22.06.2011 | 01.07.2011 | Acte législatif | première version | BO/Abl. 26/2011 |
+| 21.02.2018 | 01.05.2018 | Art. 33 al. 1 | modifié | BO/Abl. 11/2018 |
+| 21.02.2018 | 01.05.2018 | Art. 33 al. 2<sup>bis</sup> | introduit | BO/Abl. 11/2018 |
+| 21.02.2018 | 01.05.2018 | Art. 33 al. 3 | modifié | BO/Abl. 11/2018 |
+| 21.02.2018 | 01.05.2018 | Art. 33 al. 4 | abrogé | BO/Abl. 11/2018 |
 
 # Tableau des modifications par disposition
 
 | Elément | Adoption | Entrée en vigueur | Modification | Source publication |
 |---|---|---|---|---|
 | Acte législatif | 22.06.2011 | 01.07.2011 | première version | BO/Abl. 26/2011 |
+| Art. 33 al. 1 | 21.02.2018 | 01.05.2018 | modifié | BO/Abl. 11/2018 |
+| Art. 33 al. 2<sup>bis</sup> | 21.02.2018 | 01.05.2018 | introduit | BO/Abl. 11/2018 |
+| Art. 33 al. 3 | 21.02.2018 | 01.05.2018 | modifié | BO/Abl. 11/2018 |
+| Art. 33 al. 4 | 21.02.2018 | 01.05.2018 | abrogé | BO/Abl. 11/2018 |

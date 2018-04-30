@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "172.200"
 title: "Verordnung über das Personal des Staates Wallis"
 lang: "de"
-version: "2011-07-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/172.200/versions/2357/show_as_json"
+version: "2018-05-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/172.200/versions/2414/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32193"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über das Personal des Staates Wallis
 
 (kVPers)
 
-vom 22.06.2011 (Stand 01.07.2011)
+vom 22.06.2011 (Stand 01.05.2018)
 
 Der Staatsrat des Kantons Wallis
 
@@ -321,13 +321,15 @@ verordnet:
 
 ###### Art. 33 Arbeitsort
 
-<sup>1</sup> Jedem Angestellten wird ein Arbeitsort zugeteilt.
+<sup>1</sup> Jedem Angestellten wird ein Arbeitsort zugeteilt. Letzterer muss auf dem Anstellungsentscheid aufgeführt sein. \*
 
 <sup>2</sup> Falls es die Tätigkeit verlangt, können einem Angestellten mehrere Arbeitsorte zugeteilt werden. Letztere müssen auf dem Anstellungsentscheid aufgeführt sein.
 
-<sup>3</sup> Der Arbeitsort kann gemäss Artikel 54 Absatz 3 kGPers durch eine zusätzliche Verfügung der Anstellungsbehörde abgeändert werden.
+<sup>2<sup>bis</sup></sup> Falls es die organisatorischen Bedürfnisse der Dienststelle erfordern, fällt eine Anpassung mehrerer Arbeitsorte innerhalb der gleichen Dienststelle in die Kompetenz des Dienstchefs. \*
 
-<sup>4</sup> Ein Arbeitsort wird offiziell, wenn die voraussichtliche Dauer der Tätigkeit an diesem Ort einen Monat übersteigt.
+<sup>3</sup> Im Falle eines Transfers eines Angestellten wird für die Änderung des Arbeitsortes der Artikel 54 Absatz 3 des kGPers angewendet. \*
+
+<sup>4</sup> … \*
 
 ###### Art. 34 Schutz der Persönlichkeit
 
@@ -473,9 +475,17 @@ CSW BO/Abl. 26/2011
 | Beschluss | Inkrafttreten | Element | Änderung | Quelle Publikation |
 |---|---|---|---|---|
 | 22.06.2011 | 01.07.2011 | Erlass | Erstfassung | BO/Abl. 26/2011 |
+| 21.02.2018 | 01.05.2018 | Art. 33 Abs. 1 | geändert | BO/Abl. 11/2018 |
+| 21.02.2018 | 01.05.2018 | Art. 33 Abs. 2<sup>bis</sup> | eingefügt | BO/Abl. 11/2018 |
+| 21.02.2018 | 01.05.2018 | Art. 33 Abs. 3 | geändert | BO/Abl. 11/2018 |
+| 21.02.2018 | 01.05.2018 | Art. 33 Abs. 4 | aufgehoben | BO/Abl. 11/2018 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
 |---|---|---|---|---|
 | Erlass | 22.06.2011 | 01.07.2011 | Erstfassung | BO/Abl. 26/2011 |
+| Art. 33 Abs. 1 | 21.02.2018 | 01.05.2018 | geändert | BO/Abl. 11/2018 |
+| Art. 33 Abs. 2<sup>bis</sup> | 21.02.2018 | 01.05.2018 | eingefügt | BO/Abl. 11/2018 |
+| Art. 33 Abs. 3 | 21.02.2018 | 01.05.2018 | geändert | BO/Abl. 11/2018 |
+| Art. 33 Abs. 4 | 21.02.2018 | 01.05.2018 | aufgehoben | BO/Abl. 11/2018 |
