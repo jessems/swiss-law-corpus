@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "133.111"
 title: "Ausführungsbestimmungen über die Aufgaben und Gliederung der Departemente"
 lang: "de"
-version: "2017-01-01"
-source: "https://gdb.ow.ch/api/de/texts_of_law/133.111/versions/1148/show_as_json"
+version: "2018-05-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/133.111/versions/1285/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12718"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ausführungsbestimmungen<br>über die Aufgaben und Gliederung der Departemente
 
-vom 04.06.2002 (Stand 01.01.2017)
+vom 04.06.2002 (Stand 01.05.2018)
 
 Der Regierungsrat des Kantons Obwalden,
 
@@ -82,7 +82,7 @@ beschliesst:
   -  Banken, Bankdienstleistungen;
 - d. \* Steuerverwaltung:
   -  Steuern,
-  -  Grundstückschätzung,
+  -  nichtlandwirtschaftliche Grundstückschätzung,
   -  …
 - e. \* Gesundheitsamt:
   -  Gesundheitsvorsorge (eingeschlossen Krankheitsbekämpfung, Schulgesundheitsdienst),
@@ -203,7 +203,8 @@ beschliesst:
   -  Allgemeine und ökologische Direktzahlungen mit: Agrardatenerhebung,
   -  Umweltschutz mit: Luftreinhaltung, Lärmschutz, Störfallvorsorge, nichtionisierende Strahlen, Abfallbewirtschaftung, Sonderabfälle, wassergefährdende Flüssigkeiten, qualitativer und quantitativer Gewässerschutz, Bodenschutz, umweltgefährdende Stoffe, Organismen,
   -  Fischerei,
-  -  Gewässernutzung, Wärmenutzung aus Wasser und Boden.
+  -  Gewässernutzung, Wärmenutzung aus Wasser und Boden;
+  -  landwirtschaftliche Grundstückschätzung.
 
 <sup>2</sup> Dem Volkswirtschaftsdepartement ist zugewiesen:
 
@@ -315,10 +316,11 @@ geändert durch:
 - Nachtrag vom 31. Januar 2012, in Kraft seit 1. April 2012 (OGS 2012, 8),
 - Nachtrag vom 13. März 2012, in Kraft seit 1. Juli 2012 (OGS 2012, 24),
 - Ausführungsbestimmungen zur Verordnung betreffend die Einführung des Kindes- und Erwachsenenschutzrechts vom 26. Juni 2012, in Kraft seit 1. Januar 2013 (OGS 2012, 48),
-- Kinder- und Jugendförderungsgesetz vom 6. Dezember 2012, in Kraft seit 1. Februar 2013 (OGS 2012, 69 und 2013, 2)
+- Kinder- und Jugendförderungsgesetz vom 6. Dezember 2012, in Kraft seit 1. Februar 2013 (OGS 2012, 69 und 2013, 2),
 - Ausführungsbestimmungen zum Bundesgesetz über das Bergführerwesen und Anbieten weiterer Risikoaktivitäten vom 21. Mai 2013, in Kraft seit 1. Januar 2014 (OGS 2013, 28),
-- Nachtrag vom 25. Oktober 2016, in Kraft seit 1. November 2016 (OGS 2016, 56)
-- Ausführungsbestimmungen über das Konsolidierung- und Aufgabenüberprüfungspaket vom 8. November 2016 (OGS 2016, 64)
+- Nachtrag vom 25. Oktober 2016, in Kraft seit 1. November 2016 (OGS 2016, 56),
+- Ausführungsbestimmungen über das Konsolidierung- und Aufgabenüberprüfungspaket vom 8. November 2016 (OGS 2016, 64),
+- Nachtrag vom 10. April 2018, in Kraft seit 1. Mai 2018 (OGS 2018, 7)
 
 OGS 2002, 33
 
@@ -435,6 +437,9 @@ OGS 2002, 33
 | 25.10.2016 | 01.11.2016 | Art. 3 Abs. 1, b., 8. | geändert | OGS 2016, 56 |
 | 25.10.2016 | 01.11.2016 | Art. 3 Abs. 1, c., 3. | eingefügt | OGS 2016, 56 |
 | 08.11.2016 | 01.01.2017 | Art. 3 Abs. 1, f., 8. | geändert | OGS 2016, 64 |
+| 10.04.2018 | 01.05.2018 | Art. 2 Abs. 1, d., 2. | geändert | OGS 2018, 7 |
+| 10.04.2018 | 01.05.2018 | Art. 4 Abs. 1, d., 9. | geändert | OGS 2018, 7 |
+| 10.04.2018 | 01.05.2018 | Art. 4 Abs. 1, d., 10. | eingefügt | OGS 2018, 7 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -453,6 +458,7 @@ OGS 2002, 33
 | Art. 2 Abs. 1, c., 5. | 14.12.2010 | 01.01.2011 | aufgehoben | OGS 2010, 96 |
 | Art. 2 Abs. 1, c., 9. | 31.01.2012 | 01.04.2012 | geändert | OGS 2012, 8 |
 | Art. 2 Abs. 1, d. | 21.09.2004 | 01.01.2005 | geändert | OGS 2004, 57 |
+| Art. 2 Abs. 1, d., 2. | 10.04.2018 | 01.05.2018 | geändert | OGS 2018, 7 |
 | Art. 2 Abs. 1, d., 3. | 10.06.2008 | 01.07.2008 | geändert | OGS 2008, 49 |
 | Art. 2 Abs. 1, d., 3. | 13.03.2012 | 01.07.2012 | aufgehoben | OGS 2012, 24 |
 | Art. 2 Abs. 1, e. | 10.06.2008 | 01.07.2008 | eingefügt | OGS 2008, 49 |
@@ -522,6 +528,8 @@ OGS 2002, 33
 | Art. 4 Abs. 1, d., 2. | 10.06.2008 | 01.07.2008 | geändert | OGS 2008, 49 |
 | Art. 4 Abs. 1, d., 3. | 10.06.2008 | 01.07.2008 | geändert | OGS 2008, 49 |
 | Art. 4 Abs. 1, d., 4. | 10.06.2008 | 01.07.2008 | aufgehoben | OGS 2008, 49 |
+| Art. 4 Abs. 1, d., 9. | 10.04.2018 | 01.05.2018 | geändert | OGS 2018, 7 |
+| Art. 4 Abs. 1, d., 10. | 10.04.2018 | 01.05.2018 | eingefügt | OGS 2018, 7 |
 | Art. 4 Abs. 2, b. | 18.10.2005 | 01.01.2006 | geändert | OGs 2005, 70 |
 | Art. 4 Abs. 2, b. | 10.06.2008 | 01.07.2008 | aufgehoben | OGS 2008, 49 |
 | Art. 5 Abs. 1, b. | 09.02.2010 | 01.07.2010 | geändert | OGS 2010, 5 |
