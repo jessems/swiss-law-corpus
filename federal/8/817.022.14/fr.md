@@ -5,16 +5,18 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/155"
 title: "Ordonnance du DFI du 16 décembre 2016 sur les compléments alimentaires (OCAl)"
 short: "OCAl"
 lang: "fr"
-version: "2017-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/155/20170501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2017-155-20170501-fr-pdf-a.pdf"
+version: "2018-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/155/20180501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2017-155-20180501-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
-817.022.14
 Ordonnance du DFI
 sur les compléments alimentaires
+
+817.022.14
+
 (OCAl)
-du 16 décembre 2016 (Etat le 1er mai 2017)
+du 16 décembre 2016 (Etat le 1er mai 2018)
 
 Le Département fédéral de l’intérieur (DFI),
 vu les art. 10, al. 4, let. a, 12, al. 3, 14, al. 1, 25, al. 2, 26, al. 3, et 36, al. 3 et 4, de
@@ -58,23 +60,21 @@ les substances qui remplissent l’une des conditions suivantes:
 1. elles sont autorisées en vertu de l’ordonnance du DFI du 16 décembre
 2016 sur les nouvelles sortes de denrées alimentaires2 et peuvent être
 utilisées dans les compléments alimentaires,
+2. elles ont été autorisées par l’OSAV comme nouvelles sortes de denrées
+alimentaires;
 
 RO 2017 1285
 1
 RS 817.02
+2
+RS 817.022.2
 
 1
 
 817.022.14
+d.
 
 Denrées alimentaires et objets usuels
-
-2.
-
-elles ont été autorisées par l’OSAV comme nouvelles sortes de denrées
-alimentaires;
-
-d.
 
 d’autres denrées alimentaires; les let. a à c sont réservées.
 
@@ -130,17 +130,12 @@ l’annexe 1.
 
 doivent être compris par dose journalière recommandée:
 
-2
 3
 4
+5
+6
 
 2
-
-RS 817.022.2
-RS 817.022.32
-RS 817.022.16
-
-Compléments alimentaires. O du DFI
 
 a.
 
@@ -149,6 +144,13 @@ pour les cultures de bactéries vivantes: au moins 108 UFC5;
 b.
 
 pour la lactase: 4500 unités FCC6.
+
+RS 817.022.32
+RS 817.022.16
+UFC = unités formant colonie
+FCC = Food Chemicals Codex
+
+Compléments alimentaires. O du DFI
 
 817.022.14
 
@@ -208,25 +210,7 @@ les additifs, définis dans l’annexe du règlement (UE) n° 231/20128, sont ap
 
 n’ont pas été définis, les critères de pureté généralement reconnus, recommandés par
 des organismes internationaux comme la FAO et l’OMS et les pharmacopées européennes, sont applicables.
-
-5
-6
-7
-8
-
-UFC = unités formant colonie
-FCC = Food Chemicals Codex
-ICSP; www.the-icsp.org
-Règlement (UE) n° 231/2012 de la Commission du 9 mars 2012 établissant les spécifications des additifs alimentaires énumérés aux annexes II et III du règlement (CE)
-n° 1333/2008 du Parlement européen et du Conseil, JO L 83 du 22.3.2012, p. 1 ; modifié
-en dernier lieu par le règlement (UE) n° 2015/1739, JO L 253 du 30.09.2015, p. 3
-
-3
-
-817.022.14
 Art. 6
-
-Denrées alimentaires et objets usuels
 
 Actualisation des annexes
 
@@ -235,19 +219,44 @@ Actualisation des annexes
 techniques et des législations des principaux partenaires commerciaux de la Suisse.
 2 Il peut édicter des dispositions transitoires.
 
+7
+8
+
+ICSP; www.the-icsp.org
+Règlement (UE) n° 231/2012 de la Commission du 9 mars 2012 établissant les spécifications des additifs alimentaires énumérés aux annexes II et III du règlement (CE)
+n° 1333/2008 du Parlement européen et du Conseil, JO L 83 du 22.3.2012, p. 1 ; modifié
+en dernier lieu par le règlement (UE) n° 2015/1739, JO L 253 du 30.09.2015, p. 3
+
+3
+
+817.022.14
+Art. 6a9
+
+Denrées alimentaires et objets usuels
+
+Disposition transitoire de la modification du 12 mars 2018
+
+Les denrées alimentaires non conformes à la modification du 12 mars 2018 peuvent
+encore être importées et fabriquées selon l’ancien droit jusqu’au 30 avril 2019 et
+remises au consommateur jusqu’à épuisement des stocks.
 Art. 7
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er mai 2017.
 
+9
+
 4
+
+Introduit par le ch. I de l’O de l’OSAV du 12 mars 2018, en vigueur depuis le
+1er mai 2018 (RO 2018 1335).
 
 817.022.14
 
 Compléments alimentaires. O du DFI
 
-Annexe 1
+Annexe 110
 (art. 2, al. 3, let. a, b, et 5, 3, al. 4, let. b, et 7, let. e)
 
 Vitamines, sels minéraux et autres substances: quantités maximales admises pour les adultes
@@ -256,11 +265,6 @@ Vitamines et sels minéraux
 
 1 Vitamines
 Acide folique/folate
-
-Quantités maximales admises pour
-les adultes par dose journalière
-recommandée
-
 Acide pantothénique
 Bêta-carotène (provitamine A)
 Biotine
@@ -274,6 +278,14 @@ Vitamine C
 Vitamine D
 Vitamine E
 Vitamine K
+
+10
+
+5
+
+Quantités maximales admises pour
+les adultes par dose journalière
+recommandée
 
 600 µg
 800 µg
@@ -289,25 +301,19 @@ Vitamine K
 300 mg
 20 µg
 36 mg
-225 μg
-
-2 Sels minéraux
-Calcium
-Chlore
-
-1000 mg
-800 mg
-
-5
+225 µg
 
 Avertissements (italique), mention concernant le groupe cible spécifique, conditions
 d’utilisation
 
-Pour les femmes enceintes jusqu’à la douzième semaine de grossesse
+Pour les femmes souhaitant avoir un enfant et les femmes enceintes
+jusqu’à la douzième semaine de grossesse
 
 «Il est conseillé aux personnes sous traitement anticoagulant de
 consulter leur médecin avant de consommer des préparations à base
 de vitamine K.
+
+Mise à jour selon le ch. II de l’O de l’OSAV du 12 mars 2018, en vigueur depuis le 1er mai 2018 (RO 2018 1335).
 
 817.022.14
 
@@ -315,14 +321,28 @@ Denrées alimentaires et objets usuels
 
 Vitamines et sels minéraux
 
+2 Sels minéraux
+Calcium
+Chlore
+Chrome
+Cuivre
+Fer
+Iode
+Magnésium
+Manganèse
+Molybdène
+Phosphore
+Potassium
+Sélénium
+Silicium
+Zinc
+
 Quantités maximales admises pour
 les adultes par dose journalière
 recommandée
 
-Chrome
-Cuivre
-Fer
-
+1000 mg
+800 mg
 40 µg
 1 mg
 14 mg
@@ -335,18 +355,9 @@ Fer
 700 mg
 2000 mg
 60 µg
-200 mg
+200 mg; en tant que silicium
+organique (monométhylsilanetriol): 10,40 mg
 15 mg
-
-Iode
-Magnésium
-Manganèse
-Molybdène
-Phosphore
-Potassium
-Sélénium
-Silicium
-Zinc
 
 Avertissements (italique), mention concernant le groupe cible spécifique, conditions
 d’utilisation
@@ -360,12 +371,6 @@ Autres substances
 1 Acides aminés
 L-arginine
 L-citrulline
-L-glutamine
-Glycine
-L-histidine
-L-isoleucine
-L-leucine
-L-lysine
 
 6
 
@@ -375,12 +380,6 @@ recommandée
 
 2500 mg
 1000 mg
-10 g
-5g
-600 mg
-1200 mg
-2400 mg
-1800 mg
 
 Avertissements (italique), mention concernant le groupe cible spécifique, conditions
 d’utilisation
@@ -395,6 +394,12 @@ Quantités maximales admises pour
 les adultes par dose journalière
 recommandée
 
+L-glutamine
+Glycine
+L-histidine
+L-isoleucine
+L-leucine
+L-lysine
 L-méthionine + L-cystéine (total)
 L-ornithine
 L-phénylalanine + L-tyrosine (total)
@@ -402,6 +407,12 @@ L-thréonine
 L-tryptophane
 L-valine
 
+10 g
+5g
+600 mg
+1200 mg
+2400 mg
+1800 mg
 900 mg
 2000 mg
 1500 mg
@@ -417,17 +428,11 @@ Acide alpha-linolénique (n-3)
 Acide docosahexaénoïque (DHA)
 Acide eicosapentaénoïque (EPA) + acide docosahexaénoïque (DHA) (total) (longue chaîne n-3)
 Acide linoléique conjugué (ALC)
-Astaxanthine
 Bêta-alanine
 
 Bétaïne
 Caféine
 Caroténoïde lutéine
-Caroténoïde lycopine
-Caroténoïde zéaxanthine
-Catéchines, épigallocatéchine gallate (EGCG)
-Choline
-Coenzyme NADH
 
 7
 
@@ -437,17 +442,11 @@ Coenzyme NADH
 3000 mg
 450 mg
 3g
-4 mg
 3,2 g
 
 1500 mg
+200 mg ou
 3 mg/kg de poids corporel
-10 mg
-15 mg
-2 mg
-90 mg (calculé comme
-EGCG)
-550 mg
 10 mg
 
 Pour les femmes enceintes ou qui allaitent
@@ -461,9 +460,6 @@ adéquats (additifs).
  La prise doit être répartie en deux doses par jour au moins, de
 préférence lors d’un repas.
 
-Ne pas prendre à jeun, en cas de régime hypocalorique strict ou en
-même temps que d’autres produits à base de thé vert.
-
 817.022.14
 
 Denrées alimentaires et objets usuels
@@ -474,6 +470,11 @@ Quantités maximales admises pour
 les adultes par dose journalière
 recommandée
 
+Caroténoïde lycopine
+Caroténoïde zéaxanthine
+Catéchines, épigallocatéchine gallate (EGCG)
+Choline
+Coenzyme NADH
 Coenzyme Q10
 Concentré de tomates hydrosoluble (WSTC I)
 Concentré de tomates hydrosoluble (WSTC II)
@@ -482,6 +483,12 @@ Cultures de bactéries vivantes
 Glucosamine
 Hespéridine
 
+15 mg
+2 mg
+90 mg (calculé comme
+EGCG)
+550 mg
+20 mg
 50 mg
 3g
 150 mg
@@ -519,6 +526,9 @@ Taurine
 Avertissements (italique), mention concernant le groupe cible spécifique, conditions
 d’utilisation
 
+Ne pas prendre à jeun, en cas de régime hypocalorique strict ou en
+même temps que d’autres produits à base de thé vert.
+
 Il est conseillé aux personnes qui prennent des médicaments de
 consulter leur médecin avant de consommer ces produits.
 
@@ -534,7 +544,7 @@ aux adolescents et aux personnes sous traitement anticoagulant.
 Compléments alimentaires. O du DFI
 
 817.022.14
-Annexe 2
+Annexe 211
 (art. 2, al. 6, et 5, al. 1 et 2)
 
 Complexes nutritifs admis de vitamines, sels minéraux et autres
@@ -586,13 +596,18 @@ Vitamine B6
 
 Chlorhydrate de pyridoxine
 Pyridoxine-5’-phosphate
-Pyridoxal 5’-phosphate
+11
+
+Mise à jour selon le ch. II de l’O de l’OSAV du 12 mars 2018, en vigueur depuis le
+1er mai 2018 (RO 2018 1335).
 
 9
 
 817.022.14
 
 Denrées alimentaires et objets usuels
+
+Pyridoxal 5’-phosphate
 
 Vitamine B12
 
@@ -623,18 +638,18 @@ DL-alpha-tocophérol
 Acétate de D-alpha-tocophérol
 Acétate de DL-alpha-tocophérol
 Succinate acide de D-alpha-tocophérol
-Mélanges de tocophérols9
-Tocotriénol-tocophérol10
+Mélanges de tocophérols12
+Tocotriénol-tocophérol13
 
 Vitamine K
 
 Phylloquinone ou phytoménadione
-Ménaquinone11
+Ménaquinone14
 
-9
-10
+12
+13
 
-11
+14
 
 10
 
@@ -678,7 +693,8 @@ Oxyde de calcium
 L-pidolate de calcium
 L-thréonate de calcium
 Sulfate de calcium
-Algues rouges calcaires ou maërl12
+Oligosaccharides phosphorylés de calcium
+Algues rouges calcaires ou maërl15
 
 Mélanges calcium-magnésium
 
@@ -688,7 +704,7 @@ Poudre de corail fossile ou Scleractinia
 Chrome
 
 Chlorure de chrome (III)
-Levue enrichie en chrome13
+Levue enrichie en chrome16
 Lactate de chrome (III) trihydraté
 Nitrate de chrome
 Picolinate de chrome
@@ -699,9 +715,8 @@ Cuivre
 Carbonate de cuivre
 Citrate de cuivre
 Gluconate de cuivre
-Sulfate de cuivre
-12
-13
+15
+16
 
 Algues calcifiées des genres Lithothamnium corallioides et Phymatolithon calcareum ou
 mélanges de ces genres
@@ -714,6 +729,7 @@ présence de chlorure de chrome (III) comme source de chrome et dont la teneur e
 
 Denrées alimentaires et objets usuels
 
+Sulfate de cuivre
 L-aspartate de cuivre
 Bisglycinate de cuivre
 Complexe cuivre-lysine
@@ -764,13 +780,13 @@ Hydroxyde de magnésium
 Malate de magnésium
 Oxyde de magnésium
 L-pidolate de magnésium
-Citrate de potassium-magnésium
 12
 
 Compléments alimentaires. O du DFI
 
 817.022.14
 
+Citrate de potassium-magnésium
 Pyruvate de magnésium
 Succinate de magnésium
 Sulfate de magnésium
@@ -814,9 +830,8 @@ Sels potassiques de l’acide orthophosphorique
 Sélénium
 
 L-sélénométhionine
-Levure enrichie en sélénium14
-Acide sélénieux
-14
+Levure enrichie en sélénium17
+17
 
 Levures enrichies en sélénium produites par culture en présence de sélénite de sodium
 comme source de sélénium et dont la teneur en sélénium, sous la forme déshydratée telle
@@ -830,6 +845,7 @@ du sélénium extrait.
 
 Denrées alimentaires et objets usuels
 
+Acide sélénieux
 Sélénate de sodium
 Hydrogénosélénite de sodium
 Sélénite de sodium
@@ -839,6 +855,7 @@ Silicium
 Acide orthosilicique stabilisé par de la choline
 Dioxyde de silicium
 Acide silicique (sous forme de gel)
+Silicium organique (monométhylsilanetriol)
 
 Zinc
 
@@ -875,14 +892,14 @@ L-lysine
 L-méthionine
 L-ornithine
 L-phénylalanine
-L-thréonine
-L-tryptophane
 14
 
 Compléments alimentaires. O du DFI
 
 817.022.14
 
+L-thréonine
+L-tryptophane
 L-tyrosine
 L-valine
 
@@ -895,13 +912,9 @@ Acide linoléique conjugué (ALC)
 Acide linoléique conjugué (ALC) extrait d’huile de carthame
 
 Acide linoléique extrait d’huiles comestibles
-Astaxanthine
-
-Oléorésine à teneur élevée en astaxanthine extraite de Haematococcus Pluvialis
-
 Bêta-alanine
 
-Bêta-alanine, n° CAS 107-95-9, degré de pureté 98-101 %; métaux lourds 10 ppm;
+Bêta-alanine, no CAS 107-95-9, degré de pureté 98–101 %; métaux lourds 10 ppm;
 Pb ≤ 3 ppm; As ≤ 1 ppm; Hg ≤ 0,1 ppm; Cd ≤ 1 ppm
 
 Bétaïne
@@ -972,7 +985,7 @@ L-carnitine-L-tartrate
 
 Lactase
 
-Lactase FCC15
+Lactase FCC18
 
 Lutéine
 
@@ -995,7 +1008,7 @@ Sulfate de chondroïtine
 Taurine
 Taurine
 
-15
+18
 
 16
 

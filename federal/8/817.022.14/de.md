@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/155"
 title: "Verordnung des EDI vom 16. Dezember 2016 über Nahrungsergänzungsmittel (VNem)"
 short: "VNem"
 lang: "de"
-version: "2017-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/155/20170501/de/pdf-a/fedlex-data-admin-ch-eli-cc-2017-155-20170501-de-pdf-a.pdf"
+version: "2018-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/155/20180501/de/pdf-a/fedlex-data-admin-ch-eli-cc-2017-155-20180501-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung des EDI
 817.022.14
 
 (VNem)
-vom 16. Dezember 2016 (Stand am 1. Mai 2017)
+vom 16. Dezember 2016 (Stand am 1. Mai 2018)
 
 Das Eidgenössische Departement des Innern (EDI),
 gestützt auf die Artikel 10 Absatz 4 Buchstabe a, 12 Absatz 3, 14 Absatz 1,
@@ -120,12 +120,6 @@ nach Artikel 26 Absatz 4 LIV stützen.
 4 Erfolgt ein Hinweis auf ein Vitamin, einen Mineralstoff oder einen sonstigen Stoff,
 
 so müssen pro empfohlener täglicher Verzehrsmenge enthalten sein:
-
-3
-4
-
-2
-
 a.
 
 bei Vitaminen und Mineralstoffen: mindestens 15 % der Referenzmenge
@@ -135,16 +129,20 @@ b.
 
 bei sonstigen Stoffen: mindestens 15 % der Höchstmenge nach Anhang 1.
 
+5 Erfolgt ein Hinweis auf lebende Bakterienkulturen oder Lactase, so müssen pro
+
+empfohlener täglicher Verzehrsmenge enthalten sein:
+
+3
+4
+
+2
+
 SR 817.022.32
 SR 817.022.16
 
 Nahrungsergänzungsmittel. V des EDI
 
-817.022.14
-
-5 Erfolgt ein Hinweis auf lebende Bakterienkulturen oder Lactase, so müssen pro
-
-empfohlener täglicher Verzehrsmenge enthalten sein:
 a.
 
 bei lebenden Bakterienkulturen: mindestens 108 KBE5;
@@ -152,6 +150,8 @@ bei lebenden Bakterienkulturen: mindestens 108 KBE5;
 b.
 
 bei Lactase: mindestens 4500 FCC-Einheiten6.
+
+817.022.14
 
 6 Auf den Zusatz lebender Bakterienkulturen muss im Verzeichnis der Zutaten und
 
@@ -208,6 +208,7 @@ die im Anhang der Verordnung (EU) Nr. 231/20128 für Zusatzstoffe festgelegt sin
 
 wurden, gelten die allgemein anerkannten Reinheitskriterien, die von internationalen
 Gremien, wie FAO/WHO und internationalen Pharmakopöen empfohlen werden.
+
 5
 6
 7
@@ -236,19 +237,31 @@ Nachführung der Anhänge
 Recht der wichtigsten Handelspartner der Schweiz an.
 2 Es kann Übergangsbestimmungen festlegen.
 
+Art. 6a9
+
+Übergangsbestimmung zur Änderung vom 12. März 2018
+
+Lebensmittel, die der Änderung vom 12. März 2018 nicht genügen, dürfen noch bis
+zum 30. April 2019 nach bisherigem Recht eingeführt und hergestellt und noch bis
+zum Abbau der Bestände an Konsumentinnen und Konsumenten abgegeben werden.
 Art. 7
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Mai 2017 in Kraft.
 
+9
+
 4
+
+Eingefügt durch Ziff. I der V des BLV vom 12. März 2018, in Kraft seit 1. Mai 2018
+(AS 2018 1335).
 
 817.022.14
 
 Nahrungsergänzungsmittel. V des EDI
 
-Anhang 1
+Anhang 110
 (Art. 2 Abs. 3 Bst. a und b, 5, 3 Abs. 4 Bst. b und 7 Bst. e)
 
 Vitamine, Mineralstoffe und sonstige Stoffe in den für Erwachsene zugelassenen Höchstmengen
@@ -259,6 +272,15 @@ Vitamine und Mineralstoffe
 Beta-Carotin (Provitamin A)
 Biotin
 Folsäure/Folat
+
+für Erwachsene zugelassene Höchstmengen
+pro empfohlener täglicher Verzehrsmenge
+
+9,6 mg
+450 µg
+600 µg
+800 µg
+
 Niacin
 Pantothensäure
 Riboflavin (Vitamin B2)
@@ -270,27 +292,12 @@ Vitamin C
 Vitamin D
 Vitamin E
 Vitamin K
-2 Mineralstoffe
-Calcium
-Chlorid
-Chrom
-Eisen
-Jod
 
-5
-
-für Erwachsene zugelassene Höchstmengen
-pro empfohlener täglicher Verzehrsmenge
-
-9,6 mg
-450 µg
-600 µg
-800 µg
 48 mg
 18 mg
 4,2 mg
 3,3 mg
-1600 g
+1600 µg
 4,2 mg
 9 µg
 300 mg
@@ -298,25 +305,54 @@ pro empfohlener täglicher Verzehrsmenge
 36 mg
 225 µg
 
+2 Mineralstoffe
+Calcium
+Chlorid
+
 1000 mg
 800 mg
+
+10
+
+5
+
+Warnhinweise (kursiv), Hinweis auf spezifische Zielgruppe, Verwendungsbedingungen
+
+Für Frauen mit Kinderwunsch und schwangere Frauen bis zur 12. Schwangerschaftswoche
+
+Patientinnen und Patienten, die Antikoagulantien einnehmen, sollten vor der Einnahme von Vitamin K - Präparaten ihren Arzt konsultieren.
+
+Bereinigt gemäss Ziff. II der V des BLV vom 12. März 2018, in Kraft seit 1. Mai 2018 (AS 2018 1335).
+
+817.022.14
+
+Lebensmittel und Gebrauchsgegenstände
+
+Vitamine und Mineralstoffe
+
+für Erwachsene zugelassene Höchstmengen
+pro empfohlener täglicher Verzehrsmenge
+
+Chrom
+Eisen
+
 40 µg
 14 mg
 30 mg
 150 µg
+200 µg
+2000 mg
+1 mg
+375 mg
+2 mg
+50 µg
+700 mg
+60 µg
+200 mg; als organisches Silicium
+(Monomethylsilantriol): 10.40 mg
+15 mg
 
-Warnhinweise (kursiv), Hinweis auf spezifische Zielgruppe, Verwendungsbedingungen
-
-Für schwangere Frauen bis zur 12. Schwangerschaftswoche
-
-Patientinnen und Patienten, die Antikoagulantien einnehmen, sollten vor der Einnahme von Vitamin K - Präparaten ihren Arzt konsultieren.
-
-Für schwangere und stillende Frauen
-
-817.022.14
-
-Vitamine und Mineralstoffe
-
+Jod
 Kalium
 Kupfer
 Magnesium
@@ -327,24 +363,9 @@ Selen
 Silicium
 Zink
 
-Lebensmittel und Gebrauchsgegenstände
-
-für Erwachsene zugelassene Höchstmengen
-pro empfohlener täglicher Verzehrsmenge
-
 Warnhinweise (kursiv), Hinweis auf spezifische Zielgruppe, Verwendungsbedingungen
 
-200 µg
-2000 mg
-1 mg
-375 mg
-2 mg
-50 µg
-700 mg
-60 µg
-200 mg
-15 mg
-
+Für schwangere und stillende Frauen
 Für schwangere und stillende Frauen
 
 Teil B: Sonstige Stoffe mit Anwendungsbeschränkungen
@@ -363,9 +384,6 @@ L-Lysin
 L-Methionin + L-Cystein (Summe)
 L-Ornithin
 L-Phenylalanin + L-Tyrosin (Summe)
-L-Threonin
-L-Tryptophan
-L-Valin
 
 6
 
@@ -383,9 +401,6 @@ pro empfohlener täglicher Verzehrsmenge
 900 mg
 2000 mg
 1500 mg
-900 mg
-240 mg
-1600 mg
 
 Warnhinweise (kursiv), Hinweis auf spezifische Zielgruppe, Verwendungsbedingungen
 
@@ -398,15 +413,21 @@ Sonstige Stoffe
 für Erwachsene zugelassene Höchstmengen
 pro empfohlener täglicher Verzehrsmenge
 
+L-Threonin
+L-Tryptophan
+L-Valin
+
+900 mg
+240 mg
+1600 mg
+
 Warnhinweise (kursiv), Hinweis auf spezifische Zielgruppe, Verwendungsbedingungen
 
 2 Sonstige Stoffe, ohne Aminosäuren
 Alpha-Linolensäure (n-3)
-Astaxanthin
 Beta-Alanin
 
 2000 mg
-4 mg
 3,2 g
 
 Betain
@@ -426,11 +447,12 @@ Chondroitinsulfat
 Coenzym NADH
 Coenzym Q 10
 Coffein
-Docosahexaensäure (DHA)
 
-10 mg
+20 mg
 50 mg
+200 mg oder
 3 mg/kg Körpergewicht
+Docosahexaensäure (DHA)
 250 mg
 450 mg
 Eicosapentaensäure (EPA) + Docosahe- 3000 mg
@@ -445,7 +467,6 @@ Inositol
 Isoflavone
 Katechine, Epigallocatechingallat
 (EGCG)
-konjugierte Linolsäure (CLA)
 
 7
 
@@ -453,9 +474,8 @@ konjugierte Linolsäure (CLA)
 50 mg
 90 mg (berechnet als
 EGCG)
-3g
 
-Nicht länger als 8-10 Wochen einnehmen.
+Nicht länger als 8–10 Wochen einnehmen.
 – Abgabe nur als Tabletten, die mit geeigneten Mitteln (Zusatzstoffen) als «slowrelease» Tabletten formuliert werden.
 – Einnahme muss mindestens auf 2 Dosen pro Tag verteilt werden, vorzugsweise zu
 einer Mahlzeit.
@@ -468,17 +488,19 @@ Für schwangere und stillende Frauen
 Personen, die Medikamente einnehmen, sollten vor der Einnahme ihren Arzt konsultieren.
 Nicht auf nüchternen Magen, nicht bei strikter, kalorienarmer Ernährung und nicht
 gleichzeitig mit anderen Produkten auf Basis von Grüntee einnehmen.
-Für Diabetikerinnen und Diabetiker, Jugendliche, schwangere und stillende Frauen
-nicht geeignet.
 
 817.022.14
 
-Lebensmittel und Gebrauchsgegenstände
-
 Sonstige Stoffe
+
+konjugierte Linolsäure (CLA)
+
+Lebensmittel und Gebrauchsgegenstände
 
 für Erwachsene zugelassene Höchstmengen
 pro empfohlener täglicher Verzehrsmenge
+
+3g
 
 Kreatin
 L-Carnitin
@@ -511,6 +533,8 @@ keine
 
 Warnhinweise (kursiv), Hinweis auf spezifische Zielgruppe, Verwendungsbedingungen
 
+Für Diabetikerinnen und Diabetiker, Jugendliche, schwangere und stillende Frauen
+nicht geeignet.
 Die Zielgruppe ist darüber zu unterrichten, dass es Unterschiede bei der Lactosetoleranz gibt und dass die Betroffenen sich Rat bei einer Fachperson bezüglich der Funktion des Stoffes bei ihrer Ernährung holen sollten.
 
 Ein Produkt mit OPC ersetzt eine Ernährung mit frischem Obst und Gemüse nicht.
@@ -518,7 +542,7 @@ Ein Produkt mit OPC ersetzt eine Ernährung mit frischem Obst und Gemüse nicht.
 Nahrungsergänzungsmittel. V des EDI
 
 817.022.14
-Anhang 2
+Anhang 211
 (Art. 2 Abs. 6 und 5 Abs. 1 und 2)
 
 Zulässige Verbindungen der Vitamine, Mineralstoffe und
@@ -571,17 +595,22 @@ Pyridoxinhydrochlorid
 Pyridoxin-5’-phosphat
 Pyridoxal-5’-phosphat
 
-Vitamin B12
+11
 
-Cyanocobalamin
-Hydroxocobalamin
-5’-Desoxyadenosylcobalamin
+Bereinigt gemäss Ziff. II der V des BLV vom 12. März 2018, in Kraft seit 1. Mai 2018
+(AS 2018 1335).
+
 9
 
 817.022.14
 
 Lebensmittel und Gebrauchsgegenstände
 
+Vitamin B12
+
+Cyanocobalamin
+Hydroxocobalamin
+5’-Desoxyadenosylcobalamin
 Methylcobalamin
 
 Vitamin C
@@ -606,13 +635,13 @@ DL-alpha-Tocopherol
 D-alpha-Tocopherylacetat
 DL-alpha-Tocopherylacetat
 D-alpha-Tocopherylsäuresuccinat
-Gemischte Tocopherole9
-Tocotrienol-Tocopherol10
+Gemischte Tocopherole12
+Tocotrienol-Tocopherol13
 
 Vitamin K
 
 Phyllochinon oder Phytomenadion
-Menachinon11
+Menachinon14
 
 2. Mineralstoffe
 Calcium
@@ -621,27 +650,24 @@ Calciumacetat
 Calcium-L-ascorbat
 Calciumbisglycinat
 Calciumcarbonat
-Calciumchlorid
-Calciumcitratmalat
-Calciumsalze der Zitronensäure
-9
-10
+12
+13
 
-11
+14
 
 10
 
-α-Tocopherol < 20 %, β-Tocopherol < 10 %, γ-Tocopherol 50–70 %, und δ-Tocopherol
+-Tocopherol < 20 %, -Tocopherol < 10 %, -Tocopherol 50–70 %, und -Tocopherol
 10–30 %.
 Typische Mengen einzelner Tocopherole und Tocotrienole sind:
-– 115 mg/g α-Tocopherol (101 mg/g Mindestgehalt);
-– 5 mg/g β-Tocopherol (< 1 mg/g Mindestgehalt);
-– 45 mg/g γ-Tocopherol (25 mg/g Mindestgehalt);
-– 12 mg/g δ-Tocopherol (3 mg/g Mindestgehalt);
-– 67 mg/g α-Tocotrienol (30 mg/g Mindestgehalt);
-– < 1 mg/g β-Tocotrienol (< 1 mg/g Mindestgehalt);
-– 82 mg/g γ-Tocotrienol (45 mg/g Mindestgehalt);
-– 5 mg/g δ-Tocotrienol (1 mg/g Mindestgehalt).
+– 115 mg/g -Tocopherol (101 mg/g Mindestgehalt);
+– 5 mg/g -Tocopherol (< 1 mg/g Mindestgehalt);
+– 45 mg/g -Tocopherol (25 mg/g Mindestgehalt);
+– 12 mg/g -Tocopherol (3 mg/g Mindestgehalt);
+– 67 mg/g -Tocotrienol (30 mg/g Mindestgehalt);
+– < 1 mg/g -Tocotrienol (< 1 mg/g Mindestgehalt);
+– 82 mg/g -Tocotrienol (45 mg/g Mindestgehalt);
+– 5 mg/g -Tocotrienol (1 mg/g Mindestgehalt).
 Menachinon kommt in erster Linie als Menachinon-7 und in geringerem Masse als
 Menachinon-6 vor.
 
@@ -649,6 +675,9 @@ Nahrungsergänzungsmittel. V des EDI
 
 817.022.14
 
+Calciumchlorid
+Calciumcitratmalat
+Calciumsalze der Zitronensäure
 Calciumgluconat
 Calciumglycerophosphat
 Calciumlactat
@@ -662,7 +691,8 @@ Calciumoxid
 Calcium-L-pidolat
 Calcium-L-threonat
 Calciumsulfat
-Calciumhaltige Rotalgen oder Maerl12
+Calcium-Phosphoryl-Oligosaccharide
+Calciumhaltige Rotalgen oder Maerl15
 
 Calcium – Magnesium – Mischungen
 Dolomitpulver
@@ -671,7 +701,7 @@ Fossiles Korallenpulver oder Scleratinia
 Chrom
 
 Chrom(III)-chlorid
-Chrom-angereicherte Hefe13
+Chrom-angereicherte Hefe16
 Chrom(III)-lactattrihydrat
 Chromnitrat
 Chrompicolinat
@@ -690,15 +720,10 @@ Eisensulfat
 Eisendiphosphat oder Eisenpyrophosphat
 Eisensaccharat
 elementares Eisen (Carbonyl + elektrolytisch + wasserstoffreduziert)
-Eisenbisglycinat
-Eisen-L-pidolat
-Eisen(II)-phosphat
-Eisen(II)-Ammoniumphosphat
-12
-13
+15
+16
 
-die verkalkten Algen der Gattungen Lithothamnium corallioides und Phymatolithon
-calcareum oder Mischungen davon
+Verkalkte Algen der Gattungen Lithothamnium corallioides und Phymatolithon calcareum oder Mischungen davon
 In Gegenwart von Chrom(III)-chlorid als Chromquelle in Kultur von Saccharomyces
 cerevisiae gewonnene, mit Chrom angereicherte Hefe, die in handelsüblicher getrockneter
 Form 230-300 mg Chrom/kg enthält. Der Gehalt an Chrom(VI) darf 0,2 % des gesamten
@@ -707,6 +732,10 @@ Chromgehaltes nicht überschreiten.
 11
 
 817.022.14
+Eisenbisglycinat
+Eisen-L-pidolat
+Eisen(II)-phosphat
+Eisen(II)-Ammoniumphosphat
 Eisen(III)-Natrium-EDTA
 Eisen(II)-taurat
 
@@ -757,10 +786,6 @@ Magnesiumsalze der Orthophosphorsäure
 Magnesiumlactat
 Magnesium-L-lysinat
 Magnesiumhydroxid
-Magnesiummalat
-Magnesiumoxid
-Magnesium-L-pidolat
-Magnesiumkaliumcitrat
 12
 
 Lebensmittel und Gebrauchsgegenstände
@@ -769,6 +794,10 @@ Nahrungsergänzungsmittel. V des EDI
 
 817.022.14
 
+Magnesiummalat
+Magnesiumoxid
+Magnesium-L-pidolat
+Magnesiumkaliumcitrat
 Magnesiumpyruvat
 Magnesiumsuccinat
 Magnesiumsulfat
@@ -797,7 +826,7 @@ Natriummolybdat
 Selen
 
 L-Selenomethionin
-Selen-angereicherte Hefe14
+Selen-angereicherte Hefe17
 Selenige Säure
 Natriumselenat
 Natriumhydrogenselenit
@@ -808,17 +837,13 @@ Silicium
 cholinstabilisierte Orthokieselsäure
 Siliciumdioxid
 Kieselsäure (in Gel-Form)
+organisches Silicium (Monomethylsilantriol)
 
 Zink
 
 Zinkacetat
 Zink-L-ascorbat
-Zink-L-aspartat
-Zinkbisglycinat
-Zinkchlorid
-Zinkcitrat
-Zinkgluconat
-14
+17
 
 In Gegenwart von Natriumselenit als Selenquelle in Kultur gewonnene Arten Selenhefe,
 die in handelsüblicher getrockneter Form nicht mehr als 2,5 mg Se/g enthalten. Die in der
@@ -834,6 +859,11 @@ nicht überschreiten.
 
 Lebensmittel und Gebrauchsgegenstände
 
+Zink-L-aspartat
+Zinkbisglycinat
+Zinkchlorid
+Zinkcitrat
+Zinkgluconat
 Zinklactat
 Zink-L-lysinat
 Zinkmalat
@@ -866,13 +896,9 @@ L-Tyrosin
 L-Valin
 
 3.2 Sonstige Stoffe, ohne Aminosäuren
-Astaxanthin
-
-Astaxanthin-reiches Oleoresin aus Haematococcus Pluvialis extrahiert
-
 Beta-Alanin
 
-Beta-Alanin, CAS Nr. 107-95-9, Reinheitsgrad 98-101%; Schwermetalle 10 ppm;
+Beta-Alanin, CAS Nr. 107-95-9, Reinheitsgrad 98–101%; Schwermetalle 10 ppm;
 Pb ≤ 3 ppm; As ≤ 1 ppm; Hg ≤ 0.1 ppm; Cd ≤ 1ppm
 
 Betain
@@ -884,12 +910,13 @@ Cholin
 Cholin
 Cholinchlorid
 Cholincitrat
-Cholintartrate
 14
 
 Nahrungsergänzungsmittel. V des EDI
 
 817.022.14
+
+Cholintartrate
 
 Chondroitinsulfat
 Chondroitinsulfat
@@ -943,17 +970,13 @@ L-Carnitin-L-Tartrat
 
 Lactase
 
-Lactase FCC15
+Lactase FCC18
 
 Linolsäure aus Speiseölen
 Lutein
 
 Lutein und dessen Ester aus Tagetes
-
-Lycopin
-
-Lycopin aus Tomaten
-15
+18
 
 FCC = Food Chemicals Codex
 
@@ -962,6 +985,10 @@ FCC = Food Chemicals Codex
 817.022.14
 
 Lebensmittel und Gebrauchsgegenstände
+
+Lycopin
+
+Lycopin aus Tomaten
 
 Methylsulfonylmethan (MSM)
 Methylsulfonylmethan (MSM)
