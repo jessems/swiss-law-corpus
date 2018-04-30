@@ -4,8 +4,8 @@ sr: "632.911"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/159"
 title: "Ordinanza del 16 marzo 2007 concernente le aliquote di dazio preferenziali a favore dei Paesi in sviluppo (Ordinanza sulle preferenze tariffali)"
 lang: "it"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/159/20170101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-159-20170101-it-pdf-a.pdf"
+version: "2018-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/159/20180501/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-159-20180501-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ a favore dei Paesi in sviluppo
 632.911
 
 (Ordinanza sulle preferenze tariffali)
-del 16 marzo 2007 (Stato 1° gennaio 2017)
+del 16 marzo 2007 (Stato 1° maggio 2018)
 
 Il Consiglio federale svizzero,
 visto l’articolo 1 capoverso 1 della legge del 9 ottobre 19811 sulle preferenze
@@ -60,7 +60,7 @@ RS 632.91
 RS 632.10
 3
 RS 946.39. Il rimando è stato adattato in applicazione dell’art. 12 cpv. 2 della L del
-17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1).
+17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512).
 4
 RS 632.102.1
 5
@@ -206,7 +206,7 @@ all’Assemblea federale sulle misure adottate secondo il capoverso 1.
 12
 
 RS 946.39. Il rimando è stato adattato in applicazione dell’art. 12 cpv. 2 della L del 17
-nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1).
+nov. 2004 sulle pubblicazioni ufficiali (RS 170.512).
 RS 946.201
 
 3
@@ -323,8 +323,8 @@ X
 
 Nuovo testo giusta il n. I dell’O del 15 ago. 2012 (RU 2012 4331). Aggiornato dal n. I
 dell’O del 17 set. 2010 (RU 2010 4097, 2014 1463), dal n. I dell’O del 20 ago. 2014
-(RU 2014 2749) e dal n. I cpv. 1 dell’O del 6 giu. 2014, in vigore dal 1° gen. 2015
-(RU 2014 1573 4499).
+(RU 2014 2749), dal n. I cpv. 1 dell’O del 6 giu. 2014 (RU 2014 1573 4499) e dal n. I
+dell’O del 28 mar. 2018, in vigore dal 1° mag. 2018 (RU 2018 1517).
 
 5
 
@@ -351,7 +351,6 @@ FJ
 FM
 GA
 GD
-GE
 GH
 GM
 GN
@@ -391,7 +390,6 @@ Figi
 Micronesia
 Gabon
 Grenada
-Georgia
 Ghana
 Gambia
 Guinea
@@ -453,6 +451,7 @@ dette materie e calzature), della voce di
 tariffa 9405.9912 (paralumi) e della
 voce ex 9619.0000 (assorbenti e tamponi igienici, pannolini per bambini
 piccoli e articoli simili di materie
+tessili) non sono applicabili alle merci
 
 632.911
 
@@ -466,7 +465,6 @@ C
 
 D E
 
-tessili) non sono applicabili alle merci
 originarie di questo Paese, eccettuate
 le merci delle voci di tariffa
 ex 5007.2010 (pongée, habutai, honan,
@@ -512,6 +510,7 @@ PW
 PY
 RW
 SB
+SC
 
 Kazakistan
 Laos
@@ -545,6 +544,7 @@ Palau
 Paraguay
 Ruanda
 Isole Salomone
+Seicelle
 
 X
 X
@@ -560,15 +560,21 @@ X
 
 X
 X
+
 7
 
 632.911
+
+Tariffe doganali
 
 A
 
 B
 
-SC
+C
+
+D E
+
 SD
 SH
 SL
@@ -603,7 +609,6 @@ YE
 ZM
 ZW
 
-Seicelle
 Sudan
 Sant’Elena
 Sierra Leone
@@ -638,23 +643,17 @@ Yemen
 Zambia
 Zimbabwe
 
+X
+
+X
+
+X
+X
+X
+
+X
+
 8
-
-Tariffe doganali
-
-C
-
-D E
-
-X
-
-X
-
-X
-X
-X
-
-X
 
 X
 X

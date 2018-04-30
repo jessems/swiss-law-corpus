@@ -4,8 +4,8 @@ sr: "632.911"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/159"
 title: "Verordnung vom 16. März 2007 über die Präferenz-Zollansätze zugunsten der Entwicklungsländer (Zollpräferenzenverordnung)"
 lang: "de"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/159/20170101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-159-20170101-de-pdf-a.pdf"
+version: "2018-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/159/20180501/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-159-20180501-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ zugunsten der Entwicklungsländer
 632.911
 
 (Zollpräferenzenverordnung)
-vom 16. März 2007 (Stand am 1. Januar 2017)
+vom 16. März 2007 (Stand am 1. Mai 2018)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 1 Absatz 1 des Zollpräferenzengesetzes vom 9. Oktober 19811,
@@ -112,6 +112,9 @@ Land in einem Abschnitt der Nomenklatur im Anhang zum Internationalen Übereinko
 Codierung der Waren (HS) (Nomenklatur) im internationalen Handel wettbewerbsfähig ist. Als wettbewerbsfähig im internationalen Handel gilt ein Land, wenn sein
 Anteil an den weltweiten Ausfuhren im entsprechenden Abschnitt 3,25 Prozent
 übersteigt; massgebend ist der mittlere Ausfuhrwert der letzten drei Jahre.
+3 Gegenüber dem gleichen Land können die Zollpräferenzen für Waren mehrerer
+
+HS-Abschnitte ausgesetzt werden.
 
 6
 7
@@ -136,9 +139,6 @@ Zollpräferenzenverordnung
 
 632.911
 
-3 Gegenüber dem gleichen Land können die Zollpräferenzen für Waren mehrerer
-
-HS-Abschnitte ausgesetzt werden.
 4 Die
 
 Aussetzungen der Zollpräferenzen gemäss Absatz 1 werden in Anhang 1
@@ -188,22 +188,22 @@ oder zu führen drohen.
 
 Aussetzung in den betreffenden Tariflinien für alle Länder, denen nach Artikel 6
 besondere Präferenzen gewährt werden, die Zollansätze nach Anhang 2.
-
-11
-
-SR 946.39. Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) angepasst.
-
-3
-
-632.911
-
-Zolltarife
-
 4 Der Bundesrat erstattet der Bundesversammlung über die nach Absatz 1 getroffe-
 
 nen Massnahmen Bericht gemäss Artikel 10 Absatz 4 des Bundesgesetzes vom
 25. Juni 198212 über aussenwirtschaftliche Massnahmen.
+11
+12
+
+SR 946.39. Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) angepasst.
+SR 946.201
+
+3
+
+632.911
 Art. 9
+
+Zolltarife
 
 Aufhebung bisherigen Rechts
 
@@ -216,14 +216,12 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. April 2007 in Kraft.
 
-12
 13
 
 14
 
 4
 
-SR 946.201
 [AS 1997 466, 1998 2679, 1999 1694 3584, 2001 720 2387 3380, 2002 740 Ziff. III 2,
 2004 1427 4707, 2005 581 2291, 2006 797 867 Anhang Ziff. 4 2995 Anhang 4 Ziff. II 9
 5751]
@@ -301,6 +299,10 @@ Belarus
 Belize
 Demokratische Republik
 Kongo
+Zentralafrikanische
+Republik
+
+CF
 
 15
 
@@ -320,69 +322,20 @@ Waren mit Ursprung in diesem Land
 nicht anwendbar.
 X
 X
+X
 
 Fassung gemäss Ziff. I der V vom 15. Aug. 2012 (AS 2012 4331). Bereinigt gemäss
 Ziff. I der V vom 17. Sept. 2010 (AS 2010 4097, 2014 1463), Ziff. I der V vom
-20. Aug. 2014 (AS 2014 2749) und Ziff. I Abs. 1 der V vom 6. Juni 2014
-(AS 2014 1573), in Kraft seit 1. Jan. 2015 (AS 2014 4499).
+20. Aug. 2014 (AS 2014 2749), Ziff. I Abs. 1 der V vom 6. Juni 2014 (AS 2014 1573
+4499) und Ziff. I der V vom 28. März 2018, in Kraft seit 1. Mai 2018 (AS 2018 1517).
 
 5
 
 632.911
 
-Zolltarife
-
 A
 
 B
-
-C
-
-CF
-
-Zentralafrikanische
-Republik
-Republik Kongo
-Côte d’Ivoire
-Cookinseln
-Kamerun
-Kuba
-Kap Verde
-Dschibuti
-Dominica
-Dominikanische Republik
-Algerien
-Ecuador
-Eritrea
-Äthiopien
-Fidschi
-Mikronesien
-Gabun
-Grenada
-Georgien
-Ghana
-Gambia
-Guinea
-Äquatorialguinea
-Guatemala
-Guinea-Bissau
-Guyana
-Honduras
-Haiti
-Indonesien
-Indien
-Irak
-Iran
-Jamaika
-Kenia
-Kirgisistan
-Kambodscha
-Kiribati
-Komoren
-St. Kitts und Nevis
-Demokratische Volksrepublik Korea
-
-X
 
 CG
 CI
@@ -401,7 +354,6 @@ FJ
 FM
 GA
 GD
-GE
 GH
 GM
 GN
@@ -424,7 +376,50 @@ KM
 KN
 KP
 
+Republik Kongo
+Côte d’Ivoire
+Cookinseln
+Kamerun
+Kuba
+Kap Verde
+Dschibuti
+Dominica
+Dominikanische Republik
+Algerien
+Ecuador
+Eritrea
+Äthiopien
+Fidschi
+Mikronesien
+Gabun
+Grenada
+Ghana
+Gambia
+Guinea
+Äquatorialguinea
+Guatemala
+Guinea-Bissau
+Guyana
+Honduras
+Haiti
+Indonesien
+Indien
+Irak
+Iran
+Jamaika
+Kenia
+Kirgisistan
+Kambodscha
+Kiribati
+Komoren
+St. Kitts und Nevis
+Demokratische Volksrepublik Korea
+
 6
+
+Zolltarife
+
+C
 
 D E
 
@@ -457,6 +452,9 @@ Zolltarifs (Spinnstoffe, Waren daraus
 und Schuhe) sowie der Nrn. 9405.9912
 (Lampenschirme) und ex 9619.0000
 (hygienische Binden und Tampons,
+Windeln für Kleinkinder und ähnliche
+Waren aus Spinnstoffen) sind auf
+Waren mit Ursprung in diesem Land
 
 632.911
 
@@ -470,9 +468,6 @@ C
 
 D E
 
-Windeln für Kleinkinder und ähnliche
-Waren aus Spinnstoffen) sind auf
-Waren mit Ursprung in diesem Land
 nicht anwendbar, ausgenommen:
 Waren der Nrn. ex 5007.2010
 (Pongée-, Habutai-, Honan-, Shantung
@@ -514,6 +509,9 @@ PH
 PK
 PW
 PY
+RW
+SB
+SC
 
 Kasachstan
 Laos
@@ -545,6 +543,9 @@ Philippinen
 Pakistan
 Palau
 Paraguay
+Ruanda
+Salomoninseln
+Seychellen
 
 X
 X
@@ -555,6 +556,9 @@ X
 
 X
 X
+X
+X
+
 X
 X
 
@@ -570,9 +574,8 @@ B
 
 C
 
-RW
-SB
-SC
+D E
+
 SD
 SH
 SL
@@ -598,9 +601,6 @@ UY
 UZ
 VC
 
-Ruanda
-Salomoninseln
-Seychellen
 Sudan
 St. Helena
 Sierra Leone
@@ -637,6 +637,13 @@ Sambia
 Simbabwe
 
 X
+
+X
+
+X
+X
+X
+
 X
 
 VE
@@ -650,18 +657,6 @@ ZM
 ZW
 
 8
-
-D E
-
-X
-
-X
-
-X
-X
-X
-
-X
 
 X
 X
@@ -2018,6 +2013,9 @@ frei
 frei
 frei
 
+frei
+frei
+
 Zollkontingente; besondere Bestimmungen
 
 Normalansatz
@@ -2035,9 +2033,6 @@ nicht auf der Grundlage von Kernobst
 
 6.40
 5.50
-frei
-frei
-
 Beedies
 
 frei
