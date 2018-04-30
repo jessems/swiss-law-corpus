@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/141"
 title: "Règlement de prévoyance du 29 octobre 2008 pour les personnes employées et les bénéficiaires de rentes de la caisse de prévoyance de l'Inspection fédérale de la sécurité nucléaire (IFSN) (RP-IFSN)"
 short: "RP-IFSN"
 lang: "fr"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/141/20170101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2012-141-20170101-fr-pdf-a.pdf"
+version: "2018-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/141/20180501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2012-141-20180501-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ pour les personnes employées et les bénéficiaires de rentes
 de la caisse de prévoyance de l’Inspection fédérale de la
 sécurité nucléaire (IFSN)1
 (RP-IFSN)
-du 29 octobre 2008 (Etat le 1er janvier 2017)
+du 29 octobre 2008 (Etat le 1er mai 2018)
 
 Entrée en vigueur le 1er juillet 2012
 
@@ -24,9 +24,8 @@ Entrée en vigueur le 1er juillet 2012
 
 Ce R fait partie du contrat d’affiliation du 29 oct. 2008 à la Caisse de prévoyance de
 l’IFSN (FF 2009 541, 2010 8358, 2012 1334, 2013 2350). Il n’est pas publié au RO
-(RO 2012 889, 2013 1015, 2014 3459, 2017 3321). Commande et téléchargement: Caisse
-fédérale de pensions PUBLICA, Eigerstrasse 57, Case postale, 3000 Berne 23,
-www.publica.ch > Votre prévoyance.
+(RO 2012 889, 2013 1015, 2014 3459, 2017 3321, 2018 2515). Commande et téléchargement: Caisse fédérale de pensions PUBLICA, Eigerstrasse 57, Case postale, 3000
+Berne 23, www.publica.ch > Caisses de prévoyance.
 
 1
 
