@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 1 01"
 title: "Loi portant règlement du Grand Conseil de la République et canton de Genève"
 lang: "fr"
-version: "2017-12-09"
-source: "https://www.lexfind.ch/tolv/174707/fr"
+version: "2018-05-01"
+source: "https://www.lexfind.ch/tolv/174708/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31350"
 format: "pdf"
 ---
@@ -64,7 +64,7 @@ d) un postulat;
 e) une question écrite.
 
 Chapitre II Séances
-Art. 4 (127)
+Art. 4 (128)
 Art. 5 Début de la législature et sessions (47)
 1 La première session de la législature a lieu, en principe, dans un délai de 30 jours à compter de la date de l’élection du Grand Conseil. (105)
 2 Pour les années suivantes, le Grand Conseil se réunit au moins 2 fois par année, en janvier et en septembre.
@@ -714,7 +714,7 @@ Séance des extraits
 
 3 Lors de chaque session, le bureau peut convoquer pour le deuxième jour une séance exclusivement consacrée à certains objets traités en débat organisé, en débat accéléré et en
 procédure sans débat. L'ordre du jour ne peut faire l'objet d'aucune adjonction, en dérogation de l'article 97, alinéas 1 et 2.(89)
-Art. 96(127) Publication dans la Feuille d’avis officielle
+Art. 96(128) Publication dans la Feuille d’avis officielle
 Un extrait de l’ordre du jour est publié dans la Feuille d’avis officielle 3 jours au moins avant la session du Grand Conseil.
 Art. 97(47) Maîtrise du Grand Conseil
 1 Le Grand Conseil est maître de son ordre du jour et ne peut le modifier qu’au début de chaque session. (81)
@@ -775,7 +775,7 @@ Art. 105 Avis préalable
 Art. 106 (19) Inscription
 1 Pour les offices dont la nomination appartient au Grand Conseil, une inscription est ouverte au secrétariat 20 jours avant la séance au cours de laquelle a lieu l’élection.
 2 L’élection est annoncée par une publication dans la Feuille d’avis officielle, au plus tard dès l’ouverture de l’inscription, avec mention des documents que doivent présenter les
-candidats. Elle est également publiée sur le site Internet du Grand Conseil. (127)
+candidats. Elle est également publiée sur le site Internet du Grand Conseil. (128)
 3 L’inscription est close le mercredi à midi précédant la semaine de l’élection.
 4 Les candidats s’inscrivent eux-mêmes ou par l’intermédiaire d’un groupe parlementaire.
 5 En cas d’élection au pouvoir judiciaire, la publication mentionne 2 périodes d’inscription :
@@ -792,9 +792,10 @@ a) un certificat de bonne vie et mœurs;
 b) une attestation de l’office des poursuites; (98)
 c) une attestation de l’office des faillites; (98)
 d) une photocopie du brevet d’avocat, lorsque le poste à pourvoir le nécessite. (114)
-4 Si tous les documents requis ne sont pas déposés au plus tard à la clôture de l’inscription, le secrétariat général du Grand Conseil impartit au candidat un bref délai pour compléter
-son dossier.(114)
-5 Si le dossier n’est pas complet ou si les conditions d’éligibilité ne sont pas remplies, le bureau déclare la candidature irrecevable. (114)
+4 L’article 16, alinéa 3, de la loi sur l’organisation des institutions de droit public, du 22 septembre 2017, demeure en outre réservé. (127)
+5 Si tous les documents requis ne sont pas déposés au plus tard à la clôture de l’inscription, le secrétariat général du Grand Conseil impartit au candidat un bref délai pour compléter
+son dossier.(127)
+6 Si le dossier n’est pas complet ou si les conditions d’éligibilité ne sont pas remplies, le bureau déclare la candidature irrecevable. (127)
 Art. 107A(19) Cas particuliers
 1 Pour l’élection du bureau, les articles 106, 107 et 115, alinéa 3, ne sont pas applicables. (114)
 2 Pour l’élection générale des juges prud’hommes, des juges conciliateurs et des juges conciliateurs-assesseurs du Tribunal des prud’hommes, les articles 106, 107 et 109 ne sont pas
@@ -813,6 +814,8 @@ d) le bureau communique au Conseil d'Etat, pour consultation, les candidatures r
 le même temps, la commission législative auditionne les candidats et peut émettre un préavis qui est transmis au bureau;
 e) les dossiers de candidatures, accompagnés de la réponse du Conseil d'Etat et de l'éventuel préavis de la commission législative, sont remis aux chefs de groupes au plus tard
 le lundi de la session du Grand Conseil prévue pour l'élection.(122)
+Art. 107B(127) Elections des représentants du Grand Conseil dans les institutions de droit public
+Le bureau du Grand Conseil veille au respect des articles 16 à 21 de la loi sur l’organisation des institutions de droit public, du 22 septembre 2017.
 Art. 108 (19) Renvoi d’une élection
 1 Le bureau du Grand Conseil peut proposer au Grand Conseil de reporter une élection à une séance ultérieure si les circonstances le justifient. (114)
 2 Lorsqu’une élection est repoussée à une séance ultérieure, le délai d’inscription est prolongé jusqu’au mercredi à midi de la semaine précédant cette séance. (114)
@@ -837,10 +840,10 @@ Art. 114 Décompte des suffrages
 2 Si un bulletin contient plus de noms que le nombre des sièges à pourvoir, les noms sont radiés, en procédant conformément à l’article 27 du règlement d’application de la loi sur
 l’exercice des droits politiques, du 12 décembre 1994.(39)
 3 Tout suffrage attribué à une personne inéligible ou qui n’est pas candidate est nul.
+
 4 Si plusieurs suffrages sont donnés à la même personne, le premier est seul valable.
 Art. 115 (114) Elus
 1 Est élu au premier tour le candidat qui a obtenu le plus de voix, mais au moins la majorité absolue des bulletins valables, y compris les bulletins blancs.
-
 2 Si un second tour est nécessaire, il a lieu à la majorité relative.
 Election tacite
 
@@ -860,7 +863,7 @@ d) du nombre de bulletins nuls;
 e) du nombre de bulletins valables;
 f) du nombre qui exprime la majorité absolue pour chaque catégorie.
 2 Le président proclame les élus et donne la répartition des suffrages entre les candidats.
-Art. 118 (127) Destruction des bulletins
+Art. 118 (128) Destruction des bulletins
 En l’absence de recours, les bulletins sont détruits.
 
 Chapitre VI Initiative populaire
@@ -915,10 +918,10 @@ Art. 126 (47) Dépôt du projet de loi (54)
 1 Le projet de loi est inscrit à l’ordre du jour de la première session qui suit le 16 e jour après sa réception.
 2 Le projet de loi est renvoyé en commission sans débat. (54)
 3 Le bureau, après consultation des chefs de groupes, décide de la commission à laquelle le projet de loi est envoyé. (54)
+
 4 Toutefois, un député peut proposer la discussion immédiate du projet de loi. Sa proposition est mise aux voix sans débat. (54)
 Art. 127 Retrait
 1 Les auteurs d’un projet de loi peuvent en tout temps le retirer.
-
 2 Le projet de loi peut toutefois être repris immédiatement, dans l’état où il se trouve, par la commission ou par un député.
 [Art. 128, 129] (110)
 Art. 130 (54)
@@ -937,7 +940,7 @@ Art. 134 Troisième débat
 2 Il est porté à l’ordre du jour d’une session ultérieure. (47)
 3 Toutefois, à la demande du Conseil d'Etat, du bureau unanime ou d'une commission unanime, il est passé immédiatement au troisième débat, sauf décision contraire de
 l'assemblée.(65)
-4 Les éventuels amendements sont traités dans l’ordre des articles qu’ils concernent, puis il est procédé au vote sur l’ensemble. (127)
+4 Les éventuels amendements sont traités dans l’ordre des articles qu’ils concernent, puis il est procédé au vote sur l’ensemble. (128)
 5 Le Grand Conseil peut décider de soumettre une loi au corps électoral. Cette décision requiert la majorité des deux tiers des voix exprimées, les abstentions n’étant pas prises en
 considération, mais au moins à la majorité des membres du Grand Conseil.(113)
 Art. 135 Renvoi du vote sur l’ensemble
@@ -946,11 +949,11 @@ Art. 135 Renvoi du vote sur l’ensemble
 définitif sur l’ensemble du projet.
 
 Section 1 Loi comportant une annexe
-Art. 136 (127) Annexe
+Art. 136 (128) Annexe
 Lorsqu’un projet de loi comprend une annexe, l’assemblée vote exclusivement les articles du projet de loi.
 
 Section 2(101) Budget
-Art. 137 (127) Débat sur le budget
+Art. 137 (128) Débat sur le budget
 Premier débat
 
 1 Le premier débat porte sur l’entrée en matière de la loi établissant le budget de l’Etat de Genève.
@@ -998,6 +1001,7 @@ Art. 141 Nouvel examen
 délai.
 
 Section 4 Clause d’urgence
+
 Art. 142 (113) Clause d’urgence
 Les lois dont l’entrée en vigueur ne souffre aucun retard peuvent être déclarées urgentes par décision du Grand Conseil à la majorité des deux tiers des voix exprimées, les abstentions
 n’étant pas prises en considération, mais au moins à la majorité de ses membres. Ces lois entrent en vigueur immédiatement.
@@ -1076,11 +1080,11 @@ L’auteur d’un postulat peut en tout temps le retirer.
 Art. 161 (105) Procédure
 1 A la fin du débat ou à l’issue de la procédure sans débat, le Grand Conseil vote l’acceptation ou le rejet du postulat.
 2 En cas d’acceptation du postulat, le Conseil d’Etat doit présenter un rapport écrit dans un délai de 12 mois.
+
 3 Le Grand Conseil prend acte de ce rapport.
 4 Toutefois, si le rapport est incomplet, le Grand Conseil peut demander au Conseil d’Etat de lui fournir un rapport complémentaire.
 5 Si un postulat est pendant depuis plus d’un an, le Conseil d’Etat rend compte au Grand Conseil de ce qu’il a entrepris à ce sujet. S’il estime qu’il n’est plus justifié de maintenir le
 postulat, il propose son classement. Cette proposition est soumise à l’approbation du Grand Conseil.
-
 Art. 162 (105)
 
 Chapitre XA(102)
@@ -1154,6 +1158,7 @@ e) la gestion de la Fondation pour l’aménagement du quartier des Grottes;
 f) l’application de la loi sur les prestations complémentaires cantonales, du 25 octobre 1968; (126)
 g) l'activité de la commission consultative de la diversité biologique. (126)
 Art. 173A(113)
+
 Art. 174 (65) Procédure applicable à un rapport divers
 1 A la fin du débat ou à l'issue de la procédure sans débat, le Grand Conseil prend acte du rapport, à moins qu'il ne décide de le renvoyer en commission ou au Conseil d'Etat.
 2 Les décisions spécifiques concernant certains rapports sont réservées.
@@ -1229,11 +1234,11 @@ c) une commission d’enquête parlementaire. (37)
 2 Si un député meurt, démissionne ou est empêché de façon durable de participer aux travaux de la commission, le bureau procède à son remplacement sur proposition du groupe
 intéressé.
 Art. 183 Renouvellement des commissions
+
 1 Après le renouvellement du Grand Conseil, les commissions constituées au cours des législatures précédentes sont renouvelées et doivent être convoquées par le bureau dans un
 délai de 6 mois.
 2 Dans un délai de 15 jours à compter de la date de leur réunion, ces commissions remettent au bureau un rapport succinct, pour chaque objet déposé au cours des législatures
 précédentes, le renseignant sur l’état de leurs travaux et l’intention des commissions.
-
 Art. 184 Convocation
 1 La première séance de la commission doit être convoquée par le bureau dans le délai d’un mois à compter de la date de sa constitution. Il peut déroger à cette règle pendant les
 vacances d’été.
@@ -1312,11 +1317,11 @@ c) une proposition de résolution en un projet de loi ou une proposition de moti
 3 Au cours de ses travaux, la commission suit régulièrement l’évolution des affaires relatives à son domaine d’activité et, lorsqu’elle l’estime utile, peut faire rapport au Grand Conseil
 sur ses constatations et ses conclusions notamment quant au suivi des mandats donnés par le Grand Conseil au Conseil d’Etat (art. 92 de la constitution).(28)
 4 Au terme de ses travaux sur un objet qui lui a été soumis, la commission peut en outre adresser au Grand Conseil un projet de loi, une proposition de motion ou de résolution en
+
 complément de son rapport; dans ce cas, ces propositions comportent également le nom des députés qui les appuient.(47)
 Art. 191 Sous-commissions
 Toute commission peut désigner dans son sein des sous-commissions.
 Art. 192 Auditions et consultations
-
 1 Les commissions et sous-commissions procèdent aux auditions et consultations qu’elles jugent utiles.
 2 Lorsqu’un fonctionnaire doit être entendu, le président de la commission en informe préalablement, par écrit, le chef du département intéressé.
 3 Le Conseil d’Etat peut être représenté aux séances de commission. Toutefois, dans des situations particulières, la commission peut inviter préalablement le Conseil d’Etat à s’abstenir
@@ -1391,6 +1396,7 @@ domaines de la gestion financière de l'Etat, du contrôle et de la surveillance
 a) les états financiers;
 b) le budget;
 c) le plan financier quadriennal;
+
 d) les rapports des organes ou entités de contrôle et de surveillance de l'Etat, qu'ils soient internes ou externes, ainsi que les rapports ponctuels en matière de surveillance de
 l'Etat.
 2 Le Grand Conseil délègue par ailleurs à la commission des finances la compétence de statuer sur les objets ci-après :
@@ -1473,11 +1479,11 @@ commission puisse prendre une décision ou donner un préavis au Grand Conseil.
 7 Le rapporteur expose successivement chaque cas et formule une proposition. Quand la discussion est terminée, la commission vote d’abord sur la proposition la plus favorable au
 condamné; si celle-ci est rejetée, la commission vote sur la plus favorable des propositions restant en discussion et ainsi de suite.
 8 Lorsque la proposition du rapporteur est rejetée, la commission peut désigner un autre rapporteur parmi les membres de la majorité. (1)
+
 9 Il est dressé une liste des décisions prises, qui est soumise en fin de séance à l’approbation de la commission. Cette liste est tenue à la disposition des députés pendant la durée de
 la prochaine séance du Grand Conseil. (1)
 Art. 206 Compétence de la commission
 1 La commission de grâce statue souverainement, par délégation du Grand Conseil, sauf s’il s’agit d’une nouvelle demande concernant la même condamnation, sur :
-
 a) la peine pécuniaire n’excédant pas 180 jours-amende;
 b) le travail d'intérêt général;
 c) la peine privative de liberté n’excédant pas 6 mois;
@@ -1554,6 +1560,7 @@ Dès le début de la législature, le Grand Conseil nomme une commission de 15 m
 Section 13(4) Commission de l’énergie et des Services industriels de Genève
 Art. 221 (4) Composition et attributions
 1 Dès le début de la législature, le Grand Conseil nomme une commission de l’énergie et des Services industriels de Genève comprenant 15 membres.
+
 2 Cette commission est chargée d’examiner tous les objets qui concernent la politique cantonale en matière d’énergie.
 3 Elle est en outre appelée à se prononcer, en vue de leur approbation par le Grand Conseil, sur les budgets d’exploitation et d’investissement annuels des Services industriels,
 conformément à l’article 26 de la loi sur l’organisation des Services industriels de Genève, du 5 octobre 1973, ainsi que sur le rapport annuel de gestion comportant le compte de profits
@@ -1596,7 +1603,7 @@ Art. 225 Composition
 1 Dès le début de la législature, le Grand Conseil nomme une commission des visiteurs officiels du Grand Conseil de 9 membres. (34)
 2 Si aucun membre de la commission ne fait partie du bureau du Grand Conseil, celui-ci peut se faire représenter par l’un de ses membres, avec voix consultative, aux réunions de la
 commission. (34)
-3 Le secrétariat général du Grand Conseil assure le secrétariat de la commission. (127)
+3 Le secrétariat général du Grand Conseil assure le secrétariat de la commission. (128)
 Art. 226 Organisation
 La commission se réunit dans un délai de 30 jours à compter de la date de sa constitution ou de son renouvellement et désigne un président, un vice-président et un rapporteur.
 Art. 227 (34) Compétences
@@ -1644,7 +1651,6 @@ défaut, le commissaire(125) de police de service de sa présence sur le lieu de
 liberté.(80)
 8 Les visites peuvent aussi être organisées à la demande d’un membre de la commission, du commandant (125) de la police, du directeur ou du responsable d’un établissement ou
 encore de la direction du service de l’application des peines et mesures.
-
 9 Le procès-verbal est tenu par un membre de la délégation.
 Art. 228B(34) Experts
 1 Lors de ses visites, la commission ou sa délégation peut se faire assister par des experts pris en dehors du Grand Conseil.
@@ -1721,12 +1727,12 @@ justifient, le Grand Conseil peut nommer une commission d’enquête parlementai
 et de formuler des propositions.
 2 Dans le même temps qu’il désigne les membres de la commission d’enquête parlementaire, le Grand Conseil désigne un membre suppléant par groupe.
 3 La commission d’enquête parlementaire est instituée par une motion, qui en précise la mission.
+
 Art. 230F (37) Fonctionnement
 1 Une commission d’enquête parlementaire peut solliciter du Conseil d’Etat la mise à disposition du personnel nécessaire ou faire procéder à son engagement par le bureau du Grand
 Conseil.
 2 Les autorités cantonales et communales ainsi que les établissements et corporations de droit public cantonal sont tenus de lui prêter l’assistance juridique et administrative dont elle a
 besoin.
-
 3 Le personnel et les assistants d’une commission d’enquête parlementaire sont soumis au secret de fonction sur tous les faits portés à la connaissance de la commission, de même
 que les membres des autorités concernées et leurs agents ainsi que les personnes dont l’aide ou l’audition sont sollicitées par la commission. Ils le restent après la dissolution de la
 commission.
@@ -2040,7 +2046,8 @@ n.t. : 107A/3
 n.t. : 152 (note)
 125. n.t. : rectification selon 7C/1, B 2 05 (228A/7, 228A/8)
 126. a. : 173/2f (d. : 173/2g-h >> 173/2f-g)
-127. n.t. : 96, 106/2, 118, 134/4, 136, 137, 225/3;
+127. n. : (d. : 107/4-5 >> 107/5-6) 107/4, 107B
+128. n.t. : 96, 106/2, 118, 134/4, 136, 137, 225/3;
 a. : 4
 
 14.06.2007 28.08.2007
@@ -2107,4 +2114,5 @@ a. : 4
 07.04.2017 03.06.2017
 15.04.2017 15.04.2017
 22.09.2017 18.11.2017
+22.09.2017 01.05.2018
 13.10.2017 09.12.2017
