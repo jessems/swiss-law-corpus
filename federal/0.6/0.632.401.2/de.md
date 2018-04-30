@@ -4,8 +4,8 @@ sr: "0.632.401.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1972/3163_3217_2997"
 title: "Protokoll Nr. 2 vom 22. Juli 1972 über bestimmte landwirtschaftliche Verarbeitungserzeugnisse (mit Tabellen)"
 lang: "de"
-version: "2017-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/3163_3217_2997/20170301/de/pdf-a/fedlex-data-admin-ch-eli-cc-1972-3163_3217_2997-20170301-de-pdf-a.pdf"
+version: "2018-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/3163_3217_2997/20180501/de/pdf-a/fedlex-data-admin-ch-eli-cc-1972-3163_3217_2997-20180501-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 3. Oktober 19722
 Schweizerische. Ratifikation mitgeteilt am 21. Dezember 1972
 In Kraft getreten am 1. Januar 1973
 
-(Stand am 1. März 2017)
+(Stand am 1. Mai 2018)
 
 Art. 1
 
@@ -726,15 +726,10 @@ Tabelle III8
 Referenzpreise der EU und der Schweiz auf dem Inlandsmarkt
 Landwirtschaftlicher
 Rohstoff
-
-Art. 4 Abs. 1 auf Art. 3 Abs. 3 auf
-Schweizer Seite
-EU-Seite angeangewendet
-wendet
-Referenzpreis auf Referenzpreis auf
-dem Inlandsmarkt dem Inlandsmarkt
-der Schweiz
-der EU
+Referenzpreis
+Referenzpreis
+auf dem Inlandsauf dem
+markt der Schweiz Inlandsmarkt der EU
 
 Weichweizen
 Hartweizen
@@ -751,6 +746,14 @@ Kartoffeln, frisch
 Pflanzliche Fette
 
 8
+
+Art. 4 Abs. 1
+auf Schweizer
+Seite angewendet
+
+Art. 3 Abs. 3
+auf EU-Seite
+angewendet
 
 Referenzpreisdifferenz
 Schweiz/EU
@@ -770,47 +773,47 @@ Eigengewicht
 € per 100 kg
 Eigengewicht
 
-52.10
+50,55
 –
-42.75
-–
-–
-90.40
-585.00
-396.20
-1010.90
+41,05
 –
 –
-43.25
-–
-
-18.37
-–
-16.35
+92,49
+585,28
+394,17
+1010,24
 –
 –
-40.20
-261.37
-195.08
-368.10
-–
-–
-17.66
+40,93
 –
 
-33.75
-1.20
-26.40
+20,58
+–
+20,28
 –
 –
-50.20
-323.65
-201.10
-642.80
+42,89
+358,72
+195,36
+642,03
 –
-38.00
-25.60
-170.00
+–
+22,50
+–
+
+29,95
+1,20
+20,75
+–
+–
+49,60
+226,55
+198,80
+368,20
+–
+38,00
+18,45
+170,00
 
 0.00
 0.00
@@ -826,8 +829,8 @@ Eigengewicht
 0.00
 0.00
 
-Fassung gemäss Art. 1 Bst. b des Beschlusses Nr. 1/2017 des Gemischten Ausschusses
-Schweiz–EU vom 8. Febr. 2017, in Kraft seit 1. März 2017 (AS 2017 2149).
+Fassung gemäss Art. 1 Bst. a des Beschlusses Nr. 1/2018 des Gemischten Ausschusses
+Schweiz–EU vom 20. April 2018, in Kraft seit 1. Mai 2018 (AS 2018 1857).
 
 11
 
@@ -849,7 +852,8 @@ Grundbeträge für die landwirtschaftlichen Rohstoffe, die bei der Berechnung
 der Agrarteilbeträge berücksichtigt werden:
 Landwirtschaftlicher Rohstoff
 
-auf Schweizer Seite angewendeter Grundbetrag
+auf Schweizer Seite
+angewendeter Grundbetrag
 (Art. 3 Abs. 2)
 
 auf EU-Seite
@@ -860,19 +864,19 @@ CHF je 100 kg Eigengewicht
 
 € per 100 kg Eigengewicht
 
-27.20
-1.00
-20.95
+24,40
+1,00
+16,90
 –
 –
-40.90
-262.65
-163.90
-523.90
+40,40
+184,65
+162,00
+300,10
 –
-30.95
-19.90
-138.55
+30,95
+13,35
+138,55
 
 0.00
 0.00
@@ -933,9 +937,9 @@ ausgenommen Mango-Chutney, flüssig
 Milcherzeugnisse der Positionen 0401 und 0402 enthaltend
 
 Bereinigt durch Art. 1 des Beschlusses Nr. 2/2006 des Gemischten Ausschusses
-Schweiz–EU vom 31. Jan. 2006 (AS 2006 1163) und Art. 1 Bst. c des Beschlusses
-Nr. 1/2017 des Gemischten Ausschusses Schweiz–EU vom 8. Febr. 2017, in Kraft seit
-1. März 2017 (AS 2017 2149).
+Schweiz–EU vom 31. Jan. 2006 (AS 2006 1163), Art. 1 Bst. c des Beschlusses
+Nr. 1/2017 des Gemischten Ausschusses Schweiz–EU vom 8. Febr. 2017
+(AS 2017 2149) und Art. 1 Bst. b des Beschlusses Nr. 1/2018 des Gemischten Ausschusses Schweiz–EU vom 20. April 2018, in Kraft seit 1. Mai 2018 (AS 2018 1857).
 SR 632.10 Anhang
 
 Bestimmte landwirtschaftliche Verarbeitungserzeugnisse. Prot. Nr. 2
@@ -3671,7 +3675,9 @@ frisch
 Fette
 
 0.632.401.2
+
 Zolltarife
+
 Anlage zu Protokoll Nr. 2
 
 Besondere Bestimmungen über Verwaltungszusammenarbeit
