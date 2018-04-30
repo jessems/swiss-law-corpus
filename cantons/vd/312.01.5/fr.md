@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "312.01.5"
 title: "RÈGLEMENT du Tribunal des mesures de contrainte et d'application des peines"
 lang: "fr"
-version: "2011-11-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/d24cce84-a2b4-4f77-933a-4688958a020a/html"
+version: "2018-05-01"
+source: "https://prestations.vd.ch/pub/blv-publication/actes/consolide/312.01.5?id=9d302bd4-468e-4626-881c-fe60d78508d1"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24268"
 format: "portal-html"
 ---
@@ -41,13 +41,13 @@ arrête
 
 <sup>1</sup> Le tribunal est un office judiciaire composé de deux chambres, la Chambre du Tribunal des mesures de contrainte et la Chambre du Juge d'application des peines, ainsi que d'un greffe commun.
 
-<sup>2</sup> Les magistrats rattachés au tribunal siègent à la fois en tant que présidents du Tribunal des mesures de contrainte et juges d'application des peines. Ils désignent à la fin de chaque année pour l'année suivante un président et un suppléant pour chacune des chambres.
+<sup>2</sup> Les magistrats rattachés au tribunal siègent à la fois en tant que présidents du Tribunal des mesures de contrainte et juges d'application des peines.
 
 <sup>3</sup> Chaque magistrat du tribunal dispose d'un greffier.
 
 ###### Art. 4 Direction[^4]
 
-<sup>1</sup> Le premier président du tribunal, désigné par le Tribunal cantonal, est le chef d'office au sens du règlement d'administration de l'ordre judiciaire. Dans le cadre de ses compétences, il organise notamment la suppléance des magistrats en cas d'empêchement ou d'absence.
+<sup>1</sup> Le premier président du tribunal, désigné par le Tribunal cantonal, est le chef d'office au sens du règlement d'administration de l'ordre judiciaire[^5] . Dans le cadre de ses compétences, il organise notamment la suppléance des magistrats en cas d'empêchement ou d'absence, harmonise les procédures de travail et assure la formation des magistrats et collaborateurs.
 
 <sup>2</sup> Il est secondé par le premier greffier et remplacé en cas d'empêchement ou d'absence par un président désigné par le Tribunal cantonal.
 
@@ -63,27 +63,27 @@ arrête
 
 # Chapitre III Chambre du Tribunal des mesures de contrainte
 
-###### Art. 7 Présidence[^5]
+###### Art. 7 Présidence[^6]
 
-<sup>1</sup> Le président de chambre veille à la bonne marche de sa chambre. A l'exception des procédures relevant de la compétence du président de service (art. 8, al. 2), il prend connaissance de toutes les affaires adressées au Tribunal des mesures de contrainte et les répartit entre les présidents. Il harmonise les procédures de travail et assure la formation des magistrats et collaborateurs dans son domaine de compétences. Il signale au chef d'office les problèmes qui le concernent.
+<sup>1</sup> Le premier président du tribunal préside la Chambre du Tribunal des mesures de contrainte et veille à sa bonne marche. A l'exception des procédures relevant de la compétence du président de service (art. 8, al. 2), il prend connaissance de toutes les affaires adressées au Tribunal des mesures de contrainte et les répartit entre les présidents.
 
-###### Art. 8 Service de garde[^6]
+###### Art. 8 Service de garde[^7]
 
-<sup>1</sup> Le Président de la Chambre du Tribunal des mesures de contrainte organise un service de garde.
+<sup>1</sup> Le premier président du tribunal organise un service de garde.
 
-<sup>2</sup> Le président de service est compétent pour traiter toutes les demandes urgentes, y compris celles qui concernent la Chambre du Juge d'application des peines en dehors des heures de bureau. Il est en outre compétent pour les affaires réglées aux articles 16, alinéa 2 de la loi d'application dans le Canton de Vaud de la législation fédérale sur les étrangers et 1er du règlement concernant les autorités et organes extraordinaires chargés d'ordonner et d'exécuter un séquestre en dehors des jours et des heures officiels d'ouverture des offices judiciaires.
+<sup>2</sup> Le président de service est compétent pour traiter toutes les demandes urgentes, y compris celles qui concernent la Chambre du Juge d'application des peines en dehors des heures de bureau. Il est en outre compétent pour ordonner un séquestre en dehors des jours et des heures officiels d'ouverture des offices judiciaires (article 1er du règlement concernant les autorités et organes extraordinaires chargés d'ordonner et d'exécuter un séquestre en dehors des jours et des heures officiels d'ouverture des offices judiciaires).
 
 <sup>3</sup> Une directive du Secrétariat général de l'ordre judiciaire s'applique pour le surplus.
 
 # Chapitre IV Chambre du Juge d'application des peines
 
-###### Art. 9 Présidence[^7]
+###### Art. 9 Présidence[^8]
 
-<sup>1</sup> Le président de chambre veille à la bonne marche de sa chambre. Il prend connaissance de toutes les affaires adressées au juge d'application des peines et les répartit entre les juges. Il harmonise les procédures de travail et assure la formation des magistrats et collaborateurs dans son domaine de compétences. Il signale au chef d'office les problèmes qui le concernent.
+<sup>1</sup> Le premier président du tribunal préside la Chambre du juge d'application des peines et veille à sa bonne marche. Il prend connaissance de toutes les affaires adressées au juge d'application des peines et les répartit entre les juges.
 
-###### Art. 10 Collège des juges d'application des peines[^8]
+###### Art. 10 Collège des juges d'application des peines[^9]
 
-<sup>1</sup> Lorsqu'un dossier relève de la compétence du collège des juges d'application des peines (ci-après : collège) au sens de la loi sur l'exécution des condamnations pénales, le président de chambre compose le collège. Il désigne l'un de ses membres juge instructeur et lui confie en outre la présidence du collège. Les décisions relatives aux mesures provisoires entrent dans la compétence du juge instructeur.
+<sup>1</sup> Lorsqu'un dossier relève de la compétence du collège des juges d'application des peines (ci-après : collège) au sens de la loi sur l'exécution des condamnations pénales[^10] , le premier président du tribunal compose le collège. Il désigne l'un de ses membres juge instructeur et lui confie en outre la présidence du collège. Les décisions relatives aux mesures provisoires entrent dans la compétence du juge instructeur.
 
 <sup>2</sup> A l'issue de l'instruction, le juge instructeur fait un rapport assorti d'une proposition aux deux autres membres du collège. Celui-ci statue alors par voie de circulation. Le collège peut ordonner un complément d'instruction et tenir audience.
 
@@ -99,9 +99,9 @@ arrête
 [^2]: Loi du 04.07.2006 sur l'exécution des condamnations pénales (BLV 340.01)
 [^3]: Historique: Modif. 1 du 01.05.2018 (Modification Al. 2; entrée en vigueur au 01.05.2018)
 [^4]: Historique: Modif. 1 du 01.05.2018 (Modification Al. 1; entrée en vigueur au 01.05.2018)
-[^5]: Historique: Modif. 1 du 01.05.2018 (Modification Al. 1; entrée en vigueur au 01.05.2018)
-[^6]: Historique: Modif. 1 du 01.05.2018 (Modification Al. 1,2; entrée en vigueur au 01.05.2018)
-[^7]: Historique: Modif. 1 du 01.05.2018 (Modification Al. 1; entrée en vigueur au 01.05.2018)
+[^5]: Règlement du 13.11.2007 d'administration de l'ordre judiciaire (BLV 173.01.3)
+[^6]: Historique: Modif. 1 du 01.05.2018 (Modification Al. 1; entrée en vigueur au 01.05.2018)
+[^7]: Historique: Modif. 1 du 01.05.2018 (Modification Al. 1,2; entrée en vigueur au 01.05.2018)
 [^8]: Historique: Modif. 1 du 01.05.2018 (Modification Al. 1; entrée en vigueur au 01.05.2018)
-[^9]: Loi du 04.07.2006 sur l’exécution des condamnations pénales (BLV 340.01)
-[^10]: Règlement du 13.11.2007 d'administration de l'ordre judiciaire (BLV 173.01.3)
+[^9]: Historique: Modif. 1 du 01.05.2018 (Modification Al. 1; entrée en vigueur au 01.05.2018)
+[^10]: Loi du 04.07.2006 sur l’exécution des condamnations pénales (BLV 340.01)
