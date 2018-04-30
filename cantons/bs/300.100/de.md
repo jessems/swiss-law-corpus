@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "300.100"
 title: "Gesundheitsgesetz"
 lang: "de"
-version: "2015-05-10"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/300.100/versions/3410/show_as_json"
+version: "2018-05-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/300.100/versions/4500/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3319"
 format: "lexwork"
 ---
@@ -15,11 +15,11 @@ Gesundheitsgesetz
 
 (GesG)
 
-Vom 21. September 2011 (Stand 10. Mai 2015)
+Vom 21. September 2011 (Stand 1. Mai 2018)
 
 Der Grosse Rat des Kantons Basel-Stadt,
 
-gestützt auf die §§ 26–28 der Verfassung des Kantons Basel-Stadt vom 23. März 2005[^1], nach Einsichtnahme in den Ratschlag des Regierungsrates Nr. 10.0229.01 vom 30. August 2010 sowie in den Bericht der Gesundheits- und Sozialkommission Nr. 10.0229.02 vom 15. Juni 2011,
+gestützt auf die §§ 26–28 der Verfassung des Kantons Basel-Stadt vom 23. März 2005[^1], nach Einsichtnahme in den Ratschlag des Regierungsrates Nr. 10.0229.01 vom 30. August 2010 sowie in den Bericht der Gesundheits- und Sozialkommission Nr. 10.0229.02 vom 15. Juni 2011, \*
 
 beschliesst:
 
@@ -93,11 +93,23 @@ beschliesst:
 
 <sup>2</sup> Der Regierungsrat bestellt bedarfsgerecht gemeinwirtschaftliche Leistungen.
 
+###### § 7a \*
+
+<sup>1</sup> Der Kanton fördert tagesklinische Angebote von Spitälern zugunsten von Personen mit Wohnsitz im Kanton Basel-Stadt mit dem Ziel der Vermeidung von stationären Behandlungen.
+
+<sup>2</sup> Er kann Beiträge an die nicht von einer Sozialversicherung gedeckten Kosten von tagesklinischen Angeboten von Spitälern entrichten.
+
+<sup>3</sup> Der Grosse Rat genehmigt die Ausgaben mit einer Rahmenausgabenbewilligung.
+
+<sup>4</sup> Der Regierungsrat legt die Voraussetzungen für die Beitragsausrichtung und die Höhe der Beiträge fest.
+
 ## III.2. Pflegeheime
 
 ###### § 8
 
 <sup>1</sup> Der Kanton sorgt in Zusammenarbeit mit privaten Institutionen für ein bedarfsgerechtes Angebot an Pflegeplätzen.
+
+<sup>1<sup>bis</sup></sup> Der Kanton ist zuständig für die Feststellung der für einen Heimeintritt erforderlichen Pflegebedürftigkeit von Personen mit Wohnsitz im Kanton Basel-Stadt. \*
 
 <sup>2</sup> Der Kanton entrichtet Beiträge an die Kosten der Pflege nach Massgabe des Sozialversicherungsrechts des Bundes.
 
@@ -248,28 +260,28 @@ beschliesst:
 
 <sup>3</sup> Sie haben sich regelmässig fortzubilden.
 
-## V.3. Fachpersonen mit Bewilligung zur selbstständigen Berufsausübung
+## V.3. Fachpersonen mit Bewilligung zur Berufsausübung \*
 
 ###### § 23
 
-<sup>1</sup> Personen mit einer Bewilligung zur selbstständigen Berufsausübung gemäss § 30 verfügen:
+<sup>1</sup> Personen mit einer Bewilligung gemäss § 30 verfügen: \*
 
 - a) über ein angemessenes Qualitätssicherungssystem;
 - b) über eine Haftpflichtversicherung oder eine andere, gleichwertige Sicherheit zur Deckung der Ersatzansprüche der Geschädigten und der Rückgriffsansprüche Dritter aus den mit der Tätigkeit verbundenen Risiken.
 
 <sup>2</sup> Der Regierungsrat kann für die einzelnen Berufe und Tätigkeiten besondere Vorschriften erlassen.
 
-## V.4. Unselbstständig tätige universitäre Medizinalpersonen
+## V.4. Berufspflichten für universitäre Medizinalpersonen und Psychotherapeutinnen und Psychotherapeuten \*
 
 ###### § 24
 
-<sup>1</sup> Für unselbstständig tätige universitäre Medizinalpersonen gilt im Übrigen Art. 40 des Bundesgesetzes über die universitären Medizinalberufe (Medizinalberufegesetz, MedBG) vom 23. Juni 2006 sinngemäss.
+<sup>1</sup> Für universitäre Medizinalpersonen sowie Psychotherapeutinnen und Psychotherapeuten gelten Art. 40 des Bundesgesetzes über die universitären Medizinalberufe (Medizinalberufegesetz, MedBG) vom 23. Juni 2006 und Art. 27 des Bundesgesetzes über die Psychologieberufe (Psychologieberufegesetz, PsyG) vom 18. März 2011. \*
 
 ## V.5. Notfalldienst
 
 ###### § 25
 
-<sup>1</sup> Selbstständig sowie in ambulanten Einrichtungen oder Apotheken unselbstständig tätige Ärztinnen und Ärzte, Zahnärztinnen und Zahnärzte, Apothekerinnen und Apotheker, Tierärztinnen und Tierärzte sind verpflichtet, Notfalldienst zu leisten.
+<sup>1</sup> Privatwirtschaftlich in eigener fachlicher Verantwortung sowie in ambulanten Einrichtungen oder Apotheken privatwirtschaftlich unter fachlicher Aufsicht tätige Ärztinnen und Ärzte, Zahnärztinnen und Zahnärzte, Apothekerinnen und Apotheker, Tierärztinnen und Tierärzte sind verpflichtet, Notfalldienst zu leisten. Ausgenommen sind in Spitälern tätige universitäre Medizinalpersonen. \*
 
 <sup>2</sup> Die Notfalldienste sind durch die Berufsverbände zu organisieren. Ist der Notfalldienst ungenügend, verfügt das zuständige Departement die erforderlichen Massnahmen.
 
@@ -296,10 +308,11 @@ beschliesst:
 
 <sup>2</sup> Die Einwilligung zur Erteilung von erforderlichen medizinischen Angaben an Weiterbehandelnde und an nächste Angehörige wird vermutet.
 
-<sup>3</sup> Auskünfte an die Strafuntersuchungs- und Strafverfolgungsbehörden dürfen erteilt werden und werden auf Anfrage erteilt, sofern der Verdacht auf Erfüllung eines der folgenden Straftatbestände besteht:
+<sup>3</sup> Auskünfte an die Strafuntersuchungs- und Strafverfolgungsbehörden dürfen erteilt werden, sofern der Verdacht auf Erfüllung eines der folgenden Straftatbestände besteht: \*
 
 - a) Tötungsdelikte;
 - b) schwere Körperverletzung;
+- b<sup>bis</sup>) \* Verstümmelung weiblicher Genitalien;
 - c) Aussetzung und Gefährdung des Lebens;
 - d) Unterlassung der Nothilfe;
 - e) Raub;
@@ -310,11 +323,9 @@ beschliesst:
 - j) strafbare Handlungen gegen die sexuelle Integrität;
 - k) Verbreiten menschlicher Krankheiten.
 
-Der Regierungsrat kann weitere Straftatbestände mit vergleichbarem Unrechtsgehalt bezeichnen.
-
 <sup>4</sup> Von der Schweigepflicht gegenüber den zuständigen Behörden, einer Inkassostelle und einer allfälligen Rechtsvertretung ist im Rahmen der erforderlichen Angaben befreit, wer zur Durchsetzung oder Abwehr von Forderungen den Rechtsweg beschreiten muss.
 
-<sup>5</sup> Schweigeverpflichtete sind gegenüber den zuständigen Behörden von der Schweigepflicht befreit, wenn begründete Zweifel an der Urteilsfähigkeit einer Patientin oder eines Patienten bestehen, medizinische Massnahmen dringend erforderlich sind und die Zustimmung einer allfälligen gesetzlichen Vertretung nicht oder nicht rechtzeitig erlangt werden kann.
+<sup>5</sup> Schweigeverpflichtete sind gegenüber den zuständigen Behörden von der Schweigepflicht befreit, wenn begründete Zweifel an der Urteilsfähigkeit einer Patientin oder eines Patienten bestehen, medizinische Massnahmen dringend erforderlich sind und die Zustimmung einer vertretungsberechtigten Person nicht erlangt werden kann. \*
 
 ## V.7. Meldepflicht
 
@@ -334,23 +345,24 @@ Der Regierungsrat kann weitere Straftatbestände mit vergleichbarem Unrechtsgeha
 
 # VI. Bewilligungspflichten
 
-## VI.1. Bewilligung zur selbständigen Berufsausübung
+## VI.1. Bewilligung zur Berufsausübung \*
 
 ###### § 30 Bewilligungspflicht
 
-<sup>1</sup> Die selbstständige Ausübung der folgenden Berufe und Tätigkeiten bedarf einer Bewilligung des zuständigen Departements:
+<sup>1</sup> Die Ausübung der folgenden Berufe und Tätigkeiten bedarf einer Bewilligung des zuständigen Departements: \*
 
-- a) universitäre Medizinalberufe gemäss Art. 2 MedBG;
-- b) Berufe und Tätigkeiten in den Gebieten Augenoptik, Dentalhygiene, Drogerie, Ergotherapie, Ernährungsberatung, Logopädie, medizinische Massage, Physiotherapie, Podologie, Psychotherapie, Gesundheits- und Krankenpflege, Zahntechnik, Zahnprothetik, Geburtshilfe sowie des Rettungswesens;
-- c) Führen eines medizinischen Laboratoriums;
-- d) nicht ärztliche alternativ- und komplementärmedizinische Berufe und Tätigkeiten;
-- e) Erbringen von medizinischen Ferndienstleistungen vom Kanton Basel-Stadt aus.
+- a) \* privatwirtschaftlich in eigener fachlicher Verantwortung ausgeübte universitäre Medizinalberufe gemäss Art. 2 MedBG;
+- a<sup>bis</sup>) \* privatwirtschaftlich in eigener fachlicher Verantwortung ausgeübte Psychologieberufe gemäss PsyG;
+- b) \* selbstständig ausgeübte Berufe und Tätigkeiten in den Gebieten Augenoptik, Dentalhygiene, Drogerie, Ergotherapie, Ernährungsberatung, Logopädie, medizinische Massage, Physiotherapie, Podologie, Gesundheits- und Krankenpflege, Zahntechnik, Zahnprothetik, Geburtshilfe sowie des Rettungswesens;
+- c) \* selbstständiges Führen eines medizinischen Laboratoriums;
+- d) \* selbstständig ausgeübte nicht ärztliche alternativ- und komplementärmedizinische Berufe und Tätigkeiten;
+- e) \* Erbringen von selbstständig ausgeübten medizinischen Ferndienstleistungen vom Kanton Basel-Stadt aus.
 
 <sup>2</sup> Der Regierungsrat kann einzelne Berufe und Tätigkeiten von der Bewilligungspflicht befreien.
 
 ###### § 31 Bewilligungsgesuch
 
-<sup>1</sup> Für die Erteilung einer Bewilligung zur selbstständigen Berufsausübung ist ein Gesuch spätestens zwei Monate vor der Aufnahme der Tätigkeit schriftlich beim zuständigen Departement einzureichen.
+<sup>1</sup> Für die Erteilung einer Bewilligung zur Berufsausübung ist ein Gesuch spätestens zwei Monate vor der Aufnahme der Tätigkeit schriftlich beim zuständigen Departement einzureichen. \*
 
 ###### § 32 Bewilligungsvoraussetzungen
 
@@ -359,7 +371,8 @@ Der Regierungsrat kann weitere Straftatbestände mit vergleichbarem Unrechtsgeha
 - a) sich über die erforderlichen beruflichen Fähigkeiten ausweist;
 - b) vertrauenswürdig ist;
 - c) physisch und psychisch Gewähr für eine einwandfreie Berufsausübung bietet;
-- d) nachweist, dass die unselbstständig tätigen Fachpersonen im Sinne von § 30 Abs. 1 die Voraussetzungen gemäss Bst. a bis c erfüllen.
+- c<sup>bis</sup>) \* vorbehältlich anderer bundesrechtlicher Regelungen über die notwendigen Kenntnisse der deutschen Sprache verfügt;
+- d) \* nachweist, dass die privatwirtschaftlich unter fachlicher Aufsicht oder unselbstständig tätigen Fachpersonen im Sinne von § 30 Abs. 1 die Voraussetzungen gemäss Bst. a bis c<sup>bis</sup> erfüllen.
 
 <sup>2</sup> Der Regierungsrat kann für die einzelnen Berufe und Tätigkeiten besondere Vorschriften erlassen.
 
@@ -370,10 +383,10 @@ Der Regierungsrat kann weitere Straftatbestände mit vergleichbarem Unrechtsgeha
 <sup>2</sup> Die Bewilligung erlischt:
 
 - a) mit dem Tod der Inhaberin oder des Inhabers;
-- b) mit Aufgabe der selbstständigen Berufsausübung; der Regierungsrat kann Ausnahmen vorsehen;
+- b) \* mit Aufgabe der bewilligten Berufsausübung; der Regierungsrat kann Ausnahmen vorsehen;
 - c) mit Verlegung der Berufsausübung in einen anderen Kanton oder ins Ausland;
 - d) wenn innerhalb von zwölf Monaten nach Erteilung der Bewilligung die Berufsausübung nicht aufgenommen wurde;
-- e) mit dem Vollenden des 70. Altersjahres; weist die Bewilligungsinhaberin oder der Bewilligungsinhaber durch ein ärztliches Zeugnis nach, dass sie oder er physisch und psychisch weiterhin zur selbstständigen Berufsausübung fähig ist, kann die Bewilligung jeweils um zwei Jahre verlängert werden.
+- e) \* mit dem Vollenden des 70. Altersjahres; weist die Bewilligungsinhaberin oder der Bewilligungsinhaber durch ein ärztliches Zeugnis nach, dass sie oder er physisch und psychisch weiterhin zur Berufsausübung fähig ist, kann die Bewilligung jeweils um zwei Jahre verlängert werden.
 
 <sup>3</sup> Die Bewilligungsinhaberin oder der Bewilligungsinhaber erstattet dem zuständigen Departement Meldung:
 
@@ -390,7 +403,7 @@ Der Regierungsrat kann weitere Straftatbestände mit vergleichbarem Unrechtsgeha
 
 ###### § 35 Meldepflicht
 
-<sup>1</sup> Personen mit universitären Medizinalberufen haben sich vor Aufnahme der Tätigkeit im Sinne von Art. 35 Abs. 1 MedBG im Kanton Basel-Stadt beim zuständigen Departement zu melden.
+<sup>1</sup> Personen mit universitären Medizinalberufen oder Psychologieberufen haben sich vor Aufnahme der Tätigkeit im Sinne von Art. 35 Abs. 2 MedBG oder Art. 23 Abs. 1 PsyG im Kanton Basel-Stadt beim zuständigen Departement zu melden. \*
 
 ## VI.2. Betriebe
 
@@ -447,9 +460,9 @@ eine Betriebsbewilligung.
 
 <sup>1</sup> Das zuständige Departement erteilt einer Apotheke, einer Drogerie, einem Augenoptikbetrieb, einem medizinischen Laboratorium oder einem Rettungsdienst die Betriebsbewilligung, sofern zusätzlich die fachliche Leitung die für das Fachgebiet erforderlichen Voraussetzungen im Sinne von § 32 Abs. 1 Bst. d erfüllt.
 
-###### § 43 Unselbstständig tätige Fachpersonen
+###### § 43 Fachpersonen \*
 
-<sup>1</sup> Das zuständige Departement erteilt einem Betrieb die Bewilligung, wenn die im Betrieb unselbstständig tätigen Fachpersonen im Sinne von § 30 Abs. 1 die Voraussetzungen gemäss § 32 Abs. 1 Bst. a bis c erfüllen.
+<sup>1</sup> Das zuständige Departement erteilt einem Betrieb die Bewilligung, wenn die im Betrieb tätigen Fachpersonen im Sinne von § 30 Abs. 1 die Voraussetzungen gemäss § 32 Abs. 1 Bst. a bis c<sup>bis</sup> erfüllen. \*
 
 <sup>2</sup> § 33 Abs. 2 Bst. e gilt sinngemäss.
 
@@ -507,19 +520,27 @@ eine Betriebsbewilligung.
 
 <sup>1</sup> Zum Schutz der Bevölkerung vor gesundheitlichen Schäden können das zuständige Departement oder die gesundheitspolizeilichen Funktionsträgerinnen und Funktionsträger bei zeitlicher Dringlichkeit Massnahmen ergreifen, um eingetretene oder unmittelbar drohende schwere Störungen abzuwenden.
 
-## VII.2. Bekämpfung übertragbarer Krankheiten
+## VII.2. Bekämpfung übertragbarer Krankheiten und Hygiene \*
 
 ###### § 51
 
-<sup>1</sup> Das zuständige Departement oder die gesundheitspolizeilichen Funktionsträgerinnen und Funktionsträger ergreifen die erforderlichen Massnahmen im Sinne des Bundesgesetzes über die Bekämpfung übertragbarer Krankheiten des Menschen (Epidemiengesetz) vom 18. Dezember 1970 sowie des Tierseuchengesetzes (TSG) vom 1. Juli 1966.
+<sup>1</sup> Das zuständige Departement oder die gesundheitspolizeilichen Funktionsträgerinnen und Funktionsträger ergreifen die erforderlichen Massnahmen im Sinne des Bundesgesetzes über die Bekämpfung übertragbarer Krankheiten des Menschen (Epidemiengesetz, EpG) vom 28. September 2012 sowie des Tierseuchengesetzes (TSG) vom 1. Juli 1966. \*
+
+###### § 51a \*
+
+<sup>1</sup> Das zuständige Departement sowie die gesundheitspolizeilichen Funktionsträgerinnen und Funktionsträger können bei Verdacht auf hygienische Missstände oder Schädlinge in Liegenschaften sowie auf der Allmend entsprechende Kontrollen vor Ort durchführen.
+
+<sup>2</sup> Das zuständige Departement sowie die gesundheitspolizeilichen Funktionsträgerinnen und Funktionsträger können die erforderlichen Massnahmen zur Bekämpfung hygienischer Missstände und zur Schädlingsbekämpfung in Liegenschaften sowie auf der Allmend ergreifen. Sie können über die Bewohnbarkeit einzelner Räume oder ganzer Gebäude entscheiden.
+
+<sup>3</sup> Der Regierungsrat kann weitere Vorschriften erlassen.
 
 ## VII.3. Inkonvenienzentschädigungen für Geburtshilfe und Wochenbettbetreuung
 
 ###### § 52
 
-<sup>1</sup> Selbstständig tätige Geburtshelferinnen und Geburtshelfer haben Anspruch auf Ausrichtung von Inkonvenienzentschädigungen für von ihnen geleitete Geburten und Wochenbettbetreuungen, welche Gebärende mit Wohnsitz im Kanton Basel-Stadt betreffen.
+<sup>1</sup> Selbstständig tätige Geburtshelferinnen und Geburtshelfer, ambulante Einrichtungen der Geburtshilfe oder Geburtshäuser haben Anspruch auf Ausrichtung von Inkonvenienzentschädigungen für von ihnen geleitete ambulante Geburten und ambulante Wochenbettbetreuungen, welche Gebärende mit Wohnsitz im Kanton Basel-Stadt betreffen. \*
 
-<sup>2</sup> Entschädigungen für Geburten und Wochenbettbetreuungen, welche Gebärende mit Wohnsitz in den Einwohnergemeinden Bettingen und Riehen betreffen, werden von diesen ausgerichtet.
+<sup>2</sup> Entschädigungen für ambulante Geburten und ambulante Wochenbettbetreuungen, welche Gebärende mit Wohnsitz in den Einwohnergemeinden Bettingen und Riehen betreffen, werden von diesen ausgerichtet. \*
 
 ## VII.4. Werbung
 
@@ -585,6 +606,18 @@ eine Betriebsbewilligung.
 
 <sup>1</sup> Zur Erhöhung der Kenntnisse über Krebserkrankungen in der Bevölkerung führt der Kanton vorbehältlich bundesrechtlicher Bewilligungen ein Krebsregister. Er strebt kantonsübergreifende Trägerschaften an.
 
+<sup>2</sup> Das kantonale Krebsregister gibt den Früherkennungsprogrammen auf Anfrage folgende für die Qualitätssicherung erforderliche Daten bekannt: \*
+
+- a) Name und Vorname der in der Zeitspanne zwischen zwei Screening-Zeitpunkten erkrankten Personen;
+- b) Versichertennummer nach Art. 50c des Bundesgesetzes über die Alters- und Hinterlassenenversicherung (AHVG) vom 20. Dezember 1946;
+- c) Wohnadresse;
+- d) Geburtsdatum;
+- e) Geschlecht;
+- f) diagnostische Daten zur Krebserkrankung;
+- g) Daten zur Erstbehandlung.
+
+<sup>3</sup> Die Bekanntgabe der Daten gemäss Abs. 2 setzt voraus, dass die betroffene Person am Früherkennungsprogramm teilgenommen und in eine Bekanntgabe ausdrücklich eingewilligt hat. \*
+
 ## VII.11. Auflagen und Bedingungen
 
 ###### § 61
@@ -625,7 +658,7 @@ eine Betriebsbewilligung.
 
 - a) ohne Bewilligung eine bewilligungspflichtige Tätigkeit ausübt;
 - b) ohne Bewilligung einen bewilligungspflichtigen Betrieb führt;
-- c) unselbstständig Tätigen Aufgaben überträgt, die deren berufliche Qualifikationen übersteigen;
+- c) \* Personen Aufgaben überträgt, die deren berufliche Qualifikationen übersteigen;
 - d) Meldepflichten nach § 28 verletzt;
 - e) die Vorschriften betreffend Obduktion verletzt;
 - f) das Verbot der Selbstdispensation verletzt;
@@ -723,23 +756,93 @@ KB 24.09.2011
 | 10.12.2014 | 10.05.2015 | Titel X.2. | geändert | - |
 | 10.12.2014 | 10.05.2015 | § 67 Abs. 1 | geändert | - |
 | 10.12.2014 | 10.05.2015 | § 67 Abs. 2 | eingefügt | - |
+| 06.12.2017 | 01.05.2018 | Ingress | geändert | KB 09.12.2017 |
+| 06.12.2017 | 01.05.2018 | § 7a | eingefügt | KB 09.12.2017 |
+| 06.12.2017 | 01.05.2018 | § 8 Abs. 1<sup>bis</sup> | eingefügt | KB 09.12.2017 |
+| 06.12.2017 | 01.05.2018 | Titel V.3. | geändert | KB 09.12.2017 |
+| 06.12.2017 | 01.05.2018 | § 23 Abs. 1 | geändert | KB 09.12.2017 |
+| 06.12.2017 | 01.05.2018 | Titel V.4. | geändert | KB 09.12.2017 |
+| 06.12.2017 | 01.05.2018 | § 24 Abs. 1 | geändert | KB 09.12.2017 |
+| 06.12.2017 | 01.05.2018 | § 25 Abs. 1 | geändert | KB 09.12.2017 |
+| 06.12.2017 | 01.05.2018 | § 27 Abs. 3 | geändert | KB 09.12.2017 |
+| 06.12.2017 | 01.05.2018 | § 27 Abs. 3, lit. b<sup>bis</sup>) | eingefügt | KB 09.12.2017 |
+| 06.12.2017 | 01.05.2018 | § 27 Abs. 5 | geändert | KB 09.12.2017 |
+| 06.12.2017 | 01.05.2018 | Titel VI.1. | geändert | KB 09.12.2017 |
+| 06.12.2017 | 01.05.2018 | § 30 Abs. 1 | geändert | KB 09.12.2017 |
+| 06.12.2017 | 01.05.2018 | § 30 Abs. 1, lit. a) | geändert | KB 09.12.2017 |
+| 06.12.2017 | 01.05.2018 | § 30 Abs. 1, lit. a<sup>bis</sup>) | eingefügt | KB 09.12.2017 |
+| 06.12.2017 | 01.05.2018 | § 30 Abs. 1, lit. b) | geändert | KB 09.12.2017 |
+| 06.12.2017 | 01.05.2018 | § 30 Abs. 1, lit. c) | geändert | KB 09.12.2017 |
+| 06.12.2017 | 01.05.2018 | § 30 Abs. 1, lit. d) | geändert | KB 09.12.2017 |
+| 06.12.2017 | 01.05.2018 | § 30 Abs. 1, lit. e) | geändert | KB 09.12.2017 |
+| 06.12.2017 | 01.05.2018 | § 31 Abs. 1 | geändert | KB 09.12.2017 |
+| 06.12.2017 | 01.05.2018 | § 32 Abs. 1, lit. c<sup>bis</sup>) | eingefügt | KB 09.12.2017 |
+| 06.12.2017 | 01.05.2018 | § 32 Abs. 1, lit. d) | geändert | KB 09.12.2017 |
+| 06.12.2017 | 01.05.2018 | § 33 Abs. 2, lit. b) | geändert | KB 09.12.2017 |
+| 06.12.2017 | 01.05.2018 | § 33 Abs. 2, lit. e) | geändert | KB 09.12.2017 |
+| 06.12.2017 | 01.05.2018 | § 35 Abs. 1 | geändert | KB 09.12.2017 |
+| 06.12.2017 | 01.05.2018 | § 43 | Titel geändert | KB 09.12.2017 |
+| 06.12.2017 | 01.05.2018 | § 43 Abs. 1 | geändert | KB 09.12.2017 |
+| 06.12.2017 | 01.05.2018 | Titel VII.2. | geändert | KB 09.12.2017 |
+| 06.12.2017 | 01.05.2018 | § 51 Abs. 1 | geändert | KB 09.12.2017 |
+| 06.12.2017 | 01.05.2018 | § 51a | eingefügt | KB 09.12.2017 |
+| 06.12.2017 | 01.05.2018 | § 52 Abs. 1 | geändert | KB 09.12.2017 |
+| 06.12.2017 | 01.05.2018 | § 52 Abs. 2 | geändert | KB 09.12.2017 |
+| 06.12.2017 | 01.05.2018 | § 60 Abs. 2 | eingefügt | KB 09.12.2017 |
+| 06.12.2017 | 01.05.2018 | § 60 Abs. 3 | eingefügt | KB 09.12.2017 |
+| 06.12.2017 | 01.05.2018 | § 63 Abs. 1, lit. c) | geändert | KB 09.12.2017 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 21.09.2011 | 01.01.2012 | Erstfassung | KB 24.09.2011 |
+| Ingress | 06.12.2017 | 01.05.2018 | geändert | KB 09.12.2017 |
 | § 6 Abs. 1 | 19.12.2013 | 01.01.2014 | geändert | - |
 | § 6 Abs. 3 | 19.12.2013 | 01.01.2014 | aufgehoben | - |
 | § 6 Abs. 4 | 19.12.2013 | 01.01.2014 | aufgehoben | - |
 | § 6 Abs. 5 | 19.12.2013 | 01.01.2014 | geändert | - |
+| § 7a | 06.12.2017 | 01.05.2018 | eingefügt | KB 09.12.2017 |
+| § 8 Abs. 1<sup>bis</sup> | 06.12.2017 | 01.05.2018 | eingefügt | KB 09.12.2017 |
 | Titel IV.5. | 19.12.2013 | 01.01.2014 | geändert | - |
 | § 19 Abs. 1 | 19.12.2013 | 01.01.2014 | geändert | - |
 | § 19 Abs. 2 | 19.12.2013 | 01.01.2014 | geändert | - |
 | § 19 Abs. 3 | 19.12.2013 | 01.01.2014 | aufgehoben | - |
 | § 20 Abs. 5 | 19.12.2013 | 01.01.2014 | geändert | - |
+| Titel V.3. | 06.12.2017 | 01.05.2018 | geändert | KB 09.12.2017 |
+| § 23 Abs. 1 | 06.12.2017 | 01.05.2018 | geändert | KB 09.12.2017 |
+| Titel V.4. | 06.12.2017 | 01.05.2018 | geändert | KB 09.12.2017 |
+| § 24 Abs. 1 | 06.12.2017 | 01.05.2018 | geändert | KB 09.12.2017 |
+| § 25 Abs. 1 | 06.12.2017 | 01.05.2018 | geändert | KB 09.12.2017 |
 | § 25 Abs. 3 | 19.12.2013 | 01.01.2013 | geändert | - |
 | § 25 Abs. 4 | 19.12.2013 | 01.01.2013 | eingefügt | - |
+| § 27 Abs. 3 | 06.12.2017 | 01.05.2018 | geändert | KB 09.12.2017 |
+| § 27 Abs. 3, lit. b<sup>bis</sup>) | 06.12.2017 | 01.05.2018 | eingefügt | KB 09.12.2017 |
+| § 27 Abs. 5 | 06.12.2017 | 01.05.2018 | geändert | KB 09.12.2017 |
+| Titel VI.1. | 06.12.2017 | 01.05.2018 | geändert | KB 09.12.2017 |
+| § 30 Abs. 1 | 06.12.2017 | 01.05.2018 | geändert | KB 09.12.2017 |
+| § 30 Abs. 1, lit. a) | 06.12.2017 | 01.05.2018 | geändert | KB 09.12.2017 |
+| § 30 Abs. 1, lit. a<sup>bis</sup>) | 06.12.2017 | 01.05.2018 | eingefügt | KB 09.12.2017 |
+| § 30 Abs. 1, lit. b) | 06.12.2017 | 01.05.2018 | geändert | KB 09.12.2017 |
+| § 30 Abs. 1, lit. c) | 06.12.2017 | 01.05.2018 | geändert | KB 09.12.2017 |
+| § 30 Abs. 1, lit. d) | 06.12.2017 | 01.05.2018 | geändert | KB 09.12.2017 |
+| § 30 Abs. 1, lit. e) | 06.12.2017 | 01.05.2018 | geändert | KB 09.12.2017 |
+| § 31 Abs. 1 | 06.12.2017 | 01.05.2018 | geändert | KB 09.12.2017 |
+| § 32 Abs. 1, lit. c<sup>bis</sup>) | 06.12.2017 | 01.05.2018 | eingefügt | KB 09.12.2017 |
+| § 32 Abs. 1, lit. d) | 06.12.2017 | 01.05.2018 | geändert | KB 09.12.2017 |
+| § 33 Abs. 2, lit. b) | 06.12.2017 | 01.05.2018 | geändert | KB 09.12.2017 |
+| § 33 Abs. 2, lit. e) | 06.12.2017 | 01.05.2018 | geändert | KB 09.12.2017 |
+| § 35 Abs. 1 | 06.12.2017 | 01.05.2018 | geändert | KB 09.12.2017 |
+| § 43 | 06.12.2017 | 01.05.2018 | Titel geändert | KB 09.12.2017 |
+| § 43 Abs. 1 | 06.12.2017 | 01.05.2018 | geändert | KB 09.12.2017 |
+| Titel VII.2. | 06.12.2017 | 01.05.2018 | geändert | KB 09.12.2017 |
+| § 51 Abs. 1 | 06.12.2017 | 01.05.2018 | geändert | KB 09.12.2017 |
+| § 51a | 06.12.2017 | 01.05.2018 | eingefügt | KB 09.12.2017 |
+| § 52 Abs. 1 | 06.12.2017 | 01.05.2018 | geändert | KB 09.12.2017 |
+| § 52 Abs. 2 | 06.12.2017 | 01.05.2018 | geändert | KB 09.12.2017 |
+| § 60 Abs. 2 | 06.12.2017 | 01.05.2018 | eingefügt | KB 09.12.2017 |
+| § 60 Abs. 3 | 06.12.2017 | 01.05.2018 | eingefügt | KB 09.12.2017 |
+| § 63 Abs. 1, lit. c) | 06.12.2017 | 01.05.2018 | geändert | KB 09.12.2017 |
 | Titel X. | 10.12.2014 | 10.05.2015 | geändert | - |
 | Titel X.2. | 10.12.2014 | 10.05.2015 | geändert | - |
 | § 67 Abs. 1 | 10.12.2014 | 10.05.2015 | geändert | - |
