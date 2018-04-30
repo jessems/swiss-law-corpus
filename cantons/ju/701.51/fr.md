@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "701.51"
 title: "Décret concernant le permis de construire"
 lang: "fr"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/50337/fr"
+version: "2018-05-01"
+source: "https://www.lexfind.ch/tolv/50339/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9513"
 format: "pdf"
 ---
@@ -745,7 +745,7 @@ Cour administrative dans les 30 jours qui suivent sa notification.
 juge administratif et à l’autorité communale dont l’avis n’a pas été suivi à
 l’exception de l’autorité cantonale qui a rendu la décision attaquée. Le
 Département et la commune ont également la qualité pour recourir dans
-les cas de l’article 24 de la loi fédérale sur l’aménagement du territoire3).
+les cas de l’article 24 de la loi fédérale sur l’aménagement du territoire 3).
 5. Dispositions
 subsidiaires
 
@@ -999,11 +999,11 @@ port et de téléphone, frais d’annonce. L'alinéa 2 est réservé.
 19
 
 701.51
-2 En procédure d’opposition (art. 22 ss), le requérant supporte les frais
+2 En procédure d’opposition, le requérant supporte les frais relatifs à la
 
-relatifs à la séance de conciliation. En cas d'échec de la conciliation, les
-frais subséquents sont mis à la charge de l’opposant qui succombe s'il
-les a occasionnés sans nécessité.
+séance de conciliation, à moins que l'opposition soit manifestement
+irrecevable ou manifestement infondée, auquel cas ceux-ci sont mis à la
+charge de l'opposant. (…).11)
 3 En procédure d’opposition (art. 22 ss), il n'est pas alloué de dépens aux
 
 parties.
@@ -1038,6 +1038,10 @@ droit en vigueur
 Art. 56 Le décret du 6 décembre 1978 concernant la procédure d’octroi
 du permis de construire est abrogé.
 
+20
+
+701.51
+
 2. Entrée en
 vigueur
 
@@ -1048,9 +1052,6 @@ AU NOM DU PARLEMENT DE LA
 REPUBLIQUE ET CANTON DU JURA
 Le président : Edmond Bourquard
 Le vice-chancelier : Jean-Claude Montavon
-20
-
-701.51
 
 1)
 
@@ -1068,6 +1069,9 @@ RSJU 175.1
 2010
 10) Introduit par le ch. l du décret du 28 septembre 2011, en vigueur depuis le 1 er janvier
 2012
+11) Nouvelle teneur selon le ch. l du décret du 9 décembre 2015, en vigueur depuis le
+1er mai 2018. La deuxième phrase de l'article 54, alinéa 2, a été annulée par l'arrêt
+du Tribunal fédéral du 14 juin 2017
 2)
 
 21
