@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "152.200"
 title: "Gesetz über die Organisation des Grossen Rates und über den Verkehr zwischen dem Grossen Rat, dem Regierungsrat und der Justizleitung"
 lang: "de"
-version: "2015-03-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/152.200/versions/2067/show_as_json"
+version: "2018-05-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/152.200/versions/2585/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/803"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Organisation des Grossen Rates und über den Verkehr zwische
 
 (Geschäftsverkehrsgesetz, GVG)
 
-Vom 19.06.1990 (Stand 01.03.2015)
+Vom 19.06.1990 (Stand 01.05.2018)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -365,11 +365,23 @@ beschliesst:
 
 <sup>1</sup> Der Grosse Rat führt die ihm durch die Verfassung und andere Erlasse übertragenen Wahlen durch. Diese sind unter Vorbehalt der in der Geschäftsordnung festgelegten Voraussetzungen geheim vorzunehmen. \*
 
-<sup>2</sup> Im ersten Wahlgang ist gewählt, wer das absolute Mehr der gültig abgegebenen Stimmen erreicht. Erreichen mehr Kandidaten, als zu wählen sind, das absolute Mehr, sind diejenigen mit der höchsten Stimmenzahl gewählt. Erreichen im ersten Wahlgang weniger Kandidaten, als zu wählen sind, das absolute Mehr, entscheidet im zweiten Wahlgang das relative Mehr.
+<sup>2</sup> … \*
 
 <sup>3</sup> Soweit Verfassung, Gesetz oder ein darauf gestütztes Dekret keine abweichende Regelung vorsehen, beginnt die vierjährige Amtsperiode für die vom Grossen Rat gewählten Behörden und Mitarbeitenden des Kantons 24 Monate nach derjenigen des Grossen Rates und des Regierungsrates. \*
 
 <sup>4</sup> Die vom Grossen Rat gewählten Behörden und Mitarbeiter des Kantons bleiben bis zur vollzogenen Erneuerungswahl durch den neu gewählten Grossen Rat im Amt. \*
+
+###### § 40a \* Wahlverfahren
+
+<sup>1</sup> Im ersten Wahlgang ist gewählt, wer von der absoluten Mehrheit der am Wahlgang teilnehmenden Ratsmitglieder Stimmen erhält. Erreichen mehr Kandidaten, als zu wählen sind, die absolute Mehrheit, sind diejenigen mit der höchsten Stimmenzahl gewählt.
+
+<sup>2</sup> Erreicht im ersten Wahlgang kein Kandidat die absolute Mehrheit oder erreichen weniger Kandidaten, als zu wählen sind, die absolute Mehrheit, ist ein zweiter Wahlgang durchzuführen.
+
+<sup>3</sup> Treten zum zweiten Wahlgang mehr Kandidaten an, als noch zu wählen sind, entscheidet das relative Mehr.
+
+<sup>4</sup> Treten zum zweiten Wahlgang weniger oder gleich viele Kandidaten an, als noch zu wählen sind, ist gewählt, wer von der absoluten Mehrheit der am Wahlgang teilnehmenden Ratsmitglieder Stimmen erhält.
+
+<sup>5</sup> Es findet kein weiterer Wahlgang statt.
 
 ## 5.2. Parlamentarische Vorstösse
 
@@ -661,6 +673,8 @@ Bd. 13 S. 531
 | 26.08.2014 | 01.03.2015 | § 46 Abs. 1 | geändert | 2015/1-03 |
 | 26.08.2014 | 01.03.2015 | § 48 | aufgehoben | 2015/1-03 |
 | 26.08.2014 | 01.03.2015 | § 57 Abs. 4 | eingefügt | 2015/1-03 |
+| 12.12.2017 | 01.05.2018 | § 40 Abs. 2 | aufgehoben | 2018/3-02 |
+| 12.12.2017 | 01.05.2018 | § 40a | eingefügt | 2018/3-02 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -725,9 +739,11 @@ Bd. 13 S. 531
 | § 39b Abs. 3 | 26.08.2014 | 01.03.2015 | eingefügt | 2015/1-03 |
 | § 40 | 11.01.2005 | 01.08.2005 | Titel geändert | 2005 S. 203 |
 | § 40 Abs. 1 | 11.01.2005 | 01.08.2005 | geändert | 2005 S. 203 |
+| § 40 Abs. 2 | 12.12.2017 | 01.05.2018 | aufgehoben | 2018/3-02 |
 | § 40 Abs. 3 | 11.01.2005 | 01.08.2005 | geändert | 2005 S. 203 |
 | § 40 Abs. 3 | 03.05.2011 | 01.01.2012 | geändert | 2011/6-05 |
 | § 40 Abs. 4 | 11.01.2005 | 01.08.2005 | eingefügt | 2005 S. 203 |
+| § 40a | 12.12.2017 | 01.05.2018 | eingefügt | 2018/3-02 |
 | § 41 Abs. 1 | 11.01.2005 | 01.08.2005 | geändert | 2005 S. 203 |
 | § 41 Abs. 1 | 26.08.2014 | 01.03.2015 | geändert | 2015/1-03 |
 | § 41 Abs. 1<sup>bis</sup> | 11.01.2005 | 01.08.2005 | eingefügt | 2005 S. 203 |
