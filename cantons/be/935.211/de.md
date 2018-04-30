@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "935.211"
 title: "Tourismusentwicklungsgesetz"
 lang: "de"
-version: "2012-07-01"
-source: "https://www.lexfind.ch/tolv/99724/de"
+version: "2018-05-01"
+source: "https://www.lexfind.ch/tolv/99725/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19493"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 935.211
 
 Tourismusentwicklungsgesetz (TEG)
-vom 20.06.2005 (Stand 01.07.2012)
+vom 20.06.2005 (Stand 01.05.2018)
 
 Der Grosse Rat des Kantons Bern,
 in Ausführung von Artikel 50 der Kantonsverfassung1),
@@ -94,9 +94,7 @@ Die Beherbergungsabgabe ist eine kantonale Abgabe, deren Ertrag zur Unterstützu
 Art. 4a *
 Gesellschaft zur Marktbearbeitung
 1
-Der Kanton gründet zusammen mit den Destinationen gemäss Artikel 5 Absatz 3 eine Aktiengesellschaft nach Artikel 620 des Obligationenrechts, in der
-er kapital- und stimmenmässig über eine Beteiligung von maximal 49 Prozent
-verfügt.
+Der Kanton gründet zusammen mit den Destinationen gemäss Artikel 5 Absatz 1a Buchstabe a eine Aktiengesellschaft nach Artikel 620 des Obligationenrechts2), in der er kapital- und stimmenmässig über eine Beteiligung von maximal 49 Prozent verfügt. *
 2
 
 Die Gesellschaft bezweckt in erster Linie die allgemeine, destinationsübergreifende Marktbearbeitung. Sie kann weitere Aufgaben zur Promotion des
@@ -111,6 +109,15 @@ Sie bezieht Leistungen bei gesamtschweizerisch tätigen Tourismusorganisationen.
 
 Die Vertretung des Kantons im Verwaltungsrat richtet sich nach Artikel 762
 des Obligationenrechts.
+
+2)
+
+SR 220
+
+3
+
+935.211
+
 Art. 4b *
 Veranstaltungen
 1
@@ -119,13 +126,7 @@ a
 
 nach geeigneten Veranstaltungen mit internationaler Ausstrahlung suchen
 oder Dritte mit der Suche beauftragen,
-
-3
-
-935.211
-
 b
-
 die Gesuchstellerinnen und Gesuchsteller im Bewerbungsverfahren unterstützen oder mit ihnen zusammen als Bewerber auftreten,
 c
 sich an der Durchführung der Veranstaltung beteiligen.
@@ -140,14 +141,23 @@ Marktbearbeitung durch die Destinationen
 1
 Der Kanton unterstützt die Marktbearbeitung durch die Destinationen, indem
 er ihnen einen Anteil von mindestens 75 Prozent des Ertrags der Beherbergungsabgabe aus ihrem Gebiet zuweist. *
-2
+1a
 
-Der Regierungsrat legt diesen Anteil periodisch fest. Dieser kann je nach
-Stand der Destinationsentwicklung und je nach der Beteiligung an der gemeinsamen Marktbearbeitung differenziert werden. *
+Der Regierungsrat *
+
+a
+b
+c
+
+bestimmt die unterstützungsberechtigen Destinationen durch Verordnung,
+legt ihren Anteil am Ertrag der Beherbergungsabgabe periodisch fest,
+beschliesst die anfallenden Ausgaben abschliessend.
+2
+…*
 3
 
-Der Regierungsrat bestimmt die unterstützungsberechtigten Destinationen
-durch Verordnung. *
+…*
+
 Art. 6 *
 Projekte
 1
@@ -166,14 +176,14 @@ Massnahmen zur Entwicklung des naturnahen Tourismus.
 2
 Nicht gefördert werden Projekte im ordentlichen Aufgabenbereich der Destinationen.
 
+935.211
+
+4
+
 2.2 Finanzhilfen aus allgemeinen Staatsmitteln
 Art. 7 *
 
 …
-
-935.211
-
-4
 
 Art. 8
 Marktbearbeitung *
@@ -197,7 +207,7 @@ Veranstaltungen
 Der Kanton kann Veranstaltungen unterstützen, die einen wesentlichen Beitrag entweder zur Wertschöpfung oder zur Profilierung des Standorts leisten.
 2
 
-Die Unterstützung von Veranstaltungen ist möglich für
+Die fallweise Unterstützung von Veranstaltungen ist möglich für *
 
 a
 
@@ -208,12 +218,15 @@ die Sicherung ihrer Weiterführung bei besonderen, unvorhersehbaren Ereignissen,
 c
 die Bewerbung um ihre Durchführung, wenn sie an wechselnden Orten
 stattfinden.
+2a
+Eine regelmässige Unterstützung ist möglich, wenn es sich um bedeutende Veranstaltungen handelt, die sowohl einen wesentlichen Beitrag zur Wertschöpfung leisten als auch eine grosse internationale Werbewirkung erzielen. *
 3
-Keine Unterstützung wird gewährt an
+
 a
 b
 c
 
+Keine Unterstützung wird gewährt an
 Veranstaltungen von bloss regionaler oder lokaler Bedeutung,
 Veranstaltungen im ordentlichen Aufgabenbereich der Destinationen,
 Preisgelder und Auftrittsentschädigungen.
@@ -223,6 +236,11 @@ Konzeptionelle Grundlagen
 1
 Der Kanton kann die Beschaffung konzeptioneller Grundlagen wie Statistiken,
 Wertschöpfungs- und Machbarkeitsstudien unterstützen.
+
+5
+
+935.211
+
 Art. 11
 Beteiligung an Bundesmassnahmen
 1
@@ -232,10 +250,6 @@ Der Regierungsrat kann durch Verordnung Programme des Bundes zur Tourismuspoliti
 Die Verordnung enthält insbesondere die Ausführungsbestimmungen zu den
 vom Bund vorgesehenen Kantonsbeiträgen, -bürgschaften und Leistungen
 Dritter.
-
-5
-
-935.211
 
 2.3 Gemeinsame Bestimmungen zu Finanzhilfen
 Art. 12
@@ -278,16 +292,22 @@ c
 Beiträge,
 bedingt rückzahlbare Beiträge,
 Defizitdeckungsgarantien.
-
+2
+Bei Beiträgen gemäss Artikel 9 Absatz 2a kann die Finanzhilfe auch in der
+Übernahme der Kosten für die Unterstützung durch Militär und Zivilschutz bestehen. *
 Art. 14
 Ansatz
 1
 Der Ansatz beträgt bis zu 50 Prozent der massgebenden Kosten.
+
+935.211
 2
 
 a
 b
 c
+
+6
 
 Er kann ausnahmsweise bis zu 80 Prozent betragen, wenn das Vorhaben
 von gesamtkantonaler Bedeutung ist,
@@ -302,20 +322,14 @@ Vorhabens:
 a
 b
 c
-
-touristische Bedeutung und Eignung,
-Beitrag zur Zielerreichung von Konzepten und Leitbildern,
-Innovationsgehalt,
-
-935.211
-
-6
-
 d
 e
 f
 g
 
+touristische Bedeutung und Eignung,
+Beitrag zur Zielerreichung von Konzepten und Leitbildern,
+Innovationsgehalt,
 schonender Umgang mit natürlichen Ressourcen,
 Schaffung attraktiver Arbeitsplätze mit guten Arbeitsbedingungen,
 wirtschaftliche Möglichkeiten der Trägerin oder des Trägers,
@@ -349,6 +363,11 @@ Leistungsziele
 1
 Bei wiederkehrend ausgerichteten Finanzhilfen legt die zuständige Stelle der
 Volkswirtschaftsdirektion periodisch die Leistungsziele fest.
+
+7
+
+935.211
+
 Art. 18
 Gesuche nach Ausführungsbeginn
 1
@@ -365,16 +384,11 @@ Art. 19
 Zwecksicherung
 1
 Für die Zwecksicherung gilt die Gesetzgebung über Staatsbeiträge.
-
-7
-
-935.211
-
 2
 
-Setzt eine Destination ihren Anteil an der Beherbergungsabgabe nicht oder
-nicht vollständig für die Marktbearbeitung ein, kann ihn die zuständige Stelle
-der Volkswirtschaftsdirektion vorübergehend verringern.
+Die zuständige Stelle der Volkswirtschaftsdirektion kann den Anteil einer Destination am Ertrag der Beherbergungsabgabe vorübergehend verringern, wenn
+diese ihren Beitrag an die Gesellschaft gemäss Artikel 4a nicht vollständig geleistet hat oder den ihr zur Verfügung stehenden Anteil nicht vollständig für die
+Marktbearbeitung einsetzt. *
 
 3 Beherbergungsabgabe und Tourismusfonds
 Art. 20
@@ -403,16 +417,18 @@ a
 b
 c
 d
-e
-f
-g
-h
 
 von Kindern und Jugendlichen unter 16 Jahren,
 von Personen, die als Wochen- oder Kurzaufenthalterinnen angemeldet
 sind,
 von Militär und Zivilschutz bei Einquartierungen,
 von Personen, die sich in lokalen Ausbildungsstätten zur Ausbildung aufhalten,
+
+935.211
+e
+
+8
+
 von Eigentümerinnen und Eigentümern, Dauermieterinnen und -mietern
 sowie deren Familienangehörigen im gleichen Haushalt,
 von Gästen, die im Haushalt der Gastgeberin oder des Gastgebers übernachten,
@@ -420,45 +436,52 @@ in Spitälern, Heilstätten, Alters- und Pflegeheimen,
 in Ferienwohnungen, -häusern und Privatzimmern in Gemeinden ohne
 Kurtaxe.
 
+f
+g
+h
+
 Art. 22
 Höhe der Beherbergungsabgabe
 1
 Die Beherbergungsabgabe beträgt je Übernachtung 50 Rappen bis 1.50
 Franken.
+1a
+
+Sie beträgt jährlich mindestens 50 bis 150 Franken. *
+
+1b
+
+Der Mindestbetrag gemäss Absatz 1a entfällt beim Bezug durch Branchenorganisationen des Jugend- und Sozialtourismus. *
 2
 
-Der Regierungsrat legt den Betrag fest. Er hört vorgängig die Destinationen
-und die Branchenorganisationen der Abgabepflichtigen an.
-
-935.211
-
-8
-
+Der Regierungsrat legt die Beträge gemäss den Absätzen 1 und 1a fest. Er
+hört vorgängig die Destinationen und die Branchenorganisationen der Abgabepflichtigen an. *
 Art. 23
 Bezug
 1
-Die zuständige Stelle der Volkswirtschaftsdirektion erhebt die Beherbergungsabgabe.
+Der Regierungsrat bestimmt durch Verordnung die mit dem Bezug der Beherbergungsabgabe betrauten Stellen. *
 2
 
 Die Abgabepflichtigen liefern die für den Bezug erforderlichen Angaben.
 
-Art. 24
-Gemeinsamer Bezug
+Art. 23a * Bezugsentschädigung
 1
-Die zuständige Stelle der Volkswirtschaftsdirektion kann mit der Gemeinde
-oder der Tourismusorganisation vereinbaren, dass die Beherbergungsabgabe
-zusammen mit der Kurtaxe erhoben wird.
+Die mit dem Bezug der Beherbergungsabgabe betrauten Stellen erhalten eine
+Entschädigung von fünf Prozent der bezogenen Abgaben.
+Art. 23b * Weiterleitung
+1
+Die mit dem Bezug der Beherbergungsabgabe betrauten Stellen leiten regelmässig den Anteil des Kantons an den Tourismusfonds (Art. 27 f.) weiter.
 2
 
-Für den gemeinsamen Bezug wird der Gemeinde oder der Tourismusorganisation eine Entschädigung von höchstens fünf Prozent der bezogenen Beherbergungsabgabe ausgerichtet.
-3
+Sie leiten zudem regelmässig der Destination den ihr zustehenden Anteil weiter.
+Art. 24 *
 
-Ferner sind in der Vereinbarung insbesondere die Veranlagung, der Bezug,
-die Abrechnung, die Kontrolle und die Statistik zu regeln.
-4
+…
 
-Die Vereinbarung ist durch die Volkswirtschaftsdirektion und das zuständige
-Gemeindeorgan zu genehmigen.
+9
+
+935.211
+
 Art. 25
 Datenbekanntgabe
 1
@@ -470,7 +493,8 @@ Sie können zu diesem Zweck die erforderlichen Daten über gemeinsame Informatio
 Art. 26
 Pflichtverletzung
 1
-Verletzen Beherbergende vorsätzlich oder fahrlässig ihre Pflichten, unterliegen sie einer Strafabgabe.
+Verletzen Beherbergerinnen und Beherberger vorsätzlich oder fahrlässig ihre
+Pflichten, unterliegen sie einer Strafabgabe. *
 2
 
 Als Pflichtverletzungen gelten insbesondere die Auskunftsverweigerung, die
@@ -480,12 +504,8 @@ Lieferung falscher Angaben oder das Nichtbezahlen der Abgabe trotz schriftlicher
 Die Strafabgabe beträgt höchstens das Dreifache der ordentlichen Beherbergungsabgabe und ist zusätzlich zu dieser zu bezahlen.
 4
 
-Die zuständige Stelle der Volkswirtschaftsdirektion legt die Beherbergungsabgabe nach pflichtgemässem Ermessen fest und bestimmt die Strafabgabe.
-
-9
-
-935.211
-
+Die mit dem Bezug der Beherbergungsabgabe betrauten Stellen legen diese
+nach pflichtgemässem Ermessen fest und bestimmen die Strafabgabe. *
 Art. 27
 Tourismusfonds
 1
@@ -493,19 +513,15 @@ Der Tourismusfonds wird als Spezialfinanzierung gemäss der Gesetzgebung
 über die Steuerung von Finanzen und Leistungen geführt.
 2
 
-Er wird durch die Abgaben und durch die Zinsen geäufnet.
-
+Er wird durch den Anteil des Kantons an den Abgaben und durch die Zinsen
+geäufnet. *
 3
 
 Der Anteil der Destinationen gemäss Artikel 5 ist so festzulegen, dass die verfügbaren Mittel nach Abzug der zugesicherten Beiträge drei Millionen Franken
 nicht übersteigen. *
-Art. 28
-Anteil der Destinationen
-1
-Der Anteil der Destinationen wird einem besonderen Konto des Tourismusfonds gutgeschrieben, das für die Berechnung des Fondsbestands gemäss Artikel 27 Absatz 3 nicht herangezogen wird.
-2
+Art. 28 *
 
-Die zuständige Stelle der Volkswirtschaftsdirektion überweist den Destinationen regelmässig ihren Anteil am Ertrag der Beherbergungsabgabe.
+…
 
 4 Vollzug und Rechtspflege
 Art. 29
@@ -517,6 +533,11 @@ Verfahren und Rechtsschutz
 1
 Verfügungen der zuständigen Stelle unterliegen der Beschwerde an die
 Volkswirtschaftsdirektion.
+
+935.211
+
+10
+
 2
 
 Im Übrigen gilt für das Verfahren und den Rechtsschutz das Gesetz vom 23.
@@ -531,15 +552,6 @@ Aus dem Hotelfonds können bis zum 31. Dezember 2010 nach den Vorschriften diese
 
 Der Hotelfonds wird nach vollständigem Abschluss aller Geschäfte durch die
 Volkswirtschaftsdirektion aufgelöst; ein allfälliger Überschuss fliesst in den Tourismusfonds.
-
-1)
-
-BSG 155.21
-
-935.211
-
-10
-
 Art. 32
 Änderung eines Erlasses
 1
@@ -563,8 +575,10 @@ Der Staatsschreiber: Nuspliger
 RRB Nr. 3442 vom 16. November 2005:
 Inkraftsetzung auf den 1. Januar 2006
 
+1)
 2)
 
+BSG 155.21
 BSG 902.1
 
 11
@@ -588,6 +602,25 @@ Beschluss
 23.11.2011
 23.11.2011
 23.11.2011
+12.09.2017
+12.09.2017
+12.09.2017
+12.09.2017
+12.09.2017
+12.09.2017
+12.09.2017
+12.09.2017
+12.09.2017
+12.09.2017
+12.09.2017
+12.09.2017
+12.09.2017
+12.09.2017
+12.09.2017
+12.09.2017
+12.09.2017
+12.09.2017
+12.09.2017
 
 Inkrafttreten
 01.01.2006
@@ -605,6 +638,25 @@ Inkrafttreten
 01.07.2012
 01.07.2012
 01.07.2012
+01.05.2018
+01.05.2018
+01.05.2018
+01.05.2018
+01.05.2018
+01.05.2018
+01.05.2018
+01.05.2018
+01.05.2018
+01.05.2018
+01.05.2018
+01.05.2018
+01.05.2018
+01.05.2018
+01.05.2018
+01.05.2018
+01.05.2018
+01.05.2018
+01.05.2018
 
 Element
 Erlass
@@ -622,6 +674,25 @@ Art. 7
 Art. 8
 Art. 8 Abs. 1
 Art. 27 Abs. 3
+Art. 4a Abs. 1
+Art. 5 Abs. 1a
+Art. 5 Abs. 2
+Art. 5 Abs. 3
+Art. 9 Abs. 2
+Art. 9 Abs. 2a
+Art. 13 Abs. 2
+Art. 19 Abs. 2
+Art. 22 Abs. 1a
+Art. 22 Abs. 1b
+Art. 22 Abs. 2
+Art. 23 Abs. 1
+Art. 23a
+Art. 23b
+Art. 24
+Art. 26 Abs. 1
+Art. 26 Abs. 4
+Art. 27 Abs. 2
+Art. 28
 
 Änderung
 Erstfassung
@@ -639,6 +710,25 @@ aufgehoben
 Titel geändert
 geändert
 geändert
+geändert
+eingefügt
+aufgehoben
+aufgehoben
+geändert
+eingefügt
+eingefügt
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+eingefügt
+eingefügt
+aufgehoben
+geändert
+geändert
+geändert
+aufgehoben
 
 BAG-Fundstelle
 05-139
@@ -656,6 +746,25 @@ BAG-Fundstelle
 12-37
 12-37
 12-37
+18-031
+18-031
+18-031
+18-031
+18-031
+18-031
+18-031
+18-031
+18-031
+18-031
+18-031
+18-031
+18-031
+18-031
+18-031
+18-031
+18-031
+18-031
+18-031
 
 935.211
 
@@ -669,15 +778,34 @@ Art. 2 Abs. 1, d
 Art. 2 Abs. 1, e
 Titel 1a
 Art. 4a
+Art. 4a Abs. 1
 Art. 4b
 Art. 5 Abs. 1
+Art. 5 Abs. 1a
 Art. 5 Abs. 2
+Art. 5 Abs. 2
+Art. 5 Abs. 3
 Art. 5 Abs. 3
 Art. 6
 Art. 7
 Art. 8
 Art. 8 Abs. 1
+Art. 9 Abs. 2
+Art. 9 Abs. 2a
+Art. 13 Abs. 2
+Art. 19 Abs. 2
+Art. 22 Abs. 1a
+Art. 22 Abs. 1b
+Art. 22 Abs. 2
+Art. 23 Abs. 1
+Art. 23a
+Art. 23b
+Art. 24
+Art. 26 Abs. 1
+Art. 26 Abs. 4
+Art. 27 Abs. 2
 Art. 27 Abs. 3
+Art. 28
 
 Beschluss
 20.06.2005
@@ -686,15 +814,34 @@ Beschluss
 23.11.2011
 23.11.2011
 23.11.2011
+12.09.2017
+23.11.2011
+23.11.2011
+12.09.2017
+23.11.2011
+12.09.2017
+23.11.2011
+12.09.2017
 23.11.2011
 23.11.2011
 23.11.2011
 23.11.2011
+12.09.2017
+12.09.2017
+12.09.2017
+12.09.2017
+12.09.2017
+12.09.2017
+12.09.2017
+12.09.2017
+12.09.2017
+12.09.2017
+12.09.2017
+12.09.2017
+12.09.2017
+12.09.2017
 23.11.2011
-23.11.2011
-23.11.2011
-23.11.2011
-23.11.2011
+12.09.2017
 
 Inkrafttreten
 01.01.2006
@@ -703,15 +850,34 @@ Inkrafttreten
 01.07.2012
 01.07.2012
 01.07.2012
+01.05.2018
+01.07.2012
+01.07.2012
+01.05.2018
+01.07.2012
+01.05.2018
+01.07.2012
+01.05.2018
 01.07.2012
 01.07.2012
 01.07.2012
 01.07.2012
+01.05.2018
+01.05.2018
+01.05.2018
+01.05.2018
+01.05.2018
+01.05.2018
+01.05.2018
+01.05.2018
+01.05.2018
+01.05.2018
+01.05.2018
+01.05.2018
+01.05.2018
+01.05.2018
 01.07.2012
-01.07.2012
-01.07.2012
-01.07.2012
-01.07.2012
+01.05.2018
 
 Änderung
 Erstfassung
@@ -720,15 +886,34 @@ geändert
 eingefügt
 eingefügt
 eingefügt
+geändert
 eingefügt
 geändert
+eingefügt
 geändert
+aufgehoben
 geändert
+aufgehoben
 geändert
 aufgehoben
 Titel geändert
 geändert
 geändert
+eingefügt
+eingefügt
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+eingefügt
+eingefügt
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+aufgehoben
 
 BAG-Fundstelle
 05-139
@@ -737,12 +922,31 @@ BAG-Fundstelle
 12-37
 12-37
 12-37
+18-031
+12-37
+12-37
+18-031
+12-37
+18-031
+12-37
+18-031
 12-37
 12-37
 12-37
 12-37
+18-031
+18-031
+18-031
+18-031
+18-031
+18-031
+18-031
+18-031
+18-031
+18-031
+18-031
+18-031
+18-031
+18-031
 12-37
-12-37
-12-37
-12-37
-12-37
+18-031
