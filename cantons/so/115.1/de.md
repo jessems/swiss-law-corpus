@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "115.1"
 title: "Gesetz über die wirkungsorientierte Verwaltungsführung"
 lang: "de"
-version: "2017-10-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/115.1/versions/4625/show_as_json"
+version: "2018-05-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/115.1/versions/4717/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15829"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über die wirkungsorientierte Verwaltungsführung
 
 (WoV-G)
 
-Vom 03.09.2003 (Stand 01.10.2017)
+Vom 03.09.2003 (Stand 01.05.2018)
 
 Der Kantonsrat von Solothurn
 
@@ -215,8 +215,8 @@ beschliesst:
 - c) die Erfolgsrechnung;
 - d) die Investitionsrechnung;
 - e) die Globalbudgets;
-- f) eine summarische Planbilanz;
-- g) die Geldflussrechnung;
+- f)\* …
+- g)\* …
 - h) die Staatsbeiträge;
 - i) die Spezialfinanzierungen.
 
@@ -422,7 +422,9 @@ beschliesst:
 
 ###### § 43 Spezialfinanzierungen
 
-<sup>1</sup> Spezialfinanzierungen sind gesetzlich zweckgebundene Mittel zur Erfüllung einer öffentlichen Aufgabe. Sie sind zeitlich zu befristen und periodisch auf ihre Notwendigkeit zu überprüfen.
+<sup>1</sup> Spezialfinanzierungen sind gesetzlich zweckgebundene Mittel zur Erfüllung einer öffentlichen Aufgabe. Sie sind periodisch auf ihre Notwendigkeit zu überprüfen.\*
+
+<sup>1<sup>bis</sup></sup> Spezialfinanzierungen sind nur zulässig, wenn übergeordnetes Recht sie vorschreibt oder sie nicht im Eigenkapital geführt werden müssen.\*
 
 <sup>2</sup> Sämtliche durch die Verwaltung der Spezialfinanzierung verursachten Kosten werden der Spezialfinanzierung belastet.
 
@@ -437,7 +439,7 @@ Der Kantonsrat kann mit Wirkung auf ein Jahr auf die Verzinsung des Eigenkapital
 
 <sup>5</sup> Spezialfinanzierungen können Bestandteil von Globalbudgets sein.
 
-<sup>6</sup> Der Kantonsrat bewilligt Bruttoentnahmen aus der Spezialfinanzierung und erteilt dafür in der Regel einen Leistungsauftrag.
+<sup>6</sup> …\*
 
 ###### § 44 Legate und unselbständige Stiftungen
 
@@ -888,6 +890,11 @@ GS 98, 185
 | 11.05.2016 | 01.01.2017 | § 25 Abs. 2, d) | geändert | GS 2016, 17 |
 | 11.05.2016 | 01.01.2017 | § 25 Abs. 2, e) | eingefügt | GS 2016, 17 |
 | 09.05.2017 | 01.10.2017 | § 62 Abs. 2<sup>bis</sup> | eingefügt | GS 2017, 19 |
+| 20.12.2017 | 01.05.2018 | § 23 Abs. 2, f) | aufgehoben | GS 2017, 61 |
+| 20.12.2017 | 01.05.2018 | § 23 Abs. 2, g) | aufgehoben | GS 2017, 61 |
+| 20.12.2017 | 01.05.2018 | § 43 Abs. 1 | geändert | GS 2017, 61 |
+| 20.12.2017 | 01.05.2018 | § 43 Abs. 1<sup>bis</sup> | eingefügt | GS 2017, 61 |
+| 20.12.2017 | 01.05.2018 | § 43 Abs. 6 | aufgehoben | GS 2017, 61 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -903,6 +910,8 @@ GS 98, 185
 | § 18 Abs. 2 | 12.12.2012 | 07.05.2013 | geändert | GS 2012, 83 |
 | § 19 Abs. 1 | 22.03.2011 | 01.01.2012 | geändert | GS 2011, 10 |
 | § 20 Abs. 1 | 12.12.2012 | 07.05.2013 | geändert | GS 2012, 83 |
+| § 23 Abs. 2, f) | 20.12.2017 | 01.05.2018 | aufgehoben | GS 2017, 61 |
+| § 23 Abs. 2, g) | 20.12.2017 | 01.05.2018 | aufgehoben | GS 2017, 61 |
 | § 23<sup>bis</sup> | 29.08.2007 | 01.01.2008 | eingefügt | - |
 | § 23<sup>bis</sup> Abs. 3 | 28.09.2014 | 01.01.2015 | eingefügt | GS 2014, 47 |
 | § 25 Abs. 2, d) | 11.05.2016 | 01.01.2017 | geändert | GS 2016, 17 |
@@ -915,6 +924,9 @@ GS 98, 185
 | § 37 Abs. 1, d) | 22.03.2011 | 01.01.2012 | eingefügt | GS 2011, 10 |
 | § 37 Abs. 1, e) | 22.03.2011 | 01.01.2012 | eingefügt | GS 2011, 10 |
 | § 42<sup>bis</sup> | 22.03.2011 | 01.01.2012 | eingefügt | GS 2011, 10 |
+| § 43 Abs. 1 | 20.12.2017 | 01.05.2018 | geändert | GS 2017, 61 |
+| § 43 Abs. 1<sup>bis</sup> | 20.12.2017 | 01.05.2018 | eingefügt | GS 2017, 61 |
+| § 43 Abs. 6 | 20.12.2017 | 01.05.2018 | aufgehoben | GS 2017, 61 |
 | § 45 Abs. 1 | 22.03.2011 | 01.01.2012 | geändert | GS 2011, 10 |
 | § 45 Abs. 1, a) | 22.03.2011 | 01.01.2012 | eingefügt | GS 2011, 10 |
 | § 45 Abs. 1, b) | 22.03.2011 | 01.01.2012 | eingefügt | GS 2011, 10 |
