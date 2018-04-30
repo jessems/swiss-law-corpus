@@ -3,19 +3,19 @@ jurisdiction: "GL"
 number: "VI E/212/2"
 title: "Verordnung über die Jagdausbildung"
 lang: "de"
-version: "2013-05-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/VI%20E/212/2/versions/1355/show_as_json"
+version: "2018-05-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/VI%20E/212/2/versions/2016/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7471"
 format: "lexwork"
 ---
 
 VI E/212/2
 
-Verordnung über die Jagdausbildung
+Verordnung über die Jagdausbildung \*
 
-(Jagdausbildungsverordnung)
+(Jagdausbildungsverordnung, JAV)
 
-Vom 02.04.2013 (Stand 01.05.2013)
+Vom 02.04.2013 (Stand 01.05.2018)
 
 Der Regierungsrat,
 
@@ -88,60 +88,71 @@ beschliesst:
 
 ###### Art. 7 Anmeldung und Zulassung
 
-<sup>1</sup> Die Ausschreibung für den Jagdlehrgang erfolgt jeweils im Dezember im Amtsblatt. Die Anmeldung hat an die Abteilung Jagd und Fischerei zu erfolgen. Diese prüft, ob die Voraussetzungen für die Teilnahme am Jagdlehrgang erfüllt sind.
+<sup>1</sup> Die Ausschreibung für den Jagdlehrgang erfolgt im Amtsblatt. Die Anmeldung hat an die Abteilung Jagd und Fischerei zu erfolgen. Diese prüft, ob die Voraussetzungen für die Teilnahme am Jagdlehrgang erfüllt sind. \*
 
 <sup>2</sup> Es wird eine Anmeldegebühr erhoben. Das Departement setzt die Höhe fest.
 
-<sup>3</sup> Ausserhalb des Kantons wohnhafte Bewerber haben der Anmeldung eine amtliche Bescheinigung des Wohnortkantons beizufügen, welche Erfüllung der Voraussetzungen gemäss Artikel 3 der Jagdverordnung und Einverständnis der zuständigen ausserkantonalen Jagdbehörde mit der Absolvierung des Jagdlehrganges im Kanton Glarus belegt.
+<sup>3</sup> … \*
 
-<sup>4</sup> Zum Jagdlehrgang werden Personen zugelassen,
+<sup>4</sup> Zum Jagdlehrgang werden Personen zugelassen: \*
 
 - a. welche in jenem Jahr mindestens das 18. Altersjahr vollenden, in welchem der Jagdlehrgang beginnt;
-- b. auf die keine Verweigerungsgründe gemäss Artikel 3 der Jagdverordnung zutreffen;
+- b. \* auf die keine Verweigerungsgründe gemäss Artikel 3 Absatz 1 Buchstaben a–d sowie Buchstabe h und Absätze 2–5 der Jagdverordnung[^1] zutreffen;
 - c. die sich über den Abschluss einer Unfallversicherung sowie einer Haftpflichtversicherung für Jäger gemäss Artikel 2 Absatz 1 Buchstabe c der Jagdverordnung ausweisen.
 
-<sup>5</sup> Personen, die gemäss Artikel 46 der Jagdverordnung den Jagdlehrgang erneut absolvieren, werden erst nach Ablauf der Entzugsfrist der Jagdberechtigung zum Jagdlehrgang zugelassen.
+<sup>5</sup> … \*
 
-<sup>6</sup> Der Jagdlehrgang wird durchgeführt, wenn mindestens zehn angemeldete Personen die Zulassungskriterien erfüllen.
+<sup>6</sup> Über die Durchführung des Jagdlehrgangs entscheiden aufgrund der eingegangen Anmeldungen der Obmann des Jagdlehrgangs, der Präsident der Jägerprüfungskommission und die Abteilungsleitung Jagd und Fischerei gemeinsam. \*
+
+###### Art. 7a \* Ausschluss vom Jagdlehrgang
+
+<sup>1</sup> In Absprache mit den Kursleitern können durch den Obmann des Jagdlehrgangs Jagdlehrgänger vom Jagdlehrgang ausgeschlossen werden, wenn:
+
+- a. während der Kursdauer Verweigerungsgründe nach Artikel 7 Absatz 4 eintreten oder nachträglich bekannt werden;
+- b. durch den Jagdlehrgänger nachweislich falsche Angaben zu seinen geleisteten Ausbildungs- und Hegestunden nach Artikel 8 Absatz 2 gemacht werden;
+- c. der Jagdlehrgänger den Jagdlehrgang massiv stört oder andere Teilnehmer gefährdet.
+
+<sup>2</sup> Es besteht kein Anspruch auf Rückerstattung bereits einbezahlter Kurs- und Prüfungsgebühren.
+
+<sup>3</sup> Bei einer erneuten Anmeldung für den Jagdlehrgang müssen sämtliche Kursteile, Hegestunden und Teilprüfungen wiederholt werden. Die Kurs- und Prüfungsgebühren sind erneut zu entrichten.
 
 ###### Art. 8 Jagdlehrgang und Lehrstoff
 
-<sup>1</sup> Der Jagdlehrgang besteht aus einem obligatorischen praktischen und einem freiwilligen theoretischen Ausbildungsteil und dauert rund 18 Monate. Der Lehrstoff umfasst mindestens den Inhalt des Lehrbuches «Jagen in der Schweiz».
+<sup>1</sup> Der Jagdlehrgang besteht aus je einem praktischen und theoretischen Ausbildungsteil. Er dauert rund 18 Monate. Der Lehrstoff umfasst mindestens den Inhalt des Lehrbuches «Jagen in der Schweiz». \*
 
 <sup>2</sup> Der praktische obligatorische Ausbildungsteil (Umfang etwa 120 Std.) umfasst:
 
-- a. Waffenkunde, praktischer Teil;
-- b. Sicherheitsbestimmungen;
-- c. Waffenhandhabung;
-- d. Distanzen schätzen;
-- e. Übungsschiessen;
+- a. \* Waffenkunde, praktischer Teil (3 Std.);
+- b. \* Übungsschiessen zusammen mit Sicherheitsbestimmungen, Waffenhandhabung, Distanzen schätzen (1,5 Tage);
+- c.–e. \* …
 - f. Begleitung eines Wildhüters auf zwei Tagestouren ausserhalb der Jagdzeit für Wildbeobachtungen, Fährten- und Spurenlesen sowie Ansprechen des Wildes;
-- g. Wildbrethygiene (Aufbrechen und Behandlung von erlegtem Wild);
-- h. Behandlung von Decken und Trophäen;
-- i. Wildschaden und Wildschadenverhütung;
-- j. Biotophege;
-- k. Schweisshundekurs;
-- l. Instruktion Rehkitzrettung und selbstständige Rehkitzrettung.
+- g. \* Wildbrethygiene (Aufbrechen und Behandlung von erlegtem Wild) und Behandlung von Decken und Trophäen (1 Tag);
+- h. \* …
+- i. \* Wildschaden und Wildschadenverhütung (1 Tag);
+- j. \* Biotophege (4 Tage);
+- k. \* Schweisshundekurs (1 Tag);
+- l. \* Instruktion Rehkitzrettung (3 Std.);
+- m. \* selbstständige Rehkitzrettung (4 Std.).
 
-<sup>3</sup> Weisen Absolvierende mehr als zwei Versäumnisse im praktischen Ausbildungsteil auf, so gilt dieser Teil als nicht erfüllt und der Jagdlehrgang muss unterbrochen werden.
+<sup>3–4</sup> … \*
 
-<sup>4</sup> Die Absolvierenden haben bei einer allfälligen Notfütterung die vom kantonalen Hegeobmann festgelegten Arbeitsstunden zu leisten. Bei Nichterfüllung der geforderten Leistungen werden sie vom Jagdlehrgang ausgeschlossen.
-
-<sup>5</sup> Der fakultative theoretische Ausbildungsteil (etwa 30 Std.) umfasst folgende Fächer:
+<sup>5</sup> Der theoretische Ausbildungsteil (etwa 13 Abende) umfasst folgende Fächer: \*
 
 - a. Waffenkunde: gesetzliche Grundlagen, Sicherheitsvorschriften, Waffenarten, Munition, Schiesskunde, erlaubte und verbotene Jagdwaffen und -geräte, Optik;
 - b. Jagdrecht: eidgenössische und kantonale Jagdgesetzgebung;
-- c. Wildtierbiologie und Wildtierökologie: Systematik, Artenkenntnisse, Körperbau, Fortpflanzungszeiten, Altersmerkmale, Lebensweise, Wildtierkrankheiten, Grundlagen der Ökologie, Zusammenspiel von Umwelt, Lebensraum und Wildtier, Populations-dynamik usw.;
-- d. Jagdkunde: Jagdgeschichte, Jagdmethoden, Wildbrethygiene, Hege und Lebensraum-aufwertung, Notfütterung, Wildtiermanagement und Jagdplanung, Waldkunde;
-- e. Jagdhunde: Jagdhunderassen und ihre Verwendung, Haltung und Pflege, Hundekrank-heiten, Abrichtung und Führung, Nachsuchewesen.
+- c. \* Wildtierbiologie: Systematik, Artenkenntnisse, Körperbau, Fortpflanzungszeiten, Altersmerkmale, Lebensweise, Wildtierkrankheiten;
+- d. \* Jagdpraxis: Jagdgeschichte, Jagdmethoden, Jagdhunderassen und ihre Verwendung, Nachsuchewesen, Wildbrethygiene, Wildtiermanagement, Jagdplanung, Jagd und Öffentlichkeit;
+- e. \* Umwelt und Ökologie: Grundlagen der Ökologie, Zusammenspiel von Umwelt, Lebensraum und Wildtieren, Wildschäden, Waldkunde, Hege und Lebensraumaufwertung, Populationsaufbau und Populationsdynamik.
 
 <sup>6</sup> Die Teilnahme an den praktischen Ausbildungstagen und am theoretischen Ausbildungsteil wird in einem Leistungsheft testiert.
 
 ###### Art. 9 Unterbruch des Jagdlehrgangs
 
-<sup>1</sup> Wird der Jagdlehrgang freiwillig oder aufgrund von Versäumnissen unterbrochen und wollen Absolvierende zu einem späteren Zeitpunkt den Jagdlehrgang fortsetzen, müssen sie sich in jedem Fall erneut gemäss Artikel 7 anmelden.
+<sup>1</sup> Unterbricht ein Jagdlehrgänger den Jagdlehrgang freiwillig oder wird er aufgrund von Versäumnissen (Art. 11 Abs. 2) nicht zu Teilprüfungen zugelassen, so kann er den Jagdlehrgang zu einem späteren Zeitpunkt fortsetzen. Er muss sich gemäss Artikel 7 neu anmelden. \*
 
-<sup>2</sup> Erfolgt die erneute Anmeldung für den nächstfolgenden Jagdlehrgang, werden ihnen das entrichtete Kursgeld und die Prüfungsgebühren sowie die geleisteten Stunden des obligatorischen praktischen Ausbildungsteils und abgelegte Teilprüfungen angerechnet. Erfolgt die Anmeldung später, sind Kursgeld und Prüfungsgebühren erneut zu entrichten und der gesamte Jagdlehrgang sowie die Teilprüfungen zu wiederholen.
+<sup>2</sup> Erfolgt die erneute Anmeldung für den nächstfolgenden Jagdlehrgang, werden ihm die geleisteten Stunden des praktischen und theoretischen Ausbildungsteils sowie die abgelegten Teilprüfungen angerechnet. Erfolgt die Anmeldung später, so sind der gesamte Jagdlehrgang sowie die Teilprüfungen zu wiederholen. \*
+
+<sup>3</sup> Anmeldegebühren, Kursgelder und Prüfungsgebühren sind in jedem Fall erneut zu entrichten. \*
 
 # 3. Eignungsprüfung
 
@@ -161,7 +172,10 @@ beschliesst:
 
 <sup>1</sup> Mit der Anmeldung zum Jagdlehrgang sind die Absolvierenden automatisch für die Eignungsprüfung für Jäger angemeldet.
 
-<sup>2</sup> Zur praktischen Teilprüfung werden nur Absolvierende zugelassen, welche die Ausbildungsteile gemäss Artikel 8 Absatz 2 Buchstaben a – e erfüllt haben. Zur theoretischen Teilprüfung werden sie nur zugelassen, wenn sie den gesamten obligatorischen praktischen Ausbildungsteil erfüllt haben (Art. 8 Abs. 2 und 3).
+<sup>2</sup> Unter folgenden Voraussetzungen werden Absolventen zu den Teilprüfungen zugelassen: \*
+
+- a. \* Praktische Teilprüfung: höchstens ein versäumter Ausbildungsanlass, der im Rahmen des Jagdlehrgangs organisiert wird, gemäss Artikel 8 Absatz 2 Buchstaben a und b;
+- b. \* Theoretische Teilprüfung: höchstens zwei versäumte Ausbildungsanlässe, die im Rahmen des Jagdlehrganges organisiert werden, gemäss Artikel 8 Absatz 2 Buchstaben f–m und höchstens drei versäumte Kursabende im theoretischen Ausbildungsteil gemäss Artikel 8 Absatz 5 Buchstaben a–e.
 
 <sup>3</sup> Für Wiederholungen von Teilprüfungen ist vorbehältlich von Artikel 9 Absatz 2 eine erneute Anmeldung gemäss Artikel 7 erforderlich.
 
@@ -205,15 +219,17 @@ beschliesst:
 
 ###### Art. 13 Theoretische Teilprüfung
 
-<sup>1</sup> In der theoretischen Teilprüfung werden die Fächer gemäss Artikel 8 Absatz 5 mündlich während maximal 30 Minuten pro Fach von einem Mitglied der Jägerprüfungskommission geprüft.
+<sup>1</sup> In der theoretischen Teilprüfung werden die Fächer gemäss Artikel 8 Absatz 5 mündlich während maximal 30 Minuten pro Fach von einem Mitglied der Jägerprüfungskommission geprüft. Dieses führt ein Notenblatt. \*
 
 <sup>2</sup> Es werden folgende Noten erteilt: 1 = gut; 2 = genügend; 3 = ungenügend.
 
 <sup>3</sup> Die theoretische Teilprüfung ist bestanden, wenn alle Fächer bestanden sind (Noten 1 und 2). Werden maximal zwei Fächer nicht bestanden (Note 3), können diese frühestens bei der nächsten regulären theoretischen Teilprüfung wiederholt werden. Werden drei oder mehr Fächer nicht bestanden, sind alle Fächer an der nächsten regulären theoretischen Teilprüfung zu wiederholen.
 
+<sup>4</sup> Muss ein Fach wiederholt werden, so sind zwei Mitglieder der Jägerprüfungskommission an der mündlichen Prüfung anwesend. \*
+
 ###### Art. 14 Ausstand
 
-<sup>1</sup> Der Ausstand von Mitgliedern der Jägerprüfungskommission richtet sich nach den Bestimmungen des Verwaltungsrechtspflegegesetzes[^1].
+<sup>1</sup> Der Ausstand von Mitgliedern der Jägerprüfungskommission richtet sich nach den Bestimmungen des Verwaltungsrechtspflegegesetzes[^2].
 
 # 4. Schlussbestimmungen
 
@@ -240,11 +256,82 @@ SBE 2013 12
 | Beschluss | Inkrafttreten | Element | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | 02.04.2013 | 01.05.2013 | Erlass | Erstfassung | SBE 2013 12 |
+| 24.04.2018 | 01.05.2018 | Erlasstitel | geändert | SBE 2018 08 |
+| 24.04.2018 | 01.05.2018 | Art. 7 Abs. 1 | geändert | SBE 2018 08 |
+| 24.04.2018 | 01.05.2018 | Art. 7 Abs. 3 | aufgehoben | SBE 2018 08 |
+| 24.04.2018 | 01.05.2018 | Art. 7 Abs. 4 | geändert | SBE 2018 08 |
+| 24.04.2018 | 01.05.2018 | Art. 7 Abs. 4, b. | geändert | SBE 2018 08 |
+| 24.04.2018 | 01.05.2018 | Art. 7 Abs. 5 | aufgehoben | SBE 2018 08 |
+| 24.04.2018 | 01.05.2018 | Art. 7 Abs. 6 | geändert | SBE 2018 08 |
+| 24.04.2018 | 01.05.2018 | Art. 7a | eingefügt | SBE 2018 08 |
+| 24.04.2018 | 01.05.2018 | Art. 8 Abs. 1 | geändert | SBE 2018 08 |
+| 24.04.2018 | 01.05.2018 | Art. 8 Abs. 2, a. | geändert | SBE 2018 08 |
+| 24.04.2018 | 01.05.2018 | Art. 8 Abs. 2, b. | geändert | SBE 2018 08 |
+| 24.04.2018 | 01.05.2018 | Art. 8 Abs. 2, c. | aufgehoben | SBE 2018 08 |
+| 24.04.2018 | 01.05.2018 | Art. 8 Abs. 2, d. | aufgehoben | SBE 2018 08 |
+| 24.04.2018 | 01.05.2018 | Art. 8 Abs. 2, e. | aufgehoben | SBE 2018 08 |
+| 24.04.2018 | 01.05.2018 | Art. 8 Abs. 2, g. | geändert | SBE 2018 08 |
+| 24.04.2018 | 01.05.2018 | Art. 8 Abs. 2, h. | aufgehoben | SBE 2018 08 |
+| 24.04.2018 | 01.05.2018 | Art. 8 Abs. 2, i. | geändert | SBE 2018 08 |
+| 24.04.2018 | 01.05.2018 | Art. 8 Abs. 2, j. | geändert | SBE 2018 08 |
+| 24.04.2018 | 01.05.2018 | Art. 8 Abs. 2, k. | geändert | SBE 2018 08 |
+| 24.04.2018 | 01.05.2018 | Art. 8 Abs. 2, l. | geändert | SBE 2018 08 |
+| 24.04.2018 | 01.05.2018 | Art. 8 Abs. 2, m. | eingefügt | SBE 2018 08 |
+| 24.04.2018 | 01.05.2018 | Art. 8 Abs. 3 | aufgehoben | SBE 2018 08 |
+| 24.04.2018 | 01.05.2018 | Art. 8 Abs. 4 | aufgehoben | SBE 2018 08 |
+| 24.04.2018 | 01.05.2018 | Art. 8 Abs. 5 | geändert | SBE 2018 08 |
+| 24.04.2018 | 01.05.2018 | Art. 8 Abs. 5, c. | geändert | SBE 2018 08 |
+| 24.04.2018 | 01.05.2018 | Art. 8 Abs. 5, d. | geändert | SBE 2018 08 |
+| 24.04.2018 | 01.05.2018 | Art. 8 Abs. 5, e. | geändert | SBE 2018 08 |
+| 24.04.2018 | 01.05.2018 | Art. 9 Abs. 1 | geändert | SBE 2018 08 |
+| 24.04.2018 | 01.05.2018 | Art. 9 Abs. 2 | geändert | SBE 2018 08 |
+| 24.04.2018 | 01.05.2018 | Art. 9 Abs. 3 | eingefügt | SBE 2018 08 |
+| 24.04.2018 | 01.05.2018 | Art. 11 Abs. 2 | geändert | SBE 2018 08 |
+| 24.04.2018 | 01.05.2018 | Art. 11 Abs. 2, a. | eingefügt | SBE 2018 08 |
+| 24.04.2018 | 01.05.2018 | Art. 11 Abs. 2, b. | eingefügt | SBE 2018 08 |
+| 24.04.2018 | 01.05.2018 | Art. 13 Abs. 1 | geändert | SBE 2018 08 |
+| 24.04.2018 | 01.05.2018 | Art. 13 Abs. 4 | eingefügt | SBE 2018 08 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | Erlass | 02.04.2013 | 01.05.2013 | Erstfassung | SBE 2013 12 |
+| Erlasstitel | 24.04.2018 | 01.05.2018 | geändert | SBE 2018 08 |
+| Art. 7 Abs. 1 | 24.04.2018 | 01.05.2018 | geändert | SBE 2018 08 |
+| Art. 7 Abs. 3 | 24.04.2018 | 01.05.2018 | aufgehoben | SBE 2018 08 |
+| Art. 7 Abs. 4 | 24.04.2018 | 01.05.2018 | geändert | SBE 2018 08 |
+| Art. 7 Abs. 4, b. | 24.04.2018 | 01.05.2018 | geändert | SBE 2018 08 |
+| Art. 7 Abs. 5 | 24.04.2018 | 01.05.2018 | aufgehoben | SBE 2018 08 |
+| Art. 7 Abs. 6 | 24.04.2018 | 01.05.2018 | geändert | SBE 2018 08 |
+| Art. 7a | 24.04.2018 | 01.05.2018 | eingefügt | SBE 2018 08 |
+| Art. 8 Abs. 1 | 24.04.2018 | 01.05.2018 | geändert | SBE 2018 08 |
+| Art. 8 Abs. 2, a. | 24.04.2018 | 01.05.2018 | geändert | SBE 2018 08 |
+| Art. 8 Abs. 2, b. | 24.04.2018 | 01.05.2018 | geändert | SBE 2018 08 |
+| Art. 8 Abs. 2, c. | 24.04.2018 | 01.05.2018 | aufgehoben | SBE 2018 08 |
+| Art. 8 Abs. 2, d. | 24.04.2018 | 01.05.2018 | aufgehoben | SBE 2018 08 |
+| Art. 8 Abs. 2, e. | 24.04.2018 | 01.05.2018 | aufgehoben | SBE 2018 08 |
+| Art. 8 Abs. 2, g. | 24.04.2018 | 01.05.2018 | geändert | SBE 2018 08 |
+| Art. 8 Abs. 2, h. | 24.04.2018 | 01.05.2018 | aufgehoben | SBE 2018 08 |
+| Art. 8 Abs. 2, i. | 24.04.2018 | 01.05.2018 | geändert | SBE 2018 08 |
+| Art. 8 Abs. 2, j. | 24.04.2018 | 01.05.2018 | geändert | SBE 2018 08 |
+| Art. 8 Abs. 2, k. | 24.04.2018 | 01.05.2018 | geändert | SBE 2018 08 |
+| Art. 8 Abs. 2, l. | 24.04.2018 | 01.05.2018 | geändert | SBE 2018 08 |
+| Art. 8 Abs. 2, m. | 24.04.2018 | 01.05.2018 | eingefügt | SBE 2018 08 |
+| Art. 8 Abs. 3 | 24.04.2018 | 01.05.2018 | aufgehoben | SBE 2018 08 |
+| Art. 8 Abs. 4 | 24.04.2018 | 01.05.2018 | aufgehoben | SBE 2018 08 |
+| Art. 8 Abs. 5 | 24.04.2018 | 01.05.2018 | geändert | SBE 2018 08 |
+| Art. 8 Abs. 5, c. | 24.04.2018 | 01.05.2018 | geändert | SBE 2018 08 |
+| Art. 8 Abs. 5, d. | 24.04.2018 | 01.05.2018 | geändert | SBE 2018 08 |
+| Art. 8 Abs. 5, e. | 24.04.2018 | 01.05.2018 | geändert | SBE 2018 08 |
+| Art. 9 Abs. 1 | 24.04.2018 | 01.05.2018 | geändert | SBE 2018 08 |
+| Art. 9 Abs. 2 | 24.04.2018 | 01.05.2018 | geändert | SBE 2018 08 |
+| Art. 9 Abs. 3 | 24.04.2018 | 01.05.2018 | eingefügt | SBE 2018 08 |
+| Art. 11 Abs. 2 | 24.04.2018 | 01.05.2018 | geändert | SBE 2018 08 |
+| Art. 11 Abs. 2, a. | 24.04.2018 | 01.05.2018 | eingefügt | SBE 2018 08 |
+| Art. 11 Abs. 2, b. | 24.04.2018 | 01.05.2018 | eingefügt | SBE 2018 08 |
+| Art. 13 Abs. 1 | 24.04.2018 | 01.05.2018 | geändert | SBE 2018 08 |
+| Art. 13 Abs. 4 | 24.04.2018 | 01.05.2018 | eingefügt | SBE 2018 08 |
 
-[^1]: GS III G/1
+[^1]: GS VI E/211/2
+[^2]: GS III G/1
