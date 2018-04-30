@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "152.210"
 title: "Dekret über die Geschäftsführung des Grossen Rates"
 lang: "de"
-version: "2015-03-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/152.210/versions/2069/show_as_json"
+version: "2018-05-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/152.210/versions/2614/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1222"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Dekret<br>über die Geschäftsführung des Grossen Rates
 
 (Geschäftsordnung, GO)
 
-Vom 04.06.1991 (Stand 01.03.2015)
+Vom 04.06.1991 (Stand 01.05.2018)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -85,7 +85,7 @@ beschliesst:
 - b) es ernennt die ständigen und nichtständigen Kommissionen sowie deren Präsidenten;
 - c) es beschliesst über die ausnahmsweise Erweiterung von nichtständigen Kommissionen durch höchstens zwei aus einer in der Kommission nicht vertretenen Fraktion stammende oder fraktionslose Mitglieder;
 - d) es weist die Geschäfte den Kommissionen zu;
-- e) \* es plant und budgetiert im Rahmen der Vorgaben aus dem parlamentarischen Aufgabenbereich die im Anhang 1 der Geschäftsordnung festgelegte Produktegruppe;
+- e) \* es plant und budgetiert den parlamentarischen Aufgabenbereich gemäss Anhang 1 des Dekrets über die wirkungsorientierte Steuerung von Aufgaben und Finanzen (DAF) vom 5. Juni 2012[^4];
 - f) es wählt den Ratssekretär und erlässt sein Pflichtenheft;
 - g) es legt den Sitzungskalender im Einvernehmen mit dem Regierungsrat fest;
 - h) \* …
@@ -99,8 +99,8 @@ beschliesst:
 - q) \* es legt die Sitzungsdaten auf Grund der Geschäftsplanung für das ganze Jahr zum Voraus fest;
 - r) \* es weist Geschäfte im Bereich der Aussenbeziehungen der zuständigen Fachkommission zu. Diese übermittelt eine allfällige Stellungnahme dem Büro zuhanden des Regierungsrates;
 - s) \* es wählt die Mitglieder des Grossen Rates, die in interparlamentarische Geschäftsprüfungskommissionen gemäss interkantonalen Vereinbarungen Einsitz nehmen;
-- t) \* es bereitet die durch den Grossen Rat vorzunehmenden Wahlen vor;
-- u) \* es entscheidet über die Form der Einsichtnahme in die Kommissionsprotokolle.
+- t) \* es bereitet die durch den Grossen Rat vorzunehmenden Wahlen vor und erlässt die für die Vorbereitung und Durchführung notwendigen Richtlinien;
+- u) \* es entscheidet über die Form der Einsichtnahme in die Kommissionsprotokolle und erlässt die dafür notwendigen Richtlinien.
 
 ###### § 7 \* Abstimmungen
 
@@ -203,7 +203,7 @@ beschliesst:
 
 <sup>2</sup> Der Rat legt zu Beginn jeder Amtsperiode auf Vorschlag des Büros die Zahl der Kommissionsmitglieder fest. Das Büro wählt daraufhin die Kommissionsmitglieder. \*
 
-<sup>3</sup> Den Kommissionen sind ein oder mehrere Aufgabenbereiche zur laufenden Behandlung zu übertragen. Die Aufgabenbereiche und die jeweils verantwortliche Kommission sind in Anhang 1 des Dekrets über die wirkungsorientierte Steuerung von Aufgaben und Finanzen (DAF) vom 5. Juni 2012[^4] festgelegt. \*
+<sup>3</sup> Den Kommissionen sind ein oder mehrere Aufgabenbereiche zur laufenden Behandlung zu übertragen. Die Aufgabenbereiche und die jeweils verantwortliche Kommission sind in Anhang 1 des Dekrets über die wirkungsorientierte Steuerung von Aufgaben und Finanzen (DAF) vom 5. Juni 2012[^5] festgelegt. \*
 
 <sup>4</sup> Die Aufgaben der Geschäftsprüfungskommission werden durch das Büro bestimmt. \*
 
@@ -241,7 +241,7 @@ beschliesst:
 - 3<sup>bis</sup>. \* Unterbreitung von Disziplinarfällen an das Justizgericht;
 - 3<sup>ter</sup>. \* Festlegung der einzelnen Pensen der hauptamtlichen Richterinnen und Richter sowie der Zahl der nebenamtlichen Richterinnen und Richter für das Obergericht und das Spezialverwaltungsgericht;
 - 3<sup>quater</sup>. \* Zustimmung zum Einsatz von Oberrichterinnen und Oberrichtern als Ersatzrichterinnen und Ersatzrichter am Obergericht sowie Festlegung des Umfangs des Einsatzes;
-- 4. Prüfung der fachlichen und persönlichen Eignung von Richterinnen und Richtern, die vom Grossen Rat zu wählen sind.
+- 4. \* Prüfung der fachlichen und persönlichen Eignung von Kandidierenden für die durch den Grossen Rat gemäss GOG vorzunehmenden Wahlen zuhanden des Büros des Grossen Rates.
 
 <sup>2</sup> … \*
 
@@ -464,7 +464,7 @@ beschliesst:
 
 <sup>1</sup> Die Vorlagen sind allen Ratsmitgliedern mit den dazugehörenden Unterlagen in der Regel 7 Tage vor der Kommissionsberatung zuzustellen.
 
-<sup>2</sup> Abänderungsanträge der Kommissionen und der Komissionsminderheiten sollen in der Regel 17 Tage vor der Plenumsberatung im Besitz der Ratsmitglieder sein. \*
+<sup>2</sup> Abänderungsanträge der Kommissionen und der Kommissionsminderheiten sollen in der Regel 17 Tage vor der Plenumsberatung im Besitz der Ratsmitglieder sein.[^6] \*
 
 ###### § 54 Anträge
 
@@ -722,7 +722,7 @@ beschliesst:
 
 <sup>1</sup> Die Mitglieder des Grossen Rates beziehen für die Teilnahme an den Sitzungen des Rates, des Büros sowie der Kommissionen ein Sitzungsgeld von Fr. 150.–. \*
 
-<sup>2</sup> Dauern eine oder mehrere Sitzungen am gleichen Tag zusammen mehr als drei Stunden, werden zwei, bei mehr als sechs Stunden drei Sitzungsgelder ausgerichtet. § 1 Abs. 2 des Gesetzes über die Entschädigung der Mitglieder des Grossen Rates vom 16. Dezember 1986[^5] bleibt vorbehalten. \*
+<sup>2</sup> Dauern eine oder mehrere Sitzungen am gleichen Tag zusammen mehr als drei Stunden, werden zwei, bei mehr als sechs Stunden drei Sitzungsgelder ausgerichtet. § 1 Abs. 2 des Gesetzes über die Entschädigung der Mitglieder des Grossen Rates vom 16. Dezember 1986[^7] bleibt vorbehalten. \*
 
 ###### § 88 \* Reiseentschädigungen
 
@@ -936,6 +936,10 @@ Bd. 13 S. 547
 | 26.08.2014 | 01.03.2015 | § 83 Abs. 1 | geändert | 2015/1-04 |
 | 26.08.2014 | 01.03.2015 | § 92 Abs. 1 | geändert | 2015/1-04 |
 | 26.08.2014 | 01.03.2015 | § 92 Abs. 3 | aufgehoben | 2015/1-04 |
+| 12.12.2017 | 01.05.2018 | § 6 Abs. 1, lit. e) | geändert | 2018/3-03 |
+| 12.12.2017 | 01.05.2018 | § 6 Abs. 1, lit. t) | geändert | 2018/3-03 |
+| 12.12.2017 | 01.05.2018 | § 6 Abs. 1, lit. u) | geändert | 2018/3-03 |
+| 12.12.2017 | 01.05.2018 | § 20 Abs. 1, lit. 4. | geändert | 2018/3-03 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -956,6 +960,7 @@ Bd. 13 S. 547
 | § 4 Abs. 1, lit. o) | 26.08.2014 | 01.03.2015 | eingefügt | 2015/1-04 |
 | § 5 Abs. 4 | 26.08.2014 | 01.03.2015 | eingefügt | 2015/1-04 |
 | § 6 Abs. 1, lit. e) | 11.01.2005 | 01.08.2005 | geändert | 2005 S. 82 |
+| § 6 Abs. 1, lit. e) | 12.12.2017 | 01.05.2018 | geändert | 2018/3-03 |
 | § 6 Abs. 1, lit. h) | 26.08.2014 | 01.03.2015 | aufgehoben | 2015/1-04 |
 | § 6 Abs. 1, lit. i) | 18.03.1997 | 28.04.1997 | geändert | 1997 S. 83 |
 | § 6 Abs. 1, lit. o) | 18.03.1997 | 28.04.1997 | eingefügt | 1997 S. 83 |
@@ -965,7 +970,9 @@ Bd. 13 S. 547
 | § 6 Abs. 1, lit. r) | 26.08.2014 | 01.03.2015 | geändert | 2015/1-04 |
 | § 6 Abs. 1, lit. s) | 26.08.2014 | 01.03.2015 | eingefügt | 2015/1-04 |
 | § 6 Abs. 1, lit. t) | 26.08.2014 | 01.03.2015 | eingefügt | 2015/1-04 |
+| § 6 Abs. 1, lit. t) | 12.12.2017 | 01.05.2018 | geändert | 2018/3-03 |
 | § 6 Abs. 1, lit. u) | 26.08.2014 | 01.03.2015 | eingefügt | 2015/1-04 |
+| § 6 Abs. 1, lit. u) | 12.12.2017 | 01.05.2018 | geändert | 2018/3-03 |
 | § 7 | 11.01.2005 | 01.05.2005 | totalrevidiert | 2005 S. 82 |
 | § 9 | 11.01.2005 | 01.05.2005 | totalrevidiert | 2005 S. 82 |
 | § 9 | 26.08.2014 | 01.03.2015 | aufgehoben | 2015/1-04 |
@@ -997,6 +1004,7 @@ Bd. 13 S. 547
 | § 20 Abs. 1, lit. 3<sup>bis</sup>. | 06.12.2011 | 01.01.2013 | eingefügt | 2012/6-05 |
 | § 20 Abs. 1, lit. 3<sup>ter</sup>. | 06.12.2011 | 01.01.2013 | eingefügt | 2012/6-05 |
 | § 20 Abs. 1, lit. 3<sup>quater</sup>. | 06.12.2011 | 01.01.2013 | eingefügt | 2012/6-05 |
+| § 20 Abs. 1, lit. 4. | 12.12.2017 | 01.05.2018 | geändert | 2018/3-03 |
 | § 20 Abs. 2 | 12.03.2013 | 01.01.2014 | aufgehoben | 2013/7-05 |
 | § 20 Abs. 3 | 12.03.2013 | 01.01.2014 | geändert | 2013/7-05 |
 | § 20a | 12.03.2013 | 01.01.2014 | eingefügt | 2013/7-05 |
@@ -1097,4 +1105,6 @@ Bd. 13 S. 547
 [^2]: SAR 155.200
 [^3]: SAR 612.100
 [^4]: SAR 612.310
-[^5]: AGS Bd. 12 S. 217; aufgehoben (AGS 2009 S. 163)
+[^5]: SAR 612.310
+[^6]: Formlos berichtigt gemäss § 12 des Gesetzes über die amtlichen Publikationsorgane (Publikationsgesetz, PuG) vom 3. Mai 2011 (SAR 150.600)
+[^7]: AGS Bd. 12 S. 217; aufgehoben (AGS 2009 S. 163)
