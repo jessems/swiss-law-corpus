@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "800.01.5"
 title: "RÈGLEMENT sur le fonds pour le développement de la prévention et de la promotion de la santé"
 lang: "fr"
-version: "2009-07-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/e33b2fe6-7fb1-41cd-b116-70885f9652a3/html"
+version: "2018-05-01"
+source: "https://prestations.vd.ch/pub/blv-publication/actes/consolide/800.01.5?id=caab990e-0ada-4ae3-b0b4-169cc83f3bd9"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19809"
 format: "portal-html"
 ---
@@ -111,11 +111,11 @@ arrête
 
 ###### Art. 11 Décision[^4]
 
-<sup>1</sup> Sous réserve des montants disponibles sur le fonds, les décisions prises en vertu de l'article 2, alinéa 1 sont de la compétence:
+<sup>1</sup> Sous réserve des montants disponibles sur le fonds, les décisions prises en vertu de l'article 2, alinéa 1 sont de la compétence :
 
-- a. du Service de la santé publique jusqu'à CHF 200'000.– ;
-- b. du Chef du département entre CHF 200'000.– et CHF 500'000.– ;
-- c. du Conseil d'Etat au-delà de CHF 500'000.–.
+- a. du Service de la santé publique jusqu'à CHF 100'000.– ;
+- b. du chef du département jusqu'à CHF 250'000.– ;
+- c. du Conseil d'Etat au-delà de CHF 250'000.–.
 
 ###### Art. 12 Renouvellement de la demande de financement
 
