@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 1 30"
 title: "Loi sur l'université"
 lang: "fr"
-version: "2017-07-29"
-source: "https://www.lexfind.ch/tolv/169698/fr"
+version: "2018-05-01"
+source: "https://www.lexfind.ch/tolv/169699/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30877"
 format: "pdf"
 ---
@@ -219,6 +219,8 @@ ans, renouvelable. En cas de vacance anticipée, le mandat de la nouvelle rectri
 3 Le Conseil d’Etat peut révoquer la rectrice ou le recteur.
 4 Le Conseil d’Etat fixe dans un règlement les droits et les devoirs, les conditions d’engagement, de fin de mandat, et de retour, le cas échéant, à leur activité antérieure des membres
 du rectorat, et les conditions de la révocation de la rectrice ou du recteur.(6)
+5 Les articles 16, alinéa 1, 17, alinéas 1 et 2, 19 à 20, 22, alinéa 1, 24, 27 et 28 de la loi sur l’organisation des institutions de droit public, du 22 septembre 2017, sont applicables aux
+membres du rectorat. Les articles 16, alinéa 3, et 23 ne sont applicables qu'au recteur.(7)
 Art. 28 Attributions de la rectrice ou du recteur
 1 La rectrice ou le recteur dirige l’université.
 2 La rectrice ou le recteur représente l’université vis-à-vis de l’extérieur et définit les collaborations avec les autres universités.
@@ -266,9 +268,9 @@ e) la création et la suppression des unités principales d’enseignement et de
 4 Toute unité principale d’enseignement et de recherche peut solliciter la médiation du conseil rectorat – décanats sur une question l’opposant au rectorat.
 
 Section 4 Assemblée de l’université
+
 Art. 31 Composition et fonctionnement
 1 L’assemblée de l’université est composée comme suit :
-
 a) 20 membres du corps professoral;
 b) 10 membres du corps des collaboratrices et collaborateurs de l’enseignement et de la recherche;
 c) 10 membres du corps estudiantin;
@@ -347,17 +349,20 @@ f) veille à la coordination des missions réalisées par le service d'audit int
 g) mandate l’organe de révision externe.
 3 Le comité d’audit peut être saisi par le Conseil d’Etat de questions relevant de son expérience et de son expertise.
 4 Le comité d’audit rend semestriellement un rapport au Conseil d’Etat et au rectorat.
+Art. 36A(7) Loi sur l’organisation des institutions de droit public
+Les articles 15 à 17, 19 à 25, 27 et 28 de la loi sur l’organisation des institutions de droit public, du 22 septembre 2017, sont applicables au conseil d’orientation stratégique, au comité
+d’éthique et de déontologie et au comité d’audit, à l'exception de l'article 21, alinéa 2, qui n'est pas applicable au conseil d'orientation stratégique.
 
 Section 7 Unités principales d’enseignement et de recherche
 Art. 37 Organisation
 1 Les unités principales d'enseignement et de recherche sont responsables, sur le plan académique, de la mise en œuvre de la convention d'objectifs, de la gestion du budget dans le
+
 cadre du plan stratégique, des règles générales de gestion et des arbitrages arrêtés par le rectorat.
 2 Chaque unité principale d’enseignement et de recherche établit son règlement d’organisation, élaboré par le décanat et adopté par le conseil participatif en vue de son approbation par
 le rectorat.
 3 Ce règlement, ou un règlement commun à plusieurs unités principales d’enseignement et de recherche, détermine l’organisation de subdivisions ou d’autres unités d’enseignement
 et/ou de recherche.
 4 Les unités principales d’enseignement et de recherche et les autres unités élaborent les règlements et programmes d’études en vue de leur adoption par le rectorat.
-
 Art. 38 Médecine
 1 L’unité principale d’enseignement et de recherche dans le domaine de la médecine fait l’objet de dispositions particulières. Elles sont arrêtées par un règlement du Conseil d’Etat sur
 proposition du rectorat et des Hôpitaux universitaires de Genève.
@@ -466,6 +471,10 @@ Entrée en vigueur
 05.11.2016
 29.07.2017
 
+22.09.2017
+
+01.05.2018
+
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (12/1, 12/2, 13/2, 38/2, 38/3)
 2. n.t. : rectification selon 7C/1, B 2 05 (43/2)
@@ -475,3 +484,4 @@ Modifications :
 6. n. : 6/2, ( d. : 16/2-7 >> 16/3-8) 16/2, 29/t, 35/7, ( d. : 40/4 >> 40/5) 40/4, 43/3, 43/4;
 n.t. : 12/1, 12/2, 13/2, 18/2, 20/1 phr. 1, 21/1, 21/2, 22, 23/2, 23/4, 24/5, 25, 27/4, 29/f, 29/h, 34/2, 34/3b, 35/2, 36/1, 40/2, 40/3b, 40/3c;
 a. : 34/3d, 34/3e ( d. : 34/3f-g >> 34/3d-e), 40/3d, 40/3e
+7. n. : 27/5, 36A
