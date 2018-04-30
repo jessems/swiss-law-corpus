@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/153"
 title: "Ordonnance du DFI du 16 décembre 2016 sur l'eau potable et l'eau des installations de baignade et de douche accessibles au public (OPBD)"
 short: "OPBD"
 lang: "fr"
-version: "2017-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/153/20170501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2017-153-20170501-fr-pdf-a.pdf"
+version: "2018-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/153/20180501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2017-153-20180501-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance du DFI
 sur l’eau potable et l’eau des installations de baignade
 et de douche accessibles au public
 (OPBD)
-du 16 décembre 2016 (Etat le 1er mai 2017)
+du 16 décembre 2016 (Etat le 1er mai 2018)
 
 Le Département fédéral de l’intérieur (DFI),
 vu les art. 10, al. 4, 14, al. 1, 22, 24, 26, al. 3, 27, al. 4, 36, al. 3 et 4, et 72 de
@@ -378,11 +378,22 @@ La présente ordonnance entre en vigueur le 1er mai 2017.
 
 Eau potable et eau des installations de baignade et de douche accessibles au public. O du DFI
 
-Annexe 1
+Annexe 17
 (art. 3, al. 2)
 
 Exigences microbiologiques relatives à l’eau potable
-Chiffre Produit
+Ch.
+
+Produit
+
+Paramètres
+
+Valeurs maximales UFC8
+
+Référence analytique
+Méthode
+
+Remarques
 
 1
 1.1
@@ -390,47 +401,28 @@ Chiffre Produit
 Eau potable
 au captage, non traitée
 
-1.2
+Germes aérobies mésophiles
+
+100/ml
+
+EN/ISO 6222
+
+Température d’incubation: 30 °C
+Durée d’incubation: 72 heures
 
 après le traitement
 
-1.3
-
-2
-
-7
-8
-
-7
-
-dans le réseau de distribution,
-traitée ou non traitée
-
-Paramètres
-
-Valeurs maximales UFC7
-
-Référence analytique
-Méthode
-
-Remarques
-
-Germes aérobies mésophiles
 Escherichia coli
 Entérocoques
 Germes aérobies mésophiles
 
-100/ml
-nd8/100 ml
+nd9/100 ml
 nd/100 ml
 20/ml
 
-EN/ISO 6222
 EN/ISO 9308-1
 EN/ISO 7899-2
 EN/ISO 6222
-
-Température d’incubation: 30 °C
 
 Escherichia coli
 Entérocoques
@@ -453,56 +445,104 @@ nd/100 ml
 EN/ISO 9308-1
 EN/ISO 7899-2
 
+1.2
+
+1.3
+
+7
+8
+9
+
+7
+
+dans le réseau de distribution,
+traitée ou non traitée
+
+Nouvelle teneur selon le ch. I al. 2 de l’O du DEFR du 12 mars 2018, en vigueur depuis le 1er mai 2018 (RO 2018 1325).
+UFC: unités formant colonie
+nd: non décelé
+
+Température d’incubation: 30 °C
+Durée d’incubation: 72 heures
+S’applique immédiatement
+après le traitement de l’eau
+
+Température d’incubation: 30 °C
+Durée d’incubation: 72 heures
+
+817.022.11
+
+Denrées alimentaires et objets usuels
+
+Ch.
+
+Produit
+
+2
+
 Eau potable (traitée ou non traitée) en récipients ou dans des fontaines à eau (gallons ou réseau de distribution)
 Escherichia coli
 nd/100 ml
 EN/ISO 9308-1
 Entérocoques
 nd/100 ml
+EN/ISO 7899-2
 Pseudomonas aeruginosa
 nd/100 ml
-UFC: unités formant colonie
-nd: non décelé
-
-Température d’incubation: 30 °C
-S’applique immédiatement
-après le traitement de l’eau
-
-Température d’incubation: 30 °C
-
-817.022.11
-
-Denrées alimentaires et objets usuels
+EN/ISO 16266
 
 3
-
-8
 
 Glace utilisée pour les mets et les boissons
 Escherichia coli
 Entérocoques
 Pseudomonas aeruginosa
 
+8
+
+Paramètres
+
+Valeurs maximales UFC8
+
 nd/100 ml
 nd/100 ml
 nd/100 ml
+
+Référence analytique
+Méthode
 
 EN/ISO 9308-1
 EN/ISO 7899-2
 EN/ISO 16266
 
+Remarques
+
 Eau potable et eau des installations de baignade et de douche accessibles au public. O du DFI
 
 817.022.11
-Annexe 2
+Annexe 210
 (art. 3, al. 2)
 
 Exigences chimiques relatives à l’eau potable
 Paramètres
 
+Valeurs
+maximales
+
+Unités
+
 Acide éthylènediamine-tétraacétique (EDTA)
 Acide nitrilotriacétique (NTA)
 Acrylamide
+
+0,2
+0,2
+0,1
+
+mg/l
+mg/l
+µg/l
+
 Aluminium
 Ammonium
 Ammonium
@@ -516,23 +556,7 @@ Bromate
 BTEX
 Cadmium
 Chlorate
-Chlorures
 Chlore (libre)
-
-9
-
-Valeurs
-maximales
-
-Unités
-
-0,2
-0,2
-0,10
-
-mg/l
-mg/l
-µg/l
 
 0,2
 0,5
@@ -547,7 +571,6 @@ mg/l
 3
 3
 0,2
-250
 0,1
 
 mg/l
@@ -564,7 +587,10 @@ mg/l
 µg/l
 mg/l
 mg/l
-mg/l
+
+10
+
+9
 
 Remarques
 
@@ -576,10 +602,11 @@ Eau potable de type oxydé; calculé en NH4+.
 
 V. aussi BTEX
 
-Provenant de la régénération de l’eau potable, sans compromettre la désinfection.
+Provenant du traitement de l’eau potable, sans compromettre la désinfection.
 Somme de benzène, méthylbenzène, éthylbenzène et diméthylbenzène.
-Provenant de la régénération de l’eau potable, sans compromettre la désinfection.
-La valeur maximale ne s’applique pas aux eaux agressives.
+Provenant du traitement de l’eau potable, sans compromettre la désinfection.
+
+Mise à jour selon le ch. I al. 1 de l’O du DEFR du 12 mars 2018, en vigueur depuis le 1er mai 2018 (RO 2018 1325 1755).
 
 817.022.11
 
@@ -609,7 +636,7 @@ Chlorométhyloxirane (épichlorhydrine)
 
 µg/l
 
-Provenant de la régénération de l’eau potable, sans compromettre la désinfection.
+Provenant du traitement de l’eau potable, sans compromettre la désinfection.
 La valeur paramétrique se réfère à la concentration résiduelle en monomères
 dans l’eau, calculée conformément aux spécifications de la migration maximale
 du polymère correspondant en contact avec l’eau.
@@ -645,19 +672,22 @@ Cuivre
 
 mg/l
 
-Cyanures
-Dichloroéthane, 1,2Dichlorométhane
-Dioxane, 1,4
-
 50
 3
 20
 6
+0,05
 
 µg/l
 µg/l
 µg/l
 µg/l
+mg/l
+
+Cyanure
+Dichloroéthane, 1,2Dichlorométhane
+Dioxane, 1,4
+Dioxyde de chlore
 
 10
 
@@ -673,8 +703,8 @@ catégories suivantes: «substances sans potentiel génotoxique» mais avec une
 toxicité élevée, moyenne ou faible (classes de structure I, II et III selon la classification de Cramer) et organophosphates. En sont exclus les métaux non essentiels
 et les composés contenant des métaux, les dioxines et les substances analogues,
 les stéroïdes et les protéines.
-Les échantillons sur installations domestiques doivent être prélevés après avoir fait
-couler un volume de 500 ml.
+Les échantillons provenant d’installations domestiques doivent être prélevés après
+avoir fait couler un volume de 500 ml.
 Cyanure total sous toutes ses formes, calculé en cyanure.
 Voir aussi «Hydrocarbures halogénés, volatils».
 Voir aussi «Hydrocarbures halogénés, volatils».
@@ -699,7 +729,7 @@ ETBE + MTBE:
 µg/l
 
 Fer
-Fluorures
+Fluorure
 Hydrocarbures aromatiques polycycliques
 
 0,2
@@ -714,7 +744,7 @@ Somme de 2-méthoxy-2-méthylpropane et 2-éthoxy-2-méthylpropane. Applicable
 dans le réseau de distribution (sauf dans les maisons).
 Total
 
-Hydrocarbures halogénés, volatils: Somme de
+Hydrocarbures halogénés, volatils: somme de
 toutes les substances halogénées dont la structure
 fondamentale comporte entre un et trois atomes
 de carbone et aucun autre groupe fonctionnel
@@ -740,23 +770,20 @@ Nickel
 µg/l
 µg/l
 
-Nitrates
-Nitrites
-Nitrites
+Nitrate
+Nitrite
 Ozone
 Perfluorohexanesulfonate (PFHxS)
 Perfluorooctanesulfonate (PFOS)
 Perfluorooctanoate (PFOA)
 
 40
-0,5
 0,1
 50
 0,3
 0,3
 0,5
 
-mg/l
 mg/l
 mg/l
 µg/l
@@ -768,14 +795,13 @@ mg/l
 
 Somme de benzo[b]fluoranthène, benzo[k]fluoranthène, benzo[ghi]perylène,
 indéno[1,2,3-cd]pyrène.
+provenant de la contamination de l’environnement
 
 Détermination avec une méthode similaire à la méthode ISO 9377-2, mais avec
 une limite de quantification plus basse.
 Manganèse
-Les échantillons sur installations domestiques doivent être prélevés après avoir fait
-couler un volume de 500 ml.
-
-Après le traitement
+Les échantillons provenant d’installations domestiques doivent être prélevés après
+avoir fait couler un volume de 500 ml.
 
 817.022.11
 
@@ -814,7 +840,7 @@ mg/l
 Par «pesticides», on entend les substances actives définies à l’art. 2, al. 1, let. a de
 l’ordonnance du DFI du 16 décembre 2016 sur les limites maximales applicables
 aux résidus de pesticides présents dans ou sur les produits d’origine végétale ou
-animale (OPOVA)9, ainsi que les métabolites pertinents pour l’eau potable.
+animale (OPOVA)11, ainsi que les métabolites pertinents pour l’eau potable.
 La valeur maximale s’applique à chaque pesticide particulier. En ce qui concerne
 l’aldrine, la dieldrine, l’heptachlore et l’heptachlorépoxyde, la valeur maximale est
 de 0,030 μg/l.
@@ -822,43 +848,58 @@ Par «pesticides», on entend les substances actives définies à l’art. 2, al
 OPOVA, ainsi que les métabolites pertinents pour l’eau potable.
 Par la somme des pesticides, on entend la somme de tous les pesticides particuliers
 détectés et quantifiés dans le cadre de la procédure de contrôle.
-Uniquement pour l’eau chaude, calculée en phosphore.
-Les échantillons sur installations domestiques doivent être prélevés après avoir fait
-couler un volume de 500 ml.
+Ajouté uniquement pour l’eau chaude, calculée en phosphore.
+Les échantillons provenant d’installations domestiques doivent être prélevés après
+avoir fait couler un volume de 500 ml.
 
 Sélénium
 Silicate
-Silicate
+Sodium
+Substances figurant à l’annexe 2 de l’ordonnance
+du 16 décembre 2016 sur les matériaux et objets12
 
 10
 5
-10
+200
+LMS/20
 
 µg/l
 mg/l
 mg/l
-
-Sodium
-
-200
-
 mg/l
 
-9
+Tétra- et trichloroéthylène
+Tétrachlorométhane
+
+10
+2
+
+µg/l
+µg/l
+
+11
+12
 
 12
 
 RS 817.021.23
+RS 817.023.21
 
-Ajoutés; calculé en silicium.
-Ajoutés, pendant 3 mois au maximum, pour la formation d’une couche protectrice;
 calculé en silicium.
+Les valeurs limites de migration (LMS) de ces substances ne doivent pas dépasser
+les valeurs figurant à l’annexe 2 de l’ordonnance du DFI sur les matériaux et
+objets divisées par 20 (LMSeau = LMSdenrées alimentaires/20), et en aucun cas la
+valeur de 0,5 mg/l exprimée en carbone organique total (v. annexe 3, Carbone
+organique total). Cette valeur (0,5 mg/l) s’applique également aux substances pour
+lesquelles aucune valeur limite de migration n’est prévue à l’annexe 2 de
+l’ordonnance sur les matériaux et objets.
+Somme des concentrations de paramètres spécifiés
 
 Eau potable et eau des installations de baignade et de douche accessibles au public. O du DFI
 
-Paramètres
-
 817.022.11
+
+Paramètres
 
 Valeurs
 maximales
@@ -867,35 +908,15 @@ Unités
 
 Remarques
 
-Substances figurant à l’annexe 2 de l’ordonnance du LMS/20
-DFI du 16 décembre 2016 sur les objets et matériaux10
-
-mg/l
-
-Sulfate
-Tétra- et trichloroéthylène
-Tétrachlorométhane
 Trihalométhanes (somme) THM
 
-250
-10
-2
 50
 
-mg/l
-µg/l
-µg/l
 µg/l
 
-Les valeurs limites de migration (LMS) de ces substances ne doivent pas dépasser
-les valeurs figurant à l’annexe 2 de l’ordonnance du DFI sur les objets et
-matériaux divisées par 20 (LMSeau = LMSdenrées alimentaires/20), et en aucun cas la
-valeur de 0,5 mg/l exprimée en carbone organique total (v. annexe 3, Carbone
-organique total). Cette valeur (0,5 mg/l) s’applique également aux substances pour
-lesquelles aucune valeur limite de migration n’est prévue à l’annexe 2 de
-l’ordonnance sur les objets et matériaux.
-La valeur maximale ne s’applique pas aux eaux agressives.
-Somme des concentrations de paramètres spécifiés
+Somme du chloroforme, du bromoforme, du dibromochlorométhane et du bromodichlorométhane. Une analyse de l’eau potable dans le réseau de distribution n’est
+pas nécessaire si la concentration en THM ne dépasse pas 10 µg/l au terme du
+traitement.
 
 Uranium
 Zinc
@@ -906,21 +927,13 @@ Zinc
 µg/l
 mg/l
 
-10
-
 13
-
-RS 817.023.21
-
-Somme du chloroforme, du bromoforme, du dibromochlorométhane et du bromodichlorométhane. Une analyse de l’eau potable dans le réseau de distribution n’est
-pas nécessaire si la concentration en THM ne dépasse pas 10 μg/l au terme de la
-régénération.
 
 817.022.11
 
 Denrées alimentaires et objets usuels
 
-Annexe 3
+Annexe 313
 (art. 3, al. 2)
 
 Autres exigences relatives à l’eau potable
@@ -935,98 +948,69 @@ Notes
 1 Exigences spécifiques
 Carbone organique total (COT)
 
-1
+≤1
 
 mg/l
 
-Conductivité
-Oxydabilité
-pH
-
-800
-5,0
-6,8–8,2
-
-µS cm-1 bei 25 °C
-mg/l O2
-unités pH
-
-Aucun changement anormal. L’augmentation de la concentration peut
-atteindre 0,5 mg C/l au maximum pour l’entrée du bâtiment.
-Cette valeur ne s’applique pas aux eaux agressives.
-
-Sulfure
 Turbidité
 
-Non décelable organoleptiquement
-1,0
+≤1
 
 NTU
 
+Aucun changement anormal. L’augmentation de la concentration peut
+atteindre 0,5 mg C/l au maximum par rapport à l’entrée du bâtiment.
+Dans le réseau de distribution
+
 2 Radioactivité
+
+La surveillance du radon, du tritium ou de la valeur indicative de la dose
+globale (DI) n’est pas nécessaire si, par une surveillance représentative ou
+des informations fiables, il peut être démontré que ces valeurs pour le radon,
+le tritium ou la DI ne sont pas dépassées.
+
 Radon
 Tritium
 
-100
-100
+≤100
+≤100
 
 Bq/l
 Bq/l
 
-14
+Valeur indicative de la dose globale (DI)
 
-Cette valeur ne s’applique pas aux eaux agressives.
-Pour les eaux mises en bouteilles ou en conteneurs qui sont naturellement
-riches ou enrichies artificiellement avec du dioxyde de carbone, la valeur
-minimale peut être abaissée à 4,5 unités pH.
-
-Dans le réseau de distribution
-
-Des niveaux élevés de tritium peuvent indiquer la présence d’autres radionucléides artificiels. Si la concentration de tritium est supérieure à sa valeur
-paramétrique, une analyse de la présence d’autres radionucléides artificiels est
-nécessaire.
-
-Eau potable et eau des installations de baignade et de douche accessibles au public. O du DFI
-
-817.022.11
-
-Paramètres
-
-Valeurs indicatives
-
-Unités
-
-Notes
-
-Valeur indicative de la dose
-globale (DI)
-
-0,10
+≤0,1
 
 mSv/an
 
-À l’exclusion du tritium, du potassium-40, du radon et des produits résultant
-de la désintégration du radon.
-Le contrôle de l’eau potable en vue de déterminer la dose indicative (DI) est
-nécessaire lorsqu’une source de radioactivité artificielle ou naturelle élevée est
-présente et qu’il ne peut être démontré, sur la base d’autres programmes de
-surveillance représentatifs ou d’autres analyses, que le niveau de la DI est
-inférieur à la valeur paramétrique fixée (radon et tritium).
+13
 
-15
+14
+
+Des niveaux élevés de tritium peuvent indiquer la présence d’autres radionucléides artificiels. Si la concentration de tritium est supérieure à sa valeur
+indicative, une analyse de la présence d’autres radionucléides artificiels est
+nécessaire.
+Dose efficace engagée (pour une année d’ingestion) résultant de tous les
+radionucléides naturels et artificiels dont la présence a été détectée dans l’eau
+potable à l’exclusion du tritium, du potassium-40, du radon et des descendants
+du radon à vie courte.
+
+Nouvelle teneur selon le ch. I al. 2 de l’O du DEFR du 12 mars 2018, en vigueur depuis le 1er mai 2018 (RO 2018 1325).
 
 817.022.11
 
-Denrées alimentaires et objets usuels
+Eau potable et eau des installations de baignade et
+de douche accessibles au public.O du DFI
 
-Annexe 4
+Annexe 414
 (art. 4, al. 4)
 
-Liste des procédés et des produits reconnus pour la régénération
+Liste des procédés et des produits reconnus pour le traitement
 de l’eau potable et la protection des installations d’eau potable
 1
 
-Liste des procédés liés à la régénération de l’eau potable
+Liste des procédés liés au traitement de l’eau potable
 
 Procédés
 
@@ -1046,17 +1030,12 @@ rendue plus dure ou une eau dure
 peut être adoucie en éliminant
 partiellement les composants
 responsables de la dureté
-Correction de l’équilibre acide
-carbonique – calcaire, pour éviter
-la corrosion ou le dépôt calcaire
+Correction de l’équilibre calcocarbonique, pour éviter la corrosion ou le dépôt calcaire
 Élimination de fer par oxydation
 et précipitation de fer et de
 manganèse dissous
 Élimination des fluorures
 Élimination de l’ozone
-Précipitation de l’arsenat
-Élimination des résidus
-de désinfection au chlore
 Élimination d’ions ou de cations
 
 Eau en citerne ou en autres
@@ -1070,36 +1049,37 @@ Déferrisation et
 démanganisation
 Défluorisation
 Désozonisation
+Échangeur d’ions
 Élimination de l’arsenic
 Élimination du chlore
 Échangeur d’ions
 Filtration
 
 Floculation
-Oxydation
 
-Prévention du calcaire
+14
 
-16
-
+Précipitation de l’arsenat
+Élimination des résidus
+de désinfection au chlore
+Élimination d’ions ou de cations
 Élimination de particules
 insolubles par tamisage
 mécanique ou électrophysique
 ayant pour but de clarifier et
 d’éliminer les microorganismes
-Déchargement électrique des
-particules, afin de pouvoir les
-filtrer ou les précipiter
-Oxydation de matière soluble
-organique et inorganique par des
-moyens d’oxydation et de désinfection
-Éviter les dépôts de calcaire
+Neutralisation des charges électrique superficielles des particules,
+afin de pouvoir les filtrer ou les
+précipiter
 
-Désacidification, décarbonisation, décarbonisation rapide,
+Désacidification, décarbonatation, décarbonatation rapide,
 détartrage, réduction partielle de
 la dureté
 Désacidification
 
+Élimination partielle du tartre,
+décarbonatation, élimination des
+nitrates
 Déchloration
 Élimination partielle du tartre,
 décarbonisation, élimination des
@@ -1109,16 +1089,36 @@ membranaire, microfiltration,
 ultrafiltration, nanofiltration,
 osmose inverse
 
-Déferrisation et démanganisation
-Prévention de la formation
-de tartre
+Mise à jour selon le ch. I al. 1 de l’O du DEFR du 12 mars 2018, en vigueur depuis le
+1er mai 2018 (RO 2018 1325).
+
+15
 
 817.022.11
 
-Eau potable et eau des installations de baignade et
-de douche accessibles au public.O du DFI
+Denrées alimentaires et objets usuels
+
+Procédés
+
+Descriptions et buts
+
+Remarques et exemples
+
+Oxydation
+
+Oxydation de matière soluble
+organique et inorganique par des
+moyens d’oxydation et de désinfection
+Éviter les dépôts de calcaire
+
+Déferrisation et démanganisation
+
+Prévention du calcaire
 
 2
+
+Prévention de la formation
+de tartre
 
 Liste des procédés de désinfection de l’eau potable
 
@@ -1143,7 +1143,7 @@ Ozonation
 
 Production d’ozone in situ à
 partir de l’air ou d’oxygène au
-moyen d’un champ électrique
+moyen de décharges électriques
 Production chimique et électrochimique de dioxyde de chlore
 in situ à partir d’une solution
 de chlorite
@@ -1182,44 +1182,54 @@ Prévention du calcaire
 Protection anticorrosion
 (chimique)
 Protection anticorrosion
-(anode électrochimique)
+(anode sacrificielle)
 
 Prévention de l’oxydation
 des armatures en fer
-Une électrode non précieuse
+Une électrode sacrificielle
 empêche le déroulement
 d’une réaction anodique avec
 des parties métalliques.
-Les armatures en fer sont
-utilisées comme cathode pour
-éviter une oxydation.
-Décomposition normale de l’eau.
-Utilisation d’une autre source
-cathodique. La soude caustique
-formée dissous lentement la
-cathode.
 
 Prévention de la formation
 de tartre
 Formation d’un film protecteur
 
-Protection anticorrosion (cathode électrochimique)
+16
 
-Avec ou sans apport de courant
+Avec ou sans apport de courant.
 L’hydrogène formé doit rendre
 l’eau plus dure.
-L’hydrogène formé doit rendre
-l’eau plus dure.
-
-17
 
 817.022.11
 
+Eau potable et eau des installations de baignade et
+de douche accessibles au public.O du DFI
+
+Procédés
+
+Descriptions et buts
+
+Remarques et exemples
+
+Protection anticorrosion
+(protection cathodique
+par courant imposé)
+
+Les armatures en fer sont utilisées comme cathode pour éviter
+une oxydation. Décomposition
+normale de l’eau.
+Utilisation d’une source de courant externe. La réduction de
+l’eau à la cathode augmente
+localement le pH et précipite
+le carbonate de calcium
+
+L’hydrogène formé doit rendre
+l’eau plus dure.
+
 4
 
-Denrées alimentaires et objets usuels
-
-Liste des produits pour la régénération de l’eau potable
+Liste des produits pour le traitement de l’eau potable
 
 Substances
 
@@ -1235,13 +1245,13 @@ Correction du pH, régénération
 d’échangeurs d’ions
 Prévention du blocage de membranes
 
-acide phosphonique
+Acide phosphonique
+Acides polycarboxyliques
 Acide sulfurique
 
+Prévention du blocage de membranes
 Correction du pH, régénération
 d’échangeurs d’ions
-Prévention du blocage de membranes
-Acides polycarboniques
 Aluminate de sodium
 Floculation
 Alumine active revêtue de fer
@@ -1281,26 +1291,6 @@ Chlorure de calcium
 Correction de la dureté
 Chlorure de magnésium
 Correction de la dureté
-Chlorure de sodium
-Production de dioxyde de chlore,
-régénération d’échangeurs d’ions
-Chlorure ferrique
-Floculation
-Chlorure ferrique d’aluminium
-Floculation, précipitation
-Élimination de l’uranium
-Copolymère acrylique modifié
-par une amine tertiaire
-Élimination de l’uranium
-Copolymère de styrène-divinylbenzène avec des groupes
-trialkylammonium
-Élimination du nickel
-Copolymère de styrène-divinylbenzène avec groupes acide
-iminodiacétique
-Dioxyde de carbone
-Correction du pH, correction de la dureté
-
-18
 
 No CAS
 
@@ -1308,8 +1298,8 @@ No CAS
 7647-01-0
 6419-19-8,
 …
-7664-93-9
 9003-01-4
+7664-93-9
 11138-49-1
 7446-09-5
 
@@ -1327,16 +1317,12 @@ No CAS
 1327-41-9
 10043-52-4
 7786-30-3
-7647-14-5
-7705-08-0
 
-135620-93-8
-124-38-9
-
-Eau potable et eau des installations de baignade et
-de douche accessibles au public.O du DFI
+17
 
 817.022.11
+
+Denrées alimentaires et objets usuels
 
 Substances
 
@@ -1344,13 +1330,61 @@ Fonctions principales
 
 No CAS
 
+Chlorure de sodium
+
+Production de dioxyde de chlore,
+régénération d’échangeurs d’ions
+Floculation
+Floculation, précipitation
+Élimination de l’uranium
+
+7647-14-5
+
+Chlorure ferrique
+Chlorure ferrique d’aluminium
+Copolymère acrylique modifié
+par une amine tertiaire
+Copolymère de styrène-divinylbenzène avec des groupes
+trialkylammonium
+Copolymère de styrène-divinylbenzène avec groupes acide
+iminodiacétique
+Dioxyde de carbone
 Dioxyde de carbone
 Dioxyde de manganèse
 Dioxyde de manganèse,
 calcaire enrobé
 Disulfite de sodium
 Dolomite
+Eau oxygénée
+Éthanol
+Granate
+Hélium
+Hydroanthracite
+Hydroanthracite
+Hydrogène
+Hydrogénocarbonate de sodium
+Hydrogénosulfate de sodium
+Hydrogénosulfite de sodium
+Hydroxycarbonate de magnésium
+Hydroxychloruresulfate-silicate
+d’aluminium
+Hydroxyde de calcium
+Hydroxydes de fer
+Hydroxydes de magnésium
+Hydroxydes de sodium
+Oxyde d’aluminium, activé,
+en granulés
 
+18
+
+7705-08-0
+
+Élimination de l’uranium
+Élimination du nickel
+
+135620-93-8
+
+Correction du pH, correction de la dureté
 Correction du pH, correction de la dureté
 Démanganisation
 Déferrisation, démanganisation et
@@ -1365,6 +1399,9 @@ Filtration, élimination de particules,
 décarbonisation rapide
 Recherche de fuites dans le système
 de conduites
+Filtration, élimination de particules
+Élimination de particules, élimination
+du chlore et de l’ozone
 Élimination des nitrates
 Correction du pH
 Correction du pH, régénération
@@ -1374,38 +1411,8 @@ Correction du pH, correction de la dureté
 Floculation, précipitation
 
 124-38-9
+124-38-9
 1313-13-9
-
-Eau oxygénée
-Éthanol
-Granate
-Hélium
-Hydrogène
-Hydrogénocarbonate de sodium
-Hydrogénosulfate de sodium
-Hydrogénosulfite de sodium
-Hydroxycarbonate de magnésium
-Hydroxychloruresulfate-silicate
-d’aluminium
-Hydroxyde de calcium
-Hydroxydes de fer
-Hydroxydes de magnésium
-Hydroxydes de sodium
-Oxyde d’aluminium, activé,
-en granulés
-Oxyde de calcium
-Oxydes d’aluminium
-Oxydes de magnésium
-Oxygène
-Oxygène (ou air)
-Perlite
-Permanganate de potassium
-Permanganate de sodium
-Peroxodisulfate de sodium
-Peroxymonosulfate de potassium
-(monopersulfate de potassium)
-Pierre ponce
-Pierre ponce
 
 Correction du pH, correction de la dureté
 Adsorption, élimination de l’arsenic
@@ -1415,6 +1422,48 @@ d’échangeurs d’ions
 Adsorption, échange d’ions, élimination
 de particules
 Fluorure ou arsenic
+
+7681-57-4
+83897-84-1
+7722-84-1
+64-17-5
+
+7440-59-7
+68525-80-4
+
+1333-74-0
+144-55-8
+7681-38-1
+7631-90-5
+39409-82-0
+
+1305-62-0
+20344-49-4
+1309-42-8
+1310-73-2
+1344-28-1
+
+Eau potable et eau des installations de baignade et
+de douche accessibles au public.O du DFI
+
+817.022.11
+
+Substances
+
+Fonctions principales
+
+No CAS
+
+Oxyde de calcium
+Oxydes d’aluminium
+Oxydes de magnésium
+Oxygène
+Oxygène (ou air)
+Perlite
+Permanganate de potassium
+Permanganate de sodium
+Peroxodisulfate de sodium
+
 Correction de la dureté
 Élimination de fluorures
 Correction du pH, correction de la dureté
@@ -1429,24 +1478,11 @@ Oxydation, production de dioxyde
 de chlore
 Élimination de particules
 Filtration, élimination de particules
+Floculation
+Filtration
+Filtration
+Floculation
 
-7681-57-4
-83897-84-1
-7722-84-1
-64-17-5
-
-7440-59-7
-1333-74-0
-144-55-8
-7681-38-1
-7631-90-5
-39409-82-0
-
-1305-62-0
-20344-49-4
-1309-42-8
-1310-73-2
-1344-28-1
 1305-78-8
 1344-28-1
 1309-48-4
@@ -1456,22 +1492,17 @@ Filtration, élimination de particules
 7722-64-7
 10101-50-5
 7775-27-1
-70693-62-8
 
-1332-09-8
+Floculation, précipitation
 
-19
+1327-41-9,
+…
+131148-05-5
 
-817.022.11
-
-Denrées alimentaires et objets usuels
-
-Substances
-
-Fonctions principales
-
-No CAS
-
+Peroxymonosulfate de potassium
+(monopersulfate de potassium)
+Pierre ponce
+Pierre ponce
 Polyacrylamide
 Polyamide (PA)
 Polyéthersulfone (PES)
@@ -1490,20 +1521,27 @@ Produits organiques,
 traités thermiquement
 Sable quartzeux
 (oxyde de silicium)
+Sable vert de manganèse
+(zéolithe de manganèse, sable
+ferrugineux, sable vert)
+Silicate d’aluminium, activé,
+en granulés
+Silicate de sodium
+Silicates d’aluminium, expansés
+(argile expansée)
+Silicates d’aluminium, naturels,
+non expansés
+Sulfate d’aluminium
+Sulfate de calcium
 
-Floculation
-Filtration
-Filtration
-Floculation
+Floculation, précipitation
 
+70693-62-8
+
+1332-09-8
 9003-05-8
 
-Floculation, précipitation
-Floculation, précipitation
-
-1327-41-9,
-…
-131148-05-5
+94894-80-1
 
 Filtration
 Filtration
@@ -1515,30 +1553,35 @@ Filtration
 
 14808-60-7
 Filtration, élimination de particules,
-sédimentation, déferrisation et
-démanganisation, décarbonisation rapide
+sédimentation, déferrisation et démanganisation, décarbonatation rapide
 Déferrisation, démanganisation et élimination
 de l’hydrogène sulfuré
-
-Sable vert de manganèse
-(zéolithe de manganèse, sable
-ferrugineux, sable vert)
 Adsorption, échange d’ions, élimination
-Silicate d’aluminium, activé,
 de fluorures
-en granulés
-Silicate de sodium
 Prévention de la corrosion
-Silicates d’aluminium, expansés
 Filtration, élimination de particules
-(argile expansée)
-Silicates d’aluminium, naturels,
+
+1335-30-4
+1344-09-8
+1335-30-4
+
 Élimination de particules
-non expansés
-Sulfate d’aluminium
 Floculation, précipitation
-Sulfate de calcium
 Correction de la dureté
+
+10043-01-3
+7778-18-9
+
+19
+
+817.022.11
+
+Substances
+
+Denrées alimentaires et objets usuels
+
+Fonctions principales
+
 Sulfate de fer II
 Floculation
 Sulfate de fer III
@@ -1554,36 +1597,20 @@ Terre d’infusoire
 Filtration
 Thiosulfate (de sodium)
 Réduction
-Thiosulfate de sodium
-Réduction
 Zéolithe de manganèse (Glauconie) Démanganisation
 
-20
+5
 
-94894-80-1
-
-1335-30-4
-1344-09-8
-1335-30-4
-
-10043-01-3
-7778-18-9
 7720-78-7
 10028-22-5
 39290-78-3
 
 7757-83-7
 61790-53-2
-7772-98-7
 90387-66-9
 
-Eau potable et eau des installations de baignade et
-de douche accessibles au public.O du DFI
-
-5
-
-Liste des substances utilisées pour la désinfection de l’eau
-potable
+Liste des substances utilisées pour la désinfection de
+l’eau potable
 
 Substances
 
@@ -1608,11 +1635,11 @@ Désinfection
 Hypochlorite de sodium
 Ozone in situ, produit par
 Désinfection, oxydation
-un champ électrique
+décharges électriques
 
 6
 
-817.022.11
+No CAS
 
 No CAS
 
@@ -1629,37 +1656,62 @@ d’eau potable
 
 Substances
 
-Acide phosphorique
-
 Fonctions principales
+
+No CAS
+
+Acide phosphorique
 
 Protection anticorrosion (seulement pour
 l’eau chaude)
-Aluminium
 Protection anticorrosion, anodique et
 cathodique
-Argent colloïdal et argent
-Alimentation en situation de crise, prévenanodique
-tion des contaminations microbiologiques,
+Alimentation en situation de crise, prévention des contaminations microbiologiques,
 protection contre les germes limitée aux
 appareils, sans le réseau de distribution
-Argent, chlorure d’argent
 Conservation de l’eau stockée dans les
 installations servant à la distribution d’eau,
 uniquement en cas de consommation non
 systématique et à titre exceptionnel
+
+7664-38-2
+
+Aluminium
+Argent colloïdal et argent
+anodique
+Argent, chlorure d’argent
+
+20
+
+7429-90-5
+7440-22-4
+
+7440-22-4
+
+Eau potable et eau des installations de baignade et
+de douche accessibles au public.O du DFI
+
+817.022.11
+
+Substances
+
+No CAS
+
 Carbonate d’argent
+
+Fonctions principales
+
 Alimentation en situation de crise, prévention des contaminations microbiologiques,
 protection contre les germes limitée aux
 appareils, sans le réseau de distribution
-Dihydrogénodiphosphate
 Protection anticorrosion (seulement pour
+Dihydrogénodiphosphate
+l’eau chaude)
 de sodium
-l’eau chaude)
-Protection anticorrosion (seulement pour
 Dihydrogénodiphosphate
-l’eau chaude)
+Protection anticorrosion (seulement pour
 disodique
+l’eau chaude)
 Dihydrogénophosphate de
 Protection anticorrosion (seulement pour
 calcium
@@ -1670,14 +1722,57 @@ l’eau chaude)
 de potassium
 Dihydrogénophosphate de sodium Protection anticorrosion (seulement pour
 l’eau chaude)
-
-No CAS
-
-7664-38-2
-7429-90-5
-7440-22-4
-
-7440-22-4
+Protection anticorrosion (seulement pour
+Dihydrogénophosphate monopotassique (orthophosphate de
+l’eau chaude)
+potassium)
+Protection anticorrosion (seulement pour
+Dihydrogénophosphate monol’eau chaude)
+sodique (orthophosphate de
+sodium)
+Diphosphate de potassium
+Protection anticorrosion (seulement pour
+l’eau chaude)
+Diphosphate de sodium
+Protection anticorrosion (seulement pour
+l’eau chaude)
+Diphosphate de tétrapotassium
+Protection anticorrosion (seulement pour
+l’eau chaude)
+Diphosphate tétrasodique
+Protection anticorrosion (seulement pour
+l’eau chaude)
+Hexamétaphosphate de sodium
+Protection anticalcaire (seulement pour
+l’eau chaude)
+Hydrogénophosphate de
+Protection anticorrosion (seulement pour
+potassium
+l’eau chaude)
+Hydrogénophosphate de sodium
+Protection anticorrosion (seulement pour
+l’eau chaude)
+Hydroxyde d’aluminium
+Protection anticorrosion
+Protection anticorrosion, cathodique
+Magnésium
+Métaphosphate de sodium
+Protection anticalcaire (seulement pour
+l’eau chaude)
+Métasilicate de sodium
+Protection anticorrosion
+Monohydrogénophosphate
+Protection anticorrosion (seulement pour
+dipotassique
+l’eau chaude)
+Protection anticorrosion (seulement pour
+Monohydrogénophosphate
+l’eau chaude)
+dipotassique
+Protection anticorrosion (seulement pour
+Monohydrogénophosphate
+l’eau chaude)
+disodique
 
 534-16-7
 
@@ -1686,110 +1781,9 @@ No CAS
 7758-23-8
 7778-77-0
 7558-80-7
-
-21
-
-817.022.11
-
-Denrées alimentaires et objets usuels
-
-Substances
-
-Fonctions principales
-
-No CAS
-
-Dihydrogénophosphate monopotassique (orthophosphate de
-potassium)
-Dihydrogénophosphate monosodique (orthophosphate de
-sodium)
-Diphosphate de potassium
-
-Protection anticorrosion (seulement pour
-l’eau chaude)
-
 7778-77-0
-
-Protection anticorrosion (seulement pour
-l’eau chaude)
-
 7558-80-7
-
-Protection anticorrosion (seulement pour
-l’eau chaude)
-Protection anticorrosion (seulement pour
-l’eau chaude)
-Protection anticorrosion (seulement pour
-l’eau chaude)
-Protection anticorrosion (seulement pour
-l’eau chaude)
-Protection anticalcaire (seulement pour
-l’eau chaude)
-Protection anticorrosion (seulement pour
-l’eau chaude)
-Protection anticorrosion (seulement pour
-l’eau chaude)
-Protection anticorrosion
-Protection anticorrosion, cathodique
-Protection anticalcaire (seulement pour
-l’eau chaude)
-Protection anticorrosion
-Protection anticorrosion (seulement pour
-l’eau chaude)
-Protection anticorrosion (seulement pour
-l’eau chaude)
-Protection anticorrosion (seulement pour
-l’eau chaude)
-Alimentation en situation de crise, prévention des contaminations microbiologiques,
-protection contre les germes limitée aux
-appareils, sans le réseau de distribution
-Protection anticorrosion (seulement pour
-l’eau chaude)
-Protection anticorrosion (seulement pour
-l’eau chaude)
-Protection anticorrosion (seulement pour
-l’eau chaude)
-Protection anticorrosion (seulement pour
-l’eau chaude)
-Protection anticorrosion (seulement pour
-l’eau chaude)
-Protection anticalcaire (seulement pour
-l’eau chaude)
-Protection anticorrosion (seulement pour
-l’eau chaude)
-
 7320-34-5
-
-Diphosphate de sodium
-Diphosphate de tétrapotassium
-Diphosphate tétrasodique
-Hexamétaphosphate de sodium
-Hydrogénophosphate de
-potassium
-Hydrogénophosphate de sodium
-Hydroxyde d’aluminium
-Magnésium
-Métaphosphate de sodium
-Métasilicate de sodium
-Monohydrogénophosphate
-dipotassique
-Monohydrogénophosphate
-dipotassique
-Monohydrogénophosphate
-disodique
-Nitrate d’argent
-
-Phosphate de potassium
-Phosphate de sodium
-Phosphate monocalcique
-Phosphate tripotassique
-Phosphate trisodique
-Polyphosphate de calcium et
-sodium
-Polyphosphate de sodium
-
-22
-
 7722-88-5
 7320-34-5
 7722-88-5
@@ -1803,20 +1797,12 @@ Polyphosphate de sodium
 7758-11-4
 
 7558-79-4
-7761-88-8
 
-7778-53-2
-7601-54-9
-7758-23-8
-7778-53-2
-7601-54-9
-65997-17-3
-68915-31-1
-
-Eau potable et eau des installations de baignade et
-de douche accessibles au public.O du DFI
+21
 
 817.022.11
+
+Denrées alimentaires et objets usuels
 
 Substances
 
@@ -1824,8 +1810,25 @@ Fonctions principales
 
 No CAS
 
-Sulfate d’argent
+Nitrate d’argent
 
+Alimentation en situation de crise, prévention des contaminations microbiologiques,
+protection contre les germes limitée aux
+appareils, sans le réseau de distribution
+Protection anticorrosion (seulement pour
+l’eau chaude)
+Protection anticorrosion (seulement pour
+l’eau chaude)
+Protection anticorrosion (seulement pour
+l’eau chaude)
+Protection anticorrosion (seulement pour
+l’eau chaude)
+Protection anticorrosion (seulement pour
+l’eau chaude)
+Protection anticalcaire (seulement pour
+l’eau chaude)
+Protection anticorrosion (seulement pour
+l’eau chaude)
 Alimentation en situation de crise, prévention des contaminations microbiologiques,
 protection contre les germes limitée aux
 appareils, sans le réseau de distribution
@@ -1835,23 +1838,43 @@ Protection anticalcaire (seulement pour
 l’eau chaude)
 Protection anticorrosion
 
-10294-26-5
+7761-88-8
+
+Phosphate de potassium
+Phosphate de sodium
+Phosphate monocalcique
+Phosphate tripotassique
+Phosphate trisodique
+Polyphosphate de calcium et
+sodium
+Polyphosphate de sodium
+Sulfate d’argent
 
 Tripolyphosphate de potassium
 Tripolyphosphate de sodium
 Trisilicate de sodium
 
+22
+
+7778-53-2
+7601-54-9
+7758-23-8
+7778-53-2
+7601-54-9
+65997-17-3
+68915-31-1
+10294-26-5
+
 13845-36-8
 13573-18-7
 1344-09-8
 
-23
-
 817.022.11
 
-Denrées alimentaires et objets usuels
+Eau potable et eau des installations de baignade et
+de douche accessibles au public.O du DFI
 
-Annexe 5
+Annexe 515
 (art. 9)
 
 Exigences microbiologiques relatives à l’eau des installations
@@ -1860,16 +1883,35 @@ Ch. Catégorie
 
 Critères d’examen
 
+Valeurs maximales
+
+Méthode de référence analytique
+
 1
+
+Germes aérobies
+mésophiles
+
+1000 UFC/ml
+
+Escherichia coli (E. coli)
+Pseudomonas aeruginosa
+
+nd/100 ml
+nd/100 ml
+
+EN/ISO 6222
+Température
+d’incubation:
+30 °C
+Durée
+d’incubation:
+72 heures
+EN/ISO 9308-1
+EN/ISO 16266
 
 Eau dans les bains
 accessibles au public
-
-Germes aérobies mésophiles 1000 UFC/ml
-Escherichia coli (E. coli)
-nd/100 ml
-Pseudomonas aeruginosa
-nd/100 ml
 
 2
 
@@ -1920,20 +1962,16 @@ Legionella spp.
 
 EN/ISO 11731
 
-24
+15
 
-Valeurs maximales
+Nouvelle teneur selon le ch. I al. 2 de l’O du DEFR du 12 mars 2018, en vigueur depuis le
+1er mai 2018 (RO 2018 1325).
 
-Méthode de référence analytique
-
-EN/ISO 6222
-EN/ISO 9308-1
-EN/ISO 16266
+23
 
 817.022.11
 
-Eau potable et eau des installations de baignade et
-de douche accessibles au public.O du DFI
+Denrées alimentaires et objets usuels
 
 Annexe 6
 (art. 11)
@@ -1951,6 +1989,8 @@ Ch. Catégorie
 4
 
 5
+
+24
 
 Critères d’examen
 
@@ -2009,11 +2049,10 @@ Visibilité/limpidité
 Eau dans les installations de douche
 Les substances désinfectantes selon l’annexe 4, ch. 4, et les valeurs maximales correspondantes selon l’annexe 2 s’appliquent.
 
-25
+Eau potable et eau des installations de baignade et
+de douche accessibles au public.O du DFI
 
 817.022.11
-
-Denrées alimentaires et objets usuels
 
 Annexe 7
 (art. 12)
@@ -2055,7 +2094,7 @@ Trihalométhanes (THM, en
 équivalents chloroformes)
 
 0,2 mg/l
-50 μg/l
+50 µg/l
 
 Brome combiné
 Bromures
@@ -2075,8 +2114,6 @@ Piscines couvertes
 
 4
 
-26
-
 Désinfection à base de brome
 Tous les bains
 Tous les bains
@@ -2087,3 +2124,11 @@ Valeurs
 maximales
 
 20 μg/l
+
+25
+
+817.022.11
+
+26
+
+Denrées alimentaires et objets usuels

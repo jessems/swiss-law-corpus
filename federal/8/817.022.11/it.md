@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/153"
 title: "Ordinanza del DFI del 16 dicembre 2016 sull'acqua potabile e sull'acqua per piscine e docce accessibili al pubblico (OPPD)"
 short: "OPPD"
 lang: "it"
-version: "2017-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/153/20170501/it/pdf-a/fedlex-data-admin-ch-eli-cc-2017-153-20170501-it-pdf-a.pdf"
+version: "2018-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/153/20180501/it/pdf-a/fedlex-data-admin-ch-eli-cc-2017-153-20180501-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza del DFI
 sull’acqua potabile e sull’acqua per piscine e docce
 accessibili al pubblico
 (OPPD)
-del 16 dicembre 2016 (Stato 1° maggio 2017)
+del 16 dicembre 2016 (Stato 1° maggio 2018)
 
 Il Dipartimento federale dell’interno (DFI),
 visti gli articoli 10 capoverso 4, 14 capoverso 1, 22, 24, 26 capoverso 3, 27
@@ -361,7 +361,7 @@ La presente ordinanza entra in vigore il 1° maggio 2017.
 
 Acqua potabile ed acqua per piscine e docce accessibili al pubblico. O del DFI
 
-Allegato 1
+Allegato 17
 (art. 3 cpv. 2)
 
 Requisiti microbiologici concernenti l’acqua potabile
@@ -369,31 +369,110 @@ Posizione
 
 Prodotto
 
+Parametri
+
+Valori massimi
+UFC8
+
+Metodo di analisi
+di riferimento
+
+Note
+
 1
 1.1
 
 Acqua potabile
 alla captazione, non trattata
 
-1.2
+Germi aerobi mesofili
+
+100/ml
+
+EN/ISO 6222
+
+Temperatura d’incubazione: 30 °C
+Durata d’incubazione: 72 ore
 
 dopo il trattamento
 
+Escherichia coli
+Enterococchi
+Germi aerobi mesofili
+
+nr9/100 ml
+nr/100 ml
+20/ml
+
+EN/ISO 9308-1
+EN/ISO 7899-2
+EN/ISO 6222
+
+nella rete di distribuzione, trattata o non trattata
+
+Escherichia coli
+Enterococchi
+Germi aerobi mesofili
+Enterococchi
+
+nr/100 ml
+nr/100 ml
+300/ml
+
+EN/ISO 9308-1
+EN/ISO 7899-2
+EN/ISO 6222
+
+Escherichia coli
+Enterococchi
+
+nr/100 ml
+nr/100 ml
+
+EN/ISO 9308-1
+EN/ISO 7899-2
+
+1.2
+
 1.3
 
-nella rete di distribuzione,
-trattata o non trattata
+7
+8
+9
+
+7
+
+Nuovo testo giusta il n. I cpv. 2 dell’O dell’USAV del 12 mar. 2018, in vigore dal 1° mag. 2018 (RU 2018 1325).
+UFC: Unità formanti colonia
+nr: non rilevato
+
+Temperatura d’incubazione: 30 °C
+Durata d’incubazione: 72 ore
+si applica subito dopo la depurazione o il trattamento dell’acqua
+
+Temperatura d’incubazione: 30 °C
+Durata d’incubazione: 72 ore
+
+817.022.11
+
+Derrate alimentari e oggetti d’uso
+
+Posizione
+
+Prodotto
 
 2
 
 Acqua potabile (trattata o non trattata) in recipienti o distributori di acqua (galloni o nella rete di distribuzione)
-nr/100 ml
-EN/ISO 9308-1
 Escherichia coli
 nr/100 ml
+EN/ISO 9308-1
 Enterococchi
+nr/100 ml
+EN/ISO 7899-2
 Pseudomonas aeruginosa
 nr/100 ml
+EN/ISO 16266
 
 3
 
@@ -402,73 +481,31 @@ Escherichia coli
 Enterococchi
 Pseudomonas aeruginosa
 
-7
 8
-
-7
-
-UFC: Unità formanti colonia
-nr: non rilevato
 
 Parametri
 
 Valori massimi
-UFC7
+UFC8
+
+nr/100 ml
+nr/100 ml
+nr/100 ml
 
 Metodo di analisi
 di riferimento
-
-Note
-
-Germi aerobi mesofili
-Escherichia coli
-Enterococchi
-Germi aerobi mesofili
-Escherichia coli
-Enterococchi
-Germi aerobi mesofili
-Escherichia coli
-Enterococchi
-
-100/ml
-nr8/100 ml
-nr/100 ml
-20/ml
-nr/100 ml
-nr/100 ml
-300/ml
-nr/100 ml
-nr/100 ml
-
-EN/ISO 6222
-EN/ISO 9308-1
-EN/ISO 7899-2
-EN/ISO 6222
-EN/ISO 9308-1
-EN/ISO 7899-2
-EN/ISO 6222
-EN/ISO 9308-1
-EN/ISO 7899-2
-
-Temperatura d’incubazione: 30 °C
-
-nr/100 ml
-nr/100 ml
-nr/100 ml
 
 EN/ISO 9308-1
 EN/ISO 7899-2
 EN/ISO 16266
 
-Temperatura d’incubazione: 30 °C
-si applica subito dopo la depurazione o il trattamento dell’acqua
-Temperatura d’incubazione: 30 °C
+Note
 
 817.022.11
 
-Derrate alimentari e oggetti d’uso
+Acqua potabile ed acqua per piscine e docce accessibili al pubblico. O del DFI
 
-Allegato 2
+Allegato 210
 (art. 3 cpv. 2)
 
 Requisiti chimici concernenti l’acqua potabile
@@ -482,7 +519,7 @@ Acrilammide
 
 0,2
 0,2
-0,10
+0,1
 
 mg/l
 mg/l
@@ -523,17 +560,16 @@ mg/l
 
 BTEX
 Cadmio
-Cianuri-
 
 3
 3
-50
 
 µg/l
 µg/l
-µg/l
 
-8
+10
+
+9
 
 Note
 
@@ -547,20 +583,29 @@ V. anche BTEX
 
 Proveniente dal trattamento dell’acqua potabile, senza compromettere la disinfezione.
 Somma di benzene, metilbenzene, etilbenzene e dimetilbenzene.
-Cianuro totale in tutte le sue forme, calcolato in cianuro.
+
+Aggiornato dal n. I cpv. 1 dell’O dell’USAV del 12 mar. 2018, in vigore dal 1° mag. 2018 (RU 2018 1325 1755).
 
 817.022.11
 
-Acqua potabile ed acqua per piscine e docce accessibili al pubblico. O del DFI
+Derrate alimentari e oggetti d’uso
 
 Parametri
 
 Valori massimi Unità
 
+Note
+
+Cianuri
+Cianuro
 Clorato
 
+50
+50
 0,2
 
+µg/l
+µg/l
 mg/l
 
 Clorite
@@ -568,6 +613,18 @@ Clorite
 0,2
 
 mg/l
+
+Clorito
+
+0,2
+
+mg/l
+
+Cianuro totale in tutte le sue forme, calcolato in cianuro.
+Cianuro totale in tutte le sue forme, calcolato in cianuro.
+Proveniente dal trattamento dell’acqua potabile, senza compromettere la disinfezione.
+Proveniente dal trattamento dell’acqua potabile, senza compromettere la disinfezione.
+Proveniente dal trattamento dell’acqua potabile, senza compromettere la disinfezione.
 
 Cloro (libero)
 Cloroetene (cloruro di vinile)
@@ -584,18 +641,6 @@ Clorometilossirano (epicloridrina)
 
 µg/l
 
-Cloruro
-Composto chimico organico di tossicità ignota
-ma dalla struttura chimica nota, con caratteristiche
-strutturali tali da suggerire una potenziale
-genotossicità
-
-250
-0,1
-
-mg/l
-µg/l
-
 Composto chimico organico di tossicità ignota ma
 dalla struttura chimica nota, senza caratteristiche
 strutturali tali da suggerire una potenziale
@@ -605,71 +650,71 @@ genotossicità
 
 µg/l
 
-Cromo
-Cromo (VI)
-Dicloroetano, 1,2Diclorometano
+Composto chimico organico di tossicità ignota
+ma dalla struttura chimica nota, con caratteristiche
+strutturali tali da suggerire una potenziale
+genotossicità
 
-50
-20
-3
-20
+0,1
 
 µg/l
-µg/l
-µg/l
-µg/l
 
-9
+-
 
-Note
+10
 
-Proveniente dal trattamento dell’acqua potabile, senza compromettere la disinfezione.
-Proveniente dal trattamento dell’acqua potabile, senza compromettere la disinfezione.
 Il valore parametrico si riferisce alla concentrazione residua di monomeri
 nell’acqua, calcolata in base alle specifiche della migrazione massima del polimero
 corrispondente a contatto con l’acqua.
 Il valore parametrico si riferisce alla concentrazione residua di monomeri
 nell’acqua, calcolata in base alle specifiche della migrazione massima del polimero
 corrispondente a contatto con l’acqua.
-Il valore massimo non è applicabile alle acque aggressive.
-Applicabile a tutti i composti organici per i quali non sono disponibili dati sulla
-tossicità sufficienti e che sono classificati nella categoria «sostanze con potenziale
-genotossicità». Sono esclusi i composti analoghi alle aflatossine, gli azossicomposti e i composti N-nitrosi.
-Sono esclusi anche i metalli non essenziali e i composti contenenti metalli, le
-diossine e i composti analoghi, gli steroidi e le proteine.
 Applicabile a tutti i composti organici per i quali non sono disponibili dati sulla
 tossicità sufficienti e che sono classificati in una delle seguenti quattro categorie:
 sostanze senza potenziale genotossicità ad alta, media o bassa tossicità (classi
 strutturali Cramer I, II e III) e organofosfati.
 Sono esclusi i metalli non essenziali e i composti contenenti metalli, le diossine e i
 composti analoghi, gli steroidi e le proteine.
-
-V. anche «Idrocarburi alogenati volatili»
-V. anche «Idrocarburi alogenati volatili»
+Applicabile a tutti i composti organici per i quali non sono disponibili dati sulla
+tossicità sufficienti e che sono classificati nella categoria «sostanze con potenziale
+genotossicità». Sono esclusi i composti analoghi alle aflatossine, gli azossicomposti e i composti N-nitrosi.
+Sono esclusi anche i metalli non essenziali e i composti contenenti metalli, le
+diossine e i composti analoghi, gli steroidi e le proteine.
 
 817.022.11
 
-Derrate alimentari e oggetti d’uso
+Acqua potabile ed acqua per piscine e docce accessibili al pubblico. O del DFI
 
 Parametri
 
 Valori massimi Unità
 
-Diossano, 1,4ETBE + MTBE
+Cromo
+Cromo (VI)
+Dicloroetano, 1,2Diclorometano
+Diossano, 1,4Diossido di cloro
+ETBE + MTBE
 
+50
+20
+3
+20
 6
+0,05
 5
 
 µg/l
+µg/l
+µg/l
+µg/l
+µg/l
+mg/l
 µg/l
 
 Ferro
 Fluoruro
 Fosfato
-Idrocarburi alogenati volatili: quantità totale di
-tutte le sostanze alogenate la cui struttura fondamentale è composta da un minimo di uno e un
-massimo di tre atomi di carbonio e nessun altro
-gruppo funzionale
+Idrocarburi alogenati volatili: quantità totale di tutte le sostanze alogenate la cui struttura fondamentale è composta da un minimo di uno e un massimo di tre atomi di carbonio e nessun altro gruppo funzionale
 Idrocarburi aromatici policiclici
 
 0,2
@@ -706,33 +751,25 @@ Nichel
 
 Nitrato
 Nitrito
-Nitrito
-Ozono
-Perfluoroesano sulfonato (PFHxS)
-Perfluoroottanoato (PFOA)
 
 40
-0,5
 0,1
-50
-0,3
-0,5
 
 mg/l
 mg/l
-mg/l
-µg/l
-µg/l
-µg/l
 
-10
+11
 
 Note
+
+V. anche «Idrocarburi alogenati volatili»
+V. anche «Idrocarburi alogenati volatili»
 
 Somma di 2-metossi-2-metilpropano e 2-etossi-2-metilpropano. Applicabile alla
 rete di distribuzione (salvo gli impianti domestici).
 Totale
 Unicamente per l’acqua calda, calcolato in fosforo.
+Provenienti dalla contaminazione dell’ambiente
 
 Somma di benzo[b]fluorantene, benzo[k]fluorantene, benzo[ghi]perilene,
 indeno[1,2,3-cd]pirene
@@ -742,22 +779,29 @@ di quantificazione più basso.
 Dagli impianti domestici i campioni devono essere prelevati dopo aver fatto
 scorrere 500 ml di acqua.
 
-Dopo il trattamento
-
 817.022.11
 
-Acqua potabile ed acqua per piscine e docce accessibili al pubblico. O del DFI
+Derrate alimentari e oggetti d’uso
 
 Parametri
 
 Valori massimi Unità
 
+Ozono
+Perfluoroesano sulfonato (PFHxS)
+Perfluoroottanoato (PFOA)
 Perfluorottano sulfonato (PFOS)
 Pesticidi
 
+50
+0,3
+0,5
 0,3
 0,1
 
+µg/l
+µg/l
+µg/l
 µg/l
 µg/l
 
@@ -792,42 +836,40 @@ mg/l
 mg/l
 
 Sodio
-Solfato
 
 200
-250
 
 mg/l
-mg/l
-
-9
 
 11
 
-RS 817.021.23
+12
+
+RS 817.023.21
 
 Note
 
 Per «pesticidi» si intendono le sostanze attive definite all’articolo 2 capoverso 1
-lettera a dell’ordinanza del DFI del 16 dicembre 20169 concernente i livelli massimi di residui di antiparassitari nei o sui prodotti di origine vegetale e animale
+lettera a dell’ordinanza del DFI del 16 dicembre 201611 concernente i livelli
+massimi di residui di antiparassitari nei o sui prodotti di origine vegetale e animale
 (OAOVA), nonché i metaboliti rilevanti per l’acqua potabile.
 Il valore massimo si applica a ogni singolo pesticida. Per quanto riguarda l’aldrina,
-la dieldrina, l’eptacloro e l’eptacloreposside, il valore massimo è di 0,030 μg/l.
+la dieldrina, l’eptacloro e l’eptacloreposside, il valore massimo è di 0,030 µg/l.
 Per «pesticidi» si intendono le sostanze attive definite all’articolo 2 capoverso 1
 OAOVA, nonché i metaboliti rilevanti per l’acqua potabile.
-Per «somma dei pesticidi» si intende il totale di tutti i pesticidi rilevati e quantificati nel quadro della procedura di controllo.
+Per «Pesticidi (totale)» si intende l’insieme di tutti i pesticidi rilevati e quantificati
+nel quadro della procedura di controllo.
 Dagli impianti domestici i campioni devono essere prelevati dopo aver fatto
 scorrere 500 ml di acqua.
 Dagli impianti domestici i campioni devono essere prelevati dopo aver fatto
 scorrere 500 ml di acqua.
-Aggiunto; calcolato in silicio.
+Calcolato in silicio.
 Aggiunto, per 3 mesi al massimo, per la formazione di uno strato protettivo;
 calcolato in silicio.
-Il valore massimo non è applicabile alle acque aggressive.
 
 817.022.11
 
-Derrate alimentari e oggetti d’uso
+Acqua potabile ed acqua per piscine e docce accessibili al pubblico. O del DFI
 
 Parametri
 
@@ -836,7 +878,7 @@ Valori massimi Unità
 Note
 
 Sostanze di cui all’allegato 2 dell’ordinanza del DFI
-del 16 dicembre 201610 sui materiali e gli oggetti
+del 16 dicembre 201612 sui materiali e gli oggetti
 
 LMS/20
 
@@ -872,9 +914,9 @@ Zinco
 µg/l
 mg/l
 
-10
-
 12
+
+13
 
 RS 817.023.21
 
@@ -883,9 +925,9 @@ Somma di cloroformio, bromoformio, dibromoclorometano e bromodiclorometano. Se a
 
 817.022.11
 
-Acqua potabile ed acqua per piscine e docce accessibili al pubblico. O del DFI
+Derrate alimentari e oggetti d’uso
 
-Allegato 3
+Allegato 313
 (art. 3 cpv. 2)
 
 Ulteriori requisiti concernenti l’acqua potabile
@@ -900,98 +942,71 @@ Note
 1 Requisiti specifici
 Carbonio organico totale (COT)
 
-1
+≤1
 
 mg/l
 
-Conduttività
-Ossidabilità
-pH
+Torbidità
 
-800
-5,0
-6,8–8,2
+≤1
 
-µS cm-1 a 25 °C
-mg/l O2
-unità pH
+NTU
 
 Nessuna variazione anomala. L’aumento della concentrazione dell’acqua che
 arriva nelle abitazioni non deve essere superiore a 0,5 mg C/l.
-Il valore parametrico non è applicabile alle acque aggressive.
-
-Solfuro
-Torbidità
-
-non rilevabile organoletticamente
-1,0
-NTU
+Nella rete di distribuzione
 
 2 Radioattività
+
+Il controllo del radon, del trizio o del valore della dose totale indicativa (DTI)
+non è necessario se si può dimostrare, mediante un altro programma di controllo rappresentativo o indagini affidabili, che questi valori per il radon, il
+trizio o la DTI non sono superati.
+
 Radon
 Trizio
 
-100
-100
+≤100
+≤100
+
+Bq/l
+Bq/l
+
+Dose totale indicativa (DTI)
+
+≤0,1
+
+mSv/anno
 
 13
 
-Bq/l
-Bq/l
-
-Il valore parametrico non è applicabile alle acque aggressive.
-Per le acque confezionate in bottiglia o in contenitori naturalmente ricche o
-arricchite artificialmente di anidride carbonica, il valore minimo può essere
-abbassato a 4,5 unità pH.
-
-Nella rete di distribuzione
+14
 
 Livelli elevati di trizio possono indicare la presenza di altri radionuclidi
 artificiali. Se la concentrazione di trizio è superiore al relativo valore parametrico, occorre effettuare un’analisi volta ad accertare l’eventuale presenza di
 altri radionuclidi artificiali.
+Dose efficace impegnata (per un anno di ingestione) risultante da tutti i
+radionuclidi naturali e artificiali la cui presenza è rilevata nell’acqua potabile,
+a eccezione del trizio, del potassio-40, del radon e dei prodotti di disintegrazione del radon di vita breve.
 
-817.022.11
-
-Derrate alimentari e oggetti d’uso
-
-Parametri
-
-Valori di riferimento
-
-Unità
-
-Note
-
-Dose totale indicativa (DTI)
-
-0,10
-
-mSv/anno
-
-A eccezione del trizio, del potassio-40, del radon e dei prodotti di decadimento del radon.
-Devono essere effettuati controlli dell’acqua potabile per accertare la DTI
-qualora sia presente una fonte di radioattività artificiale o di radioattività
-naturale elevata e non sia possibile dimostrare, sulla base di altri programmi di
-controllo rappresentativi o di altre indagini, che il livello della DTI è inferiore
-al valore parametrico stabilito (radon e trizio).
-
-14
+Nuovo testo giusta il n. I cpv. 2 dell’O dell’USAV del 12 mar. 2018, in vigore dal 1° mag. 2018 (RU 2018 1325).
 
 817.022.11
 
 Acqua potabile ed acqua per piscine e docce accessibili al pubblico.
 O del DFI
 
-Allegato 4
+Allegato 414
 (art. 4 cpv. 4)
 
 Elenco delle procedure e dei prodotti riconosciuti
 per il trattamento dell’acqua potabile e la protezione
 degli impianti di acqua potabile
 1
-Procedure
 
 Elenco delle procedure per il trattamento dell’acqua potabile
+
+Procedure
+
 Descrizione e scopo
 
 Osservazioni ed esempi
@@ -1049,12 +1064,11 @@ Prevenzione dei depositi
 Prevenzione della formazione di
 di calcare.
 incrostazioni
-Protezione della riserva
-Protezione dalla contaminazione Acqua in cisterna e altri reciidrica di emergenza
-microbiologica della riserva
-pienti
-di acqua per le situazioni
-di emergenza.
+
+14
+
+Aggiornato dal n. I cpv. 1 dell’O dell’USAV del 12 mar. 2018, in vigore dal
+1° mag. 2018 (RU 2018 1325).
 
 15
 
@@ -1066,10 +1080,17 @@ Procedure
 
 Descrizione e scopo
 
-Scambiatore di ioni
+Protezione della riserva
+idrica di emergenza
 
+Protezione dalla contaminazione Acqua in cisterna e altri recimicrobiologica della riserva
+pienti
+di acqua per le situazioni
+di emergenza.
 Eliminazione di anioni o di cationi. Addolcimento parziale, decarbonizzazione, eliminazione dei
 nitrati.
+
+Scambiatore di ioni
 
 2
 
@@ -1126,9 +1147,9 @@ Descrizione e scopo
 
 Prevenzione dei depositi
 di calcare.
-Protezione anticorroPrevenzione dell’ossidazione
+Prevenzione dell’ossidazione
+Protezione anticorrodelle strutture in ferro.
 sione (chimica)
-delle strutture in ferro.
 Protezione anticorrosione Un elettrodo in metallo comune
 (anodo elettrochimico)
 impedisce lo sviluppo di una
@@ -1520,8 +1541,6 @@ Solfito di sodio
 Riduzione
 Tiosolfato (di sodio)
 Riduzione
-Tiosolfato di sodio
-Riduzione
 Zeolite di manganese (Glauconite) Demanganizzazione
 
 5
@@ -1536,7 +1555,6 @@ Numero CAS
 10028-22-5
 7720-78-7
 7757-83-7
-7772-98-7
 90387-66-9
 
 Elenco delle sostanze utilizzate per la disinfezione dell’acqua
@@ -1558,7 +1576,6 @@ Disinfezione
 
 7778-54-3
 7782-50-5
-10049-04-4
 
 Protezione della riserva idrica di emergenza
 Protezione della riserva idrica di emergenza
@@ -1579,6 +1596,8 @@ Ozono (in situ, prodotto da un
 campo elettrico)
 
 6
+
+10049-04-4
 
 Elenco delle sostanze destinate alla protezione degli impianti
 di acqua potabile
@@ -1804,7 +1823,7 @@ O del DFI
 
 817.022.11
 
-Allegato 5
+Allegato 515
 (art. 9)
 
 Requisiti microbiologici dell’acqua per stabilimenti e impianti
@@ -1812,7 +1831,7 @@ per docce accessibili al pubblico
 Posi- Categoria
 zione
 
-Criteri di analisi
+Criteri di controllo
 
 Valori massimi
 
@@ -1821,31 +1840,37 @@ di riferimento
 
 1
 
-Acqua per stabilimenti
-accessibili al pubblico
-
 Germi aerobi mesofili
+
+1000 UFC/ml
+
 Escherichia coli (E. coli)
 Pseudomonas aeruginosa
 
-1000 UFC/ml
 nr/100 ml
 nr/100 ml
 
 EN/ISO 6222
+Temperatura
+d’incubazione:
+30 °C
+Durata
+d’incubazione:
+72 ore
 EN/ISO 9308-1
 EN/ISO 16266
 
+Acqua per stabilimenti
+accessibili al pubblico
+
 2
 
-Acqua per impianti di
-balneazione con
-rigenerazione biologica
-dell’acqua
-
+Acqua per impianti
 Enterococchi
-Escherichia coli (E. coli)
+di balneazione con rigene- Escherichia coli (E. coli)
+razione biologica
 Pseudomonas aeruginosa
+dell’acqua
 
 50 UFC/100 ml
 100 UFC/100 ml
@@ -1886,6 +1911,11 @@ per docce
 1000 UFC/l
 
 EN/ISO 11731
+
+15
+
+Nuovo testo giusta il n. I cpv. 2 dell’O dell’USAV del 12 mar. 2018, in vigore dal
+1° mag. 2018 (RU 2018 1325).
 
 Legionella spp.
 
@@ -2017,7 +2047,7 @@ Trialometani (THM, in
 equivalenti cloroformi)
 
 0,2 mg/l
-50 μg/l
+50 µg/l
 
 Bromo combinato
 Bromuro
@@ -2043,9 +2073,9 @@ Fosforo totale
 
 Valori massimi
 
-20 μg/l
+20 µg/l
 
-10 μg/l
+10 µg/l
 
 25
 
