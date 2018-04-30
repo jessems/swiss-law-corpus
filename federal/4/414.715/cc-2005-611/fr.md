@@ -4,8 +4,8 @@ sr: "414.715"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/611"
 title: "Ordonnance du DEFR du 2 septembre 2005 concernant l'admission aux études dans les hautes écoles spécialisées"
 lang: "fr"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/611/20170101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-611-20170101-fr-pdf-a.pdf"
+version: "2018-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/611/20180501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-611-20180501-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ hautes écoles spécialisées
 
 414.715
 
-du 2 septembre 2005 (Etat le 1er janvier 2017)
+du 2 septembre 2005 (Etat le 1er mai 2018)
 
 Le Département fédéral de l’économie de la formation et de la recherche (DEFR)1,
 vu l’art. 73, al. 4, de la loi du 30 septembre 2011 sur l’encouragement et
@@ -118,7 +118,7 @@ Expériences pilotes d’admission à des filières d’études bachelor de
 quatre ans dans le domaine MINT sans expérience préalable du
 monde du travail
 
-1 A titre d’expérience pilote, et pour combattre la pénurie de personnel qualifié en
+1 À titre d’expérience pilote, et pour combattre la pénurie de personnel qualifié en
 
 mathématiques, en informatique, en sciences naturelles et en technique (domaine
 MINT), les titulaires d’un certificat fédéral de maturité professionnelle au sens de
@@ -146,7 +146,7 @@ Admission aux études dans les hautes écoles spécialisées. O du DEFR
 414.715
 
 travail peuvent être admis sans examen à des filières intégrant une partie pratique
-qui débutent dans les années 2015 à 2017.
+qui débutent dans les années 2015 à 2019.11
 2 L’admission visée à l’al. 1 s’applique aux filières du domaine d’études Technique
 
 et technologies de l’information, ainsi qu’aux filières d’études suivantes: Génie
@@ -188,7 +188,7 @@ Art. 7
 Abrogation du droit en vigueur
 
 L’ordonnance du 11 septembre 1996 concernant l’admission aux études des hautes
-écoles spécialisées et la reconnaissance des diplômes étrangers11 est abrogée.
+écoles spécialisées et la reconnaissance des diplômes étrangers12 est abrogée.
 Art. 8
 
 Entrée en vigueur
@@ -196,7 +196,10 @@ Entrée en vigueur
 La présente ordonnance entre en vigueur le 5 octobre 2005.
 
 11
+12
 
+Nouvelle teneur selon le ch. I de l’O du DEFR du 26 mars 2018, en vigueur depuis le
+1er mai 2018 (RO 2018 1389).
 [RO 1996 2609, 1998 1833 art. 2 let. o]
 
 3

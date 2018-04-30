@@ -4,8 +4,8 @@ sr: "414.715"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/611"
 title: "Verordnung des WBF vom 2. September 2005 über die Zulassung zu Fachhochschulstudien"
 lang: "de"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/611/20170101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-611-20170101-de-pdf-a.pdf"
+version: "2018-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/611/20180501/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-611-20180501-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung des WBF
 
 414.715
 
-vom 2. September 2005 (Stand am 1. Januar 2017)
+vom 2. September 2005 (Stand am 1. Mai 2018)
 
 Das Eidgenössische Departement für Wirtschaft, Bildung und Forschung (WBF)1,
 gestützt auf Artikel 73 Absatz 4 des Hochschulförderungs- und
@@ -108,18 +108,16 @@ vierjährigen MINT-Bachelorstudiengängen mit integrierter Praxis
 
 1 Im Sinne eines Versuchs können zur Bekämpfung des Fachkräftemangels in den
 
-Bereichen Mathematik, Informatik, Naturwissenschaften und Technik (MINTBereich) Inhaberinnen und Inhaber eines eidgenössischen Berufsmaturitätszeugnisses gemäss Artikel 2 oder Inhaberinnen und Inhaber einer eidgenössischen oder
-eidgenössisch anerkannten Maturität gemäss Artikel 3 in den Startjahrgängen 2015–
-2017 ohne einjährige Arbeitswelterfahrung prüfungsfrei aufgenommen werden in
-Studiengänge mit integrierter Praxis.
+Bereichen Mathematik, Informatik, Naturwissenschaften und Technik (MINTBereich) Inhaberinnen und Inhaber eines eidgenössischen Berufsmaturitätszeugnisses gemäss Artikel 2 oder Inhaberinnen und Inhaber einer eidgenössischen
+oder eidgenössisch anerkannten Maturität gemäss Artikel 3 in den Startjahrgängen
+2015–2019 ohne einjährige Arbeitswelterfahrung prüfungsfrei aufgenommen werden in Studiengänge mit integrierter Praxis.11
 2 Die Zulassung nach Absatz 1 gilt für die Studiengänge des Fachbereichs Technik
 
-und Informationstechnologie sowie für die Studiengänge Bauingenieurwesen, Biotechnologie, Chemie, Holztechnik, Life Science Technologies, Life Technologies
-und Molecular Life Sciences.
-8
+und Informationstechnologie sowie für die Studiengänge Bauingenieurwesen, Bio8
 
 9
 10
+11
 
 2
 
@@ -130,11 +128,15 @@ Nicht in der AS veröffentlicht. Sie können beim SBFI, Effingerstrasse 27, 3003
 bezogen werden und unter www.sbfi.admin.ch eingesehen werden.
 Eingefügt durch Ziff. I der V des WBF vom 12. Nov. 2014, in Kraft vom 1. Jan. 2015 bis
 31. Dez. 2019 (AS 2014 4157).
+Fassung gemäss Ziff. I der V des WBF vom 26. März 2018, in Kraft seit 1. Mai 2018
+(AS 2018 1389).
 
 Zulassung zu Fachhochschulstudien. V des WBF
 
 414.715
 
+technologie, Chemie, Holztechnik, Life Science Technologies, Life Technologies
+und Molecular Life Sciences.
 3 Sie wird unter den folgenden Voraussetzungen gewährt:
 
 a.
@@ -170,14 +172,14 @@ Art. 7
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 11. September 199611 über die Zulassung zu Fachhochschulstudien und über die Anerkennung ausländischer Diplome wird aufgehoben.
+Die Verordnung vom 11. September 199612 über die Zulassung zu Fachhochschulstudien und über die Anerkennung ausländischer Diplome wird aufgehoben.
 Art. 8
 
 Inkrafttreten
 
 Diese Verordnung tritt am 5. Oktober 2005 in Kraft.
 
-11
+12
 
 [AS 1996 2609, 1998 1833 Art. 2 Bst. o]
 
