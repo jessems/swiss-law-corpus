@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "400.200"
 title: "Reglement zur Festlegung der Weisungen und Richtlinien über Schulhausbauten"
 lang: "fr"
-version: "2015-08-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/400.200/versions/1713/show_as_json"
+version: "2018-05-04"
+source: "https://lex.vs.ch/api/fr/texts_of_law/400.200/versions/2437/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19234"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Règlement<br>fixant les normes et directives concernant les constructions scolaires
 
-du 23.03.2005 (état 01.08.2015)
+du 23.03.2005 (état 04.05.2018)
 
 Le Conseil d'Etat du canton du Valais
 
@@ -375,7 +375,7 @@ arrête:
 - b) décision de principe du département;
 - c) élaboration du projet et du coût définitif sur la base des propositions d'adjudication;
 - d) présentation du dossier en deux exemplaires au département;
-- e) décision du Conseil d'Etat ou du département et approbation des propositions d'adjudication sur la base des préavis des différents services compétents;
+- e) \* décision du Conseil d’Etat ou du département sur la base des préavis des différents services compétents;
 - f) exécution des travaux;
 - g) présentation des comptes au département (selon CFC à 3 chiffres; factures et justificatifs de payements originaux);
 - h) approbation des comptes par les services compétents.
@@ -615,6 +615,12 @@ ou celles qui concernent les interventions sur les installations techniques et a
 
 <sup>2</sup> Il abroge les normes et directives concernant les constructions scolaires du 30 juillet 1975 ainsi que toutes les autres dispositions contraires.
 
+# T1 Disposition transitoire de la modification du 25.04.2018 \*
+
+###### Art. T1-1 \*
+
+<sup>1</sup> Les procédures pendantes lors de l’entrée en vigueur du présent acte législatif sont poursuivies selon le nouveau droit.
+
 RCV BO/Abl. 16/2005
 
 # Tableau des modifications par date de décision
@@ -633,6 +639,9 @@ RCV BO/Abl. 16/2005
 | 21.12.2011 | 01.01.2012 | Art. 48 | abrogé | BO/Abl. 1/2012 |
 | 16.03.2016 | 01.08.2015 | Art. 11 al. 1 | modifié | BO/Abl. 13/2016, 8/2015 |
 | 16.03.2016 | 01.08.2015 | Art. 24 al. 2 | modifié | BO/Abl. 13/2016, 8/2015 |
+| 25.04.2018 | 04.05.2018 | Art. 37 al. 1, e) | modifié | BO/Abl. 18/2018 |
+| 25.04.2018 | 04.05.2018 | Titre T1 | introduit | BO/Abl. 18/2018 |
+| 25.04.2018 | 04.05.2018 | Art. T1-1 | introduit | BO/Abl. 18/2018 |
 
 # Tableau des modifications par disposition
 
@@ -643,6 +652,7 @@ RCV BO/Abl. 16/2005
 | Art. 6 al. 1 | 21.12.2011 | 01.01.2012 | modifié | BO/Abl. 1/2012 |
 | Art. 11 al. 1 | 16.03.2016 | 01.08.2015 | modifié | BO/Abl. 13/2016, 8/2015 |
 | Art. 24 al. 2 | 16.03.2016 | 01.08.2015 | modifié | BO/Abl. 13/2016, 8/2015 |
+| Art. 37 al. 1, e) | 25.04.2018 | 04.05.2018 | modifié | BO/Abl. 18/2018 |
 | Art. 43 al. 1 | 21.12.2011 | 01.01.2012 | modifié | BO/Abl. 1/2012 |
 | Art. 43 al. 2 | 21.12.2011 | 01.01.2012 | modifié | BO/Abl. 1/2012 |
 | Art. 43 al. 4 | 15.02.2006 | 01.01.2006 | modifié | BO/Abl. 8/2006 |
@@ -650,3 +660,5 @@ RCV BO/Abl. 16/2005
 | Art. 46 al. 2 | 21.12.2011 | 01.01.2012 | modifié | BO/Abl. 1/2012 |
 | Art. 47 al. 1 | 21.12.2011 | 01.01.2012 | modifié | BO/Abl. 1/2012 |
 | Art. 48 | 21.12.2011 | 01.01.2012 | abrogé | BO/Abl. 1/2012 |
+| Titre T1 | 25.04.2018 | 04.05.2018 | introduit | BO/Abl. 18/2018 |
+| Art. T1-1 | 25.04.2018 | 04.05.2018 | introduit | BO/Abl. 18/2018 |
