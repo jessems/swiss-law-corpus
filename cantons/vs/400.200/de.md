@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "400.200"
 title: "Reglement zur Festlegung der Weisungen und Richtlinien über Schulhausbauten"
 lang: "de"
-version: "2015-08-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/400.200/versions/1713/show_as_json"
+version: "2018-05-04"
+source: "https://lex.vs.ch/api/fr/texts_of_law/400.200/versions/2437/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19234"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Reglement<br>zur Festlegung der Weisungen und Richtlinien über Schulhausbauten
 
-vom 23.03.2005 (Stand 01.08.2015)
+vom 23.03.2005 (Stand 04.05.2018)
 
 Der Staatsrat des Kantons Wallis
 
@@ -375,7 +375,7 @@ beschliesst:
 - b) Grundsatzentscheid des Departements;
 - c) Bauprojekt und Kostenvoranschlag gemäss Vergebungsanträge;
 - d) Zustellung der Unterlagen in zwei Exemplaren an das Departement;
-- e) Staatsrat- oder Departementsbeschluss und Annahme der Arbeitsvergebungsvorschläge auf Grund der Vorentscheide der verschiedenen zuständigen Dienststellen;
+- e) \* Staatsrat- oder Departementsbeschluss auf Grund der Vorentscheide der verschiedenen zuständigen Dienststellen;
 - f) Ausführung der Arbeiten;
 - g) Zustellung der Abrechnung an das Departement (gemäss BKP dreistellig; Originalrechnungen und Zahlungsbelege);
 - h) Genehmigung der Abrechnung durch die zuständige Dienststelle.
@@ -615,6 +615,12 @@ oder jene betreffend die Erneuerung technischer Installationen und andere Energi
 
 <sup>2</sup> Es setzt die Weisungen und Richtlinien über Schulhausbauten vom 30. Juli 1975 ausser Kraft sowie andere widersprüchliche Bestimmungen.
 
+# T1 Übergangsbestimmung der Änderung vom 25.04.2018 \*
+
+###### Art. T1-1 \*
+
+<sup>1</sup> Verfahren, welche zum Zeitpunkt des Inkrafttretens des vorliegenden Gesetzgebungsakts hängig sind, werden nach neuem Recht weitergeführt.
+
 CSW BO/Abl. 16/2005
 
 # Änderungstabelle - Nach Beschluss
@@ -633,6 +639,9 @@ CSW BO/Abl. 16/2005
 | 21.12.2011 | 01.01.2012 | Art. 48 | aufgehoben | BO/Abl. 1/2012 |
 | 16.03.2016 | 01.08.2015 | Art. 11 Abs. 1 | geändert | BO/Abl. 13/2016, 8/2015 |
 | 16.03.2016 | 01.08.2015 | Art. 24 Abs. 2 | geändert | BO/Abl. 13/2016, 8/2015 |
+| 25.04.2018 | 04.05.2018 | Art. 37 Abs. 1, e) | geändert | BO/Abl. 18/2018 |
+| 25.04.2018 | 04.05.2018 | Titel T1 | eingefügt | BO/Abl. 18/2018 |
+| 25.04.2018 | 04.05.2018 | Art. T1-1 | eingefügt | BO/Abl. 18/2018 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -643,6 +652,7 @@ CSW BO/Abl. 16/2005
 | Art. 6 Abs. 1 | 21.12.2011 | 01.01.2012 | geändert | BO/Abl. 1/2012 |
 | Art. 11 Abs. 1 | 16.03.2016 | 01.08.2015 | geändert | BO/Abl. 13/2016, 8/2015 |
 | Art. 24 Abs. 2 | 16.03.2016 | 01.08.2015 | geändert | BO/Abl. 13/2016, 8/2015 |
+| Art. 37 Abs. 1, e) | 25.04.2018 | 04.05.2018 | geändert | BO/Abl. 18/2018 |
 | Art. 43 Abs. 1 | 21.12.2011 | 01.01.2012 | geändert | BO/Abl. 1/2012 |
 | Art. 43 Abs. 2 | 21.12.2011 | 01.01.2012 | geändert | BO/Abl. 1/2012 |
 | Art. 43 Abs. 4 | 15.02.2006 | 01.01.2006 | geändert | BO/Abl. 8/2006 |
@@ -650,3 +660,5 @@ CSW BO/Abl. 16/2005
 | Art. 46 Abs. 2 | 21.12.2011 | 01.01.2012 | geändert | BO/Abl. 1/2012 |
 | Art. 47 Abs. 1 | 21.12.2011 | 01.01.2012 | geändert | BO/Abl. 1/2012 |
 | Art. 48 | 21.12.2011 | 01.01.2012 | aufgehoben | BO/Abl. 1/2012 |
+| Titel T1 | 25.04.2018 | 04.05.2018 | eingefügt | BO/Abl. 18/2018 |
+| Art. T1-1 | 25.04.2018 | 04.05.2018 | eingefügt | BO/Abl. 18/2018 |
