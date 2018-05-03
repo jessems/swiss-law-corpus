@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "726.100"
 title: "Verordnung über das öffentliche Beschaffungswesen"
 lang: "fr"
-version: "2012-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/726.100/versions/1509/show_as_json"
+version: "2018-05-04"
+source: "https://lex.vs.ch/api/fr/texts_of_law/726.100/versions/2436/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19205"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ordonnance<br>sur les marchés publics
 
-du 11.06.2003 (état 01.01.2012)
+du 11.06.2003 (état 04.05.2018)
 
 Le Conseil d'Etat du canton du Valais
 
@@ -349,13 +349,7 @@ ordonne:
 
 <sup>2</sup> Il ne peut créer de consortium que s'il a obtenu l'accord de tous les partenaires avant l'adjudication.
 
-###### Art. 33 Adjudication des marchés subventionnés
-
-<sup>1</sup> Les propositions d'adjudication de travaux de construction, de services et de fournitures subventionnés doivent être approuvées, avant l'adjudication, par l'instance cantonale compétente.
-
-<sup>2</sup> La compétence d'approbation des propositions d'adjudication est déterminée de la même manière que celle valant pour les compétences financières telles que fixées par l'article 32 de la loi sur la gestion et le contrôle administratifs et financiers du canton du 24 juin 1980 ainsi que par l'ordonnance concernant la délégation de compétences financières du Conseil d'Etat aux départements et aux services du 29 juin 2005. \*
-
-<sup>3</sup> Lorsque le montant de la subvention ne dépasse pas 5'000 francs, ces marchés subventionnés peuvent être attribuées par l'adjudicateur sans l'approbation de l'instance cantonale. La décision doit être communiquée au service compétent.
+###### Art. 33 \* …
 
 ###### Art. 34 Adjudication et publication de l'adjudication du marché
 
@@ -475,6 +469,12 @@ ordonne:
 
 <sup>2</sup> La présente ordonnance sera publiée au Bulletin officiel pour entrer en vigueur le 1<sup>er</sup> juin 2003.
 
+# T1 Disposition transitoire de la modification du 25.04.2018 \*
+
+###### Art. T1-1 \*
+
+<sup>1</sup> Les demandes d’approbation pendantes lors de l’entrée en vigueur du présent acte législatif sont traitées selon le nouveau droit.
+
 # A1 Annexe 1 à l'article 15 \*
 
 ###### Art. A1-1 \* Documents pouvant être exigés pour accompagner l’offre
@@ -567,6 +567,9 @@ RCV BO/Abl. 24/2003
 | 21.12.2011 | 01.01.2012 | Art. 39c | introduit | BO/Abl. 52/2011 |
 | 21.12.2011 | 01.01.2012 | Art. 40 al. 1 | modifié | BO/Abl. 52/2011 |
 | 21.12.2011 | 01.01.2012 | Art. 40 al. 3 | modifié | BO/Abl. 52/2011 |
+| 25.04.2018 | 04.05.2018 | Art. 33 | abrogé | BO/Abl. 18/2018 |
+| 25.04.2018 | 04.05.2018 | Titre T1 | introduit | BO/Abl. 18/2018 |
+| 25.04.2018 | 04.05.2018 | Art. T1-1 | introduit | BO/Abl. 18/2018 |
 
 # Tableau des modifications par disposition
 
@@ -594,6 +597,7 @@ RCV BO/Abl. 24/2003
 | Art. 17 al. 2, e) | 21.12.2011 | 01.01.2012 | introduit | BO/Abl. 52/2011 |
 | Art. 17 al. 3 | 21.12.2011 | 01.01.2012 | introduit | BO/Abl. 52/2011 |
 | Art. 23 al. 1, d) | 21.12.2011 | 01.01.2012 | modifié | BO/Abl. 52/2011 |
+| Art. 33 | 25.04.2018 | 04.05.2018 | abrogé | BO/Abl. 18/2018 |
 | Art. 33 al. 2 | 29.06.2005 | 01.08.2005 | modifié | BO/Abl. 30/2005 |
 | Art. 33 al. 2 | 19.12.2007 | 01.01.2008 | modifié | BO/Abl. 52/2007 |
 | Art. 34 al. 1 | 21.12.2011 | 01.01.2012 | modifié | BO/Abl. 52/2011 |
@@ -614,6 +618,8 @@ RCV BO/Abl. 24/2003
 | Art. 39c | 21.12.2011 | 01.01.2012 | introduit | BO/Abl. 52/2011 |
 | Art. 40 al. 1 | 21.12.2011 | 01.01.2012 | modifié | BO/Abl. 52/2011 |
 | Art. 40 al. 3 | 21.12.2011 | 01.01.2012 | modifié | BO/Abl. 52/2011 |
+| Titre T1 | 25.04.2018 | 04.05.2018 | introduit | BO/Abl. 18/2018 |
+| Art. T1-1 | 25.04.2018 | 04.05.2018 | introduit | BO/Abl. 18/2018 |
 | Titre A1 | 11.06.2003 | 01.06.2003 | introduit | BO/Abl. 24/2003 |
 | Art. A1-1 | 11.06.2003 | 01.06.2003 | introduit | BO/Abl. 24/2003 |
 | Titre A2 | 11.06.2003 | 01.06.2003 | introduit | BO/Abl. 24/2003 |
