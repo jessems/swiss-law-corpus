@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "400.200"
 title: "Reglement zur Festlegung der Weisungen und Richtlinien über Schulhausbauten"
 lang: "de"
-version: "2015-08-01"
-source: "https://www.lexfind.ch/tolv/98083/de"
+version: "2018-05-04"
+source: "https://www.lexfind.ch/tolv/98086/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19234"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Reglement
 zur Festlegung der Weisungen und Richtlinien
 über Schulhausbauten
-vom 23.03.2005 (Stand 01.08.2015)
+vom 23.03.2005 (Stand 04.05.2018)
 
 Der Staatsrat des Kantons Wallis
 eingesehen die Bestimmungen der Artikel 8, 27, 111 bis 113, 118 bis 120
@@ -712,26 +712,23 @@ Projekte von kleinem oder mittlerem Umfang mit einem Kostenvoranschlag zwischen 
 1
 
 a)
-b)
-c)
-d)
-e)
-
-f)
-g)
-h)
 
 Gesuch an das Departement mit Begründung der Bedürfnisse und
 Darlegung der vorgesehenen Bauarbeiten;
+b)
 Grundsatzentscheid des Departements;
+c)
 Bauprojekt und Kostenvoranschlag gemäss Vergebungsanträge;
+d)
 Zustellung der Unterlagen in zwei Exemplaren an das Departement;
-Staatsrat- oder Departementsbeschluss und Annahme der Arbeitsvergebungsvorschläge auf Grund der Vorentscheide der verschiedenen
-zuständigen Dienststellen;
+e) * Staatsrat- oder Departementsbeschluss auf Grund der Vorentscheide
+der verschiedenen zuständigen Dienststellen;
+f)
 Ausführung der Arbeiten;
+g)
 Zustellung der Abrechnung an das Departement (gemäss BKP dreistellig; Originalrechnungen und Zahlungsbelege);
+h)
 Genehmigung der Abrechnung durch die zuständige Dienststelle.
-
 Die Auftragserteilung und die Arbeitsvergabe erfolgt aufgrund der rechtsgültigen Bestimmungen über das öffentliche Beschaffungswesen.
 2
 
@@ -1294,6 +1291,11 @@ Es setzt die Weisungen und Richtlinien über Schulhausbauten vom 30.
 Juli 1975 ausser Kraft sowie andere widersprüchliche Bestimmungen.
 2
 
+T1 Übergangsbestimmung der Änderung vom 25.04.2018 *
+Art. T1-1 *
+Verfahren, welche zum Zeitpunkt des Inkrafttretens des vorliegenden Gesetzgebungsakts hängig sind, werden nach neuem Recht weitergeführt.
+1
+
 23
 
 400.200
@@ -1359,6 +1361,22 @@ Art. 24 Abs. 2
 
 geändert
 
+25.04.2018
+25.04.2018
+25.04.2018
+
+04.05.2018
+04.05.2018
+04.05.2018
+
+Art. 37 Abs. 1, e)
+Titel T1
+Art. T1-1
+
+geändert
+eingefügt
+eingefügt
+
 24
 
 Quelle Publikation
@@ -1376,6 +1394,9 @@ BO/Abl. 13/2016,
 8/2015
 BO/Abl. 13/2016,
 8/2015
+BO/Abl. 18/2018
+BO/Abl. 18/2018
+BO/Abl. 18/2018
 
 400.200
 
@@ -1412,6 +1433,7 @@ Art. 24 Abs. 2
 
 geändert
 
+Art. 37 Abs. 1, e)
 Art. 43 Abs. 1
 Art. 43 Abs. 2
 Art. 43 Abs. 4
@@ -1419,7 +1441,10 @@ Art. 46 Abs. 1
 Art. 46 Abs. 2
 Art. 47 Abs. 1
 Art. 48
+Titel T1
+Art. T1-1
 
+25.04.2018
 21.12.2011
 21.12.2011
 15.02.2006
@@ -1427,7 +1452,10 @@ Art. 48
 21.12.2011
 21.12.2011
 21.12.2011
+25.04.2018
+25.04.2018
 
+04.05.2018
 01.01.2012
 01.01.2012
 01.01.2006
@@ -1435,6 +1463,8 @@ Art. 48
 01.01.2012
 01.01.2012
 01.01.2012
+04.05.2018
+04.05.2018
 
 geändert
 geändert
@@ -1442,7 +1472,10 @@ geändert
 geändert
 geändert
 geändert
+geändert
 aufgehoben
+eingefügt
+eingefügt
 
 Quelle Publikation
 BO/Abl. 16/2005
@@ -1452,6 +1485,7 @@ BO/Abl. 13/2016,
 8/2015
 BO/Abl. 13/2016,
 8/2015
+BO/Abl. 18/2018
 BO/Abl. 1/2012
 BO/Abl. 1/2012
 BO/Abl. 8/2006
@@ -1459,5 +1493,7 @@ BO/Abl. 1/2012
 BO/Abl. 1/2012
 BO/Abl. 1/2012
 BO/Abl. 1/2012
+BO/Abl. 18/2018
+BO/Abl. 18/2018
 
 25

@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "400.200"
 title: "Reglement zur Festlegung der Weisungen und Richtlinien über Schulhausbauten"
 lang: "fr"
-version: "2015-08-01"
-source: "https://www.lexfind.ch/tolv/98083/fr"
+version: "2018-05-04"
+source: "https://www.lexfind.ch/tolv/98086/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19234"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Règlement
 fixant les normes et directives concernant les
 constructions scolaires
-du 23.03.2005 (état 01.08.2015)
+du 23.03.2005 (état 04.05.2018)
 
 Le Conseil d'Etat du canton du Valais
 vu les dispositions des articles 8, 27, 111 à 113, 118 à 120 de la loi sur l'ins truction publique du 4 juillet 1962;
@@ -738,26 +738,24 @@ une dépense comprise entre 50'000 et 500'000 francs font l'objet de la procédu
 1
 
 a)
-b)
-c)
-d)
-e)
-
-f)
-g)
-h)
 
 requête auprès du département avec justification des besoins et présentation du programme des travaux;
+b)
 décision de principe du département;
+c)
 élaboration du projet et du coût définitif sur la base des propositions
 d'adjudication;
+d)
 présentation du dossier en deux exemplaires au département;
-décision du Conseil d'Etat ou du département et approbation des propositions d'adjudication sur la base des préavis des différents services compétents;
+e) * décision du Conseil d’Etat ou du département sur la base des préavis
+des différents services compétents;
+f)
 exécution des travaux;
+g)
 présentation des comptes au département (selon CFC à 3 chiffres;
 factures et justificatifs de payements originaux);
+h)
 approbation des comptes par les services compétents.
-
 L'attribution des mandats et l'adjudication des travaux se fait sur la base
 des dispositions sur les marchés publics en vigueur.
 2
@@ -1335,6 +1333,11 @@ Il abroge les normes et directives concernant les constructions scolaires
 du 30 juillet 1975 ainsi que toutes les autres dispositions contraires.
 2
 
+T1 Disposition transitoire de la modification du 25.04.2018 *
+Art. T1-1 *
+Les procédures pendantes lors de l’entrée en vigueur du présent acte législatif sont poursuivies selon le nouveau droit.
+1
+
 23
 
 400.200
@@ -1412,6 +1415,22 @@ Art. 24 al. 2
 
 modifié
 
+25.04.2018
+25.04.2018
+25.04.2018
+
+04.05.2018
+04.05.2018
+04.05.2018
+
+Art. 37 al. 1, e)
+Titre T1
+Art. T1-1
+
+modifié
+introduit
+introduit
+
 24
 
 BO/Abl. 8/2006
@@ -1427,6 +1446,9 @@ BO/Abl. 13/2016,
 8/2015
 BO/Abl. 13/2016,
 8/2015
+BO/Abl. 18/2018
+BO/Abl. 18/2018
+BO/Abl. 18/2018
 
 400.200
 
@@ -1474,6 +1496,7 @@ Art. 24 al. 2
 
 modifié
 
+Art. 37 al. 1, e)
 Art. 43 al. 1
 Art. 43 al. 2
 Art. 43 al. 4
@@ -1481,7 +1504,10 @@ Art. 46 al. 1
 Art. 46 al. 2
 Art. 47 al. 1
 Art. 48
+Titre T1
+Art. T1-1
 
+25.04.2018
 21.12.2011
 21.12.2011
 15.02.2006
@@ -1489,7 +1515,10 @@ Art. 48
 21.12.2011
 21.12.2011
 21.12.2011
+25.04.2018
+25.04.2018
 
+04.05.2018
 01.01.2012
 01.01.2012
 01.01.2006
@@ -1497,7 +1526,10 @@ Art. 48
 01.01.2012
 01.01.2012
 01.01.2012
+04.05.2018
+04.05.2018
 
+modifié
 modifié
 modifié
 modifié
@@ -1505,6 +1537,8 @@ modifié
 modifié
 modifié
 abrogé
+introduit
+introduit
 
 BO/Abl. 1/2012
 BO/Abl. 1/2012
@@ -1512,6 +1546,7 @@ BO/Abl. 13/2016,
 8/2015
 BO/Abl. 13/2016,
 8/2015
+BO/Abl. 18/2018
 BO/Abl. 1/2012
 BO/Abl. 1/2012
 BO/Abl. 8/2006
@@ -1519,5 +1554,7 @@ BO/Abl. 1/2012
 BO/Abl. 1/2012
 BO/Abl. 1/2012
 BO/Abl. 1/2012
+BO/Abl. 18/2018
+BO/Abl. 18/2018
 
 25
