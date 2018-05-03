@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "726.100"
 title: "Verordnung über das öffentliche Beschaffungswesen"
 lang: "de"
-version: "2012-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/726.100/versions/1509/show_as_json"
+version: "2018-05-04"
+source: "https://lex.vs.ch/api/fr/texts_of_law/726.100/versions/2436/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19205"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über das öffentliche Beschaffungswesen
 
-vom 11.06.2003 (Stand 01.01.2012)
+vom 11.06.2003 (Stand 04.05.2018)
 
 Der Staatsrat des Kantons Wallis
 
@@ -349,13 +349,7 @@ verordnet:
 
 <sup>2</sup> Er kann nur ein Konsortium unter Voraussetzung bilden, als er das Einverständnis aller Partner vor der Vergabe eingeholt hat.
 
-###### Art. 33 Zuschlag subventionierter Arbeiten
-
-<sup>1</sup> Die Vergabevorschläge von subventionierten Bauarbeiten, Dienstleistungen und Lieferungen müssen vor deren Zuschlag durch die zuständige kantonale Instanz genehmigt werden.
-
-<sup>2</sup> Die Zuständigkeit für die Genehmigung der Vergabevorschläge ist bestimmt gemäss der Finanzkompetenz, wie sie in Artikel 32 des Gesetzes über die Geschäftsführung und den Finanzhaushalt des Kantons und deren Kontrolle vom 24. Juni 1980 und in der Verordnung betreffend die Delegation von finanziellen Kompetenzen des Staatsrates an die Departemente und Dienststellen vom 29. Juni 2005 festgelegt ist. \*
-
-<sup>3</sup> Wenn der Subventionsbetrag 5'000 Franken nicht übersteigt, können diese subventionierten Arbeiten durch den Auftraggeber ohne Genehmigung der kantonalen Instanz zugeteilt werden. Die Verfügung muss der zuständigen Dienststelle zugestellt werden.
+###### Art. 33 \* …
 
 ###### Art. 34 Zuschlag und Veröffentlichung des Zuschlags
 
@@ -475,6 +469,12 @@ verordnet:
 
 <sup>2</sup> Die vorliegende Verordnung wird im Amtsblatt veröffentlicht und tritt am 1. Juni 2003 in Kraft.
 
+# T1 Übergangsbestimmung der Änderung vom 25.04.2018 \*
+
+###### Art. T1-1 \*
+
+<sup>1</sup> Genehmigungsgesuche, welche zum Zeitpunkt des Inkrafttretens des vorliegenden Gesetzgebungsakts hängig sind, werden nach neuem Recht beurteilt.
+
 # A1 Anhang 1 zu Artikel 15 \*
 
 ###### Art. A1-1 \* Dokumente, die begleitend zum Angebot eingefordert werden können
@@ -569,6 +569,9 @@ CSW BO/Abl. 24/2003
 | 21.12.2011 | 01.01.2012 | Art. 39c | eingefügt | BO/Abl. 52/2011 |
 | 21.12.2011 | 01.01.2012 | Art. 40 Abs. 1 | geändert | BO/Abl. 52/2011 |
 | 21.12.2011 | 01.01.2012 | Art. 40 Abs. 3 | geändert | BO/Abl. 52/2011 |
+| 25.04.2018 | 04.05.2018 | Art. 33 | aufgehoben | BO/Abl. 18/2018 |
+| 25.04.2018 | 04.05.2018 | Titel T1 | eingefügt | BO/Abl. 18/2018 |
+| 25.04.2018 | 04.05.2018 | Art. T1-1 | eingefügt | BO/Abl. 18/2018 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -596,6 +599,7 @@ CSW BO/Abl. 24/2003
 | Art. 17 Abs. 2, e) | 21.12.2011 | 01.01.2012 | eingefügt | BO/Abl. 52/2011 |
 | Art. 17 Abs. 3 | 21.12.2011 | 01.01.2012 | eingefügt | BO/Abl. 52/2011 |
 | Art. 23 Abs. 1, d) | 21.12.2011 | 01.01.2012 | geändert | BO/Abl. 52/2011 |
+| Art. 33 | 25.04.2018 | 04.05.2018 | aufgehoben | BO/Abl. 18/2018 |
 | Art. 33 Abs. 2 | 29.06.2005 | 01.08.2005 | geändert | BO/Abl. 30/2005 |
 | Art. 33 Abs. 2 | 19.12.2007 | 01.01.2008 | geändert | BO/Abl. 52/2007 |
 | Art. 34 Abs. 1 | 21.12.2011 | 01.01.2012 | geändert | BO/Abl. 52/2011 |
@@ -616,6 +620,8 @@ CSW BO/Abl. 24/2003
 | Art. 39c | 21.12.2011 | 01.01.2012 | eingefügt | BO/Abl. 52/2011 |
 | Art. 40 Abs. 1 | 21.12.2011 | 01.01.2012 | geändert | BO/Abl. 52/2011 |
 | Art. 40 Abs. 3 | 21.12.2011 | 01.01.2012 | geändert | BO/Abl. 52/2011 |
+| Titel T1 | 25.04.2018 | 04.05.2018 | eingefügt | BO/Abl. 18/2018 |
+| Art. T1-1 | 25.04.2018 | 04.05.2018 | eingefügt | BO/Abl. 18/2018 |
 | Titel A1 | 11.06.2003 | 01.06.2003 | eingefügt | BO/Abl. 24/2003 |
 | Art. A1-1 | 11.06.2003 | 01.06.2003 | eingefügt | BO/Abl. 24/2003 |
 | Titel A2 | 11.06.2003 | 01.06.2003 | eingefügt | BO/Abl. 24/2003 |
