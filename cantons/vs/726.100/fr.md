@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "726.100"
 title: "Verordnung über das öffentliche Beschaffungswesen"
 lang: "fr"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/97902/fr"
+version: "2018-05-04"
+source: "https://www.lexfind.ch/tolv/97904/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19205"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Ordonnance
 sur les marchés publics
-du 11.06.2003 (état 01.01.2012)
+du 11.06.2003 (état 04.05.2018)
 
 Le Conseil d'Etat du canton du Valais
 vu l'accord intercantonal sur les marchés publics du 15 mars 2001 (AIMP);
@@ -763,29 +763,13 @@ de l'appel d'offres public ou de l'invitation.
 Il ne peut créer de consortium que s'il a obtenu l'accord de tous les partenaires avant l'adjudication.
 2
 
+Art. 33 *
+
 14
 
+…
+
 726.100
-Art. 33
-
-Adjudication des marchés subventionnés
-
-Les propositions d'adjudication de travaux de construction, de services et
-de fournitures subventionnés doivent être approuvées, avant l'adjudication,
-par l'instance cantonale compétente.
-1
-
-La compétence d'approbation des propositions d'adjudication est déterminée de la même manière que celle valant pour les compétences financières
-telles que fixées par l'article 32 de la loi sur la gestion et le contrôle administratifs et financiers du canton du 24 juin 1980 ainsi que par l'ordonnance
-concernant la délégation de compétences financières du Conseil d'Etat aux
-départements et aux services du 29 juin 2005. *
-2
-
-Lorsque le montant de la subvention ne dépasse pas 5'000 francs, ces
-marchés subventionnés peuvent être attribuées par l'adjudicateur sans l'approbation de l'instance cantonale. La décision doit être communiquée au
-service compétent.
-3
-
 Art. 34
 
 Adjudication et publication de l'adjudication du marché
@@ -818,9 +802,6 @@ f) *
 …
 …
 
-15
-
-726.100
 En outre et pour toutes les adjudications, hormis celles passées selon la
 procédure de gré à gré au sens de l'article 12 LcAIMP, l'adjudicateur publie,
 au plus tard dans les 72 jours après l'adjudication du marché, un communiqué qui paraît dans le Bulletin officiel du canton du Valais. Si l'appel d'offres
@@ -853,6 +834,9 @@ Interruption, répétition et renouvellement de la procédure
 L'adjudicateur peut interrompre la procédure pour des raisons importantes.
 1
 
+15
+
+726.100
 2
 
 La procédure peut être répétée ou renouvelée notamment lorsque:
@@ -878,13 +862,10 @@ gré.
 Art. 36
 1
 
-16
-
 Révocation de l'adjudication
 
 L'adjudication peut être révoquée aux conditions de l'article 23.
 
-726.100
 Art. 37
 
 Conclusion du contrat
@@ -908,6 +889,9 @@ Le Service administratif et juridique du département en charge de l’économie
 publics et conseille les adjudicateurs.
 1
 
+16
+
+726.100
 Le Service de protection des travailleurs et des relations du travail surveille le respect des dispositions relatives à la protection des travailleurs et
 aux conditions de travail et de salaires dans les secteurs régis par un
 contrat-type de travail ou dans lesquels il n’existe pas de conventions collectives de travail.
@@ -934,9 +918,6 @@ L’adjudicateur contrôlé et l’adjudicataire sont tenus de collaborer avec l
 organes de surveillance.
 4
 
-17
-
-726.100
 Art. 39a * Surveillance de la procédure
 Toute procédure d'adjudication doit être documentée et contrôlée par l’adjudicateur selon le contenu des directives édictées par le département en
 charge de l'économie.
@@ -954,6 +935,9 @@ en charge de l'économie adresse à l’adjudicateur contrôlé un rapport consi
 Avant l’établissement du rapport définitif, l’adjudicateur contrôlé peut formuler ses observations et fournir des explications complémentaires.
 2
 
+17
+
+726.100
 Art. 39c * Surveillance de l'exécution
 Lors de la conclusion du contrat, l'adjudicateur s'assure de sa conformité
 avec la procédure menée.
@@ -979,18 +963,13 @@ annuelle et en transmet une copie à la Confédération. *
 La statistique contient les indications suivantes:
 
 a)
-
-18
-
-la valeur des marchés adjugés au-dessus des valeurs-seuils, estimée
-globalement et distinguée par catégories d'adjudicateurs;
-
-726.100
 b)
 
 c)
 d)
 
+la valeur des marchés adjugés au-dessus des valeurs-seuils, estimée
+globalement et distinguée par catégories d'adjudicateurs;
 la valeur estimée des marchés adjugés au-dessus des valeurs-seuils,
 distinguées par catégories d'adjudicateurs et répartie par marchés de
 construction, de fournitures et de prestations de services;
@@ -1014,6 +993,11 @@ Les dossiers relatifs aux marchés publics doivent être conservés au minimum d
 Les dossiers comprennent:
 
 a)
+18
+
+l'appel d'offres ou la communication directe;
+
+726.100
 b)
 c)
 d)
@@ -1021,7 +1005,6 @@ e)
 f)
 g)
 
-l'appel d'offres ou la communication directe;
 les documents d'appel d'offres ou de l'invitation;
 le procès-verbal d'ouverture des offres;
 la correspondance relative à la procédure;
@@ -1042,9 +1025,12 @@ travaux et fournitures du 9 avril 1986.
 La présente ordonnance sera publiée au Bulletin officiel pour entrer en vigueur le 1er juin 2003.
 2
 
-19
+T1 Disposition transitoire de la modification du 25.04.2018 *
+Art. T1-1 *
+Les demandes d’approbation pendantes lors de l’entrée en vigueur du
+présent acte législatif sont traitées selon le nouveau droit.
+1
 
-726.100
 A1 Annexe 1 à l'article 15 *
 Art. A1-1 * Documents pouvant être exigés pour accompagner l’offre
 1
@@ -1057,6 +1043,16 @@ c)
 d)
 e)
 
+extrait du registre du commerce;
+extrait du registre des poursuites et faillites;
+attestations du Service des contributions;
+attestation du respect des conditions de travail et du paiement des
+cotisations et contributions sociales;
+déclaration portant sur le nombre et la fonction des personnes occupées au sein de l’entreprise durant les trois années qui ont précédé
+l’appel d’offres;
+19
+
+726.100
 f)
 
 g
@@ -1072,16 +1068,11 @@ m)
 n)
 o)
 p)
+q)
+r)
 
 20
 
-extrait du registre du commerce;
-extrait du registre des poursuites et faillites;
-attestations du Service des contributions;
-attestation du respect des conditions de travail et du paiement des
-cotisations et contributions sociales;
-déclaration portant sur le nombre et la fonction des personnes occupées au sein de l’entreprise durant les trois années qui ont précédé
-l’appel d’offres;
 déclaration portant sur les ressources humaines mobilisables, sur
 l’engagement fixe ou sur le recrutement temporaire de ces personnes
 et sur les moyens techniques à disposition pour exécuter le marché à
@@ -1103,14 +1094,10 @@ plan d’organisation du chantier;
 programme des travaux;
 analyse des prix (notamment pour les positions-clef);
 dessins, échantillons et modèles;
-
-726.100
-q)
-r)
-
 attestation d’assurances en matière de responsabilité civile et de dégâts matériels;
 information sur la formation d’apprentis.
 
+726.100
 A2 Annexe 2 à l'article 26 *
 Art. A2-1 * Appel d’offres en matière de concours
 L’appel d’offres en matière de concours a pour but d’inciter les intéressés
@@ -1295,18 +1282,21 @@ Art. 39
 21.12.2011
 21.12.2011
 21.12.2011
+25.04.2018
 
 01.01.2012
 01.01.2012
 01.01.2012
 01.01.2012
 01.01.2012
+04.05.2018
 
 Art. 39a
 Art. 39b
 Art. 39c
 Art. 40 al. 1
 Art. 40 al. 3
+Art. 33
 
 première
 version
@@ -1357,6 +1347,7 @@ introduit
 introduit
 modifié
 modifié
+abrogé
 
 22
 
@@ -1405,6 +1396,34 @@ BO/Abl. 52/2011
 BO/Abl. 52/2011
 BO/Abl. 52/2011
 BO/Abl. 52/2011
+BO/Abl. 18/2018
+
+726.100
+Décision
+25.04.2018
+25.04.2018
+
+Entrée en
+vigueur
+04.05.2018
+04.05.2018
+
+Elément
+
+Modification
+
+Source publication
+
+Titre T1
+Art. T1-1
+
+introduit
+introduit
+
+BO/Abl. 18/2018
+BO/Abl. 18/2018
+
+23
 
 726.100
 
@@ -1442,6 +1461,7 @@ Art. 17 al. 2, d)
 Art. 17 al. 2, e)
 Art. 17 al. 3
 Art. 23 al. 1, d)
+Art. 33
 Art. 33 al. 2
 Art. 33 al. 2
 Art. 34 al. 1
@@ -1478,6 +1498,7 @@ Art. 38
 21.12.2011
 21.12.2011
 21.12.2011
+25.04.2018
 29.06.2005
 19.12.2007
 21.12.2011
@@ -1514,6 +1535,7 @@ Art. 38
 01.01.2012
 01.01.2012
 01.01.2012
+04.05.2018
 01.08.2005
 01.01.2008
 01.01.2012
@@ -1540,18 +1562,18 @@ Art. 39b
 Art. 39c
 Art. 40 al. 1
 Art. 40 al. 3
+Titre T1
+Art. T1-1
 Titre A1
 Art. A1-1
-Titre A2
-Art. A2-1
 
 21.12.2011
 21.12.2011
 21.12.2011
 21.12.2011
 21.12.2011
-11.06.2003
-11.06.2003
+25.04.2018
+25.04.2018
 11.06.2003
 11.06.2003
 
@@ -1560,10 +1582,12 @@ Art. A2-1
 01.01.2012
 01.01.2012
 01.01.2012
+04.05.2018
+04.05.2018
 01.06.2003
 01.06.2003
-01.06.2003
-01.06.2003
+
+24
 
 Modification
 
@@ -1592,6 +1616,7 @@ modifié
 introduit
 introduit
 modifié
+abrogé
 modifié
 modifié
 modifié
@@ -1641,6 +1666,7 @@ BO/Abl. 52/2011
 BO/Abl. 52/2011
 BO/Abl. 52/2011
 BO/Abl. 52/2011
+BO/Abl. 18/2018
 BO/Abl. 30/2005
 BO/Abl. 52/2007
 BO/Abl. 52/2011
@@ -1661,9 +1687,35 @@ BO/Abl. 52/2011
 BO/Abl. 52/2011
 BO/Abl. 52/2011
 BO/Abl. 52/2011
-BO/Abl. 24/2003
-BO/Abl. 24/2003
+BO/Abl. 18/2018
+BO/Abl. 18/2018
 BO/Abl. 24/2003
 BO/Abl. 24/2003
 
-23
+726.100
+Elément
+
+Décision
+
+Titre A2
+Art. A2-1
+
+11.06.2003
+11.06.2003
+
+Entrée en
+vigueur
+01.06.2003
+01.06.2003
+
+Modification
+
+Source publication
+
+introduit
+introduit
+
+BO/Abl. 24/2003
+BO/Abl. 24/2003
+
+25

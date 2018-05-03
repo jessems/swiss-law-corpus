@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "726.100"
 title: "Verordnung über das öffentliche Beschaffungswesen"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/97902/de"
+version: "2018-05-04"
+source: "https://www.lexfind.ch/tolv/97904/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19205"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Verordnung
 über das öffentliche Beschaffungswesen
-vom 11.06.2003 (Stand 01.01.2012)
+vom 11.06.2003 (Stand 04.05.2018)
 
 Der Staatsrat des Kantons Wallis
 eingesehen die Interkantonale Vereinbarung über das öffentliche Beschaffungswesen vom 15. März 2001 (IVöB);
@@ -736,23 +736,9 @@ verschiedene Anbieter vergeben, wenn er dies in den öffentlichen Ausschreibungs
 Er kann nur ein Konsortium unter Voraussetzung bilden, als er das Einverständnis aller Partner vor der Vergabe eingeholt hat.
 2
 
-Art. 33
+Art. 33 *
 
-Zuschlag subventionierter Arbeiten
-
-Die Vergabevorschläge von subventionierten Bauarbeiten, Dienstleistungen und Lieferungen müssen vor deren Zuschlag durch die zuständige
-kantonale Instanz genehmigt werden.
-1
-
-Die Zuständigkeit für die Genehmigung der Vergabevorschläge ist bestimmt gemäss der Finanzkompetenz, wie sie in Artikel 32 des Gesetzes
-über die Geschäftsführung und den Finanzhaushalt des Kantons und deren
-Kontrolle vom 24. Juni 1980 und in der Verordnung betreffend die Delegation von finanziellen Kompetenzen des Staatsrates an die Departemente und
-Dienststellen vom 29. Juni 2005 festgelegt ist. *
-2
-
-Wenn der Subventionsbetrag 5'000 Franken nicht übersteigt, können diese subventionierten Arbeiten durch den Auftraggeber ohne Genehmigung
-der kantonalen Instanz zugeteilt werden. Die Verfügung muss der zuständigen Dienststelle zugestellt werden.
-3
+…
 
 Art. 34
 
@@ -765,9 +751,6 @@ und freihändigen Verfahren in Ausnahmefällen ist der Zuschlag eine Verfügung,
 Auf Anfrage muss der Auftraggeber dem Anbieter innerhalb von fünf Tagen die wesentlichen Gründe seiner Nichtberücksichtigung bekannt geben. *
 2
 
-15
-
-726.100
 Wenn jedoch das Angebot des Zuschlagsempfängers nicht das preisgünstigste ist, muss die Zuschlagsverfügung zusätzlich zum Namen des Zuschlagsempfängers und zum Zuschlagsbetrag die Tabelle der Angebotsbewertung enthalten. Die Tabelle der Angebotsbewertung beinhaltet mindestens die Zuschlagskriterien und eventuellen Unterkriterien, deren Gewichtung sowie die Noten des Zuschlagsempfängers und des Verfügungsadressaten, beziehungsweise die Klassierung des Verfügungsadressaten. *
 3
 
@@ -785,6 +768,9 @@ f) *
 …
 …
 
+15
+
+726.100
 Im übrigen und für alle Zuschläge, mit Ausnahme derjenigen im freihändigen Verfahren gemäss Artikel 12 kGIVöB, Auftraggeber veröffentlicht zusätzlich spätestens 72 Tage nach dem Zuschlag eine Bekanntmachung, in
 Form einer Mitteilung im Amtsblatt des Kantons Wallis. Wenn die Ausschreibung auf der elektronischen Plattform der Schweiz veröffentlicht wurde, publiziert der Auftraggeber die Mitteilung ebenfalls auf derselben Plattform. *
 4
@@ -820,18 +806,13 @@ Das Verfahren kann wiederholt oder neu durchgeführt werden, wenn namentlich:
 a)
 
 b)
-
-16
+c)
+d)
 
 kein Angebot eingereicht wurde, das die in der Ausschreibung oder
 den Ausschreibungsunterlagen festgelegten Kriterien und technischen
 Anforderungen erfüllt;
 aufgrund veränderter Rahmenbedingungen oder wenn Wettbewerbsverzerrungen aufgrund des Verhaltens der Anbieter festgestellt wird;
-
-726.100
-c)
-d)
-
 eine wesentliche Änderung des Projektes erforderlich wurde;
 die Dauer der Angebotsgültigkeit abgelaufen ist.
 
@@ -849,6 +830,9 @@ Der Zuschlag kann unter den Voraussetzungen von Artikel 23 widerrufen
 werden.
 1
 
+16
+
+726.100
 Art. 37
 
 Vertragsabschluss
@@ -885,9 +869,6 @@ Der Rechts- und Verwaltungsdienst des für die Volkswirtschaft zuständigen Depa
 Dienstverhältnisse sind frei in der Durchführung ihrer Untersuchungen.
 1
 
-17
-
-726.100
 Sie können namentlich Untersuchungen wie auch Anhörungen durchführen, und von jedem kontrollierten Auftraggeber alle nützlichen Belege und
 Auskünfte einfordern. Nötigenfalls können sie Experten beiziehen.
 2
@@ -899,6 +880,9 @@ werden, ihnen die zur Auftragserfüllung erforderliche Hilfe zu gewähren.
 Der kontrollierte Auftraggeber und der Zuschlagsempfänger sind verpflichtet, mit den Überwachungsorganen zusammen zu arbeiten.
 4
 
+17
+
+726.100
 Art. 39a * Überwachung des Verfahrens
 Jedes Beschaffungsverfahren ist vom Auftraggeber entsprechend den
 Weisungen des für die Volkswirtschaft zuständigen Departements zu
@@ -929,9 +913,6 @@ auf Durchführung einer Kontrolle ähnlich jenem, welches Artikel 15 Absatz 5
 der vorliegenden Verordnung vorsieht.
 2
 
-18
-
-726.100
 Art. 40
 
 Statistik
@@ -946,12 +927,17 @@ die Volkswirtschaft zuständigen Departements, welcher eine jährliche Statistik
 Die Statistik enthält folgende Angaben:
 
 a)
+
+18
+
+den geschätzten Wert der vergebenen Aufträge über den Schwellenwerten gesamhaft und nach Auftraggeber-Kategorien aufgeteilt;
+
+726.100
 b)
 
 c)
 d)
 
-den geschätzten Wert der vergebenen Aufträge über den Schwellenwerten gesamhaft und nach Auftraggeber-Kategorien aufgeteilt;
 den geschätzten Wert der vergebenen Aufträge über den Schwellenwerten nach Auftraggeber-Kategorien und nach Bau-, Liefer- und
 Dienstleistungsaufträgen aufgeteilt;
 den Gesamtwert der über den Schwellenwerten freihändig vergebenen Aufträge;
@@ -989,9 +975,7 @@ die getroffenen Entscheidungen;
 das berücksichtigte Angebot;
 das Protokoll im Zusammenhang mit den Auftragsvergaben im
 Staatsvertragsbereich und welche im freihändigen Verfahren im Ausnahmefalle vergeben wurden.
-19
 
-726.100
 Art. 42
 
 Schlussbestimmung
@@ -1003,6 +987,14 @@ und die Vergebung von Arbeiten und Lieferungen vom 9. April 1986 auf.
 Die vorliegende Verordnung wird im Amtsblatt veröffentlicht und tritt am
 1. Juni 2003 in Kraft.
 2
+
+19
+
+726.100
+T1 Übergangsbestimmung der Änderung vom 25.04.2018 *
+Art. T1-1 *
+Genehmigungsgesuche, welche zum Zeitpunkt des Inkrafttretens des vorliegenden Gesetzgebungsakts hängig sind, werden nach neuem Recht beurteilt.
+1
 
 A1 Anhang 1 zu Artikel 15 *
 Art. A1-1 * Dokumente, die begleitend zum Angebot eingefordert werden
@@ -1148,6 +1140,9 @@ Beschluss
 21.12.2011
 21.12.2011
 21.12.2011
+25.04.2018
+25.04.2018
+25.04.2018
 
 22
 
@@ -1198,6 +1193,9 @@ Inkrafttreten
 01.01.2012
 01.01.2012
 01.01.2012
+04.05.2018
+04.05.2018
+04.05.2018
 
 Element
 Erlass
@@ -1246,6 +1244,9 @@ Art. 39b
 Art. 39c
 Art. 40 Abs. 1
 Art. 40 Abs. 3
+Art. 33
+Titel T1
+Art. T1-1
 
 Änderung
 Erstfassung
@@ -1294,6 +1295,9 @@ eingefügt
 eingefügt
 geändert
 geändert
+aufgehoben
+eingefügt
+eingefügt
 
 Quelle Publikation
 BO/Abl. 24/2003
@@ -1342,6 +1346,9 @@ BO/Abl. 52/2011
 BO/Abl. 52/2011
 BO/Abl. 52/2011
 BO/Abl. 52/2011
+BO/Abl. 18/2018
+BO/Abl. 18/2018
+BO/Abl. 18/2018
 
 726.100
 
@@ -1369,6 +1376,7 @@ Art. 17 Abs. 2, d)
 Art. 17 Abs. 2, e)
 Art. 17 Abs. 3
 Art. 23 Abs. 1, d)
+Art. 33
 Art. 33 Abs. 2
 Art. 33 Abs. 2
 Art. 34 Abs. 1
@@ -1389,6 +1397,8 @@ Art. 39b
 Art. 39c
 Art. 40 Abs. 1
 Art. 40 Abs. 3
+Titel T1
+Art. T1-1
 Titel A1
 Art. A1-1
 Titel A2
@@ -1417,6 +1427,7 @@ Beschluss
 21.12.2011
 21.12.2011
 21.12.2011
+25.04.2018
 29.06.2005
 19.12.2007
 21.12.2011
@@ -1437,6 +1448,8 @@ Beschluss
 21.12.2011
 21.12.2011
 21.12.2011
+25.04.2018
+25.04.2018
 11.06.2003
 11.06.2003
 11.06.2003
@@ -1465,6 +1478,7 @@ Inkrafttreten
 01.01.2012
 01.01.2012
 01.01.2012
+04.05.2018
 01.08.2005
 01.01.2008
 01.01.2012
@@ -1485,6 +1499,8 @@ Inkrafttreten
 01.01.2012
 01.01.2012
 01.01.2012
+04.05.2018
+04.05.2018
 01.06.2003
 01.06.2003
 01.06.2003
@@ -1513,6 +1529,7 @@ geändert
 eingefügt
 eingefügt
 geändert
+aufgehoben
 geändert
 geändert
 geändert
@@ -1533,6 +1550,8 @@ eingefügt
 eingefügt
 geändert
 geändert
+eingefügt
+eingefügt
 eingefügt
 eingefügt
 eingefügt
@@ -1561,6 +1580,7 @@ BO/Abl. 52/2011
 BO/Abl. 52/2011
 BO/Abl. 52/2011
 BO/Abl. 52/2011
+BO/Abl. 18/2018
 BO/Abl. 30/2005
 BO/Abl. 52/2007
 BO/Abl. 52/2011
@@ -1581,6 +1601,8 @@ BO/Abl. 52/2011
 BO/Abl. 52/2011
 BO/Abl. 52/2011
 BO/Abl. 52/2011
+BO/Abl. 18/2018
+BO/Abl. 18/2018
 BO/Abl. 24/2003
 BO/Abl. 24/2003
 BO/Abl. 24/2003
