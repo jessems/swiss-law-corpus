@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "631.03"
 title: "Règlement concernant la perception de l'impôt cantonal direct, de l'impôt communal direct et de leurs contributions annexes"
 lang: "fr"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/57821/fr"
+version: "2018-05-05"
+source: "https://www.lexfind.ch/tolv/57823/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10943"
 format: "pdf"
 ---
@@ -15,13 +15,11 @@ novembre
 2000
 
 Règlement
-concernant la perception de l'impôt cantonal direct,
-de l'impôt communal direct
-et de leurs contributions annexes
+concernant la perception de l'impôt cantonal direct, de
+l'impôt communal direct et de leurs contributions annexes
 
 Etat au
-er
-1 août 2013
+5 mai 2018
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur les contributions directes (LCdir), du 21 mars 20001);
@@ -66,6 +64,7 @@ Art. 42) 1Le terme général d'échéance de l'impôt sur le revenu et la fortun
 des personnes physiques ainsi que de l'impôt sur le bénéfice et le capital des
 personnes morales est fixé au 31 mars de l'année civile qui suit la période
 fiscale.
+
 o
 
 FO 2000 N 85
@@ -247,7 +246,7 @@ e) frais de
 perception
 
 Art. 204) 1Les sommations adressées conformément à l'article 241 LCdir sont
-soumises à un émolument de 15 francs.
+soumises à un émolument de 20 francs.
 2
 
 Les frais de poursuite sont répartis proportionnellement aux impôts dus à
@@ -298,10 +297,9 @@ e) indemnités
 
 Art. 255) 1La commune dont la perception des impôts directs est effectuée par
 l'Etat au moyen du bordereau unique verse chaque année à l'Etat une
-indemnité de 18 francs 80 par contribuable (personne physique) et de 18
-francs par contribuable (personne morale), dont le nombre est déterminé par la
-statistique figurant dans le rapport annuel du Département des finances et de
-la santé (ci-après: le département).
+indemnité de 20 francs par contribuable (personne physique ou morale), dont
+le nombre est déterminé par la statistique figurant dans le rapport annuel du
+Département des finances et de la santé6) (ci-après: le département).
 2
 
 Ce montant sera revu périodiquement en fonction de l'évolution des frais de
@@ -309,18 +307,23 @@ gestion du bordereau unique et des modifications qui pourraient intervenir
 dans le système de perception.
 
 4)
+
 5)
+
+6)
 
 4
 
-Teneur selon A du 12 septembre 2001 (FO 2001 N° 69)
-Teneur selon A du 26 novembre 2003 (FO 2003 N° 92) et A du 20 février 2006 (FO 2006 N°
+Teneur selon A du 12 septembre 2001 (FO 2001 N° 69) et A du 2 mai 2018 (FO 2018 N° 18)
+avec effet au lendemain de sa publication dans la FO, soit le 5 mai 2018
+Teneur selon A du 26 novembre 2003 (FO 2003 N° 92), A du 20 février 2006 (FO 2006 N°
 er
-15) avec effet rétroactif au 1 janvier 2006. Dans tout le texte, la désignation du département
-a été adaptée en application de l'article 12 de l'A fixant les attributions et l'organisation des
-départements et de la chancellerie d'Etat, du 26 juillet 2013 (FO 2013 N° 31), avec effet au
+15) avec effet rétroactif au 1 janvier 2006 et A du 2 mai 2018 (FO 2018 N° 18) avec effet au
+lendemain de sa publication dans la FO, soit le 5 mai 2018.
+Dans tout le texte, la désignation du département a été adaptée en application de l'article 12
+de l'A fixant les attributions et l'organisation des départements et de la chancellerie d'Etat, du
 er
-1 août 2013.
+26 juillet 2013 (FO 2013 N° 31), avec effet au 1 août 2013.
 
 631.03
 1
@@ -380,7 +383,7 @@ communal dus jusqu'au jour du départ.
 f) couverture des
 frais
 
-Art. 316) 1Lorsque la commune est chargée de la perception du bordereau
+Art. 317) 1Lorsque la commune est chargée de la perception du bordereau
 unique, le Conseil d'Etat arrête la répartition des frais entre l'Etat et la
 commune concernée.
 2
@@ -394,7 +397,7 @@ frais de
 développement
 informatique
 
-Art. 327) La commune participe aux frais de développement initial de
+Art. 328) La commune participe aux frais de développement initial de
 l'application informatique du bordereau unique de l'impôt des personnes
 physiques par un montant forfaitaire unique de 10 francs par contribuable, dont
 le nombre est déterminé par la statistique figurant dans le rapport de gestion
@@ -406,11 +409,11 @@ Abrogations
 
 Art. 33 Sont abrogés:
 a) l'arrêté concernant la perception de l'impôt cantonal direct, de l'impôt
-communal direct et de leurs contributions annexes, du 26 novembre 19978);
+communal direct et de leurs contributions annexes, du 26 novembre 19979);
 
-6)
 7)
 8)
+9)
 
 Teneur selon A du 26 novembre 2003 (FO 2003 N° 92)
 Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
@@ -420,18 +423,18 @@ FO 1997 N° 92
 
 631.03
 b) l'arrêté concernant l'échéance de l'impôt direct communal lorsque l'impôt
-direct cantonal est perçu en plusieurs tranches, du 17 décembre 19849);
+direct cantonal est perçu en plusieurs tranches, du 17 décembre 198410);
 c) l'arrêté concernant la perception par l'Etat des impôts directs cantonaux et
-communaux au moyen d'un bordereau unique, du 21 août 198510);
+communaux au moyen d'un bordereau unique, du 21 août 198511);
 d) l'arrêté concernant la perception par les communes des impôts directs
 cantonaux et communaux au moyen d'un bordereau unique, du 21 août
-198511);
+198512);
 e) l'arrêté concernant la perception des impôts cantonal et communal directs
 et de leurs contributions annexes dus par les personnes morales, du 21
-décembre 199412);
+décembre 199413);
 f) les arrêtés concernant l'adhésion de communes au système de perception
 des impôts directs cantonaux et communaux au moyen d'un bordereau
-unique antérieurs au présent arrêté13);
+unique antérieurs au présent arrêté14);
 g) toute convention contraire passée entre l'Etat et certaines communes.
 Entrée en vigueur
 et exécution
@@ -448,19 +451,19 @@ Le département est chargé de veiller à l'exécution du présent règlement, q
 sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-Disposition transitoire à la modification du 20 février 200614)
+Disposition transitoire à la modification du 20 février 200615)
 Cette modification (art. 25) est applicable à toutes les indemnités facturées aux
 communes après l'entrée en vigueur de l'arrêté.
 
-9)
+10)
 
 RLN X 448
 RLN XI 191
-11)
-RLN XI 194
 12)
-FO 1994 N° 100
+RLN XI 194
 13)
+FO 1994 N° 100
+14)
 RLN XI 308
 RLN XII 178
 RLN XIII 212
@@ -477,9 +480,9 @@ FO 1997 N° 4
 FO 1998 N° 6
 FO 1998 N° 28
 FO 1999 N° 9
-14)
+15)
 er
 Teneur selon A du 20 février 2006 (FO 2006 N° 15) avec effet rétroactif au 1 janvier 2006
-10)
+11)
 
 6
