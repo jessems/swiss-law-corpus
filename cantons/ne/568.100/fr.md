@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "568.100"
 title: "Arrêté d'exécution du concordat sur les entreprises de sécurité"
 lang: "fr"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/61300/fr"
+version: "2018-05-05"
+source: "https://www.lexfind.ch/tolv/61301/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11584"
 format: "pdf"
 ---
@@ -18,8 +18,7 @@ Arrêté
 d'exécution du concordat sur les entreprises de sécurité
 
 Etat au
-er
-1 janvier 2015
+5 mai 2018
 
 Le Conseil d’Etat de la République et Canton de Neuchâtel,
 vu le concordat du 18 octobre 1996 sur les entreprises de sécurité1);
@@ -296,7 +295,7 @@ a) autorisation d'exploiter
 500.–
 – refus ................................................................................. 300.– à 500.–
 b) autorisation d'engager ou d'exercer
-– octroi / renouvellement / conditionnelle ..............................
+– octroi / renouvellement / avec ou sans charges .................
 300.–
 – refus ................................................................................. 200.– à 300.–
 – temporaire (octroi, refus, retrait, forfait par agent) ..............
@@ -332,27 +331,31 @@ g) reconnaissance d'autorisations ou de certificats de capacité
 émanant de cantons ne disposant pas de législation
 équivalent au CES.................................................................. 200.– à 300.–
 h) duplicata d'une carte de légitimation .......................................
-i) approbation / refus des matériels utilisés ................................
+
 20)
 
-20.–
-100.–
+50.–
 
 Teneur selon A du 30 août 2004 (FO 2004 N° 68) et A du 26 novembre 2014 (FO 2014 N°
 er
 48) avec effet au 1 janvier 2015
 21)
-Teneur selon A du 15 novembre 2006 (FO 2006 N° 88), A du 14 janvier 2009 (FO 2009 N° 2)
+Teneur selon A du 14 janvier 2009 (FO 2009 N° 2), A du 26 novembre 2014 (FO 2014 N°
 er
-et A du 26 novembre 2014 (FO 2014 N° 48) avec effet au 1 janvier 2015
+48) avec effet au 1 janvier 2015 et A du 25 juin 2018 (FO 2018 N° 26) avec effet rétroactif
+au 5 mai 2018
 
 4
 
 568.100
+i) approbation / refus des matériels utilisés ................................
+
+100.–
+
 2
 
-Dans la mesure où elle nécessite la rédaction d'une décision, l'autorisation
-conditionnelle est soumise à un émolument supplémentaire de 100 francs.
+Les décisions et/ou les courriers émis par l’autorité compétente, notamment
+ceux avec charges, peuvent être soumis à un émolument de 110 à 200 francs.
 3
 
 Lorsqu'une fourchette est prévue, le montant de l'émolument est fixé en
