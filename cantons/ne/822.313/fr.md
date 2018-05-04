@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "822.313"
 title: "Arrêté fixant les émoluments de surveillance des caisses de compensation pour allocations familiales"
 lang: "fr"
-version: "2016-12-01"
-source: "https://www.lexfind.ch/tolv/64408/fr"
+version: "2018-05-05"
+source: "https://www.lexfind.ch/tolv/64409/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12341"
 format: "pdf"
 ---
@@ -19,8 +19,7 @@ fixant les émoluments de surveillance des caisses de
 compensation pour allocations familiales
 
 Etat au
-er
-1 décembre 2016
+5 mai 2018
 
 Le Conseil d’Etat de la République et Canton de Neuchâtel,
 vu la loi d'introduction de la loi fédérale sur les allocations familiales
@@ -34,11 +33,12 @@ arrête:
 Emoluments
 
 Article premier3) 1Le secrétariat général du département de l’économie et de
-l’action sociale perçoit les émoluments:
+l’action sociale perçoit les émoluments suivants:
 – émolument annuel de base .......................................................
-1200 francs
+1.500 francs
 – reconnaissance d'une caisse (art. 17 LILAFam) ........................
-de 300 à 1500 francs
+de 300 à 1.500
+francs
 – admission d'une caisse (art. 19 LILAFam) .................................
 de 100 à 500 francs
 – examen de modifications statutaires ou
@@ -46,13 +46,15 @@ réglementaires (art. 13 LILAFam) ..............................................
 de 100 à 400 francs
 – décision constatant des insuffisances (art. 12
 LILAFam) ..................................................................................
-de 300 à 2000 francs
+de 300 à 2.000
+francs
 – mesures de substitution prises en cas
 en fonction des coûts
 d'insuffisance constatée (art. 12 LILAFam) ................................engendrés
 – retrait de reconnaissance ou interdiction de
 pratiquer (art. 17 ou 19 LILAFam) ..............................................
-de 200 à 1000 francs
+de 200 à 1.000
+francs
 – dissolution (art. 16 LILAFam) .....................................................
 de 100 à 500 francs
 – fusion (art. 15 LILAFam) ............................................................
@@ -61,11 +63,6 @@ de 100 à 500 francs
 devant être remis en vertu des dispositions
 légales ou réglementaires ou sur demande de
 l'autorité de surveillance ............................................................ 50 francs
-– dès le deuxième rappel .............................................................200 francs
-2
-
-Lorsque le tarif est indiqué sous forme de fourchette, l'émolument est fixé en
-fonction du temps consacré par l'autorité de surveillance.
 
 o
 
@@ -76,11 +73,18 @@ RSN 822.10
 RSN 822.101
 3)
 er
-Teneur selon A du 23 novembre 2016 (FO 2016 N° 47) avec effet au 1 décembre 2016
+Teneur selon A du 23 novembre 2016 (FO 2016 N° 47) avec effet au 1 décembre 2016 et A
+du 2 mai 2018 (FO 2018 N° 18) avec effet au lendemain de sa publication dans la FO, soit le
+5 mai 2018
 
 1
 
 822.313
+– dès le deuxième rappel .............................................................200 francs
+2
+
+Lorsque le tarif est indiqué sous forme de fourchette, l'émolument est fixé en
+fonction du temps consacré par l'autorité de surveillance.
 Abrogation
 
 Art. 2 L'arrêté fixant les émoluments de surveillance des caisses de
