@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "400.10"
 title: "Règlement général sur l'accueil des enfants"
 lang: "fr"
-version: "2017-06-01"
-source: "https://www.lexfind.ch/tolv/53693/fr"
+version: "2018-05-05"
+source: "https://www.lexfind.ch/tolv/53695/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10098"
 format: "pdf"
 ---
@@ -18,8 +18,7 @@ Règlement
 général sur l'accueil des enfants (REGAE)
 
 Etat au
-er
-1 juin 2017
+5 mai 2018
 
 Le Conseil d’Etat de la République et Canton de Neuchâtel,
 vu l’article 316 du code civil suisse (CC), du 10 décembre 19071);
@@ -847,18 +846,18 @@ effective de la place réservée.
 4Aucune facturation supplémentaire au coût de l'accueil n'est admise.
 
 CHAPITRE 7
-Émoluments
-Émolument
+Emoluments
+Emolument
 d'autorisation (art.
 5)
 
-Art. 58 1La délivrance, le renouvellement ou le retrait d'une autorisation
-donne lieu à la perception d'un émolument fixé à 250 francs.
+Art. 5833) 1La délivrance, le renouvellement ou le retrait d'une autorisation
+donne lieu à la perception d'un émolument fixé à 262 francs 50.
 2
 
 Les parents d'accueil de jour affiliés à un organisme de coordination reconnu
 par le service sont exonérés.
-Émolument de
+Emolument de
 surveillance (art.
 7)
 
@@ -871,7 +870,7 @@ des contrôles ordinaires, l'autorité peut percevoir un émolument entre 250 et
 
 L'émolument est fixé en fonction du temps nécessaire à la surveillance, de
 son importance et de sa difficulté.
-Émolument de
+Emolument de
 dérogation (art.
 18)
 
@@ -887,26 +886,30 @@ Les textes suivants sont abrogés:
 
 a) règlement d'application de l'ordonnance réglant le placement d'enfants à
 des fins d'entretien et en vue d'adoption (RAOPEE), du 13 novembre
-200233);
+200234);
 b) règlement d'application de la loi sur les structures d'accueil de la petite
-enfance (RALSAPE), du 5 juin 200234);
+enfance (RALSAPE), du 5 juin 200235);
 c) arrêté fixant le montant des subventions forfaitaires octroyées aux
-structures d'accueil de la petite enfance, du 27 mars 200635);
-d) arrêté fixant le prix de référence de la journée pour les structures d'accueil
-de la petite enfance, du 5 juin 200236);
+structures d'accueil de la petite enfance, du 27 mars 200636);
+
 33)
 
-FO 2002 N° 87
-FO 2002 N° 42
-35)
-FO 2006 N° 24
+Teneur selon A du 2 mai 2018 (FO 2018 N° 18) avec effet au lendemain de sa publication
+dans la FO, soit le 5 mai 2018
 34)
+FO 2002 N° 87
+35)
+FO 2002 N° 42
+36)
+FO 2006 N° 24
 
 11
 
 400.10
+d) arrêté fixant le prix de référence de la journée pour les structures d'accueil
+de la petite enfance, du 5 juin 200237);
 e) arrêté fixant le prix de référence de la journée pour les structures d'accueil
-parascolaire, du 10 janvier 201137).
+parascolaire, du 10 janvier 201138).
 Dispositions
 transitoires
 1. Subventionnement des
@@ -955,8 +958,8 @@ L'article 54, alinéa 3, entre en vigueur le 1er août 2012.
 Le présent règlement sera publié dans la Feuille officielle et inséré au Recueil
 de la législation neuchâteloise.
 
-36)
 37)
+38)
 
 12
 
