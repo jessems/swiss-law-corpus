@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "813.319"
 title: "Arrêté fixant les émoluments pour l'octroi d'autorisations en matière de main-d'œuvre étrangère"
 lang: "fr"
-version: "2008-06-01"
-source: "https://www.lexfind.ch/tolv/52977/fr"
+version: "2018-05-05"
+source: "https://www.lexfind.ch/tolv/52979/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9964"
 format: "pdf"
 ---
@@ -15,8 +15,11 @@ mai
 2008
 
 Arrêté
-fixant les émoluments pour l'octroi d'autorisations
-en matière de main-d'œuvre étrangère
+fixant les émoluments pour l'octroi d'autorisations en
+matière de main-d'œuvre étrangère
+
+Etat au
+5 mai 2018
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi fédérale sur les étrangers (LEtr), du 16 décembre 20051);
@@ -31,46 +34,42 @@ arrête:
 Article premier Le présent arrêté fixe les émoluments perçus auprès de
 l’employeur pour chaque décision rendue et prestation fournie en matière de
 main-d'œuvre étrangère par le service des migrations.
-Art. 2 Les émoluments perçus pour les décisions d'autorisation de travail
+Art. 25) Les émoluments perçus pour les décisions d'autorisation de travail
 rendues en application de l'ordonnance fédérale relative à l'admission, au
 séjour et à l'exercice d'une activité lucrative, sont les suivants:
 a) décision préalable pour l'exercice d'une activité lucrative
-salariée initiale (art. 83, let. a, OASA) ...............................
+salariée initiale (art. 83, let. a OASA) ................................
 
-400.–
+800.–
 
 b) décision préalable pour l'exercice d'une activité lucrative
-indépendante initiale (art. 83, let. a, OASA) ......................
+indépendante initiale (art. 83, let. a OASA) .......................
 
-400.–
+800.–
 
 c) décision préalable pour l'exercice d'une activité lucrative
 de courte durée salariée (art. 19 OASA) ...........................
 
-200.–
+400.–
 
 d) autorisation d'exercer une activité non contingentée de
 quatre mois au maximum .................................................
 
-200.–
+400.–
 
 e) autorisation de passage d'une activité lucrative salariée à
-une activité lucrative à titre d'indépendant (art 83, let. c,
+une activité lucrative à titre d'indépendant (art. 83, let. c
 OASA) ..............................................................................
 
 200.–
 
 f) autorisation de travail frontalière .......................................
 
-200.–
+400.–
 
 g) décision préalable pour l'exercice d'une activité lucrative,
 de son renouvellement et de changement d'emploi pour
 les requérants d'asile et les personnes admises à titre
-provisoire (art. 83, al. 2, OASA) ........................................
-
-100.–
-
 o
 
 FO 2008 N 28
@@ -82,10 +81,17 @@ RS 142.209
 RS 142.201
 4)
 RSN 152.150
+5)
+Teneur selon A du 2 mai 2018 (FO 2018 N° 18) avec effet au lendemain de sa publication
+dans la FO, soit le 5 mai 2018
 
 1
 
 813.319
+provisoire (art. 83, al. 2 OASA) .........................................
+
+100.–
+
 h) renouvellement de l'autorisation de travail frontalière .......
 
 100.–
@@ -95,43 +101,34 @@ accessoire pour étudiants .................................................
 
 100.–
 
-j) décision tendant à la fixation, à la confirmation ou à la
-modification du nombre maximal d'artistes de cabaret (art.
-34 OASA) .........................................................................
+j) abrogée
+k) abrogée
+l) autres autorisations d'exercer une activité lucrative ..........
 
 400.–
 
-k) autorisation de travail pour artiste de cabaret (art. 34
-OASA) ..............................................................................
-
-200.–
-
-l) autres autorisations d'exercer une activité lucrative ..........
-
-200.–
-
 m) décision de refus ..............................................................
 
-150.– à 400.–
+400.–
 
 n) autres décisions ...............................................................
 
-200.– à 400.–
+250.–
 
-Art. 3 Un émolument est perçu lorsqu'une sanction ou une menace de
+Art. 36) Un émolument est perçu lorsqu'une sanction ou une menace de
 sanction est prononcée, en application de l'article 122 LEtr, à l'égard de
 l'employeur:
 a) menace (avertissement) de décision de rejet ou de rejet
 partiel de demandes d'autorisation de travail concernant
 des travailleurs étrangers .................................................
 
-100.– à 300.–
+200.–
 
 b) décision de rejet ou de rejet partiel de demandes
 d'autorisation de travail concernant des travailleurs
 étrangers (sanction) ..........................................................
 
-100.– à 500.–
+400.–
 
 Art. 4 Les émoluments prélevés pour les décisions rendues et les prestations
 fournies peuvent être majorés jusqu'au double des montants maximaux pour
@@ -157,12 +154,16 @@ en réclamer le remboursement au travailleur étranger.
 Art. 8 Les demandes déposées après le 1er juin 2008 sont soumises aux
 nouveaux émoluments.
 Art. 9 L'arrêté concernant les émoluments prélevés par l'office de la maind'œuvre étrangère en application de l'ordonnance fédérale limitant le nombre
-des étrangers, du 18 décembre 19965), est abrogé.
+des étrangers, du 18 décembre 19967), est abrogé.
 
-5)
+6)
+
+7)
 
 2
 
+Teneur selon A du 2 mai 2018 (FO 2018 N° 18) avec effet au lendemain de sa publication
+dans la FO, soit le 5 mai 2018
 FO 1996 N° 97
 
 813.319
