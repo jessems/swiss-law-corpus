@@ -3,90 +3,69 @@ jurisdiction: "NE"
 number: "442.24"
 title: "Arrêté fixant le tarif des émoluments perçus en application de la loi sur l'archivage"
 lang: "fr"
-version: "2015-04-01"
-source: "https://www.lexfind.ch/tolv/64617/fr"
+version: "2018-05-05"
+source: "https://rsn.ne.ch/DATA/program/books/rsne/htm/442.24.htm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12414"
-format: "pdf"
+format: "portal-html"
 ---
 
-442.24
-4
-mars
-2015
+4 mars 2015
 
-Arrêté
-fixant le tarif des émoluments perçus en application de la
-loi sur l'archivage
+Arrêté fixant le tarif des émoluments perçus en application de la loi sur l'archivage
+
+[^1]
+
+Etat au 5 mai 2018
 
 Le Conseil d’Etat de la République et Canton de Neuchâtel,
-vu la loi sur l'archivage (LArch), du 22 février 20111);
-vu que les titres et fonctions cités dans le présent arrêté s'entendent aussi bien
-au masculin qu'au féminin;
-sur la proposition du conseiller d'Etat, chef du Département de la justice, de la
-sécurité et de la culture,
+
+vu la loi sur l'archivage (LArch), du 22 février 2011[^2];
+
+vu que les titres et fonctions cités dans le présent arrêté s'entendent aussi bien au masculin qu'au féminin;
+
+sur la proposition du conseiller d'Etat, chef du Département de la justice, de la sécurité et de la culture,
+
 arrête:
 
-CHAPITRE PREMIER
+# CHAPITRE PREMIER Dispositions générales
 
-Dispositions générales
-But
+###### Article premier But
 
-Article premier Le présent arrêté fixe les émoluments perçus par l'office des
-archives en application de la loi sur l'archivage (LArch), du 22 février 2011, et
-de ses dispositions d'exécution.
+Le présent arrêté fixe les émoluments perçus par l'office des archives en application de la loi sur l'archivage (LArch), du 22 février 2011, et de ses dispositions d'exécution.
 
-CHAPITRE 2
-Émoluments
-Copies certifiées
-conformes
+# CHAPITRE 2 Émoluments
 
-Art. 2 1Sur demande, les copies de documents archivés sont certifiées
-conformes en apposant sur chaque page la signature du chef de l'office ou de
-son adjoint et le sceau de l'office.
-2
+###### Art. 2[^3] Copies certifiées conformes
 
-Un émolument de 10 francs est perçu par page certifiée conforme.
+<sup>1</sup> Sur demande, les copies de documents archivés sont certifiées conformes en apposant sur chaque page la signature du chef de l'office ou de son adjoint et le sceau de l'office.
 
-3
+<sup>2</sup> Un émolument de 10 frs 50 est perçu par page certifiée conforme.
 
-Un émolument de 20 francs est perçu par demande au titre de frais
-administratifs.
-Reproductions
-numériques
+<sup>3</sup> Un émolument de 21 francs par demande est perçu au titre de frais administratifs.
 
-Art. 3 1Sur demande, l'office réalise des reproductions numériques de
-documents archivés, au tarif de 5 francs par page.
-2
+###### Art. 3[^4] Reproductions numériques
 
-Un émolument de 20 francs est perçu par demande au titre de frais
-administratifs.
-Recherches
-supplémentaires
+<sup>1</sup> Sur demande, l'office réalise des reproductions numériques de documents archivés, au tarif de 5 frs 25 par page.
 
-Art. 4 Les recherches supplémentaires telles que définies à l'article 23, alinéa
-3 du règlement d'exécution de la loi sur l'archivage, du 29 avril 2013 2), sont
-facturées au tarif de 80 francs par heure.
+<sup>2</sup> Un émolument de 21 francs est perçu par demande au titre de frais administratifs.
 
-o
+###### Art. 4[^5] Recherches supplémentaires
 
-FO 2015 N 9
-1)
-RSN 442.20
-2)
-RSN 442.23
+Les recherches supplémentaires telles que définies à l'article 23, alinéa 3 du règlement d'exécution de la loi sur l'archivage, du 29 avril 2013[^6], sont facturées au tarif de 84 francs par heure.
 
-1
+# CHAPITRE 3 Dispositions finales
 
-442.24
-CHAPITRE 3
-Dispositions finales
-Entrée en vigueur
+###### Art. 5 Entrée en vigueur
 
-Art. 5 Le présent arrêté entre en vigueur le 1er avril 2015.
+Le présent arrêté entre en vigueur le 1<sup>er</sup> avril 2015.
 
-Publication
+###### Art. 6 Publication
 
-Art. 6 Le présent arrêté sera publié dans la Feuille officielle et inséré au
-Recueil systématique de la législation neuchâteloise.
+Le présent arrêté sera publié dans la Feuille officielle et inséré au Recueil systématique de la législation neuchâteloise.
 
-2
+[^1]: FO 2015 No 9
+[^2]: RSN 442.20
+[^3]: Teneur selon A du 2 mai 2018 (FO 2018 N° 18) avec effet au lendemain de sa publication dans la FO, soit le 5 mai 2018
+[^4]: Teneur selon A du 2 mai 2018 (FO 2018 N° 18) avec effet au lendemain de sa publication dans la FO, soit le 5 mai 2018
+[^5]: Teneur selon A du 2 mai 2018 (FO 2018 N° 18) avec effet au lendemain de sa publication dans la FO, soit le 5 mai 2018
+[^6]: RSN 442.23
