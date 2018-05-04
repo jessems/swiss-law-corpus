@@ -3,182 +3,106 @@ jurisdiction: "NE"
 number: "150.22"
 title: "Règlement d’exécution de la loi sur la publication des actes officiels"
 lang: "fr"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/64770/fr"
+version: "2018-05-05"
+source: "https://rsn.ne.ch/DATA/program/books/rsne/htm/150.22.htm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12475"
-format: "pdf"
+format: "portal-html"
 ---
 
-150.22
-30
-novembre
-2016
+30 novembre 2016
 
-Règlement
-d’exécution de la loi sur la publication des actes officiels
-(RELPAO)
+Règlement d’exécution de la loi sur la publication des actes officiels (RELPAO)
 
-État au
-er
-1 janvier 2017
+[^1]
+
+État au 5 mai 2018
 
 Le Conseil d’État de la République et Canton de Neuchâtel,
-vu la loi sur la publication des actes officiels (LPAO), du 27 septembre 20161) ;
+
+vu la loi sur la publication des actes officiels (LPAO), du 27 septembre 2016[^2];
+
 sur la proposition de son président,
+
 arrête :
 
-Champ
-Article premier Le Conseil d’État peut décider de ne pas publier un arrêté de
-d'application de
-portée générale et abstraite ou un règlement aux conditions cumulatives
-l'article 4, alinéa 1,
-suivantes :
-lettre a LPAO
+###### Article premier Champ d'application de l'article 4, alinéa 1, lettre a LPAO
 
-a) la publication est susceptible de provoquer un trouble à l’ordre public ou une
-atteinte à la sécurité publique ;
-b) l’acte dont il est renoncé à la publication peut être porté à la connaissance
-de son cercle de destinataires par d’autres moyens.
-Abonnement à la
-Feuille officielle
+Le Conseil d’État peut décider de ne pas publier un arrêté de portée générale et abstraite ou un règlement aux conditions cumulatives suivantes :
 
-Art. 2 1L'abonnement à la Feuille officielle s'effectue par l'intermédiaire du
-guichet sécurisé unique, selon les indications figurant dans ce dernier.
-2
+- a) la publication est susceptible de provoquer un trouble à l’ordre public ou une atteinte à la sécurité publique ;
+- b) l’acte dont il est renoncé à la publication peut être porté à la connaissance de son cercle de destinataires par d’autres moyens.
 
-Le prix de l'abonnement annuel est de 50 francs.
+###### Art. 2[^3] Abonnement à la Feuille officielle
 
-Achat au numéro
-de la Feuille
-officielle
+<sup>1</sup> L'abonnement à la Feuille officielle s'effectue par l'intermédiaire du guichet sécurisé unique, selon les indications figurant dans ce dernier.
 
-Art. 3 1L'achat au numéro de la Feuille officielle s'effectue par l'intermédiaire
-du guichet sécurisé unique, selon les indications figurant dans ce dernier.
-2
+<sup>2</sup> Le prix de l'abonnement annuel est de 53 francs.
 
-Chaque numéro de la Feuille officielle est vendu au prix de 3 francs.
+###### Art. 3[^4] Achat au numéro de la Feuille officielle
 
-3
+<sup>1</sup> L'achat au numéro de la Feuille officielle s'effectue par l'intermédiaire du guichet sécurisé unique, selon les indications figurant dans ce dernier.
 
-Les numéros achetés sont délivrés au format électronique.
+<sup>2</sup> Chaque numéro de la Feuille officielle est vendu au prix de 4 francs.
 
-Copie certifiée
-conforme d’une
-publication
+<sup>3</sup> Les numéros achetés sont délivrés au format électronique.
 
-Art. 4 1Une copie certifiée conforme de chaque publication effectuée dans la
-Feuille officielle peut être obtenue exclusivement auprès de la chancellerie
-d'État.
-2
+###### Art. 4 Copie certifiée conforme d’une publication
 
-Toute personne requérant une copie conforme d’une notification personnelle
-dont elle n’est pas la destinataire directe doit justifier d’un intérêt. L’autorité
-ayant requis la publication de la notification est présumée avoir un intérêt à
-l’obtention d’une copie conforme.
-3
+<sup>1</sup> Une copie certifiée conforme de chaque publication effectuée dans la Feuille officielle peut être obtenue exclusivement auprès de la chancellerie d'État.
 
-Un émolument de 20 francs est perçu pour chaque copie conforme délivrée.
+<sup>2</sup> Toute personne requérant une copie conforme d’une notification personnelle dont elle n’est pas la destinataire directe doit justifier d’un intérêt. L’autorité ayant requis la publication de la notification est présumée avoir un intérêt à l’obtention d’une copie conforme.
 
-4
+<sup>3</sup> Un émolument de 20 francs est perçu pour chaque copie conforme délivrée.
 
-Les copies conformes de publications requises par l’autorité dont elles
-émanent sont délivrées gratuitement.
+<sup>4</sup> Les copies conformes de publications requises par l’autorité dont elles émanent sont délivrées gratuitement.
 
-o
+###### Art. 5 Modalités de consultation de la Feuille officielle auprès de la chancellerie d’État
 
-FO 2016 N 48
-1)
-RSN 150.20
+<sup>1</sup> Un exemplaire de chaque numéro de la Feuille officielle est à disposition du public auprès de la chancellerie d'État et consultable sur place.
 
-1
+<sup>2</sup> Pour toute photocopie non certifiée conforme, il est dû un émolument de 1 franc.
 
-150.22
-Modalités de
-consultation de la
-Feuille officielle
-auprès de la
-chancellerie d’État
+###### Art. 6 Modalités de consultation de la Feuille officielle auprès des communes
 
-Art. 5 1Un exemplaire de chaque numéro de la Feuille officielle est à
-disposition du public auprès de la chancellerie d'État et consultable sur place.
+<sup>1</sup> Les communes offrent en libre accès la Feuille officielle à leur population, selon l’une des deux modalités suivantes :
 
-Modalités de
-consultation de la
-Feuille officielle
-auprès des
-communes
+- a) mise à disposition à l’un de leurs guichets d’un exemplaire imprimé ;
+- b) mise à disposition d’un terminal informatique permettant la lecture de la Feuille officielle sous forme électronique.
 
-Art. 6 1Les communes offrent en libre accès la Feuille officielle à leur
-population, selon l’une des deux modalités suivantes :
+<sup>2</sup> Tout autre mode de diffusion de la Feuille officielle par les communes n'est pas autorisé.
 
-2
+###### Art. 7 Modalités de publication
 
-Pour toute photocopie non certifiée conforme, il est dû un émolument de
-1 franc.
+<sup>1</sup> Toute demande de publication doit parvenir à la chancellerie d’État - 48 heures au moins avant la publication souhaitée.
 
-a) mise à disposition à l’un de leurs guichets d’un exemplaire imprimé ;
-b) mise à disposition d’un terminal informatique permettant la lecture de la
-Feuille officielle sous forme électronique.
-2
+<sup>2</sup> Les demandes de publication sont adressées à la chancellerie d’État par l’intermédiaire du guichet sécurisé unique.
 
-Tout autre mode de diffusion de la Feuille officielle par les communes n'est
-pas autorisé.
-Modalités de
-publication
+<sup>3</sup> Font exception les actes du Grand Conseil et du Conseil d’État, ainsi que les publications concernant les marchés publics, qui sont adressés à la chancellerie conformément aux indications de cette dernière.
 
-Art. 7 1Toute demande de publication doit parvenir à la chancellerie d’État 48 heures au moins avant la publication souhaitée.
-2
+###### Art. 8[^5] Émolument perçu pour chaque publication
 
-Les demandes de publication sont adressées à la chancellerie d’État par
-l’intermédiaire du guichet sécurisé unique.
-3
+<sup>1</sup> Les publications donnent lieu à la perception de l'émolument suivant :
 
-Font exception les actes du Grand Conseil et du Conseil d’État, ainsi que les
-publications concernant les marchés publics, qui sont adressés à la
-chancellerie conformément aux indications de cette dernière.
-Émolument perçu
-pour chaque
-publication
+- a) 32 francs pour une page A4 ou fraction de page A4 ;
+- b) 64 francs pour plus d’une page A4.
 
-Art. 8
+<sup>2</sup> Les services de l’État et les autorités judiciaires sont dispensés de l’émolument sauf dans les cas où la loi leur permet de le refacturer à un tiers, en particulier le destinataire d’une notification.
 
-1
+###### Art. 9 Protection des données
 
-Les publications donnent lieu à la perception de l'émolument suivant :
+<sup>1</sup> La chancellerie d'État est maître du fichier au sens de la Convention intercantonale relative à la protection des données et à la transparence dans les cantons du Jura et de Neuchâtel (CPDT-JUNE), du 9 mai 2012[^6].
 
-a) 30 francs pour une page A4 ou fraction de page A4 ;
-b) 60 francs pour plus d’une page A4.
-2
+<sup>2</sup> La gestion des données de la Feuille officielle s'effectue par l'intermédiaire du guichet sécurisé unique.
 
-Les services de l’État et les autorités judiciaires sont dispensés de
-l’émolument sauf dans les cas où la loi leur permet de le refacturer à un tiers,
-en particulier le destinataire d’une notification.
-Protection des
-données
+###### Art. 10 Entrée en vigueur et publication
 
-Art. 9 1La chancellerie d'État est maître du fichier au sens de la Convention
-intercantonale relative à la protection des données et à la transparence dans
-les cantons du Jura et de Neuchâtel (CPDT-JUNE), du 9 mai 20122).
-2
+<sup>1</sup> Le présent règlement entre en vigueur le 1<sup>er</sup> janvier 2017.
 
-La gestion des données de la Feuille officielle s'effectue par l'intermédiaire du
-guichet sécurisé unique.
-Entrée en vigueur
-et publication
+<sup>2</sup> Il sera publié dans la Feuille officielle et inséré au Recueil de la législation neuchâteloise.
 
-Art. 10
-
-1
-
-Le présent règlement entre en vigueur le 1er janvier 2017.
-
-2
-
-Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
-neuchâteloise.
-
-2)
-
-2
-
-RSN 150.30
+[^1]: FO 2016 No 48
+[^2]: RSN 150.20
+[^3]: Teneur selon A du 2 mai 2018 (FO 2018 N° 18) avec effet au lendemain de sa publication dans la FO, soit le 5 mai 2018
+[^4]: Teneur selon A du 2 mai 2018 (FO 2018 N° 18) avec effet au lendemain de sa publication dans la FO, soit le 5 mai 2018
+[^5]: Teneur selon A du 2 mai 2018 (FO 2018 N° 18) avec effet au lendemain de sa publication dans la FO, soit le 5 mai 2018
+[^6]: RSN 150.30
