@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "806.15"
 title: "Arrêté fixant les émoluments perçus par le service de la consommation et des affaires vétérinaires (SCAV)"
 lang: "fr"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/55398/fr"
+version: "2018-05-05"
+source: "https://www.lexfind.ch/tolv/55400/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10426"
 format: "pdf"
 ---
@@ -19,8 +19,7 @@ fixant les émoluments perçus par le service de la
 consommation et des affaires vétérinaires (SCAV)
 
 Etat au
-er
-1 janvier 2017
+5 mai 2018
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur les denrées alimentaires (LDAl), du 9 octobre 19921);
@@ -82,7 +81,7 @@ RSN 933.10; teneur selon A du 15 février 2017 (FO 2017 N° 7) avec effet rétro
 janvier 2017
 15)
 RSN 941.01; teneur selon A du 15 février 2017 (FO 2017 N° 7) avec effet rétroactif au 1er
-janvier 20171
+janvier 2017
 
 1
 
@@ -90,7 +89,6 @@ janvier 20171
 sur la proposition du conseiller d'Etat, chef du Département du développement
 territorial et de l'environnement,
 arrête:
-
 Tarif horaire
 
 Article premier16) Les prestations des collaborateurs sont fixées selon le tarif
@@ -190,11 +188,10 @@ er
 1 janvier 2017
 17)
 er
-Teneur selon A du 17 décembre 2014 (FO 2015 N° 4) avec effet au 1 janvier 2015, A du 13
+Teneur selon A du 13 mai 2015 (FO 2015 N° 20) avec effet rétroactif au 1 mai 2015, A du
 er
-mai 2015 (FO 2015 N° 20) avec effet rétroactif au 1 mai 2015 et A du 15 février 2017 (FO
-er
-2017 N° 7) avec effet rétroactif au 1 janvier 2017
+15 février 2017 (FO 2017 N° 7) avec effet rétroactif au 1 janvier 2017 et A du 2 mai 2018
+(FO 2018 N° 18) avec effet au lendemain de sa publication dans la FO, soit le 5 mai 2018
 
 2
 
@@ -837,7 +834,7 @@ validation d'un certificat pour l'exportation
 
 Fr.
 
-30.–
+40.–
 
 9.5
 
