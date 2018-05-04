@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "133.2"
 title: "Arrêté d'application de la législation fédérale en matière d'établissement de documents d'identité"
 lang: "fr"
-version: "2016-10-01"
-source: "https://www.lexfind.ch/tolv/60808/fr"
+version: "2018-05-05"
+source: "https://www.lexfind.ch/tolv/60810/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11508"
 format: "pdf"
 ---
@@ -19,12 +19,11 @@ d'application de la législation fédérale en matière
 d'établissement de documents d'identité
 
 État au
-er
-1 octobre 2016
+5 mai 2018
 
 Le Conseil d’État de la République et Canton de Neuchâtel,
 vu l'article 4, alinéa 1, 4a, alinéa 1, et l'article 5, alinéa 1 de la loi fédérale sur
-les documents d'identité des ressortissants suisses (Loi sur les documents
+les documents d'identité des ressortissants suisses (loi sur les documents
 d'identité, LDI), du 22 juin 20011) ;
 vu l'ordonnance sur les documents d'identité des ressortissants suisses
 (ordonnance sur les documents d'identité, OLDI), du 20 septembre 20022) ;
@@ -101,10 +100,12 @@ erronée.
 
 Les rectifications sont portées dans le décompte suivant.
 
+Art. 6a4) Un émolument de 20 francs, entièrement acquis à l’Etat, est perçu
+pour chaque copie conforme d’un document d’identité délivrée.
 Abrogation
 
 Art. 7 L'arrêté d'application de la législation fédérale en matière
-d'établissement de documents d'identité, du 11 décembre 20024), est abrogé.
+d'établissement de documents d'identité, du 11 décembre 20025), est abrogé.
 
 Exécution
 
@@ -127,6 +128,10 @@ neuchâteloise.
 
 4)
 
+5)
+
 2
 
+Introduit par A du 2 mai 2018 (FO 2018 N° 18) avec effet au lendemain de sa publication
+dans la FO, soit le 5 mai 2018
 FO 2002 N° 95
