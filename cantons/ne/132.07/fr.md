@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "132.07"
 title: "Arrêté concernant les émoluments perçus en application de la loi fédérale sur les étrangers"
 lang: "fr"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/55721/fr"
+version: "2018-05-05"
+source: "https://www.lexfind.ch/tolv/55722/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10497"
 format: "pdf"
 ---
@@ -19,8 +19,7 @@ concernant les émoluments perçus en application de la loi
 fédérale sur les étrangers (Aem-LEtr)
 
 Etat au
-er
-1 janvier 2015
+5 mai 2018
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu l’Accord du 21 juin 1999 entre la Confédération suisse, d’une part, et
@@ -394,70 +393,58 @@ montant correspondant à douze émoluments visés aux articles 9, let. a - k, 9c
 Autres décisions
 
 Art. 1118) 1Pour les autres décisions ou prestations du service des migrations,
-les émoluments suivants sont perçus :
+les émoluments suivants sont perçus:
 Fr.
-a) refus d'une autorisation ............................................................
-
-60.– à 350.–
-
+a) refus d'une autorisation ............................................................ 100.– à 400.–
 b) avertissement (menace) de refus de renouvellement, de
-prolongation et de révocation d'une autorisation ainsi que de
-renvoi ......................................................................................
-
-60.– à 350.–
-
-c) refus de renouvellement ou de prolongation d'une
-autorisation, révocation d'une autorisation ou décision de
-renvoi .......................................................................................
-
-60.– à 350.–
-
-d) suspension provisoire de la décision de renvoi .........................
-
-65.–
-
-e) refus d'octroi du délai pendant lequel l’autorisation
+prolongation et de révocation d'une autorisation et menace de
+renvoi ...................................................................................... 100.– à 400.–
+c) menace de révocation d'une autorisation et révocation d'une
+autorisation .............................................................................. 200.– à 500.–
+d) refus de renouvellement ou de prolongation d’une autorisation
+ou décision de renvoi................................................................ 100.– à 400.–
+e) décision de reconsidération ...................................................... 100.– à 400.–
+f) suspension provisoire de la décision de renvoi ......................... 100.–
+g) refus d’octroi du délai pendant lequel l’autorisation
 d’établissement d’un étranger séjournant hors de Suisse
-demeure valable .......................................................................
+demeure valable ......................................................................
 
 65.–
 
-f) autres décisions .......................................................................
+h) autres décisions ....................................................................... 100.– à 400.–
+i) délivrance d’un sauf-conduit .....................................................
 
-60.– à 350.–
+70.–
 
-g) délivrance d'un sauf-conduit ....................................................
+j) prolongation du délai de départ ................................................
 
-50.–
+70.–
 
-h) prolongation du délai de départ ................................................
+k) traitement d'une demande d’information ...................................
 
-50.–
+20.– à 70.–
 
-i) traitement d'une demande d'information ...................................
+l) examen et approbation d’une déclaration de garantie ..............
 
-20.– à 50.–
+30.–
 
-j) examen et approbation d'une déclaration de garantie ..............
+m) établissement d’une attestation ................................................
 
-20.–
+40.–
 
-k) établissement d'une attestation ................................................
-
-20.–
-
-l) prestations effectuées sur demande en dehors des heures
+n) prestations effectuées sur demande en dehors des heures
 normales d’ouverture des bureaux ...........................................
 
-60.–
+80.–
 
-m) validation d'une liste collective, 1 franc par personne, mais au
-maximum 20 francs.
+o) validation d’une liste collective ..................................................
+
+20.–
+
 2
 
-Les décisions de reconsidération, les refus de reconsidération et les
-reconsidérations irrecevables sont soumises aux mêmes émoluments que
-ceux applicables aux demandes initiales.
+Abrogé.
+
 Droit fédéral
 
 Art. 12 Pour le surplus, l'ordonnance fédérale sur les émoluments perçus en
@@ -469,8 +456,9 @@ application de la loi sur les étrangers est applicable.
 er
 
 Introduit par A du 11 juin 2014 (FO 2014 N° 24) avec effet rétroactif au 1 décembre 2013
-Teneur selon A du 2 février 2011 (FO 2011 N° 5) avec effet rétroactif au 24 janvier 2011 et A
-du 11 juin 2014 (FO 2014 N° 24) avec effet immédiat
+Teneur selon A du 11 juin 2014 (FO 2014 N° 24) avec effet immédiat, A du 2 mai 2018 (FO
+2018 N° 18) avec effet au lendemain de sa publication dans la FO, soit le 5 mai 2018 et A du
+25 juin 2018 (FO 2018 N° 26) avec effet rétroactif au 5 mai 2018
 
 5
 
