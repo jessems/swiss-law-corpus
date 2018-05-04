@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 5 05.01"
 title: "Règlement d’application de la loi sur les constructions et les installations diverses"
 lang: "fr"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/176309/fr"
+version: "2018-05-05"
+source: "https://www.lexfind.ch/tolv/176313/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31498"
 format: "pdf"
 ---
@@ -306,7 +306,8 @@ constructions voisines, pour permettre d’apprécier l’intégration du projet
 4 Pour les établissements dont les constructions et les installations sont soumises à la loi fédérale sur le travail dans
 l’industrie, l’artisanat et le commerce, du 13 mars 1964, ou à la loi fédérale sur l’assurance-accidents, du 20 mars 1981, une
 série complète des documents et plans énumérés à l’alinéa 2, lettres f, k, l et o, doit porter le visa d’examen de l’office
-cantonal de l’inspection et des relations du travail (département de la sécurité et de l’économie(115)).
+cantonal de l’inspection et des relations du travail (département de la sécurité et de l’économie). Sont réservés les cas visés
+à l'article 14 du règlement d'application de la loi sur l'inspection et des relations du travail, du 23 février 2005.(129)
 5 Qu'il y ait ou non obligation de construire un abri de protection civile au sens de la législation fédérale, les plans des soussols ou, si la construction n'en comporte pas, ceux du rez-de-chaussée joints à la demande doivent porter le visa
 d'approbation accordé par l’office cantonal de la protection de la population et des affaires militaires.(109)
 6 (111)
@@ -326,15 +327,14 @@ autant d'exemplaires supplémentaires qu'il est nécessaire.(119)
 2 Il y a lieu de joindre notamment les plans et documents suivants :(119)
 
 a) extrait du plan d'ensemble, lequel peut être obtenu soit sur le guichet cartographique de la mensuration officielle,
-
 soit auprès d'un ingénieur-géomètre officiel, avec indication de la ou des parcelles concernées (5 ex.);(119)
 b) extrait du plan cadastral conforme aux alinéas 2 et 4 de l'article 7 de l'ordonnance fédérale sur la mensuration
 officielle, du 18 novembre 1992, obtenu soit sur le guichet cartographique de la mensuration officielle, soit auprès d'un
 ingénieur-géomètre officiel. Sur ce plan, la construction à démolir est teintée en jaune, de telle sorte qu'il soit facile de
 la déterminer (5 ex.);(119)
 c) (108)
-d) (88)
 
+d) (88)
 e) (119)
 
 f) 4 jeux de photographies témoignant de l’état intérieur et extérieur du bâtiment;(66)
@@ -358,8 +358,8 @@ encore été délivré.(119)
 
 d'un ouvrage séparé et d'une certaine importance est traitée comme une demande nouvelle et distincte.(119)
 3 La demande complémentaire doit être adressée au département sur formule officielle, en 10 exemplaires, respectivement
-5 exemplaires en cas de travaux soumis à la procédure accélérée. Dans le but d'accélérer l'instruction d'une demande
 
+5 exemplaires en cas de travaux soumis à la procédure accélérée. Dans le but d'accélérer l'instruction d'une demande
 impliquant le recueil de nombreux préavis ou en fonction de l'importance de l'objet, le département peut solliciter un nombre
 inférieur ou supérieur d'exemplaires. Le dossier de la demande complémentaire est limité aux pièces additionnelles utiles et
 joint au dossier de la demande principale dont il reçoit le numéro, suivi d'un indice. Les modifications doivent figurer sur les
@@ -393,7 +393,6 @@ c) (108)
 d) (88)
 
 e) un plan situant les arbres à abattre et à conserver, en précisant, pour ces derniers, les mesures de protection
-
 envisagées; les emplacements réservés pour de nouvelles plantations doivent pareillement être mentionnés;(66)
 f) plan des canalisations d’évacuation des eaux usées et pluviales existantes et à construire, jusqu’aux points de
 déversement aux collecteurs en indiquant les diamètres et niveaux (5 ex.);(123)
@@ -430,9 +429,7 @@ exemplaires.(108)
 3 L’article 9, alinéas 3 et 4, sont applicables par analogie à la demande accélérée.
 
 4 En cas d'application de l'article 3, alinéa 7, lettre a, de la loi, les plans et documents à joindre à la demande accélérée sont
-
 ceux énumérés à l'article 9 du présent règlement. Il en est de même pour le nombre d'exemplaires à fournir.(123)
-
 Art. 10C(96) Prolongation
 En cas de prolongation de l'autorisation de construire, la durée de validité des autorisations visées par l'article 4, alinéa 6, de
 la loi est prolongée jusqu'à l'échéance de validité reportée de l'autorisation de construire.
@@ -452,8 +449,8 @@ A2, A1 et A0). De plus, ils doivent être pliés au format A4 (210/297 mm), form
 désignation.(29)
 
 4 Toutes les demandes d’autorisation doivent être datées et signées par le propriétaire de l’immeuble intéressé, ainsi que par
-
 le requérant ou l'éventuel mandataire professionnellement qualifié, conformément à l’article 2, alinéa 3, de la loi.(119)
+
 Art. 12(111) Servitudes
 Les servitudes de distances et vues droites doivent être énoncées, en principe, dans la forme suivante : « Il est constitué sur
 la parcelle n° ..... (fonds servant) au profit de la parcelle n° ..... (fonds dominant) et au profit de l’Etat de Genève une
@@ -532,11 +529,11 @@ Art. 19(19) Décision
 Section 3(21) Modes de calcul
 Art. 20 Niveau inférieur du gabarit
 1 Pour le calcul du gabarit, le point de référence au sol est mesuré conformément aux dispositions du plan d'aménagement
+
 ou des prescriptions du département ou, à défaut, à partir du niveau moyen du terrain naturel adjacent.(88)
-
 2 En bordure des voies en pente, le point de référence est mesuré à l'axe des sections de façades, conformément aux
-
 dispositions des articles 35, alinéa 2, et 63, alinéa 2, de la loi (voir croquis n° VI).(123)
+
 3 Le point de référence du sol du gabarit des constructions situées à l'angle de 2 rues en pente est mesuré du niveau moyen
 des 2 rues.(88)
 4 Pour les constructions basses ou de peu d’importance, édifiées à la limite de propriété, le niveau considéré est celui de la
@@ -615,12 +612,12 @@ solaire.(8)
 
 Art. 28 Distances sur angles
 1 Pour calculer, sur les angles, les distances entre constructions et limites de propriété ou entre 2 bâtiments, on raccorde par
-
 des courbes tangentes la limite des distances nécessaires à chaque façade (voir croquis n° VIII).(123)
-2 Des dérogations à ce principe (vues droites croisées) peuvent être accordées, sur préavis de la commission d’architecture,
 
+2 Des dérogations à ce principe (vues droites croisées) peuvent être accordées, sur préavis de la commission d’architecture,
 dans les première, deuxième et troisième zones, si elles sont nécessaires à la construction de maisons d’angle dans les
 groupes de maisons en voie d’achèvement.
+
 Art. 29(123) Rapports de surface
 La surface des constructions, selon l'article 59 de la loi, comprend les constructions annexes faisant corps avec le bâtiment
 principal, à l’exclusion de celles qui seraient admises comme constructions de peu d’importance.
@@ -703,7 +700,6 @@ Art. 36 Pose de citerne
 L’avis des travaux d’étanchéité du local et de la citerne doit parvenir au département 8 jours avant le début de ceux-ci.
 
 Section 4A(51) Cadastre technique du sous-sol
-
 Art. 36A(51) Report au cadastre technique du sous-sol
 Lorsque la réalisation d’une construction ou de tout autre ouvrage entraîne une occupation permanente du sous-sol par des
 objets tels qu’ancrages, parois moulées, pieux de fondation, conduites, etc., le bénéficiaire de l’autorisation est tenu de
@@ -784,8 +780,8 @@ Art. 44(17) Constructions à proximité de l’hôpital cantonal
 1 Il est interdit d’établir ou d’exploiter, à l’intérieur du périmètre délimité par le plan n° 25590-610, des constructions qui,
 
 compte tenu de la protection particulièrement étendue dont doivent jouir les établissements hospitaliers, sont soumises aux
-dispositions des articles 14 et 121 de la loi.(39)
 
+dispositions des articles 14 et 121 de la loi.(39)
 2 Sont notamment interdites les constructions qui peuvent être, par leur nature, leur exploitation ou le trafic qu’elles
 
 provoquent, la source ou la cause de dangers, de bruits, d’émanations ou d’autres inconvénients qui ne peuvent être tolérés
@@ -949,8 +945,8 @@ Dérogations et prolongations de délais
 ces exigences sont disproportionnées. Les dérogations et les prolongations de délai sont accordées sur demande écrite par
 l'office chargé de l'énergie, par voie de décision administrative, dans un délai de 3 mois, sur préavis des services
 concernés.(121)
-Art. 56B(100) Construction de bâtiments publics
 
+Art. 56B(100) Construction de bâtiments publics
 Par bâtiments publics au sens de l'article 113, alinéa 2, de la loi, on entend les bâtiments comprenant des locaux
 administratifs ou des logements construits par des collectivités publiques, des établissements ou corporations de droit public
 ou par des fondations immobilières de droit public.
@@ -1026,8 +1022,8 @@ Section 7 Installations de chauffage
 Art. 70(123) Autorisation
 Les installations de production de chaleur, notamment celles destinées au chauffage des locaux, à la production d’eau chaude
 ou à des usages industriels, ne peuvent être établies sans autorisation de construire. Cette disposition est applicable aux
-installations dont la puissance est supérieure à 70 kW. Leur renouvellement, leur transformation et leur entretien ne sont pas
 
+installations dont la puissance est supérieure à 70 kW. Leur renouvellement, leur transformation et leur entretien ne sont pas
 soumis à autorisation de construire.
 Art. 71 Réservoirs de combustible
 1 Dans toutes les catégories de constructions, les réservoirs de combustible liquide nécessaires aux installations de
@@ -1093,8 +1089,8 @@ Seules ont le droit d’établir, de modifier ou de réparer une installation é
 d’une autorisation écrite, délivrée à cet effet par les Services industriels de Genève ou par l’inspection fédérale des
 installations à courant fort.
 [Art. 92, 93](17)
-Art. 94(9) Inspections
 
+Art. 94(9) Inspections
 1 Le département peut faire procéder par les Services industriels de Genève à des inspections des installations d’électricité,
 notamment lorsque celles-ci ne sont pas régulièrement contrôlées par un organe compétent.
 2 Il prescrit les mesures jugées nécessaires pour l’entretien et le bon fonctionnement de ces installations ainsi que pour la
@@ -1164,11 +1160,11 @@ Art. 105C(24) Serrure à double cylindre
 
 actionner indépendamment le pêne dormant; cette serrure est installée par le propriétaire et à ses frais.
 2 L’entaille inférieure est réservée au cylindre de service; ce dernier est posé exclusivement par les Services industriels de
-
 Genève aux frais du propriétaire.
-3 L’entaille supérieure doit être munie d’un cylindre privé dont les caractéristiques sont laissées au choix du propriétaire qui
 
+3 L’entaille supérieure doit être munie d’un cylindre privé dont les caractéristiques sont laissées au choix du propriétaire qui
 est responsable de sa mise en place.
+
 Art. 105D(24) Changement des cylindres
 1 Les Services industriels de Genève, après consultation du département, du service d'incendie et de secours de la Ville de
 
@@ -1245,8 +1241,8 @@ pourvus à cet effet d’un obstacle incombustible approprié.
 
 Art. 119 Cours
 La ventilation des cours doit être assurée par des ouvertures suffisantes.
-Art. 120(11) W.-C.
 
+Art. 120(11) W.-C.
 Les W.-C. des appartements doivent comporter au minimum une cuvette à siège.
 Art. 121 Distribution
 L’eau doit être distribuée dans tous les W.-C., salles d’eau, cuisines et buanderies.
@@ -1302,7 +1298,6 @@ services communs, doivent pouvoir être éclairés instantanément et de manièr
 2 Doivent être éclairés en permanence :
 
 a) les voies d'évacuation telles que couloirs, escaliers et cages d'escaliers des établissements hébergeant des
-
 personnes, des grands magasins ainsi que des locaux destinés à recevoir un grand nombre de personnes;(123)
 b) les parkings collectifs.
 
@@ -1382,8 +1377,8 @@ Art. 172(123) Cabine de projection
 Dans les cinémas et auditoriums, tout appareil de projection cinématographique avec pellicules inflammables doit être placé
 dans une cabine formant une cellule coupe-feu; le système de ventilation de celle-ci doit permettre l’isolement par rapport à
 la salle et autres locaux recevant du public.
-Art. 173(74)
 
+Art. 173(74)
 Art. 174(27)
 Art. 175(123)
 [Art. 176, 177, 178, 179, 180](74)
@@ -1530,7 +1525,6 @@ et séparées par une distance, mesurée le long de l’axe de la chaussée, inf
 6 Le département peut déroger à la présente disposition s’il ne s’agit pas de construire ou de transformer une station-
 
 service ou un poste de distribution de carburants et pour autant que la dérogation soit compatible avec les exigences de la
-
 circulation.
 
 Section 5 Stationnement et utilisation de roulottes
@@ -1574,7 +1568,6 @@ Art. 227 Constructions en limite de propriété
 que :
 
 a) des murs en attente;
-
 b) des constructions basses;
 c) des constructions de peu d’importance;
 d) des constructions en sous-sol.
@@ -1655,8 +1648,8 @@ base inférieure des jours (croquis n° IV).(123)
 2 Des constructions de peu d’importance peuvent être édifiées sur cour, aux conditions prévues à l’alinéa précédent.
 
 Section 4 Quatrième zone
-Art. 238 Gabarits de hauteur
 
+Art. 238 Gabarits de hauteur
 Tant sur rue que sur cour, les constructions ne doivent pas dépasser les gabarits figurés au croquis n° III (voir également :
 modes de calcul, articles 20 à 31).
 Art. 239(123) Profondeur des constructions
@@ -1802,7 +1795,8 @@ Art. 257(117) Tarif des émoluments
 Enregistrement d’une demande
 
 1 Pour l'enregistrement des demandes d'autorisation de construire, lesquelles comprennent également les demandes de
-renseignements, l'émolument s'élève à 250 F par demande. Aucune demande d’autorisation n’est enregistrée tant que
+
+renseignements, l'émolument s'élève à 250 francs par demande. Aucune demande d’autorisation n’est enregistrée tant que
 l’émolument y relatif n’a pas été acquitté.(123)
 Emoluments d’autorisation
 
@@ -1815,9 +1809,10 @@ Autorisations de construire et de démolir
 3 Pour les décisions sur demandes d'autorisation de construire, l’émolument est, sous réserve des alinéas 4 à 12,
 
 proportionnel à la surface de plancher utile dont l’édification, cas échéant la démolition, est projetée; l’émolument de base
-s'élève à 50 F par unité de surface de 10 m2; il est indivisible.(123)
+s'élève à 50 francs par unité de surface de 10 m2; il est indivisible.(123)
 4 Pour les aménagements extérieurs tels que remblayages, aménagements routiers, terrains de sport, ainsi que les
-ouvrages liés à l'exploitation agricole, l’émolument de base s'élève de 10 F par unité de surface de 10 m2; il est
+
+ouvrages liés à l'exploitation agricole, l’émolument de base s'élève de 10 francs par unité de surface de 10 m2 ; il est
 
 indivisible.(123)
 
@@ -1826,13 +1821,13 @@ Dépôts de liquides inflammables
 5 Pour les autorisations de construire et la mise en service de dépôts de liquides inflammables, l’émolument est, sous
 
 réserve de dispositions contraires, proportionnel à la contenance des réservoirs dont l’édification, cas échéant la démolition,
-est projetée; l’émolument de base s'élève à 5 F par unité de volume de 1 000 litres; il est indivisible.(123)
+est projetée; l’émolument de base s'élève à 5 francs par unité de volume de 1 000 litres; il est indivisible.(123)
 Ascenseurs et monte-charges
 
-6 Pour les autorisations de construire d'ascenseurs et monte-charges, l'émolument s'élève à 180 F.(123)
+6 Pour les autorisations de construire d'ascenseurs et monte-charges, l'émolument s'élève à 180 francs.(123)
 Places de stationnement
 
-7 Pour les places de stationnement, l’émolument de base s'élève de 50 F par unité de surface de 10 m2; il est
+7 Pour les places de stationnement, l’émolument de base s'élève de 50 francs par unité de surface de 10 m2 ; il est
 indivisible.(123)
 
 Autorisations complémentaires
@@ -1846,18 +1841,17 @@ de surface de plancher utile supplémentaire, l'émolument d'autorisation s'él�
 7.(123)
 Demandes de renseignement
 
-10 Pour les réponses relatives à une demande de renseignement, l'émolument consiste en un forfait de 1 250 F; il est
+10 Pour les réponses relatives à une demande de renseignement, l'émolument consiste en un forfait de 1 250 francs; il est
 indivisible.(128)
 
 Suite à une demande préalable ou de démolition
 
 11 Lorsque l'autorisation de construire est délivrée à la suite d'une demande de démolition ou d'une demande préalable,
-l'émolument d'autorisation par unité s'élève à 25 F.(123)
+l'émolument d'autorisation par unité s'élève à 25 francs.(123)
 Prorogations
 
-12 Les décisions de prorogation d'autorisations de construire sont soumises à un émolument qui s'élève de 180 à 1 800 F
-selon l'objet.(123)
-
+12 Les décisions de prorogation d'autorisations de construire sont soumises à un émolument qui s'élève de 180 francs à
+1 800 francs selon l'objet.(123)
 Renonciation
 
 13 Lorsque le requérant renonce, en cours d'instruction, à sa demande d'autorisation de construire, l'émolument perçu est
@@ -1871,19 +1865,19 @@ présenté, en matière d'isolation des embrasures en façade.
 2 Le tarif des émoluments est le suivant :
 a) octroi d'une dérogation, selon la complexité du dossier
 
-de 500 à 5 000 F
+de 500 à 5 000 fr.
 
 b) notification d'une décision d'exécution
 
-100 F
+100 fr.
 
 c) octroi d'une prolongation de délai
 
-100 F
+100 fr.
 
 d) renvoi d'un dossier incomplet ou manifestement mal présenté
 
-100 F
+100 fr.
 
 Art. 259(117)
 
@@ -1906,7 +1900,7 @@ propriétaire.
 Frais divers, émolument, amende
 
 2 La restitution de ces choses est subordonnée au paiement des frais d’évacuation et de gardiennage, d’un émolument fixe
-de 16,50 F et, le cas échéant, de l’amende.(93)
+de 16,50 francs et, le cas échéant, de l’amende.(93)
 
 Art. 263 Interpellation
 1 A l’échéance du délai fixé à l’article 261, alinéa 1, les propriétaires intéressés sont invités, par avis inséré dans la Feuille
@@ -1929,11 +1923,11 @@ selon débours
 
 1° 100 kg par mois
 
-0,70 F
+0,70 fr.
 
 2° 1 m2 ou 1 m3 par mois
 
-1,10 F
+1,10 fr.
 
 Art. 265(39)
 
@@ -1974,21 +1968,6 @@ Modifications du 28 janvier 2015
 vigueur.(119)
 
 Annexes : Croquis I à IX(123)
-Croquis I
-
-Croquis II
-
-Croquis III
-
-Croquis IV-V
-
-Croquis VI
-
-Croquis VII
-
-Croquis VIII
-
-Croquis IX
 
 CROQUIS N° I
 
@@ -2117,7 +2096,6 @@ D
 H
 
 D
-
 1ère ZONE
 2ème ZONE
 
@@ -3124,3 +3102,9 @@ a. : 220, 221, 222, 223, 224, 225
 20.12.2017
 
 01.01.2018
+
+129. n.t. : 9/4
+
+25.04.2018
+
+05.05.2018
