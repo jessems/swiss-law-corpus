@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "A 5 05.01"
 title: "Règlement d’application de la loi sur l’exercice des droits politiques"
 lang: "fr"
-version: "2018-01-31"
-source: "https://www.lexfind.ch/tolv/172986/fr"
+version: "2018-05-05"
+source: "https://www.lexfind.ch/tolv/172988/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31194"
 format: "pdf"
 ---
@@ -222,7 +222,7 @@ L’article 10A s’applique par analogie à l’affichage lors des élections.
 Chapitre VI Organisation du scrutin
 Section 1(12) Vote au local
 Art. 11(23) Indemnité pour la présidence des locaux de vote
-Les présidents et vice-présidents reçoivent une indemnité de 100 F au minimum, versée par la commune.
+Les présidents et vice-présidents reçoivent une indemnité de 100 francs au minimum, versée par la commune.
 Art. 12 Jurés électoraux
 Convocation
 
@@ -403,33 +403,33 @@ Art. 26C(20) Indemnités
 2 Aucune indemnité n'est versée aux jurés professionnels.
 3 Les indemnités constituent des revenus tirés d’une activité lucrative dépendante au sens du droit de l’AVS.
 4 Pour la préparation des opérations électorales, les opérations de dépouillement ainsi que les opérations de clôture, les indemnités suivantes sont versées :
-a) par heure, à raison de 4 heures au minimum 32 F
+a) par heure, à raison de 4 heures au minimum 32 francs
 b) par heure de nuit, entre 24 h et 6 h
 
-54 F
+54 francs
 
 5 En plus des indemnités prévues à l’alinéa 4, les indemnités forfaitaires suivantes sont versées :
 a) indemnité pour un chef de groupe
 
-100 F
+100 francs
 
 b) indemnité pour un chef de salle
 
-150 F
+150 francs
 
 c) indemnité pour un chef de salle adjoint
 
-120 F
+120 francs
 
 d) indemnité pour un chef de service
 
-250 F
+250 francs
 
 e) indemnité pour un chef de service adjoint
 
-150 F
+150 francs
 
-f) indemnité pour un juré de dépouillement délégué par le service dans un local de vote 100 F
+f) indemnité pour un juré de dépouillement délégué par le service dans un local de vote 100 francs
 
 Section 2 Elections au système proportionnel
 Art. 27 Bulletins portant plus de noms que de sièges à pourvoir
@@ -462,32 +462,32 @@ la loi, est fixée comme suit :
 
 a) élection du Grand Conseil
 
-10 000 F
+10 000 francs
 
 b) élections des magistrats du pouvoir judiciaire
 
-1 000 F
+1 000 francs
 
 c) élections des conseillers municipaux de la Ville de Genève
 
-2 000 F(26)
+2 000 francs(26)
 
 d) élections des conseillers municipaux dans les autres communes :
 1° communes jusqu’à 500 électeurs
 
-100 F
+100 francs
 
 2° communes de 501 à 1 000 électeurs
 
-200 F
+200 francs
 
 3° communes de 1 001 à 5 000 électeurs
 
-300 F
+300 francs
 
 4° communes de plus de 5 000 électeurs
 
-400 F (26)
+400 francs (26)
 
 Paiement
 
@@ -497,12 +497,12 @@ Chapitre XII Taxes
 Art. 33(12) Tarifs
 Listes de données personnelles (art. 3B) (15)
 
-1 Le service fournit les listes de données personnelles exclusivement sous forme de fichier électronique et pour un montant de 100 F par fichier.
+1 Le service fournit les listes de données personnelles exclusivement sous forme de fichier électronique et pour un montant de 100 francs par fichier.
 Expédition (art. 62, al. 2, de la loi)
 
-2 Pour les votations et élections communales ou spéciales, le service ou les prestataires désignés par ce dernier facturent les frais de mise sous pli pour un montant de 250 F jusqu'à
-500 électeurs, puis de 250 F par tranche supplémentaire de 500 électeurs. Les frais relatifs à l’acheminement postal et au retour des votes ne sont pas compris dans ce montant et sont
-facturés au prix coûtant directement par la poste.(20)
+2 Pour les votations et élections communales ou spéciales, le service ou les prestataires désignés par ce dernier facturent les frais de mise sous pli pour un montant de 250 francs
+jusqu'à 500 électeurs, puis de 250 francs par tranche supplémentaire de 500 électeurs. Les frais relatifs à l’acheminement postal et au retour des votes ne sont pas compris dans ce
+montant et sont facturés au prix coûtant directement par la poste.(20)
 Impression et matériel électoral (art. 62, al. 2, de la loi)
 
 3 Pour les votations et élections communales ou spéciales, les frais d’impression ou de fourniture de matériel électoral sont facturés par le service au prix coûtant.
@@ -512,16 +512,19 @@ Caution pour frais d’impression (art. 81, al. 4, de la loi)
 peut exiger le dépôt d'une avance en espèces avant de procéder à l'enregistrement de la liste des candidats.
 Contrôle des initiatives et référendums fédéraux (art. 84A, al. 3, de la loi)
 
-5 Le service procède au contrôle des signatures à l’appui des initiatives et référendums fédéraux pour le compte des communes pour un tarif de 0,80 F par signature contrôlée.
-Dépouillement et/ou organisation d'élections spéciales (art. 83A de la loi)
+5 Le service procède au contrôle des signatures à l’appui des initiatives et référendums fédéraux pour le compte des communes pour un tarif de 0,80 franc par signature contrôlée.
+Dépouillement centralisé relatif aux élections communales (art. 83A, al. 2, de la loi)
 
-6 Pour les dépouillements et/ou l'organisation d'élections spéciales effectués par le service pour le compte de tiers, les tarifs sont les suivants :
+6 La facturation aux communes de l'intégralité des frais du dépouillement centralisé relatif aux élections communales est calculée au prorata des votants de chacune d'entre elles. (29)
+Dépouillement et/ou organisation d'élections spéciales (art. 83A, al. 1, de la loi) (29)
+
+7 Pour les dépouillements et/ou l'organisation d'élections spéciales effectués par le service pour le compte de tiers, les tarifs sont les suivants :
 a) pour une votation ou élection au système majoritaire jusqu’à 500 électeurs inscrits et par tranche de 500 électeurs :
-1° 1 000 F par tranche pour la production du matériel électoral et l'affranchissement,
-2° 300 F par tranche pour le matériel de dépouillement et le dépouillement;
+1° 1 000 francs par tranche pour la production du matériel électoral et l'affranchissement,
+2° 300 francs par tranche pour le matériel de dépouillement et le dépouillement;
 b) pour une élection au système proportionnel jusqu’à 500 électeurs inscrits et par tranche de 500 électeurs :
-1° 1 500 F par tranche pour la production du matériel électoral et l'affranchissement,
-2° 500 F par tranche pour le matériel de dépouillement et le dépouillement. (20)
+1° 1 500 francs par tranche pour la production du matériel électoral et l'affranchissement,
+2° 500 francs par tranche pour le matériel de dépouillement et le dépouillement. (29)
 
 Chapitre XIII Dispositions finales et transitoires
 Art. 34 Clause abrogatoire
@@ -1595,9 +1598,11 @@ R d’application de la loi sur l’exercice des droits politiques
 
 18.10.2017
 24.01.2018
+25.04.2018
 
 21.10.2017
 31.01.2018
+05.05.2018
 
 Modifications :
 1. n.t. : 8
@@ -1642,6 +1647,8 @@ n.t. : 4B/6, 4D, 4E/4, 9, 10 phr. 1, annexe 4;
 a. : 32/1c (d. : 32/1d-e >> 32/1c-d)
 27. n.t. : annexe 5
 28. n.t. : annexe 5
+29. n. : (d. : 33/6 >> 33/7) 33/6;
+n.t. : 33/7 (sous-note)
 
 ANNEXE 1 : MODELE DE BILAN POUR LES PARTIS POLITIQUES
 
