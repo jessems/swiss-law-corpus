@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "561.13"
 title: "Arrêté concernant les dispositifs d'alarmes"
 lang: "fr"
-version: "2016-07-01"
-source: "https://www.lexfind.ch/tolv/59228/fr"
+version: "2018-05-05"
+source: "https://www.lexfind.ch/tolv/59230/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11209"
 format: "pdf"
 ---
@@ -18,8 +18,7 @@ Arrêté
 concernant les dispositifs d'alarmes
 
 État au
-er
-1 juillet 2016
+5 mai 2018
 
 Le Conseil d’État de la République et Canton de Neuchâtel,
 vu la loi sur la police (LPol), du 4 novembre 20141) ;
@@ -409,33 +408,33 @@ techniques et d'exploitation ou de fausses alarmes répétées.
 Émoluments
 1. Redevances
 
-Art. 30 1L'établissement d'un dossier en vue de l'octroi d'une autorisation est
-soumis au paiement d'un émolument de 500 francs.
+Art. 302) 1L'établissement d'un dossier en vue de l'octroi d'une autorisation est
+soumis au paiement d'un émolument de 525 francs.
 2
 
 Le raccordement d'une installation d'alarme à la centrale de la police
-neuchâteloise est soumis au paiement d'un émolument de 700 francs.
+neuchâteloise est soumis au paiement d'un émolument de 735 francs.
 3
 
 Tout dispositif d'alarmes relié à la centrale de la police neuchâteloise est
-soumis au paiement d'une taxe annuelle de 1'000 francs. La taxe est
+soumis au paiement d'une taxe annuelle de 1'050 francs. La taxe est
 proportionnelle au nombre de mois lorsque le raccordement a lieu en cours
 d'année civile.
 2. Levée du
 doute
 
-Art. 31 1Si le détenteur d'un dispositif d'alarmes ou le centre collecteur
+Art. 313) 1Si le détenteur d'un dispositif d'alarmes ou le centre collecteur
 d'alarmes ne procède pas à la levée du doute, conformément au chapitre 5 du
-présent arrêté, un émolument de 500 francs lui sera facturé.
+présent arrêté, un émolument de 525 francs lui sera facturé.
 2
 
 Peuvent s'ajouter à ce montant, les frais effectifs de l'intervention de la police
 neuchâteloise, conformément à l'arrêté fixant le tarif des émoluments de la
-police neuchâteloise, du 18 décembre 20132).
+police neuchâteloise, du 18 décembre 20134).
 3. Fausse alarme
 
-Art. 32 1En cas d'intervention de la police neuchâteloise sur une fausse
-alarme, elle perçoit un émolument de 500 francs.
+Art. 325) 1En cas d'intervention de la police neuchâteloise sur une fausse
+alarme, elle perçoit un émolument de 525 francs.
 2
 
 Le commandant de la police neuchâteloise peut ordonner des exceptions si
@@ -459,19 +458,30 @@ Art. 34 1Les frais sont perçus à l'égard de celui qui a demandé l'interventi
 de la police neuchâteloise, notamment auprès :
 a) du détenteur ou du bénéficiaire de l'installation ;
 b) de la centrale d'alarmes ;
+2)
+
+3)
+
+4)
+5)
+
+6
+
+Teneur selon A du 2 mai 2018 (FO 2018 N° 18) avec effet au lendemain de sa publication
+dans la FO, soit le 5 mai 2018
+Teneur selon A du 2 mai 2018 (FO 2018 N° 18) avec effet au lendemain de sa publication
+dans la FO, soit le 5 mai 2018
+RSN 561.11
+Teneur selon A du 2 mai 2018 (FO 2018 N° 18) avec effet au lendemain de sa publication
+dans la FO, soit le 5 mai 2018
+
+561.13
 c) du bénéficiaire dont l'installation est directement reliée à la centrale de la
 police neuchâteloise.
 2
 
 Si le centre collecteur d'alarmes a son siège à l'étranger, les frais seront
 perçus directement à l'égard du détenteur ou du bénéficiaire de l'installation.
-2)
-
-6
-
-RSN 561.11
-
-561.13
 3
 
 Les mesures et les émoluments du présent chapitre peuvent être cumulés.
@@ -526,7 +536,7 @@ Tribunal cantonal.
 3
 
 La loi sur la procédure et la juridiction administratives (LPJA), du 27 juin
-19793) est applicable aux décisions rendues en application du présent arrêté.
+19796) est applicable aux décisions rendues en application du présent arrêté.
 
 CHAPITRE 9
 Dispositions finales
@@ -537,7 +547,7 @@ Art. 39 La police neuchâteloise est chargée de l'application du présent arrê
 Abrogation
 
 Art. 40 L'arrêté concernant les dispositifs d'alarme contre les agressions,
-l'effraction et le vol, du 15 janvier 20144), est abrogé.
+l'effraction et le vol, du 15 janvier 20147), est abrogé.
 
 Entrée en vigueur
 et publication
@@ -552,9 +562,8 @@ Le présent arrêté entre en vigueur le 1er juillet 2016.
 
 Il sera publié dans la feuille officielle et inséré au recueil de la législation
 neuchâteloise.
-
-3)
-4)
+6)
+7)
 
 RSN 152.130
 FO 2014 N° 3
