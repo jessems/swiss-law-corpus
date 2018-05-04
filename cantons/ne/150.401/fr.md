@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "150.401"
 title: "Règlement d'exécution de la loi sur le guichet sécurisé unique"
 lang: "fr"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/61152/fr"
+version: "2018-05-05"
+source: "https://www.lexfind.ch/tolv/225949/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11562"
 format: "pdf"
 ---
@@ -18,8 +18,7 @@ Règlement d'exécution
 de la loi sur le guichet sécurisé unique (RELGSU)
 
 Etat au
-er
-1 août 2013
+5 mai 2018
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur le guichet sécurisé unique (LGSU), du 28 septembre 20041);
@@ -51,10 +50,10 @@ chaque période législative.
 
 La commission se constitue elle-même et organise ses travaux. Elle est
 convoquée à cet effet par la présidente ou le président, désigné par la LGSU.
-3
-
 L’exploitant et la chancellerie d’Etat, en tant que gestionnaires du GSU,
 siègent au sein de la commission avec voix consultative.
+3
+
 4
 
 La présidente ou le président peut convoquer aux séances de la commission
@@ -71,18 +70,12 @@ Art. 4 1L'autorité cantonale ou communale qui désire offrir des prestations
 aux utilisatrices et utilisateurs (ci-après: utilisateurs) du GSU doit avoir signé
 préalablement un contrat de collaboration avec le Conseil d’Etat.
 
-o
-
-FO 2004 N 101
-1)
-RSN 150.40
-2)
-La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+FO 2004 No 101
+1) RSN 150.40
+2) La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
 attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
-er
-(FO 2013 N° 31), avec effet au 1 août 2013
-3)
-Teneur selon A du 10 décembre 2007 (FO 2007 N° 94)
+(FO 2013 N° 31), avec effet au 1er août 2013
+3) Teneur selon A du 10 décembre 2007 (FO 2007 N° 94)
 
 1
 
@@ -143,10 +136,10 @@ suisse.
 Conclusion du
 Art. 7 1Le contrat d’utilisation, dont la signature a été valablement légalisée
 contrat d’utilisation ou apposée, est adressé à la chancellerie d'Etat en double exemplaire.
-2
 
 Après examen des conditions requises, la chancellerie d’Etat signe le contrat
 d’utilisation.
+2
 
 4)
 5)
@@ -159,11 +152,11 @@ Introduit par A du 10 décembre 2007 (FO 2007 N° 94)
 RS 0.172.030.4
 
 150.401
-3
-
 Un exemplaire du contrat d’utilisation est retourné à l'utilisateur et l'autre
 conservé à la chancellerie d’Etat pour inscription dans le registre des
 utilisateurs.
+3
+
 Droits d'accès
 a) chancellerie
 d'Etat
@@ -199,11 +192,9 @@ LGSU.
 2
 
 La liste des thèmes disponibles est accessible sur le site Internet du GSU.
-
-3
-
 La procuration légalisée est transmise à la chancellerie d’Etat pour examen.
 
+3
 4
 
 Après acceptation de la procuration, cette dernière est inscrite dans le registre
@@ -237,20 +228,16 @@ g) les rôles autorisés;
 h) les prestations autorisées.
 7)
 
-Modifié par A du 14 novembre 2012 (FO 2012 N°46) avec effet rétroactif au 1
+Modifié par A du 14 novembre 2012 (FO 2012 N°46) avec effet rétroactif au 1 er décembre
 2012
-
-er
-
-décembre
 
 3
 
 150.401
-2
-
 Le registre des utilisateurs est accessible à la chancellerie d’Etat, à l’exploitant
 et aux partenaires.
+2
+
 3
 
 Tout utilisateur peut demander à consulter les informations du registre qui le
@@ -265,10 +252,10 @@ b) le mandant;
 c) la date de la procuration;
 d) le statut de la procuration;
 e) les domaines de droits.
-2
-
 Le registre des procurations est accessible à la chancellerie d’Etat, à
 l’exploitant et aux partenaires.
+2
+
 3
 
 Tout utilisateur peut demander à consulter les informations du registre qui le
@@ -333,10 +320,10 @@ Audit de sécurité
 
 Art. 178) 1Le contrôle cantonal des finances est chargé d’effectuer, au
 minimum tous les 4 ans, un audit de sécurité du GSU.
-2
-
 Le service de l’inspection des finances de l’Etat peut mandater un consultant
 externe spécialisé pour les audits de sécurité du GSU.
+2
+
 3
 
 Les buts de l'audit sont notamment:
@@ -432,14 +419,15 @@ d) l'accès aux locaux est contrôlé de manière électronique.
 
 CHAPITRE 6
 Émoluments
+L’apposition de la signature sur le contrat d’utilisation devant la
+chancellerie d’Etat ou l'administration communale est gratuite.
+
 Signature du
 Art. 219)
 contrat d’utilisation
 
 1
 
-L’apposition de la signature sur le contrat d’utilisation devant la
-chancellerie d’Etat ou l'administration communale est gratuite.
 2
 
 L'émolument perçu pour la légalisation de la signature par les notaires est
@@ -454,32 +442,32 @@ matière civile, pénale et administrative du 22 décembre 201011).
 Gestion
 administrative
 
-Art. 22 1Aucun émolument n’est perçu auprès des utilisateurs par la
+Art. 2212) 1Aucun émolument n’est perçu auprès des utilisateurs par la
 chancellerie d’Etat et l’exploitant pour l’enregistrement du contrat d’utilisation et
 l’envoi des droits d’accès.
-2
 
-Pour chaque attribution de droits d’accès supplémentaires aux personnes
-dûment autorisées par les utilisateurs signataires des personnes morales, un
-émolument de 20 francs sera perçu par la chancellerie d’Etat.
 9)
 
-er
-
-Teneur selon A du 22 décembre 2010 (FO 2010 N° 51) avec effet au 1 janvier 2011
+Teneur selon A du 22 décembre 2010 (FO 2010 N° 51) avec effet au 1er janvier 2011
 RSN 166.31
-11)
-RSN 164.11
+11) RSN 164.11
+12) Teneur selon A du 2 mai 2018 (FO 2018 N° 18) avec effet au lendemain de sa publication
+dans la FO, soit le 5 mai 2018
 10)
 
 6
 
 150.401
-3
+Pour chaque attribution de droits d’accès supplémentaires aux personnes
+dûment autorisées par les utilisateurs signataires des personnes morales, un
+émolument de 21 francs sera perçu par la chancellerie d’Etat.
+2
 
 Pour toute demande de renouvellement des droits d’accès perdus, un
 émolument de 20 francs sera perçu auprès de l’utilisateur par la chancellerie
 d’Etat.
+3
+
 Coûts des
 prestations
 
@@ -489,11 +477,8 @@ aux utilisateurs, sur la base d'émoluments déterminés.
 
 Ces coûts font l'objet d'une réglementation spéciale.
 
-Emoluments dus Art. 24
-par les partenaires
-
-Le contrat de collaboration fixe les émoluments dus par le partenaire
-à l’exploitant.
+Emoluments dus Art. 24 Le contrat de collaboration fixe les émoluments dus par le partenaire
+par les partenaires à l’exploitant.
 
 CHAPITRE 7
 Dispositions finales
