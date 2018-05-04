@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 1 05.01"
 title: "Règlement d’application de la loi sur l'inspection et les relations du travail"
 lang: "fr"
-version: "2017-12-20"
-source: "https://www.lexfind.ch/tolv/174510/fr"
+version: "2018-05-05"
+source: "https://www.lexfind.ch/tolv/174511/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31332"
 format: "pdf"
 ---
@@ -147,7 +147,11 @@ travailleurs contre les dangers d'explosion et d'incendie, accessibilité des di
 s’étend également aux entreprises soumises uniquement à la loi fédérale sur l’assurance-accidents, du 20 mars 1981.
 8 L'office peut en outre requérir l'avis technique de la direction de l’inspectorat de la construction. (22)
 9 Les compétences du département de l’aménagement, du logement et de l’énergie sont réservées pour le surplus.
-Art. 14(19)
+Art. 14(24) Entreprises exonérées de la procédure de préavis
+En application de l'article 6B, alinéa 1, de la loi, les entreprises non industrielles dont la superficie est inférieure à 100 m 2 sont exonérées de l'obligation de soumettre à l'office les plans
+d'aménagement des locaux suivants :
+a) locaux au gré du preneur;
+b) locaux d'entreprises déployant uniquement une activité de type administratif.
 Art. 15 Autorisation d'exploiter
 1 Une fois l'aménagement terminé, la demande d'autorisation d'exploiter une entreprise industrielle ou assimilée doit être adressée à l'office.
 2 Celui-ci requiert, si nécessaire, le préavis de la SUVA. (19)
@@ -184,9 +188,9 @@ sur le travail, 70 et 71 de l’ordonnance 1.(19)
 l'article 6 de l’ordonnance 3.(19)
 
 Section 4 Protections spéciales
+
 Art. 20(19) Protection des jeunes travailleurs
 1 La loi sur le travail et l'ordonnance 5 relative à la loi sur le travail, du 28 septembre 2007 (ci-après : l’ordonnance 5), fixent les conditions auxquelles un employeur peut occuper des
-
 jeunes travailleurs.
 2 L'employeur veille au respect des dispositions en faveur des jeunes travailleurs, notamment en matière de santé, de moralité et de durée du travail et du repos, prévues aux articles
 29 à 32 de la loi sur le travail, et de l'ordonnance 5.
@@ -264,10 +268,10 @@ d) clôture d'une enquête ou classement sans suite d'une plainte.
 renseignements et de consulter tout document nécessaire à l'exécution de l'enquête.(19)
 Art. 39(1) Compétences de la commission des mesures d'accompagnement
 1 La commission des mesures d'accompagnement instituée par l'article 23B du règlement d'exécution de la loi sur le service de l'emploi et la location de services, du 14 décembre
+
 1992 (ci-après : la commission), instruit les plaintes ou questions qui lui sont transmises par le conseil de surveillance.
 2 Le conseil de surveillance peut également déléguer à la commission d'autres compétences, notamment celle de chercher un accord avec les employeurs concernés, conformément à
 l'article 360b, alinéa 3, du code des obligations.(19)
-
 3 Si un accord paraît d'emblée exclu ou si la tentative d'accord échoue avant l'écoulement du délai de 2 mois, la commission en informe le conseil de surveillance, afin qu'il prenne des
 mesures immédiates.
 
@@ -349,10 +353,10 @@ s'assure en particulier que les quorums sont atteints.
 4 Il prépare le texte des décisions de caractère cantonal. L'office peut facturer des frais aux organisations professionnelles concernées conformément à l'article 15, alinéa 1, de la loi
 fédérale permettant d'étendre le champ d'application de la convention collective de travail, du 28 septembre 1956.(19)
 Art. 46 Requête d'extension ordinaire
+
 1 L'extension doit être demandée par toutes les parties signataires et adressée au Conseil d'Etat avec copie pour l'office.
 2 Le Conseil d'Etat nomme, le cas échéant, les experts indépendants, au sens de l'article 11 de la loi fédérale permettant d'étendre le champ d'application de la convention collective
 de travail, du 28 septembre 1956. (19)
-
 3 Le Conseil d'Etat statue relativement aux frais engendrés par la procédure d'extension. Cette décision est assimilée à un jugement exécutoire, conformément à l'article 15 de la loi
 fédérale permettant d'étendre le champ d'application de la convention collective de travail, du 28 septembre 1956.(19)
 Art. 47 Requête d'extension facilitée
@@ -433,11 +437,11 @@ Art. 56C(8) Délégation et expertise
 2 Lorsqu'une analyse détaillée de pièces recueillies dans le cadre d'un contrôle s'avère nécessaire, l'office peut mandater des tiers.
 
 Chapitre V Répertoire des entreprises
+
 Art. 57(19) Définition
 Le répertoire des entreprises du canton de Genève (ci-après : répertoire) est une base de données cantonale sur l'activité exercée par le secteur privé, public et international dans le
 canton de Genève. Il contient des informations relatives aux entreprises, entités, collectivités et établissements qui en dépendent (ci-après : entreprises), quelle que soit leur forme
 juridique.
-
 Art. 58 But
 Le répertoire vise en particulier à :
 a) rationaliser la gestion des services de l'administration;
@@ -514,10 +518,10 @@ Les émoluments pour le prononcé de mesures et sanctions administratives ou pé
 Art. 66B(8) Frais de contrôle
 L'office peut percevoir des frais, selon un tarif horaire de 150 F, pour les contrôles qu'il exécute dans le cadre de ses compétences, notamment lorsque des contrôles complémentaires
 sont nécessaires en raison de la mauvaise exécution de ses prescriptions.
+
 Art. 66C(8) Frais de traduction
 Les frais de traduction sont facturés selon le règlement relatif aux traducteurs-jurés, du 6 décembre 2004.
 Art. 67(19) Emoluments pour examen des plans et autorisation d'exploiter
-
 1 L'office perçoit un émolument de 100 F à 1 400 F pour tout examen de plans concernant la construction, la transformation ou l'aménagement de locaux de travail, locaux sanitaires ou
 entrepôts pour entreprises industrielles et non industrielles.
 2 L’émolument est calculé en fonction de la surface des locaux soumis, sur la base du calcul effectué par le requérant et joint à la requête, selon le barème suivant :
@@ -697,6 +701,8 @@ F
 
 100
 
+80
+
 101 à
 
 500 120
@@ -704,8 +710,6 @@ F
 501 à
 
 1 000 160
-
-80
 
 1 001 à
 
@@ -825,6 +829,7 @@ a. : 9, 14, 38/3, 59/1j, 59/1q (d. : 59/1k-p >> 59/1j-o)
 21. n.t. : rectification selon 7C/1, B 2 05 (69B (note))
 22. n.t. : 12/8, 13/8
 23. n.t. : 69
+24. n. : 14
 
 15.02.2006 23.02.2006
 30.05.2006 30.05.2006
@@ -851,3 +856,4 @@ a. : 9, 14, 38/3, 59/1j, 59/1q (d. : 59/1k-p >> 59/1j-o)
 01.01.2017 01.01.2017
 12.04.2017 22.04.2017
 13.12.2017 20.12.2017
+25.04.2018 05.05.2018
