@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "631.01"
 title: "Règlement général d'application de la loi sur les contributions directes"
 lang: "fr"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/54406/fr"
+version: "2018-05-05"
+source: "https://www.lexfind.ch/tolv/54407/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10225"
 format: "pdf"
 ---
@@ -18,8 +18,7 @@ Règlement général d'application
 de la loi sur les contributions directes (RELCdir)
 
 Etat au
-er
-1 janvier 2016
+5 mai 2018
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur les contributions directes (LCdir), du 21 mars 20001);
@@ -67,8 +66,8 @@ Teneur selon A du 20 août 2008 (FO 2008 N° 41) avec effet au 1 janvier 2009
 1
 
 631.01
-par le juge (art. 133, al. 3, et 298a, al. 1, CC)3) ou, à défaut, par moitié entre les
-père et mère. Le barème prévu aux articles 40, alinéa 3, et 50, alinéa 3, LCdir
+par le juge (art. 133, al. 3 et 298a, al. 1 CC)3) ou, à défaut, par moitié entre les
+père et mère. Le barème prévu aux articles 40, alinéa 3, et 50, alinéa 3 LCdir
 est appliqué au parent ayant le revenu net le plus élevé.
 
 CHAPITRE 5
@@ -127,7 +126,7 @@ visés à l'article 6, alinéa 1 sont déductibles.
 
 Le taux d'impôt applicable aux revenus au sens de l'article 17, alinéa 6 LCdir
 est fixé selon le principe de la progression intégrale conformément à l'article 8,
-alinéa 1, LCdir.
+alinéa 1 LCdir.
 Résultat de la
 taxation
 
@@ -270,7 +269,7 @@ avait été négligé auparavant, ne sont pas déductibles.
 4
 
 Constituent également des immeubles les parts de copropriété d'un immeuble
-(art. 655, al. 2, ch. 4, CC).
+(art. 655, al. 2, ch. 4 CC).
 b) déduction
 forfaitaire
 
@@ -286,7 +285,7 @@ bâtiment à la fin de la période fiscale est inférieur ou égal à dix ans, m
 maximum 7.200 francs;
 b) 20% du rendement brut des loyers ou de la valeur locative, si l'âge du
 bâtiment à la fin de la période fiscale est supérieur à dix ans, mais au
-maximum 12.000 francs
+maximum 12.000 francs.
 3
 
 La déduction forfaitaire n'entre pas en ligne de compte pour des immeubles
@@ -373,7 +372,7 @@ Révision
 intermédiaire
 
 Art. 2117) 1La révision intermédiaire de l'estimation cadastrale sollicitée dans
-le cadre de l'article 209, alinéa 4, LCdir est soumise, quelle qu'en soit l'issue, à
+le cadre de l'article 209, alinéa 4 LCdir est soumise, quelle qu'en soit l'issue, à
 un émolument de base de 200 francs auquel s’ajoute un émolument calculé
 selon le temps consacré et d’après le tarif horaire prévu à l’article 41.
 2
@@ -820,7 +819,7 @@ l'alinéa précédant et concernant la taxation annuelle d'un contribuable, un
 3
 
 La communication d'un renseignement donné par écrit est soumise à un
-émolument de 12 francs et par téléphone à un émolument de 10 francs pour
+émolument de 15 francs et par téléphone à un émolument de 10 francs pour
 chaque taxation annuelle d'un contribuable.
 2. Consultation de
 la base de
@@ -830,7 +829,7 @@ a) compétences
 Art. 36a27) 1Le Département des finances et de la santé (ci-après: le
 département) est compétent pour établir à quelles conditions la consultation
 par informatique de données fiscales peut être autorisée, au sens de l’article
-176, alinéa 5, LCdir.
+176, alinéa 5 LCdir.
 2
 
 Le service des contributions exploite, pour l’accomplissement des tâches qui
@@ -850,7 +849,7 @@ informatique.
 b) conditions
 
 Art. 36b29) La consultation par informatique du SIPP est accordée aux
-autorités cantonales et communales définies à l’article 2, alinéa 2, LCPD, si:
+autorités cantonales et communales définies à l’article 2, alinéa 2 LCPD, si:
 a) il existe une base légale autorisant cet accès ou si cet accès est nécessaire
 à l'accomplissement des tâches qui incombent à ces autorités en vertu de la
 loi et
@@ -864,7 +863,8 @@ fonction des besoins de l’autorité requérante.
 25)
 
 Teneur selon A du 19 novembre 2008 (FO 2008 N° 53)
-Teneur selon A du 19 novembre 2008 (FO 2008 N° 53)
+Teneur selon A du 19 novembre 2008 (FO 2008 N° 53) et A du 2 mai 2018 (FO 2018 N° 18)
+avec effet au lendemain de sa publication dans la FO, soit le 5 mai 2018
 27)
 Introduit par A du 19 novembre 2008 (FO 2008 N° 53). Dans tout le texte, la désignation du
 département a été adaptée en application de l'article 12 de l'A fixant les attributions et
@@ -874,8 +874,6 @@ er
 28)
 RSN 150.30
 29)
-Introduit par A du 19 novembre 2008 (FO 2008 N° 53)
-30)
 Introduit par A du 19 novembre 2008 (FO 2008 N° 53)
 26)
 
@@ -936,13 +934,15 @@ informatiques et de sécurité;
 h) prendre toutes les mesures nécessaires pour exclure un emploi abusif des
 données du SIPP.
 
-31)
+30)
 
 Introduit par A du 19 novembre 2008 (FO 2008 N° 53)
 Introduit par A du 19 novembre 2008 (FO 2008 N° 53)
+32)
+Introduit par A du 19 novembre 2008 (FO 2008 N° 53)
 33)
 Introduit par A du 19 novembre 2008 (FO 2008 N° 53)
-32)
+31)
 
 11
 
@@ -1083,7 +1083,7 @@ Documents
 Art. 3939) La délivrance d’une attestation, d’un extrait, d’une photocopie,
 effectuée à la demande du contribuable ou d’un tiers, est soumise aux
 émoluments suivants:
-a) par attestation ou extrait: 20 francs;
+a) par attestation ou extrait: 25 francs;
 b) par photocopie: 1 franc;
 c) les divers travaux de secrétariat selon le tarif horaire prévu à l’article 41.
 
@@ -1099,23 +1099,26 @@ procédure, faites à la demande de tiers, occasionnant plus d’une demi-heure
 de travail sont soumises à un émolument calculé d’après le temps nécessaire
 au fonctionnaire et d’après la classe de traitement à laquelle il appartient:
 a) Classes de traitement 1 à 5 ............................................................
-80 francs/heure
+85 francs/heure
 b) Classes de traitement 6 à 9 ............................................................
-120 francs/heure
+125 francs/heure
 c) Classes de traitement 10 à 16 ........................................................
-180 francs/heure
-
+190 francs/heure
 39)
-40)
 
-Teneur selon A du 20 décembre 2006 (FO 2006 N° 98)
-Teneur selon A du 20 décembre 2006 (FO 2006 N° 98)
+Teneur selon A du 20 décembre 2006 (FO 2006 N° 98) et A du 2 mai 2018 (FO 2018 N° 18)
+avec effet au lendemain de sa publication dans la FO, soit le 5 mai 2018
+40)
+Teneur selon A du 20 décembre 2006 (FO 2006 N° 98) et A du 2 mai 2018 (FO 2018 N° 18)
+avec effet au lendemain de sa publication dans la FO, soit le 5 mai 2018
 
 13
 
 631.01
-Hypothèque légale Art. 41a41) La consignation selon l’article 247, al. 2, LCdir nécessitant
+Hypothèque légale Art. 41a41)
 et consignation
+
+La consignation selon l’article 247, alinéa 2 LCdir nécessitant
 l’assentiment de l’autorité fiscale est soumise à un émolument de 100 francs.
 
 CHAPITRE 12
@@ -1151,18 +1154,17 @@ extraordinaires;
 taux
 d'imposition
 
-Art. 45 Le taux d'imposition minimum au sens de l'article 281, alinéa 3, LCdir
+Art. 45 Le taux d'imposition minimum au sens de l'article 281, alinéa 3 LCdir
 frappant les revenus extraordinaires est le taux moyen d'imposition tel qu'il a
 été retenu pour la dernière taxation ordinaire de la période fiscale 2000 avant
 la prise en considération éventuelle des charges extraordinaires mentionnées
-à l'article 281, alinéas 5 et 6, LCdir.
+à l'article 281, alinéas 5 et 6 LCdir.
 
 b) charges
 extraordinaires
 
-Art. 46 Seuls les frais d'entretien prévus à l'article 13, lettre a, sont
-considérés comme charges extraordinaires au sens de l'article 281, alinéas 5
-et 6, LCdir.
+Art. 46 Seuls les frais d'entretien prévus à l'article 13, lettre a sont considérés
+comme charges extraordinaires au sens de l'article 281, alinéas 5 et 6 LCdir.
 
 c) impôt à la
 Art. 47 1S'agissant des contribuables assujettis à l'impôt à la source qui ont
@@ -1170,19 +1172,19 @@ source; revenus été soumis pour la période fiscale 2000 à une taxation ordin
 et charges
 extraordinaires complémentaire, le taux minimum frappant les revenus extraordinaires au sens
 
-de l'article 281, alinéa 3, LCdir est le taux déterminant retenu lors de la taxation
+de l'article 281, alinéa 3 LCdir est le taux déterminant retenu lors de la taxation
 ordinaire complémentaire 2000.
 2
 
 S'agissant des contribuables assujettis à l'impôt à la source qui n'ont pas été
 soumis pour la période fiscale 2000 à une taxation ordinaire complémentaire,
 le taux minimum frappant les revenus extraordinaires au sens de l'article 281,
-alinéa 3, LCdir est le taux déterminant pour l'imposition des revenus soumis à
+alinéa 3 LCdir est le taux déterminant pour l'imposition des revenus soumis à
 l'impôt à la source 2000.
 3
 
 La prise en considération des charges extraordinaires au sens de l'article 281,
-alinéas 5 et 6, LCdir a lieu par le biais d'une révision du montant d'impôt à la
+alinéas 5 et 6 LCdir a lieu par le biais d'une révision du montant d'impôt à la
 source dû pour la période fiscale 2000.
 
 41)
