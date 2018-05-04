@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "131.1"
 title: "Règlement d’exécution de la loi sur le droit de cité neuchâtelois"
 lang: "fr"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/55789/fr"
+version: "2018-05-05"
+source: "https://www.lexfind.ch/tolv/55791/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10508"
 format: "pdf"
 ---
@@ -18,8 +18,7 @@ Règlement
 d’exécution de la loi sur le droit de cité neuchâtelois
 
 État au
-er
-1 janvier 2018
+5 mai 2018
 
 Le Conseil d’État de la République et Canton de Neuchâtel,
 vu la loi fédérale sur la nationalité (LN), du 20 juin 20141) ;
@@ -214,41 +213,40 @@ Art. 15 Le service approuve la demande sur la base du dossier constitué par
 le Conseil communal comprenant les pièces déposées à l'appui de la demande
 et un rapport permettant la vérification des conditions de l'article 26 LDCN.
 
-TITRE V
-Émoluments
-Art. 16 1Les émoluments perçus, par demande, par le canton et les
-communes sont les suivants :
-
 3
 
 131.1
+TITRE V
+Émoluments
+Art. 164) 1Les émoluments perçus, par demande, par le canton et les
+communes sont les suivants :
 Canton
 Fr.
 
 Commune
 Fr.
 
-600.-
+650.-
 
 150.-
 
-1'450.-
+1'500.-
 
 150.-
 
 Agrégation
 
-200.-
+250.-
 
 300.-
 
 Réintégration
 
-350.-
+400.-
 
 Libération
 
-350.-
+400.-
 
 Naturalisation ordinaire
 Personnes âgées de moins de 18 ans
@@ -272,9 +270,9 @@ antérieur
 Sont abrogés :
 
 a) l'arrêté fixant la procédure d'enquête en matière de naturalisation
-d'étrangers de la deuxième génération, du 24 février 19994) ;
+d'étrangers de la deuxième génération, du 24 février 19995) ;
 b) l'arrêté fixant les émoluments prévus par la loi sur le droit de cité
-neuchâtelois à percevoir par l'Etat et les communes, du 6 juillet 20155).
+neuchâtelois à percevoir par l'Etat et les communes, du 6 juillet 20156).
 Disposition
 transitoire
 
@@ -291,9 +289,13 @@ Art. 20 Le présent règlement est publié dans la Feuille officielle et insér�
 Recueil de la législation neuchâteloise.
 
 4)
+
 5)
+6)
 
 4
 
+Teneur selon A du 2 mai 2018 (FO 2018 N° 18) avec effet au lendemain de sa publication
+dans la FO, soit le 5 mai 2018
 FO 1999 N° 18
 FO 2015 N° 27
