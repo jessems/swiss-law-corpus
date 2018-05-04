@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "F 1 05.15"
 title: "Règlement sur les émoluments et frais des services de police"
 lang: "fr"
-version: "2018-03-07"
-source: "https://www.lexfind.ch/tolv/177529/fr"
+version: "2018-05-05"
+source: "https://www.lexfind.ch/tolv/177530/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31613"
 format: "pdf"
 ---
@@ -170,9 +170,7 @@ c) examen, expertise, croquis, etc., par heure ou fraction d'heure :
 Section 2 Hors procédure pénale
 Art. 8 Tarif de base
 Le tarif de base applicable aux interventions et prestations des services de la police est le suivant :
-A)
-
-par événement, sauf circonstances justifiant l'application de la lettre B :
+A) par événement, sauf circonstances justifiant l'application de la lettre B :
 a) trouble à l'ordre public :
 
 300 F
@@ -195,7 +193,8 @@ e) intervention lors de la fermeture administrative d'un établissement :
 
 f) apposition, gardiature ou levée de scellés, selon l'importance des moyens engagés :
 
-300 F à 1 500 F
+300 F à
+1 500 F
 
 g) intervention provoquée par une fausse alerte en rapport avec le déclenchement d'un dispositif technique :
 
@@ -210,11 +209,10 @@ i) prise d'empreintes, hors procédure pénale :
 50 F
 
 j) notifications et exécution de mandat de conduite pour les offices de poursuite et de faillite :
-B)
 
 300 F (1)
 
-selon le temps ou le trajet parcouru :
+B) selon le temps ou le trajet parcouru :
 a) membre du personnel de la police engagé, par heure ou fraction d'heure :
 
 150 F
@@ -250,7 +248,6 @@ f) mise à disposition de panneaux de signalisation, par panneau et par semaine 
 
 g) mise à disposition d'obstacles architectoniques (de type séparateur en béton), par mètre linéaire et par jour (frais de pose, de dépose, de transport et de
 manutention en sus) :
-
 Art. 9 Levées de corps, inhumations et exhumations
 Les frais liés aux levées de corps, inhumations et exhumations sont facturés selon le tarif suivant :
 a) levée de corps :
@@ -298,7 +295,7 @@ Une avance des frais prévus peut être exigée avant l'engagement de la police.
 Chapitre III Documents
 Art. 11 Rapports et autres documents
 Le tarif suivant s'applique à la remise de rapports et autres documents de police :
-a) rapport d'accident, avec ou sans croquis : 150 F
+a) rapport d'accident, avec ou sans croquis : 300 F (3)
 b) constat de dégâts matériels :
 
 150 F
@@ -338,25 +335,31 @@ d'importance, les frais et émoluments en principe dus peuvent être remis, part
 Art. 15 Recherche et sauvetage de personnes
 A moins d'un grave non-respect des prescriptions de sécurité ou des règles élémentaires de prudence, les frais et émoluments liés à la recherche et au sauvetage de personnes ne
 sont pas facturés.
+Art. 15A(3) Services de sécurité publique et services de secours
+Les frais et émoluments liés à des autorisations et attestations au profit des services de sécurité publique et des services de secours peuvent être remis, partiellement ou totalement.
 Art. 16 Manifestations d'utilité publique ou de bienfaisance
 Les frais et émoluments liés à une manifestation d'utilité publique ou de bienfaisance peuvent être remis, partiellement ou totalement.
-Art. 17 Compétence
-La police, soit pour elle la direction des finances, statue sur les cas de réductions et exonérations prévus aux articles 14 et 15, le secrétariat général du département de la sécurité et de
-l'économie sur ceux prévus à l'article 16.
+Art. 17(3) Compétence
+La police, soit pour elle la direction des finances, statue sur les cas de réductions et exonérations prévus auxarticles 14, 15 et 15A, le secrétariat général du département de la sécurité
+et de l'économie sur ceux prévus à l'article 16.
 
 Chapitre V Autorisations et attestations
 Art. 18 Police administrative
 Les prestations relevant de la police administrative sont facturées selon le tarif suivant :
-a) établissement d'un livret de travail, selon l'ordonnance fédérale sur la durée du travail et du repos des conducteurs professionnels de véhicules automobiles,
-du 19 juin 1995, et l'ordonnance fédérale sur la durée du travail et du repos des conducteurs professionnels de véhicules légers affectés au transport de
-personnes et de voitures de tourisme lourdes, du 6 mai 1981 :
-1° dispense de l’obligation de tenir le livret de travail :
+a) établissement d'un livret de travail, selon l'ordonnance fédérale sur la durée du travail et du repos des conducteurs professionnels de véhicules automobiles, du 19 juin
+1995, et l'ordonnance fédérale sur la durée du travail et du repos des conducteurs professionnels de véhicules légers affectés au transport de personnes et de voitures
+de tourisme lourdes, du 6 mai 1981 :
 
 25 F
+
+1° dispense de l’obligation de tenir le livret de travail :
+
 50 F
 
 2° renouvellement du livret de travail :
+
 25 F
+
 b) établissement d'un certificat de bonne vie et mœurs ou d'une attestation spéciale :
 
 50 F
@@ -373,26 +376,48 @@ e) attestation pour l'assurance après dépôt de plainte :
 
 30 F
 
-f) délivrance d'une autorisation de vol professionnel (hélicoptère, parachute, drone, etc.) :
+f) délivrance d'une autorisation de vol d’aéronef avec occupant (hélicoptère, parachute, montgolfière, tout autre type d’aéronef) :
+1° vol :
 
-150 F à 900 F (1)
+2° toute demande d'autorisation nécessitant des heures et un engagement de personnel conséquents est facturée par heure ou fraction d'heure conformément à
+l'article 8, lettre B, lettre a.(3)
 
-g) fourniture d'un macaron pour médecin, huissier, etc. :
+150 F à
+900 F
 
-40 F
+g) délivrance d'une autorisation de vol d'aéronef sans occupant :
+1° 1 er vol :
 
-h) renouvellement du macaron pour médecin, huissier, etc. :
+150 F à
+900 F
 
-25 F
+2° vol supplémentaire (par vol) :
 
-i) carte de légitimation pour agent de la police municipale :
+30 F à
+700 F
 
-100 F (1)
+3° toute demande d'autorisation nécessitant des heures et un engagement de personnel conséquents est facturée par heure ou fraction d'heure conformément à
+l'article 8, lettre B, lettre a.(3)
+h) fourniture d'un macaron pour médecin, huissier, etc. :
 
-j) renouvellement ou duplicata de la carte de légitimation pour agent de la police municipale :
-k) autres autorisations :
+40 F(3)
 
-100 F à 500 F (1)
+i) renouvellement du macaron pour médecin, huissier, etc. :
+
+25 F(3)
+
+j) carte de légitimation pour agent de la police municipale :
+
+100 F (3)
+
+k) renouvellement ou duplicata de la carte de légitimation pour agent de la police municipale :
+
+50 F(3)
+
+l) autres autorisations :
+
+100 F à
+500 F (3)
 
 Art. 19 Autres prestations
 Les autres prestations sont facturées selon le tarif suivant :
@@ -433,8 +458,6 @@ Le présent règlement entre en vigueur le 1 er janvier 2017.
 
 ANNEXE (art. 2, al. 2)
 
-50 F(1)
-
 RSG
 
 Intitulé
@@ -456,14 +479,18 @@ Entrée en vigueur
 01.01.2017
 
 28.02.2018
+25.04.2018
 
 07.03.2018
+05.05.2018
 
 Modifications :
 1. n. : 5A, 8/A j;
 n.t. : 7/1, 7/3, 18/f;
-a. : (d. : 18/j-l >> 18/i-k) 18/i
+a. : 18/i (d. : 18/j-l >> 18/i-k)
 2. n. : 8/B g
+3. n. : 15A, ( d. : 18/g-k >> 18/h-l) 18/g;
+n.t. : 11/a, 17, 18/f
 
 ANNEXE (art. 2, al. 2)
 
