@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "152.150.20"
 title: "Arrêté fixant les émoluments relatifs à la santé publique"
 lang: "fr"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/64594/fr"
+version: "2018-05-05"
+source: "https://www.lexfind.ch/tolv/226010/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12406"
 format: "pdf"
 ---
@@ -18,8 +18,7 @@ Arrêté
 fixant les émoluments relatifs à la santé publique
 
 Etat au
-er
-1 janvier 2017
+5 mai 2018
 
 Le Conseil d’Etat de la République et Canton de Neuchâtel,
 vu la loi concernant les émoluments, du 10 novembre 19201);
@@ -74,32 +73,38 @@ b) Autres professions de la santé:
 – Opticien ou optométriste
 – Ostéopathe
 – Physiothérapeute
-– Podologue-pédicure
 
-550.–
-550.–
+600.–
+600.–
 150.–
-550.–
+600.–
 150.–
+600.–
 550.–
-500.–
 
-400.400.400.400.400.400.400.400.400.400.400.400.-
+420.–
+420.–
+420.–
+420.–
+420.–
+420.–
+420.–
+420.–
+420.–
+420.–
+420.–
 
-o
-
-FO 2014 N 46
-1)
-RSN 152.150
-2)
-RSN 800.1
-3)
-er
-Teneur selon A du 15 mars 2017 (FO 2017 N° 11) avec effet rétroactif au 1 janvier 2017
+FO 2014 No 46
+1) RSN 152.150
+2) RSN 800.1
+3) Teneur selon A du 15 mars 2017 (FO 2017 N° 11) avec effet rétroactif au 1 er janvier 2017 et
+A du 2 mai 2018 (FO 2018 N° 18) avec effet au lendemain de sa publication dans la FO, soit
+le 5 mai 2018
 
 1
 
 152.150.20
+–
 –
 –
 1.2.
@@ -111,13 +116,18 @@ Teneur selon A du 15 mars 2017 (FO 2017 N° 11) avec effet rétroactif au 1 janv
 –
 
 1.3.
+–
+–
 
 Institutions
 
+Podologue-pédicure
 Sage-femme
 Technicien-dentiste
 
-400.400.-
+420.–
+420.–
+420.–
 
 Autres émoluments liés à l'autorisation pour:
 traitement de l'autorisation d'un professionnel
@@ -140,35 +150,28 @@ autorisation de pratiquer pour un médecinassistant ou un médecin-dentiste assi
 frais supplémentaires d'instruction liés à une
 demande d'autorisation de pratiquer incomplète
 
-60.-
+60.–
 
-60.-
+80.–
+200.–
 
-200.-
+100.–
+100.–
 
-100.100.-
-
-Certificats/ autres frais:
-
-–
-
+Certificats / autres frais:
 certificat de good standing / attestation de
 situation professionnelle
 
-70.-
-
-–
+100.–
 
 attestations,
 diverses
 
-30.-
+50.–
 
 duplicata
 
 et
-
-le document
 
 déclarations
 
@@ -183,17 +186,24 @@ domicile et service extrahospitalier:
 2.2.
 –
 –
+–
+
+–
 
 2
 
+l'heure
+
 autorisation
-1.000.renouvellement de l'autorisation sans visite de
+1.000.–
+renouvellement de l'autorisation sans visite de
 contrôle
-100.–
+300.–
 renouvellement de l'autorisation avec visite de
 max.
 contrôle, dont:
-2.000.- travail administratif par autorisation
+2.000.–
+- travail administratif par autorisation
 100.–
 - supplément visite de contrôle
 500.–
@@ -202,39 +212,30 @@ contrôle, dont:
 retrait de l'autorisation
 1.000.–
 Etablissement spécialisé:
-
-–
-
 autorisation
+1.000.–
 renouvellement de l'autorisation sans visite de
 contrôle
+300.–
 renouvellement de l'autorisation avec visite de
+max.
 contrôle, dont :
+2.000.–
 - travail administratif par autorisation
+100.–
 - supplément visite de contrôle
+500.–
 - supplément visite ciblée
+300.–
 retrait de l'autorisation
+max.
+1.000.–
 
-–
-
-reconnaissance
-
-–
-
-l'heure
-
-des
-
-appartements
-
-avec
-
-1.000.100.max.
-2.000.100.500.300.max.
-1.000.-
+le document
 
 152.150.20
-encadrement
+–
+
 2.3.
 –
 –
@@ -244,30 +245,63 @@ encadrement
 
 2.4.
 
+des
+
+appartements
+
+avec
+400.–
+
+Hôpital et clinique:
 autorisation
+2.000.–
 renouvellement de l'autorisation sans visite de
 contrôle
+300.–
 renouvellement de l'autorisation avec visite de
+max.
 contrôle, dont:
+2.000.–
 - travail administratif par autorisation
+100.–
 - supplément visite de contrôle
+500.–
 - supplément visite ciblée
+300.–
 retrait de l'autorisation
+max.
+1.500.–
+Maison de naissance:
 
 –
+
+autorisation
 
 –
 
 renouvellement de l'autorisation sans visite de
 contrôle
+300.–
 renouvellement de l'autorisation avec visite de
-contrôle, dont :
+max.
+contrôle, dont:
+2.000.–
 - travail administratif par autorisation
+100.–
 - supplément visite de contrôle
+500.–
 - supplément visite ciblée
+300.–
 retrait de l'autorisation
+1.500.–
 
+–
+
+–
 2.5.
+
+max.
+2.000.–
 
 Institution parahospitalière et autres institutions:
 
@@ -279,43 +313,33 @@ autorisation
 
 renouvellement de l'autorisation sans visite de
 contrôle
+300.–
 renouvellement de l'autorisation avec visite de
-contrôle, dont :
+max.
+contrôle, dont:
+2.000.–
 - travail administratif par autorisation
+100.–
 - supplément visite de contrôle
+500.–
 - supplément visite ciblée
+300.–
 retrait de l'autorisation
+1.500.–
+
+–
 
 –
 2.6.
 
-2.000.100.max.
-2.000.100.500.300.max.
-1.500.-
-
-Maison de naissance:
-autorisation
-
-–
-
 Equipements
 techniques lourds
 
-Hôpital et clinique:
-
-–
-
-–
-
-400.-
+reconnaissance
+encadrement
 
 max.
-2.000.100.max.
-2.000.100.500.300.1.500.-
-
-max.
-2.000.100.max.
-2.000.100.500.300.1.500.-
+2.000.–
 
 Service d'ambulance:
 
@@ -328,7 +352,8 @@ autorisation, renouvellement, retrait
 modification de l'autorisation
 
 max.
-2.000.100.-
+2.000.–
+200.–
 
 3. Mise en service d'équipements techniques lourds et d'autres
 équipements de médecine de pointe
@@ -341,32 +366,32 @@ max.
 autorisation, renouvellement, retrait
 
 max.
-2.000.-
+2.000.–
 
 Procédures liées à 4. Procédures liées à l'assurance obligatoire des soins
 l'assurancemaladie
 
 –
 –
-
-approbation du tarif
-fixation ou prolongation du tarif
-
 –
-
-autorisation de pratiquer à charge de l'assurance
-obligatoire des soins (liste hospitalière)
-autorisation de pratiquer à charge de l'assurance
-obligatoire des soins pour un médecin
-
 –
 
 Produits
 thérapeutiques
 
-500.max.
-2.000.max.
-2.000.300.-
+approbation du tarif
+fixation ou prolongation du tarif
+
+500.–
+max.
+2.000.–
+autorisation de pratiquer à charge de l'assurance
+max.
+obligatoire des soins (liste hospitalière)
+2.000.–
+autorisation de pratiquer à charge de l'assurance
+obligatoire des soins pour un médecin
+300.–
 
 5. Commerce des agents thérapeutiques / dispositifs médicaux
 a) Autorisation d'exploiter, renouvellement:
@@ -392,7 +417,7 @@ etc.)
 400.–
 500.–
 
-200.-
+200.–
 
 c) Autorisation et/ou renouvellement en matière de
 produits thérapeutiques:
@@ -411,12 +436,12 @@ stockage de sang et de produits sanguins
 fabrication, préparation, détention ou commerce
 de stupéfiants
 
+300.–
 200.–
+300.–
 200.–
-100.–
+300.–
 200.–
-200.–
-150.–
 
 d) Inspections
 – travaux d'inspection, étude de dossier, rédaction
@@ -430,37 +455,37 @@ extraordinaire, étude dossier, rédaction de rapport
 de dossier, rédaction de rapport
 – inspection de commerce dans le cadre du contrôle
 ultérieur selon l'article 24 de l'Ordonnance sur les
-dispositifs médicaux (ODim)
+dispositifs médicaux (ODim)4)
 
 Police des
 inhumations
 
 6.
-
-l'heure
-
-250.–
-
-l'heure
-
-250.–
-
-l'heure
-
-250.–
-
-l'heure
-
-Police des inhumations
-– laissez-passer pour cadavres
+4)
 
 4
 
+Police des inhumations
+RS 812.213
+
 250.–
 
-150.–
+l'heure
+
+250.–
+
+l'heure
+
+250.–
+
+l'heure
+
+250.–
+
+l'heure
 
 152.150.20
+– laissez-passer pour cadavres
 – autorisation pour exhumation
 – autorisation
 du
@@ -469,6 +494,7 @@ cantonal lors d'une exhumation
 – autorisation d'agrandissement et
 d'aménagement d'un cimetière
 
+150.–
 200.–
 250.–
 
@@ -517,7 +543,7 @@ Autres
 émoluments
 
 Art. 4 L'arrêté d'exécution de la loi du 10 novembre 1920 concernant les
-émoluments, du 7 janvier 19214), est applicable pour le surplus.
+émoluments, du 7 janvier 19215), est applicable pour le surplus.
 
 Abrogation
 
@@ -537,7 +563,7 @@ Le présent arrêté entre en vigueur immédiatement.
 Il sera publié dans la Feuille officielle et inséré au recueil de la législation
 neuchâteloise.
 
-4)
+5)
 
 RSN 152.150.10
 
