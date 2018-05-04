@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "811.101"
 title: "Règlement d'exécution de la loi d'introduction de la loi fédérale sur le travail dans l'industrie, l'artisanat et le commerce"
 lang: "fr"
-version: "2017-05-01"
-source: "https://www.lexfind.ch/tolv/59298/fr"
+version: "2018-05-05"
+source: "https://www.lexfind.ch/tolv/59300/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11222"
 format: "pdf"
 ---
@@ -19,8 +19,7 @@ de la loi d'introduction de la loi fédérale sur le travail dans
 l'industrie, l'artisanat et le commerce
 
 Etat au
-er
-1 mai 2017
+5 mai 2018
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi fédérale sur le travail dans l'industrie, l'artisanat et le commerce, du 13
@@ -224,12 +223,6 @@ et le commerce15).
 
 VIII. Emoluments
 Art. 1116)
-
-1
-
-Les émoluments suivants sont perçus:
-Fr.
-
 a)
 
 b)
@@ -237,6 +230,11 @@ b)
 c)
 d)
 e)
+
+1
+
+Les émoluments suivants sont perçus:
+Fr.
 
 Fr.
 
@@ -246,22 +244,18 @@ transformation d'une entreprise industrielle
 supplémentaires sont en principe facturés en
 sus) ...............................................................
 
-de
+de 100.– à
 
-60.– à
-
-1.200.–
+1.600.–
 
 autorisation d'exploiter une entreprise
 industrielle (si plusieurs inspections sont
 nécessaires, l'émolument peut être majoré
 en conséquence) ..........................................
 
-de
+de 100.– à
 
-60.– à
-
-600.–
+800.–
 
 autorisation d'occuper temporairement des
 travailleurs la nuit et le dimanche ..................
@@ -304,7 +298,6 @@ Art. 1217)
 
 2. Texte modifié
 Art. 1318)
-
 14)
 
 er
@@ -316,9 +309,10 @@ er
 RS 822.11
 16)
 er
-Teneur selon A du 1 février 1999 (FO 1999 N° 10) et A du 17 décembre 2014 (FO 2014 N°
+Teneur selon A du 1 février 1999 (FO 1999 N° 10), A du 17 décembre 2014 (FO 2014 N°
 er
-51) avec effet au 1 janvier 2015
+51) avec effet au 1 janvier 2015 et A du 2 mai 2018 (FO 2018 N° 18) avec effet au
+lendemain de sa publication dans la FO, soit le 5 mai 2018
 17)
 Abrogé par A du 24 mai 2006 (FO 2006 N° 39)
 
