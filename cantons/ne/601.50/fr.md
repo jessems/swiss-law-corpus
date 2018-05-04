@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "601.50"
 title: "Règlement sur le contrôle des finances"
 lang: "fr"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/57830/fr"
+version: "2018-05-05"
+source: "https://www.lexfind.ch/tolv/226140/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10944"
 format: "pdf"
 ---
@@ -18,8 +18,7 @@ Règlement
 sur le contrôle des finances
 
 Etat au
-er
-1 août 2013
+5 mai 2018
 
 Le Conseil d’Etat de la République et Canton de Neuchâtel,
 vu la loi sur le contrôle des finances (LCCF), du 3 octobre 20061);
@@ -62,7 +61,7 @@ Les questions concernant le budget sont discutées avec le Conseil d'Etat.
 Emoluments
 
 Art. 52) Les émoluments prévus à l'article 9 LCCF sont les suivants:
-a) 160 francs par heure et fraction d'heure et
+a) 168 francs par heure et fraction d'heure et
 b) le montant des frais de déplacements et des autres frais effectifs.
 
 Contrôle interne
@@ -72,15 +71,11 @@ domaines de compétences, des méthodes et des mesures en matière
 d'organisation visant à protéger le patrimoine de l'Etat, à assurer une tenue
 exacte et fiable des livres comptables et à garantir le respect des normes
 légales.
-
-o
-
-FO 2006 N 98
-1)
-RSN 601.3
-2)
-er
-Teneur selon A du 6 décembre 2010 (FO 2010 N° 49) avec effet au 1 janvier 2011
+FO 2006 No 98
+1) RSN 601.3
+2) Teneur selon A du 6 décembre 2010 (FO 2010 N° 49) avec effet au 1 er janvier 2011 et A du
+2 mai 2018 (FO 2018 N° 18) avec effet au lendemain de sa publication dans la FO, soit le 5
+mai 2018
 
 1
 
@@ -145,7 +140,7 @@ Publication des
 rapports
 
 Art. 11 1Un rapport de révision ne peut être rendu public en vertu de l'article
-24, alinéa 3, LCCF que s'il a déjà été distribué à ses destinataires.
+24, alinéa 3 LCCF que s'il a déjà été distribué à ses destinataires.
 2
 
 Le CCF sollicite préalablement l'avis du Conseil d'Etat et informe le président
@@ -184,7 +179,6 @@ FO 1993 N° 5
 FO 2003 N° 49
 La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
 attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
-er
-(FO 2013 N° 31), avec effet au 1 août 2013.
+(FO 2013 N° 31), avec effet au 1er août 2013.
 
 3
