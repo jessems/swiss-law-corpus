@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "IX D/1/1"
 title: "Einführungsgesetz zu den Bundesgesetzen über die Landwirtschaft, über das bäuerliche Bodenrecht und über die landwirtschaftliche Pacht"
 lang: "de"
-version: "2014-05-04"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/IX%20D/1/1/versions/1599/show_as_json"
+version: "2018-05-06"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/IX%20D/1/1/versions/2042/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7379"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Einführungsgesetz zu den Bundesgesetzen über die Landwirtschaft, über das bä
 
 (EG LwG)
 
-Vom 04.05.2014 (Stand 04.05.2014)
+Vom 04.05.2014 (Stand 06.05.2018)
 
 (Erlassen von der Landsgemeinde am 4. Mai 2014)
 
@@ -46,17 +46,11 @@ Vom 04.05.2014 (Stand 04.05.2014)
 
 ###### Art. 3 Bewirtschaftung der Alpen
 
-<sup>1</sup> Die Düngung hat mit alpeigenem Dünger zu erfolgen. Ausnahmsweise kann die kantonale Vollzugsbehörde die Zufuhr von alpfremden Dünger bewilligen.
+<sup>1</sup> … \*
 
-<sup>2</sup> Es ist untersagt, Raufutter und Dünger von Alpen wegzuführen.
+<sup>2</sup> Es ist untersagt, Raufutter und Dünger von Alpen wegzuführen. Mähgut von Feuchtwiesen, Nasswiesen sowie Flachmooren kann zum Zweck der Streuegewinnung weggeführt werden. \*
 
-###### Art. 4 Höchstzulässige Bestossung
-
-<sup>1</sup> Die kantonale Vollzugsbehörde regelt für jede Alp die höchstzulässige Bestossung mit Gross- und Kleinvieh und den Normalbesatz.
-
-<sup>2</sup> Unter der Voraussetzung einer fachgerechten, bodenschonenden und standortgerechten Bewirtschaftung kann, sofern die alpeigene Futtergrundlage es erfordert, die höchstzulässige Bestossung um maximal 5 Prozent überschritten werden.
-
-<sup>3</sup> Von der verfügten Bestossung Grossvieh dürfen maximal 5 Prozent, mindestens aber zwei Stösse durch Kleinvieh der Gattung Ziegen ersetzt werden.
+###### Art. 4 \* …
 
 ###### Art. 5 Alpordnung, Alpabfahrtstermin
 
@@ -97,10 +91,10 @@ Vom 04.05.2014 (Stand 04.05.2014)
 
 <sup>1</sup> Es werden folgende Vorkaufsrechte eingeräumt:
 
-- a. an landwirtschaftlichen Grundstücken zugunsten von Bodenverbesserungs-Körperschaften, sofern das Grundstück in deren Perimeter liegt und der Erwerb dem Zweck der Körperschaft dient;
-- b. an Nutzungs- und Anteilsrechten von Sömmerungsbetrieben sowie an privaten Sömmerungsbetrieben zugunsten der Glarner Gemeinden.
+- a. an landwirtschaftlichen Grundstücken zugunsten von Bodenverbesserungs-Körperschaften, sofern das Grundstück in deren Perimeter liegt und der Erwerb dem Zweck der Körperschaft dient.
+- b. \* …
 
-<sup>2</sup> Bei mehreren Berechtigten erhält derjenige den Vorzug, der die Interessen der ortsansässigen Viehbesitzer vertritt.
+<sup>2</sup> … \*
 
 # 5. Pachtrecht
 
@@ -128,13 +122,14 @@ Vom 04.05.2014 (Stand 04.05.2014)
 
 ###### Art. 14 Landwirtschaftskommission
 
-<sup>1</sup> Die Landwirtschaftskommission besteht aus neun Mitgliedern und drei Ersatzmitgliedern. Die kantonale Vollzugsbehörde ist als Mitglied vertreten und führt das Sekretariat. Die Kommission kann Ausschüsse bilden.
+<sup>1</sup> Die Landwirtschaftskommission besteht aus zehn Mitgliedern. Die kantonale Vollzugsbehörde ist als Mitglied vertreten und führt das Sekretariat. Die Kommission kann Ausschüsse bilden. \*
 
 <sup>2</sup> Sie ist zuständig für:
 
 - a. die periodische Inspektion der Alpen hinsichtlich Ertragsfähigkeit, Bewirtschaftung und Zustand der Infrastruktur sowie Einhaltung der bundesrechtlichen und kantonalen Alpbestimmungen und der Alpordnung. Sie erstattet der kantonalen Vollzugsbehörde Bericht und kann Anträge stellen;
 - b. die Ertragswertschätzungen nach BGBB und anderweitige Begutachtungen im Auftrag der veranlagenden kantonalen Vollzugsbehörde;
-- c. die Schlichtung in Streitigkeiten über landwirtschaftliche Pachtverhältnisse.
+- c. \* die Schlichtung in Streitigkeiten über landwirtschaftliche Pachtverhältnisse;
+- d. \* die Beratung und Kontrolle im Bereich des Herdenschutzes.
 
 <sup>3</sup> Sie kann bei der Bewilligungsbehörde Einsprache gegen die vereinbarten Pachtzinse für landwirtschaftliche Grundstücke, Alpen und Weiden nach dem Bundesgesetz über die landwirtschaftliche Pacht (LPG) erheben.
 
@@ -150,13 +145,13 @@ Vom 04.05.2014 (Stand 04.05.2014)
 
 ###### Art. 16 Vollzugsbehörde
 
-<sup>1</sup> Die kantonale Vollzugsbehörde entscheidet über die einzelnen Unterstützungs- und Beitragsgesuche, soweit dieses Gesetz keine andere Zuständigkeit bestimmt.
+<sup>1</sup> Die kantonale Vollzugsbehörde entscheidet über Unterstützungs- und Beitragsgesuche, soweit dieses Gesetz keine andere Zuständigkeit bestimmt. \*
 
 ###### Art. 17 Gerichtsbehörden
 
 <sup>1</sup> Das Verwaltungsgericht ist die nach BGBB und LPG zuständige Beschwerdeinstanz.
 
-<sup>2</sup> Das Kantonsgericht entscheidet über die Zuweisung landwirtschaftlicher Gewerbe und Grundstücke, Kaufs- und Vorkaufsrechte sowie Gewinnansprüche an solchen sowie anstelle der fehlenden oder verweigerten Zustimmung des Ehegatten oder der Person in eingetragener Partnerschaft über Veräusserung eines landwirtschaftlichen Gewerbes.
+<sup>2</sup> … \*
 
 # 7. Übergangs- und Schlussbestimmungen
 
@@ -168,17 +163,17 @@ Vom 04.05.2014 (Stand 04.05.2014)
 
 <sup>1</sup> Der Rechtsschutz richtet sich unter Vorbehalt des Bundesrechts und der nachfolgenden Absätze nach dem Verwaltungsrechtspflegegesetz[^1].
 
-<sup>2</sup> Die Entscheide der Kommission für Strukturverbesserungen und Betriebshilfe unterliegen der Beschwerde an den Regierungsrat.
+<sup>2</sup> Die Entscheide der Kommission für Strukturverbesserungen und Betriebshilfe unterliegen der Beschwerde an den Regierungsrat und anschliessend der Verwaltungsgerichtsbeschwerde ans Verwaltungsgericht. \*
 
 <sup>3</sup> Die Beschwerdeentscheide des zuständigen Departements und des Regierungsrats in Anwendung dieses Gesetzes unterliegen der direkten Weiterzugsmöglichkeit ans Bundesverwaltungsgericht.
 
 ###### Art. 20 Strafbestimmungen
 
-<sup>1</sup> Mit Busse wird bestraft, wer vorsätzlich oder fahrlässig gegen dieses Gesetz oder darauf gestützte Verfügungen verstösst, insbesondere wer in einem Verfahren betreffend die Gewährung kantonaler Leistungen oder im Bewilligungsverfahren nach BGBB unwahre oder täuschende Angaben macht oder erhebliche Tatsachen verschweigt.
+<sup>1</sup> Die kantonale Vollzugsbehörde bestraft vorsätzliche oder fahrlässige Widerhandlungen gegen dieses Gesetz mit einer Busse bis 3000 Franken. Dieser Rahmen halbiert sich bei Geringfügigkeit und verdoppelt sich in Wiederholungsfällen. \*
 
 <sup>2</sup> Versuch und Gehilfenschaft sind strafbar.
 
-<sup>3</sup> Vorbehalten bleiben die Strafbestimmungen des Bundes.
+<sup>3</sup> Das Departement erlässt entsprechende Richtlinien. \*
 
 ###### Art. 21 Aufhebung bisherigen Rechts
 
@@ -196,11 +191,37 @@ SBE 2014 30
 | Beschluss | Inkrafttreten | Element | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | 04.05.2014 | 04.05.2014 | Erlass | Erstfassung | SBE 2014 30 |
+| 06.05.2018 | 06.05.2018 | Art. 3 Abs. 1 | aufgehoben | SBE 2018 23 |
+| 06.05.2018 | 06.05.2018 | Art. 3 Abs. 2 | geändert | SBE 2018 23 |
+| 06.05.2018 | 06.05.2018 | Art. 4 | aufgehoben | SBE 2018 23 |
+| 06.05.2018 | 06.05.2018 | Art. 9 Abs. 1, b. | aufgehoben | SBE 2018 23 |
+| 06.05.2018 | 06.05.2018 | Art. 9 Abs. 2 | aufgehoben | SBE 2018 23 |
+| 06.05.2018 | 06.05.2018 | Art. 14 Abs. 1 | geändert | SBE 2018 23 |
+| 06.05.2018 | 06.05.2018 | Art. 14 Abs. 2, c. | geändert | SBE 2018 23 |
+| 06.05.2018 | 06.05.2018 | Art. 14 Abs. 2, d. | eingefügt | SBE 2018 23 |
+| 06.05.2018 | 06.05.2018 | Art. 16 Abs. 1 | geändert | SBE 2018 23 |
+| 06.05.2018 | 06.05.2018 | Art. 17 Abs. 2 | aufgehoben | SBE 2018 23 |
+| 06.05.2018 | 06.05.2018 | Art. 19 Abs. 2 | geändert | SBE 2018 23 |
+| 06.05.2018 | 06.05.2018 | Art. 20 Abs. 1 | geändert | SBE 2018 23 |
+| 06.05.2018 | 06.05.2018 | Art. 20 Abs. 3 | geändert | SBE 2018 23 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | Erlass | 04.05.2014 | 04.05.2014 | Erstfassung | SBE 2014 30 |
+| Art. 3 Abs. 1 | 06.05.2018 | 06.05.2018 | aufgehoben | SBE 2018 23 |
+| Art. 3 Abs. 2 | 06.05.2018 | 06.05.2018 | geändert | SBE 2018 23 |
+| Art. 4 | 06.05.2018 | 06.05.2018 | aufgehoben | SBE 2018 23 |
+| Art. 9 Abs. 1, b. | 06.05.2018 | 06.05.2018 | aufgehoben | SBE 2018 23 |
+| Art. 9 Abs. 2 | 06.05.2018 | 06.05.2018 | aufgehoben | SBE 2018 23 |
+| Art. 14 Abs. 1 | 06.05.2018 | 06.05.2018 | geändert | SBE 2018 23 |
+| Art. 14 Abs. 2, c. | 06.05.2018 | 06.05.2018 | geändert | SBE 2018 23 |
+| Art. 14 Abs. 2, d. | 06.05.2018 | 06.05.2018 | eingefügt | SBE 2018 23 |
+| Art. 16 Abs. 1 | 06.05.2018 | 06.05.2018 | geändert | SBE 2018 23 |
+| Art. 17 Abs. 2 | 06.05.2018 | 06.05.2018 | aufgehoben | SBE 2018 23 |
+| Art. 19 Abs. 2 | 06.05.2018 | 06.05.2018 | geändert | SBE 2018 23 |
+| Art. 20 Abs. 1 | 06.05.2018 | 06.05.2018 | geändert | SBE 2018 23 |
+| Art. 20 Abs. 3 | 06.05.2018 | 06.05.2018 | geändert | SBE 2018 23 |
 
 [^1]: GS III G/1
