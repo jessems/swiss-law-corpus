@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "134.114"
 title: "Geschäftsreglement für das Obergericht"
 lang: "de"
-version: "2016-07-01"
-source: "https://www.lexfind.ch/tolv/70046/de"
+version: "2018-05-08"
+source: "https://www.lexfind.ch/tolv/70047/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13820"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 Geschäftsreglement
 für das Obergericht
 (GRO)
-vom 30. März 2016 (Stand 1. Juli 2016)
+vom 30. März 2016 (Stand 8. Mai 2018)
 Die Gerichtspräsidien,
 gestützt auf Artikel 1b Absatz 3 des Gesetzes über die Gerichtsorganisation vom 22. September 19961),
 beschliessen:
@@ -98,8 +98,7 @@ Art. 5
 
 Praktikantinnen und Praktikanten
 
-Für die juristischen Praktikantinnen und Praktikanten gelten die Bestimmungen über die Gerichtsschreiberinnen und Gerichtsschreiber
-sinngemäss.
+Für die juristischen Praktikantinnen und Praktikanten gelten die Bestimmungen über die Gerichtsschreiberinnen und Gerichtsschreiber sinngemäss.
 
 2
 
@@ -111,7 +110,7 @@ Aufgaben
 
 1
 
-Das Sekretariat hat folgende Aufgaben:
+Das Sekretariat nimmt gemäss den Weisungen der Gerichtspräsidien folgende Aufgaben wahr: *
 a.
 allgemeine Sekretariatsarbeiten für die Gerichtspräsidien und die
 Gerichtsschreiberinnen und Gerichtschreiber;
@@ -154,17 +153,29 @@ b.
 wenn ein Mitglied der anderen Abteilung im Einzelfall über besondere Fachkenntnisse verfügt;
 c.
 um die ausgewogene Vertretung beider Geschlechter zu gewährleisten, wenn es aufgrund der Natur der Sache als angezeigt erscheint.
+
+3
+
+134.114
 Art. 8
 
 Gerichtssitzungen
 
 1
 
-Die Mitglieder des Gerichts werden vom Sekretariat grundsätzlich in
-gleichmässigem Turnus zu den Sitzungen aufgeboten.
-3
+Die Mitglieder des Gerichts werden vom Sekretariat gemäss den Weisungen der Gerichtspräsidien grundsätzlich in gleichmässigem Turnus zu
+den Sitzungen aufgeboten. *
+1a
 
-134.114
+Bei der Bildung des Spruchkörpers sind neben zwingenden gesetzlichen Bestimmungen wie Ausstandsvorschriften insbesondere folgende
+Kriterien zu berücksichtigen: *
+a.
+Verfügbarkeit und Belastung der Mitglieder des Gerichts;
+b.
+ausgewogene Vertretung der Geschlechter, wenn es aufgrund der
+Natur der Sache als angezeigt erscheint;
+c.
+besondere Fachkenntnisse der Mitglieder des Gerichts.
 2
 
 Das verfahrensleitende Gerichtspräsidium bezeichnet in der Sitzung die
@@ -190,6 +201,9 @@ andere Gerichtsschreiberin oder ein anderer Gerichtsschreiber.
 Verfahrensleitende Verfügungen werden vom Gerichtspräsidium unterzeichnet. Korrespondenz kann im Auftrag des Gerichtspräsidiums von der
 Gerichtsschreiberin oder vom Gerichtsschreiber unterschrieben werden.
 
+4
+
+134.114
 Informationen zum Erlass
 Ursprüngliche Fundstelle: OGS 2016, 33
 Ursprüngliches Inkrafttreten: 1. Juli 2016
@@ -197,8 +211,10 @@ Genehmigt von der Rechtspflegekommission am 18. April 2016 (Art. 1b
 Abs. 3 und 5 GOG).
 Aufgehobener Erlass: Reglement über die Besetzung des Obergerichts
 vom 22. Dezember 2010 (OGS 2010, 98)
+Geändert durch:
+- Nachtrag vom 3. Mai 2018, Genehmigung durch die Rechtspflegekommission vom 8. Mai 2018, in Kraft seit 8. Mai 2018 (OGS 2018, 13)
 
-4
+5
 
 134.114
 
@@ -214,16 +230,31 @@ Element
 Fundstelle
 
 30.03.2016
+03.05.2018
+03.05.2018
+03.05.2018
 
 01.07.2016
+08.05.2018
+08.05.2018
+08.05.2018
 
 Erlass
+Art. 6 Abs. 1
+Art. 8 Abs. 1
+Art. 8 Abs. 1a
 
 Erstfassung
+geändert
+geändert
+eingefügt
 
 OGS 2016, 33
+OGS 2018, 13
+OGS 2018, 13
+OGS 2018, 13
 
-5
+6
 
 134.114
 
@@ -239,13 +270,28 @@ Inkrafttreten
 Fundstelle
 
 Erlass
+Art. 6 Abs. 1
+Art. 8 Abs. 1
+Art. 8 Abs. 1a
 
 30.03.2016
+03.05.2018
+03.05.2018
+03.05.2018
 
 01.07.2016
+08.05.2018
+08.05.2018
+08.05.2018
 
 Erstfassung
+geändert
+geändert
+eingefügt
 
 OGS 2016, 33
+OGS 2018, 13
+OGS 2018, 13
+OGS 2018, 13
 
-6
+7
