@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "134.114"
 title: "Geschäftsreglement für das Obergericht"
 lang: "de"
-version: "2016-07-01"
-source: "https://gdb.ow.ch/api/de/texts_of_law/134.114/versions/1093/show_as_json"
+version: "2018-05-08"
+source: "https://gdb.ow.ch/api/de/texts_of_law/134.114/versions/1288/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13820"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Geschäftsreglement<br>für das Obergericht
 
 (GRO)
 
-vom 30.03.2016 (Stand 01.07.2016)
+vom 30.03.2016 (Stand 08.05.2018)
 
 Die Gerichtspräsidien,
 
@@ -72,7 +72,7 @@ beschliessen:
 
 ###### Art. 6 Aufgaben
 
-<sup>1</sup> Das Sekretariat hat folgende Aufgaben:
+<sup>1</sup> Das Sekretariat nimmt gemäss den Weisungen der Gerichtspräsidien folgende Aufgaben wahr: \*
 
 - a. allgemeine Sekretariatsarbeiten für die Gerichtspräsidien und die Gerichtsschreiberinnen und Gerichtschreiber;
 - b. das Verarbeiten von Rechtsschriften und der Korrespondenz;
@@ -100,7 +100,13 @@ beschliessen:
 
 ###### Art. 8 Gerichtssitzungen
 
-<sup>1</sup> Die Mitglieder des Gerichts werden vom Sekretariat grundsätzlich in gleichmässigem Turnus zu den Sitzungen aufgeboten.
+<sup>1</sup> Die Mitglieder des Gerichts werden vom Sekretariat gemäss den Weisungen der Gerichtspräsidien grundsätzlich in gleichmässigem Turnus zu den Sitzungen aufgeboten. \*
+
+<sup>1a</sup> Bei der Bildung des Spruchkörpers sind neben zwingenden gesetzlichen Bestimmungen wie Ausstandsvorschriften insbesondere folgende Kriterien zu berücksichtigen: \*
+
+- a. Verfügbarkeit und Belastung der Mitglieder des Gerichts;
+- b. ausgewogene Vertretung der Geschlechter, wenn es aufgrund der Natur der Sache als angezeigt erscheint;
+- c. besondere Fachkenntnisse der Mitglieder des Gerichts.
 
 <sup>2</sup> Das verfahrensleitende Gerichtspräsidium bezeichnet in der Sitzung die zu entscheidenden Fragen und stellt sie zur Beratung und Abstimmung.
 
@@ -124,6 +130,10 @@ Genehmigt von der Rechtspflegekommission am 18. April 2016 (Art. 1b Abs. 3 und 5
 
 Aufgehobener Erlass: Reglement über die Besetzung des Obergerichts vom 22. Dezember 2010 (OGS 2010, 98)
 
+Geändert durch:
+
+- Nachtrag vom 3. Mai 2018, Genehmigung durch die Rechtspflegekommission vom 8. Mai 2018, in Kraft seit 8. Mai 2018 (OGS 2018, 13)
+
 OGS 2016, 33
 
 # Änderungstabelle - Nach Beschluss
@@ -131,11 +141,17 @@ OGS 2016, 33
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
 | 30.03.2016 | 01.07.2016 | Erlass | Erstfassung | OGS 2016, 33 |
+| 03.05.2018 | 08.05.2018 | Art. 6 Abs. 1 | geändert | OGS 2018, 13 |
+| 03.05.2018 | 08.05.2018 | Art. 8 Abs. 1 | geändert | OGS 2018, 13 |
+| 03.05.2018 | 08.05.2018 | Art. 8 Abs. 1a | eingefügt | OGS 2018, 13 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 30.03.2016 | 01.07.2016 | Erstfassung | OGS 2016, 33 |
+| Art. 6 Abs. 1 | 03.05.2018 | 08.05.2018 | geändert | OGS 2018, 13 |
+| Art. 8 Abs. 1 | 03.05.2018 | 08.05.2018 | geändert | OGS 2018, 13 |
+| Art. 8 Abs. 1a | 03.05.2018 | 08.05.2018 | eingefügt | OGS 2018, 13 |
 
 [^1]: GDB 134.1
