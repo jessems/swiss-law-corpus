@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 4 05.22"
 title: "Règlement de l’office du personnel"
 lang: "fr"
-version: "2017-03-01"
-source: "https://www.lexfind.ch/tolv/176480/fr"
+version: "2018-05-14"
+source: "https://www.lexfind.ch/tolv/176481/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31517"
 format: "pdf"
 ---
@@ -46,8 +46,8 @@ départements et par la chancellerie d’Etat; à cet effet, il établit une lis
 consulter;
 j) de viser les projets d’arrêtés et de décisions concernant la situation des fonctionnaires et l’application des statuts, avant qu’ils ne soient soumis au Conseil d’Etat; il doit
 notamment s’assurer si les mesures envisagées sont conformes aux dispositions légales et aux règlements en vigueur;
-k) de communiquer régulièrement à la CIA tous les changements d’état civil, d’adresse et analogues, concernant les fonctionnaires, au fur et à mesure qu’ils viennent à sa
-connaissance;
+k) de communiquer régulièrement à la Caisse de prévoyance de l’Etat de Genève (CPEG) (11) tous les changements d’état civil, d’adresse et analogues, concernant les
+fonctionnaires, au fur et à mesure qu’ils viennent à sa connaissance;
 l) de contrôler les limites d’âge des fonctionnaires de l’administration cantonale, de signaler au chef du département des finances (4) ceux qui atteignent 65 ans et, si le Conseil
 d’Etat en décide ainsi, de notifier à l’intéressé la cessation de son activité;(a)
 m) de signaler au Conseil d’Etat chaque cas de fonctionnaire ayant atteint 3 mois de maladie. (a)
@@ -107,6 +107,7 @@ Entrée en vigueur
 03.09.2012
 15.05.2014
 22.02.2017
+14.05.2018
 
 07.03.1974
 30.12.1989
@@ -118,6 +119,7 @@ Entrée en vigueur
 03.09.2012
 15.05.2014
 01.03.2017
+14.05.2018
 
 Modifications et commentaire :
 a. ad 3/l-m : mise à jour dès la 1re éd. du rs/GE
@@ -132,3 +134,4 @@ Création du rs/GE
 8. n.t. : rectification selon 7C/1, B 2 05 (6/1e, 6/1f)
 9. n.t. : rectification selon 7C/1, B 2 05 (6/1e, 6/1f)
 10. n.t. : 6/1d
+11. n.t. : rectification selon 7C/1, B 2 05 (3/k)
