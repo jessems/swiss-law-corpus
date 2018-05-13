@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "M 3 45.01"
 title: "Règlement d'application de la loi sur les chiens"
 lang: "fr"
-version: "2017-07-05"
-source: "https://www.lexfind.ch/tolv/169730/fr"
+version: "2018-05-14"
+source: "https://www.lexfind.ch/tolv/169731/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30879"
 format: "pdf"
 ---
@@ -70,7 +70,7 @@ d) un carnet de vaccination contenant des vaccins enregistrés avant le 1 er sep
 Art. 7 Educateur canin agréé
 1 Les éducateurs canins sont agréés par le service après avoir suivi une formation théorique et une formation pratique dispensées par celui-ci.
 2 Le vétérinaire cantonal peut reconnaître comme éducateur canin agréé (ci‑après : éducateur canin) toute personne ayant suivi une autre formation qu'il juge équivalente à celle
-reconnue par l'Office vétérinaire fédéral.
+reconnue par l'Office fédéral de la sécurité alimentaire et des affaires vétérinaires(5).
 3 Les éducateurs canins sont également astreints à suivre une formation continue conformément à la législation fédérale.
 4 Les éducateurs canins sont autorisés à enseigner la cynologie de manière générale, àdispenser les formations théoriques et pratiques prévues par la loi ainsi qu'à faire passer des
 tests de maîtrise et de comportement (TMC).
@@ -257,14 +257,17 @@ Entrée en vigueur
 18.12.2013
 25.11.2015
 28.06.2017
+14.05.2018
 
 05.12.2012
 25.12.2013
 17.05.2016
 05.07.2017
+14.05.2018
 
 Modifications :
 1. n. : (d. : 13/3 >> 13/4) 13/3; n.t. : 13/1g
 2. n. : 24/2
 3. n.t. : 1/2, 2/1b, 13/1l, 13/4, 14/e, 14/f, 15/2
 4. n.t. : 14/g
+5. n.t. : rectification selon 7C/1, B 2 05 (7/2)
