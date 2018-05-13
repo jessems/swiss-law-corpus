@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "M 3 50.02"
 title: "Règlement d'application de la loi fédérale sur la protection des animaux"
 lang: "fr"
-version: "2016-05-17"
-source: "https://www.lexfind.ch/tolv/176063/fr"
+version: "2018-05-14"
+source: "https://www.lexfind.ch/tolv/176064/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31474"
 format: "pdf"
 ---
@@ -24,10 +24,10 @@ vu la loi fédérale sur la protection des animaux, du 16 décembre 2005 (ci‑a
 vu l'ordonnance fédérale sur la protection des animaux, du 23 avril 2008 (ci‑après : l'ordonnance fédérale);
 vu l'ordonnance fédérale sur la coordination des inspections dans les exploitations agricoles, du 14 novembre 2007;
 vu l'ordonnance du Département fédéral de l'intérieur (2) sur les formations à la détention d'animaux et à la manière de les traiter, du 5 septembre 2008;
-vu l'ordonnance de l'Office vétérinaire fédéral sur la détention des animaux de rente et des animaux domestiques, du 27 août 2008;
-vu l'ordonnance de l'Office vétérinaire fédéral concernant la détention des animaux d'expérience, la production d'animaux génétiquement modifiés et les méthodes utilisées dans
-l'expérimentation animale, du 12 avril 2010;
-vu l'ordonnance de l'Office vétérinaire fédéral sur la protection des animaux lors de leur abattage, du 12 août 2010;
+vu l'ordonnance de l'Office fédéral de la sécurité alimentaire et des affaires vétérinaires (5) sur la détention des animaux de rente et des animaux domestiques, du 27 août 2008;
+vu l'ordonnance de l'Office fédéral de la sécurité alimentaire et des affaires vétérinaires (5) concernant la détention des animaux d'expérience, la production d'animaux génétiquement
+modifiés et les méthodes utilisées dans l'expérimentation animale, du 12 avril 2010;
+vu l'ordonnance de l'Office fédéral de la sécurité alimentaire et des affaires vétérinaires (5) sur la protection des animaux lors de leur abattage, du 12 août 2010;
 vu l'ordonnance fédérale sur le système informatique de gestion des expériences sur animaux, du 1 er septembre 2010;
 vu l'ordonnance fédérale concernant la formation de base, la formation qualifiante et la formation continue des personnes travaillant dans le Service vétérinaire public, du 24 janvier
 2007 (ci-après : l'ordonnance fédérale sur la formation de base),
@@ -36,8 +36,8 @@ arrête :
 Chapitre I Dispositions générales
 Art. 1 Autorités compétentes
 Le département de l’emploi, des affaires sociales et de la santé (3) et le département de l’environnement, des transports et de l’agriculture (3) sont compétents pour l'application de la loi
-fédérale, de l'ordonnance fédérale et des autres ordonnances du Département fédéral de l’intérieur (2) et de l'Office vétérinaire fédéral relatives à la protection des animaux, et du
-présent règlement.
+fédérale, de l'ordonnance fédérale et des autres ordonnances du Département fédéral de l’intérieur (2) et de l'Office fédéral de la sécurité alimentaire et des affaires vétérinaires (5)
+relatives à la protection des animaux, et du présent règlement.
 Art. 2 Autorités d'exécution
 Les autorités d'exécution compétentes au sein des autorités compétentes sont les suivantes :
 a) la direction générale de la santé;
@@ -104,7 +104,8 @@ d) 1 bioéthicien;
 e) 1 représentant de la société genevoise des vétérinaires;
 f) 2 représentants des associations de protection des animaux dont le siège est à Genève.
 3 Après leur nomination, les membres de la commission cantonale pour les expériences sur les animaux doivent suivre un cours d'introduction d'une journée organisé par l'Office
-vétérinaire fédéral. Ils doivent également suivre 4 jours de formation continue par période de 4 ans, conformément à l'ordonnance fédérale.
+fédéral de la sécurité alimentaire et des affaires vétérinaires(5). Ils doivent également suivre 4 jours de formation continue par période de 4 ans, conformément à l'ordonnance fédérale.
+
 Compétences
 
 4 La commission cantonale pour les expériences sur les animaux est compétente pour :
@@ -178,7 +179,7 @@ Les décisions prises en application de la législation sur la protection des an
 jours.
 Art. 17 Communication
 Les jugements pénaux et les arrêts administratifs rendus en vertu de la législation fédérale sur la protection des animaux doivent être communiqués au Ministère public de la
-Confédération, à l'Office vétérinaire fédéral et au service de la consommation et des affaires vétérinaires.
+Confédération, à l'Office fédéral de la sécurité alimentaire et des affaires vétérinaires(5) et au service de la consommation et des affaires vétérinaires.
 
 Chapitre V Dispositions finales et transitoires
 Art. 18 Clause abrogatoire
@@ -206,14 +207,17 @@ Entrée en vigueur
 04.03.2013
 15.05.2014
 25.11.2015
+14.05.2018
 
 03.09.2012
 04.03.2013
 15.05.2014
 17.05.2016
+14.05.2018
 
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (1)
 2. n.t. : rectification selon 7C/1, B 2 05 (4°cons., 1)
 3. n.t. : rectification selon 7C/1, B 2 05 (1)
 4. n.t. : 2/c, 5/2a, 8/1, 8/3, 8/4, 12; a. : 2/d
+5. n.t. : rectification selon 7C/1, B 2 05 (5°cons., 6°cons., 7°cons., 1, 6/3, 17)
