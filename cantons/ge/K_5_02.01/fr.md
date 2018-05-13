@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 5 02.01"
 title: "Règlement sur le contrôle des denrées alimentaires et des objets usuels"
 lang: "fr"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/176851/fr"
+version: "2018-05-14"
+source: "https://www.lexfind.ch/tolv/176852/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31546"
 format: "pdf"
 ---
@@ -46,7 +46,8 @@ Art. 2 Compétences du vétérinaire cantonal (art. 40, 17 et 17a LDAl et art. 1
 1 Le vétérinaire cantonal dirige le contrôle de la détention et de l’abattage du bétail ainsi que celui de l’entreposage de la viande avant transformation.
 2 Le vétérinaire cantonal examine les demandes de construction, de transformation et d’exploitation des abattoirs. Sous réserve des dispositions cantonales portant sur les
 constructions et installations diverses :
-a) il préavise les demandes de construction ou de transformation des grands abattoirs et les transmet pour approbation à l’office vétérinaire fédéral;
+a) il préavise les demandes de construction ou de transformation des grands abattoirs et les transmet pour approbation à l’Office fédéral de la sécurité alimentaire et des affaires
+vétérinaires (10);
 b) il approuve les plans des autres abattoirs;
 c) il délivre l’autorisation d’exploitation des abattoirs;
 d) il délivre l’autorisation d’exploiter les établissements dans lesquels les denrées alimentaires d’origine animale sont fabriquées, transformées ou entreposées.
@@ -94,8 +95,8 @@ Art. 9 (7) Dénonciation (art. 31, 47 et 48 LDAl et art. 4 LaLDAl)
 Lorsqu’une autre peine que l’amende lui paraît devoir être prononcée, le chimiste cantonal dénonce les infractions au Ministère public.
 
 Titre V Dispositions finales et transitoires
-Art. 10 Clause abrogatoire
 
+Art. 10 Clause abrogatoire
 Sont abrogés les règlements suivants :
 a) règlement transitoire d’application de la loi fédérale sur les denrées alimentaires et les objets usuels, du 31 juillet 1996;
 b) règlement concernant la surexpertise des denrées alimentaires, du 21 novembre 1933;
@@ -134,6 +135,7 @@ Entrée en vigueur
 06.04.2011
 15.05.2014
 01.01.2017
+14.05.2018
 
 14.02.2002
 03.04.2003
@@ -144,6 +146,7 @@ Entrée en vigueur
 14.04.2011
 15.05.2014
 01.01.2017
+14.05.2018
 
 Modifications :
 1. n.t. : 1/2c
@@ -155,3 +158,4 @@ Modifications :
 7. n.t. : 6/1, 8/2, 9
 8. n.t. : rectification selon 7C/1, B 2 05 (1/1)
 9. n.t. : rectification selon 7C/1, B 2 05 (1/2c)
+10. n.t. : rectification selon 7C/1, B 2 05 (2/2a)
