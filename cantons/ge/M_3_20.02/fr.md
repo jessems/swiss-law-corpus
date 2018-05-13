@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "M 3 20.02"
 title: "Règlement d’application de la loi fédérale sur les épizooties"
 lang: "fr"
-version: "2016-07-01"
-source: "https://www.lexfind.ch/tolv/170253/fr"
+version: "2018-05-14"
+source: "https://www.lexfind.ch/tolv/170254/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30924"
 format: "pdf"
 ---
@@ -276,7 +276,8 @@ e) séquestre renforcé,
 f) sur proposition de l’inspecteur cantonal des ruchers, le séquestre apicole,
 g) mesures concernant le lait et les produits laitiers,
 h) abattage des animaux.
-2 Il peut proposer, en outre, au département d’autres mesures telles que l’emploi de produits immunobiologiques autorisés par l’office vétérinaire fédéral.
+2 Il peut proposer, en outre, au département d’autres mesures telles que l’emploi de produits immunobiologiques autorisés par l’Office fédéral de la sécurité alimentaire et des affaires
+vétérinaires (34).
 3 Le préjudice éventuel causé par les mesures officiellement décrétées ne peut faire en aucun cas l’objet d’indemnisation ou de dommages-intérêts de la part de l’Etat; sont réservés
 les articles 1 et 73.
 Urgences
@@ -322,9 +323,9 @@ Art. 72 Définition
 Un animal est sain :
 a) s’il est indemne de tout symptôme de maladie ou lésion organique suspecte;
 b) s’il ne peut être présumé avoir été exposé récemment, directement ou indirectement à la contagion.
+
 Art. 73 Indemnité
 Une indemnité de 90% de la valeur des animaux, produit de la vente compris, est allouée au propriétaire dont les animaux sains :
-
 a) succombent ou doivent être abattus ou détruits par suite d’une intervention ordonnée par l’autorité;
 b) doivent être abattus ou détruits par ordre du vétérinaire cantonal pour prévenir la propagation de l’une des épizooties mentionnées à l’article 61, ainsi que celle de
 l’hypodermose et de la gale des moutons.
@@ -400,9 +401,9 @@ Art. 98B(6) Frais pour examens
 [Art. 99, 100, 101, 102, 103, 104, 105, 106, 107, 107A, 107B, 107C, 107D, 107E, 107F, 107G, 107H, 107I, 107J, 107K, 107L] (23)
 
 Chapitre X Recours et dispositions pénales
+
 Art. 108 Recours
 Il peut être recouru dans les 5 jours à la chambre administrative de la Cour de justice (26) contre toute décision prise par un organe de la police des épizooties.
-
 Art. 109 Sanctions
 1 Les contrevenants aux dispositions du présent règlement, ainsi qu'aux prescriptions de l'autorité fédérale et aux décisions d'exécution qui sont prises par les autorités compétentes,
 sont passibles des dispositions pénales de la loi fédérale sur les épizooties, du 1 er juillet 1966, et de son ordonnance d'exécution, du 27 juin 1995. (23)
@@ -486,6 +487,7 @@ chap. IX (107C, 107D, 107E), section 13 du chap. IX (107F, 107G, 107H, 107I ,107
 31. n.t. : rectification selon 7C/1, B 2 05 (1/1, 1/3, 19, 32)
 32. n.t. : 22
 33. n.t. : 28/2
+34. n.t. : rectification selon 7C/1, B 2 05 (65/2)
 
 16.10.1970 27.10.1970
 01.06.1971 21.06.1971
@@ -524,3 +526,4 @@ chap. IX (107C, 107D, 107E), section 13 du chap. IX (107F, 107G, 107H, 107I ,107
 15.05.2014 15.05.2014
 25.11.2015 17.05.2016
 15.06.2016 01.07.2016
+14.05.2018 14.05.2018
