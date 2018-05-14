@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/418"
 title: "Legge del 23 marzo 2007 sull'approvvigionamento elettrico (LAEl)"
 short: "LAEl"
 lang: "it"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/418/20180101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-418-20180101-it-pdf-a.pdf"
+version: "2018-05-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/418/20180515/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-418-20180515-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -91,11 +91,8 @@ Definizioni
 
 a.
 
-rete elettrica: impianto comprendente più linee e gli impianti accessori
-necessari ai fini del trasporto e della distribuzione di energia elettrica. Le
-linee elettriche di piccola portata territoriale utilizzate per la distribuzione
-capillare, ad esempio in aree industriali o all’interno di edifici, non sono
-considerate reti elettriche;
+rete elettrica: impianto comprendente più linee e gli impianti accessori necessari ai fini del trasporto e della distribuzione di energia elettrica. Le linee
+elettriche di piccola portata territoriale utilizzate per la distribuzione capillare, ad esempio in aree industriali o all’interno di edifici, non sono considerate reti elettriche;
 
 b.
 
@@ -153,8 +150,7 @@ Approvvigionamento elettrico. L
 
 734.7
 
-partenza senza alimentazione di rete e la capacità di servizio isolato dei generatori di energia elettrica, la tenuta della tensione (compresa la quota di energia reattiva), le misurazioni di regime e la compensazione delle perdite di
-potenza;
+partenza senza alimentazione di rete e la capacità di servizio isolato dei generatori di energia elettrica, la tenuta della tensione (compresa la quota di energia reattiva), le misurazioni di regime e la compensazione delle perdite di potenza;
 h.
 
 rete di trasporto: rete elettrica per il trasporto di energia elettrica su lunghe
@@ -267,7 +263,7 @@ Nuovo testo giusta il n. II 9 dell’all. alla LF del 30 set. 2016 sull’energi
 RS 730.0
 Introdotto dal n. II 9 dell’all. alla LF del 30 set. 2016 sull’energia, in vigore dal 1° gen.
 2018 (RU 2017 6839; FF 2013 6489).
-Non ancora in vigore.
+Non ancora in vigore (RU 2017 6839, 2018 1811).
 
 Approvvigionamento elettrico. L
 
@@ -822,8 +818,7 @@ tutta la rete di trasporto;
 b.
 
 è responsabile della gestione del bilancio e garantisce le altre prestazioni di
-servizio relative al sistema, compreso l’approntamento di energia di regolazione. Le capacità necessarie a questo scopo relative alle centrali devono
-essere acquisite secondo una procedura trasparente e non discriminatoria;
+servizio relative al sistema, compreso l’approntamento di energia di regolazione. Le capacità necessarie a questo scopo relative alle centrali devono essere acquisite secondo una procedura trasparente e non discriminatoria;
 
 c.
 
@@ -933,8 +928,7 @@ alla rete;
 b.
 
 verificare d’ufficio i tariffari e i corrispettivi per l’utilizzazione della rete,
-nonché le tariffe dell’energia elettrica. Sono fatti salvi i tributi e le prestazioni agli enti pubblici. Essa può decidere una diminuzione o vietare un
-aumento;
+nonché le tariffe dell’energia elettrica. Sono fatti salvi i tributi e le prestazioni agli enti pubblici. Essa può decidere una diminuzione o vietare un aumento;
 
 c.
 
@@ -1035,8 +1029,7 @@ non trasla i vantaggi di prezzo o lo fa solo in maniera insufficiente (art. 6);
 b.
 
 non separa sotto il profilo contabile e giuridico i settori della rete o lo fa in
-maniera errata o utilizza informazioni inerenti alla gestione della rete per
-altri settori d’attività (art. 10 e 33 cpv. 1);
+maniera errata o utilizza informazioni inerenti alla gestione della rete per altri settori d’attività (art. 10 e 33 cpv. 1);
 
 c.
 
@@ -1045,8 +1038,7 @@ fa in maniera errata (art. 11);
 
 d.
 
-non espone nel conteggio i costi per l’utilizzazione della rete o lo fa in
-maniera errata o fattura illecitamente costi per il cambiamento di fornitore
+non espone nel conteggio i costi per l’utilizzazione della rete o lo fa in maniera errata o fattura illecitamente costi per il cambiamento di fornitore
 (art. 12);
 
 e.

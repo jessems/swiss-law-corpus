@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/418"
 title: "Loi du 23 mars 2007 sur l'approvisionnement en électricité (LApEl)"
 short: "LApEl"
 lang: "fr"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/418/20180101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-418-20180101-fr-pdf-a.pdf"
+version: "2018-05-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/418/20180515/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-418-20180515-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -104,15 +104,13 @@ l’on trouve sur des périmètres industriels ou dans les bâtiments;
 
 b.
 
-consommateur final: le client achetant de l’électricité pour ses propres
-besoins; cette définition n’englobe ni l’électricité fournie aux centrales électriques pour leurs propres besoins, ni celle destinée à faire fonctionner les
+consommateur final: le client achetant de l’électricité pour ses propres besoins; cette définition n’englobe ni l’électricité fournie aux centrales électriques pour leurs propres besoins, ni celle destinée à faire fonctionner les
 pompes des centrales de pompage.
 
 c.
 
 énergies renouvelables: l’énergie hydraulique, l’énergie solaire, l’énergie
-géothermique, la chaleur ambiante, l’énergie éolienne ainsi que l’énergie
-tirée de la biomasse et des déchets de biomasse;
+géothermique, la chaleur ambiante, l’énergie éolienne ainsi que l’énergie tirée de la biomasse et des déchets de biomasse;
 
 d.
 
@@ -127,8 +125,7 @@ au niveau prévu ainsi qu’à garantir le bon fonctionnement du réseau;
 
 ebis.4 groupe-bilan: le groupement de nature juridique d’acteurs du marché de
 l’électricité visant à constituer vis-à-vis de la société nationale du réseau de
-transport une unité de mesure et de décompte dans le cadre de la zone de
-réglage Suisse;
+transport une unité de mesure et de décompte dans le cadre de la zone de réglage Suisse;
 eter.5 énergie d’ajustement: l’énergie électrique facturée servant à compenser la
 différence entre la consommation ou la fourniture effectives d’un groupebilan et sa consommation ou sa fourniture programmées;
 
@@ -157,11 +154,9 @@ des points de mesure;
 
 g.
 
-services-système: les prestations nécessaires à une exploitation sûre des
-réseaux; elles comprennent notamment la coordination du système, la gestion des bilans d’ajustement, le réglage primaire, l’aptitude au démarrage
-autonome et à la marche en îlotage pour les producteurs, le maintien de la
-tension (part d’énergie réactive comprise), les mesures pour l’exploitation et
-la compensation des pertes de transport;
+services-système: les prestations nécessaires à une exploitation sûre des réseaux; elles comprennent notamment la coordination du système, la gestion
+des bilans d’ajustement, le réglage primaire, l’aptitude au démarrage autonome et à la marche en îlotage pour les producteurs, le maintien de la tension (part d’énergie réactive comprise), les mesures pour l’exploitation et la
+compensation des pertes de transport;
 
 h.
 
@@ -235,12 +230,10 @@ Obligation de fourniture et tarification pour consommateurs captifs
 pouvoir fournir en tout temps aux consommateurs captifs et aux autres consommateurs finaux de leur zone de desserte qui ne font pas usage de leur droit d’accès au
 réseau la quantité d’électricité qu’ils désirent au niveau de qualité requis et à des
 tarifs équitables.
-2 Sont
+2 Sont considérés comme consommateurs captifs au sens du présent article les mé-
 
-considérés comme consommateurs captifs au sens du présent article les
-ménages et les autres consommateurs finaux qui consomment annuellement moins
-de 100 MWh par site de consommation.
-
+nages et les autres consommateurs finaux qui consomment annuellement moins de
+100 MWh par site de consommation.
 3 Les gestionnaires d’un réseau de distribution fixent dans leur zone de desserte un
 
 tarif uniforme pour les consommateurs captifs raccordés au même niveau de tension
@@ -359,7 +352,7 @@ d’électricité. Il fixe dans l’appel d’offres les critères auxquels le p
 en termes de sécurité de l’approvisionnement et de rentabilité.
 10
 
-Pas encore en vigueur.
+Pas encore en vigueur (RO 2017 6839, 2018 1811).
 
 5
 
@@ -879,9 +872,7 @@ gère comme une seule zone de réglage; elle est responsable de la planification
 b.
 
 elle assume la responsabilité de la gestion des bilans d’ajustement et assure
-les services-système, y compris la mise à disposition des énergies de
-réglage; l’acquisition des capacités requises doit être organisée selon des
-procédures transparentes et non discriminatoires;
+les services-système, y compris la mise à disposition des énergies de réglage; l’acquisition des capacités requises doit être organisée selon des procédures transparentes et non discriminatoires;
 
 c.
 
@@ -893,13 +884,11 @@ elle élabore des procédures transparentes et non discriminatoires pour remédi
 
 e.
 
-elle collabore avec les gestionnaires de réseau de transport étrangers et
-représente les intérêts de la Suisse au sein des organes concernés.
+elle collabore avec les gestionnaires de réseau de transport étrangers et représente les intérêts de la Suisse au sein des organes concernés.
 
 3 Le Conseil fédéral peut obliger le gestionnaire du réseau de transport à utiliser en
 
-priorité de l’électricité issue d’énergies renouvelables, notamment de la force
-hydraulique, pour couvrir le besoin d’énergie de réglage.
+priorité de l’électricité issue d’énergies renouvelables, notamment de la force hydraulique, pour couvrir le besoin d’énergie de réglage.
 4 Lorsque l’accomplissement de ses tâches l’exige, la société nationale peut proposer
 
 à l’ElCom d’exproprier un propriétaire. Les règles de procédure de la loi fédérale du
@@ -981,8 +970,7 @@ a.
 statuer, en cas de litige, sur l’accès au réseau, sur les conditions d’utilisation
 du réseau, sur les tarifs et la rémunération pour l’utilisation du réseau ainsi
 que sur les tarifs de l’électricité; les redevances et les prestations fournies à
-des collectivités publiques sont réservées; elle peut accorder l’accès au
-réseau à titre provisionnel;
+des collectivités publiques sont réservées; elle peut accorder l’accès au réseau à titre provisionnel;
 
 b.
 
