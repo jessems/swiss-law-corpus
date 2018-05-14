@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/418"
 title: "Bundesgesetz vom 23. März 2007 über die Stromversorgung (Stromversorgungsgesetz, StromVG)"
 short: "StromVG"
 lang: "de"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/418/20180101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-418-20180101-de-pdf-a.pdf"
+version: "2018-05-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/418/20180515/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-418-20180515-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -266,7 +266,7 @@ Fassung gemäss Anhang Ziff. II 9 des Energiegesetzes vom 30. Sept. 2016, in Kra
 SR 730.0
 Eingefügt durch Anhang Ziff. II 9 des Energiegesetzes vom 30. Sept. 2016, in Kraft seit
 1. Jan. 2018 (AS 2017 6839; BBl 2013 7561).
-Noch nicht in Kraft.
+Noch nicht in Kraft (AS 2017 6839, 2018 1811).
 
 Stromversorgungsgesetz
 
