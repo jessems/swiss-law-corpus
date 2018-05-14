@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1983/1902_1902_1902"
 title: "Ordinanza del 23 novembre 1983 sulla costruzione e l'esercizio delle ferrovie (Ordinanza sulle ferrovie, Oferr)"
 short: "Oferr"
 lang: "it"
-version: "2016-10-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1902_1902_1902/20161018/it/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1902_1902_1902-20161018-it-pdf-a.pdf"
+version: "2018-05-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1902_1902_1902/20180515/it/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1902_1902_1902-20180515-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulla costruzione e l’esercizio delle ferrovie
 742.141.1
 
 (Ordinanza sulle ferrovie, Oferr)
-del 23 novembre 1983 (Stato 18 ottobre 2016)
+del 23 novembre 1983 (Stato 15 maggio 2018)
 
 Il Consiglio federale svizzero,
 visti gli articoli 17 capoverso 2 e 97 della legge federale del 20 dicembre 19571 sulle
@@ -1791,13 +1791,13 @@ Generalità
 essere percorsi alla velocità di tratta.
 2 La pendenza dei binari nelle stazioni, sui quali i treni vengono formati e scomposti
 
-o sui quali vengono ricoverati veicoli, non deve superare il 2 per mille.
+o sui quali vengono ricoverati veicoli, non deve superare il 2 per mille.111
 3 Gli accessi ai marciapiedi ferroviari non devono richiedere, se possibile, l’attraver-
 
 samento dei binari.
 4 I marciapiedi devono essere costruiti ed equipaggiati in modo da poter essere
 
-utilizzati in sicurezza dal pubblico.111
+utilizzati in sicurezza dal pubblico.112
 5 I nomi delle stazioni devono essere esposti in modo ben visibile ai viaggiatori.
 
 Art. 35
@@ -1819,7 +1819,7 @@ rovie con densa successione di treni si può rinunciare allo stesso.
 
 alla presenza delle linee di contatto.
 
-Sezione 6:112 Sicurezza e segnaletica ai passaggi a livello
+Sezione 6:113 Sicurezza e segnaletica ai passaggi a livello
 Art. 37
 
 Definizione
@@ -1833,10 +1833,12 @@ Su tronchi e in stazioni con una velocità massima superiore ai 160 km/h non son
 ammessi passaggi a livello.
 
 111
+112
 
+La correzione del 15 mag. 2018 concerne soltanto il testo francese (RU 2018 1861).
 Nuovo testo giusta il n. I dell’O del 4 nov. 2009, in vigore dal 1° lug. 2010
 (RU 2009 5991).
-112 Abrogata dal n. I dell’O del 25 nov. 1998 (RU 1999 1083). Nuovo testo giusta il n. I
+113 Abrogata dal n. I dell’O del 25 nov. 1998 (RU 1999 1083). Nuovo testo giusta il n. I
 dell’O del 12 nov. 2003, in vigore dal 14 dic. 2003 (RU 2003 4289).
 
 26
@@ -1859,21 +1861,21 @@ Art. 37c
 
 Segnaletica e impianti
 
-1 I passaggi a livello devono essere muniti di barriere o mezze barriere.113
+1 I passaggi a livello devono essere muniti di barriere o mezze barriere.114
 2 Ai passaggi a livello con mezze barriere i marciapiedi devono essere muniti di bar-
 
 riere.
 3 Sono ammesse le seguenti eccezioni al capoverso 1:
 
-a.114 ai passaggi a livello in cui l’installazione di barriere e mezze barriere su ambedue le parti della linea ferroviaria comporta un onere sproporzionato e il
+a.115 ai passaggi a livello in cui l’installazione di barriere e mezze barriere su ambedue le parti della linea ferroviaria comporta un onere sproporzionato e il
 traffico pedonale è inesistente o esiguo possono essere posati su un lato della
 linea ferroviaria un segnale a luci intermittenti e sull’altro una mezza barriera;
-b.115 ai passaggi a livello con traffico stradale esiguo possono essere installati
+b.116 ai passaggi a livello con traffico stradale esiguo possono essere installati
 segnali a luci intermittenti o barriere con apertura a richiesta;
-bbis.116 se il traffico stradale è molto esiguo e la visibilità è sufficiente, ai passaggi
+bbis.117 se il traffico stradale è molto esiguo e la visibilità è sufficiente, ai passaggi
 a livello situati su tratte a binario unico possono essere installati segnali luminosi senza barriere che assicurino l’arresto del traffico stradale in caso di
 guasto;
-c.117 se la visibilità è sufficiente o, in caso di visibilità insufficiente temporanea, i
+c.118 se la visibilità è sufficiente o, in caso di visibilità insufficiente temporanea, i
 veicoli su rotaia azionano gli opportuni segnali di pericolo, le croci di
 Sant’Andrea possono essere utilizzate quale unico segnale ai passaggi a
 livello a condizione che:
@@ -1883,11 +1885,11 @@ livello a condizione che:
 accesso a immobili abitati e, in base alla segnaletica, sia aperta unicamente a un numero ristretto di persone; il gestore dell’infrastruttura
 deve istruire tali persone;
 
-113
 114
 115
 116
 117
+118
 
 Nuovo testo giusta il n. I dell’O del 19 set. 2014, in vigore dal 1° nov. 2014
 (RU 2014 3169).
@@ -1905,10 +1907,10 @@ Nuovo testo giusta il n. I dell’O del 4 nov. 2009, in vigore dal 1° lug. 2010
 
 Ferrovie
 
-d.118 se i binari sono utilizzati secondo le disposizioni per l’esercizio delle tranvie
-formulate nelle prescrizioni relative al servizio ferroviario, è sufficiente il segnale «Tram» previsto nell’articolo 10 capoverso 4 dell’ordinanza del 5 settembre 1979119 sulla segnaletica stradale. Questo può essere completato, se
+d.119 se i binari sono utilizzati secondo le disposizioni per l’esercizio delle tranvie
+formulate nelle prescrizioni relative al servizio ferroviario, è sufficiente il segnale «Tram» previsto nell’articolo 10 capoverso 4 dell’ordinanza del 5 settembre 1979120 sulla segnaletica stradale. Questo può essere completato, se
 necessario, con un impianto di segnali luminosi;
-e.120 se i binari sono utilizzati esclusivamente per i movimenti di manovra, non
+e.121 se i binari sono utilizzati esclusivamente per i movimenti di manovra, non
 devono essere posati né segnali né impianti fintantoché durante i movimenti
 di manovra il traffico stradale è regolato da personale d’esercizio.
 4 Al posto di segnali a luci intermittenti possono essere installati segnali luminosi se
@@ -1922,31 +1924,30 @@ segnali luminosi; oppure
 b.
 
 è munito di barriere o di barriere con apertura a richiesta su entrambi i lati
-della linea ferroviaria.121
+della linea ferroviaria.122
 
 4bis Ai passaggi a livello con mezze barriere i segnali a luci intermittenti possono
 essere completati con segnali luminosi se il passaggio a livello è situato a un incrocio
-munito di segnali luminosi.122
-5 ...123
+munito di segnali luminosi.123
+5 ...124
 6 L’installazione dei segnali avanzati e della segnaletica necessari per garantire la
 
 sicurezza ai passaggi a livelli è disciplinata dall’OSStr.
-Art. 37d 124
+Art. 37d 125
 
 Impianti dei passaggi a livello
 
 Agli impianti di controllo e di sorveglianza dei passaggi a livello si applicano gli
 articoli 38 e 39. Fanno eccezione gli impianti di segnali luminosi complementari di
 cui all’articolo 37c capoverso 3 lettera d.
-Art. 37e125
-Art. 37f126
+Art. 37e126
+Art. 37f127
 
 Misure di sostituzione in caso di eliminazione di passaggi a livello
 
 Se l’eliminazione di un passaggio a livello rende impraticabile una parte della rete di
 percorsi pedonali e di sentieri indicata nei piani cantonali, la sostituzione è discipli-
 
-118
 119
 120
 121
@@ -1955,6 +1956,7 @@ percorsi pedonali e di sentieri indicata nei piani cantonali, la sostituzione è
 124
 125
 126
+127
 
 28
 
@@ -1975,11 +1977,11 @@ Nuovo testo giusta il n. I dell’O del 19 set. 2014, in vigore dal 1° nov. 201
 
 O sulle ferrovie
 
-nata dall’articolo 7 della legge federale del 4 ottobre 1985127 sui percorsi pedonali e i
+nata dall’articolo 7 della legge federale del 4 ottobre 1985128 sui percorsi pedonali e i
 sentieri (LPS).
 
-Sezione 7: Impianti di sicurezza e applicazioni telematiche128
-Art. 38129
+Sezione 7: Impianti di sicurezza e applicazioni telematiche129
+Art. 38130
 
 Principi
 
@@ -1994,7 +1996,7 @@ l’affidabilità dell’esercizio ferroviario.
 
 dell’infrastruttura che dei veicoli. Le caratteristiche, l’esercizio e la manutenzione di
 tali impianti di sicurezza e applicazioni telematiche devono essere coordinati fra di
-loro.130
+loro.131
 4 Per garantire la sicurezza delle ferrovie o per raggiungere altri obiettivi di ordine
 
 superiore, l’UFT può decidere:
@@ -2006,9 +2008,9 @@ sicurezza e di applicazioni telematiche;
 b.
 
 in che misura gli impianti di sicurezza e le applicazioni telematiche devono
-essere compatibili con altri impianti o applicazioni e con i veicoli.131
+essere compatibili con altri impianti o applicazioni e con i veicoli.132
 
-Art. 39132
+Art. 39133
 
 Impianti di sicurezza
 
@@ -2020,12 +2022,12 @@ protetti da impianti di sicurezza.
 modo che il comando e la protezione dei movimenti dei treni e di manovra siano
 sicuri e affidabili. A tale scopo è necessario:
 
-127
 128
 129
 130
 131
 132
+133
 
 a.
 
@@ -2088,7 +2090,7 @@ f.
 
 al comando e al controllo dei passaggi a livello.
 
-Art. 40133
+Art. 40134
 
 Installazioni per il monitoraggio dei treni
 
@@ -2109,22 +2111,22 @@ treni. Formulano un piano per l’insieme della rete e lo sottopongono all’UFT
 approvazione.
 
 Sezione 8: Sistemi di avvertimento per le persone nella zona dei
-binari134
-Art. 41135
+binari135
+Art. 41136
 1 I sistemi di avvertimento per le persone che effettuano lavori nella zona dei binari
 
 devono garantire che:
 a.
-133
+134
 
 il personale presente nell’area in cui sono effettuati i lavori, nel rispetto delle
 prescrizioni, sia protetto dai pericoli derivanti dall’esercizio ferroviario; e
 
 Nuovo testo giusta il n. I dell’O del 16 nov. 2011, in vigore dal 1° lug. 2012
 (RU 2011 6233).
-134 Originario avanti art. 44. Introdotta dal n. I dell’O del 4 nov. 2009, in vigore dal
+135 Originario avanti art. 44. Introdotta dal n. I dell’O del 4 nov. 2009, in vigore dal
 1° lug. 2010 (RU 2009 5991).
-135 Originario art. 44. Nuovo testo giusta il n. I dell’O del 4 nov. 2009, in vigore dal
+136 Originario art. 44. Nuovo testo giusta il n. I dell’O del 4 nov. 2009, in vigore dal
 1° lug. 2010 (RU 2009 5991).
 
 30
@@ -2143,8 +2145,8 @@ sono effettuati i lavori.
 sistemi di avvertimento mobili è necessaria un’autorizzazione d’esercizio
 dell’UFT.
 
-Sezione 9: Impianti elettrici136
-Art. 42137
+Sezione 9: Impianti elettrici137
+Art. 42138
 
 Requisiti in materia di sicurezza
 
@@ -2152,12 +2154,12 @@ Requisiti in materia di sicurezza
 
 devono essere pianificati, costruiti, gestiti e mantenuti in modo che persone e cose
 siano protette da eventuali pericoli durante l’esercizio conforme al loro scopo o in
-caso di guasti prevedibili. Gli impianti elettrici sono descritti in dettaglio nell’allegato 4.138
+caso di guasti prevedibili. Gli impianti elettrici sono descritti in dettaglio nell’allegato 4.139
 2 Vanno adottate tutte le misure di protezione proporzionate atte a evitare pericoli.
 3 I requisiti in materia di sicurezza e di esercizio ferroviario sono prioritari rispetto ad
 
 altri, in particolare rispetto a quelli di natura estetica.
-Art. 43139
+Art. 43140
 
 Requisiti in materia di protezione dalle perturbazioni
 
@@ -2174,7 +2176,7 @@ b.
 il loro esercizio non sia perturbato in maniera inaccettabile da altri impianti e
 da altri dispositivi elettrotecnici.
 
-Art. 44140
+Art. 44141
 
 Pianificazione e costruzione
 
@@ -2192,17 +2194,17 @@ c.
 
 impianti della linea di contatto;
 
-136
 137
+138
 
 Introdotta dal il n. I dell’O del 16 nov. 2011, in vigore dal 1° lug. 2012 (RU 2011 6233).
 Nuovo testo giusta il n. I dell’O del 16 nov. 2011, in vigore dal 1° lug. 2012
 (RU 2011 6233).
-138 Nuovo testo giusta il n. I dell’O del 18 nov. 2015, in vigore dal 1° lug. 2016
+139 Nuovo testo giusta il n. I dell’O del 18 nov. 2015, in vigore dal 1° lug. 2016
 (RU 2015 4961).
-139 Nuovo testo giusta il n. I dell’O del 16 nov. 2011, in vigore dal 1° lug. 2012
-(RU 2011 6233).
 140 Nuovo testo giusta il n. I dell’O del 16 nov. 2011, in vigore dal 1° lug. 2012
+(RU 2011 6233).
+141 Nuovo testo giusta il n. I dell’O del 16 nov. 2011, in vigore dal 1° lug. 2012
 (RU 2011 6233).
 
 31
@@ -2223,8 +2225,8 @@ f.
 
 tecnica di protezione e impianti con strumentazione di controllo.
 
-g.141 ...
-Art. 45142
+g.142 ...
+Art. 45143
 
 Lavori sugli impianti elettrici o nelle immediate vicinanze
 
@@ -2239,7 +2241,7 @@ ritorno della corrente devono essere eseguiti in modo da evitare qualsiasi peric
 la pianificazione e l’esecuzione dei lavori devono essere rispettate le
 distanze di sicurezza e misure di sicurezza particolari.
 
-Art. 46143
+Art. 46144
 
 Esercizio e manutenzione degli impianti elettrici
 
@@ -2258,22 +2260,22 @@ istruzioni, le misure e gli attestati e li presenta all’UFT su richiesta.
 
 le misure di protezione per prevenire pericoli.
 
-Capitolo 3:144 Veicoli
+Capitolo 3:145 Veicoli
 Sezione 1: Requisiti essenziali
 Art. 47
 1 I veicoli devono essere pianificati, realizzati, gestiti e mantenuti in modo che sia
 
 possibile svolgere un esercizio ferroviario sicuro e affidabile sull’infrastruttura da
 percorrere.
-141
 142
+143
 
 Abrogata dal n. I dell’O del 18 nov. 2015, con effetto dal 1° lug. 2016 (RU 2015 4961).
 Nuovo testo giusta il n. I dell’O del 16 nov. 2011, in vigore dal 1° lug. 2012
 (RU 2011 6233).
-143 Nuovo testo giusta il n. I dell’O del 16 nov. 2011, in vigore dal 1° lug. 2012
+144 Nuovo testo giusta il n. I dell’O del 16 nov. 2011, in vigore dal 1° lug. 2012
 (RU 2011 6233).
-144 Nuovo testo giusta il n. I dell’O del 18 nov. 2015, in vigore dal 1° lug. 2016
+145 Nuovo testo giusta il n. I dell’O del 18 nov. 2015, in vigore dal 1° lug. 2016
 (RU 2015 4961).
 
 32
@@ -2479,8 +2481,8 @@ Ferrovie
 
 Capitolo 4: Esercizio ferroviario
 Sezione 1: Premesse per l’esercizio ferroviario
-Art. 71145
-Art. 72146
+Art. 71146
+Art. 72147
 
 Personale d’esercizio nelle stazioni ferroviarie
 
@@ -2507,7 +2509,7 @@ vista della sicurezza, come le cabine di guida, i posti di manovra degli apparec
 centrali e i locali relé. Ogni deroga richiede un’autorizzazione esplicita dell’impresa.
 
 Sezione 2: Formazione e guida dei treni
-Art. 75147
+Art. 75148
 
 Formazione dei treni
 
@@ -2518,13 +2520,13 @@ piono le condizioni di un esercizio sicuro.
 
 utilizzare, prima della messa in esercizio occorre effettuare corse di prova o di misurazione.
 
-145
 146
+147
 
 Abrogato dal n. I dell’O del 4 nov. 2009, con effetto dal 1° lug. 2010 (RU 2009 5991).
 Nuovo testo giusta il n. I dell’O del 16 nov. 2011, in vigore dal 1° lug. 2012
 (RU 2011 6233).
-147 Nuovo testo giusta il n. I dell’O del 25 nov. 1998, in vigore dal 1° gen. 1999
+148 Nuovo testo giusta il n. I dell’O del 25 nov. 1998, in vigore dal 1° gen. 1999
 (RU 1999 1083).
 
 36
@@ -2535,7 +2537,7 @@ O sulle ferrovie
 
 Art. 76
 
-Velocità148
+Velocità149
 
 1 La velocità massima ammessa è determinata in funzione dei seguenti criteri:
 
@@ -2566,11 +2568,11 @@ condizioni d’esercizio.
 2 Il
 
 DATEC fissa le velocità massime generali (segnatamente in funzione della
-pendenza, degli impianti e dei veicoli) nelle disposizioni d’esecuzione.149
+pendenza, degli impianti e dei veicoli) nelle disposizioni d’esecuzione.150
 
 3 Per fissare le velocità massime per treno o movimento di manovra durante
 l’esercizio operativo sono inoltre determinanti le prescrizioni relative al servizio
-ferroviario emanate dall’UFT in virtù dell’articolo 17 capoverso 3 Lferr e le prescrizioni d’esercizio del gestore dell’infrastruttura e dell’impresa di trasporto ferroviario.150
+ferroviario emanate dall’UFT in virtù dell’articolo 17 capoverso 3 Lferr e le prescrizioni d’esercizio del gestore dell’infrastruttura e dell’impresa di trasporto ferroviario.151
 
 Art. 77
 
@@ -2580,17 +2582,17 @@ Norme per i freni
 
 mazione del treno e, di regola, dopo ogni ulteriore modifica della sua composizione.
 2 L’azione dei freni di un treno deve rispondere alle esigenze d’esercizio.
-3 a 5 ...151
+3 a 5 ...152
 
-Art. 78152
-Art. 78a e 78b153
+Art. 78153
+Art. 78a e 78b154
 
-148
 149
 150
 151
 152
 153
+154
 
 Nuovo testo giusta il n. I dell’O del 16 nov. 2011, in vigore dal 1° lug. 2012
 (RU 2011 6233).
@@ -2610,7 +2612,7 @@ del 4 nov. 2009 (prima fase della Riforma delle ferrovie 2), con effetto dal 1°
 
 Ferrovie
 
-Art. 79154
+Art. 79155
 Scorta dei treni
 La scorta dei treni dipende dall’equipaggiamento tecnico dei veicoli, dalle caratteristiche della tratta e da eventuali bisogni supplementari del servizio. Essa è disciplinata dalle prescrizioni d’esercizio.
 Art. 80
@@ -2623,7 +2625,7 @@ anche di giorno al passaggio delle gallerie.
 2 I viaggiatori saranno informati tempestivamente su eventuali irregolarità del servizio.
 
 Capitolo 5: Disposizioni finali
-Art. 81155
+Art. 81156
 
 Disposizioni d’esecuzione
 
@@ -2635,38 +2637,38 @@ Diritto previgente: abrogazioni
 
 Sono abrogate:
 
-154
 155
 156
 157
 158
 159
 160
+161
 
 38
 
 a.
 
-l’ordinanza del 19 marzo 1929156 concernente la costruzione e l’esercizio
+l’ordinanza del 19 marzo 1929157 concernente la costruzione e l’esercizio
 delle ferrovie secondarie svizzere;
 
 b.
 
-l’ordinanza del 12 novembre 1929157 concernente la sagoma dello spazio libero e la sagoma limite dei veicoli delle ferrovie svizzere a scartamento normale;
+l’ordinanza del 12 novembre 1929158 concernente la sagoma dello spazio libero e la sagoma limite dei veicoli delle ferrovie svizzere a scartamento normale;
 
 c.
 
-l’ordinanza del 14 luglio 1910158 sulla manutenzione del materiale mobile
+l’ordinanza del 14 luglio 1910159 sulla manutenzione del materiale mobile
 delle ferrovie svizzere principali;
 
 d.
 
-l’ordinanza del 19 febbraio 1929159 che determina la velocità massima dei
+l’ordinanza del 19 febbraio 1929160 che determina la velocità massima dei
 treni sulle ferrovie svizzere principali;
 
 e.
 
-l’ordinanza del 24 aprile 1929160 concernente l’introduzione del freno continuo per i treni merci sulle strade ferrate federali e sulle ferrovie a scartamento normale private.
+l’ordinanza del 24 aprile 1929161 concernente l’introduzione del freno continuo per i treni merci sulle strade ferrate federali e sulle ferrovie a scartamento normale private.
 
 Nuovo testo giusta il n. I dell’O del 25 nov. 1998, in vigore dal 1° gen. 1999
 (RU 1999 1083).
@@ -2682,8 +2684,8 @@ vigore dal 1° lug. 2016 (RU 2016 1859).
 
 O sulle ferrovie
 
-Art. 83161
-Art. 83a162
+Art. 83162
+Art. 83a163
 
 Disposizioni transitorie della modifica del 29 maggio 2013:
 autorizzazione di sicurezza
@@ -2702,7 +2704,7 @@ esercitano tratte non a scartamento normale: la prima volta dal 1° luglio
 
 2 La domanda deve essere presentata 12 mesi prima dell’esercizio pianificato.
 
-Art. 83b163
+Art. 83b164
 
 Disposizioni transitorie della modifica del 29 maggio 2013:
 certificato di sicurezza
@@ -2723,14 +2725,14 @@ tratte non a scartamento normale: la prima volta dal 1° gennaio 2016.
 
 3 La domanda deve essere presentata 12 mesi prima dell’esercizio pianificato.
 
-Art. 83c164
+Art. 83c165
 
 Disposizioni transitorie della modifica del 29 maggio 2013: rapporto
 
 Il rapporto annuale dell’impresa di trasporto ferroviario secondo l’articolo 5g deve
 essere presentato la prima volta per il primo anno civile completo successivo alla
 concessione dell’autorizzazione di sicurezza o del certificato di sicurezza.
-Art. 83d165
+Art. 83d166
 
 Disposizioni transitorie della modifica del 29 maggio 2013:
 manutenzione dei carri merci
@@ -2740,14 +2742,14 @@ manutenzione dei carri merci
 secondo l’articolo 5j capoverso 1 si applica dal 1° luglio 2014.
 2 Il riconoscimento di persone non certificate responsabili della manutenzione dei
 
-carri merci è retto dall’articolo 12 del regolamento (UE) n. 445/2011166.
+carri merci è retto dall’articolo 12 del regolamento (UE) n. 445/2011167.
 
-161
 162
 163
 164
 165
 166
+167
 
 Abrogato dal n. I dell’O del 18 nov. 2015, con effetto dal 1° lug. 2016 (RU 2015 4961).
 Introdotto dal n. I dell’O del 25 nov. 1998 (RU 1999 1083). Nuovo testo giusta il n. I
@@ -2760,7 +2762,7 @@ Vedi nota all’art. 5j cpv. 1.
 39
 
 742.141.1
-Art. 83e167
+Art. 83e168
 
 Ferrovie
 
@@ -2774,7 +2776,7 @@ secondo le disposizioni in vigore fino al 30 giugno 2013, sempre che non vi si o
 2 I veicoli a scartamento normale possono essere ammessi alla circolazione fino al
 
 31 dicembre 2017 secondo le prescrizioni valide per l’impiego su tratte non interoperabili.
-3 ...168
+3 ...169
 4 L’UFT può riconoscere gli attestati di conformità di cui all’articolo 15k rilasciati da
 organismi di valutazione della conformità esteri già prima dell’entrata in vigore dei
 relativi accordi internazionali.
@@ -2791,7 +2793,7 @@ requisiti specialistici e non faccia concorrenza a un perito riconosciuto.
 
 europea i requisiti nazionali che si auspica siano considerati alla stregua di casi
 speciali nelle STI o che necessitano di disposizioni nazionali derogatorie.
-Art. 83f169
+Art. 83f170
 
 Disposizione transitoria relativa alla modifica del 19 settembre 2014:
 eliminazione e adeguamento di passaggi a livello
@@ -2804,15 +2806,15 @@ adeguamento deve essere presentata presso l’autorità competente entro il 31 d
 in giudicato della decisione di approvazione dei piani o della licenza di costruzione.
 3 Le eliminazioni e gli adeguamenti che possono essere effettuati senza un’auto-
 
-rizzazione secondo l’articolo 1a capoverso 1 OPAPIF170 devono essere conclusi
+rizzazione secondo l’articolo 1a capoverso 1 OPAPIF171 devono essere conclusi
 entro il 31 dicembre 2014.
 4 Ai passaggi a livello con visibilità insufficiente devono essere adottate senza indu-
 
 gio misure proporzionate per ridurre i rischi. Per tali misure non è necessario presentare una domanda secondo l’articolo 5 capoverso 2.
-167
 168
 169
 170
+171
 
 40
 
@@ -2825,13 +2827,13 @@ RS 742.142.1
 
 O sulle ferrovie
 
-Art. 83g171
+Art. 83g172
 
 Disposizioni transitorie relative alla modifica del 18 novembre 2015
 
 1 I veicoli che erano in esercizio in Svizzera il 1° gennaio 1999 sono considerati
 
-ammessi alla circolazione e vengono iscritti nel registro di cui all’articolo 5i.172
+ammessi alla circolazione e vengono iscritti nel registro di cui all’articolo 5i.173
 2I
 
 locomotori esistenti dotati di convertitori devono essere modificati entro il
@@ -2849,11 +2851,11 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 1984.
 
-171
+172
 
 Introdotto dal n. I dell’O del 18 nov. 2015, in vigore dal 1° gen. 2016 per il cpv. 3 e
 dal 1° lug. 2016 per i cpv. 1 e 2 (RU 2015 4961).
-172 La mod. del 18 ott. 2016 concerne soltanto il testo francese (RU 2016 3537).
+173 La mod. del 18 ott. 2016 concerne soltanto il testo francese (RU 2016 3537).
 
 41
 
@@ -2861,14 +2863,14 @@ dal 1° lug. 2016 per i cpv. 1 e 2 (RU 2015 4961).
 
 Ferrovie
 
-Allegato 1173
+Allegato 1174
 (art. 18 e 47)
 
 Sagoma di spazio libero
 Sagoma di riferimento
 Definizioni
 
-173
+174
 
 42
 
@@ -2877,9 +2879,9 @@ Originario All.
 O sulle ferrovie
 
 742.141.1
-Allegato 2174
+Allegato 2175
 
-174
+175
 
 Introdotto dal n. II dell’O del 25 nov. 1998 (RU 1999 1083). Abrogata dal n. II cpv. 1
 dell’O del 18 nov. 2015, con effetto dal 1° lug. 2016 (RU 2015 4961).
@@ -2890,13 +2892,13 @@ dell’O del 18 nov. 2015, con effetto dal 1° lug. 2016 (RU 2015 4961).
 
 Ferrovie
 
-Allegato 3175
+Allegato 3176
 (art. 12b cpv. 1)
 
 Dati relativi alle tratte
 Sono dati relativi alle tratte:
 
-175
+176
 
 44
 
@@ -2930,14 +2932,14 @@ in vigore dal 1° gen. 2010 (RU 2009 5959).
 O sulle ferrovie
 
 742.141.1
-Allegato 4176
+Allegato 4177
 (art. 42 cpv. 1)
 
 Impianti elettrici
 Gli impianti elettrici sono impianti e parti d’impianto fissi o mobili appartenenti a
 impianti ferroviari o a impianti filoviari. Essi comprendono:
 
-176
+177
 
 a.
 
@@ -3020,7 +3022,7 @@ la strumentazione di controllo in rete e i sistemi locali che servono prevalente
 
 O sulle ferrovie
 
-Allegato 5177
+Allegato 5178
 (art. 15a cpv. 1)
 
 Tratte a scartamento normale non interoperabili:
@@ -3041,7 +3043,7 @@ Arth-Goldau–Rigi–Vitznau
 Niederbipp–Oberbipp
 Wohlen–Villmergen
 
-177
+178
 
 Introdotto dal n. II cpv. 2 dell’O del 29 mag. 2013, in vigore dal 1° lug. 2013
 (RU 2013 1659).
@@ -3052,7 +3054,7 @@ Introdotto dal n. II cpv. 2 dell’O del 29 mag. 2013, in vigore dal 1° lug. 20
 
 Ferrovie
 
-Allegato 6178
+Allegato 6179
 (art. 15a cpv. 2)
 
 Rete principale interoperabile
@@ -3084,7 +3086,7 @@ Lécheires (bif)–Bussigny
 Renens VD–Lausanne Sébeillon–Lausanne
 Renens VD–Bussigny
 Bussigny–Cossonay–Daillens (bif)
-178
+179
 
 48
 
@@ -3289,7 +3291,7 @@ Zürich Aussersihl (Abzw)–Zimmerberg-Basistunnel–Thalwil
 
 Ferrovie
 
-Allegato 7179
+Allegato 7180
 (art. 15b cpv. 2)
 
 Specifiche tecniche di interoperabilità
@@ -3345,7 +3347,7 @@ relativo alle specifiche tecniche di interoperabilità per il sottosistema «Mat
 del sistema ferroviario dell’Unione europea, versione della GU L 356 del
 12.12.2014, pag. 179.
 
-179
+180
 
 54
 
