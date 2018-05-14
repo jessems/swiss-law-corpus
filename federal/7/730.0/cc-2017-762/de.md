@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/762"
 title: "Energiegesetz vom 30. September 2016 (EnG)"
 short: "EnG"
 lang: "de"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/762/20180101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2017-762-20180101-de-pdf-a.pdf"
+version: "2018-05-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/762/20180515/de/pdf-a/fedlex-data-admin-ch-eli-cc-2017-762-20180515-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -1808,7 +1808,7 @@ Energiegesetz
 
 e.
 
-Erstattung der Mehrkosten aus Verträgen nach Artikel 73 Absatz 4.
+Erstattung der Mehrkosten aus Verträgen nach Artikel 73 Absatz 4;
 
 f.
 

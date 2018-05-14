@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/762"
 title: "Legge federale sull'energia del 30 settembre 2016 (LEne)"
 short: "LEne"
 lang: "it"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/762/20180101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2017-762-20180101-it-pdf-a.pdf"
+version: "2018-05-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/762/20180515/it/pdf-a/fedlex-data-admin-ch-eli-cc-2017-762-20180515-it-pdf-a.pdf"
 format: "pdf"
 ---
 
