@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "921.10"
 title: "Règlement d'exécution de la loi cantonale sur les forêts"
 lang: "fr"
-version: "2014-08-15"
-source: "https://www.lexfind.ch/tolv/56601/fr"
+version: "2018-05-16"
+source: "https://www.lexfind.ch/tolv/226278/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10680"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ Règlement d'exécution
 de la loi cantonale sur les forêts (RELCFo)
 
 Etat au
-15 août 2014
+16 mai 2018
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi fédérale sur les forêts (LFo), du 4 octobre 19911), et l'ordonnance sur
@@ -71,22 +71,15 @@ Art. 3
 1
 
 Le service a notamment pour tâches:
-o
 
-FO 1996 N 91
-1)
-RS 921.0
-2)
-RS 921.01
-3)
-RSN 921.1
-4)
-La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+FO 1996 No 91
+1) RS 921.0
+2) RS 921.01
+3) RSN 921.1
+4) La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
 attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
-er
-(FO 2013 N° 31), avec effet au 1 août 2013.
-5)
-Teneur selon A du 12 novembre 2008 (FO 2008 N° 52)
+(FO 2013 N° 31), avec effet au 1er août 2013.
+5) Teneur selon A du 12 novembre 2008 (FO 2008 N° 52)
 
 1
 
@@ -150,12 +143,8 @@ Il en est de même pour les forêts privées.
 
 2
 
-Teneur selon A du 14 mai 2008 (FO 2008 N° 26) avec effet au 1
+Teneur selon A du 14 mai 2008 (FO 2008 N° 26) avec effet au 1 er janvier 2009 et A du 22
 mai 2013 (FO 2012 N° 21) avec effet immédiat
-
-er
-
-janvier 2009 et A du 22
 
 921.10
 Section 3: Organisation forestière
@@ -591,8 +580,7 @@ requise.
 
 RSN 720.1
 Teneur selon A du 12 novembre 2008 (FO 2008 N° 52)
-10)
-Teneur selon A du 12 novembre 2008 (FO 2008 N° 52)
+10) Teneur selon A du 12 novembre 2008 (FO 2008 N° 52)
 9)
 
 8
@@ -751,10 +739,8 @@ est assuré par le service.
 10
 
 Teneur selon A du 12 novembre 2008 (FO 2008 N° 52), A du 27 septembre 2010 (FO 2010
-er
-N°39) avec effet rétroactif au 1 janvier 2010 et A du 26 octobre 2011 (FO 2011 N° 43) avec
-er
-effet rétroactif au 1 août 2011
+N°39) avec effet rétroactif au 1er janvier 2010 et A du 26 octobre 2011 (FO 2011 N° 43) avec
+effet rétroactif au 1er août 2011
 
 921.10
 b) compétences
@@ -800,18 +786,69 @@ procédure de qualification de forestier-bûcheron font l'objet d'un arrêté du
 Conseil d'Etat.
 
 CHAPITRE 5
-Promotion du bois indigène comme matériau de construction
-Principe
+Promotion de l’utilisation de bois pour la construction et
+l’exploitation des bâtiments et installations14)
+Projets de l’Etat
+a) principes
 
-Art. 47 1L'Etat et les communes privilégient l'utilisation du bois indigène, dans
-la mesure où cela est réalisable sur le plan technique et économiquement
-supportable, lors de la construction, la transformation et la rénovation des
-bâtiments qui leur appartiennent, ou qui appartiennent à des institutions
-parapubliques.
+Art. 4715) 1L’Etat privilégie, dans la mesure où elle s’y prête, l’utilisation du
+bois produit selon les principes du développement durable lors de la
+planification, de la construction, de la rénovation et de l’exploitation de ses
+propres bâtiments ou installations. L’acquisition des produits tiendra en outre
+compte du but de réduction des émissions de gaz à effet de serre.
+L’Etat privilégie dans la mesure du possible l’utilisation du bois issu des forêts
+dont il est propriétaire, et l’utilisation de bois indigène en tenant compte de la
+réglementation sur les marchés publics.
 2
 
-Ils mentionnent cette exigence lors des mises en soumission, cas échéant lors
-des concours qu'ils organisent en matière de construction.
+Le maître d’ouvrage utilise les standards de construction durable suisse
+comme cadre de planification de bâtiments ou installations de l’Etat, en y
+considérant les possibilités d’utilisation de bois dès le départ.
+3
+
+b) marchés
+publics
+
+Art. 47a16) 1Les règlements des concours d’architecture et les appels d’offres
+relatifs aux marchés de construction de bâtiments ou installations de l’Etat
+doivent comporter systématiquement la mention suivante :
+«Dans le but de renforcer la gestion durable des ressources, le maître de
+l’ouvrage a l’intention d’encourager l’utilisation du bois».
+12)
+
+Teneur selon A du 12 novembre 2008 (FO 2008 N° 52)
+Teneur selon A du 12 novembre 2008 (FO 2008 N° 52)
+14) Teneur selon A du 16 mai 2018 (FO 2018 N° 20) avec effet immédiat
+15) Teneur selon A du 16 mai 2018 (FO 2018 N° 20) avec effet immédiat
+16) Introduit par A du 16 mai 2018 (FO 2018 N° 20) avec effet immédiat
+13)
+
+11
+
+921.10
+L’Etat exige dans le cahier des charges de ses appels d’offres que le bois
+utilisé provienne à 100% de sources légales et de modes d’exploitation
+proches de la nature et suivant les principes du développement durable. Ces
+exigences peuvent toutefois être assouplies dans la mesure utile lorsque l’état
+du marché ne permet pas de s’y conformer.
+2
+
+Dans leurs offres, les soumissionnaires signent une déclaration d’intention
+d’utiliser ou d’acheter du bois provenant à 100% de sources légales, de modes
+d’exploitation proches de la nature et suivant les principes du développement
+durable et de tenir compte du but de réduction des émissions de gaz à effet de
+serre. Ils décrivent la manière dont ils peuvent prouver ou prouveront le
+respect de ces engagements, notamment au moyen de labels tels que le
+«certificat d’origine bois suisse» (COBS), le «Forest Stewardship Council»
+(FSC), «Programme for the Endorsement of Forest Certification» (PEFC) ou
+équivalents.
+3
+
+c) communication
+
+Art. 47b17) Le département est chargé de la promotion du bois, si possible
+indigène, au sein de l’administration cantonale, des communes et des
+associations d'économie forestière et autres milieux intéressés.
 
 CHAPITRE 6
 Dispositions financières
@@ -837,15 +874,7 @@ Art. 49 Les prestations fournies aux propriétaires de forêts publiques par les
 ingénieurs forestiers d'arrondissement, de manière générale ou en exécution
 de mandats particuliers, sont facturées par le département au terme de chaque
 exercice annuel.
-12)
-13)
 
-Teneur selon A du 12 novembre 2008 (FO 2008 N° 52)
-Teneur selon A du 12 novembre 2008 (FO 2008 N° 52)
-
-11
-
-921.10
 b) tarif
 
 Art. 50
@@ -868,13 +897,20 @@ particulière
 Art. 51 La répartition des frais entre l'Etat et la commune de Neuchâtel fait
 l'objet d'une convention.
 
+17)
+
+12
+
+Introduit par A du 16 mai 2018 (FO 2018 N° 20) avec effet immédiat
+
+921.10
 Rémunération des
 forestiers de
 cantonnement
 a) participation de
 l'Etat
 
-Art. 5214) 1A titre de participation à la rémunération des forestiers de
+Art. 5218) 1A titre de participation à la rémunération des forestiers de
 cantonnement pour la part des prestations fournies par ceux-ci dans des
 tâches d'intérêt général, l'Etat verse annuellement aux autorités exécutives des
 cantonnements:
@@ -896,7 +932,7 @@ Abrogé.
 b) rapport
 d'activité
 
-Art. 5315) 1Pour obtenir le versement de la participation de l'Etat, les autorités
+Art. 5319) 1Pour obtenir le versement de la participation de l'Etat, les autorités
 exécutives des cantonnements remettent au service un rapport sur les tâches
 d'intérêt général accomplies durant l'année écoulée par les forestiers de
 cantonnement en application de la LCFo et des législations cantonales sur la
@@ -924,18 +960,6 @@ Art. 55 La retenue obligatoire assurant l'alimentation du fonds s'élève à 5%
 des recettes nettes résultant du produit des ventes après déduction des frais
 directs d'exploitation.
 
-14)
-15)
-
-12
-
-er
-
-Teneur selon A du 2 mai 2012 (FO 2012 N° 18) avec effet rétroactif au 1 janvier 2012
-er
-Teneur selon A du 2 mai 2012 (FO 2012 N° 18) avec effet rétroactif au 1 janvier 2012
-
-921.10
 Fonds cantonal
 pour la
 conservation de la
@@ -957,12 +981,22 @@ Les versements sont effectués par le service sur la base de rapports
 d'exécution des travaux et de décomptes présentés par l'ingénieur forestier
 d'arrondissement. Le dernier versement intervient une fois que le succès des
 travaux est assuré.
+
+18)
+19)
+
+Teneur selon A du 2 mai 2012 (FO 2012 N° 18) avec effet rétroactif au 1 er janvier 2012
+Teneur selon A du 2 mai 2012 (FO 2012 N° 18) avec effet rétroactif au 1er janvier 2012
+
+13
+
+921.10
 Subventions aux
 propriétaires
 a) autorité
 compétente
 
-Art. 5716) 1Le département est l'autorité compétente pour l'octroi des
+Art. 5720) 1Le département est l'autorité compétente pour l'octroi des
 subventions cantonales (aides financières et indemnités).
 2
 
@@ -977,7 +1011,7 @@ service
 
 prestations
 
-Art. 5817) 1Le service informe les intéressés sur les possibilités d'appuis
+Art. 5821) 1Le service informe les intéressés sur les possibilités d'appuis
 financiers du canton.
 2
 
@@ -994,7 +1028,7 @@ prestations subventionnées.
 c) accords de
 prestations
 
-Art. 5918) 1Les accords de prestations portent sur un programme pluriannuel
+Art. 5922) 1Les accords de prestations portent sur un programme pluriannuel
 relatif à l'entretien des forêts.
 2
 
@@ -1014,29 +1048,16 @@ f) les mesures de contrôle et de surveillance.
 d) projets
 particuliers
 
-Art. 59a19) 1Les projets particuliers peuvent porter sur les diverses prestations
+Art. 59a23) 1Les projets particuliers peuvent porter sur les diverses prestations
 énumérées aux articles 74 et 78 de la loi cantonale sur les forêts.
 2
 
 Les demandes de subventions doivent être présentées sur la base du
 catalogue de prestations établi par le département, puis remises au service.
-16)
-
-Teneur selon A du 19 décembre 2007 (FO 2007 N° 97)
-Teneur selon A du 19 décembre 2007 (FO 2007 N° 97)
-18)
-Teneur selon A du 19 décembre 2007 (FO 2007 N° 97)
-19)
-Introduit par A du 19 décembre 2007 (FO 2007 N° 97)
-17)
-
-13
-
-921.10
 e) constitution des
 dossiers
 
-Art. 6020) 1En forêts publiques, les dossiers visant à l'octroi de subventions
+Art. 6024) 1En forêts publiques, les dossiers visant à l'octroi de subventions
 sont constitués par les ingénieurs forestiers d'arrondissement.
 2
 
@@ -1046,17 +1067,28 @@ f) participation à
 des mesures
 d'entraide
 
-Art. 60a21) A l'exception des prestations destinées à maîtriser les dangers
+Art. 60a25) A l'exception des prestations destinées à maîtriser les dangers
 naturels, le versement des subventions est subordonné à la participation des
 propriétaires à des mesures d'entraide de l'économie forestière et de l'industrie
 du bois.
+20)
 
+Teneur selon A du 19 décembre 2007 (FO 2007 N° 97)
+Teneur selon A du 19 décembre 2007 (FO 2007 N° 97)
+22) Teneur selon A du 19 décembre 2007 (FO 2007 N° 97)
+23) Introduit par A du 19 décembre 2007 (FO 2007 N° 97)
+24) Teneur selon A du 19 décembre 2007 (FO 2007 N° 97)
+25) Introduit par A du 19 décembre 2007 (FO 2007 N° 97)
+21)
+
+14
+
+921.10
 g) directives
+complémentaires
 
 Art. 61 Le service émet pour le surplus les directives administratives et
 techniques nécessaires.
-
-complémentaires
 
 CHAPITRE 7
 Dispositions transitoires et finales
@@ -1077,51 +1109,41 @@ vingt ans prévu à l'article 2b, alinéa 3, de la loi forestière, du 21 mai 19
 Abrogation
 
 Art. 64 Sont abrogés:
-a) le règlement d'exécution de la loi forestière, du 28 juin 192122);
+a) le règlement d'exécution de la loi forestière, du 28 juin 192126);
 b) l'arrêté concernant la constitution de servitudes pour diverses installations
-traversant une forêt ou un pâturage boisé, du 22 octobre 197423);
-c) l'arrêté concernant le ramassage du bois mort, du 7 juillet 195924);
+traversant une forêt ou un pâturage boisé, du 22 octobre 197427);
+c) l'arrêté concernant le ramassage du bois mort, du 7 juillet 195928);
 d) l'arrêté concernant l'affectation des réserves forestières des communes et
-des corporations, du 30 mars 197325);
+des corporations, du 30 mars 197329);
 e) l'arrêté concernant la constitution de servitudes en vue de la construction,
 de l'entretien et de l'utilisation d'ouvrages militaires de toute nature, du 17
 avril 1973;
 f) l'arrêté concernant les subventions versées aux propriétaires de forêts pour
 encourager ou indemniser les mesures prises en vue de promouvoir le rôle
 protecteur des forêts, de prévenir et de réparer les dégâts aux forêts et
-d'assurer la gestion des forêts, du 31 mars 199326).
+d'assurer la gestion des forêts, du 31 mars 199330).
 
 Entrée en vigueur
 
 Art. 65
 
-20)
-
 1
 
 Le présent règlement entre en vigueur le 1er janvier 1997.
 
-Teneur selon A du 19 décembre 2007 (FO 2007 N° 97)
-Introduit par A du 19 décembre 2007 (FO 2007 N° 97)
-22)
-RLN I 414
-23)
-RLN V 796
-24)
-RLN II 807
-25)
-RLN V 352
-26)
-FO 1993 N° 27
-21)
-
-14
-
-921.10
 2
 
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
+
+26)
+
+RLN I 414
+RLN V 796
+28) RLN II 807
+29) RLN V 352
+30) FO 1993 N° 27
+27)
 
 15
 
@@ -1213,7 +1235,7 @@ annuellement par le département aux bénéficiaires.
 Fonction
 protectrice
 
-Article 2027) La forêt exerce une fonction protectrice lorsque, directement ou
+Article 2031) La forêt exerce une fonction protectrice lorsque, directement ou
 indirectement, elle favorise la sécurité et la santé, notamment en protégeant la
 population ou des biens de valeur notable, en contribuant à régulariser le
 climat et le régime des eaux, en purifiant et régénérant l'air et l'eau et en
@@ -1264,11 +1286,9 @@ accès tel que prévu par le code civil suisse.
 La fonction sociale est réputée restreinte dans les sites forestiers sensibles où
 la présence humaine serait source de perturbations.
 
-27)
+31)
 
-er
-
-Teneur selon A du 1 février 2006 (FO 2006 N° 10)
+Teneur selon A du 1er février 2006 (FO 2006 N° 10)
 
 17
 
@@ -1403,6 +1423,9 @@ Contenu ........................................................................
 19
 
 921.10
+
+20
+
 CHAPITRE 3
 Protection de la forêt
 Section 1: Coordination des procédures
@@ -1466,9 +1489,14 @@ Apprentissage de forestier-bûcheron ...........................................
 
 CHAPITRE 5
 Promotion du bois indigène comme matériau de construction
-Principe ..........................................................................................
+Projets de l’Etat ..............................................................................
+a) principes ....................................................................................
+b) marchés publics ........................................................................
+c) communication ..........................................................................
 
 47
+47a
+47b
 
 CHAPITRE 6
 Dispositions financières
@@ -1484,10 +1512,6 @@ Fonds forestier de réserve ....................................................
 a) niveau maximum .......................................................................
 b) retenue obligatoire .....................................................................
 Fonds cantonal pour la conservation de la forêt .............................
-Subventions aux propriétaires
-a) autorité compétente ...................................................................
-b) tâches du service ......................................................................
-20
 
 48
 49
@@ -1501,16 +1525,19 @@ b) tâches du service ..........................................................
 54
 55
 56
-57
-58
 
 921.10
+Subventions aux propriétaires
+a) autorité compétente ...................................................................
+b) tâches du service ......................................................................
 c) accords de prestations ..............................................................
 d) projets particuliers .....................................................................
 e) constitution des dossiers ...........................................................
 f) participation à des mesures d'entraide ......................................
 g) directives complémentaires .......................................................
 
+57
+58
 59
 59a
 60
