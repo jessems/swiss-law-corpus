@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "131.1"
 title: "Dekret zum Gesetz über die Organisation und die Geschäftsführung des Landrats"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/13122/de"
+version: "2018-05-17"
+source: "https://www.lexfind.ch/tolv/13127/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3212"
 format: "pdf"
 ---
@@ -17,7 +17,8 @@ Dekret
 zum Gesetz über die Organisation und die
 Geschäftsführung des Landrats (Geschäftsordnung des
 Landrats)
-Vom 21. November 1994 (Stand 1. Januar 2018)
+Vom 21. November 1994 (Stand 17. Mai 2018)
+
 Der Landrat des Kantons Basel-Landschaft,
 gestützt auf § 70 Absatz 2 der Kantonsverfassung1),
 beschliesst:
@@ -41,7 +42,7 @@ Vorschlag der Landeskanzlei und im Einvernehmen mit den Fraktionen fest. *
 Äusserung
 1
 Ratsmitglieder, deren persönliche Interessen von einem Geschäft unmittelbar
-betroffen sind, weisen auf diese Interessenbindung hin, wenn sie sich im Landrat, in der Geschäftleitung, in einer Kommission oder in einer Fraktion dazu
+betroffen sind, weisen auf diese Interessenbindung hin, wenn sie sich im Land rat, in der Geschäftleitung, in einer Kommission oder in einer Fraktion dazu
 äussern. *
 1) GS 29.276, SGS 100
 
@@ -74,7 +75,7 @@ Rücktritt oder Wegzug aus dem Kanton während der Amtsperiode sind dem
 Landratspräsidium schriftlich mitzuteilen. *
 2
 Erlischt ein Mandat wegen Tod, Rücktritt, Wegzug, Unvereinbarkeit oder aus
-anderen Gründen, so informiert das Landratspräsidium den Landrat und veranlasst die Landeskanzlei, das nachrückende Ratsmitglied festzustellen. *
+anderen Gründen, so informiert das Landratspräsidium den Landrat und veran lasst die Landeskanzlei, das nachrückende Ratsmitglied festzustellen. *
 2.3 Dokumentation und Weiterbildung
 § 7
 Dokumentation
@@ -84,8 +85,7 @@ und das Amtsblatt mit der fortlaufenden Chronologischen Gesetzessammlung. *
 § 8
 Weiterbildung
 1
-Die Landeskanzlei organisiert im Auftrag der Geschäftsleitung für die Ratsmitglieder Kurse zur Einführung in die parlamentarische Arbeit und zur politischen
-Weiterbildung. *
+Die Landeskanzlei organisiert im Auftrag der Geschäftsleitung für die Rats mitglieder Kurse zur Einführung in die parlamentarische Arbeit und zur politischen Weiterbildung. *
 2
 Sie kann Ratsmitgliedern die Teilnahme an Kursen ermöglichen, die von
 anderer Seite durchgeführt werden. *
@@ -104,6 +104,8 @@ GS 32.77
 
 131.1
 
+2
+
 Mit dem jährlichen Grundbetrag werden die Aufwendungen für Aktenstudium,
 Partei- und Öffentlichkeitsarbeit, Verpflegung, Erwerbsausfall, Betreuungsaufgaben, sonstige Inkonvenienzen, Vorsorgeaufwand, Versicherung und dergleichen abgegolten.
 3
@@ -113,8 +115,6 @@ Ausarbeitung von Kommissionsberichten ausgerichtet. Angebrochene Stunden
 werden auf die nächste halbe Stunde aufgerundet. *
 4
 Als Wegentschädigung kann ein Jahresabonnement des regionalen Tarifverbundes bezogen werden.
-2
-
 § 10
 Ausserordentliche Entschädigungen
 1
@@ -207,6 +207,7 @@ c.
 sie weist die Vorlagen und Eingaben an eine oder mehrere Kommissionen und bestimmt die Federführung;
 d.
 sie stellt dem Landrat Antrag über die Bildung und Grösse von Spezialkommissionen und die direkte Behandlung von Vorlagen;
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 32.77
@@ -224,17 +225,20 @@ sie handhabt die Geschäftsordnung und beantragt allfällige Änderungen;
 sie entscheidet über die Platzzuteilung auf der Pressetribüne;
 sie wählt auf Vorschlag der Fraktionen die Mitglieder der Interparlamentarischen Geschäftsprüfungskommissionen;
 sie beantragt dem Landrat die Durchführung von Grundsatzdebatten, die
-zeitliche Beschränkung von Debatten und die verbundene Beratung sachlich zusammengehörender Geschäfte;
+zeitliche Beschränkung von Debatten und die verbundene Beratung
+sachlich zusammengehörender Geschäfte;
 sie erörtert die Haltung und das Vorgehen des Landrats bei Kompetenzstreitigkeiten mit dem Regierungsrat;
 sie behandelt die ihr von der Geschäftsleitung oder von Fraktionen zur
 Begutachtung zugewiesenen Probleme der Parlamentsarbeit;
-sie beschliesst über die Zuteilung der Kommissionssitze gemäss § 27 Absatz 2 des Landratsgesetzes.
+sie beschliesst über die Zuteilung der Kommissionssitze gemäss
+§ 27 Absatz 2 des Landratsgesetzes.
 
 f.
 g.
 h.
 i.
 j.
+
 k.
 l.
 m.
@@ -247,8 +251,8 @@ Aufgaben
 Die Kommissionen sind beauftragt, dem Landrat zu den ihnen überwiesenen
 Geschäften schriftlich Bericht zu erstatten und Antrag zu stellen.
 2
-Die Kommissionen können zudem innerhalb ihres Zuständigkeitsbereichs aus
-eigener Initiative Probleme aufgreifen und parlamentarische Vorstösse einreichen.
+Die Kommissionen können zudem innerhalb ihres Zuständigkeitsbereichs
+aus eigener Initiative Probleme aufgreifen und parlamentarische Vorstösse einreichen.
 § 19
 Beizug von Sachverständigen
 1
@@ -300,8 +304,8 @@ Verfahren
 Die Präsidien der Kommissionen lassen die Mitglieder durch die Landeskanzlei schriftlich einladen. 1/3 der Mitglieder, mindestens 3, können die Einberufung einer Sitzung verlangen. *
 2
 Für die Beratung gilt die Geschäftsordnung des Landrats sinngemäss. Die
-Präsidien der Kommissionen sind für die zeit- und sachgerechte Erledigung der
-Aufträge verantwortlich. *
+Präsidien der Kommissionen sind für die zeit- und sachgerechte Erledigung
+der Aufträge verantwortlich. *
 3
 Die Kommissionen können das übrige Verfahren im Rahmen der Geschäftsordnung selbständig regeln.
 § 25
@@ -338,8 +342,7 @@ einzuschränken. *
 § 26a
 Hinweis auf die Wahrung des Amtsgeheimnisses
 1
-Die Präsidien der Kommissionen weisen die Teilnehmer und Teilnehmerinnen
-an Kommissionssitzungen, die nicht Ratsmitglieder sind, auf die Pflicht zur
+Die Präsidien der Kommissionen weisen die Teilnehmer und Teilnehmerinnen an Kommissionssitzungen, die nicht Ratsmitglieder sind, auf die Pflicht zur
 Wahrung des Amtsgeheimnisses (§ 22 Absatz 2 des Landratsgesetzes) hin. *
 2
 Dieselbe Pflicht gilt für die Präsidien der Fraktionen innerhalb der Fraktionssitzungen. *
@@ -372,6 +375,8 @@ GS 32.77
 
 131.1
 
+2
+
 Die Minderheiten haben das Recht, gleichzeitig mit dem Kommissionsbericht
 eigene Berichte zu veröffentlichen.
 3
@@ -380,8 +385,6 @@ Antrag auf Kenntnisnahme stellen.
 4
 Beschliesst eine Kommission, eine Vorlage vorläufig zurückzustellen, so hat
 sie dem Landrat einen entsprechenden Antrag zu unterbreiten.
-2
-
 3.2.2 Ständige Kommissionen
 § 30
 Bestand, Wahl und Amtsdauer
@@ -493,6 +496,7 @@ Motionen und Postulate, die nicht innert der gesetzlichen Frist seit der
 Die Geschäftsprüfungskommission besteht aus 15 Mitgliedern.
 3
 …*
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 32.77
@@ -548,7 +552,8 @@ Die Personalkommission besteht aus 9 Mitgliedern.
 § 37
 Petitionskommission
 1
-Die Petitionskommission prüft in der Regel die an den Landrat gerichteten Petitionen, Bürgerrechtsgesuche und Begnadigungsgesuche.
+Die Petitionskommission prüft in der Regel die an den Landrat gerichteten
+Petitionen, Bürgerrechtsgesuche und Begnadigungsgesuche.
 2
 ... *
 3
@@ -666,7 +671,7 @@ Landratssitzungen;
 d.
 sie vermittelt Arbeitsräume für die Ratsmitglieder;
 e.
-sie betreut Besucherinnen und Besucher, die den Landrat in Gruppen besuchen.
+sie betreut Besucherinnen und Besucher, die den Landrat in Gruppen be suchen.
 2
 Die Landeskanzlei unterstützt die Kommissionen, Subkommissionen und so
 weit als möglich auch die Fraktionen, indem sie administrative Aufgaben übernimmt und bei der Erstellung von Kommissionsberichten mitwirkt. *
@@ -695,11 +700,11 @@ Behandlung von Motionen und Postulaten
 Motionen und Postulate sind bis 15 Minuten nach dem Beginn der Landratssitzung schriftlich und unterzeichnet beim Landratspräsidium einzureichen. Sie
 können an der gleichen Sitzung mündlich begründet werden.
 *
+2
 
 Der Landrat berät Motionen und Postulate an einer der folgenden Landratssitzungen im Anschluss an die Stellungnahme des Regierungsrats. Er entscheidet, ob sie an den Regierungsrat überwiesen werden sollen. *
 2bis
-Beantragt der Regierungsrat die Ablehnung einer Motion oder eines Postulats, oder die Umwandlung einer Motion in ein Postulat, so hat er seinen Antrag
-schriftlich zu begründen. *
+Beantragt der Regierungsrat die Ablehnung einer Motion oder eines Postulats, oder die Umwandlung einer Motion in ein Postulat, so hat er seinen Antrag schriftlich zu begründen. *
 3
 Ist der Regierungsrat bereit, eine Motion als Motion oder ein Postulat entgegenzunehmen, findet eine Beratung nur statt, wenn aus der Mitte des Landrats
 ein gegenteiliger Antrag gestellt wird.
@@ -714,16 +719,14 @@ Wenn der Antragsteller oder die Antragstellerin abwesend ist oder dem
 Landrat nicht mehr angehört, kann das entsprechende Fraktionspräsidium eine
 Motion in ein Postulat umwandeln. *
 6
-Ein Antrag auf Verkürzung der Behandlungsfrist einer Motion oder eines Pos tulats muss bei der Einreichung im Wortlaut des Vorstosses enthalten sein.
+Ein Antrag auf Verkürzung der Behandlungsfrist einer Motion oder eines Postulats muss bei der Einreichung im Wortlaut des Vorstosses enthalten sein.
 Über den Antrag ist unmittelbar nach dem Überweisungsbeschluss abzustimmen. *
-2
-
 § 46
 Erfüllung und Abschreibung von Motionen und Postulaten
 1
-Motionen und Postulate gelten formell als erfüllt, wenn der Regierungsrat eine
-Vorlage oder einen Bericht unterbreitet. Spricht sich die zuständige Sachkommission bei der Behandlung eines Berichts ohne Gegenstimme für die
-Abschreibung der Motion oder des Postulats aus, ist dieser Beschluss endgültig. Andernfalls entscheidet der Landrat über die Abschreibung. Wird die
+Motionen und Postulate gelten formell als erfüllt, wenn der Regierungsrat
+eine Vorlage oder einen Bericht unterbreitet. Spricht sich die zuständige Sachkommission bei der Behandlung eines Berichts ohne Gegenstimme für die
+Abschreibung der Motion oder des Postulats aus, ist dieser Beschluss endgül tig. Andernfalls entscheidet der Landrat über die Abschreibung. Wird die
 Abschreibung abgelehnt, bleibt der Auftrag an den Regierungsrat bestehen. *
 1bis
 Ist der Regierungsrat bereit, eine Motion oder ein Postulat entgegenzunehmen, und beantragt er gleichzeitige Abschreibung dieses Vorstosses, so hat er
@@ -736,11 +739,11 @@ GS 32.77
 
 131.1
 
+2
+
 Über den Stand der Bearbeitung von Motionen und Postulaten, die nicht innert der gesetzlichen Frist seit ihrer Überweisung erfüllt sind, hat der Regierungsrat gleichzeitig mit dem Jahresbericht eine besondere Vorlage zu unterbreiten. Der Landrat entscheidet, ob diese Motionen und Postulate aufrecht erhalten bleiben oder abgeschrieben werden. *
 3
 ... *
-2
-
 § 47
 Verfahrenspostulat
 1
@@ -753,8 +756,7 @@ Interpellationen sind bis 15 Minuten nach dem Beginn der Landratssitzung
 schriftlich und unterzeichnet beim Landratspräsidium einzureichen. Sie können
 an der gleichen Sitzung mündlich begründet werden. *
 2
-Der Interpellant oder die Interpellantin kann in jedem Fall zur Antwort des Regierungsrats in einer kurzen Erklärung Stellung nehmen. Eine Diskussion findet
-nur auf Beschluss des Landrates statt.
+Der Interpellant oder die Interpellantin kann in jedem Fall zur Antwort des Regierungsrats in einer kurzen Erklärung Stellung nehmen. Eine Diskussion findet nur auf Beschluss des Landrates statt.
 § 49
 Dringlichkeit
 1
@@ -776,6 +778,7 @@ Fragestunde
 Die Fragestunde findet zu Beginn der Nachmittagssitzung statt. Es können
 höchstens 3 Unterfragen gestellt werden. Diese sind knapp formuliert bis spätestens am Montag, 17.00 Uhr, vor der jeweiligen Sitzung schriftlich bei der
 Landeskanzlei einzureichen. *
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 32.77
@@ -784,6 +787,8 @@ GS 32.77
 
 131.1
 
+2
+
 Die schriftlichen Fragen werden von der Landeskanzlei zusammengestellt
 und dem Landrat zusammen mit den Antworten des Regierungsrates ausgeteilt. *
 3
@@ -791,8 +796,6 @@ Der Fragesteller oder die Fragestellerin ist berechtigt, bis zu 2 Zusatzfragen
 zu stellen. Jedes andere Ratsmitglied kann 1 weitere Zusatzfrage stellen. *
 4
 Die Fragestunde dauert in der Regel nicht länger als 30 Minuten. *
-2
-
 § 52
 Schriftliche Anfrage
 1
@@ -827,8 +830,8 @@ Vorlage Antrag. Sie entspricht den Anforderungen an eine Vorlage des Regierungsr
 § 56
 Verfahren im Landrat
 1
-Der Landrat behandelt die Vorlage der Kommission im gleichen Verfahren wie
-eine Vorlage des Regierungsrats und der Gerichte.
+Der Landrat behandelt die Vorlage der Kommission im gleichen Verfahren
+wie eine Vorlage des Regierungsrats und der Gerichte.
 * Änderungstabellen am Schluss des Erlasses
 
 GS 32.77
@@ -860,8 +863,7 @@ eine knappe Darstellung des geltenden Rechtszustandes, wenn dieser
 geändert werden soll;
 d.
 Erörterungen über die rechtlichen Auswirkungen der Vorlage;
-e.
-Ausführungen über die finanziellen, volkswirtschaftlichen und wesentlichen regionalen Auswirkungen der Vorlage;
+e. * Ausführungen über die finanziellen, volkswirtschaftlichen, gesellschaftlichen und wesentlichen regionalen Auswirkungen der Vorlage;
 ebis. * Ausführungen über die finanziellen und die übrigen Auswirkungen der
 Vorlage auf die Gemeinden;
 f.
@@ -962,7 +964,7 @@ die Vorlage durch Nichteintreten zu erledigen ist.
 1bis
 Ist der Kommissionsantrag ohne Gegenstimme erfolgt und ist Eintreten unbestritten, findet keine Eintretensdebatte statt. *
 2
-Wird kein Antrag auf Nichteintreten oder Rückweisung gestellt, so gilt Eintreten als beschlossen.
+Wird kein Antrag auf Nichteintreten oder Rückweisung gestellt, so gilt Eintre ten als beschlossen.
 2bis
 Werden gleichzeitig Anträge auf Eintreten, Nichteintreten und Rückweisung
 gestellt, so wird zuerst über Eintreten und Nichteintreten abgestimmt. *
@@ -977,8 +979,7 @@ Der Landrat kann auf Antrag der vorberatenden Kommission oder des Landratspräsi
 § 66
 Zweifache Beratung
 1
-Alle Vorlagen für Verfassungsänderungen und Gesetze oder Gesetzesänderungen werden zweimal beraten. Die zweifache Beratung kann auch für andere
-Vorlagen beschlossen werden.
+Alle Vorlagen für Verfassungsänderungen und Gesetze oder Gesetzesänderungen werden zweimal beraten. Die zweifache Beratung kann auch für ande re Vorlagen beschlossen werden.
 1bis
 Partnerschaftliche Vorlagen werden zweimal beraten, wenn der Landrat zu
 einem vorhergehenden Beschluss des Grossen Rates oder der Grosse Rat zu
@@ -995,7 +996,7 @@ Der Landrat kann Staatsverträge und andere Verträge inhaltlich nicht veränder
 § 68
 Bundesstaatliche Mitwirkungsrechte
 1
-Der Landrat übt die dem Kanton in der Bundesverfassung eingeräumten bun desstaatlichen Mitwirkungsrechte (Artikel 86, 89, 89 bis und 93 BV) auf Antrag
+Der Landrat übt die dem Kanton in der Bundesverfassung eingeräumten bundesstaatlichen Mitwirkungsrechte (Artikel 86, 89, 89 bis und 93 BV) auf Antrag
 des Regierungsrats oder durch einen Vorstoss aus seiner Mitte aus.
 * Änderungstabellen am Schluss des Erlasses
 
@@ -1016,10 +1017,8 @@ Der Landrat kann die Petitionen dem Regierungsrat als Motion, Postulat oder
 zur Kenntnisnahme überweisen.
 § 69a * Koordination mit dem Ombudsman
 1
-Gelangt eine Person mit einem Anliegen, das auch den Zuständigkeitsbereich
-des Ombudsman berührt, an den Landrat oder eine Kommission des Landrats,
-ist das Vorgehen im Sinne von § 8a des Gesetzes über den Ombudsman 1) zu
-koordinieren.
+Gelangt eine Person mit einem Anliegen, das auch den Zuständigkeitsbereich des Ombudsman berührt, an den Landrat oder eine Kommission des
+Landrats, ist das Vorgehen im Sinne von § 8a des Gesetzes über den Ombudsman1) zu koordinieren.
 § 70
 Berichte
 1
@@ -1065,12 +1064,13 @@ vorher ein. *
 2
 In der Sitzungseinladung sind die Sitzungszeiten verbindlich festgelegt. In
 Ausnahmefällen, insbesondere zur Beendigung der Beratung eines Geschäfts,
-kann das Landratspräsidium eine Verlängerung um höchstens eine halbe Stunde anordnen. Eine darüber hinausgehende Verlängerung bedarf der Zustimmung von 2/3 der Stimmenden. *
+kann das Landratspräsidium eine Verlängerung um höchstens eine halbe
+Stunde anordnen. Eine darüber hinausgehende Verlängerung bedarf der Zustimmung von 2/3 der Stimmenden. *
 § 74
 Verhandlungsfähigkeit
 1
 Wird während der Landratssitzung die Verhandlungsfähigkeit bezweifelt, so
-muss sie das Landratspräsidium feststellen lassen. Ist der Landrat nicht ver handlungsfähig, so beendet das Landratspräsidium die Sitzung. *
+muss sie das Landratspräsidium feststellen lassen. Ist der Landrat nicht verhandlungsfähig, so beendet das Landratspräsidium die Sitzung. *
 2
 Die Präsenz und die Verhandlungsfähigkeit werden durch den Landschreiber
 oder die Landschreiberin festgestellt.
@@ -1102,7 +1102,7 @@ die Vertreterinnen und Vertreter der Fraktionen;
 d.
 die weiteren Ratsmitglieder.
 2
-Die Mitglieder des Regierungsrats können auf ihr Verlangen das Wort ergreifen.
+Die Mitglieder des Regierungsrats können auf ihr Verlangen das Wort ergrei fen.
 * Änderungstabellen am Schluss des Erlasses
 
 GS 32.77
@@ -1111,8 +1111,11 @@ GS 32.77
 
 131.1
 
+3
+
 In der Regel wird einem Ratsmitglied zum gleichen Gegenstand nur zweimal
-das Wort gestattet. Die Berichterstatterinnen und Berichterstatter sowie die Mitglieder des Regierungsrats sind von dieser Bestimmung ausgenommen.
+das Wort gestattet. Die Berichterstatterinnen und Berichterstatter sowie die
+Mitglieder des Regierungsrats sind von dieser Bestimmung ausgenommen.
 4
 Will sich das Landratspräsidium an der Beratung beteiligen, so übergibt es für
 die Dauer der Beratung den Vorsitz einem Vizepräsidium. *
@@ -1120,9 +1123,9 @@ die Dauer der Beratung den Vorsitz einem Vizepräsidium. *
 Solange ein Vizepräsidium den Vorsitz nicht führt, kann es sich ebenfalls in
 die Rednerliste eintragen. *
 6
-Zur Geschäftsordnung wird das Wort auf Verlangen ausserhalb der Reihen folge erteilt. Der Redner oder die Rednerin muss sich auf Bemerkungen zur formellen Behandlung des Beratungsgegenstandes oder zur Anwendung der Geschäftsordnung beschränken.
-3
-
+Zur Geschäftsordnung wird das Wort auf Verlangen ausserhalb der Reihenfolge erteilt. Der Redner oder die Rednerin muss sich auf Bemerkungen zur
+formellen Behandlung des Beratungsgegenstandes oder zur Anwendung der
+Geschäftsordnung beschränken.
 § 77
 Verbundene Beratung
 1
@@ -1188,8 +1191,8 @@ Wird ein Ordnungsantrag während der Beratung eines Sachgeschäftes gestellt, so
 § 81
 Persönliche Erklärung und Fraktionserklärung
 1
-Jedes Ratsmitglied kann eine persönliche Erklärung abgeben, um Angriffe auf
-seine Person zurückzuweisen.
+Jedes Ratsmitglied kann eine persönliche Erklärung abgeben, um Angriffe
+auf seine Person zurückzuweisen.
 2
 Die Fraktionen können Erklärungen zu bestimmten Vorkommnissen abgeben.
 § 82
@@ -1248,8 +1251,9 @@ Durch Handerheben wird abgestimmt:
 a. * In besonderen Fällen auf Anordnung des Landratspräsidiums;
 b. * wenn die elektronische Abstimmungsanlage ihren Dienst versagt.
 7
-In den Fällen gemäss Absatz 6 stellt das Landratspräsidium fest, ob das Mehr
-unzweifelhaft ist oder ob die Stimmen gezählt werden müssen. Jedes Ratsmitglied kann die Zählung verlangen. *
+In den Fällen gemäss Absatz 6 stellt das Landratspräsidium fest, ob das
+Mehr unzweifelhaft ist oder ob die Stimmen gezählt werden müssen. Jedes
+Ratsmitglied kann die Zählung verlangen. *
 8
 Das Landratspräsidium kann mitstimmen und gibt bei Stimmengleichheit den
 Stichentscheid. *
@@ -1279,8 +1283,8 @@ GS 32.77
 § 88
 Einzelwahl
 1
-Bei Stimmengleichheit im 2. Wahlgang findet ein 3. Wahlgang statt. Sind auch
-dann die Stimmen gleich, so entscheidet das vom Landratspräsidium gezogene Los. *
+Bei Stimmengleichheit im 2. Wahlgang findet ein 3. Wahlgang statt. Sind
+auch dann die Stimmen gleich, so entscheidet das vom Landratspräsidium gezogene Los. *
 2
 Sind mehrere gleichartige Einzelwahlen vorzunehmen, so kann der Landrat
 die Durchführung aller Wahlen in einem Wahlakt beschliessen.
@@ -1300,8 +1304,9 @@ jene mit der höheren Stimmenzahl gewählt. Ergeben sich wegen gleicher Stimmenz
 relative Mehr gilt. Ergibt sich erneut Stimmengleichheit, so entscheidet das
 vom Landratspräsidium gezogene Los. *
 4
-Erreichen weniger Personen, als zu wählen sind, das absolute Mehr, so findet
-ein 2. Wahlgang statt, bei dem das relative Mehr gilt. Ergibt sich dabei Stimmengleichheit, so entscheidet das vom Landratspräsidium gezogene Los. *
+Erreichen weniger Personen, als zu wählen sind, das absolute Mehr, so findet ein 2. Wahlgang statt, bei dem das relative Mehr gilt. Ergibt sich dabei
+Stimmengleichheit, so entscheidet das vom Landratspräsidium gezogene
+Los. *
 5.5 Medien
 § 90
 Unterstützung der Medien
@@ -1319,7 +1324,6 @@ c. * …
 Auslegung und Ergänzung
 1
 Das Landratspräsidium legt die Geschäftsordnung im Einzelfall aus. *
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 32.77
@@ -1328,14 +1332,14 @@ GS 32.77
 
 131.1
 
-Der Landrat kann mit 2/3 der Stimmenden ausserordentliche, im Landratsgesetz und in der Geschäftsordnung nicht vorgesehene Verfahren beschliessen.
-Diese dürfen nicht im Widerspruch zum Landratsgesetz stehen. *
 2
 
+Der Landrat kann mit 2/3 der Stimmenden ausserordentliche, im Landratsgesetz und in der Geschäftsordnung nicht vorgesehene Verfahren beschliessen.
+Diese dürfen nicht im Widerspruch zum Landratsgesetz stehen. *
 § 92
 Revision der Geschäftsordnung
 1
-Die Geschäftsleitung, die Kommissionen, die Fraktionen und die Ratsmitglieder können jederzeit mit einem Verfahrenspostulat die Änderung der Geschäftsordnung beantragen. *
+Die Geschäftsleitung, die Kommissionen, die Fraktionen und die Ratsmitglie der können jederzeit mit einem Verfahrenspostulat die Änderung der Geschäftsordnung beantragen. *
 2
 Die Geschäftsleitung oder eine Spezialkommission hat eine entsprechende
 Vorlage zu unterbreiten. *
@@ -3700,6 +3704,26 @@ Inhalt geändert
 
 GS 2017.035
 
+17.05.2018
+
+17.05.2018
+
+§ 58 Abs. 1, lit. e.
+
+geändert
+
+GS 2018.034
+
+17.05.2018
+
+17.05.2018
+
+Anhang 1
+
+Inhalt geändert
+
+GS 2018.034
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 32.77
@@ -5200,6 +5224,16 @@ geändert
 
 GS 2014.100
 
+§ 58 Abs. 1, lit. e.
+
+17.05.2018
+
+17.05.2018
+
+geändert
+
+GS 2018.034
+
 § 58 Abs. 1, lit. ebis.
 
 21.06.2007
@@ -5370,16 +5404,6 @@ eingefügt
 
 GS 36.1130
 
-§ 70 Abs. 1
-
-15.06.2017
-
-01.07.2017
-
-geändert
-
-GS 2017.035
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 32.77
@@ -5396,6 +5420,16 @@ Inkraft seit
 Wirkung
 
 Publiziert mit
+
+§ 70 Abs. 1
+
+15.06.2017
+
+01.07.2017
+
+geändert
+
+GS 2017.035
 
 § 70 Abs. 2
 
@@ -5797,16 +5831,6 @@ eingefügt
 
 GS 2014.027
 
-§ 85 Abs. 6, lit. b.
-
-10.04.2014
-
-01.07.2015
-
-geändert
-
-GS 2014.100
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 32.77
@@ -5823,6 +5847,16 @@ Inkraft seit
 Wirkung
 
 Publiziert mit
+
+§ 85 Abs. 6, lit. b.
+
+10.04.2014
+
+01.07.2015
+
+geändert
+
+GS 2014.100
 
 § 85 Abs. 7
 
@@ -6054,6 +6088,16 @@ Inhalt geändert
 
 GS 2017.035
 
+Anhang 1
+
+17.05.2018
+
+17.05.2018
+
+Inhalt geändert
+
+GS 2018.034
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 32.77
@@ -6062,15 +6106,25 @@ Dekret zum Gesetz über die Organisation und die Geschäftsführung des Landrats
 (Geschäftsordnung des Landrats)
 
 2
+21.06.2007
+
+36.263
+
+01.01.2008
+
+SGS-Nr.
+
+131.1
+
 15.02.2007
 
 36.26
 
 01.07.2007
 
-SGS-Nr.
+GS-Nr.
 
-131.1
+32.77
 
 16.02.2006
 
@@ -6078,9 +6132,7 @@ SGS-Nr.
 
 01.04.2006
 
-GS-Nr.
-
-32.77
+Erlassdatum 21. November 1994 (Landratsprotokoll nicht elektronisch)
 
 01.12.2005
 
@@ -6088,7 +6140,7 @@ GS-Nr.
 
 01.01.2006
 
-Erlassdatum 21. November 1994 (Landratsprotokoll nicht elektronisch)
+In Kraft seit
 
 23.09.2004
 
@@ -6097,8 +6149,6 @@ Erlassdatum 21. November 1994 (Landratsprotokoll nicht elektronisch)
 01.01.2005
 
 LRV 2004/080
-
-In Kraft seit
 
 02.05.2002
 
@@ -6148,6 +6198,14 @@ GS-Nr.
 In Kraft seit
 
 Bemerkungen
+
+17.05.2018
+
+2018.034
+
+17.05.2018
+
+LRV 2017-327
 
 01.06.2017
 
@@ -6276,11 +6334,5 @@ mit Finanzkontrollgesetz
 36.393
 
 01.07.2007
-
-21.06.2007
-
-36.263
-
-01.01.2008
 
 LRV 2007/021
