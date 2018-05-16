@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "134.112"
 title: "Geschäftsreglement für das Kantonsgericht"
 lang: "de"
-version: "2013-01-01"
-source: "https://gdb.ow.ch/api/de/texts_of_law/134.112/versions/624/show_as_json"
+version: "2018-05-17"
+source: "https://gdb.ow.ch/api/de/texts_of_law/134.112/versions/1289/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13822"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Geschäftsreglement<br>für das Kantonsgericht
 
 (GRK)
 
-vom 18.08.2010 (Stand 01.01.2013)
+vom 18.08.2010 (Stand 17.05.2018)
 
 Die Kantonsgerichtspräsidien,
 
@@ -92,11 +92,11 @@ beschliessen:
 
 <sup>2</sup> Das Kantonsgericht tagt in Dreierbesetzung unter der Leitung eines Kantonsgerichtspräsidiums.
 
-<sup>3</sup> Die Mitglieder des Kantonsgerichts werden vom Sekretariat grundsätzlich in gleichmässigem Turnus (alphabetische Reihenfolge) zu den Sitzungen aufgeboten.
+<sup>3</sup> Die Mitglieder des Kantonsgerichts werden vom Sekretariat gemäss Weisungen der Kantonsgerichtspräsidien grundsätzlich in gleichmässigem Turnus (alphabetische Reihenfolge) zu den Sitzungen aufgeboten. \*
 
 <sup>4</sup> Bei der Bildung des Spruchkörpers sind neben den zwingenden gesetzlichen Bestimmungen, insbesondere Ausstandsvorschriften, namentlich folgende Kriterien und Umstände zu berücksichtigen:
 
-- a. Ausgewogenheit der Belastung der Mitglieder des Kantonsgerichts;
+- a. \* Verfügbarkeit und Ausgewogenheit der Belastung der Mitglieder des Kantonsgerichts;
 - b. Mitwirkung beiderlei Geschlechts in Fällen, in denen es aufgrund der Natur der Sache als angezeigt erscheint, insbesondere bei Scheidungen und strafbaren Handlungen gegen die sexuelle Integrität;
 - c. Spezifische Fachkenntnisse.
 
@@ -304,9 +304,12 @@ beschliessen:
 
 Ursprüngliche Fundstelle: OGS 2010, 98
 
+Ursprüngliches Inkrafttreten: 7. September 2010
+
 geändert durch:
 
-- Nachtrag vom 10. Januar 2013, vom Obergericht genehmigt am 28. Februar 2013, in Kraft rückwirkend seit 1. Januar 2013 (OGS 2013, 21)
+- Nachtrag vom 10. Januar 2013, vom Obergericht genehmigt am 28. Februar 2013, in Kraft rückwirkend seit 1. Januar 2013 (OGS 2013, 21),
+- Nachtrag vom 26. April 2018, vom Obergericht genehmigt am 17. Mai 2018, in Kraft seit 17. Mai 2018 (OGS 2018, 13)
 
 OGS 2010, 98
 
@@ -336,12 +339,16 @@ OGS 2010, 98
 | 10.01.2013 | 01.01.2013 | Art. 15 Abs. 1, k. | eingefügt | OGS 2013, 21 |
 | 10.01.2013 | 01.01.2013 | Art. 15 Abs. 1, l. | eingefügt | OGS 2013, 21 |
 | 10.01.2013 | 01.01.2013 | Art. 16 Abs. 1, d. | geändert | OGS 2013, 21 |
+| 26.04.2018 | 17.05.2018 | Art. 6 Abs. 3 | geändert | OGS 2018, 13 |
+| 26.04.2018 | 17.05.2018 | Art. 6 Abs. 4, a. | geändert | OGS 2018, 13 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 18.08.2010 | 01.01.2011 | Erstfassung | OGS 2010, 98 |
+| Art. 6 Abs. 3 | 26.04.2018 | 17.05.2018 | geändert | OGS 2018, 13 |
+| Art. 6 Abs. 4, a. | 26.04.2018 | 17.05.2018 | geändert | OGS 2018, 13 |
 | Art. 14 Abs. 1, g. | 10.01.2013 | 01.01.2013 | geändert | OGS 2013, 21 |
 | Art. 15 Abs. 1, c. | 10.01.2013 | 01.01.2013 | geändert | OGS 2013, 21 |
 | Art. 15 Abs. 1, d. | 10.01.2013 | 01.01.2013 | geändert | OGS 2013, 21 |
