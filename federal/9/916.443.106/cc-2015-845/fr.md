@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/845"
 title: "Ordonnance du DFI du 18 novembre 2015 réglant les échanges d'importation, de transit et d'exportation d'animaux et de produits animaux avec les pays tiers (OITE-PT-DFI)"
 short: "OITE-PT-DFI"
 lang: "fr"
-version: "2018-04-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20180426/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20180426-fr-pdf-a.pdf"
+version: "2018-05-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20180518/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20180518-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ réglant les échanges d’importation, de transit
 et d’exportation d’animaux et de produits animaux
 avec les pays tiers
 (OITE-PT-DFI)
-du 18 novembre 2015 (Etat le 26 avril 2018)
+du 18 novembre 2015 (Etat le 18 mai 2018)
 
 Le Département fédéral de l’intérieur (DFI),
 vu les art. 5, al. 2 et 3, 8, al. 3, 13, al. 1, 15, al. 1, 20, al. 2, 21, al. 3, 30, al. 2,
@@ -269,7 +269,8 @@ du 24 mars 2017 (RO 2017 1679), du 27 juin 2017 (RO 2017 3635), du 8 août 2017 
 2017 3969), du 16 août 2017 (RO 2017 4039), du 28 nov. 2017 (RO 2017 6511), du 27
 nov. 2017 (RO 2017 6507), du 29 déc. 2017 (RO 2018 1), du 8 févr. 2018 (RO 2018
 557), du 20 fév. 2018 (RO 2018 861), du 22 fév. 2018 (RO 2018 867), du 7 mars 2018
-(RO 2018 997) et du 24 avr. 2018, en vigueur depuis le 26 avr. 2018 (RO 2018 1659).
+(RO 2018 997), du 24 avr. 2018 (RO 2018 1659) et du 16 mai 2018, en vigueur depuis le
+18 mai 2018 (RO 2018 1863).
 
 4
 
@@ -1072,6 +1073,15 @@ Décision d’exécution (UE) 2018/320 de la Commission du
 28 février 2018 relative à certaines mesures de protection zoosanitaire
 applicables aux échanges et à l’introduction de salamandres dans
 l’Union en ce qui concerne le champignon Batrachochytrium salamandrivorans, version du JO L 62 du 5.3.2018, p. 18.
+
+87. Règlement
+d’exécution (UE)
+2018/700
+
+Règlement d’exécution (UE) 2018/700 de la Commission du 8 mai
+2018 modifiant la liste des établissements des pays tiers en provenance desquels les importations de certains produits d’origine animale
+sont autorisées, pour ce qui concerne certains établissements situés
+au Brésil, version du JO L 118 du 14.5.2018, p. 1.
 
 14
 
