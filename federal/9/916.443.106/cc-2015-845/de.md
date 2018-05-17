@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/845"
 title: "Verordnung des EDI vom 18. November 2015 über die Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten im Verkehr mit Drittstaaten (EDAV-DS-EDI)"
 short: "EDAV-DS-EDI"
 lang: "de"
-version: "2018-04-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20180426/de/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20180426-de-pdf-a.pdf"
+version: "2018-05-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20180518/de/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20180518-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Verordnung des EDI
 über die Ein-, Durch- und Ausfuhr von Tieren und
 Tierprodukten im Verkehr mit Drittstaaten
 (EDAV-DS-EDI)
-vom 18. November 2015 (Stand am 26. April 2018)
+vom 18. November 2015 (Stand am 18. Mai 2018)
 
 Das Eidgenössische Departement des Innern (EDI),
 gestützt auf die Artikel 5 Absätze 2 und 3, 8 Absatz 3, 13 Absatz 1, 15 Absatz 1,
@@ -263,8 +263,8 @@ vom 24. März 2017 (AS 2017 1679), vom 27. Juni 2017 (AS 2017 3635), vom
 8. Aug. 2017 (AS 2017 3969), vom 16. Aug. 2017 (AS 2017 4039), vom 28. Nov. 2017
 (AS 2017 6511), vom 27. Nov. 2017 (AS 2017 6507), vom 29. Dez. 2017 (AS 2018 1),
 vom 8. Febr. 2018 (AS 2018 557), vom 20. Febr. 2018 (AS 2018 861), vom
-22. Febr. 2018 (AS 2018 867), vom 7. März 2018 (AS 2018 997) und vom
-24. April 2018, in Kraft seit 26. April 2018 (AS 2018 1659).
+22. Febr. 2018 (AS 2018 867), vom 7. März 2018 (AS 2018 997), vom 24. April 2018
+(AS 2018 1659) und vom 16. Mai 2018, in Kraft seit 18. Mai 2018 (AS 2018 1863).
 
 4
 
@@ -1059,6 +1059,15 @@ Tiergesundheit beim Handel mit Salamandern innerhalb der Union
 und bei der Verbringung solcher Tiere in die Union im Hinblick auf
 den Pilz Batrachochytrium salamandrivorans, Fassung gemäss
 ABl. L 62 vom 5.3.2018, S. 18.
+
+87. Durchführungsverordnung (EU)
+2018/700
+
+Durchführungsverordnung (EU) 2018/700 der Kommission vom
+8. Mai 2018 zur Änderung der Listen der Betriebe aus Drittländern,
+aus denen bestimmte Erzeugnisse tierischen Ursprungs eingeführt
+werden dürfen, im Hinblick auf bestimmte Betriebe aus Brasilien,
+Fassung gemäss ABl. L 118 vom 14.5.2018, S. 1.
 
 14
 

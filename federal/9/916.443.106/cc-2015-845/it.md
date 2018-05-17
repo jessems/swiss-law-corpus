@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/845"
 title: "Ordinanza del DFI del 18 novembre 2015 concernente l'importazione, il transito e l'esportazione di animali e prodotti animali nel traffico con Paesi terzi (OITE-PT-DFI)"
 short: "OITE-PT-DFI"
 lang: "it"
-version: "2018-04-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20180426/it/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20180426-it-pdf-a.pdf"
+version: "2018-05-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20180518/it/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20180518-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza del DFI
 concernente l’importazione, il transito e l’esportazione
 di animali e prodotti animali nel traffico con Paesi terzi
 (OITE-PT-DFI)
-del 18 novembre 2015 (Stato 26 aprile 2018)
+del 18 novembre 2015 (Stato 18 maggio 2018)
 
 Il Dipartimento federale dell’interno (DFI),
 visti gli articoli 5 capoversi 2 e 3, 8 capoverso 3, 13 capoverso 1, 15 capoverso 1,
@@ -260,8 +260,9 @@ nov. 2016 (RU 2016 3701), del 31 ott. 2016 (RU 2016 3697), del 4 gen. 2017 (RU 2
 (RU 2017 1679), del 27 giu. 2017 (RU 2017 3635), dell’8 ago. 2017 (RU 2017 3969), del
 16 ago. 2017 (RU 2017 4039), del 28 nov. 2017 (RU 2017 6511), del 27 nov. 2017 (RU
 2017 6507), del 29 dic. 2017 (RU 2018 1), dell’8 feb. 2018 (RU 2018 557), del 20 feb.
-2018 (RU 2018 861), del 22 feb. 2018 (RU 2018 867) del 7 mar. 2018 (RU 2018 997) e
-del 24 apr. 2018, in vigore dal 26 apr. 2018 (RU 2018 1659).
+2018 (RU 2018 861), del 22 feb. 2018 (RU 2018 867), del 7 mar. 2018 (RU 2018 997),
+del 24 apr. 2018 (RU 2018 1659) e del 16 mag. 2018, in vigore dal 18 mag. 2018 (RU
+2018 1863).
 
 4
 
@@ -1010,6 +1011,15 @@ animale applicabili agli scambi di salamandre all’interno dell’Unione
 e all’introduzione di tali animali nell’Unione in relazione al fungo
 Batrachochytrium salamandrivorans, versione della GU L 62 del
 5.3.2018, pag. 18.
+
+87. Regolamento di
+esecuzione (UE)
+2018/700
+
+Regolamento di esecuzione (UE) n. 2018/700 della Commissione,
+dell’8 maggio 2018, che modifica, per quanto riguarda alcuni stabilimenti del Brasile, gli elenchi degli stabilimenti di paesi terzi dai quali
+è consentito importare prodotti specifici di origine animale, versione
+della GU L 118 del 14.5.2018, pag. 1.
 
 14
 
