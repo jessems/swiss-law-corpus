@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "I 2 22"
 title: "Loi sur la restauration, le débit de boissons, l’hébergement et le divertissement"
 lang: "fr"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/180372/fr"
+version: "2018-05-19"
+source: "https://www.lexfind.ch/tolv/180376/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31996"
 format: "pdf"
 ---
@@ -41,10 +41,9 @@ Art. 2 Exceptions
 1 Les activités visées à l’article 1 ne sont pas soumises à la présente loi si la législation fédérale les en exempte, de même que lorsqu’elles sont exercées à la seule destination des
 personnes bénéficiaires des prestations spécifiques et du personnel des établissements suivants :
 a) les établissements scolaires ou éducatifs;
-b) les maisons et foyers d'accueil pour enfants et adolescents ou autres établissements analogues soumis à la loi sur l'accueil et le placement d'enfants hors du foyer familial, du
-27 janvier 1989, à la loi sur les structures d’accueil de la petite enfance et sur l’accueil familial de jour, du 14 novembre 2003, à la loi sur la coordination, le contrôle et l’octroi de
-subventions aux institutions genevoises d’éducation spécialisée pour mineurs et jeunes adultes, du 16 juin 1994, ou encore à la loi relative aux centres de loisirs et de rencontres
-et à la Fondation genevoise pour l’animation socioculturelle, du 15 mai 1998;
+b) les maisons et foyers d’accueil pour enfants et adolescents ou autres établissements analogues soumis à la loi sur l’enfance et la jeunesse, du 1 er mars 2018, à la loi sur les
+structures d’accueil de la petite enfance et sur l’accueil familial de jour, du 14 novembre 2003, ou encore à la loi relative aux centres de loisirs et de rencontres et à la Fondation
+genevoise pour l’animation socioculturelle, du 15 mai 1998;(2)
 c) les établissements de détention préventive et d’exécution de peines et mesures;
 d) les établissements médicaux privés et publics ou autres établissements analogues soumis à la loi sur les établissements publics médicaux, du 19 septembre 1980, ou à la loi
 sur la santé, du 7 avril 2006;
@@ -464,18 +463,18 @@ l'exploitant n'est pas le propriétaire de l’entreprise, tous deux répondent 
 3 Les communes peuvent prévoir des émoluments lorsqu’elles autorisent l’exploitation d’un événement de divertissement public ou d’une terrasse.
 Art. 58 Montant
 1 Le montant des émoluments est fixé par le règlement d’exécution de la présente loi dans les limites suivantes :
-a) autorisation d’exploiter et traitement des demandes de changements y relatifs (articles 8, 47 et 57) 50 à 1 000 F
+a) autorisation d’exploiter et traitement des demandes de changements y relatifs (articles 8, 47 et 57) 50 à 1 000 fr.
 b) autorisation d’animation (article 36)
 
-50 à 150 F
+50 à 150 fr.
 
 c) diplôme (article 16)
 
-200 à 600 F
+200 à 600 fr.
 
 d) réclamation, opposition ou demande en reconsidération en rapport avec les examens du diplôme
 
-200 à 400 F
+200 à 400 fr.
 
 2 Les montants prévus à l’alinéa 1 sont adaptés tous les 4 ans à l’évolution du coût de la vie selon l’indice genevois des prix à la consommation, calculée à partir de la date d’entrée en
 vigueur de la présente loi, puis à partir de la dernière adaptation. Lors des adaptations, les montants sont arrondis à la dizaine.
@@ -506,21 +505,21 @@ Art. 59D(1) Entreprises soumises à la taxe et montant
 a) cafés-restaurants et bars
 b) dancings et cabarets-dancings
 
-250 à 6 000 F
-1 500 à 8 000 F
+250 à 6 000 fr.
+1 500 à 8 000 fr.
 
 c) buvettes permanentes
 
-250 à 3 000 F
+250 à 3 000 fr.
 
 d) buvettes permanentes de service restreint
 
-125 à 1 500 F
+125 à 1 500 fr.
 
 – en fonction de la capacité d'hébergement :
 e) hôtels et autres établissements voués à l’hébergement
 
-300 à 5 000 F
+300 à 5 000 fr.
 
 2 Les buvettes d'événements et les buvettes associatives ne sont pas soumises à la taxe d'exploitation.
 
@@ -563,8 +562,8 @@ Art. 64 Mesures en cas de violation de l'interdiction de prête-nom
 3 Le département ne peut entrer en matière sur une nouvelle demande d’autorisation de la personne ayant servi de prête-nom, du propriétaire de l’entreprise ou de toute autre
 personne qui a eu recours à un prête-nom pendant un délai de 36 mois à compter du jour où la décision visée à l'alinéa 2 est entrée en force.
 Art. 65 Amendes administratives
-1 En cas d’infraction à la présente loi et à ses dispositions d’exécution, ainsi qu’aux conditions des autorisations, le département peut infliger une amende administrative de 300 F à
-60 000 F en sus du prononcé de l’une des mesures prévues aux articles 61, 62 et 64, respectivement à la place ou en sus du prononcé de l’une des mesures prévues à l'article 63.
+1 En cas d’infraction à la présente loi et à ses dispositions d’exécution, ainsi qu’aux conditions des autorisations, le département peut infliger une amende administrative de 300 francs à
+60 000 francs en sus du prononcé de l’une des mesures prévues aux articles 61, 62 et 64, respectivement à la place ou en sus du prononcé de l’une des mesures prévues à l'article 63.
 2 Si l’infraction a été commise dans la gestion d’une personne morale, d’une société en commandite, d’une société en nom collectif ou d’une entreprise en raison individuelle, la
 sanction de l’amende est applicable aux personnes qui ont agi ou auraient dû agir en son nom. La personne morale, la société ou le propriétaire de l’entreprise individuelle répondent
 solidairement des amendes. La sanction est applicable directement aux sociétés ou entreprises précitées lorsqu’il n’apparaît pas de prime abord quelles sont les personnes
@@ -648,6 +647,11 @@ Entrée en vigueur
 
 01.01.2016
 
+01.03.2018
+
+19.05.2018
+
 Modifications :
 1. n. : titre IVA, 59A, 59B, 59C, 59D;
 n.t. : 14
+2. n.t. : 2/1b
