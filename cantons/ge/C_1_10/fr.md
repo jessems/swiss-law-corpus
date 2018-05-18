@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 1 10"
 title: "Loi sur l’instruction publique"
 lang: "fr"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/174476/fr"
+version: "2018-05-19"
+source: "https://www.lexfind.ch/tolv/174477/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31331"
 format: "pdf"
 ---
@@ -98,8 +98,9 @@ entre les filières d’enseignement à l’intérieur d’un même degré et en
 Art. 8 Compétences des communes concernant le degré primaire
 1 Chaque commune doit avoir au moins une école du degré primaire, le Conseil d’Etat pouvant autoriser plusieurs communes à s’associer pour cela.
 2 Les communes fournissent les bâtiments, les terrains accessoires et le mobilier nécessaires à l’enseignement régulier et spécialisé, y compris celui de l’éducation physique et du
-sport, pour tous les élèves du degré primaire.
+sport, pour tous les élèves du degré primaire. Sur demande du département, et après concertation, les communes ou groupements de communes mettent également à disposition des
 
+locaux pour le service dentaire scolaire.(5)
 3 L’emplacement, les plans et le mobilier doivent être approuvés par le département.
 4 Une allocation peut être accordée aux communes pour l’achat des terrains et pour la construction des bâtiments.
 5 Les frais d’entretien de l’immeuble et du mobilier, la conciergerie, les travaux de nettoyage, le chauffage et l’éclairage des écoles sont à la charge des communes où se trouvent les
@@ -187,9 +188,9 @@ a) de mettre à la disposition des enseignants des repères extérieurs à la cl
 b) de mettre à la disposition des établissements des repères extérieurs permettant d’évaluer leurs résultats;
 c) d’harmoniser les exigences de l’enseignement et les pratiques d’évaluation des acquis des élèves dans le canton.
 3 Les épreuves communes sont élaborées par le département ou par la Conférence intercantonale de l’instruction publique de la Suisse romande et du Tessin. Le département
+
 détermine les classes et les disciplines concernées par ces épreuves communes. Il fixe les modalités de passation des épreuves, de communication de leurs résultats et de leur prise en
 compte dans les procédures de décisions concernant les élèves.
-
 Art. 20 Indicateurs
 Le département, en collaboration avec les directions générales, les directeurs d’établissements et l’entité chargée d’évaluation et de recherche en éducation, met en place un dispositif
 d’évaluation à l’aide d’indicateurs quantitatifs et qualitatifs permettant l’observation, l’analyse, la régulation et la recherche sur le système scolaire.
@@ -272,8 +273,9 @@ c) la prise en charge en structure de jour ou à caractère résidentiel dans un
 2 Les transports nécessaires et les frais correspondants sont pris en charge pour les enfants et les jeunes qui, du fait de leur handicap, ne peuvent se déplacer par leurs propres
 moyens entre leur domicile et l’établissement scolaire et/ou le lieu de thérapie.
 3 Le catalogue des mesures de pédagogie spécialisée est fixé par règlement. Ce catalogue est soumis annuellement à la commission consultative compétente.
-Art. 34 Signalement précoce et information
 
+4 Le Conseil d’Etat fixe les conditions d’accréditation des logopédistes et des thérapeutes en psychomotricité exerçant à titre indépendant en tant que prestataires. (5)
+Art. 34 Signalement précoce et information
 Afin de garantir les meilleures chances d’autonomie à la majorité :
 a) toutes les personnes responsables de la prise en charge d’un enfant ou d’un jeune, quel que soit son âge, sont tenues d’informer les parents du handicap qu’elles observent
 dans le cadre de leur fonction;
@@ -355,9 +357,9 @@ lecture et le soutien scolaire.
 Art. 48 Fréquentation des cours et congé
 1 La participation aux cours est obligatoire.
 2 Les règlements fixent les modalités des congés individuels ou collectifs pouvant être accordés aux élèves.
+
 Art. 49 Grilles horaires
 1 Le département fixe les grilles horaires. Celles-ci indiquent le temps d’enseignement qui doit être consacré aux domaines et aux disciplines du plan d’études durant l’année scolaire.
-
 2 Les grilles horaires ont un caractère contraignant.
 Art. 50 Effectifs des classes et des cours
 1 L’effectif des classes et des cours est fixé par voie réglementaire.
@@ -437,9 +439,9 @@ au plan d’études romand adopté par les cantons parties à la convention scol
 2 Les moyens d’enseignement sont coordonnés avec les cantons romands.
 
 Section 3 Evaluation
+
 Art. 62 Durée individuelle du degré primaire et évaluation
 1 Dès la 3 e année primaire, le passage d’une année à l’autre n’est pas automatique.
-
 2 Les conditions de promotion annuelle des élèves sont déterminées, dès l’entrée au cycle moyen, par une évaluation continue, chiffrée de 6 (maximum) à 1 (minimum), et certificative.
 Le seuil de suffisance est fixé à 4.
 3 Les connaissances et compétences scolaires de chaque élève font l’objet d’une évaluation.
@@ -518,10 +520,10 @@ première année, l’observation directe, les notes scolaires, les épreuves co
 2 Une réorientation de l’élève d’un regroupement à un autre ou d’une section à une autre peut avoir lieu à la fin de chaque année ou au cours de celle-ci, aux conditions fixées par
 règlement.
 3 A l’issue de chacune des 3 périodes de l’année scolaire se tiennent des conseils d’orientation présidés par un membre de la direction de l’établissement et regroupant les maîtresses
+
 et maîtres qui enseignent aux élèves concernés et, en principe, également les membres de l’équipe médico-psycho-sociale qui les connaissent.
 4 Les décisions d’orientation, y compris le redoublement, sont prises par la directrice ou le directeur de l’établissement après consultation du conseil d’orientation et des parents de
 l’élève.
-
 Art. 77 Soutien pédagogique et passerelles
 1 Les mesures de soutien pédagogique régulier organisées dans chaque établissement constituent des prestations complémentaires visant la réussite et le maintien de l’élève dans un
 regroupement ou une section.
@@ -608,10 +610,10 @@ général.
 3 Le collège pour adultes et l’école de culture générale pour adultes dispensent l’enseignement permettant aux personnes ayant interrompu leurs études de les reprendre et d’acquérir
 une certification reconnue, ou de compléter leur formation initiale en vue d’accéder à une formation tertiaire.
 4 Le centre de la transition professionnelle et le service de l’accueil du degré secondaire II dispensent les compléments d’enseignement nécessaires à l’admission des jeunes gens
+
 soumis à l’obligation d’instruction et de formation, selon l’article 37, dans une filière ou une voie de formation menant à une première certification reconnue. Ces compléments
 d’enseignement peuvent également être dispensés dans des centres de formation professionnelle et des établissements scolaires de l’enseignement général.
 5 Les centres de formation professionnelle, les établissements scolaires, le service de l’accueil du degré secondaire II et le centre de la transition professionnelle peuvent accueillir les
-
 jeunes gens non soumis à l’obligation de formation et ayant entre 18 et 20 ans.
 6 La formation professionnelle duale ne connaît pas de limite d’âge.
 Art. 85 Condition d’admission, de promotion et d’obtention des titres
@@ -692,10 +694,10 @@ et d’être logées à l’internat de ce dernier.
 2 Les critères d’admission à l’internat, les prix de la nourriture et du logement sont fixés par voie réglementaire.
 
 Section 3 Classes d’accueil et centres de transition scolaire et professionnelle
+
 Art. 99 Principe
 Les classes d’accueil et les centres de transition scolaire et professionnelle sont destinés aux jeunes gens de 15 à 20 ans qui poursuivent leur formation. Elles dépendent de la direction
 générale du degré secondaire II.
-
 Art. 100 Classes d’accueil
 1 Les classes d’accueil sont destinées aux jeunes gens allophones de 15 à 20 ans révolus qui poursuivent leur formation dans le degré secondaire II, général ou professionnel, dès la
 douzième année.
@@ -778,9 +780,9 @@ c) licenciement pour justes motifs et pour prestations insuffisantes;
 d) résiliation des rapports de service pour suppression d’emploi et pour invalidité.
 3 Conformément au statut de la fonction d’animateur parascolaire, toutes ces mesures sont précédées d’une enquête dont les résultats sont communiqués à l’intéressé; celui-ci a le
 droit d’être entendu avant toute décision.
+
 4 En cas de recours contre une résiliation des rapports de service, le statut du personnel peut prévoir une réglementation analogue à celle de l’article 31 de la loi générale relative au
 personnel de l’administration cantonale, du pouvoir judiciaire et des établissements publics médicaux, du 4 décembre 1997.(3)
-
 Art. 113 (2) Financement
 1 Le budget du groupement comprend une contribution parentale, tenant compte de la situation sociale et économique des familles. Toutefois, aucun enfant ne doit être exclu des
 activités parascolaires en raison des ressources modestes de ses parents ou de son répondant ou sa répondante.
@@ -865,6 +867,7 @@ En cas d’urgence et lorsque, indépendamment de toute violation d’une dispos
 l’école l’exige, la direction de l’établissement ou l’autorité habilitée par le règlement, en étroite coordination avec la direction générale, peut en tout temps éloigner un élève de l’école,
 momentanément et avec effet immédiat. L’éloignement ne doit pas dépasser 2 semaines scolaires.
 Art. 121 Recours hiérarchique
+
 1 Le Conseil d’Etat peut prévoir un recours hiérarchique contre les décisions affectant les élèves de l’enseignement public.
 2 La même compétence appartient à l’organe supérieur des établissements visés par l’article 106 en ce qui concerne les décisions affectant les élèves de ces établissements.
 
@@ -959,11 +962,11 @@ période dont la durée maximale est déterminée, le cas échéant renouvelable
 délai de 3 mois pour la fin d’un mois.
 6 Le directeur général ou le directeur d’établissement du degré d’enseignement auquel est rattaché le membre du corps enseignant est compétent pour décider de mettre un terme
 avant son échéance à la mission complémentaire confiée à l’enseignant s’il y a motif fondé. Tel est le cas lorsque la continuation de l’exercice de la mission n’est plus compatible avec
+
 le bon fonctionnement de l’institution, soit notamment en raison de :
 a) l’insuffisance des prestations;
 b) l’inaptitude à remplir les exigences de la mission;
 c) le non-respect des devoirs généraux de la fonction;
-
 d) la disparition durable d’un motif de la mission.
 7 En cas de résiliation des rapports de service du membre du corps enseignant, la mission complémentaire qui lui est confiée est automatiquement résiliée par le même acte.
 Art. 131 Engagement
@@ -1046,10 +1049,10 @@ c) prononcés par le Conseil d’Etat à l’encontre d’un membre du personnel
 1° le transfert dans un autre emploi avec le traitement afférent à la nouvelle fonction, pour autant que le membre du personnel dispose des qualifications professionnelles et
 personnelles requises pour occuper le nouveau poste,
 2° la révocation, notamment en cas de violations incompatibles avec la mission éducative.
+
 2 Lorsqu’il prononce la révocation, le Conseil d’Etat peut stipuler que celle-ci déploie un effet immédiat si l’intérêt public le commande, en dérogation au délai de résiliation ordinaire de
 3 mois pour la fin d’un mois.
 Art. 143 Procédure pour sanctions disciplinaires
-
 1 Les dispositions de la loi sur la procédure administrative, du 12 septembre 1985, sont applicables, en particulier celles relatives à l’établissement des faits (article 18 et suivants).
 2 Le Conseil d’Etat peut en tout temps ordonner l’ouverture d’une enquête administrative qu’il confie à une personne qui a les compétences requises. Il doit le faire dans les hypothèses
 visées à l’article 142, alinéa 1, lettre c.
@@ -1119,14 +1122,17 @@ Entrée en vigueur
 18.03.2016
 03.06.2016
 15.11.2017
+01.03.2018
 
 19.12.2015
 01.01.2017
 01.01.2018
 15.11.2017
+19.05.2018
 
 Modifications :
 1. n.t. : 147
 2. n. : 111/4; n.t. : 111/1, 113
 3. n.t. : 112/4
 4. n.t. : rectification selon 7C/1, B 2 05 (131/1)
+5. n. : 33/4; n.t. : 8/2
