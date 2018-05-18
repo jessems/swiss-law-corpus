@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "H 1 31"
 title: "Loi sur les taxis et les voitures de transport avec chauffeur"
 lang: "fr"
-version: "2017-07-01"
-source: "https://www.lexfind.ch/tolv/180467/fr"
+version: "2018-05-19"
+source: "https://www.lexfind.ch/tolv/180470/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32030"
 format: "pdf"
 ---
@@ -109,7 +109,7 @@ condamnations incompatibles avec l'exercice de la profession, telles que défini
 3 Le Conseil d'Etat détermine, après consultation des milieux professionnels directement concernés, les modalités d'attribution en prévoyant des critères objectifs, permettant d'assurer
 un système cohérent, transparent et non discriminatoire, réalisant un équilibre approprié entre le besoin de stabilité des autorisations et la liberté économique.
 Art. 11A(1) Taxe annuelle
-1 En contrepartie du droit d’usage accru du domaine public, chaque détenteur d'une ou plusieurs autorisations paie une taxe annuelle ne dépassant pas 1 400 F par autorisation.
+1 En contrepartie du droit d’usage accru du domaine public, chaque détenteur d'une ou plusieurs autorisations paie une taxe annuelle ne dépassant pas 1 400 francs par autorisation.
 2 Le produit de cette taxe est affecté aux mesures nécessaires pour garantir le respect et la bonne application de la présente loi.
 3 Le Conseil d’Etat fixe le montant de la taxe et détermine les modalités de sa perception ainsi que de la gestion de son produit.
 4 Le Conseil d’Etat prévoit une réduction de la taxe annuelle pour un détenteur d’autorisation ayant installé dans son véhicule un dispositif de prise en charge d’une personne
@@ -174,11 +174,11 @@ prévu à l'alinéa 1. Ce montant doit respecter les limites maximales imposées
 
 Section 2 Droits et obligations spécifiques aux taxis
 Art. 19 Utilisation du domaine public
-1 Tout taxi bénéficiant d'une autorisation conformément à la présente loi dispose d'un droit d'usage accru du domaine public lui permettant, aux endroits où la mention « Taxi » ou
-« Taxis exceptés » est spécifiquement indiquée :
+1 Tout taxi bénéficiant d’une autorisation conformément à la présente loi et en service dispose d’un droit d’usage accru du domaine public lui permettant, aux endroits où la mention
+« Taxi » ou « Taxis exceptés » est spécifiquement indiquée :(2)
 a) de s'arrêter aux stations de taxis dans l'attente de clients;
-b) d'utiliser les voies réservées aux transports en commun, s'il transporte des passagers;
-c) d'emprunter les zones ou les rues dans lesquelles la circulation est restreinte, s'il transporte des clients ou répond à une commande.
+b) d’utiliser les voies réservées au transport en commun; (2)
+c) d’emprunter les zones ou les rues dans lesquelles la circulation est restreinte. (2)
 2 Les stations de taxis sont aménagées de telle sorte à être utilisables par toute personne en situation de handicap. Le Conseil d’Etat définit les modalités techniques.
 3 Tout taxi bénéficiant d'une autorisation conformément à la présente loi, qui circule à l'allure normale du trafic et qui se fait héler par un client, peut prendre celui-ci en charge, à
 condition de ne pas entraver la circulation. Il lui est toutefois interdit de circuler dans le dessein de rechercher des clients.
@@ -267,8 +267,8 @@ b) aux voitures dont les chauffeurs et les entreprises de transport font usage.
 
 Chapitre IV Accès à l'Aéroport international de Genève
 Art. 31 Conditions d'accès
-1 L'Aéroport international de Genève a la compétence de réguler l'accès des taxis et des voitures de transport avec chauffeur à son périmètre.
 
+1 L'Aéroport international de Genève a la compétence de réguler l'accès des taxis et des voitures de transport avec chauffeur à son périmètre.
 2 Il dispose de la compétence de réglementer les aspects suivants pour les services de taxis :
 a) définir une zone de son périmètre, avec un accès prioritaire, exclusivement réservée aux taxis (zone réservée), et fixer une taxe d'accès à cette zone, servant à son
 aménagement, sa gestion et sa surveillance;
@@ -331,11 +331,12 @@ la durée de la suspension ou définitivement en cas de retrait.
 5 En cas de retrait de la carte professionnelle prononcé à l'encontre d'un chauffeur, le département ne peut entrer en matière sur une nouvelle demande de carte pendant un délai de 2
 ans à compter du jour de l'entrée en force de la décision.
 Art. 38 Dispositions pénales
-1 Indépendamment du prononcé d'une mesure administrative, celui qui viole les prescriptions de la loi ou ses dispositions d'exécution sera puni d'une amende de 200 F à 20 000 F.
+1 Indépendamment du prononcé d'une mesure administrative, celui qui viole les prescriptions de la loi ou ses dispositions d'exécution sera puni d'une amende de 200 francs à
+20 000 francs.
 2 Si dans les 3 ans qui précèdent l'acte ou l'omission le contrevenant a déjà été condamné par une amende devenue exécutoire en raison d'une violation des prescriptions de la loi ou
-de ses dispositions d'exécution, l'amende sera d'au moins 500 F. S'il a fait l'objet de plusieurs condamnations devenues exécutoires, elle sera d'au moins 1 000 F.
+de ses dispositions d'exécution, l'amende sera d'au moins 500 francs. S'il a fait l'objet de plusieurs condamnations devenues exécutoires, elle sera d'au moins 1 000 francs.
 3 L'acte ou l'omission commis au sein d'une entreprise dans l'exercice d'activités commerciales conformes à ses buts est imputé à l'entreprise s'il ne peut être imputé à aucune personne
-physique déterminée en raison du manque d'organisation de l'entreprise. Dans ce cas, l'amende sera d'au moins 1 000 F et pourra être portée à 200 000 F.
+physique déterminée en raison du manque d'organisation de l'entreprise. Dans ce cas, l'amende sera d'au moins 1 000 francs et pourra être portée à 200 000 francs.
 4 Lorsque la violation de la loi ou de ses dispositions d'exécution a permis au contrevenant de réaliser indûment une part de chiffre d'affaires, le montant de l'amende prononcée à
 l'encontre du bénéficiaire correspond au moins à cette part. En dérogation à l'alinéa 3, la personne morale est sanctionnée lorsqu'elle est le bénéficiaire final de ces montants, sans
 préjudice de l'amende qui peut être prononcée contre la personne physique à laquelle le manquement peut être imputé. Les limites maximales fixées aux alinéas 1 et 3 ne sont pas
@@ -354,8 +355,8 @@ Art. 41 Entrée en vigueur
 Le Conseil d'Etat fixe la date d'entrée en vigueur de la présente loi.
 
 Section 2 Dispositions transitoires
-Art. 42 Bilan de l’impact de la loi
 
+Art. 42 Bilan de l’impact de la loi
 Le Conseil d’Etat présente au Grand Conseil un rapport écrit circonstancié sur l’application de la présente loi et notamment son impact sur le revenu des chauffeurs de taxis et de
 voitures de transport avec chauffeur 2 ans après l’entrée en vigueur de la présente loi.
 Art. 43 Chauffeurs de taxis et de limousines, employés ou indépendants
@@ -413,8 +414,11 @@ Entrée en vigueur
 01.07.2017
 
 13.10.2016
+23.03.2018
 
 01.07.2017
+19.05.2018
 
 Modifications :
 1. n. : 11A, 46/1 (phr. 2), 46/2 (phr. 2)
+2. n.t. : 19/1 phr. 1, 19/1b, 19/1c
