@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "F 1 25"
 title: "Loi sur les renseignements et les dossiers de police et la délivrance des certificats de bonne vie et mœurs"
 lang: "fr"
-version: "2018-02-20"
-source: "https://www.lexfind.ch/tolv/170817/fr"
+version: "2018-05-19"
+source: "https://www.lexfind.ch/tolv/170818/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30984"
 format: "pdf"
 ---
@@ -228,6 +228,7 @@ Entrée en vigueur
 01.01.2017
 15.04.2017
 20.02.2018
+01.03.2018
 
 11.11.2008
 18.05.2010
@@ -246,6 +247,7 @@ Entrée en vigueur
 01.01.2017
 15.04.2017
 20.02.2018
+19.05.2018
 
 Modifications :
 1. n.t. : 1, 2/2
@@ -282,3 +284,4 @@ a. : 1/5, 1/6, 1A/2, 1A/3, 1B
 29. n.t. : rectification selon 7C/1, B 2 05 (7/2)
 30. n.t. : rectification selon 7C/1, B 2 05 (2/1, 2/3, 3A/3, 3B/1, 3B/2, 3B/4, 3C/1, 5/1, 6/1, 15)
 31. n.t. : rectification selon 7C/1, B 2 05 (1/4)
+32. n.t. : 4/1j
