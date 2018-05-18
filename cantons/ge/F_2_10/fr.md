@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "F 2 10"
 title: "Loi d'application de la loi fédérale sur les étrangers"
 lang: "fr"
-version: "2016-05-01"
-source: "https://www.lexfind.ch/tolv/175517/fr"
+version: "2018-05-19"
+source: "https://www.lexfind.ch/tolv/175518/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31431"
 format: "pdf"
 ---
@@ -259,6 +259,7 @@ vigueur
 28.03.2014
 01.09.2014
 09.09.2014
+01.03.2018
 
 01.01.2009
 01.01.2011
@@ -272,6 +273,7 @@ vigueur
 24.05.2014
 01.09.2014
 01.05.2016
+19.05.2018
 
 Modifications :
 1. n.t. : 6/2
@@ -306,3 +308,4 @@ a. : 12C, 12D/2
 23. n.t. : 7/2d, 7/3, 7B, 8/4, 9/4; a. : 4
 24. n.t. : rectification selon 7C/1, B 2 05 (1/1, 1/3 phr. 1, 2/1, 2/2, 3/1, 3/2, 5/3, 7/1 phr. 1, 7A/1, 8/2, 9/2, 12B, 12D/1, 12D/3)
 25. n.t. : Remplacement de « officier de police » par « commissaire de police » : 7/1a, 7/1c, 7/2 phr. 1, 7A (note), 7A/1, 7A/3, 7A/4, 7B/1, 8/3, 9/1, 9/3
+26. n. : 7/1g
