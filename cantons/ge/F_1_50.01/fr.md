@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "F 1 50.01"
 title: "Règlement sur l'organisation des établissements et le statut du personnel pénitentiaires"
 lang: "fr"
-version: "2017-11-08"
-source: "https://www.lexfind.ch/tolv/176217/fr"
+version: "2018-05-23"
+source: "https://www.lexfind.ch/tolv/176219/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31492"
 format: "pdf"
 ---
@@ -395,9 +395,12 @@ compétences et son comportement, lors d'un entretien d'évaluation et de dével
 évalué de manière définitive en vue de la confirmation ou non de sa promotion.
 2 A l'issue de l'un ou l'autre de ces entretiens, la promotion du membre du personnel n'est pas confirmée si les prestations ne sont pas satisfaisantes. Dans ce cas, le membre du
 personnel est rétrogradé, sur décision du chef du département.
-Art. 45 Suspension de la promotion
-Le chef du département peut suspendre toute promotion d’un membre du personnel pénitentiaire, indépendamment du grade ou de la fonction de celui‑ci, si le membre concerné fait
-l’objet d'une procédure pénale ou administrative en cours ou si une sanction pénale ou administrative en force lui a été infligée.
+Art. 45(3) En cas de procédure administrative ou pénale en cours
+1 Le chef du département peut suspendre toute promotion d’un membre du personnel pénitentiaire, indépendamment du grade ou de la fonction de celui‑ci, si le membre concerné fait
+l’objet d'une procédure pénale ou administrative.
+2 Dans une telle hypothèse, le chef du département peut aussi, en lieu et place de la suspension de toute promotion à un grade supérieur, prononcer la promotion sous condition.
+3 La promotion sous condition est effective dès la date indiquée par le chef du département. Elle cesse de déployer des effets dès connaissance, par le chef du département, des
+éléments qui auraient dû l’amener à y renoncer. Le membre du personnel concerné en est immédiatement informé et une décision est rendue.
 Art. 46 Inaptitude au service
 1 Le chef du département, agissant d’entente avec l’office du personnel de l’Etat, peut ordonner le transfert d’un membre du personnel pénitentiaire, aux conditions de l’article 24,
 alinéa 1, de la loi.
@@ -433,11 +436,11 @@ Art. 51 Indemnité pour service de nuit
 Art. 52 Indemnité pour responsabilités spéciales
 1 Les membres du personnel pénitentiaire, non cadres supérieurs, chargés de responsabilités particulières de par leurs spécialisations, peuvent être mis au bénéfice d’une indemnité.
 2 La liste des bénéficiaires de cette indemnité est approuvée par l’office du personnel de l’Etat sur proposition du département. La liste est revue au minimum une fois par année civile.
-3 Le montant de cette indemnité, versée mensuellement, est fixé à 300 F, au prorata du taux d’activité.
+3 Le montant de cette indemnité, versée mensuellement, est fixé à 300 francs, au prorata du taux d’activité.
 4 Le versement de cette indemnité cesse après 60 jours d’absence consécutifs, sauf si l'absence résulte d'un congé maternité.
 Art. 53 Indemnité pour surpopulation carcérale
 1 En cas de surpopulation carcérale, les agents de détention reçoivent une indemnité, basée sur la pénibilité du travail qui en résulte.
-2 Le montant de l’indemnité se situe entre 150 F et 250 F par mois, en fonction des taux d’encadrement définis à l’article 47.
+2 Le montant de l’indemnité se situe entre 150 francs et 250 francs par mois, en fonction des taux d’encadrement définis à l’article 47.
 3 L’indemnité est versée proportionnellement au taux d’activité.
 4 Le versement de cette indemnité cesse après 60 jours d’absence consécutifs, sauf si l'absence résulte d'un congé maternité.
 5 Les modalités liées à cette indemnité sont fixées par voie de directive, émise par la direction générale.
@@ -451,11 +454,11 @@ Les frais d’obsèques sont pris en charge par l'Etat en application de l’art
 tâches sur ordre de sa hiérarchie.
 
 Section 6 Heures supplémentaires et service de piquet
+
 Art. 56 Heures supplémentaires
 Cas d’heures supplémentaires
 
 1 Une heure supplémentaire est une heure exigée par la hiérarchie, effectuée en dépassement du temps de travail planifié.
-
 Définition et modification des horaires de travail
 
 2 La direction générale fixe par voie de directive les conditions dans lesquelles les horaires sont définis et sont modifiables.
@@ -547,10 +550,10 @@ l’article 41, alinéa 3 s’applique pleinement. L’agent de détention qui a
 postes de gardien principal même après la fin de ce délai.
 3 Le processus d’évaluation spécifique de compétences prévu à l’article 43 devient effectif au plus tard dans un délai d’une année dès l’entrée en vigueur du présent règlement.
 4 Le versement de l’indemnité prévue par l’article 52 du présent règlement débute une fois que la liste des bénéficiaires a été validée par l’office du personnel de l’Etat, mais au plus tard
+
 dans le délai d'une année à compter de l'entrée en vigueur du présent règlement. Dans l'intervalle, l'indemnité basée sur l'article 28, alinéa 3, du règlement sur l’organisation et le
 personnel de la prison, du 30 septembre 1985, continue à être versée.
 5 Le versement de l’indemnité prévue par l’article 53 du présent règlement débute une fois que la directive prévoyant la définition des taux d’encadrement et précisant les modalités de
-
 versement de l’indemnité est entrée en vigueur. Dans l'intervalle, l'indemnité basée sur l'article 28A, du règlement sur l’organisation et le personnel de la prison, du 30 septembre 1985,
 continue à être versée.
 6 Jusqu'à l'entrée en vigueur d'une nouvelle grille salariale ayant fait l'objet d'une négociation avec les organisations représentatives du personnel, les éléments suivants, tels que
@@ -586,10 +589,13 @@ Entrée en vigueur
 
 29.03.2017
 01.11.2017
+16.05.2018
 
 08.05.2017
 08.11.2017
+23.05.2018
 
 Modifications :
 1. a. : 1/2f ( d. : 1/2g >> 1/2f)
 2. n.t. : 1/3
+3. n.t. : 45
