@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "F 1 05.07"
 title: "Règlement général sur le personnel de la police"
 lang: "fr"
-version: "2016-09-01"
-source: "https://www.lexfind.ch/tolv/180388/fr"
+version: "2018-05-23"
+source: "https://www.lexfind.ch/tolv/180389/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32000"
 format: "pdf"
 ---
@@ -236,10 +236,14 @@ b) sont promus, dès la douzième année : caporal ou inspecteur principal.
 compétences spécifique, décrite dans une directive de service.
 3 Hormis pour la nomination aux grades d'appointé ou d'inspecteur principal adjoint, l'existence d'une procédure pénale ou administrative dirigée contre un policier peut justifier la
 suspension de toute promotion à un grade supérieur.
-4 Une commission de sélection, composée des chefs de service et dirigée par le directeur des ressources humaines de la police, détermine les personnes qui intègrent l'effectif
-prévisionnel de relève en fonction des résultats de l’évaluation des compétences spécifique mentionnée à l’alinéa 2.
-5 Les policiers sélectionnés sont intégrés à l’effectif prévisionnel de relève pour une durée maximale de 3 ans et sont habilités à postuler à des postes relevant du niveau de
-compétences correspondant, qui font l’objet d’une mise au concours.
+4 En cas d’existence d’une procédure pénale ou administrative dirigée contre un policier, au sens de l’alinéa 3, l’autorité compétente peut aussi, en lieu et place de la suspension de
+toute promotion à un grade supérieur, prononcer la promotion sous condition. (2)
+5 La promotion sous condition est effective dès la date indiquée par l’autorité compétente. Elle cesse de déployer des effets dès connaissance, par l’autorité l’ayant prononcée, des
+éléments qui auraient dû l’amener à y renoncer. Le membre du personnel concerné en est immédiatement informé et une décision est rendue.(2)
+6 Une commission de sélection, composée des chefs de service et dirigée par le directeur des ressources humaines de la police, détermine les personnes qui intègrent l'effectif
+prévisionnel de relève en fonction des résultats de l’évaluation des compétences spécifique mentionnée à l’alinéa 2.(2)
+7 Les policiers sélectionnés sont intégrés à l’effectif prévisionnel de relève pour une durée maximale de 3 ans et sont habilités à postuler à des postes relevant du niveau de
+compétences correspondant, qui font l’objet d’une mise au concours.(2)
 Art. 29 Confirmation de la promotion
 1 Au plus tard 2 ans après une promotion, le membre du personnel est évalué dans ses prestations, ses compétences et son comportement, lors d’un entretien individuel.
 2 La confirmation de la promotion est subordonnée à la condition que les objectifs fixés aient été atteints.
@@ -259,7 +263,6 @@ Art. 31 Catégories
 En fonction des tâches qui leur sont dévolues, les assistants de sécurité publique se répartissent en 4 catégories :
 a) assistants de sécurité publique (niveau 1);
 b) assistants de sécurité publique spécialisés (niveau 2);
-
 c) assistants de sécurité publique armés (niveau 3);
 d) assistants de sécurité publique armés spécialisés (niveau 4).
 Art. 32 Grades
@@ -350,8 +353,11 @@ Entrée en vigueur
 01.05.2016
 
 31.08.2016
+16.05.2018
 
 01.09.2016
+23.05.2018
 
 Modifications :
 1. n. : section 3A du chap. I, 9A, 9B, 9C, 9D, 9E
+2. n. : (d. : 28/4-5 >> 28/6-7) 28/4, 28/5
