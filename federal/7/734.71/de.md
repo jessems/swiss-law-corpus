@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/226"
 title: "Stromversorgungsverordnung vom 14. März 2008 (StromVV)"
 short: "StromVV"
 lang: "de"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/226/20180101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-226-20180101-de-pdf-a.pdf"
+version: "2018-05-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/226/20180523/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-226-20180523-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Stromversorgungsverordnung
 734.71
 
 (StromVV)
-vom 14. März 2008 (Stand am 1. Januar 2018)
+vom 14. März 2008 (Stand am 23. Mai 2018)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 30 Absatz 2 des Stromversorgungsgesetzes vom 23. März 20071
@@ -917,7 +917,7 @@ Netznutzungstarife
 2 Innerhalb einer Spannungsebene bilden Endverbraucher mit vergleichbarem Be-
 
 zugsprofil eine Kundengruppe. Bei Endverbrauchern in ganzjährig genutzten Liegenschaften mit einer Anschlussleistung bis 30 kVA ist nur eine Kundengruppe
-zulässig.
+zulässig.38
 3 Der Netznutzungstarif muss bei Spannungsebenen unter 1 kV für Endverbraucher
 
 in ganzjährig genutzten Liegenschaften mit einem Jahresverbrauch bis zu 50 MWh
@@ -944,11 +944,13 @@ Vergleichswerte in die Überprüfung ein.
 Elektrizitätstarifen durch Senkung der Netznutzungs- bzw. Elektrizitätstarife kompensiert werden.
 
 37
+38
 
 14
 
 Fassung gemäss Ziff. I der V vom 1. Nov. 2017, in Kraft seit 1. Jan. 2018
 (AS 2017 7109).
+Die Berichtigung vom 23. Mai 2018 betrifft nur den französischen Text (AS 2018 2133).
 
 Stromversorgungsverordnung
 
@@ -957,7 +959,7 @@ Stromversorgungsverordnung
 3. Abschnitt:
 Engpässe bei grenzüberschreitenden Lieferungen, Ausnahmen beim
 Netzzugang und bei der Berechnung der anrechenbaren Netzkosten
-Art. 2038
+Art. 2039
 
 Handhabung der Vorrangregelung bei grenzüberschreitenden
 Lieferungen
@@ -994,7 +996,7 @@ oder ein Verlust, so ist er mit den Kosten nach Artikel 15 Absatz 2 Buchstabe a 
 verrechnen.
 3 Die Netzverstärkungen, die notwendig werden zur Einspeisung von elektrischer
 
-Energie aus Anlagen nach den Artikeln 15 und 19 EnG39, sind Teil der Systemdienstleistungen der nationalen Netzgesellschaft.40
+Energie aus Anlagen nach den Artikeln 15 und 19 EnG40, sind Teil der Systemdienstleistungen der nationalen Netzgesellschaft.41
 4 Vergütungen
 
 für notwendige Netzverstärkungen nach Absatz 3 bedürfen einer
@@ -1008,9 +1010,9 @@ ligung der ElCom die Kosten für die notwendigen Netzverstärkungen nach Absatz 
 erstattet der ElCom jährlich Bericht über die tatsächliche Erbringung und
 Anlastung der Kosten der Systemdienstleistungen.
 
-38
 39
 40
+41
 
 Fassung gemäss Ziff. I der V vom 30. Aug. 2017, in Kraft seit 1. Okt. 2017
 (AS 2017 5001).
@@ -1038,9 +1040,9 @@ berücksichtigt dabei die Anliegen von kleinen Bilanzgruppen.
 4 Jede Bilanzgruppe hat einen beteiligten Teilnehmer zu bezeichnen, der die Bilanz-
 
 gruppe gegenüber der nationalen Netzgesellschaft und Dritten vertritt (Bilanzgruppenverantwortlicher).
-5 …41
+5 …42
 
-Art. 2442
+Art. 2443
 
 Bilanzgruppe für erneuerbare Energien
 
@@ -1051,28 +1053,28 @@ wortlichen der Bilanzgruppe für erneuerbare Energien.
 
 transparente und diskriminierungsfreie Regeln für die Einspeisung von Elektrizität
 zum Referenzmarktpreis nach den Artikeln 14 Absatz 1 oder 105 Absatz 1 der
-Energieförderungsverordnung vom 1. November 201743 (EnFV) fest. Diese Richtlinien müssen vom BFE genehmigt werden.
+Energieförderungsverordnung vom 1. November 201744 (EnFV) fest. Diese Richtlinien müssen vom BFE genehmigt werden.
 3 Er erstellt Fahrpläne und stellt diese der nationalen Netzgesellschaft zu.
 4 Der Verantwortliche der Bilanzgruppe für erneuerbare Energien fordert die Kosten
 
 für die unvermeidbare Ausgleichsenergie seiner Bilanzgruppe und seine Vollzugskosten beim BFE zulasten des Netzzuschlagsfonds ein.
-Art. 24a und 24b44
-Art. 2545
+Art. 24a und 24b45
+Art. 2546
 
 Zuordnung der Einspeisepunkte
 
 1 Einspeisepunkte
 
 mit einer Anschlussleistung von höchstens 30 kVA, über die
-Elektrizität zum Referenzmarktpreis nach den Artikeln 14 Absatz 1 oder 105 Absatz 1 der EnFV46 abgenommen wird und die nicht mit einer Lastgangmessung mit
+Elektrizität zum Referenzmarktpreis nach den Artikeln 14 Absatz 1 oder 105 Absatz 1 der EnFV47 abgenommen wird und die nicht mit einer Lastgangmessung mit
 automatischer Datenübermittlung oder einem intelligenten Messsystem ausgestattet
 
-41
 42
 43
 44
 45
 46
+47
 
 16
 
@@ -1091,7 +1093,7 @@ Stromversorgungsverordnung
 
 734.71
 
-sind, sowie Einspeisepunkte, über die Elektrizität nach Artikel 73 Absatz 4 EnG47
+sind, sowie Einspeisepunkte, über die Elektrizität nach Artikel 73 Absatz 4 EnG48
 abgenommen wird, sind im Umfang der abgenommenen Elektrizität der Bilanzgruppe zugeordnet, welche die festen Endverbraucher in diesem Netzgebiet beliefert.
 2 Einspeisepunkte,
 
@@ -1109,31 +1111,31 @@ Elektrizität aus erneuerbarer Energie ein.
 2 Die Beschaffung von Regelenergie kann, soweit technisch möglich, auch grenz-
 
 überschreitend erfolgen.
-3 Verkauft ein Erzeuger, dessen Anlage Elektrizität nach Artikel 15 EnG48 oder zum
+3 Verkauft ein Erzeuger, dessen Anlage Elektrizität nach Artikel 15 EnG49 oder zum
 
-Referenzmarktpreis nach den Artikeln 14 Absatz 1 oder 105 Absatz 1 EnFV49
+Referenzmarktpreis nach den Artikeln 14 Absatz 1 oder 105 Absatz 1 EnFV50
 einspeist, die physisch gelieferte Elektrizität oder einen Teil davon der nationalen
 Netzgesellschaft als Regelenergie, so erhält er für diese Elektrizität weder eine
 Vergütung nach Artikel 15 EnG noch den Referenzmarktpreis nach Artikel 25
-Absatz 1 Buchstabe b EnFV.50
+Absatz 1 Buchstabe b EnFV.51
 
-4a. Kapitel:51 Informationen zum Elektrizitätsgrosshandelsmarkt
+4a. Kapitel:52 Informationen zum Elektrizitätsgrosshandelsmarkt
 Art. 26a
 
 Informationspflicht
 
 1 Wer Sitz oder Wohnsitz in der Schweiz hat, an einem Elektrizitätsgrosshandels-
 
-markt in der EU teilnimmt und aufgrund der Verordnung (EU) Nr. 1227/2011 (EUREMIT-Verordnung)52 verpflichtet ist, den Behörden der EU oder der Mitgliedstaaten Informationen zu liefern, muss die gleichen Informationen gleichzeitig und in
+markt in der EU teilnimmt und aufgrund der Verordnung (EU) Nr. 1227/2011 (EUREMIT-Verordnung)53 verpflichtet ist, den Behörden der EU oder der Mitgliedstaaten Informationen zu liefern, muss die gleichen Informationen gleichzeitig und in
 gleicher Form auch der ElCom liefern.
 2 Der ElCom zu liefern sind insbesondere Angaben:
 
-47
 48
 49
 50
 51
 52
+53
 
 a.
 
@@ -1232,15 +1234,15 @@ Absätze 1 und 2, 7 Absatz 2, 8 Absatz 2, 8b, 12 Absatz 2, 13 Absatz 1, 17 und 2
 Absatz 2 insbesondere die Vertreter der Endverbraucher und der Erzeuger. Sie veröffentlichen die Richtlinien über eine einzige frei zugängliche Adresse im Internet.
 Können sich die Netzbetreiber nicht innert nützlicher Frist auf diese Richtlinien
 einigen oder sind diese nicht sachgerecht, so kann das BFE in diesen Bereichen
-Ausführungsbestimmungen erlassen.53
-5 Für den Beizug von privaten Organisationen gilt Artikel 67 EnG54 sinngemäss.55
+Ausführungsbestimmungen erlassen.54
+5 Für den Beizug von privaten Organisationen gilt Artikel 67 EnG55 sinngemäss.56
 
 2. Abschnitt: Änderung bisherigen Rechts
 Art. 28
 Die Änderungen bisherigen Rechts werden im Anhang geregelt.
 
 3. Abschnitt: Übergangsbestimmungen
-Art. 2956
+Art. 2957
 Art. 30
 
 Anpassung bestehender Vertragverhältnisse
@@ -1256,10 +1258,10 @@ Art. 31
 Die Verwendung von Einnahmen aus marktorientierten Zuteilungsverfahren gemäss
 Artikel 32 StromVG bedarf einer Bewilligung der ElCom. Der Antrag nach Artikel 20 Absatz 1 an die ElCom muss die weiteren Kosten im Übertragungsnetz ausweisen und darlegen, inwiefern diese nicht durch das Netznutzungsentgelt gedeckt
 sind.
-53
 54
 55
 56
+57
 
 Fassung gemäss Ziff. I der V vom 1. Nov. 2017, in Kraft seit 1. Jan. 2018
 (AS 2017 7109).
@@ -1275,7 +1277,7 @@ Aufgehoben durch Ziff. I der V vom 1. Nov. 2017, mit Wirkung seit 1. Jan. 2018
 
 Elektrische Anlagen
 
-4. Abschnitt:57
+4. Abschnitt:58
 Übergangsbestimmungen zur Änderung vom 12. Dezember 2008
 Art. 31a
 
@@ -1296,7 +1298,7 @@ ohne die Reduktion nach Absatz 1 verrechnet werden darf.
 3 Ist das Netznutzungsentgelt für das Jahr 2009 kleiner als das ausgewiesene Netz-
 
 nutzungsentgelt für das Jahr 2008, so kann die ElCom für das Jahr 2009 die Anwendung des Netznutzungsentgelts des Jahres 2008 genehmigen.
-Art. 31b58
+Art. 31b59
 Art. 31c
 
 Anwendung der neuen Tarife, Veröffentlichung und Rückerstattung
@@ -1319,8 +1321,8 @@ im Zeitpunkt ihres Inkrafttretens vor Behörden oder gerichtlichen Instanzen hä
 Verfahren.
 2 Verfügungen von Behörden, gegen die kein Rechtsmittel ergriffen wurde, können
 auf Antrag oder von Amtes wegen an die Artikel 13 Absatz 4, 15 Absatz 2 Buchstabe a, 31a–31c angepasst werden, wenn das öffentliche Interesse an der Anwendbarkeit dieser Bestimmungen das private Interesse am Bestand der Verfügung überwiegt.
-57
 58
+59
 
 20
 
@@ -1333,7 +1335,7 @@ Stromversorgungsverordnung
 
 734.71
 
-4a. Abschnitt:59
+4a. Abschnitt:60
 Übergangsbestimmung zur Änderung vom 1. November 2017
 Art. 31e
 
@@ -1377,7 +1379,7 @@ Endverbrauchern, die von ihrem Anspruch auf Netzzugang Gebrauch machen, oder bei
 nach den Absätzen 1 und 3 eingesetzt werden dürfen, bleiben anrechenbar. Die
 Kostentragung bei Lastgangmessungen, die vor dem Inkrafttreten der Änderung
 vom 1. November 2017 eingesetzt wurden, richtet sich nach Artikel 8 Absatz 5 des
-bisherigen Rechts60.
+bisherigen Rechts61.
 5 Notwendige Sonderabschreibungen wegen des Ausbaus von noch nicht vollständig
 
 abgeschriebenen Messeinrichtungen des Netzbetreibers sind ebenfalls anrechenbare
@@ -1389,8 +1391,8 @@ Einsatz intelligenter Steuer- und Regelsysteme für den Netzbetrieb
 Hat der Netzbetreiber bei Endverbrauchern vor Inkrafttreten der Änderung vom
 1. November 2017 intelligente Steuer- und Regelsysteme installiert und eingesetzt,
 so darf er diese wie bisher so lange einsetzen, bis der Endverbraucher den Einsatz
-59
 60
+61
 
 Eingefügt durch Ziff. I der V vom 1. Nov. 2017, in Kraft seit 1. Jan. 2018
 (AS 2017 7109).
@@ -1417,22 +1419,22 @@ die zum Referenz-Marktpreis einspeisen
 
 Die Bilanzgruppe für erneuerbare Energien, die übrigen Bilanzgruppen und die
 Netzbetreiber müssen Elektrizität aus Anlagen, die zum Referenz-Marktpreis nach
-den Artikeln 14 Absatz 1 oder 105 Absatz 1 EnFV61 einspeisen, bis zum 31. Dezember 2018 nach bisherigem Recht abnehmen und vergüten.
+den Artikeln 14 Absatz 1 oder 105 Absatz 1 EnFV62 einspeisen, bis zum 31. Dezember 2018 nach bisherigem Recht abnehmen und vergüten.
 
-5. Abschnitt: Inkrafttreten62
+5. Abschnitt: Inkrafttreten63
 Art. 32
 
-…63
+…64
 
 1 Diese Verordnung tritt unter Vorbehalt der Absätze 2–4 am 1. April 2008 in Kraft.
 2 Artikel 11 Absätze 1 und 4 tritt am 1. Januar 2009 in Kraft.
 3 Artikel 2 Absatz 2 Buchstabe d tritt am 1. Januar 2010 in Kraft.
-4 …64
+4 …65
 
-61
 62
 63
 64
+65
 
 22
 
@@ -1448,7 +1450,7 @@ Aufgehoben durch Ziff. I der V vom 1. Nov. 2017, mit Wirkung seit 1. Jan. 2018
 
 Stromversorgungsverordnung
 
-Anhang 165
+Anhang 166
 (Art. 13 Abs. 3bis)
 
 Bestimmung des durchschnittlichen Kapitalkostensatzes
@@ -1510,7 +1512,7 @@ dieser bei 0,5 Prozent oder darunter, so kommt für den Bonitätszuschlag ein
 5-Jahres-Durchschnitt zur Anwendung. Liegt er über 0,5 Prozent, so wird
 der Bonitätszuschlag über den Jahresdurchschnitt des vorangegangenen Kalenderjahres ermittelt.
 
-65
+66
 
 Eingefügt durch Ziff. II der V vom 30. Jan. 2013 (AS 2013 559). Bereinigt gemäss Ziff. I
 der V vom 4. Dez. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5685).
@@ -1719,15 +1721,15 @@ sich nach bisherigem Recht.
 Stromversorgungsverordnung
 
 734.71
-Anhang 266
+Anhang 267
 (Art. 28)
 
 Änderung bisherigen Rechts
 Die nachstehenden Verordnungen werden wie folgt geändert:
-…67
+…68
 
-66
 67
+68
 
 Usprünglich: Anhang.
 Die Änderungen können unter AS 2008 1223 konsultiert werden.
