@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 4 23.03"
 title: "Règlement sur l'organisation et la gouvernance des systèmes d'information et de communication"
 lang: "fr"
-version: "2014-09-01"
-source: "https://www.lexfind.ch/tolv/179941/fr"
+version: "2018-05-23"
+source: "https://www.lexfind.ch/tolv/179942/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31883"
 format: "pdf"
 ---
@@ -475,10 +475,15 @@ Entrée en vigueur
 
 28.05.2014
 01.09.2014
+16.05.2018
 
 01.06.2014
 01.09.2014
+23.05.2018
 
 Modifications :
 1. n.t. : 8/2, 12/2b 2°
 2. n.t. : rectification selon 7C/1, B 2 05 (2/1)
+3. n. : 3/4k, 10/3;
+n.t. : 6/1h, 10/1e, 11, 12/1, 12/2 phr. 1, 12/2b 2°, 13/4j, 18/5, 20, 21/1a, 28/3b, 32/3b, 33/3;
+a. : 12/3, 12/4, 19, 23, 27, 38, 39
