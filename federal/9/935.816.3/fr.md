@@ -4,8 +4,8 @@ sr: "935.816.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/409"
 title: "Ordonnance du 6 juillet 2016 concernant le registre des professions de la psychologie (Ordonnance concernant le registre LPsy)"
 lang: "fr"
-version: "2016-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/409/20160801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2016-409-20160801-fr-pdf-a.pdf"
+version: "2018-05-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/409/20180523/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2016-409-20180523-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Ordonnance
 concernant le registre des professions de la psychologie
 (Ordonnance concernant le registre LPsy)
-du 6 juillet 2016 (Etat le 1er août 2016)
+du 6 juillet 2016 (Etat le 23 mai 2018)
 
 Le Conseil fédéral suisse,
 vu l’art. 40, al. 2, de la loi du 18 mars 2011 sur les professions
@@ -557,7 +557,7 @@ RS 172.041.1
 
 Services
 
-Annexe 1
+Annexe 14
 (art. 3 à 8 et 10 à 17)
 
 Fourniture, traitement et utilisation des données: droits et obligations
@@ -580,9 +580,11 @@ Diplôme universitaire étranger reconnu en psychologie, date et
 pays d’établissement
 Titre postgrade suisse, date et lieu d’établissement
 Titre postgrade étranger reconnu, date et pays d’établissement,
-date de la reconnaissance du titre par la PsyCo
+4
 
 8
+
+Erratum du 23 mai 2018 (RO 2018 2135).
 
 Fourniture, traitement et utilisation des données: droits et obligations
 OFSP
@@ -715,8 +717,9 @@ G
 O concernant le registre LPsy
 
 Inscriptions dans le registre
-Pub.
+date de la reconnaissance du titre par la PsyCo
 Données relatives aux titulaires d’une autorisation de pratiquer
+Statuts d’autorisation
 Canton(s) ayant délivré l’autorisation de pratiquer et date
 de l’autorisation
 Base en vertu de laquelle l’autorisation a été octroyée
@@ -729,6 +732,8 @@ Description des restrictions et des charges*
 Retrait de l’autorisation
 Refus d’octroyer l’autorisation
 
+Pub.
+
 Fourniture, traitement et utilisation des données: droits et obligations
 OFSP
 Cantons
@@ -739,17 +744,24 @@ Pers. inscr.
 OFS
 
 L
+L
 
+L
 L
 
 A
+A
 
 L
+L
 
+L
 L
 
 E
+E
 
+G
 G
 
 L
@@ -871,15 +883,7 @@ C, D, E
 Motif et date du refus de l’autorisation de pratiquer
 A, F
 C, D, E
-Mention de l’existence éventuelle de mesures disciplinaires
-A
-C, D, E
-Avertissement(s), avec motif et date
-A, F
-C, D, E
 
-D, E
-D, E
 D, E
 D, E
 D, E
@@ -892,6 +896,8 @@ Services
 
 Inscriptions dans le registre
 Pub.
+Mention de l’existence éventuelle de mesures disciplinaires
+Avertissement(s), avec motif et date
 Blâme(s), avec motif et date
 Condamnation(s) à une amende, avec date, motif et montant
 de l’amende
@@ -906,6 +912,12 @@ Cantons
 PsyCo
 Org. FPG
 Pers. inscr.
+A
+C, D, E
+D, E
+A, F
+C, D, E
+D, E
 A, F
 C, D, E
 D, E
