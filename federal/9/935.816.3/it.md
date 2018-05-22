@@ -4,8 +4,8 @@ sr: "935.816.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/409"
 title: "Ordinanza del 6 luglio 2016 sul registro delle professioni psicologiche (Ordinanza sul registro LPPsi)"
 lang: "it"
-version: "2016-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/409/20160801/it/pdf-a/fedlex-data-admin-ch-eli-cc-2016-409-20160801-it-pdf-a.pdf"
+version: "2018-05-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/409/20180523/it/pdf-a/fedlex-data-admin-ch-eli-cc-2016-409-20180523-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ sul registro delle professioni psicologiche
 935.816.3
 
 (Ordinanza sul registro LPPsi)
-del 6 luglio 2016 (Stato 1° agosto 2016)
+del 6 luglio 2016 (Stato 23 maggio 2018)
 
 Il Consiglio federale svizzero,
 visto l’articolo 40 capoverso 2 della legge federale del 18 marzo 20111
@@ -160,7 +160,7 @@ g.
 le restrizioni dell’autorizzazione e gli oneri di cui all’articolo 25 LPPsi con
 la data e la relativa descrizione;
 
-GLN è l’acronimo di «Global Location Number».
+GLN è l’acronimo di: «Global Location Number».
 
 O sul registro LPPsi
 
@@ -239,18 +239,19 @@ b.
 per le persone annunciate secondo l’articolo 23 capoverso 2 LPPsi, i dati di
 cui all’articolo 3 capoversi 1 lettere a–e e 3 lettera c.
 
-3
-
-935.816.3
 Art. 6
-
-Servizi
 
 Cantoni
 
 1 Le autorità cantonali competenti iscrivono nel registro delle professioni psicolo-
 
 giche:
+3
+
+935.816.3
+
+Servizi
+
 a.
 
 per i titolari di un’autorizzazione di esercitare la professione, i dati di cui
@@ -307,9 +308,6 @@ Organizzazioni responsabili del perfezionamento
 
 Le organizzazioni responsabili del perfezionamento forniscono all’UFSP i dati di cui
 all’articolo 3 capoverso 1 lettere a–d nonché f e g concernenti:
-
-4
-
 a.
 
 i titolari di un titolo di perfezionamento in psicoterapia considerato titolo federale secondo l’articolo 49 capoversi 1e 2 LPPsi;
@@ -319,10 +317,6 @@ b.
 i titolari di un titolo federale di perfezionamento nei settori specialistici di
 cui all’articolo 8 LPPsi.
 
-O sul registro LPPsi
-
-935.816.3
-
 Sezione 3: Qualità, comunicazione, utilizzazione e modifica dei dati
 Art. 9
 
@@ -331,6 +325,12 @@ Qualità dei dati
 1 Il Dipartimento federale dell’interno può stabilire i requisiti di qualità e il formato
 
 dei dati da fornire.
+4
+
+O sul registro LPPsi
+
+935.816.3
+
 2 I fornitori di dati garantiscono che i dati nel loro settore di competenza vengano
 
 trattati secondo le prescrizioni.
@@ -392,16 +392,17 @@ b.
 servizi pubblici e privati, in forma anonimizzata, per scopi di ricerca, purché
 dimostrino che il progetto di ricerca è d’interesse pubblico e che i dati sono
 necessari al progetto.
-5
-
-935.816.3
-
-Servizi
 
 2 L’UFSP mette i dati a disposizione dei servizi di cui al capoverso 1 lettera b uni-
 
 camente su domanda scritta e dietro pagamento di un emolumento.
+
+5
+
+935.816.3
 Art. 13
+
+Servizi
 
 Comunicazione dei dati personali degni di particolare protezione alle
 autorità cantonali
@@ -457,13 +458,7 @@ una domanda per via elettronica per modificare i dati inesatti o mancanti che le
 concernono.
 2 A tal fine devono chiedere all’UFSP un nome utente e una password.
 
-6
-
-O sul registro LPPsi
-
 Art. 17
-
-935.816.3
 
 Cancellazione ed eliminazione di iscrizioni nel registro delle
 professioni psicologiche
@@ -471,6 +466,12 @@ professioni psicologiche
 1 Le iscrizioni nel registro delle professioni psicologiche sono cancellate o eliminate
 
 e anonimizzate secondo l’articolo 43 LPPsi.
+6
+
+O sul registro LPPsi
+
+935.816.3
+
 2 L’UFSP
 
 adotta le disposizioni necessarie per garantire la cancellazione e
@@ -521,6 +522,12 @@ dall’anonimizzazione dei dati.
 
 20043 sugli emolumenti.
 
+Sezione 5: Sicurezza dei dati
+Art. 20
+Tutti i servizi che partecipano al registro delle professioni psicologiche adottano le
+misure tecniche e organizzative necessarie secondo le disposizioni in materia di
+protezione dei dati affinché i loro dati siano protetti contro la perdita, nonché contro
+il trattamento, la consultazione o la sottrazione da parte di persone non autorizzate.
 3
 
 RS 172.041.1
@@ -530,13 +537,6 @@ RS 172.041.1
 935.816.3
 
 Servizi
-
-Sezione 5: Sicurezza dei dati
-Art. 20
-Tutti i servizi che partecipano al registro delle professioni psicologiche adottano le
-misure tecniche e organizzative necessarie secondo le disposizioni in materia di
-protezione dei dati affinché i loro dati siano protetti contro la perdita, nonché contro
-il trattamento, la consultazione o la sottrazione da parte di persone non autorizzate.
 
 Sezione 6: Disposizioni finali
 Art. 21
@@ -557,7 +557,7 @@ La presente ordinanza entra in vigore il 1° agosto 2016.
 
 O sul registro LPPsi
 
-Allegato 1
+Allegato 14
 (art. 3–8 e 10–17)
 
 Fornitura, trattamento e utilizzazione dei dati: diritti e obblighi
@@ -579,10 +579,8 @@ data e luogo di rilascio
 Diploma universitario estero in psicologia riconosciuto con data
 e Paese di rilascio
 Titolo federale di perfezionamento con data e luogo di rilascio
-Titolo estero di perfezionamento riconosciuto con data e Paese
-di rilascio, nonché data del riconoscimento da parte della PsiCo
 
-9
+4
 
 Fornitura, trattamento e utilizzazione dei dati: diritti e obblighi
 Pubbl.
@@ -696,25 +694,22 @@ E
 G
 
 L
-L
 
 A
+
 L
 
 L
-L
-
-L
-A
 
 B, E
-L
 
-E
 E
 
 G
-G
+
+La correzione del 23 mag. 2018 concerne soltanto il testo francese (RU 2018 2135).
+
+9
 
 935.816.3
 
@@ -727,6 +722,10 @@ Pubbl.
 
 UFSP
 
+L
+L
+Titolo estero di perfezionamento riconosciuto con data e Paese
+di rilascio, nonché data del riconoscimento da parte della PsiCo
 Dati sui titolari di un’autorizzazione di esercitare la professione
 Stato dell’autorizzazione
 L
@@ -771,9 +770,6 @@ rilascio
 Data della verifica da parte della PsiCo
 L
 L
-Dati degni di particolare protezione**
-Restrizioni dell’autorizzazione soppresse e data della soppresA, F
-sione
 
 10
 
@@ -787,6 +783,16 @@ PI
 
 UST
 
+L
+
+A
+
+L
+
+E
+
+G
+
 A
 A
 
@@ -881,10 +887,6 @@ L
 E
 
 G
-
-C, D, E
-
-D, E
 
 935.816.3
 
@@ -895,6 +897,8 @@ Dati nel registro
 Fornitura, trattamento e utilizzazione dei dati: diritti e obblighi
 Pubbl.
 
+Dati degni di particolare protezione**
+Restrizioni dell’autorizzazione soppresse e data della soppressione
 Motivo della revoca dell’autorizzazione di esercitare la professione con data
 Motivo del rifiuto dell’autorizzazione di esercitare la professione con data
 Indicazione sull’esistenza di misure disciplinari
@@ -909,6 +913,12 @@ Divieto definitivo di esercitare la professione con motivo e data
 UFSP
 
 Cantoni
+
+A, F
+
+C, D, E
+
+D, E
 
 A, F
 
@@ -960,18 +970,6 @@ D
 E
 F
 G
-L
-Vuoto
-
-Iscrizioni, modifiche e cancellazione di dati
-Fornitura di dati
-Comunicazione di dati
-Domanda di visione dei dati
-Domanda di modifica
-Comunicazione di dati degni di particolare protezione su domanda
-Utilizzazione gratuita dei dati
-Lettura
-Nessun diritto e/o obbligo
 
 UFSP
 PsiCo
@@ -981,19 +979,21 @@ Pubbl.
 PI
 UST
 
-*
-**
-
-Non pubblicato su Internet
-Dati non accessibili al pubblico
-
-11
+Iscrizioni, modifiche e cancellazione di dati
+Fornitura di dati
+Comunicazione di dati
+Domanda di visione dei dati
+Domanda di modifica
+Comunicazione di dati degni di particolare protezione su domanda
+Utilizzazione gratuita dei dati
 
 PsiCo
 
 Org. perf.
 
 PI
+
+UST
 
 Ufficio federale della sanità pubblica
 Commissione delle professioni psicologiche
@@ -1003,10 +1003,26 @@ Pubblico
 Persona iscritta
 Ufficio federale di statistica
 
-UST
+11
 
 935.816.3
+
+Diritti e obblighi
+
+L
+Vuoto
+
+Lettura
+Nessun diritto e/o obbligo
+
+*
+**
+
+Non pubblicato su Internet
+Dati non accessibili al pubblico
 
 12
 
 Servizi
+
+Fornitori di dati / utenti dei dati
