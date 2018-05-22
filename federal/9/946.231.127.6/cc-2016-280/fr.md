@@ -4,8 +4,8 @@ sr: "946.231.127.6"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/280"
 title: "Ordonnance du 18 mai 2016 instituant des mesures à l'encontre de la République populaire démocratique de Corée"
 lang: "fr"
-version: "2018-04-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/280/20180425/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2016-280-20180425-fr-pdf-a.pdf"
+version: "2018-05-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/280/20180523/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2016-280-20180523-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Ordonnance
 instituant des mesures à l’encontre
 de la République populaire démocratique de Corée
-du 18 mai 2016 (Etat le 25 avril 2018)
+du 18 mai 2016 (Etat le 23 mai 2018)
 
 Le Conseil fédéral suisse,
 vu l’art. 2 de la loi du 22 mars 2002 sur les embargos (LEmb)1,
@@ -241,7 +241,7 @@ et le matériel de transport
 
 1 La vente, la fourniture, l’exportation, le transit et le transport d’outillage industriel,
 
-de métaux et de matériel de transport visés à l’annexe 9 à destination de la République populaire démocratique de Corée sont interdits.
+de métaux et de matériel de transport visés à l’annexe 2a à destination de la République populaire démocratique de Corée sont interdits.13
 2 L’interdiction prévue à l’al. 1 ne s’applique pas à la fourniture de pièces détachées
 
 destinées à des aéronefs civils commerciaux de la République populaire démocratique de Corée.
@@ -262,6 +262,7 @@ populaire démocratique de Corée des biens visés à l’annexe 3 sont interdit
 10
 11
 12
+13
 
 4
 
@@ -280,6 +281,7 @@ RS 946.202
 RS 514.51
 Introduit par le ch. I de l’O du 25 avr. 2018, en vigueur depuis le 25 avr. 2018 à 18h00
 (RO 2018 1661).
+Erratum du 23 mai 2018 (RO 2018 2137).
 
 Mesures à l’encontre de la République populaire démocratique de Corée. O
 
@@ -287,7 +289,7 @@ Mesures à l’encontre de la République populaire démocratique de Corée. O
 
 3 Le SECO peut, après approbation préalable du comité compétent du Conseil de
 
-sécurité de l’ONU, accorder des dérogations pour des livraisons destinées à satisfaire des besoins humanitaires avérés.13
+sécurité de l’ONU, accorder des dérogations pour des livraisons destinées à satisfaire des besoins humanitaires avérés.14
 Art. 7
 
 Interdiction de certaines matières premières
@@ -308,10 +310,10 @@ b.
 
 si la transaction n’est pas liée à la réalisation de recettes destinées au programme nucléaire ou au programme de missiles balistiques de la République
 populaire démocratique de Corée, ou à d’autres activités interdites en vertu
-de la présente ordonnance.14
+de la présente ordonnance.15
 
-2bis et 2ter …15
-3 …16
+2bis et 2ter …16
+3 …17
 4 La vente, la fourniture, l’exportation, le transit et le transport des biens suivants à
 
 destination de la République populaire démocratique de Corée sont interdits:
@@ -323,19 +325,19 @@ b.
 
 les produits pétroliers raffinés visés à l’annexe 4, ch. 14;
 
-c.17 le pétrole brut visé à l’annexe 4, ch. 15.18
+c.18 le pétrole brut visé à l’annexe 4, ch. 15.19
 5 L’interdiction prévue à l’al. 4, let. b, ne s’applique pas si:
 
-a.19 les importations par la République populaire démocratique de Corée ne dépassent pas 500 000 barils par année civile;
+a.20 les importations par la République populaire démocratique de Corée ne dépassent pas 500 000 barils par année civile;
 b.
 
-13
 14
 15
 16
 17
 18
 19
+20
 
 aucune personne physique, entreprise ni entité associée au programme
 nucléaire ou au programme de missiles balistiques de la République populaire démocratique de Corée, ou à d’autres activités interdites en vertu de la
@@ -367,7 +369,7 @@ c.
 
 la transaction est effectuée uniquement à des fins de subsistance et n’est pas
 liée à la réalisation de recettes destinées au programme nucléaire ou au programme de missiles balistiques de la République populaire démocratique de
-Corée, ou à d’autres activités interdites en vertu de la présente ordonnance.20
+Corée, ou à d’autres activités interdites en vertu de la présente ordonnance.21
 
 6 L’interdiction prévue à l’al. 4, let. c, ne s’applique pas si:
 
@@ -380,27 +382,26 @@ b.
 
 la transaction est effectuée uniquement à des fins de subsistance et n’est pas
 liée au programme nucléaire ou au programme de missiles balistiques de la
-République populaire démocratique de Corée, ou à d’autres activités interdites en vertu de la présente ordonnance.21
+République populaire démocratique de Corée, ou à d’autres activités interdites en vertu de la présente ordonnance.22
 
 7 Les projets de transactions visés aux al. 2 et 5 doivent être préalablement annoncés
 
-au SECO. Celui-ci informe le comité compétent du Conseil de sécurité de l’ONU.22
+au SECO. Celui-ci informe le comité compétent du Conseil de sécurité de l’ONU.23
 8 Le SECO peut, après approbation préalable du comité compétent du Conseil de
 
-sécurité de l’ONU, autoriser les projets de transactions visés à l’al. 6.23
-Art. 7a24
+sécurité de l’ONU, autoriser les projets de transactions visés à l’al. 6.24
+Art. 7a25
 
-Interdictions concernant les statues et les textiles 25
+Interdictions concernant les statues et les textiles 26
 
 1 L’acquisition, l’achat, l’importation, le transit et le transport de statues à partir du
 
 territoire de la République populaire démocratique de Corée sont interdits.
-2 ...26
+2 ...27
 2bis L’acquisition, l’achat, l’importation, le transit et le transport en provenance de la
 République populaire démocratique de Corée de textiles, y compris les tissus et les
-vêtements partiellement ou entièrement assemblés, sont interdits.27
+vêtements partiellement ou entièrement assemblés, sont interdits.28
 
-20
 21
 22
 23
@@ -408,6 +409,7 @@ vêtements partiellement ou entièrement assemblés, sont interdits.27
 25
 26
 27
+28
 
 6
 
@@ -434,8 +436,8 @@ Mesures à l’encontre de la République populaire démocratique de Corée. O
 
 3 Le SECO peut, après consultation des services compétents du DFAE et après
 
-approbation préalable du comité compétent du Conseil de sécurité de l’ONU, accorder des dérogations aux interdictions prévues aux al. 1 et 2bis.28
-Art. 7b29
+approbation préalable du comité compétent du Conseil de sécurité de l’ONU, accorder des dérogations aux interdictions prévues aux al. 1 et 2bis.29
+Art. 7b30
 
 Interdictions concernant les poissons, les fruits de mer, les denrées
 alimentaires d’origine végétale et les produits agricoles
@@ -448,7 +450,7 @@ formes, ainsi que des denrées alimentaires d’origine végétale et des produi
 2 L’acquisition de droits de pêche auprès de la République populaire démocratique
 
 de Corée ou l’acceptation de tels droits sont interdites.
-Art. 7c30
+Art. 7c31
 
 Interdictions concernant les machines, le matériel électrique
 et les navires
@@ -462,7 +464,7 @@ Interdiction de certains articles de luxe
 
 La vente, la fourniture, l’exportation et le transit à destination de la République
 populaire démocratique de Corée des articles de luxe visés à l’annexe 5 sont interdits.
-Art. 8a31
+Art. 8a32
 
 Interdictions concernant les coentreprises et les coopératives
 
@@ -477,10 +479,10 @@ sont interdits.
 
 sécurité de l’ONU, accorder des dérogations notamment pour des projets d’infrastructure non commerciaux.
 
-28
 29
 30
 31
+32
 
 Nouvelle teneur selon le ch. I de l’O du 25 avr. 2018, en vigueur depuis le 25 avr. 2018 à
 18h00 (RO 2018 1661).
@@ -554,12 +556,12 @@ Interdiction de certains services financiers et transferts de fonds
 1 Il est interdit de fournir des services financiers, y compris des opérations de com-
 
 pensation financière, ou de mettre à disposition des avoirs et des ressources économiques, y compris du numéraire et de l’or, qui présentent un lien avec le programme
-nucléaire ou le programme de missiles balistiques de la République populaire démocratique de Corée, ou avec d’autres activités interdites en vertu de la présente ordonnance.32
+nucléaire ou le programme de missiles balistiques de la République populaire démocratique de Corée, ou avec d’autres activités interdites en vertu de la présente ordonnance.33
 2 Il est interdit de transférer des avoirs aux personnes, entreprises et entités visées
 
 par le gel prévu à l’art. 9 ou de mettre à leur disposition, directement ou indirectement, des avoirs ou des ressources économiques.
 
-32
+33
 
 8
 
@@ -597,15 +599,15 @@ de permettre la dénucléarisation.
 
 tents du DFAE et du Département fédéral des finances, en conformité avec les
 résolutions pertinentes du Conseil de sécurité de l’ONU et, le cas échéant, après
-approbation préalable du comité compétent de ce dernier.33
+approbation préalable du comité compétent de ce dernier.34
 5 L’interdiction
 
 ne s’applique pas aux transactions financières réalisées avec la
 banque du commerce extérieur ou la société nationale d’assurance de la République
 populaire démocratique de Corée qui sont nécessaires aux activités des missions
 diplomatiques ou consulaires en République populaire démocratique de Corée ou les
-activités d’aide humanitaire menées en coordination avec les Nations Unies.34
-Art. 10a35
+activités d’aide humanitaire menées en coordination avec les Nations Unies.35
+Art. 10a36
 
 Interdictions touchant les représentations diplomatiques et
 consulaires en Suisse et en République populaire démocratique
@@ -631,9 +633,9 @@ Corée en Suisse
 1 L’ouverture et l’exploitation de succursales, filiales ou représentations de banques
 
 de la République populaire démocratique de Corée en Suisse sont interdites.
-33
 34
 35
+36
 
 Nouvelle teneur selon le ch. I de l’O du 22 fév. 2017, en vigueur depuis le 22 fév. 2017 à
 18h00 (RO 2017 653).
@@ -667,7 +669,7 @@ banques de la République populaire démocratique de Corée.
 3 Le SECO peut, après approbation préalable du comité compétent du Conseil de
 
 sécurité des Nations Unies, accorder des dérogations à l’interdiction prévue à l’al. 2.
-Art. 1236
+Art. 1237
 
 Succursales de banques suisses en République populaire
 démocratique de Corée
@@ -696,7 +698,7 @@ d.
 d’autres buts conformes aux résolutions pertinentes du Conseil de sécurité
 de l’ONU.
 
-Art. 1337
+Art. 1338
 
 Interdiction d’apporter un soutien financier aux échanges
 commerciaux
@@ -713,8 +715,8 @@ Interdiction d’honorer certaines créances
 
 Il est interdit d’honorer les créances des personnes physiques, entreprises et entités
 suivantes lorsque ces créances se fondent sur un contrat ou une affaire dont
-36
 37
+38
 
 10
 
@@ -746,16 +748,16 @@ les personnes physiques, entreprises et entités agissant au nom ou selon les
 instructions du gouvernement ou des personnes, entreprises ou entités visées
 aux let. b et c.
 
-Art. 1538
+Art. 1539
 
-Interdictions concernant la navigation maritime et fluviale39
+Interdictions concernant la navigation maritime et fluviale40
 
 1 Il est interdit de conclure avec la République populaire démocratique de Corée des
-contrats d’affrètement ou de location de navires enregistrés en Suisse.40
+contrats d’affrètement ou de location de navires enregistrés en Suisse.41
 2 Il est interdit de fournir des services d’équipage de navire à la République popu-
 
 laire démocratique de Corée et d’obtenir de tels services de la République populaire
-démocratique de Corée.41
+démocratique de Corée.42
 3 Les interdictions prévues aux al. 1 et 2 s’appliquent aussi aux personnes physiques,
 
 entreprises et entités visées à l’annexe 1 ainsi qu’aux autres personnes physiques,
@@ -770,15 +772,15 @@ accorder des dérogations aux interdictions prévues aux al. 1 et 3.
 Corée, d’obtenir l’autorisation pour un navire d’utiliser le pavillon de la République
 populaire démocratique de Corée, de posséder, louer ou exploiter un navire battant
 pavillon de la République populaire démocratique de Corée, d’affréter un tel navire
-ou de fournir des prestations connexes, y compris des services d’assurance.42
+ou de fournir des prestations connexes, y compris des services d’assurance.43
 5bis Tout transbordement, impliquant des navires battant pavillon de la République
 populaire démocratique de Corée, de biens en provenance ou à destination de la
 
-38
 39
 40
 41
 42
+43
 
 Nouvelle teneur selon le ch. I de l’O du 22 fév. 2017, en vigueur depuis le 22 fév. 2017 à
 18h00 (RO 2017 653).
@@ -798,7 +800,7 @@ Nouvelle teneur selon le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 18
 Commerce extérieur
 
 République populaire démocratique de Corée et toute assistance fournie à un tel
-transbordement sont interdits.43
+transbordement sont interdits.44
 6 Il est interdit de fournir des services d’assurance ou de réassurance à des navires
 
 appartenant à la République populaire démocratique de Corée ou étant contrôlés ou
@@ -813,13 +815,13 @@ transit violent la présente ordonnance, ou
 
 b.
 
-qu’ils ont été utilisés aux fins d’activités interdites par la présente ordonnance.44
+qu’ils ont été utilisés aux fins d’activités interdites par la présente ordonnance.45
 
 7 Le SECO peut, après consultation des services compétents du DFAE et en confor-
 
 mité avec les décisions du comité compétent du Conseil de sécurité de l’ONU,
 accorder des dérogations aux interdictions prévues aux al. 6 et 6bis, pour autant que
-les activités du navire:45
+les activités du navire:46
 a.
 
 servent uniquement à des fins de subsistance et qu’aucune personne ou entité
@@ -840,15 +842,15 @@ transit violent la présente ordonnance, ou
 
 b.
 
-qu’ils ont été utilisés aux fins d’activités interdites par la présente ordonnance.46
+qu’ils ont été utilisés aux fins d’activités interdites par la présente ordonnance.47
 
 9 Il est interdit:
 
-43
 44
 45
 46
 47
+48
 
 12
 
@@ -862,7 +864,7 @@ d’enregistrer en Suisse des navires qui ont été radiés par un autre État p
 qu’il y a des motifs de penser:
 1. qu’ils ont transporté des biens dont la vente, la fourniture, l’exportation
 ou le transit violent la présente ordonnance, ou
-2. qu’ils ont été utilisés aux fins d’activités interdites par la présente ordonnance.47
+2. qu’ils ont été utilisés aux fins d’activités interdites par la présente ordonnance.48
 
 Introduit par le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 18 oct. 2017 à 18h00
 (RO 2017 5249).
@@ -880,9 +882,9 @@ Mesures à l’encontre de la République populaire démocratique de Corée. O
 946.231.127.6
 
 10 Le SECO peut, après approbation préalable du comité compétent du Conseil de
-sécurité de l’ONU, accorder des dérogations à l’interdiction prévue à l’al. 9.48
+sécurité de l’ONU, accorder des dérogations à l’interdiction prévue à l’al. 9.49
 
-Art. 15a49
+Art. 15a50
 
 Interdictions concernant la navigation aérienne
 
@@ -920,20 +922,20 @@ Contrôle et exécution
 
 1 Le SECO surveille l’exécution des mesures prévues aux art. 3 à 14, 15, al. 4, 6 et 7,
 
-et 18.50
+et 18.51
 1bis L’Office fédéral de l’aviation civile surveille l’exécution des mesures prévues à
 
-l’art. 15a.51
+l’art. 15a.52
 1ter L’Office
 
 suisse de la navigation maritime surveille l’exécution des mesures
-prévues à l’art. 15, dans la mesure où des navires battant pavillon suisse sont concernés.52
+prévues à l’art. 15, dans la mesure où des navires battant pavillon suisse sont concernés.53
 
-48
 49
 50
 51
 52
+53
 
 Introduit par le ch. I de l’O du 25 avr. 2018, en vigueur depuis le 25 avr. 2018 à 18h00
 (RO 2018 1661).
@@ -952,7 +954,7 @@ de l’O du 25 avr. 2018, en vigueur depuis le 25 avr. 2018 à 18h00 (RO 2018 16
 
 Commerce extérieur
 
-2 Le SEM surveille l’exécution des mesures prévues aux art. 2, 2a et 2b.53
+2 Le SEM surveille l’exécution des mesures prévues aux art. 2, 2a et 2b.54
 3 Le contrôle à la frontière incombe à l’Administration fédérale des douanes (AFD).
 4 Sur instructions du SECO, les autorités compétentes prennent les mesures néces-
 
@@ -966,10 +968,10 @@ Contrôle de l’importation, de l’exportation et du transit
 
 provenance et à destination de la République populaire démocratique de Corée. En
 cas de doute, elle procède au blocage des biens et en informe le SECO. Celui-ci
-décide de la suite à donner. Il peut saisir ou confisquer les biens bloqués.54
+décide de la suite à donner. Il peut saisir ou confisquer les biens bloqués.55
 2 La personne assujettie à l’obligation de déclarer au sens de l’art. 26 de la loi du 18
 
-mars 2005 sur les douanes55 déclare par écrit au SECO les biens à exporter vers la
+mars 2005 sur les douanes56 déclare par écrit au SECO les biens à exporter vers la
 République populaire démocratique de Corée au moins cinq jours ouvrés avant
 l’exportation prévue. Elle amène les biens pour contrôle à un bureau de douane
 conformément aux directives du SECO.
@@ -988,7 +990,7 @@ tombent sous le coup du gel des avoirs prévu à l’art. 9, al. 1 et 2, doivent
 sans délai au SECO.
 1bis Les banques sont tenues de communiquer sans délai au SECO l’ensemble des
 comptes qu’elles gèrent pour les représentations diplomatiques et consulaires de la
-République populaire démocratique de Corée et leurs collaborateurs.56
+République populaire démocratique de Corée et leurs collaborateurs.57
 2 La déclaration doit mentionner le nom du bénéficiaire, l’objet et la valeur des
 
 avoirs et des ressources économiques gelés.
@@ -998,12 +1000,12 @@ Dispositions pénales
 
 1 Quiconque viole les dispositions des art. 2 à 15a ou 22, al. 1 à 5, est puni confor-
 
-mément à l’art. 9 LEmb.57
-53
+mément à l’art. 9 LEmb.58
 54
 55
 56
 57
+58
 
 14
 
@@ -1023,7 +1025,7 @@ Mesures à l’encontre de la République populaire démocratique de Corée. O
 
 2 Quiconque viole les dispositions des art. 17, al. 2 ou 3, 18 ou 22, al. 6, est puni
 
-conformément à l’art. 10 LEmb.58
+conformément à l’art. 10 LEmb.59
 3 Le SECO poursuit et juge les infractions au sens des art. 9 et 10 LEmb; il peut
 
 ordonner des saisies ou des confiscations.
@@ -1049,7 +1051,7 @@ Art. 21
 
 Abrogation d’un autre acte
 
-L’ordonnance du 25 octobre 2006 instituant des mesures à l’encontre de la République populaire démocratique de Corée59 est abrogée.
+L’ordonnance du 25 octobre 2006 instituant des mesures à l’encontre de la République populaire démocratique de Corée60 est abrogée.
 Art. 22
 
 Dispositions transitoires
@@ -1061,19 +1063,19 @@ populaire démocratique de Corée présentes en Suisse doivent être fermées d�
 2 Il doit être mis fin aux prises de part de capital et aux relations visées à l’art. 11,
 
 al. 2, d’ici au 2 juin 2016.
-3 …60
+3 …61
 4 Les succursales, les filiales, les représentations et les comptes bancaires ouverts par
 
 des banques suisses en République populaire démocratique de Corée doivent être
-fermés d’ici au 31 mars 2017.61
+fermés d’ici au 31 mars 2017.62
 5 Les comptes bancaires surnuméraires selon l’art. 10a, al. 1 et 2, doivent être clos
 
-d’ici au 31 mars 2017.62
-58
+d’ici au 31 mars 2017.63
 59
 60
 61
 62
+63
 
 Nouvelle teneur selon le ch. I de l’O du 22 fév. 2017, en vigueur depuis le 22 fév. 2017 à
 18h00 (RO 2017 653).
@@ -1093,8 +1095,8 @@ Commerce extérieur
 
 6 La fermeture des relations commerciales visées aux al. 1 à 5 doit être signalée sans
 
-délai au SECO.63
-Art. 22a64
+délai au SECO.64
+Art. 22a65
 
 Dispositions transitoires relatives à la modification
 du 18 octobre 2017
@@ -1131,8 +1133,8 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 18 mai 2016, à 18 heures.
 
-63
 64
+65
 
 16
 
@@ -1153,13 +1155,13 @@ de transit et par les sanctions financières, et entreprises et
 entités visées par les sanctions financières
 Remarque
 1. La présente annexe correspond aux listes des personnes physiques, entreprises et
-entités désignées par le Conseil de sécurité de l’ONU ou par son comité compétent65.
+entités désignées par le Conseil de sécurité de l’ONU ou par son comité compétent66.
 2. En règle générale, les listes sont saisies par le SECO dans la banque de données
 SESAM (SECO Sanctions Management) le jour ouvré qui suit leur communication
-par les Nations Unies66.
+par les Nations Unies67.
 
-65
 66
+67
 
 La liste peut être consultée sur www.un.org/en/sc/ > Organes subsidiaires > Sanctions >
 Comité des sanctions 1718 (RPDC) > Matériaux relatifs à la liste de sanctions.
@@ -1174,26 +1176,26 @@ SECO, secteur Sanctions, Holzikofenweg 36, 3003 Berne.
 
 Commerce extérieur
 
-Annexe 267
+Annexe 268
 (art. 5, al. 1, let. a)
 
 Biens d’équipement militaires et biens liés à des armes
 de destruction massive
 
-67
 68
 69
+70
 
 18
 
 1.
 
 Biens visés à l’annexe 1 de l’ordonnance du 25 février 1998 sur le matériel
-de guerre68.
+de guerre69.
 
 2.
 
-Biens visés à l’annexe 2, partie 1, de l’ordonnance du 3 juin 2016 sur le contrôle des biens (OCB)69.
+Biens visés à l’annexe 2, partie 1, de l’ordonnance du 3 juin 2016 sur le contrôle des biens (OCB)70.
 
 3.
 
@@ -1225,7 +1227,7 @@ RS 946.202.1
 Mesures à l’encontre de la République populaire démocratique de Corée. O
 
 946.231.127.6
-Annexe 2a70
+Annexe 2a71
 (art. 5a, al. 1)
 
 Outillage industriel, métaux et matériel de transport
@@ -1309,7 +1311,7 @@ Aéronefs (navigation aérienne ou spatiale)
 
 Navires (navigation maritime ou fluviale)
 
-70
+71
 
 Introduite par le ch. II al. 1 de l’O du 25 avr. 2018, en vigueur depuis le 25 avr. 2018 à
 18h00 (RO 2018 1661).
@@ -1320,7 +1322,7 @@ Introduite par le ch. II al. 1 de l’O du 25 avr. 2018, en vigueur depuis le 25
 
 Commerce extérieur
 
-Annexe 371
+Annexe 372
 (art. 6, al. 1)
 
 Carburant aviation
@@ -1349,7 +1351,7 @@ Pétrole pour avions, destiné à être utilisé comme carburant:
 
 Hydrazine, destinée à être utilisée comme carburant pour fusées
 
-71
+72
 
 Mise à jour selon le ch. II al. 2 de l’O du 22 fév. 2017, en vigueur depuis le 22 fév. 2017 à
 18h00 (RO 2017 653).
@@ -1360,7 +1362,7 @@ Mesures à l’encontre de la République populaire démocratique de Corée. O
 
 946.231.127.6
 
-Annexe 472
+Annexe 473
 (art. 7, al. 1 et 4, let. a et c)
 
 Matières premières
@@ -1448,7 +1450,7 @@ Minerais de cuivre et leurs concentrés
 8.
 9.
 
-72
+73
 
 75
 
@@ -1526,7 +1528,7 @@ Bois, charbon de bois et ouvrages en bois
 Mesures à l’encontre de la République populaire démocratique de Corée. O
 
 946.231.127.6
-Annexe 573
+Annexe 574
 (art. 8)
 
 Articles de luxe
@@ -1586,7 +1588,7 @@ de sports nautiques.
 comme le bowling, les jeux de casino et les jeux fonctionnant par
 l’introduction d’une pièce de monnaie ou d’un billet de banque.
 
-73
+74
 
 Mise à jour selon le ch. II al. 2 de l’O du 22 fév. 2017, en vigueur depuis le 22 fév. 2017 à
 18h00 (RO 2017 653). L’erratum du 28 fév. 2017 ne concerne que le texte italien
@@ -1611,20 +1613,20 @@ nautiques.
 Mesures à l’encontre de la République populaire démocratique de Corée. O
 
 946.231.127.6
-Annexe 674
+Annexe 675
 (art. 9, al. 1 et 2)
 
 Navires visés par les sanctions financières
 Remarque
 1. La présente annexe correspond à la liste des navires désignés par le Conseil de
-sécurité de l’ONU ou par son comité compétent75.
+sécurité de l’ONU ou par son comité compétent76.
 2. En règle générale, cette liste est saisie par le SECO dans la banque de données
 SESAM (SECO Sanctions Management) le jour ouvré qui suit sa communication par
-les Nations Unies76.
+les Nations Unies77.
 
-74
 75
 76
+77
 
 Nouvelle teneur selon le ch. II al. 3 de l’O du 25 avr. 2018, en vigueur depuis le 25
 avr. 2018 à 18h00 (RO 2018 1661).
@@ -1640,7 +1642,7 @@ SECO, secteur Sanctions, Holzikofenweg 36, 3003 Berne.
 
 Commerce extérieur
 
-Annexe 777
+Annexe 778
 (art. 7b, al. 1)
 
 Poissons et fruits de mer, denrées alimentaires d’origine végétale
@@ -1683,7 +1685,7 @@ Fruits comestibles; écorces d’agrumes ou de melons
 Graines et fruits oléagineux; graines, semences et fruits
 divers; plantes industrielles ou médicinales; pailles et fourrages
 
-77
+78
 
 26
 
@@ -1694,7 +1696,7 @@ ch. II al. 2 de l’O du 25 avr. 2018, en vigueur depuis le 25 avr. 2018 à 18h0
 Mesures à l’encontre de la République populaire démocratique de Corée. O
 
 946.231.127.6
-Annexe 878
+Annexe 879
 (art. 7c)
 
 Machines, matériel électrique et navires
@@ -1717,7 +1719,7 @@ son en télévision, et parties et accessoires de ces appareils
 
 Navires (navigation maritime ou fluviale)
 
-78
+79
 
 Introduite par le ch. II al. 1 de l’O du 25 avr. 2018, en vigueur depuis le 25 avr. 2018 à
 18h00 (RO 2018 1661).
