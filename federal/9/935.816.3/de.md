@@ -4,8 +4,8 @@ sr: "935.816.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/409"
 title: "Verordnung vom 6. Juli 2016 über das Psychologieberuferegister (Registerverordnung PsyG)"
 lang: "de"
-version: "2016-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/409/20160801/de/pdf-a/fedlex-data-admin-ch-eli-cc-2016-409-20160801-de-pdf-a.pdf"
+version: "2018-05-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/409/20180523/de/pdf-a/fedlex-data-admin-ch-eli-cc-2016-409-20180523-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Verordnung
 935.816.3
 
 (Registerverordnung PsyG)
-vom 6. Juli 2016 (Stand am 1. August 2016)
+vom 6. Juli 2016 (Stand am 23. Mai 2018)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 40 Absatz 2 des Psychologieberufegesetzes vom
@@ -107,8 +107,7 @@ eidgenössische Weiterbildungstitel mit Ort und Datum der Ausstellung;
 
 h.
 
-anerkannte ausländische Weiterbildungstitel mit Land und Datum der Erteilung des Weiterbildungstitels sowie Datum der Anerkennung durch die
-Psychologieberufekommission (PsyKo);
+anerkannte ausländische Weiterbildungstitel mit Land und Datum der Erteilung des Weiterbildungstitels sowie Datum der Anerkennung durch die Psychologieberufekommission (PsyKo);
 
 i.
 
@@ -174,8 +173,7 @@ die Begründung für die Verweigerung oder den Entzug der Berufsausübungsbewill
 
 k.
 
-die Disziplinarmassnahmen nach Artikel 30 PsyG mit Begründung und
-Datum.
+die Disziplinarmassnahmen nach Artikel 30 PsyG mit Begründung und Datum.
 
 GLN steht für Global Location Number
 
@@ -284,8 +282,7 @@ Busse;
 f.
 
 befristete Verbote der privatwirtschaftlichen Berufsausübung in eigener
-fachlicher Verantwortung mit Begründung und Datum von Beginn und
-Ende;
+fachlicher Verantwortung mit Begründung und Datum von Beginn und Ende;
 
 g.
 
@@ -529,7 +526,7 @@ SR 172.041.1
 
 Dienstleistungsgewerbe
 
-Anhang 1
+Anhang 14
 (Art. 3–8 und 10–17)
 
 Datenlieferung, -bearbeitung und -nutzung: Rechte und Pflichten
@@ -647,24 +644,17 @@ E
 G
 
 L
-L
 
 A
+
 L
 
 L
-L
-
-L
-A
 
 B, E
-L
 
 E
-E
 
-G
 G
 
 Personenstammdaten
@@ -683,16 +673,20 @@ mit Datum und Ort der Ausstellung
 anerkannter ausländischer Hochschulabschluss in Psychologie
 mit Datum und Land der Ausstellung
 Eidg. Weiterbildungstitel mit Datum und Ort der Ausstellung
-anerkannter ausl. Weiterbildungstitel mit Land und Datum und
-Datum der Anerkennung PsyKo
+4
 
 8
+
+Die Berichtigung vom 23. Mai 2018 betrifft nur den französischen Text (AS 2018 2135).
 
 935.816.3
 
 Registerverordnung PsyG
 
 Daten im Psychologieberuferegister
+
+anerkannter ausl. Weiterbildungstitel mit Land und Datum und
+Datum der Anerkennung PsyKo
 
 Datenlieferung, -bearbeitung und -nutzung: Rechte und Pflichten
 Öff.
@@ -710,6 +704,20 @@ EP
 BFS
 
 L
+
+L
+
+L
+
+A
+
+L
+
+E
+
+G
+
+L
 L
 L
 L
@@ -813,14 +821,6 @@ G
 A, F
 
 C, D, E
-
-D, E
-
-A, F
-
-C, D, E
-
-D, E
 
 Daten zu den Inhaberinnen und Inhabern einer Berufsausübungsbewilligung
 Bewilligungsstatus
@@ -853,10 +853,10 @@ Datum der Nachprüfung durch die PsyKo
 Besonders schützenswerte Daten**
 aufgehobene Einschränkungen der Bewilligung mit Datum
 der Aufhebung
-Begründung für den Entzug der Berufsausübungsbewilligung
-mit Datum
 
 9
+
+D, E
 
 935.816.3
 
@@ -867,6 +867,8 @@ Daten im Psychologieberuferegister
 Datenlieferung, -bearbeitung und -nutzung: Rechte und Pflichten
 Öff.
 
+Begründung für den Entzug der Berufsausübungsbewilligung
+mit Datum
 Begründung für die Verweigerung der Berufsausübungsbewilligung mit Datum
 Angabe, ob Disziplinarmassnahmen vorliegen
 Verwarnung mit Begründung und Datum
@@ -883,6 +885,12 @@ Kantone
 PsyKo
 
 WB-Org
+
+A, F
+
+C, D, E
+
+D, E
 
 A, F
 
