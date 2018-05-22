@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/226"
 title: "Ordonnance du 14 mars 2008 sur l'approvisionnement en électricité (OApEl)"
 short: "OApEl"
 lang: "fr"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/226/20180101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-226-20180101-fr-pdf-a.pdf"
+version: "2018-05-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/226/20180523/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-226-20180523-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’approvisionnement en électricité
 734.71
 
 (OApEl)
-du 14 mars 2008 (Etat le 1er janvier 2018)
+du 14 mars 2008 (Etat le 23 mai 2018)
 
 Le Conseil fédéral suisse,
 vu l’art. 30, al. 2, de la loi fédérale du 23 mars 2007 sur l’approvisionnement en
@@ -969,10 +969,12 @@ Art. 1836
 Tarifs d’utilisation du réseau
 
 1 Il appartient aux gestionnaires de réseau de fixer les tarifs d’utilisation du réseau.
-2 Au sein d’un niveau de tension, les consommateurs finaux qui présentent des ca-
+2 Au sein d’un niveau de tension, les consommateurs finaux qui présentent des
 
-ractéristiques de consommation similaires forment un groupe de clients. Les consommateurs finaux dont les biens-fonds sont utilisés à l’année et dont les installations ont une puissance de raccordement inférieure ou égale à 30 kVA ne peuvent
-former qu’un seul groupe de clients.
+profils de soutirage similaires forment un groupe de clients. Les consommateurs
+finaux dont les biens-fonds sont utilisés à l’année et dont les installations ont une
+puissance de raccordement inférieure ou égale à 30 kVA ne peuvent former qu’un
+seul groupe de clients.37
 3 Pour les consommateurs finaux dont les biens-fonds sont utilisés à l’année et dont
 
 la consommation annuelle des installations raccordées à un niveau de tension inférieur à 1 kV est inférieure ou égale à 50 MWh, le tarif d’utilisation du réseau consiste pour au moins 70 % en une taxe de consommation (ct./kWh) non dégressive.
@@ -983,11 +985,13 @@ la puissance, il peut proposer en sus aux consommateurs finaux visés aux al. 2 
 d’autres tarifs d’utilisation du réseau pouvant comprendre une taxe de consommation inférieure.
 
 36
+37
 
 14
 
 Nouvelle teneur selon le ch. I de l’O du 1er nov. 2017, en vigueur depuis le 1er janv. 2018
 (RO 2017 7109).
+Erratum du 23 mai 2018 (RO 2018 2133).
 
 Approvisionnement en électricité. O
 
@@ -1012,7 +1016,7 @@ des tarifs d’utilisation du réseau ou à des tarifs d’électricité trop é
 Section 3
 Congestions dans les fournitures transfrontalières, exceptions portant
 sur l’accès au réseau et le calcul des coûts de réseau imputables
-Art. 2037
+Art. 2038
 
 Mise en œuvre de la réglementation des priorités pour les fournitures
 transfrontalières
@@ -1047,7 +1051,7 @@ discriminatoire et transparente.
 
 génère un bénéfice ou un déficit, le montant en sera pris en compte dans le calcul
 des coûts au sens de l’art. 15, al. 2, let. a.
-37
+38
 
 Nouvelle teneur selon le ch. I de l’O du 30 août 2017, en vigueur depuis le 1er oct. 2017
 (RO 2017 5001).
@@ -1060,8 +1064,8 @@ Installations électriques
 
 3 Les renforcements de réseau qui sont nécessaires pour les injections d’énergie
 
-électrique provenant des installations visées aux art. 15 et 19 LEne38 font partie des
-services-système de la société nationale du réseau de transport.39
+électrique provenant des installations visées aux art. 15 et 19 LEne39 font partie des
+services-système de la société nationale du réseau de transport.40
 4 Les indemnités pour les renforcements de réseau visés à l’al. 3 sont soumises à
 
 l’approbation de l’ElCom.
@@ -1088,9 +1092,9 @@ discriminatoires. Elle le fait en tenant compte des besoins des petits groupes-b
 
 le représente vis-à-vis de la société nationale du réseau de transport et vis-à-vis des
 tiers.
-5 …40
+5 …41
 
-Art. 2441
+Art. 2442
 
 Groupe-bilan pour les énergies renouvelables
 
@@ -1102,17 +1106,17 @@ après consultation de la société nationale du réseau de transport.
 tives transparentes et non discriminatoires régissant l’injection d’électricité au prix
 de référence de marché visé aux art. 14, al. 1, et 105, al. 1, de l’ordonnance du
 1er novembre 2017 sur l’encouragement de la production d’électricité issue
-d’énergies renouvelables (OEneR)42. Ces directives sont soumises à l’approbation
+d’énergies renouvelables (OEneR)43. Ces directives sont soumises à l’approbation
 de l’OFEN.
 3 Il établit des programmes prévisionnels et les communique à la société nationale
 
 du réseau de transport.
 
-38
 39
 40
 41
 42
+43
 
 16
 
@@ -1134,19 +1138,19 @@ responsable du groupe-bilan pour les énergies renouvelables demande à
 l’OFEN que les coûts inévitables de l’énergie d’ajustement de son groupe-bilan et
 ses coûts d’exécution soient pris en charge par le fonds alimenté par le supplément
 perçu sur le réseau.
-Art. 24a et 24b43
+Art. 24a et 24b44
 
-Art. 2544
+Art. 2545
 
 Attribution des points d’injection
 
 1 Les points d’injection dont la puissance de raccordement ne dépasse pas 30 kVA,
 
 où le courant est repris au prix de référence de marché visé aux art. 14, al. 1, et 105,
-al. 1, OEneR45 et qui ne sont pas équipés d’un dispositif de mesure de la courbe de
+al. 1, OEneR46 et qui ne sont pas équipés d’un dispositif de mesure de la courbe de
 charge avec transmission automatique des données ou d’un système de mesure
 intelligent, ainsi que les points d’injection où le courant est repris au sens de
-l’art. 73, al. 4, LEne46, sont attribués, à hauteur de l’électricité reprise, au groupebilan qui alimente les consommateurs finaux de l’aire de réseau correspondante.
+l’art. 73, al. 4, LEne47, sont attribués, à hauteur de l’électricité reprise, au groupebilan qui alimente les consommateurs finaux de l’aire de réseau correspondante.
 2 Les points d’injection où le courant est repris au prix de référence de marché visé
 
 aux art. 14, al. 1, et 105, al. 1, OEneR, et qui sont équipés d’un dispositif de mesure
@@ -1163,21 +1167,21 @@ donne la préférence à l’électricité issue d’énergies renouvelables.
 2 Lorsque la technique le permet, l’énergie de réglage peut être acquise en-dehors
 
 des frontières nationales.
-3 Si un producteur dont l’installation injecte de l’électricité selon l’art. 15 LEne47 ou
+3 Si un producteur dont l’installation injecte de l’électricité selon l’art. 15 LEne48 ou
 
-au prix de référence de marché visé aux art. 14, al. 1, et 105, al. 1, OEneR48, vend
+au prix de référence de marché visé aux art. 14, al. 1, et 105, al. 1, OEneR49, vend
 tout ou partie de l’électricité livrée physiquement à la société nationale du réseau de
 transport en tant qu’énergie de réglage, il n’obtient pour cette électricité aucune
 rétribution selon l’art. 15 LEne ni le prix de marché de référence visé à l’art. 25,
-al. 1, let. b, OEneR.49
+al. 1, let. b, OEneR.50
 
-43
 44
 45
 46
 47
 48
 49
+50
 
 Introduits par le ch. I de l’O du 2 déc. 2016 (RO 2016 4629). Abrogés par le ch. I de
 l’O du 1er nov. 2017, avec effet au 1er janv. 2018 (RO 2017 7109).
@@ -1196,7 +1200,7 @@ Nouvelle teneur selon le ch. I de l’O du 1er nov. 2017, en vigueur depuis le 1
 
 Installations électriques
 
-Chapitre 4a50
+Chapitre 4a51
 Informations relatives au marché de gros de l’électricité
 Art. 26a
 
@@ -1204,7 +1208,7 @@ Devoir d’information
 
 1 Quiconque a son siège ou son domicile en Suisse, participe à un marché de gros de
 
-l’électricité dans l’UE et est tenu, en vertu du règlement (UE) no 1227/201151, de
+l’électricité dans l’UE et est tenu, en vertu du règlement (UE) no 1227/201152, de
 fournir des informations aux autorités de l’UE ou des Etats membres, doit communiquer, simultanément et sous la même forme, les mêmes informations à l’ElCom.
 2 Doivent notamment être fournies à l’ElCom les indications concernant:
 
@@ -1252,8 +1256,8 @@ Traitement par l’ElCom
 devoir d’information.
 2 Elle détermine quand elles sont fournies pour la première fois.
 
-50
 51
+52
 
 18
 
@@ -1301,8 +1305,8 @@ après l’entrée en vigueur de l’ordonnance, sur l’opportunité, l’effic
 al. 2, 13, al. 1, 17 et 23, al. 2, les gestionnaires de réseau consultent en particulier les
 représentants des consommateurs finaux et des producteurs. Ils publient les directives sur un site internet unique librement accessible. S’ils ne peuvent pas s’entendre
 en temps utile sur les directives à adopter ou si celles-ci ne sont pas appropriées,
-l’OFEN peut fixer des dispositions d’exécution dans les domaines concernés.52
-5 L’art. 67 LEne53 est applicable par analogie au recours à des organisations privées.54
+l’OFEN peut fixer des dispositions d’exécution dans les domaines concernés.53
+5 L’art. 67 LEne54 est applicable par analogie au recours à des organisations privées.55
 
 Section 2
 
@@ -1311,9 +1315,9 @@ Modification du droit actuel
 Art. 28
 La modification du droit en vigueur est réglée en annexe.
 
-52
 53
 54
+55
 
 Nouvelle teneur selon le ch. I de l’O du 1er nov. 2017, en vigueur depuis le 1er janv. 2018
 (RO 2017 7109).
@@ -1331,7 +1335,7 @@ Installations électriques
 
 Dispositions transitoires
 
-Art. 2955
+Art. 2956
 Art. 30
 
 Adaptation des contrats existants
@@ -1355,7 +1359,7 @@ proposition visée à l’art. 20, al. 1, doit faire état des autres coûts à 
 réseau de transport et expliquer dans quelle mesure ils ne sont pas couverts par la
 rémunération perçue pour l’utilisation du réseau.
 
-Section 456
+Section 457
 Dispositions transitoires relatives à la modification 12 décembre 2008
 Art. 31a
 
@@ -1376,8 +1380,8 @@ leur soit appliqué.
 rémunération perçue pour l’utilisation du réseau en 2008, l’ElCom peut autoriser
 l’application à l’année 2009 de la rémunération perçue pour l’utilisation du réseau
 en 2008.
-55
 56
+57
 
 20
 
@@ -1389,7 +1393,7 @@ Approvisionnement en électricité. O
 
 734.71
 
-Art. 31b57
+Art. 31b58
 Art. 31c
 
 Application des nouveaux tarifs, publication et remboursement
@@ -1416,7 +1420,7 @@ n’a été interjeté, peuvent être adaptées sur demande ou d’office aux ar
 al. 2, let. a, et 31a à 31c si l’intérêt public à l’applicabilité de la présente disposition
 prime l’intérêt privé au maintien de la décision.
 
-Section 4a58
+Section 4a59
 Disposition transitoire relative à la modification du 1er novembre 2017
 Art. 31e
 
@@ -1443,8 +1447,8 @@ les producteurs qui raccordent une nouvelle installation de production au résea
 3 Il peut comptabiliser dans les 80 % visés à l’al. 1, et jusqu’à ce que leur bon fonc-
 
 tionnement ne soit plus garanti, les systèmes de mesure qui comportent des moyens
-57
 58
+59
 
 Abrogé par le ch. I de l’O du 30 janv. 2013, avec effet au 1er mars 2013 (RO 2013 559).
 Introduite par le ch. I de l’O du 1er nov. 2017, en vigueur depuis le 1er janv. 2018
@@ -1474,7 +1478,7 @@ d’accès au réseau ou chez des producteurs qui raccordent une nouvelle instal
 qui peuvent être utilisés conformément aux al. 1 et 3 demeurent imputables. La prise
 en charge des coûts des mesures de la courbe de charge effectuées avant l’entrée en
 vigueur de la modification du 1er novembre 2017 est régie par l’art. 8, al. 5, de
-l’ancien droit59.
+l’ancien droit60.
 5 Les amortissements exceptionnels nécessaires dus au démontage d’installations de
 
 mesure du gestionnaire de réseau non encore entièrement amorties sont également
@@ -1502,10 +1506,10 @@ qui injectent au prix de référence
 Le groupe-bilan pour les énergies renouvelables, les autres groupes-bilan et les
 gestionnaires de réseau doivent reprendre et rétribuer conformément à l’ancien droit
 et jusqu’au 31 décembre 2018 l’électricité provenant d’installations qui injectent au
-prix de marché de référence visé aux art. 14, al. 1, ou 105, al. 1, OEneR60.
+prix de marché de référence visé aux art. 14, al. 1, ou 105, al. 1, OEneR61.
 
-59
 60
+61
 
 22
 
@@ -1517,11 +1521,11 @@ Approvisionnement en électricité. O
 
 Section 5
 
-Entrée en vigueur61
+Entrée en vigueur62
 
 Art. 32
 
-…62
+…63
 
 734.71
 
@@ -1529,11 +1533,11 @@ Art. 32
 ci-après.
 2 L’art. 11, al. 1 et 4, entre en vigueur le 1er janvier 2009.
 3 L’art. 2, al. 2, let. d, entre en vigueur le 1er janvier 2010.
-4 …63
+4 …64
 
-61
 62
 63
+64
 
 Introduit par le ch. I de l’O du 12 déc. 2008, en vigueur depuis le 1er janv. 2009
 (RO 2008 6467).
@@ -1546,7 +1550,7 @@ Abrogé par le ch. I de l’O du 1er nov. 2017, avec effet au 1er janv. 2018 (RO
 
 Installations électriques
 
-Annexe 164
+Annexe 165
 (art. 13, al. 3bis)
 
 Détermination du coût moyen pondéré du capital
@@ -1612,7 +1616,7 @@ fonction du taux d’intérêt sans risque pour les fonds étrangers. Si ce dern
 est inférieur ou égal à 0,5 %, la prime de risque d’insolvabilité est calculée
 sur la moyenne des cinq années précédentes. S’il est supérieur à 0,5 %, la
 
-64
+65
 
 24
 
@@ -1831,14 +1835,14 @@ en fonction de l’ancien droit.
 
 Installations électriques
 
-Annexe 265
+Annexe 266
 (art. 28)
 
 Modification du droit actuel
-…66
+…67
 
-65
 66
+67
 
 28
 
