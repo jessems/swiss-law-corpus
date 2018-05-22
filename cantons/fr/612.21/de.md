@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "612.21"
 title: "Verordnung über die massgebenden Beträge gemäss der letzten Staatsrechnung"
 lang: "de"
-version: "2017-05-17"
-source: "https://www.lexfind.ch/tolv/29717/de"
+version: "2018-05-23"
+source: "https://www.lexfind.ch/tolv/29718/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6218"
 format: "pdf"
 ---
 
 612.21
 Verordnung
-vom 19. Juni 2017
+vom 5. Juni 2018
 
 über die massgebenden Beträge gemäss der letzten
 Staatsrechnung
@@ -25,8 +25,8 @@ gestützt auf Artikel 134b des Gesetzes vom 6. April 2001 über die
 Ausübung der politischen Rechte;
 gestützt auf die Artikel 30, 43 und 44 des Gesetzes vom 25. November
 1994 über den Finanzhaushalt des Staates;
-gestützt auf das Dekret vom 17. Mai 2017 zur Staatsrechnung des Kantons
-Freiburg für das Jahr 2016;
+gestützt auf das Dekret vom 23. Mai 2018 zur Staatsrechnung des Kantons
+Freiburg für das Jahr 2017;
 in Erwägung:
 Die Gesamtausgaben oder der Gesamtaufwand der Staatsrechnung dienen
 laut der Kantonsverfassung und den oben genannten Gesetzen als
@@ -55,8 +55,8 @@ massgebend, die vom Grossen Rat vor der Annahme des Gesetzes- oder
 Dekretsentwurfs durch den Staatsrat oder vor dem Entscheid des Staatsrats
 genehmigt worden ist.
 Art. 2
-Auf der Grundlage der Staatsrechnung 2016 des Kantons Freiburg, die vom
-Grossen Rat am 17. Mai 2017 genehmigt worden ist, gelten die folgenden
+Auf der Grundlage der Staatsrechnung 2017 des Kantons Freiburg, die vom
+Grossen Rat am 23. Mai 2018 genehmigt worden ist, gelten die folgenden
 massgebenden Beträge:
 Rechtsgrundlagen
 
@@ -76,7 +76,7 @@ Finanzreferendum
 
 Gesamtausgaben 1)
 
-> 36 845 474
+> 36 690 783
 
 – fakultatives
 Finanzreferendum
@@ -87,7 +87,7 @@ Gesamtausgaben 1)
 
 >
 
-9 211 369
+9 172 696
 
 Grossratsgesetz vom 6. September 2006 (Art. 141)
 – einmalige Ausgaben
@@ -98,7 +98,7 @@ Gesamtausgaben 1)
 
 >
 
-4 605 684
+4 586 348
 
 – wiederkehrende
 Ausgaben
@@ -109,7 +109,7 @@ Gesamtausgaben 1)
 
 >
 
-921 137
+917 270
 
 – Einnahmenreduktionen
 
@@ -119,7 +119,7 @@ Gesamtausgaben 1)
 
 >
 
-4 605 684
+4 586 348
 
 Gesetz vom 6. April 2001 über die Ausübung der politischen Rechte
 (Art. 134b)
@@ -131,7 +131,7 @@ Gesamtausgaben 1)
 
 >
 
-1 842 273
+1 834 539
 
 Gesetz vom 25. November 1994 über den Finanzhaushalt des Staates
 
@@ -151,30 +151,20 @@ Satz
 
 Bezugsgrundlage
 
-– Art. 30: Verpflichtungskredit für Investitionsausgaben, Ausgaben für Umbau und
-Renovierung sowie
-für Investitionsbeiträge
 >⅛%
 
 Gesamtausgaben 1)
 
 >
 
-Gesamtaufwand 2)
-
-> 17 727 009
-
-4 605 684
-
-– Art. 43: Befugnisse
-des Grossen Rates
- Erwerb und
-Veräusserung von
-Vermögenswerten
-des
+ Erwerb und Veräusserung von Vermögenswerten des
 Finanzvermögens
 
 >½%
+
+Gesamtaufwand 2)
+
+> 17 649 736
 
  weitere finanzielle
 Befugnisse
@@ -183,51 +173,54 @@ Befugnisse
 
 >
 
- Erwerb und
-Veräusserung von
+ Erwerb und Veräusserung von
 Vermögenswerten
-des
-Finanzvermögens
+des Finanzvermögens
 
-½%
+≤½%
 
- 17 727 009
+≤ 17 649 736
 
  weitere finanzielle
 Befugnisse
 
- 0,2 ‰ Gesamtaufwand 2)
+≤ 0,2 ‰ Gesamtaufwand 2)
 
-709 080
+– Art. 30:
+Verpflichtungskredit
+für Investitionsausgaben, Ausgaben für
+Umbau und Renovierung sowie für
+Investitionsbeiträge
 
-– Art. 44: Befugnisse
-des Staatsrates
+4 586 348
+
+– Art. 43:
+Befugnisse des
+Grossen Rates
+
+705 989
+
+– Art. 44:
+Befugnisse des
+Staatsrats
 
 Gesamtaufwand 2)
 
-
+≤
 
-709 080
+705 989
 
-1) Gesamtaufwand und -ausgaben 2016: Seite 3 der Sonderpublikation zur Staatsrechnung
+1) Gesamtaufwand und -ausgaben 2017: Seite 3 der Sonderpublikation zur Staatsrechnung
 
-2016 des Kantons Freiburg.
-der Erfolgsrechnung 2016:
-Staatsrechnung 2016 des Kantons Freiburg.
+2017 des Kantons Freiburg.
+der Erfolgsrechnung 2017: Seite 3 der Sonderpublikation
+Staatsrechnung 2017 des Kantons Freiburg.
 
 2) Gesamtaufwand
-
-Seite
-
-3
-
-der
-
-Sonderpublikation
 
 zur
 
 Art. 3
-Diese Verordnung wird rückwirkend auf 17. Mai 2017 in Kraft gesetzt.
+Diese Verordnung wird rückwirkend auf 23. Mai 2018 in Kraft gesetzt.
 
 3
