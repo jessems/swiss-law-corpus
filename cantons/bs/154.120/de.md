@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "154.120"
 title: "Reglement über das Dolmetscherwesen an den Gerichten"
 lang: "de"
-version: "2017-01-12"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/154.120/versions/4073/show_as_json"
+version: "2018-05-24"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/154.120/versions/4776/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5245"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Reglement über das Dolmetscherwesen an den Gerichten
 
-Vom 1. November 2016 (Stand 12. Januar 2017)
+Vom 1. November 2016 (Stand 24. Mai 2018)
 
 Der Gerichtsrat des Kantons Basel-Stadt,
 
@@ -73,7 +73,7 @@ beschliesst:
 <sup>1</sup> Folgende Stellen haben das Recht zur Einsichtnahme in das Verzeichnis der Gerichtsdolmetschenden:
 
 - a) Auftraggebende Stellen der Gerichte des Kantons Basel-Stadt in die Daten gemäss § 3 Abs. 1 lit. a – e,
-- b) der dezentrale und zentrale Personaldienst in das gesamte Verzeichnis,
+- b) der dezentrale und zentrale Personaldienst[^2] in das gesamte Verzeichnis,
 - c) die eingetragene Person in Bezug auf ihren Eintrag.
 
 ###### § 6 Verfahren und Kosten
@@ -82,7 +82,7 @@ beschliesst:
 
 <sup>2</sup> Die Einzelheiten des Aufnahmeverfahrens, des Einführungskurses sowie der Bewirtschaftung des Verzeichnisses werden durch eine Fachgruppe festgelegt, welcher je eine Vertretung des Appellationsgerichts, des Sozialversicherungsgerichts, des Strafgerichts und des Zivilgerichts sowie je eine Vertretung der Fachstelle Diversität und Integration und der Personalabteilung des Präsidialdepartements angehören. Die Vertretung des Strafgerichts nimmt auch die Interessen des Jugendgerichts wahr und die Vertretung des Appellationsgerichts jene des Gerichts für fürsorgerische Unterbringungen.
 
-<sup>3</sup> Für die Teilnahme am Kurs einschliesslich Prüfung wird eine Gebühr von Fr. 300 erhoben.
+<sup>3</sup> Für die Teilnahme am Kurs einschliesslich Prüfung wird eine Gebühr erhoben. Diese liegt zwischen Fr. 400 und Fr. 600 und richtet sich nach den dem Appellationsgericht von der externen Kursanbieterin oder vom externen Kursanbieter in Rechnung gestellten Kosten. \*
 
 ###### § 7 Verweigerung der Aufnahme und Streichung aus dem Verzeichnis
 
@@ -100,7 +100,7 @@ beschliesst:
 
 <sup>1</sup> Die Gerichtsdolmetschenden übertragen die Aussagen und Texte vollständig und möglichst wortgetreu in der direkten Rede. Sie enthalten sich dabei jeglicher eigenen Deutung und Parteinahme.
 
-<sup>2</sup> Die Gerichtsdolmetschenden sind zur wahrheitsgemässen Übersetzung (Art. 307 des Schweizerischen Strafgesetzbuches StGB)[^2] und zur Wahrung des Amtsgeheimnisses (Art. 320 StGB) verpflichtet. Sie haben ihren Auftrag persönlich auszuführen. Die Übertragung auf Dritte ist nur mit vorgängiger Zustimmung des auftraggebenden Gerichts zulässig.
+<sup>2</sup> Die Gerichtsdolmetschenden sind zur wahrheitsgemässen Übersetzung (Art. 307 des Schweizerischen Strafgesetzbuches StGB)[^3] und zur Wahrung des Amtsgeheimnisses (Art. 320 StGB) verpflichtet. Sie haben ihren Auftrag persönlich auszuführen. Die Übertragung auf Dritte ist nur mit vorgängiger Zustimmung des auftraggebenden Gerichts zulässig.
 
 <sup>3</sup> Die Gerichtsdolmetschenden informieren das auftraggebende Gericht unaufgefordert, wenn Ausschluss-, Ablehnungs- oder Ausstandsgründe im Sinne der einschlägigen Prozessordnungen oder Verfahrensgesetze vorliegen oder neu entstehen können.
 
@@ -108,7 +108,7 @@ beschliesst:
 
 ###### § 10 Vergütung und Auslagenersatz
 
-<sup>1</sup> Die Entschädigung für Übersetzungseinsätze richtet sich nach den Richtlinien betreffend Entschädigung der Übersetzungsdienste in der Verwaltung und an den Gerichten des Kantons Basel-Stadt vom 13. Mai 2003[^3].
+<sup>1</sup> Die Entschädigung für Übersetzungseinsätze richtet sich nach den Richtlinien betreffend Entschädigung der Übersetzungsdienste in der Verwaltung und an den Gerichten des Kantons Basel-Stadt vom 13. Mai 2003[^4].
 
 <sup>2</sup> Wird ein Dolmetschereinsatz von einem Gericht mindestens 24 Stunden vor Beginn des Einsatzes abgesagt, ist keine Entschädigung geschuldet. Bei späterer Absage sowie vorzeitiger Entlassung der Dolmetscherin bzw. des Dolmetschers aus dem Einsatz ist die Entschädigung für die vereinbarte Einsatzdauer geschuldet, jedoch
 
@@ -118,6 +118,8 @@ beschliesst:
 <sup>3</sup> Bei mehrtägigen Verhandlungen kann bei kurzfristigem Ausfall oder Verkürzung des Dolmetschereinsatzes eine darüber hinausgehende Entschädigung nach Billigkeit zugesprochen werden.
 
 <sup>4</sup> Pro Einsatz wird eine pauschale Wegentschädigung entsprechend einer halben Stunde ausgerichtet. Bei einem Anfahrtsweg von mehr als 50 km werden 2/3 der Wegzeit als Aufwand vergütet sowie eine Fahrspesenentschädigung ausgerichtet.
+
+<sup>4<sup>bis</sup></sup> Ist eine Vorbereitung der Verhandlungen durch die Gerichtsdolmetschenden erforderlich, wird dafür eine pauschale Entschädigung für eine halbe Stunde ausgerichtet. In sehr aufwändigen Fällen wird diese entsprechend erhöht. \*
 
 <sup>5</sup> Individuelle Abreden im Einzelfall bleiben vorbehalten.
 
@@ -133,7 +135,7 @@ beschliesst:
 
 Schlussbestimmung
 
-Dieses Reglement ist zu publizieren. Es wird sofort wirksam.[^4]
+Dieses Reglement ist zu publizieren. Es wird sofort wirksam.[^5]
 
 KB 11.01.2017
 
@@ -142,14 +144,19 @@ KB 11.01.2017
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
 | 01.11.2016 | 12.01.2017 | Erlass | Erstfassung | KB 11.01.2017 |
+| 16.04.2018 | 24.05.2018 | § 6 Abs. 3 | geändert | KB 19.05.2018 |
+| 16.04.2018 | 24.05.2018 | § 10 Abs. 4<sup>bis</sup> | eingefügt | KB 19.05.2018 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 01.11.2016 | 12.01.2017 | Erstfassung | KB 11.01.2017 |
+| § 6 Abs. 3 | 16.04.2018 | 24.05.2018 | geändert | KB 19.05.2018 |
+| § 10 Abs. 4<sup>bis</sup> | 16.04.2018 | 24.05.2018 | eingefügt | KB 19.05.2018 |
 
 [^1]: SG 154.100
-[^2]: SR 311.0
-[^3]: Diese Richtlinien können auf der Webseite des Appellationsgerichts eingesehen werden.
-[^4]: Wirksam seit 12. 1. 2017.
+[^2]: § 5 Abs. 1 lit. b: Umbenennung des Zentralen Personaldienstes gemäss RRB vom 16. 10. 2018 in «HR Basel-Stadt».
+[^3]: SR 311.0
+[^4]: Diese Richtlinien können auf der Webseite des Appellationsgerichts eingesehen werden.
+[^5]: Wirksam seit 12. 1. 2017.
