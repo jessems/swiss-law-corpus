@@ -3,59 +3,27 @@ jurisdiction: "OW"
 number: "451.315"
 title: "Regierungsratsbeschluss über den kantonalen Schutzplan der Kulturobjekte von regionaler und nationaler Bedeutung der Einwohnergemeinde Sarnen (Ortsgebiet Schwendi-Wilen)"
 lang: "de"
-version: "2007-08-01"
-source: "https://www.lexfind.ch/tolv/67164/de"
+version: "2018-05-25"
+source: "https://www.lexfind.ch/tolv/67166/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13080"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-451.315
-Regierungsratsbeschluss
-über den kantonalen Schutzplan der Kulturobjekte
-von regionaler und nationaler Bedeutung der
-Einwohnergemeinde Sarnen (Ortsgebiet
-Schwendi-Wilen) 1
-vom 21. August 2001 2
+Regierungsratsbeschluss über den kantonalen Schutzplan der Kulturobjekte von regionaler und nationaler Bedeutung der Einwohnergemeinde Sarnen (Ortsgebiet Schwendi-Wilen)1
+
+vom 21. August 20012
+
 Der Regierungsrat des Kantons Obwalden,
-gestützt auf Artikel 21 Absatz 3 der Verordnung über den Schutz von
-Bau- und Kulturdenkmälern vom 30. März 1990 3, Artikel 4 Buchstabe b
-des Baugesetzes vom 12. Juni 1994 4 sowie Artikel 4 Absatz 5 der
-Verordnung zum Baugesetz vom 7. Juli 1994 5,
+
+gestützt auf Artikel 21 Absatz 3 der Verordnung über den Schutz von Bau- und Kulturdenkmälern vom 30. März 19903, Artikel 4 Buchstabe b des Baugesetzes vom 12. Juni 19944 sowie Artikel 4 Absatz 5 der Verordnung zum Baugesetz vom 7. Juli 19945,
+
 beschliesst:
-1. Für die Einwohnergemeinde Sarnen (Ortsgebiet Schwendi-Wilen) wird
-der kantonale Schutzplan der Kulturobjekte von regionaler und
-nationaler Bedeutung, bestehend aus einem Plan im Massstab 1:2000
-(Einwohnergemeinde Sarnen, Ortsgebiet Schwendi-Wilen 6) und der
-Liste der Kulturobjekte von regionaler und nationaler Bedeutung vom
-5. März 2001 erlassen. 7
-2. Der kantonale Schutzplan kann bei der Fachstelle für Kultur- und
-Denkmalpflege sowie bei der Einwohnergemeinde Sarnen eingesehen
-werden. 8
-3. Dieser Beschluss tritt mit der Genehmigung durch den Kantonsrat in
-Kraft. 9
 
-1
-2
+1. Für die Einwohnergemeinde Sarnen (Ortsgebiet Schwendi-Wilen) wird der kantonale Schutzplan der Kulturobjekte von regionaler und nationaler Bedeutung, bestehend aus einem Plan im Massstab 1 : 2 000 (Einwohnergemeinde Sarnen, Ortsgebiet Schwendi-Wilen vom 21. August 2001), einem Plan im Massstab 1 : 2 500 (Einwohnergemeinde Sarnen, Ortsgebiet Schwendi-Wilen, südliches Teilgebiet) und einem Plan im Massstab 1 : 10 000 (Einwohnergemeinde Sarnen, Ortsgebiet Schwendi-Wilen, nördliches Teilgebiet, beide vom 27. März 2018) und der Liste der Kulturobjekte von regionaler und nationaler Bedeutung vom 5. März 2001 und vom 27. März 2018 erlassen.6
 
-3
-4
-5
-6
-7
-8
-9
+2. Der kantonale Schutzplan kann bei der Fachstelle für Kultur- und Denkmalpflege sowie bei der Einwohnergemeinde Sarnen eingesehen werden.7
 
-Ursprüngliche Bezeichnung: Bezirksgemeinde Schwendi; geändert durch das
-Bereinigungsgesetz II (Anhang: Ziff. II., Regierungsratsbeschlüsse, 3.)
-OGS 2001, 76; geändert durch das Gesetz über die Bereinigung der amtlichen
-Gesetzessammlung (Bereinigungsgesetz II) vom 15. März 2007, in Kraft seit
-1. August 2007 (OGS 2007, 13)
-GDB 451.21
-GDB 710.1
-GDB 710.11
-Ursprüngliche Bezeichnung: Bezirksgemeinde Schwendi
-Geändert durch das Bereinigungsgesetz II (Anhang: Ziff. II., Regierungsratsbeschlüsse, 3.)
-Geändert durch das Bereinigungsgesetz II (Anhang: Ziff. II., Regierungsratsbeschlüsse, 3.)
-Vom Kantonsrat genehmigt am 29. November 2001
+3. Dieser Beschluss tritt mit der Genehmigung durch den Kantonsrat in Kraft.8
 
-OGS 2001, 76
+[^1]: Ursprüngliche Bezeichnung: Bezirksgemeinde Schwendi; geändert durch das Bereinigungsgesetz II (Anhang: Ziff. II., Regierungsratsbeschlüsse, 3.) 2 OGS 2001, 76; geändert durch das Gesetz über die Bereinigung der amtlichen Gesetzessammlung (Bereinigungsgesetz II) vom 15. März 2007, in Kraft seit 1. August 2007 (OGS 2007, 13) und den Nachtrag vom 27. März 2018, vom Kantonsrats genehmigt am 25. Mai 2018, in Kraft seit 25. Mai 2018 (OGS 2018, 17) 3 GDB 451.21 4 GDB 710.1
+[^2]: GDB 710.11 6 Geändert durch das Bereinigungsgesetz II (Anhang: Ziff. II., Regierungsrats-beschlüsse, 3.) und den Nachtrag vom 27. März 2018 7 Geändert durch das Bereinigungsgesetz II (Anhang: Ziff. II., Regierungsrats-beschlüsse, 3.) 8 Vom Kantonsrat genehmigt am 29. November 2001
