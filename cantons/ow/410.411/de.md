@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "410.411"
 title: "Reglement über die Anerkennung von Ausbildungsabschlüssen"
 lang: "de"
-version: "2017-05-29"
-source: "https://www.lexfind.ch/tolv/68489/de"
+version: "2018-05-25"
+source: "https://www.lexfind.ch/tolv/68492/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13356"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 Reglement
 über die Anerkennung von
 Ausbildungsabschlüssen *
-vom 11. Dezember 2007 (Stand 29. Mai 2017)
+vom 11. Dezember 2007 (Stand 25. Mai 2018)
 Das Bildungs- und Kulturdepartement des Kantons Obwalden,
 in Ausführung von Artikel 9 Absatz 2 der Interkantonalen Vereinbarung
 über die Anerkennung von Ausbildungsabschlüssen vom 18. Februar
@@ -53,7 +53,7 @@ OGS 2007, 92
 
 410.411
 c. * Reglement der GDK für die interkantonale Prüfung von Osteopathinnen und Osteopathen in der Schweiz vom 23. November 2006, mit
-Änderungen vom 25. Oktober 2007, 6. November 2008 und 22. November 2012;
+Änderungen vom 25. Oktober 2007, 6. November 2008, 22. November 2012 und 25. Mai 2018;
 d. * Verordnung der GDK über die Anerkennung und Nachprüfung von
 ausländischen Berufsqualifikationen in Osteopathie vom 22. November 2012;
 e. * Gebührenverordnung der GDK vom 6. Juli 2006, mit Änderung vom
@@ -129,7 +129,8 @@ geändert durch
 - Nachtrag vom 19. März 2013, in Kraft seit 19. März 2013 (OGS 2013,
 10),
 - Nachtrag vom 11. April 2014, in Kraft seit 11. April 2014 (OGS 2014, 15),
-- Nachtrag vom 29. Mai 2017, in Kraft seit 29. Mai 2017 (OGS 2017, 31)
+- Nachtrag vom 29. Mai 2017, in Kraft seit 29. Mai 2017 (OGS 2017, 31),
+- Nachtrag vom 25. Mai 2018, in Kraft seit 25. Mai 2018 (OGS 2018, 19)
 
 7)
 
@@ -168,6 +169,7 @@ Fundstelle
 29.05.2017
 29.05.2017
 29.05.2017
+25.05.2018
 
 11.12.2007
 01.08.2008
@@ -188,6 +190,7 @@ Fundstelle
 29.05.2017
 29.05.2017
 29.05.2017
+25.05.2018
 
 Erlass
 Art. 1 Abs. 1
@@ -208,6 +211,7 @@ Art. 2 Abs. 1, f.
 Art. 2 Abs. 1, e.
 Art. 2 Abs. 1, f.
 Art. 2 Abs. 1, g.
+Art. 2 Abs. 1, c.
 
 Erstfassung
 geändert
@@ -228,6 +232,7 @@ eingefügt
 geändert
 geändert
 eingefügt
+geändert
 
 OGS 2007, 92
 OGS 2008, 57
@@ -248,6 +253,7 @@ OGS 2014, 15
 OGS 2017, 31
 OGS 2017, 31
 OGS 2017, 31
+OGS 2018, 19
 
 4
 
@@ -277,6 +283,7 @@ Art. 2 Abs. 1
 Art. 2 Abs. 1
 Art. 2 Abs. 1, c.
 Art. 2 Abs. 1, c.
+Art. 2 Abs. 1, c.
 Art. 2 Abs. 1, d.
 Art. 2 Abs. 1, e.
 Art. 2 Abs. 1, e.
@@ -297,6 +304,7 @@ Art. 2 Abs. 1, g.
 13.12.2010
 31.01.2013
 19.03.2013
+25.05.2018
 19.03.2013
 19.03.2013
 29.05.2017
@@ -317,6 +325,7 @@ Art. 2 Abs. 1, g.
 16.12.2010
 24.01.2013
 19.03.2013
+25.05.2018
 19.03.2013
 19.03.2013
 29.05.2017
@@ -333,6 +342,7 @@ geändert
 geändert
 geändert
 totalrevidiert
+geändert
 geändert
 geändert
 geändert
@@ -357,6 +367,7 @@ OGS 2008, 115
 OGS 2010, 91
 OGS 2013, 5
 OGS 2013, 10
+OGS 2018, 19
 OGS 2013, 10
 OGS 2013, 10
 OGS 2017, 31
