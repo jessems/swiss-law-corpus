@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "410.411"
 title: "Reglement über die Anerkennung von Ausbildungsabschlüssen"
 lang: "de"
-version: "2017-05-29"
-source: "https://gdb.ow.ch/api/de/texts_of_law/410.411/versions/1235/show_as_json"
+version: "2018-05-25"
+source: "https://gdb.ow.ch/api/de/texts_of_law/410.411/versions/1295/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13356"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Reglement<br>über die Anerkennung von Ausbildungsabschlüssen \*
 
-vom 11.12.2007 (Stand 29.05.2017)
+vom 11.12.2007 (Stand 25.05.2018)
 
 Das Bildungs- und Kulturdepartement des Kantons Obwalden,
 
@@ -33,7 +33,7 @@ beschliesst:
 
 - a. Profil des Fachhochschulbereichs Gesundheit (FH-Gesundheit) vom 13. Mai 2004;
 - b. Bildungsverordnung Fachangestellte Gesundheit / Fachangestellter Gesundheit vom 6. Juni 2002;
-- c. \* Reglement der GDK für die interkantonale Prüfung von Osteopathinnen und Osteopathen in der Schweiz vom 23. November 2006, mit Änderungen vom 25. Oktober 2007, 6. November 2008 und 22. November 2012;
+- c. \* Reglement der GDK für die interkantonale Prüfung von Osteopathinnen und Osteopathen in der Schweiz vom 23. November 2006, mit Änderungen vom 25. Oktober 2007, 6. November 2008, 22. November 2012 und 25. Mai 2018;
 - d. \* Verordnung der GDK über die Anerkennung und Nachprüfung von ausländischen Berufsqualifikationen in Osteopathie vom 22. November 2012;
 - e. \* Gebührenverordnung der GDK vom 6. Juli 2006, mit Änderung vom 7. März 2013 und Änderung vom 2. Juni 2016[^3];
 - f. \* Reglements der GDK über die Gebühren für die interkantonale Prüfung der Osteopathinnen und Osteopathen vom 14. Februar 2008, mit Änderung vom 10. April 2014;
@@ -73,7 +73,8 @@ geändert durch
 - Nachtrag vom 31. Januar 2013, in Kraft rückwirkend seit 24. Januar 2013 (OGS 2013, 5),
 - Nachtrag vom 19. März 2013, in Kraft seit 19. März 2013 (OGS 2013, 10),
 - Nachtrag vom 11. April 2014, in Kraft seit 11. April 2014 (OGS 2014, 15),
-- Nachtrag vom 29. Mai 2017, in Kraft seit 29. Mai 2017 (OGS 2017, 31)
+- Nachtrag vom 29. Mai 2017, in Kraft seit 29. Mai 2017 (OGS 2017, 31),
+- Nachtrag vom 25. Mai 2018, in Kraft seit 25. Mai 2018 (OGS 2018, 19)
 
 OGS 2007, 92
 
@@ -100,6 +101,7 @@ OGS 2007, 92
 | 29.05.2017 | 29.05.2017 | Art. 2 Abs. 1, e. | geändert | OGS 2017, 31 |
 | 29.05.2017 | 29.05.2017 | Art. 2 Abs. 1, f. | geändert | OGS 2017, 31 |
 | 29.05.2017 | 29.05.2017 | Art. 2 Abs. 1, g. | eingefügt | OGS 2017, 31 |
+| 25.05.2018 | 25.05.2018 | Art. 2 Abs. 1, c. | geändert | OGS 2018, 19 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -118,6 +120,7 @@ OGS 2007, 92
 | Art. 2 Abs. 1 | 13.12.2010 | 16.12.2010 | geändert | OGS 2010, 91 |
 | Art. 2 Abs. 1, c. | 31.01.2013 | 24.01.2013 | geändert | OGS 2013, 5 |
 | Art. 2 Abs. 1, c. | 19.03.2013 | 19.03.2013 | geändert | OGS 2013, 10 |
+| Art. 2 Abs. 1, c. | 25.05.2018 | 25.05.2018 | geändert | OGS 2018, 19 |
 | Art. 2 Abs. 1, d. | 19.03.2013 | 19.03.2013 | geändert | OGS 2013, 10 |
 | Art. 2 Abs. 1, e. | 19.03.2013 | 19.03.2013 | eingefügt | OGS 2013, 10 |
 | Art. 2 Abs. 1, e. | 29.05.2017 | 29.05.2017 | geändert | OGS 2017, 31 |
