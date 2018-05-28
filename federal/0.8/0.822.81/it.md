@@ -4,22 +4,22 @@ sr: "0.822.81"
 eli: "https://fedlex.data.admin.ch/eli/cc/2013/530"
 title: "Convenzione sul lavoro marittimo, 2006 del 23 febbraio 2006 (con norme, codice e allegati)"
 lang: "it"
-version: "2017-01-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/530/20170118/it/pdf-a/fedlex-data-admin-ch-eli-cc-2013-530-20170118-it-pdf-a.pdf"
+version: "2018-05-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/530/20180529/it/pdf-a/fedlex-data-admin-ch-eli-cc-2013-530-20180529-it-pdf-a.pdf"
 format: "pdf"
 ---
 
-Traduzione1
+Traduzione
 
 0.822.81
 
 Convenzione sul lavoro marittimo, 2006
 Conclusa a Ginevra il 23 febbraio 2006
-Approvata dall’Assemblea federale il 1° ottobre 20102
+Approvata dall’Assemblea federale il 1° ottobre 20101
 Documento di ratifica svizzero depositato il 21 febbraio 2011
 Entrata in vigore per la Svizzera il 20 agosto 2013
 
-(Stato 18 gennaio 2017)
+(Stato 29 maggio 2018)
 
 La Conferenza Generale dell’Organizzazione Internazionale del Lavoro (OIL),
 convocata a Ginevra dal Consiglio di Amministrazione dell’Ufficio Internazionale
@@ -29,63 +29,62 @@ Internazionali vigenti sul lavoro marittimo, come anche i principi fondamentali
 enunciati in altre Convenzioni internazionali sul lavoro, in particolare:
 –
 
-la Convenzione sul Lavoro Forzato3, del 1930 (n. 29),
+la Convenzione sul Lavoro Forzato2, del 1930 (n. 29),
 
 –
 
-la Convenzione sulla Libertà Sindacale e sulla Tutela del Diritto Sindacale4,
+la Convenzione sulla Libertà Sindacale e sulla Tutela del Diritto Sindacale3,
 del 1948 (n. 87),
 
 –
 
-la Convenzione sul Diritto di Organizzazione e di Contrattazione Collettiva5,
+la Convenzione sul Diritto di Organizzazione e di Contrattazione Collettiva4,
 del 1949 (n. 98),
 
 –
 
-la Convenzione sull’Uguaglianza di Remunerazione6, del 1951 (n. 100),
+la Convenzione sull’Uguaglianza di Remunerazione5, del 1951 (n. 100),
 
 –
 
-la Convenzione sull’Abolizione del Lavoro Forzato7, del 1957 (n. 105),
+la Convenzione sull’Abolizione del Lavoro Forzato6, del 1957 (n. 105),
 
 –
 
-la Convenzione sulla Discriminazione (nell’Impiego e sul Lavoro)8, del
+la Convenzione sulla Discriminazione (nell’Impiego e sul Lavoro)7, del
 1958 (n. 111),
 
 –
 
-la Convenzione sull’Età Minima9, del 1973 (n. 138),
+la Convenzione sull’Età Minima8, del 1973 (n. 138),
 
 –
 
-la Convenzione sulle Peggiori Forme di Lavoro Minorile10, del 1999
-(n. 182);
+la Convenzione sulle Peggiori Forme di Lavoro Minorile9, del 1999 (n. 182);
 
 tenendo presente il mandato fondamentale dell’OIL, che è quello di promuovere
 dignitose condizioni di lavoro;
+ricordando la Dichiarazione dell’OIL relativa ai Principi ed ai Diritti Fondamentali
+nel Lavoro del 1998;
 
 RU 2013 2511; FF 2009 7831
 1
-Dal testo originale francese.
-2
 RU 2013 2507
-3
+2
 RS 0.822.713.9
-4
+3
 RS 0.822.719.7
-5
+4
 RS 0.822.719.9
-6
+5
 RS 0.822.720.0
-7
+6
 RS 0.822.720.5
-8
+7
 RS 0.822.721.1
-9
+8
 RS 0.822.723.8
-10
+9
 RS 0.822.728.2
 
 1
@@ -94,15 +93,13 @@ RS 0.822.728.2
 
 Tutela dei lavoratori
 
-ricordando la Dichiarazione dell’OIL relativa ai Principi ed ai Diritti Fondamentali
-nel Lavoro del 1998;
 tenendo presente inoltre che i marittimi sono protetti delle disposizioni di altri strumenti dell’OIL e che hanno altri diritti riconosciuti come diritti e libertà fondamentali riconosciuti a tutte le persone;
 considerando che le attività del settore marino si svolgono in tutto il mondo e che i
 marittimi devono quindi beneficiare di una protezione particolare;
-tenendo presente inoltre le norme internazionali sulla sicurezza delle navi, la sicurezza delle persone e la qualità della gestione delle navi contenute nella Convenzione Internazionale per la Sicurezza della Vita Umana in Mare11 del 1974, come
-emendata, la Convenzione sui Regolamenti Internazionali per Prevenire le Collisioni12 del 1972, come emendata, e come pure le prescrizioni relativi alla formazione e le competenze richieste ai marittimi contenuti nella Convenzione Internazionale sulle Norme di Addestramento, Attestazione e Guardia per i Marittimi13 del
+tenendo presente inoltre le norme internazionali sulla sicurezza delle navi, la sicurezza delle persone e la qualità della gestione delle navi contenute nella Convenzione Internazionale per la Sicurezza della Vita Umana in Mare10 del 1974, come
+emendata, la Convenzione sui Regolamenti Internazionali per Prevenire le Collisioni11 del 1972, come emendata, e come pure le prescrizioni relativi alla formazione e le competenze richieste ai marittimi contenuti nella Convenzione Internazionale sulle Norme di Addestramento, Attestazione e Guardia per i Marittimi12 del
 1978, come emendata;
-ricordando che la Convenzione delle Nazioni Unite sul Diritto del Mare14 del 1982,
+ricordando che la Convenzione delle Nazioni Unite sul Diritto del Mare13 del 1982,
 stabilisce un quadro giuridico che disciplina tutte le attività sui mari e sugli oceani,
 che è di strategica importanza come base per l’azione e la cooperazione nazionale,
 regionale e mondiale nel settore marittimo, e che la sua integrità dev’essere preservata;
@@ -111,7 +108,7 @@ Legge del Mare che stabilisce i doveri e gli obblighi dello Stato di bandiera co
 riguardo, tra le altre cose, alle condizioni di lavoro, all’equipaggiamento e alle
 questioni sociali sulle navi che battono la sua bandiera;
 richiamando il paragrafo 8 dell’articolo 19 della Costituzione dell’Organizzazione
-Internazionale del Lavoro15 (Costituzione dell’OIL) che stabilisce che in nessun
+Internazionale del Lavoro14 (Costituzione dell’OIL) che stabilisce che in nessun
 caso si debba ritenere che l’adozione di una Convenzione o Raccomandazione da
 parte della Conferenza o la Ratifica di una Convenzione da parte di qualsiasi Stato
 Membro indebolisca qualsiasi legge, sentenza, consuetudine o accordo che assicuri
@@ -124,11 +121,13 @@ applicata e rispettata in maniera effettiva;
 dopo aver deciso di adottare certe proposte per l’elaborazione di tale strumento, che
 è l’unico punto all’ordine del giorno della sessione;
 avendo determinato che queste proposte dovranno prendere la forma di una Convenzione Internazionale,
+adotta questo ventitreesimo giorno di febbraio dell’anno duemilasei la seguente
+convenzione, che sarà denominata Convenzione sul lavoro marittimo, 2006.
+10
 11
 12
 13
 14
-15
 
 2
 
@@ -142,9 +141,6 @@ Lavoro marittimo. Conv. 2006
 
 0.822.81
 
-adotta questo ventitreesimo giorno di febbraio dell’anno duemilasei la seguente
-convenzione, che sarà denominata Convenzione sul lavoro marittimo, 2006.
-
 Obblighi generali
 Art. I
 1. Ogni Stato Membro che ratifica la presente Convenzione s’impegna a dare piena
@@ -157,7 +153,7 @@ Definizioni e campo d’applicazione
 Art. II
 1. Ai fini della presente Convenzione, e ove non altrimenti previsto in una disposizione particolare, l’espressione:
 
-16
+15
 
 a)
 
@@ -173,7 +169,7 @@ prevista nel Regolamento 5.1.3
 c)
 
 tonnellaggio lordo designa il tonnellaggio lordo di una nave misurato conformemente alle disposizioni pertinenti dell’Allegato 1 alla Convenzione
-Internazionale sulla Misurazione del Tonnellaggio delle Navi16 del 1969 o di
+Internazionale sulla Misurazione del Tonnellaggio delle Navi15 del 1969 o di
 ogni altra Convenzione che l’abbia sostituita. Per le navi oggetto delle
 disposizioni transitorie di misurazione del tonnellaggio adottate dall’Organizzazione Marittima Internazionale (IMO), il tonnellaggio lordo è quello
 indicato alla voce OSSERVAZIONI del Certificato Internazionale di Taratura delle Navi del 1969;
@@ -193,14 +189,6 @@ marittimi o marittimo designa ogni persona che sia impiegata o ingaggiata o
 lavori a qualsiasi titolo a bordo di una nave alla quale si applichi questa
 Convenzione;
 
-RS 0.747.305.412
-
-3
-
-0.822.81
-
-Tutela dei lavoratori
-
 g)
 
 contratto di arruolamento dei marittimi si riferisce sia al contratto di arruolamento del marittimo che al ruolo di equipaggio;
@@ -209,9 +197,17 @@ h)
 
 servizi di reclutamento e collocamento dei marittimi designa ogni persona,
 società, istituzione, agenzia od altra organizzazione del settore pubblico o
+
+RS 0.747.305.412
+
+3
+
+0.822.81
+
+Tutela dei lavoratori
+
 del settore privato, che si occupa del reclutamento dei marittimi per conto
 degli armatori o del loro collocamento presso gli armatori;
-
 i)
 
 nave designa ogni imbarcazione che non navighi esclusivamente nelle acque
@@ -251,15 +247,14 @@ inferiore a 200 che non effettuano viaggi internazionali.
 7. Ogni decisione presa da uno Stato Membro in virtù dei paragrafi 3, 5 o 6
 dev’essere comunicata al Direttore Generale dell’Ufficio Internazionale del Lavoro,
 che ne informerà gli Stati Membri dell’OIL.
+8. Salvo disposizione contraria espressa, ogni riferimento alla «Convenzione»
+riguarda anche i Regolamenti e il Codice.
 
 4
 
 Lavoro marittimo. Conv. 2006
 
 0.822.81
-
-8. Salvo disposizione contraria espressa, ogni riferimento alla «Convenzione»
-riguarda anche i Regolamenti e il Codice.
 
 Diritti e principi fondamentali
 Art. III
@@ -301,17 +296,16 @@ Responsabilità di applicare e di fare rispettare le disposizioni
 Art. V
 1. Ogni Stato Membro deve applicare e fare rispettare la legislazione o le altre
 misure che abbia adottato al fine di adempiere agli obblighi contrattuali ai fini della
-
+presente Convenzione per quanto riguarda le navi ed i marittimi sotto la sua giurisdizione.
+2. Ogni Stato Membro deve esercitare efficacemente la sua giurisdizione ed il suo
+controllo sulle navi battenti la sua bandiera dotandosi di un sistema atto a garantire il
+rispetto delle prescrizioni della presente Convenzione, in particolare con regolari
 5
 
 0.822.81
 
 Tutela dei lavoratori
 
-presente Convenzione per quanto riguarda le navi ed i marittimi sotto la sua giurisdizione.
-2. Ogni Stato Membro deve esercitare efficacemente la sua giurisdizione ed il suo
-controllo sulle navi battenti la sua bandiera dotandosi di un sistema atto a garantire il
-rispetto delle prescrizioni della presente Convenzione, in particolare con regolari
 ispezioni, rapporti, delle misure di seguito ed il ricorso a procedimenti giudiziali,
 conformemente alla legislazione applicabile.
 3. Ogni Stato Membro deve vigilare che le navi battenti la sua bandiera siano in
@@ -346,20 +340,20 @@ della presente Convenzione, applicare le prescrizioni per mezzo di disposizioni
 legislative, regolamentari o di altro tipo che siano sostanzialmente equivalenti alle
 disposizioni della parte A.
 4. Ai soli fini delle disposizioni del paragrafo 3 del presente articolo, una legge,
-regolamento, contratto collettivo o qualsiasi altra misura di applicazione sarà consi6
-
-Lavoro marittimo. Conv. 2006
-
-0.822.81
-
-derata sostanzialmente equivalente nel contesto della presente Convenzione se lo
+regolamento, contratto collettivo o qualsiasi altra misura di applicazione sarà considerata sostanzialmente equivalente nel contesto della presente Convenzione se lo
 Stato Membro verifica che:
 a)
+
+6
 
 favorisce la piena realizzazione dell’oggetto e dello scopo generale della
 disposizione o delle disposizioni concernenti la Parte A del Codice; e
 
+Lavoro marittimo. Conv. 2006
+
 b)
+
+0.822.81
 
 dà attuazione alla disposizione o alle disposizioni concernenti la parte A del
 Codice.
@@ -389,24 +383,24 @@ dopo la decorrenza di un periodo di dieci anni a partire dalla data della messa 
 vigore iniziale della Convenzione, mediante un atto comunicato al Direttore Generale dell’Ufficio Internazionale del Lavoro ai fini della registrazione. Le denuncia
 diventerà effettiva soltanto un anno dopo che essere stata registrata.
 2. Ogni Stato Membro che, nell’anno successivo al periodo di dieci anni menzionato al paragrafo 1 del presente articolo, non eserciti il diritto di denuncia previsto,
+sarà vincolato per un nuovo periodo di dieci anni e, successivamente, potrà denunciare la presente Convenzione alla scadenza di ogni nuovo periodo di dieci anni alle
+condizioni di cui al presente articolo.
+
 7
 
 0.822.81
 
 Tutela dei lavoratori
 
-sarà vincolato per un nuovo periodo di dieci anni e, successivamente, potrà denunciare la presente Convenzione alla scadenza di ogni nuovo periodo di dieci anni alle
-condizioni di cui al presente articolo.
-
 Effetti dell’entrata in vigore
 Art. X
 La presente Convenzione revisiona le seguenti Convenzioni:
 Convenzione (Marittima) sull’Età Minima del 1920 (n. 7)
-Convenzione sull’Indennità da Disoccupazione (Naufragio)17 del 1920 (n. 8)
+Convenzione sull’Indennità da Disoccupazione (Naufragio)16 del 1920 (n. 8)
 Convenzione sul Collocamento dei Marittimi del 1920 (n. 9)
-Convenzione (Marittima) sull’Esame Medico dei Giovani18 del 1921 (n. 16)
+Convenzione (Marittima) sull’Esame Medico dei Giovani17 del 1921 (n. 16)
 Convenzione sul Contratto di Arruolamento dei Marittimi del 1926 (n. 22)
-Convenzione sul Rimpatrio dei Marittimi19 del 1926 (n. 23)
+Convenzione sul Rimpatrio dei Marittimi18 del 1926 (n. 23)
 Convenzione sui Certificati di Competenza degli Ufficiali del 1936 (n. 53)
 Convenzione (Marittima) sulle Ferie Retribuite del 1936 (n. 54)
 Convenzione sulla Responsabilità degli Armatori (in caso di Malattia o Infortunio
@@ -425,10 +419,14 @@ Convenzione sugli Alloggi degli Equipaggi del 1946 (n. 75)
 Convenzione (Marittima) sui Salari, Ore di Lavoro e sul Personale del 1946 (n. 76)
 Convenzione sulle Ferie Retribuite (dei Marittimi) (Revisionata) del 1949 (n. 91)
 Convenzione sugli Alloggi degli Equipaggi (Revisionata) del 1949 (n. 92)
+Convenzione (Marittima) sui Salari, Ore di Lavoro e sul Personale (Revisionata) del
+1949 (n. 93)
+Convenzione (Marittima) sui Salari, Ore di Lavoro e sul Personale (Revisionata) del
+1958 (n. 109)
 
+16
 17
 18
-19
 
 8
 
@@ -440,10 +438,6 @@ Lavoro marittimo. Conv. 2006
 
 0.822.81
 
-Convenzione (Marittima) sui Salari, Ore di Lavoro e sul Personale (Revisionata) del
-1949 (n. 93)
-Convenzione (Marittima) sui Salari, Ore di Lavoro e sul Personale (Revisionata) del
-1958 (n. 109)
 Convenzione sugli Alloggi degli Equipaggi (Disposizioni Supplementari) del 1970
 (n. 133)
 Convenzione sulla Prevenzione degli Infortuni (dei Marittimi) del 1970 (n. 134)
@@ -452,7 +446,7 @@ Convenzione sulle Ferie Annuali Retribuite dei Marittimi del 1976 (n. 146)
 Convenzione sulle Navi Mercantili (Norme Minime) del 1976 (n. 147)
 Convenzione sul Protocollo del 1996 per le Navi Mercantili (Norme Minime) del
 1976 (n. 147)
-Convenzione sul Benessere dei Marittimi20 del 1987 (n. 163)
+Convenzione sul Benessere dei Marittimi19 del 1987 (n. 163)
 Convenzione sulla Protezione della Salute e sull’Assistenza Medica (dei Marittimi)
 del 1987 (n. 164)
 Convenzione sulla Sicurezza Sociale (dei Marittimi) (Revisionata) del 1987 (n. 165)
@@ -472,9 +466,12 @@ adempiute, il Direttore Generale segnalerà all’attenzione degli Stati Membri
 dell’OIL sulla data in cui la Convenzione entrerà in vigore.
 Art. XII
 Il Direttore Generale dell’Ufficio Internazionale del Lavoro comunicherà al Segretario Generale dell’Organizzazione delle Nazioni Unite, ai fini della registrazione in
-conformità all’articolo 102 della Carta delle Nazioni Unite21, i dettagli completi su
+conformità all’articolo 102 della Carta delle Nazioni Unite20, i dettagli completi su
+tutte le ratifiche, delle accettazioni e delle denunce registrate in virtù della presente
+Convenzione.
+
+19
 20
-21
 
 [RU 1990 1572]
 RS 0.120
@@ -484,9 +481,6 @@ RS 0.120
 0.822.81
 
 Tutela dei lavoratori
-
-tutte le ratifiche, delle accettazioni e delle denunce registrate in virtù della presente
-Convenzione.
 
 Commissione speciale tripartita
 Art. XIII
@@ -518,16 +512,16 @@ prima della loro adozione.
 Membri dell’OIL per la ratifica conformemente all’articolo 19 della Costituzione.
 4. Un emendamento deve ritenersi accettato alla data in cui siano stati registrati gli
 strumenti di ratifica di questo emendamento o, secondo il caso, gli strumenti di
+ratifica della Convenzione emendata di almeno 30 Stati Membri rappresentanti in
+totale almeno il 33 per cento del tonnellaggio lordo della flotta mercantile mondiale.
+5. Un emendamento adottato nel quadro dell’articolo 19 della Costituzione deve
+avere forza obbligatoria solamente nei confronti di quegli Stati Membri dell’OIL le
 10
 
 Lavoro marittimo. Conv. 2006
 
 0.822.81
 
-ratifica della Convenzione emendata di almeno 30 Stati Membri rappresentanti in
-totale almeno il 33 per cento del tonnellaggio lordo della flotta mercantile mondiale.
-5. Un emendamento adottato nel quadro dell’articolo 19 della Costituzione deve
-avere forza obbligatoria solamente nei confronti di quegli Stati Membri dell’OIL le
 cui ratifiche sono state registrate dal Direttore Generale dell’Ufficio Internazionale
 del Lavoro.
 6. Per gli Stati Membri di cui al paragrafo 2 del presente articolo, un emendamento
@@ -559,17 +553,16 @@ Internazionale del Lavoro dal Governo di uno Stato Membro dell’OIL, dal gruppo
 dei rappresentanti degli armatori oppure dal gruppo dei rappresentanti dei marittimi
 nominati nella Commissione di cui all’articolo XIII. Un emendamento proposto da
 un Governo deve essere stato proposto o sostenuto da almeno cinque Governi di
-
+Stati Membri che abbiano ratificato la Convenzione oppure dal gruppo dei rappresentanti degli armatori o dei marittimi già citati.
+3. Dopo aver verificato che la proposta di emendamento corrisponda alle condizioni
+stabilite al paragrafo 2 del presente articolo, il Direttore Generale deve comunicarla
+senza ritardo, con da ogni osservazione o suggerimento ritenuti opportuni,
 11
 
 0.822.81
 
 Tutela dei lavoratori
 
-Stati Membri che abbiano ratificato la Convenzione oppure dal gruppo dei rappresentanti degli armatori o dei marittimi già citati.
-3. Dopo aver verificato che la proposta di emendamento corrisponda alle condizioni
-stabilite al paragrafo 2 del presente articolo, il Direttore Generale deve comunicarla
-senza ritardo, con da ogni osservazione o suggerimento ritenuti opportuni,
 all’insieme degli Stati Membri dell’OIL, invitandoli a fare conoscere le loro osservazioni o suggerimenti concernenti questa proposta entro un periodo di sei mesi
 oppure entro il periodo, compreso tra tre e nove mesi, fissato dal Consiglio di
 Amministrazione.
@@ -614,18 +607,17 @@ accettato a meno che, prima della scadenza del termine prescritto, più del 40 p
 cento degli Stati Membri che abbiano ratificato la Convenzione e che rappresentino
 almeno del per cento del tonnellaggio lordo delle navi esprimano formalmente il
 loro disaccordo presso Direttore Generale.
-
+8. Un emendamento che si considera essere stato accettato deve entrare in vigore sei
+mesi dopo la fine del termine fissato per tutti gli Stati Membri che abbiano già
+ratificato la Convenzione, eccetto quelli che hanno formalmente espresso il loro
+disaccordo in conformità alle disposizioni del paragrafo 7 del presente articolo e che
+non abbiano revocato tale disaccordo conformemente alle disposizioni del paragrafo 11. Tuttavia:
 12
 
 Lavoro marittimo. Conv. 2006
 
 0.822.81
 
-8. Un emendamento che si considera essere stato accettato deve entrare in vigore sei
-mesi dopo la fine del termine fissato per tutti gli Stati Membri che abbiano già
-ratificato la Convenzione, eccetto quelli che hanno formalmente espresso il loro
-disaccordo in conformità alle disposizioni del paragrafo 7 del presente articolo e che
-non abbiano revocato tale disaccordo conformemente alle disposizioni del paragrafo 11. Tuttavia:
 a)
 
 prima della fine del periodo fissato, ogni Stato Membro che abbia già ratificato la Convenzione potrà informare il Direttore Generale che sarà vincolato
@@ -666,14 +658,14 @@ b)
 
 uno Stato Membro che abbia accettato l’emendamento deve estendere il
 beneficio della Convenzione per quanto riguarda i certificati di lavoro marittimo rilasciati alle navi battenti la bandiera di un altro Stato Membro che
+abbia informato, ai sensi del paragrafo 8 b) del presente articolo, che non
+applicherà l’emendamento per un periodo determinato in conformità al paragrafo 10 del presente articolo.
+
 13
 
 0.822.81
 
 Tutela dei lavoratori
-
-abbia informato, ai sensi del paragrafo 8 b) del presente articolo, che non
-applicherà l’emendamento per un periodo determinato in conformità al paragrafo 10 del presente articolo.
 
 Lingue ufficiali
 Art. XVI
@@ -867,7 +859,7 @@ salute dei marittimi, in relazione ai compiti che essi devono svolgere, l’auto
 competente, previa consultazione con le organizzazioni degli armatori e dei marittimi interessate, e tenendo nella debita considerazione le linee guida internazionali
 applicabili di cui alla parte B del presente Codice, deve determinare la natura
 dell’esame medico e del certificato corrispondente.
-3. La presente Norma non pregiudica l’applicazione della Convenzione Internazionale sulle Norme di Formazione, Abilitazione e Tenuta della Guardia dei Marittimi22
+3. La presente Norma non pregiudica l’applicazione della Convenzione Internazionale sulle Norme di Formazione, Abilitazione e Tenuta della Guardia dei Marittimi21
 («STCW») del 1978, come emendata. Un certificato medico rilasciato in conformità
 alle prescrizioni della STCW deve essere accettato dall’autorità competente, ai fini
 del Regolamento 1.2. Un certificato medico conforme in sostanza a tali prescrizioni
@@ -882,7 +874,7 @@ una limitazione alla loro capacità lavorativa, in particolare con riguardo alla
 al settore lavorativo o alla zona commerciale, dev’essere data l’opportunità di essere
 sottoposti ad un nuovo esame da parte di un altro medico oppure di un perito sanitario indipendente.
 
-22
+21
 
 18
 
@@ -1721,7 +1713,7 @@ somme dovute in ragione del loro impiego non siano garantiti conformemente alle 
 
 Tutela dei lavoratori
 
-Marittimi del 1993, tali diritti dovrebbero essere tutelati secondo la Convenzione dell’OIL sulla Salvaguardia dei Diritti dei Lavoratori in caso di Insolvenza del Datore di lavoro23 del 1992 (n. 173).
+Marittimi del 1993, tali diritti dovrebbero essere tutelati secondo la Convenzione dell’OIL sulla Salvaguardia dei Diritti dei Lavoratori in caso di Insolvenza del Datore di lavoro22 del 1992 (n. 173).
 5. Ogni Stato Membro, previa consultazione con le organizzazioni rappresentative
 degli armatori e dei marittimi, dovrebbe instaurare procedure per indagare sui
 reclami relativi ad ogni questione contenuta dalla presente Linea guida.
@@ -1772,7 +1764,7 @@ dell’importo così stabilita agli Stati Membri dell’OIL.
 accordi sottoscritti fra gli armatori o le loro organizzazioni, e le organizzazioni dei
 marittimi in merito alla disciplina relativa ai termini ed alle condizioni minime di
 arruolamento, purché tali termini e condizioni siano approvati dall’autorità competente.
-23
+22
 
 32
 
@@ -2080,7 +2072,7 @@ circostanze ed alle condizioni specificate nel Codice.
 2. Ogni Stato Membro deve esigere che navi battenti la sua bandiera forniscano una
 garanzia finanziaria per garantire che i marittimi siano debitamente rimpatriati,
 conformemente al Codice.
-Norma A2.5.124
+Norma A2.5.123
 
 Rimpatrio
 
@@ -2125,7 +2117,7 @@ conformità con le leggi o con i regolamenti o con altri provvedimenti o accordi
 contrattazione collettiva applicabili, essere in grave inadempienza in merito agli
 obblighi che riguardano il suo impiego.
 
-24
+23
 
 38
 
@@ -2158,7 +2150,7 @@ le spese di rimpatrio non devono in alcun caso essere a carico dei marittimi,
 tranne per quanto previsto dal paragrafo 3 della presente Norma.
 
 6. Tenendo conto degli strumenti internazionali applicabili, inclusa la Convenzione
-Internazionale sul Sequestro di Navi25 del 1999, uno Stato Membro che abbia pagato
+Internazionale sul Sequestro di Navi24 del 1999, uno Stato Membro che abbia pagato
 il costo del rimpatrio conformemente alle disposizioni di questo Codice può sequestrare, o richiedere il sequestro, delle navi dell’armatore interessato, fino a che il
 rimborso sia stato effettuato in conformità con il paragrafo 5 della presente Norma.
 7. Ogni Stato Membro deve agevolare il rimpatrio dei marittimi in servizio sulle
@@ -2169,7 +2161,7 @@ rimpatrio in ragione delle condizioni finanziarie di un armatore oppure a causa
 dell’incapacità o della riluttanza dell’armatore a sostituire l’interessato.
 9. Ogni Stato Membro deve esigere che le navi battenti la sua bandiera pubblichino
 e mettano a disposizione dei marittimi una copia delle disposizioni nazionali applicabili al rimpatrio, redatta in una lingua appropriata.
-Norma A2.5.226
+Norma A2.5.225
 
 Garanzia finanziaria
 
@@ -2178,8 +2170,8 @@ Garanzia finanziaria
 violazione delle prescrizioni della presente Convenzione o dei termini del contratto
 di arruolamento del marittimo, l’armatore:
 
+24
 25
-26
 
 a)
 
@@ -2425,13 +2417,13 @@ dello Stato della nazionalità o di residenza del giovane marittimo. Comunicazio
 siffatto rimpatrio, con i relativi motivi, dovrebbe essere data all’autorità che ha
 rilasciato le certificazioni che abilitano i giovani marittimi interessati ad assumere
 l’impiego sulla nave alturiera.
-Linea guida B2.5.327
+Linea guida B2.5.326
 
 Garanzia finanziaria
 
 1. In applicazione del paragrafo 8 della Norma A2.5.2, il tempo eventualmente
 necessario per controllare la validità di taluni aspetti della richiesta del marittimo o
-27
+26
 
 Introdotta dal n. I B dagli emendamenti adottati dalla Commissione speciale tripartita
 l’11 apr. 2014, in vigore dal 18 gen. 2017 (RU 2017 3663).
@@ -2718,7 +2710,7 @@ l’infermeria.
 sua bandiera soddisfino le norme minime, per quanto riguarda l’alloggio e le strutture ricreative a bordo, che sono enunciate ai paragrafi 6 a 17 della presente Norma.
 6. Con riguardo alle prescrizioni generali relative agli alloggi:
 
-28
+27
 
 48
 
@@ -2740,7 +2732,7 @@ l’alloggio deve essere adeguatamente isolato;
 c)
 
 nelle navi diverse da quelle passeggeri, così come stabilito nel Regolamento 2e) e f) della Convenzione Internazionale per la Salvaguardia della
-Vita in Mare28 del 1974, come emendata (Convenzione «SOLAS»), le
+Vita in Mare27 del 1974, come emendata (Convenzione «SOLAS»), le
 cabine devono essere situate al di sopra della linea di carico, al centro della
 nave oppure a poppa, eccetto in casi eccezionali, quando la dimensione, il
 tipo della nave o il servizio cui è destinata rendano ogni altra collocazione
@@ -3933,7 +3925,7 @@ dell’armatore per far fronte alle conseguenze finanziarie delle malattie, degl
 arruolamento di marittimi o derivanti dal loro impiego nel corso di tale contratto.
 2. Il presente Regolamento non pregiudica ogni altra azione giudiziaria di cui un
 marittimo possa disporre.
-Norma A4.2.129
+Norma A4.2.128
 
 Responsabilità degli armatori
 
@@ -3942,7 +3934,7 @@ armatori delle navi battenti la sua bandiera siano responsabili della tutela del
 e dell’assistenza medica di tutti i marittimi che lavorano a bordo di queste navi,
 conformemente alle seguenti norme minime:
 
-29
+28
 
 68
 
@@ -4056,28 +4048,28 @@ evento;
 e)
 
 la richiesta di indennizzo contrattuale può essere presentata direttamente dal
-marittimo in questione da un suo parente prossimo o da un suo rappresentante o da un beneficiario designati.30
+marittimo in questione da un suo parente prossimo o da un suo rappresentante o da un beneficiario designati.29
 
 9. La legislazione nazionale deve garantire che i marittimi siano informati preventivamente nel caso in cui la garanzia finanziaria dell’armatore debba essere annullata
-o rescissa.31
+o rescissa.30
 10. La legislazione nazionale deve garantire che l’autorità competente dello Stato di
 bandiera sia informata dal fornitore della garanzia finanziaria qualora la garanzia
-finanziaria dell’armatore sia annullata o rescissa.32
+finanziaria dell’armatore sia annullata o rescissa.31
 11. Ogni Stato Membro deve disporre che a bordo delle navi che battono la sua
 bandiera sia conservato un certificato o altra prova documentale di garanzia finanziaria rilasciati dal fornitore della garanzia finanziaria. Una copia deve essere collocata a bordo, in un luogo ben visibile, a disposizione dei marittimi. Qualora la copertura sia fornita da più di un fornitore di garanzia finanziaria, deve essere conservato
-a bordo il documento fornito da ciascun fornitore.33
+a bordo il documento fornito da ciascun fornitore.32
 12. La garanzia finanziaria non cessa prima del termine del periodo di validità della
 stessa a meno che il fornitore della garanzia finanziaria ne abbia dato notifica, con
-un preavviso di almeno 30 giorni, all’autorità competente dello Stato di bandiera.34
+un preavviso di almeno 30 giorni, all’autorità competente dello Stato di bandiera.33
 13. La garanzia finanziaria deve prevedere il pagamento di tutte le rivendicazioni
-contrattuali da essa coperte che si presentino durante il periodo di validità del documento.35
+contrattuali da essa coperte che si presentino durante il periodo di validità del documento.34
 
+29
 30
 31
 32
 33
 34
-35
 
 70
 
@@ -4100,8 +4092,8 @@ Lavoro marittimo. Conv. 2006
 
 14. Il certificato o altra prova documentale di garanzia finanziaria deve contenere le
 informazioni prescritte nell’Allegato A4-I. Il documento deve essere redatto in
-inglese o accompagnato da una traduzione in lingua inglese.36
-Norma A4.2.237
+inglese o accompagnato da una traduzione in lingua inglese.35
+Norma A4.2.236
 
 Trattamento delle rivendicazioni contrattuali
 
@@ -4117,12 +4109,12 @@ previa consultazione delle organizzazioni degli armatori e dei marittimi interes
 3. La legislazione nazionale deve garantire che siano in atto misure efficaci per
 ricevere, gestire e risolvere con imparzialità le richieste di indennizzo per rivendicazioni contrattuali di cui alla Norma A4.2.1 paragrafo 8 mediante procedure rapide ed
 eque.
-Linea guida B4.2.138
+Linea guida B4.2.137
 
 Responsabilità degli armatori
 
 1. Il pagamento di tutto l’ammontare del salario previsto al paragrafo 3 a) della
-Norma A4.2.139 può escludere le indennità.
+Norma A4.2.138 può escludere le indennità.
 2. Le leggi o i regolamenti nazionali possono inoltre prevedere che un armatore
 cessi di essere tenuto a provvedere alle spese di un marittimo malato o infortunato
 dal momento in cui quest’ultimo possa avere diritto a indennità sanitarie in virtù di
@@ -4132,7 +4124,7 @@ sull’infortunio oppure ad indennità per gli infortuni sul lavoro.
 pagate dall’armatore debbano essere rimborsate da un ente assicurativo, nei casi in
 cui la legislazione relativa all’assicurazione sociale o all’indennità dei lavoratori
 prevedano una prestazione per le spese delle esequie.
-Linea guida B4.2.240
+Linea guida B4.2.239
 
 Trattamento delle rivendicazioni contrattuali
 
@@ -4140,11 +4132,11 @@ Trattamento delle rivendicazioni contrattuali
 rivendicazione contrattuale possano utilizzare i moduli di ricevuta e di liberatoria di
 cui all’Allegato B4-I.
 
+35
 36
 37
 38
 39
-40
 
 Introdotto dal n. II A dagli emendamenti adottati dalla Commissione speciale tripartita
 l’11 apr. 2014, in vigore dal 18 gen. 2017 (RU 2017 3663).
@@ -4479,13 +4471,13 @@ norme concernenti l’obbligo per i marittimi di usare tali dispositivi e di oss
 misure previste per la prevenzione degli incidenti e la tutela della salute che li
 riguardano.
 2. Si dovrebbe, altresì, tenere conto degli articoli 7 e 11 della Convenzione sulla
-Guardia delle Macchine41 del 1963 (n. 119), e delle corrispondenti norme della
+Guardia delle Macchine40 del 1963 (n. 119), e delle corrispondenti norme della
 Raccomandazione sulla Guardia alle Macchine del 1963 (n. 118) che dispongono
 l’obbligo per il datore di lavoro di garantire che il macchinario in funzione sia
 fornito di dispositivi di protezione e che sia proibito il suo uso senza tali adeguati
 dispositivi, mentre sussiste un obbligo del lavoratore di non utilizzare il macchinario
 
-41
+40
 
 76
 
@@ -6360,14 +6352,14 @@ Lavoro marittimo. Conv. 2006
 
 0.822.81
 
-Allegato A2-I42
+Allegato A2-I41
 
 Prove di garanzia finanziaria a norma del Regolamento 2.5
 paragrafo 2
 Il certificato o altra prova documentale di cui alla Norma A2.5.2 paragrafo 7 deve
 contenere le seguenti informazioni:
 
-42
+41
 
 a)
 
@@ -6415,7 +6407,7 @@ l’11 apr. 2014, in vigore dal 18 gen. 2017 (RU 2017 3663).
 
 Tutela dei lavoratori
 
-Allegato A4-I43
+Allegato A4-I42
 
 Prove di garanzia finanziaria a norma del Regolamento 4.2
 Il certificato o altra prova documentale di garanzia finanziaria prescritti dalla Norma
@@ -6458,7 +6450,7 @@ i)
 un attestato del fornitore della garanzia finanziaria che certifichi che la
 garanzia finanziaria è conforme alle prescrizioni della Norma A4.2.1.
 
-43
+42
 
 110
 
@@ -6468,7 +6460,7 @@ l’11 apr. 2014, in vigore dal 18 gen. 2017 (RU 2017 3663).
 Lavoro marittimo. Conv. 2006
 
 0.822.81
-Allegato B4-I44
+Allegato B4-I43
 
 Moduli di ricevuta e di liberatoria di cui alla Linea guida B4.2.2
 Nave (nome, porto di immatricolazione e numero IMO) .............................................
@@ -6492,7 +6484,7 @@ Fornitore della garanzia finanziaria ...........................................
 Firma ..............................................................................................................................
 * ...................................................................................... Cancellare la dicitura inutile.
 
-44
+43
 
 Introdotto dal n. II C dagli emendamenti adottati dalla Commissione speciale tripartita
 l’11 apr. 2014, in vigore dal 18 gen. 2017 (RU 2017 3663).
@@ -6503,7 +6495,7 @@ l’11 apr. 2014, in vigore dal 18 gen. 2017 (RU 2017 3663).
 
 Tutela dei lavoratori
 
-Allegato A5-145
+Allegato A5-144
 Le condizioni di lavoro e di vita dei marittimi che devono essere esaminate ed
 approvate dallo Stato di bandiera prima del rilascio di attestati di una nave conformemente alla Norma A5.1.3, paragrafo 1, sono:
 Età minima
@@ -6523,7 +6515,7 @@ Pagamento dei salari
 Garanzia finanziaria per il rimpatrio
 Garanzia finanziaria relativa alla responsabilità dell’armatore
 
-45
+44
 
 112
 
@@ -6534,7 +6526,7 @@ l’11 apr. 2014, in vigore dal 18 gen. 2017 (RU 2017 3663).
 
 Lavoro marittimo. Conv. 2006
 
-Allegato A5-II46
+Allegato A5-II45
 Certificato di lavoro marittimo
 (Note: Questo Certificato deve avere allegata una Dichiarazione di conformità
 del lavoro marittimo)
@@ -6552,17 +6544,17 @@ Nome della nave ................................................................
 Numeri o lettere distintivi .............................................................................................
 Porto di iscrizione .........................................................................................................
 Data di iscrizione ..........................................................................................................
-Totale lordo del tonnellaggio47 .....................................................................................
+Totale lordo del tonnellaggio46 .....................................................................................
 Numero IMO ................................................................................................................
 Tipo di nave ..................................................................................................................
-Nome e indirizzo dell’armatore48
+Nome e indirizzo dell’armatore47
 .......................................................................................................................................
 .......................................................................................................................................
 
+45
 46
-47
 
-48
+47
 
 Aggiornato dal n. II D dagli emendamenti adottati dalla Commissione speciale tripartita
 l’11 apr. 2014, in vigore dal 18 gen. 2017 (RU 2017 3663).
@@ -6846,9 +6838,9 @@ Titolo: .....................................................................
 Firma del firmatario autorizzato: ............................
 .................................................................................
 Data: ........................................................................
-(Sigillo o timbro dell’armatore49)
+(Sigillo o timbro dell’armatore48)
 
-49
+48
 
 120
 
@@ -6891,9 +6883,9 @@ Nome della nave: ...............................................................
 Numeri o lettere distintivi: ...........................................................................................
 Porto di registrazione: ...................................................................................................
 Data di registrazione: .....................................................................................................
-Tonnellaggio lordo50: ....................................................................................................
+Tonnellaggio lordo49: ....................................................................................................
 
-50
+49
 
 Per le navi coperte da uno schema temporaneo di misurazione del tonnellaggio adottato
 dall’IMO, il tonnellaggio lordo è quello che è incluso nella colonna delle
@@ -6906,7 +6898,7 @@ Tutela dei lavoratori
 
 Numero/Codice IMO: ....................................................................................................
 Tipo di nave: ................................................................................................................
-Nome e recapito dell’armatore51....................................................................................
+Nome e recapito dell’armatore50....................................................................................
 .......................................................................................................................................
 La presente sta a certificare, ai fini del paragrafo 7 della Norma A5.1.3 della Convenzione, che:
 a)
@@ -6938,7 +6930,7 @@ Emanato a ..................................................... il .............
 Firma dell’ufficiale debitamente autorizzato ad emanare il certificato temporaneo.................................................................................................................................
 (Sigillo o timbro dell’autorità emanante, come appropriato)
 
-51
+50
 
 122
 
@@ -6946,13 +6938,13 @@ OSSERVAZIONI del Certificato Internazionale di Tonnellaggio del 1969. Si veda
 l’art. II(1) c) della Conv.
 Armatore sta ad indicare il proprietario della nave o diversa organizzazione o persona,
 quale un amministratore, un agente o un noleggiatore a scafo nudo, che si sia assunto la
-responsabilità della gestione della nave del proprietario e che, nell’assumersi tale responsabilità, abbia accettato di farsi carico dei doveri e delle responsabilità imposte agli armatori in conformità con la presente Conv., senza riguardo a che altre organizzazioni o persone adempiano ad alcuni dei doveri o responsabilità a carico dell’armatore. Si veda
-l’Articolo II (1) j) della presente Conv.
+responsabilità della gestione della nave del proprietario e che, nell’assumersi tale responsabilità, abbia accettato di farsi carico dei doveri e delle responsabilità imposte agli armatori in conformità con la presente Conv., senza riguardo a che altre organizzazioni o persone adempiano ad alcuni dei doveri o responsabilità a carico dell’armatore. Si veda l’art.
+II (1) j) della presente Conv.
 
 Lavoro marittimo. Conv. 2006
 
 0.822.81
-Allegato A5-III52
+Allegato A5-III51
 
 Gli elementi generali che sono soggetti ad ispezione dettagliata da parte di un ufficiale autorizzato dello Stato del porto che effettua l’ispezione di conformità con la
 Norma A5.2.1 sono i seguenti:
@@ -6973,7 +6965,7 @@ Pagamento dei salari
 Garanzia finanziaria per il rimpatrio
 Garanzia finanziaria relativa alla responsabilità dell’armatore
 
-52
+51
 
 Aggiornato dal n. II D dagli emendamenti adottati dalla Commissione speciale tripartita
 l’11 apr. 2014, in vigore dal 18 gen. 2017 (RU 2017 3663).
@@ -7099,11 +7091,12 @@ ed il numero di telefono dello specialista e la data della consultazione.
 
 Lavoro marittimo. Conv. 2006
 
-Campo d’applicazione il 3 agosto 201653
+Campo d’applicazione il 29 maggio 201852
 Stati partecipanti
 
 Ratifica
 
+Albania
 Algeria
 Antigua e Barbuda
 Argentina
@@ -7118,6 +7111,7 @@ Bosnia ed Erzegovina
 Bulgaria
 Canada
 Capo Verde
+Cile
 Cina
 Cipro
 Congo (Brazzaville)
@@ -7134,17 +7128,16 @@ Nuova Caledonia
 Gabon
 Germania
 Ghana
+Giamaica
 Giappone
 Giordania
 Grecia
 Honduras
 India
+Indonesia
 Iran
-Irlanda
-Italia
-Kenya
-Kiribati
 
+28 ottobre
 22 luglio
 11 agosto
 28 maggio
@@ -7159,6 +7152,7 @@ Kiribati
 12 gennaio
 15 giugno
 6 ottobre
+22 febbraio
 12 novembre
 20 luglio
 7 aprile
@@ -7175,21 +7169,20 @@ Kiribati
 25 settembre
 16 agosto
 16 agosto
+13 giugno
 5 agosto
 27 aprile
 4 gennaio
 6 giugno
 9 ottobre
+12 giugno
 11 giugno
-21 luglio
-19 novembre
-31 luglio
-24 ottobre
 
-53
+52
 
 Entrata in vigore
 
+2016
 2016
 2011
 2014
@@ -7204,6 +7197,7 @@ Entrata in vigore
 2010
 2010
 2015
+2018
 2015
 2012
 2014
@@ -7220,17 +7214,16 @@ Entrata in vigore
 2014
 2013
 2013
+2017
 2013
 2016
 2013
 2016
 2015
+2017
 2014
-2014
-2013
-2014
-2011
 
+28 ottobre
 22 luglio
 20 agosto
 28 maggio
@@ -7245,6 +7238,7 @@ Entrata in vigore
 20 agosto
 20 agosto
 6 ottobre
+22 febbraio
 12 novembre
 20 agosto
 7 aprile
@@ -7261,18 +7255,17 @@ Entrata in vigore
 25 settembre
 16 agosto
 16 agosto
+13 giugno
 5 agosto
 27 maggio
 4 gennaio
 6 giugno
 9 ottobre
+12 giugno
 11 giugno
-21 luglio
-19 novembre
-31 luglio
-20 agosto
 
 2017
+2017
 2013
 2015
 2013
@@ -7286,6 +7279,7 @@ Entrata in vigore
 2013
 2013
 2016
+2019
 2016
 2013
 2015
@@ -7302,18 +7296,16 @@ Entrata in vigore
 2015
 2014
 2014
+2018
 2014
 2016
 2014
 2017
 2016
+2018
 2015
-2015
-2014
-2015
-2013
 
-RU 2013 2511 2793, 2014 1227 539, 2016 1247 e 2909.
+RU 2013 2511 2793, 2014 1227 3539, 2016 1247 2909 e 2018 2417.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
 DFAE (www.dfae.admin.ch/trattati).
 
@@ -7327,7 +7319,12 @@ Stati partecipanti
 
 Ratifica
 
+Irlanda
+Italia
+Kenya
+Kiribati
 Lettonia
+Libano
 Liberia
 Lituania
 Lussemburgo
@@ -7343,7 +7340,7 @@ Myanmar
 Nicaragua
 Nigeria
 Norvegia
-Nuova Zelandaa
+Nuova Zelanda a
 Paesi Bassi
 Curaçao
 Palau
@@ -7365,13 +7362,15 @@ Serbia
 Singapore
 Slovenia
 Spagna
+Sri Lanka
 Sudafrica
-Svezia
-Svizzera
-Thailandia
-Togo
 
+21 luglio
+19 novembre
+31 luglio
+24 ottobre
 12 agosto
+9 marzo
 7 giugno
 20 agosto
 20 settembre
@@ -7409,17 +7408,19 @@ Togo
 15 giugno
 15 aprile
 4 febbraio
+12 gennaio
 20 giugno
-12 giugno
-21 febbraio
-7 giugno
-14 marzo
 
 128
 
 Entrata in vigore
 
+2014
+2013
+2014
 2011
+2011
+2018
 2006
 2013
 2011
@@ -7457,13 +7458,15 @@ Entrata in vigore
 2011
 2016
 2010
+2017
 2013
-2012
-2011
-2016
-2012
 
+21 luglio
+19 novembre
+31 luglio
 20 agosto
+20 agosto
+9 marzo
 20 agosto
 20 agosto
 20 agosto
@@ -7501,13 +7504,15 @@ Entrata in vigore
 20 agosto
 15 aprile
 20 agosto
+12 gennaio
 20 giugno
-20 agosto
-20 agosto
-7 giugno
-20 agosto
 
+2015
+2014
+2015
 2013
+2013
+2019
 2013
 2014
 2013
@@ -7545,11 +7550,8 @@ Entrata in vigore
 2013
 2017
 2013
+2018
 2014
-2013
-2013
-2017
-2013
 
 0.822.81
 
@@ -7559,10 +7561,20 @@ Stati partecipanti
 
 Ratifica
 
+Svezia
+Svizzera
+Thailandia
+Togo
+Tunisia
 Tuvalu
 Ungheria
 Vietnam
 
+12 giugno
+21 febbraio
+7 giugno
+14 marzo
+5 aprile
 16 febbraio
 31 luglio
 8 maggio
@@ -7572,13 +7584,28 @@ a
 Entrata in vigore
 
 2012
+2011
+2016
+2012
+2017
+2012
 2013
 2013
 
 20 agosto
+20 agosto
+7 giugno
+20 agosto
+5 aprile
+20 agosto
 31 luglio
 8 maggio
 
+2013
+2013
+2017
+2013
+2018
 2013
 2014
 2014

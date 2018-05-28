@@ -4,8 +4,8 @@ sr: "0.822.81"
 eli: "https://fedlex.data.admin.ch/eli/cc/2013/530"
 title: "Convention du travail maritime, 2006 du 23 février 2006 (avec règles, code et annexes)"
 lang: "fr"
-version: "2017-01-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/530/20170118/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2013-530-20170118-fr-pdf-a.pdf"
+version: "2018-05-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/530/20180529/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2013-530-20180529-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -19,7 +19,7 @@ Approuvée par l’Assemblée fédérale le 1er octobre 20101
 Instrument de ratification déposé par la Suisse le 21 février 2011
 Entrée en vigueur pour la Suisse le 20 août 2013
 
-(Etat le 18 janvier 2017)
+(Etat le 29 mai 2018)
 
 La Conférence générale de l’Organisation internationale du Travail (OIT),
 convoquée à Genève par le Conseil d’administration du Bureau international du
@@ -658,16 +658,16 @@ Art. XVI
 Les versions française et anglaise du texte de la présente Convention font également
 foi.
 
+Note explicative sur les règles et le code de la Convention
+du travail maritime
+1. La présente note ne fait pas partie de la Convention du travail maritime. Elle vise
+seulement à en faciliter la lecture.
 13
 
 0.822.81
 
 Protection des travailleurs
 
-Note explicative sur les règles et le code de la Convention
-du travail maritime
-1. La présente note ne fait pas partie de la Convention du travail maritime. Elle vise
-seulement à en faciliter la lecture.
 2. La Convention se compose de trois parties distinctes mais reliées entre elles, à
 savoir les articles, les règles et le code.
 3. Les articles et les règles énoncent les droits et principes fondamentaux ainsi que
@@ -710,16 +710,16 @@ respectés et mis en application.
 est la faculté donnée à chaque Membre, si nécessaire (art. VI, par. 3), de donner effet
 aux prescriptions détaillées de la partie A du code en mettant en œuvre des mesures
 équivalentes dans l’ensemble (telles que définies à l’art. VI, par. 4).
+9. Le second élément de souplesse réside dans les prescriptions obligatoires d’un
+grand nombre des dispositions de la partie A qui sont énoncées d’une façon plus
+générale, ce qui laisse une plus grande latitude quant aux mesures précises devant
+être prises au niveau national. Dans ces cas-là, des orientations pour la mise en
 14
 
 Travail maritime. Conv. 2006
 
 0.822.81
 
-9. Le second élément de souplesse réside dans les prescriptions obligatoires d’un
-grand nombre des dispositions de la partie A qui sont énoncées d’une façon plus
-générale, ce qui laisse une plus grande latitude quant aux mesures précises devant
-être prises au niveau national. Dans ces cas-là, des orientations pour la mise en
 œuvre sont données dans la partie B, non obligatoire, du code. Ainsi, les Membres
 ayant ratifié la Convention peuvent vérifier le type de mesures qui peuvent être
 attendues d’eux en vertu de l’obligation générale énoncée dans la partie A, ainsi que
@@ -7011,12 +7011,13 @@ nom, son numéro de téléphone et la date de la consultation.
 
 Protection des travailleurs
 
-Champ d’application le 3 août 201651
+Champ d’application le 29 mai 201851
 Etats parties
 
 Ratification
 
 Afrique du Sud
+Albanie
 Algérie
 Allemagne
 Antigua-et-Barbuda
@@ -7032,6 +7033,7 @@ Bulgarie
 Bénin
 Canada
 Cap-Vert
+Chili
 Chine
 Chypre
 Congo (Brazzaville)
@@ -7052,11 +7054,11 @@ Honduras
 Hongrie
 Iles Marshall
 Inde
+Indonésie
 Iran
-Irlande
-Italie
 
 20 juin
+28 octobre
 22 juillet
 16 août
 11 août
@@ -7072,6 +7074,7 @@ Italie
 13 juin
 15 juin
 6 octobre
+22 février
 12 novembre
 20 juillet
 7 avril
@@ -7092,9 +7095,8 @@ Italie
 31 juillet
 25 septembre
 9 octobre
+12 juin
 11 juin
-21 juillet
-19 novembre
 
 51
 
@@ -7103,6 +7105,7 @@ Italie
 Entrée en vigueur
 
 2013
+2016
 2016
 2013
 2011
@@ -7118,6 +7121,7 @@ Entrée en vigueur
 2011
 2010
 2015
+2018
 2015
 2012
 2014
@@ -7138,11 +7142,11 @@ Entrée en vigueur
 2013
 2007
 2015
+2017
 2014
-2014
-2013
 
 20 juin
+28 octobre
 22 juillet
 16 août
 20 août
@@ -7158,6 +7162,7 @@ Entrée en vigueur
 20 août
 20 août
 6 octobre
+22 février
 12 novembre
 20 août
 7 avril
@@ -7178,12 +7183,12 @@ Entrée en vigueur
 31 juillet
 20 août
 9 octobre
+12 juin
 11 juin
-21 juillet
-19 novembre
 
 2014
 2017
+2017
 2014
 2013
 2015
@@ -7198,6 +7203,7 @@ Entrée en vigueur
 2013
 2013
 2016
+2019
 2016
 2013
 2015
@@ -7218,11 +7224,10 @@ Entrée en vigueur
 2014
 2013
 2016
+2018
 2015
-2015
-2014
 
-RO 2013 2511 2793, 2014 1227 3539, 2016 1247 2909.
+RO 2013 2511 2793, 2014 1227 3539, 2016 1247 2909, 2018 2417.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (www.dfae.admin.ch/traites).
 
@@ -7234,11 +7239,15 @@ Etats parties
 
 Ratification
 
+Irlande
+Italie
+Jamaïque
 Japon
 Jordanie
 Kenya
 Kiribati
 Lettonie
+Liban
 Libéria
 Lituanie
 Luxembourg
@@ -7275,16 +7284,17 @@ Serbie
 Seychelles
 Singapour
 Slovénie
-Suisse
-Suède
-Thaïlande
-Togo
+Sri Lanka
 
+21 juillet
+19 novembre
+13 juin
 5 août
 27 avril
 31 juillet
 24 octobre
 12 août
+9 mars
 7 juin
 20 août
 20 septembre
@@ -7321,18 +7331,19 @@ Togo
 7 janvier
 15 juin
 15 avril
-21 février
-12 juin
-7 juin
-14 mars
+12 janvier
 
 Entrée en vigueur
 
+2014
+2013
+2017
 2013
 2016
 2014
 2011
 2011
+2018
 2006
 2013
 2011
@@ -7369,16 +7380,17 @@ Entrée en vigueur
 2014
 2011
 2016
-2011
-2012
-2016
-2012
+2017
 
+21 juillet
+19 novembre
+13 juin
 5 août
 27 mai
 31 juillet
 20 août
 20 août
+9 mars
 20 août
 20 août
 20 août
@@ -7415,16 +7427,17 @@ Entrée en vigueur
 7 janvier
 20 août
 15 avril
-20 août
-20 août
-7 juin
-20 août
+12 janvier
 
+2015
+2014
+2018
 2014
 2016
 2015
 2013
 2013
+2019
 2013
 2014
 2013
@@ -7461,11 +7474,7 @@ Entrée en vigueur
 2015
 2013
 2017
-2013
-2013
-2017
-2013
-
+2018
 125
 
 0.822.81
@@ -7476,9 +7485,19 @@ Etats parties
 
 Ratification
 
+Suisse
+Suède
+Thaïlande
+Togo
+Tunisie
 Tuvalu
 Vietnam
 
+21 février
+12 juin
+7 juin
+14 mars
+5 avril
 16 février
 8 mai
 
@@ -7490,11 +7509,26 @@ La Convention ne s’applique pas au Tokélaou.
 
 Entrée en vigueur
 
+2011
+2012
+2016
+2012
+2017
 2012
 2013
 
 20 août
+20 août
+7 juin
+20 août
+5 avril
+20 août
 8 mai
 
+2013
+2013
+2017
+2013
+2018
 2013
 2014
