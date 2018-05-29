@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "F 4 05.01"
 title: "Règlement d’application de la loi sur la prévention des sinistres, l’organisation et l’intervention des sapeurs-pompiers"
 lang: "fr"
-version: "2017-07-05"
-source: "https://www.lexfind.ch/tolv/174597/fr"
+version: "2018-05-30"
+source: "https://www.lexfind.ch/tolv/174599/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31343"
 format: "pdf"
 ---
@@ -1521,3 +1521,10 @@ construction » : 1/3, 6/1, 7, directives 1.2, 1.3, 1.4, 2.3, 2.7, 2.8, 2.11, 2.
 28.06.2017
 
 05.07.2017
+
+32. n. : 1.13.1, 1.14.1 de la directive N° 1;
+n.t. : 1.10, 1.11, 1.12, 1.13, 1.14 de la directive N° 1
+
+23.05.2018
+
+30.05.2018
