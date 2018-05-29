@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "F 3 17.01"
 title: "Règlement d’application de la loi concernant la facturation des frais de sécurité lors de manifestations"
 lang: "fr"
-version: "2017-03-01"
-source: "https://www.lexfind.ch/tolv/180446/fr"
+version: "2018-05-30"
+source: "https://www.lexfind.ch/tolv/180447/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32024"
 format: "pdf"
 ---
@@ -70,10 +70,17 @@ F 3 17.01
 
 R d’application de la loi concernant la facturation des frais de sécurité lors de manifestations
 
-Modification : néant
-
 Date d'adoption
-08.02.2017
 
 Entrée en vigueur
+
+08.02.2017
+
 01.03.2017
+
+23.05.2018
+
+30.05.2018
+
+Modifications :
+1. n.t. : 2/1, 3/2, 4/2
