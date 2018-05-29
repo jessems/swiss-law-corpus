@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "172.220"
 title: "Regolamento sulle deleghe di competenze decisionali"
 lang: "it"
-version: "2018-03-07"
-source: "https://www.lexfind.ch/tolv/123427/it"
+version: "2018-05-30"
+source: "https://www.lexfind.ch/tolv/123429/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22192"
 format: "pdf"
 ---
@@ -145,6 +145,9 @@ Divisione delle risorse
 
 SAI:
 
+Sezione amministrativa
+immobiliare
+
 CSI:
 
 Centro sistemi
@@ -158,8 +161,6 @@ Divisione della scuola
 
 SEL:
 
-Sezione amministrativa
-immobiliare
 Sezione degli enti locali
 
 DSS: Dipartimento della sanità e
@@ -370,13 +371,44 @@ attribuzioni o segreteria generale
 
 no
 
+L
+
+2.4.1.6
+
+4ter
+
+spese o contributi per conferenze intercantonali o enti
+analoghi e loro finanziamento
+
+CdS
+
 - fino a fr. 5'000: servizi
 - fino a fr. 10'000: divisione
 - fino a fr. 50'000: dipartimento
+
+no
+
+L
+
+3.3.1.1
+
+21 cpv. 2
+
+decisione sull’autorizzazione a rappresentare lo Stato in
+procedimenti amministrativi
+
+CdS
+
 Divisioni/Segreteria
 generale/Cancelleria
 
 no
+
+aggiudicazione di lavori e forniture nell’ambito della
+sistemazione e della manutenzione delle strade
+cantonali e nazionali
+
+CdS
 
 - Aree fino a fr. 30'000: per singola
 opera
@@ -424,36 +456,6 @@ Delega a
 Reclamo
 
 Segreteria GC
-
-no
-
-L
-
-2.4.1.6
-
-4ter
-
-spese o contributi per conferenze intercantonali o enti
-analoghi e loro finanziamento
-
-CdS
-
-L
-
-3.3.1.1
-
-21 cpv. 2
-
-decisione sull’autorizzazione a rappresentare lo Stato in
-procedimenti amministrativi
-
-CdS
-
-aggiudicazione di lavori e forniture nell’ambito della
-sistemazione e della manutenzione delle strade
-cantonali e nazionali
-
-CdS
 
 no
 
@@ -599,6 +601,14 @@ No.
 Art.
 
 Oggetto
+acquisto, manutenzione, sostituzione attrezzature
+tecniche dell’Ufficio tecnico della Sezione della
+circolazione
+
+acquisto abbigliamento ed equipaggiamento personale;
+acquisto, manutenzione e sostituzione di attrezzature e
+acquisto di materiale di consumo specifico delle
+Strutture carcerarie cantonali
 
 Competenza
 originaria
@@ -616,17 +626,23 @@ generale
 
 no
 
-acquisto abbigliamento ed equipaggiamento personale;
-acquisto, manutenzione e sostituzione di attrezzature e
-acquisto di materiale di consumo specifico delle
-Strutture carcerarie cantonali
-
 CdS
 
 - fino a fr. 10’000: Strutture carcerarie no
 - fino a fr. 30’000: Divisione della
 giustizia
 - fino a fr. 100’000: Dipartimento
+
+acquisto abbigliamento ed equipaggiamento personale; CdS
+manutenzione e sostituzione di attrezzature e acquisto di
+materiale di consumo specifico; spese di ritiro e
+smaltimento rifiuti delle Strutture carcerarie cantonali
+
+- fino a fr. 10’000.–: SCC
+- fino a fr. 30’000.–: divisione
+- fino a fr. 100’000.–: dipartimento
+
+no
 
 Competenza
 originaria
@@ -639,10 +655,6 @@ Reclamo
 fino a fr. 30’000: Dipartimento
 
 no
-
-acquisto, manutenzione, sostituzione attrezzature
-tecniche dell’Ufficio tecnico della Sezione della
-circolazione
 
 VOLUME 1
 Atto
@@ -721,6 +733,10 @@ attrezzature, materiale diverso
 - fino a fr. 30’000: Comandante
 - fino a fr. 100’000: Dipartimento
 
+R
+
+1.4.2.1.1
+
 spese detenuti, rimpatrio stranieri e servizio di
 CdS
 sorveglianza strade nazionali, indennità a interpreti,
@@ -733,6 +749,10 @@ varie
 - fino a fr. 30’000: Comandante
 - fino a fr. 100’000: Dipartimento
 
+R
+
+1.4.2.1.4
+
 2
 
 acquisto e manutenzione apparecchi tecnici
@@ -742,6 +762,8 @@ CdS
 - fino a fr. 10’000: Ufficiale Capoarea no
 - fino a fr. 30’000: Comandante
 - fino a fr. 100’000: Dipartimento
+
+L
 
 1.5.4.1
 
@@ -872,13 +894,13 @@ L
 
 30
 
-definizione delle zone di valutazione
-
 DI
 
 SMPP
 
 no
+
+definizione delle zone di valutazione
 
 L
 
@@ -935,16 +957,6 @@ DI
 SMPP
 
 no
-
-R
-
-1.4.2.1.1
-
-R
-
-1.4.2.1.4
-
-L
 
 L
 
@@ -1811,10 +1823,6 @@ Art.
 
 Oggetto
 
-Competenza
-originaria
-CdS
-
 L
 
 3.1.1.5
@@ -1822,6 +1830,21 @@ L
 27a
 
 dilazione, sospensione e condono di tasse e spese
+
+R
+
+3.3.2.1.4.1
+
+1
+
+autorità competente all’esecuzione della legge di
+DI
+applicazione delle norme federali in materia di locazione
+di locali d’abitazione e commerciali e di affitto
+
+DG
+
+no
 
 L
 
@@ -1832,14 +1855,18 @@ L
 condono di multe, tasse e spese inflitte da autorità
 amministrative
 
-CdS
+fino a fr. 30’000: Divisione della
+giustizia
 
-Art.
+no
 
-Oggetto
+VOLUME 4
 
 Competenza
 originaria
+CdS
+
+CdS
 
 - fino a fr. 10’000: Ufficio dell’incasso no
 e delle pene alternative per la
@@ -1848,14 +1875,18 @@ limitazione di importo e per il
 condono
 - fino a fr. 30’000: Divisione della
 giustizia per il condono
-fino a fr. 30’000: Divisione della
-no
-giustizia
 
-VOLUME 4
 Atto
 
 No.
+
+Art.
+
+Oggetto
+
+Competenza
+originaria
+CdS
 
 Delega a
 
@@ -1868,7 +1899,6 @@ L
 31d
 
 designazione dei sindaci e vicesindaci come Ufficiali
-CdS
 dello stato civile con esercizio limitato alla sola
 celebrazione delle nozze nei rispettivi comuni di nomina
 
@@ -2007,6 +2037,21 @@ no
 
 R
 
+4.2.1.1.1
+
+12 cpv. 1
+
+ordinare al condannato il pagamento rateale della pena
+pecuniaria o di una multa
+
+DG
+
+UIPA
+
+no
+
+R
+
 4.2.1.1.2
 
 70 cpv. 2
@@ -2032,13 +2077,6 @@ Divisione della giustizia
 
 no
 
-Competenza
-originaria
-
-Delega a
-
-Reclamo
-
 VOLUME 7
 Atto
 
@@ -2056,14 +2094,14 @@ L
 
 conferimento del diritto di espropriazione
 
-Art.
-
-Oggetto
-
 VOLUME 9
 Atto
 
 No.
+
+Art.
+
+Oggetto
 
 L
 
@@ -2074,7 +2112,13 @@ L
 approvazione del regolamento organico speciale per i
 consorzi di sistemazione delle acque ecc.
 
+Competenza
+originaria
 CdS
+
+Delega a
+
+Reclamo
 
 Sezione degli enti locali
 
@@ -4455,9 +4499,15 @@ dell’acqua e del suolo
 
 sì
 
-no
+Sezione della protezione dell’aria
+dell’acqua e del suolo
+Ufficio della protezione delle
+acque e dell’approvigionamento
+idrico
+Sezione della protezione dell’aria
+dell’acqua e del suolo
 
-sì
+no
 
 VOLUME 9
 Atto
@@ -4509,12 +4559,10 @@ approvazione PGS
 DT
 
 L
-DE
 
 9.1.1.2
-9.1.2.1.1
 
-36 e 2
+36
 
 approvazione piani di protezione delle captazioni acqua DT
 potabile
@@ -4525,15 +4573,15 @@ L
 
 44 e segg.
 
+autorizzazione preventiva a costruire impianti di
+fognatura
+
 L
 
 9.1.1.2
 
 45-50
 
-autorizzazione preventiva a costruire impianti di
-DT
-fognatura
 ordini di allacciamento alla rete delle canalizzazioni o per Dipartimento
 sistemi speciali di evacuazione e depurazione
 
@@ -4548,28 +4596,6 @@ l’evacuazione o depurazione delle acque
 
 DA
 
-Sezione della protezione dell’aria
-dell’acqua e del suolo
-Ufficio della protezione delle
-acque e dell’approvigionamento
-idrico
-Sezione della protezione dell’aria
-dell’acqua e del suolo
-Ufficio competente della Sezione
-della protezione dell’aria
-dell’acqua e del suolo
-a) Ufficio della protezione delle
-acque e dell’approvigionamento
-idrico per singoli collettori quali
-elementi di un Piano generale di
-smaltimento approvato;
-b) SPAAS per collettori al di fuori
-del criterio a), per impianti di
-depurazione pubblici, e per
-progetti generali consortili
-equiparabili ad un Piano generale
-di smaltimento
-
 L
 
 9.1.1.2
@@ -4581,16 +4607,32 @@ deposito ed eliminazione rifiuti speciali)
 
 DT
 
+DT
+
+no
+
+no
+
+no
+
+Ufficio competente della Sezione no
+della protezione dell’aria
+dell’acqua e del suolo
+a) Ufficio della protezione delle
+no
+acque e dell’approvigionamento
+idrico per singoli collettori quali
+elementi di un Piano generale di
+smaltimento approvato;
+b) SPAAS per collettori al di fuori
+del criterio a), per impianti di
+depurazione pubblici, e per
+progetti generali consortili
+equiparabili ad un Piano generale
+di smaltimento
 DA
 
-no
-
-no
-
-no
-no
-
-no
+sì
 
 L
 
@@ -4894,6 +4936,20 @@ CdS
 - fino a fr. 50’000: SAI
 - fino a fr. 100’000: SG
 
+L
+
+9.3.1.1
+
+41 cpv. 2
+
+perseguimento delle contravvenzioni
+
+DT
+
+SST
+
+no
+
 O
 
 9.3.1.4
@@ -4954,20 +5010,6 @@ DT
 Museo cantonale storia naturale
 
 sì
-
-L
-
-9.3.1.7
-
-41 cpv. 2
-
-perseguimento delle contravvenzioni
-
-DT
-
-SST
-
-no
 
 L
 
@@ -6004,4 +6046,4 @@ BU 2006, 259; BU 2006, 308; BU 2006, 429; BU 2006, 498; BU 2007, 3; BU 2007, 43;
 2013, 117; BU 2013, 138; BU 2013, 300; BU 2013, 427; BU 2014, 50; BU 2014, 68; BU 2014, 115; BU 2014, 126-127; BU 2014, 285-286; BU 2014, 301;
 BU 2014, 366; BU 2014, 440; BU 2014, 445; BU 2014, 456; BU 2015, 56; BU 2015, 139; BU 2015, 449; BU 2015, 472; BU 2015, 485; BU 2015, 589; BU
 2016, 19; BU 2016, 54-55; BU 2016, 184; BU 2016, 199; BU 2016, 409; BU 2016, 510; BU 2016, 524; BU 2017, 79; BU 2017, 209; BU 2017, 227; BU
-2017, 313; BU 2017, 337; BU 2018, 90.
+2017, 313; BU 2017, 337; BU 2018, 90; BU 2018, 206.
