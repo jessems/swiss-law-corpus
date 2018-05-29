@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 1 70.10"
 title: "Règlement sur la protection contre le bruit et les vibrations"
 lang: "fr"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/174203/fr"
+version: "2018-05-30"
+source: "https://www.lexfind.ch/tolv/190707/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31308"
 format: "pdf"
 ---
@@ -21,13 +21,14 @@ du 12 février 2003
 
 Le CONSEIL D’ÉTAT de la République et canton de Genève,
 vu la loi fédérale sur la protection de l'environnement, du 7 octobre 1983 (ci‑après : la loi fédérale);
-vu l'ordonnance fédérale sur la protection de l'air, du 16 décembre 1985 (ci‑après : OPair);
-vu l'ordonnance fédérale sur la protection contre le bruit, du 15 décembre 1986 (ci-après : OPB);
-vu l'ordonnance fédérale sur la protection contre les nuisances sonores et les rayons laser lors de manifestations, du 28 février 2007 (ci-après : l'ordonnance son et laser);
-vu la loi sur la restauration, le débit de boissons, l’hébergement et le divertissement, du 19 mars 2015; (20)
-vu les articles 18 et 19 de la loi d'application de la loi fédérale sur la protection de l'environnement, du 2 octobre 1997 (ci-après : la loi cantonale);
-vu le règlement sur la salubrité et la tranquillité publiques, du 20 décembre 2017; (23)
-vu le règlement sur les chantiers, du 30 juillet 1958, (12)
+vu la loi fédérale sur la réduction du bruit émis par les chemins de fer, du 24 mars 2000; (24)
+vu l'ordonnance fédérale sur la protection de l'air, du 16 décembre 1985 (ci‑après : OPair); (24)
+vu l'ordonnance fédérale sur la protection contre le bruit, du 15 décembre 1986 (ci-après : OPB); (24)
+vu l'ordonnance fédérale sur la protection contre les nuisances sonores et les rayons laser lors de manifestations, du 28 février 2007 (ci-après : l'ordonnance son et laser); (24)
+vu la loi sur la restauration, le débit de boissons, l’hébergement et le divertissement, du 19 mars 2015; (24)
+vu les articles 18 et 19 de la loi d'application de la loi fédérale sur la protection de l'environnement, du 2 octobre 1997 (ci-après : la loi cantonale); (24)
+vu le règlement sur la salubrité et la tranquillité publiques, du 20 décembre 2017; (24)
+vu le règlement sur les chantiers, du 30 juillet 1958, (24)
 arrête :
 
 Chapitre I Dispositions générales
@@ -89,13 +90,13 @@ e) l’office du patrimoine et des sites (18);
 f) la direction générale des transports; (18)
 g) les Transports publics genevois; (18)
 h) la police routière; (21)
+
 i) la Ville de Genève. (18)
 4 La commission est présidée par un représentant du service spécialisé. Selon les projets, un représentant de la direction générale de la santé ainsi qu'un ou plusieurs représentants de
 la commune concernée sont associés aux travaux de la commission. Pour le surplus, la commission s’organise librement.(12)
 5 Les membres de la commission émettent des préavis sectoriels portant sur la conformité du projet au plan d'assainissement du bruit routier. Ces préavis sont retranscrits dans un
 préavis de synthèse, conformément à l'alinéa 2, lettre e. Les membres de la commission s'assurent de la cohérence de leurs préavis sectoriels avec les préavis émis notamment dans
 le cadre des procédures d'autorisation de construire ou d'approbation des plans auxquelles les projets doivent ultérieurement être soumis.(12)
-
 Art. 7 Commission de suivi et de coordination relative aux établissements publics
 1 Le Conseil d'Etat institue une commission interdépartementale chargée du suivi de la protection contre le bruit des établissements publics.
 2 Cette commission est chargée :
@@ -104,13 +105,16 @@ existants (notamment les salles de concert, cinémas, scènes laser, dancings, c
 jeux);(15)
 b) de coordonner les décisions des autorités en matière de traitement des plaintes et l'exécution des mesures d'assainissement du bruit et des vibrations;
 c) de rendre régulièrement compte au Conseil d'Etat du suivi de ses activités.
-3 Elle est composée de représentants des offices et services suivants, nommés par le Conseil d'Etat :
+3 Elle est composée de représentants des entités suivantes, nommés par le Conseil d'Etat : (24)
 a) le service spécialisé;
 b) l'office des autorisations de construire;
 c) le service de la consommation et des affaires vétérinaires;
-d) l’office cantonal de la protection de la population et des affaires militaires;
+d) le service de la police du feu; (24)
 e) la police de proximité;(21)
-f) l'office cantonal de l'inspection et des relations du travail, dont les services de l'inspection du travail et du commerce. (19)
+f) le service de l'inspection du travail; (24)
+g) le service de police du commerce et de lutte contre le travail au noir; (24)
+h) la Ville de Genève, avec les services de la police municipale et de l'espace public; (24)
+i) l'Association des communes genevoises.(24)
 4 La commission est présidée par un représentant du service spécialisé. Pour le surplus, la commission s’organise librement. (12)
 Art. 8 Information au public
 1 Le service de l'information et de la communication élabore et exécute un plan de communication relatif aux mesures de réduction des nuisances sonores, à leur exécution et au bilan
@@ -155,6 +159,9 @@ La direction générale des transports(17) est consultée à chaque fois que cel
 plans pluriannuels d'assainissement et les communique à la Confédération selon le calendrier fixé par l'OPB.(12)
 3 L'élaboration et la réalisation des projets d'assainissement incombent au détenteur de l'installation routière.
 4 Le service spécialisé contrôle, sur mandat de la direction générale du génie civil, l'efficacité des mesures après exécution de l'assainissement du bruit routier. (12)
+Art. 14A(24) Protection contre le bruit émis par les chemins de fer
+La direction générale du génie civil est l'autorité compétente pour appliquer les prescriptions concernant l'isolation acoustique des bâtiments au sens de l'article 13, alinéa 2, de la loi
+fédérale sur la réduction du bruit émis par les chemins de fer, du 24 mars 2000.
 Art. 15(15) Protection contre le bruit produit par les activités des entreprises
 1 Le service spécialisé est compétent pour l'exécution de l'OPB lorsqu'il s'agit de nuisances sonores et de vibrations produites par les activités des entreprises, à l'exception des
 manifestations sportives et de loisirs en plein air.
@@ -179,7 +186,6 @@ réalisation des projets d'assainissement incombent au détenteur de l'installat
 police routière, qui fait procéder aux expertises nécessaires. Ces expertises peuvent être confiées au service spécialisé.(21)
 
 Chapitre V Appareils et machines mobiles
-
 Art. 16 Protection contre le bruit des machines mobiles
 1 L’office des autorisations de construire prend toutes les décisions nécessaires à l'exécution de l'OPB lorsqu'il s'agit de nuisances sonores et de vibrations produites par des
 chantiers.(18)
@@ -260,20 +266,6 @@ Remplacement de « service de protection contre le bruit et les rayonnements non
 Remplacement de « ordonnance sur la protection contre le bruit » par « OPB » : 12/1, 13, 14/1, 16/1, 16/2
 (approbation par la Confédération
 le 20.02.2013)
-13. n.t. : Remplacement de « service de protection contre le bruit et les rayonnements non ionisants » par « service de l’air, du bruit et des rayonnements non
-ionisants » : 4 (note), 4/1
-14. n.t. : rectification selon 7C/1, B 2 05 (7/3e, 16/3)
-15. n. : 7/3g;
-n.t. : 4/2h, 7/2a, 15, 15A, 18/2;
-a. : 4/4 (d. : 4/5-6 >> 4/4-5), 20/3
-16. n.t. : 16/3
-17. n.t. : rectification selon 7C/1, B 2 05 (6/3b, 6/3e, 14/1, 17/1, 21/2)
-18. n. : (d. : 6/3d-h >> 6/3e-i) 6/3d;
-n.t. : 7/3b, 10/1, 12/1, 13, 16/1
-19. n.t. : 7/3
-20. n.t. : 5°cons., 3/2, 15A/1
-21. n.t. : 6/3h, 7/3e, 15A/3
-22. n.t. : rectification selon 7C/1, B 2 05 (16/3, 17/3)
 
 27.04.2005
 30.05.2006
@@ -303,38 +295,69 @@ n.t. : 7/3b, 10/1, 12/1, 13, 16/1
 03.09.2012
 07.11.2012
 
+13. n.t. : Remplacement de « service de protection contre le bruit et les rayonnements non ionisants » par « service de l’air, du bruit et des rayonnements non
+ionisants » : 4 (note), 4/1
+14. n.t. : rectification selon 7C/1, B 2 05 (7/3e, 16/3)
+
 07.11.2012
 
 14.11.2012
 
 04.03.2013
-04.12.2013
 
 04.03.2013
+
+15. n. : 7/3g;
+n.t. : 4/2h, 7/2a, 15, 15A, 18/2;
+a. : 4/4 (d. : 4/5-6 >> 4/4-5), 20/3
+16. n.t. : 16/3
+
+04.12.2013
+
 01.06.2014
 
 16.04.2014
+
+23.04.2014
+
+17. n.t. : rectification selon 7C/1, B 2 05 (6/3b, 6/3e, 14/1, 17/1, 21/2)
+18. n. : (d. : 6/3d-h >> 6/3e-i) 6/3d;
+n.t. : 7/3b, 10/1, 12/1, 13, 16/1
+19. n.t. : 7/3
+
 15.05.2014
 29.10.2014
 
-23.04.2014
 15.05.2014
 05.11.2014
 
 17.12.2014
-28.10.2015
-15.06.2016
-15.04.2017
 
 01.01.2015
+
+20. n.t. : 5°cons., 3/2, 15A/1
+21. n.t. : 6/3h, 7/3e, 15A/3
+
+28.10.2015
+15.06.2016
+
 01.01.2016
 01.07.2016
-15.04.2017
 
+22. n.t. : rectification selon 7C/1, B 2 05 (16/3, 17/3)
 23. n.t. : 7°cons., 16/2
 
+15.04.2017
 20.12.2017
 
+15.04.2017
 01.01.2018
+
+24. n. : (d. : 2-8°cons. >> 3-9°cons.) 2°cons., 7/3g, 7/3h, 7/3i, 14A;
+n.t. : 7/3 phr. 1, 7/3d, 7/3f
+
+23.05.2018
+
+30.05.2018
 
 Modifications :
