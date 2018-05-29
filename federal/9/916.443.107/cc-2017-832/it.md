@@ -4,8 +4,8 @@ sr: "916.443.107"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/832"
 title: "Ordinanza dell'USAV del 18 dicembre 2017 che istituisce provvedimenti contro la propagazione della peste suina africana nel traffico con Stati membri dell'Unione europea, Islanda et Norvegia"
 lang: "it"
-version: "2018-05-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/832/20180526/it/pdf-a/fedlex-data-admin-ch-eli-cc-2017-832-20180526-it-pdf-a.pdf"
+version: "2018-05-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/832/20180530/it/pdf-a/fedlex-data-admin-ch-eli-cc-2017-832-20180530-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Ordinanza dell’USAV
 che istituisce provvedimenti per prevenire l’introduzione
 della peste suina africana da taluni Stati membri
 dell’Unione europea
-del 18 dicembre 2017 (Stato 26 maggio 2018)
+del 18 dicembre 2017 (Stato 30 maggio 2018)
 
 L’Ufficio federale della sicurezza alimentare e di veterinaria (USAV),
 visto l’articolo 24 capoverso 3 lettera a della legge del 1° luglio 19661
@@ -229,7 +229,8 @@ Repubblica Ceca
 
 4
 
-Nuovo testo giusta il n. I dell’O dell’USAV del 27 mar. 2018 (RU 2018 1209). Aggiornato dai n. I delle O dell’USAV del 3 mag. 2018 (RU 2018 1761) e del 24 mag. 2018, in vigore dal 26 mag. 2018 (RU 2018 2141).
+Nuovo testo giusta il n. I dell’O dell’USAV del 27 mar. 2018 (RU 2018 1209). Aggiornato dai n. I delle O dell’USAV del 24 mag. 2018 (RU 2018 2141) e del 28 mag. 2018, in
+vigore dal 30 mag. 2018 (RU 2018 2229).
 
 Provvedimenti per prevenire l’introduzione della peste suina africana
 da taluni Stati membri dell’UE. O dell’USAV
@@ -263,21 +264,22 @@ Italia
 Zone infette
 
 Gli Stati membri dell’UE e le zone infette secondo la direttiva 2002/60/CE14 ubicate
-al di fuori delle zone di cui al numero 1 sono stabiliti nella seguente decisione di
+al di fuori delle zone di cui al numero 1 sono stabiliti nelle seguenti decisioni di
 esecuzione:
-Atto normativo di base UE
+Atto normativo
+di base UE
 
-Titolo e data di pubblicazione dell’atto normativo di base nonché atti modificatori
-con date di pubblicazione
+Titolo e data di pubblicazione dell’atto normativo di base nonché atti modificatori con date
+di pubblicazione
 
-Decisione di esecuzione Decisione di esecuzione (UE) 2018/663 della Commissione,
-(UE) 2018/663
-del 27 aprile 2018, relativa ad alcuni provvedimenti cautelari contro
-la peste suina africana in Ungheria, versione della GU L 110 del
-30.4.2018, pag. 136.
+Decisione di
+esecuzione (UE)
+2018/663
 
-Nel seguente Stato membro dell’UE sono state stabilite zone infette:
-Ungheria
+Decisione di esecuzione (UE) 2018/663 della Commissione, del 27 aprile
+2018, relativa ad alcuni provvedimenti cautelari contro la peste suina
+africana in Ungheria, versione della GU L 110 del 30.4.2018, pag. 136.
+
 14
 
 Cfr. nota a piè di pagina relativa all’art. 2 lett. b.
@@ -286,9 +288,27 @@ Cfr. nota a piè di pagina relativa all’art. 2 lett. b.
 
 916.443.107
 
-3
-
 Produzione agricola
+
+Atto normativo
+di base UE
+
+Titolo e data di pubblicazione dell’atto normativo di base nonché atti modificatori con date
+di pubblicazione
+
+Decisione di
+esecuzione (UE)
+2018/758
+
+Decisione di esecuzione (UE) 2018/758 della Commissione, del 23 maggio
+2018, riguardante alcune misure di protezione temporanee in relazione alla
+peste suina africana in Ungheria, versione della GU L 128 del 24.5.2018,
+pag. 16
+
+Nel seguente Stato membro dell’UE sono state stabilite zone infette:
+Ungheria
+
+3
 
 Zone di protezione e zone di sorveglianza
 
