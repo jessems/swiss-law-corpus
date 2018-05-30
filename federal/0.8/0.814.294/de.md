@@ -4,12 +4,12 @@ sr: "0.814.294"
 eli: "https://fedlex.data.admin.ch/eli/cc/2013/888"
 title: "Internationales Übereinkommen von 2001 vom 23. März 2001 über die zivilrechtliche Haftung für Bunkerölverschmutzungsschäden (mit Anhang)"
 lang: "de"
-version: "2016-06-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/888/20160623/de/pdf-a/fedlex-data-admin-ch-eli-cc-2013-888-20160623-de-pdf-a.pdf"
+version: "2018-05-31"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/888/20180531/de/pdf-a/fedlex-data-admin-ch-eli-cc-2013-888-20180531-de-pdf-a.pdf"
 format: "pdf"
 ---
 
-Übersetzung1
+Übersetzung
 
 0.814.294
 
@@ -17,15 +17,15 @@ Internationales Übereinkommen von 2001
 über die zivilrechtliche Haftung
 für Bunkerölverschmutzungsschäden
 Abgeschlossen in London am 23. März 2001
-Von der Bundesversammlung genehmigt am 22. März 20132
+Von der Bundesversammlung genehmigt am 22. März 20131
 Schweizerische Beitrittsurkunde hinterlegt am 24. September 2013
 Für die Schweiz in Kraft getreten am 24. Dezember 2013
 
-(Stand am 23. Juni 2016)
+(Stand am 31. Mai 2018)
 
 Die Vertragsstaaten dieses Übereinkommens,
 im Hinblick auf Artikel 194 des Seerechtsübereinkommens der Vereinten Nationen
-von 19823, der vorsieht, dass die Staaten alle Massnahmen ergreifen, die notwendig
+von 19822, der vorsieht, dass die Staaten alle Massnahmen ergreifen, die notwendig
 sind, um die Verschmutzung der Meeresumwelt zu verhüten, zu verringern und zu
 überwachen,
 ferner im Hinblick auf Artikel 235 jenes Übereinkommens, der vorsieht, dass die
@@ -33,9 +33,9 @@ Staaten bei der Weiterentwicklung einschlägiger Vorschriften des Völkerrechts
 zusammenarbeiten, um eine umgehende und angemessene Entschädigung für alle
 durch Verschmutzung der Meeresumwelt verursachten Schäden zu gewährleisten,
 in Anbetracht des Erfolgs des Internationalen Übereinkommens von 1992 über die
-zivilrechtliche Haftung für Ölverschmutzungsschäden4 und des Internationalen
+zivilrechtliche Haftung für Ölverschmutzungsschäden3 und des Internationalen
 Übereinkommens von 1992 über die Errichtung eines Internationalen Fonds zur
-Entschädigung für Ölverschmutzungsschäden5, mit denen gewährleistet wird, dass
+Entschädigung für Ölverschmutzungsschäden4, mit denen gewährleistet wird, dass
 Personen, die Schäden erleiden, die durch Verschmutzung infolge des Ausfliessens
 oder Ablassens von als Bulkladung von Schiffen auf See befördertem Öl verursacht
 werden, Entschädigung erhalten,
@@ -47,17 +47,16 @@ in Anerkennung der Bedeutung einer Gefährdungshaftung für alle Formen der
 Ölverschmutzung, verbunden mit einer angemessenen Haftungsbeschränkung,
 in der Erwägung, dass ergänzende Massnahmen notwendig sind, um die Zahlung
 einer angemessenen, umgehenden und wirksamen Entschädigung für Schäden zu
-
+gewährleisten, die durch Verschmutzung infolge des Ausfliessens oder Ablassens
+von Bunkeröl aus Schiffen verursacht werden,
 AS 2013 5527; BBl 2012 8639
 1
-Der französische Originaltext findet sich unter der gleichen Nummer in der entsprechenden Ausgabe dieser Sammlung.
-2
 Art. 1 Abs. 1 Bst. b des BB vom 22. März 2013 (AS 2013 5523).
-3
+2
 SR 0.747.305.15
-4
+3
 SR 0.814.291.2
-5
+4
 SR 0.814.292
 
 1
@@ -66,8 +65,6 @@ SR 0.814.292
 
 Schutz des ökologischen Gleichgewichts
 
-gewährleisten, die durch Verschmutzung infolge des Ausfliessens oder Ablassens
-von Bunkeröl aus Schiffen verursacht werden,
 in dem Wunsch, einheitliche internationale Vorschriften und Verfahren zur Regelung von Haftungsfragen und zur angemessenen Entschädigung in solchen Fällen
 anzunehmen,
 sind wie folgt übereingekommen:
@@ -112,15 +109,14 @@ a)
 2
 
 Verluste oder Schäden, die ausserhalb des Schiffes durch eine auf das Ausfliessen oder Ablassen von Bunkeröl aus dem Schiff zurückzuführende Verunreinigung verursacht werden, gleichviel wo das Ausfliessen oder Ablassen
-erfolgt; jedoch wird der Schadenersatz für eine Beeinträchtigung der Umwelt, ausgenommen der aufgrund dieser Beeinträchtigung entgangene Ge-
+erfolgt; jedoch wird der Schadenersatz für eine Beeinträchtigung der Umwelt, ausgenommen der aufgrund dieser Beeinträchtigung entgangene Gewinn, auf die Kosten tatsächlich ergriffener oder zu ergreifender angemessener Wiederherstellungsmassnahmen beschränkt;
 
 Zivilrechtliche Haftung für Bunkerölverschmutzungsschäden.
 Internationales Übereink. von 2001
 
-0.814.294
-
-winn, auf die Kosten tatsächlich ergriffener oder zu ergreifender angemessener Wiederherstellungsmassnahmen beschränkt;
 b)
+
+0.814.294
 
 die Kosten von Schutzmassnahmen und weitere durch Schutzmassnahmen
 verursachte Verluste oder Schäden.
@@ -128,7 +124,7 @@ verursachte Verluste oder Schäden.
 10 «Staat des Schiffsregisters» bedeutet in Bezug auf ein eingetragenes Schiff den
 Staat, in dessen Schiffsregister das Schiff eingetragen ist, und in Bezug auf ein nicht
 eingetragenes Schiff den Staat, dessen Flagge das Schiff zu führen berechtigt ist.
-11 «Bruttoraumzahl» bedeutet die nach den in Anlage 1 des Internationalen Schiffsvermessungs-Übereinkommens von 19696 enthaltenen Bestimmungen über die
+11 «Bruttoraumzahl» bedeutet die nach den in Anlage 1 des Internationalen Schiffsvermessungs-Übereinkommens von 19695 enthaltenen Bestimmungen über die
 Vermessung des Raumgehalts errechnete Bruttoraumzahl.
 12 «Organisation» bedeutet die Internationale Seeschifffahrts-Organisation.
 13 «Generalsekretär» bedeutet den Generalsekretär der Organisation.
@@ -170,8 +166,13 @@ schuldnerisch.
 3 Der Schiffseigentümer haftet nicht für Verschmutzungsschäden, wenn er nach-
 
 weist:
+a)
 
-6
+5
+
+dass die Schäden durch Kriegshandlung, Feindseligkeiten, Bürgerkrieg,
+Aufstand oder ein aussergewöhnliches, unvermeidliches und unabwendbares
+Naturereignis entstanden sind;
 
 SR 0.747.305.412
 
@@ -180,12 +181,6 @@ SR 0.747.305.412
 0.814.294
 
 Schutz des ökologischen Gleichgewichts
-
-a)
-
-dass die Schäden durch Kriegshandlung, Feindseligkeiten, Bürgerkrieg,
-Aufstand oder ein aussergewöhnliches, unvermeidliches und unabwendbares
-Naturereignis entstanden sind;
 
 b)
 
@@ -260,7 +255,7 @@ Dieses Übereinkommen berührt nicht das Recht des Schiffseigentümers und der e
 Versicherung oder sonstige finanzielle Sicherheit leistenden Person oder Personen,
 die Haftung nach einem anwendbaren nationalen oder internationalen Regelwerk,
 wie etwa dem Übereinkommen von 1976 über die Beschränkung der Haftung für
-Seeforderungen7 in der jeweils geltenden Fassung, zu beschränken.
+Seeforderungen6 in der jeweils geltenden Fassung, zu beschränken.
 Art. 7
 
 Pflichtversicherung oder finanzielle Sicherheit
@@ -270,7 +265,7 @@ Pflichtversicherung oder finanzielle Sicherheit
 eingetragene Eigentümer eines in das Schiffsregister eines Vertragsstaats
 eingetragenen Schiffes mit einer Bruttoraumzahl von mehr als 1000 hat eine Versicherung oder sonstige finanzielle Sicherheit, wie etwa die Bürgschaft einer Bank
 oder eines ähnlichen Finanzinstituts, aufrechtzuerhalten, um die Haftung des eingetragenen Eigentümers für Verschmutzungsschäden in Höhe eines Betrags abzudecken, der den Haftungsgrenzen nach den anwendbaren nationalen oder internationalen Beschränkungen entspricht, in keinem Fall jedoch einen nach dem
-Übereinkommen von 1976 über die Beschränkung der Haftung für Seeforderungen8
+Übereinkommen von 1976 über die Beschränkung der Haftung für Seeforderungen7
 in der jeweils geltenden Fassung errechneten Betrag übersteigt.
 
 2 Nachdem die zuständige Behörde eines Vertragsstaats sich vergewissert hat, dass
@@ -284,8 +279,8 @@ Form dieser Bescheinigung hat dem als Anlage zu diesem Übereinkommen beigefügt
 
 3
 
+6
 7
-8
 
 a)
 
@@ -640,7 +635,7 @@ Art. 18
 Übermittlung an die Vereinten Nationen
 
 Sobald dieses Übereinkommen in Kraft tritt, übermittelt der Generalsekretär dem
-Sekretariat der Vereinten Nationen den Wortlaut des Übereinkommens zur Registrierung und Veröffentlichung nach Artikel 102 der Charta der Vereinten Nationen9.
+Sekretariat der Vereinten Nationen den Wortlaut des Übereinkommens zur Registrierung und Veröffentlichung nach Artikel 102 der Charta der Vereinten Nationen8.
 Art. 19
 
 Sprachen
@@ -651,7 +646,7 @@ gleichermassen verbindlich ist.
 Zu Urkund dessen haben die hierzu von ihren Regierungen gehörig befugten Unterzeichneten dieses Übereinkommen unterschrieben.
 Geschehen zu London am 23. März 2001.
 (Es folgen die Unterschriften)
-9
+8
 
 SR 0.120
 
@@ -734,7 +729,7 @@ sonstige Sicherheit abgeschlossen wurde.
 
 Schutz des ökologischen Gleichgewichts
 
-Geltungsbereich am 23. Juni 201610
+Geltungsbereich am 31. Mai 20189
 Vertragsstaaten
 
 Ratifikation
@@ -775,13 +770,13 @@ Jordanien
 Kanada
 Kenia
 Kiribati
+Komoren
 Kongo (Kinshasa)
 Korea (Nord-)
 Korea (Süd-)
 Kroatien
 Lettland
-Liberia
-Litauen
+Libanon
 
 15. Februar
 2010 B
@@ -840,6 +835,8 @@ Litauen
 2015 B
 29. Juli
 2009 B
+1. Februar
+2018 B
 19. Mai
 2014 B
 17. Juli
@@ -849,9 +846,8 @@ Litauen
 15. Dezember 2006 B
 19. April
 2005 B
-21. August
-2008 B
-14. September 2007 B
+5. April
+2017 B
 
 15. Mai
 2010
@@ -907,6 +903,8 @@ Litauen
 2015
 29. Oktober
 2009
+1. Mai
+2018
 19. August
 2014
 17. Oktober
@@ -914,15 +912,14 @@ Litauen
 28. November 2009
 21. November 2008
 21. November 2008
-21. November 2008
-21. November 2008
+5. Juli
+2017
 
-10
+9
 
 14
 
-AS 2013 5527 und 2016 2387. Eine aktualisierte Fassung des Geltungsbereiches findet
-sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
+AS 2013 5527, 2016 2387 und 2018 2415. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
 
 0.814.294
 
@@ -936,7 +933,10 @@ Beitritt (B)
 
 Inkrafttreten
 
+Liberia
+Litauen
 Luxemburg*
+Madagaskar
 Malaysia
 Malta*
 Marokko
@@ -944,6 +944,7 @@ Marshallinseln
 Mauritius
 Mongolei
 Montenegro
+Myanmar
 Neuseeland a
 Nicaragua
 Niederlande
@@ -976,12 +977,13 @@ Tschechische Republik
 Tunesien*
 Tuvalu
 Türkei
-Ungarn
-Vanuatu
-Vereinigtes Königreich*
-Bermudas
 
+21. August
+2008 B
+14. September 2007 B
 21. November 2005 B
+11. Juli
+2017 B
 21. November 2008 B
 12. November 2008 B
 14. April
@@ -992,6 +994,8 @@ Bermudas
 2013 B
 28. September 2011 B
 29. November 2011 B
+19. Januar
+2018 B
 4. April
 2014 B
 4. April
@@ -1045,16 +1049,12 @@ Bermudas
 12. Januar
 2009 B
 12. September 2013 B
-30. Januar
-2008 B
-20. August
-2008 B
-29. Juni
-2006
-16. Januar
-2009
 
 21. November 2008
+21. November 2008
+21. November 2008
+11. Oktober
+2017
 12. Februar
 2009
 12. Februar
@@ -1067,6 +1067,8 @@ Bermudas
 28. Dezember 2011
 29. Februar
 2012
+19. April
+2018
 4. Juli
 2014
 4. Juli
@@ -1117,11 +1119,6 @@ Bermudas
 12. April
 2009
 12. Dezember 2013
-21. November 2008
-21. November 2008
-21. November 2008
-16. Januar
-2009
 15
 
 0.814.294
@@ -1135,6 +1132,10 @@ Beitritt (B)
 
 Inkrafttreten
 
+Ungarn
+Vanuatu
+Vereinigtes Königreich*
+Bermudas
 Britische Jungferninseln
 Gibraltar
 Insel Man
@@ -1142,6 +1143,14 @@ Kaimaninseln
 Vietnam
 Zypern
 
+30. Januar
+2008 B
+20. August
+2008 B
+29. Juni
+2006
+16. Januar
+2009
 9. September 2013
 28. November 2009
 21. November 2008
@@ -1152,6 +1161,11 @@ Zypern
 10. Januar
 2005
 
+21. November 2008
+21. November 2008
+21. November 2008
+16. Januar
+2009
 9. September 2013
 28. November 2009
 21. November 2008
