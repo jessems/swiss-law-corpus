@@ -4,8 +4,8 @@ sr: "0.814.294"
 eli: "https://fedlex.data.admin.ch/eli/cc/2013/888"
 title: "Convention internationale de 2001 du 23 mars 2001 sur la responsabilité civile pour les dommages dus à la pollution par les hydrocarbures de soute (avec annexe)"
 lang: "fr"
-version: "2016-06-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/888/20160623/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2013-888-20160623-fr-pdf-a.pdf"
+version: "2018-05-31"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/888/20180531/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2013-888-20180531-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approuvée par l’Assemblée fédérale le 22 mars 20131
 Instrument d’adhésion déposé par la Suisse le 24 septembre 2013
 Entrée en vigueur pour la Suisse le 24 décembre 2013
 
-(Etat le 23 juin 2016)
+(Etat le 31 mai 2018)
 
 Les Etats parties à la présente Convention,
 rappelant l’art. 194 de la Convention des Nations Unies de 1982 sur le droit de la
@@ -110,12 +110,8 @@ dont résulte un dommage par pollution ou qui constitue une menace grave et immi
 a)
 
 le préjudice ou le dommage causé à l’extérieur du navire par contamination
-survenue à la suite d’une fuite ou d’un rejet d’hydrocarbures de soute du
-navire, où que cette fuite ou ce rejet se produise, étant entendu que les
-indemnités versées au titre de l’altération de l’environnement autres que le
-manque à gagner dû à cette altération seront limitées au coût des mesures
-raisonnables de remise en état qui ont été effectivement prises ou qui le
-seront; et
+survenue à la suite d’une fuite ou d’un rejet d’hydrocarbures de soute du navire, où que cette fuite ou ce rejet se produise, étant entendu que les indemnités versées au titre de l’altération de l’environnement autres que le manque
+à gagner dû à cette altération seront limitées au coût des mesures raisonnables de remise en état qui ont été effectivement prises ou qui le seront; et
 
 b)
 
@@ -171,8 +167,7 @@ lité est conjointe et solidaire.
 a)
 
 que le dommage par pollution résulte d’un acte de guerre, d’hostilités, d’une
-guerre civile, d’une insurrection ou d’un phénomène naturel de caractère
-exceptionnel, inévitable et irrésistible; ou
+guerre civile, d’une insurrection ou d’un phénomène naturel de caractère exceptionnel, inévitable et irrésistible; ou
 
 b)
 
@@ -199,10 +194,10 @@ sa responsabilité envers ladite personne.
 5 Aucune demande en réparation d’un dommage par pollution ne peut être formée
 
 contre le propriétaire du navire autrement que sur la base de la présente Convention.
-6 Aucune
+6 Aucune disposition de la présente Convention ne porte atteinte aux droits de re-
 
-disposition de la présente Convention ne porte atteinte aux droits de
-recours du propriétaire du navire qui pourraient exister indépendamment de la présente Convention.
+cours du propriétaire du navire qui pourraient exister indépendamment de la présente
+Convention.
 Art. 4
 
 Exclusions
@@ -322,8 +317,7 @@ ii) le retrait d’une telle habilitation, et
 iii) la date à compter de laquelle une telle habilitation ou le retrait d’une
 telle habilitation prend effet.
 L’habilitation ne prend pas effet avant l’expiration d’un délai de trois mois à
-compter de la date à laquelle une notification en ce sens a été donnée au
-Secrétaire général.
+compter de la date à laquelle une notification en ce sens a été donnée au Secrétaire général.
 c)
 
 L’institution ou l’organisme autorisé à délivrer des certificats conformément
@@ -544,8 +538,7 @@ b)
 
 les références à l’Etat d’immatriculation d’un navire et, pour ce qui est d’un
 certificat d’assurance obligatoire, à l’Etat qui a délivré ou visé le certificat,
-sont interprétées comme visant respectivement l’unité territoriale dans
-laquelle le navire est immatriculé et celle qui délivre ou vise le certificat;
+sont interprétées comme visant respectivement l’unité territoriale dans laquelle le navire est immatriculé et celle qui délivre ou vise le certificat;
 
 c)
 
@@ -619,8 +612,7 @@ i) de toute nouvelle signature ou de tout dépôt d’un nouvel instrument,
 ainsi que de leur date,
 ii) de la date d’entrée en vigueur de la présente Convention,
 iii) du dépôt de tout instrument de dénonciation de la présente Convention
-et de la date à laquelle ce dépôt est intervenu ainsi que de la date à
-laquelle la dénonciation prend effet, et
+et de la date à laquelle ce dépôt est intervenu ainsi que de la date à laquelle la dénonciation prend effet, et
 iv) des autres déclarations et notifications faites en vertu de la présente
 Convention;
 
@@ -645,11 +637,12 @@ Art. 19
 
 Langues
 
-La présente Convention est établie en un seul exemplaire original en langues
-anglaise, arabe, chinoise, espagnole, française et russe, chaque texte faisant également foi.
+La présente Convention est établie en un seul exemplaire original en langues anglaise, arabe, chinoise, espagnole, française et russe, chaque texte faisant également
+foi.
 En foi de quoi, les soussignés, dûment autorisés à cet effet par leurs gouvernements
 respectifs, ont apposé leur signature à la présente Convention.
 Fait à Londres, ce vingt-trois mars deux mille un.
+
 (Suivent les signatures)
 
 8
@@ -667,9 +660,8 @@ Annexe
 Certificat d’assurance ou autre garantie financière relative à la
 responsabilité civile pour les dommages dus à la pollution par les
 hydrocarbures de soute
-Délivré conformément aux dispositions de l’art. 7 de la
-Convention internationale de 2001 sur la responsabilité civile pour les
-dommages dus à la pollution par les hydrocarbures de soute.
+Délivré conformément aux dispositions de l’art. 7 de la Convention internationale de 2001 sur la responsabilité civile pour les dommages dus à
+la pollution par les hydrocarbures de soute.
 Nom du
 navire
 
@@ -738,7 +730,7 @@ l’assureur (ou des assureurs) et/ou du garant (ou des garants). Si nécessaire
 
 Protection de l’équilibre écologique
 
-Champ d’application le 23 juin 20169
+Champ d’application le 31 mai 20189
 Etats parties
 
 Ratification
@@ -760,6 +752,7 @@ Chine*
 Hong Kong
 Macao
 Chypre
+Comores
 Congo (Kinshasa)
 Corée (Nord)
 Corée (Sud)
@@ -782,7 +775,6 @@ Indonésie
 Iran
 Irlande*
 Italie
-Jamaïque
 
 30 avril
 24 avril
@@ -800,6 +792,7 @@ Jamaïque
 22 janvier
 9 mars
 10 janvier
+1er février
 19 mai
 17 juillet
 28 août
@@ -822,7 +815,6 @@ Jamaïque
 21 novembre
 23 décembre
 18 novembre
-2 mai
 
 9
 
@@ -846,6 +838,7 @@ Entrée en vigueur
 2010
 2009
 2005
+2018 A
 2014 A
 2009 A
 2009 A
@@ -868,7 +861,6 @@ Entrée en vigueur
 2011 A
 2008 A
 2010
-2003 A
 
 30 juillet
 21 novembre
@@ -886,6 +878,7 @@ Entrée en vigueur
 22 janvier
 9 mars
 21 novembre
+1er mai
 19 août
 17 octobre
 28 novembre
@@ -908,7 +901,6 @@ Entrée en vigueur
 21 février
 23 mars
 18 février
-21 novembre
 
 2010
 2008
@@ -926,6 +918,7 @@ Entrée en vigueur
 2010
 2009
 2008
+2018
 2014
 2009
 2009
@@ -948,9 +941,8 @@ Entrée en vigueur
 2012
 2009
 2011
-2008
 
-RO 2013 5527, 2016 2387.
+RO 2013 5527, 2016 2387, 2018 2415.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (www.dfae.admin.ch/traites).
 
@@ -962,19 +954,23 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Jamaïque
 Jordanie
 Kenya
 Kiribati
 Lettonie
+Liban
 Libéria
 Lituanie
 Luxembourg*
+Madagascar
 Malaisie
 Malte*
 Maroc
 Maurice
 Mongolie
 Monténégro
+Myanmar
 Nicaragua
 Nigéria
 Nioué
@@ -1002,24 +998,24 @@ Serbie
 Sierra Leone
 Singapour*
 Slovaquie
-Slovénie
-Suède*
-Suisse
-Syrie*
 
+2 mai
 24 mars
 7 juillet
 29 juillet
 19 avril
+5 avril
 21 août
 14 septembre
 21 novembre
+11 juillet
 21 novembre
 12 novembre
 14 avril
 17 juillet
 28 septembre
 29 novembre
+19 janvier
 4 avril
 1er octobre
 18 mai
@@ -1047,28 +1043,28 @@ Syrie*
 21 novembre
 31 mars
 1er mai
-20 mai
-3 juin
-24 septembre
-24 avril
 
 0.814.294
 
 Entrée en vigueur
 
+2003 A
 2010 A
 2015 A
 2009 A
 2005 A
+2017 A
 2008 A
 2007 A
 2005 A
+2017 A
 2008 A
 2008 A
 2010
 2013 A
 2011 A
 2011 A
+2018 A
 2014 A
 2010 A
 2012 A
@@ -1096,24 +1092,24 @@ Entrée en vigueur
 2007 A
 2006 A
 2013 A
-2004 A
-2013
-2013 A
-2009 A
 
+21 novembre
 24 juin
 7 octobre
 29 octobre
 21 novembre
+5 juillet
 21 novembre
 21 novembre
 21 novembre
+11 octobre
 12 février
 12 février
 14 juillet
 17 octobre
 28 décembre
 29 février
+19 avril
 4 juillet
 1er janvier
 18 août
@@ -1141,24 +1137,24 @@ Entrée en vigueur
 21 novembre
 21 novembre
 1er août
-21 novembre
-3 septembre
-24 décembre
-24 juillet
 
+2008
 2010
 2015
 2009
 2008
+2017
 2008
 2008
 2008
+2017
 2009
 2009
 2010
 2013
 2011
 2012
+2018
 2014
 2011
 2012
@@ -1186,10 +1182,6 @@ Entrée en vigueur
 2008
 2008
 2013
-2008
-2013
-2013
-2009
 15
 
 0.814.294
@@ -1201,6 +1193,10 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Slovénie
+Suède*
+Suisse
+Syrie*
 Togo
 Tonga
 Tunisie*
@@ -1209,6 +1205,10 @@ Tuvalu
 Vanuatu
 Vietnam
 
+20 mai
+3 juin
+24 septembre
+24 avril
 23 avril
 18 septembre
 5 septembre
@@ -1219,6 +1219,10 @@ Vietnam
 
 Entrée en vigueur
 
+2004 A
+2013
+2013 A
+2009 A
 2012 A
 2003 A
 2011 A
@@ -1227,6 +1231,10 @@ Entrée en vigueur
 2008 A
 2010 A
 
+21 novembre
+3 septembre
+24 décembre
+24 juillet
 23 juillet
 21 novembre
 5 décembre
@@ -1235,6 +1243,10 @@ Entrée en vigueur
 21 novembre
 18 septembre
 
+2008
+2013
+2013
+2009
 2012
 2008
 2011
