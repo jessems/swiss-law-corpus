@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "554.1"
 title: "Kantonales Tierschutzgesetz"
 lang: "de"
-version: "2011-01-01"
-source: "https://zh.odat.ch/cc/554.1-071.html"
+version: "2018-06-01"
+source: "https://zh.odat.ch/cc/554.1-101.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22765"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -37,6 +37,10 @@ Dieses Gesetz regelt den Vollzug der eidgenössischen Tierschutzgesetzgebung[^2]
 <sup>2</sup> Die Kommission zählt höchstens elf Mitglieder. Je drei Mitglieder werden auf Vorschlag der Tierschutzorganisationen und der landwirtschaftlichen Organisationen gewählt.
 
 <sup>3</sup> Die Tierschutzkommission konstituiert sich selbst. Sie berät die vollziehenden Organe in den Fragen des Tierschutzes mit Ausnahme der Tierversuche. Sie kann Auskunft verlangen, Einsicht in Akten nehmen und Anträge stellen.
+
+<sup>4</sup> Sie erstattet Gutachten für Tierhalter, die Rechtsmittel gegen eine Verfügung des für das Veterinärwesen zuständigen Amtes ergreifen wollen.[^4]
+
+<sup>5</sup> Erhebt der Tierhalter Rekurs, entscheidet die Rechtsmittelinstanz im Rahmen der Kostenauflage über die Tragung der Gutachtenskosten. In den übrigen Fällen trägt der Tierhalter die Kosten.[^4]
 
 ###### § 4 Tierversuchskommission
 
@@ -94,7 +98,7 @@ Die Vollzugsorgane verfügen die Massnahmen zur Behebung von Mängeln der Tierha
 
 # V. Tierversuche
 
-###### § 12[^4] Bewilligungsverfahren
+###### § 12[^5] Bewilligungsverfahren
 
 <sup>1</sup> Die zuständige Direktion[^3] legt der Tierversuchskommission die Gesuche für Tierversuche mit erhöhtem Schweregrad zur Begutachtung vor.
 
@@ -137,13 +141,13 @@ Der Staat unterstützt und fördert die Erforschung von Methoden zur Verminderun
 
 <sup>4</sup> Die Untersuchung und Beurteilung der Übertretungen steht den Statthalterämtern zu.
 
-###### § 17[^5] Strafprozess
+###### § 17[^6] Strafprozess
 
-In Strafverfahren wegen Verletzung von Bestimmungen der Tierschutzgesetzgebung hat die zuständige Direktion volle Parteirechte im Sinne von Art. 104 Abs. 2 StPO[^6].
+In Strafverfahren wegen Verletzung von Bestimmungen der Tierschutzgesetzgebung hat die zuständige Direktion volle Parteirechte im Sinne von Art. 104 Abs. 2 StPO[^7].
 
 ###### § 18 Änderung bisherigen Rechts
 
-Das Verwaltungsrechtspflegegesetz vom 24. Mai 1959 wird wie folgt geändert: . . .[^7]
+Das Verwaltungsrechtspflegegesetz vom 24. Mai 1959 wird wie folgt geändert: . . .[^8]
 
 ###### § 19 Aufhebung bisherigen Rechts
 
@@ -151,13 +155,20 @@ Das Gesetz über den Tierschutz vom 30. November 1969 wird aufgehoben.
 
 ###### § 20 Inkrafttreten
 
-Dieses Gesetz untersteht der Volksabstimmung. Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens[^8].
+Dieses Gesetz untersteht der Volksabstimmung. Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens[^9].
+
+# Übergangsbestimmung zur Änderung vom 6. Februar 2017
+
+(OS 73, 173)
+
+§ 3 Abs. 4 und 5 gelten während zehn Jahren ab Inkrafttreten.
 
 [^1]: OS 51, 728.
 [^2]: SR 455.
 [^3]: Fassung gemäss G vom 15. März 1998 (OS 54, 517). In Kraft seit 1. August 1998 (OS 54, 624).
-[^4]: Fassung gemäss G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli 2010.
-[^5]: Fassung gemäss G über die Anpassung der kantonalen Behördenorganisation und des kantonalen Prozessrechts in Zivil- und Strafsachen an die neuen Prozessgesetze des Bundes vom 10. Mai 2010 (OS 65, 520, 585; ABl 2009, 1489). In Kraft seit 1. Januar 2011.
-[^6]: SR 312.0.
-[^7]: Text siehe OS 51, 731.
-[^8]: In Kraft gesetzt auf 1. April 1992 (OS 52, 79).
+[^4]: Eingefügt durch G vom 6. Februar 2017 (OS 73, 173; ABl 2015-02-27). In Kraft seit 1. Juni 2018. Gültig vom 1. Juni 2018 bis 31. Mai 2028.
+[^5]: Fassung gemäss G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli 2010.
+[^6]: Fassung gemäss G über die Anpassung der kantonalen Behördenorganisation und des kantonalen Prozessrechts in Zivil- und Strafsachen an die neuen Prozessgesetze des Bundes vom 10. Mai 2010 (OS 65, 520, 585; ABl 2009, 1489). In Kraft seit 1. Januar 2011.
+[^7]: SR 312.0.
+[^8]: Text siehe OS 51, 731.
+[^9]: In Kraft gesetzt auf 1. April 1992 (OS 52, 79).
