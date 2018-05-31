@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "145.1"
 title: "Verordnung über die Vergütungen an Kommissionen und Experten der staatlichen Verwaltung"
 lang: "de"
-version: "2018-04-01"
-source: "https://www.lexfind.ch/tolv/73711/de"
+version: "2018-06-01"
+source: "https://www.lexfind.ch/tolv/73714/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14587"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Gesetzessammlung des Kantons St.Gallen
 Verordnung
 über die Vergütungen an Kommissionen und Experten der
 staatlichen Verwaltung
-vom 10. Februar 1970 (Stand 1. April 2018)
+vom 10. Februar 1970 (Stand 1. Juni 2018)
 
 Landammann und Regierung des Kantons St.Gallen
 erlassen*
@@ -31,7 +31,7 @@ Geltungsbereich
 
 Diese Verordnung regelt die Vergütungen an Kommissionen und Experten der
 staatlichen Verwaltung, soweit nicht die Regierung in anderen Verordnungen
-oder von Fall zu Fall besondere Regelungen trif.
+oder von Fall zu Fall besondere Regelungen trifft.
 1
 
 Bestehen besondere Verordnungen der Regierung, so wird diese Verordnung ergänzend angewendet.
@@ -88,17 +88,17 @@ Im Einvernehmen mit dem Personalamt können Experten nach Stunden entschädigt w
 1
 
 Art. 4*
-1
 
 Ansätze
 
-Die Ansätze richten sich nach den Anhängen A, B und C dieser Verordnung.
+Die Ansätze richten sich nach den Anhängen A, B, C und D dieser Verordnung.*
+1
 
 Es werden vergütet:
 a) ein volles Taggeld für einen Zeitaufwand von fünf und mehr Stunden;
 b) ein halbes Taggeld für einen Zeitaufwand von zwei bis fünf Stunden;
 c) ein Viertel eines Taggeldes für einen Zeitaufwand von weniger als zwei Stunden;
-d) ein Fünfel eines Taggeldes bei Entschädigung nach Stunden.
+d) ein Fünftel eines Taggeldes bei Entschädigung nach Stunden.
 2
 
 Art. 5*
@@ -124,13 +124,13 @@ Art. 5bis*
 Art. 6
 
 Reisevergütungen
-a) öffentliche Verkehrsmiittel
+a) öffentliche Verkehrsmittel
 
-Für Fahrten mit Bahn, Schif oder anderen öfentlichen Verkehrsmitteln werden
+Für Fahrten mit Bahn, Schiff oder anderen öffentlichen Verkehrsmitteln werden
 die tatsächlichen Kosten vergütet.
 1
 
-Kommissionsmitgliedern und Experten, die häufg Amtsreisen mit öfentlichen
+Kommissionsmitgliedern und Experten, die häufig Amtsreisen mit öffentlichen
 Verkehrsmitteln zu machen haben, werden die Kosten des entsprechenden Abonnementes vergütet.
 2
 
@@ -147,8 +147,8 @@ Durch die Vergütung werden alle Kosten abgegolten, einschliesslich der Aufwendu
 Auf den Dienstreisen hat der Fahrzeughalter nach Möglichkeit andere Kommis sionsmitglieder und Experten mitzunehmen.
 3
 
-Für Dienstreisen, die mit öfentlichen Verkehrsmitteln ohne wesentlich grösseren Zeitaufwand und ohne andere Nachteile billiger ausgeführt werden könnten,
-werden nur die Kosten der Benützung des öfentlichen Verkehrsmittels vergütet.
+Für Dienstreisen, die mit öffentlichen Verkehrsmitteln ohne wesentlich grösseren Zeitaufwand und ohne andere Nachteile billiger ausgeführt werden könnten,
+werden nur die Kosten der Benützung des öffentlichen Verkehrsmittels vergütet.
 4
 
 Art. 8
@@ -162,14 +162,14 @@ Kosten eines vom Vorsitzenden angeordneten Mietwagens vergütet.
 
 Art. 9*
 
-Unterkunft und Verpfegung
+Unterkunft und Verpflegung
 a) Vergütung für Übernachten
 
 Für auswärtiges Übernachten einschliesslich Frühstück werden die tatsächlichen, angemessenen Auslagen vergütet.
 1
 
 Diese Vergütung darf nur ausbezahlt werden, wenn eine Rückkehr zum Wohnort am gleichen Tag nicht mehr möglich oder das Übernachten aus Rücksicht auf
-die auswärts zu behandelnden Geschäfe notwendig ist.
+die auswärts zu behandelnden Geschäfte notwendig ist.
 2
 
 Art. 10
@@ -184,9 +184,9 @@ Die Mahlzeitenvergütung richtet sich nach der Spesenverordnung vom 6. Dezember 
 145.1
 Art. 11*
 
-c) miehrtägige Sitzungen und Tagungen
+c) mehrtägige Sitzungen und Tagungen
 
-Bei mehrtägigen Sitzungen oder Tagungen kann der Staat die Verpfegungsund Unterkunfskosten übernehmen.
+Bei mehrtägigen Sitzungen oder Tagungen kann der Staat die Verpflegungsund Unterkunftskosten übernehmen.
 1
 
 Art. 12
@@ -282,17 +282,16 @@ Vergütungen für besondere Verrichtungen
 
 Für nachstehende Arbeiten werden als Vergütungen ausgerichtet:
 a) Protokollführung, je Sitzung: Fr. 90.–
-b) Visitationsbericht von Mitgliedern der Bezirksschulräte sowie von nebenamtlichen Lehrer- und Fachberatern: Fr. 30.–
-c) Gesamtbericht von nebenamtlichen Lehrer- und Fachberatern: Fr. 30.–
+b)* …
+c)* …
 1
 
 Art. 19*
 
 Stundenentschädigung
 
-Die Mitglieder der Bezirksschulräte, die nebenamtlichen Lehrer- und Fachberater sowie die Mitglieder von Jugendschutzkommissionen mit individuellen
-Betreuungsaufgaben werden nach Stunden entschädigt, wenn der Zeitaufwand
-nicht mehr als vier Stunden beträgt.
+Die Mitglieder von Jugendschutzkommissionen mit individuellen Betreuungsaufgaben werden nach Stunden entschädigt, wenn der Zeitaufwand nicht mehr
+als vier Stunden beträgt.*
 1
 
 …*
@@ -318,7 +317,7 @@ Art. 21
 
 (3.)
 
-Aufebung bisherigen Rechtes
+Aufhebung bisherigen Rechtes
 
 Es werden aufgehoben:
 a) die Verordnung über die Entschädigungen staatlicher Kommissionen und
@@ -381,11 +380,11 @@ nGS 2, 443.
 Überholt durch Art. 43 der Sonderschulverordnung, sGS 213.951.
 sGS 385.11.
 Überholt durch Art. 24 der VV zum FvG, sGS 554.11.
-Überholt durch Art. 28 lit. d der Schifahrtsverordnung, sGS 714.11.
+Überholt durch Art. 28 lit. d der Schiffahrtsverordnung, sGS 714.11.
 sGS 853.15.
 sGS 211.51.
-Gegenstandslos infolge Aufebung des Erlasses.
-Gegenstandslos infolge Aufebung des Erlasses.
+Gegenstandslos infolge Aufhebung des Erlasses.
+Gegenstandslos infolge Aufhebung des Erlasses.
 
 145.1
 
@@ -399,6 +398,7 @@ Art. 2
 Art. 2bis
 Art. 3
 Art. 4
+Art. 4, Abs. 1
 Art. 5
 Art. 5bis
 Art. 5bis
@@ -418,15 +418,18 @@ Gliederungstitel 2.2.
 Art. 17
 Art. 18
 Art. 18
+Art. 18, Abs. 1, b)
+Art. 18, Abs. 1, c)
 Art. 19
+Art. 19, Abs. 1
 Gliederungstitel 2.2bis.
 Gliederungstitel 2.2bis.
 Art. 19bis
 Gliederungstitel 2.3.
 Art. 20
 Anhang A
+Anhang A
 Anhang B
-Anhang C
 
 Änderungstyp
 Grunderlass
@@ -438,6 +441,7 @@ eingefügt
 geändert
 geändert
 geändert
+geändert
 eingefügt
 aufgehoben
 geändert
@@ -455,6 +459,9 @@ geändert
 aufgehoben
 aufgehoben
 geändert
+geändert
+aufgehoben
+aufgehoben
 geändert
 geändert
 eingefügt
@@ -475,6 +482,7 @@ nGS-Fundstelle
 23-67
 23-67
 23-67
+2018-042
 23-67
 16-76
 23-67
@@ -494,15 +502,18 @@ nGS-Fundstelle
 23-67
 23-67
 31–114
+2018-042
+2018-042
 23-67
+2018-042
 9, 111
 23-67
 9, 111
 23-67
 23-67
 2018-031
+2018-042
 2018-019
-2013-002
 
 Erlassdatum
 10.02.1970
@@ -513,6 +524,7 @@ Erlassdatum
 16.08.1988
 16.08.1988
 16.08.1988
+08.05.2018
 16.08.1988
 23.06.1981
 16.08.1988
@@ -532,15 +544,18 @@ Erlassdatum
 16.08.1988
 16.08.1988
 19.11.1996
+08.05.2018
+08.05.2018
 16.08.1988
+08.05.2018
 12.06.1973
 16.08.1988
 12.06.1973
 16.08.1988
 16.08.1988
 03.04.2018
+08.05.2018
 23.01.2018
-11.06.2013
 
 Vollzugsbeginn
 01.03.1970
@@ -551,6 +566,7 @@ keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
+01.06.2018
 keine Angabe
 keine Angabe
 keine Angabe
@@ -570,19 +586,40 @@ keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
+01.06.2018
+01.06.2018
 keine Angabe
+01.06.2018
 keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
 01.04.2018
+01.06.2018
 01.01.2018
-01.08.2013
 
 7
 
 145.1
+Bestimmung
+Anhang C
+Anhang D
+
+Änderungstyp
+Inhalt geändert
+eingefügt
+
+nGS-Fundstelle
+2013-002
+2018-042
+
+Erlassdatum Vollzugsbeginn
+11.06.2013
+01.08.2013
+08.05.2018
+01.06.2018
+
 * Änderungstabelle - Nach Erlassdatum
 Erlassdatum
 10.02.1970
@@ -621,6 +658,7 @@ Erlassdatum
 11.06.2013
 23.01.2018
 03.04.2018
+08.05.2018
 
 8
 
@@ -661,6 +699,7 @@ keine Angabe
 01.08.2013
 01.01.2018
 01.04.2018
+01.06.2018
 
 Bestimmung
 Erlass
@@ -699,6 +738,7 @@ Art. 16, Abs. 1
 Anhang C
 Anhang B
 Anhang A
+Art. 4, Abs. 1
 
 Änderungstyp
 Grunderlass
@@ -737,6 +777,7 @@ geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
+geändert
 
 nGS-Fundstelle
 43–50
@@ -775,6 +816,45 @@ nGS-Fundstelle
 2013-002
 2018-019
 2018-031
+2018-042
+
+145.1
+Erlassdatum
+08.05.2018
+08.05.2018
+08.05.2018
+08.05.2018
+08.05.2018
+
+Vollzugsbeginn
+01.06.2018
+01.06.2018
+01.06.2018
+01.06.2018
+01.06.2018
+
+Bestimmung
+Art. 18, Abs. 1, b)
+Art. 18, Abs. 1, c)
+Art. 19, Abs. 1
+Anhang A
+Anhang D
+
+Änderungstyp
+aufgehoben
+aufgehoben
+geändert
+Inhalt geändert
+eingefügt
+
+nGS-Fundstelle
+2018-042
+2018-042
+2018-042
+2018-042
+2018-042
+
+9
 
 145.1
 Anhang A1
@@ -782,7 +862,7 @@ Anhang A1
 Taggeld von Fr. 175.– (Art. 4 Abs. 1 der Verordnung)
 Nr.
 
-100
+1002
 110
 120
 130
@@ -790,12 +870,13 @@ Nr.
 170
 180
 190
-2002
+2003
 
 1
 2
+3
 
-Erziehungsrat
+…
 Gesundheitsrat
 Präsidenten des kantonalen Einigungsamtes
 Prüfungsexperten der Pädagogischen Hochschule
@@ -806,6 +887,7 @@ Ethikkommission
 Fachkommission für Gesundheitsfragen im Asylbereich
 
 Ganzer Anhang geändert durch XI. Nachtrag vom 22. Januar 2008, nGS 43–49.
+Aufgebogen durch XVI. Nachtrag vom 8. Mai 2018, nGS 2018-042
 Geändert durch XV. Nachtrag vom 3. April 2018, nGS 2018-031.
 
 145.1
@@ -981,3 +1063,17 @@ Verwaltungskommission der Versicherungskasse für das Staatspersonal
 30. Oktober 2007, nGS 42–101 (sGS 141.3).
 2
 Fassung gemäss XIII. Nachtrag vom 11. Juni 2013, nGS 2013-002.
+
+145.1
+Anhang D1
+
+Taggeld von Fr. 400.– (Art. 4 Abs. 1 der Verordnung)
+Nr.
+
+100
+
+1
+
+Erziehungsrat
+
+Eingefügt durch XVI. Nachtrag vom 8. Mai 2008, nGS 2018-042.
