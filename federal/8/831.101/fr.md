@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/63/1185_1183_1185"
 title: "Règlement du 31 octobre 1947 sur l'assurance-vieillesse et survivants (RAVS)"
 short: "RAVS"
 lang: "fr"
-version: "2017-09-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/63/1185_1183_1185/20170905/fr/pdf-a/fedlex-data-admin-ch-eli-cc-63-1185_1183_1185-20170905-fr-pdf-a.pdf"
+version: "2018-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/63/1185_1183_1185/20180601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-63-1185_1183_1185-20180601-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’assurance-vieillesse et survivants
 831.101
 
 (RAVS)1
-du 31 octobre 1947 (Etat le 5 septembre 2017)
+du 31 octobre 1947 (Etat le 1er juin 2018)
 
 Le Conseil fédéral suisse,
 vu l’art. 81 de la loi fédérale du 6 octobre 2000 sur la partie générale du droit des
@@ -3116,9 +3116,9 @@ Art. 56255
 Montant de la réduction
 
 1 La rente est réduite de la contre-valeur de la rente anticipée.
-2 Jusqu’à l’âge de la retraite, ce montant correspond à 6,8 pour cent par année d’an-
+2 Jusqu’à l’âge de la retraite, ce montant correspond à 6,8 % par année d’anticipation
 
-ticipation de la rente anticipée.
+de la rente anticipée.
 3 Après l’accomplissement de l’âge de la retraite, ce montant correspond à 6,8 % par
 
 année d’anticipation de la somme des rentes non réduites, divisée par le nombre de
@@ -4948,7 +4948,7 @@ les organes d’exécution, de contrôle ou de surveillance:
 19 mars 1965 sur les prestations complémentaires à l’assurance-vieillesse, survivants et invalidité405,
 3. du régime des allocations pour perte de gain au sens de la loi fédérale
 du 25 septembre 1952 sur les allocations pour perte de gain406,
-4. du régime des allocations familiales dans l’agriculture instauré par la la
+4. du régime des allocations familiales dans l’agriculture instauré par la
 LFA407,
 5. de l’assurance-chômage en vertu de la loi fédérale du 25 juin 1982 sur
 l’assurance-chômage408,
@@ -5861,11 +5861,9 @@ registre des prestations en cours les renseignements que lui demande
 l’OFAS;
 e.491 recevoir les avis de décès envoyés par les offices de l’état civil et les remettre aux caisses de compensation s’ils concernent des bénéficiaires de prestations dont les noms figurent au registre central;
 f.492 gérer un registre central de tous les bénéficiaires de prestations complémentaires qui ne touchent pas de rente de l’AVS ou de l’AI;
-g.493 effectuer la comparaison des données conformément à l’art. 93 LAVS.
-1bis La CdC compare les données de l’assurance-chômage fournies par le SECO d’ici
-
-au 31 mars de l’année qui suit la période de décompte avec celles fournies par les
-caisses de compensation. Elle communique mensuellement le résultat de la compa-
+g.493 effectuer la comparaison des données conformément à l’art. 93 LAVS;
+h.494 gérer le service de pseudonymisation visé à l’art. 31, al. 1, let. c, de la loi
+fédérale du 18 mars 2016 sur l’enregistrement des maladies oncologiques495.
 
 484
 485
@@ -5877,6 +5875,8 @@ caisses de compensation. Elle communique mensuellement le résultat de la compa-
 491
 492
 493
+494
+495
 
 86
 
@@ -5898,18 +5898,22 @@ Introduite par le ch. I de l’O du 29 nov. 1995, en vigueur depuis le 1er janv.
 (RO 1996 668).
 Introduite par le ch. I de l’O du 20 nov. 2013, en vigueur depuis le 1er janv. 2014
 (RO 2013 4519).
+Introduite par le ch. 2 de l’annexe 2 à l’O du 11 avr. 2018 sur l’enregistrement des maladies oncologiques, en vigueur depuis le 1er juin 2018 (RO 2018 2019).
+RS 818.33
 
 Assurance-vieillesse et survivants. R
 
 831.101
 
-raison au SECO au cours de l’année qui suit la période de décompte, la première fois
-d’ici au 15 avril et la dernière fois d’ici au 15 novembre.494
-2 …495
+1bis La CdC compare les données de l’assurance-chômage fournies par le SECO d’ici
+au 31 mars de l’année qui suit la période de décompte avec celles fournies par les
+caisses de compensation. Elle communique mensuellement le résultat de la comparaison au SECO au cours de l’année qui suit la période de décompte, la première fois
+d’ici au 15 avril et la dernière fois d’ici au 15 novembre.496
+2 …497
 3 La CdC établit chaque année, à l’intention de l’OFAS, un rapport détaillé sur
 
 l’exécution des tâches qui lui incombent en vertu de l’al. 1.
-Art. 175496
+Art. 175498
 
 Organisation
 
@@ -5922,35 +5926,28 @@ DFI et OFAS
 
 1 Le DFI est chargé de l’exécution des tâches ressortissant au Conseil fédéral aux
 
-termes des art. 76 LPGA et 72 LAVS.497 Il peut confier certaines de ces tâches à
+termes des art. 76 LPGA et 72 LAVS.499 Il peut confier certaines de ces tâches à
 l’OFAS pour qu’il s’en acquitte de manière indépendante.
 2 L’OFAS peut, en général et dans des cas particuliers, donner aux services chargés
 
 d’appliquer la législation sur l’assurance des instructions garantissant l’uniformité de
-cette application.498
-3 …499
+cette application.500
+3 …501
 4 L’OFAS règle la collaboration entre les caisses de compensation et la CdC et veille
 
 à l’utilisation rationnelle des installations techniques. Les prescriptions qui touchent
 à l’organisation et à l’activité de la CdC sont arrêtées avec l’accord de
-l’Administration fédérale des finances.500
-5 …501
+l’Administration fédérale des finances.502
+5 …503
 
-Art. 177
-
-Commission fédérale pour l’AVS et l’AI502
-
-1 Les membres de la Commission sont élus pour une durée de quatre ans.
-494
-495
 496
 497
 498
 499
 500
 501
-
 502
+503
 
 Introduit par le ch. I de l’O du 20 nov. 2013, en vigueur depuis le 1er janv. 2014
 (RO 2013 4519).
@@ -5967,24 +5964,26 @@ ch. I de l’O du 21 janv. 1987, en vigueur depuis le 1er juil. 1987 (RO 1987 44
 Introduit par le ch. 20 de l’annexe à l’O du 3 fév. 1993 sur les autorités dont les décisions
 peuvent être déférées au TF ou au TFA [RO 1993 901]. Abrogé par le ch. I de l’O du 11
 sept. 2002, avec effet au 1er janv. 2003 (RO 2002 3710).
-Nouvelle dénomination selon le ch. II let. a de l’ACF du 10 janv. 1969, en vigueur depuis
-le 1er janv. 1969 (RO 1969 135).
 
 87
 
 831.101
+Art. 177
 
 Assurance-vieillesse et survivants, assurance-invalidité
 
+Commission fédérale pour l’AVS et l’AI504
+
+1 Les membres de la Commission sont élus pour une durée de quatre ans.
 2 La Commission établit elle-même son règlement.
 3 L’OFAS assume le secrétariat de la Commission.
 
-Art. 178503
+Art. 178505
 
 Rapport de gestion des caisses de compensation
 
-Les caisses de compensation doivent adresser chaque année à l’OFAS, et conformément aux instructions de celui-ci, un rapport de gestion. …504
-Art. 179505
+Les caisses de compensation doivent adresser chaque année à l’OFAS, et conformément aux instructions de celui-ci, un rapport de gestion. …506
+Art. 179507
 
 Mesures en cas d’insuffisance dans la gestion
 
@@ -6009,34 +6008,40 @@ Les frais en sont à la charge de la caisse de compensation.
 incombant à la caisse de compensation seront exécutées conformément aux prescriptions. Le commissaire doit remettre un rapport final au DFI.
 
 Chapitre V …
-Art. 181 à 199506
+Art. 181 à 199508
 
-503
-
-Nouvelle teneur selon le ch. I de l’ACF du 20 avr. 1951, en vigueur depuis le
-1er janv. 1951 (RO 1951 396).
-504 Dernière phrase abrogée par le ch. I de l’ACF du 15 janv. 1971, avec effet au
-1er janv. 1971 (RO 1971 29).
-505 Nouvelle teneur selon le ch. I de l’ACF du 30 déc. 1953, en vigueur depuis le
-1er janv. 1954 (RO 1954 226).
-506 Abrogés par l’art. 61 de l’O du 18 avr. 1984 sur la prévoyance professionnelle vieillesse,
-survivants et invalidité, avec effet au 1er janv. 1985 (RO 1984 543).
+504
+505
+506
+507
+508
 
 88
+
+Nouvelle dénomination selon le ch. II let. a de l’ACF du 10 janv. 1969, en vigueur depuis
+le 1er janv. 1969 (RO 1969 135).
+Nouvelle teneur selon le ch. I de l’ACF du 20 avr. 1951, en vigueur depuis le
+1er janv. 1951 (RO 1951 396).
+Dernière phrase abrogée par le ch. I de l’ACF du 15 janv. 1971, avec effet au
+1er janv. 1971 (RO 1971 29).
+Nouvelle teneur selon le ch. I de l’ACF du 30 déc. 1953, en vigueur depuis le
+1er janv. 1954 (RO 1954 226).
+Abrogés par l’art. 61 de l’O du 18 avr. 1984 sur la prévoyance professionnelle vieillesse,
+survivants et invalidité, avec effet au 1er janv. 1985 (RO 1984 543).
 
 Assurance-vieillesse et survivants. R
 
 831.101
 
 Chapitre VI Le contentieux
-Art. 200507
+Art. 200509
 
 Compétence particulière
 
 Si un recourant qui est obligatoirement assuré est domicilié à l’étranger, le tribunal
 des assurances du canton dans lequel l’employeur de l’assuré a son siège est compétent pour connaître du recours.
-Art. 200bis 508
-Art. 201509
+Art. 200bis 510
+Art. 201511
 
 Droits de recours des autorités
 
@@ -6048,19 +6053,19 @@ contre les jugements rendus par le Tribunal administratif fédéral.
 2 Les jugements doivent être notifiés par lettre recommandée aux autorités ayant
 
 qualité pour recourir.
-Art. 202510
-Art. 203511
-Art. 203a512
-Art. 204513
+Art. 202512
+Art. 203513
+Art. 203a514
+Art. 204515
 
-507
-508
 509
-
 510
 511
+
 512
 513
+514
+515
 
 Nouvelle teneur selon le ch. I de l’O du 11 sept. 2002, en vigueur depuis le 1er janv. 2003
 (RO 2002 3710).
@@ -6082,7 +6087,7 @@ législatifs des cantons par la Confédération, avec effet au 1er févr. 1991 (
 831.101
 
 Chapitre VII
-Art. 205514
+Art. 205516
 
 Assurance-vieillesse et survivants, assurance-invalidité
 
@@ -6095,7 +6100,7 @@ présent règlement recevra de la caisse de compensation une sommation écrite m
 2 Les taxes de sommation sont exécutoires dès leur prononcé et peuvent faire l’objet
 
 d’une compensation.
-Art. 206515
+Art. 206517
 
 Utilisation des taxes de sommation, des amendes d’ordre,
 des intérêts moratoires et des suppléments
@@ -6103,7 +6108,7 @@ des intérêts moratoires et des suppléments
 Le produit des taxes de sommation et des amendes d’ordre ainsi qu’un cinquième
 des intérêts moratoires et des suppléments visés à l’art. 14bis LAVS sont acquis à la
 caisse de compensation; ils servent à couvrir les frais d’administration.
-Art. 207516
+Art. 207518
 
 Prescription
 
@@ -6123,21 +6128,21 @@ Obligation de renseigner
 1 Les caisses de compensation et les employeurs doivent permettre aux bureaux de
 
 révision et de contrôle de prendre connaissance de leurs livres et pièces et leur donner tous les renseignements nécessaires pour que puissent être remplies les tâches de
-révision et de contrôle.517
+révision et de contrôle.519
 2 Les personnes exerçant une activité lucrative indépendante, les personnes n’exer-
 
 çant aucune activité lucrative et les salariés dont l’employeur n’est pas tenu de payer
 des cotisations doivent fournir aux caisses de compensation des renseignements
 
-514
+516
 
 Nouvelle teneur selon le ch. I de l’O du 1er mars 2000, en vigueur depuis le 1er janv. 2001
 (RO 2000 1441).
-515 Nouvelle teneur selon le ch. 2 de l’annexe à l’O du 6 sept. 2006 sur le travail au noir, en
+517 Nouvelle teneur selon le ch. 2 de l’annexe à l’O du 6 sept. 2006 sur le travail au noir, en
 vigueur depuis le 1er janv. 2008 (RO 2007 373).
-516 Nouvelle teneur selon le ch. I de l’ACF du 20 avr. 1951, en vigueur depuis le
+518 Nouvelle teneur selon le ch. I de l’ACF du 20 avr. 1951, en vigueur depuis le
 1er janv. 1951 (RO 1951 396).
-517 Nouvelle teneur selon l’art. 61 de l’O du 18 avr. 1984 sur la prévoyance professionnelle
+519 Nouvelle teneur selon l’art. 61 de l’O du 18 avr. 1984 sur la prévoyance professionnelle
 vieillesse, survivants et invalidité, en vigueur depuis le 1er janv. 1985 (RO 1984 543).
 
 90
@@ -6150,17 +6155,17 @@ conformes à la vérité, dans la mesure où ces renseignements sont nécessaire
 3 Les caisses de compensation, les employeurs et tous les autres organes et person-
 
 nes chargés de l’exécution de la LAVS ou du contrôle de cette exécution, ainsi que
-les assurés, sont tenus de donner à l’OFAS tous les renseignements et de lui communiquer toutes les pièces dont il a besoin dans l’exercice de sa surveillance.518
-Art. 209bis 519 Litiges concernant la communication de données
+les assurés, sont tenus de donner à l’OFAS tous les renseignements et de lui communiquer toutes les pièces dont il a besoin dans l’exercice de sa surveillance.520
+Art. 209bis 521 Litiges concernant la communication de données
 L’OFAS statue par une décision sur les litiges concernant la communication de
 données au sens de l’art. 50a LAVS.
-Art. 209ter 520 Frais de communication et de publication de données
+Art. 209ter 522 Frais de communication et de publication de données
 1 Un émolument est perçu dans les cas visés à l’art. 50a, al. 4, LAVS, lorsque la
 
 communication de données nécessite de nombreuses copies ou autres reproductions
 ou des recherches particulières. Le montant de cet émolument équivaut à ceux des
 art. 14 et 16 de l’ordonnance du 10 septembre 1969 sur les frais et indemnités en
-procédure administrative521.
+procédure administrative523.
 2 Un
 
 émolument couvrant les frais est perçu pour les publications au sens de
@@ -6169,16 +6174,16 @@ l’art. 50a, al. 3, LAVS.
 3 L’émolument peut être réduit ou remis si la personne assujettie est dans la gêne ou
 
 pour d’autres justes motifs.
-Art. 210522
+Art. 210524
 
 Formules
 
 1 L’OFAS désigne et édite les formules officielles. Il peut prescrire l’emploi d’autres
 
 formules uniformes.
-2 …523
+2 …525
 
-Art. 211524
+Art. 211526
 
 Affranchissement à forfait
 
@@ -6187,13 +6192,13 @@ Affranchissement à forfait
 les paiements internes des caisses de compensation et de la CdC. Il peut être étendu
 à d’autres organes, ainsi qu’aux envois postaux et aux paiements des caisses de
 
-518
-519
 520
 521
 522
 523
 524
+525
+526
 
 Nouvelle teneur selon l’art. 61 de l’O du 18 avr. 1984 sur la prévoyance professionnelle
 vieillesse, survivants et invalidité, en vigueur depuis le 1er janv. 1985 (RO 1984 543).
@@ -6218,11 +6223,11 @@ compensation se rapportant aux tâches qui leur sont confiées conformément à 
 63, al. 4, LAVS.
 2 L’OFAS réglera les modalités d’application d’entente avec l’unité d’affaires Post-
 
-finance de La Poste Suisse.525
+finance de La Poste Suisse.527
 3 Les abus seront punis comme les détournements de taxe selon l’art. 62 de la loi
 
-fédérale du 2 octobre 1924 sur le Service des postes526.
-Art. 211bis 527 Contributions du Fonds de compensation de l’AVS
+fédérale du 2 octobre 1924 sur le Service des postes528.
+Art. 211bis 529 Contributions du Fonds de compensation de l’AVS
 pour l’information des assurés
 1 Le Fonds de compensation de l’assurance-vieillesse et survivants verse des contri-
 
@@ -6233,12 +6238,12 @@ se faire assister par des organisations externes.
 3 Le DFI approuve le montant qui peut être prélevé pour l’information des assurés.
 
 Le conseil d’administration du Fonds de compensation est entendu.
-Art. 211ter 528 Exécution de la procédure de décompte simplifiée
+Art. 211ter 530 Exécution de la procédure de décompte simplifiée
 1 Le
 
 Fonds de compensation de l’assurance-vieillesse et survivants accorde des
 contributions aux caisses de compensation pour les frais initiaux liés à l’introduction
-de la procédure simplifiée prévue aux art. 2 et 3 LTN529. L’OFAS est chargé de la
+de la procédure simplifiée prévue aux art. 2 et 3 LTN531. L’OFAS est chargé de la
 conception et de la coordination des contributions.
 
 2 Le
@@ -6253,14 +6258,14 @@ et de la coordination des subsides.
 3 Le montant à prélever dans le Fonds de compensation de l’assurance-vieillesse et
 
 survivants est soumis à l’approbation du DFI en cas d’augmentation du montant du
-subside forfaitaire visé à l’al. 2.530
-525
-526
-
+subside forfaitaire visé à l’al. 2.532
 527
 528
+
 529
 530
+531
+532
 
 92
 
@@ -6269,7 +6274,7 @@ Nouvelle teneur selon le ch. II 58 de l’O du 1er déc. 1997, en vigueur depuis
 [RS 7 752; RO 1949 849 art. 1, 1967 1533 ch. I, II, 1969 1137 ch. II, 1972 2720,
 1974 1857 annexe ch. 17, 1975 2027, 1977 2117, 1979 1170 ch. VI, 1986 1974 art. 54
 ch. 4, 1993 901 annexe ch. 17 3128 art. 22, 1995 5489. RO 1997 2452 app. ch. 1]. Voir
-actuellement la LF du 30 avr. 1997 sur la poste (RS 783.0).
+actuellement la LF du 17 déc. 2010 sur la poste (RS 783.0).
 Introduit par le ch. I de l’O du 16 sept. 1996, en vigueur depuis le 1er janv. 1997
 (RO 1996 2758).
 Introduit par le ch. 2 de l’annexe à l’O du 6 sept. 2006 sur le travail au noir, en vigueur
@@ -6280,7 +6285,7 @@ Nouvelle teneur selon le ch. I de l’O du 26 oct. 2016, en vigueur depuis le 1e
 
 Assurance-vieillesse et survivants. R
 
-Art. 211quater531
+Art. 211quater533
 
 831.101
 
@@ -6289,24 +6294,24 @@ Indemnités pour les frais de poursuite irrécouvrables
 1 Le fonds de compensation de l’assurance-vieillesse et survivants rembourse aux
 
 caisses de compensation les avances de frais qu’elles ont versées pour les poursuites
-en vertu de l’art. 68 LP532, si le débiteur ne les paie pas et qu’un acte de défaut de
+en vertu de l’art. 68 LP534, si le débiteur ne les paie pas et qu’un acte de défaut de
 biens a été délivré.
 2 L’OFAS est chargé de l’exécution et du contrôle.
 
-Art. 212533
+Art. 212535
 
 Examen périodique
 
 1 L’OFAS examine périodiquement les bases techniques de l’assurance. Les direc-
 
 tives applicables à cet effet seront soumises à l’approbation d’une sous-commission
-de la Commission.534
+de la Commission.536
 2 Les bases de calcul seront élaborées en premier lieu d’après les données statisti-
 
 ques dont dispose la CdC; ces données seront dépouillées sur ordre de l’OFAS et
 selon ses instructions. Le dépouillement pourra se faire suivant la méthode des
 sondages effectués sur une partie adéquate des données statistiques.
-Art. 212bis 535 Rapport de l’OFAS
+Art. 212bis 537 Rapport de l’OFAS
 L’OFAS présentera un rapport sur chaque exercice annuel de l’assurance-vieillesse
 et survivants. Ce rapport sera publié, après avoir reçu l’approbation du Conseil
 fédéral.
@@ -6318,7 +6323,7 @@ Les comptes qui doivent être présentés par le conseil d’administration du F
 compensation de l’assurance-vieillesse et survivants en vertu de l’art. 109 LAVS
 sont soumis pour approbation au Conseil fédéral. qui en ordonne la publication après
 les avoir approuvés.
-Art. 214536
+Art. 214538
 
 Réserve devant figurer au compte d’Etat
 
@@ -6327,12 +6332,12 @@ Réserve devant figurer au compte d’Etat
 prévue à l’art. 111 LAVS doit figurer au compte d’Etat.
 2 La réserve est administrée par le DFF.
 
-531
-532
 533
 534
 535
 536
+537
+538
 
 Introduit par le ch. I de l’O du 30 sept. 2009, en vigueur depuis le 1er janv. 2010
 (RO 2009 5183).
@@ -6354,10 +6359,10 @@ Assurance-vieillesse et survivants, assurance-invalidité
 
 Chapitre VIII
 Les subventions pour la construction d’établissements et d’autres
-installations pour personnes âgées537
-Art. 215 à 219538
-Art. 220539
-Art. 221540
+installations pour personnes âgées539
+Art. 215 à 219540
+Art. 220541
+Art. 221542
 
 Remboursement de la subvention
 
@@ -6373,20 +6378,20 @@ moment où la subvention a été détournée de son but.
 
 registre foncier; ce droit est au dernier rang des droits de gages existants.
 
-Chapitre IX541
+Chapitre IX543
 Les subventions pour l’encouragement de l’aide à la vieillesse
-Art. 222542
+Art. 222544
 
 Bénéficiaires
 
 1 Ont droit aux subventions les organisations qui sont actives au plan national et:
 
-537
-538
 539
 540
 541
 542
+543
+544
 
 94
 
@@ -6425,12 +6430,12 @@ portant sur les objectifs à atteindre et les prestations à prendre en compte, 
 durée de quatre ans au maximum.
 3 L’assurance participe proportionnellement aux subventions de l’assurance-invali-
 
-dité aux organisations de l’aide privée aux invalides au sens de l’art. 74 LAI543 qui
+dité aux organisations de l’aide privée aux invalides au sens de l’art. 74 LAI545 qui
 fournissent dans une mesure considérable des prestations dans l’intérêt de personnes
 qui n’ont été atteintes dans leur santé qu’après l’âge de la retraite. Le montant de la
 participation de l’assurance est déterminé selon les dispositions de l’art. 108quater
-RAI544.
-Art. 223545
+RAI546.
+Art. 223547
 
 Critères de subventionnement
 
@@ -6452,7 +6457,7 @@ l’acquisition de connaissances de base font l’objet d’une indemnisation fo
 Les exigences auxquelles doit satisfaire la formation continue du personnel auxiliaire sont fixées dans le contrat de prestations.
 6 L’OFAS peut soumettre le versement des subventions à certaines conditions particulières et à certaines charges.
 
-Art. 224546
+Art. 224548
 
 Montant des subventions
 
@@ -6462,9 +6467,9 @@ montant des subventions est fixé en fonction du volume de travail et du champ
 d’activité de l’organisation; il est tenu compte, de manière approprié, de la capacité
 économique et de la prestation personnelle exigible du cocontractant. Les contribu-
 
-543
-544
 545
+546
+547
 
 RS 831.20
 RS 831.201
@@ -6472,7 +6477,7 @@ Nouvelle teneur selon le ch. I 16 de l’O du 7 nov. 2007 sur la réforme de la 
 financière et de la répartition des tâches entre la Confédération et les cantons, en vigueur
 depuis le 1er janv. 2008 (RO 2007 5823). Voir aussi la disp. fin. mod. 7 nov. 2007 à la fin
 du texte.
-546 Nouvelle teneur selon le ch. I 16 de l’O du 7 nov. 2007 sur la réforme de la péréquation
+548 Nouvelle teneur selon le ch. I 16 de l’O du 7 nov. 2007 sur la réforme de la péréquation
 financière et de la répartition des tâches entre la Confédération et les cantons, en vigueur
 depuis le 1er janv. 2008 (RO 2007 5823). Voir aussi la disp. fin. mod. 7 nov. 2007 à la fin
 du texte.
@@ -6488,7 +6493,7 @@ en compte lors du calcul du montant des subventions.
 2 L’OFAS fixe un montant forfaitaire par participant en matière de formation conti-
 
 nue et de cours dispensés au sens de l’art. 222, al. 1, let. b et c.
-Art. 225547
+Art. 225549
 
 Procédure
 
@@ -6515,8 +6520,8 @@ tions à verser. Il peut convenir, avec le cocontractant, de versements par acom
 
 subventions et d’autoriser les organes de contrôle à consulter la comptabilité.
 
-Chapitre X Dispositions finales548
-Art. 226549
+Chapitre X Dispositions finales550
+Art. 226551
 
 Entrée en vigueur et exécution
 
@@ -6528,15 +6533,15 @@ Entrée en vigueur et exécution
 
 ou confier à l’OFAS le soin de le faire.
 
-547
+549
 
 Nouvelle teneur selon le ch. I 16 de l’O du 7 nov. 2007 sur la réforme de la péréquation
 financière et de la répartition des tâches entre la Confédération et les cantons, en vigueur
 depuis le 1er janv. 2008 (RO 2007 5823). Voir aussi la disp. fin. mod. 7 nov. 2007 à la fin
 du texte.
-548 Nouvelle teneur selon le ch. I de l’O du 18 oct. 1974, en vigueur depuis le 1er janv. 1975
+550 Nouvelle teneur selon le ch. I de l’O du 18 oct. 1974, en vigueur depuis le 1er janv. 1975
 (RO 1974 1594). Anciennement chap. IX.
-549 Anciennement art. 222.
+551 Anciennement art. 222.
 
 96
 
@@ -6544,10 +6549,10 @@ Assurance-vieillesse et survivants. R
 
 831.101
 
-Disposition finale de la modification du 17 juin 1985550
-Dispositions finales de la modification du 13 septembre 1995551
-Dispositions finales de la modification du 29 novembre 1995552
-a. …553
+Disposition finale de la modification du 17 juin 1985552
+Dispositions finales de la modification du 13 septembre 1995553
+Dispositions finales de la modification du 29 novembre 1995554
+a. …555
 b. Transfert des rentes en cours
 1 Si le transfert des rentes de personnes veuves en vertu du ch. 1, let. c, al. 7, des
 
@@ -6584,14 +6589,14 @@ décès de l’un des conjoints, l’augmentation est augmentée d’un tiers.
 tion lors de l’anticipation de la rente selon l’art. 56, al. 2, RAVS, s’élève à 3,4 % de
 la rente anticipée par année d’anticipation.
 
-550
+552
 
 RO 1985 913. Abrogées par le ch. IV 42 de l’O du 22 août 2007 relative à la mise à jour
 formelle du droit fédéral, avec effet au 1er janv. 2008 (RO 2007 4477).
-551 RO 1995 4376. Abrogées par le ch. IV 42 de l’O du 22 août 2007 relative à la mise à jour
+553 RO 1995 4376. Abrogées par le ch. IV 42 de l’O du 22 août 2007 relative à la mise à jour
 formelle du droit fédéral, avec effet au 1er janv. 2008 (RO 2007 4477).
-552 RO 1996 668
-553 Abrogée par le ch. IV 42 de l’O du 22 août 2007 relative à la mise à jour formelle du droit
+554 RO 1996 668
+555 Abrogée par le ch. IV 42 de l’O du 22 août 2007 relative à la mise à jour formelle du droit
 fédéral, avec effet au 1er janv. 2008 (RO 2007 4477).
 
 97
@@ -6618,13 +6623,13 @@ eux-mêmes ou par une institution d’assurance ou de prévoyance indépendante 
 rapport avec leur entreprise.
 5 Les employeurs ont le droit de verser les rentes à un tiers ou à une autorité uni-
 
-quement si la caisse de compensation en a pris la décision.554
+quement si la caisse de compensation en a pris la décision.556
 6 Les employeurs peuvent exiger de la caisse de compensation qu’elle mette men-
 
 suellement à leur disposition, sous forme d’une avance sans intérêt, les fonds nécessaires au versement des rentes et allocations pour impotents.
 
-Disposition finale de la modification du 16 septembre 1996555
-Dispositions finales de la modification du 27 avril 1998556
+Disposition finale de la modification du 16 septembre 1996557
+Dispositions finales de la modification du 27 avril 1998558
 1 Envers les organisations déjà subventionnées lors de l’entrée en vigueur des pré-
 
 sentes modifications, les contrats de prestations au sens de l’art. 224, al. 1, doivent
@@ -6634,16 +6639,16 @@ sentes modifications, les contrats de prestations au sens de l’art. 224, al. 1
 1999, les organisations prévues à l’art. 222, al. 1, let. a, obtiennent des subventions
 selon le droit jusqu’ici en vigueur.
 
-Disposition dérogatoire pour les années de cotisation 2000 et 2001557
+Disposition dérogatoire pour les années de cotisation 2000 et 2001559
 
-554
+556
 
 Nouvelle teneur selon le ch. I de l’O du 11 sept. 2002, en vigueur depuis le 1er janv. 2003
 (RO 2002 3710).
-555 RO 1996 2758. Abrogées par le ch. IV 42 de l’O du 22 août 2007 relative à la mise à jour
+557 RO 1996 2758. Abrogées par le ch. IV 42 de l’O du 22 août 2007 relative à la mise à jour
 formelle du droit fédéral, avec effet au 1er janv. 2008 (RO 2007 4477).
-556 RO 1998 1499
-557 RO 1999 3044. Abrogée par le ch. II 5 de l’annexe à l’O du 14 août 2013 sur le calcul
+558 RO 1998 1499
+559 RO 1999 3044. Abrogée par le ch. II 5 de l’annexe à l’O du 14 août 2013 sur le calcul
 dans le temps de l’impôt fédéral direct, avec effet au 1er janv. 2014 (RO 2013 2773).
 
 98
@@ -6652,8 +6657,8 @@ Assurance-vieillesse et survivants. R
 
 831.101
 
-Dispositions finales de la modification du 1er mars 2000558
-Dispositions finales de la modification du 17 octobre 2007559
+Dispositions finales de la modification du 1er mars 2000560
+Dispositions finales de la modification du 17 octobre 2007561
 1 Les art. 8bis et 8ter s’appliquent aux prestations versées dès l’entrée en vigueur de la
 présente modification et sur lesquelles aucune cotisation n’a encore été prélevée au
 moment du versement.
@@ -6661,7 +6666,7 @@ moment du versement.
 
 l’entrée en vigueur de la modification de l’art. 18, al. 1bis, seules les pertes commerciales effectives comptabilisées pour l’année de cotisation et pour celle immédiatement antérieure peuvent être déduites.
 
-Dispositions finales de la modification du 7 novembre 2007560
+Dispositions finales de la modification du 7 novembre 2007562
 1 Les organes chargés de l’exécution, du contrôle ou de la surveillance des assu-
 
 rances sociales ci-dessous utilisent le numéro d’assuré conforme à l’ancien droit
@@ -6672,40 +6677,40 @@ l’AVS en vertu de la LAVS;
 
 b.
 
-l’assurance-invalidité en vertu de la LAI561;
+l’assurance-invalidité en vertu de la LAI563;
 
 c.
 
 le régime des prestations complémentaires au sens de la loi fédérale du
 19 mars 1965 sur les prestations complémentaires à l’assurance-vieillesse,
-survivants et invalidité562;
+survivants et invalidité564;
 
 d.
 
 le régime des allocations pour perte de gain au sens de la loi du
-25 septembre 1952 sur les allocations pour perte de gain563;
+25 septembre 1952 sur les allocations pour perte de gain565;
 
 e.
 
-le régime des allocations familiales dans l’agriculture au sens de la LFA564.
+le régime des allocations familiales dans l’agriculture au sens de la LFA566.
 
 2 Les organes chargés de l’exécution, du contrôle et de la surveillance de l’assu-
 
-rance-chômage régie par la loi du 25 juin 1982 sur l’assurance-chômage565 peuvent
+rance-chômage régie par la loi du 25 juin 1982 sur l’assurance-chômage567 peuvent
 utiliser le numéro d’assuré prévu par l’ancien droit jusqu’au 31 décembre 2008.
 3 Jusqu’au 31 décembre 2008, la CdC attribue le numéro d’assuré prévu par l’ancien
 
 droit en plus du nouveau numéro d’assuré.
 
-558
-559
 560
 561
 562
-
 563
 564
+
 565
+566
+567
 
 RO 2000 1441. Abrogées par le ch. II 5 de l’annexe à l’O du 14 août 2013 sur le calcul
 dans le temps de l’impôt fédéral direct, avec effet au 1er janv. 2014 (RO 2013 2773).
@@ -6727,11 +6732,11 @@ RS 837.0
 
 Assurance-vieillesse et survivants, assurance-invalidité
 
-Disposition finale de la modification du 7 novembre 2007566
+Disposition finale de la modification du 7 novembre 2007568
 Les art. 222 à 225 ne s’appliquent qu’aux cours de formation et de formation continue ayant débuté après l’entrée en vigueur de la modification du 7 novembre 2007
 de la présente ordonnance.
 
-Dispositions finales de la modification du 24 septembre 2010567
+Dispositions finales de la modification du 24 septembre 2010569
 1 Les art. 27, al. 4, et 29, al. 7, s’appliquent aux communications fiscales transmises
 
 dès l’entrée en vigueur de la présente modification.
@@ -6757,15 +6762,15 @@ d.
 
 pour les communications transmises à partir de 2014: 3 francs.
 
-Disposition finale de la modification du 21 septembre 2012568
+Disposition finale de la modification du 21 septembre 2012570
 Pour les obligations des employeurs en matière d’attestations de participation selon
 l’art. 143, al. 3, l’art. 18 (disposition transitoire) de l’ordonnance du 27 juin 2012 sur
-les participations de collaborateur569 est applicable par analogie.
+les participations de collaborateur571 est applicable par analogie.
 
-566
-567
 568
 569
+570
+571
 
 100
 
