@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/63/1185_1183_1185"
 title: "Verordnung vom 31. Oktober 1947 über die Alters- und Hinterlassenenversicherung (AHVV)"
 short: "AHVV"
 lang: "de"
-version: "2017-09-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/63/1185_1183_1185/20170905/de/pdf-a/fedlex-data-admin-ch-eli-cc-63-1185_1183_1185-20170905-de-pdf-a.pdf"
+version: "2018-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/63/1185_1183_1185/20180601/de/pdf-a/fedlex-data-admin-ch-eli-cc-63-1185_1183_1185-20180601-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 831.101
 
 (AHVV)1
-vom 31. Oktober 1947 (Stand am 5. September 2017)
+vom 31. Oktober 1947 (Stand am 1. Juni 2018)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 81 des Bundesgesetzes vom 6. Oktober 20002
@@ -445,9 +445,8 @@ Fassung gemäss Ziff. I der V vom 18. Okt. 2000, in Kraft seit 1. Juni 2002
 
 Alters-, Hinterlassenen- und Invalidenversicherung
 
-c.49 als Personen, welche eine Steuer nach dem Aufwand gemäss Artikel 14 des
-Bundesgesetzes vom 14. Dezember 199050 über die direkte Bundessteuer
-(DBG) entrichten.
+c.49 als Personen, welche eine Steuer nach dem Aufwand gemäss Artikel 14
+DBG50 entrichten.
 Art. 6quater 51
 
 Beiträge der erwerbstätigen Versicherten nach dem 64. bzw.
@@ -479,6 +478,7 @@ cbis.55 geldwerte Vorteile aus Mitarbeiterbeteiligungen; für die Zeitpunkte der
 Beitragserhebung und für die Bewertung gelten die Vorschriften über die direkte Bundessteuer;
 d.56 Entgelte der Kommanditäre, die aus einem Arbeitsverhältnis zur Kommanditgesellschaft fliessen; Gewinnanteile der Arbeitnehmer, soweit sie den Zins
 einer allfälligen Kapitaleinlage übersteigen;
+e.
 49
 50
 51
@@ -491,6 +491,7 @@ einer allfälligen Kapitaleinlage übersteigen;
 
 8
 
+Trinkgelder, soweit sie einen wesentlichen Teil des Lohnes darstellen;
 Fassung gemäss Ziff. I der V vom 26. Sept. 1994, in Kraft seit 1. Jan. 1995
 (AS 1994 2162).
 SR 642.11
@@ -510,12 +511,6 @@ Fassung gemäss Ziff. I der V vom 18. Okt. 1974, in Kraft seit 1. Jan. 1976
 
 Alters- und Hinterlassenenversicherung. V
 
-831.101
-
-e.
-
-Trinkgelder, soweit sie einen wesentlichen Teil des Lohnes darstellen;
-
 f.
 
 regelmässige Naturalbezüge;
@@ -523,6 +518,8 @@ regelmässige Naturalbezüge;
 g.
 
 Provisionen und Kommissionen;
+
+831.101
 
 h.57 Tantiemen, feste Entschädigungen und Sitzungsgelder an die Mitglieder der
 Verwaltung und der geschäftsführenden Organe;
@@ -539,10 +536,7 @@ l.
 
 Honorare der Privatdozenten und ähnlich besoldeter Lehrkräfte;
 
-m.58 Leistungen
-
-des Arbeitgebers für den Lohnausfall infolge Unfalles oder
-
+m.58 Leistungen des Arbeitgebers für den Lohnausfall infolge Unfalles oder
 Krankheit;
 n.
 
@@ -552,11 +546,8 @@ o.
 
 Ferien- und Feiertagsentschädigungen;
 
-p.59
-
-Leistungen des Arbeitgebers, die in der Übernahme des Arbeitnehmerbeitrages für die Alters-, Hinterlassenen- und Invalidenversicherung, die Erwerbsersatzordnung und die Arbeitslosenversicherung sowie der Steuern bestehen;
+p.59 Leistungen des Arbeitgebers, die in der Übernahme des Arbeitnehmerbeitrages für die Alters-, Hinterlassenen- und Invalidenversicherung, die Erwerbsersatzordnung und die Arbeitslosenversicherung sowie der Steuern bestehen;
 ausgenommen ist die Übernahme der Arbeitnehmerbeiträge auf Naturalleistungen und Globallöhnen;
-
 q.60 Leistungen des Arbeitgebers bei Beendigung des Arbeitsverhältnisses, soweit sie nicht gemäss Artikel 8bis oder 8ter vom massgebenden Lohn ausgenommen sind; Renten werden in Kapital umgerechnet; das Bundesamt stellt
 dafür verbindliche Tabellen auf.
 Art. 861
@@ -3622,7 +3613,7 @@ Zur Errichtung von Ausgleichskassen befugte Verbände
 
 1 Als Verbände von Arbeitgebern und Selbständigerwerbenden im Sinne des Arti-
 
-kels 53 AHVG gelten Verbände in der Rechtsform eines Vereins gemäss den Artikeln 60 ff. des Zivilgesetzbuches317 oder einer Genossenschaft gemäss den Artikeln 828 ff. des Obligationenrechts318.
+kels 53 AHVG gelten Verbände in der Rechtsform eines Vereins gemäss den Artikeln 60 ff. des Zivilgesetzbuches317 oder einer Genossenschaft gemäss den Artikeln 828 ff. des Obligationenrechts (OR)318.
 2 Als schweizerische Berufsverbände gelten Verbände, die gemäss ihren Statuten
 
 Arbeitgeber oder Selbständigerwerbende mit gleichen beruflichen Interessen oder
@@ -3813,9 +3804,9 @@ kel 78 Absatz 1 ATSG und Artikel 70 AHVG zu verpflichten.329
 Bürgen werden die dem BankG330 unterstellten Banken sowie die in der
 Schweiz für die Kautionsversicherung konzessionierten Versicherungsgesellschaften
 zugelassen.
-3 Die Bestimmungen des Obligationenrechts331 über die Bürgschaft, insbesondere
+3 Die Bestimmungen des OR331 über die Bürgschaft, insbesondere jene über Bürg-
 
-jene über Bürgschaften gegenüber der Eidgenossenschaft, sind anwendbar.
+schaften gegenüber der Eidgenossenschaft, sind anwendbar.
 Art. 96
 
 Form und Dauer von Bürgschaften
@@ -5745,7 +5736,7 @@ d.483 die Auswertung der Meldungen484 gemäss Artikel 140 Absatz 2 sowie des
 Leistungsregisters im Auftrag und nach den Bedürfnissen des Bundesamtes;
 e.485 Entgegennahme der Todesfallmeldungen der Zivilstandsämter und Weiterleitung an die Ausgleichskasse, soweit die Meldungen Leistungsbezüger betreffen, die im zentralen Register vermerkt sind;
 f.486 die Führung eines zentralen Registers über alle Bezüger von Ergänzungsleistungen, die keine Rente der AHV oder IV beziehen;
-g.487 der Datenabgleich nach Artikel 93 AHVG.
+g.487 der Datenabgleich nach Artikel 93 AHVG;
 
 477
 478
@@ -5786,16 +5777,18 @@ Alters- und Hinterlassenenversicherung. V
 
 831.101
 
+h.488 die Führung des Pseudonymisierungsdienstes nach Artikel 31 Absatz 1
+Buchstabe c des Krebsregistrierungsgesetzes vom 18. März 2016489.
 1bis Die ZAS gleicht die vom SECO bis am 31. März des der Abrechnungsperiode
 folgenden Jahres gelieferten Daten der Arbeitslosenversicherung mit den von den
 Ausgleichskassen gelieferten Daten ab. Sie liefert dem SECO die aus dem Abgleich
 resultierenden Daten im auf die Abrechnungsperiode folgenden Jahr monatlich,
-erstmals bis am 15. April und letztmals bis am 15. November.488
-2 …489
+erstmals bis am 15. April und letztmals bis am 15. November.490
+2 …491
 3 Die ZAS hat dem Bundesamt jährlich einen einlässlichen Bericht über die Durch-
 
 führung der ihr gemäss Absatz 1 obliegenden Aufgaben zu erstatten.
-Art. 175490
+Art. 175492
 
 Organisation
 
@@ -5809,16 +5802,15 @@ Departement und Bundesamt
 
 1 Mit der Durchführung der dem Bundesrat gemäss Artikel 76 ATSG und Artikel 72
 
-AHVG zustehenden Aufgaben wird das Departement beauftragt.491 Es kann bestimmte Aufgaben dem Bundesamt zur selbständigen Erledigung übertragen.
+AHVG zustehenden Aufgaben wird das Departement beauftragt.493 Es kann bestimmte Aufgaben dem Bundesamt zur selbständigen Erledigung übertragen.
 2 Das Bundesamt kann den mit der Durchführung der Versicherung betrauten Stellen
 
-für den einheitlichen Vollzug im Allgemeinen und im Einzelfall Weisungen erteilen.492
-3 … 493
+für den einheitlichen Vollzug im Allgemeinen und im Einzelfall Weisungen erteilen.494
+3 … 495
 4 Das Bundesamt ordnet die Zusammenarbeit zwischen den Ausgleichskassen und
 
 der Zentralen Ausgleichsstelle und sorgt für einen zweckmässigen Einsatz technischer Einrichtungen. Vorschriften, welche Organisation und Tätigkeit der Zentralen
-Ausgleichsstelle berühren, sind im Einvernehmen mit der Eidgenössischen Finanzverwaltung zu erlassen.494
-5 …495
+
 488
 489
 490
@@ -5828,6 +5820,9 @@ Ausgleichsstelle berühren, sind im Einvernehmen mit der Eidgenössischen Finanz
 494
 495
 
+Eingefügt durch Anhang 2 Ziff. 2 der Krebsregistrierungsverordnung vom 11. April 2018,
+in Kraft seit 1. Juni 2018 (AS 2018 2019).
+SR 818.33
 Eingefügt durch Ziff. I der V vom 20. Nov. 2013, in Kraft seit 1. Jan. 2014
 (AS 2013 4519).
 Aufgehoben durch Ziff. I der V vom 26. Okt. 2016, mit Wirkung seit 1. Jan. 2017
@@ -5839,34 +5834,34 @@ Fassung gemäss Ziff. I der V vom 11. Sept. 2002, in Kraft seit 1. Jan. 2003
 Fassung gemäss Ziff. I der V vom 21. Jan. 1987, in Kraft seit 1. Juli 1987 (AS 1987 445).
 Aufgehoben durch Ziff. I der V vom 21. Jan. 1987, mit Wirkung seit 1. Juli 1987
 (AS 1987 445).
-Eingefügt durch Ziff. I des BRB vom 3. April 1964 (AS 1964 332). Fassung gemäss
-Ziff. I der V vom 21. Jan. 1987, in Kraft seit 1. Juli 1987 (AS 1987 445).
-Eingefügt durch Anhang Ziff. 20 der V vom 3. Febr. 1993 über Vorinstanzen des
-Bundesgerichts und des Eidgenössischen Versicherungsgerichts (AS 1993 901).
 
 87
 
 831.101
-Art. 177
 
 Alters-, Hinterlassenen- und Invalidenversicherung
+
+Ausgleichsstelle berühren, sind im Einvernehmen mit der Eidgenössischen Finanzverwaltung zu erlassen.496
+5 …497
+
+Art. 177
 
 Eidgenössische Kommission für die Alters-, Hinterlassenenund Invalidenversicherung
 
 1 Die Mitglieder der Eidgenössischen Kommission für die Alters-, Hinterlassenen-
 
-und Invalidenversicherung496 werden jeweils für eine Amtsdauer von vier Jahren
+und Invalidenversicherung498 werden jeweils für eine Amtsdauer von vier Jahren
 gewählt.
 2 Die Kommission gibt sich ihr Geschäftsreglement selbst.
 3 Das Sekretariat der Kommission wird vom Bundesamt geführt.
 
-Art. 178497
+Art. 178499
 
 Berichterstattung durch die Ausgleichskassen
 
 Die Ausgleichskassen haben dem Bundesamt nach dessen Weisungen über ihre
-Geschäftsführung jährlich Bericht zu erstatten. … 498
-Art. 179499
+Geschäftsführung jährlich Bericht zu erstatten. … 500
+Art. 179501
 
 Mängelbehebung
 
@@ -5884,18 +5879,20 @@ den Kommissär. Dieser tritt an Stelle des obersten Kassenorgans und des Kassenl
 3 Die kommissarische Kassenverwaltung ist nach den Weisungen des Bundesamtes
 
 durchzuführen. Ihre Kosten sind von der Ausgleichskasse zu tragen.
-4 Die kommissarische Kassenverwaltung wird aufgehoben, sobald Gewähr für eine
-
-ordnungsgemässe Durchführung der Aufgaben der Ausgleichskasse besteht. Der
-Kommissär hat dem Departement einen Schlussbericht zu erstatten.
-
 496
 497
+
 498
 499
+500
+501
 
 88
 
+Eingefügt durch Ziff. I des BRB vom 3. April 1964 (AS 1964 332). Fassung gemäss
+Ziff. I der V vom 21. Jan. 1987, in Kraft seit 1. Juli 1987 (AS 1987 445).
+Eingefügt durch Anhang Ziff. 20 der V vom 3. Febr. 1993 über Vorinstanzen des
+Bundesgerichts und des Eidgenössischen Versicherungsgerichts (AS 1993 901).
 Aufgehoben durch Ziff. I der V vom 11. Sept. 2002, mit Wirkung seit 1. Jan. 2003
 (AS 2002 3710).
 Bezeichnung gemäss Ziff. II Bst. a des BRB vom 10. Jan. 1969, in Kraft seit 1. Jan. 1969
@@ -5911,18 +5908,23 @@ Alters- und Hinterlassenenversicherung. V
 
 831.101
 
+4 Die kommissarische Kassenverwaltung wird aufgehoben, sobald Gewähr für eine
+
+ordnungsgemässe Durchführung der Aufgaben der Ausgleichskasse besteht. Der
+Kommissär hat dem Departement einen Schlussbericht zu erstatten.
+
 Fünfter Abschnitt: …
-Art. 181–199500
+Art. 181–199502
 
 Sechster Abschnitt: Die Rechtspflege
-Art. 200501
+Art. 200503
 
 Besondere Zuständigkeit
 
 Wohnt ein obligatorisch versicherter Beschwerdeführer im Ausland, so ist das Versicherungsgericht des Kantons, in welchem der Arbeitgeber des Versicherten den
 Sitz hat, zur Beurteilung der Beschwerde zuständig.
-Art. 200bis 502
-Art. 201503
+Art. 200bis 504
+Art. 201505
 
 Beschwerdebefugnis der Behörden
 
@@ -5933,17 +5935,12 @@ Entscheide des Bundesverwaltungsgerichts berechtigt.
 2 Die Entscheide sind den beschwerdeberechtigten Behörden mit eingeschriebenem
 
 Brief zuzustellen.
-Art. 202504
-Art. 203505
-Art. 203a506
+Art. 202506
 
-500
-501
 502
-
 503
-
 504
+
 505
 
 506
@@ -5960,11 +5957,6 @@ Bundesratsverordnungen an die Totalrevision der Bundesrechtspflege,
 in Kraft seit 1. Jan. 2007 (AS 2006 4705).
 Aufgehoben durch Ziff. I der V vom 11. Sept. 2002, mit Wirkung seit 1. Jan. 2003
 (AS 2002 3710).
-Aufgehoben durch Ziff. II 91 der V vom 8. Nov. 2006 über die Anpassung von
-Bundesratsverordnungen an die Totalrevision der Bundesrechtspflege, mit Wirkung seit
-1. Jan. 2007 (AS 2006 4705).
-Eingefügt durch Ziff. I der V vom 17. Sept. 1997 (AS 1997 2219). Aufgehoben durch
-Ziff. I der V vom 11. Sept. 2002, mit Wirkung seit 1. Jan. 2003 (AS 2002 3710).
 
 89
 
@@ -5972,10 +5964,12 @@ Ziff. I der V vom 11. Sept. 2002, mit Wirkung seit 1. Jan. 2003 (AS 2002 3710).
 
 Alters-, Hinterlassenen- und Invalidenversicherung
 
-Art. 204507
+Art. 203507
+Art. 203a508
+Art. 204509
 
 Siebenter Abschnitt: Verschiedene Bestimmungen
-Art. 205508
+Art. 205510
 
 Mahnung
 
@@ -5985,7 +5979,7 @@ vorschriften verletzt, ist von der Ausgleichskasse schriftlich zu mahnen unter B
 2 Die Mahngebühren sind mit der Auferlegung vollstreckbar und können verrechnet
 
 werden.
-Art. 206509
+Art. 206511
 
 Verwendung von Mahngebühren, Ordnungsbussen,
 Verzugszinsen und Zuschlägen
@@ -5993,12 +5987,41 @@ Verzugszinsen und Zuschlägen
 Die Mahngebühren, die Ordnungsbussen sowie ein Fünftel der Verzugszinsen und
 der Zuschläge nach Artikel 14bis AHVG verfallen der Ausgleichskasse und sind zur
 Deckung der Verwaltungskosten zu verwenden.
-Art. 207510
+Art. 207512
 
 Verjährung
 
 Verletzungen von Ordnungs- und Kontrollvorschriften sowie Ordnungsbussen verjähren in einem Jahr seit ihrer Begehung bzw. seit Eintritt der Rechtskraft. Die Verjährung der Busse wird durch jede auf Vollstreckung gerichtete Handlung unterbrochen.
+
+507
+
+508
+509
+510
+511
+512
+
+90
+
+Aufgehoben durch Ziff. II 91 der V vom 8. Nov. 2006 über die Anpassung von
+Bundesratsverordnungen an die Totalrevision der Bundesrechtspflege, mit Wirkung seit
+1. Jan. 2007 (AS 2006 4705).
+Eingefügt durch Ziff. I der V vom 17. Sept. 1997 (AS 1997 2219). Aufgehoben durch
+Ziff. I der V vom 11. Sept. 2002, mit Wirkung seit 1. Jan. 2003 (AS 2002 3710).
+Aufgehoben durch Anhang Ziff. 15 der V vom 30. Jan. 1991 über die Genehmigung
+kantonaler Erlasse durch den Bund, mit Wirkung seit 1. Febr. 1991 (AS 1991 370).
+Fassung gemäss Ziff. I der V vom 1. März 2000, in Kraft seit 1. Jan. 2001
+(AS 2000 1441).
+Fassung gemäss Anhang Ziff. 2 der V vom 6. Sept. 2006 gegen die Schwarzarbeit,
+in Kraft seit 1. Jan. 2008 (AS 2007 373).
+Fassung gemäss Ziff. I des BRB vom 20. April 1951, in Kraft seit 1. Jan. 1951
+(AS 1951 394).
+
+Alters- und Hinterlassenenversicherung. V
+
 Art. 208
+
+831.101
 
 Anzeigepflicht bei strafbaren Handlungen
 
@@ -6012,30 +6035,7 @@ Auskunftspflicht
 1 Die Ausgleichskassen bzw. die Arbeitgeber haben den Revisions- bzw. Kontroll-
 
 stellen Einsicht in ihre Bücher und Belege zu gewähren und alle Aufschlüsse zu
-erteilen, die zur Erfüllung der Revisions- und Kontrollpflichten erforderlich sind.511
-507
-508
-509
-510
-511
-
-90
-
-Aufgehoben durch Anhang Ziff. 15 der V vom 30. Jan. 1991 über die Genehmigung
-kantonaler Erlasse durch den Bund, mit Wirkung seit 1. Febr. 1991 (AS 1991 370).
-Fassung gemäss Ziff. I der V vom 1. März 2000, in Kraft seit 1. Jan. 2001
-(AS 2000 1441).
-Fassung gemäss Anhang Ziff. 2 der V vom 6. Sept. 2006 gegen die Schwarzarbeit,
-in Kraft seit 1. Jan. 2008 (AS 2007 373).
-Fassung gemäss Ziff. I des BRB vom 20. April 1951, in Kraft seit 1. Jan. 1951
-(AS 1951 394).
-Fassung gemäss Art. 61 der V vom 18. April 1984 über die berufliche Alters-,
-Hinterlassenen- und Invalidenvorsorge, in Kraft seit 1. Jan. 1985 (AS 1984 543).
-
-Alters- und Hinterlassenenversicherung. V
-
-831.101
-
+erteilen, die zur Erfüllung der Revisions- und Kontrollpflichten erforderlich sind.513
 2 Die
 
 Selbständigerwerbenden, Nichterwerbstätigen und Arbeitnehmer ohne beitragspflichtige Arbeitgeber sind gehalten, den Ausgleichskassen wahrheitsgetreue
@@ -6044,14 +6044,14 @@ Auskunft zu erteilen, soweit dies für die Durchführung der Alters- und Hinterl
 3 Die Ausgleichskassen, die Arbeitgeber und alle sonstigen mit der Durchführung
 
 des AHVG und deren Kontrolle beauftragten Personen und Stellen sowie die Versicherten sind verpflichtet, dem Bundesamt alle Auskünfte zu geben und alle Akten
-zur Einsichtnahme einzusenden, deren dieses zur Durchführung der Aufsicht bedarf.512
-Art. 209bis 513 Streitigkeiten über Datenbekanntgaben
+zur Einsichtnahme einzusenden, deren dieses zur Durchführung der Aufsicht bedarf.514
+Art. 209bis 515 Streitigkeiten über Datenbekanntgaben
 Über Streitigkeiten betreffend die Datenbekanntgabe nach Artikel 50a AHVG entscheidet das Bundesamt mittels Verfügung.
-Art. 209ter 514 Kosten der Bekanntgabe und Publikation von Daten
+Art. 209ter 516 Kosten der Bekanntgabe und Publikation von Daten
 1 In den Fällen nach Artikel 50a Absatz 4 AHVG wird eine Gebühr erhoben, wenn
 
 die Datenbekanntgabe zahlreiche Kopien oder andere Vervielfältigungen oder besondere Nachforschungen erfordert. Die Höhe dieser Gebühr entspricht den in den
-Artikeln 14 und 16 der Verordnung vom 10. September 1969515 über Kosten und
+Artikeln 14 und 16 der Verordnung vom 10. September 1969517 über Kosten und
 Entschädigungen im Verwaltungsverfahren festgesetzten Beträgen.
 2 Für Publikationen nach Artikel 50a Absatz 3 AHVG wird eine kostendeckende
 
@@ -6059,16 +6059,7 @@ Gebühr erhoben.
 3 Die Gebühr kann wegen Bedürftigkeit der gebührenpflichtigen Person oder aus
 
 anderen wichtigen Gründen ermässigt oder erlassen werden.
-Art. 210516
 
-Formulare
-
-1 Das Bundesamt bestimmt die amtlichen Formulare und gibt sie heraus. Es kann die
-
-Verwendung weiterer einheitlicher Formulare vorschreiben.
-2 … 517
-
-512
 513
 514
 515
@@ -6077,22 +6068,29 @@ Verwendung weiterer einheitlicher Formulare vorschreiben.
 
 Fassung gemäss Art. 61 der V vom 18. April 1984 über die berufliche Alters-,
 Hinterlassenen- und Invalidenvorsorge, in Kraft seit 1. Jan. 1985 (AS 1984 543).
+Fassung gemäss Art. 61 der V vom 18. April 1984 über die berufliche Alters-,
+Hinterlassenen- und Invalidenvorsorge, in Kraft seit 1. Jan. 1985 (AS 1984 543).
 Eingefügt durch Ziff. I der V vom 21. Jan. 1987 (AS 1987 445). Fassung gemäss Ziff. I
 der V vom 22. Nov. 2000, in Kraft seit 1. Jan. 2001 (AS 2000 2905).
 Eingefügt durch Ziff. I der V vom 22. Nov. 2000, in Kraft seit 1. Jan. 2001
 (AS 2000 2905).
 SR 172.041.0
-Fassung gemäss Ziff. I des BRB vom 19. Nov. 1965, in Kraft seit 1. Jan. 1966
-(AS 1965 1021).
-Aufgehoben durch Ziff. I der V vom 11. Aug. 1976, mit Wirkung seit 1. Jan. 1977
-(AS 1976 1720).
 
 91
 
 831.101
-Art. 211518
+Art. 210518
 
 Alters-, Hinterlassenen- und Invalidenversicherung
+
+Formulare
+
+1 Das Bundesamt bestimmt die amtlichen Formulare und gibt sie heraus. Es kann die
+
+Verwendung weiterer einheitlicher Formulare vorschreiben.
+2 … 519
+
+Art. 211520
 
 Pauschalfrankatur
 
@@ -6103,11 +6101,11 @@ kann auch auf andere Organe sowie auf die Postsendungen und Zahlungen der Ausgle
 weitern Aufgaben betreffen, ausgedehnt werden.
 2 Das Bundesamt ordnet im Einvernehmen mit dem Geschäftsbereich Postfinance
 
-der Schweizerischen Post das Nähere.519
+der Schweizerischen Post das Nähere.521
 3 Missbräuche werden wie Taxhinterziehungen nach Artikel 62 des Postverkehrs-
 
-gesetzes vom 2. Oktober 1924520 geahndet.
-Art. 211bis 521 Verwendung von Mitteln aus dem AHV-Ausgleichsfonds für
+gesetzes vom 2. Oktober 1924522 geahndet.
+Art. 211bis 523 Verwendung von Mitteln aus dem AHV-Ausgleichsfonds für
 Aufklärungs- und Informationsmassnahmen
 1 Der Ausgleichsfonds der Alters- und Hinterlassenenversicherung gewährt Beiträge
 
@@ -6120,11 +6118,40 @@ Bedeutung der jeweiligen Projekte.
 3 Die aus dem Fonds zu gewährenden Mittel für Informationsaufgaben müssen vom
 
 Departement genehmigt werden. Der Verwaltungsrat des Fonds wird angehört.
-Art. 211ter 522 Durchführung des vereinfachten Abrechnungsverfahrens
+
+518
+519
+520
+521
+522
+
+523
+
+92
+
+Fassung gemäss Ziff. I des BRB vom 19. Nov. 1965, in Kraft seit 1. Jan. 1966
+(AS 1965 1021).
+Aufgehoben durch Ziff. I der V vom 11. Aug. 1976, mit Wirkung seit 1. Jan. 1977
+(AS 1976 1720).
+Fassung gemäss Ziff. I des BRB vom 19. Nov. 1965, in Kraft seit 1. Jan. 1966
+(AS 1965 1021).
+Fassung gemäss Ziff. I der V vom 1. Dez. 1997, in Kraft seit 1. Jan. 1998
+(AS 1997 2779).
+[AS 1997 2452, 2000 2355 Anhang Ziff. 23, 2003 4297, 2006 2197 Anhang Ziff. 85,
+2007 5645. AS 2012 4993 Anhang Ziff. I]. Siehe heute: das Postgesetz vom 17. Dez. 2010
+(SR 783.0).
+Eingefügt durch Ziff. I der V vom 16. Sept. 1996, in Kraft seit 1. Jan. 1997
+(AS 1997 2758).
+
+Alters- und Hinterlassenenversicherung. V
+
+831.101
+
+Art. 211ter 524 Durchführung des vereinfachten Abrechnungsverfahrens
 1 Der
 
 Ausgleichsfonds der Alters- und Hinterlassenenversicherung gewährt den
-Ausgleichskassen Beiträge an die Einführungskosten des vereinfachten Abrechnungsverfahrens nach den Artikeln 2 und 3 BGSA523. Das Bundesamt ist für die
+Ausgleichskassen Beiträge an die Einführungskosten des vereinfachten Abrechnungsverfahrens nach den Artikeln 2 und 3 BGSA525. Das Bundesamt ist für die
 Konzeption und Koordination der Beiträge besorgt.
 
 2 Der
@@ -6134,82 +6161,49 @@ Ausgleichskassen für die Durchführung des vereinfachten Abrechnungsverfahrens
 nach den Artikeln 2 und 3 BGSA pauschale Zuschüsse an ihre Verwaltungskosten.
 Für Arbeitgeber, die das vereinfachte Abrechnungsverfahren anwenden, deckt die
 Pauschale die Verwaltungskosten, die trotz rationeller Verwaltung nicht durch die
-
-518
-519
-520
-
-521
-522
-523
-
-92
-
-Fassung gemäss Ziff. I des BRB vom 19. Nov. 1965, in Kraft seit 1. Jan. 1966
-(AS 1965 1021).
-Fassung gemäss Ziff. I der V vom 1. Dez. 1997, in Kraft seit 1. Jan. 1998
-(AS 1997 2779).
-[BS 7 754; AS 1949 827, 1967 1485, 1969 1117 Ziff. II 1232, 1972 2667, 1974 1857
-Anhang Ziff. 17, 1975 2027, 1977 2117 Ziff. II, 1979 1170 Ziff. VI, 1986 1974 Art. 54
-Ziff. 4, 1993 901 Anhang Ziff. 17 3128 Art. 22, 1995 5489, 1997 2452 Anhang Ziff. 1].
-Heute: nach Art. 19 des Postgesetzes vom 30. April 1997 (SR 783.0).
-Eingefügt durch Ziff. I der V vom 16. Sept. 1996, in Kraft seit 1. Jan. 1997
-(AS 1997 2758).
-Eingefügt durch Anhang Ziff. 2 der V vom 6. Sept. 2006 gegen die Schwarzarbeit,
-in Kraft seit 1. Jan. 2008 (AS 2007 373).
-SR 822.41
-
-Alters- und Hinterlassenenversicherung. V
-
-831.101
-
 Verwaltungskostenbeiträge finanziert werden können. Das Bundesamt ist für die
 Konzeption und Koordination der Zuschüsse besorgt.
+
 3 Die aus dem Ausgleichsfonds der Alters- und Hinterlassenenversicherung zu ge-
 
 währenden Mittel müssen dem Departement bei einer Erhöhung der pauschalen
-Zuschüsse nach Absatz 2 zur Genehmigung vorgelegt werden.524
-Art. 211quater 525
+Zuschüsse nach Absatz 2 zur Genehmigung vorgelegt werden.526
+Art. 211quater 527
 
 Vergütungen für nicht einbringliche Betreibungskosten
 
 1 Der
 
 Ausgleichsfonds der Alters- und Hinterlassenenversicherung vergütet den
-Ausgleichskassen die nach Artikel 68 SchKG526 geleisteten Kostenvorschüsse für
+Ausgleichskassen die nach Artikel 68 SchKG528 geleisteten Kostenvorschüsse für
 die Betreibung, sofern der Schuldner für diese nicht aufkommt und dafür ein Verlustschein vorliegt.
 2 Das Bundesamt für Sozialversicherungen wird mit dem Vollzug und der Kontrolle
 
 beauftragt.
-Art. 212527
+Art. 212529
 
 Periodische Überprüfung
 
 1 Das Bundesamt überprüft periodisch die technischen Grundlagen der Versicherung.
 
 Die hiefür massgebenden Richtlinien sind von einem Ausschuss der Eidgenössischen
-Kommission für die Alters-, Hinterlassenen- und Invalidenversicherung gutzuheissen.528
+Kommission für die Alters-, Hinterlassenen- und Invalidenversicherung gutzuheissen.530
 2 Zur Aufstellung der Rechnungsgrundlagen dienen in erster Linie die bei der Zentra-
 
 len Ausgleichsstelle vorhandenen statistischen Angaben, welche im Auftrag und
 nach den Weisungen des Bundesamtes auszuwerten sind. Die Auswertung kann
-gemäss dem Stichprobeverfahren gestützt auf einen angemessenen Teil des statistischen Materials erfolgen.
-Art. 212bis 529 Berichterstattung durch das Bundesamt
-Das Bundesamt verfasst über jedes Geschäftsjahr der Alters- und Hinterlassenenversicherung einen Bericht. Dieser ist dem Bundesrat zur Genehmigung vorzulegen und
-wird nachher veröffentlicht.
-Art. 213
 
-Rechnungsablage des Ausgleichsfonds
-
-Die gemäss Artikel 109 AHVG vom Verwaltungsrat abzulegende Rechnung des
-Ausgleichsfonds der Alters- und Hinterlassenenversicherung ist dem Bundesrat zur
 524
 525
 526
 527
 528
 529
+530
 
+Eingefügt durch Anhang Ziff. 2 der V vom 6. Sept. 2006 gegen die Schwarzarbeit,
+in Kraft seit 1. Jan. 2008 (AS 2007 373).
+SR 822.41
 Fassung gemäss Ziff. I der V vom 26. Okt. 2016, in Kraft seit 1. Jan. 2017
 (AS 2016 4057).
 Eingefügt durch Ziff. I der V vom 30. Sept. 2009, in Kraft seit 1. Jan. 2010
@@ -6219,8 +6213,6 @@ Fassung gemäss Ziff. I des BRB vom 3. April 1964, in Kraft seit 1. Jan. 1964
 (AS 1964 332).
 Fassung gemäss Ziff. I des BRB vom 10. Jan. 1969, in Kraft seit 1. Jan. 1969
 (AS 1969 125).
-Eingefügt durch Ziff. I des BRB vom 20. April 1951, in Kraft seit 1. Jan. 1951
-(AS 1951 394).
 
 93
 
@@ -6228,8 +6220,18 @@ Eingefügt durch Ziff. I des BRB vom 20. April 1951, in Kraft seit 1. Jan. 1951
 
 Alters-, Hinterlassenen- und Invalidenversicherung
 
+gemäss dem Stichprobeverfahren gestützt auf einen angemessenen Teil des statistischen Materials erfolgen.
+Art. 212bis 531 Berichterstattung durch das Bundesamt
+Das Bundesamt verfasst über jedes Geschäftsjahr der Alters- und Hinterlassenenversicherung einen Bericht. Dieser ist dem Bundesrat zur Genehmigung vorzulegen und
+wird nachher veröffentlicht.
+Art. 213
+
+Rechnungsablage des Ausgleichsfonds
+
+Die gemäss Artikel 109 AHVG vom Verwaltungsrat abzulegende Rechnung des
+Ausgleichsfonds der Alters- und Hinterlassenenversicherung ist dem Bundesrat zur
 Genehmigung vorzulegen und wird von diesem nach der Genehmigung veröffentlicht.
-Art. 214530
+Art. 214532
 
 In der Staatsrechnung auszuweisende Rückstellung
 
@@ -6239,33 +6241,28 @@ sicherung nach Artikel 111 AHVG ist in der eidgenössischen Staatsrechnung auszu
 2 Die Rückstellung wird vom Eidgenössischen Finanzdepartement verwaltet.
 
 Achter Abschnitt:
-Die Baubeiträge an Heime und andere Einrichtungen für Betagte531
-Art. 215–219532
-Art. 220533
-Art. 221534
+Die Baubeiträge an Heime und andere Einrichtungen für Betagte533
+Art. 215–219534
+Art. 220535
+Art. 221536
 
 Rückerstattung der Beiträge
 
 1 Werden Bauten, für die Beiträge ausgerichtet wurden, vor Ablauf von 25 Jahren
 
 seit der Schlusszahlung ihrer Zweckbestimmung entfremdet oder auf einen nicht
-gemeinnützigen Rechtsträger übertragen, so sind die Beiträge vollumfänglich zurückzuerstatten.
-2 Die Rückforderung ist vom Bundesamt binnen einer Frist von 5 Jahren seit der Ent-
 
-fremdung geltend zu machen.
-3 Für den zurückzuerstattenden Betrag besteht ein gesetzliches Pfandrecht zugunsten
-
-des Bundes ohne Eintragung im Grundbuch und im Nachgang zu den bestehenden
-Grundpfandrechten.
-
-530
 531
 532
 533
 534
+535
+536
 
 94
 
+Eingefügt durch Ziff. I des BRB vom 20. April 1951, in Kraft seit 1. Jan. 1951
+(AS 1951 394).
 Fassung gemäss Ziff. I der V vom 17. Juni 1985, in Kraft seit 1. Jan. 1986
 (AS 1985 913).
 Fassung gemäss Ziff. I der V vom 18. Okt. 1974, in Kraft seit 1. Jan. 1975
@@ -6281,8 +6278,17 @@ Alters- und Hinterlassenenversicherung. V
 
 831.101
 
-Neunter Abschnitt:535 Die Beiträge zur Förderung der Altershilfe
-Art. 222536
+gemeinnützigen Rechtsträger übertragen, so sind die Beiträge vollumfänglich zurückzuerstatten.
+2 Die Rückforderung ist vom Bundesamt binnen einer Frist von 5 Jahren seit der Ent-
+
+fremdung geltend zu machen.
+3 Für den zurückzuerstattenden Betrag besteht ein gesetzliches Pfandrecht zugunsten
+
+des Bundes ohne Eintragung im Grundbuch und im Nachgang zu den bestehenden
+Grundpfandrechten.
+
+Neunter Abschnitt:537 Die Beiträge zur Förderung der Altershilfe
+Art. 222538
 
 Beitragsberechtigung
 
@@ -6307,10 +6313,10 @@ auf höchstens vier Jahre über die zu erreichenden Ziele und die anrechenbaren 
 3 Die Versicherung beteiligt sich anteilsmässig an den Beiträgen der Invalidenversi-
 
 cherung an Organisationen der privaten Invalidenhilfe im Sinne von Artikel 74
-IVG537, welche in erheblichem Umfang Leistungen im Interesse von Personen
+IVG539, welche in erheblichem Umfang Leistungen im Interesse von Personen
 erbringen, die erst nach Erreichen des Rentenalters in ihrer Gesundheit beeinträchtigt
-wurden. Die Höhe des Anteils richtet sich nach den Bestimmungen von Artikel 108quater IVV538.
-Art. 223539
+wurden. Die Höhe des Anteils richtet sich nach den Bestimmungen von Artikel 108quater IVV540.
+Art. 223541
 
 Subventionskriterien
 
@@ -6321,6 +6327,23 @@ dem Grad der Zielerreichung.
 
 träge pro erbrachte Leistungseinheit festgelegt und ausgerichtet. Für die Erbringung
 von Hilfeleistungen zu Hause und in ambulanten Einrichtungen können nur dann
+537
+538
+
+Eingefügt durch Ziff. I der V vom 5. April 1978, in Kraft seit 1. Jan. 1979 (AS 1978 420).
+Fassung gemäss Ziff. I 16 der V vom 7. Nov. 2007 über die Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen, in Kraft seit 1. Jan. 2008
+(AS 2007 5823). Siehe auch die SchlB dieser Änd. am Ende dieses Textes.
+539 SR 831.20
+540 SR 831.201
+541 Fassung gemäss Ziff. I 16 der V vom 7. Nov. 2007 über die Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen, in Kraft seit 1. Jan. 2008
+(AS 2007 5823). Siehe auch die SchlB dieser Änd. am Ende dieses Textes.
+
+95
+
+831.101
+
+Alters-, Hinterlassenen- und Invalidenversicherung
+
 Beiträge ausgerichtet werden, wenn diese Hilfeleistungen im Rahmen von Freiwilligenarbeit erfolgen.
 3 Für ständige, nicht quantifizierbare Leistungen der Koordination und der Entwick-
 
@@ -6330,27 +6353,10 @@ Personalaufwand festgelegt.
 5 Weiterbildungen des Hilfspersonals zum Zweck des Erwerbs von Grundfertigkei-
 
 ten werden pauschal abgegolten. Die Anforderungen an die Weiterbildung des Hilfspersonals werden im Leistungsvertrag geregelt.
-535
-536
-
-Eingefügt durch Ziff. I der V vom 5. April 1978, in Kraft seit 1. Jan. 1979 (AS 1978 420).
-Fassung gemäss Ziff. I 16 der V vom 7. Nov. 2007 über die Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen, in Kraft seit 1. Jan. 2008
-(AS 2007 5823). Siehe auch die SchlB dieser Änd. am Ende dieses Textes.
-537 SR 831.20
-538 SR 831.201
-539 Fassung gemäss Ziff. I 16 der V vom 7. Nov. 2007 über die Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen, in Kraft seit 1. Jan. 2008
-(AS 2007 5823). Siehe auch die SchlB dieser Änd. am Ende dieses Textes.
-
-95
-
-831.101
-
-Alters-, Hinterlassenen- und Invalidenversicherung
-
 6 Das Bundesamt kann die Ausrichtung der Beiträge an Bedingungen knüpfen und
 
 mit Auflagen verbinden.
-Art. 224540
+Art. 224542
 
 Höhe der Beiträge
 
@@ -6365,7 +6371,7 @@ angemessen Rechnung. Finanzleistungen anderer öffentlichrechtlicher Gebietskör
 2 Für die Durchführung der Weiterbildung und von Kursen nach Artikel 222 Ab-
 
 satz 1 Buchstaben b und c legt das Bundesamt einen Pauschalbeitrag pro teilnehmende Person fest.
-Art. 225541
+Art. 225543
 
 Verfahren
 
@@ -6382,6 +6388,20 @@ tragsdauer bis spätestens sechs Monate nach Ablauf des Rechnungsjahres einzurei
 Weiterbildungen sind innert drei Monaten nach Abschluss des Kurses beziehungsweise der Weiterbildung einzureichen. Bei Vorliegen zureichender Gründe können
 die Fristen vor ihrem Ablauf auf schriftliches Gesuch hin erstreckt werden. Werden
 die ordentlichen oder die erstreckten Fristen ohne triftigen Grund nicht eingehalten,
+
+542
+
+Fassung gemäss Ziff. I 16 der V vom 7. Nov. 2007 über die Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen, in Kraft seit 1. Jan. 2008
+(AS 2007 5823). Siehe auch die SchlB dieser Änd. am Ende dieses Textes.
+543 Fassung gemäss Ziff. I 16 der V vom 7. Nov. 2007 über die Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen, in Kraft seit 1. Jan. 2008
+(AS 2007 5823). Siehe auch die SchlB dieser Änd. am Ende dieses Textes.
+
+96
+
+Alters- und Hinterlassenenversicherung. V
+
+831.101
+
 so wird der auszurichtende Beitrag bei einer Verspätung bis zu einem Monat um
 einen Fünftel und für jeden weiteren Monat um einen weiteren Fünftel gekürzt.
 4 Das Bundesamt prüft die Unterlagen und setzt die auszuzahlenden Beiträge fest. Es
@@ -6391,21 +6411,8 @@ kann mit dem Leistungsvertragspartner Akonto-Zahlungen vereinbaren.
 
 der Beiträge Aufschluss zu erteilen und den Kontrollorganen Einsicht in die Kostenrechnung zu gewähren.
 
-540
-
-Fassung gemäss Ziff. I 16 der V vom 7. Nov. 2007 über die Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen, in Kraft seit 1. Jan. 2008
-(AS 2007 5823). Siehe auch die SchlB dieser Änd. am Ende dieses Textes.
-541 Fassung gemäss Ziff. I 16 der V vom 7. Nov. 2007 über die Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen, in Kraft seit 1. Jan. 2008
-(AS 2007 5823). Siehe auch die SchlB dieser Änd. am Ende dieses Textes.
-
-96
-
-Alters- und Hinterlassenenversicherung. V
-
-831.101
-
-Zehnter Abschnitt: Schlussbestimmungen542
-Art. 226543
+Zehnter Abschnitt: Schlussbestimmungen544
+Art. 226545
 
 Inkrafttreten und Vollzug
 
@@ -6417,11 +6424,11 @@ Inkrafttreten und Vollzug
 
 erlassen oder das Bundesamt mit dem Erlass ergänzender Vorschriften beauftragen.
 
-542
+544
 
 Fassung gemäss Ziff. 1 der V vom 18. Okt. 1974, in Kraft seit 1. Jan. 1975
 (AS 1974 1594). Ursprünglich Neunter Abschnitt.
-543 Ursprünglich Art. 222.
+545 Ursprünglich Art. 222.
 
 97
 
@@ -6429,10 +6436,10 @@ Fassung gemäss Ziff. 1 der V vom 18. Okt. 1974, in Kraft seit 1. Jan. 1975
 
 Alters-, Hinterlassenen- und Invalidenversicherung
 
-Schlussbestimmungen der Änderung vom 17. Juni 1985544
-Schlussbestimmungen der Änderung vom 13. September 1995545
-Schlussbestimmungen der Änderung vom 29. November 1995546
-a. …547
+Schlussbestimmungen der Änderung vom 17. Juni 1985546
+Schlussbestimmungen der Änderung vom 13. September 1995547
+Schlussbestimmungen der Änderung vom 29. November 1995548
+a. …549
 b. Überführung laufender Renten
 1 Führt die Umrechnung der Renten von verwitweten Personen nach Ziffer 1 Buch-
 
@@ -6461,18 +6468,15 @@ aufgeschobenen Renten, welche zum Zeitpunkt des Inkrafttretens der zehnten AHVRe
 
 nach Ziffer 1 Buchstabe c Absatz 5 der Übergangsbestimmungen der zehnten AHVRevision wird der bisherige Zuschlag hälftig auf die beiden neuen Renten aufgeteilt.
 Nach dem Tod eines Ehegatten erhöht sich der Zuschlag um einen Drittel.
-3 Für Frauen der Jahrgänge 1939 bis 1947 beträgt der Prozentsatz des Kürzungs-
 
-betrags beim Rentenvorbezug nach Artikel 56 Absatz 2 AHVV pro Vorbezugsjahr
-3,4 Prozent der vorbezogenen Rente.
-544
+546
 
 AS 1985 913. Aufgehoben durch Ziff. IV 42 der V vom 22. Aug. 2007 zur formellen
 Bereinigung des Bundesrechts, mit Wirkung seit 1. Jan. 2008 (AS 2007 4477).
-545 AS 1995 4376. Aufgehoben durch Ziff. IV 42 der V vom 22. Aug. 2007 zur formellen
+547 AS 1995 4376. Aufgehoben durch Ziff. IV 42 der V vom 22. Aug. 2007 zur formellen
 Bereinigung des Bundesrechts, mit Wirkung seit 1. Jan. 2008 (AS 2007 4477).
-546 AS 1996 668
-547 Aufgehoben durch Ziff. IV 42 der V vom 22. Aug. 2007 zur formellen Bereinigung des
+548 AS 1996 668
+549 Aufgehoben durch Ziff. IV 42 der V vom 22. Aug. 2007 zur formellen Bereinigung des
 Bundesrechts, mit Wirkung seit 1. Jan. 2008 (AS 2007 4477).
 
 98
@@ -6481,6 +6485,10 @@ Alters- und Hinterlassenenversicherung. V
 
 831.101
 
+3 Für Frauen der Jahrgänge 1939 bis 1947 beträgt der Prozentsatz des Kürzungs-
+
+betrags beim Rentenvorbezug nach Artikel 56 Absatz 2 AHVV pro Vorbezugsjahr
+3,4 Prozent der vorbezogenen Rente.
 d. Rentenauszahlungen der Arbeitgeber
 1 Die Ausgleichskasse teilt dem Arbeitgeber die erforderlichen Angaben mit, falls
 
@@ -6500,13 +6508,13 @@ diesen mit der gleichen Zahlung portofrei auch andere periodische Versicherungso
 verbundene selbständige Versicherungs- oder Fürsorgeeinrichtung ausrichten.
 5 Die Arbeitgeber dürfen nur dann die Renten einer Drittperson oder Behörde aus-
 
-zahlen, wenn die Ausgleichskasse dies verfügt hat.548
+zahlen, wenn die Ausgleichskasse dies verfügt hat.550
 6 Die Arbeitgeber können von der Ausgleichskasse die für die Auszahlung der Ren-
 
 ten und Hilflosenentschädigungen notwendigen Mittel monatlich als zinslosen Vorschuss verlangen.
 
-Schlussbestimmung der Änderung vom 16. September 1996549
-Schlussbestimmungen der Änderung vom 27. April 1998550
+Schlussbestimmung der Änderung vom 16. September 1996551
+Schlussbestimmungen der Änderung vom 27. April 1998552
 1 Leistungsverträge nach Artikel 224 Absatz 1 sind mit Organisationen, die beim
 
 Inkrafttreten der Verordnungsänderung bereits beitragsberechtigt sind, spätestens bis
@@ -6516,18 +6524,13 @@ Ende 1999 abzuschliessen.
 zum Inkrafttreten der Leistungsverträge, längstens jedoch bis Ende 1999,
 erhalten Organisationen nach Artikel 222 Absatz 1 Buchstabe a Beiträge nach bisherigem Recht.
 
-Abweichende Regelung für die Beitragsjahre 2000 und 2001551
-
-548
+550
 
 Fassung gemäss Ziff. I der V vom 11. Sept. 2002, in Kraft seit 1. Jan. 2003
 (AS 2002 3710).
-549 AS 1996 2758. Aufgehoben durch Ziff. IV 42 der V vom 22. Aug. 2007 zur formellen
+551 AS 1996 2758. Aufgehoben durch Ziff. IV 42 der V vom 22. Aug. 2007 zur formellen
 Bereinigung des Bundesrechts, mit Wirkung seit 1. Jan. 2008 (AS 2007 4477).
-550 AS 1998 1499
-551 AS 1999 3044. Aufgehoben durch Anhang Ziff. II 5 der V vom 14. Aug. 2013 über
-die zeitliche Bemessung der direkten Bundessteuer, mit Wirkung seit 1. Jan. 2014
-(AS 2013 2773).
+552 AS 1998 1499
 
 99
 
@@ -6535,8 +6538,9 @@ die zeitliche Bemessung der direkten Bundessteuer, mit Wirkung seit 1. Jan. 2014
 
 Alters-, Hinterlassenen- und Invalidenversicherung
 
-Schlussbestimmungen der Änderung vom 1. März 2000552
-Schlussbestimmung der Änderung vom 17. Oktober 2007553
+Abweichende Regelung für die Beitragsjahre 2000 und 2001553
+Schlussbestimmungen der Änderung vom 1. März 2000554
+Schlussbestimmung der Änderung vom 17. Oktober 2007555
 1 Die Artikel 8bis und 8ter finden Anwendung auf die ab Inkrafttreten dieser Änderung ausbezahlten Sozialleistungen, auf denen zu diesem Zeitpunkt noch keine
 Beiträge erhoben worden sind.
 2 Bei der Ermittlung des im Jahr des Inkrafttretens der Änderung von Artikel 18
@@ -6545,7 +6549,7 @@ Absatz 1bis erzielten Einkommens aus selbstständiger Erwerbstätigkeit können 
 die in diesem und dem unmittelbar vorangegangenen Beitragsjahr eingetretenen und
 verbuchten Geschäftsverluste abgezogen werden.
 
-Schlussbestimmungen zur Änderung vom 7. November 2007554
+Schlussbestimmungen zur Änderung vom 7. November 2007556
 1 Organe, die mit der Durchführung, Kontrolle oder Aufsicht der folgenden Sozial-
 
 versicherungen betraut sind, verwenden die Versichertennummer nach bisherigem
@@ -6556,43 +6560,39 @@ AHV nach dem AHVG;
 
 b.
 
-Invalidenversicherung nach dem IVG555;
+Invalidenversicherung nach dem IVG557;
 
 c.
 
-Ergänzungsleistungen nach dem Bundesgesetz vom 19. März 1965556 über
+Ergänzungsleistungen nach dem Bundesgesetz vom 19. März 1965558 über
 Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung;
 
 d.
 
 Erwerbsersatzordnung nach dem Erwerbsersatzgesetz vom 25. September
-1952557;
+1952559;
 
 e.
 
-Familienzulagen in der Landwirtschaft nach dem FLG558.
-
-2 Organe, die mit der Durchführung, Kontrolle oder Aufsicht der Arbeitslosenversi-
-
-cherung nach dem Arbeitslosenversicherungsgesetz vom 25. Juni 1982559 beauftragt
-sind, können die Versichertennummer nach bisherigem Recht bis am 31. Dezember
-2008 verwenden.
-3 Bis zum 31. Dezember 2008 weist die ZAS zusätzlich zur Versichertennummer
-
-nach neuem Recht die Versichertennummer nach bisherigem Recht zu.
-552
+Familienzulagen in der Landwirtschaft nach dem FLG560.
 
 553
+
 554
+
 555
 556
-
 557
 558
+
 559
+560
 
 100
 
+AS 1999 3044. Aufgehoben durch Anhang Ziff. II 5 der V vom 14. Aug. 2013 über
+die zeitliche Bemessung der direkten Bundessteuer, mit Wirkung seit 1. Jan. 2014
+(AS 2013 2773).
 AS 2000 1441. Aufgehoben durch Anhang Ziff. II 5 der V vom 14. Aug. 2013 über
 die zeitliche Bemessung der direkten Bundessteuer, mit Wirkung seit 1. Jan. 2014
 (AS 2013 2773).
@@ -6605,17 +6605,25 @@ Ziff. I 6 3371 Anhang Ziff. 9 3453, 2003 3837 Anhang Ziff. 4, 2006 979 Art. 2 Zi
 AS 2007 6055 Art. 35]. Siehe heute: das BG vom 6. Okt. 2006 (SR 831.30).
 SR 834.1
 SR 836.1
-SR 837.0
 
 Alters- und Hinterlassenenversicherung. V
 
 831.101
 
-Schlussbestimmungen zur Änderung vom 7. November 2007560
+2 Organe, die mit der Durchführung, Kontrolle oder Aufsicht der Arbeitslosenversi-
+
+cherung nach dem Arbeitslosenversicherungsgesetz vom 25. Juni 1982561 beauftragt
+sind, können die Versichertennummer nach bisherigem Recht bis am 31. Dezember
+2008 verwenden.
+3 Bis zum 31. Dezember 2008 weist die ZAS zusätzlich zur Versichertennummer
+
+nach neuem Recht die Versichertennummer nach bisherigem Recht zu.
+
+Schlussbestimmungen zur Änderung vom 7. November 2007562
 Die Artikel 222–225 finden nur Anwendung auf die nach Inkrafttreten der Änderung
 vom 7. November 2007 dieser Verordnung beginnenden Aus- und Weiterbildungen.
 
-Schlussbestimmungen der Änderung vom 24. September 2010561
+Schlussbestimmungen der Änderung vom 24. September 2010563
 1 Die Bestimmungen über die Vergütung für Steuermeldungen nach den Artikeln 27
 
 Absatz 4 und 29 Absatz 7 gelten für die ab dem Zeitpunkt des Inkrafttretens dieser
@@ -6642,15 +6650,17 @@ d.
 
 für Meldungen ab dem Jahr 2014: 3 Franken.
 
-Schlussbestimmungen der Änderung vom 21. September 2012562
-Für die Bescheinigungspflichten nach Artikel 143 Absatz 3 gilt Artikel 18 (Übergangsbestimmung) der Mitarbeiterbeteiligungsverordnung vom 27. Juni 2012563
+Schlussbestimmungen der Änderung vom 21. September 2012564
+Für die Bescheinigungspflichten nach Artikel 143 Absatz 3 gilt Artikel 18 (Übergangsbestimmung) der Mitarbeiterbeteiligungsverordnung vom 27. Juni 2012565
 sinngemäss.
 
-560
 561
 562
 563
+564
+565
 
+SR 837.0
 AS 2007 5823
 AS 2010 4573
 AS 2012 6329
