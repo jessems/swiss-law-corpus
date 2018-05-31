@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "265.1"
 title: "Gesetz über das Verwaltungsverfahren und die Verwaltungsrechtspflege"
 lang: "de"
-version: "2017-08-01"
-source: "https://www.lexfind.ch/tolv/66964/de"
+version: "2018-06-01"
+source: "https://www.lexfind.ch/tolv/66969/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13016"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Verwaltungsrechtspflege
 (Verwaltungsrechtspflegegesetz, VRG)25
 vom 8. Februar 19851
 
-Der L a n dra t v o n Ni d w a ld e n ,
+Der L a n dr a t v o n Ni d w a ld e n,
 gestützt auf Art. 60, 68 und 69a der Kantonsverfassung,25
 bes c h l ies s t:
 
@@ -45,7 +45,7 @@ Realakte sind tatsächliche behördliche Handlungen, die sich auf öffentliches 
 Art. 3
 Entscheide
 1 Als Entscheide im Sinne dieses Gesetzes gelten mit hoheitlicher Befugnis erlassene Verfügungen oder Anordnungen der Behörden mit folgender Wirkung im Einzelfall:
-Stand: 1. August 2017
+Stand: 1. März 2019
 
 1
 
@@ -151,7 +151,7 @@ Sorgfalt
 1 Die Behörde prüft und regelt die Angelegenheiten sorgfältig und ohne
 Verzug.
 
-Stand: 1. August 2017
+Stand: 1. März 2019
 
 3
 
@@ -173,7 +173,7 @@ Parteistellung25
 Als Parteien gelten:
 1. Personen, deren Rechte oder Pflichten durch den Entscheid oder
 Realakt berührt werden;
-2. andere Personen, Organisationen oder Behörden, denen die Gesetzgebung ein Rechtsmittel gegen den Entscheid;
+2. andere Personen, Organisationen oder Behörden, denen die Gesetzgebung ein Rechtsmittel gegen den Entscheid einräumt;
 3. Behörden, deren Entscheid angefochten wird.
 Art. 13
 
@@ -262,7 +262,7 @@ Kompetenzkonflikte
 
 1 Kompetenzkonflikte zwischen den Verwaltungsbehörden der Gemeinden werden von der übergeordneten Verwaltungsbehörde entschieden.
 
-Stand: 1. August 2017
+Stand: 1. März 2019
 
 5
 
@@ -361,7 +361,7 @@ Abschreibung
 
 1 Fällt im Verlaufe des Verfahrens das rechtserhebliche Interesse an einem Entscheid in der Sache weg, namentlich infolge Rückzuges der Parteibegehren oder Einigung, erklärt die Behörde das Verfahren als erledigt.
 
-Stand: 1. August 2017
+Stand: 1. März 2019
 
 7
 
@@ -473,7 +473,7 @@ Stillstand der Fristen24
 2. vom 15. Juli bis und mit dem 15. August;
 3. vom 18. Dezember bis und mit dem 2. Januar.
 
-Stand: 1. August 2017
+Stand: 1. März 2019
 
 9
 
@@ -519,9 +519,10 @@ Erstreckung
 
 Eine gesetzlich bestimmte Frist kann nicht erstreckt werden.
 
-2 Behördlich bestimmte Fristen kann die Behörde oder der Vorsitzende
+Behördlich bestimmte Fristen kann die Behörde oder der Vorsitzende
 erstrecken, wenn vor Fristablauf ein Gesuch gestellt und ein ausreichender Grund glaubhaft gemacht wird; diese Vorschrift gilt sinngemäss auch
 für die Verschiebung von Terminen.17
+2
 
 10
 
@@ -585,7 +586,7 @@ zusteht;
 
 1.
 
-Stand: 1. August 2017
+Stand: 1. März 2019
 
 11
 
@@ -713,7 +714,7 @@ Auskünfte anderer Behörden und Verwaltungsstellen;
 Augenschein;
 Gutachten von Sachverständigen.
 
-Stand: 1. August 2017
+Stand: 1. März 2019
 
 13
 
@@ -828,11 +829,12 @@ den Namen der Behörde, in Entscheiden gerichtlicher Instanzen
 5. eine gedrängte Darstellung des Sachverhalts;
 6. die Begründung;
 7. die gesetzlichen Bestimmungen, auf die sich der Entscheid abstützt;
+8. den Rechtsspruch mit Verlegung der Kosten;
 1
 
 1.
 
-Stand: 1. August 2017
+Stand: 1. März 2019
 
 15
 
@@ -840,10 +842,8 @@ Stand: 1. August 2017
 
 Verwaltungsrechtspflegegesetz, VRG
 
-8.
 9.
 
-den Rechtsspruch mit Verlegung der Kosten;
 die nötigen Angaben über die ordentlichen kantonalen Rechtsmittel,
 beziehungsweise die Angabe, dass kein ordentliches kantonales
 Rechtsmittel zulässig ist;
@@ -926,7 +926,7 @@ Art. 60b
 Art. 70, 73-75 und 79.
 2 Die Einwendung ist der Gesuchstellerin oder dem Gesuchsteller spätestens nach Ablauf der Auflagefrist zur Stellungnahme zuzustellen.25
 
-Stand: 1. August 2017
+Stand: 1. März 2019
 
 17
 
@@ -986,6 +986,62 @@ Verwaltungsrechtspflegegesetz, VRG
 
 2 Auf Antrag des Einsprechers hat die Behörde eine Einspracheverhandlung durchzuführen.
 
+Art. 64a
+
+Koordination baurechtlicher Verfahren28
+1. Grundsatz
+
+1 Erfordert die Errichtung oder Änderung einer Baute oder Anlage Verfügungen mehrerer Behörden, stellt eine Leitbehörde die Koordination
+gemäss Art. 25a RPG29 sicher.
+2 Auf die Nutzungsplanung sind die Bestimmungen zur Koordination
+baurechtlicher Verfahren sinngemäss anwendbar.
+
+Art. 64b
+
+2. Leitbehörde
+
+1 Die Behörde, welche die Verfügung in der Hauptsache erlässt, gilt als
+Leitbehörde.
+2 Ist eine Verfügung des Regierungsrates erforderlich, gilt dieser als
+Leitbehörde; vorbehalten bleibt Abs. 3.
+3 Die kantonale Behörde, welche für die Genehmigung der erstinstanzlichen Verfügung zuständig ist, kann in der Regel nicht Leitbehörde sein.
+4 Die Festlegung der Leitbehörde erfolgt zu Beginn des Verfahrens. Die
+verfügenden Behörden haben sich abzusprechen; im Streitfall legt die für
+die kantonale Baukoordination zuständige Direktion die Leitbehörde fest.
+
+Art. 64c
+
+3. Auflage, Eröffnung
+
+1 Die Leitbehörde ist insbesondere für die Sicherstellung der gemeinsamen öffentlichen Auflage der Gesuchsunterlagen sowie für die gemeinsame Eröffnung aller Verfügungen zuständig.
+2 Gelten für die koordinierte öffentliche Auflage mit Einwendungsmöglichkeit unterschiedliche Fristen, ist die längere Frist anwendbar. Sieht
+das Bundesrecht eine zwingende Frist vor, ist diese bundesrechtliche
+Frist massgebend.
+3 Ist eine Genehmigung durch den Kanton erforderlich, erfolgt die gemeinsame Eröffnung der Verfügungen vor Einleitung des Genehmigungsverfahren. Die Genehmigungsbehörde ist ausnahmsweise für die
+Eröffnung zuständig, wenn mit dem Genehmigungsentscheid weitere koordinationsbedürftige Verfügungen zu eröffnen sind.
+
+Stand: 1. März 2019
+
+19
+
+265.1
+Art. 64d
+
+Verwaltungsrechtspflegegesetz, VRG
+
+4. Rechtsmittel
+
+1 Sämtliche Verfügungen, die gemeinsam eröffnet werden, sind bei der
+gleichen Instanz anfechtbar; als Rechtsmittelinstanz gilt:
+1. das Verwaltungsgericht, wenn eine Verfügung des Regierungsrates
+eröffnet wird;
+2. die kantonale Genehmigungsbehörde, wenn eine Genehmigung der
+erstinstanzlichen Verfügungen erforderlich ist und diese vor dem Genehmigungsverfahren eröffnet werden;
+3. der Regierungsrat in allen anderen Fällen.
+2 Gelten für gemeinsam eröffnete Verfügungen unterschiedliche Beschwerdefristen, ist die längere Frist anwendbar. Sieht das Bundesrecht
+eine zwingende Beschwerdefrist vor, ist diese bundesrechtliche Frist
+massgebend.
+
 Art. 65
 
 Änderung oder Aufhebung von Entscheiden
@@ -1012,7 +1068,13 @@ einzutreten, ausser wenn der Gesuchsteller neue und wesentliche Tatsachen oder B
 standen oder die er trotz der erforderlichen Sorgfalt nicht kannte oder
 wenn sich die Umstände in erheblichem Masse verändert haben.
 
+20
+
+Verwaltungsrechtspflegegesetz, VRG
+
 Art. 67
+
+265.1
 
 Erläuterung
 
@@ -1029,15 +1091,6 @@ Berichtigung
 Die Behörde kann jederzeit Fehler der Niederschrift, Rechenfehler oder
 andere Unachtsamkeiten, die auf den Rechtsspruch oder den Inhalt der
 Begründung keinen wesentlichen Einfluss haben, berichtigen.
-
-Stand: 1. August 2017
-
-19
-
-265.1
-
-Verwaltungsrechtspflegegesetz, VRG
-
 VI.
 
 RECHTSMITTELVERFAHREN
@@ -1052,7 +1105,7 @@ Gegenstand der Anfechtung
 
 1 Das Rechtsmittel ist grundsätzlich erst gegen den Endentscheid zulässig.
 2 Verfahrensleitende und andere Zwischenentscheide können mit dem
-gegen den Endentscheid zulässigen Rechtsmittel selbständig angefochten werden, wenn sie einen nicht wieder gutzumachenden Nachteil bewirken können.
+gegen den Endentscheid zulässigen Rechtsmittel selbständig angefochten werden, wenn sie einen nicht wiedergutzumachenden Nachteil bewirken können.
 3 Als selbständig anfechtbare Zwischenentscheide gelten insbesondere
 Entscheide über:
 1. Zuständigkeit;
@@ -1065,9 +1118,16 @@ Entscheide über:
 8. rechtliches Gehör;
 9. Verweigerung der unentgeltlichen Rechtspflege.
 
+Stand: 1. März 2019
+
+21
+
+265.1
 Art. 69a
 
-Rechtsverweigerungen oder Rechtsverzögerungen 25
+Verwaltungsrechtspflegegesetz, VRG
+
+Rechtsverweigerungen oder Rechtsverzögerungen25
 
 1 Rechtsverweigerungen oder Rechtsverzögerungen können mit dem
 gegen den Entscheid zulässigen Rechtsmittel angefochten werden.
@@ -1085,12 +1145,6 @@ Entscheides hat.
 1
 
 1.
-
-20
-
-Verwaltungsrechtspflegegesetz, VRG
-
-265.1
 
 2 Zur Einreichung eines Rechtsmittels berechtigt sind ferner Personen,
 Organisationen und Behörden, denen die Gesetzgebung dieses Recht
@@ -1117,7 +1171,13 @@ aufheben.
 3 Um den bestehenden Zustand zu erhalten oder bedrohte Interessen
 einstweilen sicherzustellen, können nötigenfalls ohne Anhörung der Gegenpartei sofort vorsorgliche Massnahmen getroffen werden.
 
+22
+
+Verwaltungsrechtspflegegesetz, VRG
+
 Art. 73
+
+265.1
 
 Rechtsmittelschrift
 1. Einreichung
@@ -1140,14 +1200,6 @@ Rechtsbegehren; es ist anzugeben, welche Änderung der angefochtenen Verfügung 
 1.
 2.
 
-Stand: 1. August 2017
-
-21
-
-265.1
-
-Verwaltungsrechtspflegegesetz, VRG
-
 2 Der angefochtene Entscheid mit Zustellkuvert, die zur Verfügung stehenden Beweisurkunden und eine allfällige Vertretungsvollmacht sind
 beizulegen.17
 
@@ -1166,6 +1218,14 @@ einzureichen.
 vor Fristablauf ein Gesuch gestellt und ein ausreichender Grund glaubhaft gemacht wird, auf höchstens 40 Tage verlängert werden.
 Art. 76
 
+Stand: 1. März 2019
+
+23
+
+265.1
+
+Verwaltungsrechtspflegegesetz, VRG
+
 Art. 77
 2. zweiter Schriftenwechsel
 1 Die Replik ist binnen 20 Tagen seit der Zustellung der Vernehmlassung einzureichen.
@@ -1181,13 +1241,6 @@ Neuer Entscheid der Vorinstanz17
 
 1 Die Vorinstanz kann ihren Entscheid während des Rechtsmittelverfahrens weder ändern noch aufheben; zulässig bleibt die Anerkennung der
 Rechtsbegehren.
-
-22
-
-Verwaltungsrechtspflegegesetz, VRG
-
-265.1
-
 2 Während des Rechtsmittelverfahrens kann die Partei in der gleichen
 Sache unter Vorbehalt von Abs. 3 kein neues Verfahren einleiten.
 3 Reicht die Partei während des Rechtsmittelverfahrens ein Wiedererwägungsgesuch gemäss Art. 66 ein, hat sie die Rechtsmittelinstanz darüber unverzüglich in Kenntnis zu setzen; das Rechtsmittelverfahren wird
@@ -1212,6 +1265,13 @@ Art. 80
 Begriff
 
 1 Die Verwaltungsbeschwerde ist die schriftliche Anfechtung eines Entscheides einer unteren Verwaltungsbehörde bei der oberen Verwaltungsbehörde.25
+
+24
+
+Verwaltungsrechtspflegegesetz, VRG
+
+265.1
+
 2 Die obere Verwaltungsbehörde ist verpflichtet, den angefochtenen
 Entscheid zu überprüfen, die Sache zu entscheiden oder zum neuen Entscheid an die Vorinstanz zurückzuweisen.
 
@@ -1235,14 +1295,7 @@ Art. 83
 
 …25
 
-Stand: 1. August 2017
-
-23
-
-265.1
 Art. 84
-
-Verwaltungsrechtspflegegesetz, VRG
 
 Neue Tatsachen und Anträge17
 
@@ -1262,7 +1315,15 @@ Unvereinbarkeit
 
 Wer als Verwaltungsbehörde, Mitglied oder Beamter einer Verwaltungsbehörde an einem angefochtenen Entscheid mitgewirkt hat, darf für die
 Vorbereitung oder Antragstellung des Beschwerdeentscheides nicht beigezogen werden.
+
+Stand: 1. März 2019
+
+25
+
+265.1
 Art. 87
+
+Verwaltungsrechtspflegegesetz, VRG
 
 Änderung des angefochtenen Entscheides
 
@@ -1286,13 +1347,7 @@ Begriff
 zu überprüfen, die Sache zu entscheiden oder zum neuen Entscheid an
 die zuständige Instanz zurückzuweisen.
 
-24
-
-Verwaltungsrechtspflegegesetz, VRG
-
 Art. 89
-
-265.1
 
 Zulässigkeit, Zuständigkeit25
 
@@ -1314,6 +1369,13 @@ Neue Tatsachen und Anträge25
 
 1 Im Beschwerdeverfahren vor dem Verwaltungsgericht können die Parteien und die Vorinstanz neue Tatsachen geltend machen und sich auf
 neue Beweismittel berufen.
+
+26
+
+Verwaltungsrechtspflegegesetz, VRG
+
+265.1
+
 2 Die Parteien können die im vorinstanzlichen Verfahren zur Sache gestellten Anträge nicht ausdehnen oder inhaltlich ändern.
 
 Art. 92
@@ -1336,15 +1398,7 @@ Art. 94
 
 Das Verwaltungsgericht darf über die zur Sache gestellten Parteianträge
 nicht hinausgehen.
-
-Stand: 1. August 2017
-
-25
-
-265.1
 3.
-
-Verwaltungsrechtspflegegesetz, VRG
 
 Verwaltungsgerichtliche Klage
 
@@ -1364,6 +1418,14 @@ des öffentlichen Rechts und ihren Funktionärinnen und Funktionären;
 vorsieht.
 3 Sie ist unzulässig, sofern die Gesetzgebung eine Behörde zum Erlass
 einer Verfügung über solche Streitigkeiten ermächtigt.
+
+Stand: 1. März 2019
+
+27
+
+265.1
+
+Verwaltungsrechtspflegegesetz, VRG
 
 Art. 96
 
@@ -1390,11 +1452,6 @@ Art. 99
 Klageschrift
 
 Die Klage hat zu enthalten:
-
-26
-
-Verwaltungsrechtspflegegesetz, VRG
-
 1.
 2.
 3.
@@ -1402,8 +1459,6 @@ Verwaltungsrechtspflegegesetz, VRG
 5.
 6.
 7.
-
-265.1
 
 genaue Bezeichnung der Parteien und ihrer Vertreter;
 Rechtsbegehren;
@@ -1427,7 +1482,13 @@ der Klage;
 6. Datum und Unterschrift des Beklagten oder seines Vertreters.
 Art. 101
 
+28
+
 Widerklage20
+
+Verwaltungsrechtspflegegesetz, VRG
+
+265.1
 
 1 Die beklagte Partei kann mit einer Widerklage an die Klägerschaft Gegenansprüche stellen, die mit der Klage in rechtlichem Zusammenhang
 stehen.
@@ -1442,15 +1503,7 @@ Art. 102
 Neue Tatsachen
 
 Die Parteien können bis zum Schluss des Beweisverfahrens neue Tatsachen und Beweismittel geltend machen; Art. 120 bleibt vorbehalten.
-
-Stand: 1. August 2017
-
-27
-
-265.1
 Art. 103
-
-Verwaltungsrechtspflegegesetz, VRG
 
 Verhandlung25
 
@@ -1480,6 +1533,15 @@ Gründe
 1 Die Verwaltungsbehörde oder das Verwaltungsgericht zieht ihren Entscheid von Amtes wegen oder auf Begehren einer Partei in Revision,
 wenn auf dem Wege eines Strafverfahrens erwiesen wird, dass durch ein
 Verbrechen oder Vergehen auf den Entscheid eingewirkt worden ist; eine
+
+Stand: 1. März 2019
+
+29
+
+265.1
+
+Verwaltungsrechtspflegegesetz, VRG
+
 Verurteilung durch den Strafrichter ist nicht erforderlich; ist das Strafverfahren nicht durchführbar, kann der Beweis auf andere Weise erbracht
 werden.
 2 Die Verwaltungsbehörde oder das Verwaltungsgericht zieht ausserdem ihren Entscheid auf Gesuch hin in Revision:
@@ -1492,13 +1554,7 @@ Ausstand oder das rechtliche Gehör gefällt hat.
 Absatz 2 nicht mehr verlangt werden, wenn diese Gründe im Rahmen
 des ordentlichen Verfahrens oder auf dem Wege einer Beschwerde hätten geltend gemacht werden können.
 
-28
-
-Verwaltungsrechtspflegegesetz, VRG
-
 Art. 107
-
-265.1
 
 Zuständige Instanz
 
@@ -1514,7 +1570,7 @@ Art. 109
 Frist
 
 Das Revisionsgesuch ist binnen 90 Tagen nach Entdeckung des Revisionsgrundes schriftlich einzureichen; nach Ablauf von zehn Jahren seit
-der Zustellung des Entscheides kann die Revision nur noch verlangt werden, wenn durch ein Verbrechen oder Vergehen auf das Zustande-kommen des angefochtenen Entscheides eingewirkt worden ist.
+der Zustellung des Entscheides kann die Revision nur noch verlangt werden, wenn durch ein Verbrechen oder Vergehen auf das Zustandekommen des angefochtenen Entscheides eingewirkt worden ist.
 Art. 110
 
 Entscheid
@@ -1523,6 +1579,10 @@ Entscheid
 selbst über die Sache.
 2 Gegen den neuen Entscheid sind die gleichen Rechtsmittel gegeben,
 die gegenüber dem ersten Entscheid zur Verfügung standen.
+
+30
+
+Verwaltungsrechtspflegegesetz, VRG
 
 5.
 
@@ -1535,6 +1595,8 @@ Art. 111
 2.
 2
 
+Zulässigkeit25
+
 Aufsichtsbeschwerde kann erhoben werden wegen:
 Missbrauch der Amtsgewalt;
 willkürlicher Ausübung amtlicher Befugnisse.
@@ -1543,26 +1605,17 @@ Sie ist zulässig, sofern die Gesetzgebung kein Rechtsmittel vorsieht.
 Art. 112
 1
 
-Zulässigkeit25
+265.1
 
 Zuständigkeit
 
 Die Aufsichtsbeschwerde ist bei der Aufsichtsinstanz einzureichen.
 
-Richtet sich die Aufsichtsbeschwerde gegen ein Mitglied einer Kollegialbehörde, ist diese zur Behandlung zuständig.
-2
-
+2 Richtet sich die Aufsichtsbeschwerde gegen ein Mitglied einer Kollegialbehörde, ist diese zur Behandlung zuständig.
 3 Aufsichtsbeschwerden gegen die oberste Verwaltungsbehörde einer
 kantonalen Anstalt entscheidet der Landrat.
 
-Stand: 1. August 2017
-
-29
-
-265.1
 Art. 113
-
-Verwaltungsrechtspflegegesetz, VRG
 
 Frist25
 
@@ -1588,6 +1641,14 @@ Die Aufsichtsinstanz trifft die erforderlichen Massnahmen.
 
 2 Die Art der Erledigung wird der Beschwerdeführerin oder dem Beschwerdeführer mitgeteilt.
 
+Stand: 1. März 2019
+
+31
+
+265.1
+
+Verwaltungsrechtspflegegesetz, VRG
+
 VII.
 
 KOSTEN
@@ -1610,13 +1671,6 @@ Weitere Bestimmungen20
 2 Im verwaltungsinternen Rechtsmittelverfahren richtet sich die Erhebung der amtlichen Kosten unter Vorbehalt der Kostentragung nach der
 Gebührengesetzgebung. Die Festlegung der Parteientschädigung richtet
 sich nach der Gesetzgebung über die Prozesskosten9.
-
-30
-
-Verwaltungsrechtspflegegesetz, VRG
-
-265.1
-
 3 Die Festlegung der amtlichen Kosten sowie der Parteientschädigung
 im Verfahren vor dem Verwaltungsgericht richtet sich nach der Gesetzgebung über die Prozesskosten.
 
@@ -1642,13 +1696,24 @@ Art. 118
 
 1 Die beschwerdeführende oder klagende Partei hat auf Antrag der Gegenpartei für deren Parteientschädigung Sicherheit zu leisten, wenn sie:
 1. keinen Wohnsitz oder Sitz in der Schweiz hat;
-2. zahlungsunfähig erscheint, namentlich wenn gegen sie der Konkurs
-eröffnet oder ein Nachlassverfahren im Gang ist oder Verlustscheine
-bestehen;
-3. Prozesskosten aus früheren Verfahren schuldet; oder
-4. wenn andere Gründe für eine erhebliche Gefährdung der Parteientschädigung bestehen.
+
+32
+
+Verwaltungsrechtspflegegesetz, VRG
+
+2.
+
+3.
+4.
 2
 
+265.1
+
+zahlungsunfähig erscheint, namentlich wenn gegen sie der Konkurs
+eröffnet oder ein Nachlassverfahren im Gang ist oder Verlustscheine
+bestehen;
+Prozesskosten aus früheren Verfahren schuldet; oder
+wenn andere Gründe für eine erhebliche Gefährdung der Parteientschädigung bestehen.
 Vorbehalten bleiben staatsvertragliche Regelungen.
 
 Art. 119
@@ -1663,14 +1728,7 @@ der Sicherheit anordnen.
 einer kurzen Nachfrist geleistet, tritt das Gericht auf die Beschwerde oder
 die Klage nicht ein.
 
-Stand: 1. August 2017
-
-31
-
-265.1
 Art. 120
-
-Verwaltungsrechtspflegegesetz, VRG
 
 Verletzung von Verfahrensvorschriften20
 
@@ -1694,6 +1752,15 @@ Art. 122
 
 1 Die Partei hat die amtlichen Kosten im Rechtsmittelverfahren zu tragen, wenn sie unterliegt, auf ihr Rechtsmittel nicht eingetreten wurde oder
 wenn sie das Rechtsmittel zurückgezogen hat.
+
+Stand: 1. März 2019
+
+33
+
+265.1
+
+Verwaltungsrechtspflegegesetz, VRG
+
 2 Unterliegt eine kostenpflichtige Partei nur teilweise, werden die amtlichen Kosten angemessen herabgesetzt.
 
 Art. 123
@@ -1711,13 +1778,7 @@ Rechtsverletzungen zur Last fallen.
 4 Den am Verfahren beteiligten Gemeinwesen wird in der Regel keine
 Parteientschädigung zugesprochen.
 
-32
-
-Verwaltungsrechtspflegegesetz, VRG
-
 B.20
-
-265.1
 
 Unentgeltliche Rechtspflege
 
@@ -1738,6 +1799,8 @@ Art. 124a
 
 2
 
+34
+
 Umfang
 
 Die unentgeltliche Rechtspflege umfasst:
@@ -1748,6 +1811,10 @@ wenn dies zur Wahrung der Rechte notwendig ist, insbesondere
 wenn die Gegenpartei anwaltlich vertreten ist; die Rechtsbeiständin
 oder der Rechtsbeistand kann bereits zur Vorbereitung des Rechtsmittelverfahrens bestellt werden.
 Sie kann ganz oder teilweise gewährt werden.
+
+Verwaltungsrechtspflegegesetz, VRG
+
+265.1
 
 3 Sie befreit nicht von der Bezahlung einer Parteientschädigung an die
 Gegenpartei.
@@ -1761,19 +1828,10 @@ Gesuch und Verfahren
 zu äussern. Sie kann die Person der gewünschten Rechtsbeiständin oder
 des gewünschten Rechtsbeistands im Gesuch bezeichnen.
 3 Der oder die Vorsitzende der Rechtsmittelinstanz entscheidet über das
-Gesuch im summarischen Verfahren gemäss der ZPO 21. Die Gegenpartei kann angehört werden. Sie ist immer anzuhören, wenn die unentgeltliche Rechtspflege die Leistung der Sicherheit für die Parteientschädigung umfassen soll.
+Gesuch im summarischen Verfahren gemäss der ZPO21. Die Gegenpartei kann angehört werden. Sie ist immer anzuhören, wenn die unentgeltliche Rechtspflege die Leistung der Sicherheit für die Parteientschädigung umfassen soll.
 4 Die unentgeltliche Rechtspflege kann ausnahmsweise rückwirkend
 bewilligt werden.
 5 Wird der Rechtsstreit an eine höhere Instanz gezogen, ist die unentgeltliche Rechtspflege neu zu beantragen.
-
-Stand: 1. August 2017
-
-33
-
-265.1
-
-Verwaltungsrechtspflegegesetz, VRG
-
 6 Ausser bei Bös- oder Mutwilligkeit werden im Verfahren um die unentgeltliche Rechtspflege keine Gerichtskosten erhoben.
 
 Art. 124c
@@ -1795,9 +1853,21 @@ Auferlegung der Verfahrenskosten
 1 Unterliegt die unentgeltlich prozessführende Partei, werden die Verfahrenskosten wie folgt auferlegt:
 1. die unentgeltliche Rechtsbeiständin oder der unentgeltliche Rechtsbeistand wird vom Kanton angemessen entschädigt;
 2. die amtlichen Kosten gehen zulasten des Kantons;
-3. der Gegenpartei werden die Vorschüsse, die sie geleistet hat, zurückerstattet;
-4. die unentgeltlich prozessführende Partei hat der Gegenpartei die
+
+Stand: 1. März 2019
+
+35
+
+265.1
+3.
+4.
+
+Verwaltungsrechtspflegegesetz, VRG
+
+der Gegenpartei werden die Vorschüsse, die sie geleistet hat, zurückerstattet;
+die unentgeltlich prozessführende Partei hat der Gegenpartei die
 Parteientschädigung zu bezahlen.
+
 2 Obsiegt die unentgeltlich prozessführende Partei und ist die Parteientschädigung bei der Gegenpartei nicht oder voraussichtlich nicht einbringlich, wird die unentgeltliche Rechtsbeiständin oder der unentgeltliche
 Rechtsbeistand vom Kanton angemessen entschädigt. Mit der Zahlung
 geht der Anspruch auf den Kanton über.
@@ -1813,13 +1883,7 @@ Nachzahlung verpflichtet, sobald sie dazu in der Lage ist.
 2 Der Anspruch des Kantons verjährt zehn Jahre nach Abschluss des
 Verfahrens.
 
-34
-
-Verwaltungsrechtspflegegesetz, VRG
-
 VIII.
-
-265.1
 
 VOLLSTRECKUNG
 
@@ -1839,13 +1903,19 @@ Zuständigkeit
 2 Die amtlichen Kosten eines Rechtsmittelverfahrens werden durch die
 betreffende Rechtsmittelinstanz erhoben.
 
+36
+
+Verwaltungsrechtspflegegesetz, VRG
+
 Art. 127
+
+265.1
 
 Vollstreckungsarten
 1. Schuldbetreibung
 
 Entscheide, die eine Pflicht zur Geldzahlung oder Sicherheitsleistung begründen, werden bei Verzug des Pflichtigen nach den Bestimmungen des
-Bundesgesetzes über Schuldbetreibung und Konkurs 10 vollstreckt; sie
+Bundesgesetzes über Schuldbetreibung und Konkurs10 vollstreckt; sie
 sind vollstreckbaren Urteilen gemäss Art. 80 dieses Bundesgesetzes
 gleichgestellt, sobald sie in Rechtskraft erwachsen sind.
 Art. 128
@@ -1855,7 +1925,7 @@ Art. 128
 Ist der Entscheid auf Vornahme einer Handlung, auf Dulden oder Unterlassen gerichtet, können folgende Vollstreckungsmassnahmen getroffen
 werden:
 1. Einleitung der Strafverfolgung wegen Ungehorsams gemäss
-Art. 292 des Schweizerischen Strafgesetzbuches 11;
+Art. 292 des Schweizerischen Strafgesetzbuches11;
 2. Ersatzvornahme;
 3. polizeiliche Hilfe.
 Art. 129
@@ -1866,15 +1936,6 @@ Verfahren
 1 Bevor die zuständige Behörde zu einem Zwangsmittel greift, ist dieses
 dem Verpflichteten anzudrohen unter Einräumung einer angemessenen
 Frist für die Erfüllung.
-
-Stand: 1. August 2017
-
-35
-
-265.1
-
-Verwaltungsrechtspflegegesetz, VRG
-
 2 Bei der Ersatzvornahme oder beim Einsatz der Polizei kann auf die
 Androhung und Fristansetzung verzichtet werden, sofern Gefahr im Verzug ist.
 
@@ -1897,7 +1958,14 @@ polizeiliche Hilfe anfordern.
 2 Die Polizeidirektion prüft, ob der Entscheid richtig eröffnet wurde und
 vollstreckbar ist.
 
+Stand: 1. März 2019
+
+37
+
+265.1
 Art. 132
+
+Verwaltungsrechtspflegegesetz, VRG
 
 Verwaltungsgerichtliche Klagen
 
@@ -1927,14 +1995,9 @@ Art. 135
 
 Übergangsbestimmungen
 
-1 Für die bei Inkrafttreten dieser Verordnung hängigen Verfahren gelten
+Für die bei Inkrafttreten dieser Verordnung hängigen Verfahren gelten
 die bisherigen Bestimmungen.
-
-36
-
-Verwaltungsrechtspflegegesetz, VRG
-
-265.1
+1
 
 2 Rechtsmittelverfahren, die bei Inkrafttreten dieser Verordnung hängig
 sind, werden nach den Vorschriften dieser Verordnung beendet.
@@ -1951,9 +2014,15 @@ Art. 136
 aufgehoben.
 2
 
+38
+
 Die Regierungsratsverordnung lautet neu: ...
 
+Verwaltungsrechtspflegegesetz, VRG
+
 Art. 137
+
+265.1
 
 2. Einführungsverordnung zur Bundesgesetzgebung
 über die Unfallversicherung
@@ -1989,15 +2058,6 @@ Art. 140
 
 1 § 9 und § 10 der Einführungsverordnung vom 22. Dezember 1962
 zum Bundesgesetz über Investitionskredite und Betriebshilfe in der Landwirtschaft16 werden aufgehoben.
-
-Stand: 1. August 2017
-
-37
-
-265.1
-
-Verwaltungsrechtspflegegesetz, VRG
-
 2 Die Einführungsverordnung zum Bundesgesetz über Investitionskredite und Betriebshilfe in der Landwirtschaft lautet neu: ...
 
 Art. 140a
@@ -2012,6 +2072,15 @@ Recht zuständigen Instanz und nach den bisherigen Verfahrensbestimmungen beende
 nach bisherigem Recht ist Beschwerde beim Regierungsrat zu erheben.
 3 Gegen Verwaltungsbeschwerdeentscheide kantonaler Instanzen nach
 bisherigem Recht ist Beschwerde beim Verwaltungsgericht zu erheben.
+
+Stand: 1. März 2019
+
+39
+
+265.1
+
+Verwaltungsrechtspflegegesetz, VRG
+
 4 Bei laufenden Rechtsmittelfristen gelangen Abs. 2 und 3 zur Anwendung; Beschwerden sind der zuständigen Instanz zu überweisen.
 
 Art. 140b
@@ -2058,18 +2127,11 @@ NG 262.1
 NG 265.5
 9
 NG 261.11
-2
-
-38
-
-Verwaltungsrechtspflegegesetz, VRG
-
-265.1
-
 10
-
 SR 281.1
+11
 SR 311,0
+12
 NG 151.12 (heute aufgehoben)
 13
 NG 742.2
@@ -2097,10 +2159,18 @@ heute Art. 38 des Gerichtsgesetzes vom 9. Juni 2010
 23
 Fassung gemäss Landratsbeschluss vom 11. Juni 2014, A 2014, 1085, 1578; in Kraft
 seit 1. November 2014
+2
+
+40
+
+Verwaltungsrechtspflegegesetz, VRG
+
+265.1
+
 24
+
 Fassung gemäss Landratsbeschluss vom 21. Mai 2014, A 2014, 874, 2227, 2228; in
 Kraft seit 1. Januar 2015
-25
 Fassung gemäss Landratsbeschluss vom 27. Mai 2015, A 2015, 881, 1338; in Kraft seit
 1. Januar 2016
 26
@@ -2109,9 +2179,13 @@ seit 1. Januar 2017
 27
 Fassung gemäss Landratsbeschluss vom 12. April 2017, A 2017, 593, 1263; in Kraft seit
 1. August 2017
-11
-12
+28
+Fassung gemäss Landratsbeschluss vom 28. Februar 2018, A 2018, 427, 981; in Kraft
+seit 1. Juni 2018
+29
+SR 700
+25
 
-Stand: 1. August 2017
+Stand: 1. März 2019
 
-39
+41
