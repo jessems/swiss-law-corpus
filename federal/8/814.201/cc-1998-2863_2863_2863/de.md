@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/2863_2863_2863"
 title: "Gewässerschutzverordnung vom 28. Oktober 1998 (GSchV)"
 short: "GSchV"
 lang: "de"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/2863_2863_2863/20180101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-2863_2863_2863-20180101-de-pdf-a.pdf"
+version: "2018-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/2863_2863_2863/20180601/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-2863_2863_2863-20180601-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Gewässerschutzverordnung
 814.201
 
 (GSchV)
-vom 28. Oktober 1998 (Stand am 1. Januar 2018)
+vom 28. Oktober 1998 (Stand am 1. Juni 2018)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 9, 14 Absatz 7, 16, 19 Absatz 1, 27 Absatz 2, 36a Absatz 2,
@@ -4451,7 +4451,7 @@ Anforderungen im Einzelfall fest.
 
 Gewässerschutzverordnung
 
-Anhang 3.3
+Anhang 3.3118
 (Art. 6 Abs. 1 und 7 Abs. 1)
 
 Einleitung von anderem verschmutztem Abwasser
@@ -4480,9 +4480,10 @@ Stand der Technik eingehalten ist, müssen mindestens die Anforderungen nach Zif
 Besondere Anforderungen
 Durchlaufkühlung
 
-1 Anlagen mit Durchlaufkühlung sind so zu planen und zu betreiben, dass die Wär-
+1 Anlagen mit Durchlaufkühlung sind so zu planen und zu betreiben, dass nach dem
 
-me soweit möglich zurückgewonnen wird.
+Stand der Technik möglichst wenig Wärme anfällt und die Abwärme soweit möglich
+zurückgewonnen wird.
 2 Der Gelöste organische Kohlenstoff (DOC) darf im Kühlwasser um höchstens
 
 5 mg/l DOC erhöht werden.
@@ -4491,16 +4492,31 @@ me soweit möglich zurückgewonnen wird.
 (z.B. Biozide), sind für diese Stoffe Anforderungen an die Einleitung festzulegen.
 4 Für Einleitungen in Fliessgewässer und Flussstaue gilt zudem:
 
+118
+
 a.
 
-Die Temperatur des Kühlwassers darf höchstens 30 °C betragen; die Behörde kann kurzfristige, geringfügige Überschreitungen im Sommer zulassen.
+Die Temperatur des Kühlwassers darf höchstens 30 °C betragen. Davon abweichend kann die Behörde zulassen, dass sie höchstens 33 °C beträgt, wenn
+die Temperatur des Gewässers, aus dem die Entnahme erfolgt, 20 °C übersteigt.
 
 b.
 
 Die Aufwärmung des Gewässers darf gegenüber dem möglichst unbeeinflussten Zustand höchstens 3 °C, in Gewässerabschnitten der Forellenregion
 höchstens 1,5 °C, betragen; dabei darf die Wassertemperatur 25 °C nicht
-übersteigen.
+übersteigen. Übersteigt die Wassertemperatur 25 °C, so kann die Behörde
+Ausnahmen zulassen, wenn die Erwärmung der Wassertemperatur höchstens
 
+Bereinigt gemäss Ziff. I der V vom 11. April 2018, in Kraft seit 1. Juni 2018
+(AS 2018 1685).
+
+59
+
+814.201
+
+Schutz des ökologischen Gleichgewichts
+
+0,01 °C pro Einleitung beträgt oder die Einleitung von einem bestehenden
+Kernkraftwerk stammt.
 c.
 
 Das Einlaufbauwerk muss eine rasche Durchmischung gewährleisten.
@@ -4513,13 +4529,6 @@ Mikroorganismen entstehen.
 5 Für Einleitungen in Seen sind zusätzlich zu den Anforderungen nach den Absät-
 
 zen 1–3 die Einleitungsbedingungen, insbesondere die Temperatur des Kühlwassers,
-
-59
-
-814.201
-
-Schutz des ökologischen Gleichgewichts
-
 die Einleitungstiefe und die Einleitungsart, entsprechend den örtlichen Verhältnissen
 im Einzelfall festzulegen.
 6 Bei Einleitungen in die öffentliche Kanalisation gilt zusätzlich zu den Anforderun-
@@ -4561,6 +4570,9 @@ nach Anhang 3.2 Ziffer 2 einhält.
 2 Bei der Einleitung in ein Gewässer dürfen zudem die folgenden Werte nicht über-
 
 schritten werden:
+
+24
+
 a.
 
 AOX: 0,08 mg/l X;
@@ -4568,8 +4580,6 @@ AOX: 0,08 mg/l X;
 b.
 
 Nitrit: 0,3 mg/l N.
-
-24
 
 Fassaden- und Tunnelreinigung
 
@@ -4581,16 +4591,19 @@ geleitet werden, wenn es keine Reinigungsmittel enthält und in einer Anlage aus
 wertung des Klärschlamms nicht erschwert wird und die Reinigungswirkung der
 Anlage ausreicht, um die Stoffe, die Gewässer verunreinigen können, zu eliminieren.
 
+60
+
+Gewässerschutzverordnung
+
 25
+
+814.201
 
 Deponien
 
 1 Gefasstes Sickerwasser aus Deponien darf in ein Gewässer eingeleitet werden,
 
 wenn:
-
-60
-
 a.
 
 es die allgemeinen Anforderungen für Industrieabwasser nach Anhang 3.2
@@ -4603,10 +4616,6 @@ der Biochemische Sauerstoffbedarf (BSB5) nicht mehr als 20 mg/l O2 beträgt; und
 c.
 
 der gelöste organische Kohlenstoff (DOC) nicht mehr als 10 mg/l C beträgt.
-
-Gewässerschutzverordnung
-
-814.201
 
 2 Es darf in eine öffentliche Kanalisation eingeleitet werden, wenn es die allgemei-
 
@@ -4660,7 +4669,7 @@ höchstens 0,05 mg/l (Richtwert) desinfizierende Wirkstoffe (z. B. Aktivchlor) e
 
 Schutz des ökologischen Gleichgewichts
 
-Anhang 4118
+Anhang 4119
 (Art. 29 und 31)
 
 Planerischer Schutz der Gewässer
@@ -4721,7 +4730,7 @@ Allgemeines
 
 1 Grundwasserschutzzonen bestehen aus den Zonen S1 und S2 und:
 
-118
+119
 
 62
 
@@ -4908,7 +4917,7 @@ erforderlichen Massnahmen fest. Als solche gelten beispielsweise:
 a.
 
 Verwendungseinschränkungen für Pflanzenschutzmittel und für Dünger,
-welche die Kantone nach den Anhängen 2.5 Ziffer 1.1 Absatz 4 und 2.6 Ziffer 3.3.1 Absatz 3 ChemRRV119 festlegen;
+welche die Kantone nach den Anhängen 2.5 Ziffer 1.1 Absatz 4 und 2.6 Ziffer 3.3.1 Absatz 3 ChemRRV120 festlegen;
 
 b.
 
@@ -4943,7 +4952,7 @@ Zone S3
 
 1 In der Zone S3 sind nicht zulässig:
 
-119
+120
 
 a.
 
@@ -4975,7 +4984,7 @@ Deckschicht);
 
 e.
 
-Rohrleitungen, die dem Rohrleitungsgesetz vom 4. Oktober 1963120 unterstehen; ausgenommen sind Gasleitungen;
+Rohrleitungen, die dem Rohrleitungsgesetz vom 4. Oktober 1963121 unterstehen; ausgenommen sind Gasleitungen;
 
 f.
 
@@ -4996,8 +5005,8 @@ i.
 
 Betriebsanlagen mit wassergefährdenden Flüssigkeiten mit mehr als 2000 l
 Nutzvolumen; ausgenommen sind Anlagen, die gemäss Artikel 7 Absatz 2
-der Schwachstromverordnung vom 30. März 1994121 oder Artikel 7 Absatz 2
-der Starkstromverordnung vom 30. März 1994122 in der Zone S3 zugelassen
+der Schwachstromverordnung vom 30. März 1994122 oder Artikel 7 Absatz 2
+der Starkstromverordnung vom 30. März 1994123 in der Zone S3 zugelassen
 sind.
 
 2 Für die Verwendung von Holzschutzmitteln, Pflanzenschutzmitteln und Düngern
@@ -5010,10 +5019,10 @@ Zone Sm
 
 1 In der Zone Sm sind nicht zulässig:
 
-120
 121
 122
 123
+124
 
 66
 
@@ -5040,7 +5049,7 @@ Deckschicht);
 
 e.
 
-Rohrleitungen, die dem Rohrleitungsgesetz vom 4. Oktober 1963123 unterstehen; ausgenommen sind Gasleitungen;
+Rohrleitungen, die dem Rohrleitungsgesetz vom 4. Oktober 1963124 unterstehen; ausgenommen sind Gasleitungen;
 SR 746.1
 SR 734.1
 SR 734.2
@@ -5069,8 +5078,8 @@ i.
 
 Betriebsanlagen mit wassergefährdenden Flüssigkeiten mit mehr als 2000 l
 Nutzvolumen; ausgenommen sind Anlagen die gemäss Artikel 7 Absatz 2
-der Schwachstromverordnung vom 30. März 1994124 oder Artikel 7 Absatz 2
-der Starkstromverordnung vom 30. März 1994125 in der Zone S3 zugelassen
+der Schwachstromverordnung vom 30. März 1994125 oder Artikel 7 Absatz 2
+der Starkstromverordnung vom 30. März 1994126 in der Zone S3 zugelassen
 sind.
 
 2 Für die Verwendung von Holzschutzmitteln, Pflanzenschutzmitteln und Düngern
@@ -5123,8 +5132,8 @@ andere Tätigkeiten, welche die Trinkwassernutzung gefährden.
 2 Für die Verwendung von Holzschutzmitteln, Pflanzenschutzmitteln und Düngern
 
 gelten die Anhänge 2.4 Ziffer 1, 2.5 und 2.6 ChemRRV.
-124
 125
+126
 
 SR 734.1
 SR 734.2
@@ -5159,7 +5168,7 @@ entsprechenden Flächen die entsprechenden Anforderungen.
 
 Gewässerschutzverordnung
 
-Anhang 4a126
+Anhang 4a127
 (Art. 41f und 42b)
 
 Planung der Massnahmen zur Sanierung bei Schwall und Sunk
@@ -5216,7 +5225,7 @@ nach Buchstabe d beim BAFU eingereicht werden.
 Sie enthält:
 a.
 
-126
+127
 
 eine Liste der Wasserkraftwerke, deren Inhaber Massnahmen zur Beseitigung von wesentlichen Beeinträchtigungen der einheimischen Tiere und
 Pflanzen sowie von deren Lebensräumen durch Schwall und Sunk treffen
@@ -5307,28 +5316,28 @@ Aufhebung und Änderung bisherigen Rechts
 1. Es werden aufgehoben:
 a.
 
-die Allgemeine Gewässerschutzverordnung vom 19. Juni 1972127;
+die Allgemeine Gewässerschutzverordnung vom 19. Juni 1972128;
 
 b.
 
-die Verordnung vom 8. Dezember 1975128 über Abwassereinleitungen;
+die Verordnung vom 8. Dezember 1975129 über Abwassereinleitungen;
 
 c.
 
-die Verordnung vom 22. Oktober 1981129 über die Zonenkarten für den Gewässerschutz;
+die Verordnung vom 22. Oktober 1981130 über die Zonenkarten für den Gewässerschutz;
 
 d.
 
-das Reglement vom 9. August 1972130 für die Eidgenössische Gewässerschutzkommission.
+das Reglement vom 9. August 1972131 für die Eidgenössische Gewässerschutzkommission.
 
 2.–5.
-…131
+…132
 
-127
 128
 129
 130
 131
+132
 
 [AS 1972 967, 1980 48, 1986 1254 Ziff. II 2, 1991 370 Anhang Ziff. 6,
 1993 3022 Ziff. I, II]

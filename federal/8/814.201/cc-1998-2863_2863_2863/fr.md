@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/2863_2863_2863"
 title: "Ordonnance du 28 octobre 1998 sur la protection des eaux (OEaux)"
 short: "OEaux"
 lang: "fr"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/2863_2863_2863/20180101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-2863_2863_2863-20180101-fr-pdf-a.pdf"
+version: "2018-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/2863_2863_2863/20180601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-2863_2863_2863-20180601-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur la protection des eaux
 814.201
 
 (OEaux)
-du 28 octobre 1998 (Etat le 1er janvier 2018)
+du 28 octobre 1998 (Etat le 1er juin 2018)
 
 Le Conseil fédéral suisse,
 vu les art. 9, 14, al. 7, 16, 19, al. 1, 27, al. 2, 36a, al. 2, 46, al. 2, 47, al. 1, et 57, al. 4,
@@ -4648,7 +4648,7 @@ Inactivation
 
 Protection de l’équilibre écologique
 
-Annexe 3.3
+Annexe 3.3118
 (art. 6, al. 1, et 7, al. 1)
 
 Déversement des autres eaux polluées dans les eaux ou dans
@@ -4682,7 +4682,8 @@ Refroidissement en circuit ouvert
 
 1 Les installations équipées de circuits de refroidissement ouverts doivent être plani-
 
-fiées et exploitées de sorte que l’on puisse récupérer autant de chaleur que possible.
+fiées et exploitées selon l’état de la technique de manière à produire le moins de
+chaleur possible et à permettre autant que possible la récupération des rejets thermiques.
 2 Le carbone organique dissous (COD) de l’eau de refroidissement ne doit pas aug-
 
 menter de plus de 5 mg/l COD.
@@ -4690,33 +4691,39 @@ menter de plus de 5 mg/l COD.
 
 eaux de refroidissement, des exigences relatives au déversement doivent être fixées
 pour ces substances.
-4 Pour les déversements dans les cours d’eau et les retenues, les exigences suivantes
+4 Pour les déversements dans les cours d’eau et les retenues fluviales, les exigences
 
-sont en outre applicables:
+suivantes sont en outre applicables:
+a.
+
+118
 
 62
 
-a.
-
 la température des eaux de refroidissement ne doit pas être supérieure à
-30° C; l’autorité peut autoriser des dépassements minimes, de courte durée,
-en été;
+30 °C; par dérogation à cette exigence, l’autorité peut autoriser une température de 33 °C au maximum lorsque la température du cours d’eau dans
+lequel se fait le prélèvement dépasse 20 °C;
+
+Mise à jour selon le ch. I de l’O du 11 avr. 2018, en vigueur depuis le 1er juin 2018
+(RO 2018 1685).
+
+Protection des eaux. O
+
+814.201
 
 b.
 
-le réchauffement des eaux ne doit pas être supérieur à 3° C par rapport à une
-température aussi peu influencée que possible et dans les tronçons appartenant à la zone à truites du cours d’eau, il ne doit pas être supérieur à 1,5° C;
-la température de l’eau ne doit pas dépasser 25° C;
+le réchauffement des eaux ne doit pas être supérieur à 3 °C par rapport à une
+température aussi peu influencée que possible et dans les tronçons appartenant à la zone à truites du cours d’eau, il ne doit pas être supérieur à 1,5 °C;
+la température de l’eau ne doit pas dépasser 25 °C. Lorsque la température
+de l’eau dépasse 25 °C, l’autorité peut accorder des dérogations si le
+réchauffement de la température de l’eau n’excède pas 0,01 °C par déversement ou que le déversement provient d’une centrale nucléaire existante.
 
 c.
 
 le déversoir doit garantir un mélange rapide des eaux;
 
-Protection des eaux. O
-
 d.
-
-814.201
 
 les eaux doivent être réchauffées assez lentement pour ne pas entraîner
 d’atteintes nuisibles aux biocénoses.
@@ -4765,9 +4772,6 @@ eaux industrielles.
 2 En cas de déversement dans les eaux, on ne dépassera en outre pas les valeurs sui-
 
 vantes:
-
-24
-
 a.
 
 AOX: 0,08 mg/l X;
@@ -4775,6 +4779,14 @@ AOX: 0,08 mg/l X;
 b.
 
 nitrite: 0,3 mg/l N.
+
+63
+
+814.201
+
+24
+
+Protection de l’équilibre écologique
 
 Lavage des façades et des tunnels
 
@@ -4787,13 +4799,7 @@ déversées dans les eaux que si elles ne contiennent pas de détergent et qu’
 valorisation des boues et que l’installation présente un taux d’efficacité suffisant
 pour éliminer les substances pouvant polluer les eaux.
 
-63
-
-814.201
-
 25
-
-Protection de l’équilibre écologique
 
 Décharges
 
@@ -4851,6 +4857,13 @@ l’autorité cantonale.
 3 L’eau s’écoulant de l’installation ne doit pas contenir plus de 20 mg/l (valeur indi-
 
 cative) de substances non dissoutes totales;
+
+64
+
+Protection des eaux. O
+
+814.201
+
 4 Si des produits thérapeutiques ou d’autres substances pouvant polluer les eaux sont
 
 utilisés, en particulier pour préserver la santé des poissons, l’autorité fixe cas par cas
@@ -4864,13 +4877,13 @@ L’eau provenant des piscines ne peut être déversée dans les eaux que si ell
 au maximum 0,05 mg/l (valeur indicative) de substances désinfectantes (chlore actif
 p. ex.).
 
-64
+65
 
 814.201
 
-Protection des eaux. O
+Protection de l’équilibre écologique
 
-Annexe 4118
+Annexe 4119
 (art. 29 et 31)
 
 Mesures d’organisation du territoire relatives aux eaux
@@ -4923,7 +4936,9 @@ Aire d’alimentation Zo
 L’aire d’alimentation Zo couvre le bassin d’alimentation duquel provient la majeure
 partie de la pollution des eaux superficielles.
 
-118
+119
+
+66
 
 Mise à jour selon le ch. 4 de l’annexe 2 à l’O du 23 juin 1999 sur les produits phytosanitaires (RO 1999 2045), le ch. II 9 de l’O du 18 mai 2005 sur l’abrogation et la mod. du
 droit en vigueur du fait de la loi sur les produits chimiques (RO 2005 2695), le ch. II de
@@ -4931,14 +4946,12 @@ l’O du 18 oct. 2006 (RO 2006 4291), le ch. II al. 1 de l’O du 4 mai 2011 (RO
 et le ch. III de l’O du 4 nov. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4791).
 Voir aussi les disp. trans. ci-devant.
 
-65
-
-814.201
+Protection des eaux. O
 
 12
 121
 
-Protection de l’équilibre écologique
+814.201
 
 Zones de protection des eaux souterraines
 Généralités
@@ -4999,15 +5012,13 @@ qu’ils constituent une menace pour l’utilisation de l’eau potable.
 dimensionnée de sorte:
 a.
 
-66
-
 que la distance entre la zone S1 et la limite extérieure de la zone S2, dans le
 sens du courant, soit de 100 m au moins; elle peut être inférieure si les
-études hydrogéologiques permettent de prouver que le captage ou l’installa-
-
-Protection des eaux. O
+études hydrogéologiques permettent de prouver que le captage ou l’installa67
 
 814.201
+
+Protection de l’équilibre écologique
 
 tion d’alimentation artificielle bénéficient d’une protection équivalente avec
 des couches de couverture peu perméables et intactes; et
@@ -5062,15 +5073,15 @@ Périmètres de protection des eaux souterraines
 Les périmètres de protection des eaux souterraines sont délimités de manière à permettre de déterminer des endroits opportuns pour les captages et les installations
 d’alimentation artificielle et de délimiter les zones de protection des eaux souterraines en conséquence.
 
-67
+68
 
-814.201
+Protection des eaux. O
 
 2
 21
 211
 
-Protection de l’équilibre écologique
+814.201
 
 Mesures de protection des eaux
 Secteurs de protection des eaux particulièrement menacés
@@ -5082,7 +5093,6 @@ installations qui présentent un danger particulier pour les eaux; en particulie
 construction de réservoirs dont le volume utile dépasse 250 000 l et qui sont destinés
 à l’entreposage de liquides qui, en petite quantité, peuvent polluer les eaux n’est pas
 autorisée. L’autorité peut accorder des dérogations pour des motifs importants.
-
 2 Dans le secteur Au de protection des eaux, on ne mettra pas en place des installations qui sont situées au-dessous du niveau moyen de la nappe souterraine.
 L’autorité peut accorder des dérogations lorsque la capacité d’écoulement des eaux
 du sous-sol est réduite de 10 % au plus par rapport à l’état non influencé par les installations en question.
@@ -5113,15 +5123,13 @@ Lorsque les eaux sont polluées par l’exploitation des sols dans les aires d�
 substances telles que des produits phytosanitaires ou des engrais, les cantons définissent les mesures nécessaires pour assurer la protection des eaux. Sont par exemple
 considérées comme telles les mesures consistant à:
 
-119
-
-68
+120
 
 a.
 
 restreindre l’utilisation des produits phytosanitaires et des engrais que les
 cantons déterminent en vertu des annexes 2.5, ch. 1.1, al. 4, et 2.6, ch. 3.3.1,
-al. 3, ORRChim119;
+al. 3, ORRChim120;
 
 b.
 
@@ -5141,9 +5149,11 @@ renoncer à transformer les herbages permanents en terres assolées;
 
 RS 814.81
 
-Protection des eaux. O
+69
 
 814.201
+
+Protection de l’équilibre écologique
 
 f.
 
@@ -5162,9 +5172,11 @@ Zone S3
 
 1 Ne sont pas autorisés dans la zone S3:
 
-120
 121
 122
+123
+
+70
 
 a.
 
@@ -5190,7 +5202,7 @@ la réduction préjudiciable des couches protectrices (sol et couches de couvert
 e.
 
 les canalisations soumises à la loi du 4 octobre 1963 sur les installations de
-transport par conduites120, à l’exception des conduites de gaz;
+transport par conduites121, à l’exception des conduites de gaz;
 
 f.
 
@@ -5212,18 +5224,16 @@ i.
 les installations d’exploitation contenant des liquides de nature à polluer les
 eaux, dont le volume utile dépasse 2000 l, à l’exception des installations qui
 sont admises dans la zone S3 en vertu de l’art. 7, al. 2, de l’ordonnance du
-30 mars 1994 sur le courant faible121 ou de l’art. 7, al. 2, de l’ordonnance du
-30 mars 1994 sur le courant fort122.
+30 mars 1994 sur le courant faible122 ou de l’art. 7, al. 2, de l’ordonnance du
+30 mars 1994 sur le courant fort123.
 
 RS 746.1
 RS 734.1
 RS 734.2
 
-69
+Protection des eaux. O
 
 814.201
-
-Protection de l’équilibre écologique
 
 2 L’utilisation de produits pour la conservation du bois, de produits phytosani-
 
@@ -5259,7 +5269,7 @@ la réduction préjudiciable des couches protectrices (sol et couches de couvert
 e.
 
 les canalisations soumises à la loi du 4 octobre 1963 sur les installations de
-transport par conduites123, à l’exception des conduites de gaz;
+transport par conduites124, à l’exception des conduites de gaz;
 
 f.
 
@@ -5281,28 +5291,28 @@ i.
 les installations d’exploitation contenant des liquides de nature à polluer les
 eaux, dont le volume utile dépasse 2000 l, à l’exception des installations qui
 sont admises dans la zone S3 en vertu de l’art. 7, al. 2, de l’ordonnance du
-30 mars 1994 sur le courant faible124 ou de l’art. 7, al. 2, de l’ordonnance du
-30 mars 1994 sur le courant fort125.
+30 mars 1994 sur le courant faible125 ou de l’art. 7, al. 2, de l’ordonnance du
+30 mars 1994 sur le courant fort126.
 
 2 L’utilisation de produits pour la conservation du bois, de produits phytosanitaires
 
 et d’engrais est régie par les annexes 2.4, ch. 1, 2.5 et 2.6, de l’ORRChim.
 
-123
 124
 125
-
-70
+126
 
 RS 746.1
 RS 734.1
 RS 734.2
 
-Protection des eaux. O
+71
+
+814.201
 
 221ter
 
-814.201
+Protection de l’équilibre écologique
 
 Zone Sh
 
@@ -5372,13 +5382,13 @@ al. 1.
 
 connus, les exigences correspondantes sont applicables aux surfaces en question.
 
-71
+72
 
 814.201
 
-Protection de l’équilibre écologique
+Protection des eaux. O
 
-Annexe 4a126
+Annexe 4a127
 (art. 41f et 42b)
 
 Planification des mesures d’assainissement des éclusées et
@@ -5443,18 +5453,18 @@ l’OFEV.
 Celle-ci comprend:
 a.
 
-126
-
-72
+127
 
 une liste des centrales hydroélectriques dont les détenteurs doivent prendre
 des mesures afin d’éliminer les atteintes graves portées à la faune et à la
 Introduite par le ch. II al. 2 de l’O du 4 mai 2011, en vigueur depuis le 1er juin 2011
 (RO 2011 1955).
 
-Protection des eaux. O
+73
 
 814.201
+
+Protection de l’équilibre écologique
 
 flore indigènes et à leurs biotopes par des éclusées, de même que la spécification des mesures d’assainissement prévues et des délais fixés pour leur
 planification et leur réalisation; les délais sont fixés selon l’urgence de
@@ -5506,6 +5516,9 @@ bassin versant.
 2 Ils remettent leur planification à l’OFEV le 31 décembre 2014 au plus tard. Celle-
 
 ci comprend:
+
+74
+
 a.
 
 une liste des installations dont les détenteurs doivent prendre des mesures
@@ -5522,21 +5535,21 @@ et à assurer la protection contre les crues;
 
 c.
 
-pour les installations dans le cas desquelles la nécessité de mesures d’assainissement ne peut encore être déterminée en raison de circonstances parti73
+pour les installations dans le cas desquelles la nécessité de mesures d’assainissement ne peut encore être déterminée en raison de circonstances parti-
+
+Protection des eaux. O
 
 814.201
-
-Protection de l’équilibre écologique
 
 culières: un délai au terme duquel le canton déterminera si des mesures
 d’assainissement s’imposent et, le cas échéant, lesquelles et dans quel délai
 elles devront être planifiées et réalisées.
 
-74
+75
 
 814.201
 
-Protection des eaux. O
+Protection de l’équilibre écologique
 
 Annexe 5
 (art. 62)
@@ -5545,39 +5558,33 @@ Abrogation et modification du droit en vigueur
 1. Sont abrogés:
 a.
 
-l’ordonnance générale du 19 juin 1972127 sur la protection des eaux;
+l’ordonnance générale du 19 juin 1972128 sur la protection des eaux;
 
 b.
 
-l’ordonnance du 8 décembre 1975128 sur le déversement des eaux usées;
+l’ordonnance du 8 décembre 1975129 sur le déversement des eaux usées;
 
 c.
 
-l’ordonnance du 22 octobre 1981129 sur la représentation cartographique;
+l’ordonnance du 22 octobre 1981130 sur la représentation cartographique;
 
 d.
 
-le règlement du 9 août 1972130 de la Commission fédérale de la protection
+le règlement du 9 août 1972131 de la Commission fédérale de la protection
 des eaux.
 
-2. à 5. …131
+2. à 5. …132
 
-127
 128
 129
 130
 131
+132
+
+76
 
 [RO 1972 967, 1980 48, 1986 1254 ch. II 2, 1993 3022 ch. I, II, 1991 370 annexe ch. 6]
 [RO 1975 2403, 1989 2048, 1993 3022 ch. IV 5]
 [RO 1981 1738]
 [RO 1972 1737]
 Les mod. peuvent être consultées au RO 1998 2863.
-
-75
-
-814.201
-
-76
-
-Protection de l’équilibre écologique
