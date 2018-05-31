@@ -3,268 +3,160 @@ jurisdiction: "JU"
 number: "531.1"
 title: "Ordonnance sur l'approvisionnement économique du pays"
 lang: "fr"
-version: "2009-07-01"
-source: "https://www.lexfind.ch/tolv/46548/fr"
+version: "2018-06-01"
+source: "https://www.lexfind.ch/tolv/46549/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8727"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-531.1
+Ordonnance sur l'approvisionnement économique du pays
 
-Ordonnance
-sur l'approvisionnement économique du pays
-du 16 juin 2009
+du 24 avril 2018
 
 Le Gouvernement de la République et Canton du Jura,
-vu la loi fédérale du 8 octobre 1982 sur l'approvisionnement économique du
-pays (Loi sur l'approvisionnement du pays, LAP)1),
-vu l'ordonnance fédérale du 6 juillet 1983 sur l'organisation de
-l'approvisionnement économique du pays (Ordonnance d'organisation de
-l'approvisionnement du pays)2),
-vu l'article 5, alinéa 2, lettre f, de la loi du 13 décembre 2006 sur la protection
-de la population et la protection civile (LPCi)3),
+
+vu la loi fédérale du 17 juin 2016 sur l'approvisionnement économique du pays (Loi sur l'approvisionnement du pays, LAP)[^1],
+
+vu l'ordonnance fédérale du 10 mai 2017 sur l’approvisionnement économique du pays (OAEP)[^2],
+
+vu l’article 90, alinéa 2, de la Constitution cantonale[^3],
+
+vu l'article 5, alinéa 2, lettre f, de la loi du 13 décembre 2006 sur la protection de la population et la protection civile (LPCi)[^4],
+
 arrête :
 
-SECTION 1 : Généralités
-But
+# SECTION 1 : Généralités
 
-Article premier La présente ordonnance vise à définir les dispositions
-d'exécution de la législation fédérale sur l'approvisionnement économique du
-pays et à instituer les organes nécessaires.
+###### Article premier But
 
-Terminologie
+La présente ordonnance vise à définir les dispositions d'exécution de la législation fédérale sur l'approvisionnement économique du pays et à instituer les organes nécessaires.
 
-Art. 2 Les termes utilisés dans la présente ordonnance pour désigner des
-personnes s'appliquent indifféremment aux femmes et aux hommes.
-SECTION 2 : Organisation
+###### Art. 2 Terminologie
 
-1. OCAE
-a) Principe
+Les termes utilisés dans la présente ordonnance pour désigner des personnes s'appliquent indifféremment aux femmes et aux hommes.
 
-Art. 3 1 Sous la dénomination d'office cantonal pour l’approvisionnement
-économique du pays (ci-après : "OCAE"), il est institué un centre de
-compétence cantonal pour les mesures visant à pallier les perturbations de
-l’approvisionnement du pays en biens et en services d’importance vitale.
-2
+# SECTION 2 : Organisation
 
-L'OCAE est rattaché au Département en charge de la sécurité et de la
-protection (ci-après : "le Département").
+###### Art. 3 1. Gouvernement
 
-1
+Le Gouvernement exerce la haute surveillance sur l’organisation de l’approvisionnement économique du pays dans le canton.
 
-531.1
+###### Art. 4 2. Département
 
-b) Composition
+<sup>1</sup> Le Département auquel est rattachée la Section de la protection de la population et de la sécurité est l’autorité de surveillance cantonale en matière d’approvisionnement économique du pays (ci-après : "le Département").
 
-Art. 4 1 L'OCAE est composé du délégué cantonal à l’approvisionnement
-économique du pays (ci-après : "le délégué") et des responsables des
-domaines suivants :
-a) rationnement des denrées alimentaires;
-b) rationnement des carburants;
-c) réglementation de l’huile de chauffage;
-d) information au public;
-e) service juridique;
-f) relevé des prix.
-2 Des domaines peuvent, suivant l'évolution de la situation, être ajoutés ou
+<sup>2</sup> Il rend les décisions formelles qui relèvent de la compétence du canton.
 
-supprimés.
-3 Chaque membre de l'OCAE est pourvu d'un suppléant.
+###### Art. 5 3. Section de la protection de la population et de la sécurité
 
-c) Nomination
+<sup>1</sup> La Section de la protection de la population et de la sécurité est l'organe permanent en matière d’approvisionnement économique du pays.
 
-Art. 5 Le délégué cantonal à l’approvisionnement économique du pays, les
-responsables de domaine, ainsi que leurs suppléants sont nommés par le
-Gouvernement.
+<sup>2</sup> Elle assume les tâches permanentes au niveau cantonal pour la mise en place des mesures visant à pallier les perturbations de l’approvisionnement du pays en biens et en services d’importance vitale.
 
-d) Tâches
+###### Art. 6 4. Etat-major cantonal de conduite
 
-Art. 6 1 En état de préparation permanent, les tâches de l’OCAE sont
-notamment les suivantes :
-a) assurer l’approvisionnement en biens et en services d’importance vitale
-par un état de préparation adéquat et une organisation opérationnelle;
-b) émettre des ordres et des directives à l’intention des services de
-l’administration cantonale, des communes et des particuliers;
-c) instruire les cadres des administrations cantonale et communales;
-d) proposer au Gouvernement les mesures propres à améliorer
-l’approvisionnement économique du Canton en biens d’importance vitale
-et les conditions d’application sur les plans social, administratif et financier;
-e) assurer la liaison avec la Confédération.
-2 En état de crise, les tâches de l’OCAE sont notamment les suivantes :
+<sup>1</sup> Si l’état-major cantonal de conduite (ci-après : "EMCC") est mis sur pied par le Gouvernement en cas de situations extraordinaires pouvant avoir des conséquences sur l'ensemble du territoire cantonal, il assume toutes les tâches au niveau cantonal liées à l’approvisionnement économique du pays.
 
-a) prendre toutes les mesures urgentes imposées en approvisionnement
-économique du pays par la Confédération, notamment les mesures de
-rationnement;
-b) coordonner et superviser l’activité des domaines mentionnés à l’article 4
-ci-dessus;
-c) renseigner régulièrement le Gouvernement sur l’évolution de la situation;
-d) informer les autorités et la population sur l’évolution de la situation de
-l’approvisionnement économique du pays;
-e) traiter les données statistiques requises par les instances fédérales et
-cantonales concernées.
-2
+<sup>2</sup> L’organisation de l’EMCC est définie par la loi sur la protection de la population et la protection civile[^4].
 
-531.1
+###### Art. 7 5. Délégué à l'approvision-nement économique du pays a) Généralités
 
-e) Secrétariat
+<sup>1</sup> Le délégué cantonal à l’approvisionnement économique du pays (ci-après : "le délégué") est la personne de référence au niveau cantonal pour toutes les questions liées à l’approvisionnement économique du pays.
 
-Art. 7 Chaque responsable de domaine assure son propre secrétariat.
+<sup>2</sup> Il est rattaché à la Section de la protection de la population et de la sécurité.
 
-f) Indemnisation
-et remboursement de frais
+<sup>3</sup> Il est l’interlocuteur de l’Office fédéral pour l’approvisionnement économique du pays.
 
-Art. 8 1 Les membres de l’OCAE, à l’exception des représentants de l’Etat,
-sont indemnisés conformément à l'ordonnance concernant la durée des
-mandats et les indemnités journalières et de déplacement des membres de
-commissions cantonales4).
-Pour le remboursement des frais, l’ordonnance concernant le
-remboursement des dépenses des magistrats, fonctionnaires et employés de
-la République et Canton du Jura5) s’applique par analogie.
-2
+<sup>4</sup> Il est membre de l’EMCC et assure l’échange de renseignements.
 
-2. Délégué à
-l'approvisionnement
-économique du
-pays
+###### Art. 8 b) Désignation
 
-Art. 9 1 Le délégué cantonal à l’approvisionnement économique du pays
-dirige l’OCAE.
-2
+Le délégué et son suppléant sont désignés par le Gouvernement.
 
-Il coordonne les activités des différents responsables de domaine et
-convoque l’OCAE au moins une fois par année ou selon les besoins.
-Il est membre de l’Etat-major cantonal de conduite (EMCC) et assure
-l’échange de renseignements.
-3
+###### Art. 9 c) Tâches
 
-3. Responsables
-de domaine
+<sup>1</sup> Les activités au niveau cantonal et les mesures à prendre en faveur de l’approvisionnement économique du pays sont fixées notamment dans un cahier des charges de l’Office fédéral pour l’approvisionnement économique du pays.
 
-Art. 10 1 Les responsables de domaine assurent un état de préparation de
-l’approvisionnement économique du pays dans leur domaine, conformément
-aux prescriptions de la Confédération.
-Ils accomplissent toutes les tâches relevant de l’approvisionnement
-économique du pays dans leur domaine conformément aux directives de la
-Confédération et de l’OCAE.
-2
+<sup>2</sup> En phase préventive, le délégué assure la coordination des préparatifs au niveau cantonal permettant de garantir l’efficacité des mesures d’approvisionnement économique du pays. Les services de l’administration cantonale l’assistent dans la mesure nécessaire.
 
-Ils informent périodiquement le délégué cantonal à l’approvisionnement
-économique du pays de leurs activités.
-3
+<sup>3</sup> Le délégué instruit les organismes cantonaux et communaux concernés, en particulier sur les principes et le mode opératoire de l’approvisionnement économique du pays. A ce titre, il peut, avec l’aval du Département, émettre des instructions et des directives à l’intention des services de l’administration cantonale, des communes et des particuliers.
 
-4. Services
-cantonaux
-a) Priorité
+<sup>4</sup> En état de crise, les tâches du délégué, respectivement de l’EMCC, sont notamment les suivantes :
 
-Art. 11 En cas de crise, les services de l’administration cantonale donnent
-une priorité absolue aux démarches nécessitées par l'approvisionnement
-économique du pays.
+- a) prendre toutes les mesures urgentes imposées en approvisionnement économique du pays par la Confédération;
+- b) coordonner et superviser les interventions liées à l’approvisionnement économique du pays;
+- c) renseigner régulièrement le Gouvernement sur l’évolution de la situation;
+- d) informer les autorités et la population sur l’évolution de la situation de l’approvisionnement économique du pays;
+- e) traiter les données statistiques requises par les instances fédérales et cantonales concernées.
 
-b) Renfort en
-personnel
+###### Art. 10 6. Services cantonaux a) Priorité
 
-Art. 12 1 Ils renforcent leurs effectifs en personnel de façon à faire face à la
-surcharge de travail, dans la mesure du possible par transferts au sein même
-de l’administration cantonale.
-2 Les chefs des départements sont compétents pour autoriser les transferts.
+En cas de crise, les services de l’administration cantonale donnent une priorité absolue aux démarches nécessitées par l'approvisionnement économique du pays.
 
-3
+###### Art. 11 b) Renfort en personnel
 
-531.1
+<sup>1</sup> Ils renforcent leurs effectifs en personnel de façon à faire face à la surcharge de travail, dans la mesure du possible par transferts au sein même de l’administration cantonale.
 
-5. Communes
-a) Organisation
+<sup>2</sup> Les chefs des départements sont compétents pour autoriser les transferts.
 
-Art. 13 1 L’organisation de l’approvisionnement économique du pays au
-niveau communal relève de la compétence des communes.
-2 Il est loisible aux communes de se regrouper.
-3 Les communes informent l’OCAE de la forme d’organisation donnée à leur
+###### Art. 12 7. Communes a) Organisation
 
-office communal de l’approvisionnement économique du pays (OCoAE) et
-des changements intervenus.
-b) Exécution des
-tâches
+<sup>1</sup> L’organisation de l’approvisionnement économique du pays au niveau communal relève de la compétence des communes.
 
-Art. 14 Dans l’exécution de leurs tâches, les communes appliquent les
-directives et prescriptions fédérales et cantonales qui leur sont transmises par
-le délégué cantonal à l’approvisionnement économique du pays.
+<sup>2</sup> Il est loisible aux communes de se regrouper.
 
-6. Protection
-civile
+<sup>3</sup> Les communes informent le délégué de leur organisation en matière d’approvisionnement économique du pays.
 
-Art. 15 En cas de besoin et en accord avec le Département, le délégué à
-l’approvisionnement économique du pays peut faire appel au service de la
-protection civile et mettre sur pied l’effectif nécessaire à l’exécution des
-tâches.
-SECTION 3 : Information
+###### Art. 13 b) Exécution des tâches
 
-Principe
+<sup>1</sup> Dans l’exécution de leurs tâches, les communes appliquent les directives et prescriptions fédérales et cantonales qui leur sont transmises par le Département ou le délégué.
 
-Art. 16 L’OCAE informe régulièrement la population et les médias des
-mesures de réglementation et de rationnement prises par les autorités
-cantonales.
-SECTION 4 : Frais
+<sup>2</sup> En phase préventive, elles assurent les préparatifs au niveau communal permettant de garantir l’efficacité des mesures d’approvisionnement économique du pays.
 
-1. Canton
+###### Art. 14 8. Protection civile
 
-Art. 17 Le Gouvernement statue sur les frais découlant de la mise sur pied
-du personnel supplémentaire nécessaire.
+En cas de besoin et en accord avec le Département, la Section de la protection de la population et de la sécurité peut faire appel aux organes de la protection civile et mettre sur pied l’effectif nécessaire à l’exécution des tâches.
 
-2. Communes
+# SECTION 3 : Information
 
-Art. 18 Les communes supportent les frais d’organisation et de formation de
-l’office communal.
-SECTION 5 : Voies de droit
+###### Art. 15
 
-Voies de droit
+La Section de la protection de la population et de la sécurité informe régulièrement la population et les médias des mesures liées à l’approvisionnement économique du pays prises par les autorités cantonales.
 
-Art. 19 1 Les décisions rendues en application de la présente ordonnance
-sont sujettes à opposition et à recours conformément au Code de procédure
-administrative6).
+# SECTION 4 : Frais
 
-4
+###### Art. 16 1. Canton
 
-531.1
-2 Les délais d'opposition et de recours sont de dix jours.
+Le Gouvernement statue sur les frais découlant de la mise sur pied du personnel supplémentaire nécessaire.
 
-SECTION 6 : Dispositions finales
-Clause
-abrogatoire
+###### Art. 17 2. Communes
 
-Art. 20 Sont abrogés :
+Les communes supportent les frais d’organisation, de formation et d’intervention s’agissant des tâches qui relèvent de leurs attributions.
 
-Entrée en
-vigueur
+# SECTION 5 : Voies de droit
 
-Art. 21 La présente ordonnance entre en vigueur le 1er juillet 2009.
+###### Art. 18
 
- l'arrêté du 6 décembre 1978 concernant l'Office cantonal de l’économie de
-guerre;
- l'ordonnance du 6 décembre 1978 concernant les tâches des communes en
-matière d'économie de guerre.
+<sup>1</sup> Les décisions rendues en application de la présente ordonnance sont sujettes à opposition et à recours conformément au Code de procédure administrative[^5].
 
-Delémont, le 16 juin 2009
+<sup>2</sup> En cas de décisions portant sur des mesures d’intervention économique pour faire face à une pénurie grave, les délais d’opposition et de recours sont de cinq jours.
 
-AU NOM DU GOUVERNEMENT DE LA
-REPUBLIQUE ET CANTON DU JURA
-Le président : Michel Probst
-Le chancelier : Sigismond Jacquod
+# SECTION 6 : Dispositions finales
 
-1)
-2)
-3)
-4)
-5)
-6)
+###### Art. 19 Abrogation du droit en vigueur
 
-RS 531
-RS 531.11
-RSJU 521.1
-RSJU 172.356
-RSJU 173.461
-RSJU 175.1
+L’ordonnance du 16 juin 2009 sur l’approvisionnement économique du pays est abrogée.
 
-5
+###### Art. 20 Entrée en vigueur
 
-531.1
+La présente ordonnance entre en vigueur le 1er juin 2018.
 
-6
+Delémont, le 24 avril 2018
+
+AU NOM DU GOUVERNEMENET DE LA REPUBLIQUE ET CANTON DU JURA Le président : David Eray La chancelière : Gladys Winkler Docourt
+
+[^1]: RS 531
+[^2]: RS 531.11
+[^3]: RSJU 101
+[^4]: RSJU 521.1
+[^5]: RSJU 175.1
