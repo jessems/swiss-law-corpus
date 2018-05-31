@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "413.319"
 title: "Verordnung über die Berufs-, Studien- und Laufbahnberatung"
 lang: "de"
-version: "2014-03-01"
-source: "https://www.lexfind.ch/tolv/126757/de"
+version: "2018-06-01"
+source: "https://www.lexfind.ch/tolv/126760/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22660"
 format: "pdf"
 ---
@@ -41,7 +41,7 @@ Integration in das Bildungssystem und in die Berufs- und Arbeitswelt,
 e. Unterstützung der Lehrpersonen der Sekundarstufe I und II bei
 der Vorbereitung ihrer Lernenden auf die Schul-, Berufs- und Studienwahl,
 
-1. 4. 14 - 84
+1. 7. 18 - 101
 
 1
 
@@ -49,9 +49,7 @@ der Vorbereitung ihrer Lernenden auf die Schul-, Berufs- und Studienwahl,
 
 Berufs-, Studien- und Laufbahnberatung (V BSLB)
 
-f.
-
-Unterstützung und Begleitung Erwachsener bei der Zusammenstellung ihrer informell erworbenen Bildungsleistungen sowie Mitwirkung in Validierungsverfahren,
+f. Unterstützung und Begleitung Erwachsener bei der Zusammenstellung ihrer informell erworbenen Bildungsleistungen sowie Mitwirkung in Validierungsverfahren,
 g. Zusammenarbeit mit den Aus- und Weiterbildungsinstitutionen aller
 Stufen sowie mit den Lehrbetrieben und den Organisationen der
 Arbeitswelt.
@@ -83,9 +81,9 @@ Vorjahres erhoben hat.
 
 Kostenanteil
 
-§ 7. 1 Das Amt berechnet den Kostenanteil an die Stadt Zürich
-gemäss § 34 b EG BBG und richtet diesen aus. Für die Berechnung der
-Kosten gilt § 5 sinngemäss.
+§ 7. 1 Das Amt entscheidet im Rahmen der Ausgabenkompetenzen des Regierungsrates endgültig über den Kostenanteil an die Stadt
+Zürich gemäss § 34 b EG BBG. Für die Berechnung der Kosten gilt § 5
+sinngemäss.6
 2 Das Amt teilt der Stadt Zürich den voraussichtlichen Kostenanteil
 für das Folgejahr bis 30. Juni mit.
 3 Es leistet für das laufende Jahr eine Akontozahlung in der Höhe
@@ -131,7 +129,7 @@ die Voraussetzungen für eine Gebührenbefreiung erfüllt sind.
 § 11. Das Amt erhebt die in § 42 EG BBG vorgesehenen Gebüh- Gebührenhöhe
 ren gemäss dem Anhang zu dieser Verordnung.
 
-1. 4. 14 - 84
+1. 7. 18 - 101
 
 3
 
@@ -160,6 +158,8 @@ Inkrafttreten: 1. März 2014.
 4 LS 413.312.
 5 Fassung gemäss RRB vom 5. Februar 2014 (OS 69, 60; ABl 2014-02-14). In
 Kraft seit 1. März 2014.
+6 Fassung gemäss RRB vom 14. März 2018 (OS 73, 170; ABl 2018-03-23). In
+Kraft seit 1. Juni 2018.
 2
 
 4
@@ -180,7 +180,7 @@ pro Stunde
 b. Veranstaltungen (§ 9 Abs. 1 lit. b):
 Pro Veranstaltungsstunde pro Person
 
-1. 4. 14 - 84
+1. 7. 18 - 101
 
 Fr. 80
 Fr. 170
