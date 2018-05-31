@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/261"
 title: "Verordnung vom 22. Mai 2002 über den freien Personenverkehr zwischen der Schweiz und der Europäischen Union und deren Mitgliedstaaten, zwischen der Schweiz und dem Vereinigten Königreich sowie unter den Mitgliedstaaten der Europäischen Freihandelsassoziation (Verordnung über den freien Personenverkehr, VFP)"
 short: "VFP"
 lang: "de"
-version: "2017-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/261/20170601/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-261-20170601-de-pdf-a.pdf"
+version: "2018-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/261/20180601/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-261-20180601-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -19,7 +19,7 @@ zwischen der Schweizerischen Eidgenossenschaft und
 der Europäischen Union1 und deren Mitgliedstaaten sowie unter den
 Mitgliedstaaten der Europäischen Freihandelsassoziation
 (Verordnung über die Einführung des freien Personenverkehrs, VEP)
-vom 22. Mai 2002 (Stand am 1. Juni 2017)
+vom 22. Mai 2002 (Stand am 1. Juni 2018)
 
 Der Schweizerische Bundesrat,
 gestützt auf das Bundesgesetz vom 16. Dezember 20052 über die Ausländerinnen
@@ -824,7 +824,7 @@ Migration
 7 …85
 8 In Anwendung von Artikel 10 Absatz 4c erster Satz des Freizügigkeitsabkommens
 wird die Höchstzahl der neuen Aufenthaltsbewilligungen EU/EFTA für Arbeitnehmerinnen und Arbeitnehmer sowie Selbstständige aus Bulgarien und Rumänien bis
-am 31. Mai 2018 auf 996 festgesetzt.86
+am 31. Mai 2019 auf 996 festgesetzt.86
 
 17. Abschnitt: Inkrafttreten
 Art. 39
@@ -855,5 +855,5 @@ Eingefügt durch Ziff. I der V vom 25. April 2012 (AS 2012 2391). Aufgehoben dur
 Ziff. I der V vom 30. April 2014, mit Wirkung seit 1. Juni 2014 (AS 2014 1099).
 Eingefügt durch Ziff. I der V vom 22. Mai 2013 (AS 2013 1443). Aufgehoben durch
 Ziff. I der V vom 30. April 2014, mit Wirkung seit 1. Juni 2014 (AS 2014 1099).
-Eingefügt durch Ziff. I der V vom 10. Mai 2017, in Kraft seit 1. Juni 2017
-(AS 2017 3093).
+Eingefügt durch Ziff. I der V vom 10. Mai 2017 (AS 2017 3093). Fassung gemäss Ziff. I
+der V vom 16. Mai 2018, in Kraft seit 1. Juni 2018 (AS 2018 1865).

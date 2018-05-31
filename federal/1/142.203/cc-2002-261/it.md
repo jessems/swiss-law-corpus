@@ -5,22 +5,20 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/261"
 title: "Ordinanza del 22 maggio 2002 concernente la libera circolazione delle persone tra la Svizzera e l'Unione europea e i suoi Stati membri, tra la Svizzera e il Regno Unito e tra gli Stati membri dell'Associazione europea di libero scambio (Ordinanza sulla libera circolazione delle persone, OLCP)"
 short: "OLCP"
 lang: "it"
-version: "2017-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/261/20170601/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-261-20170601-it-pdf-a.pdf"
+version: "2018-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/261/20180601/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-261-20180601-it-pdf-a.pdf"
 format: "pdf"
 ---
 
 142.203
-
 Ordinanza
-
-concernente l’introduzione graduale della libera circolazione
-delle persone tra la Confederazione Svizzera e l’Unione europea1
-e i suoi Stati membri nonché gli Stati membri dell’Associazione europea
-di libero scambio
+concernente l’introduzione graduale della libera
+circolazione delle persone tra la Confederazione Svizzera e
+l’Unione europea1 e i suoi Stati membri nonché gli Stati
+membri dell’Associazione europea di libero scambio
 (Ordinanza sull’introduzione della libera circolazione delle persone,
 OLCP)
-del 22 maggio 2002 (Stato 1° giugno 2017)
+del 22 maggio 2002 (Stato 1° giugno 2018)
 
 Il Consiglio federale svizzero,
 vista la legge federale del 16 dicembre 20052 sugli stranieri (LStr);
@@ -857,9 +855,9 @@ dell’Accordo sulla libera circolazione delle persone alla Croazia.84
 5 …89
 6 …90
 7 …91
-8 In applicazione dell’articolo 10 paragrafo 4c 1° periodo dell’Accordo sulla libera
-circolazione delle persone, il contingente massimo di nuovi permessi di dimora
-UE/AELS rilasciati fino al 31 maggio 2018 ai lavoratori (salariati e indipendenti)
+8 In applicazione dell’articolo 10 paragrafo 4c, primo periodo, dell’Accordo sulla
+
+libera circolazione delle persone, il contingente massimo di nuovi permessi di dimora UE/AELS rilasciati fino al 31 maggio 2019 ai lavoratori (salariati e indipendenti)
 della Bulgaria e della Romania è fissato a 996.92
 
 Sezione 17: Entrata in vigore
@@ -893,4 +891,5 @@ Introdotto dal n. I dell’O del 25 apr. 2012 (RU 2012 2391). Abrogato dal n. I 
 30 apr. 2014, con effetto dal 1° giu. 2014 (RU 2014 1099).
 Introdotto dal n. I dell’O del 22 mag. 2013 (RU 2013 1443). Abrogato dal n. I dell’O del
 30 apr. 2014, con effetto dal 1° giu. 2014 (RU 2014 1099).
-Introdotto dal n. I dell’O del 10 mag. 2017, in vigore dal 1° giu. 2017 (RU 2017 3093).
+Introdotto dal n. I dell’O del 10 mag. 2017 (RU 2017 3093). Nuovo testo giusta il n. I
+dell’O del 16 mag. 2018, in vigore dal 1° giu. 2018 (RU 2018 1865).
