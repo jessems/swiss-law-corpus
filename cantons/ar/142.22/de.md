@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "142.22"
 title: "Gesetz über die Pensionskasse AR"
 lang: "de"
-version: "2014-01-01"
-source: "https://ar.clex.ch/api/de/texts_of_law/142.22/versions/831/show_as_json"
+version: "2018-06-01"
+source: "https://ar.clex.ch/api/de/texts_of_law/142.22/versions/1223/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2683"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Pensionskasse AR
 
 (PKG)
 
-vom 10.06.2013 (Stand 01.01.2014)
+vom 10.06.2013 (Stand 01.06.2018)
 
 Der Kantonsrat von Appenzell Ausserrhoden,
 
@@ -154,6 +154,10 @@ beschliesst:
 
 <sup>1</sup> Die bis 31. Dezember 1993 vom Regierungsrat zulasten der Arbeitgeber bewilligten, lebenslänglich auszurichtenden Teuerungszulagen werden von den Arbeitgebern mit einer vom Experten für berufliche Vorsorge nach versicherungstechnischen Grundsätzen berechneten Einmaleinlage per 31. Dezember 2014 abgegolten.
 
+###### Art. 17a \* Einmalige Arbeitgebereinlage
+
+<sup>1</sup> Die angeschlossenen Arbeitgeber leisten per 1. Januar 2018 eine einmalige Einlage zur Minderung von Leistungseinbussen bei künftigen Altersrenten. Die Einlage beträgt maximal 15‘000 Franken pro versicherte Person.
+
 # (6.) VI. Schlussbestimmungen
 
 ###### Art. 18 Rechtsmittel
@@ -173,12 +177,14 @@ Lf. Nr. / Abl. 1246 / 2013, S. 697
 | Beschluss | Inkrafttreten | Element | Änderung | Lf. Nr. / Abl. |
 |---|---|---|---|---|
 | 10.06.2013 | 01.01.2014 | Erlass | Erstfassung | 1246 / 2013, S. 697 |
+| 19.02.2018 | 01.06.2018 | Art. 17a | eingefügt | 1355 / 2018, S. 266 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Lf. Nr. / Abl. |
 |---|---|---|---|---|
 | Erlass | 10.06.2013 | 01.01.2014 | Erstfassung | 1246 / 2013, S. 697 |
+| Art. 17a | 19.02.2018 | 01.06.2018 | eingefügt | 1355 / 2018, S. 266 |
 
 [^1]: BVG (SR 831.40)
 [^2]: KV (bGS 111.1)
