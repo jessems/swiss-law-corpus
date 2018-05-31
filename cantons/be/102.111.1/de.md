@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "102.111.1"
 title: "Geschäftsordnung des Bernjurassischen Rats"
 lang: "de"
-version: "2016-11-01"
-source: "https://www.lexfind.ch/tolv/134437/de"
+version: "2018-06-01"
+source: "https://www.lexfind.ch/tolv/134440/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24088"
 format: "pdf"
 ---
@@ -14,11 +14,11 @@ format: "pdf"
 102.111.1
 
 Geschäftsordnung des Bernjurassischen Rats (GO BJR)
-vom 27.09.2006 (Stand 01.11.2016)
+vom 27.09.2006 (Stand 01.06.2018)
 
 Der Bernjurassische Rat,
 gestützt auf Artikel 10 und Artikel 12 Absatz 4 des Gesetzes vom 13. September 2004 über das Sonderstatut des Berner Juras und über die französischsprachige Minderheit des zweisprachigen Amtsbezirks Biel (Sonderstatutsgesetz, SStG)1) sowie auf Artikel 1 der Verordnung vom 2. November 2005 über
-das Sonderstatut des Berner Juras und über die französischsprachige Minderheit des zweisprachigen Amtsbezirks Biel (Sonderstatutsverordnung, SStV) 2),
+das Sonderstatut des Berner Juras und über die französischsprachige Minderheit des zweisprachigen Amtsbezirks Biel (Sonderstatutsverordnung, SStV) 2), *
 beschliesst:
 
 1 Organisation des Bernjurassischen Rats (BJR)
@@ -43,7 +43,7 @@ Vorbereitung und Durchführung der Wahl
 Die scheidende Präsidentin bzw. der scheidende Präsident ist mit Unterstützung des Generalsekretariats für die Vorbereitung und Durchführung der Wahl
 verantwortlich. Sie oder er legt das Datum und den Ort der Wahl fest und stellt
 den Mitgliedern des BJR die Einberufung zur Wahl mindestens zwei Wochen
-im Voraus zu.
+im Voraus zu. *
 1)
 
 BSG 102.1
@@ -60,11 +60,11 @@ BSG 102.111
 
 Wenn die scheidende Präsidentin bzw. der scheidende Präsident nicht mehr
 Mitglied des BJR ist, kommen die Vorbereitung und Durchführung der Wahl
-dem ältesten Mitglied zu.
+dem ältesten Mitglied zu. *
 3
 
 Die Mitglieder des BJR können einzeln oder als Fraktion Kandidatinnen und
-Kandidaten für die Wahl vorschlagen.
+Kandidaten für die Wahl vorschlagen. *
 Art. 4
 Wahlverfahren
 1
@@ -73,7 +73,7 @@ Mitglied hat den Vorsitz solange inne, bis alle Mitglieder des Büros gewählt
 sind.
 2
 
-Der BJR bezeichnet zwei Stimmenzählerinnen oder Stimmenzähler aus seiner Mitte.
+Der BJR bezeichnet zwei Stimmenzählerinnen oder Stimmenzähler aus seiner Mitte. *
 3
 
 Für die Wahlen gilt folgende Reihenfolge: Präsidentin oder Präsident, Vizepräsidentin oder Vizepräsident, übrige Mitglieder des Büros.
@@ -90,28 +90,25 @@ Art. 5
 Präsidentin oder Präsident
 1
 Die Präsidentin oder der Präsident
-a
-b
-c
+a*
+b*
+c*
 
 beruft die Mitglieder des BJR zu den Plenarsitzungen ein;
 leitet die Plenarsitzungen des BJR;
-vertritt den BJR nach aussen, sofern diese Aufgabe nicht einem Ausschuss des BJR zukommt;
-d
-zeichnet gemeinsam mit der Generalsekretärin oder dem Generalsekretär
+vertritt den BJR nach aussen, sofern diese Aufgabe nicht einer Kommission des BJR zukommt;
+d * zeichnet gemeinsam mit der Generalsekretärin oder dem Generalsekretär
 im Namen des BJR;
-e
-leitet das Generalsekretariat des BJR;
-f
-informiert die Öffentlichkeit über die Tätigkeiten des BJR, sofern diese
-Aufgabe nicht dem Büro oder einem Ausschuss des BJR zukommt.
+e * leitet das Generalsekretariat des BJR;
+f * informiert die Öffentlichkeit über die Tätigkeiten des BJR, sofern diese
+Aufgabe nicht dem Büro oder einer Kommission des BJR zukommt.
 1a
 Im Bereich der Kultur kann die Zeichnungsberechtigung gemäss Absatz 1
 Buchstabe d wie folgt delegiert werden: *
-a
+a*
 
 die rein administrative Korrespondenz wird durch die Vorsitzende oder
-den Vorsitzenden des Kulturausschusses und durch die Kulturbeauftragte
+den Vorsitzenden der Kulturkommission und durch die Kulturbeauftragte
 oder den Kulturbeauftragten des BJR unterzeichnet, mit Kopie an das
 Büro sowie an die Generalsekretärin oder den Generalsekretär;
 
@@ -119,7 +116,7 @@ Büro sowie an die Generalsekretärin oder den Generalsekretär;
 
 102.111.1
 
-b
+b*
 
 Beitragsbeschlüsse sowie andere Schreiben werden durch die Präsidentin oder den Präsidenten des BJR sowie durch die Kulturbeauftragte oder
 den Kulturbeauftragten des BJR unterzeichnet.
@@ -129,27 +126,25 @@ Art. 6
 Büro
 1
 Das Büro
-a
+a*
 
 bereitet alle Geschäfte vor, die dem BJR vorgelegt werden, und kann Anträge stellen;
-b
-stellt die Traktandenliste auf und beschliesst das Datum der Plenarsitzungen;
-c
-beantragt dem BJR die Zusammensetzung der Ausschüsse;
-d
-bereitet die Ausgabenbeschlüsse zu Händen des BJR vor;
-e * unterbreitet dem BJR zu Händen der Staatskanzlei jährlich einen Budgetentwurf.
-f * stellt den Informationsaustausch zwischen den Ausschussvorsitzenden sicher.
+b * stellt die Traktandenliste auf und beschliesst das Datum der Plenarsitzungen;
+c * beantragt dem BJR die Zusammensetzung der Kommissionen;
+d * bereitet die Ausgabenbeschlüsse zu Händen des BJR vor;
+e * unterbreitet dem BJR zu Händen der Staatskanzlei jährlich einen Budgetentwurf;
+f * stellt den Informationsaustausch zwischen den Kommissionsvorsitzenden
+sicher.
 2
 Die beiden Mitglieder des Büros, die weder das Präsidium noch das Vizepräsidium innehaben, stellen in ihrer Eigenschaft als Stimmenzählerinnen und
 Stimmenzähler die Abstimmungsergebnisse fest.
 
-1.4 Rechte und Pflichten der Mitglieder des BJR
+1.4 Rechte und Pflichten der Mitglieder des BJR *
 Art. 7
 1
-Jedes Mitglied des BJR hat das Recht,
-a
-b
+Jedes Mitglied des BJR hat das Recht, *
+a*
+b*
 c
 
 Anträge zu Geschäften zu stellen, die vom BJR behandelt werden;
@@ -160,8 +155,8 @@ d
 zu verlangen, dass über kontroverse Fragen abgestimmt wird.
 2
 Die Mitglieder des BJR unterstehen dem Amtsgeheimnis. Artikel 58 Absatz 1
-des Personalgesetzes (PG) vom 16. September 2004 1) und Artikel 39 des
-Grossratsgesetzes (GRG) vom 8. November 19882) gelten sinngemäss.
+des Personalgesetzes (PG) vom 16. September 2004 1) und Artikel 43 des
+Grossratsgesetzes (GRG) vom 4. Juni 20132) gelten sinngemäss. *
 
 1)
 2)
@@ -173,12 +168,12 @@ BSG 151.21
 
 4
 
-1.5 Plenarsitzungen
+1.5 Plenarsitzungen *
 Art. 8
 Einberufung
 1
 Der BJR kommt in der Regel mindestens einmal pro Monat auf Einladung der
-Präsidentin oder des Präsidenten zu einer Plenarsitzung zusammen.
+Präsidentin oder des Präsidenten zu einer Plenarsitzung zusammen. *
 2
 
 Eine Einberufung ist ausserdem möglich
@@ -197,7 +192,7 @@ Die Frist zur Einberufung einer Plenarsitzung kann in dringlichen Fällen, namen
 Art. 9
 Traktanden
 1
-Der BJR kann nur über traktandierte Gegenstände gültig befinden.
+Der BJR kann nur über traktandierte Gegenstände gültig befinden. *
 2
 
 Er kann beschliessen, dass ein bestimmtes Geschäft für eine nächste Plenarsitzung traktandiert werden muss.
@@ -206,7 +201,7 @@ Art. 10
 Nichtöffentlichkeit der Plenarsitzungen und Information der Öffentlichkeit
 1
 Die Plenarsitzungen sind, sofern das Plenum nichts anderes beschliesst,
-nicht öffentlich.
+nicht öffentlich. *
 2
 
 Die Generalsekretärin oder der Generalsekretär nimmt mit beratender Stimme an den Plenarsitzungen teil.
@@ -214,7 +209,7 @@ Die Generalsekretärin oder der Generalsekretär nimmt mit beratender Stimme an 
 
 Die Präsidentin oder der Präsident oder, auf Beschluss des BJR, das Büro
 oder ein Mitglied des BJR informiert die Öffentlichkeit über die Ergebnisse der
-Beratungen, die von allgemeinem Interesse sind.
+Beratungen, die von allgemeinem Interesse sind. *
 4
 
 Die Generalsekretärin oder der Generalsekretär beteiligt sich an Informationstätigkeiten zugunsten der Öffentlichkeit. *
@@ -227,7 +222,7 @@ Vertretungen der Verwaltung, Gäste
 1
 Der BJR und das Büro können Vertreterinnen und Vertreter der Kantonsverwaltung an ihre Sitzungen einladen, namentlich, wenn Geschäfte behandelt
 werden, die die Gewährung von Beiträgen oder die Schulkoordination mit der
-Westschweiz und dem Kanton Jura betreffen.
+Westschweiz und dem Kanton Jura betreffen. *
 
 5
 
@@ -243,10 +238,10 @@ Art. 12
 Beschlussfähigkeit, Abstimmungen
 1
 Damit der BJR beschlussfähig ist, ist die Anwesenheit der Mehrheit sämtlicher
-Ratsmitglieder erforderlich.
+Ratsmitglieder erforderlich. *
 2
 
-Alle Abstimmungen erfolgen per Handzeichen, ausser, wenn der BJR im Einzelfall eine geheime Abstimmung beschliesst.
+Alle Abstimmungen erfolgen per Handzeichen, ausser, wenn der BJR im Einzelfall eine geheime Abstimmung beschliesst. *
 3
 
 Die Beschlüsse werden mit der Mehrheit der abgegebenen Stimmen gefasst
@@ -257,98 +252,92 @@ Die Präsidentin oder der Präsident nimmt an den Abstimmungen teil und fällt
 bei Stimmengleichheit den Stichentscheid (Art. 7 Abs. 2 SStG).
 Art. 12a * Durchführung von Plenarsitzungen
 1
-Der BJR legt die Einzelheiten zur Durchführung seiner Plenarsitzungen in einem Reglement fest.
+Der BJR legt die Einzelheiten zur Durchführung seiner Plenarsitzungen in einem Reglement fest. *
 
-1.6 Ausschüsse des BJR
+1.6 Kommissionen des BJR *
 Art. 13
-Ständige Ausschüsse
+Ständige Kommissionen *
 1
-Der BJR bildet aus seiner Mitte folgende ständigen Ausschüsse, die aus sieben bis zehn Mitgliedern bestehen:
-a
-b
-c
-d
-e
-f
-g
-h
-
-Institutionsausschuss,
-Volkswirtschaftsausschuss,
-Gesundheits- und Fürsorgeausschuss,
-Justiz-, Gemeinden- und Kirchenausschuss,
-Polizei-, Militär- und Finanzausschuss,
-Erziehungsausschuss,
-Kulturausschuss,
-Bau-, Verkehrs- und Energieausschuss.
+Der BJR bildet aus seiner Mitte folgende ständigen Kommissionen, die aus
+sieben bis zehn Mitgliedern bestehen: *
+a * Institutionskommission,
+b * Volkswirtschaftskommission,
+c * Gesundheits- und Fürsorgekommission,
+d * Justiz-, Gemeinden- und Kirchenkommission,
+e * Polizei-, Militär- und Finanzkommission,
+f * Erziehungskommission,
+g * Kulturkommission,
+h * Bau-, Verkehrs- und Energiekommission.
 2
-Die Mitglieder und die oder der Vorsitzende der ständigen Ausschüsse werden durch den BJR ernannt.
+Die Mitglieder und die oder der Vorsitzende der ständigen Kommissionen
+werden durch den BJR ernannt. *
 3
 
-Die Zusammensetzung der ständigen Ausschüsse gilt für die Dauer einer Legislaturperiode. Vakanzen werden für die restliche Dauer der Legislaturperiode
-neu besetzt.
+Die Zusammensetzung der ständigen Kommissionen gilt für die Dauer einer
+Legislaturperiode. Vakanzen werden für die restliche Dauer der Legislaturperiode neu besetzt. *
 
 102.111.1
 
 6
 
 Art. 14
-Ad-hoc-Ausschüsse
+Ad-hoc-Kommissionen *
 1
-Der BJR kann zur Prüfung oder Vorbereitung bestimmter Geschäfte aus seiner Mitte Ad-hoc-Ausschüsse bilden.
+Der BJR kann zur Prüfung oder Vorbereitung bestimmter Geschäfte aus seiner Mitte Ad-hoc-Kommissionen bilden. *
 2
 
-Die Mitglieder und die Vorsitzenden der Ad-hoc-Ausschüsse werden durch
-den BJR ernannt.
+Die Mitglieder und die Vorsitzenden der Ad-hoc-Kommissionen werden durch
+den BJR ernannt. *
 3
 
-Die Ad-hoc-Ausschüsse gelten, sobald sie den ihnen übertragenen Auftrag erfüllt haben oder spätestens am Ende einer Legislaturperiode, als aufgelöst.
+Die Ad-hoc-Kommissionen gelten, sobald sie den ihnen übertragenen Auftrag
+erfüllt haben oder spätestens am Ende einer Legislaturperiode, als aufgelöst. *
 Art. 15
 Vertretung der Parteien und der Amtsbezirke
 1
 Der BJR sorgt dafür, dass die Parteien und die Amtsbezirke angemessen in
-den ständigen Ausschüssen vertreten sind.
+den ständigen Kommissionen vertreten sind. *
 Art. 16
 Nichtöffentlichkeit der Sitzungen und Information der Öffentlichkeit
 1
 Die Bestimmungen von Artikel 10 über die Nichtöffentlichkeit der Plenarsitzungen und die Information der Öffentlichkeit gelten sinngemäss für die Sitzungen
-der Ausschüsse.
+der Kommissionen. *
 Art. 17
 Vertretungen der Verwaltung, Gäste
 1
-Die Ausschüsse und die Ausschussvorsitzenden können Vertreterinnen und
-Vertreter der Kantonsverwaltung oder weitere Personen an ihre Sitzungen einladen, wenn bei der Behandlung eines Geschäfts die Meinung von Fachleuten
-erforderlich ist. *
+Die Kommissionen und die Kommissionsvorsitzenden können Vertreterinnen
+und Vertreter der Kantonsverwaltung oder weitere Personen an ihre Sitzungen
+einladen, wenn bei der Behandlung eines Geschäfts die Meinung von Fachleuten erforderlich ist. *
 Art. 18
 Beschlussfähigkeit, Abstimmungen
 1
-Die Bestimmungen von Artikel 12, mit Ausnahme von Absatz 1, gelten sinngemäss für die Ausschüsse.
+Die Bestimmungen von Artikel 12, mit Ausnahme von Absatz 1, gelten sinngemäss für die Kommissionen. *
 Art. 19
-Vertretung des BJR im Rahmen interkantonaler Beziehungen
+Vertretung des BJR im Rahmen interkantonaler Beziehungen *
 1
-Das Büro und der Institutionsausschuss vertreten den BJR grundsätzlich in
+Das Büro und die Institutionskommission vertreten den BJR grundsätzlich in
 den interkantonalen und insbesondere in den interjurassischen Beziehungen
 im Sinne von Artikel 27 und 28 SStG. *
 2
 
-Der Erziehungsausschuss vertritt den BJR in den interkantonalen Beziehungen im Rahmen der Schulkoordination mit der Westschweiz und dem Kanton
-Jura gemäss Artikel 23 SStG und Artikel 16 bis 18 SStV.
+Die Erziehungskommission vertritt den BJR in den interkantonalen Beziehungen im Rahmen der Schulkoordination mit der Westschweiz und dem Kanton
+Jura gemäss Artikel 23 SStG und Artikel 16 bis 18 SStV. *
 3
 
-Der zuständige Ausschuss kann im Einzelfall seine Präsidentin oder seinen
+Die zuständige Kommission kann im Einzelfall ihre Präsidentin oder ihren
 Präsidenten oder ein anderes Mitglied ermächtigen, den BJR in den interkantonalen Beziehungen zu vertreten. *
 
 7
 
 102.111.1
 
-1.7 Fraktionen im Bernjurassischen Rat
+1.7 Fraktionen im BJR *
 Art. 20
 1
 Mindestens drei Mitglieder können sich zu einer Fraktion zusammenschliessen.
 2
 
-Die Fraktionen prüfen die Geschäfte, die dem BJR vorgelegt werden.
+Die Fraktionen prüfen die Geschäfte, die dem BJR vorgelegt werden. *
 
 3
 
@@ -361,32 +350,31 @@ Sie melden ihre Konstituierung, ihre Auflösung sowie alle Änderungen bezüglic
 1.8 Beizug von Sachverständigen und Fachleuten
 Art. 21
 1
-Der BJR, das Büro und die Ausschüsse können im Rahmen der finanziellen
-Mittel, die in ihrem Budget zur Verfügung stehen, Sachverständige und Fachleute mit der Prüfung einzelner Geschäfte beauftragen.
+Der BJR, das Büro und die Kommissionen können im Rahmen der finanziellen Mittel, die in ihrem Budget zur Verfügung stehen, Sachverständige und
+Fachleute mit der Prüfung einzelner Geschäfte beauftragen. *
 2
 
 Die Teilnahme von Sachverständigen und Fachleuten an den Sitzungen der
 auftraggebenden Organe richtet sich nach Artikel 11.
 
-2 Entschädigung der Mitglieder des BJR
+2 Entschädigung der Mitglieder des BJR *
 Art. 22
 Sitzungsgelder
 1
-Die Mitglieder des BJR erhalten ein Sitzungsgeld in der Höhe von
+Die Mitglieder des BJR erhalten ein Sitzungsgeld in der Höhe von *
 a * 200 Franken für eine halbtägige Sitzung,
 b * 300 Franken für eine ganztätige Sitzung.
 2
 Die Sitzungsgelder werden ausgerichtet für die Teilnahme
-a
+a*
 
-an den Plenarsitzungen sowie an den Sitzungen des Büros und der Ausschüsse;
-b
-an anderen Sitzungen oder Veranstaltungen, wenn das betreffende Mitglied dort den BJR oder eines seiner Organe vertritt;
+an den Plenarsitzungen sowie an den Sitzungen des Büros und der Kommissionen;
+b * an anderen Sitzungen oder Veranstaltungen, wenn das betreffende Mitglied dort den BJR oder eines seiner Organe vertritt;
 c
 an Medienkonferenzen, wenn diese ausserhalb einer Sitzung stattfinden.
 3
-Die Präsidentin oder der Präsident des BJR sowie die Vorsitzenden der Ausschüsse erhalten ein doppeltes Sitzungsgeld. Dies gilt auch für die Vizepräsidentin oder den Vizepräsidenten des BJR sowie für die Vizevorsitzenden der
-Ausschüsse, wenn sie eine Sitzung tatsächlich leiten.
+Die Präsidentin oder der Präsident des BJR sowie die Vorsitzenden der Kommissionen erhalten ein doppeltes Sitzungsgeld. Dies gilt auch für die Vizepräsidentin oder den Vizepräsidenten des BJR sowie für die Vizevorsitzenden der
+Kommissionen, wenn sie eine Sitzung tatsächlich leiten. *
 
 102.111.1
 
@@ -412,39 +400,39 @@ Art. 24
 Aufgaben
 1
 Die Generalsekretärin oder der Generalsekretär hat folgende Aufgaben:
-a
-b
-c
+a*
+b*
+c*
 d
-e
+e*
 
-f
+f*
 
-g
+g*
 
 Gewährleistung des Betriebs und Führen des Archivs des BJR;
 Sitzungsorganisation und Protokollführung für den BJR, das Büro und die
-Ausschüsse;
+Kommissionen;
 Prüfung aller Geschäfte, die dem BJR unterbreitet werden, und Vorbereitung der Beschlüsse;
 Verfassen der Entwürfe der Stellungnahmen, die im Rahmen der politischen Mitwirkung abgegeben werden;
-Ausarbeiten, nach Konsultation des Rats für französischsprachige Angelegenheiten des zweisprachigen Amtsbezirks Biel (RFB) sowie in Zusammenarbeit mit dem Amt für Kultur, der französischsprachigen Kommission
-für allgemeine kulturelle Fragen und dem Kulturausschuss, des Entwurfs
+Ausarbeiten, nach Konsultation des Rats für französischsprachige Angelegenheiten des Verwaltungskreises Biel/Bienne (RFB) sowie in Zusammenarbeit mit dem Amt für Kultur, der französischsprachigen Kommission
+für allgemeine kulturelle Fragen und der Kulturkommission, des Entwurfs
 für ein allgemeines kulturpolitisches Konzept des BJR;
 Durchführen des Verwaltungsverfahrens in Bezug auf die Gewährung von
 Staatsbeiträgen an kulturelle Aktivitäten, dies in Zusammenarbeit mit dem
-Amt für Kultur und dem Kulturausschuss, und Sicherstellen, dass der RFB
+Amt für Kultur und der Kulturkommission, und Sicherstellen, dass der RFB
 konsultiert wird;
 Durchführen des Verwaltungsverfahrens in Bezug auf die Gewährung von
 Staatsbeiträgen aus dem Lotteriefonds oder aus dem Sportfonds, dies in
 Zusammenarbeit mit dem Amt für Migration und Personenstand und dem
-Polizei-, Militär- und Finanzausschuss, und Sicherstellen, dass der RFB
+Polizei-, Militär- und Finanzkommission, und Sicherstellen, dass der RFB
 konsultiert wird;
 
 9
 
 102.111.1
 
-h
+h*
 
 Prüfen, gemeinsam mit dem Generalsekretariat des RFB und in Zusammenarbeit mit der Französischsprachigen Koordinationskonferenz der Erziehungsdirektion (FRAKO), der Geschäfte mit Bezug auf die Schulkoordination mit der Westschweiz und dem Kanton Jura;
 Unterhalten der Beziehungen und Sicherstellen der Zusammenarbeit des
@@ -460,11 +448,11 @@ Ernennen des Generalsekretariatspersonals;
 Ausführen weiterer Aufgaben, die ihr oder ihm von der Präsidentin oder
 vom Präsidenten zugewiesen werden.
 
-i
-k
-l
+i*
+k*
+l*
 m
-n
+n*
 o
 p
 
@@ -475,7 +463,7 @@ Die Generalsekretärin oder der Generalsekretär ist administrativ dem Amt für
 Sprachen- und Rechtsdienste der Staatskanzlei angegliedert. Sie oder er ist
 bei der Ausübung ihrer oder seiner Funktion unabhängig, nur dem BJR sowie
 dessen Präsidentin oder Präsidenten Rechenschaft schuldig und arbeitet nach
-deren bzw. dessen Weisungen.
+deren bzw. dessen Weisungen. *
 2
 
 Das periodische Mitarbeitergespräch mit ihr oder ihm findet gemeinsam mit
@@ -487,7 +475,7 @@ statt. *
 Angelegenheiten des zweisprachigen Amtsbezirks Biel (RFB)
 Art. 26
 1
-Die Beziehungen zwischen dem BJR und dem RFB sowie ihre Zusammenarbeit sind in einem von den beiden Räten gemeinsam verabschiedeten Reglement festgelegt.
+Die Beziehungen zwischen dem BJR und dem RFB sowie ihre Zusammenarbeit sind in einem von den beiden Räten gemeinsam verabschiedeten Reglement festgelegt. *
 
 102.111.1
 
@@ -528,6 +516,30 @@ Beschluss
 14.05.2014
 30.09.2015
 28.09.2016
+27.09.2017
+27.09.2017
+27.09.2017
+27.09.2017
+27.09.2017
+27.09.2017
+27.09.2017
+27.09.2017
+27.09.2017
+27.09.2017
+27.09.2017
+27.09.2017
+27.09.2017
+27.09.2017
+27.09.2017
+27.09.2017
+27.09.2017
+27.09.2017
+27.09.2017
+27.09.2017
+27.09.2017
+27.09.2017
+27.09.2017
+27.09.2017
 
 Inkrafttreten
 01.10.2006
@@ -548,6 +560,30 @@ Inkrafttreten
 01.06.2014
 01.10.2015
 01.11.2016
+01.06.2018
+01.06.2018
+01.06.2018
+01.06.2018
+01.06.2018
+01.06.2018
+01.06.2018
+01.06.2018
+01.06.2018
+01.06.2018
+01.06.2018
+01.06.2018
+01.06.2018
+01.06.2018
+01.06.2018
+01.06.2018
+01.06.2018
+01.06.2018
+01.06.2018
+01.06.2018
+01.06.2018
+01.06.2018
+01.06.2018
+01.06.2018
 
 Element
 Erlass
@@ -568,6 +604,30 @@ Art. 22 Abs. 1, a
 Art. 22 Abs. 1, b
 Art. 8 Abs. 3
 Art. 5 Abs. 1a
+Ingress
+Art. 3 Abs. 1
+Art. 3 Abs. 2
+Art. 3 Abs. 3
+Art. 4 Abs. 2
+Art. 5 Abs. 1, a
+Art. 5 Abs. 1, b
+Art. 5 Abs. 1, c
+Art. 5 Abs. 1, d
+Art. 5 Abs. 1, e
+Art. 5 Abs. 1, f
+Art. 5 Abs. 1a, a
+Art. 5 Abs. 1a, b
+Art. 6 Abs. 1, a
+Art. 6 Abs. 1, b
+Art. 6 Abs. 1, c
+Art. 6 Abs. 1, d
+Art. 6 Abs. 1, e
+Art. 6 Abs. 1, f
+Titel 1.4
+Art. 7 Abs. 1
+Art. 7 Abs. 1, a
+Art. 7 Abs. 1, b
+Art. 7 Abs. 2
 
 Änderung
 Erstfassung
@@ -588,85 +648,776 @@ geändert
 geändert
 geändert
 eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 
 BAG-Fundstelle
 16-021
 16-061
+17-047
+17-047
+17-047
+17-047
+17-047
+17-047
+17-047
+17-047
+17-047
+17-047
+17-047
+17-047
+17-047
+17-047
+17-047
+17-047
+17-047
+17-047
+17-047
+17-047
+17-047
+17-047
+17-047
+17-047
+
+102.111.1
+Beschluss
+27.09.2017
+27.09.2017
+27.09.2017
+27.09.2017
+27.09.2017
+27.09.2017
+27.09.2017
+27.09.2017
+27.09.2017
+27.09.2017
+27.09.2017
+27.09.2017
+27.09.2017
+27.09.2017
+27.09.2017
+27.09.2017
+27.09.2017
+27.09.2017
+27.09.2017
+27.09.2017
+27.09.2017
+27.09.2017
+27.09.2017
+27.09.2017
+27.09.2017
+27.09.2017
+27.09.2017
+27.09.2017
+27.09.2017
+27.09.2017
+27.09.2017
+27.09.2017
+27.09.2017
+27.09.2017
+27.09.2017
+27.09.2017
+27.09.2017
+27.09.2017
+27.09.2017
+27.09.2017
+27.09.2017
+27.09.2017
+27.09.2017
+27.09.2017
+27.09.2017
+
+12
+Inkrafttreten
+01.06.2018
+01.06.2018
+01.06.2018
+01.06.2018
+01.06.2018
+01.06.2018
+01.06.2018
+01.06.2018
+01.06.2018
+01.06.2018
+01.06.2018
+01.06.2018
+01.06.2018
+01.06.2018
+01.06.2018
+01.06.2018
+01.06.2018
+01.06.2018
+01.06.2018
+01.06.2018
+01.06.2018
+01.06.2018
+01.06.2018
+01.06.2018
+01.06.2018
+01.06.2018
+01.06.2018
+01.06.2018
+01.06.2018
+01.06.2018
+01.06.2018
+01.06.2018
+01.06.2018
+01.06.2018
+01.06.2018
+01.06.2018
+01.06.2018
+01.06.2018
+01.06.2018
+01.06.2018
+01.06.2018
+01.06.2018
+01.06.2018
+01.06.2018
+01.06.2018
+
+Element
+Titel 1.5
+Art. 8 Abs. 1
+Art. 9 Abs. 1
+Art. 10 Abs. 1
+Art. 10 Abs. 3
+Art. 11 Abs. 1
+Art. 12 Abs. 1
+Art. 12 Abs. 2
+Art. 12a Abs. 1
+Titel 1.6
+Art. 13
+Art. 13 Abs. 1
+Art. 13 Abs. 1, a
+Art. 13 Abs. 1, b
+Art. 13 Abs. 1, c
+Art. 13 Abs. 1, d
+Art. 13 Abs. 1, e
+Art. 13 Abs. 1, f
+Art. 13 Abs. 1, g
+Art. 13 Abs. 1, h
+Art. 13 Abs. 2
+Art. 13 Abs. 3
+Art. 14
+Art. 14 Abs. 1
+Art. 14 Abs. 2
+Art. 14 Abs. 3
+Art. 15 Abs. 1
+Art. 16 Abs. 1
+Art. 17 Abs. 1
+Art. 18 Abs. 1
+Art. 19
+Art. 19 Abs. 1
+Art. 19 Abs. 2
+Art. 19 Abs. 3
+Titel 1.7
+Art. 20 Abs. 2
+Art. 20 Abs. 4
+Art. 21 Abs. 1
+Titel 2
+Art. 22 Abs. 1
+Art. 22 Abs. 2, a
+Art. 22 Abs. 2, b
+Art. 22 Abs. 3
+Art. 22 Abs. 4
+Art. 23 Abs. 1
+
+Änderung
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+
+BAG-Fundstelle
+17-047
+17-047
+17-047
+17-047
+17-047
+17-047
+17-047
+17-047
+17-047
+17-047
+17-047
+17-047
+17-047
+17-047
+17-047
+17-047
+17-047
+17-047
+17-047
+17-047
+17-047
+17-047
+17-047
+17-047
+17-047
+17-047
+17-047
+17-047
+17-047
+17-047
+17-047
+17-047
+17-047
+17-047
+17-047
+17-047
+17-047
+17-047
+17-047
+17-047
+17-047
+17-047
+17-047
+17-047
+17-047
+
+13
+Beschluss
+27.09.2017
+27.09.2017
+27.09.2017
+27.09.2017
+27.09.2017
+27.09.2017
+27.09.2017
+27.09.2017
+27.09.2017
+27.09.2017
+27.09.2017
+27.09.2017
+27.09.2017
+27.09.2017
+
+102.111.1
+Inkrafttreten
+01.06.2018
+01.06.2018
+01.06.2018
+01.06.2018
+01.06.2018
+01.06.2018
+01.06.2018
+01.06.2018
+01.06.2018
+01.06.2018
+01.06.2018
+01.06.2018
+01.06.2018
+01.06.2018
+
+Element
+Art. 24 Abs. 1, a
+Art. 24 Abs. 1, b
+Art. 24 Abs. 1, c
+Art. 24 Abs. 1, e
+Art. 24 Abs. 1, f
+Art. 24 Abs. 1, g
+Art. 24 Abs. 1, h
+Art. 24 Abs. 1, i
+Art. 24 Abs. 1, k
+Art. 24 Abs. 1, l
+Art. 24 Abs. 1, n
+Art. 25 Abs. 1
+Art. 25 Abs. 2
+Art. 26 Abs. 1
+
+Änderung
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+
+BAG-Fundstelle
+17-047
+17-047
+17-047
+17-047
+17-047
+17-047
+17-047
+17-047
+17-047
+17-047
+17-047
+17-047
+17-047
+17-047
 
 102.111.1
 
-12
+14
 
 Änderungstabelle - nach Artikel
 Element
 Erlass
+Ingress
 Art. 2 Abs. 1
+Art. 3 Abs. 1
+Art. 3 Abs. 2
+Art. 3 Abs. 3
+Art. 4 Abs. 2
+Art. 5 Abs. 1, a
+Art. 5 Abs. 1, b
+Art. 5 Abs. 1, c
+Art. 5 Abs. 1, d
+Art. 5 Abs. 1, e
+Art. 5 Abs. 1, f
 Art. 5 Abs. 1a
+Art. 5 Abs. 1a, a
+Art. 5 Abs. 1a, b
+Art. 6 Abs. 1, a
+Art. 6 Abs. 1, b
+Art. 6 Abs. 1, c
+Art. 6 Abs. 1, d
+Art. 6 Abs. 1, e
 Art. 6 Abs. 1, e
 Art. 6 Abs. 1, f
+Art. 6 Abs. 1, f
+Titel 1.4
+Art. 7 Abs. 1
+Art. 7 Abs. 1, a
+Art. 7 Abs. 1, b
+Art. 7 Abs. 2
+Titel 1.5
+Art. 8 Abs. 1
 Art. 8 Abs. 3
+Art. 9 Abs. 1
+Art. 10 Abs. 1
+Art. 10 Abs. 3
 Art. 10 Abs. 4
+Art. 11 Abs. 1
+Art. 12 Abs. 1
+Art. 12 Abs. 2
 Art. 12a
-Art. 17 Abs. 1
-Art. 19 Abs. 1
-Art. 19 Abs. 3
-Art. 20 Abs. 4
-Art. 22 Abs. 1, a
-Art. 22 Abs. 1, b
-Art. 22 Abs. 4
-Art. 22 Abs. 5
-Art. 23 Abs. 1
-Art. 25 Abs. 2
+Art. 12a Abs. 1
+Titel 1.6
 
 Beschluss
 27.09.2006
+27.09.2017
 28.03.2012
+27.09.2017
+27.09.2017
+27.09.2017
+27.09.2017
+27.09.2017
+27.09.2017
+27.09.2017
+27.09.2017
+27.09.2017
+27.09.2017
 28.09.2016
+27.09.2017
+27.09.2017
+27.09.2017
+27.09.2017
+27.09.2017
+27.09.2017
 28.03.2012
+27.09.2017
 28.03.2012
+27.09.2017
+27.09.2017
+27.09.2017
+27.09.2017
+27.09.2017
+27.09.2017
+27.09.2017
+27.09.2017
 30.09.2015
+27.09.2017
+27.09.2017
+27.09.2017
 28.03.2012
+27.09.2017
+27.09.2017
+27.09.2017
 25.04.2007
-28.03.2012
-28.03.2012
-28.03.2012
-28.03.2012
-14.05.2014
-14.05.2014
-28.03.2012
-28.03.2012
-28.03.2012
-28.03.2012
+27.09.2017
+27.09.2017
 
 Inkrafttreten
 01.10.2006
+01.06.2018
 01.06.2012
+01.06.2018
+01.06.2018
+01.06.2018
+01.06.2018
+01.06.2018
+01.06.2018
+01.06.2018
+01.06.2018
+01.06.2018
+01.06.2018
 01.11.2016
+01.06.2018
+01.06.2018
+01.06.2018
+01.06.2018
+01.06.2018
+01.06.2018
 01.06.2012
+01.06.2018
 01.06.2012
+01.06.2018
+01.06.2018
+01.06.2018
+01.06.2018
+01.06.2018
+01.06.2018
+01.06.2018
+01.06.2018
 01.10.2015
+01.06.2018
+01.06.2018
+01.06.2018
 01.06.2012
+01.06.2018
+01.06.2018
+01.06.2018
 25.04.2007
-01.06.2012
-01.06.2012
-01.06.2012
-01.06.2012
-01.06.2014
-01.06.2014
-01.06.2012
-01.06.2012
-01.06.2012
-01.06.2012
+01.06.2018
+01.06.2018
 
 Änderung
 Erstfassung
 geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 eingefügt
 geändert
 geändert
 geändert
 eingefügt
-eingefügt
+geändert
+geändert
+
+BAG-Fundstelle
+16-021
+17-047
+17-047
+17-047
+17-047
+17-047
+17-047
+17-047
+17-047
+17-047
+17-047
+17-047
+16-061
+17-047
+17-047
+17-047
+17-047
+17-047
+17-047
+17-047
+17-047
+17-047
+17-047
+17-047
+17-047
+17-047
+17-047
+17-047
+17-047
+17-047
+17-047
+17-047
+17-047
+17-047
+17-047
+17-047
+
+15
+Element
+Art. 13
+Art. 13 Abs. 1
+Art. 13 Abs. 1, a
+Art. 13 Abs. 1, b
+Art. 13 Abs. 1, c
+Art. 13 Abs. 1, d
+Art. 13 Abs. 1, e
+Art. 13 Abs. 1, f
+Art. 13 Abs. 1, g
+Art. 13 Abs. 1, h
+Art. 13 Abs. 2
+Art. 13 Abs. 3
+Art. 14
+Art. 14 Abs. 1
+Art. 14 Abs. 2
+Art. 14 Abs. 3
+Art. 15 Abs. 1
+Art. 16 Abs. 1
+Art. 17 Abs. 1
+Art. 17 Abs. 1
+Art. 18 Abs. 1
+Art. 19
+Art. 19 Abs. 1
+Art. 19 Abs. 1
+Art. 19 Abs. 2
+Art. 19 Abs. 3
+Art. 19 Abs. 3
+Titel 1.7
+Art. 20 Abs. 2
+Art. 20 Abs. 4
+Art. 20 Abs. 4
+Art. 21 Abs. 1
+Titel 2
+Art. 22 Abs. 1
+Art. 22 Abs. 1, a
+Art. 22 Abs. 1, b
+Art. 22 Abs. 2, a
+Art. 22 Abs. 2, b
+Art. 22 Abs. 3
+Art. 22 Abs. 4
+Art. 22 Abs. 4
+Art. 22 Abs. 5
+Art. 23 Abs. 1
+Art. 23 Abs. 1
+Art. 24 Abs. 1, a
+
+102.111.1
+Beschluss
+27.09.2017
+27.09.2017
+27.09.2017
+27.09.2017
+27.09.2017
+27.09.2017
+27.09.2017
+27.09.2017
+27.09.2017
+27.09.2017
+27.09.2017
+27.09.2017
+27.09.2017
+27.09.2017
+27.09.2017
+27.09.2017
+27.09.2017
+27.09.2017
+28.03.2012
+27.09.2017
+27.09.2017
+27.09.2017
+28.03.2012
+27.09.2017
+27.09.2017
+28.03.2012
+27.09.2017
+27.09.2017
+27.09.2017
+28.03.2012
+27.09.2017
+27.09.2017
+27.09.2017
+27.09.2017
+14.05.2014
+14.05.2014
+27.09.2017
+27.09.2017
+27.09.2017
+28.03.2012
+27.09.2017
+28.03.2012
+28.03.2012
+27.09.2017
+27.09.2017
+
+Inkrafttreten
+01.06.2018
+01.06.2018
+01.06.2018
+01.06.2018
+01.06.2018
+01.06.2018
+01.06.2018
+01.06.2018
+01.06.2018
+01.06.2018
+01.06.2018
+01.06.2018
+01.06.2018
+01.06.2018
+01.06.2018
+01.06.2018
+01.06.2018
+01.06.2018
+01.06.2012
+01.06.2018
+01.06.2018
+01.06.2018
+01.06.2012
+01.06.2018
+01.06.2018
+01.06.2012
+01.06.2018
+01.06.2018
+01.06.2018
+01.06.2012
+01.06.2018
+01.06.2018
+01.06.2018
+01.06.2018
+01.06.2014
+01.06.2014
+01.06.2018
+01.06.2018
+01.06.2018
+01.06.2012
+01.06.2018
+01.06.2012
+01.06.2012
+01.06.2018
+01.06.2018
+
+Änderung
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -679,6 +1430,120 @@ geändert
 geändert
 
 BAG-Fundstelle
-16-021
-16-061
--
+17-047
+17-047
+17-047
+17-047
+17-047
+17-047
+17-047
+17-047
+17-047
+17-047
+17-047
+17-047
+17-047
+17-047
+17-047
+17-047
+17-047
+17-047
+17-047
+17-047
+17-047
+17-047
+17-047
+17-047
+17-047
+17-047
+17-047
+17-047
+17-047
+17-047
+17-047
+17-047
+17-047
+17-047
+17-047
+17-047
+
+102.111.1
+Element
+Art. 24 Abs. 1, b
+Art. 24 Abs. 1, c
+Art. 24 Abs. 1, e
+Art. 24 Abs. 1, f
+Art. 24 Abs. 1, g
+Art. 24 Abs. 1, h
+Art. 24 Abs. 1, i
+Art. 24 Abs. 1, k
+Art. 24 Abs. 1, l
+Art. 24 Abs. 1, n
+Art. 25 Abs. 1
+Art. 25 Abs. 2
+Art. 25 Abs. 2
+Art. 26 Abs. 1
+
+16
+Beschluss
+27.09.2017
+27.09.2017
+27.09.2017
+27.09.2017
+27.09.2017
+27.09.2017
+27.09.2017
+27.09.2017
+27.09.2017
+27.09.2017
+27.09.2017
+28.03.2012
+27.09.2017
+27.09.2017
+
+Inkrafttreten
+01.06.2018
+01.06.2018
+01.06.2018
+01.06.2018
+01.06.2018
+01.06.2018
+01.06.2018
+01.06.2018
+01.06.2018
+01.06.2018
+01.06.2018
+01.06.2012
+01.06.2018
+01.06.2018
+
+Änderung
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+
+BAG-Fundstelle
+17-047
+17-047
+17-047
+17-047
+17-047
+17-047
+17-047
+17-047
+17-047
+17-047
+17-047
+17-047
+17-047
