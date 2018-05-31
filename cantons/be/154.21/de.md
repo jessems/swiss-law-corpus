@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "154.21"
 title: "Verordnung über die Gebühren der Kantonsverwaltung"
 lang: "de"
-version: "2018-02-01"
-source: "https://www.lexfind.ch/tolv/125144/de"
+version: "2018-06-01"
+source: "https://www.lexfind.ch/tolv/125151/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22344"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 über die Gebühren der Kantonsverwaltung (Gebührenverordnung; GebV)
-vom 22.02.1995 (Stand 01.02.2018)
+vom 22.02.1995 (Stand 01.06.2018)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 36 bis 38 und 40 bis 42c des Gesetzes vom 10. November
@@ -1243,8 +1243,8 @@ Inkrafttreten
 01.02.2001
 01.01.2002
 01.01.2002
-01.08.2001
 01.01.2002
+01.08.2001
 01.01.2001
 01.01.2002
 01.01.2002
@@ -2446,6 +2446,7 @@ Beschluss
 20.09.2017
 13.12.2017
 17.01.2018
+25.04.2018
 
 154.21
 Inkrafttreten
@@ -2464,8 +2465,8 @@ Inkrafttreten
 01.02.2015
 01.02.2015
 01.01.2016
-01.01.2016
 01.03.2016
+01.01.2016
 01.01.2016
 01.01.2016
 01.01.2016
@@ -2488,6 +2489,7 @@ Inkrafttreten
 01.01.2018
 01.01.2018
 29.01.2018
+01.06.2018
 
 Element
 Anhang 02C
@@ -2529,8 +2531,10 @@ Anhang 07
 Anhang 05A
 Anhang 03
 Anhang 03
+Anhang 05B
 
 Änderung
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -2611,6 +2615,7 @@ BAG-Fundstelle
 17-046
 17-071
 18-010
+18-036
 
 154.21
 
@@ -3845,6 +3850,7 @@ Anhang 05B
 Anhang 05B
 Anhang 05B
 Anhang 05B
+Anhang 05B
 Anhang 05C
 Anhang 05C
 Anhang 05C
@@ -3879,7 +3885,6 @@ Anhang 07
 Anhang 07
 Anhang 07
 Anhang 07
-Anhang 08
 Anhang 08
 
 32
@@ -3893,6 +3898,7 @@ Beschluss
 19.02.2014
 03.12.2014
 10.02.2016
+25.04.2018
 26.02.1997
 17.09.2003
 23.03.2005
@@ -3928,7 +3934,6 @@ Beschluss
 08.02.2017
 20.09.2017
 17.09.1997
-21.01.1998
 
 Inkrafttreten
 01.01.2005
@@ -3940,6 +3945,7 @@ Inkrafttreten
 01.05.2014
 01.02.2015
 01.04.2016
+01.06.2018
 01.05.1997
 01.01.2004
 01.06.2005
@@ -3975,7 +3981,6 @@ Inkrafttreten
 01.04.2017
 01.02.2018
 01.01.1998
-01.04.1998
 
 Änderung
 Inhalt geändert
@@ -3987,8 +3992,8 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
-Name geändert
 Inhalt geändert
+Name geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -4034,6 +4039,7 @@ BAG-Fundstelle
 14-29
 15-4
 16-016
+18-036
 97-28
 03-88
 05-25
@@ -4069,10 +4075,10 @@ BAG-Fundstelle
 17-006
 17-044
 97-75
-98-7
 
 33
 Element
+Anhang 08
 Anhang 08
 Anhang 08
 Anhang 08
@@ -4115,6 +4121,7 @@ Anhang 10
 
 154.21
 Beschluss
+21.01.1998
 24.06.1998
 14.10.1998
 17.03.2004
@@ -4156,6 +4163,7 @@ Beschluss
 15.02.2017
 
 Inkrafttreten
+01.04.1998
 01.10.1998
 28.12.1998
 01.07.2004
@@ -4223,6 +4231,7 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
+Inhalt geändert
 aufgehoben
 eingefügt
 Inhalt geändert
@@ -4238,6 +4247,7 @@ eingefügt
 Inhalt geändert
 
 BAG-Fundstelle
+98-7
 98-45
 98-74
 04-24
@@ -6899,8 +6909,7 @@ Bearbeitung von Plausibilitätsprüfungen, ab dem dritten Fall pro Zivilschutzor
 
 Anhang 5B: Gebührentarif des Strassenverkehrs- und Schifffahrtsamtes
 (SVSA)
-(Stand 01.04.2016)
-
+(Stand 01.06.2018)
 Die nachstehenden Gebühren sind in Franken angegeben.
 Franken
 1.
@@ -6953,10 +6962,10 @@ Theoretische Prüfung für Führerinnen und Führer von Fahrzeugen oder
 Schiffen
 a Prüfung in Gruppen
 b Einzelprüfung
-c Verlängerung der Gültigkeit einer Schiffstheorieprüfung
+c…
 Eignungsabklärungen
-Prüfung der verkehrspsychologischen Eignung durch Mitarbeitende des
-Verkehrsprüfzentrums
+Prüfung der verkehrspsychologischen Eignung durch Mitarbeiterinnen und
+Mitarbeiter des Strassenverkehrs- und Schifffahrtsamtes
 Abklärung der körperlichen Fahreignung von behinderten Personen
 Beratungsgespräche vor der formellen Abklärung der Fahreignung und der
 Fahrkompetenz (namentlich in Form von Kontrollfahrten)
@@ -6982,11 +6991,10 @@ Ansatz gemäss Prüfungsgebühr der entsprechenden Kategorie
 
 20.– bis 100.–
 60.– bis 300.–
-20.– bis 100.–
 
 150.– bis 750.–
 gebührenfrei
-40.- bis 200.-
+40.– bis 200.–
 
 60.– bis 300.–
 120.– bis 600.–
@@ -7011,11 +7019,13 @@ Franken
 
 Arbeitskarren (gewerbliche und landwirtschaftliche) über 3'500 kg Gesamtgewicht (ganze Prüfung, Teilprüfung)
 Anhänger bis 3'500 kg Gesamtgewicht, inkl. Arbeitsanhänger (ganze Prüfung, Teilprüfung)
-Anhänger über 3'500 kg Gesamtgewicht, inkl. Arbeitsanhänger (ganze Prüfung, Teilprüfung)
+Anhänger über 3'500 kg Gesamtgewicht, inkl. Arbeitsanhänger (ganze
+Prüfung, Teilprüfung)
 Tiefganganhänger (ganze Prüfung, Teilprüfung)
 Motorräder, Kleinmotorräder, Dreiräder, Motorfahrräder (ganze Prüfung,
 Teilprüfung)
-Periodische Nachprüfungen inkl. Nachprüfung nach Polizeirapport (alle Fahrzeugkategorien)
+Periodische Nachprüfungen inkl. Nachprüfung nach Polizeirapport (alle
+Fahrzeugkategorien)
 Nachkontrollen nach Beanstandungen
 a ohne Voranmeldung
 b mit Voranmeldung (ganze Prüfung)
@@ -7029,7 +7039,13 @@ a mit geringerem Aufwand
 b mit grösserem Aufwand
 Datenkontrolle bei Zulassungsdokumenten (z.B. Teilgenehmigungen, Prüfbe1.8.18
 richte) und andere Vorabklärungen zur Durchführung von Prüfungen
-1.8.19 Bearbeiten von Prüfberichten (APS)
+Bearbeiten von Prüfberichten (APS/Konformitätserklärung oder 1.8.19
+beglaubigung)
+Bearbeitungsaufwand/Teilprüfung aufgrund einer Rückrufaktion durch die
+1.8.20
+Bundesbehörde oder den Importeur
+a mit geringem Aufwand
+b mit grösserem Aufwand
 Bearbeitung von asa-Prüfberichten für Räder sowie von Prüfberichten der
 1.9
 durch das Gewerbe geprüften Fahrzeuge
@@ -7039,8 +7055,9 @@ Prüfung von Fahrzeugabänderungen für körperlich Behinderte
 
 Schiffsprüfungen
 Abnahmeprüfung, Sonderprüfung, periodische Prüfung, Prüfung von Amtes
-1.11.1 wegen, Daten- und Ausrüstungskontrolle, Ausmessungen, Nachprüfung,
-Teilprüfung
+wegen oder aufgrund einer Rückrufaktion durch die Bundesbehörde, den
+1.11.1
+Hersteller oder den Importeur, Daten- und Ausrüstungskontrolle, Ausmessungen, Nachprüfung, Teilprüfung
 a Vergnügungsschiffe und Sportboote
 b Schiffe für gewerbsmässigen Personen- und Warentransport
 c Schiffe besonderer Bauart
@@ -7068,18 +7085,14 @@ Ansatz gemäss Prüfungsgebühr der entsprechenden Kategorie
 120.– bis 600.–
 30.– bis 150.–
 30.– bis 150.–
+
+30.– bis 150.–
+120.– bis 600.–
 20.– bis 80.–
 gebührenfrei für ein
 Fahrzeug pro Person
 
 1.11
-
-1.13.1 Fernbleiben ohne Abmeldung
-1.13.2
-
-Eingang der Abmeldung später als auf der Prüfungseinladung ausdrücklich
-vermerkt
-a Fahrzeugprüfung
 
 50.– bis 300.–
 150.– bis 750.–
@@ -7088,15 +7101,17 @@ a Fahrzeugprüfung
 30.– bis 120.–
 20.– bis 100.–
 
-Ansatz gemäss Prüfungsgebühr der entsprechenden Prüfung
-
-30.– bis 150.–
-
 3
 
 154.21-A5B
 
-b Schiffsprüfung
+1.13.1 Fernbleiben ohne Abmeldung
+1.13.2
+
+Eingang der Abmeldung später als auf der Prüfungseinladung ausdrücklich
+vermerkt
+a Fahrzeugprüfung, praktische oder theoretische Prüfungen von Fahrzeugführerinnen und Fahrzeugführern
+b Schiffsprüfung, praktische oder theoretische Prüfungen von Schiffsführerinnen und Schiffsführern
 
 1.13.3
 
@@ -7104,71 +7119,54 @@ Eingang der Meldung über die Ausserverkehrsetzung später als auf der
 Prüfungseinladung ausdrücklich vermerkt
 
 1.13.4 Nichteinhalten der Fristen für die Nachkontrolle ohne Abmeldung
+Nichtdurchführung oder Abbruch einer Führer-, Fahrzeug- oder Schiffsprüfung infolge von Umständen, welche die betroffene Person zu vertreten hat,
 1.14
-
-Nichtdurchführung oder Abbruch einer Führer-, Fahrzeug- oder Schiffsprüfung infolge von Umständen, welche die betroffene Person zu vertreten hat
-
-2.2.2
-2.2.3
-
+oder aufgrund von Schäden am Fahrzeug oder Schiff, welche eine Prüfung
+nicht zulassen.
+Aufwandentschädigung für die Vorbereitung/Disposition einer Kontrollprüfung
+1.14.1 oder Kontrollfahrt, wenn auf die Durchführung der Kontrollpüfung oder Kontrollfahrt durch die betroffene Person verzichtet wird.
 Terminverschiebungen oder Behandlung von Gesuchen im Zusammenhang
+1.15
 mit Prüfaufträgen für Führer-, Fahrzeug-, Schiffs- und Schiffsführerprüfungen
-Terminverschiebungen unter Einhaltung der Abmeldefristen über das OnlineDispositionsportal des SVSA für Motorfahrzeugprüfungen
+Terminverschiebungen unter Einhaltung der Abmeldefristen über das Online1.16
+Dispositionsportal des SVSA für Motorfahrzeugprüfungen
+2.
 Aufsicht
 Autorisierte Betriebe zur Selbstabnahme von Neufahrzeugen und neuen
-Schiffen
-Instruktionskurs (pro Tag/pro Person)
-Ermächtigung (Betrieb)
-Ermächtigung (Person)
-Periodische Überprüfung
-Fahrschulen, Fahrlehrerinnen und Fahrlehrer
-Inspektion von Fahrschulen im Zusammenhang mit der Einhaltung von Vorschriften zur Berufsausübung
-Inspektion von Verkehrskundeunterricht (VKU)
-Inspektion der praktischen Grundschulung für Motorradfahrschüler (PGS)
-
-2.2.4
-
-Inspektion von Fahrunterricht
-
-1.15
-1.16
-2.
 2.1
-2.1.1
-2.1.2
-2.1.3
-2.1.4
+Schiffen
+2.1.1 Instruktionskurs (pro Tag/pro Person)
+2.1.2 Ermächtigung (Betrieb)
+2.1.3 Ermächtigung (Person)
+2.1.4 Periodische Überprüfung
 2.2
+Fahrschulen, Fahrlehrerinnen und Fahrlehrer
+Inspektion von Fahrschulen im Zusammenhang mit der Einhaltung von
 2.2.1
+Vorschriften zur Berufsausübung
+2.2.2 Inspektion von Verkehrskundeunterricht (VKU)
+2.2.3 Inspektion der praktischen Grundschulung für Motorradfahrschüler (PGS)
+2.2.4
 
 2.2.5
 
-2.2.6
-2.2.7
-3.
-3.1
-3.1.1
-
+Inspektion von Fahrunterricht
 Nichteinhalten der Melde- und Registrierungspflichten im Meldesystem VKU
 und PGS (Erfassen, Löschen, Ändern von Kursen, Terminen, Teilnehmerinnen und Teilnehmern, Kursleiterinnen und Kursleitern usw.)
 a verspätetes Ein- oder Austragen von Kursen oder Schulungen (vor Kursoder Schulungsdurchführung)
 b verspätetes Ein- oder Austragen von Kurs- oder Schulungsteilnehmenden
 (vor Kurs- oder Schulungsdurchführung)
 c Meldung von Kursen oder Schulungen nach deren Durchführung
-d Meldung von Kurs- oder Schulungsteilnehmenden (nach Kurs- oder Schulungsdurchführung)
-Nichtdurchführung oder Abbruch einer Inspektion infolge von Umständen,
-welche die betroffene Person zu vertreten hat
-Andere Aufsichtstätigkeiten gegenüber Fahrschulen, Fahrlehrerinnen und
-Fahrlehrern
-Ausweise
-Ausweise für Führerinnen und Führer von Motorfahrzeugen, Motorfahrrädern, Schiffen sowie für Fahrlehrerinnen und Fahrlehrer
-Behandlung eines Gesuches
 
 Franken
+Ansatz gemäss Prüfungsgebühr der entsprechenden Prüfung
+
+30.– bis 150.–
 Ansatz gemäss Prüfungsgebühr der entsprechenden Prüfung
 Ansatz gemäss Prüfungsgebühr der entsprechenden Prüfung
 20.– bis 100.–
 Ansatz gemäss Prüfungsgebühr der entsprechenden Prüfung
+80.– bis 400.–
 20.– bis 100.–
 gebührenfrei
 
@@ -7186,63 +7184,84 @@ Inspektorin oder Inspektor
 30.– bis 150.–
 30.– bis 150.–
 30.– bis 150.–
+
+4
+
+154.21-A5B
+Franken
+d Meldung von Kurs- oder Schulungsteilnehmenden (nach Kurs- oder Schulungsdurchführung)
+
+2.2.6
+2.2.7
+2.3
+2.3.1
+2.3.2
+3.
+3.1
+3.1.1
+
+3.1.2
+
+3.1.3
+
+3.1.4
+3.1.5
+3.1.6
+3.1.7
+3.1.8
+3.2
+3.2.1
+3.2.2
+3.2.3
+
+Nichtdurchführung oder Abbruch einer Inspektion infolge von Umständen,
+welche die betroffene Person zu vertreten hat
+Andere Aufsichtstätigkeiten gegenüber Fahrschulen, Fahrlehrerinnen und
+Fahrlehrern
+Datenaufnahme und andere Erhebungen (z.B. Audits) zur Sicherstellung der
+Aufsicht über Fachbetriebe und deren Einrichtungen
+Datenaufnahme und andere Erhebungen zur Registrierung und Überprüfung
+von Fachbetrieben
+Datenaufnahme und andere Erhebungen zur Registrierung von Prüfeinrichtungen und deren Konformität (Wartungsnachweis usw.)
+Ausweise
+Ausweise für Führerinnen und Führer von Motorfahrzeugen, Motorfahrrädern,
+Schiffen sowie für Fahrlehrerinnen und Fahrlehrer
+Behandlung eines Gesuches
+a um Erteilung eines Lernfahr- oder Führerausweises (je Kategorie)
+b zum Ablegen einer Führer- oder Teilführerprüfung für Motorfahrzeuge oder
+Schiffe im Kanton Bern durch ausserkantonale Bewerberinnen oder Bewerber
+c und d ...
+Ausstellen, Austauschen oder Verlängern der Gültigkeitsdauer eines Lernfahr- oder Führerausweises
+Eintragen, Umwandeln oder Löschen von Kategorien (inkl. Spezial- und
+Unterkategorien), Beschränkungen, Zusatzangaben (Codes) usw. (Freiwillige
+Löschungen von Kategorien erfolgen gebührenfrei, ausser bei gleichzeitigem
+Umtausch in einen Führerausweis im Kreditkartenformat.)
+Ausbildungsbewilligung für Ausbildnerinnen und Ausbildner von Lastwagenführerlehrlingen
+Ausstellen oder Verlängern der Gültigkeitsdauer eines internationalen Führerausweises oder eines internationalen Zertifikats für Führerinnen und Führer
+von Sport- und Freizeitschiffen
+Freiwilliger oder gesetzlich zwingender Umtausch des bisherigen Führerausweises in einen Führerausweis im Kreditkartenformat
+Anhang oder schriftliche Ergänzungen zum Führerausweis im Kreditkartenformat
+Andere, in diesem Tarif nicht ausdrücklich erwähnte Ausweise, Bewilligungen
+oder Bestätigungen an Inhaberinnen und Inhaber von Führerausweisen oder
+Fahrlehrerinnen und Fahrlehrer
+Ausweise für Halterinnen und Halter von Motorfahrzeugen, Schiffen sowie
+Motorfahrrädern
+Ausstellen einer neuen Kombination Halterin/Halter, Fahrzeug/Schiff, Kontrollschild oder Kennzeichen/Kontrollmarke
+Ausstellen eines Kollektivfahrzeugausweises für Motorfahrzeuge, Anhänger
+oder Schiffe
+Ändern der Haftpflichtversicherung, des Fahrzeugbeschriebes, Eintragen
+oder Löschen von Auflagen, Verfügungen oder Bewilligungen, Verlängern
+eines befristeten Ausweises
+
 30.– bis 150.–
 Ansatz gemäss Gebühr
 der entsprechenden
 Inspektion
 60.– bis 300.–
 
-4
-a um Erteilung eines Lernfahr- oder Führerausweises (je Kategorie)
-b zum Ablegen einer Führer- oder Teilführerprüfung für Motorfahrzeuge oder
-Schiffe im Kanton Bern durch ausserkantonale Bewerberinnen oder Bewerber
-c und d ...
-Ausstellen, Austauschen oder Verlängern der Gültigkeitsdauer eines Lern3.1.2
-fahr- oder Führerausweises
-Eintragen, Umwandeln oder Löschen von Kategorien (inkl. Spezial- und
-Unterkategorien), Beschränkungen, Zusatzangaben (Codes) usw. (Freiwillige
-3.1.3
-Löschungen von Kategorien erfolgen gebührenfrei, ausser bei gleichzeitigem
-Umtausch in einen Führerausweis im Kreditkartenformat.)
-Ausbildungsbewilligung für Ausbildnerinnen und Ausbildner von Lastwagen3.1.4
-führerlehrlingen
-Ausstellen oder Verlängern der Gültigkeitsdauer eines internationalen Führe3.1.5 rausweises oder eines internationalen Zertifikats für Führerinnen und Führer
-von Sport- und Freizeitschiffen
-Freiwilliger oder gesetzlich zwingender Umtausch des bisherigen Führe3.1.6
-rausweises in einen Führerausweis im Kreditkartenformat
-Anhang oder schriftliche Ergänzungen zum Führerausweis im Kreditkarten3.1.7
-format
-Andere, in diesem Tarif nicht ausdrücklich erwähnte Ausweise, Bewilligungen
-3.1.8 oder Bestätigungen an Inhaberinnen und Inhaber von Führerausweisen oder
-Fahrlehrerinnen und Fahrlehrer
-Ausweise für Halterinnen und Halter von Motorfahrzeugen, Schiffen sowie
-3.2
-Motorfahrrädern
-Ausstellen einer neuen Kombination Halterin/Halter, Fahrzeug/Schiff, Kon3.2.1
-trollschild oder Kennzeichen/Kontrollmarke
-Ausstellen eines Kollektivfahrzeugausweises für Motorfahrzeuge, Anhänger
-3.2.2
-oder Schiffe
-Ändern der Haftpflichtversicherung, des Fahrzeugbeschriebes, Eintragen
-3.2.3 oder Löschen von Auflagen, Verfügungen oder Bewilligungen, Verlängern
-eines befristeten Ausweises
-3.2.4 Gültigmachen eines annullierten Ausweises
-3.2.5 Austausch eines gültigen Ausweises
-Ausstellen, Ändern oder Verlängern der Gültigkeitsdauer eines Ersatzfahr3.2.6
-zeugausweises oder einer Ersatzfahrzeugbewilligung
-(Bewilligungen mit einer Gültigkeitsdauer bis 24 Stunden werden gebührenfrei ausgestellt.)
-Ausstellen, Ändern oder Verlängern der Gültigkeitsdauer eines Tagesaus3.2.7 weises für ein Motorfahrzeug oder einen Anhänger (inkl. allfällige Kontrollschilder)
-3.2.8 Kaution für die Abgabe von Tageskontrollschildern
-3.2.9 ...
-3.2.10 Behandlung eines Gesuches um Erteilung eines Kollektivfahrzeugausweises
-a für Motorfahrzeuge und Anhänger
-b für Schiffe
-Periodische Überprüfung der Voraussetzungen zum Besitz von Kollektivfahr3.2.11
-zeugausweisen
-a für Motorfahrzeuge und Anhänger
+120.– bis 600.–
+120.– bis 600.–
 
-154.21-A5B
-Franken
 20.– bis 100.–
 20.– bis 60.–
 
@@ -7259,19 +7278,18 @@ Franken
 20.– bis 100.–
 60.– bis 100.–
 20.– bis 60.–
-20.– bis 60.–
-20.– bis 60.–
-20.– bis 100.–
-
-10.– bis 50.–
-200.– bis 1000.–
-
-200.– bis 1000.–
-100.– bis 500.–
-
-200.– bis 1000.–
 
 5
+3.2.4
+3.2.5
+3.2.6
+
+3.2.7
+3.2.8
+3.2.9
+3.2.10
+
+3.2.11
 
 3.2.12
 
@@ -7287,9 +7305,18 @@ Franken
 
 3.3.2
 
-3.3.3
-
 154.21-A5B
+Gültigmachen eines annullierten Ausweises
+Austausch eines gültigen Ausweises
+Ausstellen, Ändern oder Verlängern der Gültigkeitsdauer eines Ersatzfahrzeugausweises oder einer Ersatzfahrzeugbewilligung
+Ausstellen, Ändern oder Verlängern der Gültigkeitsdauer eines Tagesausweises für ein Motorfahrzeug oder einen Anhänger (inkl. allfällige Kontrollschilder)
+Kaution für die Abgabe von Tageskontrollschildern
+...
+Behandlung eines Gesuches um Erteilung eines Kollektivfahrzeugausweises
+a für Motorfahrzeuge und Anhänger
+b für Schiffe
+Periodische Überprüfung der Voraussetzungen zum Besitz von Kollektivfahrzeugausweisen
+a für Motorfahrzeuge und Anhänger
 b für Schiffe
 Andere, in diesem Tarif nicht ausdrücklich erwähnte Ausweise, Bewilligungen
 oder Bestätigungen
@@ -7315,24 +7342,19 @@ f nautische Bewilligungen
 g Zuschlag für aufwändige Korrespondenzen, Besichtigungen oder Besprechungen
 h Zuschlag für beschleunigte Bearbeitung von zu spät eingereichten Gesuchen
 Ausnahmefahrzeuge und Ausnahmetransporte
-a Bewilligungen mit Gesamtgewicht bis 40 Tonnen, Länge bis 25 m, Breite
-bis 3 m, Höhe bis 4 m, Überhang vorne bis 5 m, Überhang hinten bis 7 m,
-bis 3 Fahrten oder Strecken, Gültigkeit höchstens ein Monat
-b höchstens einjährige Bewilligungen entsprechend Buchstabe a
-c mehrjährige Bewilligungen entsprechend Buchstabe a
-d Zuschläge für Bewilligungen, bei denen der Rahmen gemäss Buchstabe a
-überschritten wird:
-1. Ausnahme Gewicht pro weitere Tonne
-2. Ausnahme Breite und Höhe pro weitere 25 cm
-3. Ausnahme Länge pro weitere 5 m
-4. Überhang vorne und/oder hinten
-5. pro zusätzliche Strecke oder Fahrt
-6. pro weiteren Gültigkeitsmonat
-e Dauerbewilligungen für Motorschlitten, Pistenfahrzeuge, landwirtschaftliche Ausnahmefahrzeuge, Schaustellerfahrzeuge
-f Sonderverarbeitung zu spät eingereichter Gesuche
-Sonntags- und Nachtfahrbewilligungen
 
 Franken
+20.– bis 60.–
+20.– bis 60.–
+20.– bis 100.–
+
+10.– bis 50.–
+200.– bis 1000.–
+
+200.– bis 1000.–
+100.– bis 500.–
+
+200.– bis 1000.–
 100.– bis 500.–
 
 30.– bis 150.–
@@ -7354,23 +7376,12 @@ Franken
 100.– bis 500.–
 50.– bis 250.–
 
-50.– bis 250.–
-80.– bis 400.–
-200.– bis 1000.–
-
-1.– bis 5.–
-10.– bis 40.–
-10.– bis 40.–
-10.– bis 40.–
-10.– bis 40.–
-20.– bis 100.–
-60.– bis 300.–
-40.– bis 100.–
-
 6
 
 154.21-A5B
 Franken
+
+3.3.3
 
 3.3.4
 
@@ -7385,12 +7396,30 @@ Franken
 3.4.3
 3.4.4
 
+a Bewilligungen mit Gesamtgewicht bis 40 Tonnen, Länge bis 25 m, Breite
+bis 3 m, Höhe bis 4 m, Überhang vorne bis 5 m, Überhang hinten bis 7 m,
+bis 3 Fahrten oder Strecken, Gültigkeit höchstens ein Monat
+b höchstens einjährige Bewilligungen entsprechend Buchstabe a
+c mehrjährige Bewilligungen entsprechend Buchstabe a
+d Zuschläge für Bewilligungen, bei denen der Rahmen gemäss Buchstabe a
+überschritten wird:
+1. Ausnahme Gewicht pro weitere Tonne
+2. Ausnahme Breite und Höhe pro weitere 25 cm
+3. Ausnahme Länge pro weitere 5 m
+4. Überhang vorne und/oder hinten
+5. pro zusätzliche Strecke oder Fahrt
+6. pro weiteren Gültigkeitsmonat
+e Dauerbewilligungen für Motorschlitten, Pistenfahrzeuge, landwirtschaftliche Ausnahmefahrzeuge, Schaustellerfahrzeuge
+f Sonderverarbeitung zu spät eingereichter Gesuche
+Sonntags- und Nachtfahrbewilligungen
 a Bewilligungen mit Gültigkeit bis ein Monat sowie Bewilligungen für Fahrten
 im Interesse der Oeffentlichkeit
 b Bewilligungen mit mehrmonatiger Gültigkeit
 Verwendung von Fahrzeugen ohne Kontrollschilder und ohne Fahrzeugausweis im werkinternen Verkehr auf öffentlichen Strassen
 a Bewilligung für höchstens ein Jahr
-b Bewilligungen mit mehrjähriger Gültigkeit
+b Bewilligung mit mehrjähriger Gültigkeit
+c Zufügen weiterer Fahrzeuge zu einer laufenden mehrjährigen Bewilligung,
+auch über den Gebührenrahmen gemäss Buchstabe b hinaus
 Andere nicht ausdrücklich erwähnte Sonderbewilligungen nach eidgenössischem oder kantonalem Recht
 a mit geringem Aufwand
 b mit mittlerem Aufwand
@@ -7406,12 +7435,51 @@ Ausgabe vorübergehend hinterlegter Kontrollschilder für ein Motorfahrzeug
 oder einen Anhänger
 Verlängerung der Hinterlegungsdauer von Kontrollschildern für ein Motorfahrzeug oder einen Anhänger um ein Jahr
 Gebühr für die administrative Übertragung einer Kontrollschildnummer unter
-Motorfahrzeug-/Schiffshalterinnen oder Motorfahrzeug-/Schiffshaltern
-a bei gleich bleibender Kombination Fahrzeug/Schiff und Kontrollschildnummer
+Motorfahrzeughalterinnen und Motorfahrzeughaltern oder die Übertragung
+auf ein anderes Schiff
+a bei gleich bleibender Kombination Fahrzeug und Kontrollschildnummer
 b in allen übrigen Fällen
+
+50.– bis 250.–
+80.– bis 400.–
+200.– bis 1000.–
+
+1.– bis 5.–
+10.– bis 40.–
+10.– bis 40.–
+10.– bis 40.–
+10.– bis 40.–
+20.– bis 100.–
+60.– bis 300.–
+40.– bis 100.–
+
+50.– bis 250.–
+100.– bis 500.–
+
+80.– bis 400.–
+200.– bis 1000.–
+70.– bis 350.–
+
+50.– bis 250.–
+200.– bis 1000.–
+500.– bis 2000.–
+200.– bis 1000.–
+
+10.– bis 50.–
+20.– bis 100.–
+20.– bis 60.–
+20.– bis 60.–
+
+100.– bis 300.–
+50.– bis 250.–
+
+7
+
+154.21-A5B
+Franken
 c Die Gebühr wird nicht erhoben bei der Übertragung von Kontrollschildern
 für landwirtschaftliche Fahrzeuge, Arbeits- und Ausnahmefahrzeuge sowie
-bei der Übertragung von Kontrollschildern infolge Erbgangs bei gleich bleibender Kombination Fahrzeug/Kontrollschildnummer.
+bei der Übertragung von Kontrollschildern infolge Erbgangs bei gleich bleibender Kombination Fahrzeug und Kontrollschildnummer.
 
 3.4.5
 3.4.6
@@ -7432,49 +7500,6 @@ einem Erwerbsbetrag ab CHF 500.–
 3.7
 3.8
 4.
-
-Bewilligung zur Weiterverwendung des bisherigen Schiffskontrollschildes
-...
-Bewilligung von technischen Änderungen an Fahrzeugen und Schiffen
-Ausstellen von Duplikaten für Bewilligungen oder Ausweise
-Nachträgliches Ändern von Adressdaten und Personalien in bestehenden
-Bewilligungen oder Ausweisen oder in den elektronischen Datenbanken
-(Ausser bei gleichzeitigem Umtausch in einen Führerausweis im Kreditkartenformat)
-Administrativmassnahmen
-
-50.– bis 250.–
-100.– bis 500.–
-
-80.– bis 400.–
-200.– bis 1000.–
-
-50.– bis 250.–
-200.– bis 1000.–
-500.– bis 2000.–
-200.– bis 1000.–
-
-10.– bis 50.–
-20.– bis 100.–
-20.– bis 60.–
-20.– bis 60.–
-
-100.– bis 300.–
-50.– bis 250.–
-
-10.– bis 50.–
-5 bis 15 Prozent des
-Erwerbsbetrages,
-mindestens 50.–
-60.– bis 200.–
-30.– bis 150.–
-20.– bis 100.–
-gebührenfrei
-
-7
-
-154.21-A5B
-Franken
-
 4.1
 4.1.1
 
@@ -7490,17 +7515,15 @@ Franken
 4.2.1
 4.2.2
 4.2.3
-4.2.4
-4.3
-4.3.1
-4.3.2
-4.4
-4.4.1
 
-4.4.2
-
-4.4.3
-
+Bewilligung zur Weiterverwendung des bisherigen Schiffskontrollschildes
+...
+Bewilligung von technischen Änderungen an Fahrzeugen und Schiffen
+Ausstellen von Duplikaten für Bewilligungen oder Ausweise
+Nachträgliches Ändern von Adressdaten und Personalien in bestehenden
+Bewilligungen oder Ausweisen oder in den elektronischen Datenbanken
+(Ausser bei gleichzeitigem Umtausch in einen Führerausweis im Kreditkartenformat)
+Administrativmassnahmen
 Massnahmen gegenüber Führerinnen und Führern von Fahrzeugen und
 Schiffen
 Verweigerung
@@ -7511,9 +7534,9 @@ Austausch gegen einen ausländischen Führerschein
 Verwarnungen gemäss SVG, VZV und BSG
 Entzug oder Aberkennung des Lernfahr-, Motorfahrzeugführer- oder Schiffsführerausweises, ausser bei vorsorglichen Entzügen oder Aberkennungen
 wegen körperlicher oder geistiger Krankheit
-Fahrverbot für Fahrzeuge, für die ein Führerausweis nicht erforderlich ist,
-und für Fuhrleute, ausser bei vorsorglichen Fahrverboten wegen körperlicher
-oder geistiger Krankheit
+Fahrverbot für Fahrzeuge, für die ein Führerausweis nicht erforderlich ist, und
+für Fuhrleute, ausser bei vorsorglichen Fahrverboten wegen körperlicher oder
+geistiger Krankheit
 Verkehrsunterricht
 a Anordnung nach Artikel 40 VZV oder Weiterbildungskurs für Fahrzeugführerinnen und -führer
 b Ausbleibegebühr
@@ -7525,23 +7548,20 @@ Massnahmen gegenüber Fahrlehrerinnen und Fahrlehrern
 Verwarnungen gemäss Artikel 26 Absatz 1 der eidgenössischen Fahrlehrerverordnung
 Entzug der Fahrlehrerbewilligung
 Anordnung einer Kontrollprüfung gegenüber Fahrlehrerinnen und Fahrlehrern
-Andere Verfügungen und Massnahmen gegenüber Fahrschulen, Fahrlehrerinnen und Fahrlehrern
-Wiedererwägungsgesuche und Vollzug
-Behandlung eines Wiedererwägungsgesuches im Administrativverfahren
-Entscheide betreffend den Vollzug einer administrativen Massnahme
-Massnahmen gegenüber Halterinnen und Haltern von Fahrzeugen und Schiffen bzw. Inhaberinnen und Inhabern von Kontrollschildern, Kennzeichen und
-Ausweisen
-Entzug von Fahrzeug- oder Schiffsausweisen und/oder der Kontrollschilder
-bzw. Kennzeichen
-a mit geringem Aufwand
-b in komplexen Fällen mit grossem Aufwand
-Auftrag an die Polizei oder andere Amtsstellen zum Einzug von Führer- oder
-Fahrzeugausweisen, Kontrollschildern, Schiffsausweisen und -kennzeichen
-und/oder Auftrag für Zustellung und Aushändigung nicht abgeholter, empfangsbedürftiger Postsendungen oder zur Vornahme besonderer Abklärungen
-Andere Massnahmen/Verfügungen gegenüber Halterinnen und Haltern von
-Fahrzeugen und Schiffen bzw. Inhaberinnen und Inhabern von Kontrollschildern, Kennzeichen und Ausweisen
 
-100.- bis 500.100.- bis 500.100.- bis 500.80.– bis 400.–
+10.– bis 50.–
+5 bis 15 Prozent des
+Erwerbsbetrages,
+mindestens 50.–
+60.– bis 200.–
+30.– bis 150.–
+20.– bis 100.–
+gebührenfrei
+
+100.– bis 500.–
+100.– bis 500.–
+100.– bis 500.–
+80.– bis 400.–
 150.– bis 750.–
 
 60.– bis 300.–
@@ -7554,24 +7574,42 @@ Fahrzeugen und Schiffen bzw. Inhaberinnen und Inhabern von Kontrollschildern, Ke
 100.– bis 500.–
 200.– bis 1000.–
 150.– bis 750.–
-100.– bis 500.––
-
-100.– bis 500.–
-80.– bis 400.–
-
-50.– bis 250.–
-250.– bis 1250.–
-
-100.– bis 500.–
-
-50.– bis 250.–
 
 8
+
+154.21-A5B
+Franken
+
+4.2.4
+4.3
+4.3.1
+4.3.2
+4.4
+4.4.1
+
+4.4.2
+
+4.4.3
 4.4.4
 5.
 5.1
 
-154.21-A5B
+Andere Verfügungen und Massnahmen gegenüber Fahrschulen, Fahrlehrerinnen und Fahrlehrern
+Wiedererwägungsgesuche und Vollzug
+Behandlung eines Wiedererwägungsgesuches im Administrativverfahren
+Entscheide betreffend den Vollzug einer administrativen Massnahme
+Massnahmen gegenüber Halterinnen und Haltern von Fahrzeugen und
+Schiffen bzw. Inhaberinnen und Inhabern von Kontrollschildern, Kennzeichen
+und Ausweisen
+Entzug von Fahrzeug- oder Schiffsausweisen und/oder der Kontrollschilder
+bzw. Kennzeichen
+a mit geringem Aufwand
+b in komplexen Fällen mit grossem Aufwand
+Auftrag an die Polizei oder andere Amtsstellen zum Einzug von Führer- oder
+Fahrzeugausweisen, Kontrollschildern, Schiffsausweisen und -kennzeichen
+und/oder Auftrag für Zustellung und Aushändigung nicht abgeholter, empfangsbedürftiger Postsendungen oder zur Vornahme besonderer Abklärungen
+Andere Massnahmen/Verfügungen gegenüber Halterinnen und Haltern von
+Fahrzeugen und Schiffen bzw. Inhaberinnen und Inhabern von Kontrollschildern, Kennzeichen und Ausweisen
 Ausschluss vom Bezug von Tagesausweisen
 Verschiedenes
 Informatikleistungen
@@ -7590,7 +7628,7 @@ Halterauskünfte über elektronische Medien
 
 5.2.2
 
-Auskünfte über Telebusiness-Nummern
+…
 
 5.2.3
 
@@ -7600,7 +7638,7 @@ Zugriff auf Daten im elektronischen Abrufverfahren
 
 Halterauskünfte aufgrund von Nachschlagungen durch die Behörde
 a geringe Anzahl gleichzeitiger, einfacher Abfragen (pauschal)
-b grosse Anzahl einfacher und komplexer Abfragen
+b grosse Anzahl einfacher Abfragen und komplexe Abfragen
 Besonderer Bezugsaufwand bei Verkehrssteuern und Gebühren
 a Halbjährliche Steuerveranlagung je Halbjahr und je Kontrollschild
 b Behandlung von Teilzahlungs- und Stundungsgesuchen bei Fahrzeughaltern mit grossem Fahrzeugbestand
@@ -7615,12 +7653,47 @@ Verkauf von Drucksachen und Material
 5.5
 
 Expressporti, Nachnahmegebühren, Frachtkosten
-
-5.6
-
 Reisekosten (Führer-, Fahrzeugprüfungen, Inspektionen und Instruktionen
 ausserhalb der Verkehrsprüfzentren, Schiffs- und Schiffsführerprüfungen je
 nach Prüfungsort, Augenscheine, Ortsbesichtigungen usw.)
+
+5.6
+
+100.– bis 500.––
+
+100.– bis 500.–
+80.– bis 400.–
+
+50.– bis 250.–
+250.– bis 1250.–
+
+100.– bis 500.–
+
+50.– bis 250.–
+50.– bis 250.–
+
+nach vertraglicher
+Vereinbarung
+nach Aufwand
+nach vertraglicher
+Vereinbarung
+0.20 bis 2.–
+je Auskunft
+nach vertraglicher
+Vereinbarung
+20.– bis 100.–
+nach Aufwand
+10.– bis 50.–
+100.– bis 500.–
+30.– bis 150.–
+nach vertraglicher
+Vereinbarung
+nach Aufwand
+
+9
+
+154.21-A5B
+
 a Fahrt zu einem Kunden oder einer Kundin (inkl. Rückfahrt)
 
 b Fahrt zu mehreren Kundinnen oder Kunden
@@ -7631,6 +7704,9 @@ Prüfplätzen
 5.9
 5.10
 6.
+6.1
+
+6.2
 
 Andere, in diesem Tarif nicht ausdrücklich genannte Bestätigungen, Bescheinigungen, Nachschlagungen oder Verrichtungen
 Andere, in diesem Tarif nicht ausdrücklich genannte Verfügungen
@@ -7638,26 +7714,12 @@ Waagebenützung
 Kosten für Ersatzvornahmen, namentlich für das Auswassern, den Transport,
 das Lagern und Entsorgen von Schiffen oder das Entfernen von unzulässigen Installationen an Schiffsliegeplätzen
 Gebührenreduktion und Gebührenerlass
+Die Gebühren dieses Anhangs können ganz oder teilweise erlassen werden,
+wenn die Amtshandlung für eine Organisation mit dauerndem oder vorübergehendem gemeinnützigem oder wohltätigem Zweck erfolgt.
+Veranlasst eine Leistungsempfängerin oder ein Leistungsempfänger eine
+grosse Anzahl gleichartiger Leistungen gleichzeitig, kann der untere Gebührenrahmen für die einzelne Leistung um bis zu 75 Prozent reduziert werden.
 
 Franken
-50.– bis 250.–
-
-nach vertraglicher Vereinbarung
-nach Aufwand
-nach vertraglicher Vereinbarung
-2.– bis 10.–
-je Auskunft
-1.– bis 5.–
-je Auskunft
-nach vertraglicher Vereinbarung
-20.– bis 100.–
-nach Aufwand
-10.– bis 50.–
-100.– bis 500.–
-30.– bis 150.–
-nach vertraglicher Vereinbarung
-nach effektivem Aufwand
-
 2.– bis 5.–
 pro km
 25.– bis 125.–
@@ -7669,20 +7731,6 @@ je Kundin oder Kunde
 50.– bis 250.–
 10.– bis 50.–
 nach Aufwand
-
-9
-
-154.21-A5B
-Franken
-
-6.1
-
-6.2
-
-Die Gebühren dieses Anhangs können ganz oder teilweise erlassen werden,
-wenn die Amtshandlung für eine Organisation mit dauerndem oder vorübergehendem gemeinnützigem oder wohltätigem Zweck erfolgt.
-Veranlasst eine Leistungsempfängerin oder ein Leistungsempfänger eine
-grosse Anzahl gleichartiger Leistungen gleichzeitig, kann der untere Gebührenrahmen für die einzelne Leistung um bis zu 75 Prozent reduziert werden.
 
 1
 
