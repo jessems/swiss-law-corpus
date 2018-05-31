@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 2 05.01"
 title: "Règlement d'application de la loi sur la formation professionnelle"
 lang: "fr"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/173023/fr"
+version: "2018-06-01"
+source: "https://www.lexfind.ch/tolv/173024/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31196"
 format: "pdf"
 ---
@@ -514,9 +514,9 @@ c) 2 personnes représentant les associations de travailleurs et de travailleuse
 employeuses, des travailleurs ou travailleuses et de l'Etat.
 3 Les membres sont tenus au secret de fonction. (2)
 Art. 64 Séances du conseil
-1 Le conseil se réunit aussi souvent qu’il est nécessaire, mais au moins une fois par trimestre. Deux de ses membres peuvent en demander la convocation.
+1 Le conseil se réunit aussi souvent qu’il est nécessaire, mais au moins une fois par trimestre. Quatre de ses membres peuvent en demander la convocation. (14)
 2 Les votes s’expriment au sein des 3 groupements représentés.
-3 L’unanimité des parties est requise pour l’acceptation, par le conseil, des requêtes présentées et la détermination de leurs budgets.
+3 Les décisions sont prises à la majorité des voix exprimées. En cas d’égalité, la voix du président départage. (14)
 
 Art. 65 Commission et experts
 1 Le conseil peut constituer parmi ses membres et leurs suppléants ou suppléantes autant de commissions qu’il est nécessaire.
@@ -777,3 +777,5 @@ n.t. : 16, 17/2, 18, 25/3, 28/1, 31, 39, 52/3, chap. II du titre X, 93
 29.06.2016 29.08.2016
 13. n. : (d. : 7/1-3 >> 7/2-4) 7/1; n.t. : 7/2
 06.12.2017 01.01.2018
+14. n.t. : 64/1, 64/3
+16.05.2018 01.06.2018
