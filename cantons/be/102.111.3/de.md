@@ -1,10 +1,10 @@
 ---
 jurisdiction: "BE"
 number: "102.111.3"
-title: "Gemeinsames Reglement des Bernjurassischen Rats und des Rats für französischsprachige Angelegenheiten des zweisprachigen Amtsbezirks Biel"
+title: "Gemeinsames Reglement des Bernjurassischen Rats und des Rats für französischsprachige Angelegenheiten des Verwaltungskreises Biel/Bienne"
 lang: "de"
-version: "2016-09-01"
-source: "https://www.lexfind.ch/tolv/134424/de"
+version: "2018-06-01"
+source: "https://www.lexfind.ch/tolv/134425/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24084"
 format: "pdf"
 ---
@@ -14,17 +14,18 @@ format: "pdf"
 102.111.3
 
 Gemeinsames Reglement des Bernjurassischen Rats und des Rats für
-französischsprachige Angelegenheiten des zweisprachigen Amtsbezirks
-Biel (R BJR-RFB)
-vom 28.03.2007 (Stand 01.09.2016)
+französischsprachige Angelegenheiten des Verwaltungskreises
+Biel/Bienne * (R BJR-RFB)
+vom 28.03.2007 (Stand 01.06.2018)
 
-Der Bernjurassische Rat (BJR) und der Rat für französischsprachige Angelegenheiten des zweisprachigen Amtsbezirks Biel (RFB),
+Der Bernjurassische Rat (BJR) und der Rat für französischsprachige Angelegenheiten des Verwaltungskreises Biel/Bienne (RFB),
 gestützt auf Artikel 25 des Gesetzes vom 13. September 2004 über das
 Sonderstatut des Berner Juras und über die französischsprachige Minderheit
 des zweisprachigen Amtsbezirks Biel (Sonderstatutsgesetz, SStG) 1), Artikel 26
 der Geschäftsordnung vom 27. September 2006 des Bernjurassischen Rats
 (GO BJR)2) sowie auf Artikel 26 der Geschäftsordnung vom 31. August 2006
-des Rats für französischsprachige Angelegenheiten des zweisprachigen Amtsbezirks Biel (GO RFB)3),
+des Rats für französischsprachige Angelegenheiten des Verwaltungskreises
+Biel/Bienne (GO RFB)3), *
 beschliessen:
 
 1 Allgemeine Organisation der gegenseitigen Beziehungen
@@ -142,13 +143,13 @@ Zusammenarbeit der anderen ständigen BJR-Ausschüsse mit
 dem RFB
 1
 Die anderen ständigen Ausschüsse des BJR können eine Abordnung des
-RFB zur Teilnahme an ihren Sitzungen einladen, wenn die behandelten Dossiers auch den zweisprachigen Amtsbezirk Biel betreffen.
+RFB zur Teilnahme an ihren Sitzungen einladen, wenn die behandelten Dossiers auch den Verwaltungskreis Biel/Bienne betreffen. *
 Art. 8
 Zusammenarbeit der Ad-hoc-Ausschüsse der beiden Räte
 1
 Die Ad-hoc-Ausschüsse der beiden Räte können eine Abordnung des anderen Rats zur Teilnahme an ihren Sitzungen einladen, wenn die behandelten
-Dossiers sowohl den Berner Jura als auch den zweisprachigen Amtsbezirk Biel
-betreffen.
+Dossiers sowohl den Berner Jura als auch den Verwaltungskreis Biel/Bienne
+betreffen. *
 Art. 9
 Zusammenarbeit der beiden Räte
 1
@@ -283,13 +284,12 @@ a
 
 bei der Ausarbeitung des allgemeinen kulturpolitischen Konzepts des
 BJR;
-b
-bei der Gewährung von kantonalen Kulturförderungsbeiträgen und von
-Beiträgen aus dem Lotterie- und aus dem Sportfonds, die in den Zuständigkeitsbereich des BJR fallen, wenn das Geschäft auch die französischsprachige Bevölkerung des zweisprachigen Amtsbezirks Biel betrifft.
+b * bei der Gewährung von kantonalen Kulturförderungsbeiträgen und von
+Beiträgen aus dem Lotterie- und aus dem Sportfonds, die in den Zuständigkeitsbereich des BJR fallen, wenn das Geschäft auch die französischsprachige Bevölkerung des Verwaltungskreises Biel/Bienne betrifft.
 2
 Sie streben namentlich die Förderung des regionalen kulturellen Lebens an,
-indem sie Kulturprojekte und Kulturschaffende aus Biel und dem Berner Jura
-mit Quersubventionen unterstützen. *
+indem sie Kulturprojekte und Kulturschaffende aus dem Verwaltungskreis
+Biel/Bienne und dem Berner Jura mit Quersubventionen unterstützen. *
 3
 
 Die Zusammenarbeit von RFB und BJR im Kulturbereich erfolgt namentlich
@@ -299,21 +299,23 @@ Art. 18
 Politische Mitwirkung: gemeinsame Geschäfte der beiden Räte
 1
 Folgende Geschäfte der politischen Mitwirkung betreffen beide Räte gemeinsam:
-a
+a*
 
-die in Artikel 31 Buchstabe a bis f SStG genannten Geschäfte, sofern sie
-die französischsprachige Bevölkerung des zweisprachigen Amtsbezirks
-Biel besonders betreffen;
-b
-die in Artikel 31 Buchstabe g und Artikel 46 Absatz 1 Buchstabe d SStG
-bezeichneten Ernennungsbeschlüsse.
-2
-Die beiden Ratsbüros einigen sich darüber, ob die politische Mitwirkung gemäss Absatz 1 gemeinsam oder getrennt ausgeübt wird.
+die in Artikel 31 Absatz 1 Buchstabe a bis f SStG genannten Geschäfte,
+sofern sie die französischsprachige Bevölkerung des Verwaltungskreises
+Biel/Bienne besonders betreffen;
 
 7
 
 102.111.3
 
+b*
+
+die in Artikel 31 Absatz 1 Buchstabe g SStG und in Artikel 6 Absatz 1
+Buchstabe d der Versuchsverordnung vom 21. Juni 2017 über die Erweiterung des Wirkungskreises des Rats für französischsprachige Angelegenheiten des zweisprachigen Amtsbezirks Biel auf den Verwaltungskreis
+Biel/Bienne (RFB VV)1) bezeichneten Ernennungsbeschlüsse.
+2
+Die beiden Ratsbüros einigen sich darüber, ob die politische Mitwirkung gemäss Absatz 1 gemeinsam oder getrennt ausgeübt wird.
 3
 
 Erfolgt die Ausübung der politischen Mitwirkung gemeinsam, bedarf es für die
@@ -324,12 +326,12 @@ Art. 19
 Politische Mitwirkung: besondere Befugnisse des RFB oder des
 BJR *
 1
-Der RFB kann verlangen, vom BJR angehört zu werden, wenn es um Bereiche der Ausübung seiner politischen Mitwirkung geht, die nicht in Artikel 18 vorgesehen sind; es geht dabei namentlich um die Gewährung kantonaler Kulturförderungsbeiträge für Projekte, die im zweisprachigen Amtsbezirk Biel stattfinden und einen Bezug zum Berner Jura haben.
+Der RFB kann verlangen, vom BJR angehört zu werden, wenn es um Bereiche der Ausübung seiner politischen Mitwirkung geht, die nicht in Artikel 18 vorgesehen sind; es geht dabei namentlich um die Gewährung kantonaler Kulturförderungsbeiträge für Projekte, die im Verwaltungskreis Biel/Bienne stattfinden
+und einen Bezug zum Berner Jura haben. *
 2
 
 Der BJR informiert den RFB regelmässig im Rahmen seiner regionalpolitischen und grenzüberschreitenden Befugnisse und konsultiert ihn vorgängig in
-jenen Fällen, in denen die französischsprachige Minderheit des zweisprachigen
-Amtsbezirks Biel ebenfalls betroffen ist. *
+jenen Fällen, in denen die französischsprachige Minderheit des Verwaltungskreises Biel/Bienne ebenfalls betroffen ist. *
 Art. 20
 Weitere Zuständigkeitsbereiche
 1
@@ -347,6 +349,9 @@ Art. 21
 Inkrafttreten
 1
 Dieses Reglement tritt am 1. April 2007 in Kraft.
+1)
+
+RSB 102.111.20
 
 102.111.3
 Neuenstadt, 28. März 2007
@@ -390,6 +395,17 @@ Beschluss
 25.08.2016
 25.08.2016
 25.08.2016
+21.08.2017
+21.08.2017
+21.08.2017
+21.08.2017
+21.08.2017
+21.08.2017
+21.08.2017
+21.08.2017
+21.08.2017
+21.08.2017
+21.08.2017
 
 Inkrafttreten
 01.04.2007
@@ -416,6 +432,17 @@ Inkrafttreten
 01.09.2016
 01.09.2016
 01.09.2016
+01.06.2018
+01.06.2018
+01.06.2018
+01.06.2018
+01.06.2018
+01.06.2018
+01.06.2018
+01.06.2018
+01.06.2018
+01.06.2018
+01.06.2018
 
 Element
 Erlass
@@ -441,6 +468,17 @@ Art. 16 Abs. 3
 Art. 17 Abs. 2
 Art. 17 Abs. 3
 Art. 19
+Art. 19 Abs. 2
+Erlasstitel
+Ingress
+Art. 7 Abs. 1
+Art. 8 Abs. 1
+Art. 17 Abs. 1, b
+Art. 17 Abs. 2
+Art. 17 Abs. 3
+Art. 18 Abs. 1, a
+Art. 18 Abs. 1, b
+Art. 19 Abs. 1
 Art. 19 Abs. 2
 
 Änderung
@@ -468,6 +506,17 @@ eingefügt
 eingefügt
 Titel geändert
 eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 
 BAG-Fundstelle
 16-023
@@ -486,6 +535,17 @@ BAG-Fundstelle
 16-054
 16-054
 16-054
+17-042
+17-042
+17-042
+17-042
+17-042
+17-042
+17-042
+17-042
+17-042
+17-042
+17-042
 
 102.111.3
 
@@ -494,6 +554,8 @@ BAG-Fundstelle
 Änderungstabelle - nach Artikel
 Element
 Erlass
+Erlasstitel
+Ingress
 Art. 2 Abs. 1
 Art. 2 Abs. 3
 Art. 5
@@ -506,6 +568,8 @@ Art. 5 Abs. 5
 Art. 6 Abs. 1
 Art. 6 Abs. 3
 Art. 6 Abs. 5
+Art. 7 Abs. 1
+Art. 8 Abs. 1
 Art. 9 Abs. 6
 Art. 11 Abs. 3
 Art. 15 Abs. 1
@@ -513,13 +577,22 @@ Art. 16 Abs. 1
 Art. 16 Abs. 1
 Art. 16 Abs. 2
 Art. 16 Abs. 3
+Art. 17 Abs. 1, b
+Art. 17 Abs. 2
 Art. 17 Abs. 2
 Art. 17 Abs. 3
+Art. 17 Abs. 3
+Art. 18 Abs. 1, a
+Art. 18 Abs. 1, b
 Art. 19
+Art. 19 Abs. 1
+Art. 19 Abs. 2
 Art. 19 Abs. 2
 
 Beschluss
 28.03.2007
+21.08.2017
+21.08.2017
 25.08.2016
 25.08.2016
 17.09.2014
@@ -532,6 +605,8 @@ Beschluss
 25.08.2016
 25.08.2016
 25.08.2016
+21.08.2017
+21.08.2017
 25.08.2016
 25.08.2016
 25.08.2016
@@ -539,13 +614,22 @@ Beschluss
 25.08.2016
 17.09.2014
 25.08.2016
+21.08.2017
 25.08.2016
+21.08.2017
 25.08.2016
+21.08.2017
+21.08.2017
+21.08.2017
 25.08.2016
+21.08.2017
 25.08.2016
+21.08.2017
 
 Inkrafttreten
 01.04.2007
+01.06.2018
+01.06.2018
 01.09.2016
 01.09.2016
 01.10.2014
@@ -558,6 +642,8 @@ Inkrafttreten
 01.09.2016
 01.09.2016
 01.09.2016
+01.06.2018
+01.06.2018
 01.09.2016
 01.09.2016
 01.09.2016
@@ -565,15 +651,24 @@ Inkrafttreten
 01.09.2016
 01.10.2014
 01.09.2016
+01.06.2018
 01.09.2016
+01.06.2018
 01.09.2016
+01.06.2018
+01.06.2018
+01.06.2018
 01.09.2016
+01.06.2018
 01.09.2016
+01.06.2018
 
 Änderung
 Erstfassung
 geändert
 geändert
+geändert
+geändert
 Titel geändert
 geändert
 geändert
@@ -584,32 +679,52 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
 eingefügt
 geändert
 geändert
 geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
 Titel geändert
+geändert
 eingefügt
+geändert
 
 BAG-Fundstelle
 16-023
+17-042
+17-042
 16-054
 16-054
 16-054
 16-054
 16-054
 16-054
+17-042
+17-042
 16-054
 16-054
 16-054
 16-054
 16-054
+17-042
 16-054
+17-042
 16-054
+17-042
+17-042
+17-042
 16-054
+17-042
 16-054
+17-042
