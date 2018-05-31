@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "705.100"
 title: "Bauverordnung"
 lang: "fr"
-version: "2018-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/705.100/versions/2342/show_as_json"
+version: "2018-06-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/705.100/versions/2439/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19110"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Ordonnance<br>sur les constructions
 
 (OC)
 
-du 22.03.2017 (état 01.01.2018)
+du 22.03.2017 (état 01.06.2018)
 
 Le Conseil d'Etat du canton du Valais
 
@@ -108,7 +108,7 @@ ordonne:[^1]
 
 ###### Art. 12 Niveaux - Sous-sol, combles et attique
 
-<sup>1</sup> Le sous-sol correspond au niveau dont le plancher fini de l’étage supérieur ne dépasse pas en moyenne la hauteur de 1 mètre par rapport au pied de façade.
+<sup>1</sup> Le sous-sol correspond au niveau dont le plancher fini de l'étage supérieur ne dépasse pas en moyenne une hauteur de 2 mètres par rapport au pied de façade. Les communes peuvent définir une proportion minimale de surfaces de façades souterraines. \*
 
 <sup>2</sup> Le comble correspond au niveau dont la hauteur du mur de combles ne dépasse pas 1.5 mètre. Lorsque des toits à un pan ou à deux pans asymétriques sont admis, la commune peut définir une grande et une petite hauteur du mur de combles.
 
@@ -627,11 +627,13 @@ RCV BO/Abl. 31/2017
 | Adoption | Entrée en vigueur | Elément | Modification | Source publication |
 |---|---|---|---|---|
 | 22.03.2017 | 01.01.2018 | Acte législatif | première version | BO/Abl. 31/2017 |
+| 28.02.2018 | 01.06.2018 | Art. 12 al. 1 | modifié | BO/Abl. 22/2018 |
 
 # Tableau des modifications par disposition
 
 | Elément | Adoption | Entrée en vigueur | Modification | Source publication |
 |---|---|---|---|---|
 | Acte législatif | 22.03.2017 | 01.01.2018 | première version | BO/Abl. 31/2017 |
+| Art. 12 al. 1 | 28.02.2018 | 01.06.2018 | modifié | BO/Abl. 22/2018 |
 
 [^1]: Dans la présente ordonnance, toute désignation de personne, de statut ou de fonction vise indifféremment l’homme ou la femme.

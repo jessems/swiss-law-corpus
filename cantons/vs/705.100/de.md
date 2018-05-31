@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "705.100"
 title: "Bauverordnung"
 lang: "de"
-version: "2018-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/705.100/versions/2342/show_as_json"
+version: "2018-06-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/705.100/versions/2439/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19110"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Bauverordnung
 
 (BauV)
 
-vom 22.03.2017 (Stand 01.01.2018)
+vom 22.03.2017 (Stand 01.06.2018)
 
 Der Staatsrat des Kantons Wallis
 
@@ -108,7 +108,7 @@ erlässt:[^1]
 
 ###### Art. 12 Geschosse - Untergeschoss, Dachgeschoss und Attikageschoss
 
-<sup>1</sup> Ein Untergeschoss ist ein Geschoss, bei dem die Oberkante des fertigen Bodens, gemessen in der Fassadenflucht, im Mittel höchstens bis zu 1 Meter über die Fassadenlinie hinausragt.
+<sup>1</sup> Ein Untergeschoss ist ein Geschoss, bei dem die Oberkante des fertigen Bodens, gemessen in der Fassadenflucht, im Mittel höchstens bis zu 2 Meter über die Fassadenlinie hinausragt. Die Gemeinden können einen Mindest-Anteil an unterirdischen Fassadenflächen festsetzen. \*
 
 <sup>2</sup> Ein Dachgeschoss ist ein Geschoss, dessen Kniestockhöhen 1.5 Meter nicht überschreiten. Wo asymmetrische Giebeldächer oder Pultdächer zulässig sind, können die Gemeinden kleine und grosse Kniestockhöhen bezeichnen.
 
@@ -627,11 +627,13 @@ CSW BO/Abl. 31/2017
 | Beschluss | Inkrafttreten | Element | Änderung | Quelle Publikation |
 |---|---|---|---|---|
 | 22.03.2017 | 01.01.2018 | Erlass | Erstfassung | BO/Abl. 31/2017 |
+| 28.02.2018 | 01.06.2018 | Art. 12 Abs. 1 | geändert | BO/Abl. 22/2018 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
 |---|---|---|---|---|
 | Erlass | 22.03.2017 | 01.01.2018 | Erstfassung | BO/Abl. 31/2017 |
+| Art. 12 Abs. 1 | 28.02.2018 | 01.06.2018 | geändert | BO/Abl. 22/2018 |
 
 [^1]: In der vorliegenden Verordnung golt jede Bezeichnung der Person, des Statuts oder der Funktion in gleicher Weise für Mann und Frau.
