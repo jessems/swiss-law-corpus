@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "400.120"
 title: "Reglement über die Übernahme der Fahrkosten im öffentlichen Verkehr der Lernenden und Schüler der Sekundarstufe II"
 lang: "fr"
-version: "2017-06-01"
-source: "https://www.lexfind.ch/tolv/99983/fr"
+version: "2018-06-01"
+source: "https://www.lexfind.ch/tolv/99987/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19527"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ concernant les modalités de prise en charge
 des frais de déplacement en transport public
 pour les apprentis et étudiants du secondaire
 du deuxième degré général *
-du 06.06.2012 (état 01.06.2017)
+du 06.06.2012 (état 01.06.2018)
 
 Le Conseil d'Etat du canton du Valais
 vu l’article 57 de la Constitution du canton du Valais du 8 mars 1907;
@@ -126,12 +126,12 @@ Pour bénéficier de la prise en charge prévue dans le présent règlement,
 les ayants droit doivent remplir les conditions cumulatives suivantes:
 1
 
-a) * être domiciliés dans le canton du Valais depuis une année civile complète;
+a) * leurs parents, respectivement pour les ayants droit mineurs le détenteur de l'autorité parentale, doivent être domiciliés en Valais;
 b)
 fréquenter un établissement scolaire public ou privé du secondaire du
 deuxième degré général ou professionnel;
-c)
-habiter à plus de 2.5km de l'établissement fréquenté;
+c) * habiter à plus de 2,5 kilomètres ou à plus de 30 minutes à pied de
+l'établissement fréquenté;
 d)
 utiliser un transport public.
 Art. 4
@@ -247,8 +247,8 @@ réductions sur les tarifs des entreprises de transport de par l'activité profe
 montant du rail-check peut ne pas être totalement utilisé. *
 4
 
-En cas d'émission de rail-check durant le mois de janvier, son montant est
-réduit de moitié. *
+Pour les ayants droit qui utilisent leur rail-check à partir du mois de novembre de l’année scolaire pour laquelle il a été émis, la valeur du railcheck correspond à la moitié du prix mensuel de l'abonnement de parcours
+jusqu'à la fin de l'année scolaire. *
 5
 
 Art. 8
@@ -265,13 +265,13 @@ sont envoyés au plus tard dans les deux semaines qui suivent la validation
 du contrat d'apprentissage. *
 1bis
 
+5
+
+400.120
 Les ayants droit sont tenus d'annoncer au secrétariat des écoles concernées, dans un délai maximal d'une semaine, tout changement d'adresse
 qui peut avoir une influence sur leur rail-check. *
 2
 
-5
-
-400.120
 En cas de déménagement en cours d'année scolaire, l'ayant droit doit retourner au responsable rail-check, dans un délai de dix jours, son titre de
 transport et une attestation du nouveau domicile afin que celui-ci émette un
 nouveau rail-check correspondant à ses besoins. *
@@ -314,6 +314,9 @@ Pour les apprentis et les étudiants arrivant dans le canton en cours d'année, 
 Département en charge de la formation. *
 4
 
+6
+
+400.120
 Art. 10
 
 Remises consenties par les entreprises de transport
@@ -321,21 +324,26 @@ Remises consenties par les entreprises de transport
 Les éventuelles remises accordées par les transporteurs à l'Etat sont affectées au paiement des frais engendrés par le travail centralisé qu'il effectue notamment pour l'établissement et l'émission des rail-check. *
 1
 
-6
-
-400.120
 Art. 11
 
-Interruption de la formation
+Interruption de la formation ou changement de lieu d'école ou
+de domicile *
 
-Toute interruption de la formation implique le renvoi de l'abonnement,
-dans un délai de dix jours, au responsable rail-check, ce dernier transmet
-l'abonnement aux CFF qui remboursent directement à la commune concernée le montant du rail-check non utilisé. *
+Toute interruption de la formation ou tout changement de lieu d'école ou
+de domicile pendant l'année scolaire implique le renvoi, dans un délai de 10
+jours, du titre de transport acquis au responsable rail-check. Ce dernier
+transmet le titre de transport aux CFF qui remboursent directement à la
+commune concernée le montant du rail-check non utilisé. *
 1
 
 La commune est chargée de rembourser à l'ayant droit et au canton le
 montant correspondant. *
 2
+
+En cas de changement de lieu d'école ou de domicile pendant l'année
+scolaire, un nouveau rail-check est émis pour les mois qui restent jusqu'à la
+fin de l'année scolaire. *
+3
 
 Art. 12 *
 
@@ -643,10 +651,22 @@ BO/Abl. 27/2017
 400.120
 Décision
 21.06.2017
+20.06.2018
+20.06.2018
+20.06.2018
+20.06.2018
+20.06.2018
+20.06.2018
 
 Entrée en
 vigueur
 01.06.2017
+01.06.2018
+01.06.2018
+01.06.2018
+01.06.2018
+01.06.2018
+01.06.2018
 
 Elément
 
@@ -655,10 +675,28 @@ Modification
 Source publication
 
 Art. 11 al. 1
+Art. 3 al. 1, a)
+Art. 3 al. 1, c)
+Art. 7 al. 5
+Art. 11
+Art. 11 al. 1
+Art. 11 al. 3
 
 modifié
+modifié
+modifié
+modifié
+titre modifié
+modifié
+introduit
 
 BO/Abl. 27/2017
+BO/Abl. 26/2018
+BO/Abl. 26/2018
+BO/Abl. 26/2018
+BO/Abl. 26/2018
+BO/Abl. 26/2018
+BO/Abl. 26/2018
 
 9
 
@@ -687,6 +725,8 @@ Art. 2 al. 5, b)
 Art. 2 al. 5, c)
 Art. 2 al. 8
 Art. 3 al. 1, a)
+Art. 3 al. 1, a)
+Art. 3 al. 1, c)
 Art. 4
 Art. 4 al. 2
 Art. 4 al. 3
@@ -711,6 +751,8 @@ Art. 6
 28.05.2014
 19.06.2013
 27.05.2015
+20.06.2018
+20.06.2018
 19.06.2013
 19.06.2013
 19.06.2013
@@ -731,6 +773,8 @@ Art. 6
 01.06.2014
 01.06.2013
 01.06.2015
+01.06.2018
+01.06.2018
 01.06.2013
 01.06.2013
 01.06.2013
@@ -752,6 +796,7 @@ Art. 7 al. 1ter
 Art. 7 al. 2bis
 Art. 7 al. 4
 Art. 7 al. 5
+Art. 7 al. 5
 Art. 8 al. 1
 Art. 8 al. 1bis
 Art. 8 al. 2
@@ -765,9 +810,7 @@ Art. 9 al. 2ter
 Art. 9 al. 3
 Art. 9 al. 4
 Art. 10 al. 1
-Art. 11 al. 1
-Art. 11 al. 1
-Art. 11 al. 2
+Art. 11
 
 19.06.2013
 19.06.2013
@@ -778,6 +821,7 @@ Art. 11 al. 2
 27.05.2015
 19.06.2013
 22.06.2016
+20.06.2018
 19.06.2013
 19.06.2013
 19.06.2013
@@ -791,9 +835,7 @@ Art. 11 al. 2
 19.06.2013
 19.06.2013
 19.06.2013
-19.06.2013
-21.06.2017
-19.06.2013
+20.06.2018
 
 01.06.2013
 01.06.2013
@@ -804,6 +846,7 @@ Art. 11 al. 2
 01.06.2015
 01.06.2013
 01.06.2016
+01.06.2018
 01.06.2013
 01.06.2013
 01.06.2013
@@ -817,9 +860,7 @@ Art. 11 al. 2
 01.06.2013
 01.06.2013
 01.06.2013
-01.06.2013
-01.06.2017
-01.06.2013
+01.06.2018
 
 10
 
@@ -840,6 +881,8 @@ modifié
 modifié
 introduit
 introduit
+modifié
+modifié
 modifié
 titre modifié
 modifié
@@ -863,21 +906,20 @@ introduit
 modifié
 introduit
 modifié
-introduit
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-introduit
-introduit
 modifié
 introduit
 modifié
 modifié
 modifié
 modifié
+modifié
+modifié
+introduit
+introduit
+modifié
+introduit
+modifié
+titre modifié
 
 BO/Abl. 26/2013
 BO/Abl. 27/2017
@@ -887,6 +929,8 @@ BO/Abl. 26/2013
 BO/Abl. 23/2014
 BO/Abl. 26/2013
 BO/Abl. 23/2015
+BO/Abl. 26/2018
+BO/Abl. 26/2018
 BO/Abl. 26/2013
 BO/Abl. 26/2013
 BO/Abl. 26/2013
@@ -910,6 +954,7 @@ BO/Abl. 23/2014
 BO/Abl. 23/2015
 BO/Abl. 26/2013
 BO/Abl. 27/2016
+BO/Abl. 26/2018
 BO/Abl. 26/2013
 BO/Abl. 26/2013
 BO/Abl. 26/2013
@@ -923,30 +968,53 @@ BO/Abl. 23/2015
 BO/Abl. 26/2013
 BO/Abl. 26/2013
 BO/Abl. 26/2013
-BO/Abl. 26/2013
-BO/Abl. 27/2017
-BO/Abl. 26/2013
+BO/Abl. 26/2018
 
 400.120
 Elément
 
 Décision
 
+Art. 11 al. 1
+Art. 11 al. 1
+Art. 11 al. 1
+Art. 11 al. 2
+Art. 11 al. 3
 Art. 12
 
+19.06.2013
+21.06.2017
+20.06.2018
+19.06.2013
+20.06.2018
 19.06.2013
 
 Entrée en
 vigueur
+01.06.2013
+01.06.2017
+01.06.2018
+01.06.2013
+01.06.2018
 01.06.2013
 
 Modification
 
 Source publication
 
+modifié
+modifié
+modifié
+modifié
+introduit
 révisé
 totalement
 
+BO/Abl. 26/2013
+BO/Abl. 27/2017
+BO/Abl. 26/2018
+BO/Abl. 26/2013
+BO/Abl. 26/2018
 BO/Abl. 26/2013
 
 11

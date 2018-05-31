@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "400.120"
 title: "Reglement über die Übernahme der Fahrkosten im öffentlichen Verkehr der Lernenden und Schüler der Sekundarstufe II"
 lang: "de"
-version: "2017-06-01"
-source: "https://www.lexfind.ch/tolv/99983/de"
+version: "2018-06-01"
+source: "https://www.lexfind.ch/tolv/99987/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19527"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Reglement
 über die Übernahme der Fahrkosten im
 öffentlichen Verkehr der Lernenden und
 Schüler der Sekundarstufe II *
-vom 06.06.2012 (Stand 01.06.2017)
+vom 06.06.2012 (Stand 01.06.2018)
 
 Der Staatsrat des Kantons Wallis
 eingesehen den Artikel 57 der Verfassung des Kantons Wallis vom 8. März
@@ -120,12 +120,12 @@ Voraussetzungen
 Damit die Berechtigten in den Genuss der Übernahme der Fahrkosten gemäss dieser Verordnung kommen können, müssen sie folgende Voraussetzungen kumulativ erfüllen:
 1
 
-a) * seit einem vollständigen Kalenderjahr im Kanton Wallis wohnhaft sein;
+a) * Eltern, beziehungsweise für minderjährige Anspruchsberechtige einen
+Inhaber des Sorgerechts, mit Wohnsitz im Wallis haben;
 b)
 eine öffentliche oder private Schule der allgemeinbildenden oder
 berufsbildenden Sekundarstufe II besuchen;
-c)
-mehr als 2.5km von der besuchten Schule entfernt wohnen;
+c) * mehr als 2,5 Kilometer oder mehr als 30 Minuten zu Fuss von der besuchten Schule entfernt wohnen;
 d)
 ein öffentliches Verkehrsmittel benützen.
 Art. 4
@@ -230,10 +230,15 @@ der beruflichen Tätigkeit, des Generalabonnements der Eltern oder aus
 anderen Gründen Vergünstigungen auf die Tarife der Transportunternehmen erhalten, muss der Betrag des Rail-Checks nicht vollständig verwendet werden. *
 4
 
-Wird der Rail-Check im Januar ausgestellt, reduziert sich die Höhe des
-Betrags um die Hälfte. *
+Für Anspruchsberechtige, die ihren Rail-Check ab dem Monat November
+des Schuljahres benutzen, für das er ausgestellt wurde, entspricht der Wert
+des Rail-Checks der Hälfte des monatlichen Streckenabonnements bis zum
+Ende des Schuljahres. *
 5
 
+5
+
+400.120
 Art. 8
 
 Ausgabedaten der Rail-Checks
@@ -242,9 +247,6 @@ Die Rail-Checks werden den Berechtigten grundsätzlich anfangs August,
 jedoch spätestens bis Beginn des Schuljahres, zugesandt, sofern sie fristgerecht bei der Schule eingeschrieben wurden. *
 1
 
-5
-
-400.120
 Lernende, deren Lehrvertrag noch überprüft werden muss, erhalten ihren Rail-Check spätestens zwei Wochen nach Validierung des Lehrvertrags. *
 1bis
 
@@ -284,13 +286,13 @@ Gemeinden selbstständig geregelt werden. *
 Im Streitfall ist der steuerrechtliche Wohnsitz der Eltern ausschlaggebend. *
 2ter
 
+6
+
+400.120
 Es ist möglich, dass die Gemeinden Rückerstattungsanträge von Personen erhalten, die ihren Fahrausweis bereits vor Erhalt des Rail-Checks er worben haben. Diese Beträge erstatten die Gemeinden auf Vorweisen der
 Belege zurück. Danach stellen sie an das für Bildung zuständige Departement einen Antrag auf Überweisung des Kantonsanteils. *
 3
 
-6
-
-400.120
 Nehmen Lernende oder Schüler während des Schuljahres im Kanton
 Wohnsitz, kommen die Bestimmung in Artikel 4 zur Anwendung; als Stichdatum gilt das Meldedatum bei der Gemeinde. Die Wohnsitzgemeinde
 muss die entsprechenden Rechnungen fristgerecht bezahlen und sendet
@@ -308,14 +310,22 @@ Rail-Checks entsteht. *
 
 Art. 11
 
-Unterbruch der Ausbildung
+Unterbruch der Ausbildung oder Änderung des Schul- oder
+Wohnortes *
 
-Wird die Ausbildung abgebrochen, muss das Abonnement innert zehn Tagen beim Rail-Check-Verantwortlichen eingereicht werden, der das Abonnement den SBB retourniert; diese erstatten der betreffenden Gemeinde direkt den noch nicht verwendeten Rail-Check-Betrag. *
+Wird die Ausbildung abgebrochen oder der Schul- oder Wohnort während
+dem Schuljahr geändert, muss das Abonnement innert 10 Tagen beim RailCheck-Verantwortlichen eingereicht werden, der das Abonnement den SBB
+retourniert. Diese erstatten direkt der betreffenden Gemeinde den noch
+nicht verwendeten Rail-Check-Betrag. *
 1
 
 Die Gemeinde ist dafür zuständig, dem Berechtigten, wie auch dem
 Kanton, den ihnen zustehenden Betrag zurückzuerstatten. *
 2
+
+Bei einem Schul- oder Wohnortswechsel während dem Schuljahr wird ein
+neuer Rail-Check für die bis zum Ende des Schuljahres verbleibenden Monate ausgestellt. *
+3
 
 Art. 12 *
 1
@@ -331,6 +341,9 @@ Inkrafttreten
 Dieses Reglement wird im Amtsblatt veröffentlicht und tritt am 1. September 2012 in Kraft.
 1
 
+7
+
+400.120
 Art. 14
 
 Aufhebung bisherigen Rechts
@@ -338,9 +351,6 @@ Aufhebung bisherigen Rechts
 Mit diesem Reglement wird der Artikel 30 der Verordnung zum Einführungsgesetz des Bundesgesetzes über die Berufsbildung (VOEGBBG) aufgehoben.
 1
 
-7
-
-400.120
 Art. 15
 
 Rechtsmittel
@@ -403,6 +413,10 @@ Beschluss
 21.06.2017
 21.06.2017
 21.06.2017
+20.06.2018
+20.06.2018
+20.06.2018
+20.06.2018
 
 Inkrafttreten
 01.09.2012
@@ -452,6 +466,10 @@ Inkrafttreten
 01.06.2017
 01.06.2017
 01.06.2017
+01.06.2018
+01.06.2018
+01.06.2018
+01.06.2018
 
 Element
 Erlass
@@ -501,6 +519,10 @@ Art. 4 Abs. 4
 Art. 4 Abs. 5
 Art. 8 Abs. 3
 Art. 11 Abs. 1
+Art. 3 Abs. 1, a)
+Art. 3 Abs. 1, c)
+Art. 7 Abs. 5
+Art. 11
 
 Änderung
 Erstfassung
@@ -550,6 +572,10 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
+Titel geändert
 
 Quelle Publikation
 BO/Abl. 24/2012
@@ -599,8 +625,35 @@ BO/Abl. 27/2017
 BO/Abl. 27/2017
 BO/Abl. 27/2017
 BO/Abl. 27/2017
+BO/Abl. 26/2018
+BO/Abl. 26/2018
+BO/Abl. 26/2018
+BO/Abl. 26/2018
 
 9
+
+400.120
+Beschluss
+20.06.2018
+20.06.2018
+
+10
+
+Inkrafttreten
+01.06.2018
+01.06.2018
+
+Element
+Art. 11 Abs. 1
+Art. 11 Abs. 3
+
+Änderung
+geändert
+eingefügt
+
+Quelle Publikation
+BO/Abl. 26/2018
+BO/Abl. 26/2018
 
 400.120
 
@@ -616,6 +669,8 @@ Art. 2 Abs. 5, b)
 Art. 2 Abs. 5, c)
 Art. 2 Abs. 8
 Art. 3 Abs. 1, a)
+Art. 3 Abs. 1, a)
+Art. 3 Abs. 1, c)
 Art. 4
 Art. 4 Abs. 2
 Art. 4 Abs. 3
@@ -636,6 +691,7 @@ Art. 7 Abs. 1ter
 Art. 7 Abs. 2bis
 Art. 7 Abs. 4
 Art. 7 Abs. 5
+Art. 7 Abs. 5
 Art. 8 Abs. 1
 Art. 8 Abs. 1bis
 Art. 8 Abs. 2
@@ -649,12 +705,11 @@ Art. 9 Abs. 2ter
 Art. 9 Abs. 3
 Art. 9 Abs. 4
 Art. 10 Abs. 1
+Art. 11
+Art. 11 Abs. 1
 Art. 11 Abs. 1
 Art. 11 Abs. 1
 Art. 11 Abs. 2
-Art. 12
-
-10
 
 Beschluss
 06.06.2012
@@ -667,6 +722,8 @@ Beschluss
 28.05.2014
 19.06.2013
 27.05.2015
+20.06.2018
+20.06.2018
 19.06.2013
 19.06.2013
 19.06.2013
@@ -687,6 +744,7 @@ Beschluss
 27.05.2015
 19.06.2013
 22.06.2016
+20.06.2018
 19.06.2013
 19.06.2013
 19.06.2013
@@ -700,9 +758,10 @@ Beschluss
 19.06.2013
 19.06.2013
 19.06.2013
+20.06.2018
 19.06.2013
 21.06.2017
-19.06.2013
+20.06.2018
 19.06.2013
 
 Inkrafttreten
@@ -716,6 +775,8 @@ Inkrafttreten
 01.06.2014
 01.06.2013
 01.06.2015
+01.06.2018
+01.06.2018
 01.06.2013
 01.06.2013
 01.06.2013
@@ -736,6 +797,7 @@ Inkrafttreten
 01.06.2015
 01.06.2013
 01.06.2016
+01.06.2018
 01.06.2013
 01.06.2013
 01.06.2013
@@ -749,9 +811,10 @@ Inkrafttreten
 01.06.2013
 01.06.2013
 01.06.2013
+01.06.2018
 01.06.2013
 01.06.2017
-01.06.2013
+01.06.2018
 01.06.2013
 
 Änderung
@@ -764,6 +827,8 @@ geändert
 geändert
 eingefügt
 eingefügt
+geändert
+geändert
 geändert
 Titel geändert
 geändert
@@ -786,22 +851,24 @@ eingefügt
 geändert
 eingefügt
 geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
 geändert
 eingefügt
 geändert
 geändert
 geändert
 geändert
-totalrevidiert
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+eingefügt
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
 
 Quelle Publikation
 BO/Abl. 24/2012
@@ -814,6 +881,8 @@ BO/Abl. 26/2013
 BO/Abl. 23/2014
 BO/Abl. 26/2013
 BO/Abl. 23/2015
+BO/Abl. 26/2018
+BO/Abl. 26/2018
 BO/Abl. 26/2013
 BO/Abl. 26/2013
 BO/Abl. 26/2013
@@ -834,6 +903,7 @@ BO/Abl. 23/2014
 BO/Abl. 23/2015
 BO/Abl. 26/2013
 BO/Abl. 27/2016
+BO/Abl. 26/2018
 BO/Abl. 26/2013
 BO/Abl. 26/2013
 BO/Abl. 26/2013
@@ -847,7 +917,33 @@ BO/Abl. 23/2015
 BO/Abl. 26/2013
 BO/Abl. 26/2013
 BO/Abl. 26/2013
+BO/Abl. 26/2018
 BO/Abl. 26/2013
 BO/Abl. 27/2017
+BO/Abl. 26/2018
 BO/Abl. 26/2013
+
+11
+
+400.120
+Element
+Art. 11 Abs. 3
+Art. 12
+
+12
+
+Beschluss
+20.06.2018
+19.06.2013
+
+Inkrafttreten
+01.06.2018
+01.06.2013
+
+Änderung
+eingefügt
+totalrevidiert
+
+Quelle Publikation
+BO/Abl. 26/2018
 BO/Abl. 26/2013
