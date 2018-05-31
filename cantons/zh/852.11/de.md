@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "852.11"
 title: "Kinder- und Jugendhilfeverordnung"
 lang: "de"
-version: "2013-01-01"
-source: "https://zh.odat.ch/cc/852.11-079.html"
+version: "2018-06-01"
+source: "https://zh.odat.ch/cc/852.11-101.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22679"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -70,13 +70,19 @@ Zu den Kosten der kantonalen Jugendhilfestellen gemäss § 35 in Verbindung mit 
 
 <sup>3</sup> Die Abrechnung des Rechnungsjahres erfolgt bis 30. Juni des Folgejahres. Für die Berechnung der Gemeindebeiträge ist der Einwohnerbestand massgebend, den das statistische Amt per 31. Dezember des Vorjahres erhoben hat.
 
-###### § 8 Entschädigung
+###### § 8[^4] Ausgabenkompetenz
 
-<sup>1</sup> Das Amt entscheidet über die Entschädigung von Leistungen gemäss § 11 KJHG. Für die Berechnung der Kosten gilt § 6 sinngemäss.
+<sup>1</sup> Das Amt entscheidet im Rahmen der Ausgabenkompetenzen des Regierungsrates endgültig über die Abgeltung
 
-<sup>2</sup> Es kann Pauschalen ausrichten.
+- a. der von Dritten gemäss § 11 KJHG erbrachten Leistungen,
+- b. der von den Abklärungsstellen gemäss § 34 KJHG erbrachten Leistungen,
+- c. der von den Gemeinden gemäss § 39 KJHG erbrachten Leistungen.
 
-###### § 9 Kostenanteile
+<sup>2</sup> Für die Berechnung der Kosten gilt § 6 sinngemäss.
+
+<sup>3</sup> Es kann Pauschalen ausrichten.
+
+###### § 9 Kostenanteil an die Gemeinden
 
 <sup>1</sup> Das Amt berechnet die Kostenanteile gemäss § 39 KJHG und richtet diese aus. Für die Berechnung der Kosten gilt § 6 sinngemäss.
 
@@ -90,7 +96,7 @@ Das Amt entscheidet im Rahmen seiner Ausgabenkompetenzen über die Ausrichtung v
 
 ###### § 11 Revision
 
-<sup>1</sup> Die Kontrolle des Zahlungsverkehrs und der Rechnungslegung für Aufträge aus dem Bereich des Kindesschutzes ist Aufgabe der zuständigen Kindes- und Erwachsenenschutzbehörde.[^4]
+<sup>1</sup> Die Kontrolle des Zahlungsverkehrs und der Rechnungslegung für Aufträge aus dem Bereich des Kindesschutzes ist Aufgabe der zuständigen Kindes- und Erwachsenenschutzbehörde.[^5]
 
 <sup>2</sup> Verwaltet eine Jugendhilfestelle treuhänderisch Mittel von Dritten, bestimmen diese, wer die Prüfung ihrer Rechnungen vorzunehmen hat.
 
@@ -98,24 +104,24 @@ Das Amt entscheidet im Rahmen seiner Ausgabenkompetenzen über die Ausrichtung v
 
 *Gebührenrahmen*
 
-| § 12. <sup>1</sup>Die Gebühren betragen für: a.<sup>[^4]</sup> Gutachten und Berichte im Auftrag von Gerichten oder Kindes- und Erwachsenenschutzbehörden, pro Stunde Aufwand | Fr. 100 bis 200 |
+| § 12. <sup>1</sup>Die Gebühren betragen für: a.<sup>[^5]</sup> Gutachten und Berichte im Auftrag von Gerichten oder Kindes- und Erwachsenenschutzbehörden, pro Stunde Aufwand | Fr. 100 bis 200 |
 |---|---|
-| b.<sup>[^4]</sup> Anhörung von Kindern im Auftrag von Gerichten oder Kindes- und Erwachsenenschutzbehörden: |  |
+| b.<sup>[^5]</sup> Anhörung von Kindern im Auftrag von Gerichten oder Kindes- und Erwachsenenschutzbehörden: |  |
 | 1. bis zu einem Aufwand von drei Stunden, pauschal | Fr. 300 bis 600 |
 | 2. pro zusätzliche Stunde Aufwand | Fr. 100 bis 200 |
 | c. Konflikt- und Scheidungsberatungen bei Paaren mit Kindern, pro Stunde Aufwand | Fr. 100 bis 200 |
 | d. Erarbeitung von Unterhaltsverträgen und Elternvereinbarungen bei mehr als fünf Stunden Zeitaufwand, pro zusätzliche Stunde Aufwand | Fr. 100 bis 200 |
 | e. Begleitung bei der Ausübung von Besuchsrechten, pro Tag | Fr. 30 bis 70 |
 | f. vorübergehende Betreuung von Kindern und weitere Hilfestellungen zugunsten von Familien vor Ort, pro Stunde Aufwand | bis Fr. 30 |
-| g. Teilnahme an Elternbildungsveranstaltungen, pro Veranstaltungsstunde | bis Fr. 30 |
+| g. Teilnahme an Elternbildungsveranstaltungen, pro Veranstaltungsstunde bis | Fr. 30 |
 | h. Abklärungen und Berichte in Adoptionsverfahren: |  |
 | 1. bis zu einem Aufwand von 20 Stunden, pauschal | Fr. 2000 bis 4000 |
 | 2. pro zusätzliche Stunde Aufwand | Fr. 100 bis 200 |
-| i. Abklärungen und Berichte in Adoptionsverfahren bei Stiefkinderadoptionen: |  |
-| 1. bis zu einem Aufwand von zehn Stunden | Fr. 1000 bis 2000 |
-| 2. pro zusätzliche Stunde Aufwand | Fr. 100 bis 200 |
 
-- j. Eignungsbescheinigungen und Bewilligungen in Adoptionsverfahren, pauschal Fr. 300 bis <sup>700</sup>
+- i. Abklärungen und Berichte in Adoptionsverfahren bei Stiefkinderadoptionen:
+  - 1. bis zu einem Aufwand von zehn Stunden Fr. 1000 bis 2000
+  - 2. pro zusätzliche Stunde Aufwand Fr. 100 bis 200
+- j. Eignungsbescheinigungen und Bewilligungen in Adoptionsverfahren, pauschal Fr. 300 bis 700
 - k. Nachlassregelungen in Erbschaftsfällen bei Nachlässen von über Fr. 50 000, pro Stunde Aufwand Fr. 100 bis 300
 - l. Erteilung und Erneuerung von Bewilligungen gemäss § 32 KJHG, pauschal Fr. 200 bis 800
 
@@ -152,4 +158,5 @@ Das Amt entscheidet im Rahmen seiner Ausgabenkompetenzen über die Ausrichtung v
 [^1]: OS 66, 1003; Begründung siehe ABl 2011, 3592.
 [^2]: Inkrafttreten: 1. Januar 2012 (ABl 2011, 3592).
 [^3]: LS 852.1.
-[^4]: Fassung gemäss RRB vom 7. November 2012 (OS 67, 621; ABl 2012-11-16). In Kraft seit 1. Januar 2013.
+[^4]: Fassung gemäss RRB vom 14. März 2018 (OS 73, 171; ABl 2018-03-23). In Kraft seit 1. Juni 2018.
+[^5]: Fassung gemäss RRB vom 7. November 2012 (OS 67, 621; ABl 2012-11-16). In Kraft seit 1. Januar 2013.
