@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "152.512"
 title: "Règlement des fonctionnaires"
 lang: "fr"
-version: "2017-05-01"
-source: "https://www.lexfind.ch/tolv/58179/fr"
+version: "2018-06-01"
+source: "https://www.lexfind.ch/tolv/58181/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11005"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ des fonctionnaires (RDF)
 
 Etat au
 er
-1 mai 2017
+1 juin 2018
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur le statut de la fonction publique, du 28 juin 19951);
@@ -211,20 +211,27 @@ durée, mais en tout cas prises avant la cessation des rapports de service. Elle
 ne peuvent donner lieu à une rétribution en espèces qu'à la demande motivée
 du ou de la chef/fe de service au ou à la chef/fe du département concerné.
 Règles
-Art. 10 1Les secrétaires généraux, les chef/fes de service ainsi que les
-particulières pour titulaires des autres fonctions énumérées dans la liste annexée faisant partie
+Art. 105) 1Les secrétaires généraux-ales et les chef-fe-s de service gèrent
+particulières pour librement leur temps de travail.
 certaines fonctions
-
-intégrante du présent règlement gèrent librement leur temps de travail.
 2
+
+Gèrent également librement leur temps de travail les titulaires occupant des
+fonctions dirigeantes et exposées qui imposent un rythme de travail soutenu et
+irrégulier, fréquemment perturbé par des urgences et des imprévus notamment
+des manifestations ou des représentations. Ces fonctions sont énumérées
+exhaustivement dans le tableau annexé au règlement relatif aux obligations
+attachées à certaines fonctions de l’administration cantonale, du 18 décembre
+19966).
+3
 
 Ces fonctionnaires ne sont pas soumis aux dispositions régissant les
 modalités de l'horaire de travail et le contrôle du temps de travail.
-3
+4
 
 Les heures de travail effectuées par ces fonctionnaires en sus de la durée du
 travail de référence ne donnent droit à aucune compensation.
-4
+5
 
 Le Conseil d'Etat peut en revanche octroyer des indemnités.
 
@@ -234,6 +241,20 @@ Jours fériés
 
 Art. 11 1Le personnel a congé et les bureaux et les ateliers de l'administration
 sont fermés toute la journée:
+
+5)
+6)
+
+er
+
+Teneur selon A du 28 mai 2018 (FO 2018 N° 22) avec effet au 1 juin 2018
+RSN 152.511.4
+
+3
+
+152.512
+–
+–
 –
 –
 –
@@ -255,11 +276,9 @@ le 1er mai
 le jeudi et le vendredi de l'Ascension
 le lundi de Pentecôte
 le 1er août
-3
+le lundi du Jeûne fédéral
+le 24 décembre, le jour de Noël et le 26 décembre.
 
-152.512
-– le lundi du Jeûne fédéral
-– le 24 décembre, le jour de Noël et le 26 décembre.
 2
 
 Lorsque certains jours de congé tombent sur un samedi ou sur un dimanche,
@@ -277,7 +296,7 @@ CHAPITRE 4
 Vacances
 Droit
 
-Art. 135) 1Les fonctionnaires ont droit aux vacances payées suivantes par
+Art. 137) 1Les fonctionnaires ont droit aux vacances payées suivantes par
 année civile:
 a) jusqu’à l’âge de 20 ans, 30 jours ouvrables;
 b) de 20 à 50 ans, 25 jours ouvrables;
@@ -309,11 +328,20 @@ vacances
 
 Art. 15
 
-1
-
 Ne comptent pas comme vacances:
 
 a) les jours fériés;
+7)
+
+4
+
+1
+
+er
+
+Teneur selon A du 5 décembre 2016 (FO 2016 N° 50) avec effet au 1 janvier 2017
+
+152.512
 b) les jours ou fractions de jours pendant lesquels le fonctionnaire est atteint
 dans sa santé, dès le quatrième jour consécutif, si la maladie ou l'accident
 s'est produit pendant les vacances.
@@ -327,15 +355,6 @@ d'absence
 
 Art. 16 1La durée des vacances des fonctionnaires est réduite en cas
 d'absence.
-5)
-
-4
-
-er
-
-Teneur selon A du 5 décembre 2016 (FO 2016 N° 50) avec effet au 1 janvier 2017
-
-152.512
 2
 
 Ne sont pas considérés comme absences au sens de la présente disposition
@@ -352,7 +371,7 @@ droit aux vacances.
 Planification des
 vacances
 
-Art. 176) 1Compte tenu des propositions des intéressés et des besoins du
+Art. 17 1Compte tenu des propositions des intéressés et des besoins du
 service, le ou la chef/fe de service fixe la période des vacances.
 2
 
@@ -397,10 +416,18 @@ fréquentation peut être imposée aux fonctionnaires lorsqu'ils sont nécessair
 
 La participation à des cours facultatifs est subordonnée à l'accord du ou de la
 chef/fe de service lorsqu'elle dépasse deux jours par année.
-Encouragement du Art. 20 1Lorsqu'un fonctionnaire désire parfaire sa formation, l'Etat peut l'aider
-perfectionnement financièrement ou mettre du temps à sa disposition pour autant que la
+Encouragement du Art. 20
+perfectionnement
 
+1
+
+Lorsqu'un fonctionnaire désire parfaire sa formation, l'Etat peut l'aider
+financièrement ou mettre du temps à sa disposition pour autant que la
 formation en question ait un lien avec la fonction.
+
+5
+
+152.512
 2
 
 L'aide accordée peut être assortie de conditions fixées par convention,
@@ -415,11 +442,7 @@ L'article 10, alinéa 3, LSt est réservé.
 
 Rôle du ou de la
 chef/fe de service
-6)
 
-5
-
-152.512
 Art. 21 1Le ou la chef/fe de service informe ses collaborateurs de l'offre en
 matière de formation, quel que soit leur degré d'activité. Il les encourage à en
 profiter.
@@ -446,11 +469,11 @@ Lorsque le poste implique un engagement provisoire ou un engagement par
 contrat de droit privé, les candidatures retenues sont transmises au service
 des ressources humaines qui procède à l'engagement.
 4
-
 Les demandes de nomination sont transmises au Conseil d'Etat par le
 département concerné, accompagnées du préavis du service des ressources
 humaines.
 5
+
 Sont réservés les cas où l'engagement provisoire et la nomination sont réglés
 par des dispositions spéciales.
 Retraite anticipée
@@ -484,18 +507,19 @@ Dans la règle, le déplacement implique un nouvel engagement provisoire.
 
 Ergonomie
 
+6
+
 Art. 25 1Les places de travail sont aménagées convenablement selon les
 recommandations de la Caisse nationale suisse d'assurance en cas d'accident
 (SUVA).
+
+152.512
 2
 
 Les difficultés liées à un aménagement inadéquat de la place de travail
 doivent être annoncées au ou à la chef/fe de service, qui prend toutes mesures
 utiles pour remédier aux défauts reconnus.
 
-6
-
-152.512
 CHAPITRE 7
 Dispositions transitoires et finales
 Report des
@@ -513,9 +537,12 @@ cours sur l'année suivante.
 
 Le solde non reporté ne donne droit à aucune compensation.
 
+Art. 26a8) Les fonctionnaires dont le poste disparaît de la liste relative à la
+gestion libre du temps de travail bénéficient, à titre personnel, du maintien du
+régime de libération de leur temps de travail jusqu’au 31 décembre 2020.
 Abrogation
 
-Art. 27 Le règlement des fonctionnaires, du 15 janvier 19967), est abrogé.
+Art. 27 Le règlement des fonctionnaires, du 15 janvier 19969), est abrogé.
 
 Entrée en vigueur
 et publication
@@ -527,99 +554,17 @@ Art. 28 1Le présent règlement entre en vigueur avec effet rétroactif au
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-7)
-
-FO 1996 N° 5
-
-7
-
-152.512
-ANNEXE
-Liste des autres fonctions dont les titulaires sont soumis à des règles
-particulières (art. 10)8)
-Département des finances et de la santé (DFS)
-Secrétariat général:
-– Chef de l'office d'organisation.
-Service financier:
-– Chef de l'office du contentieux général.
-Service de la santé publique:
-– Chef de l'office de la surveillance, de la prévention des maladies et de la
-promotion de la santé, Médecin cantonal;
-– Médecin cantonal adjoint;
-– Chef de l'office des prestataires ambulatoires, Pharmacien cantonal.
-Service informatique de l'Entité neuchâteloise:
-– Ingénieur en chef;
-– Chef de développement;
-– Responsable des infrastructures-système.
-Département de la justice, de la sécurité et de la culture (DJSC)
-Service pénitentiaire:
-– Directeur d'établissement pénitentiaire.
-Service des poursuites et faillites:
-– Adjoint du chef de service;
-– Préposé à l'Office des faillites;
-– Préposé à l'Office des poursuites.
-Police neuchâteloise:
-–
-–
-–
-–
-
-Commandant de la Police neuchâteloise;
-Adjoint au commandant de la Police neuchâteloise;
-Chef de la police judiciaire;
-Chef administration et gestion.
-
-Service de la culture:
-– Chef de l'office des archives;
-– Chef de l'office du patrimoine et de l'archéologie;
-– Archéologue cantonal.
-Département de l'éducation et de la famille (DEF)
-Secrétariat général:
-– Chef de l'office de la politique familiale et de l'égalité.
-Service des formations postobligatoires et de l'orientation:
-– Chef de l'office cantonal de l'orientation scolaire et professionnelle.
+ANNEXE10)
 
 8)
 
-8
-
 er
 
-Teneur selon A du 12 février 2014 (FO 2014 N° 7) avec effet rétroactif au 1 janvier 2014 et
+Introduit par A du 28 mai 2018 (FO 2018 N° 22) avec effet au 1 juin 2018
+FO 1996 N° 5
+10)
 er
-A du 3 mai 2017 (FO 2017 N° 18) avec effet au 1 mai 2017
+Abrogée par A du 28 mai 2018 (FO 2018 N° 22) avec effet au 1 juin 2018
+9)
 
-152.512
-Département du développement territorial et de l'environnement (DDTE)
-Service des ponts et chaussées:
-– Chef de l'office des ressources générales;
-– Chef de l'office des routes cantonales;
-– Chef de l'office de l'entretien.
-Service de l'agriculture:
-– Administrateur d'Evologia.
-Service de la consommation et des affaires vétérinaires:
-– Chimiste cantonal.
-Département de l'économie et des affaires sociales (DEAS)
-Secrétariat général:
-– Secrétaire général adjoint.
-Service de l'économie:
-–
-–
-–
-–
-–
-
-Adjoint du chef de service;
-Chef de l'Office du registre du commerce;
-Chef de l'Office de la promotion économique;
-Chef de projet I OPEN;
-Chargé de mission OPEN.
-
-Caisse cantonale neuchâteloise d'assurance-chômage:
-– Directeur.
-Service de l'emploi:
-– Adjoint du chef de service;
-– Chef de l'office du marché du travail;
-– Chef de l'office des relations et des conditions de travail.
-
-9
+7
