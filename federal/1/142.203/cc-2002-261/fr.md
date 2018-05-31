@@ -5,22 +5,21 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/261"
 title: "Ordonnance du 22 mai 2002 sur la libre circulation des personnes entre la Suisse et l'Union européenne et ses États membres, entre la Suisse et le Royaume-Uni, ainsi qu'entre les États membres de l'Association européenne de libre-échange (Ordonnance sur la libre circulation des personnes, OLCP)"
 short: "OLCP"
 lang: "fr"
-version: "2017-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/261/20170601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-261-20170601-fr-pdf-a.pdf"
+version: "2018-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/261/20180601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-261-20180601-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
-Ordonnance
-
 142.203
-
-sur l’introduction progressive de la libre circulation des personnes
-entre, d’une part, la Confédération suisse et, d’autre part, l’Union
-européenne1 et ses Etats membres, ainsi qu’entre les Etats membres de
-l’Association européenne de libre-échange
+Ordonnance
+sur l’introduction progressive de la libre circulation des
+personnes entre, d’une part, la Confédération suisse et,
+d’autre part, l’Union européenne1 et ses Etats membres,
+ainsi qu’entre les Etats membres de l’Association
+européenne de libre-échange
 (Ordonnance sur l’introduction de la libre circulation des personnes,
 OLCP)
-du 22 mai 2002 (Etat le 1er juin 2017)
+du 22 mai 2002 (Etat le 1er juin 2018)
 
 Le Conseil fédéral suisse,
 vu la loi fédérale du 16 décembre 2005 sur les étrangers (LEtr)2,
@@ -914,7 +913,7 @@ Croatie.83
 8 En application de l’art. 10, par. 4c, 1re phrase, de l’accord sur la libre circulation
 
 des personnes, le nombre maximum de nouvelles autorisations de séjour UE/AELE
-délivrées jusqu’au 31 mai 2018 aux travailleurs (salariés et indépendants) de la
+délivrées jusqu’au 31 mai 2019 aux travailleurs (salariés et indépendants) de la
 Bulgarie et de la Roumanie est fixé à 996.91
 
 82
@@ -949,8 +948,8 @@ Introduit par le ch. I de l’O du 25 avr. 2012 (RO 2012 2391). Abrogé par le c
 du 30 avr. 2014, avec effet au 1er juin 2014 (RO 2014 1099).
 Introduit par le ch. I de l’O du 22 mai 2013 (RO 2013 1443). Abrogé par le ch. I de l’O
 du 30 avr. 2014, avec effet au 1er juin 2014 (RO 2014 1099).
-Introduit par le ch. I de l’O du 10 mai 2017, en vigueur depuis le 1er juin 2017
-(RO 2017 3093).
+Introduit par le ch. I de l’O du 10 mai 2017 (RO 2017 3093). Nouvelle teneur selon le
+ch. I de l’O du 16 mai 2018, en vigueur depuis le 1er juin 2018 (RO 2018 1865).
 
 O sur l’introduction de la libre circulation des personnes
 
