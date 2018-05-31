@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "732.16"
 title: "Allgemeine Bedingungen der Elektrizitätswerke des Kantons Zürich (EKZ) für freie Endverbraucher und Produzenten"
 lang: "de"
-version: "2018-01-01"
-source: "https://zh.odat.ch/cc/732.16-099.html"
+version: "2018-06-01"
+source: "https://zh.odat.ch/cc/732.16-101.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23608"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -171,12 +171,13 @@ Mittel- und Niederspannungsinstallationen
 
 ###### Art. 13
 
-Messeinrichtungen
+Messeinrichtungen und Steuerung[^13]
 
-- 13.1 [^13] Gemäss StromVV[^6] Art. 8 Abs. 5 müssen Kunden, die von ihrem Anspruch auf Netzzugang Gebrauch machen, über eine Lastgangmessung mit automatischer Datenübermittlung verfügen. Für die notwendige Fernauslesung stellt der Kunde auf seine Kosten einen dauerhaften, durchwahlfähigen Kommunikationsanschluss zur Verfügung, über den die Fernauslesung möglich ist. Die für die Messung der Energie notwendigen Mess- und Steuerapparate werden von den EKZ geliefert und montiert. Für Produkte mit Leistungspreis installieren die EKZ Lastgangmessungen. Die Anschaffungskosten- und wiederkehrenden Kosten sind im jeweiligen Netznutzungstarif einkalkuliert. Die Messeinrichtungen bleiben im Eigentum der EKZ. Die Montage- und Demontagearbeiten von Messeinrichtungen werden bei Änderungen in bestehenden Anlagen dem Auftraggeber verrechnet. Der Hauseigentümer bzw. Kunde erstellt auf seine Kosten die für den Anschluss der Messeinrichtungen notwendigen Installationen nach Anleitung der EKZ. Überdies stellt er den EKZ den für den Einbau der Messeinrichtungen und der Zählapparate erforderlichen Platz kostenlos zur Verfügung. Allfällige Verschalungen, Nischen, Aussenkästen, Schlüsselrohre usw., die zum Schutze der Apparate notwendig sind, werden vom Kunden auf eigene Kosten erstellt, kontrolliert und auch instand gehalten. Die Messeinrichtungen müssen jederzeit frei zugänglich sein.
+- 13.1 [^14] Gemäss StromVV[^6] Art. 8 Abs. 5 müssen Kunden, die von ihrem Anspruch auf Netzzugang Gebrauch machen, über eine Lastgangmessung mit automatischer Datenübermittlung verfügen. Für die notwendige Fernauslesung stellt der Kunde auf seine Kosten einen dauerhaften, durchwahlfähigen Kommunikationsanschluss zur Verfügung, über den die Fernauslesung möglich ist. Die für die Messung der Energie notwendigen Mess- und Steuerapparate werden von den EKZ geliefert und montiert. Für Produkte mit Leistungspreis installieren die EKZ Lastgangmessungen. Die Anschaffungskosten- und wiederkehrenden Kosten sind im jeweiligen Netznutzungstarif einkalkuliert. Die Messeinrichtungen bleiben im Eigentum der EKZ. Die Montage- und Demontagearbeiten von Messeinrichtungen werden bei Änderungen in bestehenden Anlagen dem Auftraggeber verrechnet. Der Hauseigentümer bzw. Kunde erstellt auf seine Kosten die für den Anschluss der Messeinrichtungen notwendigen Installationen nach Anleitung der EKZ. Überdies stellt er den EKZ den für den Einbau der Messeinrichtungen und der Zählapparate erforderlichen Platz kostenlos zur Verfügung. Allfällige Verschalungen, Nischen, Aussenkästen, Schlüsselrohre usw., die zum Schutze der Apparate notwendig sind, werden vom Kunden auf eigene Kosten erstellt, kontrolliert und auch instand gehalten. Die Messeinrichtungen müssen jederzeit frei zugänglich sein.
 - 13.2 Werden Zähler und andere Messeinrichtungen ohne Verschulden der EKZ beschädigt, so gehen die Kosten für Reparatur, Ersatz und Auswechslung zulasten des Kunden. Zähler und Messeinrichtungen dürfen nur durch Beauftragte der EKZ plombiert, deplombiert, entfernt oder versetzt sowie ein- oder ausgebaut werden. Wer unberechtigterweise Plomben an Messinstrumenten beschädigt oder entfernt oder wer Manipulationen vornimmt, welche die Genauigkeit der Messinstrumente beeinflussen, haftet für den daraus entstandenen Schaden und trägt die Kosten der notwendigen Revisionen und Nacheichungen. Die EKZ behalten sich vor, in solchen Fällen Strafanzeige zu erstatten.
 - 13.3 Der Kunde kann jederzeit auf eigene Kosten eine Prüfung der Messeinrichtungen durch ein amtlich ermächtigtes Prüforgan verlangen. In Streitfällen ist der Befund des Bundesamtes für Metrologie und Akkreditierung massgebend. Werden bei den Prüfungen Fehler an den Messeinrichtungen festgestellt, so tragen die EKZ die Kosten der Prüfungen einschliesslich der Auswechslung der Messeinrichtungen. Messapparate, deren Abweichungen die gesetzlichen Toleranzen nicht überschreiten, gelten als richtig gehend. Dies gilt ebenfalls für Umschaltuhren, Sperrschalter, Rundsteuerempfänger usw. mit Differenzen bis +/– 30 Minuten auf die Uhrzeit.
 - 13.4 Die Kunden sind verpflichtet, festgestellte Unregelmässigkeiten der Mess- und Schaltapparate den EKZ unverzüglich zu melden.
+- 13.5 [^15] Die EKZ sind berechtigt, bei den Kunden die relevanten elektrischen Betriebsmittel gemäss jeweils geltender «Regionaler Werkvorschriften Zürich» und Tarifbestimmungen zu steuern, solange der Kunde dies nicht ausdrücklich untersagt.
 
 ###### Art. 14
 
@@ -184,7 +185,7 @@ Messung des Energieverbrauches
 
 - 14.1 Für die Feststellung des Energieverbrauches sind die Angaben der Zähler und Messeinrichtungen massgebend. Dazu können auch Summen- bzw. Differenzbildungen von Messwerten herangezogen werden. Das Ablesen der Zähler und die Wartung der übrigen Messeinrichtungen erfolgen durch Beauftragte der EKZ.
 - 14.2 Bei festgestelltem Fehlanschluss oder bei Fehlanzeige einer Messeinrichtung wird der Energiebezug des Kunden soweit möglich aufgrund der durchgeführten Prüfung ermittelt. Lässt sich das Mass der Korrektur durch eine Nachprüfung nicht bestimmen, so wird der Bezug unter angemessener Berücksichtigung der Angaben des Kunden von den EKZ festgelegt. Dabei ist vom Verbrauch in vorausgegangenen, vergleichbaren Perioden auszugehen. Die inzwischen eingetretenen Veränderungen der Anschlusswerte und Betriebsverhältnisse sind angemessen zu berücksichtigen.
-- 14.3 Kann die Fehlmessung einer Messapparatur nach Grösse und Dauer einwandfrei ermittelt werden, so müssen die EKZ die Abrechnungen für diese Dauer, jedoch höchstens für die Dauer von fünf Jahren ab dem Zeitpunkt der Feststellung der Fehlmessung, entsprechend anpassen. Kann der Zeitpunkt des Eintretens des Fehlers nicht festgelegt werden, so wird die Abrechnung für die beanstandete Ableseperiode angepasst.[^14]
+- 14.3 Kann die Fehlmessung einer Messapparatur nach Grösse und Dauer einwandfrei ermittelt werden, so müssen die EKZ die Abrechnungen für diese Dauer, jedoch höchstens für die Dauer von fünf Jahren ab dem Zeitpunkt der Feststellung der Fehlmessung, entsprechend anpassen. Kann der Zeitpunkt des Eintretens des Fehlers nicht festgelegt werden, so wird die Abrechnung für die beanstandete Ableseperiode angepasst.[^16]
 - 14.4 Treten in einer Installation Verluste durch Erdschluss, Kurzschluss oder andere Ursachen auf, so hat der Kunde keinen Anspruch auf Reduktion des registrierten Energieverbrauches und Ersatz von defekten Geräten oder Installationen.
 
 # Teil 3: Lieferung elektrischer Energie
@@ -213,12 +214,34 @@ Einstellung der Lieferung elektrischer Energie infolge Kundenverhaltens
 
 # Teil 4: Preise, Tarife und Rechnungsstellung[^4]
 
-###### Art. 17[^14]
+###### Art. 17[^16]
 
 Preise und Tarife[^4]
 
 - 17.1 . . .[^9]
-- 17.2 [^4] Die Netznutzungstarife sowie die Abgaben und Leistungen an Gemeinwesen werden vom Verwaltungsrat der EKZ festgesetzt und können jeweils auf den 1. Januar geändert werden, sofern keine anderslautende Regelung festgelegt wurde. Der Kunde wird unter Berücksichtigung der gesetzlichen Vorgaben im Voraus über anstehende Anpassungen orientiert. Die Publikation der Preise, Tarife sowie Abgaben und Leistungen an das Gemeinwesen erfolgt jeweils bis spätestens am 31. August des Vorjahres auf der EKZ-Homepage ( www.ekz.ch ). Zusätzlich werden die Veränderungen der Tarife und die Ursachen dafür im kantonalen Amtsblatt der Kantone Zürich und Zug bekannt gegeben. Art. 17a22 Erhebung der Abgaben und Leistungen an Gemeinwesen 17a. 1 Die EKZ setzen sich bewusst für die nachhaltige Gestaltung der Zukunft ein und leisten einen angemessenen Beitrag, damit ihre Kunden Energie sparen. Sie unterstützen den effizienten Umgang mit Energie durch gemeinwirtschaftliche Leistungen wie Energieberatungsangebote und Programme zur Förderung energieeffizienter Anwendungen. Von diesen Leistungen können grundsätzlich sämtliche Netzkunden der EKZ profitieren. 17a. 2 Sämtliche Netzkunden der EKZ sind verpflichtet, einen zu ihrem Verbrauch verhältnismässigen Beitrag an die Energieberatung und Förderprogramme zu leisten. 17a. 3 Die Höhe der Abgabe ist bis zu einem Jahresverbrauch von 500 MWh pro Messstelle linear abhängig vom effektiven Verbrauch des Kunden. Bei einem Jahresverbrauch von mehr als 500 MWh pro Messstelle wird die Abgabe in konstanter Höhe erhoben. Die Abgabe wird in der Rechnung separat ausgewiesen. 17a. 4 Sofern eine Gemeinde von den EKZ eine Konzessionsgebühr verlangt, wird zur Deckung dieser Konzessionsgebühr von jedem Endverbraucher, der an das Verteilnetz der EKZ in der betreffenden Gemeinde angeschlossen ist, eine Konzessionsabgabe erhoben. 17a. 5 Die Höhe der Abgaben ist dem jeweils gültigen Tarifblatt «Bundesabgaben und Abgaben und Leistung an Gemeinwesen» zu entnehmen.
+- 17.2 [^4] Die Netznutzungstarife sowie die Abgaben und Leistungen an Gemeinwesen werden vom Verwaltungsrat der EKZ festgesetzt und können jeweils auf den 1. Januar geändert werden, sofern keine anderslautende Regelung festgelegt wurde. Der Kunde wird unter Berücksichtigung der gesetzlichen Vorgaben im Voraus über anstehende Anpassungen orientiert. Die Publikation der Preise, Tarife sowie Abgaben und Leistungen an das Gemeinwesen erfolgt jeweils bis spätestens am 31. August des Vorjahres auf der EKZ-Homepage ( www.ekz.ch ). Zusätzlich werden die Veränderungen der Tarife und die Ursachen dafür im kantonalen Amtsblatt der Kantone Zürich und Zug bekannt gegeben.
+
+###### Art. 17a[^4]
+
+Erhebung der Abgaben und Leistungen an Gemeinwesen
+
+17a.
+
+1 Die EKZ setzen sich bewusst für die nachhaltige Gestaltung der Zukunft ein und leisten einen angemessenen Beitrag, damit ihre Kunden Energie sparen. Sie unterstützen den effizienten Umgang mit Energie durch gemeinwirtschaftliche Leistungen wie Energieberatungsangebote und Programme zur Förderung energieeffizienter Anwendungen. Von diesen Leistungen können grundsätzlich sämtliche Netzkunden der EKZ profitieren.
+
+17a.
+
+2 Sämtliche Netzkunden der EKZ sind verpflichtet, einen zu ihrem Verbrauch verhältnismässigen Beitrag an die Energieberatung und Förderprogramme zu leisten.
+
+17a.
+
+3 Die Höhe der Abgabe ist bis zu einem Jahresverbrauch von 500 MWh pro Messstelle linear abhängig vom effektiven Verbrauch des Kunden. Bei einem Jahresverbrauch von mehr als 500 MWh pro Messstelle wird die Abgabe in konstanter Höhe erhoben. Die Abgabe wird in der Rechnung separat ausgewiesen.
+
+17a.
+
+4 Sofern eine Gemeinde von den EKZ eine Konzessionsgebühr verlangt, wird zur Deckung dieser Konzessionsgebühr von jedem Endverbraucher, der an das Verteilnetz der EKZ in der betreffenden Gemeinde angeschlossen ist, eine Konzessionsabgabe erhoben.
+
+17a.5 Die Höhe der Abgaben ist dem jeweils gültigen Tarifblatt «Bundesabgaben und Abgaben und Leistung an Gemeinwesen» zu entnehmen.
 
 ###### Art. 18
 
@@ -232,18 +255,16 @@ Rechnungsstellung und Zahlung
 - 18.6 Bei Beanstandungen der Energiemessung darf der Kunde die Zahlung der Rechnungsbeträge und die Leistung von Akontozahlungen nicht verweigern.
 - 18.7 Bei vorsätzlicher Umgehung der Preisbestimmungen durch den Kunden oder seine Beauftragten sowie bei widerrechtlichem Energiebezug hat der Kunde die zu wenig verrechneten Beträge in vollem Umfang samt Zinsen und einer Entschädigung für die verursachten Umtriebe zu bezahlen.
 - 18.8 [^8] Die Rechnungsstellung der Energielieferung und der Netznutzung erfolgt aufgrund der vorliegenden Verträge und Bestimmungen in den entsprechenden Produktblättern.
-- 18.9 [^15] Der Kunde kann mit seinem Energielieferanten die Integration der Netznutzungsentgelte in die Energierechnung vereinbaren. Gegen Vorweisung einer Vollmacht erfolgt in diesem Fall die Rechnungsstellung der EKZ an den Energielieferanten, wobei der Kunde gegenüber den EKZ weiterhin Schuldner der Netznutzungsentgelte bleibt.
+- 18.9 [^17] Der Kunde kann mit seinem Energielieferanten die Integration der Netznutzungsentgelte in die Energierechnung vereinbaren. Gegen Vorweisung einer Vollmacht erfolgt in diesem Fall die Rechnungsstellung der EKZ an den Energielieferanten, wobei der Kunde gegenüber den EKZ weiterhin Schuldner der Netznutzungsentgelte bleibt.
 
 # Teil 5: Besondere Bestimmungen für Produzenten[^1]
 
-###### Art. 19[^1]
+Art. 1918 Allgemein
 
-Allgemein
-
-- 19.1 [^4] Diese Bestimmungen regeln die Einspeisung von elektrischer Energie in das Netz der EKZ aus Energieerzeugungsanlagen (EEA) von unabhängigen Produzenten sowie deren Vergütung und Verrechnung. Die EKZ übernehmen die durch unabhängige Produzenten erzeugte erneuerbare und nicht erneuerbare Energie nach Tarifen und/oder speziellen Vereinbarungen. Für erneuerbare Energie gelten die Vorgaben aus dem Energiegesetz[^16] und der Energieverordnung[^17]. Grundsätzlich gelten für den Anschluss und den Betrieb von Rücklieferanlagen die anerkannten Regeln der Technik und die Regionalen Werkvorschriften Zürich (siehe www.ekz.ch).
+- 19.1 [^4] Diese Bestimmungen regeln die Einspeisung von elektrischer Energie in das Netz der EKZ aus Energieerzeugungsanlagen (EEA) von unabhängigen Produzenten sowie deren Vergütung und Verrechnung. Die EKZ übernehmen die durch unabhängige Produzenten erzeugte erneuerbare und nicht erneuerbare Energie nach Tarifen und/oder speziellen Vereinbarungen. Für erneuerbare Energie gelten die Vorgaben aus dem Energiegesetz[^18] und der Energieverordnung[^19]. Grundsätzlich gelten für den Anschluss und den Betrieb von Rücklieferanlagen die anerkannten Regeln der Technik und die Regionalen Werkvorschriften Zürich (siehe www.ekz.ch).
 - 19.2 Die nachstehenden Bestimmungen bilden zusammen mit den auf die Gesetzgebung gestützten Verordnungen und den jeweils gültigen Tarifen der Elektrizitätswerke des Kantons Zürich EKZ ( LS 732.151 ) die Grundlage des Rechtsverhältnisses zwischen den EKZ und dem Produzenten. Als Produzent gilt der Anlageneigentümer der EEA.
 
-###### Art. 20[^18]
+###### Art. 20[^20]
 
 Anschluss und Betrieb von EEA
 
@@ -251,27 +272,27 @@ Anschluss und Betrieb von EEA
 - a. Die Bedingungen genannt im Art. 7.9.
 - b. Die technischen Bedingungen für den Parallelbetrieb von Energieerzeugungsanlagen (EEA) mit dem Stromversorgungsnetz der EKZ.
 
-###### Art. 21[^18]
+###### Art. 21[^20]
 
 Messwesen und Datenaustausch
 
 - 21.1 Anlagen mit einer Anschlussleistung über 30 kVA müssen gemäss Stromversorgungsverordnung [StromVV], SR 734.71 , mit einer Lastgangmessung mit automatischer Datenübermittlung ausgestattet werden (StromVV[^6] Art. 8 Abs. 5). Die Kosten hierfür werden dem Produzenten mit dem entsprechenden Tarif in Rechnung gestellt.
 - 21.2 Anlagen mit einer Anschlussleistung über 30 kVA sowie alle Anlagen mit einer Anmeldung für die kostendeckende Einspeisevergütung (KEV) sind gemäss Energieverordnung [EnV] ( SR 730.01 ) im Schweizer Herkunftsnachweissystem der Swissgrid zu erfassen. Der Produzent hat hierfür die Vorschriften zur Messung der Produktionsdaten gemäss Herkunftsnachweis-Verordnung [HKNV] ( SR 730.010.1 ) einzuhalten und die Anlage durch einen Auditor beglaubigen zu lassen. Allfällige Kosten sind durch den Produzenten zu tragen.
 
-###### Art. 22[^18]
+###### Art. 22[^20]
 
 Einspeisung und Abgabestelle
 
 - 22.1 Die Energie muss in Form von Drehstrom mit einer mittleren Frequenz von 50 Hz und mit einer Netzspannung von 230/400 Volt ± 10% bei Einspeisung in das Niederspannungsnetz bzw. mit einer Netzspannung von 16 500 ± 1000 Volt bei Einspeisung in das Mittelspannungsnetz geliefert werden. Im Weiteren gelten die Bestimmungen der Euronorm EN 50160.
-- 22.2 Als Abgabestelle gelten bei unterirdischen Zuleitungen die Eingangsklemmen des Anschlussüberstromunterbrechers. Die Abgabestelle ist nicht identisch mit der Eigentumsgrenze im Sinne der Haftpflichtbestimmungen des Elektrizitätsgesetzes vom 24. Juni 1902[^19].
+- 22.2 Als Abgabestelle gelten bei unterirdischen Zuleitungen die Eingangsklemmen des Anschlussüberstromunterbrechers. Die Abgabestelle ist nicht identisch mit der Eigentumsgrenze im Sinne der Haftpflichtbestimmungen des Elektrizitätsgesetzes vom 24. Juni 1902[^21].
 
-###### Art. 23[^18]
+###### Art. 23[^20]
 
 Netznutzung für den Eigenbedarf
 
 - 23.1 Die Energieabgabe für den Eigenbedarf an die EEA aus dem Netz der EKZ ist nicht netznutzungsentgeltpflichtig unter der Voraussetzung, dass es sich um ein Kraftwerk gemäss der Branchenempfehlung Netznutzungsmodell für das Schweizerische Verteilnetz [NNMV] handelt.
 
-###### Art. 24[^18]
+###### Art. 24[^20]
 
 Vergütung
 
@@ -291,13 +312,18 @@ Diese Bestimmung gilt nur für Produzenten, die von ihrem Recht Gebrauch machen,
 - 3. Bei Eigenverbrauchsregelung mit mehreren Verbrauchsstätten wird unabhängig von der Grösse der EEA ein zusätzlicher Produktionszähler installiert.
 - 4. Gemäss den Bestimmungen des EKZ-Tarifs «Eigenverbrauchsregelung» erhält der Produzent bei Anwendung der Eigenverbrauchsregelung mit mehreren Verbrauchsstätten eine Gutschrift für den gesamten Eigenverbrauch sowie die Vergütung der Überschusseinspeisung bei Abnahme durch die EKZ. Allfällige Aufteilungen der Gutschriften zwischen dem Produzenten und Dritten (z.B. Endverbraucher), die am Eigenverbrauch der betreffenden Anlage teilhaben, sind im Innenverhältnis zu regeln. Die allenfalls zu diesem Zweck benötigten Verbrauchsdaten sind durch den Produzenten direkt von den Endverbrauchern einzufordern.
 
-###### Art. 26[^18]
+###### Art. 26[^20]
 
 Preise und Abrechnung
 
 - 26.1 [^4] Bei Einspeisung in das Niederspannungsnetz erfolgt die Abrechnung monatlich oder quartalweise. Bei EEA mit Leistung bis 600 Watt kann ein hiervon abweichender Abrechnungsrhythmus angewendet werden. Einspeisungen in das Mittelspannungsnetz werden monatlich abgerechnet.
 - 26.2 Die Rechnungsstellung und Vergütung von elektrischer Energie erfolgt in regelmässigen, von den EKZ festgelegten Zeitabständen. Sofern nicht anders vereinbart, werden die Rechnungen bzw. Vergütungsanzeigen (Zeitraum, Liefermenge in kWh und Vergütungsbetrag) mittels E-Mail zugestellt.
-- 26.3 Die Vergütung wird mittels Bank-/Postüberweisung ausbezahlt. Ändert sich die Bank-/Postverbindung, ist der Produzent verpflichtet, diese Änderung den EKZ schriftlich mittzuteilen. Bei fehlender Mitteilung sind die EKZ berechtigt, die Zahlungen ohne vorgängige Meldung an den Produzenten zurückzubehalten. Art. 2717 Haftung von Produzenten und EKZ
+- 26.3 Die Vergütung wird mittels Bank-/Postüberweisung ausbezahlt. Ändert sich die Bank-/Postverbindung, ist der Produzent verpflichtet, diese Änderung den EKZ schriftlich mittzuteilen. Bei fehlender Mitteilung sind die EKZ berechtigt, die Zahlungen ohne vorgängige Meldung an den Produzenten zurückzubehalten.
+
+###### Art. 27[^20]
+
+Haftung von Produzenten und EKZ
+
 - 27.1 [^4] Der Produzent haftet gegenüber den EKZ für die durch ihn verursachten Schäden. Im Übrigen gilt Art. 5.
 
 # Teil 6: Schlussbestimmungen[^1]
@@ -318,14 +344,16 @@ Art. 2818 Inkrafttreten
 [^10]: Eingefügt durch B vom 4. Juli 2016 (OS 71, 450; ABl 2016-09-09). In Kraft seit 1. Januar 2017.
 [^11]: Aufgehoben durch B vom 28. September 2015 (OS 70, 436; ABl 2015-10-16). In Kraft seit 1. Januar 2016.
 [^12]: Fassung gemäss B vom 1. September 2010 (OS 65, 976; ABl 2010, 2744). Berichtigung: OS 66, 59; ABl 2011, 65. In Kraft seit 1. Januar 2011.
-[^13]: Fassung gemäss B vom 23. Juni 2014 (OS 69, 594; ABl 2014-10-31). In Kraft seit 1. Januar 2015.
-[^14]: Fassung gemäss B vom 28. September 2009 (OS 64, 691). In Kraft seit 1. Januar 2010.
-[^15]: Eingefügt durch B vom 10. Juni 2013 (OS 68, 411; ABl 2013-10-25). In Kraft seit 1. Januar 2014.
-[^16]: SR 730.0.
-[^17]: SR 730.01.
-[^18]: Eingefügt durch B vom 28. September 2015 (OS 70, 436; ABl 2015-10-16). In Kraft seit 1. Januar 2016.
-[^19]: SR 734.0.
-[^20]: LS 732.152.
-[^21]: SR 235.1.
-[^22]: Fassung gemäss B vom 18. Juni 2012 (OS 68, 202; ABl 2013-04-12). In Kraft seit 1. Mai 2013.
-[^23]: Eingefügt durch B vom 23. Juni 2014 (OS 69, 594; ABl 2014-10-31). In Kraft seit 1. Januar 2015.
+[^13]: Fassung gemäss B vom 19. März 2018 (OS 73, 190; ABl 2018-05-04). In Kraft seit 1. Juni 2018.
+[^14]: Fassung gemäss B vom 23. Juni 2014 (OS 69, 594; ABl 2014-10-31). In Kraft seit 1. Januar 2015.
+[^15]: Eingefügt durch B vom 19. März 2018 (OS 73, 190; ABl 2018-05-04). In Kraft seit 1. Juni 2018.
+[^16]: Fassung gemäss B vom 28. September 2009 (OS 64, 691). In Kraft seit 1. Januar 2010.
+[^17]: Eingefügt durch B vom 10. Juni 2013 (OS 68, 411; ABl 2013-10-25). In Kraft seit 1. Januar 2014.
+[^18]: SR 730.0.
+[^19]: SR 730.01.
+[^20]: Eingefügt durch B vom 28. September 2015 (OS 70, 436; ABl 2015-10-16). In Kraft seit 1. Januar 2016.
+[^21]: SR 734.0.
+[^22]: LS 732.152.
+[^23]: SR 235.1.
+[^24]: Fassung gemäss B vom 18. Juni 2012 (OS 68, 202; ABl 2013-04-12). In Kraft seit 1. Mai 2013.
+[^25]: Eingefügt durch B vom 23. Juni 2014 (OS 69, 594; ABl 2014-10-31). In Kraft seit 1. Januar 2015.
