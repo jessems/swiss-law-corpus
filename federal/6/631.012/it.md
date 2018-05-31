@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/252"
 title: "Ordinanza del DFF del 4 aprile 2007 sulle agevolazioni doganali per le merci in base allo scopo d'impiego (Ordinanza sulle agevolazioni doganali, OADo)"
 short: "OADo"
 lang: "it"
-version: "2018-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20180501/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20180501-it-pdf-a.pdf"
+version: "2018-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20180601/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20180601-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ in base allo scopo d’impiego
 631.012
 
 (Ordinanza sulle agevolazioni doganali, OADo)
-del 4 aprile 2007 (Stato 1° maggio 2018)
+del 4 aprile 2007 (Stato 1° giugno 2018)
 
 Il Dipartimento federale delle finanze (DFF),
 visto l’articolo 14 capoversi 1 lettera b, 2 e 5 della legge del 18 marzo 20051 sulle
@@ -781,8 +781,8 @@ dai n. I delle O del DFF del 12 ago. 2016 (RU 2016 2947), del 28 ott. 2016 (RU 2
 4031), del 28 ott. 2016 (RU 2016 4033), della DGD dell’11 nov. 2016 (RU 2016 4035),
 del 21 giu. 2017 (RU 2017 3573), del DFF dell’11 ago. 2017 (RU 2017 4889), delle O del
 DFF del 1° nov. 2017 (RU 2017 6665), della DGD del 21 dic. 2017 (RU 2017 7659), del
-26 gen. 2018 (RU 2018 273), del 24 mar. 2018 (RU 2018 1229) e del 18 apr. 2018, in
-vigore dal 1° mag. 2018 (RU 2018 1673).
+26 gen. 2018 (RU 2018 273), del 24 mar. 2018 (RU 2018 1229), del 18 apr. 2018 (RU
+2018 1673) e del 23 mag. 2018, in vigore dal 1° giu. 2018 (RU 2018 2161).
 
 11
 
@@ -1489,10 +1489,14 @@ per la fabbricazione
 di derrate alimentari,
 con residui per il
 foraggiamento
+Altri cereali lavorati, di orzo
+per l’alimentazione
+umana, senza residui
+per il foraggiamento
 
 40.—
 
-Altri cereali lavorati, di orzo
+Altri cereali lavorati di altri cereali
 
 10.—
 
@@ -1538,13 +1542,7 @@ Altri cereali lavorati, di orzo
 10 12
 10 93
 
-Altri cereali lavorati di altri cereali
-
 Impiego
-
-per l’alimentazione
-umana, senza residui
-per il foraggiamento
 
 per l’alimentazione
 umana, senza residui
@@ -1587,9 +1585,10 @@ peso lordo
 —.35
 
 10.—
-10.20
+10.80
 
 10.—
+
 28.80
 26.13
 10.—
@@ -1991,9 +1990,8 @@ per usi tecnici
 133.15
 
 per la fabbricazione
-Olio di oliva e sue frazioni, anche affinati, ma non modificati chimi- industriale di prodotti
+industriale di prodotti
 della voce di tariffa
-camente
 2103.9000
 Altri oli e loro frazioni, ottenuti esclusi-per usi tecnici
 vamente dalle olive, anche raffinati,
@@ -2019,7 +2017,12 @@ voci di tariffa 2106.9050,
 
 1.—
 
-Olio di oliva e sue frazioni, anche raffinati, ma non modificati chimicamente
+Olio di oliva e sue frazioni,
+anche raffinati, ma non modificati
+chimicamente
+Olio di oliva e sue frazioni,
+anche affinati, ma non modificati
+chimicamente
 
 1.—
 
@@ -2038,54 +2041,58 @@ Voce di tariffa
 
 Designazione della merce
 
+Impiego
+
 1511.
 
-Olio di palma e sue frazioni, anper usi tecnici
-che raffinati, ma non modificati chimicamente
+Olio di palma e sue frazioni,
+anche raffinati, ma non modificati
+chimicamente
+
+per usi tecnici
 
 1.—
 
-Olio di palma e sue frazioni, anper la fabbricazione
-che raffinati, ma non modificati chimi- industriale di prodotti
-camente
+Olio di palma e sue frazioni,
+anche raffinati, ma non modificati
+chimicamente
+
+per la fabbricazione
+industriale di prodotti
 della voce di tariffa
 2103.9000
 
 1.—
 
+1511.
+
+1511.
+
+1511.
+
+1511.
+
+1511.
+
+10 90
+90 18
+90 19
+90 98
+90 99
+10 90
+90 18
+90 19
+90 98
+90 99
+90 18
+
+90 18
+90 19
+90 18
+
+90 18
+
 Frazioni dell’olio di palma
-
-—.10
-
-1511.
-
-1511.
-
-1511.
-
-1511.
-
-1511.
-
-10 90
-90 18
-90 19
-90 98
-90 99
-10 90
-90 18
-90 19
-90 98
-90 99
-90 18
-
-90 18
-90 19
-90 18
-
-90 18
-
-Impiego
 
 per raffinazione successiva e poi fabbricazione di
 prodotti della voce di
@@ -2100,30 +2107,36 @@ industriale di prodotti
 della voce di tariffa
 2104.1000
 Frazioni dell’olio di palma, anche
-per raffinazione successiraffinate, non modificate chimicamen- va e poi fabbricazione di
-te, aventi un punto di fusione più
+per raffinazione successiraffinate, non modificate
+va e poi fabbricazione di
+chimicamente, aventi un punto di
 grassi ed oli commestibili
-elevato di quello dell’olio di palma
-(La raffinazione successiva comprende una o più
+fusione più elevato di quello dell’olio (La raffinazione successidi palma
+va comprende una o più
 delle seguenti fasi della
 raffinazione: desacidificazione, decolorazione,
 deodorizzazione)
-Frazioni dell’olio di palma, non modi- per la fabbricazione
-ficate chimicamente, aventi un punto di grassi o di oli commedi fusione più elevato di quello
-stibili
+Frazioni dell’olio di palma, non
+per la fabbricazione
+modificate chimicamente, aventi un
+di grassi o di oli commepunto di fusione più elevato di quello stibili
 dell’olio di palma, raffinati
 Osservazione:
 L’agevolazione doganale è accordata
-solo se le frazioni subiscono un procedimento di fabbricazione per effetto
-della loro miscelazione con altre
+solo se le frazioni subiscono un
+procedimento di fabbricazione per
+effetto della loro miscelazione con altre
 materie prime e sostanze. Un semplice
-travaso – dopo la rifusione – in recipienti più piccoli o in determinate
+travaso – dopo la rifusione – in
+recipienti più piccoli o in determinate
 forme per la vendita al minuto non
 basta.
 
 Dazio di favore
 Fr. / 100 kg
 peso lordo
+
+—.10
 
 10.––
 
@@ -2143,16 +2156,19 @@ Designazione della merce
 
 1511.
 
-Frazioni dell’olio di palma, non modi- per la fabbricazione
-ficate chimicamente, aventi un punto di grassi o di oli commedi fusione più elevato di quello
-stibili
+Frazioni dell’olio di palma, non
+per la fabbricazione
+modificate chimicamente, aventi un
+di grassi o di oli commepunto di fusione più elevato di quello stibili
 dell’olio di palma, raffinati
 Osservazione:
 L’agevolazione doganale è accordata
-solo se le frazioni subiscono un procedimento di fabbricazione per effetto
-della loro miscelazione con altre
+solo se le frazioni subiscono un
+procedimento di fabbricazione per
+effetto della loro miscelazione con altre
 materie prime e sostanze. Un semplice
-travaso – dopo la rifusione – in recipienti più piccoli o in determinate
+travaso – dopo la rifusione – in
+recipienti più piccoli o in determinate
 forme per la vendita al minuto non
 basta.
 Olio di palma, altro che greggio
@@ -2297,20 +2313,26 @@ grassi ed oli commestibili
 delle seguenti fasi della
 raffinazione: desacidificazione, decolorazione,
 deodorizzazione)
-Oli di cocco (olio di copra), di palmi- per usi tecnici
-sti o di babassù e loro frazioni, anche raffinati, ma non modificati chimicamente
-
-Oli di cocco (olio di copra), di palmi- per la fabbricazione
-industriale di prodotti
-sti o di babassù e loro frazioni, anche raffinati, ma non modificati chimi- della voce di tariffa
-2103.9000
-camente
-
-Oli di cocco (olio di copra), di palmisti o di babassù e loro frazioni, anche
-raffinati, ma non modificati
+per usi tecnici
+Oli di cocco (olio di copra), di
+palmisti o di babassù e loro frazioni,
+anche raffinati, ma non modificati
 chimicamente
 
-Olio di palmisti, greggio
+Oli di cocco (olio di copra), di
+palmisti o di babassù e loro frazioni,
+anche raffinati, ma non modificati
+chimicamente
+
+per la fabbricazione
+industriale di prodotti
+della voce di tariffa
+2103.9000
+
+Oli di cocco (olio di copra), di
+palmisti o di babassù e loro frazioni,
+anche raffinati, ma non modificati
+chimicamente
 
 per raffinazione successiva e poi fabbricazione di
 grassi ed oli commestibili
@@ -2322,6 +2344,8 @@ per la fabbricazione
 di paste da spalmare delle
 voci di tariffa 2106.9050
 o 2106.9074
+
+Olio di palmisti, greggio
 
 Dazio di favore
 Fr. / 100 kg
@@ -2546,8 +2570,9 @@ basta.
 
 Grassi e oli animali o vegetali e loro
 frazioni, parzialmente o totalmente
-idrogenati, interesterificati, riesterificati o elaidinizzati, anche raffinati, ma
-non altrimenti preparati
+idrogenati, interesterificati, riesterificati
+o elaidinizzati, anche raffinati, ma non
+altrimenti preparati
 
 Dazio di favore
 Fr. / 100 kg
@@ -2697,8 +2722,7 @@ per la raffinazione
 
 esente
 
-Glucosio, allo stato solido,
-chimicamente puro o no
+Glucosio, allo stato solido, chimicamente puro o no
 
 per usi tecnici
 
@@ -2759,11 +2783,10 @@ Osservazione:
 simili
 Aliquota di dazio per le merci provenienti dall’Unione europea (UE) e
 dall’Associazione europea di libero
-scambio (AELS) (Ordinanza del 18
-giugno 200816 sul libero scambio 1) e
-di altri partner di libero scambio
-(Ordinanza del 27 giugno 199517 sul
-libero scambio 2): fr. 4.80.
+scambio (AELS) (O del 18 giu. 200816
+sul libero scambio 1) e di altri partner
+di libero scambio (O del 27 giu. 199517
+sul libero scambio 2): fr. 4.80.
 
 —.10
 
