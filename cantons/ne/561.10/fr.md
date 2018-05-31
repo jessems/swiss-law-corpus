@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "561.10"
 title: "Règlement d'exécution de la loi sur la police"
 lang: "fr"
-version: "2017-10-18"
-source: "https://www.lexfind.ch/tolv/62425/fr"
+version: "2018-06-01"
+source: "https://www.lexfind.ch/tolv/62430/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11797"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ Règlement d'exécution
 de la loi sur la police (RELPol)
 
 Etat au
-18 octobre 2017
+1er juin 2018
 
 Le Conseil d’Etat de la République et Canton de Neuchâtel,
 vu la loi sur la police (LPol), du 4 novembre 20141);
@@ -40,11 +40,11 @@ publique
 Article premier 1Le Conseil de pilotage de la sécurité publique (ci-après:
 Conseil de pilotage) est présidé par le chef du département en charge de la
 sécurité.
-2
-
 Le Conseil de pilotage peut solliciter l’intervention de partenaires, privés ou
 publics, dont les compétences peuvent être utiles aux réflexions concernant la
 sécurité publique.
+2
+
 Réunion
 
 Art. 2
@@ -53,10 +53,10 @@ Art. 2
 
 Le Conseil de pilotage se réunit au moins trois fois par an.
 
-2
-
 Il peut en outre se réunir à la demande de l’un de ses membres avec l’accord
 de son président ou des deux tiers de ses membres.
+2
+
 3
 
 En début d'année, il fait part de son calendrier aux conseils régionaux de
@@ -75,11 +75,8 @@ suivantes:
 a) préavise le découpage régional des Conseils régionaux de sécurité
 publique;
 
-o
-
-FO 2015 N 25
-1)
-RSN 561.1
+FO 2015 No 25
+1) RSN 561.1
 
 1
 
@@ -104,11 +101,11 @@ responsables de la sécurité publique des communes concernées.
 
 Le Conseil régional désigne un président.
 
-3
-
 Il peut solliciter l’intervention de partenaires, privés ou publics, dont les
 compétences peuvent être utiles aux réflexions concernant la sécurité
 publique.
+3
+
 Réunion
 
 Art. 6
@@ -117,10 +114,9 @@ Art. 6
 
 Chaque Conseil régional se réunit au moins une fois par année.
 
-2
-
 Il peut se réunir à la demande de l’un de ses membres avec l’accord de son
 président.
+2
 
 CHAPITRE 2
 Responsabilités communales
@@ -442,11 +438,8 @@ inspecteurs II, inspecteurs.
 
 6
 
-o
-
-Teneur selon A du 18 octobre 2017 (FO 2017 N 42) avec effet immédiat
-o
-Teneur selon A du 18 octobre 2017 (FO 2017 N 42) avec effet immédiat
+Teneur selon A du 18 octobre 2017 (FO 2017 No 42) avec effet immédiat
+Teneur selon A du 18 octobre 2017 (FO 2017 No 42) avec effet immédiat
 
 561.10
 3
@@ -533,9 +526,7 @@ de manière autonome par le poste de proximité stationné à Fleurier.
 
 4)
 
-o
-
-Teneur selon A du 18 octobre 2017 (FO 2017 N 42) avec effet immédiat et A du 13
+Teneur selon A du 18 octobre 2017 (FO 2017 N o 42) avec effet immédiat et A du 13
 décembre 2017 (FO 2017 N° 50) avec effet rétroactif au 18 octobre 2017
 
 7
@@ -814,15 +805,18 @@ jusqu'à la fin de la formation.
 Départ anticipé
 1. Pénalité
 
-Art. 53 En cas de refus de l'engagement proposé par la police neuchâteloise
-ou de démission pour un motif étranger à un cas de force majeure avant
-l'expiration d'un délai de trois ans, le gendarme est tenu de rembourser à l'Etat
+Art. 539) En cas de refus de l'engagement proposé par la police
+neuchâteloise ou de démission pour un motif étranger à un cas de force
+majeure avant l'expiration d’un délai de trois ans, le gendarme est tenu de
+9)
+
+Teneur selon A du 28 mai 2018 (FO 2018 N° 22) avec effet au 1 er juin 2018
 
 11
 
 561.10
-un montant de 1.000 francs par mois de service manquant avant cette
-échéance.
+rembourser à l’Etat un montant de 1.400 francs par mois de service manquant
+avant cette échéance.
 2. Forfait
 
 Art. 54 En cas de circonstances particulières, le montant à rembourser à la
@@ -875,7 +869,7 @@ Promotions
 Grades sans
 commandement
 
-Art. 599) 1A la condition que le travail et la conduite du collaborateur aient
+Art. 5910) 1A la condition que le travail et la conduite du collaborateur aient
 donné entière satisfaction, le chef de département peut le nommer à un grade
 supérieur tous les cinq, dix et quinze ans afin de reconnaître l'expérience
 cumulée dans la fonction, y compris dans un autre corps de police. Les grades
@@ -883,13 +877,11 @@ sans commandement sont les suivants:
 a) pour les gendarmes: appointé, caporal et sergent;
 b) pour les inspecteurs: inspecteur II, inspecteur I et inspecteur principal
 adjoint;
-9)
+10)
 
 12
 
-o
-
-Teneur selon A du 18 octobre 2017 (FO 2017 N 42) avec effet immédiat et A du 13
+Teneur selon A du 18 octobre 2017 (FO 2017 N o 42) avec effet immédiat et A du 13
 décembre 2017 (FO 2017 N° 50) avec effet rétroactif au 18 octobre 2017
 
 561.10
@@ -1003,7 +995,7 @@ permanence.
 
 Lorsqu'ils sont astreints à un service de piquet, ils sont soumis à l'arrêté
 réglant les modalités de validation et de rémunération du service de piquet
-dans l'administration cantonale10).
+dans l'administration cantonale11).
 Service de piquet
 et de permanence
 
@@ -1016,7 +1008,7 @@ Le commandant de la police neuchâteloise édicte les modalités de calcul et
 est compétent pour statuer sur les éventuelles dérogations.
 Domicile
 
-Art. 6911) 1Le commandant de la police neuchâteloise est tenu de prendre
+Art. 6912) 1Le commandant de la police neuchâteloise est tenu de prendre
 domicile sur le territoire cantonal.
 2
 
@@ -1042,19 +1034,18 @@ au sein des différentes entités afin d'assurer la bonne marche du service.
 Avant de statuer sur les mutations, le commandant de la police neuchâteloise
 tient compte, dans la mesure du possible, de leur situation personnelle et
 familiale.
-10)
 11)
+12)
 
 14
 
 RSN 152.511.102
-o
-Teneur selon A du 18 octobre 2017 (FO 2017 N 42) avec effet immédiat
+Teneur selon A du 18 octobre 2017 (FO 2017 No 42) avec effet immédiat
 
 561.10
 Dons
 
-Art. 71 1Conformément à l'article 24 LSt12), les dons et autres avantages de
+Art. 71 1Conformément à l'article 24 LSt13), les dons et autres avantages de
 nature à compromettre l'indépendance des membres de la police
 neuchâteloise sont interdits.
 2
@@ -1085,7 +1076,7 @@ services de la police neuchâteloise sont les suivants:
 a) pour l'utilisation d'une automobile ou motocyclette privée pour les besoins
 du service, l'indemnité est celle prévue pour les titulaires de la fonction
 publique au sens du règlement concernant les indemnités versées aux
-titulaires des fonctions publiques, du 20 décembre 200213);
+titulaires des fonctions publiques, du 20 décembre 200214);
 b) pour les agents de police en charge de chiens de police utilisés pour les
 besoins du service, l'indemnité prévue est de 5 francs par jour pour autant
 que l'animal ait moins de quatre ans, ou s'il est plus âgé, pour autant qu'il
@@ -1110,8 +1101,8 @@ que si les objets ou locaux utilisés pour le service, le cas échéant le traje
 exécuté, l'ont été sur ordre ou avec le consentement du commandant de la
 police neuchâteloise.
 
-12)
 13)
+14)
 
 RSN 152.510
 RSN 152.511.2
@@ -1129,7 +1120,6 @@ leur retour.
 
 Le commandant peut décider en cas de besoin le remboursement de frais
 extraordinaires autres que ceux prévus par le présent article.
-
 Dédommagements Art. 74
 forfaitaires de frais
 
@@ -1189,18 +1179,18 @@ a) indemnité horaire de 8 francs par heure de travail accomplie entre 20h00 et
 07h00;
 b) indemnité horaire de 8 francs par heure de travail accomplie entre 07h00 et
 20h00 lors de dimanches ou de jours fériés;
+c) indemnité horaire de 5 francs par heure d'intervention effective durant un
+service de piquet, sauf dans les cas où l'indemnité horaire prévue aux
+lettres a et b du présent article doit être versée.
 
 16
 
 561.10
-c) indemnité horaire de 5 francs par heure d'intervention effective durant un
-service de piquet, sauf dans les cas où l'indemnité horaire prévue aux
-lettres a et b du présent article doit être versée.
 Compensation
 horaire
 1. veilles
 
-Art. 80a14) Les collaborateurs de la police neuchâteloise effectuant un horaire
+Art. 80a15) Les collaborateurs de la police neuchâteloise effectuant un horaire
 de nuit avec veille (V3) bénéficient d'une compensation horaire de 30 minutes
 par heure de veille.
 
@@ -1208,7 +1198,7 @@ Compensation
 horaire
 2. horaires de nuit
 
-Art. 80b15) Les collaborateurs de la police neuchâteloise effectuant plus de 32
+Art. 80b16) Les collaborateurs de la police neuchâteloise effectuant plus de 32
 heures dans la tranche horaire 20h – 7h dans le même mois civil, bénéficient
 d'une compensation horaire de 15 minutes par heure entière effectuée, dès la
 33ème heure.
@@ -1263,28 +1253,25 @@ changement d'affectation.
 
 L'alinéa 2 de l'article 81 du présent règlement est au surplus applicable.
 
-14)
+Assistance
+juridique
+
+Art. 83 Lorsqu'un membre de la police neuchâteloise est impliqué dans une
+procédure pénale, civile ou administrative, en raison d'un acte survenu dans
 15)
+16)
 
-er
-
-Introduit par A du 23 novembre 2016 (FO 2016 N° 49) avec effet au 1 décembre 2016
-er
-Introduit par A du 23 novembre 2016 (FO 2016 N° 49) avec effet au 1 décembre 2016
+Introduit par A du 23 novembre 2016 (FO 2016 N° 49) avec effet au 1 er décembre 2016
+Introduit par A du 23 novembre 2016 (FO 2016 N° 49) avec effet au 1 er décembre 2016
 
 17
 
 561.10
-Assistance
-juridique
-
-Réparation
-
-Art. 83 Lorsqu'un membre de la police neuchâteloise est impliqué dans une
-procédure pénale, civile ou administrative, en raison d'un acte survenu dans
 l'exercice de ses fonctions, le commandant décide de la prise en charge
 financière de l'assistance juridique selon les directives internes de la police
 neuchâteloise.
+Réparation
+
 Art. 84 1Lorsqu'un agent de police judiciaire subit, dans l'exercice de ses
 fonctions, un dommage du fait de la destruction ou de l'endommagement d'une
 chose lui appartenant, l'Etat lui accorde une réparation appropriée, s'il n'y a
@@ -1316,9 +1303,9 @@ Dispositions
 abrogées
 
 Art. 86 Sont abrogés les textes suivants:
-a) le règlement d'exécution de la police neuchâteloise, du 13 mai 200916);
+a) le règlement d'exécution de la police neuchâteloise, du 13 mai 200917);
 b) l'arrêté relatif à la facturation des contrats de prestations de la police
-neuchâteloise, du 25 juin 201217).
+neuchâteloise, du 25 juin 201218).
 
 Entrée en vigueur
 
@@ -1329,8 +1316,8 @@ Publication
 Art. 88 Le présent règlement est publié dans la Feuille officielle et inséré au
 Recueil de la législation neuchâteloise.
 
-16)
 17)
+18)
 
 18
 
