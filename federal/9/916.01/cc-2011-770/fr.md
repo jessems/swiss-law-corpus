@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/770"
 title: "Ordonnance du 26 octobre 2011 sur l'importation de produits agricoles (Ordonnance sur les importations agricoles, OIAgr)"
 short: "OIAgr"
 lang: "fr"
-version: "2018-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20180501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-770-20180501-fr-pdf-a.pdf"
+version: "2018-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20180601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-770-20180601-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’importation de produits agricoles
 916.01
 
 (Ordonnance sur les importations agricoles, OIAgr)
-du 26 octobre 2011 (Etat le 1er mai 2018)
+du 26 octobre 2011 (Etat le 1er juin 2018)
 
 Le Conseil fédéral suisse,
 vu les art. 20, al. 1 à 3, 21, al. 2 et 4, 24, al. 1, 177 et 185, al. 3, de la loi
@@ -946,17 +946,13 @@ Prestation en faveur de la production indigène
 
 a.
 
-concernant le contingent tarifaire partiel no 14.1 (pommes de terre de
-semence): la quantité de pommes de terre de semence du pays achetées
-directement aux producteurs par les établissements multiplicateurs durant la
-période de référence;
+concernant le contingent tarifaire partiel no 14.1 (pommes de terre de semence): la quantité de pommes de terre de semence du pays achetées directement aux producteurs par les établissements multiplicateurs durant la période de référence;
 
 b.
 
 concernant le contingent tarifaire partiel no 14.2 (pommes de terre destinées
 à la transformation): la quantité de pommes de terre prises en charge auprès
-des producteurs indigènes par les entreprises de transformation durant la
-période de référence;
+des producteurs indigènes par les entreprises de transformation durant la période de référence;
 
 c.
 
@@ -3025,8 +3021,7 @@ douane applicables.
 
 [8-1]
 
-L’attribution du contingent tarifaire no 13 n’est pas réglementée; toute
-importation est admise au TC (art. 26 OIAgr; art. 12 OIELFP
+L’attribution du contingent tarifaire no 13 n’est pas réglementée; toute importation est admise au TC (art. 26 OIAgr; art. 12 OIELFP
 [RS 916.121.10]). Le contingent tarifaire no 105 fixé dans l’annexe 2 de
 l’ordonnance du 18 juin 2008 sur le libre-échange 1 (RS 632.421.0) est attribué dans l’ordre de réception des déclarations en douane.
 
@@ -7942,15 +7937,15 @@ douane par tarifaire
 
 4.70
 3.70
-8.00
-0.80
-9.00
-9.00
-0.80
-9.00
-9.00
-0.90
-8.00
+9.00 *
+0.90 *
+10.00 *
+10.00 *
+0.90 *
+10.00 *
+10.00 *
+1.00 *
+9.00 *
 0.00
 0.00
 0.70
@@ -7960,18 +7955,18 @@ douane par tarifaire
 1.00
 1.00
 1.10
-2.05 *
+2.30 *
 42.00
 0.00
-8.00 *
-15.00 *
-15.00 *
+8.00
+15.00
+15.00
 0.20
-15.00 *
+15.00
 3.00
 0.30
 57.00
-15.00 *
+15.00
 21.00
 17.00
 20.00
@@ -8025,16 +8020,16 @@ douane par tarifaire
 [1]
 
 4.70
-9.00
-0.80
-8.00
-9.00
-0.90
-8.00
-9.00
-0.90
-9.00
-9.00
+10.00 *
+0.90 *
+9.00 *
+10.00 *
+1.00 *
+9.00 *
+10.00 *
+1.00 *
+10.00 *
+10.00 *
 0.00
 0.00
 0.00
@@ -8044,19 +8039,19 @@ douane par tarifaire
 40.00
 55.00
 51.50
-15.00 *
+15.00
 0.00
 43.00
-0.80 *
+0.80
 0.00
 0.00
-15.00 *
+15.00
 0.00
 0.10
-15.00 *
-15.00 *
+15.00
+15.00
 10.00
-22.85 *
+22.85
 15.00
 18.00
 17.00
@@ -8109,40 +8104,40 @@ douane par tarifaire
 [1]
 
 0.00
-8.00 *
 8.00
-9.00
-0.90
-9.00
-9.00
-0.90
-9.00
-8.00
-0.90
-0.00
-0.00
-0.00
-0.00
-0.00
-15.00 *
-15.00 *
-15.00 *
-4.50 *
 9.00 *
-15.00 *
-2.00 *
-15.00 *
-15.00 *
-15.00 *
+10.00 *
+1.00 *
+10.00 *
+10.00 *
+1.00 *
+10.00 *
+9.00 *
+1.00 *
+0.00
+0.00
+0.00
+0.00
+0.00
+15.00
+15.00
+15.00
+5.00 *
+10.00 *
+15.00
+2.00
+15.00
+15.00
+15.00
 3.00
 0.00
-15.00 *
+15.00
 10.00
-15.00 *
+15.00
 0.30
-14.00 *
+14.00
 1.70
-15.00 *
+15.00
 20.00
 17.00
 18.00
@@ -8193,16 +8188,16 @@ douane par
 [1]
 
 3.70
-8.00 *
 8.00
-0.90
-9.00
-8.00
-0.90
-9.00
-9.00
-0.80
-9.00
+9.00 *
+1.00 *
+10.00 *
+9.00 *
+1.00 *
+10.00 *
+10.00 *
+0.90 *
+10.00 *
 0.00
 0.00
 0.00
@@ -8211,28 +8206,28 @@ douane par
 10.00
 10.00
 11.00
-0.25 *
-1.35 *
+0.30 *
+1.50 *
 0.00
-15.00 *
+15.00
 0.00
 0.00
 7.00
 0.10
-15.00 *
+15.00
 10.00
 0.30
-1.50 *
+1.50
 17.00
-26.00 *
+26.00
 21.00
-24.00 *
+24.00
 0.00
 17.00
-18.00 *
+19.00 *
 
-Nouvelle teneur selon le ch. I de l’O de l’OFAG du 16 avr. 2018, en vigueur depuis le
-1er mai 2018 (RO 2018 1581).
+Nouvelle teneur selon le ch. I de l’O de l’OFAG du 18 mai 2018, en vigueur depuis le
+1er juin 2018 (RO 2018 2169).
 
 916.01
 
@@ -8302,11 +8297,11 @@ douane par tarifaire
 (CHF)
 [1]
 
-22.95 *
+23.30 *
 9.00
-22.95 *
+23.30 *
 2.70
-11.00
+12.00 *
 1.70
 0.00
 3.70
@@ -8419,8 +8414,8 @@ douane par tarifaire
 [1]
 
 18.00
-25.55 *
-17.00 *
+25.55
+18.00 *
 0.00
 0.00
 1.70
@@ -8461,7 +8456,7 @@ douane par tarifaire
 0.65
 2.70
 9.70
-2.00 *
+2.00
 0.00
 0.00
 0.00
@@ -8577,7 +8572,7 @@ douane par tarifaire
 13.70
 5.70
 0.00
-3.00 *
+3.00
 0.00
 0.00
 0.00
@@ -8693,7 +8688,7 @@ douane par
 1.35
 0.00
 0.00
-2.00 *
+2.00
 0.00
 0.00
 0.00
@@ -8749,7 +8744,7 @@ douane par tarifaire
 0.00
 0.00
 0.00
-0.00 *
+0.00
 0.00
 0.00
 15.00
@@ -8806,7 +8801,7 @@ douane par tarifaire
 0.00
 0.00
 5.00
-161.25 *
+161.25
 11.70
 0.00
 
@@ -8853,7 +8848,7 @@ douane par tarifaire
 0.00
 2.70
 0.00
-5.80 *
+6.05 *
 17.70
 
 1513.2991
@@ -8898,8 +8893,8 @@ douane par
 0.00
 0.00
 0.00
-5.80 *
-5.80 *
+6.05 *
+6.05 *
 0.00
 
 [1] Les droits de douane peuvent s’écarter du tarif général. Les droits de douane modifiés
@@ -9213,8 +9208,7 @@ l’importation et l’exportation de produits agricoles transformés; RS 632.11
 Production agricole
 
 5. Marché des œufs et des produits à base d’œufs
-Numéro du
-contingent tarifaire
+Numéro du contingent tarifaire
 [1]
 
 Désignation de la marchandise
@@ -9258,8 +9252,7 @@ franches (RS 0.631.256.934.953) n’est pas imputée au contingent tarifaire à 
 [2] Le contingent tarifaire peut être dépassé.
 
 6. Marché des fleurs coupées
-Numéro du
-contingent tarifaire
+Numéro du contingent tarifaire
 
 Désignation de la marchandise
 
@@ -9277,14 +9270,21 @@ Contingent tarifaire
 
 7. Marché des pommes de terre, y compris pommes de terre de semence
 et produits à base de pommes de terre
-Numéro du
-contingent
+Numéro du contin- Désignation de la marchandise
+gent
 tarifaire
 [1]
-
-Désignation de la marchandise
+[1]
 
 14
+14.1
+14.1.1
+14.2
+14.2.1
+14.3
+14.3.1
+
+66
 
 Pommes de terre et produits à base de pommes de terre,
 dont:
@@ -9297,17 +9297,6 @@ pour 2017: du 1er janvier au 30 juin
 Pommes de terre de table
 Augmentation temporaire du contingent tarifaire partiel
 pour 2017: du 1er janvier au 30 juin
-
-14.1
-14.1.1
-14.2
-14.2.1
-14.3
-14.3.1
-
-66
-
-[1]
 
 Contingent
 tarifaire
@@ -9326,19 +9315,13 @@ tarifaire
 
 O sur les importations agricoles
 
-Numéro du
-contingent
+Numéro du contin- Désignation de la marchandise
+gent
 tarifaire
 [1]
-
-Désignation de la marchandise
+[1]
 
 14.3.2
-
-Augmentation temporaire du contingent tarifaire partiel
-pour 2017: dès le 15 avril et jusqu’au 30 juin
-Produits à base de pommes de terre
-
 14.4
 
 Contingent
@@ -9346,7 +9329,9 @@ tarifaire
 (en tonnes)
 [1]
 
-[1]
+Augmentation temporaire du contingent tarifaire partiel
+pour 2017: dès le 15 avril et jusqu’au 30 juin
+Produits à base de pommes de terre
 
 8000
 4000
@@ -9393,8 +9378,7 @@ Contingent tarifaire
 4500
 
 10. Marché des fruits frais
-Numéro du
-contingent tarifaire
+Numéro du contingent tarifaire
 
 Désignation de la marchandise
 
@@ -9426,8 +9410,7 @@ Contingent tarifaire
 
 916.01
 
-Numéro du
-contingent tarifaire
+Numéro du contingent tarifaire
 
 Production agricole
 
@@ -9445,8 +9428,7 @@ franches (RS 0.631.256.934.953) n’est pas imputée au contingent tarifaire à 
 [3] Sans les produits destinés à une transformation industrielle
 
 11. Marché des fruits à cidre et des produits de fruits
-Numéro du
-contingent tarifaire
+Numéro du contingent tarifaire
 [1]
 
 Désignation de la marchandise
@@ -9467,8 +9449,7 @@ Produits à base de fruits à pépins
 31
 
 Produits à base de fruits à pépins
-(en équivalents de fruits à pépins)
-contingent tarifaire autonome
+(en équivalents de fruits à pépins) contingent tarifaire autonome
 
 3100
 
@@ -9482,8 +9463,7 @@ Contingent tarifaire
 
 12. Marchés du blé dur, du blé panifiable et des céréales secondaires
 destinés à l’alimentation humaine
-Numéro du
-contingent tarifaire
+Numéro du contingent tarifaire
 
 Désignation de la marchandise
 
@@ -9530,8 +9510,7 @@ O sur les importations agricoles
 916.01
 
 13. Marché du vin, du jus de raisin et du moût de raisin
-Numéro du
-contingent tarifaire
+Numéro du contingent tarifaire
 
 Désignation de la marchandise
 
