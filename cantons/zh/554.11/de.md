@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "554.11"
 title: "Kantonale Tierschutzverordnung"
 lang: "de"
-version: "2011-01-01"
-source: "https://zh.odat.ch/cc/554.11-071.html"
+version: "2018-06-01"
+source: "https://zh.odat.ch/cc/554.11-101.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21954"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -16,7 +16,7 @@ Kantonale Tierschutzverordnung (KTSchV)[^1]
 
 Der Regierungsrat beschliesst:
 
-# I. Allgemeines
+# A.[^3] Allgemeines
 
 ###### § 1[^1] Zuständigkeit
 
@@ -24,39 +24,21 @@ Der Vollzug der Tierschutzgesetzgebung obliegt dem Veterinäramt, soweit durch G
 
 ###### § 2 Kommissionen
 
-<sup>1</sup> Das Sekretariat der Tierschutz- und der Tierversuchskommission wird vom Veterinäramt geführt. Die Gesundheitsdirektion[^3] kann die Aufgaben der Kommissionen und ihrer Vorsitzenden, den Geschäftsgang sowie die Befugnisse der Kommissionsmitglieder näher umschreiben.
+<sup>1</sup> Das Sekretariat der Tierschutz- und der Tierversuchskommission wird vom Veterinäramt geführt. Die Gesundheitsdirektion[^4] kann die Aufgaben der Kommissionen und ihrer Vorsitzenden, den Geschäftsgang sowie die Befugnisse der Kommissionsmitglieder näher umschreiben.
 
-<sup>2</sup> Den Mitgliedern der Tierschutzkommission und dem gemäss § 17 des Kantonalen Tierschutzgesetzes[^4] ernannten Rechtsanwalt wird im Sekretariat Einsicht gewährt in alle gestützt auf die Tierschutzgesetzgebung erlassenen Verfügungen mit Ausnahme der Bewilligungen für Tierversuche.
+<sup>2</sup> Das Sekretariat gewährt den Mitgliedern der Tierschutzkommission Einsicht in alle gestützt auf die Tierschutzgesetzgebung erlassenen Verfügungen mit Ausnahme der Bewilligungen für Tierversuche.[^3]
 
 ###### § 3 Kautionen
 
 Im Zusammenhang mit Bewilligungen geschuldete Kautionen sind in bar, durch Hinterlegung eines Sparheftes oder durch eine Garantieerklärung einer Schweizer Bank zu leisten.
 
-# II. Tierhaltungen
+# B.[^3] Tierhaltungen
 
-## a. Nutztierhaltungen
+###### § 4[^3] Kontrollen bei Nutztierhaltungen
 
-###### § 4 Kontrollen
+Die Tierschutzkommission kann dem Veterinäramt zusätzlich zu den gestützt auf die Tierschutzgesetzgebung des Bundes notwendigen Kontrollen die Kontrolle einzelner Nutztierhaltungen beantragen.
 
-<sup>1</sup> Das Veterinäramt kontrolliert unter dem Gesichtspunkt der Einhaltung der Tierschutzvorschriften alle zwei Jahre die Nutztierhaltungen, die folgende Bestände überschreiten:
-
-<sup>500</sup> Legehennen, Aufzucht- oder Mastgeflügel (einschliesslich Truten),<sup>250</sup>
-
-Schweine,<sup>200</sup>
-
-Kaninchen,<sup>100</sup>
-
-Tiere der Rindviehgattung,<sup>50</sup>
-
-Ziegen und Schafe,<sup>20</sup>
-
-Pferde.
-
-<sup>2</sup> Die Tierschutzkommission kann dem Veterinäramt unabhängig von der Bestandesgrösse die Kontrolle einzelner Nutztierhaltungen beantragen.
-
-## b. Wildtierhaltungen
-
-###### § 5 Tierbestandeskontrollen
+###### § 5 Wildtierhaltungen – a. Tier-bestandes-kontrollen
 
 <sup>1</sup> Inhaber von Bewilligungen zur Wildtierhaltung führen eine Tierbestandeskontrolle. Diese enthält Angaben über:
 
@@ -70,23 +52,19 @@ Pferde.
 
 <sup>3</sup> Die Kontrolldaten sind drei Jahre über das Datum der Weitergabe oder des Todes eines Tieres hinaus aufzubewahren.
 
-<sup>4</sup> In die Tierbestandeskontrolle können die Gesundheitsdirektion[^3], das Veterinäramt und die Bezirkstierärzte jederzeit Einsicht nehmen.
+<sup>4</sup> In die Tierbestandeskontrolle können die Gesundheitsdirektion[^4], das Veterinäramt und die Bezirkstierärzte jederzeit Einsicht nehmen.
 
-###### § 6 Gefährliche wirbellose Wildtiere
+###### § 6 b. gefährliche wirbellose Wildtiere
 
-Die Gesundheitsdirektion[^3] bezeichnet die gefährlichen wirbellosen Wildtiere, deren Haltung eine Bewilligung erfordert.
+Die Gesundheitsdirektion[^4] bezeichnet die gefährlichen wirbellosen Wildtiere, deren Haltung eine Bewilligung erfordert.
 
-## c. Handel mit Tieren
-
-###### § 7 Tierbestandeskontrollen
+###### § 7 Handel mit Tieren
 
 <sup>1</sup> Wer gewerbsmässig mit Tieren handelt, führt eine Tierbestandeskontrolle gemäss § 5 Abs. 1 über Hunde und Katzen sowie über diejenigen Wildtiere, deren Haltung bewilligungpflichtig ist.
 
 <sup>2</sup> § 5 Abs. 2–4 gelten sinngemäss.
 
-## d. Versuchstierhaltungen
-
-###### § 8 Tierbestandeskontrollen
+###### § 8 Versuchstierhaltungen
 
 Wer für Versuche vorgesehene Tiere hält oder züchtet, führt eine Tierbestandeskontrolle mit Angaben über:
 
@@ -98,7 +76,30 @@ Wer für Versuche vorgesehene Tiere hält oder züchtet, führt eine Tierbestand
 - f. Todesursache,
 - g. die allfällige Markierung.
 
-# III. Tierversuche
+# C. Gutachten nach § 3 Abs. 4 des Kantonalen Tierschutzgesetzes[^5]
+
+###### § 8a[^5] Verfahren
+
+Die Tierschutzkommission regelt das Verfahren zur Erstellung der Gutachten gemäss § 3 Abs. 4 des Kantonalen Tierschutzgesetzes vom 2. Juni 1991 (KTSchG)[^6] und bestellt ein vom Veterinäramt unabhängiges Sekretariat.
+
+###### § 8b[^5] Mitwirkung des Veterinäramts
+
+Auf Ersuchen der Tierschutzkommission übermittelt das Veterinäramt die seiner Verfügung zugrunde liegenden Akten und nimmt zu Fragen Stellung.
+
+###### § 8c[^5] Kosten
+
+<sup>1</sup> Die Tierschutzkommission informiert das Veterinäramt und, falls gegen die Verfügung des Veterinäramts Rekurs erhoben worden ist, die Rekursinstanz über die in Zusammenhang mit der Gutachtenserstellung entstandenen Kosten. Das Veterinäramt entschädigt die Berechtigten.
+
+<sup>2</sup> Über die Höhe der vom Tierhalter zu tragenden Kosten für die Gutachtenserstellung entscheidet
+
+- a. die Rekursinstanz, wenn gegen die zu begutachtende Verfügung des Veterinäramts Rekurs erhoben worden ist,
+- b. die Tierschutzkommission in den übrigen Fällen.
+
+<sup>3</sup> Die Rekursinstanz bzw. die Tierschutzkommission teilt dem Tierhalter und dem Veterinäramt den Entscheid über die Höhe der vom Tierhalter zu tragenden Kosten mit. Der Tierhalter kann den Entscheid der Tierschutzkommission mit Rekurs beim Regierungsrat anfechten.
+
+<sup>4</sup> Das Veterinäramt stellt dem Tierhalter Rechnung, sobald der Kostenentscheid rechtskräftig ist.
+
+# D.[^3] Tierversuche
 
 ###### § 9 Bewilligungsverfahren
 
@@ -106,11 +107,11 @@ Wer für Versuche vorgesehene Tiere hält oder züchtet, führt eine Tierbestand
 
 <sup>2</sup> In aufwendigen Bewilligungsverfahren, insbesondere bei weiteren Schriftenwechseln mit dem Gesuchsteller oder im Fall einer Begutachtung des Gesuchs durch die eidgenössische Tierversuchskommission, kann diese Frist überschritten werden.
 
-<sup>3</sup> Die Gesundheitsdirektion[^3] kann die Beschlussfassung in der Tierversuchskommission über eindeutig bewilligungsfähige Versuche vereinfachen, soweit das Akteneinsichts- und das Stimmrecht aller Kommissionsmitglieder gewahrt bleiben.
+<sup>3</sup> Die Gesundheitsdirektion[^4] kann die Beschlussfassung in der Tierversuchskommission über eindeutig bewilligungsfähige Versuche vereinfachen, soweit das Akteneinsichts- und das Stimmrecht aller Kommissionsmitglieder gewahrt bleiben.
 
 ###### § 10 Kontrollen
 
-<sup>1</sup> Anlässlich der Kontrollen gemäss § 13 des Kantonalen Tierschutzgesetzes[^4] ist durch Stichproben zu überprüfen, ob
+<sup>1</sup> Anlässlich der Kontrollen gemäss § 13 KTSchG ist durch Stichproben zu überprüfen, ob[^3]
 
 - a. die Versuchstiere vorschriftsgemäss gehalten werden,
 - b. die Tierversuche der Bewilligung entsprechend durchgeführt werden,
@@ -125,7 +126,7 @@ Wer für Versuche vorgesehene Tiere hält oder züchtet, führt eine Tierbestand
 
 <sup>2</sup> Der Bericht hat auch Aufschluss zu geben über methodische Veränderungen bei den Tierversuchen sowie über die Anwendung von Ergänzungs- und Alternativmethoden.
 
-# IV. Sportanlässe mit Tieren
+# E.[^3] Sportanlässe mit Tieren
 
 ###### § 12 Dopingkontrollen
 
@@ -133,35 +134,45 @@ Wer für Versuche vorgesehene Tiere hält oder züchtet, führt eine Tierbestand
 
 <sup>2</sup> Die schriftlichen Unterlagen der Kontrollen einschliesslich der Ergebnisse sind unverzüglich dem Veterinäramt zuzustellen. Auf sein Ersuchen ist ihm das Untersuchungsmaterial auszuhändigen.
 
-# V. Parteirechte in Strafverfahren
+# F.[^3] Parteirechte in Strafverfahren
 
-###### § 13[^5]
+###### § 13[^7][^5] Zuständigkeit
 
-###### § 14[^6] Im Verkehr mit den Strafverfolgungsbehörden
+Das Veterinäramt nimmt die Parteirechte gemäss § 17 KTSchG wahr.
+
+###### § 14[^8] Im Verkehr mit den Strafverfolgungsbehörden
 
 <sup>1</sup> Die Staatsanwaltschaften und Statthalterämter teilen dem Veterinäramt die Eröffnung einer Untersuchung wegen Verletzung von Bestimmungen der Tierschutzgesetzgebung mit.
 
-<sup>2</sup> Dem Veterinäramt stehen ein Akteneinsichtsrecht nach Art. 101 und die Teilnahmerechte nach Art. 147 StPO[^7] zu. Einstellungs-, Nichtanhandnahme- und Sistierungsverfügungen, Strafentscheide und Strafbefehle werden ihm zugestellt.
+<sup>2</sup> Dem Veterinäramt stehen ein Akteneinsichtsrecht nach Art. 101 und die Teilnahmerechte nach Art. 147 StPO[^9] zu. Einstellungs-, Nichtanhandnahme- und Sistierungsverfügungen, Strafentscheide und Strafbefehle werden ihm zugestellt.
 
 <sup>3</sup> In Fällen gerichtlicher Zuständigkeit ist das Veterinäramt zur Hauptverhandlung einzuladen; das Urteil wird ihm zugestellt.
 
-###### § 15[^6] Information des Anzeigeerstatters
+###### § 15[^8] Information des Anzeigeerstatters
 
 Geht die Einleitung eines Strafverfahrens auf die Anzeige einer Tierschutzorganisation mit Sitz im Kanton zurück, ist das Veterinäramt befugt, sie über Stand und Ausgang des Verfahrens zu informieren.
 
-# VI. Schlussbestimmung
+# G.[^3] Schlussbestimmung
 
 ###### § 16 Inkrafttreten
 
-<sup>1</sup> Diese Verordnung tritt nach der Genehmigung durch den Bundesrat[^8] am 1. April 1992 in Kraft.
+<sup>1</sup> Diese Verordnung tritt nach der Genehmigung durch den Bundesrat[^10] am 1. April 1992 in Kraft.
 
 <sup>2</sup> Auf denselben Zeitpunkt wird die Tierschutzverordnung vom 12. Februar 1986 aufgehoben.
 
+# Schlussbestimmung zur Änderung vom 21. März 2018
+
+(OS 73, 175)
+
+§§ 8a–8c gelten während der Geltungsdauer von § 3 Abs. 4 und 5 KTSchG (Änderung vom 6. Februar 2017).
+
 [^1]: Fassung gemäss RRB vom 6. Oktober 2010 (OS 65, 743; ABl 2010, 2181). In Kraft seit 1. Januar 2011.
 [^2]: OS 52, 95.
-[^3]: Fassung gemäss RRB vom 4. November 1998 (OS 54, 798). In Kraft seit 1. Januar 1999.
-[^4]: LS 554.1.
-[^5]: Aufgehoben durch RRB vom 3. November 2010 (OS 65, 803; ABl 2010, 2429). In Kraft seit 1. Januar 2011.
-[^6]: Fassung gemäss RRB vom 3. November 2010 (OS 65, 803; ABl 2010, 2429). In Kraft seit 1. Januar 2011.
-[^7]: SR 312.0.
-[^8]: Vom Bundesrat genehmigt am 16. April 1992.
+[^3]: Fassung gemäss RRB vom 21. März 2018 (OS 73, 175; ABl 2018-03-29). In Kraft seit 1. Juni 2018.
+[^4]: Fassung gemäss RRB vom 4. November 1998 (OS 54, 798). In Kraft seit 1. Januar 1999.
+[^5]: Eingefügt durch RRB vom 21. März 2018 (OS 73, 175; ABl 2018-03-29). In Kraft seit 1. Juni 2018. §§ 8a–8c gültig vom 1. Juni 2018 bis 31. Mai 2028.
+[^6]: LS 554.1.
+[^7]: Aufgehoben durch RRB vom 3. November 2010 (OS 65, 803; ABl 2010, 2429). In Kraft seit 1. Januar 2011.
+[^8]: Fassung gemäss RRB vom 3. November 2010 (OS 65, 803; ABl 2010, 2429). In Kraft seit 1. Januar 2011.
+[^9]: SR 312.0.
+[^10]: Vom Bundesrat genehmigt am 16. April 1992.
