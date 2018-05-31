@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "152.511.4"
 title: "Règlement relatif aux obligations attachées à certaines fonctions de l'administration cantonale"
 lang: "fr"
-version: "2013-11-27"
-source: "https://www.lexfind.ch/tolv/54145/fr"
+version: "2018-06-01"
+source: "https://www.lexfind.ch/tolv/54147/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10177"
 format: "pdf"
 ---
@@ -19,12 +19,12 @@ relatif aux obligations attachées à certaines fonctions de
 l'administration cantonale
 
 Etat au
-27 novembre 2013
+1er juin 2018
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
-vu la loi sur le statut de la fonction publique, du 28 juin 19951);
+vu la loi sur le statut de la fonction publique (LSt), du 28 juin 19951);
 vu le règlement général d'application de la loi sur le statut de la fonction
-publique, du 15 janvier 19962);
+publique (RSt), du 15 janvier 19962);
 sur la proposition du conseiller d'Etat, chef du Département des finances et
 des affaires sociales,
 arrête:
@@ -63,23 +63,25 @@ Le Conseil d'Etat peut imposer de prêter serment à d'autres titulaires de
 fonctions publiques.
 b) modalités
 
-Art. 4 1Le chef du département concerné procède à l'assermentation des
-fonctionnaires intéressés avant leur entrée en fonction.
+Art. 44) 1Le ou la chef-fe du département
+l'assermentation des fonctionnaires intéressé-e-s.
+
+concerné
+
+procède
+
+à
+
 2
 
 La prestation de serment s'énonce par la formule: "Je jure (ou je promets) de
 remplir fidèlement et consciencieusement les devoirs de ma charge".
 
-o
-
-FO 1996 N 97
-1)
-RSN 152.510
-2)
-FO 1996 N° 5; actuellement R du 9 mars 2005 (RSN 152.511)
-3)
-er
-Teneur selon A du 26 juin 2002 (FO 2002 N° 48) avec effet au 1 janvier 2003
+FO 1996 No 97
+1) RSN 152.510
+2) FO 1996 N° 5; actuellement R du 9 mars 2005 (RSN 152.511)
+3) Teneur selon A du 26 juin 2002 (FO 2002 N° 48) avec effet au 1 er janvier 2003
+4) Teneur selon A du 28 mai 2018 (FO 2018 N° 22) avec effet au 1 er juin 2018
 
 1
 
@@ -88,10 +90,17 @@ Obligation de
 domicile dans le
 canton
 
-Art. 5 Les titulaires de fonctions publiques doivent élire domicile dans le
-canton lorsque leur intégration dans la communauté neuchâteloise est
-nécessaire à l'accomplissement de leur tâche.
+Art. 55) 1Lorsque des intérêts publics prépondérants l’exigent, notamment
+lorsque l’intégration dans la communauté neuchâteloise est nécessaire ou que
+l’éloignement du domicile porte préjudice à l’accomplissement des devoirs de
+service, les titulaires de fonctions publiques doivent élire domicile dans le
+canton.
+2
 
+Les fonctions mentionnées dans le tableau annexé requièrent dès la
+nomination de leur titulaire, une domiciliation dans le canton. Le Conseil d’Etat
+peut, à titre exceptionnel, octroyer des dérogations en fonction de
+circonstances particulières ou au vu du marché du travail.
 Obligation de
 domicile à
 proximité du lieu
@@ -105,7 +114,7 @@ travail, les titulaires de fonctions publiques peuvent être tenus de se domicil
 Certificat médical
 a) exigence
 
-Art. 7 1L'exercice de certaines fonctions peut être subordonné à la
+Art. 76) 1L'exercice de certaines fonctions peut être subordonné à la
 présentation d'un certificat médical satisfaisant, avant ou pendant les rapports
 de service, notamment lorsqu'un bon état de santé est nécessaire ou lorsque
 existe un risque de contracter une affection d'ordre professionnel.
@@ -115,8 +124,8 @@ L'examen médical s'effectue auprès d'un médecin autorisé à pratiquer dans l
 canton. L'avis du médecin cantonal peut être requis.
 3
 
-Le service du personnel règle la procédure à suivre par voie de directives.
-
+Le service des ressources humaines règle la procédure à suivre par voie de
+directives.
 b) frais
 
 Art. 8 1Lorsque la présentation du certificat médical constitue une condition
@@ -126,65 +135,23 @@ de l'engagement, les frais de l'examen sont à la charge de l'intéressé.
 Les examens médicaux exigés pendant les rapports de service sont à la
 charge de l'Etat dans la mesure où ils occasionnent des frais supplémentaires
 à l'intéressé.
-Professions
-pénibles
-a) définition
+Dispositions
+particulières pour
+des fonctions
+éprouvantes
+physiquement
 
-Art. 9 Sont considérées comme particulièrement pénibles les fonctions qui
-exigent de leurs titulaires des efforts physiques fréquents et importants ou qui
-présentent des risques particuliers dans le cadre où elles s'exercent.
-
-b) conditions
-
-Art. 10 1Pour pouvoir bénéficier du droit que leur confèrent les articles 40 et
-67 de la loi, les titulaires de fonctions publiques intéressés doivent avoir exercé
-une activité qualifiée de pénible durant les vingt dernières années qui
-précèdent l'âge de 60 ans.
+Art. 97) 1Sont considérées comme des fonctions éprouvantes physiquement,
+celles qui exigent de leurs titulaires des efforts physiques fréquents et
+importants ou qui opèrent dans un contexte sécuritaire présentant des risques
+particuliers.
 2
 
-En bénéficient également les titulaires de fonctions publiques ayant exercé
-une activité considérée comme pénible durant trente ans au moins et qui ont
-ensuite été affectés à d'autres fonctions par décision du Conseil d'Etat.
-3
-
-Le Conseil d'Etat peut exceptionnellement mettre au bénéfice du présent
-article des titulaires de fonctions publiques qui ont exercé pendant plus de 25
-ans une activité pénible et qui ont été affectés pendant les dernières années à
-d'autres tâches pour raisons médicales.
-c) supplément
-temporaire
-
-Art. 11 1Le supplément temporaire prévu à l'article 67, alinéa 1, de la loi
-correspond au montant de la rente de vieillesse simple auquel l'intéressé
-pourrait prétendre s'il remplissait les conditions d'ouverture du droit à une telle
-rente.
-2
-
-En cas de retraite partielle, le supplément temporaire est réduit au prorata du
-temps d'activité.
-d) dispositions
-transitoires
-
-2
-
-Art. 12 1Les titulaires de fonctions publiques qui ont exercé l'une des activités
-particulièrement pénibles énumérées par le présent règlement jusqu'à l'entrée
-
-152.511.4
-en vigueur de celui-ci peuvent être mis, à choix, au bénéfice de l'ancien ou du
-nouveau droit s'ils ont atteint à cette date l'âge de 60 ans révolus.
-2
-
-Lorsque des fonctions qualifiées de particulièrement pénibles par l'ancien droit
-ne sont plus reconnues comme telles par le présent règlement, leurs titulaires
-conservent les prérogatives de l'ancien droit s'ils ont atteint l'âge de 55 ans
-révolus lors de l'entrée en vigueur du nouveau droit.
-3
-
-Les membres de la police cantonale qui ont exercé une activité considérée
-comme pénible pendant vingt ans au moins et qui ont ensuite été affectés à
-d'autres tâches conservent les prérogatives de l'ancien droit s'ils ont atteint
-l'âge de 45 ans révolus lors de l'entrée en vigueur du nouveau droit.
+Les fonctions publiques pour lesquelles les titulaires bénéficient des
+dispositions particulières des articles 94 et suivants du règlement d'assurance
+de la Caisse de pensions de la fonction publique du Canton de Neuchâtel
+(RAss) sont indiquées dans le tableau annexé.
+Art. 10 à 128)
 Uniforme
 
 Art. 13 1Les titulaires de fonctions publiques tenus de porter un uniforme de
@@ -193,6 +160,19 @@ service le reçoivent gratuitement.
 
 Le port de l'uniforme est en principe obligatoire en service.
 
+5)
+6)
+7)
+8)
+
+2
+
+Teneur selon A du 28 mai 2018 (FO 2018 N° 22) avec effet au 1 er juin 2018
+Teneur selon A du 28 mai 2018 (FO 2018 N° 22) avec effet au 1 er juin 2018
+Teneur selon A du 28 mai 2018 (FO 2018 N° 22) avec effet au 1 er juin 2018
+Abrogés par A du 28 mai 2018 (FO 2018 N° 22) avec effet au 1er juin 2018
+
+152.511.4
 3
 
 Des exceptions peuvent être admises par les chefs de service, notamment
@@ -209,102 +189,135 @@ Art. 14 Le présent règlement entre en vigueur le 1er janvier 1997.
 Exécution et
 publication
 
-Art. 154) Le Département de la justice, de la sécurité et de la culture est
+Art. 159) Le Département de la justice, de la sécurité et de la culture est
 chargé de l'exécution du présent règlement, qui sera publié dans la Feuille
 officielle et inséré au Recueil de la législation neuchâteloise.
 
-4)
+9)
 
 La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
 attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
-er
-(FO 2013 N° 31), avec effet au 1 août 2013.
+(FO 2013 N° 31), avec effet au 1er août 2013.
 
 3
 
 152.511.4
 Tableau annexe au règlement relatif aux obligations
-attachées à certaines fonctions de l'administration cantonale5)
+attachées à certaines fonctions de l'administration cantonale10)
 Exigence
 de la
 nationalité
 suisse
 
 Prestation
-de serment
+de
+serment
 
 Domicile
 dans le
 canton
 
 Domicile à
-proximité
-du lieu de
+proximité du
+lieu de
 travail
 
 Certificat
 médical
 
-Professions
-pénibles
+Fonction
+physiquement
+éprouvante
 
 Uniforme
 
-AUTORITES CANTONALES
+Gestion
+libre du
+temps de
+travail11)
+
+AUTORITÉS CANTONALES
 Chancellerie
-Chancelier
-Secrétaire général
-Huissier du Conseil d'Etat
-Huissier de la Chancellerie
-Huissier adjoint
-Huissier chauffeur
+Chancelier-ère
+Vice-chancelier-ère
+Huissier-ère du
+Conseil d'État
+Huissier-èreréceptionniste
 
-Pouvoir judiciaire
-Fonctionnaires judiciaires
+DÉPARTEMENT DES FINANCES ET DE LA SANTÉ
+Secrétariat
+général
+Chef-fe de l'office
+d'organisation
 
-DEPARTEMENT DE LA JUSTICE, DE LA SANTE ET DE LA SECURITE
-Secrétariat général
-Secrétaire général
-Délégué aux questions de l'égalité
-et de la famille
+Service financier
+Chef-fe du
+recouvrement de
+l’État
 
-Offices des poursuites et des
-faillites
-Préposé
-Substitut
-Huissier
+Service des
+contributions
+Chef-fe de service
 
-Service pénitentiaire
-Chef du service
-Directeur d'établissement
-Surveillant principal
-Surveillant principal adjoint
-Surveillant
-Maître d'atelier EEP Bellevue
-Lingère EEP Bellevue
+Service de la
+santé publique
+Médecin cantonal-e,
+chef-fe de l'OSPP
+Médecin cantonal-e
+adjoint-e
+Pharmacien-ne
+cantonal-e, chef-fe de
+l'OPAM
 
-Service de la santé publique
-Médecin cantonal
-Pharmacien cantonal
+Service des
+bâtiments
+Chef-fe de service
+Concierge
+responsable
+Concierge itinérant-e
+Concierge
 
-5)
+10)
+
+Teneur selon A du 18 septembre 2013 (FO 2013 N° 39) avec effet immédiat, A du 27
+novembre 2013 (FO 2013 N° 48) avec effet immédiat et A du 28 mai 2018 (FO 2018 N° 22)
+avec effet au 1er juin 2018
+11) Pour mémoire, les chef-fe-s de service et les secrétaires généraux-ales gèrent librement leur
+temps (art. 10 RDF)
 
 4
 
-er
-
-Teneur selon A du 22 juin 2011 (FO 2011 N° 27) avec effet au 1 juillet 2011, A du 18
-septembre 2013 (FO 2013 N° 39) avec effet immédiat et A du 27 novembre 2013 (FO 2013
-N° 48) avec effet immédiat
-
 152.511.4
-Exigence
-de la
-nationalité
-suisse
+Aide-concierge
 
-Prestation
-de serment
+Service des
+communes
+Chef-fe de service
+
+Service
+informatique de
+l'Entité
+neuchâteloise
+Ingénieur-e en chef
+Ingénieur-e sécurité
+Ingénieur-e télécom
+Chef-fe du back office
+système et production
+Chef-fe du centre de
+solutions
+Chef-fe du back office
+télécom et sécurité
+Chef-fe de la
+production
+Technicien-ne
+d'exploitation
+Exigenc
+e de la
+nationalit
+é suisse
+
+Prestation de
+serment
 
 Domicile
 dans le
@@ -318,356 +331,239 @@ travail
 Certificat
 médical
 
-Professions
-pénibles
+Fonction
+physiquement
+éprouvante
 
 Uniforme
 
-Police cantonale
-Commandant
-Adjoint au commandant
-Chef de la police de sûreté
-Commandant de la gendarmerie
-Chef des services généraux
-Quartier-maître
-Responsable des archives et de
-l'informatique
-Chargé de prévention de la
-criminalité
-Commissaire
-Commissaire adjoint
-Chef du service de l'identité
+Gestion
+libre du
+temps de
+travail
+
+DÉPARTEMENT DE LA JUSTICE, DE LA SÉCURITÉ ET DE LA
+CULTURE
+Service
+pénitentiaire
+Chef-fe de service
+Adjoint-e opérationnelle au chef ou à la
+cheffe de service
+Directeur-trice
+d'établissement
+Directeur-trice adjointe d'établissement
+Surveillant-e-chef-fe
+Surveillant-e-chef-fe
+adjoint-e
+Agent-e de détention,
+surveillant-e
+Agent-e de détention,
+maître d'atelier
+Ensemble du
+personnel du service
+
+Police
+neuchâteloise
+Commandant-e
+Adjoint-e au
+commandant ou à la
+commandante
+Chef-fe de la police
 judiciaire
-Adjoint du chef du service de
-l'identité judiciaire
-Photographe
-Inspecteur principal chef de
-brigade
-Inspecteur principal
-Inspecteur principal adjoint,
-Inspecteur I, Inspecteur II et
-Inspecteur
-Inspecteur scientifique
-Inspecteur technique
-Officier de gendarmerie
-Adjudant
-Sergent-major chef
-Sergent-major
-Sergent chef
-Sergent, caporal et appointé
-Gendarme
-Assistant de police
-Chef opérateurs CTA, chef adjoint
-CTA et opérateurs CTA
-Le personnel nommé des services
-généraux
-
-Service de la police
-administrative
-Chef du service
-
-Service des étrangers et de
-l'état-civil
-Chef du service
-Chef de la section asile
+Chef-fe de l'État-major
+opérationnel
 
 5
 
 152.511.4
-Exigence
-de la
-nationalité
-suisse
+Ensemble du
+personnel du service
 
-Prestation
-de serment
+Service de la
+sécurité civile et
+militaire
+Chef-fe de service
+Adjoint-e au chef ou à
+la cheffe de service
+Responsable de la
+section gestion des
+contrôles et taxe
+d'exemption
+Chauffeur-e du Conseil
+d'État
 
-Domicile
-dans le
-canton
+Service de la
+culture
+Chef-fe de service
+Chef-fe de l'office du
+patrimoine et de
+l'archéologie
+Directeur-trice du
+Laténium
+Archéologue cantonale
 
-Domicile à
-proximité
-du lieu de
-travail
+Service des
+poursuites et des
+faillites
+Préposé-e de l’office
+des faillites
+Préposé-e de l’office
+des poursuites
 
-Certificat
-médical
+DÉPARTEMENT DE L'ÉDUCATION ET DE LA FAMILLE
+Secrétariat général
+Chef-fe de l’office de la
+politique familiale et de
+l’égalité
 
-Service des automobiles et
-de la navigation
-Chef du service
-Chef de la section des mesures
-administratives
+Service de
+l'enseignement
+obligatoire
+Chef-fe de service
 
-Service des affaires
-militaires
-Chef du service
-Commandant d'arrond. et chef du
-service cantonal de la défense
-Adjoint au chef du service cantonal
-de la défense
-Chef du bureau des contrôles
-Teneur de contrôle
-Chef de section
-Intendant des établissements et
-installations militaires
-Adjoint à l'intendant
-Tout le personnel des
-établissements et installations
-militaires
+Service des
+formations
+postobligatoires et
+de l'orientation
+Chef-fe de service
+Chef-fe de l'office
+cantonal de
+l'orientation scolaire et
+professionnelle
 
-Service de la protection
-civile et du feu
-Chef du service
-Adjoint au chef du service
-Inspecteur
-Inspecteur adjoint
-
-DEPARTEMENT DES FINANCES ET DES AFFAIRES SOCIALES
-Service financier
-Préposé à l'office des passeports
-
-Service des contributions
-Administrateur
-Administrateur-adjoint
-
-Service de l'intendance des
-bâtiments
-Architecte cantonal et intendant
-Huissier-concierge
-Portier-concierge
-Concierge
-Aide-concierge
-
-Service de l'assistance
-Chef du service
-Délégué aux questions d'accueil
-Directeur de l'office d'hébergement
-des demandeurs d'asile
+DÉPARTEMENT DU DÉVELOPPEMENT TERRITORIAL ET DE
+L'ENVIRONNEMENT
+Service des
+transports
+Chef-fe de service
 
 6
 
-Professions
-pénibles
-
-Uniforme
-
 152.511.4
-Exigence
-de la
-nationalité
-suisse
+Service de
+l'aménagement du
+territoire
+Chef-fe de service
 
-Prestation
-de serment
+Service des ponts
+et chaussées
+Chef-fe de service
+Chef-fe de l'office des
+ressources générales
+Chef-fe de l'office des
+routes cantonales
+Chef-fe de l'office
+d'entretien
+Voyer-chef-fe
+Chef-fe d'équipe
+principal-e
+Chef-fe d'équipe
+Cantonnier-èrechauffeur-e
+Cantonnier-ère
+Mécanicien-ne
 
-Domicile
-dans le
-canton
-
-Domicile à
-proximité
-du lieu de
-travail
-
-Certificat
-médical
-
-Professions
-pénibles
-
-Uniforme
-
-Service de protection de
-l'adulte et de la jeunesse
-Directeur
-Directeur adjoint
-Assistant social
-
-Service des communes
-Chef du service
-
-DEPARTEMENT DE LA GESTION DU TERRITOIRE
-Secrétariat général
-Chef de l'office des transports
-
-Service des ponts et
-chaussées
-Ingénieur cantonal
-Chef d'équipe de la signalisation
-routière
-Adjoint au chef d'équipe de la
-signalisation routière
-Voyer-chef
-Chef d'équipe
-Cantonnier
-
-Service de l'énergie et de
+Service de
+l'énergie et de
 l'environnement
-Chef du service
-Adjoint au chef du service
+Chef-fe de service
 
-Service de l'aménagement
-du territoire
-Chef du service
+Service de la
+géomatique et du
+registre foncier
+Chef-fe de service
+Adjoint-e au chef ou à
+la cheffe de service
 
-Service des mensurations
-cadastrales
-Géomètre cantonal
-Géomètre cantonal adjoint
-
-Service de la faune, des
-forêts et de la nature
-Ingénieur forestier cantonal
-Ingénieur forestier
-Conservateur de la nature
-Ingénieur forestier
-d'arrondissement
-Technicien forestier
-Forestiers de cantonnement
-Chef d'équipe
-Forestier-bûcheron
-Bûcheron
-Inspecteur cantonal de la faune
-Garde-faune
+Service de la
+faune, des forêts et
+de la nature
+Chef-fe de service
+Gestionnaire cantonale des forêts
+Conservateur-trice
+cantonal-e de la nature
+et adjoint-e au chef ou
+à la cheffe de service
+Ingénieur-e forestierère d'arrondissement
+Forestier-ère de
+cantonnement
+Chef-fe d'équipe
+Forestier-èrebûcheron-ne
+Bûcheron-ne
+Chargé-e de
+sensibilisation et de
+surveillance de la
+nature
+Inspecteur-trice
+cantonal-e de la faune
 
 7
 
 152.511.4
-Exigence
-de la
-nationalité
-suisse
+Garde-faune
 
-Prestation
-de serment
+Service de
+l'agriculture
+Chef-fe de service
+Chef-fe de l'office des
+améliorations
+structurelles
+Chef-fe de l’office des
+paiements directs
+Chef-fe de l’office de la
+viticulture et agroécologie, directeurtrice de la station
+viticole
+Administrateur-trice
+d'Evologia
 
-Domicile
-dans le
-canton
+Service de la
+consommation et
+des affaires
+vétérinaires
+Chimiste cantonal-e
+Équarrisseur-euse
 
-Domicile à
-proximité
-du lieu de
-travail
-
-Certificat
-médical
-
-Professions
-pénibles
-
-DEPARTEMENT DE L'ECONOMIE PUBLIQUE
+DÉPARTEMENT DE L'ÉCONOMIE ET DES AFFAIRES SOCIALES
 Secrétariat général
-Chef de l'office de la main-d'œuvre
-étrangère
+Secrétaire général-e
+adjoint-e
+Chargé-e de missions
 
 Service de l'emploi
-Chef du service
+Chef-fe de service
+Adjoint-e au chef ou à
+la cheffe du service
+Chef-fe de l'office du
+marché du travail
+Chef-fe de l'office des
+relations et des
+conditions de travail
+Contrôleur-euse
 
-Service économique et
-statistique
-Délégué aux questions
-économiques
+Service de
+l'économie
+Chef-fe de service
+Adjoint-e-s au chef ou
+à la cheffe de service
+Chef-fe de la
+promotion économique
+Chef-fe de projet I
+Chargé-e de missions
 
-Service de l'inspection et de
-la santé au travail
-Directeur du service
+Service des
+migrations
+Chef-fe de service
 
-Service de l'économie
-agricole
-Ingénieur agronome EPF et chef
-du service
-Agro-ingénieur
-Chef de l'office des améliorations
-foncières
-Préposé au bétail
-
-Service de la viticulture et
-station d'essais viticoles
-Directeur et chef du service de la
-viticulture
-
-Service vétérinaire
-Equarrisseur
-
-Caisse cantonale de
-compensation
-Directeur
-
-Office de l'assuranceinvalidité
-Directeur
-
-DEPARTEMENT DE L'INSTRUCTION PUBLIQUE ET DES AFFAIRES
-CULTURELLES
-Secrétariat général
-Secrétaire général
-
-Service de l'enseignement
-primaire
-Chef du service
-Inspecteur à l'inspection des
-écoles
+Service de la
+cohésion
+multiculturelle
+Chef-fe de service
 
 8
 
-Uniforme
-
 152.511.4
-Exigence
-de la
-nationalité
-suisse
-
-Prestation
-de serment
-
-Domicile
-dans le
-canton
-
-Domicile à
-proximité
-du lieu de
-travail
-
-Certificat
-médical
-
-Professions
-pénibles
-
-Uniforme
-
-Service de l'enseignement
-secondaire
-Chef du service
-
-Service de la formation
-technique et professionnelle
-Chef du service
-Inspecteur des apprentissages
-
-Service de l'enseignement
-universitaire
-Chef du service
-
-Service de la jeunesse
-Chef du service
-
-Service de la culture
-Chef du service
-
-Service de la protection des
-monuments et des sites
-Conservateur
-
-Service et musée
-d'archéologie
-Chef du service
-
-Service des sports
-Chef du service
+Caisse cantonale
+neuchâteloise
+d’assurancechômage
+Directeur-trice
 
 9
