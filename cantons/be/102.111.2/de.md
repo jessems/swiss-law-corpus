@@ -1,10 +1,10 @@
 ---
 jurisdiction: "BE"
 number: "102.111.2"
-title: "Geschäftsordnung des Rats für französischsprachige Angelegenheiten des zweisprachigen Amtsbezirks Biel"
+title: "Geschäftsordnung des Rats für französischsprachige Angelegenheiten des Verwaltungskreises Biel/Bienne"
 lang: "de"
-version: "2014-10-01"
-source: "https://www.lexfind.ch/tolv/134457/de"
+version: "2018-06-01"
+source: "https://www.lexfind.ch/tolv/134460/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24096"
 format: "pdf"
 ---
@@ -14,34 +14,40 @@ format: "pdf"
 102.111.2
 
 Geschäftsordnung des Rats für französischsprachige Angelegenheiten
-des zweisprachigen Amtsbezirks Biel (GO RFB)
-vom 31.08.2006 (Stand 01.10.2014)
+des Verwaltungskreises Biel/Bienne * (GO RFB)
+vom 31.08.2006 (Stand 01.06.2018)
 
-Der Rat für französischsprachige Angelegenheiten des zweisprachigen Amtsbezirks Biel,
-gestützt auf Artikel 40 und Artikel 41 Absatz 4 des Gesetzes vom 13. September 2004 über das Sonderstatut des Berner Juras und über die französischsprachige Minderheit des zweisprachigen Amtsbezirks Biel (Sonderstatutsgesetz, SStG)1),
+Der Rat für französischsprachige Angelegenheiten des Verwaltungskreises
+Biel/Bienne,
+gestützt auf Artikel 40 und Artikel 41 Absatz 4 des Gesetzes vom 13. September 2004 über das Sonderstatut des Berner Juras und über die französischsprachige Minderheit des zweisprachigen Amtsbezirks Biel (Sonderstatutsgesetz, SStG)1), *
 beschliesst:
 
 1 Organisation des Rats für französischsprachige Angelegenheiten
-des zweisprachigen Amtsbezirks Biel (RFB)
+des Verwaltungskreises Biel/Bienne (RFB) *
 1.1 Sitz
 Art. 1
 1
-Der RFB hat seinen Sitz in Biel (Art. 41 Abs. 1 SStG).
+Der Rat für französischsprachige Angelegenheiten des Verwaltungskreises
+Biel/Bienne (RFB) hat seinen Sitz in Biel (Art. 41 Abs. 1 SStG). *
 
-1.2 Büro des RFB
+1.2 Büro des RFB *
 Art. 2
 Zusammensetzung und Wahl des Büros
 1
 Der RFB wählt alle zwei Jahre aus seiner Mitte eine Präsidentin oder einen
-Präsidenten, eine Vizepräsidentin oder einen Vizepräsidenten sowie drei weitere Mitglieder, die alle zusammen das Büro bilden.
+Präsidenten, eine Vizepräsidentin oder einen Vizepräsidenten sowie drei oder
+vier weitere Mitglieder, die alle zusammen das Büro bilden. *
 2
 
 Die Gemeinde Leubringen ist mit mindestens einem Mitglied im Büro vertreten.
+2a
+
+Die 17 deutschsprachigen Gemeinden des Verwaltungskreises Biel/Bienne
+sind zusammen mit mindestens einer Person im Büro vertreten. *
 3
 
 Die Wahl des Büros findet vor Ende Juni statt. Bisherige Mitglieder können
 wiedergewählt werden. *
-
 1)
 
 BSG 102.1
@@ -57,17 +63,17 @@ Vorbereitung und Durchführung der Wahl
 1
 Die scheidende Präsidentin bzw. der scheidende Präsident ist mit Unterstützung des Generalsekretariats für die Vorbereitung und Durchführung der Wahl
 verantwortlich. Sie oder er legt das Datum und den Ort der Wahl fest und stellt
-den Mitgliedern des RFB die Einberufung zur Wahl mindestens zwei Wochen
-im Voraus zu.
+den Mitgliedern des RFB die Einberufung zur Wahl mindestens zehn Tage im
+Voraus zu. *
 2
 
 Wenn die scheidende Präsidentin bzw. der scheidende Präsident nicht mehr
 Mitglied des RFB ist, kommen die Vorbereitung und Durchführung der Wahl
-dem ältesten Mitglied zu.
+dem ältesten Mitglied zu. *
 3
 
 Die Mitglieder des RFB können Kandidatinnen und Kandidaten für die Wahl
-vorschlagen.
+vorschlagen. *
 Art. 4
 Wahlverfahren
 1
@@ -76,7 +82,7 @@ Mitglied hat den Vorsitz solange inne, bis alle Mitglieder des Büros gewählt
 sind.
 2
 
-Der RFB bezeichnet zwei Stimmenzählerinnen oder Stimmenzähler aus seiner Mitte.
+Der RFB bezeichnet zwei Stimmenzählerinnen oder Stimmenzähler aus seiner Mitte. *
 3
 
 Für die Wahlen gilt folgende Reihenfolge: Präsidentin oder Präsident, Vizepräsidentin oder Vizepräsident, übrige Mitglieder des Büros.
@@ -102,8 +108,8 @@ Art. 5
 Präsidentin/Präsident
 1
 Die Präsidentin oder der Präsident
-a
-b
+a*
+b*
 
 beruft die Mitglieder des RFB zu den Plenarsitzungen ein;
 leitet die Plenarsitzungen;
@@ -114,60 +120,55 @@ leitet die Plenarsitzungen;
 
 c*
 
-vertritt den RFB nach aussen, sofern diese Aufgabe nicht dem Bildungsausschuss zukommt;
-d
-zeichnet gemeinsam mit der Generalsekretärin oder dem Generalsekretär
+vertritt den RFB nach aussen, sofern diese Aufgabe nicht der Kommission
+Bildung, Gesundheit und Soziales zukommt;
+d * zeichnet gemeinsam mit der Generalsekretärin oder dem Generalsekretär
 im Namen des RFB;
-e
-leitet das Generalsekretariat des RFB;
+e * leitet das Generalsekretariat des RFB;
 f * informiert die Öffentlichkeit über die Tätigkeiten des RFB, sofern diese
-Aufgabe nicht dem Büro, dem Kulturausschuss, dem Bildungsausschuss
-oder einem Ad-hoc-Ausschuss zukommt.
+Aufgabe nicht einem anderen Organ des RFB übertragen ist.
 2
 Die Vizepräsidentin oder der Vizepräsident nimmt die Stellvertretung der Präsidentin oder des Präsidenten wahr, das älteste Mitglied des RFB jene der Vizepräsidentin oder des Vizepräsidenten.
 Art. 6
 Büro
 1
 Das Büro
-a
+a*
 
 bereitet alle Geschäfte vor, die dem RFB vorgelegt werden, und kann Anträge stellen;
-b
-stellt die Traktandenliste auf und beschliesst das Datum der Plenarsitzungen;
-c * beantragt dem RFB die Zusammensetzung des Kulturausschusses, des
-Bildungsausschusses und der Ad-hoc-Ausschüsse;
-d
-bereitet die Ausgabenbeschlüsse zu Händen des RFB vor;
-e
-unterbreitet dem RFB zu Händen der Staatskanzlei jährlich einen Budgetentwurf.
+b * stellt die Traktandenliste auf und beschliesst das Datum der Plenarsitzungen;
+c * beantragt dem RFB die Zusammensetzung der Kulturkommission, der
+Kommission Bildung, Gesundheit und Soziales und der Ad-hoc-Kommissionen;
+d * bereitet die Ausgabenbeschlüsse zu Händen des RFB vor;
+e* …
 2
 Das Büro ist ermächtigt, Beschlüsse im Namen des RFB zu fassen, *
 a
 
 wenn Dringlichkeit herrscht und es unmöglich oder unverhältnismässig
 scheint, eine ausserordentliche Plenarsitzung einzuberufen;
-b
-wenn es darauf verzichtet, zu einem Geschäft Stellung zu beziehen, weil
-dieses die französischsprachige Bevölkerung des Amtsbezirks Biel nicht
-spezifisch betrifft;
-c * wenn ihm das Plenum oder einer der Ausschüsse die Antrags- oder Entscheidungsbefugnis abtritt.
+b * wenn es darauf verzichtet, zu einem Geschäft Stellung zu beziehen, weil
+dieses die französischsprachige Bevölkerung des Verwaltungskreises
+Biel/Bienne nicht besonders betrifft;
+c * wenn ihm das Plenum oder eine Kommission die Antrags- oder Entscheidungsbefugnis abtritt.
 3
 Die Beschlüsse des Büros im Sinne von Absatz 2 werden dem RFB zur
 Kenntnis gebracht. *
 4
 
-Die drei Mitglieder des Büros, die weder das Präsidium noch das Vizepräsidium innehaben, stellen in ihrer Eigenschaft als Stimmenzählerinnen und Stimmenzähler die Abstimmungsresultate fest.
+Die Mitglieder des Büros, die weder das Präsidium noch das Vizepräsidium
+innehaben, stellen in ihrer Eigenschaft als Stimmenzählerinnen und Stimmenzähler die Abstimmungsresultate fest. *
 
 102.111.2
 
 4
 
-1.4 Rechte und Pflichten der Mitglieder des RFB
+1.4 Rechte und Pflichten der Mitglieder des RFB *
 Art. 7
 1
-Jedes Mitglied des RFB hat das Recht,
-a
-b
+Jedes Mitglied des RFB hat das Recht, *
+a*
+b*
 c
 
 Anträge zu Geschäften zu stellen, die vom RFB behandelt werden;
@@ -178,27 +179,26 @@ d
 zu verlangen, dass über kontroverse Fragen abgestimmt wird.
 2
 Die Mitglieder des RFB unterstehen dem Amtsgeheimnis. Artikel 58 Absatz 1
-des Personalgesetzes (PG) vom 16. September 2004 1) und Artikel 39 des
-Grossratsgesetzes (GRG) vom 8. November 19882) gelten sinngemäss.
+des Personalgesetzes (PG) vom 16. September 2004 1) und Artikel 43 des Gesetzes vom 4. Juni 2013 über den Grossen Rat (Grossratsgesetz, GRG) 2) gelten sinngemäss. *
 
-1.5 Plenarsitzungen des RFB
+1.5 Plenarsitzungen des RFB *
 Art. 8
 Einberufung
 1
 Der RFB kommt mindestens einmal pro Quartal auf Einladung der Präsidentin
-oder des Präsidenten zu einer Plenarsitzung zusammen.
+oder des Präsidenten zu einer Plenarsitzung zusammen. *
 2
 
 Eine Einberufung ist ausserdem möglich
 
-a
+a*
 
-auf Verlangen einer kantonalen Direktion, der Staatskanzlei, der Gemeinde Biel oder der Gemeinde Leubringen,
+auf Verlangen einer kantonalen Direktion, der Staatskanzlei oder einer
+Gemeinde des Verwaltungskreises Biel/Bienne,
 b
 auf Verlangen von mindestens zwei Mitgliedern.
 3
-Die Einladung wird mindestens zehn Tage vor dem Sitzungsdatum zusammen
-mit der Traktandenliste und den nötigen Unterlagen zugestellt.
+Die Einladung wird mindestens eine Woche vor dem Sitzungsdatum zusammen mit der Traktandenliste und den nötigen Unterlagen zugestellt. *
 4
 
 Die Frist zur Einberufung einer Plenarsitzung kann in dringlichen Fällen, namentlich bei ausserordentlichen Plenarsitzungen, verkürzt werden.
@@ -209,10 +209,9 @@ Verhinderungsfall ist die Präsidentin bzw. der Präsident oder das Generalsekre
 Art. 9
 Traktanden
 1
-Der RFB kann nur über traktandierte Gegenstände gültig befinden.
-2
-
-Er kann beschliessen, dass ein bestimmtes Geschäft für eine nächste Plenarsitzung traktandiert werden muss.
+Der RFB kann nur über traktandierte Gegenstände oder über solche, die aus
+terminlichen Gründen zu Beginn der Sitzung auf die Traktandenliste gesetzt
+werden, gültig befinden. *
 1)
 2)
 
@@ -223,31 +222,35 @@ BSG 151.21
 
 102.111.2
 
+2
+
+Er kann beschliessen, dass ein bestimmtes Geschäft für eine nächste Plenarsitzung traktandiert werden muss.
 Art. 10
 
 Nichtöffentlichkeit der Plenarsitzungen und Information der Öffentlichkeit
 1
-Die Plenarsitzungen des RFB sind nicht öffentlich.
+Die Plenarsitzungen des RFB sind nicht öffentlich. *
 2
 
 Die Generalsekretärin oder der Generalsekretär nimmt mit beratender Stimme an den Plenarsitzungen teil.
 3
 
 Die Präsidentin oder der Präsident oder, auf Beschluss des RFB, das Büro
-oder ein Mitglied des RFB informiert die Öffentlichkeit über die Ergebnisse der
-Beratungen, die von allgemeinem Interesse sind.
+oder ein Mitglied des RFB informiert die Öffentlichkeit zu gegebener Zeit über
+die Ergebnisse der Beratungen, die von allgemeinem Interesse sind. *
 4
 
 Absatz 1 bis 3 gelten sinngemäss für die Sitzungen des Büros.
 
 5
 
-Die Sitzungsprotokolle des Büros werden allen Mitgliedern des RFB zugestellt.
+…*
+
 Art. 11
 Vertretungen der Verwaltung, Gäste
 1
 Der RFB und das Büro können Vertreterinnen und Vertreter der Kantonsverwaltung oder der Gemeindeverwaltungen an ihre Sitzungen einladen, namentlich, wenn Geschäfte behandelt werden, welche die Schulkoordination mit der
-Westschweiz und dem Kanton Jura betreffen.
+Westschweiz und dem Kanton Jura betreffen. *
 2
 
 Sie können auch andere Personen einladen, deren Fachmeinung zur Behandlung eines Geschäfts erforderlich ist.
@@ -257,11 +260,12 @@ Die Personen, die gemäss Absatz 1 und 2 an die Sitzungen eingeladen werden, hab
 Art. 12
 Beschlussfähigkeit, Abstimmungen
 1
-Damit der RFB beschlussfähig ist, ist die Anwesenheit der Mehrheit sämtlicher Ratsmitglieder erforderlich.
+Damit das RFB-Plenum beschlussfähig ist, ist die Anwesenheit der Mehrheit
+sämtlicher Ratsmitglieder erforderlich. *
 2
 
 Alle Abstimmungen erfolgen per Handzeichen, ausser, wenn das Plenum im
-Einzelfall eine geheime Abstimmung beschliesst.
+Einzelfall eine geheime Abstimmung beschliesst. *
 3
 
 Die Beschlüsse werden mit der Mehrheit der abgegebenen Stimmen gefasst
@@ -275,123 +279,150 @@ bei Stimmengleichheit den Stichentscheid (Art. 38 Abs. 2 SStG).
 
 6
 
-1.6 Ausschüsse des RFB *
+1.6 Kommissionen des RFB *
 Art. 13
-Kulturausschuss
+Kulturkommission *
 1
-Der RFB bildet aus seiner Mitte einen Kulturausschuss, der sich aus drei bis
-fünf Mitgliedern, wovon mindestens ein Mitglied des Büros, zusammensetzt. *
+Der RFB bildet aus seiner Mitte die Kulturkommission, die sich aus drei bis
+fünf Mitgliedern zusammensetzt. *
 2
 
-Die Mitglieder und die oder der Vorsitzende des Kulturausschusses werden
-durch den RFB ernannt.
+Die Mitglieder und die Präsidentin oder der Präsident der Kulturkommission
+werden durch den RFB ernannt. *
 3
 
-Die Zusammensetzung des Kulturausschusses gilt für die Dauer einer Legislaturperiode. Vakanzen werden für die restliche Dauer der Legislaturperiode
-neu besetzt.
+Die Zusammensetzung der Kulturkommission gilt für die Dauer einer Legislaturperiode. Vakanzen werden für die restliche Dauer der Legislaturperiode neu
+besetzt. *
 4
 
-Die Aufgaben und Befugnisse des Kulturausschusses werden in einem separaten Reglement festgelegt, das durch den RFB erlassen wird.
+Die Aufgaben und Befugnisse der Kulturkommission werden in einem separaten Reglement festgelegt, das durch den RFB erlassen wird. *
 5
 
-Der RFB stützt seine kulturellen Tätigkeiten auf das vom Kulturausschuss erarbeitete Kulturleitbild. *
+Der RFB stützt seine kulturellen Tätigkeiten auf das von der Kulturkommission
+erarbeitete Kulturleitbild. *
 6
 
-Der Kulturausschuss kann die Präsidentin oder den Präsidenten des RFB einladen, mit beratender Stimme an seinen Sitzungen teilzunehmen. *
-Art. 14
-Ad-hoc-Ausschüsse
+Die Kulturkommission kann die Präsidentin oder den Präsidenten oder andere
+Mitglieder des RFB einladen, mit beratender Stimme an ihren Sitzungen teilzunehmen. *
+Art. 13a * Kommission Institutionen und kommunale Zweisprachigkeit
 1
-Der RFB kann zur Prüfung oder Vorbereitung bestimmter Geschäfte aus seiner Mitte Ad-hoc-Ausschüsse bilden.
+Der RFB setzt in Absprache mit den Gemeinden Biel und Leubringen eine
+ständige Kommission ein, die das Handeln des RFB mit den regionalen Institutionen und mit den zweisprachigen Gemeinden koordiniert.
 2
 
-Die Mitglieder und die oder der Vorsitzende der Ad-hoc-Ausschüsse werden
-durch den RFB ernannt.
+Diese Kommission, die ein gemischtes Organ zwischen dem RFB und diesen
+beiden Einwohnergemeinden ist, wählt ihren Namen und ihre Aufgaben und organisiert sich selbst.
+Art. 14
+Ad-hoc-Kommissionen *
+1
+Der RFB kann zur Prüfung oder Vorbereitung bestimmter Geschäfte aus seiner Mitte Ad-hoc-Kommissionen bilden. *
+2
+
+Die Mitglieder und die Präsidentin oder der Präsident der Ad-hoc-Kommissionen werden durch den RFB ernannt. *
 3
 
-Die Ad-hoc-Ausschüsse gelten, sobald sie den ihnen übertragenen Auftrag erfüllt haben oder spätestens am Ende einer Legislaturperiode, als aufgelöst.
-Art. 15
-Bildungsausschuss *
-1
-Der RFB bildet aus seiner Mitte den Bildungsausschuss, der ihn bei seinen interkantonalen Beziehungen vertritt und bildungsrelevante Geschäfte behandelt. *
-2
-
-Der Bildungsausschuss setzt sich aus drei bis fünf Mitgliedern zusammen,
-wovon mindestens eines aus dem Büro, und vertritt den RFB in den interkantonalen Beziehungen gemäss Artikel 45 SStG und Artikel 16 bis 18 der Verordnung vom 2. November 2005 über das Sonderstatut des Berner Juras und über
-die französischsprachige Minderheit des zweisprachigen Amtsbezirks Biel
-(Sonderstatutsverordnung, SStV)1). *
-1)
-
-BSG 102.111
+Die Ad-hoc-Kommissionen gelten, sobald sie den ihnen übertragenen Auftrag
+erfüllt haben oder spätestens am Ende einer Legislaturperiode, als aufgelöst. *
 
 7
 
 102.111.2
 
+Art. 15
+Kommission Bildung, Gesundheit und Soziales *
+1
+Der RFB bildet aus seiner Mitte die Kommission Bildung, Gesundheit und
+Soziales, die ihn bei seinen interkantonalen Beziehungen vertritt und Geschäfte im Zusammenhang mit den Bereichen Bildung, Gesundheit und Soziales behandelt. *
+2
+
+Die Kommission Bildung, Gesundheit und Soziales setzt sich aus drei bis fünf
+Mitgliedern zusammen und vertritt den RFB in den interkantonalen Beziehungen gemäss Artikel 45 SStG und Artikel 16 bis 18 der Verordnung vom 2. No vember 2005 über das Sonderstatut des Berner Juras und über die französischsprachige Minderheit des zweisprachigen Amtsbezirks Biel (Sonderstatutsverordnung, SStV)1). *
 3
 
-Der Bildungsausschuss kann seine Vorsitzende oder seinen Vorsitzenden im
-Einzelfall ermächtigen, den RFB in seinen interkantonalen Beziehungen zu vertreten. *
+Die Kommission Bildung, Gesundheit und Soziales kann ihre Präsidentin oder
+ihren Präsidenten im Einzelfall ermächtigen, den RFB in seinen interkantonalen
+Beziehungen zu vertreten. *
 4
 
-Die Bestimmungen von Artikel 13 Absatz 2 bis 4 gelten sinngemäss für den
-Bildungsausschuss. *
+Die Bestimmungen von Artikel 13 Absatz 2 bis 4 gelten sinngemäss für diese
+Kommission. *
 5
 
-Der Bildungsausschuss kann die Präsidentin oder den Präsidenten des RFB
-einladen, mit beratender Stimme an seinen Sitzungen teilzunehmen. *
+Die Kommission Bildung, Gesundheit und Soziales kann die Präsidentin oder
+den Präsidenten sowie weitere Mitglieder des RFB einladen, mit beratender
+Stimme an ihren Sitzungen teilzunehmen. *
 Art. 16
 Vertretung der politischen Kräfte
 1
-Der RFB sorgt dafür, dass die politischen Kräfte im Büro, im Kulturausschuss,
-im Bildungsausschuss und in den Ad-hoc-Ausschüssen angemessen vertreten
-sind. *
+Der RFB sorgt dafür, dass die politischen Kräfte im Büro, in der Kulturkommission, in der Kommission Bildung, Gesundheit und Soziales sowie in den Adhoc-Kommissionen angemessen vertreten sind. *
 Art. 17
 Nichtöffentlichkeit der Sitzungen und Information der Öffentlichkeit
 1
 Die Bestimmungen von Artikel 10 über die Nichtöffentlichkeit der Plenarsitzungen und die Information der Öffentlichkeit gelten sinngemäss für die Sitzungen
-des Kulturausschusses, des Bildungsausschusses und der Ad-hoc-Ausschüsse. *
-Art. 18
-Vertretungen der Verwaltung, Gäste
-1
-Die Bestimmungen von Artikel 11 über die Einladung von Vertreterinnen und
-Vertretern der Kantonsverwaltung oder der Gemeindeverwaltungen an die Plenarsitzungen gelten sinngemäss für die Sitzungen des Kulturausschusses, des
-Bildungsausschusses und der Ad-hoc-Ausschüsse. *
-Art. 19
-Beschlussfähigkeit, Abstimmungen
-1
-Die Bestimmungen von Artikel 12 über die Beschlussfähigkeit und die Abstimmungen im Plenum gelten sinngemäss für die Sitzungen des Kulturausschusses, des Bildungsausschusses und der Ad-hoc-Ausschüsse. *
+der Kulturkommission, der Kommission Bildung, Gesundheit und Soziales,
+der Kommission Institutionen und kommunale Zweisprachigkeit sowie der Adhoc-Kommissionen. *
 
-1.7 Beizug von Sachverständigen und Fachleuten
-Art. 20
-1
-Das Plenum, das Büro, der Kulturausschuss, der Bildungsausschuss und die
-Ad-hoc-Ausschüsse können im Rahmen der finanziellen Mittel, die in ihrem
-Budget zur Verfügung stehen, Sachverständige und Fachleute mit der Prüfung
-bestimmter Angelegenheiten beauftragen. *
+1)
+
+BSG 102.111
 
 102.111.2
 
 8
 
+Art. 18
+Vertretungen der Verwaltung, Gäste
+1
+Die Bestimmungen von Artikel 11 über die Einladung von Vertreterinnen und
+Vertretern der Kantonsverwaltung oder der Gemeindeverwaltungen oder von
+weiteren Personen an die Plenarsitzungen gelten sinngemäss für die Sitzungen der Kulturkommission, der Kommission Bildung, Gesundheit und Soziales,
+der Kommission Institutionen und kommunale Zweisprachigkeit sowie der Adhoc-Kommissionen. *
+Art. 19
+Abstimmungen *
+1
+Die Bestimmungen von Artikel 12 Absatz 2 bis 4 gelten sinngemäss für die
+Sitzungen der Kulturkommission, der Kommission Bildung, Gesundheit und
+Soziales sowie der Ad-hoc-Kommissionen. *
+
+1.7 Beizug von Sachverständigen und Fachleuten
+Art. 20
+1
+Das Plenum, das Büro, die Kulturkommission, die Kommission Bildung, Gesundheit und Soziales sowie die Ad-hoc-Kommissionen können im Rahmen
+der finanziellen Mittel, die im Budget der Staatskanzlei für den RFB zur Verfügung stehen, Sachverständige und Fachleute mit der Prüfung bestimmter
+Angelegenheiten beauftragen. *
 2
 
 Die Teilnahme von Sachverständigen und Fachleuten an den Sitzungen der
 auftraggebenden Organe richtet sich nach Artikel 11.
 
-2 Entschädigung der Mitglieder des RFB
+2 Entschädigung der Mitglieder des RFB *
 Art. 21
 Sitzungsgelder
 1
-Die Mitglieder des RFB erhalten eine Sitzungsgeld in der Höhe von
+Die Mitglieder des RFB erhalten eine Sitzungsgeld in der Höhe von *
 a * 200 Franken für eine halbtägige Sitzung,
 b * 300 Franken für eine ganztätige Sitzung.
 2
-Die Sitzungsgelder werden ausgerichtet für die Teilnahme an den Plenarsitzungen sowie an den Sitzungen des Büros, des Kulturausschusses, des Bildungsausschusses und der Ad-hoc-Ausschüsse. *
+Die Sitzungsgelder werden ausgerichtet für die Teilnahme an den Plenarsitzungen sowie an den Sitzungen des Büros, der Kulturkommission, der Kommission Bildung, Gesundheit und Soziales sowie der Ad-hoc-Kommissionen. *
+2a
+
+Die Sitzungsgelder für die Teilnahme an den Sitzungen der Kommission Institutionen und kommunale Zweisprachigkeit werden nur an diejenigen Mitglieder ausgerichtet, die als Vertreterinnen und Vertreter des RFB in der Kommission Einsitz haben. *
+
+9
+
+102.111.2
+
 3
 
-Die Präsidentin oder der Präsident des RFB sowie die Vorsitzenden des Kulturausschusses, des Bildungsausschusses und der Ad-hoc-Ausschüsse erhalten ein doppeltes Sitzungsgeld. Dies gilt auch für die Vizepräsidentin oder den
-Vizepräsidenten sowie die Vizevorsitzenden, die eine Sitzung tatsächlich
-leiten. *
+Die Präsidentin oder der Präsident des RFB sowie die Präsidentinnen und
+Präsidenten der Kulturkommission, der Kommission Bildung, Gesundheit und
+Soziales und der Ad-hoc-Kommissionen erhalten ein doppeltes Sitzungsgeld.
+Dies gilt auch für die Vizepräsidentinnen oder Vizepräsidenten, die eine Sitzung tatsächlich leiten. *
+3a
+
+Die Präsidentin oder der Präsident der Kommission Institutionen und kommunale Zweisprachigkeit erhält ein doppeltes Sitzungsgeld, sofern sie oder er
+als Vertreterin oder Vertreter des RFB in der Kommission Einsitz hat. Dies gilt
+auch für die Vizepräsidentin oder den Vizepräsidenten, die oder der eine Sitzung tatsächlich leitet. *
 Art. 22
 Reiseentschädigung
 1
@@ -403,7 +434,23 @@ Art. 23
 1
 Der RFB kann zu Geschäften, die für die Zweisprachigkeit und vor allem für
 die französischsprachige Bevölkerung der Stadt Biel von besonderer Bedeutung sind und die ihm vom Gemeinderat oder vom Stadtrat unterbreitet werden,
-Stellungnahmen abgeben (politische Mitwirkung). 1)
+Stellungnahmen abgeben (politische Mitwirkung). 1) *
+Art. 23a *
+1
+Gemäss Artikel 8 der Versuchsverordnung vom 21. Juni 2017 über die Erweiterung des Wirkungskreises des Rats für französischsprachige Angelegenheiten des zweisprachigen Amtsbezirks Biel auf den Verwaltungskreis Biel/Bienne
+(RFB VV)2) können die Gemeinden des Verwaltungskreises Biel/Bienne dem
+RFB gegen Bezahlung weitere Aufgaben zuweisen.
+
+1)
+
+2)
+
+Artikel 5 des Reglements des Stadtrats von Biel vom 14. Dezember 2005 über den Rat für französischsprachige Angelegenheiten (SGR 102.1).
+BSG 102.111.20
+
+102.111.2
+
+10
 
 4 Generalsekretariat
 Art. 24
@@ -412,71 +459,81 @@ Aufgaben
 Die Generalsekretärin oder der Generalsekretär hat folgende Aufgaben:
 a*
 
-1)
-
-Unterstützen und Beraten des RFB, der Präsidentin oder des Präsidenten, des Büros, des Kulturausschusses, des Bildungsausschusses sowie
-der Ad-hoc-Ausschüsse bei der Behandlung ihrer Geschäfte;
-
-Artikel 5 des Reglements des Stadtrats von Biel vom 14. Dezember 2005 über den Rat für französischsprachige Angelegenheiten (SGR 102.1).
-
-9
-
-102.111.2
-
-b*
-
-Sitzungsorganisation und Protokollführung für das Plenum, das Büro, den
-Kulturausschuss, den Bildungsausschuss und die Ad-hoc-Ausschüsse;
-Prüfung aller Geschäfte, die dem RFB unterbreitet werden, Durchführung
+Unterstützen und Beraten des RFB, der Präsidentin oder des Präsidenten, des Büros, der Kulturkommission, der Kommission Bildung, Gesundheit und Soziales, der Kommission Institutionen und kommunale Zweisprachigkeit sowie der Ad-hoc-Kommissionen bei der Behandlung ihrer
+Geschäfte;
+b * Sitzungsorganisation und Protokollführung für das Plenum, das Büro, die
+Kulturkommission, die Kommission Bildung, Gesundheit und Soziales, die
+Kommission Institutionen und kommunale Zweisprachigkeit sowie die Adhoc-Kommissionen;
+c * Prüfung aller Geschäfte, die dem RFB unterbreitet werden, Durchführung
 aller erforderlichen Nachforschungen und Vorbereitung der Beschlüsse in
 Absprache mit dem Büro und dem Plenum;
+d
 Verfassen der Entwürfe der Stellungnahmen, die im Rahmen der politischen Mitwirkung abgegeben werden;
-Prüfen, gemeinsam mit dem Generalsekretariat des Bernjurassischen
+e * Prüfen, gemeinsam mit dem Generalsekretariat des Bernjurassischen
 Rats (BJR) und in Zusammenarbeit mit der Französischsprachigen Koordinationskonferenz der Erziehungsdirektion (FRAKO), der Geschäfte mit
 Bezug auf die Schulkoordination mit der Westschweiz und dem Kanton
 Jura;
-Unterhalten der Beziehungen und Sicherstellen der Zusammenarbeit des
-RFB mit dem Bernjurassischen Rat, der Kantonsverwaltung, den Gemeindeverwaltungen von Biel und Leubringen, dem Forum für die Zweisprachigkeit und anderen öffentlichen oder privaten Organisationen und Vereinigungen;
-Verfassen des jährlichen Tätigkeitsberichts des RFB;
+f * Unterhalten der Beziehungen und Sicherstellen der Zusammenarbeit des
+RFB mit dem BJR, der Kantonsverwaltung, den Gemeindeverwaltungen
+von Biel und Leubringen, dem Forum für die Zweisprachigkeit und anderen öffentlichen oder privaten Organisationen und Vereinigungen;
+g * Verfassen des jährlichen Tätigkeitsberichts des RFB;
+h
 Organisieren der Kontakte zu den Medien, Sicherstellen, dass sie gemäss
 den Weisungen des zuständigen Organs informiert werden, und Verfassen der Medienmitteilungen;
-Verwalten des Betriebsbudgets, Führen der Buchhaltung des RFB und
+i * Verwalten des Betriebsbudgets, Führen der Buchhaltung des RFB und
 dem RFB jährlich einen Budgetentwurf zu Händen der Staatskanzlei vorlegen;
-Gewährleistung des Betriebs und Führen des Archivs des RFB;
-Ausführen weiterer Aufgaben, die ihr oder ihm von der Präsidentin, vom
-Präsidenten, vom Büro oder vom Plenum zugewiesen werden.
+k * Gewährleistung des Betriebs und Führen des Archivs des RFB;
+l * Ausführen weiterer Aufgaben, die ihr oder ihm von der Präsidentin, vom
+Präsidenten, vom Büro oder vom Plenum zugewiesen werden;
+m * dem RFB jährlich eine Liste mit politischen Zielen vorlegen sowie deren
+Begleitung und soweit möglich deren Realisierung sicherstellen;
 
-c
-d
-e
+11
 
-f
+102.111.2
 
-g
-h
-i
-k
-l
+n*
+
+Koordinieren einer ständigen Arbeitsgruppe zur partnerschaftlich vernetzten Unterstützung der zwei- und französischsprachigen Berufsbildung in
+Biel;
+Sicherstellen regelmässiger Kontakte mit den Grossrätinnen und Grossräten aus dem Wahlkreis Biel/Bienne (wenn möglich und wenn nötig vor jeder Grossratssession);
+soweit möglich Unterstützung, Beratung und Stärkung der soziokulturellen
+Institutionen und Organisationen des Verwaltungskreises Biel/Bienne im
+Zusammenhang mit der Zweisprachigkeit und den französischsprachigen
+Angelegenheiten;
+Sicherstellen der Organisation der RFB-Wahlen bei jedem Legislaturwechsel sowie der Ergänzungswahlen;
+Einreichen und Vertreten der Beitragsgesuche im Rahmen des eidgenössischen Sprachengesetzes (Hilfen an mehrsprachige Kantone);
+Verwaltung und Verantwortung des RFB-Fonds gemäss GO und unter der
+Supervision des RFB;
+Vertreten des RFB in Arbeitsgruppen, bei Veranstaltungen und in Projektorganisationen.
+
+o*
+p*
+
+q*
+r*
+s*
+t*
 
 Art. 25
 Stellung
 1
 Die Generalsekretärin oder der Generalsekretär ist administrativ dem Amt für
-Sprachen- und Rechtsdienste der Staatskanzlei des Kantons Bern angegliedert. Sie oder er ist bei der Ausübung ihrer oder seiner Funktion unabhängig,
-nur dem RFB sowie dessen Präsidentin oder Präsidenten Rechenschaft schuldig und arbeitet nach deren bzw. dessen Weisungen.
+Zweisprachigkeit, Gesetzgebung und Ressourcen (AZGR) der Staatskanzlei
+des Kantons Bern angegliedert. Sie oder er ist bei der Ausübung ihrer oder seiner Funktion unabhängig, nur dem RFB sowie dessen Präsidentin oder Präsidenten Rechenschaft schuldig und arbeitet nach deren bzw. dessen Weisungen. *
 2
 
 Das periodische Mitarbeitergespräch findet unter der Leitung der Vorsteherin
-oder des Vorstehers des Amts für Sprachen- und Rechtsdienste der Staatskanzlei statt.
+oder des Vorstehers des Amt für Zweisprachigkeit, Gesetzgebung und Ressourcen (AZGR) der Staatskanzlei statt. *
+
+5 Zusammenarbeit mit dem Bernjurassischen Rat *
+Art. 26
+1
+Die Beziehungen zwischen dem RFB und dem BJR sowie ihre Zusammenarbeit sind in einem von den beiden Räten gemeinsam verabschiedeten Reglement festgelegt. *
 
 102.111.2
 
-10
-
-5 Zusammenarbeit mit dem Bernjurassischen Rat (BJR)
-Art. 26
-1
-Die Beziehungen zwischen dem RFB und dem BJR sowie ihre Zusammenarbeit sind in einem von den beiden Räten gemeinsam verabschiedeten Reglement festgelegt.
+12
 
 6 Schlussbestimmung
 Art. 27
@@ -490,7 +547,7 @@ Amtsbezirks Biel
 Die Präsidentin: Sermet-Nicolet
 Der Generalsekretär ad interim: Caussignac
 
-11
+13
 
 102.111.2
 
@@ -534,6 +591,10 @@ Beschluss
 10.09.2014
 10.09.2014
 10.09.2014
+26.03.2018
+26.03.2018
+26.03.2018
+26.03.2018
 
 Inkrafttreten
 01.09.2006
@@ -574,6 +635,10 @@ Inkrafttreten
 01.10.2014
 01.10.2014
 01.10.2014
+01.06.2018
+01.06.2018
+01.06.2018
+01.06.2018
 
 Element
 Erlass
@@ -614,6 +679,10 @@ Art. 21 Abs. 2
 Art. 21 Abs. 3
 Art. 24 Abs. 1, a
 Art. 24 Abs. 1, b
+Erlasstitel
+Ingress
+Titel 1
+Art. 1 Abs. 1
 
 Änderung
 Erstfassung
@@ -654,146 +723,682 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
+geändert
 
 BAG-Fundstelle
 16-022
--
+18-034
+18-034
+18-034
+18-034
 
 102.111.2
+Beschluss
+26.03.2018
+26.03.2018
+26.03.2018
+26.03.2018
+26.03.2018
+26.03.2018
+26.03.2018
+26.03.2018
+26.03.2018
+26.03.2018
+26.03.2018
+26.03.2018
+26.03.2018
+26.03.2018
+26.03.2018
+26.03.2018
+26.03.2018
+26.03.2018
+26.03.2018
+26.03.2018
+26.03.2018
+26.03.2018
+26.03.2018
+26.03.2018
+26.03.2018
+26.03.2018
+26.03.2018
+26.03.2018
+26.03.2018
+26.03.2018
+26.03.2018
+26.03.2018
+26.03.2018
+26.03.2018
+26.03.2018
+26.03.2018
+26.03.2018
+26.03.2018
+26.03.2018
+26.03.2018
+26.03.2018
+26.03.2018
+26.03.2018
+26.03.2018
+26.03.2018
 
-12
+14
+Inkrafttreten
+01.06.2018
+01.06.2018
+01.06.2018
+01.06.2018
+01.06.2018
+01.06.2018
+01.06.2018
+01.06.2018
+01.06.2018
+01.06.2018
+01.06.2018
+01.06.2018
+01.06.2018
+01.06.2018
+01.06.2018
+01.06.2018
+01.06.2018
+01.06.2018
+01.06.2018
+01.06.2018
+01.06.2018
+01.06.2018
+01.06.2018
+01.06.2018
+01.06.2018
+01.06.2018
+01.06.2018
+01.06.2018
+01.06.2018
+01.06.2018
+01.06.2018
+01.06.2018
+01.06.2018
+01.06.2018
+01.06.2018
+01.06.2018
+01.06.2018
+01.06.2018
+01.06.2018
+01.06.2018
+01.06.2018
+01.06.2018
+01.06.2018
+01.06.2018
+01.06.2018
+
+Element
+Titel 1.2
+Art. 2 Abs. 1
+Art. 2 Abs. 2a
+Art. 3 Abs. 1
+Art. 3 Abs. 2
+Art. 3 Abs. 3
+Art. 4 Abs. 2
+Art. 4 Abs. 6
+Art. 4 Abs. 7
+Art. 5 Abs. 1, a
+Art. 5 Abs. 1, b
+Art. 5 Abs. 1, c
+Art. 5 Abs. 1, d
+Art. 5 Abs. 1, e
+Art. 5 Abs. 1, f
+Art. 6 Abs. 1, a
+Art. 6 Abs. 1, b
+Art. 6 Abs. 1, c
+Art. 6 Abs. 1, d
+Art. 6 Abs. 1, e
+Art. 6 Abs. 2
+Art. 6 Abs. 2, b
+Art. 6 Abs. 2, c
+Art. 6 Abs. 3
+Art. 6 Abs. 4
+Titel 1.4
+Art. 7 Abs. 1
+Art. 7 Abs. 1, a
+Art. 7 Abs. 1, b
+Art. 7 Abs. 2
+Titel 1.5
+Art. 8 Abs. 1
+Art. 8 Abs. 2, a
+Art. 8 Abs. 3
+Art. 8 Abs. 5
+Art. 9 Abs. 1
+Art. 10 Abs. 1
+Art. 10 Abs. 3
+Art. 10 Abs. 5
+Art. 11 Abs. 1
+Art. 12 Abs. 1
+Art. 12 Abs. 2
+Titel 1.6
+Art. 13
+Art. 13 Abs. 1
+
+Änderung
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+
+BAG-Fundstelle
+18-034
+18-034
+18-034
+18-034
+18-034
+18-034
+18-034
+18-034
+18-034
+18-034
+18-034
+18-034
+18-034
+18-034
+18-034
+18-034
+18-034
+18-034
+18-034
+18-034
+18-034
+18-034
+18-034
+18-034
+18-034
+18-034
+18-034
+18-034
+18-034
+18-034
+18-034
+18-034
+18-034
+18-034
+18-034
+18-034
+18-034
+18-034
+18-034
+18-034
+18-034
+18-034
+18-034
+18-034
+18-034
+
+15
+Beschluss
+26.03.2018
+26.03.2018
+26.03.2018
+26.03.2018
+26.03.2018
+26.03.2018
+26.03.2018
+26.03.2018
+26.03.2018
+26.03.2018
+26.03.2018
+26.03.2018
+26.03.2018
+26.03.2018
+26.03.2018
+26.03.2018
+26.03.2018
+26.03.2018
+26.03.2018
+26.03.2018
+26.03.2018
+26.03.2018
+26.03.2018
+26.03.2018
+26.03.2018
+26.03.2018
+26.03.2018
+26.03.2018
+26.03.2018
+26.03.2018
+26.03.2018
+26.03.2018
+26.03.2018
+26.03.2018
+26.03.2018
+26.03.2018
+26.03.2018
+26.03.2018
+26.03.2018
+26.03.2018
+26.03.2018
+26.03.2018
+26.03.2018
+26.03.2018
+26.03.2018
+
+102.111.2
+Inkrafttreten
+01.06.2018
+01.06.2018
+01.06.2018
+01.06.2018
+01.06.2018
+01.06.2018
+01.06.2018
+01.06.2018
+01.06.2018
+01.06.2018
+01.06.2018
+01.06.2018
+01.06.2018
+01.06.2018
+01.06.2018
+01.06.2018
+01.06.2018
+01.06.2018
+01.06.2018
+01.06.2018
+01.06.2018
+01.06.2018
+01.06.2018
+01.06.2018
+01.06.2018
+01.06.2018
+01.06.2018
+01.06.2018
+01.06.2018
+01.06.2018
+01.06.2018
+01.06.2018
+01.06.2018
+01.06.2018
+01.06.2018
+01.06.2018
+01.06.2018
+01.06.2018
+01.06.2018
+01.06.2018
+01.06.2018
+01.06.2018
+01.06.2018
+01.06.2018
+01.06.2018
+
+Element
+Art. 13 Abs. 2
+Art. 13 Abs. 3
+Art. 13 Abs. 4
+Art. 13 Abs. 5
+Art. 13 Abs. 6
+Art. 13a
+Art. 14
+Art. 14 Abs. 1
+Art. 14 Abs. 2
+Art. 14 Abs. 3
+Art. 15
+Art. 15 Abs. 1
+Art. 15 Abs. 2
+Art. 15 Abs. 3
+Art. 15 Abs. 4
+Art. 15 Abs. 5
+Art. 16 Abs. 1
+Art. 17 Abs. 1
+Art. 18 Abs. 1
+Art. 19
+Art. 19 Abs. 1
+Art. 20 Abs. 1
+Titel 2
+Art. 21 Abs. 1
+Art. 21 Abs. 2
+Art. 21 Abs. 2a
+Art. 21 Abs. 3
+Art. 21 Abs. 3a
+Art. 22 Abs. 1
+Art. 23 Abs. 1
+Art. 23a
+Art. 24 Abs. 1, a
+Art. 24 Abs. 1, b
+Art. 24 Abs. 1, c
+Art. 24 Abs. 1, e
+Art. 24 Abs. 1, f
+Art. 24 Abs. 1, g
+Art. 24 Abs. 1, i
+Art. 24 Abs. 1, k
+Art. 24 Abs. 1, l
+Art. 24 Abs. 1, m
+Art. 24 Abs. 1, n
+Art. 24 Abs. 1, o
+Art. 24 Abs. 1, p
+Art. 24 Abs. 1, q
+
+Änderung
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+Titel geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+
+BAG-Fundstelle
+18-034
+18-034
+18-034
+18-034
+18-034
+18-034
+18-034
+18-034
+18-034
+18-034
+18-034
+18-034
+18-034
+18-034
+18-034
+18-034
+18-034
+18-034
+18-034
+18-034
+18-034
+18-034
+18-034
+18-034
+18-034
+18-034
+18-034
+18-034
+18-034
+18-034
+18-034
+18-034
+18-034
+18-034
+18-034
+18-034
+18-034
+18-034
+18-034
+18-034
+18-034
+18-034
+18-034
+18-034
+18-034
+
+102.111.2
+Beschluss
+26.03.2018
+26.03.2018
+26.03.2018
+26.03.2018
+26.03.2018
+26.03.2018
+26.03.2018
+
+16
+Inkrafttreten
+01.06.2018
+01.06.2018
+01.06.2018
+01.06.2018
+01.06.2018
+01.06.2018
+01.06.2018
+
+Element
+Art. 24 Abs. 1, r
+Art. 24 Abs. 1, s
+Art. 24 Abs. 1, t
+Art. 25 Abs. 1
+Art. 25 Abs. 2
+Titel 5
+Art. 26 Abs. 1
+
+Änderung
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+
+BAG-Fundstelle
+18-034
+18-034
+18-034
+18-034
+18-034
+18-034
+18-034
+
+17
+
+102.111.2
 
 Änderungstabelle - nach Artikel
 Element
 Erlass
+Erlasstitel
+Ingress
+Titel 1
+Art. 1 Abs. 1
+Titel 1.2
+Art. 2 Abs. 1
+Art. 2 Abs. 2a
 Art. 2 Abs. 3
+Art. 3 Abs. 1
+Art. 3 Abs. 2
+Art. 3 Abs. 3
+Art. 4 Abs. 2
+Art. 4 Abs. 6
 Art. 4 Abs. 6
 Art. 4 Abs. 7
+Art. 4 Abs. 7
+Art. 5 Abs. 1, a
+Art. 5 Abs. 1, b
 Art. 5 Abs. 1, c
+Art. 5 Abs. 1, c
+Art. 5 Abs. 1, d
+Art. 5 Abs. 1, e
 Art. 5 Abs. 1, f
+Art. 5 Abs. 1, f
+Art. 6 Abs. 1, a
+Art. 6 Abs. 1, b
 Art. 6 Abs. 1, c
+Art. 6 Abs. 1, c
+Art. 6 Abs. 1, d
+Art. 6 Abs. 1, e
 Art. 6 Abs. 2
+Art. 6 Abs. 2
+Art. 6 Abs. 2, b
+Art. 6 Abs. 2, c
 Art. 6 Abs. 2, c
 Art. 6 Abs. 2, c
 Art. 6 Abs. 3
-Art. 8 Abs. 5
-Titel 1.6
-Art. 13 Abs. 1
-Art. 13 Abs. 1
-Art. 13 Abs. 5
-Art. 13 Abs. 6
-Art. 15
-Art. 15 Abs. 1
-Art. 15 Abs. 2
-Art. 15 Abs. 2
-Art. 15 Abs. 3
-Art. 15 Abs. 4
-Art. 15 Abs. 5
-Art. 15 Abs. 5
-Art. 16 Abs. 1
-Art. 16 Abs. 1
-Art. 17 Abs. 1
-Art. 18 Abs. 1
-Art. 19 Abs. 1
-Art. 20 Abs. 1
-Art. 21 Abs. 1, a
-Art. 21 Abs. 1, b
-Art. 21 Abs. 2
-Art. 21 Abs. 3
-Art. 22 Abs. 1
-Art. 24 Abs. 1, a
-Art. 24 Abs. 1, b
+Art. 6 Abs. 3
+Art. 6 Abs. 4
+Titel 1.4
+Art. 7 Abs. 1
 
 Beschluss
 31.08.2006
+26.03.2018
+26.03.2018
+26.03.2018
+26.03.2018
+26.03.2018
+26.03.2018
+26.03.2018
 31.03.2010
+26.03.2018
+26.03.2018
+26.03.2018
+26.03.2018
 27.05.2013
+26.03.2018
 27.05.2013
+26.03.2018
+26.03.2018
+26.03.2018
 10.09.2014
+26.03.2018
+26.03.2018
+26.03.2018
 10.09.2014
+26.03.2018
+26.03.2018
+26.03.2018
 10.09.2014
+26.03.2018
+26.03.2018
+26.03.2018
 07.02.2007
+26.03.2018
+26.03.2018
 31.03.2010
 05.09.2012
+26.03.2018
 07.02.2007
-31.03.2010
-10.09.2014
-27.05.2013
-10.09.2014
-31.03.2010
-05.09.2012
-10.09.2014
-10.09.2014
-27.05.2013
-10.09.2014
-10.09.2014
-10.09.2014
-05.09.2012
-10.09.2014
-31.03.2010
-10.09.2014
-10.09.2014
-10.09.2014
-10.09.2014
-10.09.2014
-19.05.2014
-19.05.2014
-10.09.2014
-10.09.2014
-19.05.2014
-10.09.2014
-10.09.2014
+26.03.2018
+26.03.2018
+26.03.2018
+26.03.2018
 
 Inkrafttreten
 01.09.2006
+01.06.2018
+01.06.2018
+01.06.2018
+01.06.2018
+01.06.2018
+01.06.2018
+01.06.2018
 31.03.2010
+01.06.2018
+01.06.2018
+01.06.2018
+01.06.2018
 27.05.2013
+01.06.2018
 27.05.2013
+01.06.2018
+01.06.2018
+01.06.2018
 01.10.2014
+01.06.2018
+01.06.2018
+01.06.2018
 01.10.2014
+01.06.2018
+01.06.2018
+01.06.2018
 01.10.2014
+01.06.2018
+01.06.2018
+01.06.2018
 07.02.2007
+01.06.2018
+01.06.2018
 31.03.2010
 05.09.2012
+01.06.2018
 07.02.2007
-31.03.2010
-01.10.2014
-27.05.2013
-01.10.2014
-31.03.2010
-05.09.2012
-01.10.2014
-01.10.2014
-27.05.2013
-01.10.2014
-01.10.2014
-01.10.2014
-05.09.2012
-01.10.2014
-31.03.2010
-01.10.2014
-01.10.2014
-01.10.2014
-01.10.2014
-01.10.2014
-01.06.2014
-01.06.2014
-01.10.2014
-01.10.2014
-01.06.2014
-01.10.2014
-01.10.2014
+01.06.2018
+01.06.2018
+01.06.2018
+01.06.2018
 
 Änderung
 Erstfassung
 geändert
-eingefügt
-eingefügt
 geändert
 geändert
 geändert
-eingefügt
-eingefügt
 geändert
 geändert
 eingefügt
@@ -801,19 +1406,251 @@ geändert
 geändert
 geändert
 geändert
+geändert
 eingefügt
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+eingefügt
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+
+BAG-Fundstelle
+16-022
+18-034
+18-034
+18-034
+18-034
+18-034
+18-034
+18-034
+18-034
+18-034
+18-034
+18-034
+18-034
+18-034
+18-034
+18-034
+18-034
+18-034
+18-034
+18-034
+18-034
+18-034
+18-034
+18-034
+18-034
+18-034
+18-034
+18-034
+18-034
+18-034
+18-034
+18-034
+
+102.111.2
+Element
+Art. 7 Abs. 1, a
+Art. 7 Abs. 1, b
+Art. 7 Abs. 2
+Titel 1.5
+Art. 8 Abs. 1
+Art. 8 Abs. 2, a
+Art. 8 Abs. 3
+Art. 8 Abs. 5
+Art. 8 Abs. 5
+Art. 9 Abs. 1
+Art. 10 Abs. 1
+Art. 10 Abs. 3
+Art. 10 Abs. 5
+Art. 11 Abs. 1
+Art. 12 Abs. 1
+Art. 12 Abs. 2
+Titel 1.6
+Titel 1.6
+Art. 13
+Art. 13 Abs. 1
+Art. 13 Abs. 1
+Art. 13 Abs. 1
+Art. 13 Abs. 2
+Art. 13 Abs. 3
+Art. 13 Abs. 4
+Art. 13 Abs. 5
+Art. 13 Abs. 5
+Art. 13 Abs. 6
+Art. 13 Abs. 6
+Art. 13a
+Art. 14
+Art. 14 Abs. 1
+Art. 14 Abs. 2
+Art. 14 Abs. 3
+Art. 15
+Art. 15
+Art. 15 Abs. 1
+Art. 15 Abs. 1
+Art. 15 Abs. 2
+Art. 15 Abs. 2
+Art. 15 Abs. 2
+Art. 15 Abs. 3
+Art. 15 Abs. 3
+Art. 15 Abs. 4
+Art. 15 Abs. 4
+
+18
+Beschluss
+26.03.2018
+26.03.2018
+26.03.2018
+26.03.2018
+26.03.2018
+26.03.2018
+26.03.2018
+31.03.2010
+26.03.2018
+26.03.2018
+26.03.2018
+26.03.2018
+26.03.2018
+26.03.2018
+26.03.2018
+26.03.2018
+10.09.2014
+26.03.2018
+26.03.2018
+27.05.2013
+10.09.2014
+26.03.2018
+26.03.2018
+26.03.2018
+26.03.2018
+31.03.2010
+26.03.2018
+05.09.2012
+26.03.2018
+26.03.2018
+26.03.2018
+26.03.2018
+26.03.2018
+26.03.2018
+10.09.2014
+26.03.2018
+10.09.2014
+26.03.2018
+27.05.2013
+10.09.2014
+26.03.2018
+10.09.2014
+26.03.2018
+10.09.2014
+26.03.2018
+
+Inkrafttreten
+01.06.2018
+01.06.2018
+01.06.2018
+01.06.2018
+01.06.2018
+01.06.2018
+01.06.2018
+31.03.2010
+01.06.2018
+01.06.2018
+01.06.2018
+01.06.2018
+01.06.2018
+01.06.2018
+01.06.2018
+01.06.2018
+01.10.2014
+01.06.2018
+01.06.2018
+27.05.2013
+01.10.2014
+01.06.2018
+01.06.2018
+01.06.2018
+01.06.2018
+31.03.2010
+01.06.2018
+05.09.2012
+01.06.2018
+01.06.2018
+01.06.2018
+01.06.2018
+01.06.2018
+01.06.2018
+01.10.2014
+01.06.2018
+01.10.2014
+01.06.2018
+27.05.2013
+01.10.2014
+01.06.2018
+01.10.2014
+01.06.2018
+01.10.2014
+01.06.2018
+
+Änderung
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
 Titel geändert
 geändert
 geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
 eingefügt
 geändert
+eingefügt
+Titel geändert
 geändert
 geändert
 geändert
-geändert
+Titel geändert
+Titel geändert
 geändert
 geändert
 geändert
@@ -825,5 +1662,305 @@ geändert
 geändert
 
 BAG-Fundstelle
-16-022
--
+18-034
+18-034
+18-034
+18-034
+18-034
+18-034
+18-034
+18-034
+18-034
+18-034
+18-034
+18-034
+18-034
+18-034
+18-034
+18-034
+18-034
+18-034
+18-034
+18-034
+18-034
+18-034
+18-034
+18-034
+18-034
+18-034
+18-034
+18-034
+18-034
+18-034
+18-034
+18-034
+18-034
+
+19
+Element
+Art. 15 Abs. 5
+Art. 15 Abs. 5
+Art. 15 Abs. 5
+Art. 16 Abs. 1
+Art. 16 Abs. 1
+Art. 16 Abs. 1
+Art. 17 Abs. 1
+Art. 17 Abs. 1
+Art. 18 Abs. 1
+Art. 18 Abs. 1
+Art. 19
+Art. 19 Abs. 1
+Art. 19 Abs. 1
+Art. 20 Abs. 1
+Art. 20 Abs. 1
+Titel 2
+Art. 21 Abs. 1
+Art. 21 Abs. 1, a
+Art. 21 Abs. 1, b
+Art. 21 Abs. 2
+Art. 21 Abs. 2
+Art. 21 Abs. 2a
+Art. 21 Abs. 3
+Art. 21 Abs. 3
+Art. 21 Abs. 3a
+Art. 22 Abs. 1
+Art. 22 Abs. 1
+Art. 23 Abs. 1
+Art. 23a
+Art. 24 Abs. 1, a
+Art. 24 Abs. 1, a
+Art. 24 Abs. 1, b
+Art. 24 Abs. 1, b
+Art. 24 Abs. 1, c
+Art. 24 Abs. 1, e
+Art. 24 Abs. 1, f
+Art. 24 Abs. 1, g
+Art. 24 Abs. 1, i
+Art. 24 Abs. 1, k
+Art. 24 Abs. 1, l
+Art. 24 Abs. 1, m
+Art. 24 Abs. 1, n
+Art. 24 Abs. 1, o
+Art. 24 Abs. 1, p
+Art. 24 Abs. 1, q
+
+102.111.2
+Beschluss
+05.09.2012
+10.09.2014
+26.03.2018
+31.03.2010
+10.09.2014
+26.03.2018
+10.09.2014
+26.03.2018
+10.09.2014
+26.03.2018
+26.03.2018
+10.09.2014
+26.03.2018
+10.09.2014
+26.03.2018
+26.03.2018
+26.03.2018
+19.05.2014
+19.05.2014
+10.09.2014
+26.03.2018
+26.03.2018
+10.09.2014
+26.03.2018
+26.03.2018
+19.05.2014
+26.03.2018
+26.03.2018
+26.03.2018
+10.09.2014
+26.03.2018
+10.09.2014
+26.03.2018
+26.03.2018
+26.03.2018
+26.03.2018
+26.03.2018
+26.03.2018
+26.03.2018
+26.03.2018
+26.03.2018
+26.03.2018
+26.03.2018
+26.03.2018
+26.03.2018
+
+Inkrafttreten
+05.09.2012
+01.10.2014
+01.06.2018
+31.03.2010
+01.10.2014
+01.06.2018
+01.10.2014
+01.06.2018
+01.10.2014
+01.06.2018
+01.06.2018
+01.10.2014
+01.06.2018
+01.10.2014
+01.06.2018
+01.06.2018
+01.06.2018
+01.06.2014
+01.06.2014
+01.10.2014
+01.06.2018
+01.06.2018
+01.10.2014
+01.06.2018
+01.06.2018
+01.06.2014
+01.06.2018
+01.06.2018
+01.06.2018
+01.10.2014
+01.06.2018
+01.10.2014
+01.06.2018
+01.06.2018
+01.06.2018
+01.06.2018
+01.06.2018
+01.06.2018
+01.06.2018
+01.06.2018
+01.06.2018
+01.06.2018
+01.06.2018
+01.06.2018
+01.06.2018
+
+Änderung
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+
+BAG-Fundstelle
+18-034
+18-034
+18-034
+18-034
+18-034
+18-034
+18-034
+18-034
+18-034
+18-034
+18-034
+18-034
+18-034
+18-034
+18-034
+18-034
+18-034
+18-034
+18-034
+18-034
+18-034
+18-034
+18-034
+18-034
+18-034
+18-034
+18-034
+18-034
+18-034
+18-034
+
+102.111.2
+Element
+Art. 24 Abs. 1, r
+Art. 24 Abs. 1, s
+Art. 24 Abs. 1, t
+Art. 25 Abs. 1
+Art. 25 Abs. 2
+Titel 5
+Art. 26 Abs. 1
+
+20
+Beschluss
+26.03.2018
+26.03.2018
+26.03.2018
+26.03.2018
+26.03.2018
+26.03.2018
+26.03.2018
+
+Inkrafttreten
+01.06.2018
+01.06.2018
+01.06.2018
+01.06.2018
+01.06.2018
+01.06.2018
+01.06.2018
+
+Änderung
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+
+BAG-Fundstelle
+18-034
+18-034
+18-034
+18-034
+18-034
+18-034
+18-034
