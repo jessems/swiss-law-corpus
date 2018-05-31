@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2010/882"
 title: "Ordonnance du 27 octobre 2010 sur la protection des végétaux (OPV)"
 short: "OPV"
 lang: "fr"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/882/20180101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2010-882-20180101-fr-pdf-a.pdf"
+version: "2018-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/882/20180601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2010-882-20180601-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur la protection des végétaux
 916.20
 
 (OPV)
-du 27 octobre 2010 (Etat le 1er janvier 2018)
+du 27 octobre 2010 (Etat le 1er juin 2018)
 
 Le Conseil fédéral suisse,
 vu les art. 148a, al. 3, 149, al. 2, 152, 153, 168, 177 et 180, al. 3, de la
@@ -308,7 +308,6 @@ Mesures préventives et déclaration obligatoire
 organismes nuisibles particulièrement dangereux visés aux annexes 1 et 2 ou produit
 ce type de marchandises est tenu de prendre toutes les mesures qui s’imposent pour
 éviter une telle contamination.
-
 2 Quiconque soupçonne ou constate que des organismes particulièrement dangereux
 
 apparaissent sur des marchandises ou dans des cultures est tenu de le déclarer au
@@ -317,6 +316,7 @@ service cantonal compétent.
 
 soupçonne ou constate que des mauvaises herbes particulièrement
 dangereuses apparaissent dans des cultures agricoles ou dans l’horticulture productrice est tenu de le déclarer au service cantonal compétent.
+
 4 Lorsqu’une zone est contaminée, l’office compétent peut lever l’obligation de
 
 déclarer la présence de l’organisme concerné , sauf pour les entreprises agréées au
@@ -346,7 +346,6 @@ organismes se trouvent sur les marchandises qui sont spécifiées.
 6 Il est interdit d’importer les marchandises énumérées à l’annexe 3, partie B, dans
 
 les zones protégées qui sont spécifiées.
-
 5
 
 916.20
@@ -357,9 +356,10 @@ Production agricole
 Conditions d’importation pour les marchandises d’Etats membres
 de l’UE
 
-1 Les marchandises potentiellement porteuses d’organismes nuisibles particulièrement dangereux pour toute la Suisse (annexe 5, partie A, chap. I) ne peuvent être
-importées en provenance d’Etats membres de l’UE que dans les cas suivants:
+1 Les marchandises potentiellement porteuses d’organismes nuisibles particulière-
 
+ment dangereux pour toute la Suisse (annexe 5, partie A, chap. I) ne peuvent être
+importées en provenance d’Etats membres de l’UE que dans les cas suivants:
 a.
 
 elles sont accompagnées du passeport phytosanitaire visé à l’annexe 9;
@@ -430,13 +430,14 @@ Protection des végétaux. O
 
 916.20
 
-3 Les marchandises potentiellement porteuses d’organismes nuisibles particulièrement dangereux qui peuvent constituer une menace pour une zone protégée (annexe 5, partie B, chap. II) ne peuvent être introduites dans une zone protégée que
+3 Les marchandises potentiellement porteuses d’organismes nuisibles particulière-
+
+ment dangereux qui peuvent constituer une menace pour une zone protégée (annexe 5, partie B, chap. II) ne peuvent être introduites dans une zone protégée que
 lorsqu’elles satisfont aux exigences fixées à l’annexe 4, partie B, et à l’al. 1, let. a, b
 ou c.
-4 Les marchandises visées aux al. 1 à 3 ne peuvent être importées que par des entre-
-
-prises agréées. L’office compétent agrée les entreprises et leur attribue un numéro
+4 Les marchandises visées aux al. 1 à 3 ne peuvent être importées que par des entreprises agréées. L’office compétent agrée les entreprises et leur attribue un numéro
 d’agrément. Les entreprises agréées doivent déclarer à l’office compétent tout changement par rapport aux informations communiquées lors de l’agrément.
+
 Art. 10
 
 Importation de marchandises réparties en lots, entreposées ou
@@ -460,7 +461,6 @@ dans l’une de ces langues.
 3 Le certificat phytosanitaire ne doit pas avoir été établi plus de quatorze jours avant
 
 la date à laquelle la marchandise a quitté le pays expéditeur.
-
 4 En cas d’octroi d’une dérogation ou lorsque la marchandise doit satisfaire aux
 
 exigences phytosanitaires particulières fixées à l’annexe 4, parties A, chap. I, et B, le
@@ -547,6 +547,7 @@ ne sont que légèrement contaminés par des organismes nuisibles visés aux
 annexes 1, partie A, et 2, partie A.
 
 2 Pour les végétaux destinés à la plantation, il peut décider une dérogation sur la base
+
 d’une analyse des risques présentés par les organismes nuisibles, pour autant qu’il
 fixe simultanément des valeurs de tolérance pour les organismes nuisibles visés à
 l’annexe 2, partie A, chap. II.
@@ -598,13 +599,13 @@ membre de l’UE.
 pour certaines marchandises si l’expérience acquise lors de précédentes importations
 de marchandises de la même origine permet de croire qu’elles ne sont pas contaminées par des organismes nuisibles particulièrement dangereux mentionnés aux
 annexes 1, partie A, et 2, partie A. L’expérience acquise par l’UE lors de l’importation de marchandises originaires d’Etats tiers peut être prise en compte.
-3 Dans
+3 Dans la mesure où la situation phytosanitaire l’exige, l’office compétent peut
 
-la mesure où la situation phytosanitaire l’exige, l’office compétent peut
 ordonner un contrôle obligatoire des marchandises visées à l’annexe 5, partie A,
 originaire d’un État membre de l’UE.17
 4 …18
 5 L’OFAG publie dans la Feuille officielle suisse du commerce la liste des bureaux
+
 de douane ouverts pour le contrôle phytosanitaire et leurs heures d’ouverture.
 6 En accord avec les autorités douanières, le SPF peut effectuer le contrôle à un autre
 
@@ -640,12 +641,11 @@ Annonce des marchandises soumises au contrôle
 
 2005 sur les douanes19 doit annoncer au SPF les marchandises soumises au contrôle
 au moins un jour ouvrable avant l’importation.
-
 2 La poste et les autres services de courrier sont tenus de présenter les lots soumis au
+
 contrôle phytosanitaire au SPF avant de remettre la déclaration en douane exigée par
 la procédure de taxation douanière. Le devoir d’annonce au sens de l’al. 1 est dans
 ce cas supprimé.
-
 Art. 17
 
 Exécution du contrôle
@@ -653,7 +653,6 @@ Exécution du contrôle
 1 Le SPF vérifie que les marchandises soumises au contrôle remplissent les condi-
 
 tions d’importation fixées aux art. 8 et 9.
-
 2 Il peut contrôler par sondage les autres envois de marchandises.
 3 Le contrôle peut également porter sur l’emballage et le moyen de transport.
 4 Si les conditions d’importation sont remplies, le SPF appose une marque distinc-
@@ -669,12 +668,11 @@ soupçonne que la marchandise est contaminée par un organisme nuisible
 particulièrement dangereux, le SPF peut prélever des échantillons. Il peut les analyser lui-même ou les faire analyser.
 
 2 Le déchargement et le rechargement, le déballage et le réemballage ainsi que les
-
 autres manutentions nécessaires à l’examen incombent au convoyeur de la marchandise.
 3 Si l’examen se prolonge et qu’il y a lieu de craindre une propagation d’organismes
+
 nuisibles particulièrement dangereux, la personne assujettie à l’obligation de déclarer doit placer l’envoi dans un endroit approprié jusqu’aux résultats de l’analyse. Les
 frais de transport et de dépôt sont à la charge du convoyeur de la marchandise.
-
 Art. 19
 
 Mesures
@@ -731,7 +729,6 @@ Etablissement d’un certificat phytosanitaire
 1 Quiconque nécessite un certificat phytosanitaire pour des marchandises destinées à
 
 l’exportation doit en faire la demande auprès du SPF.
-
 2 Quiconque entend réexporter des marchandises qui ont été importées avec un
 
 certificat phytosanitaire et entreposées, réparties en lots ou réemballées en Suisse,
@@ -819,10 +816,11 @@ c.
 elles ne sont pas contaminées par les organismes nuisibles particulièrement
 dangereux visés aux annexes 1, partie A, et 2, partie A.
 
-2 Les marchandises potentiellement porteuses d’organismes nuisibles particulièrement dangereux pour les zones protégées (annexe 5, partie A, chap. II) peuvent être
+2 Les marchandises potentiellement porteuses d’organismes nuisibles particulière-
+
+ment dangereux pour les zones protégées (annexe 5, partie A, chap. II) peuvent être
 mises en circulation dans une zone protégée ou leur lieu d’entrepôt peut être déplacé
 dans une zone protégée dans les cas suivants:
-
 a.
 
 elles sont accompagnées d’un passeport phytosanitaire portant l’indication
@@ -900,9 +898,10 @@ Le SPF peut prendre notamment les mesures suivantes lorsque les conditions de
 mise en circulation ou de déplacement de marchandises ne sont pas remplies ou en
 cas de soupçon d’une contamination avec des organismes nuisibles particulièrement
 dangereux:
-a.
 
 20
+
+a.
 
 prononcer un avertissement;
 
@@ -957,7 +956,6 @@ Agrément
 1 Seules les entreprises agréées ont le droit de produire ou de mettre en circulation
 
 les marchandises visées à l’annexe 5, partie A.
-
 2 N’ont pas besoin d’être agréées:
 
 a.
@@ -971,9 +969,9 @@ les producteurs qui produisent des marchandises pour leurs propres besoins
 et qui les utilisent dans leur propre entreprise.
 
 3 L’office compétent peut ordonner qu’une entreprise visée à l’al. 2 soit soumise à
+
 agrément lorsque des organismes nuisibles particulièrement dangereux risquent
 d’apparaître.
-
 Art. 30
 
 Demande d’agrément et octroi de l’agrément
@@ -982,7 +980,6 @@ Demande d’agrément et octroi de l’agrément
 
 déclarer toutes les marchandises visées à l’art. 29, al. 1, qu’il produit ou met en
 circulation.
-
 2 L’office compétent accorde l’agrément et attribue un numéro d’agrément à toute
 
 entreprise qui peut garantir:
@@ -1077,8 +1074,8 @@ les marchandises ou les conditions dans lesquelles elles ont été produites
 satisfont aux exigences fixées à l’annexe 4, partie A, chap. II.
 
 2 En ce qui concerne les marchandises destinées à être mises en circulation dans une
-zone protégée, le SPF examine au surplus:
 
+zone protégée, le SPF examine au surplus:
 a.
 
 qu’elles ne sont pas contaminées par des organismes nuisibles particulièrement dangereux dont l’introduction et la propagation sont interdites dans la
@@ -1118,8 +1115,8 @@ d’Etats tiers ou qui doivent être contrôlées lors du transit conformément 
 après avoir constaté, lors des contrôles visés aux art. 17 et 18, que les exigences
 fixées à l’annexe 4, partie A, chap. I, sont satisfaites.
 2 Lorsque la marchandise importée est destinée à être mise en circulation dans une
-zone protégée, le passeport phytosanitaire spécial est établi uniquement si les exigences fixées à l’annexe 4, partie B, sont satisfaites.
 
+zone protégée, le passeport phytosanitaire spécial est établi uniquement si les exigences fixées à l’annexe 4, partie B, sont satisfaites.
 Art. 36
 
 Etablissement d’un passeport de remplacement
@@ -1182,6 +1179,7 @@ Obligation de tenir un registre
 
 entreprises agréées doivent tenir un registre de toute acquisition, production, vente ou revente de matériaux d’emballage en bois non transformé visé à
 l’annexe 10.
+
 2 Elles doivent conserver deux ans au moins les bulletins de livraison et les factures
 
 concernés.
@@ -1213,7 +1211,6 @@ Surveillance du territoire
 1 Les services cantonaux sont chargés de surveiller la situation phytosanitaire du
 
 territoire.
-
 2 Ils organisent un service d’observation permettant de constater l’apparition et la
 
 propagation d’organismes nuisibles particulièrement dangereux ou de mauvaises
@@ -1224,7 +1221,6 @@ déclarent leurs observations à l’office compétent.
 le développement et les incidences de tels organismes, de même que sur les mesures
 de lutte appropriées; ils se conforment à cet effet aux instructions données par
 l’office compétent.
-
 4 L’office compétent peut organiser avec les cantons des campagnes de surveillance
 
 de certains organismes nuisibles particulièrement dangereux et de certaines mauvaises herbes particulièrement dangereuse pour clarifier la situation phytosanitaire.
@@ -1234,9 +1230,7 @@ Mesures de lutte relevant des services cantonaux
 
 1 Lorsque la présence d’organismes nuisibles particulièrement dangereux visées aux
 
-annexes 1, partie A, et 2, partie A, ou de mauvaises herbes particulièrement dange-
-
-17
+annexes 1, partie A, et 2, partie A, ou de mauvaises herbes particulièrement dange17
 
 916.20
 
@@ -1249,12 +1243,10 @@ mesures sont prises par le SPF.
 2 S’il n’est pas possible d’éliminer ces organismes, le service cantonal compétent
 
 prend des dispositions pour prévenir leur dissémination.
-
 3 Lorsque la présence d’organismes nuisibles particulièrement dangereux pour une
 
 zone protégée selon les annexes 1, partie B, et 2, partie B, est constatée, le service
 cantonal compétent prend les mesures visées aux al. 1 et 2.
-
 4 Lorsque des organismes nuisibles particulièrement dangereux apparaissent ou en
 
 cas de soupçon de contamination par de tels organismes, les cantons peuvent
@@ -1297,8 +1289,8 @@ h.
 ordonner la destruction des marchandises contaminées ou présumées contaminées.
 
 5 En cas d’apparition de mauvaises herbes particulièrement dangereuses, les cantons
-peuvent notamment ordonner:
 
+peuvent notamment ordonner:
 a.
 
 des mesures pour empêcher leur propagation;
@@ -1307,7 +1299,9 @@ b.
 
 la destruction de ces mauvaises herbes, ainsi que des semences et des produits récoltés contaminés pas les semences de ces mauvaises herbes.
 
-6 Les mesures visées aux al. 4, let. c et h, et 5, let. b, doivent faire l’objet d’un contrôle officiel.
+6 Les mesures visées aux al. 4, let. c et h, et 5, let. b, doivent faire l’objet d’un con-
+
+trôle officiel.
 7 Pour assurer une application uniforme et appropriée des mesures de lutte contre les
 
 organismes nuisibles particulièrement dangereux et contre les mauvaises herbes
@@ -1336,7 +1330,6 @@ Objets séquestrés
 1 Le service cantonal compétent marque les objets séquestrés en vertu de l’art. 42,
 
 al. 4, let. b.
-
 2 Il dresse une liste précise de ces objets et en remet une copie au propriétaire.
 
 Art. 45
@@ -1350,7 +1343,6 @@ visé aux annexes 1 ou 2.
 2 Il publie les zones contaminées dans la Feuille officielle suisse du commerce ou
 
 d’une autre manière appropriée.
-
 3 Aucune mesure visée à l’art. 42 n’est ordonnée dans les zones contaminées, sous
 
 réserve des mesures que l’office compétent peut ordonner en raison d’un danger de
@@ -1362,11 +1354,9 @@ Délimitation des objets à protéger
 1 Les cantons peuvent délimiter des objets à protéger dans la zone contaminée; ils
 
 fixent la procédure de délimitation d’entente avec l’office compétent.21
-
 2 Ils assurent la surveillance de ces objets et prennent des mesures de lutte appro-
 
 priées.
-
 Art. 46a22
 
 Zones de sécurité
@@ -1396,7 +1386,9 @@ Art. 47
 Indemnisation des dommages résultant de mesures prises par la
 Confédération
 
-1 Les dommages à l’agriculture et à l’horticulture productrice résultant de l’application des mesures prises par le SPF en vertu de la présente ordonnance sont indemnisés dans les cas de rigueur.
+1 Les dommages à l’agriculture et à l’horticulture productrice résultant de l’applica-
+
+tion des mesures prises par le SPF en vertu de la présente ordonnance sont indemnisés dans les cas de rigueur.
 2 Aucune indemnisation n’est accordée si le requérant n’a pas respecté les disposi-
 
 tions de la présente ordonnance, sous réserve des prescriptions de la loi du 14 mars
@@ -1414,7 +1406,9 @@ Contributions aux cantons
 leurs communes ont engagés dans la lutte contre les organismes nuisibles particulièrement dangereux ou contre les mauvaises herbes particulièrement dangereuses, y
 compris les mesures préventives. Elle ne verse aucune contribution directement aux
 communes pour les frais que celles-ci ont engagés.
-2 Elle rembourse 75 % des frais reconnus lorsqu’un organisme nuisible particulièrement dangereux ou une mauvaise herbe particulièrement dangereuse qui présente un
+2 Elle rembourse 75 % des frais reconnus lorsqu’un organisme nuisible particulière-
+
+ment dangereux ou une mauvaise herbe particulièrement dangereuse qui présente un
 risque de propagation particulièrement élevé apparaît pour la première fois et qu’il
 peut encore être éradiqué.
 3 Elle ne verse aucune prestation aux cantons:
@@ -1496,12 +1490,9 @@ interdiction de vente de plantes hôtes.
 2 En ce qui concerne l’indemnisation du personnel auxiliaire et des spécialistes, le
 
 taux horaire de 38 francs s’applique aux frais reconnus.27
-
-2bis L’OFAG peut verser pour une mesure une somme forfaitaire à la place du mon-
-
-tant prévu à l’al. 2, lorsque le calcul de ce montant demande beaucoup de travail.28
-
+2bis L’OFAG peut verser pour une mesure une somme forfaitaire à la place du montant prévu à l’al. 2, lorsque le calcul de ce montant demande beaucoup de travail.28
 3 Les indemnisations en vertu de l’al. 1, let. c, qui sont accordées pour des arbres
+
 fruitiers sont plafonnées à un taux fixé selon les méthodes de calcul définies par la
 
 24
@@ -1616,6 +1607,7 @@ Protection des végétaux. O
 916.20
 
 4 Lorsque le DEFR et le DETEC sont tous deux compétents pour les adaptations
+
 visées à l’al. 3, le DEFR y procède en accord avec le DETEC.
 5 Le DEFR et le DETEC coordonnent leurs activités pour l’application de la pré-
 
@@ -1628,9 +1620,9 @@ Compétences des offices
 
 sitions qui en découlent, pour les plantes agricoles cultivées et l’horticulture productrice.
 2 L’Office fédéral de l’environnement (OFEV) est compétent, dans l’application de
-
 la présente ordonnance et des dispositions qui en découlent, pour les domaines
 suivants:
+
 a.
 
 arbres et arbustes forestiers en forêt et hors forêt ainsi que plantes sauvages
@@ -1656,6 +1648,7 @@ visés à l’art. 13.
 4 Il assure la coordination et les contacts dans les questions d’ordre phytosanitaire
 sur le plan international.
 5 L’OFAG et l’OFEV veillent à assurer une application uniforme et cohérente de la
+
 présente ordonnance.
 6 S’il
 
@@ -1742,7 +1735,6 @@ mandatés dans le cadre de la présente ordonnance.
 2 L’OFAG est compétent pour les questions de protection phytosanitaire dans les
 
 domaines de l’agriculture et de l’horticulture productrice.
-
 3 Lorsqu’une entreprise produit à la fois des plantes agricoles ou ornementales et des
 
 plantes forestières, les offices évitent de faire deux fois les mêmes contrôles.
@@ -1826,10 +1818,10 @@ temps et correctement; ils suivent à cet égard les instructions de l’office
 compétent.
 
 3 Les cantons peuvent édicter des prescriptions visant à surveiller des organismes
+
 nuisibles qui constituent une menace pour les cultures agricoles et l’horticulture
 productrice sans être visés aux annexes 1 et 2 ou à l’art. 52, al. 6, à donner des
 informations sur ces organismes et à lutter contre eux.
-
 Art. 57
 
 Autres organes
@@ -1863,7 +1855,6 @@ l’art. 37 et contrôles spécifiques à l’importation.
 2 Les organisations de contrôle peuvent percevoir des émoluments pour couvrir leurs
 
 frais.
-
 3 Les organes de police compétents en vertu du droit cantonal, ainsi que les agents
 
 de la douane, de la poste, des chemins de fer, des compagnies de navigation et des
@@ -1877,7 +1868,6 @@ Enquêtes et contrôles
 
 quer les mesures de protection des végétaux sont habilités à ordonner les enquêtes et
 les contrôles que requiert l’exécution de la présente ordonnance.
-
 2 Ces organes ou leurs mandataires sont autorisés à demander les renseignements
 dont ils ont besoin. Ils doivent avoir accès aux cultures, aux entreprises, aux biensfonds, aux locaux commerciaux et aux entrepôts et pouvoir, au besoin, consulter la
 comptabilité et la correspondance.
@@ -1907,7 +1897,6 @@ Art. 59
 1 Les décisions prises en vertu de l’art. 52, al. 1 ou 3, sont sujettes à opposition
 
 auprès de l’OFAG dans un délai de dix jours.
-
 40
 
 26
@@ -1979,11 +1968,11 @@ Partie A
 Organismes nuisibles particulièrement dangereux dont l’introduction
 et la dissémination sont interdites dans toute la Suisse
 Chapitre I
-Organismes nuisibles particulièrement dangereux présents en Suisse et
-importants pour toute la Suisse
+Organismes nuisibles particulièrement dangereux inconnus en Suisse
+et importants pour toute la Suisse
 a.
-Insectes, acariens et nématodes à tous les stades de leur
-développement
+Insectes, acariens et nématodes à tous les stades
+de leur développement
 1.
 
 Acleris spp. (espèces non européennes)
@@ -2020,6 +2009,10 @@ Anoplophora glabripennis (Motschulsky)
 
 Arrhenodes minutus Drury
 
+6.1
+
+Bactericera cockerelli (Sulc.)
+
 7.
 
 Bemisia tabaci Genn. (populations non européennes), vecteur de virus tels
@@ -2044,19 +2037,20 @@ a. Carneocephala fulgida Nottingham
 b. Draeculacephala minerva Ball
 c. Graphocephala atropunctata (Signoret)
 
-9.
-
-Choristoneura spp. (espèces non européennes)
-
 45
 
 28
 
 Mise à jour selon le ch. II de l’O du 31 oct. 2012 (RO 2012 6385), le ch. I de l’O du
-DEFR du 29 oct. 2014 (RO 2014 4009) et le ch. II de l’O du 18 oct. 2017, en vigueur
-depuis le 1er janv. 2018 (RO 2017 6141).
+DEFR du 29 oct. 2014 (RO 2014 4009), le ch. II de l’O du 18 oct. 2017 (RO 2017 6141)
+et le ch. I de l’O du DEFR du 17 mai 2018, en vigueur depuis le 1er juin 2018
+(RO 2018 2041).
 
 Protection des végétaux. O
+
+9.
+
+Choristoneura spp. (espèces non européennes)
 
 10.
 
@@ -2070,11 +2064,11 @@ Dendrolimus sibiricus Tschetverikov
 
 Diabrotica barberi Smith & Lawrence
 
+916.20
+
 10.2
 
 Diabrotica undecimpunctata howardi Barber
-
-916.20
 
 10.3
 
@@ -2096,6 +2090,10 @@ Heliothis zea (Boddie)
 
 Hirschmanniella spp., à l’exception de Hirschmanniella gracilis (de Man)
 Luc & Goodey
+
+11.2
+
+Keiferia lycopersicella (Walsingham)
 
 12.
 
@@ -2145,6 +2143,10 @@ Pseudopityophthorus pruinosus (Eichhoff)
 
 Rhynchophorus palmarum (L.)
 
+19.2
+
+Saperda candida Fabricius
+
 20.
 
 Scaphoideus luteolus (Van Duzee)
@@ -2172,16 +2174,15 @@ a. Anastrepha fraterculus (Wiedemann)
 b. Anastrepha ludens (Loew)
 c. Anastrepha obliqua Macquart
 d. Anastrepha suspensa (Loew)
-e. Dacus ciliatus Loew
-f. Dacus cucurbitae Coquillet
-g. Dacus dorsalis Hendel
-
 29
 
 916.20
 
 Production agricole
 
+e.
+f.
+g.
 h.
 i.
 j.
@@ -2199,6 +2200,9 @@ u.
 v.
 w.
 
+Dacus ciliatus Loew
+Dacus cucurbitae Coquillet
+Dacus dorsalis Hendel
 Dacus tryoni (Froggatt)
 Dacus tsuneonis Miyake
 Dacus zonatus Saund
@@ -2219,6 +2223,10 @@ Rhagoletis suavis (Loew)
 25.1
 
 Trioza erytreae Del Guercio
+
+25.2
+
+Thaumatotibia leucotreta (Meyrick)
 
 26.
 
@@ -2250,6 +2258,14 @@ Clavibacter michiganensis (Smith) Davis et al. ssp. sepedonicus
 
 Pseudomonas solancearum (Smith) Smith
 
+2.
+
+Xanthomonas citri pv. aurantifolii
+
+2.1
+
+Xanthomonas citri pv. citri
+
 c.
 
 Champignons
@@ -2265,6 +2281,12 @@ Chrysomyxa arctostaphyli Dietel
 3.
 
 Cronartium spp. (espèces non européennes)
+
+30
+
+Protection des végétaux. O
+
+916.20
 
 4.
 
@@ -2290,10 +2312,6 @@ Leptographium wagneri
 
 Melampsora farlowii (Arthur) Davis
 
-30
-
-Protection des végétaux. O
-
 8.1
 
 Melampsora medusae Thümen
@@ -2314,11 +2332,13 @@ Mycosphaerella populorum G.E. Thompson
 
 Phoma andina Turkensteen
 
+12.1
+
+Phyllosticta citricarpa (McAlpine) Van der Aa
+
 13.
 
 Phyllosticta solitaria Ell. & Ev.
-
-916.20
 
 14.
 
@@ -2342,7 +2362,7 @@ Virus et organismes analogues
 
 1.
 
-Mycoplasme de la nécrose du phloème d’Ulmus
+…
 
 2.
 
@@ -2351,7 +2371,7 @@ a. Andean potato latent virus
 b. Andean potato mottle virus
 c. Arracacha virus B, oca strain
 d. Potato black ringspot virus
-e. Potato spindle tuber viroid
+e. …
 f. Potato virus T
 g. Isolats non européens des virus A, M, S, V, X et Y (y compris Yo, Yn
 et Yc) ainsi que du Potato leaf roll virus
@@ -2372,24 +2392,36 @@ a. Blueberry leaf mottle virus
 b. Cherry rasp leaf virus (américain)
 c. Peach mosaic virus (américain)
 d. Peach phony rickettsia
-e. Peach rosette mosaic virus
-f. Peach rosette mycoplasm
-g. Peach X-disease mycoplasm
-h. Peach yellows mycoplasm
-i. Plum line pattern virus (américain)
-j. Raspberry leaf curl virus (américain)
-k. Strawberry latent «C» virus
-l. Strawberry vein banding virus
 31
 
 916.20
 
 Production agricole
 
-m. Strawberry witches’ broom mycoplasm (mycoplasme des balais de sorcière du fraisier)
-n. Virus et organismes analogues non européens de Cydonia Mill.,
+e.
+f.
+g.
+h.
+i.
+j.
+k.
+l.
+m.
+n.
+
+Peach rosette mosaic virus
+Peach rosette mycoplasm
+Peach X-disease mycoplasm
+Peach yellows mycoplasm
+Plum line pattern virus (américain)
+Raspberry leaf curl virus (américain)
+Strawberry latent «C» virus
+Strawberry vein banding virus
+Strawberry witches’ broom mycoplasm (mycoplasme des balais de sorcière du fraisier)
+Virus et organismes analogues non européens de Cydonia Mill.,
 de Fragaria L., de Malus Mill., de Prunus L., de Pyrus L., de Ribes L.,
 de Rubus L. et de Vitis L.
+
 6.
 
 Virus transmis par Bemisia tabaci Genn., tels que:
@@ -2447,6 +2479,12 @@ Rhagoletis completa Cresson
 
 …
 
+32
+
+916.20
+
+Protection des végétaux. O
+
 8.1
 
 Rhizoecus hibisci Kawai & Tagaki
@@ -2466,12 +2504,6 @@ c.
 Champignons
 Synchytrium endobioticum (Schilbersky) Percival
 
-32
-
-916.20
-
-Protection des végétaux. O
-
 d.
 
 Virus et organismes analogues
@@ -2485,6 +2517,10 @@ mycoplasm)
 
 Mycoplasme de l’enroulement chlorotique de l’abricotier (Apricot chlorotic
 leaf roll mycoplasm)
+
+2.1
+
+Candidatus Phytoplasma ulmi
 
 3.
 
@@ -2513,8 +2549,8 @@ Organismes nuisibles particulièrement dangereux dont l’introduction
 et la dissémination sont interdites s’ils se trouvent sur certaines
 marchandises
 Chapitre I
-Organismes nuisibles particulièrement dangereux inconnus en Suisse et
-importants pour toute la Suisse
+Organismes nuisibles particulièrement dangereux inconnus en Suisse
+et importants pour toute la Suisse
 a.
 Insectes, acariens et nématodes à tous les stades de leur
 développement
@@ -2548,8 +2584,8 @@ Aleurocanthus spp.
 Végétaux de Citrus L., de Fortunella Swingle, de
 Poncirus Raf. et de leurs hybrides, à l’exception des
 fruits et des semences
-Anthonomus bisignifer
 Végétaux de Fragaria L. destinés à la plantation, à
+Anthonomus bisignifer
 (Schenkling)
 l’exception des semences
 Anthonomus signatus (Say)
@@ -2566,8 +2602,8 @@ des semences, originaires de pays non européens
 …
 Carposina niponensis
 Végétaux de Cydonia Mill., de Malus Mill., de
-Prunus L. et de Pyrus L., à l’exception des
 Walsingham
+Prunus L. et de Pyrus L., à l’exception des
 semences, originaires de pays non européens
 Circulifer haematoceps
 Végétaux de Citrus L., de Fortunella Swingle, de
@@ -2583,8 +2619,9 @@ Végétaux de Cydonia Mill., de Malus Mill., de
 Prunus L. et de Pyrus L., à l’exception des
 semences, originaires de pays non européens
 
-Mise à jour selon le ch. II de l’O du 31 oct. 2012 (RO 2012 6385) et le ch. I de l’O de
-DEFR du 29 oct. 2014, en vigueur depuis le 1er janv. 2015 (RO 2014 4009).
+Mise à jour selon le ch. II de l’O du 31 oct. 2012 (RO 2012 6385), les ch. I des O du
+DEFR du 29 oct. 2014 (RO 2014 4009) et du 17 mai 2018, en vigueur depuis le 1er juin
+2018 (RO 2018 2041).
 
 916.20
 
@@ -2637,10 +2674,10 @@ c. Margarodes prieskaensis
 Jakubski
 20. Numonia pyrivorella (Matsumura) Végétaux de Pyrus L., à l’exception des semences,
 originaires de pays non européens
-Végétaux de Juniperus L., à l’exception des fruits et
 21. Oligonychus perditus
-des semences, originaires de pays non européens
+Végétaux de Juniperus L., à l’exception des fruits et
 Pritchard & Baker
+des semences, originaires de pays non européens
 21.0 Parasaissetia nigra (Nietner)
 Végétaux de Citrus L., de Fortunella Swingle, de
 Poncirus Raf. et de leurs hybrides, à l’exception des
@@ -2763,6 +2800,9 @@ Erwinia stewartii (Smith) Dye
 Pseudomonas syringae pv.
 persicae (Prunier et al.) Young
 et al.
+…
+
+4.
 
 36
 
@@ -2773,6 +2813,7 @@ Semences de Zea mays L.
 Végétaux de Prunus persica (L.) Batsch et de
 Prunus persica var. nectarina (Ait.) Maxim destinés
 à la plantation, à l’exception des semences
+…
 
 916.20
 
@@ -2780,35 +2821,16 @@ Protection des végétaux. O
 
 Espèce
 
-4.
 5.
 5.1
 
 c.
 Espèce
 
-1.
-1.1
-2.
-3.
-4.
-
-5.
-6.
-8.
-9.
-
-10.
-11.
-12.
-
 Objet de la contamination
 
-Xanthomonas campestris (toutes Végétaux de Citrus L., de Fortunella Swingle, de
-les souches pathogènes aux citrus) Poncirus Raf. et de leurs hybrides, à l’exception des
-semences
-Xanthomonas campestris pv.
 Semences d’Oryza spp.
+Xanthomonas campestris pv.
 oryzae (Ishiyama) Dye et pv. oryzicola (Fang. et al.) Dye
 Xylophilus ampelinus (Panagopou- Végétaux de Vitis L., à l’exception des fruits et des
 los) Willems et al.
@@ -2817,20 +2839,25 @@ semences
 Champignons
 Objet de la contamination
 
+1.
+
 Alternaria alternata (Fr.) Keissler Végétaux de Cydonia Mill., de Malus Mill. et de
 (isolats pathogènes non européens) Pyrus L. destinés à la plantation, à l’exception des
 semences, originaires de pays non européens
-Anisogramma anomala (Peck)
+1.1 Anisogramma anomala (Peck)
 Végétaux de Corylus L. destinés à la plantation, à
 E. Müller
 l’exception des semences, originaires du Canada ou
 des Etats-Unis d’Amérique
+2.
 Apiosporina morbosa (Schwein.) v. Végétaux de Prunus L. destinés à la plantation, à
 Arx
 l’exception des semences
+3.
 Atropellis spp.
 Végétaux de Pinus L., à l’exception des fruits et des
 semences, et écorce isolée et bois de Pinus L.
+4.
 Ceratocystis virescens (DavidVégétaux d’Acer saccharum Marsh., à l’exception
 son) Moreau
 des fruits et des semences, originaires du Canada ou
@@ -2839,17 +2866,21 @@ Marsh., y compris celui qui n’a pas gardé sa surface
 ronde naturelle, originaire du Canada ou des
 Etats-Unis d’Amérique
 Végétaux de Pinus L., à l’exception des fruits et des
+5.
 Cercoseptoria pini-densiflorae
 (Hori & Nambu) Deighton
 semences, et bois de Pinus L.
+6.
 Cercospora angolensis Carv. et
 Végétaux de Citrus L., de Fortunella Swingle, de
-Mendes
 Poncirus Raf. et de leurs hybrides, à l’exception des
+Mendes
 semences
+8.
 Diaporthe vaccinii Shaer
 Végétaux de Vaccinium spp. destinés à la plantation,
 à l’exception des semences
+9.
 Elsinoe spp. Bitanc. et Jenk.
 Végétaux de Fortunella Swingle, de Poncirus Raf.,
 Mendes
@@ -2857,16 +2888,20 @@ et de leurs hybrides, à l’exception des fruits et des
 semences, et végétaux de Citrus L. et de leur hybrides, à l’exception des fruits et des semences, sauf
 les fruits de Citrus reticulata Blanco et de Citrus
 sinensis (L.) Osbeck, originaires d’Amérique du Sud
-Fusarium oxysporum f. sp. albe- Végétaux de Phoenix spp., à l’exception des fruits et
+10. Fusarium oxysporum f. sp. albe- Végétaux de Phoenix spp., à l’exception des fruits et
 dinis (Kilian et Maire) Gordon des semences
-Végétaux de Citrus L., de Fortunella Swingle, de
-Guignardia citricarpa Kiely
-(toutes les souches pathogènes aux Poncirus Raf. et de leurs hybrides, à l’exception des
+11. …
+…
+12. Guignardia piricola (Nosa) YaVégétaux de Cydonia Mill., de Malus Mill., de
+mamoto
+Prunus L. et de Pyrus L., à l’exception des semences, originaires de pays non européens
+12.1 Phoma tracheiphila (Petri) Kan- Végétaux de Citrus L., de Fortunella Swingle, de
+chaveli et Gikashvili
+Poncirus Raf. et de leurs hybrides, à l’exception des
 semences
-citrus)
-Guignardia piricola (Nosa) YaVégétaux de Cydonia Mill., de Malus Mill., de
-Prunus L. et de Pyrus L., à l’exception des semamoto
-mences, originaires de pays non européens
+13. Puccinia pittieriana Hennings
+Végétaux de Solanaceae, à l’exception des fruits et
+des semences
 
 37
 
@@ -2878,27 +2913,16 @@ Espèce
 
 Objet de la contamination
 
-12.1 Phoma tracheiphila (Petri) Kanchaveli et Gikashvili
+14.1 Stegophora ulmea (Schweinitz:
+Fries) Sydow & Sydow
+15. Venturia nashicola Tanaka &
+Yamamoto
 
-Végétaux de Citrus L., de Fortunella Swingle, de
-Poncirus Raf. et de leurs hybrides, à l’exception des
-semences
-Végétaux de Solanaceae, à l’exception des fruits et
-des semences
 Végétaux d’Ulmus L. et de Zelkova L. destinés à la
 plantation, à l’exception des semences
 Végétaux de Pyrus L. destinés à la plantation, à
 l’exception des semences, originaires de pays non
 européens
-
-13.
-
-Puccinia pittieriana Hennings
-
-14.1 Stegophora ulmea (Schweinitz:
-Fries) Sydow & Sydow
-15. Venturia nashicola Tanaka &
-Yamamoto
 
 d.
 
@@ -2936,6 +2960,8 @@ virus
 
 10.
 11.
+12.
+13.
 
 38
 
@@ -2953,8 +2979,8 @@ Végétaux de Dendranthema (DC.) Des Moul. et de
 Solanum lycopersicum L. destinés à la plantation, à
 l’exception des semences
 Virus de la mosaïque des agrumes Végétaux de Citrus L., de Fortunella Swingle, de
-Poncirus Raf. et de leurs hybrides, à l’exception des
 (Citrus mosaic virus)
+Poncirus Raf. et de leurs hybrides, à l’exception des
 fruits et des semences
 Virus de la tristeza (toutes les
 Végétaux de Citrus L., de Fortunella Swingle, de
@@ -2981,6 +3007,12 @@ Mycoplasme du jaunissement létal Végétaux de Palmae destinés à la plantatio
 du palmier
 l’exception des semences, originaires de pays non
 européens
+Prunus necrotic ringspot virus (**) Végétaux de Rubus L. destinés à la plantation
+Virus nanifiant du Satsuma
+Végétaux de Citrus L., de Fortunella Swingle, de
+Poncirus Raf. et de leurs hybrides, à l’exception des
+(Satsuma dwarf virus)
+fruits et des semences
 
 916.20
 
@@ -2990,37 +3022,29 @@ Espèce
 
 Objet de la contamination
 
-12.
-13.
-
-Prunus necrotic ringspot virus (**) Végétaux de Rubus L. destinés à la plantation
-Virus nanifiant du Satsuma
-Végétaux de Citrus L., de Fortunella Swingle, de
-(Satsuma dwarf virus)
-Poncirus Raf. et de leurs hybrides, à l’exception des
-fruits et des semences
 13.1 Spiroplasma citri Saglio et al.
+
 Végétaux de Citrus L., de Fortunella Swingle, de
 Poncirus Raf. et de leurs hybrides, à l’exception des
 fruits et des semences
-14. Virus de la feuille lascinée (Tat- Végétaux de Citrus L., de Fortunella Swingle, de
-ter leaf virus)
+Végétaux de Citrus L., de Fortunella Swingle, de
 Poncirus Raf. et de leurs hybrides, à l’exception des
 fruits et des semences
-15. Balai de sorcière (MLO)
 Végétaux de Citrus L., de Fortunella Swingle, de
+Poncirus Raf. et de leurs hybrides, à l’exception des
+fruits et des semences
+
+14.
+
+Virus de la feuille lascinée (Tatter leaf virus)
+
+15.
+
+Balai de sorcière (MLO)
 (Witches’ broom (MLO)
-Poncirus Raf. et de leurs hybrides, à l’exception des
-fruits et des semences
-(*)
-Le Cherry leafroll virus ne se trouve pas sur Rubus L. en Suisse
+
+(*) Le Cherry leafroll virus ne se trouve pas sur Rubus L. en Suisse
 (**) Le Prunus necrotic ringspot virus ne se trouve pas sur Rubus L. en Suisse
-
-39
-
-916.20
-
-Production agricole
 
 Chapitre II
 Organismes nuisibles particulièrement dangereux présents en Suisse et
@@ -3037,12 +3061,6 @@ Espèce
 4.
 
 6.2
-
-8.
-
-9.
-
-40
 
 Objet de la contamination
 
@@ -3077,6 +3095,19 @@ Végétaux de Dendranthema (DC.) Des Moul, de
 Dianthus L., de Pelargonium l’Hérit. ex Ait. et de
 la famille Solanaceae destinés à la plantation, à
 l’exception des semences
+
+39
+
+916.20
+
+8.
+
+9.
+
+b.
+
+Production agricole
+
 Liriomyza huidobrensis (Blanchard) Fleurs coupées, légumes-feuilles d’Apium
 graveolens L. et végétaux d’espèces herbacées
 destinés à la plantation, autres que:
@@ -3095,12 +3126,6 @@ destinés à la plantation, autres que:
 – rhizomes et
 – semences.
 
-916.20
-
-Protection des végétaux. O
-
-b.
-
 Bactéries
 
 Espèce
@@ -3118,18 +3143,6 @@ Espèce
 10.
 
 c.
-Espèce
-
-1.
-
-3.
-4.
-5.
-7.
-8.
-9.
-9.1
-10.
 
 Objet de la contamination
 
@@ -3140,8 +3153,6 @@ michiganensis (Smith) Davis et al.
 Erwinia amylovora (Burr.) Winsl.
 et al.
 
-Semences de Medicago sativa L.
-
 Végétaux de Solanum lycopersicum L. destinés à
 la plantation
 Végétaux d’Amelanchier Med., de Chaenomeles
@@ -3151,16 +3162,16 @@ L., de Pyracantha Roem., de Pyrus L. et de Sorbus
 L. destinés à la plantation, à l’exception des
 semences
 Erwinia chrysanthemi pv. dianthico- Végétaux de Dianthus L. destinés à la plantation, à
+l’exception des semences
 la (Hellmers) Dickey
-l’exception des semences
 Pseudomonas caryophylli (Burkhol- Végétaux de Dianthus L. destinés à la plantation, à
-der) Starr & Burkholder
 l’exception des semences
+der) Starr & Burkholder
 …
 Xanthomonas campestris pv. phaseo- Semences de Phaseolus L.
 li (Smith) Dye
-Xanthomonas campestris pv. pruni Végétaux de Prunus L. destinés à la plantation, à
-(Smith) Dye
+Xanthomonas arboricola pv. pruni Végétaux de Prunus L. destinés à la plantation, à
+(Smith) Vauterin et al.
 l’exception des semences
 Xanthomonas campestris pv. vesica- Végétaux de Solanum lycopersicum L et de Capsitoria (Doidge) Dye
 cum spp. destinés à la plantation
@@ -3169,22 +3180,55 @@ King
 l’exception des semences
 
 Champignons
+
+Espèce
+
+1.
+
+40
+
+Semences de Medicago sativa L.
+
 Objet de la contamination
 
-Ceratocystis fimbriata f. sp. platani Végétaux de Platanus L. destinés à la plantation, à
-Walter
+Ceratocystis platani (J. M. Walter)
+Engelbr. & T. C. Harr.
+
+Végétaux de Platanus L. destinés à la plantation, à
 l’exception des semences, et bois de Platanus L., y
 compris celui qui n’a pas gardé sa surface ronde
 naturelle
+
+916.20
+
+Protection des végétaux. O
+
+Espèce
+
+3.
+4.
+5.
+7.
+8.
+9.
+9.1
+10.
+11.
+12.
+
+d.
+
+Objet de la contamination
+
 Cryphonectria parasitica (Murrill) Végétaux de Castanea Mill. et de Quercus L.
 Barr
 destinés à la plantation, à l’exception des semences
 Didymella ligulicola (Baker, Dimock Végétaux de Dendranthema (DC.) Des Moul.
-destinés à la plantation, à l’exception des semences
 & Davis) v. Arx
+destinés à la plantation, à l’exception des semences
 Phialophora cinerescens (Wollen- Végétaux de Dianthus L. destinés à la plantation, à
-weber) van Beyma
 l’exception des semences
+weber) van Beyma
 Phytophthora fragariae Hickman
 Végétaux de Fragaria L. destinés à la plantation, à
 var. fragariae
@@ -3201,25 +3245,13 @@ des semences
 Scirrhia pini Funk & Parker
 Végétaux de Pinus L. destinés à la plantation, à
 l’exception des semences
-
-41
-
-916.20
-
-Production agricole
-
-Espèce
-
-11.
-12.
-
-d.
-
-Objet de la contamination
-
+Végétaux de Humulus lupulus L. destinés à la
 Verticillium albo-atrum
+plantation, à l’exception des semences
 Reinke & Berthold
 Verticillium dahliae Klebahn
+Végétaux de Humulus lupulus L. destinés à la
+plantation, à l’exception des semences
 
 Virus et organismes analogues
 
@@ -3230,22 +3262,12 @@ Espèce
 3.
 6.
 7.
+7.1
+
 8.
 9.
 11.
 12.
-13.
-14.
-15.
-
-16.
-
-42
-
-Végétaux de Humulus lupulus L. destinés à la
-plantation, à l’exception des semences
-Végétaux de Humulus lupulus L. destinés à la
-plantation, à l’exception des semences
 
 Objet de la contamination
 
@@ -3264,8 +3286,13 @@ dorée
 semences
 Virus de la Sharka (Plum pox virus) Végétaux de Prunus L. destinés à la plantation, à
 l’exception des semences
-Mycoplasme du stolbur de la
+Potato spindle tuber viroid
+Végétaux destinés à la plantation (y c. les
+semences) de Solanum lycopersicum L. et ses
+hybrides, de Capsicum annuum L., de Capsicum
+frutescens L. et des végétaux de Solanum tuberosum L.
 Végétaux de Solanaceae destinés à la plantation, à
+Mycoplasme du stolbur de la
 pomme de terre
 l’exception des semences
 Raspberry ringspot virus
@@ -3277,7 +3304,26 @@ l’exception des semences
 Strawberry latent ringspot virus
 Végétaux de Fragaria L. et de Rubus L. destinés à
 la plantation, à l’exception des semences
-Strawberry mild yellow edge virus Végétaux de Fragaria L. et de Rubus L. destinés à
+
+41
+
+916.20
+
+Production agricole
+
+Espèce
+
+13.
+14.
+15.
+
+16.
+
+Objet de la contamination
+
+Strawberry mild yellow edge virus
+
+Végétaux de Fragaria L. et de Rubus L. destinés à
 la plantation, à l’exception des semences
 Virus des anneaux noirs de la tomate Végétaux de Fragaria L. et de Rubus L. destinés à
 (Tomato black ring virus)
@@ -3295,10 +3341,6 @@ l’exception des semences
 Tomato yellow leaf curl virus
 Végétaux de Solanum lycopersicum L. destinés à
 la plantation,à l’exception des semences
-
-916.20
-
-Protection des végétaux. O
 
 Partie B
 Organismes nuisibles particulièrement dangereux dont l’introduction
@@ -3338,6 +3380,8 @@ Espèce
 
 2.
 
+42
+
 Parties de végétaux destinés à la plantation, Canton du
 à l’exception des fruits, des semences et des Valais
 végétaux, mais incluant le pollen vivant
@@ -3361,11 +3405,9 @@ Tessin et de la
 vallée de Misox
 (GR)
 
-43
-
 916.20
 
-Production agricole
+Protection des végétaux. O
 
 Annexe 347
 (art. 7, 12 et 13)
@@ -3391,13 +3433,11 @@ Description
 
 47
 
-44
-
 Marchandises dont l’importation est interdite
 Pays d’origine
 
-Végétaux d’Abies Mill., de Cedrus Trew, de
 Pays non européens
+Végétaux d’Abies Mill., de Cedrus Trew, de
 Chamaecyparis Spach, de Juniperus L., de
 Larix Mill., de Picea A. Dietr., de Pinus L., de
 Pseudotsuga Carr. et de Tsuga Carr., à
@@ -3412,10 +3452,10 @@ Ecorce isolée de Castanea Mill.
 Tous pays
 Ecorce isolée de Quercus L., à l’exception de Pays d’Amérique du Nord
 Quercus suber L.
-Pays d’Amérique du Nord
 Ecorce isolée d’Acer saccharum Marsh.
-Ecorce isolée de Populus L.
+Pays d’Amérique du Nord
 Pays du continent américain
+Ecorce isolée de Populus L.
 Végétaux de Chaenomeles Lindl., de Cydonia Pays non européens
 Mill., de Crateagus L., de Malus Mill., de
 Prunus L., de Pyrus L. et de Rosa L. destinés à
@@ -3439,9 +3479,11 @@ partie A, ch. 10
 Mise à jour selon le ch. II de l’O du 31 oct. 2012 (RO 2012 6385) et le ch. I de l’O du
 29 oct. 2014, en vigueur depuis le 1er janv. 2015 (RO 2014 4009).
 
+43
+
 916.20
 
-Protection des végétaux. O
+Production agricole
 
 Description
 
@@ -3501,6 +3543,8 @@ méditerranéens
 
 19.
 
+44
+
 Turquie, Belarus, Géorgie, Moldova,
 Russie, Ukraine et pays n’appartenant
 pas à l’Europe continentale, à
@@ -3518,8 +3562,8 @@ Nouvelle-Zélande, le Canada et les
 Etats continentaux des Etats-Unis
 d’Amérique
 Végétaux de la famille Gramineae destinés à la Pays autres que les pays européens et
-méditerranéens
 plantation, à l’exception des semences et des
+méditerranéens
 végétaux des espèces herbacées ornementales
 vivaces des sous-familles Bambusoideae et
 Panicoideae et des genres Buchloe, Bouteloua
@@ -3528,11 +3572,9 @@ Glyceria R. Br., Hakonechloa Mak. ex Honda,
 Hystrix, Molinia, Phalaris L., Shibataea,
 Spartina Schreb., Stipa L. et Uniola L.
 
-45
-
 916.20
 
-Production agricole
+Protection des végétaux. O
 
 Partie B
 Marchandises dont l’introduction dans certaines zones protégées
@@ -3540,8 +3582,6 @@ est interdite
 Description
 
 1.
-
-46
 
 Zone protégée
 
@@ -3584,9 +3624,11 @@ rapport à Erwinia amylovora (Burr.)
 Winsl. et al. des pays membres de
 l’Union européenne.
 
+45
+
 916.20
 
-Protection des végétaux. O
+Production agricole
 
 Annexe 448
 (art. 8, 9, 11, 14, 25, 34, 35 et 48)
@@ -3601,89 +3643,92 @@ Exigences particulières
 
 1.1
 
-Constatation officielle que le bois a subi:
 Qu’ils figurent ou non parmi les
-a. un traitement thermique approprié
+Constatation officielle que le bois a subi:
 codes SH énumérés à l’annexe 5,
-permettant d’assurer une température
+a. un traitement thermique approprié
 partie B, bois de conifères (Coniferales)
-minimale de 56 °C pendant une durée
+permettant d’assurer une température
 autres que Thuja L. et Taxus L., à
-ininterrompue d’au moins trente minutes
+minimale de 56 °C pendant une durée
 l’exception du bois sous forme de:
-dans l’ensemble du bois (y compris en son
+ininterrompue d’au moins trente minutes
 – copeaux, particules, sciure, déchets
-cœur). Ce traitement doit être attesté par
+dans l’ensemble du bois (y compris en son
 de bois ou chutes, issus en tout ou
-l’apposition de la mention «HT» sur le bois
+cœur). Ce traitement doit être attesté par
 en partie de ces conifères,
-ou sur son emballage conformément aux
+l’apposition de la mention «HT» sur le bois
 – matériel d’emballage en bois sous
-pratiques en vigueur, ainsi que sur les
+ou sur son emballage conformément aux
 forme de caisses, boîtes, cageots,
-certificats visés à l’art. 11 de la présente
+pratiques en vigueur, ainsi que sur les
 tambours et autres emballages
-similaires, palettes, caisses-palettes
+certificats visés à l’art. 11 de la présente
 ordonnance,
+similaires, palettes, caisses-palettes
+ou
 et autres plateaux de chargement,
-ou
 rehausses pour palettes, matériel de b. une fumigation appropriée selon une
-calage, quelle que soit son
 spécification approuvée par l’OFEV; ce
-utilisation réelle pour le transport
+calage, quelle que soit son
 traitement doit être attesté sur les certificats
-d’objets de tout type, à l’exception
+utilisation réelle pour le transport
 visés à l’art. 11 de la présente ordonnance,
-du bois de calage des envois de bois
+d’objets de tout type, à l’exception
 qui préciseront l’ingrédient actif, la
-qui est constitué d’un bois du même
+du bois de calage des envois de bois
 température minimale du bois, le taux
-type et de même qualité, et qui
+qui est constitué d’un bois du même
 (g/m3) et la durée d’exposition (h),
-répond aux mêmes exigences
+type et de même qualité, et qui
 ou
-phytosanitaires que le bois ainsi
+répond aux mêmes exigences
 c. une imprégnation chimique sous pression
-transporté,
+phytosanitaires que le bois ainsi
 appropriée au moyen d’un produit approuvé
-– bois de Libocedrus decurrens Torr.,
+transporté,
 par l’OFEV; ce traitement doit être attesté
-dans les cas où il est prouvé que le
+– bois de Libocedrus decurrens Torr.,
 sur les certificats visés à l’art. 11 de la
-bois a été traité ou destiné à la
+dans les cas où il est prouvé que le
 présente ordonnance, qui préciseront
-fabrication de crayons moyennant
+bois a été traité ou destiné à la
 l’ingrédient actif, la pression (psi ou kPa) et
-un traitement thermique permettant
+fabrication de crayons moyennant
 la concentration (%),
-d’atteindre une température
+un traitement thermique permettant
 et
+d’atteindre une température
 minimale de 82 °C pendant une
 déclaration officielle qu’à la suite de son
 durée de 7 à 8 jours,
 traitement, le bois a été transporté et a quitté le
 mais y compris le bois qui n’a pas gardé pays émettant la déclaration en dehors de la
-son arrondi naturel, originaire du
 période de vol du vecteur Monochamus,
-Canada, de Chine, des États-Unis
+son arrondi naturel, originaire du
 compte tenu d’une marge de sécurité de quatre
+Canada, de Chine, des États-Unis
 d’Amérique, du Japon, du Mexique, de semaines au début et à la fin de la période de
 la République de Corée et de Taïwan, vol prévue, ou, à l’exception du bois écorcé,
 pays où la présence de Bursaphelenchus dans un emballage le protégeant de toute
 xylophilus (Steiner & Bührer) Nickle et infestation par Bursaphelenchus xylophilus
-al. est connue
 (Steiner & Bührer) Nickle et al. ou par son
+al. est connue
 vecteur».
 
 48
 
 Mise à jour selon le ch. II de l’O du 31 oct. 2012 (RO 2012 6385), le ch. I de l’O du
-DEFR du 29 oct. 2014 (RO 2014 4009) et le ch. II de l’O du 18 oct. 2017, en vigueur
-depuis le 1er janv. 2018 (RO 2017 6141).
+DEFR du 29 oct. 2014 (RO 2014 4009), le ch. II de l’O du 18 oct. 2017 (RO 2017 6141)
+et le ch. I de l’O du DEFR du 17 mai 2018, en vigueur depuis le 1er juin 2018
+(RO 2018 2041).
 
-47
+46
 
 916.20
+
+Protection des végétaux. O
 
 Marchandises
 
@@ -3691,35 +3736,31 @@ Marchandises
 
 1.3
 
-48
-
-Production agricole
-
 Exigences particulières
 
-Constatation officielle que le bois a subi:
 Qu’ils figurent ou non parmi les
-a. un traitement thermique approprié
+Constatation officielle que le bois a subi:
 codes SH énumérés à l’annexe 5,
-permettant d’assurer une température
+a. un traitement thermique approprié
 partie B, bois de conifères (Coniferales)
-minimale de 56 °C pendant une durée
+permettant d’assurer une température
 sous forme de copeaux, particules,
-ininterrompue d’au moins trente minutes
+minimale de 56 °C pendant une durée
 sciures, déchets de bois et chutes, issus
-dans l’ensemble du bois (y compris en son
+ininterrompue d’au moins trente minutes
 en tout ou en partie de ces conifères,
-cœur); ce traitement doit être attesté sur les
+dans l’ensemble du bois (y compris en son
 originaire du Canada, de Chine, des
-certificats visés à l’art. 11 de la présente
+cœur); ce traitement doit être attesté sur les
 États-Unis d’Amérique, du Japon, du
-ordonnance,
+certificats visés à l’art. 11 de la présente
 Mexique, de la République de Corée et
-ou
+ordonnance,
 de Taïwan, pays où la présence de
+ou
 Bursaphelenchus xylophilus (Steiner & b. une fumigation appropriée selon une
-spécification approuvée par l’OFEV; ce
 Bührer) Nickle et al. est connue
+spécification approuvée par l’OFEV; ce
 traitement doit être attesté sur les certificats
 visés à l’art. 11 de la présente ordonnance,
 qui préciseront l’ingrédient actif, la
@@ -3739,45 +3780,45 @@ infestation par Bursaphelenchus xylophilus
 vecteur.
 Qu’il figure ou non parmi les codes SH Constatation officielle que le bois:
 énumérés à l’annexe 5, partie B, bois de a. est écorcé,
+ou
 Thuja L. et Taxus L., à l’exception du
-ou
-bois sous forme de:
 b. a été séché au séchoir de façon que la
-– copeaux, particules, sciure, déchets
+bois sous forme de:
 teneur en humidité soit inférieure à 20 %,
-de bois ou chutes, issus en tout ou
+– copeaux, particules, sciure, déchets
 exprimée en pourcentage de la matière
-en partie de ces conifères,
+de bois ou chutes, issus en tout ou
 sèche, obtenue selon un programme
-– matériel d’emballage en bois sous
+en partie de ces conifères,
 durée/température approprié. Ce traitement
-forme de caisses, boîtes, cageots,
+– matériel d’emballage en bois sous
 doit être attesté par l’apposition de la
-tambours et autres emballages
+forme de caisses, boîtes, cageots,
 mention «kiln-dried», de l’abréviation
-similaires, palettes, caisses-palettes
+tambours et autres emballages
 «KD», ou de toute autre mention reconnue
-et autres plateaux de chargement,
+similaires, palettes, caisses-palettes
 au niveau international sur le bois ou sur
-rehausses pour palettes, matériel de
+et autres plateaux de chargement,
 son emballage conformément aux pratiques
-calage, quelle que soit son
+rehausses pour palettes, matériel de
 en vigueur,
-utilisation réelle pour le transport
+calage, quelle que soit son
 ou
+utilisation réelle pour le transport
 d’objets de tout type, à l’exception c. a subi un traitement thermique approprié
-du bois de calage des envois de bois
 permettant d’assurer une température
-qui est constitué d’un bois du même
+du bois de calage des envois de bois
 minimale de 56 °C pendant une durée
-type et de même qualité, et qui
+qui est constitué d’un bois du même
 ininterrompue d’au moins trente minutes
-répond aux mêmes exigences
+type et de même qualité, et qui
 dans l’ensemble du bois (y compris en son
-phytosanitaires que le bois ainsi
+répond aux mêmes exigences
 cœur); ce traitement doit être attesté par
-transporté,
+phytosanitaires que le bois ainsi
 l’apposition de la mention «HT» sur le bois
+transporté,
 ou sur son emballage conformément aux
 mais y compris le bois qui n’a pas gardé
 pratiques en vigueur, ainsi que sur les
@@ -3789,14 +3830,18 @@ d’Amérique, du Japon, du Mexique, de
 ou
 la République de Corée et de Taïwan,
 
-916.20
+47
 
-Protection des végétaux. O
+916.20
 
 Marchandises
 
 1.4
 1.5
+
+48
+
+Production agricole
 
 Exigences particulières
 
@@ -3820,45 +3865,45 @@ la concentration (%).
 …
 Qu’il figure ou non parmi les codes SH Constatation officielle que le bois:
 énumérés à l’annexe 5, partie B, bois de a. provient de zones reconnues exemptes de:
-– Monochamus spp. (non européennes),
 conifères (Coniferales), à l’exception du
-– Pissodes spp. (non européennes),
+– Monochamus spp. (non européennes),
 bois sous forme de:
-– Scolytidae (espèces non européennes);
+– Pissodes spp. (non européennes),
 – copeaux, particules, sciure, déchets
-la zone doit être indiquée sur les certificats
+– Scolytidae (espèces non européennes);
 de bois ou chutes, issus en tout ou
-visés à l’art. 11 de la présente ordonnance,
+la zone doit être indiquée sur les certificats
 en partie de ces conifères,
-sous la rubrique «Origine»,
+visés à l’art. 11 de la présente ordonnance,
 – matériel d’emballage en bois sous
-ou
+sous la rubrique «Origine»,
 forme de caisses, boîtes, cageots,
-b. est écorcé et exempt de trous de plus de
-tambours et autres emballages
-3 mm de diamètre causés par des vers du
-similaires, palettes, caisses-palettes
-genre Monochamus (espèces non
-et autres plateaux de chargement,
-européennes),
-rehausses pour palettes, matériel de
 ou
+tambours et autres emballages
+b. est écorcé et exempt de trous de plus de
+similaires, palettes, caisses-palettes
+3 mm de diamètre causés par des vers du
+et autres plateaux de chargement,
+genre Monochamus (espèces non
+rehausses pour palettes, matériel de
+européennes),
 calage, quelle que soit son
+ou
 utilisation réelle pour le transport c. a été séché au séchoir de façon que la
-teneur en humidité soit inférieure à 20 %,
 d’objets de tout type, à l’exception
-exprimée en pourcentage de la matière
+teneur en humidité soit inférieure à 20 %,
 du bois de calage des envois de bois
-sèche, obtenue selon un programme
+exprimée en pourcentage de la matière
 qui est constitué d’un bois du même
-durée/température approprié. Ce traitement
+sèche, obtenue selon un programme
 type et de même qualité, et qui
-doit être attesté par l’apposition de la
+durée/température approprié. Ce traitement
 répond aux mêmes exigences
-mention «kiln-dried», de l’abréviation
+doit être attesté par l’apposition de la
 phytosanitaires que le bois ainsi
-«KD», ou de toute autre mention reconnue
+mention «kiln-dried», de l’abréviation
 transporté,
+«KD», ou de toute autre mention reconnue
 au niveau international sur le bois ou sur
 mais y compris le bois qui n’a pas gardé
 son emballage conformément aux pratiques
@@ -3881,17 +3926,13 @@ ou
 e. a subi une fumigation appropriée avec un
 fumigant approuvé par l’OFEV; ce
 
-49
-
 916.20
+
+Protection des végétaux. O
 
 Marchandises
 
 1.6
-
-50
-
-Production agricole
 
 Exigences particulières
 
@@ -3908,50 +3949,50 @@ approuvé par l’OFEV; ce traitement doit
 de la présente ordonnance, qui préciseront
 l’ingrédient actif, la pression (psi ou kPa) et
 la concentration (%).
-Constatation officielle que le bois:
 Qu’ils figurent ou non parmi les
-a. est écorcé et exempt de trous de plus de
+Constatation officielle que le bois:
 codes SH énumérés à l’annexe 5,
-3 mm de diamètre causés par des vers du
+a. est écorcé et exempt de trous de plus de
 partie B, bois de conifères (Coniferales),
-genre Monochamus (espèces non
+3 mm de diamètre causés par des vers du
 à l’exception du bois sous forme de:
-européennes),
+genre Monochamus (espèces non
 – copeaux, particules, sciure, déchets
-ou
+européennes),
 de bois ou chutes, issus en tout ou
-b. a été séché au séchoir de façon que la
-en partie de ces conifères,
-teneur en humidité soit inférieure à 20 %,
-– matériel d’emballage en bois sous
-exprimée en pourcentage de la matière
-forme de caisses, boîtes, cageots,
-sèche, obtenue selon un programme
-tambours et autres emballages
-durée/température approprié; ce traitement
-similaires, palettes, caisses-palettes
-et autres plateaux de chargement,
-doit être attesté par l’apposition de la
-rehausses pour palettes, matériel de
-mention «kiln-dried», de l’abréviation
-calage, quelle que soit son
-«KD», ou de toute autre mention reconnue
-utilisation réelle pour le transport
-au niveau international sur le bois ou sur
-d’objets de tout type, à l’exception
-son emballage conformément aux pratiques
-du bois de calage des envois de bois
-en vigueur,
-qui est constitué d’un bois du même
 ou
-type et de même qualité, et qui
+en partie de ces conifères,
+b. a été séché au séchoir de façon que la
+– matériel d’emballage en bois sous
+teneur en humidité soit inférieure à 20 %,
+forme de caisses, boîtes, cageots,
+exprimée en pourcentage de la matière
+tambours et autres emballages
+sèche, obtenue selon un programme
+similaires, palettes, caisses-palettes
+durée/température approprié; ce traitement
+doit être attesté par l’apposition de la
+et autres plateaux de chargement,
+mention «kiln-dried», de l’abréviation
+rehausses pour palettes, matériel de
+«KD», ou de toute autre mention reconnue
+calage, quelle que soit son
+au niveau international sur le bois ou sur
+utilisation réelle pour le transport
+son emballage conformément aux pratiques
+d’objets de tout type, à l’exception
+en vigueur,
+du bois de calage des envois de bois
+ou
+qui est constitué d’un bois du même
 c. a subi une fumigation appropriée avec un
-répond aux mêmes exigences
+type et de même qualité, et qui
 fumigant approuvé par l’OFEV; ce
-phytosanitaires que le bois ainsi
+répond aux mêmes exigences
 traitement doit être attesté sur les certificats
-transporté,
+phytosanitaires que le bois ainsi
 visés à l’art. 11 de la présente ordonnance,
+transporté,
 qui préciseront l’ingrédient actif, la
 mais y compris le bois qui n’a pas gardé
 température minimale du bois, le taux
@@ -3986,46 +4027,50 @@ ou sur son emballage conformément aux
 pratiques en vigueur ainsi que sur les
 certificats visés à l’art. 11 de la présente
 
-916.20
+49
 
-Protection des végétaux. O
+916.20
 
 Marchandises
 
 1.7
 
+50
+
+Production agricole
+
 Exigences particulières
 
 ordonnance.
-Constatation officielle que le bois:
 Qu’ils figurent ou non parmi les
-a. provient de zones reconnues exemptes de:
+Constatation officielle que le bois:
 codes SH énumérés à l’annexe 5,
-– Monochamus spp. (non européennes),
+a. provient de zones reconnues exemptes de:
 partie B, bois sous forme de copeaux,
-– Pissodes spp. (non européennes),
+– Monochamus spp. (non européennes),
 particules, de sciures, de déchets de bois
-– Scolytidae (espèces non européennes);
+– Pissodes spp. (non européennes),
 ou de chutes, issus en tout ou en partie
-la zone doit être indiquée sur les certificats
+– Scolytidae (espèces non européennes);
 de conifères (Coniferales), originaires:
-visés à l’art. 11 de la présente ordonnance,
+la zone doit être indiquée sur les certificats
 – du Kazakhstan, de la Russie, ou de
-sous la rubrique «Origine»,
+visés à l’art. 11 de la présente ordonnance,
 la Turquie,
-ou
+sous la rubrique «Origine»,
 – de pays non européens autres que le
-b. a été fabriqué à partir de bois rond écorcé,
-Canada, la Chine, les Etats-Unis
 ou
+Canada, la Chine, les Etats-Unis
+b. a été fabriqué à partir de bois rond écorcé,
 d’Amérique, le Japon, le Mexique,
+ou
 la République de Corée et Taiwan, c. a été séché au séchoir de façon que la
-teneur en humidité soit inférieure à 20 %,
 où la présence de Bursaphelenchus
-exprimée en pourcentage de la matière
+teneur en humidité soit inférieure à 20 %,
 xylophilus (Steiner et Bührer)
-sèche, obtenue selon un programme
+exprimée en pourcentage de la matière
 Nickle et al. est attestée
+sèche, obtenue selon un programme
 durée/température approprié,
 ou
 d. a subi une fumigation appropriée avec un
@@ -4044,9 +4089,9 @@ cœur); ce traitement doit être attesté sur les
 certificats visés à l’art. 11 de la présente
 ordonnance.
 
-51
-
 916.20
+
+Protection des végétaux. O
 
 Marchandises
 
@@ -4058,61 +4103,58 @@ Marchandises
 
 49
 
-52
-
-Production agricole
-
 Exigences particulières
 
 Matériel d’emballage en bois sous
 Le matériel d’emballage en bois doit:
 forme de caisses, boîtes, cageots,
-– avoir subi l’un des traitements approuvés
-tambours et autres emballages
-mentionnés à l’annexe I de la norme
-similaires, palettes, caisses-palettes et
-internationale pour les mesures
+– être fabriqué à partir de bois écorcé, comme
+tambours et autres emballages simispécifié dans l’annexe 1 de la norme interlaires, palettes, caisses-palettes et
+nationale pour les mesures phytosanitaires
 autres plateaux de chargement,
-phytosanitaires no 15 de la FAO49
-rehausses pour palettes, matériel de
+no 15 de la FAO49,
+– avoir subi l’un des traitements approuvés
+rehausses pour palettes, bois
+spécifiés dans l’annexe 1 de ladite norme
+de calage, quelle que soit son utilisation
+internationale,
+réelle pour le transport d’objets de
 et
-calage, quelle que soit son utilisation
-– être pourvu d’une marque prévue à
-réelle pour le transport d’objets de tout
-l’annexe II de la norme internationale
-type, à l’exception du bois brut d’une
+tout type, à l’exception du bois brut
+– être pourvu d’une marque telle que décrite
+d’une épaisseur maximale de 6 mm,
+dans l’annexe 2 de la norme internationale
+du bois transformé fabriqué au moyen
 susmentionnée, indiquant que le matériel
-épaisseur maximale de 6 mm, du bois
-d’emballage en bois a été soumis à un
-transformé fabriqué au moyen de colle,
-traitement phytosanitaire approuvé
-de chaleur et de pression ou d’une
-conformément à ladite norme.
-combinaison de ces différentes
+de colle, de chaleur et de pression ou
+d’emballage en bois a subi un traitement
+d’une combinaison de ces différentes
+phytosanitaire approuvé conformément à
 techniques et du bois de calage des
-envois de bois qui est constitué d’un bois
-du même type et de même qualité, et qui
-répond aux mêmes exigences
-phytosanitaires que le bois ainsi
-transporté, originaire d’Etats tiers
-Bois d’Acer saccharum Marsh.,
+ladite norme.
+envois de bois qui est constitué
+d’un bois du même type et de même
+qualité, et qui répond aux mêmes
+exigences phytosanitaires que le bois
+ainsi transporté
 Constatation officielle que le bois a été séché
-y compris celui qui n’a pas gardé son
+Bois d’Acer saccharum Marsh.,
 au séchoir de façon que la teneur en humidité
-arrondi naturel, sauf:
-soit inférieure à 20 %, exprimée en pour– le bois destiné à la fabrication de
+y compris celui qui n’a pas gardé son
+soit inférieure à 20 %, exprimée en pourarrondi naturel, sauf:
 centage de la matière sèche, obtenue selon un
-feuilles pour placage,
+– le bois destiné à la fabrication de
 programme durée/température approprié; la
+feuilles pour placage,
 – le bois sous forme de copeaux, de mention «kiln-dried», abrégée «KD», ou toute
-particules, de sciures, de déchets
 autre mention reconnue au niveau international
-de bois et de chutes,
+particules, de sciures, de déchets
 doit être apposée sur le bois ou sur son
-– le matériel d’emballage en bois
+de bois et de chutes,
 emballage conformément aux pratiques en
-sous forme de caisses, boîtes,
+– le matériel d’emballage en bois
 vigueur.
+sous forme de caisses, boîtes,
 cageots, tambours et autres
 emballages similaires, palettes,
 caisses-palettes et autres plateaux de
@@ -4131,22 +4173,26 @@ d’Amérique
 Bois d’Acer saccharum Marsh. destiné Constatation officielle que le bois provient de
 à la fabrication de feuilles pour placage, zones connues comme indemnes de
 originaire du Canada ou des Etats-Unis Ceratocystis virescens (Davidson) Moreau et
-d’Amérique
 est destiné à la fabrication de feuilles pour
+d’Amérique
 placage.
 
-Directives pour la réglementation de matériaux d’emballage à base de bois dans le commerce international. Ce document peut être consulté à l’adresse suivante:
-www.fao.org/docrep/010/a0785f/a0785f00.HTM
+Réglementation des matériaux d’emballage en bois utilisés dans le commerce international. Ce document peut être consulté à l’adresse suivante:
+https://www.ippc.int/en/publications/640/
+
+51
 
 916.20
-
-Protection des végétaux. O
 
 Marchandises
 
 2.3
 
 2.4
+
+52
+
+Production agricole
 
 Exigences particulières
 
@@ -4196,15 +4242,15 @@ d’Amérique, du Japon, de Mongolie, de
 la République de Corée, de la
 République populaire démocratique de
 Corée, de Russie et de Taïwan
-Constatation officielle que le bois provient
 Qu’il figure ou non parmi les
-d’une zone reconnue exempte d’Agrilus
+Constatation officielle que le bois provient
 codes SH énumérés à l’annexe 5,
+d’une zone reconnue exempte d’Agrilus
 partie B, bois sous forme de copeaux, planipennis Fairmaire; le nom de la zone est
-particules, sciure, déchets de bois et
 mentionné sur les certificats visés à l’art. 11 de
-chutes, issu en tout ou en partie de
+particules, sciure, déchets de bois et
 la présente ordonnance, sous la rubrique
+chutes, issu en tout ou en partie de
 Fraxinus L., Juglans ailantifolia Carr., «Origine».
 Juglans mandshurica Maxim., Ulmus
 davidiana Planch., et Pterocarya
@@ -4215,9 +4261,9 @@ la République de Corée, de la
 République populaire démocratique de
 Corée, de Russie et de Taïwan
 
-53
-
 916.20
+
+Protection des végétaux. O
 
 Marchandises
 
@@ -4225,16 +4271,12 @@ Marchandises
 
 3.
 
-54
-
-Production agricole
-
 Exigences particulières
 
-Constatation officielle que le bois provient
 Qu’ils figurent ou non parmi les
-d’une zone reconnue exempte d’Agrilus
+Constatation officielle que le bois provient
 codes SHénumérés à l’annexe 5,
+d’une zone reconnue exempte d’Agrilus
 partie B, écorce isolée et objets
 planipennis Fairmaire; le nom de la zone est
 fabriqués à partir d’écorce de Fraxinus mentionné sur les certificats visés à l’art. 11 de
@@ -4247,50 +4289,50 @@ Japon, de Mongolie, de la République de
 Corée, de la République populaire
 démocratique de Corée, de Russie et de
 Taïwan
-Bois de Quercus L., à l’exception du
 Constatation officielle que le bois:
-bois sous forme de:
+Bois de Quercus L., à l’exception du
 a. a été équarri de manière à supprimer
-– copeaux, particules, sciure, déchets
+bois sous forme de:
 entièrement toute surface arrondie,
+– copeaux, particules, sciure, déchets
+ou
 de bois et chutes,
-ou
-– futailles, cuves, baquets et autres
 b. est écorcé et présente une teneur en
-ouvrages de tonnellerie et leurs
+– futailles, cuves, baquets et autres
 humidité inférieure à 20 %, exprimée en
-parties, en bois, y compris les
+ouvrages de tonnellerie et leurs
 pourcentage de la matière sèche,
+parties, en bois, y compris les
+ou
 merrains, à condition qu’il soit
-ou
-prouvé que le bois a été obtenu ou c. est écorcé et a été désinfecté par un traitefabriqué par l’application d’un
-ment approprié à l’air chaud ou à l’eau
-traitement thermique permettant
+prouvé que le bois a été obtenu ou c. est écorcé et a été désinfecté par un traitement approprié à l’air chaud ou à l’eau
+fabriqué par l’application d’un
 chaude,
-d’atteindre une température
+traitement thermique permettant
 ou
-minimale de 176 °C pendant 20
+d’atteindre une température
 d. s’il est scié, avec ou sans restes d’écorce, a
-minutes,
+minimale de 176 °C pendant 20
 été séché au séchoir de façon que la teneur
-– matériel d’emballage en bois sous
+minutes,
 en humidité soit inférieure à 20 %,
-forme de caisses, boîtes, cageots,
+– matériel d’emballage en bois sous
 exprimée en pourcentage de la matière
-tambours et autres emballages
+forme de caisses, boîtes, cageots,
 sèche, obtenue selon un programme
-similaires, palettes, caisses-palettes
+tambours et autres emballages
 durée/température approprié; la mention
-et autres plateaux de chargement,
+similaires, palettes, caisses-palettes
 «kiln-dried», abrégée «KD», ou toute autre
-rehausses pour palettes, matériel de
+et autres plateaux de chargement,
 mention reconnue au niveau international
-calage, quelle que soit son
+rehausses pour palettes, matériel de
 doit être apposée sur le bois ou sur son
-utilisation réelle pour le transport
+calage, quelle que soit son
 emballage conformément aux pratiques en
-d’objets de tout type, à l’exception
+utilisation réelle pour le transport
 vigueur.
+d’objets de tout type, à l’exception
 du bois de calage des envois de bois
 qui est constitué d’un bois du même
 type et de même qualité, et qui
@@ -4300,9 +4342,9 @@ transporté,
 mais y compris le bois qui n’a pas gardé
 son arrondi naturel, originaire des EtatsUnis d’Amérique
 
-916.20
+53
 
-Protection des végétaux. O
+916.20
 
 Marchandises
 
@@ -4311,6 +4353,10 @@ Marchandises
 4.2
 
 4.3
+
+54
+
+Production agricole
 
 Exigences particulières
 
@@ -4363,9 +4409,9 @@ d’écorce de Betula L., originaire du Canada et des États-Unis d’Amérique,
 où la présence d’Agrilus anxius Gory est
 connue
 
-55
-
 916.20
+
+Protection des végétaux. O
 
 Marchandises
 
@@ -4373,65 +4419,58 @@ Marchandises
 
 6.
 
-56
-
-Production agricole
-
 Exigences particulières
 
-Constatation officielle que le bois a été séché
 Bois de Platanus L., à l’exception du
+Constatation officielle que le bois a été séché
+bois sous la forme de:
 au séchoir de façon que la teneur en humidité
-bois sous forme de:
-soit inférieure à 20 %, exprimée en pour– copeaux, particules, sciure,
-centage de la matière sèche, obtenue selon un
-déchets de bois et chutes,
-– matériel d’emballage en bois sous programme durée/température approprié; la
-forme de caisses, boîtes, cageots,
-mention «kiln-dried», abrégée «KD», ou toute
+– copeaux, particules, sciure,
+soit inférieure à 20 %, exprimée en pourcendéchets de bois et chutes,
+tage de la matière sèche, obtenue selon un
+– matériel d’emballage en bois sous programme durée/température approprié; le
+forme de caisses, boîtes, cageots, traitement doit être attesté par l’apposition, sur
+le bois ou sur son emballage, conformément
 tambours et autres emballages
-autre mention reconnue au niveau international
-similaires, palettes, caisses-palettes doit être apposée sur le bois ou sur son
-et autres plateaux de chargement, emballage conformément aux pratiques en
-rehausses pour palettes, matériel
-vigueur.
-de calage, quelle que soit son
-utilisation réelle pour le transport
-d’objets de tout type, à l’exception
-du bois de calage des envois de bois
-qui est constitué d’un bois du même
-type et de même qualité, et qui
-répond aux mêmes exigences
-phytosanitaires que le bois ainsi
-transporté,
-y compris le bois qui n’a pas gardé son
-arrondi naturel, originaire des États Unis
-d’Amérique ou d’Arménie
-Constatation officielle que le bois:
+similaires, palettes, caisses-palettes aux pratiques en vigueur, de la mention «kilnet autres plateaux de chargement, dried», de l’abréviation «KD» ou de toute autre
+mention reconnue au niveau international.
+rehausses pour palettes, bois de
+calage, quelle que soit son utilisation réelle pour le transport d’objets
+de tout type, à l’exception du bois
+de calage utilisé pour soutenir des
+envois de bois lorsque ce bois de calage est constitué de bois du même
+type et de même qualité, et répond
+aux mêmes exigences phytosanitaires que celles prévues en Suisse,
+que le bois qui fait partie de l’envoi,
+mais y compris le bois qui n’a pas gardé
+sa surface ronde naturelle, originaire
+d’Arménie ou des États-Unis
+d’Amérique
 Bois de Populus L., à l’exception du
+Constatation officielle que le bois:
 – est écorcé,
 bois sous forme de:
 ou
 – copeaux, particules, sciure,
-déchets de bois et chutes,
 – a été séché au séchoir de façon que la
-– matériel d’emballage en bois sous
+déchets de bois et chutes,
 teneur en humidité soit inférieure à 20 %,
-forme de caisses, boîtes, cageots,
+– matériel d’emballage en bois sous
 exprimée en pourcentage de la matière
-tambours et autres emballages
+forme de caisses, boîtes, cageots,
 sèche, obtenue selon un programme
-similaires, palettes, caissesdurée/température approprié; la mention
+tambours et autres emballages
+durée/température approprié; la mention
+similaires, palettes, caisses«kiln-dried», abrégée «KD», ou toute autre
 palettes et autres plateaux de
-«kiln-dried», abrégée «KD», ou toute autre
-chargement, rehausses pour
 mention reconnue au niveau international
-palettes, matériel de calage, quelle
+chargement, rehausses pour
 doit être apposée sur le bois ou sur son
-que soit son utilisation réelle pour
+palettes, matériel de calage, quelle
 emballage conformément aux pratiques en
-le transport d’objets de tout type, à
+que soit son utilisation réelle pour
 vigueur.
+le transport d’objets de tout type, à
 l’exception du bois de calage des
 envois de bois qui est constitué
 d’un bois du même type et de même
@@ -4442,40 +4481,17 @@ y compris le bois qui n’a pas gardé son
 arrondi naturel, originaire des pays du
 continent américain
 
+55
+
 916.20
 
-Protection des végétaux. O
+Production agricole
 
 Marchandises
 
 Exigences particulières
 
 7.1
-
-Qu’ils figurent ou non parmi les
-codes SH énumérés à l’annexe 5,
-partie B, bois sous forme de copeaux,
-de particules, de sciures, de déchets de
-bois ou de chutes, issus en tout ou en
-partie:
-– d’Acer saccharum Marsh.
-originaire du Canada ou des
-Etats-Unis d’Amérique,
-– de Platanus L. originaire
-d’Arménie ou des Etats-Unis
-d’Amérique
-– de Populus L. originaire de pays
-du continent américain
-
-7.2
-
-Qu’ils figurent ou non parmi les codes
-SH énumérés à l’annexe 5, partie B,
-bois sous forme de copeaux, de
-particules, de sciures, de déchets de
-bois ou de chutes, issus en tout ou en
-partie de Quercus L., originaire des
-Etats-Unis d’Amérique
 
 Constatation officielle que le bois:
 a. a été fabriqué à partir de bois rond écorcé,
@@ -4502,12 +4518,120 @@ dans l’ensemble du bois (y compris en son
 cœur); ce traitement doit être attesté sur les
 certificats visés à l’art. 11 de la présente
 ordonnance.
-Constatation officielle que le bois:
-a. a été séché au séchoir de façon que la
+
+56
+
+Qu’ils figurent ou non parmi les
+codes SH énumérés à l’annexe 5,
+partie B, bois sous forme de copeaux,
+de particules, de sciures, de déchets de
+bois ou de chutes, issus en tout ou en
+partie:
+– d’Acer saccharum Marsh.
+originaire du Canada ou des
+Etats-Unis d’Amérique,
+– de Platanus L. originaire
+d’Arménie ou des Etats-Unis
+d’Amérique
+– de Populus L. originaire de pays
+du continent américain
+
+916.20
+
+Protection des végétaux. O
+
+Marchandises
+
+Exigences particulières
+
+7.1.1 Qu’il figure ou non parmi les codes SH Constatation officielle que le bois:
+énumérés à l’annexe 5, partie B, bois
+a. a été fabriqué à partir de bois rond écorcé,
+sous forme de copeaux, particules,
+ou
+sciure, déchets de bois ou chutes, isb. a été séché au séchoir de façon que la
+su en tout ou en partie:
 teneur en humidité soit inférieure à 20 %,
+– d’Acer saccharum Marsh. originaire
 exprimée en pourcentage de la matière
+du Canada et des États-Unis
+sèche, obtenue selon un programme durée/
+d’Amérique , ou,
+température approprié; le traitement doit
+– de Populus L. originaire du contiêtre attesté par l’apposition, sur le bois ou
+nent américain
+sur son emballage, conformément aux pratiques en vigueur, de la mention «kilndried», de l’abréviation «KD» ou de toute
+autre mention reconnue au niveau international,
+ou
+c. a subi une fumigation appropriée selon une
+spécification approuvée par l’OFEV; ce
+traitement doit être attesté sur les certificats
+phytosanitaires visés aux art. 9 et 10 de la
+présente ordonnance, qui préciseront
+l’ingrédient actif, la température minimale
+du bois, le taux (g/m3) et la durée
+d’exposition (h),
+ou
+d. a subi un traitement thermique approprié
+afin d’assurer une température minimale de
+56 °C pendant une durée ininterrompue
+d’au moins 30 minutes dans l’ensemble du
+bois (y c. en son cœur); ce traitement doit
+être attesté sur les certificats phytosanitaires
+visés aux art. 9 et 10 de la présente ordonnance.
+
+57
+
+916.20
+
+Marchandises
+
+Production agricole
+
+Exigences particulières
+
+7.1.2 Qu’il figure ou non parmi les codes
+Constatation officielle que le bois:
+SH énumérés à l’annexe 5, partie B,
+a. a été séché au séchoir de façon que la
+bois sous forme de copeaux, particules,
+teneur en humidité soit inférieure à 20 %,
+sciure, déchets de bois ou chutes,
+exprimée en pourcentage de la matière
+issu en tout ou en partie de Platanus L,
+sèche, obtenue selon un programme duoriginaire d’Arménie ou des États-Unis
+rée/température approprié; le traitement doit
+être attesté par l’apposition, sur le bois ou
+d’Amérique
+sur son emballage, conformément aux pratiques en vigueur, de la mention «kilndried», de l’abréviation «KD» ou de toute
+autre mention reconnue au niveau international,
+ou
+b. a subi une fumigation appropriée selon une
+spécification approuvée par l’OFEV; ce
+traitement doit être attesté sur les certificats
+visés aux art. 9 et 10 de la présente ordonnance, qui préciseront l’ingrédient actif, la
+température minimale du bois, le taux
+(g/m3) et le temps d’exposition (h),
+ou
+c. a subi un traitement thermique approprié
+afin d’assurer une température minimale de
+56 °C pendant une durée ininterrompue
+d’au moins 30 minutes dans l’ensemble du
+bois (y compris en son cœur); ce traitement
+doit être attesté sur les certificats phytosanitaires visés aux art. 9 et 10 de la présente
+ordonnance.
+7.2 Qu’ils figurent ou non parmi les codes Constatation officielle que le bois:
+SH énumérés à l’annexe 5, partie B,
+a. a été séché au séchoir de façon que la
+bois sous forme de copeaux, de
+teneur en humidité soit inférieure à 20 %,
+particules, de sciures, de déchets de
+exprimée en pourcentage de la matière
+bois ou de chutes, issus en tout ou en
 sèche, obtenue selon un programme
+partie de Quercus L., originaire des
 durée/température approprié,
+Etats-Unis d’Amérique
 ou
 b. a subi une fumigation appropriée avec un
 fumigant approuvé par l’OFEV; ce
@@ -4525,21 +4649,17 @@ cœur); ce traitement doit être attesté sur les
 certificats visés à l’art. 11 de la présente
 ordonnance.
 
-57
+58
 
 916.20
 
-Production agricole
+Protection des végétaux. O
 
 Marchandises
 
 Exigences particulières
 
 7.3
-
-Ecorce isolée de conifères
-(Coniferales), originaire de pays non
-européens
 
 Constatation officielle que l’écorce isolée:
 a. a subi une fumigation appropriée avec un
@@ -4570,27 +4690,112 @@ de toute infestation par Bursaphelenchus
 xylophilus (Steiner & Bührer) Nickle et al. ou
 par son vecteur.
 
+Ecorce isolée de conifères
+(Coniferales), originaire de pays non
+européens
+
+59
+
+916.20
+
+Marchandises
+
+7.4
+
+7.5
+
 8.
+
+60
+
+Production agricole
+
+Exigences particulières
+
+Qu'ils figurent ou non parmi les codes Constatation officielle que le bois:
+SH énumérés à l'annexe 5, partie B, les a. est originaire d’une zone déclarée exempte
+bois de: Amelanchier Medik., Aronia
+de Saperda candida Fabricius par
+Medik., Cotoneaster Medik., Crataegus
+l’organisation nationale de la protection des
+L., Cydonia Mill., Malus Mill., Prunus
+végétaux conformément aux normes interL., Pyracantha M. Roem., Pyrus L. et
+nationales pour les mesures phytosanitaires
+Sorbus L., à l'exception du bois sous
+pertinentes, qui est mentionnée sur les certiforme de:
+ficats phytosanitaires visés aux art. 9 et 10
+– copeaux et sciure, issus en tout ou
+de la présente ordonnance, sous la rubrique
+en partie de ces végétaux,
+«Déclaration supplémentaire»,
+– matériel d’emballage en bois sous
+ou
+forme de caisses, boîtes, cageots, b. a subi un traitement thermique approprié
+tambours et autres emballages
+afin d’assurer une température minimale de
+similaires, palettes, caisses-palettes
+56 °C pendant une durée ininterrompue
+et autres plateaux de chargement,
+d’au moins 30 minutes dans l’ensemble du
+rehausses pour palettes, bois de
+bois, qui doit être attesté sur les certificats
+calage, quelle que soit son utilisaphytosanitaires visés art. 9 et 10 de la prétion réelle pour le transport d’objets
+sente ordonnance,
+de tout type, à l’exception du bois
+ou
+de calage utilisé pour soutenir des c. a été soumis à un rayonnement ionisant
+envois de bois lorsque ce bois de
+approprié pour atteindre une dose absorbée
+calage est constitué de bois du
+minimale de 1 kGy dans l’ensemble du
+même type et de même qualité, et
+bois, qui doit être attesté sur les certificats
+répond aux mêmes exigences phytophytosanitaires visés art. 9 et 10 de la présanitaires que celles prévues en
+sente ordonnance.
+Suisse, que le bois qui fait partie de
+l’envoi,
+mais y compris le bois qui n’a pas gardé
+sa surface ronde naturelle, originaire du
+Canada et des États-Unis d’Amérique.
+Qu’ils figurent ou non parmi les codes Constatation officielle que le bois:
+SH énumérés à l'annexe 5, partie B,
+a. est originaire d’une zone déclarée exempte
+les bois sous la forme de copeaux issus
+de Saperda candida Fabricius par l’orgaen totalité ou en partie de Amelanchier
+nisation nationale de la protection des végéMedik., Aronia Medik., Cotoneaster
+taux conformément aux normes internatioMedik., Crataegus L., Cydonia Mill.,
+nales pour les mesures phytosanitaires perMalus Mill., Prunus L., Pyracantha
+tinentes, qui est mentionnée sur les
+M. Roem., Pyrus L. et Sorbus L.,
+certificats phytosanitaires visés aux art. 9 et
+originaires du Canada et des États-Unis
+10 de la présente ordonnance, sous la rud’Amérique.
+brique «Déclaration supplémentaire»,
+ou
+b. a été découpé en morceaux dont l’épaisseur
+et la largeur ne dépassent pas 2,5 cm,
+ou
+c. a subi un traitement thermique approprié
+afin d’assurer une température minimale de
+56 °C pendant une durée ininterrompue
+d’au moins 30 minutes dans l’ensemble des
+copeaux, qui doit être attesté sur les certificats phytosanitaires visés aux art. 9 et 10 de
+la présente ordonnance.
+…
+
+916.20
+
+Protection des végétaux. O
+
+Marchandises
+
 8.1
 
-…
+Exigences particulières
+
 Végétaux de conifères (Coniferales), à
 l’exception des fruits et des semences,
 originaires de pays non européens
-
-8.2
-
-Végétaux de conifères (Coniferales)
-d’une hauteur d’au moins 3 m, à
-l’exception des fruits et des semences,
-originaires de pays non européens
-
-9.
-
-Végétaux de Pinus L. destinés à la
-plantation, à l’exception des semences
-
-58
 
 Sous réserve des interdictions applicables aux
 végétaux visés à l’annexe 3, partie A, ch. 1, le
@@ -4599,14 +4804,19 @@ végétaux ont été produits dans des pépinières et
 que le lieu de production est exempt de
 Pissodes spp. (espèces non européennes).
 Sans préjudice des dispositions applicables aux
+8.2 Végétaux de conifères (Coniferales)
 végétaux visés aux annexes 3, partie A, ch. 1,
-et 4, partie A, chap. I, ch. 8.1, le cas échéant,
+d’une hauteur d’au moins 3 m, à
+l’exception des fruits et des semences, et 4, partie A, chap. I, ch. 8.1, le cas échéant,
 constatation officielle que les végétaux ont été
+originaires de pays non européens
 produits dans des pépinières et que le lieu de
 production est exempt de Scolytidae spp.
 (espèces non européennes).
+9.
+Végétaux de Pinus L. destinés à la
 Sans préjudice des dispositions applicables aux
-végétaux visés aux annexes 3, partie A, ch. 1,
+plantation, à l’exception des semences végétaux visés aux annexes 3, partie A, ch. 1,
 et 4, partie A, chap. I, ch. 8.1 et 8.2,
 constatation officielle qu’aucun symptôme de
 la présence de Scirrhia acicola (Dearn.)
@@ -4614,18 +4824,7 @@ Siggers ou de Scirrhia pini Funk & Parker n’a
 été observé sur le lieu de production ou dans
 ses environs immédiats depuis le début de la
 dernière période complète de végétation.
-
-916.20
-
-Protection des végétaux. O
-
-Marchandises
-
-Exigences particulières
-
-10.
-
-Végétaux de Abies Mill., de Larix Mill., Sans préjudice des dispositions applicables aux
+10. Végétaux de Abies Mill., de Larix Mill., Sans préjudice des dispositions applicables aux
 de Picea A. Dietr., de Pinus L.,
 végétaux visés aux annexes 3, partie A, ch. 1,
 Pseudotsuga Carr. et de Tsuga Carr.
@@ -4642,21 +4841,33 @@ des fruits et des semences, originaires végétaux énumérés à l’annexe 3, 
 des Etats-Unis d’Amérique
 ch. 2, constatation officielle que les végétaux
 proviennent de zones connues comme exemptes de Ceratocystis fagacearum (Bretz) Hunt.
-11.1 Végétaux de Castanea Mill. et de
 Sous réserve des interdictions applicables aux
+11.1 Végétaux de Castanea Mill. et de
 Quercus L., à l’exception des fruits et végétaux énumérés aux annexes 3, partie A,
 des semences, originaires de pays non ch. 2, et 4, partie A, chap. I, ch. 11.01,
-européens
 constatation officielle qu’aucun symptôme de
+européens
 la présence de Cronartium spp. (non européen)
 n’a été observé sur le lieu de production ou
 dans ses environs immédiats depuis le début du
 dernier cycle complet de végétation.
+
+61
+
+916.20
+
+Marchandises
+
 11.2 Végétaux de Castanea Mill. et de
-Sans préjudice des dispositions applicables aux
 Quercus L. destinés à la plantation, à
-végétaux visés aux annexes 3, partie A, ch. 2,
 l’exception des semences
+
+Production agricole
+
+Exigences particulières
+
+Sans préjudice des dispositions applicables aux
+végétaux visés aux annexes 3, partie A, ch. 2,
 et 4, partie A, chap. I, ch. 11.1, constatation
 officielle:
 a. que les végétaux sont originaires de régions
@@ -4666,8 +4877,102 @@ Cryphonectria parasitica (Murrill) Barr n’a
 été observé sur le lieu de production ou
 dans ses environs immédiats depuis le début
 de la dernière période complète de végétation.
+Constatation officielle que les végétaux ont été
+11.3 Végétaux de Corylus L. destinés à la
+plantation, à l’exception des semences, obtenus en pépinières et:
+a. sont originaires d’une zone reconnue par le
+originaires du Canada et des
+service national de protection des végétaux
+Etats-Unis d’Amérique
+du pays d’exportation comme exempte
+d’Anisogramma anomala (Peck) E. Müller
+conformément aux normes internationales
+pour les mesures phytosanitaires pertinentes
+et mentionnée sous la rubrique «Déclaration
+supplémentaire» des certificats phytosanitaires visés aux art. 9 et 10 de la présente
+ordonnance,
+ou
+b. sont originaires d’un lieu de production
+reconnu par le service national de protection des végétaux de ce pays comme
+exempt d’Anisogramma anomala (Peck) E.
+Müller lors d’inspections officielles effectuées sur le lieu de production ou à proximité immédiate de celui-ci depuis le début des
+trois derniers cycles complets de végétation,
+conformément aux normes internationales
+pour les mesures phytosanitaires pertinentes
+et mentionnée sous la rubrique «Déclaration
+supplémentaire» des certificats phytosanitaires visés aux art. 9 et 10 de la présente
+ordonnance et déclaré exempt d’Anisogramma anomala (Peck) E. Müller.
+11.4 Végétaux de Fraxinus L., Juglans
+Constatation officielle que les végétaux
+ailantifolia Carr., Juglans mandshurica proviennent d’une zone reconnue par l’OFEV
+comme exempte d’Agrilus planipennis
+Maxim., Ulmus davidiana Planch. et
+Pterocarya rhoifolia Siebold & Zucc., Fairmaire; le nom de la zone est mentionné sur
+à l’exception des fruits et des semences, les certificats visés à l’art. 11 de la présente
+ordonnance.
+mais y compris les branches avec ou
+sans feuillage, originaires du Canada,
+de Chine, des États-Unis d’Amérique,
+du Japon, de Mongolie, de la
+République de Corée, de la République
+populaire démocratique de Corée,
+de Russie et de Taïwan
+11.5 Végétaux de Betula L., à l’exception des Constatation officielle que les végétaux
+fruits et des semences, mais y compris proviennent d’un pays connu comme exempt
+d’Agrilus anxius Gory
+les branches avec ou sans feuillage
 
-59
+62
+
+916.20
+
+Protection des végétaux. O
+
+Marchandises
+
+12.
+
+Exigences particulières
+
+Végétaux de Platanus L., destinés à la
+plantation, à l’exception des semences,
+originaires d’Arménie ou des
+États-Unis d’Amérique
+
+Constatation officielle qu’aucun symptôme de
+Ceratocystis platani (J. M. Walter) Engelbr. &
+T. C. Harr. n’a été observé sur le lieu de production ou à proximité immédiate depuis le
+début de la dernière période complète de
+végétation.
+Sous réserve des interdictions applicables aux
+13.1 Végétaux de Populus L. destinés à la
+plantation, à l’exception des semences végétaux visés à l’annexe 3, partie A, ch. 3,
+constatation officielle qu’aucun symptôme de
+la présence de Melampsora medusae Thümen
+n’a été observé sur le lieu de production ou
+dans ses environs immédiats depuis le début de
+la dernière période complète de végétation.
+13.2 Végétaux de Populus L., à l’exception Sans préjudice des dispositions applicables aux
+des fruits et des semences, originaires végétaux visés aux annexes 3, partie A, ch. 3,
+de pays du continent américain
+et 4, partie A, chap. I, ch. 13.1, constatation
+officielle qu’aucun symptôme de la présence de
+Mycosphaerella populorum G.E. Thompson
+n’a été observé sur le lieu de production ou
+dans ses environs immédiats depuis le début de
+la dernière période complète de végétation.
+14. Végétaux d’Ulmus L. destinés à la
+Sans préjudice des dispositions applicables aux
+plantation, à l’exception des semences, végétaux visés à l’annexe 4, partie A, chapitre
+originaires de pays d’Amérique
+1, ch. 11.4, constatation officielle qu’aucun
+du Nord
+symptôme de Candidatus Phytoplasma ulmi
+n’a été observé sur le lieu de production ou
+dans son voisinage immédiat depuis le début de
+la dernière période complète de végétation.
+
+63
 
 916.20
 
@@ -4677,70 +4982,55 @@ Production agricole
 
 Exigences particulières
 
-11.3 Végétaux de Corylus L. destinés à la
-Constatation officielle que les végétaux ont été
-plantation, à l’exception des semences, obtenus en pépinières et:
-originaires du Canada ou des Etats-Unis a. sont originaires d’une zone reconnue par le
-d’Amérique
-service national de protection des végétaux
-du pays d’exportation comme exempte
-d’Anisogramma anomala (Peck) E. Müller
-conformément aux normes internationales
-pour les mesures phytosanitaires pertinentes
-et indiquée sous la rubrique «Déclaration
-supplémentaire» des certificats visés à
-l’art. 8 de la présente ordonnance, ou
-b. sont originaires d’un lieu de production
-reconnu par le service national de
-protection des végétaux de ce pays comme
-exempt d’Anisogramma anomala (Peck) E.
-Müller lors d’inspections officielles
-effectuées sur le lieu de production ou à
-proximité immédiate de celui-ci depuis le
-début des trois derniers cycles complets de
-végétation, conformément aux normes
-internationales pour les mesures
-phytosanitaires pertinentes et indiqué sous
-la rubrique «Déclaration supplémentaire»
-des certificats visés à l’art. 8 de la présente
-ordonnance et déclaré exempt
-d’Anisogramma anomala (Peck) E. Müller.
-Constatation officielle que les végétaux
-11.4 Végétaux de Fraxinus L., Juglans
-ailantifolia Carr., Juglans mandshurica proviennent d’une zone reconnue par l’OFEV
-Maxim., Ulmus davidiana Planch. et
-comme exempte d’Agrilus planipennis
-Pterocarya rhoifolia Siebold & Zucc., Fairmaire; le nom de la zone est mentionné sur
-à l’exception des fruits et des semences, les certificats visés à l’art. 11 de la présente
-mais y compris les branches avec ou
-ordonnance.
-sans feuillage, originaires du Canada,
-de Chine, des États-Unis d’Amérique,
-du Japon, de Mongolie, de la
-République de Corée, de la République
-populaire démocratique de Corée,
-de Russie et de Taïwan
-11.5 Végétaux de Betula L., à l’exception des Constatation officielle que les végétaux
-fruits et des semences, mais y compris proviennent d’un pays connu comme exempt
-les branches avec ou sans feuillage
-d’Agrilus anxius Gory
-12. Végétaux de Platanus L. destinés à la Constatation officielle qu’aucun symptôme de
-plantation, à l’exception des semences, la présence de Ceratocystis fimbriata f.sp.
-originaires d’Arménie ou des Etats-Unis platani Walter n’a été observé sur le lieu de
-d’Amérique
-production ou dans ses environs immédiats
-depuis le début de la dernière période complète
-de végétation.
-13.1 Végétaux de Populus L. destinés à la
-Sous réserve des interdictions applicables aux
-plantation, à l’exception des semences végétaux visés à l’annexe 3, partie A, ch. 3,
-constatation officielle qu’aucun symptôme de
-la présence de Melampsora medusae Thümen
-n’a été observé sur le lieu de production ou
-dans ses environs immédiats depuis le début de
-la dernière période complète de végétation.
+14.1. Végétaux destinés à la plantation,
+Sans préjudice des dispositions applicables aux
+autres que les scions, les greffons, les végétaux visés à l’annexe 3, partie A, ch. 9 et
+végétaux en culture tissulaire, le pollen 18, à l’annexe 3, partie B, ch. 1 et 2, ou à
+et les semences de Amelanchier
+l’annexe 4, partie A, chapitre I, ch. 17, 19.1,
+Medik., Aronia Medik., Crataegus L., 19.2, 20, 22.1, 22.2, 23.1 et 23.2, le cas
+Cydonia Mill., Malus Mill., Prunus L., échéant, constatation officielle que les végéPyracantha M. Roem., Pyrus L. et Sor- taux:
+a. ont été cultivés en permanence dans une
+bus L. originaires du Canada et des
+zone déclarée exempte de Saperda candida
+États-Unis d’Amérique.
+Fabricius par l’organisation nationale de la
+protection des végétaux conformément aux
+normes internationales pour les mesures
+phytosanitaires pertinentes et mentionnée
+sous la rubrique «Déclaration supplémentaire» des certificats phytosanitaires
+visés aux art. 9 et 10 de la présente ordonnance,
+ou
+b. ont été cultivés avant l’exportation pendant
+au moins deux ans – ou, dans le cas de végétaux de moins de deux ans, en permanence – dans un lieu de production déclaré
+exempt de Saperda candida Fabricius conformément aux normes internationales pour
+les mesures phytosanitaires:
+i) qui est enregistré et contrôlé par
+l’organisation nationale de protection
+des végétaux du pays d’origine, et
+ii) qui a été soumis, chaque année, à deux
+inspections officielles visant à détecter
+tout signe de Saperda candida Fabricius, effectuées à des moments opportuns, et
+iii) où les végétaux ont été cultivés dans un
+site:
+– avec protection physique complète
+contre l’introduction de Saperda
+candida Fabricius, ou
+– avec application de traitements préventifs appropriés et entouré d’une
+zone tampon d’une largeur minimale
+de 500 m où l’absence de Saperda
+candida Fabricius a été confirmée
+par des enquêtes officielles effectuées chaque année à des moments
+opportuns,
+et
+iv) immédiatement avant l’exportation, les
+végétaux ont été soumis à une inspection méticuleuse visant à détecter la présence de Saperda candida Fabricius, en
+particulier dans les troncs des végétaux,
+y compris, le cas échéant, un échantillonnage destructif.
+15. …
+16. …
 
-60
+64
 
 916.20
 
@@ -4750,150 +5040,220 @@ Marchandises
 
 Exigences particulières
 
-13.2 Végétaux de Populus L., à l’exception
-des fruits et des semences, originaires
-de pays du continent américain
-
-Sans préjudice des dispositions applicables aux
-végétaux visés aux annexes 3, partie A, ch. 3,
-et 4, partie A, chap. I, ch. 13.1, constatation
-officielle qu’aucun symptôme de la présence de
-Mycosphaerella populorum G.E. Thompson
-n’a été observé sur le lieu de production ou
-dans ses environs immédiats depuis le début de
-la dernière période complète de végétation.
-Sans préjudice des dispositions applicables aux
-végétaux visés à l’annexe 4, partie A, chap. I,
-ch. 11.4, constatation officielle qu’aucun
-symptôme d’e la nécrose du phloème d’Ulmus
-n’a été observé sur le lieu de production ou
-dans ses environs immédiats depuis le début de
-la dernière période complète de végétation.
-
-14.
-
-Végétaux d’Ulmus L. destinés à la
-plantation, à l’exception des
-semences, originaires de pays
-d’Amérique du Nord
-
-15. …
-16. …
 16.1 Fruits de Citrus L., de Fortunella
 Swingle, de Poncirus Raf. et de
 leurs hybrides
-16.2 Fruits de Citrus L., de Fortunella
-Swingle, de Poncirus Raf. et de
-leurs hybrides
+16.2 Fruits de Citrus L., Fortunella
+Swingle, Poncirus Raf., Microcitrus
+Swingle, Naringi Adans., Swinglea
+Merr., et leurs hybrides
 
 Les fruits sont exempts de pédoncules et de
 feuilles et leur emballage porte une marque
 d’origine adéquate.
 Sans préjudice des dispositions applicables aux
-fruits visés à l’annexe 4, partie A, chap. I,
-ch. 16.1, 16.3, 16.4 et 16.5, constatation
-officielle:
-a. que les fruits sont originaires d’un pays
-connu comme exempt de Xanthomonas
-campestris (toutes les souches pathogènes
-aux Citrus);
-b. que les fruits sont originaires d’une région
-connue comme exempte de Xanthomonas
-campestris (toutes les souches pathogènes
-aux Citrus) et mentionnée sur les certificats
-visés à l’art. 9 de la présente ordonnance,
+végétaux visés à l’annexe 4, partie A, chapitre I, ch. 16.1, 16.3, 16.4, 16.5 et 16.6,
+constatation officielle que:
+a. les fruits proviennent d’un pays reconnu
+exempt de Xanthomonas citri pv. citri et de
+Xanthomonas citri pv. aurantifolii conformément aux normes internationales pour les
+mesures phytosanitaires pertinentes, pour
+autant que ce statut ait été communiqué à
+l’avance par écrit par l’organisation nationale de protection des végétaux du pays
+concerné,
 ou
-c. soit que,
-– selon une procédure de contrôle et
-d’examen officielle, aucun symptôme de
-la présence de Xanthomonas campestris
-(toutes les souches pathogènes aux
-Citrus) n’a été observé dans le champ de
-production ou dans ses environs
-immédiats depuis le début de la dernière
-période de végétation complète,
-qu’aucun des fruits récoltés dans le
-champ de production n’a présenté des
-symptômes de Xanthomonas campestris
-(toutes les souches pathogènes aux
-Citrus),
-que les fruits ont subi un traitement
-approprié, mentionné sur les certificats
-visés à l’art. 9 de la présente
-ordonnance, et
-que les fruits ont été emballés sur les
-lieux ou dans les centres d’expédition
-enregistrés à cet effet, ou
+b. les fruits proviennent d’une zone déclarée
+exempte de Xanthomonas citri pv. citri et
+de Xanthomonas citri pv. aurantifolii par
+l’organisation nationale de protection des
+végétaux du pays d’origine conformément
+aux normes internationales pour les mesures
+phytosanitaires pertinentes, qui est mentionnée sur les certificats phytosanitaires
+visés aux art. 9 et 10 de la présente ordonnance, sous la rubrique «Déclaration supplémentaire», pour autant que ce statut ait
+été communiqué à l’avance par écrit par
+l’organisation nationale de protection des
+végétaux du pays concerné,
+ou
+c. les fruits proviennent d’un lieu de production déclaré exempt de Xanthomonas citri
+pv. citri et de Xanthomonas citri pv. aurantifolii par l’organisation nationale de protection des végétaux du pays d’origine conformément aux normes internationales pour
+les mesures phytosanitaires pertinentes, qui
+est mentionné sur les certificats phytosanitaires visés aux art. 9 et 10 de la présente
+ordonnance, sous la rubrique «Déclaration
+supplémentaire»,
+ou
+d. le site de production et le voisinage immédiat font l’objet de traitements et de pratiques de culture appropriés contre Xanthomonas citri pv. citri et Xanthomonas citri
+pv. aurantifolii,
+et
+les fruits ont fait l’objet d’un traitement à
+l’orthophénylphétate de sodium, ou d’un
+autre traitement efficace mentionné sur les
+certificats phytosanitaires visés aux art. 9 et
+10 de la présente ordonnance, pour autant
+que la méthode de traitement ait été com-
 
-61
+65
 
 916.20
 
 Marchandises
 
-16.3 Fruits de Citrus L., de Fortunella
-Swingle, de Poncirus Raf. et de
-leurs hybrides
+Production agricole
 
-16.4 Fruits de Citrus L., de Fortunella
-Swingle, de Poncirus Raf. et de
-leurs hybrides, à l’exception des fruits
-de Citrus aurantium L.
+Exigences particulières
 
-62
+muniquée à l’avance par écrit par
+l’organisation nationale de protection des
+végétaux du pays concerné,
+et
+des inspections effectuées à des moments
+opportuns avant l’exportation ont montré
+que les fruits sont exempts des symptômes
+de Xanthomonas citri pv. citri et de Xanthomonas citri pv. aurantifolii,
+et
+des informations sur la traçabilité sont
+incluses sur les certificats phytosanitaires
+visés aux art. 9 et 10 de la présente ordonnance,
+ou
+e. dans le cas de fruits destinés à la transformation industrielle, des inspections officielles préalables à l’exportation ont montré
+que les fruits sont exempts des symptômes
+de Xanthomonas citri pv. citri et de Xanthomonas citri pv. aurantifolii,
+et
+le site de production et le voisinage immédiat font l’objet de traitements et de pratiques de culture appropriés contre Xanthomonas citri pv. citri et Xanthomonas citri
+pv. aurantifolii,
+et
+le déplacement, le stockage et la transformation des fruits ont lieu dans des conditions approuvées par l’OFAG,
+et
+les fruits ont été transportés dans des
+emballages individuels portant un étiquetage qui comprend un code de traçabilité et
+l’indication que les fruits sont destinés à la
+transformation industrielle,
+et
+des informations sur la traçabilité sont
+incluses dans les certificats phytosanitaires
+visés aux art. 9 et 10 de la présente ordonnance.
+
+66
+
+916.20
+
+Protection des végétaux. O
+
+Marchandises
+
+Exigences particulières
+
+16.3 Fruits de Citrus L., Fortunella Swingle, Sans préjudice des dispositions applicables aux
+Poncirus Raf., et leurs hybrides
+végétaux visés à l’annexe 4, partie A, chapitre I, ch. 16.1, 16.2, 16.4 et 16.5, constatation
+officielle que:
+a. les fruits proviennent d’un pays reconnu
+exempt de Cercospora angolensis Carv. et
+Mendes conformément aux normes internationales pour les mesures phytosanitaires
+pertinentes, pour autant que ce statut ait été
+communiqué à l’avance par écrit par
+l’organisation nationale de protection des
+végétaux du pays concerné,
+ou
+b. les fruits proviennent d’une région reconnue
+exempte de Cercospora angolensis Carv. et
+Mendes conformément aux normes internationales pour les mesures phytosanitaires
+pertinentes, qui est mentionnée sur les certificats phytosanitaires visés aux art. 9 et 10
+de la présente ordonnance, sous la rubrique
+«Déclaration supplémentaire», pour autant
+que ce statut ait été communiqué à l’avance
+par écrit par l’organisation nationale de protection des végétaux du pays tiers concerné,
+ou
+c. aucun symptôme de Cercospora angolensis
+Carv. et Mendes n’a été observé sur le lieu
+de production et dans son voisinage immédiat depuis le début de la dernière période
+de végétation et aucun des fruits récoltés sur
+le lieu de production n’a présenté, lors de
+l’examen officiel approprié, de symptômes
+de cet organisme.
+16.4 Fruits de Citrus L., Fortunella
+Sans préjudice des dispositions applicables
+Swingle, Poncirus Raf., et leurs
+aux végétaux visés à l’annexe 4, partie A,
+hybrides, autres que les fruits de
+chapitre I, ch. 16.1, 16.2, 16.3, 16.5 et 16.6,
+Citrus aurantium L. et Citrus latifolia constatation officielle que:
+Tanaka
+a. les fruits proviennent d’un pays reconnu
+exempt de Phyllosticta citricarpa
+(McAlpine) Van der Aa conformément
+aux normes internationales pour les mesures
+phytosanitaires pertinentes, pour autant que
+ce statut ait été communiqué à l’avance par
+écrit par l’organisation nationale de protection des végétaux du pays concerné,
+ou
+b. les fruits proviennent d’une région reconnue
+exempte de Phyllosticta citricarpa (McAlpine) Van der Aa, conformément aux
+normes internationales pour les mesures
+phytosanitaires pertinentes, qui est mentionnée sur les certificats phytosanitaires
+visés aux art. 9 et 10 de la présente ordonnance, sous la rubrique «Déclaration supplémentaire», pour autant que ce statut ait
+été communiqué à l’avance par écrit par
+
+67
+
+916.20
+
+Marchandises
 
 Production agricole
 
 Exigences particulières
 
-– que les dispositions d’un système de
-certification reconnues comme
-équivalentes aux dispositions visées cidessus ont été respectées.
-Sans préjudice des dispositions applicables aux
-fruits visés à l’annexe 4, partie A, chap. I,
-ch. 16.1, 16.2, 16.4 et 16.5, constatation
-officielle:
-a. que les fruits sont originaires d’un pays
-connu comme exempt de Cercospora
-angolensis Carv. & Mendes;
-b. que les fruits sont originaires d’une région
-reconnue comme exempte de Cercospora
-angolensis Carv. & Mendes et mentionnée
-sur les certificats visés à l’art. 9 de la
-présente ordonnance, ou
-c. qu’aucun symptôme de la présence de
-Cercospora angolensis Carv. & Mendes n’a
-été observé dans le champ de production ou
-dans ses environs immédiats depuis le début
-de la dernière période de végétation
-complète et qu’aucun des fruits récoltés
-dans le champ de production n’a présenté,
-lors d’un examen officiel approprié, de
-symptôme de cet organisme.
-Sans préjudice des dispositions applicables aux
-fruits visés à l’annexe 4, partie A, chap. I,
-ch. 16.1, 16.2, 16.3 et 16.5, constatation
-officielle:
-a. que les fruits sont originaires d’un pays
-reconnu comme exempt de Guignardia
-citricarpa Kiely (toutes les souches
-pathogènes aux Citrus);
-b. que les fruits sont originaires d’une région
-reconnue comme exempte de Guignardia
-citricarpa Kiely (toutes les souches
-pathogènes aux Citrus) et mentionnée sur
-les certificats visés à l’art. 9 de la présente
-ordonnance;
-c. qu’aucun symptôme de la présence de
-Guignardia citricarpa Kiely (toutes les
-souches pathogènes aux Citrus) n’a été
-observé dans le champ de production ou
-dans ses environs immédiats depuis le début
-de la dernière période de végétation
-complète et qu’aucun des fruits récoltés
-dans le champ de production n’a présenté,
-lors d’un examen officiel approprié, des
-symptômes de cet organisme, ou
+l’organisation nationale de protection des
+végétaux du pays concerné,
+ou
+c. les fruits sont originaires d’un lieu de
+production déclaré exempt de Phyllosticta
+citricarpa (McAlpine) Van der Aa, par
+l’organisation nationale de la protection des
+végétaux conformément aux normes internationales pour les mesures phytosanitaires
+pertinentes, qui est mentionné sur les certificats phytosanitaires visés aux art. 9 et 10
+de la présente ordonnance, sous la rubrique
+«Déclaration supplémentaire,
+et
+les fruits sont déclarés exempts de
+symptômes de Phyllosticta citricarpa
+(McAlpine) Van der Aa par inspection
+officielle d’un échantillon représentatif,
+défini conformément aux normes internationales,
+ou
+d. les fruits proviennent d’un site de production faisant l’objet de traitements et de
+techniques de culture appropriés pour lutter
+contre Phyllosticta citricarpa (McAlpine)
+van der Aa,
+et
+des inspections officielles ont été effectuées
+sur le site de production pendant la période
+de croissance depuis le début de la dernière
+période de végétation et aucun symptôme
+de Phyllosticta citricarpa (McAlpine) van
+der Aa n’a été détecté dans les fruits,
+et
+les fruits récoltés sur ce site de production
+sont déclarés exempts des symptômes de
+Phyllosticta citricarpa (McAlpine) Van der
+Aa lors d’une inspection officielle, préalable à l’exportation, d’un échantillon
+représentatif, défini conformément aux
+normes internationales,
+et
+des informations sur la traçabilité figurent
+sur les certificats phytosanitaires visés aux
+art. 9 et 10 de la présente ordonnance,
+ou
+e. dans le cas des fruits destinés à la transformation industrielle, les fruits ont été déclarés exempts des symptômes de Phyllosticta
+citricarpa (McAlpine) Van der Aa lors
+d’une inspection officielle, préalable à
+l’exportation, d’un échantillon représentatif,
+défini conformément aux normes internationales,
+et
+une déclaration que les fruits proviennent
+d’un site de production faisant l’objet de
+
+68
 
 916.20
 
@@ -4909,14 +5269,23 @@ européens) est connue
 
 Exigences particulières
 
-d. que les fruits sont originaires d’un champ
-de production soumis à des traitements
-appropriés contre Guignardia citricarpa
-Kiely (toutes les souches pathogènes aux
-Citrus) et qu’aucun des fruits récoltés dans
-le champ de production n’a présenté, lors
-d’un examen officiel approprié, des
-symptômes de cet organisme.
+traitements appropriés pour lutter contre
+Phyllosticta citricarpa (McAlpine) Van der
+Aa appliqués au moment opportun figure
+sur les certificats phytosanitaires visés aux
+art. 9 et 10 de la présente ordonnance, sous
+la rubrique «Déclaration supplémentaire,
+et
+le déplacement, le stockage et la transformation des fruits ont lieu dans des conditions approuvées par l’OFAG,
+et
+les fruits ont été transportés dans des
+emballages individuels portant un étiquetage qui comprend un code de traçabilité et
+l’indication que les fruits sont destinés à la
+transformation industrielle,
+et
+des informations sur la traçabilité figurent
+sur les certificats phytosanitaires visés aux
+art. 9 et 10 de la présente ordonnance.
 Sans préjudice des dispositions applicables aux
 fruits visés à l’annexe 4, partie A, chap. I,
 ch. 16.1, 16.2 et 16.3, constatation officielle:
@@ -4952,17 +5321,78 @@ traitement chimique pour autant qu’il soit
 conforme à la législation applicable en
 Suisse.
 
-63
+69
 
 916.20
 
-Marchandises
-
-17.
-
 Production agricole
 
+Marchandises
+
 Exigences particulières
+
+16.6 Fruits de Capsicum (L.), Citrus L.,
+autres que Citrus limon (L.) Osbeck.
+et Citrus aurantiifolia (Christm.)
+Swingle, Prunus persica (L.) Batsch
+et Punica granatum L. originaires
+de pays du continent africain, du
+Cap Vert, de Sainte Hélène, de Madagascar, de La Réunion, de Maurice et
+d’Israël
+
+Sans préjudice des dispositions applicables
+aux végétaux visés à l’annexe 4, partie A,
+chapitre I, ch. 16.1, 16.2, 16.3, 16.5 et 36.3,
+constatation officielle que les fruits:
+a. proviennent d’un pays reconnu exempt
+de Thaumatotibia leucotreta (Meyrick)
+conformément aux normes internationales
+pour les mesures phytosanitaires pertinentes,
+ou
+b. proviennent d’une zone déclarée exempte
+de Thaumatotibia leucotreta (Meyrick) par
+l’organisation nationale de la protection des
+végétaux conformément aux normes internationales pour les mesures phytosanitaires
+pertinentes, qui est mentionnée sur les certificats phytosanitaires visés aux art. 9 et 10
+de la présente ordonnance, sous la rubrique
+«Déclaration supplémentaire,
+ou
+c. proviennent d’une zone déclarée exempte
+de Thaumatotibia leucotreta (Meyrick) par
+l’organisation nationale de la protection des
+végétaux conformément aux normes internationales pour les mesures phytosanitaires
+pertinentes, qui est mentionné sur les certificats phytosanitaires visés aux art. 9 et 10
+de la présente ordonnance, sous la rubrique
+«Déclaration supplémentaire,
+et
+ont fait l’objet d’inspections officielles
+effectuées sur le lieu de production à des
+moments opportuns de la période de végétation, y compris un examen visuel sur des
+échantillons représentatifs de fruits, qui ont
+montré que ceux-ci étaient exempts de
+Thaumatotibia leucotreta (Meyrick,
+ou
+d. ont fait l’objet d’un traitement par le froid
+efficace visant à assurer qu’ils soient
+exempts de Thaumatotibia leucotreta (Meyrick), ou d’un autre traitement efficace pour
+assurer qu’ils soient exempts de Thaumatotibia leucotreta (Meyrick) et les données du
+traitement sont indiquées sur les certificats
+phytosanitaires visés aux art. 9 et 10 de la
+présente ordonnance, pour autant que la méthode de traitement ait été communiquée à
+l’avance par écrit par l’organisation nationale de protection des végétaux du pays
+concerné.
+
+70
+
+916.20
+
+Protection des végétaux. O
+
+Marchandises
+
+Exigences particulières
+
+17.
 
 Végétaux d’Amelanchier Med.,
 Sans préjudice des dispositions applicables aux
@@ -4991,14 +5421,14 @@ Sous réserve des interdictions applicables le cas
 Swingle, de Poncirus Raf. et de leurs
 échéant aux végétaux visés à l’annexe 3,
 hybrides, à l’exception des fruits et des partie A, ch. 16, constatation officielle:
-semences, et végétaux d’Araceae, de
 a. que les végétaux sont originaires de pays
-Marantaceae, de Musaceae, de Persea
+semences, et végétaux d’Araceae, de
 connus comme exempts de Radopholus
-spp. et de Strelitziaceae, racinés ou avec
+Marantaceae, de Musaceae, de Persea
 citrophilus Huettel et al. et de Radopholus
-milieu de culture adhérant ou associé
+spp. et de Strelitziaceae, racinés ou avec
 similis (Cobb) Thorne, ou
+milieu de culture adhérant ou associé
 b. que des échantillons représentatifs de terre
 et de racines du lieu de production ont été
 soumis, depuis le début de la dernière
@@ -5018,10 +5448,10 @@ Burkillanthus Swingle, Calodendrum
 végétaux proviennent d’un pays reconnu par
 Thunb., Choisya Kunth, Clausena
 l’OFAG comme exempt de Candidatus
-Burm. f., Limonia L., Microcitrus
 Liberibacter spp., agent causal de la maladie du
-Swingle, Murraya J. Koenig ex L.,
+Burm. f., Limonia L., Microcitrus
 dragon jaune (huanglongbing).
+Swingle, Murraya J. Koenig ex L.,
 Pamburus Swingle, Severinia Ten.,
 Swinglea Merr., Triphasia Lour. et
 Vepris Comm., à l’exception des fruits,
@@ -5030,7 +5460,83 @@ semences de Citrus L., Fortunella
 Swingle et Poncirus Raf., et leurs
 hybrides, originaires d’Etats tiers
 
-64
+71
+
+916.20
+
+Marchandises
+
+18.2 Végétaux de Casimiroa La Llave,
+Choisya Kunth Clausena Burm. f.,
+Murraya J. Koenig ex L., Vepris
+Comm, Zanthoxylum L., autres que
+les fruits et les semences
+
+Production agricole
+
+Exigences particulières
+
+Sans préjudice des dispositions applicables aux
+végétaux visés à l’annexe 4, partie A, chapitre I, ch. 18.1 et 18.3, constatation officielle
+que:
+a. les végétaux sont originaires d’un pays où
+la présence de Trioza erytreae Del Guercio
+n’est pas connue,
+ou
+b. les végétaux sont originaires d’une zone
+déclarée exempte de Trioza erytreae
+Del Guercio par l’organisation nationale
+de la protection des végétaux conformément aux normes internationales pour
+les mesures phytosanitaires pertinentes,
+et qui est mentionnée sur les certificats phytosanitaires visés aux art. 9 et 10 de la présente ordonnance sous la rubrique «Déclaration supplémentaire,
+ou
+c. les végétaux ont été cultivés dans un lieu de
+production qui est enregistré et supervisé
+par l’organisation nationale de protection
+des végétaux dans le pays d’origine,
+et
+où les végétaux sont placés dans un site
+faisant l’objet d’une protection physique
+complète contre l’introduction de Trioza
+erytreae Del Guercio,
+et
+où, pendant la dernière période complète de
+végétation avant le déplacement, deux inspections officielles ont été réalisées à des
+moments opportuns et aucun signe de Trioza erytreae Del Guercio n’a été observé,
+tant sur le site que dans la zone environnante sur une largeur d’au moins 200 m.
+18.3 Végétaux d’Aegle Corrêa, Aeglopsis
+Sans préjudice des dispositions applicables aux
+Swingle, Afraegle Engl., Amyris P.
+végétaux visés à l’annexe 4, partie A, chap. I,
+Browne, Atalantia Corrêa,
+ch. 18.1 et 18.2, constatation officielle:
+Balsamocitrus Stapf, Choisya Kunth,
+a. que les végétaux proviennent d’un pays
+Citropsis Swingle & Kellerman,
+connu comme exempt de Diaphorina citri
+Clausena Burm. f., Eremocitrus
+Kuway,
+Swingle, Esenbeckia Kunth, Glycosmis
+ou
+Corrêa, Limonia L., Merrillia Swingle, b. que les végétaux proviennent d’une zone
+Microcitrus Swingle, Murraya J.
+exempte de Diaphorina citri Kuway, établie
+par l’organisation nationale de protection
+Koenig ex L., Naringi Adans.,
+des végétaux conformément aux normes
+Pamburus Swingle, Severinia Ten.,
+internationales pour les mesures
+Swinglea Merr., Tetradium Lour.,
+phytosanitaires concernées, et indiquée sous
+Toddalia Juss., Triphasia Lour., Vepris
+la rubrique «Déclaration supplémentaire»
+Comm. et Zanthoxylum L., à l’exception
+des certificats visés à l’art. 11 de la présente
+des fruits et des semences, originaires
+ordonnance.
+d’Etats tiers
+
+72
 
 916.20
 
@@ -5040,59 +5546,29 @@ Marchandises
 
 Exigences particulières
 
-18.2 Végétaux de Casimiroa La Llave,
-Clausena Burm. f., Vepris Comm. et
-Zanthoxylum L., à l’exception des
-fruits et des semences, originaires
-d’Etats tiers
+18.4 Végétaux de Microcitrus Swingle,
+Naringi Adans. et Swinglea Merr.,
+autres que les fruits et les semences
 
 Sans préjudice des dispositions applicables aux
-végétaux visés à l’annexe 4, partie A, chap. I,
-ch. 18.1 et 18.3, constatation officielle:
-a. que les végétaux proviennent d’un pays
-connu comme exempt de Trioza erytreae
-Del Guercio,
+végétaux visés à l’annexe 4, partie A, chapitre I, ch. 18.1, 18.2 et 18.3, constatation
+officielle que les végétaux:
+a. proviennent d’un pays reconnu exempt de
+Xanthomonas citri pv. citri et de Xanthomonas citri pv. aurantifolii conformément
+aux normes internationales pour les mesures phytosanitaires pertinentes, pour autant que ce statut ait été communiqué par
+écrit par l’organisation nationale de protection des végétaux du pays concerné,
 ou
-b. que les végétaux proviennent d’une zone
-exempte de Trioza erytreae Del Guercio,
-établie par l’organisation nationale de
-protection des végétaux conformément aux
-normes internationales pour les mesures
-phytosanitaires concernées, et indiquée sous
-la rubrique «Déclaration supplémentaire»
-des certificats visés à l’art. 11 de la présente
-ordonnance.
-Sans préjudice des dispositions applicables aux
-18.3 Végétaux d’Aegle Corrêa, Aeglopsis
-végétaux visés à l’annexe 4, partie A, chap. I,
-Swingle, Afraegle Engl., Amyris P.
-ch. 18.1 et 18.2, constatation officielle:
-Browne, Atalantia Corrêa,
-a. que les végétaux proviennent d’un pays
-Balsamocitrus Stapf, Choisya Kunth,
-connu comme exempt de Diaphorina citri
-Citropsis Swingle & Kellerman,
-Clausena Burm. f., Eremocitrus
-Kuway,
-Swingle, Esenbeckia Kunth, Glycosmis
-ou
-Corrêa, Limonia L., Merrillia Swingle, b. que les végétaux proviennent d’une zone
-Microcitrus Swingle, Murraya J.
-exempte de Diaphorina citri Kuway, établie
-Koenig ex L., Naringi Adans.,
-par l’organisation nationale de protection
-Pamburus Swingle, Severinia Ten.,
-des végétaux conformément aux normes
-Swinglea Merr., Tetradium Lour.,
-internationales pour les mesures
-Toddalia Juss., Triphasia Lour., Vepris
-phytosanitaires concernées, et indiquée sous
-Comm. et Zanthoxylum L., à l’exception
-la rubrique «Déclaration supplémentaire»
-des fruits et des semences, originaires
-des certificats visés à l’art. 11 de la présente
-d’Etats tiers
-ordonnance.
+b. proviennent d’une zone déclarée exempte
+de Xanthomonas citri pv. citri et Xanthomonas citri pv. aurantifolii par
+l’organisation nationale de protection des
+végétaux du pays concerné conformément
+aux normes internationales pour les mesures phytosanitaires pertinentes, qui est
+mentionnée sur les certificats phytosanitaires visés aux art. 9 et 10 de la présente
+ordonnance, sous la rubrique «Déclaration
+supplémentaire», pour autant que ce statut
+ait été communiqué par écrit par
+l’organisation national de protection des
+végétaux du pays concerné.
 19.1 Végétaux de Crataegus L. destinés à
 Sans préjudice des dispositions applicables aux
 la plantation, à l’exception des
@@ -5101,32 +5577,35 @@ semences, originaires de pays où
 et 4, partie A, chap. I, ch. 15 et 17, constatation
 l’existence de Phyllosticta solitaria
 officielle qu’aucun symptôme de la présence de
-Ell. & Ev. est connue
 Phyllosticta solitaria Ell. & Ev. n’a été observé
+Ell. & Ev. est connue
 sur le lieu de production depuis le début de la
 dernière période complète de végétation.
-19.2 Végétaux de Cydonia Mill., de Fragaria Sans préjudice des dispositions applicables aux
+19.2 Végétaux de Cydonia Mill., de Fraga- Sans préjudice des dispositions applicables aux
+ria L., de Malus Mill., de Prunus L.,
 végétaux visés aux annexes 3, partie A, ch. 9 et
-L., de Malus Mill., de Prunus L., de
-18, et 4, partie A, chap. I, ch. 15 et 17,
-Pyrus L., de Ribes L. et de Rubus L.
-constatation officielle qu’aucun symptôme de
-destinés à la plantation, à l’exception
-des semences, originaires de pays dans maladie causée par les organismes nuisibles
-lesquels l’existence d’organismes
-particulièrement dangereux déterminés n’a été
-nuisibles particulièrement dangereux
-constaté sur les végétaux du lieu de production
-déterminés sur les genres concernés est depuis le début de la dernière période complète
+de Pyrus L., de Ribes L. et de Rubus L. 18, et 4, partie A, chap. I, ch. 15 et 17, constadestinés à la plantation, à l’exception
+tation officielle qu’aucun symptôme de maladie
+des semences, originaires de pays dans causée par les organismes nuisibles particulièlesquels l’existence d’organismes nui- rement dangereux déterminés n’a été constaté
+sibles particulièrement dangereux
+sur les végétaux du lieu de production depuis le
+déterminés sur les genres concernés est début de la dernière période complète de
 connue.
-de végétation.
+végétation.
 Les organismes nuisibles particulièrement dangereux déterminés sont les
 suivants:
 – pour Fragaria L.:
 – Phytophthora fragariae
 Hickman var. Fragariae,
+– Virus de la mosaïque de
+l’arabette,
+– Raspberry ringspot virus,
+– Strawberry crinkle virus,
+– Strawberry latent ringspot
+virus,
+– Strawberry mild yellow edge
 
-65
+73
 
 916.20
 
@@ -5134,23 +5613,8 @@ Production agricole
 
 Marchandises
 
-–
-
-20.
-
-66
-
-Exigences particulières
-
-Virus de la mosaïque de
-l’arabette,
-– Raspberry ringspot virus,
-– Strawberry crinkle virus,
-– Strawberry latent ringspot
 virus,
-– Strawberry mild yellow edge
-virus,
-– Virus des anneaux noirs de la
+Virus des anneaux noirs de la
 tomate (Tomato black ring
 virus),
 – Xanthomonas fragariae
@@ -5161,8 +5625,8 @@ Ev.;
 – pour Prunus L.:
 – Mycoplasme de l’enroulement
 chlorotique de l’abricot,
-– Xanthomonas campestris pv.
-pruni (Smith) Dye;
+– Xanthomonas arboricola pv.
+pruni (Smith) Vauterin et al.;
 – pour Prunus persica (L.) Batsch:
 – Pseudomonas syringae pv.
 persicae (Prunier et al.) Young
@@ -5180,19 +5644,25 @@ virus,
 tomate (Tomato black ring
 virus);
 – pour toutes les espèces: autres virus
-et organismes analogues non
-européens.
+et organismes analogues non européens
 Végétaux de Cydonia Mill. et de Pyrus Sans préjudice des dispositions applicables aux
 L. destinés à la plantation, à l’exception végétaux visés aux annexes 3, partie A, ch. 9 et
 des semences, originaires de pays dans 18, et 4, partie A, chap. I, ch. 15, 17 et 19.2,
 lesquels l’existence du mycoplasme du constatation officielle que les végétaux du lieu
-dépérissement du poirier est connue
 de production et des environs immédiats qui
+dépérissement du poirier est connue
 ont montré des symptômes laissant présumer
 une contamination par le mycoplasme du
 dépérissement du poirier, ont été enlevés de la
 place au cours des trois dernières périodes
 complètes de végétation.
+–
+
+20.
+
+74
+
+Exigences particulières
 
 916.20
 
@@ -5270,7 +5740,7 @@ suivant des méthodes appropriées à l’issue
 desquels ils se sont révélés exempts
 d’Aphelenchoides besseyi Christie.
 
-67
+75
 
 916.20
 
@@ -5292,12 +5762,12 @@ exempte d’Anthonomus signatus Say et
 d’Anthonomus bisignifer (Schenkling).
 22.1 Végétaux de Malus Mill. destinés à la Sans préjudice des dispositions applicables aux
 plantation, à l’exception des semences, végétaux visés aux annexes 3, parties A, ch. 9
-et 18, et B, ch. 1, et 4, partie A, chap. I, ch. 15,
 originaires de pays dans lesquels
+et 18, et B, ch. 1, et 4, partie A, chap. I, ch. 15,
 l’existence d’organismes nuisibles parti- 17 et 19.2, constatation officielle:
 culièrement dangereux déterminés sur a. que les végétaux:
-– ont été certifiés officiellement dans le
 Malus Mill. est connue.
+– ont été certifiés officiellement dans le
 cadre d’un système de certification exiLes organismes nuisibles particulièregeant qu’ils proviennent en ligne directe
 ment dangereux déterminés sont les suide matériels maintenus dans des condivants:
 tions appropriées et soumis à des tests
@@ -5338,7 +5808,7 @@ certification exigeant qu’ils
 proviennent en ligne directe de
 matériels maintenus dans des
 
-68
+76
 
 916.20
 
@@ -5375,61 +5845,61 @@ par l’Apple proliferation mycoplasm n’a
 production ou sur les végétaux sensibles
 dans les environs immédiats depuis le
 début des trois dernières périodes complètes de végétation.
-Sans préjudice des dispositions applicables aux
 23.1 Végétaux des espèces suivantes de
-végétaux visés aux annexes 3, partie A, ch. 9 et
+Sans préjudice des dispositions applicables aux
 Prunus L., destinés à la plantation, à
+végétaux visés aux annexes 3, partie A, ch. 9 et
 l’exception des semences, originaires de 18, et 4, partie A, chap. I, ch. 15 et 19.2,
 pays dans lesquels l’existence du virus constatation officielle:
-a. que les végétaux, à l’exception des plants
 de la Sharka est connue:
-issus de semis:
+a. que les végétaux, à l’exception des plants
 – Prunus amygdalus Batsch,
-– ont été certifiés officiellement dans le
+issus de semis:
 – Prunus armeniaca L.,
-cadre d’un système de certification
+– ont été certifiés officiellement dans le
 – Prunus blireiana André,
-exigeant qu’ils proviennent en ligne
+cadre d’un système de certification
 – Prunus brigantina Vill.,
-directe de matériels maintenus dans des
+exigeant qu’ils proviennent en ligne
 – Prunus cerasifera Ehrh.,
-conditions appropriées et soumis à des
+directe de matériels maintenus dans des
 – Prunus cistena Hansen,
-tests officiels utilisant des indicateurs
+conditions appropriées et soumis à des
 – Prunus curdica Fenzl. & Fritsch.,
-appropriés ou des méthodes
+tests officiels utilisant des indicateurs
 – Prunus domestica ssp. domestica L.,
-équivalentes pour déceler au moins le
+appropriés ou des méthodes
 – Prunus domestica ssp. insititia (L.)
-virus de la Sharka, à l’issue desquels ils
-C.K. Schneid.,
-se sont révélés exempts de cet
-– Prunus domestica ssp. italica
-organisme ou
-(Borkh.) Hegi,
-– proviennent en ligne directe de matériels
-– Prunus glandulosa Thunb.,
-maintenus dans des conditions appro– Prunus holoserica Batal.,
-priées et soumis, lors des trois dernières
-– Prunus hortulana Bailey,
-périodes complètes de végétation, à au
-– Prunus japonica Thunb.,
-moins un test officiel utilisant des
-– Prunus mandshurica (Maxim.)
-indicateurs appropriés ou des méthodes
-Koehne,
 équivalentes pour déceler au moins le
+C.K. Schneid.,
+virus de la Sharka, à l’issue desquels ils
+– Prunus domestica ssp. italica
+se sont révélés exempts de cet
+(Borkh.) Hegi,
+organisme ou
+– Prunus glandulosa Thunb.,
+– proviennent en ligne directe de matériels
+– Prunus holoserica Batal.,
+maintenus dans des conditions appro– Prunus hortulana Bailey,
+priées et soumis, lors des trois dernières
+– Prunus japonica Thunb.,
+périodes complètes de végétation, à au
+– Prunus mandshurica (Maxim.)
+moins un test officiel utilisant des
+Koehne,
+indicateurs appropriés ou des méthodes
 – Prunus maritima Marsh.,
-Plum pox virus, à l’issue duquel ils se
+équivalentes pour déceler au moins le
 – Prunus mume Sieb. & Zucc.,
-sont révélés exempts de cet organisme;
+Plum pox virus, à l’issue duquel ils se
 – Prunus nigra Ait.,
-b. qu’aucun symptôme de maladie causée par
+sont révélés exempts de cet organisme;
 – Prunus persica (L.) Batsch,
-le virus de la Sharka n’a été observé sur les
+b. qu’aucun symptôme de maladie causée par
 – Prunus salicina L.,
+le virus de la Sharka n’a été observé sur les
 
-69
+77
 
 916.20
 
@@ -5443,6 +5913,16 @@ Marchandises
 –
 –
 –
+
+Prunus sibirica L.,
+Prunus simonii Carr.,
+Prunus spinosa L.,
+Prunus tomentosa Thunb.,
+Prunus triloba Lindl.,
+autres espèces de Prunus L.
+sensibles au virus de la Sharka
+
+Exigences particulières
 
 végétaux du lieu de production ou sur les
 végétaux sensibles dans ses environs immédiats depuis le début des trois dernières périodes complètes de végétation;
@@ -5515,39 +5995,29 @@ les végétaux sensibles des environs
 – Little cherry pathogen
 immédiats depuis le début des trois
 dernières périodes complètes de végétation.
-Sans préjudice des exigences applicables aux
 24. Végétaux de Rubus L. destinés à la
-végétaux visés à l’annexe 4, partie A, chap. I,
+Sans préjudice des exigences applicables aux
 plantation:
-ch. 19.2:
+végétaux visés à l’annexe 4, partie A, chap. I,
 a. originaires de pays dans lesquels
+ch. 19.2:
 l’existence d’organismes nuisibles a. les végétaux doivent être exempts
-d’aphidés, y compris leurs œufs;
-particulièrement dangereux détermib. constatation officielle:
+particulièrement dangereux détermid’aphidés, y compris leurs œufs;
 nés sur le Rubus L. est connue;
-aa. que les végétaux:
+b. constatation officielle:
 b. à l’exception des semences,
-– ont été certifiés officiellement dans
+aa. que les végétaux:
 originaires de pays dans lesquels
-le cadre d’un système de
+– ont été certifiés officiellement dans
 l’existence d’organismes nuisibles
-certification exigeant qu’ils
+le cadre d’un système de
 particulièrement dangereux
-proviennent en ligne directe de
+certification exigeant qu’ils
 déterminés est connue.
+proviennent en ligne directe de
 matériels maintenus dans des
 
-70
-
-Prunus sibirica L.,
-Prunus simonii Carr.,
-Prunus spinosa L.,
-Prunus tomentosa Thunb.,
-Prunus triloba Lindl.,
-autres espèces de Prunus L.
-sensibles au virus de la Sharka
-
-Exigences particulières
+78
 
 916.20
 
@@ -5599,6 +6069,7 @@ b. que, dans le pays d’origine, des dispositions
 reconnues par l’OFAG visant àlutter contre
 Synchytrium endobioticum (Schilbersky)
 Percival ont été respectées.
+
 Les organismes nuisibles particulièrement
 dangereux déterminés sont les suivants:
 – pour le cas visé sous a:
@@ -5612,7 +6083,7 @@ dangereux déterminés sont les suivants:
 – Cherry rasp leaf virus
 (américain)
 
-71
+79
 
 916.20
 
@@ -5650,7 +6121,7 @@ tuber viroid est connue
 25.4 Tubercules de Solanum tuberosum L.
 destinés à la plantation
 
-72
+80
 
 Sans préjudice des dispositions applicables aux
 tubercules visés aux annexes 3, partie A,
@@ -5751,7 +6222,7 @@ cielle qu’aucun symptôme de Potato stolbur
 mycoplasm n’a été observé sur les végétaux du
 lieu de production depuis le début de la dernière période complète de végétation.
 
-73
+81
 
 916.20
 
@@ -5792,6 +6263,62 @@ solanacearum (Smith) Yabuuchi et al. n’a
 été observé sur les végétaux sur le lieu de
 production depuis le début du dernier cycle
 complet de végétation.
+25.7.1 Végétaux de Solanum lycopersicum L. Sans préjudice des dispositions applicables aux
+et Solanum melongena L., autres que
+végétaux visés à l’annexe 3, partie A, ch. 13, et
+les fruits et les semences
+à l’annexe 4, partie A, chapitre I, ch. 25.5, 25.6,
+25.7, 28.1 et 45.3, constatation officielle que
+les végétaux:
+a. proviennent d’un pays reconnu exempt
+de Keiferia lycopersicella (Walsingham)
+conformément aux normes internationales
+pour les mesures phytosanitaires pertinentes,
+ou
+b. proviennent d’une zone déclarée exempte
+de Keiferia lycopersicella (Walsingham)
+par l’organisation nationale de protection
+des végétaux du pays d’origine conformément aux normes internationales pour les
+mesures phytosanitaires pertinentes, et qui
+est mentionnée sur les certificats phytosanitaires visés aux art. 9 et 10 de la présente
+ordonnance, sous la rubrique «Déclaration
+supplémentaire».
+
+82
+
+916.20
+
+Protection des végétaux. O
+
+Marchandises
+
+Exigences particulières
+
+25.7.2 Fruits de Solanum lycopersicum L. et
+Solanum melongena L.
+
+Constatation officielle que les fruits:
+a. proviennent d’un pays reconnu exempt de
+Keiferia lycopersicella (Walsingham)
+conformément aux normes internationales
+pour les mesures phytosanitaires pertinentes,
+ou
+b. proviennent d’une zone déclarée exempte
+de Keiferia lycopersicella (Walsingham)
+par l’organisation nationale de protection
+des végétaux du pays d’origine conformément aux normes internationales pour les
+mesures phytosanitaires pertinentes, et qui
+est mentionnée sur les certificats phytosanitaires visés aux art. 9 et 10 de la présente
+ordonnance, sous la rubrique «Déclaration
+supplémentaire»,
+ou
+c. proviennent d’un lieu de production déclaré
+exempt de Keiferia lycopersicella
+(Walsingham)par l’organisation nationale
+de protection des végétaux du pays
+d’origine, sur la base d’inspections officielles et d’enquêtes réalisées au cours des
+trois derniers mois précédant l’exportation,
+qui est mentionné sur les certificats phytosanitaires visés aux art. 9 et 10 de la présente ordonnance, sous la rubrique «Déclaration supplémentaire».
 26. Végétaux d’Humulus lupulus L.
 Constatation officielle qu’aucun symptôme de
 destinés à la plantation, à l’exception
@@ -5823,13 +6350,13 @@ c. que les végétaux ont subi un traitement
 approprié contre les organismes
 susmentionnés.
 
-74
+83
 
 916.20
 
-Protection des végétaux. O
-
 Marchandises
+
+Production agricole
 
 Exigences particulières
 
@@ -5857,12 +6384,12 @@ ou
 c. que les végétaux ont subi un traitement
 approprié contre les organismes
 susmentionnés.
-28. Végétaux de Dendranthema (DC.)
 Sans préjudice des exigences applicables aux
-Des Moul. destinés à la plantation, à
+28. Végétaux de Dendranthema (DC.)
 végétaux visés à l’annexe 4, partie A, chap. I,
-l’exception des semences
+Des Moul. destinés à la plantation, à
 ch. 27.1 et 27.2, constatation officielle:
+l’exception des semences
 a. que les végétaux sont de la troisième
 génération au plus et issus de matériel qui
 s’est révélé exempt de viroïde nanifiant du
@@ -5894,23 +6421,23 @@ végétaux dont elles proviennent ou, dans le
 cas de boutures racinées, qu’aucun de ces
 symptômes n’a été observé sur ces
 
-75
+84
 
 916.20
 
-Marchandises
+Protection des végétaux. O
 
-Production agricole
+Marchandises
 
 Exigences particulières
 
 dernières ou dans le milieu d’enracinement.
-Sans préjudice des dispositions applicables aux
 28.1 Végétaux de Dendranthema (DC.)
+Sans préjudice des dispositions applicables aux
 Des Moul. et de Solanum lycopersicum végétaux visés aux annexes 3, partie A, ch. 13,
 L. destinés à la plantation, à l’exception et 4, partie A, chap. I, ch. 25.5, 25.6, 25.7, 27.1,
-27.2 et 28, constatation officielle:
 des semences
+27.2 et 28, constatation officielle:
 a. que les végétaux ont été cultivés en
 permanence dans un pays exempt de
 Chrysanthemum stem necrosis virus;
@@ -5946,8 +6473,8 @@ observé sur les végétaux.
 30. Bulbes de Tulipa L. et de Narcissus L., Constatation officielle qu’aucun symptôme de
 à l’exception de ceux dont l’emballage Ditylenchus dipsaci (Kühn) Filipjev n’a été
 ou tout autre élément doit prouver qu’ils observé sur les végétaux depuis le début de la
-dernière période complète de végétation.
 sont destinés à la vente directe à des
+dernière période complète de végétation.
 consommateurs finals non impliqués
 dans la profession de la fleur coupée
 31. Végétaux de Pelargonium L’Herit. ex Sans préjudice des exigences applicables aux
@@ -5958,17 +6485,17 @@ l’exception des semences, originaires
 de pays où l’existence du Tomato
 ringspot virus est connue:
 
-76
+85
 
 916.20
 
-Protection des végétaux. O
-
 Marchandises
 
-Exigences particulières
-
 a.
+
+Production agricole
+
+Exigences particulières
 
 dans lesquels l’existence de
 constatation officielle que les végétaux:
@@ -5996,19 +6523,19 @@ proviennent de pieds-mères qui se sont révélés exempts du Tomato ringspot vi
 lors de tests virologiques officiellement
 agréés.
 32.1 Végétaux d’espèces herbacées destinés Sans préjudice des exigences applicables aux
-végétaux visés à l’annexe 4, partie A, chap. I,
 à la plantation, autres que:
-ch. 27.1, 27.2, 28 et 29, le cas échéant,
+végétaux visés à l’annexe 4, partie A, chap. I,
 – bulbes
-constatation officielle que les végétaux ont été
+ch. 27.1, 27.2, 28 et 29, le cas échéant,
 – cormes
+constatation officielle que les végétaux ont été
 – végétaux de la famille Gramineae obtenus en pépinières et:
-a. qu’ils sont originaires d’une zone reconnue
 – rhizomes
-par le service national de protection des
+a. qu’ils sont originaires d’une zone reconnue
 – semences
-végétaux du pays d’exportation comme
+par le service national de protection des
 – tubercules,
+végétaux du pays d’exportation comme
 exempte de Liriomyza sativae (Blanchard)
 originaires de pays dans lesquels
 et d’Amauromyza maculosa (Malloch)
@@ -6043,13 +6570,13 @@ l’exportation à un traitement approprié
 contre Liriomyza sativae (Blanchard) et
 Amauromyza maculosa (Malloch), qu’ils
 
-77
+86
 
 916.20
 
-Marchandises
+Protection des végétaux. O
 
-Production agricole
+Marchandises
 
 Exigences particulières
 
@@ -6070,8 +6597,8 @@ d’une infestation par Liriomyza sativae
 (Malloch); sont transportés en conditions
 stériles dans des conteneurs transparents.
 32.2 Fleurs coupées de Dendranthema (DC) Constatation officielle que les fleurs coupées et
-les légumes-feuilles:
 Des. Moul., de Dianthus L., de
+les légumes-feuilles:
 – sont originaires d’un pays exempt de
 Gypsophila L. et de Solidago L. et
 Liriomyza sativae (Blanchard) et
@@ -6120,13 +6647,13 @@ exempt de Liriomyza huidobrensis
 (Blanchard) et de Liriomyza trifolii
 (Burgess); sont cultivés in vitro en milieu
 
-78
+87
 
 916.20
 
-Protection des végétaux. O
-
 Marchandises
+
+Production agricole
 
 Exigences particulières
 
@@ -6196,21 +6723,21 @@ européens) n’a été observé sur le lieu de
 production depuis le début de la dernière
 période complète de végétation.
 
-79
+88
 
 916.20
 
+Protection des végétaux. O
+
 Marchandises
+
+Exigences particulières
 
 35.2 Végétaux de Beta vulgaris L. destinés
 à la plantation, à l’exception des
 semences, originaires de pays dans
 lesquels l’existence du Beet leaf curl
 virus est connue
-
-Production agricole
-
-Exigences particulières
 
 Sans préjudice des exigences applicables aux
 végétaux visés à l’annexe 4, partie A, chap. I,
@@ -6275,19 +6802,19 @@ d’une infestation par Thrips palmi Karny;
 sont transportés en conditions stériles dans
 des conteneurs transparents.
 
-80
+89
 
 916.20
 
-Protection des végétaux. O
-
 Marchandises
-
-Exigences particulières
 
 36.2 Fleurs coupées d’Orchidaceae, fruits
 de Momordica L. et de Solanum
 melongena L.
+
+Production agricole
+
+Exigences particulières
 
 Constatation officielle que les fleurs coupées et
 les fruits:
@@ -6356,13 +6883,13 @@ traitement adéquat permettant d’éliminer le
 Myndus crudus Van Duzee a été appliqué,
 ou
 
-81
+90
 
 916.20
 
-Marchandises
+Protection des végétaux. O
 
-Production agricole
+Marchandises
 
 Exigences particulières
 
@@ -6419,11 +6946,9 @@ végétaux ont été inspectés juste avant l’expord’Amérique
 tation et déclarés exempts d’Aculops fuchsiae
 Keifer.
 
-82
+91
 
 916.20
-
-Protection des végétaux. O
 
 Marchandises
 
@@ -6433,13 +6958,17 @@ Marchandises
 
 41.
 
-Exigences particulières
+92
 
 Arbres et arbustes destinés à la
 plantation, à l’exception des semences
 et des végétaux en culture tissulaire,
 originaires de pays autres que ceux
 d’Europe et de la Méditerrannée
+
+Production agricole
+
+Exigences particulières
 
 Sans préjudice des dispositions applicables aux
 végétaux visés aux annexes 3, parties A, ch. 1,
@@ -6464,26 +6993,26 @@ d’acariens et de champignons nuisibles
 soit ont subi un traitement approprié
 permettant d’éliminer ces organismes.
 Arbres et arbustes à feuilles caduques Sans préjudice des dispositions applicables aux
-végétaux visés auxannexes 3, parties A, ch. 2,
 destinés à la plantation, à l’exception
-3, 9, 15, 16, 17 et 18, et B, ch. 1, et 4, partie A,
+végétaux visés auxannexes 3, parties A, ch. 2,
 des semences et végétaux en culture
+3, 9, 15, 16, 17 et 18, et B, ch. 1, et 4, partie A,
 tissulaire, originaires de pays autres que chap. I, ch. 11.1, 11.2, 11.3, 12, 13.1, 13.2, 14,
-15, 17, 18, 19.1, 19.2, 20, 22.1, 22.2, 23.1,
 ceux d’Europe et de la Méditerranée
+15, 17, 18, 19.1, 19.2, 20, 22.1, 22.2, 23.1,
 23.2, 24, 33, 36.1, 38.1, 38.2, 39 et 45.1, le cas
 échéant, constatation officielle que les végétaux
 sont en repos végétatif et sans feuilles.
 Végétaux annuels et bisannuels autres Sans préjudice des dispositions applicables le
 que ceux de la famille des Gramineae, cas échéant aux végétaux visés aux annexes 3,
-destinés à la plantation, à l’exception
 partie A, ch. 11 et 13, ou 4, partie A, chap. I,
-des semences, originaires de pays
+destinés à la plantation, à l’exception
 ch. 25.5, 25.6, 32.1, 32.2, 32.3, 33, 34, 35.1 et
-autres que ceux d’Europe et de la
+des semences, originaires de pays
 35.2, constatation officielle que les végétaux:
-Méditerrannée
+autres que ceux d’Europe et de la
 – ont grandi dans des pépinières;
+Méditerrannée
 – sont débarrassés de tous débris végétaux et
 ne portent ni fleurs ni fruits;
 – ont été inspectés avant l’exportation, ont
@@ -6497,19 +7026,15 @@ champignons nuisibles ou
 – ont été soumis un traitement approprié
 permettant d’éliminer ces organismes.
 
-83
-
 916.20
+
+Protection des végétaux. O
 
 Marchandises
 
 42.
 
 43.
-
-84
-
-Production agricole
 
 Exigences particulières
 
@@ -6520,24 +7045,24 @@ sous-familles Bambusoideae,
 partie A, chap. I, ch. 33 et 34, constatation
 Panicoideae et des genres Buchloe,
 officielle que les végétaux:
-Bouteloua Lag., Calamagrostis,
 – ont grandi dans des pépinières;
-Cortaderia Stapf., Glyceria R. Br.,
+Bouteloua Lag., Calamagrostis,
 – sont débarrassés de tous débris végétaux et
-Hakonechloa Mak. ex Honda, Hystrix,
+Cortaderia Stapf., Glyceria R. Br.,
 ne portent ni fleurs ni fruits;
-Molinia, Phalaris L., Shibataea,
+Hakonechloa Mak. ex Honda, Hystrix,
 – ont été inspectés aux moments opportuns
-Spartina Schreb., Stipa L., et Uniola L.,
+Molinia, Phalaris L., Shibataea,
 avant l’exportation, et
-destinés à la plantation, à l’exception
+Spartina Schreb., Stipa L., et Uniola L.,
 – ont été déclarés exempts de symptômes
-des semences, originaires de pays autres
+destinés à la plantation, à l’exception
 de bactéries, de virus et d’organismes
-que ceux d’Europe et de la
+des semences, originaires de pays autres
 analogues nuisibles et:
-Méditerrannée
+que ceux d’Europe et de la
 – se sont révélés exempts de signes ou de
+Méditerrannée
 symptômes de nématodes, d’insectes,
 d’acariens et de champignons nuisibles
 particulièrement dangereux ou ont été
@@ -6546,11 +7071,11 @@ permettant d’éliminer ces organismes.
 Végétaux dont la croissance est inhibée Sans préjudice des exigences applicables le cas
 naturellement ou artificiellement,
 échéant aux végétaux visés aux annexes 3,
-destinés à la plantation, à l’exception
 parties A, ch. 1, 2, 3, 9, 9.1, 13, 15 et 18, et B,
+destinés à la plantation, à l’exception
 des semences, originaires de pays non ch. 1, et 4, partie A, chap. I, ch. 8.1, 9, 10, 11.1,
-européens
 11.2, 12, 13.1, 13.2, 14, 15, 17, 18, 19.1, 19.2,
+européens
 20, 22.1, 22.2, 23.1, 23.2, 24, 25.5, 25.6, 26,
 27.1, 27.2, 28, 32.1, 32.2, 33, 34, 36.1, 36.2,
 38.1, 38.2, 39, 40 et 42, le cas échéant, constatation officielle:
@@ -6583,11 +7108,13 @@ intervalles appropriés pour la
 détection de la présence des
 organismes nuisibles particulièrement dangereux mentionnés
 
+93
+
 916.20
 
-Protection des végétaux. O
-
 Marchandises
+
+Production agricole
 
 Exigences particulières
 
@@ -6649,13 +7176,13 @@ traitements étant mentionnées sur
 le certificat phytosanitaire prévu
 à l’art. 8 de la présente
 
-85
+94
 
 916.20
 
-Marchandises
+Protection des végétaux. O
 
-Production agricole
+Marchandises
 
 Exigences particulières
 
@@ -6671,28 +7198,28 @@ pépinière enregistrée, ce numéro étant
 certificat phytosanitaire prévu à l’art. 8
 de la présente ordonnance, permettant
 ainsi l’identification des lots.
-Sans préjudice des exigences applicables le cas
 44. Végétaux herbacés pérennes destinés
-échéant aux végétaux visés à l’annexe 4,
+Sans préjudice des exigences applicables le cas
 à la plantation, à l’exception des
-semences, des familles
+échéant aux végétaux visés à l’annexe 4,
 partie A, chap. I, ch. 32.1, 32.2, 32.3, 33 et 34,
-Caryophyllaceae (à l’exception de
+semences, des familles
 constatation officielle que les végétaux:
-Dianthus L.), Compositae (à
+Caryophyllaceae (à l’exception de
 – ont grandi dans des pépinières,
-l’exception de Dendranthema [DC.]
+Dianthus L.), Compositae (à
 – sont débarrassés de tous débris végétaux et
-Des Moul.), Cruciferae, Leguminosae
+l’exception de Dendranthema [DC.]
 ne portent ni fleurs ni fruits,
-et Rosaceae (à l’exception de
+Des Moul.), Cruciferae, Leguminosae
 – ont été inspectés aux moments opportuns
-Fragaria L.), originaires de pays
+et Rosaceae (à l’exception de
 avant l’exportation
-autres que ceux d’Europe et de la
+Fragaria L.), originaires de pays
 et
-Méditerranée
+autres que ceux d’Europe et de la
 – ont été déclarés exempts de symptômes
+Méditerranée
 de bactéries, de virus et d’organismes
 analogues nuisibles particulièrement
 dangereux,
@@ -6729,11 +7256,9 @@ pour les mesures phytosanitaires
 pertinentes, indiqué sous la rubrique
 «Déclaration supplémentaire» des
 
-86
+95
 
 916.20
-
-Protection des végétaux. O
 
 Marchandises
 
@@ -6743,6 +7268,10 @@ d’Hypericum L., de Lisianthus L., de
 Rosa L., de Solidago L. et de Trachelium L. et légumes-feuilles
 d’Ocimum L., originaires de pays non
 européens
+
+96
+
+Production agricole
 
 Exigences particulières
 
@@ -6795,11 +7324,9 @@ Bemisia tabaci Genn. (populations non européennes), ou
 l’exportation et se sont révélés exempts de
 Bemisia tabaci Genn. (populations non européennes).
 
-87
-
 916.20
 
-Production agricole
+Protection des végétaux. O
 
 Marchandises
 
@@ -6846,8 +7373,6 @@ partie A, ch. 13, et 4, partie A, chap. I, ch. 25.5,
 
 46.
 
-88
-
 Végétaux destinés à la plantation, à
 l’exception des semences, bulbes,
 tubercules, cormes et rhizomes,
@@ -6865,16 +7390,18 @@ tabaci Genn.
 a. aux endroits où l’existence de
 constatation officielle qu’aucun symptôme de
 Bemisia tabaci Genn. (populations la présence des organismes nuisibles
-non européennes) ou d’autres
 particulièrement dangereux déterminés n’a été
+non européennes) ou d’autres
 vecteurs des organismes nuisibles observé sur les végétaux depuis le début de leur
-particulièrement dangereux
 dernière période complète de végétation;
+particulièrement dangereux
 déterminés n’est pas connue
+
+97
 
 916.20
 
-Protection des végétaux. O
+Production agricole
 
 Marchandises
 
@@ -6884,7 +7411,7 @@ b.
 
 48.
 
-Exigences particulières
+98
 
 aux endroits où l’existence de
 Bemisia tabaci Genn. (populations
@@ -6892,6 +7419,8 @@ non européennes) ou d’autres
 vecteurs des organismes nuisibles
 particulièrement dangereux
 déterminés est connue
+
+Exigences particulières
 
 constatation officielle qu’aucun symptôme des
 organismes nuisibles particulièrement
@@ -6938,17 +7467,15 @@ officiel pour déceler au moins les organismes précités, effectué sur un éch
 représentatif et utilisant des méthodes appropriées, et qu’elles en ont été déclarées
 exemptes.
 
-89
-
 916.20
+
+Protection des végétaux. O
 
 Marchandises
 
-49.1 Semences de Medicago sativa L.
-
-Production agricole
-
 Exigences particulières
+
+49.1 Semences de Medicago sativa L.
 
 Constatation officielle:
 a. qu’aucun symptôme de Ditylenchus dipsaci
@@ -6966,10 +7493,10 @@ physique approprié contre Ditylenchus dipsaci (Kühn) Filipjev et se sont rév�
 exemptes de cet organisme nuisible après
 un test en laboratoire sur un échantillon représentatif.
 49.2 Semences de Medicago sativa L., ori- Sans préjudice des exigences applicables aux
-ginaires de pays dans lesquels l’exisvégétaux visés à l’annexe 4, partie A, chap. I,
-tence de Clavibacter michiganensis ssp. ch. 49.1, constatation officielle:
-insidiosus Davis et al. est connue
-a. que l’apparition de Clavibacter michiganensis ssp. insidiosus Davis et al. n’a été
+végétaux visés à l’annexe 4, partie A, chap. I,
+ginaires de pays dans lesquels l’existence de Clavibacter michiganensis ssp. ch. 49.1, constatation officielle:
+a. que l’apparition de Clavibacter michiinsidiosus Davis et al. est connue
+ganensis ssp. insidiosus Davis et al. n’a été
 connue ni dans l’exploitation ni dans ses
 environs immédiats depuis le début des dix
 dernières années;
@@ -6992,11 +7519,9 @@ ou aucune culture de Medicago sativa L.
 n’a été effectuée pendant les trois années
 précédant l’ensemencement.
 
-90
+99
 
 916.20
-
-Protection des végétaux. O
 
 Marchandises
 
@@ -7008,9 +7533,13 @@ Marchandises
 
 54.
 
-Exigences particulières
+100
 
 Semences de Phaseolus L.
+
+Production agricole
+
+Exigences particulières
 
 Constatation officielle:
 a. que les semences proviennent de régions
@@ -7029,26 +7558,26 @@ b. qu’un échantillon représentatif des
 semences a été testé et qu’il s’est révélé
 exempt d’Erwinia stewartii (Smith) Dye.
 Semences des genres Triticum, Secale et Constatation officielle que les semences sont
-X Triticosecale originaires
 originaires d’une région où la présence de
+X Triticosecale originaires
 d’Afghanistan, d’Afrique du Sud, des Tilletia indica Mitra n’est pas connue.
 Etats-Unis d’Amérique, d’Inde, d’Irak,
 d’Iran, du Mexique, du Népal ou du
 Pakistan, où la présence de Tilletia
 indica Mitra est connue
 Céréales des genres Triticum, Secale et Constatation officielle:
-a. que les céréales sont originaires d’une
 X Triticosecale originaires
-région où la présence de Tilletia indica
+a. que les céréales sont originaires d’une
 d’Afghanistan, d’Afrique du Sud, des
-Mitra n’est pas connue, ou
+région où la présence de Tilletia indica
 Etats-Unis d’Amérique, d’Inde, d’Irak,
-b. qu’aucun symptôme de Tilletia indica Mitra
+Mitra n’est pas connue, ou
 d’Iran, du Mexique, du Népal ou du
-n’a été observé sur les plantes au lieu de
+b. qu’aucun symptôme de Tilletia indica Mitra
 Pakistan, , où la présence de Tilletia
-production durant leur dernier cycle
+n’a été observé sur les plantes au lieu de
 indica Mitra est connue
+production durant leur dernier cycle
 complet de végétation et que des
 échantillons représentatifs de céréales ont
 été prélevés tant au moment de la récolte
@@ -7056,15 +7585,13 @@ qu’avant l’expédition, qu’ils ont été
 contrôlés et qu’ils se sont révélés exempts
 de Tilletia indica Mitra .
 
-91
-
 916.20
 
-Production agricole
+Protection des végétaux. O
 
 Chapitre II
-Marchandises d’origine suisse ou provenant de pays membres de
-l’Union européenne
+Marchandises d’origine suisse ou provenant de pays membres
+de l’Union européenne
 Marchandises
 
 Exigences particulières
@@ -7098,20 +7625,20 @@ Végétaux de Castanea Mill. et de
 Quercus L. destinés à la plantation, à
 l’exception des semences
 
-a. Constatation officielle que le bois est
-originaire de régions connues comme
-exemptes de Ceratocystis fimbriata f.sp.
-platani Walter, ou
-b. Apposition sur le bois ou son emballage
-conformément à l’usage commercial de la
-marque «Kiln-dried», «KD» ou d’une autre
-marque internationalement reconnue,
-prouvant qu’il a été séché au four et que sa
-teneur en eau, exprimée en pourcentage de
-la matière sèche, a été ramenée à moins de
-20 % lors de ce traitement, effectué selon
-des normes de temps et de température
-appropriées.
+Constatation officielle:
+a. que le bois est originaire de zones connues
+comme exemptes de Ceratocystis platani
+(J. M. Walter) Engelbr. & T. C. Harr,
+ou
+b. que, comme attesté par la mention «kilndried», l’abréviation «KD» ou toute autre
+mention reconnue au niveau international,
+apposées sur le bois ou sur son emballage
+conformément aux pratiques commerciales
+en vigueur, le bois a été séché au séchoir de
+façon que sa teneur en humidité, exprimée
+en pourcentage de la matière sèche, a été
+ramenée à moins de 20 % lors de ce traitement au moyen d’un programme durée/
+température approprié (Kiln-drying),
 Constatation officielle qu’aucun symptôme de
 Scirrhia acicola (Dearn.) Siggers ou de
 Scirrhia pini Funk & Parker n’a été observé sur
@@ -7142,47 +7669,58 @@ dans ses environs immédiats depuis le
 début de la dernière période complète de
 végétation.
 
-92
+101
 
 916.20
-
-Protection des végétaux. O
 
 Marchandises
 
 8.
 
+8.1
+
 9.
 
 10.
 
-Exigences particulières
+102
 
-Végétaux de Platanus L. destinés à la
+Végétaux de Platanus L., destinés à la
 plantation, à l’exception des semences
 
+Production agricole
+
+Exigences particulières
+
 Constatation officielle:
-a. que les végétaux proviennent d’une région
-exempte de Ceratocystis fimbriata f.sp. platani Walter ou
-b. qu’aucun symptôme de la présence de
-Ceratocystis fimbriata f.sp. platani Walter
-n’a été observé sur le lieu de production ou
-dans ses environs immédiats depuis le
-début de la dernière période complète de
-végétation.
-Constatation officielle:
+a. que les végétaux sont originaires d’une
+zone exempte de Ceratocystis platani
+(J. M. Walter) Engelbr. & T. C. Harr,
+ou
+b. qu’aucun symptôme de Ceratocystis platani
+(J. M. Walter) Engelbr. & T. C. Harr. n’a
+été observé sur le lieu de production ou
+dans ses environs immédiats depuis le début de la dernière période complète de végétation.
+Végétaux de Ulmus L., destinés à la
+Constatation officielle qu’aucun symptôme de
+plantation, autres que les semences
+Candidatus Phytoplasma ulmi n’a été observé
+sur le lieu de production ou dans ses environs
+immédiats depuis le début de la dernière
+période complète de végétation.
 Végétaux d’Amelanchier Med., de
+Constatation officielle:
 Chaenomeles Lindl., de Crataegus L., a. que les végétaux proviennent de zones
-reconnues exemptes d’Erwinia amylovora
 de Cydonia Mill., d’Eriobotrya Lindl.,
-(Burr.) Winsl. et al. conformément aux
+reconnues exemptes d’Erwinia amylovora
 de Malus Mill., de Mespilus L., de
-dispositions visées à l’annexe 4, partie B,
+(Burr.) Winsl. et al. conformément aux
 Pyracantha Roem., de Pyrus L. et de
-ch. 21, ou
+dispositions visées à l’annexe 4, partie B,
 Sorbus L., destinés à la plantation, à
-b. que les végétaux du champ de production et
+ch. 21, ou
 l’exception des semences
+b. que les végétaux du champ de production et
 des environs immédiats qui ont montré des
 symptômes d’Erwinia amylovora (Burr.)
 Winsl. et al. ont été enlevés.
@@ -7220,23 +7758,21 @@ c. que les végétaux:
 exigeant qu’ils proviennent en ligne
 directe de matériels maintenus dans des
 conditions appropriées et soumis à des
+
+916.20
+
+Protection des végétaux. O
+
+Marchandises
+
+Exigences particulières
+
 contrôles individuels officiels
 concernant au moins le virus de la
 tristeza des agrumes (souches
 européennes), et utilisant des tests
 appropriés ou des méthodes conformes
 aux normes internationales, qu’ils se
-
-93
-
-916.20
-
-Marchandises
-
-Production agricole
-
-Exigences particulières
-
 sont révélés, à cette occasion, exempts
 du virus de la tristeza des agrumes
 (souches européennes) et qu’ils ont été
@@ -7253,25 +7789,53 @@ Phoma tracheiphila (Petri) Kanchaveli
 des agrumes (souches européennes) n’a
 été observé depuis le début de la
 dernière période complète de végétation.
-10.1 Végétaux de Citrus L., Fortunella
-Constatation officielle que les végétaux
-proviennent d’une zone exempte de Trioza
-Swingle, Poncirus Raf., et leurs
-erytreae Del Guercio établie par l’organisation
-hybrides, et de Casimiroa La Llave,
-nationale de protection des végétaux
-Clausena Burm. f., Vepris Comm. et
-conformément aux normes internationales pour
-Zanthoxylum L., à l’exception des
-les mesures phytosanitaires concernées.
-fruits et des semences
-11. Végétaux d’Araceae, de Marantaceae, Constatation officielle:
-a. qu’aucune contamination par Radopholus
+10.1 Végétaux de Citrus L., Choisya Kunth, Constatation officielle que les végétaux:
+Fortunella Swingle, Poncirus Raf., et a. proviennent d’une zone exempte de Trioza
+leurs hybrides et de Casimiroa La Llave,
+erytreae Del Guercio établie par l’organiClausena Burm f., Murraya J. Koenig
+sation nationale de protection des végétaux
+ex L., Vepris Comm., Zanthoxylum L.,
+conformément aux normes internationales
+autres que les fruits et les semences
+pour les mesures phytosanitaires pertinentes,
+ou
+b. ont été cultivés dans un lieu de production
+qui est enregistré et supervisé dans le cadre
+du passeport phytosanitaire,
+et
+où les végétaux sont situés dans un site
+faisant l’objet d’une protection physique
+complète contre l’introduction de Trioza
+erytreae Del Guercio,
+et
+où, pendant la dernière période complète de
+végétation avant le déplacement, deux inspections officielles ont été réalisées à des
+moments opportuns et aucun signe de Trioza erytreae Del Guercio n’a été observé,
+tant sur le site que dans la zone environnante sur une largeur d’au moins 200 m.
+
+103
+
+916.20
+
+Marchandises
+
+11.
+
+12.
+
+104
+
+Production agricole
+
+Exigences particulières
+
+Végétaux d’Araceae, de Marantaceae, Constatation officielle:
 de Musaceae, de Persea spp. et de
-similis (Cobb) Thorne n’a été observée sur
+a. qu’aucune contamination par Radopholus
 Strelitziaceae, racinés ou avec milieu
-le lieu de production depuis le début de la
+similis (Cobb) Thorne n’a été observée sur
 de culture adhérent ou associé
+le lieu de production depuis le début de la
 dernière période complète de végétation, ou
 b. que depuis le début de la dernière période
 complète de végétation, des échantillons de
@@ -7280,36 +7844,17 @@ ont été soumis à des tests nématologiques
 officiels pour déceler au moins Radopholus
 similis (Cobb) Thorne et qu’ils se sont
 révélés exempts de cet organisme.
-
-94
-
-916.20
-
-Protection des végétaux. O
-
-Marchandises
-
-12.
-
-13.
-
-Exigences particulières
-
 Végétaux de Fragaria L., de Prunus L. Constatation officielle:
 et de Rubus L. destinés à la plantation, a. que les végétaux proviennent de régions
-à l’exception des semences.
-exemptes des organismes nuisibles particulièrement dangereux déterminés, ou
+exemptes des organismes nuisibles partià l’exception des semences.
+culièrement dangereux déterminés, ou
 Les organismes nuisibles particulièreb. qu’aucun symptôme de maladies causées
 ment dangereux déterminés sont:
-par les organismes nuisibles
-– pour Fragaria L.:
-particulièrement dangereux déterminés n’a
-– Phytophthora fragariae
-été observé sur les végétaux du lieu de
-Hickman var. fragariae
-production depuis le début de la dernière
-– Virus de la mosaïque de
-période complète de végétation.
+par les organismes nuisibles particulière– pour Fragaria L.:
+ment dangereux déterminés n’a été observé
+– Phytophthora fragariae Hicksur les végétaux du lieu de production deman var. fragariae
+puis le début de la dernière période com– Virus de la mosaïque de
+plète de végétation.
 l’arabette
 – Raspberry ringspot virus
 – Strawberry crinkle virus
@@ -7324,8 +7869,8 @@ Kennedy & King,
 – pour Prunus L.:
 – Mycoplasme de l’enroulement
 chlorotique de l’abricotier,
-– Xanthomonas campestris pv.
-pruni (Smith) Dye,
+– Xanthomonas arboricola pv.
+pruni (Smith) Vauterin et al.;
 – pour Prunus persica (L.)
 Batsch:
 – Pseudomonas syringae pv.
@@ -7339,6 +7884,21 @@ l’arabette
 – Virus des anneaux noirs de la
 tomate (Tomato black ring
 virus)
+
+916.20
+
+Protection des végétaux. O
+
+Marchandises
+
+13.
+
+14.
+
+15.
+
+Exigences particulières
+
 Végétaux de Cydonia Mill. et de Pyrus Sans préjudice des exigences applicables aux
 L. destinés à la plantation, à l’exception végétaux visés à l’annexe 4, partie A, chap. II,
 des semences
@@ -7350,29 +7910,8 @@ environs immédiats qui ont montré des
 symptômes laissant présumer une contamination par le mycoplasme du dépérissement
 du poirier ont été enlevés au cours des trois
 dernières périodes complètes de végétation.
-
-95
-
-916.20
-
-Production agricole
-
-Marchandises
-
-Exigences particulières
-
-14.
-
-Végétaux de Fragaria L. destinés à la
-plantation, à l’exception des semences
-
-15.
-
-Végétaux de Malus Mill. destinés à la
-plantation, à l’exception des semences
-
-Sans préjudice des exigences applicables aux
-végétaux visés à l’annexe 4, partie A, chap. II,
+Végétaux de Fragaria L. destinés à la Sans préjudice des exigences applicables aux
+plantation, à l’exception des semences végétaux visés à l’annexe 4, partie A, chap. II,
 ch. 12, constatation officielle:
 a. que les végétaux proviennent de régions
 exemptes d’Aphelenchoides besseyi
@@ -7387,8 +7926,8 @@ ou qu’ils ont subi des tests nématologiques
 officiels utilisant des méthodes appropriées,
 à l’issue desquels ils se sont révélés
 exempts d’Aphelenchoides besseyi Christie.
-Sans préjudice des exigences applicables aux
-végétaux visés à l’annexe 4, partie A, chap. II,
+Végétaux de Malus Mill. destinés à la Sans préjudice des exigences applicables aux
+plantation, à l’exception des semences végétaux visés à l’annexe 4, partie A, chap. II,
 ch. 9, constatation officielle:
 a. que les végétaux proviennent de régions
 exemptes d’e mycoplasme de la
@@ -7413,6 +7952,21 @@ matériels maintenus dans des
 conditions appropriées et soumis,
 lors des six dernières périodes
 complètes de végétation, à au moins
+
+105
+
+916.20
+
+Marchandises
+
+16.
+
+106
+
+Production agricole
+
+Exigences particulières
+
 un test officiel utilisant des
 indicateurs appropriés ou des
 méthodes équivalentes pour déceler
@@ -7425,8 +7979,82 @@ par l’e mycoplasme de la prolifération
 du pommier n’a été observé sur les
 végétaux du lieu de production ou sur les
 végétaux sensibles des environs
-
-96
+immédiats depuis le début des trois
+dernières périodes complètes de
+végétation.
+Sans préjudice des exigences applicables aux
+Végétaux des espèces suivantes de
+végétaux visés à l’annexe 4, partie A, chap. II,
+Prunus L., destinés à être plantés,
+ch. 12, constatation officielle:
+à l’exception des semences:
+a. que les végétaux proviennent de régions
+– Prunus amygdalus Batsch
+exemptes du virus de la Sharka, ou
+– Prunus armeniaca L.
+b. aa. que les végétaux, à l’exception des
+– Prunus blireiana André
+plants issus de semis:
+– Prunus brigantina Vill.
+– ont été certifiés officiellement dans
+– Prunus cerasifera Ehrh.
+le cadre d’un système de
+– Prunus cistena Hansen,
+certification exigeant qu’ils
+– Prunus curdica Fenzl. & Fritsch
+proviennent en ligne directe de
+– Prunus domestica ssp. domestica L.
+matériels maintenus dans des
+– Prunus domestica ssp. insititia (L.)
+conditions appropriées et soumis à
+C.K. Schneid.
+des tests officiels utilisant des
+– Prunus domestica ssp. italica
+indicateurs appropriés ou des
+(Borkh.) Hegi.
+méthodes équivalentes pour déceler
+– Prunus glandulosa Thunb.
+au moins le virus de la Sharka, à
+– Prunus holoserica Batal.
+l’issue desquels ils se sont révélés
+– Prunus hortulana Bailey
+exempts de cet organisme ou
+– Prunus japonica Thunb.
+– proviennent en ligne directe de
+– Prunus mandshurica (Maxim.)
+matériels maintenus dans des
+Koehne
+conditions appropriées et soumis,
+– Prunus maritima Marsh.
+lors des trois dernières périodes
+– Prunus mume Sieb. et Zucc.,
+complètes de végétation, à au moins
+– Prunus nigra Ait.
+un test officiel utilisant des
+– Prunus persica (L.) Batsch
+indicateurs appropriés ou des
+– Prunus salicina L.
+méthodes équivalentes pour déceler
+– Prunus sibirica L.
+au moins le virus de la Sharka, à
+– Prunus simonii Carr.
+l’issue duquel ils se sont révélés
+– Prunus spinosa L.
+exempts de cet organisme,
+– Prunus tomentosa Thunb.
+bb. qu’aucun symptôme de maladies
+– Prunus triloba Lindl.
+causées par le virus de la Sharka n’a été
+– autres espèces de Prunus L.
+observé sur les végétaux du lieu de prosensibles au virus de la Sharka
+duction ou sur les végétaux sensibles des
+environs immédiats depuis le début des
+trois dernières périodes complètes de
+végétation,
+cc. que les végétaux du lieu de production
+qui ont montré des symptômes de
+maladies causées par d’autres virus ou
+organismes analogues ont été enlevés.
 
 916.20
 
@@ -7436,108 +8064,22 @@ Marchandises
 
 Exigences particulières
 
-immédiats depuis le début des trois
-dernières périodes complètes de
-végétation.
-16. Végétaux des espèces suivantes de
-Sans préjudice des exigences applicables aux
-Prunus L., destinés à être plantés,
-végétaux visés à l’annexe 4, partie A, chap. II,
-à l’exception des semences:
-ch. 12, constatation officielle:
-– Prunus amygdalus Batsch
-a. que les végétaux proviennent de régions
-– Prunus armeniaca L.
-exemptes du virus de la Sharka, ou
-– Prunus blireiana André
-b. aa. que les végétaux, à l’exception des
-– Prunus brigantina Vill.
-plants issus de semis:
-– Prunus cerasifera Ehrh.
-– ont été certifiés officiellement dans
-– Prunus cistena Hansen,
-le cadre d’un système de
-– Prunus curdica Fenzl. & Fritsch
-certification exigeant qu’ils
-– Prunus domestica ssp. domestica L.
-proviennent en ligne directe de
-– Prunus domestica ssp. insititia (L.)
-matériels maintenus dans des
-C.K. Schneid.
-conditions appropriées et soumis à
-– Prunus domestica ssp. italica
-des tests officiels utilisant des
-(Borkh.) Hegi.
-indicateurs appropriés ou des
-– Prunus glandulosa Thunb.
-méthodes équivalentes pour déceler
-– Prunus holoserica Batal.
-au moins le virus de la Sharka, à
-– Prunus hortulana Bailey
-l’issue desquels ils se sont révélés
-– Prunus japonica Thunb.
-exempts de cet organisme ou
-– Prunus mandshurica (Maxim.)
-– proviennent en ligne directe de
-Koehne
-matériels maintenus dans des
-– Prunus maritima Marsh.
-conditions appropriées et soumis,
-– Prunus mume Sieb. et Zucc.,
-lors des trois dernières périodes
-– Prunus nigra Ait.
-complètes de végétation, à au moins
-– Prunus persica (L.) Batsch
-un test officiel utilisant des
-– Prunus salicina L.
-indicateurs appropriés ou des
-– Prunus sibirica L.
-méthodes équivalentes pour déceler
-– Prunus simonii Carr.
-au moins le virus de la Sharka, à
-– Prunus spinosa L.
-l’issue duquel ils se sont révélés
-– Prunus tomentosa Thunb.
-exempts de cet organisme,
-– Prunus triloba Lindl.
-bb. qu’aucun symptôme de maladies
-– autres espèces de Prunus L.
-causées par le virus de la Sharka n’a été
-sensibles au virus de la Sharka
-observé sur les végétaux du lieu de production ou sur les végétaux sensibles des
-environs immédiats depuis le début des
-trois dernières périodes complètes de
-végétation,
-cc. que les végétaux du lieu de production
-qui ont montré des symptômes de
-maladies causées par d’autres virus ou
-organismes analogues ont été enlevés.
-17. Végétaux de Vitis L., à l’exception des Constatation officielle qu’aucun symptôme de
+17.
+
+Végétaux de Vitis L., à l’exception des Constatation officielle qu’aucun symptôme de
 fruits et des semences
 flavescence dorée et de Xylophilus ampelinus
 (Panagopoulos) Willems et al. n’a été observé
 sur les pieds-mères du lieu de production
 depuis le début des deux dernières périodes
 complètes de végétation.
-18.1. Tubercules de Solanum tuberosum L.
-Constatation officielle:
+18.1. Tubercules de Solanum tuberosum L. Constatation officielle:
 destinés à la plantation
 a. que les dispositions de l’OFAG relatives à
 la lutte contre le Synchytrium endobioticum
 (Schilbersky) Percival ou, le cas échéant, de
 l’Union européenne relatives à la lutte
 contre cet organisme, ont été respectées,
-
-97
-
-916.20
-
-Marchandises
-
-Production agricole
-
-Exigences particulières
-
 et
 b. que les tubercules proviennent d’une région
 connue comme exempte de Clavibacter
@@ -7582,6 +8124,17 @@ Meloidogyne chitwoodi Golden et al.
 (toutes populations) et de Meloidogyne
 fallax Karssen sur la base d’une enquête
 annuelle de cultures hôtes, par
+
+107
+
+916.20
+
+Marchandises
+
+Production agricole
+
+Exigences particulières
+
 inspection visuelle de plantes hôtes à
 des moments appropriés et par
 inspection visuelle tant à l’extérieur que
@@ -7595,17 +8148,6 @@ de symptômes a été contrôlée au moyen
 d’une méthode appropriée pour les
 induire, ils ont subi une inspection
 visuelle tant à l’extérieur que par
-
-98
-
-916.20
-
-Protection des végétaux. O
-
-Marchandises
-
-Exigences particulières
-
 coupage des tubercules à des moments
 appropriés et, dans tous les cas, au
 moment de la fermeture des emballages
@@ -7620,14 +8162,14 @@ symptôme de Meloidogyne chitwoodi
 Golden et al. (toutes populations) et de
 Meloidogyne fallax Karssen n’a été
 observé.
-18.2 Tubercules de Solanum tuberosum L.
 Sans préjudice des exigences particulières
-destinés à la plantation, à l’exception
+18.2 Tubercules de Solanum tuberosum L.
 applicables aux tubercules visés à l’annexe 4,
-des plants certifiés de variétés
+destinés à la plantation, à l’exception
 partie A, chap. II, ch. 18.1, constatation
-officiellement admises
+des plants certifiés de variétés
 officielle que les tubercules:
+officiellement admises
 – appartiennent à des sélections
 avancées,cette indication devant être notée
 d’une manière adéquate sur le document
@@ -7640,45 +8182,97 @@ quarantaine utilisant des méthodes
 appropriées, à l’issue desquels ils se sont
 révélés exempts d’organismes nuisibles
 particulièrement dangereux.
-18.3 Végétaux d’espèces stolonifères ou à
 a. Les végétaux doivent être demeurés en
-tubercules de Solanum L. ou de leurs
+18.3 Végétaux d’espèces stolonifères ou à
 quarantaine et avoir été déclarés exempts
-hybrides, destinés à la plantation, à
-d’organismes nuisibles particulièrement
+tubercules de Solanum L. ou leurs
+d’organismes nuisibles lors des tests effechybrides, destinés à la plantation, à
+tués pendant cette période.
 l’exception des tubercules de Solanum
-dangereux lors des tests effectués pendant
-tuberosum L. visés à l’annexe 4,
-cette période.
-partie A, chap. II, ch. 18.1 et 18.2, et
-b. Les tests de quarantaine visés à la let. a
-des matériels de préservation de culture
-doivent:
-stockés dans des banques de gènes ou
-aa. être supervisés par l’OFAG et réalisés
-dans des collections génétiques
-par le personnel scientifique spécialisé
-de celui-ci ou de tout autre organisme
-officiellement agréé,
-bb. être réalisés sur un site possédant les infrastructures adéquates pour contenir les
-organismes nuisibles particulièrement
-dangereux et conserver les matériels, y
-compris les plantes indicatrices, de manière à éliminer tout risque de propagation de ces mêmes organismes,
-cc. consister, pour chaque matériel:
-– en un examen visuel à intervalles
-réguliers pendant la durée complète
-d’au moins une période de
-végétation, en fonction de la nature
-du matériel et de son stade de
-50
+b. Les tests de quarantaine visés sous let. a
+tuberosum L. visés à l’annexe 4, pardoivent:
+tie A, chap. II, ch. 18.1 ou 18.2, et des
+aa. être supervisés par l’OFAG ou, le cas
+matériels de préservation de culture
+échéant, l’organisme officiel de protecstockés dans des banques de gènes ou
+tion des végétaux de l’État membre de
+dans des collections de ressources
+l’UE concerné et réalisés par le persongénétiques et des semences de Solanum
+nel scientifique spécialisé de celui-ci ou
+tuberosum L. visées à l’annexe 4, par50
+
+108
 
 RS 916.151.1
 
-99
+916.20
+
+Protection des végétaux. O
+
+Marchandises
+
+tie A, chap. II, ch. 18.3.1
+
+18.3.1 Semences de Solanum tuberosum L.,
+
+Exigences particulières
+
+de tout autre organisme officiellement
+agréé;
+bb. être réalisés sur un site possédant les
+infrastructures adéquates pour contenir
+les organismes nuisibles et conserver les
+matériels, y compris les plantes indicatrices, de manière à éliminer tout risque
+de propagation de ces mêmes organismes;
+cc. consister, pour chaque matériel:
+– en un examen visuel à intervalles
+réguliers pendant la durée complète
+d’au moins une période de végétation, en fonction de la nature du matériel et de son stade de développement durant le programme, afin de
+déceler les symptômes de maladies
+causées par des organismes nuisibles,
+– en une série d’examens à réaliser selon des méthodes adéquates,
+approuvées par l’OFAG
+– dans le cas de tous les matériels de
+pommes de terre, au moins pour:
+– Andean potato latent virus
+– Arracacha virus B oca strain
+– Potato black ringspot virus
+– Potato spindle tuber viroid
+– Potato virus T
+– Andean potato mottle virus
+– les virus communs A, M, S, V, X
+et Y (y compris Yo, Yn et Yc) de
+la pomme de terre et le potato
+leaf roll virus
+– Clavibacter michiganensis ssp.
+sepedonicus (Spieckermann et
+Kotthoff) Davis et al.,
+– Ralstonia solanacearum (Smith)
+Yabuuchi et al.
+– dans le cas des semences de Solanum tuberosum L. autres que celles
+visées au ch. 18.3.1, au moins pour
+les virus et viroïdes visés ci-dessus;
+dd. permettre, par la réalisation de tests,
+d’identifier les organismes nuisibles à
+l’origine des autres symptômes observés
+lors de l’examen visuel.
+c. Tout matériel qui n’a pas été déclaré
+exempt des organismes nuisibles visés sous
+let. b lors des tests qui y sont également décrits doit être immédiatement détruit ou
+soumis à un traitement permettant
+d’éliminer ceux-ci.
+d. Toute organisation ou organisme de recherche détenant ce matériel en Suisse doit
+en spécifier la nature à l’OFAG.
+Constatation officielle que les semences
+
+109
 
 916.20
 
 Marchandises
+
+autres que celles visées à l’annexe 4,
+partie A, chap. II, ch. 18.4
 
 18.4 Végétaux d’espèces stolonifères ou à
 tubercules de Solanum L. ou de leurs
@@ -7686,55 +8280,48 @@ hybrides, destinés à la plantation,
 conservés dans des banques de gènes
 ou dans des collections génétiques
 
-100
+110
 
 Production agricole
 
 Exigences particulières
 
-développement durant le
-programme, afin de déceler les
-symptômes de maladies causées par
-des organismes nuisibles
-particulièrement dangereux
-– en une série d’examens à réaliser
-selon des méthodes adéquates pour
-déceler au moins:
-– dans le cas de tous les matériels
-de pommes de terre:
-– Andean potato latent virus
-– Arracacha virus B (oca strain)
-– Potato black ringspot virus
-– Potato spindle tuber viroid
-– Potato virus T
-– Andean potato mottle virus
-– les virus communs A, M, S, V, X
-et Y (y compris Yo, Yn et Yc) de
-la pomme de terre et le Potato
-leaf roll virus
-– Clavibacter michiganensis ssp.
-Sepedonicus, (Spieckermann et
-Kotthoff) Davis et al.
-– Ralstonia solanacearum (Smith)
-Yabuuchi et al.
-– dans le cas des semences (graines)
-de pommes de terre, les virus et
-organismes analogues visés aux
-let. aa à cc,
-dd. permettre, par la réalisation de tests,
-d’identifier les organismes nuisibles particulièrement dangereux à l’origine des
-autres symptômes observés lors de
-l’examen visuel.
-c. Tout matériel qui n’a pas été déclaré
-exempt des organismes nuisibles
-particulièrement dangereux visés à la let. b
-lors des tests qui y sont également décrits
-doit être immédiatement détruit ou soumis à
-un traitement permettant d’éliminer ces
-organismes.
-d. Toute organisation ou organisme de
-recherche détenant ce matériel doit en
-spécifier la nature à l’OFAG.
+proviennent de végétaux satisfaisant, le cas
+échéant, aux exigences énoncées à l’annexe 4,
+partie A, chap. II, ch. 18.1, 18.2 et 18.3,
+et
+a. que les semences proviennent de régions
+connues comme exemptes de Synchytrium
+endobioticum (Schilbersky) Percival, Clavibacter michiganensis ssp. sepedonicus
+(Spieckermann et Kotthoff) Davis et al.,
+Ralstonia solanacearum (Smith) Yabuuchi
+et al. et du potato spindle tuber viroid,
+ou
+b. que les semences satisfont à chacune des
+exigences suivantes:
+i. elles ont été produites sur un site où,
+depuis le début de la dernière période
+complète de végétation, aucun symptôme de maladie causée par les organismes nuisibles visés sous let. a n’a été
+constaté;
+ii. elles ont été produites sur un site où
+toutes les mesures suivantes ont été
+prises:
+1. le site est isolé des autres végétaux
+de la famille des solanacées et des
+autres plantes hôtes du potato
+spindle tuber viroid,
+2. le site est protégé des contacts avec
+les membres du personnel et les objets, tels qu’outils, engins, véhicules,
+récipients et matériaux d’emballage,
+d’autres sites produisant des végétaux de la famille des solanacées et
+d’autres plantes hôtes du potato
+spindle tuber viroid, ou applique des
+mesures d’hygiène appropriées concernant les membres du personnel et
+les objets d’autres sites produisant
+des végétaux de la famille des solanacées et d’autres plantes hôtes du
+potato spindle tuber viroid pour prévenir l’infection,
+3. seule de l’eau exempte de tous les
+organismes nuisibles visés au présent point est utilisée.
 Toute organisation ou organisme de recherche
 détenant ce matériel doit en spécifier la nature
 à l’OFAG.
@@ -7816,7 +8403,7 @@ solanacearum (Smith) Yabuuchi et al. n’a
 production depuis le début de la dernière
 période complète de végétation.
 
-101
+111
 
 916.20
 
@@ -7830,23 +8417,23 @@ Constatation officielle qu’aucun symptôme de
 Verticillium albo-atrum Reinke et Berthold et
 de Verticillium dahliae Klebahn n’a été observé sur le houblon du lieu de production depuis le début de la dernière période complète
 de végétation.
-Constatation officielle que les végétaux:
 19.1 Végétaux de Palmae destinés à la
+Constatation officielle que les végétaux:
 plantation, ayant un diamètre à la base a. ont été cultivés en permanence dans une
-zone exempte de Paysandisia archon
 du tronc de plus de 5 cm et appartenant
-(Burmeister), telle qu’établie par
+zone exempte de Paysandisia archon
 aux genres suivants: Brahea Mart.,
-l’organisation nationale de protection des
+(Burmeister), telle qu’établie par
 Butia Becc., Chamaerops L., Jubaea
-végétaux conformément aux normes
+l’organisation nationale de protection des
 Kunth., Livistona R. Br., Phoenix L.,
-internationales pour les mesures
+végétaux conformément aux normes
 Sabal Adans., Syagrus Mart.,
-phytosanitaires pertinentes, ou
+internationales pour les mesures
 Trachycarpus H. Wendl., Trithrinax
-b. ont, pendant une période minimale de deux
+phytosanitaires pertinentes, ou
 Mart. ou Washingtonia Raf.
+b. ont, pendant une période minimale de deux
 ans avant leur circulation, été cultivés dans
 un lieu de production:
 – qui est enregistré et supervisé par
@@ -7897,7 +8484,7 @@ révélé exempt du viroïde nanifiant du
 chrysanthème (Chrysanthemum stunt viroid
 lors de tests virologiques ou qu’ils pro-
 
-102
+112
 
 Végétaux de Humulus lupulus L.
 destinés à la plantation, à l’exception
@@ -7954,10 +8541,10 @@ les deux dernières années;
 nuisibles n’a été observé sur les végétaux.
 22. Bulbes de Tulipa L. et de Narcissus L., Constatation officielle qu’aucun symptôme de
 à l’exception de ceux dont l’emballage Ditylenchus dipsaci (Kühn) Filipjev n’a été
-observé sur les végétaux depuis le début de la
 ou tout autre élément prouve qu’ils
-dernière période complète de végétation.
+observé sur les végétaux depuis le début de la
 sont destinés à la vente directe à des
+dernière période complète de végétation.
 consommateurs finals non impliqués
 dans la profession de la fleur coupée
 23. Végétaux d’espèces herbacées destinés Sans préjudice des exigences applicables aux
@@ -7978,7 +8565,7 @@ ou
 b. qu’aucun signe de Liriomyza huidobrensis
 (Blanchard) et de Liriomyza trifolii
 
-103
+113
 
 916.20
 
@@ -8045,7 +8632,7 @@ observé sur ce lieu ou dans ses environs
 immédiats depuis le début de la dernière
 période complète de végétation.
 
-104
+114
 
 916.20
 
@@ -8114,7 +8701,7 @@ méthodes appropriées sur un échantillon
 représentatif, à l’issue desquels elles se sont
 révélées exemptes de ces organismes.
 
-105
+115
 
 916.20
 
@@ -8182,7 +8769,7 @@ végétation,
 
 28.2 Semences de Medicago sativa L.
 
-106
+116
 
 916.20
 
@@ -8215,7 +8802,7 @@ phaseoli (Smith) Dye.
 L’emballage doit porter une marque d’origine
 appropriée.
 
-107
+117
 
 916.20
 
@@ -8228,16 +8815,16 @@ Marchandises
 
 21.
 
-108
+118
 
 Exigences particulières
 
 Zone protégée
 
-Canton du
 Végétaux et pollen vivant
-Valais
+Canton du
 destiné à la pollinisation
+Valais
 d’Amelanchier Med., de
 Chaenomeles Lindl., de
 Crataegus L., de Cydonia
@@ -8345,7 +8932,7 @@ le cas échéant aux végétaux visés à
 l’annexe 3, parties A, ch. 9, 9.1, 9.2 et 18, et
 B, ch. 1,
 
-109
+119
 
 916.20
 
@@ -8420,7 +9007,7 @@ d. ont été soumises à des mesures de
 quarantaine appropriées avant d’être
 déplacées.
 
-110
+120
 
 916.20
 
@@ -8434,14 +9021,14 @@ Exigences particulières
 
 Sans préjudice des dispositions applicables Tous les
 aux végétaux visés aux annexes 3, partie A, cantons à
-l’exception du
 ch. 15 et 4, partie A, chap. II, ch. 17,
-Tessin et de la
+l’exception du
 constatation officielle que les végétaux:
-vallée de
+Tessin et de la
 a. proviennent d’un lieu de production
-Misox (GR)
+vallée de
 situé dans un pays où la Grapevine
+Misox (GR)
 flavescence dorée MLO est inconnue et
 ont grandi dans ce lieu;
 b. proviennent d’un lieu de production situé
@@ -8481,7 +9068,7 @@ semences
 
 Zone protégée
 
-111
+121
 
 916.20
 
@@ -8491,9 +9078,9 @@ Annexe 551
 (art. 2, 8 à 10, 15, 25, 29 et 32)
 
 Partie A
-Marchandises originaires de Suisse ou provenant de pays membres de
-l’Union européenne qui doivent être soumises à une inspection
-phytosanitaire sur le lieude production
+Marchandises originaires de Suisse ou provenant de pays membres
+de l’Union européenne qui doivent être soumises à une inspection
+phytosanitaire sur le lieu de production
 Chapitre I
 Marchandises qui sont potentiellement porteuses d’organismes
 nuisibles particulièrement dangereux pour toute la Suisse et qui doivent
@@ -8521,9 +9108,10 @@ hybrides, destinés à la plantation.
 
 1.4
 
-Végétaux de Fortunella Swingle, Poncirus Raf. et leurs hybrides, Casimiroa
-La Llave, Clausena Burm. f., Vepris Comm., Zanthoxylum L. et Vitis L., à
-l’exception des fruits et des semences
+Végétaux de Choisya Kunth, Fortunella Swingle, Poncirus Raf., et leurs
+hybrides, Casimiroa La Llave, Clausena Burm. f., Murraya J. Koenig ex L.,
+Vepris Comm., Zanthoxylum L. et Vitis L., autres que les fruits et les
+semences.
 
 1.5
 
@@ -8541,17 +9129,14 @@ Bois:
 a. lorsqu’il a été obtenu, en tout ou en partie, à partir de Platanus L., y
 compris le bois qui n’a pas conservé sa surface ronde naturelle, et
 b. lorsqu’il correspond à l’une des désignations suivantes:
-Code SH/No du tarif
+Code SH/No du tarif Désignation des marchandises
 des douanes
 
 4401.12
 4401.22
-
 51
 
-112
-
-Désignation des marchandises
+122
 
 Bois de chauffage en rondins, bûches, ramilles et fagots ou
 sous formes similaires
@@ -8559,20 +9144,22 @@ Bois en plaquettes ou en particules autres que de conifères
 
 Mise à jour selon le ch. 17 de l’annexe 3 à l’O du 22 juin 2011 modifiant le tarif des
 douanes (RO 2011 3331), le ch. II de l’O du 31 oct. 2012 (RO 2012 6385), le ch. I de
-l’O du DEFR du 29 oct. 2014 (RO 2014 4009) et le ch. 13 de l’annexe 3 à l’O du
-10 juin 2016 modifiant le tarif des douanes, en vigueur depuis le 1er janv. 2017
-(RO 2016 2445).
+l’O du DEFR du 29 oct. 2014 (RO 2014 4009), le ch. 13 de l’annexe 3 à l’O du
+10 juin 2016 modifiant le tarif des douanes (RO 2016 2445) et le ch. I de l’O du DEFR du
+17 mai 2018, en vigueur depuis le 1er juin 2018 (RO 2018 2041).
 
 916.20
 
 Protection des végétaux. O
 
-Code SH/No du tarif
+Code SH/No du tarif Désignation des marchandises
 des douanes
 
-Désignation des marchandises
-
 ex 4401.40
+4403.1290
+ex 4403.99
+ex 4404.20
+ex 4407.99
 
 Déchets et débris de bois (à l’exception des sciures), non
 agglomérés sous forme de bûches, briquettes, boulettes ou
@@ -8588,11 +9175,6 @@ longitudinalement
 Bois de platane (Platanus spp.), sciés ou dédossés longitudinalement, tranchés ou déroulés, rabotés ou non, poncés ou
 collés par jointure digitale, d’une épaisseur excédant 6 mm
 
-4403.1290
-ex 4403.99
-ex 4404.20
-ex 4407.99
-
 2.
 
 Végétaux produits par des producteurs autorisés à produire pour vendre à
@@ -8602,16 +9184,15 @@ il est garanti que leur production est nettement séparée de celle d’autres p
 
 2.1
 
-Végétaux destinés à la plantation, à l’exception des semences, d’Abies Mill.,
-Apium graveolens L., Argyranthemum spp., Asparagus officinalis L., Aster
-spp., Brassica spp., Castanea Mill., Cucumis spp., Dendranthema (DC.)
-Des Moul., Dianthus L. et hybrides, Exacum spp., Fragaria L., Gerbera
-Cass., Gypsophila L., Impatiens L. (toutes variétés d’hybrides de NouvelleGuinée), Lactuca spp., Larix Mill., Leucanthemum L., Lupinus L., Pelargonium l’Hérit. ex Ait., Picea A. Dietr., Pinus L., Platanus L., Populus L.,
-Prunus laurocerasus L., Prunus lusitanica L., Pseudotsuga Carr., Quercus
-L., Rubus L., Spinacia L., Tanacetum L., Tsuga Carr., Verbena L.et autres
-végétaux d’espèces herbacées, à l’exception de ceux de la famille Gramineae, destinés à la plantation, à l’exception des bulbes, cormes, rhizomes,
-semences et tubercules2.2
-Végétaux de Solanaceae, autres que ceux visés au ch. 1.3, destinés à la plantation, à l’exception des semences.
+Végétaux destinés à la plantation, à l’exception des semences, du genre
+Abies Mill., Apium graveolens L., Argyranthemum spp., Asparagus officinalis L., Aster spp., Brassica spp., Castanea Mill., Cucumis spp., Dendranthema (DC.) Des Moul., Dianthus L. et leurs hybrides, Exacum spp., Fragaria
+L., Gerbera Cass., Gypsophila L., toutes les variétés d’hybrides de Nouvelle-Guinée de Impatiens L., Lactuca spp., Larix Mill., Leucanthemum L.,
+Lupinus L., Pelargonium l’Hérit. ex Ait., Picea A. Dietr., Pinus L., Platanus
+L., Populus L., Prunus laurocerasus L., Prunus lusitanica L., Pseudotsuga
+Carr., Quercus L., Rubus L., Spinacia L., Tanacetum L., Tsuga Carr., Ulmus
+L., Verbena L. et autres végétaux d’espèces herbacées (à l’exception de ceux
+de la famille Gramineae), destinés à la plantation, à l’exception des bulbes,
+cormes, rhizomes, semences et tubercules.
 
 2.3
 
@@ -8627,22 +9208,19 @@ Washingtonia Raf.
 2.4
 
 –
+–
 
 Semences et bulbes d’Allium ascalonicum L., d’Allium cepa L. et
 d’Allium schoenoprasum L. destinés à la plantation et végétaux
 d’Allium porrum L. destinés à la plantation.
-
-113
-
-916.20
-
-Production agricole
-
-–
-3.
-
 Semences d’Helianthus annuus L., de Lycopersicon lycopersicum (L.)
 Karsten ex Farw., de Medicago sativa L. et de Phaseolus L.
+123
+
+916.20
+3.
+
+Production agricole
 
 Bulbes, cormes, tubercules et rhizomes de Camassia Lindl., Chionodoxa
 Boiss., Crocus flavus Weston «Golden Yellow», Dahlia spp., Galanthus L.,
@@ -8681,12 +9259,6 @@ Chaenomeles Lindl., de Crataegus L., de Cydonia Mill., d’Eriobotrya
 Lindl., de Malus Mill., de Mespilus L., de Pyracantha Roem., de Pyrus L. et
 de Sorbus L.
 
-114
-
-Protection des végétaux. O
-
-916.20
-
 Partie B
 Marchandises provenant d’Etats tiers qui doivent être soumises à une
 inspection phytosanitaire dans le pays d’origine ou le pays d’expédition
@@ -8695,16 +9267,22 @@ Marchandises qui sont potentiellement porteuses d’organismes
 nuisibles particulièrement dangereux pour toute la Suisse
 1.
 
+124
+
 Végétaux destinés à la plantation à l’exception des semences, mais y compris les semences de Cruciferae, Gramineae, Trifolium spp., originaires
 d’Argentine, d’Australie, de Bolivie, du Chili, de Nouvelle-Zélande et
 d’Uruguay, des genres Triticum, Secale et X Triticosecale, originaires
 d’Afghanistan, d’Afrique du Sud, des États-Unis d’Amérique, d’Inde,
+
+Protection des végétaux. O
+
+916.20
+
 d’Iran, d’Irak, du Mexique, du Népal et du Pakistan, de Citrus L., Fortunella
 Swingle et Poncirus Raf., et leurs hybrides, de Capsicum spp., Helianthus
 annuus L., Solanum lycopersicum L., Medicago sativa L., Prunus L., Rubus
-L., Oryza spp., Zea mais L., Allium ascalonicum L., Allium cepa L., Allium
+L., Oryza spp., Zea mays L., Allium ascalonicum L., Allium cepa L., Allium
 porrum L., Allium schoenoprasum L. et Phaseolus L.
-
 2.
 
 Parties de végétaux, à l’exception des fruits et semences, de:
@@ -8724,7 +9302,7 @@ Eryngium L.
 États-Unis d’Amérique, du Japon, de Mongolie, de la République de
 Corée, de la République populaire démocratique de Corée, de Russie et
 de Taïwan
-– Amiris P. Browne, Casimiroa La Llave, Citropsis Swingle & Kellerman, Eremocitrus Swingle, Esenbeckia Kunth., Glycosmis Corrêa,
+– Amyris P. Browne, Casimiroa La Llave, Citropsis Swingle & Kellerman, Eremocitrus Swingle, Esenbeckia Kunth., Glycosmis Corrêa,
 Merrillia Swingle, Naringi Adans., Tetradium Lour., Toddalia Juss. et
 Zanthoxylum L.
 
@@ -8733,22 +9311,30 @@ Zanthoxylum L.
 Parties de végétaux, à l’exception des fruits, mais y compris les semences,
 d’Aegle Corrêa, Aeglopsis Swingle, Afraegle Engl., Atalantia Corrêa, Balsamocitrus Stapf, Burkillanthus Swingle, Calodendrum Thunb., Choisya
 Kunth, Clausena Burm. f., Limonia L., Microcitrus Swingle, Murraya J.
-115
+Koenig ex L., Pamburus Swingle, Severinia Ten., Swinglea Merr., Triphasia
+Lour. et Vepris Comm.
+
+3.
+
+Fruits de:
+– Citrus L., Fortunella Swingle, Poncirus Raf., Microcitrus Swingle,
+Naringi Adans., Swinglea Merr. et leurs hybrides, Momordica L., Solanum lycopersicum L., et Solanum melongena L.
+– Annona L., Cydonia Mill., Diospyros L., Malus Mill., Mangifera L.,
+Passiflora L., Prunus L., Psidium L., Pyrus L., Ribes L., Syzygium
+Gaertn. et Vaccinium L., originaires de pays non européens.
+– Capsicum L.
+
+125
 
 916.20
 
 Production agricole
 
-Koenig ex L., Pamburus Swingle, Severinia Ten., Swinglea Merr., Triphasia
-Lour. et Vepris Comm.
-3.
+–
 
-Fruits de:
-– Citrus L., Fortunella Swingle, Poncirus Raf. et leurs hybrides, Momordica L. et Solanum melongena L.
-– Annona L., Cydonia Mill., Diospyros L., Malus Mill., Mangifera L.,
-Passiflora L., Prunus L., Psidium L., Pyrus L., Ribes L., Syzygium
-Gaertn. et Vaccinium L., originaires de pays non européens.
-– Capsicum L.
+Punica granatum L. originaire de pays du continent africain, du Cap
+Vert, de Sainte-Hélène, de Madagascar, de La Réunion, de Maurice et
+d’Israël.
 
 4.
 
@@ -8785,12 +9371,19 @@ naturelle, originaire de pays du continent américain,
 – Acer saccharum Marsh., y compris le bois qui n’a pas gardé sa
 surface ronde naturelle, originaire du Canada ou des Etats-Unis
 d’Amérique,
-– Conifères (Coniferales), y compris le bois qui n’a pas gardé sa surface ronde naturelle, originaires de pays non européens, du Kazakhstan, de la Russie ou de la Turquie,
+– Conifères (Coniferales), y compris le bois qui n’a pas gardé sa surface ronde naturelle, originaires de pays non européens, du
+Kazakhstan, de la Russie ou de la Turquie,
 – Fraxinus L., Juglans ailantifolia Carr., Juglans mandshurica
 Maxim., Ulmus davidiana Planch. et Pterocarya rhoifolia Siebold
 & Zucc., y compris le bois qui n’a pas gardé son arrondi naturel,
+originaire du Canada, de Chine, des États-Unis d’Amérique, du
+Japon, de Mongolie, de la République de Corée, de la République
+populaire démocratique de Corée, de Russie et de Taïwan,
+– Betula L., y compris le bois qui n’a pas gardé son arrondi naturel,
+originaire du Canada et des États-Unis d’Amérique,
+– Amelanchier Medik., Aronia Medik., Cotoneaster Medik., Crataegus L., Cydonia Mill., Malus Mill., Prunus L., Pyracantha
 
-116
+126
 
 916.20
 
@@ -8798,11 +9391,9 @@ Protection des végétaux. O
 
 b.
 
-originaire du Canada, de Chine, des États-Unis d’Amérique, du
-Japon, de Mongolie, de la République de Corée, de la République
-populaire démocratique de Corée, de Russie et de Taïwan,
-– Betula L., y compris le bois qui n’a pas gardé son arrondi naturel,
-originaire du Canada et des États-Unis d’Amérique, et
+M. Roem., Pyrus L. et Sorbus L., y compris le bois qui n’a pas
+gardé sa surface ronde naturelle, à l’exception de la sciure et des
+copeaux, originaires du Canada ou des États-Unis d’Amérique, et
 lorsqu’il correspond à l’une des désignations suivantes:
 Code SH/No du tarif des Désignation des marchandises
 douanes
@@ -8870,7 +9461,7 @@ assemblage en bout, d’une épaisseur excédant 6 mm
 Bois de chêne (Quercus spp.), sciés ou dédossés longitudinalement, tranchés ou déroulés, même rabotés, poncés
 ou collés par assemblage en bout, d’une épaisseur excédant 6 mm
 
-117
+127
 
 916.20
 
@@ -8880,6 +9471,8 @@ Code SH/No du tarif des Désignation des marchandises
 douanes
 
 ex 4407.93
+
+4407.94
 
 4407.95
 
@@ -8895,6 +9488,8 @@ ex 4407.99
 9406.10
 
 Bois d’Acer saccharum Marsh., sciés ou dédossés longitudinalement, tranchés ou déroulés, même rabotés, poncés
+ou collés par assemblage en bout, d’une épaisseur excédant 6 mm
+Bois de cerisier (Prunus spp.), sciés ou dédossés longitudinalement, tranchés ou déroulés, même rabotés, poncés
 ou collés par assemblage en bout, d’une épaisseur excédant 6 mm
 Bois de frêne (Fraxinus spp.), sciés ou dédossés longitudinalement, tranchés ou déroulés, même rabotés, poncés ou
 collés par assemblage en bout, d’une épaisseur excédant
@@ -8938,17 +9533,23 @@ matière inorganique solide, destinés à maintenir la vitalité des végétaux,
 – de pays non européens autres que l’Algérie, l’Egypte, Israël, la Libye,
 le Maroc et la Tunisie.
 
+128
+
+Protection des végétaux. O
+
 8.
 
-118
+916.20
 
 Céréales des genres Triticum, Secale et X Triticosecale originaires
 d’Afghanistan, d’Afrique du Sud, des Etats-Unis d’Amérique, d’Inde,
 d’Irak, d’Iran, du Mexique, du Népal ou du Pakistan.
 
-Protection des végétaux. O
+129
 
 916.20
+
+Production agricole
 
 Chapitre II
 Marchandises qui sont potentiellement porteuses d’organismes
@@ -8968,25 +9569,24 @@ Med., de Chaenomeles Lindl., de Crataegus L., de Cydonia Mill.,
 d’Eriobotrya Lindl., de Malus Mill., de Mespilus L., de Pyracantha Roem.,
 de Pyrus L. et de Sorbus L.
 
-119
+130
+
+Protection des végétaux. O
 
 916.20
-
-Production agricole
-
 Annexe 6
 (art. 3, 5, 42 et 58)
 
 Mauvaises herbes particulièrement dangereuses
 1.
 
-120
-
 Ambrosia artemisiifolia L.
+
+131
 
 916.20
 
-Protection des végétaux. O
+Production agricole
 
 Annexe 7
 (art. 9)
@@ -9046,11 +9646,11 @@ l’organisation)
 Le présent certificat n’entraîne aucune responsabilité financière pour le Service phytosanitaire fédéral, ni
 pour aucun de ses agents ou représentants.
 
-121
+132
 
 916.20
 
-Production agricole
+Protection des végétaux. O
 
 Annexe 8
 (art. 10)
@@ -9113,11 +9713,11 @@ l’organisation)
 Le présent certificat n’entraîne aucune responsabilité financière pour le Service phytosanitaire fédéral, ni
 pour aucun de ses agents ou représentants.
 
-122
+133
 
 916.20
 
-Protection des végétaux. O
+Production agricole
 
 Annexe 9
 (art. 8, 25 et 36)
@@ -9169,11 +9769,11 @@ initialement
 Pour les marchandises étrangères provenant d’Etats tiers, le nom du pays
 d’origine ou du pays d’expédition
 
-123
+134
 
 916.20
 
-Production agricole
+Protection des végétaux. O
 
 Annexe 10
 (art. 9, 21 et 37 à 39)
@@ -9225,16 +9825,15 @@ Les couleurs rouge et orange ne peuvent pas être utilisées.
 
 52
 
-124
-
 Directives pour la réglementation de matériaux d’emballage à base de bois dans le commerce international. Ce document peut être consulté à l’adresse suivante:
 www.fao.org/docrep/010/a0785f/a0785f00.HTM
 
+135
+
 916.20
-
-Protection des végétaux. O
-
 2.4
+
+Production agricole
 
 Formes de la marque:
 
@@ -9254,11 +9853,11 @@ Option 2:
 XX 000
 YY
 
-125
+136
 
 916.20
 
-Production agricole
+Protection des végétaux. O
 
 Option 3:
 
@@ -9278,11 +9877,11 @@ Option 6:
 
 XX – 000 - YY
 
-126
+137
 
 916.20
 
-Protection des végétaux. O
+Production agricole
 
 Annexe 11
 (art. 2)
@@ -9345,6 +9944,9 @@ orme
 
 Les genres et espèces suivants font partie des arbres et arbustes forestiers, pour
 autant qu’ils soient plantés en forêt:
+
+138
+
 Nom botanique
 
 Nom français
@@ -9357,11 +9959,9 @@ noyer royal
 noyer noir
 cerisier, merisier
 
-127
-
 916.20
 
-Production agricole
+Protection des végétaux. O
 
 Annexe 12
 (art. 3)
@@ -9393,4 +9993,10 @@ vallée de Misox
 …
 4. d. Virus et organismes analogues
 
-128
+139
+
+916.20
+
+140
+
+Production agricole
