@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "700.21"
 title: "Besondere Bauverordnung I"
 lang: "de"
-version: "2015-03-01"
-source: "https://www.lexfind.ch/tolv/125980/de"
+version: "2018-06-01"
+source: "https://www.lexfind.ch/tolv/125984/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22549"
 format: "pdf"
 ---
@@ -41,7 +41,7 @@ als Richtlinien und Normalien jene, die für beachtlich erklärt werden.
 werden von einer Verbindlich- oder Beachtlicherklärung nur erfasst,
 wenn dies ausdrücklich bestimmt wird.
 
-1. 4. 15 - 88
+1. 7. 18 - 101
 
 1
 
@@ -119,7 +119,7 @@ in Kontakt mit Publikum und in einem Raum mit den folgenden
 Mindestflächen verrichtet wird:
 100 m2 bei vorwiegendem Aufenthalt des Personals,
 50 m2 in allen anderen Fällen;
-c. ein Verbot wegen besonderer örtlicher Verhältnisse (z.B. Fussgängerpassagen) oder besonderer Zweckbestimmung (z.B. Theater)
+c. ein Verbot wegen besonderer örtlicher Verhältnisse (z. B. Fussgängerpassagen) oder besonderer Zweckbestimmung (z.B. Theater)
 sinnwidrig wäre.
 § 9. 1 Wohnungen müssen ausser Wohn- und Schlafräumen eigene Ausrüstungen
 Räume mit den üblichen sanitären Einrichtungen enthalten; Wohn- A. Wohnungen
@@ -129,7 +129,7 @@ küchen sind zulässig.
 § 10. 1 Gemeinschaftsunterkünfte müssen neben Schlafräumen mit II. Gemeineiner der Belegung angemessenen Fläche in hinreichender Zahl, Grösse schaftsunterkünfte
 und Art enthalten:
 a. Kochgelegenheiten mit Wasseranschluss, sofern keine Gemeinschaftsverpflegung abgegeben wird,
-1. 4. 15 - 88
+1. 7. 18 - 101
 
 3
 
@@ -215,7 +215,7 @@ Wärmeschutz gewähren für Bauten und Anlagen, die auf weniger als
 10 °C aktiv beheizt werden oder die für höchstens drei Jahre bewilligt
 werden.
 
-1. 4. 15 - 88
+1. 7. 18 - 101
 
 5
 
@@ -299,7 +299,7 @@ nur dann direkt-elektrisch erwärmt werden, wenn es52
 a. während der Heizperiode mit dem Wärmeerzeuger für die Raumheizung erwärmt oder vorgewärmt wird oder
 b. zu einem wesentlichen Anteil mittels erneuerbarer Energie oder
 nicht anders nutzbarer Abwärme erwärmt oder vorgewärmt wird.
-1. 4. 15 - 88
+1. 7. 18 - 101
 
 7
 
@@ -381,7 +381,7 @@ k.33 heb- und versenkbare Podien für ausschliesslich szenische Verwendung in B�
 Beförderungsanlage gelten folgende Anforderungen:
 a. Vorgängig sind die technischen Unterlagen sowie eine Erklärung
 beizubringen, welche die gemäss dem Stand der Technik angewendeten technischen Vorschriften, Normen oder Spezifikationen verbindlich aufführt.
-1. 4. 15 - 88
+1. 7. 18 - 101
 
 9
 
@@ -462,7 +462,7 @@ Belüftung auszurüsten.
 2 Erleichterungen sind in begründeten Fällen zulässig. Es dürfen
 dadurch keine hygienischen Missstände auftreten.
 
-1. 4. 15 - 88
+1. 7. 18 - 101
 
 11
 
@@ -538,7 +538,7 @@ Energien bewilligt werden, wenn
 a. die Sicherheit von Personen, Tieren und Sachen oder der Schutz
 von technischen Einrichtungen den Betrieb einer Heizung im
 Freien mit nicht erneuerbaren Energien erfordert,
-b. bauliche Massnahmen (z. B. Überdachungen) und betriebliche Massnahmen (z.B. Schneeräumungen) nicht ausführbar oder unverhältnismässig sind und
+b. bauliche Massnahmen (z. B. Überdachungen) und betriebliche Massnahmen (z. B. Schneeräumungen) nicht ausführbar oder unverhältnismässig sind und
 c. die Heizung im Freien mit einer temperatur- und feuchteabhängigen Regelung ausgerüstet ist.
 § 47.36
 § 47 a.59 Die Baudirektion legt den zulässigen Wärmebedarf für Höchstanteil
@@ -550,7 +550,7 @@ vereinfachten Nachweis Standardlösungen festlegen.
 leistung von 2 Megawatt oder mehr können unter Berücksichtigung Wärmekraftvon Umweltverträglichkeit, Wirtschaftlichkeit und betrieblicher Gege- kopplungsanlagen59
 benheiten mit der Auflage zur Erstellung einer Wärmekraftkopplungsanlage verbunden werden.
 
-1. 4. 15 - 88
+1. 7. 18 - 101
 
 13
 
@@ -632,7 +632,7 @@ Feuerungen mit einer Leistung von 350 kW bis 1000 kW, die bis
 der Feuerungskontrollen der Baudirektion in den Jahren 2005 und 2006
 den Gemeinden zur Kontrolle und Bewilligung übertragen.
 
-1. 4. 15 - 88
+1. 7. 18 - 101
 
 15
 
@@ -676,17 +676,18 @@ genutzt werden kann, beheizt werden
 2.534
 Behinderten- und betagtengerechtes Bauen
 2.5153 Norm SIA 500:2009, Hindernisfreie Bauten
+2.5233 Empfehlung Wohnungsbau hindernisfrei – anpassbar, Schweizerische Fachstelle für behindertengerechtes Bauen, Ausgabe
+1992
 
 16
 
 Besondere Bauverordnung I (BBV I)
 
-2.5233
-
 2.635
 2.6135
 
-2.6265
+2.6267
+
 2.741
 2.7141
 2.7262
@@ -700,12 +701,11 @@ Besondere Bauverordnung I (BBV I)
 
 700.21
 
-Empfehlung Wohnungsbau hindernisfrei – anpassbar, Schweizerische Fachstelle für behindertengerechtes Bauen, Ausgabe
-1992
 Abfallentsorgung
 Empfehlung SIA 430, Ausgabe 1993, Entsorgung von Bauabfällen bei Neubau-, Umbau- und Abbrucharbeiten (Norm
 SN 509 430)
-Richtlinie des Kantons Zürich, Verwertungsregel für die Entsorgung von belasteten Bauabfällen, Ausgabe März 2014
+Richtlinie des Kantons Zürich, Behandlungsregel für verschmutzte Bauabfälle und Aushub- und Ausbruchmaterial im
+Hinblick auf die Verwertung, Ausgabe Februar 2017
 Abwasserentsorgung
 Empfehlung SIA 431, Ausgabe 1997, Entwässerung von Baustellen (Norm SN 509 431)
 Norm VSA/suissetec, Anlagen für die Liegenschaftsentwässerung – Planung und Ausführung, Ausgabe 2012 (Norm SN
@@ -729,11 +729,11 @@ b.64 die Bestimmungen über den Lärm von Luft/WasserWärmepumpen (Art. 7 Abs. 1
 Lärmschutz-Verordnung [LSV] vom 15. Dezember 198612);
 3.249
 
-1. 4. 15 - 88
-
 (im Fachbereich Wärmedämmung)
 a.53 die Bestimmungen über den Wärmeschutz von Bauten
 und Anlagen (§§ 15, 16 Abs. 1 lit. a, 18 und Wärmedämmvorschriften),
+
+1. 7. 18 - 101
 
 17
 
@@ -815,7 +815,7 @@ b. die Bestimmungen über Absicherung von Güterumschlagplätzen (Art. 16 Gewäs
 
 3.762
 
-1. 4. 15 - 88
+1. 7. 18 - 101
 
 19
 
@@ -841,41 +841,55 @@ und Anhang Ziff. 2.1 und 2.2 BVV);
 3.1055
 
 (Fachbereich Entsorgung beim Bauen auf belasteten Standorten)
-a. die Bestimmungen über die Vermeidung und Entsorgung
-von Abfällen sowie über die Behandlung und Verwertung bestimmter Abfälle (Art. 30 ff. Umweltschutzgesetz
-vom 7. Oktober 19839, Art. 3 Abs. 7, Art. 9 f., Art. 12 Abs. 3,
-Anhang 1 und 3 Technische Verordnung über Abfälle
-vom 10. Dezember 199013, Art. 4 ff. und Anhang 1 Verordnung über den Verkehr mit Abfällen vom 22. Juni 200514,
-Art. 15 Abs. 2 und 3 sowie Art. 52 Abs. 1 Freisetzungsverordnung vom 10. September 200816, § 1 Abs. 2 Abfallgesetz vom 25. September 19946),
+a.67 die Bestimmungen über die Vermeidung und Entsorgung
+von Abfällen sowie über die Behandlung und Verwertung
+bestimmter Abfälle (Art. 30 ff. Bundesgesetz vom 7. Oktober 1983 über den Umweltschutz, USG9, Art. 9, Art. 16–
+20, Anhang 3 und 5 Verordnung vom 4. Dezember 2015
+über die Vermeidung und die Entsorgung von Abfällen13,
+Art. 4 ff. und Anhang 1 Verordnung vom 22. Juni 2005
+über den Verkehr mit Abfällen14, Art. 15 Abs. 2 und 3 sowie Art. 52 Abs. 1 Freisetzungsverordnung vom 10. September 200816, § 1 Abs. 2 Abfallgesetz vom 25. September
+19946),
 b. die Bestimmungen über Erstellung und Änderungen von
 Bauten und Anlagen auf belasteten Standorten (Art. 3, 5
 und 24 Altlasten-Verordnung vom 26. August 199815, § 236
 Abs. 1 PBG2 sowie Anhang Ziff. 1.7 Bauverfahrensverordnung vom 3. Dezember 19975).
 
+3.1166
+
+(Fachbereich Rück- und Umbau von Bauten und Anlagen)
+a. die Bestimmungen über die Ermittlung, Vermeidung und
+Entsorgung von Bauabfällen aus dem Rück- und Umbau
+von Bauten und Anlagen (Art. 30 ff. USG9, Art. 9, Art. 16–
+20, Anhang 3 und 5 Verordnung vom 4. Dezember 2015
+über die Vermeidung und die Entsorgung von Abfällen13,
+Art. 4 ff. und Anhang 1 Verordnung vom 22. Juni 2005
+über den Verkehr mit Abfällen14, § 236 Abs. 1 und § 239
+Abs. 2 PBG2).
+
 1
+2
+
+20
 
 OS 48, 184.
 LS 700.1.
-3 LS 700.212.
-4 LS 700.22.
+
+Besondere Bauverordnung I (BBV I)
+
+700.21
+
+3
+
+LS 700.212.
+LS 700.22.
 5 LS 700.6.
 6 LS 712.1.
 7 LS 730.1.
 8 SR 730.01.
 9 SR 814.01.
 10 SR 814.20.
-2
-
-20
-
-Besondere Bauverordnung I (BBV I)
-
-700.21
-
-11
-
-SR 814.201.
-SR 814.41.
+11 SR 814.201.
+12 SR 814.41.
 13 SR 814.600.
 14 SR 814.610.
 15 SR 814.680.
@@ -908,7 +922,18 @@ SR 814.41.
 31 Fassung gemäss RRB vom 4. März 1992 (OS 52, 78). In Kraft seit 1. Juli 1992.
 32 Aufgehoben durch RRB vom 23. Februar 1994 (OS 52, 646). In Kraft seit
 1. Juli 1994.
-33 Eingefügt durch RRB vom 23. Februar 1994 (OS 52, 646). In Kraft seit 1. Juli
+4
+
+1. 7. 18 - 101
+
+21
+
+700.21
+33
+
+Besondere Bauverordnung I (BBV I)
+
+Eingefügt durch RRB vom 23. Februar 1994 (OS 52, 646). In Kraft seit 1. Juli
 1994.
 34 Fassung gemäss RRB vom 23. Februar 1994 (OS 52, 646). In Kraft seit 1. Juli
 1994.
@@ -918,18 +943,7 @@ SR 814.41.
 1997 (OS 54, 120).
 37 Eingefügt durch RRB vom 8. Mai 1996 (OS 54, 81). In Kraft seit 1. Oktober
 1997 (OS 54, 120).
-12
-
-1. 4. 15 - 88
-
-21
-
-700.21
-38
-
-Besondere Bauverordnung I (BBV I)
-
-Fassung gemäss RRB vom 8. Mai 1996 (OS 54, 81). In Kraft seit 1. Oktober
+38 Fassung gemäss RRB vom 8. Mai 1996 (OS 54, 81). In Kraft seit 1. Oktober
 1997 (OS 54, 120).
 39 Eingefügt durch RRB vom 28. Mai 1997 (OS 54, 120). In Kraft seit 1. Oktober
 1997.
@@ -964,7 +978,16 @@ seit 1. Juli 2009.
 Kraft seit 1. Juli 2009.
 55 Eingefügt durch RRB vom 6. September 2011 (OS 66, 806; ABl 2011, 2495).
 In Kraft seit 1. Dezember 2011.
-56 Fassung gemäss RRB vom 6. September 2011 (OS 66, 806; ABl 2011, 2495). In
+
+22
+
+Besondere Bauverordnung I (BBV I)
+
+700.21
+
+56
+
+Fassung gemäss RRB vom 6. September 2011 (OS 66, 806; ABl 2011, 2495). In
 Kraft seit 1. Dezember 2011.
 57 Aufgehoben durch RRB vom 6. September 2011 (OS 66, 806; ABl 2011, 2495).
 In Kraft seit 1. Dezember 2011.
@@ -974,16 +997,7 @@ seit 1. Juni 2013.
 seit 1. Juni 2013.
 60 Eingefügt durch RRB vom 27. Februar 2013 (OS 68, 192; ABl 2013-03-08). In
 Kraft seit 1. Juni 2013.
-
-22
-
-Besondere Bauverordnung I (BBV I)
-
-700.21
-
-61
-
-Fassung gemäss RRB vom 27. Februar 2013 (OS 68, 192; ABl 2013-03-08). In
+61 Fassung gemäss RRB vom 27. Februar 2013 (OS 68, 192; ABl 2013-03-08). In
 Kraft seit 1. Juni 2013.
 62 Fassung gemäss RRB vom 29. Mai 2013 (OS 68, 236; ABl 2013-06-07). In Kraft
 seit 1. August 2013.
@@ -993,7 +1007,13 @@ Kraft seit 1. Oktober 2014.
 Kraft seit 1. März 2015.
 65 Fassung gemäss RRB vom 29. Oktober 2014 (OS 70, 1; ABl 2014-11-07). In
 Kraft seit 1. März 2015.
+65 Fassung gemäss RRB vom 29. Oktober 2014 (OS 70, 1; ABl 2014-11-07). In
+Kraft seit 1. März 2015.
+66 Eingefügt durch RRB vom 4. April 2018 (OS 73, 185; ABl 2018-04-20). In Kraft
+seit 1. Juni 2018.
+67 Fassung gemäss RRB vom 4. April 2018 (OS 73, 185; ABl 2018-04-20). In Kraft
+seit 1. Juni 2018.
 
-1. 4. 15 - 88
+1. 7. 18 - 101
 
 23
