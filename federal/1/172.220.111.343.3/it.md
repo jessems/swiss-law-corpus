@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/427"
 title: "Ordinanza del DFAE del 20 settembre 2002 concernente l'ordinanza sul personale federale (O-OPers-DFAE)"
 short: "O-OPers-DFAE"
 lang: "it"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/427/20170101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-427-20170101-it-pdf-a.pdf"
+version: "2018-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/427/20180601/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-427-20180601-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Ordinanza del DFAE
 concernente l’ordinanza sul personale federale
 (O-OPers–DFAE)
-del 20 settembre 2002 (Stato 1° gennaio 2017)
+del 20 settembre 2002 (Stato 1° giugno 2018)
 
 Il Dipartimento federale degli affari esteri (DFAE),
 d’intesa con il Dipartimento federale delle finanze (DFF),
@@ -1305,10 +1305,7 @@ b.
 
 i viaggi di trasferimento;
 
-c.78
-
-i viaggi per consultazioni in Svizzera;
-
+c.78 i viaggi per consultazioni in Svizzera;
 d.79 le visite della persona di accompagnamento e dei figli;
 e.80 i viaggi nelle vicinanze del luogo d’impiego se l’impiegato riceve importo
 forfettario per la tutela degli interessi;
@@ -1328,10 +1325,7 @@ i.
 
 i viaggi per partecipare a manifestazioni di formazione;
 
-j.81
-
-i viaggi per recarsi a un colloquio di assunzione in seno al dipartimento.
-
+j.81 i viaggi per recarsi a un colloquio di assunzione in seno al dipartimento.
 Art. 62
 
 Ordine e autorizzazione
@@ -1340,6 +1334,7 @@ Ordine e autorizzazione
 Sono competenti di ordinare o autorizzare viaggi di servizio degli impiegati loro
 subordinati e delle autorizzazioni di viaggio per le persone di accompagnamento e i
 figli di questi impiegati:
+
 76
 77
 78
@@ -2233,17 +2228,12 @@ dello stipendio e dalle spese di locazione medie di un’economia domestica equi
 lui subordinati fino a quale importo massimo la Confederazione partecipa alle spese
 di locazione e alle spese accessorie di locazione. A tal fine si orienta al riguardo alle
 condizioni usuali del luogo.145
-3 In caso di divergenze di opinione tra gli impiegati e i capi delle rappresentanze
-
-all’estero, la DR funge da mediatore e decide. Le vie di servizio devono essere
-rispettate.146
 
 141
 142
 143
 144
 145
-146
 
 Nuovo testo giusta il n. I dell’O del DFAE del 19 nov. 2015, in vigore dal 1° gen. 2016
 (RU 2015 4897).
@@ -2255,8 +2245,6 @@ Nuovo testo giusta il n. I dell’O del DFAE del 28 set. 2005, in vigore dal 1°
 (RU 2005 4703).
 Nuovo testo giusta il n. I dell’O del DFAE del 29 nov. 2013, in vigore dal 1° gen. 2014
 (RU 2013 4569).
-Nuovo testo giusta il n. I dell’O del DFAE del 9 mar. 2014, in vigore dal 1° apr. 2014
-(RU 2014 691).
 
 33
 
@@ -2264,6 +2252,10 @@ Nuovo testo giusta il n. I dell’O del DFAE del 9 mar. 2014, in vigore dal 1° 
 
 Consiglio federale e Amministrazione federale
 
+3 In caso di divergenze di opinione tra gli impiegati e i capi delle rappresentanze
+
+all’estero, la DR funge da mediatore e decide. Le vie di servizio devono essere
+rispettate.146
 4 …147
 
 Sezione 10: Rimborso per la tutela degli interessi148
@@ -2296,25 +2288,17 @@ degli interessi.
 alla funzione e ai compiti di tutela degli interessi assunti dagli impiegati e agli
 obblighi di rappresentanza delle persone di accompagnamento.
 
-Sezione 11: Importo forfettario per la tutela degli interessi152
-Art. 103153
-
-Diritto
-(art. 82 cpv. 3 lett. c OPers)
-
-Gli impiegati che devono assumere compiti di tutela degli interessi ricevono un
-importo forfettario per le relative spese.
-
+146
 147
 148
 149
 150
 151
-152
-153
 
 34
 
+Nuovo testo giusta il n. I dell’O del DFAE del 9 mar. 2014, in vigore dal 1° apr. 2014
+(RU 2014 691).
 Abrogato dal n. I dell’O del DFAE del 28 set. 2005, con effetto dal 1° nov. 2005
 (RU 2005 4703).
 Nuovo testo giusta il n. I dell’O del DFAE del 15 set. 2009, in vigore dal 1° ott. 2009
@@ -2324,16 +2308,20 @@ Nuovo testo giusta il n. I dell’O del DFAE del 19 nov. 2015, in vigore dal 1°
 Correzione del 22 dic. 2015 (RU 2015 5921).
 Nuovo testo giusta il n. I dell’O del DFAE del 15 set. 2009, in vigore dal 1° ott. 2009
 (RU 2009 4705).
-Nuovo testo giusta il n. I dell’O del DFAE del 15 set. 2009, in vigore dal 1° ott. 2009
-(RU 2009 4705).
-Nuovo testo giusta il n. I dell’O del DFAE del 15 set. 2009, in vigore dal 1° ott. 2009
-(RU 2009 4705).
 
 O sul personale federale. O del DFAE
 
-Art. 104154
-
 172.220.111.343.3
+
+Sezione 11: Importo forfettario per la tutela degli interessi152
+Art. 103153
+
+Diritto
+(art. 82 cpv. 3 lett. c OPers)
+
+Gli impiegati che devono assumere compiti di tutela degli interessi ricevono un
+importo forfettario per le relative spese.
+Art. 104154
 
 Importo forfettario
 (art. 82 cpv. 3 lett. c OPers)
@@ -2363,31 +2351,19 @@ importi.157
 capiposto secondo la classe di funzione 1 (categorie I–IV). Essi stessi assegnano,
 fatto salvo il capoverso 4, agli impiegati incaricati della tutela degli interessi una
 delle classi di funzione 2–6 secondo l’allegato 4.158
-3 La DR istituisce un servizio di conciliazione. Quest’ultimo può essere adito in caso
 
-di controversie nell’assegnazione degli importi forfettari per la tutela degli interessi.
-Deve essere rispettata la via di servizio.
-4 All’importo forfettario per la tutela degli interessi secondo l’allegato 4 si applicano
-
-le seguenti disposizioni:
-
+152
+153
 154
 155
 156
 157
 158
-159
 
-a.
-
-la classe di funzione 2 è riservata ai supplenti dei capimissione delle rappresentanze diplomatiche della categoria D5;
-
-b.
-
-i capimissione e i capiposto ricevono dalla DR una raccomandazione relativa
-all’assegnazione delle classi di funzione 3–6 per funzione e per categoria di
-rappresentanza all’estero.159
-
+Nuovo testo giusta il n. I dell’O del DFAE del 15 set. 2009, in vigore dal 1° ott. 2009
+(RU 2009 4705).
+Nuovo testo giusta il n. I dell’O del DFAE del 15 set. 2009, in vigore dal 1° ott. 2009
+(RU 2009 4705).
 Nuovo testo giusta il n. I dell’O del DFAE del 19 nov. 2015, in vigore dal 1° gen. 2016
 (RU 2015 4897).
 Abrogato dal n. I dell’O del DFAE del 19 nov. 2015, con effetto dal 1° gen. 2016
@@ -2398,15 +2374,31 @@ Nuovo testo giusta il n. I dell’O del DFAE del 29 nov. 2013, in vigore dal 1°
 (RU 2013 4569).
 Nuovo testo giusta il n. I dell’O del DFAE del 19 nov. 2015, in vigore dal 1° gen. 2016
 (RU 2015 4897).
-Nuovo testo giusta il n. I dell’O del DFAE del 19 nov. 2015, in vigore dal 1° gen. 2016
-(RU 2015 4897).
 
 35
 
 172.220.111.343.3
-Art. 107
 
 Consiglio federale e Amministrazione federale
+
+3 La DR istituisce un servizio di conciliazione. Quest’ultimo può essere adito in caso
+
+di controversie nell’assegnazione degli importi forfettari per la tutela degli interessi.
+Deve essere rispettata la via di servizio.
+4 All’importo forfettario per la tutela degli interessi secondo l’allegato 4 si applicano
+
+le seguenti disposizioni:
+a.
+
+la classe di funzione 2 è riservata ai supplenti dei capimissione delle rappresentanze diplomatiche della categoria D5;
+
+b.
+
+i capimissione e i capiposto ricevono dalla DR una raccomandazione relativa
+all’assegnazione delle classi di funzione 3–6 per funzione e per categoria di
+rappresentanza all’estero.159
+
+Art. 107
 
 Riduzione e restituzione
 
@@ -2434,7 +2426,24 @@ OPers.
 2 Un potere d’acquisto negativo è compensato con lo stipendio e le prestazioni di cui
 al capoverso 1.
 
+159
+
+Nuovo testo giusta il n. I dell’O del DFAE del 19 nov. 2015, in vigore dal 1° gen. 2016
+(RU 2015 4897).
+160 Nuovo testo giusta il n. I dell’O del DFAE del 19 nov. 2015, in vigore dal 1° gen. 2016
+(RU 2015 4897).
+161 Nuovo testo giusta il n. I dell’O del DFAE del 28 set. 2005, in vigore dal 1° nov. 2005
+(RU 2005 4703).
+162 Nuovo testo giusta il n. I dell’O del DFAE del 14 giu. 2013, in vigore dal 1° lug. 2013
+(RU 2013 1771).
+
+36
+
+O sul personale federale. O del DFAE
+
 Art. 109
+
+172.220.111.343.3
 
 Verifica dei prezzi
 (art. 83 OPers)
@@ -2453,23 +2462,7 @@ corrisponde a 100 punti.
 2 In caso di divergenze dal valore dell’indice della città di Berna, il potere d’acquisto
 
 deve essere compensato conformemente all’allegato 5.
-
-160
-
-Nuovo testo giusta il n. I dell’O del DFAE del 19 nov. 2015, in vigore dal 1° gen. 2016
-(RU 2015 4897).
-161 Nuovo testo giusta il n. I dell’O del DFAE del 28 set. 2005, in vigore dal 1° nov. 2005
-(RU 2005 4703).
-162 Nuovo testo giusta il n. I dell’O del DFAE del 14 giu. 2013, in vigore dal 1° lug. 2013
-(RU 2013 1771).
-
-36
-
-O sul personale federale. O del DFAE
-
 Art. 111
-
-172.220.111.343.3
 
 Modifiche
 (art. 83 OPers)
@@ -2516,9 +2509,22 @@ d.
 
 impiegato coniugato con figli.
 
-3 La deduzione forfettaria per i minori costi ammonta al 70 per cento dell’importo
+163
 
+Abrogato dal n. I dell’O del DFAE del 28 set. 2005, con effetto dal 1° nov. 2005
+(RU 2005 4703).
+164 Nuovo testo giusta il n. I dell’O del DFAE del 28 set. 2005, in vigore dal 1° nov. 2005
+(RU 2005 4703).
+
+37
+
+172.220.111.343.3
+
+Consiglio federale e Amministrazione federale
+
+3 La deduzione forfettaria per i minori costi ammonta al 70 per cento dell’importo
 calcolato secondo il capoverso 1.
+
 Art. 113
 
 Calcolo individuale
@@ -2530,22 +2536,6 @@ formemente all’articolo 112 capoverso 3 risulta più elevato dell’importo ch
 impiegati dovrebbero versare in quanto contribuenti nella città di Berna per le
 imposte cantonali e comunali sul loro reddito complessivo, può essere chiesta una
 correzione fornendo le relative prove.165
-
-163
-
-Abrogato dal n. I dell’O del DFAE del 28 set. 2005, con effetto dal 1° nov. 2005
-(RU 2005 4703).
-164 Nuovo testo giusta il n. I dell’O del DFAE del 28 set. 2005, in vigore dal 1° nov. 2005
-(RU 2005 4703).
-165 Nuovo testo giusta il n. I dell’O del DFAE del 14 giu. 2013, in vigore dal 1° lug. 2013
-(RU 2013 1771).
-
-37
-
-172.220.111.343.3
-
-Consiglio federale e Amministrazione federale
-
 2 Una correzione della deduzione per i minori costi dovuti all’esenzione fiscale ha
 
 luogo dopo la presentazione di una decisione di tassazione definitiva dell’imposta
@@ -2590,6 +2580,22 @@ Restituzione
 ed entro quattro anni al massimo.167
 2 In caso di vendita dell’oggetto per il quale il prestito era stato concesso il debito
 residuo diventa immediatamente esigibile.
+
+165
+
+Nuovo testo giusta il n. I dell’O del DFAE del 14 giu. 2013, in vigore dal 1° lug. 2013
+(RU 2013 1771).
+166 Nuovo testo giusta il n. I dell’O del DFAE del 24 ott. 2008, in vigore dal 1° gen. 2009
+(RU 2008 4959).
+167 Nuovo testo giusta il n. I dell’O del DFAE del 28 set. 2005, in vigore dal 1° nov. 2005
+(RU 2005 4703).
+
+38
+
+O sul personale federale. O del DFAE
+
+172.220.111.343.3
+
 3 In caso di risoluzione del contratto di locazione per il quale era stato concesso un
 
 prestito per il deposito della pigione, il debito diventa immediatamente esigibile
@@ -2597,23 +2603,6 @@ dopo la restituzione del deposito compresi gli eventuali interessi.168
 4 In caso di decesso la DR può, eccezionalmente, rinunciare alla restituzione del
 
 debito residuo e degli interessi maturati.169
-
-166
-
-Nuovo testo giusta il n. I dell’O del DFAE del 24 ott. 2008, in vigore dal 1° gen. 2009
-(RU 2008 4959).
-167 Nuovo testo giusta il n. I dell’O del DFAE del 28 set. 2005, in vigore dal 1° nov. 2005
-(RU 2005 4703).
-168 Nuovo testo giusta il n. I dell’O del DFAE del 28 set. 2005, in vigore dal 1° nov. 2005
-(RU 2005 4703).
-169 Nuovo testo giusta il n. I dell’O del DFAE del 9 mar. 2014, in vigore dal 1° apr. 2014
-(RU 2014 691).
-
-38
-
-O sul personale federale. O del DFAE
-
-172.220.111.343.3
 
 Capitolo 9: Persone di accompagnamento
 Sezione 1: Dichiarazione di convivenza
@@ -2641,24 +2630,18 @@ momento in cui il partner precedente abbandona la comunione domestica.172
 delle spese di cui all’articolo 120 è versato anche agli impiegati che crescono da soli
 uno o più figli e che hanno diritto all’assegno familiare per i figli che vivono nella
 loro economia domestica.174
-5 Le assenze delle persone di accompagnamento in comunione domestica superiori a
-
-90 giorni per calendario civile devono essere comunicate alla DR.175
-Art. 118176
-
-Fine del diritto
-(art. 114 cpv. 3 OPers)
-
-Il diritto a supplementi per le persone di accompagnamento si estingue alla fine del
-mese nel quale le condizioni per questo statuto non sono più soddisfatte.
+168
+169
 170
 171
 172
 173
 174
-175
-176
 
+Nuovo testo giusta il n. I dell’O del DFAE del 28 set. 2005, in vigore dal 1° nov. 2005
+(RU 2005 4703).
+Nuovo testo giusta il n. I dell’O del DFAE del 9 mar. 2014, in vigore dal 1° apr. 2014
+(RU 2014 691).
 Nuovo testo giusta il n. I dell’O del DFAE del 9 mar. 2014, in vigore dal 1° apr. 2014
 (RU 2014 691).
 Nuovo testo giusta il n. I dell’O del DFAE del 29 nov. 2013, in vigore dal 1° gen. 2014
@@ -2669,17 +2652,24 @@ Abrogato dal n. I dell’O del DFAE del 29 nov. 2013, con effetto dal 1° gen. 2
 (RU 2013 4569).
 Nuovo testo giusta il n. I dell’O del DFAE del 24 ott. 2008, in vigore dal 1° gen. 2009
 (RU 2008 4959).
-Introdotto dal n. I dell’O del DFAE del 15 set. 2009 (RU 2009 4705). Nuovo testo giusta
-il n. I dell’O del DFAE del 9 mar. 2014, in vigore dal 1° apr. 2014 (RU 2014 691).
-Nuovo testo giusta il n. I dell’O del DFAE del 15 set. 2009, in vigore dal 1° ott. 2009
-(RU 2009 4705).
 
 39
 
 172.220.111.343.3
-Art. 119177
 
 Consiglio federale e Amministrazione federale
+
+5 Le assenze delle persone di accompagnamento in comunione domestica superiori a
+
+90 giorni per calendario civile devono essere comunicate alla DR.175
+Art. 118176
+
+Fine del diritto
+(art. 114 cpv. 3 OPers)
+
+Il diritto a supplementi per le persone di accompagnamento si estingue alla fine del
+mese nel quale le condizioni per questo statuto non sono più soddisfatte.
+Art. 119177
 
 Supplementi per le persone di accompagnamento sulle indennità per
 inconvenienti connessi al lavoro e per mobilità
@@ -2713,7 +2703,36 @@ partecipano ai compiti di tutela degli interessi in base a un accordo.181
 3 Per la riduzione e la restituzione del supplemento si applica per analogia l’arti-
 
 colo 107 capoverso 1.182
+175
+176
+177
+178
+179
+180
+181
+
+40
+
+Introdotto dal n. I dell’O del DFAE del 15 set. 2009 (RU 2009 4705). Nuovo testo giusta
+il n. I dell’O del DFAE del 9 mar. 2014, in vigore dal 1° apr. 2014 (RU 2014 691).
+Nuovo testo giusta il n. I dell’O del DFAE del 15 set. 2009, in vigore dal 1° ott. 2009
+(RU 2009 4705).
+Nuovo testo giusta il n. I dell’O del DFAE del 28 set. 2005, in vigore dal 1° nov. 2005
+(RU 2005 4703).
+Nuovo testo giusta il n. I dell’O del DFAE del 24 ott. 2008, in vigore dal 1° gen. 2009
+(RU 2008 4959).
+Nuovo testo giusta il n. I dell’O del DFAE del 16 nov. 2014, in vigore dal 1° gen. 2015
+(RU 2014 4453).
+Nuovo testo giusta il n. I dell’O del DFAE del 15 set. 2009, in vigore dal 1° ott. 2009
+(RU 2009 4705).
+Nuovo testo giusta il n. I dell’O del DFAE del 15 set. 2009, in vigore dal 1° ott. 2009
+(RU 2009 4705).
+
+O sul personale federale. O del DFAE
+
 Art. 122
+
+172.220.111.343.3
 
 Prestazioni in caso di malattia
 (art. 86, 114 cpv. 3 OPers)
@@ -2725,32 +2744,6 @@ sone di accompagnamento sono assunti dal DFAE.
 
 pagnamento possono essere disciplinati nel quadro dei contratti di assicurazione
 collettiva di cui all’articolo 86 capoverso 2 OPers.
-
-177
-178
-179
-180
-181
-182
-
-40
-
-Nuovo testo giusta il n. I dell’O del DFAE del 28 set. 2005, in vigore dal 1° nov. 2005
-(RU 2005 4703).
-Nuovo testo giusta il n. I dell’O del DFAE del 24 ott. 2008, in vigore dal 1° gen. 2009
-(RU 2008 4959).
-Nuovo testo giusta il n. I dell’O del DFAE del 16 nov. 2014, in vigore dal 1° gen. 2015
-(RU 2014 4453).
-Nuovo testo giusta il n. I dell’O del DFAE del 15 set. 2009, in vigore dal 1° ott. 2009
-(RU 2009 4705).
-Nuovo testo giusta il n. I dell’O del DFAE del 15 set. 2009, in vigore dal 1° ott. 2009
-(RU 2009 4705).
-Nuovo testo giusta il n. I dell’O del DFAE del 19 nov. 2015, in vigore dal 1° gen. 2016
-(RU 2015 4897).
-
-O sul personale federale. O del DFAE
-
-172.220.111.343.3
 
 Sezione 3: Partecipazione alle spese per la previdenza professionale
 Art. 123
@@ -2790,6 +2783,24 @@ Entità del contributo
 
 sotto forma di rendita fino a 18 000 franchi l’anno, il DFAE contribuisce a far fronte
 alle spese per la sua previdenza professionale con un importo di 7400 franchi.
+
+182
+
+Nuovo testo giusta il n. I dell’O del DFAE del 19 nov. 2015, in vigore dal 1° gen. 2016
+(RU 2015 4897).
+183 Abrogata dal n. I dell’O del DFAE del 29 nov. 2013, con effetto dal 1° gen. 2014
+(RU 2013 4569).
+184 Introdotto dal n. I dell’O del DFAE del 28 set. 2005 (RU 2005 4703). Nuovo testo giusta
+il n. I dell’O del DFAE del 16 nov. 2014, in vigore dal 1° gen. 2015 (RU 2014 4453).
+185 Nuovo testo giusta il n. I dell’O del DFAE del 29 nov. 2013, in vigore dal 1° gen. 2014
+(RU 2013 4569).
+
+41
+
+172.220.111.343.3
+
+Consiglio federale e Amministrazione federale
+
 2 Se il reddito da attività lucrativa o sotto forma di rendita della persona di accom-
 
 pagnamento supera i 47 000 franchi l’anno, il DFAE non contribuisce alle spese
@@ -2805,22 +2816,6 @@ Fine della partecipazione alle spese
 
 La persona di accompagnamento non ha più diritto a ricevere una partecipazione alle
 spese per la previdenza professionale se:
-
-183
-
-Abrogata dal n. I dell’O del DFAE del 29 nov. 2013, con effetto dal 1° gen. 2014
-(RU 2013 4569).
-184 Introdotto dal n. I dell’O del DFAE del 28 set. 2005 (RU 2005 4703). Nuovo testo giusta
-il n. I dell’O del DFAE del 16 nov. 2014, in vigore dal 1° gen. 2015 (RU 2014 4453).
-185 Nuovo testo giusta il n. I dell’O del DFAE del 29 nov. 2013, in vigore dal 1° gen. 2014
-(RU 2013 4569).
-
-41
-
-172.220.111.343.3
-
-Consiglio federale e Amministrazione federale
-
 a.186 l’impiegato ai sensi dell’articolo 1 capoverso 1 è rimasto in servizio in Svizzera per otto anni di seguito e non ha luogo alcun trasferimento all’estero;
 b.
 
@@ -2845,20 +2840,28 @@ loro.188
 
 domestica.189
 
+186
+
+Nuovo testo giusta il n. I dell’O del DFAE del 16 nov. 2014, in vigore dal 1° gen. 2015
+(RU 2014 4453).
+187 Nuovo testo giusta il n. I dell’O del DFAE del 24 ott. 2008, in vigore dal 1° gen. 2009
+(RU 2008 4959).
+188 Nuovo testo giusta il n. I dell’O del DFAE del 19 nov. 2015, in vigore dal 1° gen. 2016
+(RU 2015 4897).
+189 Nuovo testo giusta il n. I dell’O del DFAE del 24 ott. 2008, in vigore dal 1° gen. 2009
+(RU 2008 4959).
+
+42
+
+O sul personale federale. O del DFAE
+
+172.220.111.343.3
+
 Sezione 1a:190
 Contributi per la custodia di bambini complementare alla famiglia
 Art. 127a
 Per la custodia di bambini complementare alla famiglia si applicano per analogia gli
 articoli 75a e 75b OPers, se il bambino è custodito:
-
-186
-187
-188
-189
-190
-
-42
-
 a.
 
 in una struttura destinata alla custodia di bambini come strutture d’accoglienza per l’infanzia o scuole dell’infanzia;
@@ -2867,22 +2870,7 @@ b.
 
 presso genitori diurni; o
 
-Nuovo testo giusta il n. I dell’O del DFAE del 16 nov. 2014, in vigore dal 1° gen. 2015
-(RU 2014 4453).
-Nuovo testo giusta il n. I dell’O del DFAE del 24 ott. 2008, in vigore dal 1° gen. 2009
-(RU 2008 4959).
-Nuovo testo giusta il n. I dell’O del DFAE del 19 nov. 2015, in vigore dal 1° gen. 2016
-(RU 2015 4897).
-Nuovo testo giusta il n. I dell’O del DFAE del 24 ott. 2008, in vigore dal 1° gen. 2009
-(RU 2008 4959).
-Introdotta dal n. I dell’O del DFAE del 13 ago. 2012, in vigore dal 1° set. 2012
-(RU 2012 4245).
-
-O sul personale federale. O del DFAE
-
 c.
-
-172.220.111.343.3
 
 da persone private con le quali sussiste un rapporto di lavoro disciplinato dal
 diritto locale.
@@ -2927,6 +2915,21 @@ Inizio e fine dei contributi alle spese di formazione
 
 zione scolastica obbligatoria, ma al più presto per l’anno in cui il figlio compie il
 4° anno di età.
+190
+
+Introdotta dal n. I dell’O del DFAE del 13 ago. 2012, in vigore dal 1° set. 2012
+(RU 2012 4245).
+191 Nuovo testo giusta il n. I dell’O del DFAE del 28 set. 2005, in vigore dal 1° nov. 2005
+(RU 2005 4703).
+192 Introdotto dal n. I dell’O del DFAE del 19 nov. 2015, in vigore dal 1° gen. 2016
+(RU 2015 4897).
+
+43
+
+172.220.111.343.3
+
+Consiglio federale e Amministrazione federale
+
 2 I contributi alle spese di formazione sono accordati fino al conseguimento della
 
 maturità o di un diploma equivalente, fino al termine della prima formazione professionale, del primo ciclo di studi universitari o alla conclusione della formazione
@@ -2938,21 +2941,6 @@ Contributi alle spese di formazione in Svizzera
 
 Gli impiegati soggetti all’obbligo di trasferimento possono ricevere contributi alle
 spese di formazione anche in Svizzera al termine o in vista dell’impiego all’estero.
-
-191
-
-Nuovo testo giusta il n. I dell’O del DFAE del 28 set. 2005, in vigore dal 1° nov. 2005
-(RU 2005 4703).
-192 Introdotto dal n. I dell’O del DFAE del 19 nov. 2015, in vigore dal 1° gen. 2016
-(RU 2015 4897).
-193 Nuovo testo giusta il n. I dell’O del DFAE del 16 nov. 2014, in vigore dal 1° gen. 2015
-(RU 2014 4453).
-
-43
-
-172.220.111.343.3
-
-Consiglio federale e Amministrazione federale
 
 Sezione 3: Risarcimento di danni
 Art. 131
@@ -2992,7 +2980,21 @@ per luoghi d’impiego con meno di 65 punti: 4 anni.
 dono in considerazione la loro formazione, l’esperienza e l’idoneità per la funzione
 prevista come pure il loro stato di salute. Se possibile si tiene conto anche dello stato
 di salute della persona di accompagnamento come pure delle possibilità di formazione esistenti per i figli.
+193
+
+Nuovo testo giusta il n. I dell’O del DFAE del 16 nov. 2014, in vigore dal 1° gen. 2015
+(RU 2014 4453).
+194 L del 24 mar. 2000 sul personale federale (RS 172.220.1)
+195 Nuovo testo giusta il n. I dell’O del DFAE del 14 giu. 2013, in vigore dal 1° lug. 2013
+(RU 2013 1771).
+
+44
+
+O sul personale federale. O del DFAE
+
 Art. 133
+
+172.220.111.343.3
 
 Comportamento nel luogo d’impiego
 
@@ -3005,21 +3007,7 @@ delle autorità svizzere, segnatamente sulla politica estera.
 
 pregiudichino l’esercizio della loro funzione e non danneggino gli interessi della
 Svizzera.
-
-194
-195
-
-44
-
-L del 24 mar. 2000 sul personale federale (RS 172.220.1)
-Nuovo testo giusta il n. I dell’O del DFAE del 14 giu. 2013, in vigore dal 1° lug. 2013
-(RU 2013 1771).
-
-O sul personale federale. O del DFAE
-
 Art. 134
-
-172.220.111.343.3
 
 Privilegi e immunità
 
@@ -3064,12 +3052,6 @@ sceglierlo liberamente.
 
 dell’alloggio oppure rifiutare un alloggio se esso non soddisfa i requisiti di sicurezza
 o la funzione degli impiegati loro subordinati.198
-Art. 138199
-
-Versamento dello stipendio in valuta locale
-
-La DR può emanare prescrizioni particolari per le rappresentanze all’estero concernenti il versamento dello stipendio nella valuta corrente nel luogo d’impiego agli
-impiegati retribuiti in franchi svizzeri.
 
 196
 
@@ -3079,15 +3061,19 @@ Nuovo testo giusta il n. I dell’O del DFAE del 29 nov. 2013, in vigore dal 1°
 (RU 2014 691).
 198 Nuovo testo giusta il n. I dell’O del DFAE del 29 nov. 2013, in vigore dal 1° gen. 2014
 (RU 2013 4569).
-199 Nuovo testo giusta il n. I dell’O del DFAE del 9 mar. 2014, in vigore dal 1° apr. 2014
-(RU 2014 691).
 
 45
 
 172.220.111.343.3
-Art. 139
+Art. 138199
 
 Consiglio federale e Amministrazione federale
+
+Versamento dello stipendio in valuta locale
+
+La DR può emanare prescrizioni particolari per le rappresentanze all’estero concernenti il versamento dello stipendio nella valuta corrente nel luogo d’impiego agli
+impiegati retribuiti in franchi svizzeri.
+Art. 139
 
 Viaggi in Stati con i quali la Svizzera non intrattiene rapporti
 diplomatici
@@ -3128,9 +3114,7 @@ Obbligo di notifica
 
 Gli impiegati notificano al servizio competente:200
 
-200
-
-46
+199
 
 a.
 
@@ -3141,16 +3125,20 @@ b.
 le pubblicazioni, le conferenze e le dichiarazioni pubbliche durante il servizio all’estero, non effettuate per lavoro, qualora riguardino la politica estera
 della Svizzera o l’attività del DFAE;
 
-c.
-
-l’abbandono dello Stato di residenza.
-
-Nuovo testo giusta il n. I dell’O del DFAE del 24 ott. 2008, in vigore dal 1° gen. 2009
+Nuovo testo giusta il n. I dell’O del DFAE del 9 mar. 2014, in vigore dal 1° apr. 2014
+(RU 2014 691).
+200 Nuovo testo giusta il n. I dell’O del DFAE del 24 ott. 2008, in vigore dal 1° gen. 2009
 (RU 2008 4959).
+
+46
 
 O sul personale federale. O del DFAE
 
+c.
+
 172.220.111.343.3
+
+l’abbandono dello Stato di residenza.
 
 Art. 143201
 Art. 144
@@ -3206,8 +3194,7 @@ Obbligo di testimoniare
 (art. 94 OPers)
 
 Gli impiegati o le persone di accompagnamento, che devono fare una deposizione
-davanti a un organo di assistenza giudiziaria dello Stato di residenza che presupponga la rinuncia all’immunità diplomatica o consolare, sono tenuti a chiedere
-un’autorizzazione.
+davanti a un organo di assistenza giudiziaria dello Stato di residenza che presup-
 
 201
 
@@ -3219,6 +3206,9 @@ Abrogato dal n. I dell’O del DFAE del 14 giu. 2013, con effetto dal 1° lug. 2
 172.220.111.343.3
 
 Consiglio federale e Amministrazione federale
+
+ponga la rinuncia all’immunità diplomatica o consolare, sono tenuti a chiedere
+un’autorizzazione.
 
 Capitolo 12: Procedura, opposizioni e ricorsi
 Sezione 1: Procedura di obiezione in caso di trasferimenti
@@ -3279,8 +3269,6 @@ Nuovo testo giusta il n. I dell’O del DFAE del 14 giu. 2013, in vigore dal 1°
 204 RS 172.220.111.31
 205 Nuovo testo giusta il n. I dell’O del DFAE del 29 nov. 2013, in vigore dal 1° gen. 2014
 (RU 2013 4569).
-206 Introdotto dal n. I dell’O del DFAE del 24 ott. 2008 (RU 2008 4959). Nuovo testo giusta
-il n. I dell’O del DFAE del 29 nov. 2013, in vigore dal 1° gen. 2014 (RU 2013 4569).
 
 48
 
@@ -3329,22 +3317,15 @@ per gli altri impiegati mediante una decisione della DR.
 
 Art. 154 e 155211
 
-Capitolo 13: Disposizioni finali
-Sezione 1: Istruzioni
-Art. 156
-
-…212
-
-La DR emana istruzioni nei seguenti settori:
-a.
+206
 207
 208
 209
 210
 211
-212
 
-valutazione del personale (art. 10 segg.);
+Introdotto dal n. I dell’O del DFAE del 24 ott. 2008 (RU 2008 4959). Nuovo testo giusta
+il n. I dell’O del DFAE del 29 nov. 2013, in vigore dal 1° gen. 2014 (RU 2013 4569).
 Nuovo testo giusta il n. I dell’O del DFAE del 29 nov. 2013, in vigore dal 1° gen. 2014
 (RU 2013 4569).
 RS 172.220.111.31
@@ -3354,14 +3335,23 @@ Abrogato dal n. I dell’O del DFAE del 14 giu. 2013, con effetto dal 1° lug. 2
 (RU 2013 1771).
 Abrogati dal n. I dell’O del DFAE del 14 giu. 2013, con effetto dal 1° lug. 2013
 (RU 2013 1771).
-Abrogata dal n. I dell’O del DFAE del 29 nov. 2013, con effetto dal 1° gen. 2014
-(RU 2013 4569).
 
 49
 
 172.220.111.343.3
 
 Consiglio federale e Amministrazione federale
+
+Capitolo 13: Disposizioni finali
+Sezione 1: Istruzioni
+Art. 156
+
+…212
+
+La DR emana istruzioni nei seguenti settori:
+a.
+
+valutazione del personale (art. 10 segg.);
 
 b.
 
@@ -3413,7 +3403,7 @@ contributo alla locazione di alloggi (art. 100);
 
 q.217 rimborso per la tutela degli interessi (art. 101 segg.);
 r.218 importi forfettari per la tutela degli interessi (art. 103 segg.);
-
+212
 213
 214
 215
@@ -3422,6 +3412,25 @@ r.218 importi forfettari per la tutela degli interessi (art. 103 segg.);
 218
 
 50
+
+Abrogata dal n. I dell’O del DFAE del 29 nov. 2013, con effetto dal 1° gen. 2014
+(RU 2013 4569).
+Abrogata dal n. I dell’O del DFAE del 29 nov. 2013, con effetto dal 1° gen. 2014
+(RU 2013 4569).
+Nuovo testo giusta il n. I dell’O del DFAE del 29 nov. 2013, in vigore dal 1° gen. 2014
+(RU 2013 4569).
+Nuovo testo giusta il n. I dell’O del DFAE del 29 nov. 2013, in vigore dal 1° gen. 2014
+(RU 2013 4569).
+Nuovo testo giusta il n. I dell’O del DFAE del 19 nov. 2015, in vigore dal 1° gen. 2016
+(RU 2015 4897).
+Nuovo testo giusta il n. I dell’O del DFAE del 15 set. 2009, in vigore dal 1° ott. 2009
+(RU 2009 4705).
+Nuovo testo giusta il n. I dell’O del DFAE del 15 set. 2009, in vigore dal 1° ott. 2009
+(RU 2009 4705).
+
+O sul personale federale. O del DFAE
+
+172.220.111.343.3
 
 s.
 
@@ -3445,24 +3454,7 @@ w.
 
 contributi alle spese di formazione (art. 128 segg.);
 
-Abrogata dal n. I dell’O del DFAE del 29 nov. 2013, con effetto dal 1° gen. 2014
-(RU 2013 4569).
-Nuovo testo giusta il n. I dell’O del DFAE del 29 nov. 2013, in vigore dal 1° gen. 2014
-(RU 2013 4569).
-Nuovo testo giusta il n. I dell’O del DFAE del 29 nov. 2013, in vigore dal 1° gen. 2014
-(RU 2013 4569).
-Nuovo testo giusta il n. I dell’O del DFAE del 19 nov. 2015, in vigore dal 1° gen. 2016
-(RU 2015 4897).
-Nuovo testo giusta il n. I dell’O del DFAE del 15 set. 2009, in vigore dal 1° ott. 2009
-(RU 2009 4705).
-Nuovo testo giusta il n. I dell’O del DFAE del 15 set. 2009, in vigore dal 1° ott. 2009
-(RU 2009 4705).
-
-O sul personale federale. O del DFAE
-
 x.
-
-172.220.111.343.3
 
 regolamento interno e responsabilità civile per l’utilizzo di alloggi di servizio (art. 136).
 
@@ -3501,16 +3493,6 @@ Mantenimento della classe di stipendio in corso
 
 fatto salvo l’articolo 34 capoverso 2 e fino al loro prossimo trasferimento, se la loro
 funzione descritta nell’allegato 2 riceve una valutazione inferiore.
-2 Impiegati del servizio consolare, che all’entrata in vigore della presente ordinanza
-
-rientrano nelle classi di stipendio 10, 17, 21 e 25, mantengono tali classi di stipendio
-fino alla promozione successiva.
-Art. 160225
-
-Disposizioni transitorie relative alla modifica del 14 giugno 2013
-
-Per gli impiegati del DFAE soggetti all’obbligo di trasferimento e il personale della
-DSC soggetto a rotazione, che in virtù dell’articolo 8 capoverso 2 dell’ordinanza del
 
 219
 220
@@ -3526,8 +3508,6 @@ Non pubblicato nella RU.
 Le mod. possono essere consultate alla RU 2002 2917.
 Abrogato dal n. I dell’O del DFAE del 14 giu. 2013, con effetto dal 1° lug. 2013
 (RU 2013 1771).
-225 Nuovo testo giusta il n. I dell’O del DFAE del 14 giu. 2013, in vigore dal 1° lug. 2013
-(RU 2013 1771).
 
 51
 
@@ -3535,6 +3515,16 @@ Abrogato dal n. I dell’O del DFAE del 14 giu. 2013, con effetto dal 1° lug. 2
 
 Consiglio federale e Amministrazione federale
 
+2 Impiegati del servizio consolare, che all’entrata in vigore della presente ordinanza
+
+rientrano nelle classi di stipendio 10, 17, 21 e 25, mantengono tali classi di stipendio
+fino alla promozione successiva.
+Art. 160225
+
+Disposizioni transitorie relative alla modifica del 14 giugno 2013
+
+Per gli impiegati del DFAE soggetti all’obbligo di trasferimento e il personale della
+DSC soggetto a rotazione, che in virtù dell’articolo 8 capoverso 2 dell’ordinanza del
 20 febbraio 2013226 concernente il pensionamento in particolari categorie di personale hanno richiesto il pensionamento anticipato secondo il diritto anteriore, continuano ad essere applicabili gli articoli 22–25, 158 e l’allegato 1227 del diritto anteriore.
 Art. 161228
 
@@ -3566,30 +3556,43 @@ modifica del 16 novembre 2014.
 
 soggetto a rotazione secondo l’articolo 3 lettera f del diritto anteriore, per quanto sia
 soggetto all’obbligo di trasferimento secondo il nuovo diritto, sono computati come
-trasferimenti gli impieghi svolti all’estero nei quattro anni precedenti l’entrata in
-vigore della modifica del 16 novembre 2014.
-
-Sezione 4: Entrata in vigore
-Art. 162
-1 La presente ordinanza entra in vigore il 1° ottobre 2002 fatti salvi i capoversi 2 e 3.
-
+225
 226
 227
 228
+229
 
+52
+
+Nuovo testo giusta il n. I dell’O del DFAE del 14 giu. 2013, in vigore dal 1° lug. 2013
+(RU 2013 1771).
 RS 172.220.111.35
 RU 2002 2917, 2005 4703, 2009 4705
 Nuovo testo giusta il n. I dell’O del DFAE del 29 nov. 2013, in vigore dal 1° gen. 2014
 (RU 2013 4569).
-229 Introdotto dal n. I dell’O del DFAE del 6 ago. 2008 (RU 2008 3935). Nuovo testo giusta
+Introdotto dal n. I dell’O del DFAE del 6 ago. 2008 (RU 2008 3935). Nuovo testo giusta
 il n. I dell’O del DFAE del 16 nov. 2014, in vigore dal 1° gen. 2015 (RU 2014 4453).
-
-52
 
 O sul personale federale. O del DFAE
 
 172.220.111.343.3
 
+trasferimenti gli impieghi svolti all’estero nei quattro anni precedenti l’entrata in
+vigore della modifica del 16 novembre 2014.
+Art. 161b230
+
+Disposizioni transitorie della modifica del 3 maggio 2018: diritto
+applicabile
+
+1 ...
+2 Gli impiegati dei servizi di carriera secondo l’articolo 2 capoverso 2 O-OPers-
+
+DFAE nella versione del 1° gennaio 2017 ricevono entro il 1° gennaio 2019 un
+nuovo contratto di lavoro scritto secondo l’articolo 8 LPers231.
+
+Sezione 4: Entrata in vigore
+Art. 162
+1 La presente ordinanza entra in vigore il 1° ottobre 2002 fatti salvi i capoversi 2 e 3.
 2 Gli articoli 26 capoverso 3, 108 capoverso 1 lettera a e 112 capoverso 4 entrano in
 
 vigore il 1° gennaio 2003.
@@ -3620,16 +3623,21 @@ Allegato 5:
 
 Adeguamento al potere d’acquisto (art. 110)
 
+230
+
+Introdotto dal n. I dell’O del DFAE del 3 mag. 2018, in vigore dal 1° giu. 2018 per il cpv.
+2 e dal 1° gen. 2019 per il cpv. 2 (RU 2018 1867).
+231 RS 172.220.1
+
 53
 
 172.220.111.343.3
 
 Consiglio federale e Amministrazione federale
 
-Allegato 1230
-…
+Allegato 1232
 
-230
+232
 
 54
 
@@ -3639,7 +3647,7 @@ Abrogato dal n. II dell’O del DFAE del 14 giu. 2013, con effetto dal 1° lug. 
 O sul personale federale. O del DFAE
 
 172.220.111.343.3
-Allegato 2231
+Allegato 2233
 (art. 27 e 34)
 
 Valutazione della funzione nei servizi di carriera
@@ -3708,7 +3716,7 @@ Z1
 Funzione di direzione alla centrale nel settore della tutela degli interessi
 diplomatici sul piano politico, economico, culturale o altro e con ambito di
 
-231
+233
 
 Nuovo testo giusta il n. II dell’O del DFAE del 29 nov. 2013 (RU 2013 4569). Aggiornato dal n. II cpv. 1 dell’O del DFAE del 19 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015
 4897).
@@ -4454,18 +4462,15 @@ servizio è all’estero la durata
 del congedo può essere aumentata, in casi motivati, di
 al massimo quatto giorni.
 
-Trasloco in occasione del trasferimento in un
-altro Paese
+Trasloco in occasione del trasferimento in un altro Paese
 
 Disbrigo di affari inde- Fino a 5 giorni
 rogabili (ad es. accom- per anno civile
 pagnamento dei figli dal
 medico, a scuola, ecc.)
-Sistemazione degli
-2 giorni
-affari personali e preparazione della partenza
-per il nuovo luogo di
-servizio
+Sistemazione degli af2 giorni
+fari personali e preparazione della partenza per
+il nuovo luogo di servizio
 
 Ricerca di un nuovo
 alloggio
@@ -4477,8 +4482,7 @@ Trasloco in un’abitazione o in una camera
 non ammobiliate se il
 trasloco avviene entro
 due anni
-Sistemazione degli
-affari personali e preparazione della partenza
+Sistemazione degli affari personali e preparazione della partenza
 
 Fino a 3 giorni
 
@@ -4503,8 +4507,7 @@ Fino a 3 giorni
 Motivo
 
 Partecipazione a
-concorsi di
-ammissione
+concorsi di ammissione
 
 Consiglio federale e Amministrazione federale
 
@@ -4513,25 +4516,21 @@ Più precisamente
 Diritto a
 
 Sopralluogo
-dell’abitazione di
-servizio assegnata
+dell’abitazione di servizio assegnata
 Trasloco in un’abitazione o in una camera
 ammobiliate
 Trasloco in un’abitazione o in una camera
 non ammobiliate
 Deposito e ritiro dei
-mobili ed effetti
-traslocati in Svizzera
-Partecipazione a
-concorsi di ammissione
+mobili ed effetti traslocati in Svizzera
+Partecipazione a concorsi di ammissione
 
 Fino a 1 giorno
 1 giorno
 3 giorni
 Fino a 2 giorni
 Per la durata del
-concorso di
-ammissione
+concorso di ammissione
 
 Trasferimento con Viaggio di trasferimento Da 1 a 3 giorni
 l’auto
@@ -4543,9 +4542,8 @@ Osservazioni
 
 Per impiegati il cui luogo di
 servizio è all’estero la durata
-del congedo può essere
-aumentata, in casi motivati,
-di al massimo due giorni.
+del congedo può essere aumentata, in casi motivati, di
+al massimo due giorni.
 Impiegati che si servono
 dell’auto per il trasferimento.
 
@@ -4553,7 +4551,7 @@ dell’auto per il trasferimento.
 
 O sul personale federale. O del DFAE
 
-Allegato 4232
+Allegato 4234
 (art. 106 e 121)
 
 Importi forfettari per la tutela degli interessi
@@ -4562,8 +4560,8 @@ Classe di funzione
 
 Impiegato
 
-Supplemento per persone
-di accompagnamento
+Supplemento per persone di
+accompagnamento
 
 Capi delle rappresentanze
 
@@ -4605,7 +4603,7 @@ Collaboratori
 8 000
 6 000
 
-232
+234
 
 Nuovo testo giusta il n. II cpv. 2 dell’O del DFAE del 19 nov. 2015, in vigore dal
 1° gen. 2016 (RU 2015 4897).

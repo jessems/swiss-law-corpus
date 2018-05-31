@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/427"
 title: "Verordnung des EDA vom 20. September 2002 zur Bundespersonalverordnung (VBPV-EDA)"
 short: "VBPV-EDA"
 lang: "de"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/427/20170101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-427-20170101-de-pdf-a.pdf"
+version: "2018-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/427/20180601/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-427-20180601-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ zur Bundespersonalverordnung
 172.220.111.343.3
 
 (VBPV–EDA)
-vom 20. September 2002 (Stand am 1. Januar 2017)
+vom 20. September 2002 (Stand am 1. Juni 2018)
 
 Das Eidgenössische Departement für auswärtige Angelegenheiten (EDA),
 im Einvernehmen mit dem Eidgenössischen Finanzdepartement (EFD),
@@ -55,6 +55,12 @@ b.
 
 der konsularische Dienst.3
 
+Art. 3
+
+Begriffe
+
+In dieser Verordnung bedeuten:
+a.4 versetzungspflichtige Angestellte: Angestellte des EDA, die den Karrierediensten zugeteilt sind, das Rotationspersonal sowie die nach Arbeitsvertrag
 AS 2002 2917
 1
 SR 172.220.111.3
@@ -66,14 +72,9 @@ Fassung gemäss Ziff. I der V des EDA vom 19. Nov. 2015, in Kraft seit 1. Jan. 2
 (AS 2015 4897).
 
 172.220.111.343.3
-Art. 3
 
 Bundesrat und Bundesverwaltung
 
-Begriffe
-
-In dieser Verordnung bedeuten:
-a.4 versetzungspflichtige Angestellte: Angestellte des EDA, die den Karrierediensten zugeteilt sind, das Rotationspersonal sowie die nach Arbeitsvertrag
 der Versetzungspflicht unterstehenden Angestellten, die jederzeit an einen
 Einsatzort im Ausland oder an einen Arbeitsort an der Zentrale versetzt werden können;
 b.
@@ -169,10 +170,6 @@ Versetzung
 (Art. 2 BPV)
 
 Über die Versetzung von versetzungspflichtigen Angestellten entscheiden:
-
-10
-11
-
 a.
 
 der Bundesrat für Missionschefs und Missionschefinnen;
@@ -197,22 +194,28 @@ e.
 
 die DR für die übrigen Angestellten.
 
-Fassung gemäss Ziff. I der V des EDA vom 9. März 2014, in Kraft seit 1. April 2014
-(AS 2014 691).
-Fassung gemäss Ziff. I der V des EDA vom 16. Nov. 2014, in Kraft seit 1. Jan. 2015
-(AS 2014 4453).
-
-3
-
-172.220.111.343.3
 Art. 712
-
-Bundesrat und Bundesverwaltung
 
 Personalrechtliche Ermächtigungen
 (Art. 2 BPV)
 
 1 Die DR erteilt die Ermächtigungen für:
+10
+11
+12
+
+Fassung gemäss Ziff. I der V des EDA vom 9. März 2014, in Kraft seit 1. April 2014
+(AS 2014 691).
+Fassung gemäss Ziff. I der V des EDA vom 16. Nov. 2014, in Kraft seit 1. Jan. 2015
+(AS 2014 4453).
+Fassung gemäss Ziff. I der V des EDA vom 1. Febr. 2008, in Kraft seit 15. Febr. 2008
+(AS 2008 347).
+
+3
+
+172.220.111.343.3
+
+Bundesrat und Bundesverwaltung
 
 a.
 
@@ -252,8 +255,24 @@ Art. 9
 (Art. 2 und 98 BPV)17
 
 Für die nicht in den Artikeln 4–8 genannten Arbeitgeberentscheide sind zuständig:
+a.
 
-12
+das EDA für die Personen nach Artikel 2 Absatz 1 BPV;
+
+b.18 …
+c.
+
+die DR für die übrigen Angestellten.
+
+2. Kapitel: Personalbeurteilung in den Karrierediensten
+Art. 10
+
+Allgemeines
+(Art. 15 BPV)
+
+Die Personalbeurteilung in den Karrierediensten umfasst die Leistungsbeurteilung
+im Rahmen des jährlichen Führungszyklus sowie die periodische Beurteilung des
+Potenzials.
 13
 14
 15
@@ -263,20 +282,6 @@ Für die nicht in den Artikeln 4–8 genannten Arbeitgeberentscheide sind zustä
 
 4
 
-a.
-
-das EDA für die Personen nach Artikel 2 Absatz 1 BPV;
-
-b.18
-
-…
-
-c.
-
-die DR für die übrigen Angestellten.
-
-Fassung gemäss Ziff. I der V des EDA vom 1. Febr. 2008, in Kraft seit 15. Febr. 2008
-(AS 2008 347).
 SR 0.191.01
 SR 0.191.02
 Aufgehoben durch Ziff. I der V des EDA vom 14. Juni 2013, mit Wirkung seit
@@ -290,18 +295,9 @@ Aufgehoben durch Ziff. I der V des EDA vom 9. März 2014, mit Wirkung seit
 
 Bundespersonalverordnung. V des EDA
 
-172.220.111.343.3
-
-2. Kapitel: Personalbeurteilung in den Karrierediensten
-Art. 10
-
-Allgemeines
-(Art. 15 BPV)
-
-Die Personalbeurteilung in den Karrierediensten umfasst die Leistungsbeurteilung
-im Rahmen des jährlichen Führungszyklus sowie die periodische Beurteilung des
-Potenzials.
 Art. 1119
+
+172.220.111.343.3
 
 Zielvereinbarung und Leistungsbeurteilung
 (Art. 15 BPV)
@@ -335,20 +331,6 @@ zukünftige Aufgaben periodisch durch ihre Vorgesetzten beurteilt.
 die von der DR auf der Grundlage des Kompetenzmodells Bund und in Absprache
 mit den betroffenen Direktionen des EDA festgelegt werden.20
 
-19
-20
-
-Fassung gemäss Ziff. I der V des EDA vom 16. Nov. 2014, in Kraft seit 1. Jan. 2015
-(AS 2014 4453).
-Fassung gemäss Ziff. I der V des EDA vom 16. Nov. 2014, in Kraft seit 1. Jan. 2015
-(AS 2014 4453).
-
-5
-
-172.220.111.343.3
-
-Bundesrat und Bundesverwaltung
-
 3. Kapitel:
 Entstehung, Änderung und Auflösung des Arbeitsverhältnisses
 1. Abschnitt:
@@ -363,7 +345,26 @@ Allgemeines
 
 a.
 
+19
+20
+21
+22
+
 einen Zulassungswettbewerb bestehen und im Jahr des Zulassungswettbewerbs höchstens 35 Jahre alt sein;
+Fassung gemäss Ziff. I der V des EDA vom 16. Nov. 2014, in Kraft seit 1. Jan. 2015
+(AS 2014 4453).
+Fassung gemäss Ziff. I der V des EDA vom 16. Nov. 2014, in Kraft seit 1. Jan. 2015
+(AS 2014 4453).
+Fassung gemäss Ziff. I der V des EDA vom 16. Nov. 2014, in Kraft seit 1. Jan. 2015
+(AS 2014 4453).
+Fassung gemäss Ziff. I der V des EDA vom 16. Nov. 2014, in Kraft seit 1. Jan. 2015
+(AS 2014 4453).
+
+5
+
+172.220.111.343.3
+
+Bundesrat und Bundesverwaltung
 
 b.
 
@@ -401,11 +402,6 @@ Arbeitskräfte für den konsularischen Dienst von den Absätzen 1 Buchstabe a, 3
 4 abweichen.
 7 Wer sich um eine Anstellung als Rotationspersonal bewirbt, muss:
 
-21
-22
-
-6
-
 a.
 
 einen unbescholtenen Leumund haben;
@@ -414,16 +410,7 @@ b.
 
 das schweizerische Bürgerrecht besitzen;
 
-Fassung gemäss Ziff. I der V des EDA vom 16. Nov. 2014, in Kraft seit 1. Jan. 2015
-(AS 2014 4453).
-Fassung gemäss Ziff. I der V des EDA vom 16. Nov. 2014, in Kraft seit 1. Jan. 2015
-(AS 2014 4453).
-
-Bundespersonalverordnung. V des EDA
-
 c.
-
-172.220.111.343.3
 
 sich bereit erklären, die Versetzungspflicht zu erfüllen.
 
@@ -433,6 +420,20 @@ Personal keine hoheitlichen Aufgaben erfüllen muss oder dies nicht regelmässig
 oder nur zu einem sehr geringen Teil seiner Tätigkeit.
 Art. 1423
 Art. 1524
+
+23
+24
+
+6
+
+Aufgehoben durch Ziff. I der V des EDA vom 16. Nov. 2014, mit Wirkung seit
+1. Jan. 2015 (AS 2014 4453).
+Aufgehoben durch Ziff. I der V des EDA vom 8. Dez. 2016, mit Wirkung seit
+1. Jan. 2017 (AS 2016 4817).
+
+Bundespersonalverordnung. V des EDA
+
+172.220.111.343.3
 
 2. Abschnitt: Anstellung in den Karrierediensten
 Art. 1625
@@ -465,27 +466,7 @@ der Zulassungskommissionen.
 hinsichtlich der generellen Eignung für die Karrieredienste und äussern sich nach
 Ablauf der internen Ausbildung und nach der Schlussprüfung über die unbefristete
 Anstellung im diplomatischen oder konsularischen Dienst.
-
-23
-24
-25
-26
-
-Aufgehoben durch Ziff. I der V des EDA vom 16. Nov. 2014, mit Wirkung seit
-1. Jan. 2015 (AS 2014 4453).
-Aufgehoben durch Ziff. I der V des EDA vom 8. Dez. 2016, mit Wirkung seit
-1. Jan. 2017 (AS 2016 4817).
-Fassung gemäss Ziff. I der V des EDA vom 16. Nov. 2014, in Kraft seit 1. Jan. 2015
-(AS 2014 4453).
-Aufgehoben durch Ziff. I der V des EDA vom 16. Nov. 2014, mit Wirkung seit
-1. Jan. 2015 (AS 2014 4453).
-
-7
-
-172.220.111.343.3
 Art. 18
-
-Bundesrat und Bundesverwaltung
 
 Zulassung zur Ausbildung
 (Art. 24 BPV)
@@ -506,8 +487,21 @@ Dauer der Ausbildung befristet angestellt.
 
 a.
 
+25
+26
+
 im Rahmen der 20. Lohnklasse für die Kandidaten und Kandidatinnen für
 den diplomatischen Dienst und den konsularischen Dienst im Bereich Betriebsführungsfunktionen;
+Fassung gemäss Ziff. I der V des EDA vom 16. Nov. 2014, in Kraft seit 1. Jan. 2015
+(AS 2014 4453).
+Aufgehoben durch Ziff. I der V des EDA vom 16. Nov. 2014, mit Wirkung seit
+1. Jan. 2015 (AS 2014 4453).
+
+7
+
+172.220.111.343.3
+
+Bundesrat und Bundesverwaltung
 
 b.27 im Rahmen der 14. Lohnklasse für die Kandidaten und Kandidatinnen für
 den konsularischen Dienst im Bereich konsularische Dienstleistungen und
@@ -538,23 +532,6 @@ den Bereichen Personensicherheitsprüfung und Personaldaten;
 
 c.29 …
 
-27
-28
-29
-
-8
-
-Fassung gemäss Ziff. I der V des EDA vom 15. Sept. 2009, in Kraft seit 1. Okt. 2009
-(AS 2009 4705).
-Fassung gemäss Ziff. I der V des EDA vom 7. April 2008, in Kraft seit 15. April 2008
-(AS 2008 1655).
-Aufgehoben durch Ziff. I der V des EDA vom 14. Juni 2013, mit Wirkung seit 1. Juli
-2013 (AS 2013 1771).
-
-Bundespersonalverordnung. V des EDA
-
-172.220.111.343.3
-
 3. Abschnitt:30 Indexierung der Einsatzorte
 (Art. 114 Abs. 4 BPV)
 
@@ -568,6 +545,26 @@ Stadt Bern. Die Lebensbedingungen an den Einsatzorten werden jährlich erhoben
 und namentlich aufgrund folgender Kriterienkategorien beurteilt: politisches und
 soziales Umfeld, medizinische und gesundheitliche Aspekte, Schulen und Ausbildung, öffentliche Dienstleistungen und Verkehr, Umweltverschmutzung. Die einzelnen Beurteilungskriterien und deren Gewichtung bei der Indexierung der Einsatzorte
 werden im Einvernehmen mit dem EFD in einer Weisung festgelegt.
+27
+28
+29
+30
+
+8
+
+Fassung gemäss Ziff. I der V des EDA vom 15. Sept. 2009, in Kraft seit 1. Okt. 2009
+(AS 2009 4705).
+Fassung gemäss Ziff. I der V des EDA vom 7. April 2008, in Kraft seit 15. April 2008
+(AS 2008 1655).
+Aufgehoben durch Ziff. I der V des EDA vom 14. Juni 2013, mit Wirkung seit 1. Juli
+2013 (AS 2013 1771).
+Fassung gemäss Ziff. I der V des EDA vom 14. Juni 2013, in Kraft seit 1. Juli 2013
+(AS 2013 1771).
+
+Bundespersonalverordnung. V des EDA
+
+172.220.111.343.3
+
 2 Als Einsatzorte mit schwierigen Lebensbedingungen gelten Einsatzorte mit einem
 
 Indexwert zwischen 82 und 63 Punkten. Als Einsatzorte mit sehr schwierigen Lebensbedingungen gelten Einsatzorte mit einem Indexwert von 62 Punkten oder
@@ -590,9 +587,6 @@ Grundsatz
 
 1 Die Lohnentwicklung in den Karrierediensten erfolgt nach Massgabe:
 
-30
-31
-
 a.
 
 der Leistungsbeurteilung;
@@ -600,17 +594,6 @@ der Leistungsbeurteilung;
 b.
 
 allfälliger Beförderungen.
-
-Fassung gemäss Ziff. I der V des EDA vom 14. Juni 2013, in Kraft seit 1. Juli 2013
-(AS 2013 1771).
-Fassung gemäss Ziff. I der V des EDA vom 14. Juni 2013, in Kraft seit 1. Juli 2013
-(AS 2013 1771).
-
-9
-
-172.220.111.343.3
-
-Bundesrat und Bundesverwaltung
 
 2 Die jährlichen Lohnerhöhungen auf Grund der Leistungsbeurteilung und allfälliger
 
@@ -629,6 +612,8 @@ Beförderungen
 tionsband nach Anhang 2 befördert werden.
 3 Eine Beförderung erfolgt frühestens nach:
 
+31
+
 a.
 
 zwei Lohnklassenjahren bei Beförderungen bis in die 20. Lohnklasse;
@@ -636,6 +621,15 @@ zwei Lohnklassenjahren bei Beförderungen bis in die 20. Lohnklasse;
 b.
 
 drei Lohnklassenjahren bei Beförderungen in die 22. oder eine höhere Lohnklasse.
+
+Fassung gemäss Ziff. I der V des EDA vom 14. Juni 2013, in Kraft seit 1. Juli 2013
+(AS 2013 1771).
+
+9
+
+172.220.111.343.3
+
+Bundesrat und Bundesverwaltung
 
 4 Wenn die letzte Beförderung nicht auf Anfang eines Jahres wirksam wurde, kann
 
@@ -668,24 +662,7 @@ Eignung der Angestellten.
 
 a.
 
-32
-33
-34
-
-10
-
 der Potenzialbeurteilung bis zur Lohnklasse 30;
-
-Aufgehoben durch Ziff. I der V des EDA vom 8. April 2003, mit Wirkung seit
-1. Juli 2003 (AS 2003 1019).
-Fassung gemäss Ziff. I der V des EDA vom 17. Febr. 2009, in Kraft seit 1. März 2009
-(AS 2009 737).
-Aufgehoben durch Ziff. I der V des EDA vom 17. Febr. 2009, mit Wirkung seit
-1. März 2009 (AS 2009 737).
-
-Bundespersonalverordnung. V des EDA
-
-172.220.111.343.3
 
 b.
 
@@ -707,7 +684,27 @@ Mittel.35
 dienstlichen Bedürfnis entsprechende Zahl der Stellen in dieser Funktion, so werden
 die am besten geeigneten Angestellten befördert.
 
+32
+33
+34
+35
+
+10
+
+Aufgehoben durch Ziff. I der V des EDA vom 8. April 2003, mit Wirkung seit
+1. Juli 2003 (AS 2003 1019).
+Fassung gemäss Ziff. I der V des EDA vom 17. Febr. 2009, in Kraft seit 1. März 2009
+(AS 2009 737).
+Aufgehoben durch Ziff. I der V des EDA vom 17. Febr. 2009, mit Wirkung seit
+1. März 2009 (AS 2009 737).
+Fassung gemäss Ziff. I der V des EDA vom 29. Nov. 2013, in Kraft seit 1. Jan. 2014
+(AS 2013 4569).
+
+Bundespersonalverordnung. V des EDA
+
 Art. 31
+
+172.220.111.343.3
 
 Beförderungsentscheid
 
@@ -746,18 +743,6 @@ die vorhergehende Funktion angehört.
 zugeordnet ist, so kann ihnen eine Funktionszulage ausgerichtet werden, wenn
 zwischen der eigenen Lohnklasse und der tiefsten Lohnklasse des höheren Funktionsbandes mindestens vier Lohnklassen liegen. Die Höhe der Funktionszulage
 entspricht der Differenz zwischen dem Höchstbetrag der eigenen Lohnklasse und
-
-35
-
-Fassung gemäss Ziff. I der V des EDA vom 29. Nov. 2013, in Kraft seit 1. Jan. 2014
-(AS 2013 4569).
-
-11
-
-172.220.111.343.3
-
-Bundesrat und Bundesverwaltung
-
 dem Höchstbetrag der nächsthöheren Lohnklasse. Reallohnerhöhungen werden auch
 auf der Funktionszulage ausgerichtet.36
 1ter Der Direktor oder die Direktorin der DR kann in Fällen nach Absatz 1bis ausnahmsweise eine höhere Funktionszulage festlegen. Die Summe aus Lohn und
@@ -769,6 +754,23 @@ Grund der Leistungsbeurteilung und der Funktionsbewertung gerechtfertigten
 Höchstbetrag, so erhalten sie den bisherigen Lohn (ohne allfällige Funktionszulage)
 und den Teuerungsausgleich bis zur nächsten Versetzung, höchstens aber während
 vier Jahren, sofern die Zuweisung der neuen Stelle nicht in ihren Leistungen oder
+36
+
+37
+
+Eingefügt durch Ziff. I der V des EDA vom 28. Sept. 2005 (AS 2005 4703). Fassung
+gemäss Ziff. I der V des EDA vom 14. Juni 2013, in Kraft seit 1. Juli 2013
+(AS 2013 1771).
+Eingefügt durch Ziff. I der V des EDA vom 28. Sept. 2005 (AS 2005 4703). Fassung
+gemäss Ziff. I der V des EDA vom 17. Febr. 2009, in Kraft seit 1. März 2009
+(AS 2009 737).
+
+11
+
+172.220.111.343.3
+
+Bundesrat und Bundesverwaltung
+
 ihrer Eignung begründet ist. Nach dieser Frist wird der Lohn auf Grund der Leistungsbeurteilung und der Zuordnung der Stelle zu einem bestimmten Funktionsband
 festgelegt. Vorbehalten bleiben die besonderen Fälle nach Absatz 3.
 3 Das EDA kann in besonderen Fällen eine in den Funktionsbändern 3–5 des diplo-
@@ -781,27 +783,6 @@ Versetzung auf eine neue Stelle weg.
 zugeordnet ist, so behalten sie unter Vorbehalt eines Beförderungsentscheids ihre
 bisherige Lohnklasse bei. Die Differenz zwischen dem Höchstbetrag ihrer Lohnklasse und dem Höchstbetrag der Lohnklasse der neuen Stelle kann mit einer abgestuften Funktionszulage ausgeglichen werden. Die Funktionszulage entfällt mit der
 Versetzung auf eine tiefer eingereihte Stelle.38
-
-36
-
-37
-
-38
-
-12
-
-Eingefügt durch Ziff. I der V des EDA vom 28. Sept. 2005 (AS 2005 4703). Fassung
-gemäss Ziff. I der V des EDA vom 14. Juni 2013, in Kraft seit 1. Juli 2013
-(AS 2013 1771).
-Eingefügt durch Ziff. I der V des EDA vom 28. Sept. 2005 (AS 2005 4703). Fassung
-gemäss Ziff. I der V des EDA vom 17. Febr. 2009, in Kraft seit 1. März 2009
-(AS 2009 737).
-Eingefügt durch Ziff. I der V des EDA vom 15. Sept. 2009, in Kraft seit 1. Okt. 2009
-(AS 2009 4705).
-
-Bundespersonalverordnung. V des EDA
-
-172.220.111.343.3
 
 2. Abschnitt:
 Funktionsbewertung in den Karrierediensten39
@@ -827,6 +808,26 @@ der einzelnen Vertretungen und Führungsfunktionen an der Zentrale zu den Katego
 
 diplomatischen Dienstes Stellenkontingente fest.
 
+38
+39
+40
+41
+
+12
+
+Eingefügt durch Ziff. I der V des EDA vom 15. Sept. 2009, in Kraft seit 1. Okt. 2009
+(AS 2009 4705).
+Fassung gemäss Ziff. I der V des EDA vom 16. Nov. 2014, in Kraft seit 1. Jan. 2015
+(AS 2014 4453).
+Fassung gemäss Ziff. I der V des EDA vom 29. Nov. 2013, in Kraft seit 1. Jan. 2014
+(AS 2013 4569).
+Aufgehoben durch Ziff. I der V des EDA vom 16. Nov. 2014, mit Wirkung seit
+1. Jan. 2015 (AS 2014 4453).
+
+Bundespersonalverordnung. V des EDA
+
+172.220.111.343.3
+
 2a. Abschnitt:
 Versetzungsbedingte Ausübung einer tiefer bewerteten Funktion durch
 das Rotationspersonal42
@@ -835,29 +836,6 @@ Beim Rotationspersonal, das versetzungsbedingt eine tiefer bewertete Funktion
 ausübt, beträgt die Frist für die Anpassung des Lohnes an die neue Lohnklasse nach
 Artikel 52a Absatz 1 BPV maximal vier Jahre. Neben dem bisherigen Lohn erhält
 das betroffene Rotationspersonal auch den Teuerungsausgleich. Artikel 52a Absatz 2 BPV ist nicht anwendbar.
-
-39
-40
-41
-42
-43
-
-Fassung gemäss Ziff. I der V des EDA vom 16. Nov. 2014, in Kraft seit 1. Jan. 2015
-(AS 2014 4453).
-Fassung gemäss Ziff. I der V des EDA vom 29. Nov. 2013, in Kraft seit 1. Jan. 2014
-(AS 2013 4569).
-Aufgehoben durch Ziff. I der V des EDA vom 16. Nov. 2014, mit Wirkung seit
-1. Jan. 2015 (AS 2014 4453).
-Eingefügt durch Ziff. I der V des EDA vom 16. Nov. 2014, in Kraft seit 1. Jan. 2015
-(AS 2014 4453).
-Fassung gemäss Ziff. I der V des EDA vom 16. Nov. 2014, in Kraft seit 1. Jan. 2015
-(AS 2014 4453).
-
-13
-
-172.220.111.343.3
-
-Bundesrat und Bundesverwaltung
 
 3. Abschnitt:
 Sonderzulage für die im Ausland eingesetzten Angestellten44
@@ -876,6 +854,29 @@ sowie für jedes Kind der Angestellten zu 60 Prozent ausgerichtet.45
 3 Die Zulage wird für eine zeitlich befristete Dauer ausgerichtet. Die Dauer der
 Ausrichtung der Zulage wird periodisch überprüft. Die Einzelheiten werden in einer
 Weisung geregelt.46
+
+42
+43
+44
+45
+46
+
+Eingefügt durch Ziff. I der V des EDA vom 16. Nov. 2014, in Kraft seit 1. Jan. 2015
+(AS 2014 4453).
+Fassung gemäss Ziff. I der V des EDA vom 16. Nov. 2014, in Kraft seit 1. Jan. 2015
+(AS 2014 4453).
+Fassung gemäss Ziff. I der V des EDA vom 28. Sept. 2005, in Kraft seit 1. Nov. 2005
+(AS 2005 4703).
+Fassung gemäss Ziff. I der V des EDA vom 14. Juni 2013, in Kraft seit 1. Juli 2013
+(AS 2013 1771).
+Fassung gemäss Ziff. I der V des EDA vom 16. Nov. 2014, in Kraft seit 1. Jan. 2015
+(AS 2014 4453).
+
+13
+
+172.220.111.343.3
+
+Bundesrat und Bundesverwaltung
 
 4. Abschnitt:
 Sozialleistungen an im Ausland eingesetzte Angestellte
@@ -902,27 +903,7 @@ Verdienst bei teilweiser Erwerbsunfähigkeit.
 2 Für die Verletzung in den persönlichen Verhältnissen in den Fällen nach Absatz 1
 
 Buchstabe a kann der Arbeitgeber eine Genugtuungsleistung zusprechen.
-
-44
-45
-46
-47
-
-14
-
-Fassung gemäss Ziff. I der V des EDA vom 28. Sept. 2005, in Kraft seit 1. Nov. 2005
-(AS 2005 4703).
-Fassung gemäss Ziff. I der V des EDA vom 14. Juni 2013, in Kraft seit 1. Juli 2013
-(AS 2013 1771).
-Fassung gemäss Ziff. I der V des EDA vom 16. Nov. 2014, in Kraft seit 1. Jan. 2015
-(AS 2014 4453).
-SR 832.20
-
-Bundespersonalverordnung. V des EDA
-
 Art. 38
-
-172.220.111.343.3
 
 Weitere Leistungen
 (Art. 63 BPV)
@@ -942,6 +923,13 @@ Berufsunfälle
 
 Als Berufsunfälle gelten für die im Ausland eingesetzten Angestellten insbesondere
 Unfälle:
+
+47
+48
+49
+
+14
+
 a.
 
 durch Kriegshandlungen, Revolutionen oder Aufruhr;
@@ -961,7 +949,15 @@ d.
 
 infolge einer wegen ihrer Funktion gegen sie gerichteten Gewaltanwendung.
 
+SR 832.20
+SR 832.20
+SR 172.220.111.31
+
+Bundespersonalverordnung. V des EDA
+
 Art. 40
+
+172.220.111.343.3
 
 Berufskrankheiten
 (Art. 63 BPV)
@@ -989,18 +985,6 @@ Frist erfolgt.
 ärztlichen Dienstes der allgemeinen Bundesverwaltung ein und befindet über den
 ursächlichen Zusammenhang.
 
-48
-49
-
-SR 832.20
-SR 172.220.111.31
-
-15
-
-172.220.111.343.3
-
-Bundesrat und Bundesverwaltung
-
 5. Kapitel: Arbeitszeit der im Ausland eingesetzten Angestellten50
 Art. 41–4651
 Art. 4752
@@ -1017,7 +1001,27 @@ Ansprechzeit, feste Arbeitszeit
 Die Chefs und Chefinnen der Auslandvertretungen legen Ansprechzeiten und feste
 Arbeitszeiten in ihren Bereichen fest. Sie können in begründeten Fällen für einzelne
 Angestellte Abweichungen bewilligen.
+
+50
+51
+52
+53
+
+Fassung gemäss Ziff. I der V des EDA vom 24. Okt. 2008, in Kraft seit 1. Jan. 2009
+(AS 2008 4959).
+Aufgehoben durch Ziff. I der V des EDA vom 24. Okt. 2008, mit Wirkung seit
+1. Jan. 2009 (AS 2008 4959).
+Fassung gemäss Ziff. I der V des EDA vom 29. Nov. 2013, in Kraft seit 1. Jan. 2014
+(AS 2013 4569).
+Fassung gemäss Ziff. I der V des EDA vom 29. Nov. 2013, in Kraft seit 1. Jan. 2014
+(AS 2013 4569).
+
+15
+
+172.220.111.343.3
 Art. 4954
+
+Bundesrat und Bundesverwaltung
 
 Pikettdienst
 (Art. 13 VBPV)
@@ -1038,36 +1042,6 @@ Vertrauensarbeitszeit
 (Art. 64 und 64a BPV; Art. 35a VBPV)
 
 1 Für Angestellte im Ausland gilt die Vertrauensarbeitszeit.
-
-50
-51
-52
-53
-54
-55
-56
-
-16
-
-Fassung gemäss Ziff. I der V des EDA vom 24. Okt. 2008, in Kraft seit 1. Jan. 2009
-(AS 2008 4959).
-Aufgehoben durch Ziff. I der V des EDA vom 24. Okt. 2008, mit Wirkung seit
-1. Jan. 2009 (AS 2008 4959).
-Fassung gemäss Ziff. I der V des EDA vom 29. Nov. 2013, in Kraft seit 1. Jan. 2014
-(AS 2013 4569).
-Fassung gemäss Ziff. I der V des EDA vom 29. Nov. 2013, in Kraft seit 1. Jan. 2014
-(AS 2013 4569).
-Fassung gemäss Ziff. I der V des EDA vom 24. Okt. 2008, in Kraft seit 1. Jan. 2009
-(AS 2008 4959).
-Fassung gemäss Ziff. I der V des EDA vom 29. Nov. 2013, in Kraft seit 1. Jan. 2014
-(AS 2013 4569).
-Fassung gemäss Ziff. I der V des EDA vom 29. Nov. 2013, in Kraft seit 1. Jan. 2014
-(AS 2013 4569).
-
-Bundespersonalverordnung. V des EDA
-
-172.220.111.343.3
-
 2 Die
 
 Barvergütung bei Vertrauensarbeitszeit berechnet sich nach Artikel 35a
@@ -1087,6 +1061,41 @@ Auszeittage umgerechnet.61
 5 Wird die Frist nach Artikel 34 Absatz 4 VBPV verlängert, so bleibt das Zeitgut-
 
 haben auf maximal 500 Stunden beschränkt.62
+
+54
+55
+56
+57
+58
+59
+60
+61
+62
+
+16
+
+Fassung gemäss Ziff. I der V des EDA vom 24. Okt. 2008, in Kraft seit 1. Jan. 2009
+(AS 2008 4959).
+Fassung gemäss Ziff. I der V des EDA vom 29. Nov. 2013, in Kraft seit 1. Jan. 2014
+(AS 2013 4569).
+Fassung gemäss Ziff. I der V des EDA vom 29. Nov. 2013, in Kraft seit 1. Jan. 2014
+(AS 2013 4569).
+SR 172.220.111.31
+Fassung gemäss Ziff. I der V des EDA vom 29. Nov. 2013, in Kraft seit 1. Jan. 2014
+(AS 2013 4569).
+Aufgehoben durch Ziff. I der V des EDA vom 17. Febr. 2009, mit Wirkung seit
+1. März 2009 (AS 2009 737).
+Fassung gemäss Ziff. I der V des EDA vom 9. März 2014, in Kraft seit 1. April 2014
+(AS 2014 691).
+Fassung gemäss Ziff. I der V des EDA vom 29. Nov. 2013, in Kraft seit 1. Jan. 2014
+(AS 2013 4569).
+Fassung gemäss Ziff. I der V des EDA vom 17. Febr. 2009, in Kraft seit 1. März 2009
+(AS 2009 737).
+
+Bundespersonalverordnung. V des EDA
+
+172.220.111.343.3
+
 6 Die Leistungen des EDA während einer Auszeit richten sich nach dem Einsatzort
 
 Bern. Wer die Auszeit nicht anlässlich einer Versetzung oder nach Beendigung eines
@@ -1103,44 +1112,6 @@ Sonn- und Feiertage
 
 unter Berücksichtigung des am Einsatzort herrschenden Gebrauchs und der betrieblichen Bedürfnisse den Wochentag, der am Einsatzort dem Sonntag entspricht, als
 freien Tag festlegen.66
-
-57
-58
-59
-60
-61
-62
-63
-64
-65
-66
-
-SR 172.220.111.31
-Fassung gemäss Ziff. I der V des EDA vom 29. Nov. 2013, in Kraft seit 1. Jan. 2014
-(AS 2013 4569).
-Aufgehoben durch Ziff. I der V des EDA vom 17. Febr. 2009, mit Wirkung seit
-1. März 2009 (AS 2009 737).
-Fassung gemäss Ziff. I der V des EDA vom 9. März 2014, in Kraft seit 1. April 2014
-(AS 2014 691).
-Fassung gemäss Ziff. I der V des EDA vom 29. Nov. 2013, in Kraft seit 1. Jan. 2014
-(AS 2013 4569).
-Fassung gemäss Ziff. I der V des EDA vom 17. Febr. 2009, in Kraft seit 1. März 2009
-(AS 2009 737).
-Fassung gemäss Ziff. I der V des EDA vom 9. März 2014, in Kraft seit 1. April 2014
-(AS 2014 691).
-Aufgehoben durch Ziff. I der V des EDA vom 29. Nov. 2013, mit Wirkung seit
-1. Jan. 2014 (AS 2013 4569).
-Fassung gemäss Ziff. I der V des EDA vom 29. Nov. 2013, in Kraft seit 1. Jan. 2014
-(AS 2013 4569).
-Fassung gemäss Ziff. I der V des EDA vom 9. März 2014, in Kraft seit 1. April 2014
-(AS 2014 691).
-
-17
-
-172.220.111.343.3
-
-Bundesrat und Bundesverwaltung
-
 2 Zusätzlich zu den offiziellen Feiertagen nach Artikel 66 Absatz 2 BPV erhalten die
 
 Angestellten im Ausland maximal 5 Tage bezahlten Urlaub für die offiziellen Feiertage im Einsatzland, die auf einen Arbeitstag fallen.
@@ -1157,7 +1128,30 @@ Einsatzes.
 6. Kapitel: Ferien und Urlaub
 1. Abschnitt: Genehmigung
 Art. 5467
+
+63
+64
+65
+66
+67
+
+Fassung gemäss Ziff. I der V des EDA vom 9. März 2014, in Kraft seit 1. April 2014
+(AS 2014 691).
+Aufgehoben durch Ziff. I der V des EDA vom 29. Nov. 2013, mit Wirkung seit
+1. Jan. 2014 (AS 2013 4569).
+Fassung gemäss Ziff. I der V des EDA vom 29. Nov. 2013, in Kraft seit 1. Jan. 2014
+(AS 2013 4569).
+Fassung gemäss Ziff. I der V des EDA vom 9. März 2014, in Kraft seit 1. April 2014
+(AS 2014 691).
+Aufgehoben durch Ziff. I der V des EDA vom 24. Okt. 2008, mit Wirkung seit
+1. Jan. 2009 (AS 2008 4959).
+
+17
+
+172.220.111.343.3
 Art. 5568
+
+Bundesrat und Bundesverwaltung
 
 Zuständigkeiten
 (Art. 67 und 68 BPV)
@@ -1187,26 +1181,6 @@ Anspruch
 
 1 Die Angestellten im Ausland haben Anspruch auf Ferien von:70
 
-67
-68
-69
-70
-
-18
-
-Aufgehoben durch Ziff. I der V des EDA vom 24. Okt. 2008, mit Wirkung seit
-1. Jan. 2009 (AS 2008 4959).
-Fassung gemäss Ziff. I der V des EDA vom 29. Nov. 2013, in Kraft seit 1. Jan. 2014
-(AS 2013 4569).
-Fassung gemäss Ziff. I der V des EDA vom 28. Sept. 2005, in Kraft seit 1. Nov. 2005
-(AS 2005 4703).
-Fassung gemäss Ziff. I der V des EDA vom 28. Sept. 2005, in Kraft seit 1. Nov. 2005
-(AS 2005 4703).
-
-Bundespersonalverordnung. V des EDA
-
-172.220.111.343.3
-
 a.
 
 sechs Wochen bis und mit dem Kalenderjahr, in dem sie das 49. Altersjahr
@@ -1234,7 +1208,25 @@ Maximum für Einsatzorte mit sehr schwierigen Lebensbedingungen nicht überschri
 
 Ferienanspruch bei Versetzungen nach Einsatzorten mit anderen Lebensbedingungen während eines Kalenderjahres richtet sich nach der Aufenthaltsdauer
 an den verschiedenen Einsatzorten.
+
+68
+69
+70
+
+18
+
+Fassung gemäss Ziff. I der V des EDA vom 29. Nov. 2013, in Kraft seit 1. Jan. 2014
+(AS 2013 4569).
+Fassung gemäss Ziff. I der V des EDA vom 28. Sept. 2005, in Kraft seit 1. Nov. 2005
+(AS 2005 4703).
+Fassung gemäss Ziff. I der V des EDA vom 28. Sept. 2005, in Kraft seit 1. Nov. 2005
+(AS 2005 4703).
+
+Bundespersonalverordnung. V des EDA
+
 Art. 5771
+
+172.220.111.343.3
 
 Bei Dienstreisen und Temporäreinsätzen im Ausland
 (Art. 67 BPV)
@@ -1257,17 +1249,6 @@ Den Angestellten, die den bei Wohnsitz in der Schweiz obligatorischen Militär- 
 Zivildienst freiwillig leisten, wird der im Ausland zusätzlich gegenüber dem Inland
 gewährte Ferienanspruch um die geleisteten Diensttage gekürzt.
 
-71
-
-Fassung gemäss Ziff. I der V des EDA vom 24. Okt. 2008, in Kraft seit 1. Jan. 2009
-(AS 2008 4959).
-
-19
-
-172.220.111.343.3
-
-Bundesrat und Bundesverwaltung
-
 3. Abschnitt:
 Urlaub der Angestellten im Ausland72
 Art. 60
@@ -1278,6 +1259,25 @@ Aktivitäten und Ereignisse bezahlter Urlaub gewährt werden.73
 
 Artikel 40 Absatz 3 VBPV74 kann der Urlaub für die Dauer der Reise um höchstens
 vier Tage verlängert werden.
+
+71
+72
+73
+74
+
+Fassung gemäss Ziff. I der V des EDA vom 24. Okt. 2008, in Kraft seit 1. Jan. 2009
+(AS 2008 4959).
+Fassung gemäss Ziff. I der V des EDA vom 28. Sept. 2005, in Kraft seit 1. Nov. 2005
+(AS 2005 4703).
+Fassung gemäss Ziff. I der V des EDA vom 28. Sept. 2005, in Kraft seit 1. Nov. 2005
+(AS 2005 4703).
+SR 172.220.111.31
+
+19
+
+172.220.111.343.3
+
+Bundesrat und Bundesverwaltung
 
 7. Kapitel:
 Weitere Leistungen des Arbeitgebers an Angestellte im Ausland75
@@ -1310,37 +1310,6 @@ die Konsultationsreisen in die Schweiz;
 
 d.78 die Besuchsreisen der Begleitperson und der Kinder;
 e.79 die Reisen innerhalb der Umgebung des Einsatzortes, sofern den Angestellten eine Pauschale für die Interessenwahrung ausgerichtet wird;
-72
-73
-74
-75
-76
-77
-78
-79
-
-20
-
-Fassung gemäss Ziff. I der V des EDA vom 28. Sept. 2005, in Kraft seit 1. Nov. 2005
-(AS 2005 4703).
-Fassung gemäss Ziff. I der V des EDA vom 28. Sept. 2005, in Kraft seit 1. Nov. 2005
-(AS 2005 4703).
-SR 172.220.111.31
-Fassung gemäss Ziff. I der V des EDA vom 28. Sept. 2005, in Kraft seit 1. Nov. 2005
-(AS 2005 4703).
-Fassung gemäss Ziff. I der V des EDA vom 24. Okt. 2008, in Kraft seit 1. Jan. 2009
-(AS 2008 4959).
-Fassung gemäss Ziff. I der V des EDA vom 1. Febr. 2008, in Kraft seit 15. Febr. 2008
-(AS 2008 347).
-Fassung gemäss Ziff. I der V des EDA vom 19. Nov. 2015, in Kraft seit 1. Jan. 2016
-(AS 2015 4897).
-Fassung gemäss Ziff. I der V des EDA vom 15. Sept. 2009, in Kraft seit 1. Okt. 2009
-(AS 2009 4705).
-
-Bundespersonalverordnung. V des EDA
-
-172.220.111.343.3
-
 f.
 
 die Reisen bei Todesfällen;
@@ -1369,7 +1338,34 @@ Anordnung und Bewilligung
 Für die Anordnung oder Bewilligung von Dienstreisen der ihnen unterstehenden
 Angestellten sowie für Reisebewilligungen für die Begleitpersonen und Kinder
 dieser Angestellten sind zuständig:
+
+75
+76
+77
+78
+79
+80
+
+20
+
+Fassung gemäss Ziff. I der V des EDA vom 28. Sept. 2005, in Kraft seit 1. Nov. 2005
+(AS 2005 4703).
+Fassung gemäss Ziff. I der V des EDA vom 24. Okt. 2008, in Kraft seit 1. Jan. 2009
+(AS 2008 4959).
+Fassung gemäss Ziff. I der V des EDA vom 1. Febr. 2008, in Kraft seit 15. Febr. 2008
+(AS 2008 347).
+Fassung gemäss Ziff. I der V des EDA vom 19. Nov. 2015, in Kraft seit 1. Jan. 2016
+(AS 2015 4897).
+Fassung gemäss Ziff. I der V des EDA vom 15. Sept. 2009, in Kraft seit 1. Okt. 2009
+(AS 2009 4705).
+Eingefügt durch Ziff. I der V des EDA vom 24. Okt. 2008, in Kraft seit 1. Jan. 2009
+(AS 2008 4959).
+
+Bundespersonalverordnung. V des EDA
+
 a.
+
+172.220.111.343.3
 
 der Generalsekretär oder die Generalsekretärin, die Direktoren und Direktorinnen oder infolge Delegation die Abteilungschefs und Abteilungschefinnen;
 
@@ -1397,31 +1393,6 @@ Vergütung bei Benützung privater Motorfahrzeuge im Ausland
 
 Bei bewilligter Benützung eines privaten Motorfahrzeuges auf Dienstreisen im
 Ausland richtet sich die Kilometerentschädigung nach Artikel 46 VBPV85. Der Chef
-
-80
-81
-82
-83
-84
-85
-
-Eingefügt durch Ziff. I der V des EDA vom 24. Okt. 2008, in Kraft seit 1. Jan. 2009
-(AS 2008 4959).
-Fassung gemäss Ziff. I der V des EDA vom 29. Nov. 2013, in Kraft seit 1. Jan. 2014
-(AS 2013 4569).
-SR 172.220.111.31
-Fassung gemäss Ziff. I der V des EDA vom 9. März 2014, in Kraft seit 1. April 2014
-(AS 2014 691).
-Fassung gemäss Ziff. I der V des EDA vom 29. Nov. 2013, in Kraft seit 1. Jan. 2014
-(AS 2013 4569).
-SR 172.220.111.31
-
-21
-
-172.220.111.343.3
-
-Bundesrat und Bundesverwaltung
-
 oder die Chefin der Auslandvertretung ist für die Bewilligung für die ihm oder ihr
 unterstellten Angestellten zuständig.
 Art. 66
@@ -1446,6 +1417,27 @@ Vergütung von Übernachtungen und Mahlzeiten im Ausland
 
 DR setzt die Vergütung für Übernachtungen und Mahlzeiten im Ausland
 periodisch und nach Massgabe der vor Ort üblichen, vertretbaren Kosten fest.
+
+81
+82
+83
+84
+85
+
+Fassung gemäss Ziff. I der V des EDA vom 29. Nov. 2013, in Kraft seit 1. Jan. 2014
+(AS 2013 4569).
+SR 172.220.111.31
+Fassung gemäss Ziff. I der V des EDA vom 9. März 2014, in Kraft seit 1. April 2014
+(AS 2014 691).
+Fassung gemäss Ziff. I der V des EDA vom 29. Nov. 2013, in Kraft seit 1. Jan. 2014
+(AS 2013 4569).
+SR 172.220.111.31
+
+21
+
+172.220.111.343.3
+
+Bundesrat und Bundesverwaltung
 
 2 Wo sie keine Vergütung festgesetzt hat, werden die tatsächlichen Auslagen vergü-
 
@@ -1474,9 +1466,12 @@ Ausübung einer Tätigkeit bei der DEZA bewerben, können die mit dem Bewerbungs
 3 Vergütet werden die Flugkosten für einen direkten Flug der Economy-Klasse und
 
 die Bahnkosten für eine Fahrt in der zweiten Klasse. Die Vergütung der Übernachtungskosten richtet sich nach Artikel 66.
+Art. 6989
+
 86
 87
 88
+89
 
 22
 
@@ -1486,12 +1481,12 @@ Fassung gemäss Ziff. I der V des EDA vom 24. Okt. 2008, in Kraft seit 1. Jan. 2
 (AS 2008 4959).
 Fassung gemäss Ziff. I der V des EDA vom 9. März 2014, in Kraft seit 1. April 2014
 (AS 2014 691).
+Aufgehoben durch Ziff. I der V des EDA vom 24. Okt. 2008, mit Wirkung seit
+1. Jan. 2009 (AS 2008 4959).
 
 Bundespersonalverordnung. V des EDA
 
 172.220.111.343.3
-
-Art. 6989
 
 3. Abschnitt:
 Vergütung besonderer Auslagen im Zusammenhang
@@ -1525,7 +1520,10 @@ zwecks Revisionen in Auslandvertretungen.
 2 Bei Revisionsreisen stehen den Angestellten die Ansprüche nach den Artikeln 43–
 
 48 VBPV97 und nach den Artikeln 63–67 dieser Verordnung zu.
-89
+3 Die Revisoren und Revisorinnen haben pro Reisetag Anspruch auf eine Entschädi-
+
+gung, die sich sinngemäss nach den Artikeln 80 und 87 richtet.
+
 90
 91
 92
@@ -1535,8 +1533,6 @@ zwecks Revisionen in Auslandvertretungen.
 96
 97
 
-Aufgehoben durch Ziff. I der V des EDA vom 24. Okt. 2008, mit Wirkung seit
-1. Jan. 2009 (AS 2008 4959).
 Fassung gemäss Ziff. I der V des EDA vom 24. Okt. 2008, in Kraft seit 1. Jan. 2009
 (AS 2008 4959).
 Fassung gemäss Ziff. I der V des EDA vom 24. Okt. 2008, in Kraft seit 1. Jan. 2009
@@ -1558,9 +1554,6 @@ SR 172.220.111.31
 
 Bundesrat und Bundesverwaltung
 
-3 Die Revisoren und Revisorinnen haben pro Reisetag Anspruch auf eine Entschädi-
-
-gung, die sich sinngemäss nach den Artikeln 80 und 87 richtet.
 Art. 7398
 
 8. Kapitel:
@@ -1602,6 +1595,15 @@ Einsatzort dem Sonntag entspricht und nach Artikel 53 Absatz 1 als freier Tag
 festgelegt wurde, geleistet wird.99
 2 Die Vergütung von Sonntagsarbeit richtet sich nach Artikel 12 Absatz 1 VBPV100.
 
+Art. 78
+
+Leistungen bei Krankheit und Unfall
+(Art. 81 ff. BPV)
+
+1 Bei Arbeitsaussetzung wegen Krankheit oder Unfall haben die Angestellten An-
+
+spruch auf die Leistungen, die der Funktion am Einsatzort entsprechen.
+
 98
 
 Aufgehoben durch Ziff. I der V des EDA vom 24. Okt. 2008, mit Wirkung seit
@@ -1615,16 +1617,8 @@ Fassung gemäss Ziff. I der V des EDA vom 29. Nov. 2013, in Kraft seit 1. Jan. 2
 
 Bundespersonalverordnung. V des EDA
 
-Art. 78
-
 172.220.111.343.3
 
-Leistungen bei Krankheit und Unfall
-(Art. 81 ff. BPV)
-
-1 Bei Arbeitsaussetzung wegen Krankheit oder Unfall haben die Angestellten An-
-
-spruch auf die Leistungen, die der Funktion am Einsatzort entsprechen.
 2 Die zuständige Stelle nach Artikel 9 kann bei einer Arbeitsaussetzung von mehr als
 
 sechs Monaten die Leistungen nach den Artikeln 81–88 BPV ganz oder teilweise
@@ -1674,6 +1668,11 @@ Leistungen an Angestellte mit gemeinsamem Haushalt
 nung der Vergütungen nach Artikel 79 Absatz 2 die beiden Beschäftigungsgrade
 zusammengezählt. Pro Haushalt kann nur eine Vergütung beansprucht werden. Der
 Ansatz der einzelnen Vergütung darf 100 Prozent nicht übersteigen. Für vollzeitbeschäftigte Angestellte gilt diese Bestimmung sinngemäss.
+2 Die Vergütung wird an den Angestellten oder die Angestellte mit dem höheren
+
+Lohn ausbezahlt.
+3 Der Anspruch auf den pauschalen Kostenersatz nach Artikel 87 bleibt vorbehalten.
+
 101
 102
 103
@@ -1696,11 +1695,6 @@ Eingefügt durch Ziff. I der V des EDA vom 24. Okt. 2008, in Kraft seit 1. Jan. 
 172.220.111.343.3
 
 Bundesrat und Bundesverwaltung
-
-2 Die Vergütung wird an den Angestellten oder die Angestellte mit dem höheren
-
-Lohn ausbezahlt.
-3 Der Anspruch auf den pauschalen Kostenersatz nach Artikel 87 bleibt vorbehalten.
 
 2. Abschnitt: Inkonvenienzvergütung
 Art. 80106
@@ -3583,6 +3577,15 @@ tionspersonal nach Artikel 3 Buchstabe f des bisherigen Rechts, soweit es nach
 neuem Recht versetzungspflichtig ist, die Auslandeinsätze in den letzten vier Jahren
 vor dem Inkrafttreten der Änderung vom 16. November 2014 wie Versetzungen
 angerechnet.
+Art. 161b230
+
+Übergangsbestimmungen zur Änderung vom 3. Mai 2018:
+anwendbares Recht
+
+1…
+2 Die Angestellten der Karrieredienste nach Artikel 2 Absatz 2 VBPV-EDA, in der
+
+Fassung vom 1. Januar 2017, erhalten vor dem 1. Januar 2019 einen neuen schriftlichen Arbeitsvertrag nach Artikel 8 BPG231.
 
 4. Abschnitt: Inkrafttreten
 Art. 162
@@ -3595,6 +3598,18 @@ Kraft.
 3 Artikel 157 Absatz 2 Buchstaben a und b treten wie folgt in Kraft: Artikel 9 des
 
 Vollzugsreglementes III vom 1. April 1997 und Artikel 10.1 Absatz 3 des Vollzugsreglementes IV vom 1. Januar 2002 treten am 1. Januar 2003 in Kraft.
+
+230
+
+Eingefügt durch Ziff. I der V des EDA vom 3. Mai 2018, Abs. 2 in Kraft seit
+1. Juni 2018, Abs. 1 in Kraft am 1. Jan. 2019 (AS 2018 1867).
+231 SR 172.220.1
+
+53
+
+172.220.111.343.3
+
+Bundesrat und Bundesverwaltung
 
 Anhänge
 Anhang 1:
@@ -3617,25 +3632,25 @@ Anhang 5:
 
 Kaufkraftausgleich (Art. 110)
 
-53
+54
+
+Bundespersonalverordnung. V des EDA
+
+172.220.111.343.3
+Anhang 1232
+
+232
+
+Aufgehoben durch Ziff. II der V des EDA vom 14. Juni 2013, mit Wirkung seit
+1. Juli 2013 (AS 2013 1771).
+
+55
 
 172.220.111.343.3
 
 Bundesrat und Bundesverwaltung
 
-Anhang 1230
-
-230
-
-54
-
-Aufgehoben durch Ziff. II der V des EDA vom 14. Juni 2013, mit Wirkung seit
-1. Juli 2013 (AS 2013 1771).
-
-Bundespersonalverordnung. V des EDA
-
-172.220.111.343.3
-Anhang 2231
+Anhang 2233
 (Art. 27 und 34)
 
 Funktionsbewertung in den Karrierediensten
@@ -3692,18 +3707,6 @@ K2
 sehr grosse Kanzlei mit umfassendem Spektrum an Tätigkeitsfeldern im
 Bereich Betriebsführung und sehr grosser personeller und fachlicher Führungsspanne (Grösstkanzlei)
 
-231
-
-Fassung gemäss Ziff. II der V des EDA vom 29. Nov. 2013 (AS 2013 4569). Bereinigt
-gemäss Ziff. II Abs. 1 der V des EDA vom 19. Nov. 2015, in Kraft seit 1. Jan. 2016
-(AS 2015 4897).
-
-55
-
-172.220.111.343.3
-
-Bundesrat und Bundesverwaltung
-
 Z
 
 Führungsfunktionen an der Zentrale
@@ -3713,6 +3716,18 @@ Z1
 Führungsfunktion an der Zentrale im Bereich der diplomatischen Interessenwahrung auf politischem, wirtschaftlichem, kulturellem oder anderem
 Gebiet sowie mit mittlerer bis höherer personeller und höherer fachlicher
 Führungsspanne
+
+233
+
+56
+
+Fassung gemäss Ziff. II der V des EDA vom 29. Nov. 2013 (AS 2013 4569). Bereinigt
+gemäss Ziff. II Abs. 1 der V des EDA vom 19. Nov. 2015, in Kraft seit 1. Jan. 2016
+(AS 2015 4897).
+
+Bundespersonalverordnung. V des EDA
+
+172.220.111.343.3
 
 Z2
 
@@ -3754,19 +3769,12 @@ Diplomatische/r Mitarbeiter/in
 Angestellte des diplomatischen Dienstes, die den für den diplomatischen Dienst
 vorgesehenen Zulassungswettbewerb erfolgreich bestanden haben und denen erstmals der Ausbildung entsprechende Sachbearbeitungsaufgaben im Bereich der
 diplomatischen Interessenwahrung übertragen sind.
-
-56
-
-Bundespersonalverordnung. V des EDA
-
-172.220.111.343.3
-
 A1.2
-
-22. Lohnklasse
 
 Zweite/r Botschaftssekretär/in
 Diplomatische/r Mitarbeiter/in
+
+22. Lohnklasse
 
 Angestellte des diplomatischen Dienstes, die nach einer Tätigkeit in der 20. Lohnklasse von mindestens zwei Jahren und acht Monaten Sachbearbeitungsaufgaben im
 Bereich der diplomatischen Interessenwahrung selbständig und effizient erfüllen.
@@ -3776,6 +3784,12 @@ Erste/r Botschaftssekretär/in
 Diplomatische/r Mitarbeiter/in
 
 24. Lohnklasse
+
+57
+
+172.220.111.343.3
+
+Bundesrat und Bundesverwaltung
 
 Angestellte des diplomatischen Dienstes, die nach mindestens dreijähriger Tätigkeit
 in der 22. Lohnklasse umfassende Berufserfahrung erworben haben und mit der
@@ -3820,16 +3834,13 @@ Fällen dank ihrer spezialisierten Kenntnisse auf politischem, wirtschaftlichem,
 kulturellem oder anderem Gebiet hoch qualifizierte Sachbearbeitungsaufgaben im
 Bereich der diplomatischen Interessenwahrung erfüllen. Darunter fallen namentlich
 Angestellte, die:
+
+58
+
 –
 
 die Funktion der Stellvertreterin oder des Stellvertreters der Chefin oder des
 Chefs einer Mission ausüben;
-
-57
-
-172.220.111.343.3
-
-Bundesrat und Bundesverwaltung
 
 –
 
@@ -3849,15 +3860,17 @@ wahrnehmen;
 
 die Funktion der Stellvertreterin oder des Stellvertreters der Chefin oder des
 Chefs einer gewichtigen mit diplomatischen Interessenwahrungsaufgaben
+
+172.220.111.343.3
+
+Bundespersonalverordnung. V des EDA
+
 betrauten Sektion oder einer gleichwertigen Organisationseinheit an der
 Zentrale ausüben;
-
 –
-
-in besonderen Fällen: die Funktion der Stellvertreterin oder des Stellvertreters der Chefin oder des Chefs einer konsularischen Vertretung ausüben.
-
 A2.2
 
+in besonderen Fällen: die Funktion der Stellvertreterin oder des Stellvertreters der Chefin oder des Chefs einer konsularischen Vertretung ausüben.
 Botschaftsrat/-rätin
 Sektionschef/in
 Diplomatische/r Adjunkt/in
@@ -3899,13 +3912,6 @@ mit Funktionszulage
 
 Angestellte des diplomatischen Dienstes, die nach mindestens dreijähriger Tätigkeit
 in der 30. Lohnklasse hinsichtlich Persönlichkeit, beruflicher Kenntnisse und Erfahrung sowie Sozial- und Führungskompetenz als Anwärter oder Anwärterin für
-
-58
-
-Bundespersonalverordnung. V des EDA
-
-172.220.111.343.3
-
 höhere Führungsfunktionen angesehen werden und denen eine der folgenden Kaderfunktionen übertragen ist:
 –
 
@@ -3925,6 +3931,13 @@ A3
 Funktionsband 3
 
 Nach Bestehen der erforderlichen laufbahnspezifischen Entwicklungs- und Qualifikationsschritte:
+
+59
+
+172.220.111.343.3
+
+Bundesrat und Bundesverwaltung
+
 Leitung einer diplomatischen Vertretung der Kategorie D2 oder Führungsfunktion
 an der Zentrale der Kategorie Z2.
 A3.1
@@ -3974,13 +3987,7 @@ Leitung einer diplomatischen Vertretung der Kategorie D3;
 
 Führungsfunktion an der Zentrale der Kategorie Z3.
 
-59
-
-172.220.111.343.3
-
 A5
-
-Bundesrat und Bundesverwaltung
 
 Funktionsband 5
 
@@ -3988,14 +3995,17 @@ Leitung einer diplomatischen Vertretung der Kategorie D4 oder Führungsfunktion
 an der Zentrale der Kategorie Z4.
 A5.1
 
-34. Lohnklasse
-
 Missionschef/in
 Direktor/in
 Abteilungschef/in
 Stellvertretende/r Direktor/in
 
+34. Lohnklasse
+
 Angestellte des diplomatischen Dienstes, denen nach mindestens dreijähriger Tätigkeit in der 33. Lohnklasse eine der folgenden Kaderfunktionen übertragen ist:
+
+60
+
 –
 
 Leitung einer diplomatischen Vertretung der Kategorie D4;
@@ -4004,7 +4014,11 @@ Leitung einer diplomatischen Vertretung der Kategorie D4;
 
 Führungsfunktion an der Zentrale der Kategorie Z4.
 
+Bundespersonalverordnung. V des EDA
+
 A6
+
+172.220.111.343.3
 
 Funktionsband 6
 
@@ -4056,12 +4070,6 @@ Konsularische/r Mitarbeiter/in
 
 Angestellte des konsularischen Dienstes, die den für den konsularischen Dienst
 vorgesehenen Zulassungswettbewerb erfolgreich bestanden haben und denen erstmals der Ausbildung entsprechende Sachbearbeitungsaufgaben in den Bereichen
-60
-
-Bundespersonalverordnung. V des EDA
-
-172.220.111.343.3
-
 konsularische Dienstleistungen und Administration oder in vergleichbaren Bereichen übertragen sind.
 B1.2
 
@@ -4082,6 +4090,12 @@ Konsularische/r Mitarbeiter/in
 Angestellte des konsularischen Dienstes nach mindestens zweijähriger Tätigkeit in
 der 16. Lohnklasse, die sich durch Effizienz, Initiative, Selbstständigkeit, Verantwortungsbewusstsein und sozialkompetentes Verhalten vollumfänglich bewährt
 haben bei:
+61
+
+172.220.111.343.3
+
+Bundesrat und Bundesverwaltung
+
 –
 
 Aufgaben nach Ziffer B1.2;
@@ -4120,13 +4134,7 @@ einer vergleichbaren Organisationseinheit an der Zentrale; oder
 
 der Leitung eines wichtigen konsularischen Dienstes einer Kanzlei der Kategorie K1 oder eines wichtigen administrativen Dienstes an der Zentrale.
 
-61
-
-172.220.111.343.3
-
 B2
-
-Bundesrat und Bundesverwaltung
 
 Funktionsband 2
 
@@ -4160,6 +4168,12 @@ Angestellte des konsularischen Dienstes im Bereich Betriebsführungsfunktionen, 
 den für diesen Bereich vorgesehenen Zulassungswettbewerb erfolgreich bestanden
 haben, und Angestellte des konsularischen Dienstes im Bereich konsularische
 Dienstleistungen, Betriebsmanagement und Administration nach mindestens zweijähriger Tätigkeit in der 18. Lohnklasse, die:
+62
+
+Bundespersonalverordnung. V des EDA
+
+172.220.111.343.3
+
 –
 
 die Leitung einer Kanzlei innehaben;
@@ -4191,21 +4205,16 @@ Angestellte des konsularischen Dienstes nach mindestens dreijähriger Tätigkeit
 der 20. Lohnklasse, die:
 –
 
-62
-
 bei der Erfüllung von Aufgaben nach Ziffer B2.1 erweiterte Erfahrungen
 erworben haben;
 
-Bundespersonalverordnung. V des EDA
-
 –
-
-B2.3
-
-172.220.111.343.3
 
 in besonderen Fällen: auf Grund der ihnen zugesprochenen allgemeinen Eignung für die diplomatische Interessenwahrung Aufgaben wie Angestellte
 gemäss Ziffer A1.2 erfüllen.
+
+B2.3
+
 Konsul/in
 Konsularische/r Mitarbeiter/in
 
@@ -4237,6 +4246,12 @@ Leitung einer konsularischen Vertretung der Kategorie G1 oder G2 oder interimist
 mittlere Führungsaufgaben im Bereich der diplomatischen Interessenwahrung auf politischem, wirtschaftlichem, kulturellem oder anderem Gebiet bei
 einer Vertretung oder an der Zentrale;
 
+63
+
+172.220.111.343.3
+
+Bundesrat und Bundesverwaltung
+
 –
 
 Betriebsführung einer Kanzlei der Kategorie K1 oder K2 oder höhere Führungsaufgaben an der Zentrale;
@@ -4256,11 +4271,7 @@ Betriebsführung;
 –
 
 in besonderen Fällen: hoch qualifizierte Sachbearbeitung im Bereich der
-diplomatischen Interessenwahrung auf politischem, wirtschaftlichem, kulturellem oder anderem Gebiet an der Zentrale, bei einer multilateralen Vertretung oder bei einer diplomatischen Vertretung der Kategorie D5.
-
-63
-
-172.220.111.343.3
+diplomatischen Interessenwahrung auf politischem, wirtschaftlichem, kulturellem oder anderem Gebiet an der Zentrale, bei einer multilateralen Vertretung oder bei einer diplomatischen Vertretung der Kategorie D5
 
 B3.1
 
@@ -4268,12 +4279,13 @@ Konsul/in
 Sektionschef/in
 Diplomatische/r Adjunkt/in
 
-Bundesrat und Bundesverwaltung
-
 26. Lohnklasse
 
 Angestellte des konsularischen Dienstes, die nach mindestens dreijähriger Tätigkeit
 in der 24. Lohnklasse:
+
+64
+
 –
 
 die Stellvertretung der Chefin oder des Chefs einer konsularischen Vertretung oder die stellvertretende interimistische Leitung einer Mission ausüben,
@@ -4304,7 +4316,13 @@ in besonderen Fällen: die Leitung eines wichtigen konsularischen Dienstes
 oder die Leitung des Betriebsmanagements an einer Kanzlei der Kategorie
 K2 ohne Betriebsführung innehaben.
 
+Bundespersonalverordnung. V des EDA
+
+172.220.111.343.3
+
 B3.2
+
+28. Lohnklasse
 
 Generalkonsul/in
 Konsul/in
@@ -4312,13 +4330,8 @@ Abteilungschef/in
 Sektionschef/in
 Diplomatische/r Adjunkt/in
 
-28. Lohnklasse
-
 Angestellte des konsularischen Dienstes, die nach mindestens dreijähriger Tätigkeit
 in der 26. Lohnklasse:
-
-64
-
 –
 
 die Leitung einer konsularischen Vertretung oder die interimistische Leitung
@@ -4336,10 +4349,6 @@ an der Zentrale die Leitung einer Abteilung oder einer vergleichbaren Organisati
 
 diplomatische Interessenwahrungsaufgaben wie Angestellte gemäss Ziffer A2.2 an Vertretungen oder an der Zentrale erfüllen und sich dabei durch
 Effizienz, Initiative, Selbständigkeit, Verantwortungsbewusstsein und sozialkompetentes Verhalten vollumfänglich bewährt haben.
-
-Bundespersonalverordnung. V des EDA
-
-172.220.111.343.3
 
 B3.3
 
@@ -4470,8 +4479,8 @@ Anspruch
 
 Bemerkungen
 
-Einzug in eine unmöblierte
 3 Tage
+Einzug in eine unmöblierte
 Wohnung oder ein unmöbliertes
 Zimmer
 Ein- und Auslagerung des
@@ -4494,7 +4503,7 @@ Versetzungsreise benutzen.
 
 Bundesrat und Bundesverwaltung
 
-Anhang 4232
+Anhang 4234
 (Art. 106 und 121)
 
 Pauschale für die Interessenwahrung
@@ -4546,7 +4555,7 @@ Mitarbeiter/innen
 5
 6
 
-232
+234
 
 68
 
