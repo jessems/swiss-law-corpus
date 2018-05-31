@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "154.21"
 title: "Verordnung über die Gebühren der Kantonsverwaltung"
 lang: "fr"
-version: "2018-02-01"
-source: "https://www.lexfind.ch/tolv/125144/fr"
+version: "2018-06-01"
+source: "https://www.lexfind.ch/tolv/125151/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22344"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Ordonnance
 fixant les émoluments de l'administration cantonale (Ordonnance sur les
 émoluments; OEmo)
-du 22.02.1995 (état au 01.02.2018)
+du 22.02.1995 (état au 01.06.2018)
 
 Le Conseil-exécutif du canton de Berne,
 vu les articles 36 à 38 et 40 à 42c de la loi du 10 novembre 1987 sur les finances1),
@@ -1294,8 +1294,8 @@ Entrée en vigueur
 01.02.2001
 01.01.2002
 01.01.2002
-01.08.2001
 01.01.2002
+01.08.2001
 01.01.2001
 01.01.2002
 01.01.2002
@@ -2540,6 +2540,7 @@ Décision
 20.09.2017
 13.12.2017
 17.01.2018
+25.04.2018
 
 154.21
 Entrée en vigueur
@@ -2553,8 +2554,8 @@ Entrée en vigueur
 01.02.2015
 01.02.2015
 01.01.2016
-01.01.2016
 01.03.2016
+01.01.2016
 01.01.2016
 01.01.2016
 01.01.2016
@@ -2577,6 +2578,7 @@ Entrée en vigueur
 01.01.2018
 01.01.2018
 29.01.2018
+01.06.2018
 
 Elément
 
@@ -2618,7 +2620,9 @@ Annexe 07
 Annexe 05A
 Annexe 03
 Annexe 03
+Annexe 05B
 
+Contenu modifié
 Contenu modifié
 Contenu modifié
 Contenu modifié
@@ -2688,6 +2692,7 @@ Contenu modifié
 17-046
 17-071
 18-010
+18-036
 
 154.21
 
@@ -3986,6 +3991,7 @@ Décision
 Annexe 05B
 Annexe 05B
 Annexe 05B
+Annexe 05B
 Annexe 05C
 Annexe 05C
 Annexe 05C
@@ -4020,7 +4026,6 @@ Annexe 07
 Annexe 07
 Annexe 07
 Annexe 07
-Annexe 08
 Annexe 08
 Annexe 08
 Annexe 08
@@ -4031,6 +4036,7 @@ Annexe 08
 19.02.2014
 03.12.2014
 10.02.2016
+25.04.2018
 26.02.1997
 17.09.2003
 23.03.2005
@@ -4071,12 +4077,12 @@ Annexe 08
 14.10.1998
 17.03.2004
 20.10.2004
-26.01.2005
 
 Entrée en vigueur
 01.05.2014
 01.02.2015
 01.04.2016
+01.06.2018
 01.05.1997
 01.01.2004
 01.06.2005
@@ -4117,12 +4123,12 @@ Entrée en vigueur
 28.12.1998
 01.07.2004
 01.01.2005
-01.04.2005
 
 Modification
 
 Référence ROB
 
+Contenu modifié
 Contenu modifié
 Contenu modifié
 Contenu modifié
@@ -4166,11 +4172,11 @@ Contenu modifié
 Contenu modifié
 Contenu modifié
 Contenu modifié
-Contenu modifié
 
 14-29
 15-4
 16-016
+18-036
 97-28
 03-88
 05-25
@@ -4211,7 +4217,6 @@ Contenu modifié
 98-74
 04-24
 04-86
-05-11
 
 33
 
@@ -4242,6 +4247,7 @@ Annexe 08
 Annexe 08
 Annexe 08
 Annexe 08
+Annexe 08
 Annexe 09
 Annexe 09
 Annexe 09
@@ -4256,6 +4262,7 @@ Annexe 09
 Annexe 10
 Annexe 10
 
+26.01.2005
 24.08.2005
 26.10.2005
 16.08.2006
@@ -4292,6 +4299,7 @@ Annexe 10
 15.02.2017
 
 Entrée en vigueur
+01.04.2005
 01.11.2005
 01.01.2006
 01.11.2006
@@ -4352,6 +4360,7 @@ Contenu modifié
 Contenu modifié
 Contenu modifié
 Contenu modifié
+Contenu modifié
 abrogé
 introduit
 Contenu modifié
@@ -4366,6 +4375,7 @@ Contenu modifié
 introduit
 Contenu modifié
 
+05-11
 05-104
 05-129
 06-91
@@ -7139,7 +7149,7 @@ Traitement de contrôles de plausibilité, à partir du troisième contrôle par
 
 Annexe 5B: Emoluments de l'Office de la circulation routière et de la
 navigation (OCRN)
-(état au 01.04.2016)
+(état au 01.06.2018)
 Les émoluments suivants sont exprimés en francs.
 CHF
 1.
@@ -7191,13 +7201,14 @@ figurant pas dans le présent tarif
 Examens théoriques de conduite de véhicules et de bateaux
 a Examen en groupe
 b Examen individuel
-c Prolongation de la validité d'un examen théorique de conduite de bateaux
+c…
 Examen d'aptitude à la conduite
-Examen d'aptitude psychologique à circuler dans le trafic, effectué auprès
-des collaborateurs et collaboratrices des centres d'expertises et d'examens
+Examen d'aptitude psychologique à circuler dans le trafic, effectué par le
+personnel de l'Office de la circulation routière et de la navigation
 Examen d'aptitude physique à la conduite pour personnes handicapées
-Entretien de conseil préalable à l'examen formel de l'aptitude et des qualifications nécessaires à la conduite (notamment par le biais d'une course de
-contrôle)
+Entretien de conseil préalable à l'examen formel de l'aptitude et des
+qualifications nécessaires à la conduite (notamment par le biais d'une
+course de contrôle)
 ...
 Expertises de véhicules
 Voitures automobiles légères (expertise complète, expertise partielle)
@@ -7217,13 +7228,13 @@ Chariots de travail (industriels et agricoles) jusqu'à 3500 kg de poids total
 
 100.– à 300.–
 400.– à 800.–
-selon l'émolument d'examen de la catégorie
+selon l'émolument
+d'examen de la catégorie
 concernée
 80.– à 400.–
 
 20.– à 100.–
 60.– à 300.–
-20.– à 100.–
 
 150.– à 750.–
 gratuit
@@ -7277,27 +7288,35 @@ b exigeant une activité administrative plus importante
 Contrôle des documents d'admission (p. ex. approbations partielles, rapports
 1.8.18
 d'expertises) et autres inspections préalables à des expertises
-1.8.19 Traitement de rapports d'expertises (OEA)
+Traitement de rapports d'expertises (OEA, déclaration ou attestation de
+1.8.19
+conformité)
+Traitement ou inspection partielle à la suite d'une action de rappel lancée
+1.8.20
+par l'autorité fédérale compétente ou l'importateur
+a exigeant une activité administrative minime
+b exigeant une activité administrative importante
 Traitement des rapports d'expertises asa pour les cycles et des rapports
 1.9
 d'expertises des véhicules contrôlés par la branche automobile
-Expertises des modifications de véhicules destinés aux handicapés phy1.10
-siques
+Expertises des modifications de véhicules destinés aux handicapés
+1.10
+physiques
 1.11
 Inspections de bateaux
-Inspection de réception, inspection spéciale, inspection périodique, inspec1.11.1 tion d'office, contrôle des données et de l'équipement, mesures, inspection
-de contrôle, inspection partielle
+Inspection de réception, inspection spéciale, inspection périodique, inspection d'office ou faisant suite à une action de rappel lancée par l'autorité
+1.11.1
+fédérale compétente, le constructeur ou l'importateur, contrôle des données
+et de l'équipement, mesures, inspection de contrôle, inspection partielle
 a bateaux de plaisance et de sport
-b bateaux destinés au transport professionnel de personnes et de marchandises
+b bateaux destinés au transport professionnel de personnes et de
+marchandises
 c bateaux de construction particulière
 d mesure des émissions de bruit
 1.11.2 Contrôle administratif suite à des constats
 Traitement d'une demande en vue de passer un examen dans un autre
 1.12
 canton
-1.13
-Désistement tardif ou non présentation à un examen
-1.13.1 Absence sans excuse
 
 120.– à 600.–
 60.– à 300.–
@@ -7318,6 +7337,9 @@ concernée
 120.– à 600.–
 30.– à 150.–
 30.– à 150.–
+
+30.– à 150.–
+120.– à 600.–
 20.– à 80.–
 gratuit pour un véhicule
 par personne
@@ -7329,18 +7351,22 @@ par personne
 30.– à 120.–
 20.– à 100.–
 
-tarif selon l'émolument
-applicable à l'examen
-concerné
-
 3
 
 154.21-A5B
+CHF
 
+1.13
+
+Désistement tardif ou non présentation à un examen, une expertise ou une
+inspection
+
+1.13.1 Absence sans excuse
 1.13.2 Réception de l'excuse après le délai expressément notifié sur la convocation
-a expertise de véhicule
-b inspection de bateau
-
+a expertise de véhicule, examen pratique ou théorique de conduite pour
+véhicules à moteur
+b inspection de bateau, examen pratique ou théorique de conduite pour
+bateaux
 1.13.3
 
 Réception de l'avis annonçant une mise hors circulation d'un véhicule après
@@ -7348,9 +7374,13 @@ le délai expressément notifié sur la convocation
 
 1.13.4 Non-respect du délai pour un contrôle subséquent, sans excuse
 Non-exécution ou interruption d'un examen de conduite, d'une expertise de
-1.14
 véhicule ou d'une inspection de bateau en conséquence de faits imputables
-à la personne concernée
+1.14
+à la personne concernée ou en raison de dommages au véhicule ou au
+bateau empêchant la tenue de l'examen
+Préparation et planification d'un examen de contrôle ou d'une course de
+1.14.1 contrôle lorsque la personne concernée décide de ne pas effectuer l'examen
+ou la course
 Report de date ou traitement de demandes en rapport avec des mandats de
 1.15
 contrôle de véhicules et de bateaux et d'examens de conduite de véhicules
@@ -7377,39 +7407,33 @@ l'exercice de la profession
 
 2.2.5
 
-2.2.6
-2.2.7
-3.
-
 Inspection de leçons de conduite
 Non-respect de l'obligation d'annonce et d'enregistrement dans le système
 informatique des cours de sensibilisation et de formation pratique de base
-(saisie, radiation et modification de cours, de dates, de participants et participantes, de responsables de cours, etc.)
-a Retard dans la saisie ou la radiation d'un cours de formation ou d'instruction (avant qu'il ne débute)
+(saisie, radiation et modification de cours, de dates, de participants et
+participantes, de responsables de cours, etc.)
+a Retard dans la saisie ou la radiation d'un cours de formation ou
+d'instruction (avant qu'il ne débute)
 b Retard dans la saisie ou la radiation de personnes participant à un cours
 de formation ou d'instruction (avant qu'il ne débute)
 c Saisie après coup d'un cours de formation ou d'instruction
-d Saisie après coup de participants ou participantes à un cours de formation
-ou d'instruction
-Suppression ou interruption d'une inspection en raison de circonstances
-imputables à la personne concernée
-Autres activités de surveillance des écoles de conduite et des moniteurs et
-monitrices de conduite
-Permis
 
-CHF
 tarif selon l'émolument
-applicable à l'examen
-concerné
+applicable à l'examen,
+l'expertise ou l'inspection
 30.− à 150.−
 tarif selon l'émolument
 applicable à l'inspection
-concernée
+ou l'examen
 tarif selon l'émolument
 applicable au contrôle
 concerné
 20.– à 100.–
-tarif selon la taxe correspondante
+tarif selon la taxe
+correspondante
+
+80.– à 400.–
+
 20.– à 100.–
 gratuit
 
@@ -7427,16 +7451,20 @@ inspecteur ou inspectrice
 30.– à 150.–
 30.– à 150.–
 30.– à 150.–
-30.– à 150.–
-selon l'émolument d'inspection de la catégorie
-concernée
-60.− à 300.−
 
 4
 
 154.21-A5B
 CHF
+d Saisie après coup de participants ou participantes à un cours de formation
+ou d'instruction
 
+2.2.6
+2.2.7
+2.3
+2.3.1
+2.3.2
+3.
 3.1
 3.1.1
 
@@ -7452,20 +7480,25 @@ CHF
 3.2.1
 3.2.2
 
-3.2.3
-3.2.4
-3.2.5
-3.2.6
-
-3.2.7
-3.2.8
-
-Permis pour conducteurs et conductrices de véhicules à moteur, cyclomoteurs, bateaux et permis de moniteurs et monitrices de conduite
+Suppression ou interruption d'une inspection en raison de circonstances
+imputables à la personne concernée
+Autres activités de surveillance des écoles de conduite et des moniteurs et
+monitrices de conduite
+Saisie de données et autres relevés (p. ex. audits) aux fins de la surveillance
+des entreprises spécialisées et de leurs installations
+Saisie de données et autres relevés aux fins de l'enregistrement et du
+contrôle des entreprises spécialisées
+Saisie de données et autres relevés aux fins de l'enregistrement des
+installations et du contrôle de leur conformité (attestation d'entretien, etc.)
+Permis
+Permis pour conducteurs et conductrices de véhicules à moteur,
+cyclomoteurs, bateaux et permis de moniteurs et monitrices de conduite
 Traitement d'une demande
 a en vue d'obtenir un permis d'élève conducteur ou conductrice ou un
 permis de conduire (en fonction de la catégorie)
-b en vue de passer un examen de conduite complet ou partiel pour véhicules à moteur ou bateaux dans le canton de Berne par des candidats et
-candidates issus d'un autre canton
+b en vue de passer un examen de conduite complet ou partiel pour
+véhicules à moteur ou bateaux dans le canton de Berne par des candidats
+et candidates issus d'un autre canton
 c et d ...
 Etablissement, échange ou prolongation de la durée de validité d'un permis
 d'élève conducteur ou conductrice ou d'un permis de conduire
@@ -7476,33 +7509,31 @@ annulation est effectuée simultanément avec l'échange d'un ancien permis
 de conduire contre un permis de conduire au format carte de crédit)
 Autorisation pour les instructeurs et instructrices d'élèves conducteurs ou
 conductrices de camions
-Etablissement ou prolongation de la durée de validité d'un permis de conduire international ou d'un certificat international pour conduite de bateaux
-de sport et de plaisance
+Etablissement ou prolongation de la durée de validité d'un permis de
+conduire international ou d'un certificat international pour conduite de
+bateaux de sport et de plaisance
 Echange volontaire ou obligatoire de l'ancien permis de conduire contre un
 permis de conduire au format carte de crédit
 Annexes ou compléments faits par écrit au permis de conduire au format
 carte de crédit
 Autres permis, autorisations ou attestations ne figurant pas explicitement
-dans le présent tarif pour les détenteurs et détentrices de permis de conduire ou les moniteurs et monitrices de conduite
+dans le présent tarif pour les détenteurs et détentrices de permis de
+conduire ou les moniteurs et monitrices de conduite
 Permis de détenteurs et détentrices de véhicules à moteur, de bateaux et de
 cyclomoteurs
-Etablissement d'une nouvelle combinaison détenteur ou détentrice, véhicule/bateau, plaques de contrôle ou signes distinctifs/vignette
+Etablissement d'une nouvelle combinaison détenteur ou détentrice,
+véhicule/bateau, plaques de contrôle ou signes distinctifs/vignette
 Etablissement d'un permis de circulation collectif pour véhicules à moteur,
 remorques ou bateaux
-Changement de la compagnie d'assurance-responsabilité civile, de la
-description du véhicule, ainsi que l'enregistrement ou l'annulation de conditions particulières, de décisions ou d'autorisations, prolongation de la durée
-de validité d'un permis à terme
-Validation d'un permis annulé
-Echange d'un permis valable
-Etablissement, modification ou prolongation de la durée de validité d'un
-permis pour un véhicule de remplacement ou de l'autorisation pour un
-véhicule de remplacement
-(les autorisations pour une durée allant jusqu'à 24 heures sont établies
-gratuitement)
-Etablissement, modification ou prolongation de la durée de validité d'un
-permis à court terme pour un véhicule à moteur ou une remorque (y compris
-les plaques de contrôle)
-Caution nécessaire pour la délivrance de plaques de contrôle à court terme
+
+30.– à 150.–
+selon l'émolument
+d'inspection de la
+catégorie concernée
+60.− à 300.−
+
+120.− à 600.−
+120.− à 600.−
 
 20.– à 100.–
 20.– à 60.–
@@ -7519,6 +7550,83 @@ Caution nécessaire pour la délivrance de plaques de contrôle à court terme
 20.– à 100.–
 60.– à 100.–
 
+5
+
+154.21-A5B
+CHF
+
+3.2.3
+3.2.4
+3.2.5
+3.2.6
+
+3.2.7
+3.2.8
+3.2.9
+3.2.10
+
+3.2.11
+
+3.2.12
+
+3.2.13
+3.2.14
+3.2.15
+3.2.16
+3.2.17
+3.2.18
+3.2.19
+3.3
+3.3.1
+
+Changement de la compagnie d'assurance-responsabilité civile, de la
+description du véhicule, ainsi que l'enregistrement ou l'annulation de
+conditions particulières, de décisions ou d'autorisations, prolongation de la
+durée de validité d'un permis à terme
+Validation d'un permis annulé
+Echange d'un permis valable
+Etablissement, modification ou prolongation de la durée de validité d'un
+permis pour un véhicule de remplacement ou de l'autorisation pour un
+véhicule de remplacement
+Etablissement, modification ou prolongation de la durée de validité d'un
+permis à court terme pour un véhicule à moteur ou une remorque (y compris
+les plaques de contrôle)
+Caution nécessaire pour la délivrance de plaques de contrôle à court terme
+...
+Traitement d'une demande en vue d'obtenir un permis de circulation collectif
+a pour motocycles et remorques
+b pour bateaux
+Contrôle périodique des conditions requises pour la détention d'un permis de
+circulation collectif
+a pour véhicules à moteur et remorques
+b pour bateaux
+Autres permis, autorisations ou attestations ne figurant pas explicitement
+dans le présent tarif
+a pour les détenteurs ou détentrices de véhicules à moteur ou de bateaux
+b pour les détenteurs ou détentrices de cyclomoteurs
+...
+Etablissement d'un permis pour cyclomoteurs pour les détenteurs et
+détentrices de cyclomoteurs, les fabricants et les importateurs de
+cyclomoteurs
+Inscription et traitement code 178 «Changement de détenteur interdit»
+...
+Autorisation d'utiliser provisoirement un véhicule muni de plaques de
+contrôle extracantonales dans le canton de Berne
+Saisie initiale de données relatives aux bateaux dans le système
+d'information électronique
+Etablissement, modification ou prolongation de la durée de validité d'une
+autorisation journalière pour bateau
+Autorisations spéciales
+Manifestations de sport cycliste, motorisé, pédestre ou nautique, et
+autorisations pour le sport nautique
+a manifestations de sport cycliste et pédestre locales et régionales et
+manifestations sportives similaires
+b manifestations de sport cycliste extra-régionales et polyathlon
+c manifestations de sport motorisé sans caractère de compétition
+d autres manifestations de sport motorisé
+e manifestations de sport nautique
+f autorisations pour le sport nautique
+
 20.– à 60.–
 20.– à 60.–
 20.– à 60.–
@@ -7526,62 +7634,6 @@ Caution nécessaire pour la délivrance de plaques de contrôle à court terme
 
 10.– à 50.–
 200.– à 1000.–
-
-5
-
-154.21-A5B
-CHF
-
-3.2.9 ...
-3.2.10 Traitement d'une demande en vue d'obtenir un permis de circulation collectif
-a pour motocycles et remorques
-b pour bateaux
-Contrôle périodique des conditions requises pour la détention d'un permis de
-3.2.11
-circulation collectif
-a pour véhicules à moteur et remorques
-b pour bateaux
-Autres permis, autorisations ou attestations ne figurant pas explicitement
-3.2.12
-dans le présent tarif
-a pour les détenteurs ou détentrices de véhicules à moteur ou de bateaux
-b pour les détenteurs ou détentrices de cyclomoteurs
-3.2.13 ...
-Etablissement d'un permis pour cyclomoteurs pour les détenteurs et déten3.2.14
-trices de cyclomoteurs, les fabricants et les importateurs de cyclomoteurs
-3.2.15 Inscription et traitement code 178 «Changement de détenteur interdit»
-3.2.16 ...
-Autorisation d'utiliser provisoirement un véhicule muni de plaques de con3.2.17
-trôle extracantonales dans le canton de Berne
-Saisie initiale de données relatives aux bateaux dans le système d'informa3.2.18
-tion électronique
-Etablissement, modification ou prolongation de la durée de validité d'une
-3.2.19
-autorisation journalière pour bateau
-3.3
-Autorisations spéciales
-Manifestations de sport cycliste, motorisé, pédestre ou nautique, et autorisa3.3.1
-tions pour le sport nautique
-a manifestations de sport cycliste et pédestre locales et régionales et manifestations sportives similaires
-b manifestations de sport cycliste extra-régionales et polyathlon
-c manifestations de sport motorisé sans caractère de compétition
-d autres manifestations de sport motorisé
-e manifestations de sport nautique
-f autorisations pour le sport nautique
-g correspondance, visites ou entretiens coûteux (surtaxe)
-h traitement accéléré de demandes déposées hors délai (surtaxe)
-3.3.2 Véhicules et transports spéciaux
-a autorisations jusqu'à 40 tonnes de poids total, longueur jusqu'à 25 mètres,
-largeur jusqu'à 3 mètres, hauteur jusqu'à 4 mètres, porte-à-faux avant
-jusqu'à 5 mètres, porte-à-faux arrière jusqu'à 7 mètres, jusqu'à trois courses
-ou parcours, dont la durée de validité est d'un mois au maximum
-b autorisations similaires à celles figurant sous le point a, avec une durée
-de validité d'un an au maximum
-c autorisations similaires à celles figurant sous le point a, avec une durée
-de validité de plusieurs années
-d suppléments pour les autorisations dont les données sont supérieures à
-celles figurant sous le point a:
-1. exception relative au poids, par tranche d'une tonne
 
 200.– à 1000.–
 100.– à 500.–
@@ -7605,20 +7657,10 @@ celles figurant sous le point a:
 200.– à 1000.–
 150.– à 750.–
 150.– à 750.–
-100.– à 500.–
-50.− à 250.−
-
-50.– à 250.–
-
-80.– à 400.–
-200.– à 1000.–
-
-1.– à 5.–
 
 6
 
-154.21-A5B
-CHF
+3.3.2
 
 3.3.3
 
@@ -7631,15 +7673,23 @@ CHF
 3.4
 3.4.1
 
-3.4.2
-3.4.3
-3.4.4
-
-3.4.5
-3.4.6
-3.4.7
-
-2. exception relative à la largeur et à la hauteur, par tranche de 25 centimètres
+154.21-A5B
+g correspondance, visites ou entretiens coûteux (surtaxe)
+h traitement accéléré de demandes déposées hors délai (surtaxe)
+Véhicules et transports spéciaux
+a autorisations jusqu'à 40 tonnes de poids total, longueur jusqu'à 25 mètres,
+largeur jusqu'à 3 mètres, hauteur jusqu'à 4 mètres, porte-à-faux avant
+jusqu'à 5 mètres, porte-à-faux arrière jusqu'à 7 mètres, jusqu'à trois courses
+ou parcours, dont la durée de validité est d'un mois au maximum
+b autorisations similaires à celles figurant sous le point a, avec une durée
+de validité d'un an au maximum
+c autorisations similaires à celles figurant sous le point a, avec une durée
+de validité de plusieurs années
+d suppléments pour les autorisations dont les données sont supérieures à
+celles figurant sous le point a:
+1. exception relative au poids, par tranche d'une tonne
+2. exception relative à la largeur et à la hauteur, par tranche de 25
+centimètres
 3. exception relative à la longueur, par tranche de 5 mètres
 4. porte-à-faux avant et/ou arrière
 5. par parcours ou course supplémentaire
@@ -7657,6 +7707,9 @@ permettant d'emprunter la voie publique sans plaques de contrôle ni permis
 de circulation
 a autorisations valables pour une année au maximum
 b autorisations valables durant plusieurs années
+c inclusion d'autres véhicules dans des autorisations pluriannuelles en
+cours de validité, les émoluments pouvant dépasser le cadre prévu à la
+lettre b
 Autres autorisations spéciales relevant du droit fédéral ou cantonal et n'étant
 pas spécifiquement mentionnées
 a exigeant une activité administrative minime
@@ -7668,22 +7721,17 @@ Plaques de contrôle et signes distinctifs
 Délivrance de plaques de contrôle ou remplacement de plaques de contrôle
 pour des véhicules à moteurs, bateaux, cyclomoteurs ou remorques
 a une seule plaque
-b un jeu de plaques
-Délivrance de plaques de contrôle qui ont été déposées provisoirement,
-pour des véhicules à moteur ou des remorques
-Prolongation d'une année de la durée de dépôt des plaques de contrôle d'un
-véhicule à moteur ou d'une remorque
-Emolument pour transfert administratif d'un numéro d'immatriculation entre
-personnes détentrices d'un véhicule à moteur ou d'un bateau
-a si la combinaison véhicule/numéro est inchangée
-b dans les autres cas
-c L'émolument n'est pas perçu pour le transfert des numéros d'immatriculation de véhicules agricoles, de véhicules de travail et de véhicules spéciaux,
-ni lorsque le transfert a lieu en raison d'une succession et que le même
-numéro reste associé au même véhicule.
-...
-...
-Traitement express des commandes de plaques de contrôle (surtaxe)
 
+CHF
+100.– à 500.–
+50.− à 250.−
+
+50.– à 250.–
+
+80.– à 400.–
+200.– à 1000.–
+
+1.– à 5.–
 10.– à 40.–
 10.– à 40.–
 10.– à 40.–
@@ -7697,6 +7745,7 @@ Traitement express des commandes de plaques de contrôle (surtaxe)
 
 80.– à 400.–
 200.– à 1000.–
+70.– à 350.–
 
 50.– à 250.–
 200.– à 1000.–
@@ -7704,17 +7753,16 @@ Traitement express des commandes de plaques de contrôle (surtaxe)
 200.– à 1000.–
 
 10.– à 50.–
-20.– à 100.–
-20.– à 60.–
-20.– à 60.–
-
-100.– à 300.–
-50.– à 250.–
-
-10.– à 50.–
 
 7
 
+3.4.2
+3.4.3
+3.4.4
+
+3.4.5
+3.4.6
+3.4.7
 3.4.8
 3.4.9
 3.5
@@ -7733,6 +7781,85 @@ Traitement express des commandes de plaques de contrôle (surtaxe)
 4.1.4
 4.1.5
 
+154.21-A5B
+b un jeu de plaques
+Délivrance de plaques de contrôle qui ont été déposées provisoirement,
+pour des véhicules à moteur ou des remorques
+Prolongation d'une année de la durée de dépôt des plaques de contrôle d'un
+véhicule à moteur ou d'une remorque
+Emolument pour transfert administratif d'un numéro d'immatriculation entre
+personnes détentrices d'un véhicule à moteur ou entre bateaux
+a si la combinaison véhicule/numéro est inchangée
+b dans les autres cas
+c L'émolument n'est pas perçu pour le transfert des numéros
+d'immatriculation de véhicules agricoles, de véhicules de travail et de
+véhicules spéciaux, ni lorsque le transfert a lieu en raison d'une succession
+et que le même numéro reste associé au même véhicule.
+...
+...
+Traitement express des commandes de plaques de contrôle (surtaxe)
+Annulation d'une acquisition de numéro faite par Internet (art. 26a OCCR),
+pour un montant dépassant CHF 500.–
+Autorisation de conserver un signe distinctif pour bateau
+...
+Autorisations pour des transformations techniques effectuées sur des
+véhicules ou des bateaux
+Etablissement d'un duplicata d'autorisation ou de permis
+Changement ultérieur d'adresses ou modification ultérieure des données
+personnelles dans les autorisations ou permis déjà existants ou dans les
+banques de données électroniques
+(à l'exception de l'échange simultané d'un ancien permis de conduire contre
+un permis de conduire au format carte de crédit)
+Mesures administratives
+Mesures prononcées à l'encontre de conducteurs et conductrices de
+véhicules routiers et de bateaux
+Refus
+a de délivrer un permis d'élève conducteur ou conductrice
+b d'admettre un candidat ou une candidate à l'examen de conduite
+c d'échanger un permis de conduire étranger sans examen de conduite
+préalable contre un permis de conduire suisse équivalent
+Avertissement selon la LCR, l'OAC ou la LNI
+Retrait ou interdiction de faire usage du permis d'élève conducteur ou
+conductrice, du permis de conduire un véhicule à moteur ou un bateau,
+hormis les retraits préventifs ou les interdictions d'en faire usage dus à une
+maladie physique ou mentale
+Interdiction de circuler avec des véhicules automobiles qui ne requièrent pas
+de permis de conduire ainsi que pour les voituriers, hormis les interdictions
+provisoires de circuler dues à une maladie physique ou mentale
+Enseignement des règles de la circulation routière
+a prescription selon l'article 40 OAC ou cours de perfectionnement pour les
+conducteurs et conductrices de véhicules à moteur
+
+CHF
+20.– à 100.–
+20.– à 60.–
+20.– à 60.–
+
+100.– à 300.–
+50.– à 250.–
+
+10.– à 50.–
+5 à 15% du montant, mais
+au moins 50.–
+60.– à 200.–
+
+30.– à 150.–
+20.– à 100.–
+
+gratuit
+
+100.– à 500.–
+100.– à 500.–
+40.– à 500.–
+80.– à 400.–
+150.– à 750.–
+
+60.– à 300.–
+
+100.– à 400.–
+
+8
+
 4.1.6
 4.1.7
 4.2
@@ -7743,80 +7870,6 @@ Traitement express des commandes de plaques de contrôle (surtaxe)
 4.3
 4.3.1
 4.3.2
-
-154.21-A5B
-CHF
-Annulation d'une acquisition de numéro faite par Internet (art. 26a OCCR),
-5 à 15% du montant, mais
-pour un montant dépassant CHF 500.–
-au moins 50.–
-Autorisation de conserver un signe distinctif pour bateau
-60.– à 200.–
-...
-Autorisations pour des transformations techniques effectuées sur des véhi30.– à 150.–
-cules ou des bateaux
-Etablissement d'un duplicata d'autorisation ou de permis
-20.– à 100.–
-Changement ultérieur d'adresses ou modification ultérieure des données
-personnelles dans les autorisations ou permis déjà existants ou dans les
-banques de données électroniques
-gratuit
-(à l'exception de l'échange simultané d'un ancien permis de conduire contre
-un permis de conduire au format carte de crédit)
-Mesures administratives
-Mesures prononcées à l'encontre de conducteurs et conductrices de véhicules routiers et de bateaux
-Refus
-a de délivrer un permis d'élève conducteur ou conductrice
-100.– à 500.–
-b d'admettre un candidat ou une candidate à l'examen de conduite
-100.– à 500.–
-c d'échanger un permis de conduire étranger sans examen de conduite
-40.– à 500.–
-préalable contre un permis de conduire suisse équivalent
-Avertissement selon la LCR, l'OAC ou la LNI
-80.– à 400.–
-Retrait ou interdiction de faire usage du permis d'élève conducteur ou
-conductrice, du permis de conduire un véhicule à moteur ou un bateau,
-150.– à 750.–
-hormis les retraits préventifs ou les interdictions d'en faire usage dus à une
-maladie physique ou mentale
-Interdiction de circuler avec des véhicules automobiles qui ne requièrent pas
-de permis de conduire ainsi que pour les voituriers, hormis les interdictions
-60.– à 300.–
-provisoires de circuler dues à une maladie physique ou mentale
-Enseignement des règles de la circulation routière
-a prescription selon l'article 40 OAC ou cours de perfectionnement pour les
-100.– à 400.–
-conducteurs et conductrices de véhicules à moteur
-b émolument par suite d'absence
-100.– à 400.–
-Traitement d'une demande de restitution d'un permis d'élève conducteur ou
-conductrice ou d'un permis de conduire retiré ou d'une demande d'annula80.– à 400.–
-tion d'une interdiction de circuler ou d'une décision de refus
-Autres décisions et mesures selon la LCR, l'OAC ou la LNI qui ne sont pas
-100.– à 500.–
-mentionnées explicitement sous le chiffre 4.1
-Mesures prononcées à l'encontre de moniteurs et monitrices de conduite
-Avertissements selon l'article 26, alinéa 1 OMCo
-100.– à 500.–
-Retrait de l'autorisation d'enseigner la conduite
-200.– à 1000.–
-Prescription d'un examen de contrôle aux moniteurs ou monitrices de con150.– à 750.–
-duite
-Autres décisions et mesures prises à l'encontre d'écoles de conduite et de
-100.− à 500.−
-moniteurs et monitrices de conduite
-Demandes de reconsidération et exécution
-Traitement d'une demande de reconsidération dans la procédure administra100.– à 500.–
-tive
-Décisions concernant l'exécution d'une mesure administrative
-80.– à 400.–
-
-8
-
-154.21-A5B
-CHF
-
 4.4
 4.4.1
 
@@ -7828,6 +7881,24 @@ CHF
 5.
 5.1
 
+154.21-A5B
+b émolument par suite d'absence
+Traitement d'une demande de restitution d'un permis d'élève conducteur ou
+conductrice ou d'un permis de conduire retiré ou d'une demande
+d'annulation d'une interdiction de circuler ou d'une décision de refus
+Autres décisions et mesures selon la LCR, l'OAC ou la LNI qui ne sont pas
+mentionnées explicitement sous le chiffre 4.1
+Mesures prononcées à l'encontre de moniteurs et monitrices de conduite
+Avertissements selon l'article 26, alinéa 1 OMCo
+Retrait de l'autorisation d'enseigner la conduite
+Prescription d'un examen de contrôle aux moniteurs ou monitrices de
+conduite
+Autres décisions et mesures prises à l'encontre d'écoles de conduite et de
+moniteurs et monitrices de conduite
+Demandes de reconsidération et exécution
+Traitement d'une demande de reconsidération dans la procédure
+administrative
+Décisions concernant l'exécution d'une mesure administrative
 Mesures prononcées à l'encontre de détenteurs et détentrices de véhicules
 et de bateaux, respectivement de plaques de contrôle, de signes distinctifs
 et de permis
@@ -7851,28 +7922,64 @@ Prestations relevant de l'informatique
 a personnel
 b matériel
 
-5.2
-5.2.1
+5.2.2
 
 c frais de programmation et de production pour des prestations à caractère
 unique ou périodique
 Renseignements
 Renseignements concernant les détenteurs et détentrices, transmis par
 moyens électroniques
-
-5.2.2
-
-Renseignements fournis par télébusiness
+…
 
 5.2.3
 
 Accès aux données par procédure d'appel électronique
 
+5.2
+5.2.1
+
+CHF
+100.– à 400.–
+80.– à 400.–
+100.– à 500.–
+
+100.– à 500.–
+200.– à 1000.–
+150.– à 750.–
+100.− à 500.−
+
+100.– à 500.–
+80.– à 400.–
+
+50.– à 250.–
+250.– à 1 250.–
+
+100.– à 500.–
+
+50.– à 250.–
+
+50.– à 250.–
+
+selon l'accord contractuel
+en fonction des frais
+effectifs
+selon l'accord contractuel
+
+0.20 à 2.– par
+renseignement
+selon convention
+contractuelle
+
+9
+
+154.21-A5B
+CHF
+
 5.2.4
 
 Renseignements concernant les détenteurs et détentrices (avec recherches)
 a petit nombre de questions simples posées en même temps (forfait)
-b grand nombre de questions simples ou questions complexes
+b grand nombre de questions simples, ou questions complexes
 
 5.3
 
@@ -7894,38 +8001,6 @@ Frais de déplacement (examens de conduite, expertises de véhicules,
 inspections et instructions n'ayant pas lieu dans les centres d'expertises et
 d'examens, examens de conduite pour bateaux et inspections de bateaux
 suivant le lieu, inspections des lieux, etc.
-
-50.– à 250.–
-250.– à 1 250.–
-
-100.– à 500.–
-
-50.– à 250.–
-
-50.– à 250.–
-
-selon l'accord contractuel
-en fonction des frais
-effectifs
-selon l'accord contractuel
-
-2.– à 10.– par renseignement
-1.– à 5.– par renseignement
-selon convention contractuelle
-20.– à 100.–
-en fonction des frais
-effectifs
-
-10.– à 50.–
-100.– à 500.–
-30.– à 150.–
-selon l'accord contractuel
-en fonction des frais
-effectifs
-
-9
-
-154.21-A5B
 a voyage aller-retour pour se rendre chez un client ou une cliente
 b voyage aller-retour pour se rendre chez plusieurs clients ou clientes
 
@@ -7949,11 +8024,23 @@ transport, à l'entreposage et à l'élimination de bateaux ou à l'élimination
 d'installations se trouvant illicitement sur les places d'amarrage
 Exonération et réduction de l'émolument
 Les organisations permanentes ou temporaires d'utilité publique ou de
-bienfaisance peuvent être exonérées totalement ou partiellement des émoluments figurant dans la présente annexe.
-Lorsque commande est passée en grand nombre pour une même prestation, le seuil inférieur appliqué pour la prestation peut être abaissé de 75
-pour cent au plus.
+bienfaisance peuvent être exonérées totalement ou partiellement des
+émoluments figurant dans la présente annexe.
+Lorsque commande est passée en grand nombre pour une même
+prestation, le seuil inférieur appliqué pour la prestation peut être abaissé de
+75 pour cent au plus.
 
-CHF
+20.– à 100.–
+en fonction des frais
+effectifs
+
+10.– à 50.–
+100.– à 500.–
+30.– à 150.–
+selon l'accord contractuel
+en fonction des frais
+effectifs
+
 2.– à 5.– par km
 25.– à 125.– par client ou
 cliente et en fonction de la
