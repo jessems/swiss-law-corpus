@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "400.120"
 title: "Reglement über die Übernahme der Fahrkosten im öffentlichen Verkehr der Lernenden und Schüler der Sekundarstufe II"
 lang: "fr"
-version: "2017-06-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/400.120/versions/1782/show_as_json"
+version: "2018-06-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/400.120/versions/2449/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19527"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Règlement<br>concernant les modalités de prise en charge des frais de déplacement en transport public pour les apprentis et étudiants du secondaire du deuxième degré général \*
 
-du 06.06.2012 (état 01.06.2017)
+du 06.06.2012 (état 01.06.2018)
 
 Le Conseil d'Etat du canton du Valais
 
@@ -69,9 +69,9 @@ arrête:[^1]
 
 <sup>1</sup> Pour bénéficier de la prise en charge prévue dans le présent règlement, les ayants droit doivent remplir les conditions cumulatives suivantes:
 
-- a) \* être domiciliés dans le canton du Valais depuis une année civile complète;
+- a) \* leurs parents, respectivement pour les ayants droit mineurs le détenteur de l'autorité parentale, doivent être domiciliés en Valais;
 - b) fréquenter un établissement scolaire public ou privé du secondaire du deuxième degré général ou professionnel;
-- c) habiter à plus de 2.5km de l'établissement fréquenté;
+- c) \* habiter à plus de 2,5 kilomètres ou à plus de 30 minutes à pied de l'établissement fréquenté;
 - d) utiliser un transport public.
 
 ###### Art. 4 Tâches et responsabilités \*
@@ -118,7 +118,7 @@ arrête:[^1]
 
 <sup>4</sup> Selon le type d'abonnement choisi et pour les jeunes qui bénéficient de réductions sur les tarifs des entreprises de transport de par l'activité professionnelle, la détention d'un abonnement général des parents ou autres, le montant du rail-check peut ne pas être totalement utilisé. \*
 
-<sup>5</sup> En cas d'émission de rail-check durant le mois de janvier, son montant est réduit de moitié. \*
+<sup>5</sup> Pour les ayants droit qui utilisent leur rail-check à partir du mois de novembre de l’année scolaire pour laquelle il a été émis, la valeur du rail-check correspond à la moitié du prix mensuel de l'abonnement de parcours jusqu'à la fin de l'année scolaire. \*
 
 ###### Art. 8 Dates d'émission des rail-check
 
@@ -148,11 +148,13 @@ arrête:[^1]
 
 <sup>1</sup> Les éventuelles remises accordées par les transporteurs à l'Etat sont affectées au paiement des frais engendrés par le travail centralisé qu'il effectue notamment pour l'établissement et l'émission des rail-check. \*
 
-###### Art. 11 Interruption de la formation
+###### Art. 11 Interruption de la formation ou changement de lieu d'école ou de domicile \*
 
-<sup>1</sup> Toute interruption de la formation implique le renvoi de l'abonnement, dans un délai de dix jours, au responsable rail-check, ce dernier transmet l'abonnement aux CFF qui remboursent directement à la commune concernée le montant du rail-check non utilisé. \*
+<sup>1</sup> Toute interruption de la formation ou tout changement de lieu d'école ou de domicile pendant l'année scolaire implique le renvoi, dans un délai de 10 jours, du titre de transport acquis au responsable rail-check. Ce dernier transmet le titre de transport aux CFF qui remboursent directement à la commune concernée le montant du rail-check non utilisé. \*
 
 <sup>2</sup> La commune est chargée de rembourser à l'ayant droit et au canton le montant correspondant. \*
+
+<sup>3</sup> En cas de changement de lieu d'école ou de domicile pendant l'année scolaire, un nouveau rail-check est émis pour les mois qui restent jusqu'à la fin de l'année scolaire. \*
 
 ###### Art. 12 \* Cas particuliers
 
@@ -223,6 +225,12 @@ RCV BO/Abl. 24/2012
 | 21.06.2017 | 01.06.2017 | Art. 4 al. 5 | modifié | BO/Abl. 27/2017 |
 | 21.06.2017 | 01.06.2017 | Art. 8 al. 3 | modifié | BO/Abl. 27/2017 |
 | 21.06.2017 | 01.06.2017 | Art. 11 al. 1 | modifié | BO/Abl. 27/2017 |
+| 20.06.2018 | 01.06.2018 | Art. 3 al. 1, a) | modifié | BO/Abl. 26/2018 |
+| 20.06.2018 | 01.06.2018 | Art. 3 al. 1, c) | modifié | BO/Abl. 26/2018 |
+| 20.06.2018 | 01.06.2018 | Art. 7 al. 5 | modifié | BO/Abl. 26/2018 |
+| 20.06.2018 | 01.06.2018 | Art. 11 | titre modifié | BO/Abl. 26/2018 |
+| 20.06.2018 | 01.06.2018 | Art. 11 al. 1 | modifié | BO/Abl. 26/2018 |
+| 20.06.2018 | 01.06.2018 | Art. 11 al. 3 | introduit | BO/Abl. 26/2018 |
 
 # Tableau des modifications par disposition
 
@@ -238,6 +246,8 @@ RCV BO/Abl. 24/2012
 | Art. 2 al. 5, c) | 28.05.2014 | 01.06.2014 | introduit | BO/Abl. 23/2014 |
 | Art. 2 al. 8 | 19.06.2013 | 01.06.2013 | introduit | BO/Abl. 26/2013 |
 | Art. 3 al. 1, a) | 27.05.2015 | 01.06.2015 | modifié | BO/Abl. 23/2015 |
+| Art. 3 al. 1, a) | 20.06.2018 | 01.06.2018 | modifié | BO/Abl. 26/2018 |
+| Art. 3 al. 1, c) | 20.06.2018 | 01.06.2018 | modifié | BO/Abl. 26/2018 |
 | Art. 4 | 19.06.2013 | 01.06.2013 | titre modifié | BO/Abl. 26/2013 |
 | Art. 4 al. 2 | 19.06.2013 | 01.06.2013 | modifié | BO/Abl. 26/2013 |
 | Art. 4 al. 3 | 19.06.2013 | 01.06.2013 | introduit | BO/Abl. 26/2013 |
@@ -258,6 +268,7 @@ RCV BO/Abl. 24/2012
 | Art. 7 al. 2<sup>bis</sup> | 27.05.2015 | 01.06.2015 | introduit | BO/Abl. 23/2015 |
 | Art. 7 al. 4 | 19.06.2013 | 01.06.2013 | modifié | BO/Abl. 26/2013 |
 | Art. 7 al. 5 | 22.06.2016 | 01.06.2016 | introduit | BO/Abl. 27/2016 |
+| Art. 7 al. 5 | 20.06.2018 | 01.06.2018 | modifié | BO/Abl. 26/2018 |
 | Art. 8 al. 1 | 19.06.2013 | 01.06.2013 | modifié | BO/Abl. 26/2013 |
 | Art. 8 al. 1<sup>bis</sup> | 19.06.2013 | 01.06.2013 | introduit | BO/Abl. 26/2013 |
 | Art. 8 al. 2 | 19.06.2013 | 01.06.2013 | modifié | BO/Abl. 26/2013 |
@@ -271,9 +282,12 @@ RCV BO/Abl. 24/2012
 | Art. 9 al. 3 | 19.06.2013 | 01.06.2013 | modifié | BO/Abl. 26/2013 |
 | Art. 9 al. 4 | 19.06.2013 | 01.06.2013 | introduit | BO/Abl. 26/2013 |
 | Art. 10 al. 1 | 19.06.2013 | 01.06.2013 | modifié | BO/Abl. 26/2013 |
+| Art. 11 | 20.06.2018 | 01.06.2018 | titre modifié | BO/Abl. 26/2018 |
 | Art. 11 al. 1 | 19.06.2013 | 01.06.2013 | modifié | BO/Abl. 26/2013 |
 | Art. 11 al. 1 | 21.06.2017 | 01.06.2017 | modifié | BO/Abl. 27/2017 |
+| Art. 11 al. 1 | 20.06.2018 | 01.06.2018 | modifié | BO/Abl. 26/2018 |
 | Art. 11 al. 2 | 19.06.2013 | 01.06.2013 | modifié | BO/Abl. 26/2013 |
+| Art. 11 al. 3 | 20.06.2018 | 01.06.2018 | introduit | BO/Abl. 26/2018 |
 | Art. 12 | 19.06.2013 | 01.06.2013 | révisé totalement | BO/Abl. 26/2013 |
 
 [^1]: Dans le présent règlement, toute désignation de personne ou de statut vise indifférement l'homme ou la femme.

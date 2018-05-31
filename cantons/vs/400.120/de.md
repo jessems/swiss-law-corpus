@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "400.120"
 title: "Reglement über die Übernahme der Fahrkosten im öffentlichen Verkehr der Lernenden und Schüler der Sekundarstufe II"
 lang: "de"
-version: "2017-06-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/400.120/versions/1782/show_as_json"
+version: "2018-06-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/400.120/versions/2449/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19527"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Reglement<br>über die Übernahme der Fahrkosten im öffentlichen Verkehr der Lernenden und Schüler der Sekundarstufe II \*
 
-vom 06.06.2012 (Stand 01.06.2017)
+vom 06.06.2012 (Stand 01.06.2018)
 
 Der Staatsrat des Kantons Wallis
 
@@ -69,9 +69,9 @@ beschliesst:[^1]
 
 <sup>1</sup> Damit die Berechtigten in den Genuss der Übernahme der Fahrkosten gemäss dieser Verordnung kommen können, müssen sie folgende Voraussetzungen kumulativ erfüllen:
 
-- a) \* seit einem vollständigen Kalenderjahr im Kanton Wallis wohnhaft sein;
+- a) \* Eltern, beziehungsweise für minderjährige Anspruchsberechtige einen Inhaber des Sorgerechts, mit Wohnsitz im Wallis haben;
 - b) eine öffentliche oder private Schule der allgemeinbildenden oder berufsbildenden Sekundarstufe II besuchen;
-- c) mehr als 2.5km von der besuchten Schule entfernt wohnen;
+- c) \* mehr als 2,5 Kilometer oder mehr als 30 Minuten zu Fuss von der besuchten Schule entfernt wohnen;
 - d) ein öffentliches Verkehrsmittel benützen.
 
 ###### Art. 4 Aufgaben und Zuständigkeit \*
@@ -118,7 +118,7 @@ beschliesst:[^1]
 
 <sup>4</sup> Je nach Art des gewählten Abonnements oder falls Jugendliche aufgrund der beruflichen Tätigkeit, des Generalabonnements der Eltern oder aus anderen Gründen Vergünstigungen auf die Tarife der Transportunternehmen erhalten, muss der Betrag des Rail-Checks nicht vollständig verwendet werden. \*
 
-<sup>5</sup> Wird der Rail-Check im Januar ausgestellt, reduziert sich die Höhe des Betrags um die Hälfte. \*
+<sup>5</sup> Für Anspruchsberechtige, die ihren Rail-Check ab dem Monat November des Schuljahres benutzen, für das er ausgestellt wurde, entspricht der Wert des Rail-Checks der Hälfte des monatlichen Streckenabonnements bis zum Ende des Schuljahres. \*
 
 ###### Art. 8 Ausgabedaten der Rail-Checks
 
@@ -148,11 +148,13 @@ beschliesst:[^1]
 
 <sup>1</sup> Allfällige Rückerstattungen von Transportunternehmen werden für die Bezahlung der Kosten des Staates für seinen Arbeitsaufwand verwendet, die diesem namentlich bei der Erfassung der Daten und der Ausstellung der Rail-Checks entsteht. \*
 
-###### Art. 11 Unterbruch der Ausbildung
+###### Art. 11 Unterbruch der Ausbildung oder Änderung des Schul- oder Wohnortes \*
 
-<sup>1</sup> Wird die Ausbildung abgebrochen, muss das Abonnement innert zehn Tagen beim Rail-Check-Verantwortlichen eingereicht werden, der das Abonnement den SBB retourniert; diese erstatten der betreffenden Gemeinde direkt den noch nicht verwendeten Rail-Check-Betrag. \*
+<sup>1</sup> Wird die Ausbildung abgebrochen oder der Schul- oder Wohnort während dem Schuljahr geändert, muss das Abonnement innert 10 Tagen beim Rail-Check-Verantwortlichen eingereicht werden, der das Abonnement den SBB retourniert. Diese erstatten direkt der betreffenden Gemeinde den noch nicht verwendeten Rail-Check-Betrag. \*
 
 <sup>2</sup> Die Gemeinde ist dafür zuständig, dem Berechtigten, wie auch dem Kanton, den ihnen zustehenden Betrag zurückzuerstatten. \*
+
+<sup>3</sup> Bei einem Schul- oder Wohnortswechsel während dem Schuljahr wird ein neuer Rail-Check für die bis zum Ende des Schuljahres verbleibenden Monate ausgestellt. \*
 
 ###### Art. 12 \* Spezialfälle
 
@@ -223,6 +225,12 @@ CSW BO/Abl. 24/2012
 | 21.06.2017 | 01.06.2017 | Art. 4 Abs. 5 | geändert | BO/Abl. 27/2017 |
 | 21.06.2017 | 01.06.2017 | Art. 8 Abs. 3 | geändert | BO/Abl. 27/2017 |
 | 21.06.2017 | 01.06.2017 | Art. 11 Abs. 1 | geändert | BO/Abl. 27/2017 |
+| 20.06.2018 | 01.06.2018 | Art. 3 Abs. 1, a) | geändert | BO/Abl. 26/2018 |
+| 20.06.2018 | 01.06.2018 | Art. 3 Abs. 1, c) | geändert | BO/Abl. 26/2018 |
+| 20.06.2018 | 01.06.2018 | Art. 7 Abs. 5 | geändert | BO/Abl. 26/2018 |
+| 20.06.2018 | 01.06.2018 | Art. 11 | Titel geändert | BO/Abl. 26/2018 |
+| 20.06.2018 | 01.06.2018 | Art. 11 Abs. 1 | geändert | BO/Abl. 26/2018 |
+| 20.06.2018 | 01.06.2018 | Art. 11 Abs. 3 | eingefügt | BO/Abl. 26/2018 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -238,6 +246,8 @@ CSW BO/Abl. 24/2012
 | Art. 2 Abs. 5, c) | 28.05.2014 | 01.06.2014 | eingefügt | BO/Abl. 23/2014 |
 | Art. 2 Abs. 8 | 19.06.2013 | 01.06.2013 | eingefügt | BO/Abl. 26/2013 |
 | Art. 3 Abs. 1, a) | 27.05.2015 | 01.06.2015 | geändert | BO/Abl. 23/2015 |
+| Art. 3 Abs. 1, a) | 20.06.2018 | 01.06.2018 | geändert | BO/Abl. 26/2018 |
+| Art. 3 Abs. 1, c) | 20.06.2018 | 01.06.2018 | geändert | BO/Abl. 26/2018 |
 | Art. 4 | 19.06.2013 | 01.06.2013 | Titel geändert | BO/Abl. 26/2013 |
 | Art. 4 Abs. 2 | 19.06.2013 | 01.06.2013 | geändert | BO/Abl. 26/2013 |
 | Art. 4 Abs. 3 | 19.06.2013 | 01.06.2013 | eingefügt | BO/Abl. 26/2013 |
@@ -258,6 +268,7 @@ CSW BO/Abl. 24/2012
 | Art. 7 Abs. 2<sup>bis</sup> | 27.05.2015 | 01.06.2015 | eingefügt | BO/Abl. 23/2015 |
 | Art. 7 Abs. 4 | 19.06.2013 | 01.06.2013 | geändert | BO/Abl. 26/2013 |
 | Art. 7 Abs. 5 | 22.06.2016 | 01.06.2016 | eingefügt | BO/Abl. 27/2016 |
+| Art. 7 Abs. 5 | 20.06.2018 | 01.06.2018 | geändert | BO/Abl. 26/2018 |
 | Art. 8 Abs. 1 | 19.06.2013 | 01.06.2013 | geändert | BO/Abl. 26/2013 |
 | Art. 8 Abs. 1<sup>bis</sup> | 19.06.2013 | 01.06.2013 | eingefügt | BO/Abl. 26/2013 |
 | Art. 8 Abs. 2 | 19.06.2013 | 01.06.2013 | geändert | BO/Abl. 26/2013 |
@@ -271,9 +282,12 @@ CSW BO/Abl. 24/2012
 | Art. 9 Abs. 3 | 19.06.2013 | 01.06.2013 | geändert | BO/Abl. 26/2013 |
 | Art. 9 Abs. 4 | 19.06.2013 | 01.06.2013 | eingefügt | BO/Abl. 26/2013 |
 | Art. 10 Abs. 1 | 19.06.2013 | 01.06.2013 | geändert | BO/Abl. 26/2013 |
+| Art. 11 | 20.06.2018 | 01.06.2018 | Titel geändert | BO/Abl. 26/2018 |
 | Art. 11 Abs. 1 | 19.06.2013 | 01.06.2013 | geändert | BO/Abl. 26/2013 |
 | Art. 11 Abs. 1 | 21.06.2017 | 01.06.2017 | geändert | BO/Abl. 27/2017 |
+| Art. 11 Abs. 1 | 20.06.2018 | 01.06.2018 | geändert | BO/Abl. 26/2018 |
 | Art. 11 Abs. 2 | 19.06.2013 | 01.06.2013 | geändert | BO/Abl. 26/2013 |
+| Art. 11 Abs. 3 | 20.06.2018 | 01.06.2018 | eingefügt | BO/Abl. 26/2018 |
 | Art. 12 | 19.06.2013 | 01.06.2013 | totalrevidiert | BO/Abl. 26/2013 |
 
 [^1]: In diesem Reglement gilt jede Bezeichnung der Person oder des Status in gleicher Weise für Mann oder Frau.
