@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "853.111"
 title: "Verordnung über die Jagdvorschriften"
 lang: "de"
-version: "2016-04-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/853.111/versions/2083/show_as_json"
+version: "2018-06-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/853.111/versions/2400/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17277"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über die Jagdvorschriften
 
-vom 31.03.2016 (Stand 01.04.2016)
+vom 31.03.2016 (Stand 01.06.2018)
 
 Das Volkswirtschaftsdepartement des Kantons St.Gallen
 
@@ -155,6 +155,8 @@ als Verordnung:[^3]
 - b) Hängegleiter und Fallschirme;
 - c) Drohnen und andere unbemannte Fluggeräte.
 
+<sup>2</sup> Erlegtes Rot- und Steinwild darf mit dem Helikopter geborgen werden.\*
+
 ###### Art. 19 Scheinwerfer
 
 <sup>1</sup> Scheinwerfer sind zur Ausübung der Jagd verboten. Mit Zustimmung der Wildhüterin oder des Wildhüters dürfen sie für Bestandeserhebungen verwendet werden.
@@ -179,11 +181,11 @@ als Verordnung:[^3]
 - d) zur Baujagd;
 - e) zur Spezialjagd auf Wildschweine (Schwarzwild).
 
-<sup>2</sup> Die bestandene 500-Meter-Prüfung gilt bei Schweisshunden für drei Jahre. Sie kann nicht wiederholt werden. Die bestandene 1000-Meter-Prüfung gilt unbefristet.
+<sup>2</sup> Die bestandene 500-Meter-Prüfung gilt bei Schweisshunden für drei Jahre. Sie kann wiederholt werden. Die bestandene 1000-Meter-Prüfung gilt unbefristet.\*
 
 ###### Art. 22 Einsatz von Jagdhunden a) zur Nachsuche
 
-<sup>1</sup> Ein Schweisshund darf zur Nachsuche eingesetzt werden, wenn er am selben Tag nicht schon zu einem anderen Zweck eingesetzt wurde.
+<sup>1</sup> …\*
 
 <sup>2</sup> Hundeführerinnen und Hundeführer, die einen Schweisshund zur Nachsuche einsetzen, haben an wenigstens einer anerkannten Schweisshundeprüfung erfolgreich einen Hund geführt.
 
@@ -194,6 +196,8 @@ als Verordnung:[^3]
 ###### Art. 24 c) zur Gemeinschaftsjagd
 
 <sup>1</sup> Zur Treibjagd sind nur spurlautjagende Bracken und Erdhunde, Kreuzungen von Bracke und Erdhund sowie Stöberhunde zugelassen.
+
+<sup>1<sup>bis</sup></sup> Zur Treibjagd auf Wildschweine sind zusätzlich spurlautjagende Vorstehhunde zugelassen, die eine Verbandsstöberprüfung oder eine Verbandsgebrauchsprüfung bestanden haben. Vorstehhunde werden bei der Treibjagd auf Wildschweine im Trieb geführt.\*
 
 <sup>2</sup> Zur Drückjagd sind keine jagenden Hunde zugelassen. Schweisshunde dürfen zur Nachsuche eingesetzt werden.
 
@@ -238,12 +242,20 @@ nGS 2016-051
 | Bestimmung | Änderungstyp | nGS-Fundstelle | Erlassdatum | Vollzugsbeginn |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 2016-051 | 31.03.2016 | 01.04.2016 |
+| Art. 18, Abs. 2 | eingefügt | 2018-037 | 19.03.2018 | 01.06.2018 |
+| Art. 21, Abs. 2 | geändert | 2018-037 | 19.03.2018 | 01.06.2018 |
+| Art. 22, Abs. 1 | aufgehoben | 2018-037 | 19.03.2018 | 01.06.2018 |
+| Art. 24, Abs. 1<sup>bis</sup> | eingefügt | 2018-037 | 19.03.2018 | 01.06.2018 |
 
 # \* Änderungstabelle - Nach Erlassdatum
 
 | Erlassdatum | Vollzugsbeginn | Bestimmung | Änderungstyp | nGS-Fundstelle |
 |---|---|---|---|---|
 | 31.03.2016 | 01.04.2016 | Erlass | Grunderlass | 2016-051 |
+| 19.03.2018 | 01.06.2018 | Art. 18, Abs. 2 | eingefügt | 2018-037 |
+| 19.03.2018 | 01.06.2018 | Art. 21, Abs. 2 | geändert | 2018-037 |
+| 19.03.2018 | 01.06.2018 | Art. 22, Abs. 1 | aufgehoben | 2018-037 |
+| 19.03.2018 | 01.06.2018 | Art. 24, Abs. 1<sup>bis</sup> | eingefügt | 2018-037 |
 
 [^1]: sGS 853.1.
 [^2]: sGS 853.11.
