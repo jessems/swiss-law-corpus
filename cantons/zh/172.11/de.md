@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "172.11"
 title: "Verordnung über die Organisation des Regierungsrates und der kantonalen Verwaltung"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/123575/de"
+version: "2018-06-01"
+source: "https://www.lexfind.ch/tolv/123577/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22227"
 format: "pdf"
 ---
@@ -42,7 +42,7 @@ leitet und koordiniert das Verfahren.
 § 3. 1 Vor Ablauf der Legislatur erstellt der Regierungsrat einen c. Legislaturbericht
 Legislaturbericht.
 
-1. 1. 18 - 99
+1. 7. 18 - 101
 
 1
 
@@ -138,7 +138,7 @@ laufenden Jahres erforderlichen Korrekturmassnahmen.
 4 Die Staatskanzlei stellt die Berichtsentwürfe der Finanzdirektion
 zur Besonderen Stellungnahme zu.
 
-1. 1. 18 - 99
+1. 7. 18 - 101
 
 3
 
@@ -234,7 +234,7 @@ c. Beziehungspflege mit Regierungen des In- und Auslands,
 d. Mitwirkung bei aussenpolitischen Entscheiden des Bundes im
 Rahmen des Bundesrechts.
 
-1. 1. 18 - 99
+1. 7. 18 - 101
 
 5
 
@@ -322,7 +322,7 @@ des Regierungsrates die Öffentlichkeit.
 Regierungsrates teil.
 3 Sie oder er leitet die Kommunikationsabteilung des Regierungsrates und ist der Staatsschreiberin oder dem Staatsschreiber unterstellt.
 
-1. 1. 18 - 99
+1. 7. 18 - 101
 
 7
 
@@ -412,7 +412,7 @@ Vorstössen, zu Initiativen und zu Ergebnissen von Kommissionsberatungen, ausgen
 d. Erlass, Änderung und Aufhebung von Verordnungen,
 e.35 Vernehmlassungen zu eidgenössischen Verfassungs- und Gesetzesvorlagen,
 
-1. 1. 18 - 99
+1. 7. 18 - 101
 
 9
 
@@ -503,7 +503,7 @@ Vorlage ab, kann auf die Antragsbereinigung verzichtet werden.
 Personalgeschäften, die gemäss Personalrecht das Einvernehmen mit
 dem Personalamt oder dessen Begutachtung erfordern, ist die Finanzdirektion immer zur Antragsbereinigung einzuladen.
 
-1. 1. 18 - 99
+1. 7. 18 - 101
 
 11
 
@@ -601,7 +601,7 @@ tragen die Namen der Regierungspräsidentin oder des Regierungspräsidenten und 
 oder des Staatsschreibers und werden unterzeichnet, soweit sie verwaltungsextern zugestellt werden.
 4 Für die Unterzeichnung von Verträgen kann der Regierungsrat
 besondere Vollmachten erteilen.
-1. 1. 18 - 99
+1. 7. 18 - 101
 
 13
 
@@ -698,7 +698,7 @@ Einheiten aus.
 4 Sie gewährleisten die Aufgabenerfüllung der in ihrem Zuständigkeitsbereich liegenden Anstalten und die zweckmässige Verwendung
 der Mittel von Fonds.
 
-1. 1. 18 - 99
+1. 7. 18 - 101
 
 15
 
@@ -784,7 +784,7 @@ b. in den Aufgabenbereichen gemäss Anhang 3 dieser Verordnung.
 2 Die Direktionsvorsteherin oder der Direktionsvorsteher kann Verwaltungseinheiten und Mitarbeitende ermächtigen, in bestimmten
 Aufgabenbereichen namens der Direktion zu entscheiden.
 
-1. 1. 18 - 99
+1. 7. 18 - 101
 
 17
 
@@ -870,7 +870,7 @@ Regierungsrates und der Staatskanzlei.
 2 Die Mitglieder bezeichnen ihre Stellvertretung.
 3 Vertretungen der obersten kantonalen Gerichte und der Finanzkontrolle werden zu den Sitzungen des Forums eingeladen.
 
-1. 1. 18 - 99
+1. 7. 18 - 101
 
 19
 
@@ -972,7 +972,7 @@ seit 1. Januar 2013.
 seit 1. Januar 2013.
 2
 
-1. 1. 18 - 99
+1. 7. 18 - 101
 
 21
 
@@ -1015,6 +1015,10 @@ Kraft seit 1. Januar 2018.
 Kraft seit 1. Januar 2018.
 39 Fassung gemäss RRB vom 22. März 2017 (OS 72, 423; ABl 2017-03-31). In
 Kraft seit 1. Januar 2018.
+40 Eingefügt durch RRB vom 14. Februar 2018 (OS 73, 159; ABl 2018-02-23). In
+Kraft seit 1. Juni 2018.
+41 Fassung gemäss RRB vom 14. Februar 2018 (OS 73, 159; ABl 2018-02-23). In
+Kraft seit 1. Juni 2018.
 
 22
 
@@ -1025,57 +1029,32 @@ VOG RR
 Anhang 1: Zuständigkeitsbereiche der Direktionen
 (§ 58)
 A. Direktion der Justiz und des Innern14, 16, 17, 19, 27
-1.
-2.
-3.
-4.
-5.
-6.
-7.
-8.
-9.
-10.
-11.
-12.
-13.
-14.
-15.
-16.
-17.
-18.
-19.
-
-20.
-21.
-22.
-23.
-
-Justizvollzug einschliesslich Begnadigungen
-Strafverfolgung Erwachsene einschliesslich Rechtshilfe und Auslieferungen
-Jugendstrafrechtspflege
-Filmwesen
-Gemeindewesen einschliesslich Finanz- und Lastenausgleich
-Bezirkswesen
-Zivilstands- und Bürgerrechtswesen
-Handelsregister
-Statistik
-Archivwesen
-Berufliche Vorsorge und Stiftungsaufsicht
-Opferhilfe bei Straftaten
-Kulturförderung
-Gleichstellung von Frau und Mann
-Integrationsfragen
-Kirchenwesen und Religionsfragen
-Datenschutz
-Staatsrechtliche Massnahmen im Bereich der nationalen und internationalen Aussenbeziehungen
-Verfassungsrecht, Gerichtsorganisation, Zivil- und Strafrecht, Zivil-, Strafund Verwaltungsverfahrensrecht, Schuldbetreibungsrecht und Konkursrecht,
+1. Justizvollzug einschliesslich Begnadigungen
+2. Strafverfolgung Erwachsene einschliesslich Rechtshilfe und Auslieferungen
+3. Jugendstrafrechtspflege
+4. Filmwesen
+5. Gemeindewesen einschliesslich Finanz- und Lastenausgleich
+6. Bezirkswesen
+7.41 Zivilstands-, Bürgerrechts- sowie Meldewesen und Einwohnerregister
+8. Handelsregister
+9. Statistik
+10. Archivwesen
+11. Berufliche Vorsorge und Stiftungsaufsicht
+12. Opferhilfe bei Straftaten
+13. Kulturförderung
+14. Gleichstellung von Frau und Mann
+15. Integrationsfragen
+16. Kirchenwesen und Religionsfragen
+17. Datenschutz
+18. Staatsrechtliche Massnahmen im Bereich der nationalen und internationalen Aussenbeziehungen
+19. Verfassungsrecht, Gerichtsorganisation, Zivil- und Strafrecht, Zivil-, Strafund Verwaltungsverfahrensrecht, Schuldbetreibungsrecht und Konkursrecht,
 je unter Vorbehalt der Zuständigkeit anderer Direktionen
-Politische Rechte
-Enteignungsrecht
-Rechtsetzungstechnik
-Übertretungsstrafrecht und Aufsicht über die Statthalterämter
+20. Politische Rechte
+21. Enteignungsrecht
+22. Rechtsetzungstechnik
+23. Übertretungsstrafrecht und Aufsicht über die Statthalterämter
 
-1. 1. 18 - 99
+1. 7. 18 - 101
 
 23
 
@@ -1167,7 +1146,7 @@ AVIG)
 19. Weiterbildungs- und Beschäftigungsprogramme für Personen ohne AVIGAnspruch (EG AVIG)
 20. Vollzug der Heimarbeitsgesetzgebung des Bundes
 21. Fachstelle für Selbstständigkeit
-1. 1. 18 - 99
+1. 7. 18 - 101
 
 25
 
@@ -1270,7 +1249,7 @@ Beiträge)
 28.31 Bergregal
 29.31 Aufsicht über das Zweitwohnungswesen
 
-1. 1. 18 - 99
+1. 7. 18 - 101
 
 27
 
@@ -1335,7 +1314,7 @@ b. Amt für Verkehr
 4.2 Administrativ angegliederte Einheiten
 a. Zürcher Verkehrsverbund ZVV
 
-1. 1. 18 - 99
+1. 7. 18 - 101
 
 29
 
@@ -1407,7 +1386,9 @@ e. Aufsichtsrechtliche Anordnungen und
 Massnahmen gegenüber den Gemeinden,
 f.37 Unterstützung von Änderungen im Bestand
 von Gemeinden gemäss §§ 155–159 des
-Gemeindegesetzes.
+Gemeindegesetzes,
+g.40 Meldewesen und Einwohnerregister,
+soweit der Kanton zuständig ist.
 Ordnungsbussen gemäss Art. 943 OR.
 
 2. Sicherheitsdirektion22
@@ -1428,7 +1409,7 @@ Verordnungen
 4. Volkswirtschaftsdirektion11
 4.1 Amt für Wirtschaft und Arbeit
 
-1. 1. 18 - 99
+1. 7. 18 - 101
 
 Gesamter Aufgabenbereich, einschliesslich
 Anordnungen betreffend die Erwerbstätigkeit
@@ -1549,7 +1530,7 @@ b. Aufsicht über die Adoptionsvermittlung.
 7.231 Amt für Abfall, Wasser, Energie
 und Luft
 
-1. 1. 18 - 99
+1. 7. 18 - 101
 
 a. Anordnungen im Bereich Bodenschutz,
 b. Anordnungen im Bereich Direktzahlungen,
