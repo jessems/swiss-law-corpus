@@ -1,135 +1,101 @@
 ---
 jurisdiction: "FR"
 number: "481.0.14"
-title: "Verordnung über die Beteiligung des Staates an der Finanzierung von Dritten gegründeter kultureller Institutionen"
+title: "Beteiligung des Staates an der Finanzierung von Dritten gegründeter kultureller Institutionen"
 lang: "de"
-version: "2013-03-05"
-source: "https://www.lexfind.ch/tolv/29920/de"
+version: "2018-06-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/481.0.14/versions/5324/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6248"
-format: "pdf"
+format: "lexwork"
 ---
 
 481.0.14
-Verordnung
-vom 9. Januar 2007
 
-über die Beteiligung des Staates an der Finanzierung von
-Dritten gegründeter kultureller Institutionen 1)
-1) Anwendung
+Beteiligung des Staates an der Finanzierung von Dritten gegründeter kultureller Institutionen
 
-2013_011.
-
-ausgesetzt, mit Ausnahme des Artikels 2 Abs. 2 : siehe ASF
+vom 29.05.2018 (Fassung in Kraft getreten am 01.06.2018)
 
 Der Staatsrat des Kantons Freiburg
-gestützt auf Artikel 4 Abs. 3 des Gesetzes vom 2. Oktober 1991 über die
-kulturellen Institutionen des Staates (KISG);
-gestützt auf das Subventionsgesetz vom 17. November 1999 (SubG);
+
+gestützt auf Artikel 4 Abs. 3 des Gesetzes vom 2. Oktober 1991 über die kulturellen Institutionen des Staates;
+
+gestützt auf das Subventionsgesetz vom 17. November 1999;
+
 auf Antrag der Direktion für Erziehung, Kultur und Sport,
 
 beschliesst:
-Art. 1
 
-Grundsatz
+###### Art. 1 Grundsatz
 
-1 Der Staatsrat kann sich an der Finanzierung von Dritten gegründeter
+<sup>1</sup> Der Staatsrat kann sich an der Finanzierung von Dritten gegründeter kultureller Institutionen subsidiär beteiligen. Im Sinne einer dynamischen Kulturpolitik, die der Entwicklung und neuen Situationen Rechnung trägt, muss die Gewährung eines finanziellen Beitrags den in dieser Verordnung erwähnten Opportunitätsgründen und festgelegten Kriterien entsprechen.
 
-kultureller Institutionen subsidiär beteiligen. Im Sinne einer dynamischen
-Kulturpolitik, die der Entwicklung und neuen Situationen Rechnung trägt,
-muss die Gewährung eines finanziellen Beitrags den in dieser Verordnung
-erwähnten Opportunitätsgründen und festgelegten Kriterien entsprechen.
-2 Diese Verordnung gilt keinen Anspruch auf einen staatlichen Beitrag und
-dessen Erneuerung.
+<sup>2</sup> Diese Verordnung gibt keinen Anspruch auf einen staatlichen Beitrag und dessen Erneuerung.
 
-Art. 2
-Mittel
-1 Die Beteiligung erfolgt in Form einer einmaligen Investitionshilfe als
-Beitrag an den Bau oder den Erwerb von Immobilien, die für kulturelle
-Veranstaltungen vorgesehen sind.
-2 Die Beteiligung kann auch in Form einer Finanzhilfe an Kulturprogramme
-sowie zum Erwerb, zur Erneuerung oder Ersetzung von Einrichtungen in
-Gastspielhäusern von regionaler Bedeutung ausserhalb der Gemeinden des
-Vereins Coriolis Infrastructures erfolgen. Sie kann nicht höher sein als der
-Betrag, der von den Spielbanken in den kantonalen Kulturfonds einbezahlt
-wird.
+###### Art. 2 Mittel
 
-1
+<sup>1</sup> Die Beteiligung erfolgt in Form einer einmaligen Investitionshilfe als Beitrag an den Bau oder den Erwerb von Immobilien, die für kulturelle Veranstaltungen vorgesehen sind.
 
-Kulturelle Institutionen Dritter, staatliche Finanzierung – V
+<sup>2</sup> Die Beteiligung kann auch in Form einer Finanzhilfe an Kulturprogramme sowie zum Erwerb, zur Erneuerung oder Ersetzung von Einrichtungen in Gastspielhäusern von regionaler Bedeutung ausserhalb der Gemeinden des Vereins «Coriolis Infrastructures» erfolgen. Sie darf nicht höher sein als der Betrag, der von den Spielbanken in den kantonalen Kulturfonds einbezahlt wird.
 
-481.0.14
+<sup>3</sup> Die Beiträge an die Betriebskosten von kulturellen Institutionen, die vor dem Inkrafttreten dieser Verordnung gewährt wurden, bleiben vorbehalten.
 
-Ausnahmsweise kann die Beteiligung auch in Form einer zeitlich
-begrenzten Finanzhilfe an die Betriebskosten erfolgen. Sie wird auf der
-Grundlage eines mehrjährigen Leistungsauftrags gesprochen.
-4 Die Beiträge an die Betriebskosten, die vor dem Inkrafttreten dieser
-Verordnung gewährt wurden, bleiben vorbehalten.
-3
+###### Art. 3 Höchstsatz
 
-Art. 3
-Höchstsatz
-1 Die Gesamthöhe eines Beitrags an die Investition für ein bestimmtes
-Objekt wird aufgrund der Bedeutung des Projekts für das kulturelle Leben
-des Kantons festgelegt. Sie kann höchstens 25 % der anrechenbaren
-Ausgaben betragen.
-2 Die Unterstützung kann höchstens 2 Millionen Franken betragen.
+<sup>1</sup> Ein Beitrag an die Investition für ein bestimmtes Objekt wird aufgrund der Bedeutung des Projekts für das kulturelle Leben des Kantons festgelegt. Er darf höchstens 25 % der anrechenbaren Ausgaben betragen.
 
-Artikel 23 des Subventionsgesetzes vom 17. November 1999 bleibt
-vorbehalten.
+<sup>2</sup> Die Unterstützung darf höchstens 2 Millionen Franken betragen.
 
-3
+<sup>3</sup> Artikel 23 des Subventionsgesetzes vom 17. November 1999 bleibt vorbehalten.
 
-Art. 4
-Anrechenbare Ausgaben
-Die anrechenbaren Ausgaben werden auf der Basis der Gesamtausgaben
-nach Abzug der vom Staat aufgrund anderer gesetzlicher Bestimmungen
-gewährten Beiträge sowie der Beiträge anderer Gemeinwesen berechnet.
-Art. 5
+###### Art. 4 Anrechenbare Ausgaben
 
-Verfahren und Zuständigkeit
+<sup>1</sup> Die anrechenbaren Ausgaben werden auf der Basis der Gesamtausgaben nach Abzug der vom Staat aufgrund anderer gesetzlicher Bestimmungen gewährten Beiträge sowie der Beiträge anderer Gemeinwesen berechnet.
 
-1 Das Beitragsgesuch ist bei der Direktion für Erziehung, Kultur und Sport
+###### Art. 5 Verfahren und Zuständigkeit
 
-(die Direktion) einzureichen, zusammen mit einer ausführlichen
-Beschreibung der kulturellen Institution, einem detaillierten Voranschlag
-und einem Finanzierungsplan. Die Institution muss auf Verlangen alle
-weiteren erforderlichen Auskünfte und Beweissstücke vorlegen.
-2 Die Direktion kann im Rahmen der budgetären Möglichkeiten über die
-Gewährung des beantragten Beitrags oder eines Teils davon entscheiden.
-3 Über die Gewährung eines Beitrags von mehr als 20 000 Franken
-befindet der Staatsrat.
-Art. 6
-Gewährungskriterien
-1 Ein Beitrag kann gewährt werden, wenn die folgenden Bedingungen
-erfüllt sind:
-a) Die Notwendigkeit, eine kulturelle Institution zu schaffen und zu
-betreiben, ist wegen ihrer Bedeutung für das kantonale kulturelle Leben
-und weil sie einen Auftrag erfüllt, den noch keine andere Institution
-erfüllt, erwiesen.
-b) Der Rechtsträger der kulturellen Institution ist eine juristische Person.
+<sup>1</sup> Das Beitragsgesuch muss zusammen mit einer ausführlichen Beschreibung der kulturellen Institution, einem detaillierten Voranschlag und einem Finanzierungsplan bei der Direktion für Erziehung, Kultur und Sport (die Direktion) eingereicht werden. Die Institution muss auf Verlangen alle weiteren erforderlichen Auskünfte und Beweisstücke vorlegen.
 
-2
+<sup>2</sup> Die Direktion kann im Rahmen der budgetären Möglichkeiten über die Gewährung des beantragten Beitrags oder eines Teils davon entscheiden.
 
-Kulturelle Institutionen Dritter, staatliche Finanzierung – V
+<sup>3</sup> Über die Gewährung eines Beitrags von mehr als 20'000 Franken befindet der Staatsrat.
 
-481.0.14
+###### Art. 6 Gewährungskriterien
 
-c) Das direkt betroffene Gemeinwesen des Orts oder der Region gewährt
-der kulturellen Institution eine Unterstützung gemäss seinen Mitteln.
-d) Die kulturelle Institution muss sicherstellen, dass sie ihre kulturellen
-und finanziellen Ziele erreichen kann.
-e) Die Institution muss dem Staat alle nützlichen Informationen über die
-Entwicklung ihres Projekts, dessen Konkretisierung und dessen Betrieb
-liefern.
-2 Der Beitrag kann auf einige Ausgabenposten beschränkt werden.
+<sup>1</sup> Ein Beitrag kann gewährt werden, wenn die folgenden Bedingungen erfüllt sind:
 
-Art. 7
-Periodische Evaluation
-Ausser in Ausnahmefällen werden die kulturellen Institutionen, mit denen
-Leistungsaufträge abgeschlossen wurden, periodisch evaluiert.
-Art. 8
-Inkrafttreten
-Diese Verordnung wird rückwirkend auf den 1. Januar 2007 in Kraft
-gesetzt.
+- a) Die Notwendigkeit, eine kulturelle Institution zu schaffen, ist wegen ihrer Bedeutung für das kantonale kulturelle Leben und weil sie einen Auftrag erfüllt, den noch keine andere Institution wahrnimmt, erwiesen.
+- b) Der Rechtsträger der kulturellen Institution ist eine juristische Person.
+- c) Das direkt betroffene Gemeinwesen des Orts oder der Region gewährt der kulturellen Institution eine Unterstützung gemäss seinen Mitteln.
+- d) Die kulturelle Institution stellt sicher, dass sie ihre kulturellen und finanziellen Ziele erreichen kann.
+- e) Die kulturelle Institution liefert dem Staat alle nützlichen Informationen über die Entwicklung ihres Projekts, dessen Konkretisierung und dessen Betrieb.
 
-3
+<sup>2</sup> Der Beitrag kann auf einige Ausgabenposten beschränkt werden.
+
+###### Art. 7 Periodische Evaluation
+
+<sup>1</sup> Ausser in Ausnahmefällen werden die kulturellen Institutionen, mit denen Leistungsaufträge abgeschlossen wurden, periodisch evaluiert.
+
+###### Art. 8 Aufhebung bisherigen Rechts
+
+<sup>1</sup> Aufgehoben werden:
+
+- a) die Verordnung vom 9. Januar 2007 über die Beteiligung des Staates an der Finanzierung von Dritten gegründeter kultureller Institutionen (SGF 481.0.14);
+- b) die Verordnung vom 5. März 2013 zur Aussetzung der Anwendung der Verordnung über die Beteiligung des Staates an der Finanzierung von Dritten gegründeter kultureller Institutionen (ASF 2013_011).
+
+###### Art. 9 Inkrafttreten
+
+<sup>1</sup> Diese Verordnung tritt am 1. Juni 2018 in Kraft.
+
+2018_033
+
+# Änderungstabelle – Nach Beschlussdatum
+
+| Beschluss | Berührtes Element | Änderungstyp | Inkrafttreten | Quelle (ASF seit 2002) |
+|---|---|---|---|---|
+| 29.05.2018 | Erlass | Grunderlass | 01.06.2018 | 2018_033 |
+
+# Änderungstabelle – Nach Artikel
+
+| Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
+|---|---|---|---|---|
+| Erlass | Grunderlass | 29.05.2018 | 01.06.2018 | 2018_033 |
