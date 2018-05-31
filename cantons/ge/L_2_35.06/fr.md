@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 2 35.06"
 title: "Règlement concernant l’élection de 3 membres du conseil d’administration des Services industriels de Genève par les conseillers municipaux du canton, à l’exception de ceux de la Ville de Genève"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/171134/fr"
+version: "2018-06-01"
+source: "https://www.lexfind.ch/tolv/171135/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31011"
 format: "pdf"
 ---
@@ -93,12 +93,14 @@ vigueur
 22.12.1993
 14.10.1998
 01.01.2011
+16.05.2018
 
 01.02.1988
 30.12.1989
 01.01.1994
 22.10.1998
 01.01.2011
+01.06.2018
 
 Modifications :
 1. n.t. : 2
@@ -106,3 +108,4 @@ Modifications :
 3. n.t. : dénomination du département (3/1)
 4. n.t. : 1-4, 6-7, 11; a. : 8/a
 5. n.t. : rectification selon 7C/1, B 2 05 (12)
+6. n.t. : 1°cons., 2
