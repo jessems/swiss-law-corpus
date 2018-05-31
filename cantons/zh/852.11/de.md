@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "852.11"
 title: "Kinder- und Jugendhilfeverordnung"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/126912/de"
+version: "2018-06-01"
+source: "https://www.lexfind.ch/tolv/126916/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22679"
 format: "pdf"
 ---
@@ -40,7 +40,7 @@ vor Ablauf der Geltungsdauer einzureichen.
 § 5. 1 Der Regierungsrat bestimmt die Präsidentin oder den Prä- Jugendhilfesidenten der Jugendhilfekommission. Diese konstituiert sich im Übri- kommission
 gen selbst.
 
-1. 1. 13 - 79
+1. 7. 18 - 101
 
 1
 
@@ -72,12 +72,17 @@ des Beitrags gemäss Abs. 1 bis 31. Januar und bis 31. Juli.
 3 Die Abrechnung des Rechnungsjahres erfolgt bis 30. Juni des Folgejahres. Für die Berechnung der Gemeindebeiträge ist der Einwohnerbestand massgebend, den das statistische Amt per 31. Dezember des
 Vorjahres erhoben hat.
 
-Entschädigung
+Ausgabenkompetenz
 
-§ 8. 1 Das Amt entscheidet über die Entschädigung von Leistungen gemäss § 11 KJHG. Für die Berechnung der Kosten gilt § 6 sinngemäss.
-2 Es kann Pauschalen ausrichten.
+§ 8.5 1 Das Amt entscheidet im Rahmen der Ausgabenkompetenzen des Regierungsrates endgültig über die Abgeltung
+a. der von Dritten gemäss § 11 KJHG erbrachten Leistungen,
+b. der von den Abklärungsstellen gemäss § 34 KJHG erbrachten Leistungen,
+c. der von den Gemeinden gemäss § 39 KJHG erbrachten Leistungen.
+2 Für die Berechnung der Kosten gilt § 6 sinngemäss.
+3 Es kann Pauschalen ausrichten.
 
-Kostenanteile
+Kostenanteil an
+die Gemeinden5
 
 § 9. 1 Das Amt berechnet die Kostenanteile gemäss § 39 KJHG
 und richtet diese aus. Für die Berechnung der Kosten gilt § 6 sinngemäss.
@@ -87,27 +92,23 @@ für das Folgejahr bis 30. Juni mit.
 des im Vorjahr mitgeteilten Kostenanteils bis 30. Juni und erstellt die
 Abrechnungen bis zum 30. Juni des Folgejahres.
 
-Subventionen
-
-§ 10. Das Amt entscheidet im Rahmen seiner Ausgabenkompetenzen über die Ausrichtung von Subventionen gemäss § 40 KJHG.
-
-Revision
-
-§ 11. 1 Die Kontrolle des Zahlungsverkehrs und der Rechnungslegung für Aufträge aus dem Bereich des Kindesschutzes ist Aufgabe
-der zuständigen Kindes- und Erwachsenenschutzbehörde.4
-
 2
 
 852.11
 
 Kinder- und Jugendhilfeverordnung (KJHV)
 
+§ 10. Das Amt entscheidet im Rahmen seiner Ausgabenkompe- Subventionen
+tenzen über die Ausrichtung von Subventionen gemäss § 40 KJHG.
+§ 11. 1 Die Kontrolle des Zahlungsverkehrs und der Rechnungs- Revision
+legung für Aufträge aus dem Bereich des Kindesschutzes ist Aufgabe
+der zuständigen Kindes- und Erwachsenenschutzbehörde.4
 2 Verwaltet eine Jugendhilfestelle treuhänderisch Mittel von Dritten, bestimmen diese, wer die Prüfung ihrer Rechnungen vorzunehmen
 hat.
 
 D. Gebühren
 § 12. 1 Die Gebühren betragen für:
-a.4 Gutachten und Berichte im Auftrag von
+a. Gutachten und Berichte im Auftrag von
 Gerichten oder Kindes- und Erwachsenenschutzbehörden, pro Stunde Aufwand
 b.4 Anhörung von Kindern im Auftrag von
 Gerichten oder Kindes- und Erwachsenenschutzbehörden:
@@ -131,14 +132,12 @@ h. Abklärungen und Berichte in Adoptionsverfahren:
 1. bis zu einem Aufwand von 20 Stunden,
 pauschal
 2. pro zusätzliche Stunde Aufwand
-i.
-Abklärungen und Berichte in Adoptionsverfahren bei Stiefkinderadoptionen:
-1. bis zu einem Aufwand von zehn Stunden
-2. pro zusätzliche Stunde Aufwand
-
-1. 1. 13 - 79
 
 Gebührenrahmen
+
+4
+
+1. 7. 18 - 101
 
 Fr. 100 bis 200
 
@@ -159,17 +158,18 @@ bis Fr. 30
 Fr. 2000 bis 4000
 Fr. 100 bis 200
 
-Fr. 1000 bis 2000
-Fr. 100 bis 200
-
 3
 
 852.11
 
 Kinder- und Jugendhilfeverordnung (KJHV)
 
-j.
+i.
 
+Abklärungen und Berichte in Adoptionsverfahren bei Stiefkinderadoptionen:
+1. bis zu einem Aufwand von zehn Stunden
+2. pro zusätzliche Stunde Aufwand
+j.
 Eignungsbescheinigungen und Bewilligungen
 in Adoptionsverfahren, pauschal
 k. Nachlassregelungen in Erbschaftsfällen
@@ -182,6 +182,8 @@ gemäss § 32 KJHG, pauschal
 Einkommensund vermögensabhängige
 Gebühren4
 
+Fr. 1000 bis 2000
+Fr. 100 bis 200
 Fr. 300 bis 700
 
 Fr. 100 bis 300
@@ -218,8 +220,6 @@ Leistungsbezug auf die Gebührenpflicht aufmerksam gemacht.
 2 Bei einer Beratung wird mindestens eine volle Stunde verrechnet.
 Ab der zweiten Beratungsstunde werden angebrochene Viertelstunden
 aufgerundet und die Gebühren anteilmässig festgesetzt.
-3 Meldet sich jemand weniger als 24 Stunden vor einem Termin ab,
-wird eine Stunde in Rechnung gestellt. Bei Terminen für die Begleitung bei der Ausübung von Besuchsrechten muss die Abmeldung spätestens 72 Stunden vor Öffnung des Besuchstreffs erfolgen. Andernfalls wird die Gebühr für den ganzen Tag in Rechnung gestellt.
 
 4
 
@@ -227,6 +227,8 @@ Kinder- und Jugendhilfeverordnung (KJHV)
 
 852.11
 
+3 Meldet sich jemand weniger als 24 Stunden vor einem Termin ab,
+wird eine Stunde in Rechnung gestellt. Bei Terminen für die Begleitung bei der Ausübung von Besuchsrechten muss die Abmeldung spätestens 72 Stunden vor Öffnung des Besuchstreffs erfolgen. Andernfalls wird die Gebühr für den ganzen Tag in Rechnung gestellt.
 4 Meldet sich jemand nach Anmeldeschluss von einer Veranstaltung ab, ist die volle Gebühr geschuldet.
 5 Auf die Erhebung von Gebühren kann verzichtet werden, wenn
 jemand aus wichtigen Gründen verhindert ist und die Beratungs- oder
@@ -239,8 +241,10 @@ Inkrafttreten: 1. Januar 2012 (ABl 2011, 3592).
 3 LS 852.1.
 4 Fassung gemäss RRB vom 7. November 2012 (OS 67, 621; ABl 2012-11-16).
 In Kraft seit 1. Januar 2013.
+5 Fassung gemäss RRB vom 14. März 2018 (OS 73, 171; ABl 2018-03-23). In
+Kraft seit 1. Juni 2018.
 2
 
-1. 1. 13 - 79
+1. 7. 18 - 101
 
 5
