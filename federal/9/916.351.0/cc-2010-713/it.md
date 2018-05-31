@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2010/713"
 title: "Ordinanza del 20 ottobre 2010 sul controllo del latte (OCL)"
 short: "OCL"
 lang: "it"
-version: "2017-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/713/20170501/it/pdf-a/fedlex-data-admin-ch-eli-cc-2010-713-20170501-it-pdf-a.pdf"
+version: "2018-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/713/20180601/it/pdf-a/fedlex-data-admin-ch-eli-cc-2010-713-20180601-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sul controllo del latte
 916.351.0
 
 (OCL)
-del 20 ottobre 2010 (Stato 1° maggio 2017)
+del 20 ottobre 2010 (Stato 1° giugno 2018)
 
 Il Consiglio federale svizzero,
 visti gli articoli 15 capoverso 3 e 37 capoverso 1 della legge del 9 ottobre 19921
@@ -103,6 +103,9 @@ pioni comporterebbero oneri sproporzionati.
 2 I laboratori di prova designano, d’intesa con l’Ufficio federale della sicurezza
 
 alimentare e di veterinaria (USAV), i produttori il cui latte è esentato dal controllo.4
+3 Il latte è esentato dal controllo se il veterinario cantonale ordina l’abolizione del
+controllo del latte di cui all’articolo 102 capoverso 1ter lettera d dell’ordinanza del
+27 giugno 1995 sulle epizoozie.5
 Art. 6
 
 Comunicazione dei risultati del controllo del latte
@@ -116,11 +119,12 @@ organizzazioni dei produttori e dei valorizzatori (servizio di amministrazione).
 condizioni per una sospensione della fornitura di latte di cui all’articolo 15 sono
 soddisfatte.
 3 Essi registrano regolarmente nel sistema dʼinformazione per i dati di laboratorio
-(ALIS) di cui allʼordinanza 6 giugno 20145 concernente i sistemi dʼinformazione per
+(ALIS) di cui allʼordinanza 6 giugno 20146 concernente i sistemi dʼinformazione per
 il servizio veterinario pubblico i seguenti dati:
 
 4
 5
+6
 
 2
 
@@ -133,24 +137,25 @@ b.
 
 i risultati di queste analisi;
 
+Nuovo testo giusta il n. I 12 dellʼO del 4 set. 2013 (riorganizzazione del settore della
+sicurezza alimentare e della veterinaria), in vigore dal 1° gen. 2014 (RU 2013 3041).
+Introdotto dal n. II 2 dell’O del 25 apr. 2018, in vigore dal 1° giu. 2018 (RU 2018 2069).
+RS 916.408
+
+Controllo del latte. O
+
+916.351.0
+
 c.
 
 i numeri di identificazione delle aziende detentrici di animali e degli animali
 da cui provengono i campioni oppure, se nessuno di questi numeri è disponibile, il nome e lʼindirizzo del detentore degli animali;
 
-Nuovo testo giusta il n. I 12 dellʼO del 4 set. 2013 (riorganizzazione del settore della
-sicurezza alimentare e della veterinaria), in vigore dal 1° gen. 2014 (RU 2013 3041).
-RS 916.408
-
-Controllo del latte. O
-
 d.
-
-916.351.0
 
 i risultati delle analisi effettuate nellʼambito della presente ordinanza e delle
 disposizioni emanate dal DFI in virtù dellʼarticolo 2 della presente ordinanza
-concernenti lʼigiene nella produzione lattiera.6
+concernenti lʼigiene nella produzione lattiera.7
 
 Art. 7
 
@@ -160,8 +165,8 @@ Accesso ai dati relativi al controllo del latte
 
 esecuzione hanno accesso ai dati relativi al controllo del latte registrati in ALIS per
 il tramite del sistema dʼinformazione per i dati del servizio veterinario pubblico
-raccolti nell’ambito dellʼesecuzione (ASAN) di cui allʼordinanza del 6 giugno 20147
-concernente i sistemi dʼinformazione per il servizio veterinario pubblico.8
+raccolti nell’ambito dellʼesecuzione (ASAN) di cui allʼordinanza del 6 giugno 20148
+concernente i sistemi dʼinformazione per il servizio veterinario pubblico.9
 2 I valorizzatori che acquistano il latte direttamente presso i produttori (primi acqui-
 
 renti di latte) hanno accesso ai dati relativi al controllo del latte per loro rilevanti.
@@ -188,18 +193,10 @@ mente il latte o i prodotti derivati nonché dai valorizzatori.
 4 Il servizio di amministrazione è responsabile dell’incasso e riscuote ogni anno i
 
 contributi dei primi acquirenti di latte.
-Art. 109
-
-Piano di controllo nazionale pluriennale
-
-LʼUSAV elabora un piano di controllo nazionale pluriennale insieme allʼUfficio
-federale dellʼagricoltura e dopo aver sentito le autorità cantonali di esecuzione.
-
-6
 
 7
-8
 
+8
 9
 
 Introdotto dal n. I dell’O del 30 nov. 2012 (RU 2012 6857). Nuovo testo giusta l’all. 3 n.
@@ -209,14 +206,18 @@ RS 916.408
 Nuovo testo giusta l’all. 3 n. II 7 all’O del 6 giu. 2014 concernente i sistemi
 dʼinformazione per il servizio veterinario pubblico, in vigore dal 1° lug. 2014
 (RU 2014 1691).
-Nuovo testo giusta il n. I 12 dellʼO del 4 set. 2013 (riorganizzazione del settore della
-sicurezza alimentare e della veterinaria), in vigore dal 1° gen. 2014 (RU 2013 3041).
 
 3
 
 916.351.0
+Art. 1010
 
 Produzione agricola
+
+Piano di controllo nazionale pluriennale
+
+LʼUSAV elabora un piano di controllo nazionale pluriennale insieme allʼUfficio
+federale dellʼagricoltura e dopo aver sentito le autorità cantonali di esecuzione.
 
 Sezione 3: Laboratori
 Art. 11
@@ -226,15 +227,15 @@ Laboratori di prova
 1 Le
 
 organizzazioni dei produttori e dei valorizzatori designano, d’intesa con
-l’USAV10, i laboratori di prova incaricati del controllo del latte.
+l’USAV11, i laboratori di prova incaricati del controllo del latte.
 
 2 I laboratori di prova devono essere gestiti e valutati secondo la norma europea EN
 
 ISO/IEC 17025 – «Criteri generali per la competenza dei laboratori ad eseguire
-prove e/o tarature»11 nonché:
+prove e/o tarature»12 nonché:
 a.
 
-essere accreditati secondo l’ordinanza del 17 giugno 199612 sull’accreditamento e sulla designazione;
+essere accreditati secondo l’ordinanza del 17 giugno 199613 sull’accreditamento e sulla designazione;
 
 b.
 
@@ -265,6 +266,14 @@ Laboratorio nazionale di riferimento
 zione federale di ricerche Agroscope.
 2 Il laboratorio nazionale di riferimento ha i seguenti compiti:
 
+10
+11
+
+12
+13
+
+4
+
 a.
 
 propone all’USAV i metodi di controllo ufficiali;
@@ -273,33 +282,26 @@ b.
 
 svolge i test di idoneità per i laboratori di prova di cui all’articolo 11;
 
+Nuovo testo giusta il n. I 12 dellʼO del 4 set. 2013 (riorganizzazione del settore della
+sicurezza alimentare e della veterinaria), in vigore dal 1° gen. 2014 (RU 2013 3041).
+Nuova espr. giusta il n. I 12 dellʼO del 4 set. 2013 (riorganizzazione del settore della
+sicurezza alimentare e della veterinaria), in vigore dal 1° gen. 2014 (RU 2013 3041).
+Di detta mod. è tenuto conto in tutto il presente testo.
+Il testo di questa norma può essere richiesto presso l’Associazione svizzera di normalizzazione (snv); Bürglistrasse 29, 8400 Winterthur; www.snv.ch.
+RS 946.512
+
+Controllo del latte. O
+
 c.
+
+916.351.0
 
 assicura il coordinamento tra i laboratori di prova e il laboratorio di riferimento dell'Unione europea.
 
 3 Per lo svolgimento dei test di idoneità, il laboratorio nazionale di riferimento è
 
 accreditato dal Servizio di accreditamento svizzero, conformemente all’ordinanza
-del 17 giugno 199613 sull’accreditamento e sulla designazione.
-
-10
-
-11
-12
-13
-
-4
-
-Nuova espr. giusta il n. I 12 dellʼO del 4 set. 2013 (riorganizzazione del settore della
-sicurezza alimentare e della veterinaria), in vigore dal 1° gen. 2014 (RU 2013 3041).
-Di detta mod. è tenuto conto in tutto il presente testo.
-Il testo di questa norma può essere richiesto presso l’Associazione svizzera di normalizzazione (snv); Bürglistrasse 29, 8400 Winterthur; www.snv.ch.
-RS 946.512
-RS 946.512
-
-Controllo del latte. O
-
-916.351.0
+del 17 giugno 199614 sull’accreditamento e sulla designazione.
 
 Sezione 4:
 Controllo delle aziende detentrici di animali e degli animali
@@ -324,23 +326,16 @@ riguardanti i medicamenti, esso deve essere sottoposto ad una visita veterinaria
 4 Per
 
 i controlli i Cantoni possono avvalersi di organi di controllo accreditati
-secondo la norma europea ISO/IEC 1702014 «Criteri generali per il funzionamento
+secondo la norma europea ISO/IEC 1702015 «Criteri generali per il funzionamento
 dei vari tipi di organismi che effettuano attività di ispezione» e secondo l’ordinanza
-del 17 giugno 199615 sull’accreditamento e sulla designazione.16
+del 17 giugno 199616 sull’accreditamento e sulla designazione.17
 5 La frequenza e il coordinamento dei controlli sono disciplinati dall’ordinanza del
-16 dicembre 201617 sul piano di controllo nazionale della catena alimentare e degli
-oggetti d’uso e nell’ordinanza del 23 ottobre 201318 sul coordinamento dei controlli
-delle aziende agricole.19
+16 dicembre 201618 sul piano di controllo nazionale della catena alimentare e degli
+oggetti d’uso e nell’ordinanza del 23 ottobre 201319 sul coordinamento dei controlli
+delle aziende agricole.20
 6 Le competenti autorità cantonali provvedono affinché i dati relativi ai controlli
 
-vengano registrati o trasferiti nel sistema d’informazione centrale ai sensi dell’articolo 165d della legge del 29 aprile 1998 sull’agricoltura.20
-
-Sezione 5: Provvedimenti amministrativi
-Art. 15
-1 L’autorità cantonale di esecuzione competente dispone la sospensione della forni-
-
-tura di latte contro un produttore:
-a.
+vengano registrati o trasferiti nel sistema d’informazione centrale ai sensi dell’articolo 165d della legge del 29 aprile 1998 sull’agricoltura.21
 
 14
 15
@@ -349,9 +344,9 @@ a.
 18
 19
 20
+21
 
-alla terza contestazione del numero di germi nel latte vaccino nel risultato
-medio mensile nell’arco di quattro mesi di analisi;
+RS 946.512
 Il testo di questa norma può essere richiesto al Centro svizzero d’informazione sulle
 regole tecniche (switec), Bürglistrasse 29, 8400 Winterthur (www.snv.ch).
 RS 946.512
@@ -369,6 +364,16 @@ aziende agricole, in vigore dal 1° gen. 2014 (RU 2013 3867).
 916.351.0
 
 Produzione agricola
+
+Sezione 5: Provvedimenti amministrativi
+Art. 15
+1 L’autorità cantonale di esecuzione competente dispone la sospensione della forni-
+
+tura di latte contro un produttore:
+a.
+
+alla terza contestazione del numero di germi nel latte vaccino nel risultato
+medio mensile nell’arco di quattro mesi di analisi;
 
 b.
 
@@ -393,13 +398,13 @@ Art. 17
 
 Diritto previgente: abrogazione
 
-L’ordinanza del 23 novembre 200521 concernente la qualità del latte è abrogata.
+L’ordinanza del 23 novembre 200522 concernente la qualità del latte è abrogata.
 Art. 18
 
 Modifica del diritto vigente
 
 Le seguenti ordinanze sono modificate come segue:
-…22
+…23
 Art. 19
 
 Disposizione transitoria
@@ -413,8 +418,8 @@ Entrata in vigore
 1 Fatto salvo il capoverso 2, la presente ordinanza entra in vigore il 1° gennaio 2011.
 2 L’articolo 11 capoversi 1–3 entra in vigore il 1° gennaio 2015.
 
-21
 22
+23
 
 6
 

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2010/713"
 title: "Milchprüfungsverordnung vom 20. Oktober 2010 (MiPV)"
 short: "MiPV"
 lang: "de"
-version: "2017-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/713/20170501/de/pdf-a/fedlex-data-admin-ch-eli-cc-2010-713-20170501-de-pdf-a.pdf"
+version: "2018-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/713/20180601/de/pdf-a/fedlex-data-admin-ch-eli-cc-2010-713-20180601-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Milchprüfungsverordnung
 916.351.0
 
 (MiPV)
-vom 20. Oktober 2010 (Stand am 1. Mai 2017)
+vom 20. Oktober 2010 (Stand am 1. Juni 2018)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 15 Absatz 3 und 37 Absatz 1 des Lebensmittelgesetzes
@@ -106,6 +106,10 @@ Transport der Milchproben mit unverhältnismässig hohem Aufwand verbunden sind.
 2 Die Prüflaboratorien bezeichnen im Einvernehmen mit dem Bundesamt für Le-
 
 bensmittelsicherheit und Veterinärwesen (BLV) die Produzentinnen und Produzenten, deren Milch von der Prüfung ausgenommen ist.4
+3 Milch wird von der Prüfung ausgenommen, wenn der Kantonstierarzt nach Artikel
+
+102 Absatz 1ter Buchstabe d der Tierseuchenverordnung vom 27. Juni 19955 den
+Wegfall der Milchprüfung anordnet.6
 Art. 6
 
 Mitteilung der Ergebnisse der Milchprüfung
@@ -120,13 +124,24 @@ Stelle (Administrationsstelle).
 Voraussetzungen für eine Milchliefersperre nach Artikel 15 erfüllt sind.
 3 Sie geben regelmässig die folgenden Daten in das Informationssystem für Labor-
 
-daten (ALIS) nach der Verordnung vom 6. Juni 20145 über die Informationssysteme
+daten (ALIS) nach der Verordnung vom 6. Juni 20147 über die Informationssysteme
 für den öffentlichen Veterinärdienst ein:
-
 4
 5
+6
+7
 
 2
+
+Fassung gemäss Ziff. I 12 der V vom 4. Sept. 2013 (Reorganisation im Bereich Lebensmittelsicherheit und Veterinärwesen), in Kraft seit 1. Jan. 2014 (AS 2013 3041).
+SR 916.401
+Eingefügt durch Ziff. II 2 der V vom 25. April 2018, in Kraft seit 1. Juni 2018
+(AS 2018 2069).
+SR 916.408
+
+Milchprüfungsverordnung
+
+916.351.0
 
 a.
 
@@ -135,13 +150,6 @@ Herkunft der Proben, die auf meldepflichtige Seuchen und auf Antibiotikaresisten
 b.
 
 Ergebnisse dieser Untersuchungen;
-
-Fassung gemäss Ziff. I 12 der V vom 4. Sept. 2013 (Reorganisation im Bereich Lebensmittelsicherheit und Veterinärwesen), in Kraft seit 1. Jan. 2014 (AS 2013 3041).
-SR 916.408
-
-Milchprüfungsverordnung
-
-916.351.0
 
 c.
 
@@ -152,7 +160,7 @@ d.
 
 Ergebnisse der Untersuchungen, die im Rahmen dieser Verordnung und der
 vom EDI gestützt auf Artikel 2 dieser Verordnung erlassenen Bestimmungen
-über die Hygiene bei der Milchproduktion durchgeführt worden sind.6
+über die Hygiene bei der Milchproduktion durchgeführt worden sind.8
 
 Art. 7
 
@@ -161,7 +169,7 @@ Zugriff auf die Prüfungsdaten
 1 Das BLV, das nationale Referenzlaboratorium (Art. 13) und die kantonalen Voll-
 
 zugsstellen haben über das Informationssystem für Vollzugsdaten des öffentlichen
-Veterinärdienstes (ASAN) nach der Verordnung vom 6. Juni 20147 über die Informationssysteme für den öffentlichen Veterinärdienst Zugriff auf die in ALIS erfassten Prüfungsdaten.8
+Veterinärdienstes (ASAN) nach der Verordnung vom 6. Juni 20149 über die Informationssysteme für den öffentlichen Veterinärdienst Zugriff auf die in ALIS erfassten Prüfungsdaten.10
 2 Die Verwerterinnen und Verwerter, die die Milch direkt von den Produzentinnen
 
 und Produzenten beziehen (Erstmilchkäuferinnen und Erstmilchkäufer), haben
@@ -188,11 +196,10 @@ die Milch oder daraus hergestellte Produkte direkt abliefern, sowie die Verwerte
 4 Die Administrationsstelle ist verantwortlich für das Inkasso und zieht die Beiträge
 
 jährlich bei den Erstmilchkäuferinnen und Erstmilchkäufern ein.
-
-6
-
-7
 8
+
+9
+10
 
 Eingefügt durch Ziff. I der V vom 30. Nov. 2012 (AS 2012 6857). Fassung gemäss
 Anhang 3 Ziff. II 7 der V vom 6. Juni 2014 über die Informationssysteme für den öffentlichen Veterinärdienst, in Kraft seit 1. Juli 2014 (AS 2014 1691).
@@ -202,7 +209,7 @@ Fassung gemäss Anhang 3 Ziff. II 7 der V vom 6. Juni 2014 über die Information
 3
 
 916.351.0
-Art. 109
+Art. 1011
 
 Landwirtschaftliche Produktion
 
@@ -218,14 +225,14 @@ Prüflaboratorien
 
 1 Die Produzenten- und Verwerterorganisationen bestimmen im Einvernehmen mit
 
-dem BLV10 die Prüflaboratorien, die die Milch prüfen.
+dem BLV12 die Prüflaboratorien, die die Milch prüfen.
 2 Die Prüflaboratorien müssen nach der europäischen Norm EN ISO/IEC 17025 über
 
-«Allgemeine Anforderungen an die Kompetenz von Prüf- und Kalibrierlaboratorien»11 betrieben und bewertet werden sowie:
+«Allgemeine Anforderungen an die Kompetenz von Prüf- und Kalibrierlaboratorien»13 betrieben und bewertet werden sowie:
 a.
 
 nach der Akkreditierungs- und Bezeichnungsverordnung vom 17. Juni
-199612 akkreditiert sein;
+199614 akkreditiert sein;
 
 b.
 
@@ -258,12 +265,12 @@ Nationales Referenzlaboratorium
 Agroscope.
 2 Das nationale Referenzlaboratorium hat folgende Aufgaben:
 
-9
-10
-
 11
-
 12
+
+13
+
+14
 
 4
 
@@ -297,7 +304,7 @@ Es sorgt für die Koordination zwischen den Prüflaboratorien und dem Referenzla
 
 die Durchführung der Eignungsprüfungen wird das Referenzlaboratorium
 durch die Schweizerische Akkreditierungsstelle nach der Akkreditierungs- und
-Bezeichnungsverordnung vom 17. Juni 199613 akkreditiert.
+Bezeichnungsverordnung vom 17. Juni 199615 akkreditiert.
 
 4. Abschnitt: Kontrolle der Tierhaltungen und der Tiere
 Art. 14
@@ -322,19 +329,19 @@ rungen nicht entspricht, so muss es tierärztlich untersucht werden.
 4 Die Kantone können zur Kontrolle Stellen beiziehen, die nach der europäischen
 
 Norm ISO/IEC 17020 «Allgemeine Kriterien für den Betrieb verschiedener Typen
-von Stellen, die Inspektionen durchführen»14 und der Akkreditierungs- und Bezeichnungsverordnung vom 17. Juni 199615 akkreditiert sind.16
+von Stellen, die Inspektionen durchführen»16 und der Akkreditierungs- und Bezeichnungsverordnung vom 17. Juni 199617 akkreditiert sind.18
 5 Die Häufigkeit und die Koordination der Kontrollen richten sich nach der Verord-
 
-nung vom 16. Dezember 201617 über den nationalen Kontrollplan der Lebensmittelkette und Gebrauchsgegenstände und nach der Verordnung vom 23. Oktober 201318
-über die Koordination der Kontrollen auf Landwirtschaftsbetrieben.19
+nung vom 16. Dezember 201619 über den nationalen Kontrollplan der Lebensmittelkette und Gebrauchsgegenstände und nach der Verordnung vom 23. Oktober 201320
+über die Koordination der Kontrollen auf Landwirtschaftsbetrieben.21
 
-13
-14
 15
 16
 17
 18
 19
+20
+21
 
 SR 946.512
 Der Text dieser Norm kann bezogen werden bei der Schweizerischen NormenVereinigung, Bürglistrasse 29, 8400 Winterthur; www.snv.ch.
@@ -355,7 +362,7 @@ Landwirtschaftliche Produktion
 6 Die zuständigen kantonalen Behörden sorgen dafür, dass die Kontrolldaten im
 
 zentralen Informationssystem nach Artikel 165d des Landwirtschaftsgesetzes vom
-29. April 1998 erfasst oder dahin übermittelt werden.20
+29. April 1998 erfasst oder dahin übermittelt werden.22
 
 5. Abschnitt: Verwaltungsmassnahmen
 Art. 15
@@ -389,13 +396,13 @@ Art. 17
 
 Aufhebung bisherigen Rechts
 
-Die Milchqualitätsverordnung vom 23. November 200521 wird aufgehoben.
+Die Milchqualitätsverordnung vom 23. November 200523 wird aufgehoben.
 Art. 18
 
 Änderung bisherigen Rechts
 
 Die nachstehenden Verordnungen werden wie folgt geändert:
-…22
+…24
 Art. 19
 
 Übergangsbestimmung
@@ -403,9 +410,9 @@ Art. 19
 Für die Bestimmung der Prüflaboratorien, welche die Milch prüfen, gilt bis zum
 31. Dezember 2014 das bisherige Recht.
 
-20
-21
 22
+23
+24
 
 6
 
