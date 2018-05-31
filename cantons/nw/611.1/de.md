@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "611.1"
 title: "Gesetz über die Raumplanung und das öffentliche Baurecht"
 lang: "de"
-version: "2018-04-01"
-source: "https://www.lexfind.ch/tolv/65408/de"
+version: "2018-06-01"
+source: "https://www.lexfind.ch/tolv/65409/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12656"
 format: "pdf"
 ---
@@ -46,7 +46,7 @@ vom 22. September 2005 über die Harmonisierung der Baubegriffe
 1. massgebendes Terrain (Ziff. 1.1);
 2. Gebäude (Ziff. 2.1);
 
-Stand: 1. April 2018
+Stand: 1. Juni 2018
 
 Grau hinterlegte Artikel treten gemäss Art. 207 gemeindeweise in
 Kraft (vgl. NG 611.111).
@@ -174,7 +174,7 @@ Planungsgrundsätze
 die Planungsgrundsätze im Sinne des RPG2.
 2 Sie achten auf die natürlichen Gegebenheiten sowie auf die Bedürfnisse der Bevölkerung und der Wirtschaft.
 
-Stand: 1. April 2018
+Stand: 1. Juni 2018
 
 Grau hinterlegte Artikel treten gemäss Art. 207 gemeindeweise in
 Kraft (vgl. NG 611.111).
@@ -316,7 +316,7 @@ die zulässige Nutzung nach dieser Gesetzgebung;
 die Umgebungsgestaltung, insbesondere über Terraingestaltung,
 Mauern und Bepflanzung;
 
-Stand: 1. April 2018
+Stand: 1. Juni 2018
 
 Grau hinterlegte Artikel treten gemäss Art. 207 gemeindeweise in
 Kraft (vgl. NG 611.111).
@@ -390,7 +390,7 @@ Art. 20
 
 4. Abänderungsanträge
 
-1 Die Stimmberechtigten können bis spätestens zehn Tage vor der Gemeindeversammlung schriftlich und begründet beim Gemeinderat Abänderungsanträge im Sinne des Gemeindegesetzes5 einreichen.
+1 Die Stimmberechtigten können bis spätestens zehn Tage vor der Gemeindeversammlung schriftlich und begründet beim Gemeinderat Abänderungsanträge im Sinne des Gemeindegesetzes 5 einreichen.
 2 Abänderungsanträge sind nur zulässig, wenn sie sich auf Bestimmungen oder Grundstücke beziehen, die bereits durch das öffentliche Auflageverfahren betroffen waren.
 3 Die Gemeinde orientiert die betroffenen Grundeigentümerinnen und
 Grundeigentümer sowie die Direktion über den Eingang von Abänderungsanträgen.
@@ -409,7 +409,7 @@ bekanntzugeben und zu begründen.
 3 Nicht stimmberechtigte Personen, die Einwendungen erhoben haben
 oder deren Grundeigentum durch Einwendungen oder Abänderungsanträge direkt betroffen ist, sind berechtigt, sich an der Gemeindeversamm-
 
-Stand: 1. April 2018
+Stand: 1. Juni 2018
 
 Grau hinterlegte Artikel treten gemäss Art. 207 gemeindeweise in
 Kraft (vgl. NG 611.111).
@@ -518,7 +518,7 @@ betroffen sind.
 
 1.
 
-Stand: 1. April 2018
+Stand: 1. Juni 2018
 
 Grau hinterlegte Artikel treten gemäss Art. 207 gemeindeweise in
 Kraft (vgl. NG 611.111).
@@ -624,7 +624,7 @@ Zweck, Inhalt
 
 1 Der Bebauungsplan bezweckt die Festlegung massgeblicher Elemente einer Überbauung, die weitere Unterteilung der Bauzonen, die
 
-Stand: 1. April 2018
+Stand: 1. Juni 2018
 
 Grau hinterlegte Artikel treten gemäss Art. 207 gemeindeweise in
 Kraft (vgl. NG 611.111).
@@ -726,7 +726,7 @@ erscheint;
 2. der Zonencharakter gewahrt bleibt;
 3. die geplante Überbauung gegenüber der Normalbauweise wesentliche Vorteile aufweist;
 
-Stand: 1. April 2018
+Stand: 1. Juni 2018
 
 Grau hinterlegte Artikel treten gemäss Art. 207 gemeindeweise in
 Kraft (vgl. NG 611.111).
@@ -754,7 +754,7 @@ folgender Qualitätsbonus zugesprochen werden:
 1. Erhöhung der Gesamthöhe um höchstens 3.5 m;
 2. Erhöhung der Überbauungsziffer um höchstens 20 Prozent; und
 3. Reduktion der Grünflächenziffer um höchstens 20 Prozent.
-4 Weitere Boni sind nicht zulässig; vorbehalten bleibt der Nutzungsbonus gemäss Art. 57c Abs. 2.50
+4 Weitere Boni sind nicht zulässig; vorbehalten bleibt der Nutzungsbonus gemäss Art. 57c Abs. 3.50
 
 Art. 38
 
@@ -833,7 +833,7 @@ Zweck, provisorische Bestimmungen
 Nutzungsplanung; sie soll Vorkehren verhindern, welche deren Verwirklichung erschweren.
 2 Mit dem Erlass einer Planungszone sind gleichzeitig die provisorischen Bau- und Nutzungsvorschriften festzulegen. Sie treten mit der Veröffentlichung in Kraft.
 
-Stand: 1. April 2018
+Stand: 1. Juni 2018
 
 Grau hinterlegte Artikel treten gemäss Art. 207 gemeindeweise in
 Kraft (vgl. NG 611.111).
@@ -981,7 +981,7 @@ Zonen können sich überlagern, wenn:
 sich ihre Zwecke nicht ausschliessen; oder
 die Nutzung zeitlich gestaffelt erfolgt.
 
-Stand: 1. April 2018
+Stand: 1. Juni 2018
 
 Grau hinterlegte Artikel treten gemäss Art. 207 gemeindeweise in
 Kraft (vgl. NG 611.111).
@@ -1093,7 +1093,7 @@ Zone für öffentliche Zwecke
 dienenden Bauten und Anlagen bestimmt, für die ein voraussehbares Bedürfnis besteht. Die zulässige Nutzung ist im Bau- und Zonenreglement
 konkret zu umschreiben.
 
-Stand: 1. April 2018
+Stand: 1. Juni 2018
 
 Grau hinterlegte Artikel treten gemäss Art. 207 gemeindeweise in
 Kraft (vgl. NG 611.111).
@@ -1192,7 +1192,7 @@ des gemeinnützigen Wohnbaus abtreten, wenn:
 1. die Anerkennung gemäss Art. 5 WRFG51 entzogen wurde; und
 2. die Ausübung des Kaufrechts sichergestellt ist.
 
-Stand: 1. April 2018
+Stand: 1. Juni 2018
 
 Grau hinterlegte Artikel treten gemäss Art. 207 gemeindeweise in
 Kraft (vgl. NG 611.111).
@@ -1276,7 +1276,7 @@ Art. 62
 
 Landwirtschaftszone
 
-Die Landwirtschaftszone dient den in der Raumplanungsgesetzgebung2
+Die Landwirtschaftszone dient den in der Raumplanungsgesetzgebung 2
 aufgeführten Zielen.
 Art. 63
 
@@ -1310,7 +1310,7 @@ das keiner Nutzung zugewiesen werden kann, wie insbesondere Ödland oder Geröll
 
 1.
 
-Stand: 1. April 2018
+Stand: 1. Juni 2018
 
 Grau hinterlegte Artikel treten gemäss Art. 207 gemeindeweise in
 Kraft (vgl. NG 611.111).
@@ -1418,7 +1418,7 @@ der Gefahrenzone 1 (Bauverbot);
 der Gefahrenzone 2 (Bauen mit Auflagen); oder
 der Gefahrenzone 3 (Hinweisbereich).
 
-Stand: 1. April 2018
+Stand: 1. Juni 2018
 
 Grau hinterlegte Artikel treten gemäss Art. 207 gemeindeweise in
 Kraft (vgl. NG 611.111).
@@ -1527,7 +1527,7 @@ die Erschliessungskosten.
 im Verhältnis zu dem aus der Erschliessung erwachsenden Vorteil.
 3 Die Beiträge sind zu leisten, wenn die Erschliessungsanlagen benutzbar sind.
 
-Stand: 1. April 2018
+Stand: 1. Juni 2018
 
 Grau hinterlegte Artikel treten gemäss Art. 207 gemeindeweise in
 Kraft (vgl. NG 611.111).
@@ -1611,7 +1611,7 @@ Land für den Gemeinbedarf
 1 Von den betroffenen Grundstücken können Flächen für Verkehrsanlagen, Abstellflächen für Fahrzeuge, Spielplätze, Freizeitanlagen und weitere den gemeinsamen Bedürfnissen dienende Anlagen ausgeschieden
 werden.
 2 Diese Flächen sind den Eigentümerinnen und Eigentümern zu Gesamteigentum zuzuweisen, soweit sie nicht ins Eigentum eines Gemeinwesens übergehen.
-3 Für die Abtretung von Rechten zu öffentlichen Zwecken ist die Entschädigung nach den Bestimmungen der Enteignungsgesetzgebung 6
+3 Für die Abtretung von Rechten zu öffentlichen Zwecken ist die Entschädigung nach den Bestimmungen der Enteignungsgesetzgebung6
 festzusetzen, wenn eine gütliche Einigung nicht zustande kommt.
 
 Art. 82
@@ -1628,7 +1628,7 @@ auszugleichen. Durch Dienstbarkeiten Betroffene haben einen angemessenen Vorteil
 3 Reicht der Anteil einer Grundeigentümerin oder eines Grundeigentümers an der Verteilmasse zur Bildung eines überbaubaren Grundstücks
 nicht aus, ist eine finanzielle Abgeltung zu entrichten.
 
-Stand: 1. April 2018
+Stand: 1. Juni 2018
 
 Grau hinterlegte Artikel treten gemäss Art. 207 gemeindeweise in
 Kraft (vgl. NG 611.111).
@@ -1732,7 +1732,7 @@ die allfällig zu leistenden Entschädigungen; und
 die Verteilung der Kosten.
 Im Übrigen gelten die Bestimmungen über die Landumlegung.
 
-Stand: 1. April 2018
+Stand: 1. Juni 2018
 
 Grau hinterlegte Artikel treten gemäss Art. 207 gemeindeweise in
 Kraft (vgl. NG 611.111).
@@ -1836,7 +1836,7 @@ Zeichen und Einrichtungen auf privatem Grund
 Der Kanton, die Gemeinden und die Unternehmen der Kommunikation
 sowie der Wasser- und Energieversorgung sind berechtigt, auf eigene
 Kosten an Grundstücken und Bauten unentgeltlich Zeichen und Einrichtungen anzubringen, soweit es das öffentliche Interesse erfordert.
-Stand: 1. April 2018
+Stand: 1. Juni 2018
 
 Grau hinterlegte Artikel treten gemäss Art. 207 gemeindeweise in
 Kraft (vgl. NG 611.111).
@@ -1942,7 +1942,7 @@ Abstand gemäss Art. 118 ff. oder der Spezialgesetzgebung zu berücksichtigen is
 Ausnahme von:
 1. Kamine um höchstens 2 m;
 
-Stand: 1. April 2018
+Stand: 1. Juni 2018
 
 Grau hinterlegte Artikel treten gemäss Art. 207 gemeindeweise in
 Kraft (vgl. NG 611.111).
@@ -2046,7 +2046,7 @@ dem Gemeinderat davon Kenntnis zu geben.
 der einzelnen Grundstücke fest. Er verfügt die erforderlichen Nutzungsübertragungen, wenn die zulässige Nutzungsziffer bei einzelnen Grundstücken überschritten ist; die Beschränkung gemäss Art. 105 ist nicht anwendbar.
 3 Die Nutzungsübertragung ist gemäss Art. 107 im Grundbuch anzumerken.
 
-Stand: 1. April 2018
+Stand: 1. Juni 2018
 
 Grau hinterlegte Artikel treten gemäss Art. 207 gemeindeweise in
 Kraft (vgl. NG 611.111).
@@ -2159,7 +2159,7 @@ Ausnahmebewilligung
 3. bei schwierigem Baugelände;
 4. zur Erhaltung architektonisch oder historisch wertvoller Ortsteile;
 
-Stand: 1. April 2018
+Stand: 1. Juni 2018
 
 Grau hinterlegte Artikel treten gemäss Art. 207 gemeindeweise in
 Kraft (vgl. NG 611.111).
@@ -2277,7 +2277,7 @@ Verhältnisse mit Genehmigung des für den Wald zuständigen Amtes in
 Abweichung von Abs. 1 Ziff. 1 einen geringeren Abstand bewilligen.
 3 Die Genehmigung darf nur erteilt werden, wenn:
 
-Stand: 1. April 2018
+Stand: 1. Juni 2018
 
 Grau hinterlegte Artikel treten gemäss Art. 207 gemeindeweise in
 Kraft (vgl. NG 611.111).
@@ -2388,7 +2388,7 @@ von Wohngebieten, Luft, Gewässern oder geschützten Objekten der
 Schaffung von Abstellplätzen auf den einzelnen Grundstücken entgegensteht; oder
 2. wenn die Schaffung von Abstellplätzen wegen der örtlichen Verhältnisse nicht möglich oder nicht zumutbar ist.
 
-Stand: 1. April 2018
+Stand: 1. Juni 2018
 
 Grau hinterlegte Artikel treten gemäss Art. 207 gemeindeweise in
 Kraft (vgl. NG 611.111).
@@ -2487,7 +2487,7 @@ Stand der Technik entsprechenden Massnahmen zu treffen, die:
 1. zum Schutze von Menschen, Tieren und Sachen erforderlich sind;
 oder
 
-Stand: 1. April 2018
+Stand: 1. Juni 2018
 
 Grau hinterlegte Artikel treten gemäss Art. 207 gemeindeweise in
 Kraft (vgl. NG 611.111).
@@ -2593,7 +2593,7 @@ Zweck der Nutzungszone oder den baupolizeilichen Bestimmungen widersprechen, dü
 1. bestehende Bauten und Anlagen, die dem Zweck der Nutzungszone
 widersprechen, massvoll erweitert werden;
 
-Stand: 1. April 2018
+Stand: 1. Juni 2018
 
 Grau hinterlegte Artikel treten gemäss Art. 207 gemeindeweise in
 Kraft (vgl. NG 611.111).
@@ -2717,7 +2717,7 @@ sofern sie neu erstellt werden oder sich ihre äussere Form verändert.
 
 Der Regierungsrat regelt in einer Verordnung:
 
-Stand: 1. April 2018
+Stand: 1. Juni 2018
 
 Grau hinterlegte Artikel treten gemäss Art. 207 gemeindeweise in
 Kraft (vgl. NG 611.111).
@@ -2749,7 +2749,9 @@ Der Entscheid gilt als selbständig anfechtbarer Zwischenentscheid.
 
 Art. 150
 
-Baukoordination
+53
+
+Kantonale Baukoordination
 1. Einleitung des Verfahrens
 
 1 Die Gemeinde hat das Baugesuch zusammen mit den Unterlagen an
@@ -2823,7 +2825,7 @@ keine besonderen Auflagen und Bedingungen festgelegt werden.
 2 Soweit Ausnahmebewilligungen erteilt werden, sind sie in der Baubewilligung samt Auflagen und Bedingungen ausdrücklich festzuhalten und
 zu begründen.
 
-Stand: 1. April 2018
+Stand: 1. Juni 2018
 
 Grau hinterlegte Artikel treten gemäss Art. 207 gemeindeweise in
 Kraft (vgl. NG 611.111).
@@ -2937,7 +2939,7 @@ werden.
 zweimal um höchstens je ein Jahr erstrecken; der Regierungsrat regelt in
 einer Verordnung die Voraussetzungen für die Verlängerung der Geltungsdauer.
 
-Stand: 1. April 2018
+Stand: 1. Juni 2018
 
 Grau hinterlegte Artikel treten gemäss Art. 207 gemeindeweise in
 Kraft (vgl. NG 611.111).
@@ -3045,10 +3047,10 @@ Art. 166
 Anmerkung öffentlich-rechtlicher
 Eigentumsbeschränkungen
 
-Zum Zwecke des Vollzugs der Raumplanungsgesetzgebung 2, dieses
+Zum Zwecke des Vollzugs der Raumplanungsgesetzgebung2, dieses
 Gesetzes oder der sich darauf stützenden Bestimmungen hat die Behörde oder Amtsstelle ihre Massnahmen, Auflagen und Bedingungen als
 öffentlich-rechtliche Eigentumsbeschränkungen gemäss Art. 20 Abs. 1
-des Gesetzes über das Grundbuch 19 auf Kosten der Gesuchstellerin oder
+des Gesetzes über das Grundbuch19 auf Kosten der Gesuchstellerin oder
 des Gesuchstellers im Grundbuch des Baugrundstücks anmerken zu lassen.
 1
 
@@ -3059,13 +3061,13 @@ Art. 167
 
 Wiederherstellung des gesetzmässigen Zustandes
 
-Wer einer gestützt auf die Raumplanungsgesetzgebung2 oder dieses
+Wer einer gestützt auf die Raumplanungsgesetzgebung 2 oder dieses
 Gesetz erlassenen Verfügung zuwiderhandelt oder eine Bedingung oder
 Auflage nicht erfüllt, hat auf seine Kosten den rechtswidrigen Zustand zu
 beseitigen.
 1
 
-Stand: 1. April 2018
+Stand: 1. Juni 2018
 
 Grau hinterlegte Artikel treten gemäss Art. 207 gemeindeweise in
 Kraft (vgl. NG 611.111).
@@ -3111,11 +3113,10 @@ gemäss Art. 28 Abs. 3 kann binnen 20 Tagen nach erfolgter Zustellung
 bei der Direktion Beschwerde erhoben werden.
 2 Gegen alle übrigen Verfügungen des Gemeinderates sowie Verfügungen einer anderen kommunalen Baubewilligungsbehörde, der Stimmberechtigten der Gemeinde und der Direktion kann binnen 20 Tagen nach
 erfolgter Zustellung beim Regierungsrat Beschwerde erhoben werden.49
-3
+3 Bei der Koordination baurechtlicher Verfahren und für die übrigen
+Rechtsmittelbestimmungen gilt das Verwaltungsrechtspflegegesetz20.53
 
 56
-
-...49
 
 Grau hinterlegte Artikel treten gemäss Art. 207 gemeindeweise in Kraft (vgl.
 NG 611.111).
@@ -3124,22 +3125,16 @@ Planungs- und Baugesetz, PBG
 
 Art. 169a
 
-611.1
-
-Rechtsmittelkoordination49
-
-1 Für sämtliche Verfügungen, die zusammen mit der Baubewilligung zu
-eröffnen sind, ist der Regierungsrat die Beschwerdeinstanz.
-2 Sieht das Bundesrecht für eine Verfügung, die zusammen mit der Baubewilligung zu eröffnen ist, eine Beschwerdefrist von mehr als 20 Tagen
-vor, so gilt diese Frist für sämtliche Entscheide, die gemeinsam eröffnet
-werden.
+Aufgehoben53
 
 Art. 170
 
 Legitimation, Behördenbeschwerde
 
+611.1
+
 1 Die Befugnis zur Einreichung von Einwendungen und Beschwerden
-richtet sich nach der Gesetzgebung über die Verwaltungsrechtspflege20.
+richtet sich nach der Gesetzgebung über die Verwaltungsrechtspflege 20.
 2
 
 ...49
@@ -3171,24 +3166,22 @@ ohne Bewilligung bewilligungspflichtige Bauten oder Anlagen errichtet, ändert o
 1.
 
 4 Anstelle einer juristischen Person, einer Kollektiv- oder Kommanditgesellschaft sind die natürlichen Personen strafbar, die für sie gehandelt
-
-Stand: 1. April 2018
-
-Grau hinterlegte Artikel treten gemäss Art. 207 gemeindeweise in
-Kraft (vgl. NG 611.111).
-57
-
-611.1
-
-Planungs- und Baugesetz, PBG
-
 haben oder hätten handeln sollen. Können diese nicht festgestellt werden, wird die juristische Person oder die Gesellschaft zur Bezahlung der
 Busse verurteilt.
 5 Die Strafverfolgung verjährt mit Ablauf von drei Jahren nach Kenntnis
 der Tat, spätestens aber nach fünf Jahren seit der letzten strafbaren
 Handlung.
 
+Stand: 1. Juni 2018
+
+Grau hinterlegte Artikel treten gemäss Art. 207 gemeindeweise in
+Kraft (vgl. NG 611.111).
+57
+
+611.1
 Art. 172
+
+Planungs- und Baugesetz, PBG
 
 Anzeigepflicht
 
@@ -3226,23 +3219,11 @@ Eine Auszonung kann unterbleiben, wenn:
 die Bauzonenkapazitäten den bundesrechtlichen Planungshorizont
 nicht übersteigen;
 2. keine anderweitigen Einzonungsmöglichkeiten bestehen; oder
+3. Baugebiete in teilweise überbauten Sondernutzungsplangebieten
+betroffen sind.
 3
 
 1.
-
-58
-
-Grau hinterlegte Artikel treten gemäss Art. 207 gemeindeweise in Kraft (vgl.
-NG 611.111).
-
-Planungs- und Baugesetz, PBG
-
-3.
-
-611.1
-
-Baugebiete in teilweise überbauten Sondernutzungsplangebieten
-betroffen sind.
 
 Art. 176
 
@@ -3250,6 +3231,15 @@ Art. 176
 
 Die beim Inkrafttreten dieses Gesetzes bestehenden Ausnützungsübertragungen sind im Baubewilligungs- und Sondernutzungsplanverfahren
 sowohl auf den berechtigten wie auch auf den belasteten Grundstücken
+58
+
+Grau hinterlegte Artikel treten gemäss Art. 207 gemeindeweise in Kraft (vgl.
+NG 611.111).
+
+Planungs- und Baugesetz, PBG
+
+611.1
+
 bei der Einhaltung der Nutzungsziffern verhältnismässig zu berücksichtigen.
 Art. 177
 
@@ -3274,22 +3264,20 @@ Aufhebung bisherigen Rechts
 Mit dem gemeindeweisen Inkrafttreten dieses Gesetzes gemäss Art. 207
 Abs. 2 werden für die entsprechende Gemeinde jeweils aufgehoben:
 1. das Gesetz vom 24. April 1988 über die Raumplanung und das öffentliche Baurecht (Baugesetz; BauG)21;
-Stand: 1. April 2018
+2. die Vollziehungsverordnung vom 3. Juli 1996 zum Gesetz über die
+Raumplanung und das öffentliche Baurecht (Bauverordnung;
+BauV)22.
+
+Stand: 1. Juni 2018
 
 Grau hinterlegte Artikel treten gemäss Art. 207 gemeindeweise in
 Kraft (vgl. NG 611.111).
 59
 
 611.1
-2.
+Art. 179
 
 Planungs- und Baugesetz, PBG
-
-die Vollziehungsverordnung vom 3. Juli 1996 zum Gesetz über die
-Raumplanung und das öffentliche Baurecht (Bauverordnung;
-BauV)22.
-
-Art. 179
 
 Änderung bisherigen Rechts
 1. Bürgerrechtsgesetz
@@ -3334,6 +3322,12 @@ Art. 185
 
 Die Vollziehungsverordnung vom 29. Juni 1994 zum Gesetz über die Einführung des Schweizerischen Zivilgesetzbuches betreffend das herrenlose Land und den Untergrund (Vollziehungsverordnung 2 zum
 EGZGB)28 wird wie folgt geändert: …
+Art. 186
+
+8. Flurgenossenschaftsgesetz
+
+Das Gesetz vom 19. Dezember 2012 über die Flurgenossenschaften
+(Flurgenossenschaftsgesetz, FlurG)29 wird wie folgt geändert: …
 60
 
 Grau hinterlegte Artikel treten gemäss Art. 207 gemeindeweise in Kraft (vgl.
@@ -3341,15 +3335,9 @@ NG 611.111).
 
 Planungs- und Baugesetz, PBG
 
-Art. 186
+Art. 187
 
 611.1
-
-8. Flurgenossenschaftsgesetz
-
-Das Gesetz vom 19. Dezember 2012 über die Flurgenossenschaften
-(Flurgenossenschaftsgesetz, FlurG)29 wird wie folgt geändert: …
-Art. 187
 
 9. Verwaltungsrechtspflegeverordnung
 
@@ -3397,22 +3385,22 @@ Art. 194
 Das Einführungsgesetz vom 29. April 1990 zur Bundesgesetzgebung
 über Fuss- und Wanderwege (Fuss- und Wanderweggesetz)36 wird wie
 folgt geändert: …
-Stand: 1. April 2018
+Art. 195
+
+17. Strassengesetz
+
+Das Gesetz vom 24. April 1966 über den Bau und Unterhalt der Strassen
+(Strassengesetz)7 wird wie folgt geändert: …
+Stand: 1. Juni 2018
 
 Grau hinterlegte Artikel treten gemäss Art. 207 gemeindeweise in
 Kraft (vgl. NG 611.111).
 61
 
 611.1
-Art. 195
+Art. 196
 
 Planungs- und Baugesetz, PBG
-
-17. Strassengesetz
-
-Das Gesetz vom 24. April 1966 über den Bau und Unterhalt der Strassen
-(Strassengesetz)7 wird wie folgt geändert: …
-Art. 196
 
 18. Strassenverordnung
 
@@ -3455,6 +3443,11 @@ Art. 202
 
 Das Einführungsgesetz vom 11. März 1998 zum Bundesgesetz über den
 Wald (Kantonales Waldgesetz)43 wird wie folgt geändert: …
+Art. 203
+
+25. Bergregalgesetz
+
+Das Gesetz vom 29. April 1979 über die Gewinnung mineralischer Rohstoffe (Bergregalgesetz)44 wird wie folgt geändert: …
 
 62
 
@@ -3463,14 +3456,9 @@ NG 611.111).
 
 Planungs- und Baugesetz, PBG
 
-Art. 203
+Art. 204
 
 611.1
-
-25. Bergregalgesetz
-
-Das Gesetz vom 29. April 1979 über die Gewinnung mineralischer Rohstoffe (Bergregalgesetz)44 wird wie folgt geändert: …
-Art. 204
 
 26. Bergregalverordnung
 
@@ -3504,7 +3492,7 @@ des bisherigen Rechts aufheben.
 
 1
 
-A 2014, 874, 2227, 2228
+A 2014, 874, 2227, 2228; in Kraft gemäss NG 611.111
 SR 700
 3
 www.bpuk.ch
@@ -3516,9 +3504,21 @@ NG 171.1
 NG 266.1
 7
 NG 622.1
+8
+NG 322.2
+9
+NG 331.1
+10
+SR 921.0
+11
+SR 814.20
+12
+SR 721.100
+13
+NG 211.1
 2
 
-Stand: 1. April 2018
+Stand: 1. Juni 2018
 
 Grau hinterlegte Artikel treten gemäss Art. 207 gemeindeweise in
 Kraft (vgl. NG 611.111).
@@ -3528,22 +3528,10 @@ Kraft (vgl. NG 611.111).
 
 Planungs- und Baugesetz, PBG
 
-8
-
-NG 322.2
-NG 331.1
-SR 921.0
-11
-SR 814.20
-12
-SR 721.100
-13
-NG 211.1
 14
+
 SR 510.625
-15
 SR 510.62
-16
 NG 611.12
 17
 SR 151.3
@@ -3618,12 +3606,12 @@ Fassung gemäss Landratsbeschluss vom 12. April 2017, A 2017, 580, 1263; in Kraf
 51
 NG 751.3
 52
-Gemeindeweises Inkrafttreten gemäss Regierungsratsbeschluss vom 6. März 2018 über
-das Inkrafttreten der Planungs- und Baugesetzgebung; A 2018, 489; Inkrafttreten am
-1. April 2018 (NG 611.111)
-9
-
-10
+Gemeindeweises Inkrafttreten gemäss NG 611.111
+53
+Fassung gemäss Landratsbeschluss vom 28. Februar 2018, A 2018, 427, 981; in Kraft
+seit 1. Juni 2018
+15
+16
 
 64
 
