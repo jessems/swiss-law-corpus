@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "413.319"
 title: "Verordnung über die Berufs-, Studien- und Laufbahnberatung"
 lang: "de"
-version: "2014-03-01"
-source: "https://zh.odat.ch/cc/413.319-084.html"
+version: "2018-06-01"
+source: "https://zh.odat.ch/cc/413.319-101.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22660"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -70,7 +70,7 @@ Zu den Kosten der kantonalen Stellen der Berufs-, Studien- und Laufbahnberatung 
 
 ###### § 7 Kostenanteil
 
-<sup>1</sup> Das Amt berechnet den Kostenanteil an die Stadt Zürich gemäss § 34 b EG BBG und richtet diesen aus. Für die Berechnung der Kosten gilt § 5 sinngemäss.
+<sup>1</sup> Das Amt entscheidet im Rahmen der Ausgabenkompetenzen des Regierungsrates endgültig über den Kostenanteil an die Stadt Zürich gemäss § 34 b EG BBG. Für die Berechnung der Kosten gilt § 5 sinngemäss.[^4]
 
 <sup>2</sup> Das Amt teilt der Stadt Zürich den voraussichtlichen Kostenanteil für das Folgejahr bis 30. Juni mit.
 
@@ -80,7 +80,7 @@ Zu den Kosten der kantonalen Stellen der Berufs-, Studien- und Laufbahnberatung 
 
 <sup>1</sup> Das Amt entscheidet im Rahmen seiner Ausgabenkompetenzen über die Ausrichtung von Subventionen gestützt auf § 37 Abs. 1 lit. d EG BBG im Bereich der Berufs-, Studien- und Laufbahnberatung.
 
-<sup>2</sup> Bezüglich der anrechenbaren Aufwendungen ist § 3 der Verordnung über die Finanzierung von Leistungen der Berufsbildung vom 24. November 2010[^4] sinngemäss anwendbar.
+<sup>2</sup> Bezüglich der anrechenbaren Aufwendungen ist § 3 der Verordnung über die Finanzierung von Leistungen der Berufsbildung vom 24. November 2010[^5] sinngemäss anwendbar.
 
 # D. Gebühren
 
@@ -123,7 +123,7 @@ Das Amt erhebt die in § 42 EG BBG vorgesehenen Gebühren gemäss dem Anhang zu 
 
 <sup>3</sup> Meldet sich jemand weniger als 24 Stunden vor einem Beratungstermin oder einem Test ab, wird eine Stunde in Rechnung gestellt.
 
-<sup>4</sup> Meldet sich jemand von einer Veranstaltung ab, ist die volle Gebühr geschuldet.[^5]
+<sup>4</sup> Meldet sich jemand von einer Veranstaltung ab, ist die volle Gebühr geschuldet.[^6]
 
 <sup>5</sup> Auf die Erhebung von Gebühren kann verzichtet werden, wenn jemand wegen Krankheit oder aus anderen wichtigen Gründen verhindert ist und die Beratungs- oder Veranstaltungsstelle umgehend darüber in Kenntnis setzt.
 
@@ -144,5 +144,6 @@ Pro Veranstaltungsstunde pro Person Fr. 25
 [^1]: OS 69, 55; Begründung siehe ABl 2013-12-06.
 [^2]: Inkrafttreten: 1. März 2014.
 [^3]: LS 413.31.
-[^4]: LS 413.312.
-[^5]: Fassung gemäss RRB vom 5. Februar 2014 (OS 69, 60; ABl 2014-02-14). In Kraft seit 1. März 2014.
+[^4]: Fassung gemäss RRB vom 14. März 2018 (OS 73, 170; ABl 2018-03-23). In Kraft seit 1. Juni 2018.
+[^5]: LS 413.312.
+[^6]: Fassung gemäss RRB vom 5. Februar 2014 (OS 69, 60; ABl 2014-02-14). In Kraft seit 1. März 2014.
