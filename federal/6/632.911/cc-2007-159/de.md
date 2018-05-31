@@ -4,8 +4,8 @@ sr: "632.911"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/159"
 title: "Verordnung vom 16. März 2007 über die Präferenz-Zollansätze zugunsten der Entwicklungsländer (Zollpräferenzenverordnung)"
 lang: "de"
-version: "2018-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/159/20180501/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-159-20180501-de-pdf-a.pdf"
+version: "2018-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/159/20180601/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-159-20180601-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ zugunsten der Entwicklungsländer
 632.911
 
 (Zollpräferenzenverordnung)
-vom 16. März 2007 (Stand am 1. Mai 2018)
+vom 16. März 2007 (Stand am 1. Juni 2018)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 1 Absatz 1 des Zollpräferenzengesetzes vom 9. Oktober 19811,
@@ -300,10 +300,8 @@ Belize
 Demokratische Republik
 Kongo
 Zentralafrikanische
-Republik
 
 CF
-
 15
 
 D E
@@ -327,7 +325,8 @@ X
 Fassung gemäss Ziff. I der V vom 15. Aug. 2012 (AS 2012 4331). Bereinigt gemäss
 Ziff. I der V vom 17. Sept. 2010 (AS 2010 4097, 2014 1463), Ziff. I der V vom
 20. Aug. 2014 (AS 2014 2749), Ziff. I Abs. 1 der V vom 6. Juni 2014 (AS 2014 1573
-4499) und Ziff. I der V vom 28. März 2018, in Kraft seit 1. Mai 2018 (AS 2018 1517).
+4499), Ziff. I der V vom 28. März 2018 (AS 2018 1517) und vom 9. Mai. 2018, in Kraft
+seit 1. Juni 2018 (AS 2018 1995).
 
 5
 
@@ -376,6 +375,7 @@ KM
 KN
 KP
 
+Republik
 Republik Kongo
 Côte d’Ivoire
 Cookinseln
@@ -454,7 +454,6 @@ und Schuhe) sowie der Nrn. 9405.9912
 (hygienische Binden und Tampons,
 Windeln für Kleinkinder und ähnliche
 Waren aus Spinnstoffen) sind auf
-Waren mit Ursprung in diesem Land
 
 632.911
 
@@ -468,6 +467,7 @@ C
 
 D E
 
+Waren mit Ursprung in diesem Land
 nicht anwendbar, ausgenommen:
 Waren der Nrn. ex 5007.2010
 (Pongée-, Habutai-, Honan-, Shantung
@@ -505,7 +505,6 @@ NP
 NR
 NU
 PG
-PH
 PK
 PW
 PY
@@ -539,7 +538,6 @@ Nepal
 Nauru
 Niue
 Papua-Neuguinea
-Philippinen
 Pakistan
 Palau
 Paraguay
