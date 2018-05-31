@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 1 50.46"
 title: "Convention collective de travail pour les travailleurs de l’industrie des garages du canton de Genève"
 lang: "fr"
-version: "2015-06-01"
-source: "https://www.lexfind.ch/tolv/178909/fr"
+version: "2018-06-01"
+source: "https://www.lexfind.ch/tolv/178911/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31750"
 format: "pdf"
 ---
@@ -281,7 +281,7 @@ Une indexation sera effectuée selon le schéma suivant :
 a) Indexation automatique des salaires minima, une fois par année, au 1 er janvier, sur la base de l’évolution de l’indice suisse des prix à la consommation;
 b) Pour les salaires effectifs, l’indexation est opérée une fois par année, au 1 er janvier. L’indexation sera intégrale si l’évolution de l’indice mesuré va de 0% à 4% dans les douze
 mois de référence (1 er novembre – 31 octobre); si l’indice progresse de plus de 4%, la part supérieure à 4% fera l’objet d’une négociation paritaire;
-c) La valeur du pour-cent est fixée à 52 F l’an du 1 er janvier 2015 au 31 décembre 2016 et sera revalorisée à 54 F l’an pour les années 2017 à 2018 incluse;
+c) La valeur du pour-cent est fixée à 52 francs l’an du 1 er janvier 2015 au 31 décembre 2016 et sera revalorisée à 54 francs l’an pour les années 2017 à 2018 incluse;
 d) Tous les litiges survenant à ce propos entre les parties peuvent être soumis à l’arbitrage de la Commission paritaire.
 3. Treizième salaire
 a) A la fin de chaque année civile, il est alloué à tous les travailleurs soumis à la présente convention collective un treizième salaire.
@@ -575,7 +575,8 @@ Commission paritaire
 
 Contrôle de la convention collective de travail.
 a) Dans le cadre de l’article 357b CO, la Commission paritaire fonctionne comme organe de contrôle et comme instance de recours pour l’application de la présente convention
-collective. Elle peut prononcer des amendes allant jusqu’à 20 000 F. Un barème des amendes idoine régit le type d’infractions et le montant des peines pécuniaires y afférant.
+collective. Elle peut prononcer des amendes allant jusqu’à 20 000 francs. Un barème des amendes idoine régit le type d’infractions et le montant des peines pécuniaires y
+afférant.
 b) Si des amendes sont prononcées, leur montant est attribué à la Commission paritaire et utilisé pour couvrir les frais occasionnés par l’établissement et le contrôle de la présente
 convention collective.
 c) La Commission paritaire intervient dans tous les cas qui ne relèvent pas de la CRCT, du Tribunal des prud’hommes, ou ordinaires.
@@ -649,12 +650,12 @@ ANNEXE 1(1) - Salaires
 Les salaires minimaux sont fixés comme suit :
 Personnel d’atelier
 
-F/mois
+fr./mois
 
 1. Brevet fédéral d’électromécanicien-ne
 en automobiles ou technicien-ne ES
 
-5 740 F
+5 740 fr.
 
 2. Mécatronicien-ne d’automobiles
 au bénéfice d’un CFC
@@ -662,19 +663,19 @@ a)
 
 pendant les 6 premiers mois de travail après la fin de l’apprentissage
 
-4 431 F
+4 431 fr.
 
 b)
 
 après les 6 premiers mois
 
-4 683 F
+4 683 fr.
 
 c)
 
 après 2 ans de pratique
 
-5 035 F
+5 035 fr.
 
 3. Mécanicien-ne en maintenance d’automobiles
 au bénéfice d’un CFC, mécanicien-ne titulaire d’un CAP
@@ -684,42 +685,42 @@ a)
 
 pendant les 6 premiers mois de travail après la fin de l’apprentissage
 
-4 230 F
+4 230 fr.
 
 b)
 
 après les 6 premiers mois
 
-4 532 F
+4 532 fr.
 
 c)
 
 après 2 ans de pratique
 
-4 784 F
+4 784 fr.
 
 4. Assistant-e mécanicien-ne en maintenance d’automobiles (AFP) – Monteur en pneumatique
 a)
 
 pendant les 6 premiers mois de travail après la fin de l’apprentissage
 
-3 928 F
+3 928 fr.
 
 b)
 
 après les 6 premiers mois
 
-4 180 F
+4 180 fr.
 
 c)
 
 après 2 ans de pratique
 
-4 431 F
+4 431 fr.
 
 5. Personnel non qualifié - Préparateur optique et technique des véhicules (âge 25 ans min.)
 
-4 391 F
+4 391 fr.
 
 Magasiniers
 6. Gestionnaire du commerce de détail au bénéfice d'un CFC :
@@ -729,19 +730,19 @@ a)
 
 pendant les 6 premiers mois de travail après la fin de l’apprentissage
 
-4 230 F
+4 230 fr.
 
 b)
 
 après les 6 premiers mois
 
-4 532 F
+4 532 fr.
 
 c)
 
 après 2 ans de pratique
 
-4 784 F
+4 784 fr.
 
 7. Assistant-e du commerce de détail – Logistique des pièces
 détachées (AFP) :
@@ -749,28 +750,28 @@ a)
 
 pendant les 6 premiers mois de travail après la fin de l’apprentissage
 
-3 928 F
+3 928 fr.
 
 b)
 
 après les 6 premiers mois
 
-4 180 F
+4 180 fr.
 
 c)
 
 après 2 ans de pratique
 
-4 431 F
+4 431 fr.
 
 8. Personnel non qualifié de magasin (âge 25 ans min.)
 
-4 391 F
+4 391 fr.
 
 Selon l’article 7, alinéa 3, nous vous rappelons qu’à la fin de chaque année civile, il est alloué à tous les travailleurs soumis à la CCT un treizième salaire. Dans le cas où les rapports
 de travail n’ont pas duré toute l’année, le treizième salaire est calculé au prorata temporis.
 2. Salaires réels
-De plus, les salaires réels des travailleurs susmentionnés sont augmentés de 37,80 F par mois pour un équivalent plein temps.
+De plus, les salaires réels des travailleurs susmentionnés sont augmentés de 37,80 francs par mois pour un équivalent plein temps.
 
 ANNEXE 2
 Conditions de travail des apprentis
@@ -788,9 +789,9 @@ Art. Stages
 5
 Art. Rémunération
 6
-
 Art. Tenue de travail et chaussures de sécurité
 7
+
 Art. Assurance
 8
 Art. Accidents
@@ -880,9 +881,9 @@ a) Outillage
 L'apprenti(e) est responsable de l'outillage que l'employeur met à sa disposition.
 Dans l'intérêt de l'apprenti(e), il peut lui être demandé d'acquérir de l'outillage (p. ex. multimètre), qui restera sa propriété. L'apprenti(e) prendra à sa charge les frais d'acquisition.
 b) Guide Méthodique et documents de formation
-
 L'apprenti(e) a l'obligation de remplir tout document de formation qu'il (elle) doit soumettre à l'employeur pour contrôle et signature.
 Le guide méthodique sera ensuite contresigné par le commissaire d'apprentissage qui peut faire l’objet d’un contrôle lors du passage de l’examen final.
+
 c) Travail interdit
 L'apprenti(e) ne doit pas effectuer de travail rémunéré pour le compte d'autres entreprises de la branche ou de tiers.
 d) Tenue et comportement
@@ -912,92 +913,92 @@ Mécatronicien-ne d’automobiles
 « véhicules légers » et « véhicules utilitaires » (Prof. Nr. 46312/46313)
 Première année
 
-500 F
+500 fr.
 
 Deuxième année
 
-900 F
+900 fr.
 
 Troisième année
 
-1 300 F
+1 300 fr.
 
 Quatrième année
 (y compris Matu Pro)
 
-1 700 F
+1 700 fr.
 
 Mécanicien-ne en maintenance d’automobiles
 « véhicules légers » et « véhicules utilitaires » (Prof. Nr. 46315/46316)
 Première année
 
-450 F
+450 fr.
 
 Deuxième année
 
-800 F
+800 fr.
 
 Troisième année
 
-1 150 F
+1 150 fr.
 
 Troisième année,
 mais poursuivant l’apprentissage pour le
 CFC de mécatronicien
 
-1 500 F
+1 500 fr.
 
 Quatrième année,
 mais poursuivant l'apprentissage pour le
 CFC de mécatronicien
 
-1 800 F
+1 800 fr.
 
 Assistant-e en maintenance d’automobiles
 « Attestation de Formation Professionnelle » (Prof. Nr. 46317)
 Première année
 
-350 F
+350 fr.
 
 Deuxième année
 
-650 F
+650 fr.
 
 Deuxième année,
 mais poursuivant l’apprentissage pour le
 CFC de mécanicien en maintenance
 
-800 F
+800 fr.
 
 Troisième année,
 mais poursuivant l’apprentissage pour le
 CFC de mécanicien en maintenance
 
-1 150 F
+1 150 fr.
 
 Gestionnaire du commerce de détail
 Logistique des pièces détachées (Prof. Nr. 71395)
 Première année
 
-750 F
+750 fr.
 
 Deuxième année
 
-950 F
+950 fr.
 
 Troisième année
 
-1 100 F
+1 100 fr.
 
 Assistant du commerce de détail
 Logistique des pièces détachées (Prof. Nr. 71195)
 Première année
 
-700 F
+700 fr.
 
 Deuxième année
 
-900 F
+900 fr.
 
 Toutes les rémunérations sont payées en 13 mensualités
 
@@ -1008,16 +1009,22 @@ Intitulé
 Date
 d'adoption
 
+Entrée en
+vigueur
+
 J 1 50.46
 
 Convention collective de travail pour les travailleurs de l’industrie des garages du canton de Genève
 
 10.04.2014
 
+01.06.2015
+
+28.03.2018
+
+01.06.2018
+
 a. ad 10/a : le Jeûne genevois est fixé au jeudi qui suit le premier dimanche du mois de septembre (loi additionnelle à la loi du 28.12.1821 sur les jours de fête légale
 et les jours fériés du 10.05.1844)
-Modification : néant
-
-Entrée en
-vigueur
-01.06.2015
+Modification :
+1. n.t. : annexe 1
