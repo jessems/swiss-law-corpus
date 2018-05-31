@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "705.100"
 title: "Bauverordnung"
 lang: "fr"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/97153/fr"
+version: "2018-06-01"
+source: "https://www.lexfind.ch/tolv/97155/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19110"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Ordonnance
 sur les constructions
 (OC)
-du 22.03.2017 (état 01.01.2018)
+du 22.03.2017 (état 01.06.2018)
 
 Le Conseil d'Etat du canton du Valais
 vu l’article 57 alinéa 2 de la Constitution cantonale;
@@ -189,8 +189,9 @@ Art. 12
 
 Niveaux - Sous-sol, combles et attique
 
-Le sous-sol correspond au niveau dont le plancher fini de l’étage supérieur ne dépasse pas en moyenne la hauteur de 1 mètre par rapport au
-pied de façade.
+Le sous-sol correspond au niveau dont le plancher fini de l'étage supérieur ne dépasse pas en moyenne une hauteur de 2 mètres par rapport au
+pied de façade. Les communes peuvent définir une proportion minimale de
+surfaces de façades souterraines. *
 1
 
 4
@@ -1509,13 +1510,6 @@ ss OC)
 
 Tableau des modifications par date de décision
 Décision
-22.03.2017
-
-30
-
-Entrée en
-vigueur
-01.01.2018
 
 Elément
 
@@ -1523,12 +1517,29 @@ Modification
 
 Source publication
 
+22.03.2017
+
+Entrée en
+vigueur
+01.01.2018
+
 Acte législatif
+
+BO/Abl. 31/2017
+
+28.02.2018
+
+01.06.2018
+
+Art. 12 al. 1
 
 première
 version
+modifié
 
-BO/Abl. 31/2017
+30
+
+BO/Abl. 22/2018
 
 705.100
 
@@ -1545,13 +1556,21 @@ Entrée en
 vigueur
 01.01.2018
 
+Art. 12 al. 1
+
+28.02.2018
+
+01.06.2018
+
 Modification
 
 Source publication
 
 première
 version
+modifié
 
 BO/Abl. 31/2017
+BO/Abl. 22/2018
 
 31

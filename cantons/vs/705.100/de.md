@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "705.100"
 title: "Bauverordnung"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/97153/de"
+version: "2018-06-01"
+source: "https://www.lexfind.ch/tolv/97155/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19110"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Bauverordnung
 (BauV)
-vom 22.03.2017 (Stand 01.01.2018)
+vom 22.03.2017 (Stand 01.06.2018)
 
 Der Staatsrat des Kantons Wallis
 eingesehen den Artikel 57 Absatz 2 der Kantonsverfassung;
@@ -194,7 +194,7 @@ Art. 12
 Geschosse - Untergeschoss, Dachgeschoss und Attikageschoss
 
 Ein Untergeschoss ist ein Geschoss, bei dem die Oberkante des fertigen
-Bodens, gemessen in der Fassadenflucht, im Mittel höchstens bis zu 1 Meter über die Fassadenlinie hinausragt.
+Bodens, gemessen in der Fassadenflucht, im Mittel höchstens bis zu 2 Meter über die Fassadenlinie hinausragt. Die Gemeinden können einen Mindest-Anteil an unterirdischen Fassadenflächen festsetzen. *
 1
 
 4
@@ -1484,37 +1484,47 @@ BauV)
 Änderungstabelle - Nach Beschluss
 Beschluss
 22.03.2017
+28.02.2018
 
 30
 
 Inkrafttreten
 01.01.2018
+01.06.2018
 
 Element
 Erlass
+Art. 12 Abs. 1
 
 Änderung
 Erstfassung
+geändert
 
 Quelle Publikation
 BO/Abl. 31/2017
+BO/Abl. 22/2018
 
 705.100
 
 Änderungstabelle - Nach Artikel
 Element
 Erlass
+Art. 12 Abs. 1
 
 Beschluss
 22.03.2017
+28.02.2018
 
 Inkrafttreten
 01.01.2018
+01.06.2018
 
 Änderung
 Erstfassung
+geändert
 
 Quelle Publikation
 BO/Abl. 31/2017
+BO/Abl. 22/2018
 
 31
