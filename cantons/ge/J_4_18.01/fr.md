@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 4 18.01"
 title: "Règlement d'exécution de la loi relative à l'office cantonal des assurances sociales"
 lang: "fr"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/180094/fr"
+version: "2018-06-01"
+source: "https://www.lexfind.ch/tolv/180096/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31911"
 format: "pdf"
 ---
@@ -79,6 +79,24 @@ Art. 15 Signature
 1 L'office est valablement engagé par la signature de son directeur qui peut déléguer sa compétence dans la mesure nécessaire au bon fonctionnement de l'office.
 2 Les principes généraux en matière de signature sont énoncés dans les descriptions de poste qui sont portées à la connaissance du conseil d'administration de l'OCAS.
 
+Chapitre IIIA(9) Election du représentant du personnel
+Art. 15A(9) Organisation du scrutin
+1 L’OCAS organise le scrutin.
+2 Le département chargé de sa surveillance fixe par arrêté au plus tard 6 semaines avant la fin du scrutin le délai pour le dépôt des listes de candidats, la date de l’élection et la date du
+dépouillement.
+3 Les candidats ne peuvent se présenter que s’ils sont appuyés par 10 signatures de membres du personnel ayant le droit de vote.
+4 Les listes de candidatures sont déposées auprès de l’OCAS, sous réserve de l’alinéa 6.
+5 Les élections ont lieu par correspondance ou par voie électronique via le système genevois CHVote.
+
+6 L’OCAS peut faire appel au service des votations et élections notamment pour le dépouillement ou le vote électronique. L’article 33 du règlement d’application de la loi sur l’exercice
+des droits politiques, du 12 décembre 1994, est applicable.
+Art. 15B(9) Réglementation subsidiaire
+A défaut de règles spécifiques, la procédure prévue par la loi sur l’exercice de droits politiques, du 15 octobre 1982, s’applique.
+Art. 15C(9) Communication, constatation et validation des résultats de l’élection du représentant du personnel
+1 L’OCAS communique les résultats de l’élection au département chargé de sa surveillance.
+2 Le département chargé de la surveillance de l’OCAS constate et valide par arrêté les résultats de l’élection du représentant du personnel; cet arrêté est publié dans la Feuille d’avis
+officielle de la République et canton de Genève.
+
 Chapitre IV Voies de droit et assistance juridique gratuite
 Art. 16(2) Procédure d'opposition
 1 L'opposition peut être formée par écrit ou par oral, lors d'un entretien personnel auprès de la caisse.
@@ -87,7 +105,6 @@ ou son représentant légal.
 3 Si l'opposition ne satisfait pas aux exigences de l'article 27, alinéa 2, de la loi, ou si elle n'est pas signée, la caisse impartit un délai convenable pour réparer le vice, avec
 l'avertissement que, à défaut, l'opposition ne sera pas recevable.
 Art. 17 Effet suspensif
-
 1 L'opposition a un effet suspensif, sauf dans les cas prévus par l'article 11, alinéa 1, de l'ordonnance fédérale sur la partie générale du droit des assurances sociales, du 11 septembre
 2002.
 2 La caisse peut, sur requête ou d'office, retirer l'effet suspensif ou rétablir l'effet suspensif retiré dans la décision. Une telle requête doit être traitée sans délai. (2)
@@ -141,6 +158,7 @@ Entrée en vigueur
 13.11.2013
 14.12.2016
 06.12.2017
+16.05.2018
 
 01.01.2007
 07.06.2007
@@ -151,6 +169,7 @@ Entrée en vigueur
 01.01.2014
 01.01.2017
 01.01.2018
+01.06.2018
 
 Modifications et commentaire :
 1. n.t.: 10/1-2
@@ -162,3 +181,4 @@ a. changement de la référence du règlement (anc. J 7 04.01)
 6. n. : 10/1c; n.t. : 10/1b
 7. n.t. : 6/1, 11
 8. a. : 10, 10A
+9. n. : chap. IIIA, 15A, 15B, 15C
