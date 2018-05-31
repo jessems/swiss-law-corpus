@@ -4,8 +4,8 @@ sr: "632.911"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/159"
 title: "Ordonnance du 16 mars 2007 fixant les droits de douane préférentiels en faveur des pays en développement (Ordonnance sur les préférences tarifaires)"
 lang: "fr"
-version: "2018-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/159/20180501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-159-20180501-fr-pdf-a.pdf"
+version: "2018-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/159/20180601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-159-20180601-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ en faveur des pays en développement
 632.911
 
 (Ordonnance sur les préférences tarifaires)
-du 16 mars 2007 (Etat le 1er mai 2018)
+du 16 mars 2007 (Etat le 1er juin 2018)
 
 Le Conseil fédéral suisse,
 vu l’art. 1, al. 1, de la loi du 9 octobre 1981 sur les préférences tarifaires1,
@@ -319,8 +319,9 @@ X
 
 Nouvelle teneur selon le ch. I de l’O du 15 août 2012 (RO 2012 4331). Mise à jour selon
 le ch. I de l’O du 17 sept. 2010 (RO 2010 4097, 2014 1463), le ch. I de l’O du
-20 août 2014 (RO 2014 2749), le ch. I al. 1 de l’O du 6 juin 2014 (RO 2014 1573 4499) et
-le ch. I de l’O du 28 mars 2018, en vigueur depuis le 1er mai 2018 (RO 2018 1517).
+20 août 2014 (RO 2014 2749), le ch. I al. 1 de l’O du 6 juin 2014 (RO 2014 1573 4499),
+le ch. I de l’O du 28 mars 2018 (RO 2018 1517) et du 9 mai 2018, en vigueur depuis le
+1er juin 2018 (RO 2018 1995).
 
 5
 
@@ -549,7 +550,6 @@ B
 NR
 NU
 PG
-PH
 PK
 PW
 PY
@@ -584,7 +584,6 @@ VC
 Nauru
 Nioué
 Papouasie-Nouvelle-Guinée
-Philippines
 Pakistan
 Palaos
 Paraguay
