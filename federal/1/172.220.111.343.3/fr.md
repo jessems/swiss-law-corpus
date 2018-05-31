@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/427"
 title: "Ordonnance du DFAE du 20 septembre 2002 concernant l'ordonnance sur le personnel de la Confédération (O-OPers - DFAE)"
 short: "O-OPers-DFAE"
 lang: "fr"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/427/20170101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-427-20170101-fr-pdf-a.pdf"
+version: "2018-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/427/20180601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-427-20180601-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ de la Confédération
 172.220.111.343.3
 
 (O-OPers – DFAE)
-du 20 septembre 2002 (Etat le 1er janvier 2017)
+du 20 septembre 2002 (Etat le 1er juin 2018)
 
 Le Département fédéral des affaires étrangères (DFAE),
 en accord avec le Département fédéral des finances (DFF),
@@ -3715,14 +3715,12 @@ droit, dans la mesure où il est soumis à la discipline des transferts en vertu
 années avant l’entrée en vigueur de la modification du 16 novembre 2014 sont prises
 en compte, au même titre que des transferts, pour la participation aux frais du DFAE
 au sens de l’art. 123, al. 2.
+Art. 161b239
 
-Section 4
+Dispositions transitoires relatives à la modification du 3 mai 2018:
+droit applicable
 
-Entrée en vigueur
-
-Art. 162
-1 La présente ordonnance entre en vigueur le 1er octobre 2002 sous réserve des al. 2
-et 3.
+1…
 
 237
 
@@ -3731,6 +3729,8 @@ Nouvelle teneur selon le ch. I de l’O du DFAE du 29 nov. 2013, en vigueur depu
 238 Introduit par le ch. I de l’O du DFAE du 6 août 2008 (RO 2008 3935). Nouvelle teneur
 selon le ch. I de l’O du DFAE du 16 nov. 2014, en vigueur depuis le 1er janv. 2015
 (RO 2014 4453).
+239 Introduit par le ch. I de l’O du DFAE du 3 mai 2018, en vigueur depuis le
+1er juin 2018 pour l’al. 2 et le 1er janv. 2019 pour l’al. 1 (RO 2018 1867).
 
 53
 
@@ -3738,6 +3738,18 @@ selon le ch. I de l’O du DFAE du 16 nov. 2014, en vigueur depuis le 1er janv. 
 
 Conseil fédéral et administration fédérale
 
+2 Les employés des services de carrière au sens de l’art. 2, al. 2, O-OPers – DFAE,
+
+dans sa version du 1er janvier 2017, obtiennent avant le 1er janvier 2019 un nouveau
+contrat de travail écrit au sens de l’art. 8 LPers240.
+
+Section 4
+
+Entrée en vigueur
+
+Art. 162
+1 La présente ordonnance entre en vigueur le 1er octobre 2002 sous réserve des al. 2
+et 3.
 2 Les art. 26, al. 3, 108, al. 1, let. a, et 112, al. 4, entrent en vigueur le 1er janvier
 
 2003.
@@ -3753,14 +3765,18 @@ Annexe 3: Congés payés à l’étranger (art. 60)
 Annexe 4: Indemnités forfaitaires pour la défense des intérêts (art. 106 et 121)
 Annexe 5: Adaptation au pouvoir d’achat (art. 110)
 
+240
+
 54
+
+RS 172.220.1
 
 O sur le personnel de la Confédération. O du DFAE
 
 172.220.111.343.3
-Annexe 1239
+Annexe 1241
 
-239
+241
 
 Abrogée par le ch. II de l’O du DFAE du 14 juin 2013, avec effet au 1er juil. 2013
 (RO 2013 1771).
@@ -3771,7 +3787,7 @@ Abrogée par le ch. II de l’O du DFAE du 14 juin 2013, avec effet au 1er juil.
 
 Conseil fédéral et administration fédérale
 
-Annexe 2240
+Annexe 2242
 (art. 27 et 34)
 
 Evaluation des fonctions dans les services de carrière
@@ -3833,7 +3849,7 @@ K2
 Très grande chancellerie avec une gamme étendue de champs d’activités en
 matière de conduite du service ainsi qu’un effectif et des domaines très étendus à gérer (très grande chancellerie)
 
-240
+242
 
 Nouvelle teneur selon le ch. II de l’O du DFAE du 29 nov. 2013 (RO 2013 4569). Mise à
 jour selon le ch. II al. 1 de l’O du DFAE du 19 nov. 2015, en vigueur depuis le
@@ -4700,7 +4716,7 @@ transfert.
 
 O sur le personnel de la Confédération. O du DFAE
 
-Annexe 4241
+Annexe 4243
 (art. 106 et 121)
 
 Indemnités forfaitaires pour la défense des intérêts
@@ -4752,7 +4768,7 @@ Collaborateurs
 5
 6
 
-241
+243
 
 Nouvelle teneur selon le ch. II al. 2 de l’O du DFAE du 19 nov. 2015, en vigueur depuis
 le 1er janv. 2016 (RO 2015 4897).
