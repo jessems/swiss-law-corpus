@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "853.111"
 title: "Verordnung über die Jagdvorschriften"
 lang: "de"
-version: "2016-04-01"
-source: "https://www.lexfind.ch/tolv/85179/de"
+version: "2018-06-01"
+source: "https://www.lexfind.ch/tolv/238309/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17277"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Gesetzessammlung des Kantons St.Gallen
 
 Verordnung
 über die Jagdvorschriften
-vom 31. März 2016 (Stand 1. April 2016)
+vom 31. März 2016 (Stand 1. Juni 2018)
 
 Das Volkswirtschaftsdepartement des Kantons St.Gallen
 erlässt
@@ -57,7 +57,8 @@ e) Gämsgeiss, Gämsjährling und Gämskitz: 15. August bis 15. Dezember.
 
 sGS 853.1.
 sGS 853.11.
-Im Amtsblatt veröffentlicht am 18. April 2016, ABl 2016, 1123 ff.; in Vollzug ab 1. April 2016.
+Im Amtsblatt veröffentlicht am 18. April 2016, ABl 2016, 1123 ff.; in Vollzug ab 1. April
+2016.
 
 nGS 2016-051
 
@@ -67,7 +68,8 @@ Nicht einheimische Tiere nach Art. 8bis der eidgenössischen Jagdverordnung vom
 über gejagt werden.
 2
 
-Für die übrigen jagdbaren Tiere gelten die Jagd- und Schonzeiten nach der Bundesgesetzgebung. 5
+Für die übrigen jagdbaren Tiere gelten die Jagd- und Schonzeiten nach der
+Bundesgesetzgebung.5
 3
 
 Art. 3
@@ -167,8 +169,7 @@ Füchse, Steinmarder, Wildschweine und nicht einheimische Tiere6.
 
 Die Verfolgung und Erlegung verletzter oder kranker Tiere bleibt vorbehalten.
 
-Die Nachtzeit beginnt eine Stunde nach dem meteorologischen Sonnenuntergang
-und endet eine Stunde vor dem meteorologischen Sonnenaufgang.
+Die Nachtzeit beginnt eine Stunde nach dem meteorologischen Sonnenuntergang und endet eine Stunde vor dem meteorologischen Sonnenaufgang.
 3
 
 III. Munition und Schussdistanzen
@@ -184,13 +185,6 @@ b) 50 Meter für Flintenlaufgeschosse;
 c) 200 Meter für Kugelmunition.
 1
 
-6
-
-Art. 8bis der eidg Jagdverordnung vom 29. Februar 1988, SR 922.01.
-
-3
-
-853.111
 Art. 12
 
 Schrot
@@ -199,6 +193,13 @@ Erlaubt sind die Schrotkaliber 12, 16 und 20. Die Schrotkorngrösse beträgt
 höchstens 4,5 Millimeter.
 1
 
+6
+
+Art. 8bis der eidg Jagdverordnung vom 29. Februar 1988, SR 922.01.
+
+3
+
+853.111
 Art. 13
 1
 
@@ -243,16 +244,8 @@ Art. 17
 c) für Selbsthilfemassnahmen
 
 Personen ohne jagdlichen Fähigkeitsausweis ist es verboten, für Selbsthilfemassnahmen Kugelmunition mit einer Energie von mehr als 600 Joule auf 100 Meter
-oder Flintenlaufgeschosse zu verwenden 7.
+oder Flintenlaufgeschosse zu verwenden7.
 1
-
-7
-
-4
-
-Art. 48 Abs. 2 der Jagdverordnung vom 19. Mai 2015, sGS 853.11.
-
-853.111
 
 IV. Verbotene Hilfsmittel8
 Art. 18
@@ -267,6 +260,18 @@ b) Hängegleiter und Fallschirme;
 c) Drohnen und andere unbemannte Fluggeräte.
 1
 
+2
+
+7
+8
+
+4
+
+Erlegtes Rot- und Steinwild darf mit dem Helikopter geborgen werden.*
+Art. 48 Abs. 2 der Jagdverordnung vom 19. Mai 2015, sGS 853.11.
+Art. 2 Abs. 3 der eidg Jagdverordnung vom 29. Februar 1988, SR 922.01.
+
+853.111
 Art. 19
 
 Scheinwerfer
@@ -284,7 +289,7 @@ b) Skis und Schneeschuhen;
 c) anderen Geräten, die das Verfolgen von Wild erleichtern.
 1
 
-V. Ausbildung und Einsatz von Jagdhunden 9
+V. Ausbildung und Einsatz von Jagdhunden9
 Art. 21
 
 (5.)
@@ -300,26 +305,16 @@ e) zur Spezialjagd auf Wildschweine (Schwarzwild).
 1
 
 Die bestandene 500-Meter-Prüfung gilt bei Schweisshunden für drei Jahre. Sie
-kann nicht wiederholt werden. Die bestandene 1000-Meter-Prüfung gilt unbefristet.
+kann wiederholt werden. Die bestandene 1000-Meter-Prüfung gilt unbefristet.*
 2
 
-8
-9
-
-Art. 2 Abs. 3 der eidg Jagdverordnung vom 29. Februar 1988, SR 922.01.
-Art. 2 Abs. 2bis Bst. d der eidg Jagdverordnung vom 29. Februar 1988, SR 922.01.
-
-5
-
-853.111
 Art. 22
+1
 
 Einsatz von Jagdhunden
 a) zur Nachsuche
 
-Ein Schweisshund darf zur Nachsuche eingesetzt werden, wenn er am selben Tag
-nicht schon zu einem anderen Zweck eingesetzt wurde.
-1
+…*
 
 Hundeführerinnen und Hundeführer, die einen Schweisshund zur Nachsuche
 einsetzen, haben an wenigstens einer anerkannten Schweisshundeprüfung erfolgreich einen Hund geführt.
@@ -333,6 +328,13 @@ Für die Jagd auf Wasservögel werden so viele Apportierhunde mitgeführt, wie f
 das Bergen der erlegten Wasservögel erforderlich ist.
 1
 
+9
+
+Art. 2 Abs. 2bis Bst. d der eidg Jagdverordnung vom 29. Februar 1988, SR 922.01.
+
+5
+
+853.111
 Art. 24
 
 c) zur Gemeinschaftsjagd
@@ -341,8 +343,14 @@ Zur Treibjagd sind nur spurlautjagende Bracken und Erdhunde, Kreuzungen von
 Bracke und Erdhund sowie Stöberhunde zugelassen.
 1
 
-Zur Drückjagd sind keine jagenden Hunde zugelassen. Schweisshunde dürfen zur
-Nachsuche eingesetzt werden.
+Zur Treibjagd auf Wildschweine sind zusätzlich spurlautjagende Vorstehhunde
+zugelassen, die eine Verbandsstöberprüfung oder eine Verbandsgebrauchsprüfung
+bestanden haben. Vorstehhunde werden bei der Treibjagd auf Wildschweine im
+Trieb geführt.*
+1bis
+
+Zur Drückjagd sind keine jagenden Hunde zugelassen. Schweisshunde dürfen
+zur Nachsuche eingesetzt werden.
 2
 
 VI. Weitere Bestimmungen
@@ -352,9 +360,7 @@ Art. 25
 
 Private Jagdaufsicht
 
-Die Berechtigung als Jagdaufsicht setzt eine Ausbildung durch das Amt für Natur,
-Jagd und Fischerei voraus. Die Ausbildung umfasst insbesondere die Aufgaben der
-privaten Jagdaufsicht sowie deren Befugnisse und Pflichten. 10
+Die Berechtigung als Jagdaufsicht setzt eine Ausbildung durch das Amt für Natur, Jagd und Fischerei voraus. Die Ausbildung umfasst insbesondere die Aufgaben der privaten Jagdaufsicht sowie deren Befugnisse und Pflichten.10
 1
 
 Art. 26
@@ -370,6 +376,14 @@ a) alle Geweihe und Unterkiefer von erlegten männlichen Rothirschen;
 b) alle Unterkiefer von erlegtem Kahlwild.
 2
 
+Die Hegegemeinschaften organisieren die Abgabe und den Transport der
+Geweihe und Unterkiefer an die Hegeschau. Geweihe und Unterkiefer von ausserhalb der Hegegebiete erlegtem Rotwild werden bis Ende Februar der Wildhüterin
+oder dem Wildhüter übergeben.
+3
+
+Das Amt für Natur, Jagd und Fischerei kann die Hegeschau für weitere Wildarten einführen. Sie hört zuvor die Jagdkommission an.
+4
+
 10
 
 6
@@ -377,15 +391,6 @@ b) alle Unterkiefer von erlegtem Kahlwild.
 Art. 59 ff. des Jagdgesetzes vom 17. November 1994, sGS 853.1.
 
 853.111
-Die Hegegemeinschaften organisieren die Abgabe und den Transport der
-Geweihe und Unterkiefer an die Hegeschau. Geweihe und Unterkiefer von ausserhalb der Hegegebiete erlegtem Rotwild werden bis Ende Februar der Wildhüterin
-oder dem Wildhüter übergeben.
-3
-
-Das Amt für Natur, Jagd und Fischerei kann die Hegeschau für weitere Wildarten
-einführen. Sie hört zuvor die Jagdkommission an.
-4
-
 Art. 27
 
 Strafbestimmungen
@@ -425,29 +430,73 @@ sGS 853.1.
 * Änderungstabelle - Nach Bestimmung
 Bestimmung
 Erlass
+Art. 18, Abs. 2
+Art. 21, Abs. 2
+Art. 22, Abs. 1
+Art. 24, Abs. 1bis
 
 Änderungstyp
 Grunderlass
+eingefügt
+geändert
+aufgehoben
+eingefügt
 
 nGS-Fundstelle
 2016-051
+2018-037
+2018-037
+2018-037
+2018-037
 
-Erlassdatum Vollzugsbeginn
+Erlassdatum
 31.03.2016
+19.03.2018
+19.03.2018
+19.03.2018
+19.03.2018
+
+Vollzugsbeginn
 01.04.2016
+01.06.2018
+01.06.2018
+01.06.2018
+01.06.2018
+
+Änderungstyp
+Grunderlass
+eingefügt
+geändert
+aufgehoben
+eingefügt
+
+nGS-Fundstelle
+2016-051
+2018-037
+2018-037
+2018-037
+2018-037
 
 * Änderungstabelle - Nach Erlassdatum
-Erlassdatum Vollzugsbeginn
+Erlassdatum
 31.03.2016
-01.04.2016
+19.03.2018
+19.03.2018
+19.03.2018
+19.03.2018
 
 8
 
+Vollzugsbeginn
+01.04.2016
+01.06.2018
+01.06.2018
+01.06.2018
+01.06.2018
+
 Bestimmung
 Erlass
-
-Änderungstyp
-Grunderlass
-
-nGS-Fundstelle
-2016-051
+Art. 18, Abs. 2
+Art. 21, Abs. 2
+Art. 22, Abs. 1
+Art. 24, Abs. 1bis
