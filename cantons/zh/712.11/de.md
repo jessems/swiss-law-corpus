@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "712.11"
 title: "Abfallverordnung"
 lang: "de"
-version: "2014-01-25"
-source: "https://zh.odat.ch/cc/712.11-084.html"
+version: "2018-06-01"
+source: "https://zh.odat.ch/cc/712.11-101.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22034"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -45,34 +45,40 @@ Kantonale und kommunale Amtsstellen, Betriebe sowie unselbstständige Anstalten 
 
 <sup>3</sup> Die getrennt zu sammelnden Siedlungsabfälle sind von der Inhaberin oder vom Inhaber nach den Vorschriften der Gemeinde der entsprechenden Sammlung zuzuführen.
 
+###### § 3a[^4] Rückbau von Bauten und Anlagen
+
+<sup>1</sup> Die Bauherrschaft teilt der örtlichen Baubehörde den Abbruch einer Baute oder Anlage rechtzeitig vor Beginn der Arbeiten mit, auch wenn keine Baubewilligung nötig ist. Die Mitteilung enthält die Angaben nach Art. 16 Abs. 1 der Verordnung vom 4. Dezember 2015 über die Vermeidung und die Entsorgung von Abfällen[^5].
+
+<sup>2</sup> Die Bauherrschaft weist der örtlichen Baubehörde auf deren Verlangen nach Abschluss der Arbeiten nach, dass die Abfälle entsprechend den Vorgaben entsorgt wurden.
+
 ###### § 4[^1] Altlasten
 
 Anordnungen über den Vollzug der Bestimmungen über Altlasten können im Grundbuch angemerkt werden.
 
-###### § 4a[^4] Zuständigkeiten – a. Im Allgemeinen
+###### § 4a[^6] Zuständigkeiten – a. Im Allgemeinen
 
 <sup>1</sup> Die Baudirektion ist zuständig für
 
-- a. [^5] das Erteilen der Errichtungsbewilligung nach § 2,
-- b. die Verpflichtung zur Einrichtung eines Bahntransports nach § 22 des Abfallgesetzes[^6],
+- a. [^7] das Erteilen der Errichtungsbewilligung nach § 2,
+- b. die Verpflichtung zur Einrichtung eines Bahntransports nach § 22 des Abfallgesetzes[^8],
 - c. den Erlass von technischen und organisatorischen Richtlinien und Weisungen.
 
-<sup>2</sup> Das Amt für Abfall, Wasser, Energie und Luft (AWEL) ist die kantonale Fachstelle für Abfallwirtschaft. Es ist zuständig für die übrigen Aufgaben, die gemäss Abfallgesetz vom 25. September 1994 (AbfG)[^6] der zuständigen Direktion des Regierungsrates übertragen sind. Insbesondere[^5]
+<sup>2</sup> Das Amt für Abfall, Wasser, Energie und Luft (AWEL) ist die kantonale Fachstelle für Abfallwirtschaft. Es ist zuständig für die übrigen Aufgaben, die gemäss Abfallgesetz vom 25. September 1994 (AbfG)[^8] der zuständigen Direktion des Regierungsrates übertragen sind. Insbesondere[^7]
 
 - a. überwacht es die Erfüllung der den Gemeinden und den Privaten gemäss den eidgenössischen und kantonalen Vorschriften über die Abfallwirtschaft auferlegten Verpflichtungen,
 - b. berät und informiert es die Gemeinden und Privaten in Fragen der Abfallwirtschaft,
-- c. beschafft es zusammen mit den Gemeinden die zum Vollzug des Abfallgesetzes[^6] notwendigen Daten,
+- c. beschafft es zusammen mit den Gemeinden die zum Vollzug des Abfallgesetzes[^8] notwendigen Daten,
 - d. vollzieht es die Bestimmungen über Altlasten und belastete Bauabfälle,
-- e. stellt es die zuständige kantonale Behörde gemäss der Verordnung über den Verkehr mit Abfällen vom 22. Juni 2005[^7] dar.
+- e. stellt es die zuständige kantonale Behörde gemäss der Verordnung über den Verkehr mit Abfällen vom 22. Juni 2005[^9] dar.
 
-###### § 4b[^8] b. Mit Bezug auf Abfälle aus Unternehmungen
+###### § 4b[^10] b. Mit Bezug auf Abfälle aus Unternehmungen
 
-<sup>1</sup> Zuständig für den Vollzug von § 17 AbfG[^6] sind
+<sup>1</sup> Zuständig für den Vollzug von § 17 AbfG[^8] sind
 
 - a. das AWEL bei den Betrieben mit sehr umweltrelevanten Prozessen,
 - b. die Gemeinden in den übrigen Fällen.
 
-<sup>2</sup> Die Stadt Zürich ist auf ihrem Gebiet auch bei Betrieben mit sehr umweltrelevanten Prozessen zuständig, ausgenommen stadteigene Betriebe, störfallrelevante Betriebe, Abfallanlagen und Empfängerbetriebe nach der Verordnung vom 22. Juni 2005 über den Verkehr mit Abfällen[^7].
+<sup>2</sup> Die Stadt Zürich ist auf ihrem Gebiet auch bei Betrieben mit sehr umweltrelevanten Prozessen zuständig, ausgenommen stadteigene Betriebe, störfallrelevante Betriebe, Abfallanlagen und Empfängerbetriebe nach der Verordnung vom 22. Juni 2005 über den Verkehr mit Abfällen[^9].
 
 # II. Rücknahme- und Ablieferungspflicht von Waren und Verpackungen
 
@@ -122,11 +128,19 @@ Rücknahmepflichtige Hersteller und Händler sind Produzenten sowie Grosshandels
 
 <sup>2</sup> Als Kleinbetriebe gelten Detailhandelsbetriebe mit einer Verkaufsfläche von weniger als 30 m² und mit weniger als drei Vollzeitstellen.
 
+# Übergangsbestimmung zur Änderung vom 4. April 2018
+
+(OS 73, 188)
+
+§ 3 a findet Anwendung auf Abbrüche von Bauten und Anlagen, die nach Inkrafttreten angezeigt werden.
+
 [^1]: Fassung gemäss RRB vom 24. August 2011 (OS 66, 612; ABl 2011, 2320). In Kraft seit 1. November 2011.
 [^2]: OS 56, 341. In Kraft seit 1. Januar 2001 (OS 56, 350).
 [^3]: Vom Kantonsrat am 5. Juni 2000, vom Bund am 9. August 2000 genehmigt.
-[^4]: Eingefügt durch RRB vom 24. August 2011 (OS 66, 612; ABl 2011, 2320). In Kraft seit 1. November 2011.
-[^5]: Fassung gemäss RRB vom 29. Mai 2013 (OS 69, 3; ABl 2013-06-07). In Kraft seit 25. Januar 2014.
-[^6]: LS 712.1.
-[^7]: SR 814.610.
-[^8]: Eingefügt durch RRB vom 29. Mai 2013 (OS 69, 3; ABl 2013-06-07). In Kraft seit 25. Januar 2014.
+[^4]: Eingefügt durch RRB vom 4. April 2018 (OS 73, 188; ABl 2018-04-20). In Kraft seit 1. Juni 2018.
+[^5]: SR 814.600.
+[^6]: Eingefügt durch RRB vom 24. August 2011 (OS 66, 612; ABl 2011, 2320). In Kraft seit 1. November 2011.
+[^7]: Fassung gemäss RRB vom 29. Mai 2013 (OS 69, 3; ABl 2013-06-07). In Kraft seit 25. Januar 2014.
+[^8]: LS 712.1.
+[^9]: SR 814.610.
+[^10]: Eingefügt durch RRB vom 29. Mai 2013 (OS 69, 3; ABl 2013-06-07). In Kraft seit 25. Januar 2014.
