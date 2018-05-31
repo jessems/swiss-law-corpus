@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "173.35"
 title: "LOI sur la haute surveillance du Tribunal cantonal"
 lang: "fr"
-version: "2014-01-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/6b6ac66a-6771-4eef-b5ee-7781198f388f/html"
+version: "2018-06-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/0415e7c4-a0b3-4206-aa36-bd2f31c06a20/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24264"
 format: "portal-html"
 ---
@@ -19,7 +19,7 @@ du 8 mars 2011
 
 LE GRAND CONSEIL DU CANTON DE VAUD
 
-vu les articles 107 et 135 de la Constitution du Canton de Vaud du 14 avril 2003
+vu les articles 107 et 135 de la Constitution du Canton de Vaud du 14 avril 2003[^1]
 
 vu le projet de loi présenté par le Conseil d'Etat
 
@@ -43,11 +43,11 @@ décrète
 
 <sup>1</sup> La haute surveillance est exercée par l'intermédiaire d'une commission du Grand Conseil.
 
-<sup>2</sup> La loi sur le Grand Conseil[^1] règle la composition et le fonctionnement de la commission.
+<sup>2</sup> La loi sur le Grand Conseil[^2] règle la composition et le fonctionnement de la commission.
 
 <sup>3</sup> L'institution d'une commission d'enquête parlementaire à l'égard de l'Ordre judiciaire (art. 67 et suivants de la loi sur le Grand Conseil) demeure réservée.
 
-###### Art. 4 Droit à l'information et moyens[^2] – a) En général
+###### Art. 4 Droit à l'information et moyens[^3] – a) En général
 
 <sup>1</sup> La Commission de haute surveillance (ci-après : la commission) est en droit d'obtenir du Tribunal cantonal les informations nécessaires à l'exercice de ses missions.
 
@@ -99,7 +99,7 @@ décrète
 - b. de traiter les pétitions transmises par la Commission des pétitions et autres courriers adressés au Grand Conseil en lien avec l'Ordre judiciaire ;
 - c. d'investiguer sur des circonstances exceptionnelles (dénis de justice récurrents notamment).
 
-###### Art. 11 Examen du rapport du Tribunal cantonal[^3]
+###### Art. 11 Examen du rapport annuel de gestion du Tribunal cantonal[^4]
 
 <sup>1</sup> Le Tribunal cantonal remet chaque année au Grand Conseil, par l'intermédiaire du Conseil d'Etat, un rapport détaillé sur sa gestion et celle de l'ensemble des offices composant l'Ordre judiciaire, ainsi que sur le fonctionnement de la justice. Le Conseil d'Etat peut y joindre ses déterminations.
 
@@ -107,13 +107,13 @@ décrète
 
 <sup>3</sup> Dans le cadre de son examen, la commission entend une délégation du Tribunal cantonal et, en cas de nécessité, du Conseil d'Etat.
 
-###### Art. 12 Rapport au Grand Conseil[^4]
+###### Art. 12 Rapport au Grand Conseil[^5]
 
-<sup>1</sup> La commission rapporte au Grand Conseil sur les résultats de son examen. Elle coordonne la remise de son rapport avec celui de la Commission de gestion.
+<sup>1</sup> La commission rapporte au Grand Conseil sur les résultats de son examen.
 
 <sup>2</sup> Elle peut émettre des observations à l'intention du Tribunal cantonal, dans le respect de l'autonomie d'organisation, d'administration et de finances dont ce dernier bénéficie.
 
-<sup>3</sup> Pour le surplus, les articles 52, alinéas 3 et 4, et 53 de la loi sur le Grand Conseil[^1] sont applicables par analogie au rapport de la commission.
+<sup>3</sup> Pour le surplus, les articles 52, alinéas 3 et 4, et 53 de la loi sur le Grand Conseil[^2] sont applicables par analogie au rapport de la commission.
 
 ###### Art. 13 Pétitions
 
@@ -121,7 +121,7 @@ décrète
 
 <sup>2</sup> Elle propose au Grand Conseil de classer sans suites les pétitions violant l'indépendance des jugements.
 
-<sup>3</sup> L'article 107 de la loi sur le Grand Conseil[^1] est applicable pour le surplus.
+<sup>3</sup> L'article 107 de la loi sur le Grand Conseil[^2] est applicable pour le surplus.
 
 ###### Art. 14 Investigations – a) Principe
 
@@ -147,8 +147,8 @@ décrète
 
 <sup>1</sup> Le Conseil d'Etat est chargé de l'exécution de la présente loi. Il en publiera le texte conformément à l'article 84, alinéa 1, lettre a) de la Constitution cantonale et en fixera, par voie d'arrêté, la date d'entrée en vigueur.
 
-[^1]: Loi du 08.05.2007 sur le Grand Conseil ( BLV 171.01)
-[^2]: Historique: Modif. 1 du 12.03.2013 (Introduction Al. 4; entrée en vigueur au 01.01.2014)
-[^3]: Historique: Modif. 2 du 13.03.2018 (Modification Al. t; entrée en vigueur au 01.06.2018)
-[^4]: Historique: Modif. 2 du 13.03.2018 (Modification Al. 1; entrée en vigueur au 01.06.2018)
-[^5]: Constitution du Canton de Vaud du 14.04.2003 (BLV 101.01)
+[^1]: Constitution du Canton de Vaud du 14.04.2003 (BLV 101.01)
+[^2]: Loi du 08.05.2007 sur le Grand Conseil ( BLV 171.01)
+[^3]: Historique: Modif. 1 du 12.03.2013 (Introduction Al. 4; entrée en vigueur au 01.01.2014)
+[^4]: Historique: Modif. 2 du 13.03.2018 (Modification Al. t; entrée en vigueur au 01.06.2018)
+[^5]: Historique: Modif. 2 du 13.03.2018 (Modification Al. 1; entrée en vigueur au 01.06.2018)
