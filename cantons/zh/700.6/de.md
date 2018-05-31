@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "700.6"
 title: "Bauverfahrensverordnung"
 lang: "de"
-version: "2017-03-01"
-source: "https://www.lexfind.ch/tolv/129040/de"
+version: "2018-06-01"
+source: "https://www.lexfind.ch/tolv/129050/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22982"
 format: "pdf"
 ---
@@ -41,7 +41,7 @@ h. Werk- und Lagerplätze in Industriezonen, soweit sie nicht mehr
 als 1/5 der vermarkten Grundstücksfläche belegen,
 42
 
-1. 4. 17 - 96
+1. 7. 18 - 101
 
 1
 
@@ -139,7 +139,7 @@ Höhenkoten, wobei eingetragen sein müssen:
 – die Dachaufbauten und Dacheinschnitte,
 – die Treppen- und Gangbreiten,
 – die Boden- und Fensterflächen sowie die lichten Höhen,
-1. 4. 17 - 96
+1. 7. 18 - 101
 
 3
 
@@ -230,7 +230,7 @@ formelle und materielle Koordination der Beurteilungen, für widerspruchsfreie E
 nicht erheblich sind. Solche Nebenbewilligungen können ergänzenden
 Verfahren vorbehalten werden.19
 
-1. 4. 17 - 96
+1. 7. 18 - 101
 
 5
 
@@ -317,7 +317,7 @@ und Quartiererhaltungszonen,
 e. unwesentliche Verkleinerungen des Gebäudegrundrisses und des
 Baukubus,
 
-1. 4. 17 - 96
+1. 7. 18 - 101
 
 7
 
@@ -406,7 +406,7 @@ die Behandlungsfrist endet.
 3 Bei Vorhaben, die einen besonderen Untersuchungsaufwand erfordern, kann die zum Entscheid zuständige Stelle innert der Behandlungsfrist von 30 Tagen anordnen, dass die kantonale Beurteilung
 innert der Fristen für das ordentliche Verfahren erfolgt. Die beantragende Stelle orientiert die kantonale Leitstelle und die örtliche Baubehörde bzw., falls diese nicht am Verfahren beteiligt ist, die Gesuchstellenden darüber.
 
-1. 4. 17 - 96
+1. 7. 18 - 101
 
 9
 
@@ -500,7 +500,7 @@ LS 700.1.
 25 Fassung gemäss RRB vom 14. Juni 2005 (OS 60, 232). In Kraft seit 1. Juli 2005.
 2
 
-1. 4. 17 - 96
+1. 7. 18 - 101
 
 11
 
@@ -545,6 +545,8 @@ Kraft seit 1. November 2015 (ABl 2015-09-25).
 Kraft seit 1. Juli 2016 (OS 71, 177; ABl 2016-03-18).
 43 Fassung gemäss RRB vom 11. Mai 2016 (OS 72, 93; ABl 2016-05-27). In Kraft
 seit 1. März 2017.
+44 Fassung gemäss RRB vom 4. April 2018 (OS 73, 187; ABl 2018-04-20). In Kraft
+seit 1. Juni 2018.
 
 12
 
@@ -586,7 +588,7 @@ Spalte 5:
 30 Tagen gemäss § 19 BVV gilt, soweit nicht die Behandlung innert der für das ordentliche Verfahren geltenden Fristen angeordnet wird.
 b. Weitere Prüfungen und Bewilligungen aufgrund der Spezialgesetzgebung des Bundes und des Kantons bleiben vorbehalten.
 
-1. 4. 17 - 96
+1. 7. 18 - 101
 
 13
 
@@ -681,7 +683,7 @@ AFV30
 
 x
 
-1. 4. 17 - 96
+1. 7. 18 - 101
 
 §
 19
@@ -900,17 +902,17 @@ oder von der Änderung betroffenen Baute oder Anlage)
 1.733 in Bezug auf belastete Standorte
 1.7.1 in einem Perimeter gemäss Kataster der
 belasteten Standorte
-1.7.2 in einem Perimeter mit biologischen
-Belastungen gemäss Art. 15 Abs. 3 der
-Freisetzungsverordnung16, insbesondere
-Pflanzenbestände von asiatischen Knötericharten oder Essigbaum
+1.7.244 auf einem Baugrundstück mit Pflanzenbeständen von asiatischen Knötericharten
+oder Essigbaum gemäss Art. 15 Abs. 3 der
+Freisetzungsverordnung vom 10. September
+200816
 1.838 in Bezug auf Bodeneingriffe ausserhalb der Bauzonen
 Bodenauftrag, Bodenabtrag oder Bodenverbrauch
 (durch Bauten und Anlagen)
 1.8.1 auf mehr als 500 m2 Fläche
 1.8.2
 
-1. 4. 17 - 96
+1. 7. 18 - 101
 
 2
 
@@ -934,9 +936,10 @@ ALN
 ARE
 (Fachstelle)
 
+ALN
+
 AWEL
 
-ALN
 ARE
 
 17
@@ -1165,7 +1168,7 @@ bezüglich ihrer Übereinstimmung mit den Vorschriften über die Luftreinhaltung
 4.331 Landwirtschaftliche Tierhaltung (ausserhalb der
 Städte Zürich und Winterthur)
 
-1. 4. 17 - 96
+1. 7. 18 - 101
 
 §
 19
@@ -1370,7 +1373,7 @@ AFV (Stab)
 AFV/
 (BAZL)
 
-1. 4. 17 - 96
+1. 7. 18 - 101
 
 21
 
