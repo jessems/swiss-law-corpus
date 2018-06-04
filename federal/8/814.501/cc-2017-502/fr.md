@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/502"
 title: "Ordonnance du 26 avril 2017 sur la radioprotection (ORaP)"
 short: "ORaP"
 lang: "fr"
-version: "2018-04-24"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/502/20180424/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2017-502-20180424-fr-pdf-a.pdf"
+version: "2018-06-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/502/20180605/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2017-502-20180605-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur la radioprotection
 814.501
 
 (ORaP)
-du 26 avril 2017 (Etat le 24 avril 2018)
+du 26 avril 2017 (Etat le 5 juin 2018)
 
 Le Conseil fédéral suisse,
 vu la loi du 22 mars 1991 sur la radioprotection (LRaP)1 et l’art. 83 de la loi fédérale
@@ -5870,13 +5870,7 @@ K-40
 
 814.501
 
-82
-
 Protection de l’équilibre écologique
-
-814.501
-
-Radioprotection. O
 
 Annexe 356
 (art. 2, al. 1, let. j, l et m, ainsi que 194, al. 3)
@@ -5884,6 +5878,10 @@ Annexe 356
 Données pour la radioprotection opérationnelle, limites de libération, limites d’autorisation et valeurs directrices
 Les explications concernant les différentes colonnes et les notes de bas de page sont données sous le tableau.
 Grandeurs d’appréciation
+h0,07
+
+Limite
+de libération
 
 Limite
 Valeurs directrices
@@ -6035,10 +6033,6 @@ Sv/Bq
 
 Sv/Bq
 
-h0,07
-
-Limite
-de libération
 (mSv/h)/
 (mSv/h)/ (mSv/h)/ Bq/g
 GBq à 1 m GBq à
@@ -6064,7 +6058,7 @@ F-18
 Na-22
 56
 
-83
+82
 
 53.22 d
 1.51 E6 a
@@ -6131,7 +6125,7 @@ Mise à jour selon l’erratum du 24 avr. 2018 (RO 2018 1653).
 
 814.501
 
-Protection de l’équilibre écologique
+Radioprotection. O
 
 Grandeurs d’appréciation
 Nucléide
@@ -6302,7 +6296,7 @@ ec, + / ph
 ec, + / ph
 3.00E-10
 
-84
+83
 
 4
 
@@ -6534,7 +6528,7 @@ ec, + / ph
 
 814.501
 
-Radioprotection. O
+Protection de l’équilibre écologique
 
 Grandeurs d’appréciation
 Nucléide
@@ -6964,13 +6958,13 @@ ec, + / ph
  Fe-55
 10
 
-85
+84
 
 10
 
 814.501
 
-Protection de l’équilibre écologique
+Radioprotection. O
 
 Grandeurs d’appréciation
 Nucléide
@@ -7204,7 +7198,7 @@ ec, + / ph
 ec / ph
 2.80E-10
 
-86
+85
 
 4
 
@@ -7390,7 +7384,7 @@ ec / ph
 
 814.501
 
-Radioprotection. O
+Protection de l’équilibre écologique
 
 Grandeurs d’appréciation
 Nucléide
@@ -7627,7 +7621,7 @@ ec / ph
 – / ph
 2.40E-11
 
-87
+86
 
 4
 
@@ -7813,7 +7807,7 @@ ec / ph
 
 814.501
 
-Protection de l’équilibre écologique
+Radioprotection. O
 
 Grandeurs d’appréciation
 Nucléide
@@ -7979,7 +7973,7 @@ ec / ph
 1.00E-09
 ec, +, – / ph 1.50E-09
 
-88
+87
 
 4
 
@@ -8205,7 +8199,7 @@ ec, +, – / ph 1.50E-09
 
 814.501
 
-Radioprotection. O
+Protection de l’équilibre écologique
 
 Grandeurs d’appréciation
 Nucléide
@@ -8612,7 +8606,7 @@ it / ph
 3
 3
 
-89
+88
 
 3
 
@@ -8634,7 +8628,7 @@ it / ph
 
 814.501
 
-Protection de l’équilibre écologique
+Radioprotection. O
 
 Grandeurs d’appréciation
 Nucléide
@@ -9048,13 +9042,13 @@ Mo-101
 3
  Tc-101
 
-90
+89
 
 10
 
 814.501
 
-Radioprotection. O
+Protection de l’équilibre écologique
 
 Grandeurs d’appréciation
 Nucléide
@@ -9457,7 +9451,7 @@ ec, +, – / ph 4.20E-09
 30  Rh-101
 10
 
-91
+90
 
 4
 
@@ -9469,7 +9463,7 @@ ec, +, – / ph 4.20E-09
 
 814.501
 
-Protection de l’équilibre écologique
+Radioprotection. O
 
 Grandeurs d’appréciation
 Nucléide
@@ -9862,7 +9856,7 @@ ec / ph
 10
 10
 
-92
+91
 
 2
 
@@ -9884,7 +9878,7 @@ ec / ph
 
 814.501
 
-Radioprotection. O
+Protection de l’équilibre écologique
 
 Grandeurs d’appréciation
 Nucléide
@@ -10298,7 +10292,7 @@ it, – / ph
 3
 30  Sn-121
 
-93
+92
 
 10
 
@@ -10310,7 +10304,7 @@ it, – / ph
 
 814.501
 
-Protection de l’équilibre écologique
+Radioprotection. O
 
 Grandeurs d’appréciation
 Nucléide
@@ -10726,7 +10720,7 @@ Sb-130
  Te-129, Te129m
 3
 
-94
+93
 
 4
 
@@ -10734,7 +10728,7 @@ Sb-130
 
 814.501
 
-Radioprotection. O
+Protection de l’équilibre écologique
 
 Grandeurs d’appréciation
 Nucléide
@@ -11150,7 +11144,7 @@ ec / ph
 10
 10
 
-95
+94
 
 6
 
@@ -11172,7 +11166,7 @@ ec / ph
 
 814.501
 
-Protection de l’équilibre écologique
+Radioprotection. O
 
 Grandeurs d’appréciation
 Nucléide
@@ -11519,7 +11513,7 @@ ec, + / ph
 2.00E+05
 1.00E+05
 
-96
+95
 
 4
 
@@ -11554,7 +11548,7 @@ ec, + / ph
 
 814.501
 
-Radioprotection. O
+Protection de l’équilibre écologique
 
 Grandeurs d’appréciation
 Nucléide
@@ -11732,7 +11726,7 @@ La-138
 La-140
 1.6781 d
 
-97
+96
 
 3
 
@@ -11973,7 +11967,7 @@ ec, – / ph
 
 814.501
 
-Protection de l’équilibre écologique
+Radioprotection. O
 
 Grandeurs d’appréciation
 Nucléide
@@ -12379,7 +12373,7 @@ ec, +, it / ph
 10  Pr-139
 10  Pr-139, Nd139
 
-98
+97
 
 6
 
@@ -12387,7 +12381,7 @@ ec, +, it / ph
 
 814.501
 
-Radioprotection. O
+Protection de l’équilibre écologique
 
 Grandeurs d’appréciation
 Nucléide
@@ -12590,7 +12584,7 @@ ec / ph
 7.40E-10
 2.90E-11
 
-99
+98
 
 4
 
@@ -12808,7 +12802,7 @@ Sm-141
 
 814.501
 
-Protection de l’équilibre écologique
+Radioprotection. O
 
 Grandeurs d’appréciation
 Nucléide
@@ -13214,13 +13208,13 @@ Pm-143
 3
 10  Gd-147 [6]
 
-100
+99
 
 6
 
 814.501
 
-Radioprotection. O
+Protection de l’équilibre écologique
 
 Grandeurs d’appréciation
 Nucléide
@@ -13582,7 +13576,7 @@ ec, – / ph
 3.00E+05
 6.00E+05
 
-101
+100
 
 4
 
@@ -13640,7 +13634,7 @@ ec, – / ph
 
 814.501
 
-Protection de l’équilibre écologique
+Radioprotection. O
 
 Grandeurs d’appréciation
 Nucléide
@@ -14031,7 +14025,7 @@ ec, + / ph
 1.E+01
 1.E+01
 
-102
+101
 
 10
 
@@ -14065,7 +14059,7 @@ ec, + / ph
 
 814.501
 
-Radioprotection. O
+Protection de l’équilibre écologique
 
 Grandeurs d’appréciation
 Nucléide
@@ -14483,7 +14477,7 @@ Hf-182
  Hf-172 [6]
 10  Hf-173
 
-103
+102
 
 6
 
@@ -14491,7 +14485,7 @@ Hf-182
 
 814.501
 
-Protection de l’équilibre écologique
+Radioprotection. O
 
 Grandeurs d’appréciation
 Nucléide
@@ -14887,7 +14881,7 @@ ec, – / ph
  W-178
 10  W-181
 
-104
+103
 
 – / ph
 it / ph
@@ -14911,7 +14905,7 @@ ec, + / ph
 
 814.501
 
-Radioprotection. O
+Protection de l’équilibre écologique
 
 Grandeurs d’appréciation
 Nucléide
@@ -15298,7 +15292,7 @@ ec, + / ph
 1.E+02
 1.E+01
 
-105
+104
 
 6
 
@@ -15334,7 +15328,7 @@ ec, + / ph
 
 814.501
 
-Protection de l’équilibre écologique
+Radioprotection. O
 
 Grandeurs d’appréciation
 Nucléide
@@ -15681,7 +15675,7 @@ Au-193
 Au-194
 Au-195
 
-106
+105
 
 10.87 h
 6.50 E11 a
@@ -15780,7 +15774,7 @@ Au-195
 
 814.501
 
-Radioprotection. O
+Protection de l’équilibre écologique
 
 Grandeurs d’appréciation
 Nucléide
@@ -16008,7 +16002,7 @@ ec / ph
 0.018
 0.077
 
-107
+106
 
 4
 
@@ -16222,7 +16216,7 @@ ec / ph
 
 814.501
 
-Protection de l’équilibre écologique
+Radioprotection. O
 
 Grandeurs d’appréciation
 Nucléide
@@ -16574,7 +16568,7 @@ Bi-208
 Bi-210
 Bi-210m
 
-108
+107
 
 1.72 h
 11.76 h
@@ -16683,7 +16677,7 @@ ec / ph
 
 814.501
 
-Radioprotection. O
+Protection de l’équilibre écologique
 
 Grandeurs d’appréciation
 Nucléide
@@ -17021,7 +17015,7 @@ Ra-223
 3
 3
 
-109
+108
 
 1.10E-07
 
@@ -17060,7 +17054,7 @@ Po-215 Pb211
 
 814.501
 
-Protection de l’équilibre écologique
+Radioprotection. O
 
 Grandeurs d’appréciation
 Nucléide
@@ -17445,7 +17439,7 @@ Th (+ filles)
 Pa-227
 Pa-228
 
-110
+109
 
 38.3 min
 22 h
@@ -17470,7 +17464,7 @@ Pa-228
 
 814.501
 
-Radioprotection. O
+Protection de l’équilibre écologique
 
 Grandeurs d’appréciation
 Nucléide
@@ -17829,7 +17823,7 @@ ec, –,  / ph 2.00E-06
 
 4.00E+00
 
-111
+110
 
 4
 
@@ -17878,7 +17872,7 @@ ec, –,  / ph 2.00E-06
 
 814.501
 
-Protection de l’équilibre écologique
+Radioprotection. O
 
 Grandeurs d’appréciation
 Nucléide
@@ -18288,13 +18282,13 @@ ec,  / ph
 10  Am-246
 10  Pu-237, Np233
 
-112
+111
 
 6
 
 814.501
 
-Radioprotection. O
+Protection de l’équilibre écologique
 
 Grandeurs d’appréciation
 Nucléide
@@ -18710,7 +18704,7 @@ Am-243
 1
  Pu-241
 
-113
+112
 
 4
 
@@ -18722,7 +18716,7 @@ Am-243
 
 814.501
 
-Protection de l’équilibre écologique
+Radioprotection. O
 
 Grandeurs d’appréciation
 Nucléide
@@ -19113,7 +19107,7 @@ Es-253
 
 4.00E+00
 
-114
+113
 
 6
 
@@ -19153,7 +19147,7 @@ Am-241
 
 814.501
 
-Radioprotection. O
+Protection de l’équilibre écologique
 
 Grandeurs d’appréciation
 Nucléide
@@ -19373,7 +19367,7 @@ Md-258
 
 2.00E+00
 
-115
+114
 
 6
 
@@ -19389,9 +19383,9 @@ Md-258
 1000  Fm-257, Es253
 10  Es-254
 
-814.501
+Radioprotection. O
 
-Protection de l’équilibre écologique
+814.501
 
 Explications concernant les différentes colonnes
 1à3
@@ -19444,16 +19438,16 @@ comme ces radionucléides sont de faible importance, il a été décidé de re-
 
 57
 
-116
-
 [RO 1994 1947, 1995 4959 ch. II 2, 1996 2129, 2000 107 934 2894, 2001 3294 ch. II 7,
 2005 601 annexe 7 ch. 3 2885 annexe ch. 7, 2007 1469 annexe 4 ch. 44 5651, 2008 3153
 art. 10 ch. 2 5747 annexe ch. 22, 2010 5191 art. 20 ch. 4 5395 annexe 2 ch. II 3,
 2011 5227 ch. I 2.7, 2012 7065 ch. I 5 7157, 2013 3041 ch. I 5 3407 annexe 6 ch. 3]
 
-Radioprotection. O
+115
 
 814.501
+
+Protection de l’équilibre écologique
 
 noncer à donner des coefficients de dose pour ces douze radionucléides dans
 la présente ordonnance.
@@ -19493,6 +19487,8 @@ la peau de 1 kBq/cm2 (moyenne sur 100 cm2) provoque le débit de dose indiqué (
 9 à 12 Limite de libération, limite d’autorisation et valeurs directrices
 9
 
+116
+
 Limite de libération pour l’activité spécifique en Bq/g (LL). [Sources:
 IAEA, Safety Requirements: Radiation Protection and Safety of Radiation
 Sources: International Basic Safety Standards, Revision of IAEA Safety Series N°115, GOV2011/42, 15 August 2011; Tableau I-2; Brenk Systemplanung, Berechnung von Freigrenzen und Freigabewerten für Nuklide, für die
@@ -19505,11 +19501,10 @@ présente ordonnance sont celles applicables à des quantités modérées de
 matière figurant dans les BSS IAEA. [Source: IAEA, Safety Requirements:
 Radiation Protection and Safety of Radiation Sources: International Basic
 Safety Standards, Revision of IAEA Safety Series N°115, GOV2011/42, 15
-117
+
+Radioprotection. O
 
 814.501
-
-Protection de l’équilibre écologique
 
 August 2011; Tableau I-1, colonne «Activity Concentration»]. Les radionucléides pour lesquels les limites de libération retenues sont celles figurant
 dans les BSS IAEA pour les quantités modérées de matière sont indiqués par
@@ -19556,12 +19551,11 @@ de la peau ou de tous les organes et où la dose par immersion est plus importan
 nucléide de filiation en cas d’immersion. [3]: déduite de la dose efficace en
 cas d’immersion. [4]: déduite de la dose délivrée à la peau en cas
 d’immersion. Dans ce cas, le coefficient de dose eimm pour la peau provient
-
-118
-
-Radioprotection. O
+117
 
 814.501
+
+Protection de l’équilibre écologique
 
 de la référence [Federal Guidance Report N°12, External Exposure to Radionuclides in air, water and soil, Keith F. Eckerman and Jeffrey C. Ryman,
 Sept. 1993].
@@ -19629,11 +19623,11 @@ La part de H-3, HTO doit également être prise en compte.
 Pour Kr-85, la valeur LA a été choisie de telle sorte que le débit de dose à
 une distance de 10 cm soit de 5 μSv/h.
 
-119
+118
+
+Radioprotection. O
 
 814.501
-
-Protection de l’équilibre écologique
 
 [9]
 
@@ -19682,11 +19676,11 @@ c1, c2, … cn: valeurs de contamination surfacique des nucléides 1, 2, …, n 
 Bq/cm2
 CS1, CS2, … CSn: valeurs directrices de contamination surfacique des nucléides 1, 2, …, n en Bq/cm2 selon l’annexe 3, colonne 12.
 
-120
+119
 
 814.501
 
-Radioprotection. O
+Protection de l’équilibre écologique
 
 Concernant la note [2] Prise en compte des nucléides de filiation lors du calcul de la limite de libération
 Nucléide
@@ -19852,7 +19846,7 @@ Te-129m
 -> Am-246m
 -> Cm-249
 
-121
+120
 
 I-135
 Cs-137
@@ -19913,7 +19907,7 @@ Cf-253
 
 814.501
 
-Protection de l’équilibre écologique
+Radioprotection. O
 
 Nucléide
 
@@ -19945,7 +19939,7 @@ Te-132
 -> Pa-234
 -> Np-240
 
-122
+121
 
 Pt-200
 Hg-194
@@ -19957,7 +19951,7 @@ Nucléides de filiation
 
 814.501
 
-Radioprotection. O
+Protection de l’équilibre écologique
 
 Annexe 4
 (art. 2, al. 2, let. b, 22, 61, al. 1, et 194, al. 3)
@@ -20005,13 +19999,13 @@ tissu ou un organe T, et wR est le facteur de pondération du rayonnement. Étan
 donné que wR n’a pas de dimension, l’unité de dose équivalente est la même que
 celle de la dose absorbée, J/kg. Elle porte le nom spécial sievert (Sv).
 
-123
+122
 
 814.501
 
-1.4
+Radioprotection. O
 
-Protection de l’équilibre écologique
+1.4
 
 Facteurs de pondération du rayonnement
 
@@ -20091,12 +20085,11 @@ Foie
 0,04
 0,04
 0,04
-
-124
+123
 
 814.501
 
-Radioprotection. O
+Protection de l’équilibre écologique
 
 Organe ou tissu
 
@@ -20160,11 +20153,11 @@ individuel. L’unité de l’équivalent de dose individuel est le joule par ki
 1.11.2 L’équivalent de dose individuel en profondeur Hp(10) sert d’estimation de la
 dose efficace. L’équivalent de dose individuel en surface Hp(0.07) sert
 
-125
+124
+
+Radioprotection. O
 
 814.501
-
-Protection de l’équilibre écologique
 
 d’estimation de la dose à la peau et au cristallin. L’équivalent de dose individuel au critallin, Hp(3) peut aussi servir à estimer la dose au cristallin.
 
@@ -20220,11 +20213,11 @@ pour
 pour
 > 100
 300⁄√
-126
-
-Radioprotection. O
+125
 
 814.501
+
+Protection de l’équilibre écologique
 
 1.15.2 Q a été remplacé par le facteur de pondération du rayonnement wR dans la
 définition de la dose équivalente, mais il est toujours utilisé dans la définition de l’équivalent de dose.
@@ -20288,11 +20281,11 @@ de dose directionnel H’(0,07). Elle peut aussi être réputée égale à
 l’équivalent de dose individuel au cristallin Hp(3) ou à l’équivalent de dose
 directionnel H’(3).
 
-127
+126
+
+Radioprotection. O
 
 814.501
-
-Protection de l’équilibre écologique
 
 2.3.4. La dose efficace est réputée égale à la somme:
 a.
@@ -20331,11 +20324,11 @@ b.
 la grandeur H’(0,07) (équivalent de dose directionnel) dans le cas d’un
 rayonnement peu pénétrant.
 
-128
+127
 
 814.501
 
-Radioprotection. O
+Protection de l’équilibre écologique
 
 Annexe 5
 (art. 139, al. 2, et 194, al. 3)
@@ -20368,7 +20361,7 @@ Mo-99
 Tc-99m
 Ru-103
 
-129
+128
 
 Classe d’absorption
 
@@ -20644,7 +20637,7 @@ Lu
 
 814.501
 
-Protection de l’équilibre écologique
+Radioprotection. O
 
 Nucléide
 
@@ -20681,7 +20674,7 @@ Cs-137 / Ba-137m
 Ba-140
 La-140
 
-130
+129
 
 Classe d’absorption
 
@@ -21047,7 +21040,7 @@ ET
 
 814.501
 
-Radioprotection. O
+Protection de l’équilibre écologique
 
 Nucléide
 
@@ -21079,7 +21072,7 @@ Cm-244
 Classe d’absorption
 einh:
 
-131
+130
 
 Classe d’absorption
 
@@ -21382,7 +21375,7 @@ Les coefficients de dose pour d’autres nucléides et d’autres catégories d�
 
 814.501
 
-Protection de l’équilibre écologique
+Radioprotection. O
 
 hinh, organe:
 
@@ -21420,7 +21413,7 @@ Sr-90
 Y-91
 Zr-95
 
-132
+131
 
 Enfant en bas âge (1a)
 
@@ -21634,7 +21627,7 @@ DD
 
 814.501
 
-Radioprotection. O
+Protection de l’équilibre écologique
 
 Nucléide
 
@@ -21671,7 +21664,7 @@ Pb-210
 Bi-210
 Po-210
 
-133
+132
 
 Enfant en bas âge (1a)
 
@@ -22002,7 +21995,7 @@ Ni
 
 814.501
 
-Protection de l’équilibre écologique
+Radioprotection. O
 
 Nucléide
 
@@ -22253,11 +22246,11 @@ hing, organe
 
 [2]
 
-134
+133
 
 814.501
 
-Radioprotection. O
+Protection de l’équilibre écologique
 
 Annexe 6
 (art. 139, al. 2, et 194, al. 3)
@@ -22291,7 +22284,7 @@ Kr-87
 Kr-88
 Kr-88/Rb-88
 
-135
+134
 
 Irradiation externe due au
 rayonnement des nuages
@@ -22451,7 +22444,7 @@ esol
 
 814.501
 
-Protection de l’équilibre écologique
+Radioprotection. O
 
 Nucléide
 
@@ -22487,7 +22480,7 @@ Ce-144
 Ce-144/Pr-144
 Pr-143
 
-136
+135
 
 Irradiation externe due au
 rayonnement des nuages
@@ -22778,7 +22771,7 @@ Les coefficients d’inhalation et d’immersion proviennent des annexes 5 et 6.
 58
 59
 
-138
+136
 
 org signifie organique.
 el signifie élémentaire.
@@ -22904,7 +22897,7 @@ eing,eb  CoEeb eing,e10  CoEe10 eing,ad  CoEad
 
 où eing,eb, eing,e10 et eing,ad [mSv/Bq] sont les coefficients de dose par ingestion pour l’enfant en bas âge, pour l’enfant de 10 ans et pour l’adulte et
 
-139
+137
 
 814.501
 
@@ -22947,13 +22940,13 @@ a1, a2, ... an: concentrations radioactives des nucléides 1, 2, …, n dans les
 eaux en Bq/l.
 LIeau1, LIeau 2, … LIeau n: limites d’immission dans l’eau pour les radionucléides 1, 2, …, n en Bq/l.
 
-140
+138
 
 814.501
 
 Radioprotection. O
 
-Annexe 8
+Annexe 860
 (art. 46, al. 4, let. b, 80, al. 5, et 85, al. 5)
 
 Signalisation des secteurs contrôlés et surveillés
@@ -23010,6 +23003,9 @@ g.
 le signe de danger.
 
 3. Installations (p. ex., installations à rayons X, accélérateurs):
+
+60
+
 a.
 
 la désignation de l’installation;
@@ -23028,7 +23024,9 @@ d.
 
 le signe de danger.
 
-141
+Mise à jour selon l’erratum du 5 juin 2018 (RO 2018 2273).
+
+139
 
 814.501
 
@@ -23036,9 +23034,9 @@ Protection de l’équilibre écologique
 
 4. Signe de danger:
 
-Rapport des rayons: 1:1, 5:5
+Rapport des rayons: 1 : 1,5 : 5
 
-142
+140
 
 814.501
 
@@ -23051,7 +23049,7 @@ Valeurs d’activité pour la définition des sources radioactives
 scellées de haute activité
 Pour les radionucléides qui ne figurent pas dans le tableau ci-dessous, on utilisera la
 valeur D de la publication AIEA «Dangerous quantities of radioactive material (D
-values)» (Quantités dangereuses de matière radioactive (valeurs D)) (EPR-DVALUES 2006)60.
+values)» (Quantités dangereuses de matière radioactive (valeurs D)) (EPR-DVALUES 2006)61.
 Radionucléide
 
 Activité (TBq)
@@ -23066,7 +23064,7 @@ Gd-153
 Ir-192
 Pm-147
 Pu-238
-Pu-239/Be61
+Pu-239/Be62
 Ra-226
 Se-75
 Sr-90 (Y-90)
@@ -23090,15 +23088,15 @@ Yb-169
 2×101
 3×10-1
 
-60
-
 61
+
+62
 
 Les publications de l’AIEA citées dans la présente ordonnance peuvent être consultées
 gratuitement en anglais sur le site Internet de l’AIEA à l’adresse: www.iaea.org > Publications.
 L’activité indiquée correspond à celle du radionucléide émetteur alpha.
 
-143
+141
 
 814.501
 
@@ -23119,7 +23117,7 @@ IV
 
 Contamination de surface Csurf
 
-< 1.CS62
+< 1.CS63
 
 Csurf
 Csurf < 1.CS
@@ -23129,7 +23127,7 @@ Csurf ≥ 100.CS
 
 Contamination de l’air Cair
 
-Cair < 0,05.CA63
+Cair < 0,05.CA64
 0,05.CA ≤ Cair < 0,1.CA
 0,05.CA ≤ Cair < 0,1.CA
 0,1.CA ≤ Cair < 10.CA
@@ -23156,16 +23154,16 @@ D < 0,01 mSv/h
 1 < D < 10 mSv/h
 D > 10 mSv/h
 
-62
+63
 
 Valeur directrice (Bq/cm2) pour la contamination de surface selon l’annexe 3, colonne 12,
 ORaP, moyenne sur 100 cm2.
 Valeur directrice (Bq/m3) de l’activité durable dans l’air selon l’annexe 3, colonne 11,
 ORaP.
 
-63
+64
 
-144
+142
 
 Radioprotection. O
 
@@ -23175,16 +23173,16 @@ Annexe 11
 
 Modification d’autres actes
 Les ordonnances mentionnées ci-après sont modifiées comme suit:
-…64
+…65
 
-64
+65
 
 Les mod. peuvent être consultées au RO 2017 4261.
 
-145
+143
 
 814.501
 
-146
+144
 
 Protection de l’équilibre écologique
