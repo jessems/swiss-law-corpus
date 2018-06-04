@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/502"
 title: "Ordinanza del 26 aprile 2017 sulla radioprotezione (ORaP)"
 short: "ORaP"
 lang: "it"
-version: "2018-04-24"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/502/20180424/it/pdf-a/fedlex-data-admin-ch-eli-cc-2017-502-20180424-it-pdf-a.pdf"
+version: "2018-06-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/502/20180605/it/pdf-a/fedlex-data-admin-ch-eli-cc-2017-502-20180605-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulla radioprotezione
 814.501
 
 (ORaP)
-del 26 aprile 2017 (Stato 24 aprile 2018)
+del 26 aprile 2017 (Stato 5 giugno 2018)
 
 Il Consiglio federale svizzero,
 vista la legge federale del 22 marzo 19911 sulla radioprotezione (LRaP) e
@@ -23021,7 +23021,7 @@ LIacque 1, LIacque 2, … LIacque n: limiti di immissione per le acque dei nucli
 
 Protezione dell’equilibrio ecologico
 
-Allegato 8
+Allegato 860
 (art. 46 cpv. 4 lett. b, 80 cpv. 5 e 85 cpv. 5)
 
 Designazione delle aree controllate e sorvegliate
@@ -23089,7 +23089,11 @@ d.
 
 il segnale di pericolo.
 
+60
+
 138
+
+Aggiornato dalla correzione del 5 giu. 2018 (RU 2018 2273).
 
 Radioprotezione. O
 
@@ -23097,7 +23101,7 @@ Radioprotezione. O
 
 4. Segnale di pericolo:
 
-Rapporto tra i raggi: 1:1, 5:5
+Rapporto tra i raggi: 1 : 1,5 : 5
 
 139
 
@@ -23112,7 +23116,7 @@ Valori di attività per la definizione di sorgenti sigillate
 ad alta attività
 Per i radionuclidi che non figurano nella tabella sottostante, il valore di attività
 corrisponde al valore D della pubblicazione dell’AIEA «Dangerous quantities of
-radioactive material (D-values)» (EPR-D-VALUES 2006)60.
+radioactive material (D-values)» (EPR-D-VALUES 2006)61.
 Radionuclide
 
 Valore di attività (TBq)
@@ -23127,7 +23131,7 @@ Gd-153
 Ir-192
 Pm-147
 Pu-238
-Pu-239/Be61
+Pu-239/Be62
 Ra-226
 Se-75
 Sr-90 (Y-90)
@@ -23151,8 +23155,8 @@ Yb-169
 2×101
 3×10-1
 
-60
 61
+62
 
 140
 
@@ -23181,9 +23185,9 @@ II
 III
 IV
 
-KO < 1.CS62
+KO < 1.CS63
 
-KL < 0,05.CA63
+KL < 0,05.CA64
 0,05.CA ≤ KL < 0,1.CA
 0,05.CA ≤ KL < 0,1.CA
 0,1.CA ≤ KL < 10.CA
@@ -23214,8 +23218,8 @@ D < 0,01 mSv/h
 1 < D < 10 mSv/h
 D > 10 mSv/h
 
-62
 63
+64
 
 Valore indicativo (Bq/cm2) per la contaminazione superficiale secondo l’all. 3 colonna
 12, media su 100 cm2.
@@ -23232,9 +23236,9 @@ Allegato 11
 
 Modifica di altri atti normativi
 Le ordinanze qui appresso sono modificate come segue:
-…64
+…65
 
-64
+65
 
 142
 

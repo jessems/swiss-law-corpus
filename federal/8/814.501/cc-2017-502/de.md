@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/502"
 title: "Strahlenschutzverordnung vom 26. April 2017 (StSV)"
 short: "StSV"
 lang: "de"
-version: "2018-04-24"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/502/20180424/de/pdf-a/fedlex-data-admin-ch-eli-cc-2017-502-20180424-de-pdf-a.pdf"
+version: "2018-06-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/502/20180605/de/pdf-a/fedlex-data-admin-ch-eli-cc-2017-502-20180605-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Strahlenschutzverordnung
 814.501
 
 (StSV)
-vom 26. April 2017 (Stand am 24. April 2018)
+vom 26. April 2017 (Stand am 5. Juni 2018)
 
 Der Schweizerische Bundesrat,
 gestützt auf das Strahlenschutzgesetz vom 22. März 19911 (StSG)
@@ -22313,7 +22313,7 @@ IGGw1, IGGw2, … IGGwn: Immissionsgrenzwerte für Gewässer der Nuklide 1,
 
 Strahlenschutzverordnung
 
-Anhang 8
+Anhang 862
 (Art. 46 Abs. 4 Bst. b, 80 Abs. 5 und 85 Abs. 5)
 
 Kennzeichnung von Kontroll- und Überwachungsbereichen
@@ -22363,6 +22363,9 @@ g.
 das Gefahrenzeichen.
 
 3. Anlagen (z. B. Röntgenanlagen, Beschleuniger):
+
+62
+
 a.
 
 die Bezeichnung der Anlage;
@@ -22380,9 +22383,7 @@ d.
 
 das Gefahrenzeichen.
 
-4. Gefahrenzeichen:
-
-Verhältnis der Radien: 1:1, 5:5
+Bereinigt durch die Berichtigung vom 5. Juni 2018 (AS 2018 2273).
 
 137
 
@@ -22390,12 +22391,22 @@ Verhältnis der Radien: 1:1, 5:5
 
 Schutz des ökologischen Gleichgewichts
 
+4. Gefahrenzeichen:
+
+Verhältnis der Radien: 1 : 1,5 : 5
+
+138
+
+814.501
+
+Strahlenschutzverordnung
+
 Anhang 9
 (Art. 96)
 
 Aktivitätswerte zur Definition geschlossener hoch radioaktiver
 Quellen
-Für nicht in nachstehender Tabelle aufgeführte Radionuklide entspricht der Aktivitätswert dem D-Wert der IAEO-Veröffentlichung «Dangerous quantities of radioactive material (D values)» (gefährliche Mengen von radioaktivem Material (DWerte)) (EPR-D-VALUES 2006)62.
+Für nicht in nachstehender Tabelle aufgeführte Radionuklide entspricht der Aktivitätswert dem D-Wert der IAEO-Veröffentlichung «Dangerous quantities of radioactive material (D values)» (gefährliche Mengen von radioaktivem Material (DWerte)) (EPR-D-VALUES 2006)63.
 Radionuklid
 
 Aktivitätswert (TBq)
@@ -22410,7 +22421,7 @@ Gd-153
 Ir-192
 Pm-147
 Pu-238
-Pu-239/Be63
+Pu-239/Be64
 Ra-226
 Se-75
 Sr-90 (Y-90)
@@ -22434,20 +22445,20 @@ Yb-169
 2×101
 3×10-1
 
-62
-
 63
 
-138
+64
 
 Die in dieser Verordnung genannten Veröffentlichungen der IAEO können in englischer
 Sprache kostenlos abgerufen werden auf den Internetseiten der IAEO unter www.iaea.org
 > Publications.
 Angegeben ist die Aktivität des alphastrahlenden Radionuklids.
 
+139
+
 814.501
 
-Strahlenschutzverordnung
+Schutz des ökologischen Gleichgewichts
 
 Anhang 10
 (Art. 80 Abs. 2 Bst. b, 82 Abs. 1 und 2, 85 Abs. 2 Bst. b)
@@ -22467,9 +22478,9 @@ II
 III
 IV
 
-KO < 1.CS64
+KO < 1.CS65
 
-KL < 0,05.CA65
+KL < 0,05.CA66
 0,05.CA ≤ KL < 0,1.CA
 0,05.CA ≤ KL < 0,1.CA
 0,1.CA ≤ KL < 10.CA
@@ -22499,29 +22510,34 @@ D < 0,01 mSv/h
 1 < D < 10 mSv/h
 D > 10 mSv/h
 
-64
+65
 
 Richtwert (Bq/cm2) für Oberflächenkontamination nach Anhang 3 Spalte 12; gemittelt
 über 100 cm2.
 Richtwert (Bq/m3) für Daueraktivität in der Luft nach Anhang 3 Spalte 11.
 
-65
+66
 
-139
+140
+
+Strahlenschutzverordnung
 
 814.501
-
-Schutz des ökologischen Gleichgewichts
-
 Anhang 11
 (Art. 201)
 
 Änderung anderer Erlasse
 Die nachstehenden Verordnungen werden wie folgt geändert:
-…66
+…67
 
-66
-
-140
+67
 
 Die Änderungen können unter AS 2017 4261 konsultiert werden.
+
+141
+
+814.501
+
+142
+
+Schutz des ökologischen Gleichgewichts
