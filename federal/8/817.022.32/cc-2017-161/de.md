@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/161"
 title: "Verordnung des EDI vom 16. Dezember 2016 über den Zusatz von Vitaminen, Mineralstoffen und sonstigen Stoffen in Lebensmitteln (VZVM)"
 short: "VZVM"
 lang: "de"
-version: "2018-02-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/161/20180206/de/pdf-a/fedlex-data-admin-ch-eli-cc-2017-161-20180206-de-pdf-a.pdf"
+version: "2018-06-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/161/20180605/de/pdf-a/fedlex-data-admin-ch-eli-cc-2017-161-20180605-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Verordnung des EDI
 über den Zusatz von Vitaminen, Mineralstoffen und
 sonstigen Stoffen in Lebensmitteln
 (VZVM)
-vom 16. Dezember 2016 (Stand am 6. Februar 2018)
+vom 16. Dezember 2016 (Stand am 5. Juni 2018)
 
 Das Eidgenössische Departement des Innern (EDI),
 gestützt auf die Art. 10 Abs. 4 Bst. a, 25 Absatz 2, 26 Absatz 3 und 36 Absätze 3
@@ -435,7 +435,7 @@ in Lebensmitteln. V des EDI
 
 817.022.32
 
-Anhang 5
+Anhang 512
 (Art. 3 Abs. 2)
 
 Zulässige Verbindungen der Vitamine, der Mineralstoffe
@@ -473,7 +473,7 @@ D-alpha-Tocopherylsäuresuccinat
 
 Vitamin K
 Phyllochinon oder Phytomenadion
-Menachinon12
+Menachinon13
 
 1.5
 
@@ -494,7 +494,9 @@ Nicotinsäure
 Nicotinamid
 
 12
+13
 
+Die Berichtigung vom 5. Juni 2018 betrifft nur den französischen Text (AS 2018 2275).
 Menachion kommt in erster Linie als Menachion-7 und in geringerem Masse als Menachion-6 vor.
 
 9
@@ -679,7 +681,7 @@ Mangansulfat
 2.11
 
 Selen
-Selen-angereicherte Hefe13
+Selen-angereicherte Hefe14
 Natriumselenat
 Natriumhydrogenselenit
 Natriumselenit
@@ -692,7 +694,7 @@ Zinkbisglycinat
 Zinkchlorid
 Zinkcitrat
 
-13
+14
 
 12
 
@@ -785,13 +787,13 @@ molekularbiologisches Fingerprintverfahren PFGE oder RAPD.
 Zusatz von Vitaminen, Mineralstoffen und sonstigen Stoffen
 in Lebensmitteln. V des EDI
 
-Anhang 714
+Anhang 715
 (Art. 4 Abs. 1–3 und 5)
 
 Tagesrationen
 Lebensmittel
 
-Tagesration in g15
+Tagesration in g16
 
 Milch und Milchgetränke aller Fettgehaltsstufen
 Sauermilcharten
@@ -825,8 +827,8 @@ Tee, Kräuter- oder Früchtetee und ähnliche warme Getränke
 30
 10
 
-14
 15
+16
 
 30
 100
