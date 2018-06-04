@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/161"
 title: "Ordinanza del DFI del 16 dicembre 2016 sull'aggiunta di vitamine, sali minerali e altre sostanze alle derrate alimentari (OAVM)"
 short: "OAVM"
 lang: "it"
-version: "2018-02-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/161/20180206/it/pdf-a/fedlex-data-admin-ch-eli-cc-2017-161-20180206-it-pdf-a.pdf"
+version: "2018-06-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/161/20180605/it/pdf-a/fedlex-data-admin-ch-eli-cc-2017-161-20180605-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza del DFI
 sull’aggiunta di vitamine, sali minerali e altre sostanze alle
 derrate alimentari
 (OAVM)
-del 16 dicembre 2016 (Stato 6 febbraio 2018)
+del 16 dicembre 2016 (Stato 5 giugno 2018)
 
 Il Dipartimento federale dell’interno (DFI),
 visti gli articoli 10 capoverso 4 lettera a, 25 capoverso 2, 26 capoverso 3 e 36
@@ -184,10 +184,9 @@ ciò sia indicato per motivi di salute pubblica.
 2 Il sale commestibile cui sono stati aggiunti fluoruri deve contenere 250 mg di
 
 fluoruro, calcolato come fluoro, per kg di sale.
-3 Il
+3 Il sale commestibile cui sono stati aggiunti ioduri o iodati deve contenere 20–
+40 mg di ioduro o iodato, calcolato come iodio, per kg di sale.
 
-sale commestibile cui sono stati aggiunti ioduri o iodati deve contenere
-20–40 mg di ioduro o iodato, calcolato come iodio, per kg di sale.
 Art. 6
 
 Caratterizzazione
@@ -424,11 +423,11 @@ O del DFI
 
 817.022.32
 
-Allegato 5
+Allegato 512
 (art. 3 cpv. 2)
 
-Composti autorizzati di vitamine, di sali minerali
-e di altre sostanze
+Composti autorizzati di vitamine, di sali minerali e di altre
+sostanze
 Numero
 
 Denominazione
@@ -464,7 +463,7 @@ D-alfa-tocoferil succinato
 
 Vitamina K
 Fillochinone o fitomenadione
-Menachinone12
+Menachinone13
 
 1.5
 
@@ -484,20 +483,22 @@ Niacina
 Acido nicotinico
 Nicotinamide
 
-1.8
-
-Acido pantotenico
-D-pantotenato di calcio
-D-pantotenato di sodio
-
 12
+13
 
+La correzione del 5 giu. 2018 concerne soltanto il testo francese (RU 2018 2275).
 Menachinone principalmente sotto forma di menachinone-7 e, in minor misura, di menachinone-6.
 
 9
 
 817.022.32
+1.8
+
+Acido pantotenico
+D-pantotenato di calcio
+D-pantotenato di sodio
 D-pantenolo
+
 1.9
 
 Vitamina B6
@@ -559,8 +560,6 @@ Citrato di potassio
 Gluconato di potassio
 Glicerofosfato di potassio
 Lattato di potassio
-Idrossido di potassio
-Sali di potassio dell’acido ortofosforico
 
 10
 
@@ -569,6 +568,10 @@ Derrate alimentari e oggetti d’uso
 Aggiunta di vitamine, sali minerali e altre sostanze alle derrate alimentari
 O del DFI
 
+817.022.32
+
+Idrossido di potassio
+Sali di potassio dell’acido ortofosforico
 2.4
 
 Calcio
@@ -621,17 +624,14 @@ Lattato ferroso
 Solfato ferroso
 Fosfato di ammonio ferroso (II)
 Sodio ferrico (III) EDTA
-Difosfato ferrico (pirofosfato ferrico)
-Saccarato ferrico
-
-817.022.32
-
 11
 
 817.022.32
 
 Derrate alimentari e oggetti d’uso
 
+Difosfato ferrico (pirofosfato ferrico)
+Saccarato ferrico
 Ferro elementare
 (elettrolitico, carbonile o riduzione con idrogeno)
 2.8
@@ -664,7 +664,7 @@ Solfato di manganese
 2.11
 
 Selenio
-Lievito arricchito di selenio13
+Lievito arricchito di selenio14
 Selenato di sodio
 Idrogenoselenito di sodio
 Selenito di sodio
@@ -682,7 +682,7 @@ Lattato di zinco
 Ossido di zinco
 Solfato di zinco
 
-13
+14
 
 12
 
@@ -771,13 +771,14 @@ le procedure di fingerprint PFGE o RAPD.
 Aggiunta di vitamine, sali minerali e altre sostanze alle derrate alimentari
 O del DFI
 
-Allegato 714
+Allegato 715
 (art. 4 cpv. 1–3 e 5)
 
 Razioni giornaliere
 Derrate alimentari
 
-Razione giornaliera in g15
+Razione
+giornaliera in g16
 
 Latte e bevande a base di latte di tutte le categorie di tenori di grasso
 Latti aciduli
@@ -811,8 +812,8 @@ Tè, tè di erbe e tè di frutti nonché bevande calde simili
 30
 10
 
-14
 15
+16
 
 30
 100
@@ -847,37 +848,31 @@ Allegato 8
 Valori di tolleranza
 Valori di tolleranza nelle derrate alimentari arricchite con almeno il 15 % della dose
 giornaliera raccomandata conformemente agli allegati 1 e 2:
+Vitamine
+Sali minerali
+
 Limite massimo
 
 Limite minimo
 
-Vitamine
-
 +50 %
-
-– Incertezza di misurazione
-
-Sali minerali
-
 +45 %
 
-– Incertezza di misurazione
+– incertezza di misurazione
+– incertezza di misurazione
 
 Limiti di tolleranza nelle derrate alimentari arricchite > del 50 % della dose giornaliera raccomandata:
+Vitamine
+Sali minerali
+
+16
+
 Limite massimo
 
 Limite minimo
 
-Vitamine
-
 +50 %
-
-– 35 %
-
-Sali minerali
-
 +45 %
 
-– 35 %
-
-16
+– 35%
+– 35%

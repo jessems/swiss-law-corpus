@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/161"
 title: "Ordonnance du DFI du 16 décembre 2016 sur l'adjonction de vitamines, de sels minéraux et de certaines autres substances aux denrées alimentaires (OASM)"
 short: "OASM"
 lang: "fr"
-version: "2018-02-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/161/20180206/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2017-161-20180206-fr-pdf-a.pdf"
+version: "2018-06-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/161/20180605/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2017-161-20180605-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance du DFI
 sur l’adjonction de vitamines, de sels minéraux et de
 certaines autres substances aux denrées alimentaires
 (OASM)
-du 16 décembre 2016 (Etat le 6 février 2018)
+du 16 décembre 2016 (Etat le 5 juin 2018)
 
 Le Département fédéral de l’intérieur (DFI),
 vu les art. 10, al. 4, let. a, 25, al. 2, 26, al. 3, et 36, al. 3 et 4, de l’ordonnance du 16
@@ -422,7 +422,7 @@ aux denrées alimentaires. O du DFI
 
 817.022.32
 
-Annexe 5
+Annexe 512
 (art. 3, al. 2)
 
 Associations admises de vitamines, de sels minéraux et d’autres
@@ -462,7 +462,7 @@ Succinate acide de D-alpha-tocophérol
 
 Vitamine K
 Phylloquinone, ou phytoménadione
-Ménaquinone12
+Ménaquinone13
 
 1.5
 
@@ -483,7 +483,9 @@ Acide nicotinique
 Nicotinamide
 
 12
+13
 
+Mis à jour selon l’erratum du 5 juin 2018 (RO 2018 2275).
 Ménaquinone se présentant principalement sous la forme de ménaquinone-7 et, dans une
 moindre mesure, de ménaquinone-6.
 
@@ -598,9 +600,8 @@ Gluconate de magnésium
 Glycérophosphate de magnésium
 Sels de magnésium de l’acide orthophosphorique
 Lactate de magnésium
-Esters tartriques des mono- et diglycérides d’acides gras
-Esters mixtes acétiques et tartriques des mono- et
-diglycérides d’acides gras
+Hydroxide de magnésium
+Oxyde de magnésium
 Citrate de potassium-magnésium
 Sulfate de magnésium
 
@@ -623,13 +624,13 @@ Diphosphate sodique de fer
 Lactate de fer
 Sulfate de fer
 Phosphate d’ammonium ferreux
+Sel de sodium de l’édétate de fer (III)
 11
 
 817.022.32
 
 Denrées alimentaires et objets usuels
 
-Sel de sodium de l’édétate de fer (III)
 Diphosphate de fer (pyrophosphate de fer)
 Saccharate de fer
 Fer élémentaire (somme du fer carbonylique,
@@ -664,7 +665,7 @@ Sulfate de manganèse
 2.11
 
 Sélénium
-Levure enrichie en sélénium13
+Levure enrichie en sélénium14
 Sélénate de sodium
 Hydrogénosélénite de sodium
 Sélénite de sodium
@@ -678,8 +679,9 @@ Chlorure de zinc
 Citrate de zinc
 Carbonate de zinc
 Gluconate de zinc
+Lactate de zinc
 
-13
+14
 
 12
 
@@ -694,7 +696,6 @@ aux denrées alimentaires. O du DFI
 
 817.022.32
 
-Lactate de zinc
 Oxyde de zinc
 Sulfate de zinc
 
@@ -773,7 +774,7 @@ telle que les techniques de l’empreinte digitale PFGE ou RAPD.
 Adjonction de vitamines, de sels minéraux et de certaines autres substances
 aux denrées alimentaires. O du DFI
 
-Annexe 714
+Annexe 715
 (art. 4, al. 1 à 3 et 5)
 
 Rations quotidiennes
@@ -783,8 +784,8 @@ Lait et boissons laitières de toutes les catégories de teneur
 en matière grasse
 Laits acidulés, toutes catégories
 Fromage, produits à base de fromage
-Beurre, margarine, minarine, matières graisses tartinables
-Huiles et graisses comestibles
+Beurre, margarine, minarine, matières grasses tartinables
+Huiles et grasses comestibles
 Extraits de levure, levure sèche
 Céréales, produits de mouture
 – consommés secs comme les germes de blé
@@ -807,11 +808,11 @@ Articles de confiserie
 Thé, infusions de plantes ou de fruits et boissons chaudes
 analogues
 
-14
 15
+16
 
 Ration quotidienne
-en g15
+en g16
 
 500
 250
