@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "414.110.03"
 title: "Arrêté relatif au subventionnement de la formation des adultes dans le canton de Neuchâtel"
 lang: "fr"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/63074/fr"
+version: "2018-06-06"
+source: "https://www.lexfind.ch/tolv/63075/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11996"
 format: "pdf"
 ---
@@ -19,8 +19,7 @@ relatif au subventionnement de la formation des adultes
 dans le canton de Neuchâtel
 
 Etat au
-er
-1 août 2013
+6 juin 2018
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi cantonale sur la formation professionnelle, du 22 février 20051);
@@ -156,21 +155,16 @@ forfaitaire.
 
 Cette subvention peut se cumuler avec une subvention liée à un contrat de
 prestations.
-5. Cours de
-préparation aux
-brevets et
-diplômes
-fédéraux
+Art. 86)
+Abrogation de
+l'AESS
 
-Art. 8 1L'offre de cours préparant aux brevets et diplômes fédéraux est
-subventionnée sur la base des dépenses déterminantes reconnues par le
-canton.
-2
-
-Les dépenses déterminantes reconnues par le canton sont les traitements
-bruts AVS ainsi que les charges sociales employeurs usuelles, y compris les
-cotisations au 2e pilier de la prévoyance.
+Art. 97) Seuls les cours préparatoires figurant sur l’annexe Cours
+préparatoires pour l'année d'études 2016-2017 et ayant débuté avant le 31
+juillet 2017 sont subventionnés par le canton selon les anciennes dispositions.
 5)
+
+6)
 
 2
 
@@ -179,26 +173,12 @@ adaptée en application de l'article 12 de l'A fixant les attributions et l'orga
 départements et de la chancellerie d'Etat, du 26 juillet 2013 (FO 2013 N° 31), avec effet au
 er
 1 août 2013.
+Abrogé par A du 6 juin 2018 (FO 2018 N° 23) avec effet immédiat
 
 414.110.03
-3
-
-Le matériel d'enseignement, les locations et les dépenses de l'administration
-ne font pas partie des dépenses déterminantes.
-4
-
-Le canton verse une subvention de 45% sur la base de ces dépenses
-déterminantes, au prorata des ressortissants neuchâtelois.
-6. Application de
-l'AESS
-
-Art. 9 Dès lors que les offres sont tarifées dans l'Accord intercantonal sur les
-écoles supérieures spécialisées (AESS), le canton versera les montants
-indiqués pour ses ressortissants.
-
 Entrée en vigueur
 
-Art. 106) 1Le présent arrêté entre en vigueur rétroactivement au 1er janvier
+Art. 108) 1Le présent arrêté entre en vigueur rétroactivement au 1er janvier
 2008 pour les nouvelles offres de formation.
 2
 
@@ -213,14 +193,13 @@ l'application du présent arrêté.
 Il sera publié dans la Feuille officielle et inséré au Recueil systématique de la
 législation neuchâteloise.
 
-6)
+7)
+8)
 
-Teneur selon A du 27 septembre 2010 (FO 2010 N° 39) avec effet rétroactif au 1
+Teneur selon A du 6 juin 2018 (FO 2018 N° 23) avec effet immédiat
+er
+Teneur selon A du 27 septembre 2010 (FO 2010 N° 39) avec effet rétroactif au 1 janvier
 er
 2010 et A du 26 octobre 2011 (FO 2011 N° 43) avec effet rétroactif au 1 août 2011
-
-er
-
-janvier
 
 3
