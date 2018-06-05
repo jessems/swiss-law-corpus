@@ -4,8 +4,8 @@ sr: "131.214"
 eli: "https://fedlex.data.admin.ch/eli/cc/1985/2_621_625_589_fga"
 title: "Costituzione del Cantone di Uri, del 28 ottobre 1984"
 lang: "it"
-version: "2015-03-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/2_621_625_589_fga/20150311/it/pdf-a/fedlex-data-admin-ch-eli-cc-1985-2_621_625_589_fga-20150311-it-pdf-a.pdf"
+version: "2018-06-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/2_621_625_589_fga/20180606/it/pdf-a/fedlex-data-admin-ch-eli-cc-1985-2_621_625_589_fga-20180606-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Traduzione1
 
 Costituzione
 del Cantone di Uri
-del 28 ottobre 1984 (Stato 11 marzo 2015)2
+del 28 ottobre 1984 (Stato 6 giugno 2018)2
 
 Nel nome di Dio!
 Il Popolo di Uri,
@@ -69,7 +69,7 @@ alla data dell’ultimo decreto dell’AF che accorda la garanzia federale pubbl
 131.214
 Art. 3
 
-Costituzioni cantonali
+Garanzia e pubblicazione delle Costituzioni cantonali
 
 Cittadinanza
 
@@ -133,9 +133,9 @@ Cantone.
 
 2
 
-131.214
+Cantone di Uri. Costituzione
 
-Uri
+131.214
 
 Disposizione transitoria
 Entro cinque anni, ogni Chiesa nazionale deve sottoporre per approvazione al Consiglio di Stato il proprio Statuto ecclesiastico. Sino a tale momento, i decreti istitutivi già approvati e il decreto del Gran Consiglio del 28 dicembre 1916 sul riconoscimento della Parrocchia protestante sono riconosciuti quali Statuti ecclesiastici. Scaduto questo termine, il Consiglio di Stato può, in via surrogatoria, emanare esso
@@ -215,7 +215,7 @@ il diritto di proprietà.
 131.214
 Art. 13
 
-Costituzioni cantonali
+Garanzia e pubblicazione delle Costituzioni cantonali
 
 Tutela giurisdizionale
 
@@ -275,11 +275,11 @@ lari, nonché di firmare referendum e iniziative popolari.
 Accettato nella votazione popolare del 5 mar. 1989, in vigore dal 5 mar. 1989. Garanzia
 dell’AF del 4 dic. 1989 (FF 1989 III 1516 art. 1 n. 1 III 644).
 
-131.214
-
-Uri
+Cantone di Uri. Costituzione
 
 Art. 18
+
+131.214
 
 Diritto di voto e eleggibilità.
 b. ampliamento
@@ -352,7 +352,7 @@ dell’AF del 20 mar. 2001 (FF 2001 1203 art. 1 n. 2, 2000 4567).
 
 131.214
 
-Costituzioni cantonali
+Garanzia e pubblicazione delle Costituzioni cantonali
 
 Sezione 3:
 
@@ -434,21 +434,11 @@ dell’AF del 14 dic. 1994 (FF 1995 I 10 art. 1 n. 2, 1994 II 1241).
 Accettata nella votazione popolare del 28 nov. 1993, in vigore dal 1° gen. 1994. Garanzia
 dell’AF del 14 dic. 1994 (FF 1995 I 10 art. 1 n. 2, 1994 II 1241).
 
+Cantone di Uri. Costituzione
+
 131.214
 
-Uri
-
-Art. 26
-
-Votazione popolare a livello comunale
-
-1 Il regolamento comunale determina, nei limiti fissati dalla Costituzione e dalla
-
-legislazione, quali affari comunali debbano essere decisi in procedura di voto palese
-e quali con voto alle urne.
-2 È considerata palese una procedura di voto per alzata di mano o una procedura in
-
-cui le schede siano distribuite nel corso dell’assemblea e immediatamente scrutinate.
+Art. 2610
 Art. 27
 
 Iniziativa popolare cantonale.
@@ -471,7 +461,7 @@ proposta generica. Quelle che chiedono la revisione totale della Costituzione ca
 2 Le iniziative popolari cantonali devono rispettare l’unità della materia e non devo-
 
 no essere contrarie al diritto di rango superiore né, per ragioni obiettive, essere inattuabili o contenutisticamente indeterminate. Devono essere sottoscritte da almeno
-600 persone il cui diritto di voto sia stato accertato ufficialmente.10
+600 persone il cui diritto di voto sia stato accertato ufficialmente.11
 3 Le iniziative popolari cantonali devono essere sottoposte al voto del Popolo il più
 
 tardi un anno e mezzo dopo il loro deposito. Il Gran Consiglio può contrapporre loro
@@ -490,17 +480,6 @@ almeno un decimo degli aventi diritto di voto nel Comune. Devono essere sottopos
 al voto del Popolo il più tardi 12 mesi dopo il deposito.
 3 Per altro, si applicano le disposizioni sulle iniziative popolari cantonali.
 
-10
-
-Accettato nella votazione popolare dell’8 giu. 1997, in vigore dal 1° ott. 1997. Garanzia
-dell’AF del 3 dic. 1998 (FF 1999 I 207 art. 1 n. 1, 1998 IV 3095).
-
-7
-
-131.214
-
-Costituzioni cantonali
-
 Sezione 4:
 
 Procedura di voto
@@ -512,14 +491,22 @@ Elezioni e votazioni
 1 Le elezioni e le votazioni del Cantone e dei distretti giudiziari si svolgono alle ur-
 
 ne.
-2 Le elezioni e le votazioni dei Comuni si svolgono per alzata di mano nell’Assem-
+10
+11
 
-blea comunale, eccetto che il regolamento comunale disponga altrimenti. Le elezioni
-al Gran Consiglio secondo il sistema proporzionale si svolgono alle urne.11
-3 L’Assemblea comunale dev’essere preannunciata pubblicamente il più tardi otto
+Abrogato nella votazione popolare del 21 mag. 2017, con effetto dal 1° giu. 2017. Garanzia dell’AF del 6 giu. 2018 (FF 2018 3272 art. 1 979).
+Accettato nella votazione popolare dell’8 giu. 1997, in vigore dal 1° ott. 1997. Garanzia
+dell’AF del 3 dic. 1998 (FF 1999 I 207 art. 1 n. 1, 1998 IV 3095).
 
-giorni prima, con menzione degli oggetti all’ordine del giorno. Per le votazioni alle
-urne, rimane salva la procedura prevista dalla legislazione.
+7
+
+131.214
+
+Garanzia e pubblicazione delle Costituzioni cantonali
+
+2 ...12 Le elezioni al Gran Consiglio secondo il sistema proporzionale si svolgono
+alle urne.13
+3 La legge comunale disciplina le votazioni e le elezioni dei Comuni.14
 
 Capitolo 5: Compiti pubblici
 Sezione 1: Principi
@@ -550,25 +537,33 @@ Scuole pubbliche
 Il Cantone e i Comuni provvedono affinché tutti i fanciulli e gli adolescenti possano,
 secondo le loro capacità, ricevere un’istruzione adeguata in scuole pubbliche di base,
 medie superiori e professionali.
-
-11
-
-8
-
-Accettato nella votazione popolare del 24 set. 1989, in vigore dal 24 set. 1989. Garanzia
-dell’AF del 14 dic. 1990 (FF 1990 III 1541 art. 1 n. 2, II 353).
-
-131.214
-
-Uri
-
-Art. 3412
+Art. 3415
 
 Scuole di base.
 a. frequentazione
 
 La frequentazione della scuola di base è gratuita e obbligatoria, per quanto la legislazione non disponga altrimenti.
+
+12
+13
+14
+15
+
+8
+
+Abrogato nella votazione popolare del 21 mag. 2017, con effetto dal 1° giu. 2017. Garanzia dell’AF del 6 giu. 2018 (FF 2018 3272 art. 1 979).
+Accettato nella votazione popolare del 24 set. 1989, in vigore dal 24 set. 1989. Garanzia
+dell’AF del 14 dic. 1990 (FF 1990 III 1541 art. 1 n. 2, II 353).
+Accettato nella votazione popolare del 21 mag. 2017, in vigore dal 1° giu. 2017. Garanzia
+dell’AF del 6 giu. 2018 (FF 2018 3272 art. 1 979).
+Accettato nella votazione popolare del 23 set. 2012, in vigore dal 1° ago. 2016. Garanzia
+dell’AF del 23 set. 2013 (FF 2013 6761art. 1 n. 1 3267).
+
+Cantone di Uri. Costituzione
+
 Art. 35
+
+131.214
 
 Scuole di base.
 b. enti responsabili e vigilanza
@@ -584,7 +579,7 @@ c. scuole speciali
 
 Il Cantone gestisce o sostiene scuole speciali e centri di accoglienza. Può esigere dai
 Comuni adeguate prestazioni.
-Art. 3713
+Art. 3716
 
 Scuole materne
 
@@ -614,21 +609,7 @@ Educazione degli adulti e tempo libero
 
 Il Cantone e i Comuni possono sostenere l’educazione degli adulti e le iniziative per
 l’organizzazione appropriata del tempo libero.
-
-12
-13
-
-Accettato nella votazione popolare del 23 set. 2012, in vigore dal 1° ago. 2016. Garanzia
-dell’AF del 23 set. 2013 (FF 2013 6761art. 1 n. 1 3267).
-Accettato nella votazione popolare del 2 mar. 1997, in vigore dal 1° ago. 1998. Garanzia
-dell’AF del 3 dic. 1998 (FF 1999 I 207 art. 1 n. 1, 1998 IV 3095).
-
-9
-
-131.214
 Art. 42
-
-Costituzioni cantonali
 
 Promozione della cultura
 
@@ -640,6 +621,16 @@ Legislazione
 
 La legislazione specifica i principi in materia di istruzione, in particolare riguardo
 alla durata della scuola dell’obbligo, e in materia di promozione della cultura.
+16
+
+Accettato nella votazione popolare del 2 mar. 1997, in vigore dal 1° ago. 1998. Garanzia
+dell’AF del 3 dic. 1998 (FF 1999 I 207 art. 1 n. 1, 1998 IV 3095).
+
+9
+
+131.214
+
+Garanzia e pubblicazione delle Costituzioni cantonali
 
 Sezione 3:
 
@@ -694,13 +685,6 @@ Pianificazione del territorio
 
 lizzazione appropriata del suolo. Nelle loro attività tengono conto degli obiettivi e
 delle esigenze della pianificazione del territorio.
-
-10
-
-131.214
-
-Uri
-
 2 Il Cantone è responsabile dei piani direttori. Nei limiti fissati dalla legislazione, i
 
 Comuni sono competenti per i piani d’utilizzazione.
@@ -712,7 +696,13 @@ Costruzioni
 2 Il Cantone disciplina la costruzione e la manutenzione delle vie di comunicazione e
 delle opere di premunizione contro le forze della natura.
 
+10
+
+Cantone di Uri. Costituzione
+
 Art. 49
+
+131.214
 
 Protezione dell’ambiente e dello spazio vitale
 
@@ -754,13 +744,7 @@ Art. 53
 Legislazione
 
 Il Cantone emana disposizioni per assicurare un esercizio ordinato delle attività economiche.
-
-11
-
-131.214
-Art. 5414
-
-Costituzioni cantonali
+Art. 5417
 
 Banca cantonale
 
@@ -768,7 +752,18 @@ Banca cantonale
 2 La banca cantonale deve produrre utili adeguati. Serve principalmente allo svilup-
 
 po economico generale del Cantone.
+
+17
+
+Accettato nella votazione popolare del 2 dic. 2001, in vigore dal 1° set. 2003. Garanzia
+dell’AF del 12 mar. 2003 (FF 2003 2514 art. 1 n. 2, 2002 5948).
+
+11
+
+131.214
 Art. 55
+
+Garanzia e pubblicazione delle Costituzioni cantonali
 
 Diritti di regalìa.
 a. definizione
@@ -816,18 +811,8 @@ Risorse finanziarie
 1 Il Cantone e i Comuni si procurano le risorse necessarie mediante:
 
 a.
-14
-
-12
 
 la riscossione di imposte, tasse e contributi;
-
-Accettato nella votazione popolare del 2 dic. 2001, in vigore dal 1° set. 2003. Garanzia
-dell’AF del 12 mar. 2003 (FF 2003 2514 art. 1 n. 2, 2002 5948).
-
-131.214
-
-Uri
 
 b.
 
@@ -847,6 +832,13 @@ e.
 l’emissione e l’assunzione di prestiti.
 
 2 I consorzi intercomunali non riscuotono imposte.
+
+12
+
+Cantone di Uri. Costituzione
+
+131.214
+
 3 Il diritto cantonale determina l’oggetto delle imposte, la cerchia dei contribuenti e
 
 le basi di calcolo. I Comuni determinano la loro aliquota fiscale nei limiti fissati dalla legislazione.
@@ -891,12 +883,6 @@ Capitale
 
 sede ad Altdorf.
 
-13
-
-131.214
-
-Costituzioni cantonali
-
 Sezione 2:
 
 Comuni
@@ -914,6 +900,11 @@ il Comune politico, comprendente tutti i residenti in un Comune;
 b.
 
 la parrocchia, comprendente tutti gli appartenenti a una Chiesa nazionale residenti in un Comune;
+13
+
+131.214
+
+Garanzia e pubblicazione delle Costituzioni cantonali
 
 c.
 
@@ -934,15 +925,13 @@ Natura giuridica
 I Comuni sono enti autonomi di diritto pubblico.
 Art. 66
 
-Modifiche territoriali
+Modifiche territoriali e rettifiche di confine18
 
-1 Le eventuali modifiche territoriali sono decise dalle rispettive Assemblee comunali
-
-e le rettifiche di confine dai rispettivi Municipi. In ambo i casi, è richiesta l’approvazione del Consiglio di Stato.
+1 Le modifiche territoriali e le rettifiche di confine sono rette dalla legge comunale.19
 2 Per le parrocchie fa stato lo Statuto ecclesiastico della Chiesa nazionale, per i
 
 Comuni corporativi, il diritto delle corporazioni.
-Art. 6715
+Art. 6720
 
 Comuni politici
 
@@ -965,20 +954,30 @@ Comuni patriziali
 2 I decreti istitutivi, che richiedono l’approvazione del Consiglio di Stato, devono in-
 
 dicare le linee fondamentali dell’organizzazione e i compiti dei Comuni patriziali.
-15
+3 Se un Comune politico è soppresso o si aggrega a un altro Comune politico, la
+
+soppressione o l’aggregazione valgono anche per i Comuni patriziali.21
+
+18
+19
+20
+21
 
 14
 
+Accettato nella votazione popolare del 21 mag. 2017, in vigore dal 1° giu. 2017. Garanzia
+dell’AF del 6 giu. 2018 (FF 2018 3272 art. 1 979).
+Accettato nella votazione popolare del 21 mag. 2017, in vigore dal 1° giu. 2017. Garanzia
+dell’AF del 6 giu. 2018 (FF 2018 3272 art. 1 979).
+Accettato nella votazione popolare del 22 set. 2013, in vigore dal 23 set. 2013. Garanzia
+dell’AF l’11 mar. 2015 (FF 2015 2545 art. 1 n. 2, 2014 7845).
 Accettato nella votazione popolare del 22 set. 2013, in vigore dal 23 set. 2013. Garanzia
 dell’AF l’11 mar. 2015 (FF 2015 2545 art. 1 n. 2, 2014 7845).
 
+Cantone di Uri. Costituzione
+
 131.214
 
-Uri
-
-3 Se un Comune politico è soppresso o si aggrega a un altro Comune politico, la
-
-soppressione o l’aggregazione valgono anche per i Comuni patriziali.16
 Disposizione transitoria
 I decreti istitutivi esistenti sono riconosciuti come tali secondo il capoverso 2. Devono essere adattati entro cinque anni dall’entrata in vigore della presente Costituzione. Scaduto infruttuosamente questo termine, il Consiglio di Stato può procedere
 esso stesso all’adattamento.
@@ -987,17 +986,14 @@ Art. 70
 Comuni corporativi
 
 I Comuni corporativi sono istituiti e si organizzano secondo il diritto delle corporazioni.
-Art. 71
+Art. 7122
 
-Consorzi intercomunali
+Consorzi
 
-1 Più Comuni possono associarsi in consorzi al fine di svolgere assieme i loro com-
-
-piti. I diritti di partecipazione dei cittadini aventi diritto di voto devono essere garantiti.
-2 I regolamenti consortili richiedono l’approvazione del Consiglio di Stato.
+La legge comunale e la legislazione particolare disciplinano i consorzi.
 
 Disposizione transitoria
-Le associazioni intercomunali esistenti sono considerate approvate e riconosciute.
+I consorzi esistenti sono considerati approvati e riconosciuti.
 
 Sezione 3:
 
@@ -1020,23 +1016,23 @@ Art. 73
 Patrimonio corporativo
 
 Il patrimonio corporativo permane garantito.
-
-16
-
-Accettato nella votazione popolare del 22 set. 2013, in vigore dal 23 set. 2013. Garanzia
-dell’AF l’11 mar. 2015 (FF 2015 2545 art. 1 n. 2, 2014 7845).
-
-15
-
-131.214
 Art. 74
-
-Costituzioni cantonali
 
 Collaborazione
 
 Le corporazioni comunali sostengono il Cantone e i Comuni nell’adempimento dei
 loro compiti e forniscono il loro aiuto per l’attuazione degli obiettivi dello Stato.
+
+22
+
+Accettato nella votazione popolare del 21 mag. 2017, in vigore dal 1° giu. 2017. Garanzia
+dell’AF del 6 giu. 2018 (FF 2018 3272 art. 1 979).
+
+15
+
+131.214
+
+Garanzia e pubblicazione delle Costituzioni cantonali
 
 Capitolo 7: Organizzazione e competenze dello Stato
 Sezione 1: Principi
@@ -1062,14 +1058,14 @@ b.
 
 appartenere al Consiglio esecutivo di una corporazione comunale;
 
-c. 17 essere dipendenti a tempo pieno del Cantone o di un Comune;
+c. 23 essere dipendenti a tempo pieno del Cantone o di un Comune;
 d.
 
 fungere da avvocato dinanzi a un tribunale urano.
 
 3 I dipendenti a tempo pieno del Cantone non possono essere membri del Gran Con-
 
-siglio.18
+siglio.24
 Art. 77
 
 Incompatibilità per parentela
@@ -1088,13 +1084,20 @@ i parenti di primo e secondo grado;
 c.
 
 i coniugi di parenti di primo o secondo grado, i partner registrati di parenti di
-primo o secondo grado e le persone che convivono durevolmente in comunione di vita con parenti di primo o secondo grado.19
+primo o secondo grado e le persone che convivono durevolmente in comunione di vita con parenti di primo o secondo grado.25
 
 2 La presente disposizione non si applica al Gran Consiglio.
 
-17
-18
-19
+Art. 7826
+
+Astensione obbligatoria
+
+I membri delle autorità e i pubblici dipendenti devono astenersi nelle pratiche che li
+concernono direttamente.
+23
+24
+25
+26
 
 16
 
@@ -1104,18 +1107,14 @@ Accettato nella votazione popolare del 21 mag. 2000, in vigore dal 1° gen. 2001
 dell’AF del 20 mar. 2001 (FF 2001 1203 art. 1 n. 2, 2000 4567).
 Accettato nella votazione popolare del 26 nov. 2006, in vigore dal 1° gen. 2007. Garanzia
 dell’AF del 6 mar. 2008 (FF 2008 2171 art. 1 n. 1, 2007 6913).
+Accettato nella votazione popolare del 21 mag. 2000, in vigore dal 1° gen. 2001. Garanzia
+dell’AF del 20 mar. 2001 (FF 2001 1203 art. 1 n. 2, 2000 4567).
+
+Cantone di Uri. Costituzione
+
+Art. 79
 
 131.214
-
-Uri
-
-Art. 7820
-
-Astensione obbligatoria
-
-I membri delle autorità e i pubblici dipendenti devono astenersi nelle pratiche che li
-concernono direttamente.
-Art. 79
 
 Pubblicità delle sedute
 
@@ -1134,7 +1133,7 @@ Quorum
 sono presenti.
 2 Sono salve le disposizioni della legge sull’organizzazione giudiziaria, nonché i casi
 
-di astensione o ricusazione previsti dalla legge.21
+di astensione o ricusazione previsti dalla legge.27
 Art. 81
 
 Decisioni
@@ -1145,7 +1144,7 @@ se presa a maggioranza assoluta dei votanti.
 2 I presidenti non votano, tranne nelle elezioni. In caso di parità di voti, decidono.
 
 Nelle elezioni, in caso di parità di voti decide la sorte.
-Art. 8222
+Art. 8228
 
 Giuramento
 
@@ -1157,20 +1156,22 @@ Durata delle funzioni
 1 La durata delle funzioni delle autorità cantonali è di quattro anni, quella del landa-
 
 mano e del suo vice di due. La durata delle funzioni dei pubblici dipendenti cantonali eletti dal Popolo è pure di quattro anni, eccetto che il Gran Consiglio disponga
-altrimenti.23
+altrimenti.29
 2 Per le autorità e i pubblici dipendenti comunali la durata delle funzioni è di due
 
 anni, eccetto che il regolamento comunale disponga altrimenti. Per certe categorie di
+dipendenti, il regolamento comunale può in particolare rinunciare alla rielezione periodica.30
+3 Sono fatti salvi i provvedimenti disciplinari.
 
-20
-21
-22
-23
+27
+28
+29
+30
 
-Accettato nella votazione popolare del 21 mag. 2000, in vigore dal 1° gen. 2001. Garanzia
-dell’AF del 20 mar. 2001 (FF 2001 1203 art. 1 n. 2, 2000 4567).
 Accettato nella votazione popolare del 17 mag. 1992, in vigore dal 1° giu. 1995. Garanzia
 dell’AF del 14 dic. 1993 (FF 1993 IV 548 art. 1 n. 2, 2000 4567).
+Accettato nella votazione popolare del 21 mag. 2000, in vigore dal 1° gen. 2001. Garanzia
+dell’AF del 20 mar. 2001 (FF 2001 1203 art. 1 n. 2, 2000 4567).
 Accettato nella votazione popolare del 21 mag. 2000, in vigore dal 1° gen. 2001. Garanzia
 dell’AF del 20 mar. 2001 (FF 2001 1203 art. 1 n. 2, 2000 4567).
 Accettato nella votazione popolare del 21 mag. 2000, in vigore dal 1° gen. 2001. Garanzia
@@ -1179,13 +1180,9 @@ dell’AF del 20 mar. 2001 (FF 2001 1203 art. 1 n. 2, 2000 4567).
 17
 
 131.214
-
-Costituzioni cantonali
-
-dipendenti, il regolamento comunale può in particolare rinunciare alla rielezione periodica.24
-3 Sono fatti salvi i provvedimenti disciplinari.
-
 Art. 84
+
+Garanzia e pubblicazione delle Costituzioni cantonali
 
 Entrata in funzione
 
@@ -1231,26 +1228,23 @@ Elezione
 1 Ogni Comune politico elegge tanti deputati quanti gli spettano. Nei Comuni cui
 
 spettano tre o più deputati, si applica il sistema proporzionale, negli altri, il sistema
-maggioritario. La legge disciplina i particolari.25
-
-24
-25
-
-18
-
-Accettato nella votazione popolare del 21 mag. 2000, in vigore dal 1° gen. 2001. Garanzia
-dell’AF del 20 mar. 2001 (FF 2001 1203 art. 1 n. 2, 2000 4567).
-Accettato nella votazione popolare del 24 set. 1989, in vigore dal 24 set. 1989. Garanzia
-dell’AF del 14 dic. 1990 (FF 1990 III 1541 art. 1 n. 2, II 353).
-
-131.214
-
-Uri
-
+maggioritario. La legge disciplina i particolari.31
 Disposizione transitoria
 La legge dev’essere sottoposta al voto del Popolo entro due anni dall’accettazione
 della presenta modifica costituzionale. Sino all’entrata in vigore di tale legge, il
 Gran Consiglio è eletto secondo il sistema maggioritario.
+
+31
+
+18
+
+Accettato nella votazione popolare del 24 set. 1989, in vigore dal 24 set. 1989. Garanzia
+dell’AF del 14 dic. 1990 (FF 1990 III 1541 art. 1 n. 2, II 353).
+
+Cantone di Uri. Costituzione
+
+131.214
+
 2 I 64 seggi sono ripartiti fra i Comuni politici secondo la loro popolazione svizzera
 
 residente, calcolata in base al più recente censimento federale. Si applicano le seguenti regole:
@@ -1316,7 +1310,7 @@ dell’Ospedale cantonale.
 131.214
 Art. 92
 
-Costituzioni cantonali
+Garanzia e pubblicazione delle Costituzioni cantonali
 
 Competenze.
 c. elezioni
@@ -1331,7 +1325,7 @@ b.
 
 il Consiglio dell’educazione, eccettuato il presidente;
 
-c.26
+c.32
 
 ...
 
@@ -1339,8 +1333,8 @@ d.
 
 il comandante del battaglione urano, conformemente alle prescrizioni federali;
 
-e.27 i pubblici dipendenti del Cantone, per quanto non ne sia competente il Consiglio di Stato;
-f.28 il Consiglio della Banca.
+e.33 i pubblici dipendenti del Cantone, per quanto non ne sia competente il Consiglio di Stato;
+f.34 il Consiglio della Banca.
 Art. 93
 
 Competenze.
@@ -1358,16 +1352,16 @@ approva i rendiconti del Consiglio di Stato e del Tribunale d’appello;
 c.
 
 esercita i diritti di partecipazione che la Costituzione federale accorda ai
-Cantoni a livello federale (art. 86, 89, 89bis e 93 Cost.29);
+Cantoni a livello federale (art. 86, 89, 89bis e 93 Cost.35);
 
-d.30 ...
+d.36 ...
 
-26
-27
-28
-29
+32
+33
+34
+35
 
-30
+36
 
 20
 
@@ -1402,9 +1396,9 @@ attualmente gli art. 45, 136, 140, 141, 151, 159, 160 e 165 della Cost. del 18 a
 Abrogata nella votazione popolare del 28 nov. 2010, con effetto dal 1° gen. 2011.
 Garanzia dell’AF del 6 mar. 2012 (FF 2012 3443 art. 1 n. 1, 2011 7145).
 
-131.214
+Cantone di Uri. Costituzione
 
-Uri
+131.214
 
 Sottosezione 2: Consiglio di Stato e amministrazione
 Art. 94
@@ -1466,9 +1460,9 @@ e.
 
 procede a elezioni, per quanto non ne siano incaricati altri organi;
 
-f.31 nei limiti fissati dalla legislazione, conferisce la cittadinanza cantonale,
+f.37 nei limiti fissati dalla legislazione, conferisce la cittadinanza cantonale,
 
-31
+37
 
 g.
 
@@ -1488,7 +1482,7 @@ dell’AF del 6 mar. 2012 (FF 2012 3443 art. 1 n. 1, 2011 7145).
 131.214
 Art. 98
 
-Costituzioni cantonali
+Garanzia e pubblicazione delle Costituzioni cantonali
 
 Preparazione della legislazione
 
@@ -1533,7 +1527,7 @@ tutela giurisdizionale dei cittadini, nonché la vigilanza da parte del Consigli
 Stato.
 
 Sottosezione 3: Autorità giudiziarie
-Art. 10232
+Art. 10238
 
 Principio
 
@@ -1544,18 +1538,18 @@ pone regolarmente al Gran Consiglio un rendiconto sull’amministrazione della g
 3 Le autorità amministrative svolgono i compiti giudiziari affidati loro dalla legisla-
 
 zione.
-32
+38
 
 22
 
 Accettato nella votazione popolare del 17 mag. 1992, in vigore dal 1° giu. 1995. Garanzia
 dell’AF del 14 dic. 1993 (FF 1993 IV 548 art. 1 n. 2, 2000 4567).
 
+Cantone di Uri. Costituzione
+
+Art. 10339
+
 131.214
-
-Uri
-
-Art. 10333
 
 Organizzazione, compiti e procedura
 
@@ -1563,9 +1557,9 @@ Organizzazione, compiti e procedura
 
 Per singoli tribunali può prevedere sezioni e commissioni.
 2 Per quanto la legislazione non disponga altrimenti, le competenze e le procedure
-sono disciplinate mediante ordinanza.34
+sono disciplinate mediante ordinanza.40
 
-Art. 10435
+Art. 10441
 
 Giurisdizione civile
 
@@ -1585,12 +1579,12 @@ i tribunali di primo grado di Uri e di Ursern;
 
 d.
 
-il Tribunale d’appello.36
+il Tribunale d’appello.42
 
 2 La legge può attribuire a organi speciali il giudizio su determinate cause civili.
-3 ... 37
+3 ... 43
 
-Art. 10538
+Art. 10544
 
 Giurisdizione penale
 
@@ -1614,17 +1608,17 @@ i tribunali di primo grado di Uri e di Ursern;
 
 e.
 
-il Tribunale d’appello.39
+il Tribunale d’appello.45
 
 2 Gli organi incaricati della giustizia penale minorile sono:
 
-33
-34
-35
-36
-37
-38
 39
+40
+41
+42
+43
+44
+45
 
 a.
 
@@ -1657,13 +1651,13 @@ dell’AF del 29 set. 2011 (FF 2011 6777 art. 1 n. 2 4015).
 
 131.214
 
-Costituzioni cantonali
+Garanzia e pubblicazione delle Costituzioni cantonali
 
 3 La legislazione può abilitare le autorità e i servizi amministrativi cantonali o comu-
 
 nali a infliggere multe di lieve entità. Permane garantito il diritto d’impugnazione in
 giudizio.
-Art. 105a40
+Art. 105a46
 
 Giurisdizione amministrativa
 
@@ -1687,17 +1681,14 @@ Autonomia
 
 organizzarsi da sé, di scegliere le proprie autorità e i propri dipendenti, di adempiere
 a discrezione i propri compiti e di amministrare autonomamente le cose pubbliche
-comunali.41
+comunali.47
 2 I Comuni sottostanno alla vigilanza del Consiglio di Stato.
 
 Art. 107
 
 Compiti
 
-1 I Comuni politici adempiono tutti i compiti di portata locale, eccetto che non siano
-
-di competenza di altri enti e istituti di diritto pubblico. Adempiono inoltre i compiti
-delegati loro dal Cantone.
+1 I compiti dei Comuni politici sono retti dalla legge comunale.48
 2 Le parrocchie adempiono i compiti ecclesiastici comunali quali risultano dalla pre-
 
 sente Costituzione e dallo Statuto ecclesiastico.
@@ -1706,13 +1697,13 @@ sente Costituzione e dallo Statuto ecclesiastico.
 5 Nei limiti fissati dalla presente Costituzione, i diversi Comuni possono concludere
 
 accordi contrattuali relativi alla ripartizione dei compiti. Tali contratti richiedono
-l’approvazione del Consiglio di Stato,
-Disposizione transitoria
-1 Qualsivoglia patrimonio a destinazione vincolata dev’essere trasferito al Comune
+l’approvazione del Consiglio di Stato, sempre che non si tratti di Comuni dello
+stesso tipo.49
 
-che in futuro sarà chiamato ad adempiere il compito corrispondente. I relativi contratti devono essere conclusi il più tardi cinque anni dopo l’entrata in vigore della
-40
-41
+46
+47
+48
+49
 
 24
 
@@ -1720,11 +1711,19 @@ Accettato nella votazione popolare del 17 mag. 1992, in vigore dal 1° giu. 1995
 dell’AF del 14 dic. 1993 (FF 1993 IV 548 art. 1 n. 2, 2000 4567).
 Accettato nella votazione popolare del 21 mag. 2000, in vigore dal 1° gen. 2001. Garanzia
 dell’AF del 20 mar. 2001 (FF 2001 1203 art. 1 n. 2, 2000 4567).
+Accettato nella votazione popolare del 21 mag. 2017, in vigore dal 1° giu. 2017. Garanzia
+dell’AF del 6 giu. 2018 (FF 2018 3272 art. 1 979).
+Per. accettato nella votazione popolare del 21 mag. 2017, in vigore dal 1° giu. 2017.
+Garanzia dell’AF del 6 giu. 2018 (FF 2018 3272 art. 1 979).
+
+Cantone di Uri. Costituzione
 
 131.214
 
-Uri
+Disposizione transitoria
+1 Qualsivoglia patrimonio a destinazione vincolata dev’essere trasferito al Comune
 
+che in futuro sarà chiamato ad adempiere il compito corrispondente. I relativi contratti devono essere conclusi il più tardi cinque anni dopo l’entrata in vigore della
 presente Costituzione. Trascorso infruttuosamente questo termine, il Consiglio di
 Stato può prendere misure sostitutive.
 2 I decreti istitutivi esistenti sono riconosciuti come accordi contrattuali ai sensi
@@ -1734,13 +1733,11 @@ Art. 108
 
 Organizzazione
 
-1 L’organo comunale supremo è l’Assemblea (comunale, parrocchiale o patriziale).
-
-Ne fanno parte tutti gli aventi diritto di voto.
+1 L’organo comunale supremo è costituito dagli aventi diritto di voto.50
 2 Ogni Comune politico ha un Municipio, ogni parrocchia un Consiglio parrocchiale
 
 e ogni Comune patriziale un Consiglio patriziale. Per compiti particolari possono
-essere elette altre autorità, segnatamente un Consiglio scolastico e un Consiglio sociale.42
+essere elette altre autorità, segnatamente un Consiglio scolastico e un Consiglio sociale.51
 3 L’organizzazione dei Comuni corporativi è retta dal diritto delle corporazioni.
 
 Art. 109
@@ -1750,13 +1747,24 @@ Competenza
 Per quanto né la Costituzione né la legislazione dispongano altrimenti, il Municipio,
 il Consiglio parrocchiale e il Consiglio patriziale sono competenti ad agire in nome
 rispettivamente del Comune politico, della parrocchia e del Comune patriziale.
+Art. 109a52
+
+Disposizioni d’esecuzione
+
+La legge comunale disciplina i dettagli.
 
 Sottosezione 2: Comune politico
 Art. 110
 
-Assemblea comunale
+Competenza degli aventi diritto di voto53
 
-1 L’Assemblea comunale è competente per:
+1 Gli aventi diritto di voto sono competenti per:54
+
+50
+51
+52
+53
+54
 
 a.
 
@@ -1766,22 +1774,30 @@ b.
 
 approvare il bilancio preventivo e i conti del Comune;
 
+Accettato nella votazione popolare del 21 mag. 2017, in vigore dal 1° giu. 2017. Garanzia
+dell’AF del 6 giu. 2018 (FF 2018 3272 art. 1 979).
+Accettato nella votazione popolare del 28 set. 1997, in vigore dal 1° gen. 1998. Garanzia
+dell’AF del 3 dic. 1998 (FF 1999 I 207 art. 1 n. 1, 1998 IV 3095).
+Accettato nella votazione popolare del 21 mag. 2017, in vigore dal 1° giu. 2017. Garanzia
+dell’AF del 6 giu. 2018 (FF 2018 3272 art. 1 979).
+Accettato nella votazione popolare del 21 mag. 2017, in vigore dal 1° giu. 2017. Garanzia
+dell’AF del 6 giu. 2018 (FF 2018 3272 art. 1 979).
+Accettato nella votazione popolare del 21 mag. 2017, in vigore dal 1° giu. 2017. Garanzia
+dell’AF del 6 giu. 2018 (FF 2018 3272 art. 1 979).
+
+25
+
+131.214
 c.
+
+Garanzia e pubblicazione delle Costituzioni cantonali
 
 stabilire i tributi del Comune;
 
-d.43
-
-...
-
-e.44 eleggere i membri del Gran Consiglio, il Municipio, il Consiglio scolastico e
+d.55 ...
+e.56 eleggere i membri del Gran Consiglio, il Municipio, il Consiglio scolastico e
 il Consiglio sociale nonché, se non vi è una parrocchia, il parroco o pastore
 locale;
-
-42
-43
-44
-
 f.
 
 deliberare i decreti istitutivi;
@@ -1791,126 +1807,76 @@ g.
 approvare gli accordi contrattuali relativi alla ripartizione dei compiti e al
 trasferimento di beni secondo l’articolo 107.
 
-Accettato nella votazione popolare del 28 set. 1997, in vigore dal 1° gen. 1998. Garanzia
-dell’AF del 3 dic. 1998 (FF 1999 I 207 art. 1 n. 1, 1998 IV 3095).
-Abrogata nella votazione popolare del 28 nov. 2010, con effetto dal 1° gen. 2011. Garanzia dell’AF del 6 mar. 2012 (FF 2012 3443 art. 1 n. 1, 2011 7145).
-Accettata nella votazione popolare del 28 set. 1997, in vigore dal 1° gen. 1998. Garanzia
-dell’AF del 3 dic. 1998 (FF 1999 I 207 art. 1 n. 1, 1998 IV 3095).
+2 Le competenze di cui al capoverso 1 non possono essere delegate, per quanto la
 
-25
+legislazione particolare non disponga altrimenti.57
+3 ...58
 
-131.214
-
-Costituzioni cantonali
-
-2 Le competenze di cui al capoverso 1 non possono essere delegate.
-3 Il regolamento comunale può assegnare altri compiti all’Assemblea comunale.
-
-Art. 111
+Art. 11159
 
 Municipio
 
-1 Il Municipio si compone del sindaco, del vicesindaco, dell’amministratore, del
+1 Il Municipio si compone del presidente e di almeno altri quattro membri. Il rego-
 
-direttore delle opere sociali e di uno a tre altri membri.45
-2 Il Municipio dirige e amministra il Comune e lo rappresenta all’esterno.
-3 Esso è segnatamente incaricato di:
+lamento comunale precisa il numero dei membri.
+2 La legge comunale e la legislazione particolare disciplinano i dettagli.
 
-a.
-
-amministrare i beni comunali;
-
-b.
-
-provvedere alla tranquillità, all’ordine e alla sicurezza nel Comune;
-
-c.
-
-preparare gli affari dell’Assemblea comunale ed eseguirli;
-
-d.
-
-svolgere i compiti affidatigli dal Consiglio di Stato;
-
-e.
-
-sbrigare le pratiche e prendere le decisioni di competenza del Comune che
-non siano espressamente attribuite a un’altra autorità.
-
-Art. 112
+Art. 11260
 
 Consiglio scolastico
 
-1 Il Consiglio scolastico si compone del presidente, del vicepresidente, dell’ammi-
+1 Sempre che il Comune istituisca un Consiglio scolastico, questo si compone del
 
-nistratore e di due a sei altri membri.
-2 Esso è segnatamente incaricato di:
+presidente e di almeno altri quattro membri. Il regolamento comunale determina il
+numero dei membri.
+2 La legge comunale e la legislazione particolare disciplinano i dettagli.
 
-a.
-
-dirigere il settore della pubblica educazione nel Comune;
-
-b.
-
-eseguire i mandati conferitigli dall’Assemblea comunale e dalle autorità cantonali nel settore della pubblica educazione;
-
-c.
-
-nominare gli insegnanti e vigilare su di essi;
-
-d.
-
-preparare gli affari dell’Assemblea comunale nel settore della pubblica educazione.
-
-Art. 11346
+Art. 11361
 
 Consiglio sociale
 
-1 Il Consiglio sociale si compone del presidente, del vicepresidente, dell’amministra-
+1 Sempre che il Comune istituisca un Consiglio sociale, questo si compone del pre-
 
-tore e di due a quattro altri membri.
-2 Esso è segnatamente incaricato di:
+sidente e di almeno altri quattro membri. Il regolamento comunale precisa il numero
+dei membri.
+2 La legge comunale e la legislazione particolare disciplinano i dettagli.
 
-45
-46
+55
+56
+57
+58
+59
+60
+61
 
 26
 
-a.
-
-dirigere l’aiuto sociale nel Comune;
-
-b.
-
-eseguire le decisioni comunali e i mandati del Consiglio di Stato in materia
-di aiuto sociale;
-
-Accettato nella votazione popolare del 28 set. 1997, in vigore dal 1° gen. 1998. Garanzia
+Abrogata nella votazione popolare del 28 nov. 2010, con effetto dal 1° gen. 2011. Garanzia dell’AF del 6 mar. 2012 (FF 2012 3443 art. 1 n. 1, 2011 7145).
+Accettata nella votazione popolare del 28 set. 1997, in vigore dal 1° gen. 1998. Garanzia
 dell’AF del 3 dic. 1998 (FF 1999 I 207 art. 1 n. 1, 1998 IV 3095).
-Accettato nella votazione popolare del 28 set. 1997, in vigore dal 1° gen. 1998. Garanzia
-dell’AF del 3 dic. 1998 (FF 1999 I 207 art. 1 n. 1, 1998 IV 3095).
+Accettato nella votazione popolare del 21 mag. 2017, in vigore dal 1° giu. 2017. Garanzia
+dell’AF del 6 giu. 2018 (FF 2018 3272 art. 1 979).
+Abrogato nella votazione popolare del 21 mag. 2017, con effetto dal 1° giu. 2017. Garanzia dell’AF del 6 giu. 2018 (FF 2018 3272 art. 1 979).
+Accettato nella votazione popolare del 21 mag. 2017, in vigore dal 1° giu. 2017. Garanzia
+dell’AF del 6 giu. 2018 (FF 2018 3272 art. 1 979).
+Accettato nella votazione popolare del 21 mag. 2017, in vigore dal 1° giu. 2017. Garanzia
+dell’AF del 6 giu. 2018 (FF 2018 3272 art. 1 979).
+Accettato nella votazione popolare del 21 mag. 2017, in vigore dal 1° giu. 2017. Garanzia
+dell’AF del 6 giu. 2018 (FF 2018 3272 art. 1 979).
+
+Cantone di Uri. Costituzione
 
 131.214
 
-Uri
-
-c.
-
-amministrare i beni destinati all’aiuto sociale;
-
-d.
-
-preparare gli affari dell’Assemblea comunale in materia di aiuto sociale.
-
 Sottosezione 3: Parrocchia
-Art. 114
+Art. 11462
 
-Assemblea parrocchiale
+Competenza degli aventi diritto di voto
 
-1 L’Assemblea parrocchiale ha le stesse attribuzioni dell’Assemblea comunale, ma
+1 Gli aventi diritto di voto hanno le stesse attribuzioni del Comune politico, ma
 
 limitate alle questioni ecclesiastiche.
-2 Essa elegge il Consiglio parrocchiale e il parroco o pastore locale.
+2 Essi eleggono il Consiglio parrocchiale e il parroco o pastore locale.
 
 Art. 115
 
@@ -1922,14 +1888,15 @@ nistratore e di almeno due altri membri.
 2 Esso adempie i compiti assegnatigli dallo Statuto ecclesiastico.
 
 Sottosezione 4: Comune patriziale
-Art. 116
+Art. 11663
 
-Assemblea patriziale
+Competenza degli aventi diritto di voto
 
-1 L’Assemblea patriziale ha le stesse attribuzioni dell’Assemblea comunale, ma li-
+1 Gli aventi diritto di voto hanno le stesse attribuzioni del Comune politico, ma limitate alle
 
-mitate alle questioni del Comune patriziale.
-2 Essa elegge il Consiglio patriziale.
+questioni del Comune patriziale.
+
+2 Essi eleggono il Consiglio patriziale.
 
 Art. 117
 
@@ -1953,11 +1920,19 @@ Autonomia
 democratici.
 2 L’attività delle corporazioni comunali sottostà al controllo giuridico del Cantone.
 
+62
+63
+
+Accettato nella votazione popolare del 21 mag. 2017, in vigore dal 1° giu. 2017. Garanzia
+dell’AF del 6 giu. 2018 (FF 2018 3272 art. 1 979).
+Accettato nella votazione popolare del 21 mag. 2017, in vigore dal 1° giu. 2017. Garanzia
+dell’AF del 6 giu. 2018 (FF 2018 3272 art. 1 979).
+
 27
 
 131.214
 
-Costituzioni cantonali
+Garanzia e pubblicazione delle Costituzioni cantonali
 
 Capitolo 8: Revisione della Costituzione
 Art. 119
@@ -1992,7 +1967,7 @@ Art. 122
 
 Diritto previgente: abrogazione
 
-La Costituzione del Cantone di Uri del 6 maggio 188847 è abrogata.
+La Costituzione del Cantone di Uri del 6 maggio 188864 è abrogata.
 Art. 123
 
 Entrata in vigore
@@ -2009,17 +1984,17 @@ gate.
 
 Costituzione rimangono in vigore. La loro eventuale modifica avverrà secondo le
 norme previste dalla presente Costituzione.
-47
+64
 
 28
 
 [Foglio ufficiale del Canton Uri, AB 1888 108]
 
-131.214
-
-Uri
+Cantone di Uri. Costituzione
 
 Art. 125
+
+131.214
 
 Elezioni
 
@@ -2034,7 +2009,7 @@ fine del periodo amministrativo in corso.
 
 131.214
 
-Costituzioni cantonali
+Garanzia e pubblicazione delle Costituzioni cantonali
 
 Indice delle materie
 I numeri indicano gli articoli e parti d’articolo della Costituzione
@@ -2066,7 +2041,6 @@ libertà personale 4
 – arrestato senza colpa 4
 Associazione
 – diritto di 12
-– intercomunali 71
 Astensione
 – l’alta vigilanza sulle autorità che
 assumono compiti cantonali 87
@@ -2090,11 +2064,11 @@ Autorità
 – elezioni delle autorità comunali 23
 
 – entrata in funzione 84
+– Gran Consiglio 87 ss
+– giudiziarie 102 ss
 
 30
 
-– Gran Consiglio 87 ss
-– giudiziarie 102 ss
 – indipendenza 102
 – multe di lieve entità 104
 – organizzazione 103
@@ -2107,7 +2081,6 @@ delle 86
 un' 24, 27
 – comunali chiedenti la destituzione di
 un’autorità comunale 29
-– pubblica educazione 112
 – quorum 80
 – rapporti con autorità federali 97
 – responsabilità
@@ -2116,11 +2089,17 @@ un’autorità comunale 29
 – suprema
 – autorità 94
 – autorità amministrativa 99
+Aventi diritto di voto
+– competenza degli 110, 114, 116
+– elezione
+– da parte degli 21
+– dei Giudici 22
+– dei membri del Gran Consiglio 23
+– organo comunale supremo 108
 Banca cantonale 54
 – approvazione del conto della 91
 Base legale
-– limitazione ai diritto fondamentali
-14
+– limitazione ai diritto fondamentali 14
 – casi di pericolo serio, immediato e
 manifesto 14
 Bilancio
@@ -2142,10 +2121,10 @@ Cantone
 – condizioni quadro 52
 – diritti di regalìa 55 ss
 – legislazione 53
+
+Cantone di Uri. Costituzione
+
 – politica economica 51
-
-Uri
-
 – educazione degli adulti e tempo libero 41
 – espropriazione 32
 – istruzione e promozione della cultura 33 ss
@@ -2165,8 +2144,6 @@ libero 41
 – spazio vitale 47
 – cose pubbliche 50
 – costruzioni 48
-– pianificazione del territorio
-47
 – protezione dell’ambiente e
 dello spazio vitale 49
 – divisione dei poteri 75
@@ -2190,26 +2167,22 @@ nazionali 8
 – responsabilità 4
 – regresso 5
 – sovranità 1
-– struttura 62 ss
-– capitale 63
-– territorio 62
-– territorio 62
+– struttura 62
+– territorio 47, 62
 – votazione popolare
 – obbligatoria a livello cantonale 24
 – facoltativa a livello cantonale 25
 Chiesa (e) 7 ss
-– assemblea parrocchiale 114
 – autonomia delle 8
 – appartenenza a 64
 – cattolica romana 7
-
-131.214
 – Consiglio parrocchiale 108, 109, 114,
 115
 – controllo del Cantone 8
-– delimitazione del territorio delle 64, 66
 – diritto di voto 17
 – enti autonomi di diritto pubblico 7
+
+131.214
 – evangelica riformata 7
 – nazionali 7
 – parrocchia (e) 8, 9, 18, 64, 66, 68, 107,
@@ -2234,10 +2207,7 @@ Compiti pubblici 31 ss
 v. Cantone e Comune(i)
 Comune (i) 64 ss, 106 ss
 – assemblea
-– comunale 108, 110
-– elezioni e le votazioni 30
-– parrocchiale 114
-– patriziale 116
+– comunale 110
 – attuazione dei diritti fondamentali 15
 – autonomia 106
 – cittadinanza
@@ -2260,23 +2230,19 @@ Comune (i) 64 ss, 106 ss
 – spazio vitale 47
 – perequazione finanziaria
 – Comune
-
-31
-
-131.214
 – corporativo 64, 70
 – parrocchia 64
 – patriziale 17, 64, 69
 – politico 64, 67
 – aggregazione 69
 – sopressione del 69
-– Consiglio scolastico 112
+– Consiglio scolastico 108, 110, 112
 – consorzi 71
-– amministrazione 101
-– espropriazione 32
-– riscossione di imposte 59
-– scuole di base 35
 – corporazioni comunali 72 ss, 118
+
+31
+
+131.214
 – dipendenti comunali 83
 – diritto di voto ed eleggibilità 17
 – esercizio del diritto di voto 20
@@ -2285,7 +2251,6 @@ Comune (i) 64 ss, 106 ss
 41
 – entrata in funzione 84
 – elezione 23, 88
-– elezioni e le votazioni 30
 – enti autonomi di diritto pubblico 65
 – espropriazione 32
 – imposte
@@ -2295,15 +2260,8 @@ Comune (i) 64 ss, 106 ss
 – iniziativa popolare comunale 29
 – modifiche territoriali 66
 – Municipio 108–111
-– sindaco 111
-– vicesindaco 111
 – obbiettivi dello Stato 2
 – organizzazione 108
-– regolamento comunale
-– durata delle funzioni 83
-– elezione popolare 23, 30
-– entrata in funzione 84
-– votazione popolare 26, 30
 – patriziato 17, 64, 69
 – perequazione finanziaria 61
 – promozione della cultura 42
@@ -2311,7 +2269,7 @@ Comune (i) 64 ss, 106 ss
 – durata delle funzioni 83
 – elezione popolare 23, 30
 – entrata in funzione 84
-– votazione popolare 26, 30
+– votazione popolare 30
 – responsabilità del 4
 – regresso 5
 – riscossione di imposte 59
@@ -2322,14 +2280,13 @@ Comune (i) 64 ss, 106 ss
 – pubbliche 33
 – speciali 36
 – seggi in Gran Consiglio 88
-– territorio del Cantone 62
-
-32
-
-Costituzioni cantonali
-
+– territorio 64
 – vigilanza del 39, 87, 101, 102, 106
-– votazione popolare 26
+Comuni politici 64, 67
+– compiti 107
+– Comuni patriziali 69
+– Gran Consiglio, elezione 88
+– perequazione finanziaria 61
 Comunità religiose
 – autonomia delle 8
 – Chiese nazionali 7, 64
@@ -2340,12 +2297,16 @@ Comunità religiose
 – ampliamento del 18
 – divisione dei poteri 75
 – parrocchie 68, 114 ss
-– assemblea parrocchiale 114
 – autonomia delle 8
 – competenza 109
 – compiti 107
 – Consiglio parrocchiale 115
 – modifiche territoriali 66
+
+32
+
+Garanzia e pubblicazione delle Costituzioni cantonali
+
 – organizzazione 108
 – sovranità fiscale 9
 – tipi di Comuni 64
@@ -2358,6 +2319,9 @@ Confederazione 1
 – garanzia territoriale 62
 – legislazione 96
 – risorse finanziarie 59
+Confine
+– modifiche territotiali e rettifiche del 62,
+66
 Consiglio degli Stati
 – elezione 21
 – entrata in funzione 84
@@ -2366,7 +2330,7 @@ Consiglio di Stato 94 ss
 – approvazione dello Statuto ecclesiastico
 8
 – attività governative
-– approvazione di accordi 107
+– approvazione di contratti 107
 – conclusione di concordati 97
 – cura i rapporti con le autorità
 – degli altri Cantoni 97
@@ -2386,9 +2350,6 @@ sicurezza pubblici 97
 – entrata in funzione 84
 – incompatibilità 76
 – istituzione di Comuni corporativi 72
-
-Uri
-
 – landamano 94
 – modifiche territoriali 66
 – organizzazione 96
@@ -2402,17 +2363,25 @@ Consiglio 89
 – preparazione della legislazione 98
 – presidente del 21
 – presidenza del Gran Consiglio 21, 94
-– regolamenti consortili 71
 – rendiconti del Consiglio di Stato 93
 – sede del 63
+
+Cantone di Uri. Costituzione
+
 – suprema autorità esecutiva del Cantone
 94
 – vigilanza del 101
+Consiglio parrocchiale 108, 109, 114,
+115
+Consiglio scolastico 108, 110, 112
+Consiglio sociale 108, 113
+– elezioni 110
 Consorzio
 – amministrazione 101
 – espropriazione 32
 – discussioni di imposte 59
 – scuole di base 35
+– disciplina dei 71
 Corporazioni comunali 72 ss
 – autonomia 118
 – collaborazione delle 74
@@ -2443,9 +2412,6 @@ Dipendenti
 – giuramento 82
 – incompatibilità 76
 – responsabilità per 4
-
-131.214
-
 Diritti (o)
 – a un’indennità a titolo di riparazione
 morale 4
@@ -2455,13 +2421,14 @@ morale 4
 – attività conforme al 99
 – cantonale 59
 – d’impugnazione in giudizio 104
+
+131.214
 – delle corporazioni 66, 70, 107, 108
 – di espropriare 32
 – di grazia 93
 – di partecipazione
 – accordati dalla Costituzione federale
 93
-– dei cittadini 71
 – di rango superiore 28
 – di regalìa 55, 56, 57
 – di voto 17
@@ -2472,7 +2439,6 @@ morale 4
 – votazione popolare facoltativa a
 livello
 – cantonale 25
-– comunale 26
 – e doveri dei cittadini 90
 – fondamentali 10 ss
 – al matrimonio 12
@@ -2505,10 +2471,6 @@ termine ragionevole 13
 – di opinione 12
 – di petizione 12
 – di riunione 12
-
-33
-
-131.214
 – di stampa 12
 – economica 12
 – limite ai 14
@@ -2519,6 +2481,13 @@ termine ragionevole 13
 – segreto epistolare e delle telecomunicazioni 12
 – norme di 93, 110
 – obiettivi dello Stato 2
+
+33
+
+131.214
+
+Garanzia e pubblicazione delle Costituzioni cantonali
+
 – previgente 122
 – pubblico 107
 Disposizioni finali 122 ss
@@ -2563,11 +2532,6 @@ regolamento comunale 23
 – popolari 21 ss
 – suppletive 84
 Entrata in funzione 84
-
-34
-
-Costituzioni cantonali
-
 Espropriazione
 – ammissibilità della 32
 – piena indennità in caso di 6
@@ -2580,6 +2544,9 @@ scuola di base 34
 scuola di base 34
 Firma
 – ufficialmente autenticate 29
+
+34
+
 Giudice
 – incompatibilità per funzione 76
 Garanzia
@@ -2620,9 +2587,6 @@ urano 92
 cantonale 28
 – deleghe 18, 101, 107, 110
 – dibattiti 79
-
-Uri
-
 – divisione dei poteri 75
 – durata delle funzioni 83
 – eleggibilità 17
@@ -2633,6 +2597,9 @@ Uri
 – del comandante del battaglione urano 92
 – del Consiglio dell’educazione 92
 – del Consiglio della Banca 92
+
+Cantone di Uri. Costituzione
+
 – del pubblici dipendenti del Cantone
 92
 – entrata in funzione 84
@@ -2677,9 +2644,6 @@ Informazione
 – dovere delle autorità di 86
 – garanzia della libertà all' 12
 – libertà di 12
-
-131.214
-
 Iniziativa
 – popolare
 – cantonale 27
@@ -2691,6 +2655,9 @@ Interesse pubblico 14, 79
 Landamano
 – durata della funzione 83
 – elezione del 21
+
+131.214
+
 Libertà ingresso
 – d’informazione, di opinione e di stampa
 12
@@ -2714,17 +2681,7 @@ Matrimonio
 – diritto al 12
 Municipio
 – compiti 111
-– composizione
-– amministratore 111
-– direttore delle opere sociali 111
-– membri del 111
-– sindaco 111
-– vicesindaco 111
-– incompatibilità per
-– funzione 76
-– parentela
-Nomine
-– degli insegnanti 112
+– composizione 111
 Obbligo
 – di assumere certe funzioni 85
 – di frequentazione della scuola di base
@@ -2735,11 +2692,6 @@ Ordine giusto 1
 Organizzazioni
 – di diritto privato 101
 – intercantonali 101
-
-35
-
-131.214
-
 Ospedale cantonale 46, 91
 Parità di voti 81
 Perequazione finanziaria 61
@@ -2759,6 +2711,10 @@ del 95
 – sottoposizione
 – al più tardi
 – 12 mesi dopo il deposito 29 (iniziativa popolare comunale)
+
+35
+
+131.214
 – un anno e mezzo dopo il deposito 28 (iniziativa popolare cantonale)
 – al popolo 90 (leggi)
 – facoltativa al 25
@@ -2768,8 +2724,6 @@ del 95
 Progetto
 – contestato 25
 – elaborato 24, 28
-Proporzionalità
-– sistema 30, 88
 Proposta generica 28
 Privazione della libertà 4
 Procedimento 13
@@ -2789,17 +2743,13 @@ Pubblicità
 – delle sedute 79
 – delle udienze 79
 Quorum 80
-
-36
-
-Costituzioni cantonali
-
 Referendum
 – firma di 17
 – popolari 25
 – ammissibilità del 25
 Religione
 – convinzioni religiose 11
+Rettifiche di confine 66
 Revisione della Costituzione 119 ss
 Scuola
 – legislazione 43
@@ -2815,6 +2765,11 @@ Sistema
 – scolastico 100
 Sovranità
 – del Cantone 1
+
+36
+
+Garanzia e pubblicazione delle Costituzioni cantonali
+
 – fiscale delle Chiese nazionali o delle
 loro parrocchie 9
 – in materia di regalìa 57
@@ -2834,6 +2789,11 @@ Stato
 – struttura dello 62 ss
 Sussidi
 – alla formazione 40
+Territorio
+– modifiche territotiali e rettifiche del 62,
+66
+– pianificazione del 47
+– politica economica del 51, 57
 Tribunale (i)
 – autorità giudiziarie 102 ss
 – cantonali supremi 63
@@ -2850,9 +2810,6 @@ Tribunale (i)
 – incompatibilità 76
 – organizzazione dei 103
 – udienze dei 79
-
-Uri
-
 – urano 76
 Uguaglianza
 – dinanzi alla legge 11
@@ -2870,6 +2827,9 @@ Uri
 – elezione dei Giudici 22
 – giurisdizione
 – amministrativa nel cantone di 105a
+
+Cantone di Uri. Costituzione
+
 – civile nel cantone di 104
 – penale nel cantone di 105
 – residenza nel Cantone di 17
@@ -2881,17 +2841,16 @@ Vigilanza
 – su scuole private 39
 – sui Comuni 44
 – sul settore della salute pubblica 46
-
-131.214
 – del Consiglio
 – di Stato 99, 101, 102, 106
 – dell’educazione 100
-– scolastico sugli insegnanti 112
-– sugli insegnanti 112
 – sulle scuole 35
 – sui Comuni 106
 – consorzi intercomunali 35
 – autorità giudiziarie 102
+
+131.214
+
 Vita
 – comunione di 77
 – diritto alla 12
@@ -2903,11 +2862,10 @@ Votazioni
 – partecipazione obbligatoria 20
 – popolari
 – cantonali facoltative 25
-– cantonali 26
 – cantonali obbligatorie 24
 Voto
 – consuntivo 89
-– diritto di 17 ss, 71
+– diritto di 17 ss
 – elezione di 21 ss
 – votazioni popolari 24 ss
 
@@ -2917,4 +2875,4 @@ Voto
 
 38
 
-Costituzioni cantonali
+Garanzia e pubblicazione delle Costituzioni cantonali
