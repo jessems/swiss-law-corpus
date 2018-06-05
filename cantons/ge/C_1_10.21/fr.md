@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 1 10.21"
 title: "Règlement de l’enseignement primaire"
 lang: "fr"
-version: "2018-04-07"
-source: "https://www.lexfind.ch/tolv/174887/fr"
+version: "2018-06-06"
+source: "https://www.lexfind.ch/tolv/174888/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31366"
 format: "pdf"
 ---
@@ -855,6 +855,7 @@ a. : 8, 8B/7, 19/4, 25, 30, 31, 36, 49, 61, 63, 64, 65, 67
 36. n. : (d. : 23 >> 23A) 23, ( d. : 75 >> 74) 75;
 n.t. : 23A (note)
 37. n.t. : 33/2
+38. n.t. : 72/b
 
 11.09.2013 18.09.2013
 11.11.2013 11.11.2013
@@ -869,3 +870,4 @@ n.t. : 23A (note)
 14.06.2017 21.06.2017
 07.02.2018 14.02.2018
 28.03.2018 07.04.2018
+23.05.2018 06.06.2018
