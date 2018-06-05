@@ -4,8 +4,8 @@ sr: "131.224.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1872/3_842_832_842_fga"
 title: "Constitution du canton d'Appenzell Rhodes-Intérieures, du 24 novembre 1872"
 lang: "fr"
-version: "2016-03-03"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1872/3_842_832_842_fga/20160303/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1872-3_842_832_842_fga-20160303-fr-pdf-a.pdf"
+version: "2018-06-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1872/3_842_832_842_fga/20180606/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1872-3_842_832_842_fga-20180606-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Traduction1
 
 Constitution
 du Canton d’Appenzell Rhodes-Intérieures
-du 24 novembre 1872 (Etat le 3 mars 2016)2
+du 24 novembre 1872 (Etat le 6 juin 2018)2
 
 Section I
 
@@ -67,7 +67,7 @@ Garantie de l’Ass. féd. du 14 mars 2005 (FF 2005 2209 art. 1 ch. 3, 2004 5287
 
 131.224.2
 
-Constitutions cantonales
+Garantie et publication des constitutions cantonales
 
 Art. 4
 1 La propriété de toute nature est inviolable, qu’elle appartienne à des particuliers, à
@@ -124,7 +124,7 @@ Garantie de l’Ass. féd. du 29 sept. 1949 (FF 1949 II 591 353).
 Accepté par la Landsgemeinde du 25 avr. 1982, en vigueur depuis le 25 avr. 1982.
 Garantie de l’Ass. féd. du 16 déc. 1982 (FF 1982 III 1087 art. 1 ch. 3 725).
 
-Appenzell Rhodes-Intérieures
+Canton d’Appenzell Rhodes-Intérieures. Constitution
 
 131.224.2
 
@@ -185,7 +185,7 @@ Garantie de l’Ass. féd. du 11 mars 2015 (FF 2015 2811 art. 1 ch. 7, 2014 8899
 
 131.224.2
 
-Constitutions cantonales
+Garantie et publication des constitutions cantonales
 
 2 Deux cents personnes, habitant dans le canton et disposant du droit de vote, peu-
 
@@ -241,9 +241,9 @@ Garantie de l’Ass. féd. du 16 sept. 1996 (FF 1996 IV 882 art. 1 ch. 5, I 1249
 Accepté par la Landsgemeinde du 30 avr. 1995, en vigueur depuis le 1er janv. 1997.
 Garantie de l’Ass. féd. du 16 sept. 1996 (FF 1996 IV 882 art. 1 ch. 5, I 1249).
 
-131.224.2
+Canton d’Appenzell Rhodes-Intérieures. Constitution
 
-Appenzell Rhodes-Intérieures
+131.224.2
 
 Art. 11
 1 L’administration du budget de l’Etat est publique pour tous les comptes qui doivent
@@ -309,7 +309,7 @@ Garantie de l’Ass. féd. du 9 juin 1994 (FF 1994 III 334 art. 1 ch. 2, 1993 IV
 
 Section III
 
-Constitutions cantonales
+Garantie et publication des constitutions cantonales
 
 Droits publics et obligations de l’individu
 
@@ -318,10 +318,12 @@ Art. 1626
 
 vote aux Landsgemeinde et aux assemblées communales, pour autant qu’ils soient
 âgés de 18 ans révolus et soient inscrits au registre des électeurs.
+1bis Les paroisses peuvent introduire le droit de vote et d’éligibilité pour leurs
+membres étrangers titulaires d’une autorisation d’établissement.27
 2 Les personnes qui, en raison d’une incapacité durable de discernement, sont proté-
 
 gées par une curatelle de portée générale ou par un mandat pour cause d’inaptitude,
-ne bénéficient pas du droit de vote.27
+ne bénéficient pas du droit de vote.28
 3 En matière communale, les bénéficiaires du droit de vote exercent leurs droits à
 
 leur domicile politique.
@@ -334,24 +336,27 @@ Art. 18
 au Conseil d’Etat ou au Tribunal cantonal ou sa nomination à une fonction qui lui est
 confiée par le Grand Conseil, par le Conseil d’Etat, par une assemblée de district, par
 une paroisse ou par une commune scolaire, ou encore par un tribunal, par le conseil
-de district, par le conseil de paroisse ou par la commission scolaire.28
+de district, par le conseil de paroisse ou par la commission scolaire.29
 2 Sont libérées de cette obligation avant 65 ans révolus les personnes qui ont été
 
 membres pendant au moins huit ans en tout de l’une des autorités mentionnées à
 l’al. 1. Personne ne peut être contraint à revêtir l’une de ces charges durant plus de
-quatre ans.29
-3 Le Grand Conseil est l’autorité de recours.30
+quatre ans.30
+3 Le Grand Conseil est l’autorité de recours.31
 
 26
 27
 28
 29
 30
+31
 
 6
 
 Accepté par la Landsgemeinde du 26 avr. 1992, en vigueur depuis le 26 avr. 1992.
 Garantie de l’Ass. féd. du 14 déc. 1993 (FF 1993 IV 612 art. 1 ch. 8, II 181).
+Accepté par la Landsgemeinde du 30 avr. 2017, en vigueur depuis le 30 avr. 2017.
+Garantie de l’Ass. féd. du 6 juin 2018 (FF 2018 3917 art. 3 1161).
 Accepté par la Landsgemeinde du 26 avr. 2015, en vigueur depuis le 26 avr. 2015.
 Garantie de l’Ass. féd. du 3 mars 2016 (FF 2016 2137 art. 6 let. b, 2015 6959).
 Accepté par la Landsgemeinde du 27 avr. 2003, en vigueur depuis le 27 avr. 2003.
@@ -361,7 +366,7 @@ Garantie de l’Ass. féd. du 12 juin 1995 (FF 1995 III 560 art. 1 ch. 3, I 957)
 Accepté par la Landsgemeinde du 27 avr. 2003, en vigueur depuis le 27 avr. 2003.
 Garantie de l’Ass. féd. du 14 mars 2005 (FF 2005 2209 art. 1 ch. 3, 2004 5287).
 
-Appenzell Rhodes-Intérieures
+Canton d’Appenzell Rhodes-Intérieures. Constitution
 
 Section IV
 
@@ -376,12 +381,12 @@ Art. 19
 naire sur décision du Grand Conseil.
 3 Si Pâques tombe le dernier dimanche d’avril, la Landsgemeinde a lieu le premier
 
-dimanche de mai.31
+dimanche de mai.32
 Art. 20
 1 La Landsgemeinde exerce le pouvoir législatif et est la plus haute autorité électorale.
 2 Elle élit chaque année:
 
-1.32 le Conseil d’Etat, composé des sept membres suivants:
+1.33 le Conseil d’Etat, composé des sept membres suivants:
 ‒ le Landammann en exercice, qui, après deux ans, n’est pas rééligible à
 cette fonction dans l’année qui suit,
 ‒ le vice-Landammann,
@@ -392,17 +397,17 @@ des finances, le directeur de l’agriculture, le directeur des travaux publics 
 le Tribunal cantonal, composé d’un président et de douze membres, dont un
 représentant de chaque district;
 
-3.33 …
-Art. 20bis 34
+3.34 …
+Art. 20bis 35
 L’année où le Conseil national est intégralement renouvelé, la Landsgemeinde ordinaire élit le représentant du canton au Conseil des Etats.
 Art. 21
 Les dispositions suivantes s’appliquent encore à la Landsgemeinde:
-1.35 elle accepte un rapport sur les offices de l’administration cantonale;
+1.36 elle accepte un rapport sur les offices de l’administration cantonale;
 
-31
 32
 33
 34
+35
 
 Accepté par la Landsgemeinde du 29 avr. 2007, en vigueur depuis le 29 avr. 2007.
 Garantie de l’Ass. féd. du 6 mars 2008 (FF 2008 2273 art. 1 ch. 6, 2007 7197).
@@ -417,16 +422,16 @@ Garantie de l’Ass. féd. du 14 mars 2005 (FF 2005 2209 art. 1 ch. 3, 2004 5287
 
 131.224.2
 
-Constitutions cantonales
+Garantie et publication des constitutions cantonales
 
-2.36 les Landsgemeinde convoquées extraordinairement ne peuvent voter que sur
+2.37 les Landsgemeinde convoquées extraordinairement ne peuvent voter que sur
 le ou les objets pour lesquels la convocation a été demandée.
 
 Section V
 Autorités administratifs
 1. Autorités cantonales
 a. Grand Conseil
-Art. 2237
+Art. 2238
 1 Le Grand Conseil compte 50 sièges.
 2 Chacun des six districts reçoit d’abord quatre sièges, qui sont imputés sur les
 
@@ -440,25 +445,24 @@ du Grand Conseil.
 4 Le Conseil d’Etat attribue les sièges aux districts. Le Grand Conseil tranche en cas
 
 de contestation.
-Art. 2338
+Art. 2339
 1 Le Grand Conseil se réunit en session ordinaire cinq fois par an.
 2 II se réunit en session extraordinaire lorsque le président du Grand Conseil ou le
 Conseil d’Etat l’estime nécessaire ou lorsque dix membres du Grand Conseil
 l’exigent.
 3 Appenzell est le lieu de réunion. Le Conseil peut décider de se réunir ailleurs.
 
-Art. 2439
+Art. 2440
 1 La convocation à la première réunion d’une nouvelle législature est faite par le
 
 Conseil d’Etat. Jusqu’à ce que le président du Grand Conseil ait été élu, le doyen
 dirige les délibérations.
-35
-
 36
-37
 
+37
 38
 39
+40
 
 8
 
@@ -468,13 +472,12 @@ art. 1 ch. 2, 1993 IV 473).
 Anciennement ch. 3.
 Accepté par la Landsgemeinde du 1er mai 2011, en vigueur depuis le 1er mai 2011.
 Garantie de l’Ass. féd. du 11 mars 2013 (FF 2013 2335 art. 1 ch. 2, 2012 7877).
-Voir aussi les disp. trans. à la fin du texte.
 Accepté par la Landsgemeinde du 24 avr. 1994, en vigueur depuis le 30 avr. 1995.
 Garantie de l’Ass. féd. du 12 juin 1995 (FF 1995 III 560 art. 1 ch. 3, I 957).
 Accepté par la Landsgemeinde du 24 avr. 1994, en vigueur depuis le 30 avr. 1995.
 Garantie de l’Ass. féd. du 12 juin 1995 (FF 1995 III 560 art. 1 ch. 3, I 957).
 
-Appenzell Rhodes-Intérieures
+Canton d’Appenzell Rhodes-Intérieures. Constitution
 
 131.224.2
 
@@ -482,10 +485,10 @@ Appenzell Rhodes-Intérieures
 lieu à huis clos lors de l’examen de recours en grâce ainsi que, dans des cas particuliers, sur décision du Conseil.
 3 Le Grand Conseil se donne un règlement par voie d’ordonnance.
 
-Art. 2540
+Art. 2541
 Les membres du Conseil d’Etat ont une voix consultative et le droit de faire des
 propositions lors des délibérations du Grand Conseil.
-Art. 2641
+Art. 2642
 1 Le Grand Conseil détermine l’ordre du jour de la Landsgemeinde.
 
 Le Grand Conseil soumet à la Landsgemeinde les projets de révision
@@ -501,21 +504,21 @@ plus tard pour la troisième session ordinaire précédant la Landsgemeinde. Pou
 objets urgents ou simples, le Grand Conseil peut, à la majorité des deux tiers de ses
 membres, décider de déroger à cette règle.
 
-Art. 2742
+Art. 2743
 1 Le Grand Conseil édicte des ordonnances et des règlements d’exécution de la
 
 législation cantonale ainsi que, dans des cas de moindre importance, de la législation
 fédérale.
-2 Il détermine les frontières des districts et des communes.43
+2 Il détermine les frontières des districts et des communes.44
 3 II prend les décisions concernant l’adhésion à des concordats, leur modification et
 
-leur dénonciation et peut en régler l’exécution.44
+leur dénonciation et peut en régler l’exécution.45
 
-40
 41
 42
 43
 44
+45
 
 Accepté par la Landsgemeinde du 24 avr. 1994, en vigueur depuis le 30 avr. 1995.
 Garantie de l’Ass. féd. du 12 juin 1995 (FF 1995 III 560 art. 1 ch. 3, I 957).
@@ -533,30 +536,30 @@ Anciennement al. 2. Accepté par la Landsgemeinde du 28 avr. 2013, en vigueur de
 
 131.224.2
 
-Constitutions cantonales
+Garantie et publication des constitutions cantonales
 
-4 Il décide si une demande de référendum (art. 141, al. 1, Cst.45) ou une initiative
-(art. 160, al. 1, Cst.) doit être lancée au nom du Canton.46
+4 Il décide si une demande de référendum (art. 141, al. 1, Cst.46) ou une initiative
+(art. 160, al. 1, Cst.) doit être lancée au nom du Canton.47
 
-Art. 2847
+Art. 2848
 1 Le Grand Conseil tranche les recours en grâce dans les cas prévus par la loi.
 2 II octroie le droit de cité.
 
-Art. 2948
+Art. 2949
 1 Le Grand Conseil surveille la marche des affaires de toutes les autorités. Il peut
 
 régler les droits et les devoirs des autorités et des employés cantonaux et fixer
 l’organisation de l’administration cantonale, y compris en matière d’émoluments. Il
-règle le nécessaire pour la caisse d’assurance cantonale.49
+règle le nécessaire pour la caisse d’assurance cantonale.50
 2 II examine les rapports annuels que lui remettent le Conseil d’Etat et le tribunal
 cantonal ainsi que les autres autorités dans les cas prévus par la loi.
 3 II fixe le taux d’imposition.
 4 Il fixe le budget des recettes et des dépenses de toutes les administrations et de tous
 
-les tribunaux du Canton pour chaque année administrative.50
-5 Chaque année aussi, il examine et approuve le compte d’Etat.51
+les tribunaux du Canton pour chaque année administrative.51
+5 Chaque année aussi, il examine et approuve le compte d’Etat.52
 
-Art. 29bis 52
+Art. 29bis 53
 1 Le Grand Conseil élit pour une année:
 
 a.
@@ -574,15 +577,15 @@ d’engagement.
 
 3 Il procède aux autres élections qui lui incombent de par la loi et ses ordonnances.
 
-45
 46
-
 47
+
 48
 49
 50
 51
 52
+53
 
 10
 
@@ -603,7 +606,7 @@ Garantie de l’Ass. féd. du 14 mars 2005 (FF 2005 2209 art. 1 ch. 3, 2004 5287
 Accepté par la Landsgemeinde du 24 avr. 2005, en vigueur depuis le 24 avr. 2005.
 Garantie de l’Ass. féd. du 12 juin 2006 (FF 2006 5853 art. 1 ch. 3, 2725).
 
-Appenzell Rhodes-Intérieures
+Canton d’Appenzell Rhodes-Intérieures. Constitution
 
 131.224.2
 
@@ -612,11 +615,11 @@ Art. 30
 1 Le Conseil d’Etat se compose des membres désignés à l’art. 20, ch. 1, et élus par la
 
 Landsgemeinde, qui ne peuvent appartenir au Grand Conseil, à un conseil de district,
-à un tribunal ni à une autorité locale.53
+à un tribunal ni à une autorité locale.54
 2 Il répartit les affaires gouvernementales entre ses membres.
 3 Il assure l’exécution des lois et des arrêtés de la Landsgemeinde et celle des ordon-
 
-nances et des arrêtés du Grand Conseil.54
+nances et des arrêtés du Grand Conseil.55
 4 Il gère les relations diplomatiques.
 5 Il règle toutes les affaires qui reviennent à un gouvernement et qui ne sont pas
 
@@ -624,27 +627,27 @@ expressément attribuées à une autre autorité de par la Constitution.
 6 Il édicte les dispositions nécessaires sur l’établissement et le séjour.
 7 Il exerce en particulier la surveillance sur les églises et sur l’administration des
 
-biens des coopératives d’exploitation.55
+biens des coopératives d’exploitation.56
 8 II
 
 pourvoit à ce que soit donnée rapidement une solution aux recours qui lui sont
 adressés, conformément à la législation, au sujet de l’administration de la justice et
-de l’activité des autorités locales.56
+de l’activité des autorités locales.57
 
 9 Il conclut les conventions programmes avec la Confédération. Si les obligations
 
 financières liées à une convention programme dépassent les montants prévus par
 l’art. 7ter de la Constitution cantonale ou si la conclusion d’une telle convention
 nécessite la révision de la Constitution, d’une loi ou d’une ordonnance, celle-ci doit
-être soumise au Grand Conseil ou à la Landsgemeinde. Dans ce cas, le Grand Conseil est impliqué dans les négociations.57
+être soumise au Grand Conseil ou à la Landsgemeinde. Dans ce cas, le Grand Conseil est impliqué dans les négociations.58
 10 Ne peuvent siéger en même temps au Conseil d’Etat ou dans les tribunaux:
 
-53
 54
 55
-
 56
+
 57
+58
 
 –
 
@@ -673,37 +676,36 @@ Garantie de l’Ass. féd. du 6 mars 2008 (FF 2008 2273 art. 1 ch. 6, 2007 7197)
 131.224.2
 –
 
-Constitutions cantonales
+Garantie et publication des constitutions cantonales
 
-les alliés en ligne directe.58
+les alliés en ligne directe.59
 
 11 Dans les affaires importantes, les présidents de districts et, le cas échéant, leurs
-suppléants peuvent être consultés.59
+suppléants peuvent être consultés.60
 
 Art. 31
 1 Il se réunit aussi souvent que le Landammann en fonction ou trois membres des
 
 autorités le juge nécessaire.
-2 Les décisions sont valablement prises quand quatre membres sont présents.60
+2 Les décisions sont valablement prises quand quatre membres sont présents.61
 
 c. Le Landammann
 Art. 32
-1 Le Landammann en fonction préside la Landsgemeinde et le Conseil d’Etat.61
+1 Le Landammann en fonction préside la Landsgemeinde et le Conseil d’Etat.62
 2 Il signe les dossiers émanant de ces autorités et a la garde des sceaux.
 3 La Chancellerie d’Etat est directement soumise aux ordres du président du Gouver-
 
-nement; ce dernier surveille l’exécution des décisions du Gouvernement.62
+nement; ce dernier surveille l’exécution des décisions du Gouvernement.63
 4 En cas d’empêchement, il est remplacé par le vice-Landammann.
 
 2. Autorités du district
-a. Assemblée de district63
-Art. 3364
+a. Assemblée de district64
+Art. 3365
 1 L’assemblée de district est constituée de tous les citoyens du canton et de tous les
 
 autres citoyens suisses domiciliés dans le district et disposant du droit de vote selon
-l’art. 16.65
+l’art. 16.66
 
-58
 59
 60
 61
@@ -711,6 +713,7 @@ l’art. 16.65
 63
 64
 65
+66
 
 12
 
@@ -731,13 +734,13 @@ Garantie de l’Ass. féd. du 12 juin 1995 (FF 1995 III 560 art. 1 ch. 3, I 957)
 Accepté par la Landsgemeinde du 27 avr. 2003, en vigueur depuis le 27 avr. 2003.
 Garantie de l’Ass. féd. du 14 mars 2005 (FF 2005 2209 art. 1 ch. 3, 2004 5287).
 
-Appenzell Rhodes-Intérieures
+Canton d’Appenzell Rhodes-Intérieures. Constitution
 
 131.224.2
 
-2 Elle a lieu chaque année une semaine après la Landsgemeinde ordinaire.66
+2 Elle a lieu chaque année une semaine après la Landsgemeinde ordinaire.67
 3 Elle élit un Hauptmann et un Hauptmann suppléant, les autres membres du conseil
-de district et un membre du tribunal de district.67
+de district et un membre du tribunal de district.68
 4 Les
 
 années où ont lieu les élections de renouvellement du Conseil national,
@@ -753,8 +756,8 @@ nouvel élu reste en fonction jusqu’à la fin de la législature en cours.
 7 Les districts peuvent fixer à quatre ans au plus la durée de fonction des conseillers
 
 de district, des membres de tribunaux de district, des juges de conciliation et de leurs
-suppléants.68
-8 …69
+suppléants.69
+8 …70
 
 Art. 34
 L’assemblée de district prend toutes les décisions les plus importantes qui sont,
@@ -765,17 +768,17 @@ ont des liens de parenté ne sont, au sens de l’art. 30, pas éligibles en mê
 une nouvelle élection aura alors lieu dans le cercle du rang suivant.
 
 b. Hauptmann et conseils
-Art. 3670
+Art. 3671
 1 Le conseil de district compte au moins cinq membres.
 2 L’Assemblée de district peut fixer les autres compétences dans le cadre d’un rè-
 
-glement.71
-66
+glement.72
 67
 68
 69
-
 70
+
+71
 
 Accepté par la Landsgemeinde du 29 avr. 2012, en vigueur depuis le 29 avr. 2012.
 Garantie de l’Ass. féd. du 11 mars 2013 (FF 2013 2337 art. 1 ch. 3, 193).
@@ -794,28 +797,28 @@ Garantie de l’Ass. féd. du 12 juin 1995 (FF 1995 III 560 art. 1 ch. 3, I 957)
 
 131.224.2
 
-Constitutions cantonales
+Garantie et publication des constitutions cantonales
 
-Art. 3772
+Art. 3773
 Le Hauptmann, le Hauptmann suppléant et les conseillers de district sont chargés de
 l’exécution des décisions de puissance publique, de l’exécution des décisions de
 l’Assemblée de district, ainsi que de l’examen préalable des projets soumis à
 l’Assemblée de district par l’autorité communale ou par un particulier.
 
-Section VI73 Autorités judiciaires
+Section VI74 Autorités judiciaires
 Art. 38
 Dans chaque district, il y a un office de conciliation. L’assemblée de district nomme
 pour une durée de deux ans le chef de cet office et son suppléant. Ne sont pas éligibles les membres du Conseil d’Etat, des tribunaux et ceux qui, à titre professionnel,
 représentent les parties. L’organisation, la gestion de l’office et les fonctions du
 conciliateur comme organe de la justice sont déterminées par la législation
-Art. 3974
+Art. 3975
 1 Le tribunal de district est le tribunal de première instance pour les affaires civiles et
 
 pénales soumises à sa juridiction en vertu de la législation.
 2 La législation règle la formation des différentes cours du tribunal compétentes pour
 
 traiter des dossiers.
-Art. 4075
+Art. 4076
 1 Le Tribunal cantonal est, en tant que tribunal civil et pénal, l’instance d’appel
 
 contre les sentences des tribunaux de district.
@@ -825,11 +828,11 @@ contre les décisions des autorités administratives du canton dans le domaine d
 public, du droit administratif et du droit des assurances sociales.
 3 L’organisation du Tribunal cantonal est réglée par la loi.
 
-71
 72
 73
 74
 75
+76
 
 14
 
@@ -844,15 +847,15 @@ Garantie de l’Ass. féd. du 12 juin 2006 (FF 2006 5853 art. 1 ch. 3, 2725).
 Accepté par la Landsgemeinde du 26 avr. 1998, en vigueur depuis le 26 avr. 1999.
 Garantie de l’Ass. féd. du 20 mars 2001 (FF 2001 1291 art. 1 ch. 5, 2000 4851).
 
-Appenzell Rhodes-Intérieures
+Canton d’Appenzell Rhodes-Intérieures. Constitution
 
 131.224.2
 
-Art. 41 et 4276
+Art. 41 et 4277
 Art. 43
 1 A moins que la loi n’en dispose autrement, les débats des tribunaux, ainsi que le
 
-prononcé des jugements, sont publics.77
+prononcé des jugements, sont publics.78
 2 La législation détermine le quorum.
 3 Elle prend les dispositions nécessaires quant à la tenue des procès-verbaux et au
 
@@ -863,7 +866,7 @@ Art. 44
 autorité judiciaire ordinaire du canton.
 2 Les membres du Conseil d’Etat, du Grand Conseil et des conseils de district ne
 
-peuvent être membres des tribunaux.78
+peuvent être membres des tribunaux.79
 Art. 45
 1 L’organisation
 
@@ -879,17 +882,17 @@ Section VII Autorités locales, cultes et enseignement
 Art. 46
 1 Les paroisses et les communes scolaires se composent des personnes qui ont le
 
-droit de vote selon l’art. 16.79
+droit de vote selon l’art. 16.80
 2 Elles tiennent une assemblée ordinaire par année, exceptionnellement elles peuvent
 
-se réunir sur convocation de leurs conseils de paroisses et d’écoles.80
-3 Elles élisent les conseils paroissiaux et d’écoles.81
+se réunir sur convocation de leurs conseils de paroisses et d’écoles.81
+3 Elles élisent les conseils paroissiaux et d’écoles.82
 
-76
 77
 78
 79
 80
+81
 
 Abrogés par la Landsgemeinde du 26 avr. 1998, avec effet au 26 avr. 1999.
 Garantie de l’Ass. féd. du 20 mars 2001 (FF 2001 1291 art. 1 ch. 5, 2000 4851).
@@ -906,27 +909,27 @@ Garantie de l’Ass. féd. du 13 déc. 1979 (FF 1979 III 1147 art. 1 ch. 2 849).
 
 131.224.2
 
-Constitutions cantonales
+Garantie et publication des constitutions cantonales
 
 4 Les conseils de paroisse et les commissions scolaires se composent de cinq à neuf
 
-membres.82
+membres.83
 5 Les paroisses prennent connaissance du rapport annuel sur la gestion financière de
 
 leurs administrations. Elles statuent, sans porter atteinte aux fonds, sur la couverture
 des dépenses qui ne peuvent pas être compensées par les recettes, ainsi que sur là
-réalisation d’ouvrages d’importance.83
+réalisation d’ouvrages d’importance.84
 6 Il peut être décidé par concordat avec un autre canton que les habitants des deux
 
 cantons qui professent la religion catholique-romaine ou évangélique réformée soient
 pleinement reconnus comme membres par les paroisses de l’autre canton, avec tous
-les droits et devoirs afférents.84
+les droits et devoirs afférents.85
 Art. 47
 Les conseils de paroisse et les commissions scolaires dirigent les administrations qui
-leur sont confiées en prenant, en particulier, toutes les initiatives de nature à promouvoir le bien de ces administrations.85
+leur sont confiées en prenant, en particulier, toutes les initiatives de nature à promouvoir le bien de ces administrations.86
 
 Section VIII Révision de la Constitution
-Art. 4886
+Art. 4887
 1 La Constitution peut être en tout temps totalement ou partiellement révisée.
 2 Le Grand Conseil peut, de son propre chef, soumettre à la Landsgemeinde des
 
@@ -940,13 +943,13 @@ Landsgemeinde doit d’abord décider s’il y a lieu ou non de procéder à une
 revision. Si la Landsgemeinde décide la révision totale, le Grand Conseil élabore une
 nouvelle Constitution et la soumet au plus tard à la troisième Landsgemeinde ordinaire suivant la votation préalable. Ce délai peut être prolongé de façon appropriée
 lors de la deuxième Landsgemeinde ordinaire suivant la votation préalable.
-81
 82
 83
 84
 85
-
 86
+
+87
 
 16
 
@@ -963,7 +966,7 @@ Anciennement al. 1. La teneur de l’ancien al. 2 a été abrogé par la Landsge
 Accepté par la Landsgemeinde du 25 avr. 1982, en vigueur depuis le 25 avr. 1982.
 Garantie de l’Ass. féd. du 16 déc. 1982 (FF 1982 III 1087 art. 1 ch. 3 725).
 
-Appenzell Rhodes-Intérieures
+Canton d’Appenzell Rhodes-Intérieures. Constitution
 
 131.224.2
 
@@ -979,34 +982,18 @@ dimanche, le 27 avril.
 2 Les lois, ordonnances et autres actes cantonaux comportant des normes générales et
 
 abstraites doivent tous être publiés dans le recueil des lois. Ceux qui n’y figuraient
-pas au 1er juillet 1992 sont considérés comme abrogés.87
-…88
-Art. 289
-1 Les premières élections tenues selon le système prévu à l’art. 22, al. 1 et 2, ont lieu
-
-en 2015. Pour les élections de 2011 et les élections complémentaires jusqu’en 2015,
-les districts ont droit à un député pour 300 habitants et à un député supplémentaire
-pour une fraction restante de plus de 150 habitants, sur la base du recensement fédéral de la population de 2000.
-2 Le Conseil d’Etat abroge l’art. 2 des dispositions transitoires après l’exécution de
-l’al. 1.
-
-Art. 390
-1 Une fois la modification de l’art. 33 acceptée, le mandat des juges élus au tribunal
-
-de district prend fin; une exception est faite pour le juge le plus ancien de chaque
-district, dont le mandat est reconduit dans le district concerné jusqu’aux élections de
-2012.
-2 Pour chaque tribunal de district, un membre sera élu en 2012 conformément à la
-
-procédure décrite à l’art. 33. Les juges élus seront soumis à l’éventuelle période
-administrative en cours.
-3 Le Conseil d’Etat abroge cette disposition transitoire après exécution de l’al. 2.
-87
+pas au 1er juillet 1992 sont considérés comme abrogés.88
+…89
+Art. 290
+Art. 391
 
 88
 
 89
+
 90
+
+91
 
 Anciennement al. 3. Accepté par la Landsgemeinde du 25 avr. 1993, en vigueur depuis le
 25 avr. 1993. Garantie de l’Ass. féd. du 9 juin 1994 (FF 1994 III 334 art. 1 ch. 2,
@@ -1016,16 +1003,18 @@ effet au 27 avr. 2003. Garantie de l’Ass. féd. du 14 mars 2005 (FF 2005 2209 
 L’ancien al. 4 a été abrogé par la Landsgemeinde du 27 avr. 2003, avec effet au
 27 avr. 2003. Garantie de l’Ass. féd. du 14 mars 2005 (FF 2005 2209 art. 1 ch. 3,
 2004 5287).
-Accepté par la Landsgemeinde du 1er mai 2011, en vigueur depuis le 1er mai 2011.
-Garantie de l’Ass. féd. du 11 mars 2013 (FF 2013 2335 art. 1 ch. 2, 2012 7877).
-Accepté par la Landsgemeinde du 29 avr. 2012, en vigueur depuis le 29 avr. 2012.
-Garantie de l’Ass. féd. du 11 mars 2013 (FF 2013 2337 art. 1 ch. 3, 193).
+Accepté par la Landsgemeinde du 1er mai 2011. Garantie de l’Ass. féd. du 11 mars 2013
+(FF 2013 2335 art. 1 ch. 2, 2012 7877). Abrogé par la D du Conseil d’Etat du
+12 mai 2015, après exécution.
+Accepté par la Landsgemeinde du 29 avr. 2012. Garantie de l’Ass. féd. du 11 mars 2013
+(FF 2013 2337 art. 1 ch. 3, 193). Abrogé par la D du Conseil d’Etat du
+18 août 2014, après exécution.
 
 17
 
 131.224.2
 
-Constitutions cantonales
+Garantie et publication des constitutions cantonales
 
 Index des matières
 Les chiffres renvoient aux articles et divisions d’articles de la Constitution.
@@ -1136,7 +1125,7 @@ Districts 33–37
 
 18
 
-Appenzell Rhodes-Intérieures
+Canton d’Appenzell Rhodes-Intérieures. Constitution
 
 – nombre de 15
 – représentés au Tribunal cantonal 20
@@ -1179,6 +1168,7 @@ Eglise/s 3, 51, 46, 47
 – élection 181,
 – conseil de paroisse 181, 46,
 – surveillance sur les 30
+cf. aussi Paroisse
 Election/s 1
 – participation 1
 – registre des électeurs 16
@@ -1189,13 +1179,14 @@ Election/s 1
 – des membres du Grand Conseil 33
 – proportionnelles 22, 33
 – fédérales 334
-Eligibilité 202, 35, 38
+Eligibilité 161bis, 202, 35, 38
 Emoluments 291
 Enseignement, cf. Ecoles
-Etat
-– souveraineté 1
 
 131.224.2
+
+Etat
+– souveraineté 1
 – garanties par l’Etat 5
 – protection par l’Etat 5
 – budget et comptes de l’Etat 111, 295
@@ -1247,12 +1238,12 @@ Landammann 202, 31, 32
 Landsgemeinde 1, 19-21
 – décision sur les initiatives 7bis,
 – modification du système fiscal 9
-– ordre du jour 26
-– élection du Conseil d’Etat 30
 
 19
 
 131.224.2
+– ordre du jour 26
+– élection du Conseil d’Etat 30
 – présidence 321
 – révision de la Constitution 48
 Liberté 8
@@ -1282,9 +1273,11 @@ Militaire
 Obligation
 – du service militaire 8
 – participer à la Landsgemeinde et aux
-assemblées constitutionnelles publiques 17
+assemblées constitutionnelles publiques
+17
 – d’accepter son élection 18
-Paroisse/s cf. Eglise
+Paroisse/s 46, 47
+– droit de vote 16
 Partenariat enregistré 3010
 Pénal/e/s 45
 – organisation judiciaire pénale 45
@@ -1302,14 +1295,14 @@ Procédure
 Propriété
 – inviolable 4
 – cession de 4
-Protection
-– sous la protection de l’Etat 5
-Publicité/publique
 
 20
 
-Constitutions cantonales
+Garantie et publication des constitutions cantonales
 
+Protection
+– sous la protection de l’Etat 5
+Publicité/publique
 – droits publics 16-18, 402
 – assemblées constitutionnelles publiques 17
 – réunions du Grand Conseil publiques 24
@@ -1358,30 +1351,35 @@ Surveillance
 – du Grand Conseil
 – par le président du Gouvernement 32
 Tribunal/tribunaux 38-45
+
+Canton d’Appenzell Rhodes-Intérieures. Constitution
+
 – tribunaux arbitraux 6
 – cantonal 18, 20, 29, 40
 – instance de recours 402
 – rapport annuel 29
-
-Appenzell Rhodes-Intérieures
-
 – compétences du Grand Conseil vers les 29
 – du district 29bis, 33, 39, 40
 – office et juge de conciliation 33, 38
 – débats/prononcé des jugements 43
 cf. Incompatibilité
-Urgence
-– de dépenses 7
 
 131.224.2
 
+Urgence
+– de dépenses 7
 Vote/Votations
 – au bulletin secret au moyen des urnes 7
 – droit de vote 7, 16, 17, 33, 46
 – soumettre au vote de la Landsgemeinde 7
 – secret au Grand Conseil 7ter
-– objets de vote à la Landsgemeinde extraordinaire 21
+– objets de vote à la Landsgemeinde extraor
+dinaire 21
 
 21
 
+131.224.2
+
 22
+
+Garantie et publication des constitutions cantonales
