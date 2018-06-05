@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 2 05.06"
 title: "Règlement sur les institutions de santé"
 lang: "fr"
-version: "2016-08-31"
-source: "https://www.lexfind.ch/tolv/178757/fr"
+version: "2018-06-06"
+source: "https://www.lexfind.ch/tolv/178759/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31735"
 format: "pdf"
 ---
@@ -82,6 +82,8 @@ Art. 8 Personnel et obligation d’informer l’autorité
 entraîner une modification de leur autorisation.
 4 Toute fermeture provisoire d’une institution (vacances, travaux, etc.) doit être annoncée au préalable à l’autorité compétente. L’institution doit prendre les mesures nécessaires afin
 que cette fermeture ne porte pas préjudice à la prise en charge des patients.
+Art. 8A (17) Identification des professionnels de la santé
+Tout professionnel de la santé exerçant en institution doit arborer un badge indiquant son nom et sa profession.
 Art. 9 Inspections
 1 Afin de s’assurer du respect de la législation en vigueur, l’autorité compétente peut inspecter ou faire inspecter tout local d’une institution de santé.
 2 Pour contrôler que l’exploitation est conforme aux règles en vigueur, l’inspecteur peut consulter tout document ou élément lié à l’activité de l’institution. Il rédige un rapport d’inspection
@@ -90,10 +92,10 @@ et communique par écrit ses observations à l’exploitant ou au responsable. L
 Art. 10(12) Prélèvements et analyses d’échantillons
 1 Lors de ses inspections dans des institutions, le pharmacien cantonal peut prélever gratuitement un ou plusieurs échantillons de produits thérapeutiques.
 2 Le cas échéant, les analyses sont confiées à un laboratoire reconnu.
+
 3 Lorsque les produits prélevés se révèlent non conformes aux prescriptions, les frais liés aux analyses sont à la charge du contrevenant.
 
 Chapitre III Relations entre patients et professionnels de la santé
-
 Art. 11(11)
 Art. 12 Accompagnement des patients en institutions de santé
 1 En application de l'article 38 de la loi, chaque institution de santé où séjournent des patients propose au médecin cantonal une liste d'accompagnants de patients comprenant leur
@@ -140,8 +142,8 @@ d'exploiter, l'établissement doit annoncer l'ouverture de tout nouveau site à 
 Art. 19 Médecin responsable
 1 Le médecin responsable doit s'assurer que :
 a) en son absence, son remplaçant est disponible;
-b) les personnes exerçant dans l’établissement l’une des professions visées à l’article 1 du règlement sur les professions de la santé, du 22 août 2006, sont inscrites dans le
-registre de leur profession, conformément à l’article 79 de la loi;
+b) les personnes exerçant dans l’établissement l’une des professions visées à l’article 1 du règlement sur les professions de la santé, du 30 mai 2018, sont inscrites dans le
+registre de leur profession, conformément à l’article 79 de la loi; (17)
 c) les locaux et installations sont conformes aux règles en vigueur;
 d) les dispositions de l’ordonnance fédérale sur la déclaration des maladies transmissibles de l’homme, du 13 janvier 1999, sont observées par les médecins attachés à
 l’établissement, conformément aux dispositions de la section 1 de l’ordonnance précitée;
@@ -171,10 +173,10 @@ L'autorisation d'exploiter peut être accordée lorsque l'organisation :
 a) a confié la direction effective des soins à un responsable qui est un professionnel de la santé dûment autorisé en vertu de la loi;
 b) répond aux critères de qualité définis par le département. (2)
 Art. 24A(2) Autre autorisation d'exploitation
+
 Une autorisation d'exploiter est également délivrée à toute autre institution fournissant des prestations d'aide et/ou de soins à domicile, favorisant le maintien à domicile.
 Art. 24B(2) Conditions
 L'autorisation d'exploiter visée à l'article 24A peut être accordée lorsque l'institution :
-
 a) s'engage à faire appel à un professionnel de la santé dûment autorisé si des soins doivent être prodigués au sein de l'institution;
 b) répond aux critères de qualité définis par le département.
 
@@ -253,10 +255,10 @@ Art. 34A(5) Prélèvement de sang
 1 Tout prélèvement de sang doit être effectué par un professionnel de la santé formé pour cette activité et inscrit dans le registre de sa profession.
 2 Les techniciens en analyses biomédicales diplômés ES (école supérieure) dûment annoncés auprès du pharmacien cantonal peuvent effectuer le prélèvement cité à l'alinéa 1, au sein
 du laboratoire et sous la responsabilité du chef de laboratoire.
+
 Art. 35 Dossiers
 1 Les demandes d'analyses doivent être conservées au moins 1 an, 5 ans pour l'immunohématologie et 10 ans pour la cyto/histopathologie.
 2 Les rapports relatifs aux analyses effectuées doivent être conservés au moins 2 ans et 10 ans lorsque les directives de la Croix-Rouge suisse s'appliquent.
-
 3 Le matériel d'analyses utilisé en cyto/histopathologie doit être conservé au moins 10 ans.
 Art. 36(12)
 
@@ -292,8 +294,8 @@ Section 2 Personnel et types de transports
 Art. 41(8) Médecin responsable
 1 Le médecin responsable doit s'assurer que :
 a) en son absence, son remplaçant est disponible;
-b) les personnes du service d’ambulances exerçant l'une des professions visées à l'article 1 du règlement sur les professions de la santé, du 22 août 2006, sont inscrites dans le
-registre de leur profession, conformément à l'article 79 de la loi;
+b) les personnes du service d’ambulances exerçant l'une des professions visées à l'article 1 du règlement sur les professions de la santé, du 30 mai 2018, sont inscrites dans le
+registre de leur profession, conformément à l'article 79 de la loi;(17)
 c) les ambulanciers et les techniciens ambulanciers du service d’ambulances suivent la formation continue prescrite par les directives IAS;
 d) l'enseignement, l'évaluation et la délégation des actes médicaux sont conformes aux directives IAS;
 e) la composition des équipages est conforme aux dispositions de l'article 44;
@@ -334,6 +336,7 @@ année, une inspection du service d’ambulances.
 2 Les visites sont en principe annoncées. Elles peuvent être inopinées si la situation le requiert.
 3 Lors de l’inspection, le médecin cantonal peut contrôler, notamment, que :
 a) l’aménagement des véhicules, le matériel sanitaire et les médicaments correspondent aux directives prévues à l’article 45, alinéa 5;
+
 b) la composition et la qualification des équipages ambulanciers répondent aux missions qui leur sont confiées, conformément à l’article 44;
 c) les directives IAS sont respectées.
 
@@ -390,32 +393,30 @@ Section 1 Autorisation
 Art. 55 Autorisation d'exploiter une pharmacie
 L'autorisation d'exploiter une pharmacie prévue à l'article 3 est accordée lorsque celle-ci :
 a) est installée conformément aux exigences des lois et règlements en vigueur;
-b) est placée sous la responsabilité d'un pharmacien inscrit qui assume personnellement la surveillance de la pharmacie.
+b) est placée sous la responsabilité d'un pharmacien inscrit, autorisé à exercer sous sa propre responsabilité, qui assume personnellement la surveillance de la pharmacie. (17)
 
 Section 2 Personnel
 Art. 56 Pharmacien responsable
-1 Le pharmacien responsable d'une pharmacie (ci-après : pharmacien responsable) doit être inscrit dans le registre des pharmaciens et justifier, au moyen de certificats, de 2 ans de
-pratique à plein temps en qualité de pharmacien. Il doit être au bénéfice d'une assurance responsabilité civile professionnelle telle que prévue à l'article 85 de la loi.
+1 Sous réserve des dispositions transitoires prévues pour l'article 40 de l'ordonnance fédérale sur l'assurance-maladie, du 27 juin 1995, le pharmacien responsable d'une officine (ciaprès : pharmacien responsable) doit détenir un titre postgrade fédéral au sens de la loi fédérale sur les professions médicales universitaires, du 23 juin 2006.(17) Il doit être au
+bénéfice d'une assurance responsabilité civile professionnelle telle que prévue à l'article 85 de la loi.
 2 Un pharmacien ne peut être responsable que d'une seule pharmacie.
 3 Deux pharmaciens, au plus, peuvent se partager la responsabilité d'une même pharmacie, à condition de remplir tous deux les conditions personnelles liées à l'autorisation
 d'exploitation.
 4 Le titulaire de l'autorisation d'exploiter une pharmacie informe immédiatement le pharmacien cantonal de tout changement concernant le pharmacien responsable.
-Art. 57 Remplacement du pharmacien responsable
-1 Durant son absence, le pharmacien responsable doit se faire remplacer par :
-a) un autre pharmacien inscrit;
-b) un assistant-pharmacien inscrit titulaire du diplôme universitaire de pharmacien.
-2 En cas d'absence de durée limitée, le pharmacien responsable peut se faire remplacer par un préparateur en pharmacie ou un assistant-pharmacien titulaire du certificat de fin de
-stage inscrits. Ces derniers peuvent préparer et remettre les médicaments au public, à l'exception des stupéfiants, sous la responsabilité d'un pharmacien, qui doit rester joignable et qui
-doit valider les ordonnances à son retour.(3)
-3 Lorsque l'absence du pharmacien responsable dépasse 30 jours consécutifs, un autre pharmacien responsable doit être désigné. (3)
+Art. 57(17) Remplacement du pharmacien responsable
+1 Durant son absence, le pharmacien responsable doit se faire remplacer par un autre pharmacien autorisé à pratiquer sous sa propre responsabilité ou par un pharmacien autorisé à
+exercer sous surveillance, avec droit de remplacement.
+2 Lorsque l'absence du pharmacien responsable dépasse 30 jours consécutifs, un autre pharmacien responsable doit être désigné.
+3 Le pharmacien responsable peut confier pour de brèves périodes, mais au plus une journée, la surveillance de la pharmacie à un pharmacien exerçant sous surveillance sans droit de
+remplacement. Il appartient au pharmacien responsable de valider les ordonnances à son retour. Les dispositions plus restrictives découlant des législations fédérales sont réservées.
 Art. 58 Stagiaire en pharmacie
 1 Par stagiaires en pharmacie, on entend les étudiants en pharmacie effectuant leur année d'assistanat.
 2 Sont assimilés aux stagiaires les étudiants en pharmacie inscrits dans des universités étrangères et effectuant un stage dans le cadre des échanges universitaires.
-Art. 59 Ouverture au public
-1 Une pharmacie ne peut être ouverte au public que si un pharmacien ou son remplaçant au sens de l'article 57 est présent.
-2 Les assistants-pharmaciens et les préparateurs en pharmacie inscrits sont les seuls membres du personnel qui ont le droit de préparer les ordonnances médicales et de remettre les
-médicaments dont la vente au public est réservée aux pharmacies, sous l'entière responsabilité du pharmacien responsable.
-3 Les stagiaires en pharmacie ne peuvent préparer et remettre des médicaments que sous le contrôle direct et la responsabilité d'un pharmacien inscrit.
+3 Les stagiaires en pharmacie ne peuvent préparer et remettre des médicaments que sous le contrôle direct et la responsabilité du pharmacien responsable ou de son remplaçant au
+sens de l'article 57, alinéa 1. (17)
+
+Art. 59(17) Ouverture au public
+Une pharmacie ne peut être ouverte au public que si le pharmacien responsable ou un de ses collaborateurs visés à l'article 57, alinéas 1 et 3, est présent.
 
 Section 3 Locaux et équipements
 Art. 60 Locaux et équipements
@@ -447,8 +448,8 @@ Art. 63 Service de garde
 2 Si tout pharmacien est tenu d'assurer le service de garde, seules les pharmacies faciles d'accès sont inclues dans le plan de garde.
 Art. 64 Examen et validation des ordonnances
 1 Seules des ordonnances originales peuvent être honorées.
-2 Le pharmacien ou son remplaçant, au sens de l'article 57, alinéa 1, est tenu de valider toute ordonnance avant de remettre les médicaments qui y sont prescrits. La validation doit se
-faire également en tenant compte des autres prescriptions figurant dans le dossier du patient. Par validation, on entend notamment :
+2 Le pharmacien responsable ou son remplaçant, au sens de l'article 57, alinéa 1, est tenu de valider toute ordonnance. (17) La validation doit se faire en tenant compte des autres
+prescriptions figurant dans le dossier du patient.(17) Par validation, on entend notamment :
 a) l'identification du patient;
 b) la vérification de l'authenticité et de la validité de l'ordonnance;
 c) la vérification du dosage, des limitations éventuelles d'emploi et des contre-indications;
@@ -479,10 +480,11 @@ e) le mode d'emploi;
 f) le numéro d'ordre du registre d'ordonnances.
 2 Les ordonnances ne peuvent être rendues au patient que datées et timbrées au nom de la pharmacie et du pharmacien responsable.
 3 Des centres de collecte d'ordonnances ne peuvent pas être créés.
-Art. 67 Dispensation de médicaments en absence d'ordonnance
+Art. 67(17) Dispensation de médicaments en absence d'ordonnance
 Lorsqu'un patient désire obtenir un médicament soumis à ordonnance sans posséder cette dernière, que le prescripteur ne peut pas être atteint et que le patient est à même de prouver
-que le médicament lui est indispensable pour la suite de son traitement, le pharmacien peut lui remettre le plus petit emballage du médicament, à titre exceptionnel et à la condition
-expresse que le patient s’engage formellement à présenter une nouvelle ordonnance dans le plus bref délai. Le pharmacien doit documenter cette remise.
+que le médicament est indispensable pour la suite de son traitement, le pharmacien responsable ou son remplacant, au sens de l'article 57, alinéa 1, peut lui remettre le plus petit
+emballage du médicament, à titre exceptionnel et à condition expresse que le patient s'engage formellement à présenter une nouvelle ordonnance dans le plus bref délai. Le pharmacien
+doit documenter cette remise.
 Art. 68 Remise de médicaments
 Lorsqu'il remet un médicament, le pharmacien doit s'assurer que le patient est clairement informé, notamment sur le mode d'emploi et les conditions de conservation. Il doit pouvoir
 garantir, si nécessaire, un espace de confidentialité.
@@ -496,11 +498,11 @@ c) l'identification du local servant aux vaccinations.
 formation complémentaire du pharmacien désigné pour vacciner.
 4 La validation de l'annonce est soumise à émolument.
 Art. 68B(16) Conditions à remplir pour vacciner
-1 La vaccination doit être réalisée par un pharmacien formé, au sens de l'article 23, alinéa 1, lettre d, du règlement sur les professions de la santé, du 22 août 2006.
+1 La vaccination doit être réalisée par un pharmacien formé, au sens de l'article 23, alinéa 2, lettre b, du règlement sur les professions de la santé, du 30 mai 2018. (17)
+
 2 L'officine doit disposer d'un local permettant de garantir la confidentialité et de respecter les conditions d'hygiène nécessaires. Le local doit comporter un équipement permettant de
 faire face aux situations d'urgence.
 3 Des procédures doivent garantir le bon déroulement de l'acte. Toute vaccination doit de plus être documentée et figurer dans le dossier du patient.
-
 Art. 68C(16) Vaccinations
 1 La vaccination en pharmacie n'est pas soumise à ordonnance médicale.
 2 Seules les personnes âgées entre 16 et 65 ans ne présentant pas de facteurs de risques peuvent être vaccinées en pharmacie.
@@ -549,7 +551,7 @@ Art. 80 Conditions de l’autorisation
 L’autorisation d’exploiter une pharmacie d’hospitalisation à domicile est subordonnée aux conditions suivantes :
 a) la pharmacie est dirigée par un pharmacien responsable inscrit dans le registre des pharmaciens, qui possède soit une expérience appropriée en pharmacie hospitalière de
 deux ans de pratique au moins, soit un titre de spécialiste;
-b) la permanence et la dispensation des médicaments sont assurées par un pharmacien ou par un assistant-pharmacien titulaire du diplôme universitaire de pharmacien;
+b) la permanence et la dispensation des médicaments sont assurées par un pharmacien responsable ou son remplaçant, au sens de l'article 57, alinéa 1; (17)
 c) elle assure une permanence 24 heures par jour et 7 jours par semaine;
 d) elle fabrique ses médicaments en respectant les règles de bonnes pratiques de fabrication en vigueur;
 e) elle ne dispense que les médicaments prescrits par le médecin pour le traitement justifiant l’hospitalisation à domicile et aux seuls patients au bénéfice de celle-ci;
@@ -580,11 +582,11 @@ Chapitre X Drogueries
 Section 1 Autorisation
 Art. 83 Autorisation d'exploiter une droguerie
 L'autorisation d'exploiter une droguerie prévue à l'article 3 est accordée lorsque celle-ci :
+
 a) est installée conformément aux exigences des lois et règlements en vigueur;
 b) est placée sous la responsabilité d'un droguiste inscrit qui assume personnellement la surveillance de la droguerie.
 
 Section 2 Personnel
-
 Art. 84 Droguiste responsable
 1 Le droguiste responsable d'une droguerie (ci-après : droguiste responsable) doit être inscrit dans le registre des droguistes. Il doit être au bénéfice d'une assurance responsabilité
 civile professionnelle telle que prévue à l'article 85 de la loi.
@@ -660,10 +662,10 @@ Section 2 Personnel
 Art. 99 Responsable du commerce d’optique (9)
 1 Le responsable d'un commerce d'optique (ci-après : responsable) doit être inscrit au registre des opticiens a ou des optométristes. Il ne peut être inscrit au registre des opticiens b que
 si le commerce ne compte que des opticiens du groupe b. Il doit être au bénéfice d'une assurance responsabilité civile professionnelle telle que prévue à l'article 85 de la loi.(9)
+
 2 Un opticien ne peut être responsable que d'un seul commerce.
 3 Deux opticiens au plus peuvent se partager la responsabilité d'un même commerce, à condition de remplir tous les deux les conditions personnelles liées à l'autorisation d'exploitation.
 4 Le titulaire de l'autorisation d'exploitation d'un commerce d'optique informe immédiatement le pharmacien cantonal de tout changement concernant le responsable.(9)
-
 Art. 100 (9) Remplacement du responsable
 Lorsque l'absence du responsable dépasse 30 jours consécutifs, un autre responsable doit être désigné.
 Art. 101 (9) Ouverture au public
@@ -769,6 +771,9 @@ a. : section 4 du chap. IV du titre II
 n.t. : 2/3, 7, 25/1a, 25/1b, 26A/2, 27/1, 29/1, 53
 16. n. : 68A, 68B, 68C
 24.08.2016
+17. n. : 8A, 58/3;
+30.05.2018
+n.t. : 19/1b, 41/1b, 55/b, 56/1 phr. 1, 57, 59, 64/2 phr. 1, 64/2 phr. 2, 67, 68B/1, 80/b
 
 01.07.2007
 05.07.2007
@@ -791,3 +796,4 @@ Modifications :
 06.05.2015
 23.03.2016
 31.08.2016
+06.06.2018
