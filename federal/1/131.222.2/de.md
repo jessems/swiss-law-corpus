@@ -4,8 +4,8 @@ sr: "131.222.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1985/2_1157_1173_1041_fga"
 title: "Verfassung des Kantons Basel-Landschaft, vom 17. Mai 1984"
 lang: "de"
-version: "2017-06-12"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/2_1157_1173_1041_fga/20170612/de/pdf-a/fedlex-data-admin-ch-eli-cc-1985-2_1157_1173_1041_fga-20170612-de-pdf-a.pdf"
+version: "2018-06-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/2_1157_1173_1041_fga/20180606/de/pdf-a/fedlex-data-admin-ch-eli-cc-1985-2_1157_1173_1041_fga-20180606-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ des Kantons Basel-Landschaft
 
 131.222.2
 
-vom 17. Mai 1984 (Stand am 12. Juni 2017)1
+vom 17. Mai 1984 (Stand am 6. Juni 2018)1
 
 Das Baselbieter Volk,
 eingedenk seiner Verantwortung vor Gott für Mensch, Gemeinschaft und Umwelt,
@@ -61,7 +61,7 @@ Gewährleistungsbeschluss vom 21. Juni 1989 (BBl 1989 II 954 Art. 1 Ziff. 6 I 56
 131.222.2
 § 33
 
-Kantonsverfassungen
+Gewährleistung und Veröffentlichung der kantonalen Verfassungen
 
 Interkantonale und regionale Zusammenarbeit
 
@@ -110,9 +110,9 @@ licher Gewalt.
 Angenommen in der Volksabstimmung vom 14. Juni 2015, in Kraft seit 1. Okt. 2016.
 Gewährleistungsbeschluss vom 27. Sept. 2016 (BBl 2016 7899 Art. 2 3705).
 
-131.222.2
+Kanton Basel-Landschaft. Verfassung
 
-Basel-Landschaft
+131.222.2
 
 2. Grundrechte
 §6
@@ -199,7 +199,7 @@ unentgeltlich.
 
 131.222.2
 
-Kantonsverfassungen
+Gewährleistung und Veröffentlichung der kantonalen Verfassungen
 
 2 Kanton und Gemeinden fördern die Rechtskenntnis und sorgen für die Erteilung
 
@@ -271,11 +271,11 @@ Beschränkung entschädigt.
 Angenommen in der Volksabstimmung vom 17. Mai 2009, in Kraft seit 1. Jan. 2011.
 Gewährleistungsbeschluss vom 2. März 2011 (BBl 2011 2927 Art. 1 Ziff. 2, 2010 7945).
 
-131.222.2
-
-Basel-Landschaft
+Kanton Basel-Landschaft. Verfassung
 
 § 14
+
+131.222.2
 
 Verwirklichung der Grundrechte
 
@@ -341,7 +341,7 @@ und als Mieter vor Missbräuchen geschützt ist.
 
 131.222.2
 
-Kantonsverfassungen
+Gewährleistung und Veröffentlichung der kantonalen Verfassungen
 
 4. Bürgerrecht
 § 18
@@ -403,9 +403,9 @@ c.
 
 Volksbegehren einzuleiten und zu unterzeichnen.
 
-131.222.2
+Kanton Basel-Landschaft. Verfassung
 
-Basel-Landschaft
+131.222.2
 
 2 Jeder Stimmberechtigte hat Anspruch darauf, dass bei Wahlen und Abstimmungen
 
@@ -482,7 +482,7 @@ Gewährleistungsbeschluss vom 23. Sept. 2013 (BBl 2013 7827 Art. 1 Ziff. 3 3931)
 
 131.222.2
 
-Kantonsverfassungen
+Gewährleistung und Veröffentlichung der kantonalen Verfassungen
 
 2 Gesetz und Gemeindeordnung können weitere Wahlen an der Urne oder durch die
 
@@ -548,9 +548,9 @@ Gewährleistungsbeschluss vom 14. Juni 2000 (BBl 2000 3643 Art. 1 Ziff. 3 1107).
 Angenommen in der Volksabstimmung vom 2. Dez. 2001, in Kraft seit 1. Jan. 2002.
 Gewährleistungsbeschluss vom 23. Sept. 2002 (BBl 2002 6595 Art. 1 Ziff. 5 3519).
 
-131.222.2
+Kanton Basel-Landschaft. Verfassung
 
-Basel-Landschaft
+131.222.2
 
 Jahre eine entsprechende Vorlage zuhanden des Volkes aus. Er bestimmt die Stufe
 der Verfassung oder des Gesetzes.
@@ -623,7 +623,7 @@ Gewährleistungsbeschluss vom 10. Juni 1999 (BBl 1999 5181 Art. 1 Ziff. 4 2514).
 131.222.2
 § 32
 
-Kantonsverfassungen
+Gewährleistung und Veröffentlichung der kantonalen Verfassungen
 
 Besondere Abstimmungen
 
@@ -691,9 +691,9 @@ und gesamthafte Betätigung in einem erheblichen Teil des Kantons ausweisen und
 
 10
 
-131.222.2
+Kanton Basel-Landschaft. Verfassung
 
-Basel-Landschaft
+131.222.2
 
 6. Sicherung der Volksrechte
 § 36
@@ -757,7 +757,7 @@ derlich.
 131.222.2
 § 40
 
-Kantonsverfassungen
+Gewährleistung und Veröffentlichung der kantonalen Verfassungen
 
 Hauptort
 
@@ -823,9 +823,9 @@ Gewährleistungsbeschluss vom 23. Sept. 2013 (BBl 2013 7827 Art. 1 Ziff. 3 3931)
 Angenommen in der Volksabstimmung vom 17. Juni. 2012, in Kraft seit 1. April 2014
 Gewährleistungsbeschluss vom 23. Sept. 2013 (BBl 2013 7827 Art. 1 Ziff. 3 3931).
 
-131.222.2
+Kanton Basel-Landschaft. Verfassung
 
-Basel-Landschaft
+131.222.2
 
 2 Die Einwohnergemeinden erfüllen die Aufgaben von lokaler Bedeutung, soweit
 
@@ -848,7 +848,7 @@ wählen oder anzustellen, ihre eigenen Aufgaben nach freiem Ermessen zu erfülle
 und ihre öffentlichen Sachen selbstständig zu verwalten.14
 2 Alle kantonalen Organe achten und schützen die Selbständigkeit der Gemeinden.
 
-Der Gesetzgeber gewährt ihnen möglichst grosse Handlungsfreiheit.
+…15
 3 Der Regierungsrat übt die Aufsicht über die Gemeinden aus.
 
 § 46
@@ -858,8 +858,8 @@ Bestand
 1 Für den Zusammenschluss oder die Aufteilung von Einwohnergemeinden sind die
 
 an der Urne ermittelte Zustimmung der betroffenen Gemeinden beziehungsweise der
-betroffenen Gemeindeteile sowie die Regelung durch das Gesetz erforderlich.15
-1bis Für Grenzänderungen sind die an der Urne ermittelte Zustimmung der betroffenen Gemeinden sowie die Genehmigung des Landrates erforderlich.16
+betroffenen Gemeindeteile sowie die Regelung durch das Gesetz erforderlich.16
+1bis Für Grenzänderungen sind die an der Urne ermittelte Zustimmung der betroffenen Gemeinden sowie die Genehmigung des Landrates erforderlich.17
 2 Für Grenzbereinigungen zwischen Einwohnergemeinden ist die Genehmigung des
 
 Regierungsrates erforderlich.
@@ -872,19 +872,16 @@ Mehrheit von zwei Dritteln der Stimmenden.
 keine Bürgergemeinde, so kann durch Urnenabstimmung eine solche
 gegründet werden, wenn dies die Einwohnergemeinde und zwei Drittel der an der
 Abstimmung teilnehmenden Bürger beschliessen.
-§ 47
 
-Organisation
-
-1 Die Einwohnergemeinden legen im Rahmen von Verfassung und Gesetz ihre Orga-
-
-nisation in einer Gemeindeordnung fest.
 14
 15
 16
+17
 
 Angenommen in der Volksabstimmung vom 23. Nov. 1997, in Kraft seit 1. April 1998.
 Gewährleistungsbeschluss vom 10. Juni 1999 (BBl 1999 5181 Art. 1 Ziff. 4 2514).
+Zweiter Satz aufgehoben in der Volksabstimmung vom 21. Mai 2017, mit Wirkung seit
+1. Jan. 2018. Gewährleistungsbeschluss vom 6. Juni 2018 (BBl 2018 3795 Art. 2 1207).
 Angenommen in der Volksabstimmung vom 27. Nov. 2011, in Kraft seit 1. Jan. 2012.
 Gewährleistungsbeschluss vom 11. März 2013 (BBl 2013 2619 Art. 1 Ziff. 2, 2013 195).
 Angenommen in der Volksabstimmung vom 27. Nov. 2011, in Kraft seit 1. Jan. 2012.
@@ -893,35 +890,86 @@ Gewährleistungsbeschluss vom 11. März 2013 (BBl 2013 2619 Art. 1 Ziff. 2, 2013
 13
 
 131.222.2
+§ 47
 
-Kantonsverfassungen
+Gewährleistung und Veröffentlichung der kantonalen Verfassungen
 
+Organisation
+
+1 Die Einwohnergemeinden legen im Rahmen von Verfassung und Gesetz ihre Orga-
+
+nisation in einer Gemeindeordnung fest.
 2 In der ordentlichen Gemeindeorganisation werden die Volksrechte an der Urne und
 
 in der Gemeindeversammlung, in der ausserordentlichen Gemeindeorganisation an
 der Urne und durch den Einwohnerrat ausgeübt.
 3 Der Gemeinderat ist die oberste vollziehende Behörde. Er leitet die Verwaltung.
 
+§ 47a18
+
+Aufgabenzuordnung
+
+1 Die Erlassgeber ordnen den Gemeinden die Aufgaben nach dem Grundsatz der
+
+Vorrangigkeit der Gemeinde zu (Subsidiarität). Sie tragen nach Möglichkeit dem
+Grundsatz Rechnung, dass die Zuständigkeit für eine Aufgabe und die dafür notwendigen finanziellen Ressourcen beim gleichen Gemeinwesen liegen (fiskalische
+Äquivalenz).
+2 Sie
+
+gewähren den Gemeinden grösstmögliche Regelungs- und Vollzugsfreiheit
+(Gemeindeautonomie) und können für sie unterschiedliche Regelungen vorsehen
+(Variabilität).
+
+3 Sie können vorsehen, dass den Gemeinden oder Gemeindeverbünden auf deren
+
+Begehren kantonale Vollzugsaufgaben übertragen werden.
 § 48
 
 Zusammenarbeit
 
-1 Der Kanton fördert die Zusammenarbeit der Gemeinden.
-2 Die Gemeinden können zur Erfüllung bestimmter Aufgaben mit anderen Gemein-
+1 Die Gemeinden streben die Zusammenarbeit an. Der Kanton unterstützt sie dabei.19
+2 Die Zusammenarbeit hat zum Ziel, die Aufgaben wirksamer zu erfüllen.20
+3 Das Gesetz:
 
-den innerhalb und ausserhalb des Kantons Verträge abschliessen, Zweckverbände
-bilden sowie Anstalten und Amtsstellen gemeinsam führen. Gründung und Satzungen von Zweckverbänden und Anstalten bedürfen der Genehmigung des Regierungsrates.
-3 Ausnahmsweise kann der Landrat Gemeinden verpflichten, bestehenden Zweck-
+a.
 
-verbänden beizutreten oder neue zu bilden.
-4 Die Mitwirkungsrechte der Stimmberechtigten in den Zweckverbänden sind zu
+kann den Gemeinden auftragen, bestimmte Aufgaben gemeinsam zu erfüllen;
 
-wahren.
+b.
+
+regelt die Formen der Zusammenarbeit sowie die Mitwirkungsrechte der
+Stimmberechtigten.21
+
+4 …22
+
 § 49
 
 Mitwirkung im Kanton
 
 1 Fünf Einwohnergemeinden können das Begehren stellen:
+
+18
+19
+20
+21
+22
+
+14
+
+Angenommen in der Volksabstimmung vom 21. Mai 2017, in Kraft seit 1. Jan. 2018.
+Gewährleistungsbeschluss vom 6. Juni 2018 (BBl 2018 3795 Art. 2 1207).
+Angenommen in der Volksabstimmung vom 21. Mai 2017, in Kraft seit 1. Jan. 2018.
+Gewährleistungsbeschluss vom 6. Juni 2018 (BBl 2018 3795 Art. 2 1207).
+Angenommen in der Volksabstimmung vom 21. Mai 2017, in Kraft seit 1. Jan. 2018.
+Gewährleistungsbeschluss vom 6. Juni 2018 (BBl 2018 3795 Art. 2 1207).
+Angenommen in der Volksabstimmung vom 21. Mai 2017, in Kraft seit 1. Jan. 2018.
+Gewährleistungsbeschluss vom 6. Juni 2018 (BBl 2018 3795 Art. 2 1207).
+Aufgehoben in der Volksabstimmung vom 21. Mai 2017, mit Wirkung seit 1. Jan. 2018.
+Gewährleistungsbeschluss vom 6. Juni 2018 (BBl 2018 3795 Art. 2 1207).
+
+Kanton Basel-Landschaft. Verfassung
+
+131.222.2
 
 a.
 
@@ -940,7 +988,7 @@ rungsrates sind die betroffenen Gemeinden rechtzeitig anzuhören.
 
 Fünfter Abschnitt: Kantonale Behörden und ihre Funktionen
 1. Allgemeine Bestimmungen
-§ 49a17
+§ 49a23
 
 Grundsatz
 
@@ -950,18 +998,7 @@ Mitglieder der kantonalen Behörden werden durch Wahl auf Amtsperiode bestimmt.
 2 Mitarbeiterinnen und Mitarbeiter des Kantons werden in der Regel durch öffentlich-rechtlichen Vertrag angestellt, soweit nicht Verfassung oder Gesetz die Wahl
 auf Amtsperiode vorsehen.
 
-17
-
-14
-
-Angenommen in der Volksabstimmung vom 23. Nov. 1997, in Kraft seit 1. April 1998.
-Gewährleistungsbeschluss vom 10. Juni 1999 (BBl 1999 5181 Art. 1 Ziff. 4 2514).
-
-131.222.2
-
-Basel-Landschaft
-
-§ 5018
+§ 5024
 
 Voraussetzungen der Wahl oder Anstellung
 
@@ -984,25 +1021,39 @@ Unvereinbarkeit
 
 1 Die Mitglieder des Landrates und des Regierungsrates, der Ombudsman, die Rich-
 
-terinnen und Richter sowie Gerichtsschreiberinnen und Gerichtsschreiber des Kantonsgerichts können nur einer dieser Behörden angehören.19
+terinnen und Richter sowie Gerichtsschreiberinnen und Gerichtsschreiber des Kantonsgerichts können nur einer dieser Behörden angehören.25
 2 Richterinnen und Richter sowie Gerichtsschreiberinnen und Gerichtsschreiber der
 
 erstinstanzlichen Gerichte, Mitglieder von Behörden selbstständiger kantonaler Betriebe sowie höhere Mitarbeiterinnen und Mitarbeiter der Staatsverwaltung können
-dem Landrat nicht angehören.20
+dem Landrat nicht angehören.26
+23
+24
+25
+26
+
+Angenommen in der Volksabstimmung vom 23. Nov. 1997, in Kraft seit 1. April 1998.
+Gewährleistungsbeschluss vom 10. Juni 1999 (BBl 1999 5181 Art. 1 Ziff. 4 2514).
+Angenommen in der Volksabstimmung vom 23. Nov. 1997, in Kraft seit 1. April 1998.
+Gewährleistungsbeschluss vom 10. Juni 1999 (BBl 1999 5181 Art. 1 Ziff. 4 2514).
+Angenommen in der Volksabstimmung vom 10. Juni 2001, in Kraft seit 1. April 2002.
+Gewährleistungsbeschluss vom 23. Sept. 2002 (BBl 2002 6595 Art. 1 Ziff. 5 3519).
+Angenommen in der Volksabstimmung vom 23. Nov. 1997, in Kraft seit 1. April 1998.
+Gewährleistungsbeschluss vom 10. Juni 1999 (BBl 1999 5181 Art. 1 Ziff. 4 2514).
+
+15
+
+131.222.2
+
+Gewährleistung und Veröffentlichung der kantonalen Verfassungen
+
 3 Das Nähere bestimmt das Gesetz. Es kam weitere Unvereinbarkeiten für andere
 
 Behörden festlegen.
-§ 5221
+§ 5227
 
 Verwandtenausschluss
 
 Allen Behörden, ausser dem Landrat, dürfen nicht gleichzeitig angehören:
-
-18
-19
-20
-21
-
 a.
 
 Eltern und Kinder;
@@ -1036,21 +1087,6 @@ h.
 Personen in eingetragener Partnerschaft und Geschwister der Partnerin oder
 des Partners dieser Personen;
 
-Angenommen in der Volksabstimmung vom 23. Nov. 1997, in Kraft seit 1. April 1998.
-Gewährleistungsbeschluss vom 10. Juni 1999 (BBl 1999 5181 Art. 1 Ziff. 4 2514).
-Angenommen in der Volksabstimmung vom 10. Juni 2001, in Kraft seit 1. April 2002.
-Gewährleistungsbeschluss vom 23. Sept. 2002 (BBl 2002 6595 Art. 1 Ziff. 5 3519).
-Angenommen in der Volksabstimmung vom 23. Nov. 1997, in Kraft seit 1. April 1998.
-Gewährleistungsbeschluss vom 10. Juni 1999 (BBl 1999 5181 Art. 1 Ziff. 4 2514).
-Angenommen in der Volksabstimmung vom 11. März 2007, in Kraft seit 1. Juni 2007.
-Gewährleistungsbeschluss vom 6. März 2008 (BBl 2008 2493 Art. 1 Ziff. 4, 2007 7663).
-
-15
-
-131.222.2
-
-Kantonsverfassungen
-
 i.
 
 Eltern von Personen in eingetragener Partnerschaft und die Partnerin oder
@@ -1061,7 +1097,7 @@ k.
 Personen in eingetragener Partnerschaft und Kinder der Partnerin oder des
 Partners dieser Personen;
 
-§ 5322
+§ 5328
 
 Amtsperiode
 
@@ -1073,16 +1109,37 @@ Amtszeitbeschränkung
 
 1 Wer dem Landrat ununterbrochen während vier Amtsperioden angehört hat, ist für
 
-die nächstfolgende Amtsperiode nicht wählbar.23
+die nächstfolgende Amtsperiode nicht wählbar.29
 2 Angebrochene Amtsperioden sind ganzen gleichgestellt.
 
-§ 5524
+§ 5530
 
 Öffentlichkeit von Verhandlungen
 
 Die Verhandlungen des Landrates und der Gerichte sind öffentlich. Ausnahmen
 bestimmt das Gesetz.
-§ 5625
+
+27
+28
+29
+30
+
+16
+
+Angenommen in der Volksabstimmung vom 11. März 2007, in Kraft seit 1. Juni 2007.
+Gewährleistungsbeschluss vom 6. März 2008 (BBl 2008 2493 Art. 1 Ziff. 4, 2007 7663).
+Angenommen in der Volksabstimmung vom 23. Nov. 1997, in Kraft seit 1. April 1998.
+Gewährleistungsbeschluss vom 10. Juni 1999 (BBl 1999 5181 Art. 1 Ziff. 4 2514).
+Angenommen in der Volksabstimmung vom 5. März 1989, in Kraft seit 1. Juli 1989.
+Gewährleistungsbeschluss vom 4. Dez. 1989 (BBl 1989 III 1720 Art. 1 Ziff. 2 719).
+Angenommen in der Volksabstimmung vom 27. Nov. 2011, in Kraft seit 1. Jan. 2013.
+Gewährleistungsbeschluss vom 11. März 2013 (BBl 2013 2619 Art. 1 Ziff. 2, 2013 195).
+
+Kanton Basel-Landschaft. Verfassung
+
+§ 5631
+
+131.222.2
 
 Information
 
@@ -1101,34 +1158,13 @@ Amtssprache
 2 Alle Behörden und Amtsstellen von Kanton und Gemeinden nehmen auch Ein-
 
 gaben in einer anderen Amtssprache des Bundes entgegen.
-
-22
-23
-24
-25
-
-16
-
-Angenommen in der Volksabstimmung vom 23. Nov. 1997, in Kraft seit 1. April 1998.
-Gewährleistungsbeschluss vom 10. Juni 1999 (BBl 1999 5181 Art. 1 Ziff. 4 2514).
-Angenommen in der Volksabstimmung vom 5. März 1989, in Kraft seit 1. Juli 1989.
-Gewährleistungsbeschluss vom 4. Dez. 1989 (BBl 1989 III 1720 Art. 1 Ziff. 2 719).
-Angenommen in der Volksabstimmung vom 27. Nov. 2011, in Kraft seit 1. Jan. 2013.
-Gewährleistungsbeschluss vom 11. März 2013 (BBl 2013 2619 Art. 1 Ziff. 2, 2013 195).
-Angenommen in der Volksabstimmung vom 27. Nov. 2011, in Kraft seit 1. Jan. 2013.
-Gewährleistungsbeschluss vom 11. März 2013 (BBl 2013 2619 Art. 1 Ziff. 2, 2013 195).
-
-131.222.2
-
-Basel-Landschaft
-
 § 58
 
 Ausstand
 
 1 Behördenmitglieder sowie Mitarbeiterinnen und Mitarbeiter treten bei Geschäften,
 
-die sie unmittelbar betreffen, in den Ausstand.26
+die sie unmittelbar betreffen, in den Ausstand.32
 2 Die Ausstandspflicht gilt für Vorbereitung, Beratung und Beschlussfassung.
 
 § 59
@@ -1143,12 +1179,29 @@ Verantwortlichkeiten
 
 1 Das Gesetz regelt die Verantwortlichkeit der Behördenmitglieder sowie der Mit-
 
-arbeiterinnen und Mitarbeiter gegenüber dem Kanton und den Gemeinden.27
+arbeiterinnen und Mitarbeiter gegenüber dem Kanton und den Gemeinden.33
 2 Für Äusserungen im Landrat und in seinen Kommissionen können die Mitglieder
 
 des Landrates rechtlich nicht belangt werden. Der Landrat ist jedoch befugt, mit der
 Mehrheit von zwei Dritteln der anwesenden Mitglieder die Straffreiheit aufzuheben,
 wenn diese offensichtlich missbraucht wird.
+
+31
+32
+33
+
+Angenommen in der Volksabstimmung vom 27. Nov. 2011, in Kraft seit 1. Jan. 2013.
+Gewährleistungsbeschluss vom 11. März 2013 (BBl 2013 2619 Art. 1 Ziff. 2, 2013 195).
+Angenommen in der Volksabstimmung vom 23. Nov. 1997, in Kraft seit 1. April 1998.
+Gewährleistungsbeschluss vom 10. Juni 1999 (BBl 1999 5181 Art. 1 Ziff. 4 2514).
+Angenommen in der Volksabstimmung vom 23. Nov. 1997, in Kraft seit 1. April 1998.
+Gewährleistungsbeschluss vom 10. Juni 1999 (BBl 1999 5181 Art. 1 Ziff. 4 2514).
+
+17
+
+131.222.2
+
+Gewährleistung und Veröffentlichung der kantonalen Verfassungen
 
 2. Landrat
 § 61
@@ -1158,7 +1211,7 @@ Stellung
 1 Der Landrat ist die gesetzgebende Behörde des Kantons. Er übt die Oberaufsicht
 
 über alle Behörden und Organe aus, die kantonale Aufgaben wahrnehmen.
-2 Er besteht aus 90 Mitgliedern.28
+2 Er besteht aus 90 Mitgliedern.34
 
 § 62
 
@@ -1175,24 +1228,6 @@ Rechtsetzung
 
 des Gesetzes.
 2 Gesetze werden zweimal beraten.
-
-26
-27
-28
-
-Angenommen in der Volksabstimmung vom 23. Nov. 1997, in Kraft seit 1. April 1998.
-Gewährleistungsbeschluss vom 10. Juni 1999 (BBl 1999 5181 Art. 1 Ziff. 4 2514).
-Angenommen in der Volksabstimmung vom 23. Nov. 1997, in Kraft seit 1. April 1998.
-Gewährleistungsbeschluss vom 10. Juni 1999 (BBl 1999 5181 Art. 1 Ziff. 4 2514).
-Angenommen in der Volksabstimmung vom 22. Sept. 1991, in Kraft seit 1. Jan. 1994.
-Gewährleistungsbeschluss vom 9. Juni 1993 (BBl 1993 II 1129 I 1029).
-
-17
-
-131.222.2
-
-Kantonsverfassungen
-
 3 Der Landrat kann ausführende Bestimmungen in der Form des Dekretes erlassen,
 
 soweit ein Gesetz ausdrücklich dazu ermächtigt. Dekrete unterliegen der Volksabstimmung nicht.
@@ -1223,7 +1258,19 @@ Landrat diese gleichzeitig mit der Genehmigung vor.
 3 Er kann bei der Vorbereitung wichtiger Staatsverträge, die seiner Genehmigung
 
 unterliegen, Kommissionen einsetzen, die den Regierungsrat bei den Vertragsverhandlungen begleitend beraten.
+
+34
+
+18
+
+Angenommen in der Volksabstimmung vom 22. Sept. 1991, in Kraft seit 1. Jan. 1994.
+Gewährleistungsbeschluss vom 9. Juni 1993 (BBl 1993 II 1129 I 1029).
+
+Kanton Basel-Landschaft. Verfassung
+
 § 65
+
+131.222.2
 
 Planung
 
@@ -1261,14 +1308,8 @@ Weitere Zuständigkeiten
 
 a.
 
-18
-
 genehmigt die jährlichen Amtsberichte des Regierungsrates, der kantonalen
 Gerichte und der selbständigen Verwaltungsbetriebe;
-
-131.222.2
-
-Basel-Landschaft
 
 b.
 
@@ -1299,12 +1340,23 @@ g.
 
 2 Weitere Zuständigkeiten können dem Landrat durch Gesetz eingeräumt werden.
 
-§ 6829
+§ 6835
 
 Konstituierung
 
 Der Landrat wählt aus seiner Mitte das Präsidium und 2 Vizepräsidien für ein Jahr.
+
+35
+
+Angenommen in der Volksabstimmung vom 28. Sept. 2014, in Kraft seit 1. Juli 2015.
+Gewährleistungsbeschluss vom 12. Juni 2017 (BBl 2017 4419 Art. 2 Bst. b 1499).
+
+19
+
+131.222.2
 § 69
+
+Gewährleistung und Veröffentlichung der kantonalen Verfassungen
 
 Kommissionen und Fraktionen
 
@@ -1328,17 +1380,6 @@ mit Regierungsrat und obersten Gerichten.
 2 Die Geschäftsordnung des Landrates enthält weitere Organisations- und Verfah-
 
 rensbestimmungen.
-
-29
-
-Angenommen in der Volksabstimmung vom 28. Sept. 2014, in Kraft seit 1. Juli 2015.
-Gewährleistungsbeschluss vom 12. Juni 2017 (BBl 2017 4419 Art. 2 Bst. b 1499).
-
-19
-
-131.222.2
-
-Kantonsverfassungen
 
 3. Regierungsrat und Verwaltung
 § 71
@@ -1375,7 +1416,13 @@ im Jahresprogramm fest und legt es dem Landrat gleichzeitig mit dem Voranschlag
 zur Kenntnisnahme vor.
 4 Vorbehalten bleiben die Befugnisse der Stimmberechtigten und des Landrates.
 
+20
+
+Kanton Basel-Landschaft. Verfassung
+
 § 74
+
+131.222.2
 
 Rechtsetzung
 
@@ -1403,13 +1450,6 @@ Regierungsrat ist befugt, neue einmalige Ausgaben bis zum Betrag von
 und Voranschlag aufzunehmen.
 
 2 Er verfügt über das Finanzvermögen.
-
-20
-
-131.222.2
-
-Basel-Landschaft
-
 3 Finanzielle Beteiligungen an privatrechtlichen Unternehmungen unterstehen den Regeln
 über die Ausgabenbefugnisse, sofern sie nicht ausschliesslich der Kapitalanlage dienen.
 
@@ -1458,6 +1498,12 @@ f.
 
 verleiht das Kantonsbürgerrecht an Schweizer.
 
+21
+
+131.222.2
+
+Gewährleistung und Veröffentlichung der kantonalen Verfassungen
+
 2 Weitere Zuständigkeiten können dem Regierungsrat durch Gesetz eingeräumt wer-
 
 den.
@@ -1477,20 +1523,8 @@ dem Regierungspräsidenten übertragen werden.
 
 Kantonale Verwaltung
 
-1 Die kantonale Verwaltung besteht aus fünf Direktionen und der Landeskanzlei.30
+1 Die kantonale Verwaltung besteht aus fünf Direktionen und der Landeskanzlei.36
 2 Jedes Mitglied des Regierungsrates steht einer Direktion vor.
-
-30
-
-Angenommen in der Volksabstimmung vom 17. Juni. 2012, in Kraft seit 1. April 2014
-Gewährleistungsbeschluss vom 23. Sept. 2013 (BBl 2013 7827 Art. 1 Ziff. 3 3931).
-
-21
-
-131.222.2
-
-Kantonsverfassungen
-
 3 Die Landeskanzlei steht dem Landrat und dem Regierungsrat als allgemeine Stabsstelle zur Verfügung. Sie wird vom Landschreiber geleitet.
 4 Das
 
@@ -1520,10 +1554,24 @@ a.
 die Grundzüge der Organisation des Regierungsrates und der kantonalen
 Verwaltung;
 
-b.31 die Grundzüge des Personalrechts;
+b.37 die Grundzüge des Personalrechts;
 c.
 
+36
+37
+
+22
+
 das Verwaltungsverfahren und die Verwaltungsrechtspflege.
+
+Angenommen in der Volksabstimmung vom 17. Juni. 2012, in Kraft seit 1. April 2014
+Gewährleistungsbeschluss vom 23. Sept. 2013 (BBl 2013 7827 Art. 1 Ziff. 3 3931).
+Angenommen in der Volksabstimmung vom 23. Nov. 1997, in Kraft seit 1. April 1998.
+Gewährleistungsbeschluss vom 10. Juni 1999 (BBl 1999 5181 Art. 1 Ziff. 4 2514).
+
+Kanton Basel-Landschaft. Verfassung
+
+131.222.2
 
 2 Weitere Organisations- und Verfahrensbestimmungen sind in der Geschäftsord-
 
@@ -1539,25 +1587,8 @@ Stellung und Unabhängigkeit
 hängig.
 2 Sie leiten die Justizverwaltung. Durch Gesetz können sie zum Erlass von Ausfüh-
 
-rungsbestimmungen ermächtigt werden.32
-3 Das Kantonsgericht vertritt die Gerichte im Verkehr mit anderen Behörden.33
-
-31
-32
-33
-
-22
-
-Angenommen in der Volksabstimmung vom 23. Nov. 1997, in Kraft seit 1. April 1998.
-Gewährleistungsbeschluss vom 10. Juni 1999 (BBl 1999 5181 Art. 1 Ziff. 4 2514).
-Angenommen in der Volksabstimmung vom 10. Juni 2001, in Kraft seit 1. April 2002.
-Gewährleistungsbeschluss vom 23. Sept. 2002 (BBl 2002 6595 Art. 1 Ziff. 5 3519).
-Angenommen in der Volksabstimmung vom 10. Juni 2001, in Kraft seit 1. April 2002.
-Gewährleistungsbeschluss vom 23. Sept. 2002 (BBl 2002 6595 Art. 1 Ziff. 5 3519).
-
-131.222.2
-
-Basel-Landschaft
+rungsbestimmungen ermächtigt werden.38
+3 Das Kantonsgericht vertritt die Gerichte im Verkehr mit anderen Behörden.39
 
 § 83
 
@@ -1569,18 +1600,24 @@ a.
 
 die Friedensrichter;
 
-b.34 die Zivilkreisgerichte;
-c.35 das Kantonsgericht.
+b.40 die Zivilkreisgerichte;
+c.41 das Kantonsgericht.
 2 Das Gesetz kann bestimmte Streitigkeiten besonderen Gerichten zuweisen.
 3 Die Schiedsgerichtsbarkeit in vermögensrechtlichen Streitigkeiten wird anerkannt.
 
 Schiedsgerichtsurteile können nach Massgabe des Gesetzes an kantonale Gerichte
 weitergezogen werden.
-§ 8436
+§ 8442
 
 Strafrechtspflege
 
 1 Die Strafgerichtsbarkeit wird ausgeübt durch:
+
+38
+39
+40
+41
+42
 
 a.
 
@@ -1598,13 +1635,30 @@ d.
 
 das Kantonsgericht.
 
+Angenommen in der Volksabstimmung vom 10. Juni 2001, in Kraft seit 1. April 2002.
+Gewährleistungsbeschluss vom 23. Sept. 2002 (BBl 2002 6595 Art. 1 Ziff. 5 3519).
+Angenommen in der Volksabstimmung vom 10. Juni 2001, in Kraft seit 1. April 2002.
+Gewährleistungsbeschluss vom 23. Sept. 2002 (BBl 2002 6595 Art. 1 Ziff. 5 3519).
+Angenommen in der Volksabstimmung vom 17. Juni. 2012, in Kraft seit 1. April 2014
+Gewährleistungsbeschluss vom 23. Sept. 2013 (BBl 2013 7827 Art. 1 Ziff. 3 3931).
+Angenommen in der Volksabstimmung vom 10. Juni 2001, in Kraft seit 1. April 2002.
+Gewährleistungsbeschluss vom 23. Sept. 2002 (BBl 2002 6595 Art. 1 Ziff. 5 3519).
+Angenommen in der Volksabstimmung vom 17. Mai 2009, in Kraft seit 1. Jan. 2011.
+Gewährleistungsbeschluss vom 2. März 2011 (BBl 2011 2927 Art. 1 Ziff. 2, 2010 7945).
+
+23
+
+131.222.2
+
+Gewährleistung und Veröffentlichung der kantonalen Verfassungen
+
 2 Strafverfolgungsbehörden sind die Polizei, die Staatsanwaltschaft und die Jugend-
 
 anwaltschaft.
 3 Das Gesetz regelt die Befugnis von Verwaltungsstellen und Gemeindebehörden,
 
 Bussen auszusprechen.
-§ 8537
+§ 8543
 
 Verwaltungsgerichtsbarkeit
 
@@ -1626,31 +1680,7 @@ d.
 
 das Kantonsgericht;
 
-e.38 das Zwangsmassnahmengericht
-
-34
-35
-36
-37
-38
-
-Angenommen in der Volksabstimmung vom 17. Juni. 2012, in Kraft seit 1. April 2014
-Gewährleistungsbeschluss vom 23. Sept. 2013 (BBl 2013 7827 Art. 1 Ziff. 3 3931).
-Angenommen in der Volksabstimmung vom 10. Juni 2001, in Kraft seit 1. April 2002.
-Gewährleistungsbeschluss vom 23. Sept. 2002 (BBl 2002 6595 Art. 1 Ziff. 5 3519).
-Angenommen in der Volksabstimmung vom 17. Mai 2009, in Kraft seit 1. Jan. 2011.
-Gewährleistungsbeschluss vom 2. März 2011 (BBl 2011 2927 Art. 1 Ziff. 2, 2010 7945).
-Angenommen in der Volksabstimmung vom 10. Juni 2001, in Kraft seit 1. April 2002.
-Gewährleistungsbeschluss vom 23. Sept. 2002 (BBl 2002 6595 Art. 1 Ziff. 5 3519).
-Angenommen in der Volksabstimmung vom 28. Nov. 2010, in Kraft seit 1. Jan. 2011.
-Gewährleistungsbeschluss vom 6. März 2012 (BBl 2012 3861 Art. 1 Ziff. 3, 2011 8041).
-
-23
-
-131.222.2
-
-Kantonsverfassungen
-
+e.44 das Zwangsmassnahmengericht
 2 Über Zuständigkeitskonflikte zwischen Verwaltungsbehörden und Kantonsgericht
 
 entscheidet das Kantonsgericht.
@@ -1658,8 +1688,8 @@ entscheidet das Kantonsgericht.
 
 Verfassungsgerichtsbarkeit
 
-1 Die Verfassungsgerichtsbarkeit wird durch das Kantonsgericht ausgeübt.39
-2 Das Kantonsgericht beurteilt als Verfassungsgericht:40
+1 Die Verfassungsgerichtsbarkeit wird durch das Kantonsgericht ausgeübt.45
+2 Das Kantonsgericht beurteilt als Verfassungsgericht:46
 
 a.
 
@@ -1676,6 +1706,13 @@ Beschwerden wegen Verletzung der Gemeindeautonomie.
 
 3 Beim Verfassungsgericht können nicht angefochten werden:
 
+43
+44
+45
+46
+
+24
+
 a.
 
 Verfassungsbestimmungen und Gesetze, ausgenommen im Falle ihrer Anwendung;
@@ -1689,46 +1726,36 @@ c.
 
 die Dringlicherklärung eines Gesetzes.
 
+Angenommen in der Volksabstimmung vom 10. Juni 2001, in Kraft seit 1. April 2002.
+Gewährleistungsbeschluss vom 23. Sept. 2002 (BBl 2002 6595 Art. 1 Ziff. 5 3519).
+Angenommen in der Volksabstimmung vom 28. Nov. 2010, in Kraft seit 1. Jan. 2011.
+Gewährleistungsbeschluss vom 6. März 2012 (BBl 2012 3861 Art. 1 Ziff. 3, 2011 8041).
+Angenommen in der Volksabstimmung vom 10. Juni 2001, in Kraft seit 1. April 2002.
+Gewährleistungsbeschluss vom 23. Sept. 2002 (BBl 2002 6595 Art. 1 Ziff. 5 3519).
+Angenommen in der Volksabstimmung vom 10. Juni 2001, in Kraft seit 1. April 2002.
+Gewährleistungsbeschluss vom 23. Sept. 2002 (BBl 2002 6595 Art. 1 Ziff. 5 3519).
+
+Kanton Basel-Landschaft. Verfassung
+
 § 87
+
+131.222.2
 
 Organisation und Verfahren
 
 1 Das Gesetz regelt die Grundzüge der Organisation sowie Zuständigkeit und Ver-
 
 fahren der Gerichte. Die zuverlässige und rasche Abwicklung der Verfahren muss
-gewährleistet sein.41
+gewährleistet sein.47
 2 Ein Gericht kann in mehrere Kammern gegliedert und für mehrere Gerichtsbar-
 
 keiten eingesetzt werden.
 3 Das Kantonsgericht übt die Aufsicht über die Gerichte im Kanton aus und erstattet
 
-dem Landrat jährlich Bericht.42
+dem Landrat jährlich Bericht.48
 4 Das Gesetz regelt Voraussetzungen und Zuständigkeit für die Wahl von ausser-
 
-ordentlichen Mitgliedern der Gerichte.43
-
-39
-40
-41
-42
-43
-
-24
-
-Angenommen in der Volksabstimmung vom 10. Juni 2001, in Kraft seit 1. April 2002.
-Gewährleistungsbeschluss vom 23. Sept. 2002 (BBl 2002 6595 Art. 1 Ziff. 5 3519).
-Angenommen in der Volksabstimmung vom 10. Juni 2001, in Kraft seit 1. April 2002.
-Gewährleistungsbeschluss vom 23. Sept. 2002 (BBl 2002 6595 Art. 1 Ziff. 5 3519).
-Angenommen in der Volksabstimmung vom 10. Juni 2001, in Kraft seit 1. April 2002.
-Gewährleistungsbeschluss vom 23. Sept. 2002 (BBl 2002 6595 Art. 1 Ziff. 5 3519).
-Angenommen in der Volksabstimmung vom 10. Juni 2001, in Kraft seit 1. April 2002.
-Gewährleistungsbeschluss vom 23. Sept. 2002 (BBl 2002 6595 Art. 1 Ziff. 5 3519).
-Angenommen in der Volksabstimmung vom 10. Juni 2001, in Kraft seit 1. April 2002.
-Gewährleistungsbeschluss vom 23. Sept. 2002 (BBl 2002 6595 Art. 1 Ziff. 5 3519).
-
-131.222.2
-
-Basel-Landschaft
+ordentlichen Mitgliedern der Gerichte.49
 
 5. Ombudsman
 § 88
@@ -1755,8 +1782,28 @@ und Empfehlungen abgeben. Rechtsakte kann er weder ändern noch aufheben.
 3 Er ist befugt, Akten einzusehen und alle erforderlichen Auskünfte zu verlangen. Er
 
 unterliegt der gleichen Geheimhaltungspflicht wie die entsprechenden Behörden
-oder Mitarbeiterinnen und Mitarbeiter.44
+oder Mitarbeiterinnen und Mitarbeiter.50
 4 Er erstattet dem Landrat mindestens jährlich Bericht.
+
+47
+48
+49
+50
+
+Angenommen in der Volksabstimmung vom 10. Juni 2001, in Kraft seit 1. April 2002.
+Gewährleistungsbeschluss vom 23. Sept. 2002 (BBl 2002 6595 Art. 1 Ziff. 5 3519).
+Angenommen in der Volksabstimmung vom 10. Juni 2001, in Kraft seit 1. April 2002.
+Gewährleistungsbeschluss vom 23. Sept. 2002 (BBl 2002 6595 Art. 1 Ziff. 5 3519).
+Angenommen in der Volksabstimmung vom 10. Juni 2001, in Kraft seit 1. April 2002.
+Gewährleistungsbeschluss vom 23. Sept. 2002 (BBl 2002 6595 Art. 1 Ziff. 5 3519).
+Angenommen in der Volksabstimmung vom 23. Nov. 1997, in Kraft seit 1. April 1998.
+Gewährleistungsbeschluss vom 10. Juni 1999 (BBl 1999 5181 Art. 1 Ziff. 4 2514).
+
+25
+
+131.222.2
+
+Gewährleistung und Veröffentlichung der kantonalen Verfassungen
 
 Sechster Abschnitt: Öffentliche Aufgaben
 1. Grundsätze
@@ -1780,17 +1827,7 @@ zusammen.
 Öffentliche Sicherheit
 
 Kanton und Gemeinden gewährleisten die öffentliche Ordnung und Sicherheit.
-44
-
-Angenommen in der Volksabstimmung vom 23. Nov. 1997, in Kraft seit 1. April 1998.
-Gewährleistungsbeschluss vom 10. Juni 1999 (BBl 1999 5181 Art. 1 Ziff. 4 2514).
-
-25
-
-131.222.2
 § 93
-
-Kantonsverfassungen
 
 Katastrophenvorsorge
 
@@ -1821,6 +1858,13 @@ risch.
 2 Der Unterricht an den öffentlichen Schulen ist für Kantonseinwohner unentgeltlich.
 
 Ausnahmen bestimmt das Gesetz.
+
+26
+
+Kanton Basel-Landschaft. Verfassung
+
+131.222.2
+
 3 Der Besuch der öffentlichen Schulen soll ohne Beeinträchtigung der Glaubens- und
 
 Gewissensfreiheit möglich sein.
@@ -1849,12 +1893,6 @@ Berufs- und Erwachsenenbildung
 
 bildung der Lehrlinge.
 3 Kanton und Gemeinden fördern die Erwachsenenbildung.
-
-26
-
-131.222.2
-
-Basel-Landschaft
 
 § 98
 
@@ -1890,6 +1928,12 @@ Kultur
 1 Kanton und Gemeinden fördern das künstlerische und wissenschaftliche Schaffen
 
 sowie kulturelle Bestrebungen und Tätigkeiten.
+27
+
+131.222.2
+
+Gewährleistung und Veröffentlichung der kantonalen Verfassungen
+
 2 Sie bemühen sich, Erkenntnisse und Leistungen aus Kunst und Wissenschaft allen
 
 zugänglich zu machen.
@@ -1919,13 +1963,6 @@ hilfsbedürftige Menschen.
 2 Sie sind insbesondere bestrebt, sozialen Notlagen vorzubeugen, deren Ursachen zu
 
 beseitigen und deren Folgen zu beheben. Sie fördern die Vorkehren zur Selbsthilfe.
-
-27
-
-131.222.2
-
-Kantonsverfassungen
-
 3 Sie können Vorsorge- und Fürsorgeeinrichtungen schaffen oder unterstützen sowie
 
 die Leistungen des Bundes für die soziale Sicherheit ergänzen.
@@ -1954,48 +1991,36 @@ Invalidenhilfe die berufliche und soziale Eingliederung der Behinderten.
 
 Wohnung
 
-1 Kanton und Gemeinden können Mietzinserleichterungen gewähren.45
+1 Kanton und Gemeinden können Mietzinserleichterungen gewähren.51
+
+51
+
+28
+
+Angenommen in der Volksabstimmung vom 19. Okt. 2003, in Kraft seit 1. Nov. 2003.
+Gewährleistungsbeschluss vom 6. Okt. 2005 (BBl 2005 5995 Art. 1 Ziff. 3 2891).
+
+Kanton Basel-Landschaft. Verfassung
+
+131.222.2
+
 2 Die Gemeinden sind Wohnungsuchenden behilflich und betreuen die Obdachlosen.
 3 Der Kanton unterhält eine Schlichtungsstelle für Mietstreitigkeiten.
 
-§ 106a46
+§ 106a52
 
-Förderung des selbst genutzten Wohneigentums und des gemeinnützigen Wohnungsbaus47
+Förderung des selbst genutzten Wohneigentums und des gemeinnützigen Wohnungsbaus53
 
 1 Der Kanton fördert den Wohnungsbau, den Erwerb von Wohneigentum, das von
 
 natürlichen Personen selbst genutzt wird, sowie die Bereitstellung von Wohnraum
 durch gemeinnützige Wohnbauträger. Dabei richtet er sich nach dem Grundsatz der
 haushälterischen Nutzung des Bodens durch verdichtetes Bauen und fördert das
-altersgerechte Wohnen.48
+altersgerechte Wohnen.54
 2 Für gemeinnützige Wohnbauträger erlässt er insbesondere Vorschriften für Anreize
 
 zum Bau oder Erwerb von preisgünstigem Wohnraum im Kanton sowie zur Finanzierung von Wohnraumerneuerung im Kanton, namentlich im Energiespar- und
-Umweltschutzbereich.49
-
-45
-46
-47
-48
-49
-
-28
-
-Angenommen in der Volksabstimmung vom 19. Okt. 2003, in Kraft seit 1. Nov. 2003.
-Gewährleistungsbeschluss vom 6. Okt. 2005 (BBl 2005 5995 Art. 1 Ziff. 3 2891).
-Angenommen in der Volksabstimmung vom 19. Okt. 2003, in Kraft seit 1. Nov. 2003.
-Gewährleistungsbeschluss vom 6. Okt. 2005 (BBl 2005 5995 Art. 1 Ziff. 3 2891).
-Angenommen in der Volksabstimmung vom 9. Febr. 2014, in Kraft seit 1. März 2014.
-Gewährleistungsbeschluss vom 11. März 2015 (BBl 2015 3035 Art. 1 Ziff. 5, 2014 9091).
-Angenommen in der Volksabstimmung vom 9. Febr. 2014, in Kraft seit 1. März 2014.
-Gewährleistungsbeschluss vom 11. März 2015 (BBl 2015 3035 Art. 1 Ziff. 5, 2014 9091).
-Angenommen in der Volksabstimmung vom 9. Febr. 2014, in Kraft seit 1. März 2014.
-Gewährleistungsbeschluss vom 11. März 2015 (BBl 2015 3035 Art. 1 Ziff. 5, 2014 9091).
-
-131.222.2
-
-Basel-Landschaft
-
+Umweltschutzbereich.55
 3 Er erlässt insbesondere Vorschriften über Erleichterungen bei erstmaligem Erwerb
 
 von selbst genutztem Wohneigentum im Kanton sowie Erleichterungen für selbst
@@ -2005,10 +2030,10 @@ investierte Vermögen in einem dauerhaften Missverhältnis zu den LiegenschaftsU
 
 reize zur Bildung von gebundenen Sparrücklagen, die dem erstmaligen entgeltlichen
 Erwerb von Wohneigentum im Kanton sowie der Finanzierung von Energiespar- und
-Umweltschutzmassnahmen an bestehendem Wohneigentum im Kanton dienen.50
+Umweltschutzmassnahmen an bestehendem Wohneigentum im Kanton dienen.56
 5 Er erlässt insbesondere Vorschriften über die massvolle Festsetzung der Eigenmiet-
 
-werte.51
+werte.57
 § 107
 
 Familie, Jugend, Alter
@@ -2017,7 +2042,33 @@ Familie, Jugend, Alter
 2 Sie nehmen sich in Zusammenarbeit mit privaten Organisationen der Belange von
 
 Jugend und Alter an.
+
+52
+53
+54
+55
+56
+57
+
+Angenommen in der Volksabstimmung vom 19. Okt. 2003, in Kraft seit 1. Nov. 2003.
+Gewährleistungsbeschluss vom 6. Okt. 2005 (BBl 2005 5995 Art. 1 Ziff. 3 2891).
+Angenommen in der Volksabstimmung vom 9. Febr. 2014, in Kraft seit 1. März 2014.
+Gewährleistungsbeschluss vom 11. März 2015 (BBl 2015 3035 Art. 1 Ziff. 5, 2014 9091).
+Angenommen in der Volksabstimmung vom 9. Febr. 2014, in Kraft seit 1. März 2014.
+Gewährleistungsbeschluss vom 11. März 2015 (BBl 2015 3035 Art. 1 Ziff. 5, 2014 9091).
+Angenommen in der Volksabstimmung vom 9. Febr. 2014, in Kraft seit 1. März 2014.
+Gewährleistungsbeschluss vom 11. März 2015 (BBl 2015 3035 Art. 1 Ziff. 5, 2014 9091).
+Angenommen in der Volksabstimmung vom 9. Febr. 2014, in Kraft seit 1. März 2014.
+Gewährleistungsbeschluss vom 11. März 2015 (BBl 2015 3035 Art. 1 Ziff. 5, 2014 9091).
+Angenommen in der Volksabstimmung vom 9. Febr. 2014, in Kraft seit 1. März 2014.
+Gewährleistungsbeschluss vom 11. März 2015 (BBl 2015 3035 Art. 1 Ziff. 5, 2014 9091).
+
+29
+
+131.222.2
 § 108
+
+Gewährleistung und Veröffentlichung der kantonalen Verfassungen
 
 Ausländer
 
@@ -2043,20 +2094,7 @@ risch.
 kerung und sorgt für die öffentliche Hygiene.
 4 Er überwacht und koordiniert das Gesundheitswesen.
 
-50
-51
-
-Angenommen in der Volksabstimmung vom 9. Febr. 2014, in Kraft seit 1. März 2014.
-Gewährleistungsbeschluss vom 11. März 2015 (BBl 2015 3035 Art. 1 Ziff. 5, 2014 9091).
-Angenommen in der Volksabstimmung vom 9. Febr. 2014, in Kraft seit 1. März 2014.
-Gewährleistungsbeschluss vom 11. März 2015 (BBl 2015 3035 Art. 1 Ziff. 5, 2014 9091).
-
-29
-
-131.222.2
 § 111
-
-Kantonsverfassungen
 
 Aufgaben
 
@@ -2086,6 +2124,12 @@ schen den Naturkräften und ihrer Erneuerungsfähigkeit einerseits sowie ihrer B
 2 Sie schützen den Menschen und seine natürliche Umwelt vor schädlichen und läs-
 
 tigen Einwirkungen.
+30
+
+Kanton Basel-Landschaft. Verfassung
+
+131.222.2
+
 3 Namentlich sind Erde, Luft und Wasser rein zu halten, die Schönheit und Eigenart
 
 der Landschaft zu bewahren, die Tier- und Pflanzenwelt mit ausreichenden Lebensräumen zu schützen und der Lärm einzudämmen.
@@ -2111,13 +2155,6 @@ lung des regionalen Wasserbedarfs. Er kann diese Aufgabe Dritten übertragen.
 2 Den Gemeinden obliegt die Wasserversorgung in ihrem Gebiet. Sie sind insbeson-
 
 dere für die Wasserverteilung verantwortlich.
-
-30
-
-131.222.2
-
-Basel-Landschaft
-
 § 115
 
 Energieversorgung
@@ -2130,7 +2167,7 @@ Verwendung.
 
 2 Der Kanton erlässt ein Konzept, das die Grundsätze der kantonalen Energiepolitik
 
-enthält. Er wirkt darauf hin, dass auf dem Kantonsgebiet oder in dessen Nachbarschaft keine Atomkraftwerke nach dem Prinzip der Kernspaltung, Aufbereitungsanlagen für Kernbrennstoffe und Lagerstätten für mittel- und hochradioaktive Rückstände errichtet werden.52
+enthält. Er wirkt darauf hin, dass auf dem Kantonsgebiet oder in dessen Nachbarschaft keine Atomkraftwerke nach dem Prinzip der Kernspaltung, Aufbereitungsanlagen für Kernbrennstoffe und Lagerstätten für mittel- und hochradioaktive Rückstände errichtet werden.58
 3 Kanton und Gemeinden können sich an Anlagen der Energieversorgung beteiligen
 
 und nötigenfalls solche Anlagen selbst erstellen und betreiben.
@@ -2143,6 +2180,20 @@ Raumplanung
 1 Kanton und Gemeinden stellen die geordnete Besiedlung des Landes, die zweck-
 
 mässige Nutzung des Bodens und die Erhaltung von Erholungsraum sicher.
+
+58
+
+Satz 2 Abs. 2 wurde nur unter Vorbehalt von Art. 24quinquies der alten BV (AS 1957 1027)
+und der darauf beruhenden Bundesgesetzgebung gewährleistet (Art. 1 des BB vom
+11. Juni 1986 – BBl 1986 II 681). Dieser Bestimmung entspricht heute Art. 90 der BV
+vom 18. April 1999 (SR 101).
+
+31
+
+131.222.2
+
+Gewährleistung und Veröffentlichung der kantonalen Verfassungen
+
 2 Der Kanton erlässt Richtpläne, welche die Planungsziele des Kantons oder einer
 
 Region darstellen und die Planungsmassnahmen von Kanton und Gemeinden aufeinander abstimmen, sowie Detailpläne zur Verwirklichung der Planungsziele.
@@ -2169,25 +2220,11 @@ wirken überdies bei der Bereinigung mit.
 Öffentliche Sachen
 
 1 Der Kanton stellt Vorschriften über die öffentlichen Sachen auf.
-
-52
-
-Satz 2 Abs. 2 wurde nur unter Vorbehalt von Art. 24quinquies der alten BV (AS 1957 1027)
-und der darauf beruhenden Bundesgesetzgebung gewährleistet (Art. 1 des BB vom
-11. Juni 1986 – BBl 1986 II 681). Dieser Bestimmung entspricht heute Art. 90 der BV
-vom 18. April 1999 (SR 101).
-
-31
-
-131.222.2
-
-Kantonsverfassungen
-
 2 Er übt die Hoheit über Gewässer und Kantonsstrassen aus.
 3 Der Kanton kann im Gesetz Parkierungserleichterungen für gewerblich genutzte
 
 Fahrzeuge vorsehen, die für alle Gemeinde- und Kantonsstrassen gelten; er regelt die
-Gebührenerhebung.53
+Gebührenerhebung.59
 § 119
 
 Bau- und Vermessungswesen
@@ -2204,6 +2241,17 @@ Verkehrswesen
 
 kehrsordnung.
 3 Der Kanton fördert zusammen mit den Gemeinden den öffentlichen Verkehr.
+
+59
+
+32
+
+Angenommen in der Volksabstimmung vom 18. Mai 2014, in Kraft seit 1. Juli 2015.
+Gewährleistungsbeschluss vom 12. Juni 2017 (BBl 2017 4419 Art. 2 Bst. a 1499).
+
+Kanton Basel-Landschaft. Verfassung
+
+131.222.2
 
 8. Wirtschaft
 § 121
@@ -2236,17 +2284,6 @@ Landwirtschaft
 Bauernstandes sowie einer leistungsfähigen Landwirtschaft.
 2 Er fördert und unterstützt insbesondere:
 
-53
-
-32
-
-Angenommen in der Volksabstimmung vom 18. Mai 2014, in Kraft seit 1. Juli 2015.
-Gewährleistungsbeschluss vom 12. Juni 2017 (BBl 2017 4419 Art. 2 Bst. a 1499).
-
-131.222.2
-
-Basel-Landschaft
-
 a.
 
 das bäuerliche Bildungs-, Beratungs- und Versuchswesen;
@@ -2272,7 +2309,7 @@ f.
 
 die Kreditbeschaffung und das Versicherungswesen.
 
-§ 12454
+§ 12460
 
 Wald
 
@@ -2282,6 +2319,18 @@ erfüllen kann.
 1
 
 2 Der Kanton unterstützt zusammen mit den Einwohnergemeinden die Waldwirtschaft. Sie sorgen dafür, dass die Waldbewirtschaftung das Gemeinwohl berücksichtigt.
+
+60
+
+Angenommen in der Volksabstimmung vom 27. Sept. 1998, in Kraft seit 1. Jan. 1999.
+Gewährleistungsbeschluss vom 10. Juni 1999 (BBl 1999 5181 Art. 1 Ziff. 4 2514).
+
+33
+
+131.222.2
+
+Gewährleistung und Veröffentlichung der kantonalen Verfassungen
+
 3 Die Einwohnergemeinden üben die Aufsicht über den Wald im Rahmen der Gebietshoheit aus.
 
 § 125
@@ -2308,18 +2357,7 @@ Kantonalbank
 
 Der Kanton unterhält eine Kantonalbank, die namentlich der Mittelbeschaffung und
 der Förderung der wirtschaftlichen und sozialen Entwicklung dient.
-
-54
-
-Angenommen in der Volksabstimmung vom 27. Sept. 1998, in Kraft seit 1. Jan. 1999.
-Gewährleistungsbeschluss vom 10. Juni 1999 (BBl 1999 5181 Art. 1 Ziff. 4 2514).
-
-33
-
-131.222.2
-§ 127a55
-
-Kantonsverfassungen
+§ 127a61
 
 Rheinhäfen
 
@@ -2345,6 +2383,18 @@ Auf die Dauer soll er ausgeglichen sein.
 2 Kanton und Gemeinden sorgen für eine auf die öffentlichen Aufgaben abgestimmte
 
 Finanzplanung.
+
+61
+
+34
+
+Angenommen in der Volksabstimmung vom 6. Dez. 1992, in Kraft seit 1. Aug. 1993.
+Gewährleistungsbeschluss vom 14. Dez. 1993 (BBl 1993 IV 599 Art. 1 Ziff. 6 II 180).
+
+Kanton Basel-Landschaft. Verfassung
+
+131.222.2
+
 3 Alle Aufgaben und Ausgaben sind vor der entsprechenden Beschlussfassung und in
 
 der Folge periodisch auf ihre Notwendigkeit und Zweckmässigkeit sowie auf ihre
@@ -2383,10 +2433,6 @@ Kantonale Steuern
 
 1 Der Kanton erhebt:
 
-55
-
-34
-
 a.
 
 Einkommens- und Vermögenssteuern von den natürlichen Personen;
@@ -2394,13 +2440,6 @@ Einkommens- und Vermögenssteuern von den natürlichen Personen;
 b.
 
 Ertrags- und Kapitalsteuern von den juristischen Personen;
-
-Angenommen in der Volksabstimmung vom 6. Dez. 1992, in Kraft seit 1. Aug. 1993.
-Gewährleistungsbeschluss vom 14. Dez. 1993 (BBl 1993 IV 599 Art. 1 Ziff. 6 II 180).
-
-131.222.2
-
-Basel-Landschaft
 
 c.
 
@@ -2422,8 +2461,11 @@ g.
 
 Motorfahrzeugsteuern;
 
-h.56 Abgaben auf Spielautomaten, Spiellokale und Spielbanken;
-i.57 Gasttaxen.
+h.62
+
+Abgaben auf Spielautomaten, Spiellokale und Spielbanken;
+
+i.63 Gasttaxen.
 2 Die Einführung neuer kantonaler Steuern bedarf einer Verfassungsänderung. Diese ist
 gleichzeitig mit den gesetzlichen Ausführungsbestimmungen dem Volk vorzulegen.
 
@@ -2433,6 +2475,9 @@ Gemeindesteuern
 
 1 Die Gemeinden erheben:
 
+62
+63
+
 a.
 
 Einkommens- und Vermögenssteuern von den natürlichen Personen;
@@ -2440,6 +2485,17 @@ Einkommens- und Vermögenssteuern von den natürlichen Personen;
 b.
 
 Ertrags- und Kapitalsteuern von den juristischen Personen.
+
+Angenommen in der Volksabstimmung vom 24. Sept. 2000, in Kraft seit 1. Jan. 2001.
+Gewährleistungsbeschluss vom 11. Dez. 2001 (BBl 2001 6542 Art. 1 Ziff. 5 4879).
+Angenommen in der Volksabstimmung vom 3. März 2013, in Kraft seit 1. Jan. 2014.
+Gewährleistungsbeschluss vom 24. Sept. 2014 (BBl 2014 7859 Art. 1 Ziff. 5 3723).
+
+35
+
+131.222.2
+
+Gewährleistung und Veröffentlichung der kantonalen Verfassungen
 
 2 Sie erheben diese Steuern nach kantonalem Recht. Sie setzen den Steuerfuss inner-
 
@@ -2481,9 +2537,6 @@ unter Vorbehalt gesetzlicher Steuerbefreiung in besonderen Fällen.
 
 2 Steuerlich zu begünstigen sind insbesondere:
 
-56
-57
-
 a.
 
 die Familie sowie Personen mit Unterstützungspflichten;
@@ -2492,24 +2545,14 @@ b.
 
 die Selbstvorsorge, namentlich eine angemessene Vermögensbildung;
 
-Angenommen in der Volksabstimmung vom 24. Sept. 2000, in Kraft seit 1. Jan. 2001.
-Gewährleistungsbeschluss vom 11. Dez. 2001 (BBl 2001 6542 Art. 1 Ziff. 5 4879).
-Angenommen in der Volksabstimmung vom 3. März 2013, in Kraft seit 1. Jan. 2014.
-Gewährleistungsbeschluss vom 24. Sept. 2014 (BBl 2014 7859 Art. 1 Ziff. 5 3723).
-
-35
-
-131.222.2
 c.
-
-Kantonsverfassungen
 
 das selbstgenutzte Wohnungseigentum.
 
 3 Steuerhinterziehung und Steuerbetrug sind mit wirksamen Sanktionen zu bekämp-
 
 fen.
-§ 133a58
+§ 133a64
 
 Einfaches, leicht verständliches und nachvollziehbares Steuergesetz
 
@@ -2528,7 +2571,19 @@ Finanzausgleich und Steueranteile der Gemeinden
 2 Durch
 
 den Finanzausgleich sollen ausgewogene Verhältnisse in der Steuerbelastung sowie in den Leistungen der Gemeinden erreicht werden.
+
+64
+
+36
+
+Angenommen in der Volksabstimmung vom 27. Nov. 2011, in Kraft seit 28. Nov. 2011.
+Gewährleistungsbeschluss vom 11. März 2013 (BBl 2013 2619 Art. 1 Ziff. 2, 2013 195).
+
+Kanton Basel-Landschaft. Verfassung
+
 § 135
+
+131.222.2
 
 Gesetzesgrundlage
 
@@ -2561,18 +2616,6 @@ und Änderung der Kirchenverfassungen bedürfen der Zustimmung der
 Mehrheit der stimmenden Kirchenglieder und unterliegen der Genehmigung des
 Regierungsrates. Diese wird erteilt, wenn nicht Bundesrecht oder kantonales Recht
 entgegensteht.
-
-58
-
-36
-
-Angenommen in der Volksabstimmung vom 27. Nov. 2011, in Kraft seit 28. Nov. 2011.
-Gewährleistungsbeschluss vom 11. März 2013 (BBl 2013 2619 Art. 1 Ziff. 2, 2013 195).
-
-131.222.2
-
-Basel-Landschaft
-
 § 138
 
 Zugehörigkeit zu einer Landeskirche, Stimm- und Wahlrecht
@@ -2599,7 +2642,13 @@ persönlichkeit.
 3 Die Kirchenverfassungen bestimmen Stellung und Organisation der Kirchgemein-
 
 den. Sie ordnen das Verfahren bei Vereinigung und Teilung.
+
+37
+
+131.222.2
 § 140
+
+Gewährleistung und Veröffentlichung der kantonalen Verfassungen
 
 Finanzwesen
 
@@ -2638,11 +2687,6 @@ Bistum
 Die römisch-katholische Bevölkerung des Kantons gehört dem Bistum Basel an. Das
 Verhältnis zwischen Kanton und Bistum richtet sich nach den Vereinbarungen der
 Diözesankantone mit der päpstlichen Kurie.
-37
-
-131.222.2
-
-Kantonsverfassungen
 
 Neunter Abschnitt: Revision der Verfassung
 § 143
@@ -2663,6 +2707,13 @@ Totalrevision
 
 nach den Bestimmungen über die Landratswahlen gewählt wird. Die Vorschriften
 über die Unvereinbarkeit und die Amtsdauer finden keine Anwendung.
+
+38
+
+Kanton Basel-Landschaft. Verfassung
+
+131.222.2
+
 3 Die total revidierte Verfassung kann als Ganzes oder in Teilen, gleichzeitig oder
 
 zeitlich gestaffelt, vorgelegt werden.
@@ -2691,24 +2742,13 @@ durch die Bundesversammlung am darauffolgenden 1. Januar in Kraft.
 
 Aufhebung bisherigen Rechts
 
-1 Die Staatsverfassung des Kantons Basel-Landschaft vom 4. April 189259 ist aufge-
+1 Die Staatsverfassung des Kantons Basel-Landschaft vom 4. April 189265 ist aufge-
 
 hoben.
 2 Bestimmungen,
 
 welche der vorliegenden Verfassung inhaltlich widersprechen,
 treten ausser Kraft.
-
-59
-
-38
-
-[GS 14 177]
-
-131.222.2
-
-Basel-Landschaft
-
 § 148
 
 Beschränkte Weitergeltung bisherigen Rechts
@@ -2725,7 +2765,17 @@ nur auf dem Wege der Gesetzgebung geändert werden.
 Erlass neuen Rechts
 
 Ist neues Recht zu erlassen, so hat dies ohne Verzug zu geschehen.
+
+65
+
+[GS 14 177]
+
+39
+
+131.222.2
 § 150
+
+Gewährleistung und Veröffentlichung der kantonalen Verfassungen
 
 Fakultatives Referendum
 
@@ -2770,19 +2820,25 @@ Sozialversicherungssachen.
 Verfassungsrechtliche Grundlage
 
 Bestimmungen über die Erfüllung öffentlicher Aufgaben, die einer verfassungsmässigen Grundlage gemäss § 90 entbehren, bleiben bis zu ihrer Änderung in Kraft.
-
-39
-
-131.222.2
-§ 15560
-
-Kantonsverfassungen
+§ 15566
 
 Vermögensausscheidung betreffend das Laufental
 
 Entstehen dem Kanton Basel-Landschaft aus der Vermögensausscheidung mit dem
 Kanton Bern betreffend das Laufental Ausgaben, so gelten diese als endgültig bewilligt.
-§ 15661
+
+66
+
+40
+
+Angenommen in der Volksabstimmung vom 22. Sept. 1991, in Kraft seit 1. Jan. 1994.
+Gewährleistungsbeschluss vom 9. Juni 1993 (BBl 1993 II 1129 I 1029).
+
+Kanton Basel-Landschaft. Verfassung
+
+§ 15667
+
+131.222.2
 
 Verkürzung der Amtsperiode infolge Umstellung auf das
 Staatsanwaltschaftsmodell
@@ -2797,33 +2853,30 @@ b.
 
 Leiterin oder Leiter des besonderes Untersuchungsrichteramtes.
 
-§ 15762
+§ 15768
 
 Amtsperiode des Verfahrensgerichts in Strafsachen
 
 Die Amtsperiode 2010–2014 des Präsidiums und der übrigen Mitglieder des Verfahrensgerichts in Strafsachen endet, sobald sämtliche Rechtsmittelverfahren im Sinne
-von Artikel 453 Absatz 1 der Schweizerischen Strafprozessordnung63 abgeschlossen
+von Artikel 453 Absatz 1 der Schweizerischen Strafprozessordnung69 abgeschlossen
 sind. Danach ist das Kantonsgericht, Abteilung Strafrecht, die Nachfolgebehörde des
 Verfahrensgerichts in Strafsachen, sofern das Bundesrecht nicht eine andere Zuständigkeit vorsieht.
 
-60
-61
-62
-63
+67
+68
+69
 
-40
-
-Angenommen in der Volksabstimmung vom 22. Sept. 1991, in Kraft seit 1. Jan. 1994.
-Gewährleistungsbeschluss vom 9. Juni 1993 (BBl 1993 II 1129 I 1029).
 Angenommen in der Volksabstimmung vom 17. Mai 2009, in Kraft seit 1. Jan. 2011.
 Gewährleistungsbeschluss vom 2. März 2011 (BBl 2011 2927 Art. 1 Ziff. 2, 2010 7945).
 Angenommen in der Volksabstimmung vom 17. Mai 2009, in Kraft seit 1. Jan. 2011.
 Gewährleistungsbeschluss vom 2. März 2011 (BBl 2011 2927 Art. 1 Ziff. 2, 2010 7945).
 SR 312.0
 
+41
+
 131.222.2
 
-Basel-Landschaft
+Gewährleistung und Veröffentlichung der kantonalen Verfassungen
 
 Sachregister
 Die Zahlen verweisen auf die Paragraphen und Paragraphenteile der Verfassung
@@ -2873,6 +2926,8 @@ Ausländer 671f
 – Verleihung des Kantonsbürgerrechtes an
 Schweizer 771f
 
+42
+
 Dekrete als ausführende Bestimmung des
 Landrates 633
 Delegationsverbot vom Gesetzgeber auf
@@ -2904,22 +2959,23 @@ Freiheitsrechte
 Gasttaxe 1311i
 Gemeinde 44–49
 – Amtszeitbeschränkung für Gemeindebehörden 26 3
-– Aufgaben 44
+– Aufgaben 44, 47a
 – Begriff 441
 – Bürgergemeinden
 – Aufgaben 443
 – Gründung und Vereinigung 463, 4
 – Einwohnergemeinden 44, 46, 47
+– Grundsätze der Aufgabenzuordnung 47a
 – Initiativbegehren 285
 – Mitwirkung im Kanton 49
-– Organisation 45, 47
-– Selbständigkeit 45
+– Organisation 45, 47, 47a
+– Selbständigkeit/Gemeindeautonomie 45,
+47a
+
+Kanton Basel-Landschaft. Verfassung
+
 – Wahl der Organe 26
 – Zusammenarbeit 48
-
-41
-
-131.222.2
 – Zusammenschluss, Aufteilung, Grenzänderung und Grenzbereinigung 46
 Gerichte
 – Amtsperiode 53
@@ -2972,13 +3028,10 @@ Kirchen
 – Selbständigkeit 137
 – Zugehörigkeit 138
 – Religionsgemeinschaften
+
+131.222.2
 – Anerkennung 1363
 – Kantonsgericht 841a
-
-42
-
-Kantonsverfassungen
-
 Kirchgemeinden
 – Beschwerderecht beim Verwaltungsgericht 1413
 – Gliederung 1391
@@ -3030,11 +3083,13 @@ Vorbereitung von Erlassen und Beschlüssen des Landrates 341
 – Vernehmlassung politischer Parteien 342,
 351
 Natur- und Heimatschutz 102
+
+43
+
+131.222.2
+
 Obdachlose Betreuung durch die
 Gemeinden 1062
-
-Basel-Landschaft
-
 Öffentliche Aufgaben
 – Verfassungsrechtliche Grundlage 90, 154
 – Zusammenarbeit mit den Gemeinden 91
@@ -3084,10 +3139,12 @@ Rechtsschutz
 öffentlicher Aufgaben 80
 – der Kirchenglieder und Kirchgemeinden
 1413
+
+44
+
+Kantonsverfassungen
+
 s. auch Gerichte. Ombudsman
-
-131.222.2
-
 Referendum s. Finanzreferendum.
 Volksabstimmungen
 Regalrechte 126
@@ -3137,9 +3194,7 @@ Staatsaufgaben 90–128
 Staatsgewalt 2
 Staatsrechnung s. Voranschlag
 
-43
-
-131.222.2
+Kanton Basel-Landschaft. Verfassung
 
 Staatsverträge
 – Abschluss 771d
@@ -3195,10 +3250,7 @@ Verwaltung
 – Verwaltungsbezirke 41
 – Verwaltungsgerichtsbarkeit s. Gerichte
 
-44
-
-Kantonsverfassungen
-
+131.222.2
 – Verwaltungsrechtspflege, Regelung durch
 Gesetz 811c
 – Zweckverbände, Beteiligung 802
@@ -3243,6 +3295,14 @@ Wohnung 106
 – Wohneigentum Förderung 106a
 Zivilgerichtskreise 42, 432,3
 Zivilkreisgerichte 251c, 432, 831b
-Zusammenarbeit interkantonale und
-regionale 3
+Zusammenarbeit interkantonale, regionale
+und zwischen den Gemeinden 3, 48
 Zwangsmassnahmengericht 841c, 851e
+
+45
+
+131.222.2
+
+46
+
+Kantonsverfassungen
