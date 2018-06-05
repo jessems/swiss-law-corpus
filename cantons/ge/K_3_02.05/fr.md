@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 3 02.05"
 title: "Règlement sur les techniciens-dentistes"
 lang: "fr"
-version: "2014-05-15"
-source: "https://www.lexfind.ch/tolv/179072/fr"
+version: "2018-06-06"
+source: "https://www.lexfind.ch/tolv/179073/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31763"
 format: "pdf"
 ---
@@ -66,12 +66,15 @@ Entrée en vigueur
 18.05.2010
 12.10.2011
 15.05.2014
+30.05.2018
 
 18.05.2010
 20.10.2011
 15.05.2014
+06.06.2018
 
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (1, 3/2)
 2. n. : (d. : 8-9 >> 9-10) 8
 3. n.t. : rectification selon 7C/1, B 2 05 (1, 3/2)
+4. n.t. : 7
