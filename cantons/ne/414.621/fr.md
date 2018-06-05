@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "414.621"
 title: "Arrêté concernant l'indemnisation des délégués chargés de la surveillance des apprentissages"
 lang: "fr"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/60076/fr"
+version: "2018-06-06"
+source: "https://www.lexfind.ch/tolv/60077/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11368"
 format: "pdf"
 ---
@@ -19,49 +19,50 @@ concernant l'indemnisation des délégués chargés de la
 surveillance des apprentissages
 
 Etat au
-er
-1 août 2013
+6 juin 2018
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi cantonale sur la formation professionnelle, du 23 juin 19811);
 vu le règlement d'application de la loi cantonale sur la formation
 professionnelle, du 14 juin 19822);
-sur la proposition du conseiller d'Etat, chef du Département de l'instruction
-publique et des affaires culturelles,
+sur la proposition de la conseillère d'Etat, cheffe du Département de
+l'éducation et de la famille3),
 arrête:
 
 Visites
 d'entreprises
 
-Article premier 1Les délégués professionnels désignés par leurs
-associations respectives, qui accompagnent les inspecteurs cantonaux lors de
-la visite d'une entreprise en vue de la délivrance de l'autorisation de former des
-apprentis, perçoivent:
-a) une indemnité de 20 francs pour chaque heure effective consacrée à la
+Article premier4) 1Les délégué-e-s chargé-e-s de la surveillance des
+apprentissages (ci-après: délégué-e-s professionnel-le-s) désigné-e-s par leurs
+associations respectives, qui accompagnent le ou la responsable cantonal-e
+lors de la visite d'une entreprise en vue de la délivrance de l'autorisation de
+former des personnes en formation, perçoivent:
+a) une indemnité de 30 francs pour chaque heure effective consacrée à la
 visite d'une entreprise;
-b) une indemnité de déplacement égale au prix d'un billet de 2e classe des
-entreprises de transports publics;
-c) une indemnité kilométrique fixée à l'article 6 du règlement transitoire
+b) les indemnités de subsistance et de transport prévues dans le règlement
 concernant les indemnités versées aux titulaires de fonctions publiques, du
-18 décembre 19963);
-d) une indemnité de 25 francs pour chaque repas effectivement pris hors du
-domicile.
+20 décembre 20025).
 2
 
-Demeurent réservées les dispositions relatives aux titulaires d'une fonction
-publique fédérale, cantonale ou communale prévues à l'article 4 de l'arrêté du
-Conseil d'Etat concernant les indemnités de présence et de déplacement des
-membres des commissions administratives, consultatives, d'examens ou
-d'experts, du 26 décembre 19724).
-Visites
-d'apprentis
+Abrogé.
 
-Art. 2 Les délégués chargés de la surveillance des apprentis perçoivent:
-a) une indemnité de 20 francs pour chaque heure effective, mais au maximum
-de 160 francs la journée, temps de déplacement compris;
-b) une indemnité de déplacement égale au prix d'un billet de 2e classe des
-entreprises de transports publics;
+Visites de
+personnes en
+formation
 
+Art. 26) Les délégué-e-s professionnel-le-s qui accompagnent les conseillerère-s en formation professionnelle perçoivent:
+a) une indemnité de 30 francs pour chaque heure effective consacrée à la
+visite de personnes en formation, mais au maximum de 240 francs la
+journée, temps de déplacement compris;
+b) les indemnités de subsistance et de transport prévues dans le règlement
+concernant les indemnités versées aux titulaires de fonctions publiques, du
+20 décembre 2002.
+
+Titulaire d’une
+fonction publique
+
+Art. 37) 1Lorsque les visites prévues aux articles 1 et 2 sont effectuées par un
+titulaire d’une fonction publique une indemnité, au sens du présent arrêté, n’est
 o
 
 FO 2001 N 28
@@ -70,20 +71,30 @@ RSN 414.10
 2)
 RSN 414.110
 3)
-RSN 152.511.2
+Teneur selon A du 6 juin 2018 (FO 2018 N° 23) avec effet immédiat
 4)
-RSN 152.72
+Teneur selon A du 6 juin 2018 (FO 2018 N° 23) avec effet immédiat
+5)
+RSN 152.511.2
+6)
+Teneur selon A du 6 juin 2018 (FO 2018 N° 23) avec effet immédiat
+7)
+er
+Teneur selon A du 25 mai 2005 (FO 2005 N° 40) avec effet rétroactif au 1 janvier 2005 et A
+du 6 juin 2018 (FO 2018 N° 23) avec effet immédiat
 
 1
 
 414.621
-c) une indemnité kilométrique fixée à l'article 6 du règlement transitoire
-concernant les indemnités versées aux titulaires de fonctions publiques, du
-18 décembre 1996;
-d) une indemnité de 25 francs pour chaque repas effectivement pris hors de
-leur domicile.
-Art. 35) Les indemnités prévues à l'article 2 sont versées par l'Etat aux
-délégués qui accompagnent les inspecteurs cantonaux d'apprentissage.
+due qu’aux conditions fixées à l’article 4 de l'arrêté du Conseil d'Etat
+concernant les indemnités de présence et de déplacement des membres des
+commissions administratives, consultatives, d'examens ou d'experts, du 26
+décembre 19728).
+2
+
+Les indemnités de subsistance et de transport sont celles prévues dans le
+règlement concernant les indemnités versées aux titulaires de fonctions
+publiques.
 Contrôle de la
 formation
 
@@ -100,29 +111,27 @@ Cette indemnité est à la charge de la partie qui a demandé le contrôle.
 Abrogation
 
 Art. 5 Le présent arrêté abroge celui du 18 octobre 1989 concernant le même
-objet6).
+objet9).
 
 Dispositions
 finales
 
-Art. 67) 1Le Département de l'éducation et de la famille est chargé de
+Art. 610) 1Le Département de l'éducation et de la famille est chargé de
 l'application du présent arrêté qui entre en vigueur au 1er mai 2001.
 2
 
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-5)
-6)
-7)
+8)
 
-2
-
-er
-
-Teneur selon A du 25 mai 2005 (FO 2005 N° 40) avec effet rétroactif au 1 janvier 2005
+RSN 152.72
 RLN XIV 327
+10)
 La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
 attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
 er
 (FO 2013 N° 31), avec effet au 1 août 2013.
+9)
+
+2
