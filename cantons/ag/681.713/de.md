@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "681.713"
 title: "Reglement über die Vergütung der Geschäftsleitung der Aargauischen Kantonalbank"
 lang: "de"
-version: "2016-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/681.713/versions/2356/show_as_json"
+version: "2018-06-12"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/681.713/versions/2646/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1780"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Reglement<br>über die Vergütung der Geschäftsleitung der Aargauischen Kantonalbank
 
-Vom 19.11.2015 (Stand 01.01.2016)
+Vom 19.11.2015 (Stand 12.06.2018)
 
 Der Bankrat der Aargauischen Kantonalbank,
 
@@ -46,13 +46,13 @@ erlässt folgendes Reglement:
 
 ###### § 3 Die oder der Vorsitzende der Geschäftsleitung
 
-<sup>1</sup> Der Bruttolohn der oder des Vorsitzenden der Geschäftsleitung besteht aus einem festen Salär, welches das Doppelte des Bruttolohns eines Mitglieds des Regierungsrats nicht übersteigt.
+<sup>1</sup> Der Bruttolohn der oder des Vorsitzenden der Geschäftsleitung besteht aus einem festen Salär sowie allenfalls aus einem variablen Salär und übersteigt insgesamt nicht das Doppelte des Bruttolohns eines Mitglieds des Regierungsrats. \*
 
 <sup>2</sup> Die oder der Vorsitzende der Geschäftsleitung beantragt dem Personal- und Vergütungsausschuss des Bankrats das feste und das variable Salär der übrigen Mitglieder der Geschäftsleitung.
 
 ###### § 4 Die übrigen Mitglieder der Geschäftsleitung
 
-<sup>1</sup> Das feste Salär der übrigen Mitglieder der Geschäftsleitung beträgt je nach Funktion zwischen der Hälfte und drei Vierteln des Bruttolohns des Vorsitzenden der Geschäftsleitung.
+<sup>1</sup> Das feste Salär der übrigen Mitglieder der Geschäftsleitung beträgt je nach Funktion zwischen der Hälfte und drei Vierteln des maximal zulässigen Bruttolohns des Vorsitzenden der Geschäftsleitung. \*
 
 <sup>2</sup> Den Mitgliedern der Geschäftsleitung kann ein variables Salär ausgerichtet werden. Dieses beträgt je nach Funktion zwischen maximal 20 % und maximal 50 % des festen Salärs. Der Bruttolohn übersteigt insgesamt nicht den Bruttolohn des Vorsitzenden der Geschäftsleitung.
 
@@ -66,9 +66,9 @@ erlässt folgendes Reglement:
 
 ###### § 6 Übergangsbestimmungen
 
-<sup>1</sup> Die bei den Mitgliedern der Geschäftsleitung bei Inkrafttreten gegenüber diesem Reglement aus Arbeitsvertrag bestehenden abweichenden Anstellungsbedingungen gelten längstens bis zum 31. Juli 2016.
+<sup>1</sup> Für Mitglieder der Geschäftsleitung, welche sich im Zeitpunkt des Inkrafttretens im gekündigten Arbeitsverhältnis befinden, gelangen die Änderungen vom 19. Juli 2018 nicht mehr zur Anwendung. Deren Bruttolohn übersteigt in keinem Fall das Doppelte des Bruttolohns eines Mitglieds des Regierungsrats. \*
 
-<sup>2</sup> Die Berechnung des variablen Salärs der Mitglieder der Geschäftsleitung für das Geschäftsjahr 2016 gemäss Bonusreglement für die Gesamtbank vom 13. Oktober 2011 erfolgt noch ohne Anwendung der Kriterien von § 4 Abs. 1–3. Das für das Jahr 2016 zugesprochene, zu Lasten der Erfolgsrechnung 2016 verbuchte und im Vergütungsbericht 2016 ausgewiesene variable Salär eines Mitglieds der Geschäftsleitung wird so begrenzt, dass es zusammen mit dem festen Salär für das Geschäftsjahr 2016 insgesamt nicht den Bruttolohn des Vorsitzenden der Geschäftsleitung übersteigt.
+<sup>2</sup> … \*
 
 ###### § 7 Inkrafttreten
 
@@ -95,12 +95,20 @@ Thomas Eichler
 | Beschluss | Inkrafttreten | Element | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | 19.11.2015 | 01.01.2016 | Erlass | Erstfassung | 2017/1-02 |
+| 19.07.2018 | 12.06.2018 | § 3 Abs. 1 | geändert | 2018/6-03 |
+| 19.07.2018 | 12.06.2018 | § 4 Abs. 1 | geändert | 2018/6-03 |
+| 19.07.2018 | 12.06.2018 | § 6 Abs. 1 | geändert | 2018/6-03 |
+| 19.07.2018 | 12.06.2018 | § 6 Abs. 2 | aufgehoben | 2018/6-03 |
 
 # Änderungstabelle - Nach Paragraph
 
 | Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 19.11.2015 | 01.01.2016 | Erstfassung | 2017/1-02 |
+| § 3 Abs. 1 | 19.07.2018 | 12.06.2018 | geändert | 2018/6-03 |
+| § 4 Abs. 1 | 19.07.2018 | 12.06.2018 | geändert | 2018/6-03 |
+| § 6 Abs. 1 | 19.07.2018 | 12.06.2018 | geändert | 2018/6-03 |
+| § 6 Abs. 2 | 19.07.2018 | 12.06.2018 | aufgehoben | 2018/6-03 |
 
 [^1]: SAR 681.100
 [^2]: SAR 681.123
