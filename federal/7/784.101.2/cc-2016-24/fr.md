@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/24"
 title: "Ordonnance du 25 novembre 2015 sur les installations de télécommunication (OIT)"
 short: "OIT"
 lang: "fr"
-version: "2017-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/24/20170901/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2016-24-20170901-fr-pdf-a.pdf"
+version: "2018-06-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/24/20180612/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2016-24-20180612-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur les installations de télécommunication
 784.101.2
 
 (OIT)
-du 25 novembre 2015 (Etat le 1er septembre 2017)
+du 25 novembre 2015 (Etat le 12 juin 2018)
 
 Le Conseil fédéral suisse,
 vu les art. 21a, al. 2, 31, al. 1, 32, 32a, 33, al. 2, 34, al. 1ter, 59, al. 3, 62 et 64, al. 2,
@@ -88,10 +88,10 @@ Télécommunications
 d.
 
 interface:
-1. un point de terminaison d’un réseau de télécommunication servant
-entièrement ou en partie à la fourniture de services de télécommunication, c’est-à-dire un point de raccordement physique par lequel les usagers obtiennent l’accès à un tel réseau (interface de réseaux de télécommunication servant entièrement ou en partie à la fourniture de
-services de télécommunication), ainsi que ses spécifications techniques,
-ou
+1. un point de terminaison d’un réseau de télécommunication servant entièrement ou en partie à la fourniture de services de télécommunication,
+c’est-à-dire un point de raccordement physique par lequel les usagers
+obtiennent l’accès à un tel réseau (interface de réseaux de télécommunication servant entièrement ou en partie à la fourniture de services de
+télécommunication), ainsi que ses spécifications techniques, ou
 2. une interface précisant le trajet radioélectrique entre les installations de
 radiocommunication (interface radio), ainsi que ses spécifications techniques;
 
@@ -129,8 +129,7 @@ exploitation: l’utilisation d’installations de télécommunication, que l’
 k.
 
 perturbations: l’effet, sur la réception dans un système de radiocommunication, d’une énergie non désirée due à une émission, à un rayonnement ou à
-une induction, se manifestant par une dégradation de la qualité de transmission, une déformation ou une perte de l’information que l’on aurait pu
-extraire en l’absence de cette énergie non désirée;
+une induction, se manifestant par une dégradation de la qualité de transmission, une déformation ou une perte de l’information que l’on aurait pu extraire en l’absence de cette énergie non désirée;
 
 l.
 
@@ -140,22 +139,23 @@ le marché cette installation sous son nom ou sa marque;
 
 m. mandataire: toute personne physique ou morale établie en Suisse ayant reçu
 mandat écrit du fabricant pour agir en son nom aux fins de l’accomplissement de tâches déterminées;
-n.
 
 2
 
+n.
+
 importateur: toute personne physique ou morale établie en Suisse qui effectue la mise sur le marché suisse d’une installation de télécommunication
 provenant de l’étranger;
-
-Installations de télécommunication. O
-
-784.101.2
 
 o.
 
 distributeur: toute personne physique ou morale faisant partie de la chaîne
 d’approvisionnement, autre que le fabricant ou l’importateur, qui met une
 installation de télécommunication à disposition sur le marché;
+
+Installations de télécommunication. O
+
+784.101.2
 
 p.
 
@@ -213,6 +213,10 @@ fédéral de la communication (OFCOM) détermine les prescriptions
 techniques applicables aux interfaces et les publie au Recueil officiel du droit fédéral
 sous forme de renvoi3.
 
+2 Il détermine, en tenant compte de la pratique internationale, l’emplacement des
+
+interfaces.
+
 3
 
 Ces prescriptions peuvent être consultées ou obtenues contre paiement auprès de l’Office
@@ -222,13 +226,9 @@ l’adresse Internet suivante: www.ofcom.ch
 3
 
 784.101.2
+Art. 4
 
 Télécommunications
-
-2 Il détermine, en tenant compte de la pratique internationale, l’emplacement des
-
-interfaces.
-Art. 4
 
 Normes techniques
 
@@ -271,25 +271,7 @@ communication destinées à être exploitées pour assurer la sécurité publiqu
 autorités est soumise aux art. 26 et 27, pour autant qu’aucune installation conforme
 aux autres prescriptions de la présente ordonnance et servant aux mêmes fins ne soit
 disponible sur le marché.
-
-4
-
-5
-
-4
-
-Les normes peuvent être consultées ou obtenues contre paiement auprès de l’Association
-Suisse de Normalisation, Bürglistrasse 29, 8400 Winterthour, www.snv.ch, ou auprès de
-l’ASUT, Klösterlistutz 8, 3013 Berne.
-Cette liste peut être consultée ou obtenue contre paiement auprès de l’Office fédéral de la
-communication, rue de l’Avenir 44, case postale, 2501 Bienne, ou à l’adresse Internet
-suivante: www.ofcom.ch
-
-Installations de télécommunication. O
-
 Art. 7
-
-784.101.2
 
 Exigences essentielles
 
@@ -298,11 +280,25 @@ Exigences essentielles
 qu’elles garantissent:
 a.
 
-la protection de la santé et de la sécurité des personnes et des animaux
-domestiques, et la protection des biens, y compris les objectifs relatifs aux
-exigences de sécurité figurant dans l’ordonnance du 25 novembre 2015 sur
-les matériels électriques à basse tension (OMBT)6, mais sans limites de tension;
+4
 
+5
+
+4
+
+la protection de la santé et de la sécurité des personnes et des animaux domestiques, et la protection des biens, y compris les objectifs relatifs aux exiLes normes peuvent être consultées gratuitement ou obtenues contre paiement auprès de
+l’Association suisse de normalisation (SNV), Sulzerallee 70, 8404 Winterthour,
+www.snv.ch, ou auprès de l’ASUT, Klösterlistutz 8, 3013 Berne.
+Cette liste peut être consultée ou obtenue contre paiement auprès de l’Office fédéral de la
+communication, rue de l’Avenir 44, case postale, 2501 Bienne, ou à l’adresse Internet
+suivante: www.ofcom.ch
+
+Installations de télécommunication. O
+
+784.101.2
+
+gences de sécurité figurant dans l’ordonnance du 25 novembre 2015 sur les
+matériels électriques à basse tension (OMBT)6, mais sans limites de tension;
 b.
 
 un niveau adéquat de compatibilité électromagnétique, conformément à
@@ -317,13 +313,9 @@ que les installations de radiocommunication ou classes d’installations concern
 tenant compte des actes délégués correspondants de la Commission européenne. Les
 exigences additionnelles sont les suivantes:
 
-6
-7
-
 a.
 
-les installations doivent fonctionner avec des accessoires déterminés,
-notamment avec des chargeurs universels;
+les installations doivent fonctionner avec des accessoires déterminés, notamment avec des chargeurs universels;
 
 b.
 
@@ -345,8 +337,7 @@ des abonnés;
 
 f.
 
-les installations doivent être compatibles avec certaines caractéristiques
-assurant une protection contre la fraude;
+les installations doivent être compatibles avec certaines caractéristiques assurant une protection contre la fraude;
 
 g.
 
@@ -360,8 +351,18 @@ faciliter leur utilisation par les personnes handicapées;
 
 i.
 
-les installations doivent être compatibles avec certaines caractéristiques
-visant à garantir qu’un logiciel ne puisse être installé sur une installation de
+les installations doivent être compatibles avec certaines caractéristiques visant à garantir qu’un logiciel ne puisse être installé sur une installation de
+radiocommunication que lorsque la conformité de la combinaison de l’installation avec le logiciel est avérée.
+
+Art. 8
+
+Respect des exigences essentielles
+
+1 Les installations de radiocommunication fabriquées selon les normes techniques
+
+visées à l’art. 31, al. 2, let. a, LTC, sont présumées conformes aux exigences essentielles pour ce qui est de leurs aspects soumis à ladite disposition.
+6
+7
 
 RS 734.26
 RS 734.5
@@ -372,14 +373,6 @@ RS 734.5
 
 Télécommunications
 
-radiocommunication que lorsque la conformité de la combinaison de l’installation avec le logiciel est avérée.
-Art. 8
-
-Respect des exigences essentielles
-
-1 Les installations de radiocommunication fabriquées selon les normes techniques
-
-visées à l’art. 31, al. 2, let. a, LTC, sont présumées conformes aux exigences essentielles pour ce qui est de leurs aspects soumis à ladite disposition.
 2 En cas de modification d’une norme technique désignée, l’OFCOM indique à
 
 partir de quel moment la présomption de conformité énoncée à l’al. 1 cesse pour les
@@ -410,6 +403,30 @@ ries ou classes d’installations de radiocommunication soumises aux exigences d
 l’al. 1 et édicte les prescriptions administratives nécessaires.
 Art. 118
 
+Enregistrement d’installations de radiocommunication
+
+1 L’OFCOM, en tenant compte de la pratique internationale, détermine les catégo-
+
+ries d’installations de radiocommunication qui présentent un faible niveau de conformité aux exigences essentielles de la présente ordonnance.
+2 Les fabricants doivent enregistrer auprès de l’OFCOM les installations de radio-
+
+communication appartenant aux catégories mentionnées à l’al. 1, avant que les
+installations de radiocommunication de ces catégories ne soient mises sur le marché.
+3 L’OFCOM attribue à chaque installation de radiocommunication enregistrée un
+
+numéro d’enregistrement. Les fabricants doivent apposer ce numéro sur les installations mises sur le marché.
+4 L’OFCOM, en tenant compte de la pratique internationale, édicte les prescriptions
+
+techniques et administratives nécessaires.
+
+8
+
+6
+
+En vigueur depuis le 12 juin 2018 (voir art. 45 al. 2).
+
+Installations de télécommunication. O
+
 Section 2
 
 Evaluation de la conformité
@@ -418,20 +435,12 @@ Art. 12
 
 Principe
 
+784.101.2
+
 1 Le fabricant procède à une évaluation de la conformité des installations de radio-
 
 communication en vue de s’assurer qu’elles satisfont aux exigences essentielles de la
 présente ordonnance. L’évaluation de la conformité tient compte de toutes les conditions de fonctionnement prévues et, pour les exigences essentielles énoncées à
-8
-
-6
-
-Entre en vigueur le 12 juin 2018 (voir art. 45 al. 2).
-
-Installations de télécommunication. O
-
-784.101.2
-
 l’art. 7, al. 1, let. a, elle tient compte également des conditions raisonnablement
 prévisibles.
 2 Dans les cas où les installations de radiocommunication peuvent prendre plusieurs
@@ -481,6 +490,12 @@ b.
 démontrer la conformité de l’installation de radiocommunication auxdites
 exigences.
 
+7
+
+784.101.2
+
+Télécommunications
+
 2 La documentation technique précise les exigences applicables et couvre, dans la
 
 mesure nécessaire à l’évaluation, la conception, la fabrication et le fonctionnement
@@ -492,12 +507,6 @@ du ou des risques.
 4 La documentation technique doit comporter, le cas échéant, au moins les éléments
 
 suivants:
-7
-
-784.101.2
-
-Télécommunications
-
 a.
 
 une description générale de l’installation de radiocommunication comprenant:
@@ -531,8 +540,7 @@ l’annexe 5;
 
 f.
 
-lorsque le module d’évaluation de la conformité décrit à l’annexe 3 a été utilisé, une copie du certificat d’examen de type et de ses annexes telles que
-délivrés par l’organisme d’évaluation de la conformité impliqué;
+lorsque le module d’évaluation de la conformité décrit à l’annexe 3 a été utilisé, une copie du certificat d’examen de type et de ses annexes telles que délivrés par l’organisme d’évaluation de la conformité impliqué;
 
 g.
 
@@ -552,7 +560,14 @@ l’art. 19.
 
 de la Suisse ou en anglais; l’OFCOM peut en demander la traduction totale ou
 partielle dans l’une des langues précitées.
+
+8
+
+Installations de télécommunication. O
+
 Art. 15
+
+784.101.2
 
 Déclaration de conformité
 
@@ -564,12 +579,6 @@ essentielles, soit sous sa forme complète selon l’annexe 5, soit sous sa form
 
 mément aux modèles figurant aux annexes 5 et 6. Elle atteste que le respect des
 exigences essentielles a été démontré et elle est mise à jour en continu.
-8
-
-Installations de télécommunication. O
-
-784.101.2
-
 3 La déclaration de conformité doit être rédigée ou traduite dans l’une des langues
 
 officielles de la Suisse ou en anglais.
@@ -619,6 +628,17 @@ LETC).
 3 En plus des obligations prévues par l’OAccD, les organismes d’évaluation de la
 
 conformité doivent:
+
+9
+
+RS 946.512
+
+9
+
+784.101.2
+
+Télécommunications
+
 a.
 
 participer aux activités de réglementation en matière d’installations de radiocommunication et de planification des fréquences;
@@ -631,16 +651,6 @@ remplir les obligations d’information prévues aux annexes 3 et 4.
 
 édicte les prescriptions administratives nécessaires s’agissant des
 obligations de l’al. 3, let. a, en tenant compte de la pratique internationale.
-
-9
-
-RS 946.512
-
-9
-
-784.101.2
-
-Télécommunications
 
 Section 3
 
@@ -690,6 +700,12 @@ Autres informations
 1 Chaque installation de radiocommunication doit être accompagnée d’instructions
 
 et d’informations de sécurité. Les instructions contiennent toutes les indications
+10
+
+Installations de télécommunication. O
+
+784.101.2
+
 nécessaires pour utiliser l’installation de radiocommunication selon l’usage prévu.
 Au nombre de ces indications figure, le cas échéant, une description des accessoires
 et des composants (y compris logiciels) qui permettent à l’installation de radiocommunication de fonctionner selon l’usage prévu.
@@ -698,13 +714,7 @@ et des composants (y compris logiciels) qui permettent à l’installation de ra
 pagnée des informations suivantes:
 a.
 
-10
-
 les bandes de fréquences utilisées par l’installation de radiocommunication;
-
-Installations de télécommunication. O
-
-784.101.2
 
 b.
 
@@ -755,7 +765,17 @@ tout opérateur économique auquel ils ont fourni une installation de radiocommu
 
 2 Ils doivent être en mesure de communiquer les informations visées à l’al. 1 pen-
 
-dant dix ans à compter, d’une part, de la date à laquelle l’installation de radiocommunication leur a été fournie, d’autre part, de la date à laquelle ils ont fourni
+dant dix ans à compter, d’une part, de la date à laquelle l’installation de radiocom10
+
+RS 311.0
+
+11
+
+784.101.2
+
+Télécommunications
+
+munication leur a été fournie, d’autre part, de la date à laquelle ils ont fourni
 l’installation de radiocommunication.
 Art. 22
 
@@ -763,18 +783,8 @@ Obligations liées au transport et au stockage
 
 Les importateurs et les distributeurs doivent s’assurer que, tant qu’une installation de
 radiocommunication est sous leur responsabilité, ses conditions de stockage ou de
-transport ne compromettent pas sa conformité aux exigences essentielles de la
-présente ordonnance.
-10
-
-RS 311.0
-
-11
-
-784.101.2
+transport ne compromettent pas sa conformité aux exigences essentielles de la présente ordonnance.
 Art. 23
-
-Télécommunications
 
 Obligations de suivi
 
@@ -814,35 +824,32 @@ l’OFCOM.
 tion à la mis en œuvre de toute mesure destinée à éliminer les risques présentés par
 une installation de radiocommunication qu’ils ont mise à disposition sur le marché.
 Cette obligation vaut également pour le mandataire en ce qui concerne les installations de radiocommunication couvertes par son mandat.
+12
+
+Installations de télécommunication. O
 
 Chapitre 3
+
+784.101.2
 
 Exceptions
 
 Art. 25
 1 Ne sont pas soumises aux dispositions du chapitre 2:
 
-a.
+11
 
-12
+a.
 
 les installations de radiocommunication qui sont mises en place et exploitées
 exclusivement à des fins militaires, à des fins de protection civile ou à
 d’autres fins visant des situations extraordinaires, pour autant qu’elles ne
-
-Installations de télécommunication. O
-
-784.101.2
-
 soient pas mises en place et exploitées dans un réseau de radiocommunication commun avec d’autres organismes;
-
-11
 
 b.
 
 les installations de radiocommunication qui sont mises en place et exploitées
-exclusivement à des fins d’essai technique en vertu d’une concession de
-radiocommunication octroyée à cet effet;
+exclusivement à des fins d’essai technique en vertu d’une concession de radiocommunication octroyée à cet effet;
 
 c.
 
@@ -887,6 +894,14 @@ les kits d’évaluation sur mesure destinés aux professionnels pour être util
 uniquement dans des installations de recherche et de développement à de
 telles fins;
 
+RS 784.102.1
+
+13
+
+784.101.2
+
+Télécommunications
+
 j.
 
 les installations de radiocommunication émettrices de mesure et de test qui,
@@ -898,18 +913,9 @@ k.
 
 les installations de radiocommunication réceptrices de mesure et de test qui
 sont destinées à détecter et à diagnostiquer les problèmes lors de la mise en
-service, de la mise en place ou de l’exploitation d’installations de télécom-
-
-RS 784.102.1
-
-13
-
-784.101.2
-
-Télécommunications
-
-munication, ou encore à établir leurs caractéristiques et vérifier leur bon
+service, de la mise en place ou de l’exploitation d’installations de télécommunication, ou encore à établir leurs caractéristiques et vérifier leur bon
 fonctionnement.
+
 2 Les installations de radiocommunication qui entrent dans le champ d’application
 
 du chapitre 3 de la présente ordonnance sont soumises à l’OMBT12 et à l’OCEM13
@@ -946,7 +952,19 @@ al. 4, et porter le numéro d’homologation délivré par l’OFCOM. Elles doiv
 accompagnées des informations nécessaires à l’utilisation prévue.
 5 L’OFCOM édicte les prescriptions techniques et administratives nécessaires.
 
+12
+13
+
+14
+
+RS 734.26
+RS 734.5
+
+Installations de télécommunication. O
+
 Art. 27
+
+784.101.2
 
 Autorisation de mise à disposition sur le marché
 
@@ -958,18 +976,6 @@ l’OFCOM. Ce dernier peut l’assortir de conditions et des charges. Il édicte
 
 cas de non-respect des conditions et charges attachées à l’autorisation,
 l’OFCOM peut retirer celle-ci sans dédommagement.
-
-12
-13
-
-14
-
-RS 734.26
-RS 734.5
-
-Installations de télécommunication. O
-
-784.101.2
 
 3 L’OFCOM tient à la disposition des autorités mentionnées à l’al. 4 une liste des
 
@@ -1004,6 +1010,24 @@ mise à disposition sur le marché doit obtenir la concession nécessaire (art. 
 OGC16).
 3 Les art. 22 OMBT17 et 22 OCEM18 sont réservés.
 
+14
+15
+16
+17
+18
+
+Nouvelle teneur selon le ch. II 12 de l’annexe 4 à l’O du 16 août 2017 sur le renseignement, en vigueur depuis le 1er sept. 2017 (RO 2017 4151).
+RS 784.102.1
+RS 784.102.1
+RS 734.26
+RS 734.5
+
+15
+
+784.101.2
+
+Télécommunications
+
 Chapitre 5
 Mise à disposition sur le marché et démonstration d’installations
 de télécommunication filaires neuves
@@ -1015,28 +1039,6 @@ Mise à disposition sur le marché
 
 sur le marché que si elles satisfont aux dispositions applicables de l’OMBT19 et de
 l’OCEM20 en ce qui concerne les conditions de la mise à disposition sur le marché.
-14
-15
-16
-17
-18
-19
-20
-
-Nouvelle teneur selon le ch. II 12 de l’annexe 4 à l’O du 16 août 2017 sur le renseignement, en vigueur depuis le 1er sept. 2017 (RO 2017 4151).
-RS 784.102.1
-RS 784.102.1
-RS 734.26
-RS 734.5
-RS 734.26
-RS 734.5
-
-15
-
-784.101.2
-
-Télécommunications
-
 2 Ne sont pas soumises à l’al. 1 mais ne peuvent être mises en service et exploitées
 
 que si elles ne mettent pas en danger les personnes et les biens et si elles ne perturbent pas les télécommunications et la radiodiffusion, les installations terminales de
@@ -1076,6 +1078,26 @@ mises en service doivent être conformes à la présente ordonnance.
 
 formes aux dispositions applicables de l’OCEM24 en ce qui concerne les conditions
 de mise en service.
+19
+20
+21
+22
+23
+24
+
+16
+
+RS 734.26
+RS 734.5
+RS 192.12
+RS 734.26
+RS 734.5
+RS 734.5
+
+Installations de télécommunication. O
+
+784.101.2
+
 3 Les installations de télécommunication doivent être dûment installées et entrete-
 
 nues, et exploitées conformément aux fins prévues.
@@ -1088,24 +1110,7 @@ cation, il doit respecter les bonnes pratiques d’ingénierie.
 6 La réparation d’une installation de télécommunication doit respecter les exigences
 
 essentielles et les exigences d’utilisation du spectre des fréquences.
-
-21
-22
-23
-24
-
-16
-
-RS 192.12
-RS 734.26
-RS 734.5
-RS 734.5
-
-Installations de télécommunication. O
-
 Art. 33
-
-784.101.2
 
 Installations de télécommunication filaires utilisant
 la technologie CPL
@@ -1122,8 +1127,7 @@ cadre de services de télécommunication et de réseaux privés s’étendant su
 bâtiments non contigus doit être annoncée au préalable à l’OFCOM.
 3 L’OFCOM peut soumettre à autorisation préalable l’exploitation d’installations
 
-CPL dans des cas problématiques déterminés tels que l’utilisation de lignes
-aériennes.
+CPL dans des cas problématiques déterminés tels que l’utilisation de lignes aériennes.
 
 Chapitre 7
 Mise à disposition sur le marché, mise en place et exploitation
@@ -1147,7 +1151,12 @@ usagée doit transférer à l’acquéreur les informations concernant les éven
 restrictions d’utilisation qui accompagnaient l’installation au moment de son achat.
 4 L’art. 19, al. 4, s’applique par analogie.
 
+17
+
+784.101.2
 Art. 35
+
+Télécommunications
 
 Mise en place et exploitation d’installations de
 télécommunication usagées
@@ -1155,12 +1164,6 @@ télécommunication usagées
 En cas de modifications substantielles des normes ou prescriptions techniques applicables, l’OFCOM édicte si nécessaire des prescriptions techniques et administratives
 concernant la mise en place et l’exploitation d’installations de télécommunication
 usagées.
-
-17
-
-784.101.2
-
-Télécommunications
 
 Chapitre 8
 
@@ -1208,10 +1211,21 @@ procéder ou faire procéder à des essais par un laboratoire au sens de l’art
 
 a.
 
+25
+26
+
+18
+
 les documents relatifs à l’installation de télécommunication qui sont en sa
 possession, et
+RS 734.26
+RS 510.518.1
+
+Installations de télécommunication. O
 
 b.
+
+784.101.2
 
 les informations permettant d’identifier la personne responsable de la mise à
 disposition sur le marché.
@@ -1223,19 +1237,6 @@ Essais par un laboratoire
 1 L’OFCOM fait procéder à des essais sur une installation de télécommunication par
 
 un laboratoire au sens de l’art. 17:
-
-25
-26
-
-18
-
-RS 734.26
-RS 510.518.1
-
-Installations de télécommunication. O
-
-784.101.2
-
 a.
 
 si les essais qu’il a lui-même effectués établissent que cette installation ne
@@ -1286,6 +1287,11 @@ installation de télécommunication, notamment lorsqu’il n’est pas possible 
 a.
 
 les mesures prises;
+19
+
+784.101.2
+
+Télécommunications
 
 b.
 
@@ -1303,12 +1309,8 @@ des photographies de l’installation de télécommunication et de son emballage
 e.
 
 la date de la décision de non-conformité.
-19
 
-784.101.2
 Art. 40
-
-Télécommunications
 
 Perturbations
 
@@ -1352,57 +1354,53 @@ d’évaluation de la conformité avant le 1er mai 2001 et qui ont été mises s
 l’objet d’une procédure d’évaluation de la conformité. Elles ne peuvent toutefois
 être mises à disposition sur le marché sans faire l’objet d’une telle procédure
 d’évaluation.
-2 Peuvent encore être mises sur le marché jusqu’au 12 juin 2017 les installations de
-
-radiocommunication qui ne sont pas conformes à la présente ordonnance, mais:
 
 27
 28
-29
 
 20
-
-a.
-
-qui sont conformes à l’ordonnance du 14 juin 2002 sur les installations de
-télécommunication29; ou
-
-b.
-
-qui étaient exemptées d’une évaluation de la conformité ainsi que de la
-caractérisation au sens de l’art. 16, let. gbis à hbis, de l’ordonnance du 14 juin
-2002 sur les installations de télécommunication et:
 
 [RO 2002 2086, 2003 4771, 2005 677, 2007 995 7085 ch. II, 2008 1903, 2009 5837 6243
 annexe 3 ch. II 7, 2012 6561, 2014 4169, 2016 119 art. 30 al. 2 let. e]
 Les mod. peuvent être consultées au RO 2016 179.
-[RO 2002 2086, 2003 4771, 2005 677, 2007 995 7085 ch. II, 2008 1903, 2009 5837 6243
-annexe 3 ch. II 7, 2012 6561, 2014 4169, 2016 119 art. 30 al. 2 let. e]
 
 Installations de télécommunication. O
 
-1.
-2.
+784.101.2
+
+2 Peuvent encore être mises sur le marché jusqu’au 12 juin 2017 les installations de
+
+radiocommunication qui ne sont pas conformes à la présente ordonnance, mais:
+a.
+
+qui sont conformes à l’ordonnance du 14 juin 2002 sur les installations de
+télécommunication29, ou
+
+b.
+
+qui étaient exemptées d’une évaluation de la conformité ainsi que de la caractérisation au sens de l’art. 16, let. gbis à hbis, de l’ordonnance du 14 juin
+2002 sur les installations de télécommunication et:
+1. qui étaient conformes et à l’ordonnance du 9 avril 1997 sur les matériels électriques à basse tension30 et à l’ordonnance du 18 novembre
+2009 sur la compatibilité électromagnétique31, ou
+2. qui sont conformes et à l’ordonnance du 25 novembre 2015 sur les matériels électriques à basse tension32 et à l’ordonnance du 25 novembre
+2015 sur la compatibilité électromagnétique33.
 
 Art. 45
 
-784.101.2
-
-qui étaient conformes et à l’ordonnance du 9 avril 1997 sur les matériels électriques à basse tension30 et à l’ordonnance du 18 novembre
-2009 sur la compatibilité électromagnétique31, ou
-qui sont conformes et à l’ordonnance du 25 novembre 2015 sur les matériels électriques à basse tension32 et à l’ordonnance du 25 novembre
-2015 sur la compatibilité électromagnétique33.
 Entrée en vigueur
 
 1 La présente ordonnance entre en vigueur le 13 juin 2016, sous réserve de l’al. 2.
 2 L’art. 11 entre en vigueur le 12 juin 2018.
 
+29
 30
 
 31
 32
 33
 
+[RO 2002 2086, 2003 4771, 2005 677, 2007 995 7085 ch. II, 2008 1903, 2009 5837 6243
+annexe 3 ch. II 7, 2012 6561, 2014 4169, 2016 119 art. 30 al. 2 let. e]
 [RO 1997 1016, 2000 734 art. 19 ch. 2 762 ch. I 3, 2007 4477 ch. IV 23, 2009 6243
 annexe 3 ch. II 4, 2010 2583 annexe 4 ch. II 1 2749 ch. I 1, 2013 3509 annexe ch. 2.
 RO 2016 105 art. 29]
@@ -1501,8 +1499,7 @@ Fabrication
 Le fabricant prend toutes les mesures nécessaires pour que le procédé de
 fabrication et le suivi de celui-ci garantissent la conformité des installations
 de radiocommunication à la documentation technique visée au ch. 2 de la
-présente annexe et aux exigences essentielles pertinentes de la présente
-ordonnance.
+présente annexe et aux exigences essentielles pertinentes de la présente ordonnance.
 
 3.2
 
@@ -1583,10 +1580,7 @@ a. le nom et l’adresse du fabricant, ainsi que le nom et l’adresse du mandat
 b. une déclaration écrite certifiant que la même demande n’a pas été introduite auprès d’un autre organisme d’évaluation de la conformité;
 c. la documentation technique visée à l’art. 14;
 d. les preuves à l’appui de la pertinence de la solution retenue pour la conception technique. Ces preuves mentionnent tous les documents qui ont
-été utilisés, en particulier lorsque les normes techniques pertinentes
-désignées par l’OFCOM (art. 31, al. 2, let. a, LTC) n’ont pas, ou pas
-intégralement, été appliquées. Au besoin, les preuves comprennent les
-résultats d’essais effectués conformément à d’autres spécifications
+été utilisés, en particulier lorsque les normes techniques pertinentes désignées par l’OFCOM (art. 31, al. 2, let. a, LTC) n’ont pas, ou pas intégralement, été appliquées. Au besoin, les preuves comprennent les résultats d’essais effectués conformément à d’autres spécifications
 techniques pertinentes par le laboratoire compétent du fabricant ou par
 un autre laboratoire d’essai en son nom et sous sa responsabilité.
 
@@ -1619,8 +1613,7 @@ applicables à l’installation de radiocommunication concernée, l’organisme
 d’évaluation de la conformité délivre au fabricant un certificat d’examen de
 type. Ce certificat contient le nom et l’adresse du fabricant, les conclusions
 de l’examen, les aspects des exigences essentielles de la présente ordonnance couvertes par l’examen, les éventuelles conditions de sa validité et les
-données nécessaires à l’identification du type évalué. Une ou plusieurs
-annexes peuvent être jointes au certificat d’examen de type.
+données nécessaires à l’identification du type évalué. Une ou plusieurs annexes peuvent être jointes au certificat d’examen de type.
 
 6.2
 
@@ -1679,10 +1672,10 @@ certificats d’examen de type et/ou des compléments qu’il a délivrés dans 
 cas où des normes techniques désignées par l’OFCOM (art. 31, al. 2, let. a,
 LTC) n’ont pas été appliquées ou n’ont pas été intégralement appliquées.
 L’OFCOM et les autres organismes d’évaluation de la conformité peuvent,
-sur demande, obtenir une copie de ces certificats et/ou de leurs compléments. Sur demande également, l’OFCOM peut obtenir une copie de la
-documentation technique et des résultats des examens réalisés par l’organisme d’évaluation de la conformité. L’organisme d’évaluation de la conformité conserve une copie du certificat d’examen de type, de ses annexes et
-compléments, ainsi que le dossier technique, y compris la documentation
-communiquée par le fabricant, pendant dix ans après l’évaluation des installations de radiocommunication ou jusqu’à expiration de la validité dudit certificat.
+sur demande, obtenir une copie de ces certificats et/ou de leurs compléments. Sur demande également, l’OFCOM peut obtenir une copie de la documentation technique et des résultats des examens réalisés par l’organisme
+d’évaluation de la conformité. L’organisme d’évaluation de la conformité
+conserve une copie du certificat d’examen de type, de ses annexes et compléments, ainsi que le dossier technique, y compris la documentation communiquée par le fabricant, pendant dix ans après l’évaluation des installations de radiocommunication ou jusqu’à expiration de la validité dudit
+certificat.
 
 9.
 
@@ -1774,8 +1767,7 @@ Assurance complète de la qualité (module H)
 
 La déclaration de conformité sur la base de l’assurance complète de la
 qualité est la procédure d’évaluation de la conformité par laquelle le fabricant remplit les obligations définies aux ch. 2 et 5 et assure et déclare sous sa
-seule responsabilité que l’installation de radiocommunication concernée
-satisfait aux exigences de la présente ordonnance qui lui sont applicables.
+seule responsabilité que l’installation de radiocommunication concernée satisfait aux exigences de la présente ordonnance qui lui sont applicables.
 
 2.
 
@@ -1815,32 +1807,42 @@ Le système de qualité garantit la conformité des installations de radiocommun
 Tous les éléments, les exigences et les dispositions adoptés par le fabricant
 doivent être consignés de manière systématique et ordonnée sous forme de
 politiques, de procédures et d’instructions écrites. Cette documentation relative au système de qualité facilite une interprétation homogène des programmes, des plans, des manuels et des rapports concernant la qualité.
+Elle comporte notamment une description adéquate:
 
 28
 
 Installations de télécommunication. O
 
+a.
+b.
+
+c.
+
+d.
+e.
+f.
+g.
+
+3.3
+
 784.101.2
 
-Elle comporte notamment une description adéquate:
-a. des objectifs en matière de qualité et de l’organigramme de l’entreprise,
+des objectifs en matière de qualité et de l’organigramme de l’entreprise,
 ainsi que des responsabilités et des attributions du personnel d’encadrement pour ce qui est de la qualité de la conception et des produits;
-b. des spécifications de la conception technique, y compris les normes, qui
+des spécifications de la conception technique, y compris les normes, qui
 seront appliquées et, lorsque les normes techniques pertinentes désignées par l’OFCOM (art. 31, al. 2, let. a, LTC) ne sont pas intégralement appliquées, des moyens qui seront utilisés pour faire en sorte de
 respecter les exigences essentielles de la présente ordonnance;
-c. des techniques de contrôle et de vérification de la conception, des procédés et des actions systématiques qui interviendront lors de la conception d’installations de radiocommunication appartenant au type d’installation couvert;
-d. des techniques correspondantes de fabrication, de contrôle de la qualité
+des techniques de contrôle et de vérification de la conception, des procédés et des actions systématiques qui interviendront lors de la conception d’installations de radiocommunication appartenant au type d’installation couvert;
+des techniques correspondantes de fabrication, de contrôle de la qualité
 et d’assurance de la qualité, des procédés et des actions systématiques
 qui seront appliqués;
-e. des contrôles et essais qui seront effectués avant, pendant et après la
-fabrication et de la fréquence à laquelle ils auront lieu;
-f. des rapports concernant la qualité, tels que les rapports d’inspection, les
+des contrôles et essais qui seront effectués avant, pendant et après la fabrication et de la fréquence à laquelle ils auront lieu;
+des rapports concernant la qualité, tels que les rapports d’inspection, les
 données d’essais et d’étalonnage, les rapports sur les qualifications du
 personnel, etc.;
-g. des moyens de surveillance permettant de vérifier que les objectifs en
+des moyens de surveillance permettant de vérifier que les objectifs en
 matière de qualité de la conception et du produit sont atteints et que le
 système de qualité fonctionne correctement.
-3.3
 
 L’organisme d’évaluation de la conformité évalue le système de qualité afin
 de déterminer s’il satisfait aux exigences visées au ch. 3.2.
@@ -1874,8 +1876,7 @@ qualité approuvé et à faire en sorte que celui-ci reste efficace et adapté.
 
 3.5
 
-Le fabricant informe l’organisme d’évaluation de la conformité ayant
-approuvé le système de qualité de tout projet de modification de celui-ci.
+Le fabricant informe l’organisme d’évaluation de la conformité ayant approuvé le système de qualité de tout projet de modification de celui-ci.
 L’organisme d’évaluation de la conformité examine les modifications envisagées et décide si le système de qualité modifié continuera de satisfaire aux
 exigences énoncées au ch. 3.2 ou si une nouvelle évaluation s’impose.
 Il notifie sa décision au fabricant. Cette notification comprend les conclusions de l’examen et la décision d’évaluation motivée.
@@ -1893,8 +1894,7 @@ les obligations qui découlent du système de qualité approuvé.
 
 Le fabricant autorise l’organisme d’évaluation de la conformité à accéder, à
 des fins d’évaluation, aux lieux de conception, de fabrication, d’inspection,
-d’essai et de stockage et lui fournit toutes les informations nécessaires,
-notamment:
+d’essai et de stockage et lui fournit toutes les informations nécessaires, notamment:
 a. la documentation relative au système de qualité;
 b. les rapports concernant la qualité prévus dans la partie du système de
 qualité consacrée à la conception, tels que les résultats des analyses, des
@@ -2017,8 +2017,8 @@ Autres législations applicables le cas échéant
 
 6.
 
-Références des normes techniques pertinentes appliquées ou des autres spécifications techniques par rapport auxquelles la conformité est déclarée.
-Seront à indiquer, pour chaque référence, le numéro d’identification, la version et, le cas échéant, la date d’émission:
+Références des normes techniques pertinentes appliquées ou des autres spécifications techniques par rapport auxquelles la conformité est déclarée. Seront à indiquer, pour chaque référence, le numéro d’identification, la version
+et, le cas échéant, la date d’émission:
 
 7.
 
