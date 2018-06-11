@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/158"
 title: "Ordonnance du DFI du 16 décembre 2016 concernant l'information sur les denrées alimentaires (OIDAl)"
 short: "OIDAl"
 lang: "fr"
-version: "2017-06-07"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/158/20170607/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2017-158-20170607-fr-pdf-a.pdf"
+version: "2018-06-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/158/20180612/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2017-158-20180612-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Ordonnance du DFI
 concernant l’information sur les denrées alimentaires
 (OIDAl)
-du 16 décembre 2016 (Etat le 7 juin 2017)
+du 16 décembre 2016 (Etat le 12 juin 2018)
 
 Le Département fédéral de l’intérieur (DFI),
 vu les art. 12, al. 3 et 4, 36, al. 3 et 4, 37, al. 3 et 4, 38, al. 1, 39, al. 3, et 95, al. 3, de
@@ -99,7 +99,7 @@ conditionne, emballe, embouteille ou remet des denrées alimentaires;
 
 h.
 
-la pays de production des denrées alimentaires (art. 15);
+le pays de production des denrées alimentaires (art. 15);
 
 i.
 
@@ -215,23 +215,39 @@ novembre 2003 sur la déclaration3.
 
 Art. 5
 
-Denrées alimentaires vendues en vrac
+Denrées alimentaires mises sur le marché en vrac4
 
-1 S’il s’agit de denrées alimentaires vendues en vrac, les mentions exigées à l’art. 39,
+1 S’il s’agit de denrées alimentaires mises sur le marché en vrac, les mentions exi-
 
-al. 1 et 2, ODAlOUs doivent être fournies en respectant les dispositions suivantes:
+gées à l’art. 39, al. 1 et 2, ODAlOUs doivent être fournies en respectant les dispositions suivantes:5
+a.
 
 3
 4
-
-a.
+5
+6
+7
+8
 
 l’origine des animaux doit être mentionnée par écrit dans tous les cas s’il
 s’agit:
-1. de viande d’animaux visés à l’art. 2, let. a et d, de l’ordonnance du DFI
+1.6 de viande d’animaux visés à l’art. 2, let. a et d, de l’ordonnance du DFI
 du 16 décembre 2016 sur les denrées alimentaires d’origine animale
-(ODAlA)4,
-2. de poissons, entiers, en filets ou en bâtonnets;
+(ODAlAn)7,
+2.8 de poissons, entiers, en filets ou en morceaux;
+
+RS 916.51
+Erratum du 12 juin 2018 (RO 2018 2317).
+Erratum du 12 juin 2018 (RO 2018 2317).
+Erratum du 12 juin 2018 (RO 2018 2317).
+RS 817.022.108
+Erratum du 12 juin 2018 (RO 2018 2317).
+
+3
+
+817.022.16
+
+Denrées alimentaires et objets usuels
 
 b.
 
@@ -241,15 +257,6 @@ règles suivantes:
 poids ou celui où il a passé la majeur partie de son existence,
 2. s’il s’agit d’un poisson pêché en mer, l’annexe 4 s’applique,
 3. les art. 16 et 17 ne s’appliquent pas;
-
-RS 916.51
-RS 817.022.108
-
-3
-
-817.022.16
-
-Denrées alimentaires et objets usuels
 
 c.
 
@@ -293,42 +300,35 @@ indiqué.
 genre et les propriétés de la denrée alimentaire sont clairement identifiables.
 
 Art. 7
+1 La
 
 Dénominations et mentions protégées
 
-1 La
-
 dénomination spécifique peut être remplacée par une appellation d’origine
-protégée au sens de l’ordonnance du 28 mai 1997 sur les AOP et les IGP5, une
+protégée au sens de l’ordonnance du 28 mai 1997 sur les AOP et les IGP9, une
 indication géographique protégée au sens de l’ordonnance du 2 septembre 2015 sur
-les AOP et les IGP non agricoles6 ou une dénomination ou indication analogue
-protégée par une législation cantonale ou par un traité international liant la Suisse.
 
-2 Les dénominations spécifiques de la viande, des préparations de viande et des
-
-produits à base de viande au sens de l’art. 9 ODAlA7 ne peuvent pas être remplacées
-
-5
-6
-7
+9
 
 4
 
 RS 910.12
-RS 232.112.2
-RS 817.022.108
 
 Information sur les denrées alimentaires. O du DFI
 
 817.022.16
 
-par des appellations ou indications protégées en vertu de l’al. 1; l’art. 9, al. 4,
+les AOP et les IGP non agricoles10 ou une dénomination ou indication analogue
+protégée par une législation cantonale ou par un traité international liant la Suisse.
+2 Les dénominations spécifiques de la viande, des préparations de viande et des
+
+produits à base de viande au sens de l’art. 9 ODAlA11 ne peuvent pas être remplacées par des appellations ou indications protégées en vertu de l’al. 1; l’art. 9, al. 4,
 ODAlA est réservé;
 3 L’utilisation
 
 d’appellations protégées des vins est régie par l’ordonnance du
-14 novembre 2007 sur le vin8, l’ordonnance du DFI du 16 décembre 2016 sur les
-boissons 9 et les législations cantonales pertinentes.
+14 novembre 2007 sur le vin12, l’ordonnance du DFI du 16 décembre 2016 sur les
+boissons 13 et les législations cantonales pertinentes.
 
 Section 3
 
@@ -360,8 +360,10 @@ Exceptions
 
 1 Une liste des ingrédients n’est pas requise pour:
 
-8
-9
+10
+11
+12
+13
 
 a.
 
@@ -376,15 +378,8 @@ c.
 
 les vinaigres de fermentation, s’ils proviennent exclusivement d’un seul produit de base et pour autant qu’aucun autre ingrédient n’ait été ajouté;
 
-d.
-
-les fromages, le beurre, les laits et crèmes fermentés, pour autant qu’il
-s’agisse exclusivement des ingrédients suivants:
-1. composants du lait, enzymes et cultures de microorganismes nécessaires à la fabrication,
-2. le sel nécessaire à la fabrication du fromage, à l’exception du fromage
-frais ou fondu; en cas d’utilisation de sel alimentaire iodé ou fluoré (sel
-de cuisine ou sel de table), il faut signaler l’ajout d’iode ou de fluor;
-
+RS 232.112.2
+RS 817.022.108
 RS 916.140
 RS 817.022.12
 
@@ -393,6 +388,15 @@ RS 817.022.12
 817.022.16
 
 Denrées alimentaires et objets usuels
+
+d.
+
+les fromages, le beurre, les laits et crèmes fermentés, pour autant qu’il
+s’agisse exclusivement des ingrédients suivants:
+1. composants du lait, enzymes et cultures de microorganismes nécessaires à la fabrication,
+2. le sel nécessaire à la fabrication du fromage, à l’exception du fromage
+frais ou fondu; en cas d’utilisation de sel alimentaire iodé ou fluoré (sel
+de cuisine ou sel de table), il faut signaler l’ajout d’iode ou de fluor;
 
 e.
 
@@ -407,6 +411,11 @@ les boissons alcooliques titrant plus de 1,2 % vol.
 2 Les composants suivants d’une denrée alimentaire ne doivent pas figurer dans la
 
 liste des ingrédients:
+
+14
+
+6
+
 a.
 
 les composants d’un ingrédient qui, au cours du processus de fabrication, ont
@@ -417,7 +426,7 @@ b.
 
 les additifs et les enzymes alimentaires:
 1. qui sont considérés comme des additifs transférés selon l’art. 4 de
-l’ordonnance du DFI du 25 novembre 2013 sur les additifs10, pour
+l’ordonnance du DFI du 25 novembre 2013 sur les additifs14, pour
 autant qu’ils ne remplissent plus de fonction technologique dans le produit fini, ou
 2. qui sont utilisés en tant qu’auxiliaires technologiques;
 
@@ -440,6 +449,12 @@ pour permettre la reconstitution dans son état d’origine d’un ingrédient
 utilisé sous forme concentrée ou déshydratée, ou
 2. dans le cas du liquide de couverture qui n’est normalement pas consommé.
 
+RS 817.022.31
+
+Information sur les denrées alimentaires. O du DFI
+
+817.022.16
+
 Section 4
 Ingrédients pouvant provoquer des allergies ou d’autres réactions
 indésirables et leur étiquetage
@@ -450,18 +465,7 @@ indésirables
 
 Les ingrédients pouvant provoquer des allergies ou d’autres réactions indésirables
 sont mentionnés à l’annexe 6.
-
-10
-
-6
-
-RS 817.022.31
-
-Information sur les denrées alimentaires. O du DFI
-
 Art. 11
-
-817.022.16
 
 Étiquetage
 
@@ -513,6 +517,12 @@ e.
 dans les autres cas: dépasse ou puisse dépasser 1 g par kilogramme ou par
 litre de denrée alimentaire prête à consommer.
 
+7
+
+817.022.16
+
+Denrées alimentaires et objets usuels
+
 6 La personne responsable doit pouvoir démontrer que toutes les mesures requises
 
 dans le cadre des bonnes pratiques de fabrication (BPF) ont été prises pour éviter ou
@@ -525,13 +535,8 @@ figurer immédiatement à la suite de la liste des ingrédients.
 9 Si l’on peut démontrer qu’un ingrédient obtenu à partir d’ingrédients énumérés à
 
 l’annexe 6 ne déclenche aucune allergie ni autre réaction indésirable, on peut renoncer à sa mention selon les al. 1, 3 et 5.
-7
-
-817.022.16
 
 Section 5
-
-Denrées alimentaires et objets usuels
 
 Indication quantitative des ingrédients
 
@@ -569,8 +574,18 @@ Art. 13
 2 Dans
 
 le cas des denrées alimentaires devant être réfrigérées conformément à
-l’art. 24 de l’ordonnance du DFI du 16 décembre 2016 sur l’hygiène11 ou conformément aux dispositions spécifiques de la présente ordonnance en matière de température contrôlée, on indiquera la date limite de consommation en lieu et place de la
+l’art. 24 de l’ordonnance du DFI du 16 décembre 2016 sur l’hygiène15 ou conformément aux dispositions spécifiques de la présente ordonnance en matière de température contrôlée, on indiquera la date limite de consommation en lieu et place de la
 date de durabilité minimale.
+
+15
+
+8
+
+RS 817.024.1
+
+Information sur les denrées alimentaires. O du DFI
+
+817.022.16
 
 3 Les modalités concernant l’indication de cette date et les exceptions à l’obligation
 
@@ -585,17 +600,6 @@ Art. 14
 1 Si les denrées requièrent des conditions particulières de conservation ou d’utilisa-
 
 tion, celles-ci doivent être indiquées.
-
-11
-
-8
-
-RS 817.024.1
-
-Information sur les denrées alimentaires. O du DFI
-
-817.022.16
-
 2 Pour permettre une bonne conservation ou une bonne utilisation de la denrée
 
 alimentaire après ouverture de son emballage, les conditions de conservation et le
@@ -661,7 +665,12 @@ e.
 
 les produits de la chasse ou de la pêche qui y est pratiquée;
 
+9
+
+817.022.16
 f.
+
+Denrées alimentaires et objets usuels
 
 les denrées alimentaires qui y sont obtenues exclusivement à partir de produits visés aux let. a à e.
 
@@ -675,13 +684,6 @@ phique plus large pour les denrées alimentaires transformées (par ex. «UE» o
 «Amérique du Sud»). Concernant l’indication du pays de production, les produits
 mélangés tranchés et les mélanges de miel sont considérés comme des denrées
 alimentaires transformées.
-
-9
-
-817.022.16
-
-Denrées alimentaires et objets usuels
-
 5 S’il s’agit de produits de la pêche capturés en mer, il faut mentionner la zone de
 
 pêche selon l’annexe 4 en lieu et place du pays de production.
@@ -692,7 +694,7 @@ précisions minimales pour cette adresse sont l’indication du pays, du NPA et 
 localité.
 7 Le pays de production peut être abrégé sous la forme d’un code ISO 2, si ce dernier
 
-est utilisé dans le tarif d’usage12, version du 1er janvier 2015 pour l’établissement de
+est utilisé dans le tarif d’usage16, version du 1er janvier 2015 pour l’établissement de
 la statistique du commerce extérieur. Les abréviations peuvent uniquement être
 utilisées pour les pays reconnus par la Suisse.
 Art. 16
@@ -715,24 +717,37 @@ la vérité.
 2 Si un ingrédient à déclarer en vertu de l’al. 1 provient de différents pays, il faut
 
 indiquer les différents pays de provenance.
-3 Par dérogation à l’al. 1, let. a, les ingrédients d’origine animale mentionnés à
+3 Par dérogation à l’al. 1, let. a, la provenance de l’animal dont sont issus les ingré-
 
-l’art. 1 ODAlA13 doivent déjà être déclarés si leur part dans le produit fini est de
-20 % ou plus.
+dients d’origine animale mentionnés à l’art. 1 ODAlAn17 doit déjà être déclarée si la
+part de ceux-ci dans le produit fini est de 20 % ou plus de sa masse.18
 4 La provenance des ingrédients doit être indiquée dans la liste des ingrédients ou
 
 dans le même champ visuel que cette liste.
+
+16
+17
+18
+
+10
+
+Le tarif d’usage peut être consulté ou commandé à la Direction générale des douanes,
+Monbijoustrasse 40, 3003 Berne.
+RS 817.022.108
+Erratum du 12 juin 2018 (RO 2018 2317).
+
+Information sur les denrées alimentaires. O du DFI
+
 Art. 17
+
+817.022.16
 
 Indications spécifiques pour la viande et le poisson
 
 1 Pour la viande bovine en morceaux, il faut indiquer les numéros d’autorisation de
 
-l’abattoir et de l’établissement de découpe et le pays dans lequel:14
-a.
-
-l’animal est né;
-
+l’abattoir et de l’établissement de découpe et le pays dans lequel:19
+a.20 l’animal est né, et
 b.
 
 l’animal a passé la majeur partie de son existence, ou dans lequel
@@ -746,30 +761,17 @@ l’engraissement a eu lieu principalement.
 suit: «originaire d’un pays autre que ceux de l’UE/EEE» ou «Provenance: originaire
 d’un pays autre que la Suisse» associé à «abattu en: (nom du pays)», si:
 a.
-12
-13
-14
-
-10
 
 la viande a été produite hors de l’UE et importée en Suisse à la seule fin de
 la mettre sur le marché, et que
-Le tarif d’usage peut être consulté ou commandé à la Direction générale des douanes,
-Monbijoustrasse 40, 3003 Berne.
-RS 817.022.108
-Erratum du 7 juin 2017 (RO 2017 3339).
-
-Information sur les denrées alimentaires. O du DFI
 
 b.
-
-817.022.16
 
 les informations prévues par l’al. 1 ne sont pas disponibles.
 
 3 Pour la viande de porc, de mouton, de chèvre ou de volaille en morceaux, il faut
 
-mentionner le pays dans lequel l’animal a été abattu et celui dans lequel:15
+mentionner le pays dans lequel l’animal a été abattu et celui dans lequel:21
 a.
 
 l’engraissement a eu lieu principalement, ou dans lequel
@@ -779,10 +781,10 @@ b.
 l’animal a passé la majeure partie de son existence.
 
 4 Par dérogation à l’al. 3, s’il s’agit de viande porcine, ovine, caprine ou de volaille
-
 fraîche, réfrigérée ou congelée, on peut indiquer «Animal élevé hors de l’UE/EEE»
 ou «Animal élevé hors de Suisse» associé à «abattu en: (nom du pays dans lequel
 l’animal a été abattu)», si:
+
 a.
 
 la viande a été produite hors de l’UE et importée en Suisse à la seule fin de
@@ -801,11 +803,27 @@ production. Le pays de provenance de la viande n’est indiqué que s’il diff�
 de production.
 7 Pour le poisson en morceaux, il faut mentionner le pays de production ou la zone
 
-de pêche visée à l’art. 15, al. 5.16 Lorsque le poisson est utilisé comme un ingrédient,
+de pêche visée à l’art. 15, al. 5.22 Lorsque le poisson est utilisé comme un ingrédient,
 ces informations doivent être indiquées uniquement si les conditions prévues à l’art.
 16 sont remplies. L’art. 5, al. 2, est réservé.
 
+19
+20
+21
+22
+
+Erratum du 7 juin 2017 (RO 2017 3339).
+Erratum du 12 juin 2018 (RO 2018 2317).
+Erratum du 7 juin 2017 (RO 2017 3339).
+Erratum du 7 juin 2017 (RO 2017 3339).
+
+11
+
+817.022.16
+
 Section 9
+
+Denrées alimentaires et objets usuels
 
 Teneur en alcool
 
@@ -816,21 +834,7 @@ indiquée sur l’étiquette en «% vol.». La teneur effective ne peut s’éca
 de moins de 0,5 % vol. de la teneur indiquée.
 2 La détermination de la teneur en alcool est régie par l’ordonnance du 15 février
 
-2006 sur les instruments de mesure17 et par les dispositions édictées par le Département fédéral de justice et police sur la base de ladite ordonnance.
-
-15
-16
-17
-
-Erratum du 7 juin 2017 (RO 2017 3339).
-Erratum du 7 juin 2017 (RO 2017 3339).
-RS 941.210
-
-11
-
-817.022.16
-
-Denrées alimentaires et objets usuels
+2006 sur les instruments de mesure23 et par les dispositions édictées par le Département fédéral de justice et police sur la base de ladite ordonnance.
 
 Section 10
 
@@ -881,6 +885,14 @@ sauf si elle se distingue clairement des autres indications de l’étiquetage.
 2 S’il s’agit de denrées alimentaires préemballées, l’indication du lot doit figurer sur
 l’emballage ou sur une étiquette apposée sur l’emballage.
 
+23
+
+12
+
+RS 941.210
+
+Information sur les denrées alimentaires. O du DFI
+
 Section 11
 
 Déclaration nutritionnelle
@@ -888,6 +900,8 @@ Déclaration nutritionnelle
 Art. 21
 
 Principes
+
+817.022.16
 
 1 La déclaration nutritionnelle est obligatoire, sauf pour les denrées alimentaires
 
@@ -898,21 +912,14 @@ l’annexe 9.
 3 Les dispositions de la présente section ne s’appliquent pas aux compléments ali-
 
 mentaires, ni à l’eau minérale et à l’eau de source.
-
-12
-
-Information sur les denrées alimentaires. O du DFI
-
 Art. 22
-
-817.022.16
 
 Indications obligatoires
 
 1 La déclaration nutritionnelle doit comporter les indications suivantes: la valeur
 
-énergétique et la teneur en lipides, en acides gras saturés, en glucides, en sucre, en
-protéines et en sel.
+énergétique et la teneur en matières grasses, en acides gras saturés, en glucides, en
+sucre, en protéines et en sel.24
 2 Il est admis de mentionner uniquement la valeur énergétique et la teneur en ma-
 
 tières grasses, en glucides, en protéines et en sel.
@@ -931,7 +938,7 @@ porte la mention «sans gluten», «très faible teneur en gluten» (art. 41),
 c.
 
 est spécifiée dans l’ordonnance du DFI du 16 décembre 2016 sur les denrées
-alimentaires destinées aux personnes ayant des besoins nutritionnels particuliers (OBNP)18;
+alimentaires destinées aux personnes ayant des besoins nutritionnels particuliers (OBNP)25;
 
 d.
 
@@ -946,6 +953,10 @@ Indications additionnelles
 1 Outre les indications requises par l’art. 22, al. 1, mentionnées sur l’étiquette, la
 
 déclaration nutritionnelle peut inclure les nutriments suivants:
+
+24
+25
+
 a.
 
 acides gras monoinsaturés;
@@ -966,7 +977,15 @@ e.
 
 fibres alimentaires;
 
+Erratum du 12 juin 2018 (RO 2018 2317).
+RS 817.022.104
+
+13
+
+817.022.16
 f.
+
+Denrées alimentaires et objets usuels
 
 vitamines et sels minéraux, sous réserve qu’ils soient présents en quantités
 significatives selon l’annexe 10.
@@ -977,9 +996,6 @@ il y a lieu de l’indiquer dans la déclaration nutritionnelle visée à l’ar
 3 Lorsque l’étiquetage d’une denrée alimentaire préemballée comporte la déclaration
 
 nutritionnelle visée à l’art. 22, al. 1, les informations suivantes peuvent y être répétées:
-
-18
-
 a.
 
 la valeur énergétique, ou
@@ -989,14 +1005,7 @@ b.
 la valeur énergétique et la teneur en matières grasses, en acides gras saturés,
 en sucre et en sel.
 
-RS 817.022.104
-
-13
-
-817.022.16
 Art. 24
-
-Denrées alimentaires et objets usuels
 
 Dispositions particulières
 
@@ -1007,9 +1016,9 @@ indiquée à proximité immédiate de la déclaration nutritionnelle et dans le 
 champ visuel que cette dernière.
 2 Lorsque la valeur énergétique ou la teneur en nutriments d’un produit est négli-
 
-geable, l’information concernant ces éléments peut être remplacée par la mention
-«Contient des quantités négligeables de …», placée à proximité immédiate de la
-déclaration nutritionnelle, si une telle déclaration est fournie.
+geable, l’information concernant ces éléments peut être remplacée par une mention
+telle que mention «Contient des quantités négligeables de …», placée à proximité
+immédiate de la déclaration nutritionnelle, si une telle déclaration est fournie.26
 3 S’il y a lieu, une déclaration indiquant que la teneur en sel est due exclusivement à
 
 la présence de sodium présent naturellement dans le produit peut figurer à proximité
@@ -1042,6 +1051,16 @@ linéaire.
 
 sous d’autres formes ou présentées au moyen de graphiques ou de symboles en
 complément des mots ou des chiffres.
+26
+
+14
+
+Erratum du 12 juin 2018 (RO 2018 2317).
+
+Information sur les denrées alimentaires. O du DFI
+
+817.022.16
+
 3 Pour les mentions selon l’art. 23, al. 3, les principes suivants s’appliquent:
 
 a.
@@ -1069,12 +1088,6 @@ indication de celles-ci
 1 La valeur énergétique se calcule à l’aide des coefficients de conversion définis à
 
 l’annexe 12.
-14
-
-Information sur les denrées alimentaires. O du DFI
-
-817.022.16
-
 2 La valeur énergétique et la teneur en nutriments sont exprimées dans les unités de
 
 mesure indiquées à l’annexe 11.
@@ -1116,7 +1129,13 @@ fixés à l’annexe 10, partie B, pour 100 g ou 100 ml.
 
 est indiquée à proximité immédiate: «Apport de référence pour un adulte-type
 (8400 kJ/2000 kcal)».
+
+15
+
+817.022.16
 Art. 28
+
+Denrées alimentaires et objets usuels
 
 Expression par portion ou par unité de consommation
 
@@ -1141,13 +1160,6 @@ exprimés uniquement par portion ou par unité de consommation. La valeur énerg
 3 Si une indication est fournie par portion ou par unité de consommation, la portion
 ou l’unité utilisée doit être quantifiée et le nombre de portions ou d’unités contenues
 dans l’emballage doit être indiqué.
-
-15
-
-817.022.16
-
-Denrées alimentaires et objets usuels
-
 4 La portion ou l’unité de consommation utilisée est indiquée à proximité immédiate
 
 de la déclaration nutritionnelle.
@@ -1188,7 +1200,14 @@ du fait qu’elle ne contient pas de nutriments spécifiques ou d’autres subst
 allégations nutritionnelles ne sont autorisées que si elles sont prévues à
 l’annexe 13 et qu’elles remplissent les exigences mentionnées dans la présente
 section.
+
+16
+
+Information sur les denrées alimentaires. O du DFI
+
 Art. 30
+
+817.022.16
 
 Dispositions particulières concernant les allégations nutritionnelles
 
@@ -1212,12 +1231,6 @@ Dispositions générales concernant les allégations de santé
 
 sentation, y compris des éléments graphiques ou des symboles quelle qu’en soit la
 forme, qui affirment, suggèrent ou impliquent l’existence d’une relation entre, d’une
-16
-
-Information sur les denrées alimentaires. O du DFI
-
-817.022.16
-
 part, une catégorie de denrées alimentaires, une denrée alimentaire ou l’un de ses
 composants et, d’autre part, la santé.
 2 Les allégations de santé ne sont autorisées que si elles sont prévues à l’annexe 14
@@ -1252,6 +1265,12 @@ b.
 
 une copie des études scientifiques déterminantes et des documents disponibles prouvant l’allégation de santé ou pertinents pour la prouver;
 
+17
+
+817.022.16
+
+Denrées alimentaires et objets usuels
+
 c.
 
 s’il y a lieu, l’indication des données scientifiques et des informations qui ne
@@ -1284,12 +1303,6 @@ Dispositions spéciales concernant les allégations de santé
 
 à défaut d’étiquetage, la présentation de la denrée alimentaire et la publicité faite
 pour celle-ci doivent contenir les informations suivantes:
-17
-
-817.022.16
-
-Denrées alimentaires et objets usuels
-
 a.
 
 une mention indiquant l’importance d’une alimentation variée et équilibrée
@@ -1337,6 +1350,12 @@ d’une allégation de santé conformément à l’annexe 14.
 sont interdites.
 4 Les allégations de santé ne doivent pas:
 
+18
+
+Information sur les denrées alimentaires. O du DFI
+
+817.022.16
+
 a.
 
 donner l’impression que le fait de renoncer à la denrée alimentaire pourrait
@@ -1357,8 +1376,6 @@ Dispositions communes concernant les allégations nutritionnelles et
 de santé
 
 1 Les allégations nutritionnelles et de santé:
-
-18
 
 a.
 
@@ -1381,10 +1398,6 @@ les instructions du fabricant;
 e.
 
 ne doivent pas être inexactes, ambiguës ou trompeuses;
-
-Information sur les denrées alimentaires. O du DFI
-
-817.022.16
 
 f.
 
@@ -1427,6 +1440,13 @@ l’organisme.
 3 Les allégations nutritionnelles et de santé relatives à l’absence ou à la teneur ré-
 
 duite d’un nutriment ou d’une autre substance ne sont autorisées que:
+
+19
+
+817.022.16
+
+Denrées alimentaires et objets usuels
+
 a.
 
 s’il est prouvé que l’absence ou la teneur réduite dans une denrée alimentaire
@@ -1452,12 +1472,6 @@ consommateur ne soit pas trompé. La procédure d’autorisation est régie par 
 6 Les dispositions de la présente section ne sont pas applicables à l’eau minérale ni à
 l’eau de source.
 
-19
-
-817.022.16
-
-Denrées alimentaires et objets usuels
-
 Section 13
 
 Marque d’identification
@@ -1469,12 +1483,12 @@ Principe et exceptions
 1 Il y a lieu d’apposer une marque d’identification sur les denrées alimentaires
 
 d’origine animale qui ne portent pas de marque de salubrité selon l’art. 8 de
-l’ordonnance du DFI du 23 novembre 2005 sur l’hygiène lors de l’abattage d’animaux19; font exception les denrées alimentaires d’origine animale qui proviennent
+l’ordonnance du DFI du 23 novembre 2005 sur l’hygiène lors de l’abattage d’animaux27; font exception les denrées alimentaires d’origine animale qui proviennent
 d’un établissement non soumis à autorisation en vertu de l’art. 21, al. 2, ODAlOUs.
 2 Une marque d’identification n’est pas requise sur les emballages d’œufs si le code
 
 d’un centre d’emballage y a été apposé, conformément à l’annexe VII, partie VI, ch.
-III, du règlement (CE) no 1308/201320.
+III, du règlement (CE) no 1308/201328.
 3 Une marque de salubrité ne peut être retirée de la viande que si elle est découpée,
 
 transformée ou travaillée d’une autre manière.
@@ -1482,6 +1496,21 @@ transformée ou travaillée d’une autre manière.
 
 produite conformément aux dispositions déterminantes de la législation sur les
 denrées alimentaires.
+27
+28
+
+20
+
+RS 817.190.1
+Règlement (UE) no 1308/2013 du Parlement européen et du Conseil du 17 décembre 2013
+portant organisation commune des marchés des produits agricoles et abrogeant les règlements (CEE) no 922/72, (CEE) no 234/79, (CE) no 1037/2001 et (CE) no 1234/2007 du
+Conseil, JO L 347 du 20.12.2013, p. 671, modifié en dernier lieu par le règlement (UE)
+2016/1614, JO L 242 du 9.9.2016, p. 15.
+
+Information sur les denrées alimentaires. O du DFI
+
+817.022.16
+
 5 La
 
 marque d’identification peut, selon la présentation des différents produits
@@ -1504,23 +1533,7 @@ gène, un document indiquant l’établissement d’origine et contenant les inf
 visées à l’annexe 15 doit accompagner les matières premières pendant le transport et
 au moment de la livraison dans le centre de collecte, la tannerie ou l’établissement
 de production de gélatine ou de collagène.
-
-19
-20
-
-20
-
-RS 817.190.1
-Règlement (UE) no 1308/2013 du Parlement européen et du Conseil du 17 décembre 2013
-portant organisation commune des marchés des produits agricoles et abrogeant les règlements (CEE) no 922/72, (CEE) no 234/79, (CE) no 1037/2001 et (CE) no 1234/2007 du
-Conseil, JO L 347 du 20.12.2013, p. 671, modifié en dernier lieu par le règlement (UE)
-2016/1614, JO L 242 du 9.9.2016, p. 15.
-
-Information sur les denrées alimentaires. O du DFI
-
 Art. 37
-
-817.022.16
 
 Indications requises
 
@@ -1529,7 +1542,7 @@ a.
 
 le nom du pays dans lequel l’entreprise est établie, en toutes lettres ou en
 abrégé conformément à l’annexe II, let. b, ch. 6, du règlement (CE) no
-853/200421;
+853/200429;
 
 b.
 
@@ -1553,6 +1566,19 @@ d’identification doit être apposée sur une étiquette fixée ou imprimée su
 l’emballage de telle sorte qu’elle soit détruite à l’ouverture. Cette mesure n’est pas
 nécessaire si l’ouverture a pour effet de détruire l’emballage. Lorsque le conditionnement apporte la même protection que l’emballage, la marque d’identification peut
 être apposée sur le conditionnement.
+29
+
+Règlement (CE) no 853/2004 du Parlement européen et du Conseil du 29 avril 2004 fixant
+des règles spécifiques d’hygiène applicables aux denrées alimentaires d’origine animale,
+JO L 139 du 30.4.2004, p. 55; modifié en dernier lieu par le règlement (UE) 2016/355,
+JO L 67 du 12.3.2016, p. 22.
+
+21
+
+817.022.16
+
+Denrées alimentaires et objets usuels
+
 4 Lorsque les produits d’origine animale sont placés dans des conteneurs de transport
 
 ou dans de grands emballages et destinés à un traitement, une transformation, un
@@ -1566,23 +1592,7 @@ dans une autre entreprise, il y a lieu d’apposer une nouvelle marque d’ident
 celle-ci doit indiquer le numéro d’autorisation de l’entreprise où ont lieu ces opérations.
 6 Lorsque la marque d’identification est apposée directement sur le produit, les
 colorants utilisés doivent faire l’objet d’une autorisation, conformément à
-l’annexe 1, let. a, de l’ordonnance du DFI du 25 novembre 2013 sur les additifs22.
-
-21
-
-22
-
-Règlement (CE) no 853/2004 du Parlement européen et du Conseil du 29 avril 2004 fixant
-des règles spécifiques d’hygiène applicables aux denrées alimentaires d’origine animale,
-JO L 139 du 30.4.2004, p. 55; modifié en dernier lieu par le règlement (UE) 2016/355,
-JO L 67 du 12.3.2016, p. 22.
-RS 817.022.31
-
-21
-
-817.022.16
-
-Denrées alimentaires et objets usuels
+l’annexe 1, let. a, de l’ordonnance du DFI du 25 novembre 2013 sur les additifs30.
 
 Chapitre 3
 
@@ -1630,7 +1640,17 @@ animale.
 fabriqués en employant des auxiliaires technologiques d’origine animale peuvent
 porter une indication visée à l’al. 1 s’ils sont séparés des composants protéiniques
 d’origine animale des auxiliaires technologiques et nettoyés.
+30
+
+22
+
+RS 817.022.31
+
+Information sur les denrées alimentaires. O du DFI
+
 Art. 41
+
+817.022.16
 
 Informations concernant l’absence de gluten ou la teneur réduite
 en gluten
@@ -1654,12 +1674,6 @@ ne dépassant pas 100 mg/kg.
 
 en gluten» contient de l’avoine, cette dernière doit avoir été spécialement fabriquée,
 préparée et ou transformée de façon à éviter une contamination par du blé, du seigle,
-22
-
-Information sur les denrées alimentaires. O du DFI
-
-817.022.16
-
 de l’orge ou leurs variétés croisées. Sa teneur en gluten ne doit pas dépasser
 20 mg/kg.
 3 Les denrées alimentaires visées à l’al. 1 peuvent porter la mention «Convient aux
@@ -1699,7 +1713,13 @@ ne dépasse pas 2 g par 100 g de matière sèche.
 sommation contient moins de 0,1 g de lactose par 100 g ou 100 ml. Cette quantité a
 valeur de dose journalière pour les compléments alimentaires.
 
+23
+
+817.022.16
+
 Chapitre 4
+
+Denrées alimentaires et objets usuels
 
 Actualisation des annexes
 
@@ -1710,20 +1730,7 @@ techniques et des législations des principaux partenaires commerciaux de la Sui
 2 Il peut édicter des dispositions transitoires.
 3 Lors de l’adaptation des annexes 13 et 14, il tient compte du registre communau-
 
-taire selon l’art. 20 du règlement (CE) no 1924/200623.
-
-23
-
-Règlement (CE) no 1924/2006 du Parlement européen et du Conseil du 20 décembre 2006
-concernant les allégations nutritionnelles et de santé portant sur les denrées alimentaires,
-JO L 404 du 30.12.2006, p. 9; modifié en dernier lieu par le règlement (UE)
-no 1047/2012, JO L 310 du 9.11.2012, p. 36.
-
-23
-
-817.022.16
-
-Denrées alimentaires et objets usuels
+taire selon l’art. 20 du règlement (CE) no 1924/200631.
 
 Chapitre 5
 
@@ -1734,7 +1741,7 @@ Art. 44
 Abrogation du droit en vigueur
 
 L’ordonnance du DFI du 23 novembre 2005 sur l’étiquetage et la publicité des
-denrées alimentaires (OEDAl)24 est abrogée.
+denrées alimentaires (OEDAl)32 est abrogée.
 Art. 45
 
 Disposition transitoire
@@ -1750,17 +1757,23 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er mai 2017.
 
-24
+31
+
+32
 
 24
 
+Règlement (CE) no 1924/2006 du Parlement européen et du Conseil du 20 décembre 2006
+concernant les allégations nutritionnelles et de santé portant sur les denrées alimentaires,
+JO L 404 du 30.12.2006, p. 9; modifié en dernier lieu par le règlement (UE)
+no 1047/2012, JO L 310 du 9.11.2012, p. 36.
 [RO 2005 6159, 2006 733 4981, 2008 1029 6045, 2009 2025, 2010 975 1475 4649,
 2011 6255, 2012 6811, 2013 5031]
 
 Information sur les denrées alimentaires. O du DFI
 
 817.022.16
-Annexe 1
+Annexe 133
 (art. 2 et 6, al. 1)
 
 Définitions
@@ -1819,10 +1832,13 @@ Lot: un ensemble d’unités de production ou de vente d’une denrée alimentai
 
 8.
 
-Nutriments: les lipides, les glucides, les fibres alimentaires, les protéines, le
-sel, les vitamines et les sels minéraux dont la liste est établie à l’annexe 10,
-partie A, ch. 1, et les substances qui relèvent ou sont des composants de
-l’une de ces catégories.
+Nutriments: les matières grasses, les glucides, les fibres alimentaires, les
+protéines, le sel, les vitamines et les sels minéraux dont la liste est établie à
+l’annexe 10, partie A, ch. 1, et les substances qui relèvent ou sont des composants de l’une de ces catégories.
+
+33
+
+Mise à jour selon l’erratum du 12 juin 2018 (RO 2018 2317).
 
 25
 
@@ -1841,8 +1857,8 @@ la valeur énergétique, la valeur calorique ou l’énergie, ou
 9.2
 
 la valeur énergétique et un ou plusieurs des nutriments suivants:
-a. graisses (acides gras saturés, acides gras mono-insaturés et acides gras
-polyinsaturés),
+a. matières grasses (acides gras saturés, acides gras mono-insaturés et
+acides gras polyinsaturés),
 b. glucides (sucres, polyols et amidon),
 c. fibres alimentaires ou (substances de lest),
 d. protéines,
@@ -1853,7 +1869,7 @@ partie A, ch. 2.
 
 10.
 
-Graisses: les lipides totaux, y compris les phospholipides.
+Matières grasses: les lipides totaux, y compris les phospholipides.
 
 11.
 
@@ -2033,7 +2049,7 @@ Denrées alimentaires emballées dans certains gaz
 1.1 denrées alimentaires dont la durée
 de conservation a été prolongée par
 un gaz d’emballage autorisé selon
-le règlement (CE) no 1333/200825
+le règlement (CE) no 1333/200834
 2
 
 Mention/avertissement
@@ -2055,7 +2071,7 @@ et un ou des édulcorants autorisés
 La dénomination de la denrée alimentaire est assortie de la mention «avec
 sucre(s) édulcorant(s)»
 
-25
+34
 
 Règlement (CE) no 1333/2008 du Parlement européen et du Conseil du 16 décembre 2008
 sur les additifs alimentaires, JO L 354 du 31.12.2008, p. 16; modifié en dernier lieu par le
@@ -2307,9 +2323,9 @@ Corps
 Denrées alimentaires et objets usuels
 
 Annexe 4
-(art. 5, al. 2, let. b, ch. 2, et 15, al. 5)
+(art. 5, al. 135, let. b, ch. 2, et 15, al. 5)
 
-Zones de pêche de la FAO26
+Zones de pêche de la FAO36
 Zone de pêche
 
 Délimitation de la zone
@@ -2398,10 +2414,13 @@ Pacifique, Antarctique
 
 Zone FAO no 88
 
-26
+35
+36
 
 34
 
+Le renvoi a été adapté au 1er mai 2017 en application de l’art. 12 al. 2 de la L du 18 juin
+2004 sur les publications officielles (RS 170.512).
 FAO = Food and Agriculture Organisation of the United Nations (Organisation des
 Nations Unies pour l’alimentation et l’agriculture)
 
@@ -2733,12 +2752,12 @@ Agent de traitement de la farine
 
 Partie D
 
-Amidon modifié27
+Amidon modifié37
 Acidifiant
 Correcteur d’acidité
 Agent moussant
 Antimoussant
-Sels de fonte28
+Sels de fonte38
 Stabilisant
 Édulcorant
 Gaz propulseur
@@ -2756,7 +2775,7 @@ Les arômes sont désignés:
 
 soit sous le terme «arôme(s)», soit sous une dénomination ou une description
 plus spécifique de l’arôme si l’agent aromatisant contient des arômes tels
-que définis à l’art. 2, al. 1, let. b à h, de l’ordonnance du DFI du 16 décembre 2016 sur les arômes29;
+que définis à l’art. 2, al. 1, let. b à h, de l’ordonnance du DFI du 16 décembre 2016 sur les arômes39;
 
 1.2
 
@@ -2771,9 +2790,9 @@ DFI du … sur les arômes et confère un arôme de fumée aux denrées alimenta
 Le qualificatif «naturel» est utilisé pour désigner un arôme conformément à
 l’art. 10 de l’ordonnance du DFI sur les arômes.
 
-27
-28
-29
+37
+38
+39
 
 L’indication de la catégorie fonctionnelle ou du numéro E n’est pas requise.
 Uniquement dans le cas des fromages fondus et des produits à base de fromage fondu.
@@ -3302,7 +3321,7 @@ Les denrées alimentaires vendues en vrac
 
 Information sur les denrées alimentaires. O du DFI
 
-Annexe 10
+Annexe 1040
 (art. 23, al. 1, let. f, 27, al. 2 et 3, 28, al. 2, et 29, al. 1, let. b, ch. 1)
 
 Apports de référence
@@ -3380,7 +3399,7 @@ Manganèse (mg)
 Vitamine B6 (mg)
 Acide folique (μg)
 
-Fluor (mg)
+Fluorure (mg)
 
 3.5
 
@@ -3438,6 +3457,10 @@ dans le cas des boissons, ou
 15 % des valeurs nutritionnelles de référence visées au ch. 1 par portion si
 l’emballage ne contient qu’une seule portion.
 
+40
+
+Mise à jour selon l’erratum du 12 juin 2018 (RO 2018 2317).
+
 49
 
 817.022.16
@@ -3455,7 +3478,7 @@ Apport de référence
 
 8400 kJ/2000 kcal
 
-Graisses totales
+Matières grasses totales
 
 70 g
 
@@ -3485,7 +3508,7 @@ Sel
 
 Information sur les denrées alimentaires. O du DFI
 
-Annexe 11
+Annexe 1141
 (art. 25, al. 1, let. b, et 26, al. 2)
 
 Présentation de la déclaration nutritionnelle
@@ -3497,7 +3520,7 @@ informations sont les suivants:
 
 kJ/kcal
 
-Graisses
+Matières grasses
 dont:
 – acides gras saturés
 – acides gras monoinsaturés
@@ -3512,11 +3535,9 @@ dont:
 – amidon
 
 g
-
 g
 g
 g
-
 g
 g
 g
@@ -3538,13 +3559,17 @@ Vitamines et sels minéraux
 les unités de mesure figurant à
 l’annexe 10, partie A, ch. 1
 
+41
+
+Mise à jour selon l’erratum du 12 juin 2018 (RO 2018 2317).
+
 51
 
 817.022.16
 
 Denrées alimentaires et objets usuels
 
-Annexe 12
+Annexe 1242
 (art. 26, al. 1)
 
 Coefficients de conversion pour le calcul de l’énergie
@@ -3562,7 +3587,7 @@ Protéines
 
 17 kJ/g = 4 kcal/g
 
-Graisses
+Matières grasses
 
 37 kJ/g = 9 kcal/g
 
@@ -3587,7 +3612,11 @@ Fibres alimentaires
 
 0 kJ/g = 0 kcal/g
 
+42
+
 52
+
+Mise à jour selon l’erratum du 12 juin 2018 (RO 2018 2317).
 
 Information sur les denrées alimentaires. O du DFI
 
@@ -3866,7 +3895,7 @@ ou par 100 ml.
 
 Pour les eaux autres que l’eau minérale naturelle ou l’eau de source selon
 l’art. 5 et à l’art. 12 de l’ordonnance du DFI du 16 décembre 2016 sur les
-boissons30, la teneur en sodium ne doit pas dépasser 2 mg par 100 ml.
+boissons43, la teneur en sodium ne doit pas dépasser 2 mg par 100 ml.
 
 20.3
 
@@ -3905,7 +3934,7 @@ de sel de cuisine, ou toute autre allégation susceptible d’avoir le même sen
 consommateur, ne peut être faite que si le produit ne contient pas plus de 0,005 g de
 sodium ou de l’équivalent en sel de cuisine par 100 g.
 
-30
+43
 
 RS 817.022.12
 
@@ -4083,10 +4112,10 @@ b. ne dépasse pas 1 g par 100 g de matière sèche.
 
 Les pâtes alimentaires pauvres en protéines peuvent, contrairement aux pâtes
 visées aux art. 70 à 72 de l’ordonnance du DFI du 16 décembre 2016 sur les
-denrées alimentaires d’origine végétale, les champignons et le sel comestible31, contenir des champignons, du sel et des proportions variables
+denrées alimentaires d’origine végétale, les champignons et le sel comestible44, contenir des champignons, du sel et des proportions variables
 d’amidon.
 
-31
+44
 
 60
 
@@ -4334,8 +4363,6 @@ normaux des enfants
 
 Conditions d’utilisation
 
-Restrictions/avertissements
-
 L’allégation ne peut être utilisée que pour une denrée
 alimentaire qui est au moins une source d’acide pantothénique selon l’annexe 13, ch. 28.
 L’allégation ne peut être utilisée que pour une denrée
@@ -4350,7 +4377,10 @@ l’annexe 13, ch. 6,. Le consommateur doit être informé
 que l’effet bénéfique est obtenu par la consommation
 journalière de 2 g d’ALA.
 Le consommateur doit être informé que l’effet bénéfique
-est obtenu par la prise journalière de 2 g d’ALA et une consommation journalière de 10 g d’acide linolénique (AL).
+est obtenu par la prise journalière de 2 g d’acide αlinolénique (ALA) et une consommation journalière de 10
+g d’acide linoléique (AL).
+
+Restrictions/avertissements
 
 817.022.16
 
@@ -4385,7 +4415,7 @@ L’allégation ne peut être utilisée pour une denrée alimentaire que si les 
 ces glucides consistent en amidon digestible constitué
 à 40 % au moins d’ALD.
 Cette allégation de santé est protégée par le règlement
-(UE) no 851/201332.
+(UE) no 851/201345.
 L’allégation ne peut être utilisée que pour une denrée
 alimentaire dans laquelle l’amidon digestible a été remplacé par de l’amidon résistant de telle sorte que la teneur
 définitive en amidon résistant représente au moins 14 %
@@ -4412,7 +4442,7 @@ d’endosperme de blé la hausse de la glycémie après ce repas.
 Bêta-glucane
 d’avoine
 
-32
+45
 
 65
 
@@ -4579,9 +4609,9 @@ L’allégation peut uniquement être utilisée si les boissons
 acides reformulées correspondent à la description de la
 denrée alimentaire faisant l’objet de ladite allégation.
 Cette allégation de santé est protégée par le règlement
-(UE) no 851/201333.
+(UE) no 851/201346.
 
-33
+46
 
 67
 
@@ -5038,14 +5068,14 @@ Eau
 
 Eau
 
-34
-35
+47
+48
 
 73
 
 Pour que l’allégation soit admise, la denrée alimentaire
 doit répondre aux exigences prévues à l’art. 33, let. b,
-OBNP34. Pour que l’effet allégué soit obtenu, un repas
+OBNP47. Pour que l’effet allégué soit obtenu, un repas
 de la journée doit être remplacé par un substitut de repas.
 L’allégation ne peut être utilisée que pour une denrée
 alimentaire qui remplit les exigences minimales relatives
@@ -5077,7 +5107,7 @@ que pour de l’eau conforme aux
 exigences de l’ordonnance du
 DFI du 16 décembre 2016 sur
 l’eau potable et l’eau des installations de baignade et de douche
-accessibles au public35.
+accessibles au public48.
 L’allégation ne peut être utilisée
 que pour de l’eau conforme aux
 exigences de l’ordonnance du
@@ -5277,7 +5307,7 @@ cacao) ou le chocolat noir qui garantissent une consommation journalière d’au
 présentant un degré de polymérisation compris entre 1
 et 10.
 Cette allégation de santé est protégée par le règlement
-(UE) no 851/201336.
+(UE) no 851/201349.
 L’allégation ne peut être utilisée que pour des gélules ou
 des comprimés contenant de l’extrait de cacao à forte
 teneur en flavanols qui garantissent une consommation
@@ -5285,9 +5315,9 @@ journalière d’au moins 200 mg de flavanols de cacao
 présentant un degré de polymérisation compris entre 1
 et 10.
 Cette allégation de santé est protégée par le règlement
-(UE) 2015/53937.
+(UE) 2015/53950.
 
-36
+49
 
 76
 
@@ -5374,7 +5404,7 @@ L’allégation ne peut être utilisée que pour une denrée
 alimentaire qui est au moins une source de folates selon
 l’annexe 13, ch. 28.
 
-37
+50
 
 77
 
@@ -5806,7 +5836,7 @@ un mélange non fractionné de monosaccharides
 (< 10 %), de disaccharides, de fructanes de type inuline
 et d’inuline extraite de la chicorée, au degré de polymérisation moyen supérieur ou égal à 9.
 Cette allégation de santé est protégée par le règlement
-(UE) 2015/231438.
+(UE) 2015/231451.
 L’allégation ne peut être utilisée que pour une denrée
 alimentaire qui est au moins une source d’iode selon
 l’annexe 13, ch. 28.
@@ -5814,7 +5844,7 @@ L’allégation ne peut être utilisée que pour une denrée
 alimentaire qui est au moins une source d’iode selon
 l’annexe 13, ch. 28.
 
-38
+51
 
 83
 
@@ -5865,7 +5895,7 @@ L’allégation ne peut être utilisée que pour une denrée
 alimentaire qui est au moins une source d’iode selon
 l’annexe 13, ch. 28.
 L’allégation ne peut être utilisée que pour des compléments alimentaires, à une dose minimale de 4500 unités
-de FCC39 , la population cible devant être invitée à en
+de FCC52 , la population cible devant être invitée à en
 consommer avec chaque produit contenant du lactose.
 
 Iode
@@ -5884,7 +5914,7 @@ Magnésium
 Le magnésium contribue à l’équilibre
 électrolytique.
 
-39
+52
 
 84
 
@@ -6531,7 +6561,7 @@ de qualité alimentaire
 
 Succédanés du
 La consommation de denrées alimensucre, à savoir édul- taires/boissons contenant du x (nom du succécorants intenses;
-dané du sucre)40 ou les sucres D-tagatose ou
+dané du sucre)53 ou les sucres D-tagatose ou
 isomaltulose à la place de sucre entraîne une
 xylitol, sorbitol,
 hausse de la glycémie inférieure à celle
@@ -6542,7 +6572,7 @@ lactitol, isomalt,
 etpolydextrose ou
 D-tagatose et isomaltulose
 
-40
+53
 
 92
 
@@ -6594,7 +6624,7 @@ Succédanés du
 La consommation de denrées alimentaires/
 sucre, à savoir édul- boissons contenant x (nom du succédané du
 corants intenses;
-sucre) 41ou d’autres sucres D-tagatose et
+sucre) 54ou d’autres sucres D-tagatose et
 isomaltulose à la place de sucre contribue au
 xylitol, sorbitol,
 maintien de la minéralisation des dents.
@@ -6623,7 +6653,7 @@ Thiamine
 La thiamine contribue à une fonction
 cardiaque normale
 
-41
+54
 
 93
 
