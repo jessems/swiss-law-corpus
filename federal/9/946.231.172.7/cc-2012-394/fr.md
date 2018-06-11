@@ -4,8 +4,8 @@ sr: "946.231.172.7"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/394"
 title: "Ordonnance du 8 juin 2012 instituant des mesures à l'encontre de la Syrie"
 lang: "fr"
-version: "2018-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/394/20180601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2012-394-20180601-fr-pdf-a.pdf"
+version: "2018-06-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/394/20180612/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2012-394-20180612-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ instituant des mesures à l’encontre de la Syrie
 
 946.231.172.7
 
-du 8 juin 2012 (Etat le 1er juin 2018)
+du 8 juin 2012 (Etat le 12 juin 2018)
 
 Le Conseil fédéral suisse,
 vu l’art. 2 de la loi du 22 mars 2002 sur les embargos (LEmb)1,
@@ -238,8 +238,7 @@ b.
 
 à l’achat et au transport de produits pétroliers en vue:
 1. de la fourniture d’une aide humanitaire ou d’une aide à la population
-civile en Syrie par des organismes publics ou par des entreprises et
-entités recevant des contributions de la Confédération à cette fin,
+civile en Syrie par des organismes publics ou par des entreprises et entités recevant des contributions de la Confédération à cette fin,
 2. de l’exercice des activités officielles de représentations diplomatiques
 ou consulaires de la Suisse et de l’accomplissement de missions officielles de la Confédération.7
 
@@ -363,8 +362,7 @@ existants;
 
 b.
 
-aux interdictions prévues aux al. 1 à 4 pour permettre de servir des buts
-humanitaires.12
+aux interdictions prévues aux al. 1 à 4 pour permettre de servir des buts humanitaires.12
 
 Art. 6
 
@@ -754,8 +752,7 @@ des personnes physiques, entreprises et entités sises en Syrie;
 d.
 
 des personnes physiques, entreprises et entités agissant selon les instructions
-ou pour le compte du gouvernement syrien ou des personnes physiques,
-entreprises et entités visées aux let. b et c.
+ou pour le compte du gouvernement syrien ou des personnes physiques, entreprises et entités visées aux let. b et c.
 
 Art. 17
 
@@ -1242,8 +1239,7 @@ par. 1A004 ou à l’al. 2B352f1
 
 1A004a
 
-IX.A2.003 Postes de sécurité microbiologique ou isolateurs assurant un
-environnement équivalent à la classe 2 de sécurité biologique
+IX.A2.003 Postes de sécurité microbiologique ou isolateurs assurant un environnement équivalent à la classe 2 de sécurité biologique
 
 2B352f2
 
@@ -1296,9 +1292,7 @@ venant en contact direct avec les fluides contenus ou à produire
 sont constituées des matériaux suivants:
 1. aciers inoxydables contenant au minimum 10,5 % de chrome
 et au maximum 1,2 % de carbone;
-b. agitateurs pour utilisation dans des réacteurs ou cuves de
-réaction visés à l’al. 2B350a dont toutes les surfaces venant en
-contact direct avec les fluides contenus ou à produire sont constituées des matériaux suivants:
+b. agitateurs pour utilisation dans des réacteurs ou cuves de réaction visés à l’al. 2B350a dont toutes les surfaces venant en contact direct avec les fluides contenus ou à produire sont constituées des matériaux suivants:
 1. aciers inoxydables contenant au minimum 10,5 % de chrome
 et au maximum 1,2 % de carbone;
 c. cuves, citernes ou conteneurs d’un volume (géométrique) interne
@@ -2100,11 +2094,10 @@ par les sanctions financières
 
 Cette annexe n’est pas publiée au RO (RO 2013 255 583 1369 3675, 2014 1891 2477
 2941 4699, 2015 807 987 1681 2081 2227, 2016 267 1779 3433 3811 4147 4493,
-2017 2169 3399 3743 3885 5139, 2018 995 1207). L’annexe peut être commandée au
-SECO, secteur Sanctions, Holzikofenweg 36, 3003 Berne ou consulté sur
-www.seco.admin.ch > Economie extérieure et Coopération économique > Relations
-économiques > Contrôles à l’exportation et sanction > Sanctions/Embargos > Sanctions
-de la Suisse
+2017 2169 3399 3743 3885 5139, 2018 995 1207 2325). L’annexe peut être commandée
+au SECO, secteur Sanctions, Holzikofenweg 36, 3003 Berne ou consulté sur
+www.seco.admin.ch > Economie extérieure et Coopération économique > Relations économiques > Contrôles à l’exportation et sanction > Sanctions/Embargos > Sanctions de la
+Suisse
 
 Mesures à l’encontre de la Syrie. O
 
@@ -2557,8 +2550,7 @@ Inhibiteurs de corrosion pour huiles lubrifiantes:
 – autres;
 Inhibiteurs de corrosion pour d’autres liquides utilisés aux
 mêmes fins que les huiles minérales.
-Additifs antiglace pour systèmes d’alimentation
-(additifs antigel)
+Additifs antiglace pour systèmes d’alimentation (additifs antigel)
 Additifs antiglace pour systèmes d’alimentation pour huiles
 lubrifiantes:
 – contenant des huiles de pétrole;
