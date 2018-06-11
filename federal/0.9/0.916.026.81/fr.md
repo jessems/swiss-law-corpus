@@ -4,8 +4,8 @@ sr: "0.916.026.81"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/323"
 title: "Accord du 21 juin 1999 entre la Confédération suisse et la Communauté européenne relatif aux échanges de produits agricoles (avec annexes et acte final)"
 lang: "fr"
-version: "2017-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/323/20170701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-323-20170701-fr-pdf-a.pdf"
+version: "2018-06-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/323/20180612/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-323-20180612-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approuvé par l’Assemblée fédérale le 8 octobre 19991
 Instrument de ratification déposé par la Suisse le 16 octobre 2000
 Entré en vigueur le 1er juin 2002
 
-(Etat le 1er juillet 2017)
+(Etat le 12 juin 2018)
 
 La Confédération suisse,
 ci-après dénommée «la Suisse»,
@@ -602,12 +602,12 @@ applicable
 (en francs suisses/
 100 kg brut)
 
-Chevaux vivants (à l’exclusion des animaux
 0.00
+Chevaux vivants (à l’exclusion des animaux
 reproducteurs de race pure et de boucherie)
 (en nombre de têtes)
-40.—
 Viande de chèvre, fraîche, réfrigérée
+40.—
 ou congelée
 Poitrines de coq et de poules des espèces domes- 15.—
 tiques, congelées
@@ -633,8 +633,8 @@ ou pintades des espèces domestiques, congelés
 11.—
 Viandes et abats comestibles de lapins ou de
 lièvres, frais, réfrigérés ou congelés
-Viandes et abats comestibles de gibier, frais,
 0.00
+Viandes et abats comestibles de gibier, frais,
 réfrigérés ou congelés (à l’exclusion de ceux de
 lièvres et de sangliers)
 droit nul
@@ -1239,8 +1239,8 @@ entière, en morceaux ou en fines tranches
 Tomates, entières ou en morceaux, préparées ou
 conservées autrement qu’au vinaigre ou à l’acide
 acétique:
-– en récipients excédant 5 kg
 2.50
+– en récipients excédant 5 kg
 – en récipients n’excédant pas 5 kg
 4.50
 droit nul
@@ -1389,8 +1389,8 @@ d’une contenance:
 8.50
 – excédant 2 l(5)
 8.50
-Porto, en récipients d’une contenance
 droit nul
+Porto, en récipients d’une contenance
 n’excédant pas 2 l, selon description(6)
 droit nul
 Retsina (vin blanc grec) en récipients d’une
@@ -1536,8 +1536,8 @@ Crème, d’une teneur en poids de matières
 droit nul
 grasses excédant 6 %
 Yoghourts
-Laits spéciaux, dits «pour nourrissons», en
 43.80
+Laits spéciaux, dits «pour nourrissons», en
 récipients hermétiquement fermés, d’un contenu
 net n’excédant pas 500 g, d’une teneur en poids
 de matières grasses excédant 10 %h(1)
@@ -5171,6 +5171,10 @@ un résumé des faits pertinents.
 (3) Les demandes sont faites dans une des langues officielles des Parties.
 (4) Si une demande ne remplit pas les conditions formelles, il est possible de demander qu’elle soit corrigée ou complétée; il est toutefois possible d’ordonner des
 mesures conservatoires.
+Art. 20
+
+Procédure
+
 (1) Sur demande de l’autorité requérante, l’autorité requise lui communique tout
 renseignement utile lui permettant de s’assurer que la réglementation relative au
 commerce de produits vitivinicoles est correctement appliquée, notamment les
@@ -5212,14 +5216,16 @@ produisent un mandat écrit qui définit leur identité et leur qualité;
 jouissent, sous réserve des restrictions que la législation applicable à
 l’autorité requise impose à ses agents dans l’exercice des contrôles en question:
 – des droits d’accès prévus à l’art. 16 par. 3,
-– d’un droit d’information sur les résultats des contrôles effectués par les
-agents de l’autorité requise au titre de l’art. 16 par. 3;
 83
 
 0.916.026.81
 –
+–
 
 Production agricole
+
+d’un droit d’information sur les résultats des contrôles effectués par les
+agents de l’autorité requise au titre de l’art. 16 par. 3;
 
 adoptent, au cours des contrôles, une attitude compatible avec les règles et
 usages qui s’imposent aux agents de la Partie sur le territoire duquel
@@ -5268,20 +5274,20 @@ appartient alors à l’autorité requise de décider de la manière dont elle d
 cette demande.
 (3) Si l’assistance est refusée, la décision et ses motivations doivent être notifiées
 sans délai à l’autorité requérante.
+
+84
+
+Echanges de produits agricoles. Ac. avec la CE
+
 Art. 22
+
+0.916.026.81
 
 Informations et documentations
 
 (1) L’autorité requise communique les résultats des enquêtes à l’autorité requérante
 sous forme de documents, de copies certifiées conformes, de rapports et de textes
 similaires.
-
-84
-
-Echanges de produits agricoles. Ac. avec la CE
-
-0.916.026.81
-
 (2) Les documents visés au par. 1 peuvent être remplacés par des renseignements
 informatisés produits, sous quelque forme que ce soit, aux mêmes fins.
 (3) Les informations visées aux art. 18 et 20 sont accompagnées des documents ou
@@ -5333,17 +5339,18 @@ limites plus strictes que celles fixées par le présent titre, à fournir des r
 limites plus strictes.
 (3) Les renseignements recueillis ne sont utilisés qu’aux fins du présent titre; ils ne
 peuvent être utilisés à d’autres fins sur le territoire d’une Partie qu’avec l’accord
-écrit préalable de l’autorité administrative qui les a fournis et sont, en outre, soumis
-aux restrictions imposées par cette autorité.
-(4) Le par. 1 ne fait pas obstacle à l’utilisation des renseignements dans le cadre
-d’actions judiciaires ou administratives engagées par la suite pour infractions au
-droit pénal commun, à condition qu’ils aient été obtenus dans le cadre d’une assistance juridique internationale.
+
 85
 
 0.916.026.81
 
 Production agricole
 
+écrit préalable de l’autorité administrative qui les a fournis et sont, en outre, soumis
+aux restrictions imposées par cette autorité.
+(4) Le par. 1 ne fait pas obstacle à l’utilisation des renseignements dans le cadre
+d’actions judiciaires ou administratives engagées par la suite pour infractions au
+droit pénal commun, à condition qu’ils aient été obtenus dans le cadre d’une assistance juridique internationale.
 (5) Les Parties peuvent, dans leurs procès-verbaux, rapports et témoignages ainsi
 qu’au cours des procédures et poursuites devant les tribunaux, invoquer à titre de
 preuve, des renseignements recueillis et des documents consultés conformément aux
@@ -5379,15 +5386,6 @@ des consultations soient engagées immédiatement après la prise desdites mesur
 (4) Si, au terme de ces consultations prévues aux par. 1 et 3, les Parties ne parviennent pas à un accord, la Partie qui a sollicité les consultations ou arrêté les mesures
 visées au par. 3 peut prendre les mesures conservatoires appropriées de manière à
 permettre l’application de la présente annexe.
-Art. 27
-
-Groupe de travail
-
-(1) Le Groupe de travail «produits vitivinicoles», ci-après dénommé Groupe de
-travail, institué selon l’art. 6, par. 7 de l’Accord examine toute question relative à la
-présente annexe et à sa mise en œuvre.
-(2) Le Groupe de travail examine périodiquement l’évolution des dispositions
-législatives et réglementaires internes des Parties dans les domaines couverts par la
 
 60
 
@@ -5397,8 +5395,17 @@ RO 1984 1317
 
 Echanges de produits agricoles. Ac. avec la CE
 
+Art. 27
+
 0.916.026.81
 
+Groupe de travail
+
+(1) Le Groupe de travail «produits vitivinicoles», ci-après dénommé Groupe de
+travail, institué selon l’art. 6, par. 7 de l’Accord examine toute question relative à la
+présente annexe et à sa mise en œuvre.
+(2) Le Groupe de travail examine périodiquement l’évolution des dispositions
+législatives et réglementaires internes des Parties dans les domaines couverts par la
 présente annexe. Il formule notamment des propositions qu’il soumet au Comité en
 vue d’adapter la présente annexe ainsi que ses appendices.
 Art. 28
@@ -17610,8 +17617,8 @@ Règlement (CE) no 999/2001
 
 291
 
-Nouvelle teneur selon l’art. 1 de la D no 1/2015 du Comité mixte vétérinaire du 17 déc. 2015, en vigueur depuis le 17 déc. 2015, avec effet depuis le
-1er janv. 2015 (RO 2016 819).
+Nouvelle teneur selon l’art. 1 de la D no 1/2015 du Comité mixte vétérinaire du 17 déc. 2015 (RO 2016 819). Mis à jour selon l’art. 1 de la D no 1/2018 du
+Comité mixte vétérinaire du 12 juin 2018, en vigueur depuis le 12 juin 2018, avec effet depuis le 1er janv. 2017 (RO 2018 3013).
 
 0.916.026.81
 
@@ -18022,63 +18029,44 @@ les échanges entre les États membres de l’Union européenne ou définis par 
 no 882/2004.
 3) Pour ses importations, la Suisse applique les mêmes dispositions que celles
 applicables en la matière au niveau de l’Union.
-4) Les autorités compétentes de la Suisse n’ont pas recours à la dérogation de
-l’examen visant à détecter la présence de Trichinella telle que prévue à l’art. 3,
-par. 2, du règlement (CE) no 2075/2005. Dans le cas où il serait fait recours à cette
-dérogation, les autorités compétentes de la Suisse s’engagent à notifier par procédure écrite à la Commission la liste des régions où le risque de présence de Trichinella chez les porcins domestiques est officiellement reconnu comme négligeable.
-Les États membres de l’Union européenne disposent d’un délai de trois mois à
-compter de cette notification pour transmettre leurs commentaires par écrit à la
-Commission. En l’absence d’objections de la part de la Commission ou d’un État
-membre de l’Union européenne, la région est reconnue comme région présentant un
-risque négligeable de présence de Trichinella et les porcins domestiques provenant
-de cette région sont dispensés de l’examen visant à détecter la présence de Trichinella lors de l’abattage. Les dispositions de l’art. 3, par. 3, du règlement (CE)
-no 2075/2005 s’appliquent alors mutatis mutandis.
+4) Les autorités Suisse s’engagent à ce que les carcasses et la viande de porcins
+domestiques mises sur le marché de l’Union européenne aient été soumises à
+l’examen visant à détecter la présence de Trichinella.
 5) Les méthodes de détection décrites à l’annexe I, chapitres I et II, du règlement
-(CE) no 2075/2005 sont utilisées en Suisse dans le cadre des examens visant à détecter la présence de Trichinella. Par contre, il n’est pas fait recours à la méthode
-d’examen trichinoscopique telle que décrite à l’annexe I, chapitre III, du règlement
-(CE) no 2075/2005.
-6) Les autorités compétentes de la Suisse peuvent déroger à l’examen visant à
-détecter la présence de Trichinella dans les carcasses et viandes de porcins domestiques destinés à l’engraissement et à la boucherie dans les établissements d’abattage
-de faible capacité.
-Cette disposition est applicable jusqu’au 31 décembre 2016.
-En application des dispositions de l’art. 8, al. 3 de l’ordonnance du DFI du
+d’exécution (UE) no 2015/1375 de la Commission114 sont utilisées en Suisse dans le
+cadre des examens visant à détecter la présence de Trichinella.
+6) En application de l’art. 8 (par. 1, let. a, et par. 3) de l’ordonnance du DFI du
 23 novembre 2005 concernant l’hygiène lors de l’abattage d’animaux (OHyAb;
-RS 817.190.1) et de l’art. 9, al. 8, de l’ordonnance du DFI du 23 novembre 2005 sur
-les denrées alimentaires d’origine animale (RS 817.022.108), ces carcasses et
+RS 817.190.1) et de l’art. 10 (par. 8) de l’ordonnance du DFI du 16 décembre 2016
+sur les denrées alimentaires d’origine animale (RS 817.022.108), les carcasses et
 viandes de porcins domestiques destinés à l’engraissement et à la boucherie ainsi
-que les préparations de viande, les produits à base de viande et les produits trans299
-
-0.916.026.81
-
-Production agricole
-
-formés à base de viande qui en sont issus portent une estampille de salubrité spéciale
-conforme au modèle défini à l’annexe 9, dernier alinéa, de l’ordonnance du DFI du
-23 novembre 2005 concernant l’hygiène lors de l’abattage d’animaux. Ces produits
-ne peuvent faire l’objet d’échanges avec les États membres de l’Union européenne
-conformément aux dispositions de l’art. 9a de l’ordonnance du DFI du 23 novembre
-2005 sur les denrées alimentaires d’origine animale.
-7) Les carcasses et viandes de porcins domestiques destinés à l’engraissement et à
-la boucherie faisant l’objet d’échanges entre les États membres de l’Union européenne et la Suisse en provenance:
-–
-
-d’exploitations reconnues indemnes de Trichinella par les autorités compétentes des États membres de l’Union européenne;
-
-–
-
-de régions où le risque de présence de Trichinella chez les porcins domestiques est officiellement reconnu comme négligeable;
-
-pour lesquelles l’examen visant à détecter la présence de Trichinella n’a pas été
-effectué en application des dispositions de l’art. 3 du règlement (CE) no 2075/2005,
-circulent aux seules et même conditions que celles faisant l’objet d’échanges entre
-les États membres de l’Union européenne.
+que les préparations de viande, les produits à base de viande et les produits transformés à base de viande qui ne sont pas destinés au marché de l’Union européenne
+portent une estampille de salubrité spéciale conforme au modèle défini à l’annexe 9,
+dernier alinéa, de l’ordonnance du DFI du 23 novembre 2005 concernant l’hygiène
+lors de l’abattage d’animaux.
+Ces produits ne peuvent faire l’objet d’échanges avec les États membres de l’Union
+européenne, conformément aux dispositions de l’art. 10 de l’ordonnance du DFI du
+16 décembre 2016.
+7) …
 8) En application des dispositions de l’art. 2 de l’ordonnance sur l’hygiène (OHyg;
 RS 817.024.1), les autorités compétentes de Suisse peuvent prévoir dans des cas
 particuliers des exceptions aux art. 8, 10 et 14 de cette ordonnance:
 a)
 
+114
+
 pour répondre aux besoins des établissements situés dans des régions de
 montagne selon la loi fédérale du 6 octobre 2006 sur la politique régionale
+
+Règlement d’exécution (UE) 2015/1375 de la Commission du 10 août 2015 fixant les
+règles spécifiques applicables aux contrôles officiels concernant la présence de Trichinella dans les viandes (JO L 212 du 11.8.2015, p. 7).
+
+299
+
+0.916.026.81
+
+Production agricole
+
 (RS 901.0) et l’ordonnance du 28 novembre sur la politique régionale
 (RS 901.021).
 Les autorités compétentes de la Suisse s’engagent à notifier ces adaptations
@@ -18094,24 +18082,17 @@ RS 817.024.1);
 La Commission et les États membres de l’Union européenne disposent d’un
 délai de trois mois à compter de la réception de la notification pour transmettre leurs observations écrites. Si nécessaire, le Comité mixte vétérinaire
 est réuni;
-
 b)
-
-300
 
 pour la fabrication de denrées alimentaires présentant des caractéristiques
 traditionnelles.
-
-Echanges de produits agricoles. Ac. avec la CE
-
-0.916.026.81
-
 Les autorités compétentes de la Suisse s’engagent à notifier ces adaptations
 par procédure écrite à la Commission au plus tard douze mois après l’octroi,
 à titre individuel ou général, desdites dérogations. Chaque notification:
 – décrit brièvement les dispositions qui ont été adaptées;
 – décrit les denrées alimentaires et les établissements concernés, et
 – fournit toute autre information pertinente.
+
 9) La Commission informe la Suisse des dérogations et des adaptations appliquées
 dans les États membres de l’Union européenne au titre de l’art. 13 du règlement
 (CE) no 852/2004, de l’art. 10 du règlement (CE) no 853/2004, de l’art. 13 du règlement (CE) no 854/2003 et de l’art. 7 du règlement (CE) no 2074/2005.
@@ -18124,12 +18105,16 @@ rectum et le mésentère des animaux de tous âges.
 11) Les laboratoires de référence de l’Union européenne pour les résidus de médicaments vétérinaires et de contaminants dans les denrées alimentaires d’origine
 animale sont les suivants:
 
-114
+300
+
+Echanges de produits agricoles. Ac. avec la CE
+
+0.916.026.81
 
 a)
 
 Pour les résidus énumérés à l’annexe I, groupe A, 1), 2), 3) et 4),
-groupe B, 2) d) et groupe B, 3) d), de la directive 96/23/CE114:
+groupe B, 2) d) et groupe B, 3) d), de la directive 96/23/CE115:
 RIKILT – Institute of Food Safety, part of Wageningen UR
 P.O. Box 230
 6700 AE Wageningen
@@ -18154,17 +18139,7 @@ Diedersdorfer Weg 1
 12277 Berlin
 Allemagne
 
-Directive 96/23/CE du Conseil du 29 avr. 1996 relative aux mesures de contrôle à mettre
-en œuvre à l’égard de certaines substances et de leurs résidus dans les animaux vivants et
-leurs produits et abrogeant les directives 85/358/CEE et 86/469/CEE et les décisions
-89/187/CEE et 91/664/CEE (JO L 125 du 23.5.1996, p. 10).
-
-301
-
-0.916.026.81
 d)
-
-Production agricole
 
 Pour les résidus énumérés à l’annexe I, groupe B, 3) c), de la directive
 96/23/CE:
@@ -18179,6 +18154,9 @@ celles prévues au titre III et à l’annexe VII du règlement (CE) no 882/2004
 12) Dans l’attente de la reconnaissance de l’alignement de la législation de l’Union
 européenne et de la législation suisse, pour les exportations vers l’Union européenne, la Suisse s’assure du respect des actes énoncés ci-après et de leurs textes
 d’application:
+
+115
+
 1.
 
 Règlement (CEE) no 315/93 du Conseil du 8 février 1993 portant établissement des procédures communautaires relatives aux contaminants dans les
@@ -18190,8 +18168,19 @@ Règlement d’exécution (UE) no 872/2012 de la Commission du 1er octobre
 2012 portant adoption de la liste de substances aromatisantes prévue par le
 règlement (CE) no 2232/96 du Parlement européen et du Conseil, introduction de ladite liste dans l’annexe I du règlement (CE) no 1334/2008 du
 Parlement européen et du Conseil et abrogation du règlement (CE)
-no 1565/2000 de la Commission et de la décision 1999/217/CE de la Commission (JO L 267 du 2.10.2012, p. 1);
 
+Directive 96/23/CE du Conseil du 29 avr. 1996 relative aux mesures de contrôle à mettre
+en œuvre à l’égard de certaines substances et de leurs résidus dans les animaux vivants et
+leurs produits et abrogeant les directives 85/358/CEE et 86/469/CEE et les décisions
+89/187/CEE et 91/664/CEE (JO L 125 du 23.5.1996, p. 10).
+
+301
+
+0.916.026.81
+
+Production agricole
+
+no 1565/2000 de la Commission et de la décision 1999/217/CE de la Commission (JO L 267 du 2.10.2012, p. 1);
 3.
 
 Directive 96/22/CE du Conseil du 29 avril 1996 concernant l’interdiction
@@ -18224,12 +18213,6 @@ Directive 1999/3/CE du Parlement européen et du Conseil du 22 février
 Décision 2002/840/CE de la Commission du 23 octobre 2002 portant adoption de la liste des unités agréées dans les pays tiers pour l’irradiation des
 denrées alimentaires (JO L 287 du 25.10.2002, p. 40);
 
-302
-
-Echanges de produits agricoles. Ac. avec la CE
-
-0.916.026.81
-
 8.
 
 Règlement (CE) no 2065/2003 du Parlement européen et du Conseil du
@@ -18251,6 +18234,13 @@ p. 16);
 possédant des propriétés aromatisantes qui sont destinés à être utilisés dans
 et sur les denrées alimentaires et modifiant le règlement (CEE) no 1601/91
 du Conseil, les règlements (CE) no 2232/96 et (CE) no 110/2008 et la directive 2000/13/CE (JO L 354 du 31.12.2008, p. 34);
+
+302
+
+Echanges de produits agricoles. Ac. avec la CE
+
+0.916.026.81
+
 13. Règlement (UE) no 231/2012 de la Commission du 9 mars 2012 établissant
 les spécifications des additifs alimentaires énumérés aux annexes II et III du
 règlement (CE) no 1333/2008 du Parlement européen et du Conseil (JO L 83
@@ -18271,7 +18261,7 @@ du 16.6.2009, p. 11).
 
 0.916.026.81
 
-Agriculture
+Production agricole
 
 «Sous-produits animaux non destinés à la consommation humaine»
 Exportations de l’Union européenne vers la Suisse et exportations de la Suisse vers l’Union européenne
@@ -18356,7 +18346,7 @@ vétérinaire.
 
 Production agricole
 
-Appendice 7115
+Appendice 7116
 
 Autorités compétentes
 Partie A
@@ -18397,7 +18387,7 @@ la Commission européenne est responsable de la coordination générale, des
 audits des systèmes d’inspection et de l’action législative nécessaire pour garantir une application uniforme des normes et exigences au sein du marché
 unique
 
-115
+116
 
 306
 
@@ -18614,7 +18604,7 @@ rapport final.
 
 Production agricole
 
-Appendice 10116
+Appendice 10117
 
 Produits animaux: contrôles aux frontières et redevances
 Chapitre I Dispositions générales
@@ -18663,7 +18653,7 @@ Modalités d’application
 1. La Commission, en collaboration avec l’Office fédéral de la sécurité alimentaire
 et des affaires vétérinaires, intègre la Suisse au système informatique TRACES,
 conformément à la décision 2004/292/CE de la Commission.
-116
+117
 
 
 312
@@ -19279,7 +19269,7 @@ dispositions relatives à la santé animale et au bien-être des animaux (JO L 1
 Echanges de produits agricoles. Ac. avec la CE
 
 0.916.026.81
-Appendice 11117
+Appendice 11118
 
 Points de contact
 I.
@@ -19300,7 +19290,7 @@ Le Directeur
 Office fédéral de la sécurité alimentaire et des affaires vétérinaires
 3003 Berne, Suisse
 
-117
+118
 
 Nouvelle teneur selon l’art. 1 de la D no 1/2015 du Comité mixte vétérinaire du
 17 déc. 2015, en vigueur depuis le 17 déc. 2015, avec effet depuis le 1er janv. 2015
@@ -19312,7 +19302,7 @@ Nouvelle teneur selon l’art. 1 de la D no 1/2015 du Comité mixte vétérinair
 
 Production agricole
 
-Annexe 12118
+Annexe 12119
 
 Relative à la protection des appellations d’origine et des
 indications géographiques des produits agricoles et des denrées
@@ -19359,7 +19349,7 @@ vigueur;
 une procédure préalable à la protection, permettant à toute personne physique ou morale ayant un intérêt légitime de faire valoir ses droits en notifiant son opposition, notamment si elle est titulaire d’une marque réputée,
 notoire ou renommée et qui existe depuis longtemps.
 
-118
+119
 
 326
 
@@ -19583,7 +19573,7 @@ Art. 10
 Relation avec les accords internationaux
 
 La présente annexe s’applique sans préjudice des droits et obligations des Parties en
-vertu de l’accord instituant l’Organisation mondiale du commerce119, ainsi que de
+vertu de l’accord instituant l’Organisation mondiale du commerce120, ainsi que de
 tout autre accord multilatéral relatif au droit de la propriété intellectuelle auquel la
 Suisse et l’Union sont Parties contractantes.
 Art. 11
@@ -19619,7 +19609,7 @@ Coopération bilatérale
 
 1. Les Parties se prêtent mutuellement assistance.
 2. Les Parties s’échangent, régulièrement ou à la demande d’une Partie, toute information utile au bon fonctionnement de cette annexe, notamment en ce qui concerne l’évolution des dispositions législatives et réglementaires des Parties ou de
-119
+120
 
 330
 
@@ -19674,7 +19664,7 @@ ladite annexe, peut se poursuivre jusqu’à l’épuisement des stocks.
 
 Production agricole
 
-Appendice 1120
+Appendice 1121
 
 Listes des IGs respectives faisant l’objet de la protection
 par l’autre Partie
@@ -19751,7 +19741,7 @@ AOP
 
 (1) Conformément à la législation suisse en vigueur, comme figurant à l’appendice 2.
 
-120
+121
 
 332
 
@@ -20642,7 +20632,7 @@ Huiles et matières grasses
 
 AOP
 
-Βιάννος Ηρακλείου ΚρήτηςViannos Irakliou Kritis
+Βιάννος Ηρακλείου Κρήτης Viannos Irakliou Kritis
 Βόρειος Μυλοπόταμος
 Vorios
 Ρεθύμνης Κρήτης
@@ -22635,7 +22625,7 @@ Gâche vendéenne
 IGP
 
 Génisse Fleur d’Aubrac
-Gruyère121
+Gruyère122
 Haricot tarbais
 
 IGP
@@ -22734,7 +22724,7 @@ en l’état ou transformés
 Fromages
 Fromages
 
-121
+122
 
 352
 
@@ -26077,7 +26067,8 @@ Scotch Beef
 –
 Scotch Lamb
 –
-Scottish Farmed Salmon –
+Scottish Farmed Salmon
+–
 
 IGP
 AOP
@@ -26242,7 +26233,7 @@ Fromages
 Echanges de produits agricoles. Ac. avec la CE
 
 0.916.026.81
-Appendice 2122
+Appendice 2123
 
 Législations des Parties
 Législation de l’Union européenne
@@ -26263,7 +26254,7 @@ Législation de la Confédération suisse
 Ordonnance du 28 mai 1997 concernant la protection des appellations d’origine et
 des indications géographiques des produits agricoles et des produits agricoles transformés, modifiée en dernier lieu le 1er janvier 2015 (RS 910.12, RO 2014 3903).
 
-122
+123
 
 Nouvelle teneur selon l’art. 1 de la D no 1/2017 du 22 juin 2017 du Comité mixte de
 l’agriculture, en vigueur depuis le 1er juil. 2017 (RO 2017 3985).
@@ -26425,7 +26416,7 @@ Végétaux destinés à la plantation à l’exception des semences
 
 Beta vulgaris L.
 Humulus lupulus L.
-Prunus L.123
+Prunus L.124
 
 1.2
 
@@ -26457,7 +26448,7 @@ Végétaux, à l’exception des fruits et des semences
 
 Vitis L.
 
-123
+124
 
 382
 
@@ -27355,9 +27346,9 @@ Ces comités se réunissent sans la présence des représentants de la Suisse lo
 votes.
 En ce qui concerne les autres comités traitant des domaines couverts par les présents
 accords et pour lesquels la Suisse, soit a repris l’acquis communautaire, soit l’applique par équivalence, la Commission consultera les experts de la Suisse selon la
-formule de l’art. 100 de l’accord EEE124.
+formule de l’art. 100 de l’accord EEE125.
 
-124
+125
 
 FF 1992 IV 655
 
@@ -27367,7 +27358,7 @@ FF 1992 IV 655
 
 Production agricole
 
-Acte final de la modification du 23 décembre 2008125
+Acte final de la modification du 23 décembre 2008126
 
 Les plénipotentiaires de
 la Communauté européenne,
@@ -27397,7 +27388,7 @@ Hans Wyss
 
 Paul Van Geldorp
 
-125
+126
 
 400
 
@@ -27425,7 +27416,7 @@ alignera le cas échéant sur les règles communautaires en la matière.
 
 Production agricole
 
-Acte final de la modification du 14 mai 2009126
+Acte final de la modification du 14 mai 2009127
 
 Les représentants
 de la Confédération suisse,
@@ -27459,7 +27450,7 @@ Jacques de Watteville
 
 Milena Vicenová
 
-126
+127
 
 402
 
@@ -27513,7 +27504,7 @@ la Suisse soient aménagées de façon à limiter les entraves aux échanges.
 
 Production agricole
 
-Acte final de la modification du 17 mai 2011127
+Acte final de la modification du 17 mai 2011128
 
 Les plénipotentiaires
 de la Confédération suisse,
@@ -27549,7 +27540,7 @@ Si nécessaire et selon les procédures de l’art. 16 de l’annexe 12, le Comi
 considérer une modification de l’art. 8 pour préciser les dispositions spécifiques
 concernant les dénominations homonymes.
 
-127
+128
 
 404
 
