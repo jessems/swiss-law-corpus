@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "681.713"
 title: "Reglement über die Vergütung der Geschäftsleitung der Aargauischen Kantonalbank"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/6584/de"
+version: "2018-06-12"
+source: "https://www.lexfind.ch/tolv/6585/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1780"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Reglement
 über die Vergütung der Geschäftsleitung der Aargauischen
 Kantonalbank
-Vom 19. November 2015 (Stand 1. Januar 2016)
+Vom 19. November 2015 (Stand 12. Juni 2018)
 
 Der Bankrat der Aargauischen Kantonalbank,
 gestützt auf die §§ 11 und 14 des Gesetzes über die Aargauische Kantonalbank
@@ -74,14 +74,16 @@ vor.
 Die oder der Vorsitzende der Geschäftsleitung
 1
 Der Bruttolohn der oder des Vorsitzenden der Geschäftsleitung besteht aus einem
-festen Salär, welches das Doppelte des Bruttolohns eines Mitglieds des Regierungs rats nicht übersteigt.
+festen Salär sowie allenfalls aus einem variablen Salär und übersteigt insgesamt
+nicht das Doppelte des Bruttolohns eines Mitglieds des Regierungsrats. *
 2
 Die oder der Vorsitzende der Geschäftsleitung beantragt dem Personal- und Vergütungsausschuss des Bankrats das feste und das variable Salär der übrigen Mitglieder
 der Geschäftsleitung.
 § 4
 Die übrigen Mitglieder der Geschäftsleitung
 1
-Das feste Salär der übrigen Mitglieder der Geschäftsleitung beträgt je nach Funkti on zwischen der Hälfte und drei Vierteln des Bruttolohns des Vorsitzenden der Ge schäftsleitung.
+Das feste Salär der übrigen Mitglieder der Geschäftsleitung beträgt je nach Funkti on zwischen der Hälfte und drei Vierteln des maximal zulässigen Bruttolohns des
+Vorsitzenden der Geschäftsleitung. *
 2
 Den Mitgliedern der Geschäftsleitung kann ein variables Salär ausgerichtet werden. Dieses beträgt je nach Funktion zwischen maximal 20 % und maximal 50 %
 des festen Salärs. Der Bruttolohn übersteigt insgesamt nicht den Bruttolohn des Vor sitzenden der Geschäftsleitung.
@@ -103,16 +105,12 @@ Die Mitglieder der Geschäftsleitung erhalten im Verhältnis zum Bruttolohn maxi
 § 6
 Übergangsbestimmungen
 1
-Die bei den Mitgliedern der Geschäftsleitung bei Inkrafttreten gegenüber diesem
-Reglement aus Arbeitsvertrag bestehenden abweichenden Anstellungsbedingungen
-gelten längstens bis zum 31. Juli 2016.
+Für Mitglieder der Geschäftsleitung, welche sich im Zeitpunkt des Inkrafttretens
+im gekündigten Arbeitsverhältnis befinden, gelangen die Änderungen vom 19. Juli
+2018 nicht mehr zur Anwendung. Deren Bruttolohn übersteigt in keinem Fall das
+Doppelte des Bruttolohns eines Mitglieds des Regierungsrats. *
 2
-Die Berechnung des variablen Salärs der Mitglieder der Geschäftsleitung für das
-Geschäftsjahr 2016 gemäss Bonusreglement für die Gesamtbank vom 13. Oktober
-2011 erfolgt noch ohne Anwendung der Kriterien von § 4 Abs. 1–3. Das für das Jahr
-2016 zugesprochene, zu Lasten der Erfolgsrechnung 2016 verbuchte und im Vergü tungsbericht 2016 ausgewiesene variable Salär eines Mitglieds der Geschäftsleitung
-wird so begrenzt, dass es zusammen mit dem festen Salär für das Geschäftsjahr 2016
-insgesamt nicht den Bruttolohn des Vorsitzenden der Geschäftsleitung übersteigt.
+…*
 § 7
 Inkrafttreten
 1
@@ -130,3 +128,73 @@ THOMAS EICHLER
 Vom Regierungsrat genehmigt am: 13. Januar 2016
 
 3
+
+681.713
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+19.07.2018
+19.07.2018
+19.07.2018
+19.07.2018
+
+4
+
+Inkrafttreten
+12.06.2018
+12.06.2018
+12.06.2018
+12.06.2018
+
+Element
+§ 3 Abs. 1
+§ 4 Abs. 1
+§ 6 Abs. 1
+§ 6 Abs. 2
+
+Änderung
+geändert
+geändert
+geändert
+aufgehoben
+
+AGS Fundstelle
+AGS 2018/6-3
+AGS 2018/6-3
+AGS 2018/6-3
+AGS 2018/6-3
+
+681.713
+
+Änderungstabelle - Nach Paragraph
+Element
+§ 3 Abs. 1
+§ 4 Abs. 1
+§ 6 Abs. 1
+§ 6 Abs. 2
+
+Beschluss
+19.07.2018
+19.07.2018
+19.07.2018
+19.07.2018
+
+Inkrafttreten
+12.06.2018
+12.06.2018
+12.06.2018
+12.06.2018
+
+Änderung
+geändert
+geändert
+geändert
+aufgehoben
+
+AGS Fundstelle
+AGS 2018/6-3
+AGS 2018/6-3
+AGS 2018/6-3
+AGS 2018/6-3
+
+5
