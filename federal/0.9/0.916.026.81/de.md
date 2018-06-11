@@ -4,8 +4,8 @@ sr: "0.916.026.81"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/323"
 title: "Abkommen vom 21. Juni 1999 zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft über den Handel mit landwirtschaftlichen Erzeugnissen (mit Anhängen und Schlussakte)"
 lang: "de"
-version: "2017-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/323/20170701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-323-20170701-de-pdf-a.pdf"
+version: "2018-06-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/323/20180612/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-323-20180612-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Von der Bundesversammlung genehmigt am 8. Oktober 19991
 Schweizerische Ratifikationsurkunde hinterlegt am 16. Oktober 2000
 In Kraft getreten am 1. Juni 2002
 
-(Stand am 1. Juli 2017)
+(Stand am 12. Juni 2018)
 
 Die Schweizerische Eidgenossenschaft,
 im Folgenden «Schweiz» genannt, und
@@ -445,8 +445,7 @@ Geschützte Bezeichnungen für aromatisierte Getränke mit Ursprung in der Gemei
 Anlage 4
 Geschützte Bezeichnungen für aromatisierte Getränke mit Ursprung in der Schweiz
 Anlage 5
-Verzeichnis der Rechtsakte gemäss Artikel 2 betreffend
-Spirituosen, aromatisierte Weine und aromatisierte Getränke
+Verzeichnis der Rechtsakte gemäss Artikel 2 betreffend Spirituosen, aromatisierte Weine und aromatisierte Getränke
 Anhang 9 Landwirtschaftliche Erzeugnisse und Lebensmittel aus ökologischem Landbau
 Anlage 1
 Verzeichnis der Rechtsvorschriften gemäss Artikel 3, die landwirtschaftliche Erzeugnisse und Lebensmittel aus öko-logischem
@@ -550,8 +549,8 @@ Zollansatz in
 CHF/100 kg
 brutto
 
-Pferde, lebend (ausgenommen reinrassige
 0.00
+Pferde, lebend (ausgenommen reinrassige
 Zuchttiere und Tiere zum Schlachten)
 (in Stück)
 Fleisch von Ziegen, frisch, gekühlt oder gefro- 40.—
@@ -570,8 +569,8 @@ Enten, nicht in Stücke zerteilt, gefroren
 15.—
 9.50
 Fettlebern von Enten, Gänsen oder Perlhühnern, frisch oder gekühlt
-Stücke und geniessbare Schlachtneben15.—
-produkte von Enten, Gänsen oder Perlhühnern, gefroren (ausgenommen Fettlebern)
+15.—
+Stücke und geniessbare Schlachtnebenprodukte von Enten, Gänsen oder Perlhühnern, gefroren (ausgenommen Fettlebern)
 11.—
 Fleisch und geniessbare Schlachtnebenprodukte von Kaninchen oder Hasen, frisch,
 gekühlt oder gefroren
@@ -816,8 +815,8 @@ von 80 mm oder mehr (sog. Fleischtomaten):
 Eisbergsalat ohne Umblatt:
 frei
 – vom 1. Januar bis Ende Februar
-Witloof-Zichorie, frisch oder gekühlt:
 frei
+Witloof-Zichorie, frisch oder gekühlt:
 – vom 21. Mai bis 30. September
 
 Jahresmenge
@@ -912,11 +911,11 @@ Peperoni, frisch oder gekühlt:
 
 unbegrenzt
 
-5.—
 Peperoni, frisch oder gekühlt, vom 1. April
+5.—
 bis 31. Oktober
-frei
 Zucchetti (einschliesslich Zucchettiblüten),
+frei
 frisch oder gekühlt:
 – vom 31. Oktober bis 19. April
 Pilze, auch in Wasser oder Dampf gekocht,
@@ -1045,8 +1044,8 @@ Himbeeren, frisch, vom 1. Juni bis 14. Sep0.00
 tember
 Kiwis, frisch
 frei
-Erdbeeren, nicht gekocht oder in Wasser
 10.—
+Erdbeeren, nicht gekocht oder in Wasser
 oder Dampf gekocht, gefroren, ohne Zusatz
 von Zucker oder anderen Süssstoffen, en gros,
 zur industriellen Weiterverarbeitung
@@ -1055,12 +1054,12 @@ beeren, schwarze, weisse oder rote Johannisbeeren und Stachelbeeren, nicht gekoc
 in Wasser oder Dampf gekocht, gefroren, ohne
 Zusatz von Zucker oder anderen Süssstoffen,
 en gros, zur industriellen Weiterverarbeitung
-0.00
 Heidelbeeren, nicht gekocht oder in Wasser
+0.00
 oder Dampf gekocht, gefroren, auch mit
 Zusatz von Zucker oder anderen Süssstoffen
-Geniessbare Früchte, nicht gekocht oder in
 0.00
+Geniessbare Früchte, nicht gekocht oder in
 Wasser oder Dampf gekocht, gefroren, auch
 mit Zusatz von Zucker oder anderen Süssstoffen (mit Ausnahme von Erdbeeren, Himbeeren, Brombeeren, Maulbeeren, Loganbeeren, schwarzen, weissen oder roten
 Johannisbeeren und Stachelbeeren, Heidelbeeren und tropischen Früchten)
@@ -1347,8 +1346,8 @@ brutto
 
 Süssweine, Weinspezialitäten und Mistellen
 in Behältnissen:
-– mit einem Fassungsvermögen von nicht
 8.50
+– mit einem Fassungsvermögen von nicht
 mehr als 2 l(5)
 – mit einem Fassungsvermögen von mehr
 8.50
@@ -11753,8 +11752,8 @@ aus Sungurlare
 
 Bulgarien
 
-Сливенска перла (Сливенска гроздова
 Bulgarien
+Сливенска перла (Сливенска гроздова
 ракия/Гроздова ракия от Сливен)/ Slivenska perla (Slivenska grozdova rakiya/Grozdova rakiya aus Sliven)
 
 200
@@ -17140,8 +17139,8 @@ Verordnung (EG) Nr. 999/2001
 
 294
 
-Fassung gemäss Art. 1 des Beschlusses Nr. 1/2015 des Gemischten Veterinärausschusses vom 17. Dez. 2015, in Kraft seit 17. Dez. 2015, mit Wirkung seit
-1. Jan. 2015 (AS 2016 819).
+Fassung gemäss Art. 1 des Beschlusses Nr. 1/2015 des Gemischten Veterinärausschusses vom 17. Dez. 2015 (AS 2016 819). Bereinigt gemäss Art. 1 des
+Beschlusses Nr. 1/2018 des Gemischten Veterinärausschusses vom 12. Juni 2018, in Kraft seit 12. Juni 2018, mit Wirkung seit 1. Jan. 2017 (AS 2018 3013).
 
 0.916.026.81
 
@@ -17519,55 +17518,38 @@ Tötung. Diesen Erzeugnissen müssen gegebenenfalls die Gesundheitsbescheinigung
 TRACES verfügbar sind.
 (2) Die Schweiz erstellt ein Verzeichnis zugelassener Betriebe im Sinne des Artikels 31 (Eintragung/Zulassung von Betrieben) der Verordnung (EG) Nr. 882/2004.
 (3) Die Schweiz wendet bei Einfuhren die gleichen Bestimmungen an wie diejenigen, die in der Union gelten.
-(4) Die schweizerischen Behörden können keinen Gebrauch von der Ausnahme für
-die Untersuchung auf Trichinen machen, die in Artikel 3 Absatz 2 der Verordnung
-(EG) Nr. 2075/2005 vorgesehen ist. Wollen sie dies dennoch tun, teilen die schweizerischen Behörden der Kommission schriftlich mit, in welchen Regionen das Trichinenrisiko bei Hausschweinen offiziell vernachlässigbar gering ist. Die Mitgliedstaaten der Europäischen Union können der Kommission innerhalb von drei
-Monaten ab dem Eingang einer solchen Notifizierung eine schriftliche Stellungnahme übermitteln. Erheben die Kommission und die Mitgliedstaaten der Europäischen
-Union keine Einwände, so wird die Region als Region mit vernachlässigbarem
-Trichinenrisiko anerkannt, und Hausschweine aus dieser Region sind von der Untersuchung auf Trichinen zum Zeitpunkt der Schlachtung ausgenommen. Artikel 3
-Absatz 3 der Verordnung (EG) Nr. 2075/2005 gilt entsprechend.
+(4) Die zuständigen schweizerischen Behörden sichern zu, dass die Schlachtkörper
+und das Fleisch von Hausschweinen, die in der Europäischen Union in Verkehr
+gebracht werden, zuvor einer Untersuchung zur Feststellung von Trichinella unterzogen worden sind.
 (5) Bei der Trichinenuntersuchung verwendet die Schweiz die in Anhang I Kapitel I
-und II der Verordnung (EG) Nr. 2075/2005 beschriebenen Nachweismethoden. Die
-in Anhang I Kapitel III der Verordnung (EG) Nr. 2075/2005 beschriebene trichinoskopische Untersuchung findet keine Anwendung.
-(6) Die zuständigen schweizerischen Behörden können bei Schlachtkörpern oder
-Fleisch von Hausschweinen, die zur Mast und Schlachtung in kleinen Schlachtbetrieben gehalten werden, von der Trichinenuntersuchung absehen.
-Diese Bestimmung gilt bis zum 31. Dezember 2016.
-Gemäss Artikel 8 Absatz 3 der Verordnung des EDI vom 23. November 2005 über
-die Hygiene beim Schlachten (VHyS; SR 817.190.1) und Artikel 9 Absatz 8 der
-Verordnung des EDI über Lebensmittel tierischer Herkunft (SR 817.022.108) sind
-die Schlachtkörper oder das Fleisch von Hausschweinen, die zur Mast und Schlachtung gehalten werden, sowie die von ihnen stammenden Fleischzubereitungen,
-Fleischerzeugnisse und verarbeiteten Fleischerzeugnisse mit dem besonderen Genusstauglichkeitskennzeichen zu versehen, das dem Muster in Anhang 9 letzter
-Absatz der Verordnung des EDI vom 23. November 2005 über die Hygiene beim
-Schlachten genügt. Gemäss Artikel 9a der Verordnung des EDI vom 23. November
-2005 über Lebensmittel tierischer Herkunft dürfen diese Erzeugnisse nicht in den
-302
-
-Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
-
-0.916.026.81
-
-Handel zwischen den Mitgliedstaaten der Europäischen Union und der Schweiz
+und II der Durchführungsverordnung (EU) Nr. 2015/1375 der Kommission114 beschriebenen Nachweismethoden.
+(6) Gemäss Artikel 8 Absatz 1 Buchstabe a und Absatz 3 der Verordnung des EDI
+über die Hygiene beim Schlachten (VHyS) vom 23. November 2005 (SR 817.190.1)
+und Artikel 10 Absatz 8 der Verordnung des EDI über Lebensmittel tierischer Herkunft vom 16. Dezember 2016 (SR 817.022.108) sind nicht für den Markt der Europäischen Union bestimmte(s) Schlachtkörper und Fleisch von Hausschweinen, die
+zur Mast und Schlachtung gehalten werden, sowie nicht für den Markt der Europäischen Union bestimmte Fleischzubereitungen, Fleischerzeugnisse und verarbeitete
+Fleischerzeugnisse, mit dem besonderen Genusstauglichkeitskennzeichen zu versehen, das dem Muster in Anhang 9 letzter Absatz der Verordnung des EDI vom
+23. November 2005 über die Hygiene beim Schlachten entspricht.
+Gemäss Artikel 10 der Verordnung des EDI vom 16. Dezember 2016 dürfen diese
+Erzeugnisse nicht in den Handel mit den Mitgliedstaaten der Europäischen Union
 gelangen.
-(7) Schlachtkörper und Fleisch von Hausschweinen, die zur Mast und Schlachtung
-gehalten und zwischen den Mitgliedstaaten der Europäischen Union gehandelt
-werden und wofür folgende Herkunft nachgewiesen werden kann:
-–
-
-aus einem Betrieb, der von der zuständigen Behörde der Mitgliedstaaten der
-Europäischen Union als trichinenfrei anerkannt wurde;
-
-–
-
-aus Regionen, in denen das Trichinenrisiko bei Hausschweinen amtlich als
-vernachlässigbar anerkannt ist;
-
-und wofür gemäss Artikel 3 der Verordnung (EG) Nr. 2075/2005 keine Trichinenuntersuchung durchgeführt wurde, können unter denselben Bedingungen zwischen den
-Mitgliedstaaten der Europäischen Union und der Schweiz gehandelt werden, wie sie
-für den Handel zwischen den Mitgliedstaaten der Union gelten.
+(7) …
 (8) Nach Artikel 2 der Hygieneverordnung (SR 817.024.1) können die zuständigen
 schweizerischen Behörden im Einzelfall Ausnahmen von den Artikeln 8, 10 und 14
 zulassen:
+
+114
+
+302
+
+Durchführungsverordnung (EU) 2015/1375 der Kommission vom 10. August 2015 mit
+spezifischen Vorschriften für die amtlichen Fleischuntersuchungen auf Trichinen
+(ABl. L 212 vom 11.8.2015, S. 7).
+
+Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
+
 a)
+
+0.916.026.81
 
 um den Bedürfnissen von Betrieben in Bergregionen zu entsprechen, die im
 Anhang des Bundesgesetzes vom 6. Oktober 2006 über Regionalpolitik
@@ -17592,20 +17574,10 @@ Merkmale aufweisen.
 Die zuständigen schweizerischen Behörden verpflichten sich, der Kommission diese Änderungen spätestens zwölf Monate nach der Gewährung der
 Ausnahmen einzeln oder gesammelt schriftlich zu melden. Jede Mitteilung
 umfasst:
-
-303
-
-0.916.026.81
-–
-–
-–
-
-Landwirtschaftliche Produktion
-
-eine Kurzbeschreibung der geänderten Vorschriften;
-eine Beschreibung der betreffenden Lebensmittel und Unternehmen;
+– eine Kurzbeschreibung der geänderten Vorschriften;
+– eine Beschreibung der betreffenden Lebensmittel und Unternehmen;
 und
-etwaige andere massgebliche Informationen.
+– etwaige andere massgebliche Informationen.
 
 (9) Die Kommission unterrichtet die Schweiz über die Ausnahmen und Änderungen, die in den Mitgliedstaaten der Union gemäss Artikel 13 der Verordnung (EG)
 Nr. 852/2004, Artikel 10 der Verordnung (EG) Nr. 853/2004, Artikel 13 der Verordnung (EG) Nr. 854/2003 und Artikel 7 der Verordnung (EG) Nr. 2074/2005
@@ -17616,11 +17588,16 @@ Risikomaterial gelten bei Rindern insbesondere die Wirbelsäule von über 30 Mon
 alten Tieren, die Tonsillen sowie die Därme von Duodenum bis Rektum und das
 Mesenterium von Tieren aller Altersklassen.
 (11) Die Referenzlaboratorien der Europäischen Union für Rückstände von Tierarzneimitteln und Kontaminanten in Lebensmitteln tierischen Ursprungs sind folgende:
+303
+
+0.916.026.81
 a)
+
+Landwirtschaftliche Produktion
 
 Für die in Anhang I Gruppe A Nummern 1, 2, 3 und 4, Gruppe B Nummer 2
 Buchstabe d und Gruppe B Nummer 3 Buchstabe d der Richtlinie
-96/23/EG114 genannten Rückstände:
+96/23/EG115 genannten Rückstände:
 RIKILT – Institute of Food Safety, im Wageningen UR
 P.O.Box 230
 6700 AE Wageningen
@@ -17644,19 +17621,7 @@ Diedersdorfer Weg 1
 12277 Berlin
 Deutschland
 
-114
-
-304
-
-Richtlinie 96/23/EG des Rates vom 29. April 1996 über Kontrollmassnahmen hinsichtlich
-bestimmter Stoffe und ihrer Rückstände in lebenden Tieren und tierischen Erzeugnissen
-und zur Aufhebung der Richtlinien 85/358/EWG und 86/469/EWG und der Entscheidungen 89/187/EWG und 91/664/EWG (ABl. L 125 vom 23.5.1996, S. 10).
-
-Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
-
 d)
-
-0.916.026.81
 
 Für die in Anhang I Gruppe B Nummer 3 Buchstabe c der Richtlinie
 96/23/EG genannten Rückstände:
@@ -17673,8 +17638,20 @@ Nr. 882/2004.
 Schweiz, die nachstehenden Rechtsakte und ihre Durchführungsvorschriften anzuwenden:
 1.
 
+115
+
+304
+
 Verordnung (EWG) Nr. 315/93 des Rates vom 8. Februar 1993 zur Festlegung von gemeinschaftlichen Verfahren zur Kontrolle von Kontaminanten
 in Lebensmitteln (ABl. L 37 vom 13.2.1993, S. 1);
+
+Richtlinie 96/23/EG des Rates vom 29. April 1996 über Kontrollmassnahmen hinsichtlich
+bestimmter Stoffe und ihrer Rückstände in lebenden Tieren und tierischen Erzeugnissen
+und zur Aufhebung der Richtlinien 85/358/EWG und 86/469/EWG und der Entscheidungen 89/187/EWG und 91/664/EWG (ABl. L 125 vom 23.5.1996, S. 10).
+
+Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
+
+0.916.026.81
 
 2.
 
@@ -17708,12 +17685,6 @@ Richtlinie 1999/2/EG des Europäischen Parlaments und des Rates vom
 Richtlinie 1999/3/EG des Europäischen Parlaments und des Rates vom
 22. Februar 1999 über die Festlegung einer Gemeinschaftsliste von mit ionisierenden Strahlen behandelten Lebensmitteln und Lebensmittelbestandteilen (ABl. L 66 vom 13.3.1999, S. 24);
 
-305
-
-0.916.026.81
-
-Landwirtschaftliche Produktion
-
 7.
 
 Entscheidung 2002/840/EG der Kommission vom 23. Oktober 2002 zur
@@ -17735,6 +17706,13 @@ des Rates, der Richtlinie 2000/13/EG, der Richtlinie 2001/112/EG des Rates
 sowie der Verordnung (EG) Nr. 258/97 (ABl. L 354 vom 31.12.2008, S. 7);
 11. Verordnung (EG) Nr. 1333/2008 des Europäischen Parlaments und des Rates vom 16. Dezember 2008 über Lebensmittelzusatzstoffe (ABl. L 354 vom
 31.12.2008, S. 16);
+
+305
+
+0.916.026.81
+
+Landwirtschaftliche Produktion
+
 12. Verordnung (EG) Nr. 1334/2008 des Europäischen Parlaments und des Rates vom 16. Dezember 2008 über Aromen und bestimmte Lebensmittelzutaten mit Aromaeigenschaften zur Verwendung in und auf Lebensmitteln sowie zur Änderung der Verordnung (EWG) Nr. 1601/91 des Rates, der
 Verordnungen (EG) Nr. 2232/96 und (EG) Nr. 110/2008 und der Richtlinie
 2000/13/EG (ABl. L 354 vom 31.12.2008, S. 34);
@@ -17830,7 +17808,7 @@ Erforderlichenfalls werden die Bescheinigungsmuster im Gemischten Veterinärauss
 Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
 
 0.916.026.81
-Anlage 7115
+Anlage 7116
 
 Zuständige Behörden
 Teil A: Schweiz
@@ -17857,7 +17835,7 @@ Die Veterinärbehörden der einzelnen Mitgliedstaaten der Europäischen Union un
 die Europäische Kommission sind gemeinsam für die Kontrollen zuständig. Es
 gelten folgende Bestimmungen:
 
-115
+116
 
 –
 
@@ -18080,7 +18058,7 @@ Entwurf Stellung zu nehmen; die Stellungnahmen werden in den Schlussbericht aufg
 Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
 
 0.916.026.81
-Anlage 10116
+Anlage 10117
 
 Tierische Erzeugnisse: Grenzkontrollen und Kontrollgebühren
 Kapitel I: Allgemeine Bestimmungen
@@ -18127,7 +18105,7 @@ B. Durchführungsbestimmungen
 1. In Zusammenarbeit mit dem Bundesamt für Lebensmittelsicherheit und Veterinärwesen bezieht die Kommission die Schweiz gemäss der Entscheidung
 2004/292/EG der Kommission in das System TRACES ein.
 2. In Zusammenarbeit mit dem Bundesamt für Lebensmittelsicherheit und Veterinärwesen bezieht die Kommission die Schweiz in Bezug auf die Bestimmungen im
-116
+117
 
 Fassung gemäss Art. 1 des Beschlusses Nr. 1/2015 des Gemischten Veterinärausschusses
 vom 17. Dez. 2015, in Kraft seit 17. Dez. 2015, mit Wirkung seit 1. Jan. 2015
@@ -18711,7 +18689,7 @@ S. 1) vorgesehenen Gebühren zu erheben.
 
 Landwirtschaftliche Produktion
 
-Anlage 11117
+Anlage 11118
 
 Kontaktstellen
 I. Für die Europäische Union:
@@ -18726,7 +18704,7 @@ Der Direktor
 Bundesamt für Lebensmittelsicherheit und Veterinärwesen
 3003 Bern, Schweiz
 
-117
+118
 
 328
 
@@ -18737,7 +18715,7 @@ vom 17. Dez. 2015, in Kraft seit 17. Dez. 2015, mit Wirkung seit 1. Jan. 2015
 Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
 
 0.916.026.81
-Anhang 12118
+Anhang 12119
 
 Zum Schutz von Ursprungsbezeichnungen und geografischen
 Angaben für Agrarerzeugnisse und Lebensmittel
@@ -18756,7 +18734,7 @@ Gebieten ermöglichen ein einheitliches Schutzverfahren, das den gemeinsamen
 Zielen der Parteien entspricht.
 (2) Mit diesen Rechtsvorschriften wird insbesondere Folgendes eingeführt:
 
-118
+119
 
 –
 
@@ -19004,7 +18982,7 @@ Art. 10
 Beziehung zu internationalen Abkommen
 
 Dieser Anhang gilt unbeschadet der Rechte und Pflichten der Parteien nach dem
-Abkommen zur Errichtung der Welthandelsorganisation119 und allen anderen multilateralen Abkommen zum Recht des geistigen Eigentums, bei dem die Schweiz und
+Abkommen zur Errichtung der Welthandelsorganisation120 und allen anderen multilateralen Abkommen zum Recht des geistigen Eigentums, bei dem die Schweiz und
 die Union Vertragsparteien sind.
 Art. 11
 
@@ -19034,7 +19012,7 @@ Die Parteien treffen alle erforderlichen Massnahmen, damit ihre jeweiligen Zollb
 mit einer durch diesen Anhang geschützten g.A. gekennzeichnet wurden, und die für
 die Einfuhr in das Zollgebiet einer Partei, für die Ausfuhr aus dem Zollgebiet einer
 Partei, für die Wiedereinfuhr, für die Überführung in eine Freizone oder in ein
-119
+120
 
 SR 0.632.20
 
@@ -19111,7 +19089,7 @@ jedoch nach einer Änderung des Anhangs diesen Bestimmungen nicht mehr entsprich
 
 Landwirtschaftliche Produktion
 
-Anlage 1120
+Anlage 1121
 
 Listen der jeweiligen g.A., die von der anderen Partei
 geschützt sind
@@ -19120,49 +19098,58 @@ Erzeugnisart
 
 Name
 
-Schutz (1)
-
 Gewürze:
 Käse:
 
 Munder Safran
+GUB
 Berner Alpkäse / Berner Hobelkäse
+GUB
 Formaggio d’alpe ticinese
+GUB
 Glarner Alpkäse
+GUB
 L’Etivaz
+GUB
 Gruyère
+GUB
 Raclette du Valais / Walliser Raclette
+GUB
 Sbrinz
+GUB
 Tête de Moine, Fromage de Bellelay
+GUB
 Vacherin fribourgeois
+GUB
 Vacherin Mont-d’Or
-Werdenberger Sauerkäse / Liechtensteiner
-Sauerkäse / Bloderkäse
+GUB
+Werdenberger Sauerkäse / Liechtensteiner Sauerkä- GUB
+se / Bloderkäse
 Poire à Botzi
+GUB
 Cardon épineux genevois
+GUB
 Glarner Kalberwurst
+GGA
 Longeole
+GGA
 Saucisse d’Ajoie
+GGA
 Saucisson neuchâtelois / Saucisse neuchâteloise
+GGA
 Saucisson vaudois
+GGA
 Saucisse aux choux vaudoise
+GGA
 St. Galler Bratwurst / St. Galler Kalbsbratwurst
+GGA
 Bündnerfleisch
+GGA
 Viande séchée du Valais
+GGA
 Pain de seigle valaisan / Walliser Roggenbrot
+GUB
 Rheintaler Ribel / Türggen Ribel
-
-GUB
-GUB
-GUB
-GUB
-GUB
-GUB
-GUB
-GUB
-GUB
-GUB
-GUB
 GUB
 
 Obst:
@@ -19172,19 +19159,7 @@ Fleisch- und Wurstwaren:
 Backwaren:
 Mühlenerzeugnisse:
 
-GUB
-GUB
-GGA
-GGA
-GGA
-GGA
-GGA
-GGA
-GGA
-GGA
-GGA
-GUB
-GUB
+Schutz (1)
 
 (1) Gemäss den geltenden Schweizer Rechtsvorschriften nach Anlage 2.
 
@@ -19201,7 +19176,7 @@ Buchstaben
 
 Gailtaler Almkäse
 Gailtaler Speck
-120
+121
 
 336
 
@@ -19216,7 +19191,7 @@ Käse
 Fleischerzeugnisse
 
 Fassung gemäss Art. 1 der Beschlusses Nr. 1/2017 des Gemischten Ausschusses für
-Landwirtschaft vom 22. Juli 2017, in Kraft seit 1. Juni 2017 (AS 2017 3985).
+Landwirtschaft vom 22. Juni 2017, in Kraft seit 1. Juli 2017 (AS 2017 3985).
 
 0.916.026.81
 
@@ -19247,8 +19222,7 @@ Steirisches Kürbiskernöl
 
 g.g.A.
 
-Tiroler Almkäse /
-Tiroler Alpkäse
+Tiroler Almkäse / Tiroler Alpkäse
 Tiroler Bergkäse
 Tiroler Graukäse
 Tiroler Speck
@@ -19308,9 +19282,8 @@ g.U.
 Poperingse Hopscheuten /
 g.g.A.
 Poperingse Hoppescheuten
-Vlaams – Brabantse
-g.U.
-Tafeldruif
+Vlaams – Brabantse Tafeldg.U.
+ruif
 Bulgarsko rozovo maslo
 g.g.A.
 Горнооряховски суджук Gornooryahovski sudzhuk g.g.A.
@@ -19373,8 +19346,7 @@ Schutz (1)
 
 Erzeugnisart
 
-Brněnské pivo /
-Starobrněnské pivo
+Brněnské pivo / Starobrněnské pivo
 Budějovické pivo
 Budějovický měšťanský var
 Černá Hora
@@ -19477,9 +19449,7 @@ unverarbeitet und verarbeitet
 Käse
 Backwaren, feine Backwaren, Süsswaren und
 Kleingebäck
-Fisch, Muscheln und
-Schalentiere, frisch und
-Erzeugnisse daraus
+Fisch, Muscheln und Schalentiere, frisch und Erzeugnisse daraus
 Backwaren, feine Backwaren, Süsswaren und
 Kleingebäck
 
@@ -19532,9 +19502,7 @@ Aischgründer Karpfen
 
 g.g.A.
 
-Fisch, Muscheln und
-Schalentiere, frisch und
-Erzeugnisse daraus
+Fisch, Muscheln und Schalentiere, frisch und Erzeugnisse daraus
 Backwaren, feine Backwaren, Süsswaren und
 Kleingebäck
 Obst, Gemüse und Getreide,
@@ -19553,21 +19521,17 @@ Ammerländer Dielenrauchschinken / Ammerländer
 Katenschinken
 Ammerländer Schinken /
 Ammerländer Knochenschinken
-Bamberger Hörnla /
-Bamberger Hörnle /
-Bamberger Hörnchen
-Bayerische Breze /
-Bayerische Brezn /
-Bayerische Brez’n /
-Bayerische Brezel
+Bamberger Hörnla / Bamberger Hörnle / Bamberger
+Hörnchen
+Bayerische Breze / Bayerische Brezn / Bayerische
+Brez’n / Bayerische Brezel
 Bayerischer Meerrettich /
 Bayerischer Kren
 Bayerisches Bier
 Bayerisches Rindfleisch /
 Rindfleisch aus Bayern
 Bornheimer Spargel /
-Spargel aus dem
-Anbaugebiet Bornheim
+Spargel aus dem Anbaugebiet Bornheim
 Bremer Bier
 Bremer Klaben
 
@@ -19575,9 +19539,7 @@ g.U.
 g.U.
 g.g.A.
 
-Fisch, Muscheln und
-Schalentiere, frisch und
-Erzeugnisse daraus
+Fisch, Muscheln und Schalentiere, frisch und Erzeugnisse daraus
 Käse
 Käse
 Fleischerzeugnisse
@@ -19595,9 +19557,6 @@ g.g.A.
 
 Backwaren, feine Backwaren, Süsswaren und
 Kleingebäck
-
-g.g.A.
-
 Obst, Gemüse und Getreide,
 unverarbeitet und verarbeitet
 Bier
@@ -19611,6 +19570,7 @@ g.U.
 
 g.g.A.
 
+g.g.A.
 g.g.A.
 g.g.A.
 g.g.A.
@@ -19664,8 +19624,7 @@ Feldsalat von der Insel
 Reichenau
 Filderkraut / Filderspitzkraut
 Fränkischer Karpfen /
-Frankenkarpfen /
-Karpfen aus Franken
+Frankenkarpfen / Karpfen aus Franken
 Göttinger Feldkieker
 Göttinger Stracke
 Greussener Salami
@@ -19734,9 +19693,7 @@ Obst, Gemüse und Getreide,
 unverarbeitet und verarbeitet
 Obst, Gemüse und Getreide,
 unverarbeitet und verarbeitet
-Fisch, Muscheln und
-Schalentiere, frisch und
-Erzeugnisse daraus
+Fisch, Muscheln und Schalentiere, frisch und Erzeugnisse daraus
 Fleischerzeugnisse
 Fleischerzeugnisse
 Fleischerzeugnisse
@@ -19748,9 +19705,7 @@ AEUV fallende Erzeugnisse
 Käse
 Bier
 Fleischerzeugnisse
-Fisch, Muscheln und
-Schalentiere, frisch und
-Erzeugnisse daraus
+Fisch, Muscheln und Schalentiere, frisch und Erzeugnisse daraus
 Fleischerzeugnisse
 
 Andere unter Anhang I
@@ -19833,8 +19788,7 @@ g.g.A.
 
 Rheinisches Zuckerrübenkraut / Rheinischer Zuckerrübensirup / Rheinisches
 Rübenkraut
-Salate von der Insel
-Reichenau
+Salate von der Insel Reichenau
 Salzwedeler Baumkuchen
 
 g.g.A.
@@ -19860,9 +19814,7 @@ g.g.A.
 
 Backwaren, feine Backwaren, Süsswaren und
 Kleingebäck
-Fisch, Muscheln und
-Schalentiere, frisch und
-Erzeugnisse daraus
+Fisch, Muscheln und Schalentiere, frisch und Erzeugnisse daraus
 Käse
 Bier
 Obst, Gemüse und Getreide,
@@ -19921,9 +19873,7 @@ Spreewälder Gurken
 
 g.g.A.
 
-Fisch, Muscheln und
-Schalentiere, frisch und
-Erzeugnisse daraus
+Fisch, Muscheln und Schalentiere, frisch und Erzeugnisse daraus
 Andere unter Anhang I
 AEUV fallende Erzeugnisse
 Obst, Gemüse und Getreide,
@@ -19953,10 +19903,8 @@ g.g.A.
 g.g.A.
 g.g.A.
 
-Weideochse vom
-Limpurger Rind
-Westfälischer
-Knochenschinken
+Weideochse vom Limpurger Rind
+Westfälischer Knochenschinken
 Westfälischer Pumpernickel
 
 g.U.
@@ -20077,9 +20025,7 @@ Fette (Butter, Margarine,
 Fleisch (und Schlachtnebenerzeugnisse), frisch
 Fette (Butter, Margarine,
 Öle usw.)
-Fisch, Muscheln und
-Schalentiere, frisch und
-Erzeugnisse daraus
+Fisch, Muscheln und Schalentiere, frisch und Erzeugnisse daraus
 Fette (Butter, Margarine,
 Öle usw.)
 Fette (Butter, Margarine,
@@ -20089,16 +20035,19 @@ g.U.
 
 Αρχάνες Ηρακλείου
 Arxanes Irakliou Kritis
-Κρήτης
-Αυγοτάραχο Μεσολογγίου Avgotaracho
-Messolongiou
-
 g.U.
-
+Κρήτης
+Αυγοτάραχο Μεσολογγίου Avgotaracho Messolongi- g.U.
+ou
 Βιάννος Ηρακλείου
 Κρήτης
 Βόρειος Μυλοπόταμος
 Ρεθύμνης Κρήτης
+Γαλοτύρι
+Γραβιέρα Αγράφων
+Γραβιέρα Κρήτης
+Γραβιέρα Νάξου
+Ελιά Καλαμάτας
 
 Viannos Irakliou Kritis
 
@@ -20116,14 +20065,6 @@ Elia Kalamatas
 
 g.U.
 
-Γαλοτύρι
-Γραβιέρα Αγράφων
-Γραβιέρα Κρήτης
-Γραβιέρα Νάξου
-Ελιά Καλαμάτας
-
-g.U.
-
 g.U.
 g.U.
 g.U.
@@ -20131,21 +20072,19 @@ g.U.
 g.U.
 
 Εξαιρετικό παρθένο
-Exeretiko partheno
+Exeretiko partheno eleola- g.U.
 ελαιόλαδο «Τροιζηνία»
-eleolado «Trizinia»
+do «Trizinia»
 Εξαιρετικό παρθένο
-Exeretiko partheno
+Exeretiko partheno eleola- g.U.
 ελαιόλαδο Θραψανό
-eleolado Thrapsano
+do Thrapsano
 Εξαιρετικό Παρθένο
-Exeretiko Partheno
-Ελαιόλαδο Σέλινο Κρήτης Eleolado Selino Kritis
+Exeretiko Partheno Eleo- g.U.
+Ελαιόλαδο Σέλινο Κρήτης lado Selino Kritis
 Ζάκυνθος
 Zakynthos
-
-g.U.
-
+g.g.A.
 Θάσος
 
 Thassos
@@ -20188,10 +20127,6 @@ Katsikaki Elassonas
 g.U.
 g.U.
 g.U.
-
-g.U.
-g.U.
-g.g.A.
 
 g.U.
 
@@ -20292,12 +20227,11 @@ g.U.
 Κουμ Κουάτ Κέρκυρας
 
 Kopanisti
-Korinthiaki Stafida
-Vostitsa
+g.U.
+Korinthiaki Stafida Vosti- g.U.
+tsa
 Koum kouat Kerkyras
-
-g.U.
-g.U.
+g.g.A.
 
 Κρανίδι Αργολίδας
 
@@ -20367,8 +20301,6 @@ g.U.
 g.g.A.
 
 g.U.
-
-g.g.A.
 
 Erzeugnisart
 
@@ -20535,9 +20467,8 @@ g.U.
 
 Pichtogalo Chanion
 g.U.
-Portokalia Maleme
-g.U.
-Chanion Kritis
+Portokalia Maleme Chani- g.U.
+on Kritis
 Prasines Elies Chalkidikis g.U.
 Preveza
 
@@ -20673,6 +20604,35 @@ g.U.
 
 g.U.
 
+Φασόλια Βανίλιες Φενεού Fasolia Vanilies Feneou
+
+g.g.A.
+
+Φασόλια (Γίγαντες
+Ελέφαντες) Πρεσπών
+Φλώρινας
+
+g.g.A.
+
+Φασόλια (πλακέ
+μεγαλόσπερμα) Πρεσπών
+Φλώρινας
+Φασόλια γίγαντες –
+ελέφαντες Καστοριάς
+Φασόλια γίγαντες
+ελέφαντες Κάτω
+Νευροκοπίου
+Φασόλια κοινά
+μεσόσπερμα Κάτω
+Νευροκοπίου
+
+Fassolia
+Gigantes
+Elefantes
+Prespon
+Florinas
+Fassolia (plake megalosperma) Prespon Florinas
+
 Käse
 Obst, Gemüse und Getreide,
 unverarbeitet und verarbeitet
@@ -20687,30 +20647,18 @@ unverarbeitet und verarbeitet
 Obst, Gemüse und Getreide,
 unverarbeitet und verarbeitet
 
-Φασόλια Βανίλιες Φενεού Fasolia Vanilies Feneou
-
-g.g.A.
-
-Φασόλια (Γίγαντες
-Ελέφαντες) Πρεσπών
-Φλώρινας
-
-Fassolia
-Gigantes
-Elefantes
-Prespon
-Florinas
-Fassolia (plake megalosperma) Prespon Florinas
-
-g.g.A.
-
 g.g.A.
 
 Obst, Gemüse und Getreide,
 unverarbeitet und verarbeitet
 
-g.g.A.
+Fassolia Gigantes Elefan- g.g.A.
+tes Kastorias
+Fassolia Gigantes Elefan- g.g.A.
+tes Kato Nevrokopiou
 
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
 Obst, Gemüse und Getreide,
 unverarbeitet und verarbeitet
 Obst, Gemüse und Getreide,
@@ -20719,16 +20667,13 @@ unverarbeitet und verarbeitet
 Φέτα
 Φιρίκι Πηλίου
 
-Fassolia Gigantes
-Elefantes Kastorias
-Fassolia Gigantes
-Elefantes Kato
-Nevrokopiou
-Fassolia kina
-Messosperma Kato
+Fassolia kina Messosper- g.g.A.
+ma Kato
 Nevrokopiou
 Feta
+g.U.
 Firiki Piliou
+g.U.
 
 Φοινίκι Λακωνίας
 
@@ -20758,27 +20703,8 @@ Chania Kritis
 
 g.g.A.
 
-Φασόλια (πλακέ
-μεγαλόσπερμα) Πρεσπών
-Φλώρινας
-Φασόλια γίγαντες –
-ελέφαντες Καστοριάς
-Φασόλια γίγαντες
-ελέφαντες Κάτω
-Νευροκοπίου
-Φασόλια κοινά
-μεσόσπερμα Κάτω
-Νευροκοπίου
-
 346
 
-g.g.A.
-g.g.A.
-
-Obst, Gemüse und Getreide,
-unverarbeitet und verarbeitet
-
-g.U.
 g.U.
 
 Käse
@@ -20787,9 +20713,6 @@ unverarbeitet und verarbeitet
 Fette (Butter, Margarine,
 Öle usw.)
 Käse
-
-g.U.
-
 Obst, Gemüse und Getreide,
 unverarbeitet und verarbeitet
 Obst, Gemüse und Getreide,
@@ -20828,8 +20751,7 @@ g.U.
 
 Aceite de la Comunitat
 Valenciana
-Aceite de Mallorca /
-Aceite mallorquín / Oli de
+Aceite de Mallorca / Aceite mallorquín / Oli de
 Mallorca / Oli mallorquí
 Aceite de Terra Alta /
 Oli de Terra Alta
@@ -20875,8 +20797,7 @@ Aceituna Mallorquina /
 Oliva de Mallorca /
 Oliva Mallorquina
 Afuega’l Pitu
-Ajo Morado de las
-Pedroñeras
+Ajo Morado de las Pedroñeras
 Alcachofa de Benicarló /
 Carxofa de Benicarló
 Alcachofa de Tudela
@@ -20956,8 +20877,7 @@ Antequera
 
 g.U.
 
-Arroz de Valencia /
-Arròs de València
+Arroz de Valencia / Arròs de València
 Arroz del Delta del Ebro /
 Arròs del Delta de l’Ebre
 Arzùa-Ulloa
@@ -21246,8 +21166,7 @@ Erzeugnisart
 Idiazábal
 Jamón de Huelva
 Jamón de Serón
-Jamón de Teruel /
-Paleta de Teruel
+Jamón de Teruel / Paleta de Teruel
 Jamón de Trevélez
 Jijona
 
@@ -21370,9 +21289,7 @@ Obst, Gemüse und Getreide,
 unverarbeitet und verarbeitet
 Backwaren, feine Backwaren, Süsswaren und
 Kleingebäck
-Fisch, Muscheln und
-Schalentiere, frisch und
-Erzeugnisse daraus
+Fisch, Muscheln und Schalentiere, frisch und Erzeugnisse daraus
 Obst, Gemüse und Getreide,
 unverarbeitet und verarbeitet
 
@@ -21453,10 +21370,8 @@ Pasas de Málaga
 
 g.U.
 
-Pataca de Galicia /
-Patata de Galicia
-Patatas de Prades /
-Patates de Prades
+Pataca de Galicia / Patata de Galicia
+Patatas de Prades / Patates de Prades
 Pemento da Arnoia
 
 g.g.A.
@@ -21471,17 +21386,11 @@ g.g.A.
 
 Obst, Gemüse und Getreide,
 unverarbeitet und verarbeitet
-Fisch, Muscheln und
-Schalentiere, frisch und
-Erzeugnisse daraus
-Sonstige Erzeugnisse
-tierischen Ursprungs
-Sonstige Erzeugnisse
-tierischen Ursprungs
-Sonstige Erzeugnisse
-tierischen Ursprungs
-Sonstige Erzeugnisse
-tierischen Ursprungs
+Fisch, Muscheln und Schalentiere, frisch und Erzeugnisse daraus
+Sonstige Erzeugnisse tierischen Ursprungs
+Sonstige Erzeugnisse tierischen Ursprungs
+Sonstige Erzeugnisse tierischen Ursprungs
+Sonstige Erzeugnisse tierischen Ursprungs
 Obst, Gemüse und Getreide,
 unverarbeitet und verarbeitet
 Fette (Butter, Margarine,
@@ -21918,17 +21827,13 @@ Andere unter Anhang I
 AEUV fallende Erzeugnisse
 Backwaren, feine Backwaren, Süsswaren und
 Kleingebäck
-Fisch, Muscheln und
-Schalentiere, frisch und
-Erzeugnisse daraus
+Fisch, Muscheln und Schalentiere, frisch und Erzeugnisse daraus
 Fleischerzeugnisse
 Fleischerzeugnisse
 Fleisch (und Schlachtnebenerzeugnisse), frisch
 Obst, Gemüse und Getreide,
 unverarbeitet und verarbeitet
-Fisch, Muscheln und
-Schalentiere, frisch und
-Erzeugnisse daraus
+Fisch, Muscheln und Schalentiere, frisch und Erzeugnisse daraus
 Käse
 Fleisch (und Schlachtnebenerzeugnisse), frisch
 Fleisch (und Schlachtnebenerzeugnisse), frisch
@@ -21997,9 +21902,7 @@ Obst, Gemüse und Getreide,
 unverarbeitet und verarbeitet
 Obst, Gemüse und Getreide,
 unverarbeitet und verarbeitet
-Fisch, Muscheln und
-Schalentiere, frisch und
-Erzeugnisse daraus
+Fisch, Muscheln und Schalentiere, frisch und Erzeugnisse daraus
 Obst, Gemüse und Getreide,
 unverarbeitet und verarbeitet
 Käse
@@ -22151,8 +22054,7 @@ Châtaigne d’Ardèche
 g.U.
 
 Chevrotin
-Cidre de Bretagne /
-Cidre Breton
+Cidre de Bretagne / Cidre Breton
 Cidre de Normandie /
 Cidre Normand
 Clémentine de Corse
@@ -22229,17 +22131,12 @@ g.g.A.
 g.U.
 g.U.
 
-Fisch, Muscheln und
-Schalentiere, frisch und
-Erzeugnisse daraus
+Fisch, Muscheln und Schalentiere, frisch und Erzeugnisse daraus
 Andere unter Anhang I
 AEUV fallende Erzeugnisse
-Sonstige Erzeugnisse
-tierischen Ursprungs
-Sonstige Erzeugnisse
-tierischen Ursprungs
-Sonstige Erzeugnisse
-tierischen Ursprungs
+Sonstige Erzeugnisse tierischen Ursprungs
+Sonstige Erzeugnisse tierischen Ursprungs
+Sonstige Erzeugnisse tierischen Ursprungs
 Käse
 Fleisch (und Schlachtnebenerzeugnisse), frisch
 Andere unter Anhang I
@@ -22278,8 +22175,7 @@ g.U.
 Fin Gras / Fin Gras
 du Mézenc
 Foin de Crau
-Fourme d’Ambert /
-Fourme de Montbrison
+Fourme d’Ambert / Fourme de Montbrison
 Fraise du Périgord
 
 g.U.
@@ -22306,7 +22202,7 @@ Génisse Fleur d’Aubrac
 
 g.g.A.
 
-Gruyère121
+Gruyère122
 Haricot tarbais
 
 g.g.A.
@@ -22328,7 +22224,7 @@ Huile d’olive de Nîmes
 
 g.U.
 
-121
+122
 
 Transkription in lateinischen
 Buchstaben
@@ -22488,8 +22384,7 @@ Miel d’Alsace
 
 g.g.A.
 
-Miel de Corse /
-Mele di Corsica
+Miel de Corse / Mele di Corsica
 Miel de Provence
 
 g.U.
@@ -22520,14 +22415,10 @@ Obst, Gemüse und Getreide,
 unverarbeitet und verarbeitet
 Obst, Gemüse und Getreide,
 unverarbeitet und verarbeitet
-Sonstige Erzeugnisse
-tierischen Ursprungs
-Sonstige Erzeugnisse
-tierischen Ursprungs
-Sonstige Erzeugnisse
-tierischen Ursprungs
-Sonstige Erzeugnisse
-tierischen Ursprungs
+Sonstige Erzeugnisse tierischen Ursprungs
+Sonstige Erzeugnisse tierischen Ursprungs
+Sonstige Erzeugnisse tierischen Ursprungs
+Sonstige Erzeugnisse tierischen Ursprungs
 
 0.916.026.81
 
@@ -22641,9 +22532,7 @@ g.U.
 g.g.A.
 
 Käse
-Fisch, Muscheln und
-Schalentiere, frisch und
-Erzeugnisse daraus
+Fisch, Muscheln und Schalentiere, frisch und Erzeugnisse daraus
 Senfpaste
 Käse
 Obst, Gemüse und Getreide,
@@ -22655,8 +22544,7 @@ Obst, Gemüse und Getreide,
 unverarbeitet und verarbeitet
 Obst, Gemüse und Getreide,
 unverarbeitet und verarbeitet
-Sonstige Erzeugnisse
-tierischen Ursprungs
+Sonstige Erzeugnisse tierischen Ursprungs
 Fleisch (und Schlachtnebenerzeugnisse), frisch
 Obst, Gemüse und Getreide,
 unverarbeitet und verarbeitet
@@ -22694,9 +22582,7 @@ Schutz (1)
 Erzeugnisart
 
 Picodon
-Piment d’Espelette /
-Piment d’Espelette –
-Ezpeletako Biperra
+Piment d’Espelette / Piment d’Espelette – Ezpeletako Biperra
 Pintadeau de la Drôme
 
 g.U.
@@ -23061,8 +22947,7 @@ Alföldi kamillavirágzat
 
 g.U.
 
-Budapesti szalámi /
-Budapesti téliszalámi
+Budapesti szalámi / Budapesti téliszalámi
 
 g.g.A.
 
@@ -23112,8 +22997,7 @@ Schutz (1)
 
 Erzeugnisart
 
-Csabai kolbász /
-Csabai vastagkolbász
+Csabai kolbász / Csabai vastagkolbász
 Gönci kajszibarack
 
 g.g.A.
@@ -23141,8 +23025,7 @@ g.U.
 Makói vöröshagyma /
 Makói hagyma
 Szegedi fűszerpaprikaőrlemény / Szegedi paprika
-Szegedi szalámi /
-Szegedi téliszalámi
+Szegedi szalámi / Szegedi téliszalámi
 Szentesi paprika
 
 g.U.
@@ -23174,8 +23057,7 @@ Aceto balsamico di Modena
 
 g.g.A.
 
-Aceto balsamico
-tradizionale di Modena
+Aceto balsamico tradizionale di Modena
 Aceto balsamico tradizionale di Reggio Emilia
 Aglio Bianco Polesano
 
@@ -23217,18 +23099,14 @@ Fleischerzeugnisse
 Obst, Gemüse und Getreide,
 unverarbeitet und verarbeitet
 Blumen und Zierpflanzen
-Fisch, Muscheln und
-Schalentiere, frisch und
-Erzeugnisse daraus
+Fisch, Muscheln und Schalentiere, frisch und Erzeugnisse daraus
 Fleisch (und Schlachtnebenerzeugnisse), frisch
 Käse
 Fleischerzeugnisse
 Backwaren, feine Backwaren, Süsswaren und
 Kleingebäck
 Fleisch (und Schlachtnebenerzeugnisse), frisch
-Fisch, Muscheln und
-Schalentiere, frisch und
-Erzeugnisse daraus
+Fisch, Muscheln und Schalentiere, frisch und Erzeugnisse daraus
 Andere unter Anhang I
 AEUV fallende Erzeugnisse
 Andere unter Anhang I
@@ -23840,8 +23718,7 @@ g.g.A.
 
 Limone Femminello
 del Gargano
-Limone Interdonato
-Messina
+Limone Interdonato Messina
 Liquirizia di Calabria
 
 g.g.A.
@@ -23881,8 +23758,7 @@ Marrone del Mugello
 
 g.g.A.
 
-Marrone di Caprese
-Michelangelo
+Marrone di Caprese Michelangelo
 Marrone di Castel del Rio
 
 g.U.
@@ -23903,8 +23779,7 @@ Marroni del Monfenera
 
 g.g.A.
 
-Mela Alto Adige /
-Südtiroler Apfel
+Mela Alto Adige / Südtiroler Apfel
 Mela di Valtellina
 
 g.g.A.
@@ -23983,12 +23858,9 @@ Obst, Gemüse und Getreide,
 unverarbeitet und verarbeitet
 Obst, Gemüse und Getreide,
 unverarbeitet und verarbeitet
-Sonstige Erzeugnisse
-tierischen Ursprungs
-Sonstige Erzeugnisse
-tierischen Ursprungs
-Sonstige Erzeugnisse
-tierischen Ursprungs
+Sonstige Erzeugnisse tierischen Ursprungs
+Sonstige Erzeugnisse tierischen Ursprungs
+Sonstige Erzeugnisse tierischen Ursprungs
 Fette (Butter, Margarine,
 Öle usw.)
 Käse
@@ -24239,8 +24111,7 @@ Prosciutto di S. Daniele
 g.U.
 
 Prosciutto Toscano
-Prosciutto Veneto
-Berico-Euganeo
+Prosciutto Veneto Berico-Euganeo
 
 g.U.
 g.U.
@@ -24368,8 +24239,7 @@ g.g.A.
 
 Riso di Baraggia Biellese
 e Vercellese
-Riso Nano Vialone
-Veronese
+Riso Nano Vialone Veronese
 Riviera Ligure
 
 g.U.
@@ -24415,8 +24285,7 @@ Käse
 Käse
 Backwaren, feine Backwaren, Süsswaren und
 Kleingebäck
-Sonstige Erzeugnisse
-tierischen Ursprungs
+Sonstige Erzeugnisse tierischen Ursprungs
 Käse
 Obst, Gemüse und Getreide,
 unverarbeitet und verarbeitet
@@ -24452,9 +24321,7 @@ g.U.
 
 g.g.A.
 
-Fisch, Muscheln und
-Schalentiere, frisch und
-Erzeugnisse daraus
+Fisch, Muscheln und Schalentiere, frisch und Erzeugnisse daraus
 Fleischerzeugnisse
 
 371
@@ -24594,17 +24461,13 @@ Fette (Butter, Margarine,
 Öle usw.)
 Fette (Butter, Margarine,
 Öle usw.)
-Fisch, Muscheln und
-Schalentiere, frisch und
-Erzeugnisse daraus
+Fisch, Muscheln und Schalentiere, frisch und Erzeugnisse daraus
 Käse
 Backwaren, feine Backwaren, Süsswaren und
 Kleingebäck
 Fette (Butter, Margarine,
 Öle usw.)
-Fisch, Muscheln und
-Schalentiere, frisch und
-Erzeugnisse daraus
+Fisch, Muscheln und Schalentiere, frisch und Erzeugnisse daraus
 Fette (Butter, Margarine,
 Öle usw.)
 
@@ -24737,15 +24600,12 @@ Andere unter Anhang I
 AEUV fallende Erzeugnisse
 Andere unter Anhang I
 AEUV fallende Erzeugnisse
-Fisch, Muscheln und
-Schalentiere, frisch und
-Erzeugnisse daraus
+Fisch, Muscheln und Schalentiere, frisch und Erzeugnisse daraus
 Fleischerzeugnisse
 Backwaren, feine Backwaren, Süsswaren und
 Kleingebäck
 Käse
-Sonstige Erzeugnisse
-tierischen Ursprungs
+Sonstige Erzeugnisse tierischen Ursprungs
 
 g.U.
 
@@ -24795,8 +24655,7 @@ Fette (Butter, Margarine,
 
 g.U.
 
-Sonstige Erzeugnisse
-tierischen Ursprungs
+Sonstige Erzeugnisse tierischen Ursprungs
 
 g.g.A.
 
@@ -24932,8 +24791,7 @@ Obwarzanek krakowski
 g.g.A.
 
 Oscypek
-Podkarpacki miód
-spadziowy
+Podkarpacki miód spadziowy
 Redykołka
 Rogal świętomarciński
 
@@ -24963,23 +24821,17 @@ Ameixa d’Elvas
 
 g.g.A.
 
-Fisch, Muscheln und
-Schalentiere, frisch und
-Erzeugnisse daraus
+Fisch, Muscheln und Schalentiere, frisch und Erzeugnisse daraus
 Fleischerzeugnisse
 Backwaren, feine Backwaren, Süsswaren und
 Kleingebäck
-Sonstige Erzeugnisse
-tierischen Ursprungs
-Sonstige Erzeugnisse
-tierischen Ursprungs
-Sonstige Erzeugnisse
-tierischen Ursprungs
+Sonstige Erzeugnisse tierischen Ursprungs
+Sonstige Erzeugnisse tierischen Ursprungs
+Sonstige Erzeugnisse tierischen Ursprungs
 Backwaren, feine Backwaren, Süsswaren und
 Kleingebäck
 Käse
-Sonstige Erzeugnisse
-tierischen Ursprungs
+Sonstige Erzeugnisse tierischen Ursprungs
 Käse
 Backwaren, feine Backwaren, Süsswaren und
 Kleingebäck
@@ -25062,8 +24914,7 @@ g.U.
 Azeites da Beira Interior
 (Azeite da Beira Alta,
 Azeite da Beira Baixa)
-Azeites do Norte
-Alentejano
+Azeites do Norte Alentejano
 Azeites do Ribatejo
 
 g.U.
@@ -25072,8 +24923,7 @@ Fette (Butter, Margarine,
 Öle usw.)
 Fette (Butter, Margarine,
 Öle usw.)
-Sonstige Erzeugnisse
-tierischen Ursprungs
+Sonstige Erzeugnisse tierischen Ursprungs
 Fette (Butter, Margarine,
 Öle usw.)
 
@@ -25376,8 +25226,7 @@ g.U.
 Cordeiro de Barroso /
 Anho de Barroso / Cordeiro
 de leite de Barroso
-Cordeiro Mirandês /
-Canhono Mirandês
+Cordeiro Mirandês / Canhono Mirandês
 Farinheira de Estremoz
 e Borba
 Farinheira de Portalegre
@@ -25512,22 +25361,14 @@ Mel dos Açores
 
 g.U.
 
-Sonstige Erzeugnisse
-tierischen Ursprungs
-Sonstige Erzeugnisse
-tierischen Ursprungs
-Sonstige Erzeugnisse
-tierischen Ursprungs
-Sonstige Erzeugnisse
-tierischen Ursprungs
-Sonstige Erzeugnisse
-tierischen Ursprungs
-Sonstige Erzeugnisse
-tierischen Ursprungs
-Sonstige Erzeugnisse
-tierischen Ursprungs
-Sonstige Erzeugnisse
-tierischen Ursprungs
+Sonstige Erzeugnisse tierischen Ursprungs
+Sonstige Erzeugnisse tierischen Ursprungs
+Sonstige Erzeugnisse tierischen Ursprungs
+Sonstige Erzeugnisse tierischen Ursprungs
+Sonstige Erzeugnisse tierischen Ursprungs
+Sonstige Erzeugnisse tierischen Ursprungs
+Sonstige Erzeugnisse tierischen Ursprungs
+Sonstige Erzeugnisse tierischen Ursprungs
 
 Morcela de Assar
 de Portalegre
@@ -25539,8 +25380,7 @@ Ovos moles de Aveiro
 
 g.g.A.
 
-Sonstige Erzeugnisse
-tierischen Ursprungs
+Sonstige Erzeugnisse tierischen Ursprungs
 Fleischerzeugnisse
 
 g.g.A.
@@ -25634,8 +25474,7 @@ Presunto Bísaro de Vinhais
 Presunto do Alentejo /
 Paleta do Alentejo
 Queijo de Azeitão
-Queijo de cabra
-Transmontano
+Queijo de cabra Transmontano
 Queijo de Évora
 
 g.g.A.
@@ -25706,10 +25545,8 @@ Travia da Beira Baixa
 
 g.g.A.
 
-Sonstige Erzeugnisse
-tierischen Ursprungs
-Sonstige Erzeugnisse
-tierischen Ursprungs
+Sonstige Erzeugnisse tierischen Ursprungs
+Sonstige Erzeugnisse tierischen Ursprungs
 Fleischerzeugnisse
 
 g.g.A.
@@ -25724,8 +25561,7 @@ Vitela de Lafões
 
 g.g.A.
 
-Magiun de prune
-Topoloveni
+Magiun de prune Topoloveni
 Bruna bönor från Öland
 
 g.g.A.
@@ -25734,16 +25570,13 @@ Kalix Löjrom
 
 g.U.
 
-Sonstige Erzeugnisse
-tierischen Ursprungs
+Sonstige Erzeugnisse tierischen Ursprungs
 Fleisch (und Schlachtnebenerzeugnisse), frisch
 Obst, Gemüse und Getreide,
 unverarbeitet und verarbeitet
 Obst, Gemüse und Getreide,
 unverarbeitet und verarbeitet
-Fisch, Muscheln und
-Schalentiere, frisch und
-Erzeugnisse daraus
+Fisch, Muscheln und Schalentiere, frisch und Erzeugnisse daraus
 
 380
 
@@ -25850,11 +25683,9 @@ Kleingebäck
 Käse
 Fette (Butter, Margarine,
 Öle usw.)
-Sonstige Erzeugnisse
-tierischen Ursprungs
+Sonstige Erzeugnisse tierischen Ursprungs
 Fleischerzeugnisse
-Sonstige Erzeugnisse
-tierischen Ursprungs
+Sonstige Erzeugnisse tierischen Ursprungs
 Fleischerzeugnisse
 Fleischerzeugnisse
 Käse
@@ -25864,8 +25695,7 @@ Fleischerzeugnisse
 Obst, Gemüse und Getreide,
 unverarbeitet und verarbeitet
 Fleischerzeugnisse
-Sonstige Erzeugnisse
-tierischen Ursprungs
+Sonstige Erzeugnisse tierischen Ursprungs
 Fette (Butter, Margarine,
 Öle usw.)
 Käse
@@ -25881,9 +25711,7 @@ Käse
 Käse
 Käse
 Käse
-Fisch, Muscheln und
-Schalentiere, frisch und
-Erzeugnisse daraus
+Fisch, Muscheln und Schalentiere, frisch und Erzeugnisse daraus
 
 g.U.
 
@@ -25953,8 +25781,7 @@ Herefordshire cider / perry
 
 g.g.A.
 
-Isle of Man Manx
-Loaghtan Lamb
+Isle of Man Manx Loaghtan Lamb
 Jersey Royal potatoes
 
 Transkription in lateinischen
@@ -26003,21 +25830,16 @@ g.g.A.
 
 Käse
 Käse
-Sonstige Erzeugnisse
-tierischen Ursprungs
+Sonstige Erzeugnisse tierischen Ursprungs
 Backwaren, feine Backwaren, Süsswaren und
 Kleingebäck
-Fisch, Muscheln und
-Schalentiere, frisch und
-Erzeugnisse daraus
+Fisch, Muscheln und Schalentiere, frisch und Erzeugnisse daraus
 Käse
 Käse
 Andere unter Anhang I
 AEUV fallende Erzeugnisse
 Käse
-Fisch, Muscheln und
-Schalentiere, frisch und
-Erzeugnisse daraus
+Fisch, Muscheln und Schalentiere, frisch und Erzeugnisse daraus
 Obst, Gemüse und Getreide,
 unverarbeitet und verarbeitet
 Andere unter Anhang I
@@ -26027,14 +25849,10 @@ AEUV fallende Erzeugnisse
 Fleisch (und Schlachtnebenerzeugnisse), frisch
 Obst, Gemüse und Getreide,
 unverarbeitet und verarbeitet
-Fisch, Muscheln und
-Schalentiere, frisch und
-Erzeugnisse daraus
+Fisch, Muscheln und Schalentiere, frisch und Erzeugnisse daraus
 Bier
 Fleisch (und Schlachtnebenerzeugnisse), frisch
-Fisch, Muscheln und
-Schalentiere, frisch und
-Erzeugnisse daraus
+Fisch, Muscheln und Schalentiere, frisch und Erzeugnisse daraus
 Fleischerzeugnisse
 Wolle
 Fleischerzeugnisse
@@ -26107,14 +25925,12 @@ Single Gloucester
 Staffordshire Cheese
 –
 Stornoway Black Pudding
-Swaledale cheese /
-–
-Swaledale ewes’ cheese
+Swaledale cheese / Swale- –
+dale ewes’ cheese
 Teviotdale Cheese
 Traditional Cumberland
 Sausage
-Traditional Grimsby
-Smoked Fish
+Traditional Grimsby Smoked Fish
 
 g.U.
 g.U.
@@ -26124,12 +25940,8 @@ g.U.
 Bier
 Fleisch (und Schlachtnebenerzeugnisse), frisch
 Fleisch (und Schlachtnebenerzeugnisse), frisch
-Fisch, Muscheln und
-Schalentiere, frisch und
-Erzeugnisse daraus
-Fisch, Muscheln und
-Schalentiere, frisch und
-Erzeugnisse daraus
+Fisch, Muscheln und Schalentiere, frisch und Erzeugnisse daraus
+Fisch, Muscheln und Schalentiere, frisch und Erzeugnisse daraus
 Fleisch (und Schlachtnebenerzeugnisse), frisch
 Käse
 Käse
@@ -26162,9 +25974,7 @@ West Country Lamb
 
 g.U.
 
-Fisch, Muscheln und
-Schalentiere, frisch und
-Erzeugnisse daraus
+Fisch, Muscheln und Schalentiere, frisch und Erzeugnisse daraus
 Fleisch (und Schlachtnebenerzeugnisse), frisch
 Fleisch (und Schlachtnebenerzeugnisse), frisch
 Fleisch (und Schlachtnebenerzeugnisse), frisch
@@ -26190,9 +26000,7 @@ g.g.A.
 
 Fleisch (und Schlachtnebenerzeugnisse), frisch
 Käse
-Fisch, Muscheln und
-Schalentiere, frisch und
-Erzeugnisse daraus
+Fisch, Muscheln und Schalentiere, frisch und Erzeugnisse daraus
 
 383
 
@@ -26234,7 +26042,7 @@ Käse
 Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
 
 0.916.026.81
-Anlage 2122
+Anlage 2123
 
 Rechtsvorschriften der Parteien
 Rechtsvorschriften der Europäischen Union
@@ -26253,10 +26061,10 @@ Verordnung vom 28. Mai 1997 über den Schutz von Ursprungsbezeichnungen und
 geografischen Angaben für landwirtschaftliche Erzeugnisse und verarbeitete landwirtschaftliche Erzeugnisse, zuletzt geändert am 1. Januar 2015 (SR 910.12,
 AS 2014 3903).»
 
-122
+123
 
 Fassung gemäss Art. 1 der Beschlusses Nr. 1/2017 des Gemischten Ausschusses für
-Landwirtschaft vom 22. Juni 2017, in Kraft seit 1. Juni 2017 (AS 2017 3985).
+Landwirtschaft vom 22. Juni 2017, in Kraft seit 1. Juli 2017 (AS 2017 3985).
 
 385
 
@@ -26415,7 +26223,7 @@ gebracht werden
 Pflanzen, zum Anpflanzen bestimmt, ausgenommen Samen
 Beta vulgaris L.
 Humulus lupulus L.
-Prunus L123
+Prunus L124
 
 1.2
 
@@ -26447,7 +26255,7 @@ Pflanzen, ausgenommen Früchte und Samen
 
 Vitis L.
 
-123
+124
 
 390
 
@@ -27313,9 +27121,9 @@ Beratende Ausschüsse über Flugstrecken und die Anwendung der Wettbewerbsregeln
 
 Diese Ausschüsse treten ohne die Vertreter der Schweiz zu Abstimmungen zusammen.
 Was die übrigen Ausschüsse betrifft, die Bereiche behandeln, die unter diese Abkommen fallen und in denen die Schweiz den gemeinschaftlichen Besitzstand übernommen hat oder gleichwertige Rechtsvorschriften anwendet, so wird die Kommission die schweizerischen Sachverständigen gemäss der Regelung des
-Artikels 100 des EWR-Abkommens124 konsultieren.
+Artikels 100 des EWR-Abkommens125 konsultieren.
 
-124
+125
 
 BBl 1992 IV 668
 
@@ -27325,7 +27133,7 @@ BBl 1992 IV 668
 
 Landwirtschaftliche Produktion
 
-Schlussakte zur Änderung vom 23. Dezember 2008125
+Schlussakte zur Änderung vom 23. Dezember 2008126
 
 Die Bevollmächtigten
 der Europäischen Gemeinschaft
@@ -27363,7 +27171,7 @@ Verwendung von Hormonen zur Leistungsförderung bei Tieren erzeugt wurde, zu
 verbieten, gebührend Rechnung tragen wird und dass sie daher ihre Vorschriften
 über die Einfuhr von Fleisch aus Ländern, in denen die Verwendung von Hormonen
 
-125
+126
 
 408
 
@@ -27383,7 +27191,7 @@ zur Leistungsförderung bei Tieren nicht verboten ist, erneut prüfen und sich g
 
 Landwirtschaftliche Produktion
 
-Schlussakte zur Änderung vom 14. Mai 2009126
+Schlussakte zur Änderung vom 14. Mai 2009127
 
 Die Bevollmächtigten
 der Schweizerischen Eidgenossenschaft
@@ -27417,7 +27225,7 @@ Jacques de Watteville
 
 Milena Vicenová
 
-126
+127
 
 410
 
@@ -27479,7 +27287,7 @@ der Zollkontingente der Schweiz einstweilen angepasst werden, um Handelshemmniss
 
 Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
 
-Schlussakte zur Änderung vom 17. Mai 2011127
+Schlussakte zur Änderung vom 17. Mai 2011128
 
 Die Bevollmächtigten
 der Schweizerischen Eidgenossenschaft
@@ -27505,7 +27313,7 @@ Johann N. Schneider-Ammann
 Sánder Fazekas
 Dacian Ciolos
 
-127
+128
 
 Eingefügt durch Art. 1 Ziff. 1 des Abk. vom 17. Mai 2011 zwischen der Schweizerischen
 Eidgenossenschaft und der EU zum Schutz von Ursprungsbezeichnungen und geografischen Angaben für Agrarerzeugnisse und Lebensmittel, in Kraft seit 1. Dez. 2011
