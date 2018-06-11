@@ -4,8 +4,8 @@ sr: "784.101.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/24"
 title: "Verordnung vom 25. November 2015 über Fernmeldeanlagen (FAV)"
 lang: "en"
-version: "2017-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/24/20170901/en/pdf-a/fedlex-data-admin-ch-eli-cc-2016-24-20170901-en-pdf-a.pdf"
+version: "2018-06-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/24/20180612/en/pdf-a/fedlex-data-admin-ch-eli-cc-2016-24-20180612-en-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ provided for information purposes only and has no legal force.
 Ordinance
 on Telecommunications Installations
 (FAV)
-of 25 November 2015 (Status as of 1 September 2017)
+of 25 November 2015 (Status as of 12 June 2018)
 
 The Swiss Federal Council,
 on the basis of Articles 21a paragraph 2, 31 paragraph 1, 32, 32a, 33 paragraph 2,
@@ -167,8 +167,8 @@ requirements set out in Swiss legislation providing for its affixing.
 2 The import of a telecommunications installation for the Swiss market is equivalent
 
 to placing it on the market.
-
 3 Offering a telecommunications installation is equivalent to making it available on
+
 the market.
 4 A component or a sub-assembly intended for integration by the user into a tele-
 
@@ -177,11 +177,9 @@ the essential requirements of this Ordinance (Art. 7) is regarded as a telecommu
 5 Telecommunications installation assembly kits are regarded as equivalent to tele-
 
 communications installations.
-
 6 Occupying one or more frequencies to block or interfere with telecommunications
 
 or broadcasting is deemed equivalent to transmitting information.
-
 7 The placing on the market of a second-hand, imported telecommunications instal-
 
 lation is equivalent to the placing on the market of a new installation, provided no
@@ -232,7 +230,6 @@ Technical standards
 1 OFCOM may draw up technical standards or instruct independent Swiss standards
 
 organisations to do so.
-
 2 It shall publish the technical standards referred to in Article 31 paragraph 2 letter a
 
 TCA in the Official Federal Gazette by reference4.
@@ -244,6 +241,7 @@ Classes of radio equipment
 
 radio equipment and the equipment belonging to them; it shall draw up a list thereof5.
 2 A class includes categories of radio equipment considered to be similar and the
+
 radio interfaces for which this equipment is intended. Equipment may belong to
 more than one equipment class.
 
@@ -261,7 +259,6 @@ Requirements for the making available on the market
 
 installed and maintained and used for its intended purpose, it complies with the
 essential requirements set out in this Ordinance.
-
 2 In derogation from paragraph 1, making radio equipment that is intended to be
 
 operated by authorities to safeguard public security available on the market is governed by Articles 26 and 27, unless other equipment that complies with the other
@@ -378,17 +375,33 @@ Duty to provide information on the compliance of combinations of
 radio equipment and software
 
 1 Manufacturers of radio equipment and of software allowing radio equipment to be
+
 used as intended shall provide OFCOM with information on the compliance of
 intended combinations of radio equipment and software with the essential requirements set out in this Ordinance.
 2 Such information shall result from a conformity assessment carried out in accord-
 
 ance with Articles 12 and 13 and shall be continuously updated.
-
 3 OFCOM shall determine taking international practice into account the categories
 
 or classes of radio equipment that are subject to the requirements of paragraph 1, and
 shall issue the required administrative regulations.
 Art. 118
+
+Registration of radio equipment
+
+1 OFCOM shall determine taking international practice into account the categories
+
+of radio equipment that display a low level of conformity with the basic requirements of this Ordinance.
+2 Manufacturers must register radio equipment that belongs to the categories men-
+
+tioned in paragraph 1 with OFCOM before the radio equipment may be placed on
+the market.
+3 OFCOM shall issue each item of radio equipment with a registration number.
+
+Manufacturers must display this number on the equipment placed on the market.
+4 OFCOM shall issue the required technical and administrative regulations, taking
+
+international practice into account.
 
 Section 2
 
@@ -411,7 +424,18 @@ in Article 3 in all possible configurations.
 
 formity assessment shall confirm whether the radio equipment meets the essential
 requirements set out in this Ordinance in all possible configurations.
+
+8
+
+6
+
+In force since 12 June 2018 (see Art. 45 para. 2).
+
+Telecommunications Installations. Ordinance
+
 Art. 13
+
+784.101.2
 
 Applicable procedure
 
@@ -435,16 +459,6 @@ conformity based on full quality assurance (Annex 4).
 2 Where, in assessing the compliance of radio equipment with the essential require-
 
 ments set out in Article 7 paragraphs 2 and 3, the manufacturer has applied the
-8
-
-6
-
-In force from 12 June 2018 (see Art. 45 para. 2).
-
-Telecommunications Installations. Ordinance
-
-784.101.2
-
 standards determined by OFCOM, it shall, at its discretion, use one of the procedures set out in paragraph 1 letters a–c (Annexes 2–4).
 3 Where, in assessing the compliance of radio equipment with the essential require-
 
@@ -472,8 +486,8 @@ requirements.
 
 vant for the assessment, the design, manufacture and the operation of the radio
 equipment.
-
 3 Where the manufacturer applies the procedure under Article 13 paragraph 1 letter
+
 b, the technical documentation must include an adequate analysis and assessment of
 the risks.
 4 The technical documentation must, wherever applicable, contain at least the fol-
@@ -486,6 +500,11 @@ a general description of the radio equipment comprising:
 2. versions of software or firmware affecting compliance with essential
 requirements,
 3. user information and installation instructions;
+7
+
+784.101.2
+
+Telecommunications
 
 b.
 
@@ -502,11 +521,6 @@ a list of the technical standards in accordance with Article 31 paragraph 2
 letter a TCA applied in full or in part, and, where those standards have not
 been applied, descriptions of the solutions adopted to meet the essential requirements set out in this Ordinance, including a list of other relevant technical specifications applied. In the event of partly applied standards in accordance with Article 31 paragraph 2 letter a TCA, the technical
 documentation shall specify the parts which have been applied;
-7
-
-784.101.2
-
-Telecommunications
 
 e.
 
@@ -550,15 +564,19 @@ ised representative in accordance with the templates in Annex 5 and 6. It confir
 that compliance with the essential requirements has been demonstrated, and shall be
 continuously updated.
 3 The declaration of conformity must be formulated in one of the official Swiss
-
 languages or in English or translated into one of those languages.
-
 4 Where the radio equipment is subject to more than one set of regulations that
 
 requires a declaration of conformity, only one declaration need be issued. A file
 containing two or more individual declarations is equivalent to a single declaration.
 
+8
+
+Telecommunications Installations. Ordinance
+
 Art. 16
+
+784.101.2
 
 Retaining the declaration of conformity and technical documentation
 
@@ -566,7 +584,6 @@ Retaining the declaration of conformity and technical documentation
 
 Switzerland, the importer must be able to present a copy of the declaration of conformity and the technical documentation for 10 years after the radio equipment has
 been placed on the market.
-
 2 Where a series of radio equipment is placed on the market, this period begins on
 
 the date when the last equipment in the series concerned was placed on the market.
@@ -577,14 +594,7 @@ Testing laboratories and conformity assessment bodies
 1 The testing laboratories and conformity assessment bodies that draw up reports or
 
 issue certificates must:
-
-8
-
-Telecommunications Installations. Ordinance
-
 a.
-
-784.101.2
 
 be accredited under the Accreditation and Designation Ordinance of 17 June
 19969 (AccDO);
@@ -636,6 +646,16 @@ equipment or to its data plate, unless that is not possible or not warranted on 
 of the nature of radio equipment. The CE marking shall also be affixed visibly and
 legibly to the packaging.
 
+9
+
+SR 946.512
+
+9
+
+784.101.2
+
+Telecommunications
+
 3 All radio equipment must if applicable bear the identification number of the con-
 
 formity assessment body. This number must be of the same height as the conformity
@@ -653,22 +673,12 @@ Where this is not possible, this information must be provided on its packaging, 
 a document accompanying the radio equipment. The address must indicate a single
 point at which the manufacturer can be contacted. The contact details must be in a
 language easily understood by end-users.
-9
-
-SR 946.512
-
-9
-
-784.101.2
-
-Telecommunications
 
 6 If the manufacturer is not based in Switzerland, the radio equipment must also bear
 
 the names, registered trade name or the registered trademark of the importer and the
 postal address at which it can be contacted. Where this is not possible, this information must be provided on its packaging, or in a document accompanying the radio
 equipment. The contact details must be in a language easily understood by endusers.
-
 7 OFCOM shall issue the required administrative regulations.
 
 Art. 19
@@ -697,14 +707,21 @@ if applicable, the operational restrictions, and in particular any obligation to
 obtain an operating licence.
 
 3 The information referred to in paragraph 2 letter c must also be affixed to the
-
 packaging.
 4 Any offer of radio equipment for which no physical specimen is available, in
 
 particular offers on the internet or in brochures, must make clear reference to any
 restrictions on operation that apply to the equipment.
 5 The information must be formulated in the official language of the point of sale in
+
 a manner that is easy for users to understand. In bilingual locations it must be formulated in both official languages.
+
+10
+
+Telecommunications Installations. Ordinance
+
+784.101.2
+
 6 OFCOM shall issue the required administrative regulations taking international
 
 practice into account.
@@ -716,14 +733,6 @@ Where a radio receiver may be used to listen to both public and non-public radio
 broadcasts within the meaning of Article 179bis of the Criminal Code10, reference
 may only be made to listening to public radio broadcasts in the accompanying information.
 
-10
-
-10
-
-SR 311.0
-
-Telecommunications Installations. Ordinance
-
 Section 4
 
 General Obligations of Economic Operators
@@ -731,8 +740,6 @@ General Obligations of Economic Operators
 Art. 21
 
 Identification obligations
-
-784.101.2
 
 1 Economic operators shall, on request, identify the following to OFCOM:
 
@@ -775,6 +782,16 @@ radio equipment into conformity, to withdraw it or recall it, if appropriate.
 they have made available on the market is not in conformity with this Ordinance
 shall make sure that the corrective measures necessary to bring that radio equipment
 into conformity, to withdraw it or recall it, if appropriate, are taken.
+10
+
+SR 311.0
+
+11
+
+784.101.2
+
+Telecommunications
+
 4 Furthermore, where the radio equipment presents a risk, the manufacturers, im-
 
 porters and distributors shall immediately inform OFCOM, giving details, in particular, of the non-compliance, of any corrective measures taken.
@@ -789,14 +806,8 @@ of the radio equipment with this Ordinance.
 2 The information and documents must be provided in paper or electronic form and
 
 in a language that OFCOM can easily understand.
-
-11
-
-784.101.2
-
-Telecommunications
-
 3 The economic operators shall cooperate with OFCOM, at its request, on any action
+
 taken to eliminate the risks posed by radio equipment which they have placed on the
 market. This obligation also applies to the authorised representative for the radio
 equipment covered by the mandate.
@@ -850,6 +861,12 @@ domicile or registered office for a period of no more than three months:
 2. when its power and frequencies comply with the technical standards
 fixed by OFCOM;
 
+SR 784.102.1
+
+Telecommunications Installations. Ordinance
+
+784.101.2
+
 h.
 
 radiotelephony or radio-navigation equipment which is installed and operated solely and permanently in aircraft for the purpose of coordinating air traffic and for the safe navigation of aircraft and which is recognised for that
@@ -864,13 +881,8 @@ research and development facilities for such purposes;
 j.
 
 transmitters for measurement or testing, either intended to detect and diagnose problems on the putting into service, installation and operation of telecommunications installations or to establish their characteristics and verify
-SR 784.102.1
-
-Telecommunications Installations. Ordinance
-
-784.101.2
-
 their satisfactory operation, and installed and operated by persons specialised in telecommunications;
+
 k.
 
 radio receivers for measurement or testing, either intended to detect and diagnose problems on the putting into service, installation and operation of
@@ -902,6 +914,19 @@ Article 7 paragraph 1 letter a.
 
 relation to the use of frequencies in accordance with Article 7 paragraphs 2 and 9
 and electromagnetic compatibility in accordance with Article 7 paragraph 1 letter b.
+
+12
+13
+
+SR 734.26
+SR 734.5
+
+13
+
+784.101.2
+
+Telecommunications
+
 4 Authorised equipment must be marked in accordance with Article 18 paragraph 4
 
 and bear the authorisation number issued by OFCOM. The required information on
@@ -920,27 +945,14 @@ required administrative regulations.
 2 In the event of any failure to comply with the terms and conditions of authorisa-
 
 tion, OFCOM may revoke the authorisation without compensation.
-12
-13
-
-SR 734.26
-SR 734.5
-
-13
-
-784.101.2
-
-Telecommunications
-
 3 OFCOM shall provide the authorities under paragraph 4 with a list of persons who
 
 have received authorisation, and a list of equipment authorised in accordance with
 Article 26 paragraph 1.
-
 4 The radio equipment referred to in Article 26 paragraph 1 may only be offered or
+
 made available on the market to the police, the prosecution or prison and probation
 authorities and the Federal Intelligence Service.14
-
 Art. 28
 
 Restriction on operations
@@ -959,11 +971,30 @@ Art. 29
 for making it available on the market must clearly indicate that the equipment is not
 in conformity with the regulations and that it may not be made available on the
 market or put into service.
-
 2 Any person who wishes to install and operate for demonstration purposes radio
+
 equipment that does not meet the requirements for being made available on the
 market must obtain the required licence (Art. 38 RadLO16).
 3 Articles 22 LVEO17 and 22 OEMC18 are reserved.
+
+14
+15
+16
+17
+18
+
+14
+
+Amended by Annex 4 No II 12 of the Intelligence Service Ordinance of 16 Aug. 2017,
+in force since 1 Sept. 2017 (AS 2017 4151).
+SR 784.102.1
+SR 784.102.1
+SR 734.26
+SR 734.5
+
+Telecommunications Installations. Ordinance
+
+784.101.2
 
 Chapter 5
 Making available on the Market and Demonstrating New
@@ -976,30 +1007,6 @@ Making available on the market
 
 the market if they comply with the applicable provisions the LVEO19 and the
 OEMC20 in relation to being made available on the market.
-
-14
-15
-16
-17
-18
-19
-20
-
-14
-
-Amended by Annex 4 No II 12 of the Intelligence Service Ordinance of 16 Aug. 2017,
-in force since 1 Sept. 2017 (AS 2017 4151).
-SR 784.102.1
-SR 784.102.1
-SR 734.26
-SR 734.5
-SR 734.26
-SR 734.5
-
-Telecommunications Installations. Ordinance
-
-784.101.2
-
 2 The following line-connected telecommunications terminal equipment is exempted
 
 from paragraph 1, but may only be put into service and operated if it does not present a risk to persons or property and does not cause harmful interference to telecommunications and radio broadcasting:
@@ -1023,6 +1030,7 @@ Demonstration
 1 Any
 
 person wishing to install and operate, for demonstration purposes, lineconnected telecommunications terminal equipment which does not fulfil the conditions required for making it available on the market by connecting it to a telecommunication services provider’s network must obtain the latter’s consent.
+
 2 Articles 22 LVEO22 and 22 OEMC23 are reserved.
 
 Chapter 6
@@ -1038,6 +1046,24 @@ ply with this Ordinance.
 2 Line-connected telecommunications installations must comply with the applicable
 
 provisions of the OEMC24 in relation to the conditions for putting them into service.
+19
+20
+21
+22
+23
+
+SR 734.26
+SR 734.5
+SR 192.12
+SR 734.26
+SR 734.5
+
+15
+
+784.101.2
+
+Telecommunications
+
 3 Telecommunications installations must be installed and maintained in the proper
 
 manner and operated as intended.
@@ -1045,29 +1071,14 @@ manner and operated as intended.
 
 putting telecommunications installations into service and operating the
 same, the manufacturer’s instructions must be respected.
+
 5 If a service provider puts a telecommunications installation into service, it must
 
 respect the recognised technical regulations.
 6 When repairing a telecommunications installation, the essential requirements and
 
 the requirements for the use of the frequency spectrum must be met.
-
-21
-22
-23
-24
-
-SR 192.12
-SR 734.26
-SR 734.5
-SR 734.5
-
-15
-
-784.101.2
 Art. 33
-
-Telecommunications
 
 Line-connected telecommunications installations with PLC
 technology
@@ -1077,7 +1088,6 @@ technology
 administrative regulations on putting into service, installing and operating lineconnected telecommunications installations that use the power supply network
 including domestic installations for transmitting data (powerline communication,
 PLC).
-
 2 The putting into service of PLC equipment for transmitting data as part of tele-
 
 communications services and private networks that include two or more nonadjacent buildings must be reported to OFCOM in advance.
@@ -1093,23 +1103,34 @@ Art. 34
 Making second-hand telecommunications installations available on
 the market
 
-1 Second-hand telecommunications installations may be made available on the
+1 Second-hand
+
+telecommunications installations may be made available on the
 market only if they meet the requirements in force at the time they were first made
 available on the market and the applicable technical standards or regulations have
 not been substantially modified. Article 35 applies by analogy.
+
 2 A second-hand telecommunications installation in which components which are
 
 important for its function have been modified shall be subject to the same provisions
 as a new installation.
-
 3 Any person who makes second-hand radio equipment available on the market,
 
 must provide the purchaser with information on any restrictions on use that applied
 to the equipment at the time of its purchase.
-
 4 Article 19 paragraph 4 applies by analogy.
 
+24
+
+16
+
+SR 734.5
+
+Telecommunications Installations. Ordinance
+
 Art. 35
+
+784.101.2
 
 Installation and operation of second-hand telecommunications
 installations
@@ -1117,10 +1138,6 @@ installations
 If the applicable technical standards or regulations are substantially amended,
 OFCOM shall if necessary issue technical and administrative regulations on the
 putting into service and operation of second-hand telecommunications installations.
-
-16
-
-Telecommunications Installations. Ordinance
 
 Chapter 8
 
@@ -1130,8 +1147,6 @@ Art. 36
 
 Principles
 
-784.101.2
-
 1 OFCOM
 
 shall check whether telecommunications installations that are made
@@ -1139,6 +1154,7 @@ available on the market, put into service, installed or operated comply with the
 provisions of this Ordinance and with its own regulations (Art. 33 para. 1 TCA). The
 executive authority in terms of the LVEO25 is responsible for the inspection of
 health and safety aspects (Art. 7 para. 1 let. a).
+
 2 For this purpose, it shall carry out sample tests. It shall carry out an inspection if it
 
 has reason to believe that a telecommunications installation is not in conformity with
@@ -1166,6 +1182,9 @@ delivery, without charge, of the necessary telecommunications installations in o
 to test them or have them tested by a laboratory mentioned in Article 17.
 2 During the inspections, the user must provide the following:
 
+25
+26
+
 a.
 
 the documents for the telecommunications installation that are in its possession; and
@@ -1175,17 +1194,21 @@ b.
 the information required to identify the person responsible for making the
 telecommunications installation available on the market.
 
+SR 734.26
+SR 510.518.1
+
+17
+
+784.101.2
 Art. 38
+
+Telecommunications
 
 Tests by a body
 
 1 OFCOM shall arrange for a body under Article 17 to test a telecommunications
 
 installation if:
-
-25
-26
-
 a.
 
 the tests carried out by OFCOM suggest that the installation does not meet
@@ -1196,29 +1219,19 @@ b.
 the request is made by the person responsible for making the installation
 available on the market.
 
-SR 734.26
-SR 510.518.1
-
-17
-
-784.101.2
-
-Telecommunications
-
 2 Before it arranges for an installation to be tested by a body under Article 17, it
 
 shall consult the person responsible for making it available on the market, in particular in relation to the chosen body, the extent of the tests and their estimated costs.
-
 3 The costs of the tests by the body shall be paid by the person responsible for mak-
 
 ing the installation available on the market if the tests show that the installation does
 not meet the requirements.
 4 OFCOM may arrange for the tests to be carried out by a body if it is unable to
+
 carry out the tests itself. In this case, the person responsible for making an installation available on the market that does not meet the essential requirements, or the
 owner of the fixed installation that does not meet these requirements shall be
 charged the same costs as would have applied if OFCOM had carried out the test
 itself. Paragraphs 2 and 3 do not apply.
-
 Art. 39
 
 Measures
@@ -1228,7 +1241,6 @@ Measures
 are being violated, after hearing the person responsible for placing the telecommunications installation on the market or for its operation, OFCOM shall order measures
 provided for in Article 33 paragraph 3 TCA. It may publish notice of the measures
 or make such notice accessible online.
-
 2 If the technical documentation does not present sufficient relevant information or
 
 references to ensure compliance of the telecommunications installations with the
@@ -1236,7 +1248,6 @@ essential requirements set out in this Ordinance, and if the requirements of Art
 14 are therefore not met, OFCOM may request the manufacturer or the importer to
 have a test performed by a body acceptable to OFCOM at the expense of the manufacturer or the importer within a specified period in order to verify compliance with
 the essential requirements set out in this Ordinance.
-
 3 Article 19 paragraph 7 TBTA applies.
 4 OFCOM may inform the public of the technical non-conformity of a telecommuni-
 
@@ -1254,6 +1265,10 @@ b.
 
 how to use the telecommunications installation as intended;
 
+Telecommunications Installations. Ordinance
+
+784.101.2
+
 c.
 
 the information that enable it to be identified, such as the manufacturer,
@@ -1267,11 +1282,7 @@ e.
 
 the date of the ruling on non-conformity.
 
-Telecommunications Installations. Ordinance
-
 Art. 40
-
-784.101.2
 
 Interference
 
@@ -1317,21 +1328,14 @@ market without undergoing a conformity assessment procedure.
 2 Until 12 June 2017, radio equipment that does not comply with this Ordinance may
 
 still be placed on the market if:
+a.
 
 27
 28
 29
 
-a.
-
 it complies with the Ordinance of 14 June 200229 on Telecommunications
 Installations; or
-
-b.
-
-it was exempted from a conformity assessment in accordance with Article 16
-letter gbis–hbis of the Ordinance of 14 June 2002 on Telecommunications Installations and:
-1. it complied with the Ordinance of 9 April 199730 on Low Voltage Electrical Equipment and the Ordinance of 18 November 200931 on Electromagnetic Compatibility, or
 
 [AS 2002 2086, 2003 4771, 2005 677, 2007 995 7085 No II, 2008 1903, 2009 5837 6243
 Annex 3 No II 7, 2012 6561, 2014 4169, 2016 119 Art. 30 para. 2 let. e]
@@ -1342,17 +1346,18 @@ Annex 3 No II 7, 2012 6561, 2014 4169, 2016 119 Art. 30 para. 2 let. e]
 19
 
 784.101.2
-
-Telecommunications
-
-2.
-
-it complies with the Ordinance of 25 November 201532 on Low Voltage
-Electrical Equipment and the Ordinance of 25 November 201533 on
-Electromagnetic Compatibility.
+b.
 
 Art. 45
 
+Telecommunications
+
+it was exempted from a conformity assessment in accordance with Article 16
+letter gbis–hbis of the Ordinance of 14 June 2002 on Telecommunications Installations and:
+1. it complied with the Ordinance of 9 April 199730 on Low Voltage Electrical Equipment and the Ordinance of 18 November 200931 on Electromagnetic Compatibility, or
+2. it complies with the Ordinance of 25 November 201532 on Low Voltage
+Electrical Equipment and the Ordinance of 25 November 201533 on
+Electromagnetic Compatibility.
 Commencement
 
 1 This Ordinance, subject to paragraph 2 below, comes into force on 13 June 2016.
@@ -1367,8 +1372,8 @@ Commencement
 20
 
 [AS 1997 1016, 2000 734 Art. 19 No 2 762 No I 3, 2007 4477 No IV 23, 2009 6243
-Annex 3 No II 4, 2010 2583 Annex 4 No II 1 2749 No I 1, 2013 3509 Annex
-No 2. AS 2016 105 Art. 29]
+Annex 3 No II 4, 2010 2583 Annex 4 No II 1 2749 No I 1, 2013 3509 Annex No 2. AS
+2016 105 Art. 29]
 [AS 2009 6243, 2014 4159. AS 2016 119 Art. 30 para. 1]
 SR 734.26
 SR 734.5
@@ -1387,8 +1392,8 @@ Swiss conformity marking
 
 1.1
 
-The Swiss conformity marking comprises the two Latin capital letters “C”
-and “H” together as “CH”. The letters must be appear within an elliptical
+The Swiss conformity marking comprises the two Latin capital letters «C»
+and «H» together as «CH». The letters must be appear within an elliptical
 shape; the main axis of the ellipse is horizontal.
 Minimum dimensions:
 Height of the ellipse
@@ -1397,13 +1402,13 @@ Height of the letters
 Width of the letters
 Diameter of the line
 
-1.2
-
 7.2 mm
 11 mm
 5 mm
 2.5 mm
 0.6 mm
+
+1.2
 
 In the case of any reduction in size or enlargement of the conformity marking, these proportions must be retained.
 
@@ -1908,7 +1913,6 @@ a. the technical documentation referred to in point 3.1;
 b. the documentation concerning the quality system referred to in point
 3.1;
 c. the change referred to in point 3.5, as approved;
-
 29
 
 784.101.2
@@ -1989,7 +1993,7 @@ applicable, date of issue:
 
 Where applicable: the conformity assessment body (name, identification
 number) performed ... (description of intervention) and issued the following
-type examination certificate:
+type examination certificate: …
 
 8.
 
@@ -2003,6 +2007,12 @@ Signed for and on behalf of:
 (Place and date of signature):
 (Name, function) (Signature):
 
+31
+
+784.101.2
+
+Telecommunications
+
 2 The declaration of conformity for radio equipment that bears the foreign conformi-
 
 ty marking in accordance with Annex 1 point 2 must be issued according to the
@@ -2010,14 +2020,15 @@ template in Annex VI of Directive 2014/53/EU36.
 
 36
 
-See footnote to Annex 5 para. 2.
+32
 
-31
+Directive 2014/53/EU of the European Parliaments and of the Council of 26 February
+2014 on the harmonisation of the laws of the Member States relating to the making available on the market of radio equipment and repealing Directive 1999/5/EC, amended by
+OJ L 153, of 22 May 2014, p. 62
+
+Telecommunications Installations. Ordinance
 
 784.101.2
-
-Telecommunications
-
 Annex 6
 (Art. 15)
 
@@ -2028,7 +2039,7 @@ conformity marking in accordance with Annex 1 point 1 is worded as follows:
 –
 
 Hereby, [Name of manufacturer] declares that the radio equipment type
-[designation of type of radio equipment] is in compliance with the Ordinance of … on Telecommunications Installations.
+[designation of type of radio equipment] is in compliance with the Ordinance of 25 November 2015 on Telecommunications Installations.
 
 –
 
@@ -2041,8 +2052,12 @@ conformity marking in accordance with Annex 1 point 2 must be issued in accordan
 
 37
 
-32
+See footnote to Annex 5 para. 2.
 
-Directive 2014/53/EU of the European Parliaments and of the Council of 26 February
-2014 on the harmonisation of the laws of the Member States relating to the making available on the market of radio equipment and repealing Directive 1999/5/EC, amended by
-OJ L 153, of 22 May 2014, p. 62
+33
+
+784.101.2
+
+34
+
+Telecommunications

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/24"
 title: "Ordinanza del 25 novembre 2015 sugli impianti di telecomunicazione (OIT)"
 short: "OIT"
 lang: "it"
-version: "2017-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/24/20170901/it/pdf-a/fedlex-data-admin-ch-eli-cc-2016-24-20170901-it-pdf-a.pdf"
+version: "2018-06-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/24/20180612/it/pdf-a/fedlex-data-admin-ch-eli-cc-2016-24-20180612-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sugli impianti di telecomunicazione
 784.101.2
 
 (OIT)
-del 25 novembre 2015 (Stato 1° settembre 2017)
+del 25 novembre 2015 (Stato 12 giugno 2018)
 
 Il Consiglio federale svizzero,
 visti gli articoli 21a capoverso 2, 31 capoverso 1, 32, 32a, 33 capoverso 2,
@@ -279,9 +279,9 @@ a.
 la protezione della salute, la sicurezza delle persone e degli animali domestici, e la protezione dei beni, compresi i requisiti di sicurezza ai sensi
 dell’ordinanza del 25 novembre 20156 sui prodotti elettrici a bassa tensione
 (OPBT), ma senza i limiti di tensione;
-Le norme possono essere consultate o ottenute dietro pagamento presso l’Associazione
-svizzera di normalizzazione (snv), Bürglistrasse 29, 8400 Winterthur, www.snv.ch, o
-presso l’ASUT, Klösterlistutz 8, 3013 Berna.
+Le norme possono essere consultate gratuitamente od ottenute a pagamento presso
+l’Associazione svizzera di normalizzazione (SNV), Sulzerallee 70, 8404 Winterthur;
+www.snv.ch, o presso l’ASUT, Klösterlistutz 8, 3013 Berna.
 Questo elenco può essere consultato o ottenuto dietro pagamento presso l’Ufficio federale
 delle comunicazioni, rue de l’Avenir 44, casella postale, 2501 Bienne o al seguente indirizzo Internet: www.ufcom.ch.
 RS 734.26
@@ -396,6 +396,24 @@ classi d’impianti di radiocomunicazione che soggiacciono ai requisiti del capo
 1 ed emana le prescrizioni amministrative necessarie.
 Art. 118
 
+Registrazione degli impianti di radiocomunicazione
+
+1 Tenendo conto della prassi internazionale, l’UFCOM stabilisce le categorie di
+
+impianti di radiocomunicazione che presentano un basso livello di conformità ai
+requisiti essenziali della presente ordinanza.
+2 I fabbricanti devono registrare presso l’UFCOM gli impianti di radiocomunica-
+
+zione appartenenti alle categorie di cui al capoverso 1 prima che gli impianti di
+radiocomunicazione di tali categorie siano immessi in commercio.
+3 L’UFCOM attribuisce a ogni impianto di radiocomunicazione registrato un numero
+
+di registrazione. I fabbricanti devono apporre tale numero sugli impianti immessi in
+commercio.
+4 Tenendo conto della prassi internazionale, l’UFCOM emana le prescrizioni tecni-
+
+che e amministrative necessarie.
+
 Sezione 2: Valutazione della conformità
 Art. 12
 
@@ -405,6 +423,17 @@ Principio
 
 comunicazione al fine di soddisfare i requisiti essenziali della presente ordinanza. La
 valutazione della conformità tiene conto di tutte le condizioni di funzionamento
+
+8
+
+6
+
+In vigore dal 12 giu. 2018 (vedi art. 45 cpv. 2).
+
+Impianti di telecomunicazione. O
+
+784.101.2
+
 previste e, per i requisiti essenziali di cui all’articolo 7 capoverso 1 lettera a, tiene
 conto anche delle condizioni ragionevolmente prevedibili.
 2 Nel caso in cui gli impianti di radiocomunicazione possano avere più configura-
@@ -421,17 +450,7 @@ ai requisiti essenziali di cui all’articolo 7 capoverso 1 tramite una delle se
 procedure di valutazione della conformità:
 a.
 
-8
-
-6
-
 il controllo interno della produzione (allegato 2);
-
-In vigore dal 12 giu. 2018 (vedi art. 45 cpv. 2).
-
-Impianti di telecomunicazione. O
-
-784.101.2
 
 b.
 
@@ -481,6 +500,13 @@ più rischi.
 
 documentazione tecnica deve contenere, se del caso, almeno gli elementi
 seguenti:
+
+7
+
+784.101.2
+
+Telecomunicazioni
+
 a.
 
 una descrizione generale dell’impianto di radiocomunicazione comprendente:
@@ -500,12 +526,7 @@ c.
 le descrizioni e le spiegazioni necessarie alla comprensione di tali disegni e
 schemi e del funzionamento dell’impianto di radiocomunicazione;
 
-7
-
-784.101.2
 d.
-
-Telecomunicazioni
 
 un elenco delle norme tecniche di cui all’articolo 31 capoverso 2 lettera a
 LTC, applicate interamente o solo in parte, e in caso di mancata applicazione
@@ -557,25 +578,26 @@ conformemente ai modelli figuranti negli allegati 5 e 6. La dichiarazione di con
 3 La dichiarazione di conformità deve essere redatta o tradotta in una delle lingue
 
 ufficiali della Svizzera o in inglese.
-4 Se l’impianto di radiocomunicazione è soggetto a più regolamentazioni che esigo-
-
-no una dichiarazione di conformità, va redatta una sola dichiarazione. Un dossier
-contenente diverse dichiarazioni individuali è equiparato a una dichiarazione singola.
-Art. 16
-1 Il
-
-Conservazione della dichiarazione di conformità e della
-documentazione tecnica
-
-fabbricante, il suo mandatario o, se nessuno dei due risiede in Svizzera,
-l’importatore devono poter presentare una copia della dichiarazione di conformità e
-della documentazione tecnica durante dieci anni a decorrere dalla data dell’immissione in commercio dell’impianto.
-
 8
 
 Impianti di telecomunicazione. O
 
 784.101.2
+
+4 Se l’impianto di radiocomunicazione è soggetto a più regolamentazioni che esigo-
+
+no una dichiarazione di conformità, va redatta una sola dichiarazione. Un dossier
+contenente diverse dichiarazioni individuali è equiparato a una dichiarazione singola.
+Art. 16
+
+Conservazione della dichiarazione di conformità e della
+documentazione tecnica
+
+1 Il
+
+fabbricante, il suo mandatario o, se nessuno dei due risiede in Svizzera,
+l’importatore devono poter presentare una copia della dichiarazione di conformità e
+della documentazione tecnica durante dieci anni a decorrere dalla data dell’immissione in commercio dell’impianto.
 
 2 In caso di immissione in commercio di serie di impianti di radiocomunicazione, il
 
@@ -619,6 +641,16 @@ soddisfare gli obblighi d’informazione previsti negli allegati 3 e 4.
 
 ghi di cui al capoverso 3 lettera a, tenendo conto della prassi internazionale.
 
+9
+
+RS 946.512
+
+9
+
+784.101.2
+
+Telecomunicazioni
+
 Sezione 3: Informazioni
 Art. 18
 
@@ -642,17 +674,7 @@ la stessa altezza del marchio di conformità.
 
 4 Ogni impianto di radiocomunicazione deve essere identificato tramite il tipo, il
 
-lotto, il numero di serie o qualsiasi altra informazione che ne consenta un’identi9
-
-RS 946.512
-
-9
-
-784.101.2
-
-Telecomunicazioni
-
-ficazione univoca. Qualora le dimensioni o la natura dell’impianto di radiocomunicazione non lo consentano, queste informazioni devono figurare sull’imballaggio
+lotto, il numero di serie o qualsiasi altra informazione che ne consenta un’identificazione univoca. Qualora le dimensioni o la natura dell’impianto di radiocomunicazione non lo consentano, queste informazioni devono figurare sull’imballaggio
 dell’impianto di radiocomunicazione o in un documento di accompagnamento.
 5 Ogni impianto di radiocomunicazione deve recare il nome, la ragione sociale o il
 
@@ -682,8 +704,13 @@ radiocomunicazione.
 
 guenti informazioni:
 a.
+10
 
 le bande di frequenze utilizzate dall’impianto di radiocomunicazione;
+
+Impianti di telecomunicazione. O
+
+784.101.2
 
 b.
 
@@ -709,14 +736,7 @@ essere redatte nelle due lingue ufficiali.
 6 L’UFCOM emana le prescrizioni amministrative necessarie, tenendo conto della
 
 prassi internazionale.
-
-10
-
-Impianti di telecomunicazione. O
-
 Art. 20
-
-784.101.2
 
 Restrizioni
 
@@ -748,6 +768,16 @@ Obblighi legati al trasporto e allo stoccaggio
 
 Gli importatori e i distributori devono garantire che, fintanto che un impianto di
 radiocomunicazione è sotto la loro responsabilità, le condizioni di stoccaggio o di
+10
+
+RS 311.0
+
+11
+
+784.101.2
+
+Telecomunicazioni
+
 trasporto non compromettano la sua conformità ai requisiti essenziali della presente
 ordinanza.
 Art. 23
@@ -767,16 +797,6 @@ alla presente ordinanza devono adottare senza indugio le misure correttive neces
 3 I distributori che ritengono o hanno motivo di supporre che un impianto di radio-
 
 comunicazione da essi messo a disposizione sul mercato non sia conforme alla
-10
-
-RS 311.0
-
-11
-
-784.101.2
-
-Telecomunicazioni
-
 presente ordinanza devono assicurarsi che siano prese le misure correttive necessarie
 per rendere conforme tale impianto o, se necessario, ritirarlo o richiamarlo.
 4 Inoltre, qualora l’impianto di radiocomunicazione presenti un rischio, i fabbricanti,
@@ -805,12 +825,20 @@ Capitolo 3: Eccezioni
 Art. 25
 1 Non sono soggetti alle disposizioni del capitolo 2:
 
-12
-
 a.
 
+12
+
 gli impianti di radiocomunicazione installati ed esercitati esclusivamente per
-scopi militari o di protezione civile o per altri scopi legati a situazioni straordinarie, sempre che non siano installati ed esercitati su una rete di radiocomunicazione comune con altri organismi;
+scopi militari o di protezione civile o per altri scopi legati a situazioni straor-
+
+Impianti di telecomunicazione. O
+
+784.101.2
+
+dinarie, sempre che non siano installati ed esercitati su una rete di radiocomunicazione comune con altri organismi;
+
+11
 
 b.
 
@@ -835,12 +863,8 @@ f.
 
 gli impianti di radiocomunicazione per radioamatori messi a disposizione sul
 mercato, che sono stati modificati per uso proprio da un radioamatore autorizzato conformemente all’articolo 33 capoversi 4 o 5 dell’ordinanza del
-
-Impianti di telecomunicazione. O
-
-784.101.2
-
 9 marzo 200711 sulla gestione delle frequenze e sulle concessioni di radiocomunicazione (OGC);
+
 g.
 
 gli impianti di radiocomunicazione che persone aventi domicilio o sede
@@ -877,6 +901,14 @@ che servono a individuare e a diagnosticare i problemi al momento della
 messa in servizio, dell’installazione o dell’esercizio degli impianti di telecomunicazione oppure per determinare le loro caratteristiche e verificare il
 loro corretto funzionamento.
 
+RS 784.102.1
+
+13
+
+784.101.2
+
+Telecomunicazioni
+
 2 Gli impianti di radiocomunicazione che rientrano nel campo d’applicazione del
 capitolo 3 della presente ordinanza soggiacciono all’OPBT12 e all’OCEM13 per
 quanto concerne le condizioni relative alla messa a disposizione sul mercato. Sono
@@ -884,20 +916,6 @@ fatti salvi gli articoli 36–40 della presente ordinanza.
 3 Gli impianti di radiocomunicazione di cui al capoverso 1 lettere b e g non possono
 
 essere messi a disposizione sul mercato.
-
-11
-12
-13
-
-RS 784.102.1
-RS 734.26
-RS 734.5
-
-13
-
-784.101.2
-
-Telecomunicazioni
 
 Capitolo 4: Disposizioni particolari
 Sezione 1:
@@ -940,23 +958,25 @@ caso di mancato rispetto delle condizioni e degli oneri relativi all’autorizza
 
 persone titolari di un’autorizzazione ai sensi del capoverso 1 e un elenco degli
 impianti omologati ai sensi dell’articolo 26 capoverso 1.
+
+12
+13
+
+14
+
+RS 734.26
+RS 734.5
+
+Impianti di telecomunicazione. O
+
+784.101.2
+
 4 Gli impianti di radiocomunicazione di cui all’articolo 26 capoverso 1 possono
 essere offerti o messi a disposizione sul mercato soltanto per le autorità di polizia, le
 autorità di perseguimento penale, le autorità preposte all’esecuzione delle pene o per
 il Servizio delle attività informative della Confederazione.14
 
-14
-
-14
-
-Nuovo testo giusta il n. II 12 dell’all. 4 all’O del 16 ago. 2015 sulle attività informative, in
-vigore dal 1° set. 2017 (RU 2017 4151).
-
-Impianti di telecomunicazione. O
-
 Art. 28
-
-784.101.2
 
 Restrizioni d’esercizio
 
@@ -988,8 +1008,8 @@ mercato.
 2 Non sottostanno al capoverso 1 ma possono essere messi in servizio ed esercitati
 
 soltanto se non mettono in pericolo le persone e i beni e non interferiscono con il
-traffico delle telecomunicazioni o la radiodiffusione, gli impianti terminali di telecomunicazione collegati per filo:
 
+14
 15
 16
 17
@@ -997,16 +1017,8 @@ traffico delle telecomunicazioni o la radiodiffusione, gli impianti terminali di
 19
 20
 
-a.
-
-messi in servizio ed esercitati esclusivamente per scopi di sperimentazione
-tecnica per al massimo 18 mesi;
-
-b.
-
-messi in servizio ed esercitati esclusivamente dai beneficiari istituzionali di
-privilegi, immunità e facilitazioni di cui all’articolo 2 capoverso 1 lettere a,
-
+Nuovo testo giusta il n. II 12 dell’all. 4 all’O del 16 ago. 2015 sulle attività informative, in
+vigore dal 1° set. 2017 (RU 2017 4151).
 RS 784.102.1
 RS 784.102.1
 RS 734.26
@@ -1020,8 +1032,19 @@ RS 734.5
 
 Telecomunicazioni
 
+traffico delle telecomunicazioni o la radiodiffusione, gli impianti terminali di telecomunicazione collegati per filo:
+a.
+
+messi in servizio ed esercitati esclusivamente per scopi di sperimentazione
+tecnica per al massimo 18 mesi;
+
+b.
+
+messi in servizio ed esercitati esclusivamente dai beneficiari istituzionali di
+privilegi, immunità e facilitazioni di cui all’articolo 2 capoverso 1 lettere a,
 b, d–f, i, k e l della legge del 22 giugno 200721 sullo Stato ospite, all’interno
 dei propri edifici o in un’area contigua.
+
 Art. 31
 
 Dimostrazione
@@ -1056,16 +1079,6 @@ rispettare le regole tecniche riconosciute.
 6 La riparazione di un impianto di telecomunicazione deve essere effettuata confor-
 
 mante ai requisiti essenziali e a quelli in materia di utilizzo dello spettro delle frequenze.
-Art. 33
-
-Impianti di telecomunicazione collegati per filo basati sulla
-tecnologia CPL
-
-1 Allo scopo di evitare interferenze, l’UFCOM può emanare prescrizioni tecniche e
-
-amministrative concernenti la messa in servizio, l’installazione e l’esercizio di
-impianti di telecomunicazione collegati per filo che utilizzano la rete elettrica,
-compresi gli impianti interni, per trasmettere dati (corrente portante in linea, CPL).
 
 21
 22
@@ -1081,8 +1094,18 @@ RS 734.5
 
 Impianti di telecomunicazione. O
 
+Art. 33
+
 784.101.2
 
+Impianti di telecomunicazione collegati per filo basati sulla
+tecnologia CPL
+
+1 Allo scopo di evitare interferenze, l’UFCOM può emanare prescrizioni tecniche e
+
+amministrative concernenti la messa in servizio, l’installazione e l’esercizio di
+impianti di telecomunicazione collegati per filo che utilizzano la rete elettrica,
+compresi gli impianti interni, per trasmettere dati (corrente portante in linea, CPL).
 2 La messa in servizio di impianti CPL per la trasmissione di dati nell’ambito dei
 servizi di telecomunicazione e delle reti private che si estendono a diversi edifici non
 contigui deve essere previamente notificata all’UFCOM.
@@ -1125,21 +1148,17 @@ Principi
 
 1 L’UFCOM verifica che gli impianti di telecomunicazione messi a disposizione sul
 
-mercato, messi in servizio, installati ed esercitati siano conformi alla presente ordinanza e alle proprie prescrizioni (art. 33 cpv. 1 LTC). Il controllo degli aspetti relativi alla protezione della salute e alla sicurezza (art. 7 cpv. 1 lett. a) incombe
-all’autorità d’esecuzione dell’OPBT25.
-2 A tale fine l’UFCOM procede a controlli a campione. Effettua un controllo qualora
-
-vi sia motivo di supporre che un impianto di telecomunicazione non è conforme alle
-25
-
-RS 734.26
-
-17
+mercato, messi in servizio, installati ed esercitati siano conformi alla presente ordi17
 
 784.101.2
 
 Telecomunicazioni
 
+nanza e alle proprie prescrizioni (art. 33 cpv. 1 LTC). Il controllo degli aspetti relativi alla protezione della salute e alla sicurezza (art. 7 cpv. 1 lett. a) incombe
+all’autorità d’esecuzione dell’OPBT25.
+2 A tale fine l’UFCOM procede a controlli a campione. Effettua un controllo qualora
+
+vi sia motivo di supporre che un impianto di telecomunicazione non è conforme alle
 disposizioni della presente ordinanza e alle prescrizioni dell’UFCOM. È inoltre
 autorizzato a controllare impianti di radiocomunicazione nell’ambito dell’esame di
 una domanda di concessione.
@@ -1177,6 +1196,12 @@ Prove di laboratorio
 1 L’UFCOM fa esaminare un impianto di telecomunicazione da un laboratorio ai
 
 sensi dell’articolo 17 se:
+
+25
+26
+
+18
+
 a.
 
 dalle prove da esso stesso effettuate risulta che tale impianto non rispetta i
@@ -1187,6 +1212,13 @@ b.
 la richiesta proviene dalla persona responsabile della messa a disposizione
 sul mercato di questo impianto.
 
+RS 734.26
+RS 510.518.1
+
+Impianti di telecomunicazione. O
+
+784.101.2
+
 2 Prima di far esaminare gli impianti da un laboratorio ai sensi dell’articolo 17,
 l’UFCOM sente la persona responsabile della messa a disposizione sul mercato,
 segnatamente per quanto riguarda il laboratorio scelto, la portata delle prove e la
@@ -1195,17 +1227,6 @@ stima dei costi.
 
 disposizione sul mercato dell’impianto di telecomunicazione qualora dalle prove
 risulti che quest’ultimo non soddisfa i requisiti richiesti.
-
-26
-
-18
-
-RS 510.518.1
-
-Impianti di telecomunicazione. O
-
-784.101.2
-
 4 L’UFCOM può incaricare un laboratorio qualora esso stesso non possa effettuare
 
 le prove. In questo caso, alla persona responsabile della messa a disposizione sul
@@ -1256,7 +1277,12 @@ e.
 
 la data della decisione di non conformità.
 
+19
+
+784.101.2
 Art. 40
+
+Telecomunicazioni
 
 Interferenze
 
@@ -1265,12 +1291,6 @@ Interferenze
 che interferiscono con il traffico delle telecomunicazioni o la radiodiffusione e può
 adottare le misure previste dall’articolo 34 LTC.
 2 Per il resto, gli articoli 36–39 si applicano per analogia.
-
-19
-
-784.101.2
-
-Telecomunicazioni
 
 Capitolo 9: Disposizioni finali
 Art. 41
@@ -1311,9 +1331,6 @@ di radiocomunicazione non conformi alla presente ordinanza ma:
 27
 28
 29
-30
-31
-32
 
 20
 
@@ -1326,34 +1343,40 @@ b.
 che erano esentati da una valutazione della conformità e dall’apposizione
 del contrassegno ai sensi dell’articolo 16 lett. gbis–hbis dell’ordinanza del
 14 giugno 2002 sugli impianti di telecomunicazione e che:
-1. erano conformi all’ordinanza del 9 aprile 199730 sui prodotti elettrici a
-bassa tensione e all’ordinanza del 18 novembre 200931 sulla compatibilità elettromagnetica, o
-2. sono conformi all’ordinanza del 25 novembre 201532 sui prodotti elettrici a bassa tensione e all’ordinanza del 25 novembre 201533 sulla
-compatibilità elettromagnetica.
 
 [RU 2002 2086, 2003 4771, 2005 677, 2007 995 7085 n. II, 2008 1903, 2009 5837 6243
 all. 3 n. II 7, 2012 6561, 2014 4169, 2016 119 art. 30 cpv. 2 lett. e]
 Le mod. possono essere consultate alla RU 2016 179.
 [RU 2002 2086, 2003 4771, 2005 677, 2007 995 7085 n. II, 2008 1903, 2009 5837 6243
 all. 3 n. II 7, 2012 6561, 2014 4169, 2016 119 art. 30 cpv. 2 lett. e]
-[RU 1997 1016, 2000 734 art. 19 n. 2 762 n. I 3, 2007 4477 n. IV 23, 2009 6243 all. 3 n.
-II 4, 2010 2583 all. 4 n. II 1 2749 n. I 1, 2013 3509 all. n. 2. RU 2016 105 art. 29]
-[RU 2009 6243, 2014 4159. RU 2016 119 art. 30 cpv. 1]
-RS 734.26
 
 Impianti di telecomunicazione. O
+
+1.
+2.
 
 Art. 45
 
 784.101.2
 
+erano conformi all’ordinanza del 9 aprile 199730 sui prodotti elettrici a
+bassa tensione e all’ordinanza del 18 novembre 200931 sulla compatibilità elettromagnetica, o
+sono conformi all’ordinanza del 25 novembre 201532 sui prodotti elettrici a bassa tensione e all’ordinanza del 25 novembre 201533 sulla
+compatibilità elettromagnetica.
 Entrata in vigore
 
 1 Fatto salvo il capoverso 2, la presente ordinanza entra in vigore il 13 giugno 2016.
 2 L’articolo 11 entra in vigore il 12 giugno 2018.
 
+30
+31
+32
 33
 
+[RU 1997 1016, 2000 734 art. 19 n. 2 762 n. I 3, 2007 4477 n. IV 23, 2009 6243 all. 3 n.
+II 4, 2010 2583 all. 4 n. II 1 2749 n. I 1, 2013 3509 all. n. 2. RU 2016 105 art. 29]
+[RU 2009 6243, 2014 4159. RU 2016 119 art. 30 cpv. 1]
+RS 734.26
 RS 734.5
 
 21
