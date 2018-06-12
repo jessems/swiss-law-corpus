@@ -4,23 +4,23 @@ sr: "0.812.122.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/95"
 title: "Convenzione internazionale del 19 ottobre 2005 contro il doping nello sport (con allegato e appendici)"
 lang: "it"
-version: "2015-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/95/20150101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2009-95-20150101-it-pdf-a.pdf"
+version: "2018-06-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/95/20180613/it/pdf-a/fedlex-data-admin-ch-eli-cc-2009-95-20180613-it-pdf-a.pdf"
 format: "pdf"
 ---
 
-Traduzione1
+Traduzione
 
 0.812.122.2
 
 Convenzione internazionale
 contro il doping nello sport
 Conclusa a Parigi il 19 ottobre 2005
-Approvata dall’Assemblea federale il 13 giugno 20082
+Approvata dall’Assemblea federale il 13 giugno 20081
 Ratificata dalla Svizzera con strumenti depositati il 23 ottobre 2008
 Entrata in vigore per la Svizzera il 1° dicembre 2008
 
-(Stato 1° gennaio 2015)
+(Stato 13 giugno 2018)
 
 La Conferenza generale dell’Organizzazione delle Nazioni Unite per l’Educazione,
 la Scienza e la Cultura (qui di seguito denominata «UNESCO»), riunita a Parigi dal
@@ -49,10 +49,9 @@ Conferenza internazionale dei ministri e alti funzionari responsabili dell’edu
 fisica e dello sport, organizzate dall’UNESCO a Mosca (1988), a Punta del Este
 (1999) e ad Atene (2004), nonché la risoluzione 32 C/9 adottata dalla Conferenza
 generale dell’UNESCO in occasione della sua 32° sessione (2003);
+
 RU 2009 521; FF 2007 5899
 1
-Dal testo originale francese.
-2
 RU 2009 519
 
 1
@@ -165,7 +164,7 @@ Sostanze terapeutiche. Materiale medico e di laboratorio
 
 il termine «Codice» designa il Codice mondiale antidoping adottato
 dall’Agenzia mondiale antidoping il 5 marzo 2003 a Copenhagen che figura
-all’appendice 13 alla presente Convenzione;
+all’appendice 12 alla presente Convenzione;
 
 7.
 
@@ -200,7 +199,7 @@ dal Comitato internazionale olimpico;
 doping che non è eseguito nell’ambito di una competizione;
 17. per «elenco dei divieti» si intende l’elenco delle sostanze e dei metodi vietati
 che figura all’allegato I alla presente Convenzione;
-3
+2
 
 4
 
@@ -477,8 +476,8 @@ elaborare e applicare codici di condotta, di buone pratiche e deontologici adegu
 conformi al Codice in materia di lotta contro il doping nello sport.
 Art. 21
 
-Partecipazione degli sportivi e del personale di supporto
-degli sportivi
+Partecipazione degli sportivi e del personale di supporto degli
+sportivi
 
 Gli Stati Parte favoriscono e, nella misura dei loro mezzi, sostengono la partecipazione attiva degli sportivi e del personale di supporto degli sportivi a tutti i settori
 della lotta antidoping condotta dalle organizzazioni sportive e da altre organizzazioni competenti e incoraggiano le organizzazioni sportive sottoposte alla loro
@@ -767,11 +766,11 @@ Art. 41
 
 Registrazione
 
-Conformemente all’articolo 102 dello Statuto delle Nazioni Unite4, la presente
+Conformemente all’articolo 102 dello Statuto delle Nazioni Unite3, la presente
 Convenzione è registrata presso il Segretariato dell’Organizzazione delle Nazioni
 Unite su richiesta del Direttore generale dell’UNESCO.
 
-4
+3
 
 16
 
@@ -802,11 +801,11 @@ Convenzione.
 
 Sostanze terapeutiche. Materiale medico e di laboratorio
 
-Allegato I5
+Allegato I4
 
 Codice mondiale antidoping
 
-5
+4
 
 18
 
@@ -819,7 +818,7 @@ www.antidoping.ch (RU 2014 1199).
 Doping nello sport. Conv. internazionale
 
 0.812.122.2
-Allegato II6
+Allegato II5
 
 Standard e procedura per la concessione di autorizzazioni d’uso
 a fini terapeutici (AUT)
@@ -864,10 +863,10 @@ intitolati «Informations médicales pour guider les décisions des CAUT» («In
 uno sportivo che ha la necessità di usare una sostanza vietata o un metodo vietato
 per motivi terapeutici deve ottenere una AUT prima di fare uso della sostanza o del
 metodo in questione o di esserne in possesso.
-6
+5
 
 Nuovo testo giusta la mod. approvata dal Comitato esecutivo dell’Agenzia mondiale
-antidoping il 15 nov. 2013, in vigore dal 1° gen. 2015 (RU 2016 1421).
+antidoping il 18 nov. 2015, in vigore dal 1° gen. 2016 (RU 2016 1421).
 
 19
 
@@ -907,8 +906,8 @@ in qualsiasi altro contesto.]
 
 5.0
 
-Responsabilità delle organizzazioni antidoping in materia
-di AUT
+Responsabilità delle organizzazioni antidoping in materia di
+AUT
 
 5.1 L’articolo 4.4 del Codice specifica (a) le organizzazioni antidoping che dispongono delle competenze necessarie per prendere decisioni in materia di AUT; (b) il
 modo in cui tali decisioni in materia di AUT dovrebbero essere riconosciute e rispettate da altre organizzazioni antidoping; e (c) il momento in cui le decisioni in materia di AUT possono essere esaminate e/o costituire oggetto di un ricorso.
@@ -1637,7 +1636,7 @@ indicato di seguito (conservandone una copia personale): …………
 
 Sostanze terapeutiche. Materiale medico e di laboratorio
 
-Campo d’applicazione il 27 aprile 20167
+Campo d’applicazione il 13 giugno 20186
 Stati partecipanti
 
 Ratifica
@@ -1676,6 +1675,7 @@ Camerun
 Canada
 Capo Verde
 Ceca, Repubblica
+Centrafricana, Repubblica
 Ciad
 Cile
 Cina
@@ -1713,11 +1713,12 @@ Cina
 29 novembre
 5 giugno
 30 aprile
+8 giugno
 10 ottobre
 11 febbraio
 9 ottobre
 
-7
+6
 
 36
 
@@ -1756,6 +1757,7 @@ Entrata in vigore
 2005
 2008
 2007
+2016
 2008
 2011
 2006 A
@@ -1807,13 +1809,16 @@ Entrata in vigore
 2008
 1° giugno
 2007
+1° agosto
+2016
 1° dicembre 2008
 1° aprile
 2011
 1° febbraio 2007
 
-RU 2009 521, 2010 245 3167, 2011 3777, 2012 2377, 2013 3019, 2014 1199 e 2016
-1421. Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+RU 2009 521, 2010 245 3167, 2011 3777, 2012 2377, 2013 3019, 2014 1199, 2016 1421
+e 2018 2531.
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
 DFAE (www.dfae.admin.ch/trattati).
 
 0.812.122.2
@@ -2046,6 +2051,7 @@ Kenya
 Kirghizistan
 Kiribati
 Kuwait
+Laos
 Lesotho
 Lettonia
 Liberia
@@ -2090,6 +2096,7 @@ Norvegia
 4 marzo
 15 maggio
 13 agosto
+23 gennaio
 31 luglio
 10 aprile
 6 ottobre
@@ -2138,6 +2145,7 @@ Entrata in vigore
 2011 A
 2015 A
 2007 A
+2017 A
 2012 A
 2006 A
 2011
@@ -2182,6 +2190,7 @@ Entrata in vigore
 1° maggio
 1° luglio
 1° settembre
+1° marzo
 1° settembre
 1° febbraio
 1° dicembre
@@ -2226,6 +2235,7 @@ Entrata in vigore
 2011
 2015
 2007
+2017
 2012
 2007
 2011
@@ -2261,12 +2271,12 @@ Entrata in vigore
 
 Doping nello sport. Conv. internazionale
 
+Entrata in vigore
+
 Stati partecipanti
 
 Ratifica
 Adesione (A)
-
-Entrata in vigore
 
 Nuova Zelanda b
 Oman
@@ -2306,6 +2316,7 @@ San Marino
 Seicelle
 Senegal
 Serbia
+Sierra Leone
 Singapore
 Siria
 Slovacchia
@@ -2362,6 +2373,7 @@ Somalia
 5 luglio
 29 aprile
 19 giugno
+6 giugno
 5 novembre
 13 maggio
 26 gennaio
@@ -2400,6 +2412,7 @@ Somalia
 2006
 2008
 2009
+2016
 2007 A
 2013
 2007
@@ -2454,6 +2467,8 @@ Somalia
 2008
 1° agosto
 2009
+1° agosto
+2016
 1° gennaio 2008
 1° luglio
 2013
@@ -2489,6 +2504,7 @@ Svezia
 Svizzera
 Swaziland
 Tagikistan
+Tanzania
 Thailandia
 Togo
 Tonga
@@ -2505,6 +2521,7 @@ Uzbekistan
 Vanuatu
 Venezuela
 Vietnam
+Yemen
 Zambia
 Zimbabwe
 
@@ -2518,6 +2535,7 @@ Zimbabwe
 23 ottobre
 13 dicembre
 30 marzo
+29 agosto
 15 gennaio
 3 dicembre
 14 giugno
@@ -2534,6 +2552,7 @@ Zimbabwe
 26 gennaio
 13 agosto
 2 ottobre
+23 marzo
 2 dicembre
 13 dicembre
 
@@ -2549,6 +2568,7 @@ Entrata in vigore
 2008 A
 2010
 2012
+2017
 2007
 2009
 2010
@@ -2565,6 +2585,7 @@ Entrata in vigore
 2011
 2009
 2009 A
+2017
 2008 A
 2011
 
@@ -2581,6 +2602,8 @@ Entrata in vigore
 1° febbraio 2011
 1° maggio
 2012
+1° ottobre
+2017
 1° marzo
 2007
 1° febbraio 2010
@@ -2606,6 +2629,8 @@ Entrata in vigore
 1° ottobre
 2009
 1° dicembre 2009
+1° maggio
+2017
 1° febbraio 2009
 1° febbraio 2012
 
