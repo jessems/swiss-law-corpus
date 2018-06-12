@@ -4,8 +4,8 @@ sr: "0.812.122.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/95"
 title: "Convention internationale du 19 octobre 2005 contre le dopage dans le sport (avec annexes et appendices)"
 lang: "fr"
-version: "2015-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/95/20150101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2009-95-20150101-fr-pdf-a.pdf"
+version: "2018-06-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/95/20180613/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2009-95-20180613-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approuvée par l’Assemblée fédérale le 13 juin 20081
 Instrument de ratification déposé par la Suisse le 23 octobre 2008
 Entrée en vigueur pour la Suisse le 1er décembre 2008
 
-(Etat le 1er janvier 2015)
+(Etat le 13 juin 2018)
 
 La Conférence générale de l’Organisation des Nations Unies pour l’éducation,
 la science et la culture ci-après dénommée «l’UNESCO», réunie à Paris
@@ -828,14 +828,14 @@ Dopage dans le sport. Conv. internationale
 Annexe II5
 
 Standards et procédure pour l’octroi d’AUT
-Extrait du «Standard international pour l’autorisation d’usage à des fins thérapeutiques» de l’Agence mondiale antidopage (AMA); en vigueur au 1er janvier 2015
+Extrait du «Standard international pour l’autorisation d’usage à des fins thérapeutiques» de l’Agence mondiale antidopage (AMA); en vigueur au 1er janvier 2016
 
 4.0
 
 Obtention d’une AUT
 
-4.1 Un sportif peut se voir accorder une AUT si (et seulement si) il peut démontrer
-que chacune des conditions suivantes est respectée:
+4.1 Un sportif peut se voir accorder une AUT si (et seulement si) il peut démontrer,
+par prépondérance des probalilités, que chacune des conditions suivantes est respectée:
 a.
 
 La substance ou la méthode interdite en question est nécessaire au traitement
@@ -857,18 +857,34 @@ d.
 La nécessité d’utiliser la substance ou méthode interdite n’est pas une conséquence partielle ou totale de l’utilisation antérieure (sans AUT) d’une
 substance ou méthode qui était interdite au moment de son usage.
 
-[Commentaire sur l’art. 4.1: Les documents de l’AMA intitulés «Informations médicales pour guider les décisions des CAUT», publiés sur le site de l’AMA, doivent
+[Commentaire sur l’art. 4.1: Lorsqu’un CAUT décide de reconnaître ou non une
+AUT accordée par une autre organisation antidopage (voir l’art. 7 ci-après) et
+lorsque l’AMA examine une décision visant à accorder (ou non) une AUT (voir
+l’art. 8 ci-après), la question à considérer sera la même que lorsqu’un CAUT doit
+évaluer une demande d’AUT en vertu de l’art. 6 ci-après, c.-à-d., le sportif a-t-il
+démontré, par prépondérance des probabilités, que chacune des conditions prévues
+à l’art. 4.1 est respectée?
+Commentaire sur l’art. 4.1: Les documents de l’AMA intitulés «Informations médicales pour guider les décisions des CAUT», publiés sur le site de l’AMA, doivent
 être utilisés pour aider à l’application de ces critères dans le cas de pathologies
 particulières.]
 4.2 Sauf si l’une des exceptions prévues à l’art. 4.3 est applicable, un sportif qui a
 besoin de faire usage d’une substance interdite ou méthode interdite pour des raisons
 thérapeutiques doit obtenir une AUT avant de faire usage de la substance ou
 méthode en question ou de la posséder.
-4.3 Un sportif ne peut obtenir d’autorisation rétroactive d’usage d’une substance
-interdite ou d’une méthode interdite à des fins thérapeutiques (AUT rétroactive) que:
 
 5
 
+Nouvelle teneur selon la mod. approuvée par le Comité exécutif de l’Agence mondiale
+antidopage le 18 nov. 2015, en vigueur depuis le 1er janv. 2016 (RO 2016 1421).
+
+19
+
+0.812.122.2
+
+Substances thérapeutiques. Matériel médical et de laboratoire
+
+4.3 Un sportif ne peut obtenir d’autorisation rétroactive d’usage d’une substance
+interdite ou d’une méthode interdite à des fins thérapeutiques (AUT rétroactive) que:
 a.
 
 en cas d’urgence médicale ou de traitement d’une pathologie aiguë; ou
@@ -879,15 +895,7 @@ si, en raison d’autres circonstances exceptionnelles, il n’y a pas eu suffis
 que le CAUT étudie, une demande d’AUT avant le prélèvement de
 l’échantillon; ou
 
-Nouvelle teneur selon la mod. approuvée par le Comité exécutif de l’Agence mondiale
-antidopage le 15 nov. 2013, en vigueur depuis le 1er janvier 2015 (RO 2016 1421).
-
-19
-
-0.812.122.2
 c.
-
-Substances thérapeutiques. Matériel médical et de laboratoire
 
 si les règles applicables exigaient que le sportif (voir le commentaire sur
 l’art. 5.1) ou permettaient que le sportif (voir l’art. 4.4.5 du Code) soumette
@@ -925,19 +933,18 @@ une organisation nationale antidopage à donner la priorité à certain sports p
 qu’à d’autres au cours de la planification des contrôles (comme l’envisage
 l’art. 4.4.1 du Standard international pour les contrôles et les enquêtes), l’organisation nationale antidopage peut refuser d’examiner à l’avance les demandes d’AUT
 de sportifs dans tout ou partie des sports non prioritaires, mais doit permettre dans
-ce cas à ces sportifs de soumettre une demande d’AUT rétroactive s’ils sont soumis
-à un prélèvement d’échantillon par la suite. L’organisation nationale antidopage
-doit en informer les sportifs concernés sur son site web.]
-5.2 Chaque organisation nationale antidopage, fédération internationale et organisation responsable de grandes manifestations est tenue d’établir un CAUT pour
-déterminer si les demandes de délivrance ou de reconnaissance d’AUT remplissent
-les conditions prévues à l’art. 4.1.
-
 20
 
 Dopage dans le sport. Conv. internationale
 
 0.812.122.2
 
+ce cas à ces sportifs de soumettre une demande d’AUT rétroactive s’ils sont soumis
+à un prélèvement d’échantillon par la suite. L’organisation nationale antidopage
+doit en informer les sportifs concernés sur son site web.]
+5.2 Chaque organisation nationale antidopage, fédération internationale et organisation responsable de grandes manifestations est tenue d’établir un CAUT pour
+déterminer si les demandes de délivrance ou de reconnaissance d’AUT remplissent
+les conditions prévues à l’art. 4.1.
 [Commentaire sur l’art. 5.2: Une organisation responsable de grandes manifestations peut décider de reconnaître automatiquement les AUT accordées antérieurement, mais doit mettre en place un mécanisme pour que les sportifs participant à la
 manifestation puissent obtenir une nouvelle AUT si nécessaire. Chaque organisation
 responsable de grandes manifestations peut décider soit d’établir son propre CAUT
@@ -975,6 +982,13 @@ AUT, ainsi que toutes les décisions de reconnaître ou de refuser de reconnaît
 décision en matière d’AUT rendue par une autre organisation antidopage. Pour les
 AUT accordées, les informations communiquées devront inclure (en anglais ou en
 français):
+
+21
+
+0.812.122.2
+
+Substances thérapeutiques. Matériel médical et de laboratoire
+
 a.
 
 la substance ou la méthode approuvée, mais aussi la posologie, la fréquence
@@ -987,11 +1001,6 @@ le formulaire de demande d’AUT et les informations cliniques pertinentes
 (traduites en anglais ou en français) établissant que les conditions de
 l’art. 4.1 ont été satisfaites (ces informations ne seront accessibles qu’à
 l’AMA, à l’organisation nationale antidopage et à la fédération internationale du sportif, et à l’organisation responsable de la manifestation dans laquelle le sportif souhaite concourir).
-21
-
-0.812.122.2
-
-Substances thérapeutiques. Matériel médical et de laboratoire
 
 [Commentaire sur l’art. 5.4: La procédure de reconnaissance des AUT est grandement facilitée par l’utilisation d’ADAMS.]
 5.5 Lorsqu’une organisation nationale antidopage accorde une AUT à un sportif,
@@ -1007,10 +1016,9 @@ au long de la procédure de reconnaissance.
 sur son site web et en l’envoyant à l’AMA) indiquant clairement (1) les sportifs
 relevant de sa compétence et qui sont tenus de s’adresser à elle pour demander une
 AUT et les délais pour formuler une telle demande; (2) les décisions en matière
-d’AUT prises par d’autres organisations antidopage qu’elle reconnaît automatiquement et qui dès lors ne nécessitent pas une telle demande, conformément à
-l’art. 7.1(a); et (3) les décisions en matière d’AUT prises par d’autres organisations
-antidopage qui doivent lui être soumises pour reconnaissance, conformément à
-l’art. 7.1(b). L’AMA peut publier cette liste sur son propre site web.
+d’AUT prises par d’autres organisations antidopage qu’elle reconnaît automatiquement et qui dès lors ne nécessitent pas une telle demande, conformément à l’art.
+7.1(a); et (3) les décisions en matière d’AUT prises par d’autres organisations antidopage qui doivent lui être soumises pour reconnaissance, conformément à l’art.
+7.1(b). L’AMA peut publier cette liste sur son propre site web.
 5.7 Toute AUT qu’un sportif a obtenue de la part d’une organisation nationale
 antidopage n’est pas valable si le sportif devient un sportif de niveau international
 ou concourt dans une manifestation internationale, sauf si la fédération internationale reconnaît cette AUT conformément à l’art. 7. Toute AUT qu’un sportif a obtenue de la part d’une fédération internationale n’est pas valable si le sportif concourt
@@ -1021,6 +1029,13 @@ fédération internationale ou l’organisation responsable de grandes manifesta
 sportif de demander le réexamen par l’AMA ou de faire appel) ne pourra pas être
 invoquée pour justifier la présence, l’usage, la possession ou l’administration de la
 substance interdite ou de la méthode interdite indiquée dans l’AUT face à cette
+
+22
+
+Dopage dans le sport. Conv. internationale
+
+0.812.122.2
+
 fédération internationale ou cette organisation responsable de grandes manifestations.
 
 6.0
@@ -1033,12 +1048,6 @@ une demande d’AUT au moins 30 jours avant sa prochaine compétition, sauf en c
 d’urgence ou de situation exceptionnelle. Le sportif devrait déposer sa demande
 auprès de son organisation nationale antidopage, de sa fédération internationale
 et/ou d’une organisation responsable de grandes manifestations (selon le cas), à
-22
-
-Dopage dans le sport. Conv. internationale
-
-0.812.122.2
-
 l’aide du formulaire de demande d’AUT fourni. Les organisations antidopage doivent mettre à disposition sur leur site web pour téléchargement le formulaire de
 demande qu’elles veulent que leurs sportifs utilisent. Ce formulaire doit être basé sur
 le modèle de l’Annexe 2. Le modèle peut être modifié par les organisations antidopage de façon à inclure des exigences additionnelles à des fins de renseignement,
@@ -1073,6 +1082,13 @@ CAUT peut recourir à l’assistance d’experts médicaux ou scientifiques comm
 juge approprié.
 6.6 Tous les frais encourus par le sportif pour soumettre sa demande d’AUT et pour
 la compléter comme l’exige le CAUT sont à la charge du sportif.
+
+23
+
+0.812.122.2
+
+Substances thérapeutiques. Matériel médical et de laboratoire
+
 6.7 Le CAUT décidera d’accorder ou de refuser la demande dès que possible, et
 normalement (c’est-à-dire sauf circonstances exceptionnelles) dans les 21 jours à
 compter de la date de réception d’une demande complète. Lorsqu’une demande
@@ -1085,15 +1101,9 @@ a.
 
 La délivrance d’une AUT doit spécifier la posologie, la fréquence, la voie et
 la durée d’administration permises par le CAUT pour la substance interdite
-
-23
-
-0.812.122.2
-
-Substances thérapeutiques. Matériel médical et de laboratoire
-
 ou la méthode interdite en question, et refléter les circonstances cliniques
 ainsi que toute condition imposée en rapport avec l’AUT.
+
 b.
 
 Une décision de refuser une AUT doit inclure les motifs de ce refus.
@@ -1121,7 +1131,13 @@ substance interdite ou de la méthode interdite n’est pas compatible avec les 
 de l’AUT accordée, le fait que le sportif possède une AUT n’empêchera pas de
 conclure qu’il a commis une violation des règles antidopage.
 
+24
+
+Dopage dans le sport. Conv. internationale
+
 7.0
+
+0.812.122.2
 
 Procédure de reconnaissance d’une AUT
 
@@ -1133,19 +1149,13 @@ nouvelle demande d’AUT auprès de la fédération internationale ou de l’org
 responsable de grandes manifestations. Au lieu de cela:
 a.
 
-24
-
 La fédération internationale ou l’organisation responsable de grandes manifestations peut signaler qu’elle va automatiquement reconnaître les décisions
 en matière d’AUT rendues en vertu de l’art. 4.4 du Code (ou certaines catégories de décisions, par ex. celles de certaines organisations antidopage, ou
-
-Dopage dans le sport. Conv. internationale
-
-0.812.122.2
-
 celles concernant certaines substances interdites), pour autant que ces décisions en matière d’AUT aient été rapportées conformément à l’art. 5.4 et
 soient donc disponibles pour un examen par l’AMA. Si l’AUT du sportif
 appartient à une catégorie d’AUT automatiquement reconnues, le sportif n’a
 pas besoin d’entreprendre de nouvelles démarches.
+
 [Commentaire sur l’art. 7.1(a): Pour faciliter les démarches des sportifs, la reconnaissance automatique des décisions en matière d’AUT une fois qu’elles ont été
 rapportées conformément à l’art. 5.4 est fortement encouragée. Si une fédération
 internationale ou une organisation responsable de grandes manifestations ne veut
@@ -1170,6 +1180,12 @@ sportif pour qu’il les complète et les soumette à nouveau. De plus, le CAUT 
 demander au sportif ou à son médecin toutes les informations, résultats d’examens
 ou études par imagerie supplémentaires, ou toute autre information que le CAUT
 juge nécessaires afin d’examiner la demande de reconnaissance d’AUT du sportif;
+25
+
+0.812.122.2
+
+Substances thérapeutiques. Matériel médical et de laboratoire
+
 et/ou le CAUT peut recourir à l’assistance d’experts médicaux ou scientifiques
 comme il le juge approprié.
 7.3 Tous les frais encourus par le sportif pour soumettre sa demande de reconnaissance d’AUT et pour la compléter comme l’exige le CAUT sont à la charge du
@@ -1179,12 +1195,6 @@ la date de réception d’une demande de reconnaissance complète. Lorsqu’une 
 faire de son mieux pour rendre sa décision avant le début de la manifestation.
 7.5 La décision du CAUT sera notifiée par écrit au sportif, et communiquée à
 l’AMA et aux autres organisations antidopage par l’intermédiaire d’ADAMS ou d’un
-25
-
-0.812.122.2
-
-Substances thérapeutiques. Matériel médical et de laboratoire
-
 autre système approuvé par l’AMA. Une décision de ne pas reconnaître une AUT
 inclura les motifs de ce refus.
 
@@ -1215,6 +1225,13 @@ renvoyer le cas à la fédération internationale (a) pour clarification (par ex
 raisons ne sont pas clairement indiquées dans la décision); et/ou (b) pour reconsidération par la fédération internationale (par ex. si l’AUT a été refusée uniquement
 parce qu’il manquait des résultats d’analyses médicales ou d’autres informations
 requises pour montrer que les conditions de l’art. 4.1 étaient remplies).
+
+26
+
+Dopage dans le sport. Conv. internationale
+
+0.812.122.2
+
 8.5 Lorsqu’une demande d’examen est renvoyée au CAUT de l’AMA, celui-ci peut
 demander à l’organisation antidopage et/ou au sportif des renseignements complémentaires, y compris des études supplémentaires telles que décrites à l’art. 6.5, et/ou
 peut recourir à l’assistance d’autres experts médicaux ou scientifiques comme il le
@@ -1225,13 +1242,6 @@ annulation entrera en vigueur à la date spécifiée par l’AMA (date qui ne de
 précéder la date de notification du sportif par l’AMA). L’annulation de l’AUT n’aura
 pas d’effet rétroactif et n’annulera pas les résultats du sportif antérieurs à la notification par l’AMA. Toutefois, si l’AUT annulée est une AUT rétroactive, l’annulation
 sera également rétroactive.
-
-26
-
-Dopage dans le sport. Conv. internationale
-
-0.812.122.2
-
 8.7 Le CAUT de l’AMA renversera tout refus d’AUT par une organisation antidopage lorsque la demande d’AUT remplissait les conditions de l’art. 4.1. Dans ce cas,
 le CAUT de l’AMA délivrera donc l’AUT.
 8.8 Lorsque le CAUT de l’AMA examine la décision d’une fédération internationale
@@ -1266,6 +1276,11 @@ membres de tous les CAUT ayant compétence en vertu du présent standard
 international pour examiner le dossier et, s’il y a lieu, à d’autres experts médicaux et scientifiques indépendants, ainsi qu’à tout le personnel (y compris
 le personnel de l’AMA) prenant part au traitement, à l’examen ou aux appels
 relatifs à des demandes d’AUT;
+27
+
+0.812.122.2
+
+Substances thérapeutiques. Matériel médical et de laboratoire
 
 b.
 
@@ -1282,13 +1297,6 @@ et/ou de gestion des résultats.
 d’obtenir le consentement d’un sportif, l’organisation antidopage communiquera au
 sportif les informations stipulées à l’art. 7.1 du Standard international pour la
 protection des renseignements personnels.]
-
-27
-
-0.812.122.2
-
-Substances thérapeutiques. Matériel médical et de laboratoire
-
 9.3 La demande d’AUT sera traitée dans le respect des principes de la confidentialité médicale la plus stricte. Les membres du CAUT, les experts indépendants et le
 personnel concerné de l’organisation antidopage mèneront toutes leurs activités
 relatives à la procédure en toute confidentialité et signeront des accords de confidentialité appropriés. En particulier, les renseignements suivants doivent rester strictement confidentiels:
@@ -1505,16 +1513,19 @@ fournir la justification clinique pour l’usage demandé du médicament interdi
 ..................................................................................................................................
 ..................................................................................................................................
 Note:
-
-Diagnostic:
-Les éléments confirmant le diagnostic seront joints et transmis avec
-cette demande. Les preuves médicales comprendront un historique
-médical complet ainsi que les résultats de tous les examens, analyses de laboratoire et études par imagerie pertinents. Dans la
-mesure du possible, une copie de tous les rapports originaux ou
-lettres sera jointe. Les preuves seront aussi objectives que possible
-compte tenu des circonstances cliniques. Dans le cas de pathologies impossibles à démontrer, un avis médical indépendant sera
-joint à l’appui de cette demande.
-
+Les éléments confirmant le diagnostic seront joints et transmis avec cette demande.
+Les preuves médicales comprendront un historique médical complet ainsi que les
+résultats de tous les examens, analyses de laboratoire et études par imagerie pertinents. Dans la mesure du possible, une copie de tous les rapports originaux ou
+lettres sera jointe. Les preuves seront aussi objectives que possible compte tenu des
+circonstances cliniques. Dans le cas de pathologies impossibles à démontrer, un
+avis médical indépendant sera joint à l’appui de cette demande.
+L’AMA tient à jour une série de lignes directrices visant à aider les médecins dans la
+préparation de demandes d’AUT complètes et détaillées. Il est possible de consulter
+ces documents, intitulés Informations médicales pour éclairer les décisions des
+CAUT, en saisissant le terme de recherche « Informations médicales » sur le site
+Web de l’AMA (https://www.wada-ama.org). Ces lignes directrices portent sur le
+diagnostic et le traitement d’un grand nombre d’affections qui touchent couramment
+les sportifs et nécessitent un traitement par des substances interdites.
 3. Détails des médicaments
 Substance(s) interdite(s):
 Nom générique
@@ -1644,7 +1655,7 @@ suivant (en conservant personnellement une copie): …………
 
 Substances thérapeutiques. Matériel médical et de laboratoire
 
-Champ d’application le 27 avril mai 20166
+Champ d’application le 13 juin 20186
 Etats parties
 
 Ratification
@@ -1688,7 +1699,6 @@ Chili
 Chine
 Chypre
 Colombie
-Comores
 
 30 novembre
 31 décembre
@@ -1728,7 +1738,6 @@ Comores
 9 octobre
 8 septembre
 31 août
-4 juin
 
 6
 
@@ -1774,7 +1783,6 @@ Entrée en vigueur
 2006 A
 2009
 2009
-2010
 
 1er février
 1er février
@@ -1814,7 +1822,6 @@ Entrée en vigueur
 1er février
 1er novembre
 1er octobre
-1er août
 
 2007
 2007
@@ -1854,9 +1861,9 @@ Entrée en vigueur
 2007
 2009
 2009
-2010
 
-RO 2009 521, 2010 245 3167, 2011 3777, 2012 2377, 2013 3019, 2014 1199, 2016 1421.
+RO 2009 521, 2010 245 3167, 2011 3777, 2012 2377, 2013 3019, 2014 1199, 2016 1421,
+2018 2531.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (www.dfae.admin.ch/traites).
 
@@ -1869,6 +1876,7 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Comores
 Congo (Brazzaville)
 Congo (Kinshasa)
 Corée (Nord)
@@ -1913,8 +1921,8 @@ Indonésie
 Iraq
 Iran
 Irlande
-Islande
 
+4 juin
 23 septembre
 28 septembre
 19 octobre
@@ -1959,10 +1967,10 @@ Islande
 22 janvier
 23 mars
 18 juillet
-10 février
 
 Entrée en vigueur
 
+2010
 2013
 2010
 2010
@@ -2007,8 +2015,8 @@ Entrée en vigueur
 2013
 2010 A
 2008
-2006 A
 
+1er août
 1er novembre
 1er novembre
 1er décembre
@@ -2053,8 +2061,8 @@ Entrée en vigueur
 1er mars
 1er mai
 1er septembre
-1er février
 
+2010
 2013
 2010
 2010
@@ -2099,7 +2107,6 @@ Entrée en vigueur
 2013
 2010
 2008
-2007
 37
 
 0.812.122.2
@@ -2111,6 +2118,7 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Islande
 Israël
 Italie
 Jamaïque
@@ -2121,6 +2129,7 @@ Kazakhstan
 Kirghizistan
 Kenya
 Koweït
+Laos
 Lesotho
 Lettonie
 Libéria
@@ -2154,9 +2163,8 @@ Nouvelle-Zélande b
 Oman
 Ouganda
 Ouzbékistan
-Pakistan
-Palaos
 
+10 février
 26 janvier
 27 février
 2 août
@@ -2167,6 +2175,7 @@ Palaos
 4 mars
 25 août
 13 août
+23 janvier
 31 juillet
 10 avril
 6 octobre
@@ -2200,13 +2209,12 @@ Palaos
 9 juillet
 27 octobre
 29 avril
-4 février
-23 septembre
 
 38
 
 Entrée en vigueur
 
+2006 A
 2012 A
 2008
 2006
@@ -2217,6 +2225,7 @@ Entrée en vigueur
 2011 A
 2009
 2007 A
+2017 A
 2012 A
 2006 A
 2011
@@ -2250,9 +2259,8 @@ Entrée en vigueur
 2007
 2008 A
 2011
-2008
-2008 A
 
+1er février
 1er mars
 1er avril
 1er février
@@ -2263,6 +2271,7 @@ Entrée en vigueur
 1er mai
 1er octobre
 1er septembre
+1er mars
 1er septembre
 1er février
 1er décembre
@@ -2296,9 +2305,8 @@ Entrée en vigueur
 1er septembre
 1er décembre
 1er juin
-1er avril
-1er novembre
 
+2007
 2012
 2008
 2007
@@ -2309,6 +2317,7 @@ Entrée en vigueur
 2011
 2009
 2007
+2017
 2012
 2007
 2011
@@ -2342,20 +2351,20 @@ Entrée en vigueur
 2007
 2008
 2011
-2008
-2008
 
 0.812.122.2
 
 Dopage dans le sport. Conv. internationale
+
+Entrée en vigueur
 
 Etats parties
 
 Ratification
 Adhésion (A)
 
-Entrée en vigueur
-
+Pakistan
+Palaos
 Palestine
 Panama
 Papouasie-Nouvelle-Guinée
@@ -2371,6 +2380,7 @@ Philippines
 Pologne
 Portugal
 Qatar
+République centrafricaine
 République dominicaine
 République tchèque
 Roumanie
@@ -2392,16 +2402,15 @@ Samoa
 Sénégal
 Serbie
 Seychelles
+Sierra Leone
 Singapour
 Slovaquie
 Slovénie
 Somalie
 Soudan
-Sri Lanka
-Suède
-Suisse
-Suriname
 
+4 février
+23 septembre
 5 juin
 27 novembre
 6 septembre
@@ -2410,6 +2419,8 @@ Suriname
 17 novembre
 12 mai
 
+2008
+2008 A
 2015 A
 2007
 2010
@@ -2418,6 +2429,8 @@ Suriname
 2006
 2009
 
+1er avril
+1er novembre
 1er août
 1er janvier
 1er novembre
@@ -2426,6 +2439,8 @@ Suriname
 1er février
 12 mai
 
+2008
+2008
 2015
 2008
 2010
@@ -2441,6 +2456,7 @@ Suriname
 17 janvier
 30 avril
 24 août
+8 juin
 6 septembre
 30 avril
 23 octobre
@@ -2462,15 +2478,12 @@ Suriname
 29 avril
 19 juin
 5 juillet
+6 juin
 5 novembre
 26 janvier
 18 septembre
 14 octobre
 27 septembre
-9 mars
-9 novembre
-23 octobre
-20 juillet
 
 2009
 2009
@@ -2479,6 +2492,7 @@ Suriname
 2007 A
 2007
 2007
+2016
 2012 A
 2007
 2006
@@ -2500,15 +2514,12 @@ Suriname
 2008
 2009
 2006
+2016
 2007 A
 2007
 2008 A
 2009
 2011
-2011 A
-2005
-2008 A
-2009 A
 
 12 mai
 12 mai
@@ -2517,6 +2528,7 @@ Suriname
 1er mars
 1er juin
 1er octobre
+1er août
 1er novembre
 1er juin
 1er février
@@ -2538,15 +2550,12 @@ Suriname
 1er juin
 1er août
 1er février
+1er août
 1er janvier
 1er mars
 1er novembre
 1er décembre
 1er novembre
-1er mai
-1er février
-1er décembre
-1er septembre
 
 2009
 2009
@@ -2555,6 +2564,7 @@ Suriname
 2007
 2007
 2007
+2016
 2012
 2007
 2007
@@ -2576,15 +2586,12 @@ Suriname
 2008
 2009
 2007
+2016
 2008
 2007
 2008
 2009
 2011
-2011
-2007
-2008
-2009
 39
 
 0.812.122.2
@@ -2596,9 +2603,14 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Sri Lanka
+Suède
+Suisse
+Suriname
 Swaziland
 Syrie
 Tadjikistan
+Tanzanie
 Tchad
 Thaïlande
 Togo
@@ -2613,12 +2625,18 @@ Uruguay
 Vanuatu
 Venezuela
 Vietnam
+Yémen
 Zambie
 Zimbabwe
 
+9 mars
+9 novembre
+23 octobre
+20 juillet
 13 décembre
 13 mai
 30 mars
+29 août
 10 octobre
 15 janvier
 3 décembre
@@ -2633,14 +2651,20 @@ Zimbabwe
 26 janvier
 13 août
 2 octobre
+23 mars
 2 décembre
 13 décembre
 
 Entrée en vigueur
 
+2011 A
+2005
+2008 A
+2009 A
 2010
 2013
 2012
+2017
 2008
 2007
 2009
@@ -2655,12 +2679,18 @@ Entrée en vigueur
 2011
 2009
 2009 A
+2017
 2008 A
 2011
 
+1er mai
+1er février
+1er décembre
+1er septembre
 1er février
 1er juillet
 1er mai
+1er octobre
 1er décembre
 1er mars
 1er février
@@ -2675,12 +2705,18 @@ Entrée en vigueur
 1er mars
 1er octobre
 1er décembre
+1er mai
 1er février
 1er février
 
 2011
+2007
+2008
+2009
+2011
 2013
 2012
+2017
 2008
 2007
 2010
@@ -2695,6 +2731,7 @@ Entrée en vigueur
 2011
 2009
 2009
+2017
 2009
 2012
 
