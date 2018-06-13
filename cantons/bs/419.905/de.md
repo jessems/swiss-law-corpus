@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "419.905"
 title: "Reglement der GDK für die interkantonale Prüfung von Osteopathinnen und Osteopathen in der Schweiz"
 lang: "de"
-version: "2008-11-06"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/419.905/versions/3546/show_as_json"
+version: "2018-06-14"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/419.905/versions/4448/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4654"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Reglement der GDK für die interkantonale Prüfung von Osteopathinnen und Osteopathen in der Schweiz
 
-Vom 23. November 2006 (Stand 1. Januar 2007)
+Vom 23. November 2006 (Stand 14. Juni 2018)
 
 Die GDK,
 
@@ -238,15 +238,17 @@ Der zweite Teil der Prüfung hat vorwiegend die klinischen und praktischen Fähi
 
 <sup>5</sup> Für die Zulassung zur praktischen Prüfung ist ausserdem ein aktueller Auszug aus dem Zentralstrafregister vorzulegen.
 
-###### Art. 26 Prüfungskommission
+###### Art. 25a \* Beendigung der interkantonalen Prüfungen
 
-<sup>1</sup> Während der ersten Amtsdauer hat die Kommission neben der Abnahme der Prüfungen die Aufgabe, die praktische Prüfung des zweiten Teils der interkantonalen Prüfung zu bewerten.
+<sup>1</sup> Die Durchführung des 1. Teils der interkantonalen Prüfungen in Osteopathie endet mit der Prüfungssession 2020.
 
-<sup>2</sup> Abweichend zu Art. 4 Abs. 2 gehören der Prüfungskommission während der ersten Amtsdauer jeweils als Ersatzmitglieder zwei Osteopathinnen oder Osteopathen sowie eine Chiropraktorin oder ein Chiropraktor an.
+<sup>2</sup> Den 2. Teil der interkantonalen Prüfung kann ablegen, wer spätestens bis zur Prüfungssession 2021 zugelassen worden ist (Art. 11 Abs. 2) und sich zur Prüfung angemeldet hat (Art. 8).
 
-<sup>3</sup> Die sechs osteopathischen Mitglieder der Kommission gemäss Abs. 2, die vom SVO-FSO vorgeschlagen werden, verfügen über das interkantonale Diplom gemäss Art. 2, das sie nach bestandener praktischer Prüfung (Art. 15) erhalten haben. Die Zulassung zur praktischen Prüfung erfolgt gemäss Art. 25 Abs. 3 und 4.
+<sup>3</sup> Die Durchführung des 2. Teils der interkantonalen Prüfungen endet spätestens mit der Prüfungssession 2023.
 
-<sup>4</sup> Die praktische Prüfung wird für diese Personen von einer vom Vorstand der GDK ausschliesslich zu diesem Zweck gewählten Prüfungskommission abgenommen, der neben der Juristin oder dem Juristen als Vorsitzende zwei vom SVO-FSO vorgeschlagene Osteopathinnen oder Osteopathen, eine Chiropraktorin oder ein Chiropraktor, eine Ärztin oder ein Arzt mit absolviertem Fähigkeitsprogramm in manueller Medizin (SAMM) sowie Ersatzmitglieder in gleicher Anzahl angehören. Art. 4 Abs. 2 Satz 3 gilt sinngemäss.
+<sup>4</sup> Die Anwendung des Artikels 16 Absatz 3 ist ab dem Ende des 1. Teils der Prüfungen (Abs. 1) ausgeschlossen. Ab dem Ende des 2. Teils der Prüfungen (Abs. 3) sind weder Artikel 16 Absatz 3 noch Artikel 7 Absatz 4 der VO Ausland der GDK vom 22. November 2012 anwendbar.
+
+###### Art. 26 …
 
 ###### Art. 27 Inkrafttreten
 
@@ -269,12 +271,14 @@ KB 16.04.2008
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
 | 23.11.2006 | 01.01.2007 | Erlass | Erstfassung | KB 16.04.2008 |
+| 25.05.2018 | 14.06.2018 | Art. 25a | eingefügt | KB 09.06.2018 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 23.11.2006 | 01.01.2007 | Erstfassung | KB 16.04.2008 |
+| Art. 25a | 25.05.2018 | 14.06.2018 | eingefügt | KB 09.06.2018 |
 
 [^1]: SG 419.900.
 [^2]: SG 419.901.
