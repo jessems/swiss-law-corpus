@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "RiE 152.100"
 title: "Geschäftsordnung des Einwohnerrats der Einwohnergemeinde Riehen"
 lang: "de"
-version: "2015-03-09"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/RiE%20152.100/versions/3303/show_as_json"
+version: "2018-06-14"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/RiE%20152.100/versions/4449/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4984"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ RiE 152.100
 
 Geschäftsordnung des Einwohnerrats der Einwohnergemeinde Riehen
 
-Vom 24. Oktober 2002 (Stand 9. März 2015)
+Vom 24. Oktober 2002 (Stand 14. Juni 2018)
 
 Der Einwohnerrat der Einwohnergemeinde Riehen
 
@@ -43,13 +43,13 @@ erlässt auf Antrag seiner Kommission und gestützt auf die §§ 21 Abs. 3 lit. 
 
 <sup>1</sup> Die Sitzungen des Einwohnerrats sind öffentlich.
 
-<sup>2</sup> Das Ratssekretariat veröffentlicht Zeit, Ort und Traktandenliste der Sitzungen.
+<sup>2</sup> Der Ratsdienst veröffentlicht Zeit, Ort und Traktandenliste der Sitzungen. \*
 
 <sup>3</sup> Publikum und Medienleute haben sich an die Anordnungen der Präsidentin oder des Präsidenten zu halten. Bild- und Tonaufnahmen sind während den Sitzungen nur mit Bewilligung der Präsidentin oder des Präsidenten und nach Bekanntgabe an den Rat gestattet.
 
 ###### § 4 Teilnahmepflicht
 
-<sup>1</sup> Die Mitglieder des Einwohnerrats und des Gemeinderats sind zur Teilnahme an den Sitzungen verpflichtet. Eine Verhinderung ist dem Ratssekretariat zu Handen der Präsidentin oder des Präsidenten mitzuteilen.
+<sup>1</sup> Die Mitglieder des Einwohnerrats und des Gemeinderats sind zur Teilnahme an den Sitzungen verpflichtet. Eine Verhinderung ist dem Ratsdienst zu Handen der Präsidentin oder des Präsidenten mitzuteilen. \*
 
 ###### § 5 Ausstand
 
@@ -115,18 +115,20 @@ erlässt auf Antrag seiner Kommission und gestützt auf die §§ 21 Abs. 3 lit. 
 
 <sup>1</sup> Drei oder mehr Mitglieder des Einwohnerrats können zusammen eine Fraktion bilden.
 
-<sup>2</sup> Eine Fraktion teilt dem Ratssekretariat ihre Bezeichnung, ihre Mitglieder sowie ihr Präsidium mit.
+<sup>2</sup> Eine Fraktion teilt dem Ratsdienst ihre Bezeichnung, ihre Mitglieder sowie ihr Präsidium mit. \*
 
-###### § 15 Ratssekretariat
+###### § 15 Ratsdienst \*
 
-<sup>1</sup> Das Ratssekretariat ist die Stabsstelle des Einwohnerrats. Es wird vom Gemeindeverwalter oder von der Gemeindeverwalterin geführt und untersteht der Präsidentin oder dem Präsidenten.
+<sup>1</sup> Der Ratsdienst nimmt als Stabsstelle des Einwohnerrats seine Aufgaben in Zusammenarbeit mit dem Ratsbüro des Einwohnerrats und den Kommissionspräsidien wahr. Er untersteht der Ratspräsidentin oder dem Ratspräsidenten, ist organisatorisch der Gemeindeverwaltung zugeordnet und wird von der Generalsekretärin oder vom Generalsekretär geleitet. \*
 
-<sup>2</sup> Dem Ratssekretariat obliegen insbesondere folgende Aufgaben:
+<sup>2</sup> Dem Ratsdienst obliegen insbesondere folgende Aufgaben: \*
 
 - a) Organisation und Protokollierung der Sitzungen des Rats und seiner Kommissionen
-- b) Beratung der Präsidentin oder des Präsidenten, der Kommissionen und der Ratsmitglieder
+- b) \* Beratung der Präsidentin oder des Präsidenten, der Kommissionen und der Ratsmitglieder in rechtlichen und organisatorischen Fragen
 - c) Beschaffung und Archivierung von Unterlagen
-- d) Führung der allgemeinen Kanzleigeschäfte.
+- d) \* Erledigung der administrativen Aufgaben.
+
+<sup>3</sup> Der Generalsekretärin oder dem Generalsekretär obliegt in der Regel die Protokollführung an den Sitzungen des Einwohnerrats und des Ratsbüros. \*
 
 ###### § 16 \* Protokoll
 
@@ -218,9 +220,9 @@ erlässt auf Antrag seiner Kommission und gestützt auf die §§ 21 Abs. 3 lit. 
 
 ###### § 24 Präsenzkontrolle, Stimmenzählende, Traktandenliste
 
-<sup>1</sup> Die Ratssekretärin oder der Ratssekretär stellt zu Beginn der Sitzung durch Namensaufruf die Präsenz der Ratsmitglieder fest und gibt Entschuldigungen bekannt. Ein Namensaufruf kann auch im Verlauf der Sitzung angeordnet werden.
+<sup>1</sup> Die Ratssekretärin oder der Ratssekretär stellt zu Beginn der Sitzung die Präsenz der Ratsmitglieder fest und gibt Entschuldigungen bekannt. \*
 
-<sup>2</sup> Die Präsidentin oder der Präsident bezeichnet für jede Sitzung zwei Mitglieder als Stimmenzählende. Diese stehen unter der Aufsicht eines Mitglieds des Ratsbüros. Für Wahlen kann die Präsidentin oder der Präsident weitere Stimmenzählende bezeichnen.
+<sup>2</sup> Die Präsidentin oder der Präsident bezeichnet bei Bedarf zwei Mitglieder als Stimmenzählende. Diese stehen unter der Aufsicht eines Mitglieds des Ratsbüros. Für Wahlen kann die Präsidentin oder der Präsident weitere Stimmenzählende bezeichnen. \*
 
 <sup>3</sup> Der Einwohnerrat bereinigt sodann die Traktandenliste.
 
@@ -266,9 +268,9 @@ erlässt auf Antrag seiner Kommission und gestützt auf die §§ 21 Abs. 3 lit. 
 
 ###### § 31 Stimmabgabe
 
-<sup>1</sup> Die Stimmabgabe erfolgt in der Regel durch Handerheben.
+<sup>1</sup> Die Stimmabgabe erfolgt in der Regel mit dem elektronischen Abstimmungssystem. \*
 
-<sup>2</sup> Mindestens sieben Mitglieder können schriftlich eine namentliche Abstimmung verlangen.
+<sup>2</sup> Das Stimmverhalten der Ratsmitglieder wird laufend angezeigt. \*
 
 <sup>3</sup> Bei offener Abstimmung stimmt die Präsidentin oder der Präsident nicht mit, fällt aber den Stichentscheid. Der Stichentscheid kann begründet werden.
 
@@ -316,7 +318,7 @@ erlässt auf Antrag seiner Kommission und gestützt auf die §§ 21 Abs. 3 lit. 
 
 <sup>1</sup> Mit einer Motion wird der Gemeinderat verpflichtet, dem Einwohnerrat eine Vorlage zu einem Geschäft zu unterbreiten, das in die Zuständigkeit des Einwohnerrats fällt.
 
-<sup>2</sup> Eine Motion ist 20 Tage vor einer Einwohnerratssitzung dem Ratssekretariat schriftlich und durch mindestens ein Mitglied des Einwohnerrats unterzeichnet einzureichen. Sie wird zusammen mit der Stellungnahme des Gemeinderats für die übernächste Einwohnerratssitzung traktandiert. \*
+<sup>2</sup> Eine Motion muss schriftlich und durch mindestens ein Mitglied des Einwohnerrats oder durch eine Kommission unterzeichnet spätestens am zwanzigsten Tag vor der nächsten Sitzung bis 12 Uhr beim Ratsdienst eingetroffen sein. Sie wird zusammen mit der Stellungnahme des Gemeinderats für die übernächste Einwohnerratssitzung traktandiert. \*
 
 <sup>3</sup> Der Einwohnerrat entscheidet über die Überweisung. Er kann eine Motion auch als Anzug überweisen. Wenn weder aus dem Rat noch seitens des Gemeinderats dagegen opponiert wird, gilt sie als überwiesen. Eine überwiesene Motion kann nicht mehr zurückgezogen werden. \*
 
@@ -332,7 +334,7 @@ erlässt auf Antrag seiner Kommission und gestützt auf die §§ 21 Abs. 3 lit. 
 
 <sup>2</sup> Ein Anzug kann sich auch an eine Kommission richten. Die Verpflichtung des Gemeinderats nach Abs. 1 gilt in diesem Fall sinngemäss für die angesprochene Kommission.
 
-<sup>3</sup> Ein Anzug ist zwanzig Tage vor der Sitzung dem Ratssekretariat schriftlich und durch mindestens ein Mitglied des Einwohnerrats unterzeichnet einzureichen. Er wird mit den Sitzungsunterlagen verschickt.
+<sup>3</sup> Ein Anzug muss schriftlich und durch mindestens ein Mitglied des Einwohnerrats oder durch eine Kommission unterzeichnet spätestens am zwanzigsten Tag vor der nächsten Sitzung bis 12 Uhr beim Ratsdienst eingetroffen sein. Er wird mit den Sitzungsunterlagen verschickt. \*
 
 <sup>4</sup> Der Einwohnerrat entscheidet in der nächsten Sitzung über die Überweisung. Ein Anzug gilt als überwiesen, wenn dagegen weder aus dem Rat noch seitens des Gemeinderats opponiert wird. Ein überwiesener Anzug kann nicht mehr zurückgezogen werden.
 
@@ -351,7 +353,7 @@ erlässt auf Antrag seiner Kommission und gestützt auf die §§ 21 Abs. 3 lit. 
 - a) \* dem Einwohnerrat eine Vorlage zu einem Geschäft zu unterbreiten, welches in die Zuständigkeit des Einwohnerrats fällt, oder
 - b) \* zu prüfen und zu berichten, ob eine Massnahme im Zuständigkeitsbereich des Gemeinderats zu treffen sei.
 
-<sup>3</sup> Ein Planungsauftrag ist durch wenigstens ein Mitglied des Einwohnerrats oder durch eine Kommission mindestens 20 Tage vor einer Einwohnerratssitzung schriftlich und unterzeichnet dem Ratssekretariat einzureichen. Er wird zusammen mit der Stellungnahme des Gemeinderats für die übernächste Einwohnerratssitzung traktandiert. \*
+<sup>3</sup> Ein Planungsauftrag muss schriftlich und durch mindestens ein Mitglied des Einwohnerrats oder durch eine Kommission unterzeichnet spätestens am zwanzigsten Tag vor der nächsten Sitzung bis 12 Uhr beim Ratsdienst eingetroffen sein. Er wird zusammen mit der Stellungnahme des Gemeinderats für die übernächste Einwohnerratssitzung traktandiert. \*
 
 <sup>4</sup> Der Einwohnerrat entscheidet über die Überweisung. Er kann den Planungsauftrag abändern und, falls nicht bereits der eingereichte Auftrag eine Frist enthält, dem Gemeinderat eine angemessene Frist zur Erledigung setzen. Der Gemeinderat kann zum Auftrag Stellung nehmen und Anträge stellen. \*
 
@@ -363,7 +365,7 @@ erlässt auf Antrag seiner Kommission und gestützt auf die §§ 21 Abs. 3 lit. 
 
 <sup>1</sup> Mit einer Interpellation wird der Gemeinderat verpflichtet, in der folgenden Sitzung mündlich Auskunft über eine die Gemeinde betreffende Angelegenheit zu geben. Die Interpellation soll aus wenigen kurzen und prägnanten Fragen bestehen.
 
-<sup>2</sup> Interpellationen müssen schriftlich und durch mindestens ein Mitglied des Einwohnerrats unterzeichnet spätestens am sechsten Tag vor der Sitzung bis 12 Uhr beim Ratssekretariat eingetroffen sein. Sie werden den Ratsmitgliedern sofort zugestellt. \*
+<sup>2</sup> Interpellationen müssen schriftlich und durch mindestens ein Mitglied des Einwohnerrats unterzeichnet spätestens am sechsten Tag vor der Sitzung bis 12 Uhr beim Ratsdienst eingetroffen sein. Sie werden den Ratsmitgliedern sofort zugestellt. \*
 
 <sup>3</sup> Bei der Behandlung einer Interpellation kann das interpellierende Ratsmitglied seinen Vorstoss begründen. Nach der Beantwortung durch den Gemeinderat kann Antrag auf Diskussion gestellt werden. Zum Abschluss erklärt das interpellierende Ratsmitglied kurz, ob es von der Antwort befriedigt ist oder nicht. Dem Gemeinderat steht das Recht auf eine knappe Erwiderung zu. Damit gilt eine Interpellation als erledigt.
 
@@ -371,13 +373,13 @@ erlässt auf Antrag seiner Kommission und gestützt auf die §§ 21 Abs. 3 lit. 
 
 <sup>1</sup> Mit einer Kleinen Anfrage kann jedes Mitglied des Einwohnerrats vom Gemeinderat Auskunft über Gemeindeangelegenheiten verlangen oder dem Gemeinderat eine Anregung unterbreiten.
 
-<sup>2</sup> Die Kleine Anfrage wird mit den Sitzungsunterlagen verschickt. Die Präsidentin oder der Präsident stellt in der nächsten Sitzung den Eingang der Kleinen Anfrage fest und leitet diese an den Gemeinderat weiter.
+<sup>2</sup> Die Kleine Anfrage muss spätestens am sechsten Tag vor der nächsten Sitzung bis 12 Uhr beim Ratsdienst eingetroffen sein. Sie wird mit den Sitzungsunterlagen verschickt. Die Präsidentin oder der Präsident stellt in der nächsten Sitzung den Eingang der Kleinen Anfrage fest und leitet diese an den Gemeinderat weiter. \*
 
 <sup>3</sup> Der Gemeinderat beantwortet die Kleine Anfrage schriftlich innerhalb eines halben Jahres. Mit der Beantwortung ist die Kleine Anfrage erledigt.
 
 ###### § 41 Resolution
 
-<sup>1</sup> Mit einem formulierten Resolutionsentwurf kann jedes Mitglied des Einwohnerrats eine Stellungnahme des Einwohnerrats zu Handen der Öffentlichkeit beantragen. Der Entwurf ist fünf Tage vor der Sitzung einzureichen und den Ratsmitgliedern unverzüglich zuzustellen.
+<sup>1</sup> Mit einem formulierten Resolutionsentwurf kann jedes Mitglied des Einwohnerrats oder eine Kommission eine Stellungnahme des Einwohnerrats zu Handen der Öffentlichkeit beantragen. Der Entwurf muss spätestens am sechste Tag vor der Sitzung bis 12 Uhr beim Ratsdienst eingetroffen sein und wird den Ratsmitgliedern unverzüglich zugestellt. \*
 
 <sup>2</sup> Der Einwohnerrat kann den Wortlaut der Resolution abändern. Die Resolution ist angenommen, wenn zwei Drittel der anwesenden Mitglieder zustimmen.
 
@@ -500,7 +502,7 @@ erlässt auf Antrag seiner Kommission und gestützt auf die §§ 21 Abs. 3 lit. 
 
 ###### § 51 Konstituierung und Beschlussfähigkeit
 
-<sup>1</sup> Die Kommissionen konstituieren sich selbst. Bis zur Wahl des Präsidiums führt das Ratssekretariat den Vorsitz. \*
+<sup>1</sup> Die Kommissionen konstituieren sich selbst. Bis zur Wahl des Präsidiums führt ein Mitglied des Ratsdienstes den Vorsitz. \*
 
 <sup>2</sup> Die Kommissionen sind beschlussfähig, wenn die Mehrheit ihrer Mitglieder anwesend ist. Die Präsidentin oder der Präsident stimmt mit und fällt bei Stimmengleichheit den Stichentscheid.
 
@@ -508,17 +510,17 @@ erlässt auf Antrag seiner Kommission und gestützt auf die §§ 21 Abs. 3 lit. 
 
 <sup>1</sup> Kommissionssitzungen finden auf Einladung ihrer Präsidentin oder ihres Präsidenten statt. Ausserdem kann ein Drittel der Kommissionsmitglieder oder die Präsidentin oder der Präsident des Einwohnerrats die Einberufung einer Sitzung verlangen. \*
 
-<sup>2</sup> Die Einladung mit Traktandenliste erfolgt in der Regel zehn Tage vor dem Sitzungstermin. Die Präsidentin oder der Präsident des Einwohnerrats und das Ratssekretariat erhalten eine Orientierungskopie.
+<sup>2</sup> Die Einladung mit Traktandenliste erfolgt in der Regel zehn Tage vor dem Sitzungsbeginn. Die Präsidentin oder der Präsident des Einwohnerrats und der Ratsdienst erhalten eine Orientierungskopie. \*
 
 <sup>3</sup> Die Kommissionen können beschliessen, unter sich zu tagen.
 
 ###### § 53 Präsidium und Protokoll
 
-<sup>1</sup> Die Präsidentin oder der Präsident der Kommission leitet die Sitzungen, vertritt die Kommission gegen aussen und ist für eine zeit- und sachgerechte Erledigung der Aufgaben besorgt.
+<sup>1</sup> Die Präsidentin oder der Präsident der Kommission leitet die Sitzungen, vertritt die Kommission gegen aussen und ist mit Unterstützung des Ratsdienstes für eine zeit- und sachgerechte Erledigung der Aufgaben besorgt. \*
 
-<sup>2</sup> Das Ratssekretariat sorgt für die Protokollführung. Über die Sitzungen wird ein erweitertes Beschlussprotokoll erstellt. Es enthält mindestens die Namen der Anwesenden und die Traktandenliste, die Hauptgesichtspunkte der Diskussion sowie Gegenstand und Ergebnisse von Abstimmungen und Wahlen. \*
+<sup>2</sup> Der Ratsdienst sorgt für die Protokollführung. Über die Sitzungen wird ein erweitertes Beschlussprotokoll erstellt. Es enthält mindestens die Namen der Anwesenden und die Traktandenliste, die Hauptgesichtspunkte der Diskussion sowie Gegenstand und Ergebnisse von Abstimmungen und Wahlen. \*
 
-<sup>3</sup> Das Protokoll wird in der Regel im Entwurf dem Kommissionspräsidium zugestellt. Werden innert fünf Tagen keine Einwendungen erhoben, so wird es auch der Präsidentin oder dem Präsidenten des Einwohnerrats, dem Ratssekretariat, dem Gemeinderat und den an der Sitzung Teilnehmenden zugestellt. Die formelle Genehmigung erfolgt in der nächsten Kommissionssitzung. \*
+<sup>3</sup> Die Kommissionspräsidien erhalten das Protokoll in der Regel im Entwurf. Werden innert fünf Tagen keine Einwendungen erhoben, so wird es auch der Präsidentin oder dem Präsidenten des Einwohnerrats, dem Gemeinderat, der Verwaltungsleiterin oder dem Verwaltungsleiter, der Generalsekretärin oder dem Generalsekretär und den an der Sitzung Teilnehmenden zugänglich gemacht. Die formelle Genehmigung erfolgt in der nächsten Kommissionssitzung. \*
 
 ###### § 54 \* Geheimhaltung
 
@@ -526,7 +528,7 @@ erlässt auf Antrag seiner Kommission und gestützt auf die §§ 21 Abs. 3 lit. 
 
 <sup>2</sup> Mitglieder des Einwohnerrats und des Gemeinderats dürfen über den Verlauf der Beratungen, nicht aber über die Voten einzelner Kommissionsmitglieder informiert werden.
 
-<sup>3</sup> Aktuelle Kommissionsakten stehen den Kommissionsmitgliedern, der Präsidentin oder dem Präsidenten des Einwohnerrats, dem Ratssekretariat, dem Gemeinderat und den an der Kommissionsarbeit beteiligten Mitarbeitenden der Verwaltung zur Verfügung.
+<sup>3</sup> Aktuelle Kommissionsakten stehen den Kommissionsmitgliedern, der Präsidentin oder dem Präsidenten des Einwohnerrats, der Generalsekretärin oder dem Generalsekretär, der Verwaltungsleiterin oder dem Verwaltungsleiter, dem Gemeinderat und den an der Kommissionsarbeit beteiligten Mitarbeitenden der Verwaltung zur Verfügung. \*
 
 <sup>4</sup> Akten über die im Einwohnerrat bereits behandelten Geschäfte können von allen Mitgliedern des Einwohnerrats eingesehen werden. Das Ratsbüro kann nach Rücksprache mit dem Kommissionspräsidium weitergehende Akteneinsicht bewilligen.
 
@@ -536,7 +538,7 @@ erlässt auf Antrag seiner Kommission und gestützt auf die §§ 21 Abs. 3 lit. 
 
 ###### § 55 Pflichten und Befugnisse
 
-<sup>1</sup> Der Gemeinderat unterstützt die Arbeit der Kommissionen und stellt ihnen auf Verlangen die für ihre Aufgabe benötigten Unterlagen, Berichte sowie Fachkenntnisse von Mitarbeitenden der Gemeinde zur Verfügung, soweit nicht überwiegende private oder öffentliche Interessen entgegenstehen. Das Ratssekretariat steht den Kommissionen zur Verfügung. \*
+<sup>1</sup> Der Gemeinderat unterstützt die Arbeit der Kommissionen und stellt ihnen auf Verlangen die für ihre Aufgabe benötigten Unterlagen, Berichte sowie Fachkenntnisse von Mitarbeitenden der Gemeinde zur Verfügung, soweit nicht überwiegende private oder öffentliche Interessen entgegenstehen. Der Ratsdienst steht den Kommissionen zur Verfügung. \*
 
 <sup>2</sup> Die Kommissionen können Aussenstehende anhören oder mit speziellen Aufgaben betrauen. Entstehen dadurch ausserordentliche Kosten, ersuchen sie vorgängig das Ratsbüro um Bewilligung.
 
@@ -620,6 +622,32 @@ KB 20.11.2002
 | 28.01.2015 | 09.03.2015 | § 38 Abs. 5 | geändert | KB 07.02.2015 |
 | 28.01.2015 | 09.03.2015 | § 38 Abs. 6 | geändert | KB 07.02.2015 |
 | 28.01.2015 | 09.03.2015 | § 39 Abs. 2 | geändert | KB 07.02.2015 |
+| 25.04.2018 | 14.06.2018 | § 3 Abs. 2 | geändert | KB 05.05.2018 |
+| 25.04.2018 | 14.06.2018 | § 4 Abs. 1 | geändert | KB 05.05.2018 |
+| 25.04.2018 | 14.06.2018 | § 14 Abs. 2 | geändert | KB 05.05.2018 |
+| 25.04.2018 | 14.06.2018 | § 15 | Titel geändert | KB 05.05.2018 |
+| 25.04.2018 | 14.06.2018 | § 15 Abs. 1 | geändert | KB 05.05.2018 |
+| 25.04.2018 | 14.06.2018 | § 15 Abs. 2 | geändert | KB 05.05.2018 |
+| 25.04.2018 | 14.06.2018 | § 15 Abs. 2, lit. b) | geändert | KB 05.05.2018 |
+| 25.04.2018 | 14.06.2018 | § 15 Abs. 2, lit. d) | geändert | KB 05.05.2018 |
+| 25.04.2018 | 14.06.2018 | § 15 Abs. 3 | eingefügt | KB 05.05.2018 |
+| 25.04.2018 | 14.06.2018 | § 24 Abs. 1 | geändert | KB 05.05.2018 |
+| 25.04.2018 | 14.06.2018 | § 24 Abs. 2 | geändert | KB 05.05.2018 |
+| 25.04.2018 | 14.06.2018 | § 31 Abs. 1 | geändert | KB 05.05.2018 |
+| 25.04.2018 | 14.06.2018 | § 31 Abs. 2 | geändert | KB 05.05.2018 |
+| 25.04.2018 | 14.06.2018 | § 36 Abs. 2 | geändert | KB 05.05.2018 |
+| 25.04.2018 | 14.06.2018 | § 37 Abs. 3 | geändert | KB 05.05.2018 |
+| 25.04.2018 | 14.06.2018 | § 38 Abs. 3 | geändert | KB 05.05.2018 |
+| 25.04.2018 | 14.06.2018 | § 39 Abs. 2 | geändert | KB 05.05.2018 |
+| 25.04.2018 | 14.06.2018 | § 40 Abs. 2 | geändert | KB 05.05.2018 |
+| 25.04.2018 | 14.06.2018 | § 41 Abs. 1 | geändert | KB 05.05.2018 |
+| 25.04.2018 | 14.06.2018 | § 51 Abs. 1 | geändert | KB 05.05.2018 |
+| 25.04.2018 | 14.06.2018 | § 52 Abs. 2 | geändert | KB 05.05.2018 |
+| 25.04.2018 | 14.06.2018 | § 53 Abs. 1 | geändert | KB 05.05.2018 |
+| 25.04.2018 | 14.06.2018 | § 53 Abs. 2 | geändert | KB 05.05.2018 |
+| 25.04.2018 | 14.06.2018 | § 53 Abs. 3 | geändert | KB 05.05.2018 |
+| 25.04.2018 | 14.06.2018 | § 54 Abs. 3 | geändert | KB 05.05.2018 |
+| 25.04.2018 | 14.06.2018 | § 55 Abs. 1 | geändert | KB 05.05.2018 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -628,29 +656,48 @@ KB 20.11.2002
 | Erlass | 24.10.2002 | 01.01.2003 | Erstfassung | KB 20.11.2002 |
 | § 2 Abs. 1 | 28.04.2010 | 07.06.2010 | geändert | - |
 | § 2 Abs. 2 | 28.04.2010 | 07.06.2010 | geändert | - |
+| § 3 Abs. 2 | 25.04.2018 | 14.06.2018 | geändert | KB 05.05.2018 |
+| § 4 Abs. 1 | 25.04.2018 | 14.06.2018 | geändert | KB 05.05.2018 |
 | § 5 Abs. 1 | 28.04.2010 | 07.06.2010 | geändert | - |
 | § 9 Abs. 3 | 27.08.2014 | 03.10.2014 | eingefügt | - |
+| § 14 Abs. 2 | 25.04.2018 | 14.06.2018 | geändert | KB 05.05.2018 |
+| § 15 | 25.04.2018 | 14.06.2018 | Titel geändert | KB 05.05.2018 |
+| § 15 Abs. 1 | 25.04.2018 | 14.06.2018 | geändert | KB 05.05.2018 |
+| § 15 Abs. 2 | 25.04.2018 | 14.06.2018 | geändert | KB 05.05.2018 |
+| § 15 Abs. 2, lit. b) | 25.04.2018 | 14.06.2018 | geändert | KB 05.05.2018 |
+| § 15 Abs. 2, lit. d) | 25.04.2018 | 14.06.2018 | geändert | KB 05.05.2018 |
+| § 15 Abs. 3 | 25.04.2018 | 14.06.2018 | eingefügt | KB 05.05.2018 |
 | § 16 | 28.04.2010 | 07.06.2010 | totalrevidiert | - |
 | § 18 Abs. 1 | 28.04.2010 | 07.06.2010 | geändert | - |
 | § 19 | 28.04.2010 | 07.06.2010 | totalrevidiert | - |
 | § 20 Abs. 2 | 28.04.2010 | 07.06.2010 | geändert | - |
 | § 21 Abs. 1 | 28.04.2010 | 07.06.2010 | geändert | - |
+| § 24 Abs. 1 | 25.04.2018 | 14.06.2018 | geändert | KB 05.05.2018 |
+| § 24 Abs. 2 | 25.04.2018 | 14.06.2018 | geändert | KB 05.05.2018 |
 | § 27 | 28.04.2010 | 07.06.2010 | totalrevidiert | - |
+| § 31 Abs. 1 | 25.04.2018 | 14.06.2018 | geändert | KB 05.05.2018 |
+| § 31 Abs. 2 | 25.04.2018 | 14.06.2018 | geändert | KB 05.05.2018 |
 | § 32 | 28.04.2010 | 07.06.2010 | totalrevidiert | - |
 | § 36 Abs. 2 | 28.01.2015 | 09.03.2015 | geändert | KB 07.02.2015 |
+| § 36 Abs. 2 | 25.04.2018 | 14.06.2018 | geändert | KB 05.05.2018 |
 | § 36 Abs. 3 | 28.01.2015 | 09.03.2015 | geändert | KB 07.02.2015 |
 | § 36 Abs. 4 | 28.01.2015 | 09.03.2015 | geändert | KB 07.02.2015 |
+| § 37 Abs. 3 | 25.04.2018 | 14.06.2018 | geändert | KB 05.05.2018 |
 | § 38 | 28.01.2015 | 09.03.2015 | Titel geändert | KB 07.02.2015 |
 | § 38 Abs. 1 | 28.01.2015 | 09.03.2015 | geändert | KB 07.02.2015 |
 | § 38 Abs. 2 | 28.01.2015 | 09.03.2015 | geändert | KB 07.02.2015 |
 | § 38 Abs. 2, lit. a) | 28.01.2015 | 09.03.2015 | eingefügt | KB 07.02.2015 |
 | § 38 Abs. 2, lit. b) | 28.01.2015 | 09.03.2015 | eingefügt | KB 07.02.2015 |
 | § 38 Abs. 3 | 28.01.2015 | 09.03.2015 | geändert | KB 07.02.2015 |
+| § 38 Abs. 3 | 25.04.2018 | 14.06.2018 | geändert | KB 05.05.2018 |
 | § 38 Abs. 4 | 28.01.2015 | 09.03.2015 | geändert | KB 07.02.2015 |
 | § 38 Abs. 5 | 28.01.2015 | 09.03.2015 | geändert | KB 07.02.2015 |
 | § 38 Abs. 6 | 28.01.2015 | 09.03.2015 | geändert | KB 07.02.2015 |
 | § 39 | 28.04.2010 | 07.06.2010 | totalrevidiert | - |
 | § 39 Abs. 2 | 28.01.2015 | 09.03.2015 | geändert | KB 07.02.2015 |
+| § 39 Abs. 2 | 25.04.2018 | 14.06.2018 | geändert | KB 05.05.2018 |
+| § 40 Abs. 2 | 25.04.2018 | 14.06.2018 | geändert | KB 05.05.2018 |
+| § 41 Abs. 1 | 25.04.2018 | 14.06.2018 | geändert | KB 05.05.2018 |
 | § 42 Abs. 1 | 28.04.2010 | 07.06.2010 | geändert | - |
 | § 43 Abs. 4 | 28.04.2010 | 07.06.2010 | geändert | - |
 | § 43 Abs. 5 | 28.04.2010 | 07.06.2010 | geändert | - |
@@ -666,11 +713,18 @@ KB 20.11.2002
 | § 50 Abs. 3 | 28.04.2010 | 07.06.2010 | geändert | - |
 | § 50 Abs. 4 | 25.09.2013 | 01.05.2014 | eingefügt | - |
 | § 51 Abs. 1 | 28.04.2010 | 07.06.2010 | eingefügt | - |
+| § 51 Abs. 1 | 25.04.2018 | 14.06.2018 | geändert | KB 05.05.2018 |
 | § 52 Abs. 1 | 28.04.2010 | 07.06.2010 | geändert | - |
+| § 52 Abs. 2 | 25.04.2018 | 14.06.2018 | geändert | KB 05.05.2018 |
+| § 53 Abs. 1 | 25.04.2018 | 14.06.2018 | geändert | KB 05.05.2018 |
 | § 53 Abs. 2 | 28.04.2010 | 07.06.2010 | eingefügt | - |
+| § 53 Abs. 2 | 25.04.2018 | 14.06.2018 | geändert | KB 05.05.2018 |
 | § 53 Abs. 3 | 28.04.2010 | 07.06.2010 | eingefügt | - |
+| § 53 Abs. 3 | 25.04.2018 | 14.06.2018 | geändert | KB 05.05.2018 |
 | § 54 | 28.04.2010 | 07.06.2010 | totalrevidiert | - |
+| § 54 Abs. 3 | 25.04.2018 | 14.06.2018 | geändert | KB 05.05.2018 |
 | § 55 Abs. 1 | 28.04.2010 | 07.06.2010 | geändert | - |
+| § 55 Abs. 1 | 25.04.2018 | 14.06.2018 | geändert | KB 05.05.2018 |
 | § 56 Abs. 1 | 28.04.2010 | 07.06.2010 | geändert | - |
 | § 57 | 28.04.2010 | 07.06.2010 | totalrevidiert | - |
 
