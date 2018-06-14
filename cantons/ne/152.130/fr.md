@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "152.130"
 title: "Loi sur la procédure et la juridiction administratives"
 lang: "fr"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/58455/fr"
+version: "2018-06-15"
+source: "https://www.lexfind.ch/tolv/58458/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11050"
 format: "pdf"
 ---
@@ -18,8 +18,7 @@ Loi
 sur la procédure et la juridiction administratives (LPJA)
 
 Etat au
-er
-1 janvier 2017
+15 juin 2018
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 sur la proposition du Conseil d'Etat et de la commission législative,
@@ -487,7 +486,7 @@ e) le droit d'être entendu;
 f) les mesures provisionnelles;
 g) l'effet suspensif du recours;
 h) le droit d'assistance en matière administrative.
-III. Exception
+
 13)
 
 RS 281.1
@@ -504,6 +503,8 @@ effet au 1 janvier 2011
 6
 
 152.130
+III. Exception
+
 Art. 2816) 1Les décisions du Conseil d'Etat ne peuvent faire l'objet d'un
 recours auprès d'une instance cantonale que dans les cas prévus par la loi.
 2
@@ -720,7 +721,7 @@ de fait ou de droit.
 IV. Responsabilité
 
 Art. 42 1La collectivité au nom de laquelle l'autorité statue est responsable
-pour les dommages résultants:
+pour les dommages résultant:
 a) d'un refus arbitraire de donner suite à une demande de mesures
 provisionnelles ou de retard à statuer sur cette demande;
 b) du retrait arbitraire de l'effet suspensif;
@@ -795,7 +796,7 @@ Les autorités cantonales et communales ne paient pas les frais.
 
 3
 
-Le Grand Conseil fixe par décret le tarif des frais, sur proposition du Conseil
+Le Grand Conseil fixe par une loi29) le tarif des frais, sur proposition du Conseil
 d'Etat. Il le fera de telle manière que le montant des frais ne constitue jamais
 un obstacle disproportionné pour l'administré.
 4
@@ -812,7 +813,7 @@ percevoir la totalité ou une partie de l'avance de frais, ou autoriser son
 versement par acomptes.
 II. Dépens
 
-Art. 4829) 1L'autorité de recours peut allouer d'office ou sur requête une
+Art. 4830) 1L'autorité de recours peut allouer d'office ou sur requête une
 indemnité de dépens à l'administré qui a engagé des frais, à condition que les
 mesures qu'il a prises lui paraissent justifiées.
 1bis
@@ -825,45 +826,44 @@ Le Grand Conseil fixe par décret le tarif des dépens, sur proposition du
 Conseil d'Etat.
 
 CHAPITRE 5
-La procédure devant le Tribunal cantonal30)
+La procédure devant le Tribunal cantonal31)
 A. Recevabilité du
 recours
 I. Principe
 
-Art. 4931) Le Tribunal cantonal connaît en dernière instance cantonale de tous
+Art. 4932) Le Tribunal cantonal connaît en dernière instance cantonale de tous
 les recours contre des décisions, sous réserve des cas visés à l'article 31.
 
-II. Epuisement des Art. 5032) Le recours auprès du Tribunal cantonal n'est recevable qu'après
+II. Epuisement des Art. 5033) Le recours auprès du Tribunal cantonal n'est recevable qu'après
 voies de
 l'épuisement de toutes les voies inférieures de recours.
 recours
 B. Représentation
 
-Art. 5133) 1Lorsqu'une partie est représentée devant le Tribunal cantonal, le
+Art. 5134) 1Lorsqu'une partie est représentée devant le Tribunal cantonal, le
 mandataire doit être choisi parmi les avocats inscrits à un registre cantonal ou
 au tableau public des avocats prévu à l'article 28, alinéa 1, lettre c, de la loi sur
-la profession d'avocat ou d'avocate (LAv), du 19 juin 200234).
+la profession d'avocat ou d'avocate (LAv), du 19 juin 200235).
 
 27)
 
 er
 
 Abrogé par L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 janvier 2011
-Teneur selon L du 2 décembre 2003 (FO 2003 N° 95), L du 2 novembre 2010 (FO 2010 N°
 er
+Teneur selon L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011, L du 26
 er
-45) avec effet au 1 janvier 2011 et L du 26 avril 2016 (FO 2016 N° 19) avec effet au 1
-janvier 2017
+avril 2016 (FO 2016 N° 19) avec effet au 1 janvier 2017 et L du 24 avril 2018 (FO 2018 N°
+20) avec effet au 15 juin 2018
 29)
+RSN 164.1
+30)
 er
 Teneur selon L du 27 janvier 2010 (FO 2010 N°5) avec effet au 1 janvier 2011, L du 2
 er
 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011 et L du 26 avril 2016 (FO
 er
 2016 N° 19) avec effet au 1 janvier 2017
-30)
-er
-Teneur selon L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 janvier 2011
 31)
 er
 Teneur selon L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 janvier 2011
@@ -874,6 +874,9 @@ Teneur selon L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 janvier 2011
 er
 Teneur selon L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 janvier 2011
 34)
+er
+Teneur selon L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 janvier 2011
+35)
 RSN 165.10
 28)
 
@@ -887,7 +890,7 @@ applicables par analogie.
 C. Entrée en
 matière
 
-Art. 5235) 1Le président de la cour concernée du Tribunal cantonal peut
+Art. 5236) 1Le président de la cour concernée du Tribunal cantonal peut
 écarter, sans échange d'écritures ni débat:
 a) un recours manifestement irrecevable;
 b) un recours procédurier ou abusif;
@@ -899,7 +902,7 @@ délai imparti l'avance de frais qui lui est demandée.
 D. Admininistration des
 preuves
 
-Art. 5336) 1Les règles générales de la présente loi sont applicables à
+Art. 5337) 1Les règles générales de la présente loi sont applicables à
 l'administration des preuves devant la cour concernée du Tribunal cantonal.
 Les dispositions du CPC sont en outre applicables à titre supplétif.
 2
@@ -917,13 +920,13 @@ E. Débats
 I. Conclusions en
 cause
 
-Art. 5437) La cour concernée du Tribunal cantonal ou le juge chargé de
+Art. 5438) La cour concernée du Tribunal cantonal ou le juge chargé de
 l'administration des preuves peut autoriser, pour autant que les circonstances
 le justifient, le dépôt, dans le délai qu'il fixe, de conclusions en cause.
 
 II. Plaidoiries
 
-Art. 5538) 1La cour concernée du Tribunal cantonal peut ordonner, d'office ou
+Art. 5539) 1La cour concernée du Tribunal cantonal peut ordonner, d'office ou
 sur demande des parties, des débats avec plaidoiries.
 2
 
@@ -935,7 +938,7 @@ Le huis clos peut être prononcé si des intérêts privés ou publics important
 l'exigent.
 F. Jugement
 
-Art. 5639) 1La cour concernée du Tribunal cantonal statue sur la cause sans
+Art. 5640) 1La cour concernée du Tribunal cantonal statue sur la cause sans
 délibérations ni prononcé publics. Elle rend un jugement motivé et le notifie
 aux parties.
 2
@@ -948,25 +951,25 @@ premier lieu.
 
 Les autorités inférieures sont liées par les considérants et le dispositif du
 jugement.
-35)
+36)
 
 er
 
 Teneur selon L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 janvier 2011 et L du 26
 er
 avril 2016 (FO 2016 N° 19) avec effet au 1 janvier 2017
-36)
+37)
 er
 Teneur selon L du 30 septembre 1991 (RLN XVI 72) avec effet au 1 avril 1992 et L du 27
 er
 janvier 2010 (FO 2010 N° 5) avec effet au 1 janvier 2011
-37)
-er
-Teneur selon L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 janvier 2011
 38)
 er
 Teneur selon L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 janvier 2011
 39)
+er
+Teneur selon L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 janvier 2011
+40)
 Teneur selon L du 7 novembre 2007 (FO 2007 N° 86) et L du 27 janvier 2010 (FO 2010 N°
 er
 5) avec effet au 1 janvier 2011
@@ -976,7 +979,7 @@ er
 152.130
 G. Révision
 
-Art. 5740) 1La cour concernée du Tribunal cantonal procède, d'office ou à la
+Art. 5741) 1La cour concernée du Tribunal cantonal procède, d'office ou à la
 demande d'une partie, à la révision de sa décision lorsqu'un crime ou un délit
 l'a influencé.
 2
@@ -1000,7 +1003,7 @@ L'action de droit administratif
 A. Principe
 I. Recevabilité
 
-Art. 5841) La cour concernée du Tribunal cantonal connaît en instance unique
+Art. 5842) La cour concernée du Tribunal cantonal connaît en instance unique
 des actions fondées sur le droit administratif et portant sur:
 a) des prestations pécuniaires découlant des rapports de service des agents
 de l'Etat et des communes, y compris les prestations d'assurances;
@@ -1020,13 +1023,13 @@ lorsque le demandeur peut faire valoir ses droits par la voie du recours.
 
 B. Procédure
 
-Art. 6042) 1L'action est introduite par une requête indiquant les motifs, les
+Art. 6043) 1L'action est introduite par une requête indiquant les motifs, les
 conclusions et les moyens de preuve éventuels.
 2
 
 Pour le surplus, les dispositions des articles 51 à 56 sont applicables.
 
-40)
+41)
 
 er
 
@@ -1035,22 +1038,22 @@ er
 Teneur selon L du 19 mars 1990 (RLN XV 193) avec effet au 1 janvier 1991 et L du 27
 er
 janvier 2010 (FO 2010 N° 5) avec effet au 1 janvier 2011
-42)
+43)
 er
 Teneur selon L du 19 mars 1990 (RLN XV 193) avec effet au 1 janvier 1991
-41)
+42)
 
 12
 
 152.130
-CHAPITRE 6A43)
+CHAPITRE 6A44)
 Assistance en matière administrative
 Subsidiarité
 
-Art. 60a44) L'assistance en matière administrative est subsidiaire aux
+Art. 60a45) L'assistance en matière administrative est subsidiaire aux
 obligations découlant du droit civil.
 
-Abus de procédure Art. 60b45)
+Abus de procédure Art. 60b46)
 
 L'assistance est refusée si
 procédurière ou à tout autre égard abusive.
@@ -1065,7 +1068,7 @@ apparaît
 
 d'emblée
 
-Art. 60c46) Lorsqu'elles sont adressées à la cour concernée du Tribunal
+Art. 60c47) Lorsqu'elles sont adressées à la cour concernée du Tribunal
 cantonal, les requêtes d'assistance sont instruites et tranchées par la
 présidente ou le président, ou le juge chargé de l'administration des preuves.
 2
@@ -1075,12 +1078,12 @@ preuves, est également compétent en matière de retrait de l'assistance.
 Mandat
 d'assistance
 
-Art. 60d47) Le mandat d'assistance est confié à une avocate ou à un avocat
+Art. 60d48) Le mandat d'assistance est confié à une avocate ou à un avocat
 inscrit à un registre cantonal des avocats.
 
 Soin et diligence
 
-Art. 60e48) 1L'avocate ou l'avocat chargé du mandat d'assistance exerce son
+Art. 60e49) 1L'avocate ou l'avocat chargé du mandat d'assistance exerce son
 activité avec soin et diligence.
 2
 
@@ -1090,13 +1093,13 @@ de la cause ainsi que de la responsabilité qu'il est appelé à assumer.
 Dépens à charge
 de l'Etat
 
-Art. 60f49) Lorsque la partie au bénéfice de l'assistance obtient gain de cause,
+Art. 60f50) Lorsque la partie au bénéfice de l'assistance obtient gain de cause,
 et de ce fait a droit à des dépens, l'autorité saisie déclare la demande
 d'assistance sans objet.
 
 Recours
 
-Art. 60g50) 1Les décisions en matière d'assistance ainsi que les décisions en
+Art. 60g51) 1Les décisions en matière d'assistance ainsi que les décisions en
 matière de remboursement sont susceptibles de recours auprès de la cour
 concernée du Tribunal cantonal.
 2
@@ -1107,19 +1110,16 @@ Causes instruites
 devant d'autres
 autorités
 
-Art. 60h51) 1Lorsque l'assistance est accordée pour une cause instruite par
+Art. 60h52) 1Lorsque l'assistance est accordée pour une cause instruite par
 une autorité autre qu'une autorité judiciaire ou administrative cantonale, la
 désignation de l'avocate ou de l'avocat chargé du mandat d'assistance est de
 la compétence de l'autorité saisie de la cause.
 
-43)
+44)
 
 er
 
 Introduit par L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 janvier 2011
-er
-Introduit par L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 janvier 2011
-45)
 er
 Introduit par L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 janvier 2011
 46)
@@ -1133,16 +1133,19 @@ er
 Introduit par L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 janvier 2011
 49)
 er
+Introduit par L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 janvier 2011
+50)
+er
 Introduit par L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 janvier 2011 et modifié par
 er
 L du 26 avril 2016 (FO 2016 N° 19) avec effet au 1 janvier 2017
-50)
-er
-Introduit par L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 janvier 2011
 51)
 er
 Introduit par L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 janvier 2011
-44)
+52)
+er
+Introduit par L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 janvier 2011
+45)
 
 13
 
@@ -1153,24 +1156,24 @@ La rémunération de l'avocate ou de l'avocat est prise en charge par la
 collectivité dont relève l'autorité saisie de la cause.
 Renvoi
 
-Art. 60i52) Les dispositions du code de procédure civile (CPC), du 19
-décembre 2008, et de la loi d'introduction du code de procédure civile (LICPC), du 27 janvier 201053), sont applicables pour le surplus.
+Art. 60i53) Les dispositions du code de procédure civile (CPC), du 19
+décembre 2008, et de la loi d'introduction du code de procédure civile (LICPC), du 27 janvier 201054), sont applicables pour le surplus.
 
-CHAPITRE 754)
-Art. 6155)
-Art. 6256)
+CHAPITRE 755)
+Art. 6156)
+Art. 6257)
 
-CHAPITRE 857)
+CHAPITRE 858)
 Dispositions finales
-Art. 63 à 6858)
-Abrogation du droit Art. 68a59) La loi sur l'assistance pénale, civile et administrative (LAPCA), du
+Art. 63 à 6859)
+Abrogation du droit Art. 68a60) La loi sur l'assistance pénale, civile et administrative (LAPCA), du
 en vigueur
-27 juin 200660), est abrogée.
+27 juin 200661), est abrogée.
 Référendum,
 promulgation et
 entrée en vigueur
 
-Art. 6961)
+Art. 6962)
 
 1
 
@@ -1184,19 +1187,16 @@ présente loi et fixe la date de son entrée en vigueur.
 Loi promulguée par le Conseil d'Etat le 16 novembre 1979, avec effet au 1er
 juillet 1980. L'article 67 de cette loi a été approuvé par le Conseil fédéral le 6
 juin 1980.
-Disposition transitoire à la modification du 2 décembre 200362)
+Disposition transitoire à la modification du 2 décembre 200363)
 
-Disposition transitoire à la modification du 30 août 200563)
-Disposition transitoire à la modification du 7 novembre 200764)
-52)
+Disposition transitoire à la modification du 30 août 200564)
+Disposition transitoire à la modification du 7 novembre 200765)
+53)
 
 er
 
 Introduit par L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 janvier 2011
 RSN 251.1
-54)
-er
-Abrogé par L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 janvier 2011
 55)
 er
 Abrogé par L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 janvier 2011
@@ -1205,28 +1205,31 @@ er
 Abrogé par L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 janvier 2011
 57)
 er
-Teneur selon L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 janvier 2011
+Abrogé par L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 janvier 2011
 58)
 er
-Abrogé par L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 janvier 2011
+Teneur selon L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 janvier 2011
 59)
 er
-Introduit par L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 janvier 2011
+Abrogé par L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 janvier 2011
 60)
-RSN 161.3 (FO 2006 N° 50)
-61)
 er
-Teneur selon L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 janvier 2011
+Introduit par L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 janvier 2011
+61)
+RSN 161.3 (FO 2006 N° 50)
 62)
 er
-Abrogé par L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 janvier 2011
+Teneur selon L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 janvier 2011
 63)
 er
 Abrogé par L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 janvier 2011
 64)
 er
 Abrogé par L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 janvier 2011
-53)
+65)
+er
+Abrogé par L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 janvier 2011
+54)
 
 14
 
