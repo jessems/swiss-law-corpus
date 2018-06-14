@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "322.0"
 title: "Loi d’introduction du Code de procédure pénale suisse"
 lang: "fr"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/58383/fr"
+version: "2018-06-15"
+source: "https://www.lexfind.ch/tolv/58384/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11037"
 format: "pdf"
 ---
@@ -19,8 +19,7 @@ d’introduction du Code de procédure pénale suisse
 (LI-CPP)
 
 Etat au
-er
-1 janvier 2017
+15 juin 2018
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 vu le code de procédure pénale suisse (code de procédure pénale, CPP), du 5
@@ -595,20 +594,24 @@ Calcul et
 émoluments (art.
 424 CPP)
 
-Art. 36 1Le Grand Conseil fixe le tarif des frais de procédure et des
+Art. 3617) 1Le Grand Conseil fixe le tarif des frais de procédure et des
 émoluments, sur proposition du Conseil d'Etat.
 2
 
-Ce tarif est établi par décret.
+Ce tarif est établi par une loi18).
 
 15)
+
+er
+
+Teneur par L du 30 septembre 2014 (FO 2014 N° 42) avec effet au 1 janvier 2015
+er
+Teneur par L du 30 septembre 2014 (FO 2014 N° 42) avec effet au 1 janvier 2015
+17)
+Teneur selon L du 24 avril 2018 (FO 2018 N° 20) avec effet au 15 juin 2018
+18)
+RSN 164.1
 16)
-
-er
-
-Teneur par L du 30 septembre 2014 (FO 2014 N° 42) avec effet au 1 janvier 2015
-er
-Teneur par L du 30 septembre 2014 (FO 2014 N° 42) avec effet au 1 janvier 2015
 
 7
 
@@ -622,12 +625,12 @@ CPP)
 Art. 37 Chaque autorité pénale se charge des publications que son activité
 nécessite dans la Feuille officielle.
 
-CHAPITRE 12A17)
+CHAPITRE 12A19)
 Allocation au lésé après le jugement pénal
 Allocation au lésé
 (art. 73, al.3 CP)
 
-Art. 37a18) 1Le Ministère public ou le tribunal qui a prononcé le jugement en
+Art. 37a20) 1Le Ministère public ou le tribunal qui a prononcé le jugement en
 première instance statue sur les demandes du lésé portant sur l’allocation en
 sa faveur des objets et des valeurs patrimoniales confisqués.
 2
@@ -642,28 +645,28 @@ en vigueur
 
 Les textes législatifs suivants sont abrogés:
 
-a) code de procédure pénale neuchâtelois (CPPN), du 19 avril 194519);
+a) code de procédure pénale neuchâtelois (CPPN), du 19 avril 194521);
 b) loi portant adhésion au concordat sur l'entraide judiciaire et la coopération
-intercantonale en matière pénale, du 1er février 199420).
+intercantonale en matière pénale, du 1er février 199422).
 
-Entrée en vigueur: 1er janvier 201121).
+Entrée en vigueur: 1er janvier 201123).
 Loi promulguée par le Conseil d'Etat le 21 mai 2010.
 
-17)
-
-er
-
-Introduit pat L du 26 avril 2016 (FO 2016 N° 19) avec effet au 1 janvier 2017
-er
-Introduit pat L du 26 avril 2016 (FO 2016 N° 19) avec effet au 1 janvier 2017
 19)
-RLN II 3
-20)
-FO 1994 N° 12
+
+er
+
+Introduit pat L du 26 avril 2016 (FO 2016 N° 19) avec effet au 1 janvier 2017
+er
+Introduit pat L du 26 avril 2016 (FO 2016 N° 19) avec effet au 1 janvier 2017
 21)
+RLN II 3
+22)
+FO 1994 N° 12
+23)
 Chiffre III de la L portant adoption d'une nouvelle organisation judiciaire neuchâteloise et
 adaptation (première partie) de la législation cantonale à la réforme de la justice fédérale, du
 27 janvier 2010 (FO 2010 N° 5).
-18)
+20)
 
 8
