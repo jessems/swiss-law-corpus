@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "251.1"
 title: "Loi d'introduction du code de procédure civile"
 lang: "fr"
-version: "2016-07-01"
-source: "https://www.lexfind.ch/tolv/60159/fr"
+version: "2018-06-15"
+source: "https://www.lexfind.ch/tolv/60160/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11383"
 format: "pdf"
 ---
@@ -18,8 +18,7 @@ Loi
 d'introduction du code de procédure civile (LI-CPC)
 
 Etat au
-er
-1 juillet 2016
+15 juin 2018
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 vu le code de procédure civile (CPC), du 19 décembre 20081);
@@ -166,18 +165,19 @@ demi-journée.
 
 CHAPITRE 5
 Frais
-Frais (art. 96 CPC) Art. 11
+Frais (art. 96 CPC) Art. 114)
 
-Le Grand Conseil fixe par décret le tarif des frais judiciaires et des
+Le Grand Conseil fixe par une loi5) le tarif des frais judiciaires et des
 dépens, sur proposition du Conseil d'Etat.
-
 3)
+4)
 
 2
 
 er
 
 Introduit par L du 20 janvier 2015 (FO 2015 N° 5) avec effet au 1 avril 2015
+Teneur selon L du 24 avril 2018 (FO 2018 N° 20) avec effet au 15 juin 2018
 
 251.1
 CHAPITRE 6
@@ -258,18 +258,26 @@ observations.
 
 3. Décision
 
-Art. 18 1L'autorité saisie fixe la rémunération du conseil juridique commis
+Art. 18
+5)
+
+1
+
+L'autorité saisie fixe la rémunération du conseil juridique commis
+
+RSN 164.1
+
+3
+
+251.1
 d'office dans une décision sommairement motivée.
 2
 
 La décision est notifiée au conseil juridique commis d'office, au bénéficiaire de
-3
-
-251.1
 l'assistance judiciaire ainsi qu'au département.
 4. Acomptes
 
-Art. 194) 1Dans les cas où la rémunération prévisible est supérieure à 50'000
+Art. 196) 1Dans les cas où la rémunération prévisible est supérieure à 50'000
 francs, le conseil juridique commis d'office demande, au moins une fois par an,
 à l'autorité saisie le versement d'un acompte en justifiant de son activité.
 2
@@ -342,7 +350,7 @@ support technique approprié.
 
 Le contenu du procès-verbal est adapté en conséquence.
 
-4)
+6)
 
 4
 
@@ -403,7 +411,7 @@ Section 2: Dispositions propres aux représentantes et aux représentants
 des employeurs et des employés en matière de droit du travail
 Nomination
 
-Art. 315) 1Au début de chaque période de fonction des autorités judiciaires, le
+Art. 317) 1Au début de chaque période de fonction des autorités judiciaires, le
 Conseil d'Etat nomme les représentantes et les représentants des employés et
 des employeurs, sur proposition des organisations représentatives des
 employeurs et des employés.
@@ -411,19 +419,8 @@ employeurs et des employés.
 
 Il en détermine le nombre et tient compte d'une représentation équitable des
 différents secteurs de l'économie.
-Perte de la qualité
-d'employeur ou
-d'employé
 
-Art. 32 Les représentantes et les représentants
-employeurs ou employés sont réputés démissionnaires.
-5)
-
-qui
-
-cessent
-
-d'être
+7)
 
 er
 
@@ -432,6 +429,19 @@ Teneur selon L du 26 janvier 2016 (FO 2016 N° 6) avec effet au 1 janvier 2016
 5
 
 251.1
+Perte de la qualité
+d'employeur ou
+d'employé
+
+Art. 32 Les représentantes et les représentants
+employeurs ou employés sont réputés démissionnaires.
+
+qui
+
+cessent
+
+d'être
+
 Section 3: Dispositions propres aux représentantes et aux représentants
 des bailleurs et des locataires
 Nomination
@@ -493,53 +503,53 @@ Le commandant de la police neuchâteloise informe le Conseil d'Etat des
 réquisitions reçues.
 2. Modalités
 
+6
+
 Art. 37 Les modalités de l'exécution sont arrêtées, sous l'autorité du tribunal,
 par la personne chargée de l'exécution, en collaboration avec la police
 neuchâteloise et, le cas échéant, les services cantonaux concernés ainsi que
 l'autorité communale compétente.
 
+251.1
 CHAPITRE 11
 Disposition finale
 Abrogation du droit Art. 38
 en vigueur
 
-6
-
 Les actes législatifs suivants sont abrogés:
 
-251.1
-a) code de procédure civile neuchâtelois (CPCN), du 30 septembre 19916);
+a) code de procédure civile neuchâtelois (CPCN), du 30 septembre 19918);
 b) loi d'introduction de la loi fédérale sur la fusion, la scission, la transformation
-et le transfert de patrimoine (LILFus), du 28 mars 20067);
-c) loi sur l'arbitrage (LIA), du 5 octobre19708);
+et le transfert de patrimoine (LILFus), du 28 mars 20069);
+c) loi sur l'arbitrage (LIA), du 5 octobre197010);
 d) décret au sujet de l'adhésion au concordat supprimant l'obligation de fournir
 caution pour les frais de procès, du 19 novembre 1903;
 e) décret portant adhésion au concordat sur l'entraide judiciaire en matière
-civile, du 8 décembre 19759);
+civile, du 8 décembre 197511);
 f) loi portant adhésion au concordat intercantonal sur l'exécution des
-jugements civils, du 20 octobre 198010);
+jugements civils, du 20 octobre 198012);
 g) décret portant adhésion au concordat intercantonal sur l'entraide judiciaire
-pour l'exécution des prétentions de droit public, du 13 octobre 197511).
+pour l'exécution des prétentions de droit public, du 13 octobre 197513).
 
-Entrée en vigueur: 1er janvier 201112).
+Entrée en vigueur: 1er janvier 201114).
 Loi promulguée par le Conseil d'Etat le 21 mai 2010.
 
-6)
+8)
 
 RLN XVI 72
 FO 2006 N° 26
-8)
-RLN IV 398
-9)
-RLN VI 303
 10)
-RLN VII 831
+RLN IV 398
 11)
-RLN VI 267
+RLN VI 303
 12)
+RLN VII 831
+13)
+RLN VI 267
+14)
 Chiffre III de la L portant adoption d'une nouvelle organisation judiciaire neuchâteloise et
 adaptation (première partie) de la législation cantonale à la réforme de la justice fédérale, du
 27 janvier 2010 (FO 2010 N° 5).
-7)
+9)
 
 7
