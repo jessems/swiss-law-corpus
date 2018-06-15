@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "161.111"
 title: "Geschäftsordnung des Kantonsgerichts"
 lang: "de"
-version: "2012-09-08"
-source: "https://www.lexfind.ch/tolv/111865/de"
+version: "2018-06-16"
+source: "https://www.lexfind.ch/tolv/243635/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20779"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Kanton Zug
 161.111
 
 Geschäftsordnung des Kantonsgerichts
-Vom 6. September 2010 (Stand 8. September 2012)
+Vom 6. September 2010 (Stand 16. Juni 2018)
 
 Das Kantonsgericht des Kantons Zug,
 gestützt auf § 55 in Verbindung mit § 25 des Gesetzes über die Organisation
@@ -42,9 +42,7 @@ Plenum
 1
 Das Plenum hat folgende Aufgaben:
 a) Erlass der Geschäftsordnung (§ 55 GOG);
-b) * Wahl und Abberufung der Vizepräsidentin oder des Vizepräsidenten,
-Bestellung der Abteilungen und Wahl und Abberufung der Präsidien
-der 1. bis 3. Abteilung (§ 25 Abs. 2 GOG);
+
 1)
 2)
 
@@ -56,9 +54,11 @@ GS 30, 723
 1
 
 161.111
-c)
-
-Zuweisung der Arbeitspensen an die Einzelrichterinnen und Einzelrichter;
+b) * Wahl und Abberufung der Vizepräsidentin oder des Vizepräsidenten,
+Bestellung der Abteilungen, Wahl und Abberufung der Präsidien der
+1. bis 3. Abteilung (§ 25 Abs. 2 GOG) sowie Wahl und Abberufung
+der Ersatzmitglieder der Geschäftsleitung;
+c) Zuweisung der Arbeitspensen an die Einzelrichterinnen und Einzelrichter;
 d) Wahl von zwei Mitgliedern und der Sekretärin oder des Sekretärs der
 Rekurskommission Bostadel;
 e) * Wahl und Abberufung der Stellvertreterin oder des Stellvertreters der
@@ -70,9 +70,8 @@ g) Beurteilung grundsätzlicher Rechtsfragen;
 h) Erstattung des Rechenschaftsberichts zu Handen des Obergerichts;
 i) * Unterbreitung von Anstellungs- und Beförderungsanträgen zu Handen
 des Obergerichts;
-j) * Behandlung von administrativen Geschäften, die ihm von der Geschäftsleitung überwiesen werden;
-k) * Erlass eines Verhaltenskodex für die Mitglieder und Ersatzmitglieder
-sowie Wahl und Abberufung von zwei Kodexverantwortlichen.
+j) * Behandlung von administrativen Geschäften, die ihm von der Geschäftsleitung überwiesen werden.
+k) * …
 2
 Eine Abberufung ist aus wichtigen Gründen zulässig. *
 3
@@ -91,14 +90,13 @@ a) Geschäftsleitung;
 b) 1. Abteilung (ZGB; OR, insbesondere Werkvertragsrecht);
 c) 2. Abteilung (OR, insbesondere Arbeitsrecht; Haftpflicht- und Privatversicherungsrecht; SchKG);
 d) 3. Abteilung (OR, insbesondere Handels- und Mietrecht).
-2
-Das Plenum bestimmt die Mitglieder der Abteilungen.
 
 2
 
 161.111
-3
+2
 
+Das Plenum bestimmt die Mitglieder der Abteilungen.
 Die Präsidentin oder der Präsident weist den Abteilungen die Geschäfte zu
 und sorgt dafür, dass die Abteilungen gleichmässig ausgelastet sind. Zur
 Ausgleichung der Geschäftslast ist es zulässig, den Abteilungen Fälle aus
@@ -106,13 +104,14 @@ anderen Rechtsgebieten zuzuteilen.
 4
 Die Präsidentin oder der Präsident sorgt dafür, dass die Einheitlichkeit der
 Rechtsprechung des Gerichts gewahrt bleibt.
+3
+
 § 4
 Geschäftsleitung
 1
-Die Geschäftsleitung besteht aus fünf Mitgliedern und zwei Ersatzmitgliedern. Ihr gehören die Präsidentin oder der Präsident, die Vizepräsidentin
-oder der Vizepräsident und die Abteilungspräsidentinnen oder Abteilungspräsidenten von Amtes wegen an. Bei Doppelfunktion Präsidium bzw. Vizepräsidium und Abteilungspräsidium sind entsprechend weitere Mitglieder
-zu bestimmen. Als Sekretärin oder Sekretär amtet die Vorsteherin oder der
-Vorsteher der Kanzlei. *
+Die Geschäftsleitung besteht aus drei Mitgliedern und zwei Ersatzmitgliedern, wobei jede Abteilung vertreten ist. Die Präsidentin oder der Präsident
+vertritt ihre oder seine Abteilung und die Abteilungspräsidentinnen oder präsidenten der anderen beiden Abteilungen vertreten deren Abteilung. Als
+Sekretärin oder Sekretär amtet die Vorsteherin oder der Vorsteher der Kanzlei. *
 2
 Die Geschäftsleitung ist zur Behandlung aller administrativer Geschäfte
 zuständig, soweit diese nicht durch Gesetz oder Verordnung einer anderen
@@ -121,38 +120,35 @@ Behörde zugewiesen sind.
 Die Geschäftsleitung kann die Erledigung bestimmter Geschäfte an einzelne Mitglieder des Gerichts delegieren. Sie kann auch Geschäfte, die in ihre
 Zuständigkeit fallen, dem Plenum zur Entscheidung überweisen. *
 4
-Die Geschäftsleitung ist mit fünf Mitgliedern oder Ersatzmitgliedern beschlussfähig. *
+Die Geschäftsleitung ist mit drei Mitgliedern oder Ersatzmitgliedern beschlussfähig. *
 5
-Die Geschäftsleitung konstituiert sich im Übrigen selbst. Sie kann aus den
-Reihen ihrer Mitglieder einen Ausschuss von drei Mitgliedern und zwei
-Ersatzmitgliedern wählen. Ihm gehören die Präsidentin bzw. der Präsident
-und die Vizepräsidentin bzw. der Vizepräsident von Amtes wegen an. *
+Die Geschäftsleitung konstituiert sich im Übrigen selbst. *
 6
-Der Ausschuss befindet über Geschäfte von untergeordneter Tragweite
-oder von absoluter Dringlichkeit. *
+…*
 7
-Der Ausschuss ist mit drei Mitgliedern oder Ersatzmitgliedern beschlussfähig. Ein Beschluss bedarf in jedem Falle der Einstimmigkeit. *
+…*
 § 5
-Zirkulationsbeschlüsse
+Zirkulationsentscheid *
 1
-Beschlüsse können auf dem Zirkulationsweg gefasst werden, sofern nicht
-ein Mitglied oder Ersatzmitglied des Gerichts bzw. der Geschäftsleitung
-oder die Gerichtsschreiberin bzw. der Gerichtsschreiber die Beratung und
-Beschlussfassung an einer Sitzung verlangt. *
+Entscheide können auf dem Zirkulationsweg getroffen werden, sofern
+nicht ein Mitglied oder Ersatzmitglied des Gerichts bzw. der Geschäftsleitung oder die Gerichtsschreiberin bzw. der Gerichtsschreiber die Beratung
+und Beschlussfassung an einer Sitzung verlangt. *
 2
-Zirkulationsbeschlüsse können nur einstimmig gefasst werden.
-
-3
-
-161.111
+Zirkulationsentscheide können nur einstimmig getroffen werden. *
 § 6
 Präsidium
 1
 Die Präsidentin oder der Präsident hat insbesondere folgende Aufgaben:
 a) Vereidigung der Mitglieder und Ersatzmitglieder (§ 65 Abs. 2 GOG);
 b) Entgegennahme der Eingaben;
-c) Führung des Geschäftsverzeichnisses;
-d) Zuweisung der Geschäfte an das Plenum, die einzelnen Abteilungen
+3
+
+161.111
+c)
+d)
+
+Führung des Geschäftsverzeichnisses;
+Zuweisung der Geschäfte an das Plenum, die einzelnen Abteilungen
 und die Einzelrichterinnen oder die Einzelrichter;
 e) Festsetzung der Gerichtskostenvorschüsse;
 f)
@@ -166,8 +162,8 @@ Sie oder er kann einzelne Geschäfte der Geschäftsleitung zur Entscheidung übe
 Abteilungspräsidien
 1
 Die Abteilungspräsidien haben insbesondere folgende Aufgaben:
-a) Delegation der Prozessleitung an ein Mitglied der Abteilung
-(Art. 124 Abs. 1 ZPO)
+a) * Delegation der Prozessleitung an ein Mitglied der Abteilung
+(Art. 124 Abs. 1 ZPO);
 b) Festsetzung der Verhandlungstermine.
 § 8
 Kanzlei
@@ -189,23 +185,21 @@ d) Zuweisung der Protokollführerinnen und Protokollführer an die Mitglieder de
 e) Führung der Präjudiziensammlung;
 f)
 Anschaffung juristischer Literatur und der Drucksachen;
+g) Führung der Absenzenkontrolle.
+h) * Erteilung von Rechtskraftbescheinigungen und Beglaubigungen.
+
 4
 
 161.111
-g)
-h)
-
-Führung der Absenzenkontrolle.
-Erteilung von Rechtskraftsbescheinigungen und Beglaubigungen.
-
 § 10
 Gerichtsschreiberinnen und Gerichtsschreiber
 1
 Die Gerichtsschreiberinnen und Gerichtsschreiber haben insbesondere folgende Aufgaben:
 a) Protokollführung bei den Instanzen, denen sie zugewiesen sind;
-b) Redaktion der Urteile, Beschlüsse und Verfügungen, bei deren Erlass
-sie als Protokollführerin oder Protokollführer mitgewirkt haben;
-c) Überwachung der Ausfertigung und Zustellung der Urteile, Beschlüsse und Verfügungen sowie Nachführung der Geschäftskontrolle.
+b) * Redaktion der Entscheide und Verfügungen, bei deren Erlass sie als
+Protokollführerin oder Protokollführer mitgewirkt haben;
+c) * Überwachung der Ausfertigung und Zustellung der Entscheide und
+Verfügungen sowie Nachführung der Geschäftskontrolle.
 § 11
 Sekretariat
 1
@@ -217,13 +211,13 @@ Unterschriftsberechtigung
 Die Präsidentin oder der Präsident und die Vorsteherin oder der Vorsteher
 der Kanzlei unterzeichnen Beschlüsse des Plenums und der Geschäftsleitung gemeinsam.
 2
-Die Abteilungspräsidentin oder der Abteilungspräsident und die Gerichtsschreiberin oder der Gerichtsschreiber unterzeichnen Urteile und Beschlüsse der Abteilung gemeinsam.
+Die Abteilungspräsidentin oder der Abteilungspräsident und die Gerichtsschreiberin oder der Gerichtsschreiber unterzeichnen Entscheide der Abteilung gemeinsam. *
 3
 Die Abteilungspräsidentin oder der Abteilungspräsident bzw. die Referentin oder der Referent bzw. die Einzelrichterin oder der Einzelrichter oder in
 deren bzw. dessen Auftrag die Gerichtsschreiberin oder der Gerichtsschreiber unterzeichnet verfahrensleitende Verfügungen einzeln.
 4
 Die Einzelrichterin oder der Einzelrichter unterzeichnet ihre bzw. seine
-Urteile und Verfügungen einzeln.
+Entscheide und Verfügungen einzeln. *
 5
 Protokolle werden von der protokollführenden Person einzeln unterzeichnet, soweit die Prozessordnungen nichts anderes vorsehen.
 6
@@ -232,31 +226,24 @@ gelangen die Regelungen im Finanzhaushaltgesetz und in der Verordnung
 des Obergerichts über die Zeichnungs- und Anweisungsberechtigung in der
 Zivil- und Strafrechtspflege zur Anwendung. Diese Regelungen gehen der
 Geschäftsordnung vor.
-
-5
-
-161.111
 § 13
 Stellvertretungen
 1
 Die Abteilungen regeln die Stellvertretungen für die Abteilungs- und Einzelrichterfälle sowie für die Gerichtsschreiberinnen und Gerichtsschreiber.
-§ 14
-Aufhebung bisherigen Rechts
-1
-Mit dem In-Kraft-Treten dieser Geschäftsordnung wird die Geschäftsordnung des Kantonsgerichts vom 28. August 20001) aufgehoben.
-§ 15
-In-Kraft-Treten
-1
-Diese Geschäftsordnung tritt unter dem Vorbehalt der Genehmigung durch
-den Kantonsrat am 1. Januar 2011 in Kraft.
 
-Vom Kantonsrat genehmigt am 25. November 2010.
+5
 
-1)
+161.111
 
 6
 
-GS 26, 198
+§ 14 *
+
+…
+
+§ 15 *
+
+…
 
 161.111
 
@@ -281,6 +268,23 @@ Beschluss
 19.03.2012
 19.03.2012
 19.03.2012
+26.06.2017
+26.06.2017
+26.06.2017
+26.06.2017
+26.06.2017
+26.06.2017
+26.06.2017
+26.06.2017
+26.06.2017
+26.06.2017
+26.06.2017
+26.06.2017
+26.06.2017
+26.06.2017
+26.06.2017
+26.06.2017
+26.06.2017
 
 Inkrafttreten
 01.01.2011
@@ -302,6 +306,23 @@ Inkrafttreten
 08.09.2012
 08.09.2012
 08.09.2012
+16.06.2018
+16.06.2018
+16.06.2018
+16.06.2018
+16.06.2018
+16.06.2018
+16.06.2018
+16.06.2018
+16.06.2018
+16.06.2018
+16.06.2018
+16.06.2018
+16.06.2018
+16.06.2018
+16.06.2018
+16.06.2018
+16.06.2018
 
 Element
 Erlass
@@ -323,6 +344,23 @@ Erlass
 § 6 Abs. 1, g)
 § 6 Abs. 1, h)
 § 6 Abs. 2
+§ 2 Abs. 1, b)
+§ 2 Abs. 1, j)
+§ 2 Abs. 1, k)
+§ 4 Abs. 1
+§ 4 Abs. 4
+§ 4 Abs. 5
+§ 4 Abs. 6
+§ 4 Abs. 7
+§5
+§ 5 Abs. 1
+§ 5 Abs. 2
+§ 7 Abs. 1, a)
+§ 9 Abs. 1, h)
+§ 10 Abs. 1, b)
+§ 10 Abs. 1, c)
+§ 12 Abs. 2
+§ 12 Abs. 4
 
 Änderung
 Erstfassung
@@ -344,6 +382,23 @@ geändert
 geändert
 eingefügt
 eingefügt
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 
 GS Fundstelle
 GS 30, 723
@@ -365,8 +420,48 @@ GS 31, 611
 GS 31, 611
 GS 31, 611
 GS 31, 611
+GS 2018/018
+GS 2018/018
+GS 2018/018
+GS 2018/018
+GS 2018/018
+GS 2018/018
+GS 2018/018
+GS 2018/018
+GS 2018/018
+GS 2018/018
+GS 2018/018
+GS 2018/018
+GS 2018/018
+GS 2018/018
+GS 2018/018
+GS 2018/018
+GS 2018/018
 
 7
+
+161.111
+Beschluss
+26.06.2017
+26.06.2017
+
+8
+
+Inkrafttreten
+16.06.2018
+16.06.2018
+
+Element
+§ 14
+§ 15
+
+Änderung
+aufgehoben
+aufgehoben
+
+GS Fundstelle
+GS 2018/018
+GS 2018/018
 
 161.111
 
@@ -374,106 +469,214 @@ GS 31, 611
 Element
 Erlass
 § 2 Abs. 1, b)
+§ 2 Abs. 1, b)
 § 2 Abs. 1, e)
 § 2 Abs. 1, i)
 § 2 Abs. 1, j)
+§ 2 Abs. 1, j)
+§ 2 Abs. 1, k)
 § 2 Abs. 1, k)
 § 2 Abs. 2
 § 2 Abs. 3
 § 2 Abs. 4
 § 4 Abs. 1
+§ 4 Abs. 1
 § 4 Abs. 3
 § 4 Abs. 4
+§ 4 Abs. 4
+§ 4 Abs. 5
 § 4 Abs. 5
 § 4 Abs. 6
+§ 4 Abs. 6
 § 4 Abs. 7
+§ 4 Abs. 7
+§5
 § 5 Abs. 1
+§ 5 Abs. 1
+§ 5 Abs. 2
 § 6 Abs. 1, g)
 § 6 Abs. 1, h)
 § 6 Abs. 2
-
-8
+§ 7 Abs. 1, a)
+§ 9 Abs. 1, h)
+§ 10 Abs. 1, b)
+§ 10 Abs. 1, c)
+§ 12 Abs. 2
+§ 12 Abs. 4
 
 Beschluss
 06.09.2010
 19.03.2012
+26.06.2017
+19.03.2012
+19.03.2012
+19.03.2012
+26.06.2017
+19.03.2012
+26.06.2017
 19.03.2012
 19.03.2012
 19.03.2012
 19.03.2012
+26.06.2017
+19.03.2012
+19.03.2012
+26.06.2017
+19.03.2012
+26.06.2017
+19.03.2012
+26.06.2017
+19.03.2012
+26.06.2017
+26.06.2017
+19.03.2012
+26.06.2017
+26.06.2017
 19.03.2012
 19.03.2012
 19.03.2012
-19.03.2012
-19.03.2012
-19.03.2012
-19.03.2012
-19.03.2012
-19.03.2012
-19.03.2012
-19.03.2012
-19.03.2012
-19.03.2012
+26.06.2017
+26.06.2017
+26.06.2017
+26.06.2017
+26.06.2017
+26.06.2017
 
 Inkrafttreten
 01.01.2011
 08.09.2012
+16.06.2018
+08.09.2012
+08.09.2012
+08.09.2012
+16.06.2018
+08.09.2012
+16.06.2018
 08.09.2012
 08.09.2012
 08.09.2012
 08.09.2012
+16.06.2018
+08.09.2012
+08.09.2012
+16.06.2018
+08.09.2012
+16.06.2018
+08.09.2012
+16.06.2018
+08.09.2012
+16.06.2018
+16.06.2018
+08.09.2012
+16.06.2018
+16.06.2018
 08.09.2012
 08.09.2012
 08.09.2012
-08.09.2012
-08.09.2012
-08.09.2012
-08.09.2012
-08.09.2012
-08.09.2012
-08.09.2012
-08.09.2012
-08.09.2012
-08.09.2012
+16.06.2018
+16.06.2018
+16.06.2018
+16.06.2018
+16.06.2018
+16.06.2018
 
 Änderung
 Erstfassung
 geändert
 geändert
 geändert
+geändert
 eingefügt
+geändert
 eingefügt
+aufgehoben
 geändert
 eingefügt
 eingefügt
 geändert
 geändert
 geändert
+geändert
+geändert
 eingefügt
+geändert
 eingefügt
+aufgehoben
 eingefügt
+aufgehoben
+Titel geändert
+geändert
+geändert
 geändert
 geändert
 eingefügt
 eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 
 GS Fundstelle
 GS 30, 723
 GS 31, 611
+GS 2018/018
+GS 31, 611
+GS 31, 611
+GS 31, 611
+GS 2018/018
+GS 31, 611
+GS 2018/018
 GS 31, 611
 GS 31, 611
 GS 31, 611
 GS 31, 611
+GS 2018/018
+GS 31, 611
+GS 31, 611
+GS 2018/018
+GS 31, 611
+GS 2018/018
+GS 31, 611
+GS 2018/018
+GS 31, 611
+GS 2018/018
+GS 2018/018
+GS 31, 611
+GS 2018/018
+GS 2018/018
 GS 31, 611
 GS 31, 611
 GS 31, 611
-GS 31, 611
-GS 31, 611
-GS 31, 611
-GS 31, 611
-GS 31, 611
-GS 31, 611
-GS 31, 611
-GS 31, 611
-GS 31, 611
-GS 31, 611
+GS 2018/018
+GS 2018/018
+GS 2018/018
+GS 2018/018
+GS 2018/018
+GS 2018/018
+
+9
+
+161.111
+Element
+§ 14
+§ 15
+
+10
+
+Beschluss
+26.06.2017
+26.06.2017
+
+Inkrafttreten
+16.06.2018
+16.06.2018
+
+Änderung
+aufgehoben
+aufgehoben
+
+GS Fundstelle
+GS 2018/018
+GS 2018/018
