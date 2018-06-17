@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "433.14"
 title: "Verordnung über die Zulassungsbeschränkung an der Pädagogischen Hochschule Freiburg für das Schuljahr 2018/19"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/32250/de"
+version: "2018-06-18"
+source: "https://www.lexfind.ch/tolv/32252/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6616"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 Verordnung über die Zulassungsbeschränkung an der
 Pädagogischen Hochschule Freiburg für das Schuljahr
 2018/19
-vom 13.11.2017 (Fassung in Kraft getreten am 01.01.2018)
+vom 13.11.2017 (Fassung in Kraft getreten am 18.06.2018)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf das Gesetz vom 21. Mai 2015 über die Pädagogische Hochschule Freiburg;
@@ -25,9 +25,9 @@ beide Abteilungen auf 150 Studierende, nämlich 100 in der französischsprachige
 dann anbieten, wenn ihre Aufnahmekapazität nicht überschritten wird. Diese richtet sich im Allgemeinen nach den verfügbaren Praktikumsplätzen in
 den Schulen, dem Betreuungsverhältnis für den Unterricht in Gruppen, dem
 Mentorat und der Praktikumsbetreuung sowie nach den verfügbaren Hörsälen.
-Da sich die Aufnahmekapazität und das Betreuungsverhältnis gegenüber
-dem Vorjahr nicht geändert haben, wird die Aufnahmebeschränkung für das
-Schuljahr 2018/19 für beide sprachlichen Abteilungen beibehalten.
+Angesichts der zunehmenden Schwierigkeiten bei der Rekrutierung von
+Lehrpersonen für die französischsprachigen Primarschulen und der stärkeren Zunahme der Schülerzahlen in den kommenden Jahren wird die Aufnahmekapazität in der französischsprachigen Abteilung für das Schuljahr
+2018/19 um 10 Plätze erhöht.
 Auf Antrag der Direktion für Erziehung, Kultur und Sport,
 
 beschliesst:
@@ -40,7 +40,6 @@ Aufnahme in die Grundausbildung der Pädagogischen Hochschule Freiburg.
 2
 In ihr wird für das Schuljahr 2018/19 die Zulassungsbeschränkung zum
 Studium, die sich auf ein selektives Aufnahmeverfahren stützt, geregelt.
-
 1
 
 433.14
@@ -48,7 +47,7 @@ Art. 2
 Aufnahmekapazität
 1
 Die maximale Aufnahmekapazität beträgt in der französischsprachigen
-Abteilung 100 Plätze und in der deutschsprachigen Abteilung 50 Plätze.
+Abteilung 110 Plätze und in der deutschsprachigen Abteilung 50 Plätze.
 Art. 3
 Selektionskriterien
 1
@@ -84,29 +83,53 @@ Diese Verordnung tritt am 1. Januar 2018 in Kraft.
 Änderungstabelle – Nach Beschlussdatum
 Beschluss
 13.11.2017
+18.06.2018
+18.06.2018
 
 Berührtes Element
 Erlass
+Ingress
+Art. 2 Abs. 1
 
 Änderungstyp
 Grunderlass
+geändert
+geändert
 
-Inkrafttreten Quelle (ASF seit 2002)
+Inkrafttreten
 01.01.2018
+18.06.2018
+18.06.2018
+
+Quelle (ASF seit 2002)
 2017_092
+2018_040
+2018_040
+
+Inkrafttreten
+01.01.2018
+18.06.2018
+18.06.2018
+
+Quelle (ASF seit 2002)
+2017_092
+2018_040
+2018_040
 
 Änderungstabelle – Nach Artikel
 Berührtes Element
 Erlass
+Ingress
+Art. 2 Abs. 1
 
 Änderungstyp
 Grunderlass
+geändert
+geändert
 
 Beschluss
 13.11.2017
+18.06.2018
+18.06.2018
 
 3
-
-Inkrafttreten Quelle (ASF seit 2002)
-01.01.2018
-2017_092
