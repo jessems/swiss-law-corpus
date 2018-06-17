@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "433.14"
 title: "Verordnung über die Zulassungsbeschränkung an der Pädagogischen Hochschule Freiburg für das Schuljahr 2018/19"
 lang: "fr"
-version: "2018-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/433.14/versions/5218/show_as_json"
+version: "2018-06-18"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/433.14/versions/5504/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6616"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ordonnance limitant le nombre d'admissions à la Haute Ecole pédagogique Fribourg pour l'année académique 2018/19
 
-du 13.11.2017 (version entrée en vigueur le 01.01.2018)
+du 13.11.2017 (version entrée en vigueur le 18.06.2018)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -25,7 +25,7 @@ Considérant:
 
 Durant l'année académique 2017/18, le Conseil d'Etat a limité le nombre d'admissions à 150, soit 100 places en section de langue française et 50 places en section de langue allemande, en raison du fait que la Haute Ecole pédagogique Fribourg (HEP-PH FR) ne pouvait assurer une formation de qualité que dans les limites de sa capacité d'accueil, restreinte principalement en fonction des places de stage disponibles dans les écoles, de l'encadrement pour l'enseignement en groupes, du mentorat et du suivi des stages ainsi que de la disponibilité des locaux de cours.
 
-Etant donné que la capacité d'accueil et les conditions d'encadrement des étudiants et étudiantes restent inchangées par rapport à l'année précédente, il convient que la limitation d'admission soit maintenue pour l'année académique 2018/19, et cela pour les deux sections linguistiques.
+Vu les difficultés croissantes de recrutement du personnel enseignant primaire francophone et dans la perspective d'une augmentation plus importante des effectifs dans les années à venir, il convient que la capacité d'accueil en section de langue française soit augmentée de 10 places pour l'année académique 2018/19.
 
 Sur la proposition de la Direction de l'instruction publique, de la culture et du sport,
 
@@ -39,7 +39,7 @@ Arrête:
 
 ###### Art. 2 Capacité d'accueil
 
-<sup>1</sup> La capacité d'accueil maximale est fixée à 100 places en section de langue française et à 50 places en section de langue allemande.
+<sup>1</sup> La capacité d'accueil maximale est fixée à 110 places en section de langue française et à 50 places en section de langue allemande.
 
 ###### Art. 3 Critères de sélection
 
@@ -69,9 +69,13 @@ Arrête:
 | Adoption | Elément touché | Type de modification | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | 13.11.2017 | Acte | acte de base | 01.01.2018 | 2017_092 |
+| 18.06.2018 | Préambule | modifié | 18.06.2018 | 2018_040 |
+| 18.06.2018 | Art. 2 al. 1 | modifié | 18.06.2018 | 2018_040 |
 
 # Tableau des modifications – Par article
 
 | Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | Acte | acte de base | 13.11.2017 | 01.01.2018 | 2017_092 |
+| Préambule | modifié | 18.06.2018 | 18.06.2018 | 2018_040 |
+| Art. 2 al. 1 | modifié | 18.06.2018 | 18.06.2018 | 2018_040 |
