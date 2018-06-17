@@ -4,29 +4,29 @@ sr: "0.518.61"
 eli: "https://fedlex.data.admin.ch/eli/cc/2015/93"
 title: "Trattato del 2 aprile 2013 sul commercio delle armi"
 lang: "it"
-version: "2016-11-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/93/20161109/it/pdf-a/fedlex-data-admin-ch-eli-cc-2015-93-20161109-it-pdf-a.pdf"
+version: "2018-06-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/93/20180618/it/pdf-a/fedlex-data-admin-ch-eli-cc-2015-93-20180618-it-pdf-a.pdf"
 format: "pdf"
 ---
 
-Traduzione1
+Traduzione
 
 0.518.61
 
 Trattato sul commercio delle armi
 Concluso a New York il 2 aprile 2013
-Approvato dall’Assemblea federale il 26 settembre 20142
+Approvato dall’Assemblea federale il 26 settembre 20141
 Strumento di ratifica depositato dalla Svizzera il 30 gennaio 2015
 Applicazione provvisoria degli articoli 6 e 7 da parte della Svizzera a partire dal
 30 gennaio 2015
 Entrato in vigore per la Svizzera il 30 aprile 2015
 
-(Stato 9 novembre 2016)
+(Stato 18 giugno 2018)
 
 Preambolo
 Gli Stati Parte al presente Trattato,
 guidati dalle finalità e dai principi dello Statuto delle Nazioni Unite del 26 giugno
-19453;
+19452;
 richiamando l’articolo 26 dello Statuto delle Nazioni Unite, che cerca di promuovere
 lo stabilimento ed il mantenimento della pace e della sicurezza internazionale col
 minimo dispendio di risorse umane ed economiche mondiali per gli armamenti;
@@ -44,16 +44,15 @@ richiamando le Linee Guida della Commissione per il Disarmo delle Nazioni Unite
 sul trasferimento delle armi, adottate dall’Assemblea Generale con la Risoluzione 46/36H del 6 dicembre 1991;
 prendendo nota del contributo fornito dal Programma d’azione delle Nazioni Unite
 per prevenire, combattere e sradicare il commercio illecito di armi leggere e di
-piccolo calibro in tutti i suoi aspetti, dal Protocollo addizionale del 31 maggio 20014
+piccolo calibro in tutti i suoi aspetti, dal Protocollo addizionale del 31 maggio 20013
+contro la criminalità organizzata transnazionale per prevenire, reprimere e punire la
 
 RU 2015 595; FF 2014 1425
 1
-Dal testo originale francese.
-2
 RU 2015 593
-3
+2
 RS 0.120
-4
+3
 RS 0.311.544
 
 1
@@ -62,9 +61,8 @@ RS 0.311.544
 
 Protezione delle vittime della guerra
 
-contro la criminalità organizzata transnazionale per prevenire, reprimere e punire la
 fabbricazione e il traffico illeciti di armi da fuoco, loro parti, elementi e munizioni,
-che integra la Convenzione delle Nazioni Unite del 15 novembre 20005 contro la
+che integra la Convenzione delle Nazioni Unite del 15 novembre 20004 contro la
 criminalità organizzata transnazionale, e dello Strumento internazionale volto a
 consentire agli Stati di identificare e rintracciare, in modo tempestivo e affidabile,
 armi leggere e di piccolo calibro illegali;
@@ -91,7 +89,7 @@ evidenziando l’auspicio di raggiungere un’adesione universale al presente Tr
 determinati ad agire secondo i seguenti principi:
 Principi:
 
-5
+4
 
 2
 
@@ -109,6 +107,7 @@ Unite,
 –
 
 l’astensione nelle relazioni internazionali dalla minaccia o dall’uso della forza, sia contro l’integrità territoriale o l’indipendenza politica di ogni Stato,
+
 RS 0.311.54
 
 Commercio delle armi. Tratt.
@@ -125,7 +124,7 @@ delle Nazioni Unite,
 –
 
 il rispetto e la garanzia del rispetto del diritto internazionale umanitario ai
-sensi, tra l’altro, delle Convenzioni di Ginevra del 19496, e il rispetto e la
+sensi, tra l’altro, delle Convenzioni di Ginevra del 19495, e il rispetto e la
 garanzia del rispetto dei diritti umani ai sensi, tra l’altro, dello Statuto delle
 Nazioni Unite e della Dichiarazione Universale dei Diritti Umani,
 
@@ -163,7 +162,7 @@ prevenire ed eradicare il commercio illecito di armi convenzionali e prevenire l
 al fine di:
 –
 
-6
+5
 
 contribuire alla pace, alla sicurezza e alla stabilità internazionali e regionali,
 
@@ -724,7 +723,7 @@ Fatto a New York, il 2 aprile 2013.
 
 Protezione delle vittime della guerra
 
-Campo d’applicazione il 9 novembre 20167
+Campo d’applicazione il 18 giugno 20186
 Stati partecipanti
 
 Ratifica
@@ -747,7 +746,9 @@ Capo Verde
 Ceca, Repubblica
 Centrafricana, Repubblica
 Ciad
+Cile
 Cipro
+Corea del Sud
 Costa d’Avorio
 Costa Rica
 Croazia
@@ -767,9 +768,6 @@ Grecia
 Grenada
 Guatemala
 Guinea
-Guyana
-Irlanda
-Islanda
 
 19 marzo
 12 agosto
@@ -788,7 +786,9 @@ Islanda
 25 settembre
 7 ottobre
 25 marzo
+18 maggio
 10 maggio
+28 novembre
 26 febbraio
 25 settembre
 2 aprile
@@ -808,11 +808,8 @@ Islanda
 21 ottobre
 12 luglio
 21 ottobre
-4 luglio
-2 aprile
-2 luglio
 
-7
+6
 
 14
 
@@ -835,6 +832,8 @@ Entrata in vigore
 2014
 2015 A
 2015
+2018
+2016
 2016
 2015
 2013
@@ -855,9 +854,6 @@ Entrata in vigore
 2013
 2016
 2014
-2013
-2014
-2013
 
 24 dicembre
 24 dicembre
@@ -876,7 +872,9 @@ Entrata in vigore
 24 dicembre
 5 gennaio
 23 giugno
+16 agosto
 18 agosto
+26 febbraio
 27 maggio
 24 dicembre
 24 dicembre
@@ -896,11 +894,8 @@ Entrata in vigore
 24 dicembre
 10 ottobre
 24 dicembre
-24 dicembre
-24 dicembre
-24 dicembre
 
-RU 2015 595 1291 2733, 2016 423 1747 e 4189.
+RU 2015 595 1291 2733, 2016 423 1747 4189 e 2018 2549.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
 DFAE (www.dfae.admin.ch/trattati).
 
@@ -921,7 +916,9 @@ DFAE (www.dfae.admin.ch/trattati).
 2014
 2016
 2015
+2018
 2016
+2017
 2015
 2014
 2014
@@ -940,23 +937,25 @@ DFAE (www.dfae.admin.ch/trattati).
 2016
 2014
 2016
-2014
-2014
-2014
 2014
 
 0.518.61
 
 Commercio delle armi. Tratt.
 
+Entrata in vigore
+
 Stati partecipanti
 
 Ratifica
 Adesione (A)
 
-Entrata in vigore
-
+Guyana
+Honduras
+Irlanda
+Islanda
 Italia
+Kazakistan*
 Lesotho
 Lettonia
 Liberia
@@ -980,6 +979,7 @@ Nuova Zelanda* b
 Paesi Bassi
 Parte caraibica (Bonaire,
 Sant’Eustachio e Saba)
+Palestina
 Panama
 Paraguay
 Perù
@@ -995,14 +995,13 @@ San Marino
 Seicelle
 Senegal
 Serbia
-Sierra Leone
-Slovacchia
-Slovenia
-Spagna
-Sudafrica
-Svezia
 
+4 luglio
+1° marzo
 2 aprile
+2 luglio
+2 aprile
+8 dicembre
 25 gennaio
 2 aprile
 21 aprile
@@ -1025,7 +1024,12 @@ Svezia
 2 settembre
 18 dicembre
 
+2013
+2017
 2014
+2013
+2014
+2017 A
 2016
 2014
 2015
@@ -1049,6 +1053,11 @@ Svezia
 2014
 
 24 dicembre
+30 maggio
+24 dicembre
+24 dicembre
+24 dicembre
+8 marzo
 24 aprile
 24 dicembre
 20 luglio
@@ -1072,6 +1081,11 @@ Svezia
 14 dicembre
 
 2014
+2017
+2014
+2014
+2014
+2018
 2016
 2014
 2015
@@ -1095,6 +1109,7 @@ Svezia
 2014
 
 18 dicembre
+29 dicembre
 11 febbraio
 9 aprile
 16 febbraio
@@ -1110,14 +1125,9 @@ Svezia
 2 novembre
 25 settembre
 5 dicembre
-12 agosto
-2 aprile
-2 aprile
-2 aprile
-22 dicembre
-16 giugno
 
 2014
+2017 A
 2014
 2015
 2016
@@ -1133,14 +1143,9 @@ Svezia
 2015
 2014
 2014
-2014
-2014
-2014
-2014
-2014
-2014
 
 24 dicembre
+29 marzo
 24 dicembre
 8 luglio
 16 maggio
@@ -1156,14 +1161,9 @@ Svezia
 31 gennaio
 24 dicembre
 24 dicembre
-24 dicembre
-24 dicembre
-24 dicembre
-24 dicembre
-24 dicembre
-24 dicembre
 
 2014
+2018
 2014
 2015
 2016
@@ -1177,12 +1177,6 @@ Svezia
 2014
 2015
 2016
-2014
-2014
-2014
-2014
-2014
-2014
 2014
 2014
 15
@@ -1196,6 +1190,12 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Sierra Leone
+Slovacchia
+Slovenia
+Spagna
+Sudafrica
+Svezia
 Svizzera*
 Togo
 Trinidad e Tobago
@@ -1204,6 +1204,12 @@ Ungheria
 Uruguay
 Zambia
 
+12 agosto
+2 aprile
+2 aprile
+2 aprile
+22 dicembre
+16 giugno
 30 gennaio
 8 ottobre
 25 settembre
@@ -1219,6 +1225,12 @@ b
 
 Entrata in vigore
 
+2014
+2014
+2014
+2014
+2014
+2014
 2015
 2015
 2013
@@ -1227,6 +1239,12 @@ Entrata in vigore
 2014
 2016
 
+24 dicembre
+24 dicembre
+24 dicembre
+24 dicembre
+24 dicembre
+24 dicembre
 30 aprile
 6 gennaio
 24 dicembre
@@ -1235,6 +1253,12 @@ Entrata in vigore
 24 dicembre
 18 agosto
 
+2014
+2014
+2014
+2014
+2014
+2014
 2015
 2016
 2014
@@ -1244,11 +1268,10 @@ Entrata in vigore
 2016
 
 Riserve e dichiarazioni.
-Le riserve e dichiarazioni non sono pubblicate nella RU, ad eccezione di quelle della
-Svizzera. I testi francese e inglese potranno essere consultati sul sito Internet
-dell’Organizzazione delle Nazioni Unite: http://treaties.un.org o essere ottenuti presso la
-Direzione del diritto internazionale pubblico (DDIP), Sezione trattati internazionali,
-3003 Berna.
+Le riserve e le dichiarazioni non sono pubblicate nella RU, eccetto quelle della Svizzera.
+Il testo, in francese e inglese, può essere consultato sul sito Internet dell’Organizzazione
+delle Nazioni Unite: http://treaties.un.org/ oppure ottenuto presso la Direzione del diritto
+internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
 Il Trattato non si applica alle Isole Färöer e alla Groenlandia.
 Il Trattato non si applica al Tokélau.
 
@@ -1268,19 +1291,18 @@ Dichiarazione ad art. 6 par. 3
 La Svizzera ritiene che la frase «gravi violazioni delle Convenzioni di Ginevra del
 1949, attacchi diretti a obiettivi o soggetti civili protetti in quanto tali o altri crimini
 di guerra definiti come tali dagli accordi internazionali di cui lo Stato è parte»
-dell’articolo 6 paragrafo 3 si riferisce ad atti commessi sia in conflitti armati internazionali che in conflitti armati non internazionali, e include in particolare le violazioni
-gravi di cui all’articolo 3 comune alle Convenzioni di Ginevra del 1949 e i crimini di
-
 16
 
 Commercio delle armi. Tratt.
 
 0.518.61
 
+dell’articolo 6 paragrafo 3 si riferisce ad atti commessi sia in conflitti armati internazionali che in conflitti armati non internazionali, e include in particolare le violazioni
+gravi di cui all’articolo 3 comune alle Convenzioni di Ginevra del 1949 e i crimini di
 guerra descritti come tali da altri accordi di cui gli Stati sono parte: la Convenzione
-IV dell’Aja del 19078 e il relativo regolamento, i protocolli aggiuntivi del 19779 alle
+IV dell’Aja del 19077 e il relativo regolamento, i protocolli aggiuntivi del 19778 alle
 Convenzioni di Ginevra e lo Statuto di Roma della Corte penale internazionale del
-199810.
+19989.
 Dichiarazione ad art. 6 par. 3
 La Svizzera ritiene che il termine «conoscenza» dell’articolo 6 paragrafo 3 – tenuto
 conto dell’oggetto e dell’obiettivo del presente Trattato e secondo il significato
@@ -1299,12 +1321,12 @@ controversia di diritto privato, il presente Trattato non venga invocato come mo
 per dichiarare nulli accordi internazionali di cooperazione esistenti o futuri in materia di difesa tra gli Stati Parte. Di conseguenza, il presente Trattato rimane valido per
 ogni Stato Parte indipendentemente dagli obblighi derivanti da un eventuale accordo
 di cooperazione in materia di difesa, conformemente alla Convenzione di Vienna del
-196911 sul diritto dei trattati.
+196910 sul diritto dei trattati.
 
+7
 8
 9
 10
-11
 
 RS 0.515.112
 RS 0.518.521; 0.518.522; 0.518.523
