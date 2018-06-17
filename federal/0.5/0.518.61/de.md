@@ -4,31 +4,31 @@ sr: "0.518.61"
 eli: "https://fedlex.data.admin.ch/eli/cc/2015/93"
 title: "Vertrag vom 2. April 2013 über den Waffenhandel"
 lang: "de"
-version: "2016-11-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/93/20161109/de/pdf-a/fedlex-data-admin-ch-eli-cc-2015-93-20161109-de-pdf-a.pdf"
+version: "2018-06-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/93/20180618/de/pdf-a/fedlex-data-admin-ch-eli-cc-2015-93-20180618-de-pdf-a.pdf"
 format: "pdf"
 ---
 
-Übersetzung1
+Übersetzung
 
 0.518.61
 
 Vertrag über den Waffenhandel
 Abgeschlossen in New York am 2. April 2013
-Von der Bundesversammlung genehmigt am 26. September 20142
+Von der Bundesversammlung genehmigt am 26. September 20141
 Schweizerische Ratifikationsurkunde hinterlegt am 30. Januar 2015
 Vorläufige Anwendung von Artikel 6 und 7 durch die Schweiz ab dem 30. Januar 2015
 In Kraft getreten für die Schweiz am 30. April 2015
 
-(Stand am 9. November 2016)
+(Stand am 18. Juni 2018)
 
 Präambel
 Die Vertragsstaaten dieses Vertrags,
 geleitet von den Zielen und Grundsätzen der Charta der Vereinten Nationen vom
-26. Juni 19453;
+26. Juni 19452;
 eingedenk des Artikels 26 der Charta der Vereinten Nationen, der darauf abzielt, die
 Herstellung und Wahrung des Weltfriedens und der internationalen Sicherheit so zu
-fördern, dass von den menschlichen und wirtschaftlichen Ressourcen4 der Welt
+fördern, dass von den menschlichen und wirtschaftlichen Ressourcen3 der Welt
 möglichst wenig für Rüstungszwecke abgezweigt wird;
 unter Hervorhebung der Notwendigkeit, den unerlaubten Handel mit konventionellen Waffen zu verhüten und zu beseitigen und deren Umleitung auf den illegalen
 Markt oder für nicht genehmigte Endverwendung und Endverwender, einschliesslich
@@ -44,15 +44,15 @@ miteinander verflochten sind und einander gegenseitig verstärken;
 eingedenk der von der Abrüstungskommission der Vereinten Nationen aufgestellten
 Leitlinien für internationale Waffentransfers im Sinne der Resolution 46/36 H der
 Generalversammlung vom 6. Dezember 1991;
+in Anbetracht des Beitrags des Aktionsprogramms der Vereinten Nationen zur
+Verhütung, Bekämpfung und Beseitigung des unerlaubten Handels mit Kleinwaffen
 
 AS 2015 595; BBl 2014 1541
 1
-Übersetzung des französischen Originaltextes.
-2
 AS 2015 593
-3
+2
 SR 0.120
-4
+3
 Deutschland (D): Hilfsquellen
 
 1
@@ -61,13 +61,11 @@ Deutschland (D): Hilfsquellen
 
 Schutz der Kriegsopfer
 
-in Anbetracht des Beitrags des Aktionsprogramms der Vereinten Nationen zur
-Verhütung, Bekämpfung und Beseitigung des unerlaubten Handels mit Kleinwaffen
-und leichten Waffen unter allen Aspekten, des Zusatzprotokolls vom 31. Mai 20015
+und leichten Waffen unter allen Aspekten, des Zusatzprotokolls vom 31. Mai 20014
 gegen die unerlaubte Herstellung von Schusswaffen dazugehörigen Teilen und
-Komponenten und Munition und gegen den unerlaubten Handel damit zum Übereinkommen der Vereinten Nationen vom 15. November 20006 gegen die grenzüberschreitende organisierte Kriminalität7 wie auch des Internationalen Instruments zur
+Komponenten und Munition und gegen den unerlaubten Handel damit zum Übereinkommen der Vereinten Nationen vom 15. November 20005 gegen die grenzüberschreitende organisierte Kriminalität6 wie auch des Internationalen Instruments zur
 raschen und verlässlichen Identifikation und Rückverfolgung illegaler Kleinwaffen
-und leichter Waffen8;
+und leichter Waffen7;
 in Erkenntnis der Auswirkungen des unerlaubten und ungeregelten Handels mit
 konventionellen Waffen auf die Sicherheit sowie seiner sozialen, wirtschaftlichen
 und humanitären Auswirkungen;
@@ -89,12 +87,12 @@ können, das Bewusstsein für Ziel und Zweck dieses Vertrags zu schärfen und se
 Durchführung zu unterstützen;
 in der Erkenntnis, dass die Regelung des internationalen Handels mit konventionellen Waffen und die Verhütung ihrer Umleitung nicht die internationale Zusammenarbeit und den rechtmässigen Handel mit Material, Ausrüstung und Technologie für
 friedliche Zwecke behindern sollen;
-
+nachdrücklich darauf hinweisend, dass es wünschenswert ist, die weltweite Befolgung dieses Vertrags zu erreichen;
+4
 5
 6
-7
 
-8
+7
 
 2
 
@@ -105,11 +103,10 @@ Komponenten und Munition sowie gegen den unerlaubten Handel damit zum Übereinko
 D: des Internationalen Rechtsinstruments zur Ermöglichung der rechtzeitigen und zuverlässigen Identifikation und Rückverfolgung illegaler Kleinwaffen und leichter Waffen
 durch die Staaten
 
-Vertrag über den Waffenhandel
+Waffenhandel. Vertrag
 
 0.518.61
 
-nachdrücklich darauf hinweisend, dass es wünschenswert ist, die weltweite Befolgung dieses Vertrags zu erreichen;
 entschlossen, nach den folgenden Grundsätzen zu handeln:
 Grundsätze:
 –
@@ -135,7 +132,7 @@ Zuständigkeit eines Staates gehören (nach Art. 2 Abs. 7 der Charta der Vereint
 
 –
 
-die Einhaltung und die Durchsetzung der Einhaltung des humanitären Völkerrechts unter anderem nach den Genfer Abkommen von 19499 sowie die
+die Einhaltung und die Durchsetzung der Einhaltung des humanitären Völkerrechts unter anderem nach den Genfer Abkommen von 19498 sowie die
 Achtung und die Durchsetzung der Achtung vor den Menschenrechten unter
 anderem nach der Charta der Vereinten Nationen und der Allgemeinen Erklärung der Menschenrechte,
 
@@ -157,20 +154,22 @@ die Durchführung dieses Vertrags in einer einheitlichen, objektiven und
 nichtdiskriminierenden Art und Weise,
 sind wie folgt übereingekommen:
 
-9
+Art. 1
+
+Ziel und Zweck
+
+Ziel dieses Vertrags ist es:
+
+8
 
 SR 0.518.12; 0.518.23; 0.518.42; 0.518.51
 
 3
 
 0.518.61
-Art. 1
 
 Schutz der Kriegsopfer
 
-Ziel und Zweck
-
-Ziel dieses Vertrags ist es:
 –
 
 die höchstmöglichen gemeinsamen internationalen Normen für die Regelung
@@ -229,7 +228,7 @@ Kriegsschiffe;
 g)
 
 Flugkörper mit Sprengwirkung und Abschussgeräte für Flugkörper mit
-Sprengwirkung10;
+Sprengwirkung9;
 
 h)
 
@@ -240,25 +239,24 @@ Handels die Ausfuhr, die Einfuhr, die Durchfuhr, die Umladung und die Vermittlun
 3. Dieser Vertrag findet keine Anwendung auf den internationalen Transport konventioneller Waffen durch einen Vertragsstaat selbst oder in seinem Namen zur
 eigenen Verwendung, vorausgesetzt, die konventionellen Waffen verbleiben im
 Eigentum dieses Vertragsstaats.
-
-10
-
-4
-
-D: Flugkörper und Abschussgeräte für Flugkörper
-
-Vertrag über den Waffenhandel
-
 Art. 3
-
-0.518.61
 
 Munition
 
 Jeder Vertragsstaat schafft und unterhält ein nationales Kontrollsystem zur Regelung
 der Ausfuhr von Munition, die von den konventionellen Waffen im Sinne des Artikels 2 Absatz 1 abgefeuert, abgeschossen oder ausgebracht wird, und wendet die
 Artikel 6 und 7 vor Genehmigung der Ausfuhr dieser Munition an.
+9
+
+4
+
+D: Flugkörper und Abschussgeräte für Flugkörper
+
+Waffenhandel. Vertrag
+
 Art. 4
+
+0.518.61
 
 Teile und Komponenten
 
@@ -275,8 +273,8 @@ Allgemeine Durchführung
 nichtdiskriminierenden Art und Weise durch und ist sich dabei der in diesem Vertrag genannten Grundsätze bewusst.
 2. Jeder Vertragsstaat schafft und unterhält ein nationales Kontrollsystem einschliesslich einer nationalen Kontrollliste, um diesen Vertrag durchzuführen.
 3. Jeder Vertragsstaat wird ermutigt, diesen Vertrag auf die grösstmögliche Bandbreite konventioneller Waffen anzuwenden. Nationale Begriffsbestimmungen der in
-Artikel 2 Absatz 1 Buchstaben a–g bezeichneten Kategorien dürfen keinen engeren11 Bedeutungsumfang haben als die zum Zeitpunkt des Inkrafttretens dieses
-Vertrags im Register der Vereinten Nationen für konventionelle Waffen verwendeten Beschreibungen. Was die in Artikel 2 Absatz 1 Buchstabe h bezeichnete Kategorie anbelangt, so dürfen nationale Begriffsbestimmungen keinen engeren12 Bedeutungsumfang haben als die zum Zeitpunkt des Inkrafttretens dieses Vertrags in
+Artikel 2 Absatz 1 Buchstaben a–g bezeichneten Kategorien dürfen keinen engeren10 Bedeutungsumfang haben als die zum Zeitpunkt des Inkrafttretens dieses
+Vertrags im Register der Vereinten Nationen für konventionelle Waffen verwendeten Beschreibungen. Was die in Artikel 2 Absatz 1 Buchstabe h bezeichnete Kategorie anbelangt, so dürfen nationale Begriffsbestimmungen keinen engeren11 Bedeutungsumfang haben als die zum Zeitpunkt des Inkrafttretens dieses Vertrags in
 einschlägigen Instrumenten der Vereinten Nationen verwendeten Beschreibungen.
 4. Jeder Vertragsstaat übermittelt dem Sekretariat im Einklang mit seinen innerstaatlichen Gesetzen seine nationale Kontrollliste, die das Sekretariat den anderen
 Vertragsstaaten zur Verfügung stellt. Die Vertragsstaaten werden ermutigt, ihre
@@ -288,8 +286,16 @@ konventionellen Waffen im Sinne des Artikels 2 Absatz 1 und Gütern im Sinne der
 Artikel 3 und 4 geregelt wird.
 6. Jeder Vertragsstaat bestimmt eine oder mehrere nationale Kontaktstellen, um
 Informationen über Angelegenheiten betreffend die Durchführung dieses Vertrags
-auszutauschen. Jeder Vertragsstaat notifiziert dem nach Artikel 18 errichteten Sekre11
-12
+auszutauschen. Jeder Vertragsstaat notifiziert dem nach Artikel 18 errichteten Sekretariat seine nationale(n) Kontaktstelle(n) und hält die entsprechenden Angaben auf
+dem neuesten Stand.
+Art. 6
+
+Verbote
+
+1. Ein Vertragsstaat darf keinerlei Transfer von konventionellen Waffen im Sinne
+des Artikels 2 Absatz 1 oder Gütern im Sinne des Artikels 3 oder 4 genehmigen,
+wenn der Transfer die Verpflichtungen dieses Vertragsstaats aufgrund von Mass10
+11
 
 D: begrenzteren
 D: begrenzteren
@@ -300,15 +306,7 @@ D: begrenzteren
 
 Schutz der Kriegsopfer
 
-tariat seine nationale(n) Kontaktstelle(n) und hält die entsprechenden Angaben auf
-dem neuesten Stand.
-Art. 6
-
-Verbote
-
-1. Ein Vertragsstaat darf keinerlei Transfer von konventionellen Waffen im Sinne
-des Artikels 2 Absatz 1 oder Gütern im Sinne des Artikels 3 oder 4 genehmigen,
-wenn der Transfer die Verpflichtungen dieses Vertragsstaats aufgrund von Massnahmen verletzen würde, die der Sicherheitsrat der Vereinten Nationen nach Kapitel VII der Charta der Vereinten Nationen beschlossen hat, insbesondere Waffenembargos.
+nahmen verletzen würde, die der Sicherheitsrat der Vereinten Nationen nach Kapitel VII der Charta der Vereinten Nationen beschlossen hat, insbesondere Waffenembargos.
 2. Ein Vertragsstaat darf keinerlei Transfer von konventionellen Waffen im Sinne
 des Artikels 2 Absatz 1 oder Gütern im Sinne des Artikels 3 oder 4 genehmigen,
 wenn dieser Transfer die einschlägigen völkerrechtlichen Verpflichtungen dieses
@@ -332,9 +330,6 @@ Vertragsstaat vor Erteilung der Genehmigung für die unter seiner Hoheitsgewalt
 erfolgende Ausfuhr von konventionellen Waffen im Sinne des Artikels 2 Absatz 1
 oder Gütern im Sinne des Artikels 3 oder 4 in Übereinstimmung mit seinem nationalen Kontrollsystem, auf objektive und nichtdiskriminierende Weise und unter Berücksichtigung entscheidungserheblicher Faktoren, einschließlich Informationen, die
 der einführende Staat nach Artikel 8 Absatz 1 zur Verfügung gestellt hat, die Möglichkeit, dass die konventionellen Waffen oder die Güter:
-
-6
-
 a)
 
 zu Frieden und Sicherheit beitragen oder diese untergraben würden;
@@ -347,14 +342,17 @@ ii) eine schwere Verletzung der internationalen Menschenrechtsnormen zu
 begehen oder zu erleichtern,
 iii) eine Handlung vorzunehmen oder zu erleichtern, die nach völkerrechtlichen Übereinkommen oder Protokollen betreffend den Terrorismus,
 deren Vertragspartei der ausführende Staat ist, eine Straftat darstellt,
+iv) eine Handlung vorzunehmen oder zu erleichtern, die nach völkerrechtlichen Übereinkommen oder Protokollen betreffend die grenzüberschreitende organisierte Kriminalität, deren Vertragspartei der ausführende Staat ist, eine Straftat darstellt.
 
-Vertrag über den Waffenhandel
+2. Der ausführende Vertragsstaat prüft auch, ob es Massnahmen gibt, die zur Minderung der in Absatz 1 Buchstaben a und b bezeichneten Risiken ergriffen werden
+könnten, wie zum Beispiel vertrauensbildende Massnahmen oder gemeinsam von
+
+6
+
+Waffenhandel. Vertrag
 
 0.518.61
 
-iv) eine Handlung vorzunehmen oder zu erleichtern, die nach völkerrechtlichen Übereinkommen oder Protokollen betreffend die grenzüberschreitende organisierte Kriminalität, deren Vertragspartei der ausführende Staat ist, eine Straftat darstellt.
-2. Der ausführende Vertragsstaat prüft auch, ob es Massnahmen gibt, die zur Minderung der in Absatz 1 Buchstaben a und b bezeichneten Risiken ergriffen werden
-könnten, wie zum Beispiel vertrauensbildende Massnahmen oder gemeinsam von
 den ausführenden und einführenden Staaten entwickelte und vereinbarte Programme.
 3. Stellt der ausführende Vertragsstaat nach Vornahme dieser Bewertung und Prüfung der verfügbaren Massnahmen zur Risikominderung fest, dass ein überwiegendes Risiko besteht, dass eine der in Absatz 1 genannten negativen Folgen eintritt, so
 darf er die Ausfuhr nicht genehmigen.
@@ -383,13 +381,6 @@ Verfügung gestellt werden, um ihn dabei zu unterstützen, seine nationale Ausfu
 2. Jeder einführende Vertragsstaat ergreift Massnahmen, die es ihm erlauben, unter
 seiner Hoheitsgewalt erfolgende Einfuhren von konventionellen Waffen im Sinne
 des Artikels 2 Absatz 1 bei Bedarf zu regeln. Zu diesen Massnahmen können Einfuhrsysteme gehören.
-
-7
-
-0.518.61
-
-Schutz der Kriegsopfer
-
 3. Jeder einführende Vertragsstaat kann den ausführenden Vertragsstaat um Informationen über anhängige oder erteilte Genehmigungen für Ausfuhren, für die der
 einführende Vertragsstaat das Endbestimmungsland ist, ersuchen.
 Art. 9
@@ -399,6 +390,12 @@ Durchfuhr oder Umladung
 Jeder Vertragsstaat ergreift geeignete Massnahmen, um, wenn dies erforderlich und
 durchführbar ist, die unter seiner Hoheitsgewalt erfolgenden Durchfuhren oder
 Umladungen von konventionellen Waffen im Sinne des Artikels 2 Absatz 1 durch
+7
+
+0.518.61
+
+Schutz der Kriegsopfer
+
 sein beziehungsweise in seinem Hoheitsgebiet in Übereinstimmung mit dem einschlägigen Völkerrecht zu regeln.
 Art. 10
 
@@ -428,16 +425,16 @@ Umleitung des Transfers von konventionellen Waffen im Sinne des Artikels 2 Absat
 4. Deckt ein Vertragsstaat die Umleitung von konventionellen Waffen im Sinne des
 Artikels 2 Absatz 1, die Gegenstand eines Transfers sind beziehungsweise waren,
 auf, so ergreift er im Einklang mit seinen innerstaatlichen Gesetzen und in Übereinstimmung mit dem Völkerrecht geeignete Massnahmen, um dieser Umleitung zu
-begegnen. Zu derartigen Massnahmen kann gehören, dass die möglicherweise be8
-
-Vertrag über den Waffenhandel
-
-0.518.61
-
-troffenen Vertragsstaaten gewarnt werden, dass die umgeleiteten Lieferungen der
+begegnen. Zu derartigen Massnahmen kann gehören, dass die möglicherweise betroffenen Vertragsstaaten gewarnt werden, dass die umgeleiteten Lieferungen der
 betreffenden konventionellen Waffen im Sinne des Artikels 2 Absatz 1 überprüft
 werden und dass Folgemassnahmen in Form von Ermittlungen und Durchsetzungsmassnahmen ergriffen werden.
 5. Um die Umleitung von konventionellen Waffen im Sinne des Artikels 2 Absatz 1, die Gegenstand eines Transfers sind beziehungsweise waren, besser nachvollziehen und verhüten zu können, werden die Vertragsstaaten ermutigt, einschlägige Informationen über wirksame Massnahmen zur Begegnung der Umleitung
+8
+
+Waffenhandel. Vertrag
+
+0.518.61
+
 auszutauschen. Zu diesen Informationen kann Folgendes gehören: Informationen
 über unerlaubte Tätigkeiten einschliesslich der Korruption, über Wege des internationalen unerlaubten Handels, illegale Vermittler, Quellen unerlaubter Lieferungen,
 Verschleierungsmethoden, übliche Versendeorte oder über Bestimmungsorte, die
@@ -471,18 +468,18 @@ Erstbericht über die zur Durchführung dieses Vertrags ergriffenen Massnahmen v
 hierzu gehören innerstaatliche Gesetze, nationale Kontrolllisten und sonstige Vorschriften und Verwaltungsmassnahmen. Jeder Vertragsstaat berichtet dem Sekretariat zum geeigneten Zeitpunkt über neue Massnahmen, die zur Durchführung dieses
 Vertrags ergriffen wurden. Die Berichte werden durch das Sekretariat zur Verfügung
 gestellt und an die Vertragsstaaten verteilt.
-9
-
-0.518.61
-
-Schutz der Kriegsopfer
-
 2. Die Vertragsstaaten werden ermutigt, den anderen Vertragsstaaten über das
 Sekretariat von Massnahmen zu berichten, die sich als wirksam bei der Begegnung
 der Umleitung von konventionellen Waffen im Sinne des Artikels 2 Absatz 1, die
 Gegenstand eines Transfers sind beziehungsweise waren, erwiesen haben.
 3. Jeder Vertragsstaat legt dem Sekretariat jährlich bis zum 31. Mai für das vorangegangene Kalenderjahr einen Bericht über genehmigte oder tatsächlich erfolgte
 Ausfuhren und Einfuhren von konventionellen Waffen im Sinne des Artikels 2
+9
+
+0.518.61
+
+Schutz der Kriegsopfer
+
 Absatz 1 vor. Die Berichte werden durch das Sekretariat zur Verfügung gestellt und
 an die Vertragsstaaten verteilt. Der dem Sekretariat vorgelegte Bericht kann dieselben Informationen enthalten, die der Vertragsstaat im Rahmen einschlägiger Mechanismen der Vereinten Nationen, einschliesslich des Registers der Vereinten
 Nationen für konventionelle Waffen, vorgelegt hat. Die Berichte können sensible
@@ -512,19 +509,19 @@ Tätigkeiten und illegal Handelnde und zur Verhütung und Beseitigung der Umleit
 5. Wenn dies unter den Vertragsstaaten vereinbart wurde und mit ihren innerstaatlichen Gesetzen vereinbar ist, leisten die Vertragsstaaten einander im grösstmöglichen
 Umfang Hilfe bei den Ermittlungen, der Strafverfolgung und den Gerichtsverfahren
 in Bezug auf Verletzungen innerstaatlicher Massnahmen, die aufgrund dieses Vertrags festgelegt worden sind.
-
-10
-
-Vertrag über den Waffenhandel
-
-0.518.61
-
 6. Die Vertragsstaaten werden ermutigt, innerstaatliche Massnahmen zu ergreifen
 und zusammenzuarbeiten, um zu verhüten, dass der Transfer von konventionellen
 Waffen im Sinne des Artikels 2 Absatz 1 Gegenstand von korrupten Praktiken wird.
 7. Die Vertragsstaaten werden ermutigt, Erfahrungen und Informationen über die
 Erkenntnisse auszutauschen, die sie bezüglich aller Aspekte dieses Vertrags gewonnen haben.
+
+10
+
+Waffenhandel. Vertrag
+
 Art. 16
+
+0.518.61
 
 Internationale Unterstützung
 
@@ -566,11 +563,6 @@ dieses Vertrags, insbesondere zur Förderung seiner weltweiten Geltung;
 c)
 
 prüft Änderungen dieses Vertrags nach Artikel 20;
-11
-
-0.518.61
-
-Schutz der Kriegsopfer
 
 d)
 
@@ -587,6 +579,12 @@ prüft die Einrichtung von Nebenorganen, die zur Verbesserung der Arbeitsweise d
 g)
 
 nimmt alle sonstigen Aufgaben im Einklang mit diesem Vertrag wahr.
+
+11
+
+0.518.61
+
+Schutz der Kriegsopfer
 
 5. Ausserordentliche Sitzungen der Konferenz der Vertragsstaaten finden statt,
 wenn es die Konferenz der Vertragsstaaten für notwendig erachtet oder wenn es ein
@@ -615,13 +613,13 @@ Es führt die Liste der nationalen Kontaktstellen und stellt sie den Vertragssta
 
 c)
 
-Es unterstützt13 die Zusammenführung von Angeboten für und Ersuchen um
+Es unterstützt12 die Zusammenführung von Angeboten für und Ersuchen um
 Unterstützung bei der Durchführung des Vertrags und fördert auf Ersuchen
 die internationale Zusammenarbeit.
 
 d)
 
-Es unterstützt14 die Arbeit der Konferenz der Vertragsstaaten; hierzu gehört,
+Es unterstützt13 die Arbeit der Konferenz der Vertragsstaaten; hierzu gehört,
 dass es Vorkehrungen für die Abhaltung der im Rahmen dieses Vertrags
 vorgesehenen Sitzungen trifft und die dafür erforderlichen Dienste bereitstellt.
 
@@ -634,24 +632,24 @@ Art. 19
 Beilegung von Streitigkeiten
 
 1. Die Vertragsstaaten konsultieren einander und arbeiten, soweit Einvernehmen
-besteht, zusammen im Hinblick auf die Beilegung von etwa zwischen ihnen auftre13
-14
+besteht, zusammen im Hinblick auf die Beilegung von etwa zwischen ihnen auftretenden Streitigkeiten über die Auslegung oder Anwendung dieses Vertrags, einschliesslich im Wege von Verhandlungen, der Vermittlung, des Vergleichs, der
+gerichtlichen Entscheidung oder durch andere friedliche Mittel.
+2. Die Vertragsstaaten können einvernehmlich ein Schiedsverfahren einschlagen,
+um Streitigkeiten zwischen ihnen über Fragen der Auslegung oder Anwendung
+dieses Vertrags beizulegen.
+12
+13
 
 12
 
 D: erleichtert
 D: erleichtert
 
-Vertrag über den Waffenhandel
+Waffenhandel. Vertrag
+
+Art. 20
 
 0.518.61
-
-tenden Streitigkeiten über die Auslegung oder Anwendung dieses Vertrags, einschliesslich im Wege von Verhandlungen, der Vermittlung, des Vergleichs, der
-gerichtlichen Entscheidung oder durch andere friedliche Mittel.
-2. Die Vertragsstaaten können einvernehmlich ein Schiedsverfahren einschlagen,
-um Streitigkeiten zwischen ihnen über Fragen der Auslegung oder Anwendung
-dieses Vertrags beizulegen.
-Art. 20
 
 Änderungen
 
@@ -684,13 +682,6 @@ Unterzeichnung, Ratifikation, Annahme, Genehmigung oder Beitritt
 am Sitz der Vereinten Nationen in New York zur Unterzeichnung auf.
 2. Dieser Vertrag bedarf der Ratifikation, Annahme oder Genehmigung durch jeden
 Unterzeichnerstaat.
-
-13
-
-0.518.61
-
-Schutz der Kriegsopfer
-
 3. Nach seinem Inkrafttreten steht dieser Vertrag allen Staaten, die ihn nicht unterzeichnet haben, zum Beitritt offen.
 4. Die Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunden werden
 beim Verwahrer hinterlegt.
@@ -700,6 +691,12 @@ Inkrafttreten
 
 1. Dieser Vertrag tritt 90 Tage nach dem Zeitpunkt der Hinterlegung der 50. Ratifikations-, Annahme- oder Genehmigungsurkunde beim Verwahrer in Kraft.
 2. Für jeden Staat, der seine Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunde nach dem Inkrafttreten dieses Vertrags hinterlegt, tritt dieser Vertrag
+13
+
+0.518.61
+
+Schutz der Kriegsopfer
+
 90 Tage nach dem Zeitpunkt der Hinterlegung seiner Ratifikations-, Annahme-,
 Genehmigungs- oder Beitrittsurkunde in Kraft.
 Art. 23
@@ -737,13 +734,7 @@ Art. 26
 Verhältnis zu anderen völkerrechtlichen Übereinkünften
 
 1. Die Durchführung dieses Vertrags lässt die Verpflichtungen der Vertragsstaaten
-aus bestehenden oder zukünftigen völkerrechtlichen Übereinkünften, deren Ver14
-
-Vertrag über den Waffenhandel
-
-0.518.61
-
-tragsparteien sie sind, unberührt, sofern diese Verpflichtungen mit diesem Vertrag
+aus bestehenden oder zukünftigen völkerrechtlichen Übereinkünften, deren Vertragsparteien sie sind, unberührt, sofern diese Verpflichtungen mit diesem Vertrag
 vereinbar sind.
 2. Dieser Vertrag darf nicht als Begründung dafür herangezogen werden, zwischen
 Vertragsstaaten dieses Vertrags geschlossene Übereinkünfte über Verteidigungszusammenarbeit aufzulösen.
@@ -752,7 +743,14 @@ Art. 27
 Verwahrer
 
 Der Generalsekretär der Vereinten Nationen ist der Verwahrer dieses Vertrags.
+
+14
+
+Waffenhandel. Vertrag
+
 Art. 28
+
+0.518.61
 
 Verbindliche Wortlaute
 
@@ -767,7 +765,7 @@ Geschehen zu New York am 2. April 2013.
 
 Schutz der Kriegsopfer
 
-Geltungsbereich am 9. November 201615
+Geltungsbereich am 18. Juni 201814
 Vertragsstaaten
 
 Ratifikation
@@ -787,6 +785,7 @@ Benin
 Bosnien und Herzegowina
 Bulgarien
 Burkina Faso
+Chile
 Costa Rica
 Côte d’Ivoire
 Dänemark a
@@ -804,16 +803,15 @@ Griechenland
 Guatemala
 Guinea
 Guyana
+Honduras
 Irland
 Island
 Italien
 Jamaika
 Japan
 Kap Verde
-Kroatien
-Lesotho
-Lettland
-Liberia
+Kasachstan*
+Korea (Süd-)
 
 19. März
 2014
@@ -835,6 +833,8 @@ Liberia
 2014
 3. Juni
 2014
+18. Mai
+2018
 25. September 2013
 26. Februar
 2015
@@ -867,6 +867,8 @@ Liberia
 2014
 4. Juli
 2013
+1. März
+2017
 2. April
 2014
 2. Juli
@@ -878,14 +880,8 @@ Liberia
 9. Mai
 2014
 23. September 2016
-2. April
-2014
-25. Januar
-2016
-2. April
-2014
-21. April
-2015
+8. Dezember 2017 B
+28. November 2016
 
 24. Dezember 2014
 24. Dezember 2014
@@ -902,6 +898,8 @@ Liberia
 24. Dezember 2014
 24. Dezember 2014
 24. Dezember 2014
+16. August
+2018
 24. Dezember 2014
 27. Mai
 2015
@@ -926,38 +924,37 @@ Liberia
 2016
 24. Dezember 2014
 24. Dezember 2014
+30. Mai
+2017
 24. Dezember 2014
 24. Dezember 2014
 24. Dezember 2014
 24. Dezember 2014
 24. Dezember 2014
 22. Dezember 2016
-24. Dezember 2014
-24. April
-2016
-24. Dezember 2014
-20. Juli
-2015
+8. März
+2018
+26. Februar
+2017
 
-15
+14
 
 16
 
-AS 2015 595 1291 2733, 2016 423 1747 und 4189.
+AS 2015 595 1291 2733, 2016 423 1747 4189, 2018 2549.
 Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
 EDA (www.eda.admin.ch/vertraege).
 
 0.518.61
 
-Vertrag über den Waffenhandel
+Waffenhandel. Vertrag
 
 Vertragsstaaten
 
-Ratifikation
-Beitritt (B)
-
-Inkrafttreten
-
+Kroatien
+Lesotho
+Lettland
+Liberia
 Liechtenstein*
 Litauen
 Luxemburg
@@ -979,6 +976,7 @@ Niger
 Nigeria
 Norwegen
 Österreich
+Palästina
 Panama
 Paraguay
 Peru
@@ -997,13 +995,20 @@ Sierra Leone
 Slowakei
 Slowenien
 Spanien
-St. Kitts und Nevis
-St. Lucia
-St. Vincent und die Grenadinen
-Südafrika
-Togo
-Trinidad und Tobago
 
+Ratifikation
+Beitritt (B)
+
+Inkrafttreten
+
+2. April
+2014
+25. Januar
+2016
+2. April
+2014
+21. April
+2015
 16. Dezember 2014
 18. Dezember 2014
 3. Juni
@@ -1026,6 +1031,12 @@ Trinidad und Tobago
 2. September 2014
 18. Dezember 2014
 
+24. Dezember 2014
+24. April
+2016
+24. Dezember 2014
+20. Juli
+2015
 24. Dezember 2014
 24. Dezember 2014
 24. Dezember 2014
@@ -1052,6 +1063,7 @@ Trinidad und Tobago
 2014
 3. Juni
 2014
+29. Dezember 2017 B
 11. Februar
 2014
 9. April
@@ -1083,14 +1095,6 @@ Trinidad und Tobago
 2014
 2. April
 2014
-15. Dezember 2014
-25. September 2014
-3. Juni
-2014
-22. Dezember 2014
-8. Oktober
-2015
-25. September 2013
 
 24. Dezember 2014
 22. Oktober
@@ -1098,6 +1102,8 @@ Trinidad und Tobago
 24. Dezember 2014
 24. Dezember 2014
 24. Dezember 2014
+29. März
+2018
 24. Dezember 2014
 8. Juli
 2015
@@ -1122,13 +1128,6 @@ Trinidad und Tobago
 24. Dezember 2014
 24. Dezember 2014
 24. Dezember 2014
-24. Dezember 2014
-24. Dezember 2014
-24. Dezember 2014
-24. Dezember 2014
-6. Januar
-2016
-24. Dezember 2014
 17
 
 0.518.61
@@ -1142,6 +1141,12 @@ Beitritt (B)
 
 Inkrafttreten
 
+St. Kitts und Nevis
+St. Lucia
+St. Vincent und die Grenadinen
+Südafrika
+Togo
+Trinidad und Tobago
 Tschad
 Tschechische Republik
 Tuvalu
@@ -1151,6 +1156,14 @@ Vereinigtes Königreich
 Zentralafrikanische Republik
 Zypern
 
+15. Dezember 2014
+25. September 2014
+3. Juni
+2014
+22. Dezember 2014
+8. Oktober
+2015
+25. September 2013
 25. März
 2015
 25. September 2014
@@ -1165,6 +1178,13 @@ Zypern
 10. Mai
 2016
 
+24. Dezember 2014
+24. Dezember 2014
+24. Dezember 2014
+24. Dezember 2014
+6. Januar
+2016
+24. Dezember 2014
 23. Juni
 2015
 24. Dezember 2014
@@ -1200,18 +1220,16 @@ Gemäss der Auslegung der Schweiz schliesst die Formulierung «von schweren
 Verletzungen der Genfer Abkommen von 1949, Angriffen auf zivile Objekte oder
 Zivilpersonen, die als solche geschützt werden, oder anderen Kriegsverbrechen im
 Sinne völkerrechtlicher Übereinkünfte, deren Vertragspartei er ist» in Artikel 6
-Absatz 3 Handlungen mit ein, die im Rahmen internationaler oder nicht internationaler bewaffneter Konflikte begangen werden. Die Formulierung umfasst insbesondere schwere Verstösse gegen den gemeinsamen Artikel 3 der Genfer Abkommen
-von 1949 sowie für die Vertragsstaaten der einschlägigen Abkommen Kriegsverbre-
-
 18
 
-Vertrag über den Waffenhandel
+Waffenhandel. Vertrag
 
 0.518.61
 
-chen, wie sie im IV. Haager Abkommen von 190716 sowie in dessen beigefügten
-Ordnung, in den Zusatzprotokollen von 197717 zu den Genfer Abkommen und im
-Römer Statut des Internationalen Strafgerichtshofs von 199818 beschrieben sind.
+Absatz 3 Handlungen mit ein, die im Rahmen internationaler oder nicht internationaler bewaffneter Konflikte begangen werden. Die Formulierung umfasst insbesondere schwere Verstösse gegen den gemeinsamen Artikel 3 der Genfer Abkommen
+von 1949 sowie für die Vertragsstaaten der einschlägigen Abkommen Kriegsverbrechen, wie sie im IV. Haager Abkommen von 190715 sowie in dessen beigefügten
+Ordnung, in den Zusatzprotokollen von 197716 zu den Genfer Abkommen und im
+Römer Statut des Internationalen Strafgerichtshofs von 199817 beschrieben sind.
 Erklärung zu Art. 6 Abs. 3
 Gemäss der Auslegung der Schweiz bedeutet der Begriff «Kenntnis» in Artikel 6
 Absatz 3 im Lichte von Ziel und Zweck dieses Vertrags und in Übereinstimmung
@@ -1230,12 +1248,12 @@ Gemäss der Auslegung der Schweiz soll Artikel 26 Absatz 2 gewährleisten, dass
 dieser Vertrag im Rahmen einer privatrechtlichen Streitigkeit nicht als Begründung
 herangezogen werden kann, um bestehende oder zukünftige Übereinkünfte über
 Verteidigungszusammenarbeit zwischen Vertragsstaaten für ungültig zu erklären.
-Folglich bleibt dieser Vertrag ungeachtet der Verpflichtungen aus einer Übereinkunft über Verteidigungszusammenarbeit im Einklang mit dem Wiener Übereinkommen von 196919 über das Recht der Verträge für alle Vertragsstaaten anwendbar.
+Folglich bleibt dieser Vertrag ungeachtet der Verpflichtungen aus einer Übereinkunft über Verteidigungszusammenarbeit im Einklang mit dem Wiener Übereinkommen von 196918 über das Recht der Verträge für alle Vertragsstaaten anwendbar.
 
+15
 16
 17
 18
-19
 
 SR 0.515.112
 SR 0.518.521; 0.518.522; 0.518.523

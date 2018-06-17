@@ -4,8 +4,8 @@ sr: "0.518.61"
 eli: "https://fedlex.data.admin.ch/eli/cc/2015/93"
 title: "Traité du 2 avril 2013 sur le commerce des armes"
 lang: "fr"
-version: "2016-11-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/93/20161109/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2015-93-20161109-fr-pdf-a.pdf"
+version: "2018-06-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/93/20180618/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2015-93-20180618-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Instrument de ratification déposé par la Suisse le 30 janvier 2015
 Application provisoire des art. 6 et 7 par la Suisse à partir du 30 janvier 2015
 Entré en vigueur pour la Suisse le 30 avril 2015
 
-(Etat le 9 novembre 2016)
+(Etat le 18 juin 2018)
 
 Préambule
 Les Etats Parties au présent Traité,
@@ -732,7 +732,7 @@ Fait à New York, le deux avril deux mil treize.
 
 Protection des victimes de la guerre
 
-Champ d’application le 9 novembre 20166
+Champ d’application le 18 juin 20186
 Etats parties
 
 Ratification
@@ -754,7 +754,9 @@ Bosnie et Herzégovine
 Bulgarie
 Burkina Faso
 Cap-Vert
+Chili
 Chypre
+Corée (Sud)
 Costa Rica
 Côte d’Ivoire
 Croatie
@@ -772,11 +774,9 @@ Grenade
 Guatemala
 Guinée
 Guyana
+Honduras
 Hongrie
 Irlande
-Islande
-Italie
-Jamaïque
 
 22 décembre
 19 mars
@@ -794,7 +794,9 @@ Jamaïque
 2 avril
 3 juin
 23 septembre
+18 mai
 10 mai
+28 novembre
 25 septembre
 26 février
 2 avril
@@ -812,11 +814,9 @@ Jamaïque
 12 juillet
 21 octobre
 4 juillet
+1er mars
 2 avril
 2 avril
-2 juillet
-2 avril
-3 juin
 
 6
 
@@ -840,6 +840,8 @@ Entrée en vigueur
 2014
 2014
 2016
+2018
+2016
 2016
 2013
 2015
@@ -858,9 +860,7 @@ Entrée en vigueur
 2016
 2014
 2013
-2014
-2014
-2013
+2017
 2014
 2014
 
@@ -880,7 +880,9 @@ Entrée en vigueur
 24 décembre
 24 décembre
 22 décembre
+16 août
 18 août
+26 février
 24 décembre
 27 mai
 24 décembre
@@ -898,9 +900,7 @@ Entrée en vigueur
 10 octobre
 24 décembre
 24 décembre
-24 décembre
-24 décembre
-24 décembre
+30 mai
 24 décembre
 24 décembre
 
@@ -920,7 +920,9 @@ Entrée en vigueur
 2014
 2014
 2016
+2018
 2016
+2017
 2014
 2015
 2014
@@ -938,13 +940,11 @@ Entrée en vigueur
 2016
 2014
 2014
-2014
-2014
-2014
+2017
 2014
 2014
 
-RO 2015 595 1291 2733, 2016 423 1747 4189.
+RO 2015 595 1291 2733, 2016 423 1747 4189, 2018 2549.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (www.dfae.admin.ch/traites).
 
@@ -952,14 +952,18 @@ Une version du champ d’application mise à jour est publiée sur le site web d
 
 Commerce des armes. Tr.
 
+Entrée en vigueur
+
 Etats parties
 
 Ratification
 Adhésion (A)
 
-Entrée en vigueur
-
+Islande
+Italie
+Jamaïque
 Japon
+Kazakhstan*
 Lesotho
 Lettonie
 Libéria
@@ -980,6 +984,7 @@ Niger
 Nigéria
 Norvège
 Nouvelle-Zélande* b
+Palestine
 Panama
 Paraguay
 Pays-Bas
@@ -999,13 +1004,12 @@ Saint-Vincent-et-les Grenadines
 Sainte-Lucie
 Samoa
 Serbie
-Seychelles
-Sierra Leone
-Slovaquie
-Slovénie
-Suède
 
+2 juillet
+2 avril
+3 juin
 9 mai
+8 décembre
 25 janvier
 2 avril
 21 avril
@@ -1026,11 +1030,16 @@ Suède
 12 août
 12 février
 2 septembre
+29 décembre
 11 février
 9 avril
 18 décembre
 
+2013
 2014
+2014
+2014
+2017 A
 2016
 2014
 2015
@@ -1051,11 +1060,16 @@ Suède
 2013
 2014
 2014
+2017 A
 2014
 2015
 2014
 
 24 décembre
+24 décembre
+24 décembre
+24 décembre
+8 mars
 24 avril
 24 décembre
 20 juillet
@@ -1076,11 +1090,16 @@ Suède
 24 décembre
 24 décembre
 24 décembre
+29 mars
 24 décembre
 8 juillet
 14 décembre
 
 2014
+2014
+2014
+2014
+2018
 2016
 2014
 2015
@@ -1101,6 +1120,7 @@ Suède
 2014
 2014
 2014
+2018
 2014
 2015
 2014
@@ -1120,11 +1140,6 @@ Suède
 25 septembre
 3 juin
 5 décembre
-2 novembre
-12 août
-2 avril
-2 avril
-16 juin
 
 2014
 2016
@@ -1133,11 +1148,6 @@ Suède
 2014
 2014
 2015 A
-2014
-2014
-2014
-2015
-2014
 2014
 2014
 2014
@@ -1162,11 +1172,6 @@ Suède
 24 décembre
 24 décembre
 24 décembre
-31 janvier
-24 décembre
-24 décembre
-24 décembre
-24 décembre
 
 2014
 2016
@@ -1179,11 +1184,6 @@ Suède
 2014
 2014
 2015
-2014
-2014
-2014
-2014
-2016
 2014
 2014
 2014
@@ -1199,6 +1199,11 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Seychelles
+Sierra Leone
+Slovaquie
+Slovénie
+Suède
 Suisse*
 Sénégal
 Tchad
@@ -1208,6 +1213,11 @@ Tuvalu
 Uruguay
 Zambie
 
+2 novembre
+12 août
+2 avril
+2 avril
+16 juin
 30 janvier
 25 septembre
 25 mars
@@ -1221,6 +1231,11 @@ Entrée en vigueur
 
 2015
 2014
+2014
+2014
+2014
+2015
+2014
 2015
 2015
 2013
@@ -1228,6 +1243,11 @@ Entrée en vigueur
 2014
 2016
 
+31 janvier
+24 décembre
+24 décembre
+24 décembre
+24 décembre
 30 avril
 24 décembre
 23 juin
@@ -1237,6 +1257,11 @@ Entrée en vigueur
 24 décembre
 18 août
 
+2016
+2014
+2014
+2014
+2014
 2015
 2014
 2015
