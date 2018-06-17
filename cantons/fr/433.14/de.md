@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "433.14"
 title: "Verordnung über die Zulassungsbeschränkung an der Pädagogischen Hochschule Freiburg für das Schuljahr 2018/19"
 lang: "de"
-version: "2018-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/433.14/versions/5218/show_as_json"
+version: "2018-06-18"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/433.14/versions/5504/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6616"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung über die Zulassungsbeschränkung an der Pädagogischen Hochschule Freiburg für das Schuljahr 2018/19
 
-vom 13.11.2017 (Fassung in Kraft getreten am 01.01.2018)
+vom 13.11.2017 (Fassung in Kraft getreten am 18.06.2018)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -25,7 +25,7 @@ in Erwägung:
 
 Im Schuljahr 2017/18 beschränkte der Staatsrat die Zahl der Aufnahmen für beide Abteilungen auf 150 Studierende, nämlich 100 in der französischsprachigen und 50 in der deutschsprachigen Abteilung. Die Pädagogische Hochschule Freiburg (HEP-PH FR) kann eine Ausbildung von hohem Niveau nur dann anbieten, wenn ihre Aufnahmekapazität nicht überschritten wird. Diese richtet sich im Allgemeinen nach den verfügbaren Praktikumsplätzen in den Schulen, dem Betreuungsverhältnis für den Unterricht in Gruppen, dem Mentorat und der Praktikumsbetreuung sowie nach den verfügbaren Hörsälen.
 
-Da sich die Aufnahmekapazität und das Betreuungsverhältnis gegenüber dem Vorjahr nicht geändert haben, wird die Aufnahmebeschränkung für das Schuljahr 2018/19 für beide sprachlichen Abteilungen beibehalten.
+Angesichts der zunehmenden Schwierigkeiten bei der Rekrutierung von Lehrpersonen für die französischsprachigen Primarschulen und der stärkeren Zunahme der Schülerzahlen in den kommenden Jahren wird die Aufnahmekapazität in der französischsprachigen Abteilung für das Schuljahr 2018/19 um 10 Plätze erhöht.
 
 Auf Antrag der Direktion für Erziehung, Kultur und Sport,
 
@@ -39,7 +39,7 @@ beschliesst:
 
 ###### Art. 2 Aufnahmekapazität
 
-<sup>1</sup> Die maximale Aufnahmekapazität beträgt in der französischsprachigen Abteilung 100 Plätze und in der deutschsprachigen Abteilung 50 Plätze.
+<sup>1</sup> Die maximale Aufnahmekapazität beträgt in der französischsprachigen Abteilung 110 Plätze und in der deutschsprachigen Abteilung 50 Plätze.
 
 ###### Art. 3 Selektionskriterien
 
@@ -69,9 +69,13 @@ beschliesst:
 | Beschluss | Berührtes Element | Änderungstyp | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | 13.11.2017 | Erlass | Grunderlass | 01.01.2018 | 2017_092 |
+| 18.06.2018 | Ingress | geändert | 18.06.2018 | 2018_040 |
+| 18.06.2018 | Art. 2 Abs. 1 | geändert | 18.06.2018 | 2018_040 |
 
 # Änderungstabelle – Nach Artikel
 
 | Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 13.11.2017 | 01.01.2018 | 2017_092 |
+| Ingress | geändert | 18.06.2018 | 18.06.2018 | 2018_040 |
+| Art. 2 Abs. 1 | geändert | 18.06.2018 | 18.06.2018 | 2018_040 |
