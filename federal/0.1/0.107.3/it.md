@@ -4,12 +4,12 @@ sr: "0.107.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/330"
 title: "Protocollo facoltativo del 19 dicembre 2011 alla Convenzione sui diritti del fanciullo che istituisce una procedura per la presentazione di comunicazioni"
 lang: "it"
-version: "2017-07-24"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/330/20170724/it/pdf-a/fedlex-data-admin-ch-eli-cc-2017-330-20170724-it-pdf-a.pdf"
+version: "2018-06-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/330/20180620/it/pdf-a/fedlex-data-admin-ch-eli-cc-2017-330-20180620-it-pdf-a.pdf"
 format: "pdf"
 ---
 
-Traduzione1
+Traduzione
 
 0.107.3
 
@@ -17,18 +17,18 @@ Protocollo facoltativo alla Convenzione sui diritti
 del fanciullo che istituisce una procedura
 per la presentazione di comunicazioni
 Concluso a New York il 19 dicembre 2011
-Approvato dall’Assemblea federale il 16 dicembre 20162
+Approvato dall’Assemblea federale il 16 dicembre 20161
 Strumento di adesione depositato dalla Svizzera il 24 aprile 2017
 Entrato in vigore per la Svizzera il 24 luglio 2017
 
-(Stato 24 luglio 2017)
+(Stato 20 giugno 2018)
 
 Gli Stati parte al presente Protocollo,
 considerato che, in conformità con i principi proclamati nello Statuto delle Nazioni
-Unite3, il riconoscimento della dignità inerente a tutti i membri della famiglia umana
+Unite2, il riconoscimento della dignità inerente a tutti i membri della famiglia umana
 nonché l’uguaglianza ed il carattere inalienabile dei loro diritti sono le fondamenta
 della libertà, della giustizia e della pace nel mondo;
-constatando che gli Stati parte della Convenzione del 20 novembre 19894 sui diritti
+constatando che gli Stati parte della Convenzione del 20 novembre 19893 sui diritti
 del fanciullo (di seguito denominata «la Convenzione») garantiscono i diritti in essa
 enunciati a ogni fanciullo che dipende dalla loro giurisdizione, senza distinzione di
 sorta, indipendentemente da razza, colore, sesso, lingua, religione, opinione politica
@@ -46,15 +46,15 @@ loro diritti;
 riconoscendo che l’interesse superiore del fanciullo dovrebbe essere una considerazione preminente da rispettare nell’avvalersi di rimedi giuridici in caso di violazione
 dei suoi diritti e che a tutti i livelli giurisdizionali si debba tener conto della necessità
 di procedure adatte al fanciullo;
-
+incoraggiando gli Stati parte a sviluppare appropriati meccanismi nazionali per
+consentire a un fanciullo i cui diritti sono stati violati di accedere a rimedi giuridici
+efficaci a livello nazionale;
 RU 2017 3239; FF 2016 163
 1
-Dal testo originale francese.
-2
 RU 2017 3237
-3
+2
 RS 0.120
-4
+3
 RS 0.107
 
 1
@@ -63,17 +63,14 @@ RS 0.107
 
 Diritti dell’uomo e libertà fondamentali
 
-incoraggiando gli Stati parte a sviluppare appropriati meccanismi nazionali per
-consentire a un fanciullo i cui diritti sono stati violati di accedere a rimedi giuridici
-efficaci a livello nazionale;
 richiamando l’importante ruolo che le istituzioni nazionali per i diritti umani e altre
 istituzioni specializzate competenti incaricate di promuovere e proteggere i diritti dei
 fanciulli possono svolgere al riguardo;
 considerando che, al fine di rafforzare e completare tali meccanismi nazionali e di
 migliorare ulteriormente l’attuazione della Convenzione e, ove pertinente, dei suoi
 protocolli facoltativi, ossia quello concernente la vendita di fanciulli, la prostituzione
-infantile e la pedopornografia5 e quello relativo alla partecipazione di fanciulli a
-conflitti armati6, sarebbe opportuno consentire al Comitato dei diritti del fanciullo
+infantile e la pedopornografia4 e quello relativo alla partecipazione di fanciulli a
+conflitti armati5, sarebbe opportuno consentire al Comitato dei diritti del fanciullo
 (di seguito denominato «il Comitato») di svolgere le funzioni previste nel presente
 Protocollo,
 hanno convenuto quanto segue:
@@ -105,22 +102,21 @@ Regolamento interno
 funzioni conferitegli dal presente Protocollo. A tale proposito, deve tener conto in
 particolare dell’articolo 2 del presente Protocollo al fine di garantire procedure
 adatte ai fanciulli.
+(2) II Comitato include nel suo regolamento delle garanzie per evitare che il fanciullo sia manipolato da chi agisce in suo nome e può rifiutare di esaminare una comunicazione che considera non essere nell’interesse superiore del fanciullo.
 
+4
 5
-6
 
 2
 
 RS 0.107.2
 RS 0.107.1
 
-Conv. sui diritti del fanciullo che istituisce una procedura per la presentazione
-di comunicazioni. Prot. facoltativo
+Procedura per la presentazione di comunicazioni. Prot. facoltativo
+
+Art. 4
 
 0.107.3
-
-(2) II Comitato include nel suo regolamento delle garanzie per evitare che il fanciullo sia manipolato da chi agisce in suo nome e può rifiutare di esaminare una comunicazione che considera non essere nell’interesse superiore del fanciullo.
-Art. 4
 
 Misure di protezione
 
@@ -162,13 +158,7 @@ Misure provvisorie
 circostanze eccezionali per evitare che la vittima o le vittime delle asserite violazioni
 subiscano un danno irreparabile.
 (2) L’esercizio da parte del Comitato della facoltà di cui al paragrafo 1 non pregiudica il suo giudizio quanto alla ricevibilità o al merito della comunicazione.
-
-3
-
-0.107.3
 Art. 7
-
-Diritti dell’uomo e libertà fondamentali
 
 Ricevibilità
 
@@ -180,6 +170,12 @@ a)
 b)
 
 non è presentata per scritto;
+
+3
+
+0.107.3
+
+Diritti dell’uomo e libertà fondamentali
 
 c)
 
@@ -233,15 +229,7 @@ obblighi enunciati nella Convenzione e/o nei suoi protocolli facoltativi.
 (2) Un accordo per una composizione amichevole concluso sotto gli auspici del
 Comitato pone fine all’esame della comunicazione presentata in virtù del presente
 Protocollo.
-
-4
-
-Conv. sui diritti del fanciullo che istituisce una procedura per la presentazione
-di comunicazioni. Prot. facoltativo
-
 Art. 10
-
-0.107.3
 
 Esame delle comunicazioni
 
@@ -249,6 +237,13 @@ Esame delle comunicazioni
 presente Protocollo tenendo conto della documentazione presentatagli, fermo restando che tale documentazione deve essere trasmessa alle parti interessate.
 (2) Quando esamina le comunicazioni previste nel presente articolo, il Comitato si
 riunisce a porte chiuse.
+
+4
+
+Procedura per la presentazione di comunicazioni. Prot. facoltativo
+
+0.107.3
+
 (3) Quando il Comitato chiede misure provvisorie, procede senza indugio all’esame
 della comunicazione.
 (4) Quando esamina comunicazioni che lamentano violazioni di diritti economici,
@@ -287,12 +282,7 @@ b)
 
 il Protocollo facoltativo alla Convenzione sui diritti del fanciullo concernente la vendita di fanciulli, la prostituzione infantile e la pedopornografia;
 
-5
-
-0.107.3
 c)
-
-Diritti dell’uomo e libertà fondamentali
 
 il Protocollo facoltativo alla Convenzione sui diritti del fanciullo relativo
 alla partecipazione di fanciulli a conflitti armati.
@@ -302,6 +292,13 @@ proveniente da uno Stato parte che non abbia fatto tale dichiarazione.
 (3) II Comitato mette a disposizione degli Stati parte interessati i suoi buoni uffici al
 fine di giungere a una composizione amichevole della questione, basata sul rispetto
 degli obblighi enunciati nella Convenzione e/o nei suoi protocolli facoltativi.
+
+5
+
+0.107.3
+
+Diritti dell’uomo e libertà fondamentali
+
 (4) Gli Stati parte depositano la dichiarazione formulata ai sensi del paragrafo 1
 presso il Segretario generale dell’Organizzazione delle Nazioni Unite che ne trasmette copia agli altri Stati parte. La dichiarazione può essere ritirata in ogni
 momento tramite una notifica indirizzata al Segretario generale. Tale ritiro non
@@ -332,18 +329,18 @@ indugio allo Stato parte interessato corredati, se del caso, di osservazioni e r
 prima possibile, in ogni caso entro sei mesi, le proprie osservazioni in merito.
 (6) Una volta conclusa la procedura d’inchiesta condotta in virtù del paragrafo 2 e
 dopo essersi consultato con lo Stato parte interessato, Il Comitato può decidere di
-6
-
-Conv. sui diritti del fanciullo che istituisce una procedura per la presentazione
-di comunicazioni. Prot. facoltativo
-
-0.107.3
-
 inserire un breve resoconto dei risultati della procedura nel suo rapporto di cui
 all’articolo 16.
 (7) Ogni Stato parte può, all’atto della firma o della ratifica del presente Protocollo
 o quando vi aderisce, dichiarare di non riconoscere al Comitato la competenza di cui
 al presente articolo rispetto ai diritti enunciati in alcuni o in tutti gli strumenti indicati al paragrafo 1.
+
+6
+
+Procedura per la presentazione di comunicazioni. Prot. facoltativo
+
+0.107.3
+
 (8) Lo Stato parte che ha fatto la dichiarazione di cui al paragrafo 7 può ritirarla in
 ogni momento mediante notifica al Segretario generale dell’Organizzazione delle
 Nazioni Unite.
@@ -375,13 +372,7 @@ e raccomandazioni.
 (2) II Comitato può, inoltre, portare all’attenzione di tali organismi, con il consenso
 dello Stato parte interessato, ogni questione sollevata dalle comunicazioni esaminate
 in virtù del presente Protocollo che possa aiutare tali organismi a pronunciarsi, ciascuno nell’ambito della propria sfera di competenza, sull’opportunità di misure internazionali atte ad aiutare lo Stato parte a progredire nell’attuazione dei diritti riconosciuti dalla Convenzione e/o dai suoi protocolli facoltativi.
-
-7
-
-0.107.3
 Art. 16
-
-Diritti dell’uomo e libertà fondamentali
 
 Rapporto all’Assemblea generale
 
@@ -395,6 +386,12 @@ Divulgazione e informazione circa il Protocollo facoltativo
 Ogni Stato parte si impegna a far conoscere e a diffondere ampiamente il presente
 Protocollo, nonché ad agevolare, mediante strumenti adatti ed efficaci e con modalità
 accessibili, l’accesso degli adulti e dei fanciulli, compresi i portatori di handicap, alle
+7
+
+0.107.3
+
+Diritti dell’uomo e libertà fondamentali
+
 informazioni sulle constatazioni e le raccomandazioni del Comitato, con particolare
 riferimento alle questioni che riguardano lo State parte.
 Art. 18
@@ -428,15 +425,7 @@ Convenzione e/o nei suoi primi due protocolli facoltativi commesse dallo Stato p
 interessato dopo l’entrata in vigore del presente Protocollo.
 (2) Se uno Stato diviene parte del presente Protocollo dopo l’entrata in vigore dello
 stesso, i suoi obblighi nei confronti del Comitato riguardano esclusivamente le violazioni dei diritti enunciati nella Convenzione e/o nei suoi primi due protocolli facoltativi commesse dallo Stato interessato dopo l’entrata in vigore del presente Protocollo.
-
-8
-
-Conv. sui diritti del fanciullo che istituisce una procedura per la presentazione
-di comunicazioni. Prot. facoltativo
-
 Art. 21
-
-0.107.3
 
 Emendamenti
 
@@ -445,6 +434,12 @@ loro di fare sapere se sono favorevoli alla convocazione di una riunione degli S
 parte in vista di esaminare tali proposte e di pronunciarsi su di esse. Se, entro quattro mesi dalla data di questa comunicazione, almeno un terzo degli Stati parte si
 pronuncia a favore della convocazione di tale riunione, il Segretario generale convoca
 la riunione sotto l’egida dell’Organizzazione delle Nazioni Unite. Gli emendamenti
+8
+
+Procedura per la presentazione di comunicazioni. Prot. facoltativo
+
+0.107.3
+
 adottati dalla maggioranza dei due terzi degli Stati parte presenti e votanti sono sottoposti per approvazione all’Assemblea generale dal Segretario generale e in seguito
 per accettazione a tutti gli Stati parte.
 (2) Ogni emendamento adottato e approvato in conformità al paragrafo 1 entra in
@@ -482,12 +477,7 @@ c)
 
 a ogni denuncia in virtù dell’articolo 22 del presente Protocollo.
 
-9
-
-0.107.3
 Art. 24
-
-Diritti dell’uomo e libertà fondamentali
 
 Lingue
 
@@ -498,35 +488,36 @@ delle Nazioni Unite.
 copia certificata conforme a tutti gli Stati.
 (Seguono le firme)
 
-10
-
-Conv. sui diritti del fanciullo che istituisce una procedura per la presentazione
-di comunicazioni. Prot. facoltativo
+9
 
 0.107.3
 
-Campo d’applicazione il 27 aprile 2017
+Diritti dell’uomo e libertà fondamentali
+
+Campo d’applicazione il 20 giugno 20186
 Stati parte
 
 Ratifica
 Adesione (A)
 
 Albania*
-Germania*
 Andorra
 Argentina
 Belgio*
 Bolivia
+Bosnia ed Erzegovina
+Brasile
 Cile*
+Cipro
 Costa Rica
 Croazia
-Danimarca
+Danimarca a
 El Salvador
-Spagna
 Finlandia*
 Francia
 Gabon
 Georgia
+Germania*
 Irlanda
 Italia*
 Liechtenstein*
@@ -536,32 +527,35 @@ Mongolia
 Montenegro
 Panama
 Paraguay
-Portogallo*
 Perù
+Portogallo*
 Repubblica Ceca*
 Samoa
 Slovacchia*
+Slovenia*
+Spagna
 Svizzera*
 Thailandia
-Ucraina*
-Uruguay
+Turchia*
 
 29 maggio
-28 febbraio
 25 settembre
 14 aprile
 30 maggio
 2 aprile
-1°settembre
+17 maggio
+29 settembre
+1° settembre
+11 settembre
 14 gennaio
 18 aprile
 7 ottobre
 9 febbraio
-3 giugno
 12 novembre
 7 gennaio
 25 settembre
 19 settembre
+28 febbraio
 24 settembre
 4 febbraio
 25 gennaio
@@ -571,34 +565,41 @@ Uruguay
 24 settembre
 16 febbraio
 20 gennaio
-24 settembre
 6 gennaio
+24 settembre
 2 dicembre
 29 aprile
 3 dicembre
+25 maggio
+3 giugno
 24 aprile
 25 settembre
-2 settembre
-23 febbraio
+26 dicembre
+
+6
+
+10
 
 Entrata in vigore
 
-2013
 2013
 2014
 2015
 2014
 2013 A
+2018
+2017
 2015
+2017
 2014
 2017
 2015 A
 2015
-2013
 2015
 2016
 2012 A
 2016 A
+2013
 2014
 2016
 2017
@@ -608,32 +609,35 @@ Entrata in vigore
 2013
 2017 A
 2017
-2013
 2016
+2013
 2015
 2016 A
 2013
+2018
+2013
 2017 A
 2012
-2016
-2015
+2017
 
-14 aprile
 14 aprile
 25 dicembre
 14 luglio
 30 agosto
 14 aprile
-1°dicembre
+17 agosto
+29 dicembre
+1° dicembre
+11 ottobre
 14 aprile
 18 luglio
 7 gennaio
 9 maggio
-14 aprile
 12 febbraio
 7 aprile
 14 aprile
 19 dicembre
+14 aprile
 24 dicembre
 4 maggio
 25 aprile
@@ -643,63 +647,91 @@ Entrata in vigore
 14 aprile
 16 maggio
 20 aprile
-14 aprile
 6 aprile
+14 aprile
 2 marzo
 29 luglio
 14 aprile
+25 agosto
+14 aprile
 24 luglio
 14 aprile
-2 dicembre
-23 maggio
+26 marzo
+
+RU 2017 3239 e 2018 2547.
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (www.dfae.admin.ch/trattati).
 
 2014
 2014
-2014
 2015
 2014
 2014
+2018
+2017
+2015
+2017
+2014
+2017
+2016
+2015
+2016
+2016
+2014
+2016
+2014
+2014
+2016
+2017
+2016
+2014
 2015
 2014
 2017
+2017
+2016
+2014
+2016
+2016
+2014
+2018
+2014
+2017
+2014
+2018
+
+0.107.3
+
+Procedura per la presentazione di comunicazioni. Prot. facoltativo
+
+Stati parte
+
+Ratifica
+Adesione (A)
+
+Ucraina*
+Uruguay
+
+2 settembre
+23 febbraio
+
+Entrata in vigore
+
 2016
 2015
-2014
-2016
-2016
-2014
-2016
-2014
-2016
-2017
-2016
-2014
-2015
-2014
-2017
-2017
-2014
-2016
-2016
-2016
-2014
-2017
-2014
+
+2 dicembre
+23 maggio
+
 2016
 2015
 
 * Riserve e dichiarazioni.
-Ad eccezione di quelle della Svizzera, le riserve e dichiarazioni non sono pubblicate nella
-RU. I testi in francese e inglese possono essere consultati sul sito Internet delle Nazioni
-unite: http://treaties.un.org/ o ottenuti presso la Direzione del diritto internazionale pubblico
+Le riserve e le dichiarazioni non sono pubblicate nella RU, eccetto quelle della Svizzera.
+Il testo, in francese e inglese, può essere consultato sul sito Internet delle Nazioni unite:
+http://treaties.un.org/ oppure ottenuto presso la Direzione del diritto internazionale pubblico
 (DDIP), Sezione Trattati internazionali, 3003 Berna.
-a Il Protocollo facoltativo non si applica alla Groenlandia e alle Isole Faeröer.
-
-11
-
-0.107.3
-
-Diritti dell’uomo e libertà fondamentali
+a Il Prot. facoltativo non si applica alla Groenlandia e alle Isole Faeröer.
 
 Dichiarazione
 Svizzera
@@ -707,4 +739,10 @@ Conformemente all’articolo 12 paragrafo 1 del Protocollo, la Svizzera riconosc
 competenza del Comitato per ricevere ed esaminare comunicazioni in virtù di questa
 disposizione.
 
+11
+
+0.107.3
+
 12
+
+Diritti dell’uomo e libertà fondamentali

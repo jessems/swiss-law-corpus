@@ -4,8 +4,8 @@ sr: "0.107.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/330"
 title: "Fakultativprotokoll vom 19. Dezember 2011 zum Übereinkommen über die Rechte des Kindes betreffend ein Mitteilungsverfahren"
 lang: "de"
-version: "2017-07-24"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/330/20170724/de/pdf-a/fedlex-data-admin-ch-eli-cc-2017-330-20170724-de-pdf-a.pdf"
+version: "2018-06-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/330/20180620/de/pdf-a/fedlex-data-admin-ch-eli-cc-2017-330-20180620-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 16. Dezember 20162
 Beitrittsurkunde von der Schweiz hinterlegt am 24. April 2017
 In Kraft getreten für die Schweiz am 24. Juli 2017
 
-(Stand am 24. Juli 2017)
+(Stand am 20. Juni 2018)
 
 Die Vertragsstaaten dieses Protokolls,
 in der Erwägung, dass nach den in der Charta der Vereinten Nationen3 verkündeten Grundsätzen die Anerkennung der allen Mitgliedern der menschlichen Gesellschaft innewohnenden Würde und der Gleichheit und Unveräusserlichkeit ihrer
@@ -46,7 +46,7 @@ Gesichtspunkt sein sollte und dass dabei auf allen Ebenen der Notwendigkeit kind
 AS 2017 3239; BBl 2016 217
 1
 Zwischen Deutschland, Liechtenstein, Österreich und der Schweiz abgestimmte
-deutsche Übersetzung des französischen Originaltextes (RO 2017 3239).
+deutsche Übersetzung.
 2
 AS 2017 3237
 3
@@ -506,48 +506,13 @@ der Vereinten Nationen hinterlegt.
 
 Mitteilungsverfahren. Fakultativprotokoll
 
-Geltungsbereich am 27. April 2017
+Geltungsbereich am 20. Juni 20187
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
 
 Inkrafttreten
-
-Albanien*
-Andorra
-Argentinien
-Belgien*
-Bolivien
-Chile*
-Costa Rica
-Deutschland*
-Dänemark a
-El Salvador
-Finnland*
-Frankreich
-Gabun
-Georgien
-Irland
-Italien*
-Kroatien
-Liechtenstein*
-Luxemburg
-Monaco*
-Mongolei
-Montenegro
-Panama
-Paraguay
-Peru
-Portugal*
-Samoa
-Schweiz*
-Slowakei*
-Spanien
-Thailand
-Tschechische Republik*
-Ukraine*
-Uruguay
 
 29. Mai
 2013
@@ -558,6 +523,9 @@ Uruguay
 2014
 2. April
 2013 B
+17. Mai
+2018
+29. September 2017
 1. September 2015
 14. Januar
 2014
@@ -596,13 +564,14 @@ Uruguay
 24. April
 2017 B
 3. Dezember 2013
+25. Mai
+2018
 3. Juni
 2013
 25. September 2012
+26. Dezember 2017
 2. Dezember 2015
 2. September 2016
-23. Februar
-2015
 
 14. April
 2014
@@ -613,6 +582,9 @@ Uruguay
 2014
 14. April
 2014
+17. August
+2018
+29. Dezember 2017
 1. Dezember 2015
 14. April
 2014
@@ -656,27 +628,92 @@ Uruguay
 2017
 14. April
 2014
+25. August
+2018
 14. April
 2014
 14. April
 2014
+26. März
+2018
 2. März
 2016
 2. Dezember 2016
-23. Mai
-2015
 
-* Vorbehalte und Erklärungen.
-Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme
-jener der Schweiz. Die französischen und englischen Texte können auf der Internetseite der
-Vereinten Nationen: http://treaties.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
-a Das Fakultativprotokoll gilt nicht für Grönland und die Färöer.
+Albanien*
+Andorra
+Argentinien
+Belgien*
+Bolivien
+Bosnien und Herzegowina
+Brasilien
+Chile*
+Costa Rica
+Deutschland*
+Dänemark a
+El Salvador
+Finnland*
+Frankreich
+Gabun
+Georgien
+Irland
+Italien*
+Kroatien
+Liechtenstein*
+Luxemburg
+Monaco*
+Mongolei
+Montenegro
+Panama
+Paraguay
+Peru
+Portugal*
+Samoa
+Schweiz*
+Slowakei*
+Slowenien*
+Spanien
+Thailand
+Türkei*
+Tschechische Republik*
+Ukraine*
+
+7
+
+AS 2017 3239, 2018 2547. Eine aktualisierte Fassung des Geltungsbereiches findet sich
+auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
 
 11
 
 0.107.3
 
 Menschenrechte und Grundfreiheiten
+
+Vertragsstaaten
+
+Ratifikation
+Beitritt (B)
+
+Inkrafttreten
+
+Uruguay
+Zypern
+
+23. Februar
+2015
+11. September 2017
+
+23. Mai
+11. Oktober
+
+2015
+2017
+
+* Vorbehalte und Erklärungen.
+Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme
+jener der Schweiz. Die französischen und englischen Texte können auf der Internetseite der
+Vereinten Nationen: http://treaties.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden.
+a Das Fakultativprotokoll gilt nicht für Grönland und die Färöer.
 
 Erklärung
 Schweiz
