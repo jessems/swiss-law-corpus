@@ -4,8 +4,8 @@ sr: "946.231.143.6"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/15"
 title: "Ordonnance du 11 novembre 2015 instituant des mesures à l'encontre de la République islamique d'Iran"
 lang: "fr"
-version: "2018-04-24"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/15/20180424/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2016-15-20180424-fr-pdf-a.pdf"
+version: "2018-06-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/15/20180620/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2016-15-20180620-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ la République islamique d’Iran
 
 946.231.143.6
 
-du 11 novembre 2015 (Etat le 24 avril 2018)
+du 11 novembre 2015 (Etat le 20 juin 2018)
 
 Le Conseil fédéral suisse,
 vu l’art. 2 de la loi du 22 mars 2002 sur les embargos (LEmb)1,
@@ -695,10 +695,16 @@ comme suit:
 2. composants internes;
 3. équipements d’étanchéité, de test et de mesure.
 
+0A001
+
+II.A0.006 Systèmes de détection nucléaire pour la détection,
+l’identification ou la quantification des substances
+
+0A001j
+1A004c
+
 25
 26
-
-0A001
 
 RS 732.11
 RS 946.202.1
@@ -717,14 +723,8 @@ N° de référence
 dans l’annexe 2
 OCB
 
-II.A0.006 Systèmes de détection nucléaire pour la détection,
-l’identification ou la quantification des substances
 radioactives et des radiations nucléaires et leurs composants spécialement conçus, autres que ceux visés sous
 0A001j ou 1A004c.
-
-0A001j
-1A004c
-
 II.A0.007 Vannes à soufflets d’étanchéité en alliage d’aluminium
 ou acier inoxydable type 304, 304L ou 316 L.
 Note: ce numéro ne couvre pas les valves désignées
@@ -774,6 +774,8 @@ II.A0.013 «Uranium naturel» ou «uranium appauvri» ou thorium
 sous la forme d’un métal, d’un alliage, d’un composé
 chimique ou d’un concentré et toute autre matière contenant une ou plusieurs des substances qui précèdent, autres
 que ceux visés sous 0C001.
+II.A0.014 Chambres d’explosion ayant un pouvoir d’absorption de
+l’explosion supérieur à 2,5 kg d’équivalent TNT.
 
 12
 
@@ -789,8 +791,6 @@ OCB
 
 Désignation
 
-II.A0.014 Chambres d’explosion ayant un pouvoir d’absorption de
-l’explosion supérieur à 2,5 kg d’équivalent TNT.
 II.A0.015 «Boîtes à gants» spécialement conçues pour les isotopes 0B006
 radioactifs, les sources radioactives ou les radionucléides.
 Note technique: le terme «boîte à gants» désigne un
@@ -834,6 +834,11 @@ II.A1.004 Equipement individuel pour détecter les rayonnements
 d’origine nucléaire, y compris les dosimètres personnels.
 Note: ce numéro ne couvre pas les systèmes de détection
 nucléaire désignés sous 1A004c.
+II.A1.005 Cellules électrolytiques pour la production de fluor,
+dont la capacité de production dépasse 100 g de fluor
+par heure.
+
+1B225
 
 13
 
@@ -841,18 +846,14 @@ nucléaire désignés sous 1A004c.
 
 N° de l’UE
 
-Désignation
-
 Commerce extérieur
+
+Désignation
 
 N° de référence
 dans l’annexe 2
 OCB
 
-1B225
-II.A1.005 Cellules électrolytiques pour la production de fluor,
-dont la capacité de production dépasse 100 g de fluor
-par heure.
 Note: ce numéro ne couvre pas les cellules électrolytiques
 désignées sous 1B225.
 II.A1.006 Catalyseurs, autres que ceux interdits par 1A225, conte- 1B231
@@ -860,10 +861,10 @@ nant du platine, du palladium ou du rhodium, utilisables 1A225
 pour provoquer la réaction d’échange des isotopes
 d’hydrogène entre l’hydrogène et l’eau en vue de la récupération du tritium de l’eau lourde ou de la production
 d’eau lourde.
-II.A1.007 Aluminium et alliages, autres que ceux visés sous
 1C002b4
-1C002b4 ou 1C202a, sous forme brute ou de demi1C202a
-produits présentant l’une des caractéristiques suivantes:
+II.A1.007 Aluminium et alliages, autres que ceux visés sous
+1C202a
+1C002b4 ou 1C202a, sous forme brute ou de demiproduits présentant l’une des caractéristiques suivantes:
 a. ayant une résistance maximale à la traction égale ou
 supérieure à 460 MPa à 293 K (20 °C), ou
 b. ayant une résistance à la traction égale ou supérieure à
@@ -872,29 +873,15 @@ II.A1.008 Métaux magnétiques, de tous types et sous toutes formes, 1C003a
 présentant une perméabilité relative initiale égale ou
 supérieure à 120 000 et une épaisseur comprise entre 0,05
 et 0,1 mm.
-
-14
-
-Mesures à l’encontre de la République islamique d’Iran. O
-
-946.231.143.6
-
-N° de l’UE
-
-N° de référence
-dans l’annexe 2
-OCB
-
-Désignation
-
-II.A1.009 «Matériaux fibreux ou filamenteux» ou préimprégnés,
-comme suit:
-
 1C010a
 1C010b
 1C210a
 N.B. VOIR EGALEMENT II.A1.019.a.
 a. «matériaux fibreux ou filamenteux» à base de carbone 1C210b
+
+II.A1.009 «Matériaux fibreux ou filamenteux» ou préimprégnés,
+comme suit:
+
 ou d’aramide, présentant l’une des caractéristiques suivantes:
 1. un «module spécifique» supérieur à 10 × 106 m, ou
 2. une «résistance spécifique à la traction» supérieure
@@ -911,9 +898,22 @@ imprégnés de résine thermodurcie dont la largeur est
 fabriqués en «matériaux fibreux ou filamenteux» à base
 de carbone ou de verre autres que ceux visés sous
 II.A1.010.a ou b.
-
 Note: ce numéro ne couvre pas les «matériaux fibreux ou
 filamenteux» désignés sous 1C010a, 1C010b, 1C210a et
+14
+
+Mesures à l’encontre de la République islamique d’Iran. O
+
+946.231.143.6
+
+N° de l’UE
+
+N° de référence
+dans l’annexe 2
+OCB
+
+Désignation
+
 1C210b.
 II.A1.010 Fibres imprégnées de résine ou de brai (préimprégnées), 1C010e
 fibres revêtues de métal ou de carbone (préformées), ou 1C210
@@ -929,20 +929,6 @@ c. les préimprégnés visés sous 1C010a, 1C010b ou
 vitreuse (Tg) inférieure à 433 K (160 °C) et une température de cuisson inférieure à la température de transition vitreuse.
 Note: ce numéro ne couvre pas les «matériaux fibreux ou
 filamenteux» désignés sous 1C010e.
-15
-
-946.231.143.6
-
-N° de l’UE
-
-Commerce extérieur
-
-Désignation
-
-N° de référence
-dans l’annexe 2
-OCB
-
 II.A1.011 Matériaux composites céramiques au carbure de silicium 1C107
 utilisables dans les têtes de rentrée, les véhicules de rentrée, les volets de chaleur, utilisables dans les «missiles»,
 autres que ceux visés sous 1C107.
@@ -966,6 +952,17 @@ cylindre) avec un diamètre intérieur entre 50 mm et
 b. une masse supérieure à 5 kg.
 Note: ce numéro ne couvre pas le tungstène, le carbure de
 tungstène et alliages désignés sous 1C226.
+
+15
+
+946.231.143.6
+
+N° de l’UE
+
+Commerce extérieur
+
+Désignation
+
 II.A1.014 Poudres élémentaires de cobalt, de néodyme ou de samarium ou d’alliages ou de mélanges de ces éléments, contenant au moins 20 % en poids de cobalt, de néodyme ou de
 samarium, de granulométrie inférieure à 200 μm.
 II.A1.015 Phosphate de tributyle pur [n° CAS 126-73-8] ou tout
@@ -978,21 +975,6 @@ fer généralement caractérisés par une haute teneur en
 nickel, une très faible teneur en carbone et l’emploi
 d’éléments de substitution ou de précipités pour renforcer
 l’alliage et produire son durcissement par vieillissement.
-
-16
-
-Mesures à l’encontre de la République islamique d’Iran. O
-
-946.231.143.6
-
-N° de l’UE
-
-N° de référence
-dans l’annexe 2
-OCB
-
-Désignation
-
 II.A1.017 Métaux, poudres métalliques et matériaux suivants:
 a. tungstène et ses alliages, autres que ceux interdits par
 1C117, sous forme de particules sphériques ou atomisées uniformes d’un diamètre inférieur ou égal à 500
@@ -1019,32 +1001,35 @@ non interdits par l’annexe 1 ou par l’annexe 2 (II.A1.009,
 II.A1.010) de la présente ordonnance, ou non visés par
 l’annexe 2 OCB, comme suit:
 a. «matériaux fibreux ou filamenteux» à base de carbone;
-Note: Le numéro II.A1.019.a ne couvre pas les tissus.
-b. «torons», «nappes», «mèches» ou «bandes» continus
-imprégnés de résine thermodurcie, fabriqués en «matériaux fibreux ou filamenteux» à base de carbone;
-c. «torons», «nappes», «mèches» ou «bandes» continus
-en polyacrylonitrile.
+16
 
-17
+N° de référence
+dans l’annexe 2
+OCB
+
+Mesures à l’encontre de la République islamique d’Iran. O
 
 946.231.143.6
 
 N° de l’UE
 
-Commerce extérieur
+N° de référence
+dans l’annexe 2
+OCB
 
 Désignation
 
+Note: Le numéro II.A1.019.a ne couvre pas les tissus.
+b. «torons», «nappes», «mèches» ou «bandes» continus
+imprégnés de résine thermodurcie, fabriqués en «matériaux fibreux ou filamenteux» à base de carbone;
+c. «torons», «nappes», «mèches» ou «bandes» continus
+en polyacrylonitrile.
 II.A1.020 Alliages d’acier sous forme de feuilles ou de plaques,
 présentant l’une des caractéristiques suivantes:
 a) alliages d’acier «ayant» une résistance maximale à la
 traction égale ou supérieure à 1200 Mpa, à 293 K
 (20 °C), ou
 b) acier inoxydable duplex stabilisé à l’azote.
-
-N° de référence
-dans l’annexe 2
-OCB
 
 1C116
 1C216
@@ -1082,29 +1067,30 @@ g) éther caprolactone à terminaison hydroxyle (HTCE).
 
 Note technique: ce numéro vise la substance pure ainsi que
 tout mélange contenant au moins 50 % de l’un des produits chimiques mentionnés ci-dessus.
-II.A1.025
 
-«Substances lubrifiantes» contenant comme ingrédient
-1C006
-principal l’un des produits suivants:
-a) perfluoroalkyléther (no CAS: 60164-51-4);
-b) perfluoropolyalkyléther (PFPE) (no CAS: 6991-67-9).
-On entend par «substances lubrifiantes» des huiles et des
-fluides.
-
-18
-
-Mesures à l’encontre de la République islamique d’Iran. O
+17
 
 946.231.143.6
 
+Commerce extérieur
+
 N° de l’UE
+
+Désignation
 
 N° de référence
 dans l’annexe 2
 OCB
 
-Désignation
+II.A1.025
+
+1C006
+«Substances lubrifiantes» contenant comme ingrédient
+principal l’un des produits suivants:
+a) perfluoroalkyléther (no CAS: 60164-51-4);
+b) perfluoropolyalkyléther (PFPE) (no CAS: 6991-67-9).
+On entend par «substances lubrifiantes» des huiles et des
+fluides.
 
 II.A1.026 Alliages de béryllium-cuivre ou de cuivre-béryllium sous 1C002b
 forme de plaques, de feuilles, de bandes ou de barres, dont
@@ -1133,19 +1119,19 @@ d. structures support des pièces à tester et équipements
 Note technique: l’expression «table nue» désigne une table
 plate ou une surface sans installation ni équipement.
 
-19
+18
+
+Mesures à l’encontre de la République islamique d’Iran. O
 
 946.231.143.6
 
 N° de l’UE
 
-Commerce extérieur
-
-Désignation
-
 N° de référence
 dans l’annexe 2
 OCB
+
+Désignation
 
 II.A2.002 Machines-outils et composants et commandes numé2B201b
 riques pour machines- outils, comme suit:
@@ -1186,19 +1172,19 @@ b. la capacité de franchir le sommet d’une paroi de cellule
 chaude d’une épaisseur égale ou supérieure à 0,3 m
 (franchissement de la paroi).
 
-20
-
-Mesures à l’encontre de la République islamique d’Iran. O
+19
 
 946.231.143.6
 
 N° de l’UE
 
+Commerce extérieur
+
+Désignation
+
 N° de référence
 dans l’annexe 2
 OCB
-
-Désignation
 
 II.A2.006 Fours capables de fonctionner à des températures supé- 2B226
 rieures à 400 °C, comme suit:
@@ -1232,30 +1218,28 @@ N.B. VOIR EGALEMENT II.A2.014.
 Note: Pour l’acier inoxydable contenant plus de 25 % de
 nickel et 20 % de chrome en poids, voir le numéro
 II.A2.014.a.
+II.A2.009 Equipements industriels et leurs composants, autres que
+ceux visés sous 2B350d, comme suit:
+N.B. VOIR EGALEMENT II.A2.015.
+échangeurs de chaleur ou condenseurs avec une surface
+de transfert de chaleur supérieure à 0,05 m2 et inférieure à
+30 m2, et les tuyaux, plaques, serpentins ou blocs conçus
+20
 
-21
+2B350d
+
+Mesures à l’encontre de la République islamique d’Iran. O
 
 946.231.143.6
 
 N° de l’UE
 
-Commerce extérieur
-
-Désignation
-
-II.A2.009 Equipements industriels et leurs composants, autres que
-ceux visés sous 2B350d, comme suit:
-
 N° de référence
 dans l’annexe 2
 OCB
 
-2B350d
+Désignation
 
-N.B. VOIR EGALEMENT II.A2.015.
-échangeurs de chaleur ou condenseurs avec une surface
-de transfert de chaleur supérieure à 0,05 m2 et inférieure à
-30 m2, et les tuyaux, plaques, serpentins ou blocs conçus
 pour ces échangeurs de chaleur ou condenseurs, dans
 lesquels toutes les surfaces venant en contact direct avec
 le(s) fluide(s) sont constituées de l’un des matériaux
@@ -1288,22 +1272,7 @@ II.A2.016.a.
 Note technique: les matériaux utilisés pour les joints et
 d’autres applications d’étanchéité ne déterminent pas le
 statut de l’échangeur de chaleur au regard du contrôle.
-
-22
-
-Mesures à l’encontre de la République islamique d’Iran. O
-
-946.231.143.6
-
-N° de l’UE
-
-N° de référence
-dans l’annexe 2
-OCB
-
-Désignation
-
-II.A2.011 Séparateurs centrifuges utilisables pour la séparation en 2B352c
+II.A2.011 Séparateurs centrifuges utilisables pour la séparation en
 continu sans propagation d’aérosols et fabriqués à partir
 de:
 1. alliages contenant plus de 25 % en poids de nickel et
@@ -1311,6 +1280,23 @@ de:
 2. fluoropolymères;
 3. verre (y compris revêtement vitrifié, émaillé ou en
 verre);
+
+2B352c
+
+21
+
+946.231.143.6
+
+N° de l’UE
+
+Commerce extérieur
+
+Désignation
+
+N° de référence
+dans l’annexe 2
+OCB
+
 4. nickel ou alliages contenant plus de 40 % en poids de
 nickel;
 5. tantale ou alliages de tantale;
@@ -1330,23 +1316,8 @@ II.A2.013 Machines de tournage centrifuge et machines de fluotournage, autres qu
 composants spécialement conçus pour lesdites machines.
 Note technique: aux fins du numéro II.A2.013, les machines combinant les fonctions de tournage centrifuge et
 de fluotournage sont assimilées à des machines de fluotournage.
-
-23
-
-946.231.143.6
-
-N° de l’UE
-
-Commerce extérieur
-
-Désignation
-
-N° de référence
-dans l’annexe 2
-OCB
-
-II.A2.014 Contacteurs liquide-liquide (mélangeurs-décanteurs,
 2B350e
+II.A2.014 Contacteurs liquide-liquide (mélangeurs-décanteurs,
 colonnes d’échange pulsées et contacteurs centrifuges),
 et distributeurs de liquide, distributeurs de vapeur ou
 collecteurs de liquide conçus pour ces équipements, dans
@@ -1367,11 +1338,7 @@ de nickel;
 7. titane ou alliages de titane, ou
 8. zirconium ou alliages de zirconium, ou
 b. obtenues à partir d’acier inoxydable et d’un ou plusieurs des matériaux visés sous II.A2.014.a.
-Note technique: le ‹carbone-graphite› est un composé de
-carbone et de graphite amorphes dont la teneur en graphite
-est égale ou supérieure à 8 % en poids.
-
-24
+22
 
 Mesures à l’encontre de la République islamique d’Iran. O
 
@@ -1385,6 +1352,9 @@ OCB
 
 Désignation
 
+Note technique: le ‹carbone-graphite› est un composé de
+carbone et de graphite amorphes dont la teneur en graphite
+est égale ou supérieure à 8 % en poids.
 II.A2.015 Equipements industriels et leurs composants, autres que
 ceux visés sous 2B350d, comme suit:
 
@@ -1417,7 +1387,7 @@ Note technique: les matériaux utilisés pour les joints et
 d’autres applications d’étanchéité ne déterminent pas le
 statut de l’échangeur de chaleur au regard du contrôle.
 
-25
+23
 
 946.231.143.6
 
@@ -1471,7 +1441,7 @@ pour l’électroérosion par enfonçage ou par fil:
 a) machines d’électroérosion par enfonçage;
 b) machines d’électroérosion par fil.
 Note: les machines d’électroérosion sont également appelées «machines d’usinage par étincelage».
-26
+24
 
 Mesures à l’encontre de la République islamique d’Iran. O
 
@@ -1524,7 +1494,7 @@ qui sont spécialement conçues pour d’autres équipements
 spécifiques est déterminé par le statut de contrôle de ces
 derniers.
 
-27
+25
 
 946.231.143.6
 
@@ -1582,7 +1552,7 @@ refroidir à 193 K (–80 °C) ou moins, ou
 2. possédant une chambre source construite à partir,
 doublée ou plaquée, de «matériaux résistant à la
 corrosion par l’hexafluorure d’uranium (UF6)»;
-28
+26
 
 Mesures à l’encontre de la République islamique d’Iran. O
 
@@ -1639,7 +1609,7 @@ ceux visés sous 6A002 et 6A004b, comme suit:
 Optiques infrarouges dans la gamme de longueurs d’onde
 9000 nm–17000 nm et leurs composants, y compris les
 composants en tellurure de cadmium (CdTe).
-29
+27
 
 946.231.143.6
 
@@ -1697,8 +1667,14 @@ Notes:
 1. Les «lasers» à semi-conducteurs sont communément
 appelés diodes «lasers».
 2. Ce numéro ne couvre pas les «lasers» à semiconducteurs désignés sous 0B001h6 et 6A005b.
+II.A6.007 «Lasers» «accordables» solides et leurs composants
+spécialement conçus, comme suit:
+a. lasers à saphir-titane,
+b. lasers à alexandrite.
 
-30
+28
+
+6A005c1
 
 Mesures à l’encontre de la République islamique d’Iran. O
 
@@ -1711,13 +1687,6 @@ dans l’annexe 2
 OCB
 
 Désignation
-
-II.A6.007 «Lasers» «accordables» solides et leurs composants
-spécialement conçus, comme suit:
-a. lasers à saphir-titane,
-b. lasers à alexandrite.
-
-6A005c1
 
 Note: ce numéro ne couvre pas les lasers à saphir-titane
 et à alexandrite désignés sous 0B001g5, 0B001h6 et
@@ -1748,17 +1717,6 @@ Note technique: le terme Gy (silicium) désigne l’énergie
 en joules par kilogramme absorbée par un échantillon de
 silicium non blindé lorsqu’il est exposé à un rayonnement
 ionisant.
-
-31
-
-946.231.143.6
-
-N° de l’UE
-
-Commerce extérieur
-
-Désignation
-
 II.A6.011 Amplificateurs et oscillateurs de laser à colorant, à
 impulsions et accordables, présentant toutes les
 caractéristiques suivantes:
@@ -1769,16 +1727,23 @@ sans dépasser 30 W;
 3. une fréquence de répétition supérieure à 1 kHz, et
 4. une durée d’impulsion inférieure à 100 ns.
 
-N° de référence
-dans l’annexe 2
-OCB
-
 6A205c
 
 Notes:
 1. Ce numéro ne couvre pas les oscillateurs monomodes.
 2. Ce numéro ne couvre pas les amplificateurs et oscillateurs de lasers à colorant, à impulsions et accordables
 désignés sous 6A205c, 0B001g5 et 6A005.
+
+29
+
+946.231.143.6
+
+N° de l’UE
+
+Commerce extérieur
+
+Désignation
+
 II.A6.012 «Lasers» à dioxyde de carbone à impulsions présentant
 toutes les caractéristiques suivantes:
 1. fonctionnant sur une longueur d’onde comprise entre
@@ -1787,6 +1752,10 @@ toutes les caractéristiques suivantes:
 3. une puissance de sortie moyenne supérieure à 100 W
 sans dépasser 500 W, et
 4. une durée d’impulsion inférieure à 200 ns.
+
+N° de référence
+dans l’annexe 2
+OCB
 
 6A205d
 
@@ -1798,21 +1767,6 @@ caractéristiques suivantes:
 500 et 600 nm, et
 2. une puissance de sortie moyenne égale ou supérieure à
 15 W.
-
-32
-
-Mesures à l’encontre de la République islamique d’Iran. O
-
-946.231.143.6
-
-N° de l’UE
-
-N° de référence
-dans l’annexe 2
-OCB
-
-Désignation
-
 II.A6.014 «Lasers» à monoxyde de carbone à impulsions présentant
 toutes les caractéristiques suivantes:
 1. fonctionnant sur une longueur d’onde comprise entre
@@ -1833,11 +1787,26 @@ ayant une précision de mesure égale à 5 % ou moins
 Note: les «manomètres jauges à vide» englobent les jauges
 de Pirani, les jauges de Penning et les manomètres à
 capacitance.
-6B
 II.A6.016 Microscopes et matériel connexe et détecteurs, comme
 suit:
 a) microscopes électroniques à balayage;
 b) microscopes Auger à balayage;
+30
+
+6B
+
+Mesures à l’encontre de la République islamique d’Iran. O
+
+946.231.143.6
+
+N° de l’UE
+
+N° de référence
+dans l’annexe 2
+OCB
+
+Désignation
+
 c) microscopes électroniques à transmission;
 d) microscopes à force atomique;
 e) microscopes à balayage à force atomique;
@@ -1858,16 +1827,6 @@ II.A7.001 Systèmes de navigation à inertie (INS) et leurs composants spéciale
 7A103
 
 I. systèmes de navigation inertiels qui sont homologués
-33
-
-946.231.143.6
-
-N° de l’UE
-
-Commerce extérieur
-
-Désignation
-
 pour une utilisation sur «aéronefs civils» par les autorités civiles d’un Etat participant à l’Arrangement de
 Wassenaar et leurs composants spécialement conçus,
 comme suit:
@@ -1886,7 +1845,17 @@ de données» («DBRN») pour l’assiette, le guidage
 ou le contrôle après un alignement normal, ayant
 une précision de position de navigation INS, après
 la perte du GNSS ou de la «DBRN» pendant une
-période pouvant atteindre jusqu’à 4 minutes, inférieure à (meilleure que) 10 mètres ‹erreur circulaire
+période pouvant atteindre jusqu’à 4 minutes, infé31
+
+946.231.143.6
+
+N° de l’UE
+
+Commerce extérieur
+
+Désignation
+
+rieure à (meilleure que) 10 mètres ‹erreur circulaire
 probable› (ECP);
 c. équipements à inertie pour l’azimut, le cap ou
 l’indication du nord présentant l’une des caractéristiques suivantes, et leurs composants spécialement
@@ -1898,25 +1867,6 @@ latitude de 45 degrés, ou
 moins 1 milliseconde.
 Note: les paramètres visés aux points I.a et I.b sont applicables dans chacune des conditions environnementales
 suivantes:
-
-34
-
-N° de référence
-dans l’annexe 2
-OCB
-
-Mesures à l’encontre de la République islamique d’Iran. O
-
-946.231.143.6
-
-N° de l’UE
-
-N° de référence
-dans l’annexe 2
-OCB
-
-Désignation
-
 1. vibration aléatoire d’entrée ayant une magnitude
 globale de 7,7 g (valeur efficace) dans la première
 demi-heure et une durée d’essai totale d’une heure
@@ -1937,7 +1887,25 @@ et d’autres aides à la navigation indépendante sont
 intégrés dans un seul élément (embarqué) aux fins
 d’amélioration des performances.
 2. «Erreur circulaire probable» (ECP) – Dans une distribution circulaire normale, le rayon du cercle contenant 50 % des mesures individuelles effectuées,
-ou le rayon du cercle dans lequel se situe une probabilité de 50 % de présence.
+ou le rayon du cercle dans lequel se situe une pro32
+
+N° de référence
+dans l’annexe 2
+OCB
+
+Mesures à l’encontre de la République islamique d’Iran. O
+
+946.231.143.6
+
+N° de l’UE
+
+N° de référence
+dans l’annexe 2
+OCB
+
+Désignation
+
+babilité de 50 % de présence.
 II. Théodolites comprenant un équipement inertiel spécialement conçu à des fins géodésiques civiles et pour offrir une précision d’azimut, de cap ou d’indication du
 Nord égale ou inférieure à (meilleure que) 6 arcs/ minute (valeur efficace) à une latitude de 45 degrés, et
 leurs composants spécialement conçus.
@@ -1949,20 +1917,6 @@ piézoélectrique, ayant une sensibilité de 1000 mV/g ou
 mieux (supérieure).
 
 7A001
-
-35
-
-946.231.143.6
-
-N° de l’UE
-
-Commerce extérieur
-
-Désignation
-
-N° de référence
-dans l’annexe 2
-OCB
 
 A9. Aérospatiale et propulsion
 II.A9.001 Boulons explosifs.
@@ -1993,6 +1947,12 @@ et la «production» de turbines à gaz pour la génération
 de puissance électrique visées sous le numéro II.
 A9.003.a.
 
+33
+
+946.231.143.6
+
+Commerce extérieur
+
 C. Autres technologies et logiciels
 N° de l’UE
 
@@ -2004,7 +1964,7 @@ Technologies et logiciels requis pour la mise au point, la
 production ou l’utilisation des biens énumérés dans la
 présente annexe.
 
-36
+34
 
 N° de référence
 dans l’annexe 2
@@ -2066,7 +2026,7 @@ RS 946.202.1. L’annexe 3 peut être consultée sur le site du SECO: www.seco.a
 Economie extérieure et Coopération économique > Contrôles à l’exportation et sanctions
 > Produits industriels et biens militaires spécifiques > Bases légales et listes des biens.
 
-37
+35
 
 946.231.143.6
 
@@ -2134,7 +2094,7 @@ d’étourdissement et les armes à fléchettes à décharge électrique et ayan
 tension à vide supérieure à 10 000 V, autres que ceux cités au ch. 1 de
 l’annexe 5 de l’OCB;
 
-38
+36
 
 Mesures à l’encontre de la République islamique d’Iran. O
 
@@ -2165,7 +2125,7 @@ présente liste.
 Technologies spécifiques requises pour la mise au point, la production ou
 l’utilisation des biens cités dans la présente liste.
 
-39
+37
 
 946.231.143.6
 
@@ -2224,7 +2184,7 @@ entre le téléphone mobile et le réseau.
 
 –
 
-40
+38
 
 Equipements tactiques d’interception et de surveillancede : SMS (Short
 Message System ; service de messages courts), GSM (Global System for
@@ -2291,7 +2251,8 @@ de vente au détail, sans restriction, que cette vente soit effectuée:
 b)
 
 aux logiciels qui se trouvent dans le domaine public.
-41
+
+39
 
 946.231.143.6
 
@@ -2315,7 +2276,7 @@ par les Nations Unies31.
 30
 31
 
-42
+40
 
 Nouvelle teneur selon le ch. I 12 de l’O du 4 mars 2016 sur la reprise automatique des
 listes de sanctions du Conseil de sécurité des Nations Unies, en vigueur depuis le
@@ -2340,12 +2301,11 @@ par les sanctions financières
 
 32
 
-Cette annexe n’est pas publiée au RO (RO 2016 383 1477 3699, 2017 243). Elle peut être
-commandée au SECO, secteur Sanctions, Holzikofenweg 36, 3003 Berne ou consultée sur
-www.seco.admin.ch > Economie extérieure et Coopération économique > Contrôles à
-l’exportation et sanctions > Sanctions / Embargos.
+Cette annexe n’est pas publiée au RO (RO 2016 383 1477 3699, 2017 243, 2018 2421).
+Elle peut être commandée au SECO, secteur Sanctions, Holzikofenweg 36, 3003 Berne
+ou consultée sur www.seco.admin.ch > Economie extérieure et Coopération économique > Contrôles à l’exportation et sanctions > Sanctions / Embargos.
 
-43
+41
 
 946.231.143.6
 
@@ -2358,7 +2318,7 @@ Personnes physiques visées par les sanctions financières
 
 33
 
-44
+42
 
 Cette annexe n’est pas publiée au RO (RO 2016 1477, 2017 2697, 2018 1657). Le texte
 de l’annexe peut être commandé au SECO, secteur Sanctions, Holzikofenweg 36, 3003
