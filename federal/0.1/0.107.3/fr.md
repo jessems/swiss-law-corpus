@@ -4,8 +4,8 @@ sr: "0.107.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/330"
 title: "Protocole facultatif du 19 décembre 2011 à la Convention relative aux droits de l'enfant établissant une procédure de présentation de communications"
 lang: "fr"
-version: "2017-07-24"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/330/20170724/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2017-330-20170724-fr-pdf-a.pdf"
+version: "2018-06-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/330/20180620/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2017-330-20180620-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approuvé par l’Assemblée fédérale le 16 décembre 20161
 Instrument d’adhésion déposé par la Suisse le 24 avril 2017
 Entré en vigueur pour la Suisse le 24 juillet 2017
 
-(Etat le 24 juillet 2017)
+(Etat le 20 juin 2018)
 
 Les Etats parties au présent Protocole,
 considérant que, conformément aux principes proclamés dans la Charte des Nations
@@ -520,7 +520,7 @@ certifiée conforme du présent Protocole à tous les Etats.
 
 Procédure de présentation de communications. Prot. facultatif
 
-Champ d’application le 27 avril 2017
+Champ d’application le 20 juin 20186
 Etats parties
 
 Ratification
@@ -532,7 +532,10 @@ Andorre
 Argentine
 Belgique*
 Bolivie
+Bosnie et Herzégovine
+Brésil
 Chili*
+Chypre
 Costa Rica
 Croatie
 Danemark a
@@ -556,10 +559,10 @@ Pérou
 République tchèque*
 Samoa
 Slovaquie*
+Slovénie*
 Suisse*
 Thaïlande
-Ukraine*
-Uruguay
+Turquie*
 
 29 mai
 28 février
@@ -567,7 +570,10 @@ Uruguay
 14 avril
 30 mai
 2 avril
+17 mai
+29 septembre
 1er septembre
+11 septembre
 14 janvier
 18 avril
 7 octobre
@@ -591,10 +597,12 @@ Uruguay
 2 décembre
 29 avril
 3 décembre
+25 mai
 24 avril
 25 septembre
-2 septembre
-23 février
+26 décembre
+
+6
 
 Entrée en vigueur
 
@@ -604,7 +612,10 @@ Entrée en vigueur
 2015
 2014
 2013 A
+2018
+2017
 2015
+2017
 2014
 2017
 2015 A
@@ -628,10 +639,10 @@ Entrée en vigueur
 2015
 2016 A
 2013
+2018
 2017 A
 2012
-2016
-2015
+2017
 
 14 avril
 14 avril
@@ -639,7 +650,10 @@ Entrée en vigueur
 14 juillet
 30 août
 14 avril
+17 août
+29 décembre
 1er décembre
+11 octobre
 14 avril
 18 juillet
 7 janvier
@@ -663,10 +677,10 @@ Entrée en vigueur
 2 mars
 29 juillet
 14 avril
+25 août
 24 juillet
 14 avril
-2 décembre
-23 mai
+26 mars
 
 2014
 2014
@@ -674,32 +688,65 @@ Entrée en vigueur
 2015
 2014
 2014
+2018
+2017
+2015
+2017
+2014
+2017
+2016
+2015
+2014
+2016
+2016
+2014
+2016
+2014
+2016
+2017
+2016
+2014
 2015
 2014
 2017
+2017
+2014
 2016
+2016
+2016
+2014
+2018
+2017
+2014
+2018
+
+RO 2017 3239, 2018 2547.
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(www.dfae.admin.ch/traites).
+
+11
+
+0.107.3
+
+Droits de l’homme et libertés fondamentales
+
+Etats parties
+
+Ratification
+Adhésion (A)
+
+Entrée en vigueur
+
+Ukraine*
+Uruguay
+
+2 septembre 2016
+23 février
 2015
-2014
-2016
-2016
-2014
-2016
-2014
-2016
-2017
-2016
-2014
-2015
-2014
-2017
-2017
-2014
-2016
-2016
-2016
-2014
-2017
-2014
+
+2 décembre
+23 mai
+
 2016
 2015
 
@@ -709,12 +756,6 @@ Les textes en français et en anglais peuvent être consultés à l’adresse du
 Nations Unies: http://treaties.un.org/ ou obtenus à la Direction du droit international public
 (DDIP), Section des traités internationaux, 3003 Berne.
 a Le Protocole facultatif ne s’applique pas au Groenland et aux îles Féroé.
-
-11
-
-0.107.3
-
-Droits de l’homme et libertés fondamentales
 
 Déclaration
 Suisse
