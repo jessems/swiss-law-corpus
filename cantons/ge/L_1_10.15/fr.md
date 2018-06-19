@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 1 10.15"
 title: "Règlement fixant le tarif des empiétements sur ou sous le domaine public"
 lang: "fr"
-version: "2014-10-22"
-source: "https://www.lexfind.ch/tolv/177432/fr"
+version: "2018-06-20"
+source: "https://www.lexfind.ch/tolv/177433/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31603"
 format: "pdf"
 ---
@@ -41,7 +41,7 @@ Dans les limites prescrites aux articles 26 de la loi sur le domaine public, du 
 présent règlement sont adaptées tous les 5 ans à l'évolution du coût de la vie, calculée à partir de la date d'entrée en vigueur de la présente disposition selon l'indice genevois des prix
 à la consommation.
 
-Chapitre II Taxes fixes
+Chapitre II(11) Taxes fixes et redevances périodiques
 Section 1 Installations provisoires et occasionnelles
 Art. 3 (7)
 Art. 4 (10) Occupations de courte durée
@@ -104,31 +104,15 @@ b) depuis moins de 5 ans
 
 Art. 5A (10) Chantiers
 Sect. 1 Sect. 2 Sect. 3
-Taxes fixes
-Emprises de chantier (travaux inclus) et installations analogues au m 2 :
-a) pour une durée de 7 jours maximum
+Redevances périodiques
+1 Emprises de chantier (travaux inclus) et installations analogues au m 2 , par semaine au maximum
 
-17 F
+5F
 
-17 F
+4 F 3 F(11)
 
-17 F
-
-b) pour une durée de 8 à 30 jours
-
-41 F
-
-41 F
-
-41 F
-
-c) pour une durée de 31 jours et plus, par mois non fractionnable
-
-65 F
-
-65 F
-
-65 F
+2 L'application de la majoration pro rata temporis prévue à l'article 59, alinéa 7, de la loi sur les routes, du 28 avril 1967, ne peut pas aboutir à des tarifs dépassant ceux prévus à l'alinéa
+1.(11)
 
 Section 2 Installations saisonnières ou pour 12 mois maximum
 Art. 6 (10) Terrasses
@@ -159,6 +143,7 @@ Taxes fixes
 92 F
 
 Art. 6A (10) Terrasses parisiennes
+
 Sect. 1 Sect. 2 Sect. 3
 Taxes fixes
 1 Terrasses de cafés fermées (pour une saison) au m 2
@@ -307,12 +292,13 @@ Taxes fixes
 
 2 Installations souterraines, au m2 1000 F 1000 F 1000 F
 
+Chapitre III Redevances annuelles
+Art. 15(10) Installations de téléphonie mobile
+
 50 F
 
 400 F
 
-Chapitre III Redevances annuelles
-Art. 15(10) Installations de téléphonie mobile
 Sect. 1 Sect. 2 Sect. 3
 Redevance annuelle
 1 Emprise totale au sol ou sous-sol, au m 2
@@ -535,6 +521,10 @@ Entrée en vigueur
 19.05.2005
 22.10.2014
 
+13.06.2018
+
+20.06.2018
+
 Modifications :
 1. n. : 23/3
 2. n. : 5A, 6A, 23/4;
@@ -549,3 +539,4 @@ a. : 20
 9. n.t. : 4
 10. n. : (d.: 1/3 >> 1/4) 1/3, 2A;
 n.t. : 1/2, 4, 5, 5A, 6, 6A, 7, 8, 9, 10, 11, 12/1, 12/2, 12/4, 13/2, 13/4, 14, 15, 16, 17, 18, 19, 20
+11. n. : 5A/2; n.t. : chap. II, 5A/1
