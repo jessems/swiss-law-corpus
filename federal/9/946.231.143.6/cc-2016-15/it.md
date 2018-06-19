@@ -4,8 +4,8 @@ sr: "946.231.143.6"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/15"
 title: "Ordinanza dell' 11 novembre 2015 che istituisce provvedimenti nei confronti della Repubblica Islamica dell'Iran"
 lang: "it"
-version: "2018-04-24"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/15/20180424/it/pdf-a/fedlex-data-admin-ch-eli-cc-2016-15-20180424-it-pdf-a.pdf"
+version: "2018-06-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/15/20180620/it/pdf-a/fedlex-data-admin-ch-eli-cc-2016-15-20180620-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Ordinanza
 che istituisce provvedimenti nei confronti della
 Repubblica Islamica dell’Iran
-dell’11 novembre 2015 (Stato 24 aprile 2018)
+dell’11 novembre 2015 (Stato 20 giugno 2018)
 
 Il Consiglio federale svizzero,
 visto l’articolo 2 della legge del 22 marzo 20021 sugli embarghi (LEmb),
@@ -2105,7 +2105,7 @@ c) Apparecchiature appositamente progettate per lo
 produzione di energia elettrica specificate in
 II.A9.003a.
 
-C. Altre tecnologie e software
+3. Altre tecnologie e software
 Numero
 dell’UE
 
@@ -2455,11 +2455,11 @@ interessate dalle sanzioni finanziarie
 
 32
 
-Non pubblicato nella RU (RU 2016 383 1477 3699 e 2017 243). possibile ordinare il
-contenuto dell’allegato presso il settore Sanzioni della SECO, Holzikofenweg 36, 3003
-Berna oppure consultarlo al seguente indirizzo Internet: www.seco.admin.ch > Politica
-esterna e cooperazione economica > Relazioni economiche > Controlli all’esportazione e
-sanzioni > Sanzioni/Embarghi > Sanzioni della Svizzera.
+Non pubblicato nella RU (RU 2016 383 1477 3699, 2017 243 e 2018 2421). È possibile
+ordinare il contenuto dell’all. presso il settore Sanzioni della SECO, Holzikofenweg 36,
+3003 Berna oppure consultarlo al seguente indirizzo Internet: www.seco.admin.ch >
+Politica esterna e cooperazione economica > Relazioni economiche > Controlli
+all’esportazione e sanzioni > Sanzioni/Embarghi > Sanzioni della Svizzera.
 
 43
 
