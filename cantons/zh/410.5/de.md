@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "410.5"
 title: "Reglement der EDK über die Anerkennung von gymnasialen Maturitätsausweisen"
 lang: "de"
-version: "2007-08-01"
-source: "https://www.lexfind.ch/tolv/125100/de"
+version: "2018-06-21"
+source: "https://www.lexfind.ch/tolv/125102/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22432"
 format: "pdf"
 ---
@@ -16,11 +16,10 @@ Anerkennung von gymnasialen Maturitätsausweisen (MAR)
 Reglement
 der EDK über die Anerkennung von gymnasialen
 Maturitätsausweisen (MAR)
-(vom 16. Januar / 15. Februar 1995) (Fassung vom 14. Juni 2007)1
+(vom 16. Januar / 15. Februar 1995) (Fassung vom 21. Juni 2018)1
 Der Schweizerische Bundesrat,
 gestützt auf Art. 39 Abs. 2 des ETH-Gesetzes vom 4. Oktober 19914
-sowie Art. 6 lit. b des Bundesgesetzes vom 19. Dezember 18775 betreffend die Freizügigkeit des Medizinalpersonals in der Schweizerischen
-Eidgenossenschaft,
+sowie Art. 60 des Medizinalberufegesetzes vom 23. Juni 20065,
 die Schweizerische Konferenz der kantonalen Erziehungsdirektoren
 (EDK),
 gestützt auf Art. 3, 4 und 5 des Konkordats vom 29. Oktober 1970 über
@@ -29,8 +28,8 @@ die Schulkoordination und auf Art. 3, 4 und 6 der Interkantonalen Vereinbarung v
 beschliessen:
 
 1. Allgemeine Bestimmungen
-Art. 1 Diese Verordnung / dieses Reglement regelt die schweize- Gegenstand
-rische Anerkennung von kantonalen und kantonal anerkannten gymnasialen Maturitätsausweisen.
+Art. 1 Dieses Reglement regelt die schweizerische Anerkennung Gegenstand
+von kantonalen und kantonal anerkannten gymnasialen Maturitätsausweisen.
 Art. 2 1 Mit der Anerkennung wird festgestellt, dass die Maturi- Wirkung der
 tätsausweise gleichwertig sind und den Mindestanforderungen ent- Anerkennung
 sprechen.
@@ -39,8 +38,11 @@ allgemeine Hochschulreife.
 3 Sie berechtigen insbesondere zur:
 a. Zulassung an die Eidgenössischen Technischen Hochschulen nach
 Art. 16 des ETH-Gesetzes vom 4. Oktober 19914,
+b. Zulassung zu den eidgenössischen Medizinalprüfungen nach der
+Allgemeinen Medizinalprüfungsverordnung und zu den eidgenössischen Prüfungen für Lebensmittelchemikerinnen und -chemiker
+nach dem Lebensmittelgesetz oder
 
-1. 1. 16 - 91
+1. 1. 19 - 103
 
 1
 
@@ -48,17 +50,13 @@ Art. 16 des ETH-Gesetzes vom 4. Oktober 19914,
 
 Anerkennung von gymnasialen Maturitätsausweisen (MAR)
 
-b. Zulassung zu den eidgenössischen Medizinalprüfungen nach der
-Allgemeinen Medizinalprüfungsverordnung und zu den eidgenössischen Prüfungen für Lebensmittelchemikerinnen und -chemiker
-nach dem Lebensmittelgesetz oder
 c. Zulassung an die kantonalen Universitäten gemäss den entsprechenden kantonalen und interkantonalen Regelungen.
 
 2. Anerkennungsbedingungen
 Grundsatz
 
-Art. 3 Kantonale sowie von einem Kanton anerkannte Maturitätsausweise werden im Sinne dieser Verordnung/dieses Reglements
-schweizerisch anerkannt, wenn die Anerkennungsbedingungen dieses
-Abschnitts erfüllt sind.
+Art. 3 Kantonale sowie von einem Kanton anerkannte Maturitätsausweise werden im Sinne dieses Reglements schweizerisch anerkannt,
+wenn die Anerkennungsbedingungen dieses Abschnitts erfüllt sind.
 
 Maturitätsschulen
 
@@ -83,18 +81,16 @@ vernetzten Denken. Sie haben somit Einsicht in die Methodik wissenschaftlicher A
 und erwerben sich grundlegende Kenntnisse in anderen nationalen und
 fremden Sprachen. Sie sind fähig, sich klar, treffend und einfühlsam zu
 äussern, und lernen, Reichtum und Besonderheit der mit einer Sprache verbundenen Kultur zu erkennen.
-
-2
-
-Anerkennung von gymnasialen Maturitätsausweisen (MAR)
-
-410.5
-
 4 Maturandinnen und Maturanden finden sich in ihrer natürlichen,
 technischen, gesellschaftlichen und kulturellen Umwelt zurecht, und
 dies in Bezug auf die Gegenwart und die Vergangenheit, auf schweizerischer und internationaler Ebene. Sie sind bereit, Verantwortung
 gegenüber sich selbst, den Mitmenschen, der Gesellschaft und der
 Natur wahrzunehmen.
+2
+
+Anerkennung von gymnasialen Maturitätsausweisen (MAR)
+
+410.5
 
 Art. 6 1 Die Ausbildung bis zur Maturität muss insgesamt mindes- Dauer
 tens zwölf Jahre dauern.
@@ -117,34 +113,30 @@ Lehrkräften dieser Stufe erteilt werden, sofern sie über die entsprechende fac
 Art. 8 Die Maturitätsschulen unterrichten nach Lehrplänen, die Lehrpläne
 vom Kanton erlassen oder genehmigt sind und sich auf den gesamtschweizerischen Rahmenlehrplan der Schweizerischen Konferenz der
 kantonalen Erziehungsdirektoren abstützen.
-Art. 9 1 Die Grundlagenfächer, ein Schwerpunktfach, ein Ergän- Maturitätsfächer
+Art. 9 1 Die Grundlagenfächer, ein Schwerpunktfach, ein Ergän- Maturitätsfächer und
 zungsfach und die Maturaarbeit bilden die Maturitätsfächer.
-2 Die Grundlagenfächer sind:
+weitere obliga2 Die Grundlagenfächer sind:
+torische Fächer
 a. die Erstsprache,
 b. eine zweite Landessprache,
 c. eine dritte Sprache (eine dritte Landessprache, Englisch oder eine
 alte Sprache),
 d. Mathematik,
-1. 1. 16 - 91
+e. Biologie,
+f. Chemie,
+g. Physik,
+
+1. 1. 19 - 103
 
 3
 
 410.5
-e.
-f.
-g.
-h.
-i.
-k.
 
 Anerkennung von gymnasialen Maturitätsausweisen (MAR)
 
-Biologie,
-Chemie,
-Physik,
-Geschichte,
-Geographie,
-Bildnerisches Gestalten und/oder Musik.
+h. Geschichte,
+i. Geographie,
+k. Bildnerisches Gestalten und/oder Musik.
 2bis Es steht den Kantonen frei, Philosophie als weiteres Grundlagenfach anzubieten.
 3 Das Schwerpunktfach ist aus den folgenden Fächern oder Fächergruppen auszuwählen:
 a. alte Sprachen (Latein und/oder Griechisch),
@@ -173,6 +165,8 @@ l.
 Bildnerisches Gestalten,
 m. Musik und
 n. Sport.
+5 Eine Sprache, die als Grundlagenfach belegt wird, kann nicht gleichzeitig als Schwerpunktfach gewählt werden. Ebenso ist die gleichzeitige Wahl eines Faches als Schwerpunkt- und Ergänzungsfach ausgeschlossen. Die Wahl von Musik oder Bildnerischem Gestalten als
+Schwerpunktfach schliesst die Wahl von Musik, Bildnerischem Gestalten oder Sport als Ergänzungsfach aus.
 
 4
 
@@ -180,10 +174,10 @@ Anerkennung von gymnasialen Maturitätsausweisen (MAR)
 
 410.5
 
-5 Eine Sprache, die als Grundlagenfach belegt wird, kann nicht gleichzeitig als Schwerpunktfach gewählt werden. Ebenso ist die gleichzeitige Wahl eines Faches als Schwerpunkt- und Ergänzungsfach ausgeschlossen. Die Wahl von Musik oder Bildnerischem Gestalten als
-Schwerpunktfach schliesst die Wahl von Musik, Bildnerischem Gestalten oder Sport als Ergänzungsfach aus.
-5bis Als weiteres obligatorisches Fach belegen alle Schülerinnen und
-Schüler eine Einführung in Wirtschaft und Recht.
+5bis Als weitere obligatorische Fächer belegen alle Schülerinnen und
+Schüler:
+a. Informatik,
+b. Wirtschaft und Recht.
 6 Für die Ausbildungsangebote der Maturitätsschulen in den Grundlagen-, Schwerpunkt- und Ergänzungsfächern sind die Bestimmungen
 der Kantone massgebend.
 7 Im Grundlagenfach «Zweite Landessprache» müssen mindestens
@@ -196,17 +190,18 @@ Art. 11 Die gesamte Unterrichtszeit für die in Art. 9 aufgeführten Anteile der
 verschiedenen
 Fächer muss folgende Anteile umfassen:
 Lern- und
-a. Grundlagenfächer und obligatorische Fächer:
+a. für die Grundlagenfächer und die weiteren obligatorischen
 Wahlbereiche
+Fächer:
 1. Sprachen
 (Erstsprache, zweite und dritte Sprache)
 30–40%
-2. Mathematik und Naturwissenschaften
+2. Mathematik, Informatik und Naturwissenschaften
 (Biologie, Chemie und Physik)
-25–35%
+27–37%
 3. Geistes- und Sozialwissenschaften
-(Geschichte, Geografie, Einführung in Wirtschaft
-und Recht sowie allenfalls Philosophie)
+(Geschichte, Geografie, Wirtschaft und Recht
+sowie allenfalls Philosophie)
 10–20%
 4. Kunst
 (Bildnerisches Gestalten und/oder Musik)
@@ -219,7 +214,7 @@ Art. 12 Neben dem Angebot der Landessprachen im Bereich der Dritte LandesGrundla
 sprache als Freifach angeboten werden. Die Kenntnis und das Verständnis der regionalen und kulturellen Besonderheiten des Landes
 sind durch geeignete Massnahmen zu fördern.
 
-1. 1. 16 - 91
+1. 1. 19 - 103
 
 5
 
@@ -285,13 +280,13 @@ Anerkennung von gymnasialen Maturitätsausweisen (MAR)
 Art. 18 Die von einem Kanton nach eigenen Vorschriften erteilte Zweisprachige
 Maturität
 zweisprachige Maturität kann ebenfalls anerkannt werden.
-Art. 19 1 Abweichungen von Bestimmungen dieser Verordnung/ Schulversuche
-dieses Reglements für die Durchführung von Schulversuchen und für
-Schweizerschulen im Ausland können bewilligt werden.
+Art. 19 1 Abweichungen von Bestimmungen dieses Reglements Schulversuche
+für die Durchführung von Schulversuchen und für Schweizerschulen
+im Ausland können bewilligt werden.
 2 Abweichungen für Schulversuche sind von der Schweizerischen
 Maturitätskommission, solche für Schweizerschulen im Ausland vom
-Eidgenössischen Departement des Innern und vom Vorstand der EDK,
-zu bewilligen.
+Eidgenössischen Departement für Wirtschaft, Bildung und Forschung
+(WBF) zu bewilligen.
 Art. 20 1 Der Maturitätsausweis enthält:
 Formerforderan den
 a. die Aufschrift «Schweizerische Eidgenossenschaft» sowie die Kan- nisse
@@ -315,7 +310,7 @@ Fächer können im Maturitätsausweis ebenfalls aufgeführt werden.
 Art. 21 Aufgaben und Zusammensetzung der Schweizerischen
 Maturitätskommission richten sich nach der Verwaltungsvereinbarung
 vom 16. Januar / 15. Februar 1995 zwischen dem Schweizerischen Bundesrat und der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren.
-1. 1. 16 - 91
+1. 1. 19 - 103
 
 7
 
@@ -328,16 +323,15 @@ Zuständigkeit
 
 Art. 22 1 Der Kanton richtet sein Gesuch an die Schweizerische
 Maturitätskommission.
-2 Über Gesuche entscheiden das Eidgenössische Departement des
-Innern und der Vorstand der EDK auf Antrag der Schweizerischen
-Maturitätskommission.
+2 Über Gesuche entscheiden das WBF und der Vorstand der EDK
+auf Antrag der Schweizerischen Maturitätskommission.
 
 Rechtsschutz
 
 Art. 23
 a. Auf Bundesebene
-Gegen Verfügungen des Eidgenössischen Departementes des Innern
-kann der gesuchstellende Kanton Beschwerde führen. Das Verfahren richtet sich nach den allgemeinen Bestimmungen über die Bundesverwaltungsrechtspflege.
+Gegen Verfügungen des WBF kann der gesuchstellende Kanton Beschwerde führen. Das Verfahren richtet sich nach den allgemeinen
+Bestimmungen über die Bundesverwaltungsrechtspflege.
 b. Auf interkantonaler Ebene
 1 Lehnt der Vorstand ein Anerkennungsgesuch ab, können der gesuchstellende Kanton und der betroffene Träger der Schule innert
 60 Tagen den Entscheid bei der Plenarversammlung der EDK anfechten.
@@ -356,7 +350,7 @@ aufgehoben.
 Art. 25
 a. Auf Bundesebene
 Nach bisherigem Recht erteilte Anerkennungen sind noch acht
-Jahre ab Inkrafttreten dieser Verordnung gültig.
+Jahre ab Inkrafttreten der Verordnung des Bundes gültig.
 b. Auf interkantonaler Ebene
 Der Kanton hat bis spätestens acht Jahre nach Inkrafttreten dieses
 Reglements den Nachweis zu erbringen, dass seine Maturitätszeugnisse oder die von ihm anerkannten Maturitätszeugnisse den Bestimmungen dieses Reglements entsprechen.
@@ -376,10 +370,16 @@ beurteilt.
 bisherigem Recht anerkannt worden sind, sind innert einem Jahr nach
 Inkrafttreten der Änderungen vom 14. Juni 2007 an das neue Recht
 anzupassen. Die vorgenommenen Änderungen sind der Schweizerischen Maturitätskommission zur Überprüfung einzureichen.
-Art. 26 1 Diese Verordnung / dieses Reglement tritt am 1. August Inkrafttreten
-1995 in Kraft.
-2 Die Änderungen vom 14. Juni 2007 treten am 1. August 2007 in
-Kraft.
+Art. 25ter Informatik muss spätestens am 1. August 2022 als weite- Übergangsbestimmungen
+res obligatorisches Fach eingeführt sein.
+für die Änderungen vom
+21. Juni 2018
+
+Art. 26
+
+Dieses Reglement tritt am 1. August 1995 in Kraft.
+
+Inkrafttreten
 
 1
 
@@ -388,7 +388,7 @@ Ausgabe fasst die beiden Erlasse zusammen (Verwaltungsvereinbarung Bundesrat/EDK
 2 LS 410.4.
 3 SR 173.110.
 4 SR 414.110.
-5 Heute: Medizinalberufegesetz vom 23. Juni 2006 (SR 811.11).
-1. 1. 16 - 91
+5 SR 811.11.
+1. 1. 19 - 103
 
 9
