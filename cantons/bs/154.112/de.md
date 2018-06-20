@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "154.112"
 title: "Personalreglement der Gerichte"
 lang: "de"
-version: "2017-12-12"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/154.112/versions/4260/show_as_json"
+version: "2018-06-21"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/154.112/versions/4451/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5255"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Personalreglement der Gerichte
 
-Vom 15. Mai 2017 (Stand 12. Oktober 2017)
+Vom 15. Mai 2017 (Stand 21. Juni 2018)
 
 Der Gerichtsrat des Kantons Basel-Stadt,
 
@@ -27,7 +27,7 @@ beschliesst:
 
 <sup>1</sup> Dieses Reglement gilt für das Personal der Gerichte, einschliesslich der dem Zivilgericht angegliederten Ämter (§ 49 Abs. 1 GOG), nachfolgend „Gerichtspersonal“.
 
-<sup>2</sup> Für die Präsidien gelten diese personalrechtlichen Regelungen nur, soweit sie mit ihrer Stellung als Magistratspersonen vereinbar sind.
+<sup>2</sup> Für die Präsidien sowie die Richterinnen und Richter gelten diese personalrechtlichen Regelungen nur, soweit sie mit ihrer jeweiligen Stellung als Magistratspersonen vereinbar sind. \*
 
 <sup>3</sup> Die Regelungen betreffend die Altersvorsorge des Gerichtspersonals und die Pensionskasse Basel-Stadt sind nicht Gegenstand dieses Reglements.
 
@@ -75,6 +75,12 @@ beschliesst:
 
 <sup>2</sup> Die Aufgaben können an einzelne Mitarbeitende delegiert werden, mit Ausnahme der Zuständigkeit zur Ausrichtung von Prämien von Fr. 2'000.- oder mehr nach § 10 Abs. 2 und 3 der Verordnung. Darüber entscheidet das einzelne Gericht bzw. bei gerichtsübergreifenden Verbesserungsideen oder Ausrichtung von Prämien von über Fr. 10'000.- der Gerichtsrat.
 
+# 3. Besondere personalrechtliche Regelungen für die Gerichte \*
+
+###### § 8a \*
+
+<sup>1</sup> Die Präsidentinnen und Präsidenten, die Richterinnen und Richter, Gerichtsschreiberinnen und Gerichtsschreiber sowie weitere an der Beratung des Gerichts beteiligte Personen wie insbesondere Volontärinnen und Volontäre haben sich in Verhandlungen und bei der Eröffnung von Entscheiden in Anwesenheit der Parteien oder der Öffentlichkeit dem Tragen sichtbarer religiöser Symbole zu enthalten.
+
 # 4. Instanzenzug
 
 ###### § 9 Anfechtung von Verfügungen
@@ -92,12 +98,18 @@ KB 07.10.2017
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
 | 15.05.2017 | 12.10.2017 | Erlass | Erstfassung | KB 07.10.2017 |
+| 16.04.2018 | 21.06.2018 | § 1 Abs. 2 | geändert | KB 16.06.2018 |
+| 16.04.2018 | 21.06.2018 | Titel 3. | eingefügt | KB 16.06.2018 |
+| 16.04.2018 | 21.06.2018 | § 8a | eingefügt | KB 16.06.2018 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 15.05.2017 | 12.10.2017 | Erstfassung | KB 07.10.2017 |
+| § 1 Abs. 2 | 16.04.2018 | 21.06.2018 | geändert | KB 16.06.2018 |
+| Titel 3. | 16.04.2018 | 21.06.2018 | eingefügt | KB 16.06.2018 |
+| § 8a | 16.04.2018 | 21.06.2018 | eingefügt | KB 16.06.2018 |
 
 [^1]: SG 154.100.
 [^2]: SG 162.100.
