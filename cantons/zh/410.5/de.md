@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "410.5"
 title: "Reglement der EDK über die Anerkennung von gymnasialen Maturitätsausweisen"
 lang: "de"
-version: "2007-08-01"
-source: "https://zh.odat.ch/cc/410.5-091.html"
+version: "2018-06-21"
+source: "https://zh.odat.ch/cc/410.5-103.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22432"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -12,11 +12,11 @@ license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
 
 Reglement der EDK über die Anerkennung von gymnasialen Maturitätsausweisen (MAR)
 
-(vom 16. Januar / 15. Februar 1995) (Fassung vom 14. Juni 2007)[^1]
+(vom 16. Januar / 15. Februar 1995) (Fassung vom 21. Juni 2018)[^1]
 
 Der Schweizerische Bundesrat,
 
-gestützt auf Art. 39 Abs. 2 des ETH-Gesetzes vom 4. Oktober 1991[^2] sowie Art. 6 lit. b des Bundesgesetzes vom 19. Dezember 1877[^3] betreffend die Freizügigkeit des Medizinalpersonals in der Schweizerischen Eidgenossenschaft,
+gestützt auf Art. 39 Abs. 2 des ETH-Gesetzes vom 4. Oktober 1991[^2] sowie Art. 60 des Medizinalberufegesetzes vom 23. Juni 2006[^3],
 
 die Schweizerische Konferenz der kantonalen Erziehungsdirektoren (EDK),
 
@@ -28,7 +28,7 @@ beschliessen:
 
 ###### Art. 1 Gegenstand
 
-Diese Verordnung /dieses Reglement regelt die schweizerische Anerkennung von kantonalen und kantonal anerkannten gymnasialen Maturitätsausweisen.
+Dieses Reglement regelt die schweizerische Anerkennung von kantonalen und kantonal anerkannten gymnasialen Maturitätsausweisen.
 
 ###### Art. 2 Wirkung der Anerkennung
 
@@ -46,7 +46,7 @@ Diese Verordnung /dieses Reglement regelt die schweizerische Anerkennung von kan
 
 ###### Art. 3 Grundsatz
 
-Kantonale sowie von einem Kanton anerkannte Maturitätsausweise werden im Sinne dieser Verordnung/dieses Reglements schweizerisch anerkannt, wenn die Anerkennungsbedingungen dieses Abschnitts erfüllt sind.
+Kantonale sowie von einem Kanton anerkannte Maturitätsausweise werden im Sinne dieses Reglements schweizerisch anerkannt, wenn die Anerkennungsbedingungen dieses Abschnitts erfüllt sind.
 
 ###### Art. 4 Maturitätsschulen
 
@@ -82,7 +82,7 @@ Maturitätszeugnisse werden nur anerkannt, wenn sie an einer allgemeinbildenden 
 
 Die Maturitätsschulen unterrichten nach Lehrplänen, die vom Kanton erlassen oder genehmigt sind und sich auf den gesamtschweizerischen Rahmenlehrplan der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren abstützen.
 
-###### Art. 9 Maturitätsfächer
+###### Art. 9 Maturitätsfächer und weitere obligatorische Fächer
 
 <sup>1</sup> Die Grundlagenfächer, ein Schwerpunktfach, ein Ergänzungsfach und die Maturaarbeit bilden die Maturitätsfächer.
 
@@ -130,7 +130,10 @@ Die Maturitätsschulen unterrichten nach Lehrplänen, die vom Kanton erlassen od
 
 <sup>5</sup> Eine Sprache, die als Grundlagenfach belegt wird, kann nicht gleichzeitig als Schwerpunktfach gewählt werden. Ebenso ist die gleichzeitige Wahl eines Faches als Schwerpunkt- und Ergänzungsfach ausgeschlossen. Die Wahl von Musik oder Bildnerischem Gestalten als Schwerpunktfach schliesst die Wahl von Musik, Bildnerischem Gestalten oder Sport als Ergänzungsfach aus.
 
-<sup>5bis</sup> Als weiteres obligatorisches Fach belegen alle Schülerinnen und Schüler eine Einführung in Wirtschaft und Recht.
+<sup>5bis</sup> Als weitere obligatorische Fächer belegen alle Schülerinnen und Schüler:
+
+- a. Informatik,
+- b. Wirtschaft und Recht.
 
 <sup>6</sup> Für die Ausbildungsangebote der Maturitätsschulen in den Grundlagen-, Schwerpunkt- und Ergänzungsfächern sind die Bestimmungen der Kantone massgebend.
 
@@ -144,25 +147,31 @@ Schülerinnen und Schüler müssen allein oder in einer Gruppe eine grössere ei
 
 Die gesamte Unterrichtszeit für die in Art. 9 aufgeführten Fächer muss folgende Anteile umfassen:
 
-| a. Grundlagenfächer und obligatorische Fächer: 1. Sprachen (Erstsprache, zweite und dritte Sprache) | 30–40% |
-|---|---|
-| 2. Mathematik und Naturwissenschaften (Biologie, Chemie und Physik) | 25–35% |
-| 3. Geistes- und Sozialwissenschaften (Geschichte, Geografie, Einführung in Wirtschaft und Recht sowie allenfalls Philosophie) | 10–20% |
-| 4. Kunst (Bildnerisches Gestalten und/oder Musik) | 5–10% |
-| b. für den Wahlbereich: |  |
-| Schwerpunkt- und Ergänzungsfach sowie Maturaarbeit: | 15–25% |
-| Interdisziplinarität Art. 11<sup>bis</sup>Jede Schule stellt sicher, dass die Schülerinnen und Schüler mit fächerübergreifenden Arbeitsweisen vertraut sind. |  |
+- a. für die Grundlagenfächer und die weiteren obligatorischen Fächer:
+  - 1. Sprachen (Erstsprache, zweite und dritte Sprache) 30–40%
+  - 2. Mathematik, Informatik und Naturwissenschaften (Biologie, Chemie und Physik) 27–37% 3. Geistes- und Sozialwissenschaften (Geschichte, Geografie, Wirtschaft und Recht sowie allenfalls Philosophie) 10–20% (Bildnerisches Gestalten und/oder Musik) 5–10%
+- b. für den Wahlbereich: Schwerpunkt- und Ergänzungsfach sowie Maturaarbeit: 15–25%
+  - 4. Kunst
+
+###### Art. 11 Interdisziplinarität
+
+# <sup>bis</sup>
+
+Jede Schule stellt sicher, dass die Schülerinnen und Schüler mit fächerübergreifenden Arbeitsweisen vertraut sind.
 
 ###### Art. 12 Dritte Landessprache
 
 Neben dem Angebot der Landessprachen im Bereich der Grundlagen- und Schwerpunktfächer muss auch eine dritte Landessprache als Freifach angeboten werden. Die Kenntnis und das Verständnis der regionalen und kulturellen Besonderheiten des Landes sind durch geeignete Massnahmen zu fördern.
 
-*Rätoromanisch*
+###### Art. 13 Rätoromanisch
 
-| Art. 13 Im Kanton Graubünden kann die rätoromanische Sprache zusammen mit der Unterrichtssprache als Erstsprache (Art. 9 Abs. 2 lit. a) bezeichnet werden. Art. 14 <sup>1</sup>Eine Maturitätsprüfung findet in mindestens fünf Maturitätsfächern statt. Die Prüfungen sind schriftlich; es kann zusätzlich mündlich geprüft werden. <sup>2</sup>Prüfungsfächer sind: |
-|---|
+Im Kanton Graubünden kann die rätoromanische Sprache zusammen mit der Unterrichtssprache als Erstsprache (Art. 9 Abs. 2 lit. a) bezeichnet werden.
 
-*Prüfungsfächer*
+###### Art. 14 Prüfungsfächer
+
+<sup>1</sup> Eine Maturitätsprüfung findet in mindestens fünf Maturitätsfächern statt. Die Prüfungen sind schriftlich; es kann zusätzlich mündlich geprüft werden.
+
+<sup>2</sup> Prüfungsfächer sind:
 
 - a. die Erstsprache,
 - b. eine zweite Landessprache oder eine zweite Kantonssprache im Sinne von Art. 9 Abs. 7,
@@ -203,9 +212,9 @@ Die von einem Kanton nach eigenen Vorschriften erteilte zweisprachige Maturität
 
 ###### Art. 19 Schulversuche
 
-<sup>1</sup> Abweichungen von Bestimmungen dieser Verordnung/ dieses Reglements für die Durchführung von Schulversuchen und für Schweizerschulen im Ausland können bewilligt werden.
+<sup>1</sup> Abweichungen von Bestimmungen dieses Reglements für die Durchführung von Schulversuchen und für Schweizerschulen im Ausland können bewilligt werden.
 
-<sup>2</sup> Abweichungen für Schulversuche sind von der Schweizerischen Maturitätskommission, solche für Schweizerschulen im Ausland vom Eidgenössischen Departement des Innern und vom Vorstand der EDK, zu bewilligen.
+<sup>2</sup> Abweichungen für Schulversuche sind von der Schweizerischen Maturitätskommission, solche für Schweizerschulen im Ausland vom Eidgenössischen Departement für Wirtschaft, Bildung und Forschung (WBF) zu bewilligen.
 
 ###### Art. 20 Formerfordernisse an den Ausweis
 
@@ -235,11 +244,11 @@ Aufgaben und Zusammensetzung der Schweizerischen Maturitätskommission richten s
 
 1 Der Kanton richtet sein Gesuch an die Schweizerische Maturitätskommission.
 
-<sup>2</sup> Über Gesuche entscheiden das Eidgenössische Departement des Innern und der Vorstand der EDK auf Antrag der Schweizerischen Maturitätskommission.
+<sup>2</sup> Über Gesuche entscheiden das WBF und der Vorstand der EDK auf Antrag der Schweizerischen Maturitätskommission.
 
 ###### Art. 23 Rechtsschutz
 
-- a. Auf Bundesebene Gegen Verfügungen des Eidgenössischen Departementes des Innern kann der gesuchstellende Kanton Beschwerde führen. Das Verfahren richtet sich nach den allgemeinen Bestimmungen über die Bundesverwaltungsrechtspflege.
+- a. Auf Bundesebene Gegen Verfügungen des WBF kann der gesuchstellende Kanton Beschwerde führen. Das Verfahren richtet sich nach den allgemeinen Bestimmungen über die Bundesverwaltungsrechtspflege.
 - b. Auf interkantonaler Ebene
 
 <sup>1</sup> Lehnt der Vorstand ein Anerkennungsgesuch ab, können der gesuchstellende Kanton und der betroffene Träger der Schule innert 60 Tagen den Entscheid bei der Plenarversammlung der EDK anfechten.
@@ -254,7 +263,7 @@ Die Verordnung des Schweizerischen Bundesrates vom 22. Mai 1968 über die Anerke
 
 ###### Art. 25 Übergangsbestimmungen
 
-- a. Auf Bundesebene Nach bisherigem Recht erteilte Anerkennungen sind noch acht Jahre ab Inkrafttreten dieser Verordnung gültig.
+- a. Auf Bundesebene Nach bisherigem Recht erteilte Anerkennungen sind noch acht Jahre ab Inkrafttreten der Verordnung des Bundes gültig.
 - b. Auf interkantonaler Ebene Der Kanton hat bis spätestens acht Jahre nach Inkrafttreten dieses Reglements den Nachweis zu erbringen, dass seine Maturitätszeugnisse oder die von ihm anerkannten Maturitätszeugnisse den Bestimmungen dieses Reglements entsprechen.
 
 ###### Art. 25 Übergangsbestimmungen für die Änderungen vom 14. Juni 2007
@@ -267,14 +276,18 @@ Die Verordnung des Schweizerischen Bundesrates vom 22. Mai 1968 über die Anerke
 
 <sup>3</sup> Ausbildungen, deren Abschlüsse (Maturitätsausweise) gemäss bisherigem Recht anerkannt worden sind, sind innert einem Jahr nach Inkrafttreten der Änderungen vom 14. Juni 2007 an das neue Recht anzupassen. Die vorgenommenen Änderungen sind der Schweizerischen Maturitätskommission zur Überprüfung einzureichen.
 
+###### Art. 25 Übergangsbestimmungen für die Änderungen vom 21. Juni 2018
+
+# <sup>ter</sup>
+
+Informatik muss spätestens am 1. August 2022 als weiteres obligatorisches Fach eingeführt sein.
+
 ###### Art. 26 Inkrafttreten
 
-<sup>1</sup> Diese Verordnung / dieses Reglement tritt am 1. August 1995 in Kraft.
-
-<sup>2</sup> Die Änderungen vom 14. Juni 2007 treten am 1. August 2007 in Kraft.
+Dieses Reglement tritt am 1. August 1995 in Kraft.
 
 [^1]: OS 64, 485. Bundesrat und EDK haben je separate, aber aufeinander abgestimmte Erlasse für ihren Zuständigkeitsbereich beschlossen. Die vorliegende Ausgabe fasst die beiden Erlasse zusammen (Verwaltungsvereinbarung Bundesrat/EDK Art. 1 Abs. 3).
 [^2]: SR 414.110.
-[^3]: Heute: Medizinalberufegesetz vom 23. Juni 2006 (SR 811.11).
+[^3]: SR 811.11.
 [^4]: LS 410.4.
 [^5]: SR 173.110.
