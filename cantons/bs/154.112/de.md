@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "154.112"
 title: "Personalreglement der Gerichte"
 lang: "de"
-version: "2017-12-12"
-source: "https://www.lexfind.ch/tolv/23128/de"
+version: "2018-06-21"
+source: "https://www.lexfind.ch/tolv/23131/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5255"
 format: "pdf"
 ---
@@ -14,10 +14,10 @@ Gerichte: Personalreglement
 154.112
 
 Personalreglement der Gerichte
-Vom 15. Mai 2017 (Stand 12. Oktober 2017)
+Vom 15. Mai 2017 (Stand 21. Juni 2018)
 Der Gerichtsrat des Kantons Basel-Stadt,
-gestützt auf § 9 Abs. 2 Ziff. 3 und § 62 Abs. 1 des Gesetzes betref fend die Organisation der Gerichte und der Staatsanwaltschaft (Gerichtsorganisationsgesetz, GOG) vom 3. Juni 2015 1) und § 3 Abs. 2 des
-Personalgesetzes vom 17. November 1999 2),
+gestützt auf § 9 Abs. 2 Ziff. 3 und § 62 Abs. 1 des Gesetzes betref fend die Organisation der Gerichte und der Staatsanwaltschaft (Gerichtsorganisationsgesetz, GOG) vom 3. Juni 2015 1) und § 3 Abs. 2
+des Personalgesetzes vom 17. November 1999 2),
 beschliesst:
 
 1. Allgemeines
@@ -28,11 +28,12 @@ Geltungsbereich
 Dieses Reglement gilt für das Personal der Gerichte, einschliesslich
 der dem Zivilgericht angegliederten Ämter (§ 49 Abs. 1 GOG), nachfolgend „Gerichtspersonal“.
 2
-Für die Präsidien gelten diese personalrechtlichen Regelungen nur,
-soweit sie mit ihrer Stellung als Magistratspersonen vereinbar sind.
+Für die Präsidien sowie die Richterinnen und Richter gelten diese
+personalrechtlichen Regelungen nur, soweit sie mit ihrer jeweiligen
+Stellung als Magistratspersonen vereinbar sind. 3)
 3
-Die Regelungen betreffend die Altersvorsorge des Gerichtspersonals
-und die Pensionskasse Basel-Stadt sind nicht Gegenstand dieses Reglements.
+Die Regelungen betreffend die Altersvorsorge des Gerichtspersonals und die Pensionskasse Basel-Stadt sind nicht Gegenstand dieses
+Reglements.
 1
 
 § 2
@@ -48,14 +49,16 @@ Reglemente, Richtlinien und Weisungen etc. des Zentralen Personaldienstes.
 
 Sozialpartnerschaftliche Zusammenarbeit
 
-Soweit ein Geschäft in der Kompetenz des Gerichtsrates liegt, wendet er die Verordnung über die Sozialpartnerschaftliche Zusammenarbeit in der Kantonalen Verwaltung Basel-Stadt vom 5. Mai 2009 analog an.
+Soweit ein Geschäft in der Kompetenz des Gerichtsrates liegt, wendet er die Verordnung über die Sozialpartnerschaftliche Zusammenarbeit in der Kantonalen Verwaltung Basel-Stadt vom 5. Mai
+2009 analog an.
 1
-
-1)
-2)
 
 SG 154.100.
 SG 162.100.
+3)
+Fassung vom 16. April 2018, in Kraft seit 21. Juni 2018 (KB 16.06.2018)
+1)
+2)
 
 1
 
@@ -70,7 +73,8 @@ Gerichtsrat und einzelne Gerichte
 
 Weist ein kantonaler Erlass betreffend das Staatspersonal dem Regierungsrat eine Zuständigkeit zu, so tritt an dessen Stelle im Geltungsbereich dieses Reglements vorbehältlich einer abweichenden
 Bestimmung der Gerichtsrat. An die Stelle der Regierungspräsidentin
-bzw. des Regierungspräsidenten tritt die oder der Vorsitzende des Gerichtsrats.
+bzw. des Regierungspräsidenten tritt die oder der Vorsitzende des
+Gerichtsrats.
 2
 Weist ein kantonaler Erlass betreffend das Staatspersonal einem Departement, einer Departementsvorsteherin oder einem Departementsvorsteher, einer Departementsleitung, einer Direktion oder der
 Personalchefin oder dem Personalchef eine Zuständigkeit zu, so treten
@@ -83,7 +87,8 @@ einer abweichenden Bestimmung die einzelnen Gerichte.
 Gerichtsinterne Zuständigkeit
 
 Die einzelnen Gerichte regeln die internen Zuständigkeiten durch
-Reglement, Richtlinien oder Weisungen, wobei vorbehältlich einer abweichenden reglementarischen Ordnung die jeweilige Präsidienkonferenz zuständig ist.
+Reglement, Richtlinien oder Weisungen, wobei vorbehältlich einer
+abweichenden reglementarischen Ordnung die jeweilige Präsidienkonferenz zuständig ist.
 2
 Die Präsidienkonferenz der einzelnen Gerichte kann diese Zuständigkeit delegieren.
 3
@@ -135,8 +140,16 @@ zuweist, werden von den einzelnen Gerichten wahrgenommen, bei gerichtsübergreif
 2
 Die Aufgaben können an einzelne Mitarbeitende delegiert werden,
 mit Ausnahme der Zuständigkeit zur Ausrichtung von Prämien von
-Fr. 2'000.- oder mehr nach § 10 Abs. 2 und 3 der Verordnung. Darüber
-entscheidet das einzelne Gericht bzw. bei gerichtsübergreifenden Verbesserungsideen oder Ausrichtung von Prämien von über Fr. 10'000.der Gerichtsrat.
+Fr. 2'000.- oder mehr nach § 10 Abs. 2 und 3 der Verordnung. Darüber entscheidet das einzelne Gericht bzw. bei gerichtsübergreifenden
+Verbesserungsideen oder Ausrichtung von Prämien von über
+Fr. 10'000.- der Gerichtsrat.
+1
+
+3. Besondere personalrechtliche Regelungen für die Gerichte 4)
+§ 8a 5)
+Die Präsidentinnen und Präsidenten, die Richterinnen und Richter,
+Gerichtsschreiberinnen und Gerichtsschreiber sowie weitere an der
+Beratung des Gerichts beteiligte Personen wie insbesondere Volontärinnen und Volontäre haben sich in Verhandlungen und bei der Eröffnung von Entscheiden in Anwesenheit der Parteien oder der Öffentlichkeit dem Tragen sichtbarer religiöser Symbole zu enthalten.
 1
 
 4. Instanzenzug
@@ -149,8 +162,20 @@ durch Rekurs an das Verwaltungsgericht angefochten werden (§ 10
 Abs. 1 des Gesetzes über die Verfassungs- und Verwaltungsrechtspflege (VRPG) vom 14. Juni 1928).
 1
 
+4)
+5)
+
+Eingefügt am 16. April 2018, in Kraft seit 21. Juni 2018 (KB 16.06.2018)
+Eingefügt am 16. April 2018, in Kraft seit 21. Juni 2018 (KB 16.06.2018)
+
+3
+
+154.112
+
+Gerichte / Staatsanwaltschaft
+
 Schlussbestimmung
 Dieses Reglement ist zu publizieren. Es tritt am fünften Tag nach der
 Publikation in Kraft.
 
-3
+4
