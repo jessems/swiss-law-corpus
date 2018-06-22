@@ -4,8 +4,8 @@ sr: "916.443.107"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/832"
 title: "Ordinanza dell'USAV del 18 dicembre 2017 che istituisce provvedimenti contro la propagazione della peste suina africana nel traffico con Stati membri dell'Unione europea, Islanda et Norvegia"
 lang: "it"
-version: "2018-06-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/832/20180615/it/pdf-a/fedlex-data-admin-ch-eli-cc-2017-832-20180615-it-pdf-a.pdf"
+version: "2018-06-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/832/20180623/it/pdf-a/fedlex-data-admin-ch-eli-cc-2017-832-20180623-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Ordinanza dell’USAV
 che istituisce provvedimenti contro la
 propagazione della peste suina africana nel traffico con
 Stati membri dell’Unione europea, Islanda e Norvegia1
-del 18 dicembre 2017 (Stato 15 giugno 2018)
+del 18 dicembre 2017 (Stato 23 giugno 2018)
 
 L’Ufficio federale della sicurezza alimentare e di veterinaria (USAV),
 visto l’articolo 24 capoverso 3 lettera a della legge del 1° luglio 19662
@@ -217,13 +217,13 @@ Atto normativo di base UE
 Titolo e data di pubblicazione dell’atto normativo di base nonché atti modificatori
 con date di pubblicazione
 
-Decisione di esecuzione Decisione di esecuzione 2014/709/UE della Commissione, del
+Decisione di esecuzione Decisione di esecuzione 2014/709/UE della Commissione,
 2014/709/UE
-9 ottobre 2014, recante misure di protezione contro la peste
+del 9 ottobre 2014, recante misure di protezione contro la peste
 suina africana in taluni Stati membri e che abroga la decisione
 di esecuzione 2014/178/UE della Commissione, GU L 295
 dell’11.10.2014, pag. 63; modificata da ultimo dalla decisione
-di esecuzione (UE) 2018/834, GU L 140 del 6.6.2018, pag. 89.
+di esecuzione (UE) 2018/883, GU L 155 del 19.6.2018, pag. 10.
 
 Nell’allegato della decisione di esecuzione sopra citata, determinate zone negli Stati
 membri interessati sono suddivise in base al rischio di introduzione della peste suina
@@ -247,19 +247,22 @@ Lettonia
 Lituania
 Polonia
 Repubblica ceca
-Ungheria
 
 18
 
 4
 
-Nuovo testo giusta il n. II dell’O dell’USAV del 13 giu. 2018, in vigore dal
-15 giu. 2018 (RU 2018 2327).
+Nuovo testo giusta il n. II dell’O dell’USAV del 13 giu. 2018 (RU 2018 2327).
+Aggiornato dal n. I dell’O dell’USAV del 21 giu. 2018, in vigore dal 23 giu. 2018
+(RU 2018 2423).
 
 Provvedimenti contro la propagazione della peste suina africana
 nel traffico con Stati membri dell’UE, Islanda e Norvegia. O dell’USAV
 
 916.443.107
+
+Romania
+Ungheria
 
 Stati membri con zone figuranti nella parte II
 Nei seguenti Stati membri dell’UE vi sono zone di cui all’allegato parte II della
@@ -269,6 +272,7 @@ Lettonia
 Lituania
 Polonia
 Repubblica ceca
+Romania
 Ungheria
 
 Stati membri con zone figuranti nella parte III
@@ -278,6 +282,7 @@ Estonia
 Lettonia
 Lituania
 Polonia
+Romania
 
 Stati membri con zone figuranti nella parte IV
 Nel seguente Stato membro dell’UE vi sono zone di cui all’allegato parte IV della
@@ -290,16 +295,6 @@ Zone infette
 
 Gli Stati membri dell’UE e le zone infette secondo la direttiva 2002/60/CE19 ubicate
 al di fuori delle zone di cui al numero 1 sono stabiliti nelle seguenti decisioni di esecuzione:
-Atto normativo di base UE
-
-Titolo e data di pubblicazione dell’atto normativo di base nonché atti modificatori
-con date di pubblicazione
-
-Decisione di esecuzione Decisione di esecuzione (UE) 2018/758 della Commissione, del
-(UE) 2018/758
-23 maggio 2018, riguardante alcune misure di protezione temporanee in relazione alla peste suina africana in Ungheria, versione
-della GU L 128 del 24.5.2018, pag. 16.
-
 19
 
 Cfr. nota a piè di pagina relativa all’art. 2 lett. b.
@@ -315,6 +310,10 @@ Produzione agricola
 Titolo e data di pubblicazione dell’atto normativo di base nonché atti modificatori
 con date di pubblicazione
 
+Decisione di esecuzione Decisione di esecuzione (UE) 2018/758 della Commissione, del
+(UE) 2018/758
+23 maggio 2018, riguardante alcune misure di protezione temporanee in relazione alla peste suina africana in Ungheria, versione
+della GU L 128 del 24.5.2018, pag. 16.
 Decisione di esecuzione Decisione di esecuzione (UE) 2018/835 della Commissione, del
 (UE) 2018/835
 4 giugno 2018, relativa ad alcuni provvedimenti cautelari contro la
