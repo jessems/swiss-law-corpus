@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "111.1"
 title: "Verfassung des Kantons Zug"
 lang: "de"
-version: "2013-11-02"
-source: "https://bgs.zg.ch/api/de/texts_of_law/111.1/versions/1270/show_as_json"
+version: "2018-06-23"
+source: "https://bgs.zg.ch/api/de/texts_of_law/111.1/versions/1827/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19965"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verfassung<br>des Kantons Zug
 
-Vom 31. Januar 1894 (Stand 2. November 2013)
+Vom 31. Januar 1894 (Stand 23. Juni 2018)
 
 # 1. Allgemeine Grundsätze
 
@@ -193,7 +193,7 @@ Vom 31. Januar 1894 (Stand 2. November 2013)
 
 <sup>2</sup> Das Recht, zu stimmen und zu wählen sowie die Wählbarkeit besitzen: Alle Kantonsbürger und -bürgerinnen und im Kanton gesetzlich niedergelassenen Schweizer Bürger und Bürgerinnen, welche das 18. Altersjahr zurückgelegt haben und sich nicht in einem der unten aufgeführten Ausnahmefälle befinden. \*
 
-<sup>3</sup> Wer wegen Geisteskrankheit oder Geistesschwäche entmündigt ist, hat kein Stimmrecht. \*
+<sup>3</sup> Personen, die wegen dauerhafter Urteilsunfähigkeit unter umfassender Beistandschaft stehen oder durch eine vorsorgebeauftragte Person vertreten werden, haben kein Stimmrecht. \*
 
 ###### § 28 \*
 
@@ -765,6 +765,7 @@ GS 7, 362 (SH I, 3)
 | 02.05.2013 | 02.11.2013 | § 78 Abs. 2a | eingefügt | GS 2013/063 |
 | 09.06.2013 | 15.06.2013 | § 78 Abs. 2 | geändert | GS 2013/023 |
 | 09.06.2013 | 15.06.2013 | § 78 Abs. 3 | geändert | GS 2013/023 |
+| 29.03.2018 | 23.06.2018 | § 27 Abs. 3 | geändert | GS 2018/022 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -795,6 +796,7 @@ GS 7, 362 (SH I, 3)
 | § 27 Abs. 2 | 24.04.1980 | 01.08.1981 | unbekannt | GS 22, 87 |
 | § 27 Abs. 3 | 04.09.1980 | 01.01.1982 | unbekannt | GS 22, 91 |
 | § 27 Abs. 3 | 28.09.2006 | 30.06.2007 | unbekannt | GS 29, 233 |
+| § 27 Abs. 3 | 29.03.2018 | 23.06.2018 | geändert | GS 2018/022 |
 | § 28 | 04.09.1980 | 01.01.1982 | unbekannt | GS 22, 91 |
 | § 29 | 25.10.1954 | 01.07.1955 | unbekannt | GS 17, 192 |
 | § 31 Abs. 1, d), 4. | 28.03.1996 | 01.01.1997 | unbekannt | GS 25, 287 |
