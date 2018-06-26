@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 1 10.11"
 title: "Règlement relatif à la construction, à la rénovation et à la transformation des locaux de l’enseignement primaire régulier et spécialisé"
 lang: "fr"
-version: "2018-06-06"
-source: "https://www.lexfind.ch/tolv/173882/fr"
+version: "2018-06-27"
+source: "https://www.lexfind.ch/tolv/173883/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31281"
 format: "pdf"
 ---
@@ -27,8 +27,8 @@ Art. 1 Champ d'application
 1 Le présent règlement s'applique à la construction, à la rénovation, à l'agrandissement et à la transformation de toutes les installations scolaires destinées à l'enseignement obligatoire
 du degré primaire de l'école publique.
 2 Il s'applique également aux équipements scolaires.
-3 Est exclu du champ d'application le matériel pédagogique dont la définition et l'acquisition sont du ressort exclusif du département de la formation et de la jeunesse (ci-après :
-département).
+3 Est exclu du champ d'application le matériel pédagogique dont la définition et l'acquisition sont du ressort exclusif du département de l’instruction publique, de la formation et de la
+jeunesse(1) (ci-après : département).
 4 La procédure d'autorisation de construire prévue par la loi sur les constructions et les installations diverses, du 14 avril 1988, est réservée.
 Art. 2 Définition
 1 Sont considérés comme installations scolaires l'ensemble des locaux dédiés à l'enseignement régulier et spécialisé, les locaux pour le personnel d’enseignement et ceux destinés au
@@ -93,8 +93,8 @@ Le présent règlement entre en vigueur le lendemain de sa publication dans la F
 Art. 11 Disposition transitoire
 Le présent règlement ne s'applique pas aux projets de construction, de rénovation et de transformation en cours avant son entrée en vigueur.
 ANNEXE
-1. Localisation du bâtiment scolaire
 
+1. Localisation du bâtiment scolaire
 Le terrain destiné à recevoir un bâtiment scolaire doit être :
 a) central par rapport à la zone de logements, pour éviter des parcours trop longs pour les élèves;
 b) d’accès facile, y compris pour les personnes à mobilité réduite, en tenant compte en particulier des dangers de la circulation. Les grands axes de circulation constituent
@@ -180,8 +180,8 @@ condition n’est pas remplie, la commune doit assurer la mise à disposition d�
 3 L'enseignement de la natation étant à la grille horaire, la mise à disposition d'un bassin de natation à proximité de l'école est exigée. Lors de l'utilisation du bassin et des vestiaires par
 l'école, l'accès à tiers est interdit. Les modalités y relatives sont fixées dans une directive établie en consultation avec l'Association des communes genevoises.
 5. Programme des locaux pour l'enseignement spécialisé
-1 Le programme des locaux pour l'enseignement spécialisé varie en fonction des modalités de prises en charge des élèves et de leur nombre. En fonction des besoins spécifiques de
 
+1 Le programme des locaux pour l'enseignement spécialisé varie en fonction des modalités de prises en charge des élèves et de leur nombre. En fonction des besoins spécifiques de
 ces élèves, ceux-ci peuvent partager des locaux communs avec les élèves de l’enseignement régulier et/ou disposer de locaux propres, adaptés.
 2 Les locaux prévus pour l'enseignement régulier peuvent être selon les cas utilisés par l'enseignement spécialisé, mais avec un effectif plus restreint, en principe pour un maximum de
 24 élèves organisés en plusieurs groupes.
@@ -219,6 +219,11 @@ régulier et spécialisé
 
 23.05.2018
 
-Modification : néant
-
 06.06.2018
+
+27.06.2018
+
+27.06.2018
+
+Modification :
+1. n.t. : rectification selon 7C/1, B 2 05 (1/3)
