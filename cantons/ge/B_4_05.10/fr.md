@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 4 05.10"
 title: "Règlement sur l'organisation de l'administration cantonale"
 lang: "fr"
-version: "2018-06-01"
-source: "https://www.lexfind.ch/tolv/169812/fr"
+version: "2018-06-27"
+source: "https://www.lexfind.ch/tolv/169815/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30883"
 format: "pdf"
 ---
@@ -28,7 +28,7 @@ Art. 1 Départements
 1 L’administration cantonale se compose de la chancellerie d’Etat et des 8 départements suivants :
 a) présidentiel;
 b) finances et ressources humaines;
-c) formation et jeunesse;
+c) instruction publique, formation et jeunesse; (1)
 d) sécurité;
 e) territoire;
 f) infrastructures;
@@ -38,13 +38,10 @@ h) cohésion sociale.
 Art. 2 Présidentiel (PRE)
 1 Le département présidentiel comprend :
 a) les services de la chancellerie d’Etat mentionnés à l’article 10;
-b) la direction générale de l’intérieur, qui comprend :
-– le service de surveillance des communes;
-c) la direction générale de l'extérieur, qui comprend :
+b) la direction générale de l'extérieur, qui comprend :
 1° le service des affaires extérieures et fédérales,
 2° le service de la Genève internationale,
-3° le service de la solidarité internationale;
-d) la direction générale du développement économique, de la recherche et de l'innovation.
+3° le service de la solidarité internationale. (2)
 2 Les organismes suivants sont rattachés administrativement au département présidentiel :
 a) le groupe de confiance;
 b) le préposé cantonal à la protection des données et à la transparence;
@@ -54,18 +51,13 @@ e) l’instance cantonale de médiation.
 3 Les organismes suivants sont placés sous la surveillance du département présidentiel :
 a) la Fondation des immeubles pour les organisations internationales (FIPOI);
 b) le centre d’accueil pour la Genève internationale;
-c) le Club suisse de la presse;
-d) l’Aéroport international de Genève;
-e) Palexpo SA;
-f) les Ports Francs et Entrepôts de Genève SA;
-g) la Fondation Genève Tourisme & Congrès;
-h) l’Office pour la promotion de l’industrie et des technologies (OPI).
+c) le Club suisse de la presse.
 Art. 3 Finances et ressources humaines (DF)
 1 Le département des finances et des ressources humaines comprend :
 a) le secrétariat général, qui comprend :
 1° la direction financière,
 2° la direction des ressources humaines,
-3° la direction de l'organisation et de la sécurité de l'information, de la la logistique et du contrôle interne;
+3° la direction de l'organisation et de la sécurité de l'information, de la logistique et du contrôle interne;
 b) la direction générale des finances de l’Etat, qui comprend :
 1° la direction finance et comptabilité de l’Etat de Genève,
 2° la direction de la trésorerie générale de l’Etat de Genève,
@@ -89,14 +81,13 @@ f) le bureau de la promotion de l’égalité entre femmes et hommes et de prév
 3 Les organismes suivants sont placés sous la surveillance du département :
 a) l’autorité cantonale de surveillance des fondations et des institutions de prévoyance;
 b) les Rentes genevoises – Assurance pour la vieillesse;
-c) la caisse publique de prêts sur gages;
-d) la Fondation d’aide aux entreprises (FAE).
+c) la caisse publique de prêts sur gages.
 4 L’office du personnel de l'Etat gère administrativement :
 a) le personnel du secrétariat général du Grand Conseil sur délégation du bureau du Grand Conseil;
 b) les magistrats et le personnel du pouvoir judiciaire sur délégation de la commission de gestion du pouvoir judiciaire;
 c) les magistrats et le personnel de la Cour des comptes sur délégation de la Cour des comptes.
-Art. 4 Formation et jeunesse (DFJ)
-1 Le département de la formation et de la jeunesse comprend :
+Art. 4 Instruction publique, formation et jeunesse (DIP) (1)
+1 Le département de l’instruction publique, de la formation et de la jeunesse comprend : (1)
 a) le secrétariat général, qui comprend :
 1° l'unité des Hautes écoles,
 2° la direction des finances,
@@ -108,7 +99,6 @@ a) le secrétariat général, qui comprend :
 b) le service de médiation scolaire;
 c) le service de l’enseignement privé;
 d) le service de la recherche en éducation;
-
 e) le service écoles-médias;
 f) le service écoles et sport, art, citoyenneté;
 g) la direction générale de l'office de l'enfance et de la jeunesse, qui comprend :
@@ -117,6 +107,7 @@ g) la direction générale de l'office de l'enfance et de la jeunesse, qui compr
 – le service dentaire scolaire,
 2° la direction de la protection de l'enfance et de la jeunesse, qui comprend :
 – le service de protection des mineurs,
+
 3° la direction de la coordination des prestations déléguées et de la surveillance, qui comprend :
 – le secrétariat à la pédagogie spécialisée,
 – le service d'autorisation et de surveillance de l'accueil de jour,
@@ -196,10 +187,18 @@ e) l'office cantonal de la protection de la population et des affaires militaire
 3° le service de la sécurité incendie et technique,
 4° le centre de la logistique civile et militaire,
 5° l'état-major cantonal de conduite,
-6° le centre d'analyse des risques.
+6° le centre d'analyse des risques;
+f) la direction générale du développement économique, de la recherche et de l'innovation; (2)
+g) la direction générale de l’intérieur, qui comprend :
+– le service de surveillance des communes. (2)
 2 Les organismes suivants sont placés sous la surveillance du département :
 a) les offices communaux de l'état civil;
-b) le corps de musique officiel de Landwehr.
+b) le corps de musique officiel de Landwehr;
+c) Palexpo SA;(2)
+d) les Ports Francs et Entrepôts de Genève SA; (2)
+e) la Fondation Genève Tourisme & Congrès; (2)
+f) l’Office pour la promotion de l’industrie et des technologies (OPI); (2)
+g) la Fondation d’aide aux entreprises (FAE). (2)
 Art. 6 Territoire (DT)
 1 Le département du territoire comprend :
 a) le secrétariat général, qui comprend :
@@ -212,9 +211,9 @@ a) le secrétariat général, qui comprend :
 7° la direction de l’information du territoire,
 8° le service cantonal du développement durable;
 b) l'office de l'urbanisme, qui comprend :
+
 1° la direction de la planification directrice cantonale et régionale,
 2° la direction du développement urbain,
-
 3° la direction juridique,
 4° la direction administrative et financière;
 c) l'office cantonal du logement et de la planification foncière, qui comprend :
@@ -293,7 +292,8 @@ f) la direction générale des systèmes d’information et du numérique, qui c
 2 Les organismes suivants sont placés sous la surveillance du département :
 a) les Transports publics genevois (TPG);
 b) la Compagnie générale de navigation sur le Lac Léman (CGN);
-c) la Fondation des parkings (FP).
+c) la Fondation des parkings (FP);
+d) l’Aéroport international de Genève.(2)
 Art. 8 Emploi et santé (DES)
 1 Le département de l’emploi et de la santé comprend :
 a) le secrétariat général, qui comprend :
@@ -317,10 +317,10 @@ d) l'office des poursuites et des faillites, qui comprend :
 – la direction de la préexécution,
 – la direction des saisies et séquestres,
 – la direction des caisses et services généraux,
+
 – la direction financière et du contrôle interne,
 – la direction juridique et de la formation,
 2° l'office des faillites, qui comprend :
-
 – la direction de l'exécution forcée I,
 – la direction de l'exécution forcée II,
 – la direction administration, finances et logistique;
@@ -403,10 +403,17 @@ B 4 05.10
 
 R sur l’organisation de l’administration cantonale
 
-Modification : néant
-
 Date d'adoption
-01.06.2018
 
 Entrée en vigueur
+
 01.06.2018
+
+01.06.2018
+
+27.06.2018
+
+27.06.2018
+
+Modifications :
+1. n.t. : 1/1c, 4 (note), 4/1 phr. 1
