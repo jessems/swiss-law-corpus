@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "D 1 05.04"
 title: "Règlement sur la planification financière et le contrôle budgétaire"
 lang: "fr"
-version: "2018-01-24"
-source: "https://www.lexfind.ch/tolv/180282/fr"
+version: "2018-06-27"
+source: "https://www.lexfind.ch/tolv/180283/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31963"
 format: "pdf"
 ---
@@ -90,11 +90,11 @@ Art. 12 Arborescence de l’action publique
 1 L’arborescence des politiques publiques et des programmes est publiée en annexe du présent règlement. Elle est arrêtée par le Conseil d’Etat dans les 6 mois qui suivent sa
 prestation de serment et n’est pas modifiée jusqu’à la prochaine législature.
 2 La liste et la définition des prestations, à l’intérieur d’un programme, peuvent être modifiées par le Conseil d’Etat lors de la préparation du budget de l’exercice suivant. Le Conseil
-d’Etat consulte la commission de gestion du pouvoir judiciaire pour les modifications au sein du programme I01 « Pouvoir judiciaire ».
+d’Etat consulte la commission de gestion du pouvoir judiciaire pour les modifications au sein du programme J01 « Pouvoir judiciaire ». (5)
 Art. 13 Performance de l’action publique
 La performance de l’action publique mesure la capacité de l’Etat à atteindre ses objectifs en termes d’efficacité, d’efficience et de qualité de service :
-a) l’efficacité énonce le bénéfice attendu de l’action de l’Etat pour le citoyen en termes de modification de la réalité économique, sociale, environnementale, culturelle et sanitaire
 
+a) l’efficacité énonce le bénéfice attendu de l’action de l’Etat pour le citoyen en termes de modification de la réalité économique, sociale, environnementale, culturelle et sanitaire
 dans laquelle il vit;
 b) l’efficience correspond à l’optimisation du rapport entre les moyens engagés et les résultats fournis;
 c) la qualité de service implique que les processus de production des prestations doivent être optimisés en vue de la satisfaction des usagers du service public ainsi que des
@@ -135,7 +135,7 @@ nécessaires sous l’angle de l’évaluation des priorités. Cela comprend l�
 respect des principes de gestion financière.
 2 Le projet de budget de l’Etat doit tenir compte des charges et revenus liés, respectivement induits, afférents aux investissements.
 Art. 18 Présentation du budget
-1 Le budget est présenté par programme et par nature à 2 positions, à l’exception du programme O04 « Surveillance de l’Etat », qui est présenté par prestation.
+1 Le budget est présenté par programme et par nature à 2 positions. (5)
 2 Le budget est présenté sur la base de l’arborescence des politiques publiques et des programmes.
 3 Les crédits budgétaires ne disposant pas de base légale au moment du vote du budget sont identifiés au sein de chaque programme dans les rubriques relatives à la justification des
 écarts.
@@ -180,17 +180,17 @@ octroyés.
 5 Les reclassements entre natures de charge ne peuvent concerner qu’un même objet.
 6 Les charges supplémentaires qui n’ont pas fait l’objet d’une demande de crédit supplémentaire sont autorisées a posteriori par le Grand Conseil dans le cadre de la loi approuvant les
 états financiers de l’Etat de Genève. Elles sont identifiées dans une liste spécifique.
-Art. 22 Reports de crédits en matière de dépenses générales
 
+Art. 22 Reports de crédits en matière de dépenses générales
 1 En dérogation au principe de la spécialité temporelle, qui prévoit qu’un crédit est échu au terme de l’année concernée, le Conseil d’Etat peut décider de reporter sur l’exercice suivant
 une partie du solde des dépenses générales non utilisé, après le bouclement des comptes, à l’exception des diverses charges d’exploitation de nature non monétaire énumérées à
 l'article 33, alinéa 3, de la loi.(1)
 2 Ces reports de crédits sont autorisés selon la procédure de demande de crédit supplémentaire prévue aux articles 33 et 34 de la loi.
-3 Dans la règle, un quart des montants non dépensés est reporté sur le programme qui a permis l’économie, un quart est reporté sur le programme P01 « Etats-majors
+3 Dans la règle, un quart des montants non dépensés est reporté sur le programme qui a permis l’économie, un quart est reporté sur le programme B01 « Etats-majors
 départementaux »; la moitié restante n’est pas reportée. Le Conseil d'Etat peut modifier cette répartition, le total des montants reportés ne devant pas excéder trois quarts des montants
-non dépensés.(3)
+non dépensés.(5)
 4 La demande de crédit supplémentaire contenant les reports de crédit par programme est préparée par la direction générale des finances de l’Etat.
-5 En cours d’année, le montant reporté sur le programme P01 peut être réaffecté par un département sur ses programmes en cas de besoin.
+5 En cours d’année, le montant reporté sur le programme B01 peut être réaffecté par un département sur ses programmes en cas de besoin. (5)
 Art. 23 Délais et procédure
 1 Les départements et autres entités sont responsables du suivi attentif, de l’évaluation et du contrôle des crédits budgétaires qui leur sont alloués. Ils doivent présenter les demandes
 de crédits supplémentaires sitôt qu’ils ont connaissance d’un dépassement éventuel.
@@ -201,8 +201,8 @@ saisie jusqu’au 31 janvier de l’année suivante.
 Section 3 Coût complet
 Art. 24 Coût complet des programmes
 1 Le budget est complété par une partie analytique permettant d’établir le coût complet des programmes. Celle-ci n’est pas soumise au vote du Grand Conseil.
-2 Cette partie analytique contient la ventilation intégrale des programmes de la politique publique P « Etats-majors et prestations de moyens ». Elle peut aussi contenir d’autres coûts
-indirects. Les coûts relatifs à la dette financière de l’Etat ne sont pas inclus dans cette partie analytique.
+2 Cette partie analytique contient la ventilation intégrale des programmes de la politique publique B – Etats-majors et prestations transversales. Elle peut aussi contenir d’autres coûts
+indirects. Les coûts relatifs à la dette financière de l’Etat ne sont pas inclus dans cette partie analytique.(5)
 3 La ventilation de ces programmes se base en principe sur la consommation effective des prestations de moyens valorisées sur la base de coût moyen ou sur des clés de répartition
 dont les règles sont décrites dans le budget et les comptes. La définition des clés de répartition doit rester stable dans le temps.
 4 Les directions générales mentionnées à l’article 37 sont responsables de l’inventaire, de la qualité et de l’exactitude de l’information financière sur leurs prestations. Elles fournissent
@@ -265,8 +265,8 @@ vue de valider ou non le préavis financier. La procédure de validation a égal
 dispositions financières.
 Art. 31 Tableaux financiers
 1 Tout projet de loi ou de règlement susceptible d’avoir des conséquences financières doit être accompagné par des tableaux financiers établis par le département concerné
-conformément aux modèles édictés par la direction générale des finances de l’Etat.
 
+conformément aux modèles édictés par la direction générale des finances de l’Etat.
 2 Les tableaux indiquent l’ensemble des conséquences financières du projet de loi ou de règlement. Les départements sont responsables de l’évaluation des éléments financiers
 figurant dans ces tableaux.
 
@@ -360,8 +360,8 @@ c) de l’évaluation financière relative aux actifs corporels et incorporels d
 d) de la communication à la direction générale des finances de l’Etat et aux autres départements concernés des opérations liées aux actifs corporels et incorporels des systèmes
 d’information et de communication susceptibles d’avoir des conséquences financières sur les comptes et la planification financière;
 e) de l’inventaire des actifs corporels et incorporels des systèmes d’information et de communication;
-f) du calcul du coût de ses services dans le cadre du calcul du coût complet;
 
+f) du calcul du coût de ses services dans le cadre du calcul du coût complet;
 g) de l’enregistrement dans ses comptes et budgets des charges et revenus liés aux opérations mentionnées à la lettre d.
 2 Pour le surplus, la direction générale des systèmes d’information exerce les compétences qui lui sont attribuées par le règlement sur l’organisation et la gouvernance des systèmes
 d’information et de communication, du 26 juin 2013.
@@ -417,85 +417,72 @@ Le règlement sur les crédits supplémentaires, du 20 mai 2009, est abrogé.
 Art. 45 Entrée en vigueur
 Le présent règlement entre en vigueur le lendemain de sa publication dans la Feuille d’avis officielle.
 
-ANNEXE
-Arborescence 2014-2018 des politiques publiques et des programmes arrêtée en application de l’article 12, alinéa 1
-A Formation
-A01 Enseignement obligatoire et orientation
-A02 Enseignement secondaire II et formation continue
-A03 Suivi éducatif et soutien aux familles
-A04 Hautes écoles
-A05 Enseignement spécialisé
-A06 Programme transversal à la politique A
-B Emploi
-B01 Réinsertion des demandeurs d’emploi
-C Action sociale
-C01 Accès à l’assurance-maladie
-C02 Soutien à la famille
-C03 Mise en œuvre et conduite des mesures d’action sociale
-C04 Protection des personnes adultes sous curatelle
+ANNEXE(5)
+Arborescence 2018-2023 des politiques publiques et des programmes arrêtée en application de l’article 12, alinéa 1
+A Autorités et gouvernance
+A01 Grand Conseil
+A02 Conseil d'Etat
+A03 Exercice des droits politiques
+A04 Développement et innovation du canton et de la région
+A05 Audit interne, transparence de l'information et égalité
+A06 Cour des comptes
+B Etats-majors et prestations transversales
+B01 Etats-majors départementaux
+B02 Gestion transversale et départementale des ressources humaines
+B03 Gestion financière transversale et départementale et achats
+B04 Gestion des locaux et logistique
+B05 Systèmes d'information et de communication numérique
+C Cohésion sociale
+C01 Mesures et soutien financier individuel en matière d'action sociale
+C02 Soutien financier individuel en faveur des personnes âgées
+C03 Actions et soutien financier individuel en faveur des personnes handicapées
+C04 Soutien à la famille et à l'intégration
 C05 Actions en matière d’asile et de migration
-D Personnes âgées
-D01 Mise en œuvre et conduite des actions en faveur des personnes âgées
-D02 Soutien financier individuel aux personnes âgées
-E Handicap
-E01 Mise en œuvre et conduite des actions en faveur des personnes handicapées
-E02 Soutien financier individuel aux personnes handicapées
-F Environnement
-F01 Protection de l’environnement
-F03 Gestion des eaux
-F04 Nature et paysage
-F05 Politique agricole
+C06 Protection des personnes adultes sous curatelle
+D Culture, sport et loisirs
+D01 Culture
+D02 Sport et loisirs
+E Environnement et énergie
+E01 Protection de l'environnement
+E02 Energie
+E03 Gestion des eaux
+E04 Agriculture et nature
+F Formation
+F01 Enseignement obligatoire et orientation
+F02 Enseignement secondaire II et formation continue
+F03 Enseignement spécialisé et prestations médico-psychologiques
+F04 Enfance, jeunesse et soutien à la parentalité
+F05 Hautes écoles
+F06 Prestations transversales liées à la formation
 G Aménagement et logement
 G01 Logement et planification foncière
-G02 Aménagement du territoire
-G03 Conformité des constructions et des chantiers
-G04 Géodonnées de référence et garantie des droits réels
-G05 Protection du patrimoine bâti
-H Sécurité et population
-H01 Population, droit de cité et migration
-H02 Sécurité publique
-H05 Admission à la circulation routière et à la navigation
-H06 Exécution des poursuites et faillites
-H07 Privation de liberté et mesures d’encadrement
+G02 Aménagement du territoire et conformité des constructions et des chantiers
 
-H09 Sécurité civile et armée
-I Justice
-I01 Pouvoir judiciaire
-J Mobilité
-J01 Transports et mobilité
-J02 Infrastructures routières et de transports publics
+G03 Information du territoire et garantie des droits réels
+G04 Protection du patrimoine bâti et des sites
+H Sécurité et population
+H01 Sécurité publique
+H02 Privation de liberté et mesures d'encadrement
+H03 Population, droit de cité et migration
+H04 Sécurité civile et armée
+I Impôts et finances
+I01 Impôts, taxes et droits
+I02 Production et perception des impôts
+I03 Administration de la fortune, de la dette et de la RPT
+J Justice
+J01 Pouvoir judiciaire
 K Santé
-K01 Réseau de soins
-K02 Régulation sanitaire
+K01 Réseau de soins et actions en faveur des personnes âgées
+K02 Régulation et planification sanitaire
 K03 Sécurité sanitaire, promotion de la santé et prévention
-L Economie
-L01 Développement et soutien à l’économie
-L02 Mise à disposition et exploitation d’infrastructures économiques
-L03 Régulation du commerce
-L04 Surveillance du marché du travail
-M Finances et impôts
-M01 Impôts, taxes et droits
-M02 Gestion des actifs et des passifs des patrimoines financier et administratif
-M03 Péréquation financière intercantonale
-M04 Production et perception des impôts
-N Culture, sport et loisirs
-N01 Culture
-N02 Sport et loisirs
-O Autorités et gouvernance
-O01 Grand Conseil
-O03 Conseil d’Etat
-O04 Surveillance de l’Etat
-O06 Exercice des droits politiques
-O07 Affaires extérieures
-O09 Intérieur
-P Etats-majors et prestations de moyens
-P01 Etats-majors départementaux
-P02 Gestion transversale et départementale des ressources humaines
-P03 Gestion financière transversale et départementale et achats
-P04 Gestion du patrimoine de l’Etat (bâtiments et biens associés)
-P05 Systèmes d’information et de communication
-Q Energie
-Q01 Energie
+L Marché du travail et commerce
+L01 Réinsertion des demandeurs d'emploi
+L02 Surveillance du marché du travail et régulation du commerce
+L03 Exécution des poursuites et faillites
+M Mobilité
+M01 Transport et mobilité
+M02 Infrastructures routières et de transports publics
+M03 Admission à la circulation routière et à la navigation
 
 RSG
 
@@ -517,14 +504,17 @@ Entrée en vigueur
 29.06.2016
 31.05.2017
 17.01.2018
+20.06.2018
 
 27.05.2015
 01.01.2016
 07.06.2017
 24.01.2018
+27.06.2018
 
 Modifications :
 1. n.t. : 22/1
 2. n. : 1°cons., 27A; n.t. : 25/1, 25/3
 3. n.t. : 22/3
 4. n. : (d. : 21/2b >> 21/2c) 21/2b
+5. n.t. : 12/2, 18/1, 22/3, 22/5, 24/2, annexe
