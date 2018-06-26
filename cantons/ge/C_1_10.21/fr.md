@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 1 10.21"
 title: "Règlement de l’enseignement primaire"
 lang: "fr"
-version: "2018-06-06"
-source: "https://www.lexfind.ch/tolv/174888/fr"
+version: "2018-06-27"
+source: "https://www.lexfind.ch/tolv/174889/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31366"
 format: "pdf"
 ---
@@ -323,7 +323,11 @@ parents concernés, lorsque le bon déroulement de la scolarité de l’élève 
 être prévues par la direction générale de l’enseignement obligatoire. Cette décision n’est pas sujette à recours.
 7 Enfin, la direction de l’établissement peut, à titre exceptionnel, accorder des dérogations, notamment en cas de changement de domicile, de manière à permettre à l'élève de terminer
 l'année scolaire dans la classe où il l'a commencée.
-Art. 25(32)
+Art. 25(39) Effectifs des classes
+1 Les effectifs des classes de l'enseignement primaire doivent tenir compte des spécificités locales de chaque école et en particulier des écoles en réseau d'enseignement prioritaire,
+des catégories socioprofessionnelles des parents, des dispositifs inclusifs, des différences entre cycle élémentaire et cycle moyen, des bâtiments, des projets locaux et des ressources
+attribuées par la direction générale de l'enseignement obligatoire.
+2 Les effectifs moyens des élèves par classe sur le plan cantonal s'élèvent à 20 élèves. En outre, ces effectifs ne doivent en principe pas excéder 24 élèves par classe.
 Art. 26(22) Elèves à besoins éducatifs particuliers ou handicapés
 1 Lorsque l'école pressent chez un élève un besoin susceptible de faire l’objet d’une mesure individuelle en pédagogie spécialisée, elle le signale aux parents et leur propose sa
 collaboration pour le dépôt d'une demande auprès du secrétariat à la pédagogie spécialisée.(32)
@@ -353,10 +357,10 @@ a) à la direction d'établissement, s'il s'agit d'un groupe d'élèves de la m�
 b) à la direction générale de l’enseignement obligatoire, s'il s'agit d'un groupe d'élèves répartis dans plusieurs établissements différents;
 c) au conseiller d’Etat chargé du département, s'il s'agit d'un groupe d'élèves appartenant à plusieurs niveaux d'enseignement.
 Art. 28 Absences de courte durée
+
 1 En principe, aucun élève n’est autorisé à s’absenter de l’école ou à quitter sa classe avant l’heure réglementaire. Des dérogations sont admises pour des traitements médicaux ou des
 mesures de soutien.
 2 Sauf en cas de force majeure, notamment par suite d’accident ou de maladie, aucun enfant ne peut sortir ou être envoyé hors du périmètre de l’école pendant l’horaire scolaire.
-
 Art. 29 Arrivées tardives
 1 Les élèves sont tenus de se présenter à l’école aux heures fixées à l’horaire.
 2 Des arrivées tardives répétées et non motivées ou dont le motif n’est pas reconnu valable peuvent faire l'objet d'interventions pédagogiques et/ou d'une sanction. (32)
@@ -436,11 +440,11 @@ Art. 38B(18) Sanctions disciplinaires
 1 Sont de la compétence du directeur d'établissement scolaire les sanctions disciplinaires suivantes : (32)
 a) une retenue à l'école hors du temps scolaire d'une demi-journée au plus assortie d'un encadrement adéquat;
 b) le renvoi temporaire de l'établissement scolaire d'une durée maximale d'une semaine scolaire d'affilée et n'excédant pas 3 semaines au cours de la même année scolaire,
+
 assorti d'un encadrement adéquat.
 2 Toute sanction est assortie d'un travail scolaire à effectuer par l'élève, selon les cas à l'école ou à domicile sous la responsabilité de ses parents. (32)
 3 Toute sanction peut au besoin être assortie d'un accompagnement éducatif ou d'un soutien psychologique de l'élève avec l'accord des parents. Les services de l’office de l'enfance et
 de la jeunesse, l'office médico-pédagogique ou d'autres institutions peuvent être sollicités à cet effet. (32)
-
 4 Les parents sont informés à l'avance de l'exécution de la sanction et du travail attendu de l'élève. (32)
 Art. 38C(18) Suspension provisoire
 1 L'élève auquel une faute disciplinaire est reprochée peut être provisoirement suspendu des cours par la direction de l'établissement scolaire, à compter du jour où elle apprend les
@@ -526,12 +530,12 @@ f) sciences humaines et sociales, dès la 8 e année primaire.
 9 Pour les notes attribuées aux travaux des élèves, une précision supérieure à la fraction ½ n'est pas autorisée.
 10 La note des évaluations trimestrielles du travail de l'élève résulte de la moyenne arrondie au dixième de ses résultats aux travaux.
 11 En 6 e et 8 e année primaire, les résultats aux épreuves cantonales sont intégrés à la note du 3 e trimestre.
+
 Bilan certificatif annuel
 
 12 Le bilan certificatif annuel indique la moyenne annuelle de l'élève dans chacune des disciplines notées, les appréciations dans les autres disciplines, et les résultats aux épreuves
 cantonales.
 13 La moyenne annuelle de l'élève dans les disciplines notées est obtenue par la moyenne des 3 trimestres, arrondie au dixième.
-
 14 Il n'y a pas de moyenne générale.
 15 Le bilan certificatif annuel dans les disciplines faisant l'objet d'appréciations est établi sur la base des travaux de l'élève.
 Art. 43(32) Epreuves cantonales
@@ -608,10 +612,10 @@ b) le résultat aux épreuves cantonales pour les élèves de 4 e année, 6 e an
 c) le bilan pédagogique de l'enseignant titulaire de classe, incluant le dossier d'évaluation, et assorti de son préavis ainsi que celui de l'équipe enseignante;
 d) l'issue de la consultation des parents;
 e) si nécessaire, une évaluation pédagogique complémentaire de l'élève concerné. (32)
+
 3 Le redoublement d'un élève à la fin du degré primaire est exclu si celui-ci satisfait aux conditions de promotion ou de promotion par tolérance, conformément à l'article 51, alinéas 1 et
 2, du présent règlement, ou s'il répond aux conditions d'admission au cycle d'orientation, conformément au règlement du cycle d'orientation, du 9 juin 2010.(32)
 4 Le programme et les conditions d'apprentissage pendant le redoublement sont définis en référence aux objectifs et en fonction des besoins de l'élève et de son développement. (27)
-
 Art. 53(10) Passage au cycle d'orientation
 1 L'élève qui a obtenu une note au moins égale à 3,0 de moyenne annuelle dans les disciplines français I (production orale et écrite, lecture et compréhension orale), français II
 (grammaire, vocabulaire, conjugaison, orthographe) et mathématiques passe au cycle d'orientation. Il est admis dans l'un des 3 regroupements dont il remplit les conditions définies par
@@ -681,11 +685,11 @@ Art. 68(32) Infirmier scolaire
 3 L'infirmier scolaire effectue des contrôles périodiques obligatoires d’hygiène corporelle et de santé de chaque élève.
 Art. 69(10) Information sexuelle
 Les éducateurs du service de santé de l'enfance et de la jeunesse (25) donnent une information en matière d’éducation sexuelle, en cours de scolarité.
+
 Art. 70(32) Prescriptions sanitaires
 1 En cas de doute sur la santé d'un élève, la direction de l'établissement se réfère aux prescriptions sanitaires indispensables édictées par le service de santé de l'enfance et de la
 jeunesse.
 2 En cas de maladies transmissibles, la direction de l'établissement se réfère également aux modalités d’information, de durée de renvoi et de retour en classe de l’enfant mises en
-
 place par le service de santé de l'enfance et de la jeunesse.
 3 En cas d’accident ou de malaise, la direction de l’établissement se réfère aux mesures à prendre préconisées par le service de santé de l'enfance et de la jeunesse.
 Art. 71(32) Service dentaire scolaire – Mesures préventives, dépistage
@@ -856,6 +860,7 @@ a. : 8, 8B/7, 19/4, 25, 30, 31, 36, 49, 61, 63, 64, 65, 67
 n.t. : 23A (note)
 37. n.t. : 33/2
 38. n.t. : 72/b
+39. n. : 25
 
 11.09.2013 18.09.2013
 11.11.2013 11.11.2013
@@ -871,3 +876,4 @@ n.t. : 23A (note)
 07.02.2018 14.02.2018
 28.03.2018 07.04.2018
 23.05.2018 06.06.2018
+20.06.2018 27.06.2018
