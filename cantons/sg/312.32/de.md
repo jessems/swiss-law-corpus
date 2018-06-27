@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "312.32"
 title: "Verordnung zum Register über die Gesundheitsfachpersonen NAREG"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/85273/de"
+version: "2018-06-28"
+source: "https://www.lexfind.ch/tolv/185502/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17300"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Gesetzessammlung des Kantons St.Gallen
 
 Verordnung
 zum Register über die Gesundheitsfachpersonen NAREG
-vom 22. Oktober 2015 (Stand 1. Januar 2017)
+vom 22. Oktober 2015 (Stand 28. Juni 2018)
 Gestützt auf Art. 12ter der Interkantonalen Vereinbarung über die Anerkennung
 von Ausbildungsabschlüssen vom 18. Februar 1993 (IKV)
 beschliesst
@@ -32,8 +32,8 @@ Diese Verordnung regelt den Betrieb und den Inhalt des Registers über die Gesun
 Register enthaltenen Daten.
 1
 
-Das NAREG enthält Daten zu Personen mit Ausbildungsabschlüssen gemäss dem
-Anhang zu Art. 12ter Abs. 1 IKV.
+Das NAREG enthält Daten zu Personen mit Ausbildungsabschlüssen gemäss
+dem Anhang zu Art. 12ter Abs. 1 IKV.
 2
 
 Art. 2
@@ -65,7 +65,9 @@ Art. 3
 
 Mitteilungspflicht
 
-Die Mitteilung der im NAREG einzutragenden Daten erfolgt entweder durch Lieferung an das SRK oder in der Weise, dass die Daten von der zur Mitteilung verpflichteten Stelle direkt ins NAREG eingetragen werden.
+Die Mitteilung der im NAREG einzutragenden Daten erfolgt entweder durch
+Lieferung an das SRK oder in der Weise, dass die Daten von der zur Mitteilung
+verpflichteten Stelle direkt ins NAREG eingetragen werden.
 1
 
 Die mit der Bearbeitung von Daten im Sinne von Art. 12ter Abs. 5 Satz 1 IKV
@@ -76,8 +78,8 @@ Art. 4
 
 Ausbildungsabschlüsse
 
-Erteilte bzw. anerkannte oder gemäss BGMD2 nachgeprüfte Ausbildungsabschlüsse werden von den zuständigen Stellen unverzüglich dem SRK mitgeteilt, das
-diese Daten im NAREG einträgt (Art. 12ter Abs. 6 Satz 1 IKV).
+Erteilte bzw. anerkannte oder gemäss BGMD 2 nachgeprüfte Ausbildungsabschlüsse werden von den zuständigen Stellen unverzüglich dem SRK mitgeteilt,
+das diese Daten im NAREG einträgt (Art. 12ter Abs. 6 Satz 1 IKV).
 1
 
 Das SRK trägt folgende Daten im NAREG ein:
@@ -113,7 +115,8 @@ Bundesgesetz über die Meldepflicht und die Nachprüfung der Berufsqualifikation
 Dienstleistungserbringerinnen und -erbringern in reglementierten Berufen vom 14. Dezember 2012, SR 935.01.
 
 312.32
-d) die Praxis- bzw. Betriebsadresse (Name, Strasse, PLZ, Ort) sowie fakultativ Telefon- und Faxnummer, E-Mail-Adresse;
+d) die Praxis- bzw. Betriebsadresse (Name, Strasse, PLZ, Ort) sowie fakultativ
+Telefon- und Faxnummer, E-Mail-Adresse;
 e) das Datum der Praxis- bzw. Betriebseröffnung sowie der Praxis- bzw. Betriebsaufgabe (fakultativ);
 f) vorhandene Auflagen oder Einschränkungen zu den Berufsausübungsbewilligungen (fachlich, räumlich oder zeitlich) mit Datum der Verfügung und Datum allfälliger Befristung der Auflagen oder Einschränkungen;
 g) ob und in welchem Kanton zu einer Person besonders schützenswerte Daten
@@ -140,8 +143,7 @@ Art. 7
 
 Global Location Number
 
-Die Firma HCI Solutions 3 überträgt die GLN (eindeutige Identifikationsnummer)
-im Auftrag der Stiftung Refdata Zug4 in das NAREG.
+Die Firma HCI Solutions 3 überträgt die GLN (eindeutige Identifikationsnummer) im Auftrag der Stiftung Refdata Zug 4 in das NAREG.
 1
 
 Art. 8
@@ -151,8 +153,7 @@ Unternehmens-Identifikationsnummer (UID)
 Das Bundesamt für Statistik (BFS) überträgt die Unternehmens-Identifikationsnummer (UID) in das NAREG.
 1
 
-3. Abschnitt: Rechte und Pflichten der Datenlieferantinnen und
--lieferanten
+3. Abschnitt: Rechte und Pflichten der Datenlieferantinnen und lieferanten
 Art. 9
 
 (3.)
@@ -183,8 +184,8 @@ auf ihre Richtigkeit überprüfen.
 3
 
 Gesundheitsfachpersonen im Sinne des Art. 1 Abs. 1 teilen der für die Eintragung
-der entsprechenden Daten zuständigen Stelle falsche oder fehlende Angaben durch
-Mutationsantrag mit.
+der entsprechenden Daten zuständigen Stelle falsche oder fehlende Angaben
+durch Mutationsantrag mit.
 4
 
 5
@@ -219,8 +220,37 @@ Sie werden entweder in einem Abrufverfahren (Internet) oder auf Anfrage bekanntg
 1
 
 Die Daten gem. Art. 4 Abs. 2 Bst. c, e, f, k einschliesslich der Erteilungsort gemäss
-Bst. h und i, die Daten gemäss Art. 5 Bst. e, Start- und Enddatum und Anzahl bewilligter Tage (Bst. i) sowie die E-Mail-Adresse (Bst. d) werden nur auf Anfrage bekannt gegeben.
+Bst. h und i, die Daten gemäss Art. 5 Bst. e, Start- und Enddatum und Anzahl bewilligter Tage (Bst. i) sowie die E-Mail-Adresse (Bst. d) werden nur auf Anfrage
+bekannt gegeben.
 2
+
+Art. 11bis*
+
+Zugang über eine Standardschnittstelle
+
+Das SRK ermöglicht folgenden Nutzerinnen und Nutzern den Zugang zu den
+öffentlich zugänglichen Daten über eine Standardschnittstelle:
+a) den Datenlieferantinnen und -lieferanten gemäss Art. 5 bis 8;
+b) den öffentlichen und privaten Stellen, die mit der Durchführung von gesetzlichen Aufgaben betraut sind oder eine Aufgabe im öffentlichen Interesse erfüllen, die dem Zweck des NAREG entspricht.
+1
+
+4
+
+312.32
+Die Datenlieferantinnen und -lieferanten erhalten über die Standardschnittstelle
+nur zu denjenigen Daten Zugang, die die im NAREG erfassten Gesundheitsfachpersonen in ihrem Aufgabengebiet betreffen und für die Erfüllung ihrer Aufgaben
+im Rahmen der IKV5 erforderlich sind.
+2
+
+Die öffentlichen und privaten Stellen erhalten über die Standardschnittstelle nur
+zu denjenigen Daten Zugang, die die im NAREG erfassten Gesundheitsfachpersonen in ihrem Aufgabengebiet betreffen und für die Erfüllung ihrer Aufgaben erforderlich sind. Der Zugang wird nur auf schriftlichen Antrag hin und gegen Gebühr
+gewährt. Auf das Verfahren finden die bundesrechtlichen Vorschriften über das
+Verwaltungsverfahren6 sinngemäss Anwendung.
+3
+
+Das SRK veröffentlicht im Internet eine Liste der Stellen nach Abs. 1 Bst. b, die
+Zugang zu den öffentlich zugänglichen Daten über eine Standardschnittstelle erhalten.
+4
 
 Art. 12
 
@@ -230,12 +260,10 @@ Daten zu Art. 5 Bst. f, g und h stehen als besonders schützenswerte Personendat
 Aufsicht zuständigen kantonalen Behörden zur Verfügung.
 1
 
-Das SRK erteilt den betroffenen Gesundheitsfachpersonen auf schriftlichen Antrag Auskunft über die zu ihrer Person im NAREG eingetragenen besonders schützenswerten Daten.
+Das SRK erteilt den betroffenen Gesundheitsfachpersonen auf schriftlichen Antrag Auskunft über die zu ihrer Person im NAREG eingetragenen besonders
+schützenswerten Daten.
 2
 
-4
-
-312.32
 Art. 13
 
 Bekanntgabe der AHV-Versichertennummer
@@ -245,11 +273,18 @@ der Berufsausübungsbewilligungen zuständigen kantonalen Behörden zur Verfügu
 1
 
 Art. 14
-1
 
 Inkrafttreten
 
+1
+
 Diese Verordnung tritt zusammen mit der Revision der IKV in Kraft.
+
+5
+6
+
+Art. 12ter.
+Verwaltungsverfahrensgesetz (VwVG) vom 20. Dezember 1968, SR 172.021.
 
 5
 
@@ -258,29 +293,37 @@ Diese Verordnung tritt zusammen mit der Revision der IKV in Kraft.
 * Änderungstabelle - Nach Bestimmung
 Bestimmung
 Erlass
+Art. 11bis
 
 Änderungstyp
 Grunderlass
+eingefügt
 
 nGS-Fundstelle
 2017-039
+-
 
 Erlassdatum Vollzugsbeginn
 22.10.2015
 01.01.2017
+28.06.2018
+28.06.2018
 
 * Änderungstabelle - Nach Erlassdatum
-Erlassdatum Vollzugsbeginn
+Erlassdatum Vollzugsbeginn Bestimmung
 22.10.2015
 01.01.2017
+Erlass
+28.06.2018
+28.06.2018
+Art. 11bis
 
 6
 
-Bestimmung
-Erlass
-
 Änderungstyp
 Grunderlass
+eingefügt
 
 nGS-Fundstelle
 2017-039
+-
