@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "312.32"
 title: "Verordnung zum Register über die Gesundheitsfachpersonen NAREG"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/312.32/versions/2236/show_as_json"
+version: "2018-06-28"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/312.32/versions/2426/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17300"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>zum Register über die Gesundheitsfachpersonen NAREG
 
-vom 22.10.2015 (Stand 01.01.2017)
+vom 22.10.2015 (Stand 28.06.2018)
 
 Gestützt auf Art. 12<sup>ter</sup> der Interkantonalen Vereinbarung über die Anerkennung von Ausbildungsabschlüssen vom 18. Februar 1993 (IKV)
 
@@ -129,6 +129,19 @@ Sie werden entweder in einem Abrufverfahren (Internet) oder auf Anfrage bekanntg
 
 <sup>2</sup> Die Daten gem. Art. 4 Abs. 2 Bst. c, e, f, k einschliesslich der Erteilungsort gemäss Bst. h und i, die Daten gemäss Art. 5 Bst. e, Start- und Enddatum und Anzahl bewilligter Tage (Bst. i) sowie die E-Mail-Adresse (Bst. d) werden nur auf Anfrage bekannt gegeben.
 
+###### Art. 11<sup>bis</sup>\* Zugang über eine Standardschnittstelle
+
+<sup>1</sup> Das SRK ermöglicht folgenden Nutzerinnen und Nutzern den Zugang zu den öffentlich zugänglichen Daten über eine Standardschnittstelle:
+
+- a) den Datenlieferantinnen und -lieferanten gemäss Art. 5 bis 8;
+- b) den öffentlichen und privaten Stellen, die mit der Durchführung von gesetzlichen Aufgaben betraut sind oder eine Aufgabe im öffentlichen Interesse erfüllen, die dem Zweck des NAREG entspricht.
+
+<sup>2</sup> Die Datenlieferantinnen und -lieferanten erhalten über die Standardschnittstelle nur zu denjenigen Daten Zugang, die die im NAREG erfassten Gesundheitsfachpersonen in ihrem Aufgabengebiet betreffen und für die Erfüllung ihrer Aufgaben im Rahmen der IKV[^5] erforderlich sind.
+
+<sup>3</sup> Die öffentlichen und privaten Stellen erhalten über die Standardschnittstelle nur zu denjenigen Daten Zugang, die die im NAREG erfassten Gesundheitsfachpersonen in ihrem Aufgabengebiet betreffen und für die Erfüllung ihrer Aufgaben erforderlich sind. Der Zugang wird nur auf schriftlichen Antrag hin und gegen Gebühr gewährt. Auf das Verfahren finden die bundesrechtlichen Vorschriften über das Verwaltungsverfahren[^6] sinngemäss Anwendung.
+
+<sup>4</sup> Das SRK veröffentlicht im Internet eine Liste der Stellen nach Abs. 1 Bst. b, die Zugang zu den öffentlich zugänglichen Daten über eine Standardschnittstelle erhalten.
+
 ###### Art. 12 Bekanntgabe der besonders schützenswerten Daten
 
 <sup>1</sup> Daten zu Art. 5 Bst. f, g und h stehen als besonders schützenswerte Personendaten nur den für die Erteilung von Berufsausübungsbewilligungen und den für die Aufsicht zuständigen kantonalen Behörden zur Verfügung.
@@ -150,14 +163,18 @@ nGS 2017-039
 | Bestimmung | Änderungstyp | nGS-Fundstelle | Erlassdatum | Vollzugsbeginn |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 2017-039 | 22.10.2015 | 01.01.2017 |
+| Art. 11<sup>bis</sup> | eingefügt | - | 28.06.2018 | 28.06.2018 |
 
 # \* Änderungstabelle - Nach Erlassdatum
 
 | Erlassdatum | Vollzugsbeginn | Bestimmung | Änderungstyp | nGS-Fundstelle |
 |---|---|---|---|---|
 | 22.10.2015 | 01.01.2017 | Erlass | Grunderlass | 2017-039 |
+| 28.06.2018 | 28.06.2018 | Art. 11<sup>bis</sup> | eingefügt | - |
 
 [^1]: In Vollzug ab 1. Januar 2017.
 [^2]: Bundesgesetz über die Meldepflicht und die Nachprüfung der Berufsqualifikationen von Dienstleistungserbringerinnen und -erbringern in reglementierten Berufen vom 14. Dezember 2012, SR 935.01.
 [^3]: Bis 31. Dezember 2015 E-mediat.
 [^4]: Unabhängige Stiftung zur Referenzierung von Produkten, Dienstleistungen, Personen und Institutionen.
+[^5]: Art. 12<sup>ter</sup>.
+[^6]: Verwaltungsverfahrensgesetz (VwVG) vom 20. Dezember 1968, SR 172.021.
