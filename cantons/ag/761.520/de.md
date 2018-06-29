@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "761.520"
 title: "Dekret über den Schutz der Reuss und ihrer Ufer unterhalb Bremgarten"
 lang: "de"
-version: "2006-06-26"
-source: "https://www.lexfind.ch/tolv/3310/de"
+version: "2018-06-30"
+source: "https://www.lexfind.ch/tolv/241613/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1008"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Dekret
 über den Schutz der Reuss und ihrer Ufer unterhalb
 Bremgarten 1) * (Reussuferschutzdekret, RUD)
-Vom 17. März 1966 (Stand 26. Juni 2006)
+Vom 17. März 1966 (Stand 30. Juni 2018)
 
 Der Grosse Rat des Kantons Aargau,
 gestützt auf die §§ 10 und 40 des Gesetzes über Raumplanung, Umweltschutz und
@@ -52,7 +52,6 @@ Dekret über den Schutz des Mündungsgebietes Aare-Reuss-Limmat (Wasserschlossde
 WSD) vom 28. Februar 1989 (SAR 761.530)
 
 * Änderungstabellen am Schluss des Erlasses
-AGS Bd. 6 S. 321
 
 1
 
@@ -82,21 +81,20 @@ In der Wasserzone sind Bauten und Anlagen sowie andere Veränderungen untersagt,
 …*
 § 4
 b) Gemeingebrauch
+1
 Im Übrigen ist der Gemeingebrauch am Wasserlauf gestattet; doch dürfen der
 Pflanzen- und Tierbestand nicht geschädigt oder gefährdet werden; insbesondere
 sind das Befahren von Schilf- und Laichplätzen und das Einstellen von Booten im
 Schilf verboten.
 2
 …*
-1
-
 § 5
 2. Sperrzonen
+1
 In den Sperrzonen sind Bauten und Anlagen, inklusive jegliche Terrainveränderung (Abgrabungen, Aufschüttungen) und Ablagerung, sowie störende Einfriedungen untersagt. Zulässig sind *
 a)
-Massnahmen des Naturschutzes und des ökologischen Ausgleichs wie die
-Renaturierung und Schaffung von Gewässern, Auen und Feuchtgebieten
-durch Bodenabtrag,
+Massnahmen des Naturschutzes und des ökologischen Ausgleichs wie die Renaturierung und Schaffung von Gewässern, Auen und Feuchtgebieten durch
+Bodenabtrag,
 b)
 Massnahmen zur Ufer- und Böschungssicherung, sofern diese höher zu wertenden Interessen dienen und die Fluss- und Auendynamik dadurch nicht wesentlich eingeschränkt wird,
 c)
@@ -106,8 +104,6 @@ sofern die Vorhaben sich in die Landschaft einfügen.
 Das Aufstellen von Wohnwagen und Zelten ist nicht gestattet.
 3
 Bestehende Uferwege müssen erhalten und stets offen bleiben.
-1
-
 2
 
 761.520
@@ -116,52 +112,47 @@ Bestehende Uferwege müssen erhalten und stets offen bleiben.
 …*
 
 § 5a * 2a. Naturschutzzonen
+1
 Die Naturschutzzonen sind in Anhang 2 aufgelistet. *
 2
 Sie dienen als Lebensräume (Biotope) gefährdeter Tier- und Pflanzenarten, in denen jegliche Beeinträchtigung der Tier- und Pflanzenwelt zu unterlassen ist. Es dürfen nur die bestehenden Wege betreten und begangen werden; Anhang 3 regelt die
-Ausnahmen. Auf den Wegen in und entlang der Schutzzonen sind Hunde an der
-Leine zu führen. *
+Ausnahmen. Auf den Wegen in und entlang der Schutzzonen sind Hunde an der Leine zu führen. *
 2bis
 Die Flachmoore (Riedwiesen) werden als Streuland bewirtschaftet. Der Unterhalt
 der anderen Flächen ausserhalb des Waldes wird wenn möglich durch extensive
 landwirtschaftliche Nutzung gewährleistet. *
 3
 Im Übrigen gelten die Bestimmungen der Sperrzone.
-1
-
 § 6*
 
 …
 
 § 7
 4. Bestehende Bauten und Anlagen, Nutzung von Grundstücken *
+1
 Bestehende Bauten und Anlagen, welche den Vorschriften dieses Dekrets widersprechen, dürfen nur unterhalten werden. *
 2
 Die landwirtschaftliche, gartenbauliche und waldwirtschaftliche Nutzung der
-Grundstücke in den Sperrzonen bleibt, unter Vorbehalt von Nutzungseinschränkungen durch die kommunalen Nutzungsplanungen (§ 2 Abs. 2),
-gewährleistet. *
+Grundstücke in den Sperrzonen bleibt, unter Vorbehalt von Nutzungseinschränkungen durch die kommunalen Nutzungsplanungen (§ 2 Abs. 2), gewährleistet. *
 3
 …*
-1
-
 § 8*
 5. Ruhe im Schutzgebiet
+1
 Die Durchführung von mit Lärm verbundenen Veranstaltungen ist untersagt. Die
 Gemeinderäte können Ausnahmen bewilligen, soweit die Ziele dieses Dekrets nicht
 beeinträchtigt werden.
-
-1
 
 3. Vollzug *
 § 9*
 Baugesuche
 1
-Gesuche für Bauten und Anlagen im Schutzgebiet dürfen vom Gemeinderat nur
-bewilligt werden, wenn die Zustimmung des zuständigen kantonalen Departements
+Gesuche für Bauten und Anlagen im Schutzgebiet dürfen vom Gemeinderat nur bewilligt werden, wenn die Zustimmung des zuständigen kantonalen Departements
 vorliegt.
 § 9a * Vollzug
 1
 Der Vollzug dieses Dekrets ist Sache der zuständigen Gemeinderäte und des Regierungsrats.
+
 3
 
 761.520
@@ -214,14 +205,13 @@ treffen oder entsprechende Massnahmen Dritter unterstützen.
 
 …
 
-4
-
-761.520
-
 § 21 *
 
 …
 
+4
+
+761.520
 Aarau, den 17. März 1966
 
 Im Namen des Regierungsrates
@@ -238,6 +228,7 @@ Veröffentlichung: 30. April 1966
 
 Änderungstabelle - Nach Beschluss
 Beschluss
+17.03.1966
 12.03.1980
 12.03.1980
 12.03.1980
@@ -276,10 +267,12 @@ Beschluss
 05.03.2002
 05.03.2002
 05.03.2002
+06.03.2018
 
 6
 
 Inkrafttreten
+30.04.1966
 31.03.1980
 31.03.1980
 31.03.1980
@@ -318,8 +311,10 @@ Inkrafttreten
 01.05.2002
 01.05.2002
 01.05.2002
+30.06.2018
 
 Element
+Erlass
 §2
 § 3 Abs. 3
 § 5 Abs. 4
@@ -358,8 +353,10 @@ Titel 3.
 §9
 § 9a
 § 10 Abs. 3
+Anhang 1
 
 Änderung
+Erstfassung
 totalrevidiert
 geändert
 aufgehoben
@@ -398,51 +395,55 @@ geändert
 totalrevidiert
 eingefügt
 aufgehoben
+Inhalt geändert
 
 AGS Fundstelle
-AGS Bd. 10 S. 130
-AGS Bd. 10 S. 130
-AGS Bd. 10 S. 130
-AGS Bd. 10 S. 130
-AGS Bd. 10 S. 130
-AGS Bd. 10 S. 130
-AGS Bd. 10 S. 130
-AGS Bd. 10 S. 130
-AGS Bd. 10 S. 130
-AGS Bd. 10 S. 130
-AGS Bd. 10 S. 130
-AGS Bd. 10 S. 130
-AGS Bd. 10 S. 130
-AGS Bd. 10 S. 130
-AGS Bd. 10 S. 130
-AGS Bd. 10 S. 130
-AGS Bd. 10 S. 130
-AGS Bd. 10 S. 335
-AGS 2002 S. 92
-AGS 2002 S. 92
-AGS 2002 S. 92
-AGS 2002 S. 92
-AGS 2002 S. 92
-AGS 2002 S. 92
-AGS 2002 S. 92
-AGS 2002 S. 92
-AGS 2002 S. 92
-AGS 2002 S. 92
-AGS 2002 S. 92
-AGS 2002 S. 92
-AGS 2002 S. 92
-AGS 2002 S. 92
-AGS 2002 S. 92
-AGS 2002 S. 92
-AGS 2002 S. 92
-AGS 2002 S. 92
-AGS 2002 S. 92
-AGS 2002 S. 92
+Bd. 6 S. 321
+Bd. 10 S. 130
+Bd. 10 S. 130
+Bd. 10 S. 130
+Bd. 10 S. 130
+Bd. 10 S. 130
+Bd. 10 S. 130
+Bd. 10 S. 130
+Bd. 10 S. 130
+Bd. 10 S. 130
+Bd. 10 S. 130
+Bd. 10 S. 130
+Bd. 10 S. 130
+Bd. 10 S. 130
+Bd. 10 S. 130
+Bd. 10 S. 130
+Bd. 10 S. 130
+Bd. 10 S. 130
+Bd. 10 S. 335
+2002 S. 92
+2002 S. 92
+2002 S. 92
+2002 S. 92
+2002 S. 92
+2002 S. 92
+2002 S. 92
+2002 S. 92
+2002 S. 92
+2002 S. 92
+2002 S. 92
+2002 S. 92
+2002 S. 92
+2002 S. 92
+2002 S. 92
+2002 S. 92
+2002 S. 92
+2002 S. 92
+2002 S. 92
+2002 S. 92
+2018/4-14
 
 761.520
 
 Änderungstabelle - Nach Paragraph
 Element
+Erlass
 Erlasstitel
 Ingress
 §1
@@ -481,8 +482,10 @@ Titel 3.
 § 19
 § 20
 § 21
+Anhang 1
 
 Beschluss
+17.03.1966
 05.03.2002
 05.03.2002
 05.03.2002
@@ -521,8 +524,10 @@ Beschluss
 12.03.1980
 12.03.1980
 12.03.1980
+06.03.2018
 
 Inkrafttreten
+30.04.1966
 01.05.2002
 01.05.2002
 01.05.2002
@@ -561,8 +566,10 @@ Inkrafttreten
 31.03.1980
 31.03.1980
 31.03.1980
+30.06.2018
 
 Änderung
+Erstfassung
 geändert
 geändert
 totalrevidiert
@@ -601,61 +608,63 @@ aufgehoben
 aufgehoben
 aufgehoben
 aufgehoben
+Inhalt geändert
 
 AGS Fundstelle
-AGS 2002 S. 92
-AGS 2002 S. 92
-AGS 2002 S. 92
-AGS Bd. 10 S. 130
-AGS 2002 S. 92
-AGS 2002 S. 92
-AGS 2002 S. 92
-AGS 2002 S. 92
-AGS Bd. 10 S. 130
-AGS Bd. 10 S. 335
-AGS 2002 S. 92
-AGS Bd. 10 S. 130
-AGS Bd. 10 S. 130
-AGS 2002 S. 92
-AGS 2002 S. 92
-AGS 2002 S. 92
-AGS 2002 S. 92
-AGS 2002 S. 92
-AGS 2002 S. 92
-AGS 2002 S. 92
-AGS Bd. 10 S. 130
-AGS 2002 S. 92
-AGS 2002 S. 92
-AGS 2002 S. 92
-AGS 2002 S. 92
-AGS Bd. 10 S. 130
-AGS 2002 S. 92
-AGS Bd. 10 S. 130
-AGS Bd. 10 S. 130
-AGS Bd. 10 S. 130
-AGS Bd. 10 S. 130
-AGS Bd. 10 S. 130
-AGS Bd. 10 S. 130
-AGS Bd. 10 S. 130
-AGS Bd. 10 S. 130
-AGS Bd. 10 S. 130
-AGS Bd. 10 S. 130
-AGS Bd. 10 S. 130
+Bd. 6 S. 321
+2002 S. 92
+2002 S. 92
+2002 S. 92
+Bd. 10 S. 130
+2002 S. 92
+2002 S. 92
+2002 S. 92
+2002 S. 92
+Bd. 10 S. 130
+Bd. 10 S. 335
+2002 S. 92
+Bd. 10 S. 130
+Bd. 10 S. 130
+2002 S. 92
+2002 S. 92
+2002 S. 92
+2002 S. 92
+2002 S. 92
+2002 S. 92
+2002 S. 92
+Bd. 10 S. 130
+2002 S. 92
+2002 S. 92
+2002 S. 92
+2002 S. 92
+Bd. 10 S. 130
+2002 S. 92
+Bd. 10 S. 130
+Bd. 10 S. 130
+Bd. 10 S. 130
+Bd. 10 S. 130
+Bd. 10 S. 130
+Bd. 10 S. 130
+Bd. 10 S. 130
+Bd. 10 S. 130
+Bd. 10 S. 130
+Bd. 10 S. 130
+Bd. 10 S. 130
+2018/4-14
 
 7
 
-Anhang 1
-
 761.520
 
-Anhang 1 1)
+Anhang 1 1 (Stand 30. Juni 2018)
 Liste der Schutzpläne
 Folgende Pläne sind Bestandteil des kantonalen Nutzungsplans «Reussuferschutzgebiet unterhalb Bremgarten» :
 a)
 b)
 
 c)
-d) 2)
+d)
+e)
 
 Schutzplan für das Gebiet der Toten Reuss und für ihre Umgebung (Gemeinde
 Fischbach-Göslikon) vom 2. November 1951
@@ -664,27 +673,19 @@ Schutzpläne vom 17. März 1966 für die Abschnitte:
 – Stetten bis Birrhard (km 40.0–km 46.5)
 – Birrhard bis Aare (km 46.5–km 57.0)
 Änderungspläne Nr. 1–5 vom 5. März 2002
-Änderungsplan Nr. 6 vom 2. Mai 2006
+Änderungsplan Nr. 6 vom 2. Mai 2006 (Gemeinde Birmenstorf)
+Änderungsplan Nr. 7 vom 6. März 2018 (Gemeinde Gebenstorf)
 
 Die Schutzpläne werden durch Verweisung publiziert. Sie können bei den
-betroffenen Gemeinden, beim Baudepartement 3) und bei der Staatskanzlei
-eingesehen werden.
-
-1)
-2)
-3)
-
-Eingefügt durch Dekret vom 5. März 2002, in Kraft seit 1. Mai 2002 (AGS 2002 S. 92).
-Eingefügt durch Dekret vom 2. Mai 2006, in Kraft seit 26. Juni 2006 (AGS 2006 S. 40).
-Heute: Departement Bau, Verkehr und Umwelt
+betroffenen Gemeinden, beim Departement Bau, Verkehr und Umwelt sowie bei der
+Staatskanzlei eingesehen werden.
 
 1
 
-761.520
+Anhang 1 zum Dekret über den Schutz der Reuss und ihrer Ufer unterhalb Bremgarten
+(Reussuferschutzdekret, RUD) vom 17. März 1966 (SAR 761.520)
 
-2
-
-Anhang 1
+1
 
 761.520
 
