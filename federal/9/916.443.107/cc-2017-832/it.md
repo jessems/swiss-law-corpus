@@ -4,8 +4,8 @@ sr: "916.443.107"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/832"
 title: "Ordinanza dell'USAV del 18 dicembre 2017 che istituisce provvedimenti contro la propagazione della peste suina africana nel traffico con Stati membri dell'Unione europea, Islanda et Norvegia"
 lang: "it"
-version: "2018-06-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/832/20180623/it/pdf-a/fedlex-data-admin-ch-eli-cc-2017-832-20180623-it-pdf-a.pdf"
+version: "2018-06-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/832/20180630/it/pdf-a/fedlex-data-admin-ch-eli-cc-2017-832-20180630-it-pdf-a.pdf"
 format: "pdf"
 ---
 
