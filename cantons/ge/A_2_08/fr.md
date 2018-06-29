@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "A 2 08"
 title: "Loi sur l’information du public, l’accès aux documents et la protection des données personnelles"
 lang: "fr"
-version: "2018-05-01"
-source: "https://www.lexfind.ch/tolv/175056/fr"
+version: "2018-06-30"
+source: "https://www.lexfind.ch/tolv/190196/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31380"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ A 2 08
 
 Tableau historique
 du 5 octobre 2001
-(Entrée en vigueur : 1 er mars 2002)
+(Entrée en vigueur : 1er mars 2002)
 
 Le GRAND CONSEIL de la République et canton de Genève
 décrète ce qui suit :
@@ -47,7 +47,7 @@ d) les groupements formés d’institutions visées aux lettres a à c.
 a) aux personnes morales et autres organismes de droit privé sur lesquels une ou plusieurs des institutions visées à l’alinéa 1 exercent une maîtrise effective par le biais,
 alternativement :
 1° d’une participation majoritaire à leur capital social,
-2° d’un subventionnement à hauteur d’un montant égal ou supérieur à 50% de leur budget de fonctionnement, mais au minimum de 50 000 F,
+2° d’un subventionnement à hauteur d’un montant égal ou supérieur à 50% de leur budget de fonctionnement, mais au minimum de 50 000 francs,
 3° de la délégation en leur sein de représentants en position d’exercer un rôle décisif sur la formation de leur volonté ou la marche de leurs affaires;
 b) aux personnes physiques ou morales et organismes chargés de remplir des tâches de droit public cantonal ou communal, dans les limites de l’accomplissement desdites
 tâches.
@@ -92,10 +92,10 @@ Art. 6 (2) Séances non publiques
 1 Lorsque les séances d’une institution ne sont pas publiques sans être à huis clos, l’institution considérée peut décider de cas en cas d’y admettre la présence de tierces personnes
 pour autant qu’aucune loi ne le lui interdise et qu’un intérêt prépondérant le justifie.
 2 Le caractère non public d'une séance ne restreint pas le devoir d'information et le droit d'accès aux documents prévus aux chapitres III et IV du présent titre. (2)
+
 Art. 7 (2) Huis clos
 1 Lorsque les séances d’une institution ont lieu à huis clos, les délibérations et votes doivent rester secrets, sauf disposition légale contraire.
 2 Une institution peut décider de cas en cas d’admettre la présence de tierces personnes à des séances à huis clos lorsqu’une loi le lui permet et qu’un intérêt prépondérant le justifie.
-
 Elle assortit cette décision des charges nécessaires à la sauvegarde des intérêts justifiant le huis clos.
 3 Dans la mesure où un intérêt public ou privé prépondérant le justifie, les décisions prises à huis clos font l’objet d’une information adéquate respectueuse des intérêts justifiant le huis
 clos.
@@ -166,6 +166,7 @@ particulier les technologies modernes de l’information.
 des séances.
 Art. 19A(2) Conseil d’Etat
 Le Conseil d’Etat informe notamment sur les objets et les résultats de ses délibérations.
+
 Art. 20 Pouvoir judiciaire
 1 Les juridictions, le conseil supérieur de la magistrature et les autres autorités judiciaires fournissent des informations générales sur leurs activités juridictionnelles et administratives.
 2 Sans préjudice de l’application des lois régissant leurs activités, ces institutions ne peuvent donner d’informations sur des procédures en cours que lorsqu’un intérêt prépondérant le
@@ -174,7 +175,6 @@ requiert impérativement, en veillant au respect des intérêts légitimes des p
 légitimes des parties.
 4 Les arrêts et décisions définitifs et exécutoires des juridictions de jugement, du conseil supérieur de la magistrature et des autres autorités judiciaires doivent être accessibles au
 public auprès d’un service central dépendant du pouvoir judiciaire ou du greffe des institutions dont ils émanent, dans une version ne permettant pas de connaître les données
-
 personnelles des parties et des tiers qui y sont mentionnés. Le caviardage de ces données n’est pas nécessaire s’il ne répond, dans l’immédiat ou à terme, à aucun intérêt digne de
 protection.
 5 Les arrêts et décisions des juridictions de jugement, du conseil supérieur de la magistrature et des autres autorités judiciaires sont publiés sous une forme appropriée respectueuse
@@ -247,6 +247,7 @@ l’identification du document recherché. En cas de besoin, l’institution peu
 3 En cas de doute sur la réalisation d'une des exceptions prévues à l'article 26, la personne qui est saisie de la demande d'accès doit en référer au responsable désigné conformément
 aux mesures d'organisation et de procédure prévues à l'article 50.(2)
 4 Les institutions et les tiers dont l’article 26 vise à protéger les intérêts doivent être consultés avant qu’une suite favorable ne soit donnée à une demande d’accès susceptible de
+
 compromettre ces intérêts, et un bref délai leur être imparti pour faire part de leur éventuelle opposition à la communication du document.
 5 Lorsqu’une institution entend donner accès à un document nonobstant l’opposition d’une autre institution ou d’un tiers, elle leur indique qu’ils peuvent saisir le préposé cantonal
 préalablement à toute communication. Elle confirme son intention par écrit en indiquant le délai figurant à l’article 30, alinéa 2, et en informe le préposé cantonal.(2)
@@ -322,6 +323,7 @@ Art. 36(2) Qualités des données personnelles
 a) pertinentes et nécessaires à l'accomplissement de leurs tâches légales;
 b) exactes et si nécessaire mises à jour et complétées, autant que les circonstances permettent de l’exiger.
 2 Lorsqu’une institution publique constate que des données personnelles qu’une autre institution lui a communiquées en vertu de l’article 39, alinéa 1, sont inexactes, incomplètes ou
+
 obsolètes, elle en informe cette dernière, à moins que cette information ne soit contraire à une loi ou à un règlement.
 Art. 37(2) Sécurité des données personnelles
 1 Les données personnelles doivent être protégées contre tout traitement illicite par des mesures organisationnelles et techniques appropriées.
@@ -339,7 +341,6 @@ Art. 39(2) Communication
 A une autre institution publique soumise à la loi
 
 1 Sans préjudice, le cas échéant, de son devoir de renseigner les instances hiérarchiques supérieures dont elle dépend, une institution publique ne peut communiquer des données
-
 personnelles en son sein ou à une autre institution publique que si, cumulativement :
 a) l’institution requérante démontre que le traitement qu’elle entend faire des données sollicitées satisfait aux exigences prévues aux articles 35 à 38;
 b) la communication des données considérées n’est pas contraire à une loi ou un règlement.
@@ -412,6 +413,7 @@ personnes ou aux biens et, en cas d’ouverture d’une information pénale, jus
 a) limiter le visionnement des données, enregistrées ou non, à un cercle restreint de personnes dûment autorisées, dont la liste doit être régulièrement tenue à jour et
 communiquée au préposé cantonal;
 b) garantir la sécurité des installations de surveillance et des données éventuellement enregistrées.
+
 4 En dérogation à l’article 39, la communication à des tiers de données obtenues au moyen d’un système de vidéosurveillance ne peut avoir lieu que s’il s’agit de renseigner :
 a) les instances hiérarchiques supérieures dont l’institution dépend;
 b) les autorités judiciaires, soit aux conditions de l’article 39, alinéa 3, soit aux fins de dénoncer une infraction pénale dont la vidéosurveillance aurait révélé la commission.
@@ -432,7 +434,6 @@ b) sur demande, les informations relatives au fichier considéré contenues dans
 3 La satisfaction d’une demande impliquant un travail disproportionné peut être subordonnée au paiement préalable d’un émolument.
 Art. 45(2) Modalités
 La communication de ces données et informations doit être faite sous une forme intelligible et, en règle générale, par écrit et gratuitement.
-
 Art. 46(2) Restrictions
 1 L’accès aux données personnelles ne peut être refusé que si un intérêt public ou privé prépondérant le justifie, en particulier lorsque :
 a) il rendrait inopérantes les restrictions au droit d’accès à des dossiers qu’apportent les lois régissant les procédures judiciaires et administratives;
@@ -467,7 +468,7 @@ dernière avait à ce propos de son vivant.
 
 Section 4(2) Mise en œuvre
 Art. 49(2) Phases non contentieuses
-1 Toute requête fondée sur les articles 44, 47 ou 48 doit être adressée par écrit au responsable en charge de la surveillance de l’organe dont relève le traitement considéré.
+1 Toute requête fondée sur les articles 44, 47 ou 48 doit être adressée par écrit au responsable chargé de la surveillance de l’organe dont relève le traitement considéré.
 2 Le responsable saisi traite la requête avec célérité. S’il y a lieu, il la transmet au responsable compétent au regard des procédures adoptées au sein de son institution en application
 de l’article 50.
 3 S’il fait intégralement droit aux prétentions du requérant, il l’en informe.
@@ -492,6 +493,7 @@ d) la commission de gestion du pouvoir judiciaire pour elle-même, les juridicti
 juridictionnelles qui dépendent du pouvoir judiciaire;
 e) les bureaux ou, à défaut, les présidents des conseils municipaux pour les conseils municipaux et les commissions des conseils municipaux, sauf délégation à l’exécutif
 communal;
+
 f) les exécutifs communaux pour les autres institutions communales, leurs administrations et les commissions qui en dépendent;
 g) les instances directrices supérieures des établissements et corporations de droit public cantonaux et communaux, pour ces institutions, leurs administrations et les
 commissions qui en dépendent;
@@ -521,7 +523,6 @@ consignent dans un procès-verbal les interventions qu'ils sont amenés à effec
 Chapitre II(2) Préposé cantonal à la protection des données et à la transparence
 Art. 52(2) Coordination
 Afin de garantir une application coordonnée des principes applicables en matière d’information relative aux activités des institutions et de ceux régissant la protection des données
-
 personnelles, il est institué la fonction de préposé cantonal à la protection des données et à la transparence.
 Art. 53(8) Désignation
 1 Le Grand Conseil élit pour 5 ans, sur proposition du Conseil d’Etat, un préposé cantonal à la protection des données et à la transparence ainsi qu’un préposé adjoint. Ils sont
@@ -542,7 +543,7 @@ l’intervalle ni démissionné ni renoncé à l’activité en cause.
 a) sa formation professionnelle et son activité actuelle;
 b) la liste exhaustive des conseils d’administration, conseils de fondation ou autres organes de personnes morales auxquels il appartient ou dont il est le contrôleur ou le réviseur;
 c) la liste des entreprises dont il est propriétaire ou dans lesquelles il exerce, soit directement, soit par personne interposée, une influence prépondérante;
-d) l’existence de dettes supérieures à 50 000 F, à l’exclusion de dettes hypothécaires;
+d) l’existence de dettes supérieures à 50 000 francs, à l’exclusion de dettes hypothécaires;
 e) s’il est à jour avec le paiement de ses impôts;
 f) l’existence de condamnations pénales inscrites au casier judiciaire;
 g) s’il fait l’objet d’une procédure en cours de nature civile, à l’exclusion de celles concernant le droit de la famille, pénale ou administrative.
@@ -619,7 +620,6 @@ b) les autres membres sont nommés par le Conseil d’Etat pour leurs compétenc
 4 Elle délibère valablement en présence d’au moins 8 de ses membres.
 5 Le préposé cantonal et l'archiviste d’Etat assistent de droit aux séances de la commission consultative, au sein de laquelle ils disposent tous deux d’une voix consultative.
 6 Le secrétariat de la commission consultative est assuré par celui du préposé cantonal.
-
 Art. 59(2) Attributions
 La commission consultative a pour attributions :
 a) sur requête des instances visées à l’article 50, alinéa 2, d’étudier et donner son avis sur tout objet touchant aux domaines de la protection des données, de la transparence et
@@ -695,17 +695,20 @@ Modifications du 20 septembre 2013
 
 6 En dérogation à l’article 53, alinéa 1, la première période de fonction du préposé cantonal et du préposé adjoint après l’entrée en vigueur de la loi 11036, du 20 septembre 2013,
 s’étendra du 1er janvier 2014 au 30 juin 2018. (8)
+Modification du 27 avril 2018
+
+7 En dérogation à l’article 53, alinéa 1, la deuxième période de fonction du préposé cantonal et du préposé adjoint après l’entrée en vigueur de la loi 11036, du 20 septembre 2013, est
+prolongée jusqu'au 30 novembre 2023.(14)
 Art. 69(3) Disposition expérimentale relative à l’administration en ligne
 Dérogations
 
 1 Les institutions publiques sont autorisées à déroger à titre exceptionnel aux articles 35, 36, 38, 39, 40 et 41, dans les limites des alinéas 2 et 3 et dans la mesure nécessaire à la mise
 en œuvre, à l’exploitation et au développement des 10 prestations d’impulsion prioritaires du programme d’administration en ligne ayant fait l’objet de la loi ouvrant un crédit
-d'investissement de 26 350 000 F pour le développement de l'administration en ligne, du 26 juin 2008.
+d'investissement de 26 350 000 francs pour le développement de l'administration en ligne, du 26 juin 2008.
 2 La dérogation visée à l’alinéa 1 concerne :
 a) l’exigence de tâches « légales », en application de l’article 35, alinéa 1 in fine;
 b) le caractère « nécessaire » du traitement en vue de l’accomplissement des tâches légales, au sens des articles 35, alinéas 1 et 2, 36, alinéa 1, lettre a, et 41, alinéa 1, lettre a;
 c) le caractère « absolument indispensable » du traitement pour l’accomplissement de la tâche légale, en application de l’article 35, alinéa 2;
-
 d) l’exigence d’un « lien matériel étroit » entre différentes tâches prévues par des législations différentes en vue de permettre l’utilisation du numéro AVS, au sens de l’article 35,
 alinéa 4, 2e phrase;
 e) le caractère « reconnaissable » de la collecte prévue par l’article 38, alinéa 1;
@@ -722,7 +725,7 @@ b) à ne pas appliquer la procédure prévue aux articles 39, alinéas 1, 2, 3, 
 But
 
 5 La présente disposition a un caractère expérimental, au sens de la loi concernant la législation expérimentale, du 14 décembre 1995. Elle a pour but d’évaluer la pertinence des
-options retenues en matière de traitement et de communication des données personnelles par les institutions publiques en charge de la mise en œuvre du programme d’administration
+options retenues en matière de traitement et de communication des données personnelles par les institutions publiques chargées de la mise en œuvre du programme d’administration
 en ligne, ainsi que la justification des dérogations consenties aux alinéas 2 et 3, compte tenu notamment :
 a) des contraintes techniques et opérationnelles de l’administration;
 b) des buts de la présente loi;
@@ -732,8 +735,8 @@ Information
 6 Les utilisateurs sont informés de la présente dérogation.
 Durée de validité
 
-7 La présente disposition est valable pour toute la période postérieure à la loi ouvrant un crédit d'investissement de 26 350 000 F pour le développement de l'administration en ligne, du
-26 juin 2008, jusqu’au 31 décembre 2015.
+7 La présente disposition est valable pour toute la période postérieure à la loi ouvrant un crédit d'investissement de 26 350 000 francs pour le développement de l'administration en
+ligne, du 26 juin 2008, jusqu’au 31 décembre 2015.
 Rapports d’évaluation
 
 8 Un an au plus tard avant l’expiration de la validité de la présente disposition, doivent être remis au bureau du Grand Conseil :
@@ -798,8 +801,13 @@ n.t. : 54/1, 55/3
 10. n. : 48/3
 29.11.2013 01.02.2014
 11. n.t. : 41/2, 55/2
-13.03.2014 01.06.2014
 12. n.t. : 54/2, 69/3 phr. 1, 69/3a
+
+13.03.2014 01.06.2014
 23.01.2015 21.03.2015
+
 13. n.t. : 3/1c, 58/2
+14. n. : 68/7
+
 22.09.2017 01.05.2018
+27.04.2018 30.06.2018
