@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "787.330"
 title: "Dekret über den Schutz der Landschaft und die Nutzung im Gebiet der Reusstalsanierung"
 lang: "de"
-version: "2003-06-30"
-source: "https://www.lexfind.ch/tolv/2859/de"
+version: "2018-06-30"
+source: "https://www.lexfind.ch/tolv/243996/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/918"
 format: "pdf"
 ---
@@ -12,9 +12,9 @@ format: "pdf"
 787.330
 
 Dekret
-über den Schutz der Landschaft und die Nutzung im Gebiet
-der Reusstalsanierung * (Reusstaldekret, RTD)
-Vom 19. Januar 1982 (Stand 30. Juni 2003)
+über den Schutz der Landschaft und die Nutzung im
+Gebiet der Reusstalsanierung * (Reusstaldekret, RTD)
+Vom 19. Januar 1982 (Stand 30. Juni 2018)
 
 Der Grosse Rat des Kantons Aargau,
 gestützt auf § 5 Abs. 3 des Gesetzes über den Hochwasserschutz, die Entwässerung
@@ -25,7 +25,7 @@ Raumplanung, Umweltschutz und Bauwesen (Baugesetz, BauG) vom 19. Januar
 beschliesst:
 § 1
 1
-Für das ausserhalb der Bauzonen der Gemeinden Aristau, Hermetschwil, Jonen,
+Für das ausserhalb der Bauzonen der Gemeinden Aristau, Hermetschwil 3), Jonen,
 Merenschwand, Mühlau, Oberlunkhofen, Rottenschwil und Unterlunkhofen gelegene Gebiet der Reussebene, welches im Westen von der Kantonsstrasse K 260 (Bremgarten–Sins) und im Osten von der Kantonsstrasse K 262 (Bremgarten–Ottenbach)
 begrenzt wird, gelten die nachstehenden Nutzungs- und Schutzbestimmungen.
 2
@@ -40,19 +40,20 @@ Die Pläne gemäss Anhang sind Bestandteil dieses Dekrets. *
 
 1)
 2)
+3)
 
 SAR 761.600
 SAR 713.100
+Zusammenschluss der Gemeinden Bremgarten und Hermetschwil zur Gemeinde Bremgarten per 1. Januar 2014 (GRB 2012-2121)
 
 * Änderungstabellen am Schluss des Erlasses
-AGS Bd. 10 S. 603
 
 1
 
 787.330
 § 2
 1
-Innerhalb des Geltungsbereiches des Dekretes sind das Aufstellen von Wohnwa gen, Mobilheimen, Zelten und dergleichen sowie die Durchführung von mit Lärm
+Innerhalb des Geltungsbereiches des Dekretes sind das Aufstellen von Wohnwagen, Mobilheimen, Zelten und dergleichen sowie die Durchführung von mit Lärm
 verbundenen Veranstaltungen wie Motocross, Modellfliegerei und Ähnliches untersagt. Für Anlässe von öffentlichem Interesse können die Gemeinderäte in der Landwirtschaftszone vorübergehend Ausnahmen bewilligen. Schiessübungen in Ständen
 sowie zonengemässe Nutzungs- und Unterhaltsarbeiten fallen nicht unter diese Bestimmung.
 2
@@ -91,8 +92,7 @@ Der Regierungsrat erlässt die erforderlichen Nutzungseinschränkungen.
 3
 
 Unterhalt und Streuenutzung erfolgen im Rahmen der Ziele von Absatz 1, soweit
-sie nicht von Dritten besorgt oder Verträge mit ansässigen Landwirten abgeschlossen
-werden können, durch den Staat. Der Regierungsrat erlässt die nötigen Vorschriften.
+sie nicht von Dritten besorgt oder Verträge mit ansässigen Landwirten abgeschlossen werden können, durch den Staat. Der Regierungsrat erlässt die nötigen Vorschriften.
 § 6
 1
 Für die Naturschutzzonen ist eine Aufsicht zu bestellen. Rechte und Pflichten werden durch den Regierungsrat geregelt. Oberaufsicht und wissenschaftliche Betreuung obliegen den zuständigen Departementen.
@@ -110,7 +110,7 @@ höchstens neun Mitgliedern. Zusammensetzung und Aufgabenbereich dieser Kommissi
 1
 Der Regierungsbeschluss über den vorsorglichen Schutz der Reussebene in den
 Gemeinden Hermetschwil, Rottenschwil, Aristau, Merenschwand, Mühlau, Jonen,
-Oberlunkhofen und Unterlunkhofen vom 15. Dezember 1969 1) wird für die entsprechenden Gemeinden mit dem Erlass der Landschaftsgestaltungspläne durch den Regierungsrat ausser Kraft gesetzt.
+Oberlunkhofen und Unterlunkhofen vom 15. Dezember 1969 4) wird für die entsprechenden Gemeinden mit dem Erlass der Landschaftsgestaltungspläne durch den Regierungsrat ausser Kraft gesetzt.
 § 10
 1
 Dieses Dekret ist in der Gesetzessammlung zu publizieren. Es tritt auf den 1. Januar 1982 in Kraft.
@@ -122,7 +122,7 @@ LEUTHARD
 Staatsschreiber
 i.V. SALM
 
-1)
+4)
 
 AGS Bd. 7 S. 390
 
@@ -132,87 +132,104 @@ AGS Bd. 7 S. 390
 
 Änderungstabelle - Nach Beschluss
 Beschluss
+19.01.1982
 06.05.2003
 06.05.2003
 06.05.2003
 06.05.2003
 06.05.2003
+06.03.2018
 
 4
 
 Inkrafttreten
+01.01.1982
 30.06.2003
 30.06.2003
 30.06.2003
 30.06.2003
 30.06.2003
+30.06.2018
 
 Element
+Erlass
 Erlasstitel
 Ingress
 § 1 Abs. 2
 § 1 Abs. 3
 § 1 Abs. 4
+Anhang 1
 
 Änderung
+Erstfassung
 geändert
 geändert
 geändert
 geändert
 eingefügt
+Inhalt geändert
 
 AGS Fundstelle
-AGS 2003 S. 136
-AGS 2003 S. 136
-AGS 2003 S. 136
-AGS 2003 S. 136
-AGS 2003 S. 136
+Bd. 10 S. 603
+2003 S. 136
+2003 S. 136
+2003 S. 136
+2003 S. 136
+2003 S. 136
+2018/4-16
 
 787.330
 
 Änderungstabelle - Nach Paragraph
 Element
+Erlass
 Erlasstitel
 Ingress
 § 1 Abs. 2
 § 1 Abs. 3
 § 1 Abs. 4
+Anhang 1
 
 Beschluss
+19.01.1982
 06.05.2003
 06.05.2003
 06.05.2003
 06.05.2003
 06.05.2003
+06.03.2018
 
 Inkrafttreten
+01.01.1982
 30.06.2003
 30.06.2003
 30.06.2003
 30.06.2003
 30.06.2003
+30.06.2018
 
 Änderung
+Erstfassung
 geändert
 geändert
 geändert
 geändert
 eingefügt
+Inhalt geändert
 
 AGS Fundstelle
-AGS 2003 S. 136
-AGS 2003 S. 136
-AGS 2003 S. 136
-AGS 2003 S. 136
-AGS 2003 S. 136
+Bd. 10 S. 603
+2003 S. 136
+2003 S. 136
+2003 S. 136
+2003 S. 136
+2003 S. 136
+2018/4-16
 
 5
 
 787.330
-
-Anhang
-
-Anhang 1)
+Anhang 1 (Stand 30. Juni 2018)
 Liste der Landschaftsgestaltungspläne
 A. Landschaftsgestaltungspläne
 gemäss § 5 Abs. 1 des Reusstalgesetzes
@@ -230,25 +247,24 @@ Jonen
 
 Merenschwand
 
-24. Mai 1983 2)
+24. Mai 1983
 
 Mühlau
 
 13. Dezember 1982
 
 Oberlunkhofen
-
-6. Juli 1981
-
 Rottenschwil
-
-2. März 1981 / 6. Juli 1981
-
 Unterlunkhofen
 
 6. Juli 1981
+2. März 1981 / 6. Juli 1981
+6. Juli 1981
 
 B. Änderungspläne
+
+1
+
 Nr.
 
 Gemeinde
@@ -273,18 +289,31 @@ Rottenschwil
 
 6. Mai 2003
 
-1)
+5
 
-2)
+Merenschwand
 
-Eingefügt durch Dekret vom 6. Mai 2003, in Kraft seit 30. Juni 2003 (AGS 2003 S. 136).
-Formlos berichtigt gemäss § 12 des Gesetzes über die amtlichen Publikationsorgane
-(Publikationsgesetz, PuG) vom 3. Mai 2011 (SAR 150.600)
+6. März 2018
+
+6
+
+Aristau
+
+6. März 2018
+
+–
+
+Bremgarten (Hermetschwil)
+
+6. März 2018
+
+7
+
+Mühlau
+
+6. März 2018
+
+Anhang zum Dekret über den Schutz der Landschaft und die Nutzung im Gebiet der
+Reusstalsanierung (Reusstaldekret, RTD) vom 19. Januar 1982 (SAR 787.330)
 
 1
-
-787.330
-
-2
-
-Anhang
