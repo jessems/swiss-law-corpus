@@ -1,16 +1,15 @@
 ---
 jurisdiction: "GE"
 number: "B 1 40"
-title: "Loi sur la médiation administrative dans le canton de Genève"
+title: "Loi sur la médiation administrative"
 lang: "fr"
-version: "2015-06-13"
-source: "https://www.lexfind.ch/tolv/180338/fr"
+version: "2018-06-30"
+source: "https://www.lexfind.ch/tolv/190222/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31987"
 format: "pdf"
 ---
 
-Loi sur la médiation administrative dans le
-canton de Genève
+Loi sur la médiation administrative(1)
 (LMéd-GE)
 
 B 1 40
@@ -45,19 +44,20 @@ Art. 3 Coordination
 
 Chapitre II Organisation
 Art. 4 Composition
-1 Le bureau se compose d’un médiateur administratif titulaire (ci-après : médiateur), d’un juriste et d’un préposé au secrétariat.
+1 Le bureau se compose d’un médiateur administratif titulaire (ci-après : médiateur), ainsi que du personnel nécessaire à son fonctionnement. (1)
 2 En outre, il lui est affecté un médiateur administratif suppléant (ci-après : suppléant), lequel n’intervient qu’en cas d’empêchement du médiateur.
 Art. 5 Election
 1 Le médiateur et son suppléant sont élus au système majoritaire pour une durée de 5 ans par le Grand Conseil après consultation du Conseil d'Etat.
 2 L’article 107A et les dispositions relatives aux élections de la loi portant règlement du Grand Conseil de la République et canton de Genève, du 13 septembre 1985, sont applicables.
-3 Le médiateur et son suppléant entrent en fonction le 1 er janvier de l'année suivant le renouvellement du Grand Conseil.
+3 Le médiateur et son suppléant entrent en fonction le 1 er décembre de l’année du renouvellement du Grand Conseil. (1)
 4 En cas de vacance, une élection complémentaire est organisée dans les plus brefs délais pour la fin de la période de 5 ans.
 Art. 6 Eligibilité
 Est éligible toute personne qui, cumulativement :
 a) a l’exercice des droits civils;
 b) est de nationalité suisse;
 c) est domiciliée dans le canton de Genève;
-d) dispose d’une expérience professionnelle en matière de prévention et de règlement des conflits et d’une formation certifiée en médiation généraliste;
+d) dispose d’une connaissance approfondie de l’administration publique, d’une formation certifiée en médiation généraliste et d’une expérience professionnelle en matière de
+prévention et de règlement des conflits;(1)
 e) ne fait l’objet d’aucune condamnation pour un crime ou un délit relatif à des faits portant atteinte à la probité et à l’honneur.
 Art. 7 Incompatibilités
 1 Le mandat de médiateur est incompatible avec :
@@ -79,8 +79,8 @@ Art. 9 Statut
 1 L'indépendance du bureau est garantie.
 2 Le bureau est rattaché administrativement au département présidentiel qui lui attribue un budget de fonctionnement.
 3 Le Conseil d’Etat fixe la rémunération du médiateur et de son suppléant.
-4 Le médiateur et son suppléant sont soumis au statut des magistrats du pouvoir judiciaire. Les collaborateurs et collaboratrices du bureau sont soumis au statut de la fonction publique.
-5 Le médiateur a la compétence d'engager le personnel du bureau.
+4 Le médiateur est soumis au statut de la fonction publique. (1)
+5 Le médiateur a la compétence d’engager le personnel du bureau, lequel est soumis au statut de la fonction publique. (1)
 Art. 10 Tâches du médiateur
 1 Le médiateur assume toutes les tâches qui découlent des buts fixés à l'article 1 de la présente loi.
 2 Il reçoit, sur rendez-vous, toute personne qui en fait la demande et traite son dossier avec célérité ou l'oriente vers un tiers si la demande sort de son périmètre d'action.
@@ -93,8 +93,7 @@ administrative, du 12 septembre 1985, ni de donner des instructions.
 
 Chapitre III Procédure
 Art. 11 Saisine
-1 Le médiateur agit sur requête ou de sa propre initiative.
-
+1 Le médiateur agit sur requête. (1)
 2 Toute personne physique ou morale peut saisir le médiateur d'une requête orale ou écrite faisant apparaître son objet et l'identité de son auteur.
 3 L’administration peut saisir le médiateur lorsqu'elle n'arrive pas à régler un conflit avec un administré.
 4 Les requêtes anonymes ne sont pas traitées.
@@ -143,8 +142,6 @@ Les actes émanant du bureau ne sont pas sujets à recours.
 Chapitre IV Dispositions finales et transitoires
 Art. 20 Entrée en vigueur
 La présente loi entre en vigueur le lendemain de sa promulgation dans la Feuille d'avis officielle.
-Art. 21 Disposition transitoire
-La première élection du médiateur intervient sans délai après l'entrée en vigueur de la présente loi pour une durée allant jusqu'au 31 décembre 2018.
 
 RSG
 
@@ -152,12 +149,20 @@ Intitulé
 
 B 1 40
 
-L sur la médiation administrative dans le canton de Genève
-
-Modification : néant
+L sur la médiation administrative
 
 Date d'adoption
-17.04.2015
 
 Entrée en vigueur
+
+17.04.2015
+
 13.06.2015
+
+27.04.2018
+
+30.06.2018
+
+Modifications :
+1. n.t. : intitulé de la loi, 4/1, 5/3, 6/d, 9/4, 9/5, 11/1;
+a. : 21
