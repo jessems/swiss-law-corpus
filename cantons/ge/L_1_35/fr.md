@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 1 35"
 title: "Loi générale sur les zones de développement"
 lang: "fr"
-version: "2017-07-29"
-source: "https://www.lexfind.ch/tolv/176557/fr"
+version: "2018-06-30"
+source: "https://www.lexfind.ch/tolv/176558/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31521"
 format: "pdf"
 ---
@@ -190,17 +190,20 @@ organisme sans but lucratif, à titre onéreux et au prix admis par l’Etat dan
 5 Si les circonstances l'exigent, le département de l’aménagement, du logement et de l’énergie (38) peut accepter de déroger aux proportions énoncées dans le présent article. Dans de
 tels cas, celui qui réalise des logements doit offrir des compensations équivalentes, de manière à ce que les proportions soient respectées à l'échelle du plan localisé de quartier, du
 plan de zone, voire de la région considérée. Dans des cas de peu d'importance, le département peut exceptionnellement renoncer à cette exigence.
-Art. 4B (31) Catégories de logements dans le quartier « Praille-Acacias-Vernets »
-1 Les logements construits dans le périmètre du quartier « Praille-Acacias-Vernets » sur toutes les parcelles propriété d’une collectivité publique, au sens de l’article 98 de la
-constitution de la République et canton de Genève, du 14 octobre 2012, sont des appartements à louer.(41)
+Art. 4B (48) Catégories de logements dans le quartier « Praille-Acacias-Vernets »
+1 Les logements construits dans le périmètre du plan N° 29712A sur toutes les parcelles propriété de l’Etat, d’une commune ou d’une fondation de droit public et en zone de
+développement sont des logements en droit de superficie, dont une part minimale de 88% à louer, et une part maximale de 12% de logements, toujours en droit de superficie, pouvant
+notamment comprendre des logements en propriété par étages. Dans ces cas, les conditions d’octroi, de transfert et de renouvellement des droits de superficie proscrivent toute
 
-2 A l'échelle de l'ensemble du périmètre, deux tiers des logements réalisés sur des parcelles propriété d'une collectivité publique sont des logements d'utilité publique au sens de la loi
-pour la construction de logements d'utilité publique, du 24 mai 2007.
-3 A l'échelle de l'ensemble du périmètre, la moitié des logements réalisés sur des parcelles propriété d'une collectivité publique sont soumis au régime de l'article 16 de la loi générale
-sur le logement et la protection des locataires, du 4 décembre 1977, étant précisé que 22% de l'ensemble des logements réalisés sur des parcelles propriété d'une collectivité publique
-sont des logements de la catégorie HBM (article 16, alinéa 1, lettre a).
-4 Afin de réaliser un aménagement du territoire équilibré et de qualité, les échanges entre, d'une part, des parcelles propriété d'une collectivité publique dans le périmètre « PrailleAcacias-Vernets » et, d'autre part, des parcelles privées hors du périmètre « Praille-Acacias-Vernets » sont admis. Les terrains acquis hors du périmètre « Praille-Acacias-Vernets » par
-ce biais doivent être affectés à des logements d'utilité publique ou à des équipements publics.
+spéculation tout en préservant les droits économiques légitimes des superficiaires.
+2 A l’échelle de l’ensemble du périmètre, une part minimale de 62% des logements réalisés sur les parcelles propriété de l’Etat, d’une commune ou d’une fondation de droit public et en
+zone de développement sont des logements d’utilité publique, sur toute la durée des droits de superficie.
+3 A l’échelle de l’ensemble du périmètre, une part minimale de 24% des logements réalisés sur des parcelles propriété de l’Etat, d’une commune ou d’une fondation de droit public et en
+zone de développement sont des logements de la catégorie HBM au sens de l’article 16, alinéa 1, lettre a, de la loi générale sur le logement et la protection des locataires, du 4
+décembre 1977.
+4 Afin de réaliser un aménagement du territoire équilibré et de qualité, les échanges entre, d’une part, des parcelles propriété de l’Etat, d’une commune ou d’une fondation de droit
+public et en zone de développement selon le plan N° 29712A et, d’autre part, des parcelles privées hors du périmètre de ce plan sont admis. Les terrains acquis hors de ce périmètre
+par ce biais doivent être affectés à des logements d’utilité publique ou à des équipements publics.
 Art. 5 (10) Besoins d’intérêt général
 1 En exécution de l’article 2, alinéa 1, lettre b, la délivrance de l’autorisation de construire est subordonnée à la condition que :
 Logements destinés à la location
@@ -299,6 +302,7 @@ c) procédure menée simultanément avec celle relative à un projet de modifica
 L’adoption du plan fait l’objet d’une publication dans la Feuille d’avis officielle. (45)
 11 Toutefois, dans l’hypothèse où une commune a formé une opposition au projet et que le Conseil d’Etat entend la rejeter, il en saisit préalablement le Grand Conseil qui statue sur
 celle-ci en principe dans un délai de 90 jours à compter de sa réception, sous forme de résolution. Si l’opposition est acceptée, le Conseil d’Etat doit modifier le plan en conséquence. Il
+
 est ensuite procédé conformément à l’alinéa 10.(45)
 Recours
 
@@ -484,9 +488,11 @@ Entrée en vigueur
 
 21.02.2017
 12.05.2017
+10.06.2018
 
 21.02.2017
 29.07.2017
+30.06.2018
 
 Modifications et commentaire :
 1. n.t. : 1, 7
@@ -551,3 +557,4 @@ a. : 3/9, 3/10, 3/11, 3/12, 3/13, 3/14, 4/1a, 4/1c ( d. : 4/1b, 4/1d >> 4/1a-b),
 n.t. : 6/4, 6/5, 6/6, 6/11
 46. n.t. : rectification selon 7C/1, B 2 05 (6/10 phr. 1, 6/10a, 6/10c)
 47. n.t. : 4A/4
+48. n.t. : 4B
