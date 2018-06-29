@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 1 40"
 title: "Loi sur l’extension des voies de communication et l’aménagement des quartiers ou localités"
 lang: "fr"
-version: "2017-02-21"
-source: "https://www.lexfind.ch/tolv/173526/fr"
+version: "2018-06-30"
+source: "https://www.lexfind.ch/tolv/173527/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31245"
 format: "pdf"
 ---
@@ -113,16 +113,7 @@ constructibles dont chaque parcelle dispose selon le plan. Dans un délai d’un
 propriétaires la totalité de leurs avances de frais, y compris les intérêts.(44)
 13 Le délai de 2 ans visé à l’alinéa 8 s’applique également aux Services industriels de Genève pour la réalisation des éléments de base du programme d’équipement visés à l’alinéa 2,
 lettre b.(44)
-Art. 4 (38) Catégories de logements dans le quartier « Praille-Acacias-Vernets »
-1 Les logements construits dans le périmètre du quartier « Praille-Acacias-Vernets » sur toutes les parcelles propriété d’une collectivité publique, au sens de l’article 98 de la
-constitution de la République et canton de Genève, du 14 octobre 2012, sont des appartements à louer.(45)
-2 A l'échelle de l'ensemble du périmètre, deux tiers des logements réalisés sur des parcelles propriété d'une collectivité publique sont des logements d'utilité publique au sens de la loi
-pour la construction de logements d'utilité publique, du 24 mai 2007.
-3 A l'échelle de l'ensemble du périmètre, la moitié des logements réalisés sur des parcelles propriété d'une collectivité publique sont soumis au régime de l'article 16 de la loi générale
-sur le logement et la protection des locataires, du 4 décembre 1977, étant précisé que 22% de l'ensemble des logements réalisés sur des parcelles propriété d'une collectivité publique
-sont des logements de la catégorie HBM (article 16, alinéa 1, lettre a).
-4 Afin de réaliser un aménagement du territoire équilibré et de qualité, les échanges entre, d'une part, des parcelles propriété d'une collectivité publique dans le périmètre « PrailleAcacias-Vernets » et, d'autre part, des parcelles privées hors du périmètre « Praille-Acacias-Vernets » sont admis. Les terrains acquis hors du périmètre « Praille-Acacias-Vernets » par
-ce biais doivent être affectés à des logements d'utilité publique ou à des équipements publics.
+Art. 4 (50)
 Art. 5 (24) Procédure d’adoption
 Enquête publique
 
@@ -201,7 +192,6 @@ Art. 10(23)
 annexé à la loi de déclaration d’utilité publique; ce plan est qualifié de plan d’extension.
 2 Lorsqu’un plan localisé de quartier qui a qualité de plan d’extension est modifié, le Conseil d’Etat adopte le nouveau plan selon la procédure prévue à l’article 5.
 3 Toutefois lorsque le plan comporte la création ou la suppression de voies de communication ou d’équipements publics, le Conseil d’Etat subordonne son entrée en vigueur à
-
 l’adoption, par le Grand Conseil, des modifications dudit plan d’extension. A cet effet il propose au Grand Conseil, dans un délai de 6 mois, d’abroger tout ou partie, ou d’adopter le plan
 d’extension en suivant la procédure prévue à l’article 16, alinéas 5 (49)in fine, 6 (49) et 7 (49), de la loi d’application de la loi fédérale sur l’aménagement du territoire, du 4 juin 1987.
 Art. 11
@@ -210,6 +200,7 @@ Grand Conseil d’un plan d’extension.
 Art. 12
 1 A partir de l’approbation par le Grand Conseil d’un plan d’extension, il ne peut être construit ou reconstruit aucun bâtiment qui nuirait d’une manière quelconque à l’exécution du plan.
 2 Il ne peut être fait aux bâtiments existants sur l’emplacement des voies projetées que des réparations d’entretien proprement dit. Il ne peut être fait exception à cette règle que dans
+
 les cas d’incendie. Sur la demande des intéressés, le département(33) peut les autoriser à construire sur l’emplacement des voies projetées, mais sans qu’il en résulte, en cas
 d’expropriation, une aggravation quelconque des charges de l’Etat ou des communes.
 Art. 13
@@ -282,7 +273,6 @@ Art. 19
 sont appelés à contribuer à leur exécution.(15)
 2 La contribution du propriétaire de chaque immeuble intéressé est égale à la moitié de la plus-value directe que lui donne l’exécution du travail en prenant comme base la valeur de
 l’immeuble à l’époque où cette exécution est entreprise. Elle est fixée, à dire d’expert, dès l’achèvement de la voie ou, si le sectionnement est décidé, de la section de voie exécutée.
-
 3 Si l’ensemble des contributions dépasse le coût total du travail, il est fait une réduction proportionnelle sur chacune d’elles. Le coût du travail comprend les sommes à verser pour
 l’acquisition de gré à gré ou pour l’expropriation des immeubles et toutes les autres dépenses incombant à l’Etat ou aux communes du fait de la création ou de l’élargissement des voies
 projetées.
@@ -291,6 +281,7 @@ Art. 20
 tableau de contribution de plus-value dans les mairies des communes respectives pendant 30 jours au moins.
 2 Elle avise en même temps les propriétaires intéressés du dépôt du plan et du tableau des contributions.
 3 En cas de contestation, les propriétaires ont les droits de recours prévus aux articles 145, 146 et 149 de la loi sur les constructions et les installations diverses, du 14 avril 1988. (16)
+
 4 Ils peuvent les exercer pendant les 30 jours qui s’écoulent après le terme du dépôt des plans.
 5 Pour tous les propriétaires qui n’ont pas formulé d’opposition dans les délais prévus par la loi, le plan de zone et le tableau de contribution deviennent définitifs à l’expiration du délai
 de recours.
@@ -361,7 +352,6 @@ Art. 39(15)
 Les plans adoptés par le Grand Conseil en application de la loi du 17 mars 1900 demeurent en vigueur sans autre formalité et sans devoir recourir à l’enquête et à la notification
 prévues à l’article 5. Ils sont transformés toutefois en plans localisés de quartier au sens de la présente loi dès la mise en vigueur de celle-ci, sans que la mise à l’enquête, la
 publication et l’avis aux intéressés soient nécessaires.
-
 Art. 40(4)
 Art. 41
 Sont abrogées toutes les dispositions de lois antérieures qui sont en contradiction avec la présente loi, notamment la loi sur le plan d’extension des voies de communication, du 17
@@ -498,8 +488,10 @@ Entrée en vigueur
 19.11.2016
 
 21.02.2017
+10.06.2018
 
 21.02.2017
+30.06.2018
 
 Modifications :
 1. n. : 1bis, 4/2 phr. 2; n.t. : chap. V, 33
@@ -561,3 +553,4 @@ a. : 35/1
 48. n. : (d. : 5/2-14 >> 5/3-15) 5/2;
 n.t. : 5/4, 5/5, 5/6, 5/11
 49. n.t. : rectification selon 7C/1, B 2 05 (5/10, 10/3, 15D/a)
+50. a. : 4
