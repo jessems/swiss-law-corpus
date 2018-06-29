@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "761.530"
 title: "Dekret über den Schutz des Mündungsgebietes Aare–Reuss–Limmat"
 lang: "de"
-version: "2013-06-30"
-source: "https://www.lexfind.ch/tolv/697/de"
+version: "2018-06-30"
+source: "https://www.lexfind.ch/tolv/243982/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/169"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Dekret
 über den Schutz des Mündungsgebietes Aare–Reuss–
 Limmat (Wasserschlossdekret, WSD)
-Vom 28. Februar 1989 (Stand 30. Juni 2013)
+Vom 28. Februar 1989 (Stand 30. Juni 2018)
 
 Der Grosse Rat des Kantons Aargau,
 gestützt auf die §§ 10 und 40 des Gesetzes über Raumentwicklung und Bauwesen
@@ -49,7 +49,6 @@ Landschaft zuwiderläuft.
 SAR 713.100
 
 * Änderungstabellen am Schluss des Erlasses
-AGS Bd. 13 S. 25
 
 1
 
@@ -73,8 +72,10 @@ Schutzplan
 Mit dem Schutzplan wird das engere Schutzgebiet in Wald, Auenwaldgebiet, Ufergehölz, Naturschutzzonen und Landschaftsschutzzonen eingeteilt. Die Fuss- und
 Wanderwege, elektrischen Leitungen sowie öffentlichen Anlagen sind als Informationsinhalt im Schutzplan eingetragen.
 2
-Die Abgrenzungen der Zonen sind im Schutzplan M 1:5'000 festgelegt. Der Plan ist
-Bestandteil des Dekretes und liegt auf den Gemeindekanzleien zur Einsicht auf. 1) 2)
+Für die Abgrenzung der Zonen gilt der Schutzplan im Massstab 1:5'000. Dieser
+liegt in den Gemeinden und beim Departement Bau, Verkehr und Umwelt (BVU)
+öffentlich zur Einsicht auf. In Anhang 1 ist der Plan, samt den Änderungen gemäss
+Anhang 2, verkleinert abgebildet. *
 § 5
 Allgemeine Bestimmungen und Vorbehalte
 1
@@ -91,16 +92,7 @@ Wahrung des Erscheinungsbildes kann das Hauptgebäude für Wohnzwecke und stille
 Der Ausbau der Bahnlinie Turgi–Koblenz auf Doppelspur ist in der Natur- und
 Landschaftsschutzzone gewährleistet.
 
-1)
-
-2)
-
 2
-
-Änderung des Schutzplanes im Gebiet der Gemeinde Untersiggenthal durch Dekret vom 12.
-Mai 1996, in Kraft seit 3. August 1996 (AGS 1996 S. 143).
-Änderung des Schutzplanes im Gebiet der Gemeinden Brugg, Windisch und Gebenstorf
-durch Dekret vom 1. Juli 2003, in Kraft seit 30. August 2003 (AGS 2003 S. 183).
 
 761.530
 § 6
@@ -114,8 +106,9 @@ Feuchtgebiete mit Wasserstellen und die Umgebungsschutzgebiete.
 2
 Alle bestehenden oder sich bildenden Inseln, ohne die Stroppelinseln, werden der
 natürlichen Entwicklung des Flusslaufes überlassen. Die Pflege des Auenwaldes regelt § 7. Die Nutzung und das Betreten der Inseln und deren Ufer ist untersagt. Für
-eine beschränkte Anzahl namentlich bezeichneter Personen kann das Baudepartement 1) zum Zwecke des Unterhalts, der Naturbeobachtung und der Fischerei ein
-Betretungsrecht zugestehen.
+eine beschränkte Anzahl namentlich bezeichneter Personen kann das BVU zum
+Zwecke des Unterhalts, der Naturbeobachtung und der Fischerei ein Betretungsrecht
+zugestehen. *
 3
 Die artenreichen Trockenstandorte entlang des Bahndammes sind durch entsprechende Bewirtschaftung zu erhalten.
 4
@@ -134,8 +127,10 @@ Departement zur Genehmigung unterbreitet.
 § 7
 Wald, Auenwaldgebiete
 1
-Innerhalb des Schutzgebietes ist die Waldnutzung auf die Ziele des Dekretes auszurichten. Die Nutzung und die Pflegemassnahmen für den öffentlichen Wald werden
-im Waldwirtschaftsplan nach Anhören der ständigen Schutzkommission vom zuständigen Departement festgelegt. Für die Privatwaldungen wird vom Forstdienst in Zusammenarbeit mit der zuständigen Abteilung ein Pflegeplan erarbeitet, von der ständigen Schutzkommission festgelegt und dem zuständigen Departement zur Genehmigung unterbreitet.
+Innerhalb des Schutzgebietes ist die Waldnutzung auf die Ziele des Dekretes auszurichten. Die Nutzung und die Pflegemassnahmen für den öffentlichen Wald werden im Waldwirtschaftsplan nach Anhören der ständigen Schutzkommission vom
+zuständigen Departement festgelegt. Für die Privatwaldungen wird vom Forstdienst
+in Zusammenarbeit mit der zuständigen Abteilung ein Pflegeplan erarbeitet, von der
+ständigen Schutzkommission festgelegt und dem zuständigen Departement zur Genehmigung unterbreitet.
 2
 Die unterschiedlichen Waldgesellschaften sind zu erhalten. Waldränder und Altholzbestände sind zu schonen.
 3
@@ -143,17 +138,15 @@ Der Auenwald und die flussbegleitende Vegetation sind geschützt. Sie sind durch
 sachgerechte Pflegemassnahmen zu erhalten und zu fördern. Gastbaumarten sind
 mittelfristig durch standortgerechte Baumarten zu ersetzen.
 
-1)
-
-Heute: Departement Bau, Verkehr und Umwelt
-
 3
 
 761.530
 § 8
 Ufer
 1
-Die Ufer mit den Böschungen und die Bestockung (Wald oder Ufergehölz) sind geschützt. Die Uferbestockung ist unter Natur- und Landschaftsschutzaspekten zu pflegen.
+Die Ufer mit den Böschungen und die Bestockung (Wald oder Ufergehölz) sind
+geschützt. Die Uferbestockung ist unter Natur- und Landschaftsschutzaspekten zu
+pflegen.
 2
 Allfällige forstliche und wasserbauliche Massnahmen sind naturnah vorzunehmen.
 § 9
@@ -185,22 +178,13 @@ Baugesuchsverfahren
 1
 Gesuche für Bauten und Anlagen in allen Zonen, einschliesslich Umgestaltungen
 und Zweckänderungen, dürfen vom Gemeinderat nur bewilligt werden, wenn die
-Zustimmung des Baudepartementes 1) vorliegt.
+Zustimmung des BVU vorliegt. *
 2
-Baugesuche gehen nach Ablauf der Auflagefrist vom Gemeinderat mit seiner Stellungnahme und einem Bericht der ständigen Schutzkommission an das Baudepartement 2). Dieses eröffnet seinen Entscheid dem Gemeinderat.
+Baugesuche gehen nach Ablauf der Auflagefrist vom Gemeinderat mit seiner Stellungnahme und einem Bericht der ständigen Schutzkommission an das BVU. Dieses
+eröffnet seinen Entscheid dem Gemeinderat. *
 3
 Für Form und Inhalt der Baugesuche und für das Verfahren gelten im Übrigen das
 Baugesetz und die Gemeindebauordnungen.
-
-1)
-2)
-
-4
-
-Heute: Departement Bau, Verkehr und Umwelt
-Heute: Departement Bau, Verkehr und Umwelt
-
-761.530
 § 12
 Ständige Schutzkommission
 1
@@ -208,7 +192,12 @@ Zur Beratung der mit dem Vollzug dieses Dekretes zusammenhängenden Fragen
 wird eine ständige Schutzkommission eingesetzt. Ihre Aufgaben sind vorab
 a)
 die Beurteilung von Pflegeplänen und die Überwachung der Durchführung,
+
+4
+
+761.530
 b)
+
 die Beurteilung von Baugesuchen, wasserbaulichen Massnahmen und Waldwirtschaftsplänen zuhanden der Behörden,
 c)
 die Behandlung von Koordinationsproblemen und Fragen des Erholungsbetriebes,
@@ -217,7 +206,7 @@ die Ausarbeitung von Vorschlägen zuhanden der Behörden.
 2
 Die Kommission besteht aus 12 Mitgliedern, nämlich
 a)
-je einem Vertreter der Gemeinden Brugg, Gebenstorf, Untersiggenthal, Windisch und Stilli sowie des Waffenplatzes Brugg,
+je einem Vertreter der Gemeinden Brugg, Gebenstorf, Untersiggenthal, Windisch und Stilli 2) sowie des Waffenplatzes Brugg,
 b)
 je einem vom Aargauischen Bund für Naturschutz, vom Verband der Aargauischen Natur- und Vogelschutzvereine sowie von den Fischenzbesitzern dieses
 Gebietes vorgeschlagenen Mitglied,
@@ -241,17 +230,10 @@ Inkrafttreten
 Dieses Dekret tritt 8 Tage nach der Veröffentlichung in der Gesetzessammlung in
 Kraft.
 2
-Das Dekret über den Schutz der Reuss und ihrer Ufer vom 12. März 1980 1) wird
+Das Dekret über den Schutz der Reuss und ihrer Ufer vom 12. März 1980 3) wird
 für Gebiete, die dem Wasserschlossdekret unterstellt werden, mit dem Inkrafttreten
 dieses Dekretes aufgehoben.
 
-1)
-
-SAR 761.520
-
-5
-
-761.530
 Aarau, den 28. Februar 1989
 
 Präsidentin des Grossen Rates
@@ -259,6 +241,17 @@ BÄRTSCHI
 Staatsschreiber
 i.V. SALM
 
+2)
+
+3)
+
+Zusammenschluss der Gemeinden Stilli und Villigen zur Gemeinde Villigen per 1. Januar
+2006 (GRB 2004-2150)
+SAR 761.520
+
+5
+
+761.530
 Veröffentlichung: 22. April 1989
 
 6
@@ -267,29 +260,64 @@ Veröffentlichung: 22. April 1989
 
 Änderungstabelle - Nach Beschluss
 Beschluss
+28.02.1989
 12.05.1996
 19.03.2013
 19.03.2013
+06.03.2018
+06.03.2018
+06.03.2018
+06.03.2018
+06.03.2018
+06.03.2018
 
 Inkrafttreten
+30.04.1989
 03.08.1996
 30.06.2013
 30.06.2013
+30.06.2018
+30.06.2018
+30.06.2018
+30.06.2018
+30.06.2018
+30.06.2018
 
 Element
+Erlass
 § 9 Abs. 4
 Ingress
 Anhang 1
+§ 4 Abs. 2
+§ 6 Abs. 2
+§ 11 Abs. 1
+§ 11 Abs. 2
+Anhang 1
+Anhang 2
 
 Änderung
+Erstfassung
 eingefügt
 geändert
 Inhalt geändert
+geändert
+geändert
+geändert
+geändert
+Inhalt geändert
+eingefügt
 
 AGS Fundstelle
-AGS 1996 S. 143
-AGS 2013/3-6
-AGS 2013/3-6
+Bd. 13 S. 25
+1996 S. 143
+2013/3-06
+2013/3-06
+2018/4-15
+2018/4-15
+2018/4-15
+2018/4-15
+2018/4-15
+2018/4-15
 
 7
 
@@ -297,107 +325,108 @@ AGS 2013/3-6
 
 Änderungstabelle - Nach Paragraph
 Element
+Erlass
 Ingress
+§ 4 Abs. 2
+§ 6 Abs. 2
 § 9 Abs. 4
+§ 11 Abs. 1
+§ 11 Abs. 2
 Anhang 1
+Anhang 1
+Anhang 2
 
 8
 
 Beschluss
+28.02.1989
 19.03.2013
+06.03.2018
+06.03.2018
 12.05.1996
+06.03.2018
+06.03.2018
 19.03.2013
+06.03.2018
+06.03.2018
 
 Inkrafttreten
+30.04.1989
 30.06.2013
+30.06.2018
+30.06.2018
 03.08.1996
+30.06.2018
+30.06.2018
 30.06.2013
+30.06.2018
+30.06.2018
 
 Änderung
+Erstfassung
+geändert
+geändert
 geändert
 eingefügt
+geändert
+geändert
 Inhalt geändert
+Inhalt geändert
+eingefügt
 
 AGS Fundstelle
-AGS 2013/3-6
-AGS 1996 S. 143
-AGS 2013/3-6
+Bd. 13 S. 25
+2013/3-06
+2018/4-15
+2018/4-15
+1996 S. 143
+2018/4-15
+2018/4-15
+2013/3-06
+2018/4-15
+2018/4-15
 
 761.530
+Anhang 1 (Schutzplan) 1 (Stand 30. Juni 2018)
 
-Anhang
-GROSSER RAT DES KANTONS AARGAU
-Dekret über den Schutz
-des Mündungsgebietes
-Aare-Reuss-Limmat
-(Wasserschlossdekret, WSD)
-Schutzplan gemäss § 4 WSD
+1
 
-Gemäss Dekret vom 28. Februar 1989 (mit
-Änderungen vom 21. Mai 1996 [AGS 1996, S. 143];
-1. Juli 2003 [AGS 2003, S.183]; 19. März 2013
-[AGS 2013/3]) in Kraft seit 30. Juni 2013
+Anhang 1 zum Dekret über den Schutz des Mündungsgebietes Aare–Reuss–Limmat
+(Wasserschlossdekret, WSD) vom 28. Februar 1989 (SAR 761.530)
 
-Legende
+1
 
-Genehmigungsinhalt
+761.530
+Anhang 2 1 (Stand 30. Juni 2018)
 
-F
-T
-M
-U
+Schutzplanänderungen
+Nr.
+1
+2
+3
+4
 
-Perimeter, engeres Schutzgebiet
-Wald
-Auenwaldgebiet
-Ufergehölz
-Naturschutzzone
-Naturschutzzone Kulturland
-Naturschutzzone Wald
-Naturschutzzone Auenwaldgebiet
-Feuchtgebiet
-Trockenstandort
-militärische Nutzung in der
-Naturschutzzone
-Umgebungsschutz
-Landschaftsschutzzone
+1
 
-T
+Gemeinden
+Untersiggenthal
+Brugg, Windisch, Gebenstorf
+Windisch
+Gebenstorf
 
-Informationsinhalt
+Änderungsdatum
+12. März 1996
+1. Juli 2003
+19. März 2013
+6. März 2018
 
-B
+AGS-Fundstelle
+1996 S. 143
+2003 S. 183
+2013/3-6
+2018/4-15
 
-Fuss- und Wanderwege
-Bauzone im engeren Schutzgebiet
-Bauzone geplant
-Gewässer
-Badeanstalt
+Anhang 2 zum Dekret über den Schutz des Mündungsgebietes Aare–Reuss–Limmat
+(Wasserschlossdekret, WSD) vom 28. Februar 1989 (SAR 761.530)
 
-B
-!
-
-F
-!
-
-F
-!
-
-M
-U !
-!
-F
-M
-!
-!
-
-F
-!
-
-0
-
-125
-
-250
-
-500 Meter
+1
