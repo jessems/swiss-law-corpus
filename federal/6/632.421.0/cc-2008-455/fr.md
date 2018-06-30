@@ -2,3521 +2,1018 @@
 jurisdiction: "CH"
 sr: "632.421.0"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/455"
-title: "Ordonnance du 18 juin 2008 sur les droits de douane applicables aux marchandises dans le trafic avec les États membres de l'UE et de l'AELE (Ordonnance sur le libre-échange 1)"
+title: "Ordonnance du 18 juin 2008 sur les droits de douane applicables aux marchandises dans le trafic avec les Etats membres de l'UE et de l'AELE (Ordonnance sur le libre-échange 1)"
 lang: "fr"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/455/20170101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-455-20170101-fr-pdf-a.pdf"
-format: "pdf"
+version: "2018-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/455/20180701/fr/xml/fedlex-data-admin-ch-eli-cc-2008-455-20180701-fr-xml-1.xml"
+format: "akn"
 ---
 
 632.421.0
-Ordonnance
-sur les droits de douane applicables aux marchandises
-dans le trafic avec les Etats membres de l’UE et de l’AELE
+
+Ordonnance<br>sur les droits de douane applicables aux marchandises dans le trafic avec les Etats membres de l’UE et de l’AELE
+
 (Ordonnance sur le libre-échange 1)
-du 18 juin 2008 (Etat le 1er janvier 2017)
+
+du 18 juin 2008 (Etat le 1<sup>er</sup> juillet 2018)
 
 Le Conseil fédéral suisse,
-vu l’art. 3 de la loi fédérale du 25 juin 1982 sur les mesures économiques
-extérieures1,
-vu l’art. 130 de la loi du 18 mars 2005 sur les douanes2,
-vu les art. 4 et 10 de la loi du 9 octobre 1986 sur le tarif des douanes3,
-en application des conventions, des accords et des arrangements sous forme
-d’un échange de lettres mentionnés à l’annexe 1,4
+
+vu l’art. 3 de la loi fédérale du 25 juin 1982 sur les mesures économiques extérieures[^1],<br>vu l’art. 130 de la loi du 18 mars 2005 sur les douanes[^2],<br>vu les art. 4 et 10 de la loi du 9 octobre 1986 sur le tarif des douanes[^3],<br>en application des conventions, des accords et des arrangements sous forme d’un échange de lettres mentionnés à l’annexe 1,[^4]
+
 arrête:
 
-Art. 1
+###### Art. 1 Droits de douane à l’importation
 
-Droits de douane à l’importation
+<sup>1</sup> Pour les marchandises provenant de l’Union européenne (UE) et de l’Association européenne de libre-échange (AELE) et qui bénéficient du traitement préférentiel au sens des conventions, des accords et des arrangements mentionnés à l’annexe 1, les taux des droits de douane figurant à l’annexe 2 sont applicables.
 
-1 Pour les marchandises provenant de l’Union européenne (UE) et de l’Association
+<sup>2</sup> Pour les produits agricoles transformés portant la mention «em» dans l’annexe 2, les taux des droits de douane fixés par le Département fédéral des finances conformément à l’art. 3 de l’ordonnance du 23 novembre 2011 concernant les éléments de protection industrielle et les éléments mobiles applicables à l’importation de produits agricoles transformés[^5] sont applicables.[^6]
 
-européenne de libre-échange (AELE) et qui bénéficient du traitement préférentiel au
-sens des conventions, des accords et des arrangements mentionnés à l’annexe 1, les
-taux des droits de douane figurant à l’annexe 2 sont applicables.
-2 Pour les produits agricoles transformés portant la mention «em» dans l’annexe 2,
+###### Art. 2 Contingents tarifaires
 
-les taux des droits de douane fixés par le Département fédéral des finances conformément à l’art. 3 de l’ordonnance du 23 novembre 2011 concernant les éléments de
-protection industrielle et les éléments mobiles applicables à l’importation de produits agricoles transformés5 sont applicables.6
-Art. 2
+<sup>1</sup> Les marchandises dont le volume d’importation à des conditions préférentielles est limité (contingents tarifaires) sont répertoriées avec les quantités correspondantes à l’annexe 3.
 
-Contingents tarifaires
+<sup>2</sup> La déclaration en douane des marchandises relevant d’un contingent tarifaire doit se faire de manière électronique. En accord avec l’Office fédéral de l’agriculture, l’Administration fédérale des douanes peut admettre des exceptions à la déclaration en douane électronique, par exemple pour les petits envois et les importations occasionnelles.
 
-1 Les marchandises dont le volume d’importation à des conditions préférentielles est
+<sup>3</sup> Pour les marchandises relevant des contingents tarifaires, les taux préférentiels mentionnés à l’annexe 2 sont accordés dans l’ordre d’acceptation des déclarations en douane à l’importation, jusqu’à épuisement du contingent correspondant. Sont réservées les dispositions particulières prévues par l’ordonnance du 26 octobre 2011 sur les importations agricoles (OIAgr)[^7] et celles des organisations de marché au sens de la législation agricole.[^8]
 
-limité (contingents tarifaires) sont répertoriées avec les quantités correspondantes à
-l’annexe 3.
-2 La déclaration en douane des marchandises relevant d’un contingent tarifaire doit
+<sup>4</sup> En cas d’application de dispositions particulières selon l’al. 3, les parts de contingent tarifaire ne sont attribuées que si une part de contingent a été attribuée au préalable en vertu de l’OIAgr et des organisations de marché au sens de la législation agricole.
 
-se faire de manière électronique. En accord avec l’Office fédéral de l’agriculture,
-RO 2008 3519
-1
-RS 946.201
-2
-RS 631.0
-3
-RS 632.10
-4
-Nouvelle teneur selon le ch. I de l’O du 7 mars 2014, en vigueur depuis le 1er avr. 2014
-(RO 2014 607).
-5
-RS 632.111.722
-6
-Introduit par le ch. I de l’O du 7 mars 2014, en vigueur depuis le 1er avr. 2014
-(RO 2014 607).
+<sup>5</sup> Lorsqu’un contingent tarifaire prévu par l’OIAgr est épuisé, l’Office fédéral de l’agriculture peut autoriser l’importation au taux préférentiel d’une marchandise relevant de l’annexe 2 jusqu’à épuisement du contingent correspondant.
 
-1
+<sup>6</sup> L’Administration fédérale des douanes publie périodiquement par voie électronique le solde des contingents tarifaires.
 
-632.421.0
+###### Art. 3 et 4[^9]
 
-Tarifs douaniers
+###### Art. 5 Dispositions relatives à l’origine
 
-l’Administration fédérale des douanes peut admettre des exceptions à la déclaration
-en douane électronique, par exemple pour les petits envois et les importations occasionnelles.
-3 Pour les marchandises relevant des contingents tarifaires, les taux préférentiels
+<sup>1</sup> A l’exception des dispositions selon l’al. 2, les taux des droits de douane figurant à l’annexe 2 de la présente ordonnance ne s’appliquent qu’aux marchandises qui satisfont aux conditions d’origine fixées dans les conventions, les accords et les arrangements mentionnés à l’annexe 1.
 
-mentionnés à l’annexe 2 sont accordés dans l’ordre d’acceptation des déclarations en
-douane à l’importation, jusqu’à épuisement du contingent correspondant. Sont
-réservées les dispositions particulières prévues par l’ordonnance du 26 octobre 2011
-sur les importations agricoles (OIAgr)7 et celles des organisations de marché au sens
-de la législation agricole.8
-4 En cas d’application de dispositions particulières selon l’al. 3, les parts de contin-
+<sup>2</sup>
 
-gent tarifaire ne sont attribuées que si une part de contingent a été attribuée au préalable en vertu de l’OIAgr et des organisations de marché au sens de la législation
-agricole.
-5 Lorsqu’un contingent tarifaire prévu par l’OIAgr est épuisé, l’Office fédéral de
+Les marchandises des numéros de tarif 2309.1021 et 2309.1029 ne peuvent être importées au «taux préférentiel UE» prévu à l’annexe 2 que si la demande d’attribution d’une part du contingent tarifaire n<sup>o</sup> 32 est accompagnée du permis d’exportation correspondant de l’UE (AGREX), attestant que:
 
-l’agriculture peut autoriser l’importation au taux préférentiel d’une marchandise
-relevant de l’annexe 2 jusqu’à épuisement du contingent correspondant.
-6 L’Administration
+- a. les matières premières utilisées ont été produites exclusivement dans l’UE, et
+- b. pour les produits agricoles concernés, l’UE n’a pas accordé de subventions à l’exportation.
 
-fédérale des douanes publie périodiquement par voie électronique le solde des contingents tarifaires.
-Art. 3 et 49
-Art. 5
+###### Art. 6 Préférences tarifaires selon l’emploi
 
-Dispositions relatives à l’origine
+Si l’octroi d’une préférence tarifaire dépend de l’emploi auquel les marchandises sont destinées, les dispositions des art. 50 à 54 de l’ordonnance du 1<sup>er</sup> novembre 2006 sur les douanes[^10] sont applicables.
 
-1 A l’exception des dispositions selon l’al. 2, les taux des droits de douane figurant à
+###### Art. 7 Abrogation du droit en vigueur
 
-l’annexe 2 de la présente ordonnance ne s’appliquent qu’aux marchandises qui
-satisfont aux conditions d’origine fixées dans les conventions, les accords et les
-arrangements mentionnés à l’annexe 1.
-2 Les marchandises des numéros de tarif 2309.1021 et 2309.1029 ne peuvent être
+L’ordonnance du 8 mars 2002 sur les droits de douane applicables aux marchandises dans le trafic avec l’AELE et la CE[^11] est abrogée.
 
-importées au «taux préférentiel UE» prévu à l’annexe 2 que si la demande d’attribution d’une part du contingent tarifaire no 32 est accompagnée du permis d’exportation correspondant de l’UE (AGREX), attestant que:
+###### Art. 8 Modification du droit en vigueur
 
-7
-8
-9
+…[^12]
 
-2
+###### Art. 9 Entrée en vigueur
 
-a.
+La présente ordonnance entre en vigueur le 1<sup>er</sup> août 2008.
 
-les matières premières utilisées ont été produites exclusivement dans l’UE,
-et
+Annexe 1
 
-b.
-
-pour les produits agricoles concernés, l’UE n’a pas accordé de subventions à
-l’exportation.
-
-RS 916.01
-Nouvelle teneur selon le ch. 5 de l’annexe 7 à l’O du 26 oct. 2011 sur les importations
-agricoles, en vigueur depuis le 1er janv. 2012 (RO 2011 5325).
-Abrogés par le ch. I de l’O du 7 mars 2014, avec effet au 1er avr. 2014 (RO 2014 607).
-
-O sur le libre-échange 1
-
-Art. 6
-
-632.421.0
-
-Préférences tarifaires selon l’emploi
-
-Si l’octroi d’une préférence tarifaire dépend de l’emploi auquel les marchandises
-sont destinées, les dispositions des art. 50 à 54 de l’ordonnance du 1er novembre
-2006 sur les douanes10 sont applicables.
-Art. 7
-
-Abrogation du droit en vigueur
-
-L’ordonnance du 8 mars 2002 sur les droits de douane applicables aux marchandises
-dans le trafic avec l’AELE et la CE11 est abrogée.
-Art. 8
-
-Modification du droit en vigueur
-
-…12
-Art. 9
-
-Entrée en vigueur
-
-La présente ordonnance entre en vigueur le 1er août 2008.
-
-10
-11
-12
-
-RS 631.01
-[RO 2002 1158, 2004 4599 4971, 2005 569, 2006 867 annexe ch. 3 2901 2995 annexe 4
-ch. II 8 4659, 2007 1469 annexe 4 ch. 22 2273 3417]
-La mod. peut être consultée au RO 2008 3519.
-
-3
-
-632.421.0
-
-Tarifs douaniers
-
-Annexe 113
 (art. 1, al. 1, et 5, al. 1)
 
-Liste des conventions, accords et arrangements sous forme
-d’un échange de lettres
-1.
+# Liste des conventions, accords et arrangements sous forme d’un échange de lettres
+
+- 1.
+  Accords et arrangements sous forme d’un échange de lettres avec l’Union européenne (UE):
+  - a. Accord du 22 juillet 1972 entre la Confédération suisse et la Communauté économique européenne (avec annexes et échanges de lettres)[^13],
+  - b. Echange de lettres du 14 juillet 1986 entre la Suisse et la Commission des CE concernant les adaptations des accords agricoles existants et les concessions réciproques sur certains produits agricoles (avec annexe)[^14],
+  - c. Echange de lettres du 30 juin 1996 entre la Suisse et la Commission européenne au sujet de consultations menées entre la Suisse et la Communauté européenne dans le cadre de l’OMC[^15],
+  - d. Accord du 21 juin 1999 entre la Confédération suisse et la Communauté européenne relatif aux échanges de produits agricoles (avec annexes et acte final)[^16].
+- 2. Convention du 4 janvier 1960 instituant l’Association européenne de libre-échange (avec annexes, acte final et déclaration)[^17] y compris les amendements du 21 juin 2001.
+
+Annexe 2
+
+(art. 1, al. 1 et 2, 2, al. 3 et 5, 5, al. 1 et 2)
+
+# Droits de douane à l’importation: marchandises et taux
+
+| N<sup>o</sup> de tarif | Taux préférentiel |  |  | Contingents tarifaires; dispositions particulières |  |
+|---|---|---|---|---|---|
+|  | UE |  | AELE |  |  |
+|  | applicable | taux normal moins | applicable | taux normal moins |  |
+| 0101. 2110 |  |  | exempt |  |  |
+| 2911 |  |  | 80.— |  |  |
+| 2991 | exempt |  |  |  | contingent tarifaire n<sup>o</sup> 119 |
+|  |  |  | exempt |  |  |
+| 0102. 2911 |  |  | 85.— |  |  |
+| 2991 |  |  | exempt |  |  |
+| 3911 |  |  | 85.— |  |  |
+| 3991 |  |  | exempt |  |  |
+| 9012 |  |  | 85.— |  |  |
+| 9092 |  |  | exempt |  |  |
+| 0103. 9110 |  |  | exempt |  |  |
+| 9120 |  |  | 30.— |  |  |
+| 9210 |  |  | exempt |  |  |
+| 9220 |  |  | 30.— |  |  |
+| 0104. 1010 |  |  |  | 5.— |  |
+| 1020 |  |  | 20.— |  |  |
+| 2010 |  |  |  | 3.— |  |
+| 2020 |  |  | 40.— |  |  |
+| 0105. 1100/1500 |  |  | exempt |  |  |
+| 0106. 1100/3200 |  |  | exempt |  |  |
+| 3990/9000 |  |  | exempt |  |  |
+| 0201. 1011 |  |  | 85.— |  |  |
+| 1091 |  |  |  | 9.— |  |
+| 2011 |  |  |  | 38.— |  |
+| 2091 |  |  |  | 56.— |  |
+| 3011 |  |  |  | 38.— |  |
+| 3091 |  |  |  | 56.— |  |
+| 0202. 1011 |  |  | 85.— |  |  |
+| 1091 |  |  |  | 9.— |  |
+| 2011 |  |  |  | 38.— |  |
+| 2091 |  |  |  | 56.— |  |
+| 3011 |  |  |  | 38.— |  |
+| 3091 |  |  |  | 56.— |  |
+| 0203. 1110 |  |  | exempt |  |  |
+| 1191 |  |  | 30.— |  |  |
+| 1210 |  |  | exempt |  |  |
+| 1291 |  |  | 40.— |  |  |
+| 1910 |  |  | exempt |  |  |
+| 1981 |  |  | 40.— |  |  |
+| 2110 |  |  | exempt |  |  |
+| 2191 |  |  | 30.— |  |  |
+| 2210 |  |  | exempt |  |  |
+| 2291 |  |  | 40.— |  |  |
+| 2910 |  |  | exempt |  |  |
+| 2981 |  |  | 40.— |  |  |
+| 0204. 1010 |  |  | exempt |  |  |
+| 2110 |  |  | exempt |  |  |
+| 2210 |  |  | exempt |  |  |
+| 2310 |  |  | exempt |  |  |
+| 3010 |  |  | exempt |  |  |
+| 4110 |  |  | exempt |  |  |
+| 4210 |  |  | exempt |  |  |
+| 4310 |  |  | exempt |  |  |
+| 5010 | 40.— |  |  |  | contingent tarifaire n<sup>o</sup> 151 |
+|  |  |  | 20.— |  |  |
+| 0205. 0010 |  |  | exempt |  |  |
+| 0206. 1011 |  |  |  | 20.— |  |
+| 1021 |  |  | 100.— |  |  |
+| 1091 |  |  |  | 40.— |  |
+| 2110 |  |  | 50.— |  |  |
+| 2210 |  |  |  | 80.— |  |
+| 2910 |  |  | 100.— |  |  |
+| 3010 |  |  | exempt |  |  |
+| 3091 |  |  | 40.— |  |  |
+| 4110 |  |  | exempt |  |  |
+| 4191 |  |  | 38.— |  |  |
+| 4910 |  |  | exempt |  |  |
+| 4991 |  |  | 38.— |  |  |
+| 8010 |  |  |  | 9.— |  |
+| 9010 |  |  |  | 10.— |  |
+| 0207. 1110 |  |  |  | 15.— |  |
+| 1210 |  |  |  | 15.— |  |
+| 1481 | 15.— |  |  |  | contingent tarifaire n<sup>o</sup> 120 |
+|  |  |  |  | 15.— |  |
+| 1491 | 15.— |  |  |  | contingent tarifaire n<sup>o</sup> 121 |
+|  |  |  |  | 15.— |  |
+| 2410 |  |  |  | 6.— |  |
+| 2510 |  |  |  | 6.— |  |
+| 2781 | 15.— |  |  |  | contingent tarifaire n<sup>o</sup> 122 |
+|  |  |  |  | 15.— |  |
+| 2791 | 15.— |  |  |  | contingent tarifaire n<sup>o</sup> 123 |
+|  |  |  |  | 30.— |  |
+| 4110 |  |  |  | 6.— |  |
+| 4210 | 15.— |  |  |  | contingent tarifaire n<sup>o</sup> 124 |
+|  |  |  |  | 15.— |  |
+| 4300 | 9.50 |  |  |  | contingent tarifaire n<sup>o</sup> 125 |
+|  |  |  | exempt |  |  |
+| 4510 |  |  | exempt |  |  |
+| 4591 | 15.— |  |  |  | contingent tarifaire n<sup>o</sup> 126 |
+|  |  |  |  | 30.— |  |
+| 5110 |  |  |  | 6.— |  |
+| 5210 |  |  |  | 15.— |  |
+| 5300 | 9.50 |  |  |  | contingent tarifaire n<sup>o</sup> 125 |
+|  |  |  | exempt |  |  |
+| 5510 |  |  | exempt |  |  |
+| 5591 | 15.— |  |  |  | contingent tarifaire n<sup>o</sup> 126 |
+|  |  |  |  | 30.— |  |
+| 6011 |  |  |  | 6.— |  |
+| 6021 |  |  |  | 15.— |  |
+| 6051 | 9.50 |  |  |  | contingent tarifaire n<sup>o</sup> 125 |
+| 6091 | 15.— |  |  |  | contingent tarifaire n<sup>o</sup> 126 |
+|  |  |  |  | 30.— |  |
+| 0208. 1000 | 11.— |  |  |  | contingent tarifaire n<sup>o</sup> 127 |
+|  |  |  | 11.— |  |  |
+| 3000/4000 |  |  | exempt |  |  |
+| 6000 |  |  | exempt |  |  |
+| 9010 | exempt |  |  |  | contingent tarifaire n<sup>o</sup> 128 |
+|  |  |  | exempt |  |  |
+| 9090 |  |  | exempt |  |  |
+| 0210. 1110 |  |  | exempt |  |  |
+| 1191 | exempt |  |  |  | jambon et ses morceaux, non désossés; contingent tarifaire n<sup>o</sup> 101 |
+|  |  |  | exempt |  |  |
+| 1910 |  |  | exempt |  |  |
+| 1991 | exempt |  |  |  | jambon et ses morceaux, désossés; contingent tarifaire n<sup>o</sup> 101 |
+|  | exempt |  |  |  | coppa, jambon en vessie, jambon saumoné; contingent tarifaire n<sup>o</sup>301 |
+|  |  |  | exempt |  |  |
+| 2010 | exempt |  |  |  | viande séchée; contingent tarifaire n<sup>o</sup> 102 |
+|  |  |  | exempt |  |  |
+| 9911 |  |  | 50.— |  |  |
+| 0301. 1100/ 0308. 9000 |  |  | exempt |  |  |
+| 0403. 1010 | em |  | em |  |  |
+| 1020 | em |  | em |  |  |
+| 9031 | em |  | em |  |  |
+| 9041 | em |  | em |  |  |
+| 9049 | em |  | em |  |  |
+| 9061 | em |  | em |  |  |
+| 9072 | em |  | em |  |  |
+| 9079 | em |  | em |  |  |
+| 0405. 2011 | em |  |  |  |  |
+| 2091 | em |  |  |  |  |
+| 0406. 1010/4010 | exempt |  |  |  |  |
+|  |  |  | exempt |  |  |
+| 4021 | exempt |  |  |  |  |
+| 4029/9099 | exempt |  |  |  |  |
+|  |  |  | exempt |  |  |
+| 0407. 1110 |  |  | 47.— |  |  |
+| 1910 |  |  | 47.— |  |  |
+| 2110 | 47.— |  |  |  | de consommation; contingent tarifaire n<sup>o</sup> 129 |
+|  |  |  | 47.— |  |  |
+| 2910 | 47.— |  |  |  | de consommation; contingent tarifaire n<sup>o</sup> 129 |
+|  |  |  | 47.— |  |  |
+| 9010 | 47.— |  |  |  | de consommation; contingent tarifaire n<sup>o</sup> 129 |
+|  |  |  | 47.— |  |  |
+| 0408. 9110 |  |  | 239.— |  |  |
+| 9910 |  |  | 71.— |  |  |
+| 0409. 0000 | 8.— |  |  |  | miel naturel d’acacia; contingent tarifaire n<sup>o</sup> 130 |
+|  | 26.— |  |  |  | autres que miel naturel d’acacia; contingent tarifaire n<sup>o</sup> 131 |
+|  |  |  | exempt |  |  |
+| 0410. 0000 |  |  | exempt |  |  |
+| 0501. 0000/ 0502. 9000 | exempt |  | exempt |  |  |
+| 0504. 0010 |  |  | exempt |  |  |
+| 0039/0090 |  |  | exempt |  |  |
+| 0505. 1010/1090/ 9019 | exempt |  | exempt |  |  |
+| 0508. 0010 | exempt |  | exempt |  |  |
+| 0508. 0099/ 0510. 0000 | exempt |  | exempt |  |  |
+| 0511. 1010 |  |  | exempt |  |  |
+| 9190 |  |  | exempt |  |  |
+| 9980 |  |  | exempt |  |  |
+| 0601. 1010 |  |  |  | 20.— |  |
+| 1090/2099 |  |  | exempt |  |  |
+| 0602. 1000 | exempt |  | exempt |  |  |
+| 2011/2039 | exempt |  |  |  | contingent tarifaire n<sup>o</sup> 104 |
+|  |  |  | exempt |  |  |
+| 2041/2049 | exempt |  |  |  | contingent tarifaire n<sup>o</sup> 104 |
+| 2051/2059 | exempt |  | exempt |  |  |
+| 2071/2072 | exempt |  |  |  | contingent tarifaire n<sup>o</sup> 104 |
+| 2079 | exempt |  | exempt |  |  |
+| 2081/2082 | exempt |  |  |  | contingent tarifaire n<sup>o</sup> 104 |
+| 2089/4010 | exempt |  | exempt |  |  |
+| 4091/4099 | exempt |  |  |  |  |
+|  |  |  | 3.80 |  |  |
+| 9011/9099 | exempt |  | exempt |  |  |
+| 0603. 1110 | exempt |  |  |  | contingent tarifaire n<sup>o</sup> 105 |
+|  |  |  | exempt |  |  |
+| 1130 |  |  | exempt |  |  |
+| 1210 | exempt |  |  |  | contingent tarifaire n<sup>o</sup> 105 |
+|  |  |  | exempt |  |  |
+| 1230 |  |  | exempt |  |  |
+| 1310 | exempt |  |  |  | contingent tarifaire n<sup>o</sup> 105 |
+|  |  |  | 20.— |  |  |
+| 1330 |  |  | exempt |  |  |
+| 1410 | exempt |  |  |  | contingent tarifaire n<sup>o</sup> 105 |
+|  |  |  | exempt |  |  |
+| 1430 |  |  | exempt |  |  |
+| 1510 | exempt |  |  |  | contingent tarifaire n<sup>o</sup> 105 |
+|  |  |  | 20.— |  |  |
+| 1530 | exempt |  | exempt |  |  |
+| 1911/1918 | exempt |  |  |  | contingent tarifaire n<sup>o</sup> 105 |
+|  |  |  | 20.— |  |  |
+| 1930/1938 | exempt |  | exempt |  |  |
+| 9010/9090 |  |  | exempt |  |  |
+| 0604. 2010/9099 |  |  | exempt |  |  |
+| 0701. 1010 |  |  | exempt |  |  |
+| 0702. 0010 | exempt |  |  |  | contingent tarifaire n<sup>o</sup> 106 |
+|  |  |  | exempt |  |  |
+| 0020 | exempt |  |  |  | contingent tarifaire n<sup>o</sup> 106 |
+|  |  |  | exempt |  |  |
+| 0030 | exempt |  |  |  | contingent tarifaire n<sup>o</sup> 106 |
+|  |  |  | exempt |  |  |
+| 0090 | exempt |  |  |  | contingent tarifaire n<sup>o</sup> 106 |
+|  |  |  | exempt |  |  |
+| 0703. 1011/1013 |  |  | exempt |  |  |
+| 1020/1021 |  |  | exempt |  |  |
+| 1030/1031 |  |  | exempt |  |  |
+| 1040/1041 |  |  | exempt |  |  |
+| 1050/1051 |  |  | exempt |  |  |
+| 1060/1061 |  |  | exempt |  |  |
+| 1070/1071 |  |  | exempt |  |  |
+| 1080/9011 |  |  | exempt |  |  |
+| 9020/9021 |  |  | exempt |  |  |
+| 9090 |  |  | exempt |  |  |
+| 0704. 1010/1011 |  |  | exempt |  |  |
+| 1020/1021 |  |  | exempt |  |  |
+| 1090/1091 |  |  | exempt |  |  |
+| 2010/2011 |  |  | exempt |  |  |
+| 9011/9018 |  |  | exempt |  |  |
+| 9020/9021 |  |  | exempt |  |  |
+| 9030/9031 |  |  | exempt |  |  |
+| 9040/9041 |  |  | exempt |  |  |
+| 9050/9051 |  |  | exempt |  |  |
+| 9060/9061 |  |  | exempt |  |  |
+| 9063/9064 |  |  | exempt |  |  |
+| 9070/9071 |  |  | exempt |  |  |
+| 9080/9081 |  |  | exempt |  |  |
+| 9090 |  |  | 5.— |  |  |
+| 0705. 1111 | exempt |  |  |  | contingent tarifaire n<sup>o</sup> 107 |
+|  |  |  | exempt |  |  |
+| 1118 |  |  | exempt |  |  |
+| 1120/1121 |  |  | exempt |  |  |
+| 1191/1198 |  |  | exempt |  |  |
+| 1910/1911 |  |  | exempt |  |  |
+| 1920/1921 |  |  | exempt |  |  |
+| 1930/1931 |  |  | exempt |  |  |
+| 1940/1941 |  |  | exempt |  |  |
+| 1950/1951 |  |  | exempt |  |  |
+| 1990/1991 |  |  | exempt |  |  |
+| 2110 | exempt |  |  |  | contingent tarifaire n<sup>o</sup> 108 |
+|  |  |  | exempt |  |  |
+| 2111 |  |  | exempt |  |  |
+| 0706. 1010/1011 |  |  | exempt |  |  |
+| 1020/1021 |  |  | exempt |  |  |
+| 1030/1031 |  |  | exempt |  |  |
+| 9011/9018 |  |  | exempt |  |  |
+| 9021/9028 |  |  | exempt |  |  |
+| 9030/9031 |  |  | exempt |  |  |
+| 9040/9041 |  |  | exempt |  |  |
+| 9050/9051 |  |  | exempt |  |  |
+| 9060/9061 |  |  | exempt |  |  |
+| 9090 |  |  | 5.— |  |  |
+| 0707. 0010 | 5.— |  |  |  | contingent tarifaire n<sup>o</sup> 152 |
+|  |  |  | exempt |  |  |
+| 0011 |  |  | exempt |  |  |
+| 0020/0021 |  |  | exempt |  |  |
+| 0030 | 5.— |  |  |  | contingent tarifaire n<sup>o</sup> 132 |
+|  |  |  | exempt |  |  |
+| 0031 | 5.— |  |  |  | contingent tarifaire n<sup>o</sup> 133 |
+|  |  |  | exempt |  |  |
+| 0040/0041 |  |  | exempt |  |  |
+| 0050 | 3.50 |  |  |  | contingent tarifaire n<sup>o</sup> 134 |
+|  |  |  | exempt |  |  |
+| 0708. 1010/1011 |  |  | exempt |  |  |
+| 1020/1021 |  |  | exempt |  |  |
+| 2010/2028 |  |  | exempt |  |  |
+| 2031/2038 |  |  | exempt |  |  |
+| 2041/2048 |  |  | exempt |  |  |
+| 2091/2098 |  |  | exempt |  |  |
+| 9080/9081 |  |  | exempt |  |  |
+| 9090 |  |  | exempt |  |  |
+| 0709. 2010/2011 |  |  | exempt |  |  |
+| 2090 |  |  | exempt |  |  |
+| 3010 | exempt |  |  |  | contingent tarifaire n<sup>o</sup> 109 |
+|  |  |  | exempt |  |  |
+| 3011 |  |  | exempt |  |  |
+| 4010/4011 |  |  | exempt |  |  |
+| 4020/4021 |  |  | exempt |  |  |
+| 4090/4091 |  |  | exempt |  |  |
+| 5100/5900 | exempt |  | exempt |  |  |
+| 6011 | 2.50 |  | exempt |  |  |
+| 6012 | 5.— |  |  |  | contingent tarifaire n<sup>o</sup> 135 |
+|  |  |  | 5.— |  |  |
+| 6090/7011 |  |  | exempt |  |  |
+| 7090 |  |  | exempt |  |  |
+| 9110/9120 |  |  | exempt |  |  |
+| 9200/9300 |  |  | exempt |  |  |
+| 9940/9941 |  |  | exempt |  |  |
+| 9950 | exempt |  |  |  | contingent tarifaire n<sup>o</sup> 110 |
+|  |  |  | exempt |  |  |
+| 9951 |  |  | exempt |  |  |
+| 9980 |  |  | exempt |  |  |
+| 9999 |  |  | exempt |  |  |
+| 0710. 4000 | exempt |  | exempt |  |  |
+| 8090 | exempt |  | exempt |  | champignons comestibles |
+| 0711. 2000/5900 |  |  | exempt |  |  |
+| 9010 | exempt |  | exempt |  |  |
+| 9020 |  |  | exempt |  |  |
+| 9090 | exempt |  |  |  | contingent tarifaire n<sup>o</sup> 136 |
+|  |  |  | exempt |  |  |
+| 0712. 2000 | exempt |  |  |  | contingent tarifaire n<sup>o</sup> 137 |
+|  |  |  | exempt |  |  |
+| 3100/3900 |  |  | exempt |  |  |
+| 9021 |  |  | 10.— |  |  |
+| 9081/9089 |  |  | exempt |  | aulx, tomates, cerfeuil, roquette, estragon, persil |
+| 0713. 1011 |  | –.90 |  |  | contingent tarifaire n<sup>o</sup> 138 |
+| 1019 | exempt |  |  |  | contingent tarifaire n<sup>o</sup> 139 |
+|  |  |  | exempt |  |  |
+| 1099 |  |  | exempt |  |  |
+| 2019 |  |  | exempt |  |  |
+| 2099 |  |  | exempt |  |  |
+| 3119 |  |  | exempt |  |  |
+| 3199 |  |  | exempt |  |  |
+| 3219 |  |  | exempt |  |  |
+| 3299 |  |  | exempt |  |  |
+| 3319 |  |  | exempt |  |  |
+| 3399 |  |  | exempt |  |  |
+| 3419 |  |  | exempt |  |  |
+| 3499 |  |  | exempt |  |  |
+| 3519 |  |  | exempt |  |  |
+| 3599 |  |  | exempt |  |  |
+| 3919 |  |  | exempt |  |  |
+| 3999 |  |  | exempt |  |  |
+| 4019 |  |  | exempt |  |  |
+| 4099 |  |  | exempt |  |  |
+| 5015/5019 |  |  | exempt |  |  |
+| 5099 |  |  | exempt |  |  |
+| 6019 |  |  | exempt |  |  |
+| 6099 |  |  | exempt |  |  |
+| 9029 |  |  | exempt |  |  |
+| 9089 |  |  | exempt |  |  |
+| 0714. 1090 |  |  | exempt |  |  |
+| 2090 |  |  | exempt |  |  |
+| 3090 |  |  | exempt |  |  |
+| 4090 |  |  | exempt |  |  |
+| 5090 |  |  | exempt |  |  |
+| 9080 |  |  | exempt |  |  |
+| 0801. 1100/3200 |  |  | exempt |  |  |
+| 0802. 1100/1200 |  |  | exempt |  |  |
+| 2190 | exempt |  | exempt |  |  |
+| 2290 | exempt |  | exempt |  |  |
+| 3190 |  |  | exempt |  |  |
+| 3290 | exempt |  |  |  | contingent tarifaire n<sup>o</sup> 153 |
+|  |  |  | exempt |  |  |
+| 4100/9030 |  |  | exempt |  |  |
+| 9090 | exempt |  |  |  | pignons |
+|  |  |  | exempt |  |  |
+| 0804. 1000/5000 |  |  | exempt |  |  |
+| 0805. 1000/2900 | exempt |  | exempt |  |  |
+| 4000/9000 |  |  | exempt |  |  |
+| 0806. 2000 |  |  | exempt |  |  |
+| 0807. 1100/1900 | exempt |  | exempt |  |  |
+| 2000 |  |  | exempt |  |  |
+| 0808. 1011 |  |  | exempt |  |  |
+| 1021/1022 |  |  | exempt |  |  |
+| 1031/1032 |  |  | exempt |  |  |
+| 3011 |  |  | exempt |  |  |
+| 3021/3022 |  |  | exempt |  |  |
+| 3031/3032 |  |  | exempt |  |  |
+| 4011 |  |  | exempt |  |  |
+| 4021/4022 |  |  | exempt |  |  |
+| 4031/4032 |  |  | exempt |  |  |
+| 0809. 1011 | exempt |  |  |  | contingent tarifaire n<sup>o</sup> 111 |
+|  |  |  | exempt |  |  |
+| 1018 |  |  | exempt |  |  |
+| 1091 | exempt |  |  |  | contingent tarifaire n<sup>o</sup> 111 |
+|  |  |  | exempt |  |  |
+| 1098 |  |  | exempt |  |  |
+| 2110/2111 |  |  | exempt |  |  |
+| 2910/2911 |  |  | exempt |  |  |
+| 4012 |  |  | exempt |  |  |
+| 4013 | exempt |  |  |  | contingent tarifaire n<sup>o</sup> 140 |
+|  |  |  | exempt |  |  |
+| 4015/4093 |  |  | exempt |  |  |
+| 4095 |  |  | exempt |  |  |
+| 0810. 1010 | exempt |  |  |  | contingent tarifaire n<sup>o</sup> 112 |
+|  |  |  | exempt |  |  |
+| 1011 | exempt |  |  |  | contingent tarifaire n<sup>o</sup> 141 |
+|  |  |  | exempt |  |  |
+| 2010 |  |  | exempt |  |  |
+| 2011 | exempt |  |  |  | contingent tarifaire n<sup>o</sup> 142 |
+|  |  |  | exempt |  |  |
+| 2020/2021 |  |  | exempt |  |  |
+| 2030/3022 |  |  | exempt |  |  |
+| 4000 |  |  | exempt |  |  |
+| 5000 | exempt |  | exempt |  |  |
+| 6000/9098 |  |  | exempt |  |  |
+| 0811. 1000 | 10.— |  |  |  | sans addition de sucre ou d’autres édulcorants, en gros, pour la mise en œuvre; contingent tarifaire n<sup>o</sup> 143 |
+|  |  |  | 15.— |  |  |
+| 2010 |  |  | 26.— |  |  |
+| 2090 | 10.— |  |  |  | sans addition de sucre ou d’autres édulcorants, en gros, pour la mise en œuvre; contingent tarifaire n<sup>o</sup> 144 |
+|  |  |  | 15.— |  |  |
+| 9010 | exempt |  |  |  | contingent tarifaire n<sup>o</sup> 145 |
+|  |  |  | exempt |  |  |
+| 9021/9029 |  |  | exempt |  |  |
+| 9090 | exempt |  |  |  | contingent tarifaire n<sup>o</sup> 146 |
+|  |  |  | exempt |  |  |
+| 0812. 9010 |  |  | exempt |  |  |
+| 9080 |  |  | 3.50 |  |  |
+| 0813. 1000/2090 |  |  | exempt |  |  |
+| 3000 |  |  | 29.— |  |  |
+| 4011 |  |  | 7.60 |  |  |
+| 4019 |  |  | exempt |  |  |
+| 4089 |  |  | exempt |  |  |
+| 5019 |  |  | exempt |  |  |
+| 5029 |  |  | exempt |  |  |
+| 0814. 0000 |  |  | exempt |  |  |
+| 0901. 1100/2200 | exempt |  | exempt |  |  |
+| 9011 | exempt |  |  |  |  |
+| 9019/ |  |  |  |  |  |
+| 0902.4000 | exempt |  | exempt |  |  |
+| 0903. 0000 | exempt |  |  |  |  |
+| 0904. 1100/2100 |  |  | exempt |  |  |
+| 2200 | exempt |  |  |  | contingent tarifaire n<sup>o</sup> 147 |
+|  |  |  | exempt |  |  |
+| 0905. 1000/ |  |  |  |  |  |
+| 0910. 1200 |  |  | exempt |  |  |
+| 0910. 2000 | exempt |  | exempt |  |  |
+| 3000/9900 |  |  | exempt |  |  |
+| 1001. 1921 |  |  | exempt |  |  |
+| 9931/9939 |  | –.60 |  |  | contingent tarifaire n<sup>o</sup> 148 |
+| 9990 |  |  | exempt |  |  |
+| 1002. 9090 |  |  | exempt |  |  |
+| 1003. 9090 |  |  | exempt |  |  |
+| 1004. 9090 |  |  | exempt |  |  |
+| 1005. 9031/9039 |  | –.50 |  |  | contingent tarifaire n<sup>o</sup> 149 |
+| 9090 |  |  | exempt |  |  |
+| 1006. 1090 |  |  | exempt |  |  |
+| 2090 |  |  | exempt |  |  |
+| 3090 |  |  | exempt |  |  |
+| 4090 |  |  | exempt |  |  |
+| 1007. 1000 |  |  | exempt |  |  |
+| 9090 |  |  | exempt |  |  |
+| 1008. 1090/2100 |  |  | exempt |  |  |
+| 2990 |  |  | exempt |  |  |
+| 3090 |  |  | exempt |  |  |
+| 4090 |  |  | exempt |  |  |
+| 5090 |  |  | exempt |  |  |
+| 6090 |  |  | exempt |  |  |
+| 9024 |  |  | exempt |  |  |
+| 9090 |  |  | exempt |  |  |
+| 1101. 0090 |  |  | exempt |  |  |
+| 1102. 2090 |  |  | exempt |  |  |
+| 9018 |  |  | exempt |  |  |
+| 9048 |  |  | exempt |  |  |
+| 9069 |  |  | exempt |  |  |
+| 1106. 1090 |  |  | exempt |  |  |
+| 2090 |  |  | exempt |  |  |
+| 3090 |  |  | exempt |  |  |
+| 1107. 1092/1093 |  |  |  | 5.— |  |
+| 1099 |  |  |  | 5.— |  |
+| 1108. 1190 |  |  | exempt |  |  |
+| 1290 |  |  | exempt |  |  |
+| 1390 |  |  | exempt |  |  |
+| 1490 |  |  | exempt |  |  |
+| 1919 |  |  | exempt |  |  |
+| 1999 |  |  | exempt |  |  |
+| 2090 |  |  | exempt |  |  |
+| 1202. 3000 |  |  | exempt |  |  |
+| 4191/4199 |  |  | exempt |  |  |
+| 4291/4299 |  |  | exempt |  |  |
+| 1203. 0090 |  |  | exempt |  |  |
+| 1204. 0091/0099 |  |  | exempt |  |  |
+| 1205. 1031/1039 |  |  | exempt |  |  |
+| 1061/1069 |  |  | exempt |  |  |
+| 9031/9039 |  |  | exempt |  |  |
+| 9061/9069 |  |  | exempt |  |  |
+| 1206. 0031/0039 |  |  | exempt |  |  |
+| 0061/0069 |  |  | exempt |  |  |
+| 1207. 1091/2100 |  |  | exempt |  |  |
+| 2991/2999 |  |  | exempt |  |  |
+| 3091/3099 |  |  | exempt |  |  |
+| 4091/4099 |  |  | exempt |  |  |
+| 5091/5099 |  |  | exempt |  |  |
+| 6091/6099 |  |  | exempt |  |  |
+| 7091/7099 |  |  | exempt |  |  |
+| 9118/9119 |  |  | exempt |  |  |
+| 9927/9929 |  |  | exempt |  |  |
+| 9989 |  |  | exempt |  |  |
+| 1208. 1090 |  |  | exempt |  |  |
+| 9090 |  |  | exempt |  |  |
+| 1209. 1090/2500 |  |  | exempt |  |  |
+| 2919/2960 |  |  | exempt |  |  |
+| 2980/9100 |  |  | exempt |  |  |
+| 9999/ 1211. 9000 |  |  | exempt |  |  |
+| 1212. 2100 | exempt |  |  |  |  |
+| 2990 | exempt |  |  |  |  |
+| 9190/9210 |  |  | exempt |  |  |
+| 9299 |  |  | exempt |  |  |
+| 9390 |  |  | exempt |  |  |
+| 9490 |  |  | exempt |  |  |
+| 9990 |  |  | exempt |  |  |
+| 1213. 0010 |  |  | exempt |  |  |
+| 1214. 1090 |  |  | exempt |  |  |
+| 9090 |  |  | exempt |  |  |
+| 1301. 2000/9080 |  |  | exempt |  |  |
+| 1302. 1100 | exempt |  |  |  |  |
+| 1200/3900 | exempt |  | exempt |  |  |
+| 1401. 1000/ 1404. 2090 | exempt |  | exempt |  |  |
+| 1404. 9080 | exempt |  | exempt |  |  |
+| 1501. 1091/1099 |  |  | exempt |  | pour usages techniques |
+| 2091/2099 |  |  | exempt |  | pour usages techniques |
+| 9091/9099 |  |  | exempt |  | pour usages techniques |
+| 1502. 1091/1099 |  |  | exempt |  |  |
+| 9091/9099 |  |  | exempt |  |  |
+| 1504. 1091 |  |  | exempt |  |  |
+| 1098/1099 |  |  | exempt |  | pour usages techniques |
+| 2010 |  |  | exempt |  |  |
+| 2091/2099 |  |  | exempt |  | pour usages techniques |
+| 3010 |  |  | exempt |  |  |
+| 3091/3099 |  |  | exempt |  | pour usages techniques |
+| 1505. 0019 | exempt |  | exempt |  |  |
+| 0099 | exempt |  | exempt |  |  |
+| 1506. 0091/0099 |  |  | exempt |  | pour usages techniques |
+| 1507. 1090 |  |  |  | 67.— |  |
+| 1509. 1091 | 49.70 |  |  |  |  |
+| 1099 | 70.35 |  |  |  |  |
+| 9091 | 49.70 |  |  |  |  |
+| 9099 | 70.35 |  |  |  |  |
+| 1515. 9021 |  |  |  | 12. — |  |
+| 9028/9029 |  |  | exempt |  | pour usages techniques |
+| 1516. 1010 |  |  | exempt |  | entièrement fabriquées à partir de poissons ou de mammifères marins |
+| 1091/1099 |  |  | exempt |  | pour usages techniques, entièrement fabriquées à partir de poissons ou de mammifères marins |
+| 2010 | exempt |  | exempt |  | huile de ricin hydrogénée (résine opal) |
+| 2092 | exempt |  | exempt |  |  |
+| 2093 |  |  | exempt |  | pour usages techniques |
+| 2097 | exempt |  | exempt |  |  |
+| 2098 |  |  | exempt |  | pour usages techniques |
+| 1517. 1062 | em |  | em |  |  |
+| 1067 | em |  | em |  |  |
+| 1072 | em |  | em |  |  |
+| 1077 | em |  | em |  |  |
+| 1082 | em |  | em |  |  |
+| 1087 | em |  | em |  |  |
+| 1092 | em |  | em |  |  |
+| 1097 | em |  | em |  |  |
+| 9020 | exempt |  | exempt |  |  |
+| 9062 | em |  | em |  |  |
+| 9067 | em |  | em |  |  |
+| 1518. 0019 |  |  | exempt |  | pour usages techniques |
+| 0081 |  |  |  | 5.— |  |
+| 0089 |  |  | exempt |  |  |
+| 0092 | exempt |  | exempt |  |  |
+| 0093 |  |  |  | 40.— |  |
+| 0097 |  |  | exempt |  |  |
+| 1520. 0000/ 1522. 0000 | exempt |  | exempt |  |  |
+| 1601. 0011 | exempt |  |  |  | contingent tarifaire n<sup>o</sup> 301 |
+|  |  |  | exempt |  |  |
+| 0021 | exempt |  |  |  | contingent tarifaire n<sup>o</sup> 301 |
+|  |  |  | exempt |  |  |
+| 0031 |  |  | 60.— |  |  |
+| 0049 |  |  | 110.— |  |  |
+| 1602. 1010 |  |  |  | 42.50 |  |
+| 2010 |  |  | exempt |  |  |
+| 3110 |  |  |  | 25.— |  |
+| 3210 |  |  |  | 25.— |  |
+| 3910 |  |  |  | 25.— |  |
+| 4910 | exempt |  |  |  | coppa; contingent tarifaire n<sup>o</sup> 301 |
+|  |  |  | exempt |  |  |
+| 5011 |  |  |  | 40.— |  |
+| 5091 |  |  |  | 40.— |  |
+| 1603. 0000 |  |  | exempt |  | extraits et jus de viande de baleine, de poissons, de crustacés, de mollusques ou d’autres invertébrés aquatiques |
+| 1604. 1100/ 1605. 6900 |  |  | exempt |  |  |
+| 1702. 5000 | exempt |  | exempt |  |  |
+| 9024 | exempt |  |  |  |  |
+|  |  |  | exempt |  | non destinés à l’alimentation des animaux |
+| 1704. 1010/9031 | em |  | em |  |  |
+| 9032 | em |  | em |  |  |
+| 9041/9093 | em |  | em |  |  |
+| 1801. 0000 |  |  | exempt |  |  |
+| 1803. 1000/ 1805. 0000 | exempt |  | exempt |  |  |
+| 1806. 1010/9069 | em |  | em |  |  |
+| 1901. 1011/9096 | em |  | em |  |  |
+| 9099 | exempt |  | exempt |  |  |
+| 1902. 1110/4090 | em |  | em |  |  |
+| 1903. 0000 | exempt |  | exempt |  |  |
+| 1904. 1010 | em |  | em |  |  |
+| 1090 | em |  | em |  |  |
+| 2000 | em |  | em |  |  |
+| 3000 | em |  | em |  |  |
+| 9010 | em |  | em |  |  |
+| 9020 | exempt |  | exempt |  |  |
+| 9090 | 4.80 |  | 4.80 |  | grains de céréales, concassés et préparés pour la fabrication de corn-flakes et produits similaires |
+|  | em |  | em |  | autres que grains de céréales, concassés et préparés pour la fabrication de corn-flakes et produits similaires |
+| 1905. 1010/4029 | em |  | em |  |  |
+| 9025/9039 | em |  | em |  |  |
+| 9040 | exempt |  | exempt |  |  |
+| 9071/9089 | em |  | em |  |  |
+| 2001. 9011 |  |  | exempt |  |  |
+| 9020 | exempt |  | exempt |  |  |
+| 9092 | exempt |  | exempt |  |  |
+| 9098 |  |  | exempt |  |  |
+| 2002. 1010 | 2.50 |  | 2.50 |  |  |
+| 1020 | 4.50 |  | 4.50 |  |  |
+| 9010/9029 | exempt |  | exempt |  |  |
+| 2003. 1000 | exempt |  |  |  | contingent tarifaire n<sup>o</sup> 150 |
+|  |  |  | exempt |  |  |
+| 9010/9090 |  |  | exempt |  |  |
+| 2004. 1012 | em |  | em |  |  |
+| 1014 | em |  | em |  |  |
+| 1092 | em |  | em |  |  |
+| 1094 | em |  | em |  |  |
+| 9011 |  |  | 20.60 |  |  |
+| 9012 |  |  | exempt |  |  |
+| 9013 | exempt |  | exempt |  |  |
+| 9018 | 17.50 |  |  |  | artichauts |
+|  |  |  | 32.50 |  |  |
+| 9039 |  |  | 32.50 |  |  |
+| 9041 |  |  | 11.— |  |  |
+| 9042 |  |  | exempt |  |  |
+| 9043 | exempt |  | exempt |  |  |
+| 9049 | 24.50 |  |  |  | artichauts |
+|  |  |  | 45.50 |  |  |
+| 9069 |  |  | 45.50 |  |  |
+| 2005. 2011/2012 | em |  | em |  |  |
+| 4090 |  |  | 45.50 |  |  |
+| 5190 |  |  | 45.50 |  |  |
+| 6010/7090 | exempt |  | exempt |  |  |
+| 8000 | exempt |  | exempt |  |  |
+| 9911 | 17.50 |  |  |  | câpres et artichauts |
+|  |  |  | 17.50 |  |  |
+| 9939 |  |  | 17.50 |  |  |
+| 9941 | 24.50 |  |  |  | câpres et artichauts |
+|  |  |  | 24.50 |  |  |
+| 9969 |  |  | 24.50 |  |  |
+| 2006. 0010 |  |  | exempt |  |  |
+| 0020 | exempt |  | exempt |  |  |
+| 0080 |  |  | 9.50 |  |  |
+| 2007. 1000 | exempt |  | em |  |  |
+| 9110 | exempt |  | exempt |  |  |
+| 9120 | exempt |  | em |  |  |
+| 9911/9919 | exempt |  | exempt |  |  |
+| 9921/9929 | exempt |  | em |  |  |
+| 2008. 1110 | em |  | em |  |  |
+| 1190 | exempt |  | exempt |  | arachides grillées |
+| 1910 |  |  | exempt |  |  |
+| 1990 |  |  | 3.50 |  |  |
+| 2000 |  |  | exempt |  |  |
+| 3010 |  |  | 5.50 |  |  |
+| 3090 | exempt |  | exempt |  |  |
+| 5010 | 10.— |  |  |  |  |
+| 5090 | 15.— |  |  |  |  |
+| 7010/7090 | exempt |  |  |  |  |
+| 8000 |  |  | 19.50 |  |  |
+| 9100 | exempt |  | exempt |  |  |
+| 9310 |  |  | 13.— |  |  |
+| 9390 |  |  | 20.— |  |  |
+| 9711 |  |  | exempt |  |  |
+| 9799 |  |  | 8.— |  |  |
+| 9911 |  |  | exempt |  |  |
+| 9919 |  |  | 13.— |  |  |
+| 9996 |  |  | exempt |  |  |
+| 9997 |  |  | 20.— |  |  |
+| 9998 | exempt |  | exempt |  |  |
+| 2009. 1110 |  |  | exempt |  |  |
+| 1120 |  |  | 35.— |  |  |
+| 1210 |  |  | exempt |  |  |
+| 1220 |  |  | 35.— |  |  |
+| 1930 |  |  | exempt |  |  |
+| 1940 |  |  | 35.— |  |  |
+| 2120 |  |  | 35.— |  |  |
+| 2910 |  |  | exempt |  |  |
+| 2920 |  |  | 35.— |  |  |
+| 3111 |  |  | exempt |  |  |
+| 3119 |  |  | 6.— |  |  |
+| 3911 |  |  | exempt |  |  |
+| 3919 | 6.— |  | 6.— |  |  |
+| 3920 | 14.— |  | 14.— |  | concentrés |
+| 4110/5000 |  |  | exempt |  |  |
+| 6910 |  |  | 50.— |  |  |
+| 8110 |  |  | exempt |  |  |
+| 8120 |  |  | 45.50 |  |  |
+| 8910 |  |  | 10.— |  |  |
+| 8981/8991 |  |  | exempt |  |  |
+| 8999 |  |  | 45.50 |  |  |
+| 9011 |  |  | 16.— |  |  |
+| 9029 |  |  | 13.— |  |  |
+| 9061/9069 |  |  | exempt |  |  |
+| 9098/9099 |  |  | exempt |  |  |
+| 2101. 1100 | exempt |  | exempt |  |  |
+| 1211 | em |  | em |  |  |
+| 1219 | exempt |  | exempt |  |  |
+| 1291 | em |  | em |  |  |
+| 1299 | exempt |  | exempt |  |  |
+| 2011 | em |  | em |  |  |
+| 2019 | exempt |  | exempt |  |  |
+| 2091 | em |  | em |  |  |
+| 2099 | exempt |  | exempt |  |  |
+| 3000 | exempt |  | exempt |  |  |
+| 2102. 1099 | exempt |  | exempt |  |  |
+| 2019 | exempt |  | exempt |  |  |
+| 2029 | exempt |  | exempt |  |  |
+| 3000 | exempt |  | exempt |  |  |
+| 2103. 1000 | exempt |  | exempt |  |  |
+| 2000 | exempt |  | exempt |  |  |
+| 3011 |  |  | exempt |  |  |
+| 3018 | exempt |  | exempt |  |  |
+| 3019 | exempt |  | exempt |  |  |
+| 9000 | exempt |  | exempt |  |  |
+| 2104. 1000 | exempt |  | exempt |  |  |
+| 2000 | em |  | em |  |  |
+| 2105. 0010/0053 | em |  | em |  |  |
+| 2106. 1011 | em |  | em |  |  |
+| 1019 | exempt |  | exempt |  |  |
+| 9010 | exempt |  | exempt |  |  |
+| 9021/9023 | em |  |  |  |  |
+|  |  |  | em |  | autres que les sirops de sucre additionnés de colorants ou aromatisés |
+| 9024 | exempt |  | exempt |  |  |
+| 9029 | exempt |  | exempt |  |  |
+| 9030 | exempt |  | exempt |  |  |
+| 9040 | exempt |  | exempt |  |  |
+| 9050 | em |  | em |  |  |
+| 9060/9096 | em |  | em |  |  |
+| 9099 | exempt |  | exempt |  |  |
+| 2201. 1000/9000 | exempt |  | exempt |  |  |
+| 2202. 1000 | exempt |  | exempt |  |  |
+| 9100 | exempt |  | exempt |  |  |
+| 9931 |  |  | 4.— |  | jus de pêches, de myrtilles, de mûres et de groseilles à maquereau, dilués avec de l’eau |
+| 9932 |  |  | 7.— |  | jus de pêches, de myrtilles, de mûres et de groseilles à maquereau, dilués avec de l’eau |
+| 9990 | exempt |  | exempt |  |  |
+| 2203. 0010/0039 | exempt |  | exempt |  |  |
+| 2204. 1000 |  |  | 65.— |  |  |
+| 2121 | exempt |  |  |  | Retsina (vin blanc grec), dans les limites du contingent tarifaire n<sup>o</sup> 116 et selon description de l’annexe 3 |
+| 2150 | exempt |  |  |  | Porto, dans les limites du contingent tarifaire n<sup>o</sup> 115 et selon description de l’annexe 3 |
+|  | 8.50 |  |  |  | autres vins doux, spécialités et mistelles (ne sont couverts que les produits au sens de l’annexe 7 de l’accord) |
+|  |  |  | exempt |  |  |
+| 2221/2222 | exempt |  |  |  | Retsina (vin blanc grec), dans les limites du contingent tarifaire n<sup>o</sup> 116 et selon description de l’annexe 3 |
+| 2241/2242 |  |  | exempt |  |  |
+| 2250 | 8.50 |  |  |  | ne sont couverts que les produits au sens de l’annexe 7 de l’accord |
+|  |  |  | exempt |  |  |
+| 2923/2924 | exempt |  |  |  | Retsina (vin blanc grec), dans les limites du contingent tarifaire n<sup>o</sup> 116 et selon description de l’annexe 3 |
+| 2943/2944 |  |  | exempt |  |  |
+| 2960 | 8.50 |  |  |  | ne sont couverts que les produits au sens de l’annexe 7 de l’accord |
+|  |  |  | exempt |  |  |
+| 3000 |  |  | exempt |  |  |
+| 2205. 1010/9020 | exempt |  | exempt |  |  |
+| 2207. 1000/2000 | exempt |  | exempt |  |  |
+| 2208. 2011/7000 | exempt |  | exempt |  |  |
+| 9010/9022 | exempt |  | exempt |  |  |
+| 9099 | exempt |  | exempt |  |  |
+| 2209. 0000 | exempt |  | exempt |  |  |
+| 2301. 1090 |  |  | exempt |  |  |
+| 2090 |  |  | exempt |  |  |
+| 2302. 1090 |  |  | exempt |  |  |
+| 3090 |  |  | exempt |  |  |
+| 4080 |  |  | exempt |  |  |
+| 4099 |  |  | exempt |  |  |
+| 5090 |  |  | exempt |  |  |
+| 2303. 1090 |  |  | exempt |  |  |
+| 2090 |  |  | exempt |  |  |
+| 3090 |  |  | exempt |  |  |
+| 2304. 0090 |  |  | exempt |  |  |
+| 2305. 0090 |  |  | exempt |  |  |
+| 2306. 1090 |  |  | exempt |  |  |
+| 2090 |  |  | exempt |  |  |
+| 3090 |  |  | exempt |  |  |
+| 4190 |  |  | exempt |  |  |
+| 4990 |  |  | exempt |  |  |
+| 5090 |  |  | exempt |  |  |
+| 6090 |  |  | exempt |  |  |
+| 9019 |  |  | exempt |  |  |
+| 9029 |  |  | exempt |  |  |
+| 2307. 0000 |  |  | exempt |  |  |
+| 2308. 0090 |  |  | exempt |  |  |
+| 2309. 1010 |  |  | exempt |  |  |
+| 1021/1029 | exempt |  |  |  | contingent tarifaire n<sup>o</sup> 32 |
+|  |  |  | exempt |  |  |
+| 1091/9030 |  |  | exempt |  |  |
+| 9049 |  |  | exempt |  |  |
+| 9081/9090 |  |  | exempt |  |  |
+| 2401. 1010 |  |  | exempt |  |  |
+| 2010 |  |  | exempt |  |  |
+| 3010 |  |  | exempt |  |  |
+| 2402. 1000/9000 |  |  | exempt |  |  |
+| 2403. 9100/9940 |  |  | exempt |  |  |
+| 2501. 0010/ 2905.4200 | exempt |  | exempt |  |  |
+| 2905. 4300 | em |  | em |  |  |
+| 4400/ 3407.0000 | exempt |  | exempt |  |  |
+| 3501. 1010/1090 | em |  |  |  |  |
+| 9011 | exempt |  |  |  |  |
+| 9019 | em |  |  |  |  |
+| 9091 | exempt |  |  |  |  |
+| 9099 | em |  |  |  |  |
+| 3502. 2000 |  |  | exempt |  |  |
+| 9000 | exempt |  | exempt |  |  |
+| 3503. 0000/ 3504. 0000 | exempt |  | exempt |  |  |
+| 3505. 2090 |  |  | exempt |  |  |
+| 3506. 1000/ 3808. 9900 | exempt |  | exempt |  |  |
+| 3809. 1010 |  | 4.50 |  |  |  |
+| 3809. 1090/ 3822. 0000 | exempt |  | exempt |  |  |
+| 3823. 1190 |  |  | exempt |  |  |
+| 1290 |  |  | exempt |  |  |
+| 1300 | exempt |  | exempt |  |  |
+| 1990/7000 |  |  | exempt |  |  |
+| 3824. 1010/ 5212. 2500 | exempt |  | exempt |  |  |
+| 5301. 1000/ 5302. 9000 |  |  | exempt |  |  |
+| 5303. 1000/ 9706. 0000 | exempt |  | exempt |  |  |
+
+Annexe 3
 
-Accords et arrangements sous forme d’un échange de lettres avec l’Union
-européenne (UE):
-a. Accord du 22 juillet 1972 entre la Confédération suisse et la Communauté économique européenne (avec annexes et échanges de lettres)14,
-b. Echange de lettres du 14 juillet 1986 entre la Suisse et la Commission
-des CE concernant les adaptations des accords agricoles existants et les
-concessions réciproques sur certains produits agricoles (avec annexe)15,
-c. Echange de lettres du 30 juin 1996 entre la Suisse et la Commission
-européenne au sujet de consultations menées entre la Suisse et la Communauté européenne dans le cadre de l’OMC16,
-d. Accord du 21 juin 1999 entre la Confédération suisse et la Communauté européenne relatif aux échanges de produits agricoles (avec
-annexes et acte final)17.
-
-2.
-
-Convention du 4 janvier 1960 instituant l’Association européenne de libreéchange (avec annexes, acte final et déclaration)18 y compris les amendements du 21 juin 2001.
-
-13
-14
-15
-16
-17
-18
-
-4
-
-Nouvelle teneur selon le ch. II al. 1 de l’O du 7 mars 2014, en vigueur depuis le
-1er avr. 2014 (RO 2014 607).
-RS 0.632.401
-RS 0.632.401.813
-FF 1997 II 657
-RS 0.916.026.81
-RS 0.632.31
-
-O sur le libre-échange 1
-
-632.421.0
-Annexe 219
-(art. 1, al. 1 et 2, 2, al. 3 et 5, et 5, al. 1 et 2)
-
-Droits de douane à l’importation: marchandises et taux
-No de tarif
-
-Taux préférentiel
-UE
-applicable
-
-0101. 2110
-2911
-2991
-0102. 2911
-2991
-3911
-3991
-9012
-9092
-0103. 9110
-9120
-9210
-9220
-0104. 1010
-1020
-2010
-2020
-0105. 1100/1500
-19
-
-5
-
-exempt
-
-Contingents tarifaires; dispositions particulières
-AELE
-
-taux normal
-moins
-
-applicable
-
-taux normal
-moins
-
-exempt
-80.—
-
-contingent tarifaire no 119
-
-exempt
-85.—
-exempt
-85.—
-exempt
-85.—
-exempt
-exempt
-30.—
-exempt
-30.—
-20.—
-40.—
-exempt
-
-5.—
-3.—
-
-Nouvelle teneur selon le ch. I al. 1 de l’O du 14 juin 2013 (RO 2013 1879). Mise à jour selon ch. II al. 2 de l’O du 7 mars 2014 (RO 2014 607) et le ch. 7 de
-l’annexe 3 de l’O du 10 juin 2016 modifiant le tarif des douanes, en vigueur depuis le 1er janv. 2017 (RO 2016 2445).
-
-632.421.0
-
-Tarifs douaniers
-
-No de tarif
-
-Taux préférentiel
-UE
-applicable
-
-0106. 1100/3200
-3990/9000
-0201. 1011
-1091
-2011
-2091
-3011
-3091
-0202. 1011
-1091
-2011
-2091
-3011
-3091
-0203. 1110
-1191
-1210
-1291
-1910
-1981
-2110
-2191
-2210
-2291
-2910
-2981
-0204. 1010
-2110
-2210
-
-6
-
-Contingents tarifaires; dispositions particulières
-AELE
-
-taux normal
-moins
-
-applicable
-
-exempt
-exempt
-85.—
-
-85.—
-
-exempt
-30.—
-exempt
-40.—
-exempt
-40.—
-exempt
-30.—
-exempt
-40.—
-exempt
-40.—
-exempt
-exempt
-exempt
-
-taux normal
-moins
-
-9.—
-38.—
-56.—
-38.—
-56.—
-9.—
-38.—
-56.—
-38.—
-56.—
-
-O sur le libre-échange 1
-
-632.421.0
-
-No de tarif
-
-Taux préférentiel
-UE
-applicable
-
-2310
-3010
-4110
-4210
-4310
-5010
-
-40.—
-
-0205. 0010
-0206. 1011
-1021
-1091
-2110
-2210
-2910
-3010
-3091
-4110
-4191
-4910
-4991
-8010
-9010
-0207. 1110
-1210
-1481
-
-15.—
-
-1491
-
-15.—
-
-2410
-2510
-
-7
-
-Contingents tarifaires; dispositions particulières
-AELE
-
-taux normal
-moins
-
-applicable
-
-taux normal
-moins
-
-exempt
-exempt
-exempt
-exempt
-exempt
-
-contingent tarifaire no 151
-
-20.—
-exempt
-100.—
-50.—
-100.—
-exempt
-40.—
-exempt
-38.—
-exempt
-38.—
-
-20.—
-40.—
-80.—
-
-9.—
-10.—
-15.—
-15.—
-15.—
-15.—
-6.—
-6.—
-
-contingent tarifaire no 120
-contingent tarifaire no 121
-
-632.421.0
-
-Tarifs douaniers
-
-No de tarif
-
-Taux préférentiel
-UE
-applicable
-
-2781
-
-15.—
-
-2791
-
-15.—
-
-4110
-4210
-
-15.—
-
-4300
-
-9.50
-
-4510
-4591
-
-15.—
-
-5110
-5210
-5300
-
-9.50
-
-5510
-5591
-
-15.—
-
-6011
-6021
-6051
-6091
-
-9.50
-15.—
-
-0208. 1000
-
-11.—
-
-3000/4000
-6000
-9010
-9090
-
-8
-
-exempt
-
-Contingents tarifaires; dispositions particulières
-AELE
-
-taux normal
-moins
-
-applicable
-
-taux normal
-moins
-
-15.—
-30.—
-6.—
-15.—
-exempt
-exempt
-30.—
-6.—
-15.—
-exempt
-exempt
-30.—
-6.—
-15.—
-30.—
-11.—
-exempt
-exempt
-exempt
-exempt
-
-contingent tarifaire no 122
-contingent tarifaire no 123
-contingent tarifaire no 124
-contingent tarifaire no 125
-contingent tarifaire no 126
-
-contingent tarifaire no 125
-contingent tarifaire no 126
-
-contingent tarifaire no 125
-contingent tarifaire no 126
-contingent tarifaire no 127
-
-contingent tarifaire no 128
-
-O sur le libre-échange 1
-
-632.421.0
-
-No de tarif
-
-Taux préférentiel
-UE
-applicable
-
-0210. 1110
-1191
-1910
-1991
-
-exempt
-exempt
-exempt
-
-2010
-
-exempt
-
-9911
-0301. 1100/
-0308. 9000
-0403. 1010
-1020
-9031
-9041
-9049
-9061
-9072
-9079
-0405. 2011
-2091
-0406. 1010/4010
-
-em
-em
-em
-em
-em
-em
-em
-em
-em
-em
-exempt
-
-4021
-4029/9099
-
-exempt
-exempt
-
-9
-
-Contingents tarifaires; dispositions particulières
-AELE
-
-taux normal
-moins
-
-applicable
-
-exempt
-exempt
-exempt
-exempt
-exempt
-50.—
-exempt
-em
-em
-em
-em
-em
-em
-em
-em
-
-exempt
-exempt
-
-taux normal
-moins
-
-jambon et ses morceaux, non désossés; contingent tarifaire no 101
-jambon et ses morceaux, désossés; contingent tarifaire no 101
-coppa, jambon en vessie, jambon saumoné; contingent tarifaire no 301
-viande séchée; contingent tarifaire no 102
-
-632.421.0
-
-Tarifs douaniers
-
-No de tarif
-
-Taux préférentiel
-UE
-applicable
-
-0407. 1110
-1910
-2110
-
-47.—
-
-2910
-
-47.—
-
-9010
-
-47.—
-
-0408. 9110
-9910
-0409. 0000
-0410. 0000
-0501. 0000/
-0502. 9000
-0504. 0010
-0039/0090
-0505. 1010/1090/
-9019
-0508. 0010
-0508. 0099/
-0510. 0000
-0511. 1010
-9190
-9980
-0601. 1010
-1090/2099
-
-10
-
-8.—
-26.—
-
-Contingents tarifaires; dispositions particulières
-AELE
-
-taux normal
-moins
-
-applicable
-
-47.—
-47.—
-
-de consommation; contingent tarifaire no 129
-
-47.—
-
-de consommation; contingent tarifaire no 129
-
-47.—
-
-de consommation; contingent tarifaire no 129
-
-47.—
-239.—
-71.—
-
-miel naturel d’acacia; contingent tarifaire no 130
-autres que miel naturel d’acacia; contingent tarifaire no 131
-
-exempt
-exempt
-
-exempt
-
-exempt
-exempt
-exempt
-exempt
-
-exempt
-
-exempt
-
-exempt
-
-exempt
-exempt
-exempt
-exempt
-
-exempt
-
-taux normal
-moins
-
-exempt
-
-20.—
-
-O sur le libre-échange 1
-
-632.421.0
-
-No de tarif
-
-Taux préférentiel
-UE
-applicable
-
-0602. 1000
-2011/2039
-
-exempt
-exempt
-
-2041/2049
-2051/2059
-2071/2072
-2079
-2081/2082
-2089/4010
-4091/4099
-
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-
-9011/9099
-0603. 1110
-
-exempt
-exempt
-
-1130
-1210
-
-exempt
-
-1230
-1310
-
-exempt
-
-1330
-1410
-
-exempt
-
-1430
-1510
-
-exempt
-
-1530
-1911/1918
-
-exempt
-exempt
-
-1930/1938
-
-exempt
-
-11
-
-Contingents tarifaires; dispositions particulières
-AELE
-
-taux normal
-moins
-
-applicable
-
-exempt
-exempt
-exempt
-exempt
-exempt
-
-taux normal
-moins
-
-contingent tarifaire no 104
-contingent tarifaire no 104
-contingent tarifaire no 104
-contingent tarifaire no 104
-
-3.80
-exempt
-exempt
-exempt
-exempt
-exempt
-20.—
-exempt
-exempt
-exempt
-20.—
-exempt
-20.—
-exempt
-
-contingent tarifaire no 105
-contingent tarifaire no 105
-contingent tarifaire no 105
-contingent tarifaire no 105
-contingent tarifaire no 105
-contingent tarifaire no 105
-
-632.421.0
-
-Tarifs douaniers
-
-No de tarif
-
-Taux préférentiel
-UE
-applicable
-
-9010/9090
-0604. 2010/9099
-0701. 1010
-0702. 0010
-
-exempt
-
-0020
-
-exempt
-
-0030
-
-exempt
-
-0090
-
-exempt
-
-0703. 1011/1013
-1020/1021
-1030/1031
-1040/1041
-1050/1051
-1060/1061
-1070/1071
-1080/9011
-9020/9021
-9090
-0704. 1010/1011
-1020/1021
-1090/1091
-2010/2011
-9011/9018
-9020/9021
-9030/9031
-9040/9041
-
-12
-
-Contingents tarifaires; dispositions particulières
-AELE
-
-taux normal
-moins
-
-applicable
-
-taux normal
-moins
-
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-
-contingent tarifaire no 106
-contingent tarifaire no 106
-contingent tarifaire no 106
-contingent tarifaire no 106
-
-O sur le libre-échange 1
-
-632.421.0
-
-No de tarif
-
-Taux préférentiel
-UE
-applicable
-
-9050/9051
-9060/9061
-9063/9064
-9070/9071
-9080/9081
-9090
-0705. 1111
-
-exempt
-
-1118
-1120/1121
-1191/1198
-1910/1911
-1920/1921
-1930/1931
-1940/1941
-1950/1951
-1990/1991
-2110
-
-exempt
-
-2111
-0706. 1010/1011
-1020/1021
-1030/1031
-9011/9018
-9021/9028
-9030/9031
-9040/9041
-9050/9051
-9060/9061
-9090
-
-13
-
-Contingents tarifaires; dispositions particulières
-AELE
-
-taux normal
-moins
-
-applicable
-
-taux normal
-moins
-
-exempt
-exempt
-exempt
-exempt
-exempt
-5.—
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-5.—
-
-contingent tarifaire no 107
-
-contingent tarifaire no 108
-
-632.421.0
-
-Tarifs douaniers
-
-No de tarif
-
-Taux préférentiel
-UE
-applicable
-
-0707. 0010
-
-5.—
-
-0011
-0020/0021
-0030
-
-5.—
-
-0031
-
-5.—
-
-0040/0041
-0050
-
-3.50
-
-0708. 1010/1011
-1020/1021
-2010/2028
-2031/2038
-2041/2048
-2091/2098
-9080/9081
-9090
-0709. 2010/2011
-2090
-3010
-
-exempt
-
-3011
-4010/4011
-4020/4021
-4090/4091
-5100/5900
-6011
-
-exempt
-2.50
-
-14
-
-Contingents tarifaires; dispositions particulières
-AELE
-
-taux normal
-moins
-
-applicable
-
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-
-taux normal
-moins
-
-contingent tarifaire no 152
-
-contingent tarifaire no 132
-contingent tarifaire no 133
-contingent tarifaire no 134
-
-contingent tarifaire no 109
-
-O sur le libre-échange 1
-
-632.421.0
-
-No de tarif
-
-Taux préférentiel
-UE
-applicable
-
-6012
-6090/7011
-7090
-9110/9120
-9200/9300
-9940/9941
-9950
-9951
-9980
-9999
-0710. 4000
-8090
-0711. 2000/5900
-9010
-9020
-9090
-0712. 2000
-3100/3900
-9021
-9081/9089
-0713. 1011
-1019
-1099
-2019
-
-15
-
-taux normal
-moins
-
-5.—
-
-applicable
-
-5.—
-exempt
-exempt
-exempt
-exempt
-exempt
-
-exempt
-
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-
-exempt
-exempt
-exempt
-exempt
-
-exempt
-
-exempt
-
-exempt
-
-Contingents tarifaires; dispositions particulières
-AELE
-
-exempt
-exempt
-10.—
-exempt
-–.90
-exempt
-exempt
-exempt
-
-taux normal
-moins
-
-contingent tarifaire no 135
-
-contingent tarifaire no 110
-
-champignons comestibles
-
-contingent tarifaire no 136
-contingent tarifaire no 137
-
-aulx, tomates, cerfeuil, roquette, estragon, persil
-contingent tarifaire no 138
-contingent tarifaire no 139
-
-632.421.0
-
-Tarifs douaniers
-
-No de tarif
-
-Taux préférentiel
-UE
-applicable
-
-2099
-3119
-3199
-3219
-3299
-3319
-3399
-3419
-3499
-3519
-3599
-3919
-3999
-4019
-4099
-5015/5019
-5099
-6019
-6099
-9029
-9089
-0714. 1090
-2090
-3090
-4090
-5090
-9080
-0801. 1100/3200
-0802. 1100/1200
-2190
-
-16
-
-exempt
-
-Contingents tarifaires; dispositions particulières
-AELE
-
-taux normal
-moins
-
-applicable
-
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-
-taux normal
-moins
-
-O sur le libre-échange 1
-
-632.421.0
-
-No de tarif
-
-Taux préférentiel
-UE
-applicable
-
-2290
-3190
-3290
-4100/9030
-9090
-
-exempt
-exempt
-exempt
-
-0804. 1000/5000
-0805. 1000/2900
-4000/9000
-0806. 2000
-0807. 1100/1900
-2000
-0808. 1011
-1021/1022
-1031/1032
-3011
-3021/3022
-3031/3032
-4011
-4021/4022
-4031/4032
-0809. 1011
-
-exempt
-
-1018
-1091
-
-exempt
-
-1098
-
-17
-
-exempt
-
-exempt
-
-Contingents tarifaires; dispositions particulières
-AELE
-
-taux normal
-moins
-
-applicable
-
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-
-taux normal
-moins
-
-contingent tarifaire no 153
-pignons
-
-contingent tarifaire no 111
-contingent tarifaire no 111
-
-632.421.0
-
-Tarifs douaniers
-
-No de tarif
-
-Taux préférentiel
-UE
-applicable
-
-2110/2111
-2910/2911
-4012
-4013
-
-exempt
-
-4015/4093
-4095
-0810. 1010
-
-exempt
-
-1011
-
-exempt
-
-2010
-2011
-
-exempt
-
-2020/2021
-2030/3022
-4000
-5000
-6000/9098
-0811. 1000
-
-exempt
-
-18
-
-taux normal
-moins
-
-applicable
-
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-
-10.—
-
-2010
-2090
-
-10.—
-
-9010
-
-exempt
-
-9021/9029
-
-Contingents tarifaires; dispositions particulières
-AELE
-
-15.—
-26.—
-15.—
-exempt
-exempt
-
-taux normal
-moins
-
-contingent tarifaire no 140
-
-contingent tarifaire no 112
-contingent tarifaire no 141
-contingent tarifaire no 142
-
-sans addition de sucre ou d’autres édulcorants, en gros, pour la mise en œuvre; contingent tarifaire no 143
-sans addition de sucre ou d’autres édulcorants, en gros, pour la mise en œuvre; contingent tarifaire no 144
-contingent tarifaire no 145
-
-O sur le libre-échange 1
-
-632.421.0
-
-No de tarif
-
-Taux préférentiel
-UE
-applicable
-
-9090
-0812. 9010
-9080
-0813. 1000/2090
-3000
-4011
-4019
-4089
-5019
-5029
-0814. 0000
-0901. 1100/2200
-9011
-9019/
-0902.4000
-0903. 0000
-0904. 1100/2100
-2200
-0905. 1000/
-0910. 1200
-0910. 2000
-3000/9900
-1001. 1921
-9931/9939
-9990
-
-19
-
-Contingents tarifaires; dispositions particulières
-AELE
-
-taux normal
-moins
-
-exempt
-
-exempt
-exempt
-exempt
-exempt
-exempt
-
-exempt
-–.60
-
-applicable
-
-exempt
-exempt
-3.50
-exempt
-29.—
-7.60
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-
-taux normal
-moins
-
-contingent tarifaire no 146
-
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-
-contingent tarifaire no 147
-
-contingent tarifaire no 148
-
-632.421.0
-
-Tarifs douaniers
-
-No de tarif
-
-Taux préférentiel
-UE
-applicable
-
-1002. 9090
-1003. 9090
-1004. 9090
-1005. 9031/9039
-9090
-1006. 1090
-2090
-3090
-4090
-1007. 1000
-9090
-1008. 1090/2100
-2990
-3090
-4090
-5090
-6090
-9024
-9090
-1101. 0090
-1102. 2090
-9018
-9048
-9069
-1106. 1090
-2090
-3090
-
-20
-
-Contingents tarifaires; dispositions particulières
-AELE
-
-taux normal
-moins
-
-applicable
-
-taux normal
-moins
-
-exempt
-exempt
-exempt
-–.50
-
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-
-contingent tarifaire no 149
-
-O sur le libre-échange 1
-
-632.421.0
-
-No de tarif
-
-Taux préférentiel
-UE
-applicable
-
-1107. 1092/1093
-1099
-1108. 1190
-1290
-1390
-1490
-1919
-1999
-2090
-1202. 3000
-4191/4199
-4291/4299
-1203. 0090
-1204. 0091/0099
-1205. 1031/1039
-1061/1069
-9031/9039
-9061/9069
-1206. 0031/0039
-0061/0069
-1207. 1091/2100
-2991/2999
-3091/3099
-4091/4099
-5091/5099
-6091/6099
-7091/7099
-9118/9119
-
-21
-
-Contingents tarifaires; dispositions particulières
-AELE
-
-taux normal
-moins
-
-applicable
-
-taux normal
-moins
-
-5.—
-5.—
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-
-632.421.0
-
-Tarifs douaniers
-
-No de tarif
-
-Taux préférentiel
-UE
-applicable
-
-9927/9929
-9989
-1208. 1090
-9090
-1209. 1090/2500
-2919/2960
-2980/9100
-9999/
-1211. 9000
-1212. 2100
-2990
-9190/9210
-9299
-9390
-9490
-9990
-1213. 0010
-1214. 1090
-9090
-1301. 2000/9080
-1302. 1100
-1200/3900
-1401. 1000/
-1404. 2090
-1404. 9080
-1501. 1091/1099
-2091/2099
-
-22
-
-Contingents tarifaires; dispositions particulières
-AELE
-
-taux normal
-moins
-
-applicable
-
-taux normal
-moins
-
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-
-exempt
-exempt
-exempt
-exempt
-
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-
-pour usages techniques
-pour usages techniques
-
-O sur le libre-échange 1
-
-632.421.0
-
-No de tarif
-
-Taux préférentiel
-UE
-applicable
-
-9091/9099
-1502. 1091/1099
-9091/9099
-1504. 1091
-1098/1099
-2010
-2091/2099
-3010
-3091/3099
-1505. 0019
-0099
-1506. 0091/0099
-1507. 1090
-1509. 1091
-1099
-9091
-9099
-1515. 9021
-9028/9029
-1516. 1010
-1091/1099
-2010
-2092
-2093
-2097
-2098
-
-23
-
-exempt
-exempt
-
-Contingents tarifaires; dispositions particulières
-AELE
-
-taux normal
-moins
-
-applicable
-
-taux normal
-moins
-
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-
-pour usages techniques
-
-pour usages techniques
-pour usages techniques
-pour usages techniques
-
-pour usages techniques
-67.—
-
-54.55
-77.75
-54.55
-77.75
-
-exempt
-exempt
-exempt
-
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-
-12. —
-
-pour usages techniques
-entièrement fabriquées à partir de poissons ou de mammifères marins
-pour usages techniques, entièrement fabriquées à partir de poissons ou de mammifères marins
-huile de ricin hydrogénée (résine opal)
-pour usages techniques
-pour usages techniques
-
-632.421.0
-
-Tarifs douaniers
-
-No de tarif
-
-Taux préférentiel
-UE
-applicable
-
-1517. 1062
-1067
-1072
-1077
-1082
-1087
-1092
-1097
-9020
-9062
-9067
-1518. 0019
-0081
-0089
-0092
-0093
-0097
-1520. 0000/
-1522. 0000
-1601. 0011
-
-exempt
-exempt
-
-0021
-
-exempt
-
-0031
-0049
-1602. 1010
-2010
-3110
-3210
-3910
-
-24
-
-em
-em
-em
-em
-em
-em
-em
-em
-exempt
-em
-em
-
-exempt
-
-Contingents tarifaires; dispositions particulières
-AELE
-
-taux normal
-moins
-
-applicable
-
-em
-em
-em
-em
-em
-em
-em
-em
-exempt
-em
-em
-exempt
-exempt
-exempt
-exempt
-
-taux normal
-moins
-
-5.—
-
-pour usages techniques
-
-40.—
-
-exempt
-contingent tarifaire no 301
-
-exempt
-
-contingent tarifaire no 301
-
-exempt
-60.—
-110.—
-exempt
-
-42.50
-25.—
-25.—
-25.—
-
-O sur le libre-échange 1
-
-632.421.0
-
-No de tarif
-
-Taux préférentiel
-UE
-applicable
-
-4910
-
-exempt
-
-5011
-5091
-1603. 0000
-1604. 1100/
-1605. 6900
-1702. 5000
-9024
-1704. 1010/9031
-9032
-9041/9093
-1801. 0000
-1803. 1000/
-1805. 0000
-1806. 1010/9069
-1901. 1011/9096
-9099
-1902. 1110/4090
-1903. 0000
-1904. 1010
-1090
-2000
-3000
-9010
-
-25
-
-Contingents tarifaires; dispositions particulières
-AELE
-
-taux normal
-moins
-
-applicable
-
-exempt
-exempt
-
-exempt
-exempt
-
-taux normal
-moins
-
-coppa; contingent tarifaire no 301
-40.—
-40.—
-extraits et jus de viande de baleine, de poissons, de crustacés, de mollusques ou d’autres invertébrés aquatiques
-
-exempt
-exempt
-
-em
-em
-em
-
-exempt
-em
-em
-em
-exempt
-
-exempt
-em
-em
-exempt
-em
-exempt
-em
-em
-em
-em
-em
-
-exempt
-em
-em
-exempt
-em
-exempt
-em
-em
-em
-em
-em
-
-non destinés à l’alimentation des animaux
-
-632.421.0
-
-Tarifs douaniers
-
-No de tarif
-
-Taux préférentiel
-UE
-applicable
-
-Contingents tarifaires; dispositions particulières
-AELE
-
-taux normal
-moins
-
-applicable
-
-9020
-9090
-
-exempt
-4.80
-em
-
-exempt
-4.80
-em
-
-1905. 1010/4029
-9025/9039
-9040
-9071/9089
-2001. 9011
-9020
-9092
-9098
-2002. 1010
-1020
-9010/9029
-2003. 1000
-
-em
-em
-exempt
-em
-
-em
-em
-exempt
-em
-exempt
-exempt
-exempt
-exempt
-2.50
-4.50
-exempt
-
-exempt
-exempt
-2.50
-4.50
-exempt
-exempt
-
-9010/9090
-2004. 1012
-em
-1014
-em
-1092
-em
-1094
-em
-9011
-9012
-9013
-exempt
-9018
-17.50
-9039
-9041
-
-26
-
-exempt
-exempt
-em
-em
-em
-em
-20.60
-exempt
-exempt
-32.50
-32.50
-11.—
-
-taux normal
-moins
-
-grains de céréales, concassés et préparés pour la fabrication de corn-flakes et produits similaires
-autres que grains de céréales, concassés et préparés pour la fabrication de corn-flakes et produits
-similaires
-
-contingent tarifaire no 150
-
-artichauts
-
-O sur le libre-échange 1
-
-632.421.0
-
-No de tarif
-
-Taux préférentiel
-UE
-applicable
-
-9042
-9043
-9049
-
-exempt
-24.50
-
-9069
-2005. 2011/2012
-4090
-5190
-6010/7090
-8000
-9911
-
-exempt
-exempt
-17.50
-
-9939
-9941
-
-24.50
-
-9969
-2006. 0010
-0020
-0080
-2007. 1000
-9110
-9120
-9911/9919
-9921/9929
-2008. 1110
-1190
-1910
-1990
-2000
-
-27
-
-em
-
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-em
-exempt
-
-Contingents tarifaires; dispositions particulières
-AELE
-
-taux normal
-moins
-
-applicable
-
-exempt
-exempt
-45.50
-45.50
-em
-45.50
-45.50
-exempt
-exempt
-17.50
-17.50
-24.50
-24.50
-exempt
-exempt
-9.50
-em
-exempt
-em
-exempt
-em
-em
-exempt
-exempt
-3.50
-exempt
-
-taux normal
-moins
-
-artichauts
-
-câpres et artichauts
-câpres et artichauts
-
-arachides grillées
-
-632.421.0
-
-Tarifs douaniers
-
-No de tarif
-
-Taux préférentiel
-UE
-applicable
-
-3010
-3090
-5010
-5090
-7010/7090
-8000
-9100
-9310
-9390
-9711
-9799
-9911
-9919
-9996
-9997
-9998
-2009. 1110
-1120
-1210
-1220
-1930
-1940
-2120
-2910
-2920
-3111
-3119
-3911
-3919
-3920
-4110/5000
-
-28
-
-exempt
-10.—
-15.—
-exempt
-exempt
-
-exempt
-
-6.—
-14.—
-
-Contingents tarifaires; dispositions particulières
-AELE
-
-taux normal
-moins
-
-applicable
-
-taux normal
-moins
-
-5.50
-exempt
-
-19.50
-exempt
-13.—
-20.—
-exempt
-8.—
-exempt
-13.—
-exempt
-20.—
-exempt
-exempt
-35.—
-exempt
-35.—
-exempt
-35.—
-35.—
-exempt
-35.—
-exempt
-6.—
-exempt
-6.—
-14.—
-exempt
-
-concentrés
-
-O sur le libre-échange 1
-
-632.421.0
-
-No de tarif
-
-Taux préférentiel
-UE
-applicable
-
-6910
-8110
-8120
-8910
-8981/8991
-8999
-9011
-9029
-9061/9069
-9098/9099
-2101. 1100
-1211
-1219
-1291
-1299
-2011
-2019
-2091
-2099
-3000
-2102. 1099
-2019
-2029
-3000
-2103. 1000
-2000
-3011
-3018
-3019
-9000
-
-29
-
-exempt
-em
-exempt
-em
-exempt
-em
-exempt
-em
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-
-Contingents tarifaires; dispositions particulières
-AELE
-
-taux normal
-moins
-
-applicable
-
-50.—
-exempt
-45.50
-10.—
-exempt
-45.50
-16.—
-13.—
-exempt
-exempt
-exempt
-em
-exempt
-em
-exempt
-em
-exempt
-em
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-
-taux normal
-moins
-
-632.421.0
-
-Tarifs douaniers
-
-No de tarif
-
-Taux préférentiel
-UE
-applicable
-
-2104. 1000
-2000
-2105. 0010/0053
-2106. 1011
-1019
-9010
-9021/9023
-
-exempt
-em
-em
-em
-exempt
-exempt
-em
-
-9024
-9029
-9030
-9040
-9050
-9060/9096
-9099
-2201. 1000/9000
-2202. 1000
-9100
-9931
-9932
-9990
-2203. 0010/0039
-2204. 1000
-2121
-
-exempt
-exempt
-exempt
-exempt
-em
-em
-exempt
-exempt
-exempt
-exempt
-
-2150
-
-exempt
-8.50
-
-exempt
-exempt
-exempt
-
-Contingents tarifaires; dispositions particulières
-AELE
-
-taux normal
-moins
-
-applicable
-
-exempt
-em
-em
-em
-exempt
-exempt
-em
-exempt
-exempt
-exempt
-exempt
-em
-em
-exempt
-exempt
-exempt
-exempt
-4.—
-7.—
-exempt
-exempt
-65.—
-
-exempt
-
-30
-
-taux normal
-moins
-
-autres que les sirops de sucre additionnés de colorants ou aromatisés
-
-jus de pêches, de myrtilles, de mûres et de groseilles à maquereau, dilués avec de l’eau
-jus de pêches, de myrtilles, de mûres et de groseilles à maquereau, dilués avec de l’eau
-
-Retsina (vin blanc grec), dans les limites du contingent tarifaire no 116 et selon description de
-l’annexe 3
-Porto, dans les limites du contingent tarifaire no 115 et selon description de l’annexe 3
-autres vins doux, spécialités et mistelles (ne sont couverts que les produits au sens de l’annexe 7
-de l’accord)
-
-O sur le libre-échange 1
-
-632.421.0
-
-No de tarif
-
-Taux préférentiel
-UE
-applicable
-
-2221/2222
-
-exempt
-
-2241/2242
-2250
-
-8.50
-
-2923/2924
-
-exempt
-
-2943/2944
-2960
-
-8.50
-
-3000
-2205. 1010/9020
-2207. 1000/2000
-2208. 2011/7000
-9010/9022
-9099
-2209. 0000
-2301. 1090
-2090
-2302. 1090
-3090
-4080
-4099
-5090
-2303. 1090
-2090
-3090
-2304. 0090
-
-31
-
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-
-Contingents tarifaires; dispositions particulières
-AELE
-
-taux normal
-moins
-
-applicable
-
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-
-taux normal
-moins
-
-Retsina (vin blanc grec), dans les limites du contingent tarifaire no 116 et selon description de
-l’annexe 3
-ne sont couverts que les produits au sens de l’annexe 7 de l’accord
-Retsina (vin blanc grec), dans les limites du contingent tarifaire no 116 et selon description de
-l’annexe 3
-ne sont couverts que les produits au sens de l’annexe 7 de l’accord
-
-632.421.0
-
-Tarifs douaniers
-
-No de tarif
-
-Taux préférentiel
-UE
-applicable
-
-2305. 0090
-2306. 1090
-2090
-3090
-4190
-4990
-5090
-6090
-9019
-9029
-2307. 0000
-2308. 0090
-2309. 1010
-1021/1029
-
-exempt
-
-1091/9030
-9049
-9081/9090
-2401. 1010
-2010
-3010
-2402. 1000/9000
-2403. 9100/9940
-2501. 0010/
-2905.4200
-2905. 4300
-
-exempt
-em
-
-32
-
-Contingents tarifaires; dispositions particulières
-AELE
-
-taux normal
-moins
-
-applicable
-
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-em
-
-taux normal
-moins
-
-contingent tarifaire no 32
-
-O sur le libre-échange 1
-
-632.421.0
-
-No de tarif
-
-Taux préférentiel
-UE
-applicable
-
-4400/
-3407.0000
-3501. 1010/1090
-9011
-9019
-9091
-9099
-3502. 2000
-9000
-3503. 0000/
-3504. 0000
-3505. 2090
-3506. 1000/
-3808. 9900
-3809. 1010
-3809. 1090/
-3822. 0000
-3823. 1190
-1290
-1300
-1990/7000
-3824. 1010/
-5212. 2500
-5301. 1000/
-5302. 9000
-5303. 1000/
-9706. 0000
-
-33
-
-Contingents tarifaires; dispositions particulières
-AELE
-
-taux normal
-moins
-
-applicable
-
-exempt
-
-exempt
-em
-exempt
-em
-exempt
-em
-
-exempt
-exempt
-
-exempt
-
-exempt
-exempt
-
-exempt
-
-exempt
-
-exempt
-4.50
-exempt
-exempt
-exempt
-
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-
-exempt
-
-exempt
-
-taux normal
-moins
-
-632.421.0
-
-Tarifs douaniers
-
-Annexe 320
 (art. 2, al. 1)
 
-Contingents tarifaires
-No du
-No de tarif
-contingent
-tarifaire
-
-32
-101
-
-102
-104
-
-105
-
-20
-
-34
-
-Désignation de la marchandise
-
-Volume du
-contingent tarifaire
-
-6 000 t brut
-2309.1021/1029 Aliments pour chiens et chats, conditionnés pour la
-vente au détail, en récipients fermés
-hermétiquement
-ex 0210.1191
-Jambons et leurs morceaux, non désossés, de
-1 000 t net
-l’espèce porcine (autres que de sangliers), salés ou
-en saumure, séchés ou fumés
-ex 0210.1991
-Jambons et leurs morceaux, désossés, de l’espèce
-porcine (autres que de sangliers), salés ou en
-saumure, séchés ou fumés
-ex 0210.2010
-Viandes séchées de l’espèce bovine
-200 t net
-Plants sous forme de porte-greffe de fruits à pépins 60 000 unités
-(issus de semis ou de multiplication végétative):
-0602.2011
-– greffés, à racines nues
-– greffés, avec motte
-0602.2019
-0602.2021
-– non greffés, à racines nues
-0602.2029
-– non greffés, avec motte
-Plants sous forme de porte-greffe de fruits à
-noyaux (issus de semis ou de multiplication
-végétative):
-– greffés, à racines nues
-0602.2031
-0602.2039
-– greffés, avec motte
-0602.2041
-– non greffés, à racines nues
-– non greffés, avec motte
-0602.2049
-Arbres, arbustes, arbrisseaux et buissons, à fruits
-comestibles, à racines nues:
-– de fruits à pépins
-0602.2071
-0602.2072
-– de fruits à noyaux
-Arbres, arbustes, arbrisseaux et buissons, à fruits
-comestibles, avec motte:
-– de fruits à pépins
-0602.2081
-0602.2082
-– de fruits à noyaux
-1 000 t net
-0603.1210
-Œillets, coupés, pour bouquets ou pour ornements,
-frais, du 1er mai au 25 octobre
-0603.1110
-Roses, coupées, pour bouquets ou pour ornements,
-fraîches, du 1er mai au 25 octobre
-Fleurs et boutons de fleurs (autres que les œillets et
-les roses), coupés, pour bouquets ou pour
-ornements, frais, du 1er mai au 25 octobre:
-0603.1911
-– ligneux
-0603.1310
-– autres que ligneux
-0603.1410
-0603.1510
-Mise à jour selon le ch. 10 de l’annexe 3 à l’O du 22 juin 2011 modifiant le tarif des
-douanes (RO 2011 3331), le ch. I al. 2 de l’O du 14 juin 2013 (RO 2013 1879) et le ch. 7
-de l’annexe 3 de l’O du 10 juin 2016 modifiant le tarif des douanes, en vigueur depuis le
-1er janv. 2017 (RO 2016 2445).
-
-632.421.0
-
-O sur le libre-échange 1
-
-No du
-No de tarif
-contingent
-tarifaire
-
-Désignation de la marchandise
-
-Volume du
-contingent tarifaire
-
-0603.1918
-106
-
-0702.0010
-0702.0020
-0702.0030
-
-107
-
-0702.0090
-0705.1111
-
-108
-
-0705.2110
-
-109
-
-0709.3010
-
-110
-
-0709.9950
-
-111
-
-112
-115
-
-0809.1011
-0809.1091
-0810.1010
-2204.2150
-
-116
-
-ex 2204.2121
-ex 2204.2221
-ex 2204.2222
-
-119
-
-ex 2204.2923
-ex 2204.2924
-0101.2991
-
-120
-
-0207.1481
-
-121
-
-0207.1491
-
-122
-123
-
-0207.2781
-0207.2791
-
-124
-
-0207.4210
-
-Tomates, à l’état frais ou réfrigéré:
-– tomates cerises (cherry):
-du 21 octobre au 30 avril
-– tomates Peretti (forme allongée): du 21 octobre
-au 30 avril
-– autres tomates d’un diamètre de 80 mm ou plus
-(tomates charnues): du 21 octobre au 30 avril
-– autres: du 21 octobre au 30 avril
-Salade iceberg sans feuille externe: du 1er janvier à
-la fin février
-Chicorées Witloof, à l’état frais ou réfrigéré: du 21
-mai au 30 septembre
-Aubergines, à l’état frais ou réfrigéré:
-du 16 octobre au 31 mai
-Courgettes (y compris les fleurs de courgettes), à
-l’état frais ou réfrigéré: du 31 octobre au 19 avril
-Abricots, frais:
-– à découvert: du 1er septembre au 30 juin
-– autrement emballés:
-du 1er septembre au 30 juin
-Fraises, fraîches: du 1er septembre au 14 mai
-Porto (vin de qualité produit dans la région
-déterminée portugaise portant ce nom au sens du
-Règlement [CEE] no 823/87), en récipients d’une
-contenance n’excédant pas 2 l
-Retsina (vin de table au sens des dispositions
-communautaires visées à l’art. 17 et l’annexe I du
-Règlement [CEE] no 822/87), en récipients d’une
-contenance:
-– n’excédant pas 2 l
-– excédant 2 l mais n’excédant pas 10 l:
-– – excédant 13 % vol
-– – n’excédant pas 13 % vol
-– autres:
-– – excédant 13 % vol
-– – n’excédant pas 13 % vol
-Chevaux vivants (à l’exclusion des animaux
-reproducteurs de race pure et de boucherie)
-Poitrines de coqs et de poules des espèces
-domestiques, congelées
-Morceaux et abats comestibles de coqs et de
-poules, y compris les foies (à l’exclusion des
-poitrines), congelés
-Poitrines de dindons et de dindes, congelées
-Morceaux et abats comestibles de dindons et de
-dindes, y compris les foies (à l’exclusion des
-poitrines), congelés
-Canards, non découpés en morceaux, congelés
-
-10 000 t net
-
-2 000 t net
-2 000 t net
-1 000 t net
-2 000 t net
-2100 t net
-
-10 000 t net
-100 000 l
-
-50 000 l
-
-100 têtes
-2100 t net
-1 200 t net
-800 t net
-600 t net
-700 t net
-
-35
-
-632.421.0
-
-Tarifs douaniers
-
-No du
-No de tarif
-contingent
-tarifaire
-
-Désignation de la marchandise
-
-125
-
-Foies gras, frais ou réfrigérés
-– de canards
-– d’oies
-Morceaux et abats comestibles, congelés
-(à l’exclusion des foies gras)
-– de canards
-– d’oies
-– de pintades
-Viandes et abats comestibles de lapins ou de
-lièvres, frais, réfrigérés ou congelés
-Viandes et abats comestibles de gibier, frais,
-réfrigérés ou congelés (à l’exclusion de ceux de
-lièvres et de sangliers)
-Œufs d’oiseaux de consommation, en coquilles
-– frais:
-– – de volailles de l’espèce Gallus domesticus
-– – autres
-– conservés ou cuits
-Miel d’acacia
-Miel naturel autre (sauf acacia)
-Concombres pour la conserve, d’une longueur
-excédant 6 cm mais n’excédant pas 12 cm, frais ou
-réfrigérés, du 21 octobre au 14 avril
-Concombres pour la conserve, d’une longueur
-excédant 6 cm mais n’excédant pas 12 cm, frais ou
-réfrigérés, du 15 avril au 20 octobre
-Cornichons, frais ou réfrigérés
-Poivrons à l’état frais ou réfrigérés du 1er avril au
-31 octobre
-Légumes et mélanges de légumes, conservés provisoirement (au moyen de gaz sulfureux ou dans
-de l’eau salée, soufrée ou additionnée d’autres
-substances servant à assurer provisoirement leur
-conservation), mais impropres à l’alimentation en
-l’état
-Oignons, séchés, même coupés en morceaux ou en
-tranches ou bien broyés ou pulvérisés, mais non
-autrement préparés
-Pois [Pisum sativum], secs, écossés, en grains
-entiers, non travaillés, pour l’alimentation des
-animaux
-Pois [Pisum sativum], secs, écossés, en grains
-entiers, non travaillés (à l’exclusion de ceux pour
-l’alimentation des animaux ou pour la fabrication
-de la bière)
-Prunes, fraîches, à découvert,
-du 1er juillet au 30 septembre
-Fraises, fraîches, du 15 mai au 31 août
-Framboises, fraîches, du 1er juin au 14 septembre
-
-0207.4300
-0207.5300
-
-126
-
-127
-
-0207.4591
-0207.5591
-ex 0207.6091
-0208.1000
-
-128
-
-0208.9010
-
-129
-
-130
-131
-132
-
-0407.2110
-0407.2910
-0407.9010
-ex 0409.0000
-ex 0409.0000
-0707.0030
-
-133
-
-0707.0031
-
-134
-135
-
-0707.0050
-0709.6012
-
-136
-
-0711.9090
-
-137
-
-0712.2000
-
-138
-
-0713.1011
-
-139
-
-0713.1019
-
-140
-
-0809.4013
-
-141
-142
-
-0810.1011
-0810.2011
-
-36
-
-Volume du
-contingent tarifaire
-
-20 t net
-100 t net
-
-1 700 t net
-100 t net
-150 t net
-
-200 t net
-50 t net
-100 t net
-2100 t net
-800 t net
-1 300 t net
-150 t net
-
-100 t net
-1 000 t net
-1 000 t net
-
-600 t net
-200 t net
-250 t net
-
-632.421.0
-
-O sur le libre-échange 1
-
-No du
-No de tarif
-contingent
-tarifaire
-
-143
-144
-
-145
-146
-
-147
-148
-149
-150
-151
-152
-153
-301
-
-ex 0811.1000
-
-Désignation de la marchandise
-
-Fraises, non cuites ou cuites à l’eau ou à la vapeur,
-congelées, sans addition de sucre ou d’autres
-édulcorants, en gros, pour la mise en œuvre
-ex 0811.2090
-Framboises, mûres de ronce ou de mûrier, mûresframboises et groseilles à grappes ou à maquereau,
-non cuites ou cuites à l’eau ou à la vapeur,
-congelées, sans addition de sucre ou d’autres
-édulcorants, non présentées en emballages pour la
-vente au détail, destinées à la mise en œuvre
-industrielle
-0811.9010
-Myrtilles, non cuites ou cuites à l’eau ou à la
-vapeur, congelées, même additionnées de sucre ou
-d’autres édulcorants
-0811.9090
-Fruits comestibles, non cuits ou cuits à l’eau ou à
-la vapeur, congelés, même additionnés de sucre ou
-d’autres édulcorants (à l’exclusion des fraises, des
-framboises, des mûres de ronce ou de mûrier, des
-mûres-framboises, des groseilles à grappes ou à
-maquereau, des myrtilles et des fruits tropicaux)
-0904.2200
-Piments du genre Capsicum ou du genre Pimenta,
-broyés ou pulvérisés
-1001.9931/9939 Froment (blé) et méteil (à l’exclusion du froment
-[blé] dur), pour l’alimentation des animaux
-1005.9031/9039 Maïs pour l’alimentation des animaux
-2003.1000
-Champignons du genre Agaricus, préparés ou
-conservés autrement qu’au vinaigre ou à l’acide
-acétique
-0204.5010
-Viande des animaux de l’espèce caprine; fraîche,
-réfrigérée ou congelée
-0707.0010
-Concombres pour la salade; frais ou réfrigérés: du
-21 octobre au 14 avril
-0802.3290
-Noix, fraîches ou sèches, même sans la coque ou
-décortiquées: ni pour l’alimentation des animaux,
-ni pour l’extraction de l’huile
-ex 0210.1991
-Coppa, jambon en vessie, jambon saumoné
-1601.0011
-Cotechini, mortadelle, salami, salamini, zamponi
-1601.0021
-Autres saucisses des animaux des espèces
-chevaline, bovine, porcine, ovine, caprine, à
-l’exclusion des sangliers
-ex 1602.4910
-Coppa
-
-Volume du
-contingent tarifaire
-
-1 000 t net
-1200 t net
-
-200 t net
-1 000 t net
-
-150 t net
-50 000 t net
-13 000 t net
-1 700 t net
-100 t net
-200 t net
-100 t net
-3715 t net
-
-37
-
-632.421.0
-
-Tarifs douaniers
-
-Annexe 421
-
-21
-
-38
-
-Abrogée par le ch. II al. 3 de l’O du 7 mars 2014, avec effet au 1er avr. 2014
-(RO 2014 607).
+# Contingents tarifaires
+
+| N<sup>o</sup> du contingent tarifaire | N<sup>o</sup> de tarif | Désignation de la marchandise | Volume du contingent tarifaire |
+|---|---|---|---|
+| 32 | 2309.1021/1029 | Aliments pour chiens et chats, conditionnés pour la vente au détail, en récipients fermés hermétiquement | 6 000 t brut |
+| 101 | ex 0210.1191 | Jambons et leurs morceaux, non désossés, de l’espèce porcine (autres que de sangliers), salés ou en saumure, séchés ou fumés | 1 000 t net |
+|  | ex 0210.1991 | Jambons et leurs morceaux, désossés, de l’espèce porcine (autres que de sangliers), salés ou en saumure, séchés ou fumés |  |
+| 102 | ex 0210.2010 | Viandes séchées de l’espèce bovine | 200 t net |
+| 104 |  | Plants sous forme de porte-greffe de fruits à pépins (issus de semis ou de multiplication végétative): | 60 000 unités |
+|  | 0602.2011 | – greffés, à racines nues |  |
+|  | 0602.2019 | – greffés, avec motte |  |
+|  | 0602.2021 | – non greffés, à racines nues |  |
+|  | 0602.2029 | – non greffés, avec motte |  |
+|  |  | Plants sous forme de porte-greffe de fruits à noyaux (issus de semis ou de multiplication végétative): |  |
+|  | 0602.2031 | – greffés, à racines nues |  |
+|  | 0602.2039 | – greffés, avec motte |  |
+|  | 0602.2041 | – non greffés, à racines nues |  |
+|  | 0602.2049 | – non greffés, avec motte |  |
+|  |  | Arbres, arbustes, arbrisseaux et buissons, à fruits comestibles, à racines nues: |  |
+|  | 0602.2071 | – de fruits à pépins |  |
+|  | 0602.2072 | – de fruits à noyaux |  |
+|  |  | Arbres, arbustes, arbrisseaux et buissons, à fruits comestibles, avec motte: |  |
+|  | 0602.2081 | – de fruits à pépins |  |
+|  | 0602.2082 | – de fruits à noyaux |  |
+| 105 | 0603.1210 | Œillets, coupés, pour bouquets ou pour ornements, frais, du 1<sup>er</sup> mai au 25 octobre | 1 000 t net |
+|  | 0603.1110 | Roses, coupées, pour bouquets ou pour ornements, fraîches, du 1<sup>er</sup> mai au 25 octobre |  |
+|  |  | Fleurs et boutons de fleurs (autres que les œillets et les roses), coupés, pour bouquets ou pour ornements, frais, du 1<sup>er</sup> mai au 25 octobre: |  |
+|  | 0603.1911 | – ligneux |  |
+|  | 0603.1310 | – autres que ligneux |  |
+|  | 0603.1410 | [tab] |  |
+|  | 0603.1510 | [tab] |  |
+|  | 0603.1918 | [tab] |  |
+| 106 |  | Tomates, à l’état frais ou réfrigéré: | 10 000 t net |
+|  | 0702.0010 | – tomates cerises (cherry): du 21 octobre au 30 avril |  |
+|  | 0702.0020 | – tomates Peretti (forme allongée): du 21 octobre au 30 avril |  |
+|  | 0702.0030 | – autres tomates d’un diamètre de 80 mm ou plus (tomates charnues): du 21 octobre au 30 avril |  |
+|  | 0702.0090 | – autres: du 21 octobre au 30 avril |  |
+| 107 | 0705.1111 | Salade iceberg sans feuille externe: du 1<sup>er</sup> janvier à la fin février | 2 000 t net |
+| 108 | 0705.2110 | Chicorées Witloof, à l’état frais ou réfrigéré: du 21 mai au 30 septembre | 2 000 t net |
+| 109 | 0709.3010 | Aubergines, à l’état frais ou réfrigéré: du 16 octobre au 31 mai | 1 000 t net |
+| 110 | 0709.9950 | Courgettes (y compris les fleurs de courgettes), à l’état frais ou réfrigéré: du 31 octobre au 19 avril | 2 000 t net |
+| 111 |  | Abricots, frais: | 2100 t net |
+|  | 0809.1011 | – à découvert: du 1<sup>er</sup> septembre au 30 juin |  |
+|  | 0809.1091 | – autrement emballés: du 1<sup>er</sup> septembre au 30 juin |  |
+| 112 | 0810.1010 | Fraises, fraîches: du 1<sup>er</sup> septembre au 14 mai | 10 000 t net |
+| 115 | 2204.2150 | Porto (vin de qualité produit dans la région déterminée portugaise portant ce nom au sens du Règlement [CEE] n<sup>o</sup> 823/87), en récipients d’une contenance n’excédant pas 2 l | 100 000 l |
+| 116 |  | Retsina (vin de table au sens des dispositions communautaires visées à l’art. 17 et l’annexe I du Règlement [CEE] n<sup>o</sup> 822/87), en récipients d’une contenance: | 50 000 l |
+|  | ex 2204.2121 | – n’excédant pas 2 l |  |
+|  |  | – excédant 2 l mais n’excédant pas 10 l: |  |
+|  | ex 2204.2221 | – – excédant 13 % vol |  |
+|  | ex 2204.2222 | – – n’excédant pas 13 % vol |  |
+|  |  | – autres: |  |
+|  | ex 2204.2923 | – – excédant 13 % vol |  |
+|  | ex 2204.2924 | – – n’excédant pas 13 % vol |  |
+| 119 | 0101.2991 | Chevaux vivants (à l’exclusion des animaux reproducteurs de race pure et de boucherie) | 100 têtes |
+| 120 | 0207.1481 | Poitrines de coqs et de poules des espèces domestiques, congelées | 2100 t net |
+| 121 | 0207.1491 | Morceaux et abats comestibles de coqs et de poules, y compris les foies (à l’exclusion des poitrines), congelés | 1 200 t net |
+| 122 | 0207.2781 | Poitrines de dindons et de dindes, congelées | 800 t net |
+| 123 | 0207.2791 | Morceaux et abats comestibles de dindons et de dindes, y compris les foies (à l’exclusion des poitrines), congelés | 600 t net |
+| 124 | 0207.4210 | Canards, non découpés en morceaux, congelés | 700 t net |
+| 125 |  | Foies gras, frais ou réfrigérés | 20 t net |
+|  | 0207.4300 | – de canards |  |
+|  | 0207.5300 | – d’oies |  |
+| 126 |  | Morceaux et abats comestibles, congelés (à l’exclusion des foies gras) | 100 t net |
+|  | 0207.4591 | – de canards |  |
+|  | 0207.5591 | – d’oies |  |
+|  | ex 0207.6091 | – de pintades |  |
+| 127 | 0208.1000 | Viandes et abats comestibles de lapins ou de lièvres, frais, réfrigérés ou congelés | 1 700 t net |
+| 128 | 0208.9010 | Viandes et abats comestibles de gibier, frais, réfrigérés ou congelés (à l’exclusion de ceux de lièvres et de sangliers) | 100 t net |
+| 129 |  | Œufs d’oiseaux de consommation, en coquilles | 150 t net |
+|  |  | – frais: |  |
+|  | 0407.2110 | – – de volailles de l’espèce Gallus domesticus |  |
+|  | 0407.2910 | – – autres |  |
+|  | 0407.9010 | – conservés ou cuits |  |
+| 130 | ex 0409.0000 | Miel d’acacia | 200 t net |
+| 131 | ex 0409.0000 | Miel naturel autre (sauf acacia) | 50 t net |
+| 132 | 0707.0030 | Concombres pour la conserve, d’une longueur excédant 6 cm mais n’excédant pas 12 cm, frais ou réfrigérés, du 21 octobre au 14 avril | 100 t net |
+| 133 | 0707.0031 | Concombres pour la conserve, d’une longueur excédant 6 cm mais n’excédant pas 12 cm, frais ou réfrigérés, du 15 avril au 20 octobre | 2100 t net |
+| 134 | 0707.0050 | Cornichons, frais ou réfrigérés | 800 t net |
+| 135 | 0709.6012 | Poivrons à l’état frais ou réfrigérés du 1<sup>er</sup> avril au 31 octobre | 1 300 t net |
+| 136 | 0711.9090 | Légumes et mélanges de légumes, conservés provisoirement (au moyen de gaz sulfureux ou dans de l’eau salée, soufrée ou additionnée d’autres substances servant à assurer provisoirement leur conservation), mais impropres à l’alimentation en l’état | 150 t net |
+| 137 | 0712.2000 | Oignons, séchés, même coupés en morceaux ou en tranches ou bien broyés ou pulvérisés, mais non autrement préparés | 100 t net |
+| 138 | 0713.1011 | Pois [*Pisum sativum*], secs, écossés, en grains entiers, non travaillés, pour l’alimentation des animaux | 1 000 t net |
+| 139 | 0713.1019 | Pois [*Pisum sativum*], secs, écossés, en grains entiers, non travaillés (à l’exclusion de ceux pour l’alimentation des animaux ou pour la fabrication de la bière) | 1 000 t net |
+| 140 | 0809.4013 | Prunes, fraîches, à découvert, du 1<sup>er</sup> juillet au 30 septembre | 600 t net |
+| 141 | 0810.1011 | Fraises, fraîches, du 15 mai au 31 août | 200 t net |
+| 142 | 0810.2011 | Framboises, fraîches, du 1<sup>er</sup> juin au 14 septembre | 250 t net |
+| 143 | ex 0811.1000 | Fraises, non cuites ou cuites à l’eau ou à la vapeur, congelées, sans addition de sucre ou d’autres édulcorants, en gros, pour la mise en œuvre | 1 000 t net |
+| 144 | ex 0811.2090 | Framboises, mûres de ronce ou de mûrier, mûres-framboises et groseilles à grappes ou à maquereau, non cuites ou cuites à l’eau ou à la vapeur, congelées, sans addition de sucre ou d’autres édulcorants, non présentées en emballages pour la vente au détail, destinées à la mise en œuvre industrielle | 1200 t net |
+| 145 | 0811.9010 | Myrtilles, non cuites ou cuites à l’eau ou à la vapeur, congelées, même additionnées de sucre ou d’autres édulcorants | 200 t net |
+| 146 | 0811.9090 | Fruits comestibles, non cuits ou cuits à l’eau ou à la vapeur, congelés, même additionnés de sucre ou d’autres édulcorants (à l’exclusion des fraises, des framboises, des mûres de ronce ou de mûrier, des mûres-framboises, des groseilles à grappes ou à maquereau, des myrtilles et des fruits tropicaux) | 1 000 t net |
+| 147 | 0904.2200 | Piments du genre *Capsicum* ou du genre *Pime**n**ta*, broyés ou pulvérisés | 150 t net |
+| 148 | 1001.9931/9939 | Froment (blé) et méteil (à l’exclusion du froment [blé] dur), pour l’alimentation des animaux | 50 000 t net |
+| 149 | 1005.9031/9039 | Maïs pour l’alimentation des animaux | 13 000 t net |
+| 150 | 2003.1000 | Champignons du genre *Agaricus*, préparés ou conservés autrement qu’au vinaigre ou à l’acide acétique | 1 700 t net |
+| 151 | 0204.5010 | Viande des animaux de l’espèce caprine; fraîche, réfrigérée ou congelée | 100 t net |
+| 152 | 0707.0010 | Concombres pour la salade; frais ou réfrigérés: du 21 octobre au 14 avril | 200 t net |
+| 153 | 0802.3290 | Noix, fraîches ou sèches, même sans la coque ou décortiquées: ni pour l’alimentation des animaux, ni pour l’extraction de l’huile | 100 t net |
+| 301 | ex 0210.1991 | Coppa, jambon en vessie, jambon saumoné | 3715 t net |
+|  | 1601.0011 | Cotechini, mortadelle, salami, salamini, zamponi |  |
+|  | 1601.0021 | Autres saucisses des animaux des espèces chevaline, bovine, porcine, ovine, caprine, à l’exclusion des sangliers |  |
+|  | ex 1602.4910 | Coppa |  |
+
+Annexe 4
+
+[^1]: RS 946.201
+[^2]: RS 631.0
+[^3]: RS 632.10
+[^4]: Nouvelle teneur selon le ch. I de l’O du 7 mars 2014, en vigueur depuis le 1er avr. 2014 (RO 2014 607).
+[^5]: RS 632.111.722
+[^6]: Introduit par le ch. I de l’O du 7 mars 2014, en vigueur depuis le 1er avr. 2014 (RO 2014 607).
+[^7]: RS 916.01
+[^8]: Nouvelle teneur selon le ch. 5 de l’annexe 7 à l’O du 26 oct. 2011 sur les importations agricoles, en vigueur depuis le 1er janv. 2012 (RO 2011 5325).
+[^9]: Abrogés par le ch. I de l’O du 7 mars 2014, avec effet au 1er avr. 2014 (RO 2014 607).
+[^10]: RS 631.01
+[^11]: [RO 2002 1158,2004 45994971,2005 569,2006 867 annexe ch. 32901 2995 annexe 4 ch. II 84659,2007 1469 annexe 4 ch. 2222733417]
+[^12]: La mod. peut être consultée au RO 2008 3519.
+[^13]: RS 0.632.401
+[^14]: RS 0.632.401.813
+[^15]: FF 1997 II 657
+[^16]: RS 0.916.026.81
+[^17]: RS 0.632.31
