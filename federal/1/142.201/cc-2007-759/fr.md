@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/759"
 title: "Ordonnance du 24 octobre 2007 relative à l'admission, au séjour et à l'exercice d'une activité lucrative (OASA)"
 short: "OASA"
 lang: "fr"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/759/20180101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-759-20180101-fr-pdf-a.pdf"
+version: "2018-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/759/20180701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-759-20180701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ d’une activité lucrative
 142.201
 
 (OASA)
-du 24 octobre 2007 (Etat le 1er janvier 2018)
+du 24 octobre 2007 (Etat le 1er juillet 2018)
 
 Le Conseil fédéral suisse,
 vu la loi fédérale du 16 décembre 2005 sur les étrangers (LEtr)1,
@@ -35,7 +35,6 @@ Champ d’application
 1 La présente ordonnance est applicable dans la mesure où les accords d’association
 
 à Schengen et à Dublin n’en disposent pas autrement.5
-
 2 Les accords d’association à Schengen sont mentionnés à l’annexe 3.
 3 Les accords d’association à Dublin sont mentionnés à l’annexe 4.6
 
@@ -50,7 +49,6 @@ dont le siège est en Suisse ou à l’étranger, indépendamment du fait que le
 payé en Suisse ou à l’étranger et que l’activité soit exercée à l’heure, à la journée ou
 à titre temporaire.
 2 Est également considérée comme activité salariée toute activité exercée en qualité
-
 d’apprenti, de stagiaire, de volontaire, de sportif, de travailleur social, de mission-
 
 RO 2007 5497
@@ -95,10 +93,9 @@ lucratif, soumise à ses propres instructions matérielles et à ses propres ris
 périls. Cette organisation librement choisie peut être gérée par exemple sous la
 forme d’un commerce, d’une fabrique, d’un prestataire de service, d’une industrie
 ou d’une autre affaire.
-
 2 Est également considérée comme activité lucrative indépendante l’exercice d’une
-
 profession libérale telle que celle de médecin, d’avocat et d’agent fiduciaire.
+
 Art. 3
 
 Prestation de service transfrontière
@@ -113,10 +110,7 @@ Décision concernant l’exercice d’une activité lucrative
 
 décide si l’activité d’un étranger est considérée comme une activité lucrative au sens
 de l’art. 11, al. 2, LEtr.
-
-2 En cas de doute, il soumet le cas, pour décision, au Secrétariat d’Etat aux migra-
-
-tions (SEM)9.
+2 En cas de doute, il soumet le cas, pour décision, au Secrétariat d’Etat aux migrations (SEM)9.
 
 Chapitre 2
 Section 1
@@ -162,9 +156,10 @@ plies notamment lorsque les documents fournis attestent d’un droit légal ou d
 droit découlant du droit international public à l’octroi d’une autorisation de séjour ou
 de séjour de courte durée, lorsqu’aucun motif de révocation au sens de l’art. 62 LEtr
 n’existe et que la personne concernée accepte de collaborer au sens de l’art. 90 LEtr.
-2 Des démarches telles que l’engagement d’une procédure matrimoniale ou familiale, la scolarisation des enfants, l’achat d’une propriété, la location d’un appartement, la conclusion d’un contrat de travail, la création ou la participation à une
-entreprise ne confèrent, à elles seules, aucun droit lors de la procédure d’autorisation.
+2 Des démarches telles que l’engagement d’une procédure matrimoniale ou fami-
 
+liale, la scolarisation des enfants, l’achat d’une propriété, la location d’un appartement, la conclusion d’un contrat de travail, la création ou la participation à une
+entreprise ne confèrent, à elles seules, aucun droit lors de la procédure d’autorisation.
 Art. 7
 
 Autorisation relative à l’exercice d’une profession
@@ -231,7 +226,6 @@ tés compétentes peuvent exiger la présentation des pièces de légitimation o
 et en faire des copies. Elles peuvent ordonner le dépôt des pièces de légitimation
 lorsque des éléments concrets indiquent qu’elles pourraient être détruites ou rendues
 inutilisables.
-
 4 Les étrangers sont tenus de montrer, sur demande, leur pièce de légitimation étran-
 
 gère aux autorités chargées du contrôle de personnes ou de la leur présenter dans un
@@ -263,6 +257,7 @@ vité lucrative et qui disposent d’une autorisation d’entrée (art. 5) doive
 leur arrivée dans les quatorze jours suivant leur entrée en Suisse auprès du service
 désigné par le canton afin que leur séjour soit réglé.
 2 Les étrangers doivent s’annoncer au plus tard quatorze jours avant l’expiration du
+
 délai de leur séjour non soumis à autorisation (art. 9) lorsqu’ils veulent changer le
 but de leur séjour après leur arrivée en Suisse.
 
@@ -285,9 +280,8 @@ Prolongation du visa
 
 Les étrangers disposant d’un visa pour un séjour de trois mois au plus doivent
 demander la prolongation de leur visa quatorze jours avant son expiration auprès de
-l’autorité cantonale compétente en matière d’étrangers (art. 88, al. 1), lorsqu’ils ne
-peuvent pas quitter la Suisse dans les délais fixés par le visa ou lorsque le but de leur
-séjour a changé.
+l’autorité migratoire cantonale13 (art. 88, al. 1), lorsqu’ils ne peuvent pas quitter la
+Suisse dans les délais fixés par le visa ou lorsque le but de leur séjour a changé.
 
 Section 3
 Procédures d’autorisation et de déclaration d’arrivée en cas de séjour
@@ -301,7 +295,7 @@ Activité lucrative à court terme
 
 activité lucrative ou une prestation de service transfrontière en Suisse de quatre mois
 en tout sur une période de douze mois (art. 19, al. 4, let. a, et 19a, al. 2) ne sont pas
-tenus de déclarer leur arrivée.13
+tenus de déclarer leur arrivée.14
 2 Les personnes qui disposent d’une autorisation d’entrée (art. 5) pour exercer en
 
 Suisse une activité lucrative pendant plus de quatre mois au total sur une période de
@@ -309,7 +303,7 @@ douze mois peuvent exercer leur activité dès qu’elles ont déclaré leur arr
 autant qu’aucune décision contraire n’ait été prise.
 3 Les artistes (art. 19, al. 4, let. b) doivent déclarer leur arrivée en Suisse indépen-
 
-damment de la durée de leur séjour.14
+damment de la durée de leur séjour.15
 Art. 13
 
 Délai de déclaration d’arrivée pour le personnel privé
@@ -329,10 +323,12 @@ civile.
 2 Si l’activité dure plus longtemps que prévu, une déclaration doit être effectuée
 
 avant l’expiration du délai de huit jours. Une fois la déclaration effectuée, l’activité
-
 13
 14
+15
 
+Nouvelle expression selon le ch. I de l’O du 8 déc. 2017, en vigueur depuis le
+1er juil. 2018 (RO 2018 741). Il a été tenu compte de cette mod. dans tout le texte.
 Nouvelle teneur selon le ch. I de l’O du 22 oct. 2014, en vigueur depuis le 1er janv. 2016
 (RO 2014 3541).
 Nouvelle teneur selon le ch. I de l’O du 22 oct. 2014, en vigueur depuis le 1er janv. 2016
@@ -365,13 +361,13 @@ surveillance et sécurité;
 d.
 
 commerce itinérant au sens de l’art. 2, al. 1, let. a et b, de la loi fédérale du
-23 mars 2001 sur le commerce itinérant15;
+23 mars 2001 sur le commerce itinérant16;
 
 e.
 
 industrie du sexe;
 
-f.16 aménagement ou entretien paysager.
+f.17 aménagement ou entretien paysager.
 
 Section 4
 Dispositions générales relatives aux déclarations d’arrivée et de départ
@@ -399,13 +395,12 @@ hors du domicile
 
 une formation dans un autre lieu sans pour autant transférer le centre de leurs intérêts doivent déclarer leur situation aux autorités du lieu de séjour hebdomadaire dans
 les quatorze jours si le séjour hebdomadaire dure plus de trois mois par année civile.
-
 2 Si la situation de séjour hebdomadaire prend fin, elles doivent déclarer leur départ
 
 au service compétent selon l’art. 17 dans les quatorze jours.
 
-15
 16
+17
 
 6
 
@@ -434,8 +429,9 @@ d’arrivée d’après les indications contenues dans les pièces de légitimat
 l’étranger et de le lui faire signer. La personne logée est tenue de présenter à cet effet
 ses pièces de légitimation au logeur. Le bulletin d’arrivée doit être transmis à
 l’autorité cantonale compétente.
+2 Pour les groupes, l’arrivée est déclarée au moyen d’une liste signée par une per-
 
-2 Pour les groupes, l’arrivée est déclarée au moyen d’une liste signée par une personne responsable du voyage.
+sonne responsable du voyage.
 
 Chapitre 3
 Section 1
@@ -443,35 +439,34 @@ Section 1
 Admission
 Admission en vue de l’exercice d’une activité lucrative
 
-Art. 18a17
+Art. 18a18
 
 Autorisations de séjour de courte durée et autorisations de séjour
 
 1 Une autorisation de séjour de courte durée au sens de l’annexe 1 peut être délivrée
 
 pour un séjour limité en vue de l’exercice d’une activité lucrative d’un an au plus.
-
 2 Une autorisation de séjour au sens de l’annexe 2 peut être délivrée pour un séjour
 
 en vue de l’exercice d’une activité lucrative d’une durée supérieure à un an.
-Art. 1918
+Art. 1919
 
-Nombres maximums d’autorisations de séjour de courte durée19
+Nombres maximums d’autorisations de séjour de courte durée20
 
 1 Les cantons peuvent délivrer aux étrangers qui ne sont pas couverts par le champ
 
 d’application de l’accord du 21 juin 1999 entre la Confédération suisse, d’une part,
-et la Communauté européenne et ses Etats membres, d’autre part, sur la libre circulation des personnes (ALCP)20 ou à la Convention du 4 janvier 1960 instituant
-l’Association européenne de libre-échange (Convention instituant l’AELE)21 des
+et la Communauté européenne et ses Etats membres, d’autre part, sur la libre circulation des personnes (ALCP)21 ou à la Convention du 4 janvier 1960 instituant
+l’Association européenne de libre-échange (Convention instituant l’AELE)22 des
 autorisations de séjour de courte durée dans les limites des nombres maximums fixés
-à l’annexe 1, ch. 1, let. a.22
+à l’annexe 1, ch. 1, let. a.23
 
-17
 18
 19
 20
 21
 22
+23
 
 Introduit par le ch. I de l’O du 3 déc. 2010, en vigueur depuis le 1er janv. 2011
 (RO 2010 5959).
@@ -490,9 +485,12 @@ Nouvelle teneur selon le ch. I de l’O du 28 nov. 2014, en vigueur depuis le 1e
 
 Migration
 
-2 Le nombre maximum d’autorisations dont dispose la Confédération figure à
+2 Le
+
+nombre maximum d’autorisations dont dispose la Confédération figure à
 l’annexe 1, ch. 1, let. b. Il sert au rééquilibrage des besoins de l’économie et du
 marché du travail des cantons.
+
 3 Le
 
 SEM peut, sur demande, répartir entre les cantons le nombre maximum
@@ -517,35 +515,35 @@ qui résident en Suisse durant un total de huit mois au maximum sur une
 période de douze mois et qui exercent une activité en qualité d’artistes dans
 les domaines de la musique, de la littérature, du spectacle, des arts plastiques, du cirque ou des variétés.
 
-Art. 19a23
+Art. 19a24
 
 Nombres maximums d’autorisations de séjour de courte durée pour
 les prestations de services fournies dans le cadre de l’ALCP ou de la
-Convention instituant l’AELE24
+Convention instituant l’AELE25
 
 1 Les cantons peuvent délivrer aux étrangers qui fournissent des services transfronta-
 
 liers des autorisations de séjour de courte durée dans les limites des nombres maximums fixés à l’annexe 1, ch. 4 et 5, si:
 a.
 
-la prestation de services est fournie dans le cadre de l’ALCP25 ou de la Convention instituant l’AELE26; et que
+la prestation de services est fournie dans le cadre de l’ALCP26 ou de la Convention instituant l’AELE27; et que
 
 b.
 
 le séjour dépasse 90 jours, ou 120 jours si les conditions prévues à l’art. 19a,
-al. 2, sont réunies.27
+al. 2, sont réunies.28
 
 2 Ne sont pas comptés dans les nombres maximums d’autorisations visés à l’al. 1 les
+
 étrangers qui exercent une activité en Suisse durant un total de quatre mois au
 maximum sur une période de douze mois, pour autant:
-
 a.
 
-23
 24
 25
 26
 27
+28
 
 8
 
@@ -569,24 +567,27 @@ b.
 que le nombre d’étrangers occupés durant ces courtes périodes ne dépasse le
 quart de l’effectif total du personnel de l’entreprise que dans des cas exceptionnels dûment motivés.
 
-Art. 2028
+Art. 2029
 
-Nombres maximums d’autorisations de séjour29
+Nombres maximums d’autorisations de séjour30
 
 1 Les cantons peuvent délivrer aux étrangers qui ne sont pas couverts par le champ
 
-d’application de l’ALCP30 ou à la Convention instituant l’AELE31 des autorisations
-de séjour dans les limites des nombres maximums fixés à l’annexe 2, ch. 1, let. a.32
-2 Le nombre maximum d’autorisations dont dispose la Confédération figure à
+d’application de l’ALCP31 ou à la Convention instituant l’AELE32 des autorisations
+de séjour dans les limites des nombres maximums fixés à l’annexe 2, ch. 1, let. a.33
+2 Le
+
+nombre maximum d’autorisations dont dispose la Confédération figure à
 l’annexe 2, ch. 1, let. b. Il sert au rééquilibrage des besoins de l’économie et du
 marché du travail des cantons.
+
 3 Le
 
 SEM peut, sur demande, répartir entre les cantons le nombre maximum
 d’autorisations dont dispose la Confédération. Il tient compte pour cela des besoins
 des cantons et d’intérêts économiques généraux pour la période de contingentement
 fixée à l’annexe 2.
-Art. 20a33
+Art. 20a34
 
 Nombres maximums d’autorisations de séjour pour les prestations de
 services fournies dans le cadre de l’ALCP ou de la Convention
@@ -596,7 +597,7 @@ Les cantons peuvent délivrer aux étrangers qui fournissent des services transf
 l’annexe 2, ch. 4 et 5, si:
 a.
 
-la prestation de services est fournie dans le cadre de l’ALCP34 ou de la Convention instituant l’AELE35; et que
+la prestation de services est fournie dans le cadre de l’ALCP35 ou de la Convention instituant l’AELE36; et que
 
 b.
 
@@ -608,8 +609,7 @@ Art. 21
 Non imputation sur les nombres maximums
 (art. 20 LEtr)
 
-Il n’y a pas imputation sur le nombre maximum d’autorisations (art. 19 à 20a) lorsque l’étranger:36
-28
+Il n’y a pas imputation sur le nombre maximum d’autorisations (art. 19 à 20a) lorsque l’étranger:37
 29
 30
 31
@@ -618,6 +618,7 @@ Il n’y a pas imputation sur le nombre maximum d’autorisations (art. 19 à 20
 34
 35
 36
+37
 
 Nouvelle teneur selon le ch. I de l’O du 3 déc. 2010, en vigueur depuis le 1er janv. 2011
 (RO 2010 5959).
@@ -661,6 +662,7 @@ accordés pour un travail semblable dans la même entreprise et dans la même
 branche. Il importe également de prendre en considération les résultats des relevés
 statistiques sur les salaires.
 2 L’employeur est tenu de présenter un contrat de travail ou une confirmation du
+
 mandat au service compétent en vertu du droit cantonal en matière d’accès au marché du travail. Pour les prestations de service transfrontières, il doit présenter
 l’attestation du détachement ainsi que le contrat de prestations. Ces documents
 doivent indiquer la durée de l’activité lucrative, les conditions d’engagement et le
@@ -668,17 +670,17 @@ salaire.
 
 Section 2
 
-Formation et perfectionnement
+Formation et formation continue38
 
 Art. 23
 
-Conditions requises pour suivre la formation ou le
-perfectionnement37
-(art. 27 LEtr)
+Conditions requises pour suivre la formation ou la formation
+continue
+(art. 27 LEtr)39
 
 1 L’étranger peut prouver qu’il dispose des moyens financiers nécessaires à une
 
-formation ou à un perfectionnement en présentant notamment:
+formation ou à une formation continue en présentant notamment:40
 a.
 
 une déclaration d’engagement ainsi qu’une attestation de revenu ou de fortune d’une personne solvable domiciliée en Suisse; les étrangers doivent être
@@ -696,28 +698,30 @@ une garantie ferme d’octroi de bourses ou de prêts de formation suffisants.
 2 Les qualifications personnelles (art. 27, al. 1, let. d, LEtr) sont suffisantes notam-
 
 ment lorsqu’aucun séjour antérieur, aucune procédure de demande antérieure ni
-aucun autre élément n’indique que la formation ou le perfectionnement invoqués
-visent uniquement à éluder les prescriptions générales sur l’admission et le séjour
-des étrangers.38
+aucun autre élément n’indiquent que la formation ou la formation continue invoquée
 
-37
 38
+39
+40
 
 10
 
-Nouvelle teneur selon le ch. I de l’O du 3 déc. 2010, en vigueur depuis le 1er janv. 2011
-(RO 2010 5959).
-Nouvelle teneur selon le ch. I de l’O du 3 déc. 2010, en vigueur depuis le 1er janv. 2011
-(RO 2010 5959).
+Nouvelle teneur selon le ch. I de l’O du 8 déc. 2017, en vigueur depuis le 1er juil. 2018
+(RO 2018 741).
+Nouvelle teneur selon le ch. I de l’O du 8 déc. 2017, en vigueur depuis le 1er juil. 2018
+(RO 2018 741).
+Nouvelle teneur selon le ch. I de l’O du 8 déc. 2017, en vigueur depuis le 1er juil. 2018
+(RO 2018 741).
 
 Admission, séjour et exercice d’une activité lucrative. O
 
 142.201
 
-3 Une
+vise uniquement à éluder les prescriptions générales sur l’admission et le séjour des
+étrangers.41
+3 Une formation ou une formation continue est en principe admise pour une durée
 
-formation ou un perfectionnement est en principe admis pour une durée
-maximale de huit ans. Des dérogations peuvent être accordées en vue d’une formation ou d’un perfectionnement visant un but précis.39
+maximale de huit ans. Des dérogations peuvent être accordées en vue d’une formation ou d’une formation continue visant un but précis.42
 4 L’exercice d’une activité lucrative se fonde sur les art. 38 à 40.
 
 Art. 24
@@ -725,15 +729,16 @@ Art. 24
 Exigences envers les écoles
 (art. 27 LEtr)
 
-1 Les écoles qui proposent des cours de formation ou de perfectionnement à des
+1 Les écoles qui proposent des cours de formation ou de formation continue à des
 
 étrangers doivent garantir une offre de cours adaptée et respecter le programme
-d’enseignement. Les autorités compétentes peuvent limiter aux seules écoles reconnues l’admission à des cours de formation ou de perfectionnement.
-2 Le programme d’enseignement et la durée de la formation ou des cours de perfec-
+d’enseignement. Les autorités compétentes peuvent limiter aux seules écoles reconnues l’admission à des cours de formation ou de formation continue.43
+2 Le programme d’enseignement et la durée de la formation ou de la formation
 
-tionnement doivent être fixés.
+continue doivent être fixés.44
+3 La direction de l’école doit confirmer que le candidat possède le niveau de forma-
 
-3 La direction de l’école doit confirmer que le candidat possède le niveau de formation et les connaissances linguistiques requis pour suivre la formation envisagée.
+tion et les connaissances linguistiques requis pour suivre la formation ou la formation continue envisagée.45
 4 Dans
 
 des cas dûment motivés, les autorités compétentes peuvent également
@@ -748,6 +753,12 @@ Art. 25
 1 L’âge minimum pour l’admission des rentiers est de 55 ans.
 2 Les rentiers ont des attaches personnelles particulières avec la Suisse notamment:
 
+41
+42
+43
+44
+45
+
 a.
 
 lorsqu’ils peuvent prouver qu’ils ont effectué dans le passé des séjours assez
@@ -759,30 +770,30 @@ b.
 lorsqu’ils ont des relations étroites avec des parents proches en Suisse
 (parents, enfants, petits-enfants ou frères et sœurs).
 
-3 Ils ne sont pas autorisés à exercer une activité lucrative en Suisse ou à l’étranger, à
-
-l’exception de la gestion de leur propre fortune.
-
-4 Les moyens financiers sont suffisants lorsqu’ils dépassent le montant qui autorise
-
-un citoyen suisse et éventuellement les membres de sa famille à percevoir des prestations complémentaires conformément à la loi du 6 octobre 2006 sur les prestations
-complémentaires40.41
-
-39
-40
-41
-
-Nouvelle teneur selon le ch. I de l’O du 4 déc. 2009, en vigueur depuis le 1er janv. 2010
-(RO 2009 6413).
-RS 831.30
-Introduit par le ch. I de l’O du 29 nov. 2013, en vigueur depuis le 1er janv. 2014
-(RO 2013 4371).
+Nouvelle teneur selon le ch. I de l’O du 8 déc. 2017, en vigueur depuis le 1er juil. 2018
+(RO 2018 741).
+Nouvelle teneur selon le ch. I de l’O du 8 déc. 2017, en vigueur depuis le 1er juil. 2018
+(RO 2018 741).
+Nouvelle teneur selon le ch. I de l’O du 8 déc. 2017, en vigueur depuis le 1er juil. 2018
+(RO 2018 741).
+Nouvelle teneur selon le ch. I de l’O du 8 déc. 2017, en vigueur depuis le 1er juil. 2018
+(RO 2018 741).
+Nouvelle teneur selon le ch. I de l’O du 8 déc. 2017, en vigueur depuis le 1er juil. 2018
+(RO 2018 741).
 
 11
 
 142.201
 
 Migration
+
+3 Ils ne sont pas autorisés à exercer une activité lucrative en Suisse ou à l’étranger, à
+
+l’exception de la gestion de leur propre fortune.
+4 Les moyens financiers sont suffisants lorsqu’ils dépassent le montant qui autorise
+
+un citoyen suisse et éventuellement les membres de sa famille à percevoir des prestations complémentaires conformément à la loi du 6 octobre 2006 sur les prestations
+complémentaires (LPC)46.47
 
 Section 4
 
@@ -820,7 +831,7 @@ Membres de la famille ayant le droit d’exercer une activité lucrative
 
 Le conjoint et les enfants ayant le droit d’exercer une activité lucrative peuvent
 commencer à travailler sans se soumettre à une procédure d’autorisation supplémentaire.
-Art. 2842
+Art. 2848
 Art. 29
 
 Enfants étrangers de ressortissants suisses
@@ -831,44 +842,41 @@ Enfants étrangers de ressortissants suisses
 tives au regroupement familial prévues à l’art. 42 LEtr ne s’appliquent pas peuvent
 obtenir une autorisation de séjour si la réintégration ou la naturalisation facilitée au
 sens des art. 27, al. 2, et 51, al. 1 et 2, de la loi du 20 juin 2014 sur la nationalité
-suisse (LN)43 est possible.44
+suisse (LN)49 est possible.50
+46
+47
+48
+49
+
+12
+
+RS 831.30
+Introduit par le ch. I de l’O du 29 nov. 2013 (RO 2013 4371). Nouvelle teneur selon le
+ch. I de l’O du 8 déc. 2017, en vigueur depuis le 1er juil. 2018 (RO 2018 741).
+Abrogé par le ch. I de l’O du 4 déc. 2009, avec effet au 1er janv. 2010 (RO 2009 6413).
+RS 141.0
+
+Admission, séjour et exercice d’une activité lucrative. O
+
+142.201
 
 2 L’exercice d’une activité lucrative peut être autorisée si les conditions prévues à
 
 l’art. 31, al. 3 ou 4, sont remplies.
-
-42
-43
-44
-
-12
-
-Abrogé par le ch. I de l’O du 4 déc. 2009, avec effet au 1er janv. 2010 (RO 2009 6413).
-RS 141.0
-Nouvelle teneur selon le ch. II 2 de l’annexe à l’O du 17 juin 2016 sur la nationalité, en
-vigueur depuis le 1er janv. 2018 (RO 2016 2577).
-
-Admission, séjour et exercice d’une activité lucrative. O
-
 Art. 30
-
-142.201
 
 Anciens ressortissants suisses
 (art. 30, al. 1, let. b, LEtr)
 
-1 Les personnes qui ont été libérées de la nationalité suisse (art. 37 LN45) peuvent
-
-obtenir une autorisation de séjour si elles ont des liens étroits avec la Suisse.46
-
+1 Les personnes qui ont été libérées de la nationalité suisse (art. 37 LN51) peuvent
+obtenir une autorisation de séjour si elles ont des liens étroits avec la Suisse.52
 2 L’exercice d’une activité lucrative peut être autorisée si les conditions prévues à
 
 l’art. 31, al. 3 ou 4, sont remplies.
-
 3 Les conditions générales d’admission de la LEtr s’appliquent aux personnes dont la
-nationalité a été annulée conformément à l’art. 36 LN ou leur a été retirée conformément à l’art. 42 de la même loi.47
 
-Art. 30a48
+nationalité a été annulée conformément à l’art. 36 LN ou leur a été retirée conformément à l’art. 42 de la même loi.53
+Art. 30a54
 
 Formation professionnelle initiale
 (art. 30, al. 1, let. b, LEtr; art. 14 LAsi)
@@ -907,23 +915,18 @@ il justifie de son identité.
 2 L’autorisation peut être prolongée au terme de la formation initiale si les condi-
 
 tions visées à l’art. 31 sont remplies.
-
 3 Une autorisation de séjour peut être octroyée aux parents et aux frères et sœurs de
 
 la personne concernée s’ils remplissent les conditions visées à l’art. 31.
-Art. 31
 
-Cas individuels d’une extrême gravité
-(art. 30, al. 1, let. b, 50, al. 1, let. b, et 84, al. 5, LEtr; art. 14 LAsi)
+50
+51
+52
+53
+54
 
-1 Une autorisation de séjour peut être octroyée dans les cas individuels d’extrême
-
-gravité. Lors de l’appréciation, il convient de tenir compte notamment:
-45
-46
-47
-48
-
+Nouvelle teneur selon le ch. II 2 de l’annexe à l’O du 17 juin 2016 sur la nationalité, en
+vigueur depuis le 1er janv. 2018 (RO 2016 2577).
 RS 141.0
 Nouvelle teneur selon le ch. II 2 de l’annexe à l’O du 17 juin 2016 sur la nationalité, en
 vigueur depuis le 1er janv. 2018 (RO 2016 2577).
@@ -935,9 +938,16 @@ Introduit par le ch. I de l’O du 7 déc. 2012, en vigueur depuis le 1er fév. 
 13
 
 142.201
+Art. 31
 
 Migration
 
+Cas individuels d’une extrême gravité
+(art. 30, al. 1, let. b, 50, al. 1, let. b, et 84, al. 5, LEtr; art. 14 LAsi)
+
+1 Une autorisation de séjour peut être octroyée dans les cas individuels d’extrême
+
+gravité. Lors de l’appréciation, il convient de tenir compte notamment:
 a.
 
 de l’intégration du requérant;
@@ -1007,6 +1017,9 @@ Intérêts publics majeurs
 
 en vue de préserver des intérêts publics majeurs. Lors de l’appréciation, il convient
 notamment de tenir compte:
+
+14
+
 a.
 
 des intérêts culturels importants;
@@ -1023,47 +1036,49 @@ d.
 
 de la nécessité de la présence d’un étranger dans une procédure pénale.
 
+Admission, séjour et exercice d’une activité lucrative. O
+
+142.201
+
 2 L’exercice d’une activité lucrative peut être autorisé lors de l’admission confor-
 
 mément à l’al. 1, let. a et b, si les conditions prévues à l’art. 31, al. 3 ou 4, sont
 remplies.
-
-14
-
-Admission, séjour et exercice d’une activité lucrative. O
-
 Art. 33
-
-142.201
 
 Enfants placés
 (art. 30, al. 1, let. c, LEtr)
 
-Des autorisations de séjour peuvent être accordées à des enfants placés si les conditions auxquelles le code civil49 soumet l’accueil de ces enfants sont remplies.
-Art. 3450
+Des autorisations de séjour peuvent être accordées à des enfants placés si les conditions auxquelles le code civil55 soumet l’accueil de ces enfants sont remplies.
+Art. 3456
 Art. 35
 
 Délai de rétablissement et de réflexion pour les victimes et les
-témoins de la traite d’êtres humains51
+témoins de la traite d’êtres humains57
 (art. 30, al. 1, let. e, LEtr)
 
 1 S’il y a lieu de croire qu’un étranger dont le séjour dans notre pays n’est pas régu-
 
-lier est une victime ou un témoin de la traite d’êtres humains, l’autorité cantonale
-compétente en matière d’étrangers (art. 88, al. 1) lui accorde un délai de rétablissement et de réflexion, pendant lequel la personne concernée peut se reposer et doit
-décider si elle est disposée à poursuivre sa collaboration avec les autorités. Pendant
-ce délai, aucune mesure d’exécution relevant du droit des étrangers n’est appliquée.
-La durée du délai de rétablissement et de réflexion fixée par l’autorité cantonale
-dépend du cas particulier, mais comprend 30 jours au moins.52
-
+lier est une victime ou un témoin de la traite d’êtres humains, l’autorité migratoire
+cantonale (art. 88, al. 1) lui accorde un délai de rétablissement et de réflexion, pendant lequel la personne concernée peut se reposer et doit décider si elle est disposée
+à poursuivre sa collaboration avec les autorités. Pendant ce délai, aucune mesure
+d’exécution relevant du droit des étrangers n’est appliquée. La durée du délai de
+rétablissement et de réflexion fixée par l’autorité cantonale dépend du cas particulier, mais comprend 30 jours au moins.58
 2 Le délai de rétablissement et de réflexion prend fin avant l’échéance si la personne
 
 concernée se déclare disposée à coopérer avec les autorités compétentes et si elle
-confirme qu’elle a coupé tous les liens avec les auteurs présumés.53
-
+confirme qu’elle a coupé tous les liens avec les auteurs présumés.59
 3 Le délai de rétablissement et de réflexion échoit par ailleurs lorsque la personne
 
-concernée:54
+concernée:60
+
+55
+56
+57
+58
+59
+60
+
 a.
 
 déclare qu’elle n’est pas prête à coopérer avec les autorités;
@@ -1081,22 +1096,6 @@ d.
 
 menace gravement la sécurité et l’ordre publics.
 
-Art. 36
-
-Séjour de victimes et de témoins de la traite d’êtres humains
-(art. 30, al. 1, let. e, LEtr)
-
-1 Lorsque la présence de la victime ou du témoin est encore requise, les autorités
-
-compétentes pour les recherches policières ou pour la procédure judiciaire en infor-
-
-49
-50
-51
-52
-53
-54
-
 RS 210
 Abrogé par le ch. I de l’O du 22 oct. 2014, avec effet au 1er janv. 2016 (RO 2014 3541).
 Nouvelle teneur selon le ch. 2 de l’annexe à l’O du 7 nov. 2012 sur la protection extraprocédurale des témoins, en vigueur depuis le 1er janv. 2013 (RO 2012 6731).
@@ -1107,17 +1106,24 @@ Nouvelle teneur selon le ch. 2 de l’annexe à l’O du 7 nov. 2012 sur la prot
 15
 
 142.201
+Art. 36
 
 Migration
 
-ment l’autorité cantonale compétente en matière d’étrangers (art. 88, al. 1), en en
-précisant la durée, avant le terme du délai de réflexion (art. 35).
+Séjour de victimes et de témoins de la traite d’êtres humains
+(art. 30, al. 1, let. e, LEtr)
+
+1 Lorsque la présence de la victime ou du témoin est encore requise, les autorités
+
+compétentes pour les recherches policières ou pour la procédure judiciaire en informent l’autorité migratoire cantonale (art. 88, al. 1), en en précisant la durée, avant le
+terme du délai de réflexion (art. 35).
 2 L’autorité compétente en matière d’étrangers du canton dans lequel l’infraction a
 
 été commise délivre une autorisation de séjour de courte durée pour la durée probable de l’enquête policière ou de la procédure judiciaire. Si des enquêtes policières
 sont menées dans plusieurs cantons, c’est le dernier canton dans lequel la personne a
-séjourné qui délivre l’autorisation de séjour de courte durée.55
+séjourné qui délivre l’autorisation de séjour de courte durée.61
 3 En vertu des motifs mentionnés à l’art. 35, al. 3, l’autorisation peut être révoquée
+
 ou ne pas être prolongée.
 4 L’exercice d’une activité lucrative peut être autorisé si:
 
@@ -1137,13 +1143,12 @@ le logement du requérant est approprié (art. 24 LEtr).
 
 expiré ou lorsque son séjour n’est plus requis pour les besoins de l’enquête et de la
 procédure judiciaire.
-
 6 Une prolongation du séjour peut être autorisée en présence d’un cas individuel
 
 d’une extrême gravité (art. 31). Il y a lieu de tenir compte de la situation particulière
 des victimes ou des témoins de la traite d’êtres humains. L’octroi d’une admission
 provisoire (art. 83 LEtr) est réservé.
-Art. 36a56
+Art. 36a62
 
 Séjour d’étrangers dans le cadre de la protection extraprocédurale
 des témoins
@@ -1155,22 +1160,17 @@ extraprocédurale des témoins:
 a.
 
 en cas de décision exécutoire de mise en place d’un programme de protection des témoins selon l’art. 8 de la loi fédérale du 23 décembre 2011 sur la
-protection extraprocédurale des témoins (LTém)57; ou
+protection extraprocédurale des témoins (LTém)63; ou
 
 b.
 
 en cas de convention de prise en charge d’un étranger à protéger conformément à l’art. 28 LTém.
 
 2 L’autorité compétente en matière d’étrangers du canton dans lequel la personne à
-protéger est placée est responsable de l’octroi des autorisations de séjour aux étrangers dans le cadre de la protection extraprocédurale des témoins. L’octroi se fait en
-accord avec le Service de protection des témoins.
-3 L’exercice
 
-d’une activité lucrative peut être autorisée si les conditions selon
-l’art. 31, al. 3 ou 4, sont remplies.
-55
-56
-57
+protéger est placée est responsable de l’octroi des autorisations de séjour aux étran61
+62
+63
 
 16
 
@@ -1181,9 +1181,15 @@ RS 312.2
 
 Admission, séjour et exercice d’une activité lucrative. O
 
-Art. 37
-
 142.201
+
+gers dans le cadre de la protection extraprocédurale des témoins. L’octroi se fait en
+accord avec le Service de protection des témoins.
+3 L’exercice
+
+d’une activité lucrative peut être autorisée si les conditions selon
+l’art. 31, al. 3 ou 4, sont remplies.
+Art. 37
 
 Projets d’aide et de développement
 (art. 30, al. 1, let. f, LEtr)
@@ -1208,13 +1214,12 @@ le logement du requérant est approprié (art. 24 LEtr).
 
 Art. 38
 
-Formation et perfectionnement avec activité accessoire
-(art. 30, al. 1, let. g, LEtr)
+Formation et formation continue avec activité accessoire
+(art. 30, al. 1, let. g, LEtr)64
 
-1 Les étrangers qui suivent en Suisse une formation ou un perfectionnement dans
-
+Les étrangers qui suivent en Suisse une formation ou une formation continue dans
 une haute école ou une haute école spécialisée peuvent être autorisés à exercer une
-activité accessoire au plus tôt six mois après le début de la formation si:
+activité accessoire au plus tôt six mois après le début de la formation si:65
 a.
 
 la direction de l’école certifie que cette activité est compatible avec la formation et n’en retarde pas la fin;
@@ -1237,6 +1242,10 @@ Formation avec stage obligatoire
 (art. 30, al. 1, let. g, LEtr)
 
 Les étrangers qui suivent en Suisse une formation à plein temps peuvent être autorisés à exercer une activité lucrative durant le stage obligatoire si:
+
+64
+65
+
 a.
 
 l’activité ne représente pas plus de la moitié de la durée totale de la formation;
@@ -1253,7 +1262,17 @@ d.
 
 le logement du requérant est approprié (art. 24 LEtr).
 
+Nouvelle teneur selon le ch. I de l’O du 8 déc. 2017, en vigueur depuis le 1er juil. 2018
+(RO 2018 741).
+Nouvelle teneur selon le ch. I de l’O du 8 déc. 2017, en vigueur depuis le 1er juil. 2018
+(RO 2018 741).
+
+17
+
+142.201
 Art. 40
+
+Migration
 
 Activité lucrative pendant une formation postgrade dans une
 université ou une haute école spécialisée
@@ -1269,11 +1288,6 @@ il existe une demande d’un employeur (art. 18, let. b, LEtr);
 b.
 
 les conditions de rémunération et de travail sont remplies (art. 22 LEtr).
-17
-
-142.201
-
-Migration
 
 2 L’activité lucrative ne doit pas entraver la formation postgrade.
 
@@ -1317,12 +1331,10 @@ Stagiaires
 1 La procédure et l’octroi d’autorisations sont fixés dans les accords concernant les
 
 stagiaires et les arrangements bilatéraux entre administrations.
-
 2 Le SEM peut octroyer des autorisations de séjour pour un stage de 18 mois au
 
 maximum, en imputant ces autorisations sur les nombres maximums fixés dans les
 accords concernant les stagiaires.
-
 3 Les autorisations de stagiaires peuvent être prolongées, sur décision du SEM, dans
 
 les limites de la durée de séjour maximale de 18 mois.
@@ -1335,14 +1347,17 @@ particulières
 1 Les conditions d’admission fixées par la LEtr ne sont pas applicables aux étrangers
 
 suivants, tant qu’ils exercent leur fonction:
+a.
 
 18
-
-a.
 
 les membres de missions diplomatiques et permanentes ainsi que de postes
 consulaires, titulaires d’une carte de légitimation du Département fédéral des
 affaires étrangères (DFAE);
+
+Admission, séjour et exercice d’une activité lucrative. O
+
+142.201
 
 b.
 
@@ -1357,10 +1372,6 @@ d.
 
 le personnel privé au service des personnes désignées aux let. a à c, titulaire
 d’une carte de légitimation du DFAE;
-
-Admission, séjour et exercice d’une activité lucrative. O
-
-142.201
 
 e.
 
@@ -1419,6 +1430,12 @@ c.
 
 le personnel travaillant pour ces organisations, titulaire d’une carte de légitimation du DFAE.
 
+19
+
+142.201
+
+Migration
+
 Art. 45
 
 Activité lucrative des membres de la famille des personnes exerçant
@@ -1428,14 +1445,7 @@ des fonctions internationales particulières
 1 Le conjoint ou le partenaire (art. 43, al. 2) et les enfants des personnes visées à
 
 l’art. 43, al. 1, let. a et b, admis avant l’âge de 21 ans sont autorisés à exercer une
-
-19
-
-142.201
-
-Migration
-
-activité lucrative s’ils présentent un contrat de travail ou une offre de travail formelle. Ils reçoivent un titre de séjour particulier.58
+activité lucrative s’ils présentent un contrat de travail ou une offre de travail formelle. Ils reçoivent un titre de séjour particulier.66
 2 Le conjoint ou le partenaire (art. 43, al. 3) et les enfants des personnes visées à
 
 l’art. 43, al. 1, let. c, admis au titre du regroupement familial avant l’âge de 21 ans
@@ -1469,7 +1479,7 @@ e.
 
 le logement du requérant est approprié (art. 24 LEtr).
 
-Art. 4759
+Art. 4767
 Art. 48
 
 Personnes au pair
@@ -1478,17 +1488,18 @@ Personnes au pair
 1 Les personnes au pair peuvent obtenir des autorisations de séjour de courte durée
 
 si:
-a.
 
-58
-59
-60
+66
+67
+68
 
 20
 
+a.
+
 elles sont placées par une organisation autorisée à placer des employés au
 sens de la loi du 6 octobre 1989 sur le service de l’emploi et la location de
-services60;
+services68;
 
 b.
 
@@ -1502,6 +1513,15 @@ d.
 
 elles suivent un cours de la langue nationale parlée dans leur lieu de séjour;
 
+Nouvelle teneur selon le ch. I de l’O du 23 nov. 2011, en vigueur depuis le 1er janv. 2012
+(RO 2011 5855).
+Abrogé par le ch. I de l’O du 3 déc. 2010, avec effet au 1er janv. 2011 (RO 2010 5959).
+RS 823.11
+
+Admission, séjour et exercice d’une activité lucrative. O
+
+142.201
+
 e.
 
 leur activité n’excède pas 30 heures par semaine et si elles disposent d’une
@@ -1512,16 +1532,7 @@ f.
 leur activité comprend des travaux ménagers simples et la garde des enfants,
 tâches pour lesquelles elles sont rémunérées de manière appropriée;
 
-Nouvelle teneur selon le ch. I de l’O du 23 nov. 2011, en vigueur depuis le 1er janv. 2012
-(RO 2011 5855).
-Abrogé par le ch. I de l’O du 3 déc. 2010, avec effet au 1er janv. 2011 (RO 2010 5959).
-RS 823.11
-
-Admission, séjour et exercice d’une activité lucrative. O
-
 g.
-
-142.201
 
 elles habitent chez leur famille d’accueil et disposent de leur propre
 chambre.
@@ -1544,7 +1555,7 @@ si leur précédent séjour en Suisse a duré cinq ans au moins et n’était pa
 
 b.
 
-si leur libre départ de Suisse ne remonte pas à plus de deux ans.61
+si leur libre départ de Suisse ne remonte pas à plus de deux ans.69
 
 2 L’exercice d’une activité salariée peut être autorisé si:
 
@@ -1562,17 +1573,22 @@ le logement du requérant est approprié (art. 24 LEtr).
 
 Art. 50
 
-Réadmission après un séjour à l’étranger à des fins professionnelles
-ou de formation
+Réadmission après un séjour à l'étranger à des fins professionnelles
+ou de formation continue70
 (art. 30, al. 1, let. k, LEtr)
 
 Les étrangers qui ont séjourné provisoirement à l’étranger pour le compte de leur
-employeur ou à des fins de perfectionnement professionnel pour une durée de quatre
-ans au maximum peuvent obtenir une autorisation de séjour si:
+employeur ou à des fins de formation professionnelle continue pour une durée de
+quatre ans au maximum peuvent obtenir une autorisation de séjour si:71
+
+69
+70
+71
+
 a.
 
-l’autorité cantonale compétente en matière d’étrangers (art. 88, al. 1) leur a
-donné, avant le départ, l’assurance qu’ils pourraient revenir en Suisse;
+l’autorité migratoire cantonale (art. 88, al. 1) leur a donné, avant le départ,
+l’assurance qu’ils pourraient revenir en Suisse;
 
 b.
 
@@ -1586,7 +1602,19 @@ d.
 
 le logement du requérant est approprié (art. 24 LEtr).
 
+Nouvelle teneur selon le ch. I de l’O du 12 déc. 2008, en vigueur depuis le 1er janv. 2009
+(RO 2008 6273).
+Nouvelle teneur selon le ch. I de l’O du 8 déc. 2017, en vigueur depuis le 1er juil. 2018
+(RO 2018 741).
+Nouvelle teneur selon le ch. I de l’O du 8 déc. 2017, en vigueur depuis le 1er juil. 2018
+(RO 2018 741).
+
+21
+
+142.201
 Art. 51
+
+Migration
 
 Réadmission suite au service militaire à l’étranger
 (art. 30, al. 1, let. k, LEtr)
@@ -1594,9 +1622,6 @@ Réadmission suite au service militaire à l’étranger
 Les étrangers qui ont interrompu leur activité professionnelle pour accomplir à
 l’étranger leur service militaire obligatoire peuvent obtenir une autorisation de
 séjour ou de courte durée si:
-
-61
-
 a.
 
 ils sont partis au plus tôt deux mois avant le début du service et s’ils reviennent au plus tard trois mois après la fin du service;
@@ -1604,15 +1629,6 @@ ils sont partis au plus tôt deux mois avant le début du service et s’ils rev
 b.
 
 il existe une demande d’un employeur (art. 18, let. b, LEtr);
-
-Nouvelle teneur selon le ch. I de l’O du 12 déc. 2008, en vigueur depuis le 1er janv. 2009
-(RO 2008 6273).
-
-21
-
-142.201
-
-Migration
 
 c.
 
@@ -1647,13 +1663,13 @@ d.
 
 l’ordre de priorité est respecté (art. 21 LEtr);
 
-e.62 ils ne font pas l’objet d’une décision exécutoire d’expulsion au sens des
-art. 66a ou 66abis du code pénal63 ou 49a ou 49abis du code pénal militaire
-du 13 juin 192764.
+e.72 ils ne font pas l’objet d’une décision exécutoire d’expulsion au sens des
+art. 66a ou 66abis du code pénal73 ou 49a ou 49abis du code pénal militaire
+du 13 juin 192774.
 2 Les requérants d’asile qui participent à un programme d’occupation (art. 43 LAsi)
-sont soumis aux conditions fixées dans le programme d’occupation en question.
 
-Art. 5365
+sont soumis aux conditions fixées dans le programme d’occupation en question.
+Art. 5375
 
 Etrangers admis à titre provisoire et personnes à protéger
 (art. 30, al. 1, let. l, LEtr)
@@ -1662,6 +1678,14 @@ Etrangers admis à titre provisoire et personnes à protéger
 
 (art. 75 LAsi) peuvent être autorisés à exercer temporairement une activité lucrative
 salariée si:
+
+72
+73
+74
+75
+
+22
+
 a.
 
 une demande a été déposée par un employeur (art. 18, let. b, LEtr);
@@ -1669,22 +1693,6 @@ une demande a été déposée par un employeur (art. 18, let. b, LEtr);
 b.
 
 les conditions de rémunération et de travail sont remplies (art. 22 LEtr).
-
-2 Les étrangers admis à titre provisoire (art. 85 LEtr) et les personnes à protéger
-
-(art. 75 LAsi) qui participent à un programme d’occupation au sens de l’art. 43 LAsi
-sont soumis aux conditions fixées dans ce programme.
-3 Les étrangers admis à titre provisoire peuvent être autorisés à exercer une activité
-
-lucrative indépendante si les conditions financières et les exigences relatives à
-l’exploitation de l’entreprise sont remplies (art. 19, let. b, LEtr).
-
-62
-63
-64
-65
-
-22
 
 Introduite par le ch. I 1 de l’O du 1er fév. 2017 sur la mise en oeuvre de l’expulsion
 pénale, en vigueur depuis le 1er mars 2017 (RO 2017 563).
@@ -1695,9 +1703,17 @@ Nouvelle teneur selon le ch. I de l’O du 4 déc. 2009, en vigueur depuis le 1e
 
 Admission, séjour et exercice d’une activité lucrative. O
 
-Section 5
-
 142.201
+
+2 Les étrangers admis à titre provisoire (art. 85 LEtr) et les personnes à protéger
+(art. 75 LAsi) qui participent à un programme d’occupation au sens de l’art. 43 LAsi
+sont soumis aux conditions fixées dans ce programme.
+3 Les étrangers admis à titre provisoire peuvent être autorisés à exercer une activité
+
+lucrative indépendante si les conditions financières et les exigences relatives à
+l’exploitation de l’entreprise sont remplies (art. 19, let. b, LEtr).
+
+Section 5
 
 Changement de but de séjour
 
@@ -1729,14 +1745,26 @@ Renouvellement
 
 nouvelle fois qu’après une interruption d’une année (art. 32, al. 4, LEtr). Des exceptions sont possibles dans des cas dûment motivés lorsqu’il s’agit par exemple d’une
 activité annuelle périodique. L’al. 2 demeure réservé.
+2 L’étranger doit, entre deux autorisations de courte durée de quatre mois au maxi-
 
-2 L’étranger doit, entre deux autorisations de courte durée de quatre mois au maximum (art. 19, al. 4, let. a), séjourner au moins deux mois à l’étranger.
+mum (art. 19, al. 4, let. a), séjourner au moins deux mois à l’étranger.
 3 Un étranger ne peut recevoir qu’une seule fois une autorisation de séjour de courte
-durée pour un séjour au pair (art. 48), pour une formation ou un perfectionnement
-(art. 23 et 24) ou pour un stage (art. 42). Des exceptions sont possibles dans des cas
-dûment motivés.
 
+durée pour un séjour au pair (art. 48), pour une formation ou une formation continue
+(art. 23 et 24) ou pour un stage (art. 42). Des exceptions sont possibles dans des cas
+dûment motivés.76
+
+76
+
+Nouvelle teneur selon le ch. I de l’O du 8 déc. 2017, en vigueur depuis le 1er juil. 2018
+(RO 2018 741).
+
+23
+
+142.201
 Art. 57
+
+Migration
 
 Succession d’autorisations
 
@@ -1752,19 +1780,9 @@ b.
 les autorisations de séjour de courte durée de plus de quatre mois (art. 19,
 al. 1);
 
-c.66 les autorisations de séjour de courte durée de huit mois au maximum (art. 19,
+c.77 les autorisations de séjour de courte durée de huit mois au maximum (art. 19,
 al. 4, let. b);
-66
-
-Nouvelle teneur selon le ch. I de l’O du 22 oct. 2014, en vigueur depuis le 1er janv. 2016
-(RO 2014 3541).
-
-23
-
-142.201
 d.
-
-Migration
 
 les autorisations de séjour de courte durée pour stagiaires (art. 42).
 
@@ -1797,11 +1815,19 @@ Demande de prolongation de l’autorisation de séjour
 l’autorisation de séjour. Une prolongation est possible au plus tôt trois mois avant
 l’expiration de la durée de validité. Des exceptions sont possibles dans des cas
 dûment motivés.
-
 2 Lorsque la personne concernée a déposé une demande de prolongation, elle est
 
 autorisée à séjourner en Suisse pendant la procédure, pour autant qu’aucune autre
 décision n’ait été rendue.
+
+77
+
+24
+
+Nouvelle teneur selon le ch. I de l’O du 22 oct. 2014, en vigueur depuis le 1er janv. 2016
+(RO 2014 3541).
+
+Admission, séjour et exercice d’une activité lucrative. O
 
 Section 3
 
@@ -1810,6 +1836,9 @@ Autorisations d’établissement
 Art. 60
 
 Octroi de l’autorisation d’établissement
+
+142.201
+
 (art. 34, al. 2, et 96 LEtr)
 
 Avant d’octroyer une autorisation d’établissement, il convient d’examiner quel a été
@@ -1823,14 +1852,7 @@ Octroi anticipé de l’autorisation d’établissement
 L’autorisation d’établissement peut être octroyée de manière anticipée lorsque le
 requérant a déjà été titulaire d’une telle autorisation pendant dix ans au moins et que
 son séjour à l’étranger n’a pas duré plus de six ans.
-
-24
-
-Admission, séjour et exercice d’une activité lucrative. O
-
 Art. 62
-
-142.201
 
 Octroi de l’autorisation d’établissement en cas d’intégration réussie
 (art. 34, al. 4, LEtr)
@@ -1847,7 +1869,7 @@ b.
 
 dispose de connaissances de la langue nationale parlée au lieu de domicile
 équivalant au moins au niveau de référence A2 du Cadre européen commun
-de référence pour les langues publié par le Conseil de l’Europe67; les connaissances d’une autre langue nationale peuvent également être prises en
+de référence pour les langues publié par le Conseil de l’Europe78; les connaissances d’une autre langue nationale peuvent également être prises en
 compte dans des cas dûment motivés;
 
 c.
@@ -1857,15 +1879,30 @@ manifeste sa volonté de participer à la vie économique et de se former.
 2 L’examen de la demande d’octroi anticipé de l’autorisation d’établissement tient
 
 compte du degré d’intégration des membres de la famille âgés de plus de douze ans.
-Art. 6368
+Art. 6379
 
 Demande de prolongation de la validité du titre de séjour pour
 l’autorisation d’établissement
 (art. 41, al. 3, LEtr)
 
 Le titre de séjour des personnes titulaires d’une autorisation d’établissement doit être
-présenté ou remis pour prolongation à l’autorité cantonale compétente en matière
-d’étrangers (art. 88, al. 1) au plus tard quatorze jours avant son expiration. La prolongation est accordée au plus tôt trois mois avant la date d’échéance. Des exceptions sont possibles dans des cas dûment motivés.
+présenté ou remis pour prolongation à l’autorité migratoire cantonale (art. 88, al. 1)
+au plus tard quatorze jours avant son expiration. La prolongation est accordée au
+plus tôt trois mois avant la date d’échéance. Des exceptions sont possibles dans des
+cas dûment motivés.
+
+78
+79
+
+www.coe.int/T/DG4/Portfolio/?L=E&M=/main_pages/levels.html
+Nouvelle teneur selon le ch. I de l’O du 12 déc. 2008, en vigueur depuis le 1er janv. 2009
+(RO 2008 6273).
+
+25
+
+142.201
+
+Migration
 
 Section 4
 Requérants d’asile, personnes admises à titre provisoire, personnes à
@@ -1893,19 +1930,7 @@ les conditions relevant du droit d’asile (art. 43, al. 1 à 3, LAsi), sont rem
 2 Les personnes admises à titre provisoire et les personnes à protéger (art. 53) peu-
 
 vent être autorisées à changer d’emploi lorsque les dispositions relatives à la rémunération et au travail (art. 22 LEtr) sont respectées.
-67
-68
-
-www.coe.int/T/DG4/Portfolio/?L=E&M=/main_pages/levels.html
-Nouvelle teneur selon le ch. I de l’O du 12 déc. 2008, en vigueur depuis le 1er janv. 2009
-(RO 2008 6273).
-
-25
-
-142.201
 Art. 65
-
-Migration
 
 Réfugiés exerçant une activité lucrative
 
@@ -1937,55 +1962,47 @@ sement n’ont pas besoin d’une autorisation pour effectuer un séjour tempora
 trois mois au maximum par année civile dans un autre canton, ni de déclarer leur
 arrivée (art. 37, al. 4, LEtr). La réglementation relative au séjour hebdomadaire hors
 du domicile se fonde sur l’art. 16.
+
+26
+
+Admission, séjour et exercice d’une activité lucrative. O
+
 Art. 68
 
-Séjour sans changement de canton69
+142.201
+
+Séjour sans changement de canton80
 
 1 Si l’étranger séjourne hors du canton qui lui a octroyé l’autorisation pour suivre un
-
 traitement médical (par exemple dans un hôpital, un établissement de soin ou un
 sanatorium), il ne sera pas réputé avoir changé de canton, et ce indépendamment de
 la durée du séjour.
 2 Il en va de même pour l’étranger qui, en application de l’art. 36, al. 2, obtient une
 
 autorisation de séjour de courte durée pour la durée probable de l’enquête policière
-ou de la procédure judiciaire et séjourne hors du canton qui lui a octroyé l’autorisation.70
+ou de la procédure judiciaire et séjourne hors du canton qui lui a octroyé l’autorisation.81
 Art. 69
 
 Compétence en cas de tutelle
 
 Le canton dans lequel se trouve le siège de l’autorité tutélaire responsable est compétent en matière de réglementation relevant du droit des étrangers pour les étrangers placés sous tutelle.
-
-69
-70
-
-26
-
-Nouvelle teneur selon le ch. 2 de l’annexe à l’O du 7 nov. 2012 sur la protection extraprocédurale des témoins, en vigueur depuis le 1er janv. 2013 (RO 2012 6731).
-Introduit par le ch. 2 de l’annexe à l’O du 7 nov. 2012 sur la protection extraprocédurale
-des témoins, en vigueur depuis le 1er janv. 2013 (RO 2012 6731).
-
-Admission, séjour et exercice d’une activité lucrative. O
-
 Art. 70
-
-142.201
 
 Exécution pénale, exécution des mesures et placement de droit civil
 
 1 Si un étranger est en détention préventive ou placé dans un établissement péniten-
 
 tiaire, ou s’il doit exécuter des mesures de manière stationnaire ou ambulatoire au
-sens des art. 59 à 61, 63 ou 64 du code pénal71 ou être interné dans une institution au
-sens de l’art. 397a du code civil72, sise dans le canton qui lui a octroyé l’autorisation
+sens des art. 59 à 61, 63 ou 64 du code pénal82 ou être interné dans une institution au
+sens de l’art. 397a du code civil83, sise dans le canton qui lui a octroyé l’autorisation
 ou dans un autre canton, l’autorisation qu’il a possédée jusqu’alors demeure valable
 jusqu’à sa libération.
-
 2 Les conditions de séjour doivent être une nouvelle fois fixées au plus tard au
+
 moment de sa libération, conditionnelle ou non, de l’exécution pénale, de l’exécution des mesures ou du placement. Si un transfèrement de la personne dans son Etat
 d’origine pour y purger une peine pénale est envisagé, une décision doit immédiatement être prise au sujet de ses conditions de séjour.
 
-Chapitre 573 Titre de séjour
+Chapitre 584 Titre de séjour
 Art. 71
 
 Titres de séjour découlant de l’art. 41, al. 1, LEtr
@@ -1994,6 +2011,25 @@ Titres de séjour découlant de l’art. 41, al. 1, LEtr
 
 l’art. 41, al. 1, LEtr. Ces titres de séjour attestent une autorisation de séjour de courte
 durée (permis L), une autorisation de séjour (permis B) ou une autorisation d’établissement (permis C).
+80
+81
+82
+83
+84
+
+Nouvelle teneur selon le ch. 2 de l’annexe à l’O du 7 nov. 2012 sur la protection extraprocédurale des témoins, en vigueur depuis le 1er janv. 2013 (RO 2012 6731).
+Introduit par le ch. 2 de l’annexe à l’O du 7 nov. 2012 sur la protection extraprocédurale
+des témoins, en vigueur depuis le 1er janv. 2013 (RO 2012 6731).
+RS 311.0
+RS 210
+Nouvelle teneur selon le ch. I de l’O du 17 déc. 2010, en vigueur depuis le 24 janv. 2011
+(RO 2011 99).
+
+27
+
+142.201
+
+Migration
 
 2 Les étrangers soumis à autorisation exerçant une activité lucrative de quatre mois
 
@@ -2003,17 +2039,12 @@ d’entrée sur le territoire en lieu et place d’un titre de séjour.
 
 artistes et musiciens avec des engagements mensuels (art. 19, al. 4, let. b) reçoivent
 une attestation de travail et, si la durée des engagements dépasse trois mois, un titre
-de séjour.74
+de séjour.85
 Art. 71a
 
 Autres titres de séjour
 
 1 Les personnes suivantes reçoivent un titre spécifique relatif à leur statut particulier:
-
-71
-72
-73
-74
 
 a.
 
@@ -2026,18 +2057,6 @@ le demandeur d’asile pour la durée de la procédure d’asile (permis N) conf
 c.
 
 la personne admise provisoirement jusqu’à la levée de cette mesure (permis F) conformément à l’art. 41, al. 2, LEtr;
-RS 311.0
-RS 210
-Nouvelle teneur selon le ch. I de l’O du 17 déc. 2010, en vigueur depuis le 24 janv. 2011
-(RO 2011 99).
-Nouvelle teneur selon le ch. I de l’O du 22 oct. 2014, en vigueur depuis le 1er janv. 2016
-(RO 2014 3541).
-
-27
-
-142.201
-
-Migration
 
 d.
 
@@ -2049,7 +2068,7 @@ e.
 la personne qui accompagne la personne citée à l’al. 2 et qui:
 1. bénéficie de privilèges, d’immunités et de facilités,
 2. a un accès facilité au marché du travail suisse en vertu de l’art. 22 de
-l’ordonnance du 7 décembre 2007 sur l’Etat hôte (OLEH)75 et
+l’ordonnance du 7 décembre 2007 sur l’Etat hôte (OLEH)86 et
 3. exerce effectivement une activité économique sur le marché du travail
 suisse (permis Ci).
 
@@ -2063,12 +2082,19 @@ Titre de séjour non biométrique
 1 Les cantons délivrent selon les directives du SEM un titre de séjour non biomé-
 
 trique aux personnes suivantes:
+
+85
+86
+87
+
+28
+
 a.
 
 aux ressortissants des Etats membres de l’AELE et aux ressortissants des
 Etats parties à l’accord du 21 juin 1999 entre la Confédération suisse, d’une
 part, et la Communauté européenne et ses Etats membres, d’autre part, sur la
-libre circulation des personnes (ALCP)76;
+libre circulation des personnes (ALCP)87;
 
 b.
 
@@ -2076,12 +2102,22 @@ aux travailleurs détachés en Suisse pour une durée supérieure à 90 jours
 ouvrables sur une année civile par une entreprise établie dans un Etat
 membre de l’AELE ou un Etat partie à l’ALCP;
 
+Nouvelle teneur selon le ch. I de l’O du 22 oct. 2014, en vigueur depuis le 1er janv. 2016
+(RO 2014 3541).
+RS 192.121
+RS 0.142.112.681
+
+Admission, séjour et exercice d’une activité lucrative. O
+
 c.
 
-aux personnes visées à l’art. 71a, al. 1.77
+142.201
+
+aux personnes visées à l’art. 71a, al. 1.88
 
 2 La carte de légitimation délivrée par le DFAE aux personnes bénéficiaires de
-privilèges, d’immunités et de facilités conformément à l’art. 17, al. 1, OLEH78 est un
+
+privilèges, d’immunités et de facilités conformément à l’art. 17, al. 1, OLEH89 est un
 titre de séjour non biométrique.
 3 Un titre de séjour non biométrique peut prendre la forme:
 
@@ -2097,39 +2133,17 @@ Art. 71c
 
 Titre de séjour biométrique
 
-Conformément au règlement (CE) no 1030/200279, le titre de séjour biométrique est
+Conformément au règlement (CE) no 1030/200290, le titre de séjour biométrique est
 équipé d’une puce contenant une image du visage, deux empreintes digitales et les
 données du titulaire inscrites dans la zone lisible par la machine.
-
-75
-76
-77
-78
-79
-
-28
-
-RS 192.121
-RS 0.142.112.681
-Nouvelle teneur selon le ch. I de l’O du 13 nov. 2013, en vigueur depuis le 1er déc. 2013
-(RO 2013 3683).
-RS 192.121
-R (CE) no 1030/2002 du Conseil du 13 juin 2002 établissant un modèle uniforme de titre
-de séjour pour les ressortissants de pays tiers, JO L 157 du 15.6.2002, p. 1; modifié en
-dernier lieu par le R (CE) no 380/2008, JO L 115 du 29.4.2008, p. 1.
-
-Admission, séjour et exercice d’une activité lucrative. O
-
-Art. 71d80
-
-142.201
+Art. 71d91
 
 Destinataires du titre de séjour biométrique
 
 1 Les ressortissants d’un Etat non membre de l’UE ou de l’AELE reçoivent un titre
 
 de séjour biométrique, à l’exception des travailleurs détachés pour une durée supérieure à 90 jours ouvrables sur une année civile par une entreprise établie dans un
-Etat membre de l’AELE ou dans un Etat partie à l’ALCP81 et des personnes visées à
+Etat membre de l’AELE ou dans un Etat partie à l’ALCP92 et des personnes visées à
 l’art. 71a, al. 1.
 2 Les ressortissants d’un Etat membre de l’UE mais non partie à l’ALCP reçoivent
 
@@ -2145,15 +2159,40 @@ d’un citoyen UE/AELE».
 5 Un ressortissant au sens de l’al. 4 qui obtient un droit de demeurer en vertu de
 
 l’annexe I, art. 4, ALCP ou de l’annexe K, appendice 1, art. 4, de la Convention du
-4 janvier 1960 instituant l’Association européenne de libre-échange (AELE)82 reçoit
+4 janvier 1960 instituant l’Association européenne de libre-échange (AELE)93 reçoit
 un titre de séjour biométrique avec la mention «droit personnel de demeurer» en sus
+88
+89
+90
+
+91
+92
+93
+
+Nouvelle teneur selon le ch. I de l’O du 13 nov. 2013, en vigueur depuis le 1er déc. 2013
+(RO 2013 3683).
+RS 192.121
+R (CE) no 1030/2002 du Conseil du 13 juin 2002 établissant un modèle uniforme de titre
+de séjour pour les ressortissants de pays tiers, JO L 157 du 15.6.2002, p. 1; modifié en
+dernier lieu par le R (CE) no 380/2008, JO L 115 du 29.4.2008, p. 1.
+Nouvelle teneur selon le ch. I de l’O du 13 nov. 2013, en vigueur depuis le 1er déc. 2013
+(RO 2013 3683).
+RS 0.142.112.681
+RS 0.632.31
+
+29
+
+142.201
+
+Migration
+
 de la mention «membre de la famille d’un citoyen UE/AELE». En cas de décès du
 ressortissant d’un Etat membre de l’UE ou de l’AELE, il reçoit un titre de séjour
 biométrique portant la seule mention «droit personnel de demeurer».
 6 Les ressortissants selon les al. 1 et 4 qui sont titulaires soit d’une carte non biomé-
 
 trique établie après le 12 décembre 2008 selon les prescriptions du règlement (CE)
-no 1030/200283 soit d’un autre document sous forme papier peuvent conserver ceuxci jusqu’à leur échéance.84
+no 1030/200294 soit d’un autre document sous forme papier peuvent conserver ceuxci jusqu’à leur échéance.95
 Art. 71e
 
 Saisie de la photographie, des empreintes digitales et de la signature
@@ -2165,30 +2204,10 @@ séjour.
 2 L’autorité d’établissement du titre de séjour ou l’autorité désignée par le canton
 
 prend une photographie numérique du requérant.
-
 3 Le canton peut autoriser les requérants à fournir une photographie numérique.
+
 L’autorité d’établissement vérifie que la photographie satisfait aux critères de qualité
 requis. Le SEM fixe les critères auxquels la photographie doit satisfaire.
-80
-81
-82
-83
-84
-
-Nouvelle teneur selon le ch. I de l’O du 13 nov. 2013, en vigueur depuis le 1er déc. 2013
-(RO 2013 3683).
-RS 0.142.112.681
-RS 0.632.31
-Cf. note de bas de page relative à l’art. 71c.
-Nouvelle teneur selon le ch. II de l’O du 7 juil. 2016, en vigueur depuis le 1er août 2016
-(RO 2016 2637).
-
-29
-
-142.201
-
-Migration
-
 4 L’autorité d’établissement prend à plat les empreintes digitales des index gauche et
 
 droit du requérant. En cas d’absence de l’index, de qualité insuffisante de l’empreinte ou de blessure au bout du doigt, l’empreinte du majeur est prise en premier
@@ -2215,6 +2234,19 @@ de domicile. Dans ce cas, le requérant doit se présenter personnellement à la
 mités physiques ou psychiques de se présenter personnellement si son identité peut
 être attestée de façon certaine d’une autre manière et si les données nécessaires
 peuvent être obtenues par un autre biais.
+94
+95
+
+30
+
+Cf. note de bas de page relative à l’art. 71c.
+Nouvelle teneur selon le ch. II de l’O du 7 juil. 2016, en vigueur depuis le 1er août 2016
+(RO 2016 2637).
+
+Admission, séjour et exercice d’une activité lucrative. O
+
+142.201
+
 3 Elle peut exiger que le requérant se présente personnellement lors du renouvelle-
 
 ment de son titre de séjour.
@@ -2239,17 +2271,10 @@ Présentation et retrait du titre de séjour
 
 son titre de séjour aux autorités. Si ce n’est pas possible, un délai raisonnable est fixé
 à cette fin.
-
-30
-
-Admission, séjour et exercice d’une activité lucrative. O
-
-142.201
-
 2 L’autorité compétente en matière d’étrangers peut retirer un titre de séjour lorsque
 
 les conditions du séjour ne sont plus remplies.
-Art. 72a85
+Art. 72a96
 
 Lecture des empreintes digitales
 
@@ -2280,7 +2305,18 @@ la constatation de comportements frauduleux ou de nouveaux modes opératoires n�
 3 Il peut conclure des accords internationaux relatifs à la lecture des empreintes
 
 digitales enregistrées dans la puce avec les Etats qui respectent le règlement (CE)
-no 1030/200286 et ses dispositions d’exécution.
+no 1030/200297 et ses dispositions d’exécution.
+96
+
+Nouvelle teneur selon le ch. II de l’O du 7 juil. 2016, en vigueur depuis le 1er août 2016
+(RO 2016 2637).
+
+31
+
+142.201
+
+Migration
+
 4 Le SEM est autorisé à communiquer les droits de lecture pour les empreintes
 
 digitales enregistrées dans la puce:
@@ -2296,7 +2332,7 @@ c.
 
 aux entreprises et aux exploitants désignés en application de l’al. 1.
 
-Chapitre 5a87
+Chapitre 5a98
 Centre chargé de produire le titre de séjour biométrique
 Art. 72b
 
@@ -2305,23 +2341,6 @@ Preuve de la bonne réputation
 1 Pour établir la preuve de la bonne réputation du centre chargé de produire le titre
 
 de séjour biométrique, le SEM peut demander, en plus du contrôle de sécurité des
-
-85
-86
-87
-
-Nouvelle teneur selon le ch. II de l’O du 7 juil. 2016, en vigueur depuis le 1er août 2016
-(RO 2016 2637).
-Cf. note de bas de page relative à l’art. 71c.
-Introduit par le ch. I de l’O du 17 déc. 2010, en vigueur depuis le 24 janv. 2011
-(RO 2011 99).
-
-31
-
-142.201
-
-Migration
-
 personnes, que les personnes physiques ou morales ou leurs organes lui fournissent,
 conformément à l’art. 41b LEtr notamment les documents suivants:
 a.
@@ -2351,6 +2370,7 @@ liste complète des enquêtes pénales et des procédures pénales et civiles de
 dix dernières années.
 
 2 Sont réputées ayants droit économiques et titulaires de parts pouvant exercer une
+
 influence déterminante sur l’entreprise les personnes qui disposent d’une participation directe ou indirecte supérieure à 10 % du capital ou des droits de vote. Lorsqu’il
 estime que cela est nécessaire, le SEM peut aussi réclamer les documents de personnes dont la participation directe ou indirecte est inférieure à 10 % du capital ou
 des droits de vote.
@@ -2362,7 +2382,20 @@ l’étranger au cours des dix dernières années, elle doit fournir les documen
 trique visé à l’art. 41b LEtr vérifie périodiquement de manière autonome la bonne
 réputation des personnes concernées et qu’il confirme qu’elles jouissent d’une bonne
 réputation.
+97
+98
+
+32
+
+Cf. note de bas de page relative à l’art. 71c.
+Introduit par le ch. I de l’O du 17 déc. 2010, en vigueur depuis le 24 janv. 2011
+(RO 2011 99).
+
+Admission, séjour et exercice d’une activité lucrative. O
+
 Art. 72c
+
+142.201
 
 Devoir de production et de contrôle
 
@@ -2370,9 +2403,6 @@ Devoir de production et de contrôle
 
 membres du groupe d’entreprises qu’ils lui fournissent notamment les documents
 suivants:
-
-32
-
 a.
 
 comptes annuels contrôlés;
@@ -2402,14 +2432,10 @@ description des mesures prises en vue d’acquérir, de maintenir à niveau et d
 développer les connaissances spécifiques et les qualifications dans le
 domaine des titres de séjour.
 
-Admission, séjour et exercice d’une activité lucrative. O
-
-142.201
-
 2 Les comptes annuels doivent être contrôlés chaque année par un organe de révision
 
 économiquement et juridiquement indépendant dans le cadre d’une révision ordinaire. Les entreprises agréées en tant qu’expert-réviseur au sens de l’ordonnance du
-22 août 2007 sur la surveillance de la révision88 peuvent exercer la fonction
+22 août 2007 sur la surveillance de la révision99 peuvent exercer la fonction
 d’organe de révision. Pour les sociétés dont le siège se trouve à l’étranger, les exigences étrangères équivalentes sont applicables.
 3 Le centre chargé de produire le titre de séjour biométrique visé à l’art. 41b LEtr
 apporte régulièrement la preuve qu’il respecte et tient à jour le système de gestion de
@@ -2433,9 +2459,20 @@ demandes de regroupement familial pour les enfants de plus de douze ans doivent
 
 délais prévus à l’al. 1 commencent à courir au moment de l’octroi de
 l’autorisation de séjour ou de l’établissement du lien familial.
-3 Passé ce délai, le regroupement familial différé ne peut être autorisé que pour des
 
+3 Passé ce délai, le regroupement familial différé ne peut être autorisé que pour des
 raisons familiales majeures. Si nécessaire, les enfants de plus de quatorze ans sont
+
+99
+
+RS 221.302.3
+
+33
+
+142.201
+
+Migration
+
 entendus. En règle générale, l’audition se déroule dans les locaux de la représentation suisse du lieu de séjour.
 4 Les dispositions prévues aux al. 1 à 3 s’appliquent par analogie aux partenariats
 
@@ -2447,12 +2484,10 @@ Regroupement familial en cas d’admission provisoire
 
 1 Les demandes visant à inclure des membres de la famille dans l’admission provi-
 
-soire doivent être déposées auprès de l’autorité cantonale compétente en matière
-d’étrangers (art. 88, al. 1).
+soire doivent être déposées auprès de l’autorité migratoire cantonale (art. 88, al. 1).
 2 L’autorité cantonale transmet la demande accompagnée de son avis au SEM. Ce
 
 dernier précise si les conditions légales de regroupement familial sont remplies.
-
 3 Si les délais relatifs au regroupement familial prévus à l’art. 85, al. 7, LEtr, sont
 
 respectés, la demande visant à inclure des membres de la famille dans l’admission
@@ -2460,26 +2495,14 @@ provisoire doit être déposée dans les cinq ans. Les demandes de regroupement
 familial pour les enfants de plus de douze ans doivent être déposées dans les douze
 mois suivants. Si le lien familial n’est établi qu’après l’expiration du délai légal
 prévu à l’art. 85, al. 7, LEtr, les délais commencent à courir à cette date-là.
-88
-
-RS 221.302.3
-
-33
-
-142.201
-
-Migration
-
 4 Passé ce délai, le regroupement familial différé ne peut être autorisé que pour des
-
 raisons familiales majeures. Si nécessaire, les enfants de plus de quatorze ans sont
 entendus. En règle générale, l’audition se déroule dans les locaux de la représentation suisse du lieu de séjour.
-
 5 La situation particulière des réfugiés admis à titre provisoire doit être prise en
 
 considération lors de la décision relative à l’autorisation de regroupement familial.
 Pour les membres de la famille des réfugiés admis à titre provisoire, l’art. 37 de
-l’ordonnance 1 du 11 août 1999 sur l’asile89 relative à la procédure s’applique par
+l’ordonnance 1 du 11 août 1999 sur l’asile100 relative à la procédure s’applique par
 analogie.
 6 Les dispositions prévues aux al. 1 à 5 s’appliquent par analogie aux partenariats
 
@@ -2501,7 +2524,17 @@ Exception à l’exigence du ménage commun
 Une exception à l’exigence du ménage commun peut résulter de raisons majeures
 dues, notamment, à des obligations professionnelles ou à une séparation provisoire
 en raison de problèmes familiaux importants.
+100
+
+34
+
+RS 142.311
+
+Admission, séjour et exercice d’une activité lucrative. O
+
 Art. 77
+
+142.201
 
 Dissolution de la famille
 (art. 44 et 50, al. 1, let. a et b, LEtr)
@@ -2519,24 +2552,11 @@ b.
 la poursuite du séjour en Suisse s’impose pour des raisons personnelles majeures.
 
 2 Les raisons personnelles majeures visées à l’al. 1, let. b, sont notamment données
+
 lorsque le conjoint est victime de violence conjugale ou lorsque le mariage a été
 conclu en violation de la libre volonté d’un des époux ou que la réintégration sociale
-dans le pays de provenance semble fortement compromise.90
+dans le pays de provenance semble fortement compromise.101
 3 Le délai d’octroi de l’autorisation d’établissement se fonde sur l’art. 34 LEtr.
-
-89
-90
-
-34
-
-RS 142.311
-Nouvelle teneur selon le ch. I de l’O du 27 mars 2013, en vigueur depuis le 1er juil. 2013
-(RO 2013 1041).
-
-Admission, séjour et exercice d’une activité lucrative. O
-
-142.201
-
 4 L’étranger s’est bien intégré au sens de l’al. 1, let. a, et de l’art. 50, al. 1, let. a,
 
 LEtr, notamment lorsqu’il:
@@ -2552,7 +2572,6 @@ langue nationale parlée au lieu de domicile.
 5 Si la violence conjugale au sens de l’al. 1, let. b, et de l’art. 50, al. 2, LEtr, est
 
 invoquée, les autorités compétentes peuvent demander des preuves.
-
 6 Sont notamment considérés comme indices de violence conjugale:
 
 a.
@@ -2569,7 +2588,7 @@ les plaintes pénales;
 
 d.
 
-les mesures au sens de l’art. 28b du code civil91, ou
+les mesures au sens de l’art. 28b du code civil102, ou
 
 e.
 
@@ -2578,11 +2597,26 @@ les jugements pénaux prononcés à ce sujet.
 6bis Lors de l’examen des raisons personnelles majeures visées à l’al. 1, let. b, et à
 
 l’art. 50, al. 1, let. b, LEtr, les autorités compétentes tiennent compte des indications
-et des renseignements fournis par des services spécialisés.92
-
+et des renseignements fournis par des services spécialisés.103
 7 Les dispositions prévues aux al. 1 à 6bis s’appliquent par analogie aux partenariats
 
-enregistrés entre personnes du même sexe.93
+enregistrés entre personnes du même sexe.104
+
+101
+
+Nouvelle teneur selon le ch. I de l’O du 27 mars 2013, en vigueur depuis le 1er juil. 2013
+(RO 2013 1041).
+102 RS 210
+103 Introduit par le ch. I de l’O du 23 nov. 2011, en vigueur depuis le 1er janv. 2012
+(RO 2011 5855).
+104 Nouvelle teneur selon le ch. I de l’O du 23 nov. 2011, en vigueur depuis le 1er janv. 2012
+(RO 2011 5855).
+
+35
+
+142.201
+
+Migration
 
 Chapitre 7
 
@@ -2597,10 +2631,9 @@ Aide au retour et à la réintégration
 
 quitter la Suisse volontairement et dans les délais prescrits pour rentrer dans l’Etat
 d’origine, l’Etat de provenance ou un Etat tiers.
-
 2 Les art. 62 à 78 de l’ordonnance 2 du 11 août 1999 sur l’asile relative au finance-
 
-ment94 s’appliquent par analogie.
+ment105 s’appliquent par analogie.
 Art. 79
 
 Extinction de l’autorisation
@@ -2609,25 +2642,6 @@ Extinction de l’autorisation
 1 Les délais prévus à l’art. 61, al. 2, LEtr, ne sont pas interrompus en cas de séjour
 
 temporaire en Suisse à des fins de visite, de tourisme ou d’affaires.
-
-91
-92
-93
-94
-
-RS 210
-Introduit par le ch. I de l’O du 23 nov. 2011, en vigueur depuis le 1er janv. 2012
-(RO 2011 5855).
-Nouvelle teneur selon le ch. I de l’O du 23 nov. 2011, en vigueur depuis le 1er janv. 2012
-(RO 2011 5855).
-RS 142.312
-
-35
-
-142.201
-
-Migration
-
 2 La demande de maintien de l’autorisation d’établissement doit être déposée avant
 
 l’échéance du délai de six mois (art. 61, al. 2, LEtr).
@@ -2665,6 +2679,16 @@ Interdiction d’entrée
 Les autorités cantonales peuvent déposer une demande auprès du SEM pour qu’il
 ordonne une interdiction d’entrée.
 
+105
+
+36
+
+RS 142.312
+
+Admission, séjour et exercice d’une activité lucrative. O
+
+142.201
+
 Chapitre 8
 
 Entraide administrative et communication de données
@@ -2676,40 +2700,30 @@ Obligation de communiquer
 
 1 Les autorités policières et judiciaires et les autorités d’instruction pénale commu-
 
-niquent spontanément à l’autorité cantonale compétente en matière d’étrangers
-(art. 88, al. 1) chaque ouverture ou suspension d’instructions pénales, arrestation et
-libération, ainsi que jugement civil ou pénal, qui concernent des étrangers. Elles
-communiquent également tous les cas où un séjour illégal en Suisse a été constaté.
-
+niquent spontanément à l’autorité migratoire cantonale (art. 88, al. 1) chaque ouverture ou suspension d’instructions pénales, arrestation et libération, ainsi que jugement civil ou pénal, qui concernent des étrangers. Elles communiquent également
+tous les cas où un séjour illégal en Suisse a été constaté.
 2 Les autorités d’état civil, de tutelle et de justice communiquent spontanément à
 
-l’autorité cantonale compétente en matière d’étrangers chaque mariage, refus de
-célébrer le mariage, déclaration d’invalidation, séparation et divorce impliquant des
-étrangers ainsi que toutes les mesures tutélaires.
-
+l’autorité migratoire cantonale chaque mariage, refus de célébrer le mariage, déclaration d’invalidation, séparation et divorce impliquant des étrangers ainsi que toutes
+les mesures tutélaires.
 3 Les autorités impliquées indiquent aux autorités cantonales compétentes en matière
 
 d’étrangers les faits liés à une communication au sens de l’al. 2 indiquant qu’un
 mariage aurait été conclu de manière abusive dans le but de contourner les dispositions d’admission visées à l’art. 51 LEtr. Il en va de même pour les représentations
 suisses à l’étranger.
-
-36
-
-Admission, séjour et exercice d’une activité lucrative. O
-
-142.201
-
 4 Les dispositions prévues aux al. 2 et 3 s’appliquent par analogie aux partenariats
 
 enregistrés entre personnes du même sexe.
+5 Les
 
-5 Les autorités chargées de verser des prestations d’aide sociale communiquent
+autorités chargées de verser des prestations d’aide sociale communiquent
 spontanément aux autorités cantonales compétentes en matière d’étrangers le versement de prestations de l’aide sociale à des étrangers. La communication n’est pas
 nécessaire lorsque la personne concernée possède une autorisation d’établissement et
-séjourne en Suisse depuis plus de quinze ans (art. 63, al. 2, LEtr).95
+séjourne en Suisse depuis plus de quinze ans (art. 63, al. 2, LEtr).106
+
 6 Dans le but d’examiner le droit au séjour, les organes chargés de l’application de
 
-l’assurance-chômage communiquent spontanément aux autorités cantonales compétentes en matière d’étranger les nom, prénom, date de naissance, nationalité et
+l’assurance-chômage communiquent spontanément aux autorités cantonales compétentes en matière d’étrangers les nom, prénom, date de naissance, nationalité et
 adresse des ressortissants d’Etats membres de l’UE ou de l’AELE:
 a.
 
@@ -2726,51 +2740,20 @@ pour lesquels une décision d’inaptitude au placement est prise;
 
 d.
 
-pour lesquels le versement des indemnités de chômage prend fin.96
+pour lesquels le versement des indemnités de chômage prend fin.107
 
 7 L’al. 6 ne s’applique pas lorsque les personnes concernées possèdent une autorisa-
 
-tion d’établissement.97
+tion d’établissement.108
 
-Art. 82a98
-
-Communication de données à un Etat Dublin
-
-1 Dans le cadre de l’application des accords d’association à Dublin99, avant de
-
-transférer un étranger vers l’Etat responsable lié par un de ces accords (Etat Dublin),
-le SEM transmet à cet Etat les données suivantes:
-a.
-
-les données personnelles mentionnées à l’annexe VI du règlement (CE)
-n° 1560/2003100; et
-
-b.
-
-pour les personnes qui nécessitent des soins médicaux ou un traitement, les
-informations concernant leur état de santé physique et psychique conformément à l’annexe IX du règlement (CE) n° 1560/2003.
-
-95
+106
 
 Nouvelle teneur selon le ch. I de l’O du 12 déc. 2008, en vigueur depuis le 1er janv. 2009
 (RO 2008 6273).
-96
-Introduit par le ch. I de l’O du 29 nov. 2013, en vigueur depuis le 1er janv. 2014
+107 Introduit par le ch. I de l’O du 29 nov. 2013, en vigueur depuis le 1er janv. 2014
 (RO 2013 4371).
-97
-Introduit par le ch. I de l’O du 29 nov. 2013, en vigueur depuis le 1er janv. 2014
+108 Introduit par le ch. I de l’O du 29 nov. 2013, en vigueur depuis le 1er janv. 2014
 (RO 2013 4371).
-98
-Introduit par le ch. I 1 de l’O du 12 juin 2015 portant adaptation d’actes en raison de
-nouveautés en lien avec l’acquis de Dublin/Eurodac, en vigueur depuis le 1er juil. 2015
-(RO 2015 1849).
-99
-Les accords d’association à Dublin sont mentionnés à l’annexe 4.
-100 Règlement (CE) n° 1560/2003 de la Commission du 2 septembre 2003 portant modalités
-d’application du règlement (CE) n° 343/2003 du Conseil établissant les critères et mécanismes de détermination de l’État membre responsable de l’examen d’une demande
-d’asile présentée dans l’un des Etats membres par un ressortissant d’un pays tiers,
-JO L 222 du 5.9.2003, p. 3; règlement modifié en dernier lieu par le règlement (UE)
-n° 118/2014, JO L 39 du 8.2.2014, p. 1.
 
 37
 
@@ -2778,14 +2761,96 @@ n° 118/2014, JO L 39 du 8.2.2014, p. 1.
 
 Migration
 
+8 Dans le but de vérifier le droit de séjour d’un étranger au bénéfice de prestations
+
+complémentaires au sens de l’art. 3, al. 1, LPC109, les organes chargés de fixer et de
+verser ces prestations communiquent à l’autorité migratoire cantonale:
+a.
+
+le versement de prestations complémentaires annuelles;
+
+b.
+
+le remboursement des frais de maladie et d’invalidité dans les cas visés à
+l’art. 14, al. 6, LPC si le montant total remboursé dépasse 6000 francs par
+année civile.110
+
+9 En vertu de l’al. 8, les nom, prénom, date de naissance, nationalité et adresse de
+
+l’étranger ainsi que le montant des prestations complémentaires doivent être communiqués. La communication doit avoir lieu dans un délai de vingt jours:
+a.
+
+à compter du premier versement mensuel d’une prestation complémentaire
+annuelle;
+
+b.
+
+à compter de la date à laquelle le montant total du remboursement des frais
+de maladie et d’invalidité visé à l’al. 8, let. b, est dépassé.111
+
+10 Aucune annonce selon les al. 8 et 9 n’a lieu à l’égard des réfugiés et des apatrides
+reconnus au bénéfice d’une autorisation de séjour ni des étrangers admis provisoirement en Suisse ou de ceux qui possèdent une autorisation d’établissement.112
+11 Lorsqu’elle rend une décision de non-prolongation ou de révocation d’une autorisation de courte durée ou de séjour sur la base des données obtenues en application
+de l’al. 8, l’autorité migratoire cantonale la communique à l’organe chargé de fixer
+et de verser les prestations complémentaires dans un délai de vingt jours suivant
+l’entrée en force.113
+
+Art. 82a114
+
+Communication de données à un Etat Dublin
+
+1 Dans le cadre de l’application des accords d’association à Dublin115, avant de
+
+transférer un étranger vers l’Etat responsable lié par un de ces accords (Etat Dublin),
+le SEM transmet à cet Etat les données suivantes:
+a.
+109
+110
+111
+112
+113
+114
+
+115
+116
+
+38
+
+les données personnelles mentionnées à l’annexe VI du règlement (CE)
+n° 1560/2003116; et
+RS 831.30
+Introduit par le ch. I de l’O du 8 déc. 2017, en vigueur depuis le 1er juil. 2018
+(RO 2018 741).
+Introduit par le ch. I de l’O du 8 déc. 2017, en vigueur depuis le 1er juil. 2018
+(RO 2018 741).
+Introduit par le ch. I de l’O du 8 déc. 2017, en vigueur depuis le 1er juil. 2018
+(RO 2018 741).
+Introduit par le ch. I de l’O du 8 déc. 2017, en vigueur depuis le 1er juil. 2018
+(RO 2018 741).
+Introduit par le ch. I 1 de l’O du 12 juin 2015 portant adaptation d’actes en raison de
+nouveautés en lien avec l’acquis de Dublin/Eurodac, en vigueur depuis le 1er juil. 2015
+(RO 2015 1849).
+Les accords d’association à Dublin sont mentionnés à l’annexe 4.
+Règlement (CE) n° 1560/2003 de la Commission du 2 septembre 2003 portant modalités
+d’application du règlement (CE) n° 343/2003 du Conseil établissant les critères et mécanismes de détermination de l’État membre responsable de l’examen d’une demande
+d’asile présentée dans l’un des Etats membres par un ressortissant d’un pays tiers,
+
+Admission, séjour et exercice d’une activité lucrative. O
+
+b.
+
+142.201
+
+pour les personnes qui nécessitent des soins médicaux ou un traitement, les
+informations concernant leur état de santé physique et psychique conformément à l’annexe IX du règlement (CE) n° 1560/2003.
+
 2 Les informations de l’al. 1, let. b, peuvent être transmises uniquement entre profes-
 
 sionnels de la santé ou personnes soumises à un secret professionnel équivalent et
 seulement avec le consentement exprès de la personne concernée ou de son représentant. Si la personne concernée n’est pas en mesure de donner son consentement
 pour des raisons physiques ou légales, des données la concernant peuvent exceptionnellement être transmises sans son consentement exprès si la protection de ses
 intérêts vitaux ou de ceux d’un tiers l’exige.
-
-3 La procédure est régie par les art. 31 et 32 du règlement (UE) n° 604/2013101 et les
+3 La procédure est régie par les art. 31 et 32 du règlement (UE) n° 604/2013117 et les
 
 art. 8, par. 3, et 15a du règlement (CE) n° 1560/2003.
 
@@ -2821,32 +2886,29 @@ pour que les personnes titulaires d’une autorisation de séjour puissent entre
 gée ou renouvelée et, pour les titulaires d’une autorisation de séjour de courte durée,
 les requérants d’asile et les personnes admises à titre provisoire, si un changement
 d’emploi peut être autorisé.
-
 3 La décision préalable des autorités du marché du travail peut être assortie de condi-
 
 tions, notamment concernant le type et la durée d’une activité lucrative de durée
 limitée en Suisse.
-
-4 D’entente avec le SEM, il est possible de donner, en lieu et place de décisions, une
-
-approbation de principe pour certaines catégories de personnes et de demandes, dans
-des cas concrets selon l’al. 1, let. c, et l’al. 2.
-
-101
-
-38
-
-Règlement (UE) n° 604/2013 du Parlement européen et du Conseil du 26 juin 2013
+JO L 222 du 5.9.2003, p. 3; règlement modifié en dernier lieu par le règlement (UE)
+n° 118/2014, JO L 39 du 8.2.2014, p. 1.
+117 Règlement (UE) n° 604/2013 du Parlement européen et du Conseil du 26 juin 2013
 établissant les critères et mécanismes de détermination de l’Etat membre responsable de
 l’examen d’une demande de protection internationale introduite dans l’un des Etats
 membres par un ressortissant de pays tiers ou un apatride (refonte), version du JO L 180
 du 29.6.2013, p. 31.
 
-Admission, séjour et exercice d’une activité lucrative. O
-
-Art. 83a102
+39
 
 142.201
+
+Migration
+
+4 D’entente avec le SEM, il est possible de donner, en lieu et place de décisions, une
+
+approbation de principe pour certaines catégories de personnes et de demandes, dans
+des cas concrets selon l’al. 1, let. c, et l’al. 2.
+Art. 83a118
 
 Reconnaissance des décisions de renvoi prononcées par des
 Etats étrangers
@@ -2854,14 +2916,14 @@ Etats étrangers
 1 Les autorités cantonales compétentes en matière d’étrangers peuvent renvoyer un
 
 étranger dans son Etat d’origine ou de provenance aux conditions prévues dans la
-directive 2001/40/CE103 lorsqu’une décision exécutoire de renvoi prononcée par un
-Etat lié par les accords d’association à Schengen104 établit que l’étranger ne répondait pas aux conditions d’entrée visées à l’art. 6, par. 1, du code frontières Schengen105.106
+directive 2001/40/CE119 lorsqu’une décision exécutoire de renvoi prononcée par un
+Etat lié par les accords d’association à Schengen120 établit que l’étranger ne répondait pas aux conditions d’entrée visées à l’art. 6, par. 1, du code frontières Schengen121.122
 2 Les cantons vérifient si l’exécution du renvoi dans l’Etat d’origine ou de prove-
 
 nance est encore licite, raisonnablement exigible et possible et ils rendent une décision.
 3 Les frais d’exécution du renvoi sont remboursés conformément à l’art. 7 de la
 
-directive 2001/40/CE et en vertu de la décision 2004/191/CE107. Le SEM est le point
+directive 2001/40/CE et en vertu de la décision 2004/191/CE123. Le SEM est le point
 de contact au sens de cette décision.
 Art. 84
 
@@ -2869,27 +2931,18 @@ Validité des décisions préalables des autorités du marché du travail
 
 La durée de validité des décisions préalables des autorités du marché du travail est
 de six mois. Elle peut être prolongée pour des raisons majeures.
-Art. 85108
 
-Autorisations soumises à approbation et décisions préalables
-(art. 30, al. 2, et 99 LEtr)
+118
 
-1 Le SEM a la compétence d’approuver l’octroi et le renouvellement des autorisa-
+119
 
-tions de courte durée et de séjour, l’octroi de l’établissement ainsi que les décisions
-préalables des autorités cantonales du marché du travail (art. 83).
+120
+121
 
-102
+122
+123
 
-103
-
-104
-105
-
-106
-107
-
-108
+40
 
 Introduit par le ch. I 3 de l’O du 22 oct. 2008 (Schengen et Dublin (RO 2008 5421).
 Nouvelle teneur selon le ch. I 1 de l’O du 12 juin 2015 portant adaptation d’actes en raison de nouveautés en lien avec l’acquis de Dublin/Eurodac, en vigueur depuis le
@@ -2907,20 +2960,24 @@ Décision 2004/191/CE du Conseil du 23 février 2004 définissant les critères 
 pratiques de la compensation des déséquilibres financiers résultant de l’application de la
 directive 2001/40/CE relative à la reconnaissance mutuelle des décisions d’éloignement
 des ressortissants de pays tiers, version du JO L 60 du 27.2.2004, p. 55.
-Nouvelle teneur selon le ch. I de l’O du 12 août 2015, en vigueur depuis le 1er sept. 2015
-(RO 2015 2739).
 
-39
+Admission, séjour et exercice d’une activité lucrative. O
+
+Art. 85124
 
 142.201
 
-Migration
+Autorisations soumises à approbation et décisions préalables
+(art. 30, al. 2, et 99 LEtr)
 
+1 Le SEM a la compétence d’approuver l’octroi et le renouvellement des autorisa-
+
+tions de courte durée et de séjour, l’octroi de l’établissement ainsi que les décisions
+préalables des autorités cantonales du marché du travail (art. 83).
 2 Le DFJP détermine dans une ordonnance les cas dans lesquels les autorisations de
 
 courte durée, de séjour ou d’établissement ainsi que les décisions préalables des
-autorités du marché du travail doivent être soumises à la procédure d’approbation.109
-
+autorités du marché du travail doivent être soumises à la procédure d’approbation.125
 3 L’autorité cantonale compétente en matière d’étranger (art. 88, al. 1) peut sou-
 
 mettre pour approbation une décision au SEM afin qu’il vérifie si les conditions
@@ -2947,32 +3004,39 @@ c.
 
 le renouvellement d’une autorisation de séjour lorsque:
 la personne concernée n’a pas le centre de ses intérêts en Suisse,
-2. les conditions d’admission ne sont plus remplies,
-3. des motifs de révocation au sens de l’art. 62 LEtr existent, ou lorsque
-4. la personne concernée ne s’en tient plus aux motifs de séjour indiqués
+les conditions d’admission ne sont plus remplies,
+des motifs de révocation au sens de l’art. 62 LEtr existent, ou lorsque
+la personne concernée ne s’en tient plus aux motifs de séjour indiqués
 dans sa demande, sans que la modification du but du séjour ait été ultérieurement autorisée.
+
 1.
+2.
+3.
+4.
 
 3 Le SEM délivre l’autorisation d’entrée (art. 5) dans les cas où il a approuvé
+
 l’autorisation initiale de séjour ou de courte durée. Sont exceptées les autorisations
 visées à l’art. 85, al. 2.
 4 L’approbation du SEM demeure valable en cas de changement de canton.
 5 Le titre de séjour ne peut être établi que lorsque le SEM a donné son approba-
 
-tion.110
+tion.126
 
-109
+124
 
-Nouvelle teneur selon le ch. II de l’O du 7 juil. 2016, en vigueur depuis le 1er août 2016
+Nouvelle teneur selon le ch. I de l’O du 12 août 2015, en vigueur depuis le 1er sept. 2015
+(RO 2015 2739).
+125 Nouvelle teneur selon le ch. II de l’O du 7 juil. 2016, en vigueur depuis le 1er août 2016
 (RO 2016 2637).
-110 Nouvelle teneur selon le ch. I de l’O du 23 nov. 2011, en vigueur depuis le 1er janv. 2012
+126 Nouvelle teneur selon le ch. I de l’O du 23 nov. 2011, en vigueur depuis le 1er janv. 2012
 (RO 2011 5855).
 
-40
-
-Admission, séjour et exercice d’une activité lucrative. O
+41
 
 142.201
+
+Migration
 
 Chapitre 10 Protection des données
 Art. 87
@@ -2995,12 +3059,12 @@ photos;
 c.
 
 profils d’ADN conformément à l’art. 33 de la loi fédérale du 8 octobre 2004
-sur l’analyse génétique humaine111.
+sur l’analyse génétique humaine127.
 
 1bis Les empreintes digitales et les photos visées à l’al. 1, let. a et b, peuvent être
-
 prises dans le but de leur enregistrement dans le système automatique d’identification des empreintes digitales (AFIS) de l’Office fédéral de la police dans la
 mesure où la personne concernée:
+
 a.
 
 justifie de son identité à l’aide d’un document d’identité ou de voyage faux
@@ -3022,61 +3086,61 @@ présente des pièces justificatives fausses ou falsifiées;
 e.
 
 entre en Suisse ou quitte la Suisse illégalement ou séjourne illégalement en
-Suisse.112
+Suisse.128
 
 1ter Afin d’établir l’identité de la personne concernée et d’enregistrer ses données, les
 
 autorités mentionnées à l’art. 4, al. 1, let. e, de l’ordonnance du 6 décembre 2013 sur
-le traitement des données signalétiques biométriques113 peuvent faire enregistrer les
-données signalétiques biométriques dans AFIS.114
-1quater Le
-
-SEM peut autoriser une autorité mentionnée à l’art. 4, al. 1, let. h, de
+le traitement des données signalétiques biométriques129 peuvent faire enregistrer les
+données signalétiques biométriques dans AFIS.130
+1quater Le SEM peut autoriser une autorité mentionnée à l’art. 4, al. 1, let. h, de
 l’ordonnance du 6 décembre 2013 sur le traitement des données signalétiques biométriques (autorité requérante) à effectuer des comparaisons de données dans AFIS.
 L’autorité requérante adresse au préalable une demande écrite au SEM dans laquelle
 elle expose les motifs pour lesquels elle a besoin d’effectuer ces comparaisons pour
-pouvoir exécuter ses tâches.115
+pouvoir exécuter ses tâches.131
 
-111
-112
+127
+128
 
 RS 810.12
 Introduit par le ch. 1 de l’annexe à l’O du 6 déc. 2013 sur le traitement des données
 signalétiques biométriques, en vigueur depuis le 1er sept. 2014 (RO 2014 163).
-113 RS 361.3
-114 Introduit par le ch. 1 de l’annexe à l’O du 6 déc. 2013 sur le traitement des données
+129 RS 361.3
+130 Introduit par le ch. 1 de l’annexe à l’O du 6 déc. 2013 sur le traitement des données
 signalétiques biométriques, en vigueur depuis le 1er sept. 2014 (RO 2014 163).
-115 Introduit par le ch. 1 de l’annexe à l’O du 6 déc. 2013 sur le traitement des données
+131 Introduit par le ch. 1 de l’annexe à l’O du 6 déc. 2013 sur le traitement des données
 signalétiques biométriques, en vigueur depuis le 1er sept. 2014 (RO 2014 163).
 
-41
+42
+
+Admission, séjour et exercice d’une activité lucrative. O
 
 142.201
 
-Migration
+1quinquies Il
 
-1quinquies Il prépare le résultat d’une comparaison effectuée conformément à
+prépare le résultat d’une comparaison effectuée conformément à
 l’al. 1quater que lui a transmis le service chargé de la gestion d’AFIS et le transmet à
-l’autorité requérante.116
+l’autorité requérante.132
 1sexies Les données signalétiques biométriques relevées par les autorités mentionnées
-
 à l’art. 4, al. 1, let. h, de l’ordonnance du 6 décembre 2013 sur le traitement des
-données signalétiques biométriques ne sont pas enregistrées dans AFIS.117
+données signalétiques biométriques ne sont pas enregistrées dans AFIS.133
 2 La transmission et l’enregistrement des empreintes digitales, de même que le
 traitement des données personnelles correspondantes, sont effectués conformément
 aux dispositions de l’ordonnance du 6 décembre 2013 sur le traitement des données
 signalétiques biométriques. Les empreintes des doigts sont effacées deux ans après
-la saisie signalétique.118
+la saisie signalétique.134
 3 Le traitement, la communication et l’enregistrement des données, ainsi que la
+
 sécurité des données sont régis par les dispositions correspondantes de l’ordonnance
 du 12 avril 2006 sur le système d’information central sur la migration (ordonnance
-SYMIC)119, notamment les art. 2, 4, 9, 11, 16 à 19 de l’ordonnance SYMIC.
+SYMIC)135, notamment les art. 2, 4, 9, 11, 16 à 19 de l’ordonnance SYMIC.
 4 L’image du visage et les empreintes digitales de deux doigts visées à l’art. 71c sont
 utilisées aux fins de l’émission d’un titre de séjour en conformité avec le règlement
-(CE) n° 1030/2002120. L’accès à ces données est régi par l’ordonnance SYMIC
-(annexe 1).121
+(CE) n° 1030/2002136. L’accès à ces données est régi par l’ordonnance SYMIC
+(annexe 1).137
 
-Chapitre 10a122 Eurodac
+Chapitre 10a138 Eurodac
 Art. 87a
 
 Expert en empreintes digitales
@@ -3087,22 +3151,19 @@ Expert en empreintes digitales
 police est chargé d’effectuer un contrôle des empreintes digitales en vertu de
 l’art. 102ater LAsi en cas de consultation de la banque de données Eurodac selon
 l’art. 111i, al. 6, LEtr.
-
 2 La procédure est régie par l’art. 11 de l’ordonnance 3 du 11 août 1999 sur l’asile
 
-(OA 3)123. L’expert transmet le résultat de sa vérification au SEM ainsi qu’aux
-116
-117
-118
-119
-120
-121
+(OA 3)139. L’expert transmet le résultat de sa vérification au SEM ainsi qu’aux
+132
+133
+134
+135
+136
+137
 
-122
+138
 
-123
-
-42
+139
 
 Introduit par le ch. 1 de l’annexe à l’O du 6 déc. 2013 sur le traitement des données
 signalétiques biométriques, en vigueur depuis le 1er sept. 2014 (RO 2014 163).
@@ -3120,9 +3181,11 @@ nouveautés en lien avec l’acquis de Dublin/Eurodac, en vigueur depuis le 20 j
 (RO 2015 1849).
 RS 142.314
 
-Admission, séjour et exercice d’une activité lucrative. O
+43
 
 142.201
+
+Migration
 
 services (Corps des gardes-frontière, polices cantonales et communales) qui ont
 procédé à la comparaison Eurodac.
@@ -3132,20 +3195,20 @@ Droit d’accès et droit à la rectification ou à l’effacement des
 données Eurodac
 
 La procédure relative à l’exercice du droit d’accès et du droit à la rectification ou à
-l’effacement des données Eurodac est régie par l’art. 11a OA 3124.
+l’effacement des données Eurodac est régie par l’art. 11a OA 3140.
 Art. 87c
 
 Responsabilité en lien avec l’exploitation d’Eurodac
 
 La responsabilité en cas de dommages liés à l’exploitation d’Eurodac est régie par la
-loi du 14 mars 1958 sur la responsabilité125, notamment par ses art. 19a à 19c, qui
+loi du 14 mars 1958 sur la responsabilité141, notamment par ses art. 19a à 19c, qui
 s’appliquent par analogie.
 Art. 87d
 
 Surveillance du traitement des données Eurodac et sécurité
 des données
 
-Les art. 11c et 12 OA 3126 s’appliquent par analogie à la surveillance du traitement
+Les art. 11c et 12 OA 3142 s’appliquent par analogie à la surveillance du traitement
 des données Eurodac et à la sécurité des données.
 
 Chapitre 11 Compétences, communications et délais
@@ -3156,11 +3219,10 @@ Autorités d’exécution
 1 Chaque canton désigne les autorités chargées, dans son domaine de compétence
 
 cantonal, de l’exécution de la LEtr et des ordonnances d’application.
-
 2 Le SEM se charge de toutes les tâches d’exécution de la LEtr et des ordonnances
 
 d’application qui n’ont été attribuées ni à une autorité cantonale ni à une autre autorité fédérale.
-Art. 88a127
+Art. 88a143
 
 Situation particulière des mineurs non accompagnés
 (art. 64, al. 4 et 5, et 64a, al. 3bis, LEtr)
@@ -3170,13 +3232,15 @@ Situation particulière des mineurs non accompagnés
 recourant à des méthodes scientifiques, si l’âge indiqué par la personne concernée
 correspond bien à son âge réel.
 2 Lorsqu’il n’est pas possible d’instituer immédiatement une curatelle ou une tutelle
-
 en faveur d’un mineur non accompagné, l’autorité cantonale compétente désigne
 sans retard une personne de confiance au sens des art. 64, al. 4, ou 64a, al. 3bis, LEtr,
-124
-125
-126
-127
+
+140
+141
+142
+143
+
+44
 
 RS 142.314
 RS 170.32
@@ -3185,18 +3249,15 @@ Introduit par le ch. I 1 de l’O du 12 juin 2015 portant adaptation d’actes e
 nouveautés en lien avec l’acquis de Dublin/Eurodac, en vigueur depuis le 20 juil. 2015
 (RO 2015 1849).
 
-43
+Admission, séjour et exercice d’une activité lucrative. O
 
 142.201
-
-Migration
 
 pour la durée de la procédure de renvoi, le mandat de cette personne prenant toutefois fin à la nomination d’un curateur ou d’un tuteur ou à la majorité de l’intéressé.
 3 La personne de confiance doit posséder des connaissances du droit des étrangers et
 
 du droit relatif à la procédure Dublin. Elle guide et soutient le mineur non accompagné tout au long de la procédure de renvoi, y compris lors des procédures relatives à
 l’adoption des mesures de contrainte visées aux art. 73 à 81 LEtr.
-
 4 Elle s’acquitte notamment des tâches suivantes:
 
 a.
@@ -3214,10 +3275,8 @@ assistance notamment dans la communication avec les autorités et avec les
 établissements de santé.
 
 5 L’autorité cantonale compétente informe sans tarder les autres autorités cantonales
-
 et fédérales impliquées dans la procédure ainsi que le mineur si une personne de
 confiance est désignée ou si des mesures tutélaires sont ordonnées.
-
 6 Les personnes chargées de l’audition d’un mineur tiennent compte des aspects
 
 particuliers de la minorité.
@@ -3226,7 +3285,7 @@ Art. 89
 Directives du SEM
 
 Le SEM édicte les directives nécessaires à l’exécution de la présente ordonnance.
-Art. 89a128
+Art. 89a144
 
 Communication de données personnelles à un Etat qui n’est lié à
 aucun des accords d’association à Schengen
@@ -3235,11 +3294,10 @@ Il y a protection adéquate de la personne concernée au sens de l’art. 111d L
 lorsque des garanties suffisantes résultant notamment de clauses contractuelles et
 portant sur les données transmises et leur traitement sont fournies sur les points
 suivants:
+
+144
+
 a.
-
-128
-
-44
 
 les principes de licéité, de bonne foi et d’exactitude sont respectés;
 
@@ -3270,9 +3328,11 @@ la personne concernée a le droit de faire rectifier des données inexactes;
 Introduit par le ch. I 3 de l’O du 22 oct. 2008 (Schengen et Dublin), en vigueur depuis le
 12 déc. 2008 (RO 2008 5421).
 
-Admission, séjour et exercice d’une activité lucrative. O
+45
 
 142.201
+
+Migration
 
 h.
 
@@ -3298,12 +3358,12 @@ Calcul des délais
 Lors du calcul des délais pour la déclaration d’arrivée, le jour de l’arrivée en Suisse
 est compté.
 
-Chapitre 11a129 Dispositions pénales
+Chapitre 11a145 Dispositions pénales
 (art. 120, al. 2, LEtr)
 
 Art. 90a
 Est puni d’une amende de 1000 francs au plus quiconque contrevient, intentionnellement ou par négligence, à l’obligation, visée à l’art. 63 ou 72, de présenter ou de
-remettre son titre de séjour.130
+remettre son titre de séjour.146
 
 Chapitre 12 Dispositions finales
 Art. 91
@@ -3312,26 +3372,28 @@ Abrogation du droit en vigueur
 
 Sont abrogés:
 
-129
-130
-131
-132
-133
+145
+146
+147
+148
+149
+
+46
 
 1.
 
 le règlement d’exécution du 1er mars 1949 de la loi fédérale sur le séjour et
-l’établissement des étrangers131;
+l’établissement des étrangers147;
 
 2.
 
 l’ordonnance du 20 avril 1983 sur la procédure d’approbation en droit des
-étrangers132;
+étrangers148;
 
 3.
 
 l’ordonnance du 20 janvier 1971 concernant la déclaration du départ des
-étrangers133;
+étrangers149;
 
 Introduit par le ch. I de l’O du 12 déc. 2008, en vigueur depuis le 1er janv. 2009
 (RO 2008 6273).
@@ -3343,46 +3405,56 @@ ch. 2, 1989 2234 art. 57 al. 2, 1996 2243 ch. I 31, 2006 965 annexe ch. 2 4705 c
 annexe 3 ch. 1]
 [RO 1971 69, 1996 2243 ch. I 33]
 
-45
+Admission, séjour et exercice d’une activité lucrative. O
 
 142.201
-
-Migration
 
 4.
 
 l’ordonnance du 19 janvier 1965 concernant l’assurance de l’autorisation de
-séjour pour prise d’emploi134;
+séjour pour prise d’emploi150;
 
 5.
 
-l’ordonnance du 6 octobre 1986 limitant le nombre des étrangers135.
+l’ordonnance du 6 octobre 1986 limitant le nombre des étrangers151.
 
-Art. 91a136
+Art. 91a152
+Art. 91b153
+
+Disposition transitoire relative à la modification du 8 décembre 2017
+
+Les prestations complémentaires au sens de l’art. 3, al. 1, let. a, LPC154 qui ont été
+accordées avant l’entrée en vigueur de la présente modification et qui continuent
+d’être versées sont également soumises à l’obligation de communiquer visée à
+l’art. 82, al. 8 et 9. Cette communication doit avoir lieu dans les six mois qui suivent
+l’entrée en vigueur de la présente modification.
 Art. 92
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2008.
 
-134
-135
+150
+151
 
 [RO 1965 62, 1996 2243 ch. I 34, 2002 1741 art. 35 ch. 1]
 [RO 1986 1791, 1987 1334, 1989 2234, 1990 1720, 1991 2236, 1992 2040, 1993 1460
 2944, 1994 2310, 1995 4869 5243, 1997 2410, 1998 860 2726, 2002 1769 1778 3571
 4167 ch. II, 2004 4389 5397, 2005 4841, 2006 1945 annexe 3 ch. 12 4705 ch.II 87 4739
 ch. I 4 4869 ch.I 6, 2007 4967]
-136 Introduit par le ch. I de l’O du 18 juin 2008 (RO 2008 2737). Abrogé par le ch. 1 de
+152 Introduit par le ch. I de l’O du 18 juin 2008 (RO 2008 2737). Abrogé par le ch. 1 de
 l’annexe à l’O du 21 déc. 2016, avec effet au 1er janv. 2017 (RO 2016 5113).
+153 Introduit par le ch. I de l’O du 8 déc. 2017, en vigueur depuis le 1er juil. 2018
+(RO 2018 741).
+154 RS 831.30
 
-46
+47
 
 142.201
 
-Admission, séjour et exercice d’une activité lucrative. O
+Migration
 
-Annexe 1137
+Annexe 1155
 (art. 19 et 19a)
 
 Nombre maximum d’autorisations de séjour de courte durée
@@ -3451,7 +3523,7 @@ Nombre maximum pour la Confédération: 2500
 
 2. Ces maximums sont valables du 1er janvier au 31 décembre 2018.
 3. Si le nombre maximum d’autorisations fixé par la modification du 23 novembre
-2016138 de la présente ordonnance n’est pas atteint, les autorisations restantes peuvent être octroyées ultérieurement. Elles sont alors imputées sur le nombre maximum d’autorisations réservé à la Confédération (ch. 1, let. b).
+2016156 de la présente ordonnance n’est pas atteint, les autorisations restantes peuvent être octroyées ultérieurement. Elles sont alors imputées sur le nombre maximum d’autorisations réservé à la Confédération (ch. 1, let. b).
 4. Le nombre maximum d’autorisations de séjour de courte durée délivrées aux
 personnes visées à l’art. 19a est fixé à 3000 au total:
 1er janvier–31 mars
@@ -3474,28 +3546,28 @@ personnes visées à l’art. 19a est fixé à 3000 au total:
 6. Si le nombre maximum d’autorisations fixé par la modification du 23 novembre
 2016 de la présente ordonnance n’est pas atteint, les autorisations restantes peuvent
 
-137
+155
 
 Nouvelle teneur selon le ch. I de l’O du 22 nov. 2017, en vigueur depuis le 1er janv. 2018
 (RO 2017 6539).
-138 RO 2016 4495
+156 RO 2016 4495
 
-47
+48
+
+Admission, séjour et exercice d’une activité lucrative. O
+
+142.201
+
+être octroyées ultérieurement. Elles sont reportées sur le premier trimestre de l’année
+suivante.
+
+49
 
 142.201
 
 Migration
 
-être octroyées ultérieurement. Elles sont reportées sur le premier trimestre de l’année
-suivante.
-
-48
-
-142.201
-
-Admission, séjour et exercice d’une activité lucrative. O
-
-Annexe 2139
+Annexe 2157
 (art. 20 et 20a)
 
 Nombre maximum d’autorisations de séjour
@@ -3564,7 +3636,7 @@ Nombre maximum pour la Confédération: 2250
 
 2. Ces maximums sont valables du 1er janvier au 31 décembre 2018.
 3. Si le nombre maximum d’autorisations fixé par la modification du 23 novembre
-2016140 de la présente ordonnance n’est pas atteint, les autorisations restantes peuvent être octroyées ultérieurement. Elles sont alors imputées sur le nombre maximum d’autorisations réservé à la Confédération (ch. 1, let. b).
+2016158 de la présente ordonnance n’est pas atteint, les autorisations restantes peuvent être octroyées ultérieurement. Elles sont alors imputées sur le nombre maximum d’autorisations réservé à la Confédération (ch. 1, let. b).
 4. Le nombre maximum d’autorisations de séjour délivrées aux personnes visées à
 l’art. 20a est fixé à 500 au total:
 1er janvier–31 mars
@@ -3587,52 +3659,55 @@ l’art. 20a est fixé à 500 au total:
 6. Si le nombre maximum d’autorisations fixé par la modification du 23 novembre
 2016 de la présente ordonnance n’est pas atteint, les autorisations restantes peuvent
 
-139
+157
 
 Nouvelle teneur selon le ch. I de l’O du 22 nov. 2017, en vigueur depuis le 1er janv. 2018
 (RO 2017 6539).
-140 RO 2016 4495
-
-49
-
-142.201
-
-Migration
-
-être octroyées ultérieurement. Elles sont reportées sur le premier trimestre de l’année
-suivante.
+158 RO 2016 4495
 
 50
 
 Admission, séjour et exercice d’une activité lucrative. O
 
 142.201
-Annexe 3141
+
+être octroyées ultérieurement. Elles sont reportées sur le premier trimestre de l’année
+suivante.
+
+51
+
+142.201
+
+Migration
+
+Annexe 3159
 (art. 1, al. 2)
 
 Accords d’association à Schengen
 Les accords d’association à Schengen comprennent les accords suivants:
 
-141
+159
 
-142
-143
-144
-145
-146
-147
+160
+161
+162
+163
+164
+165
+
+52
 
 a.
 
 Accord du 26 octobre 2004 entre la Confédération suisse, l’Union européenne et la Communauté européenne sur l’association de la Confédération
 suisse à la mise en œuvre, à l’application et au développement de l’acquis de
-Schengen142;
+Schengen160;
 
 b.
 
 Accord du 26 octobre 2004 sous forme d’échange de lettres entre le Conseil
 de l’Union européenne et la Confédération suisse concernant les Comités qui
-assistent la Commission européenne dans l’exercice de ses pouvoirs exécutifs143;
+assistent la Commission européenne dans l’exercice de ses pouvoirs exécutifs161;
 
 c.
 
@@ -3640,7 +3715,7 @@ Arrangement du 22 septembre 2011 entre l’Union européenne et la République d
 la Confédération suisse sur la participation de ces Etats aux travaux des
 comités qui assistent la Commission européenne dans l’exercice de ses
 pouvoirs exécutifs dans le domaine de la mise en œuvre, de l’application et
-du développement de l’acquis de Schengen144;
+du développement de l’acquis de Schengen162;
 
 d.
 
@@ -3648,19 +3723,19 @@ Accord du 17 décembre 2004 entre la Confédération suisse, la République
 d’Islande et le Royaume de Norvège sur la mise en œuvre, l’application et le
 développement de l’acquis de Schengen et sur les critères et les mécanismes
 permettant de déterminer l’Etat responsable de l’examen d’une demande
-d’asile introduite en Suisse, en Islande ou en Norvège145;
+d’asile introduite en Suisse, en Islande ou en Norvège163;
 
 e.
 
 Accord du 28 avril 2005 entre la Confédération suisse et le Royaume de
 Danemark sur la mise en œuvre, l’application et le développement des parties de l’acquis de Schengen basées sur les dispositions du Titre IV du Traité
-instituant la Communauté européenne146;
+instituant la Communauté européenne164;
 
 f.
 
 Protocole du 28 février 2008 entre la Confédération suisse, l’Union européenne, la Communauté européenne et la Principauté de Liechtenstein sur
 l’adhésion de la Principauté de Liechtenstein à l’accord entre la Confédération suisse, l’Union européenne et la Communauté européenne sur l’association de la Confédération suisse à la mise en œuvre, à l’application et au
-développement de l’acquis de Schengen147.
+développement de l’acquis de Schengen165.
 
 Introduite par le ch. I 3 de l’O du 22 oct. 2008 (Schengen et Dublin) (RO 2008 5421).
 Nouvelle teneur selon le ch. I de l’O du 18 sept. 2015, en vigueur depuis le 15 oct. 2015
@@ -3672,33 +3747,28 @@ RS 0.362.32
 RS 0.362.33
 RS 0.362.311
 
-51
+Admission, séjour et exercice d’une activité lucrative. O
 
 142.201
-
-Migration
-
-Annexe 4148
+Annexe 4166
 (art. 1, al. 3)
 
 Accords d’association à Dublin
 Les accords d’association à Dublin comprennent les accords suivants:
 
-148
+166
 
-149
-150
-151
-152
-
-52
+167
+168
+169
+170
 
 a.
 
 Accord du 26 octobre 2004 entre la Confédération suisse et la Communauté
 européenne relatif aux critères et aux mécanismes permettant de déterminer
 l’Etat responsable de l’examen d’une demande d’asile introduite dans un
-Etat membre ou en Suisse (AAD)149;
+Etat membre ou en Suisse (AAD)167;
 
 b.
 
@@ -3706,21 +3776,21 @@ Accord du 17 décembre 2004 entre la Confédération suisse, la République
 d’Islande et le Royaume de Norvège sur la mise en œuvre, l’application et le
 développement de l’acquis de Schengen et sur les critères et les mécanismes
 permettant de déterminer l’Etat responsable de l’examen d’une demande
-d’asile introduite en Suisse, en Islande ou en Norvège150;
+d’asile introduite en Suisse, en Islande ou en Norvège168;
 
 c.
 
 Protocole du 28 février 2008 entre la Confédération suisse, la Communauté
 européenne et la Principauté de Liechtenstein à l’accord entre la Confédération suisse et la Communauté européenne relatif aux critères et mécanismes
 de détermination de l’Etat responsable de l’examen d’une demande d’asile
-présentée dans un Etat membre ou en Suisse151;
+présentée dans un Etat membre ou en Suisse169;
 
 d.
 
 Protocole du 28 février 2008 entre la Confédération suisse, la Communauté
 européenne et la Principauté de Liechtenstein sur l’adhésion de la Principauté de Liechtenstein à l’accord entre la Communauté européenne et la Confédération suisse relatif aux critères et mécanismes de détermination de l’Etat
 responsable de l’examen d’une demande d’asile présentées dans un Etat
-Membre ou en Suisse152.
+Membre ou en Suisse170.
 
 Introduite par le ch. I 1 de l’O du 12 juin 2015 portant adaptation d’actes en raison de
 nouveautés en lien avec l’acquis de Dublin/Eurodac, en vigueur depuis le 1er juil. 2015
@@ -3729,3 +3799,11 @@ RS 0.142.392.68
 RS 0.362.32
 RS 0.142.393.141
 RS 0.142.395.141
+
+53
+
+142.201
+
+54
+
+Migration
