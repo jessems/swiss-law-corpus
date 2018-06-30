@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "339.220"
 title: "Verordnung über die von der Sanität Basel zu erhebenden Gebühren"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/339.220/versions/4278/show_as_json"
+version: "2018-07-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/339.220/versions/4443/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2843"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über die von der Sanität Basel zu erhebenden Gebühren
 
 (Gebührenverordnung Sanität)
 
-Vom 18. Dezember 2007 (Stand 1. Januar 2017)
+Vom 18. Dezember 2007 (Stand 1. Juli 2018)
 
 Der Regierungsrat des Kantons Basel-Stadt,
 
@@ -31,7 +31,7 @@ beschliesst:
 
 <sup>2<sup>bis</sup></sup> Soweit in dieser Verordnung nicht anders geregelt, werden die zwischen der Sanität Basel und der Gemeinsamen Einrichtung KVG gültigen Tarife angewendet. Die jeweils gültigen Tarife werden gemäss § 2 Abs. 1 des Gesetzes über Publikationen im Kantonsblatt und über die Gesetzessammlung des Kantons Basel-Stadt (Publikationsgesetz) vom 19.Oktober 2016 publiziert und sind zudem beim Justiz- und Sicherheitsdepartement einsehbar. \*
 
-<sup>3</sup> Besondere Bestimmungen des Regierungsrates betreffend die Pauschalabgeltung der Leistungen der Sanität bei Grossanlässen gehen dieser Verordnung vor.
+<sup>3</sup> Leistungen der Sanität im Zusammenhang mit Sport- und Konzertveranstaltungen werden nach Massgabe von § 18 Abs. 1 Ziff. 7 der Verordnung betreffend die Kantonspolizei des Kantons Basel-Stadt (Polizeiverordnung, PolV) vom 3. Juni 1997 in Rechnung gestellt. \*
 
 <sup>4</sup> Für Leistungen ausserhalb des Kantonsgebietes kann das Justiz- und Sicherheitsdepartement Vereinbarungen abschliessen, wobei die geltenden Tarife gemäss dieser Verordnung nicht unterschritten werden dürfen. \*
 
@@ -143,6 +143,7 @@ KB 22.12.2007
 | 20.05.2014 | 01.01.2014 | § 1 Abs. 2, lit. a) | geändert | - |
 | 20.05.2014 | 01.01.2014 | § 3 | totalrevidiert | - |
 | 20.05.2014 | 01.01.2014 | § 5 Abs. 1 | geändert | - |
+| 29.08.2017 | 01.07.2018 | § 1 Abs. 3 | geändert | KB 02.09.2017 |
 | 17.10.2017 | 01.01.2017 | § 1 Abs. 1 | geändert | KB 25.10.2017 |
 | 17.10.2017 | 01.01.2017 | § 1 Abs. 2 | aufgehoben | KB 25.10.2017 |
 | 17.10.2017 | 01.01.2017 | § 1 Abs. 2<sup>bis</sup> | eingefügt | KB 25.10.2017 |
@@ -192,6 +193,7 @@ KB 22.12.2007
 | § 1 Abs. 2, lit. a) | 20.05.2014 | 01.01.2014 | geändert | - |
 | § 1 Abs. 2, lit. b) | 16.08.2011 | 01.01.2011 | geändert | - |
 | § 1 Abs. 2<sup>bis</sup> | 17.10.2017 | 01.01.2017 | eingefügt | KB 25.10.2017 |
+| § 1 Abs. 3 | 29.08.2017 | 01.07.2018 | geändert | KB 02.09.2017 |
 | § 1 Abs. 4 | 09.12.2008 | 01.01.2009 | geändert | - |
 | § 2 Abs. 1, lit. a) | 16.08.2011 | 01.01.2011 | geändert | - |
 | § 2 Abs. 1, lit. a) | 17.10.2017 | 01.01.2017 | geändert | KB 25.10.2017 |
