@@ -3,15 +3,15 @@ jurisdiction: "SO"
 number: "126.1"
 title: "Gesetz über das Staatspersonal"
 lang: "de"
-version: "2017-10-01"
-source: "https://www.lexfind.ch/tolv/79418/de"
+version: "2018-07-01"
+source: "https://www.lexfind.ch/tolv/79419/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15992"
 format: "pdf"
 ---
 
 126.1
 Gesetz über das Staatspersonal
-Vom 27. September 1992 (Stand 1. Oktober 2017)
+Vom 27. September 1992 (Stand 1. Juli 2018)
 
 Der Kantonsrat von Solothurn
 gestützt auf Artikel 86 und 98 der Kantonsverfassung vom 8. Juni 1986
@@ -336,6 +336,9 @@ Probezeit beträgt beidseitig drei Monate. Wenn das Anstellungsverhältnis
 bis zu einem Jahr eingegangen wird, beträgt die Kündigungsfrist beidseitig einen Monat. Wird eine Stelle aufgehoben und kann der betroffenen
 Person kein anderer Arbeitsbereich zugewiesen werden, beträgt die Kündigungsfrist für den Arbeitgeber sechs Monate. Vorbehalten bleibt Absatz
 3.
+2bis
+Bei einer Kündigung gemäss § 27 Absatz 4 Buchstabe d beträgt die
+Kündigungsfrist für den Arbeitgeber sechs Monate.*
 3
 Im Anstellungsvertrag kann eine längere Kündigungsfrist vereinbart werden. Sie darf sechs Monate nicht übersteigen.
 4
@@ -355,7 +358,6 @@ den Chef oder die Chefin Finanzkontrolle,
 3.
 die Beauftragte oder den Beauftragten für Information und
 Datenschutz;
-
 6
 
 126.1
@@ -389,17 +391,19 @@ Die Anstellungsbehörde kann das Anstellungsverhältnis nach Ablauf der
 Probezeit kündigen, wenn wesentliche Gründe diesen Schritt rechtfertigen.
 4
 Wesentliche Gründe liegen vor, wenn
-a)
-die Arbeitsstelle aufgehoben wird und die Zuweisung eines andern
-Arbeitsbereiches nicht möglich ist;
+a)*
+die Arbeitsstelle ganz oder teilweise aufgehoben wird und die Zuweisung eines andern Arbeitsbereiches nicht möglich ist;
 b)
 der oder die Angestellte wegen mangelnder Eignung (Fach-, Führungs- oder Sozialkompetenz) nicht in der Lage ist, seine oder ihre
 Aufgaben zu erfüllen oder wenn er oder sie ungenügende Leistungen erbringt oder sein oder ihr Verhalten zu berechtigten Klagen
 Anlass gibt;
-c)
+c)*
 der oder die Angestellte eine strafbare Handlung begangen hat, die
 nach Treu und Glauben mit der korrekten Aufgabenerfüllung nicht
-vereinbar ist.
+vereinbar ist;
+d)*
+dem oder der Angestellten geänderte Anstellungsbedingungen gemäss § 35bis unterbreitet werden und dieser oder diese sich innert
+Monatsfrist damit nicht einverstanden erklärt.
 5
 Eine Kündigung durch die Anstellungsbehörde nach Absatz 4 Buchstabe b
 kann nur ausgesprochen werden, wenn dem oder der Angestellten vorgängig eine angemessene Bewährungsfrist eingeräumt und für den Fall
@@ -411,13 +415,15 @@ Die Kündigung zivilrechtlicher Anstellungsverhältnisse richtet sich nach
 dem Obligationenrecht.
 1
 
-§ 27bis* Kündigung zur Unzeit
-1
-Nach Ablauf der Probezeit gilt bei Arbeitsverhinderung wegen Krankheit
-oder Unfall eine Sperrfrist von zwölf Monaten. Im Übrigen sind die Bestimmungen des Obligationenrechts über die Kündigung zur Unzeit sinngemäss anzuwenden.
 7
 
 126.1
+§ 27bis* Kündigung zur Unzeit
+Nach Ablauf der Probezeit gilt bei Arbeitsverhinderung wegen Krankheit
+oder Unfall eine Sperrfrist von zwölf Monaten. Im Übrigen sind die Bestimmungen des Obligationenrechts über die Kündigung zur Unzeit sinngemäss anzuwenden.
+
+1
+
 § 27ter* Missbräuchliche und nichtige Kündigung
 Jede Kündigung ohne wesentlichen Grund ist missbräuchlich.
 2
@@ -465,19 +471,21 @@ werden.
 Das Dienstverhältnis endet, wenn der oder die Angestellte längerfristig
 oder dauernd an der Aufgabenerfüllung verhindert ist, mit dem Erlöschen
 des Anspruchs auf Lohnfortzahlung (§ 47 Absätze 1 und 2).
-§ 31* Erreichen der Altersgrenze
-Das Dienstverhältnis der Beamten und Beamtinnen und der Angestellten
-endet mit dem Erreichen der vom Regierungsrat festgesetzten Altersgrenze.
-2
-Absatz 1 findet auf die Pensionskasse Kanton Solothurn keine Anwendung.*
-1
 
 8
 
 126.1
-§ 32* Disziplinarische Entlassung eines Beamten oder einer Beamtin
+§ 31* Erreichen der Altersgrenze
 1
+Das Dienstverhältnis der Beamten und Beamtinnen und der Angestellten
+endet mit dem Erreichen der vom Regierungsrat festgesetzten Altersgrenze.
+2
+Absatz 1 findet auf die Pensionskasse Kanton Solothurn keine Anwendung.*
+§ 32* Disziplinarische Entlassung eines Beamten oder einer Beamtin
 Für die disziplinarische Entlassung gilt das Verantwortlichkeitsgesetz.
+
+1
+
 § 33*
 
 Entschädigung bei missbräuchlicher Kündigung; Abgangsentschädigung
@@ -509,7 +517,7 @@ Einzelheiten regelt der Regierungsrat in der Verordnung.
 …*
 
 2.3. Inhalt des Dienstverhältnisses
-2.3.1. Pflichten
+2.3.1. Pflichten und Umgestaltung des Anstellungsverhältnisses*
 § 34*
 
 …
@@ -524,15 +532,21 @@ zumutbare Aufgaben innerhalb des Staatsdienstes zu erfüllen.
 
 1
 
+9
+
+126.1
+§ 35bis* Umgestaltung des Anstellungsverhältnisses
+Der Arbeitgeber kann Staatsbediensteten im Zusammenhang mit einer
+Reorganisation die Umgestaltung des Anstellungsverhältnisses mit zumutbar geänderten Arbeitsbedingungen anbieten, welche spätestens nach
+Ablauf einer Frist von sieben Monaten auf den Ersten des darauffolgenden
+Monats in Kraft treten soll.
+1
+
 § 36* Arbeitszeit
 1
 Der Regierungsrat bestimmt die Arbeitszeit. Bei ausserordentlicher Geschäftslast kann er vorübergehend Überzeit anordnen.
 2
 Absatz 1 findet auf die Pensionskasse Kanton Solothurn keine Anwendung.*
-
-9
-
-126.1
 § 37* Wohnsitzpflicht
 Beamte und Beamtinnen sind verpflichtet, im Kanton Wohnsitz zu nehmen. Aus wichtigen privaten Gründen kann der Regierungsrat Ausnahmen
 bewilligen.
@@ -574,6 +588,13 @@ obliegt dem zuständigen Organ nach § 2bis.*
 Die Spezialgesetzgebung bleibt vorbehalten.
 1
 
+1)
+
+10
+
+BGS 114.1.
+
+126.1
 § 40
 Verbot der Annahme von Geschenken
 1
@@ -590,14 +611,6 @@ von Sachgeschäften, die ihre persönlichen Rechte und Pflichten, ihre materiell
 denen sie im Sinne von § 23 verbunden sind.
 2
 Die Spezialgesetzgebung bleibt vorbehalten.
-
-1)
-
-10
-
-BGS 114.1.
-
-126.1
 § 42* Nebenbeschäftigungen; öffentliche Ämter
 1
 Nebenbeschäftigungen und öffentliche Ämter müssen vor deren Annahme bewilligt werden.
@@ -630,7 +643,12 @@ privaten Rechts.
 § 45* Besoldungen und Entschädigungen
 Staatsbedienstete haben Anspruch auf eine Besoldung, die ihren Aufgaben, den damit verbundenen Anforderungen und Verantwortlichkeiten
 sowie ihrer Leistung entspricht.
-2
+
+1
+
+11
+
+126.1
 Der Regierungsrat beziehungsweise das zuständige Organ nach § 2bis regelt*
 a)
 die Besoldungen;
@@ -643,17 +661,12 @@ den Besoldungsanspruch bei Militär-, Zivilschutz- und Ersatzdienstleistungen.
 3
 Chefärzte oder Chefärztinnen sowie leitende Ärzte oder leitende Ärztinnen von Spitälern (§ 2 Abs. 3), denen das Recht eingeräumt wird, Privatpatienten im Spital zu behandeln, haben einen Teil des daraus resultierenden
 Einkommens dem Spital abzuliefern. Die Abgabe kann linear oder progressiv festgesetzt werden und beträgt höchstens 85 Prozent dieses Einkommens. Einzelheiten beschliesst der Regierungsrat.
-
-1
-
-11
-
-126.1
+4
 Der Kantonsrat regelt auf Antrag der Finanzkommission die Besoldungen
 und die Entschädigungen für die Mitglieder des Regierungsrates.*
 5
 …*
-4
+2
 
 § 45bis* Gesamtarbeitsvertrag
 Der Regierungsrat beziehungsweise das zuständige Organ nach § 2bis
@@ -680,10 +693,14 @@ neuen Vertrag einigen, gilt er während eines Jahres nach Ablauf der vertraglich
 höchstens zwei Jahre verlängern. Verweigert er die Verlängerung, kann er
 den Regierungsrat ermächtigen, das Dienstrecht im Rahmen der gesetzlichen Kompetenzen durch Verordnung zu regeln. Verweigert er diese Ermächtigung, kann er die an den Regierungsrat delegierten Kompetenzen
 wieder an sich ziehen.
-7
+1
+
+12
+
+126.1
 Verfügungen der Anstellungsbehörden, welche im Einzelfall gestützt auf
 den GAV erlassen werden, können nach § 53 Absatz 1 dieses Gesetzes angefochten werden.
-1
+7
 
 § 45ter* Rückforderung ungerechtfertigter Leistungen
 1
@@ -693,10 +710,6 @@ bereichert ist. Der Kanton darf seine Forderung mit Leistungen aus dem
 Dienstverhältnis verrechnen.
 2
 Die Verjährung richtet sich nach Artikel 67 Absatz 1 OR.
-
-12
-
-126.1
 § 45quater* Verjährung von Forderungen aus dem Dienstverhältnis
 1
 Die Verjährung von Forderungen aus dem Dienstverhältnis richtet sich
@@ -716,9 +729,11 @@ während der Probezeit für die Dauer von sechs Monaten;
 b)
 nach Ablauf der Probezeit für die Dauer von zwölf Monaten.
 2
-Während krankheits- oder unfallbedingten Absenzen besteht kein Anspruch auf die Ausrichtung von Zulagen für Bereitschaftsdienste, Nachtdienste, unregelmässige Arbeitszeiten oder Sondereinsätze. Der Anspruch
-auf Lohnfortzahlung kann gekürzt werden, wenn der Arbeitnehmer oder
-die Arbeitnehmerin die Krankheit oder den Unfall vorsätzlich oder grobfahrlässig herbeigeführt hat.*
+Während krankheits- oder unfallbedingten Absenzen besteht Anspruch
+auf die Ausrichtung von Zulagen für Bereitschaftsdienste, Nachtdienste,
+unregelmässige Arbeitszeiten oder Sondereinsätze. Der Anspruch auf
+Lohnfortzahlung kann gekürzt werden, wenn der Arbeitnehmer oder die
+Arbeitnehmerin die Krankheit oder den Unfall vorsätzlich oder grobfahrlässig herbeigeführt hat.*
 3
 Der Regierungsrat beziehungsweise das zuständige Organ nach § 2bis regelt den Anspruch auf Lohnfortzahlung für Arbeitnehmer und Arbeitnehmerinnen im befristeten Anstellungsverhältnis.*
 4
@@ -735,17 +750,18 @@ ist anwendbar. Leistungen der Invalidenversicherung, der Kantonalen Pensionskass
 Der Anspruch auf Taggeld besteht:
 a)
 bei krankheitsbedingter Arbeitsunfähigkeit von mindestens 25 Prozent während 12 Monaten;
-b)
-bei unfallbedingter Arbeitsunfähigkeit längstens bis zum Beginn
-einer Rente.
-2
-Der Regierungsrat beziehungsweise das zuständige Organ nach § 2bis regelt den Anspruch auf Taggeldleistungen für Arbeitnehmer und Arbeitnehmerinnen im befristeten Anstellungsverhältnis.*
 
 1
 
 13
 
 126.1
+b)
+
+bei unfallbedingter Arbeitsunfähigkeit längstens bis zum Beginn
+einer Rente.
+2
+Der Regierungsrat beziehungsweise das zuständige Organ nach § 2bis regelt den Anspruch auf Taggeldleistungen für Arbeitnehmer und Arbeitnehmerinnen im befristeten Anstellungsverhältnis.*
 § 47ter* Verrechnung
 Im Umfang der Lohnfortzahlung nach § 47 Absätze 1 und 3 sowie im Umfang der Taggeldleistungen nach § 47bis gehen die Ansprüche der Arbeitnehmer und Arbeitnehmerinnen gegenüber einer staatlichen Sozialversicherung, einer vom Arbeitgeber mitfinanzierten Kranken- oder Unfallversicherung sowie gegenüber haftpflichtigen Dritten auf den Arbeitgeber
 über.
@@ -789,19 +805,20 @@ Ein Case Management wird insbesondere bei Arbeitnehmern und Arbeitnehmerinnen ge
 a)
 voraussichtlich längere Zeit ganz oder teilweise arbeitsunfähig sind
 oder;
+
+14
+
+126.1
 b)
+
 wegen Krankheit oder Unfall möglicherweise über längere Zeit vermindert leistungsfähig sind.
+
 § 47octies* Datenschutz im Case Management
 1
 Die mit dem Case Management betraute Person bearbeitet Personendaten der oder des betroffenen Arbeitnehmers und Arbeitnehmerin, soweit
 dies zur Durchführung des Case Managements notwendig ist.
-14
-
-126.1
-Die mit dem Case Management betraute Person gibt weder der Arbeitgeberseite noch Dritten Personendaten aus dem Case Management bekannt, ausser wenn der oder die betroffene Arbeitnehmer und Arbeitnehmerin ausdrücklich eingewilligt hat.
-
 2
-
+Die mit dem Case Management betraute Person gibt weder der Arbeitgeberseite noch Dritten Personendaten aus dem Case Management bekannt, ausser wenn der oder die betroffene Arbeitnehmer und Arbeitnehmerin ausdrücklich eingewilligt hat.
 § 47novies* Übertragung des Case Managements
 Der Arbeitgeber kann die Durchführung des Case Managements dem
 Unfall- oder Krankentaggeldversicherer oder einer externen Fachstelle
@@ -845,17 +862,18 @@ Das Verfahren richtet sich sinngemäss nach den Vorschriften des Verantwortlichk
 3
 Für administrative Untersuchungen gegenüber Gerichtspersonen ist die
 Gerichtsverwaltungskommission zuständig.*
-4
-Für administrative Untersuchungen gegenüber dem Personal der Pensionskasse Kanton Solothurn (PKSO) ist das zuständige Organ nach § 2bis
-zuständig.*
-§ 50ter* Sozialmassnahmen
-1
-Der Regierungsrat erlässt nach Anhören der Personalverbände einen Sozialplan, wenn infolge wirtschaftlicher oder betrieblicher Massnahmen
-grösseren Personalbeständen gekündigt werden muss.
 
 15
 
 126.1
+4
+Für administrative Untersuchungen gegenüber dem Personal der Pensionskasse Kanton Solothurn (PKSO) ist das zuständige Organ nach § 2bis
+zuständig.*
+
+§ 50ter* Sozialmassnahmen
+1
+Der Regierungsrat erlässt nach Anhören der Personalverbände einen Sozialplan, wenn infolge wirtschaftlicher oder betrieblicher Massnahmen
+grösseren Personalbeständen gekündigt werden muss.
 2
 Er kann weitere Massnahmen und Leistungen zur sozialen Sicherung des
 Staatspersonals vorsehen, insbesondere die Unterstützung bei beruflicher
@@ -865,7 +883,6 @@ Der Kantonsrat bewilligt die nötigen Kredite.
 4
 Die Absätze 1 bis 3 finden auf die Pensionskasse Kanton Solothurn keine
 Anwendung.*
-
 § 50quater* Unterstützung der familienergänzenden Kinderbetreuung
 1
 Der Regierungsrat kann die familienergänzende Betreuung von Kindern
@@ -1526,6 +1543,10 @@ Beschluss
 09.05.2017
 09.05.2017
 09.05.2017
+09.05.2017
+09.05.2017
+09.05.2017
+09.05.2017
 
 Inkrafttreten
 01.06.2016
@@ -1535,28 +1556,12 @@ Inkrafttreten
 01.06.2016
 01.10.2017
 01.10.2017
+01.07.2018
+01.07.2018
+01.07.2018
+01.07.2018
 01.10.2017
 
-09.05.2017
-09.05.2017
-09.05.2017
-09.05.2017
-09.05.2017
-09.05.2017
-09.05.2017
-09.05.2017
-
-01.10.2017
-01.10.2017
-01.10.2017
-01.10.2017
-01.10.2017
-01.10.2017
-01.10.2017
-01.10.2017
-
-09.05.2017
-09.05.2017
 09.05.2017
 09.05.2017
 09.05.2017
@@ -1570,6 +1575,32 @@ Inkrafttreten
 
 01.10.2017
 01.10.2017
+01.10.2017
+01.07.2018
+01.07.2018
+01.10.2017
+01.10.2017
+01.10.2017
+01.10.2017
+01.10.2017
+
+09.05.2017
+09.05.2017
+09.05.2017
+09.05.2017
+09.05.2017
+09.05.2017
+09.05.2017
+09.05.2017
+09.05.2017
+09.05.2017
+09.05.2017
+09.05.2017
+09.05.2017
+
+01.10.2017
+01.10.2017
+01.07.2018
 01.10.2017
 01.10.2017
 01.10.2017
@@ -1591,11 +1622,17 @@ Element
 § 47novies
 § 2bis
 § 19 Abs. 2
+§ 26 Abs. 2bis
+§ 27 Abs. 4, a)
+§ 27 Abs. 4, c)
+§ 27 Abs. 4, d)
 § 28 Abs. 4,
 ater)
 § 31 Abs. 2
 § 33 Abs. 2
 § 33 Abs. 4
+Titel 2.3.1.
+§ 35bis
 § 36 Abs. 2
 § 39 Abs. 4bis
 § 45 Abs. 2
@@ -1611,10 +1648,16 @@ eingefügt
 eingefügt
 geändert
 eingefügt
+geändert
+geändert
+eingefügt
+eingefügt
 
 eingefügt
 geändert
 aufgehoben
+geändert
+eingefügt
 eingefügt
 eingefügt
 geändert
@@ -1625,6 +1668,8 @@ geändert
 geändert
 § 46 Abs. 2
 aufgehoben
+§ 47 Abs. 2
+geändert
 § 47 Abs. 3
 geändert
 § 47bis Abs. 2
@@ -1653,6 +1698,16 @@ GS 2016, 3
 GS 2016, 3
 GS 2017, 19
 GS 2017, 19
+GS 2017, 18
+GS 2017, 18
+GS 2017, 18
+GS 2017, 18
+GS 2017, 19
+GS 2017, 19
+GS 2017, 19
+GS 2017, 19
+GS 2017, 18
+GS 2017, 18
 GS 2017, 19
 GS 2017, 19
 GS 2017, 19
@@ -1660,10 +1715,7 @@ GS 2017, 19
 GS 2017, 19
 GS 2017, 19
 GS 2017, 19
-GS 2017, 19
-GS 2017, 19
-GS 2017, 19
-GS 2017, 19
+GS 2017, 18
 GS 2017, 19
 GS 2017, 19
 GS 2017, 19
@@ -1755,70 +1807,6 @@ Inkrafttreten
 01.08.2005
 01.08.2001
 
-GS Fundstelle
-GS 2017, 19
-GS 2012, 5
-GS 2017, 19
--
-
-01.09.2011
-01.09.2011
-01.08.2001
-01.09.2011
-01.09.2011
-01.08.2001
-01.08.2001
-01.08.2001
-01.08.2005
-
-Änderung
-geändert
-geändert
-aufgehoben
-eingefügt
-geändert
-geändert
-eingefügt
-totalrevidiert
-geändert
-totalrevidiert
-totalrevidiert
-totalrevidiert
-totalrevidiert
-totalrevidiert
-aufgehoben
-totalrevidiert
-geändert
-eingefügt
-aufgehoben
-totalrevidiert
-geändert
-geändert
-eingefügt
-Sachüberschrift
-geändert
-aufgehoben
-aufgehoben
-eingefügt
-Sachüberschrift
-geändert
-geändert
-geändert
-totalrevidiert
-aufgehoben
-totalrevidiert
-Sachüberschrift
-geändert
-geändert
-eingefügt
-totalrevidiert
-geändert
-aufgehoben
-eingefügt
-eingefügt
-totalrevidiert
-eingefügt
-
 § 21
 § 22
 § 22
@@ -1856,46 +1844,118 @@ Titel 2.2.
 01.09.2011
 
 § 26 Abs. 1
+§ 26 Abs. 2bis
 § 26bis
 § 27
 § 27 Abs. 1
 § 27 Abs. 2
+§ 27 Abs. 4, a)
+§ 27 Abs. 4, c)
+§ 27 Abs. 4, d)
 § 27bis
 § 27ter
 § 28
-§ 28 Abs. 4,
-abis)
-§ 28 Abs. 4,
-ater)
 
 22.03.2011
-22.03.2011
-08.11.2000
-22.03.2011
-22.03.2011
-08.11.2000
-08.11.2000
-08.11.2000
-23.06.2004
 09.05.2017
+22.03.2011
+08.11.2000
+22.03.2011
+22.03.2011
+09.05.2017
+09.05.2017
+09.05.2017
+08.11.2000
+08.11.2000
+08.11.2000
 
-01.10.2017
+01.09.2011
+01.07.2018
+01.09.2011
+01.08.2001
+01.09.2011
+01.09.2011
+01.07.2018
+01.07.2018
+01.07.2018
+01.08.2001
+01.08.2001
+01.08.2001
 
+Änderung
+geändert
+geändert
+aufgehoben
 eingefügt
+geändert
+geändert
+eingefügt
+totalrevidiert
+geändert
+totalrevidiert
+totalrevidiert
+totalrevidiert
+totalrevidiert
+totalrevidiert
+aufgehoben
+totalrevidiert
+geändert
+eingefügt
+aufgehoben
+totalrevidiert
+geändert
+geändert
+eingefügt
+Sachüberschrift
+geändert
+aufgehoben
+aufgehoben
+eingefügt
+Sachüberschrift
+geändert
+geändert
+geändert
+totalrevidiert
+aufgehoben
+totalrevidiert
+Sachüberschrift
+geändert
+geändert
+eingefügt
+eingefügt
+totalrevidiert
+geändert
+aufgehoben
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+totalrevidiert
 
+GS Fundstelle
 GS 2017, 19
-
+GS 2012, 5
+GS 2017, 19
+GS 9, 2011
+GS 9, 2011
+GS 2017, 18
 GS 9, 2011
 GS 9, 2011
 GS 9, 2011
-GS 9, 2011
-GS 9, 2011
+GS 2017, 18
+GS 2017, 18
+GS 2017, 18
 -
 
 23
 
 126.1
 Element
+§ 28 Abs. 4,
+abis)
+§ 28 Abs. 4,
+ater)
 § 29
 § 30
 § 31
@@ -1904,8 +1964,10 @@ Element
 § 33
 § 33 Abs. 2
 § 33 Abs. 4
+Titel 2.3.1.
 § 34
 § 35 Abs. 1
+§ 35bis
 § 36
 § 36 Abs. 2
 § 37
@@ -1931,6 +1993,25 @@ Element
 § 46
 
 Beschluss
+23.06.2004
+
+Inkrafttreten
+01.08.2005
+
+Änderung
+eingefügt
+
+GS Fundstelle
+-
+
+09.05.2017
+
+01.10.2017
+
+eingefügt
+
+GS 2017, 19
+
 08.11.2000
 08.11.2000
 21.02.2001
@@ -1939,8 +2020,10 @@ Beschluss
 08.11.2000
 09.05.2017
 09.05.2017
+09.05.2017
 08.11.2000
 08.11.2000
+09.05.2017
 21.02.2001
 09.05.2017
 08.11.2000
@@ -1965,7 +2048,6 @@ Beschluss
 21.02.2001
 09.05.2017
 
-Inkrafttreten
 01.08.2001
 01.08.2001
 01.01.2005
@@ -1974,8 +2056,10 @@ Inkrafttreten
 01.08.2001
 01.10.2017
 01.10.2017
+01.07.2018
 01.08.2001
 01.08.2001
+01.07.2018
 01.01.2004
 01.10.2017
 01.08.2001
@@ -2000,6 +2084,19 @@ Inkrafttreten
 01.01.2003
 01.10.2017
 
+GS 2017, 19
+GS 2017, 19
+GS 2017, 19
+GS 2017, 18
+GS 2017, 18
+GS 2017, 19
+GS 2017, 19
+GS 2014, 12
+GS 2017, 19
+GS 2015, 58
+GS 2017, 19
+GS 2017, 19
+
 § 46 Abs. 1
 § 46 Abs. 2
 § 46 Abs. 2
@@ -2019,9 +2116,92 @@ Inkrafttreten
 § 47 Abs. 1
 § 47 Abs. 2
 § 47 Abs. 2
+§ 47 Abs. 2
 § 47 Abs. 3
 § 47 Abs. 3
 § 47 Abs. 3
+
+08.11.2000
+27.01.2016
+08.11.2000
+27.01.2016
+09.05.2017
+23.06.2004
+03.07.2013
+27.01.2016
+
+01.08.2001
+01.06.2016
+01.08.2001
+01.06.2016
+01.07.2018
+01.01.2005
+01.01.2014
+01.06.2016
+
+totalrevidiert
+totalrevidiert
+totalrevidiert
+eingefügt
+totalrevidiert
+totalrevidiert
+geändert
+aufgehoben
+geändert
+aufgehoben
+geändert
+eingefügt
+totalrevidiert
+eingefügt
+totalrevidiert
+eingefügt
+geändert
+eingefügt
+totalrevidiert
+totalrevidiert
+geändert
+totalrevidiert
+totalrevidiert
+geändert
+geändert
+eingefügt
+aufgehoben
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+totalrevidiert
+Sachüberschrift
+geändert
+geändert
+geändert
+aufgehoben
+Sachüberschrift
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+
+24
+
+GS 2017, 19
+GS 2017, 19
+GS 2016, 3
+GS 2016, 3
+GS 2016, 3
+GS 2017, 18
+GS 2013, 29
+GS 2016, 3
+
+126.1
+Element
 § 47 Abs. 3
 § 47 Abs. 4
 § 47 Abs. 4
@@ -2029,121 +2209,6 @@ Inkrafttreten
 § 47 Abs. 6
 § 47bis
 § 47bis Abs. 2
-
-08.11.2000
-27.01.2016
-08.11.2000
-27.01.2016
-23.06.2004
-03.07.2013
-27.01.2016
-09.05.2017
-23.06.2004
-27.01.2016
-27.01.2016
-27.01.2016
-27.01.2016
-09.05.2017
-
-01.08.2001
-01.06.2016
-01.08.2001
-01.06.2016
-01.01.2005
-01.01.2014
-01.06.2016
-01.10.2017
-01.01.2005
-01.06.2016
-01.06.2016
-01.06.2016
-01.06.2016
-01.10.2017
-
-24
-
-Änderung
-totalrevidiert
-totalrevidiert
-totalrevidiert
-eingefügt
-totalrevidiert
-totalrevidiert
-geändert
-aufgehoben
-aufgehoben
-geändert
-totalrevidiert
-eingefügt
-totalrevidiert
-eingefügt
-geändert
-eingefügt
-totalrevidiert
-totalrevidiert
-geändert
-totalrevidiert
-totalrevidiert
-geändert
-geändert
-eingefügt
-aufgehoben
-eingefügt
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-totalrevidiert
-Sachüberschrift
-geändert
-geändert
-geändert
-aufgehoben
-Sachüberschrift
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-eingefügt
-geändert
-
-GS Fundstelle
-GS 2017, 19
-GS 2017, 19
-GS 2017, 19
-GS 2017, 19
-GS 2017, 19
-GS 2014, 12
-GS 2017, 19
-GS 2015, 58
-GS 2017, 19
-GS 2017, 19
-GS 2017, 19
-GS 2017, 19
-GS 2016, 3
-GS 2016, 3
-GS 2016, 3
-GS 2013, 29
-GS 2016, 3
-GS 2017, 19
-GS 2016, 3
-GS 2016, 3
-GS 2016, 3
-GS 2016, 3
-GS 2017, 19
-
-126.1
-Element
 § 47ter
 § 47quater
 § 47quater Abs. 1
@@ -2177,6 +2242,13 @@ Titel 2.3.3.
 § 57
 
 Beschluss
+09.05.2017
+23.06.2004
+27.01.2016
+27.01.2016
+27.01.2016
+27.01.2016
+09.05.2017
 27.01.2016
 27.01.2016
 09.05.2017
@@ -2210,6 +2282,13 @@ Beschluss
 08.11.2000
 
 Inkrafttreten
+01.10.2017
+01.01.2005
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
+01.10.2017
 01.06.2016
 01.06.2016
 01.10.2017
@@ -2243,6 +2322,13 @@ Inkrafttreten
 01.08.2001
 
 Änderung
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+eingefügt
+geändert
 eingefügt
 eingefügt
 geändert
@@ -2276,6 +2362,12 @@ aufgehoben
 aufgehoben
 
 GS Fundstelle
+GS 2017, 19
+GS 2016, 3
+GS 2016, 3
+GS 2016, 3
+GS 2016, 3
+GS 2017, 19
 GS 2016, 3
 GS 2016, 3
 GS 2017, 19
