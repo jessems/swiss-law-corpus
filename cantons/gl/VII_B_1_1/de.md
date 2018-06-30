@@ -3,41 +3,47 @@ jurisdiction: "GL"
 number: "VII B/1/1"
 title: "Raumentwicklungs- und Baugesetz"
 lang: "de"
-version: "2014-09-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/VII%20B/1/1/versions/1626/show_as_json"
+version: "2018-07-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/VII%20B/1/1/versions/2010/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6967"
 format: "lexwork"
 ---
 
 VII B/1/1
 
-Raumentwicklungs- und Baugesetz
+Raumentwicklungs- und Baugesetz \*
 
-Vom 02.05.2010 (Stand 01.09.2014)
+(RBG)
+
+Vom 02.05.2010 (Stand 01.07.2018)
 
 (Erlassen von der Landsgemeinde am 2. Mai 2010)
 
 # 1. Allgemeine Bestimmungen
 
-###### Art. 1 Zweck
+###### Art. 1 Gegenstand \*
 
 <sup>1</sup> Das Gesetz bildet die Grundlage für raumplanungs- und baurechtliche Massnahmen des Kantons und der Gemeinden und dient der Umsetzung des Bundesrechts.
 
-<sup>2</sup> Es bezweckt den Boden nach den anerkannten Zielen und Grundsätzen der Raumplanung haushälterisch zu nutzen und die natürlichen Lebensgrundlagen sowie die hohe Qualität der Landschaft und der baulichen Gestaltung der Ortsbilder zu erhalten und zu fördern.
+<sup>2–3</sup> … \*
 
-<sup>3</sup> Es sorgt für den angemessenen Ausgleich der Interessen der Allgemeinheit und des Einzelnen.
+###### Art. 1a \* Zweck
+
+<sup>1</sup> Das Gesetz bezweckt, den Boden nach den anerkannten Zielen und Grundsätzen der Raumplanung haushälterisch zu nutzen und die natürlichen Lebensgrundlagen sowie die hohe Qualität der Landschaft und der baulichen Gestaltung der Ortsbilder zu erhalten und zu fördern.
+
+<sup>2</sup> Es sorgt für den angemessenen Ausgleich der Interessen der Allgemeinheit und der Einzelnen.
 
 ###### Art. 2 Geltungsbereich
 
-<sup>1</sup> Der Geltungsbereich dieses Gesetzes erstreckt sich auf die Raumplanung und das Bauwesen sowie auf den Umwelt-, Natur- und Heimatschutz. Es regelt:
+<sup>1</sup> Der Geltungsbereich dieses Gesetzes erstreckt sich auf die Raumplanung und das Bauwesen sowie auf die damit zusammenhängenden Fragen des Umwelt-, Natur- und Heimatschutzes. Es regelt: \*
 
-- a. die Planung in Gemeinde und Kanton,
-- b. die baupolizeilichen Erfordernisse von Bauten und Anlagen,
-- c. das baupolizeiliche Verfahren.
+- a. \* die Planung in den Gemeinden und im Kanton;
+- b. \* die baupolizeilichen Erfordernisse von Bauten und Anlagen.
+- c. \* …
 
 ###### Art. 3 Allgemeine Zuständigkeiten
 
-<sup>1</sup> Die Oberaufsicht über die Raumplanung und das Bauwesen im Kanton liegt beim Regierungsrat.
+<sup>1</sup> Die Aufsicht über die Raumplanung und das Bauwesen im Kanton liegt beim Regierungsrat. \*
 
 <sup>2</sup> Das für die Raumentwicklung und das Bauwesen zuständige Departement (Departement) erfüllt alle Aufgaben, die nicht anderen Behörden übertragen sind. Es prüft und genehmigt namentlich die kommunalen Planungen nach diesem Gesetz. Es führt die kantonale Fachstelle für Raumentwicklung.
 
@@ -46,6 +52,10 @@ Vom 02.05.2010 (Stand 01.09.2014)
 ###### Art. 4 Behandlungsfristen
 
 <sup>1</sup> Der Landrat legt durch Verordnung Fristen für die Plangenehmigungsverfahren nach diesem Gesetz sowie für alle zur Errichtung und Änderung von Bauten und Anlagen erforderlichen Verfahren fest und regelt deren Wirkung.
+
+###### Art. 4a \* Gleichstellung der Geschlechter
+
+<sup>1</sup> Personen-, Funktions- und Berufsbezeichnungen in diesem Gesetz beziehen sich auf beide Geschlechter, soweit sich aus dem Sinn des Gesetzes nicht etwas anderes ergibt.
 
 # 2. Raumplanung
 
@@ -91,7 +101,7 @@ Vom 02.05.2010 (Stand 01.09.2014)
 
 <sup>3</sup> Das Ergebnis der kooperativen Planung ist nicht rechtsverbindlich, soweit es nicht in ein verbindliches Planungsinstrument umgesetzt wird.
 
-## 2.2. Kantonale Raumplanung
+## 2.2. Kantonale Richtplanung \*
 
 ###### Art. 9 Grundlagen
 
@@ -99,7 +109,7 @@ Vom 02.05.2010 (Stand 01.09.2014)
 
 <sup>2</sup> Er bestimmt, gestützt auf die Grundlagen, wie sich das Kantonsgebiet in den Grundzügen räumlich entwickeln soll (kantonales Raumkonzept).
 
-<sup>3</sup> Er berücksichtigt die Planungen des Bundes, die Richtpläne der Nachbarkantone, regionale und kommunale Entwicklungskonzepte (Leitbilder) und Pläne sowie die kommunalen Richtpläne.
+<sup>3</sup> Er berücksichtigt die Planungen des Bundes, die Richtpläne der Nachbarkantone, regionale und kommunale Entwicklungskonzepte (Leitbilder, Agglomerationsprogramme usw.) und Pläne sowie die kommunalen Richtpläne. \*
 
 <sup>4</sup> Kantonale Behörden, Gemeinden, Zweckverbände und gemeinwirtschaftliche Unternehmen sind zur Mitarbeit verpflichtet und haben die von ihnen verlangten Grundlagen zur Verfügung zu stellen.
 
@@ -139,7 +149,7 @@ Vom 02.05.2010 (Stand 01.09.2014)
 
 <sup>1</sup> Das Departement überprüft die im Richtplan vorgesehenen Massnahmen und Prozesse regelmässig in Hinsicht auf ihre zeitliche und inhaltliche Verwirklichung.
 
-<sup>2</sup> Die Regierung erstattet dem Landrat periodisch Bericht über die Raumordnung und Raumentwicklung im Kanton.
+<sup>2</sup> Der Regierungsrat erstattet dem Landrat und dem Bund alle vier Jahre Bericht über die Raumordnung und Raumentwicklung im Kanton. \*
 
 ## 2.3. Raumplanung der Gemeinden
 
@@ -157,7 +167,7 @@ Vom 02.05.2010 (Stand 01.09.2014)
 
 <sup>1</sup> Die Gemeinde erstellt einen kommunalen Richtplan.
 
-<sup>2</sup> Dieser legt insbesondere die angestrebte räumliche Entwicklung bezüglich Nutzung, Verkehr, Ausstattung und Gestaltung, Versorgung und Entsorgung sowie nachhaltiger Energieversorgung fest. Er kann sich auch auf die angestrebten Veränderungen beschränken.
+<sup>2</sup> Dieser legt insbesondere die angestrebte räumliche Entwicklung bezüglich Nutzung, Innenentwicklung, Verkehr, Ausstattung und Gestaltung, Versorgung und Entsorgung sowie nachhaltiger Energieversorgung fest. Er kann sich auch auf die angestrebten Veränderungen beschränken. \*
 
 <sup>3</sup> Er zeigt auf, wie die raumwirksamen Tätigkeiten der Gemeinde mit jenen der Nachbargemeinde(n) und dem Kanton koordiniert und aufeinander abgestimmt werden.
 
@@ -200,7 +210,7 @@ Vom 02.05.2010 (Stand 01.09.2014)
 
 ###### Art. 19 Inhalt (Grundnutzungen)
 
-<sup>1</sup> Die Gemeinde scheidet im Zonenplan Bau- und Nichtbaugebiete aus. Diesen können verschiedene Nutzungszonen mit unterschiedlicher Nutzungsart und Nutzungsintensität sowie verschiedene Regelbauvorschriften und Immissionstoleranzen zugeordnet werden.
+<sup>1</sup> Die Gemeinde scheidet im Zonenplan Bau- und Nichtbaugebiete aus. Diesen können verschiedene Nutzungszonen mit unterschiedlicher Nutzungsart und Nutzungsintensität sowie verschiedene Regelbauvorschriften und Immissionstoleranzen zugeordnet werden. Die Gemeinden können weitere Arten von Bauzonen festlegen. \*
 
 <sup>2</sup> Es können folgende, nicht abschliessend aufgezählte Nutzungszonen bezeichnet werden:
 
@@ -211,7 +221,7 @@ Vom 02.05.2010 (Stand 01.09.2014)
   -  Arbeitszonen,
   -  Zonen für öffentliche Bauten und Anlagen,
   -  Sport- und Intensiverholungszonen,
-  -  Weilerzonen, Erhaltungszonen,
+  -  …
   -  Freihalte-, Grünzonen,
   -  Verkehrsflächen;
 - b. im Nichtbaugebiet
@@ -220,7 +230,8 @@ Vom 02.05.2010 (Stand 01.09.2014)
   -  Grünzonen, Naturschutzzonen,
   -  Abbauzonen,
   -  Deponiezonen,
-  -  übriges Gebiet.
+  -  übriges Gebiet und Gebiete, für die eine bestimmte Nutzung erst später zugelassen wird;
+  -  Weilerzonen, Erhaltungszonen.
 
 ###### Art. 20 Überlagernde Zonen
 
@@ -298,27 +309,74 @@ Vom 02.05.2010 (Stand 01.09.2014)
 
 <sup>1</sup> Die Gemeinde legt Baureglement, Zonenplan und Sondernutzungspläne unter Eröffnung einer Einsprachefrist von 30 Tagen öffentlich auf. Die amtliche Bekanntmachung erfolgt im kantonalen Amtsblatt.
 
-<sup>2</sup> Bei Sondernutzungsplänen sind die Baubereiche während der Auflage zu profilieren. Die Eigentümer oder Baurechtsnehmer von Grundstücken im Plangebiet sowie Anstösser, soweit deren Grundstücke nicht mehr als 30 m vom Plangebiet entfernt sind, sind schriftlich zu verständigen.
+<sup>2</sup> Bei Sondernutzungsplänen sind die Baubereiche während der Auflage zu profilieren. Die Eigentümer oder Baurechtsnehmer von Grundstücken im Plangebiet sowie Anstösser, soweit deren Grundstücke nicht mehr als 30 Meter vom Plangebiet entfernt sind, sind schriftlich zu verständigen. \*
 
 ###### Art. 26 Einsprache
 
 <sup>1</sup> Während der Auflagefrist kann jedermann, der ein eigenes schutzwürdiges Interesse nachweist, schriftlich und begründet Einsprache beim Gemeinderat erheben.
 
-###### Art. 27 Beschlussfassung
+<sup>2</sup> Der Gemeinderat entscheidet über eingegangene Einsprachen. Der Einspracheentscheid ist den Einsprechern schriftlich mitzuteilen. \*
 
-<sup>1</sup> Baureglement und Zonenplan werden nach Abschluss des Einspracheverfahrens vom Gemeinderat nötigenfalls bereinigt und nach Massgabe der Gemeindegesetzgebung den Stimmberechtigten oder dem Gemeindeparlament zum Erlass unterbreitet.
+<sup>3</sup> Im Einspracheverfahren vorgenommene Änderungen der Planungsinstrumente sind öffentlich aufzulegen. Vorbehalten bleiben geringfügige Änderungen im Sinne von Artikel 29. \*
 
-<sup>2</sup> Sondernutzungspläne werden nach Abschluss des Einspracheverfahrens von dem nach Massgabe der Gemeindegesetzgebung zuständigen Gemeindeorgan definitiv erlassen.
+<sup>4</sup> Das Beschwerdeverfahren richtet sich nach Artikel 27b. \*
+
+###### Art. 27 Erlass von Baureglement und Zonenplan \*
+
+<sup>1</sup> Baureglement und Zonenplan werden vom Gemeinderat nach Abschluss des Einspracheverfahrens nach Artikel 26 den Stimmberechtigten zum Erlass unterbreitet. \*
+
+<sup>2</sup> Die Stimmberechtigten können das Baureglement und den Zonenplan gesamthaft oder teilweise annehmen, gesamthaft ablehnen oder mit einem Antrag auf Änderung an den Gemeinderat zurückweisen. Abänderungsanträge zu Baureglements- oder Zonenplanvorlagen sind im Sinne von Artikel 52 des Gemeindegesetzes[^1] zwingend vor der Durchführung der Gemeindeversammlung einzureichen. \*
+
+<sup>3</sup> Der Beschluss der Stimmberechtigten ist im kantonalen Amtsblatt zu publizieren. \*
+
+<sup>4</sup> Direkt Betroffenen wird der Beschluss mit einer Rechtsmittelbelehrung individuell eröffnet. \*
+
+###### Art. 27a \* Erlass von Sondernutzungsplänen
+
+<sup>1</sup> Sondernutzungspläne werden vom Gemeinderat erlassen. Gleichzeitig mit dem Erlass entscheidet er über die Einsprachen und bereinigt den Sondernutzungsplan. Im Einspracheverfahren vorgenommene Änderungen sind nochmals öffentlich aufzulegen. Vorbehalten bleiben geringfügige Änderungen im Sinne von Artikel 29.
+
+<sup>2</sup> Sondernutzungspläne sind dem fakultativen Referendum zu unterstellen.
+
+<sup>3</sup> Das fakultative Referendum richtet sich nach Artikel 44 Absatz 2 des Gemeindegesetzes.
+
+<sup>4</sup> Die Stimmberechtigten können den Sondernutzungsplan gesamthaft annehmen oder ablehnen oder mit einem Antrag auf Änderung an den Gemeinderat zurückweisen.
+
+<sup>5</sup> Die Beschlüsse des Gemeinderates bzw. der Stimmberechtigten sind im kantonalen Amtsblatt zu publizieren.
+
+<sup>6</sup> Direkt Betroffenen wird der Beschluss mit einer Rechtsmittelbelehrung individuell eröffnet.
+
+###### Art. 27b \* Beschwerde
+
+<sup>1</sup> Gegen folgende Beschlüsse betreffend Zonenplan, Baureglement und Sondernutzungspläne kann Beschwerde beim Departement erhoben werden:
+
+- a. zustimmende Beschlüsse der Stimmberechtigten, wenn der Beschwerdeführer im öffentlichen Auflageverfahren gegen die beschlossene Planfestlegung Einsprache erhoben hat;
+- b. ablehnende Beschlüsse der Stimmberechtigten, wenn vom Beschwerdeführer eine Verletzung des Anspruchs auf Änderung nach Artikel 29 geltend gemacht wird;
+- c. Gemeinderatsentscheide im vereinfachten Verfahren (geringfügige Änderungen);
+- d. Beschlüsse des Gemeinderates über Sondernutzungspläne, wenn der Beschwerdeführer im öffentlichen Auflageverfahren gegen die beschlossene Planfestlegung Einsprache erhoben hat und wenn kein Referendumsverfahren durchgeführt wird.
 
 ###### Art. 28 Genehmigung
 
 <sup>1</sup> Kommunale Richtpläne, Baureglemente, Zonenpläne und Sondernutzungspläne bedürfen der Genehmigung durch das Departement.
 
+<sup>2</sup> Das Departement entscheidet gleichzeitig mit dem Genehmigungsbeschluss auch über die eingegangenen Beschwerden. \*
+
+<sup>3</sup> Genehmigungsentscheide des Departements unterliegen unmittelbar der Beschwerde ans Verwaltungsgericht. \*
+
 ###### Art. 29 Überprüfung und Änderung
 
-<sup>1</sup> Kommunale Richtpläne, Baureglemente, Zonenpläne und Sondernutzungspläne sind zu überprüfen und allenfalls zu ändern, wenn sich die tatsächlichen oder rechtlichen Verhältnisse wesentlich geändert haben, wenn sich neue Aufgaben stellen oder es aus wichtigen öffentlichen Interessen geboten erscheint.
+<sup>1</sup> Kommunale Richtpläne, Baureglemente, Zonen- und Sondernutzungspläne sind zu überprüfen und allenfalls zu ändern, wenn sich die tatsächlichen oder rechtlichen Verhältnisse wesentlich geändert haben, wenn sich neue Aufgaben stellen oder es aus wichtigen öffentlichen Interessen geboten erscheint. \*
 
 <sup>2</sup> Für Änderungen ist das gleiche Verfahren durchzuführen wie beim Erlass.
+
+<sup>3</sup> Geringfügige Änderungen an Zonenplänen und Sondernutzungsplänen können ohne öffentliche Auflage vorgenommen werden, wenn die von ihnen direkt betroffenen Grundeigentümer, die Mehrheit der Eigentümer der angrenzenden Grundstücke und die Baurechtsinhaber sich mit ihnen einverstanden erklärt haben. Nicht zustimmende Grundeigentümer werden unter Ansetzung einer Einsprachefrist von 30 Tagen angeschrieben. \*
+
+<sup>4</sup> Geringfügige Änderungen an Zonen- und Sondernutzungsplänen werden durch den Gemeinderat erlassen. Sie unterstehen weder dem fakultativen noch dem obligatorischen Referendum und bedürfen der Genehmigung des Departements. \*
+
+<sup>5</sup> Änderungen an Zonen- und Sondernutzungsplänen gelten als geringfügig, wenn: \*
+
+- a. keine öffentlichen Interessen berührt werden;
+- b. keine Änderung des dem Zonen- oder Sondernutzungsplan zugrunde liegenden Konzepts einhergeht; und
+- c. bei Zonenplänen eine kleine Fläche betroffen ist, in der Regel höchstens 500 Quadratmeter.
 
 ###### Art. 30 Wirkung
 
@@ -345,9 +403,153 @@ Vom 02.05.2010 (Stand 01.09.2014)
 
 <sup>2</sup> Einsprache und Beschwerde haben keine aufschiebende Wirkung.
 
+###### Art. 32a \* Bedingte Zonenplanänderungen
+
+<sup>1</sup> Zonenplanänderungen können mit folgenden aufschiebenden oder auflösenden Bedingungen verknüpft werden:
+
+- a. Pflicht zur Landumlegung oder Grenzbereinigung (Art. 40 f.);
+- b. Fristen zur Bebauung;
+- c. Kaufrecht für Entwicklungsgebiete;
+- d. Befristung der Zonenzuweisung;
+- e. projektbezogene Einzonung.
+
+<sup>2</sup> Die Bedingungen nach Absatz 1 sind durch die Gemeinde im Grundbuch anzumerken.
+
+<sup>3</sup> Der Gemeinderat erlässt einen Feststellungsbeschluss über den Eintritt oder das Ausbleiben einer Bedingung und publiziert diesen im kantonalen Amtsblatt.
+
+<sup>4</sup> Wird eine auflösende Bedingung bis zum Ablauf der gesetzten Frist nicht erfüllt, so fällt der Boden von Gesetzes wegen in die vorherige Zone zurück.
+
 ###### Art. 33 Verträge
 
-<sup>1</sup> Bei Ein-, Aus- und Umzonung schliesst die Gemeinde wenn immer möglich mit den Eigentümern der Grundstücke verwaltungsrechtliche Verträge ab, welche namentlich den Planungswertausgleich, die fristgerechte Überbauung, ein allfälliges Kaufrecht der Gemeinde und Ähnliches regeln.
+<sup>1</sup> Bei Ein-, Aus- und Umzonung kann die Gemeinde mit den Eigentümern der Grundstücke öffentlich-rechtliche Verträge abschliessen. \*
+
+<sup>1a</sup> Öffentlich-rechtliche Verträge können insbesondere der Förderung der Verfügbarkeit von Bauland nach Artikel 15a des Raumplanungsgesetzes[^2] und der Regelung von Leistungen der Grundeigentümer im Interesse der Öffentlichkeit dienen. \*
+
+<sup>2</sup> Das Vorhandensein eines öffentlich-rechtlichen Vertrags ist durch die Gemeinde im Grundbuch anzumerken. \*
+
+###### Art. 33a \* Kaufrecht der Gemeinde
+
+<sup>1</sup> Die Gemeinden können im Zonenplan die strategischen und im öffentlichen Interesse liegenden Bauzonenflächen bezeichnen, welche innert zehn Jahren nach Erschliessung überbaut oder zur Überbauung veräussert sein müssen.
+
+<sup>2</sup> Ausgenommen sind Grundstücke, die voraussichtlich innert 15 Jahren für den Eigenbedarf eines Betriebs benötigt werden.
+
+<sup>3</sup> Diese Frist steht still, wenn sich der Baubeginn aus Gründen verzögert, welche die Bauherrschaft nicht zu vertreten hat, insbesondere wegen Rechtsmittelverfahren in Sondernutzungsplan- oder Baubewilligungsverfahren.
+
+<sup>4</sup> Haben die Grundeigentümer die bezeichneten Grundstücke nach Ablauf der festgelegten Frist weder zur Überbauung veräussert noch überbaut, haben die Gemeinden das Recht, das Grundstück oder einen Teil davon zum Verkehrswert zu kaufen, sofern das öffentliche Interesse am Erwerb die entgegenstehenden privaten Interessen überwiegt.
+
+<sup>5</sup> Bei einer Veräusserung beginnt die Frist nicht neu zu laufen.
+
+<sup>6</sup> Die Gemeinde teilt den Grundeigentümern mindestens zwei Jahre im Voraus ihr Kaufinteresse schriftlich mit.
+
+<sup>7</sup> Nach Ablauf der Frist erlässt die Gemeinde eine entsprechende Verfügung über die Ausübung des Kaufrechts.
+
+### 2.4.1.a Mehrwertabgabe \*
+
+###### Art. 33b \* Abgabetatbestand
+
+<sup>1</sup> Für erhebliche Vorteile, die durch raumplanerische Massnahmen entstehen, wird eine Abgabe erhoben.
+
+<sup>2</sup> Als raumplanerische Massnahmen im Sinne von Absatz 1 gelten insbesondere:
+
+- a. die Neuzuweisung zu einer Bau-, einer Abbau- oder Deponiezone;
+- b. die Um- oder Aufzonung, wenn die Nutzungsmöglichkeiten dadurch verbessert werden;
+- c. Sondernutzungsplanungen, mit welchen gegenüber der Regelbauweise eine Mehrnutzung zugelassen wird;
+- d. die Abparzellierung oder Entlassung eines Grundstücks oder Grundstücksteils aus dem Geltungsbereich des bäuerlichen Bodenrechts gemäss dem Bundesgesetz über das bäuerliche Bodenrecht[^3].
+
+<sup>3</sup> Die Pflicht zur Leistung der Mehrwertabgabe entsteht mit Eintritt der Rechtskraft der raumplanerischen Massnahme.
+
+<sup>4</sup> Nicht der Mehrwertabgabe unterstehen folgende raumplanerischen Massnahmen:
+
+- a. die Zuweisung von Land der politischen Gemeinden oder des Kantons in die Zone für öffentliche Bauten und Anlagen;
+- b. die Anpassung von Nutzungsvorschriften im kommunalen Baureglement bzw. in der übergeordneten Gesetzgebung.
+
+###### Art. 33c \* Abgabepflicht (Abgabesubjekt)
+
+<sup>1</sup> Die Mehrwertabgabe ist von den Grundeigentümern zu entrichten, welche als Folge einer raumplanerischen Massnahme einen Mehrwert erlangen.
+
+<sup>2</sup> Mehrere Grundeigentümer haften solidarisch.
+
+<sup>3</sup> Alle Rechtsnachfolger haften solidarisch für die im Zeitpunkt des Grundstückerwerbs noch ausstehenden Mehrwertabgaben.
+
+###### Art. 33d \* Abgabebefreiung
+
+<sup>1</sup> Der Landrat legt den Betrag des Mehrwerts in einer Verordnung fest, unterhalb dessen infolge Geringfügigkeit keine Mehrwertabgabe zu entrichten ist.
+
+###### Art. 33e \* Abgabehöhe
+
+<sup>1</sup> Die Höhe der Mehrwertabgabe beträgt mindestens 20 Prozent des Mehrwerts.
+
+<sup>2</sup> Die Mehrwertabgabe wird auf den Zeitpunkt der Rechtskraft der raumplanerischen Massnahme berechnet.
+
+###### Art. 33f \* Berechnung des Mehrwerts
+
+<sup>1</sup> Der Mehrwert entspricht der Differenz zwischen dem Verkehrswert des Bodens vor und nach Rechtskraft der raumplanerischen Massnahme. Er ist mit anerkannten Methoden zu bestimmen.
+
+<sup>2</sup> Die Gemeinde ermittelt den Mehrwert. Sie kann dafür externe Fachpersonen beauftragen.
+
+<sup>3</sup> Der Mehrwert ist um den Betrag zu kürzen, der zur Beschaffung oder zum Bau einer landwirtschaftlichen Ersatzbaute im Sinne von Artikel 5 Absatz 1quater des Raumplanungsgesetzes verwendet wird, wenn die Investition in den folgenden fünf Jahren seit Inkrafttreten der raumplanerischen Massnahme erfolgt.
+
+###### Art. 33g \* Festlegung der Mehrwertabgabe
+
+<sup>1</sup> Der Gemeinderat verfügt die zu leistende Mehrwertabgabe. Die Verfügung richtet sich an die abgabepflichtigen Grundeigentümer und bezeichnet die zugrundeliegende raumplanerische Massnahme, den Berechnungszeitpunkt, die Abgabenhöhe und den Zeitpunkt der Fälligkeit.
+
+<sup>2</sup> Der Rechtsschutz richtet sich nach dem Verwaltungsrechtspflegegesetz[^4].
+
+###### Art. 33h \* Vertragliche Regelung zur Mehrwertabgabe
+
+<sup>1</sup> Die Mehrwertabgabe kann im Sinne von Artikel 33 auch vertraglich geregelt werden.
+
+<sup>2</sup> Neben der Höhe der Mehrwertabgabe kann der Vertrag weitere Leistungen der Grundeigentümer im öffentlichen Interesse beinhalten, insbesondere die Errichtung eines öffentlichen Spielplatzes, öffentlich zugänglicher Parkplätze oder eine Landabtretung.
+
+<sup>3</sup> Leistungen nach Absatz 2 können bei der Bemessung des Mehrwertausgleichs angemessen berücksichtigt werden.
+
+###### Art. 33i \* Sicherung der Forderung
+
+<sup>1</sup> Zur Sicherung der Forderungen aus einer Mehrwertabgabe besteht gemäss Artikel 227 f. des Einführungsgesetzes zum Zivilgesetzbuch[^5] zugunsten der Gemeinde ein gesetzliches Grundpfandrecht, das allen eingetragenen Pfandrechten vorgeht.
+
+<sup>2</sup> Das gesetzliche Grundpfandrecht entsteht mit Eintritt der Rechtskraft der raumplanerischen Massnahme und ist im kantonalen Grundbuch anzumerken.
+
+<sup>3</sup> Die Gemeinde meldet das Grundpfandrecht zur Anmerkung im kantonalen Grundbuch an.
+
+###### Art. 33j \* Fälligkeit
+
+<sup>1</sup> Die Mehrwertabgabe wird fällig, wenn der planungsbedingte Mehrwert durch Veräusserung oder Überbauung realisiert wird.
+
+<sup>2</sup> Als Veräusserung gilt jeder Eigentumswechsel und jede Übertragung der wirtschaftlichen Verfügungsgewalt. Die Bestimmungen von Artikel 106 des Steuergesetzes[^6] betreffend die steuerbegründenden Veräusserungen bei der Erhebung der Grundstückgewinnsteuer sind sinngemäss anwendbar.
+
+<sup>3</sup> Als Zeitpunkt der Überbauung gilt die Bauabnahme.
+
+<sup>4</sup> Bei Veräusserung oder Überbauung eines Teils des Grundstücks wird die gesamte Mehrwertabgabe fällig. Ist eine Etappierung vorgesehen, wird die Abgabe anteilsmässig fällig.
+
+<sup>5</sup> Nicht als Veräusserung gelten die Vererbung oder die Schenkung von Grundstücken.
+
+<sup>6</sup> Ist streitig, ob die Fälligkeit eingetreten ist, erlässt der Gemeinderat eine Feststellungsverfügung.
+
+<sup>7</sup> Die Gemeindebuchhaltung stellt die gestützt auf die Verfügung oder den Vertrag geschuldete Mehrwertabgabe in Rechnung. Gegen die Höhe der Abgabe kann zu diesem Zeitpunkt kein Rechtsmittel mehr ergriffen werden.
+
+###### Art. 33k \* Stundung
+
+<sup>1</sup> Der Gemeinderat kann die Zahlung der Mehrwertabgabe in Härtefällen auf begründetes Gesuch hin maximal fünf Jahre stunden oder eine Ratenzahlung zulassen.
+
+<sup>2</sup> Eigentümer, welche den Boden im Baurecht abgeben, können auf Antrag die Abgabe über die Laufzeit des Baurechts jährlich abzahlen. Bei einem allfälligen Bodenverkauf wird der Restbetrag fällig.
+
+<sup>3</sup> Die Gemeinde kann allfällige Mehraufwendungen in Rechnung stellen.
+
+###### Art. 33l \* Meldepflichten
+
+<sup>1</sup> Das kantonale Grundbuchamt meldet der Gemeinde die Veräusserung von Grundstücken, bei welchen im Grundbuch eine Mehrwertabgabe angemerkt ist.
+
+<sup>2</sup> Die Behörde, welche die Entlassung von Grundstücken oder Grundstücksteilen aus dem Geltungsbereich des bäuerlichen Bodenrechts bewilligt, meldet dies dem zuständigen Gemeinderat, damit dieser die Mehrwertabgabe verfügen kann.
+
+<sup>3</sup> Die kommunale Baubewilligungsbehörde meldet der Gemeindebuchhaltung, wenn eine Baubewilligung auf einem mehrwertabgabepflichtigen Grundstück erteilt wird.
+
+<sup>4</sup> Die Gemeindebuchhaltung meldet nach Eingang der Zahlung die Löschung des Grundpfandrechts im kantonalen Grundbuch an.
+
+###### Art. 33m \* Verwendung der Erträge
+
+<sup>1</sup> Der Ertrag aus der Mehrwertabgabe ist zweckgebunden zur Finanzierung von Entschädigungen bei materieller Enteignung aufgrund einer raumplanerischen Massnahme und allfälliger Rückerstattung von Mehrwertabgaben oder für weitere Massnahmen der Raumplanung im Sinne des Raumplanungsgesetzes zu verwenden.
+
+<sup>2</sup> Der Ertrag aus der Mehrwertabgabe verbleibt der jeweiligen Gemeinde, welche auch über die zweckgebundene Verwendung entscheidet.
 
 ### 2.4.2. Erschliessung
 
@@ -372,6 +574,8 @@ Vom 02.05.2010 (Stand 01.09.2014)
 <sup>1</sup> Die Gemeinden erstellen ein Erschliessungsprogramm. Dieses bestimmt in Abstimmung mit der Finanzplanung, welche Teile der Bauzone zu welchem Zeitpunkt erschlossen werden und welches der Erneuerungs- bzw. Werterhaltungsbedarf der bestehenden Erschliessungsanlagen ist.
 
 <sup>2</sup> Das Erschliessungsprogramm ist im Verfahren des kommunalen Richtplanes zu erlassen und für die Behörden verbindlich. Es ist öffentlich bekannt zu machen und kann von jedermann eingesehen werden.
+
+<sup>3</sup> Gestützt auf Artikel 32 Absatz 3 der Raumplanungsverordnung[^7] prüft das Departement, ob in den Fällen, in welchen die Bauzonen durch die Gemeinden nicht innerhalb der in ihren Erschliessungsprogrammen vorgesehenen Fristen erschlossen werden, die entsprechenden Zonenpläne angepasst werden müssen. \*
 
 ###### Art. 37 Erschliessungsreglement
 
@@ -417,7 +621,7 @@ Vom 02.05.2010 (Stand 01.09.2014)
 - b. Verkehrs- und Erschliessungsanlagen,
 - c. Ausführung von Schutzbauwerken und Renaturierungsmassnahmen.
 
-<sup>2</sup> Die formelle Enteignung richtet sich nach den Bestimmungen des Einführungsgesetzes zum Zivilgesetzbuch (EG ZGB)[^1].
+<sup>2</sup> Die formelle Enteignung richtet sich nach den Bestimmungen des Einführungsgesetzes zum Zivilgesetzbuch (EG ZGB)[^8].
 
 ###### Art. 43 Beschränkungen ohne Entschädigungspflicht; materielle Enteignung
 
@@ -447,7 +651,8 @@ Vom 02.05.2010 (Stand 01.09.2014)
 
 - a. wenn es tatsächlich erschlossen ist; zur Erschliessung gehört auch eine auf die Nutzung abgestimmte und den örtlichen Verhältnissen angemessene Erschliessung durch den öffentlichen Verkehr und Langsamverkehr;
 - b. wenn es nach Lage, Grösse, Form und Beschaffenheit für die zonengemässe Überbauung geeignet ist, und eine allenfalls nötige Landumlegung oder Grenzbereinigung nicht erschwert oder verunmöglicht wird;
-- c. wenn, wo nötig, ein Sondernutzungsplan vorliegt (Art. 20 Bst. d, 44, 56).
+- c. \* wenn, ein Sondernutzungsplan vorliegt (Art. 20 Abs. 1 Bst. d, Art. 44 und 56);
+- d. \* wenn die Bebauung oder die Erhältlichkeit des Landes durch Einzonungsbedingungen oder einen öffentlich-rechtlichen Vertrag gesichert ist.
 
 ###### Art. 46 Überbauungsplanpflicht
 
@@ -469,9 +674,9 @@ Vom 02.05.2010 (Stand 01.09.2014)
 
 ###### Art. 49 Energie
 
-<sup>1</sup> Bauten und Anlagen sind nach den Vorschriften der Energiegesetzgebung[^2] zu gestalten, zu betreiben und zu unterhalten. Die Mindestanforderungen richten sich nach der Spezialgesetzgebung.
+<sup>1</sup> Bauten und Anlagen sind nach den Vorschriften der Energiegesetzgebung[^9] zu gestalten, zu betreiben und zu unterhalten. Die Mindestanforderungen richten sich nach der Spezialgesetzgebung.
 
-<sup>2</sup> Müssen bei bestehenden Bauten im Rahmen von Umbauten oder Renovationen die Aussenisolationen verstärkt werden, können die Abstandsvorschriften gegenüber Grundstücksgrenzen, Gebäuden, Wäldern und Gewässern entsprechend unterschritten werden.
+<sup>2</sup> Muss bei bestehenden Bauten im Rahmen von Umbauten oder Renovationen die Aussendämmung verstärkt werden, können die Abstandsvorschriften gegenüber Grundstücksgrenzen, Gebäuden, Wäldern und Gewässern entsprechend unterschritten werden. \*
 
 <sup>3</sup> … \*
 
@@ -481,35 +686,41 @@ Vom 02.05.2010 (Stand 01.09.2014)
 
 ###### Art. 51 Grenzabstände
 
-<sup>1</sup> Der Grenzabstand beträgt vorbehältlich anderer nachbarrechtlicher Abmachungen 4,00 m.
+<sup>1</sup> Der Grenzabstand beträgt vorbehältlich anderer nachbarrechtlicher Abmachungen 4,00 Meter. \*
 
-<sup>2</sup> Bei vier- und fünfgeschossigen Wohnbauten beträgt der Grenzabstand mindestens 3/4 der Fassadenhöhe des höheren Gebäudes, abzüglich 4,00 m.
+<sup>1a</sup> Die Gemeinden können im Baureglement grössere Grenzabstände vorsehen. \*
 
-<sup>3</sup> Das Bauen auf der Grenze ist bei Erstellung von Doppel- und Reihenhäusern gestattet.
+<sup>2</sup> Bei vier- und höhergeschossigen Wohnbauten beträgt der Grenzabstand mindestens drei Viertel der Fassadenhöhe des höheren Gebäudes, abzüglich 4,00 Meter. \*
 
-<sup>4</sup> Für eingeschossige An- und Nebenbauten mit einer Grundfläche von maximal 50,0 m² beträgt der Grenzabstand mindestens 1,50 m, wenn die Fassadenhöhe der An- bzw. Nebenbauten im Bereich dieser Grenze nicht mehr als 3,30 m beträgt. Der Dachvorsprung darf 50 cm nicht überschreiten.
+<sup>3</sup> Das Bauen auf der Grenze ist bei Erstellung von Doppel- und Reihenhäusern sowie bei geschlossener Bauweise gestattet. \*
+
+<sup>4</sup> Für eingeschossige An- und Nebenbauten mit einer Grundfläche von maximal 50,0 Quadratmeter beträgt der Grenzabstand mindestens 1,50 Meter, wenn die Fassadenhöhe der An- bzw. Nebenbauten im Bereich dieser Grenze nicht mehr als 3,30 Meter beträgt. Der Dachvorsprung darf 0,50 Meter nicht überschreiten. \*
 
 <sup>5</sup> Die Grenzabstände werden von den Umfassungswänden an gerechnet.
 
 <sup>6</sup> Unterirdische Gebäude und Gebäudeteile unterliegen keinen Abstandsvorschriften.
 
+<sup>7</sup> Die Einhaltung der Grenzabstandsvorschriften bzw. das Vorliegen einer nachbarrechtlichen Abmachung ist von der Baubewilligungsbehörde zu prüfen. Diese Abmachung hat in Form einer im Grundbuch eingetragenen Dienstbarkeit vorzuliegen. \*
+
+<sup>8</sup> Inhaltlich unklare nachbarrechtliche Abmachungen sind auf dem zivilrechtlichen Weg zu klären. Die Baubewilligung ist zu erteilen. \*
+
 ###### Art. 52 Gebäudeabstand
 
-<sup>1</sup> Bei offener Bauweise muss der Abstand von Bauten und Anlagen unter sich mindestens 3/4 der Fassadenhöhe des höheren Gebäudes entsprechen, darf aber nicht weniger als 8 m betragen. Eingeschossige Bauten und Anlagen mit einer Fassadenhöhe bis zu 3,30 m fallen bei der Berechnung des Gebäudeabstandes ausser Betracht.
+<sup>1</sup> Bei offener Bauweise muss der Abstand von Gebäuden unter sich mindestens drei Viertel der Fassadenhöhe des höheren Gebäudes entsprechen, darf aber nicht weniger als 8,00 Meter betragen. Eingeschossige Gebäude mit einer Fassadenhöhe bis zu 3,30 Meter fallen bei der Berechnung des Gebäudeabstandes ausser Betracht. \*
 
 <sup>2</sup> Für Wohnbauten mit sechs und mehr Geschossen wird der Gebäudeabstand bzw. der Abstand zur Parzellengrenze durch Baulinien im Überbauungsplan festgelegt.
 
 <sup>3</sup> Die Gebäudeabstände werden von den Umfassungswänden an gerechnet.
 
-<sup>4</sup> Bei Bauten und Anlagen im bestehenden Dorfgebiet und im Rahmen von Überbauungsplänen kann der Gemeinderat Ausnahmen von diesen Abständen bewilligen, soweit kein öffentliches Interesse dagegen steht.
+<sup>4</sup> Bei Gebäuden im bestehenden Dorfgebiet und im Rahmen von Sondernutzungsplänen kann der Gemeinderat Ausnahmen von diesen Abständen bewilligen, soweit kein öffentliches Interesse dagegen steht. \*
 
 ###### Art. 53 Waldabstand
 
-<sup>1</sup> Der Abstand von Bauten und Anlagen gegenüber Wald beträgt mindestens 15 m. Die Gemeinde kann aus besonderen Gründen mit Baulinien andere Abstände vorsehen.
+<sup>1</sup> Der Abstand von Bauten und Anlagen gegenüber Wald beträgt mindestens 15 Meter. Die Gemeinde kann aus besonderen Gründen mit Baulinien andere Abstände vorsehen. \*
 
 <sup>2</sup> Baulinien gemäss Absatz 1 bedürfen der Genehmigung durch die zuständige kantonale Verwaltungsbehörde.
 
-###### Art. 54 Gewässerabstand
+###### Art. 54 Gewässerabstand / Gewässerraum \*
 
 <sup>1</sup> Für Bauten und Anlagen ist grundsätzlich ein so grosser Gewässerabstand einzuhalten, dass bei Eingriffen in das Gewässer dessen natürlicher Verlauf beibehalten oder wiederhergestellt werden kann.
 
@@ -517,8 +728,9 @@ Vom 02.05.2010 (Stand 01.09.2014)
 
 <sup>2</sup> Ist die Lage von Bauten und Anlagen nicht durch besondere gesetzliche Vorschriften bestimmt und muss kein Gewässerraum festgelegt werden, so gelten folgende Abstände: \*
 
-- a. zum oberen Böschungsrand stehender oder fliessender, künstlicher und natürlicher Gewässer innerhalb der Bauzonen mindestens 5 m;
-- b. \* ausserhalb der Bauzonen bei Seen, Linth und Sernf 30 m und ausserhalb der Bauzonen bei den übrigen Gewässern mindestens 10 m.
+- a. \* zum oberen Böschungsrand stehender oder fliessender, künstlicher und natürlicher Gewässer innerhalb der Bauzonen mindestens 5 Meter;
+- b. \* ausserhalb der Bauzonen bei Seen, Linth und Sernf 30 Meter;
+- c. \* ausserhalb der Bauzonen bei den übrigen Gewässern mindestens 10 Meter.
 
 <sup>3</sup> Die Gemeinden können aus besonderen Gründen mit einer Baulinie andere als die in Absatz 2 aufgeführten Abstände vorsehen. Solche Baulinien bedürfen der Genehmigung durch die zuständige kantonale Verwaltungsbehörde. \*
 
@@ -537,13 +749,13 @@ Vom 02.05.2010 (Stand 01.09.2014)
 - c. die öffentlichen Strassen nicht derart beeinflusst werden, dass mit Stausituationen zu rechnen ist;
 - d. mit der bestehenden Infrastruktur ohne Ausbau verträglich sind oder die erforderlichen Ausbauten im kommunalen Richtplan vorgesehen und die Kosten nach Massgabe des Nutzens umgelegt sind. Die entsprechenden Nachweise sind von den Gesuchstellenden zu erbringen.
 
-<sup>2</sup> Verkaufseinheiten oder Einkaufszentren mit einer Verkaufsfläche für Waren des täglichen Bedarfs von mehr als 500 m² dürfen nur in Siedlungsschwerpunkten errichtet werden.
+<sup>2</sup> Verkaufseinheiten oder Einkaufszentren mit einer Verkaufsfläche für Waren des täglichen Bedarfs von mehr als 500 Quadratmeter dürfen nur in Siedlungsschwerpunkten errichtet werden. Ein Siedlungsschwerpunkt liegt dann vor, wenn bezüglich der zu realisierenden Verkaufsfläche ein hinreichendes Kundenpotenzial in angemessener Distanz für den Langsamverkehr und den öffentlichen Verkehr besteht. \*
 
 <sup>3</sup> Bauten und Anlagen von überörtlicher Bedeutung mit grossem Benutzer- oder Kundenkreis müssen mit dem öffentlichen Verkehr (öV) erschlossen sein.
 
 ###### Art. 57 Abstellflächen für Motorfahrzeuge
 
-<sup>1</sup> Die Pflicht zur Erstellung von Autoabstellplätzen richtet sich auch nach der Qualität der Erschliessung durch den öV. Bei guter öV-Anbindung kann die Erstellung von Parkplätzen begrenzt und auf die Entrichtung einer Ersatzabgabe verzichtet werden.
+<sup>1</sup> Die Pflicht zur Erstellung von Autoabstellplätzen richtet sich auch nach der Qualität der Erschliessung durch den öffentlichen Verkehr oder einem Mobilitätsmanagement. Bei guter Anbindung an den öffentlichen Verkehr oder geeignetem Mobilitätsmanagement kann die Erstellung von Parkplätzen begrenzt und auf die Entrichtung einer Ersatzabgabe verzichtet werden. \*
 
 <sup>2</sup> Soweit keine genügende Erschliessung durch den öV möglich ist, sind bei Neubauten und Umbauten ausreichende Abstellflächen auf privatem Grund zur Verfügung zu stellen. Das Nähere regelt die Bauverordnung.
 
@@ -551,9 +763,15 @@ Vom 02.05.2010 (Stand 01.09.2014)
 
 <sup>4</sup> Ist die Erstellung der geforderten Abstellplätze nicht möglich oder aufgrund anderer öffentlicher Interessen nicht zulässig, sind angemessene Ersatzabgaben zu entrichten, die zweckgebunden zur Beschaffung gemeinsamer Parkierungsanlagen verwendet werden.
 
-###### Art. 58 Spielplätze
+<sup>5</sup> Die Massnahmen des Mobilitätsmanagements sind in Form eines Mobilitätskonzepts mit dem Baugesuch einzureichen. \*
 
-<sup>1</sup> Die Gemeinde kann in der Bau- und Nutzungsordnung für Überbauungen Spielplätze vorschreiben.
+<sup>6</sup> Bei Wegfall des Mobilitätsmanagements kann die Errichtung von Parkplätzen nachträglich verlangt oder eine angemessene Ersatzabgabe nachgefordert werden. \*
+
+###### Art. 58 Spielplätze und Freiflächen \*
+
+<sup>1</sup> Die Gemeinde kann in der Bau- und Nutzungsordnung für Überbauungen Spielplätze und Freiflächen vorschreiben. \*
+
+<sup>2</sup> Im Rahmen von Sondernutzungsplänen, die insbesondere der inneren Verdichtung dienen, sind ausreichende, qualitativ hochwertige Spiel- und Freiflächen zwingend vorzusehen. \*
 
 ###### Art. 59 Duldung öffentlicher Vorrichtungen
 
@@ -563,11 +781,12 @@ Vom 02.05.2010 (Stand 01.09.2014)
 
 ###### Art. 60
 
-<sup>1</sup> Sofern keine öffentlichen Interessen verletzt werden, kann die zuständige Gemeindebehörde nach Abwägung der beteiligten privaten Interessen Ausnahmen von kantonalen und kommunalen Vorschriften oder Plänen bewilligen:
+<sup>1</sup> Sofern keine öffentlichen Interessen verletzt werden, kann die Gemeinde nach Abwägung der beteiligten privaten Interessen Ausnahmen von kantonalen und kommunalen Vorschriften oder Plänen bewilligen: \*
 
 - a. bei ausserordentlichen Verhältnissen, insbesondere wenn eine unzumutbare Härte, eine unverhältnismässige Erschwernis oder ein sinnwidriges Ergebnis entstünde;
 - b. für Bauten und Anlagen zur Erfüllung gesetzlicher Aufgaben oder Vorschriften;
-- c. für befristet bewilligte Bauten und Anlagen.
+- c. \* für befristet bewilligte Bauten und Anlagen;
+- d. \* bei untergeordneten Abweichungen, mit dem Ziel der inneren Verdichtung, wenn ein qualitativ hochwertiges Projekt sichergestellt ist.
 
 <sup>2</sup> Der Zweck der Zone darf weder vereitelt noch gefährdet werden.
 
@@ -577,11 +796,13 @@ Vom 02.05.2010 (Stand 01.09.2014)
 
 ###### Art. 61
 
-<sup>1</sup> Bestehende, rechtmässig erstellte Bauten und Anlagen, die den geltenden Vorschriften oder Plänen nicht mehr entsprechen, dürfen erhalten und erneuert werden.
+<sup>1</sup> Bestehende, rechtmässig erstellte Bauten und Anlagen, welche den geltenden Vorschriften oder Plänen nicht mehr entsprechen, dürfen erhalten und erneuert oder bei Zerstörung durch höhere Gewalt wiederaufgebaut werden. \*
 
 <sup>2</sup> Solche Bauten und Anlagen dürfen zudem umgebaut, massvoll erweitert oder in ihrer Nutzung geändert werden, wenn dadurch die Abweichung zum geltenden Recht nicht wesentlich verstärkt wird und keine überwiegenden öffentlichen und nachbarlichen Interessen entgegenstehen.
 
 <sup>3</sup> Solche Bauten und Anlagen sind bei Änderungen den geltenden Vorschriften so weit als möglich, sinnvoll und zumutbar anzupassen.
+
+<sup>4</sup> Die Gemeinde kann im Baureglement die Zulässigkeit des freiwilligen Abbruchs und Wiederaufbaus regeln. \*
 
 ### 3.1.5. Bauten ausserhalb der Bauzonen
 
@@ -602,6 +823,14 @@ Vom 02.05.2010 (Stand 01.09.2014)
 ###### Art. 65 Bauten in Streusiedlungsgebieten und landschaftsprägende Bauten
 
 <sup>1</sup> Änderungen von Bauten in Streusiedlungsgebieten und von landschaftsprägenden Bauten werden im Rahmen des Bundesrechts bewilligt.
+
+###### Art. 65a \* Rückbauverpflichtung
+
+<sup>1</sup> Mit der kantonalen und kommunalen Bewilligung kann insbesondere für neue landwirtschaftliche Ökonomiebauten sowie für standortgebundene und befristet bewilligte Bauten und Anlagen eine Rückbauverpflichtung verfügt werden.
+
+<sup>2</sup> Werden die Bauten und Anlagen nicht mehr ihrem Zweck entsprechend genutzt oder ist ihre bestimmungsgemässe Lebensdauer abgelaufen, so kann die kommunale Bewilligungsbehörde den Rückbau verlangen.
+
+<sup>3</sup> Die Rückbauverpflichtung ist von der kommunalen Baubehörde im kantonalen Grundbuch anzumerken.
 
 ## 3.2. Formelles Baurecht
 
@@ -713,7 +942,7 @@ Vom 02.05.2010 (Stand 01.09.2014)
 
 ###### Art. 79
 
-<sup>1</sup> Der Rechtsschutz in Planungs- und Bausachen richtet sich unter Vorbehalt der nachfolgenden Absätze nach dem Verwaltungsrechtspflegegesetz[^3].
+<sup>1</sup> Der Rechtsschutz in Planungs- und Bausachen richtet sich unter Vorbehalt von Artikel 26 ff. und der nachfolgenden Absätze nach dem Verwaltungsrechtspflegegesetz. \*
 
 <sup>2</sup> Erste Beschwerdeinstanz gegenüber Verfügungen, die in koordinierten Verfahren zu erlassen sind, ist:
 
@@ -731,7 +960,7 @@ Vom 02.05.2010 (Stand 01.09.2014)
 
 ###### Art. 80 Strafbestimmungen
 
-<sup>1</sup> Wer Bauten oder Anlagen ohne Bewilligung oder unter Verletzung einer solchen erstellt, wer geschützte Naturobjekte und Heimatschutzobjekte ohne Bewilligung oder unter Verletzung von Vorschriften beseitigt, wer sonst wie diesem Gesetz, den gestützt darauf erlassenen Vorschriften, Verfügungen und Entscheiden zuwiderhandelt, wird mit einer Busse bis zu 30'000 Franken bestraft. \*
+<sup>1</sup> Wer Bauten oder Anlagen ohne Bewilligung oder unter Verletzung einer solchen erstellt, wer geschützte Natur- und Heimatschutzobjekte ohne Bewilligung oder unter Verletzung von Vorschriften beseitigt, wer sonst wie diesem Gesetz, den gestützt darauf erlassenen Vorschriften, Verfügungen und Entscheiden zuwiderhandelt, wird mit einer Busse von 1000 bis maximal 30 000 Franken bestraft. \*
 
 <sup>2</sup> Strafbar ist die vorsätzliche oder fahrlässige Widerhandlung, begangen durch Bauherren, Eigentümer, sonstige Berechtigte, Projektverfasser, Unternehmer und Bauleiter. \*
 
@@ -739,7 +968,9 @@ Vom 02.05.2010 (Stand 01.09.2014)
 
 <sup>4</sup> An Stelle einer juristischen Person oder einer Kollektiv- oder Kommanditgesellschaft sind die natürlichen Personen strafbar, die für sie gehandelt haben oder hätten handeln sollen. Können diese nicht ohne unverhältnismässigen Untersuchungsaufwand festgestellt werden, wird die juristische Person oder die Gesellschaft zur Bezahlung der Busse verurteilt. \*
 
-<sup>5</sup> Die Verfolgungsverjährung beträgt 5 Jahre. \*
+<sup>5</sup> Die Verfolgungsverjährung beträgt fünf Jahre. \*
+
+<sup>6</sup> Zuständigkeit und Verfahren richten sich nach dem Einführungsgesetz zur Schweizerischen Strafprozessordnung und zur Schweizerischen Jugendstrafprozessordnung[^10]. \*
 
 ###### Art. 81 Einstellung von Bauarbeiten
 
@@ -787,13 +1018,19 @@ Vom 02.05.2010 (Stand 01.09.2014)
 
 <sup>2</sup> Die materiellen Vorschriften des bisherigen Rechts bleiben anwendbar, wenn angesichts der bereits getätigten Vorbereitungsarbeiten die Anpassung an das neue Recht nicht zumutbar ist; dies ist namentlich der Fall, wenn im Zusammenhang mit einem Vorhaben, welches planungsrechtlicher Vorkehrungen bedarf, bereits eine öffentliche Auflage stattgefunden hat.
 
+###### Art. 87a \* Einlagen von Mehrwertabgaben
+
+<sup>1</sup> Die Gemeinden erheben die Mehrwertabgaben nach diesem Gesetz für diejenigen Fälle, die ab Inkrafttreten der Bestimmungen von Artikel 33b ff. in Rechtskraft erwachsen.
+
+<sup>2</sup> Die Bestimmungen über die Mehrwertabgabe von Artikel 33b ff. gelten nicht für Zonenplanrevisionen, wenn das öffentliche Auflageverfahren vor dem Inkrafttreten der Bestimmungen durchgeführt worden ist.
+
 ###### Art. 88 Aufhebung bisherigen Rechts
 
 <sup>1</sup> Mit dem Inkrafttreten dieses Gesetzes werden alle ihm widersprechenden Bestimmungen aufgehoben, insbesondere das Raumplanungs- und Baugesetz für den Kanton Glarus vom 1. Mai 1988.
 
 ###### Art. 89 Änderungen bisherigen Rechts
 
-<sup>1</sup> Mit dem Inkrafttreten dieses Gesetzes werden die nachstehenden Gesetze wie folgt geändert:[^4]
+<sup>1</sup> Mit dem Inkrafttreten dieses Gesetzes werden die nachstehenden Gesetze wie folgt geändert:[^11]
 
 ###### Art. 90 Zusammenführung mit anderen Änderungen
 
@@ -803,7 +1040,7 @@ Vom 02.05.2010 (Stand 01.09.2014)
 
 <sup>1</sup> Der Regierungsrat bestimmt das Inkrafttreten dieses Gesetzes.
 
-Datum des Inkrafttretens: 1. Juli 2011[^5]
+Datum des Inkrafttretens: 1. Juli 2011[^12]
 
 SBE XI/5 353
 
@@ -824,27 +1061,214 @@ SBE XI/5 353
 | 04.05.2014 | 01.09.2014 | Art. 80 Abs. 3 | eingefügt | SBE 2014 39 |
 | 04.05.2014 | 01.09.2014 | Art. 80 Abs. 4 | eingefügt | SBE 2014 39 |
 | 04.05.2014 | 01.09.2014 | Art. 80 Abs. 5 | eingefügt | SBE 2014 39 |
+| 07.05.2017 | 01.07.2018 | Erlasstitel | geändert | SBE 2018 05 |
+| 07.05.2017 | 01.07.2018 | Art. 1 | Sachüberschrift geänd. | SBE 2018 05 |
+| 07.05.2017 | 01.07.2018 | Art. 1 Abs. 2 | aufgehoben | SBE 2018 05 |
+| 07.05.2017 | 01.07.2018 | Art. 1 Abs. 3 | aufgehoben | SBE 2018 05 |
+| 07.05.2017 | 01.07.2018 | Art. 1a | eingefügt | SBE 2018 05 |
+| 07.05.2017 | 01.07.2018 | Art. 2 Abs. 1 | geändert | SBE 2018 05 |
+| 07.05.2017 | 01.07.2018 | Art. 2 Abs. 1, a. | geändert | SBE 2018 05 |
+| 07.05.2017 | 01.07.2018 | Art. 2 Abs. 1, b. | geändert | SBE 2018 05 |
+| 07.05.2017 | 01.07.2018 | Art. 2 Abs. 1, c. | aufgehoben | SBE 2018 05 |
+| 07.05.2017 | 01.07.2018 | Art. 3 Abs. 1 | geändert | SBE 2018 05 |
+| 07.05.2017 | 01.07.2018 | Art. 4a | eingefügt | SBE 2018 05 |
+| 07.05.2017 | 01.07.2018 | Titel 2.2. | geändert | SBE 2018 05 |
+| 07.05.2017 | 01.07.2018 | Art. 9 Abs. 3 | geändert | SBE 2018 05 |
+| 07.05.2017 | 01.07.2018 | Art. 14 Abs. 2 | geändert | SBE 2018 05 |
+| 07.05.2017 | 01.07.2018 | Art. 16 Abs. 2 | geändert | SBE 2018 05 |
+| 07.05.2017 | 01.07.2018 | Art. 19 Abs. 1 | geändert | SBE 2018 05 |
+| 07.05.2017 | 01.07.2018 | Art. 19 Abs. 2, a., 7. | aufgehoben | SBE 2018 05 |
+| 07.05.2017 | 01.07.2018 | Art. 19 Abs. 2, b., 6. | geändert | SBE 2018 05 |
+| 07.05.2017 | 01.07.2018 | Art. 19 Abs. 2, b., 7. | eingefügt | SBE 2018 05 |
+| 07.05.2017 | 01.07.2018 | Art. 25 Abs. 2 | geändert | SBE 2018 05 |
+| 07.05.2017 | 01.07.2018 | Art. 26 Abs. 2 | eingefügt | SBE 2018 05 |
+| 07.05.2017 | 01.07.2018 | Art. 26 Abs. 3 | eingefügt | SBE 2018 05 |
+| 07.05.2017 | 01.07.2018 | Art. 26 Abs. 4 | eingefügt | SBE 2018 05 |
+| 07.05.2017 | 01.07.2018 | Art. 27 | Sachüberschrift geänd. | SBE 2018 05 |
+| 07.05.2017 | 01.07.2018 | Art. 27 Abs. 1 | geändert | SBE 2018 05 |
+| 07.05.2017 | 01.07.2018 | Art. 27 Abs. 2 | geändert | SBE 2018 05 |
+| 07.05.2017 | 01.07.2018 | Art. 27 Abs. 3 | eingefügt | SBE 2018 05 |
+| 07.05.2017 | 01.07.2018 | Art. 27 Abs. 4 | eingefügt | SBE 2018 05 |
+| 07.05.2017 | 01.07.2018 | Art. 27a | eingefügt | SBE 2018 05 |
+| 07.05.2017 | 01.07.2018 | Art. 27b | eingefügt | SBE 2018 05 |
+| 07.05.2017 | 01.07.2018 | Art. 28 Abs. 2 | eingefügt | SBE 2018 05 |
+| 07.05.2017 | 01.07.2018 | Art. 28 Abs. 3 | eingefügt | SBE 2018 05 |
+| 07.05.2017 | 01.07.2018 | Art. 29 Abs. 1 | geändert | SBE 2018 05 |
+| 07.05.2017 | 01.07.2018 | Art. 29 Abs. 3 | eingefügt | SBE 2018 05 |
+| 07.05.2017 | 01.07.2018 | Art. 29 Abs. 4 | eingefügt | SBE 2018 05 |
+| 07.05.2017 | 01.07.2018 | Art. 29 Abs. 5 | eingefügt | SBE 2018 05 |
+| 07.05.2017 | 01.07.2018 | Art. 32a | eingefügt | SBE 2018 05 |
+| 07.05.2017 | 01.07.2018 | Art. 33 Abs. 1 | geändert | SBE 2018 05 |
+| 07.05.2017 | 01.07.2018 | Art. 33 Abs. 1a | eingefügt | SBE 2018 05 |
+| 07.05.2017 | 01.07.2018 | Art. 33 Abs. 2 | eingefügt | SBE 2018 05 |
+| 07.05.2017 | 01.07.2018 | Art. 33a | eingefügt | SBE 2018 05 |
+| 07.05.2017 | 01.07.2018 | Titel 2.4.1.a | eingefügt | SBE 2018 05 |
+| 07.05.2017 | 01.07.2018 | Art. 33b | eingefügt | SBE 2018 05 |
+| 07.05.2017 | 01.07.2018 | Art. 33c | eingefügt | SBE 2018 05 |
+| 07.05.2017 | 01.07.2018 | Art. 33d | eingefügt | SBE 2018 05 |
+| 07.05.2017 | 01.07.2018 | Art. 33e | eingefügt | SBE 2018 05 |
+| 07.05.2017 | 01.07.2018 | Art. 33f | eingefügt | SBE 2018 05 |
+| 07.05.2017 | 01.07.2018 | Art. 33g | eingefügt | SBE 2018 05 |
+| 07.05.2017 | 01.07.2018 | Art. 33h | eingefügt | SBE 2018 05 |
+| 07.05.2017 | 01.07.2018 | Art. 33i | eingefügt | SBE 2018 05 |
+| 07.05.2017 | 01.07.2018 | Art. 33j | eingefügt | SBE 2018 05 |
+| 07.05.2017 | 01.07.2018 | Art. 33k | eingefügt | SBE 2018 05 |
+| 07.05.2017 | 01.07.2018 | Art. 33l | eingefügt | SBE 2018 05 |
+| 07.05.2017 | 01.07.2018 | Art. 33m | eingefügt | SBE 2018 05 |
+| 07.05.2017 | 01.07.2018 | Art. 36 Abs. 3 | eingefügt | SBE 2018 05 |
+| 07.05.2017 | 01.07.2018 | Art. 45 Abs. 1, c. | geändert | SBE 2018 05 |
+| 07.05.2017 | 01.07.2018 | Art. 45 Abs. 1, d. | eingefügt | SBE 2018 05 |
+| 07.05.2017 | 01.07.2018 | Art. 49 Abs. 2 | geändert | SBE 2018 05 |
+| 07.05.2017 | 01.07.2018 | Art. 51 Abs. 1 | geändert | SBE 2018 05 |
+| 07.05.2017 | 01.07.2018 | Art. 51 Abs. 1a | eingefügt | SBE 2018 05 |
+| 07.05.2017 | 01.07.2018 | Art. 51 Abs. 2 | geändert | SBE 2018 05 |
+| 07.05.2017 | 01.07.2018 | Art. 51 Abs. 3 | geändert | SBE 2018 05 |
+| 07.05.2017 | 01.07.2018 | Art. 51 Abs. 4 | geändert | SBE 2018 05 |
+| 07.05.2017 | 01.07.2018 | Art. 51 Abs. 7 | eingefügt | SBE 2018 05 |
+| 07.05.2017 | 01.07.2018 | Art. 51 Abs. 8 | eingefügt | SBE 2018 05 |
+| 07.05.2017 | 01.07.2018 | Art. 52 Abs. 1 | geändert | SBE 2018 05 |
+| 07.05.2017 | 01.07.2018 | Art. 52 Abs. 4 | geändert | SBE 2018 05 |
+| 07.05.2017 | 01.07.2018 | Art. 53 Abs. 1 | geändert | SBE 2018 05 |
+| 07.05.2017 | 01.07.2018 | Art. 54 | Sachüberschrift geänd. | SBE 2018 05 |
+| 07.05.2017 | 01.07.2018 | Art. 54 Abs. 2, a. | geändert | SBE 2018 05 |
+| 07.05.2017 | 01.07.2018 | Art. 54 Abs. 2, b. | geändert | SBE 2018 05 |
+| 07.05.2017 | 01.07.2018 | Art. 54 Abs. 2, c. | eingefügt | SBE 2018 05 |
+| 07.05.2017 | 01.07.2018 | Art. 56 Abs. 2 | geändert | SBE 2018 05 |
+| 07.05.2017 | 01.07.2018 | Art. 57 Abs. 1 | geändert | SBE 2018 05 |
+| 07.05.2017 | 01.07.2018 | Art. 57 Abs. 5 | eingefügt | SBE 2018 05 |
+| 07.05.2017 | 01.07.2018 | Art. 57 Abs. 6 | eingefügt | SBE 2018 05 |
+| 07.05.2017 | 01.07.2018 | Art. 58 | Sachüberschrift geänd. | SBE 2018 05 |
+| 07.05.2017 | 01.07.2018 | Art. 58 Abs. 1 | geändert | SBE 2018 05 |
+| 07.05.2017 | 01.07.2018 | Art. 58 Abs. 2 | eingefügt | SBE 2018 05 |
+| 07.05.2017 | 01.07.2018 | Art. 60 Abs. 1 | geändert | SBE 2018 05 |
+| 07.05.2017 | 01.07.2018 | Art. 60 Abs. 1, c. | geändert | SBE 2018 05 |
+| 07.05.2017 | 01.07.2018 | Art. 60 Abs. 1, d. | eingefügt | SBE 2018 05 |
+| 07.05.2017 | 01.07.2018 | Art. 61 Abs. 1 | geändert | SBE 2018 05 |
+| 07.05.2017 | 01.07.2018 | Art. 61 Abs. 4 | eingefügt | SBE 2018 05 |
+| 07.05.2017 | 01.07.2018 | Art. 65a | eingefügt | SBE 2018 05 |
+| 07.05.2017 | 01.07.2018 | Art. 79 Abs. 1 | geändert | SBE 2018 05 |
+| 07.05.2017 | 01.07.2018 | Art. 80 Abs. 1 | geändert | SBE 2018 05 |
+| 07.05.2017 | 01.07.2018 | Art. 80 Abs. 5 | geändert | SBE 2018 05 |
+| 07.05.2017 | 01.07.2018 | Art. 80 Abs. 6 | eingefügt | SBE 2018 05 |
+| 07.05.2017 | 01.07.2018 | Art. 87a | eingefügt | SBE 2018 05 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | Erlass | 02.05.2010 | 01.07.2011 | Erstfassung | SBE XI/5 353 |
+| Erlasstitel | 07.05.2017 | 01.07.2018 | geändert | SBE 2018 05 |
+| Art. 1 | 07.05.2017 | 01.07.2018 | Sachüberschrift geänd. | SBE 2018 05 |
+| Art. 1 Abs. 2 | 07.05.2017 | 01.07.2018 | aufgehoben | SBE 2018 05 |
+| Art. 1 Abs. 3 | 07.05.2017 | 01.07.2018 | aufgehoben | SBE 2018 05 |
+| Art. 1a | 07.05.2017 | 01.07.2018 | eingefügt | SBE 2018 05 |
+| Art. 2 Abs. 1 | 07.05.2017 | 01.07.2018 | geändert | SBE 2018 05 |
+| Art. 2 Abs. 1, a. | 07.05.2017 | 01.07.2018 | geändert | SBE 2018 05 |
+| Art. 2 Abs. 1, b. | 07.05.2017 | 01.07.2018 | geändert | SBE 2018 05 |
+| Art. 2 Abs. 1, c. | 07.05.2017 | 01.07.2018 | aufgehoben | SBE 2018 05 |
+| Art. 3 Abs. 1 | 07.05.2017 | 01.07.2018 | geändert | SBE 2018 05 |
+| Art. 4a | 07.05.2017 | 01.07.2018 | eingefügt | SBE 2018 05 |
+| Titel 2.2. | 07.05.2017 | 01.07.2018 | geändert | SBE 2018 05 |
+| Art. 9 Abs. 3 | 07.05.2017 | 01.07.2018 | geändert | SBE 2018 05 |
+| Art. 14 Abs. 2 | 07.05.2017 | 01.07.2018 | geändert | SBE 2018 05 |
+| Art. 16 Abs. 2 | 07.05.2017 | 01.07.2018 | geändert | SBE 2018 05 |
+| Art. 19 Abs. 1 | 07.05.2017 | 01.07.2018 | geändert | SBE 2018 05 |
+| Art. 19 Abs. 2, a., 7. | 07.05.2017 | 01.07.2018 | aufgehoben | SBE 2018 05 |
+| Art. 19 Abs. 2, b., 6. | 07.05.2017 | 01.07.2018 | geändert | SBE 2018 05 |
+| Art. 19 Abs. 2, b., 7. | 07.05.2017 | 01.07.2018 | eingefügt | SBE 2018 05 |
+| Art. 25 Abs. 2 | 07.05.2017 | 01.07.2018 | geändert | SBE 2018 05 |
+| Art. 26 Abs. 2 | 07.05.2017 | 01.07.2018 | eingefügt | SBE 2018 05 |
+| Art. 26 Abs. 3 | 07.05.2017 | 01.07.2018 | eingefügt | SBE 2018 05 |
+| Art. 26 Abs. 4 | 07.05.2017 | 01.07.2018 | eingefügt | SBE 2018 05 |
+| Art. 27 | 07.05.2017 | 01.07.2018 | Sachüberschrift geänd. | SBE 2018 05 |
+| Art. 27 Abs. 1 | 07.05.2017 | 01.07.2018 | geändert | SBE 2018 05 |
+| Art. 27 Abs. 2 | 07.05.2017 | 01.07.2018 | geändert | SBE 2018 05 |
+| Art. 27 Abs. 3 | 07.05.2017 | 01.07.2018 | eingefügt | SBE 2018 05 |
+| Art. 27 Abs. 4 | 07.05.2017 | 01.07.2018 | eingefügt | SBE 2018 05 |
+| Art. 27a | 07.05.2017 | 01.07.2018 | eingefügt | SBE 2018 05 |
+| Art. 27b | 07.05.2017 | 01.07.2018 | eingefügt | SBE 2018 05 |
+| Art. 28 Abs. 2 | 07.05.2017 | 01.07.2018 | eingefügt | SBE 2018 05 |
+| Art. 28 Abs. 3 | 07.05.2017 | 01.07.2018 | eingefügt | SBE 2018 05 |
+| Art. 29 Abs. 1 | 07.05.2017 | 01.07.2018 | geändert | SBE 2018 05 |
+| Art. 29 Abs. 3 | 07.05.2017 | 01.07.2018 | eingefügt | SBE 2018 05 |
+| Art. 29 Abs. 4 | 07.05.2017 | 01.07.2018 | eingefügt | SBE 2018 05 |
+| Art. 29 Abs. 5 | 07.05.2017 | 01.07.2018 | eingefügt | SBE 2018 05 |
+| Art. 32a | 07.05.2017 | 01.07.2018 | eingefügt | SBE 2018 05 |
+| Art. 33 Abs. 1 | 07.05.2017 | 01.07.2018 | geändert | SBE 2018 05 |
+| Art. 33 Abs. 1a | 07.05.2017 | 01.07.2018 | eingefügt | SBE 2018 05 |
+| Art. 33 Abs. 2 | 07.05.2017 | 01.07.2018 | eingefügt | SBE 2018 05 |
+| Art. 33a | 07.05.2017 | 01.07.2018 | eingefügt | SBE 2018 05 |
+| Titel 2.4.1.a | 07.05.2017 | 01.07.2018 | eingefügt | SBE 2018 05 |
+| Art. 33b | 07.05.2017 | 01.07.2018 | eingefügt | SBE 2018 05 |
+| Art. 33c | 07.05.2017 | 01.07.2018 | eingefügt | SBE 2018 05 |
+| Art. 33d | 07.05.2017 | 01.07.2018 | eingefügt | SBE 2018 05 |
+| Art. 33e | 07.05.2017 | 01.07.2018 | eingefügt | SBE 2018 05 |
+| Art. 33f | 07.05.2017 | 01.07.2018 | eingefügt | SBE 2018 05 |
+| Art. 33g | 07.05.2017 | 01.07.2018 | eingefügt | SBE 2018 05 |
+| Art. 33h | 07.05.2017 | 01.07.2018 | eingefügt | SBE 2018 05 |
+| Art. 33i | 07.05.2017 | 01.07.2018 | eingefügt | SBE 2018 05 |
+| Art. 33j | 07.05.2017 | 01.07.2018 | eingefügt | SBE 2018 05 |
+| Art. 33k | 07.05.2017 | 01.07.2018 | eingefügt | SBE 2018 05 |
+| Art. 33l | 07.05.2017 | 01.07.2018 | eingefügt | SBE 2018 05 |
+| Art. 33m | 07.05.2017 | 01.07.2018 | eingefügt | SBE 2018 05 |
+| Art. 36 Abs. 3 | 07.05.2017 | 01.07.2018 | eingefügt | SBE 2018 05 |
+| Art. 45 Abs. 1, c. | 07.05.2017 | 01.07.2018 | geändert | SBE 2018 05 |
+| Art. 45 Abs. 1, d. | 07.05.2017 | 01.07.2018 | eingefügt | SBE 2018 05 |
+| Art. 49 Abs. 2 | 07.05.2017 | 01.07.2018 | geändert | SBE 2018 05 |
 | Art. 49 Abs. 3 | 04.05.2014 | 01.09.2014 | aufgehoben | SBE 2014 39 |
+| Art. 51 Abs. 1 | 07.05.2017 | 01.07.2018 | geändert | SBE 2018 05 |
+| Art. 51 Abs. 1a | 07.05.2017 | 01.07.2018 | eingefügt | SBE 2018 05 |
+| Art. 51 Abs. 2 | 07.05.2017 | 01.07.2018 | geändert | SBE 2018 05 |
+| Art. 51 Abs. 3 | 07.05.2017 | 01.07.2018 | geändert | SBE 2018 05 |
+| Art. 51 Abs. 4 | 07.05.2017 | 01.07.2018 | geändert | SBE 2018 05 |
+| Art. 51 Abs. 7 | 07.05.2017 | 01.07.2018 | eingefügt | SBE 2018 05 |
+| Art. 51 Abs. 8 | 07.05.2017 | 01.07.2018 | eingefügt | SBE 2018 05 |
+| Art. 52 Abs. 1 | 07.05.2017 | 01.07.2018 | geändert | SBE 2018 05 |
+| Art. 52 Abs. 4 | 07.05.2017 | 01.07.2018 | geändert | SBE 2018 05 |
+| Art. 53 Abs. 1 | 07.05.2017 | 01.07.2018 | geändert | SBE 2018 05 |
+| Art. 54 | 07.05.2017 | 01.07.2018 | Sachüberschrift geänd. | SBE 2018 05 |
 | Art. 54 Abs. 1a | 04.05.2014 | 01.09.2014 | eingefügt | SBE 2014 39 |
 | Art. 54 Abs. 2 | 04.05.2014 | 01.09.2014 | geändert | SBE 2014 39 |
+| Art. 54 Abs. 2, a. | 07.05.2017 | 01.07.2018 | geändert | SBE 2018 05 |
 | Art. 54 Abs. 2, b. | 04.05.2014 | 01.09.2014 | geändert | SBE 2014 39 |
+| Art. 54 Abs. 2, b. | 07.05.2017 | 01.07.2018 | geändert | SBE 2018 05 |
+| Art. 54 Abs. 2, c. | 07.05.2017 | 01.07.2018 | eingefügt | SBE 2018 05 |
 | Art. 54 Abs. 3 | 04.05.2014 | 01.09.2014 | geändert | SBE 2014 39 |
 | Art. 54 Abs. 4 | 04.05.2014 | 01.09.2014 | geändert | SBE 2014 39 |
+| Art. 56 Abs. 2 | 07.05.2017 | 01.07.2018 | geändert | SBE 2018 05 |
+| Art. 57 Abs. 1 | 07.05.2017 | 01.07.2018 | geändert | SBE 2018 05 |
+| Art. 57 Abs. 5 | 07.05.2017 | 01.07.2018 | eingefügt | SBE 2018 05 |
+| Art. 57 Abs. 6 | 07.05.2017 | 01.07.2018 | eingefügt | SBE 2018 05 |
+| Art. 58 | 07.05.2017 | 01.07.2018 | Sachüberschrift geänd. | SBE 2018 05 |
+| Art. 58 Abs. 1 | 07.05.2017 | 01.07.2018 | geändert | SBE 2018 05 |
+| Art. 58 Abs. 2 | 07.05.2017 | 01.07.2018 | eingefügt | SBE 2018 05 |
+| Art. 60 Abs. 1 | 07.05.2017 | 01.07.2018 | geändert | SBE 2018 05 |
+| Art. 60 Abs. 1, c. | 07.05.2017 | 01.07.2018 | geändert | SBE 2018 05 |
+| Art. 60 Abs. 1, d. | 07.05.2017 | 01.07.2018 | eingefügt | SBE 2018 05 |
+| Art. 61 Abs. 1 | 07.05.2017 | 01.07.2018 | geändert | SBE 2018 05 |
+| Art. 61 Abs. 4 | 07.05.2017 | 01.07.2018 | eingefügt | SBE 2018 05 |
+| Art. 65a | 07.05.2017 | 01.07.2018 | eingefügt | SBE 2018 05 |
 | Art. 71 Abs. 3 | 04.05.2014 | 01.09.2014 | geändert | SBE 2014 39 |
+| Art. 79 Abs. 1 | 07.05.2017 | 01.07.2018 | geändert | SBE 2018 05 |
 | Art. 80 Abs. 1 | 04.05.2014 | 01.09.2014 | geändert | SBE 2014 39 |
+| Art. 80 Abs. 1 | 07.05.2017 | 01.07.2018 | geändert | SBE 2018 05 |
 | Art. 80 Abs. 2 | 04.05.2014 | 01.09.2014 | eingefügt | SBE 2014 39 |
 | Art. 80 Abs. 3 | 04.05.2014 | 01.09.2014 | eingefügt | SBE 2014 39 |
 | Art. 80 Abs. 4 | 04.05.2014 | 01.09.2014 | eingefügt | SBE 2014 39 |
 | Art. 80 Abs. 5 | 04.05.2014 | 01.09.2014 | eingefügt | SBE 2014 39 |
+| Art. 80 Abs. 5 | 07.05.2017 | 01.07.2018 | geändert | SBE 2018 05 |
+| Art. 80 Abs. 6 | 07.05.2017 | 01.07.2018 | eingefügt | SBE 2018 05 |
+| Art. 87a | 07.05.2017 | 01.07.2018 | eingefügt | SBE 2018 05 |
 
-[^1]: GS III B/1/1
-[^2]: GS VII/E
-[^3]: GS III G/1
-[^4]: Die Änderungen wurden in den betroffenen Erlassen eingefügt.
-[^5]: B RR vom 7. Juni 2011
+[^1]: GS II E/2
+[^2]: SR 700
+[^3]: SR 211.412.11
+[^4]: GS III G/1
+[^5]: GS III B/1/1
+[^6]: GS VI C/1/1
+[^7]: SR 700.1
+[^8]: GS III B/1/1
+[^9]: GS VII/E
+[^10]: GS III F/1
+[^11]: Die Änderungen wurden in den betroffenen Erlassen eingefügt.
+[^12]: B RR vom 7. Juni 2011
