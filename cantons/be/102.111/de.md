@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "102.111"
 title: "Verordnung über das Sonderstatut des Berner Juras und über die französischsprachige Minderheit des zweisprachigen Amtsbezirks Biel"
 lang: "de"
-version: "2017-08-01"
-source: "https://www.lexfind.ch/tolv/130170/de"
+version: "2018-07-01"
+source: "https://www.lexfind.ch/tolv/130172/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23135"
 format: "pdf"
 ---
@@ -17,7 +17,7 @@ Verordnung
 über das Sonderstatut des Berner Juras und über die
 französischsprachige Minderheit des zweisprachigen Amtsbezirks Biel
 (Sonderstatutsverordnung, SStV)
-vom 02.11.2005 (Stand 01.08.2017)
+vom 02.11.2005 (Stand 01.07.2018)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 31 Buchstaben f und g, Artikel 33 Absatz 3 und Artikel 68
@@ -314,14 +314,14 @@ BSG 102.1
 
 102.111
 
-h
-
-Chefin bzw. Chef der stationierten und der mobilen Polizei des Berner Juras,
+g1 * Chefin oder Chef der Regionalpolizei Seeland-Berner Jura,
+h * Chefin oder Chef der stationierten und der mobilen Polizei des Berner Juras,
 i * Leiterin oder Leiter der französischsprachigen Verwaltungsstelle des Amts
 für Gemeinden und Raumordnung (AGR),
 k * Präsidentin oder Präsident der Kindes- und Erwachsenenschutzbehörde
 Berner Jura (KESB Berner Jura),
-l * Leiterin oder Leiter der Zweigstelle Berner Jura des Amts für Bevölkerungsschutz, Sport und Militär (BSM),
+l * Leiterin oder Leiter der Geschäftsstelle Berner Jura des Amts für Bevölkerungsschutz, Sport und Militär (BSM),
+l1 * stellvertretende Kreiskommandantin oder stellvertretender Kreiskommandant des Kantons Bern,
 m * Beauftragte oder Beauftragter für französischsprachige und zweisprachige Angelegenheiten des Amts für Kultur (AK) und gleichzeitig Kulturbeauftragte oder Kulturbeauftragter des BJR,
 n * Leiterin oder Leiter der französischsprachigen Abteilung des Amts für Kindergarten, Volksschule und Beratung (AKVB),
 o * Leiterin oder Leiter der französischsprachigen Abteilung des Mittelschulund Berufsbildungsamts (MBA),
@@ -332,7 +332,15 @@ r * Regionalleiterin oder Regionalleiter sowie stellvertretende Regionalleiterin
 oder stellvertretender Regionalleiter des Berufsberatungs- und Informationszentrums der Region Französischsprachiger Kantonsteil (BIZ der Region Französischsprachiger Kantonsteil),
 s * stellvertretende Regierungsstatthalterin oder stellvertretender Regierungsstatthalter des Verwaltungskreises Berner Jura,
 t * Regionalpfarrerin oder Regionalpfarrer für den evangelisch-reformierten
-Pfarrkreis Jura-Bienne.
+Pfarrkreis Jura-Bienne,
+u * stellvertretende Vorsteherin oder stellvertretender Vorsteher des Amts für
+Kommunikation, die oder der für die Kommunikation auf Französisch zuständig ist,
+v * Leiterin oder Leiter der Waldabteilung Berner Jura.
+
+102.111
+
+8
+
 Art. 20
 Gegenstände gemäss Artikel 6 Absatz 1 RFB VV *
 1
@@ -345,11 +353,6 @@ b
 Entscheidungen, die das französischsprachige Personal der Kantonsverwaltung besonders und insgesamt betreffen.
 2
 Die in Artikel 6 Absatz 1 Buchstabe b RFB VV vorgesehene politische Mitwirkung betrifft die Staatsbeitragsgesuche für kulturelle Tätigkeiten aus dem Verwaltungskreis Biel/Bienne. *
-
-102.111
-
-8
-
 3
 
 Die in Artikel 6 Absatz 1 Buchstabe d RFB VV vorgesehene politische Mitwirkung betrifft die Ernennungsverfügungen für folgende Funktionen: *
@@ -361,10 +364,7 @@ b
 französischsprachige Generalsekretärin bzw. französischsprachiger Generalsekretär oder französischsprachige stellvertretende Generalsekretärin bzw. französischsprachiger stellvertretender Generalsekretär der Erziehungsdirektion,
 c
 Grundbuchverwalterin bzw. Grundbuchverwalter des Grundbuchkreises II,
-d
-Handelsregisterführerin bzw. Handelsregisterführer oder stellvertretende
-Handelsregisterführerin bzw. stellvertretender Handelsregisterführer der
-Region Seeland-Berner Jura,
+d* …
 e
 Vorsteherin bzw. Vorsteher oder stellvertretende Vorsteherin bzw. stellvertretender Vorsteher des regionalen Betreibungs- und Konkursamts Berner
 Jura-Seeland,
@@ -373,29 +373,27 @@ g * Leiterin oder Leiter der französischsprachigen Verwaltungsstelle des Amts
 für Gemeinden und Raumordnung (AGR),
 h * Präsidentin oder Präsident der Kindes- und Erwachsenenschutzbehörde
 Biel/Bienne (KESB Biel/Bienne),
-i * Leiterin oder Leiter der französischsprachigen Verwaltungsstelle des Amts
-für Bevölkerungsschutz, Sport und Militär (BSM),
+i * Leiterin oder Leiter der Geschäftsstelle Berner Jura des Amts für Bevölkerungsschutz, Sport und Militär (BSM),
+i1 * stellvertretende Kreiskommandantin oder stellvertretender Kreiskommandant des Kantons Bern,
 k * Beauftragte oder Beauftragter für französischsprachige und zweisprachige Angelegenheiten des Amts für Kultur (AK) und gleichzeitig Kulturbeauftragte oder Kulturbeauftragter des BJR,
 l * Leiterin oder Leiter der französischsprachigen Abteilung des Amts für Kindergarten, Volksschule und Beratung (AKVB),
+
+9
+
+102.111
+
 m * Leiterin oder Leiter der französischsprachigen Abteilung des Mittelschulund Berufsbildungsamts (MBA),
 n * Leiterin oder Leiter der französischsprachigen Abteilung des Amts für
 Hochschulen (AH),
 o * Schulinspektorinnen und Schulinspektoren des regionalen Schulinspektorats Welschbiel-Berner Jura,
 p * Regionalleiterin oder Regionalleiter sowie stellvertretende Regionalleiterin
 oder stellvertretender Regionalleiter des Berufsberatungs- und Informationszentrums der Region Französischsprachiger Kantonsteil (BIZ der Region Französischsprachiger Kantonsteil),
-
-9
-
-102.111
-
-q*
-
-stellvertretende Regierungsstatthalterin oder stellvertretender Regierungsstatthalter des Verwaltungskreises Biel/Bienne, sofern die Regierungsstatthalterin oder der Regierungsstatthalter deutschsprachig ist,
-Regionalpfarrerin oder Regionalpfarrer für den evangelisch-reformierten
-Pfarrkreis Jura-Bienne.
-
-r*
-
+q * stellvertretende Regierungsstatthalterin oder stellvertretender Regierungsstatthalter des Verwaltungskreises Biel/Bienne, sofern die Regierungsstatthalterin oder der Regierungsstatthalter deutschsprachig ist,
+r * Regionalpfarrerin oder Regionalpfarrer für den evangelisch-reformierten
+Pfarrkreis Jura-Bienne,
+s * Chefin oder Chef der Regionalpolizei Seeland-Berner Jura,
+t * stellvertretende Vorsteherin oder stellvertretender Vorsteher des Amts für
+Kommunikation, die oder der für die Kommunikation auf Französisch zuständig ist.
 Art. 21
 Verfahren
 1
@@ -406,9 +404,24 @@ bei Vernehmlassungsverfahren gleichzeitig mit den Behörden, Organisationen und 
 b
 in allen anderen Fällen, bevor der Gegenstand der zuständigen Behörde
 zum Beschluss vorgelegt wird.
+1a
+Betrifft das Geschäft einen Ernennungsbeschluss im Zusammenhang mit einer Funktion gemäss Artikel 19 Absatz 2 oder Artikel 20 Absatz 3, üben der
+BJR und der RFB ihre politischen Mitwirkungsrechte wie folgt aus: *
+a
+b
+
+über die Teilnahme je eines Mitglieds an den Vorstellungsgesprächen
+oder
+mit einer Stellungnahme zum Ernennungsantrag bevor dieser der zuständigen Behörde zum Entscheid vorgelegt wird, wobei der Persönlichkeitsschutz der Kandidatinnen und Kandidaten zu gewährleisten ist.
+
+102.111
+
+10
+
 2
-Beruht das Geschäft auf einer parlamentarischen Initiative, schickt die zuständige Kommission ihren Entwurf während des in Artikel 72 Absatz 2 der Geschäftsordnung für den Grossen Rat vom 9. Mai 1989 (GO) 1) vorgesehenen
-Vernehmlassungsverfahrens an den BJR sowie an den RFB.
+
+Beruht das Geschäft auf einer parlamentarischen Initiative, schickt die zuständige Kommission ihren Entwurf während des in Artikel 70 Absatz 3 der Geschäftsordnung des Grossen Rates vom 4. Juni 2013 (GO) 1) vorgesehenen
+Vernehmlassungsverfahrens an den BJR sowie an den RFB. *
 3
 
 Der BJR und der RFB verfügen über dieselbe Beantwortungsfrist wie die
@@ -431,33 +444,42 @@ Art. 23
 1
 Folgende Erlasse werden geändert:
 1.
-
-1)
-2)
-3)
-
-Verordnung vom 10. Dezember 1980 über die politischen Rechte (VPR) 3):
-
-BSG 151.211.1
-BSG 102.1
-Aufgehoben durch V vom 4. 9. 2013 über die politischen Rechte, BSG 141.112
-
-102.111
 2.
 3.
 4.
 5.
 6.
 
-10
+1)
+2)
+3)
+4)
+5)
+6)
+7)
+8)
 
-Verordnung vom 18. Oktober 1995 über die Organisation und die Aufgaben der Staatskanzlei (Organisationsverordnung STA, OrV STA)1):
+Verordnung vom 10. Dezember 1980 über die politischen Rechte (VPR) 3):
+Verordnung vom 18. Oktober 1995 über die Organisation und die Aufgaben der Staatskanzlei (Organisationsverordnung STA, OrV STA)4):
 Verordnung vom 27. November 1995 über die Organisation und die Aufgaben der Erziehungsdirektion (Organisationsverordnung ERZ, OrV
-ERZ)2):
+ERZ)5):
 Verordnung vom 7. Oktober 1998 über die kulturellen Kommissionen
-(VKK)3):
-Sportfondsverordnung vom 29. Oktober 20034):
-Lotterieverordnung (LV) vom 20. Oktober 20045):
+(VKK)6):
+Sportfondsverordnung vom 29. Oktober 20037):
+Lotterieverordnung (LV) vom 20. Oktober 20048):
+
+BSG 151.211
+BSG 102.1
+Aufgehoben durch V vom 4. 9. 2013 über die politischen Rechte, BSG 141.112
+BSG 152.211
+BSG 152.221.181
+Aufgehoben, jetzt Kantonale Kulturförderungsverordnung vom 13. 11. 2013; BSG 423.411.1
+Aufgehoben durch Sportfondsverordnung vom 24. 3. 2010; BSG 437.63
+BSG 935.520
+
+11
+
+102.111
 
 Art. 24
 Aufhebung eines Erlasses
@@ -472,25 +494,13 @@ Diese Verordnung tritt am 1. Januar 2006 in Kraft.
 
 Bern, 2. November 2005
 
-1)
-2)
-3)
-4)
-5)
-
 Im Namen des Regierungsrates
 Der Präsident: Annoni
 Der Staatsschreiber: Nuspliger
 
-BSG 152.211
-BSG 152.221.181
-Aufgehoben, jetzt Kantonale Kulturförderungsverordnung vom 13. 11. 2013; BSG 423.411.1
-Aufgehoben durch Sportfondsverordnung vom 24. 3. 2010; BSG 437.63
-BSG 935.520
-
-11
-
 102.111
+
+12
 
 Änderungstabelle - nach Beschluss
 Beschluss
@@ -713,7 +723,7 @@ BAG-Fundstelle
 17-002
 17-002
 
-102.111
+13
 Beschluss
 21.12.2016
 21.06.2017
@@ -724,8 +734,26 @@ Beschluss
 21.06.2017
 21.06.2017
 21.06.2017
+23.05.2018
+23.05.2018
+23.05.2018
+23.05.2018
+23.05.2018
+23.05.2018
+23.05.2018
+23.05.2018
+23.05.2018
+23.05.2018
+23.05.2018
+23.05.2018
+23.05.2018
+23.05.2018
+23.05.2018
+23.05.2018
+23.05.2018
+23.05.2018
 
-12
+102.111
 Inkrafttreten
 01.01.2017
 01.08.2017
@@ -736,6 +764,24 @@ Inkrafttreten
 01.08.2017
 01.08.2017
 01.08.2017
+01.07.2018
+01.07.2018
+01.07.2018
+01.07.2018
+01.07.2018
+01.07.2018
+01.07.2018
+01.07.2018
+01.07.2018
+01.07.2018
+01.07.2018
+01.07.2018
+01.07.2018
+01.07.2018
+01.07.2018
+01.07.2018
+01.07.2018
+01.07.2018
 
 Element
 Art. 20 Abs. 3, k
@@ -747,6 +793,24 @@ Art. 20
 Art. 20 Abs. 1
 Art. 20 Abs. 2
 Art. 20 Abs. 3
+Art. 19 Abs. 2, c
+Art. 19 Abs. 2, g1
+Art. 19 Abs. 2, h
+Art. 19 Abs. 2, l
+Art. 19 Abs. 2, l1
+Art. 19 Abs. 2, r
+Art. 19 Abs. 2, t
+Art. 19 Abs. 2, u
+Art. 19 Abs. 2, v
+Art. 20 Abs. 3, d
+Art. 20 Abs. 3, i
+Art. 20 Abs. 3, i1
+Art. 20 Abs. 3, p
+Art. 20 Abs. 3, r
+Art. 20 Abs. 3, s
+Art. 20 Abs. 3, t
+Art. 21 Abs. 1a
+Art. 21 Abs. 2
 
 Änderung
 geändert
@@ -757,6 +821,24 @@ geändert
 Titel geändert
 geändert
 geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+eingefügt
+geändert
+geändert
+eingefügt
+eingefügt
+aufgehoben
+geändert
+eingefügt
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
 geändert
 
 BAG-Fundstelle
@@ -769,10 +851,28 @@ BAG-Fundstelle
 17-031
 17-031
 17-031
-
-13
+18-043
+18-043
+18-043
+18-043
+18-043
+18-043
+18-043
+18-043
+18-043
+18-043
+18-043
+18-043
+18-043
+18-043
+18-043
+18-043
+18-043
+18-043
 
 102.111
+
+14
 
 Änderungstabelle - nach Artikel
 Element
@@ -793,12 +893,17 @@ Art. 19 Abs. 1
 Art. 19 Abs. 2
 Art. 19 Abs. 2
 Art. 19 Abs. 2, c
+Art. 19 Abs. 2, c
 Art. 19 Abs. 2, d
 Art. 19 Abs. 2, e
 Art. 19 Abs. 2, f
+Art. 19 Abs. 2, g1
+Art. 19 Abs. 2, h
 Art. 19 Abs. 2, i
 Art. 19 Abs. 2, k
 Art. 19 Abs. 2, l
+Art. 19 Abs. 2, l
+Art. 19 Abs. 2, l1
 Art. 19 Abs. 2, m
 Art. 19 Abs. 2, m
 Art. 19 Abs. 2, n
@@ -806,18 +911,13 @@ Art. 19 Abs. 2, o
 Art. 19 Abs. 2, p
 Art. 19 Abs. 2, q
 Art. 19 Abs. 2, r
+Art. 19 Abs. 2, r
 Art. 19 Abs. 2, s
 Art. 19 Abs. 2, t
+Art. 19 Abs. 2, t
+Art. 19 Abs. 2, u
+Art. 19 Abs. 2, v
 Art. 20
-Art. 20 Abs. 1
-Art. 20 Abs. 2
-Art. 20 Abs. 2
-Art. 20 Abs. 3
-Art. 20 Abs. 3
-Art. 20 Abs. 3, f
-Art. 20 Abs. 3, g
-Art. 20 Abs. 3, h
-Art. 20 Abs. 3, i
 
 Beschluss
 02.11.2005
@@ -837,12 +937,17 @@ Beschluss
 03.07.2013
 21.12.2016
 14.10.2009
+23.05.2018
 14.10.2009
 14.10.2009
 26.10.2016
+23.05.2018
+23.05.2018
 03.07.2013
 03.07.2013
 03.07.2013
+23.05.2018
+23.05.2018
 03.07.2013
 21.12.2016
 03.07.2013
@@ -850,18 +955,13 @@ Beschluss
 03.07.2013
 03.07.2013
 03.07.2013
+23.05.2018
 03.07.2013
 03.07.2013
+23.05.2018
+23.05.2018
+23.05.2018
 21.06.2017
-21.06.2017
-07.11.2012
-21.06.2017
-21.12.2016
-21.06.2017
-26.10.2016
-03.07.2013
-03.07.2013
-03.07.2013
 
 Inkrafttreten
 01.01.2006
@@ -881,12 +981,17 @@ Inkrafttreten
 01.09.2013
 01.01.2017
 01.01.2010
+01.07.2018
 01.01.2010
 01.01.2010
 01.01.2017
+01.07.2018
+01.07.2018
 01.09.2013
 01.09.2013
 01.09.2013
+01.07.2018
+01.07.2018
 01.09.2013
 01.01.2017
 01.09.2013
@@ -894,18 +999,13 @@ Inkrafttreten
 01.09.2013
 01.09.2013
 01.09.2013
+01.07.2018
 01.09.2013
 01.09.2013
+01.07.2018
+01.07.2018
+01.07.2018
 01.08.2017
-01.08.2017
-01.01.2013
-01.08.2017
-01.01.2017
-01.08.2017
-01.01.2017
-01.09.2013
-01.09.2013
-01.09.2013
 
 Änderung
 Erstfassung
@@ -925,31 +1025,31 @@ geändert
 geändert
 geändert
 geändert
+geändert
 aufgehoben
 geändert
 aufgehoben
-eingefügt
-eingefügt
-eingefügt
 eingefügt
 geändert
 eingefügt
 eingefügt
 eingefügt
+geändert
 eingefügt
 eingefügt
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+eingefügt
+eingefügt
+geändert
 eingefügt
 eingefügt
 Titel geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-eingefügt
-eingefügt
-eingefügt
 
 BAG-Fundstelle
 05-130
@@ -969,12 +1069,17 @@ BAG-Fundstelle
 13-62
 17-002
 09-119
+18-043
 09-119
 09-119
 16-070
+18-043
+18-043
 13-62
 13-62
 13-62
+18-043
+18-043
 13-62
 17-002
 13-62
@@ -982,21 +1087,28 @@ BAG-Fundstelle
 13-62
 13-62
 13-62
+18-043
 13-62
 13-62
+18-043
+18-043
+18-043
 17-031
-17-031
-12-105
-17-031
-17-002
-17-031
-16-070
-13-62
-13-62
-13-62
 
-102.111
+15
 Element
+Art. 20 Abs. 1
+Art. 20 Abs. 2
+Art. 20 Abs. 2
+Art. 20 Abs. 3
+Art. 20 Abs. 3
+Art. 20 Abs. 3, d
+Art. 20 Abs. 3, f
+Art. 20 Abs. 3, g
+Art. 20 Abs. 3, h
+Art. 20 Abs. 3, i
+Art. 20 Abs. 3, i
+Art. 20 Abs. 3, i1
 Art. 20 Abs. 3, k
 Art. 20 Abs. 3, k
 Art. 20 Abs. 3, l
@@ -1004,11 +1116,29 @@ Art. 20 Abs. 3, m
 Art. 20 Abs. 3, n
 Art. 20 Abs. 3, o
 Art. 20 Abs. 3, p
+Art. 20 Abs. 3, p
 Art. 20 Abs. 3, q
 Art. 20 Abs. 3, r
+Art. 20 Abs. 3, r
+Art. 20 Abs. 3, s
+Art. 20 Abs. 3, t
+Art. 21 Abs. 1a
+Art. 21 Abs. 2
 
-14
+102.111
 Beschluss
+21.06.2017
+07.11.2012
+21.06.2017
+21.12.2016
+21.06.2017
+23.05.2018
+26.10.2016
+03.07.2013
+03.07.2013
+03.07.2013
+23.05.2018
+23.05.2018
 03.07.2013
 21.12.2016
 03.07.2013
@@ -1016,10 +1146,28 @@ Beschluss
 03.07.2013
 03.07.2013
 03.07.2013
+23.05.2018
 03.07.2013
 03.07.2013
+23.05.2018
+23.05.2018
+23.05.2018
+23.05.2018
+23.05.2018
 
 Inkrafttreten
+01.08.2017
+01.01.2013
+01.08.2017
+01.01.2017
+01.08.2017
+01.07.2018
+01.01.2017
+01.09.2013
+01.09.2013
+01.09.2013
+01.07.2018
+01.07.2018
 01.09.2013
 01.01.2017
 01.09.2013
@@ -1027,10 +1175,28 @@ Inkrafttreten
 01.09.2013
 01.09.2013
 01.09.2013
+01.07.2018
 01.09.2013
 01.09.2013
+01.07.2018
+01.07.2018
+01.07.2018
+01.07.2018
+01.07.2018
 
 Änderung
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+eingefügt
+eingefügt
+eingefügt
+geändert
+eingefügt
 eingefügt
 geändert
 eingefügt
@@ -1038,10 +1204,28 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
+geändert
 eingefügt
 eingefügt
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
 
 BAG-Fundstelle
+17-031
+12-105
+17-031
+17-002
+17-031
+18-043
+16-070
+13-62
+13-62
+13-62
+18-043
+18-043
 13-62
 17-002
 13-62
@@ -1049,5 +1233,11 @@ BAG-Fundstelle
 13-62
 13-62
 13-62
+18-043
 13-62
 13-62
+18-043
+18-043
+18-043
+18-043
+18-043
