@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "916.812"
 title: "Verordnung über den Tierschutz und die Hunde"
 lang: "fr"
-version: "2017-07-01"
-source: "https://www.lexfind.ch/tolv/100725/fr"
+version: "2018-07-01"
+source: "https://www.lexfind.ch/tolv/100729/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19633"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Ordonnance
 sur la protection des animaux et les chiens * (OPAC)
-du 21.01.2009 (état au 01.07.2017)
+du 21.01.2009 (état au 01.07.2018)
 
 Le Conseil-exécutif du canton de Berne,
 vu l’article 42 de la loi fédérale du 16 décembre 2005 sur la protection des animaux (LPA)1), les articles 13, 45 et 51 de la loi cantonale du 16 juin 1997 sur
@@ -318,6 +318,10 @@ par le Conseil-exécutif pour une durée de quatre ans, sur proposition de la Di
 2
 
 Les organisations intéressées peuvent proposer des candidats ou des candidates à la Direction de l’économie publique en vue de la nomination.
+3
+
+La Direction de l’économie publique octroie au Conseil du Jura bernois et au
+Conseil des affaires francophones du district bilingue de Bienne le droit de proposer un candidat ou une candidate, d'entente avec l'organisation intéressée. *
 Art. 15
 Indemnisation
 1
@@ -352,17 +356,17 @@ Procédure de décision
 Les commissions peuvent valablement délibérer si la majorité des membres
 est présente.
 2
-3
 
 Elles prennent leurs décisions à la majorité simple des suffrages exprimés.
-
-Le président ou la présidente participe aux votes et départage les voix en cas
-d’égalité.
 
 7
 
 916.812
 
+3
+
+Le président ou la présidente participe aux votes et départage les voix en cas
+d’égalité.
 Art. 20
 Rédaction des procès-verbaux et des rapports
 1
@@ -677,6 +681,14 @@ Professions de la pêche
 1
 L’Inspection de la pêche décide quelles formations et quelle expérience pratique sont équivalentes aux formations sanctionnées par le brevet fédéral.
 
+1)
+
+RS 923.01
+
+916.812
+
+14
+
 9 Voies de droit
 Art. 40
 1
@@ -684,24 +696,12 @@ Les décisions rendues sur la base de la présente ordonnance peuvent faire
 l’objet d’un recours à la Direction de l’économie publique.
 2
 
-La procédure est régie par la loi du 23 mai 1989 sur la procédure et la juridiction administrative (LPJA)2).
+La procédure est régie par la loi du 23 mai 1989 sur la procédure et la juridiction administrative (LPJA)1).
 Art. 41
 Modification d’un acte législatif
 1
 L’ordonnance du 22 février 1995 fixant les émoluments de l’administration
-cantonale (ordonnance sur les émoluments; OEmo)3) est modifiée comme suit:
-1)
-2)
-3)
-
-RS 923.01
-RSB 155.21
-RSB 154.21
-
-916.812
-
-14
-
+cantonale (ordonnance sur les émoluments; OEmo)2) est modifiée comme suit:
 Art. 42
 Abrogation d’actes législatifs
 1
@@ -730,15 +730,23 @@ alinéa 1, lettres c et e à mener des chiens en groupe continuent d'y être aut
 Les personnes qui se sont inscrites avant le 1 er juillet 2017 à une formation conformément à l'article 32b, alinéa 1, lettre c sont autorisées à mener des
 chiens en groupe après avoir achevé cette formation.
 
+1)
+2)
+
+RSB 155.21
+RSB 154.21
+
+15
 Berne, le 21 janvier 2009
 
+916.812
 Au nom du Conseil-exécutif,
 le vice-président: Käser
 le chancelier: Nuspliger
 
-15
-
 916.812
+
+16
 
 Tableau des modifications par date de décision
 Décision
@@ -781,6 +789,7 @@ Entrée en vigueur
 17.05.2017
 17.05.2017
 17.05.2017
+23.05.2018
 
 01.01.2013
 01.01.2013
@@ -810,6 +819,7 @@ Entrée en vigueur
 01.07.2017
 01.07.2017
 01.07.2017
+01.07.2018
 
 Elément
 
@@ -849,6 +859,7 @@ Art. 32b al. 1a
 Art. 32b al. 1b
 Titre T1
 Art. T1-1
+Art. 14 al. 3
 
 première version
 introduit
@@ -888,6 +899,7 @@ introduit
 introduit
 introduit
 introduit
+introduit
 
 12-92
 12-92
@@ -917,10 +929,11 @@ introduit
 17-025
 17-025
 17-025
+18-043
+
+17
 
 916.812
-
-16
 
 Tableau des modifications par disposition
 Elément
@@ -946,6 +959,7 @@ Art. 2 al. 2
 Art. 4a
 Art. 4b
 Art. 6 al. 2
+Art. 14 al. 3
 Art. 27 al. 2
 Art. 27 al. 3
 Art. 28a
@@ -983,6 +997,7 @@ modifié
 27.10.2010
 27.10.2010
 19.09.2012
+23.05.2018
 19.09.2012
 19.09.2012
 19.09.2012
@@ -1014,6 +1029,7 @@ modifié
 01.01.2011
 01.01.2011
 01.01.2013
+01.07.2018
 01.01.2013
 01.01.2013
 01.01.2013
@@ -1045,6 +1061,7 @@ modifié
 introduit
 introduit
 modifié
+introduit
 modifié
 introduit
 introduit
@@ -1076,6 +1093,7 @@ introduit
 10-102
 10-102
 12-92
+18-043
 12-92
 12-92
 12-92
