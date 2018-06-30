@@ -4,8 +4,8 @@ sr: "812.214.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/443"
 title: "Ordinanza dell'Istituto svizzero per gli agenti terapeutici del 9 novembre 2001 concernente l'emanazione della farmacopea e il riconoscimento di altre farmacopee"
 lang: "it"
-version: "2018-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/443/20180401/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-443-20180401-it-pdf-a.pdf"
+version: "2018-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/443/20180701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-443-20180701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ e il riconoscimento di altre farmacopee1
 
 812.214.11
 
-del 9 novembre 2001 (Stato 1° aprile 2018)
+del 9 novembre 2001 (Stato 1° luglio 2018)
 
 Il Consiglio dell’Istituto svizzero per gli agenti terapeutici (Consiglio dell’Istituto),
 visto l’articolo 52 capoverso 1 della legge del 15 dicembre 20002 sugli agenti
@@ -39,6 +39,7 @@ supplemento 9.1 alla Pharmacopoea Europaea del marzo 2016, la modifica
 urgente della monografia Eritromicina etilsuccinato alla Pharmacopoea
 Europaea del marzo 20178, il supplemento 9.2 alla Pharmacopoea Europaea del giugno 2016, il supplemento 9.3 alla Pharmacopoea Europaea del
 novembre 2016, il supplemento 9.4 alla Pharmacopoea Europaea del marzo
+2017, la modifica urgente della monografia Prodotti di fermentazione alla
 
 RU 2001 3008
 1
@@ -54,16 +55,16 @@ RS 812.216
 Nuovo testo giusta il n. I dell’all. 7 all’O del 22 giu. 2006 sui medicamenti complementari
 e fitoterapeutici, in vigore dal 1° ott. 2006 (RU 2006 3641).
 6
-Nuovo testo giusta il n. I dell’O dell’Istituto del 14 feb. 2018, in vigore dal 1° apr. 2018
-(RU 2018 1107).
+Nuovo testo giusta il n. I dell’O del Consiglio dell’Istituto del 4 mag. 2018, in vigore dal
+1° lug. 2018 (RU 2018 2283).
 7
 La versione originale della Pharmacopoea Europaea è edita dal Consiglio d’Europa.
 L’edizione originale francese può essere ottenuta presso l’Ufficio federale delle
 costruzioni e della logistica (UFCL), Vendita di pubblicazioni federali, 3003 Berna,
 www.pubblicazionifederali.admin.ch, alle condizioni previste dall’ordinanza del
-19 nov. 2014 sugli emolumenti per le pubblicazioni (OEm-Pub; RS 172.041.11). Fino
-alla pubblicazione della versione tedesca, le bozze di singoli testi in lingua tedesca sono
-ottenibili presso la divisione della Farmacopea dell’Istituto svizzero per gli agenti
+19 nov. 2014 sugli emolumenti per le pubblicazioni (OEm-Pub; RS 172.041.11).
+Fino alla pubblicazione della versione tedesca, le bozze di singoli testi in lingua tedesca
+sono ottenibili presso la divisione della Farmacopea dell’Istituto svizzero per gli agenti
 terapeutici (Swissmedic).
 8
 I testi integrali possono essere ottenuti presso la divisione della Farmacopea di Swissmedic o consultati all’indirizzo Internet www.swissmedic.ch.
@@ -74,8 +75,7 @@ I testi integrali possono essere ottenuti presso la divisione della Farmacopea d
 
 Sostanze terapeutiche
 
-2017 e la modifica urgente della monografia Prodotti di fermentazione alla
-Pharmacopoea Europaea del febbraio 20189;
+Pharmacopoea Europaea del febbraio 20189 e il supplemento 9.5 alla Pharmacopoea Europaea del giugno 2017;
 b.
 
 Pharmacopoea Helvetica, 11a edizione10 (Ph. Helv. 11), del marzo 2012, il
