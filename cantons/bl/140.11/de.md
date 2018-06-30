@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "140.11"
 title: "Verordnung zum Regierungs- und Verwaltungsorganisationsgesetz Basel-Landschaft"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/15869/de"
+version: "2018-07-01"
+source: "https://www.lexfind.ch/tolv/15874/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3700"
 format: "pdf"
 ---
@@ -18,9 +18,12 @@ zum Regierungs- und Verwaltungsorganisationsgesetz
 Basel-Landschaft (Regierungs- und
 Verwaltungsorganisationsverordnung Basel-Landschaft,
 RVOV BL)
-Vom 19. Dezember 2017 (Stand 1. Januar 2018)
+Vom 19. Dezember 2017 (Stand 1. Juli 2018)
+
 Der Regierungsrat des Kantons Basel-Landschaft,
-gestützt auf § 24 des Gesetzes vom 28. September 20171) über die Organisation des Regierungsrats und der Verwaltung des Kantons Basel-Landschaft (Regierungs- und Verwaltungsorganisationsgesetz Basel-Landschaft, RVOG BL),
+gestützt auf § 24 des Gesetzes vom 28. September 20171) über die Organisation des Regierungsrats und der Verwaltung des Kantons Basel-Landschaft
+(Regierungs- und Verwaltungsorganisationsgesetz Basel-Landschaft, RVOG
+BL),
 beschliesst:
 
 1 Allgemeine Bestimmungen
@@ -50,18 +53,20 @@ Finanz- und Kirchendirektion: Finanzen, Personal, Soziales, Gemeinden,
 Kirchen, Informatik.
 d.
 Sicherheitsdirektion: Polizei, Bevölkerungsschutz, Motorfahrzeuge, Strafverfolgung und -vollzug, Migration, Zivilrecht.
-e.
-Volkswirtschafts- und Gesundheitsdirektion: Wirtschaftliche Entwicklung,
-Arbeit, Landwirtschaft, Wald und Wild, Gesundheit, Geoinformation.
 1) GS 2017.083, SGS 140
 
 * Änderungstabellen am Schluss des Erlasses
 
 GS 2017.086
 
+2
+
 140.11
 
-2
+e.
+
+Volkswirtschafts- und Gesundheitsdirektion: Wirtschaftliche Entwicklung,
+Arbeit, Landwirtschaft, Wald und Wild, Gesundheit, Geoinformation.
 
 § 2
 Organisation der Direktionen
@@ -72,18 +77,17 @@ Dienststellen innerhalb einer Direktion können bestimmten Bereichen zugeordnet 
 § 3
 Unterstellungen
 1
-Der Direktionsvorsteherin oder dem Direktionsvorsteher unmittelbar unterstellt
-sind:
+Der Direktionsvorsteherin oder dem Direktionsvorsteher unmittelbar unterstellt sind:
 a.
 die Bereiche;
 b.
 die Dienststellen, die keinem Bereich zugeordnet sind.
 2
-Die Dienststellen, die einem Bereich zugeordnet sind, sind der Bereichsleiterin oder dem Bereichsleiter unmittelbar unterstellt.
+Die Dienststellen, die einem Bereich zugeordnet sind, sind der Bereichsleite rin oder dem Bereichsleiter unmittelbar unterstellt.
 § 4
 Organisation und Zuständigkeiten der Dienststellen
 1
-Der Regierungsrat regelt in Dienstordnungen für jede Direktion die Organisation und die Aufgaben der Dienststellen.
+Der Regierungsrat regelt in Dienstordnungen für jede Direktion die Organisa tion und die Aufgaben der Dienststellen.
 2
 Die Direktionen können die Zuständigkeiten der Dienststellen und ihrer Abteilungen zusätzlich in Reglementen regeln.
 § 5
@@ -99,6 +103,16 @@ engsten sachlichen Zusammenhang aufweisen.
 2
 In Zweifelsfällen entscheidet der Regierungsrat über die Zuordnung.
 
+1) GS 29.276, SGS 100
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 2017.086
+
+3
+
+140.11
+
 2 Gliederung der Direktionen
 § 7
 Bau- und Umweltschutzdirektion (BUD)
@@ -110,16 +124,6 @@ b.
 Amt für Industrielle Betriebe;
 c.
 Amt für Raumplanung;
-1) GS 29.276, SGS 100
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 2017.086
-
-140.11
-
-3
-
 d.
 Amt für Umweltschutz und Energie;
 e.
@@ -153,16 +157,14 @@ Bildungs-, Kultur- und Sportdirektion (BKSD)
 Die Bildungs-, Kultur- und Sportdirektion umfasst folgende Dienststellen:
 a.
 Generalsekretariat;
-b.
-Amt für Berufsbildung und Berufsberatung;
+b. * …
 c.
 Amt für Kind, Jugend und Behindertenangebote;
 d.
 Amt für Kultur;
 e.
 Amt für Volksschulen;
-f.
-Dienststelle Gymnasien;
+f. * Dienststelle Berufsbildung, Mittelschulen und Hochschulen;
 g.
 Fachstelle Erwachsenenbildung;
 h.
@@ -171,6 +173,14 @@ i.
 Schul- und Büromaterialverwaltung und Verlag des Kantons Basel-Landschaft;
 j.
 Sportamt.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 2017.086
+
+140.11
+
+4
 § 9
 Finanz- und Kirchendirektion (FKD)
 1
@@ -185,17 +195,9 @@ d.
 Personalamt;
 e.
 Statistisches Amt;
-* Änderungstabellen am Schluss des Erlasses
-
-GS 2017.086
-
-140.11
-
-4
 f.
-g.
-
 Steuerverwaltung;
+g.
 Zentrale Informatik.
 
 § 10
@@ -241,23 +243,8 @@ Bereich Staatsanwaltschaft.
 Volkswirtschafts- und Gesundheitsdirektion (VGD)
 1
 Die Volkswirtschafts- und Gesundheitsdirektion umfasst folgende Dienststellen:
-a.
-Generalsekretariat;
-b.
-Amt für Geoinformation;
-c.
-Amt für Gesundheit;
-d.
-Amt für Industrie, Gewerbe und Arbeit;
-e.
-Amt für Lebensmittelsicherheit und Veterinärwesen;
-f.
-Amt für Wald beider Basel;
-g.
-Landwirtschaftliches Zentrum Ebenrain;
-h.
-Standortförderung Baselland.
-
+a. * Generalsekretariat (GS);
+b. * Standortförderung Baselland (StaFö Baselland);
 * Änderungstabellen am Schluss des Erlasses
 
 GS 2017.086
@@ -265,6 +252,27 @@ GS 2017.086
 140.11
 
 5
+c. *
+d. *
+e. *
+f. *
+g. *
+h. *
+
+Amt für Industrie, Gewerbe und Arbeit (KIGA Baselland);
+Amt für Geoinformation (AGI);
+Amt für Wald beider Basel (AfW beider Basel);
+Ebenrain-Zentrum für Landwirtschaft, Natur und Ernährung (Ebenrain);
+Amt für Lebensmittelsicherheit und Veterinärwesen (ALV);
+Amt für Gesundheit (AfG).
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 2017.086
+
+140.11
+
+6
 
 Änderungstabelle - Nach Beschluss
 Beschluss
@@ -287,13 +295,113 @@ Erstfassung
 
 GS 2017.086
 
+10.04.2018
+
+01.07.2018
+
+§ 8 Abs. 1, lit. b.
+
+aufgehoben
+
+GS 2018.026
+
+10.04.2018
+
+01.07.2018
+
+§ 8 Abs. 1, lit. f.
+
+geändert
+
+GS 2018.026
+
+26.06.2018
+
+01.07.2018
+
+§ 11 Abs. 1, lit. a.
+
+geändert
+
+GS 2018.048
+
+26.06.2018
+
+01.07.2018
+
+§ 11 Abs. 1, lit. b.
+
+geändert
+
+GS 2018.048
+
+26.06.2018
+
+01.07.2018
+
+§ 11 Abs. 1, lit. c.
+
+geändert
+
+GS 2018.048
+
+26.06.2018
+
+01.07.2018
+
+§ 11 Abs. 1, lit. d.
+
+geändert
+
+GS 2018.048
+
+26.06.2018
+
+01.07.2018
+
+§ 11 Abs. 1, lit. e.
+
+geändert
+
+GS 2018.048
+
+26.06.2018
+
+01.07.2018
+
+§ 11 Abs. 1, lit. f.
+
+geändert
+
+GS 2018.048
+
+26.06.2018
+
+01.07.2018
+
+§ 11 Abs. 1, lit. g.
+
+geändert
+
+GS 2018.048
+
+26.06.2018
+
+01.07.2018
+
+§ 11 Abs. 1, lit. h.
+
+geändert
+
+GS 2018.048
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 2017.086
 
 140.11
 
-6
+7
 
 Änderungstabelle - Nach Artikel
 Element
@@ -315,6 +423,106 @@ Erlass
 Erstfassung
 
 GS 2017.086
+
+§ 8 Abs. 1, lit. b.
+
+10.04.2018
+
+01.07.2018
+
+aufgehoben
+
+GS 2018.026
+
+§ 8 Abs. 1, lit. f.
+
+10.04.2018
+
+01.07.2018
+
+geändert
+
+GS 2018.026
+
+§ 11 Abs. 1, lit. a.
+
+26.06.2018
+
+01.07.2018
+
+geändert
+
+GS 2018.048
+
+§ 11 Abs. 1, lit. b.
+
+26.06.2018
+
+01.07.2018
+
+geändert
+
+GS 2018.048
+
+§ 11 Abs. 1, lit. c.
+
+26.06.2018
+
+01.07.2018
+
+geändert
+
+GS 2018.048
+
+§ 11 Abs. 1, lit. d.
+
+26.06.2018
+
+01.07.2018
+
+geändert
+
+GS 2018.048
+
+§ 11 Abs. 1, lit. e.
+
+26.06.2018
+
+01.07.2018
+
+geändert
+
+GS 2018.048
+
+§ 11 Abs. 1, lit. f.
+
+26.06.2018
+
+01.07.2018
+
+geändert
+
+GS 2018.048
+
+§ 11 Abs. 1, lit. g.
+
+26.06.2018
+
+01.07.2018
+
+geändert
+
+GS 2018.048
+
+§ 11 Abs. 1, lit. h.
+
+26.06.2018
+
+01.07.2018
+
+geändert
+
+GS 2018.048
 
 * Änderungstabellen am Schluss des Erlasses
 
