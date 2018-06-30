@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "152.11_Anhang"
 title: "Vollzugsverordnung zum Gesetz über die Organisation des Regierungsrates und der Verwaltung (Anhang: Aufgaben und Gliederung der Direktionen)"
 lang: "de"
-version: "2016-07-01"
-source: "https://www.lexfind.ch/tolv/68063/de"
+version: "2018-07-01"
+source: "https://www.lexfind.ch/tolv/68065/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13265"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ I.
 Staatskanzlei
 
 Die Staatskanzlei (STK) ist für folgende Aufgabenbereiche zuständig:
-a. Kanzlei
+Kanzlei
 1. Sekretariat für Regierungsrat
 2. Wahlen und Abstimmungen
 3. Amtsblatt
@@ -38,17 +38,21 @@ c. Staatsarchiv
 d. Information und Kommunikation
 1
 
-Der Staatskanzlei sind zugewiesen:
-a. Landratssekretariat
-b. Datenschutz
+a.
+
 2
 
+a.
+b.
 II.
 
+Der Staatskanzlei sind zugewiesen:
+Landratssekretariat
+Datenschutz
 Finanzdirektion
 
 Die Finanzdirektion (FD) ist für folgende Aufgabenbereiche zuständig:
-a. Direktionssekretariat
+Direktionssekretariat
 1. Planung und Organisation
 2. Vorbereitung von Geschäften
 3. Koordination
@@ -62,7 +66,9 @@ b. Finanzverwaltung
 3a.14 Inkasso der Steuern (inkl. Feuerwehrpflichtersatz)
 1
 
-Stand: 1. Oktober 2016
+a.
+
+Stand: 1. Juli 2018
 
 17
 
@@ -99,17 +105,16 @@ Personalamt
 3. Auszubildende
 4. Verwaltungsorganisation mit Führungsstruktur und –instrumenten sowie Organisationsentwicklung
 
-Der Finanzdirektion sind zugewiesen:
+2 Der Finanzdirektion sind zugewiesen:
 a. Finanzkontrolle
 b. Nidwaldner Kantonalbank (NKB)
 c. Pensionskasse Nidwalden
 d. Informatik-Leistungszentrum Obwalden/Nidwalden (ILZ)
 e.11 zb Zentralbahn AG (Verwaltungsrat)
 f.11 Swisslos
-g.11 Vertretung des Kantons in allen übrigen Beteiligungen, soweit diese nicht direkt einer Direktion zugewiesen sind
-11
-h. …
-2
+g.11 Vertretung des Kantons in allen übrigen Beteiligungen, soweit diese
+nicht direkt einer Direktion zugewiesen sind
+h.11 …
 
 18
 
@@ -122,7 +127,7 @@ Anhang 152.11
 Baudirektion
 
 Die Baudirektion (BD) ist für folgende Aufgabenbereiche zuständig:
-a. Direktionssekretariat
+Direktionssekretariat
 1. Planung und Organisation
 2. Vorbereitung von Geschäften
 3. Koordination
@@ -132,18 +137,17 @@ a. Direktionssekretariat
 7. öffentliches Beschaffungswesen
 8.16 Landerwerb und Dienstbarkeiten
 9.16 Projektentwicklung
-b.16 Amt für Mobilität
+16
+b. Amt für Mobilität
 1. Verkehrsplanung
 2. Öffentlicher Verkehr
 3. Langsamverkehr
 4. Kantonsstrassen und kantonale Radwege
 5. Sicherheitsbeauftragter Verkehr
-16
-c. Amt für Gefahrenmanagement
+c.16 Amt für Gefahrenmanagement
 1. Wasserbau Engelberger-Aa
 2. Gewässerunterhalt der Engelberger-Aa und des Vierwaldstättersees
-3. Aufsicht über den Wasserbau und Gewässerunterhalt der
-Gemeinden und Privater
+3. Aufsicht über den Wasserbau und Gewässerunterhalt der Gemeinden und Privater
 4. Regulierung Vierwaldstättersee
 5. Naturgefahren (Wasser, Erdbeben)
 6. Überwachung von Stauanlagen
@@ -163,7 +167,9 @@ e. Amt für Raumentwicklung
 5.16 Baukoordination
 1
 
-Stand: 1. Oktober 2016
+a.
+
+Stand: 1. Juli 2018
 
 19
 
@@ -171,15 +177,12 @@ Stand: 1. Oktober 2016
 
 Regierungsratsverordnung
 
-Der Baudirektion sind zugewiesen:
-a. GIS Daten AG
+2 Der Baudirektion sind zugewiesen:
+a.11 GIS Daten AG
 b. Bahnhofparking Stans AG
-2
-
-11
 
 IV. Justiz- und Sicherheitsdirektion
-Die Justiz- und Sicherheitsdirektion (JSD) ist für folgende Aufgabenbereiche zuständig:
+1 Die Justiz- und Sicherheitsdirektion (JSD) ist für folgende Aufgabenbereiche zuständig:
 a. Direktionssekretariat
 1. Planung und Organisation
 2. Vorbereitung von Geschäften
@@ -187,8 +190,7 @@ a. Direktionssekretariat
 4. Kommunikation und Öffentlichkeitsarbeit
 5. Controlling
 6.11 …
-7. Aufsicht über Gemeinden und Gemeindeverbände (ohne
-Rechnungswesen)
+7. Aufsicht über Gemeinden und Gemeindeverbände (ohne Rechnungswesen)
 8. Aufsicht über die Ausübung der Volksrechte und über den gesetzmässigen Bestand der Behörden
 9. Rechtshilfe
 10. Gleichstellung von Frau und Mann
@@ -204,16 +206,13 @@ b. Amt für Justiz
 4. Niederlassung und Aufenthalt
 5. Ausweise
 6. Migration
-7.8 Zuständigkeit im Bereich des EG ZGB (mit Ausnahme des
-Kindes- und Erwachsenenschutzes)
-11
-8. …
+7.8 Zuständigkeit im Bereich des EG ZGB (mit Ausnahme des Kindes- und Erwachsenenschutzes)
+8.11 …
 9. Grundstückerwerb durch Personen im Ausland
 10. Hilfe an Opfer von Straftaten
 11. Vollzug von Strafen und Massnahmen
 12. Untersuchungs- und Strafgefängnis
 13. Landesverweisung und Auslieferung
-1
 
 20
 
@@ -251,22 +250,21 @@ Amt für Militär und Bevölkerungsschutz
 7. Nationale Sicherheitskooperation
 
 Der Justiz- und Sicherheitsdirektion sind zugewiesen:
-a. Verkehrssicherheitszentrum Obwalden/Nidwalden (VSZ)
+Verkehrssicherheitszentrum Obwalden/Nidwalden (VSZ)
 1. Zulassung von Personen und Fahrzeugen zum Strassenverkehr und zur Schifffahrt
 2. Fahrzeug- und Schiffsteuer
 3. Schwerverkehrsabgabe
-b. Nidwaldner Sachversicherung (NSV)
-1. Feuerpolizei
-2. Wehrdienste
+b.18 Nidwaldner Sachversicherung (NSV)
+1. Brandschutz
+2. Feuerwehr
 3. erdbebengerechte Gestaltung von Hochbauten
-c. Fonds über die Vergütung nicht versicherbarer Elementarschäden
-d. Staatsanwaltschaft
-e.11 …
-f.
-Jugendanwaltschaft
+c.18 Nidwaldner Hilfsfonds (NHF)
+d.18 Staatsanwaltschaft
 2
 
-Stand: 1. Oktober 2016
+a.
+
+Stand: 1. Juli 2018
 
 21
 
@@ -278,7 +276,7 @@ Regierungsratsverordnung
 Bildungsdirektion
 
 Die Bildungsdirektion (BiD) ist für folgende Aufgabenbereiche zuständig:
-a. Direktionssekretariat
+Direktionssekretariat
 1. Planung und Organisation
 2. Vorbereitung von Geschäften
 3. Koordination
@@ -313,14 +311,21 @@ d. Amt für Kultur
 5. Kulturgüterschutz (ohne Archivbereich)
 1
 
-Der Bildungsdirektion sind zugewiesen:
-a. Fachhochschule Zentralschweiz (FHZ)
-b. Pädagogische Hochschule Zentralschweiz (PHZ)
-c. Schweizerische Hochschule für Landwirtschaft (SHL)
-d. Interkantonale Försterschule Maienfeld (IFM)
+a.
+
 2
 
+a.
+b.
+c.
+d.
 22
+
+Der Bildungsdirektion sind zugewiesen:
+Fachhochschule Zentralschweiz (FHZ)
+Pädagogische Hochschule Zentralschweiz (PHZ)
+Schweizerische Hochschule für Landwirtschaft (SHL)
+Interkantonale Försterschule Maienfeld (IFM)
 
 Regierungsratsverordnung
 
@@ -330,7 +335,7 @@ Anhang 152.11
 
 Landwirtschafts- und Umweltdirektion
 
-Die Landwirtschafts- und Umweltdirektion (LUD) ist für folgende Aufgabenbereiche zuständig:
+1 Die Landwirtschafts- und Umweltdirektion (LUD) ist für folgende Aufgabenbereiche zuständig:
 a. Direktionssekretariat
 1. Planung und Organisation
 2. Vorbereitung von Geschäften
@@ -366,9 +371,8 @@ d. Amt für Umwelt
 3. Wassergefährdende Flüssigkeiten
 4. Abfallwirtschaft
 5. Altlasten
-1
 
-Stand: 1. Oktober 2016
+Stand: 1. Juli 2018
 
 23
 
@@ -397,16 +401,18 @@ Heizölbewirtschaftung in Notlagen
 Gewässernutzung (ohne Wasserbau, Gewässerunterhalt, Sicherheit von Stauanlagen sowie Wasserkraft)
 15. Bergregal, Nutzung des Untergrundes
 16. Kantonsgeologie
+2
+
+a.
 
 Der Landwirtschafts- und Umweltdirektion sind zugewiesen:
-a. Kantonales Elektrizitätswerk Nidwalden (EWN)
-2
+Kantonales Elektrizitätswerk Nidwalden (EWN)
 
 VII.
 
 Gesundheits- und Sozialdirektion
 
-Die Gesundheits- und Sozialdirektion (GSD) ist für folgende Aufgabenbereiche zuständig:
+1 Die Gesundheits- und Sozialdirektion (GSD) ist für folgende Aufgabenbereiche zuständig:
 a. Direktionssekretariat
 1. Planung und Organisation
 2. Vorbereitung von Geschäften
@@ -426,9 +432,7 @@ b. Gesundheitsamt
 9. Krankenversicherung (KVG)
 9a.6 Pflegefinanzierung (Information der Bevölkerung, Pflegetaxe
 und Controlling)
-10. Spitalexterne Krankenpflege, Hauspflege sowie Haushilfe
-(Koordinationsaufgaben)
-1
+10. Spitalexterne Krankenpflege, Hauspflege sowie Haushilfe (Koordinationsaufgaben)
 
 24
 
@@ -445,8 +449,7 @@ Anhang 152.11
 13.17…
 14. Bestattungen
 Sozialamt
-1. Sozialplanung (Gesellschaftsfragen, namentlich in den Bereichen Familien, Jugend, Integration, Alter, Behinderte sowie
-Gesundheitsförderung und Prävention)
+1. Sozialplanung (Gesellschaftsfragen, namentlich in den Bereichen Familien, Jugend, Integration, Alter, Behinderte sowie Gesundheitsförderung und Prävention)
 2. Sozialhilfe (ohne Bereich Amt für Asyl und Flüchtlinge)
 3. Pflegekinderaufsicht und –bewilligung
 4. Adoption
@@ -456,15 +459,17 @@ Gesundheitsförderung und Prävention)
 8. Betäubungsmittel17
 9. Kleinsteinrichtungen und Wohngemeinschaften für Kinder und
 Jugendliche, erwachsene Behinderte und Suchtmittelabhängige
-10. Koordination der Zusammenarbeit der mit Gewalt, Drohung
-und Nachstellung befassten Instanzen und Beratungsstellen
+10. Koordination der Zusammenarbeit der mit Gewalt, Drohung und
+Nachstellung befassten Instanzen und Beratungsstellen
 Amt für Asyl und Flüchtlinge
-1. Sozialhilfe für Asylbewerberinnen und Asylbewerber, Personen mit einem Nichteintretensentscheid, vorläufig aufgenommene Personen sowie für anerkannte Flüchtlinge
+1. Sozialhilfe für Asylbewerberinnen und Asylbewerber, Personen
+mit einem Nichteintretensentscheid, vorläufig aufgenommene
+Personen sowie für anerkannte Flüchtlinge
 2. Rückkehrberatung
 
 Der Gesundheits- und Sozialdirektion sind zugewiesen:
-a. Kantonsspital Nidwalden
-b. Ausgleichskasse Nidwalden
+Kantonsspital Nidwalden
+Ausgleichskasse Nidwalden
 1. Sozialversicherungen (AHV, IV, EO, Ergänzungsleistungen,
 Familienzulagen usw.)
 2. Versicherungsobligatorium, Prämienverbilligung und Regressdienst für die Krankenversicherung
@@ -472,11 +477,13 @@ c. Laboratorium der Urkantone
 1. Lebensmittelinspektorat, Gebrauchsgegenstände, Chemikalien
 2. Veterinärdienst, Tiergesundheit, Tierarzneimittel, Tierschutz,
 Lebensmittelsicherheit, Viehhandel, Hunde (ohne Hundeverzeichnis und Hundesteuer), Berufe im Bereich der Tiergesundheit
-8
-d. Kindes- und Erwachsenenschutzbehörde
+d.8 Kindes- und Erwachsenenschutzbehörde
 2
 
-Stand: 1. Oktober 2016
+a.
+b.
+
+Stand: 1. Juli 2018
 
 25
 
@@ -487,7 +494,7 @@ Regierungsratsverordnung
 
 Volkswirtschaftsdirektion
 
-Die Volkswirtschaftsdirektion (VD) ist für folgende Aufgabenbereiche
+1 Die Volkswirtschaftsdirektion (VD) ist für folgende Aufgabenbereiche
 zuständig:
 a. Direktionssekretariat
 1. Planung und Organisation
@@ -498,7 +505,8 @@ a. Direktionssekretariat
 6.5 Wohnbauförderung
 7.5 Statistik
 8.11 Aussenbeziehungen
-b.5 Arbeitsamt
+5
+b. Arbeitsamt
 1. Arbeitsvermittlung
 2. KAST (Kantonale Amtsstelle AVIG)
 3. LAM (Logistik arbeitsmarktliche Massnahmen)
@@ -526,7 +534,6 @@ e.5 Wirtschaftsförderung
 1. Standortpromotion
 2. Regionalpolitik
 3. Tourismus
-1
 
 26
 
@@ -534,11 +541,10 @@ Regierungsratsverordnung
 
 Anhang 152.11
 
-Der Volkswirtschaftsdirektion sind zugewiesen:
+2 Der Volkswirtschaftsdirektion sind zugewiesen:
 a. Regionales Arbeitsvermittlungszentrum Obwalden/Nidwalden RAV
 b. Arbeitslosenkasse Obwalden/Nidwalden
 c.11 Zentralschweizer BVG- und Stiftungsaufsicht (ZBSA)
-2
 
 ______________________
 1
@@ -593,7 +599,10 @@ seit 1. April 2016
 17
 Fassung gemäss Regierungsratsbeschluss vom 19. April 2016, A 2016, 772; in Kraft
 seit 1. Juli 2016
+18
+Fassung gemäss Regierungsratsbeschluss vom 27. März 2018, A 2018, 631, in Kraft
+seit 1. Juli 2018
 
-Stand: 1. Oktober 2016
+Stand: 1. Juli 2018
 
 27
