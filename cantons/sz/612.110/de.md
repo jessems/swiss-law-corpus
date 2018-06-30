@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "612.110"
 title: "Personal- und Besoldungsgesetz für die Lehrpersonen an der Volksschule"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/84840/de"
+version: "2018-07-01"
+source: "https://www.lexfind.ch/tolv/84843/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17196"
 format: "pdf-layout"
 ---
@@ -52,6 +52,8 @@ Anstellungsbehörde ist:
 - a) der Bezirksrat bzw. der Gemeinderat, wenn der Bezirk bzw. die Gemeinde Schulträger ist. Der Bezirks- bzw. Gemeinderat kann die Anstellungskompetenz ganz oder teilweise dem Schulrat oder der Schulleitung übertragen.
 - b) das zuständige Amt für die Lehrpersonen und das Therapiepersonal der Heilpädagogischen Zentren. Das Amt kann die Anstellungskompetenz ganz oder teilweise der Schulleitung übertragen.
 - c) das in den Statuten als zuständig erklärte Organ, wenn ein Zweckverband Schulträger ist.
+
+<sup>2</sup> Ist der Schulrat nicht zugleich Anstellungsbehörde, ist er bei Anstellung einer Lehrperson vorgängig anzuhören.
 
 ###### § 6 Anforderungen
 
@@ -462,9 +464,7 @@ Abs. 4 - 5 werden aufgehoben.
 
 <sup>1</sup> Die Anstellungsbehörden können Lehrkräfte zur Ausführung bestimmter Aufträge vom Unterricht beurlauben.
 
-<sup>2</sup> Die Besoldung während des Urlaubs geht zu Lasten des Auftraggebers.
-
-§§ 52-54 werden aufgehoben.
+<sup>2</sup> Die Besoldung während des Urlaubs geht zu Lasten des Auftraggebers. §§ 52-54 werden aufgehoben.
 
 § 56 Abs. 2
 
@@ -496,8 +496,8 @@ Abs. 4 - 5 werden aufgehoben.
 
 Diese Verordnung tritt am 1. Januar 2003[^21] in Kraft.
 
-[^1]: Dieses Gesetz wurde als dem fakultativen Referendum unterstehende Verordnung erlassen: GS 20-306 mit Änderungen vom 19. Mai 2004 (PensionskassenV, GS 20-567), vom 24. Juni 2004 (GS 20-575), vom 19. Oktober 2005 (V über die Volksschule, GS 21-38b), vom 28. März 2012 (GS 23-29), vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97) und vom 21. Mai 2014 (Pensionskassengesetz, GS 24-7b).
-[^2]: Bst. b in der Fassung vom 28. März 2012.
+[^1]: Dieses Gesetz wurde als dem fakultativen Referendum unterstehende Verordnung erlassen: GS 20-306 mit Änderungen vom 19. Mai 2004 (PensionskassenV, GS 20-567), vom 24. Juni 2004 (GS 20-575), vom 19. Oktober 2005 (V über die Volksschule, GS 21-38b), vom 28. März 2012 (GS 23-29), vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97), vom 21. Mai 2014 (Pensionskassengesetz, GS 24-7b) und vom 25. Oktober 2017 (GOG, GS 25-10l).
+[^2]: Abs. 1 Bst. b in der Fassung vom 28. März 2012; Abs. 2 neu eingefügt am 25. Oktober 2017.
 [^3]: Abs. 3 in der Fassung vom 28. März 2012.
 [^4]: Abs. 1 in der Fassung vom 19. Mai 2004.
 [^5]: Abs. 2 in der Fassung vom 19. Mai 2004; Abs. 1 in der Fassung vom 21. Mai 2014.
@@ -516,4 +516,4 @@ Diese Verordnung tritt am 1. Januar 2003[^21] in Kraft.
 [^18]: SRSZ 611.210.
 [^19]: SRSZ 152.100.
 [^20]: Überschrift, Abs. 1 und 2 in der Fassung vom 17. Dezember 2013.
-[^21]: Abl 2002 2118; Änderungen vom 19. Mai 2004 und vom 24. Juni 2004 am 1. Januar 2005 (Abl 2004 1418, 1530), vom 19. Oktober 2005 am 1. August 2006 (Abl 2006 1058), vom 28. März 2012 am 1. August 2013 (Abl 2012 1538), vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) und vom 21. Mai 2014 am 1. Januar 2015 (Abl 2014 1906) in Kraft getreten.
+[^21]: Abl 2002 2118; Änderungen vom 19. Mai 2004 und vom 24. Juni 2004 am 1. Januar 2005 (Abl 2004 1418, 1530), vom 19. Oktober 2005 am 1. August 2006 (Abl 2006 1058), vom 28. März 2012 am 1. August 2013 (Abl 2012 1538), vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974), vom 21. Mai 2014 am 1. Januar 2015 (Abl 2014 1906) und vom 25. Oktober 2017 am 1. Juli 2018 (Abl 2018 498) in Kraft getreten.
