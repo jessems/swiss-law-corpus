@@ -3,15 +3,17 @@ jurisdiction: "TI"
 number: "431.110"
 title: "Regolamento della legge sugli aiuti allo studio"
 lang: "it"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/130668/it"
+version: "2018-07-01"
+source: "https://www.lexfind.ch/tolv/130672/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23220"
 format: "pdf"
 ---
 
-5.1.3.1.1
+431.110
+
 Regolamento
 della legge sugli aiuti allo studio
+(RLASt)
 (del 15 aprile 2015)
 IL CONSIGLIO DI STATO
 DELLA REPUBBLICA E CANTONE TICINO
@@ -26,8 +28,7 @@ competente per l’applicazione della legge sugli aiuti allo studio del 23 febbr
 legge) e delle norme esecutive ad essa relative.
 2Le decisioni in materia di concessione, revoca, trasformazione e restituzione di aiuti allo studio,
 abbandono di crediti, accertamento e modalità di rimborso sono di competenza dell’Ufficio degli
-1
-aiuti allo studio (di seguito ufficio).
+aiuti allo studio (di seguito ufficio).1
 Domicilio determinante
 1Fa stato quale domicilio determinante per la concessione di aiuti allo studio:
 Art. 2
@@ -63,17 +64,15 @@ Costi di formazione
 Art. 4
 I costi di formazione di cui all’art. 7 della legge sono determinati sommando i seguenti
 fattori:
-
 1
 
 Denominazione modificata come da RG del 23 febbraio 2016; in vigore dal 1.5.2016.
+1
 
+431.110
 a)
-
 b)
-
 c)
-
 d)
 e)
 f)
@@ -123,12 +122,9 @@ netti conseguiti con l’attività dipendente è inferiore all’importo forfett
 sono riconosciute unicamente fino all’ammontare di tale reddito.
 2Le spese per interessi passivi privati ed aziendali sono riconosciute per un importo annuo
 forfettario massimo di fr. 3’000.-.
-3Determinante è l’ultima tassazione annuale emanata al momento dell’inoltro della richiesta di
-aiuto allo studio, purché risalga al massimo ai tre anni precedenti l’anno scolastico inerente alla
-richiesta, oppure i redditi tassati alla fonte.
-4Reddito e sostanza che risultano da situazioni tributarie straordinarie, come pure rendite e
-prestazioni fiscalmente non imponibili, possono essere presi in considerazione per meglio tener
-conto della disponibilità effettiva attuale.
+3….2
+4…3
+
 Calcolo provvisorio
 1Quando non è ancora disponibile una tassazione determinante, il calcolo può essere
 Art. 7
@@ -141,11 +137,17 @@ b) in presenza di persone domiciliate che, al momento dell’inoltro della richi
 dispongono di alcuna tassazione relativa al periodo fiscale determinante.
 3La decisione provvisoria determina il periodo fiscalmente determinante o le entrate determinanti
 che saranno alla base della decisione definitiva.
-
 Indipendenza economica dai genitori
 2
-Art. 7a
-Il salario netto mensile corrisponde a un reddito annuo netto di fr. 30’000.– (fr. 2’500.–
+3
+
+2
+
+Cpv. abrogato dal R 10.4.2018, in vigore dal 1.7.2018 - BU 2018, 132.
+Cpv. abrogato dal R 10.4.2018, in vigore dal 1.7.2018 - BU 2018, 132.
+
+431.110
+Art. 7a4 Il salario netto mensile corrisponde a un reddito annuo netto di fr. 30’000.– (fr. 2’500.–
 netti mensili per 12 mensilità).
 Reddito ipotetico
 Art. 8
@@ -159,7 +161,11 @@ a) vi sono figli in comune;
 b) la convivenza procura gli stessi vantaggi di un matrimonio;
 c) la convivenza dura da almeno sei mesi.
 Capitolo terzo
-Sostegni della formazione professionale
+Sostegni allo studio5
+Prestiti di studio
+Art. 9a6 In deroga all’art. 16 cpv. 4 della legge, tenuto conto dei costi di formazione riconosciuti,
+può essere riconosciuto il prestito di studio per un importo che considera solo metà dell’importo a
+disposizione della famiglia per il finanziamento dell’istruzione dei figli.
 Criteri di calcolo per l’assegno
 di riqualificazione professionale
 Art. 10
@@ -167,14 +173,13 @@ Oltre ai parametri di cui all’art. 5 cpv. 1, le spese per l’esercizio profes
 dell’eventuale coniuge, partner registrato o partner convivente sono quelle definite dalla
 tassazione determinante.
 Capitolo quarto
-Aiuti particolari
+Sostegni della formazione professionale7
 Preavvisi vincolanti
 1Per la concessione dell’aiuto sociale speciale di cui all’art. 24 della legge è necessario
 Art. 11
 il preavviso positivo di una commissione composta dai direttori dalla Sezione delle scuole
 comunali, dalla Sezione dell’insegnamento medio e dell’Ufficio dell’aiuto e della protezione del
-3
-Dipartimento sanità e socialità.
+Dipartimento sanità e socialità.8
 2Per l’accertamento della necessità di uno studio fuori Cantone per gli sportivi d’élite e i talenti
 artistici è necessario il preavviso positivo del Dipartimento.
 Decisione provvisoria per l’aiuto
@@ -196,15 +201,20 @@ Minimo vitale per il calcolo dell’aiuto
 al perfezionamento professionale
 Art. 13
 Il minimo vitale e il supplemento d’integrazione sono definiti dalle direttive DSS.
-Capitolo quinto
-Procedura
+Art. introdotto dal R 1.7.2015; in vigore dal 3.7.2015 - BU 2015, 384.
+Capitolo modificato dal R 10.4.2018; in vigore dal 1.7.2018 - BU 2018, 132.
+6 Art. introdotto dal R 10.4.2018; in vigore dal 1.7.2018 - BU 2018, 132.
+7 Capitolo modificato dal R 10.4.2018; in vigore dal 1.7.2018 - BU 2018, 132.
+8 Cpv. modificato dal R 13.12.2017; in vigore dal 1.1.2018 - BU 2017, 463.
+4
+5
 
-2
 3
 
-Art. introdotto dal R 1.7.2015; in vigore dal 3.7.2015 - BU 2015, 384.
-Cpv. modificato dal R 13.12.2017; in vigore dal 1.1.2018 - BU 2017, 463.
+431.110
 
+Capitolo quinto
+Aiuti particolari9
 Richiesta
 Art. 14
 La richiesta di aiuto allo studio è presentata mediante l’apposito formulario dal
@@ -222,7 +232,7 @@ realizzata dal Centro sistemi informativi secondo le indicazioni della Divisione
 3Con l’inoltro della richiesta l’ufficio è autorizzato a consultare i dati fiscali necessari a determinare
 il diritto alla prestazione.
 Capitolo sesto
-Disposizioni finali e transitorie
+Procedura10
 Commissione
 1È istituita la Commissione sugli aiuti allo studio, composta da 5 membri nominati dal
 Art. 16
@@ -235,6 +245,8 @@ privati.
 2Per il resto l’attività della Commissione è disciplinata dalle norme del regolamento concernente le
 commissioni, i gruppi di lavoro e le rappresentanze presso enti di nomina del Consiglio di Stato del
 6 maggio 2008.
+Capitolo settimo
+Norme finali e transitorie11
 Norma abrogativa e transitoria
 Art. 17
 Il regolamento delle borse di studio del 17 aprile 2012 è abrogato. Rimane applicabile
@@ -246,3 +258,12 @@ pubblicato nel Bollettino ufficiale delle leggi e degli atti esecutivi ed entra 
 2015, con effetto per l’anno scolastico 2015/2016.
 
 Pubblicato nel BU 2015, 195.
+
+Capitolo modificato dal R 10.4.2018; in vigore dal 1.7.2018 - BU 2018, 132.
+Capitolo modificato dal R 10.4.2018; in vigore dal 1.7.2018 - BU 2018, 132.
+11 Capitolo introdotto dal R 10.4.2018; in vigore dal 1.7.2018 - BU 2018, 132.
+9
+
+10
+
+4
