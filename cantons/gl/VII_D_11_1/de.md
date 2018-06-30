@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "VII D/11/1"
 title: "Einführungsgesetz zum Bundesgesetz über den Strassenverkehr"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/35769/de"
+version: "2018-07-01"
+source: "https://www.lexfind.ch/tolv/243210/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7166"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ VII D/11/1
 Einführungsgesetz zum Bundesgesetz über den
 Strassenverkehr
 (EG SVG)
-Vom 5. Mai 1985 (Stand 1. Januar 2012)
+Vom 5. Mai 1985 (Stand 1. Juli 2018)
 
 (Erlassen von der Landsgemeinde am 5. Mai 1985)
 
@@ -21,8 +21,6 @@ Vom 5. Mai 1985 (Stand 1. Januar 2012)
 Art. 1 *
 
 Kantonspolizei
-
-1
 
 Die Kantonspolizei ist für den Vollzug des Bundesgesetzes vom 19. Dezember 1958 über den Strassenverkehr (SVG) und des kantonalen Einführungsgesetzes zuständig, soweit nicht ausdrücklich eine andere Behörde
 damit beauftragt ist. Insbesondere erlässt sie Fahrverbote, Verkehrsbeschränkungen und Anordnungen zur Regelung des Verkehrs.
@@ -33,31 +31,33 @@ zuständig.
 3
 Die vereidigten Angestellten der Kantonspolizei sind befugt, die erforderlichen Beweiserhebungen zur Feststellung der Fahrfähigkeit, wie Blut- und
 Urinproben usw., anzuordnen.
+1
+
 Art. 2 *
 
-……
+…
 
 Art. 3 *
 
 Andere Behörden
 
-1
-
 Der Regierungsrat bezeichnet die Behörden, die zuständig sind für:
 a.
-alle Massnahmen im Zusammenhang mit der Zulassung von Führern
-und Fahrzeugen zum Strassenverkehr;
+alle Massnahmen im Zusammenhang mit der Zulassung von Führern und Fahrzeugen zum Strassenverkehr;
 b.
-die Erteilung von Ausnahme- und Sonderbewilligungen für Fahrten,
-Fahrzeuge, Fahrzeugführer und Transporte auf öffentlichen Strassen
-sowie von Bewilligungen im Zusammenhang mit der Arbeits- und Ruhezeit der berufsmässigen Motorfahrzeugführer;
+die Erteilung von Ausnahme- und Sonderbewilligungen für Fahrten, Fahrzeuge, Fahrzeugführer und Transporte auf öffentlichen
+Strassen sowie von Bewilligungen im Zusammenhang mit der
+Arbeits- und Ruhezeit der berufsmässigen Motorfahrzeugführer;
 c.
 den Einzug von Strassenverkehrsabgaben und Gebühren;
 d.
-den Entzug von Fahrzeugausweisen und Kontrollschildern und von Bewilligungen infolge Wegfalls der Zulassungserfordernisse oder Nichtbezahlung von Verkehrsabgaben, Gebühren und Versicherungsprämien.
+den Entzug von Fahrzeugausweisen und Kontrollschildern und von
+Bewilligungen infolge Wegfalls der Zulassungserfordernisse oder
+Nichtbezahlung von Verkehrsabgaben, Gebühren und Versicherungsprämien.
 2
 Erstinstanzlich zuständig für die Anordnung von Administrativmassnahmen
 im Strassenverkehr ist die Staats- und Jugendanwaltschaft.
+1
 
 SBE II/9 438
 
@@ -68,41 +68,40 @@ Art. 4 *
 
 Ortsgemeinden
 
-1
-
 Das für das Polizeiwesen zuständige Departement (Departement) erteilt auf
 Gesuch hin den Ortsgemeinden die Bewilligung zur Kontrolle und Überwachung des ruhenden Verkehrs auf ihrem Gemeindegebiet.
 2
 Die Ortsgemeinden können in Absprache mit dem Departement Funktionäre bezeichnen, welche zur Kontrolle und Überwachung des ruhenden Verkehrs, zur Ausfällung von Ordnungsbussen gemäss dem einschlägigen Bundesrecht sowie zur Erstattung von entsprechenden Strafanzeigen im Falle
-der Ablehnung des Ordnungsbussenverfahrens auf dem Gebiet ihrer Gemeinde befugt sind.
+der Ablehnung des Ordnungsbussenverfahrens auf dem Gebiet ihrer
+Gemeinde befugt sind.
+1
+
 Art. 5 *
 
 Rechtsschutz
 
-1
-
-Der Rechtsschutz richtet sich unter Vorbehalt der folgenden Abweichungen nach dem Verwaltungsrechtspflegegesetz 1).
+Der Rechtsschutz richtet sich unter Vorbehalt der folgenden Abweichungen nach dem Verwaltungsrechtspflegegesetz1).
 2
 Wer ein schutzwürdiges Interesse hat, kann gegen Verkehrsanordnungen
 binnen 30 Tagen Einsprache bei der Kantonspolizei erheben.
 3
 Verfügungen über Administrativmassnahmen im Strassenverkehr unterliegen unmittelbar der Beschwerde an das Verwaltungsgericht; es kann auch
 die Angemessenheit einer Verfügung überprüfen. *
+1
 
 2. Strassenverkehrsabgaben
 Art. 6
 
 Grundsatz
 
-1
-
 Die Halter von Motorfahrzeugen und Motorfahrzeuganhängern, die im
 Kanton Glarus ihren Standort haben und auf öffentlichen Strassen verkehren, haben eine Steuer zu entrichten. *
 2
 Der Landrat legt fest, für welche weitern Fahrzeugkategorien eine Steuer
 zu entrichten ist.
-Art. 7
 1
+
+Art. 7
 
 Höhe und Berechnung der allgemeinen Steuer *
 
@@ -110,15 +109,18 @@ Die Steuer für Motorwagen (Klassen M1, M2 und N1) bis 3,5 t Gesamtgewicht betr�
 a.
 bis und mit 900 ccm Zylinderinhalt 220 Franken (Grundtaxe);
 b.
-von 901–2700 ccm wird zum obigen Ansatz für je weitere 100 ccm ein
-Zuschlag von 17 Franken erhoben;
+von 901–2700 ccm wird zum obigen Ansatz für je weitere 100 ccm
+ein Zuschlag von 17 Franken erhoben;
 c.
-über 2701 ccm beträgt der Zuschlag für je weitere 100 ccm 19 Franken.
+über 2701 ccm beträgt der Zuschlag für je weitere 100 ccm
+19 Franken.
 2
 Die Steuer für Motorwagen (Klassen N2 oder N3) über 3,5 t Gesamtgewicht
 beträgt pro Jahr: *
 a.
 bis 1500 kg Nutzlast 420 Franken;
+1
+
 1)
 
 2
@@ -136,14 +138,15 @@ Art. 8
 
 Steuerbefreiung, Steuerermässigung nach Ermessen *
 
-1
-
 Von der Strassenverkehrssteuer sind befreit:
 a.
 der Bund, soweit das Bundesrecht es vorschreibt;
 b.
 der Kanton für alle seine Fahrzeuge;
-c. * die Gemeinden, öffentlich-rechtlichen Korporationen und Zweckverbände für Fahrzeuge, die ausschliesslich der Feuerwehr, dem Krankentransport, dem Strassenunterhalt und Forstwesen oder dem Zivilschutz dienen.
+c. *
+die Gemeinden, öffentlich-rechtlichen Korporationen und Zweckverbände für Fahrzeuge, die ausschliesslich der Feuerwehr, dem
+Krankentransport, dem Strassenunterhalt und Forstwesen oder
+dem Zivilschutz dienen.
 2
 Für Fahrzeuge, die teilweise im öffentlichen Dienst stehen, kann die für den
 Einzug von Strassenverkehrsabgaben und Gebühren zuständige Behörde
@@ -152,11 +155,11 @@ die Steuer entsprechend ermässigen oder erlassen. *
 Die für den Einzug von Strassenverkehrsabgaben und Gebühren zuständige Behörde kann ferner auf schriftliches Gesuch hin körperlich Behinderten,
 die wegen ihrer Invalidität auf die Benützung eines eigenen Motorfahrzeuges
 angewiesen sind, die Verkehrssteuer ganz oder teilweise erlassen; sie berücksichtigt deren wirtschaftliche Lage. *
+1
+
 Art. 8a *
 
 Ökologische Steuerermässigung, ökologischer Steuerzuschlag
-
-1
 
 Motorfahrzeuge bestimmter Klassen im Sinne von Artikel 7 Absatz 1, die
 ökologische Vorgaben insbesondere an die Energieeffizienz, Emissionsarmut oder Sparsamkeit erfüllen, können während maximal 36 Monaten, beginnend ab der Erstimmatrikulation, ganz oder teilweise von der Verkehrssteuer befreit werden.
@@ -169,8 +172,10 @@ aufgrund schlechter Abgaswerte oder hoher Umweltbelastungen ökologisch
 unerwünschte Wirkung entfalten, können beginnend ab Erstimmatrikulation
 mit einem Zuschlag (Malus) von maximal 30 Prozent der allgemeinen Verkehrssteuer belastet werden. Davon ausgenommen sind Veteranenfahrzeuge (Zulassungscode 180).
 4
-Der Regierungsrat legt bei Bedarf periodisch fest, für welche Fahrzeugklassen im Sinne von Artikel 7 Absatz 1 in welchem Umfang eine Ermässigung (Bonus) gewährt bzw. ein Zuschlag (Malus) erhoben wird. Er beachtet
-dabei den Grundsatz der Saldoneutralität von Ermässigungen und Zuschlägen.
+Der Regierungsrat legt bei Bedarf periodisch fest, für welche Fahrzeugklassen im Sinne von Artikel 7 Absatz 1 in welchem Umfang eine Ermässigung
+(Bonus) gewährt bzw. ein Zuschlag (Malus) erhoben wird. Er beachtet dabei
+den Grundsatz der Saldoneutralität von Ermässigungen und Zuschlägen.
+1
 
 3
 
@@ -179,105 +184,100 @@ Art. 9
 
 Beginn und Ende der Steuerpflicht
 
-1
-
 Die Steuerpflicht beginnt mit dem Tag, an dem das Kontrollschild ausgegeben wird, und endet mit dem Tag seiner Rückgabe. Die Verkehrssteuer ist
 jeweils bis Ende des Kalenderjahres im Voraus zu bezahlen.
 2
 Der Regierungsrat erlässt die näheren Vorschriften über die Steuerpflicht.
+1
+
 Art. 10 *
 
 Verwendung des Steuerertrages
 
+Die Verkehrssteuern sind zur Deckung der mit dem Strassenverkehr zusammenhängenden Kosten zu verwenden. *
+2
+Sie werden wie folgt aufgeteilt: *
+a. *
+fünf Sechstel zugunsten des Kantons;
+b. *
+ein Sechstel zugunsten der Gemeinden.
+3
+Der den Gemeinden zustehende Anteil wird gemäss einem vom Landrat
+definierten Schlüssel verteilt. *
 1
 
-Ein Sechstel der Verkehrssteuern wird gemäss Artikel 48 des Strassengesetzes1) auf die Ortsgemeinden als Beitrag an die Unterhaltskosten der Gemeindestrassen gemäss einem vom Landrat aufzustellenden Schlüssel verteilt.
-2
-Von den übrig bleibenden fünf Sechsteln werden 10 Prozent für die Verzinsung und Abschreibung der Anlagekosten der für den Einzug von Strassenverkehrsabgaben und Gebühren zuständigen Behörde und 15 Prozent für
-die Verzinsung und Abschreibung der Kantonsleistung (Darlehen und à
-fonds perdu Beitrag) für die Erneuerung der Standseilbahn Linthal-Braunwald verwendet. *
-3
-Der übrig bleibende Teil der Verkehrssteuern sowie die andern Erträge des
-Strassenverkehrsamtes werden für die laufenden Kosten der für den Einzug
-von Strassenverkehrsabgaben und Gebühren zuständigen Behörde, der
-Kantonsstrassen sowie für die Tilgung der Strassenbauschuld verwendet. *
 Art. 11
 
 Strassenverkehrsgebühren
 
-1
-
-Der Kanton erhebt Gebühren für amtliche Verrichtungen im Zusammenhang mit dem Strassenverkehr, insbesondere für die Durchführung von Prüfungen, die Erteilung von Bewilligungen, den Erlass von Verfügungen und
-das Beschwerdeverfahren.
+Der Kanton erhebt Gebühren für amtliche Verrichtungen im Zusammenhang mit dem Strassenverkehr, insbesondere für die Durchführung von
+Prüfungen, die Erteilung von Bewilligungen, den Erlass von Verfügungen
+und das Beschwerdeverfahren.
 2
-Der Regierungsrat erlässt einen Gebührentarif 2).
+Der Regierungsrat erlässt einen Gebührentarif2).
+1
 
 3. Schluss- und Übergangsbestimmungen
 Art. 11a * Strafbestimmungen
-1
-
 Wer nach Inanspruchnahme der Ermässigung gemäss Artikel 8a sein Fahrzeug so umbaut oder verändert, dass die Anspruchsvoraussetzungen nicht
 mehr gegeben sind, und es unterlässt, das Wegfallen der Anspruchsberechtigung der kantonalen Strassenverkehrsbehörde zu melden, hat neben der
 ordentlichen Steuer eine Busse im doppelten Umfang der Ermässigung zu
 bezahlen.
+2
+Wer sein Fahrzeug so umbaut oder verändert, dass es zum Zeitpunkt der
+Veränderung maluspflichtig wäre, und es unterlässt, das Entstehen der Zahlungspflicht der kantonalen Strassenverkehrsbehörde zu melden, hat neben
+der ordentlichen Steuer eine Busse im doppelten Umfang des Malus zu bezahlen.
+1
 
-1)
 2)
 
 4
 
-GS VII C/11/1
 GS VII D/12/3
 
 VII D/11/1
-2
-
-Wer sein Fahrzeug so umbaut oder verändert, dass es zum Zeitpunkt der
-Veränderung maluspflichtig wäre, und es unterlässt, das Entstehen der Zahlungspflicht der kantonalen Strassenverkehrsbehörde zu melden, hat neben
-der ordentlichen Steuer eine Busse im doppelten Umfang des Malus zu bezahlen.
 Art. 12
 
 Vorbehalt
 
-1
-
 Vorbehalten bleiben die Bestimmungen des Gesetzes vom 12. Mai 1974
 über die Verwendung von Motorfahrzeugen ausserhalb der öffentlichen
-Strassen und Wege1).
+Strassen und Wege3).
+1
+
 Art. 13 *
 1
 
 Verordnung
 
-Der Landrat erlässt eine Verordnung2) zu diesem Gesetz.
+Der Landrat erlässt eine Verordnung4) zu diesem Gesetz.
 
 Art. 14
 
 Vorschriften über die Beseitigung von Altautos
 
-1
-
 Der Landrat ist ermächtigt, Vorschriften über die Beseitigung von Altautos
 zu erlassen und die Gebühren festzulegen, die zu diesem Zwecke erhoben
 werden können.
+1
+
 Art. 15 *
 
-……
+…
 
 Art. 16
 
 Inkrafttreten, Aufhebung bisherigen Rechtes
 
-1
-
 Dieses Gesetz tritt auf den 1. Januar 1986 in Kraft.
-2
 Das Vollziehungsgesetz vom 7. Mai 1933 zu den Bundesvorschriften über
 den Motorfahrzeug- und Fahrradverkehr sowie das Gesetz vom 6. Mai 1973
 über die Motorfahrzeugsteuern werden damit aufgehoben.
+1
+2
 
-1)
-2)
+3)
+4)
 
 GS VII D/11/3
 GS VII D/11/2
@@ -670,6 +670,69 @@ SBE XII/2 120
 6
 
 VII D/11/1
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+SBE Fundstelle
+
+06.05.2018
+
+01.07.2018
+
+Art. 10 Abs. 1
+
+geändert
+
+SBE 2018 28
+
+06.05.2018
+
+01.07.2018
+
+Art. 10 Abs. 2
+
+geändert
+
+SBE 2018 28
+
+06.05.2018
+
+01.07.2018
+
+Art. 10 Abs. 2, a.
+
+eingefügt
+
+SBE 2018 28
+
+06.05.2018
+
+01.07.2018
+
+Art. 10 Abs. 2, b.
+
+eingefügt
+
+SBE 2018 28
+
+06.05.2018
+
+01.07.2018
+
+Art. 10 Abs. 3
+
+geändert
+
+SBE 2018 28
+
+7
+
+VII D/11/1
 
 Änderungstabelle - Nach Artikel
 Element
@@ -952,6 +1015,16 @@ totalrevidiert
 
 SBE VI/1 43
 
+Art. 10 Abs. 1
+
+06.05.2018
+
+01.07.2018
+
+geändert
+
+SBE 2018 28
+
 Art. 10 Abs. 2
 
 07.05.2006
@@ -972,6 +1045,36 @@ geändert
 
 SBE XI/6 406
 
+Art. 10 Abs. 2
+
+06.05.2018
+
+01.07.2018
+
+geändert
+
+SBE 2018 28
+
+Art. 10 Abs. 2, a.
+
+06.05.2018
+
+01.07.2018
+
+eingefügt
+
+SBE 2018 28
+
+Art. 10 Abs. 2, b.
+
+06.05.2018
+
+01.07.2018
+
+eingefügt
+
+SBE 2018 28
+
 Art. 10 Abs. 3
 
 07.05.2006
@@ -991,6 +1094,16 @@ Art. 10 Abs. 3
 geändert
 
 SBE XI/6 406
+
+Art. 10 Abs. 3
+
+06.05.2018
+
+01.07.2018
+
+geändert
+
+SBE 2018 28
 
 Art. 11a
 
@@ -1001,6 +1114,19 @@ Art. 11a
 eingefügt
 
 SBE XII/2 120
+
+8
+
+VII D/11/1
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+SBE Fundstelle
 
 Art. 13
 
@@ -1052,8 +1178,4 @@ geändert
 
 SBE XI/6 406
 
-7
-
-VII D/11/1
-
-8
+9
