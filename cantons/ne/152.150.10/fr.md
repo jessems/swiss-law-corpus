@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "152.150.10"
 title: "Arrêté d'exécution de la loi du 10 novembre 1920 concernant les émoluments"
 lang: "fr"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/53816/fr"
+version: "2018-07-01"
+source: "https://www.lexfind.ch/tolv/53818/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10118"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ de la loi du 10 novembre 1920 concernant les émoluments
 
 Etat au
 er
-1 janvier 2018
+1 juillet 2018
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 arrête:
@@ -49,28 +49,22 @@ d) Emoluments de chancellerie3)
 1. Légalisations
 a) adoption ..................................................................
 b) personne privée .......................................................
-c) entreprise
+c) entreprise ................................................................
 
-5.–
-20.–
-25.–
+6.–
+21.–
+27.–
 
-2. Copies d'arrêté
+2. Copies d'arrêté4)
 Copie d'arrêté certifiée conforme .................................
 
-10.–
+11.–
 
-3. En matière de partenariat enregistré
+3. En matière de partenariat enregistré5)
 a) pour la procédure de reconnaissance d'une déclaration
 de partenariat valablement enregistrée ou d'un
 mariage pouvant y être assimilé, y compris le cas
 échéant son enregistrement et la délivrance de
-l'attestation d'inscription au registre .........................
-
-200.–
-
-b) pour l'enregistrement d'une déclaration de partenariat,
-y compris la délivrance de l'attestation d'inscription au
 RLN I 406
 1)
 er
@@ -78,35 +72,48 @@ Abrogée par A du 9 avril 2014 (RSN 212.120.02; FO 2014 N° 15) avec effet au 1 
 2)
 Abrogée par A du 12 novembre 2014 (RSN 152.150.20; FO 2014 N° 46) avec effet immédiat
 3)
-Teneur selon R du 23 juin 2004 (FO 2004 N° 49)
+Teneur selon R du 23 juin 2004 (FO 2004 N° 49) et A du 2 mai 2018 (FO 2018 N° 18) avec
+effet au lendemain de sa publication dans la FO, soit le 5 mai 2018
+4)
+Teneur selon A du 2 mai 2018 (FO 2018 N° 18) avec effet au lendemain de sa publication
+dans la FO, soit le 5 mai 2018
+5)
+Teneur selon A du 2 mai 2018 (FO 2018 N° 18) avec effet au lendemain de sa publication
+dans la FO, soit le 5 mai 2018
 
 1
 
 152.150.10
+l'attestation d'inscription au registre .........................
+
+210.–
+
+b) pour l'enregistrement d'une déclaration de partenariat,
+y compris la délivrance de l'attestation d'inscription au
 registre ....................................................................
 
-100.–
+105.–
 
 c) pour la radiation d'un partenariat enregistré, sur
 requête commune ....................................................
 
-100.–
+105.–
 
 d) pour la radiation d'un partenariat enregistré, sur
 requête unilatérale ...................................................
 
-150.–
+158.–
 
-e) Archives4)
-Art. 1a5) En cas de délivrance d'une autorisation d'aliénation ou de
-modification d'un immeuble frappé d'une mention au sens de l'article 26 de la
-loi sur les améliorations structurelles dans l'agriculture (LASA), du 10
-novembre 1999, un émolument de 120 francs est perçu.
-Art. 1b6) 1Les décisions formatrices ou de constatation rendues en application
+e) Archives6)
+Art. 1a7) En cas de délivrance d’une autorisation d’aliénation ou de
+modification d’un immeuble frappé d’une mention au sens de l’article 26 de la
+loi sur les améliorations structurelles dans l’agriculture (LASA), du 10
+novembre 19998), un émolument de 150 francs est perçu.
+Art. 1b9) 1Les décisions formatrices ou de constatation rendues en application
 de l'article 10, alinéa 1, lettres a, b et d, de la loi d'introduction de la loi fédérale
-sur le bail à ferme agricole, du 14 octobre 19867), sont soumises à un
-émolument de 50 francs; celles rendues en application des lettres c, e et f, à
-un émolument de 120 francs.
+sur le bail à ferme agricole, du 14 octobre 198610), sont soumises à un
+émolument de 100 francs; celles rendues en application des lettres c, e et f, à
+un émolument de 200 francs.
 2
 
 Lorsque l'objet de la demande a trait à une estimation du fermage d'une
@@ -133,53 +140,58 @@ Fr.
 ................................................
 ................................................
 
-170.–
-280.–
-340.–
+200.–
+300.–
+400.–
 
 3
 
 Lorsque l'objet de la demande a trait à une estimation du fermage d'un ou de
-plusieurs immeubles agricoles (parcelles ou bâtiments), l'émolument est de
-170 francs.
-Art. 1c8) 1Les décisions rendues par la commission foncière agricole, en
+plusieurs immeubles agricoles (parcelles ou bâtiments), l'émolument est de 50
+francs par immeuble.
+Art. 1c11) 1Les décisions rendues par la commission foncière agricole, en
 application de l'article 3 de la loi d'introduction de la loi fédérale sur le droit
-foncier rural, du 4 octobre 19939), sont soumises aux émoluments suivants:
+foncier rural (LILDFR), du 4 octobre 199312), sont soumises aux émoluments
+suivants:
 a) autorisation exceptionnelle à l'interdiction de partage matériel
 d'une entreprise agricole ...........................................................
 
-230.–
+250.–
 
 b) autorisation exceptionnelle de morcellement d'un immeuble
-agricole ......................................................................................
-
-120.–
-
-c) autorisation d'acquisition d'une entreprise agricole ou d'un immeuble
-agricole:
-
-4)
-5)
 
 6)
-7)
-8)
 
+Abrogé par R du 3 décembre 1965 (RLN III 62)
+Teneur selon A du 31 janvier 2000 (FO 2000 N° 10), A du 13 décembre 2006 (FO 2006 N°
+er
+96) et A du 2 mai 2018 (FO 2018 N° 18) avec effet au 1 juillet 2018
+8)
+RSN 913.1
 9)
+Teneur selon A du 13 décembre 2006 (FO 2006 N° 96) et A du 2 mai 2018 (FO 2018 N° 18)
+er
+avec effet au 1 juillet 2018
+10)
+RSN 224.3
+11)
+o
+Teneur selon A du 13 décembre 1993 (FO 1993 N 98), A du 13 décembre 2006 (FO 2006
+er
+N° 96) et A du 2 mai 2018 (FO 2018 N° 18) avec effet au 1 juillet 2018
+12)
+RSN 215.111
+7)
 
 2
 
-Abrogé par R du 3 décembre 1965 (RLN III 62)
-Teneur selon A du 31 janvier 2000 (FO 2000 N° 10) et A du 13 décembre 2006 (FO 2006 N°
-96)
-Teneur selon A du 13 décembre 2006 (FO 2006 N° 96)
-RSN 224.3
-o
-Teneur selon A du 13 décembre 1993 (FO 1993 N 98) et A du 13 décembre 2006 (FO 2006
-N° 96)
-RSN 215.111
-
 152.150.10
+agricole ......................................................................................
+
+250.–
+
+c) autorisation d'acquisition d'une entreprise agricole ou d'un immeuble
+agricole:
 Prix d'aliénation
 Fr.
 Fr.
@@ -234,16 +246,16 @@ Fr.
 ................................................
 ................................................
 
-30.–
-40.–
-80.–
-120.–
-140.–
-180.–
+150.–
+170.–
 200.–
-270.–
+240.–
+260.–
+300.–
 320.–
-360.–
+400.–
+450.–
+500.–
 
 d) autorisation d'un prêt dépassant la charge maximale pour les immeubles
 agricoles:
@@ -259,82 +271,86 @@ de 100.001.– à
 de 200.001.– à
 plus de
 
-50.000.–
-100.000.–
-200.000.–
-400.000.–
-400.000.–
-
 Emolument
 Fr.
 
-................................................
-................................................
-................................................
-................................................
-................................................
+50.000.– ................................................
+100.000.– ................................................
+200.000.– ................................................
+400.000.– ................................................
+400.000.– ................................................
 
-70.–
-100.–
-170.–
-230.–
-280.–
+200.–
+250.–
+300.–
+350.–
+400.–
 
 e) estimation ou approbation de la valeur de rendement et de la charge
-maximale d'une entreprise ou d'un immeuble agricole.
+maximale d'une entreprise ou d'un immeuble agricole :
 Valeur de rendement
-Fr.
-
-Fr.
-
-jusqu'à
-de 100.001.– à
-de 200.001.– à
-plus de
-
-100.000.–
-200.000.–
-300.000.–
-300.000.–
 
 Emolument
 Fr.
-................................................
-170.–
-................................................
-280.–
-................................................
-340.–
-................................................
-450.–
-
+Fr.
+Fr.
+jusqu'à
+100.000.– ................................................
+250.–
+de 100.001.– à
+200.000.– ................................................
+300.–
+de 200.001.– à
+300.000.– ................................................
+400.–
+plus de
+300.000.– ................................................
+500.–
+f) autorisation de fermage
+.................................................
+100.–
+g) attestation de charge maximale
+.................................................
+100.–
+h) décision de durée réduite de fermage
+.................................................
+150.–
+i) décision de constatation de la nature nonagricole d’immeubles situés en zone agricole ................................................
+250.–
 2
 
 Les décisions de constatation concernant les autorisations mentionnées aux
 lettres a, b et d sont soumises à un émolument de 70 à 120 francs; les
 décisions de constatation concernant les autorisations mentionnées à la lettre
 c sont soumises à l'émolument prévu pour les décisions formatrices.
-Art. 1d10) Les décisions relatives à la reconnaissance des formes
-d'exploitation, des communautés d'exploitation et des étables communautaires
-sont soumises à un émolument de 200 francs.
-Art. 1e11) 1En cas d'octroi d'une subvention d'améliorations foncières pour la
-réalisation de constructions rurales mentionnées aux articles 47 à 57 du
-règlement d'exécution de la loi sur les améliorations structurelles dans
-l'agriculture (RELASA), du 19 janvier 200012), l'émolument suivant est perçu:
+Art. 1d13) Les décisions relatives à la reconnaissance
+d'exploitation sont soumises aux émoluments suivantes:
 
-10)
+13)
 
-Teneur selon R du 17 décembre 1997 (RSN 910.10) et A du 13 décembre 2006 (FO 2006 N°
-96)
-11)
-Introduit par A du 15 avril 1992 (RLN XVI 354), modifié par R du 17 décembre 1997 (RSN
-910.10) et A du 13 décembre 2006 (FO 2006 N° 96)
-12)
-RSN 913.10
+des
+
+formes
+
+Teneur selon R du 17 décembre 1997 (RSN 910.10), A du 13 décembre 2006 (FO 2006 N°
+er
+96) et A du 2 mai 2018 (FO 2018 N° 18) avec effet au 1 juillet 2018
 
 3
 
 152.150.10
+Emolument
+Fr.
+- exploitation simple (exploitée par une seule personne physique) ....200.-- exploitation simple (exploitée par une association
+de personnes physiques) ...............................................................300.-- communauté partielle d’exploitation ou
+communauté d’exploitation, par membre .........................................200.-- communauté PER, par membre ......................................................100.--
+
+exploitation sous la forme juridique d’une personne morale.......... 1'000.--
+
+Art. 1e14) 1En cas d'octroi d'une subvention d'améliorations structurelles
+pour la réalisation de constructions rurales mentionnées aux articles 50 à 52
+du règlement d'exécution de la loi sur les améliorations structurelles dans
+l'agriculture (RELASA), du 19 janvier 200015), l'émolument suivant est perçu:
 Montant de la subvention
 Fr.
 Fr.
@@ -394,23 +410,64 @@ Fr.
 2
 
 Les études pour les travaux de génie rural, réalisées par l'office des
-améliorations foncières, sont facturées à raison de 6% du coût de la
+améliorations structurelles, sont facturées à raison de 8% du coût de la
 construction.
 3
 
 Les opérations et études géométriques réalisées par ledit office dans le cadre
 des remaniements parcellaires sont facturées sur la base d'un tarif admis par
 la Confédération.
-Art. 1f13) L'admission du bétail sur un marché public conformément à l'article
+Art. 1f16) L'admission du bétail sur un marché public conformément à l'article
 12 du règlement concernant la production animale, du 17 décembre 1997, est
 soumise à un émolument de 50 francs.
-Art. 1g14) Les travaux d'expertise dans les domaines mentionnés aux articles
+Art. 1g17) Les travaux d'expertise dans les domaines mentionnés aux articles
 1a à 1e et qui ne font pas l'objet d'une décision, ainsi que les travaux
-d'expertise sollicités en matière agricole, sont soumis à un émolument calculé
-selon le temps consacré sur la base d'un tarif horaire de 120 francs hors taxes.
+d'expertise sollicités en matière agricole et viticole, sont soumis à un
+émolument calculé selon le temps consacré sur la base d'un tarif horaire de
+120 francs hors taxes.
+14)
+
+Teneur selon R du 17 décembre 1997 (RSN 910.10), A du 13 décembre 2006 (FO 2006 N°
+er
+96) et A du 2 mai 2018 (FO 2018 N° 18) avec effet au 1 juillet 2018
+15)
+RSN 913.10
+16)
+Teneur selon R du 17 décembre 1997 (RSN 910.10) et A du 13 décembre 2006 (FO 2006 N°
+96)
+17)
+o
+Teneur selon A du 12 décembre 1994 (FO 1994 N 97), A du 13 décembre 2006 (FO 2006
+er
+N° 96) et A du 2 mai 2018 (FO 2018 N° 18) avec effet au 1 juillet 2018
+
+4
+
+152.150.10
+Art. 1gbis18) 1Les opérations et les services requis de l’office des paiements
+directs donnent lieu à la perception d’émoluments lors de demandes,
+inscriptions, modifications et notifications hors des délais légaux.
+2
+
+La validation hors délai des inscriptions aux types de paiements directs et
+programmes particuliers est soumise à un émolument de 100 francs. Les
+modifications sont soumises à un émolument de 200 francs.
+3
+
+La validation hors délai de la demande de paiements directs est soumise à un
+émolument de 100 francs. Les notifications hors délai sont soumises à un
+émolument de 200 à 400 francs selon leur complexité.
+4
+
+Les notifications et modifications hors délai pour les mesures d’efficience des
+ressources sont soumises à un émolument:
+a) pour les techniques culturales préservant le sol (semis) de 200 à 400 francs
+selon leur complexité;
+b) pour les techniques d’épandage diminuant les émissions de 200 à 400
+francs selon leur complexité.
 Recouvrement
 
-Art. 1h15) 1L'office du recouvrement, dans le cadre de ses activités de
+Art. 1h19) 1L'office du recouvrement, dans le cadre de ses activités de
 recouvrement, est habilité à facturer au débiteur les émoluments suivants:
 a. Pour chaque introduction d'une réquisition de poursuite ......
 b. Pour chaque ouverture d'un dossier lié à un propriétaire
@@ -429,41 +486,24 @@ h. Pour chaque décompte hors procédure dont le montant cumulé
 de créances est inférieur à Fr. 5.000.- ...................................
 i. Pour chaque décompte hors procédure dont le montant cumulé
 de créances est supérieur ou égal à Fr. 5.000.- ...................
-13)
-
-30.–
-50.–
-
-30.–
-80.–
-50.–
-80.–
-150.–
-50.–
-100.–
-
-Teneur selon R du 17 décembre 1997 (RSN 910.10) et A du 13 décembre 2006 (FO 2006 N°
-96)
-14)
-o
-Teneur selon A du 12 décembre 1994 (FO 1994 N 97) et A du 13 décembre 2006 (FO 2006
-N° 96)
-15)
-er
-Introduit par A du 16 janvier 2013 (FO 2013 N° 3) avec effet rétroactif au 1 janvier 2013 et
-er
-modifié par A du 20 décembre 2017 (FO 2017 N° 51) avec effet au 1 janvier 2018
-
-4
-
-152.150.10
 j. Dans le cadre du traitement de la convention de
-désendettement, une avance de frais forfaitaire de Fr. 600.- sera
+désendettement, une avance de frais forfaitaire de Fr. 630.- sera
 demandée pour les créances dont le montant cumulé ne
 dépasse pas Fr. 500.000.-; un complément de Fr. 100.- est
 prélevé pour toute tranche supplémentaire de créance de
 Fr. 100.000.-.
 k. Pour la délivrance d’une attestation .....................................
+
+32.–
+53.–
+
+32.–
+85.–
+53.–
+85.–
+160.–
+53.–
+105.–
 
 50.–
 
@@ -471,18 +511,34 @@ k. Pour la délivrance d’une attestation .....................................
 
 L'office du recouvrement peut percevoir les émoluments par avance.
 
+18)
+19)
+
+er
+
+Introduit par A du 2 mai 2018 (FO 2018 N° 18) avec effet au 1 juillet 2018
+er
+Introduit par A du 16 janvier 2013 (FO 2013 N° 3) avec effet rétroactif au 1 janvier 2013,
+er
+modifié par A du 20 décembre 2017 (FO 2017 N° 51) avec effet au 1 janvier 2018 et A du 2
+mai 2018 (FO 2018 N° 18) avec effet au lendemain de sa publication dans la FO, soit le 5
+mai 2018
+
+5
+
+152.150.10
 3
 
 Les émoluments liés au recouvrement sont assimilés à un titre exécutoire au
 sens de l'article 80 de la loi fédérale sur la poursuite pour dettes et faillite.
-Art. 216)
-Art. 2a à 2c17)
-Art. 318) 1Le Conseil d'Etat, les départements, la chancellerie d'Etat et les
+Art. 220)
+Art. 2a à 2c21)
+Art. 322) 1Le Conseil d'Etat, les départements, la chancellerie d'Etat et les
 unités administratives qui en dépendent perçoivent, pour les diverses
-déclarations, autorisations et attestations qu'ils sont appelés à délivrer et qui
-ne sont pas prévues par le présent arrêté ou par d'autres dispositions légales
-ou réglementaires, ainsi que pour les autres services qu'ils sont appelés à
-rendre, un émolument de 10 à 500 francs.
+déclarations, autorisations, attestations et copies certifiées conformes qu'ils
+sont appelés à délivrer et qui ne sont pas prévues par le présent arrêté ou par
+d'autres dispositions légales ou réglementaires, ainsi que pour les autres
+services qu'ils sont appelés à rendre, un émolument de 10 à 500 francs.
 2
 
 Les autorités mentionnées à l'alinéa 1 peuvent percevoir un émolument entre
@@ -493,46 +549,48 @@ d'autres dispositions légales ou réglementaires.
 L'émolument peut dépasser ces montants lorsque l'intervention de
 l'administration se heurte à des difficultés considérables ou nécessite un travail
 particulièrement important.
-Art. 3a19) Lorsqu'un émolument comprend un minimum et un maximum, il est
+Art. 3a23) Lorsqu'un émolument comprend un minimum et un maximum, il est
 fixé dans chaque cas selon les instructions émises par le département
 compétent.
-Art. 3b à 3g20)
-Art. 421)
-Art. 4a22)
+Art. 3b à 3g24)
+Art. 425)
+Art. 4a26)
 Art. 5 Sont abrogées toutes dispositions contraires au présent arrêté,
 notamment:
-16)
-
-er
-
-Abrogé par A du 18 décembre 2013 (RSN 561.11; FO 2013 N° 51), avec effet au 1 janvier
-2014
-17)
-Abrogés par A du 4 juillet 1983 (RLN IX 322)
-18)
-Teneur selon A du 11 décembre 1989 (RLN XIV 381) et A du 8 septembre 2004 (FO 2004 N°
-71)
-19)
-Introduit par A du 30 décembre 1977 (RLN VI 824)
-20)
-er
-Abrogés par A du 18 décembre 2013 (RSN 561.11; FO 2013 N° 51), avec effet au 1 janvier
-2014
-21)
-o
-Abrogé par A du 13 décembre 1993 (FO 1993 N 98)
-22)
-Abrogé par A du 4 mars 1985 (RLN XI 15)
-
-5
-
-152.150.10
 1. le tableau annexé au règlement d’exécution, du 17 mai 1901, de la loi sur
 l’exercice des professions ambulantes, du 24 janvier 1888
 2. l'arrêté du 18 janvier 1907 fixant la taxe à percevoir pour les
 cinématographes et trottoirs roulants;
 3. l'arrêté du 29 janvier 1909 fixant le tarif des émoluments à percevoir pour
 les autorisations de loteries et de tombolas;
+
+20)
+
+er
+
+Abrogé par A du 18 décembre 2013 (RSN 561.11; FO 2013 N° 51), avec effet au 1 janvier
+2014
+21)
+Abrogés par A du 4 juillet 1983 (RLN IX 322)
+22)
+Teneur selon A du 11 décembre 1989 (RLN XIV 381), A du 8 septembre 2004 (FO 2004 N°
+71) et A du 2 mai 2018 (FO 2018 N° 18) avec effet au lendemain de sa publication dans la
+FO, soit le 5 mai 2018
+23)
+Introduit par A du 30 décembre 1977 (RLN VI 824)
+24)
+er
+Abrogés par A du 18 décembre 2013 (RSN 561.11; FO 2013 N° 51), avec effet au 1 janvier
+2014
+25)
+o
+Abrogé par A du 13 décembre 1993 (FO 1993 N 98)
+26)
+Abrogé par A du 4 mars 1985 (RLN XI 15)
+
+6
+
+152.150.10
 4. l'arrêté du 12 mai 1916 concernant les émoluments de chancellerie, de
 préfecture et de départements;
 5. l'article 7, premier alinéa, de l'arrêté, du 15 septembre 1916, concernant les
@@ -550,13 +608,13 @@ concernant les émoluments de chancellerie, de préfecture et de
 départements.
 Art. 6 Le présent arrêté entrera en vigueur le 15 janvier 1921.
 
-Disposition transitoire à la modification du 11 avril 198423)
+Disposition transitoire à la modification du 11 avril 198427)
 Le présent arrêté entre en vigueur:
 – dans les cas des articles 1 et 3, le 1er janvier 1984;
 – dans le cas de l'article 2, le 1er mai 1984.
 
-23)
-
-6
+27)
 
 RLN X 158
+
+7
