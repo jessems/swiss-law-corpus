@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "170.340"
 title: "Verordnung betreffend die Übertragung von Befugnissen der Regierung auf die Departemente und Dienststellen"
 lang: "rm"
-version: "2012-11-01"
-source: "https://www.lexfind.ch/tolv/50090/rm"
+version: "2018-07-01"
+source: "https://www.lexfind.ch/tolv/50092/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9456"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Ordinaziun davart la delegaziun da cumpetenzas da la
 regenza als departaments ed als posts da servetsch
-dals 28-10-2008 (versiun dals 01-11-2012)
+dals 28-10-2008 (versiun dals 01-07-2018)
 
 sa basond sin l'art. 22 da la lescha davart l'organisaziun da la regenza e da
 l'administraziun (LORA)1)
@@ -22,15 +22,10 @@ Art. 1
 
 Relaschs che ston vegnir adattads2)
 
-Art. 2
+Art. 2 *
 
-Delegaziun d'ulteriuras cumpetenzas
-1. approvaziun dals statuts da las vischnancas burgaisas (art. 77 al. 4
-da la lescha da vischnancas; DG 175.050)
-1
-La cumpetenza d'approvar il relasch e la midada dals statuts da las vischnancas
-burgaisas tenor l'artitgel 77 alinea 4 da la lescha da vischnancas vegn delegada al
-departament.
+…
+
 Art. 3
 
 2. cumpetenzas tenor l'artitgel 15 da la lescha introductiva tar il
@@ -46,6 +41,14 @@ c)
 plant sin nunvalaivladad dal partenadi registrà (art. 9 al. 2 LPart);
 d)
 permissiun da maridar per persunas estras (art. 43 al. 2 e 3 LDIP).
+Art. 4
+
+3. ordinaziun da la procedura d'introducziun (art. 5 OCRF;
+DG 217.100)
+1
+La cumpetenza da fixar il cumenzament ed il territori cumpiglià da la procedura
+d'introducziun tenor l'artitgel 5 da l'ordinaziun davart il register funsil en il chantun
+Grischun vegn delegada al departament.
 
 1)
 2)
@@ -58,14 +61,6 @@ Las midadas dal dretg vertent na vegnan betg inditgadas.
 1
 
 170.340
-Art. 4
-
-3. ordinaziun da la procedura d'introducziun (art. 5 OCRF;
-DG 217.100)
-1
-La cumpetenza da fixar il cumenzament ed il territori cumpiglià da la procedura
-d'introducziun tenor l'artitgel 5 da l'ordinaziun davart il register funsil en il chantun
-Grischun vegn delegada al departament.
 Art. 5
 
 4. metter en vigur il register funsil federal (art. 20 OCRF;
@@ -107,10 +102,6 @@ DG 421.000)
 La cumpetenza da numnar cumissiuns da cussegliaziun tenor l'artitgel 47 da la
 lescha davart las scolas popularas dal chantun Grischun vegn delegada al
 departament.
-
-2
-
-170.340
 Art. 10
 
 9. permissiun excepziunala per ils roms d'elecziun obligatorics
@@ -120,6 +111,10 @@ DG 421.010)
 La cumpetenza da conceder ina permissiun excepziunala tenor
 l'artitgel 15bis alinea 3 da l'ordinaziun executiva tar la lescha da scola vegn delegada
 al departament.
+
+2
+
+170.340
 Art. 11
 
 10. elecziun da l'inspectur da charn (art. 5 al. 1 da l'ordinaziun
@@ -160,10 +155,6 @@ La cumpetenza tenor l'artitgel 2 alinea 4 da l'ordinaziun executiva tar la lesch
 federala davart ils posts da consultaziun per dumondas da gravidanza, numnadamain
 da retrair la renconuschientscha, sche las premissas da renconuschientscha n'èn betg
 pli dadas, e quai fixond in termin adequat, vegn delegada al departament.
-
-3
-
-170.340
 Art. 14a *
 
 13a. promoziun da fusiuns da vischnancas (art. 14 al. 2 da la lescha
@@ -172,6 +163,10 @@ davart la gulivaziun da finanzas; DG 730.200)
 La cumpetenza da pajar contribuziuns da promoziun per projects e per studis tenor
 l'artitgel 14 alineas 2 e 3 da la lescha davart la gulivaziun da finanzas en il chantun
 Grischun vegn delegada al departament.
+
+3
+
+170.340
 Art. 15
 
 14. cumpetenza da dar permissiuns dal dretg da la protecziun da las
@@ -209,24 +204,28 @@ Conclus
 28-10-2008
 21-08-2012
 25-09-2012
+20-02-2018
 
 Entrada en vigur
 01-01-2009
 01-10-2012
 01-11-2012
+01-07-2018
 
 Element
 relasch
 Art. 14a
 Art. 3 al. 1
+Art. 2
 
 Modificaziun
 emprima versiun
 integraziun
 midada
+aboliziun
 
 Publicaziun en la CUL
--
+2018-003
 
 5
 
@@ -235,6 +234,7 @@ Publicaziun en la CUL
 Tabella da las modificaziuns - tenor element
 Element
 relasch
+Art. 2
 Art. 3 al. 1
 Art. 14a
 
@@ -242,18 +242,22 @@ Art. 14a
 
 Conclus
 28-10-2008
+20-02-2018
 25-09-2012
 21-08-2012
 
 Entrada en vigur
 01-01-2009
+01-07-2018
 01-11-2012
 01-10-2012
 
 Modificaziun
 emprima versiun
+aboliziun
 midada
 integraziun
 
 Publicaziun en la CUL
+2018-003
 -
