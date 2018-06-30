@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "916.812"
 title: "Verordnung über den Tierschutz und die Hunde"
 lang: "de"
-version: "2017-07-01"
-source: "https://www.lexfind.ch/tolv/100725/de"
+version: "2018-07-01"
+source: "https://www.lexfind.ch/tolv/100729/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19633"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 über den Tierschutz und die Hunde * (THV)
-vom 21.01.2009 (Stand 01.07.2017)
+vom 21.01.2009 (Stand 01.07.2018)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 42 des eidgenössischen Tierschutzgesetzes vom 16. Dezember 2005 (TSchG)1), die Artikel 13, 45 und 51 des Kantonalen Landwirtschaftsgesetzes vom 16. Juni 1997 (KLwG) 2) sowie die Artikel 5 Absatz 3, 6 Absatz 2, 9 Absatz 2 und 11 Absatz 2 des Hundegesetzes vom 27. März 2012 3),
@@ -277,6 +277,11 @@ von vier Jahren gewählt.
 2
 
 Die interessierten Organisationen können der Volkswirtschaftsdirektion Vertreterinnen oder Vertreter zur Wahl vorschlagen.
+3
+
+Die Volkswirtschaftsdirektion gewährt dem Bernjurassischen Rat und dem Rat
+für französischsprachige Angelegenheiten des zweisprachigen Amtsbezirks
+Biel das Recht, in Absprache mit der interessierten Organisation eine Kandidatin oder einen Kandidaten vorzuschlagen. *
 Art. 15
 Entschädigung
 1
@@ -709,6 +714,7 @@ Beschluss
 17.05.2017
 17.05.2017
 17.05.2017
+23.05.2018
 
 Inkrafttreten
 01.04.2009
@@ -743,6 +749,7 @@ Inkrafttreten
 01.07.2017
 01.07.2017
 01.07.2017
+01.07.2018
 
 Element
 Erlass
@@ -777,6 +784,7 @@ Art. 32b Abs. 1a
 Art. 32b Abs. 1b
 Titel T1
 Art. T1-1
+Art. 14 Abs. 3
 
 Änderung
 Erstfassung
@@ -807,6 +815,7 @@ geändert
 geändert
 aufgehoben
 geändert
+eingefügt
 eingefügt
 eingefügt
 eingefügt
@@ -845,6 +854,7 @@ BAG-Fundstelle
 17-025
 17-025
 17-025
+18-043
 
 916.812
 
@@ -860,6 +870,7 @@ Art. 2 Abs. 2
 Art. 4a
 Art. 4b
 Art. 6 Abs. 2
+Art. 14 Abs. 3
 Art. 27 Abs. 2
 Art. 27 Abs. 3
 Art. 28a
@@ -894,6 +905,7 @@ Beschluss
 27.10.2010
 27.10.2010
 19.09.2012
+23.05.2018
 19.09.2012
 19.09.2012
 19.09.2012
@@ -928,6 +940,7 @@ Inkrafttreten
 01.01.2011
 01.01.2011
 01.01.2013
+01.07.2018
 01.01.2013
 01.01.2013
 01.01.2013
@@ -962,6 +975,7 @@ geändert
 eingefügt
 eingefügt
 geändert
+eingefügt
 geändert
 eingefügt
 eingefügt
@@ -996,6 +1010,7 @@ BAG-Fundstelle
 10-102
 10-102
 12-92
+18-043
 12-92
 12-92
 12-92
