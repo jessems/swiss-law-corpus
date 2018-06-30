@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "786.14"
 title: "Verordnung über die Verschärfung von Emissionsbegrenzungen für stationäre Anlagen"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/15003/de"
+version: "2018-07-01"
+source: "https://www.lexfind.ch/tolv/252180/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3557"
 format: "pdf"
 ---
@@ -16,10 +16,9 @@ format: "pdf"
 Verordnung
 über die Verschärfung von Emissionsbegrenzungen für
 stationäre Anlagen
-Vom 14. August 1990 (Stand 1. Januar 2013)
-
+Vom 14. August 1990 (Stand 1. Juli 2018)
 Der Regierungsrat des Kantons Basel-Landschaft,
-gestützt auf § 74 Absatz 2 der Verfassung des Kantons Basel-Landschaft vom
+gestützt auf § 74 Abs. 2 der Verfassung des Kantons Basel-Landschaft vom
 17. Mai 19841),
 beschliesst:
 
@@ -28,7 +27,7 @@ beschliesst:
 Zweck und Geltungsbereich
 1
 Diese Verordnung regelt die Verschärfung von Emissionsbegrenzungen für
-Stickoxide, organische Stoffe und Dieselruss bei Anlagen im Sinne des Bun desgesetzes über den Umweltschutz 2). *
+Stickoxide, organische Stoffe und Dieselruss bei Anlagen im Sinne des Bundesgesetzes über den Umweltschutz2). *
 2
 Die Bestimmungen über Stickoxide gelten für Anlagen in folgenden Gemeinden: *
 1.
@@ -54,8 +53,8 @@ Frenkendorf
 12. Lausen
 13. Liestal
 14. Münchenstein
-1) GS 29.276, SGS 100
-2) Art. 7 Abs. 7 USG; SR 814.01
+1) SGS 100
+2) Art. 7 Abs. 7 USG; SR 814.01.
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -81,7 +80,8 @@ Ermittlung und Beurteilung der Emissionen
 Massgebend für die Beurteilung, ob die verschärften allgemeinen Emissionsbegrenzungen (§§ 5 und 6) eingehalten werden, sind die über die jährliche
 Betriebszeit gemittelten Konzentrationen bzw. Massenströme.
 2
-Die Beurteilung der Emissionen von Anlagen nach den §§ 7–12 und 14 richtet sich nach Art. 15 der Luftreinhalte-Verordnung vom 16. Dezember 19851). *
+Die Beurteilung der Emissionen von Anlagen nach den §§ 7–12 und 14 richtet
+sich nach Art. 15 der Luftreinhalte-Verordnung vom 16. Dezember 19853). *
 3
 ... *
 4
@@ -110,7 +110,7 @@ Emissionsgrenzwerte für organische gas-, dampf- oder partikelförmige Stoffe
 1
 Diese Bestimmungen gelten für Stoffe nach Anhang 1 Ziffer 72 der Luftreinhalte-Verordnung.
 
-1) SR 814.318.142.1
+3) SR 814.318.142.1
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -119,38 +119,41 @@ GS 30.346
 786.14
 
 3
-2
 
-Die Emissionskonzentration von Stoffen der Klasse 2 und 3 sowie die Summe der Emissionskonzentrationen von Stoffen der Klassen 1 bis 3 darf folgende Werte nicht übersteigen:
+Die Emissionskonzentration von Stoffen der Klasse 2 und 3 sowie die Summe
+der Emissionskonzentrationen von Stoffen der Klassen 1–3 darf folgende Werte nicht übersteigen:
 a.
-bei einer Fracht von 5 bis 10 t/Jahr sowie einem Massenstrom von 1,5
-kg/h oder mehr: 75 mg/m³;
+bei einer Fracht von 5–10 t/Jahr sowie einem Massenstrom
+von 1,5 kg/h oder mehr:
+75 mg/m³;
 b.
-bei einer Fracht über 10 t/Jahr: 50 mg/m³.
+bei einer Fracht über 10 t/Jahr:
+50 mg/m³.
 3
 ... *
 4
 ... *
+2
+
 § 6a *
 
 Reduktion der Emissionen von organischen gas-, dampf- oder
 partikelförmigen Stoffen
 1
 Firmen, deren stationäre Anlagen auf dem Firmenareal pro Jahr zusammen
-mehr als 3000 kg organische Stoffe (Grenzfracht) der Klassen 1 bis 3 gemäss
-Anhang 1 Ziffer 72 der Luftreinhalte-Verordnung 1) emittieren, müssen diese
-Emissionen so weit reduzieren, wie es dem neusten Stand der Technik entspricht und verhältnismässig ist.
+mehr als 3000 kg organische Stoffe (Grenzfracht) der Klassen 1–3 gemäss Anhang 1 Ziffer 72 der Luftreinhalte-Verordnung4) emittieren, müssen diese Emissionen so weit reduzieren, wie es dem neusten Stand der Technik entspricht
+und verhältnismässig ist.
 2
 Bei der Ermittlung der Emissionsfracht sind auch die Emissionen organischer
 Gase und Dämpfe auf dem Firmenareal mit einzubeziehen, die nicht an der
 Quelle erfasst werden (diffuse Emissionen).
 3
 Betroffene Firmen erstellen einen Massnahmenkatalog zur Reduktion der
-Emissionen, wenn eine Überschreitung der Emissionsfracht gemäss Absatz 1
+Emissionen, wenn eine Überschreitung der Emissionsfracht gemäss Abs. 1
 festgestellt wird oder wenn infolge der Inbetriebnahme einer neuen oder wesentlich geänderten Anlage eine solche Überschreitung zu erwarten ist.
 4
-Firmen, die nachweisen, dass sie Vorkehrungen nach dem neusten Stand
-der Technik getroffen haben, sind von der Pflicht zur Erstellung eines Massnahmenkatalogs befreit.
+Firmen, die nachweisen, dass sie Vorkehrungen nach dem neusten Stand der
+Technik getroffen haben, sind von der Pflicht zur Erstellung eines Massnahmenkatalogs befreit.
 
 3 Verschärfung von Emissionsbegrenzungen für besondere Anlagen
 § 7*
@@ -166,7 +169,7 @@ Luftreinhalte-Verordnung.
 Die Emissionen von flüchtigen organischen Stoffen beim Befüllen der Lagertanks und bei der Tankatmung dürfen die Emissionsbegrenzungen nach Anhang 1 Ziffern 7 und 8 der Luftreinhalte-Verordnung nicht überschreiten.
 3
 Bestehende Anlagen müssen bis zum 31. Dezember 1994 saniert werden.
-1) SR 814.318.142.1
+4) SR 814.318.142.1
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -181,7 +184,7 @@ Anlagen für Reinigungs- und Entfettungsprozesse
 1
 Firmen, deren stationäre Anlagen für Reinigungs- und Entfettungsprozesse
 auf dem Firmenareal pro Jahr zusammen mehr als 400 kg organische Stoffe
-(Grenzfracht) der Klassen 1 bis 3 gemäss Anhang 1 Ziffer 72 der LuftreinhalteVerordnung2) emittieren, müssen so weit auf wässerige oder lösungsmittelarme
+(Grenzfracht) der Klassen 1–3 gemäss Anhang 1 Ziffer 72 der LuftreinhalteVerordnung5) emittieren, müssen so weit auf wässerige oder lösungsmittelarme
 Prozesse umstellen, als dies dem neusten Stand der Technik entspricht und
 verhältnismässig ist.
 2
@@ -190,15 +193,15 @@ Gase und Dämpfe auf dem Firmenareal mit einzubeziehen, die nicht an der
 Quelle erfasst werden (diffuse Emissionen).
 3
 Betroffene Firmen erstellen einen Massnahmenkatalog zur Reduktion der
-Emissionen, wenn eine Überschreitung der Emissionsfracht gemäss Absatz 1
+Emissionen, wenn eine Überschreitung der Emissionsfracht gemäss Abs. 1
 festgestellt wird oder wenn infolge der Inbetriebnahme einer neuen oder wesentlich geänderten Anlage eine solche Überschreitung zu erwarten ist.
 4
-Firmen, die nachweisen, dass sie Vorkehrungen nach dem neusten Stand
-der Technik getroffen haben, sind von der Pflicht zur Erstellung eines Massnahmenkatalogs befreit.
+Firmen, die nachweisen, dass sie Vorkehrungen nach dem neusten Stand der
+Technik getroffen haben, sind von der Pflicht zur Erstellung eines Massnahmenkatalogs befreit.
 § 7c *
 Massnahmenkatalog
 1
-Der Massnahmenkatalog gemäss § 6a Absatz 3 oder § 7b Absatz 3 ist innert
+Der Massnahmenkatalog gemäss § 6a Abs. 3 oder § 7b Abs. 3 ist innert
 1 Jahr ab Feststellung der Überschreitung der Emissionsfracht beziehungsweise vor Inbetriebnahme einer neuen oder wesentlich geänderten Anlage zu erstellen.
 2
 Der Massnahmenkatalog enthält:
@@ -217,47 +220,63 @@ genehmigt.
 4
 Die Behörde ordnet die Umsetzung der Massnahmen innert 2 Jahren an.
 5
-Sofern die Grenzfracht gemäss § 6a Absatz 1 oder § 7b Absatz 1 trotz Umsetzung der Massnahmen nicht eingehalten werden kann, ist der Massnahmenkatalog in der Regel 5 Jahre nach Umsetzung der Massnahmen zu überarbeiten.
-
-2) SR 814.318.142.1
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 30.346
-
-5
-
-786.14
-
+Sofern die Grenzfracht gemäss § 6a Abs. 1 oder § 7b Abs. 1 trotz Umsetzung
+der Massnahmen nicht eingehalten werden kann, ist der Massnahmenkatalog
+in der Regel 5 Jahre nach Umsetzung der Massnahmen zu überarbeiten.
 § 8*
 
 Anlagen zum Beschichten und Bedrucken mit organischen
 Stoffen
 1
 Für Anlagen zum Beschichten und Bedrucken mit organischen Stoffen gilt
-§ 6 Absatz 2 dieser Verordnung.
+§ 6 Abs. 2 dieser Verordnung.
+5) SR 814.318.142.1
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 30.346
+
+786.14
+
+5
+
 § 9*
 Abfallverbrennungsanlagen
 1
-*
-...
+... *
 2
-In Abweichung von Anhang 2 Ziffer 714 Absatz 1 Buchstabe e gilt der Emissionsgrenzwert unabhängig von dem dort festgelegten Massenstrom.
+In Abweichung von Anhang 2 Ziffer 714 Abs. 1 Bst. e gilt der Emissionsgrenzwert unabhängig von dem dort festgelegten Massenstrom.
 § 10
 Stationäre Verbrennungsmotoren
 1
 Diese Bestimmungen gelten für alle stationären Otto- und Dieselmotoren, unabhängig vom Treibstoffverbrauch.
 2
-Notstromgruppen müssen mit einem Betriebsstundenzähler ausgerüstet werden. Die verschärften Emissionsbegrenzungen gelten nicht für Notstromgruppen, die während höchstens 30 Stunden im Jahr betrieben werden.
+Notstromgruppen müssen mit einem Betriebsstundenzähler ausgerüstet werden. *
+2bis
+Neue Notstromgruppen ab einer Motorleistung von 19 kW müssen mit einem den geltenden Anforderungen der Filterliste des Bundesamtes für Umwelt
+entsprechenden Partikelfiltersystem ausgerüstet sein. *
 3
-Die Emissionen von Stickoxiden, angegeben als Stickstoffdioxid, dürfen folgende Werte nicht überschreiten:
+Die Emissionen von Stickoxiden, angegeben als Stickstoffdioxid, dürfen bei
+Anlagen, welche mehr als 30 Stunden im Jahr betrieben werden, folgende
+Werte nicht überschreiten: *
 a.
-bei Verwendung von Gasbrennstoffen: 70 mg/m³;
+bei Verwendung von Gasbrennstoffen:
+70 mg/m³;
 b.
-bei Verwendung von Dieselöl: 110 mg/m³.
+bei Verwendung von Dieselöl:
+110 mg/m³.
+3bis
+Für Notstromgruppen, die während höchstens 30 Stunden im Jahr betrieben
+werden, gelten folgende Grenzwerte: *
+a.
+Kohlenmonoxid:
+650 mg/m³;
+b.
+Stickoxide:
+2000 mg/m³.
 4
 Diese Grenzwerte beziehen sich auf einen Sauerstoffgehalt im Abgas von
-5%.
+5 %.
 5
 ... *
 6
@@ -267,9 +286,11 @@ Gasturbinen
 1
 Die Emissionen von Stickoxiden, angegeben als Stickstoffdioxid, dürfen folgende Werte nicht überschreiten:
 a.
-bei Verbrennung von Gasbrennstoffen: 40 mg/m³;
+bei Verbrennung von Gasbrennstoffen:
+40 mg/m³;
 b.
-bei Verwendung von Heizöl "Extra leicht": 50 mg/m³.
+bei Verwendung von Heizöl «Extra leicht»:
+50 mg/m³.
 2
 Diese Grenzwerte beziehen sich auf einen Sauerstoffgehalt im Abgas von
 15%.
@@ -277,6 +298,9 @@ Diese Grenzwerte beziehen sich auf einen Sauerstoffgehalt im Abgas von
 ... *
 4
 .... *
+§ 11a *
+
+…
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -285,21 +309,16 @@ GS 30.346
 786.14
 
 6
-
-§ 11a * Baustellen
-1
-Dieselbetriebene Maschinen und Geräte mit einer Leistung des Verbrennungsmotors von mehr als 55 kW für den Einsatz auf Baustellen dürfen nur
-verwendet werden, wenn diese mit einem den geltenden Anforderungen der
-Filterliste des Bundesamtes für Umwelt entsprechenden Partikelfiltersystem
-ausgerüstet sind.
 § 11b *
 
 Dieselbetriebene Maschinen und Geräte auf baustellenähnlichen Anlagen
 1
-Dieselbetriebene Maschinen und Geräte auf baustellenähnlichen Anlagen
-wie Steinbrüchen, Deponien, Bauschuttrecyclinganlagen, Kies- und Betonwerken, Kompostierungs- und Vergärungsanlagen müssen mit einem Partikelfiltersystem zur Abscheidung von Dieselruss ausgerüstet sein, das die Anforderungen von Anhang 4 Ziffer 32 der Luftreinhalte-Verordnung 1) erfüllt.
+Dieselbetriebene Maschinen und Geräte auf baustellenähnlichen Anlagen wie
+Steinbrüchen, Deponien, Bauschuttrecyclinganlagen, Kies- und Betonwerken,
+Kompostierungs- und Vergärungsanlagen müssen mit einem Partikelfiltersystem zur Abscheidung von Dieselruss ausgerüstet sein, das die Anforderungen
+von Anhang 4 Ziffer 32 der Luftreinhalte-Verordnung6) erfüllt.
 2
-Die zuständige Behörde ordnet die Nachrüstung von bereits im Einsatz ste henden Maschinen und Geräten innert 5 Jahren an.
+Die zuständige Behörde ordnet die Nachrüstung von bereits im Einsatz stehenden Maschinen und Geräten innert 5 Jahren an.
 
 4 Verschärfung von Emissionsbegrenzungen für Feuerungsanlagen
 § 12 *
@@ -313,8 +332,8 @@ Kohle
 1
 Die Verbrennung von Kohle, Kohlebriketts oder Koks in Anlagen mit einer
 Feuerungswärmeleistung über 70 kW sowie von Heizöl «Mittel» und Heizöl
-«Schwer» ist nur in Anlagen gestattet, deren Stickoxid-Emissionen (beim jeweils gültigen Sauerstoffbezugsgehalt gemäss LRV) nicht höher sind als bei
-der Verwendung von Heizöl "Extra leicht".
+«Schwer» ist nur in Anlagen gestattet, deren Stickoxidemissionen (beim jeweils
+gültigen Sauerstoffbezugsgehalt gemäss LRV) nicht höher sind als bei der Verwendung von Heizöl «Extra leicht».
 2
 ... *
 § 14 *
@@ -324,27 +343,26 @@ Diese Bestimmungen gelten für Holzfeuerungen für Holzbrennstoffe gemäss
 der Luftreinhalte-Verordnung mit einer Feuerungswärmeleistung über 350 kW,
 die nach dem 1. Januar 1997 bewilligt oder ersetzt werden.
 2
-Die Emissionen von Stickoxiden, angegeben als Stickstoffdioxid, dürfen folgende Grenzwerte nicht überschreiten:
+Die Emissionen von Stickoxiden, angegeben als Stickstoffdioxid, dürfen folgende Grenzwerte nicht überschreiten: *
 a.
-für Anlagen mit einer Feuerungswärmeleistung von 350 kW
-bis 1 MW
-200 mg/m³.
-1) SR 814.318.142.1
+für Anlagen mit einer Feuerungswärmeleistung von
+350 kW–1 MW:
+200 mg/m³;
+b. * für Anlagen mit einer Feuerungswärmeleistung über 1 MW: in der Regel
+150 mg/m³.
+Die Bezugswerte des Sauerstoffgehalts im Abgas richten sich nach der
+Luftreinhalte-Verordnung7).
+
+6) SR 814.318.142.1
+7) SR 814.318.142.1
 
 * Änderungstabellen am Schluss des Erlasses
 
 GS 30.346
 
-786.14
-
 7
-b.
 
-für Anlagen mit einer Feuerungswärmeleistung über 1 MW
-
-150 mg/m³.
-Die Bezugswerte des Sauerstoffgehaltes im Abgas richten sich nach der
-Luftreinhalte-Verordnung.
+786.14
 
 5 Schlussbestimmungen
 § 15
@@ -366,8 +384,8 @@ GS 30.346
 
 8
 
-Änderungstabelle - Nach Beschluss
-Beschluss
+Änderungstabelle - Nach Beschlussdatum
+Beschlussdatum
 
 Inkraft seit
 
@@ -667,6 +685,76 @@ eingefügt
 
 GS 37.1244
 
+19.06.2018
+
+01.07.2018
+
+§ 10 Abs. 2
+
+geändert
+
+GS 2018.044
+
+19.06.2018
+
+01.07.2018
+
+§ 10 Abs. 2bis
+
+eingefügt
+
+GS 2018.044
+
+19.06.2018
+
+01.07.2018
+
+§ 10 Abs. 3
+
+geändert
+
+GS 2018.044
+
+19.06.2018
+
+01.07.2018
+
+§ 10 Abs. 3bis
+
+eingefügt
+
+GS 2018.044
+
+19.06.2018
+
+01.07.2018
+
+§ 11a
+
+aufgehoben
+
+GS 2018.044
+
+19.06.2018
+
+01.07.2018
+
+§ 14 Abs. 2
+
+geändert
+
+GS 2018.044
+
+19.06.2018
+
+01.07.2018
+
+§ 14 Abs. 2, Bst. b.
+
+geändert
+
+GS 2018.044
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 30.346
@@ -675,10 +763,10 @@ GS 30.346
 
 9
 
-Änderungstabelle - Nach Artikel
+Änderungstabelle - Nach Paragraf
 Element
 
-Beschluss
+Beschlussdatum
 
 Inkraft seit
 
@@ -876,6 +964,46 @@ aufgehoben
 
 GS 36.676
 
+§ 10 Abs. 2
+
+19.06.2018
+
+01.07.2018
+
+geändert
+
+GS 2018.044
+
+§ 10 Abs. 2bis
+
+19.06.2018
+
+01.07.2018
+
+eingefügt
+
+GS 2018.044
+
+§ 10 Abs. 3
+
+19.06.2018
+
+01.07.2018
+
+geändert
+
+GS 2018.044
+
+§ 10 Abs. 3bis
+
+19.06.2018
+
+01.07.2018
+
+eingefügt
+
+GS 2018.044
+
 § 10 Abs. 5
 
 10.06.2008
@@ -926,6 +1054,16 @@ eingefügt
 
 GS 37.1244
 
+§ 11a
+
+19.06.2018
+
+01.07.2018
+
+aufgehoben
+
+GS 2018.044
+
 § 11b
 
 18.12.2012
@@ -965,6 +1103,26 @@ GS 36.676
 totalrevidiert
 
 GS 32.740
+
+§ 14 Abs. 2
+
+19.06.2018
+
+01.07.2018
+
+geändert
+
+GS 2018.044
+
+§ 14 Abs. 2, Bst. b.
+
+19.06.2018
+
+01.07.2018
+
+geändert
+
+GS 2018.044
 
 § 15 Abs. 2
 
