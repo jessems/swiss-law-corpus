@@ -5,19 +5,20 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/695"
 title: "Ordonnance du 24 octobre 2012 sur l'organisation des marchés publics de l'administration fédérale (Org-OMP)"
 short: "Org-OMP"
 lang: "fr"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/695/20170101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2012-695-20170101-fr-pdf-a.pdf"
+version: "2018-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/695/20180701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2012-695-20180701-fr-pdf-a.pdf"
 format: "pdf"
 ---
+
+(Etat le 1er juillet 2018)
+
+172.056.15
 
 Ordonnance
 sur l’organisation des marchés publics
 de l’administration fédérale
-
-172.056.15
-
 (Org-OMP)
-du 24 octobre 2012 (Etat le 1er janvier 2017)
+du 24 octobre 2012 (Etat le 1er juillet 2018)
 
 Le Conseil fédéral suisse,
 vu les art. 43, al. 2 et 3, et 47, al. 2, de la loi du 21 mars 1997 sur l’organisation
@@ -215,7 +216,7 @@ du département.12
 Nouvelle teneur selon le ch. I de l’O du 18 nov. 2015, en vigueur depuis le 1er janv. 2016
 (RO 2015 4873).
 La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de
-l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
+l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937).
 Introduit par le ch. I de l’O du 18 nov. 2015, en vigueur depuis le 1er janv. 2016
 (RO 2015 4873).
 
@@ -1111,6 +1112,10 @@ compris documents de sécurité et documents d’identité
 
 x
 
+9a. Prestations d’agence
+
+x
+
 10. Bureautique, y compris appareils de
 présentation, appareils multifonctions,
 imprimantes et accessoires
@@ -1128,17 +1133,13 @@ et consommables pour l’informatique
 
 x
 
-13. Services postaux, hors courrier
-diplomatique
-
-x
-
 48
 
 16
 
-Anciennement annexe. Mise à jour selon le ch. II al. 1 de l’O du 18 nov. 2015, en vigueur
-depuis le 1er janv. 2016 (RO 2015 4873).
+Anciennement annexe. Mise à jour selon le ch. II al. 1 de l’O du 18 nov. 2015
+(RO 2015 4873) et le ch. I de l’O du 1er juin 2018, en vigueur depuis le 1er juil. 2018
+(RO 2018 2429).
 
 172.056.15
 
@@ -1151,6 +1152,11 @@ Office fédéral Centrale des Office fédéral
 des construc- voyages de la des routes
 tions et de la Confédération
 logistique
+
+13. Services postaux, hors courrier
+diplomatique
+
+x
 
 14. Technologies de l’information et de
 la communication (TIC)
