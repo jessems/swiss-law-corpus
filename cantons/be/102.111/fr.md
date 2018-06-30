@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "102.111"
 title: "Verordnung über das Sonderstatut des Berner Juras und über die französischsprachige Minderheit des zweisprachigen Amtsbezirks Biel"
 lang: "fr"
-version: "2017-08-01"
-source: "https://www.lexfind.ch/tolv/130170/fr"
+version: "2018-07-01"
+source: "https://www.lexfind.ch/tolv/130172/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23135"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Ordonnance
 sur le statut particulier du Jura bernois et sur la minorité francophone du
 district bilingue de Bienne (Ordonnance sur le statut particulier, OStP)
-du 02.11.2005 (état au 01.08.2017)
+du 02.11.2005 (état au 01.07.2018)
 
 Le Conseil-exécutif du canton de Berne,
 vu les articles 31, lettres f et g, 33, alinéa 3 et 68 de la loi du 13 septembre
@@ -306,29 +306,27 @@ secrétaire générale adjointe de langue française de la Direction de l’inst
 RSB 102.1
 
 7
+c*
 
 102.111
 
-c*
-d*
-e*
-
-conservateur ou conservatrice de la région administrative du Jura bernois,
-…
-chef ou cheffe ou adjoint ou adjointe du chef ou de la cheffe de l’Office
+conservateur ou conservatrice du registre foncier de la région administrative du Jura bernois,
+d* …
+e * chef ou cheffe ou adjoint ou adjointe du chef ou de la cheffe de l’Office
 des poursuites et des faillites de la région du Jura bernois,
 f* …
 g
 ingénieur ou ingénieure en chef du service d’arrondissement III de l’Office
 des ponts et chaussées dans le Jura bernois,
-h
-chef ou cheffe de la Police territoriale et de la Police mobile du Jura bernois,
+g1 * chef ou cheffe de la police régionale Seeland-Jura bernois,
+h * chef ou cheffe de la Police territoriale et de la Police mobile du Jura bernois,
 i * chef ou cheffe de l’unité francophone de l’Office des affaires communales
 et de l’organisation du territoire (OACOT),
 k * président ou présidente de l’Autorité de protection de l’enfant et de
 l’adulte du Jura bernois (APEA Jura bernois),
-l * chef ou cheffe de l’agence francophone de l’Office de la sécurité civile, du
+l * chef ou cheffe de l'agence Jura bernois de l’Office de la sécurité civile, du
 sport et des affaires militaires (OSSM),
+l1 * suppléant ou suppléante du commandant ou de la commandante d’arrondissement du canton de Berne,
 m * délégué ou déléguée aux affaires francophones et bilingues de l’Office de
 la culture (OC), qui est à la fois délégué ou déléguée du Conseil du Jura
 bernois à la culture,
@@ -337,10 +335,19 @@ préscolaire et obligatoire, du conseil et de l’orientation (OECO),
 o * chef ou cheffe de la section francophone de l’Office de l’enseignement secondaire du deuxième degré et de la formation professionnelle (OSP),
 p * chef ou cheffe de la section francophone de l’Office de l’enseignement supérieur (OENS),
 q * inspecteurs et inspectrices scolaires pour la région Bienne-Jura bernois,
-r * directeur ou directrice du Centre d’orientation professionnelle et personnelle, Région Berne francophone, ainsi que son adjoint ou son adjointe,
+r * directeur ou directrice des Centres d’orientation professionnelle, région
+Berne francophone, ainsi que son adjoint ou son adjointe,
 s * suppléant ou suppléante du préfet ou de la préfète de l’arrondissement
 administratif du Jura bernois,
-t * pasteur ou pasteure de région pour le cercle pastoral régional de JuraBienne.
+t * pasteur ou pasteure de région pour le cercle pastoral régional de JuraBienne,
+u * chef suppléant ou cheffe suppléante de l'Office de la communication,
+chargée de la communication en français,
+v * chef ou cheffe de la division forestière du Jura bernois.
+
+102.111
+
+8
+
 Art. 20
 Objets au sens de l’article 6, alinéa 1 OECAF *
 1
@@ -351,13 +358,7 @@ a
 décisions qui concernent spécifiquement la population francophone du
 district bilingue de Bienne et sont pour elle de portée générale ou revêtent
 une grande importance politique;
-
-102.111
-
-8
-
 b
-
 décisions qui concernent spécifiquement et globalement le personnel
 francophone de l’administration cantonale.
 2
@@ -375,8 +376,7 @@ secrétaire général ou secrétaire général adjoint ou secrétaire générale
 secrétaire générale adjointe de langue française de la Direction de l’instruction publique,
 c
 conservateur ou conservatrice du registre foncier de l’arrondissement II,
-d
-préposé ou préposée au registre du commerce de la région Jura bernoisSeeland ou suppléant ou suppléante du préposé ou de la préposée,
+d* …
 e
 chef ou cheffe ou adjoint ou adjointe du chef ou de la cheffe de l’office des
 poursuites et des faillites de la région Jura bernois–Seeland,
@@ -385,28 +385,39 @@ g * chef ou cheffe de l’unité francophone de l’Office des affaires communal
 et de l’organisation du territoire (OACOT),
 h * président ou présidente de l’Autorité de protection de l’enfant et de
 l’adulte de Biel/Bienne (APEA Biel/Bienne),
-i * chef ou cheffe de l’agence francophone de l’Office de la sécurité civile, du
+i * chef ou cheffe de l'agence Jura bernois de l’Office de la sécurité civile, du
 sport et des affaires militaires (OSSM),
+i1 * suppléant ou suppléante du commandant ou de la commandante d’arrondissement du canton de Berne,
 k * délégué ou déléguée aux affaires francophones et bilingues de l’Office de
 la culture (OC), qui est à la fois délégué ou déléguée du Conseil du Jura
 bernois à la culture,
 l * chef ou cheffe de la section francophone de l’Office de l’enseignement
 préscolaire et obligatoire, du conseil et de l’orientation (OECO),
 m * chef ou cheffe de la section francophone de l’Office de l’enseignement secondaire du deuxième degré et de la formation professionnelle (OSP),
-n * chef ou cheffe de la section francophone de l’Office de l’enseignement supérieur (OENS),
-o * inspecteurs et inspectrices scolaires pour la région Bienne-Jura bernois,
-p * chef ou cheffe de l’Orientation professionnelle et personnelle de la région
-Berne francophone ainsi que son adjoint ou son adjointe,
-q * suppléant ou suppléante du préfet ou de la préfète de l’arrondissement
-administratif Biel/Bienne, lorsque le préfet ou la préfète est de langue allemande,
 
 9
 
 102.111
 
-r*
+n*
 
-pasteur ou pasteure de région pour le cercle pastoral régional de JuraBienne.
+chef ou cheffe de la section francophone de l’Office de l’enseignement supérieur (OENS),
+inspecteurs et inspectrices scolaires pour la région Bienne-Jura bernois,
+directeur ou directrice des Centres d’orientation professionnelle, région
+Berne francophone, ainsi que son adjoint ou son adjointe,
+suppléant ou suppléante du préfet ou de la préfète de l’arrondissement
+administratif Biel/Bienne, lorsque le préfet ou la préfète est de langue allemande,
+pasteur ou pasteure de région pour le cercle pastoral régional de JuraBienne,
+chef ou cheffe de la police régionale Seeland-Jura bernois,
+chef suppléant ou cheffe suppléante de l'Office de la communication,
+chargée de la communication en français.
+
+o*
+p*
+q*
+r*
+s*
+t*
 
 Art. 21
 Exercice
@@ -420,11 +431,30 @@ lorsqu’une procédure de consultation est lancée;
 b
 avant que l’affaire ne soit soumise à l’autorité compétente pour décision,
 dans les autres cas.
+1a
+Lorsque l'affaire porte sur les décisions de nomination aux fonctions énumérées aux articles 19, alinéa 2 ou 20, alinéa 3, le Conseil du Jura bernois et le
+Conseil des affaires francophones du district bilingue de Bienne exercent leur
+participation politique *
+a
+
+par la participation d'un membre chacun lors des entretiens d'embauche
+ou
+b
+par le dépôt d'une prise de position sur la proposition de nomination avant
+que celle-ci ne soit soumise à l’autorité compétente pour décision, la protection de la personnalité des candidats et candidates devant être garantie.
 2
 Lorsque l’affaire repose sur une initiative parlementaire, la commission compétente envoie son projet au Conseil du Jura bernois et au Conseil des affaires
 francophones du district bilingue de Bienne au cours de la procédure de
-consultation prévue à l’article 72, alinéa 2 du règlement du Grand Conseil du
-canton de Berne du 9 mai 1989 (RGC)1).
+consultation prévue à l’article 70, alinéa 3 du règlement du Grand Conseil du
+canton de Berne du 4 juin 2013 (RGC)1). *
+1)
+
+RSB 151.211
+
+102.111
+
+10
+
 3
 
 Le Conseil du Jura bernois et le Conseil des affaires francophones du district
@@ -437,7 +467,7 @@ sauf dans les cas d’urgence.
 Art. 22
 Dispositions transitoires
 1
-Les articles 15 et 19 LStP2) ne s’appliquent pas aux cas de demandes de subventions déposées avant la mise en place complète du Conseil du Jura bernois.
+Les articles 15 et 19 LStP1) ne s’appliquent pas aux cas de demandes de subventions déposées avant la mise en place complète du Conseil du Jura bernois.
 2
 
 Pour l’année 2006, les enveloppes financières à la disposition du Conseil du
@@ -447,56 +477,38 @@ Modification d’actes législatifs
 1
 Les actes législatifs suivants sont modifiés:
 1.
-1)
-2)
-3)
-
-Ordonnance du 10 décembre 1980 sur les droits politiques (ODP) 3):
-Abrogé par R du Grand Conseil (RGC) du 4. 6. 2013; RSB 151.211.1
-RSB 102.1
-Abrogée par O du 4. 9. 2013 sur les droits politiques (ODP); RSB 141.112
-
-102.111
 2.
 3.
 4.
 5.
 6.
 
-10
-
+Ordonnance du 10 décembre 1980 sur les droits politiques (ODP) 2):
 Ordonnance du 18 octobre 1995 sur l’organisation et les tâches de la
-Chancellerie d’Etat (Ordonnance d’organisation CHA, OO CHA)1):
+Chancellerie d’Etat (Ordonnance d’organisation CHA, OO CHA)3):
 Ordonnance du 27 novembre 1995 sur l’organisation et les tâches de la
 Direction de l’instruction publique (Ordonnance d’organisation INS, OO
-INS)2):
-Ordonnance du 7 octobre 1998 sur les commissions culturelles (OCC) 3):
-Ordonnance du 29 octobre 2003 sur le Fonds du sport 4):
-Ordonnance du 20 octobre 2004 sur les loteries (OL) 5):
+INS)4):
+Ordonnance du 7 octobre 1998 sur les commissions culturelles (OCC) 5):
+Ordonnance du 29 octobre 2003 sur le Fonds du sport 6):
+Ordonnance du 20 octobre 2004 sur les loteries (OL) 7):
 
 Art. 24
 Abrogation d’un acte législatif
 1
 L'ordonnance du 25 mai 1994 sur le renforcement de la participation politique
 du Jura bernois et de la population francophone du district de Bienne (ordonnance sur la participation politique; OPJB) (RSB 104.111) est abrogée.
-Art. 25
-Entrée en vigueur
-1
-La présente ordonnance entre en vigueur le 1er janvier 2006.
-
-Berne, le 2 novembre 2005
-
 1)
 2)
 3)
-
 4)
 5)
 
-Au nom du Conseil-exécutif,
-le président: Annoni
-le chancelier: Nuspliger
+6)
+7)
 
+RSB 102.1
+Abrogée par O du 4. 9. 2013 sur les droits politiques (ODP); RSB 141.112
 RSB 152.211
 RSB 152.221.181
 Abrogée, actuellement O du 13. 11. 2013 sur l'encouragement des activités culturelles (OEAC);
@@ -507,6 +519,21 @@ RSB 935.520
 11
 
 102.111
+
+Art. 25
+Entrée en vigueur
+1
+La présente ordonnance entre en vigueur le 1er janvier 2006.
+
+Berne, le 2 novembre 2005
+
+Au nom du Conseil-exécutif,
+le président: Annoni
+le chancelier: Nuspliger
+
+102.111
+
+12
 
 Tableau des modifications par date de décision
 Décision
@@ -727,7 +754,7 @@ modifié
 17-002
 17-002
 
-102.111
+13
 Décision
 21.12.2016
 21.12.2016
@@ -739,8 +766,26 @@ Décision
 21.06.2017
 21.06.2017
 21.06.2017
+23.05.2018
+23.05.2018
+23.05.2018
+23.05.2018
+23.05.2018
+23.05.2018
+23.05.2018
+23.05.2018
+23.05.2018
+23.05.2018
+23.05.2018
+23.05.2018
+23.05.2018
+23.05.2018
+23.05.2018
+23.05.2018
+23.05.2018
+23.05.2018
 
-12
+102.111
 Entrée en vigueur
 01.01.2017
 01.01.2017
@@ -752,6 +797,24 @@ Entrée en vigueur
 01.08.2017
 01.08.2017
 01.08.2017
+01.07.2018
+01.07.2018
+01.07.2018
+01.07.2018
+01.07.2018
+01.07.2018
+01.07.2018
+01.07.2018
+01.07.2018
+01.07.2018
+01.07.2018
+01.07.2018
+01.07.2018
+01.07.2018
+01.07.2018
+01.07.2018
+01.07.2018
+01.07.2018
 
 Elément
 
@@ -769,6 +832,24 @@ Art. 20
 Art. 20 al. 1
 Art. 20 al. 2
 Art. 20 al. 3
+Art. 19 al. 2, c
+Art. 19 al. 2, g1
+Art. 19 al. 2, h
+Art. 19 al. 2, l
+Art. 19 al. 2, l1
+Art. 19 al. 2, r
+Art. 19 al. 2, t
+Art. 19 al. 2, u
+Art. 19 al. 2, v
+Art. 20 al. 3, d
+Art. 20 al. 3, i
+Art. 20 al. 3, i1
+Art. 20 al. 3, p
+Art. 20 al. 3, r
+Art. 20 al. 3, s
+Art. 20 al. 3, t
+Art. 21 al. 1a
+Art. 21 al. 2
 
 modifié
 modifié
@@ -780,6 +861,24 @@ titre modifié
 modifié
 modifié
 modifié
+modifié
+introduit
+modifié
+modifié
+introduit
+modifié
+modifié
+introduit
+introduit
+abrogé
+modifié
+introduit
+modifié
+modifié
+introduit
+introduit
+introduit
+modifié
 
 17-002
 17-002
@@ -791,10 +890,28 @@ modifié
 17-031
 17-031
 17-031
-
-13
+18-043
+18-043
+18-043
+18-043
+18-043
+18-043
+18-043
+18-043
+18-043
+18-043
+18-043
+18-043
+18-043
+18-043
+18-043
+18-043
+18-043
+18-043
 
 102.111
+
+14
 
 Tableau des modifications par disposition
 Elément
@@ -818,12 +935,17 @@ Art. 19 al. 1
 Art. 19 al. 2
 Art. 19 al. 2
 Art. 19 al. 2, c
+Art. 19 al. 2, c
 Art. 19 al. 2, d
 Art. 19 al. 2, e
 Art. 19 al. 2, f
+Art. 19 al. 2, g1
+Art. 19 al. 2, h
 Art. 19 al. 2, i
 Art. 19 al. 2, k
 Art. 19 al. 2, l
+Art. 19 al. 2, l
+Art. 19 al. 2, l1
 Art. 19 al. 2, m
 Art. 19 al. 2, m
 Art. 19 al. 2, n
@@ -831,17 +953,12 @@ Art. 19 al. 2, o
 Art. 19 al. 2, p
 Art. 19 al. 2, q
 Art. 19 al. 2, r
+Art. 19 al. 2, r
 Art. 19 al. 2, s
 Art. 19 al. 2, t
-Art. 20
-Art. 20 al. 1
-Art. 20 al. 2
-Art. 20 al. 2
-Art. 20 al. 3
-Art. 20 al. 3
-Art. 20 al. 3, f
-Art. 20 al. 3, g
-Art. 20 al. 3, h
+Art. 19 al. 2, t
+Art. 19 al. 2, u
+Art. 19 al. 2, v
 
 02.11.2005
 21.06.2017
@@ -860,12 +977,17 @@ Art. 20 al. 3, h
 03.07.2013
 21.12.2016
 14.10.2009
+23.05.2018
 14.10.2009
 14.10.2009
 26.10.2016
+23.05.2018
+23.05.2018
 03.07.2013
 03.07.2013
 03.07.2013
+23.05.2018
+23.05.2018
 03.07.2013
 21.12.2016
 03.07.2013
@@ -873,17 +995,12 @@ Art. 20 al. 3, h
 03.07.2013
 03.07.2013
 03.07.2013
+23.05.2018
 03.07.2013
 03.07.2013
-21.06.2017
-21.06.2017
-07.11.2012
-21.06.2017
-21.12.2016
-21.06.2017
-26.10.2016
-03.07.2013
-03.07.2013
+23.05.2018
+23.05.2018
+23.05.2018
 
 Entrée en vigueur
 01.01.2006
@@ -903,12 +1020,17 @@ Entrée en vigueur
 01.09.2013
 01.01.2017
 01.01.2010
+01.07.2018
 01.01.2010
 01.01.2010
 01.01.2017
+01.07.2018
+01.07.2018
 01.09.2013
 01.09.2013
 01.09.2013
+01.07.2018
+01.07.2018
 01.09.2013
 01.01.2017
 01.09.2013
@@ -916,17 +1038,12 @@ Entrée en vigueur
 01.09.2013
 01.09.2013
 01.09.2013
+01.07.2018
 01.09.2013
 01.09.2013
-01.08.2017
-01.08.2017
-01.01.2013
-01.08.2017
-01.01.2017
-01.08.2017
-01.01.2017
-01.09.2013
-01.09.2013
+01.07.2018
+01.07.2018
+01.07.2018
 
 Modification
 
@@ -949,28 +1066,28 @@ modifié
 modifié
 modifié
 modifié
-abrogé
 modifié
 abrogé
-introduit
-introduit
-introduit
-introduit
-modifié
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
-titre modifié
-modifié
-modifié
-modifié
-modifié
 modifié
 abrogé
+introduit
+modifié
+introduit
+introduit
+introduit
+modifié
+introduit
+introduit
+modifié
+introduit
+introduit
+introduit
+introduit
+introduit
+modifié
+introduit
+introduit
+modifié
 introduit
 introduit
 
@@ -991,12 +1108,17 @@ introduit
 13-62
 17-002
 09-119
+18-043
 09-119
 09-119
 16-070
+18-043
+18-043
 13-62
 13-62
 13-62
+18-043
+18-043
 13-62
 17-002
 13-62
@@ -1004,27 +1126,34 @@ introduit
 13-62
 13-62
 13-62
+18-043
 13-62
 13-62
-17-031
-17-031
-12-105
-17-031
-17-002
-17-031
-16-070
-13-62
-13-62
+18-043
+18-043
+18-043
+
+15
 
 102.111
-
-14
 
 Elément
 
 Décision
 
+Art. 20
+Art. 20 al. 1
+Art. 20 al. 2
+Art. 20 al. 2
+Art. 20 al. 3
+Art. 20 al. 3
+Art. 20 al. 3, d
+Art. 20 al. 3, f
+Art. 20 al. 3, g
+Art. 20 al. 3, h
 Art. 20 al. 3, i
+Art. 20 al. 3, i
+Art. 20 al. 3, i1
 Art. 20 al. 3, k
 Art. 20 al. 3, k
 Art. 20 al. 3, l
@@ -1032,10 +1161,28 @@ Art. 20 al. 3, m
 Art. 20 al. 3, n
 Art. 20 al. 3, o
 Art. 20 al. 3, p
+Art. 20 al. 3, p
 Art. 20 al. 3, q
 Art. 20 al. 3, r
+Art. 20 al. 3, r
+Art. 20 al. 3, s
+Art. 20 al. 3, t
+Art. 21 al. 1a
+Art. 21 al. 2
 
+21.06.2017
+21.06.2017
+07.11.2012
+21.06.2017
+21.12.2016
+21.06.2017
+23.05.2018
+26.10.2016
 03.07.2013
+03.07.2013
+03.07.2013
+23.05.2018
+23.05.2018
 03.07.2013
 21.12.2016
 03.07.2013
@@ -1043,11 +1190,29 @@ Art. 20 al. 3, r
 03.07.2013
 03.07.2013
 03.07.2013
+23.05.2018
 03.07.2013
 03.07.2013
+23.05.2018
+23.05.2018
+23.05.2018
+23.05.2018
+23.05.2018
 
 Entrée en vigueur
+01.08.2017
+01.08.2017
+01.01.2013
+01.08.2017
+01.01.2017
+01.08.2017
+01.07.2018
+01.01.2017
 01.09.2013
+01.09.2013
+01.09.2013
+01.07.2018
+01.07.2018
 01.09.2013
 01.01.2017
 01.09.2013
@@ -1055,13 +1220,31 @@ Entrée en vigueur
 01.09.2013
 01.09.2013
 01.09.2013
+01.07.2018
 01.09.2013
 01.09.2013
+01.07.2018
+01.07.2018
+01.07.2018
+01.07.2018
+01.07.2018
 
 Modification
 
 Référence ROB
 
+titre modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+abrogé
+abrogé
+introduit
+introduit
+introduit
+modifié
 introduit
 introduit
 modifié
@@ -1070,10 +1253,28 @@ introduit
 introduit
 introduit
 introduit
+modifié
 introduit
 introduit
+modifié
+introduit
+introduit
+introduit
+modifié
 
+17-031
+17-031
+12-105
+17-031
+17-002
+17-031
+18-043
+16-070
 13-62
+13-62
+13-62
+18-043
+18-043
 13-62
 17-002
 13-62
@@ -1081,5 +1282,11 @@ introduit
 13-62
 13-62
 13-62
+18-043
 13-62
 13-62
+18-043
+18-043
+18-043
+18-043
+18-043
