@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "930.01.1"
 title: "RÈGLEMENT d'application de la loi du 31 mai 2005 sur l'exercice des activités économiques"
 lang: "fr"
-version: "2014-11-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/c324596d-81ac-4c8e-b3cf-953f7ba706fd/html"
+version: "2018-07-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/3ed79509-c140-47e8-be17-4fb727f851b5/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21316"
 format: "portal-html"
 ---
@@ -45,48 +45,48 @@ arrête
 
 <sup>2</sup> Les activités économiques soumises à l'article 5 de la loi[^1] ne sont autorisées que sur présentation d'une attestation d'assurance responsabilité civile couvrant le risque et valable pour la période d'exercice de l'activité. L'autorisation ne peut pas être délivrée pour une durée supérieure à deux ans.
 
-# Titre II Registre des entreprises[^2]
+# Titre II ...[^2]
 
-###### Art. 5 Définition (art. 7 de la loi)[^3]
+###### Art. 5 ...[^3]
 
-<sup>1</sup> Est une entreprise, au sens de la loi[^1] , toute entité qui exerce une activité économique indépendante, exercée en vue d'un revenu régulier, quelle que soit sa forme juridique.
+<sup>1</sup> ...
 
-###### Art. 6 Tenue du registre communal des entreprises (art. 7 de la loi)[^4]
+###### Art. 6 ...[^4]
 
-<sup>1</sup> Le département peut édicter des directives relatives à la tenue du registre communal des entreprises, ainsi que sur la fréquence de transmission et le mode de transfert des données avec chaque commune.
+<sup>1</sup> ...
 
-<sup>2</sup> Le département introduit les données des communes dans le registre cantonal des entreprises. Il veille à communiquer ces données à intervalle régulier à l'Office fédéral de la statistique, qui assure la gestion du registre fédéral des entreprises.
+<sup>2</sup> ...
 
-<sup>3</sup> Il passe, avec chaque commune, une convention relative à la mise à disposition d'un programme informatique nécessaire à la tenue du registre.
+<sup>3</sup> ...
 
-###### Art. 7 Modifications et nouvelles données (art. 7 de la loi)[^5]
+###### Art. 7 ...[^5]
 
-<sup>1</sup> Les modifications et les nouvelles données sont communiquées dans les trente jours, par la personne qui exploite une entreprise, à la commune concernée.
+<sup>1</sup> ...
 
-###### Art. 8 Informations répertoriées dans les registres des entreprises (art. 8 de la loi)[^6]
+###### Art. 8 ...[^6]
 
-<sup>1</sup> Le registre communal et le registre cantonal des entreprises contiennent les données suivantes :
+<sup>1</sup> ...
 
-- a. la raison sociale ou le nom et le prénom de l'entrepreneur ;
-- b. la forme juridique ;
-- c. le secteur d'activité ;
-- d. le statut de l'entreprise (actif/radié/inconnu) ;
-- e. l'adresse, la localité, le district, le numéro de téléphone professionnel, l'adresse du site Internet le cas échéant ;
-- f. la date de début et de fin de l'activité économique ;
-- g. le numéro du registre du commerce et la date d'inscription dans ce registre ;
-- h. le capital social de l'entreprise ;
-- i. le nom, le prénom de l'(des) associé(s) ou de l'(des)administrateur(s) ;
-- j. la nationalité de l'entreprise ;
-- k. le numéro de fax, l'adresse électronique ;
-- l. le nombre d'employé(e)s.
+- a. ...
+- b. ...
+- c. ...
+- d. ...
+- e. ...
+- f. ...
+- g. ...
+- h. ...
+- i. ...
+- j. ...
+- k. ...
+- l. ...
 
-<sup>2</sup> Les données de l'alinéa 1, lettres a) à h), sont publiques.
+<sup>2</sup> ...
 
-###### Art. 9 Accès aux données (art. 11 de la loi)[^7]
+###### Art. 9 ...[^7]
 
-<sup>1</sup> L'accès aux données des registres communaux et du registre cantonal des entreprises est gratuit pour le public.
+<sup>1</sup> ...
 
-<sup>2</sup> L'élaboration de listes d'entreprises extraites des registres communaux et du registre cantonal des entreprises n'est possible que si la demande poursuit un intérêt public.
+<sup>2</sup> ...
 
 # Titre III Activités économiques soumises à autorisation
 
@@ -345,9 +345,9 @@ la durée de validité de l'autorisation.
 
 <sup>1</sup> Outre les cas prévus à l'article 72 de la loi[^1] , ne sont pas soumis à autorisation :
 
-- a. les appareils mis à disposition par les établissements bancaires au sens de la loi fédérale sur les banques et les caisses d'épargne, notamment les bancomats ;
+- a. les appareils mis à disposition par les établissements bancaires au sens de la loi fédérale sur les banques et les caisses d'épargne[^16], notamment les bancomats ;
 - b. les distributeurs électroniques de jeux de loteries ;
-- c. les appareils à sous servant aux jeux de hasard ou aux jeux d'adresse et exploités dans les maisons de jeu au sens de la législation fédérale sur les jeux de hasard.
+- c. les appareils à sous servant aux jeux de hasard ou aux jeux d'adresse et exploités dans les maisons de jeu au sens de la législation fédérale sur les jeux de hasard[^17].
 
 ## Chapitre V Autres autorisations
 
@@ -355,7 +355,7 @@ la durée de validité de l'autorisation.
 
 ###### Art. 45 Champ d'application (art. 75 de la loi)
 
-<sup>1</sup> Les articles 75 à 83 de la loi ne s'appliquent aux établissements bancaires au sens de la loi fédérale sur les banques et les caisses d'épargne[^16] qu'en ce qui concerne les crédits à la consommation non soumis à la loi fédérale sur le crédit à la consommation.
+<sup>1</sup> Les articles 75 à 83 de la loi ne s'appliquent aux établissements bancaires au sens de la loi fédérale sur les banques et les caisses d'épargne[^16] qu'en ce qui concerne les crédits à la consommation non soumis à la loi fédérale sur le crédit à la consommation[^18].
 
 # Titre IV Autres activités économiques (Titre IV de la loi)
 
@@ -383,7 +383,7 @@ la durée de validité de l'autorisation.
 
 ###### Art. 48 Commission d'éthique (art. 98c, al. 2 de la loi)
 
-<sup>1</sup> Par "commission d'éthique" on entend la commission cantonale d'éthique de la recherche sur l'être humain (CER-VD) au sens de la loi sur la santé publique[^17] et de la loi fédérale y afférente.
+<sup>1</sup> Par "commission d'éthique" on entend la commission cantonale d'éthique de la recherche sur l'être humain (CER-VD) au sens de la loi sur la santé publique[^19] et de la loi fédérale y afférente.
 
 <sup>2</sup> Toute modification des dispositions du présent règlement ou de la directive liée aux achats-tests doit être préalablement soumise à cette commission d'éthique.
 
@@ -402,11 +402,11 @@ la durée de validité de l'autorisation.
 - e. des frais supplémentaires d'intervention ;
 - f. des émoluments pour l'élaboration de listes d'entreprises.
 
-###### Art. 50 Montant de l'émolument de délivrance (art. 20 de la loi)[^18]
+###### Art. 50 Montant de l'émolument de délivrance (art. 20 de la loi)[^20]
 
 <sup>1</sup> Le montant de l'émolument de délivrance est forfaitaire et est fixé par type d'autorisation, sur la base de l'échelle suivante :
 
-- a. autorisation pour activité économique présentant un danger pour la sécurité et l'ordre publics (art. 5 de la loi) : CHF 500.-
+- a. autorisation pour activité économique présentant un danger pour la sécurité et l'ordre publics (art. 5 de la loi[^1]) : CHF 500.-
 - b. ventes aux enchères publiques volontaires : CHF 200.-
 - c. activité à titre professionnel de mandataire visant à la conclusion d'un mariage ou à l'établissement d'un partenariat stable entre des personnes venant de l'étranger ou s'y rendant : CHF 500.-
 - d. courtier ou prêteur en crédit : CHF 1000.-
@@ -420,7 +420,7 @@ la durée de validité de l'autorisation.
 
 <sup>1</sup> La décision de refus d'une autorisation est soumise à la perception d'un émolument, conformément au barème de l'article 54, du présent règlement.
 
-###### Art. 52 Emolument de renouvellement (art. 20 de la loi)[^19]
+###### Art. 52 Emolument de renouvellement (art. 20 de la loi)[^21]
 
 <sup>1</sup> Le montant de l'émolument de renouvellement d'une autorisation est forfaitaire et est fixé par type d'autorisation, sur la base de l'échelle suivante :
 
@@ -442,7 +442,7 @@ par appareil automatique : CHF 100.-
 
 autorisation globale d'appareils automatiques : CHF 250.-
 
-###### Art. 53 Emoluments annuels de surveillance (art. 66m de la loi)[^20]
+###### Art. 53 Emoluments annuels de surveillance (art. 66m de la loi)[^22]
 
 <sup>1</sup> Un émolument annuel de surveillance est perçu par la préfecture et la municipalité concernées auprès des titulaires d'autorisation de vente en détail de tabac.
 
@@ -487,7 +487,7 @@ autorisation globale d'appareils automatiques : CHF 250.-
 
 <sup>1</sup> Lorsque la dette reste impayée, une poursuite est introduite. Le département a qualité de mandataire légal du canton tant dans les procédures de recouvrement que dans les procédures associées.
 
-# Titre VII Dispositions finales[^21]
+# Titre VII Dispositions finales[^23]
 
 ###### Art. 59 Abrogation
 
@@ -513,11 +513,11 @@ autorisation globale d'appareils automatiques : CHF 250.-
 [^14]: Historique: Modif. 3 du 03.07.2024 (Introduction Art. 34a; entrée en vigueur au 15.07.2024; Modification tArt; entrée en vigueur au 15.07.2024; Modification Al. 1-2; entrée en vigueur au 15.07.2024; Introduction Art. 35a; entrée en vigueur au 15.07.2024; Introduction Art. 59a; entrée en vigueur au 15.07.2024)
 [^15]: Loi du 18.11.1935 sur la police du commerce (BLV 930.01)
 [^16]: Loi fédérale du 08.11.1934 sur les banques et les caisses d’épargne (RS 952.0)
-[^17]: Loi du 29.05.1985 sur la santé publique (BLV 800.01)
-[^18]: Historique: Modif. 3 du 03.07.2024 (Introduction Art. 34a; entrée en vigueur au 15.07.2024; Introduction Art. 35a; entrée en vigueur au 15.07.2024; Modification Al. 1, f; entrée en vigueur au 15.07.2024; Introduction Art. 59a; entrée en vigueur au 15.07.2024)
-[^19]: Historique: Modif. 3 du 03.07.2024 (Introduction Art. 34a; entrée en vigueur au 15.07.2024; Introduction Art. 35a; entrée en vigueur au 15.07.2024; Modification Al. 1, f; entrée en vigueur au 15.07.2024; Introduction Art. 59a; entrée en vigueur au 15.07.2024)
-[^20]: Historique: Modif. 3 du 03.07.2024 (Introduction Art. 34a; entrée en vigueur au 15.07.2024; Introduction Art. 35a; entrée en vigueur au 15.07.2024; Modification Al. 1-2; entrée en vigueur au 15.07.2024; Introduction Art. 59a; entrée en vigueur au 15.07.2024)
-[^21]: Historique: Modif. 3 du 03.07.2024 (Modification ; entrée en vigueur au 15.07.2024)
-[^22]: Loi fédérale du 18.12.1998 sur les jeux de hasard et les maisons de jeu (RS 935.52)
-[^23]: Loi fédérale du 23.03.2001 sur le crédit à la consommation (RS 221.214.1)
+[^17]: Loi fédérale du 18.12.1998 sur les jeux de hasard et les maisons de jeu (RS 935.52)
+[^18]: Loi fédérale du 23.03.2001 sur le crédit à la consommation (RS 221.214.1)
+[^19]: Loi du 29.05.1985 sur la santé publique (BLV 800.01)
+[^20]: Historique: Modif. 3 du 03.07.2024 (Introduction Art. 34a; entrée en vigueur au 15.07.2024; Introduction Art. 35a; entrée en vigueur au 15.07.2024; Modification Al. 1, f; entrée en vigueur au 15.07.2024; Introduction Art. 59a; entrée en vigueur au 15.07.2024)
+[^21]: Historique: Modif. 3 du 03.07.2024 (Introduction Art. 34a; entrée en vigueur au 15.07.2024; Introduction Art. 35a; entrée en vigueur au 15.07.2024; Modification Al. 1, f; entrée en vigueur au 15.07.2024; Introduction Art. 59a; entrée en vigueur au 15.07.2024)
+[^22]: Historique: Modif. 3 du 03.07.2024 (Introduction Art. 34a; entrée en vigueur au 15.07.2024; Introduction Art. 35a; entrée en vigueur au 15.07.2024; Modification Al. 1-2; entrée en vigueur au 15.07.2024; Introduction Art. 59a; entrée en vigueur au 15.07.2024)
+[^23]: Historique: Modif. 3 du 03.07.2024 (Modification ; entrée en vigueur au 15.07.2024)
 [^24]: Voir l'organigramme de l'Etat de Vaud
