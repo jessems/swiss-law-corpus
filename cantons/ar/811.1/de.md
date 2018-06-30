@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "811.1"
 title: "Gesundheitsgesetz"
 lang: "de"
-version: "2017-01-01"
-source: "https://ar.clex.ch/api/de/texts_of_law/811.1/versions/1609/show_as_json"
+version: "2018-07-01"
+source: "https://ar.clex.ch/api/de/texts_of_law/811.1/versions/1610/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2536"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Gesundheitsgesetz
 
-vom 25.11.2007 (Stand 01.01.2017)
+vom 25.11.2007 (Stand 01.07.2018)
 
 Die Stimmberechtigten von Appenzell Ausserrhoden,
 
@@ -53,6 +53,7 @@ beschliessen:
 
 - a) Stellt die ambulante und stationäre Gesundheitsversorgung einschliesslich der Rettungsdienste sicher, soweit nicht die Gemeinden zuständig sind;
 - a<sup>bis</sup>) \* finanziert insbesondere die stationäre medizinische Versorgung sowie die Akut- und Übergangspflege;
+- a<sup>ter</sup>) \* kann sich an den Kosten des ambulanten Notfalldienstes finanziell beteiligen;
 - b) sorgt für die Gesundheitsförderung und Prävention;
 - c) fördert die Zusammenarbeit zwischen öffentlichen und privaten Einrichtungen im Kanton und in der Region und koordiniert die Tätigkeiten auf dem Gebiet des Gesundheitswesens;
 - d) regelt die Rechte der Patientinnen und Patienten;
@@ -919,6 +920,7 @@ Lf. Nr. / Abl. 1037
 | 13.06.2016 | 23.09.2016 | Art. 33 Abs. 2 | aufgehoben | 1311 / 2016, S. 836 |
 | 13.06.2016 | 01.01.2017 | Art. 41 Abs. 3 | geändert | 1310 / 2016, S. 833 |
 | 13.06.2016 | 23.09.2016 | Art. 66b Abs. 3 | geändert | 1311 / 2016, S. 836 |
+| 19.02.2018 | 01.07.2018 | Art. 4 Abs. 1, a<sup>ter</sup>) | eingefügt | 1356 / 2018, S. 267 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -929,6 +931,7 @@ Lf. Nr. / Abl. 1037
 | Art. 1 Abs. 2<sup>bis</sup> | 13.06.2016 | 01.01.2017 | geändert | 1310 / 2016, S. 833 |
 | Art. 3 Abs. 3 | 16.06.2014 | 01.01.2015 | aufgehoben | 1266 / 2014, S. 688 |
 | Art. 4 Abs. 1, a<sup>bis</sup>) | 19.09.2011 | 01.01.2012 | eingefügt | 1198 / 2011, S. 1091 |
+| Art. 4 Abs. 1, a<sup>ter</sup>) | 19.02.2018 | 01.07.2018 | eingefügt | 1356 / 2018, S. 267 |
 | Art. 4 Abs. 1, h) | 19.09.2011 | 01.01.2012 | aufgehoben | 1199 / 2011, S. 1104 |
 | Art. 4 Abs. 1, h<sup>bis</sup>) | 19.09.2011 | 01.01.2012 | eingefügt | 1198 / 2011, S. 1091 |
 | Art. 4 Abs. 1, i) | 16.06.2014 | 01.01.2015 | geändert | 1266 / 2014, S. 688 |
