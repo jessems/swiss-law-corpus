@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "172.200"
 title: "Steuergesetz"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/84246/de"
+version: "2018-07-01"
+source: "https://www.lexfind.ch/tolv/84254/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17051"
 format: "pdf-layout"
 ---
@@ -1246,7 +1246,8 @@ Von der Grundstückgewinnsteuer befreit sind:
 - c) Grundeigentümerbeiträge an Bau und Korrektion von Strassen, Kanalisationen, Bodenverbesserungen, Wasserbau und für ähnliche Werke;
 - d) Kosten und Abgaben, die unmittelbar mit dem Erwerb und der Veräusserung des Grundstückes verbunden sind, mit Einschluss von Provisionen an Drittpersonen, soweit sie üblich sind;
 - e) Fremdkapitalzinsen, soweit sie als Anlagekosten gelten;
-- f) die Grundstückgewinnsteuer bei gewerbsmässig mit Liegenschaften handelnden juristischen Personen, sofern diese auf deren Berücksichtigung bei der Gewinnsteuer verzichten.
+- f) die Grundstückgewinnsteuer bei gewerbsmässig mit Liegenschaften handelnden juristischen Personen, sofern diese auf deren Berücksichtigung bei der Gewinnsteuer verzichten;
+- g) bezahlte Mehrwertabgaben gemäss §§ 36d ff. des Planungs- und Baugesetzes vom 14. Mai 1987[^93].
 
 <sup>1a</sup> Die weiter gehenden, nach interkantonalem Recht zu berücksichtigenden Aufwendungen bleiben vorbehalten. Sie können auch von innerkantonalen Liegenschaftenhändlern geltend gemacht werden.
 
@@ -1264,7 +1265,7 @@ Bei Veräusserung eines Grundstücks, bei dessen Erwerb, Bau oder Verbesserung d
 
 <sup>2</sup> Nicht einer bestimmten Parzelle zurechenbare Aufwendungen sind anteilmässig zu verlegen.
 
-###### § 119[^93] e) Verlustverrechnung
+###### § 119[^94] e) Verlustverrechnung
 
 <sup>1</sup> Veranlagte Verluste können anteilmässig mit den für das gleiche Kalenderjahr veranlagten Gewinnen verrechnet werden.
 
@@ -1274,7 +1275,7 @@ Bei Veräusserung eines Grundstücks, bei dessen Erwerb, Bau oder Verbesserung d
 
 <sup>4</sup> Die weiter gehenden Verlustverrechnungsmöglichkeiten nach interkantonalem Recht bleiben vorbehalten und gelten auch innerkantonal.
 
-###### § 120[^94] 7. Steuerberechnung – a) Tarif
+###### § 120[^95] 7. Steuerberechnung – a) Tarif
 
 <sup>1</sup> Die Steuer für den gesamten im Kalenderjahr erzielten und um 2000 Franken verminderten Grundstückgewinn beträgt (Grundtarif):
 
@@ -1331,7 +1332,7 @@ Bei Veräusserung eines Grundstücks, bei dessen Erwerb, Bau oder Verbesserung d
 
 ## A. Behörden
 
-###### § 122[^95] 1. Aufsicht
+###### § 122[^96] 1. Aufsicht
 
 <sup>1</sup> Der Vollzug dieses Gesetzes steht unter der Aufsicht des Regierungsrates.
 
@@ -1347,11 +1348,13 @@ Die kantonale Steuerverwaltung vollzieht dieses Gesetz, soweit nichts anderes vo
 
 <sup>2</sup> Die Gemeinden, Notariate und Grundbuchämter haben bei der Durchführung dieses Gesetzes und bei der Vorbereitung der Veranlagungen mitzuwirken.
 
-###### § 125[^96] c) Bezugsbehörde
+###### § 125[^97] c) Bezugsbehörde
 
 <sup>1</sup> Der Bezug der Steuern und Bussen obliegt dem Finanzdepartement und den Gemeinden nach Massgabe der Verordnung.
 
 <sup>2</sup> Die kantonale Steuerverwaltung erlässt Haftungsverfügungen aufgrund dieses Gesetzes und entscheidet über Steuererlassgesuche.
+
+<sup>3</sup> Besondere Aufgaben wie das Vollstreckungsverfahren können mit Genehmigung des zuständigen Departements auch auf Dritte übertragen werden.
 
 ###### § 126 3. Rechtsprechung – a) Einsprachebehörde
 
@@ -1373,7 +1376,7 @@ Kantonale Beschwerdeinstanz ist das Verwaltungsgericht.
 
 Auf das Steuerverfahren sind die Bestimmungen des Verwaltungsrechtspflegegesetzes anwendbar, soweit nicht dieses Gesetz oder dessen Ausführungsbestimmungen davon abweichen.
 
-###### § 129[^97] 2. Amtspflichten – a) Ausstand
+###### § 129[^98] 2. Amtspflichten – a) Ausstand
 
 <sup>1</sup> Wer beim Vollzug dieses Gesetzes in einer Sache zu entscheiden oder an einer Verfügung oder Entscheidung in massgeblicher Stellung mitzuwirken hat, ist verpflichtet, in Ausstand zu treten, wenn er
 
@@ -1386,19 +1389,19 @@ Auf das Steuerverfahren sind die Bestimmungen des Verwaltungsrechtspflegegesetze
 
 <sup>3</sup> Ist ein Ausstandsgrund streitig, entscheidet die vorgesetzte Stelle, bei Mitgliedern von Kollegialbehörden die Kollegialbehörde.
 
-###### § 130[^98] b) Geheimhaltungspflicht
+###### § 130[^99] b) Geheimhaltungspflicht
 
 <sup>1</sup> Wer mit dem Vollzug dieses Gesetzes betraut ist oder dazu beigezogen wird, muss über Tatsachen, die ihm in Ausübung seiner Funktion bekannt werden, und über die Verhandlungen in den Behörden Stillschweigen bewahren und Dritten den Einblick in amtliche Akten verweigern.
 
 <sup>2</sup> Eine Auskunft, einschliesslich der Öffnung von Akten, ist zulässig, wenn hiefür eine ausdrückliche gesetzliche Grundlage im Recht des Bundes oder des Kantons gegeben ist. Fehlt eine solche Grundlage, ist eine Auskunft an Verwaltungsbehörden, Strafuntersuchungsbehörden und Gerichte zulässig, soweit sie im öffentlichen Interesse geboten ist. Über entsprechende Begehren entscheidet das Finanzdepartement generell oder im Einzelfall.
 
-###### § 131[^99] c) Amtshilfe unter Steuerbehörden
+###### § 131[^100] c) Amtshilfe unter Steuerbehörden
 
 <sup>1</sup> Die Steuerbehörden erteilen den anderen schweizerischen Steuerbehörden kostenlos die benötigten Auskünfte, gewähren ihnen auf Verlangen Einsicht in amtliche Akten und leiten die Daten weiter, die für die Erfüllung ihrer Aufgaben dienlich sein können.
 
 <sup>2</sup> Die Daten werden einzeln, auf Listen oder auf elektronischen Datenträgern übermittelt. Sie können auch mittels eines Abrufverfahrens zugänglich gemacht werden.
 
-###### § 132[^100] d) Amtshilfe anderer Behörden
+###### § 132[^101] d) Amtshilfe anderer Behörden
 
 <sup>1</sup> Verwaltungsbehörden, Strafuntersuchungsbehörden und Gerichte haben den schweizerischen Steuerbehörden ungeachtet einer allfälligen Geheimhaltungspflicht auf Verlangen kostenlos Auskunft zu erteilen, Einsicht in die Akten zu gewähren und die Daten weiter zu geben, die für die Durchführung dieses Gesetzes von Bedeutung sein können. Die Behörden und Gerichte haben von sich aus den Steuerbehörden Mitteilung zu machen, wenn nach Wahrnehmungen in ihrer amtlichen Tätigkeit eine unvollständige Versteuerung wahrscheinlich ist.
 
@@ -1491,7 +1494,7 @@ Auf das Steuerverfahren sind die Bestimmungen des Verwaltungsrechtspflegegesetze
 
 <sup>3</sup> Die gesetzlich geschützten Berufsgeheimnisse bleiben vorbehalten.
 
-###### § 142[^101] b) Verfahrenspflichten der Steuerpflichtigen – aa) Steuererklärung
+###### § 142[^102] b) Verfahrenspflichten der Steuerpflichtigen – aa) Steuererklärung
 
 <sup>1</sup> Die Steuerpflichtigen werden öffentlich oder persönlich aufgefordert, die Steuererklärung einzureichen. Das Ausbleiben einer persönlichen Aufforderung entbindet nicht von der Einreichungspflicht.
 
@@ -1513,7 +1516,7 @@ Auf das Steuerverfahren sind die Bestimmungen des Verwaltungsrechtspflegegesetze
 
 <sup>2</sup> Natürliche Personen mit Einkommen aus selbstständiger Erwerbstätigkeit und juristische Personen müssen der Steuererklärung die unterzeichneten Jahresrechnungen der Steuerperiode oder, wenn sie nach dem Obligationenrecht nicht zur Führung von Geschäftsbüchern verpflichtet sind, Aufstellungen über Vermögen und Schulden, Einnahmen und Ausgaben sowie Privatentnahmen und Privateinlagen beilegen.
 
-###### § 144[^102] cc) Weitere Mitwirkungspflichten
+###### § 144[^103] cc) Weitere Mitwirkungspflichten
 
 <sup>1</sup> Die steuerpflichtige Person muss alles tun, um eine vollständige und richtige Veranlagung zu ermöglichen.
 
@@ -1537,14 +1540,14 @@ Auf das Steuerverfahren sind die Bestimmungen des Verwaltungsrechtspflegegesetze
 
 Gesellschafter, Miteigentümer und Gesamteigentümer müssen auf Verlangen den Steuerbehörden über ihr Rechtsverhältnis zu Steuerpflichtigen Auskunft erteilen, insbesondere über deren Anteile, Ansprüche und Bezüge.
 
-###### § 147[^103] e) Meldepflicht von Drittpersonen
+###### § 147[^104] e) Meldepflicht von Drittpersonen
 
 <sup>1</sup> Den Veranlagungsbehörden müssen für jede Steuerperiode eine Bescheinigung einreichen:
 
 - a) juristische Personen über die den Mitgliedern der Verwaltung und anderer Organe ausgerichteten Leistungen; Stiftungen reichen zusätzlich eine Bescheinigung über die ihren Begünstigten erbrachten Leistungen ein;
 - b) Einrichtungen der beruflichen Vorsorge und der gebundenen Selbstvorsorge über die den Vorsorgenehmern oder Begünstigten erbrachten Leistungen; die Meldung von Kapitalzahlungen hat spätestens 30 Tage vor der Auszahlung zu erfolgen;
 - c) einfache Gesellschaften und Personengesellschaften über alle Verhältnisse, die für die Veranlagung der Teilhaber von Bedeutung sind, insbesondere über ihren Anteil an Einkommen und Vermögen der Gesellschaft;
-- d) Arbeitgeber über alle notwendigen Angaben für die Veranlagung von Mitarbeiterbeteiligungen, welche ihren Angestellten eingeräumt wurden. Die vom Bundesrat gestützt auf Art. 129 Abs. 1 Bst. d des Bundesgesetzes über die direkte Bundessteuer vom 14. Dezember 1990 (DBG)[^104] erlassenen Bestimmungen gelten sinngemäss.
+- d) Arbeitgeber über alle notwendigen Angaben für die Veranlagung von Mitarbeiterbeteiligungen, welche ihren Angestellten eingeräumt wurden. Die vom Bundesrat gestützt auf Art. 129 Abs. 1 Bst. d des Bundesgesetzes über die direkte Bundessteuer vom 14. Dezember 1990 (DBG)[^105] erlassenen Bestimmungen gelten sinngemäss.
 
 <sup>2</sup> Den Steuerpflichtigen ist ein Doppel der Bescheinigung zuzustellen.
 
@@ -1560,7 +1563,7 @@ Die Gemeinden führen zuhanden der Veranlagungsbehörde ein Verzeichnis der mutm
 
 <sup>2</sup> Hat die steuerpflichtige Person trotz Mahnung ihre Verfahrenspflichten nicht erfüllt oder können die Steuerfaktoren mangels zuverlässiger Unterlagen nicht einwandfrei ermittelt werden, nimmt die Veranlagungsbehörde die Veranlagung nach pflichtgemässem Ermessen vor. Sie kann dabei insbesondere Erfahrungszahlen, Vermögensentwicklung und Lebensaufwand der steuerpflichtigen Person berücksichtigen.
 
-###### § 150[^105] b) Eröffnung
+###### § 150[^106] b) Eröffnung
 
 <sup>1</sup> Die Veranlagungsbehörde setzt in der Veranlagungsverfügung die Steuerfaktoren, die einfache Steuer und soweit notwendig die Steuerausscheidung fest. Steuerfaktoren sind das steuerbare Einkommen und Vermögen, der steuerbare Reingewinn und das für die Minimalsteuer massgebende Eigenkapital.
 
@@ -1674,7 +1677,7 @@ Die Veranlagungsbehörde stellt den nicht besteuerten Gewinn bei einer Ersatzbes
 
 <sup>4</sup> § 151 Abs. 4 gilt sinngemäss.
 
-###### § 167[^106] b) Entscheid
+###### § 167[^107] b) Entscheid
 
 <sup>1</sup> Die Beschwerdeinstanz ist bei ihrem Entscheid nicht an die Anträge der Parteien gebunden.
 
@@ -1682,7 +1685,7 @@ Die Veranlagungsbehörde stellt den nicht besteuerten Gewinn bei einer Ersatzbes
 
 <sup>3</sup> Der Beschwerdeinstanz stehen dieselben Befugnisse zu wie den Veranlagungsbehörden.
 
-###### § 168[^107] 2. Vor Bundesgericht
+###### § 168[^108] 2. Vor Bundesgericht
 
 Gegen den Entscheid des Verwaltungsgerichts können die Steuerpflichtigen, die Veranlagungsbehörde, die Eidgenössische Steuerverwaltung sowie im Quellensteuerverfahren die Schuldner der steuerbaren Leistung beim Bundesgericht Beschwerde in öffentlich-rechtlichen Angelegenheiten erheben.
 
@@ -1741,7 +1744,7 @@ Das Revisionsbegehren muss innert 90 Tagen nach Entdeckung des Revisionsgrundes,
 
 <sup>2</sup> Gegen die Berichtigung oder ihre Ablehnung können die gleichen Rechtsmittel wie gegen die Verfügung oder den Entscheid ergriffen werden.
 
-###### § 175[^108] 4. Nachsteuern – a) Ordentliche Nachsteuer
+###### § 175[^109] 4. Nachsteuern – a) Ordentliche Nachsteuer
 
 <sup>1</sup> Ergibt sich auf Grund von Tatsachen oder Beweismitteln, die der Steuerbehörde nicht bekannt waren, dass eine Veranlagung zu Unrecht unterblieben oder eine rechtskräftige Veranlagung unvollständig ist, oder ist eine unterbliebene oder unvollständige Veranlagung auf ein Verbrechen oder ein Vergehen gegen die Steuerbehörde zurückzuführen, wird die nicht erhobene Steuer samt Zins als Nachsteuer eingefordert.
 
@@ -1757,7 +1760,7 @@ Das Revisionsbegehren muss innert 90 Tagen nach Entdeckung des Revisionsgrundes,
 
 <sup>4</sup> Bei nichtperiodischen Steuern beginnen die Fristen im Zeitpunkt des Eintritts des steuerbaren Ereignisses.
 
-###### § 177[^109] c) Verfahren
+###### § 177[^110] c) Verfahren
 
 <sup>1</sup> Das Nachsteuerverfahren wird von der Veranlagungsbehörde durchgeführt.
 
@@ -1771,7 +1774,7 @@ Das Revisionsbegehren muss innert 90 Tagen nach Entdeckung des Revisionsgrundes,
 
 <sup>5</sup> Im Übrigen sind die Vorschriften über die Haftung, die Verfahrensgrundsätze, das Veranlagungs- und das Beschwerdeverfahren sinngemäss anwendbar.
 
-###### § 177a[^110] d) Vereinfachte Nachbesteuerung von Erben
+###### § 177a[^111] d) Vereinfachte Nachbesteuerung von Erben
 
 <sup>1</sup> Alle Erben haben unabhängig voneinander Anspruch auf eine vereinfachte Nachbesteuerung der vom Erblasser nicht versteuerten Bestandteile von Vermögen und Einkommen, wenn:
 
@@ -1805,7 +1808,7 @@ Das Revisionsbegehren muss innert 90 Tagen nach Entdeckung des Revisionsgrundes,
 
 <sup>2</sup> Zur Sicherung des Inventars können die Inventarbehörde oder die kantonale Steuerverwaltung die sofortige Siegelung vornehmen.
 
-###### § 181[^111] b) Mitwirkungspflichten
+###### § 181[^112] b) Mitwirkungspflichten
 
 <sup>1</sup> Die Erben, die gesetzlichen Vertreter von Erben, die Erbschaftsverwalter und die Willensvollstrecker sind verpflichtet:
 
@@ -1827,7 +1830,7 @@ Das Revisionsbegehren muss innert 90 Tagen nach Entdeckung des Revisionsgrundes,
 
 <sup>3</sup> Im Übrigen gelten die §§ 145 und 146 sinngemäss.
 
-###### § 183[^112] 4. Behörden
+###### § 183[^113] 4. Behörden
 
 <sup>1</sup> Für die Inventaraufnahme und Siegelung ist das Erbschaftsamt jenes Bezirkes zuständig, in dem die verstorbene Person ihren letzten steuerrechtlichen Wohnsitz oder Aufenthalt gehabt oder steuerbare Werte besessen hat. Die kantonale Steuerverwaltung erlässt die notwendigen Weisungen. Sie kann an der Inventaraufnahme teilnehmen.
 
@@ -1857,7 +1860,7 @@ Das Revisionsbegehren muss innert 90 Tagen nach Entdeckung des Revisionsgrundes,
 
 <sup>3</sup> Im Einspracheverfahren entscheidet der Präsident der kantonalen Steuerkommission, im Beschwerdeverfahren als Einzelrichter endgültig der Präsident des Verwaltungsgerichts oder ein vom Verwaltungsgericht bezeichneter Richter. Im Übrigen gelten die Bestimmungen über das Einsprache- und Beschwerdeverfahren sinngemäss.
 
-###### § 186[^113] cc) Schlussrechnung
+###### § 186[^114] cc) Schlussrechnung
 
 <sup>1</sup> Nach Vornahme der Veranlagung wird die Schlussrechnung eröffnet. Sie kann mit der Eröffnung der Veranlagung verbunden werden.
 
@@ -1889,7 +1892,7 @@ Der Regierungsrat regelt die Einzelheiten des Steuerbezugs. Insbesondere legt er
 
 Gegen Haftungsverfügungen im Sinne von § 125 Abs. 2 können die Betroffenen Einsprache nach § 151 und Beschwerde nach § 166 erheben.
 
-###### § 191[^114]
+###### § 191[^115]
 
 ###### § 192 g) Steuerrückerstattungen – aa) An in ungetrennter Ehe lebende Personen
 
@@ -1906,7 +1909,7 @@ Gegen Haftungsverfügungen im Sinne von § 125 Abs. 2 können die Betroffenen Ei
 - a) entweder mit provisorischen Rechnungen oder mit Schlussrechnungen zuhanden beider Eheleute
 - b) oder je zur Hälfte mit provisorischen Rechnungen oder mit Schlussrechnungen zuhanden jedes Eheteils.
 
-###### § 194[^115] 2. Steuererlass
+###### § 194[^116] 2. Steuererlass
 
 <sup>1</sup> Steuerpflichtigen, für die infolge einer Notlage die Bezahlung der Steuer, eines Zinses, einer Busse wegen Übertretung oder von Kosten eine grosse Härte bedeuten würde, können die geschuldeten Beträge ganz oder teilweise erlassen werden.
 
@@ -1949,9 +1952,9 @@ Gegen Haftungsverfügungen im Sinne von § 125 Abs. 2 können die Betroffenen Ei
 
 Vermittelt eine natürliche oder juristische Person, die in der Schweiz weder Wohnsitz noch Sitz oder die tatsächliche Verwaltung hat, ein im Kanton gelegenes Grundstück, kann die Bezugsbehörde von Erwerber- oder Veräussererseite verlangen, 3 Prozent der Kaufsumme als Sicherheit des für die Vermittlungstätigkeit geschuldeten Steuerbetrages zu hinterlegen.
 
-###### § 199[^116] 4. Steueraufteilung und -abrechnung unter den Gemeinwesen – a) Aufteilung
+###### § 199[^117] 4. Steueraufteilung und -abrechnung unter den Gemeinwesen – a) Aufteilung
 
-<sup>1</sup> Der Ertrag der Grundstückgewinnsteuer wird zu einem Viertel nach Massgabe des Gesetzes über den Finanzausgleich[^117] auf die Bezirke und Gemeinden verteilt.
+<sup>1</sup> Der Ertrag der Grundstückgewinnsteuer wird zu einem Viertel nach Massgabe des Gesetzes über den Finanzausgleich[^118] auf die Bezirke und Gemeinden verteilt.
 
 <sup>2</sup> Vom Bruttoertrag der Quellensteuern werden vorweg die Verwaltungskosten sowie die anrechenbaren Bundessteuern ausgeschieden. In den verbleibenden Betrag teilen sich die Gemeinwesen im Verhältnis der erhobenen Steuerfüsse.
 
@@ -1971,7 +1974,7 @@ Vermittelt eine natürliche oder juristische Person, die in der Schweiz weder Wo
 
 Wer einer Pflicht, die nach den Vorschriften dieses Gesetzes oder nach einer auf Grund dieses Gesetzes getroffenen Anordnung besteht, trotz Mahnung vorsätzlich oder fahrlässig nicht nachkommt, wird mit Busse bis zu 1000 Franken, in schweren Fällen oder im Wiederholungsfall bis zu 10 000 Franken bestraft.
 
-###### § 202[^118] 2. Steuerhinterziehung – a) Vollendete Steuerhinterziehung
+###### § 202[^119] 2. Steuerhinterziehung – a) Vollendete Steuerhinterziehung
 
 <sup>1</sup> Wer als steuerpflichtige Person vorsätzlich oder fahrlässig bewirkt, dass eine Veranlagung zu Unrecht unterbleibt oder dass eine rechtskräftige Veranlagung unvollständig ist, wer als zum Steuerabzug an der Quelle verpflichtete Person vorsätzlich oder fahrlässig einen Steuerabzug nicht oder nicht vollständig vornimmt, wer als steuerpflichtige oder als zum Steuerabzug an der Quelle verpflichtete Person vorsätzlich oder fahrlässig eine unrechtmässige Rückerstattung oder einen ungerechtfertigten Erlass erwirkt, wird mit Busse bestraft.
 
@@ -1991,7 +1994,7 @@ Wer einer Pflicht, die nach den Vorschriften dieses Gesetzes oder nach einer auf
 
 <sup>2</sup> Die Busse beträgt zwei Drittel der Busse, die bei vollendeter Steuerhinterziehung festzusetzen wäre.
 
-###### § 204[^119] c) Mitwirkung von Drittpersonen
+###### § 204[^120] c) Mitwirkung von Drittpersonen
 
 <sup>1</sup> Wer vorsätzlich zu einer Steuerhinterziehung anstiftet oder Hilfe leistet, wer vorsätzlich als Vertreter der steuerpflichtigen Person eine Steuerhinterziehung bewirkt oder an einer solchen mitwirkt, wird ohne Rücksicht auf die Strafbarkeit der steuerpflichtigen Person mit Busse bestraft.
 
@@ -2001,7 +2004,7 @@ Wer einer Pflicht, die nach den Vorschriften dieses Gesetzes oder nach einer auf
 
 <sup>4</sup> Zeigt sich eine Person nach Abs. 1 erstmals selbst an und sind die Voraussetzungen nach § 202 Abs. 3 Bst. a und b erfüllt, so wird von einer Strafverfolgung abgesehen und die Solidarhaftung entfällt.
 
-###### § 205[^120] d) Verheimlichung oder Beiseiteschaffung von Nachlasswerten im Inventarverfahren
+###### § 205[^121] d) Verheimlichung oder Beiseiteschaffung von Nachlasswerten im Inventarverfahren
 
 <sup>1</sup> Wer als Erbe, Erbenvertreter, Willensvollstrecker oder Drittperson Nachlasswerte trotz persönlicher Verpflichtung zur Bekanntgabe verheimlicht oder beiseite schafft in der Absicht, sie der Inventaraufnahme zu entziehen, wer zu einer solchen Handlung anstiftet oder dazu Hilfe leistet, wird mit Busse bestraft.
 
@@ -2014,7 +2017,7 @@ Wer einer Pflicht, die nach den Vorschriften dieses Gesetzes oder nach einer auf
 - a) die Widerhandlung keiner Steuerbehörde bekannt ist; und
 - b) die Person die Steuerbehörden bei der Berichtigung des Inventars vorbehaltlos unterstützt.
 
-###### § 206[^121]
+###### § 206[^122]
 
 ###### § 207 f) Steuerhinterziehung der verheirateten Person
 
@@ -2022,7 +2025,7 @@ Wer einer Pflicht, die nach den Vorschriften dieses Gesetzes oder nach einer auf
 
 <sup>2</sup> Das Unterschreiben der Steuererklärung vermag für sich allein bezüglich der Faktoren des andern Ehegatten keine Mitwirkung im Sinne von § 204 Abs. 1 zu begründen.
 
-###### § 208[^122] 3. Juristische Personen – a) Allgemeines
+###### § 208[^123] 3. Juristische Personen – a) Allgemeines
 
 <sup>1</sup> Werden mit Wirkung für eine juristische Person Verfahrenspflichten verletzt, Steuern hinterzogen oder zu hinterziehen versucht, wird die juristische Person gebüsst.
 
@@ -2032,7 +2035,7 @@ Wer einer Pflicht, die nach den Vorschriften dieses Gesetzes oder nach einer auf
 
 <sup>4</sup> Bei Körperschaften und Anstalten des ausländischen Rechts und bei ausländischen Personengesamtheiten ohne juristische Persönlichkeit gelten die Abs. 1 bis 3 sinngemäss.
 
-###### § 208a[^123] b) Selbstanzeige
+###### § 208a[^124] b) Selbstanzeige
 
 <sup>1</sup> Zeigt eine steuerpflichtige juristische Person erstmals eine in ihrem Geschäftsbetrieb begangene Steuerhinterziehung selbst an, so wird von einer Strafverfolgung abgesehen (straflose Selbstanzeige), wenn:
 
@@ -2043,7 +2046,7 @@ Wer einer Pflicht, die nach den Vorschriften dieses Gesetzes oder nach einer auf
 <sup>2</sup> Die straflose Selbstanzeige kann auch eingereicht werden:
 
 - a) nach einer Änderung der Firma oder einer Verlegung des Sitzes innerhalb der Schweiz;
-- b) nach einer Umwandlung nach den Artikeln 53-68 des Fusionsgesetzes vom 3. Oktober 2003 (FusG)[^124] durch die neue juristische Person für die vor der Umwandlung begangenen Steuerhinterziehungen;
+- b) nach einer Umwandlung nach den Artikeln 53-68 des Fusionsgesetzes vom 3. Oktober 2003 (FusG)[^125] durch die neue juristische Person für die vor der Umwandlung begangenen Steuerhinterziehungen;
 - c) nach einer Absorption (Art. 3 Abs. 1 Bst. a FusG) oder Abspaltung (Art. 29 Bst. b FusG) durch die weiterbestehende juristische Person für die vor der Absorption oder Abspaltung begangenen Steuerhinterziehungen.
 
 <sup>3</sup> Die straflose Selbstanzeige muss von den Organen oder Vertretern der juristischen Person eingereicht werden. Von einer Strafverfolgung gegen diese Organe oder Vertreter wird abgesehen und ihre Solidarhaftung entfällt.
@@ -2066,11 +2069,11 @@ Wer einer Pflicht, die nach den Vorschriften dieses Gesetzes oder nach einer auf
 
 <sup>3</sup> Die im Steuerstrafverfahren auferlegten Bussen und Kosten verjähren nach § 140.
 
-###### § 210[^125] 5. Strafverfahren – a) Untersuchung und Abschlussverfügung der Steuerbehörden – aa) Zuständigkeit
+###### § 210[^126] 5. Strafverfahren – a) Untersuchung und Abschlussverfügung der Steuerbehörden – aa) Zuständigkeit
 
 Zuständig für Untersuchung und Strafverfügung ist die kantonale Steuerverwaltung.
 
-###### § 211[^126] bb) Eröffnung des Verfahrens
+###### § 211[^127] bb) Eröffnung des Verfahrens
 
 <sup>1</sup> Die Einleitung des Strafverfahrens wegen Steuerhinterziehung wird der angeschuldigten Person unter Angabe von Verdachtsgründen schriftlich eröffnet. Es wird ihr Gelegenheit gegeben, sich zu der gegen sie erhobenen Anschuldigung zu äussern. Sie wird auf ihr Recht hingewiesen, die Aussage und ihre Mitwirkung zu verweigern.
 
@@ -2078,7 +2081,7 @@ Zuständig für Untersuchung und Strafverfügung ist die kantonale Steuerverwalt
 
 <sup>3</sup> Die kantonale Steuerverwaltung nimmt eingestellte Verfahren wieder auf, wenn neue Anhaltspunkte eine Täterschaft oder Schuld wahrscheinlich machen.
 
-###### § 212[^127] cc) Untersuchung
+###### § 212[^128] cc) Untersuchung
 
 <sup>1</sup> Die kantonale Steuerverwaltung untersucht den Sachverhalt. Sie kann die angeschuldigte Person oder Auskunftspersonen befragen, Zeugen einvernehmen und weitere Untersuchungshandlungen vornehmen.
 
@@ -2086,13 +2089,13 @@ Zuständig für Untersuchung und Strafverfügung ist die kantonale Steuerverwalt
 
 <sup>3</sup> Beweismittel aus einem Nachsteuerverfahren dürfen in einem Strafverfahren wegen Steuerhinterziehung nur dann verwendet werden, wenn sie weder unter Androhung einer Veranlagung nach pflichtgemässem Ermessen (§ 149 Abs. 2) mit Umkehr der Beweislast im Sinne von § 151 Abs. 3 noch unter Androhung einer Busse wegen Verletzung von Verfahrenspflichten (§ 201) beschafft wurden.
 
-###### § 213[^128] dd) Abschluss der Untersuchung durch Einstellung oder Strafverfügung
+###### § 213[^129] dd) Abschluss der Untersuchung durch Einstellung oder Strafverfügung
 
 <sup>1</sup> Nach Abschluss der Untersuchung wird das Strafverfahren eingestellt oder eine Strafverfügung erlassen.
 
 <sup>2</sup> Bei Einstellung des Verfahrens werden der betroffenen Person die Kosten ganz oder teilweise überbunden, soweit sie das Verfahren durch eine schuldhafte und erhebliche Verletzung von Rechtspflichten verursacht hat.
 
-###### § 214[^129] ee) Abschlussverfügung
+###### § 214[^130] ee) Abschlussverfügung
 
 <sup>1</sup> Die Einstellungs- oder Strafverfügung ist schriftlich und mit kurzer Begründung mitzuteilen.
 
@@ -2154,11 +2157,11 @@ Zuständig für Untersuchung und Strafverfügung ist die kantonale Steuerverwalt
 
 <sup>3</sup> Ist die angeklagte Person der deutschen Sprache nicht mächtig, sorgt das Gericht nötigenfalls für angemessene Übersetzung.
 
-###### § 222[^130] gg) Verweisung auf die Schweizerische Strafprozessordnung und das Beschwerdeverfahren
+###### § 222[^131] gg) Verweisung auf die Schweizerische Strafprozessordnung und das Beschwerdeverfahren
 
 Soweit dieses Gesetz oder dessen Ausführungsbestimmungen nichts anderes vorschreiben, gelten hinsichtlich Vorbereitung und Durchführung der Hauptverhandlung die Bestimmungen der Schweizerischen Strafprozessordnung und im Übrigen die Bestimmungen über das Beschwerdeverfahren vor Verwaltungsgericht sinngemäss.
 
-###### § 223[^131] d) Beschwerde an das Bundesgericht
+###### § 223[^132] d) Beschwerde an das Bundesgericht
 
 Gegen das Urteil des Verwaltungsgerichts können die verurteilte Person, die kantonale und die Eidgenössische Steuerverwaltung beim Bundesgericht Beschwerde in öffentlich-rechtlichen Angelegenheiten erheben.
 
@@ -2172,7 +2175,7 @@ Die Bestimmungen über den Steuerbezug gelten sinngemäss.
 
 ## B. Steuervergehen
 
-###### § 226[^132] 1. Steuerbetrug
+###### § 226[^133] 1. Steuerbetrug
 
 <sup>1</sup> Wer zum Zweck der Steuerhinterziehung im Sinne von §§ 202 bis 204 gefälschte, verfälschte oder inhaltlich unwahre Urkunden wie Geschäftsbücher, Bilanzen, Erfolgsrechnungen oder Lohnausweise und andere Bescheinigungen von Drittpersonen zur Täuschung gebraucht, wird mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe bestraft.
 
@@ -2180,7 +2183,7 @@ Die Bestimmungen über den Steuerbezug gelten sinngemäss.
 
 <sup>3</sup> Liegt eine straflose Selbstanzeige einer steuerpflichtigen Person (§§ 202 Abs. 3; 208a Abs. 1) oder einer mitwirkenden Drittperson (§§ 204 Abs. 4; 208a Abs. 3 und 4) vor, so wird bei ihr auch für alle anderen Straftaten, die sie zum Zweck dieser Steuerhinterziehung begangen hat, von einer Strafverfolgung abgesehen.
 
-###### § 227[^133] 2. Veruntreuung von Quellensteuern
+###### § 227[^134] 2. Veruntreuung von Quellensteuern
 
 <sup>1</sup> Wer zum Steuerabzug an der Quelle verpflichtet ist und abgezogene Steuern zu eigenem oder fremdem Nutzen verwendet, wird mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe bestraft.
 
@@ -2194,7 +2197,7 @@ Die Bestimmungen über den Steuerbezug gelten sinngemäss.
 
 <sup>2</sup> Die Verjährung wird durch jede Strafverfolgungshandlung gegenüber dem Täter, dem Anstifter oder dem Gehilfen unterbrochen. Die Unterbrechung wirkt gegen über allen Beteiligten. Mit jeder Unterbrechung beginnt die Verjährungsfrist neu zu laufen; sie kann aber insgesamt nicht um mehr als fünf Jahre hinausgeschoben werden.
 
-###### § 229[^134] 4. Verfahren
+###### § 229[^135] 4. Verfahren
 
 <sup>1</sup> Das Verfahren richtet sich nach dem Justizgesetz und der Schweizerischen Strafprozessordnung.
 
@@ -2204,7 +2207,7 @@ Die Bestimmungen über den Steuerbezug gelten sinngemäss.
 
 ## A. Besondere Zuständigkeitsvorschriften
 
-###### § 230[^135]
+###### § 230[^136]
 
 ###### § 231 2. Vollzug von Bundessteuerrecht
 
@@ -2218,7 +2221,7 @@ Der Regierungsrat ist ermächtigt, von Spielbanken (Kursälen) für die Zeit ab 
 
 ###### § 233
 
-Mit dem Inkrafttreten dieses Gesetzes wird das Gesetz über die Krisenbekämpfung und Arbeitsbeschaffung vom 12. März 1952[^136] aufgehoben.
+Mit dem Inkrafttreten dieses Gesetzes wird das Gesetz über die Krisenbekämpfung und Arbeitsbeschaffung vom 12. März 1952[^137] aufgehoben.
 
 ## C. Übergangsbestimmungen
 
@@ -2316,7 +2319,7 @@ Die Grundstückgewinnsteuer nach neuem Recht wird für alle Veräusserungen erho
 
 <sup>4</sup> Ist keine Verrechnung nach Abs. 1 vorzunehmen, richtet sich der Gesamtgewinn aus den im Jahr 2000 erfolgten Veräusserungen nach dem bis 31. Dezember 2000 dauernden verkürzten Verrechnungszeitraum.
 
-###### § 249[^137] 6. Organisation und Verfahren
+###### § 249[^138] 6. Organisation und Verfahren
 
 <sup>1</sup> Steuern nach dem Steuergesetz vom 28. Oktober 1958 werden nach bisherigem Recht festgesetzt und bezogen. Ausschliesslich neues Recht gilt hinsichtlich Haftungsverfügungen (§ 125 Abs. 2), Erlass (§§ 125 Abs. 3 und 194), Geheimhaltungspflicht (§ 130), Akteneinsicht (§ 134), Gerichtsferien (§ 138 Abs. 1 Satz 2), Sicherstellung (§ 195) und Arrest (§ 196).
 
@@ -2332,7 +2335,7 @@ Die Grundstückgewinnsteuer nach neuem Recht wird für alle Veräusserungen erho
 
 <sup>3</sup> Nachsteuer- und Steuerstraftatbestände verjähren nach neuem Recht, wenn die Verjährung bei Inkrafttreten dieses Gesetzes nach bisherigem Recht noch nicht eingetreten ist.
 
-###### § 250a[^138] 8. Teilrevision 2005
+###### § 250a[^139] 8. Teilrevision 2005
 
 <sup>1</sup> Die geänderten Bestimmungen finden erstmals auf die im Kalenderjahr 2007 zu Ende gehende Steuerperiode Anwendung. Vorbehalten bleiben Abs. 2 und 3.
 
@@ -2340,7 +2343,7 @@ Die Grundstückgewinnsteuer nach neuem Recht wird für alle Veräusserungen erho
 
 <sup>3</sup> Umstrukturierungen und Ersatzbeschaffungen, die nach Inkrafttreten der §§ 20, 67, 68 Abs. 1a, 107 Bst. d bis f sowie 108 Abs. 1 Bst. c stattfinden, richten sich nach neuem Recht.
 
-###### § 250b[^139] 9. Teilrevision 2009
+###### § 250b[^140] 9. Teilrevision 2009
 
 <sup>1</sup> Die geänderten Bestimmungen finden erstmals auf die im Kalenderjahr 2010 zu Ende gehende Steuerperiode Anwendung. Vorbehalten bleiben die Abs. 2 bis 4.
 
@@ -2350,7 +2353,7 @@ Die Grundstückgewinnsteuer nach neuem Recht wird für alle Veräusserungen erho
 
 <sup>4</sup> Die Bestimmungen über die straflose Selbstanzeige (§§ 202 Abs. 3, 204 Abs. 4, 205 Abs. 4, 208a Abs. 1-4, 226 Abs. 3, 227 Abs. 3) gelten ab 1. Januar 2010 auch für bereits früher eingereichte und noch nicht rechtskräftig beurteilte Selbstanzeigen.
 
-###### § 250c[^140] 10. Teilrevision 2014
+###### § 250c[^141] 10. Teilrevision 2014
 
 <sup>1</sup> Die geänderten Bestimmungen finden erstmals auf die im Kalenderjahr 2015 zu Ende gehende Steuerperiode Anwendung.
 
@@ -2362,29 +2365,29 @@ Die Grundstückgewinnsteuer nach neuem Recht wird für alle Veräusserungen erho
 
 <sup>5</sup> § 167 Abs. 1 und 2 finden auf alle verwaltungsgerichtlichen Verfahren Anwendung, die bei Inkrafttreten dieser Bestimmungen hängig sind.
 
-###### § 250d[^141] 11. Teilrevision zur Finanzierung des Bahninfrastrukturfonds
+###### § 250d[^142] 11. Teilrevision zur Finanzierung des Bahninfrastrukturfonds
 
 Die geänderten Bestimmungen finden erstmals auf die Steuerperiode 2017 Anwendung.
 
 ## D. Änderung bisherigen Rechts
 
-###### § 251[^142] Steuergesetz
+###### § 251[^143] Steuergesetz
 
 § 36 Abs. 2a in der Fassung vom 23. November 2005 findet in der Steuerperiode 2010 zusätzlich Anwendung auf Dividenden aus Genossenschaften. Es gelten die gleichen Voraussetzungen wie für Dividenden aus Kapitalgesellschaften.
 
-###### § 252 – 258[^143]
+###### § 252 – 258[^144]
 
-## E. Referendum, Publikation, Inkrafttreten[^144]
+## E. Referendum, Publikation, Inkrafttreten[^145]
 
-###### § 259[^145]
+###### § 259[^146]
 
 <sup>1</sup> Dieses Gesetz unterliegt dem Referendum gemäss §§ 34 oder 35 der Kantonsverfassung.
 
 <sup>2</sup> Es wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 
-<sup>3</sup> Es tritt nach Annahme in der Volksabstimmung am 1. Januar 2001 in Kraft.[^146] Der Regierungsrat wird mit dem Vollzug beauftragt.
+<sup>3</sup> Es tritt nach Annahme in der Volksabstimmung am 1. Januar 2001 in Kraft.[^147] Der Regierungsrat wird mit dem Vollzug beauftragt.
 
-[^1]: GS 19-492 mit Änderungen vom 7. Februar 2001 (Finanzausgleichsgesetz, GS 20-43), vom 23. November 2005 (GS 21-40), vom 15. Februar 2006 (Rechtspflegeerlasse, GS 21-61d), vom 24. Oktober 2007 (VRP, GS 21-148b), vom 18. März 2009 (GS 22-61), vom 18. November 2009 (Justizverordnung, GS 22-82p) vom 14. September 2011 (Einführungsgesetz zum schweizerischen Zivilgesetzbuch, GS 23-14c), vom 12. Dezember 2012 (Verordnung über den Feuerschutz, GS 23-61b), vom 25. September 2013 (KRB Anpassung an neue Kantonsverfassung, GS 23-80f), vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97), vom 21. Mai 2014 (GS 24-8) und vom 30. Juni 2016 (KRB über die Förderung und Finanzierung des öffentlichen Verkehrs, GS 24-77b).
+[^1]: GS 19-492 mit Änderungen vom 7. Februar 2001 (Finanzausgleichsgesetz, GS 20-43), vom 23. November 2005 (GS 21-40), vom 15. Februar 2006 (Rechtspflegeerlasse, GS 21-61d), vom 24. Oktober 2007 (VRP, GS 21-148b), vom 18. März 2009 (GS 22-61), vom 18. November 2009 (Justizverordnung, GS 22-82p) vom 14. September 2011 (Einführungsgesetz zum schweizerischen Zivilgesetzbuch, GS 23-14c), vom 12. Dezember 2012 (Verordnung über den Feuerschutz, GS 23-61b), vom 25. September 2013 (KRB Anpassung an neue Kantonsverfassung, GS 23-80f), vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97), vom 21. Mai 2014 (GS 24-8), vom 30. Juni 2016 (KRB über die Förderung und Finanzierung des öffentlichen Verkehrs, GS 24-77b), vom 25. Oktober 2017 (GOG, GS 25-10c) und vom 14. März 2018 (PBG, GS 25-23a).
 [^2]: Angenommen in der Volksabstimmung vom 24. September 2000 mit 30 569 Ja gegen 6972 Nein (Abl 2000 1529). Die Änderung vom 23. November 2005 wurde in der Volksabstimmung vom 12. Februar 2006 mit 22 251 Ja gegen 10 783 Nein angenommen (Abl 2006 275). Die Änderung vom 18. März 2009 wurde in der Volksabstimmung vom 17. Mai 2009 mit 24 452 Ja gegen 11 595 Nein angenommen (Abl 2009 1140). Die Änderung vom 21. Mai 2014 wurde in der Volksabstimmung vom 28. September 2014 mit 26 921 Ja gegen 18 531 Nein angenommen (Abl 2014 2228).
 [^3]: Abs. 1 Bst. b in der Fassung vom 18. März 2009.
 [^4]: Abs. 2 und 3 in der Fassung vom 18. März 2009.
@@ -2475,58 +2478,59 @@ Die geänderten Bestimmungen finden erstmals auf die Steuerperiode 2017 Anwendun
 [^89]: Bst. d in der Fassung vom und Bst. e und f aufgehoben am 23. November 2005.
 [^90]: Abs. 1 Bst. c neu eingefügt am 23. November 2005.
 [^91]: Bst. d in der Fassung vom 18. März 2009.
-[^92]: Abs. 1 Bst. f und Abs. 1a neu eingefügt am 18. März 2009.
-[^93]: Abs. 4 in der Fassung vom 18. März 2009.
-[^94]: Abs. 2 in der Fassung vom 21. Mai 2014.
-[^95]: Abs. 2 in der Fassung vom 23. November 2005.
-[^96]: Abs. 2 in der Fassung vom und Abs. 3 aufgehoben am 24. Oktober 2007.
-[^97]: Abs. 1 Bst. b in der Fassung vom 23. November 2005.
-[^98]: Abs. 3 am 23. November 2005 aufgehoben.
-[^99]: Abs. 1 in der Fassung vom und Abs. 2 neu eingefügt am 23. November 2005.
-[^100]: Abs. 1 und 3 in der Fassung vom 23. November 2005.
-[^101]: Abs. 3 in der Fassung vom 23. November 2005.
-[^102]: Abs. 3 in der Fassung vom 23. November 2005; Abs. 3 Satz 2 in der Fassung vom 21. Mai 2014.
-[^103]: Abs. 3 in der Fassung vom 18. März 2009; Abs. 1 Bst. d neu eingefügt am 21. Mai 2014.
-[^104]: SR 642.11.
-[^105]: Abs. 1 in der Fassung vom 18. März 2009.
-[^106]: Fassung vom 21. Mai 2014.
-[^107]: Fassung vom 18. März 2009.
-[^108]: Überschrift in der Fassung vom 18. März 2009.
-[^109]: Abs. 2a neu eingefügt am 18. März 2009.
-[^110]: Neu eingefügt am 18. März 2009.
-[^111]: Abs. 4 in der Fassung vom 14. September 2011.
-[^112]: Abs. 1 und 2 in der Fassung vom 14. September 2011.
-[^113]: Abs. 3 in der Fassung vom 23. November 2005.
-[^114]: Aufgehoben am 21. Mai 2014.
-[^115]: Abs. 1 in der Fassung vom 23. November 2005 und Abs. 2, 3, 4 (neu) und 5 (neu) in der Fassung vom 24. Oktober 2007.
-[^116]: Abs. 1 in der Fassung vom 21. Mai 2014.
-[^117]: SRSZ 154.100.
-[^118]: Abs. 3 und 4 (neu) in der Fassung vom 18. März 2009.
-[^119]: Abs. 4 neu eingefügt am 18. März 2009.
+[^92]: Abs. 1 Bst. f und Abs. 1a neu eingefügt am 18. März 2009; Abs. 1 Bst. g neu eingefügt am 14. März 2018.
+[^93]: SRSZ 400.100.
+[^94]: Abs. 4 in der Fassung vom 18. März 2009.
+[^95]: Abs. 2 in der Fassung vom 21. Mai 2014.
+[^96]: Abs. 2 in der Fassung vom 23. November 2005.
+[^97]: Abs. 2 in der Fassung vom 24. Oktober 2007; Abs. 3 neu eingefügt am 25. Oktober 2017.
+[^98]: Abs. 1 Bst. b in der Fassung vom 23. November 2005.
+[^99]: Abs. 3 am 23. November 2005 aufgehoben.
+[^100]: Abs. 1 in der Fassung vom und Abs. 2 neu eingefügt am 23. November 2005.
+[^101]: Abs. 1 und 3 in der Fassung vom 23. November 2005.
+[^102]: Abs. 3 in der Fassung vom 23. November 2005.
+[^103]: Abs. 3 in der Fassung vom 23. November 2005; Abs. 3 Satz 2 in der Fassung vom 21. Mai 2014.
+[^104]: Abs. 3 in der Fassung vom 18. März 2009; Abs. 1 Bst. d neu eingefügt am 21. Mai 2014.
+[^105]: SR 642.11.
+[^106]: Abs. 1 in der Fassung vom 18. März 2009.
+[^107]: Fassung vom 21. Mai 2014.
+[^108]: Fassung vom 18. März 2009.
+[^109]: Überschrift in der Fassung vom 18. März 2009.
+[^110]: Abs. 2a neu eingefügt am 18. März 2009.
+[^111]: Neu eingefügt am 18. März 2009.
+[^112]: Abs. 4 in der Fassung vom 14. September 2011.
+[^113]: Abs. 1 und 2 in der Fassung vom 14. September 2011.
+[^114]: Abs. 3 in der Fassung vom 23. November 2005.
+[^115]: Aufgehoben am 21. Mai 2014.
+[^116]: Abs. 1 in der Fassung vom 23. November 2005 und Abs. 2, 3, 4 (neu) und 5 (neu) in der Fassung vom 24. Oktober 2007.
+[^117]: Abs. 1 in der Fassung vom 21. Mai 2014.
+[^118]: SRSZ 154.100.
+[^119]: Abs. 3 und 4 (neu) in der Fassung vom 18. März 2009.
 [^120]: Abs. 4 neu eingefügt am 18. März 2009.
-[^121]: Aufgehoben am 23. November 2005.
-[^122]: Überschrift in der Fassung vom 18. März 2009.
-[^123]: Neu eingefügt am 18. März 2009.
-[^124]: SR 221.301
-[^125]: Überschrift in der Fassung vom 18. März 2009.
-[^126]: Abs. 1 in der Fassung vom 18. März 2009.
-[^127]: Abs. 3 neu eingefügt am 18. März 2009.
-[^128]: Abs. 3 aufgehoben am 18. März 2009.
-[^129]: Überschrift und Abs. 3 in der Fassung vom 18. März 2009.
-[^130]: Fassung vom 18. November 2009.
-[^131]: Fassung vom 18. März 2009.
-[^132]: Abs. 1 in der Fassung vom 15. Februar 2006; Abs. 3 neu eingefügt am 18. März 2009.
+[^121]: Abs. 4 neu eingefügt am 18. März 2009.
+[^122]: Aufgehoben am 23. November 2005.
+[^123]: Überschrift in der Fassung vom 18. März 2009.
+[^124]: Neu eingefügt am 18. März 2009.
+[^125]: SR 221.301
+[^126]: Überschrift in der Fassung vom 18. März 2009.
+[^127]: Abs. 1 in der Fassung vom 18. März 2009.
+[^128]: Abs. 3 neu eingefügt am 18. März 2009.
+[^129]: Abs. 3 aufgehoben am 18. März 2009.
+[^130]: Überschrift und Abs. 3 in der Fassung vom 18. März 2009.
+[^131]: Fassung vom 18. November 2009.
+[^132]: Fassung vom 18. März 2009.
 [^133]: Abs. 1 in der Fassung vom 15. Februar 2006; Abs. 3 neu eingefügt am 18. März 2009.
-[^134]: Abs. 1 in der Fassung vom 18. November 2009 und Abs. 2 in der Fassung vom 18. März 2009.
-[^135]: Aufgehoben am 25. September 2013.
-[^136]: GS 13-399.
-[^137]: Abs. 3 in der Fassung vom 18. März 2009.
-[^138]: Neu eingefügt am 23. November 2005.
-[^139]: Neu eingefügt am 18. März 2009; Abs. 2 in der Fassung vom 21. Mai 2014.
-[^140]: Neu eingefügt am 21. Mai 2014.
-[^141]: Neu eingefügt am 30. Juni 2016.
-[^142]: Fassung vom 18. März 2009.
-[^143]: Aufgehoben am 23. November 2005.
-[^144]: Gliederungstitel in der Fassung vom 17. Dezember 2013.
-[^145]: Abs. 1, 2 und 3 Satz 2 in der Fassung vom 17. Dezember 2013.
-[^146]: Änderungen vom 7. Februar 2001 am 1. Januar 2002 (Abl 2001 970); vom 23. November 2005, §§ 20, 67, 68 Abs. 1a, 107 Bst. d - f und 108 Abs. 1 Bst. c am 1. März 2006 und die übrigen Bestimmungen am 1. Januar 2007 (Abl 2005 1937 bzw. Abl 2006 275); vom 15. Februar 2006 am 1. Januar 2007 (Abl 2006 2090), vom 24. Oktober 2007 am 1. Januar 2009 (Abl 2008 2697), vom 18. März 2009 teilweise am 1. Januar 2010 und die §§ 20a, 21 Abs. 3, 30 Abs. 1, 35 Abs. 1 Bst. e, 36 Abs. 3, 39b, 64 Abs. 1 Bst. e, 68 Abs. 1 und 1a, 74 Abs. 1 und 5 Bst. b sowie die Aufhebung von § 36 Abs. 2a am 1. Januar 2011 (Abl 2009 706 und Abl 2009 2934), vom 18. November 2009 am 1. Januar 2011 (Abl 2010 1508), vom 14. September 2011 am 1. Januar 2013 (Abl 2012 2962), vom 12. Dezember 2012 am 1. Januar 2013 (Abl 2013 813), vom 25. September 2013 am 1. Januar 2014 (Abl 2013 2851), vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974), vom 21. Mai 2014 am 1. Januar 2015 (Abl 2014 1266) und vom 30. Juni 2016 am 1. Januar 2017 (Abl 2016 2674) in Kraft getreten.
+[^134]: Abs. 1 in der Fassung vom 15. Februar 2006; Abs. 3 neu eingefügt am 18. März 2009.
+[^135]: Abs. 1 in der Fassung vom 18. November 2009 und Abs. 2 in der Fassung vom 18. März 2009.
+[^136]: Aufgehoben am 25. September 2013.
+[^137]: GS 13-399.
+[^138]: Abs. 3 in der Fassung vom 18. März 2009.
+[^139]: Neu eingefügt am 23. November 2005.
+[^140]: Neu eingefügt am 18. März 2009; Abs. 2 in der Fassung vom 21. Mai 2014.
+[^141]: Neu eingefügt am 21. Mai 2014.
+[^142]: Neu eingefügt am 30. Juni 2016.
+[^143]: Fassung vom 18. März 2009.
+[^144]: Aufgehoben am 23. November 2005.
+[^145]: Gliederungstitel in der Fassung vom 17. Dezember 2013.
+[^146]: Abs. 1, 2 und 3 Satz 2 in der Fassung vom 17. Dezember 2013.
+[^147]: Änderungen vom 7. Februar 2001 am 1. Januar 2002 (Abl 2001 970); vom 23. November 2005, §§ 20, 67, 68 Abs. 1a, 107 Bst. d - f und 108 Abs. 1 Bst. c am 1. März 2006 und die übrigen Bestimmungen am 1. Januar 2007 (Abl 2005 1937 bzw. Abl 2006 275); vom 15. Februar 2006 am 1. Januar 2007 (Abl 2006 2090), vom 24. Oktober 2007 am 1. Januar 2009 (Abl 2008 2697), vom 18. März 2009 teilweise am 1. Januar 2010 und die §§ 20a, 21 Abs. 3, 30 Abs. 1, 35 Abs. 1 Bst. e, 36 Abs. 3, 39b, 64 Abs. 1 Bst. e, 68 Abs. 1 und 1a, 74 Abs. 1 und 5 Bst. b sowie die Aufhebung von § 36 Abs. 2a am 1. Januar 2011 (Abl 2009 706 und Abl 2009 2934), vom 18. November 2009 am 1. Januar 2011 (Abl 2010 1508), vom 14. September 2011 am 1. Januar 2013 (Abl 2012 2962), vom 12. Dezember 2012 am 1. Januar 2013 (Abl 2013 813), vom 25. September 2013 am 1. Januar 2014 (Abl 2013 2851), vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974), vom 21. Mai 2014 am 1. Januar 2015 (Abl 2014 1266), vom 30. Juni 2016 am 1. Januar 2017 (Abl 2016 2674), vom 25. Oktober 2017 am 1. Juli 2018 (Abl 2018 498) und vom 14. März 2018 am 1. Juli 2018 (Abl 2018 1491) in Kraft getreten.
