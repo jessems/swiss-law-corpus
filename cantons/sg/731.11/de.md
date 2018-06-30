@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "731.11"
 title: "Verordnung zum Planungs- und Baugesetz"
 lang: "de"
-version: "2017-10-01"
-source: "https://www.lexfind.ch/tolv/74191/de"
+version: "2018-07-01"
+source: "https://www.lexfind.ch/tolv/74193/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14688"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Gesetzessammlung des Kantons St.Gallen
 
 Verordnung
 zum Planungs- und Baugesetz
-vom 27. Juni 2017 (Stand 1. Oktober 2017)
+vom 27. Juni 2017 (Stand 1. Juli 2018)
 
 Die Regierung des Kantons St.Gallen
 erlässt
@@ -50,7 +50,8 @@ Die öffentliche Auflage findet in den betroffenen Gemeinden statt.
 
 Art. 3
 
-Kommunale Richt- und Nutzungsplanung (Art. 6, 35 und 38 PBG)
+Kommunale Richt- und Nutzungsplanung (Art. 6, 25, 35 und 38
+PBG)*
 
 Das Amt für Raumentwicklung und Geoinformation ist zuständig für:
 a) die Stellungnahme zu kommunalen Richtplänen;
@@ -70,6 +71,10 @@ c)
 
 die Vorprüfung und Genehmigung von kommunalen Nutzungsplänen.
 
+Die Regierung setzt für die Beurteilung der städtebaulichen und architektonischen Qualität von Sondernutzungsplänen eine beratende Fachkommission ein.
+Sie regelt deren Organisation und Aufgaben in einem Reglement.*
+2
+
 3. Mehrwertabgabe
 Art. 4
 
@@ -84,8 +89,8 @@ Amt für Raumentwicklung und Geoinformation.
 
 Art. 5
 
-Kantonsbeiträge aus der Spezialfinanzierung Mehrwertabgabe (Art. 64
-PBG)
+Kantonsbeiträge aus der Spezialfinanzierung Mehrwertabgabe (Art.
+64 PBG)
 
 Das Baudepartement entscheidet auf Antrag der politischen Gemeinde oder von
 Amtes wegen über die Ausrichtung von Kantonsbeiträgen aus der kantonalen
@@ -175,7 +180,9 @@ Art. 13
 Verfahren bei Bauvorhaben im Bereich von archäologischen
 Denkmälern (Art. 125 ff. PBG)
 
-Bei Bauvorhaben im Bereich von archäologischen Denkmälern vereinbaren Bauherrschaft und Amt für Kultur vor Baubeginn das Vorgehen in Bezug auf die wissenschaftlichen Untersuchungen und die Sicherungsmassnahmen sowie die Fristen.
+Bei Bauvorhaben im Bereich von archäologischen Denkmälern vereinbaren Bauherrschaft und Amt für Kultur vor Baubeginn das Vorgehen in Bezug auf die
+wissenschaftlichen Untersuchungen und die Sicherungsmassnahmen sowie die
+Fristen.
 1
 
 2
@@ -192,7 +199,8 @@ SR 702.1.
 Art. 14
 
 Kostenbeteiligung der politischen Gemeinde an der Sicherung und
-Untersuchung von archäologischen Denkmälern (Art. 125 Abs. 3 PBG)
+Untersuchung von archäologischen Denkmälern (Art. 125 Abs. 3
+PBG)
 
 Als grössere Bauvorhaben gelten solche mit Baukosten von wenigstens 2 Mio.
 Franken.
@@ -201,7 +209,8 @@ Franken.
 Die Kostenbeteiligung erstreckt sich auf die Kosten der wissenschaftlichen Untersuchung, der Dokumentation und der Konservierung der Objekte.
 2
 
-Die Höhe der Kostenbeteiligung bestimmt sich nach dem Verhältnis der Aufwendungen zu den Gesamtkosten des Bauvorhabens und dem nachgewiesenen Aufwand zur Schonung des Denkmals.
+Die Höhe der Kostenbeteiligung bestimmt sich nach dem Verhältnis der Aufwendungen zu den Gesamtkosten des Bauvorhabens und dem nachgewiesenen
+Aufwand zur Schonung des Denkmals.
 3
 
 Können sich das Amt für Kultur und die politische Gemeinde nicht über die
@@ -250,11 +259,12 @@ Art. 18
 Ausnahmen (Art. 131 PBG)
 
 Keine Entscheidfristen gelten für:
-a) Verfahren zur Verleihung von Wassernutzungsrechten nach Art. 13 des Gesetzes über die Gewässernutzung vom 5. Dezember 1960 4, ausgenommen zur Errichtung von Wärmepumpen nach Art. 13 Abs. 1 Ziff. 3 GNG;
+a) Verfahren zur Verleihung von Wassernutzungsrechten nach Art. 13 des Gesetzes über die Gewässernutzung vom 5. Dezember 1960 4, ausgenommen zur
+Errichtung von Wärmepumpen nach Art. 13 Abs. 1 Ziff. 3 GNG;
 b) Verfahren zur Bewilligung von Hafenanlagen nach Art. 9 GNG;
 c) Konzessionsverfahren nach dem Gesetz über den Bergbau vom 7. April 1919 5;
-d) Einspracheverfahren nach dem Strassengesetz vom 12. Juni 19886;
-e) Einspracheverfahren nach dem Wasserbaugesetz vom 17. Mai 20097.
+d) Einspracheverfahren nach dem Strassengesetz vom 12. Juni 1988 6;
+e) Einspracheverfahren nach dem Wasserbaugesetz vom 17. Mai 2009 7.
 1
 
 Art. 19
@@ -278,7 +288,8 @@ Die federführende kantonale Stelle ist in Anhang 2 dieses Erlasses bezeichnet.
 Kommen mehrere kantonale Stellen für die Federführung in Betracht und können sich diese nicht einigen, bezeichnet die Generalsekretärin oder der Generalsekretär des Baudepartementes die federführende Stelle.
 2
 
-In offensichtlichen Fällen kann die federführende kantonale Stelle das Gesuch gestützt auf Art. 132 Abs. 1 Bst. b PBG ohne Konsultation der übrigen Fachstellen abweisen.
+In offensichtlichen Fällen kann die federführende kantonale Stelle das Gesuch gestützt auf Art. 132 Abs. 1 Bst. b PBG ohne Konsultation der übrigen Fachstellen
+abweisen.
 3
 
 3. Baubewilligungsverfahren
@@ -345,8 +356,7 @@ Art. 24
 Baukontrolle (Art. 150 Abs. 2 PBG)
 
 Die Baubehörde ist berechtigt, jederzeit auf Baustellen oder in bestehenden Bauten und Anlagen Kontrollen durchzuführen und die dafür erforderlichen Angaben
-und Unterlagen einzufordern. Kontrollen in bewohnten Räumen gegen den Willen
-der Bewohnerinnen und Bewohner erfolgen aufgrund einer anfechtbaren Verfügung des Rates der politischen Gemeinde.
+und Unterlagen einzufordern. Kontrollen in bewohnten Räumen gegen den Willen der Bewohnerinnen und Bewohner erfolgen aufgrund einer anfechtbaren Verfügung des Rates der politischen Gemeinde.
 1
 
 Die politischen Gemeinden können die Bauherrschaft zur Selbstdeklaration verpflichten. Sie verwenden dafür das Selbstdeklarationsformular des Baudepartementes.
@@ -367,30 +377,54 @@ Plänen vor der Ausführung und lässt die Abweichungen bewilligen.
 * Änderungstabelle - Nach Bestimmung
 Bestimmung
 Erlass
+Art. 3
 
 Änderungstyp
 Grunderlass
+Artikeltitel geändert
+eingefügt
+
+Art. 3, Abs. 2
 
 nGS-Fundstelle
 2017-050
+2018-055
 
 Erlassdatum Vollzugsbeginn
 27.06.2017
 01.10.2017
+03.07.2018
+01.07.2018
+
+2018-055
+
+03.07.2018
+
+01.07.2018
 
 * Änderungstabelle - Nach Erlassdatum
-Erlassdatum Vollzugsbeginn
+Erlassdatum Vollzugsbeginn Bestimmung
 27.06.2017
 01.10.2017
-
-Bestimmung
 Erlass
+03.07.2018
+01.07.2018
+Art. 3
+03.07.2018
+
+01.07.2018
+
+Art. 3, Abs. 2
 
 Änderungstyp
 Grunderlass
+Artikeltitel geändert
+eingefügt
 
 nGS-Fundstelle
 2017-050
+2018-055
+2018-055
 
 7
 
