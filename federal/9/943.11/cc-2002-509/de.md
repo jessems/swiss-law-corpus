@@ -4,8 +4,8 @@ sr: "943.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/509"
 title: "Verordnung vom 4. September 2002 über das Gewerbe der Reisenden (RGV)"
 lang: "de"
-version: "2014-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/509/20140801/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-509-20140801-de-pdf-a.pdf"
+version: "2018-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/509/20180701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-509-20180701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,14 +14,15 @@ Verordnung
 
 943.11
 
-vom 4. September 2002 (Stand am 1. August 2014)
+(RGV)1
+vom 4. September 2002 (Stand am 1. Juli 2018)
 
 Der Schweizerische Bundesrat,
-gestützt auf das Bundesgesetz vom 23. März 20011 über das Gewerbe der
+gestützt auf das Bundesgesetz vom 23. März 20012 über das Gewerbe der
 Reisenden (Gesetz),
-in Ausführung des Bundesgesetzes vom 12. Juni 20092 über die Produktesicherheit
-und des Bundesgesetzes vom 6. Oktober 19953 über die technischen
-Handelshemmnisse,4
+in Ausführung des Bundesgesetzes vom 12. Juni 20093 über die Produktesicherheit
+und des Bundesgesetzes vom 6. Oktober 19954 über die technischen
+Handelshemmnisse,5
 verordnet:
 
 1. Abschnitt: Allgemeine Bestimmungen
@@ -46,27 +47,26 @@ b.
 befristetes Wanderlager: zeitlich begrenztes Anbieten von Waren ausserhalb
 ständiger Verkaufsräume;
 
-c.
-
-Schausteller: natürliche oder juristische Personen, die gewerbsmässig und an
-häufig wechselnden Standorten das Publikum unterhalten, indem sie ihm
-Anlagen zur Verfügung stellen;
-
-d.
-
-Zirkusbetreiber: natürliche oder juristische Personen, die gewerbsmässig
-und an häufig wechselnden Standorten das Publikum in oder auf Anlagen
-mit Darbietungen unterhalten;
-
+c.6 Schausteller: natürliche oder juristische Personen, die gewerbsmässig und an
+nicht festen Standorten dem Publikum zu dessen Unterhaltung Anlagen zur
+Verfügung stellen;
+d.7 Zirkusbetreiber: natürliche oder juristische Personen, die gewerbsmässig
+und an nicht festen Standorten das Publikum in oder auf Anlagen mit Darbietungen unterhalten;
 AS 2002 3355
 1
-SR 943.1
+Fassung gemäss Ziff. I der V vom 8. Dez. 2017, in Kraft seit 1. Juli 2018 (AS 2018 853).
 2
-SR 930.11
+SR 943.1
 3
-SR 946.51
+SR 930.11
 4
+SR 946.51
+5
 Fassung gemäss Anhang 4 Ziff. II 13 der V vom 19. Mai 2010 über die Produktesicherheit, in Kraft seit 1. Juli 2010 (AS 2010 2583).
+6
+Fassung gemäss Ziff. I der V vom 8. Dez. 2017, in Kraft seit 1. Juli 2018 (AS 2018 853).
+7
+Fassung gemäss Ziff. I der V vom 8. Dez. 2017, in Kraft seit 1. Juli 2018 (AS 2018 853).
 
 1
 
@@ -80,7 +80,7 @@ Anlagen: Maschinen oder mobile Strukturen, die bestimmt oder geeignet
 sind, für die in den Buchstaben c und d umschriebenen Zwecke wiederholt
 aufgestellt und abgebaut zu werden;
 
-f.5
+f.8
 
 Prüfbuch: von einer unabhängigen, in- oder ausländischen Konformitätsbewertungsstelle bewertetes oder erstelltes Buch, das alle notwendigen Angaben und Dokumente über die Benutzung und Geschichte einer Anlage
 enthält wie Konstruktionspläne, Bescheinigungen des Herstellers, Berechnungen, technische Dokumente, Abnahmeverfahren durch eine Inspektionsstelle sowie die gültige Bewilligung;
@@ -130,8 +130,12 @@ Dienstleistungen zur Bestellung oder zum Kauf anbietet.
 2 Vorbehalten bleiben die kantonalen Bestimmungen, insbesondere diejenigen über
 
 den gesteigerten Gemeingebrauch und die Gastwirtschaftsgesetzgebung.
+Art. 5
 
-5
+Für die Gesuchseinreichung zuständiger Kanton
+
+Gesuche für eine Bewilligung sind einzureichen:
+8
 
 2
 
@@ -139,13 +143,8 @@ Fassung gemäss Ziff. I der V vom 21. Jan. 2004, in Kraft seit 1. Jan. 2004 (AS 
 
 Gewerbe der Reisenden. V
 
-Art. 5
-
 943.11
 
-Für die Gesuchseinreichung zuständiger Kanton
-
-Gesuche für eine Bewilligung sind einzureichen:
 a.
 
 im Kanton, in dem der oder die Reisende oder das Unternehmen, für das er
@@ -197,11 +196,29 @@ d.
 Der Wohnsitznachweis muss innerhalb der letzten zwölf Monate ausgestellt
 worden sein.
 
+e.9 Die Einwilligung der oder des zur Nutzung eines Grundstückes Berechtigten
+muss in schriftlicher Form für den Fall vorliegen, dass die gesuchstellende
+Person im Rahmen ihrer Reisendengewerbetätigkeit zum Zeitpunkt der
+Gesuchseinreichung konkret plant, ihr Fahrzeug für die Nacht auf dem
+betreffenden Grundstück abzustellen. Ist geplant, das Fahrzeug auf einem
+offiziellen Stand- oder Durchgangsplatz abzustellen, so entfällt die Pflicht
+zur Einreichung einer schriftlichen Einwilligung.
 2 Jedem Gesuch sind zwei aktuelle Passfotos des oder der Reisenden beizulegen.
 3 Im Ausland ausgestellte Handelsregisterauszüge, Strafregisterauszüge, Identitäts-
 
 ausweise oder Wohnsitznachweise müssen den entsprechenden schweizerischen
 Dokumenten gleichwertig sein.
+
+9
+
+Eingefügt durch Ziff. I der V vom 8. Dez. 2017, in Kraft seit 1. Juli 2018 (AS 2018 853).
+
+3
+
+943.11
+
+Ausübung des Handels
+
 Art. 8
 
 Gesuchsprüfung
@@ -210,13 +227,6 @@ Gesuchsprüfung
 
 kann die zuständige kantonale Stelle beziehungsweise das Unternehmen oder der
 Branchenverband nach dem 3. Abschnitt es zur Korrektur oder Ergänzung zurückweisen.
-
-3
-
-943.11
-
-Ausübung des Handels
-
 2 Kommt nach der Prüfung des Strafregisterauszugs eine Verweigerung der Bewilli-
 
 gung nach Artikel 4 Absatz 1 des Gesetzes in Betracht, so holt die zuständige kantonale Stelle beim Staatssekretariat für Wirtschaft (SECO) einen Vorbescheid ein. Sie
@@ -240,13 +250,60 @@ Ausweiskarte zu.
 3 Für ausländische Reisende mit Aufenthalt oder Wohnsitz im Ausland kann sie die
 
 Gültigkeitsdauer der Bewilligung dem anwendbaren Ausländerrecht anpassen.
-Art. 10
+Art. 1010
 
-Verweigerung und Entzug der Bewilligung
+Verweigerung der Bewilligung
 
-Sind die Voraussetzungen für eine Bewilligungserteilung nicht (Art. 4 des Gesetzes)
-oder nicht mehr (Art. 10 des Gesetzes) gegeben, so verweigert beziehungsweise
-entzieht die zuständige kantonale Stelle die Bewilligung und fordert die Ausweiskarte zurück.
+1 Die kantonale Stelle verweigert die Bewilligung, wenn die Bewilligungsvorausset-
+
+zungen nach Artikel 4 Absatz 1 des Gesetzes nicht erfüllt sind oder die gesuchstellende Person die öffentliche Ordnung innerhalb der letzten zwei Jahre vor Einreichung des Bewilligungsgesuchs erheblich gestört hat (Art. 4 Abs. 3bis des Gesetzes).
+2 Eine erhebliche Störung liegt insbesondere dann vor, wenn die oder der Reisende
+
+im Zusammenhang mit der Ausübung eines Gewerbes unrechtmässig ein privates
+oder öffentliches Grundstück besetzt und dadurch der Eigentümerin oder dem
+Eigentümer ein schwerer Schaden entsteht.
+Art. 10a11
+
+Entzug der Bewilligung
+
+1 Die kantonale Stelle entzieht der oder dem Reisenden die Bewilligung und fordert
+
+die Ausweiskarte zurück, wenn:
+a.
+
+10
+11
+
+4
+
+die Bewilligungsvoraussetzungen nach Artikel 4 Absatz 1 des Gesetzes nicht
+mehr gegeben sind;
+
+Fassung gemäss Ziff. I der V vom 8. Dez. 2017, in Kraft seit 1. Juli 2018 (AS 2018 853).
+Eingefügt durch Ziff. I der V vom 8. Dez. 2017, in Kraft seit 1. Juli 2018 (AS 2018 853).
+
+Gewerbe der Reisenden. V
+
+943.11
+
+b.
+
+die oder der Reisende die öffentliche Ordnung nach Artikel 10 Absatz 2
+erheblich gestört hat (Art. 4 Abs. 3bis des Gesetzes); oder
+
+c.
+
+keine Gewähr für die ordnungsgemässe Ausübung des Reisendengewerbes
+mehr geboten ist (Art. 10 Abs. 1 Bst. b des Gesetzes).
+
+2 Stellt eine kantonale Stelle ausserhalb des Bewilligungskantons einen Verstoss
+
+fest, der einen Grund für einen Bewilligungsentzug darstellen könnte, so zieht sie
+die Ausweiskarte der oder des betroffenen Reisenden ein. Sie übermittelt die Ausweiskarte sowie die Untersuchungsakten der kantonalen Stelle, welche die Bewilligung erteilt hat, zum Entscheid über den Bewilligungsentzug.
+3 Die zuständige kantonale Stelle meldet dem SECO Bewilligungsentzüge.
+4 Nach einem Entzug darf einer oder einem Reisenden während zwei Jahren keine
+
+neue Bewilligung ausgestellt werden.
 Art. 11
 
 Inhalt und Form der Ausweiskarte
@@ -258,23 +315,36 @@ sowie über die Gültigkeitsdauer der Karte.
 2 Die Ausweiskarte weist auf den Vorbehalt des Ausländerrechts hin.
 3 Das SECO ist zuständig für die einheitliche Gestaltung der Ausweiskarte.
 
-Art. 12
+Art. 1212
 
 Pflichten der Reisenden
 
 1 Die Reisenden müssen die auf ihren Namen ausgestellte Ausweiskarte während der
 
-Ausübung der Geschäftstätigkeit auf sich tragen. Auf Verlangen müssen sie sie der
-Kundschaft und den mit der Kontrolle beauftragten Organen vorweisen.
-2 Sie müssen der zuständigen kantonalen Stelle wesentliche Änderungen in den
+Ausübung der Geschäftstätigkeit auf sich tragen. Auf Verlangen müssen sie sie den
+Konsumentinnen und Konsumenten und den mit der Kontrolle beauftragten Organen
+vorweisen.
+2 Sie
+
+dürfen die Ausweiskarte im Rahmen ihrer geschäftlichen Aktivitäten nur
+gegenüber Konsumentinnen und Konsumenten verwenden.
+
+3 Sie sind verpflichtet, bei der Ausübung ihrer Reisendentätigkeit die in diesem
+
+Zusammenhang relevanten Vorschriften einzuhalten, insbesondere Elektroinstallations- und Umweltvorschriften.
+4 Sie müssen der zuständigen kantonalen Stelle wesentliche Änderungen in den
 
 Bewilligungsunterlagen nach Artikel 4 des Gesetzes sofort melden.
 
-4
+12
 
-Gewerbe der Reisenden. V
+Fassung gemäss Ziff. I der V vom 8. Dez. 2017, in Kraft seit 1. Juli 2018 (AS 2018 853).
+
+5
 
 943.11
+
+Ausübung des Handels
 
 3. Abschnitt:
 Ermächtigung von Unternehmen und Branchenverbänden zur Abgabe
@@ -307,8 +377,7 @@ abgegeben werden soll;
 d.
 
 eine von einem zeichnungsberechtigten Organ unterschriebene Bestätigung,
-dass die Ausweiskarte nur an Mitarbeitende beziehungsweise Mitglieder
-oder für diese tätige Personen abgegeben wird, welche die rechtlichen Voraussetzungen erfüllen.
+dass die Ausweiskarte nur an Mitarbeitende beziehungsweise Mitglieder oder für diese tätige Personen abgegeben wird, welche die rechtlichen Voraussetzungen erfüllen.
 
 Art. 14
 
@@ -343,11 +412,7 @@ gen aus.
 
 übermitteln sie der zuständigen kantonalen Stelle:
 
-5
-
-943.11
-
-Ausübung des Handels
+6
 
 a.
 
@@ -357,12 +422,14 @@ b.
 
 eine Kopie des Strafregisterauszugs des oder der Reisenden;
 
+Gewerbe der Reisenden. V
+
 c.
-
-eine Kopie der abgegebenen oder erneuerten Ausweiskarte.
-
 Art. 16
 
+943.11
+
+eine Kopie der abgegebenen oder erneuerten Ausweiskarte.
 Entzug der Ausweiskarte durch ermächtigte Unternehmen und
 Branchenverbände
 
@@ -415,20 +482,18 @@ Für die Gesuchseinreichung zuständiger Kanton
 Gesuche für eine Bewilligung sind einzureichen:
 a.
 
-6
-
 im Kanton, in dem der Schausteller oder der Zirkusbetreiber im Handelsregister eingetragen ist;
-
-Gewerbe der Reisenden. V
-
-943.11
 
 b.
 
 im Wohnsitzkanton, sofern der Schausteller oder Zirkusbetreiber nicht im
 Handelsregister eingetragen ist;
+7
 
+943.11
 c.
+
+Ausübung des Handels
 
 im Kanton des erstmaligen Aufbaus der Anlage für Personen mit Aufenthalt,
 Wohnsitz oder Sitz im Ausland.
@@ -491,15 +556,25 @@ Fussböden von weniger als einem Meter Höhe;
 
 f.
 
-Überdachungen von weniger als fünf Metern Höhe.
+Überdachungen von weniger als fünf Metern Höhe;
 
-7
+g.13 aufblasbare Anlagen, es sei denn:
+1. deren betretbarer Bereich überschreitet die Höhe von fünf Metern,
+2. die Anlage verfügt über einen überdachten Bereich, der mehr als drei
+Meter oder, falls dessen Absinken konstruktiv verhindert wird, zehn
+Meter vom Ausgang entfernt ist.
 
-943.11
+13
 
-Ausübung des Handels
+8
+
+Eingefügt durch Ziff. I der V vom 8. Dez. 2017, in Kraft seit 1. Juli 2018 (AS 2018 853).
+
+Gewerbe der Reisenden. V
 
 Art. 22
+
+943.11
 
 Anforderungen an die Inspektionsstelle
 
@@ -507,7 +582,7 @@ Anforderungen an die Inspektionsstelle
 
 a.
 
-bei der Schweizerischen Akkreditierungsstelle (SAS) nach der Akkreditierungs- und Bezeichnungsverordnung vom 17. Juni 19966 akkreditiert sein;
+bei der Schweizerischen Akkreditierungsstelle (SAS) nach der Akkreditierungs- und Bezeichnungsverordnung vom 17. Juni 199614 akkreditiert sein;
 
 b.
 
@@ -550,10 +625,6 @@ Prüfbuch, sofern ein solches vorhanden ist, andernfalls gestützt auf das Revis
 
 3 Die Inspektionsstelle trägt im Prüf- oder im Revisionsbuch folgende Angaben ein:
 
-6
-
-8
-
 a.
 
 Bezeichnung der Anlage;
@@ -583,13 +654,25 @@ g.
 
 Nebenbestimmungen wie Auflagen oder Ausnahmen.
 
+4 Stellt sie bei der Prüfung fest, dass eine Anlage die Voraussetzungen für die
+
+Sicherheit nicht oder nicht mehr erfüllt, so meldet sie dies dem SECO.15
+14
+15
+
 SR 946.512
+Eingefügt durch Ziff. I der V vom 8. Dez. 2017, in Kraft seit 1. Juli 2018 (AS 2018 853).
 
-Gewerbe der Reisenden. V
-
-Art. 24
+9
 
 943.11
+
+Ausübung des Handels
+
+5 Das SECO ist ermächtigt, Weisungen über die Ausstellung des Sicherheitsnach-
+
+weises zu erlassen.16
+Art. 24
 
 Nachweis einer ausreichenden Haftpflichtversicherung
 
@@ -644,6 +727,17 @@ Aufsicht und Vollzug
 1 Die Kantone sind zuständig für die Aufsicht über das Gewerbe der Reisenden
 
 sowie der Schausteller und Zirkusbetreiber auf ihrem Territorium.
+
+16
+
+10
+
+Eingefügt durch Ziff. I der V vom 8. Dez. 2017, in Kraft seit 1. Juli 2018 (AS 2018 853).
+
+Gewerbe der Reisenden. V
+
+943.11
+
 2 Sie bezeichnen die für die Erteilung, die Erneuerung, die Verweigerung und den
 
 Entzug der Bewilligung zuständigen Stellen.
@@ -651,13 +745,6 @@ Entzug der Bewilligung zuständigen Stellen.
 
 administrativen Auflagen informiert werden, die sie bei der Ausübung ihres Berufes
 beachten müssen.
-
-9
-
-943.11
-
-Ausübung des Handels
-
 4 Alle mit dem Vollzug dieser Verordnung betrauten Personen melden der zuständi-
 
 gen kantonalen Stelle sämtliche Tatsachen, welche Anlass für den Entzug der Bewilligung oder der Ermächtigung geben könnten.
@@ -711,23 +798,21 @@ verrechnet. Jede angebrochene halbe Stunde gilt als volle halbe Stunde.
 
 und zusätzlich zu den Gebührenansätzen in Rechnung gestellt.
 
+11
+
+943.11
+
+Ausübung des Handels
+
 6. Abschnitt: Datenschutz
 Art. 29
 1 Das SECO, die zuständigen kantonalen Stellen sowie die ermächtigten Unterneh-
 
-men und Branchenverbände sind für die Sicherheit der von ihnen bearbeiteten Per-
-
-10
-
-Gewerbe der Reisenden. V
-
-943.11
-
-sonendaten verantwortlich. Sie treffen in ihrem Bereich die angemessenen organisatorischen und technischen Massnahmen zur Sicherung der Personendaten.
+men und Branchenverbände sind für die Sicherheit der von ihnen bearbeiteten Personendaten verantwortlich. Sie treffen in ihrem Bereich die angemessenen organisatorischen und technischen Massnahmen zur Sicherung der Personendaten.
 2 Die Personendaten müssen spätestens 10 Jahre nach ihrer Erhebung vernichtet
 
-werden. Die Bestimmungen des Archivierungsgesetzes vom 26. Juni 19987 oder der
-kantonalen Archivgesetze bleiben vorbehalten.
+werden. Die Bestimmungen des Archivierungsgesetzes vom 26. Juni 199817 oder
+der kantonalen Archivgesetze bleiben vorbehalten.
 
 7. Abschnitt: Schlussbestimmungen
 Art. 30
@@ -736,9 +821,8 @@ Internationale Gewerbelegitimationskarte für Grossreisende
 
 1 Im schweizerischen Handelsregister eingetragene Unternehmen, die für ihre Gross-
 
-reisenden eine internationale Gewerbelegitimationskarte im Sinne des Internationalen Abkommens vom 3. November 19238 zur Vereinfachung der Zollförmlichkeiten
-wünschen, können die Ausstellung der Karte mit schriftlichem Gesuch beim SECO
-beantragen.
+reisenden eine internationale Gewerbelegitimationskarte im Sinne des Internationalen Abkommens vom 3. November 192318 zur Vereinfachung der Zollförmlichkeiten wünschen, können die Ausstellung der Karte mit schriftlichem Gesuch beim
+SECO beantragen.
 2 Als Grossreisende gelten Personen, die bei Geschäftsleuten, privaten oder öffent-
 
 lichen Unternehmen oder Verwaltungen Bestellungen von Waren für den Wiederverkauf oder zur Verwendung im Betrieb entgegennehmen.
@@ -762,31 +846,26 @@ Nachweis der Sicherheit von Anlagen gilt die nachfolgende Übergangsregelung.
 Fristen zu erbringen:
 a.
 
+17
+18
+
+12
+
 für Anlagen des Schaustellgewerbes: bis zum 31. Dezember 2004;
-
-b.
-
-für Anlagen des Zirkusgewerbes: bis zum 31. Dezember 2005.9
-
-2bis Bis zur erstmaligen Erbringung des Nachweises nach Artikel 21 erfolgt der
-Sicherheitsnachweis nach den geltenden kantonalen Vorschriften.10
-
-7
-8
-9
-10
 
 SR 152.1
 SR 0.631.121.1
-Fassung gemäss Ziff. I der V vom 21. Jan. 2004, in Kraft seit 1. Jan. 2004 (AS 2004 753).
-Eingefügt durch Ziff. I der V vom 21. Jan. 2004, in Kraft seit 1. Jan. 2004 (AS 2004 753).
 
-11
+Gewerbe der Reisenden. V
+
+b.
 
 943.11
 
-Ausübung des Handels
+für Anlagen des Zirkusgewerbes: bis zum 31. Dezember 2005.19
 
+2bis Bis zur erstmaligen Erbringung des Nachweises nach Artikel 21 erfolgt der
+Sicherheitsnachweis nach den geltenden kantonalen Vorschriften.20
 3 Für Anlagen, die nicht über ein Prüf- oder Revisionsbuch, das die Voraussetzungen
 
 nach Artikel 23 Absatz 3 erfüllt, verfügen, muss durch eine Inspektionsstelle
@@ -802,7 +881,7 @@ für Anlagen der in Anhang 2 aufgeführten Kategorie 3: bis zum 31. Dezember 200
 
 c.
 
-für Anlagen der in Anhang 2 aufgeführten Kategorie 4: bis zum 31. Dezember 2010.11
+für Anlagen der in Anhang 2 aufgeführten Kategorie 4: bis zum 31. Dezember 2010.21
 
 4 Bis zur Erstellung des Revisionsbuches nach Absatz 3 wird die Sicherheit von
 
@@ -811,39 +890,45 @@ geprüft. Der Nachweis der Sicherheit muss in einem Dokument ausgestellt werden,
 das die in Artikel 23 Absatz 3 aufgeführten Angaben enthält.
 5 Schaustellanlagen und Zirkuszelte, die neu in der Schweiz in Verkehr gesetzt
 
-werden, müssen ab 1. Januar 2005 über ein Prüfbuch verfügen.12
+werden, müssen ab 1. Januar 2005 über ein Prüfbuch verfügen.22
 Art. 32
 
 Aufhebung bisherigen Rechts
 
-Die Vollziehungsverordnung vom 5. Juni 193113 zum Bundesgesetz über die Handelsreisenden wird aufgehoben.
+Die Vollziehungsverordnung vom 5. Juni 193123 zum Bundesgesetz über die Handelsreisenden wird aufgehoben.
 Art. 33
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2003 in Kraft.
 
-11
-12
-13
+19
+20
+21
+22
+23
 
-12
-
+Fassung gemäss Ziff. I der V vom 21. Jan. 2004, in Kraft seit 1. Jan. 2004 (AS 2004 753).
+Eingefügt durch Ziff. I der V vom 21. Jan. 2004, in Kraft seit 1. Jan. 2004 (AS 2004 753).
 Fassung gemäss Ziff. I der V vom 21. Jan. 2004, in Kraft seit 1. Jan. 2004 (AS 2004 753).
 Eingefügt durch Ziff. I der V vom 21. Jan. 2004, in Kraft seit 1. Jan. 2004 (AS 2004 753).
 [BS 10 224; AS 1956 1149 Art. 2, 1982 701 Ziff. II, 1997 1311, 2000 187 Art. 22 Abs. 1
 Ziff. 26]
 
+13
+
 943.11
 
-Gewerbe der Reisenden. V
+Ausübung des Handels
 
-Anhang 114
+Anhang 124
 (Art. 3)
 
-Liste der Waren, deren Vertrieb durch Reisende eingeschränkt
-oder ausgeschlossen ist
-1. Folgende Waren dürfen nicht durch Reisende vertrieben werden:
+Waren, die Reisende nur eingeschränkt oder gar nicht
+vertreiben oder anbieten dürfen
+1.
+
+Folgende Waren dürfen Reisende nicht vertreiben:
 a.
 
 medizinische Apparate, deren Verwendung mit Risiken für die Gesundheit
@@ -851,7 +936,7 @@ verbunden ist;
 
 b.
 
-Medizinprodukte für die In-vitro-Diagnostik nach der Medizinprodukteverordnung vom 17. Oktober 200115;
+Medizinprodukte für die In-vitro-Diagnostik nach der Medizinprodukteverordnung vom 17. Oktober 200125;
 
 c.
 
@@ -863,87 +948,80 @@ d.
 alkoholhaltige Getränke; erlaubt sind jedoch die Bestellungsaufnahme für
 vergorene Getränke sowie die Bestellungsaufnahme und der Verkauf vergorener Getränke auf dem Markt.
 
-2. Der Vertrieb folgender Waren durch Reisende ist auf Grund
-sonstiger Bestimmungen des Bundesrechts eingeschränkt oder
-ausgeschlossen:
+2.
+
+24
+25
+26
+27
+28
+29
+30
 
 14
-15
-16
-17
-18
-19
 
-20
-
+Folgende Waren dürfen Reisende aufgrund sonstiger
+Bestimmungen des Bundesrechts nur eingeschränkt oder gar
+nicht vertreiben:
 a.
 
 Edelmetallwaren, Mehrmetallwaren, Plaquéwaren und Ersatzwaren nach
-Artikel 23 des Edelmetallkontrollgesetzes vom 20. Juni 193316;
+Artikel 23 des Edelmetallkontrollgesetzes vom 20. Juni 193326;
 
 b.
 
-Lose nach den Artikeln 9 und 40 des Bundesgesetzes vom 8. Juni 192317
-betreffend die Lotterien und gewerbsmässigen Wetten;
+Lose nach den Artikeln 9 und 40 des Bundesgesetzes vom 8. Juni 192327 betreffend die Lotterien und gewerbsmässigen Wetten;
 
 c.
 
-Sprengmittel und pyrotechnische Gegenstände nach Artikel 15 des Sprengstoffgesetzes vom 25. März 197718;
+Sprengmittel und pyrotechnische Gegenstände nach Artikel 15 des Sprengstoffgesetzes vom 25. März 197728;
 
 d.
 
-Gifte nach Artikel 13 Absatz 1 des Giftgesetzes vom 21. März 196919;
+…
 
 e.
 
 Arzneimittel der Abgabekategorien A, B, C und D nach Artikel 23 des
-Heilmittelgesetzes vom 15. Dezember 200020;
+Heilmittelgesetzes vom 15. Dezember 200029;
 
-Bereinigt gemäss Anhang Ziff. 5 der V vom 20. Juni 2014, in Kraft seit 1. Aug. 2014
-(AS 2014 2243).
+f.
+
+Konsumeier nach Artikel 5 der Eierverordnung vom 7. Dezember 199830,
+Fleisch und Konsumeier nach Artikel 2 der landwirtschaftlichen DeklaratiBereinigt gemäss Anhang Ziff. 5 der V vom 20. Juni 2014 (AS 2014 2243) und Ziff. II
+Abs. 1 der V vom 8. Dez. 2017, in Kraft seit 1. Juli 2018 (AS 2018 853).
 SR 812.213
 SR 941.31
 SR 935.51
 SR 941.41
-[AS 1972 430, 1977 2249 Ziff. I 541, 1982 1676 Anhang Ziff. 10, 1984 1122 Art. 66
-Ziff. 4, 1985 660 Ziff. I 41, 1991 362 Ziff. II 403, 1997 1155 Anhang Ziff. 4,
-1998 3033 Anhang Ziff. 7. AS 2004 4763 Anhang Ziff. I]. Dieses Vertriebsverbot besteht
-heute nicht mehr.
 SR 812.21
+[AS 1999 126, 2001 2513, 2002 2841. AS 2003 4947 Art. 11]. Siehe heute: Art. 4 der V
+vom 26. Nov. 2003 (SR 916.371).
 
-13
+Gewerbe der Reisenden. V
 
 943.11
 
-21
-22
-23
-24
-
-14
-
-Ausübung des Handels
-
-f.
-
-Konsumeier nach Artikel 5 der Eierverordnung vom 7. Dezember 199821,
-Fleisch und Konsumeier nach Artikel 2 der landwirtschaftlichen Deklarationsverordnung vom 3. November 199922 sowie allenfalls andere nach Artikel 18 des Landwirtschaftsgesetzes vom 29. April 199823 der Deklarationspflicht unterstellte landwirtschaftliche Erzeugnisse;
-
+onsverordnung vom 3. November 199931 sowie allenfalls andere nach Artikel 18 des Landwirtschaftsgesetzes vom 29. April 199832 der Deklarationspflicht unterstellte landwirtschaftliche Erzeugnisse;
 g.
 
-Tiere nach Artikel 21 des Tierseuchengesetzes vom 1. Juli 196624.
+31
+32
+33
 
-[AS 1999 126, 2001 2513, 2002 2841. AS 2003 4947 Art. 11]. Siehe heute: Art. 4 der V
-vom 26. Nov. 2003 (SR 916.371).
+Tiere nach Artikel 21 des Tierseuchengesetzes vom 1. Juli 196633.
+
 [AS 1999 2854. AS 2003 4957 Art. 15]. Heute: der V vom 26. Nov. 2003 (SR 916.51).
 SR 910.1
 SR 916.40
 
+15
+
 943.11
 
-Gewerbe der Reisenden. V
+Ausübung des Handels
 
-Anhang 225
+Anhang 234
 (Art. 21)
 
 Periodizitäten für die Erneuerung des Sicherheitsnachweises
@@ -968,24 +1046,22 @@ Rundfahrgeschäfte, Schienenbahnen, Spezialgeschäfte
 3 Jahre
 
 4. Kategorie
-Auto-Scooter, Geisterbahnen, Kinder-Karusselle,
-Laufgeschäfte, Bodenkarusselle, Rutschbahnen,
-einfache Konstruktionen
-
-25
-
+Auto-Scooter, Geisterbahnen, Kinder-Karusselle, Laufgeschäfte,
+Bodenkarusselle, Rutschbahnen, einfache Konstruktionen
 4 Jahre
+
+34
+
+16
 
 Fassung gemäss Ziff. II der V vom 21. Jan. 2004, in Kraft seit 1. Jan. 2004
 (AS 2004 753).
 
-15
-
 943.11
 
-Ausübung des Handels
+Gewerbe der Reisenden. V
 
-Anhang 326
+Anhang 335
 (Art. 24 Abs. 2)
 
 Liste der Deckungssummen
@@ -1003,10 +1079,8 @@ Minimale Deckungssumme
 –
 
 Zelte mit mehr als 2000 Plätzen
-Zelte mit
-1001–2000 Plätzen
-Zelte mit
-101–1000 Plätzen
+Zelte mit 1001–2000 Plätzen
+Zelte mit 101–1000 Plätzen
 Zelte mit
 1– 100 Plätzen
 
@@ -1024,18 +1098,24 @@ Grossfahrgeschäfte, Achterbahnen, Riesenräder
 3. Kategorie
 Rundfahrgeschäfte, Schienenbahnen, Spezialgeschäfte
 
-5
+10
 
 4. Kategorie
 Auto-Scooter, Geisterbahnen, Kinder-Karusselle,
 Laufgeschäfte, Bodenkarusselle, Rutschbahnen,
-einfache Konstruktionen
+aufblasbare Anlagen, einfache Konstruktionen
 
-26
+35
 
-16
+5
 
-2
+Fassung gemäss Ziff. II der V vom 21. Jan. 2004 (AS 2004 753). Bereinigt gemäss Ziff. II
+Abs. 2 der V vom 8. Dez. 2017, in Kraft seit 1. Juli 2018 (AS 2018 853).
 
-Fassung gemäss Ziff. II der V vom 21. Jan. 2004, in Kraft seit 1. Jan. 2004
-(AS 2004 753).
+17
+
+943.11
+
+18
+
+Ausübung des Handels
