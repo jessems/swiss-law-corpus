@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "712.110"
 title: "Einführungsgesetz zum Gewässerschutzgesetz"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/83535/de"
+version: "2018-07-01"
+source: "https://www.lexfind.ch/tolv/83542/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16915"
 format: "pdf-layout"
 ---
@@ -67,7 +67,7 @@ Die in diesem Gesetz und den Ausführungserlassen verwendeten Begriffe wie Grund
 
 ###### § 8 4. Vollzug
 
-<sup>1</sup> Kanton, Bezirke und Gemeinden können Vollzugsaufgaben, insbesondere für die Durchführung von Gewässerschutzmassnahmen, für Kontrolle und Überwachung gemeinsam erfüllen oder Leistungen durch geeignete öffentlichrechtliche Körperschaften oder Private erstellen lassen.
+<sup>1</sup> Kanton, Bezirke und Gemeinden können Vollzugsaufgaben, insbesondere für die Durchführung von Gewässerschutzmassnahmen, für Kontrolle und Überwachung gemeinsam erfüllen oder Leistungen durch geeignete öffentlich-rechtliche Körperschaften oder Private erstellen lassen.
 
 <sup>2</sup> Der Regierungsrat kann die Bezirke und Gemeinden verpflichten, Gewässerschutzmassnahmen oder Abwasseranlagen gemeinsam zu realisieren oder zu betreiben, wenn erhebliche ökologische oder wirtschaftliche Vorteile zu erwarten sind. Die betroffenen Gemeinwesen sind zuvor anzuhören.
 
@@ -75,9 +75,9 @@ Die in diesem Gesetz und den Ausführungserlassen verwendeten Begriffe wie Grund
 
 # II. Siedlungsentwässerung und Abwasseranlagen
 
-###### § 9 1. Abwasserreglement
+###### § 9[^4] 1. Abwasserreglement
 
-<sup>1</sup> Die Gemeindeversammlung erlässt ein Reglement über die Siedlungsentwässerung.
+<sup>1</sup> Die Stimmberechtigten erlassen ein Reglement über die Siedlungsentwässerung.
 
 <sup>2</sup> Dieses muss mindestens Bestimmungen enthalten über:
 
@@ -115,7 +115,7 @@ Die in diesem Gesetz und den Ausführungserlassen verwendeten Begriffe wie Grund
 
 <sup>2</sup> Alle Abwassersammelkanäle mit Ausnahme der Gebäude- und Grundstücksanschlussleitungen sind in der Regel öffentlich.
 
-<sup>3</sup> Ist die Groberschliessung Sache mehrerer Grundeigentümer, so beschliessen sie gemeinsam über den Bau und Betrieb von Abwasseranlagen oder übertragen die Aufgabe einer Flurgenossenschaft im Sinne von § 68 des Einführungsgesetzes zum Zivilgesetzbuch.[^4]
+<sup>3</sup> Ist die Groberschliessung Sache mehrerer Grundeigentümer, so beschliessen sie gemeinsam über den Bau und Betrieb von Abwasseranlagen oder übertragen die Aufgabe einer Flurgenossenschaft im Sinne von § 68 des Einführungsgesetzes zum Zivilgesetzbuch.[^5]
 
 ###### § 14 b) private Anlagen
 
@@ -149,7 +149,7 @@ Die in diesem Gesetz und den Ausführungserlassen verwendeten Begriffe wie Grund
 - d) die Einleitung von industriellem oder gewerblichem Abwasser in die öffentliche Kanalisation;
 - e) die Einleitung von unverschmutztem Abwasser in ein Oberflächengewässer, sofern der generelle Entwässerungsplan dies nicht allgemein zulässt.
 
-<sup>3</sup> Das Bewilligungsverfahren für Abwasseranlagen sowie die vorzeitige Erstellung von öffentlichen Anlagen durch bauwillige Grundeigentümer richten sich nach den Bestimmungen des Planungs- und Baugesetzes.[^5] Die Bewilligungsbehörden können zur Beurteilung der notwendigen Abwasserreinigungsmassnahmen auf Kosten der Gesuchsteller Gutachten von Sachverständigen einholen.
+<sup>3</sup> Das Bewilligungsverfahren für Abwasseranlagen sowie die vorzeitige Erstellung von öffentlichen Anlagen durch bauwillige Grundeigentümer richten sich nach den Bestimmungen des Planungs- und Baugesetzes.[^6] Die Bewilligungsbehörden können zur Beurteilung der notwendigen Abwasserreinigungsmassnahmen auf Kosten der Gesuchsteller Gutachten von Sachverständigen einholen.
 
 ###### § 18 4. Überwachung und Kontrolle
 
@@ -205,13 +205,13 @@ Unter Vorbehalt des Bundesrechts und abweichender Schutzbestimmungen gelten für
 
 # IV. Weitere Schutzmassnahmen
 
-###### § 25[^6] 1. Feuerwehr
+###### § 25[^7] 1. Feuerwehr
 
 <sup>1</sup> Der Gemeinde obliegt die Sorge für die Gewässer vor Ort und die örtliche Hilfeleistung bei drohenden oder eingetretenen Gewässerverschmutzungen.
 
 <sup>2</sup> Der Regierungsrat regelt im Einzelnen diese Aufgaben und bestimmt, wieweit kantonale Amtsstellen oder Organisationen diese Aufgaben erfüllen.
 
-<sup>3</sup> Im Übrigen gelten das Feuerschutzgesetz vom 12. Dezember 2012[^7] sowie das Gesetz über den Bevölkerungsschutz und den Zivilschutz vom 16. März 2005.[^8]
+<sup>3</sup> Im Übrigen gelten das Feuerschutzgesetz vom 12. Dezember 2012[^8] sowie das Gesetz über den Bevölkerungsschutz und den Zivilschutz vom 16. März 2005.[^9]
 
 ###### § 26 2. Treibgut bei Stauanlagen und auf Seen
 
@@ -229,7 +229,7 @@ Unter Vorbehalt des Bundesrechts und abweichender Schutzbestimmungen gelten für
 
 <sup>3</sup> Lieferanten von wassergefährdenden Flüssigkeiten und Revisionsunternehmen sind verpflichtet, die kantonale Gewässerschutzfachstelle über Anlagen mit Mängeln und mit abgelaufener Sanierungs- oder Revisionsfrist zu informieren.
 
-###### § 28[^9] 4. Erhaltung natürlicher Oberflächengewässer
+###### § 28[^10] 4. Erhaltung natürlicher Oberflächengewässer
 
 <sup>1</sup> Die Oberflächengewässer, deren Verlauf sowie deren Ufer müssen möglichst natürlich beibehalten werden.
 
@@ -335,7 +335,7 @@ Alle durch Massnahmen zum Schutz der Gewässer entstehenden Kosten sind in der R
 
 # VI. Verfahrensbestimmungen
 
-###### § 39[^10] 1. Allgemeines
+###### § 39[^11] 1. Allgemeines
 
 <sup>1</sup> Das Verfahren für den Erlass von Verfügungen und Entscheiden richtet sich nach dem Verwaltungsrechtspflegegesetz. Das Baubewilligungsverfahren richtet sich nach den Bestimmungen der Planungs- und Baugesetzgebung.
 
@@ -379,7 +379,7 @@ Die kantonale Gewässerschutzfachstelle kann gegen Verfügungen und Entscheide d
 
 <sup>2</sup> Aufwendungen für Massnahmen zum Schutze der Gewässer werden durch den Verursacher getragen.
 
-###### § 46[^11] 8. Ersatzvornahme
+###### § 46[^12] 8. Ersatzvornahme
 
 <sup>1</sup> Für die Kosten einer Ersatzvornahme besteht auf dem Grundstück, auf dem sie durchgeführt wird, zu Gunsten des Gemeinwesens ein gesetzliches Grundpfandrecht gemäss den Bestimmungen des Einführungsgesetzes zum schweizerischen Zivilgesetzbuch.
 
@@ -389,7 +389,7 @@ Die kantonale Gewässerschutzfachstelle kann gegen Verfügungen und Entscheide d
 
 # VII. Straf-, Übergangs- und Schlussbestimmungen
 
-###### § 47[^12] 1. Strafbestimmungen – a) Strafbare Widerhandlungen
+###### § 47[^13] 1. Strafbestimmungen – a) Strafbare Widerhandlungen
 
 <sup>1</sup> Mit Busse bis Fr. 20 000.-- wird bestraft,
 
@@ -407,7 +407,9 @@ Die kantonale Gewässerschutzfachstelle kann gegen Verfügungen und Entscheide d
 
 <sup>2</sup> Die kantonale Gewässerschutzfachstelle kann im Strafverfahren Parteirechte ausüben.
 
-###### § 49 2. Übergangsbestimmungen – a) Generelles Kanalisationsprojekt (GKP)
+###### § 49 2. Übergangsbestimmungen
+
+- a) Generelles Kanalisationsprojekt (GKP)
 
 Bis zur Genehmigung des generellen Entwässerungsplanes bleiben für die Gemeinden das generelle Kanalisationsprojekt (GKP) und der kantonale Sanierungsplan, die beim Inkrafttreten dieses Erlasses gültig sind, in Rechtskraft.
 
@@ -429,9 +431,9 @@ Abwasserreglemente, die Bestimmungen dieses Erlasses, insbesondere dem Verursach
 
 ###### § 53 3. Aufhebung und Änderung von Erlassen
 
-<sup>1</sup> Mit dem Inkrafttreten dieses Erlasses wird die Kantonale Vollzugsverordnung zum Bundesgesetz über den Schutz der Gewässer vom 24. Oktober 1973[^13] aufgehoben.
+<sup>1</sup> Mit dem Inkrafttreten dieses Erlasses wird die Kantonale Vollzugsverordnung zum Bundesgesetz über den Schutz der Gewässer vom 24. Oktober 1973[^14] aufgehoben.
 
-<sup>2</sup> Das Wasserrechtsgesetz[^14] wird wie folgt geändert:
+<sup>2</sup> Das Wasserrechtsgesetz[^15] wird wie folgt geändert:
 
 § 9 Abs. 3 wird aufgehoben
 
@@ -455,27 +457,28 @@ Abwasserreglemente, die Bestimmungen dieses Erlasses, insbesondere dem Verursach
 
 Der bisherige Absatz wird zu Absatz 2.
 
-###### § 54[^15] 4. Referendum, Publikation, Inkrafttreten
+###### § 54[^16] 4. Referendum, Publikation, Inkrafttreten
 
 <sup>1</sup> Dieses Gesetz unterliegt dem Referendum gemäss §§ 34 oder 35 der Kantonsverfassung.
 
 <sup>2</sup> Es wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 
-<sup>3</sup> Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.[^16]
+<sup>3</sup> Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.[^17]
 
-[^1]: Dieses Gesetz wurde als dem fakultativen Referendum unterstehende Verordnung erlassen: GS 19-580 mit Änderungen vom 28. März 2007 (Umsetzung NFA, GS 21-115h), vom 19. September 2007 (PBG, GS 21-146c), vom 24. Oktober 2007 (VRP, GS 21-148i), vom 12. Dezember 2012 (Verordnung über den Feuerschutz, GS 23-61d) und vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97).
+[^1]: Dieses Gesetz wurde als dem fakultativen Referendum unterstehende Verordnung erlassen: GS 19-580 mit Änderungen vom 28. März 2007 (Umsetzung NFA, GS 21-115h), vom 19. September 2007 (PBG, GS 21-146c), vom 24. Oktober 2007 (VRP, GS 21-148i), vom 12. Dezember 2012 (Verordnung über den Feuerschutz, GS 23-61d), vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97) und vom 25. Oktober 2017 (GOG, GS 25-10n).
 [^2]: SR 814.20.
 [^3]: Abs. 2 in der Fassung vom 28. März 2007.
-[^4]: SRSZ 210.100.
-[^5]: SRSZ 400.100.
-[^6]: Überschrift, Abs. 1, 3 in der Fassung vom 17. Dezember 2013.
-[^7]: SRSZ 530.110.
-[^8]: SRSZ 512.100.
-[^9]: Abs. 3 in der Fassung vom 19. September 2007.
-[^10]: Abs. 1 in der Fassung vom 19. September 2007.
-[^11]: Abs. 3 Satz 2 aufgehoben am 24. Oktober 2007.
-[^12]: Abs. 1 Einleitungssatz in der Fassung vom 17. Dezember 2013.
-[^13]: GS 16-347.
-[^14]: SRSZ 451.100.
-[^15]: Überschrift, Abs. 1 und 2 in der Fassung vom 17. Dezember 2013.
-[^16]: 1. Januar 2001 (Abl 2000 1900). Änderungen vom 28. März 2007 am 1. Januar 2008 (Abl 2007 2398), vom 19. September 2007 am 1. Juli 2008 (Abl 2008 1314), vom 24. Oktober 2007 am 1. Januar 2009 (Abl 2008 2697), vom 12. Dezember 2012 am 1. Januar 2013 (Abl 2013 813) und vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) in Kraft getreten.
+[^4]: Abs. 1 in der Fassung vom 25. Oktober 2017.
+[^5]: SRSZ 210.100.
+[^6]: SRSZ 400.100.
+[^7]: Überschrift, Abs. 1, 3 in der Fassung vom 17. Dezember 2013.
+[^8]: SRSZ 530.110.
+[^9]: SRSZ 512.100.
+[^10]: Abs. 3 in der Fassung vom 19. September 2007.
+[^11]: Abs. 1 in der Fassung vom 19. September 2007.
+[^12]: Abs. 3 Satz 2 aufgehoben am 24. Oktober 2007.
+[^13]: Abs. 1 Einleitungssatz in der Fassung vom 17. Dezember 2013.
+[^14]: GS 16-347.
+[^15]: SRSZ 451.100.
+[^16]: Überschrift, Abs. 1 und 2 in der Fassung vom 17. Dezember 2013.
+[^17]: 1. Januar 2001 (Abl 2000 1900). Änderungen vom 28. März 2007 am 1. Januar 2008 (Abl 2007 2398), vom 19. September 2007 am 1. Juli 2008 (Abl 2008 1314), vom 24. Oktober 2007 am 1. Januar 2009 (Abl 2008 2697), vom 12. Dezember 2012 am 1. Januar 2013 (Abl 2013 813), vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) und vom 25. Oktober 2017 am 1. Juli 2018 (Abl 2018 498) in Kraft getreten.
