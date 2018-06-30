@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "481.13"
 title: "Verordnung über den Online-Zugriff auf die Fahrzeugzulassungsdaten der Motorfahrzeugkontrolle"
 lang: "de"
-version: "2014-03-01"
-source: "https://www.lexfind.ch/tolv/16945/de"
+version: "2018-07-01"
+source: "https://www.lexfind.ch/tolv/188376/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3900"
 format: "pdf"
 ---
@@ -16,10 +16,10 @@ format: "pdf"
 Verordnung
 über den Online-Zugriff auf die Fahrzeugzulassungsdaten
 der Motorfahrzeugkontrolle
-Vom 11. Februar 2014 (Stand 1. März 2014)
+Vom 11. Februar 2014 (Stand 1. Juli 2018)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
-gestützt auf § 74 Absatz 2 der Verfassung des Kantons Basel-Landschaft vom
+gestützt auf § 74 Abs. 2 der Verfassung des Kantons Basel-Landschaft vom
 17. Mai 19841) und auf § 15 des Strassenverkehrsgesetzes Basel-Landschaft
 vom 3. Mai 20122),
 beschliesst:
@@ -42,7 +42,7 @@ amtlichen Prüfung, fahrzeugbezogene Verfügungen der Behörden).
 Zugriffsberechtigung für Amtsstellen
 1
 Zur Erfüllung ihrer gesetzlichen Aufgaben erhalten folgende Amtsstellen auf
-Antrag (§ 3 Absätze 1 und 2) den Online-Zugriff auf die Daten der Fahrzeugzulassung der Motorfahrzeugkontrolle Basel-Landschaft gemäss § 1:
+Antrag (§ 3 Abs. 1 und 2) den Online-Zugriff auf die Daten der Fahrzeugzulassung der Motorfahrzeugkontrolle Basel-Landschaft gemäss § 1:
 a.
 die Polizei Basel-Landschaft;
 b.
@@ -53,8 +53,8 @@ d.
 die Steuerwaltung Basel-Landschaft;
 e.
 die Hauptabteilung Betreibungs- und Konkursamt und die Abteilung Erbschaftsamt der Zivilrechtsverwaltung Basel-Landschaft;
-1) GS 29.276, SGS 100
-2) GS 37.1009, SGS 481
+1) SGS 100
+2) SGS 481
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -64,34 +64,31 @@ GS 2014.014
 
 481.13
 
-f.
-
-die kommunalen Sozialhilfebehörden des Kantons Basel-Landschaft.
+f. * die kommunalen Sozialhilfebehörden des Kantons Basel-Landschaft;
+g. * die Gemeindepolizeien des Kantons Basel-Landschaft.
+2
 Die Suche erfolgt:
-a.
-für die Polizei Basel-Landschaft, die Motorfahrzeugprüfstation beider Basel und die Motorfahrzeugkontrolle Basel-Stadt nach Vorname, Name
-und Geburtsdatum respektive nach Firmenbezeichnung gemäss Handelsregistereintrag, nach Stammnummer, nach Kontrollschildnummer
-oder nach Fahrgestellnummer des Fahrzeugs;
+a. * für die Polizei Basel-Landschaft, die Gemeindepolizeien des Kantons Basel-Landschaft, die Motorfahrzeugprüfstation beider Basel und die
+Motorfahrzeugkontrolle Basel-Stadt nach Vorname, Name und Geburtsdatum respektive nach Firmenbezeichnung gemäss Handelsregistereintrag, nach Stammnummer, nach Kontrollschildnummer oder nach Fahrgestellnummer des Fahrzeugs;
 b.
 für die Steuerverwaltung Basel-Landschaft, die Hauptabteilung Betreibungs- und Konkursamt und die Abteilung Erbschaftsamt der Zivilrechtsverwaltung Basel-Landschaft sowie die kommunalen Sozialhilfebehörden
 des Kantons Basel-Landschaft nach Vorname, Name und Geburtsdatum
 respektive nach Firmenbezeichnung gemäss Handelsregistereintrag oder
 nach Kontrollschildnummer des Fahrzeugs.
-2
-
 § 3
 
 Bewilligung und Modalitäten des Online-Datenbezugs durch
 Amtsstellen
 1
-Die Leitungsperson der Amtsstelle reicht bei der Motorfahrzeugkontrolle Ba sel-Landschaft einen unterzeichneten Antrag für diejenigen Personen ein, die
-den Online-Zugriff auf die Daten der Fahrzeugzulassung zur Erfüllung ihrer gesetzlichen Aufgaben benötigen.
+Die Leitungsperson der Amtsstelle reicht bei der Motorfahrzeugkontrolle Basel-Landschaft einen unterzeichneten Antrag für diejenigen Personen ein, die
+den Online-Zugriff auf die Daten der Fahrzeugzulassung zur Erfüllung ihrer ge setzlichen Aufgaben benötigen.
 2
 Im schriftlichen Antrag ist exakt anzugeben, um welche gesetzlichen Aufgaben es sich handelt, zu deren Erfüllung der Online-Zugriff benötigt wird.
 3
 Die Leitung der Motorfahrzeugkontrolle Basel-Landschaft bewilligt den Online-Zugriff auf die Daten der Fahrzeugzulassung und definiert das Suchschema.
 4
-In der Bewilligung ist darauf hinzuweisen, dass die Online-Zugriffsberechtigung bei Missbrauch der Systeme und Daten entzogen werden kann (§ 16 Absatz 3 Strassenverkehrsgesetz Basel-Landschaft 1)).
+In der Bewilligung ist darauf hinzuweisen, dass die Online-Zugriffsberechtigung bei Missbrauch der Systeme und Daten entzogen werden kann
+(§ 16 Abs. 3 Strassenverkehrsgesetz Basel-Landschaft 1)).
 5
 Mit der Bewilligung des Online-Zugriffs werden Benutzungsrechte vergeben.
 § 4
@@ -106,8 +103,7 @@ und -inhabern.
 Der Online-Zugriff ist kostenpflichtig.
 3
 Die Suche erfolgt nach der Kontrollschildnummer eines Fahrzeugs. Serienanfragen sind unzulässig.
-
-1) GS 37.1009, SGS 481
+1) SGS 481
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -120,7 +116,7 @@ GS 2014.014
 4
 
 Der Online-Zugriff ist nicht möglich bei Kontrollschildern, deren Inhaberinnen
-und Inhaber den Zugriff auf ihre Daten haben sperren lassen (§ 15 Absatz 3
+und Inhaber den Zugriff auf ihre Daten haben sperren lassen (§ 15 Abs. 3
 Strassenverkehrsgesetz Basel-Landschaft2)).
 § 5
 Rechtswirkungen der Online-Daten
@@ -129,7 +125,7 @@ Die im Abrufverfahren bezogenen Daten der Motorfahrzeugkontrolle BaselLandschaft
 2
 Für die Richtigkeit dieser Daten wird jede Gewährleistung ausgeschlossen.
 
-2) GS 37.1009, SGS 481
+2) SGS 481
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -160,6 +156,36 @@ Erstfassung
 
 GS 2014.014
 
+05.06.2018
+
+01.07.2018
+
+§ 2 Abs. 1, lit. f.
+
+geändert
+
+GS 2018.039
+
+05.06.2018
+
+01.07.2018
+
+§ 2 Abs. 1, lit. g.
+
+eingefügt
+
+GS 2018.039
+
+05.06.2018
+
+01.07.2018
+
+§ 2 Abs. 2, lit. a.
+
+geändert
+
+GS 2018.039
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 2014.014
@@ -188,6 +214,36 @@ Erlass
 Erstfassung
 
 GS 2014.014
+
+§ 2 Abs. 1, lit. f.
+
+05.06.2018
+
+01.07.2018
+
+geändert
+
+GS 2018.039
+
+§ 2 Abs. 1, lit. g.
+
+05.06.2018
+
+01.07.2018
+
+eingefügt
+
+GS 2018.039
+
+§ 2 Abs. 2, lit. a.
+
+05.06.2018
+
+01.07.2018
+
+geändert
+
+GS 2018.039
 
 * Änderungstabellen am Schluss des Erlasses
 
