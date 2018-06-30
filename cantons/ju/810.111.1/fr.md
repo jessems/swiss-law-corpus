@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "810.111.1"
 title: "Ordonnance sur les établissements hospitaliers"
 lang: "fr"
-version: "2012-05-01"
-source: "https://www.lexfind.ch/tolv/51008/fr"
+version: "2018-07-01"
+source: "https://www.lexfind.ch/tolv/51009/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9652"
 format: "pdf"
 ---
@@ -692,19 +692,53 @@ dossier.
 2 La garantie de l'Etat est accordée par l'autorité compétente pour engager la
 
 dépense, conformément à la législation sur les finances cantonales.
+Promotion de la
+prise en charge
+ambulatoire
+
+Art. 49a10) 1 Le Département établit une liste de prestations dont la
+dispensation en mode ambulatoire est en principe plus efficace, adaptée et
+économique qu'en mode stationnaire.
+
+13
+
+810.111.1
+
+2
+
+Le canton du Jura ne participe pas au financement des traitements
+mentionnés dans la liste prévue à l'alinéa 1 et qui sont dispensés en mode
+stationnaire sans raisons médicales. Cette règle vaut pour les traitements
+dispensés dans le canton ou hors de celui-ci.
+3
+
+Le médecin cantonal est compétent pour statuer, sur demande, sur les
+raisons médicales justifiant que ces traitements soient dispensés en mode
+stationnaire.
+4 Le Département peut confier cette compétence du médecin cantonal aux
+
+médecins délégués au sens de l'article 52.
+5
+
+La demande doit être adressée au médecin cantonal au moyen du
+formulaire reconnu.
+6
+
+Sous réserve d'autres dispositions convenues dans un contrat de
+prestations, la demande doit être déposée préalablement à l'intervention ou, si
+elle est motivée par des complications intervenues durant le traitement
+ambulatoire, immédiatement après l'intervention.
+7 Le Département règle les détails de la procédure.
+
 SECTION 2 : Tarifs
 Tarifs de
 référence
 
 Art. 50 Le Gouvernement arrête, chaque année, les tarifs de référence pour
 la prise en charge des prestations selon la loi fédérale sur l’assurancemaladie6).
-
-13
-
-810.111.1
-
 CHAPITRE VII : Hospitalisations extérieures
 SECTION 1 : Détermination de la participation du Canton
+
 Compétence
 
 Art. 51 Le médecin cantonal est compétent pour statuer sur les demandes
@@ -717,6 +751,11 @@ délégués
 Art. 52 1 Le Gouvernement charge un ou plusieurs médecins délégués du
 traitement des demandes d'autorisation d'une hospitalisation extérieure
 donnant lieu à une prise en charge de la part du Canton.
+
+14
+
+810.111.1
+
 2 Les
 
 médecins délégués ont la qualité d'adjoints au médecin cantonal. Ils
@@ -748,12 +787,8 @@ Emoluments
 
 Art. 56 Les décisions rendues en application de la présente ordonnance
 donnent lieu à la perception d'un émolument.
-
-14
-
-810.111.1
-
 CHAPITRE IX : Voies de droit
+
 Voies de droit
 a) En général
 
@@ -769,6 +804,11 @@ Art. 58 1 En cas de rejet de la demande d'autorisation d'hospitalisation
 extérieure, le patient et le médecin qui a présenté la demande sont habilités à
 former opposition.
 2 L'opposition est adressée au médecin cantonal dans un délai de trente jours.
+
+15
+
+810.111.1
+
 3 La décision sur opposition est sujette à recours à la Cour administrative du
 
 Tribunal cantonal dans un délai de trente jours.
@@ -800,11 +840,6 @@ investissements.
 L'éventuel surplus du financement initial de l'investissement tel que
 mentionné à l'alinéa 1 est rétrocédé à l'Etat à la fin de la période
 d'amortissement prévu.
-
-15
-
-810.111.1
-
 Plan hospitalier
 
 Art. 60 Les mandats de prestations conclus avec les établissements
@@ -822,6 +857,11 @@ autorisation d'exploiter ou dont l'autorisation n'est plus valable au moment de
 l'entrée en vigueur de la loi sur les établissements hospitaliers1) doivent
 déposer leur demande dans un délai de six mois suivant l'entrée en vigueur
 de la présente ordonnance.
+
+16
+
+810.111.1
+
 2 Les
 
 établissements hospitaliers au bénéfice d'une autorisation d'exploiter
@@ -845,13 +885,9 @@ Article 15, alinéa 1
 …9)
 Article 18
 Abrogé.
-
-16
-
-810.111.1
-
 Article 19, alinéa 1
 …9)
+
 Abrogations
 
 Art. 63 Sont abrogées :
@@ -863,10 +899,13 @@ hospitalisations extérieures;
 investissements des établissements hospitaliers publics;
 4. l'ordonnance du 12 octobre 1994 fixant la composition, les attributions et le
 fonctionnement du comité des acquéreurs des services hospitaliers;
+
+17
+
+810.111.1
 5. l'ordonnance du 6 décembre 1978 concernant l'internement des malades
 mentaux dans des établissements privés.
 SECTION 2 : Disposition finale
-
 Entrée en
 vigueur
 
@@ -887,6 +926,7 @@ Le chancelier : Sigismond Jacquod
 7)
 8)
 9)
+10)
 
 RSJU 810.11
 RSJU 811.111
@@ -897,9 +937,6 @@ RS 832.10
 RSJU 175.1
 RS 832.104
 Texte inséré dans ladite ordonnance
-
-17
-
-810.111.1
+Introduit par le ch. I de l'ordonnance du 22 mai 2018, en vigueur depuis le 1 er juillet 2018
 
 18
