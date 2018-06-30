@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/292"
 title: "Verordnung des EDI vom 21. April 2016 über die Förderung der internationalen Präsenz des Schweizer Filmschaffens und die MEDIA-Ersatz-Massnahmen (IPFiV)"
 short: "IPFiV"
 lang: "de"
-version: "2016-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/292/20160701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2016-292-20160701-de-pdf-a.pdf"
+version: "2018-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/292/20180701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2016-292-20180701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,7 +18,7 @@ die MEDIA-Ersatz-Massnahmen
 443.122
 
 (IPFiV)
-vom 21. April 2016 (Stand am 1. Juli 2016)
+vom 21. April 2016 (Stand am 1. Juli 2018)
 
 Das Eidgenössische Departement des Innern (EDI),
 gestützt auf die Artikel 8 Absatz 2 und 11 Absatz 1 des Filmgesetzes
@@ -320,8 +320,8 @@ Anforderungen an die Gesuchstellerinnen und Gesuchsteller
 
 1 Ein Gesuch um Finanzhilfen für die Teilnahme an wichtigen internationalen Film-
 
-festivals, Filmmärkten oder Preisverleihungen können die verantwortlichen Produktionsfirmen oder die Regisseurinnen und Regisseure stellen, die mit ihrem Film an
-eine solche Veranstaltung eingeladen worden sind.
+festivals, Filmmärkten oder Preisverleihungen können die Produktionsfirmen oder
+die Regisseurinnen und Regisseure stellen, die mit ihrem Film an eine solche Veranstaltung eingeladen worden sind.6
 2 Die Gesuchstellerin oder der Gesuchsteller muss nachweisen, dass:
 
 a.
@@ -355,23 +355,44 @@ Kurzfilme.
 2 Förderbar
 
 sind Schweizer Filme und anerkannte schweizerisch-ausländische
-Koproduktionen mit Schweizer Regie.
-Art. 15
+Koproduktionen.7
+
+Art. 158
 
 Förderbare Veranstaltungen
 
 Das BAK veröffentlicht eine Liste mit den wichtigen internationalen Filmfestivals,
 Filmmärkten und Preisverleihungen, für die Finanzhilfen gewährt werden können,
-sowie den für die einzelnen Veranstaltungen und Sektionen anwendbaren Höchstbeiträgen.
-Art. 16
+sowie den für die einzelnen Veranstaltungen und Sektionen anwendbaren Pauschaloder Höchstbeiträgen.
+Art. 169
 
 Anrechenbare Kosten
 
-Anrechenbar sind die Kosten für folgende Budgetposten:
+1 Anrechenbar sind die Kosten für folgende Budgetposten:
+
+6
+7
+8
+9
+
+Fassung gemäss Ziff. I der V des EDI vom 8. Juni 2018, in Kraft seit 1. Juli 2018
+(AS 2018 2353).
+Fassung gemäss Ziff. I der V des EDI vom 8. Juni 2018, in Kraft seit 1. Juli 2018
+(AS 2018 2353).
+Fassung gemäss Ziff. I der V des EDI vom 8. Juni 2018, in Kraft seit 1. Juli 2018
+(AS 2018 2353).
+Fassung gemäss Ziff. I der V des EDI vom 8. Juni 2018, in Kraft seit 1. Juli 2018
+(AS 2018 2353).
+
+5
+
+443.122
+
+Filmwesen
+
 a.
 
-Kosten für Werbe und Promotionsmaterial, insbesondere für die Teilnahme
-an Filmmärkte und Preisverleihungen;
+Kosten für Werbe- und Promotionsmassnahmen, insbesondere für die Teilnahme an Filmmärkten und Preisverleihungen;
 
 b.
 
@@ -379,18 +400,27 @@ Anmeldegebühren;
 
 c.
 
-Reisekosten der beteiligten Personen;
+Reisekosten sowie Kosten für Mahlzeiten und Übernachtung der beteiligten
+Personen;
 
 d.
 
 Kosten der Untertitelung.
 
-5
+2 Für die Kosten für Mahlzeiten und Übernachtung nach Absatz 1 Buchstabe c sind
 
-443.122
+die Richtwerte massgeblich, die für die Mitarbeitenden des Eidgenössischen Departements für auswärtige Angelegenheiten gelten.
+Art. 16a10
+
+Bemessung der Finanzhilfe
+
+1 Die Finanzhilfe darf höchstens 70 Prozent der anrechenbaren Kosten betragen.
+2 Finanzhilfen für Festivalteilnahmen werden bis 3000 Franken als Pauschale be-
+
+messen. Die Pauschale wird aufgrund der durchschnittlich für die Teilnahme am
+betreffenden Festival oder an der betreffenden Sektion anfallenden anrechenbaren
+Kosten bemessen.
 Art. 17
-
-Filmwesen
 
 Gesuchseinreichung und Priorisierung
 
@@ -413,27 +443,47 @@ c.
 
 die Filmografien der beteiligten Personen;
 
-d.
+d.11
 
-ein Budget.
+ein Budget, wenn die Finanzhilfe nicht als Pauschale bemessen wird.
 
-3 Die Gesuche werden im Rahmen der bewilligten Kredite nach Datum des Ge-
+3 Die Gesuche werden nach Datum des Gesuchseingangs behandelt. Die Auszahlung
 
-suchseingangs gewährt.
-Art. 18
+der Finanzhilfe erfolgt im Rahmen der bewilligten Kredite.12
+Art. 1813
 
 Auszahlungsmodalitäten
 
-1 Finanzhilfen bis 10 000 Franken werden als Pauschale gewährt, wenn die Teil-
+1 Die Pauschalen für Festivalteilnahmen bis 3000 Franken werden ausbezahlt, wenn
 
-nahme gesichert und die Restfinanzierung nachgewiesen ist.
-2 Finanzhilfen bis 5000 Franken werden sofort ausbezahlt.
-3 Finanzhilfen
+die entsprechenden Nachweise vorliegen. Innert zwei Monaten nach der Teilnahme
+ist ein kurzer Bericht vorzulegen.
 
-über 5000 Franken werden ratenweise ausbezahlt. Innert einem
-Monat nach der Teilnahme ist ein kurzer Bericht einzureichen.
+10
+11
+12
+13
 
-4 Das BAK behält 50 Prozent der Finanzhilfe zurück, bis der Bericht vorliegt.
+6
+
+Eingefügt durch Ziff. I der V des EDI vom 8. Juni 2018, in Kraft seit 1. Juli 2018
+(AS 2018 2353).
+Fassung gemäss Ziff. I der V des EDI vom 8. Juni 2018, in Kraft seit 1. Juli 2018
+(AS 2018 2353).
+Fassung gemäss Ziff. I der V des EDI vom 8. Juni 2018, in Kraft seit 1. Juli 2018
+(AS 2018 2353).
+Fassung gemäss Ziff. I der V des EDI vom 8. Juni 2018, in Kraft seit 1. Juli 2018
+(AS 2018 2353).
+
+Förderung der internationalen Präsenz des Schweizer Filmschaffens
+und die MEDIA-Ersatz-Massnahmen. V des EDI
+
+443.122
+
+2 Die übrigen Finanzhilfen werden nach Vorlage der erforderlichen Belege, einer
+
+Abrechnung sowie eines kurzen Berichts ausbezahlt. Diese Dokumente sind innert
+zwei Monaten nach der Teilnahme vorzulegen.
 
 4. Abschnitt: Weiterbildung von Schweizer Filmschaffenden
 Art. 19
@@ -467,16 +517,9 @@ Union mitfinanziert sind.
 den Bereichen gewährt werden:
 a.
 
-6
-
 Publikumsgewinnung, Drehbuchschreiben, Marketing, Verleih und Auswertung;
 
-Förderung der internationalen Präsenz des Schweizer Filmschaffens
-und die MEDIA-Ersatz-Massnahmen. V des EDI
-
 b.
-
-443.122
 
 finanzielles und wirtschaftliches Management mit einem besonderen
 Schwerpunkt «Erleichterung des Zugangs zu Finanzierungen»;
@@ -514,6 +557,12 @@ Art. 22
 Förderungskriterien und Priorisierung
 
 1 Für die Gewährung der Finanzhilfe sind folgende Kriterien massgeblich:
+
+7
+
+443.122
+
+Filmwesen
 
 a.
 
@@ -569,12 +618,7 @@ Bemessung der Finanzhilfe
 1 Die Finanzhilfe darf höchstens 50 Prozent der anrechenbaren Kosten betragen.
 2 Der Höchstbetrag beträgt pro Person und Weiterbildung 15 000 Franken.
 
-7
-
-443.122
 Art. 25
-
-Filmwesen
 
 Auszahlungsmodalitäten
 
@@ -589,13 +633,20 @@ richt vorgelegt wurden. Diplome, Teilnahmebetätigungen und andere Leistungsnach
 3. Kapitel: MEDIA-Ersatz-Massnahmen
 1. Abschnitt: Allgemeine Bestimmungen
 Art. 26
+1 Als
 
 Förderungsinstrumente
 
-1 Als
-
 MEDIA-Ersatz-Massnahmen können im Rahmen des bewilligten Kredits
 gewährt werden:
+
+8
+
+Förderung der internationalen Präsenz des Schweizer Filmschaffens
+und die MEDIA-Ersatz-Massnahmen. V des EDI
+
+443.122
+
 a.
 
 Finanzhilfen der selektiven Filmförderung für die Entwicklung von audiovisuellen Werken mit europäischem Potenzial (Einzelprojekt- und Paketförderung);
@@ -637,15 +688,7 @@ erhältlich sind.
 
 tigt ist oder dass ein Gesuch nicht gestellt wurde, obwohl das Vorhaben beitragsberechtigt wäre, so kann die Auszahlung von in Aussicht gestellten Finanzhilfen nach
 dieser Verordnung verweigert und bereits ausbezahlte Beiträge können zurückgefordert werden.
-
-8
-
-Förderung der internationalen Präsenz des Schweizer Filmschaffens
-und die MEDIA-Ersatz-Massnahmen. V des EDI
-
 Art. 28
-
-443.122
 
 Zuständigkeit
 
@@ -673,14 +716,20 @@ c.
 
 Organisation der Expertise für die MEDIA-Ersatz-Massnahmen;
 
+9
+
+443.122
 d.
+
+Filmwesen
 
 Vorprüfung der Abrechnung und der Einhaltung weiterer subventionsrechtlicher Verpflichtungen.
 
 4 Der Umfang der Aufgaben, die Entschädigung sowie die Art und Weise der Zu-
 
 sammenarbeit und der staatlichen Kontrolle werden in einer Leistungsvereinbarung
-zwischen dem Verein «Creative Europe – MEDIA Desk Suisse» geregelt.
+zwischen dem Verein «Creative Europe – MEDIA Desk Suisse» und dem BAK
+geregelt.14
 
 2. Abschnitt:
 Entwicklung von audiovisuellen Werken mit europäischem Potenzial:
@@ -698,12 +747,10 @@ b.
 
 zum Zeitpunkt der Gesuchseinreichung seit mindestens zwölf Monaten existiert und dies mit Urkunden belegt;
 
-c.
-
-mindestens ein Werk produziert hat, das:
-1. die Kriterien der Einzelprojektentwicklungsförderung erfüllt, und
-2. in den drei Kalenderjahren vor dem Jahr der Gesuchseinreichung kommerziell vertrieben wurde;
-
+c.15 in den fünf Kalenderjahren vor dem Jahr der Gesuchseinreichung mindestens ein Werk produziert hat, das:
+1. die Kriterien der Einzelprojektförderung erfüllt, und
+2. in den drei Kalenderjahren vor dem Jahr der Gesuchseinreichung in
+mindestens einem Land ausserhalb der Schweiz kommerziell ausgewertet wurde;
 d.
 
 die Mehrheit der Rechte für das Werk innehat, um dessen Förderung sie ersucht;
@@ -712,12 +759,7 @@ e.
 
 die Projekte aus einer allfälligen Paketförderung nach den Artikel 36–43 abgerechnet hat.
 
-9
-
-443.122
 Art. 30
-
-Filmwesen
 
 Förderbare Projekte
 
@@ -730,6 +772,20 @@ Schweizer Produktionsfirma, die das Gesuch stellt, gemeinsam mit einer oder mehr
 «EURIMAGES» beteiligt sind, so konzipiert und entwickelt werden, dass sie als
 schweizerisch-ausländische Koproduktion anerkannt werden können.
 3 Finanzhilfen können gewährt werden für:
+14
+15
+
+10
+
+Fassung gemäss Ziff. I der V des EDI vom 8. Juni 2018, in Kraft seit 1. Juli 2018
+(AS 2018 2353).
+Fassung gemäss Ziff. I der V des EDI vom 8. Juni 2018, in Kraft seit 1. Juli 2018
+(AS 2018 2353).
+
+Förderung der internationalen Präsenz des Schweizer Filmschaffens
+und die MEDIA-Ersatz-Massnahmen. V des EDI
+
+443.122
 
 a.
 
@@ -740,8 +796,11 @@ b.
 TV-Filmprojekte oder audiovisuelle Projekte, für die eine digitale Erstauswertung vorgesehen ist (z. B. Webserien), mit mindestens folgender Länge:
 1. bei Spielfilmen: 90 Minuten,
 2. bei Animationsfilmen: 24 Minuten,
-3. bei kreativen Dokumentarfilmen: 50 Minuten.
+3. bei kreativen Dokumentarfilmen: 50 Minuten;
 
+c.16 nonlineare audiovisuelle Projekte wie Virtual-Reality-Projekte, wenn sie
+hinsichtlich der verwendeten narrativen Elemente vergleichbar sind mit
+Filmprojekten des jeweiligen Genres.
 4 Der Drehbeginn darf frühestens acht Monate nach der Gesuchseinreichung erfol-
 
 gen.
@@ -787,17 +846,20 @@ von Förderinstrumenten
 
 Werden für ein Filmprojekt Förderinstrumente des BAK kumuliert, so ist zum
 Budget und zum Finanzierungsplan für die nach dieser Verordnung beantragte
-
-10
-
-Förderung der internationalen Präsenz des Schweizer Filmschaffens
-und die MEDIA-Ersatz-Massnahmen. V des EDI
-
-443.122
-
 Projektentwicklung zusätzlich ein Gesamtbudget und ein Gesamtfinanzierungsplan
 einzureichen.
+
+16
+
+Eingefügt durch Ziff. I der V des EDI vom 8. Juni 2018, in Kraft seit 1. Juli 2018
+(AS 2018 2353).
+
+11
+
+443.122
 Art. 32
+
+Filmwesen
 
 Anrechenbare Kosten
 
@@ -853,33 +915,41 @@ zu machen.
 2 Die Gewichtung der Kriterien wird gemäss folgender Tabelle vorgenommen:
 Kriterien
 
-Punkte
-
-Qualität des Projekts und europäisches Vertriebspotenzial
+Qualität des Projekts und europäisches Vertriebspotenzial,
+insbesondere Relevanz und europäischer Mehrwert
 Qualität der Entwicklungsstrategie
 Qualität der europäischen und internationalen Vertriebs- und
 Marketingstrategie
 Erfahrung, Potenzial, Kohärenz und Qualität des Kreativteams
+sowie Organisation des Projektteams
 Qualität der Finanzierungsstrategie und Machbarkeit des Projekts
+
+Punkte
 
 50
 10
 20
 10
-10
+10.17
 
 3 Förderbar sind Projekte, die mindestens 70 Punkte erreichen. Projekte, die mindes-
 
 tens 70 Punkte erreichen, erhalten zusätzlich 5 Punkte, wenn sie sich an ein Publikum unter 16 Jahren wenden, und 5 Punkte, wenn sie als schweizerisch-ausländische
 Koproduktion konzipiert werden und bei Gesuchstellung einen entsprechenden
+Vorvertrag mit einer unabhängigen Produktionsfirma aus einem EURIMAGES17
 
-11
+12
+
+Fassung gemäss Ziff. I der V des EDI vom 8. Juni 2018, in Kraft seit 1. Juli 2018
+(AS 2018 2353).
+
+Förderung der internationalen Präsenz des Schweizer Filmschaffens
+und die MEDIA-Ersatz-Massnahmen. V des EDI
 
 443.122
 
-Filmwesen
-
-Vorvertrag mit einer unabhängigen Produktionsfirma aus einem EURIMAGESLand vorweisen können.
+Land vorweisen können. Animationsfilmprojekte, die sich an ein Publikum unter
+16 Jahren wenden, erhalten hierfür keine zusätzlichen Punkte.18
 4 Übersteigen die förderbaren Projekte die für einen Eingabetermin verfügbaren
 Kredite, so werden die Projekte mit der höchsten Punktzahl gefördert.
 
@@ -918,6 +988,10 @@ nanzierung nachgewiesen ist. Sie beträgt höchstens 60 Prozent.
 2 Die zweite Rate wird ausbezahlt, nachdem die Projektabrechnung und ein kurzer
 
 Projektbericht über den Stand und das weitere Vorgehen vorgelegt wurden.
+3 Wird die Projektabrechnung nicht innerhalb von 12 Monaten nach Auszahlung der
+
+ersten Rate vorgelegt, so ist unaufgefordert ein Zwischenbericht mit einer Zwischenabrechnung einzureichen. Eine Verlängerung um 6 Monate ist in begründeten
+Fällen möglich.19
 
 3. Abschnitt:
 Entwicklung von audiovisuellen Werken mit europäischem Potenzial:
@@ -927,12 +1001,21 @@ Art. 36
 Anforderungen an die gesuchstellende Firma
 
 Ein Gesuch um Finanzhilfen der selektiven Filmförderung in Form der Paketförderung kann eine unabhängige Schweizer Produktionsfirma stellen, die:
-
-12
-
 a.
+18
+19
 
 ihre Haupttätigkeit in der Filmherstellung hat;
+Fassung gemäss Ziff. I der V des EDI vom 8. Juni 2018, in Kraft seit 1. Juli 2018
+(AS 2018 2353).
+Eingefügt durch Ziff. I der V des EDI vom 8. Juni 2018, in Kraft seit 1. Juli 2018
+(AS 2018 2353).
+
+13
+
+443.122
+
+Filmwesen
 
 b.
 
@@ -946,11 +1029,6 @@ oder als verantwortliche Koproduzentin produziert hat, das:
 1. die Kriterien der Einzelprojektentwicklungsförderung erfüllt, und
 2. in den drei Kalenderjahren vor dem Jahr der Gesuchseinreichung ausserhalb der Schweiz in mindestens drei Ländern kommerziell vertrieben
 wurde;
-
-Förderung der internationalen Präsenz des Schweizer Filmschaffens
-und die MEDIA-Ersatz-Massnahmen. V des EDI
-
-443.122
 
 d.
 
@@ -981,11 +1059,16 @@ Förderbare Projekte
 
 Die Projekte, aus denen das Paket zusammengesetzt ist, müssen nach Artikel 30
 förderbar sein.
-Art. 39
+Art. 3920
 
 Anrechenbare Kosten
 
-Anrechenbar sind die voraussichtlichen Kosten der Projektentwicklung ab Gesuchseinreichung bis zum ersten Drehtag für die Budgetposten nach Artikel 32.
+1 Anrechenbar sind die voraussichtlichen Kosten der Projektentwicklung ab Ge-
+
+suchseinreichung bis zum ersten Drehtag für die Budgetposten nach Artikel 32.
+2 Nicht anrechenbar sind Autorenhonorare und Kosten für den Erwerb von Autoren-
+
+rechte, die vor Gesuchseinreichung angefallen sind.
 Art. 40
 
 Förderungskriterien und ihre Gewichtung
@@ -994,32 +1077,41 @@ Förderungskriterien und ihre Gewichtung
 
 Paket insgesamt aufzuführen und Angaben dazu zu machen.
 2 Die Gewichtung der Kriterien wird gemäss folgender Tabelle vorgenommen:
+
+20
+
+14
+
+Fassung gemäss Ziff. I der V des EDI vom 8. Juni 2018, in Kraft seit 1. Juli 2018
+(AS 2018 2353).
+
+Förderung der internationalen Präsenz des Schweizer Filmschaffens
+und die MEDIA-Ersatz-Massnahmen. V des EDI
+
+443.122
+
 Kriterien
 
 Punkte
 
-Qualität des Projektpakets und europäisches Vertriebspotenzial
-Qualität des Projektpakets bezüglich Entwicklungs- und Finanzierungsstrategie sowie europäischer Dimension
-Qualität der europäischen und internationalen Vertriebs- und
-Marketingstrategie
+Qualität der Herangehensweise, das Projektpaket auf europäischer
+und internationaler Ebene zu entwickeln, insbesondere Relevanz
+und europäischer Mehrwert des Projektpakets
+Inhaltliche Qualität des Projektpakets, Qualität der Entwicklungsstrategie und der Finanzierungsstrategie sowie europäische Dimension
+Qualität der europäischen und internationalen Vertriebsund Marketingstrategie
 Erfahrung, Potenzial, Kohärenz und Qualität des Kreativteams
-Kohärenz der Umsetzung des Pakets mit Bezug auf die Kapazität
-der Produktionsfirma (Machbarkeit)
-Innovationskapazität der Produktionsfirma (Fähigkeit sich an den Wandel
-im audiovisuellen Markt anzupassen und ihre Marktposition zu verbessern)
+sowie Organisation des Projektteams
+Machbarkeit des Pakets mit Bezug auf die Kapazität der Produktionsfirma
+Innovationskapazität der Produktionsfirma, insbesondere Fähigkeit,
+sich an den Wandel im audiovisuellen Markt anzupassen und ihre
+Marktposition zu verbessern
 
 20
 20
 20
 10
 10
-20
-
-13
-
-443.122
-
-Filmwesen
+20.21
 
 3 Förderbar sind Projektpakete, die mindestens 70 Punkte erreichen.
 4 Übersteigen die förderbaren Projekte die für einen Eingabetermin verfügbaren
@@ -1053,7 +1145,18 @@ ausbezahlt werden, wenn aufgrund eines Zwischenberichts mit Zwischenabrechnung
 nachgewiesen ist, dass entsprechende Kosten unmittelbar bevorstehen.
 3 Ist das Paket innerhalb von 24 Monaten seit Auszahlung der ersten Rate nicht
 
-abgerechnet, so ist unaufgefordert ein Zwischenbericht mit einer Zwischenabrechnung einzureichen. Eine Verlängerung um 6 Monate ist in begründeten Fällen möglich.
+abgerechnet, so ist unaufgefordert ein Zwischenbericht mit einer Zwischenabrech21
+
+Fassung gemäss Ziff. I der V des EDI vom 8. Juni 2018, in Kraft seit 1. Juli 2018
+(AS 2018 2353).
+
+15
+
+443.122
+
+Filmwesen
+
+nung einzureichen. Eine Verlängerung um 6 Monate ist in begründeten Fällen möglich.
 4 Können
 
 nicht alle Projekte, wie im Auszahlungsgesuch angegeben, entwickelt
@@ -1062,7 +1165,7 @@ werden, so ist das BAK unverzüglich zu informieren.
 5 Die letzte Rate wird nach Vorliegen der Abrechnung über das Paket ausbezahlt.
 
 Die Abrechnung muss von einer nach dem Revisionsaufsichtsgesetz vom
-16. Dezember 20056 zugelassenen Person oder Treuhandfirma geprüft sein.
+16. Dezember 200522 zugelassenen Person oder Treuhandfirma geprüft sein.
 
 4. Abschnitt:
 Finanzhilfen der selektiven Filmförderung für den Verleih
@@ -1073,18 +1176,7 @@ Anforderungen an die gesuchstellende Firma
 
 Ein Gesuch um Finanzhilfen der selektiven Filmförderung für den Verleih von
 europäischen Filmen kann eine im Verleihregister eingetragene Schweizer Verleihfirma stellen, die nachweist, dass sie Inhaberin der Filmrechte für die Schweiz ist.
-6
-
-14
-
-SR 221.302
-
-Förderung der internationalen Präsenz des Schweizer Filmschaffens
-und die MEDIA-Ersatz-Massnahmen. V des EDI
-
 Art. 45
-
-443.122
 
 Zulassungsvoraussetzungen für die Filme
 
@@ -1122,6 +1214,24 @@ Punkte
 Regie
 Drehbuch
 Musik/Komposition
+
+3
+3
+1
+
+22
+
+16
+
+SR 221.302
+
+Förderung der internationalen Präsenz des Schweizer Filmschaffens
+und die MEDIA-Ersatz-Massnahmen. V des EDI
+
+Funktion
+
+Punkte
+
 Hauptrolle
 Zweite Hauptrolle
 Dritte Hauptrolle
@@ -1132,9 +1242,6 @@ Ton
 Drehort
 Labor/Postproduktion
 
-3
-3
-1
 2
 2
 2
@@ -1145,7 +1252,11 @@ Labor/Postproduktion
 1
 1
 
+443.122
+
 3 Keine Finanzhilfen werden gewährt für:
+
+23
 
 a.
 
@@ -1154,12 +1265,6 @@ Filme, die überwiegend von einer Produktionsfirma aus der Schweiz hergestellt w
 b.
 
 Filme aus MEDIA-Ländern mit einer starken Filmproduktion wie Deutschland, Frankreich, Grossbritannien, Italien oder Spanien, deren Herstellungskosten 10 Millionen Franken übersteigen;
-
-15
-
-443.122
-
-Filmwesen
 
 c.
 
@@ -1184,16 +1289,21 @@ oder Koproduktionsbeiträgen;
 g.
 
 Filme, die als Referenzfilme zur erfolgsabhängigen Filmförderung nach
-Artikel 71 FiFV7 zugelassen sind oder deren Verleih vom BAK durch die
+Artikel 71 FiFV23 zugelassen sind oder deren Verleih vom BAK durch die
 Reinvestition von Gutschriften aus der erfolgsabhängigen Filmförderung
 nach den Artikeln 13 und 95 FiFV gefördert werden kann;
 
-h.
+SR 443.113
 
-Filme, deren Verleih aus dem Filmförderungsfonds des Europarats
-«EURIMAGES»8 geförderte wurde, wenn der Finanzierungsanteil des Bundes zusammen mit dem Finanzierungsanteil aus dem Filmförderungsfond
-«EURIMAGES» 50 Prozent der Verleihkosten übersteigt beträgt;
+17
 
+443.122
+
+Filmwesen
+
+h.24 Filme, deren Verleih aus dem Filmförderungsfonds des Europarats
+«EURIMAGES»25 gefördert wurde, wenn der Finanzierungsanteil des Bundes zusammen mit dem Finanzierungsanteil aus dem Filmförderungsfond
+«EURIMAGES» 50 Prozent der Verleihkosten übersteigt;
 i.
 
 Filme, deren Verleihförderung nach dieser Verordnung zweimal abgelehnt
@@ -1232,23 +1342,10 @@ Förderungskriterien und ihre Gewichtung
 
 eingeteilt:
 a.
-7
-8
-
-16
 
 Herstellungskosten weniger als 3 Millionen Franken: kleine Filme;
-SR 443.113
-Regulation 2016 – Distribution Support Programme vom 17. Dezember 2015, kann im
-Internet kostenlos abgerufen werden unter: www.coe.int/ > Organisation > Eurimages >
-Distribution > 2016 Regulations for the Distribution Support Programme.
-
-Förderung der internationalen Präsenz des Schweizer Filmschaffens
-und die MEDIA-Ersatz-Massnahmen. V des EDI
 
 b.
-
-443.122
 
 Herstellungskosten ab 3 Millionen Franken: mittlere Filme.
 
@@ -1273,7 +1370,24 @@ Frankreich, Grossbritannien, Italien oder Spanien
 
 in beiden Kategorien in erster Linie der Verleih des Kinder- oder Jugendfilms gefördert, der die höchste Punktzahl erzielt. Die Priorität für Kinder- und Jugendfilme
 findet auf Animationsfilme keine Anwendung.
+
+24
+25
+
+18
+
+Fassung gemäss Ziff. I der V des EDI vom 8. Juni 2018, in Kraft seit 1. Juli 2018
+(AS 2018 2353).
+Règles 2017–2018 – Programme de soutien à la distribution vom 13. März 2017, kann im
+Internet kostenlos abgerufen werden unter: www.coe.int/ > FR > Démocratie >
+Eurimages > Programmes > Distribution > Réglementation en vigueur
+
+Förderung der internationalen Präsenz des Schweizer Filmschaffens
+und die MEDIA-Ersatz-Massnahmen. V des EDI
+
 Art. 48
+
+443.122
 
 Bemessung der Finanzhilfe
 
@@ -1285,19 +1399,21 @@ Anzahl Leinwände
 
 Höchstbeitrag in Franken
 
-2
-3–7
+1–7
 8–14
 15–24
 25–39
-mehr als 40
+40–59
+60–99
+ab 100
 
-5 000
-9 000
-15 000
-25 000
-37 000
-65 000
+5 830
+10 010
+14 300
+22 880
+31 460
+64 200
+111 200.26
 
 3 Pro Kino wird nur eine Leinwand gezählt.
 4 Der Film muss mindestens zwei Vorstellungen pro Woche und Leinwand aufwei-
@@ -1310,13 +1426,7 @@ in der am meisten Leinwände bespielt werden. Erfolgt der Kinostart in mehreren
 Sprachregionen der Schweiz innerhalb von zwölf Monaten, so werden die Wochen
 mit den meisten Leinwänden für jede Sprachregion separat eruiert und anschliessend
 zusammengezählt.
-
-17
-
-443.122
 Art. 49
-
-Filmwesen
 
 Auszahlungsmodalitäten
 
@@ -1330,6 +1440,17 @@ schoben, so verfällt die in Aussicht gestellte Finanzhilfe. Auf den nächsten E
 
 zweite Rate wird ausbezahlt, nachdem die Vorstellungen und Leinwände
 nachgewiesen und die Abrechnung vorgelegt wurde.
+
+26
+
+Fassung gemäss Ziff. I der V des EDI vom 8. Juni 2018, in Kraft seit 1. Juli 2018
+(AS 2018 2353).
+
+19
+
+443.122
+
+Filmwesen
 
 5. Abschnitt:
 Finanzhilfen der erfolgsabhängigen Förderung für den Verleih
@@ -1365,8 +1486,6 @@ wesentlich, wenn mehr als die Hälfte der möglichen Punkte gemäss der Tabelle 
 Artikel 45 Absatz 2 erreicht werden.
 3 Nicht zur Verleihförderung zugelassen sind:
 
-18
-
 a.
 
 Live-Aufnahmen oder Aufzeichnungen von Vorführungen von Werken wie
@@ -1375,11 +1494,6 @@ Opern und Konzerte;
 b.
 
 Filme mit Auftrags- oder Werbecharakter, Filme mit vorwiegend didaktischer Zielsetzung und Filme, die die Menschenwürde verletzten, diskriminierend sind, Gewalt verherrlichen oder verharmlosen oder die pornografisch sind (Art. 16 FiG);
-
-443.122
-
-Förderung der internationalen Präsenz des Schweizer Filmschaffens
-und die MEDIA-Ersatz-Massnahmen. V des EDI
 
 c.
 
@@ -1397,6 +1511,14 @@ zugelassenen Film bezahlten Eintritte in registrierten Kinos der Schweiz. Massge
 gen, wenn die Rechte für Liechtenstein nachweislich beim Schweizer Verleiher
 liegen und die Eintritte nachgewiesen sind.
 3 Pro Film sind höchstens 200 000 Eintritte anrechenbar.
+
+20
+
+443.122
+
+Förderung der internationalen Präsenz des Schweizer Filmschaffens
+und die MEDIA-Ersatz-Massnahmen. V des EDI
+
 4 Je nach Herkunftsland des Films gelten folgende Ansätze:
 Herkunftsland
 
@@ -1405,12 +1527,10 @@ Eintritt (in Franken)
 
 Frankreich, Grossbritannien
 0.40
-Deutschland,
-Italien, Spanien
+Deutschland, Italien,
+Spanien
 0.55
-Andere
-MEDIA-Länder
-0.90
+Andere MEDIA-Länder 0.80
 
 1–25 000 Eintritte
 (150 % des Grundbetrags, in Franken)
@@ -1432,16 +1552,13 @@ in Franken)
 0.14
 
 0.82
+1.20
 
 0.55
+0.80
 
 0.20
-
-1.35
-
-0.90
-
-0.30
+0.28.27
 
 5 Übersteigt der Gesamtbetrag aller Gutschriften eines Kalenderjahrs die zur Verfü-
 
@@ -1472,18 +1589,7 @@ die Promotionskosten von ausländischen Filmen aus MEDIA-Ländern.
 
 2 Ausgeschlossen ist die Reinvestition in die Promotion von Filmen, deren Verleih
 
-vom BAK mit selektiver Verleihförderung nach dieser Verordnung oder nach Artikel 7 Absatz 2 Buchstabe e FiFV9 gefördert wird.
-
-9
-
-SR 443.113
-
-19
-
-443.122
-
-Filmwesen
-
+vom BAK mit selektiver Verleihförderung nach dieser Verordnung oder nach Artikel 7 Absatz 2 Buchstabe e FiFV28 gefördert wird.
 3 Anrechenbar für die Reinvestition sind:
 
 a.
@@ -1504,9 +1610,35 @@ Zulässiger Anteil der Reinvestition an den anrechenbaren Kosten
 
 Die Reinvestition der Gutschriften darf die folgenden Anteile an den anrechenbaren
 Kosten nicht überschreiten:
+27
+28
+
+Fassung gemäss Ziff. I der V des EDI vom 8. Juni 2018, in Kraft seit 1. Juli 2018
+(AS 2018 2353).
+SR 443.113
+
+21
+
+443.122
+
+Filmwesen
+
 Art der Reinvestition
 
 Zulässiger Anteil an den anrechenbaren Kosten nach Herkunftsland des Films
+
+Koproduktion von europäischen
+Filmen
+Ankauf der Auswertungsrechte
+(Minimumgarantie) vor Abschluss
+der Dreharbeiten
+Ankauf der Auswertungsrechte
+(Minimumgarantie) nach Abschluss
+der Dreharbeiten
+Promotion europäischer Filme
+(Kosten für den Kinostart)
+Art. 55
+
 Frankreich, Grossbri- Deutschland,
 tannien
 Italien, Spanien
@@ -1514,18 +1646,9 @@ Italien, Spanien
 Andere
 MEDIA-Länder
 
-Koproduktion von europäischen
-Filmen
-
 60 %
 
 60 %
-
-60 %
-
-Ankauf der Auswertungsrechte
-(Minimumgarantie) vor Abschluss
-der Dreharbeiten
 
 60 %
 
@@ -1533,9 +1656,7 @@ der Dreharbeiten
 
 60 %
 
-Ankauf der Auswertungsrechte
-(Minimumgarantie) nach Abschluss
-der Dreharbeiten
+60 %
 
 40 %
 
@@ -1543,16 +1664,11 @@ der Dreharbeiten
 
 60 %
 
-Promotion europäischer Filme
-(Kosten für den Kinostart)
-
 50 %
 
 50 %
 
 60 %
-
-Art. 55
 
 Auszahlungsmodalitäten
 
@@ -1563,13 +1679,6 @@ Auszahlungsmodalitäten
 
 finanzierung nachgewiesen ist. Sie beträgt höchstens 60 Prozent des Reinvestitionsbetrags.
 3 Die zweite Rate wird ausbezahlt, nachdem die Abrechnung vorgelegt wurde.
-
-20
-
-Förderung der internationalen Präsenz des Schweizer Filmschaffens
-und die MEDIA-Ersatz-Massnahmen. V des EDI
-
-443.122
 
 6. Abschnitt:
 Weiterbildungsprojekte mit europäischer beziehungsweise
@@ -1599,9 +1708,16 @@ Förderbare Projekte
 Finanzhilfen können gewährt werden für:
 a.
 
-Weiterbildungsprojekte, die sich durch einen interdisziplinären Ansatz auszeichnen und dazu beitragen, dass die teilnehmenden Filmschaffenden bei
-ihrer Arbeit einen europäischen beziehungsweise internationalen Ansatz verfolgen;
+22
 
+Weiterbildungsprojekte, die sich durch einen interdisziplinären Ansatz auszeichnen und dazu beitragen, dass die teilnehmenden Filmschaffenden bei
+
+Förderung der internationalen Präsenz des Schweizer Filmschaffens
+und die MEDIA-Ersatz-Massnahmen. V des EDI
+
+443.122
+
+ihrer Arbeit einen europäischen beziehungsweise internationalen Ansatz verfolgen;
 b.
 
 Weiterbildungsprojekte in folgenden Bereichen:
@@ -1627,19 +1743,13 @@ richten:
 9. Personen, die neue digitale Inhalte anbieten,
 10. Animationsfilmer und -filmerinnen,
 11. Postproduktionsmitarbeiter und -mitarbeiterinnen,
-
-21
-
-443.122
-
-Filmwesen
-
 12. Personen aus dem juristischen oder dem Finanzsektor, die im audiovisuellen Sektor tätig sind.
+
 Art. 58
 
 Besondere Anforderungen bei Kumulierung von Förderinstrumenten
 
-Wird ein Projekt oder eine gesuchstellende Organisation vom BAK auch mit Finanzhilfen nach der FiFV10 gefördert, so ist zum Budget und zum Finanzierungsplan
+Wird ein Projekt oder eine gesuchstellende Organisation vom BAK auch mit Finanzhilfen nach der FiFV29 gefördert, so ist zum Budget und zum Finanzierungsplan
 für das nach dieser Verordnung beantragte Projekt zusätzlich ein Gesamtbudget und
 ein Gesamtfinanzierungsplan einzureichen.
 Art. 59
@@ -1647,6 +1757,8 @@ Art. 59
 Anrechenbare Kosten
 
 1 Anrechenbar sind folgende Kosten:
+
+29
 
 a.
 
@@ -1660,7 +1772,14 @@ c.
 
 Kosten für die Auftragsvergabe an Dritte;
 
+SR 443.113
+
+23
+
+443.122
 d.
+
+Filmwesen
 
 höchstens 7 Prozent Handlungsunkosten, sofern die entsprechenden Aufwendungen nicht separat budgetiert sind.
 
@@ -1680,30 +1799,20 @@ Kriterien
 Punkte
 
 Inhaltliche Relevanz in Bezug auf Trends und Bedürfnisse der Industrie,
-internationale Dimension, Innovation im Vergleich mit anderen europäischen Angeboten, Partnerschaften
-30
-Inhaltliche Qualität, Methodologie (Format, Zielgruppe, Know-how, Effizienz des Angebots)
+internationale Dimension, Innovation im Vergleich mit anderen europäi30
+schen Angeboten, Partnerschaften
+Inhaltliche Qualität und Methodologie, insbesondere Format, Zielgruppe,
+Know-how, Effizienz des Angebots
 40
-Verbreitung der Resultate, Wirkung (auf Teilnehmende, Projekte, Firmen,
-den audiovisuellen Sektor, den Zugang zu internationalen Netzwerken und
-Märkten für die Teilnehmerinnen und Teilnehmer), strukturierender Effekt,
+Verbreitung der Resultate, Wirkung auf Teilnehmende, Projekte, Firmen und
+den audiovisuellen Sektor, Zugang für die Teilnehmerinnen und Teilnehmer
+zu internationalen Netzwerken und zu Märkten, strukturierender Effekt,
 Nachhaltigkeit
-10
-Qualität des Teams (bezüglich internationaler technischer und pädagogischer Expertise)
 20
+Qualität des Teams bezüglich internationaler technischer und
+pädagogischer Expertise
+10.30
 3 Förderbar sind Projekte, die mindestens 50 Punkte erreichen.
-
-10
-
-22
-
-SR 443.113
-
-Förderung der internationalen Präsenz des Schweizer Filmschaffens
-und die MEDIA-Ersatz-Massnahmen. V des EDI
-
-443.122
-
 4 Übersteigen die förderbaren Projekte die für einen Eingabetermin verfügbaren
 Kredite, so werden die Projekte mit der höchsten Punktzahl gefördert.
 
@@ -1727,6 +1836,18 @@ Restfinanzierung nachgewiesen ist. Sie beträgt höchstens 60 Prozent.
 2 Die zweite Rate wird ausbezahlt, nachdem die Abrechnung und ein Abschlussbe-
 
 richt vorgelegt wurden.
+
+30
+
+24
+
+Fassung gemäss Ziff. I der V des EDI vom 8. Juni 2018, in Kraft seit 1. Juli 2018
+(AS 2018 2353).
+
+Förderung der internationalen Präsenz des Schweizer Filmschaffens
+und die MEDIA-Ersatz-Massnahmen. V des EDI
+
+443.122
 
 7. Abschnitt:
 Marktzugang europäischer Filmschaffender und ihrer Werke
@@ -1774,11 +1895,6 @@ c.
 
 gemeinsame Promotionsmittel zur Verfügung stehen, die die Information
 über audiovisuelle Werke und deren Verbreitung erleichtern.
-23
-
-443.122
-
-Filmwesen
 
 3 Keine Finanzhilfen können gewährt werden für digitale Filmvertriebsplattformen.
 
@@ -1787,7 +1903,7 @@ Art. 65
 Besondere Anforderungen bei einer Kumulierung von
 Förderungsinstrumenten
 
-Wird ein Projekt oder eine gesuchstellende Organisation vom BAK auch mit Finanzhilfen nach der FiFV11 gefördert, so ist zum Budget und zum Finanzierungsplan
+Wird ein Projekt oder eine gesuchstellende Organisation vom BAK auch mit Finanzhilfen nach der FiFV31 gefördert, so ist zum Budget und zum Finanzierungsplan
 für das nach dieser Verordnung beantragte Projekt zusätzlich ein Gesamtbudget und
 ein Gesamtfinanzierungsplan einzureichen.
 Art. 66
@@ -1799,7 +1915,17 @@ Anrechenbare Kosten
 bis zwei Monaten nach Projektabschluss anfallen:
 a.
 
+31
+
 höchstens 40 Prozent der Gesamtkosten für Personalkosten des Projekts;
+
+SR 443.113
+
+25
+
+443.122
+
+Filmwesen
 
 b.
 
@@ -1841,18 +1967,7 @@ Art. 68
 Bemessung der Finanzhilfe
 
 Die Finanzhilfe darf höchstens 60 Prozent der anrechenbaren Kosten betragen.
-11
-
-24
-
-SR 443.113
-
-Förderung der internationalen Präsenz des Schweizer Filmschaffens
-und die MEDIA-Ersatz-Massnahmen. V des EDI
-
 Art. 69
-
-443.122
 
 Auszahlungsmodalitäten
 
@@ -1873,10 +1988,17 @@ Ein Gesuch um Finanzhilfen der Programmations- und Promotionsförderung kann
 eine juristische Person mit Sitz in der Schweiz stellen:
 a.
 
+26
+
 die mehrheitlich im Besitz von Personen mit Wohnsitz in der Schweiz ist;
 und
 
+Förderung der internationalen Präsenz des Schweizer Filmschaffens
+und die MEDIA-Ersatz-Massnahmen. V des EDI
+
 b.
+
+443.122
 
 deren leitende Angestellte ihren Wohnsitz in der Schweiz haben.
 
@@ -1921,17 +2043,13 @@ auf ein bestimmtes Thema wie Medizin, Umwelt oder Wissenschaft fokussiert sind;
 b.
 
 auf Werbefilme, Live-Aufnahmen, Videoclips, Computerspiele, Amateurfilme, Handyfilme oder künstlerische Werke ohne narrativen Charakter ausgerichtet sind.
-25
 
-443.122
 Art. 72
-
-Filmwesen
 
 Besondere Anforderungen bei einer Kumulation von
 Förderungsinstrumenten
 
-Wird ein Projekt oder eine gesuchstellende Organisation vom BAK auch mit Finanzhilfen nach der FiFV12 gefördert, so ist zum Budget und zum Finanzierungsplan
+Wird ein Projekt oder eine gesuchstellende Organisation vom BAK auch mit Finanzhilfen nach der FiFV32 gefördert, so ist zum Budget und zum Finanzierungsplan
 für das nach dieser Verordnung beantragte Projekt zusätzlich ein Gesamtbudget und
 ein Gesamtfinanzierungsplan einzureichen.
 Art. 73
@@ -1940,6 +2058,8 @@ Anrechenbare Kosten
 
 1 Anrechenbar sind 70 Prozent der folgenden Projektkosten:
 
+32
+
 a.
 
 Kosten für die Filmvorführung (Transport, Untertitelung, Lizenzgebühren);
@@ -1947,6 +2067,14 @@ Kosten für die Filmvorführung (Transport, Untertitelung, Lizenzgebühren);
 b.
 
 Tagespauschalen für Reise und Aufenthalt der den Film begleitenden Filmschaffenden;
+
+SR 443.113
+
+27
+
+443.122
+
+Filmwesen
 
 c.
 
@@ -2014,18 +2142,6 @@ Förderungskriterien und ihre Gewichtung
 
 zu machen.
 2 Die Gewichtung der Kriterien wird gemäss folgender Tabelle vorgenommen:
-
-12
-
-26
-
-SR 443.113
-
-Förderung der internationalen Präsenz des Schweizer Filmschaffens
-und die MEDIA-Ersatz-Massnahmen. V des EDI
-
-443.122
-
 Kriterien
 
 Punkte
@@ -2035,16 +2151,28 @@ Europäische Dimension der Programmation
 Publikumszahlen, Wirkung auf die Verbreitung europäischer Filme
 Qualität des Teams
 
-40
-20
 30
-10
+30
+30
+10.33
 
 3 Förderbar sind Projekte, die mindestens 50 Punkte erreichen.
 4 Übersteigen die förderbaren Projekte die für einen Eingabetermin verfügbaren
 Kredite, so werden die Projekte mit der höchsten Punktzahl gefördert.
 
+33
+
+28
+
+Fassung gemäss Ziff. I der V des EDI vom 8. Juni 2018, in Kraft seit 1. Juli 2018
+(AS 2018 2353).
+
+Förderung der internationalen Präsenz des Schweizer Filmschaffens
+und die MEDIA-Ersatz-Massnahmen. V des EDI
+
 Art. 75
+
+443.122
 
 Bemessung der Finanzhilfe
 
@@ -2098,27 +2226,33 @@ Restfinanzierung nachgewiesen ist. Sie beträgt höchstens 60 Prozent.
 2 Die zweite Rate wird ausbezahlt, nachdem die Abrechnung und ein Abschlussbe-
 
 richt vorgelegt wurden.
-27
-
-443.122
-
-Filmwesen
 
 4. Kapitel: Schlussbestimmungen
-Art. 77
+Art. 7734
 
-Übergangsbestimmungen
+Übergangsbestimmung
 
-Diese Verordnung findet auf die Berechnung der Gutschriften der erfolgsabhängigen
-Verleihförderung ab 1. Januar 2016 Anwendung.
+Die Berechnung der Gutschriften der erfolgsabhängigen Verleihförderung (Art. 52
+Abs. 4) für das Kalenderjahr 2018 erfolgt nach den Ansätzen des bisherigen Rechts.
+
+34
+
+Fassung gemäss Ziff. I der V des EDI vom 8. Juni 2018, in Kraft seit 1. Juli 2018
+(AS 2018 2353).
+
+29
+
+443.122
 Art. 78
+
+Filmwesen
 
 Inkrafttreten
 
 1 Diese Verordnung tritt auf den 1. Juli 2016 in Kraft.
 2 Die Anhänge gelten bis zum 31. Dezember 2020.
 
-28
+30
 
 443.122
 
@@ -2185,7 +2319,7 @@ Weiterbildungsprogrammen teilnehmen.
 
 Indikatoren sind:
 a. die Anzahl der Teilnehmenden nach Art der besuchten Veranstaltungen;
-29
+31
 
 443.122
 b.
@@ -2213,7 +2347,7 @@ Das BAK führt eine globale Evaluation der Massnahmen nach dem Förderungskonzep
 
 Die Auswirkungen der Massnahmen auf die übrigen Filmförderungsinstrumente des Bundes werden bei dieser Evaluation ebenfalls überprüft.
 
-30
+32
 
 Förderung der internationalen Präsenz des Schweizer Filmschaffens
 und die MEDIA-Ersatz-Massnahmen. V des EDI
@@ -2279,7 +2413,7 @@ c. das Herkunftsland der geförderten Filme;
 d. die Anteil der Förderung an den Kosten der Filmpromotion und an den
 Kosten für den Ankauf von Filmen.
 
-31
+33
 
 443.122
 
@@ -2338,4 +2472,4 @@ Das BAK führt eine globale Evaluation der Massnahmen nach dem Förderungskonzep
 
 Die Auswirkungen der Massnahmen auf die übrigen Filmförderungsinstrumente des Bundes werden bei dieser Evaluation ebenfalls überprüft.
 
-32
+34

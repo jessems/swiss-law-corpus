@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/292"
 title: "Ordinanza del DFI del 21 aprile 2016 sulla promozione della presenza internazionale della cinematografia svizzera e sulle misure compensative MEDIA (OPICin)"
 short: "OPICin"
 lang: "it"
-version: "2016-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/292/20160701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2016-292-20160701-it-pdf-a.pdf"
+version: "2018-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/292/20180701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2016-292-20180701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,7 +18,7 @@ sulle misure compensative MEDIA
 443.122
 
 (OPICin)
-del 21 aprile 2016 (Stato 1° luglio 2016)
+del 21 aprile 2016 (Stato 1° luglio 2018)
 
 Il Dipartimento federale dell’interno (DFI),
 visti gli articoli 8 capoverso 2 e 11 capoverso 1 della legge del 14 dicembre 20011
@@ -347,35 +347,69 @@ i cortometraggi.
 
 2 Possono beneficiare di un sostegno film svizzeri e film riconosciuti come coprodu-
 
-zioni svizzere con l’estero realizzati da un regista svizzero.
-Art. 15
+zioni svizzere con l’estero.6
+Art. 157
 
 Manifestazioni che possono beneficiare di un sostegno
 
 L’UFC pubblica l’elenco dei principali festival cinematografici, mercati del film e
 cerimonie di premiazione internazionali per i quali può essere concesso un sostegno
-e i contributi massimi applicabili alle singole manifestazioni e sezioni.
-Art. 16
+e i contributi forfettari o massimi applicabili alle singole manifestazioni e sezioni.
+Art. 168
 
 Spese computabili
 
-Sono computabili le spese per le seguenti voci di preventivo:
+1 Sono computabili le spese per le seguenti voci di preventivo:
+
+6
+7
+8
+
 a.
 
-spese per il materiale pubblicitario e promozionale, in particolare per la partecipazione a mercati del film e cerimonie di premiazione;
+spese per le misure pubblicitarie e promozionali, in particolare per la partecipazione a mercati del film e cerimonie di premiazione;
 
 b.
 
 tasse d’iscrizione;
 
+Nuovo testo giusta il n. I dell’O del DFI dell’8 giu. 2018, in vigore dal 1° lug. 2018
+(RU 2018 2353).
+Nuovo testo giusta il n. I dell’O del DFI dell’8 giu. 2018, in vigore dal 1° lug. 2018
+(RU 2018 2353).
+Nuovo testo giusta il n. I dell’O del DFI dell’8 giu. 2018, in vigore dal 1° lug. 2018
+(RU 2018 2353).
+
+5
+
+443.122
+
+Cinematografia
+
 c.
 
-spese di viaggio delle persone partecipanti;
+spese di viaggio e spese aggiuntive per vitto e alloggio delle persone partecipanti;
 
 d.
 
-spese per la sottotitolazione.
+costi di sottotitolatura.
 
+2 Le spese per vitto e alloggio di cui al capoverso 1 lettera c sono determinate dai
+
+valori indicativi applicabili ai collaboratori del Dipartimento federale degli affari
+esteri.
+Art. 16a9
+
+Calcolo degli aiuti finanziari
+
+1 L’aiuto finanziario può ammontare al massimo al 70 per cento delle spese compu-
+
+tabili.
+2 Gli aiuti finanziari per la partecipazione a festival sono calcolati in forma forfetta-
+
+ria fino a 3000 franchi. L’importo forfettario è calcolato in base alla media delle
+spese computabili previste per la partecipazione al festival interessato o alla sezione
+interessata.
 Art. 17
 
 Presentazione delle domande e priorità
@@ -383,12 +417,6 @@ Presentazione delle domande e priorità
 1 Le domande devono essere presentate almeno due settimane prima della partecipa-
 
 zione.
-5
-
-443.122
-
-Cinematografia
-
 2 Le domande devono comprendere i documenti seguenti:
 
 a.
@@ -403,27 +431,45 @@ c.
 
 le filmografie delle persone partecipanti;
 
-d.
+d.10
 
-il preventivo.
+il preventivo, se l’aiuto finanziario non è calcolato in forma forfettaria.
 
-3 Le domande sono approvate, entro i limiti dei crediti stanziati, nell’ordine della
+3 Le
 
-data di ricezione.
-Art. 18
+domande sono trattate nell’ordine della data di ricezione. Il pagamento
+dell’aiuto finanziario ha luogo entro i limiti dei crediti stanziati.11
+Art. 1812
 
 Modalità di versamento
 
-1 Gli aiuti finanziari fino a 10 000 franchi sono concessi sotto forma di forfait se la
+1 Gli importi forfettari per la partecipazione a festival fino a 3000 franchi sono
 
-partecipazione è confermata ed è documentato il finanziamento residuo.
-2 Gli aiuti finanziari fino a 5000 franchi sono versati immediatamente.
-3 Gli aiuti finanziari superiori a 5000 franchi sono versati a rate. Entro un mese dalla
+versati se sono disponibili i relativi giustificativi. Entro due mesi dalla partecipazione deve essere presentato un breve rapporto.
+2 Gli altri aiuti finanziari sono versati su presentazione dei documenti giustificativi
 
-partecipazione deve essere presentato un breve rapporto.
-4 L’UFC trattiene il 50 per cento dell’aiuto finanziario fino alla presentazione del
+necessari, di un conteggio e di un breve rapporto. Tali documenti devono essere
+presentati entro due mesi dalla partecipazione.
+9
+10
+11
+12
 
-rapporto.
+6
+
+Introdotto dal n. I dell’O del DFI dell’8 giu. 2018, in vigore dal 1° lug. 2018
+(RU 2018 2353).
+Nuovo testo giusta il n. I dell’O del DFI dell’8 giu. 2018, in vigore dal 1° lug. 2018
+(RU 2018 2353).
+Nuovo testo giusta il n. I dell’O del DFI dell’8 giu. 2018, in vigore dal 1° lug. 2018
+(RU 2018 2353).
+Nuovo testo giusta il n. I dell’O del DFI dell’8 giu. 2018, in vigore dal 1° lug. 2018
+(RU 2018 2353).
+
+Promozione della presenza internazionale della cinematografia svizzera e
+misure compensative MEDIA. O del DFI
+
+443.122
 
 Sezione 4: Formazione continua di cineasti svizzeri
 Art. 19
@@ -456,9 +502,6 @@ dell’Unione europea.
 
 essere concessi aiuti finanziari per la partecipazione a programmi di
 formazione continua nei seguenti ambiti:
-
-6
-
 a.
 
 sviluppo del pubblico, stesura di sceneggiature, marketing, distribuzione e
@@ -473,12 +516,7 @@ c.
 
 sviluppo di opere e loro produzione;
 
-Promozione della presenza internazionale della cinematografia svizzera e
-misure compensative MEDIA. O del DFI
-
 d.
-
-443.122
 
 opportunità e sfide del passaggio al digitale.
 
@@ -520,6 +558,12 @@ suo nesso con la pratica;
 c.
 
 il genere e l’importo delle spese preventivate.
+
+7
+
+443.122
+
+Cinematografia
 
 2 Le domande sono autorizzate, entro i limiti dei crediti stanziati, nell’ordine della
 
@@ -566,17 +610,10 @@ Art. 25
 Modalità di versamento
 
 1 L’aiuto finanziario è versato in due rate.
-
-7
-
-443.122
-
-Cinematografia
-
 2 La prima rata è versata quando è assicurata la partecipazione alla formazione
 
-continua ed è documentato il finanziamento residuo. Essa ammonta al massimo al 60
-per cento.
+continua ed è fornita prova del finanziamento residuo. Essa ammonta al massimo al
+60 per cento.13
 3 La seconda rata è versata dopo che sono stati presentati il conteggio e il rapporto
 
 finale. I diplomi, gli attestati di partecipazione e altri certificati delle prestazioni
@@ -593,9 +630,20 @@ Strumenti di promozione
 sative MEDIA:
 a.
 
+13
+
+8
+
 aiuti finanziari della promozione cinematografica selettiva per lo sviluppo di
 opere audiovisive con un potenziale europeo (promozione di singoli progetti
 e di pacchetti di progetti);
+Nuovo testo giusta il n. I dell’O del DFI dell’8 giu. 2018, in vigore dal 1° lug. 2018
+(RU 2018 2353).
+
+Promozione della presenza internazionale della cinematografia svizzera e
+misure compensative MEDIA. O del DFI
+
+443.122
 
 b.
 
@@ -641,13 +689,6 @@ Competenza
 1 La competenza di autorizzare aiuti finanziari nel quadro delle misure compensative
 
 MEDIA spetta all’UFC.
-8
-
-Promozione della presenza internazionale della cinematografia svizzera e
-misure compensative MEDIA. O del DFI
-
-443.122
-
 2 Se non dispone delle necessarie conoscenze specifiche, l’UFC sottopone per peri-
 
 zia le domande per misure compensative MEDIA a esperti che svolgono questa
@@ -675,6 +716,12 @@ d.
 procedere all’esame preliminare dei conteggi e del rispetto di altri obblighi
 previsti dal diritto in materia di sussidi.
 
+9
+
+443.122
+
+Cinematografia
+
 4 L’estensione dei compiti, l’indennizzo, le modalità di collaborazione e il controllo
 
 statale sono oggetto di un contratto di prestazioni tra l’associazione «Creative
@@ -698,13 +745,12 @@ b.
 al momento della presentazione della domanda esiste da almeno 12 mesi e
 può documentarlo;
 
-c.
-
-ha prodotto almeno un’opera che:
-1. soddisfi i criteri per il sostegno allo sviluppo di progetti singoli, e
-2. sia stata distribuita commercialmente nei tre anni civili precedenti
-l’anno in cui è presentata la domanda;
-
+c.14 nei cinque anni civili precedenti l’anno in cui è presentata la domanda ha
+prodotto almeno un’opera che:
+1. soddisfi i criteri per il sostegno di progetti singoli, e
+2. nei tre anni civili precedenti l’anno in cui è presentata la domanda sia
+stata commercializzata nei cinema in almeno un Paese al di fuori della
+Svizzera;
 d.
 
 detiene la maggioranza dei diritti dell’opera per la quale chiede un sostegno;
@@ -714,12 +760,7 @@ e.
 ha allestito il conteggio per un eventuale sostegno a un pacchetto di progetti
 secondo gli articoli 36–43.
 
-9
-
-443.122
 Art. 30
-
-Cinematografia
 
 Progetti che possono beneficiare di un sostegno
 
@@ -736,6 +777,10 @@ come coproduzioni internazionali.
 
 3 Possono essere concessi aiuti finanziari per:
 
+14
+
+10
+
 a.
 
 progetti di film per il cinema della durata minima di 60 minuti;
@@ -744,10 +789,25 @@ b.
 
 progetti di film per la televisione o progetti audiovisivi per i quali è prevista
 una prima commercializzazione digitale (p. es. serie web) della durata minima di:
-1. per i film di fiction: 90 minuti,
-2. per i film d’animazione: 24 minuti,
-3. per i documentari creativi: 50 minuti.
 
+Nuovo testo giusta il n. I dell’O del DFI dell’8 giu. 2018, in vigore dal 1° lug. 2018
+(RU 2018 2353).
+
+Promozione della presenza internazionale della cinematografia svizzera e
+misure compensative MEDIA. O del DFI
+
+1.
+2.
+3.
+
+443.122
+
+per i film di fiction: 90 minuti,
+per i film d’animazione: 24 minuti,
+per i documentari creativi: 50 minuti;
+
+c.15 progetti audiovisivi non lineari, come i progetti di realtà virtuale, se gli elementi narrativi impiegati sono paragonabili a progetti cinematografici dei
+singoli generi.
 4 Le riprese possono iniziare al più presto otto mesi dopo la presentazione della
 
 domanda.
@@ -793,14 +853,6 @@ Requisiti particolari in caso di cumulo di strumenti di promozione
 
 Se per un progetto cinematografico è previsto il cumulo di diversi strumenti di
 promozione dell’UFC, oltre al preventivo e al piano finanziario per lo sviluppo del
-
-10
-
-443.122
-
-Promozione della presenza internazionale della cinematografia svizzera e
-misure compensative MEDIA. O del DFI
-
 progetto oggetto di una domanda secondo la presente ordinanza devono essere
 presentati un preventivo e un piano finanziario globali.
 Art. 32
@@ -809,6 +861,18 @@ Spese computabili
 
 Sono computabili le spese previste per lo sviluppo del progetto, dalla presentazione
 della domanda fino al giorno d’inizio delle riprese, per le seguenti voci di preventivo:
+
+15
+
+Introdotta dal n. I dell’O del DFI dell’8 giu. 2018, in vigore dal 1° lug. 2018
+(RU 2018 2353).
+
+11
+
+443.122
+
+Cinematografia
+
 a.
 
 acquisizione dei diritti d’autore, comprese le spese già maturate e pagate nei
@@ -864,30 +928,42 @@ Criteri
 
 Punti
 
-Qualità del progetto e potenziale di diffusione a livello europeo
-50
+Qualità del progetto e potenziale di diffusione a livello europeo,
+specialmente rilevanza e valore aggiunto europeo
 Qualità della strategia di sviluppo
-10
 Qualità della strategia di diffusione e di marketing a livello europeo
 e internazionale
-20
-Esperienza, potenziale, coerenza e qualità del team artistico
-10
+Esperienza, potenziale, coerenza e qualità del team artistico,
+nonché organizzazione del team di progetto
 Qualità della strategia di finanziamento e fattibilità del progetto
-10
-3 Possono beneficiare di un sostegno i progetti che raggiungono almeno 70 punti.
 
-Progetti che raggiungono almeno 70 punti ricevono 5 punti supplementari se si
+50
+10
+20
+10
+10. 16
+
+3 Possono beneficiare di un sostegno i progetti che raggiungono almeno 70 punti. I
+
+progetti che raggiungono almeno 70 punti ricevono 5 punti supplementari se si
 indirizzano a un pubblico sotto i 16 anni e 5 punti supplementari se sono concepiti
 come coproduzione svizzera con l’estero e se al momento della presentazione della
-11
+domanda possono presentare un corrispondente contratto preliminare con una società di produzione indipendente di un Paese che partecipa a EURIMAGES. I progetti
+
+16
+
+12
+
+Nuovo testo giusta il n. I dell’O del DFI dell’8 giu. 2018, in vigore dal 1° lug. 2018
+(RU 2018 2353).
+
+Promozione della presenza internazionale della cinematografia svizzera e
+misure compensative MEDIA. O del DFI
 
 443.122
 
-Cinematografia
-
-domanda possono presentare un corrispondente contratto preliminare con una
-società di produzione indipendente di un Paese che partecipa a EURIMAGES.
+di film di animazione che si indirizzano a un pubblico sotto i 16 anni non ricevono
+per questo alcun punto supplementare.17
 4 Se i progetti che possono beneficiare di un sostegno eccedono i crediti disponibili
 
 alla scadenza del termine di presentazione, sono sostenuti i progetti con il punteggio
@@ -929,6 +1005,24 @@ prova del finanziamento residuo. Essa ammonta al massimo al 60 per cento.
 2 La seconda rata è versata dopo che sono stati presentati il conteggio e un breve
 
 rapporto sullo stato dei lavori del progetto e sul loro seguito.
+3 Se il conteggio del progetto non è allestito entro 12 mesi dal versamento della
+
+prima rata, deve essere presentato spontaneamente un rapporto intermedio corredato
+di un conteggio intermedio. Una proroga di sei mesi è possibile in casi motivati.18
+
+17
+18
+
+Nuovo testo giusta il n. I dell’O del DFI dell’8 giu. 2018, in vigore dal 1° lug. 2018
+(RU 2018 2353).
+Introdotto dal n. I dell’O del DFI dell’8 giu. 2018, in vigore dal 1° lug. 2018
+(RU 2018 2353).
+
+13
+
+443.122
+
+Cinematografia
 
 Sezione 3:
 Sviluppo di opere audiovisive con un potenziale europeo: promozione
@@ -940,9 +1034,6 @@ Requisiti posti alla società richiedente
 Può presentare una domanda di aiuto finanziario della promozione cinematografica
 selettiva per la promozione di pacchetti di progetti qualsiasi società di produzione
 svizzera indipendente, se:
-
-12
-
 a.
 
 la sua attività principale risiede nella realizzazione di film;
@@ -957,15 +1048,7 @@ c.
 nei cinque anni prima di presentare la domanda ha prodotto da sola o in
 veste di coproduttrice responsabile almeno un’opera che:
 1. soddisfi i criteri per il sostegno allo sviluppo di progetti singoli, e
-
-443.122
-
-Promozione della presenza internazionale della cinematografia svizzera e
-misure compensative MEDIA. O del DFI
-
-2.
-
-sia stata distribuita commercialmente in almeno tre Paesi al di fuori della Svizzera nei tre anni civili precedenti l’anno in cui è presentata la
+2. sia stata distribuita commercialmente in almeno tre Paesi al di fuori della Svizzera nei tre anni civili precedenti l’anno in cui è presentata la
 domanda;
 
 d.
@@ -998,12 +1081,25 @@ Progetti che possono beneficiare di un sostegno
 
 I progetti che compongono il pacchetto devono soddisfare i criteri per beneficiare di
 un sostegno di cui all’articolo 30.
-Art. 39
+
+14
+
+Promozione della presenza internazionale della cinematografia svizzera e
+misure compensative MEDIA. O del DFI
+
+Art. 3919
+
+443.122
 
 Spese computabili
 
-Sono computabili le spese presumibili per lo sviluppo del progetto, dalla presentazione della domanda al giorno d’inizio delle riprese, per le voci di preventivo di cui
-all’articolo 32.
+1 Sono computabili le spese presumibili per lo sviluppo del progetto, dalla presenta-
+
+zione della domanda fino al giorno d’inizio delle riprese, per le voci di preventivo di
+cui all’articolo 32.
+2 Non sono computabili gli onorari degli autori e le spese per l’acquisizione dei
+
+diritti d’autore, maturate prima della presentazione della domanda.
 Art. 40
 
 Criteri di promozione e loro ponderazione
@@ -1016,31 +1112,28 @@ Criteri
 
 Punti
 
-Qualità del pacchetto di progetti e potenziale di diffusione a livello 20
-europeo
-Qualità della strategia di sviluppo e di finanziamento e dimensione 20
-europea del pacchetto di progetti
+Qualità dell’approccio seguito nello sviluppo del pacchetto di progetti a
+livello europeo e internazionale, specialmente la rilevanza e il valore
+aggiunto europeo del pacchetto di progetti
+Qualità del contenuto del pacchetto di progetti, qualità della strategia
+di sviluppo e di finanziamento e dimensione europea
 Qualità della strategia di diffusione e di marketing a livello europeo
 e internazionale
-20
 Esperienza, potenziale, coerenza e qualità del team artistico
-10
-13
+nonché organizzazione del team di progetto
+Fattibilità del pacchetto in relazione alla capacità della società
+di produzione
+Capacità innovativa della società di produzione, in particolare
+la capacità di adeguarsi ai mutamenti del mercato audiovisivo
+e di migliorare la sua posizione sul mercato
 
-443.122
-
-Cinematografia
-
-Criteri
-
-Punti
-
-Coerenza tra l’attuazione del pacchetto e le capacità della società di
-produzione (fattibilità)
-10
-Capacità innovativa della società di produzione (capacità di adeguarsi ai mutamenti del mercato audiovisivo e di migliorare la
-propria posizione sul mercato)
 20
+20
+20
+10
+10
+20. 20
+
 3 Possono beneficiare di un sostegno i progetti che raggiungono almeno 70 punti.
 4 Se i progetti che possono beneficiare di un sostegno eccedono i crediti disponibili
 
@@ -1052,7 +1145,21 @@ Cessione e trasferimento di aiuti finanziari
 
 Gli aiuti finanziari previsti per il pacchetto o i progetti che lo compongono non sono
 trasferibili.
+
+19
+20
+
+Nuovo testo giusta il n. I dell’O del DFI dell’8 giu. 2018, in vigore dal 1° lug. 2018
+(RU 2018 2353).
+Nuovo testo giusta il n. I dell’O del DFI dell’8 giu. 2018, in vigore dal 1° lug. 2018
+(RU 2018 2353).
+
+15
+
+443.122
 Art. 42
+
+Cinematografia
 
 Calcolo dell’aiuto finanziario
 
@@ -1083,22 +1190,11 @@ domanda di versamento, è necessario informarne senza indugio l’UFC.
 5 L’ultima rata è versata una volta presentato il conteggio dell’intero pacchetto. Il
 
 conteggio deve essere esaminato da una persona o una società fiduciaria abilitata
-secondo la legge del 16 dicembre 20056 sui revisori.
-
-6
-
-14
-
-RS 221.302
-
-Promozione della presenza internazionale della cinematografia svizzera e
-misure compensative MEDIA. O del DFI
-
-443.122
+secondo la legge del 16 dicembre 200521 sui revisori.
 
 Sezione 4:
-Aiuti finanziari della promozione cinematografica selettiva per
-la distribuzione in Svizzera di film europei
+Aiuti finanziari della promozione cinematografica selettiva per la
+distribuzione in Svizzera di film europei
 Art. 44
 
 Requisiti posti alla società richiedente
@@ -1115,10 +1211,21 @@ Condizioni d’ammissione dei film
 gi documentari e lungometraggi d’animazione:
 a.
 
+21
+
+16
+
 realizzati in misura preponderante da una società di produzione di un Paese
 partecipante a MEDIA;
 
+RS 221.302
+
+Promozione della presenza internazionale della cinematografia svizzera e
+misure compensative MEDIA. O del DFI
+
 b.
+
+443.122
 
 alla cui realizzazione ha partecipato in misura significativa personale artistico e tecnico proveniente da Paesi partecipanti a MEDIA;
 
@@ -1169,12 +1276,6 @@ Laboratorio/postproduzione
 1
 1
 
-15
-
-443.122
-
-Cinematografia
-
 3 Non sono concessi aiuti finanziari per:
 
 a.
@@ -1201,6 +1302,12 @@ film realizzati su ordinazione o a scopo pubblicitario, film con una finalità
 essenzialmente didattica, film che ledono la dignità umana, sono discriminanti, esaltano o minimizzano la violenza o hanno un carattere pornografico
 (art. 16 LCin);
 
+17
+
+443.122
+
+Cinematografia
+
 f.
 
 film per i quali gli accrediti della promozione alla distribuzione legata al
@@ -1211,15 +1318,13 @@ minime o di contributi alla coproduzione;
 
 g.
 
-film ammessi come film di riferimento alla promozione cinematografica legata al successo secondo l’articolo 71 OPCin7 o la cui distribuzione è sostenuta dall’UFC mediante il reinvestimento di accrediti della promozione
+film ammessi come film di riferimento alla promozione cinematografica legata al successo secondo l’articolo 71 OPCin22 o la cui distribuzione è
+sostenuta dall’UFC mediante il reinvestimento di accrediti della promozione
 cinematografica legata al successo di cui agli articoli 13 e 95 OPCin;
 
-h.
-
-film la cui distribuzione è stata sostenuta tramite il fondo di sostegno al cinema del Consiglio d’Europa «Eurimages»8 se la quota di finanziamento
-della Confederazione e la quota di finanziamento del fondo di sostegno al
-cinema «Eurimages» sono superiori al 50 per cento delle spese di distribuzione;
-
+h.23 film la cui distribuzione è stata sostenuta tramite il fondo di sostegno al
+cinema del Consiglio d’Europa «EURIMAGES»24 se la quota di finanziamento della Confederazione e la quota di finanziamento del fondo di sostegno al cinema «EURIMAGES» sono superiori al 50 per cento delle spese di
+distribuzione;
 i.
 
 film ai quali è stata negata due volte una promozione della distribuzione ai
@@ -1230,12 +1335,6 @@ Art. 46
 Spese computabili
 
 Sono computabili le spese delle seguenti voci di preventivo:
-
-7
-8
-
-16
-
 a.
 
 materiale promozionale;
@@ -1247,13 +1346,6 @@ acquisto di superfici pubblicitarie;
 c.
 
 altre spese promozionali;
-RS 443.113
-Regulation 2016 – Distribution Support Programme del 17 dic. 2015, consultabile gratuitamente in Internet all’indirizzo: www.coe.int/it/ > Organizzazione > Eurimages > Distribution > 2016 Regulations for the Distribution Support Programme.
-
-443.122
-
-Promozione della presenza internazionale della cinematografia svizzera e
-misure compensative MEDIA. O del DFI
 
 d.
 
@@ -1270,6 +1362,13 @@ Criteri di promozione e loro ponderazione
 1 I film sono suddivisi nelle categorie seguenti in base alle loro spese di realizza-
 
 zione:
+
+22
+23
+24
+
+18
+
 a.
 
 spese di realizzazione inferiori a 3 milioni di franchi: film piccoli;
@@ -1277,6 +1376,18 @@ spese di realizzazione inferiori a 3 milioni di franchi: film piccoli;
 b.
 
 spese di realizzazione pari o superiori a 3 milioni di franchi: film medi.
+
+RS 443.113
+Nuovo testo giusta il n. I dell’O del DFI dell’8 giu. 2018, in vigore dal 1° lug. 2018
+(RU 2018 2353).
+Règles 2017–2018 – Programme de soutien à la distribution del 13 marzo 2017,
+disponibile gratuitamente su Internet all’indirizzo: www.coe.int/ > FR > Democratie >
+Eurimages > Programmes > Distribution > Réglementation en vigueur.
+
+443.122
+
+Promozione della presenza internazionale della cinematografia svizzera e
+misure compensative MEDIA. O del DFI
 
 2 I punti per film sono calcolati in base alla tabella seguente:
 Criteri
@@ -1310,39 +1421,46 @@ Calcolo dell’aiuto finanziario
 importi massimi:
 Numero di schermi
 
-Importo massimo in franchi
+Importo massimo
+in franchi
 
-2
-3–7
+1–7
 8–14
 15–24
 25–39
-oltre 40
+40–60
+60–99
+oltre 100
 
-5 000
-9 000
-15 000
-25 000
-37 000
-65 000
+5 830
+10 010
+14 300
+22 880
+31 460
+64 200
+111 200. 25
 
 3 Per ogni cinema è conteggiato un solo schermo.
 4 Il film deve vantare almeno due proiezioni per settimana e schermo. Sono consi-
 
 derate unicamente le proiezioni a tariffa ordinaria nei cinema registrati.
-17
-
-443.122
-
-Cinematografia
-
 5 Determinante per il calcolo del contributo è il numero di schermi nella settimana in
 
 cui il film è proiettato sul maggior numero di schermi. In caso di uscita in diverse
 regioni linguistiche della Svizzera nell’arco di 12 mesi, sono prese in considerazione
 separatamente per regione le settimane in cui il film è stato proiettato sul maggior
 numero di schermi e in seguito addizionate.
+25
+
+Nuovo testo giusta il n. I dell’O del DFI dell’8 giu. 2018, in vigore dal 1° lug. 2018
+(RU 2018 2353).
+
+19
+
+443.122
 Art. 49
+
+Cinematografia
 
 Modalità di versamento
 
@@ -1361,12 +1479,11 @@ schermi ed è stato presentato il conteggio.
 Sezione 5:
 Aiuti finanziari della promozione legata al successo per la distribuzione
 in Svizzera di film europei
-Art. 50
+Art. 5026
 
 Requisiti posti alla società richiedente
 
-Può presentare una domanda di aiuto finanziario della promozione alla distribuzione
-legata al successo di film europei in Svizzera qualsiasi società di distribuzione
+Può presentare una domanda di aiuto finanziario della promozione della distribuzione legata al successo di film europei in Svizzera qualsiasi società di distribuzione
 svizzera iscritta nel registro dei distributori che può provare di detenere i diritti
 cinematografici per la Svizzera per il corrispondente periodo di commercializzazione.
 Art. 51
@@ -1395,12 +1512,9 @@ raggiunta oltre la metà dei punti possibili in base alla tabella di cui all’a
 capoverso 2.
 3 Non sono ammessi alla promozione della distribuzione:
 
-18
+26
 
-443.122
-
-Promozione della presenza internazionale della cinematografia svizzera e
-misure compensative MEDIA. O del DFI
+20
 
 a.
 
@@ -1409,9 +1523,18 @@ riprese dal vivo e registrazioni di eventi culturali, quali opere liriche o conc
 b.
 
 film realizzati su ordinazione o a scopo pubblicitario, film con una finalità
-essenzialmente didattica, film che ledono la dignità umana, sono discriminanti, esaltano o minimizzano la violenza o hanno un carattere pornografico
-(art. 16 LCin);
+essenzialmente didattica, film che ledono la dignità umana, sono discrimi-
 
+Nuovo testo giusta il n. I dell’O del DFI dell’8 giu. 2018, in vigore dal 1° lug. 2018
+(RU 2018 2353).
+
+443.122
+
+Promozione della presenza internazionale della cinematografia svizzera e
+misure compensative MEDIA. O del DFI
+
+nanti, esaltano o minimizzano la violenza o hanno un carattere pornografico
+(art. 16 LCin);
 c.
 
 film realizzati in misura preponderante da una società di produzione svizzera.
@@ -1432,28 +1555,30 @@ il Liechtenstein sono detenuti da un distributore svizzero.
 4 A seconda del Paese di provenienza del film sono applicate le aliquote seguenti:
 Paese di provenienza
 
-Importo di base
-per entrata
-(in franchi)
-
-Francia,
-Gran Bretagna
-0,40
+Francia, Gran
+Bretagna
 Germania, Italia,
 Spagna
-0,55
 Altri Paesi partecipanti a MEDIA
-0,90
+
+Importo di base per
+entrata (in franchi)
 
 1–25 000 entrate
 (150 % dell’importo
 di base, in franchi)
 
-25 001–100 000 entrate 100 001–200 000
-(100 % dell’importo entrate (35 %
-di base, in franchi)
-dell’importo
-di base, in franchi)
+25 001–100 000
+entrate (100 %
+dell’importo di base,
+in franchi)
+
+100 001–200 000
+entrate (35 %
+dell’importo di
+base, in franchi)
+
+0,40
 
 0,60
 
@@ -1461,17 +1586,21 @@ di base, in franchi)
 
 0,14
 
+0,55
+
 0,82
 
 0,55
 
 0,20
 
-1,35
+0,80
 
-0,90
+1,20
 
-0,30
+0,80
+
+0,28. 27
 
 5 Se l’importo complessivo di tutti gli accrediti di un anno civile eccede i mezzi a
 
@@ -1486,6 +1615,9 @@ Possibilità di reinvestimento degli accrediti
 1 Gli accrediti della promozione della distribuzione legata al successo secondo la
 
 presente ordinanza possono essere reinvestiti:
+
+27
+
 a.
 
 nella coproduzione di film prodotti in misura preponderante da una società
@@ -1494,19 +1626,22 @@ di produzione di un Paese partecipante a MEDIA;
 b.
 
 in opzioni sui diritti cinematografici o nell’acquisto dei diritti cinematografici di film esteri di Paesi partecipanti a MEDIA (garanzie minime);
-19
 
-443.122
 c.
-
-Cinematografia
 
 nelle spese di promozione di film esteri di Paesi partecipanti a MEDIA.
 
-2 È escluso il reinvestimento nella promozione di film la cui distribuzione è soste-
+Nuovo testo giusta il n. I dell’O del DFI dell’8 giu. 2018, in vigore dal 1° lug. 2018
+(RU 2018 2353).
 
-nuta dall’UFC mediante la promozione selettiva della distribuzione secondo la
-presente ordinanza o secondo l’articolo 7 capoverso 2 lettera e OPCin9.
+21
+
+443.122
+
+Cinematografia
+
+2 È escluso il reinvestimento nella promozione di film la cui distribuzione è sostenuta dall’UFC mediante la promozione selettiva della distribuzione secondo la
+presente ordinanza o secondo l’articolo 7 capoverso 2 lettera e OPCin28.
 3 Sono computabili per il reinvestimento:
 
 a.
@@ -1545,8 +1680,8 @@ Promozione di film europei
 50 %
 Art. 55
 
-Germania,
-Italia, Spagna
+Germania, Italia,
+Spagna
 
 Altri Paesi
 partecipanti a
@@ -1579,9 +1714,9 @@ la prova del finanziamento residuo. Essa ammonta al massimo al 60 per cento
 dell’importo reinvestito.
 3 La seconda rata è versata dopo che è stato presentato il conteggio.
 
-9
+28
 
-20
+22
 
 RS 443.113
 
@@ -1648,7 +1783,7 @@ professionali:
 11. specialisti in postproduzione,
 12. persone del settore giuridico o finanziario attive nel settore audiovisivo.
 
-21
+23
 
 443.122
 Art. 58
@@ -1658,7 +1793,7 @@ Cinematografia
 Requisiti particolari in caso di cumulo di strumenti di promozione
 
 Se un progetto o un’organizzazione richiedente sono sostenuti anche mediante aiuti
-finanziari dell’UFC secondo l’OPCin10, oltre al preventivo e al piano finanziario per
+finanziari dell’UFC secondo l’OPCin29, oltre al preventivo e al piano finanziario per
 il progetto oggetto di una domanda secondo la presente ordinanza devono essere
 presentati un preventivo e un piano finanziario globali.
 Art. 59
@@ -1702,27 +1837,32 @@ Punti
 Rilevanza del contenuto in funzione delle tendenze e dei bisogni
 dell’industria, dimensione internazionale, innovazione rispetto ad altre
 offerte europee, partenariati
-30
-Qualità del contenuto, metodologia (formato, gruppo di destinatari,
+Qualità del contenuto e della metodologia (formato, gruppo di destinatari,
 know-how, efficienza dell’offerta)
+Diffusione dei risultati, impatto su partecipanti, progetti, imprese e
+sul settore audiovisivo, accesso per i partecipanti alle reti e ai mercati
+internazionali, effetto strutturante, sostenibilità
+Qualità del team riguardo a perizia tecnica e pedagogica internazionale
+
+30
 40
-Diffusione dei risultati, impatto (su partecipanti, progetti e imprese,
-sul settore audiovisivo, sull’accesso dei partecipanti alle reti e ai
-mercati internazionali), effetto strutturante, sostenibilità
-10
-Qualità del team (perizia tecnica e pedagogica internazionale)
 20
+10. 30
+
 3 Possono beneficiare di un sostegno i progetti che raggiungono almeno 50 punti.
 4 Se i progetti che possono beneficiare di un sostegno eccedono i crediti disponibili
 
 alla scadenza del termine di presentazione, sono sostenuti i progetti con il punteggio
 più elevato.
 
-10
+29
+30
 
-22
+24
 
 RS 443.113
+Nuovo testo giusta il n. I dell’O del DFI dell’8 giu. 2018, in vigore dal 1° lug. 2018
+(RU 2018 2353).
 
 Promozione della presenza internazionale della cinematografia svizzera e
 misure compensative MEDIA. O del DFI
@@ -1800,7 +1940,7 @@ mettere a disposizione mezzi promozionali comuni che facilitino l’informazione
 
 digitali.
 
-23
+25
 
 443.122
 Art. 65
@@ -1810,7 +1950,7 @@ Cinematografia
 Requisiti particolari in caso di cumulo di strumenti di promozione
 
 Se un progetto o un’organizzazione richiedente sono sostenuti anche mediante aiuti
-finanziari dell’UFC secondo l’OPCin11, oltre al preventivo e al piano finanziario per
+finanziari dell’UFC secondo l’OPCin31, oltre al preventivo e al piano finanziario per
 il progetto oggetto di una domanda secondo la presente ordinanza devono essere
 presentati un preventivo e un piano finanziario globali.
 Art. 66
@@ -1871,9 +2011,9 @@ Calcolo dell’aiuto finanziario
 
 L’aiuto finanziario non può superare il 60 per cento delle spese computabili.
 
-11
+31
 
-24
+26
 
 RS 443.113
 
@@ -1951,7 +2091,7 @@ incentrati su film pubblicitari, riprese dal vivo, videoclip, videogiochi, film
 amatoriali, film realizzati con il cellulare o opere artistiche senza carattere
 narrativo.
 
-25
+27
 
 443.122
 Art. 72
@@ -1961,7 +2101,7 @@ Cinematografia
 Requisiti particolari in caso di cumulo di strumenti di promozione
 
 Se un progetto o un’organizzazione richiedente sono sostenuti anche mediante aiuti
-finanziari dell’UFC secondo l’OPCin12, oltre al preventivo e al piano finanziario per
+finanziari dell’UFC secondo l’OPCin32, oltre al preventivo e al piano finanziario per
 il progetto oggetto di una domanda secondo la presente ordinanza devono essere
 presentati un preventivo e un piano finanziario globali.
 Art. 73
@@ -2044,14 +2184,16 @@ Criteri di promozione e loro ponderazione
 indicazioni in merito.
 2 I criteri sono ponderati in base alla tabella seguente:
 
-12
+32
 
-26
+28
 
 RS 443.113
 
 Promozione della presenza internazionale della cinematografia svizzera e
 misure compensative MEDIA. O del DFI
+
+443.122
 
 Criteri
 
@@ -2059,17 +2201,13 @@ Punti
 
 Sviluppo del pubblico
 Dimensione europea della programmazione
-Numero di spettatori, impatto sulla diffusione di film
-europei
+Numero di spettatori, impatto sulla diffusione di film europei
 Qualità del team
 
-40
-20
-
-443.122
-
 30
-10
+30
+30
+10. 33
 
 3 Possono beneficiare di un sostegno i progetti che raggiungono almeno 50 punti.
 4 Se i progetti che possono beneficiare di un sostegno eccedono i crediti disponibili
@@ -2120,31 +2258,35 @@ Importo massimo in franchi
 2 Se un festival presenta sia lungometraggi che cortometraggi, quattro cortometraggi
 
 equivalgono a un lungometraggio.
+
+33
+
+Nuovo testo giusta il n. I dell’O del DFI dell’8 giu. 2018, in vigore dal 1° lug. 2018
+(RU 2018 2353).
+
+29
+
+443.122
 Art. 76
+
+Cinematografia
 
 Modalità di versamento
 
 1 La prima rata è versata quando è garantita la realizzazione del progetto ed è fornita
 
 la prova del finanziamento residuo. Essa ammonta al massimo al 60 per cento.
-
-27
-
-443.122
-
-Cinematografia
-
 2 La seconda rata è versata dopo che sono stati presentati il conteggio e il rapporto
 
 finale.
 
 Capitolo 4: Disposizioni finali
-Art. 77
+Art. 7734
 
 Disposizione transitoria
 
-La presente ordinanza si applica al calcolo degli accrediti della promozione della
-distribuzione legata al successo a partire dal 1° gennaio 2016.
+Il calcolo degli accrediti della promozione della distribuzione legata al successo (art.
+52 cpv. 4) per l’anno civile 2018 è svolto secondo le aliquote di cui alla legge anteriore.
 Art. 78
 
 Entrata in vigore
@@ -2152,7 +2294,12 @@ Entrata in vigore
 1 La presente ordinanza entra in vigore il 1° luglio 2016.
 2 Gli allegati hanno effetto sino al 31 dicembre 2020.
 
-28
+34
+
+30
+
+Nuovo testo giusta il n. I dell’O del DFI dell’8 giu. 2018, in vigore dal 1° lug. 2018
+(RU 2018 2353).
 
 443.122
 
@@ -2215,7 +2362,7 @@ Formazione continua all’estero di cineasti svizzeri
 Il numero di cineasti svizzeri che partecipano ai programmi europei di
 formazione continua deve restare uguale.
 
-29
+31
 
 443.122
 
@@ -2248,7 +2395,7 @@ promozione 2016–2020.
 Sono oggetto di questa valutazione anche le ripercussioni delle misure sugli
 altri strumenti di promozione cinematografica della Confederazione.
 
-30
+32
 
 443.122
 
@@ -2316,7 +2463,7 @@ b. il numero di entrate e di proiezioni dei film sostenuti;
 c. il Paese di provenienza dei film sostenuti;
 d. la quota della promozione alle spese per la promozione del film e per
 l’acquisto di film.
-31
+33
 
 443.122
 
@@ -2378,4 +2525,4 @@ promozione 2016–2020.
 Sono oggetto di questa valutazione anche le ripercussioni delle misure sugli
 altri strumenti di promozione cinematografica della Confederazione.
 
-32
+34
