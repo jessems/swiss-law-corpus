@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "426.111"
 title: "Naturschutzverordnung"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/117326/de"
+version: "2018-07-01"
+source: "https://www.lexfind.ch/tolv/117331/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21349"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 426.111
 
 Naturschutzverordnung (NSchV)
-vom 10.11.1993 (Stand 01.01.2016)
+vom 10.11.1993 (Stand 01.07.2018)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 62 des Naturschutzgesetzes vom 15. September 1992 1) und
@@ -565,6 +565,11 @@ Fachkommission Biodiversität *
 Die Volkswirtschaftsdirektion wählt für eine Amtsdauer von vier Jahren eine
 Fachkommission Biodiversität mit höchstens elf Mitgliedern und bezeichnet die
 Präsidentin oder den Präsidenten. Die Kommission besteht aus verwaltungsexternen Fachleuten, die sich mit Fragen der Biodiversität befassen. *
+1a
+
+Die Volkswirtschaftsdirektion gewährt dem Bernjurassischen Rat und dem
+Rat für französischsprachige Angelegenheiten des zweisprachigen Amtsbezirks
+Biel das Recht, vorgängig eine Kandidatin oder einen Kandidaten vorzuschlagen. *
 2
 
 Die Fachkommission Biodiversität nimmt aus fachlicher Sicht zuhanden des
@@ -598,10 +603,6 @@ Personen mit dem nötigen Fachwissen der Organisation angehören.
 2
 Dem Beitragsgesuch an die ANF sind die Statuten der Organisation, die Personen in der Geschäftsleitung sowie eine Zusammenstellung der Aktivitäten im
 Interesse des Naturschutzes während der beiden letzten Jahre beizulegen. *
-Art. 36a * Behandlung von Fundstücken
-1
-Naturwissenschaftlich bedeutsame Fundstücke sind dem Naturhistorischen
-Museum der Burgergemeinde Bern zur Dokumentation vorzuweisen. Der endgültige Entscheid über die Behandlung dieser Objekte obliegt der ANF.
 
 1)
 
@@ -611,6 +612,10 @@ BSG 152.256
 
 12
 
+Art. 36a * Behandlung von Fundstücken
+1
+Naturwissenschaftlich bedeutsame Fundstücke sind dem Naturhistorischen
+Museum der Burgergemeinde Bern zur Dokumentation vorzuweisen. Der endgültige Entscheid über die Behandlung dieser Objekte obliegt der ANF.
 2
 
 Die angemessene Vergütung im Sinne von Artikel 724 des Schweizerischen
@@ -884,6 +889,7 @@ Beschluss
 11.11.2015
 11.11.2015
 11.11.2015
+23.05.2018
 
 14
 Inkrafttreten
@@ -898,6 +904,7 @@ Inkrafttreten
 01.01.2016
 01.01.2016
 01.01.2016
+01.07.2018
 
 Element
 Titel 3.4
@@ -911,6 +918,7 @@ Art. 35 Abs. 5
 Art. 36a
 Anhang 1
 Anhang 2
+Art. 35 Abs. 1a
 
 Änderung
 eingefügt
@@ -924,6 +932,7 @@ geändert
 eingefügt
 Inhalt geändert
 Inhalt geändert
+eingefügt
 
 BAG-Fundstelle
 15-97
@@ -937,6 +946,7 @@ BAG-Fundstelle
 15-97
 15-97
 15-97
+18-043
 
 15
 
@@ -1166,6 +1176,7 @@ BAG-Fundstelle
 426.111
 Element
 Art. 35 Abs. 1
+Art. 35 Abs. 1a
 Art. 35 Abs. 2
 Art. 35 Abs. 3
 Art. 35 Abs. 3
@@ -1180,6 +1191,7 @@ Anhang 2
 16
 Beschluss
 11.11.2015
+23.05.2018
 11.11.2015
 06.06.2012
 11.11.2015
@@ -1193,6 +1205,7 @@ Beschluss
 
 Inkrafttreten
 01.01.2016
+01.07.2018
 01.01.2016
 01.07.2012
 01.01.2016
@@ -1206,6 +1219,7 @@ Inkrafttreten
 
 Änderung
 geändert
+eingefügt
 geändert
 geändert
 geändert
@@ -1219,6 +1233,7 @@ Inhalt geändert
 
 BAG-Fundstelle
 15-97
+18-043
 15-97
 12-50
 15-97
