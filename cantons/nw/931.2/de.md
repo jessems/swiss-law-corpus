@@ -3,213 +3,139 @@ jurisdiction: "NW"
 number: "931.2"
 title: "Einführungsverordnung zur Bundesgesetzgebung über explosionsgefährliche Stoffe"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/63002/de"
+version: "2018-07-01"
+source: "https://gesetze.nw.ch/api/de/texts_of_law/931.2/versions/766/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11979"
-format: "pdf"
+format: "lexwork"
 ---
 
 931.2
-Einführungsverordnung
-zur Bundesgesetzgebung über explosionsgefährliche
-Stoffe
-(Kantonale Sprengstoffverordnung, kSprstV)6
-vom 3. Juli 19821
 
-De r Landrat vo n Nid wa ld en,
-gestützt auf Art. 60 der Kantonsverfassung, in Ausführung von Art. 42
-Abs. 2 und 3 des Bundesgesetzes vom 25. März 1977 über explosionsgefährliche Stoffe (Sprengstoffgesetz)2,
-b e sch li e s st:
-I.
+Einführungsverordnung<br>zur Bundesgesetzgebung über explosionsgefährliche Stoffe \*
 
-ZUSTÄNDIGKEIT
+(Kantonale Sprengstoffverordnung, kSprstV)
 
-§1
+vom 03.07.1982 (Stand 01.07.2018)
 
-Regierungsrat
+Der Landrat von Nidwalden,
 
-Der Regierungsrat übt die Aufsicht über den Vollzug der eidgenössischen und kantonalen Sprengstoffgesetzgebung aus.
-§2
+gestützt auf Art. 60 der Kantonsverfassung, in Ausführung von Art. 42 Abs. 2 und 3 des Bundesgesetzes vom 25. März 1977 über explosionsgefährliche Stoffe (Sprengstoffgesetz)[^1],
 
-Zuständiges Departement
+beschliesst:
 
-Dem zuständigen Departement obliegen beim Vollzug der eidgenössischen und kantonalen Sprengstoffgesetzgebung alle Massnahmen
-und Entscheide, die nicht ausdrücklich einer andern Instanz zugewiesen
-werden.
-1
+# 1 Zuständigkeit
 
-Dem zuständigen Departement obliegt insbesondere:
-1. die Erteilung von Bewilligungen für den Handel mit Sprengmitteln
-und pyrotechnischen Gegenständen;
-2. die Erteilung von Bewilligungen zum Verkauf von losem Schiesspulver durch Private unter Vorbehalt der Zustimmung der Eidgenössischen Kriegsmaterialverwaltung;
-3. die Erteilung von Ausnahmebewilligungen für die Verwendung von
-Schiesspulver für die Feier historischer Anlässe oder für ähnliche
-Gebräuche;
-2
+###### § 1 Regierungsrat
 
-Stand: 1. Januar 2016
+<sup>1</sup> Der Regierungsrat übt die Aufsicht über den Vollzug der eidgenössischen und kantonalen Sprengstoffgesetzgebung aus.
 
-1
+###### § 2 Zuständiges Departement
 
-931.2
-4.
-5.
-6.
-7.
-8.
-§3
+<sup>1</sup> Dem zuständigen Departement obliegen beim Vollzug der eidgenössischen und kantonalen Sprengstoffgesetzgebung alle Massnahmen und Entscheide, die nicht ausdrücklich einer anderen Instanz zugewiesen werden.
 
-Kantonale Sprengstoffverordnung, kSprstV
+<sup>2</sup> Dem zuständigen Departement obliegt insbesondere:
 
-die Durchführung von Prüfungen für den Erwerb von Sprengausweisen, soweit nicht geeignete Organisationen der Wirtschaft zur
-Verfügung stehen;
-die Abgabe von Erwerbsscheinen für Sprengmittel und pyrotechnische Gegenstände;
-die Überwachung des Verkehrs mit Sprengmitteln, Schiesspulver
-und pyrotechnischen Gegenständen;
-der Entzug von Sprengausweisen;
-die Anordnung administrativer Massnahmen.
-Kantonspolizei
+- 1. die Erteilung von Bewilligungen für den Handel mit Sprengmitteln und pyrotechnischen Gegenständen;
+- 2. die Erteilung von Bewilligungen zum Verkauf von losem Schiesspulver durch Private unter Vorbehalt der Zustimmung der Eidgenössischen Kriegsmaterialverwaltung;
+- 3. die Erteilung von Ausnahmebewilligungen für die Verwendung von Schiesspulver für die Feier historischer Anlässe oder für ähnliche Gebräuche;
+- 4. die Durchführung von Prüfungen für den Erwerb von Sprengausweisen, soweit nicht geeignete Organisationen der Wirtschaft zur Verfügung stehen;
+- 5. die Abgabe von Erwerbsscheinen für Sprengmittel und pyrotechnische Gegenstände;
+- 6. die Überwachung des Verkehrs mit Sprengmitteln, Schiesspulver und pyrotechnischen Gegenständen;
+- 7. der Entzug von Sprengausweisen;
+- 8. die Anordnung administrativer Massnahmen.
 
-Die Kantonspolizei ist zuständig für die Bescheinigung der Zuverlässigkeit, welche der Bewerber für einen Sprengausweis beizubringen hat.
-§4
+###### § 3 Kantonspolizei
 
-Arbeitsamt
+<sup>1</sup> Die Kantonspolizei ist zuständig für die Bescheinigung der Zuverlässigkeit, welche der Bewerber für einen Sprengausweis beizubringen hat.
 
-Dem Amt für Industrie, Gewerbe und Arbeit obliegt:
-1. die Überwachung der Fabrikationsbetriebe einschliesslich der Herstellerlager, die sich auf dem Betriebsareal befinden;
-2. der Schutz der Arbeitnehmer in Zusammenarbeit mit der Schweizerischen Unfallversicherungsanstalt.
-§5
+###### § 4 Arbeitsamt
 
-Feuerpolizei
+<sup>1</sup> Dem Amt für Industrie, Gewerbe und Arbeit obliegt:
 
-Die Zuständigkeit der Feuerpolizeiorgane richtet sich nach der Feuerschutzgesetzgebung3.
-§6
+- 1. die Überwachung der Fabrikationsbetriebe einschliesslich der Herstellerlager, die sich auf dem Betriebsareal befinden;
+- 2. der Schutz der Arbeitnehmer in Zusammenarbeit mit der Schweizerischen Unfallversicherungsanstalt.
 
-Zusammenarbeit mit anderen Stellen
+###### § 5 \* Feuerpolizei
 
-Die für den Vollzug der Sprengstoffgesetzgebung zuständigen Stellen
-sowie die Baupolizeibehörden sind zur gegenseitigen Zusammenarbeit
-verpflichtet.
-II.
-§7
+<sup>1</sup> Die Zuständigkeit der Feuerpolizeiorgane richtet sich nach der Brandschutz- und Feuerwehrgesetzgebung[^2].
 
-VERFAHREN
-Verkaufsbewilligung
+###### § 6 Zusammenarbeit mit anderen Stellen
 
-Gesuche um Bewilligungen für den Verkauf von Sprengmitteln und
-pyrotechnischen Gegenständen sind beim zuständigen Departement
-einzureichen. Dieses holt vor der Erteilung der Bewilligung beim kantonalen Amt für Feuerschutz die feuerpolizeiliche Genehmigung ein.
-1
+<sup>1</sup> Die für den Vollzug der Sprengstoffgesetzgebung zuständigen Stellen sowie die Baupolizeibehörden sind zur gegenseitigen Zusammenarbeit verpflichtet.
 
-2
+# 2 Verfahren
 
-Kantonale Sprengstoffverordnung, kSprstV
+###### § 7 Verkaufsbewilligung
 
-931.2
+<sup>1</sup> Gesuche um Bewilligungen für den Verkauf von Sprengmitteln und pyrotechnischen Gegenständen sind beim zuständigen Departement einzureichen. Dieses holt vor der Erteilung der Bewilligung beim kantonalen Amt für Feuerschutz die feuerpolizeiliche Genehmigung ein.
 
-Vor Erteilung der Verkaufsbewilligung für loses Schiesspulver holt
-das zuständige Departement die Zustimmung der Eidgenössischen
-Kriegsmaterialverwaltung ein.
-2
+<sup>2</sup> Vor Erteilung der Verkaufsbewilligung für loses Schiesspulver holt das zuständige Departement die Zustimmung der Eidgenössischen Kriegsmaterialverwaltung ein.
 
-§8
+###### § 8 Ausnahmebewilligungen
 
-Ausnahmebewilligungen
+<sup>1</sup> Gesuche um Ausnahmebewilligungen für die Verwendung von Schiesspulver für die Feier historischer Anlässe oder ähnlicher Bräuche sind mindestens 20 Tage vor dem Anlass beim zuständigen Departement einzureichen.
 
-Gesuche um Ausnahmebewilligungen für die Verwendung von
-Schiesspulver für die Feier historischer Anlässe oder ähnlicher Bräuche
-sind mindestens 20 Tage vor dem Anlass beim zuständigen Departement einzureichen.
-1
+<sup>2</sup> Der Gesuchsteller hat Gewähr für eine fachgemässe Verwendung des Schiesspulvers zu bieten sowie den Nachweis einer genügenden Unfall- und Haftpflichtversicherung zu erbringen.
 
-Der Gesuchsteller hat Gewähr für eine fachgemässe Verwendung
-des Schiesspulvers zu bieten sowie den Nachweis einer genügenden
-Unfall- und Haftpflichtversicherung zu erbringen.
-2
+<sup>3</sup> Nicht verwendetes Schiesspulver ist dem Verkäufer unverzüglich zurückzugeben.
 
-Nicht verwendetes Schiesspulver ist dem Verkäufer unverzüglich zurückzugeben.
-3
+###### § 9 Formulare für die Buchführung
 
-§9
+<sup>1</sup> Für die Buchführung im Sinne von Art. 34 der eidgenössischen Sprengstoffverordnung sind amtliche Formulare zu verwenden.
 
-Formulare für die Buchführung
+<sup>2</sup> Sie sind gegen Erstattung der Selbstkosten beim zuständigen Departement zu beziehen.
 
-Für die Buchführung im Sinne von Art. 34 der eidgenössischen
-Sprengstoffverordnung sind amtliche Formulare zu verwenden.
-1
+###### § 10 \* Rechtsmittel
 
-Sie sind gegen Erstattung der Selbstkosten beim zuständigen Departement zu beziehen.
-2
+<sup>1</sup> Das Rechtsmittelverfahren gemäss Art. 36 des eidgenössischen Sprengstoffgesetzes[^3] bleibt vorbehalten.
 
-§ 10
+<sup>2</sup> Im Übrigen richten sich die Rechtsmittel nach dem Verwaltungspflegegesetz[^4].
 
-Rechtsmittel6
+# 3 Gebühren
 
-Das Rechtsmittelverfahren gemäss Art. 36 des eidgenössischen
-Sprengstoffgesetzes2 bleibt vorbehalten.
-1
+###### § 11 Tarif
 
-Im Übrigen richten sich die Rechtsmittel nach dem Verwaltungsrechtspflegegesetz7.
-2
+<sup>1</sup> Die Gebühren für Bewilligungen, Prüfungen und besondere Kontrollen werden im Rahmen von Art. 35 der eidgenössischen Sprengstoffverordnung erhoben.
 
-III.
-§ 11
+<sup>2</sup> Die Ausstellung von Ausnahmebewilligungen gemäss § 2 Absatz 2 Ziffer 3 ist gebührenfrei.
 
-GEBÜHREN
-Tarif
+# 4 Schlussbestimmungen
 
-Die Gebühren für Bewilligungen, Prüfungen und besondere Kontrollen werden im Rahmen von Art. 35 der eidgenössischen Sprengstoffverordnung erhoben.
-1
+###### § 12 Ergänzung der Regierungsratsverordnung
 
-Die Ausstellung von Ausnahmebewilligungen gemäss § 2 Absatz 2
-Ziffer 3 ist gebührenfrei.
-2
+<sup>1</sup> Der Anhang der Regierungsratsverordnung vom 21. April 1978[^5] wird wie folgt ergänzt: …
 
-Stand: 1. Januar 2016
+###### § 13 Rechtskraft
 
-3
+<sup>1</sup> Diese Verordnung untersteht dem fakultativen Referendum; sie ist im Amtsblatt zu veröffentlichen.
 
-931.2
-IV.
-§ 12
+<sup>2</sup> Sie tritt unter Vorbehalt der Genehmigung durch den Bundesrat gemäss Art. 46 des Organisationsgesetzes[^6] in Kraft und ist in die Gesetzessammlung aufzunehmen.
 
-Kantonale Sprengstoffverordnung, kSprstV
+<sup>3</sup> Alle mit ihr in Widerspruch stehenden Bestimmungen sind aufgehoben, insbesondere der Regierungsratsbeschluss vom 14. Juni 1954 über das Verbot des Böllerschiessens.
 
-SCHLUSSBESTIMMUNGEN
-Ergänzung der Regierungsratsverordnung
+A 1982, 1293, 1553
 
-Der Anhang der Regierungsratsverordnung vom 21. April 19784 wird
-wie folgt ergänzt: ...
-§ 13
+# Änderungstabelle - Nach Beschluss
 
-Rechtskraft
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 03.07.1982 | 10.09.1982 | Erlass | Erstfassung | A 1982, 1293, 1553 |
+| 27.05.2015 | 01.01.2016 | Erlasstitel | geändert | A 2015, 881, 1338 |
+| 27.05.2015 | 01.01.2016 | § 10 | totalrevidiert | A 2015, 881, 1338 |
+| 13.12.2017 | 01.07.2018 | § 5 | totalrevidiert | A 2017, 2188, A 2018, 584 |
 
-Diese Verordnung untersteht dem fakultativen Referendum; sie ist im
-Amtsblatt zu veröffentlichen.
-1
+# Änderungstabelle - Nach Artikel
 
-Sie tritt unter Vorbehalt der Genehmigung durch den Bundesrat gemäss Art. 46 des Organisationsgesetzes5 in Kraft und ist in die Gesetzessammlung aufzunehmen.
-2
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 03.07.1982 | 10.09.1982 | Erstfassung | A 1982, 1293, 1553 |
+| Erlasstitel | 27.05.2015 | 01.01.2016 | geändert | A 2015, 881, 1338 |
+| § 5 | 13.12.2017 | 01.07.2018 | totalrevidiert | A 2017, 2188, A 2018, 584 |
+| § 10 | 27.05.2015 | 01.01.2016 | totalrevidiert | A 2015, 881, 1338 |
 
-Alle mit ihr in Widerspruch stehenden Bestimmungen sind aufgehoben, insbesondere der Regierungsratsbeschluss vom 14. Juni 1954
-über das Verbot des Böllerschiessens.
-3
-
-_____________________
-1
-
-A 1982, 1293, 1553; vom Bundesrat genehmigt am 7. Dezember 1982
-SR 941,41
-3
-NG 613.1
-4
-NG 151.12
-5
-NG 151.1
-6
-Fassung gemäss Landratsbeschluss vom 27. Mai 2015, A 2015, 881, 1338; in Kraft seit
-1. Januar 2016
-7
-NG 265.1
-2
-
-4
+[^1]: SR 941.41
+[^2]: NG 613.1
+[^3]: SR 941.41
+[^4]: NG 265.1
+[^5]: NG 151.12
+[^6]: NG 151.1
