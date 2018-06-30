@@ -4,8 +4,8 @@ sr: "943.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/509"
 title: "Ordonnance du 4 septembre 2002 sur le commerce itinérant (OCi)"
 lang: "fr"
-version: "2014-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/509/20140801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-509-20140801-fr-pdf-a.pdf"
+version: "2018-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/509/20180701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-509-20180701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,13 +14,14 @@ sur le commerce itinérant
 
 943.11
 
-du 4 septembre 2002 (Etat le 1er août 2014)
+(OCI)1
+du 4 septembre 2002 (Etat le 1er juillet 2018)
 
 Le Conseil fédéral suisse,
-vu la loi fédérale du 23 mars 2001 sur le commerce itinérant (loi)1,
-en application de la loi du 12 juin 2009 sur la sécurité des produits2,
-et de la loi fédérale du 6 octobre 1995 sur les entraves techniques au
-commerce (LETC)3,4
+vu la loi fédérale du 23 mars 2001 sur le commerce itinérant (loi)2,
+en application de la loi du 12 juin 2009 sur la sécurité des produits3,
+et de la loi fédérale du 6 octobre 1995 sur les entraves techniques au commerce
+(LETC)4,5
 arrête:
 
 Section 1
@@ -48,33 +49,25 @@ b.
 déballage temporaire l’offre limitée dans le temps de marchandises en
 dehors de locaux commerciaux permanents;
 
-c.
-
-forains les personnes physiques ou morales qui, à titre lucratif et en changeant fréquemment de lieu, divertissent le public en mettant à sa disposition
-des installations;
-
-d.
-
-exploitants de cirque les personnes physiques ou morales qui, à titre lucratif
-et en changeant fréquemment de lieu, divertissent le public en l’invitant à
-assister, dans ou sur leurs installations, à des spectacles;
-
-e.
-
-installations les machines ou structures mobiles qui sont destinées à être
-montées et démontées régulièrement dans le cadre des activités définies aux
-let. c et d;
+c.6 forains les personnes physiques ou morales qui, à titre lucratif et dans des
+lieux non fixes, divertissent le public en mettant à sa disposition des installations;
 
 RO 2002 3355
 1
-RS 943.1
+Nouvelle teneur selon le ch. I de l’O du 8 déc. 2017, en vigueur depuis le 1er juil. 2018
+(RO 2018 853).
 2
-RS 930.11
+RS 943.1
 3
-RS 946.51
+RS 930.11
 4
+RS 946.51
+5
 Nouvelle teneur selon le ch. II 13 de l'annexe 4 à l'O du 19 mai 2010 sur la sécurité des
 produits, en vigueur depuis le 1er juil. 2010 (RO 2010 2583).
+6
+Nouvelle teneur selon le ch. I de l’O du 8 déc. 2017, en vigueur depuis le 1er juil. 2018
+(RO 2018 853).
 
 1
 
@@ -82,7 +75,16 @@ produits, en vigueur depuis le 1er juil. 2010 (RO 2010 2583).
 
 Exercice du commerce
 
-f.5
+d.7 exploitants de cirque les personnes physiques ou morales qui, à titre lucratif
+et dans des lieux non fixes, divertissent le public par des spectacles dans ou
+sur leurs installations;
+e.
+
+installations les machines ou structures mobiles qui sont destinées à être
+montées et démontées régulièrement dans le cadre des activités définies aux
+let. c et d;
+
+f.8
 
 registre de consignation le livret évalué ou établi par un organisme indépendant d’évaluation de la conformité, suisse ou étranger, dans lequel sont
 recueillies toutes les informations nécessaires relatives à l’historique et au
@@ -112,6 +114,11 @@ Exceptions au régime de l’autorisation
 
 1 Est dispensée de demander une autorisation toute personne qui:
 
+7
+8
+
+2
+
 a.
 
 pratique le déballage temporaire en plein air de journaux et de revues, de
@@ -136,6 +143,15 @@ offre ou prend commande de marchandises ou de services dans un lieu
 circonscrit par l’organisateur avec l’autorisation de l’autorité compétente
 (exposition ou foire).
 
+Nouvelle teneur selon le ch. I de l’O du 8 déc. 2017, en vigueur depuis le 1er juil. 2018
+(RO 2018 853).
+Nouvelle teneur selon le ch. I de l’O du 21 janv. 2004, en vigueur depuis le 1er janv. 2004
+(RO 2004 753).
+
+Commerce itinérant. O
+
+943.11
+
 2 Les législations cantonales, notamment sur l’usage accru du domaine public et sur
 
 les établissements publics, sont réservées.
@@ -146,17 +162,7 @@ Canton compétent pour le dépôt de la demande
 Les demandes d’autorisation doivent être déposées:
 a.
 
-5
-
-2
-
 dans le canton où le commerçant itinérant ou l’entreprise pour laquelle il travaille est inscrit au registre du commerce;
-Nouvelle teneur selon le ch. I de l’O du 21 janv. 2004, en vigueur depuis le
-1er janv. 2004 (RO 2004 753).
-
-Commerce itinérant. O
-
-943.11
 
 b.
 
@@ -202,7 +208,25 @@ l’extrait du casier judiciaire doit avoir été établi au cours du dernier mo
 
 d.
 
-l’attestation de domicile doit avoir été établie dans les douze derniers mois.
+l’attestation de domicile doit avoir été établie dans les douze derniers mois;
+
+e.9 le consentement de l’ayant droit sur l’utilisation d’une parcelle de terrain
+doit être obtenu par écrit au cas où le requérant prévoit concrètement, au
+moment de déposer sa demande, de garer son véhicule pour la nuit sur ladite
+parcelle dans le cadre de son activité de commerce itinérant; le requérant est
+dispensé de cette obligation s’il envisage de garer son véhicule sur une aire
+de séjour et de transit officielle.
+
+9
+
+Introduite par le ch. I de l’O du 8 déc. 2017, en vigueur depuis le 1er juil. 2018
+(RO 2018 853).
+
+3
+
+943.11
+
+Exercice du commerce
 
 2 Toute demande doit être accompagnée de deux photos d’identité récentes du com-
 
@@ -225,12 +249,6 @@ l’économie (SECO) lorsqu’elle estime qu’il y a lieu de refuser l’autori
 de l’art. 4, al. 1, de la loi sur la base de l’examen de l’extrait du casier judiciaire. Elle
 lui transmet sans retard la demande du requérant ainsi que l’extrait du casier judiciaire et lui indique la date à laquelle le requérant souhaite commencer son activité.
 
-3
-
-943.11
-
-Exercice du commerce
-
 3 Avant de rendre son préavis, le SECO peut consulter le dossier du requérant auprès
 
 des autorités judiciaires compétentes. Il communique immédiatement son préavis
@@ -249,12 +267,62 @@ légitimation.
 
 elle peut adapter la durée de validité de l’autorisation en fonction de la législation
 sur les étrangers applicable.
-Art. 10
+Art. 1010
 
-Refus et retrait de l’autorisation
+Refus de l’autorisation
 
-Si les conditions d’octroi ne sont pas (art. 4 de la loi) ou plus (art. 10 de la loi) réunies, l’autorité cantonale compétente refuse ou retire l’autorisation en exigeant la
-restitution de la carte de légitimation.
+1 L’autorité
+
+cantonale refuse l’autorisation si les conditions d’octroi prévues à
+l’art. 4, al. 1, de la loi ne sont pas réunies ou si le requérant a causé des troubles
+graves à l’ordre public au cours des deux dernières années qui précèdent le dépôt de
+la demande (art. 4, al. 3bis, de la loi).
+2 Il y a troubles graves à l’ordre public notamment si le commerçant itinérant, en
+occupant sans droit une parcelle privée ou publique dans l’exercice d’une activité
+commerciale, porte un préjudice important à son propriétaire.
+
+10
+
+4
+
+Nouvelle teneur selon le ch. I de l’O du 8 déc. 2017, en vigueur depuis le 1er juil. 2018
+(RO 2018 853).
+
+Commerce itinérant. O
+
+Art. 10a11
+
+943.11
+
+Retrait de l’autorisation
+
+1 L’autorité cantonale retire l’autorisation au commerçant itinérant en exigeant la
+
+restitution de la carte de légitimation:
+a.
+
+lorsque les conditions d’octroi prévues à l’art. 4, al. 1, de la loi ne sont plus
+réunies;
+
+b.
+
+lorsque le commerçant itinérant a causé des troubles graves à l’ordre public
+au sens de l’art. 10, al. 2 (art. 4, al. 3bis, de la loi), ou
+
+c.
+
+lorsqu’il n’est plus garanti que le commerce itinérant est pratiqué conformément aux règles en vigueur (art. 10, al. 1, let. b, de la loi).
+
+2 Si une autorité cantonale située hors du canton ayant délivré l’autorisation constate
+
+une infraction qui pourrait constituer un motif de retrait, elle confisque la carte de
+légitimation du commerçant itinérant concerné. Elle transmet la carte de légitimation
+et le dossier d’enquête à l’autorité cantonale ayant délivré l’autorisation, qui prend
+une décision concernant le retrait de l’autorisation.
+3 L’autorité cantonale compétente signale les retraits d’autorisation au SECO.
+4 Lorsqu’une autorisation a été retirée à un commerçant itinérant, aucune nouvelle
+autorisation ne peut lui être délivrée pendant deux ans.
+
 Art. 11
 
 Contenu et forme de la carte de légitimation
@@ -266,21 +334,39 @@ validité.
 2 La carte de légitimation mentionne que le droit des étrangers est réservé.
 3 Le SECO est compétent pour l’uniformité de la carte de légitimation.
 
-Art. 12
+Art. 1212
 
 Obligations des commerçants itinérants
 
-1 Les commerçants itinérants doivent porter la carte de légitimation sur eux durant
+1 Les commerçants itinérants doivent porter sur eux la carte de légitimation durant
 
-l’exercice de leur activité. Sur demande, ils doivent la présenter à la clientèle et aux
-organes chargés du contrôle.
-2 Ils doivent annoncer immédiatement à l’autorité cantonale compétente les modifi-
+l’exercice de leur activité. Sur demande, ils doivent la présenter aux consommateurs
+et aux organes chargés du contrôle.
+2 Dans le cadre de leurs activités commerciales, ils ne peuvent utiliser leur carte de
+légitimation que vis-à-vis des consommateurs.
+3 Ils sont tenus, dans l’exercice de leur activité de commerçant itinérant, de respecter
 
-cations essentielles survenues dans les documents mentionnés à l’art. 4 de la loi.
+les prescriptions pertinentes, notamment les normes environnementales et d’installation électrique.
+4 Ils doivent annoncer immédiatement à l’autorité cantonale compétente les modifi-
+
+cations essentielles intervenues dans les documents mentionnés à l’art. 4 de la loi.
+11
+12
+
+Introduit par le ch. I de l’O du 8 déc. 2017, en vigueur depuis le 1er juil. 2018
+(RO 2018 853).
+Nouvelle teneur selon le ch. I de l’O du 8 déc. 2017, en vigueur depuis le 1er juil. 2018
+(RO 2018 853).
+
+5
+
+943.11
+
+Exercice du commerce
 
 Section 3
-Habilitation des entreprises et des associations économiques
-à remettre la carte de légitimation
+Habilitation des entreprises et des associations économiques à remettre
+la carte de légitimation
 Art. 13
 
 Demande d’habilitation
@@ -288,13 +374,6 @@ Demande d’habilitation
 1 Les entreprises ou les associations économiques suisses qui veulent remettre la
 
 carte de légitimation pour commerçants itinérants à leurs employés, à leurs membres
-
-4
-
-Commerce itinérant. O
-
-943.11
-
 ou aux personnes travaillant pour ces membres peuvent demander une habilitation
 au canton de leur siège statutaire.
 2 Elles joignent à leur demande:
@@ -351,8 +430,11 @@ l’art. 11.
 
 ter de la date d’établissement ou de renouvellement de la carte de légitimation:
 a.
+6
 
 une copie du formulaire de demande du commerçant itinérant;
+
+Commerce itinérant. O
 
 b.
 
@@ -364,18 +446,14 @@ une copie de la carte remise ou renouvelée.
 
 Art. 16
 
-Retrait de la carte de légitimation par les entreprises ou
-les associations économiques habilitées
+943.11
+
+Retrait de la carte de légitimation par les entreprises ou les
+associations économiques habilitées
 
 1 Les entreprises et les associations économiques habilitées retirent aux commer-
 
 çants itinérants la carte de légitimation qu’elles ont établie lorsque les conditions de
-5
-
-943.11
-
-Exercice du commerce
-
 l’art. 10, al. 1, de la loi sont remplies. Elles communiquent le retrait à l’autorité
 cantonale compétente en en indiquant les motifs. Elles y joignent la carte retirée.
 2 Si elles doutent que les conditions de l’art. 10, al. 1, de la loi soient remplies, elles
@@ -427,8 +505,12 @@ b.
 
 dans le canton de domicile, si le forain ou l’exploitant de cirque n’est pas
 inscrit au registre du commerce;
+7
 
+943.11
 c.
+
+Exercice du commerce
 
 dans le canton où l’installation est érigée pour la première fois pour les personnes séjournant à l’étranger ou y ayant leur domicile ou leur siège.
 
@@ -439,13 +521,6 @@ Demande d’octroi ou de renouvellement de l’autorisation
 1 La demande doit être déposée avant le début de l’activité auprès de l’autorité can-
 
 tonale compétente conformément aux prescriptions de l’art. 6.
-
-6
-
-Commerce itinérant. O
-
-943.11
-
 2 Les documents exigés à l’art. 5, al. 2, de la loi doivent répondre aux exigences sui-
 
 vantes:
@@ -498,9 +573,26 @@ les planchers d’une hauteur inférieure à 1 m;
 
 f.
 
-les toits d’une hauteur inférieure à 5 m.
+les toits d’une hauteur inférieure à 5 m;
+
+g.13 les installations gonflables, sauf si:
+1. elles comportent une zone accessible d’une hauteur supérieure à 5 m,
+2. elles comportent des zones couvertes qui sont éloignées de plus de 3 m
+ou, si des mesures de construction en empêchent l’affaissement, de plus
+de 10 m de la sortie.
+
+13
+
+8
+
+Introduite par le ch. I de l’O du 8 déc. 2017, en vigueur depuis le 1er juil. 2018
+(RO 2018 853).
+
+Commerce itinérant. O
 
 Art. 22
+
+943.11
 
 Exigences auxquelles doit satisfaire l’organisme d’inspection
 
@@ -509,7 +601,7 @@ Exigences auxquelles doit satisfaire l’organisme d’inspection
 a.
 
 être accrédité par le Service d’accréditation suisse (SAS) conformément à
-l’ordonnance du 17 juin 1996 sur l’accréditation et la désignation6;
+l’ordonnance du 17 juin 1996 sur l’accréditation et la désignation14;
 
 b.
 
@@ -524,18 +616,9 @@ c.
 qui ne remplit aucune des conditions de l’al. 1 s’il peut être établi de manière vraisemblable que:
 a.
 
-6
-
 les procédures d’examen appliquées satisfont aux exigences suisses, et que
 
-RS 946.512
-
-7
-
-943.11
 b.
-
-Exercice du commerce
 
 l’organisme étranger dispose de qualifications qui sont équivalentes à celles
 exigées en Suisse.
@@ -585,6 +668,26 @@ g.
 
 dispositions accessoires (telles que conditions ou exceptions).
 
+4 Si, lors de l’examen, il constate que l’installation ne remplit pas ou plus les condi-
+
+tions de sécurité, il le signale au SECO.15
+
+14
+15
+
+RS 946.512
+Introduit par le ch. I de l’O du 8 déc. 2017, en vigueur depuis le 1er juil. 2018
+(RO 2018 853).
+
+9
+
+943.11
+
+Exercice du commerce
+
+5 Le SECO est autorisé à émettre des directives sur l’établissement de l’attestation
+
+de sécurité.16
 Art. 24
 
 Attestation d’une assurance responsabilité civile suffisante
@@ -611,14 +714,7 @@ est valable pour toute la durée de validité de l’autorisation demandée.
 
 des cas exceptionnels, un requérant qui a son siège ou son domicile à
 l’étranger peut aussi être assuré auprès d’une société d’assurance qui n’est pas autorisée à pratiquer en Suisse si les conditions de l’al. 1, let. a à c, et de l’al. 2 sont remplies.
-
-8
-
-Commerce itinérant. O
-
 Art. 25
-
-943.11
 
 Autorisation
 
@@ -649,6 +745,18 @@ Surveillance et exécution
 1 Les cantons sont compétents pour surveiller sur leur territoire l’activité des com-
 
 merçants itinérants, des forains et des exploitants de cirque.
+
+16
+
+10
+
+Introduit par le ch. I de l’O du 8 déc. 2017, en vigueur depuis le 1er juil. 2018
+(RO 2018 853).
+
+Commerce itinérant. O
+
+943.11
+
 2 Ils désignent les services compétents pour l’octroi, le renouvellement, le refus et le
 
 retrait de l’autorisation.
@@ -678,13 +786,6 @@ Emoluments
 1 Concernant l’octroi, le renouvellement, le refus ou le retrait de l’autorisation aux
 
 commerçants itinérants, aux forains et aux exploitants de cirque, l’émolument suivant est perçu:
-
-9
-
-943.11
-
-Exercice du commerce
-
 a.
 
 200 francs pour l’examen de la demande et la décision;
@@ -719,7 +820,13 @@ une demi-heure entière.
 
 tant des émoluments.
 
+11
+
+943.11
+
 Section 6
+
+Exercice du commerce
 
 Protection des données
 
@@ -729,7 +836,7 @@ Art. 29
 ciations économiques habilitées sont responsables de la sécurité des données personnelles qu’ils traitent. Ils prennent, chacun dans leur secteur, les mesures organisationnelles et techniques propres à assurer la sécurité des données.
 2 Les données doivent être détruites au plus tard dix ans après leur enregistrement.
 
-Les dispositions de la loi fédérale du 26 juin 1998 sur l’archivage7 et des lois cantonales sur l’archivage sont réservées.
+Les dispositions de la loi fédérale du 26 juin 1998 sur l’archivage17 et des lois cantonales sur l’archivage sont réservées.
 
 Section 7
 
@@ -744,20 +851,8 @@ commerce en gros
 
 voyageurs de commerce en gros, une carte internationale de légitimation industrielle
 au sens de la Convention internationale du 3 novembre 1923 pour la simplification
-des formalités douanières8 peuvent l’obtenir en adressant une demande écrite au
+des formalités douanières18 peuvent l’obtenir en adressant une demande écrite au
 SECO.
-7
-8
-
-10
-
-RS 152.1
-RS 0.631.121.1
-
-Commerce itinérant. O
-
-943.11
-
 2 Est considéré comme voyageur de commerce en gros celui qui recherche des com-
 
 mandes de marchandises auprès de commerçants, d’entreprises privées ou publiques
@@ -781,25 +876,32 @@ itinérants, les forains et les exploitants de cirque ont besoin, pour exercer l
 2 L’attestation de sécurité au sens de l’art. 21 doit être fournie pour la première fois
 
 dans les délais suivants:
+17
+18
+
+12
+
+RS 152.1
+RS 0.631.121.1
+
+Commerce itinérant. O
+
 a.
 
 pour les installations foraines: d’ici au 31 décembre 2004;
 
 b.
 
-pour les installations de cirque: d’ici au 31 décembre 2005.9
+pour les installations de cirque: d’ici au 31 décembre 2005.19
 
-2bis Jusqu’au moment du premier dépôt de ce document au sens de l’art. 21, l’attestation de sécurité est régie par les dispositions cantonales en vigueur.10
+943.11
+
+2bis Jusqu’au moment du premier dépôt de ce document au sens de l’art. 21, l’attestation de sécurité est régie par les dispositions cantonales en vigueur.20
 3 Pour les installations qui ne disposent pas d’un registre de consignation ou d’un
 
 registre d’inspection remplissant les conditions de l’art. 23, al. 3, un registre
 d’inspection doit être établi par un organisme d’inspection (art. 22) dans les délais
 suivants:
-
-9
-10
-11
-
 a.
 
 pour les installations classées dans les catégories 1 et 2 de l’annexe 2: d’ici
@@ -813,20 +915,7 @@ pour les installations classées dans la catégorie 3 de l’annexe 2: d’ici a
 c.
 
 pour les installations classées dans la catégorie 4 de l’annexe 2: d’ici au
-31 décembre 2010.11
-
-Nouvelle teneur selon le ch. I de l’O du 21 janv. 2004, en vigueur depuis le
-1er janv. 2004 (RO 2004 753).
-Introduit par le ch. I de l’O du 21 janv. 2004, en vigueur depuis le
-1er janv. 2004 (RO 2004 753).
-Nouvelle teneur selon le ch. I de l’O du 21 janv. 2004, en vigueur depuis le
-1er janv. 2004 (RO 2004 753).
-
-11
-
-943.11
-
-Exercice du commerce
+31 décembre 2010.21
 
 4 Jusqu’à l’établissement du registre d’inspection conformément à l’al. 3, la sécurité
 
@@ -834,40 +923,48 @@ des installations est examinée annuellement par un organisme d’inspection sur
 seule base d’un contrôle visuel. L’attestation de sécurité est établie dans un document qui doit contenir les indications énumérées à l’art. 23 , al. 3.
 5 Les installations foraines et les tentes de cirque mises nouvellement en circulation
 
-en Suisse doivent disposer à partir du 1er janvier 2005 d’un registre de consignation.12
+en Suisse doivent disposer à partir du 1er janvier 2005 d’un registre de consignation.22
 Art. 32
 
 Abrogation du droit en vigueur
 
 Le règlement d’exécution du 5 juin 1931 de la loi fédérale du 4 octobre 1930 sur les
-voyageurs de commerce13 est abrogé.
+voyageurs de commerce23 est abrogé.
 Art. 33
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2003.
 
-12
-13
+19
+20
+21
+22
+23
 
-12
-
+Nouvelle teneur selon le ch. I de l’O du 21 janv. 2004, en vigueur depuis le 1er janv. 2004
+(RO 2004 753).
+Introduit par le ch. I de l’O du 21 janv. 2004, en vigueur depuis le 1er janv. 2004
+(RO 2004 753).
+Nouvelle teneur selon le ch. I de l’O du 21 janv. 2004, en vigueur depuis le 1er janv. 2004
+(RO 2004 753).
 Introduit par le ch. I de l’O du 21 janv. 2004, en vigueur depuis le 1er janv. 2004
 (RO 2004 753).
 [RS 10 219; RO 1956 1230 art. 2, 1982 701 ch. II, 1997 1311, 2000 187 art. 22 al. 1
 ch. 26]
 
+13
+
 943.11
 
-Commerce itinérant. O
+Exercice du commerce
 
-Annexe 114
+Annexe 124
 (art. 3)
 
-Liste des marchandises dont le commerce itinérant est restreint
+Marchandises dont le commerce itinérant est restreint
 ou interdit
-1. Les marchandises suivantes ne peuvent pas faire l’objet
-du commerce itinérant:
+1. Le commerce itinérant des marchandises suivantes est interdit:
 a.
 
 appareils médicaux dont l’utilisation constitue un risque pour la santé;
@@ -875,7 +972,7 @@ appareils médicaux dont l’utilisation constitue un risque pour la santé;
 b.
 
 dispositifs médicaux de diagnostic in vitro au sens de l’ordonnance du
-17 octobre 2001 sur les dispositifs médicaux15;
+17 octobre 2001 sur les dispositifs médicaux25;
 
 c.
 
@@ -892,87 +989,83 @@ fermentées dans un marché.
 2. Le commerce itinérant des marchandises suivantes est restreint ou
 interdit conformément à des dispositions spéciales du droit fédéral:
 
-14
-15
-16
-17
-18
-19
+24
+25
+26
+27
+28
+29
+30
 
-20
+14
 
 a.
 
 ouvrages en métaux précieux, ouvrages multimétaux, ouvrages plaqués et
 similis selon l’art. 23 de la loi du 20 juin 1933 sur le contrôle des métaux
-précieux16;
+précieux26;
 
 b.
 
 billets de loterie selon les art. 9 et 40 de la loi du 8 juin 1923 sur les loteries
-et les paris professionnels17;
+et les paris professionnels27;
 
 c.
 
 explosifs et engins pyrotechniques selon l’art. 15 de la loi du 25 mars 1977
-sur les explosifs18;
+sur les explosifs28;
 
 d.
 
-toxiques selon l’art. 13, al. 1, de la loi du 21 mars 1969 sur les toxiques19;
+…
 
 e.
 
 médicaments des catégories de remise A, B, C, D selon l’art. 23 de la loi du
-15 décembre 2000 sur les produits thérapeutiques20;
-
-Mise à jour selon le ch. 5 de l’annexe à l’O du 20 juin 2014, en vigueur depuis le
-1er août 2014 (RO 2014 2243).
-RS 812.213
-RS 941.31
-RS 935.51
-RS 941.41
-[RO 1972 435, 1977 2249 Ziff. I 541, 1982 1676 annexe ch. 10, 1984 1122 art. 66 ch. 4,
-1985 660 ch. I 41, 1991 362 ch. II 403, 1997 1155 annexe ch. 4, 1998 3033 annexe ch. 7.
-RO 2004 4763 annexe ch. I]. Cette interdiction de vente n’existe plus.
-RS 812.21
-
-13
-
-943.11
-
-21
-22
-23
-24
-
-14
-
-Exercice du commerce
+15 décembre 2000 sur les produits thérapeutiques29;
 
 f.
 
 œufs de consommation selon l’art. 5 de l’ordonnance du 7 décembre 1998
-sur les œufs21, viande et œufs de consommation selon l’art. 2 de l’ordonnance agricole du 3 novembre 1999 sur la déclaration22 et autres produits
-agricoles soumis à l’obligation de déclaration selon l’art. 18 de la loi du
-29 avril 1998 sur l’agriculture23;
+sur les œufs30, viande et œufs de consommation selon l’art. 2 de l’ordon-
 
-g.
-
-animaux visés à l’art. 21 de la loi du 1er juillet 1966 sur les épizooties24.
-
+Mise à jour selon le ch. 5 de l’annexe à l’O du 20 juin 2014 (RO 2014 2243) et le
+ch. II al. 1 de l’O du 8 déc. 2017, en vigueur depuis le 1er juil. 2018 (RO 2018 853).
+RS 812.213
+RS 941.31
+RS 935.51
+RS 941.41
+RS 812.21
 [RO 1999 126, 2001 2513, 2002 2841. RO 2003 4947 art. 11]. Voir actuellement «l’art. 4
 de l’O du 26 nov. 2003» (RS 916.371).
-[RO 1999 2854. RO 2003 4957 art. 15]. Voir actuellement «de l’O du 26 nov. 2003»
+
+Commerce itinérant. O
+
+943.11
+
+nance agricole du 3 novembre 1999 sur la déclaration31 et autres produits
+agricoles soumis à l’obligation de déclaration selon l’art. 18 de la loi du
+29 avril 1998 sur l’agriculture32;
+g.
+
+31
+32
+33
+
+animaux visés à l’art. 21 de la loi du 1er juillet 1966 sur les épizooties33.
+
+[RO 1999 2854. RO 2003 4957 art. 15]. Voir actuellement l’O du 26 nov. 2003
 (RS 916.51).
 RS 910.1
 RS 916.40
 
+15
+
 943.11
 
-Commerce itinérant. O
+Exercice du commerce
 
-Annexe 225
+Annexe 234
 (art. 21)
 
 Périodicité du renouvellement de l’attestation de sécurité
@@ -992,30 +1085,30 @@ manège avec looping, grand manège, grand huit, grande roue
 2 ans
 
 Catégorie 3
-Manège à mouvements horizontaux, engin sur rail,
-manège spécial
+Manège à mouvements horizontaux, engin sur rail, manège
+spécial
 
 3 ans
 
 Catégorie 4
 Autos-tamponneuses, train fantôme, carrousel pour enfants,
-piste de course, petit carrousel, toboggan,
-autres installations simples
+piste de course, petit carrousel, toboggan, autres installations
+simples
 
-25
+34
+
+16
 
 4 ans
 
 Nouvelle teneur selon le ch. II de l’O du 21 janv. 2004, en vigueur depuis le
 1er janv. 2004 (RO 2004 753).
 
-15
-
 943.11
 
-Exercice du commerce
+Commerce itinérant. O
 
-Annexe 326
+Annexe 335
 (art. 24, al. 2)
 
 Liste des montants de couverture des assurances responsabilité
@@ -1023,22 +1116,17 @@ civile des forains et des exploitants de cirque en fonction
 du danger potentiel des installations
 Type d’installation
 
-Montant minimal à
-couvrir
+Montant minimal
+à couvrir
 (en millions de francs)
 
 Catégorie 1
 Tente dont le nombre de places
-–
-–
-–
-–
-
-dépasse
+– dépasse
 2000
-se situe entre 1001 et 2000
-se situe entre 101 et 1000
-se situe entre
+– se situe entre 1001 et 2000
+– se situe entre 101 et 1000
+– se situe entre
 1 et 100
 
 20
@@ -1056,18 +1144,24 @@ Catégorie 3
 Manège à mouvements horizontaux, engin sur rail,
 manège spécial
 
-5
+10
 
 Catégorie 4
-autos-tamponneuses, train fantôme, carrousel pour enfants,
-piste de course, petit carrousel, toboggan,
-autres installations simples
+Autos-tamponneuses, train fantôme, carrousel pour enfants,
+piste de course, petit carrousel, toboggan, installations
+gonflables, autres installations simples
 
-26
+35
 
-16
+5
 
-2
+Nouvelle teneur selon le ch. II de l’O du 21 janv. 2004 (RO 2004 753). Mise à jour selon
+le ch. II al. 2 de l’O du 8 déc. 2017, en vigueur depuis le 1er juil. 2018 (RO 2018 853).
 
-Nouvelle teneur selon le ch. II de l’O du 21 janv. 2004, en vigueur depuis le
-1er janv. 2004 (RO 2004 753).
+17
+
+943.11
+
+18
+
+Exercice du commerce

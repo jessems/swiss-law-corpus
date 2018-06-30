@@ -4,8 +4,8 @@ sr: "943.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/509"
 title: "Ordinanza del 4 settembre 2002 sul commercio ambulante (OCAmb)"
 lang: "it"
-version: "2014-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/509/20140801/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-509-20140801-it-pdf-a.pdf"
+version: "2018-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/509/20180701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-509-20180701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,15 +14,16 @@ sul commercio ambulante
 
 943.11
 
-del 4 settembre 2002 (Stato 1° agosto 2014)
+(OCAmb)1
+del 4 settembre 2002 (Stato 1° luglio 2018)
 
 Il Consiglio federale svizzero,
-vista la legge federale del 23 marzo 20011 sul commercio ambulante
+vista la legge federale del 23 marzo 20012 sul commercio ambulante
 (legge federale);
-in applicazione della legge federale del 12 giugno 20092 sulla sicurezza dei
+in applicazione della legge federale del 12 giugno 20093 sulla sicurezza dei
 prodotti;
-in applicazione della legge federale del 6 ottobre 19953 sugli ostacoli tecnici
-al commercio,4
+in applicazione della legge federale del 6 ottobre 19954 sugli ostacoli tecnici
+al commercio,5
 ordina:
 
 Sezione 1: Disposizioni generali
@@ -47,31 +48,24 @@ b.
 punto di vendita mobile limitato nel tempo: offerta di merce limitata nel
 tempo al di fuori di locali commerciali permanenti;
 
-c.
-
-baracconisti: persone fisiche o giuridiche che, a titolo professionale e cambiando frequentemente di luogo, intrattengono il pubblico mettendo a sua
-disposizione impianti;
-
-d.
-
-impresari circensi: persone fisiche o giuridiche che, a titolo professionale e
-cambiando frequentemente di luogo, intrattengono il pubblico in o su impianti offrendogli spettacoli;
-
-e.
-
-impianti: macchine o strutture mobili, destinate o idonee ad essere montate e
-smontate ripetutamente per gli scopi descritti nelle lettere c-d;
+c.6 baracconisti: persone fisiche o giuridiche che, a titolo professionale e in luoghi non fissi, intrattengono il pubblico mettendo a sua disposizione impianti;
 
 RU 2002 3355
 1
-RS 943.1
+Nuovo testo giusta il n. I dell’O dell’8 dic. 2017, in vigore dal 1° lug. 2018
+(RU 2018 853).
 2
-RS 930.11
+RS 943.1
 3
-RS 946.51
+RS 930.11
 4
+RS 946.51
+5
 Nuovo testo giusta il n. II 13 dell’all. 4 all’O del 19 mag. 2010 sulla sicurezza dei
 prodotti, in vigore dal 1° lug. 2010 (RU 2010 2583).
+6
+Nuovo testo giusta il n. I dell’O dell’8 dic. 2017, in vigore dal 1° lug. 2018
+(RU 2018 853).
 
 1
 
@@ -79,7 +73,15 @@ prodotti, in vigore dal 1° lug. 2010 (RU 2010 2583).
 
 Esercizio del commercio
 
-f.5
+d.7 impresari circensi: persone fisiche o giuridiche che, a titolo professionale e
+in luoghi non fissi, intrattengono il pubblico in o su impianti offrendogli
+spettacoli;
+e.
+
+impianti: macchine o strutture mobili, destinate o idonee ad essere montate e
+smontate ripetutamente per gli scopi descritti nelle lettere c-d;
+
+f.8
 
 registro di controllo: registro valutato e allestito da un organo indipendente
 di valutazione della conformità, svizzero o estero, contenente tutti i dati
@@ -128,8 +130,21 @@ servizi.
 
 2 Sono fatte salve le disposizioni cantonali concernenti segnatamente l’uso comune
 accresciuto e gli esercizi pubblici.
+7
+8
+
+2
+
+Nuovo testo giusta il n. I dell’O dell’8 dic. 2017, in vigore dal 1° lug. 2018
+(RU 2018 853).
+Nuovo testo giusta il n. I dell’O del 21 gen. 2004, in vigore dal 1° gen. 2004
+(RU 2004 753).
+
+Commercio ambulante. O
 
 Art. 5
+
+943.11
 
 Cantone competente per la presentazione della domanda
 d’autorizzazione
@@ -137,18 +152,8 @@ d’autorizzazione
 Le domande d’autorizzazione devono essere presentate:
 a.
 
-5
-
-2
-
 nel Cantone in cui il commerciante ambulante o l’impresa per cui lavora è
 iscritto nel registro di commercio;
-Nuovo testo giusta il n. I dell’O del 21 gen. 2004, in vigore dal 1° gen. 2004
-(RU 2004 753).
-
-Commercio ambulante. O
-
-943.11
 
 b.
 
@@ -198,11 +203,27 @@ dell’ultimo mese;
 d.
 
 l’attestato di domicilio deve essere stato rilasciato nel corso degli ultimi
-12 mesi.
+12 mesi;
 
+e.9 il richiedente deve presentare l’autorizzazione scritta del titolare del diritto
+di utilizzazione del fondo in questione se prevede concretamente, al momento della domanda, di parcheggiare il proprio veicolo durante la notte
+nell’ambito della sua attività di commercio ambulante. Se il parcheggio è
+previsto in aree di sosta o di transito ufficiali, decade l’obbligo di presentare
+l’autorizzazione scritta.
 2 La domanda deve essere corredata di due fotografie formato passaporto recenti del
 
 commerciante ambulante.
+
+9
+
+Introdotta dal n. I dell’O dell’8 dic. 2017, in vigore dal 1° lug. 2018 (RU 2018 853).
+
+3
+
+943.11
+
+Esercizio del commercio
+
 3 Gli estratti del registro di commercio e del casellario giudiziale, il documento di
 
 identità e l’attestato di domicilio rilasciati all’estero devono essere equivalenti ai
@@ -217,20 +238,8 @@ competente oppure l’impresa o l’associazione di categoria ai sensi della sez
 può respingerla affinché sia rettificata o completata.
 2 L’autorità cantonale competente chiede un preavviso alla Segreteria di Stato dell’e-
 
-conomia (SECO)6 se, sulla base dell’esame dell’estratto del casellario giudiziale,
-entra in linea di conto un rifiuto dell’autorizzazione in virtù dell’articolo 4 capo6
-
-La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv.
-3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1). Di detta mod.
-è tenuto conto in tutto il presente testo.
-
-3
-
-943.11
-
-Esercizio del commercio
-
-verso 1 della legge federale. A tal fine l’autorità cantonale trasmette senza indugio
+conomia (SECO)10 se, sulla base dell’esame dell’estratto del casellario giudiziale,
+entra in linea di conto un rifiuto dell’autorizzazione in virtù dell’articolo 4 capoverso 1 della legge federale. A tal fine l’autorità cantonale trasmette senza indugio
 alla SECO la domanda di autorizzazione e l’estratto del casellario giudiziale, comunicando la data in cui il richiedente intende iniziare l’attività.
 3 Prima di dare il suo preavviso, la SECO può consultare presso le autorità giudizia-
 
@@ -249,14 +258,69 @@ di legittimazione.
 
 all’estero, l’autorità cantonale può adeguare la durata di validità dell’autorizzazione
 in funzione della legislazione sugli stranieri applicabile.
-Art. 10
+Art. 1011
 
-Rifiuto e revoca dell’autorizzazione
+Rifiuto dell’autorizzazione
 
-Se le condizioni per il rilascio non sono soddisfatte (art. 4 della legge federale)
-l’autorità rifiuta l’autorizzazione; la revoca esigendo la restituzione della tessera di
-legittimazione, qualora tali condizioni non siano più soddisfatte (art. 10 della legge
-federale).
+1 L’autorità cantonale rifiuta l’autorizzazione se le condizioni per il rilascio secondo
+
+l’articolo 4 capoverso 1 della legge federale non sono soddisfatte o se nei due anni
+precedenti la domanda il richiedente ha gravemente perturbato l’ordine pubblico
+(art. 4 cpv. 3bis della legge federale).
+2 Si è in presenza di una perturbazione grave in particolare quando il commerciante
+
+ambulante, nell’ambito della sua attività, occupa illegalmente un fondo pubblico o
+privato arrecando gravi danni al proprietario.
+
+10
+
+11
+
+4
+
+La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv.
+3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937). Di detta mod.
+è tenuto conto in tutto il presente testo.
+Nuovo testo giusta il n. I dell’O dell’8 dic. 2017, in vigore dal 1° lug. 2018
+(RU 2018 853).
+
+Commercio ambulante. O
+
+Art. 10a12
+
+943.11
+
+Revoca dell’autorizzazione
+
+1 L’autorità cantonale revoca l’autorizzazione al commerciante ambulante esigendo
+
+la restituzione della tessera di legittimazione se:
+a.
+
+le condizioni d’autorizzazione di cui all’articolo 4 capoverso 1 della legge
+federale non sono più soddisfatte;
+
+b.
+
+il commerciante ambulante ha gravemente perturbato l’ordine pubblico secondo l’articolo 10 capoverso 2 (art. 4 cpv. 3bis della legge federale); oppure
+
+c.
+
+non è più garantito il regolare esercizio del commercio ambulante (art. 10
+cpv. 1 lett. b della legge federale).
+
+2 Se constata una violazione che potrebbe costituire motivo di revoca dell’autorizza-
+
+zione, l’autorità cantonale di un Cantone diverso da quello che ha rilasciato
+l’autorizzazione ritira la tessera di legittimazione del commerciante ambulante
+interessato. Trasmette la tessera e gli atti dell’inchiesta all’autorità cantonale che ha
+rilasciato l’autorizzazione affinché decida in merito alla revoca.
+3 L’autorità cantonale competente comunica alla SECO i casi di revoca dell’autoriz-
+
+zazione.
+4 Dopo la revoca non può più essere rilasciata una nuova autorizzazione per un
+
+periodo di due anni.
 Art. 11
 
 Contenuto e forma della tessera di legittimazione
@@ -268,25 +332,39 @@ di validità della stessa.
 2 La carta di legittimazione indica che è fatta salva la legislazione degli stranieri.
 3 La SECO è competente per l’uniformità della tessera di legittimazione.
 
-Art. 12
+Art. 1213
 
 Obblighi dei commercianti ambulanti
 
 1 Durante l’esercizio dell’attività il commerciante ambulante deve avere con sé la
 
-tessera di legittimazione rilasciata a suo nome. Su richiesta, deve presentarla alla
-clientela e agli organi preposti al controllo.
-2 Egli
+tessera di legittimazione rilasciata a suo nome. Su richiesta, deve presentarla ai
+consumatori e agli organi preposti al controllo.
+2 Nell’ambito delle sue attività commerciali il commerciante ambulante può utilizza-
 
-deve comunicare immediatamente all’autorità cantonale competente i
-cambiamenti rilevanti subentrati nei documenti di cui all’articolo 4 della legge
-federale.
+re la tessera di legittimazione solo nei confronti dei consumatori.
+3 Durante l’esercizio della sua attività ambulante il commerciante è tenuto a rispet-
 
-4
+tare le prescrizioni rilevanti in materia, in particolare quelle relative agli impianti
+elettrici e all’ambiente.
 
-Commercio ambulante. O
+12
+13
+
+Introdotto dal n. I dell’O dell’8 dic. 2017, in vigore dal 1° lug. 2018 (RU 2018 853).
+Nuovo testo giusta il n. I dell’O dell’8 dic. 2017, in vigore dal 1° lug. 2018
+(RU 2018 853).
+
+5
 
 943.11
+
+Esercizio del commercio
+
+4 Il commerciante ambulante deve comunicare immediatamente all’autorità cantona-
+
+le competente i cambiamenti rilevanti subentrati nei documenti di cui all’articolo 4
+della legge federale.
 
 Sezione 3:
 Abilitazione al rilascio delle tessere di legittimazione da parte
@@ -353,6 +431,12 @@ all’autorità cantonale competente. Quest’ultima li inoltra alla SECO.
 rilasciano le tessere di legittimazione conformemente ai requisiti di cui
 all’articolo 11.
 
+6
+
+Commercio ambulante. O
+
+943.11
+
 4 Entro sette giorni dalla consegna o dal rinnovo della tessera di legittimazione, esse
 
 inviano all’autorità cantonale competente:
@@ -367,12 +451,8 @@ una copia dell’estratto del casellario giudiziale del commerciante ambulante;
 c.
 
 una copia della tessera di legittimazione rilasciata o rinnovata.
-5
 
-943.11
 Art. 16
-
-Esercizio del commercio
 
 Revoca della tessera di legittimazione da parte delle imprese
 e delle associazioni di categoria abilitate
@@ -416,6 +496,12 @@ ultimi.
 
 viene sciolta o le cui attività non hanno più alcun rapporto con il commercio ambulante.
 
+7
+
+943.11
+
+Esercizio del commercio
+
 Sezione 4: Autorizzazione per baracconisti e impresari circensi
 Art. 19
 
@@ -425,13 +511,7 @@ d’autorizzazione
 Le domande d’autorizzazione devono essere presentate:
 a.
 
-6
-
 nel Cantone in cui il baracconista o l’impresario circense è iscritto nel registro di commercio;
-
-Commercio ambulante. O
-
-943.11
 
 b.
 
@@ -480,6 +560,8 @@ nell’allegato 2. Esso è parimenti rinnovato qualora siano effettuate modifich
 
 3 Non occorre presentare un attestato di sicurezza per:
 
+8
+
 a.
 
 tutti gli impianti di altezza inferiore a cinque metri non accessibili al pubblico, per esempio baracconi per il tiro a segno e altri giochi;
@@ -500,16 +582,19 @@ e.
 
 palchi di altezza inferiore a un metro;
 
+Commercio ambulante. O
+
 f.
-
-tettoie di altezza inferiore a cinque metri.
-
-7
 
 943.11
 
-Esercizio del commercio
+tettoie di altezza inferiore a cinque metri;
 
+g.14 impianti gonfiabili, tranne nei casi in cui:
+1. la parte accessibile dell’impianto ha un’altezza superiore ai cinque metri,
+2. l’impianto dispone di un settore coperto che dista dall’uscita più di tre
+metri, o più di dieci metri qualora l’abbassamento del settore coperto
+sia impedito da un’apposita costruzione.
 Art. 22
 
 Requisiti dell’organismo d’ispezione
@@ -518,7 +603,7 @@ Requisiti dell’organismo d’ispezione
 
 a.
 
-essere accreditato dal Servizio d’accreditamento svizzero (SAS) conformemente all’ordinanza del 17 giugno 19967 sull’accreditamento e sulla designazione;
+essere accreditato dal Servizio d’accreditamento svizzero (SAS) conformemente all’ordinanza del 17 giugno 199615 sull’accreditamento e sulla designazione;
 
 b.
 
@@ -558,9 +643,8 @@ registro di controllo, o, in assenza di questo, sulla base del registro d’ispe
 
 i dati seguenti:
 
-7
-
-8
+14
+15
 
 a.
 
@@ -578,6 +662,15 @@ d.
 
 nome e indirizzo dell’organismo d’ispezione;
 
+Introdotta dal n. I dell’O dell’8 dic. 2017, in vigore dal 1° lug. 2018 (RU 2018 853).
+RS 946.512
+
+9
+
+943.11
+
+Esercizio del commercio
+
 e.
 
 nome e indirizzo del servizio che ha accreditato l’organismo d’ispezione o di
@@ -592,13 +685,13 @@ g.
 
 disposizioni accessorie quali oneri o eccezioni.
 
-RS 946.512
+4 L’organismo d’ispezione comunica alla SECO i casi in cui in sede di controllo è
 
-Commercio ambulante. O
+risultato che un impianto non adempie o non adempie più i requisiti di sicurezza.16
+5 La SECO è autorizzata a emanare istruzioni sul rilascio dell’attestato di sicurez-
 
+za.17
 Art. 24
-
-943.11
 
 Attestato di assicurazione responsabilità civile sufficiente
 
@@ -643,6 +736,18 @@ pianto e in caso di trasferimento di proprietà degli impianti. I baracconisti e
 impresari circensi devono comunicare immediatamente all’autorità cantonale competente detti cambiamenti e quelli rilevanti subentrati nei documenti concernenti
 l’autorizzazione di cui all’articolo 5 della legge federale.
 
+16
+17
+
+10
+
+Introdotto dal n. I dell’O dell’8 dic. 2017, in vigore dal 1° lug. 2018 (RU 2018 853).
+Introdotto dal n. I dell’O dell’8 dic. 2017, in vigore dal 1° lug. 2018 (RU 2018 853).
+
+Commercio ambulante. O
+
+943.11
+
 Sezione 5: Sorveglianza e tasse
 Art. 26
 
@@ -660,13 +765,6 @@ delle autorizzazioni.
 
 condizioni amministrative che essi devono osservare nell’esercizio della loro professione.
 4 Le persone incaricate dell’esecuzione della presente ordinanza comunicano all’autorità cantonale competente tutti i fatti che possono motivare la revoca dell’autorizzazione o dell’abilitazione.
-
-9
-
-943.11
-
-Esercizio del commercio
-
 5 La SECO sorveglia l’esecuzione della legge federale e della presente ordinanza. È
 
 autorizzata a emanare istruzioni e circolari destinate ai Cantoni e a esigere dagli
@@ -711,6 +809,13 @@ b.
 superiore rispetto all’esame dei documenti svizzeri corrispondenti e la richiesta di
 una decisione preliminare sono fatturati nella misura di 100 franchi all’ora. Ogni
 frazione di mezz’ora conta come una mezz’ora intera.
+
+11
+
+943.11
+
+Esercizio del commercio
+
 5 Gli sborsi quali segnatamente i costi per perizie sono fatturati a parte e aggiunti
 
 all’ammontare della tassa.
@@ -722,16 +827,9 @@ Art. 29
 abilitate sono responsabili della sicurezza dei dati personali da essi trattati. Essi
 adottano, nel proprio ambito, le misure organizzative e tecniche atte a garantire la
 sicurezza dei dati personali.
-
-10
-
-Commercio ambulante. O
-
-943.11
-
 2 I dati personali devono essere distrutti al più tardi dieci anni dopo il loro rileva-
 
-mento. Sono salve le disposizioni della legge federale del 26 giugno 19988
+mento. Sono salve le disposizioni della legge federale del 26 giugno 199818
 sull’archiviazione o delle leggi cantonali in materia di archiviazione.
 
 Sezione 7: Disposizioni finali
@@ -742,8 +840,9 @@ grossisti
 
 1 Le imprese iscritte nel registro di commercio svizzero che desiderano, per i propri
 viaggiatori grossisti, una tessera internazionale di legittimazione industriale ai sensi
-della Convenzione internazionale del 3 novembre 19239 per la semplificazione delle
-formalità doganali possono ottenerla presentando una domanda scritta alla SECO.
+della Convenzione internazionale del 3 novembre 192319 per la semplificazione
+delle formalità doganali possono ottenerla presentando una domanda scritta alla
+SECO.
 2 Sono considerati viaggiatori grossisti le persone che si procurano ordinazioni di
 
 merci da commercianti, imprese o amministrazioni pubbliche o private che rivenderanno le merci o le utilizzeranno nell’esercizio della propria attività.
@@ -763,6 +862,19 @@ Disposizioni transitorie
 
 commercianti ambulanti, i baracconisti e gli impresari circensi necessitano, per
 l’esercizio della propria attività, di un’autorizzazione conforme alle esigenze della
+
+18
+19
+
+12
+
+RS 152.1
+RS 0.631.121.1
+
+Commercio ambulante. O
+
+943.11
+
 legge federale e della presente ordinanza; in merito all’attestato di sicurezza degli
 impianti si applicano le seguenti disposizioni transitorie.
 2 L’attestato di sicurezza ai sensi dell’articolo 21 deve essere presentato per la prima
@@ -774,31 +886,14 @@ per gli impianti di baracconisti: entro il 31 dicembre 2004;
 
 b.
 
-per gli impianti degli impresari circensi: entro il 31 dicembre 2005.10
+per gli impianti degli impresari circensi: entro il 31 dicembre 2005.20
 
 2bis Fino al momento della prima presentazione dell’attestato di cui all’articolo 21, la
 
-prova della sicurezza è retta dalle disposizioni cantonali vigenti.11
+prova della sicurezza è retta dalle disposizioni cantonali vigenti.21
 3 Per gli impianti che non dispongono di un registro di controllo o di un registro
 
 d’ispezione conforme alle condizioni di cui all’articolo 23 capoverso 3, deve essere
-8
-9
-10
-11
-
-RS 152.1
-RS 0.631.121.1
-Nuovo testo giusta il n. I dell’O del 21 gen. 2004, in vigore dal 1° gen. 2004
-(RU 2004 753).
-Introdotto dal n. I dell’O del 21 gen. 2004, in vigore dal 1° gen. 2004 (RU 2004 753).
-
-11
-
-943.11
-
-Esercizio del commercio
-
 allestito da un organismo d’ispezione (art. 22) un registro d’ispezione, entro i termini seguenti:
 a.
 
@@ -812,19 +907,19 @@ per gli impianti della categoria 3 di cui all’allegato 2: entro il 31 dicembre
 c.
 
 per gli impianti della categoria 4 di cui all’allegato 2: entro il 31 dicembre
-2010.12
+2010.22
 
 4 Fino all’allestimento del registro d’ispezione di cui al capoverso 3, la sicurezza
 
 degli impianti è esaminata annualmente da un organismo d’ispezione unicamente
 sulla base di un controllo a vista. L’attestato di sicurezza è rilasciato in un documento contenente i dati menzionati nell’articolo 23 capoverso 3.
-5 Gli impianti dei baracconisti e i tendoni da circo messi per la prima volta in circolazione in Svizzera devono disporre dal 1° gennaio 2005 di un registro di controllo.13
+5 Gli impianti dei baracconisti e i tendoni da circo messi per la prima volta in circolazione in Svizzera devono disporre dal 1° gennaio 2005 di un registro di controllo.23
 
 Art. 32
 
 Abrogazione del diritto previgente
 
-Il regolamento d’esecuzione del 5 giugno 193114 della legge federale sui viaggiatori
+Il regolamento d’esecuzione del 5 giugno 193124 della legge federale sui viaggiatori
 di commercio è abrogato.
 Art. 33
 
@@ -832,26 +927,31 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2003.
 
-12
-13
-14
+20
+21
+22
+23
+24
 
-12
-
+Nuovo testo giusta il n. I dell’O del 21 gen. 2004, in vigore dal 1° gen. 2004
+(RU 2004 753).
+Introdotto dal n. I dell’O del 21 gen. 2004, in vigore dal 1° gen. 2004 (RU 2004 753).
 Nuovo testo giusta il n. I dell’O del 21 gen. 2004, in vigore dal 1° gen. 2004
 (RU 2004 753).
 Introdotto dal n. I dell’O del 21 gen. 2004, in vigore dal 1° gen. 2004 (RU 2004 753).
 [CS 10 221; RU 1956 1240 art. 2, 1982 701 n. II, 1997 1311, 2000 187 art. 22 cpv. 1
 n. 26].
 
+13
+
 943.11
 
-Commercio ambulante. O
+Esercizio del commercio
 
-Allegato 115
+Allegato 125
 (art. 3)
 
-Lista delle merci, la cui vendita da parte di commercianti
+Merci la cui vendita od offerta da parte di commercianti
 ambulanti è limitata o esclusa
 1. Le merci seguenti non possono essere vendute da commercianti
 ambulanti:
@@ -862,7 +962,7 @@ apparecchiature mediche la cui utilizzazione comporta rischi per la salute;
 b.
 
 dispositivi medico-diagnostici in vitro ai sensi dell’ordinanza del 17 ottobre
-200116 relativa ai dispositivi medici;
+200126 relativa ai dispositivi medici;
 
 c.
 
@@ -879,74 +979,67 @@ fermentate sul mercato.
 2. La vendita delle merci seguenti da parte di commercianti ambulanti
 è limitata o esclusa in virtù di altre disposizioni del diritto federale:
 
-15
-16
-17
-18
-19
-20
+25
+26
+27
+28
+29
+30
 
-21
+14
 
 a.
 
 lavori di metalli preziosi, plurimetalli, lavori placcati e imitazioni in virtù
-dell’articolo 23 della legge del 20 giugno 193317 sul controllo dei metalli
+dell’articolo 23 della legge del 20 giugno 193327 sul controllo dei metalli
 preziosi;
 
 b.
 
 biglietti di lotterie in virtù degli articoli 9 e 40 della legge federale
-dell’8 giugno 192318 concernente le lotterie e le scommesse professionalmente organizzate;
+dell’8 giugno 192328 concernente le lotterie e le scommesse professionalmente organizzate;
 
 c.
 
-esplosivi e pezzi pirotecnici in virtù della legge del 25 marzo 197719 sugli
+esplosivi e pezzi pirotecnici in virtù della legge del 25 marzo 197729 sugli
 esplosivi;
 
 d.
 
-veleni in virtù dell’articolo 13 capoverso 1 della legge del 21 marzo 196920
-sui veleni;
+...
 
 e.
 
 medicamenti delle categorie di consegna A, B, C e D in virtù dell’articolo 23
-della legge del 15 dicembre 200021 sugli agenti terapeutici;
-Aggiornato dal n. 5 dell’all. dell’O del 20 giu. 2014, in vigore dal 1° ago. 2014
-(RU 2014 2243).
+della legge del 15 dicembre 200030 sugli agenti terapeutici;
+
+Aggiornato dal n. 5 dell’all. dell’O del 20 giu. 2014 (RU 2014 2243) e dal n. II cpv. 1
+dell’O dell’8 dic. 2017, in vigore dal 1° lug. 2018 (RU 2018 853).
 RS 812.213
 RS 941.31
 RS 935.51
 RS 941.41
-[RU 1972 360, 1977 2249 n. I 541, 1982 1676 all. n. 10, 1984 1122 art. 66 n. 4, 1985 660
-n. I 41, 1991 362 n. II 403, 1997 1155 all. n. 4, 1998 3033 all. n. 7. RU 2004 4763 all. n.
-I]. Il divieto di vendita non esiste più.
 RS 812.21
 
-13
+Commercio ambulante. O
+
+31
+32
+33
+34
 
 943.11
-
-22
-23
-24
-25
-
-14
-
-Esercizio del commercio
 
 f.
 
 uova da consumo in virtù dell’articolo 5 dell’ordinanza del 7 dicembre
-199822 sulle uova; carne e uova da consumo in virtù dell’articolo 2 dell’ordinanza del 3 novembre 199923 sulle dichiarazioni agricole e all’occorrenza
+199831 sulle uova; carne e uova da consumo in virtù dell’articolo 2 dell’ordinanza del 3 novembre 199932 sulle dichiarazioni agricole e all’occorrenza
 altri prodotti agricoli soggetti all’obbligo di dichiarazione in virtù
-dell’articolo 11 della legge del 29 aprile 199824 sull’agricoltura;
+dell’articolo 11 della legge del 29 aprile 199833 sull’agricoltura;
 
 g.
 
-animali in virtù dellʼarticolo 21 della legge del 1° luglio 196625 sulle epizoozie.
+animali in virtù dellʼarticolo 21 della legge del 1° luglio 196634 sulle epizoozie.
 
 [RU 1999 126, 2001 2513, 2002 2841. RU 2003 4947 art. 11]. Vedi ora: l’art. 4 dell’O
 del 26 nov. 2003 (RS 916.371).
@@ -954,11 +1047,13 @@ del 26 nov. 2003 (RS 916.371).
 RS 910.1
 RS 916.40
 
+15
+
 943.11
 
-Commercio ambulante. O
+Esercizio del commercio
 
-Allegato 226
+Allegato 235
 (art. 21)
 
 Periodicità del rinnovo dell’attestato di sicurezza
@@ -987,20 +1082,20 @@ Piste di scooter, gallerie degli spettri (treni fantasma),
 giostre per bambini, piste di corsa, piccole giostre, scivoli,
 impianti semplici.
 
-26
+35
+
+16
 
 4 anni
 
 Nuovo testo giusta il n. II dell’O del 21 gen. 2004, in vigore dal 1° gen. 2004
 (RU 2004 753).
 
-15
-
 943.11
 
-Esercizio del commercio
+Commercio ambulante. O
 
-Allegato 327
+Allegato 336
 (art. 24 cpv. 2)
 
 Lista delle coperture richieste per l’assicurazione
@@ -1034,18 +1129,22 @@ verticali e ribaltamento, otto volanti, ruote giganti
 Categoria 3
 Giostre, veicoli su rotaie, giostre speciali
 
-5
+10
 
 Categoria 4
-Piste di scooter, gallerie degli spettri (treni fantasma),
-giostre per bambini, piste di corsa, piccole giostre, scivoli,
-impianti semplici
+Piste di scooter, gallerie degli spettri (treni fantasma), giostre per bambini, piste di corsa, piccole giostre, scivoli, impianti gonfiabili, impianti semplici
 
-27
+36
 
-16
+5
 
-2
+Nuovo testo giusta il n. II dell’O del 21 gen. 2004 (RU 2004 753). Aggiornato dal n. II
+cpv. 2 dell’O dell’8 dic. 2017, in vigore dal 1° lug. 2018 (RU 2018 853).
 
-Nuovo testo giusta il n. II dell’O del 21 gen. 2004, in vigore dal 1° gen. 2004
-(RU 2004 753).
+17
+
+943.11
+
+18
+
+Esercizio del commercio
