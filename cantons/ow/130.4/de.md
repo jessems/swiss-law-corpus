@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "130.4"
 title: "Gesetz über die Entlöhnung und Entschädigung von Behörden und Kommissionen"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/66550/de"
+version: "2018-07-01"
+source: "https://www.lexfind.ch/tolv/66553/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12931"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Gesetz
 über die Entlöhnung und Entschädigung von
 Behörden und Kommissionen
 (Behördengesetz)
-vom 3. September 1999 (Stand 1. Januar 2012)
+vom 3. September 1999 (Stand 1. Juli 2018)
 Der Kantonsrat des Kantons Obwalden,
 in Ergänzung zu Artikel 43, 58 und 59 des Staatsverwaltungsgesetzes
 vom 8. Juni 19971) sowie zu Artikel 12 Absatz 2 des Gesetzes über die
@@ -35,9 +35,8 @@ c.
 die Entschädigung der Kommissionen.
 2
 
-Für nebenamtliche Organe, deren Entschädigung nicht in diesem
-Gesetz geregelt wird, sind die Vorschriften für das Staatspersonal
-gemäss Staatsverwaltungsgesetz3) sinngemäss anwendbar.
+Für nebenamtliche Organe, deren Entschädigung nicht in diesem Gesetz geregelt wird, sind die Vorschriften für das Staatspersonal gemäss
+Staatsverwaltungsgesetz3) sinngemäss anwendbar.
 1. Gesetzgebende Behörden
 1.1. Ständerat
 Art. 2
@@ -48,9 +47,9 @@ Entlöhnung
 Das Mitglied des Ständerates wird wie das Mitglied des Nationalrates
 entlöhnt. Der Kanton erbringt sämtliche Leistungen, die nicht der Bund
 trägt.
-1
-2
-3
+1)
+2)
+3)
 
 GDB 130.1
 GDB 134.1
@@ -66,18 +65,14 @@ Mitglieder des Kantonsrates
 
 1
 
-Die Mitglieder des Kantonsrates erhalten Taggelder, welche die
-Teilnahme an den Sitzungen des Kantonsrates, das Aktenstudium und
-die Spesen abgelten. Sie betragen für die Mitglieder aus Engelberg
-Fr. 230.– für den halben Tag und Fr. 320.– für den ganzen Tag, für die
-Mitglieder aus Lungern Fr. 210.– bzw. Fr. 300.– sowie für die Mitglieder
-der übrigen Gemeinden Fr. 200.– bzw. Fr. 290.–. 15 Prozent dieser
-Taggelder gelten als pauschale Entschädigung der Spesen.
+Die Mitglieder des Kantonsrates erhalten Taggelder, welche die Teilnahme an den Sitzungen des Kantonsrates, das Aktenstudium und die Spesen abgelten. Sie betragen für die Mitglieder aus Engelberg Fr. 230.– für
+den halben Tag und Fr. 320.– für den ganzen Tag, für die Mitglieder aus
+Lungern Fr. 210.– bzw. Fr. 300.– sowie für die Mitglieder der übrigen
+Gemeinden Fr. 200.– bzw. Fr. 290.–. 15 Prozent dieser Taggelder gelten
+als pauschale Entschädigung der Spesen.
 2
 
-Für Verpflichtungen ausserhalb von Obwalden und Nidwalden wird
-zusätzlich das Bahnbillett erster Klasse vergütet. Ergänzend gilt die
-Spesenregelung für die kantonale Verwaltung.
+Für Verpflichtungen ausserhalb von Obwalden und Nidwalden wird zusätzlich das Bahnbillett erster Klasse vergütet. Ergänzend gilt die Spesenregelung für die kantonale Verwaltung.
 3
 
 Für kantonsrätliche Kommissionen gelten die Ansätze gemäss Art. 11
@@ -88,9 +83,7 @@ Präsidialzulagen
 
 1
 
-Die Präsidentin oder der Präsident des Kantonsrates erhält eine
-jährliche, pauschale Präsidialentschädigung von Fr. 4 000.–, die
-Vizepräsidentin oder der Vizepräsident von Fr. 800.–.
+Die Präsidentin oder der Präsident des Kantonsrates erhält eine jährliche, pauschale Präsidialentschädigung von Fr. 4 000.–, die Vizepräsidentin oder der Vizepräsident von Fr. 800.–.
 2. Ausführende Behörden
 Art. 5 *
 
@@ -98,8 +91,7 @@ Entlöhnung des Regierungsrates
 
 1
 
-Der Lohn eines Mitgliedes des Regierungsrates für ein Vollamt (100
-Prozent) entspricht 110 Prozent des Maximallohnes der Funktionsstufe 10
+Der Lohn eines Mitgliedes des Regierungsrates für ein Vollamt (100 Pro zent) entspricht 110 Prozent des Maximallohnes der Funktionsstufe 10
 des Verwaltungskaders.
 Art. 6
 
@@ -110,9 +102,7 @@ Entschädigungen und Zulagen
 Jedes Mitglied des Regierungsrates erhält monatlich eine pauschale
 Entschädigung für Spesen und Repräsentationskosten je nach Wohnort
 von Fr. 900.– bis Fr. 1 600.–. Damit sind alle Spesen mit Ausnahme von
-Verpflichtungen ausserhalb von Obwalden und Nidwalden pauschal
-abgegolten. Für Verpflichtungen ausserhalb der Kantone Obwalden und
-Nidwalden gilt die Spesenregelung für die kantonale Verwaltung. *
+Verpflichtungen ausserhalb von Obwalden und Nidwalden pauschal abgegolten. Für Verpflichtungen ausserhalb der Kantone Obwalden und Nidwalden gilt die Spesenregelung für die kantonale Verwaltung. *
 2
 
 Zusätzlich erhält der Landammann eine monatliche Zulage von Fr. 700.–
@@ -126,9 +116,8 @@ Einkünfte
 
 1
 
-Honorare, wie beispielsweise für Mandate in Verwaltungsräten oder
-interkantonalen Gremien, die dem Mitglied des Regierungsrates von
-Amtes wegen durch Dritte zufallen, gehen an den Kanton.
+Honorare, wie beispielsweise für Mandate in Verwaltungsräten oder interkantonalen Gremien, die dem Mitglied des Regierungsrates von Amtes
+wegen durch Dritte zufallen, gehen an den Kanton.
 2
 
 Entschädigungen, wie Taggelder, Spesen und Funktionszulagen, fallen
@@ -145,47 +134,33 @@ deren reglementarische Leistungen.
 2
 
 Mitglieder des Regierungsrates, welche nach dem erfüllten 60. Altersjahr
-die reglementarischen Leistungen der Vorsorgeeinrichtung gemäss
-Absatz 1 beziehen, haben bis zur Erreichung der AHV-Altersgrenze
-Anspruch auf eine Überbrückungsrente im Umfang von 90 Prozent der
-maximalen einfachen AHV-Altersrente.
+die reglementarischen Leistungen der Vorsorgeeinrichtung gemäss Absatz 1 beziehen, haben bis zur Erreichung der AHV-Altersgrenze Anspruch auf eine Überbrückungsrente im Umfang von 90 Prozent der maximalen einfachen AHV-Altersrente.
 3
 
 Die Überbrückungsrente wird gekürzt, sofern das Gesamteinkommen
-auf Grund von Ansprüchen gegenüber Sozialversicherungen und
-haftpflichtigen Dritten oder aus einem Ersatzerwerb zusammen mit der
-Überbrückungsrente mehr als 90 Prozent des früheren Einkommens als
-Mitglied des Regierungsrates beträgt.
+auf Grund von Ansprüchen gegenüber Sozialversicherungen und haftpflichtigen Dritten oder aus einem Ersatzerwerb zusammen mit der Überbrückungsrente mehr als 90 Prozent des früheren Einkommens als Mitglied des Regierungsrates beträgt.
 4
 
 Beträgt die Amtszeit als Mitglied des Regierungsrates weniger als vier
-Jahre, wird die Überbrückungsrente gemäss Absatz 2 um 50 Prozent
-gekürzt.
+Jahre, wird die Überbrückungsrente gemäss Absatz 2 um 50 Prozent gekürzt.
+
+3
+
+130.4
 Art. 8a *
 
 Sparversicherung
 
 1
 
-Zu Gunsten der Mitglieder des Regierungsrates besteht für die Dauer
-ihrer Amtszeit eine Sparversicherung.
+Zu Gunsten der Mitglieder des Regierungsrates besteht für die Dauer ihrer Amtszeit eine Sparversicherung.
 2
 
-Der Kanton und die Mitglieder des Regierungsrates leisten an die
-Sparversicherung einen Jahresbeitrag von je drei Prozent des jeweiligen
-Lohnes gemäss Art. 5 dieses Gesetzes.
+Der Kanton und die Mitglieder des Regierungsrates leisten an die Sparversicherung einen Jahresbeitrag von je drei Prozent des jeweiligen Lohnes gemäss Art. 5 dieses Gesetzes.
 3
 
 Die Einlagen werden zum Mindestzinssatz gemäss dem Bundesgesetz
-über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge 4)
-verzinst. Der Zins wird jeweils Ende Jahr zum Kapital geschlagen.
-
-4
-
-SR 831.40
-3
-
-130.4
+über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge 4) verzinst. Der Zins wird jeweils Ende Jahr zum Kapital geschlagen.
 4
 
 Die gesamten aufgezinsten Einzahlungen werden den Sparversicherten
@@ -198,9 +173,7 @@ Entlöhnung der Gerichtspräsidien
 
 1
 
-Der Lohn der Präsidentinnen und Präsidenten der Gerichte für ein
-Vollamt (100 Prozent) entspricht in Prozenten des Maximallohnes der
-Funktionsstufe 10 des Verwaltungskaders: *
+Der Lohn der Präsidentinnen und Präsidenten der Gerichte für ein Vollamt (100 Prozent) entspricht in Prozenten des Maximallohnes der Funktionsstufe 10 des Verwaltungskaders: *
 a.
 Ober- und Verwaltungsgerichtspräsidium
 107 Prozent
@@ -210,33 +183,33 @@ geschäftsleitendes Kantonsgerichtspräsidium
 c.
 weitere Kantonsgerichtspräsidien
 95 Prozent
+d. * Präsidium der Steuerrekurskommission
+90 Prozent
 2
 
-Der
-Bereitschaftsdienst
-des
-Kantonsgerichtspräsidiums
-(als
-Einzelgericht für Zwangsmassnahmen) wird mit Fr. 7 500.– pro Jahr
-entschädigt.
+Der Bereitschaftsdienst des Kantonsgerichtspräsidiums (als Einzelgericht für Zwangsmassnahmen) wird mit Fr. 7 500.– pro Jahr entschädigt.
 Art. 10
+1
 
 Besoldung der nebenamtlichen Richterinnen und Richter
 
-1
-
-Die nebenamtlichen Mitglieder von richterlichen Behörden erhalten
-Taggelder, welche die Teilnahme an den Gerichtssitzungen und die
-Spesen abgelten. Sie betragen für die Mitglieder aus Engelberg Fr. 230.–
-für den halben Tag und Fr. 320.– für den ganzen Tag, für die Mitglieder
-aus Lungern Fr. 210.– bzw. Fr. 300.– sowie für die Mitglieder der übrigen
+Die nebenamtlichen Mitglieder von richterlichen Behörden erhalten Taggelder, welche die Teilnahme an den Gerichtssitzungen und die Spesen
+abgelten. Sie betragen für die Mitglieder aus Engelberg Fr. 230.– für den
+halben Tag und Fr. 320.– für den ganzen Tag, für die Mitglieder aus
+Lungern Fr. 210.– bzw. Fr. 300.– sowie für die Mitglieder der übrigen
 Gemeinden Fr. 200.– bzw. Fr. 290.–. 15 Prozent dieser Taggelder gelten
 als pauschale Entschädigung der Spesen. *
+
+4)
+
+4
+
+SR 831.40
+
+130.4
 2
 
-Für Verpflichtungen ausserhalb von Obwalden und Nidwalden wird
-zusätzlich das Bahnbillett erster Klasse vergütet. Ergänzend gilt die
-Spesenregelung für die kantonale Verwaltung.
+Für Verpflichtungen ausserhalb von Obwalden und Nidwalden wird zusätzlich das Bahnbillett erster Klasse vergütet. Ergänzend gilt die Spesenregelung für die kantonale Verwaltung.
 3
 
 Zusätzlich werden für die nebenamtlichen Vizepräsidien der Gerichte die
@@ -255,26 +228,19 @@ Fr. 1 600.–
 Übernimmt ein Mitglied des Gerichts ausnahmsweise in einer Sache das
 Gerichtspräsidium, so erhält es eine Zulage bis höchstens Fr. 1 600.–,
 welche durch das Gericht im Einzelfall festgelegt wird. *
-
-4
-
-130.4
 Art. 10a *
 
 Aktenstudium
 
 1
 
-Das entsprechende Gericht setzt die Entschädigung für das
-Aktenstudium bis höchstens Fr. 400.– einheitlich je Richterin bzw. je
-Richter und je Fall fest. Bei Prozessen mit ausserordentlichem
-Zeitaufwand, insbesondere wenn in einem Fall ein nochmaliges
-Aktenstudium notwendig ist, kann die Entschädigung für das
-Aktenstudium höchstens auf Fr. 800.– festgelegt werden.
+Das entsprechende Gericht setzt die Entschädigung für das Aktenstudium bis höchstens Fr. 400.– einheitlich je Richterin bzw. je Richter und je
+Fall fest. Bei Prozessen mit ausserordentlichem Zeitaufwand, insbesondere wenn in einem Fall ein nochmaliges Aktenstudium notwendig ist,
+kann die Entschädigung für das Aktenstudium höchstens auf Fr. 800.–
+festgelegt werden.
 2
 
-Im Lohn der Gerichtspräsidien ist die Entschädigung für das
-Aktenstudium inbegriffen.
+Im Lohn der Gerichtspräsidien ist die Entschädigung für das Aktenstudium inbegriffen.
 4. Übrige Behörden und Kommissionen
 Art. 11
 
@@ -283,21 +249,20 @@ Sitzungsgelder
 1
 
 Die nebenamtlichen Behördemitglieder und die Kommissionsmitglieder
-erhalten Taggelder, welche die Teilnahme an Sitzungen, das
-Aktenstudium und die Spesen abgelten. Sie betragen für die Mitglieder
-aus Engelberg Fr. 150.– für den halben Tag und Fr. 200.– für den ganzen
-Tag, für die Mitglieder aus Lungern Fr. 130.– bzw. Fr. 180.– sowie für die
-Mitglieder der übrigen Gemeinden Fr. 120.– bzw. Fr. 170.–. 25 Prozent
-dieser Taggelder gelten als pauschale Entschädigung der Spesen.
+erhalten Taggelder, welche die Teilnahme an Sitzungen, das Aktenstudium und die Spesen abgelten. Sie betragen für die Mitglieder aus Engelberg Fr. 150.– für den halben Tag und Fr. 200.– für den ganzen Tag, für
+die Mitglieder aus Lungern Fr. 130.– bzw. Fr. 180.– sowie für die Mitglieder der übrigen Gemeinden Fr. 120.– bzw. Fr. 170.–. 25 Prozent dieser
+Taggelder gelten als pauschale Entschädigung der Spesen.
 2
 
 Die Präsidentin oder der Präsident einer nebenamtlichen Behörde oder
 Kommission erhält für jede Sitzung eine Zulage von Fr. 100.–.
 3
 
-Der Regierungsrat kann für ausserordentliche Aufwendungen von
-Kommissionsmitgliedern, mit denen kein Dienstverhältnis besteht, im
-Einzelfall eine zusätzliche Zulage bestimmen.
+Der Regierungsrat kann für ausserordentliche Aufwendungen von Kommissionsmitgliedern, mit denen kein Dienstverhältnis besteht, im Einzelfall
+eine zusätzliche Zulage bestimmen.
+5
+
+130.4
 4
 
 Für Verpflichtungen ausserhalb von Obwalden und Nidwalden wird das
@@ -310,17 +275,12 @@ Kantonaler Führungsstab
 1
 
 Angestellte in einem öffentlich-rechtlichen Dienstverhältnis beziehen für
-ihre Mitarbeit im kantonalen Führungsstab keine Zulagen und
-Entschädigungen. Die Einsatzzeit gilt als Arbeitszeit.
+ihre Mitarbeit im kantonalen Führungsstab keine Zulagen und Entschädigungen. Die Einsatzzeit gilt als Arbeitszeit.
 2
 
-Für externe Fachleute legt der Regierungsrat die Entschädigung im
-Einzelfall fest. Er berücksichtigt dabei den Schwierigkeitsgrad der
-Aufgabe und die Verantwortung sowie allfällig entstehende
-Stillstandskosten bei Selbstständigerwerbenden.
-5
-
-130.4
+Für externe Fachleute legt der Regierungsrat die Entschädigung im Einzelfall fest. Er berücksichtigt dabei den Schwierigkeitsgrad der Aufgabe
+und die Verantwortung sowie allfällig entstehende Stillstandskosten bei
+Selbstständigerwerbenden.
 5. Übergangs- und Schlussbestimmungen
 Art. 13
 
@@ -328,8 +288,7 @@ Ergänzendes Recht
 
 1
 
-Soweit dieses Gesetz einen bestimmten Fall nicht regelt, gilt bei
-Dienstverhältnissen ergänzend das kantonale Personalrecht sinngemäss.
+Soweit dieses Gesetz einen bestimmten Fall nicht regelt, gilt bei Dienstverhältnissen ergänzend das kantonale Personalrecht sinngemäss.
 Art. 14
 
 Übergangsbestimmungen zum Behördengesetz vom
@@ -343,51 +302,34 @@ die bisherigen, beim Inkrafttreten dieses Gesetzes amtierenden Mitglieder
 des Regierungsrates eine Zusatzversicherung von zehn Prozent des versicherten Lohnes ab. Der Kanton zahlt die hälftige Prämie.
 2
 
-Den bisherigen, beim Inkrafttreten dieses Gesetzes amtierenden
-Mitgliedern des Regierungsrates werden die Altersrenten, die sie ab
-diesem Zeitpunkt gemäss Art. 8 Abs. 1 und Art. 14 Abs. 1 dieses
-Gesetzes erwerben, bis zur Höhe der Altersrenten, die sie gemäss Art. 5
-und 6 der Verordnung über die Entschädigungen der nebenamtlichen
-Behörden und Beamten vom 27. Oktober 19715) hätten erwerben können,
-aufgebessert. Für die Berechnung des Rentenanspruchs nach alter
-Regelung (Art. 5 und 6) gelten 90 Prozent des aktuellen Bruttolohnes als
-anrechenbare Besoldung.
-3
+Den bisherigen, beim Inkrafttreten dieses Gesetzes amtierenden Mitgliedern des Regierungsrates werden die Altersrenten, die sie ab diesem
+Zeitpunkt gemäss Art. 8 Abs. 1 und Art. 14 Abs. 1 dieses Gesetzes erwerben, bis zur Höhe der Altersrenten, die sie gemäss Art. 5 und 6 der Verordnung über die Entschädigungen der nebenamtlichen Behörden und
+Beamten vom 27. Oktober 19715) hätten erwerben können, aufgebessert.
+Für die Berechnung des Rentenanspruchs nach alter Regelung (Art. 5
+und 6) gelten 90 Prozent des aktuellen Bruttolohnes als anrechenbare
+Besoldung.
 
-Die früheren sowie die bisherigen, beim Inkrafttreten dieses Gesetzes
-amtierenden
-Mitglieder
-des
-Regierungsrates
-erhalten
-keine
-Überbrückungsrente.
-4
-
-Der Regierungsrat kann in Fällen, in denen ein Anspruch auf
-Altersrenten gemäss Art. 5 und 6 der Verordnung über die
-Entschädigungen der nebenamtlichen Behörden und Beamten vom
-27. Oktober 19716) besteht, eine Abgeltung im Sinne einer
-Freizügigkeitsregelung
-oder
-einer
-ganzen
-oder
-teilweisen
-Kapitalauszahlung vereinbaren. *
-5
-
-5
-6
+5)
 
 6
 
-…*
-
-GDB 130.41
 GDB 130.41
 
 130.4
+3
+
+Die früheren sowie die bisherigen, beim Inkrafttreten dieses Gesetzes
+amtierenden Mitglieder des Regierungsrates erhalten keine Überbrückungsrente.
+4
+
+Der Regierungsrat kann in Fällen, in denen ein Anspruch auf Altersrenten gemäss Art. 5 und 6 der Verordnung über die Entschädigungen der
+nebenamtlichen Behörden und Beamten vom 27. Oktober 19716) besteht,
+eine Abgeltung im Sinne einer Freizügigkeitsregelung oder einer ganzen
+oder teilweisen Kapitalauszahlung vereinbaren. *
+5
+
+…*
+
 Art. 14a *
 
 Übergangsbestimmungen zum Nachtrag vom 2. Dezember
@@ -410,50 +352,25 @@ Aufhebung bisherigen Rechts
 
 Mit dem Inkrafttreten dieses Gesetzes werden aufgehoben:
 a.
-die Verordnung über die Entschädigungen der nebenamtlichen
-Behörden und Beamten vom 27. Oktober 19717), mit Ausnahme der
-Artikel 5 und 6 (Übergangsregelung in Bezug auf die Altersrenten);
+die Verordnung über die Entschädigungen der nebenamtlichen Behörden und Beamten vom 27. Oktober 19717), mit Ausnahme der Artikel 5 und 6 (Übergangsregelung in Bezug auf die Altersrenten);
 b.
-Ausführungsbestimmungen über die Entschädigungen der
-Präsidenten der kantonalen Kommissionen vom 7. November
-19898);
+Ausführungsbestimmungen über die Entschädigungen der Präsidenten der kantonalen Kommissionen vom 7. November 19898);
 c.
-Ausführungsbestimmungen
-über
-die
-Reiseund
-Verpflegungsentschädigungen
-an
-die
-Mitglieder
-des
-Regierungsrates vom 24. März 19929);
+Ausführungsbestimmungen über die Reise- und Verpflegungsentschädigungen an die Mitglieder des Regierungsrates vom 24. März
+19929);
 d.
-Ausführungsbestimmungen
-über
-die
-Reiseund
-Verpflegungsentschädigungen an die Mitglieder des Kantonsrates,
-der Gerichte und der Kommissionen vom 24. März 199210);
+Ausführungsbestimmungen über die Reise- und Verpflegungsentschädigungen an die Mitglieder des Kantonsrates, der Gerichte und
+der Kommissionen vom 24. März 199210);
 e.
 ...11).
-Art. 16
+6)
+7)
+8)
+9)
+10)
+11)
 
-Inkrafttreten
-
-1
-
-In Bezug auf die Sitzungsgelder (Art. 3, Art. 10 und 11) tritt dieses
-Gesetz rückwirkend auf den 1. Juni 1999 in Kraft. Alle übrigen
-Bestimmungen gelten rückwirkend ab dem 1. Juli 1999. Dieses Gesetz
-unterliegt dem fakultativen Referendum.
-
-7
-8
-9
-10
-11
-
+GDB 130.41
 OGS 1971, 137; GDB 130.41
 OGS 1989, 135
 OGS 1993, 14
@@ -463,12 +380,20 @@ kann unter OGS 1999, 96 konsultiert werden
 7
 
 130.4
+Art. 16
+
+Inkrafttreten
+
+1
+
+In Bezug auf die Sitzungsgelder (Art. 3, Art. 10 und 11) tritt dieses Gesetz rückwirkend auf den 1. Juni 1999 in Kraft. Alle übrigen Bestimmungen gelten rückwirkend ab dem 1. Juli 1999. Dieses Gesetz unterliegt
+dem fakultativen Referendum.
+
 Informationen zum Erlass:
 Ursprüngliche Fundstelle: OGS 1999, 96
 geändert durch:
-- Nachtrag zur Kantonsverfassung (Staatsleitungsreform zur
-Verkleinerung des Regierungsrates auf fünf Mitglieder) vom 2. Dezember
-2001, in Kraft seit 1. Juli 2002 (OGS 2001, 84 und 73),
+- Nachtrag zur Kantonsverfassung (Staatsleitungsreform zur Verkleinerung des Regierungsrates auf fünf Mitglieder) vom 2. Dezember 2001, in
+Kraft seit 1. Juli 2002 (OGS 2001, 84 und 73),
 - Nachtrag vom 10. April 2003, in Kraft rückwirkend seit 1. Januar 2003
 (OGS 2003, 16),
 - Nachtrag vom 23. Oktober 2008, in Kraft seit 1. Januar 2009 (OGS
@@ -477,6 +402,10 @@ Verkleinerung des Regierungsrates auf fünf Mitglieder) vom 2. Dezember
 2011 (OGS 2010, 33 und 41)
 - Nachtrag vom 3. November 2011, in Kraft seit 1. Januar 2012 (OGS
 2011, 62)
+- Nachtrag vom 26. April 2018, (OGS 2018, 10), Botschaft und Vorlage
+des Regierungsrates vom 16. Januar 2018, Kantonsratssitzungen vom
+15. März 2018 und 26. April 2018 (22.18.01), in Kraft seit 1. Juli 2018
+(OGS 2018, 20)
 
 8
 
@@ -508,6 +437,7 @@ Fundstelle
 03.11.2011
 03.11.2011
 03.11.2011
+26.04.2018
 
 01.06.1999
 01.07.2002
@@ -524,6 +454,7 @@ Fundstelle
 01.01.2012
 01.01.2012
 01.01.2012
+01.07.2018
 
 Erlass
 Art. 5
@@ -540,6 +471,7 @@ Art. 10 Abs. 1
 Art. 10 Abs. 3
 Art. 10 Abs. 4
 Art. 10a
+Art. 9 Abs. 1, d.
 
 Erstfassung
 totalrevidiert
@@ -554,6 +486,7 @@ geändert
 totalrevidiert
 geändert
 geändert
+eingefügt
 eingefügt
 eingefügt
 
@@ -572,6 +505,7 @@ OGS 2011, 62
 OGS 2011, 62
 OGS 2011, 62
 OGS 2011, 62
+OGS 2018, 10
 
 9
 
@@ -595,6 +529,7 @@ Art. 6 Abs. 1
 Art. 8a
 Art. 9
 Art. 9 Abs. 1
+Art. 9 Abs. 1, d.
 Art. 10 Abs. 1
 Art. 10 Abs. 3
 Art. 10 Abs. 4
@@ -611,6 +546,7 @@ Art. 14a
 02.12.2001
 21.05.2010
 10.04.2003
+26.04.2018
 03.11.2011
 03.11.2011
 03.11.2011
@@ -627,6 +563,7 @@ Art. 14a
 01.07.2002
 01.01.2011
 01.01.2003
+01.07.2018
 01.01.2012
 01.01.2012
 01.01.2012
@@ -643,6 +580,7 @@ geändert
 eingefügt
 totalrevidiert
 geändert
+eingefügt
 geändert
 geändert
 eingefügt
@@ -659,6 +597,7 @@ OGS 2001, 84
 OGS 2001, 84
 OGS 2010, 33
 OGS 2003, 16
+OGS 2018, 10
 OGS 2011, 62
 OGS 2011, 62
 OGS 2011, 62
