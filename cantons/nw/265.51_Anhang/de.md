@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "265.51_Anhang"
 title: "Vollzugsverordnung zum Gesetz über die amtlichen Kosten (Anhang: Gebührentarif)"
 lang: "de"
-version: "2018-03-01"
-source: "https://www.lexfind.ch/tolv/181262/de"
+version: "2018-07-01"
+source: "https://www.lexfind.ch/tolv/181263/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32134"
 format: "pdf"
 ---
@@ -63,7 +63,7 @@ Betrag in Fr.
 0
 0.1
 
-Stand: 1. März 2018
+Stand: 1. Juli 2018
 
 100.–
 100.–
@@ -323,7 +323,7 @@ Anhang 265.51
 
 0.24.8
 
-Stand: 1. März 2018
+Stand: 1. Juli 2018
 
 35.–
 30.–
@@ -548,7 +548,7 @@ Ausländergesetzgebung (NG 122.2)
 
 1.3
 
-Stand: 1. März 2018
+Stand: 1. Juli 2018
 
 9
 
@@ -735,7 +735,7 @@ oder Miteigentum
 im Minimum
 im Maximum
 
-Stand: 1. März 2018
+Stand: 1. Juli 2018
 
 15.–
 
@@ -937,7 +937,7 @@ Anwaltsgesetzgebung (NG 267.1)
 2.7.1 Eintrag oder Löschung im Anwaltsregister oder in der öffentlichen Liste
 100.–
 
-Stand: 1. März 2018
+Stand: 1. Juli 2018
 
 13
 
@@ -1083,7 +1083,7 @@ deren Kosten)
 ausserordentliche Öffnung,
 je Stunde, wenn ohne Führung
 
-Stand: 1. März 2018
+Stand: 1. Juli 2018
 
 Anhang 265.51
 
@@ -1308,7 +1308,7 @@ Sitzungszimmer
 Büro
 60.–
 
-Stand: 1. März 2018
+Stand: 1. Juli 2018
 
 100.–
 
@@ -1587,7 +1587,7 @@ Bewilligung gemäss Strassengesetzgebung
 (NG 621.1)
 100.–
 
-Stand: 1. März 2018
+Stand: 1. Juli 2018
 
 19
 
@@ -1795,7 +1795,7 @@ Massnahmenplan (je Stunde)
 eingereichten Massnahmenplan
 30.–
 
-Stand: 1. März 2018
+Stand: 1. Juli 2018
 
 21
 
@@ -1809,8 +1809,6 @@ Gebührenverordnung
 
 8
 8.1
-
-22
 
 Meldebestätigung für Arzneimittel
 nach eigener Formel (Hausspezialitäten)
@@ -1836,24 +1834,13 @@ Umwelt- und Gewässerschutz (NG 721.1 / 722.1)
 7.2.1 Bewilligungen, Zustimmungen, Verfügungen oder Begutachtungen gemäss
 Umwelt- und Gewässerschutzgesetz
 50.–
-7.2.2 Kontrolle von Feuerungen für Heizöl
-„extra leicht“ (nach Massgabe des
-Nennleistungsbereichs des
-Heizkessels)
-7.2.2.1
-bis 70 kW
-50.–
-7.2.2.2
-71 – 350 kW
-70.–
-7.2.2.3
-351 – 1000 kW
-80.–
-7.2.3 Kontrolle von Holzfeuerungen bis
-70 kW
-30.–
-7.2.4 Tankvignetten (je Stück)
-10.–
+7.2.22 Gebührenvignetten für die
+administrativen Nebenkosten
+der Feuerungskontrolle
+20.–
+7.2.32 Aufgehoben
+7.2.42 Kontrollen und Nachkontrollen von
+Feuerungsanlagen
 7.2.5 Bewilligung zum Verbrennen von
 Wald-, Feld- oder Gartenabfällen
 50.–
@@ -1866,6 +1853,18 @@ je Tag und Stück, je nach Gerät
 WIRTSCHAFT
 Arbeitsgesetzgebung (NG 731.1)
 8.1.1 Plangenehmigung
+8.1.2 Betriebsbewilligung
+
+8.1.3
+8.1.4
+
+22
+
+Bewilligung zur Beschäftigung von
+Jugendlichen unter 15 Jahren
+Arbeitszeitbewilligung
+
+100.–
 
 100.–
 
@@ -1898,19 +1897,10 @@ bis
 20‘000.–
 
 bis
-bis
-bis
 
-90.–
-100.–
-120.–
+40.–
 
-bis
-bis
-
-90.–
-200.–
-
+nach Zeitaufwand
 bis
 
 100.–
@@ -1920,29 +1910,26 @@ bis
 400.–
 
 bis
-
 1‘000.–
-
-Gebührenverordnung
-
-8.1.2
-
-Betriebsbewilligung
-
-Anhang 265.51
 die Hälfte des für die
 Plangenehmigung
 erhobenen Betrages
 
-8.1.3
+bis
 
+100.–
+300.–
+
+Gebührenverordnung
+
+Anhang 265.51
+
+8.1.5
 8.2
 
-Bewilligung zur Beschäftigung von
-Jugendlichen unter 15 Jahren
-8.1.4 Arbeitszeitbewilligung
-100.–
-8.1.5 Verfügung nach Art. 51 und 52 ArG
+8.3
+
+Verfügung nach Art. 51 und 52 ArG
 (SR 822.11)
 100.–
 Land- und Forstwirtschaftsgesetzgebung (NG 821.1 / 831.1)
@@ -1993,13 +1980,16 @@ unbewilligter Holzschläge
 mangelhafter Erfüllung oder Nichterfüllung von Aufgaben oder bei Zweckentfremdung, wenn Finanzhilfen oder
 Abgeltungen ausgerichtet worden sind
 200.–
+8.2.15 forstwirtschaftliche Anordnung der
+Wiederherstellung des gesetzlich
+vorgeschriebenen Zustandes
+150.–
+8.2.16 Zustimmung zu Waldunterabstand
+gemäss Art. 120 PBG (NG 611.1)
+50.–
+Jagdgesetzgebung (NG 841.1)
 
-Stand: 1. März 2018
-
-bis
-
-100.–
-300.–
+Stand: 1. Juli 2018
 
 bis
 
@@ -2061,26 +2051,29 @@ bis
 
 2‘000.–
 
+bis
+
+1‘000.–
+
+bis
+
+500.–
+
 23
 
 265.51 Anhang
-
-8.3
+8.3.1
+8.3.2
+8.3.3
 
 8.4
 
 9
 9.1
 
-8.2.15 forstwirtschaftliche Anordnung der
-Wiederherstellung des gesetzlich
-vorgeschriebenen Zustandes
-8.2.16 Zustimmung zu Waldunterabstand
-gemäss Art. 120 PBG (NG 611.1)
-Jagdgesetzgebung (NG 841.1)
-8.3.1 Jagdlehrgang
-8.3.2 Jagdprüfung
-8.3.3 Erteilung oder Entzug von
+Jagdlehrgang
+Jagdprüfung
+Erteilung oder Entzug von
 Bewilligungen aller Art, insbesondere
 der Jagdberechtigung
 8.3.4 Verzicht auf Jagdberechtigung
@@ -2100,6 +2093,8 @@ Bewilligungserteilung
 8.4.3
 übrige Verfahren
 
+Gebührenverordnung
+
 POLIZEI
 Polizeigesetzgebung (NG 911.1)
 9.1.1 Polizeipräsenz bei Einsargung
@@ -2118,21 +2113,19 @@ Kleinbus
 je Kilometer
 im Minimum
 
+9.1.3.3
+
+9.1.3.4
+
 24
 
-Gebührenverordnung
+Motorrad
+je Kilometer
+im Minimum
+Motorboot
+je Minute
+im Minimum
 
-150.–
-
-bis
-
-1‘000.–
-
-50.–
-
-bis
-
-500.–
 600.–
 300.–
 
@@ -2178,16 +2171,14 @@ bis
 2.–
 40.–
 
+1.–
+20.–
+5.–
+200.–
+
 Gebührenverordnung
 
-Motorrad
-je Kilometer
-im Minimum
-9.1.3.4
-Motorboot
-je Minute
-im Minimum
-9.1.4 Einsatz eines Polizeihundes, je
+Einsatz eines Polizeihundes, je
 Stunde,
 im Minimum
 9.1.5 Erstellen von Rapporten
@@ -2233,17 +2224,19 @@ im Minimum
 - eines Absperrgitters
 9.1.5.15 Verwendung von Ölbinder,
 je Kessel
+9.1.5.16 Verwahrung eines Fahrzeuges auf
+dem Abstellplatz, je Tag
+9.1.5.17 Verwahrung eines Fahrzeuges in
+der Einstellhalle, je Tag
+9.1.5.18 Verwendung eines
+Metallsuchgerätes, je Tag
 
 Anhang 265.51
 
-9.1.3.3
+9.1.4
 
-Stand: 1. März 2018
+Stand: 1. Juli 2018
 
-1.–
-20.–
-5.–
-200.–
 30.–
 100.–
 
@@ -2279,16 +2272,13 @@ bis
 5.–
 10.–
 20.–
+10.–
+20.–
+75.–
 
 25
 
 265.51 Anhang
-9.1.5.16 Verwahrung eines Fahrzeuges auf
-dem Abstellplatz, je Tag
-9.1.5.17 Verwahrung eines Fahrzeuges in
-der Einstellhalle, je Tag
-9.1.5.18 Verwendung eines
-Metallsuchgerätes, je Tag
 9.1.5.19 Einsatz einer mobilen Alarmanlage
 9.1.5.20 Installation:
 - einer Diebesfalle, je Stunde
@@ -2321,14 +2311,19 @@ im Minimum
 (die Gebühr wird ungeachtet
 der Ursache des Fehlalarms
 erhoben)
+9.1.5.23 Gefahrenmeldeanlagen mit
+örtlicher Alarmierung oder mit
+Anschluss bei einer andern
+Empfangsstelle: Einsatz der Polizei
+bei Fehlalarm,
+im Minimum
+(die Gebühr wird ungeachtet der
+Ursache des Fehlalarms erhoben)
 
 26
 
 Gebührenverordnung
 
-10.–
-20.–
-75.–
 300.–
 100.–
 150.–
@@ -2362,6 +2357,9 @@ bis
 nach Zeitaufwand
 300.–
 
+nach Zeitaufwand
+450.–
+
 Gebührenverordnung
 
 9.2
@@ -2370,16 +2368,10 @@ Gebührenverordnung
 
 9.4
 
+9.5
+
 Anhang 265.51
 
-9.1.5.23 Gefahrenmeldeanlagen mit
-örtlicher Alarmierung oder mit
-Anschluss bei einer andern
-Empfangsstelle: Einsatz der Polizei
-bei Fehlalarm,
-im Minimum
-(die Gebühr wird ungeachtet der
-Ursache des Fehlalarms erhoben)
 9.1.5.24 Strassensignalisationen:
 - Bewilligungen von Betriebswegweisern, Markierungen, Strassenreklamen sowie von touristischen
 Signalisationen oder Verkehrssignalisationen
@@ -2422,11 +2414,25 @@ Bewilligung gemäss Lotteriegesetzgebung (NG 932.1)
 Verlosungen bei
 Unterhaltungsanlässen
 100.–
+9.4.2
+interkantonal oder gesamtschweizerisch durchgeführte Lotterien
+oder Wetten (Durchführungsbewilligung)
+50.–
+9.4.3
+Kleinlotterien
+100.–
+9.4.4
+das gewerbsmässige Vermitteln
+und Eingehen von Wetten
+300.–
+Bewilligung gemäss Spielgesetzgebung (NG 933.1)
+9.5.1
+Lottomatch
+100.–
+9.5.2
+Geldspielautomat
 
-Stand: 1. März 2018
-
-nach Zeitaufwand
-450.–
+Stand: 1. Juli 2018
 
 nach Zeitaufwand
 50.–
@@ -2459,36 +2465,6 @@ bis
 
 400.–
 
-27
-
-265.51 Anhang
-
-Gebührenverordnung
-
-9.4.2
-
-9.5
-
-interkantonal oder gesamtschweizerisch durchgeführte Lotterien
-oder Wetten (Durchführungsbewilligung)
-50.–
-9.4.3
-Kleinlotterien
-100.–
-9.4.4
-das gewerbsmässige Vermitteln
-und Eingehen von Wetten
-300.–
-Bewilligung gemäss Spielgesetzgebung (NG 933.1)
-9.5.1
-Lottomatch
-100.–
-9.5.2
-Geldspielautomat
-9.5.3
-Spiellokal
-500.–
-
 bis
 bis
 
@@ -2503,14 +2479,29 @@ bis
 
 500.–
 100.–
-1‘000.–
+
+27
+
+265.51 Anhang
+9.5.3
+
+Spiellokal
+
+Gebührenverordnung
+
+500.–
 
 bis
+
+1‘000.–
 
 ___________________
 1
 
 Fassung gemäss Regierungsratsbeschluss vom 12. Dezember 2017, A 2018, 16; in
 Kraft seit 1. März 2018
+2
+Fassung gemäss Regierungsratsbeschluss vom 27. März 2018, A 2018, 640; in Kraft
+seit 1. Juli 2018
 
 28
