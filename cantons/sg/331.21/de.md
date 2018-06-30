@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "331.21"
 title: "Verordnung über die Pflegefinanzierung"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/331.21/versions/2377/show_as_json"
+version: "2018-07-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/331.21/versions/2389/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16956"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über die Pflegefinanzierung
 
-vom 14.12.2010 (Stand 01.01.2018)
+vom 14.12.2010 (Stand 01.07.2018)
 
 Die Regierung des Kantons St.Gallen
 
@@ -48,6 +48,8 @@ als Verordnung:[^2]
 | 11 | 201–220 | 232.– | 2.50 | 234.50 |
 | 12 | über 220 | 254.– | 2.50 | 256.50 |
 
+<sup>2</sup> Die Höchstansätze der Pflegekosten nach Abs. 1 dieser Bestimmung werden für Einrichtungen, die auf der Pflegeheimliste[^6] als Sterbehospiz aufgeführt sind, jeweils um Fr. 66.– je Tag erhöht.\*
+
 ###### Art. 3 b) Bedarfsermittlungssysteme
 
 <sup>1</sup> Die zugelassenen Leistungserbringer wenden zur Erfassung des Pflegebedarfs die Bedarfsermittlungssysteme BESA oder RAI/RUG an.
@@ -65,18 +67,18 @@ als Verordnung:[^2]
 
 <sup>1</sup> Der Leistungserbringer verlangt bei erstmaligem Heimeintritt einer versicherten Person die Einreichung der:
 
-- a) Wohnsitzbescheinigung nach Art. 4 Abs. 2 des Gesetzes über die Pflegefinanzierung vom 13. Februar 2011[^6]; oder
-- b) Kostengutsprache der zuständigen Stelle des Wohnsitzkantons nach Art. 7 des Gesetzes über die Pflegefinanzierung vom 13. Februar 2011[^7].
+- a) Wohnsitzbescheinigung nach Art. 4 Abs. 2 des Gesetzes über die Pflegefinanzierung vom 13. Februar 2011[^7]; oder
+- b) Kostengutsprache der zuständigen Stelle des Wohnsitzkantons nach Art. 7 des Gesetzes über die Pflegefinanzierung vom 13. Februar 2011[^8].
 
 ###### Art. 5 abis) Antrag der versicherten Person\*
 
-<sup>1</sup> Die versicherte Person reicht der Sozialversicherungsanstalt den Antrag auf Rückerstattung der Pflegekosten nach Art. 10 Abs. 2 des Gesetzes über die Pflegefinanzierung vom 13. Februar 2011[^8] ein.
+<sup>1</sup> Die versicherte Person reicht der Sozialversicherungsanstalt den Antrag auf Rückerstattung der Pflegekosten nach Art. 10 Abs. 2 des Gesetzes über die Pflegefinanzierung vom 13. Februar 2011[^9] ein.
 
 <sup>2</sup> Die Sozialversicherungsanstalt und die AHV-Zweigstellen können beim Leistungserbringer die Unterlagen nach Art. 4 a dieses Erlasses einholen.\*
 
 ###### Art. 5a\* ater) Mitteilungspflicht der Sozialversicherungsanstalt 1. Angaben über die versicherte Person
 
-<sup>1</sup> Die Sozialversicherungsanstalt teilt der politischen Gemeinde bei Feststellung der Zuständigkeit nach Art. 10b Abs. 2 des Gesetzes über die Pflegefinanzierung vom 13. Februar 2011[^9] folgende Angaben über die versicherte Person mit:
+<sup>1</sup> Die Sozialversicherungsanstalt teilt der politischen Gemeinde bei Feststellung der Zuständigkeit nach Art. 10b Abs. 2 des Gesetzes über die Pflegefinanzierung vom 13. Februar 2011[^10] folgende Angaben über die versicherte Person mit:
 
 - a) Name, Vorname und Geburtsdatum;
 - b) Datum des Heimeintritts;
@@ -85,7 +87,7 @@ als Verordnung:[^2]
 
 ###### Art. 5b\* 2. Angaben über die zuständige politische Gemeinde
 
-<sup>1</sup> Die Sozialversicherungsanstalt teilt der versicherten Person bei der Rückerstattung der Pflegekosten nach Art. 10 Abs. 2 des Gesetzes über die Pflegefinanzierung vom 13. Februar 2011[^10] die bei Erstellung der Abrechnung als zuständig geltende politische Gemeinde mit.
+<sup>1</sup> Die Sozialversicherungsanstalt teilt der versicherten Person bei der Rückerstattung der Pflegekosten nach Art. 10 Abs. 2 des Gesetzes über die Pflegefinanzierung vom 13. Februar 2011[^11] die bei Erstellung der Abrechnung als zuständig geltende politische Gemeinde mit.
 
 ###### Art. 6 b) Meldepflicht
 
@@ -95,7 +97,7 @@ als Verordnung:[^2]
 
 ###### Art. 7 c) Zahlungsverkehr
 
-<sup>1</sup> Das Departement des Innern leistet der Sozialversicherungsanstalt monatlich vorschüssig Akontozahlungen im Umfang des mutmasslichen Monatsbedarfs an Pflegekosten nach Art. 10 Abs. 2 des Gesetzes über die Pflegefinanzierung vom 13. Februar 2011[^11].
+<sup>1</sup> Das Departement des Innern leistet der Sozialversicherungsanstalt monatlich vorschüssig Akontozahlungen im Umfang des mutmasslichen Monatsbedarfs an Pflegekosten nach Art. 10 Abs. 2 des Gesetzes über die Pflegefinanzierung vom 13. Februar 2011[^12].
 
 <sup>2</sup> Die Sozialversicherungsanstalt reicht dem Departement des Innern bis 31. Januar des Folgejahres die Jahresabrechnung über die tatsächlich an die versicherten Personen zurückerstatteten Pflegekosten ein. Die Jahresabrechnung enthält wenigstens folgende Angaben über die tatsächlich an die versicherten Personen zurückerstatteten Pflegekosten:\*
 
@@ -166,13 +168,13 @@ als Verordnung:[^2]
 
 # (3.) III. Schlussbestimmungen
 
-###### Art. 14 [^12]
+###### Art. 14 [^13]
 
-###### Art. 15 [^13]
+###### Art. 15 [^14]
 
 ###### Art. 16 Aufhebung bisherigen Rechts
 
-<sup>1</sup> Der Regierungsbeschluss über den Kantonsanteil für Leistungen der Akut- und Übergangspflege vom 30. März 2010[^14] wird aufgehoben.
+<sup>1</sup> Der Regierungsbeschluss über den Kantonsanteil für Leistungen der Akut- und Übergangspflege vom 30. März 2010[^15] wird aufgehoben.
 
 ###### Art. 17 Vollzugsbeginn
 
@@ -187,6 +189,7 @@ nGS 46–8
 | Erlass | Grunderlass | 46–8 | 14.12.2010 | 01.01.2011 |
 | Art. 2, Abs. 1, Tabelle, "Produkte auf der MiGeL in Franken je Tag" | eingefügt | 2018-020 | 19.12.2017 | 01.01.2018 |
 | Art. 2, Abs. 1, Tabelle, "Gesamt Franken je Tag" | eingefügt | 2018-020 | 19.12.2017 | 01.01.2018 |
+| Art. 2, Abs. 2 | eingefügt | 2018-041 | 03.04.2018 | 01.07.2018 |
 | Art. 4a | eingefügt | 2014–029 | 17.12.2013 | 01.01.2014 |
 | Art. 5 | Artikeltitel geändert | 2014–029 | 17.12.2013 | 01.01.2014 |
 | Art. 5, Abs. 2 | eingefügt | 2014–029 | 17.12.2013 | 01.01.2014 |
@@ -227,18 +230,20 @@ nGS 46–8
 | 17.12.2013 | 01.01.2014 | Art. 8a | eingefügt | 2014–029 |
 | 19.12.2017 | 01.01.2018 | Art. 2, Abs. 1, Tabelle, "Produkte auf der MiGeL in Franken je Tag" | eingefügt | 2018-020 |
 | 19.12.2017 | 01.01.2018 | Art. 2, Abs. 1, Tabelle, "Gesamt Franken je Tag" | eingefügt | 2018-020 |
+| 03.04.2018 | 01.07.2018 | Art. 2, Abs. 2 | eingefügt | 2018-041 |
 
 [^1]: sGS 331.2.
 [^2]: Im Amtsblatt veröffentlicht am 3. Januar 2011, ABl 2011, 21 ff.; in Vollzug ab 1. Januar 2011.
 [^3]: sGS 331.2.
 [^4]: Art. 6 des Gesetzes über die Pflegefinanzierung, sGS 331.2.
 [^5]: Mittel- und Gegenstände-Liste des Bundesamtes für Gesundheit.
-[^6]: sGS 331.2.
+[^6]: Anhang zum Regierungsbeschluss über die Pflegeheimliste vom 20. Dezember 2011, sGS 381.181.
 [^7]: sGS 331.2.
 [^8]: sGS 331.2.
 [^9]: sGS 331.2.
 [^10]: sGS 331.2.
 [^11]: sGS 331.2.
-[^12]: Änderungen bisherigen Rechts werden nicht aufgeführt.
+[^12]: sGS 331.2.
 [^13]: Änderungen bisherigen Rechts werden nicht aufgeführt.
-[^14]: nGS 45–72 (sGS 331.20).
+[^14]: Änderungen bisherigen Rechts werden nicht aufgeführt.
+[^15]: nGS 45–72 (sGS 331.20).
