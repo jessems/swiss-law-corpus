@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "611.01"
 title: "Gesetz über die Raumplanung und das öffentliche Baurecht"
 lang: "de"
-version: "2018-04-01"
-source: "https://www.lexfind.ch/tolv/69570/de"
+version: "2018-07-01"
+source: "https://www.lexfind.ch/tolv/69572/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13618"
 format: "pdf"
 ---
@@ -62,7 +62,7 @@ Art. 21-23
 
 ...17
 
-Stand: 1. April 2018
+Stand: 1. Juli 2018
 
 1
 
@@ -143,7 +143,7 @@ Grundstückfläche; Dachgeschosse fallen bei der Berechnung der Ausnützungsziff
 von Art. 162 nicht als Vollgeschosse gelten.
 2 Der Ausbau des am 30. Juni 1990 bestehenden umbauten Raumes ist
 zulässig, auch wenn dadurch die festgelegte Ausnützungsziffer überschritten wird. Die übrigen Bauvorschriften sind einzuhalten und für die
-Mieter müssen genügend Nebenräume (Abstellräume, Keller, usw.) bestehen bleiben. Das äussere Volumen der Bauten darf nur durch Lukarnen, Gauben und dergleichen eine Vergrösserung erfahren. 17
+Mieter müssen genügend Nebenräume (Abstellräume, Keller, usw.) bestehen bleiben. Das äussere Volumen der Bauten darf nur durch Lukarnen, Gauben und dergleichen eine Vergrösserung erfahren.17
 
 Art. 37
 
@@ -172,7 +172,7 @@ Art. 40
 
 Die Berechnungsweise der Bauziffern wird in der Vollziehungsverordnung geregelt.
 
-Stand: 1. April 2018
+Stand: 1. Juli 2018
 
 3
 
@@ -282,7 +282,7 @@ Vorschriften zu erlassen über:
 1. Art und Mass der baulichen Nutzung des Baugrundes (Bauziffern);
 2. Gebäude- und Firsthöhe, Gebäudelänge, Gebäudetiefe, Geschosszahl, Geschosshöhe, Gestaltung der Bauten;
 
-Stand: 1. April 2018
+Stand: 1. Juli 2018
 
 5
 
@@ -373,7 +373,7 @@ Ferienhauszone;
 3 Zulässig sind auch gemischte Zonen, soweit der Zonencharakter es
 zulässt.
 
-Stand: 1. April 2018
+Stand: 1. Juli 2018
 
 7
 
@@ -462,15 +462,17 @@ Art. 62
 
 e) Industriezone
 
-1 Die Industriezone ist für industrielle Anlagen und gewerbliche Betriebe
+Die Industriezone ist für industrielle Anlagen und gewerbliche Betriebe
 bestimmt, die in andern Zonen nicht zulässig sind. Bürobauten sind gestattet, doch kann deren Anteil im Zonenreglement und in den Bebauungs- und Gestaltungsplänen beschränkt werden.
+1
+
 2 Wohnungen dürfen nur für Betriebsinhaber sowie für betrieblich an den
 Standort gebundenes Personal erstellt werden.
 3 Industriezonen sind, sofern dies möglich ist und Bedarf besteht, mit
 Anschlussgeleisen zu erschliessen, wobei der hierfür nötige Raum durch
 Baulinien freizuhalten ist.
 
-Stand: 1. April 2018
+Stand: 1. Juli 2018
 
 9
 
@@ -557,7 +559,7 @@ Die Nutzung einer solchen Zone ist konkret zu umschreiben.
 die vom öffentlichen Recht des Kantons anerkannt sind, vorbehalten.
 6
 
-Der Gemeinderat kann Abweichungen von Abs. 5 bewilligen. 17
+Der Gemeinderat kann Abweichungen von Abs. 5 bewilligen.17
 
 Art. 68
 
@@ -577,7 +579,7 @@ Art. 69
 
 ...17
 
-Stand: 1. April 2018
+Stand: 1. Juli 2018
 
 11
 
@@ -685,7 +687,7 @@ einzelne schützenswerte Objekte mit ihrer Umgebung;
 1.
 2.
 
-Stand: 1. April 2018
+Stand: 1. Juli 2018
 
 13
 
@@ -800,7 +802,7 @@ Lage, Grösse und Gestaltung der Verkehrsanlagen, der Abstellflächen für Fahrz
 
 1.
 
-Stand: 1. April 2018
+Stand: 1. Juli 2018
 
 15
 
@@ -839,7 +841,7 @@ verlangen.
 3 Baubewilligungen für Gebiete mit einer Gesamtfläche von über
 5000 m2 dürfen in der Regel nur aufgrund eines Gestaltungsplanes erteilt
 werden, sofern kein Bebauungsplan vorliegt. Dies gilt insbesondere für
-ortsbildlich und landschaftlich schützenswerte Gebiete. 17
+ortsbildlich und landschaftlich schützenswerte Gebiete.17
 
 Art. 97
 
@@ -908,7 +910,7 @@ Beiträge
 
 Art. 126-129 …32
 
-Stand: 1. April 2018
+Stand: 1. Juli 2018
 
 17
 
@@ -942,7 +944,8 @@ Die Vorschriften des Strassengesetzes6 bleiben vorbehalten.
 
 Art. 131
 
-Zeichen und Einrichtungen auf privatem Grund, vorbereitende Handlungen17
+Zeichen und Einrichtungen auf privatem Grund,
+vorbereitende Handlungen17
 
 1 Der Kanton, die Gemeinden und die Unternehmen der Wasser- und
 Energieversorgung sind berechtigt, auf Grundstücken und an Bauten unentgeltlich Zeichen und Einrichtungen anzubringen, soweit es das öffentliche Interesse erfordert. Dabei haben sie die Wünsche der Grundeigentümer soweit als möglich zu berücksichtigen.
@@ -1024,7 +1027,7 @@ Vorbehalten bleiben die Bestimmungen der Strassengesetzgebung.
 3 Der Gemeinderat kann die Sicherstellung der Zufahrt für Hinterlieger
 verlangen; Art. 54 ist sinngemäss anwendbar.17
 
-Stand: 1. April 2018
+Stand: 1. Juli 2018
 
 19
 
@@ -1110,7 +1113,7 @@ Verhältnisse nicht möglich oder nicht zumutbar ist.
 Grundstücken Abstellplätze zu schaffen, die nicht nur dem Güterumschlag, einem näher zu bestimmenden besonderen Eigenbedarf oder der
 Parkierung zweiräderiger Fahrzeuge dienen.
 
-Stand: 1. April 2018
+Stand: 1. Juli 2018
 
 21
 
@@ -1202,7 +1205,7 @@ Art. 147
 Bei massiven Bauten oder Bauteilen, die nicht oder nicht mehr als 1 m
 über das gewachsene Terrain hinausragen, beträgt der Grenzabstand ab
 dem äussersten Gebäudeteil 1 m.
-Stand: 1. April 2018
+Stand: 1. Juli 2018
 
 23
 
@@ -1229,7 +1232,7 @@ Schweizerischen Zivilgesetzbuch5.
 öffentlich beurkundete Vereinbarung abgeändert werden; die Abänderung ist im Grundbuch als Grunddienstbarkeit einzutragen.
 
 Art. 149
-5. bei Bauten und Anlagen am Bauzonenrand17
+5. bei Bauten und Anlagen am Bauzonenrand15
 Bei Bauten und Anlagen am Bauzonenrand sind von der Grenze zwischen den Bauzonen und den Nichtbauzonen die in den Artikeln 145-147
 vorgeschriebenen Grenzabstände einzuhalten.
 Art. 150
@@ -1290,7 +1293,7 @@ mehr als 10 m Längen einen Gebäudeabstand von 3 m, gemessen ab
 äusserstem Gebäudeteil, einzuhalten, sofern damit keine Gefahrenerhöhung verbunden ist.
 2 Gegenüber Nachbargrundstücken Dritter ist der ordentliche Grenzabstand einzuhalten.
 
-Stand: 1. April 2018
+Stand: 1. Juli 2018
 
 25
 
@@ -1386,7 +1389,7 @@ Waldgrenze und der Fassade.
 
 Der Waldabstand, gemessen ab der Stockgrenze, beträgt:
 
-Stand: 1. April 2018
+Stand: 1. Juli 2018
 
 27
 
@@ -1498,7 +1501,7 @@ Fassade.
 2 Der Bauabstand von Hochspannungsleitungen beträgt mindestens
 5 m.
 
-Stand: 1. April 2018
+Stand: 1. Juli 2018
 
 29
 
@@ -1592,7 +1595,7 @@ Bebauung anzupassen. Gebäude dürfen erst abgebrochen werden,
 wenn die Baubewilligung für den Neubau erteilt ist. Das gleiche gilt für
 Gebäude, die sich in einer Zone zum Schutze des Ortsbildes befinden.
 
-Stand: 1. April 2018
+Stand: 1. Juli 2018
 
 31
 
@@ -1614,7 +1617,7 @@ Aussenantennen sind in das Orts- und Landschaftsbild einzupassen.17
 
 4 Aussenantennen für Funkzwecke, die von der PTT konzessioniert
 sind, dürfen nur aufgrund der Artikel 164 und 166 untersagt werden. Vorbehalten bleiben strengere Vorschriften des Natur- und Heimatschutzes
-sowie der Bau- und Zonenregelemente und der Nutzungspläne.
+sowie der Bau- und Zonenreglemente und der Nutzungspläne.
 
 7.
 
@@ -1643,7 +1646,8 @@ Art. 170
 
 Brandmauern
 
-1 Die Pflicht zur Erstellung von Brandmauern ist durch die Feuerschutzgesetzgebung7 geregelt.
+1 Die Pflicht zur Erstellung von Brandmauern richtet sich nach der
+Brandschutz- und Feuerwehrgesetzgebung7.
 2 Ist die geschlossene Bauweise zwingend vorgeschrieben und können
 sich zwei Nachbarn über die Ausführung einer gemeinsamen Brandmauer nicht verständigen, gilt folgende Regelung:
 1. der zuerst Bauende ist berechtigt, eine Brandmauer mit ihrer Mitte
@@ -1691,15 +1695,17 @@ Art. 173
 
 Belichtung und Belüftung
 
-1 Räume, die zum dauernden Aufenthalt von Menschen bestimmt sind,
+Räume, die zum dauernden Aufenthalt von Menschen bestimmt sind,
 müssen genügend belichtet und lüftbar sein.
+1
+
 2 Wohn- und Schlafräume müssen mit Fenstern versehen sein, die unmittelbar ins Freie führen und geöffnet werden können. Die Fensterfläche
 hat mindestens zehn Prozent der Bodenfläche zu betragen.
 3 Für Geschäfts-, Industrie- und Gewerbebetriebe und dergleichen sowie für Küchen, Badezimmer, Toiletten und Abstellräume für Wohnungen
 kann eine künstliche Belüftung und Belichtung gestattet werden, sofern
 diese nachweisbar ausreichend sind.
 
-Stand: 1. April 2018
+Stand: 1. Juli 2018
 
 33
 
@@ -1791,7 +1797,7 @@ Ersatzabgaben
 3 Der Gemeinderat entscheidet über die Ersatzabgabe aufgrund der Gemeindevorschriften in der Baubewilligung.
 4 Der Erlös der Ersatzabgaben darf nur für die Erstellung von öffentlichen Spielplätzen und Freizeitanlagen verwendet werden.
 
-Stand: 1. April 2018
+Stand: 1. Juli 2018
 
 35
 
@@ -1888,7 +1894,7 @@ Begriff der Campingplätze
 Als Campingplätze gelten Grundstücke, die regelmässig für Wohnwagen,
 Wohnmobile oder Zelte zur Verfügung gestellt werden.
 
-Stand: 1. April 2018
+Stand: 1. Juli 2018
 
 37
 
@@ -1899,7 +1905,7 @@ Baugesetz, BauG
 
 Voraussetzungen für die Bewilligung von Campingplätzen
 
-1 Campingplätze sind nur in einer Zone für Sport- und Freitzeitanlagen,
+1 Campingplätze sind nur in einer Zone für Sport- und Freizeitanlagen,
 in einer Kurzone oder in einer andern eigens hiefür ausgeschiedenen
 Zone zulässig.
 2 Sie haben den öffentlichen Anforderungen betreffend Sicherheit, Gesundheit, Gewässerschutz, Erschliessung sowie Schutz des Orts- und
@@ -1967,7 +1973,63 @@ Das Bewilligungsverfahren richtet sich sinngemäss nach Art. 209.
 
 Neue Bauten und Anlagen ausserhalb der Bauzonen
 
-Art. 208-211 ...32
+Art. 208
+
+Geltendes Recht
+
+1 Für die Errichtung neuer und die vollständige Zweckänderung bestehender Bauten und Anlagen, die sich ausserhalb der Bauzonen befinden,
+gelten die bundesrechtlichen Vorschriften.
+2 Vorbehalten bleiben strengere Vorschriften des Natur-, Heimat-, Umwelt- und Gewässerschutzes.17
+
+Art. 209
+
+Verfahren für Bauten und Anlagen ausserhalb der
+Bauzonen
+
+1 Der Gemeinderat übermittelt alle Baugesuche für Bauten und Anlagen
+ausserhalb der Bauzonen nach Durchführung des öffentlichen Auflageverfahrens gemäss Art. 221 oder des Verfahrens gemäss Art. 229 der
+zuständigen Direktion15. Einzureichen sind die Beilagen des Baugesuches nach Art. 217, allfällige Einsprachen und ein begründeter Antrag.
+2 Wenn das Bauvorhaben dem Zweck der Nutzungszone entspricht,
+stellt die zuständige Direktion15 in einer Verfügung fest, dass für das Bauvorhaben keine Ausnahmebewilligung im Sinne der Raumplanungsgesetzgebung erforderlich ist; die Verfügung ist binnen fünf Arbeitstagen
+seit der Zustellung des Gesuches auszufertigen für Bauvorhaben, bei denen eine erste Prüfung ergibt, dass sie dem Zweck der Nutzungszone
+entsprechen.
+
+Stand: 1. Juli 2018
+
+39
+
+611.01
+
+Baugesetz, BauG
+
+In den übrigen Fällen erteilt die zuständige Direktion15 unter Berücksichtigung von Art. 207 eine Ausnahmebewilligung oder verweigert eine
+solche.
+3
+
+Art. 210
+
+Veröffentlichung der Ausnahmebewilligungen
+
+Die Ausnahmebewilligungen sind von der zuständigen Direktion 15 im
+Amtsblatt zu veröffentlichen.
+1
+
+2 Bei der Erneuerung bestehender Bauten und Anlagen wird auf die Veröffentlichung verzichtet, wenn keine wesentlichen öffentlichen Interessen
+betroffen sind.
+
+Art. 211
+
+Ausnahmebewilligung als Voraussetzung der Baubewilligung
+
+1 Baubewilligungen für Bauten und Anlagen, die unter die Artikel 207
+und 208 fallen, dürfen erst erteilt werden, wenn eine Feststellungsverfügung im Sinne von Art. 209 Abs. 2 beziehungsweise eine Ausnahmebewilligung der zuständigen Direktion15 vorliegt.
+2
+
+Eine in Verletzung dieser Vorschrift erteilte Baubewilligung ist nichtig.
+
+3 Feststellungsverfügungen und Ausnahmebewilligungen im Sinne von
+Absatz 1 sind durch den Gemeinderat mit seinem Entscheid über das
+Baugesuch zu eröffnen.
 
 VI.
 
@@ -1982,20 +2044,19 @@ Art. 219-223 …32
 Art. 224-225 ...17
 Art. 226-236 …32
 
+40
+
+Baugesetz, BauG
+
 VII.
+
+611.01
 
 RECHTSSCHUTZ
 
 Art. 237-238 …32
 
-Stand: 1. April 2018
-
-39
-
-611.01
 VIII.
-
-Baugesetz, BauG
 
 VOLLZUG, AUFSICHT, STRAFEN
 
@@ -2047,20 +2108,21 @@ Art. 250
 5. Forstgesetz
 
 Das Forstgesetz vom 27. April 197513 wird wie folgt geändert: ...
+
+Stand: 1. Juli 2018
+
+41
+
+611.01
 Art. 251
+
+Baugesetz, BauG
 
 Anpassung des kommunalen Rechts
 
 1 Die Zonenpläne sowie die Bau- und Zonenreglemente sind binnen fünf
 Jahren seit dem Inkrafttreten der Planungs- und Bauvorschriften dieses
 Gesetzes den neuen Bestimmungen anzupassen.
-
-40
-
-Baugesetz, BauG
-
-611.01
-
 2 Der Regierungsrat kann diese Frist in begründeten Fällen um höchstens zwei Jahre verlängern.
 
 Art. 252
@@ -2085,13 +2147,11 @@ V. BAUVORSCHRIFTEN treten mit den zugehörigen Vollziehungsbestimmungen in Kraft
 4 Alle mit ihm in Widerspruch stehenden Bestimmungen sind auf den
 Zeitpunkt des Inkrafttretens der neuen Bestimmungen aufgehoben, insbesondere die Bestimmungen des Baugesetzes vom 30. April 1961.
 
-Stand: 1. April 2018
-
-41
-
-611.01
+42
 
 Baugesetz, BauG
+
+611.01
 
 ____________________
 1
@@ -2117,11 +2177,11 @@ SR 311.0
 11
 NG 171.0
 12
-NG 651.1
+NG 651.1.
 13
 NG 831.1
 14
-Heute Art. 102 des Einführungsgesetzes vom 24. April 1988 zum Zivilgesetzbuch;
+Heute Art. 102 des Einführungsgesetze vom 24. April 1988 zum Zivilgesetzbuch;
 NG 211.1
 15
 Fassung gemäss Landsgemeindebeschluss vom 28. April 1994, A 1994, 682
@@ -2167,9 +2227,13 @@ Fassung gemäss Landratsbeschluss vom 14. Dezember 2011, A 2011, 1769; A 2012,
 31
 NG 214.1
 32
-Fassung gemäss Regierungsratsbeschluss vom 6. März 2018, A 2018, 489; in Kraft seit
-1. April 2018; das Baugesetz tritt gemäss Art. 207 PBG gemeindeweise ausser Kraft
-(vgl. NG 611.111)
+Fassung gemäss Regierungsratsbeschluss vom 25. November 2014, A 2014, 2228; in
+Kraft seit 1. Januar 2015; das Baugesetz tritt gemäss Art. 207 PBG gemeindeweise ausser Kraft (vgl. NG 611.111)
+33
+Fassung gemäss Landratsbeschluss vom 13. Dezember 2017, A 2017, 2188; A 2018,
+584; in Kraft seit 1. Juli 2018
 2
 
-42
+Stand: 1. Juli 2018
+
+43
