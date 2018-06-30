@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "120.100"
 title: "Wahl- und Abstimmungsgesetz"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/83408/de"
+version: "2018-07-01"
+source: "https://www.lexfind.ch/tolv/83413/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16883"
 format: "pdf-layout"
 ---
@@ -398,7 +398,7 @@ Wenn bei der Wahl einer Kollegialbehörde mehr Personen das absolute Mehr erreic
 
 <sup>1</sup> Sind bis zum Ablauf der Anmeldefrist (§ 23a Abs. 1) für den zweiten Wahlgang nicht mehr Personen gültig zur Wahl vorgeschlagen worden, als Sitze zu vergeben sind, werden die Vorgeschlagenen als in stiller Wahl gewählt erklärt. Für diese Erklärung ist der Regierungsrat zuständig, wenn der Kanton den Wahlkreis bildet, der Bezirksrat, wenn der Bezirk den Wahlkreis bildet und der Gemeinderat, wenn die Gemeinde den Wahlkreis bildet.
 
-<sup>2</sup> Gleichzeitig macht die nach Abs. 1 zuständige Behörde bekannt, dass kein Wahlgang oder nur ein Wahlgang für die unbesetzt gebliebenen Sitze stattfin-det.
+<sup>2</sup> Gleichzeitig macht die nach Abs. 1 zuständige Behörde bekannt, dass kein Wahlgang oder nur ein Wahlgang für die unbesetzt gebliebenen Sitze stattfindet.
 
 # 7. Abstimmungen
 
@@ -428,7 +428,7 @@ Bei eidgenössischen Abstimmungen üben die Stimmberechtigten ihr Stimmrecht mit
 
 ###### § 47[^56] 3. Bezirks- und Gemeindeabstimmungen
 
-Die für kantonale Abstimmungen geltenden Vorschriften sind, mit Ausnahmen von § 46a, sinngemäss auch für die Abstimmungen über Sachgeschäfte der Bezirke und der Gemeinden anwendbar.
+Die für kantonale Abstimmungen geltenden Vorschriften sind sinngemäss auch für die Abstimmungen über Sachgeschäfte der Gemeinden und Bezirke anwendbar.
 
 ###### § 48[^57] 4. Zusammentreffen verschiedener Abstimmungen
 
@@ -459,7 +459,7 @@ Die für kantonale Abstimmungen geltenden Vorschriften sind, mit Ausnahmen von �
 
 ###### § 50 1. Eidgenössische Wahlen und Abstimmungen
 
-<sup>1</sup> Die Ergebnisse der Nationalratswahlen und der eidgenössischen Volksab- stimmungen sind im Amtsblatt zu veröffentlichen und dem Bundesrat zu melden.
+<sup>1</sup> Die Ergebnisse der Nationalratswahlen und der eidgenössischen Volksabstimmungen sind im Amtsblatt zu veröffentlichen und dem Bundesrat zu melden.
 
 <sup>2</sup> Hiefür sowie für die Anfechtung und die Erwahrung dieser Ergebnisse gelten die Vorschriften des Bundesrechts.
 
@@ -573,7 +573,7 @@ Mit dem Inkrafttreten dieses Gesetzes werden alle ihm widersprechenden Erlasse a
 
 <sup>3</sup> Der Regierungsrat wird mit dem Vollzug beauftragt. Er bestimmt den Zeitpunkt des Inkrafttretens.
 
-[^1]: GS 15-797 mit Änderungen vom 6. Juni 1974 (GS 16-472), vom 27. Januar 1993 (GS 18-335), vom 16. September 1998 (GS 19-323), vom 10. Februar 1999 (GS 19-358), vom 25. Mai 2005 (GS 21-25), vom 23. November 2005 (GS 21-39), vom 15. Februar 2006 (Rechtspflegeerlasse, GS 21-61i), vom 13. Dezember 2006 (GOG, GS 21-120a), vom 14. September 2011 (Einführungsgesetz zum schweizerischen Zivilgesetzbuch, GS 23-14b), vom 25. September 2013 (KRB Anpassung an neue Kantonsverfassung, GS 23-80b), vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97) und vom 25. März 2015 (GS 24-29).
+[^1]: GS 15-797 mit Änderungen vom 6. Juni 1974 (GS 16-472), vom 27. Januar 1993 (GS 18-335), vom 16. September 1998 (GS 19-323), vom 10. Februar 1999 (GS 19-358), vom 25. Mai 2005 (GS 21-25), vom 23. November 2005 (GS 21-39), vom 15. Februar 2006 (Rechtspflegeerlasse, GS 21-61i), vom 13. Dezember 2006 (GOG, GS 21-120a), vom 14. September 2011 (Einführungsgesetz zum schweizerischen Zivilgesetzbuch, GS 23-14b), vom 25. September 2013 (KRB Anpassung an neue Kantonsverfassung, GS 23-80b), vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97), vom 25. März 2015 (GS 24-29) und vom 25. Oktober 2017 (GOG, GS 25-10b).
 [^2]: Angenommen in der Volksabstimmung vom 6. Juni 1971 mit 7 152 Ja gegen 3 973 Nein (Abl 1971 526). Änderungen vom 27. Januar 1993 angenommen in der Volksabstimmung vom 6. Juni 1993 mit 16 967 Ja gegen 14 826 Nein (AbI 1993 735), vom 10. Februar 1999 angenommen in der Volksabstimmung vom 18. April 1999 mit 17 996 Ja gegen 14 403 Nein (Abl 1999 621), vom 25. Mai 2005 angenommen in der Volksabstimmung vom 25. September 2005 mit 31 371 Ja gegen 15 643 Nein (Abl 2005 1556), vom 23. November 2005 angenommen in der Volksabstimmung vom 12. Februar 2006 mit 24 402 Ja gegen 8 263 Nein (Abl 2006 274) und vom 25. März 2015 angenommen in der Volksabstimmung vom 5. Juni 2016 mit 29 195 Ja gegen 14 788 Nein (Abl 2016 1336).
 [^3]: Abs. 2 in der Fassung vom 13. Dezember 2006; Abs. 3 neu eingefügt am 25. März 2015.
 [^4]: SRSZ 234.110.
@@ -628,9 +628,9 @@ Mit dem Inkrafttreten dieses Gesetzes werden alle ihm widersprechenden Erlasse a
 [^53]: Fassung vom 10. Februar 1999.
 [^54]: Überschrift Fassung vom 27. Januar 1993 und Abs. 1 Fassung vom 10. Februar 1999.
 [^55]: Neu eingefügt am 27. Januar 1993.
-[^56]: Fassung vom 27. Januar 1993.
+[^56]: Fassung vom 25. Oktober 2017.
 [^57]: Abs. 3 in der Fassung vom 25. März 2015.
-[^58]: Überschrift, Abs 1 und 2 in der Fassung vom, Abs. 3 neu eingefügt am 25. März 2015.
+[^58]: Überschrift, Abs. 1 und 2 in der Fassung vom, Abs. 3 neu eingefügt am 25. März 2015.
 [^59]: Aufgehoben am 25. September 2013.
 [^60]: Fassung vom 25. März 2015.
 [^61]: Abs. 1, 2 und 3 in der Fassung vom, Abs. 4 aufgehoben am 25. März 2015.
@@ -646,4 +646,4 @@ Mit dem Inkrafttreten dieses Gesetzes werden alle ihm widersprechenden Erlasse a
 [^71]: GS 10-30.
 [^72]: GS 11-241.
 [^73]: Überschrift, Abs. 1, 2 und 3 in der Fassung vom 17. Dezember 2013.
-[^74]: 1. Juli 1971 (GS 15-807); Änderungen vom 10. Februar 1999 am 1. Januar 2000 (Abl 1999 1580), vom 25. Mai 2005 am 1. Januar 2006 (Abl 2005 2075), vom 23. November 2005 am 1. April 2006 (Abl 2006 466), vom 15. Februar 2006 am 1. Januar 2007 (Abl 2006 2090), vom 13. Dezember 2006 am 1. Juli 2008 (Abl 2008 802), vom 14. September 2011 am 1. Januar 2013 (Abl 2012 2962), vom 25. September 2013 am 1. Januar 2014 (Abl 2013 2851), vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) und vom 25. März 2015 am 1. Januar 2017 (Abl 2016 2674) in Kraft getreten.
+[^74]: 1. Juli 1971 (GS 15-807); Änderungen vom 10. Februar 1999 am 1. Januar 2000 (Abl 1999 1580), vom 25. Mai 2005 am 1. Januar 2006 (Abl 2005 2075), vom 23. November 2005 am 1. April 2006 (Abl 2006 466), vom 15. Februar 2006 am 1. Januar 2007 (Abl 2006 2090), vom 13. Dezember 2006 am 1. Juli 2008 (Abl 2008 802), vom 14. September 2011 am 1. Januar 2013 (Abl 2012 2962), vom 25. September 2013 am 1. Januar 2014 (Abl 2013 2851), vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974), vom 25. März 2015 am 1. Januar 2017 (Abl 2016 2674) und vom 28. Oktober 2017 am 1. Juli 2018 (Abl 2018 498) in Kraft getreten.
