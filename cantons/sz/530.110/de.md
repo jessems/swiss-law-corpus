@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "530.110"
 title: "Feuerschutzgesetz"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/83257/de"
+version: "2018-07-01"
+source: "https://www.lexfind.ch/tolv/83259/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16856"
 format: "pdf-layout"
 ---
@@ -361,9 +361,9 @@ Bei grösseren Ölwehreinsätzen kann die Hilfeleistung der zuständigen Stützp
 
 <sup>3</sup> Sie können für Ersatzpflichtige, die der Besteuerung an der Quelle unterliegen, ebenfalls eine abgestufte Pauschale festlegen.
 
-###### § 40 2. Feuerwehrbeitrag
+###### § 40[^7] 2. Feuerwehrbeitrag
 
-<sup>1</sup> Die Gemeinden können durch besonderen Beschluss der Gemeindeversammlung einen Feuerwehrbeitrag einführen, der von den Gebäude- und Anlageeigentümern erhoben wird.
+<sup>1</sup> Die Gemeinden können durch Beschluss der Stimmberechtigten einen Feuerwehrbeitrag einführen, der von den Gebäude- und Anlageeigentümern erhoben wird.
 
 <sup>2</sup> Der Feuerwehrbeitrag wird nach dem Neubauwert bemessen. Er darf 0.25 Promille dieses Wertes nicht überschreiten.
 
@@ -377,7 +377,7 @@ Bei grösseren Ölwehreinsätzen kann die Hilfeleistung der zuständigen Stützp
 
 <sup>3</sup> Gegen den Einspracheentscheid kann innert 20 Tagen seit der Zustellung Beschwerde an das kantonale Verwaltungsgericht erhoben werden.
 
-###### § 42[^7] 4. Kostendeckung
+###### § 42[^8] 4. Kostendeckung
 
 <sup>1</sup> Der Ertrag der Ersatzabgabe, des Feuerwehrbeitrages und der Entschädigung aus den Einsätzen der Feuerwehr nach §§ 16 – 17 sind zweckgebunden zu verwenden für:
 
@@ -396,7 +396,7 @@ Bei grösseren Ölwehreinsätzen kann die Hilfeleistung der zuständigen Stützp
 
 <sup>2</sup> Die Gemeinden und die Betriebe mit einer Betriebsfeuerwehr sind verpflichtet, die für die Feuerwehr notwendigen Personen-, Sach- und Haftpflichtversicherungen abzuschliessen.
 
-###### § 44[^8] 6. Kantonsbeiträge
+###### § 44[^9] 6. Kantonsbeiträge
 
 <sup>1</sup> Der Kanton richtet den Gemeinden und Betrieben mit einer Betriebsfeuerwehr Beiträge aus an:
 
@@ -425,9 +425,9 @@ Der Regierungsrat bezeichnet die gebührenpflichtigen Tätigkeiten des zuständi
 - f) die Duldungs- und Mitwirkungspflicht verletzt (§ 22);
 - g) die Feuerwehrpflicht verletzt (§ 25).
 
-<sup>2</sup> Ist das Verhalten auch nach einem anderen Erlass strafbar, namentlich nach dem Planungs- und Baugesetz vom 14. Mai 1987,[^9] gilt die vorliegende Strafbestimmung nur subsidiär.
+<sup>2</sup> Ist das Verhalten auch nach einem anderen Erlass strafbar, namentlich nach dem Planungs- und Baugesetz vom 14. Mai 1987,[^10] gilt die vorliegende Strafbestimmung nur subsidiär.
 
-<sup>3</sup> Die Strafverfolgung verjährt in sieben Jahren. Im Übrigen richtet sich das Verfahren nach den Vorschriften der Schweizerischen Strafprozessordnung vom 5. Oktober 2007.[^10]
+<sup>3</sup> Die Strafverfolgung verjährt in sieben Jahren. Im Übrigen richtet sich das Verfahren nach den Vorschriften der Schweizerischen Strafprozessordnung vom 5. Oktober 2007.[^11]
 
 ###### § 47 2. Übergangsbestimmungen
 
@@ -437,55 +437,52 @@ Der Regierungsrat bezeichnet die gebührenpflichtigen Tätigkeiten des zuständi
 
 ###### § 48 3. Aufhebung und Änderung von Erlassen
 
-<sup>1</sup> Mit dem Inkrafttreten dieses Erlasses wird die Verordnung über die Schadenwehr vom 27. Januar 1994[^11] aufgehoben.
+<sup>1</sup> Mit dem Inkrafttreten dieses Erlasses wird die Verordnung über die Schadenwehr vom 27. Januar 1994[^12] aufgehoben.
 
 <sup>2</sup> Die nachstehenden Erlasse werden wie folgt geändert:
 
-- a) Steuergesetz vom 9. Februar 2000[^12]
+- a) Steuergesetz vom 9. Februar 2000[^13]
 
-§ 25 Bst. f
-
-(Der Einkommenssteuer sind nicht unterworfen:)
+§ 25 Bst. f (Der Einkommenssteuer sind nicht unterworfen:)
 
 - f) der Sold für Milizfeuerwehrdienst bis zum Betrag von jährlich Fr. 5000.--, der Sold für Militär- und Schutzdienst sowie das Taschengeld für Zivildienst;
-- b) Verordnung über die Kantonspolizei vom 22. März 2000[^13]
+- b) Verordnung über die Kantonspolizei vom 22. März 2000[^14]
 
-§ 19 Bst. b
-
-(Die Kantonspolizei kann vorübergehend Personen von einem Ort wegweisen oder fernhalten, wenn sie):
+§ 19 Bst. b (Die Kantonspolizei kann vorübergehend Personen von einem Ort wegweisen oder fernhalten, wenn sie):
 
 - b) Einsätze zur Wiederherstellung oder Aufrechterhaltung der Sicherheit und Ordnung, insbesondere durch Polizeikräfte, Feuerwehr oder Rettungsdienste, behindern;
-- c) Kantonale Verordnung zum Bundesgesetz über den Schutz der Gewässer vom 19. April 2000[^14]
+- c) Kantonale Verordnung zum Bundesgesetz über den Schutz der Gewässer vom 19. April 2000[^15]
 
 | § 25 Überschrift, Abs. 1 und 3 | 1. Feuerwehr |
 |---|---|
 
 <sup>1</sup> Der Gemeinde obliegt die Sorge für die Gewässer vor Ort und die örtliche Hilfeleistung bei drohenden oder eingetretenen Gewässerverschmutzungen.
 
-<sup>3</sup> Im Übrigen gilt die Verordnung über den Feuerschutz vom 12. Dezember 2012 sowie das Gesetz über den Bevölkerungsschutz und den Zivilschutz vom 16. März 2005.[^15]
+<sup>3</sup> Im Übrigen gilt die Verordnung über den Feuerschutz vom 12. Dezember 2012 sowie das Gesetz über den Bevölkerungsschutz und den Zivilschutz vom 16. März 2005.[^16]
 
-###### § 49[^16] 4. Referendum, Publikation, Inkrafttreten
+###### § 49[^17] 4. Referendum, Publikation, Inkrafttreten
 
 <sup>1</sup> Dieses Gesetz unterliegt dem Referendum gemäss §§ 34 oder 35 der Kantonsverfassung.
 
 <sup>2</sup> Es wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 
-<sup>3</sup> Der Regierungsrat wird mit dem Vollzug beauftragt und bestimmt den Zeitpunkt des lnkrafttretens.[^17]
+<sup>3</sup> Der Regierungsrat wird mit dem Vollzug beauftragt und bestimmt den Zeitpunkt des lnkrafttretens.[^18]
 
-[^1]: Dieses Gesetz wurde als dem fakultativen Referendum unterstehende Verordnung erlassen: GS 23-61 mit Änderungen vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97) und vom 21. Mai 2014 (KRB Entlastungsprogramm 2014-2017, GS 24-10d).
+[^1]: Dieses Gesetz wurde als dem fakultativen Referendum unterstehende Verordnung erlassen: GS 23-61 mit Änderungen vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97), vom 21. Mai 2014 (KRB Entlastungsprogramm 2014-2017, GS 24-10d) und vom 25. Oktober 2017 (GOG, GS 25-10i).
 [^2]: SRSZ 311.410.1.
 [^3]: SRSZ 333.100.
 [^4]: SRSZ 400.100.
 [^5]: SRSZ 234.110.
 [^6]: Abs. 1 in der Fassung vom 21. Mai 2014.
-[^7]: Abs. 1 Bst. a in der Fassung vom 21. Mai 2014.
-[^8]: Abs. 3 in der Fassung vom 21. Mai 2014.
-[^9]: SRSZ 400.100.
-[^10]: SR 312.0.
-[^11]: GS 18-381.
-[^12]: SRSZ 172.200.
-[^13]: SRSZ 520.110.
-[^14]: SRSZ 712.110.
-[^15]: SRSZ 512.100.
-[^16]: Überschrift, Abs. 1 und 2 in der Fassung vom 17. Dezember 2013.
-[^17]: Am 1. Januar 2013 in Kraft getreten (Abl 2013 813); Änderungen vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) und vom 21. Mai 2014 am 1. Januar 2015 (Abl 2014 2178) in Kraft getreten.
+[^7]: Abs. 1 in der Fassung vom 25. Oktober 2017.
+[^8]: Abs. 1 Bst. a in der Fassung vom 21. Mai 2014.
+[^9]: Abs. 3 in der Fassung vom 21. Mai 2014.
+[^10]: SRSZ 400.100.
+[^11]: SR 312.0.
+[^12]: GS 18-381.
+[^13]: SRSZ 172.200.
+[^14]: SRSZ 520.110.
+[^15]: SRSZ 712.110.
+[^16]: SRSZ 512.100.
+[^17]: Überschrift, Abs. 1 und 2 in der Fassung vom 17. Dezember 2013.
+[^18]: Am 1. Januar 2013 in Kraft getreten (Abl 2013 813); Änderungen vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974), vom 21. Mai 2014 am 1. Januar 2015 (Abl 2014 2178) und vom 25. Oktober 2017 am 1. Juli 2018 (Abl 2018 498) in Kraft getreten.
