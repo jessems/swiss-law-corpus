@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "160.1"
 title: "Gesetz über die politischen Rechte"
 lang: "fr"
-version: "2017-04-09"
-source: "https://lex.vs.ch/api/fr/texts_of_law/160.1/versions/1375/show_as_json"
+version: "2018-07-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/160.1/versions/2442/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19034"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Loi<br>sur les droits politiques
 
 (LcDP)
 
-du 13.05.2004 (état 09.04.2017)
+du 13.05.2004 (état 01.07.2018)
 
 Le Grand Conseil du canton du Valais
 
@@ -93,7 +93,7 @@ ordonne:
 
 <sup>1</sup> Peuvent en particulier se constituer un domicile politique qui ne correspond pas au domicile tel que défini par le droit civil:
 
-- a) les personnes sous tutelle;
+- a) \* les personnes sous curatelle de portée générale;
 - b) les personnes séjournant à leur lieu de travail durant la semaine, notamment les étudiants;
 - c) les époux qui, avec l'accord de leur conjoint, parce que le juge le leur a ordonné ou que la loi les y autorise directement, résident, avec l'intention de s'y établir, ailleurs qu'au domicile du ménage commun.
 
@@ -116,9 +116,9 @@ ordonne:
 
 ###### Art. 14 Privation des droits politiques
 
-<sup>1</sup> Sont privés des droits politiques les citoyens qui ont été interdits pour cause de maladie mentale ou de faiblesse d'esprit (art. 369 CC).
+<sup>1</sup> Sont privées des droits politiques les personnes qui, en raison d'une incapacité durable de discernement, sont protégées par une curatelle de portée générale ou par un mandat pour cause d'inaptitude. \*
 
-<sup>2</sup> Les autorités tutélaires informent la commune de domicile des interdictions prononcées en application de l'article 369 CC. La commune en informe au besoin le préposé tenant le registre électoral bourgeoisial.
+<sup>2</sup> Les autorités de protection de l'enfant et de l'adulte (APEA) informent la commune de domicile des mesures prises au sens de l'alinéa 1. La commune en informe au besoin le préposé tenant le registre électoral bourgeoisial. \*
 
 ###### Art. 15 Eligibilité
 
@@ -134,7 +134,7 @@ ordonne:
 
 <sup>3</sup> Il est établi par ordre alphabétique et il contient les indications suivantes:
 
-- a) les noms, prénoms et origine de chaque citoyen et sa date de naissance;
+- a) \* les noms, prénoms, adresse, origine et date de naissance de chaque citoyen;
 - b) la date du dépôt des légitimations au sens de l'article 10.
 
 <sup>4</sup> Le Conseil d'Etat peut ordonner l'établissement d'un registre cantonal des électeurs. Il édicte, par voie d'ordonnance, les dispositions nécessaires. Il peut, en particulier, charger les communes de collaborer à l'établissement de ce registre, d'enregistrer les mutations et de les communiquer au canton. \*
@@ -151,13 +151,13 @@ ordonne:
 
 <sup>2</sup> Le conseil communal surveille la tenue du registre électoral et le contrôle au moins une fois par an. Avant chaque scrutin, il s'assure que les inscriptions et radiations y ont été opérées.
 
-<sup>3</sup> Les partis politiques locaux peuvent, sur demande écrite, obtenir en copie ou sur support informatique le registre électoral. Le conseil communal peut exiger le remboursement des frais.
+<sup>3</sup> Les partis politiques peuvent, sur demande écrite, obtenir en copie ou sur support informatique le registre électoral. Le conseil communal peut exiger le remboursement des frais. \*
 
 ###### Art. 19 Réclamations
 
 <sup>1</sup> Les réclamations contre le registre électoral doivent être adressées, motifs à l'appui, au conseil communal.
 
-<sup>2</sup> Elles peuvent être déposées en tout temps, par tout citoyen de la commune, qu'il s'agisse d'une personne dont l'inscription au registre électoral a été refusée ou admise.
+<sup>2</sup> Elles peuvent être déposées en tout temps, par tout citoyen de la commune, qu'il s'agisse d'une personne dont l'inscription au registre électoral a été refusée ou admise. \*
 
 <sup>3</sup> Toutefois, dans les 30 jours qui précèdent les élections périodiques fédérales, cantonales ou communales, le citoyen ne peut former une réclamation contre l'inscription ou la radiation d'autres citoyens. Il en est de même des partis politiques habilités à recourir.
 
@@ -177,7 +177,7 @@ ordonne:
 
 ###### Art. 22 Clôture du registre électoral
 
-<sup>1</sup> Le registre électoral est déclaré clos la veille de l'ouverture effective du scrutin, à 17 heures, et sous réserve d'omissions, de rectifications d'erreurs évidentes ou de recours pendants devant le Conseil d'Etat, seuls sont admis au scrutin les citoyens inscrits sur le registre électoral.
+<sup>1</sup> Le registre électoral est déclaré clos le vendredi précédant le scrutin, à 17 heures, et sous réserve d'omissions, de rectifications d'erreurs évidentes ou de recours pendants devant le Conseil d'Etat, seuls sont admis au scrutin les citoyens inscrits sur le registre électoral. \*
 
 ###### Art. 23 Omission ou erreur évidente
 
@@ -189,6 +189,8 @@ ordonne:
 
 <sup>2</sup> S'il est fait usage de cette faculté, le vote dans ces communes ne peut avoir lieu, en règle générale, que sur présentation de la carte civique.
 
+<sup>3</sup> Le conseil communal peut décider que la feuille de réexpédition tient lieu de carte civique. \*
+
 ### 1.2.3 De l'exercice du droit de vote - Facilités
 
 ###### Art. 25 Principe
@@ -199,15 +201,15 @@ ordonne:
 
 <sup>3</sup> Dans des cas exceptionnels, le Conseil d'Etat peut supprimer le vote par correspondance dans une commune déterminée.
 
-###### Art. 26 Vote par correspondance
+###### Art. 26 Vote par correspondance \*
 
 <sup>1</sup> Au lieu de déposer personnellement son bulletin dans l'urne, le citoyen peut voter, dès qu'il a reçu le matériel de vote, soit par correspondance, soit par dépôt à la commune. \*
 
-<sup>2</sup> En cas de vote par correspondance, l'envoi doit parvenir au bureau électoral, par l'intermédiaire de la poste, avant la clôture du scrutin. Les frais d'envoi sont à la charge du citoyen.
+<sup>2</sup> En cas de vote par correspondance, l'envoi doit parvenir à l'administration communale, par l'intermédiaire de la poste, au plus tard le vendredi précédant la votation ou l'élection. Les frais d'envoi sont à la charge du citoyen. \*
 
 <sup>3</sup> Celui qui vote par correspondance peut le faire de n'importe quel endroit de Suisse ou de l'étranger. A l'exception de l'envoi aux Suisses de l'étranger enregistrés, les communes ne sont pas tenues d'acheminer le matériel de vote au lieu de résidence à l'étranger. \*
 
-<sup>4</sup> Les communes doivent permettre le dépôt de l'enveloppe de transmission directement auprès du secrétariat communal qui aménage une urne préalablement scellée en présence d'au moins trois membres du bureau de dépouillement représentant équitablement les partis ou groupements politiques, jusqu'au vendredi précédant le scrutin, à 17 heures. Les heures au cours desquelles ce dépôt peut être effectué sont portées à la connaissance des citoyens avec l'avis de convocation de l'assemblée primaire. \*
+<sup>4</sup> Les communes doivent permettre le dépôt de l'enveloppe de transmission directement auprès du secrétariat communal qui aménage une urne préalablement scellée en présence d'au moins trois membres du bureau de dépouillement représentant équitablement les partis ou groupements politiques, jusqu'au vendredi précédant le scrutin. Les heures au cours desquelles ce dépôt peut être effectué sont portées à la connaissance des citoyens avec l'avis de convocation de l'assemblée primaire. \*
 
 <sup>5</sup> Le Conseil d'Etat édicte, par voie d'ordonnance, les dispositions fixant les modalités du vote par correspondance et de dépôt à la commune. \*
 
@@ -247,21 +249,21 @@ ordonne:
 
 ###### Art. 32 Ouverture avancée des bureaux de vote
 
-<sup>1</sup> Le conseil communal doit obligatoirement ouvrir les bureaux de vote le samedi qui précède le scrutin.
+<sup>1</sup> Le conseil communal peut ouvrir les bureaux de vote le samedi qui précède le scrutin. \*
 
-<sup>2</sup> Dans les communes votant par section, l'ouverture anticipée du samedi peut être limitée au seul bureau principal.
+<sup>2</sup> … \*
 
 <sup>3</sup> Sont réservées les dispositions spéciales régissant les élections et votations fédérales.
 
 ###### Art. 33 Durée du scrutin
 
-<sup>1</sup> Les jours du scrutin (samedi et dimanche), les bureaux de vote sont ouverts pendant une heure au moins.
+<sup>1</sup> Le dimanche du scrutin, les bureaux de vote sont ouverts pendant une heure au moins. \*
 
-<sup>2</sup> L'ouverture totale du bureau principal de vote est de trois heures au moins dans les communes de plus de 4'000 citoyens actifs.
+<sup>2</sup> L'ouverture totale du bureau principal de vote est de deux heures au moins dans les communes de plus de 4'000 citoyens. \*
 
 ###### Art. 34 Clôture du scrutin
 
-<sup>1</sup> Le dimanche le scrutin est clos à douze heures au plus tard. Dans les communes votant par sections, le conseil communal peut décider que les bureaux de section ferment plus tôt que le bureau principal.
+<sup>1</sup> Le dimanche le scrutin est clos à 12 heures au plus tard. Dans les communes votant par sections, le conseil communal peut décider que les bureaux de section ferment plus tôt que le bureau principal. \*
 
 ## 2.2 Préparation du scrutin
 
@@ -279,7 +281,7 @@ ordonne:
 
 ###### Art. 37 Désignation
 
-<sup>1</sup> Le conseil communal désigne le président, le secrétaire et les membres des différents bureaux. La désignation intervient au début de la période administrative, au besoin avant chaque scrutin.
+<sup>1</sup> Le conseil communal désigne le président, le secrétaire et les membres des différents bureaux, lesquels doivent être inscrits dans le registre électoral de la commune. La désignation intervient au début de la période administrative, au besoin avant chaque scrutin. \*
 
 <sup>2</sup> Dans son choix, il tient compte équitablement des partis ou groupements politiques représentés dans la commune. Ceux-ci peuvent présenter des candidatures qui, sauf raison majeure, sont agréées par le conseil communal.
 
@@ -411,13 +413,13 @@ ordonne:
 - e) autant d'enveloppes de vote qu'il y a de scrutins organisés;
 - f) le cas échéant, la carte civique.
 
-<sup>2</sup> Le citoyen qui n'a pas reçu le matériel de vote peut le demander au secrétariat communal.
+<sup>2</sup> Le citoyen qui n'a pas reçu le matériel de vote peut en demander un double au secrétariat communal. L'ordonnance en règle les modalités. \*
 
 ###### Art. 56 Délai
 
 <sup>1</sup> Les communes veillent à ce que tous les citoyens reçoivent l'ensemble des documents au plus tard 15 jours avant l'élection ou la votation. Ce délai est réduit à cinq jours pour les seconds tours de scrutin. \*
 
-<sup>2</sup> Lorsqu'une votation fédérale et une votation cantonale ont lieu le même jour, l'envoi du matériel de vote aux citoyens est effectué simultanément, selon les délais prévus par le droit fédéral. \*
+<sup>2</sup> Lorsqu'un scrutin fédéral et un scrutin cantonal ont lieu le même jour, l'envoi du matériel de vote aux citoyens est effectué simultanément, selon les délais prévus par le droit fédéral. \*
 
 ###### Art. 57 Langue
 
@@ -433,7 +435,7 @@ ordonne:
 
 <sup>1</sup> L'article 55 de la présente loi est applicable aux élections et votations communales qui ont lieu au scrutin secret selon les articles 30 et suivants de la présente loi. Il n'est pas applicable aux scrutins organisés pendant le déroulement d'une assemblée primaire ou qui la suivent directement.
 
-<sup>2</sup> Les citoyens reçoivent les bulletins de vote au plus tard 15 jours avant le scrutin. Toutefois, pour les élections du second tour et les élections de remplacement, ce délai est réduit à cinq jours. \*
+<sup>2</sup> Les citoyens reçoivent les bulletins de vote au plus tard 15 jours avant le scrutin. L'article 56 alinéa 2 de la présente loi est applicable par analogie. Toutefois, pour les élections du second tour et les élections de remplacement, ce délai est réduit à cinq jours. \*
 
 ## 2.5 Déroulement du scrutin
 
@@ -513,13 +515,13 @@ ordonne:
 
 ###### Art. 70 Désignation
 
-<sup>1</sup> Le conseil communal désigne le président, le secrétaire et les membres des bureaux de dépouillement. La désignation intervient au début de la période administrative, au besoin avant chaque scrutin.
+<sup>1</sup> Le conseil communal désigne le président, le secrétaire et les membres des bureaux de dépouillement, lesquels doivent être inscrits dans le registre électoral de la commune. La désignation intervient au début de la période administrative, au besoin avant chaque scrutin. \*
 
 <sup>2</sup> Dans son choix, il tient compte équitablement des partis ou groupements politiques représentés dans la commune. Ceux-ci peuvent faire des propositions.
 
 <sup>3</sup> Le conseil communal pourvoit au remplacement d'un membre empêché en désignant si possible une personne appartenant au même parti ou groupement politique.
 
-<sup>4</sup> Chaque parti ou groupement politique peut désigner un mandataire pour assister aux opérations de dépouillement. La demande doit être faite au moins trois jours avant l'ouverture du scrutin.
+<sup>4</sup> Chaque parti ou groupement politique peut désigner un observateur pour assister aux opérations de dépouillement. La demande doit être faite au plus tard le mercredi précédant le scrutin. \*
 
 ###### Art. 71 Obligation de fonctionner, rémunération
 
@@ -527,21 +529,23 @@ ordonne:
 
 ### 2.6.2 Opérations de dépouillement
 
-###### Art. 72 Réunion du bureau
+###### Art. 72 Dépouillement \*
 
-<sup>1</sup> Le bureau de dépouillement se réunit le jour du scrutin, immédiatement après la clôture de celui-ci, dans le local prévu à cet effet. Les opérations de dépouillement ne sont pas publiques. Seuls y ont accès les membres désignés du bureau ainsi que les mandataires agréés.
+<sup>1</sup> Le bureau de dépouillement se réunit le jour du scrutin, immédiatement après la clôture de celui-ci, dans le local prévu à cet effet. Les opérations de dépouillement ne sont pas publiques. Seuls y ont accès les membres désignés du bureau ainsi que les observateurs agréés. \*
+
+<sup>1<sup>bis</sup></sup> Lors de votations, le dépouillement des votes par correspondance et par dépôt peut être entrepris le dimanche matin avant la clôture du scrutin. Toutes les mesures doivent être prises pour garantir la confidentialité des résultats et exclure toute manoeuvre pouvant influencer le scrutin. \*
 
 <sup>2</sup> Lorsqu'une commune vote par section et que le dépouillement est centralisé, les urnes sont transportées, sous la responsabilité du président du bureau de section accompagné d'un membre de ce bureau, au local de dépouillement où elles sont descellées. Le contenu des urnes de tous les bureaux de vote est mélangé avant que le dépouillement ne puisse commencer.
 
-<sup>3</sup> Le conseil communal peut convoquer les membres du bureau de dépouillement à une séance d'instruction avant le jour du scrutin.
+<sup>3</sup> Le conseil communal convoque les membres du bureau de dépouillement à une séance d'instruction au début de la période administrative et au besoin avant chaque scrutin. \*
 
 ###### Art. 73 Dépouillement partiel
 
-<sup>1</sup> Pour toutes les élections et votations fédérales, cantonales et communales, le bureau de dépouillement procède, avant l'ouverture des bureaux de vote, à un dépouillement partiel. \*
+<sup>1</sup> Pour toutes les élections et votations fédérales, cantonales et communales, le bureau de dépouillement procède à un dépouillement partiel après la clôture du vote par correspondance et par dépôt mais avant l'ouverture des bureaux de vote. \*
 
 <sup>2</sup> L'ordonnance fixe les modalités du dépouillement partiel, en particulier le dénombrement séparé des votes par correspondance et par dépôt à la commune. \*
 
-<sup>3</sup> Les enveloppes de vote ne doivent cependant pas être ouvertes avant la clôture effective du scrutin. \*
+<sup>3</sup> Les enveloppes de vote ne doivent cependant pas être ouvertes. \*
 
 ###### Art. 74 Dépouillement informatisé
 
@@ -577,10 +581,10 @@ ordonne:
 - d) si, manuscrits, ils sont établis autrement que sur les bulletins officiels;
 - e) si, la même enveloppe renferme plusieurs bulletins qui ne sont pas identiques et concernent la même élection ou votation; si les bulletins sont identiques, seul l'un d'eux est validé; si l'enveloppe renferme un bulletin valable et un bulletin blanc officiel, ce dernier n'est pas pris en considération;
 - f) s'ils sont imprimés et différents d'une liste officiellement déposée;
-- g) si, avec dénomination ou numéro de liste, toutes les personnes candidates officiellement présentées sont biffées;
+- g) \* si, avec dénomination ou numéro de liste, ils ne contiennent aucun des noms des candidats présentés dans la circonscription électorale;
 - h) s'ils ne permettent pas de déterminer clairement la volonté du citoyen;
 - i) si, s'agissant de l'élection d'un seul membre d'une autorité, ils comportent plus d'un nom;
-- j) si, en scrutin majoritaire, ils comportent plus de noms imprimés qu'il n'y a de membres à élire;
+- j) \* …
 - k) s'ils ne sont pas destinés à l'élection ou à la votation en cause;
 - l) s'ils ne renferment aucun nom lisible;
 - m) si tous les suffrages sont nuls;
@@ -588,7 +592,7 @@ ordonne:
 
 <sup>2</sup> Les enveloppes ne contenant aucun bulletin sont assimilées à un bulletin nul.
 
-<sup>3</sup> Demeurent réservés les motifs de nullité propres au vote électronique.
+<sup>3</sup> Demeurent réservés les motifs de nullité propres au vote par correspondance et au vote électronique. \*
 
 ###### Art. 78 Bulletins blancs
 
@@ -604,7 +608,7 @@ ordonne:
 
 <sup>1</sup> Le bureau de dépouillement assume le contrôle et la responsabilité des bureaux auxiliaires et prend toutes les dispositions utiles pour assurer la régularité du dépouillement, au besoin en procédant à des vérifications par sondages. Seul le bureau principal apprécie la validité des bulletins et décide des cas douteux ou litigieux.
 
-<sup>2</sup> Le dépouillement terminé, les membres des bureaux auxiliaires signent les états détaillés et les transmettent avec les bulletins au bureau principal qui signe pareillement ces états détaillés, dresse le procès-verbal sommaire et procède à leur récapitulation.
+<sup>2</sup> Le dépouillement terminé, les membres des bureaux auxiliaires signent les états détaillés et les transmettent avec les bulletins au bureau principal qui signe pareillement ces états détaillés, dresse le procès-verbal sommaire et procède à leur récapitulation. \*
 
 ###### Art. 81 Dépouillement par section
 
@@ -734,7 +738,7 @@ ordonne:
 
 ###### Art. 98 Délais
 
-<sup>1</sup> Les signatures accompagnant une initiative ou une demande de référendum doivent être déposées dans les délais prescrits auprès de la Chancellerie d'Etat, avant 17 heures. Leur remise par voie postale n'est pas autorisée.
+<sup>1</sup> Une initiative ou une demande de référendum avec les listes de signatures correspondantes doit être déposée dans les délais prescrits auprès de la Chancellerie d'Etat, avant 12 heures. La remise par voie postale n'est pas autorisée. \*
 
 ## 4.2 Dispositions communes aux droits d'initiative et de référendum
 
@@ -744,7 +748,7 @@ ordonne:
 
 ###### Art. 100 Signature
 
-<sup>1</sup> Le citoyen doit apposer de sa main lisiblement sur la liste ses nom, prénom, année de naissance et adresse ainsi que sa signature.
+<sup>1</sup> Le citoyen doit apposer de sa main lisiblement sur la liste ses nom et prénom, sa date de naissance, son adresse ainsi que sa signature. \*
 
 <sup>2</sup> Il ne peut signer qu'une fois la même initiative ou la même demande de référendum.
 
@@ -884,19 +888,19 @@ ordonne:
 
 ###### Art. 117 Dépôt des listes
 
-<sup>1</sup> Les partis ou groupements politiques qui proposent des candidatures sont tenus de déposer contre reçu à la Chancellerie d'Etat, la liste des candidatures proposées, le cinquième lundi qui précède l'élection, à 17 heures au plus tard.
+<sup>1</sup> Les partis ou groupements politiques qui proposent des candidatures sont tenus de déposer, contre reçu à la Chancellerie d'Etat, leur liste des candidats, le huitième lundi qui précède l'élection, à 12 heures au plus tard. \*
 
 <sup>2</sup> La Chancellerie d'Etat publie, sans délai, dans le Bulletin officiel, les listes déposées et les noms des personnes candidates.
 
 ###### Art. 118 Contenu de la liste
 
-<sup>1</sup> Chaque liste doit être signée par 100 citoyens au moins au nom d'un parti ou d'un groupement politique. Elle doit désigner un mandataire et un suppléant. A défaut, le premier signataire de la liste est considéré comme mandataire et le suivant comme suppléant. \*
+<sup>1</sup> Chaque liste doit être signée par 100 citoyens au moins au nom d'un parti ou d'un groupement politique. Elle doit désigner un mandataire et un suppléant. A défaut, le premier signataire de la liste est considéré comme mandataire et le suivant comme suppléant. La liste des signataires est accompagnée d'une attestation de leur qualité de citoyens d'une commune valaisanne. \*
 
 <sup>2</sup> La liste des candidats est accompagnée d'une attestation de leur qualité de citoyens d'une commune et d'une déclaration d'acceptation de candidature signée. L'attestation communale pour chaque signataire et candidat doit être obtenue avant le dépôt de la liste. Celle-ci ne peut renfermer plus de noms que de candidats à élire. Les candidatures qui ne sont pas accompagnées de l'attestation ou de la déclaration d'acceptation, ainsi que les personnes inéligibles ou en surplus sont biffées d'office par la Chancellerie d'Etat. \*
 
 <sup>3</sup> Une personne ne peut figurer que sur une seule liste et elle ne peut décliner sa candidature après le dépôt de la liste.
 
-<sup>4</sup> Le mandataire de la liste ne peut la modifier après son dépôt que si une personne est devenue inéligible. Toutefois, aucune modification de liste ne peut intervenir après l'échéance du délai pour son dépôt (lundi de la cinquième semaine à 17 heures).
+<sup>4</sup> Le mandataire de la liste ne peut la modifier après son dépôt que si une personne est devenue inéligible. Toutefois, aucune modification de liste ne peut intervenir après l'échéance du délai pour son dépôt (lundi de la huitième semaine à 12 heures). \*
 
 ###### Art. 119 Signatures multiples
 
@@ -922,7 +926,7 @@ ordonne:
 
 <sup>3</sup> Une personne ne peut figurer sur plus d'un bulletin imprimé.
 
-<sup>4</sup> Les candidats de deux ou plusieurs listes déposées peuvent convenir à l'unanimité de figurer sur un seul et même bulletin. Cet accord doit être donné par écrit à la Chancellerie d'Etat le cinquième lundi avant l'élection, à 18 heures au plus tard.
+<sup>4</sup> Les candidats de deux ou plusieurs listes déposées peuvent convenir à l'unanimité de figurer sur un seul et même bulletin. Cet accord doit être donné par écrit à la Chancellerie d'Etat le huitième lundi avant l'élection, à 14 heures au plus tard. \*
 
 ###### Art. 123 Impression des bulletins électoraux
 
@@ -940,11 +944,11 @@ ordonne:
 
 <sup>1</sup> Si aucune liste n'a été déposée au premier tour, les citoyens peuvent voter pour toute personne éligible.
 
-<sup>2</sup> Les personnes ayant obtenu la majorité absolue doivent accepter expressément leur élection. Cette déclaration doit être faite à la Chancellerie d'Etat le lundi qui suit l'élection, au plus tard jusqu'à douze heures. L'absence de déclaration signifie renonciation. Si tous les sièges ne sont pas repourvus, il est procédé à un second tour.
+<sup>2</sup> Les personnes ayant obtenu la majorité absolue doivent accepter expressément leur élection. Cette déclaration doit être faite à la Chancellerie d'Etat le lundi qui suit l'élection, au plus tard jusqu'à 12 heures. L'absence de déclaration signifie renonciation. Si tous les sièges ne sont pas repourvus, il est procédé à un second tour. \*
 
 ###### Art. 126 Proclamation des résultats
 
-<sup>1</sup> Les résultats du premier tour sont proclamés par la Chancellerie d'Etat, le lundi à midi au plus tard, puis publiés dans le prochain numéro du Bulletin officiel.
+<sup>1</sup> Les résultats du premier tour sont proclamés par la Chancellerie d'Etat, le lundi à 12 heures au plus tard, puis publiés dans le prochain numéro du Bulletin officiel. \*
 
 ## 5.3 Second tour de scrutin
 
@@ -952,12 +956,12 @@ ordonne:
 
 <sup>1</sup> Lorsqu'un nombre insuffisant de candidats a obtenu la majorité absolue au premier tour, un deuxième tour (scrutin de ballottage) est organisé.
 
-<sup>2</sup> Peuvent participer au second tour de scrutin les candidats non élus au premier tour et ayant obtenu huit pour cent des suffrages valables au moins. En outre, les listes dont l'un des candidats a obtenu huit pour cent des suffrages valables au moins peuvent: \*
+<sup>2</sup> Peuvent participer au second tour de scrutin les candidats non élus au premier tour et ayant obtenu un nombre de voix supérieur ou égal à huit pour cent du nombre total des votants. En outre, les listes dont l'un des candidats a obtenu un nombre de voix supérieur ou égal à huit pour cent du nombre total des votants peuvent: \*
 
 - a) \* présenter un ou plusieurs nouveaux candidats;
 - b) \* remplacer un ou plusieurs candidats.
 
-Pour l'élection du Conseil d'Etat, ne peuvent être candidates que les personnes qui remplissent les conditions d'éligibilité au sens de l'article 52 Constitution cantonale (représentation des régions et des districts).
+Pour l'élection du Conseil d'Etat, ne peuvent être candidates que les personnes qui remplissent les conditions d'éligibilité au sens de l'article 52 Cst. cant. (représentation des régions constitutionnelles et des districts).
 
 <sup>3</sup> Au second tour, seule la majorité simple est exigée. En cas d'égalité, on procède à un tirage au sort (art. 84).
 
@@ -981,7 +985,7 @@ Pour l'élection du Conseil d'Etat, ne peuvent être candidates que les personne
 
 <sup>1</sup> Si aucune liste n'a été déposée au second tour, les citoyens peuvent voter pour toute personne éligible.
 
-<sup>2</sup> Les personnes élues à la majorité requise doivent accepter expressément leur élection. Cette déclaration doit être faite à la Chancellerie d'Etat le lundi qui suit l'élection. L'absence de déclaration signifie renonciation.
+<sup>2</sup> Les personnes élues à la majorité requise doivent accepter expressément leur élection. Cette déclaration doit être faite à la Chancellerie d'Etat le lundi qui suit l'élection, au plus tard jusqu'à 12 heures. L'absence de déclaration signifie renonciation. \*
 
 <sup>3</sup> En cas de renonciation, il est procédé à une élection complémentaire conformément à l'article 134.
 
@@ -1005,7 +1009,7 @@ Pour l'élection du Conseil d'Etat, ne peuvent être candidates que les personne
 
 ###### Art. 133 Epuration des votes
 
-<sup>1</sup> Si un bulletin porte plus de noms qu'il y a de personnes à élire, le bureau électoral biffe ceux qui sont de trop en commençant par les noms inscrits au verso du bulletin. La radiation s'opère de bas en haut.
+<sup>1</sup> Si un bulletin porte plus de noms qu'il y a de personnes à élire, le bureau de dépouillement biffe ceux qui sont de trop en commençant par les noms inscrits au verso du bulletin. La radiation s'opère de bas en haut. \*
 
 <sup>2</sup> Lorsque les bulletins portent plusieurs colonnes parallèles, le bureau commence par biffer le dernier nom de la colonne de droite et continue en remontant cette colonne; s'il le faut, le bureau procède de la même façon pour les colonnes suivantes, de droite à gauche. Les noms inscrits sur le côté des colonnes perpendiculairement aux lignes et aux noms, sont biffés en premier lieu, en commençant également par la droite.
 
@@ -1023,39 +1027,52 @@ Pour l'élection du Conseil d'Etat, ne peuvent être candidates que les personne
 
 <sup>1</sup> La répartition des sièges entre les districts a lieu conformément à l'article 84 de la Constitution cantonale.
 
-<sup>2</sup> Par voie d'arrêté publié dans le Bulletin officiel, le Conseil d'Etat fixe le nombre de sièges attribués à chaque district et demi-district après chaque recensement fédéral de la population, dès que les résultats de ce recensement sont officiellement publiés.
+<sup>2</sup> Par voie d'arrêté publié dans le Bulletin officiel, le Conseil d'Etat fixe le nombre de sièges attribués à chaque district et demi-district sur la base de la dernière statistique de la population officiellement publiée. \*
 
 ## 6.2 Système d'élection
 
-###### Art. 136 Représentation proportionnelle
+###### Art. 136 Représentation bi-proportionnelle \*
 
-<sup>1</sup> Les députés et les députés-suppléants sont élus directement par le peuple selon le système de la représentation proportionnelle. \*
+<sup>1</sup> Les députés et les députés-suppléants sont élus directement par le peuple selon le système de la représentation bi-proportionnelle. \*
 
-<sup>2</sup> L'élection des députés et des députés-suppléants a lieu au cours d'un même vote.
+<sup>2</sup> L'élection des députés et des députés-suppléants se fait selon des scrutins séparés. \*
 
-<sup>3</sup> Sous peine de nullité, la liste doit renfermer au moins la candidature d'un député et d'un député-suppléant.
+<sup>3</sup> Sous peine de nullité, la liste doit renfermer au moins la candidature d'un député et d'un député-suppléant. \*
 
-###### Art. 136a \* ...
+###### Art. 136a \* Arrondissements électoraux \*
 
-###### Art. 137 Arrondissement électoral \*
+<sup>1</sup> Le territoire cantonal est subdivisé en six arrondissements électoraux afin de garantir la répartition des sièges entre les diverses forces politiques. \*
 
-<sup>1</sup> Le district est la circonscription électorale pour l'élection du Grand Conseil.
+<sup>2</sup> Les six arrondissements électoraux sont: \*
 
-<sup>2</sup> Les demi-districts de Rarogne-Oriental et de Rarogne-Occidental constituent chacun une circonscription électorale distincte, aussi bien pour la répartition des sièges entre les districts que pour l'élection des membres du Grand Conseil.
+- a) l'arrondissement de Brigue, divisé en trois circonscriptions correspondant aux districts et demi-district de Conches, Rarogne-Oriental et Brigue;
+- b) l'arrondissement de Viège, divisé en trois circonscriptions correspondant aux districts et demi-district de Viège, Rarogne-Occidental et Loèche;
+- c) l'arrondissement de Sierre comprenant une seule circonscription constituée par le district de Sierre;
+- d) l'arrondissement de Sion, divisé en trois circonscriptions correspondant aux districts de Sion, Hérens et Conthey;
+- e) l'arrondissement de Martigny, divisé en deux circonscriptions correspondant aux districts de Martigny et Entremont;
+- f) l'arrondissement de Monthey, divisé en deux circonscriptions correspondant aux districts de Saint-Maurice et Monthey.
+
+###### Art. 137 Circonscriptions électorales \*
+
+<sup>1</sup> Le district est la circonscription électorale pour l'élection du Grand Conseil. \*
+
+<sup>2</sup> Les demi-districts de Rarogne-Oriental et de Rarogne-Occidental constituent chacun une circonscription électorale distincte, aussi bien pour la répartition des sièges entre les districts que pour l'élection des membres du Grand Conseil. \*
 
 <sup>3</sup> L'élection a lieu dans les communes.
 
-## 6.3 Liste des candidatures
+## 6.3 Listes des candidats et groupes de listes \*
 
 ###### Art. 138 Dépôt des listes
 
-<sup>1</sup> Dans chaque district, les listes doivent être déposées auprès du préfet du district, contre reçu, au plus tard le lundi de la cinquième semaine qui précède le scrutin, à 18 heures au plus tard.
+<sup>1</sup> Dans chaque district, les listes doivent être déposées auprès du préfet du district, contre reçu, au plus tard le lundi de la huitième semaine qui précède le scrutin, à 12 heures au plus tard. \*
 
 <sup>2</sup> L'envoi des listes par voie postale ou par d'autres moyens (fax, informatique) n'est pas autorisé.
 
 <sup>3</sup> Toute liste doit porter une désignation qui la distingue des autres listes.
 
-###### Art. 138a \* ...
+###### Art. 138a \* Groupes de listes \*
+
+<sup>1</sup> Les listes qui présentent la même dénomination et le même numéro d'ordre forment un groupe de listes au niveau de l'arrondissement. \*
 
 ###### Art. 139 Acceptation de candidature
 
@@ -1063,9 +1080,9 @@ Pour l'élection du Conseil d'Etat, ne peuvent être candidates que les personne
 
 ###### Art. 140 Nombre et désignation des candidats
 
-<sup>1</sup> Les listes ne peuvent contenir un nombre de candidats supérieur à celui des députés ou des députés-suppléants à élire dans le district. Aucun nom ne peut y figurer plus d'une fois. Les noms en surnombre sont biffés.
+<sup>1</sup> Les listes ne peuvent contenir un nombre de candidats supérieur à celui des députés et des députés-suppléants à élire dans le district. Aucun nom ne peut y figurer plus d'une fois. Les noms en surnombre sont biffés. \*
 
-<sup>2</sup> Aucun nom ne peut figurer à la fois sur la liste des députés et sur celle des députés-suppléants. Si tel est le cas, il est biffé de la liste des députés-suppléants.
+<sup>2</sup> Aucun nom ne peut figurer à la fois sur la liste des députés et sur celle des députés-suppléants. Si tel est le cas, il est biffé de la liste des députés-suppléants. \*
 
 ###### Art. 141 Candidatures multiples
 
@@ -1077,7 +1094,7 @@ Pour l'élection du Conseil d'Etat, ne peuvent être candidates que les personne
 
 ###### Art. 142 Signataires - Mandataires
 
-<sup>1</sup> La liste doit être signée par au moins dix citoyens habiles à voter dans le district.
+<sup>1</sup> La liste doit être signée par au moins dix citoyens habiles à voter dans le district. Chaque signataire doit apposer de sa main lisiblement sur la liste ses nom, prénom, profession, date de naissance, domicile et signature. \*
 
 <sup>2</sup> Les signataires de la liste désignent un mandataire, ainsi qu'un remplaçant, chargés des relations avec les autorités. S'ils ne le font pas, celui dont le nom figure en tête des signataires est considéré comme mandataire et le suivant comme son remplaçant.
 
@@ -1111,19 +1128,19 @@ Pour l'élection du Conseil d'Etat, ne peuvent être candidates que les personne
 
 <sup>3</sup> Si un défaut n'est pas supprimé dans le délai imparti, la liste est déclarée nulle. Lorsque le défaut n'affecte qu'une candidature, seul le nom du candidat est biffé.
 
-<sup>4</sup> Les décisions du préfet sont prises au plus tard le vendredi de la cinquième semaine qui précède le scrutin et communiquées immédiatement. Les recours contre ces décisions sont adressés dans les 24 heures au Conseil d'Etat, qui se prononce définitivement au plus tard le mercredi de la quatrième semaine qui précède le scrutin.
+<sup>4</sup> Les décisions du préfet sont prises au plus tard le vendredi de la huitième semaine qui précède le scrutin et communiquées immédiatement. Les recours contre ces décisions sont adressés dans les 24 heures au Conseil d'Etat, qui se prononce définitivement au plus tard le mercredi de la septième semaine qui précède le scrutin. \*
 
-<sup>5</sup> Aucune modification ne peut être apportée aux listes après le jeudi de la quatrième semaine qui précède le scrutin.
+<sup>5</sup> Aucune modification ne peut être apportée aux listes après le jeudi de la septième semaine qui précède le scrutin. \*
 
 ###### Art. 148 Listes définitives
 
-<sup>1</sup> Les listes des candidats définitivement établies constituent les listes officielles.
+<sup>1</sup> Les listes des candidats définitivement établies constituent les listes officielles. Ces listes sont publiées dans le Bulletin officiel dès que possible. \*
 
-<sup>2</sup> Chaque liste est pourvue par le préfet d'un numéro d'ordre, selon le rang de sa présentation. Le numéro d'ordre fait partie intégrante de la liste. \*
+<sup>2</sup> Les préfets transmettent au département compétent les listes en vue de leur impression et de leur publication dans le Bulletin officiel avec leur dénomination. \*
 
-<sup>3</sup> Les préfets transmettent au département compétent les listes en vue de leur impression et de leur publication dans le Bulletin officiel avec leur dénomination et leur numéro d'ordre. \*
+<sup>3</sup> Le département compétent attribue un numéro d'ordre par groupes de listes dans chaque arrondissement. Ce numéro d'ordre fait partie intégrante de chaque liste. L'attribution des numéros se fait par tirage au sort entre les groupes de listes déposées dans tous les districts de l'arrondissement. Les autres listes ou groupes de listes reçoivent un numéro d'ordre subséquent, au besoin par tirage au sort. \*
 
-<sup>4</sup> Cette publication a lieu dans le Bulletin officiel, le deuxième vendredi qui précède le scrutin ou au plus tard le mercredi avant le scrutin.
+<sup>4</sup> … \*
 
 ###### Art. 149 Interdiction d'apparentement
 
@@ -1139,7 +1156,7 @@ Pour l'élection du Conseil d'Etat, ne peuvent être candidates que les personne
 
 <sup>3</sup> Celui qui utilise un bulletin imprimé peut biffer des noms de candidats (latoiser), inscrire des noms de candidats d'autres listes (panacher). Il peut aussi biffer la dénomination et le numéro d'ordre de la liste ou les remplacer par une autre dénomination ou un autre numéro d'ordre.
 
-<sup>4</sup> On ne peut voter que pour les candidats figurant sur une liste valablement déposée dans l'arrondissement. \*
+<sup>4</sup> On ne peut voter que pour les candidats figurant sur une liste valablement déposée dans la circonscription. \*
 
 <sup>5</sup> Le cumul est interdit et le nom d'un candidat porté plus d'une fois sur le même bulletin ne compte que pour un seul suffrage nominatif.
 
@@ -1147,15 +1164,15 @@ Pour l'élection du Conseil d'Etat, ne peuvent être candidates que les personne
 
 ###### Art. 151 Validité des suffrages, suffrages complémentaires et blancs
 
-<sup>1</sup> Le citoyen dispose d'autant de suffrages qu'il y a de députés et de suppléants à élire dans le district.
+<sup>1</sup> Pour chaque élection, le citoyen dispose d'autant de suffrages qu'il y a de députés et de suppléants à élire dans le district. \*
 
 <sup>2</sup> Si un bulletin contient moins de noms de candidats que de membres à élire, les suffrages non exprimés nominativement sont considérés comme autant de suffrages complémentaires attribués à la liste dont le bulletin porte la dénomination ou le numéro d'ordre. Si le bulletin ne porte ni dénomination ni numéro d'ordre, ou s'il en porte plusieurs, les suffrages non exprimés sont appelés suffrages blancs.
 
 <sup>3</sup> Les noms qui ne figurent sur aucune liste n'entrent pas en ligne de compte. Les suffrages qui se sont portés sur eux comptent cependant comme suffrages complémentaires lorsque le bulletin de vote porte la dénomination d'une liste ou un numéro d'ordre et renferment au moins le nom d'un candidat valablement déposé.
 
-<sup>4</sup> Lorsqu'un bulletin porte plus de noms qu'il y a de membres à élire, le bureau électoral biffe ceux qui sont de trop en commençant par les noms inscrits au verso du bulletin. La radiation s'opère de bas en haut. Si le bulletin porte plusieurs colonnes parallèles, le bureau commence par biffer le dernier nom de la colonne de droite et continue en remontant cette colonne; s'il le faut, le bureau procède de la même façon pour les colonnes suivantes, de droite à gauche. Les noms inscrits sur le côté des colonnes perpendiculairement aux lignes et aux noms, sont biffés en premier lieu, en commençant également par la droite.
+<sup>4</sup> Lorsqu'un bulletin porte plus de noms qu'il y a de membres à élire, le bureau de dépouillement biffe ceux qui sont de trop en commençant par les noms inscrits au verso du bulletin. La radiation s'opère de bas en haut. Si le bulletin porte plusieurs colonnes parallèles, le bureau commence par biffer le dernier nom de la colonne de droite et continue en remontant cette colonne; s'il le faut, le bureau procède de la même façon pour les colonnes suivantes, de droite à gauche. Les noms inscrits sur le côté des colonnes perpendiculairement aux lignes et aux noms, sont biffés en premier lieu, en commençant également par la droite. \*
 
-<sup>5</sup> Les bulletins qui portent la dénomination d'une liste, mais ne contiennent aucun des noms des candidats présentés dans l'arrondissement électoral, sont des bulletins nuls. \*
+<sup>5</sup> Les bulletins qui portent la dénomination d'une liste, mais ne contiennent aucun des noms des candidats présentés dans la circonscription électorale, sont des bulletins nuls. \*
 
 ## 6.5 Décompte des suffrages et répartition des sièges
 
@@ -1163,36 +1180,43 @@ Pour l'élection du Conseil d'Etat, ne peuvent être candidates que les personne
 
 <sup>1</sup> Après la clôture du scrutin, le bureau de dépouillement communique les résultats à la Chancellerie d'Etat immédiatement, par téléphone ou par un autre moyen prescrit ou autorisé par le Conseil d'Etat.
 
-<sup>2</sup> Il transmet au bureau central de district les procès-verbaux et les formules de dépouillement remises par le département compétent. \*
+<sup>2</sup> Il transmet au bureau central les procès-verbaux et les formules de dépouillement remises par le département compétent. \*
 
-###### Art. 153 \* Bureau central de district
+###### Art. 153 \* Bureau central \*
 
-<sup>1</sup> Le préfet et les présidents de communes constituent le bureau central de district.
+<sup>1</sup> Le bureau central est constitué d'un préfet par arrondissement, du Chancelier d'Etat qui le préside ainsi que d'un Vice-Chancelier et d'un représentant du département compétent. \*
 
-<sup>2</sup> Le bureau se réunit au plus tard le lundi qui suit l'élection avant midi et procède à la récapitulation des résultats, à la répartition des sièges entre les listes. Il établit, de manière séparée, le procès-verbal de l'élection des députés et des députés-suppléants de son district.
+<sup>2</sup> Le bureau se réunit au plus tard le lundi qui suit l'élection avant midi et procède à la récapitulation des résultats, à la répartition des sièges entre les arrondissements et les circonscriptions. Il établit, de manière séparée, le procès-verbal de l'élection des députés et des députés-suppléants. \*
 
 ###### Art. 154 Quorum
 
-<sup>1</sup> Les listes qui n'ont pas atteint huit pour cent du total des suffrages de parti sont éliminées de la répartition. Les suffrages des listes éliminées sont toutefois comptés pour la détermination du quotient. \*
+<sup>1</sup> Le groupe de listes qui atteint huit pour cent dans au moins une circonscription participe à la première répartition des sièges. Les suffrages des listes éliminées ne sont pas comptés pour la détermination du quotient de répartition. \*
 
-###### Art. 155 \* Première répartition des sièges
+###### Art. 155 \* Première répartition par arrondissement \*
 
-<sup>1</sup> Le nombre total des suffrages de parti est divisé par le nombre, plus un, des sièges à attribuer. Le résultat ainsi obtenu est élevé au nombre entier immédiatement supérieur et celui-ci constitue alors le quotient.
+<sup>1</sup> Le total par district des suffrages de chaque liste est divisé par le nombre de sièges à attribuer au district et arrondi au nombre entier immédiatement supérieur ou inférieur. Le résultat fixe les suffrages pondérés de chaque liste par circonscription électorale. \*
 
-<sup>2</sup> Chaque liste ayant obtenu le quorum a droit à autant de députés et de suppléants que son nombre total de suffrages de parti contient de fois le quotient.
+<sup>2</sup> Les suffrages pondérés de chaque liste sont additionnés par groupe de listes. La somme ainsi obtenue est divisée par le quotient de répartition et arrondie au nombre entier immédiatement supérieur ou inférieur. Le résultat détermine le nombre de sièges de chaque groupe de listes pour l'arrondissement. \*
 
-###### Art. 156 \* Répartitions suivantes
+<sup>3</sup> Le département compétent fixe les quotients de répartition de manière à ce que tous les sièges soient attribués dans chaque arrondissement. \*
 
-<sup>1</sup> Les sièges restants sont attribués un par un selon la procédure suivante:
+<sup>4</sup> Dans les arrondissements constitués d'une seule circonscription, cette répartition est définitive. \*
 
-- a) on divise le nombre de suffrages de parti obtenu par chacune des listes par le nombre de sièges plus un qu'elle a déjà obtenus;
-- b) on attribue le premier des sièges restants à la liste qui obtient le plus fort quotient;
-- c) si plusieurs listes obtiennent ce plus fort quotient, le premier des sièges restants revient à la liste qui a obtenu le plus grand reste après la division prévue à l'article 155 alinéa 2;
-- d) si plusieurs listes ont obtenu ce plus grand reste, le premier des sièges restants revient à la liste qui a obtenu le plus grand nombre de suffrages de parti;
-- e) si plusieurs listes ont obtenu ce même plus grand nombre de suffrages de parti, le premier des sièges restants revient à la liste dont le candidat a obtenu le plus grand nombre de suffrages;
-- f) si, enfin, plusieurs candidats se trouvent dans cette situation, c'est le sort qui décide.
+###### Art. 156 \* Deuxième répartition par circonscription électorale \*
 
-<sup>2</sup> On répète l'opération jusqu'à ce que tous les sièges soient attribués.
+<sup>1</sup> Le nombre de suffrages de chaque liste est divisé par le diviseur de circonscription et le diviseur de groupe de listes, puis arrondi au nombre entier immédiatement supérieur ou inférieur. Le résultat détermine le nombre de sièges de chaque liste dans les districts. \*
+
+- a) \* …
+- b) \* …
+- c) \* …
+- d) \* …
+- e) \* …
+- f) \* …
+
+<sup>2</sup> Le département compétent fixe le diviseur de circonscription et le diviseur de groupe de listes de manière à ce qu'en procédant conformément à l'alinéa 1: \*
+
+- a) \* chaque district obtienne le nombre de sièges que le Conseil d'Etat lui a attribué et
+- b) \* chaque groupe de listes obtienne le nombre de sièges qui lui revient en fonction de la première répartition.
 
 ###### Art. 157 Désignation des élus
 
@@ -1200,13 +1224,13 @@ Pour l'élection du Conseil d'Etat, ne peuvent être candidates que les personne
 
 <sup>2</sup> En cas d'égalité de suffrages, c'est le sort qui décide.
 
-<sup>3</sup> S'il est attribué à une liste plus de sièges qu'elle ne contient de candidats, les sièges restants sont dévolus aux députés-suppléants dans l'ordre des suffrages obtenus, cas échéant par tirage au sort en cas d'égalité.
+<sup>3</sup> S'il est attribué à une liste de députés plus de sièges qu'elle ne contient de candidats, les sièges restants sont dévolus aux députés-suppléants dans l'ordre des suffrages obtenus, le cas échéant par tirage au sort en cas d'égalité. \*
 
-<sup>4</sup> S'il n'y a plus de députés-suppléants, les signataires de la liste concernée ont le droit de présenter, sur réquisition du Conseil d'Etat, une liste de candidatures. Celle-ci doit être approuvée par la majorité des signataires. La même procédure est applicable s'il est attribué à une liste de députés-suppléants plus de sièges qu'elle ne contient de candidats.
+<sup>4</sup> S'il n'y a plus de députés-suppléants, les signataires de la liste concernée ont le droit de présenter, sur réquisition du Conseil d'Etat, une liste de candidatures. Celle-ci doit être approuvée par la majorité des signataires. La même procédure est applicable s'il est attribué à une liste de députés-suppléants plus de sièges qu'elle ne contient de candidats. \*
 
 <sup>5</sup> Les personnes ainsi désignées sont tacitement élues.
 
-<sup>6</sup> Si les signataires de la liste des candidats ne font pas usage de leur droit, une élection complémentaire a lieu à la date fixée par le Conseil d'Etat. \*
+<sup>6</sup> Si les signataires de la liste des candidats ne font pas usage de leur droit, une élection complémentaire a lieu dans la circonscription concernée à la date fixée par le Conseil d'Etat. \*
 
 ## 6.6 Cas particuliers, vacance, démission et Constituante
 
@@ -1220,13 +1244,17 @@ Pour l'élection du Conseil d'Etat, ne peuvent être candidates que les personne
 
 <sup>4</sup> … \*
 
+<sup>4a</sup> Les voix attribuées à ces personnes ne sont pas prises en compte dans le calcul des suffrages utilisés pour la première répartition dans chaque arrondissement. \*
+
 ###### Art. 159 Dépôt d'une seule liste
 
 <sup>1</sup> S'il n'y a qu'une seule liste déposée, tous les candidats de cette liste sont élus sans scrutin.
 
-<sup>2</sup> Lorsque le nombre de candidats de cette liste est inférieur au nombre de sièges à repourvoir, une élection complémentaire, au système majoritaire, a lieu à la date prévue pour le scrutin ordinaire. Sont élues les personnes ayant obtenu le plus grand nombre de suffrages (majorité relative). En cas d'égalité de voix, c'est le sort qui décide.
+<sup>2</sup> Lorsque le nombre de candidats de cette liste est inférieur au nombre de sièges à repourvoir, une élection complémentaire, au système majoritaire sans dépôt de liste, a lieu à la date prévue pour le scrutin ordinaire. Sont élues les personnes ayant obtenu le plus grand nombre de suffrages (majorité relative). En cas d'égalité de voix, c'est le sort qui décide. \*
 
 <sup>3</sup> … \*
+
+<sup>3a</sup> Les voix et les sièges attribués ne sont pas pris en compte dans le calcul des suffrages utilisés pour la première répartition dans chaque arrondissement. \*
 
 ###### Art. 160 Vacance en cours de période
 
@@ -1234,15 +1262,15 @@ Pour l'élection du Conseil d'Etat, ne peuvent être candidates que les personne
 
 <sup>2</sup> En conséquence, le Conseil d'Etat proclame comme député le premier des viennent-ensuite de cette liste. En cas d'égalité de suffrages, le sort décide.
 
-<sup>3</sup> Si la liste à laquelle ce mandat a été attribué n'a pas de viennent-ensuite, le Conseil d'Etat proclame député le suppléant dans l'ordre des suffrages obtenus.
+<sup>3</sup> Si la liste à laquelle ce mandat a été attribué n'a pas de viennent-ensuite, le Conseil d'Etat proclame député le suppléant dans l'ordre des suffrages obtenus. \*
 
-<sup>4</sup> En cas de décès, d'inéligibilité ou de désistement, du premier des viennent ensuite ou du député-suppléant, celui qui vient immédiatement après est proclamé élu.
+<sup>4</sup> En cas de décès, d'inéligibilité ou de désistement, du premier des viennent ensuite ou du député-suppléant, celui qui vient immédiatement après est proclamé élu. \*
 
-<sup>5</sup> S'il n'y a pas de candidat supplémentaire ou de député-suppléant, l'article 157 alinéas 4 à 6 est applicable. Il n'est pas procédé à une élection complémentaire si le renouvellement du Grand Conseil intervient dans les douze mois. Il n'est pas organisé d'élection complémentaire pour remplacer un député-suppléant.
+<sup>5</sup> S'il n'y a pas de candidat supplémentaire ou de député-suppléant, l'article 157 alinéas 4 à 6 est applicable. Il n'est pas procédé à une élection complémentaire si le renouvellement du Grand Conseil intervient dans les douze mois. Il n'est pas organisé d'élection complémentaire pour remplacer un député-suppléant. \*
 
 ###### Art. 161 Démission
 
-<sup>1</sup> Les députés et les députés-suppléants qui démissionnent doivent en aviser, par écrit, le Conseil d'Etat, qui prend les mesures nécessaires à leur remplacement, conformément aux dispositions qui précèdent.
+<sup>1</sup> Les députés et les députés-suppléants qui démissionnent doivent en aviser, par écrit, le Conseil d'Etat, qui prend les mesures nécessaires à leur remplacement, conformément aux dispositions qui précèdent. \*
 
 <sup>2</sup> Le Conseil d'Etat pourvoit d'office au remplacement de député considéré comme démissionnaire au sens de l'article 10 de la loi sur l'organisation des Conseils et les rapports entre les pouvoirs.
 
@@ -1278,7 +1306,7 @@ Pour l'élection du Conseil d'Etat, ne peuvent être candidates que les personne
 
 <sup>2</sup> Cette assemblée est convoquée à cet effet, lorsque le cinquième au moins des citoyens en fait la demande par écrit. Dans les communes de plus de 5'000 habitants, le dixième des citoyens est exigé.
 
-<sup>3</sup> Cette demande est présentée au conseil municipal, dans l'année de renouvellement des autorités municipales, mais au plus tard le 1<sup>er</sup> mai de l'année électorale. Si la demande est reconnue régulière, elle est soumise au corps électoral au plus tard le 30 juin. \*
+<sup>3</sup> Cette demande est présentée au Conseil municipal, dans l'année de renouvellement des autorités municipales, mais au plus tard le 1er mai de l'année électorale. Si la demande est reconnue régulière, elle est soumise au corps électoral au plus tard le 30 juin (vote à l'urne). \*
 
 <sup>4</sup> La convocation du corps électoral est annoncée en la forme ordinaire par une publication faite au moins 20 jours à l'avance.
 
@@ -1318,7 +1346,7 @@ Pour l'élection du Conseil d'Etat, ne peuvent être candidates que les personne
 
 <sup>2</sup> La demande des citoyens doit être présentée, par écrit, au président de la commune au cours de l'année de renouvellement des autorités municipales, mais au plus tard le 1<sup>er</sup> mai de l'année électorale. La demande des conseils doit intervenir dans ce même délai. \*
 
-<sup>3</sup> Si les demandes sont reconnues régulières, elles sont soumises au corps électoral au plus tard le 30 juin. \*
+<sup>3</sup> Si les demandes sont reconnues régulières, elles sont soumises au corps électoral au plus tard le 30 juin (vote à l'urne). \*
 
 <sup>4</sup> La convocation des citoyens est annoncée en la forme ordinaire par une publication faite au moins 20 jours à l'avance.
 
@@ -1368,7 +1396,7 @@ Pour l'élection du Conseil d'Etat, ne peuvent être candidates que les personne
 
 <sup>1</sup> Le juge et le vice-juge de la commune municipale, élus chaque quatre ans, entrent en fonction le premier jour de l'année qui suit leur élection. \*
 
-<sup>2</sup> L'élection du juge et du vice-juge a lieu selon le système majoritaire (art. 199 à 205) avec dépôt de listes obligatoire.
+<sup>2</sup> L'élection du juge et du vice-juge a lieu selon le système majoritaire (art. 199 à 205) avec dépôt de listes obligatoire. \*
 
 ###### Art. 179 Eligibilité
 
@@ -1382,7 +1410,7 @@ Pour l'élection du Conseil d'Etat, ne peuvent être candidates que les personne
 
 ###### Art. 181 Constitution de cercles intercommunaux
 
-<sup>1</sup> Deux ou plusieurs communes peuvent, par une convention acceptée par le législatif communal et homologuée par le Conseil d'Etat, créer un cercle judiciaire intercommunal au sens de l'article 62 de la Constitution cantonale. La décision du législatif communal doit intervenir au plus tard deux mois avant les élections.
+<sup>1</sup> Deux ou plusieurs communes peuvent, par une convention acceptée par le législatif communal et homologuée par le Conseil d'Etat, créer un cercle judiciaire intercommunal au sens de l'article 62 de la Constitution cantonale. La décision du législatif communal doit intervenir au plus tard le 30 juin de l'année électorale. \*
 
 <sup>2</sup> Dans ce cas, le cercle constitue une unique circonscription électorale pour l'élection d'un seul juge et d'un seul vice-juge.
 
@@ -1402,13 +1430,13 @@ Pour l'élection du Conseil d'Etat, ne peuvent être candidates que les personne
 
 <sup>1</sup> Dans les communes qui ont institué un conseil bourgeoisial séparé, celui-ci se compose de trois membres au moins et de neuf au plus.
 
-<sup>2</sup> Le nombre des membres du conseil bourgeoisial doit toujours être impair.
+<sup>2</sup> Le nombre des membres du conseil bourgeoisial doit toujours être impair. \*
 
 ###### Art. 184 Institution d'un conseil bourgeoisial séparé
 
 <sup>1</sup> Dans l'année de renouvellement des autorités communales, mais au plus tard le 1er mai de l'année électorale, le cinquième des citoyens habiles à voter en matière bourgeoisiale (art. 13 al. 1 let. b) peut déposer, au greffe municipal, une requête demandant la création d'un conseil bourgeoisial séparé. La demande doit mentionner le nombre de conseillers bourgeoisiaux souhaité. \*
 
-<sup>2</sup> La votation a lieu au plus tard le 30 juin de cette même année et la majorité des votants décide si elle veut nommer un conseil bourgeoisial séparé. \*
+<sup>2</sup> La votation a lieu au plus tard le 30 juin de cette même année et la majorité des votants décide si elle veut nommer un conseil bourgeoisial séparé (vote à l'urne). \*
 
 <sup>3</sup> La séparation des deux conseils une fois acquise est maintenue jusqu'à décision contraire des citoyens bourgeois. La procédure des alinéas 1 et 2 est applicable.
 
@@ -1416,11 +1444,11 @@ Pour l'élection du Conseil d'Etat, ne peuvent être candidates que les personne
 
 ###### Art. 185 Changement du nombre de conseillers
 
-<sup>1</sup> Toute demande de changement dans le nombre des membres du conseil bourgeoisial peut être faite par le cinquième des citoyens habiles à voter en matière bourgeoisiale (art. 13 al. 1 let. b) ou par le conseil bourgeoisial lui-même. La demande doit préciser le nombre souhaité de membres du conseil bourgeoisial.
+<sup>1</sup> Toute demande de changement dans le nombre des membres du conseil bourgeoisial peut être faite par le cinquième des citoyens habiles à voter en matière bourgeoisiale (art. 13 al. 1 let. b) ou par le conseil bourgeoisial lui-même. La demande doit préciser le nombre souhaité de membres du conseil bourgeoisial. \*
 
-<sup>2</sup> La demande des citoyens doit être présentée par écrit, au président de la bourgeoisie au cours de l'année de renouvellement des autorités bourgeoisiales, mais au plus tard le 1<sup>er</sup> mai de l'année électorale. La demande du conseil bourgeoisial doit intervenir dans ce même délai. \*
+<sup>2</sup> La demande des citoyens doit être présentée par écrit, au président de la bourgeoisie au cours de l'année de renouvellement des autorités bourgeoisiales, mais au plus tard le 1er mai de l'année électorale. La demande du Conseil bourgeoisial doit intervenir dans ce même délai. \*
 
-<sup>3</sup> Si les demandes sont reconnues régulières, elles sont soumises à l'approbation des citoyens bourgeois au plus tard le 30 juin de cette même année. \*
+<sup>3</sup> Si les demandes sont reconnues régulières, elles sont soumises à l'approbation des citoyens bourgeois au plus tard le 30 juin de cette même année (vote à l'urne). \*
 
 <sup>4</sup> La convocation des citoyens bourgeois est annoncée en la forme ordinaire par une publication faite au moins 20 jours à l'avance.
 
@@ -1470,25 +1498,23 @@ Pour l'élection du Conseil d'Etat, ne peuvent être candidates que les personne
 
 ###### Art. 193 Renvoi
 
-<sup>1</sup> Les dispositions régissant l'élection du Grand Conseil selon le système de la représentation proportionnelle s'appliquent par analogie à l'élection du conseil général et des conseils communaux, dans les communes où ces élections se déroulent selon le système proportionnel.
+<sup>1</sup> Les dispositions régissant l'élection du Grand Conseil s'appliquent par analogie à l'élection du conseil général et des conseils communaux, dans les communes où ces élections se déroulent selon le système proportionnel. \*
 
-<sup>2</sup> En particulier sont applicables les dispositions régissant les signataires et les mandataires de listes (art. 142), les signatures multiples et leur retrait (art. 143 et 144), le retrait de liste (art. 145), l'interdiction de l'apparentement (art. 149), l'expression du vote (art. 150), la validité des suffrages (art. 151), le quorum (art. 154), la répartition des sièges (art. 155 et 156), l'absence de liste déposée (art. 158) et le dépôt d'une seule liste (art. 159).
+<sup>2</sup> En particulier sont applicables les dispositions régissant l'acceptation de candidature (art. 139), les signataires et les mandataires de listes (art. 142), les signatures multiples et leur retrait (art. 143 et 144), le retrait de liste (art. 145), l'interdiction de l'apparentement (art. 149), l'expression du vote (art. 150), la validité des suffrages (art. 151), l'absence de liste déposée (art. 158 al. 1 à 3) et le dépôt d'une seule liste (art. 159 al. 1 et 2). \*
 
 <sup>3</sup> Demeurent réservées les dispositions spéciales du présent chapitre.
 
 ###### Art. 194 Dépôt des listes
 
-<sup>1</sup> Les listes formées par les partis ou les groupements politiques doivent être déposées, sous pli fermé et contre reçu, au greffe du conseil concerné, au plus tard le quatrième lundi qui précède l'ouverture du scrutin jusqu'à 18 heures. La remise des listes par voie postale ou par d'autres moyens (fax ou informatique) n'est pas autorisée.
+<sup>1</sup> Les listes formées par les partis ou les groupements politiques doivent être déposées, contre reçu, au greffe du conseil concerné, au plus tard le septième lundi qui précède l'ouverture du scrutin jusqu'à 12 heures. La remise des listes par voie postale ou par d'autres moyens (fax ou informatique) n'est pas autorisée. \*
 
-<sup>2</sup> Ces plis sont transmis, non ouverts, au conseil concerné réuni en séance, au plus tard le lendemain. Les listes de candidats deviennent alors publiques et peuvent être consultées auprès du greffe communal intéressé.
+<sup>2</sup> Ces plis sont transmis au conseil concerné réuni en séance, au plus tard le lendemain. Les listes de candidats et de signataires deviennent alors publiques et peuvent être consultées auprès du greffe communal intéressé. \*
 
 <sup>3</sup> Le dépôt de la liste est signé par dix citoyens au moins, domiciliés dans la commune, au nom du parti ou du groupement politique, dans les communes de plus de 1'000 citoyens, et par cinq citoyens au moins dans les communes de 1'000 citoyens et moins. En l'absence d'indication, le premier signataire est considéré comme mandataire du parti.
 
 <sup>4</sup> Chaque parti politique peut porter dans la liste un nombre de candidats égal au nombre de sièges à repourvoir; les candidats désignés en surplus, à la fin de la liste, sont retranchés d'office.
 
-###### Art. 195 Candidatures forcées
-
-<sup>1</sup> Un citoyen ne peut être contraint de figurer sur une liste d'un parti politique. Sur sa demande, il est rayé d'office de la liste.
+###### Art. 195 \* …
 
 ###### Art. 196 Candidatures multiples
 
@@ -1502,15 +1528,50 @@ Pour l'élection du Conseil d'Etat, ne peuvent être candidates que les personne
 
 <sup>2</sup> Le conseil concerné examine chaque liste de présentation, biffe les personnes inéligibles, exige de compléter la liste des signatures si besoin est, fait remplacer les personnes officiellement éliminées, fait compléter ou rectifier la désignation des candidats ou modifier le nom de la liste, afin que celle-ci ne puisse être confondue avec les listes des autres partis ou groupements politiques.
 
-<sup>3</sup> Ces modifications doivent être opérées jusqu'au quatrième jeudi qui précède l'élection, à 18 heures.
+<sup>3</sup> Ces modifications doivent être opérées jusqu'au septième jeudi qui précède l'élection, à 12 heures. \*
 
 <sup>4</sup> En cas de contestation au sujet de la propriété de la dénomination ou de l'en-tête de liste, le Conseil d'Etat tranche sur la base du préavis de l'instance supérieure du parti politique intéressé.
 
 ###### Art. 198 Affichage
 
-<sup>1</sup> Le président du conseil concerné fait afficher au pilier public les listes des candidats déposées en temps utile, le troisième lundi qui précède l'élection.
+<sup>1</sup> Le président du conseil concerné fait afficher au pilier public les listes des candidats déposées en temps utile, le sixième lundi qui précède l'élection. \*
 
 <sup>2</sup> Ces listes doivent porter en tête un numéro d'ordre, établi selon le rang de leur présentation.
+
+###### Art. 198a \* Quorum
+
+<sup>1</sup> Les listes qui n'ont pas atteint huit pour cent du total des suffrages de parti sont éliminées de la répartition. Les suffrages des listes éliminées sont toutefois comptés pour la détermination du quotient.
+
+###### Art. 198b \* Première répartition des sièges
+
+<sup>1</sup> Le nombre total des suffrages de parti est divisé par le nombre, plus un, des sièges à attribuer. Le résultat ainsi obtenu est élevé au nombre entier immédiatement supérieur et celui-ci constitue alors le quotient.
+
+<sup>2</sup> Chaque liste ayant obtenu le quorum a droit à autant d'élus que son nombre total de suffrages de parti contient de fois le quotient.
+
+###### Art. 198c \* Répartitions suivantes
+
+<sup>1</sup> Les sièges restants sont attribués un par un selon la procédure suivante:
+
+- a) on divise le nombre de suffrages de parti obtenu par chacune des listes par le nombre de sièges plus un qu'elle a déjà obtenus;
+- b) on attribue le premier des sièges restants à la liste qui obtient le plus fort quotient;
+- c) si plusieurs listes obtiennent ce plus fort quotient, le premier des sièges restants revient à la liste qui a obtenu le plus grand reste après la division prévue à l'article 198b alinéa 2;
+- d) si plusieurs listes ont obtenu ce plus grand reste, le premier des sièges restants revient à la liste qui a obtenu le plus grand nombre de suffrages de parti;
+- e) si plusieurs listes ont obtenu ce même plus grand nombre de suffrages de parti, le premier des sièges restants revient à la liste dont le candidat a obtenu le plus grand nombre de suffrages;
+- f) si, enfin, plusieurs candidats se trouvent dans cette situation, c'est le sort qui décide.
+
+<sup>2</sup> On répète l'opération jusqu'à ce que tous les sièges soient attribués.
+
+###### Art. 198d \* Désignation des élus
+
+<sup>1</sup> Sont proclamés élus, jusqu'à concurrence des sièges obtenus, les candidats de chaque liste qui ont obtenu le plus grand nombre de voix.
+
+<sup>2</sup> En cas d'égalité de suffrages, c'est le sort qui décide.
+
+<sup>3</sup> S'il est attribué à une liste plus de sièges qu'elle ne contient de candidats, les signataires de la liste concernée ont le droit de présenter une liste de candidatures. Celle-ci doit être approuvée par la majorité des signataires.
+
+<sup>4</sup> Les personnes ainsi désignées sont tacitement élues.
+
+<sup>5</sup> Si les signataires de la liste des candidats ne font pas usage de leur droit, une élection complémentaire a lieu à la date fixée par le conseil communal.
 
 ### 7.3.2 Système majoritaire
 
@@ -1530,7 +1591,7 @@ Pour l'élection du Conseil d'Etat, ne peuvent être candidates que les personne
 
 <sup>2</sup> Au premier tour, les listes des candidats, avec ou sans dénomination, doivent être déposées au greffe communal: \*
 
-- a) \* pour le conseil communal, le juge et le vice-juge, au plus tard le quatrième lundi qui précède l'ouverture du scrutin jusqu'à 18 heures;
+- a) \* pour le conseil communal, le juge et le vice-juge, au plus tard le septième lundi qui précède l'ouverture du scrutin jusqu'à 12 heures;
 - b) \* pour le président et le vice-président, le mardi qui suit l'élection du conseil communal à 12 heures au plus tard.
 
 Les listes déposées doivent être signées préalablement par les candidats et affichées au pilier public au plus tard le lendemain.
@@ -1557,7 +1618,7 @@ Les listes déposées doivent être signées préalablement par les candidats et
 
 ###### Art. 203 Epuration des votes
 
-<sup>1</sup> Si un bulletin porte plus de noms qu'il y a de candidats à élire, le bureau électoral biffe ceux qui sont de trop en commençant par les noms inscrits au verso du bulletin. La radiation s'opère de bas en haut.
+<sup>1</sup> Si un bulletin porte plus de noms qu'il y a de candidats à élire, le bureau de dépouillement biffe ceux qui sont de trop en commençant par les noms inscrits au verso du bulletin. La radiation s'opère de bas en haut. \*
 
 <sup>2</sup> Lorsque les bulletins portent plusieurs colonnes parallèles, le bureau commence par biffer le dernier de la colonne de droite et continue en remontant cette colonne; s'il le faut, le bureau procède de la même façon pour les colonnes suivantes, de droite à gauche. Les noms inscrits sur le côté des colonnes perpendiculairement aux lignes et aux noms, sont biffés en premier lieu, en commençant également par la droite.
 
@@ -1577,7 +1638,7 @@ Les listes déposées doivent être signées préalablement par les candidats et
 
 ### 7.3.3 Changement de système électoral
 
-###### Art. 206 Demande du système proportionnel
+###### Art. 206 Changement de système \*
 
 <sup>1</sup> Dans les communes de moins de 1'500 habitants, respectivement bourgeois domiciliés, un cinquième des citoyens peut demander un changement du système d'élection. \*
 
@@ -1609,7 +1670,7 @@ Les listes déposées doivent être signées préalablement par les candidats et
 
 ###### Art. 210 Elections de remplacement en système majoritaire
 
-<sup>1</sup> Les élections de remplacement, en système majoritaire, sont précédées d'un dépôt de liste obligatoire de candidature au greffe communal, au plus tard le deuxième mardi qui précède l'élection à 18 heures.
+<sup>1</sup> Les élections de remplacement, en système majoritaire, sont précédées d'un dépôt de liste obligatoire de candidature au greffe communal, au plus tard le deuxième mardi qui précède l'élection à 12 heures. \*
 
 <sup>2</sup> Pour le surplus, les dispositions régissant l'élection au système majoritaire sont applicables.
 
@@ -1677,7 +1738,7 @@ Les listes déposées doivent être signées préalablement par les candidats et
 
 ###### Art. 221 Sanctions disciplinaires
 
-<sup>1</sup> Le Conseil d'Etat peut infliger une amende jusqu'à 5'000 francs au maximum aux membres des autorités communales, aux fonctionnaires et employés communaux ainsi qu'aux membres des bureaux électoraux qui violent les devoirs de fonction que leur imposent la présente loi et ses dispositions d'application, soit intentionnellement, soit par négligence grave.
+<sup>1</sup> Le Conseil d'Etat peut infliger une amende jusqu'à 5'000 francs au maximum aux membres des autorités communales, aux fonctionnaires et employés communaux ainsi qu'aux membres des bureaux électoraux et de dépouillement qui violent les devoirs de fonction que leur imposent la présente loi et ses dispositions d'application, soit intentionnellement, soit par négligence grave. \*
 
 <sup>2</sup> Les procédures pénales administratives sont régies par la loi sur la procédure et juridiction administrative ainsi que par les dispositions du code de procédure pénale.
 
@@ -1803,96 +1864,356 @@ RCV BO/Abl. 29/2004, 52/2004
 | 09.03.2016 | 09.04.2017 | Art. 158 al. 4 | abrogé | BO/Abl. 15/2016 |
 | 09.03.2016 | 08.04.2016 | Art. 159 al. 3 | introduit | BO/Abl. 15/2016 |
 | 09.03.2016 | 09.04.2017 | Art. 159 al. 3 | abrogé | BO/Abl. 15/2016 |
+| 14.12.2017 | 01.07.2018 | Art. 11 al. 1, a) | modifié | BO/Abl. 3/2018, 24/2018 |
+| 14.12.2017 | 01.07.2018 | Art. 14 al. 1 | modifié | BO/Abl. 3/2018, 24/2018 |
+| 14.12.2017 | 01.07.2018 | Art. 14 al. 2 | modifié | BO/Abl. 3/2018, 24/2018 |
+| 14.12.2017 | 01.07.2018 | Art. 16 al. 3, a) | modifié | BO/Abl. 3/2018, 24/2018 |
+| 14.12.2017 | 01.07.2018 | Art. 18 al. 3 | modifié | BO/Abl. 3/2018, 24/2018 |
+| 14.12.2017 | 01.07.2018 | Art. 19 al. 2 | modifié | BO/Abl. 3/2018, 24/2018 |
+| 14.12.2017 | 01.07.2018 | Art. 22 al. 1 | modifié | BO/Abl. 3/2018, 24/2018 |
+| 14.12.2017 | 01.07.2018 | Art. 24 al. 3 | introduit | BO/Abl. 3/2018, 24/2018 |
+| 14.12.2017 | 01.07.2018 | Art. 26 | titre modifié | BO/Abl. 3/2018, 24/2018 |
+| 14.12.2017 | 01.07.2018 | Art. 26 al. 2 | modifié | BO/Abl. 3/2018, 24/2018 |
+| 14.12.2017 | 01.07.2018 | Art. 26 al. 4 | modifié | BO/Abl. 3/2018, 24/2018 |
+| 14.12.2017 | 01.07.2018 | Art. 32 al. 1 | modifié | BO/Abl. 3/2018, 24/2018 |
+| 14.12.2017 | 01.07.2018 | Art. 32 al. 2 | abrogé | BO/Abl. 3/2018, 24/2018 |
+| 14.12.2017 | 01.07.2018 | Art. 33 al. 1 | modifié | BO/Abl. 3/2018, 24/2018 |
+| 14.12.2017 | 01.07.2018 | Art. 33 al. 2 | modifié | BO/Abl. 3/2018, 24/2018 |
+| 14.12.2017 | 01.07.2018 | Art. 34 al. 1 | modifié | BO/Abl. 3/2018, 24/2018 |
+| 14.12.2017 | 01.07.2018 | Art. 37 al. 1 | modifié | BO/Abl. 3/2018, 24/2018 |
+| 14.12.2017 | 01.07.2018 | Art. 55 al. 2 | modifié | BO/Abl. 3/2018, 24/2018 |
+| 14.12.2017 | 01.07.2018 | Art. 56 al. 2 | modifié | BO/Abl. 3/2018, 24/2018 |
+| 14.12.2017 | 01.07.2018 | Art. 59 al. 2 | modifié | BO/Abl. 3/2018, 24/2018 |
+| 14.12.2017 | 01.07.2018 | Art. 70 al. 1 | modifié | BO/Abl. 3/2018, 24/2018 |
+| 14.12.2017 | 01.07.2018 | Art. 70 al. 4 | modifié | BO/Abl. 3/2018, 24/2018 |
+| 14.12.2017 | 01.07.2018 | Art. 72 | titre modifié | BO/Abl. 3/2018, 24/2018 |
+| 14.12.2017 | 01.07.2018 | Art. 72 al. 1 | modifié | BO/Abl. 3/2018, 24/2018 |
+| 14.12.2017 | 01.07.2018 | Art. 72 al. 1<sup>bis</sup> | introduit | BO/Abl. 3/2018, 24/2018 |
+| 14.12.2017 | 01.07.2018 | Art. 72 al. 3 | modifié | BO/Abl. 3/2018, 24/2018 |
+| 14.12.2017 | 01.07.2018 | Art. 73 al. 1 | modifié | BO/Abl. 3/2018, 24/2018 |
+| 14.12.2017 | 01.07.2018 | Art. 73 al. 3 | modifié | BO/Abl. 3/2018, 24/2018 |
+| 14.12.2017 | 01.07.2018 | Art. 77 al. 1, g) | modifié | BO/Abl. 3/2018, 24/2018 |
+| 14.12.2017 | 01.07.2018 | Art. 77 al. 1, j) | abrogé | BO/Abl. 3/2018, 24/2018 |
+| 14.12.2017 | 01.07.2018 | Art. 77 al. 3 | modifié | BO/Abl. 3/2018, 24/2018 |
+| 14.12.2017 | 01.07.2018 | Art. 80 al. 2 | modifié | BO/Abl. 3/2018, 24/2018 |
+| 14.12.2017 | 01.07.2018 | Art. 98 al. 1 | modifié | BO/Abl. 3/2018, 24/2018 |
+| 14.12.2017 | 01.07.2018 | Art. 100 al. 1 | modifié | BO/Abl. 3/2018, 24/2018 |
+| 14.12.2017 | 01.07.2018 | Art. 117 al. 1 | modifié | BO/Abl. 3/2018, 24/2018 |
+| 14.12.2017 | 01.07.2018 | Art. 118 al. 1 | modifié | BO/Abl. 3/2018, 24/2018 |
+| 14.12.2017 | 01.07.2018 | Art. 118 al. 4 | modifié | BO/Abl. 3/2018, 24/2018 |
+| 14.12.2017 | 01.07.2018 | Art. 122 al. 4 | modifié | BO/Abl. 3/2018, 24/2018 |
+| 14.12.2017 | 01.07.2018 | Art. 125 al. 2 | modifié | BO/Abl. 3/2018, 24/2018 |
+| 14.12.2017 | 01.07.2018 | Art. 126 al. 1 | modifié | BO/Abl. 3/2018, 24/2018 |
+| 14.12.2017 | 01.07.2018 | Art. 127 al. 2 | modifié | BO/Abl. 3/2018, 24/2018 |
+| 14.12.2017 | 01.07.2018 | Art. 127 al. 2, b) | modifié | BO/Abl. 3/2018, 24/2018 |
+| 14.12.2017 | 01.07.2018 | Art. 130 al. 2 | modifié | BO/Abl. 3/2018, 24/2018 |
+| 14.12.2017 | 01.07.2018 | Art. 133 al. 1 | modifié | BO/Abl. 3/2018, 24/2018 |
+| 14.12.2017 | 01.07.2018 | Art. 135 al. 2 | modifié | BO/Abl. 3/2018, 24/2018 |
+| 14.12.2017 | 01.07.2018 | Art. 136 | titre modifié | BO/Abl. 3/2018, 24/2018 |
+| 14.12.2017 | 01.07.2018 | Art. 136 al. 1 | modifié | BO/Abl. 3/2018, 24/2018 |
+| 14.12.2017 | 01.07.2018 | Art. 136 al. 2 | modifié | BO/Abl. 3/2018, 24/2018 |
+| 14.12.2017 | 01.07.2018 | Art. 136 al. 3 | modifié | BO/Abl. 3/2018, 24/2018 |
+| 14.12.2017 | 01.07.2018 | Art. 136a | titre modifié | BO/Abl. 3/2018, 24/2018 |
+| 14.12.2017 | 01.07.2018 | Art. 136a al. 1 | introduit | BO/Abl. 3/2018, 24/2018 |
+| 14.12.2017 | 01.07.2018 | Art. 136a al. 2 | introduit | BO/Abl. 3/2018, 24/2018 |
+| 14.12.2017 | 01.07.2018 | Art. 137 | titre modifié | BO/Abl. 3/2018, 24/2018 |
+| 14.12.2017 | 01.07.2018 | Art. 137 al. 1 | modifié | BO/Abl. 3/2018, 24/2018 |
+| 14.12.2017 | 01.07.2018 | Art. 137 al. 2 | modifié | BO/Abl. 3/2018, 24/2018 |
+| 14.12.2017 | 01.07.2018 | Titre 6.3 | modifié | BO/Abl. 3/2018, 24/2018 |
+| 14.12.2017 | 01.07.2018 | Art. 138 al. 1 | modifié | BO/Abl. 3/2018, 24/2018 |
+| 14.12.2017 | 01.07.2018 | Art. 138a | titre modifié | BO/Abl. 3/2018, 24/2018 |
+| 14.12.2017 | 01.07.2018 | Art. 138a al. 1 | introduit | BO/Abl. 3/2018, 24/2018 |
+| 14.12.2017 | 01.07.2018 | Art. 140 al. 1 | modifié | BO/Abl. 3/2018, 24/2018 |
+| 14.12.2017 | 01.07.2018 | Art. 140 al. 2 | modifié | BO/Abl. 3/2018, 24/2018 |
+| 14.12.2017 | 01.07.2018 | Art. 142 al. 1 | modifié | BO/Abl. 3/2018, 24/2018 |
+| 14.12.2017 | 01.07.2018 | Art. 147 al. 4 | modifié | BO/Abl. 3/2018, 24/2018 |
+| 14.12.2017 | 01.07.2018 | Art. 147 al. 5 | modifié | BO/Abl. 3/2018, 24/2018 |
+| 14.12.2017 | 01.07.2018 | Art. 148 al. 1 | modifié | BO/Abl. 3/2018, 24/2018 |
+| 14.12.2017 | 01.07.2018 | Art. 148 al. 2 | modifié | BO/Abl. 3/2018, 24/2018 |
+| 14.12.2017 | 01.07.2018 | Art. 148 al. 3 | modifié | BO/Abl. 3/2018, 24/2018 |
+| 14.12.2017 | 01.07.2018 | Art. 148 al. 4 | abrogé | BO/Abl. 3/2018, 24/2018 |
+| 14.12.2017 | 01.07.2018 | Art. 150 al. 4 | modifié | BO/Abl. 3/2018, 24/2018 |
+| 14.12.2017 | 01.07.2018 | Art. 151 al. 1 | modifié | BO/Abl. 3/2018, 24/2018 |
+| 14.12.2017 | 01.07.2018 | Art. 151 al. 4 | modifié | BO/Abl. 3/2018, 24/2018 |
+| 14.12.2017 | 01.07.2018 | Art. 151 al. 5 | modifié | BO/Abl. 3/2018, 24/2018 |
+| 14.12.2017 | 01.07.2018 | Art. 152 al. 2 | modifié | BO/Abl. 3/2018, 24/2018 |
+| 14.12.2017 | 01.07.2018 | Art. 153 | titre modifié | BO/Abl. 3/2018, 24/2018 |
+| 14.12.2017 | 01.07.2018 | Art. 153 al. 1 | modifié | BO/Abl. 3/2018, 24/2018 |
+| 14.12.2017 | 01.07.2018 | Art. 153 al. 2 | modifié | BO/Abl. 3/2018, 24/2018 |
+| 14.12.2017 | 01.07.2018 | Art. 154 al. 1 | modifié | BO/Abl. 3/2018, 24/2018 |
+| 14.12.2017 | 01.07.2018 | Art. 155 | titre modifié | BO/Abl. 3/2018, 24/2018 |
+| 14.12.2017 | 01.07.2018 | Art. 155 al. 1 | modifié | BO/Abl. 3/2018, 24/2018 |
+| 14.12.2017 | 01.07.2018 | Art. 155 al. 2 | modifié | BO/Abl. 3/2018, 24/2018 |
+| 14.12.2017 | 01.07.2018 | Art. 155 al. 3 | introduit | BO/Abl. 3/2018, 24/2018 |
+| 14.12.2017 | 01.07.2018 | Art. 155 al. 4 | introduit | BO/Abl. 3/2018, 24/2018 |
+| 14.12.2017 | 01.07.2018 | Art. 156 | titre modifié | BO/Abl. 3/2018, 24/2018 |
+| 14.12.2017 | 01.07.2018 | Art. 156 al. 1 | modifié | BO/Abl. 3/2018, 24/2018 |
+| 14.12.2017 | 01.07.2018 | Art. 156 al. 1, a) | abrogé | BO/Abl. 3/2018, 24/2018 |
+| 14.12.2017 | 01.07.2018 | Art. 156 al. 1, b) | abrogé | BO/Abl. 3/2018, 24/2018 |
+| 14.12.2017 | 01.07.2018 | Art. 156 al. 1, c) | abrogé | BO/Abl. 3/2018, 24/2018 |
+| 14.12.2017 | 01.07.2018 | Art. 156 al. 1, d) | abrogé | BO/Abl. 3/2018, 24/2018 |
+| 14.12.2017 | 01.07.2018 | Art. 156 al. 1, e) | abrogé | BO/Abl. 3/2018, 24/2018 |
+| 14.12.2017 | 01.07.2018 | Art. 156 al. 1, f) | abrogé | BO/Abl. 3/2018, 24/2018 |
+| 14.12.2017 | 01.07.2018 | Art. 156 al. 2 | modifié | BO/Abl. 3/2018, 24/2018 |
+| 14.12.2017 | 01.07.2018 | Art. 156 al. 2, a) | introduit | BO/Abl. 3/2018, 24/2018 |
+| 14.12.2017 | 01.07.2018 | Art. 156 al. 2, b) | introduit | BO/Abl. 3/2018, 24/2018 |
+| 14.12.2017 | 01.07.2018 | Art. 157 al. 3 | modifié | BO/Abl. 3/2018, 24/2018 |
+| 14.12.2017 | 01.07.2018 | Art. 157 al. 4 | modifié | BO/Abl. 3/2018, 24/2018 |
+| 14.12.2017 | 01.07.2018 | Art. 157 al. 6 | modifié | BO/Abl. 3/2018, 24/2018 |
+| 14.12.2017 | 01.07.2018 | Art. 158 al. 4a | introduit | BO/Abl. 3/2018, 24/2018 |
+| 14.12.2017 | 01.07.2018 | Art. 159 al. 2 | modifié | BO/Abl. 3/2018, 24/2018 |
+| 14.12.2017 | 01.07.2018 | Art. 159 al. 3a | introduit | BO/Abl. 3/2018, 24/2018 |
+| 14.12.2017 | 01.07.2018 | Art. 160 al. 3 | modifié | BO/Abl. 3/2018, 24/2018 |
+| 14.12.2017 | 01.07.2018 | Art. 160 al. 4 | modifié | BO/Abl. 3/2018, 24/2018 |
+| 14.12.2017 | 01.07.2018 | Art. 160 al. 5 | modifié | BO/Abl. 3/2018, 24/2018 |
+| 14.12.2017 | 01.07.2018 | Art. 161 al. 1 | modifié | BO/Abl. 3/2018, 24/2018 |
+| 14.12.2017 | 01.07.2018 | Art. 165 al. 3 | modifié | BO/Abl. 3/2018, 24/2018 |
+| 14.12.2017 | 01.07.2018 | Art. 170 al. 3 | modifié | BO/Abl. 3/2018, 24/2018 |
+| 14.12.2017 | 01.07.2018 | Art. 178 al. 2 | modifié | BO/Abl. 3/2018, 24/2018 |
+| 14.12.2017 | 01.07.2018 | Art. 181 al. 1 | modifié | BO/Abl. 3/2018, 24/2018 |
+| 14.12.2017 | 01.07.2018 | Art. 183 al. 2 | modifié | BO/Abl. 3/2018, 24/2018 |
+| 14.12.2017 | 01.07.2018 | Art. 184 al. 2 | modifié | BO/Abl. 3/2018, 24/2018 |
+| 14.12.2017 | 01.07.2018 | Art. 185 al. 1 | modifié | BO/Abl. 3/2018, 24/2018 |
+| 14.12.2017 | 01.07.2018 | Art. 185 al. 2 | modifié | BO/Abl. 3/2018, 24/2018 |
+| 14.12.2017 | 01.07.2018 | Art. 185 al. 3 | modifié | BO/Abl. 3/2018, 24/2018 |
+| 14.12.2017 | 01.07.2018 | Art. 193 al. 1 | modifié | BO/Abl. 3/2018, 24/2018 |
+| 14.12.2017 | 01.07.2018 | Art. 193 al. 2 | modifié | BO/Abl. 3/2018, 24/2018 |
+| 14.12.2017 | 01.07.2018 | Art. 194 al. 1 | modifié | BO/Abl. 3/2018, 24/2018 |
+| 14.12.2017 | 01.07.2018 | Art. 194 al. 2 | modifié | BO/Abl. 3/2018, 24/2018 |
+| 14.12.2017 | 01.07.2018 | Art. 195 | abrogé | BO/Abl. 3/2018, 24/2018 |
+| 14.12.2017 | 01.07.2018 | Art. 197 al. 3 | modifié | BO/Abl. 3/2018, 24/2018 |
+| 14.12.2017 | 01.07.2018 | Art. 198 al. 1 | modifié | BO/Abl. 3/2018, 24/2018 |
+| 14.12.2017 | 01.07.2018 | Art. 198a | introduit | BO/Abl. 3/2018, 24/2018 |
+| 14.12.2017 | 01.07.2018 | Art. 198b | introduit | BO/Abl. 3/2018, 24/2018 |
+| 14.12.2017 | 01.07.2018 | Art. 198c | introduit | BO/Abl. 3/2018, 24/2018 |
+| 14.12.2017 | 01.07.2018 | Art. 198d | introduit | BO/Abl. 3/2018, 24/2018 |
+| 14.12.2017 | 01.07.2018 | Art. 200 al. 1 | modifié | BO/Abl. 3/2018, 24/2018 |
+| 14.12.2017 | 01.07.2018 | Art. 200 al. 2 | modifié | BO/Abl. 3/2018, 24/2018 |
+| 14.12.2017 | 01.07.2018 | Art. 200 al. 2, a) | modifié | BO/Abl. 3/2018, 24/2018 |
+| 14.12.2017 | 01.07.2018 | Art. 203 al. 1 | modifié | BO/Abl. 3/2018, 24/2018 |
+| 14.12.2017 | 01.07.2018 | Art. 206 | titre modifié | BO/Abl. 3/2018, 24/2018 |
+| 14.12.2017 | 01.07.2018 | Art. 210 al. 1 | modifié | BO/Abl. 3/2018, 24/2018 |
+| 14.12.2017 | 01.07.2018 | Art. 221 al. 1 | modifié | BO/Abl. 3/2018, 24/2018 |
 
 # Tableau des modifications par disposition
 
 | Elément | Adoption | Entrée en vigueur | Modification | Source publication |
 |---|---|---|---|---|
 | Acte législatif | 13.05.2004 | 01.01.2005 | première version | BO/Abl. 29/2004, 52/2004 |
+| Art. 11 al. 1, a) | 14.12.2017 | 01.07.2018 | modifié | BO/Abl. 3/2018, 24/2018 |
+| Art. 14 al. 1 | 14.12.2017 | 01.07.2018 | modifié | BO/Abl. 3/2018, 24/2018 |
+| Art. 14 al. 2 | 14.12.2017 | 01.07.2018 | modifié | BO/Abl. 3/2018, 24/2018 |
+| Art. 16 al. 3, a) | 14.12.2017 | 01.07.2018 | modifié | BO/Abl. 3/2018, 24/2018 |
 | Art. 16 al. 4 | 12.12.2007 | 01.04.2008 | introduit | BO/Abl. 51/2007, 13/2008 |
 | Art. 17 al. 2 | 12.12.2007 | 01.04.2008 | introduit | BO/Abl. 51/2007, 13/2008 |
+| Art. 18 al. 3 | 14.12.2017 | 01.07.2018 | modifié | BO/Abl. 3/2018, 24/2018 |
+| Art. 19 al. 2 | 14.12.2017 | 01.07.2018 | modifié | BO/Abl. 3/2018, 24/2018 |
+| Art. 22 al. 1 | 14.12.2017 | 01.07.2018 | modifié | BO/Abl. 3/2018, 24/2018 |
+| Art. 24 al. 3 | 14.12.2017 | 01.07.2018 | introduit | BO/Abl. 3/2018, 24/2018 |
 | Art. 25 al. 1 | 12.12.2007 | 01.04.2008 | modifié | BO/Abl. 51/2007, 13/2008 |
+| Art. 26 | 14.12.2017 | 01.07.2018 | titre modifié | BO/Abl. 3/2018, 24/2018 |
 | Art. 26 al. 1 | 12.12.2007 | 01.04.2008 | modifié | BO/Abl. 51/2007, 13/2008 |
+| Art. 26 al. 2 | 14.12.2017 | 01.07.2018 | modifié | BO/Abl. 3/2018, 24/2018 |
 | Art. 26 al. 3 | 12.12.2007 | 01.04.2008 | modifié | BO/Abl. 51/2007, 13/2008 |
 | Art. 26 al. 4 | 12.12.2007 | 01.04.2008 | modifié | BO/Abl. 51/2007, 13/2008 |
+| Art. 26 al. 4 | 14.12.2017 | 01.07.2018 | modifié | BO/Abl. 3/2018, 24/2018 |
 | Art. 26 al. 5 | 12.12.2007 | 01.04.2008 | modifié | BO/Abl. 51/2007, 13/2008 |
+| Art. 32 al. 1 | 14.12.2017 | 01.07.2018 | modifié | BO/Abl. 3/2018, 24/2018 |
+| Art. 32 al. 2 | 14.12.2017 | 01.07.2018 | abrogé | BO/Abl. 3/2018, 24/2018 |
+| Art. 33 al. 1 | 14.12.2017 | 01.07.2018 | modifié | BO/Abl. 3/2018, 24/2018 |
+| Art. 33 al. 2 | 14.12.2017 | 01.07.2018 | modifié | BO/Abl. 3/2018, 24/2018 |
+| Art. 34 al. 1 | 14.12.2017 | 01.07.2018 | modifié | BO/Abl. 3/2018, 24/2018 |
+| Art. 37 al. 1 | 14.12.2017 | 01.07.2018 | modifié | BO/Abl. 3/2018, 24/2018 |
 | Art. 45 al. 4 | 12.12.2007 | 01.04.2008 | introduit | BO/Abl. 51/2007, 13/2008 |
 | Art. 55 al. 1, c) | 12.12.2007 | 01.04.2008 | modifié | BO/Abl. 51/2007, 13/2008 |
+| Art. 55 al. 2 | 14.12.2017 | 01.07.2018 | modifié | BO/Abl. 3/2018, 24/2018 |
 | Art. 56 al. 1 | 12.12.2007 | 01.04.2008 | modifié | BO/Abl. 51/2007, 13/2008 |
 | Art. 56 al. 2 | 12.12.2007 | 01.04.2008 | introduit | BO/Abl. 51/2007, 13/2008 |
+| Art. 56 al. 2 | 14.12.2017 | 01.07.2018 | modifié | BO/Abl. 3/2018, 24/2018 |
 | Art. 59 al. 2 | 12.12.2007 | 01.04.2008 | modifié | BO/Abl. 51/2007, 13/2008 |
+| Art. 59 al. 2 | 14.12.2017 | 01.07.2018 | modifié | BO/Abl. 3/2018, 24/2018 |
+| Art. 70 al. 1 | 14.12.2017 | 01.07.2018 | modifié | BO/Abl. 3/2018, 24/2018 |
+| Art. 70 al. 4 | 14.12.2017 | 01.07.2018 | modifié | BO/Abl. 3/2018, 24/2018 |
+| Art. 72 | 14.12.2017 | 01.07.2018 | titre modifié | BO/Abl. 3/2018, 24/2018 |
+| Art. 72 al. 1 | 14.12.2017 | 01.07.2018 | modifié | BO/Abl. 3/2018, 24/2018 |
+| Art. 72 al. 1<sup>bis</sup> | 14.12.2017 | 01.07.2018 | introduit | BO/Abl. 3/2018, 24/2018 |
+| Art. 72 al. 3 | 14.12.2017 | 01.07.2018 | modifié | BO/Abl. 3/2018, 24/2018 |
 | Art. 73 al. 1 | 12.12.2007 | 01.04.2008 | modifié | BO/Abl. 51/2007, 13/2008 |
+| Art. 73 al. 1 | 14.12.2017 | 01.07.2018 | modifié | BO/Abl. 3/2018, 24/2018 |
 | Art. 73 al. 2 | 12.12.2007 | 01.04.2008 | introduit | BO/Abl. 51/2007, 13/2008 |
 | Art. 73 al. 3 | 12.12.2007 | 01.04.2008 | introduit | BO/Abl. 51/2007, 13/2008 |
+| Art. 73 al. 3 | 14.12.2017 | 01.07.2018 | modifié | BO/Abl. 3/2018, 24/2018 |
+| Art. 77 al. 1, g) | 14.12.2017 | 01.07.2018 | modifié | BO/Abl. 3/2018, 24/2018 |
+| Art. 77 al. 1, j) | 14.12.2017 | 01.07.2018 | abrogé | BO/Abl. 3/2018, 24/2018 |
+| Art. 77 al. 3 | 14.12.2017 | 01.07.2018 | modifié | BO/Abl. 3/2018, 24/2018 |
+| Art. 80 al. 2 | 14.12.2017 | 01.07.2018 | modifié | BO/Abl. 3/2018, 24/2018 |
+| Art. 98 al. 1 | 14.12.2017 | 01.07.2018 | modifié | BO/Abl. 3/2018, 24/2018 |
+| Art. 100 al. 1 | 14.12.2017 | 01.07.2018 | modifié | BO/Abl. 3/2018, 24/2018 |
+| Art. 117 al. 1 | 14.12.2017 | 01.07.2018 | modifié | BO/Abl. 3/2018, 24/2018 |
 | Art. 118 al. 1 | 12.12.2007 | 01.04.2008 | modifié | BO/Abl. 51/2007, 13/2008 |
+| Art. 118 al. 1 | 14.12.2017 | 01.07.2018 | modifié | BO/Abl. 3/2018, 24/2018 |
 | Art. 118 al. 2 | 12.12.2007 | 01.04.2008 | modifié | BO/Abl. 51/2007, 13/2008 |
+| Art. 118 al. 4 | 14.12.2017 | 01.07.2018 | modifié | BO/Abl. 3/2018, 24/2018 |
+| Art. 122 al. 4 | 14.12.2017 | 01.07.2018 | modifié | BO/Abl. 3/2018, 24/2018 |
+| Art. 125 al. 2 | 14.12.2017 | 01.07.2018 | modifié | BO/Abl. 3/2018, 24/2018 |
+| Art. 126 al. 1 | 14.12.2017 | 01.07.2018 | modifié | BO/Abl. 3/2018, 24/2018 |
 | Art. 127 al. 2 | 12.12.2007 | 01.04.2008 | modifié | BO/Abl. 51/2007, 13/2008 |
+| Art. 127 al. 2 | 14.12.2017 | 01.07.2018 | modifié | BO/Abl. 3/2018, 24/2018 |
 | Art. 127 al. 2, a) | 12.12.2007 | 01.04.2008 | introduit | BO/Abl. 51/2007, 13/2008 |
 | Art. 127 al. 2, b) | 12.12.2007 | 01.04.2008 | introduit | BO/Abl. 51/2007, 13/2008 |
+| Art. 127 al. 2, b) | 14.12.2017 | 01.07.2018 | modifié | BO/Abl. 3/2018, 24/2018 |
 | Art. 128 al. 1 | 12.12.2007 | 01.04.2008 | modifié | BO/Abl. 51/2007, 13/2008 |
+| Art. 130 al. 2 | 14.12.2017 | 01.07.2018 | modifié | BO/Abl. 3/2018, 24/2018 |
+| Art. 133 al. 1 | 14.12.2017 | 01.07.2018 | modifié | BO/Abl. 3/2018, 24/2018 |
+| Art. 135 al. 2 | 14.12.2017 | 01.07.2018 | modifié | BO/Abl. 3/2018, 24/2018 |
+| Art. 136 | 14.12.2017 | 01.07.2018 | titre modifié | BO/Abl. 3/2018, 24/2018 |
 | Art. 136 al. 1 | 09.03.2016 | 08.04.2016 | modifié | BO/Abl. 15/2016 |
 | Art. 136 al. 1 | 09.03.2016 | 09.04.2017 | modifié | BO/Abl. 15/2016 |
+| Art. 136 al. 1 | 14.12.2017 | 01.07.2018 | modifié | BO/Abl. 3/2018, 24/2018 |
+| Art. 136 al. 2 | 14.12.2017 | 01.07.2018 | modifié | BO/Abl. 3/2018, 24/2018 |
+| Art. 136 al. 3 | 14.12.2017 | 01.07.2018 | modifié | BO/Abl. 3/2018, 24/2018 |
 | Art. 136a | 09.03.2016 | 08.04.2016 | introduit | BO/Abl. 15/2016 |
 | Art. 136a | 09.03.2016 | 09.04.2017 | abrogé | BO/Abl. 15/2016 |
+| Art. 136a | 14.12.2017 | 01.07.2018 | titre modifié | BO/Abl. 3/2018, 24/2018 |
+| Art. 136a al. 1 | 14.12.2017 | 01.07.2018 | introduit | BO/Abl. 3/2018, 24/2018 |
+| Art. 136a al. 2 | 14.12.2017 | 01.07.2018 | introduit | BO/Abl. 3/2018, 24/2018 |
 | Art. 137 | 09.03.2016 | 08.04.2016 | titre modifié | BO/Abl. 15/2016 |
 | Art. 137 | 09.03.2016 | 09.04.2017 | titre modifié | BO/Abl. 15/2016 |
+| Art. 137 | 14.12.2017 | 01.07.2018 | titre modifié | BO/Abl. 3/2018, 24/2018 |
+| Art. 137 al. 1 | 14.12.2017 | 01.07.2018 | modifié | BO/Abl. 3/2018, 24/2018 |
+| Art. 137 al. 2 | 14.12.2017 | 01.07.2018 | modifié | BO/Abl. 3/2018, 24/2018 |
+| Titre 6.3 | 14.12.2017 | 01.07.2018 | modifié | BO/Abl. 3/2018, 24/2018 |
+| Art. 138 al. 1 | 14.12.2017 | 01.07.2018 | modifié | BO/Abl. 3/2018, 24/2018 |
 | Art. 138a | 09.03.2016 | 08.04.2016 | introduit | BO/Abl. 15/2016 |
 | Art. 138a | 09.03.2016 | 09.04.2017 | abrogé | BO/Abl. 15/2016 |
+| Art. 138a | 14.12.2017 | 01.07.2018 | titre modifié | BO/Abl. 3/2018, 24/2018 |
+| Art. 138a al. 1 | 14.12.2017 | 01.07.2018 | introduit | BO/Abl. 3/2018, 24/2018 |
+| Art. 140 al. 1 | 14.12.2017 | 01.07.2018 | modifié | BO/Abl. 3/2018, 24/2018 |
+| Art. 140 al. 2 | 14.12.2017 | 01.07.2018 | modifié | BO/Abl. 3/2018, 24/2018 |
+| Art. 142 al. 1 | 14.12.2017 | 01.07.2018 | modifié | BO/Abl. 3/2018, 24/2018 |
+| Art. 147 al. 4 | 14.12.2017 | 01.07.2018 | modifié | BO/Abl. 3/2018, 24/2018 |
+| Art. 147 al. 5 | 14.12.2017 | 01.07.2018 | modifié | BO/Abl. 3/2018, 24/2018 |
+| Art. 148 al. 1 | 14.12.2017 | 01.07.2018 | modifié | BO/Abl. 3/2018, 24/2018 |
 | Art. 148 al. 2 | 09.03.2016 | 08.04.2016 | modifié | BO/Abl. 15/2016 |
 | Art. 148 al. 2 | 09.03.2016 | 09.04.2017 | modifié | BO/Abl. 15/2016 |
+| Art. 148 al. 2 | 14.12.2017 | 01.07.2018 | modifié | BO/Abl. 3/2018, 24/2018 |
 | Art. 148 al. 3 | 09.03.2016 | 08.04.2016 | modifié | BO/Abl. 15/2016 |
 | Art. 148 al. 3 | 09.03.2016 | 09.04.2017 | modifié | BO/Abl. 15/2016 |
+| Art. 148 al. 3 | 14.12.2017 | 01.07.2018 | modifié | BO/Abl. 3/2018, 24/2018 |
+| Art. 148 al. 4 | 14.12.2017 | 01.07.2018 | abrogé | BO/Abl. 3/2018, 24/2018 |
 | Art. 150 al. 4 | 09.03.2016 | 08.04.2016 | modifié | BO/Abl. 15/2016 |
 | Art. 150 al. 4 | 09.03.2016 | 09.04.2017 | modifié | BO/Abl. 15/2016 |
+| Art. 150 al. 4 | 14.12.2017 | 01.07.2018 | modifié | BO/Abl. 3/2018, 24/2018 |
+| Art. 151 al. 1 | 14.12.2017 | 01.07.2018 | modifié | BO/Abl. 3/2018, 24/2018 |
+| Art. 151 al. 4 | 14.12.2017 | 01.07.2018 | modifié | BO/Abl. 3/2018, 24/2018 |
 | Art. 151 al. 5 | 09.03.2016 | 08.04.2016 | modifié | BO/Abl. 15/2016 |
 | Art. 151 al. 5 | 09.03.2016 | 09.04.2017 | modifié | BO/Abl. 15/2016 |
+| Art. 151 al. 5 | 14.12.2017 | 01.07.2018 | modifié | BO/Abl. 3/2018, 24/2018 |
 | Art. 152 al. 2 | 09.03.2016 | 08.04.2016 | modifié | BO/Abl. 15/2016 |
 | Art. 152 al. 2 | 09.03.2016 | 09.04.2017 | modifié | BO/Abl. 15/2016 |
+| Art. 152 al. 2 | 14.12.2017 | 01.07.2018 | modifié | BO/Abl. 3/2018, 24/2018 |
 | Art. 153 | 09.03.2016 | 08.04.2016 | révisé totalement | BO/Abl. 15/2016 |
 | Art. 153 | 09.03.2016 | 09.04.2017 | révisé totalement | BO/Abl. 15/2016 |
+| Art. 153 | 14.12.2017 | 01.07.2018 | titre modifié | BO/Abl. 3/2018, 24/2018 |
+| Art. 153 al. 1 | 14.12.2017 | 01.07.2018 | modifié | BO/Abl. 3/2018, 24/2018 |
+| Art. 153 al. 2 | 14.12.2017 | 01.07.2018 | modifié | BO/Abl. 3/2018, 24/2018 |
 | Art. 154 al. 1 | 09.03.2016 | 08.04.2016 | modifié | BO/Abl. 15/2016 |
 | Art. 154 al. 1 | 09.03.2016 | 09.04.2017 | modifié | BO/Abl. 15/2016 |
+| Art. 154 al. 1 | 14.12.2017 | 01.07.2018 | modifié | BO/Abl. 3/2018, 24/2018 |
 | Art. 155 | 09.03.2016 | 08.04.2016 | révisé totalement | BO/Abl. 15/2016 |
 | Art. 155 | 09.03.2016 | 09.04.2017 | révisé totalement | BO/Abl. 15/2016 |
+| Art. 155 | 14.12.2017 | 01.07.2018 | titre modifié | BO/Abl. 3/2018, 24/2018 |
+| Art. 155 al. 1 | 14.12.2017 | 01.07.2018 | modifié | BO/Abl. 3/2018, 24/2018 |
+| Art. 155 al. 2 | 14.12.2017 | 01.07.2018 | modifié | BO/Abl. 3/2018, 24/2018 |
+| Art. 155 al. 3 | 14.12.2017 | 01.07.2018 | introduit | BO/Abl. 3/2018, 24/2018 |
+| Art. 155 al. 4 | 14.12.2017 | 01.07.2018 | introduit | BO/Abl. 3/2018, 24/2018 |
 | Art. 156 | 09.03.2016 | 08.04.2016 | révisé totalement | BO/Abl. 15/2016 |
 | Art. 156 | 09.03.2016 | 09.04.2017 | révisé totalement | BO/Abl. 15/2016 |
+| Art. 156 | 14.12.2017 | 01.07.2018 | titre modifié | BO/Abl. 3/2018, 24/2018 |
+| Art. 156 al. 1 | 14.12.2017 | 01.07.2018 | modifié | BO/Abl. 3/2018, 24/2018 |
+| Art. 156 al. 1, a) | 14.12.2017 | 01.07.2018 | abrogé | BO/Abl. 3/2018, 24/2018 |
+| Art. 156 al. 1, b) | 14.12.2017 | 01.07.2018 | abrogé | BO/Abl. 3/2018, 24/2018 |
+| Art. 156 al. 1, c) | 14.12.2017 | 01.07.2018 | abrogé | BO/Abl. 3/2018, 24/2018 |
+| Art. 156 al. 1, d) | 14.12.2017 | 01.07.2018 | abrogé | BO/Abl. 3/2018, 24/2018 |
+| Art. 156 al. 1, e) | 14.12.2017 | 01.07.2018 | abrogé | BO/Abl. 3/2018, 24/2018 |
+| Art. 156 al. 1, f) | 14.12.2017 | 01.07.2018 | abrogé | BO/Abl. 3/2018, 24/2018 |
+| Art. 156 al. 2 | 14.12.2017 | 01.07.2018 | modifié | BO/Abl. 3/2018, 24/2018 |
+| Art. 156 al. 2, a) | 14.12.2017 | 01.07.2018 | introduit | BO/Abl. 3/2018, 24/2018 |
+| Art. 156 al. 2, b) | 14.12.2017 | 01.07.2018 | introduit | BO/Abl. 3/2018, 24/2018 |
+| Art. 157 al. 3 | 14.12.2017 | 01.07.2018 | modifié | BO/Abl. 3/2018, 24/2018 |
+| Art. 157 al. 4 | 14.12.2017 | 01.07.2018 | modifié | BO/Abl. 3/2018, 24/2018 |
 | Art. 157 al. 6 | 09.03.2016 | 08.04.2016 | modifié | BO/Abl. 15/2016 |
 | Art. 157 al. 6 | 09.03.2016 | 09.04.2017 | modifié | BO/Abl. 15/2016 |
+| Art. 157 al. 6 | 14.12.2017 | 01.07.2018 | modifié | BO/Abl. 3/2018, 24/2018 |
 | Art. 158 al. 4 | 09.03.2016 | 08.04.2016 | introduit | BO/Abl. 15/2016 |
 | Art. 158 al. 4 | 09.03.2016 | 09.04.2017 | abrogé | BO/Abl. 15/2016 |
+| Art. 158 al. 4a | 14.12.2017 | 01.07.2018 | introduit | BO/Abl. 3/2018, 24/2018 |
+| Art. 159 al. 2 | 14.12.2017 | 01.07.2018 | modifié | BO/Abl. 3/2018, 24/2018 |
 | Art. 159 al. 3 | 09.03.2016 | 08.04.2016 | introduit | BO/Abl. 15/2016 |
 | Art. 159 al. 3 | 09.03.2016 | 09.04.2017 | abrogé | BO/Abl. 15/2016 |
+| Art. 159 al. 3a | 14.12.2017 | 01.07.2018 | introduit | BO/Abl. 3/2018, 24/2018 |
+| Art. 160 al. 3 | 14.12.2017 | 01.07.2018 | modifié | BO/Abl. 3/2018, 24/2018 |
+| Art. 160 al. 4 | 14.12.2017 | 01.07.2018 | modifié | BO/Abl. 3/2018, 24/2018 |
+| Art. 160 al. 5 | 14.12.2017 | 01.07.2018 | modifié | BO/Abl. 3/2018, 24/2018 |
+| Art. 161 al. 1 | 14.12.2017 | 01.07.2018 | modifié | BO/Abl. 3/2018, 24/2018 |
 | Art. 164 | 12.12.2007 | 01.04.2008 | révisé totalement | BO/Abl. 51/2007, 13/2008 |
 | Art. 164a | 12.12.2007 | 01.04.2008 | introduit | BO/Abl. 51/2007, 13/2008 |
 | Art. 165 al. 3 | 12.12.2007 | 01.04.2008 | modifié | BO/Abl. 51/2007, 13/2008 |
+| Art. 165 al. 3 | 14.12.2017 | 01.07.2018 | modifié | BO/Abl. 3/2018, 24/2018 |
 | Art. 167 al. 1 | 12.12.2007 | 01.04.2008 | modifié | BO/Abl. 51/2007, 13/2008 |
 | Art. 167 al. 2 | 12.12.2007 | 01.04.2008 | modifié | BO/Abl. 51/2007, 13/2008 |
 | Art. 170 al. 2 | 12.12.2007 | 01.04.2008 | modifié | BO/Abl. 51/2007, 13/2008 |
 | Art. 170 al. 3 | 12.12.2007 | 01.04.2008 | modifié | BO/Abl. 51/2007, 13/2008 |
+| Art. 170 al. 3 | 14.12.2017 | 01.07.2018 | modifié | BO/Abl. 3/2018, 24/2018 |
 | Art. 172 al. 1 | 12.12.2007 | 01.04.2008 | modifié | BO/Abl. 51/2007, 13/2008 |
 | Art. 175 al. 1 | 12.12.2007 | 01.04.2008 | modifié | BO/Abl. 51/2007, 13/2008 |
 | Art. 175 al. 2 | 12.12.2007 | 01.04.2008 | modifié | BO/Abl. 51/2007, 13/2008 |
 | Art. 175 al. 3 | 12.12.2007 | 01.04.2008 | abrogé | BO/Abl. 51/2007, 13/2008 |
 | Art. 178 al. 1 | 12.12.2007 | 01.04.2008 | modifié | BO/Abl. 51/2007, 13/2008 |
+| Art. 178 al. 2 | 14.12.2017 | 01.07.2018 | modifié | BO/Abl. 3/2018, 24/2018 |
+| Art. 181 al. 1 | 14.12.2017 | 01.07.2018 | modifié | BO/Abl. 3/2018, 24/2018 |
+| Art. 183 al. 2 | 14.12.2017 | 01.07.2018 | modifié | BO/Abl. 3/2018, 24/2018 |
 | Art. 184 al. 1 | 12.12.2007 | 01.04.2008 | modifié | BO/Abl. 51/2007, 13/2008 |
 | Art. 184 al. 2 | 12.12.2007 | 01.04.2008 | modifié | BO/Abl. 51/2007, 13/2008 |
+| Art. 184 al. 2 | 14.12.2017 | 01.07.2018 | modifié | BO/Abl. 3/2018, 24/2018 |
+| Art. 185 al. 1 | 14.12.2017 | 01.07.2018 | modifié | BO/Abl. 3/2018, 24/2018 |
 | Art. 185 al. 2 | 12.12.2007 | 01.04.2008 | modifié | BO/Abl. 51/2007, 13/2008 |
+| Art. 185 al. 2 | 14.12.2017 | 01.07.2018 | modifié | BO/Abl. 3/2018, 24/2018 |
 | Art. 185 al. 3 | 12.12.2007 | 01.04.2008 | modifié | BO/Abl. 51/2007, 13/2008 |
+| Art. 185 al. 3 | 14.12.2017 | 01.07.2018 | modifié | BO/Abl. 3/2018, 24/2018 |
 | Art. 187 al. 1 | 12.12.2007 | 01.04.2008 | modifié | BO/Abl. 51/2007, 13/2008 |
 | Art. 190 al. 1 | 12.12.2007 | 01.04.2008 | modifié | BO/Abl. 51/2007, 13/2008 |
 | Art. 190 al. 2 | 12.12.2007 | 01.04.2008 | modifié | BO/Abl. 51/2007, 13/2008 |
 | Art. 190 al. 2 | 12.12.2007 | 01.04.2008 | abrogé | BO/Abl. 51/2007, 13/2008 |
+| Art. 193 al. 1 | 14.12.2017 | 01.07.2018 | modifié | BO/Abl. 3/2018, 24/2018 |
+| Art. 193 al. 2 | 14.12.2017 | 01.07.2018 | modifié | BO/Abl. 3/2018, 24/2018 |
+| Art. 194 al. 1 | 14.12.2017 | 01.07.2018 | modifié | BO/Abl. 3/2018, 24/2018 |
+| Art. 194 al. 2 | 14.12.2017 | 01.07.2018 | modifié | BO/Abl. 3/2018, 24/2018 |
+| Art. 195 | 14.12.2017 | 01.07.2018 | abrogé | BO/Abl. 3/2018, 24/2018 |
+| Art. 197 al. 3 | 14.12.2017 | 01.07.2018 | modifié | BO/Abl. 3/2018, 24/2018 |
+| Art. 198 al. 1 | 14.12.2017 | 01.07.2018 | modifié | BO/Abl. 3/2018, 24/2018 |
+| Art. 198a | 14.12.2017 | 01.07.2018 | introduit | BO/Abl. 3/2018, 24/2018 |
+| Art. 198b | 14.12.2017 | 01.07.2018 | introduit | BO/Abl. 3/2018, 24/2018 |
+| Art. 198c | 14.12.2017 | 01.07.2018 | introduit | BO/Abl. 3/2018, 24/2018 |
+| Art. 198d | 14.12.2017 | 01.07.2018 | introduit | BO/Abl. 3/2018, 24/2018 |
 | Art. 199 | 12.12.2007 | 01.04.2008 | révisé totalement | BO/Abl. 51/2007, 13/2008 |
 | Art. 200 al. 1 | 12.12.2007 | 01.04.2008 | modifié | BO/Abl. 51/2007, 13/2008 |
+| Art. 200 al. 1 | 14.12.2017 | 01.07.2018 | modifié | BO/Abl. 3/2018, 24/2018 |
 | Art. 200 al. 2 | 12.12.2007 | 01.04.2008 | modifié | BO/Abl. 51/2007, 13/2008 |
+| Art. 200 al. 2 | 14.12.2017 | 01.07.2018 | modifié | BO/Abl. 3/2018, 24/2018 |
 | Art. 200 al. 2, a) | 12.12.2007 | 01.04.2008 | modifié | BO/Abl. 51/2007, 13/2008 |
+| Art. 200 al. 2, a) | 14.12.2017 | 01.07.2018 | modifié | BO/Abl. 3/2018, 24/2018 |
 | Art. 200 al. 2, b) | 12.12.2007 | 01.04.2008 | modifié | BO/Abl. 51/2007, 13/2008 |
 | Art. 200 al. 2, b) | 08.05.2008 | 01.09.2008 | modifié | BO/Abl. 20/2008, 35/2008 |
 | Art. 200 al. 3 | 12.12.2007 | 01.04.2008 | modifié | BO/Abl. 51/2007, 13/2008 |
 | Art. 200 al. 4 | 12.12.2007 | 01.04.2008 | introduit | BO/Abl. 51/2007, 13/2008 |
+| Art. 203 al. 1 | 14.12.2017 | 01.07.2018 | modifié | BO/Abl. 3/2018, 24/2018 |
+| Art. 206 | 14.12.2017 | 01.07.2018 | titre modifié | BO/Abl. 3/2018, 24/2018 |
 | Art. 206 al. 1 | 12.12.2007 | 01.04.2008 | modifié | BO/Abl. 51/2007, 13/2008 |
 | Art. 206 al. 2 | 12.12.2007 | 01.04.2008 | modifié | BO/Abl. 51/2007, 13/2008 |
 | Art. 207 | 12.12.2007 | 01.04.2008 | abrogé | BO/Abl. 51/2007, 13/2008 |
 | Art. 208 al. 1 | 12.12.2007 | 01.04.2008 | modifié | BO/Abl. 51/2007, 13/2008 |
 | Art. 208a | 12.12.2007 | 01.04.2008 | introduit | BO/Abl. 51/2007, 13/2008 |
+| Art. 210 al. 1 | 14.12.2017 | 01.07.2018 | modifié | BO/Abl. 3/2018, 24/2018 |
+| Art. 221 al. 1 | 14.12.2017 | 01.07.2018 | modifié | BO/Abl. 3/2018, 24/2018 |
 | Art. 224 al. 2 | 12.12.2007 | 01.04.2008 | introduit | BO/Abl. 51/2007, 13/2008 |
