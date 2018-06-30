@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "IV G/3/2"
 title: "Einführungsgesetz zum Tierschutzgesetz und zum Tierseuchengesetz"
 lang: "de"
-version: "2014-05-04"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/IV%20G/3/2/versions/1414/show_as_json"
+version: "2018-07-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/IV%20G/3/2/versions/2034/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7419"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Einführungsgesetz zum Tierschutzgesetz und zum Tierseuchengesetz
 
 (Kantonales Tierschutz- und Tierseuchengesetz, EG zum TSchG und TSG)
 
-Vom 06.05.2012 (Stand 04.05.2014)
+Vom 06.05.2012 (Stand 01.07.2018)
 
 (Erlassen von der Landsgemeinde am 6. Mai 2012)
 
@@ -164,11 +164,13 @@ Vom 06.05.2012 (Stand 04.05.2014)
 
 ###### Art. 24 Entschädigung von Tierverlusten
 
-<sup>1</sup> Der Kanton leistet Entschädigungen für Tierverluste im Zusammenhang mit Tierseuchen; vorbehalten bleiben die bundsrechtlichen Ausnahmen und Einschränkungen.
+<sup>1</sup> Der Kanton leistet Entschädigungen für Tierverluste im Zusammenhang mit Tierseuchen entsprechend der eidgenössischen Gesetzgebung und ergänzender kantonaler Bestimmungen. \*
 
 <sup>2</sup> Die Entschädigung beträgt unter Anrechnung des Verwertungserlöses grundsätzlich 90 Prozent des Schatzungswertes.
 
 <sup>3</sup> Der Schatzungswert wird in der Regel durch eine amtliche Schatzung bestimmt. Der Regierungsrat bestellt eine Schatzungskommission. In besonderen Fällen können unabhängige Schätzungsexpertinnen oder -experten eingesetzt werden.
+
+<sup>4</sup> Der Regierungsrat bestimmt die Entschädigungen für Tierverluste in Ergänzung zur eidgenössischen Gesetzgebung. Er kann in diesen Fällen eine pauschale Entschädigung festlegen. \*
 
 ###### Art. 25 Abgabe auf Nutztierhaltung
 
@@ -193,9 +195,15 @@ Vom 06.05.2012 (Stand 04.05.2014)
 
 # 5. Hundehaltung
 
+###### Art. 26a \* Anforderungen an Ersthundehalter
+
+<sup>1</sup> Personen, die erstmals einen Hund erwerben, müssen innert eines Jahres nach Erwerb des Hundes einen Nachweis über ihre Kenntnisse und Fähigkeiten betreffend die Haltung von Hunden und den Umgang mit ihnen erbringen.
+
+<sup>2</sup> Der Regierungsrat regelt die Anforderungen an den Nachweis.
+
 ###### Art. 27 Bewilligungspflicht
 
-<sup>1</sup> Die Haltung eines Hundes mit erhöhtem Gefährdungspotenzial und von mehr als einem Hund pro Haushalt bedarf der Bewilligung des Kantonstierarztes.
+<sup>1</sup> Die Haltung eines Hundes mit erhöhtem Gefährdungspotenzial bedarf der Bewilligung des Kantonstierarztes. \*
 
 <sup>2</sup> Zur Durchsetzung der Bewilligungspflicht können die Massnahmen gemäss Artikel 32 Absatz 1 Buchstaben c, e und f angeordnet werden. Artikel 32 Absatz 3 ist anwendbar.
 
@@ -213,9 +221,9 @@ Vom 06.05.2012 (Stand 04.05.2014)
 
 <sup>2</sup> Der Kantonstierarzt sorgt für die Einhaltung der Versicherungspflicht. Er kann gegenüber säumigen Hundehaltern die Massnahmen gemäss Artikel 32 Absatz 1 Buchstaben c–f anordnen. Artikel 32 Absatz 3 ist anwendbar.
 
-###### Art. 30 Kontrolle der Sachkundenachweise und der Versicherungspflicht
+###### Art. 30 Kontrolle der Einhaltung der Anforderungen an Ersthundehalter und der Versicherungspflicht \*
 
-<sup>1</sup> Die Gemeinden kontrollieren die Einhaltung der eidgenössischen Vorschriften über den Sachkundenachweis und bei gleichem Anlass auch die Einhaltung der Versicherungspflicht gemäss Artikel 29.
+<sup>1</sup> Die Gemeinden kontrollieren die Einhaltung der Anforderungen an Ersthundehalter gemäss Artikel 26a und bei gleichem Anlass auch die Einhaltung der Versicherungspflicht gemäss Artikel 29. \*
 
 <sup>2</sup> Sie melden säumige Tierhalter dem Kantonstierarzt.
 
@@ -351,6 +359,12 @@ SBE XII/4 289
 | 04.05.2014 | 04.05.2014 | Art. 7a | eingefügt | SBE 2014 16 |
 | 04.05.2014 | 04.05.2014 | Art. 18 | aufgehoben | SBE 2014 16 |
 | 04.05.2014 | 04.05.2014 | Art. 28 Abs. 2 | aufgehoben | SBE 2014 16 |
+| 06.05.2018 | 01.07.2018 | Art. 24 Abs. 1 | geändert | SBE 2018 21 |
+| 06.05.2018 | 01.07.2018 | Art. 24 Abs. 4 | eingefügt | SBE 2018 21 |
+| 06.05.2018 | 01.07.2018 | Art. 26a | eingefügt | SBE 2018 21 |
+| 06.05.2018 | 01.07.2018 | Art. 27 Abs. 1 | geändert | SBE 2018 21 |
+| 06.05.2018 | 01.07.2018 | Art. 30 | Sachüberschrift geänd. | SBE 2018 21 |
+| 06.05.2018 | 01.07.2018 | Art. 30 Abs. 1 | geändert | SBE 2018 21 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -359,4 +373,10 @@ SBE XII/4 289
 | Erlass | 06.05.2012 | 01.07.2012 | Erstfassung | SBE XII/4 289 |
 | Art. 7a | 04.05.2014 | 04.05.2014 | eingefügt | SBE 2014 16 |
 | Art. 18 | 04.05.2014 | 04.05.2014 | aufgehoben | SBE 2014 16 |
+| Art. 24 Abs. 1 | 06.05.2018 | 01.07.2018 | geändert | SBE 2018 21 |
+| Art. 24 Abs. 4 | 06.05.2018 | 01.07.2018 | eingefügt | SBE 2018 21 |
+| Art. 26a | 06.05.2018 | 01.07.2018 | eingefügt | SBE 2018 21 |
+| Art. 27 Abs. 1 | 06.05.2018 | 01.07.2018 | geändert | SBE 2018 21 |
 | Art. 28 Abs. 2 | 04.05.2014 | 04.05.2014 | aufgehoben | SBE 2014 16 |
+| Art. 30 | 06.05.2018 | 01.07.2018 | Sachüberschrift geänd. | SBE 2018 21 |
+| Art. 30 Abs. 1 | 06.05.2018 | 01.07.2018 | geändert | SBE 2018 21 |
