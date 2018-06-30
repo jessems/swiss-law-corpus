@@ -3,167 +3,144 @@ jurisdiction: "NW"
 number: "911.0"
 title: "Gesetz über den Katastropheneinsatz"
 lang: "de"
-version: "2014-11-01"
-source: "https://www.lexfind.ch/tolv/69492/de"
+version: "2018-07-01"
+source: "https://gesetze.nw.ch/api/de/texts_of_law/911.0/versions/604/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13599"
-format: "pdf"
+format: "lexwork"
 ---
 
 911.0
-Gesetz
-über den Katastropheneinsatz
-(Katastropheneinsatzgesetz, KatEG)7
-vom 26. April 19871
 
-Di e Lands geme in de,
+Gesetz<br>über den Katastropheneinsatz \*
+
+(Katastropheneinsatzgesetz, KatEG)
+
+vom 26.04.1987 (Stand 01.07.2018)
+
+Die Landsgemeinde,
+
 gestützt auf Art. 52 der Kantonsverfassung,
-b e sch li e s st:
-Art. 1-11
-III.
 
-…7
+beschliesst:
 
-KATASTROPHENEINSATZ
+# 1 … \*
 
-Art. 12
+###### Art. 1–4 \* …
 
-Begriff der Katastrophe
+# 2 … \*
 
-Katastrophen sind Ereignisse wie Naturgeschehen oder schwere Unglücksfälle, die in der Regel überraschend eintreten, nicht durch sofort
-einsetzbare Mittel bewältigt werden können und zur Abwehr der Gefahren für Leben und Gesundheit von Menschen oder zum Schutz wichtiger Einrichtungen und Interessen rasches Eingreifen und umfangreiche
-Massnahmen erfordern.
-1
+###### Art. 5–11 \* …
 
-Vorbehalten bleiben die Bestimmungen der Notstandsgesetzgebung2.
-2
+# 3 Katastropheneinsatz
 
-Art. 13
+###### Art. 12 Begriff der Katastrophe
 
-Massnahmen
-1. der Gemeinden
+<sup>1</sup> Katastrophen sind Ereignisse wie Naturgeschehen oder schwere Unglücksfälle, die in der Regel überraschend eintreten, nicht durch sofort einsetzbare Mittel bewältigt werden können und zur Abwehr der Gefahren für Leben und Gesundheit von Menschen oder zum Schutz wichtiger Einrichtungen und Interessen rasches Eingreifen und umfangreiche Massnahmen erfordern.
 
-Im Katastrophenfall treffen die Gemeinden die erforderlichen Massnahmen.
-1
+<sup>2</sup> Vorbehalten bleiben die Bestimmungen der Notstandsgesetzgebung[^1].
 
-Die Gemeinden können die Evakuierung gefährdeter Personen anordnen und sind befugt, für deren Unterbringung Räume Privater zu
-requirieren, sofern öffentliche Gebäude nicht ausreichen.
-2
+###### Art. 13 Massnahmen 1. der Gemeinden
 
-Stand: 1. November 2014
+<sup>1</sup> Im Katastrophenfall treffen die Gemeinden die erforderlichen Massnahmen.
 
-1
+<sup>2</sup> Die Gemeinden können die Evakuierung gefährdeter Personen anordnen und sind befugt, für deren Unterbringung Räume Privater zu requirieren, sofern öffentliche Gebäude nicht ausreichen.
 
-911.0
-Art. 14
+###### Art. 14 2. der Kantonspolizei
 
-Katastropheneinsatzgesetz, KatEG
+<sup>1</sup> Erfordert ein Ereignis Schutz- und Rettungsmassnahmen, die mit den verfügbaren Mitteln der für den Katastrophenort zuständigen öffentlichen Dienste voraussichtlich nicht rechtzeitig bewältigt werden können, trifft die Kantonspolizei die sofort erforderlichen Massnahmen und koordiniert die eingesetzten Kräfte.
 
-2. der Kantonspolizei
+###### Art. 15 3. die zuständige Direktion \*
 
-Erfordert ein Ereignis Schutz- und Rettungsmassnahmen, die mit den
-verfügbaren Mitteln der für den Katastrophenort zuständigen öffentlichen Dienste voraussichtlich nicht rechtzeitig bewältigt werden können,
-trifft die Kantonspolizei die sofort erforderlichen Massnahmen und koordiniert die eingesetzten Kräfte.
-Art. 15
+<sup>1</sup> Genügen die verfügbaren staatlichen Mittel voraussichtlich nicht, kann die zuständige Direktion:
 
-3. die zuständige Direktion3
+- 1. alle geeigneten kommunalen und privaten Organisationen und Personen zur Hilfeleistung aufbieten;
+- 2. alle für die Hilfeleistung benötigten Sachen und Räume von Gemeinden und Privaten requirieren.
 
-Genügen die verfügbaren staatlichen Mittel voraussichtlich nicht,
-kann die zuständige Direktion:
-1. alle geeigneten kommunalen und privaten Organisationen und
-Personen zur Hilfeleistung aufbieten;
-2. alle für die Hilfeleistung benötigten Sachen und Räume von Gemeinden und Privaten requirieren.
-1
+<sup>2</sup> Die zuständige Direktion kann die Evakuierung gefährdeter Personen anordnen.
 
-Die zuständige Direktion kann die Evakuierung gefährdeter Personen
-anordnen.
-2
+###### Art. 16 4. des Regierungsrates
 
-Art. 16
-1
+<sup>1</sup> Der Regierungsrat ist für die weiteren Massnahmen zuständig.
 
-4. des Regierungsrates
+<sup>2</sup> Er entscheidet, ob die Massnahmen gemäss Art. 15 aufrechterhalten werden, bestimmt die Einsatzleitung und setzt nötigenfalls einen Führungsstab ein.
 
-Der Regierungsrat ist für die weiteren Massnahmen zuständig.
+###### Art. 17 Haftung
 
-Er entscheidet, ob die Massnahmen gemäss Art. 15 aufrechterhalten
-werden, bestimmt die Einsatzleitung und setzt nötigenfalls einen Führungsstab ein.
-2
+<sup>1</sup> Die Haftung für Schäden, die Dritten bei Katastropheneinsätzen wegen Massnahmen des Kantons oder der Gemeinden entstanden sind, richtet sich nach dem Haftungsgesetz[^2].
 
-Art. 17
+###### Art. 18 Entschädigung
 
-Haftung
+<sup>1</sup> Der Kanton leistet den Gemeinden, deren Dienste oder Sachen für einen Katastropheneinsatz ausserhalb ihrer Gemeinde beansprucht worden sind, eine angemessene Entschädigung; vorbehalten bleibt die Entschädigungsregelung der Brandschutz- und Feuerwehrgesetzgebung[^3]. \*
 
-Die Haftung für Schäden, die Dritten bei Katastropheneinsätzen wegen
-Massnahmen des Kantons oder der Gemeinden entstanden sind, richtet
-sich nach dem Haftungsgesetz4.
-Art. 18
+<sup>2</sup> Privaten, deren Dienste oder Sachen für einen Katastropheneinsatz beansprucht worden sind, wird eine Entschädigung geleistet.
 
-Entschädigung
+<sup>3</sup> Die Geltendmachung und Beurteilung solcher Ansprüche erfolgt im Streitfall nach dem Verfahren gemäss Haftungsgesetz[^4].
 
-Der Kanton leistet den Gemeinden, deren Dienste oder Sachen für
-einen Katastropheneinsatz ausserhalb ihrer Gemeinde beansprucht
-worden sind, eine angemessene Entschädigung; vorbehalten bleibt die
-Entschädigungsregelung der Feuerschutzgesetzgebung5.
-1
+###### Art. 19 Vorbereitungen
 
-Privaten, deren Dienste oder Sachen für einen Katastropheneinsatz
-beansprucht worden sind, wird eine Entschädigung geleistet.
-2
+<sup>1</sup> Der Regierungsrat trifft Vorbereitungen, insbesondere organisatorischer Natur, damit im Katastrophenfall die vorhandenen Mittel rasch und zweckmässig eingesetzt und die Hilfsmassnahmen koordiniert werden.
 
-Die Geltendmachung und Beurteilung solcher Ansprüche erfolgt im
-Streitfall nach dem Verfahren gemäss Haftungsgesetz4.
-3
+<sup>2</sup> Die Feuerwehren, Sanitätsdienste und andere für Katastropheneinsätze besonders ausgebildete kommunale Dienste können zu Übungszwecken aufgeboten werden.
 
-2
+<sup>3</sup> Die Gemeinden können für Ihr Gebiet entsprechende Vorbereitungen treffen.
 
-Katastropheneinsatzgesetz, KatEG
+###### Art. 20–100 \* …
 
-Art. 19
+###### Art. 101 Rechtskraft
 
-911.0
+<sup>1</sup> Dieses Gesetz tritt mit der Annahme durch die Landsgemeinde auf den 1. Januar 1988 in Kraft.
 
-Vorbereitungen
-
-Der Regierungsrat trifft Vorbereitungen, insbesondere organisatorischer Natur, damit im Katastrophenfall die vorhandenen Mittel rasch
-und zweckmässig eingesetzt und die Hilfsmassnahmen koordiniert werden.
-1
-
-Die Feuerwehren, Sanitätsdienste und andere für Katastropheneinsätze besonders ausgebildete kommunale Dienste können zu Übungszwecken aufgeboten werden.
-2
-
-Die Gemeinden können für Ihr Gebiet entsprechende Vorbereitungen
-treffen.
-3
-
-Art. 20-100 …6
-Art. 101
-
-Rechtskraft
-
-Dieses Gesetz tritt mit der Annahme durch die Landsgemeinde auf
-den 1. Januar 1988 in Kraft.
-1
-
-Es ist im Amtsblatt zu veröffentlichen und in die Gesetzessammlung
-aufzunehmen.
-2
-
-1
+<sup>2</sup> Es ist im Amtsblatt zu veröffentlichen und in die Gesetzessammlung aufzunehmen.
 
 A 1987, 647
-NG 152.5
-3
-Der Begriff „zuständiges Departement“ ist durch den Begriff „zuständige Direktion“
-ersetzt; Fassung gemäss Landsgemeindebeschluss vom 24. April 1994, A 1994, 682
-4
-NG 161.2
-5
-NG 613
-6
-Fassung gemäss Landratsbeschluss vom 11. Juni 2014, A 2014, 1085, 1578; in Kraft
-seit 1. November 2014
-2
 
-Stand: 1. November 2014
+# Änderungstabelle - Nach Beschluss
 
-3
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 26.04.1987 | 01.01.1988 | Erlass | Erstfassung | A 1987, 647 |
+| 24.04.1994 | *keine Angabe* | Art. 15 | Titel geändert | A 1994, 682 |
+| 11.06.2014 | 01.11.2014 | Erlasstitel | geändert | A 2014, 1085, 1578 |
+| 11.06.2014 | 01.11.2014 | Titel 1 | aufgehoben | A 2014, 1085, 1578 |
+| 11.06.2014 | 01.11.2014 | Art. 1 | aufgehoben | A 2014, 1085, 1578 |
+| 11.06.2014 | 01.11.2014 | Art. 2 | aufgehoben | A 2014, 1085, 1578 |
+| 11.06.2014 | 01.11.2014 | Art. 3 | aufgehoben | A 2014, 1085, 1578 |
+| 11.06.2014 | 01.11.2014 | Art. 4 | aufgehoben | A 2014, 1085, 1578 |
+| 11.06.2014 | 01.11.2014 | Titel 2 | aufgehoben | A 2014, 1085, 1578 |
+| 11.06.2014 | 01.11.2014 | Art. 5 | aufgehoben | A 2014, 1085, 1578 |
+| 11.06.2014 | 01.11.2014 | Art. 6 | aufgehoben | A 2014, 1085, 1578 |
+| 11.06.2014 | 01.11.2014 | Art. 7 | aufgehoben | A 2014, 1085, 1578 |
+| 11.06.2014 | 01.11.2014 | Art. 8 | aufgehoben | A 2014, 1085, 1578 |
+| 11.06.2014 | 01.11.2014 | Art. 9 | aufgehoben | A 2014, 1085, 1578 |
+| 11.06.2014 | 01.11.2014 | Art. 10 | aufgehoben | A 2014, 1085, 1578 |
+| 11.06.2014 | 01.11.2014 | Art. 11 | aufgehoben | A 2014, 1085, 1578 |
+| 11.06.2014 | 01.11.2014 | Art. 20–100 | aufgehoben | A 2014, 1085, 1578 |
+| 13.12.2017 | 01.07.2018 | Art. 18 Abs. 1 | geändert | A 2017, 2188, A 2018, 584 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 26.04.1987 | 01.01.1988 | Erstfassung | A 1987, 647 |
+| Erlasstitel | 11.06.2014 | 01.11.2014 | geändert | A 2014, 1085, 1578 |
+| Titel 1 | 11.06.2014 | 01.11.2014 | aufgehoben | A 2014, 1085, 1578 |
+| Art. 1 | 11.06.2014 | 01.11.2014 | aufgehoben | A 2014, 1085, 1578 |
+| Art. 2 | 11.06.2014 | 01.11.2014 | aufgehoben | A 2014, 1085, 1578 |
+| Art. 3 | 11.06.2014 | 01.11.2014 | aufgehoben | A 2014, 1085, 1578 |
+| Art. 4 | 11.06.2014 | 01.11.2014 | aufgehoben | A 2014, 1085, 1578 |
+| Titel 2 | 11.06.2014 | 01.11.2014 | aufgehoben | A 2014, 1085, 1578 |
+| Art. 5 | 11.06.2014 | 01.11.2014 | aufgehoben | A 2014, 1085, 1578 |
+| Art. 6 | 11.06.2014 | 01.11.2014 | aufgehoben | A 2014, 1085, 1578 |
+| Art. 7 | 11.06.2014 | 01.11.2014 | aufgehoben | A 2014, 1085, 1578 |
+| Art. 8 | 11.06.2014 | 01.11.2014 | aufgehoben | A 2014, 1085, 1578 |
+| Art. 9 | 11.06.2014 | 01.11.2014 | aufgehoben | A 2014, 1085, 1578 |
+| Art. 10 | 11.06.2014 | 01.11.2014 | aufgehoben | A 2014, 1085, 1578 |
+| Art. 11 | 11.06.2014 | 01.11.2014 | aufgehoben | A 2014, 1085, 1578 |
+| Art. 15 | 24.04.1994 | *keine Angabe* | Titel geändert | A 1994, 682 |
+| Art. 18 Abs. 1 | 13.12.2017 | 01.07.2018 | geändert | A 2017, 2188, A 2018, 584 |
+| Art. 20–100 | 11.06.2014 | 01.11.2014 | aufgehoben | A 2014, 1085, 1578 |
+
+[^1]: NG 152.5
+[^2]: NG 161.2
+[^3]: NG 613
+[^4]: NG 161.2
