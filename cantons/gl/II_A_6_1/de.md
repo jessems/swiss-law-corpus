@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "II A/6/1"
 title: "Gesetz über das Personalwesen"
 lang: "de"
-version: "2017-08-01"
-source: "https://www.lexfind.ch/tolv/36786/de"
+version: "2018-07-01"
+source: "https://www.lexfind.ch/tolv/199371/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7320"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 II A/6/1
 Gesetz über das Personalwesen *
 (Personalgesetz, PG)
-Vom 5. Mai 2002 (Stand 1. August 2017)
+Vom 5. Mai 2002 (Stand 1. Juli 2018)
 
 (Erlassen von der Landsgemeinde am 5. Mai 2002)
 
@@ -21,36 +21,34 @@ Art. 1
 
 Geltungsbereich
 
-1
-
 Dieses Gesetz regelt das Rechtsverhältnis zwischen dem Kanton und seinem Personal.
 2
 Es gilt für alle Angestellten des Kantons, soweit die übrige Gesetzgebung
 nicht etwas anderes vorsieht.
+1
+
 Art. 2
 
 Personalpolitik
 
-1
-
 Die Personalpolitik orientiert sich an den Grundsätzen der Gesetzmässigkeit, der Zweckmässigkeit, der Verhältnismässigkeit und der Wirtschaftlichkeit. Sie nimmt Rücksicht auf die Aufgabenerfüllung und Bedürfnisse des
 Personals, sorgt für Chancengleichheit von Frau und Mann und richtet sich
 ebenso nach dem Ziel der Bürgernähe wie nach den Möglichkeiten des Finanzhaushaltes.
+1
+
 Art. 3
 
 Personalkommission
-
-1
 
 Der Regierungsrat regelt die Zusammensetzung der Personalkommission
 und wählt deren Mitglieder. *
 2
 Sie berät den Regierungsrat in Personalangelegenheiten und nimmt Stellung zu wichtigen Personalgeschäften. *
+1
+
 Art. 4
 
 Mitwirkung der Personalvertretung
-
-1
 
 Der Kanton pflegt als Arbeitgeber die Sozialpartnerschaft.
 Die Personalvertretung ist repräsentatives Organ des Personals und nimmt
@@ -59,6 +57,7 @@ im Rahmen ihrer Kompetenzen die Mitarbeiterinteressen wahr. Sie ist Mittlerin zw
 Der Regierungsrat lädt die Personalvertretung zur Stellungnahme ein, bevor er Vorschriften erlässt oder ändert, welche die Rechtsstellung des Personals betreffen.
 4
 Der Regierungsrat regelt die Einzelheiten wie Wahl, Konstituierung und Zusammenarbeit.
+1
 2
 
 SBE VIII/4 238
@@ -70,80 +69,82 @@ Art. 5
 
 Eingliederungsmassnahmen *
 
-1
-
 Bei krankheits- oder unfallbedingter Arbeitsverhinderung einer angestellten
 Person fördert der Kanton deren Wiedereingliederung in den Arbeitsprozess. *
 2
-Die angestellte Person kann im Rahmen ihrer Wiedereingliederung zur Mit wirkung verpflichtet werden. *
+Die angestellte Person kann im Rahmen ihrer Wiedereingliederung zur Mitwirkung verpflichtet werden. *
 3
 Zur Wiedereingliederung von an der Arbeit verhinderten Angestellten oder
 zur Beschäftigung und Eingliederung von Menschen mit Behinderungen
 kann der Regierungsrat geschützte Arbeitsplätze schaffen. *
+1
+
 Art. 5a *
 
 Anlauf- und Meldestelle
 
-1
-
 Zur Meldung von Konflikten und Missbräuchen am Arbeitsplatz bezeichnet
 der Regierungsrat eine unabhängige verwaltungsexterne Anlauf- und Meldestelle.
 2
-Er regelt deren Organisation, Aufgaben und Befugnisse sowie die Bericht erstattung und legt das Meldeverfahren fest.
+Er regelt deren Organisation, Aufgaben und Befugnisse sowie die Berichterstattung und legt das Meldeverfahren fest.
 3
 Die zur Entgegennahme von Meldungen bezeichneten Personen unterstehen der Geheimhaltungspflicht nach Artikel 26.
 4
 Die Meldungen der Angestellten sind vertraulich. Wer in guten Treuen eine
 Meldung macht, darf deswegen in seiner arbeitsrechtlichen Stellung nicht
 benachteiligt werden.
+1
+
 Art. 6
 
 Rechtsnatur, anwendbares Recht *
-
-1
 
 Das Arbeitsverhältnis ist öffentlich-rechtlicher Natur. *
 Soweit das kantonale Recht keine Regelungen enthält, gelten für die
 Arbeitsverhältnisse die einschlägigen Bestimmungen des Obligationenrechts sinngemäss. *
 3
 Der Regierungsrat kann in begründeten Fällen bestimmte Personalkategorien dem Obligationenrecht ganz oder teilweise unterstellen. *
+1
 2
 
 Art. 7 *
-1
 
 Zuständigkeit für personalrechtliche Entscheide
 
 Zuständige Behörden für personalrechtliche Entscheide sind:
-a. * der Regierungsrat für die Staatsanwälte oder Staatsanwältinnen und
-die Jugendanwälte oder Jugendanwältinnen sowie den Leiter oder die
-Leiterin Finanzkontrolle, mit Ausnahme von Wahl und Wiederwahl, und
-die von ihm gewählten Angestellten.
+a. *
+der Regierungsrat für die Staatsanwälte oder Staatsanwältinnen
+und die Jugendanwälte oder Jugendanwältinnen sowie den Leiter
+oder die Leiterin Finanzkontrolle, mit Ausnahme von Wahl und
+Wiederwahl, und die von ihm gewählten Angestellten.
 b.
-die Departemente, die Staatskanzlei, die Leitungsorgane von ausgegliederten Verwaltungseinheiten und von Aufgabenträgern mit eigener
-Rechtspersönlichkeit sowie die Leiter oder Leiterinnen der durch Leistungsauftrag gesteuerten Verwaltungseinheiten nach Massgabe der
-Ausführungsbestimmungen für die von ihnen gewählten Angestellten;
+die Departemente, die Staatskanzlei, die Leitungsorgane von ausgegliederten Verwaltungseinheiten und von Aufgabenträgern mit
+eigener Rechtspersönlichkeit sowie die Leiter oder Leiterinnen der
+durch Leistungsauftrag gesteuerten Verwaltungseinheiten nach
+Massgabe der Ausführungsbestimmungen für die von ihnen
+gewählten Angestellten;
+1
 
 2
 
 II A/6/1
-c. * die Verwaltungskommission der Gerichte nach Massgabe des Gerichtsorganisationsgesetzes1) für die von ihr gewählten Angestellten.
+c. *
+
+die Verwaltungskommission der Gerichte nach Massgabe des Gerichtsorganisationsgesetzes1) für die von ihr gewählten Angestellten.
 
 2. Begründung und Dauer der Arbeitsverhältnisse
 Art. 8
-1
-2
 
 Stellenausschreibung *
 
 Zu besetzende Stellen sind öffentlich auszuschreiben. *
+2
 Der Regierungsrat regelt die Ausnahmen von der Ausschreibungspflicht. *
+1
 
 Art. 9 *
 
 Anstellungsinstanzen
-
-1
 
 Der Landrat wählt die Staatsanwälte oder Staatsanwältinnen und die Jugendanwälte oder Jugendanwältinnen sowie den Leiter oder die Leiterin Finanzkontrolle. Er bezeichnet den Ersten Staatsanwalt oder die Erste Staatsanwältin.
 2
@@ -155,11 +156,11 @@ die Leiter oder Leiterinnen der durch Leistungsauftrag gesteuerten Verwaltungsei
 mit folgenden Funktionen: Ratsschreiberamt und Stellvertretung, Leitung
 Departementssekretariat, Leitung von Verwaltungseinheiten, die direkt einem Departementsvorsteher oder einer Departementsvorsteherin unterstellt
 sind, sowie Leitung von ausgegliederten Verwaltungseinheiten und von Aufgabenträgern mit eigener Rechtspersönlichkeit.
+1
+
 Art. 10
 
 Anstellungsvoraussetzungen
-
-1
 
 Grundsätzlich können alle in der Schweiz wohnhaften Personen mit
 Schweizer Bürgerrecht oder mit Niederlassungsbewilligung angestellt werden.
@@ -171,6 +172,7 @@ Personen ohne Niederlassungsbewilligung besetzt werden können.
 Die Anstellung kann von bestimmten Voraussetzungen abhängig gemacht
 (Befähigungsausweis, Vorbildung, Erfahrung usw.) und mit der Verpflichtung
 zur Übernahme weiterer Obliegenheiten verbunden werden.
+1
 
 1)
 
@@ -183,39 +185,36 @@ Art. 11*
 
 Begründung der Arbeitsverhältnisse
 
-1
-
 Das Arbeitsverhältnis wird grundsätzlich durch einen schriftlichen Vertrag
 begründet.
 2
 Bei dem vom Landrat gewählten Personal erfolgt die Begründung des
 Arbeitsverhältnisses durch die Wahl; die Anstellungsbedingungen werden
 durch eine Anstellungsverfügung des Regierungsrates geregelt. *
+1
+
 Art. 12
 
 Stellenantritt und Vereidigung
 
-1
-
 Die zuständige Behörde bestimmt den Zeitpunkt des Stellenantritts.
 Vor Antritt ihres Amtes werden auf getreue Erfüllung ihrer Pflichten vereidigt: die Staatsanwälte, die Jugendanwälte, die Gerichtsschreiber, die Polizisten, die kantonalen Jagd-, Fischerei- und Forstbediensteten, die Wildhüter und die Revierförster. *
+1
 2
 
 Art. 13
 
 Probezeit
 
-1
-
 Die ersten drei Monate gelten als Probezeit.
 2
 Die Probezeit kann vertraglich bis auf längstens sechs Monate festgesetzt
 oder verlängert werden.
+1
+
 Art. 14
 
 Dauer der Arbeitsverhältnisse
-
-1
 
 Die Anstellung erfolgt unter dem Vorbehalt einer abweichenden Regelung
 unbefristet.
@@ -223,19 +222,19 @@ unbefristet.
 Die Staatsanwälte oder Staatsanwältinnen, die Jugendanwälte oder Jugendanwältinnen, die Gerichtsschreiber oder Gerichtsschreiberinnen sowie
 der Leiter oder die Leiterin der Finanzkontrolle werden auf die Amtsdauer
 angestellt. *
+1
 
 3. Rechte des Personals
 Art. 15
 
 Arbeitsbedingungen
 
-1
-
 Der Kanton sorgt als Arbeitgeber für zeitgemässe Arbeitsbedingungen.
 2
 Er fördert die berufliche Weiterbildung.
-Art. 16
 1
+
+Art. 16
 
 Schutz der Persönlichkeit
 
@@ -245,6 +244,7 @@ und persönlicher Integrität.
 2
 Er schützt die Angestellten gegenüber ungerechtfertigten Angriffen und
 Ansprüchen.
+1
 
 4
 
@@ -261,8 +261,6 @@ Art. 18
 Lohnfortzahlung bei Arbeitsunfähigkeit infolge Krankheit oder
 Unfalls *
 
-1
-
 Während nachgewiesener Arbeitsunfähigkeit infolge Krankheit oder Unfalls
 wird der Lohn bis zur Beendigung des Arbeitsverhältnisses, längstens jedoch während 24 Monaten ausgerichtet. *
 2
@@ -272,8 +270,8 @@ Der Regierungsrat regelt: *
 a.
 die Lohnfortzahlung bei selbstverschuldeter Arbeitsunfähigkeit;
 b.
-die Lohnfortzahlung bei Nichtantritt der Stelle infolge Krankheit oder
-Unfalls;
+die Lohnfortzahlung bei Nichtantritt der Stelle infolge Krankheit
+oder Unfalls;
 c.
 die Lohnfortzahlung bei Einstellung oder Kürzung von Versicherungsleistungen;
 d.
@@ -281,11 +279,11 @@ die Anrechnung von Leistungen Dritter, insbesondere von Versicherungen.
 4
 Er entscheidet über die Einrichtung einer Krankentaggeldversicherung und
 legt die Aufteilung der Prämien fest. *
+1
+
 Art. 19 *
 
 Lohnfortzahlung bei Mutterschaft *
-
-1
 
 Bei Mutterschaft hat die Angestellte Anspruch auf 16 Wochen bezahlten
 Urlaub. *
@@ -293,13 +291,14 @@ Urlaub. *
 Der Lohnfortzahlungsanspruch richtet sich nach dem Beschäftigungsumfang bei Antritt des Mutterschaftsurlaubs. *
 3
 Die Mutterschaftsentschädigung gemäss dem eidgenössischen Erwerbsersatzgesetz1) geht an den Kanton, soweit er die volle Gehaltszahlung erbringt. *
-Art. 19a * Vaterschaftsurlaub
 1
 
+Art. 19a * Vaterschaftsurlaub
 Bei Geburt eigener Kinder hat der Angestellte Anspruch auf fünf Tage bezahlten Urlaub.
 2
 Der Regierungsrat regelt dessen Bezug. Er kann weitere Formen des Vaterschaftsurlaubs vorsehen wie insbesondere einen Anspruch auf Bezug eines
 unbezahlten Urlaubs oder den Bezug des 13. Monatslohns in Form von bezahltem Urlaub.
+1
 
 1)
 
@@ -312,8 +311,6 @@ Art. 20
 
 Lohnfortzahlung bei Militär-, Zivilschutz- und zivilem Ersatzdienst *
 
-1
-
 Während des obligatorischen Militär-, Zivilschutz- und zivilen Ersatzdiensts
 wird der volle Lohn ausgerichtet. *
 2
@@ -322,6 +319,8 @@ und freiwillig geleisteten Diensten. *
 3
 Erwerbsausfallentschädigungen oder sonstige Vergütungen für Dienstleistungen, während denen der Lohn durch den Kanton ausgerichtet wird, fallen
 an den Kanton. *
+1
+
 Art. 21 *
 
 ……
@@ -330,60 +329,54 @@ Art. 22
 
 Unfallversicherung
 
-1
-
 Das Personal ist gegen Betriebsunfall versichert. In dieser Versicherung
 sind auch die Nichtbetriebsunfälle eingeschlossen.
+1
+
 Art. 23 *
 
 Berufliche Vorsorge
 
-1
-
 Der Landrat bestimmt Rechtsform, Aufgabe und Organisation der Einrichtung zur Gewährleistung der beruflichen Vorsorge für die Angestellten.
 2
-Die Angestellten sind nach Massgabe der Bestimmungen der Vorsorgeeinrichtung1) zur Entrichtung der Arbeitnehmerbeiträge verpflichtet und zum
-Bezug der Vorsorgeleistungen berechtigt.
+Die Angestellten sind nach Massgabe der Bestimmungen der Vorsorgeeinrichtung2) zur Entrichtung der Arbeitnehmerbeiträge verpflichtet und zum Bezug der Vorsorgeleistungen berechtigt.
+1
+
 Art. 24
 
 Ferien und Urlaub; Ausgleich von Mehrarbeit
 
-1
-
-Der Regierungsrat regelt die Ferien und die Urlaube 2) sowie den Ausgleich
+Der Regierungsrat regelt die Ferien und die Urlaube sowie den Ausgleich
 für angeordnete Mehrarbeit von erheblichem Umfang.
+1
 
 4. Pflichten des Personals
 Art. 25
 
 Allgemeine Pflichterfüllung
 
-1
-
 Wer im Staatsdienst steht:
 a.
-erfüllt seine Aufgaben rechtmässig, zielgerichtet, wirtschaftlich und
-zweckmässig und
+erfüllt seine Aufgaben rechtmässig, zielgerichtet, wirtschaftlich
+und zweckmässig und
 b.
 bildet sich den Erfordernissen der Stelle entsprechend weiter.
+1
+
 Art. 26 *
 
 Geheimhaltungspflicht *
 
+Die Angestellten sind zur Verschwiegenheit über dienstliche Angelegenheiten verpflichtet, die ihrer Natur nach oder gemäss besonderer Vorschrift geheim zu halten sind. *
 1
 
-Die Angestellten sind zur Verschwiegenheit über dienstliche Angelegenheiten verpflichtet, die ihrer Natur nach oder gemäss besonderer Vorschrift geheim zu halten sind. *
-1)
 2)
 
 6
 
 GS II D/2/1
-GS II A/6/6
 
 II A/6/1
-2
-
 Die Geheimhaltungspflicht gilt auch nach Beendigung des Arbeitsverhältnisses. *
 3
 Der Regierungsrat regelt die Entbindung von der Geheimhaltungspflicht im
@@ -391,11 +384,11 @@ Rahmen der Mitwirkung von Angestellten in zivil-, straf- und verwaltungsrechtlic
 4
 Von der Geheimhaltungspflicht ausgenommen sind Meldungen an die Anlauf- und Meldestelle nach Artikel 5a sowie spezialgesetzliche Anzeige- und
 Meldepflichten. *
+2
+
 Art. 27
 
 Nebenbeschäftigung, öffentliche Ämter *
-
-1
 
 Die Angestellten haben Nebenbeschäftigungen oder die Ausübung von öffentlichen Ämtern dem Kanton vorgängig zu melden. *
 2
@@ -410,88 +403,104 @@ Der Regierungsrat regelt die Tätigkeiten von Angestellten in Behörden,
 Kommissionen oder anderen Institutionen, an denen der Kanton beteiligt
 oder interessiert ist, insbesondere die Beanspruchung von Arbeitszeit und
 die Verwendung von Vergütungen. *
+1
+
 Art. 28
 
 Unvereinbarkeit mit dem Landratsamt
 
-1
-
 Dem Landrat dürfen nicht angehören: *
-a. * die Ratsschreiberin oder der Ratsschreiber, die sie oder ihn stellvertretende Person sowie die weiteren, vom Regierungsrat zu bezeichnenden Angestellten der Staatskanzlei und weiterer Stabsstellen, welche
-Aufgabenerfüllungen durch den Regierungsrat oder den Landrat massgeblich beeinflussen können;
-b. * der Leiter oder die Leiterin der Finanzkontrolle;
-c. * Angestellte, die direkt einer Departementsvorsteherin oder einem Departementsvorsteher unterstellt sind;
-d. * Angestellte, die direkt einer Person gemäss Buchstabe c unterstellt
-sind und eine Verwaltungseinheit leiten;
-e. * die Mitglieder der Leitungen von ausgegliederten Verwaltungseinheiten und von selbstständigen Aufgabenträgern des kantonalen öffentlichen Rechts;
-f. * die Mitglieder der Schulleitungen kantonaler Schulen;
-g. * die ordentlichen Staats- und Jugendanwältinnen und -anwälte;
-h. * die ordentlichen Gerichtsschreiberinnen und -schreiber;
-i. * die ständigen Mitglieder der Kindes- und Erwachsenenschutzbehörde.
+a. *
+die Ratsschreiberin oder der Ratsschreiber, die sie oder ihn stellvertretende Person sowie die weiteren, vom Regierungsrat zu bezeichnenden Angestellten der Staatskanzlei und weiterer Stabsstellen, welche Aufgabenerfüllungen durch den Regierungsrat
+oder den Landrat massgeblich beeinflussen können;
+b. *
+der Leiter oder die Leiterin der Finanzkontrolle;
+c. *
+Angestellte, die direkt einer Departementsvorsteherin oder einem
+Departementsvorsteher unterstellt sind;
+d. *
+Angestellte, die direkt einer Person gemäss Buchstabe c unterstellt sind und eine Verwaltungseinheit leiten;
+e. *
+die Mitglieder der Leitungen von ausgegliederten Verwaltungseinheiten und von selbstständigen Aufgabenträgern des kantonalen
+öffentlichen Rechts;
+f. *
+die Mitglieder der Schulleitungen kantonaler Schulen;
+g. *
+die ordentlichen Staats- und Jugendanwältinnen und -anwälte;
+h. *
+die ordentlichen Gerichtsschreiberinnen und -schreiber;
+i. *
+die ständigen Mitglieder der Kindes- und Erwachsenenschutzbehörde;
+1
 
 7
 
 II A/6/1
+j. *
+
+der Präsident bzw. die Präsidentin sowie der Vizepräsident bzw.
+die Vizepräsidentin der Kantonalen Schlichtungsbehörde.
+
 Art. 29
 
 Arbeitszeit
 
-1
-
 Der Regierungsrat regelt die Arbeitszeit der Angestellten. Er fördert neue
 Arbeitszeitmodelle.
+1
+
 Art. 30
 
 Tätigkeitsbereich und Stellvertretung
 
-1
-
 Angestellte können verpflichtet werden, Arbeiten auszuführen, für die sie
 nicht ausdrücklich angestellt worden sind, soweit ihnen dies aufgrund ihrer
 Voraussetzungen und Fähigkeiten sowie ihrer bisherigen Tätigkeit zugemutet werden kann. Insbesondere besteht eine Stellvertretungspflicht.
+1
+
 Art. 31
 
 Haftung für Schaden
 
-1
-
 Die Haftung für Schaden, den Angestellte des Kantons diesem oder Dritten
 zufügen, richtet sich nach dem Staatshaftungsgesetz 1).
+1
+
 Art. 32
 
 Ausstand
 
+Der Ausstand der Angestellten richtet sich nach Artikel 77 der Kantonsverfassung2) und nach den gesetzlichen Verfahrensordnungen.
 1
 
-Der Ausstand der Angestellten richtet sich nach Artikel 77 der Kantonsverfassung2) und nach den gesetzlichen Verfahrensordnungen.
 Art. 33 *
 
 Zuwendungen und andere Vorteile
 
+Bezüglich des Verbotes der Annahme von Zuwendungen und anderer Vorteile gilt für das Verwaltungs- und das Gerichtspersonal Artikel 28 des Regierungs- und Verwaltungsorganisationsgesetzes sinngemäss.
 1
 
-Bezüglich des Verbotes der Annahme von Zuwendungen und anderer Vorteile gilt für das Verwaltungs- und das Gerichtspersonal Artikel 28 des Regierungs- und Verwaltungsorganisationsgesetzes sinngemäss.
 Art. 34
 
 Wohnsitz
 
-1
-
 Wenn die Tätigkeit es erfordert, kann die zuständige Behörde für die Dauer
 des Arbeitsverhältnisses dazu verpflichten,
 a.
-den Wohnsitz an einem bestimmten Ort oder in einem bestimmten Gebiet zu nehmen oder
+den Wohnsitz an einem bestimmten Ort oder in einem bestimmten
+Gebiet zu nehmen oder
 b.
 eine Dienstwohnung zu beziehen.
+1
+
 Art. 35
 
 Administrativuntersuchung
 
+Bestehen Anhaltspunkte, dass Pflichten verletzt worden sind, kann die zuständige Behörde zur Klärung des Sachverhalts eine Administrativuntersuchung einleiten.
 1
 
-Bestehen Anhaltspunkte, dass Pflichten verletzt worden sind, kann die zuständige Behörde zur Klärung des Sachverhalts eine Administrativuntersuchung einleiten.
 Art. 36 *
-
 1)
 2)
 
@@ -508,32 +517,36 @@ Art. 37
 
 Beendigungsarten, Freistellung *
 
-1
-
 Das Arbeitsverhältnis endet durch:
 a.
 ordentliche Kündigung;
 b.
-Auflösung des Dienstverhältnisses durch auf die Amtsdauer gewählte
-Angestellte;
+Auflösung des Dienstverhältnisses durch auf die Amtsdauer
+gewählte Angestellte;
 c.
-Ablauf einer befristeten Anstellung oder Nichtwiederwahl nach Ablauf
-der Amtsdauer;
+Ablauf einer befristeten Anstellung oder Nichtwiederwahl nach Ablauf der Amtsdauer;
 d.
 Beendigung in gegenseitigem Einvernehmen;
 e.
 Beendigung aus wichtigen Gründen;
 f.
-disziplinarische Entlassung von auf die Amtsdauer gewählten Angestellten;
-g. * ……
-h. * Erreichen der Altersgrenze;
-i. * vorzeitige Pensionierung;
-k. * ……
+disziplinarische Entlassung von auf die Amtsdauer gewählten
+Angestellten;
+g. *
+……
+h. *
+Erreichen der Altersgrenze;
+i. *
+vorzeitige Pensionierung;
+k. *
+……
 l.
 Tod.
 2
 Über eine allfällige volle oder teilweise Freistellung bei Beendigung des
 Arbeitsverhältnisses entscheidet die zuständige Behörde. *
+1
+
 Art. 38 *
 
 ……
@@ -542,20 +555,18 @@ Art. 39
 
 Ordentliche Kündigung
 
-1
-
 Die Arbeitsverhältnisse können beidseitig unter Einhaltung der gesetzlichen oder vereinbarten Fristen und Termine aufgelöst werden.
 2
-Die Kündigung durch den Kanton setzt einen sachlich hinreichenden
-Grund voraus. *
+Die Kündigung durch den Kanton setzt einen sachlich hinreichenden Grund
+voraus. *
 3
 Die Bestimmungen des Schweizerischen Obligationenrechts über den
 Schutz bei Kündigung zur Unzeit gelten sinngemäss.
+1
+
 Art. 40
 
 Kündigungsfristen und -termine
-
-1
 
 Während der Probezeit kann das Arbeitsverhältnis jederzeit auf das Ende
 einer Woche gekündigt werden, unter Einhaltung der folgenden Fristen:
@@ -570,29 +581,28 @@ a.
 ein Monat beim unterjährigen Arbeitsverhältnis;
 b.
 drei Monate beim überjährigen Arbeitsverhältnis.
+3
+Die Kündigungsfrist kann vertraglich auf längstens sechs Monate verlängert werden.
+1
 
 9
 
 II A/6/1
-3
-
-Die Kündigungsfrist kann vertraglich auf längstens sechs Monate verlängert werden.
-4
 Die zuständige Behörde kann im Kündigungsfall dem Gesuch auf Abkürzung der Frist entsprechen.
+4
+
 Art. 41
 
 Beendigung im gegenseitigen Einvernehmen
 
-1
-
 Im gegenseitigen Einvernehmen kann das Arbeitsverhältnis jederzeit aufgelöst werden.
 2
 …… *
+1
+
 Art. 42
 
 Beendigung aus wichtigen Gründen
-
-1
 
 Bei Vorliegen wichtiger Gründe kann das Arbeitsverhältnis beidseitig ohne
 Einhaltung von Fristen jederzeit aufgelöst werden.
@@ -600,19 +610,14 @@ Einhaltung von Fristen jederzeit aufgelöst werden.
 Als wichtiger Grund gilt jeder Umstand, bei dessen Vorhandensein die
 Fortsetzung des Arbeitsverhältnisses bis zum nächstmöglichen ordentlichen
 Beendigungstermin nicht zumutbar ist.
-Art. 43 *
+1
 
-……
-
-Art. 44 *
-
-……
-
+Art. 43–44 *
 Art. 45
 
-Erreichen Altersgrenze, aufgeschobene Pensionierung *
+……
 
-1
+Erreichen Altersgrenze, aufgeschobene Pensionierung *
 
 Das Arbeitsverhältnis endet ohne Kündigung auf das Ende des Monats, in
 welchem die angestellte Person das 65. Altersjahr vollendet. *
@@ -623,9 +628,9 @@ jedoch bis zum Ende des Monats, in welchem die angestellte Person das
 3
 Der Regierungsrat kann für besondere Arbeitsverhältnisse abweichende
 Termine festlegen. *
-Art. 45a * Vorzeitige Alterspensionierung
 1
 
+Art. 45a * Vorzeitige Alterspensionierung
 Angestellte können sich, unter Einhaltung einer sechsmonatigen Kündigungsfrist, ab dem vollendeten 60. Altersjahr vorzeitig pensionieren lassen.
 2
 Die vorzeitige Pensionierung kann durch den Kanton angeordnet werden,
@@ -633,20 +638,20 @@ wenn sachlich hinreichende Gründe vorliegen.
 3
 Der Kanton kann vorzeitige Pensionierungen finanziell unterstützen. Der
 Regierungsrat legt die entsprechenden Leistungen fest.
-Art. 45b * Pensionierung aus gesundheitlichen Gründen
 1
 
-Das Arbeitsverhältnis endet ohne Kündigung im Umfang des Invaliditätsgrads.
-10
+Art. 45b * Pensionierung aus gesundheitlichen Gründen
+Das Arbeitsverhältnis endet ohne Kündigung im Umfang des Invaliditäts grads.
+1
 
-II A/6/1
 Art. 46 *
+
+10
 
 ……
 
+II A/6/1
 Art. 46a * Besondere Beendigungsfolgen
-1
-
 Wird ein Arbeitsverhältnis aufgrund einer Aufhebung oder Anpassung der
 Stelle an geänderte organisatorische, betriebliche oder wirtschaftliche Gegebenheiten aufgelöst, ohne dass der angestellten Person eine andere zumutbare Stelle angeboten werden kann, wird eine Abfindung von höchstens
 zwölf Monatslöhnen ausgerichtet. Der Regierungsrat legt die Höhe in Abhängigkeit zum Lebens- und Dienstalter, allfälliger Unterstützungspflichten
@@ -657,7 +662,8 @@ ausgerichtet werden. Sie darf maximal die Höhe des Lohns betragen, der bis
 zur Beendigung des Arbeitsverhältnisses unter Einhaltung der Kündigungsfrist geschuldet wäre.
 3
 Die Entschädigung bei einer angeordneten vorzeitigen Pensionierung ohne
-sachlich hinreichenden Grund richtet sich nach Artikel 55a Absatz 1 Buchstabe a und Absatz 2.
+sachlich hinreichenden Grund richtet sich nach Artikel 55a Absatz 1 Buch stabe a und Absatz 2.
+1
 
 6. Auf die Amtsdauer gewähltes Personal
 Art. 47
@@ -671,15 +677,13 @@ Art. 48
 
 Auflösung des Arbeitsverhältnisses durch die Angestellten
 
-1
-
 Die Angestellten können durch schriftliche Mitteilung an den Regierungsrat
 bzw. die Verwaltungskommission der Gerichte das Arbeitsverhältnis jederzeit binnen sechs Monaten auf das Monatsende auflösen.
+1
+
 Art. 49
 
 Wiederwahl und Nichtwiederwahl durch Behörden
-
-1
 
 Die Wahlbehörden können von der Wiederwahl von Angestellten absehen,
 wenn zureichende Gründe vorliegen.
@@ -688,8 +692,9 @@ Das Wiederwahlverfahren im Landrat richtet sich nach der Landratsverordnung1). W
 Stellungnahme der betreffenden Person im Bericht zuhanden des Landrates
 auf.
 3
-Bei Beschwerden betreffend das Wiederwahlverfahren vor dem Landrat
-gilt Artikel 55 Absatz 3 sinngemäss.
+Bei Beschwerden betreffend das Wiederwahlverfahren vor dem Landrat gilt
+Artikel 55 Absatz 3 sinngemäss.
+1
 
 1)
 
@@ -702,8 +707,6 @@ Art. 50
 
 Massnahmen bei Verletzung der Pflichten
 
-1
-
 Die vorsätzliche oder fahrlässige Verletzung von Pflichten kann disziplinarisch geahndet werden. Als Disziplinarmassnahmen fallen Verweis, Kürzung
 oder Aufhebung der ordentlichen Besoldungserhöhung, vorübergehende
 Einstellung der Tätigkeit, Versetzung ins provisorische Arbeitsverhältnis,
@@ -713,20 +716,19 @@ Disziplinarbehörden sind die jeweiligen zuständigen Behörden gemäss Artikel 
 oder dem Landrat gewähltem Personal. *
 3
 Die Entschädigung bei einer ungerechtfertigten disziplinarischen Entlassung und der Lohnfortzahlungsanspruch richten sich nach Artikel 55a Absatz 1 Buchstaben a und b sowie Absatz 2. *
+1
+
 Art. 51
 
 Übrige Bestimmungen
 
-1
-
 Im Übrigen gelten für das auf die Amtsdauer gewählte Personal die Bestimmungen gemäss diesem Gesetz und den zugehörigen Ausführungsbestimmungen.
+1
 
 7. Bearbeitung von Personendaten *
 Art. 52
 
 Personendaten von Angestellten und Bewerbenden *
-
-1
 
 Die für den Vollzug dieses Gesetzes zuständigen Stellen dürfen Personendaten und besonders schützenswerte Personendaten bearbeiten, soweit
 diese für die Durchführung des Arbeitsverhältnisses geeignet und notwendig
@@ -735,8 +737,9 @@ sind. *
 Im Hinblick auf die Besetzung einer Stelle dürfen die zuständigen Stellen
 Personendaten beschaffen und verwenden, soweit diese für die Beurteilung
 der Eignung, der Leistung und des Verhaltens für das Arbeitsverhältnis geeignet und notwendig sind. *
-Art. 53
 1
+
+Art. 53
 
 Elektronische Datenbewirtschaftung *
 
@@ -746,6 +749,7 @@ der Aufgaben nach diesem Gesetz und seiner Ausführungsbestimmungen. *
 Als Betreiber der Personalinformationssysteme ist der zentrale Personaldienst verantwortlich für die Einhaltung der datenschutzrechtlichen Vorgaben. Er entscheidet über die datenschutzrechtlichen Ansprüche der Betroffenen. *
 3
 Der Regierungsrat regelt die Zugriffs- und Bearbeitungsrechte. *
+1
 
 12
 
@@ -754,36 +758,37 @@ Art. 54
 
 Bekanntgabe von Personendaten *
 
-1
-
 Personendaten von Angestellten dürfen bekannt gegeben werden: *
-a. * wenn eine gesetzliche Grundlage es erlaubt oder wenn es im Einzelfall
-zur Erfüllung einer öffentlichen Aufgabe der Empfänger notwendig ist;
-b. * wenn die betroffene Person im Einzelfall eingewilligt hat;
-c. * für den Staatskalender, Behördenverzeichnisse und ähnliche Publikationen;
-d. * an die vorgesetzte Organisationseinheit, wenn diese die Daten im Rahmen ihrer Aufsichtstätigkeit benötigt.
+a. *
+wenn eine gesetzliche Grundlage es erlaubt oder wenn es im Einzelfall zur Erfüllung einer öffentlichen Aufgabe der Empfänger notwendig ist;
+b. *
+wenn die betroffene Person im Einzelfall eingewilligt hat;
+c. *
+für den Staatskalender, Behördenverzeichnisse und ähnliche Publikationen;
+d. *
+an die vorgesetzte Organisationseinheit, wenn diese die Daten im
+Rahmen ihrer Aufsichtstätigkeit benötigt.
 2
 Der zentrale Personaldienst kann vorgesetzten Personen Personendaten
 von Angestellten, die sie zur Durchführung des Arbeitsverhältnisses benötigen, im Rahmen eines Abrufverfahrens zugänglich machen. *
+1
 
 8. Rechtsschutz- und Ausführungsbestimmungen
 Art. 54a * Vorsorgliche Massnahmen
-1
-
 Angestellte können versetzt oder unter Einstellung der Lohnzahlungen im
 Arbeitsverhältnis eingestellt werden, wenn:
 a.
-genügend Hinweise auf das Vorliegen eines wichtigen Grunds für die
-Auflösung eines Arbeitsverhältnisses oder für die disziplinarische Entlassung bestehen;
+genügend Hinweise auf das Vorliegen eines wichtigen Grunds für
+die Auflösung eines Arbeitsverhältnisses oder für die disziplinarische Entlassung bestehen;
 b.
 wegen eines Verbrechens oder Vergehens ein Strafverfahren eingeleitet worden ist;
 c.
 zwingende öffentliche Interessen es erfordern.
+1
+
 Art. 55
 
 Verfahren bei Streitigkeiten; Rechtsschutz
-
-1
 
 Bei Streitigkeiten aus dem öffentlich-rechtlichen Arbeitsverhältnis oder
 über dessen Beendigung streben die Vertragspartner eine Einigung an.
@@ -800,6 +805,8 @@ Amtes wegen oder auf Antrag anordnet. *
 4
 Im Übrigen richtet sich der Rechtsschutz gegen Verfügungen und Entscheide gestützt auf dieses Gesetz und seine Ausführungsbestimmungen
 nach dem Verwaltungsrechtspflegegesetz. 1)
+1
+
 1)
 
 GS III G/1
@@ -808,21 +815,17 @@ GS III G/1
 
 II A/6/1
 Art. 55a * Beschwerdeentscheid bei Kündigungen
-1
-
 Heisst die Beschwerdeinstanz die Beschwerde gegen eine durch den
 Kanton ausgesprochene Kündigung gut, so kann sie:
 a.
 der angestellten Person eine Entschädigung zusprechen, wenn die
 Kündigung ohne sachlich hinreichende Gründe oder ohne wichtige
-Gründe ausgesprochen wurde, sich als missbräuchlich nach Artikel 336 Obligationenrecht erweist oder Verfahrensvorschriften verletzt
-worden sind;
+Gründe ausgesprochen wurde, sich als missbräuchlich nach Artikel 336 Obligationenrecht erweist oder Verfahrensvorschriften verletzt worden sind;
 b.
-die Fortzahlung des Lohnes bis zum Ablauf der ordentlichen Kündigungsfrist oder des befristeten Arbeitsvertrags anordnen, wenn wichtige Gründe fehlen;
+die Fortzahlung des Lohnes bis zum Ablauf der ordentlichen Kündigungsfrist oder des befristeten Arbeitsvertrags anordnen, wenn
+wichtige Gründe fehlen;
 c.
-das Arbeitsverhältnis bis zum Ablauf der ordentlichen Kündigungsfrist
-erstrecken, wenn Vorschriften über den zeitlichen Kündigungsschutz
-verletzt worden sind.
+das Arbeitsverhältnis bis zum Ablauf der ordentlichen Kündigungsfrist erstrecken, wenn Vorschriften über den zeitlichen Kündigungsschutz verletzt worden sind.
 2
 Die Entschädigung nach Absatz 1 Buchstabe a beträgt höchstens zwölf
 Monatslöhne. Die Beschwerdeinstanz setzt sie unter Berücksichtigung
@@ -833,11 +836,11 @@ der angestellten Person die bisherige oder eine andere zumutbare Stelle anbieten
 4
 An die Lohnzahlungen nach Absatz 1 Buchstabe b hat sich die angestellte
 Person anrechnen zu lassen, was sie infolge Beendigung des Arbeitsverhältnisses erspart und durch anderweitige Arbeit verdient oder zu verdienen absichtlich unterlassen hat.
+1
+
 Art. 56
 
 Ausführungsbestimmungen und -vereinbarungen
-
-1
 
 Der Regierungsrat erlässt die näheren Bestimmungen über die Rechte und
 Pflichten der Angestellten, insbesondere über die Arbeitszeit, den Bezug
@@ -849,6 +852,7 @@ mit dem Personal festzulegen.
 3
 Vorbehalten bleiben Bestimmungen in Gesetzen oder landrätlichen Verordnungen, die Leitungsorgane von ausgegliederten Verwaltungseinheiten zum
 selbstständigen Erlass von Regelungen für ihr Personal ermächtigen.
+1
 
 9. Schluss- und Übergangsbestimmungen
 Art. 57 *
@@ -862,8 +866,6 @@ Art. 58
 
 Übergangsbestimmungen
 
-1
-
 Für alle beim Inkrafttreten dieses Gesetzes bereits bestehenden Arbeitsverhältnisse gelten ab diesem Zeitpunkt das Personalgesetz und seine Ausführungserlasse.
 2
 Bei den gemäss neuem Recht durch öffentlich-rechtlichen Vertrag zu regelnden Funktionen gelten für die bestehenden Arbeitsverhältnisse die Regelbestimmungen dieses Gesetzes als Vertragsinhalt, soweit nicht schriftlich
@@ -874,37 +876,39 @@ nicht gemäss den Regelbestimmungen dieses Gesetzes in ein unbefristetes
 Arbeitsverhältnis übernommen werden, so ist dies wie eine ordentliche Kündigung zu eröffnen und zu begründen.
 4
 Für Arbeitsverhältnisse, die beim Inkrafttreten des Personalgesetzes bereits gekündigt, aber noch nicht aufgelöst sind, gilt bisheriges Recht.
-Art. 58a * Übergangsbestimmung zu den Änderungen vom 1. Mai 2016
 1
 
+Art. 58a * Übergangsbestimmung zu den Änderungen vom 1. Mai 2016
 Für streitige personalrechtliche Verfahren, welche bei Inkrafttreten dieser
 Änderungen rechtshängig sind, findet das bisherige Recht bis zum
 rechtskräftigen Abschluss des Verfahrens Anwendung.
 2
 Im Übrigen gelten die Änderungen für alle bestehenden Anstellungsverhältnisse ab Inkrafttreten.
+1
+
 Art. 59
 
 Vollzug
 
-1
-
 Der Regierungsrat bzw. die Verwaltungskommission der Gerichte ist mit
 dem Vollzug beauftragt.
+1
+
 Art. 60
 
 Aufhebung bisherigen Rechts
 
-1
-
 Mit dem Inkrafttreten dieses Gesetzes werden alle entgegenstehenden Bestimmungen aufgehoben, insbesondere der Beschluss vom 5. Mai 1963
 betreffend die Ausrichtung von Teuerungszulagen an die Rentner und ehemaligen Sparmitglieder der Beamten- und Lehrerversicherungskasse.
+1
+
 Art. 61
 
 Änderung bisherigen Rechts
 
+Mit dem Inkrafttreten dieses Gesetzes werden die folgenden Gesetze geändert:1)
 1
 
-Mit dem Inkrafttreten dieses Gesetzes werden die folgenden Gesetze geändert:1)
 Art. 62
 1
 
@@ -2107,6 +2111,16 @@ eingefügt
 
 SBE 2017 11
 
+07.05.2017
+
+01.07.2018
+
+Art. 28 Abs. 1, j.
+
+eingefügt
+
+SBE 2017 16
+
 18
 
 II A/6/1
@@ -2765,6 +2779,16 @@ eingefügt
 
 SBE 2017 11
 
+Art. 28 Abs. 1, j.
+
+07.05.2017
+
+01.07.2018
+
+eingefügt
+
+SBE 2017 16
+
 Art. 33
 
 02.05.2004
@@ -2905,16 +2929,6 @@ aufgehoben
 
 SBE 2015 34
 
-Art. 43 Abs. 3
-
-03.05.2015
-
-01.01.2016
-
-geändert
-
-SBE 2015 34
-
 20
 
 II A/6/1
@@ -2927,6 +2941,16 @@ Inkrafttreten
 Änderung
 
 SBE Fundstelle
+
+Art. 43 Abs. 3
+
+03.05.2015
+
+01.01.2016
+
+geändert
+
+SBE 2015 34
 
 Art. 43 Abs. 3, a.
 
