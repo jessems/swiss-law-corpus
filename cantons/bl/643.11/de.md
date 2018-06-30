@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "643.11"
 title: "Verordnung über das Gymnasium (Maturitätsschule und Fachmittelschule)"
 lang: "de"
-version: "2016-08-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/643.11/versions/1595/show_as_json"
+version: "2018-07-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/643.11/versions/2192/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2034"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über das Gymnasium \*
 
 (Maturitätsschule und Fachmittelschule)
 
-Vom 13.05.2003 (Stand 01.08.2016)
+Vom 13.05.2003 (Stand 01.07.2018)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
@@ -424,6 +424,42 @@ beschliesst:
 
 ###### § 35 \* …
 
+## 5.1a Schulleitungskonferenz \*
+
+###### § 35a \* Schulleitungskonferenz Gymnasien
+
+<sup>1</sup> Die Mitglieder der Schulleitungen der Gymnasien bilden die Schulleitungskonferenz der Gymnasien.
+
+<sup>2</sup> Die Schulleitungskonferenz berät und unterstützt die Hauptabteilungsleitung Mittelschulen der Dienststelle Berufsbildung, Mittelschulen und Hochschulen.
+
+<sup>3</sup> Zu ihren Aufgaben gehören insbesondere:
+
+- a. die Behandlung der schulübergreifenden Geschäfte, insbesondere die Weiterentwicklung der Gymnasien in pädagogischen Belangen;
+- b. die Koordination der Klassen- und Kursbildung;
+- c. die Festlegung des Anmeldetermins für die aus der Sekundarschule eintretenden Schülerinnen und Schüler in Absprache mit dem Amt für Volksschulen;
+- d. die Absprache über die Aufnahme von Schülerinnen und Schülern in Spezialfällen;
+- e. die Koordination der Lehrpläne und des Unterrichtsbetriebs;
+- f. die Koordination der Beurlaubungspraxis für die Schülerinnen und Schüler und die Lehrerinnen und Lehrer;
+- g. die Festlegung der Termine der Abschlussprüfungen und Abschlussfeiern;
+- h. die Koordination der Abschlussprüfungen, insbesondere der Erlass von inhaltlichen und formalen Rahmenbedingungen zur Sicherstellung der Vergleichbarkeit und Qualität derselben;
+- i. die Konzeption der externen Evaluation der Gymnasien;
+- j. die Umsetzung der Anstellungspolitik im Bereich der Lehrkräfte und Schuldienstangestellten im Rahmen der kantonalen Vorgaben;
+- k. die Planung des Bedarfs und der Nutzung des Schulraums;
+- l. die regelmässige Konsultation der Interessenvertreter und Organe der Gymnasiallehrerinnen- und Gymnasiallehrer über ihre das Bildungsangebot betreffenden Absichten;
+- m. die Sicherstellung der Information der Öffentlichkeit über die Ausbildungen an den Gymnasien (Maturitätsschule und Fachmittelschule);
+- n. die Vertretung der Gymnasien in sie betreffenden Fragen auf regionaler und schweizerischer Ebene sowie gegenüber Zubringer- und Abnehmerschulen;
+- o. die Koordination der Bildungsgänge mit den Abteilungen P und E der Sekundarschulen.
+
+###### § 35b \* Leitungskonferenz der Fachmittelschulen
+
+<sup>1</sup> Die Leiterinnen oder Leiter der Fachmittelschulen bilden die Leitungskonferenz der Fachmittelschulen.
+
+<sup>2</sup> Die Leitung der Konferenz wird in zweijährigem Turnus von einer Leiterin oder einem Leiter einer Fachmittelschule wahrgenommen.
+
+<sup>3</sup> Die Leitungskonferenz der Fachmittelschulen berät und unterstützt die Hauptabteilungsleitung Mittelschulen der Dienstelle Berufsbildung, Mittelschulen und Hochschulen.
+
+<sup>4</sup> Ihre Tätigkeiten richten sich nach den in § 35a vorgesehenen Aufgaben in Bezug auf die Fachmittelschulen, soweit diese nicht der Schulleitungskonferenz Gymnasien zugeordnet sind.
+
 ## 5.2 Schulrat
 
 ###### § 36 Zusammensetzung
@@ -600,6 +636,9 @@ GS 34.0985
 | 22.12.2015 | 01.01.2016 | § 8a Abs. 4 | aufgehoben | GS 2015.098 |
 | 22.12.2015 | 01.01.2016 | § 9 Abs. 1 | geändert | GS 2015.098 |
 | 23.08.2016 | 01.08.2016 | § 33 Abs. 3 | aufgehoben | GS 2016.036 |
+| 10.04.2018 | 01.07.2018 | Titel 5.1a | eingefügt | GS 2018.026 |
+| 10.04.2018 | 01.07.2018 | § 35a | eingefügt | GS 2018.026 |
+| 10.04.2018 | 01.07.2018 | § 35b | eingefügt | GS 2018.026 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -664,6 +703,9 @@ GS 34.0985
 | § 33 Abs. 3 | 23.08.2016 | 01.08.2016 | aufgehoben | GS 2016.036 |
 | § 34 Abs. 1, Bst. q. | 17.05.2011 | 01.08.2011 | geändert | GS 37.530 |
 | § 35 | 27.04.2010 | 01.08.2010 | aufgehoben | GS 37.69 |
+| Titel 5.1a | 10.04.2018 | 01.07.2018 | eingefügt | GS 2018.026 |
+| § 35a | 10.04.2018 | 01.07.2018 | eingefügt | GS 2018.026 |
+| § 35b | 10.04.2018 | 01.07.2018 | eingefügt | GS 2018.026 |
 | § 37 Abs. 1, Bst. a. | 27.04.2010 | 01.08.2010 | geändert | GS 37.69 |
 | § 38 | 27.04.2010 | 01.08.2010 | aufgehoben | GS 37.69 |
 | § 42 | 16.09.2008 | 01.11.2008 | totalrevidiert | GS 36.769 |
