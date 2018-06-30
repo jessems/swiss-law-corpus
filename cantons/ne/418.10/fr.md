@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "418.10"
 title: "Loi sur les aides à la formation"
 lang: "fr"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/55982/fr"
+version: "2018-07-01"
+source: "https://www.lexfind.ch/tolv/55983/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10541"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ sur les aides à la formation (LAF)
 
 Etat au
 er
-1 janvier 2015
+1 juillet 2018
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 vu l'accord intercantonal de la Conférence suisse des directeurs cantonaux de
@@ -119,26 +119,31 @@ prestations d'autres tiers sont insuffisantes.
 
 Ayants droit
 
-Art. 7 Peuvent bénéficier d’une aide à la formation pour autant que leur
+Art. 72) Peuvent bénéficier d’une aide à la formation pour autant que leur
 domicile déterminant au sens de l'article 8 soit dans le canton de Neuchâtel:
 a) les personnes de nationalité suisse;
-b) les citoyennes et citoyens suisses dont les parents vivent à l'étranger ou qui
-vivent à l'étranger sans leur parents, pour des formations en Suisse, si ces
-personnes n’ont pas droit à une aide en leur lieu de domicile étranger, ou si
-les montants alloués sont insuffisants par rapport aux standards
-neuchâtelois;
+b) les citoyennes et citoyens suisses dont les parents vivent à l’étranger ou qui
+vivent à l’étranger sans leurs parents, pour des formations en Suisse, si ces
+personnes n’ont pas droit à une aide en leur lieu de domicile étranger par
+défaut de compétence;
 c) les personnes de nationalité étrangère bénéficiaires d'un permis
 d'établissement ou les personnes titulaires d'un permis de séjour si elles
 séjournent légalement en Suisse depuis cinq ans ou depuis plus de trois
 ans dans le canton de Neuchâtel;
 d) les personnes domiciliées en Suisse et reconnues par la Suisse comme
 ayant la qualité de réfugiées ainsi que les personnes admises à titre
-provisoire domiciliées depuis plus de sept ans en Suisse et trois au moins
-dans le canton de Neuchâtel;
+
+2)
 
 2
 
+er
+
+Teneur selon L du 19 décembre 2017 (FO 2017 N° 51) avec effet au 1 juillet 2018
+
 418.10
+provisoire domiciliées depuis plus de sept ans en Suisse et trois au moins
+dans le canton de Neuchâtel;
 e) les ressortissantes et ressortissants des Etats membres de l'UE/AELE dans
 la mesure où, conformément à l'accord de libre circulation entre la
 Confédération suisse et la Communauté européenne et ses Etats membres
@@ -289,10 +294,10 @@ solutions transitoires.
 
 Le droit à une allocation échoit à l'obtention:
 
-a) au degré tertiaire A, d'un bachelor ou d'un master consécutif;
 4
 
 418.10
+a) au degré tertiaire A, d'un bachelor ou d'un master consécutif;
 b) au degré tertiaire B, de l'examen professionnel fédéral, de l'examen
 professionnel fédéral supérieur ou d'un diplôme d'école supérieure.
 3
@@ -353,7 +358,7 @@ de leur disponible et de leur prestation exigible.
 3
 
 La loi sur l’harmonisation et la coordination des prestations sociales
-(LHaCoPS), du 23 février 20052) est applicable.
+(LHaCoPS), du 23 février 20053) est applicable.
 Appréciation de la Art. 20 1Le Conseil d'Etat détermine les conditions auxquelles une prestation
 situation
 est exigible des tiers, la coordination et le calcul de cette prestation.
@@ -364,18 +369,18 @@ de calcul
 a) lorsque le requérant a atteint l'âge de 25 ans, ou
 b) lorsqu'il a déjà terminé une première formation donnant accès à un métier
 et a été financièrement indépendant pendant deux ans.
-3
 
-Il détermine les charges à prendre en compte et peut fixer des forfaits ou des
-charges maximales admissibles.
-
-2)
+3)
 
 RSN 831.4
 
 5
 
 418.10
+3
+
+Il détermine les charges à prendre en compte et peut fixer des forfaits ou des
+charges maximales admissibles.
 Montant maximal
 d'une aide
 complète
@@ -454,14 +459,14 @@ comporte toutes les indications nécessaires à son examen.
 
 Le renouvellement de l'aide à la formation fait également l'objet d'une
 demande.
-3
-
-La demande du requérant majeur financièrement dépendant de ses parents
-est présumée connue d’eux.
 
 6
 
 418.10
+3
+
+La demande du requérant majeur financièrement dépendant de ses parents
+est présumée connue d’eux.
 Plan de versement Art. 27
 
 Le paiement de l'aide à la formation s'effectue en principe par
@@ -492,10 +497,10 @@ Conseil d'Etat, puis, dans le même délai, auprès du Tribunal cantonal.
 2
 
 La procédure est régie par la loi sur la procédure et la juridiction
-administratives (LPJA), du 27 juin 19793).
+administratives (LPJA), du 27 juin 19794).
 Contraventions
 
-Art. 30a4)
+Art. 30a5)
 
 1
 
@@ -530,24 +535,21 @@ financière du bénéficiaire et de sa famille.
 
 Il fournit également, à la demande de l'autorité compétente, qui en fixe le
 genre, l'étendue et la fréquence, un rapport d'études périodique.
-Contrôles
 
-Art. 31a5) 1L’autorité compétente peut charger le service désigné par le
-Conseil d'Etat d'effectuer des contrôles portant sur les conditions d'octroi des
-
-3)
 4)
 5)
 
 RSN 152.130
 er
 Introduit par L du 5 novembre 2013 (FO 2013 N° 47) avec effet au 1 janvier 2014
-er
-Introduit par L du 5 novembre 2013 (FO 2013 N° 47) avec effet au 1 janvier 2014
 
 7
 
 418.10
+Contrôles
+
+Art. 31a6) 1L’autorité compétente peut charger le service désigné par le
+Conseil d'Etat d'effectuer des contrôles portant sur les conditions d'octroi des
 aides à la formation, sur la conformité de l'utilisation de celles-ci ou sur les
 conditions d’un remboursement des aides fournies au sens de la présente loi.
 2
@@ -609,14 +611,21 @@ Restitution
 Art. 34 1Lorsque des prestations ont été touchées indûment, l'autorité
 compétente en matière d'aides à la formation en exige le remboursement dans
 un délai de cinq ans après le dernier versement.
+
+6)
+
+8
+
+er
+
+Introduit par L du 5 novembre 2013 (FO 2013 N° 47) avec effet au 1 janvier 2014
+
+418.10
 2
 
 Il est renoncé à la restitution en tout ou partie lorsque l'intéressé était de
 bonne foi et que cette mesure le mettrait dans une situation difficile.
 
-8
-
-418.10
 TITRE III
 Dispositions financières
 Répartition des
@@ -624,21 +633,21 @@ dépenses entre
 l'Etat et les
 communes
 
-Art. 356) 1Le montant total net des bourses accordées est supporté à raison
+Art. 357) 1Le montant total net des bourses accordées est supporté à raison
 de 60% par l'Etat et de 40% par l'ensemble des communes.
 2
 
 Abrogé.
 
 Répartition des
-Art. 35a7) La part incombant
+Art. 35a8) La part incombant
 dépenses entre les fonction de la population.
 communes
 Modalités
 
 aux communes est répartie entre elles en
 
-Art. 35b8) Le Conseil d'Etat fixe les modalités du versement de la part des
+Art. 35b9) Le Conseil d'Etat fixe les modalités du versement de la part des
 communes à l'Etat.
 
 TITRE IV
@@ -657,20 +666,30 @@ périodes de formation antérieures à l'entrée en vigueur du nouveau droit.
 
 Les procédures de recours pendantes sont régies par l'ancien droit.
 
+Disposition
+transitoire relative
+à la modification
+du 19 décembre
+2017
+
+Art. 37a10) L’article 7, lettre b n’est pas applicable aux personnes qui
+bénéficient d’une aide à la formation au moment de son entrée en vigueur et
+ce jusqu’à la fin de la formation en cours.
+
 Abrogation
 et modification du
 droit en vigueur
 
-Art. 38 1La loi sur les bourses d'études et de formation, du 1er février 19949),
+Art. 38 1La loi sur les bourses d'études et de formation, du 1er février 199411),
 est abrogée.
 2
 
 Sont remplacés par le terme "loi sur les aides à la formation", le terme "loi sur
 les bourses" figurant à l'article 2, alinéa 5, de la loi sur le fonds pour la
-formation et le perfectionnement professionnels, du 17 août 199910), et le
+formation et le perfectionnement professionnels, du 17 août 199912), et le
 terme "loi sur les bourses d'études et d'apprentissage" aux articles 2, lettre b,
 4, alinéa 1, et 7 du décret sur le fonds pour l'encouragement des études et de
-la formation professionnelle, du 3 février 199311).
+la formation professionnelle, du 3 février 199313).
 Entrée en vigueur
 
 Art. 39
@@ -683,26 +702,32 @@ La présente loi est soumise au référendum facultatif.
 
 Le Conseil d'Etat pourvoit, s'il y a lieu, à sa promulgation et à son exécution. Il
 fixe la date de son entrée en vigueur.
-
-Loi promulguée par le Conseil d'Etat en date du 8 avril 2013.
-L'entrée en vigueur est fixée avec effet au 1er juillet 2013.
-
-6)
+7)
 
 er
 
 Teneur selon L du 18 février 2014 (FO 2014 N° 11) avec effet au 1 janvier 2015
 er
 Introduit par L du 18 février 2014 (FO 2014 N° 11) avec effet au 1 janvier 2015
-8)
+9)
 er
 Introduit par L du 18 février 2014 (FO 2014 N° 11) avec effet au 1 janvier 2015
-9)
-FO 1994 N° 12
 10)
-RSN 414.111
+er
+Introduit par L du 19 décembre 2017 (FO 2017 N° 51) avec effet au 1 juillet 2018
 11)
+FO 1994 N° 12
+12)
+RSN 414.111
+13)
 RSN 418.11
-7)
+8)
 
 9
+
+418.10
+
+Loi promulguée par le Conseil d'Etat en date du 8 avril 2013.
+L'entrée en vigueur est fixée avec effet au 1er juillet 2013.
+
+10
