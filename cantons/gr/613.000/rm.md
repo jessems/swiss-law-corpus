@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "613.000"
 title: "Polizeigesetz des Kantons Graubünden"
 lang: "rm"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/44006/rm"
+version: "2018-07-01"
+source: "https://www.lexfind.ch/tolv/44009/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8176"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 613.000
 
 Lescha da polizia dal chantun Grischun (LPol)
-dals 20-10-2004 (versiun dals 01-01-2018)
+dals 20-10-2004 (versiun dals 01-07-2018)
 
 Il cussegl grond dal chantun Grischun,
 sa basond sin l'art. 79 da la constituziun chantunala1), suenter avair gì invista da la
@@ -75,7 +75,9 @@ Ella ademplescha autras incumbensas ch'èn surdadas ad ella tras la
 legislaziun.
 
 Art. 3
-Incumbensas da las vischnancas
+
+Vischnancas
+1. incumbensas *
 1
 Las vischnancas adempleschan las incumbensas da polizia ch'èn surdadas ad ellas
 tras la legislaziun. Ellas pon relaschar atgnas prescripziuns per las incumbensas, la
@@ -83,6 +85,16 @@ furmaziun e l'equipament da la polizia communala.
 2
 Sche la polizia communala ademplescha sias incumbensas en unifurma u armada, è
 necessaria ina furmaziun da polizia adequata.
+Art. 3a *
+2. utilisaziun da terren public
+1
+Per manifestaziuns sin terren public dovri ina permissiun da la vischnanca
+cumpetenta.
+2
+Las vischnancas èn obligadas da consultar la polizia chantunala avant che dar ina
+permissiun, sch'i sto vegnir fatg quint che la polizia stoppia entrar en acziun.
+3
+La permissiun po vegnir concedida cun cundiziuns e cun pretensiuns.
 Art. 4
 Collavuraziun cun la confederaziun, cun ils chantuns e cun l'exteriur
 1
@@ -101,6 +113,10 @@ da polizia.
 5
 La polizia chantunala collavura directamain cun ils organs da polizia e cun las
 autoritads da segirezza dals chantuns, da la confederaziun e da l'exteriur.
+
+2
+
+613.000
 Art. 5
 Collavuraziun cun las vischnancas
 1
@@ -115,12 +131,7 @@ restituind ils custs. L'artitgel 4 alineas 3 e 4 valan confurm al senn.
 Sin dumonda d'ina vischnanca po la regenza reglar contractualmain che la polizia
 chantunala surpiglia cunter indemnisaziun permanentamain las incumbensas da la
 polizia communala.
-
-2
-
-613.000
 4
-
 Ella po reglar contractualmain cun ina vischnanca che las incumbensas da la
 polizia chantunala vegnian surdadas cunter indemnisaziun a la polizia communala,
 uschenavant che quai para dad esser raschunaivel per la chaussa e che las premissas
@@ -159,10 +170,15 @@ L'agir da la polizia po sa drizzar cunter autras persunas, sche:
 a)
 ins sto sa defender cunter in disturbi considerabel u cunter in privel
 considerabel che smanatscha directamain;
+
+3
+
+613.000
 b)
+c)
+
 mesiras cunter disturbaders na pon betg vegnir prendidas ad ura u n'èn betg
 empermettentas; e
-c)
 quai è raschunaivel per las persunas pertutgadas.
 
 3. Mesiras da polizia
@@ -172,11 +188,7 @@ Fermar, constatar l'identitad
 Per ademplir ina incumbensa da polizia po la polizia chantunala fermar ina
 persuna, constatar sia identitad e sclerir, sch'ella vegn tschertgada u sch'i vegnan
 tschertgads ses vehichel u animals ed auters objects ch'ella porta cun sai.
-3
-
-613.000
 2
-
 Sin dumonda è la persuna fermada obligada da far indicaziuns davart sia persuna,
 da mussar attests d'identitad ch'ella porta cun sai, da mussar objects ch'ella tegna en
 salv e d'avrir recipients e vehichels per quest intent.
@@ -219,7 +231,11 @@ per sclerir crims e delicts;
 e)
 che sa rechatta en l'arrest d'extradiziun u per la quala igl exista in scumond
 d'entrada.
+4
+
+613.000
 2
+
 Mesiras dal servetsch d'identificaziun cumpiglian oravant tut la registraziun
 d'improntas dals dets e da las palmas-maun, la constataziun da segns corporals
 caracteristics, mesiraziuns, registraziuns fotograficas, emprovas da la scrittira e da la
@@ -234,9 +250,6 @@ privels.
 En spezial po ella:
 a)
 ordinar a persunas da bandunar in tschert lieu u territori;
-4
-
-613.000
 b)
 scumandar da metter pe en objects, en bains immobigliars u en territoris;
 c)
@@ -282,7 +295,12 @@ ina periclitaziun considerabla da la segirezza publica e da l'urden public;
 b)
 quai è necessari per impedir ch'in fatg penal grev imminent e smanatschant
 vegnia commess u cuntinuà;
+
+5
+
+613.000
 c)
+
 ella è sa retirada u vul sa retrair tras fugia da l'execuziun d'in chasti che
 privescha da la libertad u d'ina mesira che privescha da la libertad;
 d)
@@ -295,10 +313,6 @@ circumstanzas permettan quai – d'infurmar ina persuna da sia confidenza.
 3
 La persuna na dastga betg vegnir tegnida en fermanza da polizia pli ditg che
 absolutamain necessari, maximalmain però 24 uras.
-
-5
-
-613.000
 Art. 16 *
 Intervenziun en cas da violenza a chasa
 1
@@ -344,7 +358,11 @@ lescha;
 c)
 igl exista in suspect motivà ch'ella tegnia en salv objects che ston vegnir
 sequestrads;
+6
+
+613.000
 d)
+
 ella sa chatta visiblamain en in stadi che excluda l'affirmaziun libra da la
 voluntad e la perquisiziun è necessaria per sia protecziun u per la constataziun
 da sia identitad.
@@ -358,11 +376,7 @@ La polizia chantunala po perquirir vehichels ed auters objects, sche:
 a)
 els vegnan tegnids en salv d'ina persuna che dastga vegnir perquirida tenor
 l'artitgel 17;
-6
-
-613.000
 b)
-
 igl exista in suspect ch'i sa chattia en quels ina persuna che vegn tegnida en
 fermanza illegalmain u che sto vegnir prendida en fermanza;
 c)
@@ -407,7 +421,11 @@ cunter perdita u cunter donn da la chaussa.
 2
 Uschespert che las premissas per la sequestraziun n'èn betg pli avant maun, sto la
 polizia chantunala dar enavos las chaussas a la persuna autorisada.
+7
+
+613.000
 3
+
 Sche questas chaussas na vegnan betg retratgas malgrà in invit cun fixaziun da
 termin, sche nagin na pretenda enavos las chaussas u sch'ellas èn suttamessas ad ina
 sminuziun svelta da la valur, dastgan ellas vegnir utilisadas u, sch'ina utilisaziun n'è
@@ -418,12 +436,7 @@ Diever da meds tecnics
 Per la defensiun cunter gronds privels po la polizia chantunala – tenor il princip da
 proporziunalitad – far diever da meds tecnics e tangar il sectur secret per ademplir
 sias incumbensas.
-
-7
-
-613.000
 2
-
 Premess ch'i n'existan naginas prescripziuns sin basa da leschas spezialas, propona
 la polizia chantunala per mauns da la dretgira chantunala da mesiras repressivas da
 permetter ina intervenziun en il sectur secret. *
@@ -465,7 +478,12 @@ b)
 per fermar persunas che han commess in grev crim u in grev delict u che
 vegnan suspectadas fermamain d'avair commess quai e ch'emprovan da
 mitschar da l'arrestaziun u da la privaziun da la libertad;
+
+8
+
+613.000
 c)
+
 sche infurmaziuns u constataziuns motiveschan la tschertezza u il ferm
 suspect che persunas sajan in privel per il corp e per la vita dad auters u
 ch'ellas emprovian da mitschar da l'arrestaziun u da la privaziun da la libertad;
@@ -479,9 +497,6 @@ potenzial da donn.
 Sche las circumstanzas permettan quai, sto in cler avertiment preceder il diever da
 l'arma da fieu.
 
-8
-
-613.000
 5. Orientaziun da la publicitad
 Art. 26
 Infurmaziun
@@ -521,8 +536,13 @@ La polizia chantunala po trametter datas da persunas a terzas persunas, uschenav
 che quai è previs tenor la lescha u indispensabel per:
 a)
 ademplir las incumbensas da polizia u
+9
+
+613.000
 b)
+
 la defensiun cunter in privel per la segirezza publica e per l'urden public.
+
 Art. 30
 Detagls
 1
@@ -531,9 +551,6 @@ la dimensiun, l'autorisaziun d'access, la durada da conservaziun e la transmissi
 las datas registradas, lur extincziun sco er la procedura d'infurmaziun e da
 rectificaziun.
 
-9
-
-613.000
 7. Organisaziun da la polizia chantunala
 Art. 31
 Organisaziun
@@ -571,13 +588,6 @@ d'incumbensas da polizia, uschenavant che quellas adempleschan las premissas
 necessarias respectivas. Lur cumparsa sto sa differenziar cleramain da la cumparsa
 da la polizia chantunala e da la polizia communala, spezialmain areguard ils segns
 caracteristics, ils vehichels ed ils documents da legitimaziun.
-2
-La delegaziun d'incumbensas sto vegnir reglada cun ils dretgs e l'obligaziun
-colliads cun quai en in contract dal dretg public.
-3
-Las vischnancas annunzian a la polizia chantunala la delegaziun d'incumbensas da
-polizia a terzas persunas.
-
 1)
 
 10
@@ -585,6 +595,14 @@ polizia a terzas persunas.
 DG 613.100
 
 613.000
+2
+
+La delegaziun d'incumbensas sto vegnir reglada cun ils dretgs e l'obligaziun
+colliads cun quai en in contract dal dretg public.
+3
+Las vischnancas annunzian a la polizia chantunala la delegaziun d'incumbensas da
+polizia a terzas persunas.
+
 9. Indemnisaziun da custs e da donns
 Art. 35
 Indemnisaziun da custs
@@ -625,6 +643,10 @@ surlascha tals objects a persunas betg cumplainamain responsablas penalmain
 u a giuvenils sut 18 onns senza als survegliar confurm a l'obligaziun;
 c)
 dat armas, materia explosiva u muniziun a persunas sturnas.
+
+11
+
+613.000
 Art. 36b *
 Possess chastiabel d'utensils da laders
 1
@@ -639,9 +661,6 @@ sto quintar che quels èn destinads per il diever tar in ladernitsch, tar ina ra
 u tar in mazzament.
 2
 Ils utensils vegnan confiscads.
-11
-
-613.000
 Art. 36c *
 Periclitaziun tras fieus artifizials
 1
@@ -683,6 +702,9 @@ Cumportament malonest, disturbi da la quietezza
 1
 Tgi che violescha publicamain ed en moda massiva la morala e la creanza u tgi che
 chaschuna canera nunnecessaria, vegn chastià cun multa.
+12
+
+613.000
 Art. 36h *
 Tartagnar proprietad estra
 1
@@ -691,14 +713,6 @@ vegn chastià cun multa, premess ch'i na sa tractia betg da donn material tenor 
 144 CP1).
 2
 Sch'i vegn tartagnà proprietad privata, vegn quai persequità mo sin proposta.
-
-1)
-
-12
-
-CS 311.0
-
-613.000
 Art. 36i *
 Agid illegal a sasez
 1
@@ -746,19 +760,18 @@ Art. 36n *
 1
 Persunas che n'adempleschan betg l'obligaziun d'annunzia tenor l'artitgel 36l,
 vegnan chastiadas cun ina multa fin 10 000 francs.
-
-11. Disposiziuns finalas *
-Art. 37
-
 1)
 
-Midada dal dretg vertent1)
-
-Las midadas dal dretg vertent na vegnan betg inditgadas.
+CS 311.0
 
 13
 
 613.000
+11. Disposiziuns finalas *
+Art. 37
+
+Midada dal dretg vertent1)
+
 Art. 38
 Disposiziun transitorica
 1
@@ -776,11 +789,13 @@ Questa lescha è suttamessa al referendum facultativ.
 2
 La regenza fixescha il termin da l'entrada en vigur 3) da questa lescha.
 
+1)
 2)
 3)
 
 14
 
+Las midadas dal dretg vertent na vegnan betg inditgadas.
 DG 613.100
 Il termin da referendum è scadì ils 26 da schaner 2005 senza ch'el saja vegnì duvrà; messa
 en vigur cun CR dals 21 da zercladur 2005 per il 1. da fanadur 2005.
@@ -816,6 +831,8 @@ Conclus
 02-09-2016
 02-09-2016
 02-09-2016
+17-10-2017
+17-10-2017
 
 Entrada en vigur
 01-07-2005
@@ -845,6 +862,8 @@ Entrada en vigur
 01-01-2018
 01-01-2018
 01-01-2018
+01-07-2018
+01-07-2018
 
 Element
 relasch
@@ -874,6 +893,8 @@ Art. 16 al. 2
 Art. 36l
 Art. 36m
 Art. 36n
+Art. 3
+Art. 3a
 
 Modificaziun
 emprima versiun
@@ -903,6 +924,8 @@ midada
 integraziun
 integraziun
 integraziun
+midada dal titel
+integraziun
 
 Publicaziun en la CUL
 2010, 2491
@@ -928,6 +951,8 @@ Publicaziun en la CUL
 2017-023
 2017-023
 2017-023
+2018-002
+2018-002
 
 15
 
@@ -937,6 +962,8 @@ Tabella da las modificaziuns - tenor element
 Element
 relasch
 Art. 1 al. 3
+Art. 3
+Art. 3a
 Art. 14
 Art. 16
 Art. 16 al. 1
@@ -968,6 +995,8 @@ Titel 11.
 Conclus
 20-10-2004
 16-10-2010
+17-10-2017
+17-10-2017
 07-12-2011
 27-08-2009
 02-02-2016
@@ -997,6 +1026,8 @@ Conclus
 Entrada en vigur
 01-07-2005
 01-01-2011
+01-07-2018
+01-07-2018
 01-01-2013
 01-01-2010
 01-01-2017
@@ -1026,6 +1057,8 @@ Entrada en vigur
 Modificaziun
 emprima versiun
 midada
+midada dal titel
+integraziun
 revisiun totala
 revisiun totala
 midada
@@ -1054,6 +1087,8 @@ integraziun
 
 Publicaziun en la CUL
 2010, 2407
+2018-002
+2018-002
 2016-001
 2016-001
 2010, 2491

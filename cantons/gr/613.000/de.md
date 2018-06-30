@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "613.000"
 title: "Polizeigesetz des Kantons Graubünden"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/44006/de"
+version: "2018-07-01"
+source: "https://www.lexfind.ch/tolv/44009/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8176"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 613.000
 
 Polizeigesetz des Kantons Graubünden (PolG)
-Vom 20. Oktober 2004 (Stand 1. Januar 2018)
+Vom 20. Oktober 2004 (Stand 1. Juli 2018)
 
 Der Grosse Rat des Kantons Graubünden,
 gestützt auf Art. 79 der Kantonsverfassung1),
@@ -67,13 +67,24 @@ Sie gewährt polizeiliche Unterstützung bei Grossanlässen;
 Sie erfüllt andere ihr durch die Gesetzgebung übertragene Aufgaben.
 
 Art. 3
-Aufgaben der Gemeinden
+
+Gemeinden
+1. Aufgaben *
 1
 Die Gemeinden erfüllen die ihr durch die Gesetzgebung übertragenen polizeilichen
 Aufgaben. Sie können für die Aufgaben, die Ausbildung und Ausrüstung der
 Gemeindepolizei eigene Vorschriften erlassen.
 2
-Erfüllt die Gemeindepolizei ihre Aufgaben in Uniform oder bewaffnet, ist eine angemessene polizeiliche Ausbildung erforderlich.
+Erfüllt die Gemeindepolizei ihre Aufgaben in Uniform oder bewaffnet, ist eine
+angemessene polizeiliche Ausbildung erforderlich.
+Art. 3a *
+2. Benützung des öffentlichen Grundes
+1
+Kundgebungen auf öffentlichem Grund bedürfen einer Bewilligung der zuständigen Gemeinde.
+2
+Die Gemeinden sind verpflichtet, vor Erteilung einer Bewilligung mit der Kantonspolizei Rücksprache zu nehmen, wenn ein polizeilicher Einsatz zu erwarten ist.
+3
+Die Bewilligung kann mit Bedingungen und Auflagen versehen werden.
 Art. 4
 Zusammenarbeit mit Bund, Kantonen und Ausland
 1
@@ -97,7 +108,12 @@ Zusammenarbeit mit den Gemeinden
 1
 Die Kantonspolizei kann bei ordnungs- und sicherheitspolizeilichen Aufgaben unter Ersatz der Kosten die Mithilfe der Gemeindepolizeiorgane auf ihrem Territorium
 verlangen.
+
 2
+
+613.000
+2
+
 Eine Gemeinde kann die Kantonspolizei unter Ersatz der Kosten um Unterstützung
 ersuchen, wenn sie ihre polizeilichen Aufgaben nicht mehr oder nicht rechtzeitig erfüllen kann. Artikel 4 Absätze 3 und 4 gelten sinngemäss.
 3
@@ -108,9 +124,7 @@ vertraglich regeln.
 Sie kann mit einer Gemeinde die Übertragung von Aufgaben der Kantonspolizei an
 die Gemeindepolizei gegen Entschädigung vertraglich vereinbaren, soweit dies sachlich sinnvoll erscheint und die organisatorischen und personellen Voraussetzungen
 erfüllt sind.
-2
 
-613.000
 2. Grundsätze des polizeilichen Handelns
 Art. 6
 Gesetzmässigkeit und Verhältnismässigkeit
@@ -145,7 +159,9 @@ b)
 Massnahmen gegen Störende nicht rechtzeitig möglich oder nicht Erfolg ver sprechend sind und
 c)
 es den betroffenen Personen zumutbar ist.
+3
 
+613.000
 3. Polizeiliche Massnahmen
 Art. 9
 Anhaltung, Identitätsfeststellung
@@ -155,12 +171,7 @@ Tieren und anderen Sachen, die sie mitführt, gefahndet wird.
 2
 Die angehaltene Person ist verpflichtet, auf Verlangen Angaben zur Person zu machen, mitgeführte Ausweise vorzulegen, Sachen in ihrem Gewahrsam vorzuzeigen
 und zu diesem Zweck Behältnisse und Fahrzeuge zu öffnen.
-
 3
-
-613.000
-3
-
 Die Kantonspolizei kann die angehaltene Person auf die Dienststelle führen, wenn
 deren Identität an Ort nicht sicher oder nur mit erheblichen Schwierigkeiten feststellbar ist oder wenn sie diese Person verdächtigt, falsche Angaben zu machen sowie
 Sachen oder Fahrzeuge unrechtmässig mitzuführen.
@@ -196,6 +207,10 @@ die sich in Auslieferungshaft befindet oder gegen die ein Einreiseverbot besteht
 Erkennungsdienstliche Massnahmen umfassen insbesondere die Abnahme von Finger- und Handflächenabdrücken, die Feststellung äusserer körperlicher Merkmale,
 Messungen, fotografische Aufnahmen, Handschriften- und Stimmproben sowie
 DNA-Proben nach den Vorschriften des Bundes.
+
+4
+
+613.000
 Art. 12
 Wegweisung und Fernhaltung
 1
@@ -208,12 +223,7 @@ b)
 das Betreten von Objekten, Grundstücken oder Gebieten untersagen;
 c)
 den Aufenthalt in Objekten, Grundstücken oder Gebieten untersagen.
-
-4
-
-613.000
 3
-
 Sie kann bei Nichtbefolgung der Anweisung diese mit den erforderlichen und angemessenen Mitteln durchsetzen.
 Art. 13
 Ausschreibung
@@ -259,17 +269,17 @@ sie sich dem Vollzug einer Freiheitsstrafe oder einer freiheitsentziehenden
 Massnahme durch Flucht entzogen hat oder entziehen will;
 d)
 dies zur Sicherstellung des Vollzugs einer durch die zuständige Behörde ange ordneten Wegweisung, Ausweisung oder Auslieferung erforderlich ist.
+5
+
+613.000
 2
+
 Die in Gewahrsam genommene Person ist über den Grund dieser Massnahme in
 Kenntnis zu setzen, und es ist ihr, sofern die Umstände es erlauben, die Gelegenheit
 zu geben, eine Person ihres Vertrauens zu benachrichtigen.
 3
 Die Person darf nicht länger als unbedingt notwendig in polizeilichem Gewahrsam
 gehalten werden, höchstens jedoch 24 Stunden.
-
-5
-
-613.000
 Art. 16 *
 Eingreifen bei häuslicher Gewalt
 1
@@ -312,18 +322,16 @@ der Identität erforderlich ist.
 2
 Die Durchsuchung ist von einer Person gleichen Geschlechts vorzunehmen, es sei
 denn, die Massnahme ertrage keinen Aufschub.
+6
+
+613.000
 Art. 18
 Durchsuchen von Sachen
 1
 Die Kantonspolizei kann Fahrzeuge und andere Sachen durchsuchen, wenn
 a)
 sie sich im Gewahrsam einer Person befinden, die gemäss Artikel 17 durchsucht werden darf;
-
-6
-
-613.000
 b)
-
 Verdacht besteht, dass sich in ihnen eine Person befindet, die widerrechtlich
 festgehalten wird oder die in Gewahrsam zu nehmen ist;
 c)
@@ -370,18 +378,17 @@ Kantonspolizei die Sachen an die berechtigte Person herauszugeben.
 Werden diese Sachen trotz Aufforderung mit Fristansetzung nicht abgeholt, erhebt
 niemand Anspruch auf die Sachen oder sind sie schneller Wertverminderung ausgesetzt, dürfen sie verwertet oder, wenn eine Verwertung nicht möglich ist, vernichtet
 werden.
+
+7
+
+613.000
 Art. 22
 Einsatz technischer Mittel
 1
 Zur Abwehr erheblicher Gefahren kann die Kantonspolizei nach dem Grundsatz
 der Verhältnismässigkeit zur Erfüllung ihrer Aufgaben technische Mittel einsetzen
 und den Geheimbereich tangieren.
-
-7
-
-613.000
 2
-
 Sofern keine spezialgesetzlichen Vorschriften bestehen, stellt die Kantonspolizei
 beim kantonalen Zwangsmassnahmengericht Antrag auf Genehmigung eines Eingriffs in den Geheimbereich. *
 3
@@ -423,7 +430,12 @@ Leben darstellen und der Festnahme oder dem Freiheitsentzug zu entfliehen
 versuchen;
 d)
 zur Befreiung von Geiseln;
+
+8
+
+613.000
 e)
+
 zur Verhinderung eines unmittelbar drohenden schweren Verbrechens oder
 schweren Vergehens an Einrichtungen, die für die Allgemeinheit wegen ihres
 Schadenpotentials eine besondere Gefahr darstellen.
@@ -431,9 +443,6 @@ Schadenpotentials eine besondere Gefahr darstellen.
 Dem Einsatz einer Schusswaffe hat eine deutliche Warnung voranzugehen, wenn
 dies die Umstände zulassen.
 
-8
-
-613.000
 5. Orientierung der Öffentlichkeit
 Art. 26
 Information
@@ -468,15 +477,16 @@ a)
 die Erfüllung polizeilicher Aufgaben oder
 b)
 die Abwehr einer Gefahr für die öffentliche Sicherheit und Ordnung.
+
+9
+
+613.000
 Art. 30
 Einzelheiten
 1
 Die Regierung regelt die Einzelheiten der Datenbearbeitung, insbesondere bezüglich Art, Umfang, Zugriffsberechtigung, Aufbewahrungsdauer und Weitergabe der
 registrierten Daten, deren Löschung sowie des Auskunfts- und Berichtigungsverfahrens.
 
-9
-
-613.000
 7. Organisation der Kantonspolizei
 Art. 31
 Organisation
@@ -511,9 +521,6 @@ muss sich von demjenigen der Kantons- und Gemeindepolizei deutlich unterscheiden
 2
 Die Aufgabenübertragung ist mit den damit verbundenen Rechten und Pflichten in
 einem öffentlich-rechtlichen Vertrag zu regeln.
-3
-Die Gemeinden melden der Kantonspolizei die Übertragung polizeilicher Aufga ben an Dritte.
-
 1)
 
 10
@@ -521,6 +528,10 @@ Die Gemeinden melden der Kantonspolizei die Übertragung polizeilicher Aufga ben
 BR 613.100
 
 613.000
+3
+
+Die Gemeinden melden der Kantonspolizei die Übertragung polizeilicher Aufga ben an Dritte.
+
 9. Kosten- und Schadenersatz
 Art. 35
 Kostenersatz
@@ -563,15 +574,17 @@ wird mit Busse bestraft, wer:
 a)
 Diebeswerkzeug in Gewahrsam hat oder von einer anderen Person verwahren
 lässt;
+
+11
+
+613.000
 b)
+
 Diebeswerkzeug einer anderen Person überlässt, obwohl sie oder er weiss
 oder damit rechnen muss, dass das Werkzeug zur Verwendung bei Diebstahl,
 Raub oder Tötung bestimmt ist.
 2
 Die Gegenstände werden eingezogen.
-11
-
-613.000
 Art. 36c *
 Gefährdung durch Feuerwerk
 1
@@ -607,6 +620,10 @@ Art. 36g *
 Unanständiges Benehmen, Ruhestörung
 1
 Wer öffentlich Sitte und Anstand in grober Weise verletzt oder unnötigen Lärm verursacht, wird mit Busse bestraft.
+
+12
+
+613.000
 Art. 36h *
 Verunreinigung fremden Eigentums
 1
@@ -614,14 +631,6 @@ Wer vorsätzlich öffentliche Sachen oder fremdes Privateigentum verunreinigt,
 wird, sofern nicht Sachbeschädigung gemäss Art. 144 StGB1) vorliegt, mit Busse bestraft.
 2
 Die Verunreinigung von Privateigentum wird nur auf Antrag verfolgt.
-
-1)
-
-12
-
-SR 311.0
-
-613.000
 Art. 36i *
 Rechtswidrige Selbsthilfe
 1
@@ -666,19 +675,18 @@ Art. 36n *
 1
 Personen, die der Meldepflicht gemäss Artikel 36l nicht nachkommen, werden mit
 einer Busse bis zu 10 000 Franken bestraft.
-
-11. Schlussbestimmungen *
-Art. 37
-
 1)
 
-Änderung bisherigen Rechts1)
-
-Änderungen bisherigen Rechts werden nicht aufgeführt.
+SR 311.0
 
 13
 
 613.000
+11. Schlussbestimmungen *
+Art. 37
+
+Änderung bisherigen Rechts1)
+
 Art. 38
 Übergangsbestimmung
 1
@@ -695,11 +703,13 @@ Dieses Gesetz untersteht dem fakultativen Referendum.
 2
 Die Regierung bestimmt den Zeitpunkt des In-Kraft-Tretens 3) dieses Gesetzes.
 
+1)
 2)
 3)
 
 14
 
+Änderungen bisherigen Rechts werden nicht aufgeführt.
 BR 613.100
 Die Referendumsfrist ist am 26. Januar 2005 unbenutzt abgelaufen; Mit RB vom 21. Juni
 2005 auf den 1. Juli 2005 in Kraft gesetzt.
@@ -735,6 +745,8 @@ Beschluss
 02.09.2016
 02.09.2016
 02.09.2016
+17.10.2017
+17.10.2017
 
 Inkrafttreten
 01.07.2005
@@ -764,6 +776,8 @@ Inkrafttreten
 01.01.2018
 01.01.2018
 01.01.2018
+01.07.2018
+01.07.2018
 
 Element
 Erlass
@@ -793,6 +807,8 @@ Art. 16 Abs. 2
 Art. 36l
 Art. 36m
 Art. 36n
+Art. 3
+Art. 3a
 
 Änderung
 Erstfassung
@@ -822,6 +838,8 @@ geändert
 eingefügt
 eingefügt
 eingefügt
+Titel geändert
+eingefügt
 
 AGS Fundstelle
 2010, 2491
@@ -847,6 +865,8 @@ AGS Fundstelle
 2017-023
 2017-023
 2017-023
+2018-002
+2018-002
 
 15
 
@@ -856,6 +876,8 @@ AGS Fundstelle
 Element
 Erlass
 Art. 1 Abs. 3
+Art. 3
+Art. 3a
 Art. 14
 Art. 16
 Art. 16 Abs. 1
@@ -887,6 +909,8 @@ Titel 11.
 Beschluss
 20.10.2004
 16.10.2010
+17.10.2017
+17.10.2017
 07.12.2011
 27.08.2009
 02.02.2016
@@ -916,6 +940,8 @@ Beschluss
 Inkrafttreten
 01.07.2005
 01.01.2011
+01.07.2018
+01.07.2018
 01.01.2013
 01.01.2010
 01.01.2017
@@ -945,6 +971,8 @@ Inkrafttreten
 Änderung
 Erstfassung
 geändert
+Titel geändert
+eingefügt
 totalrevidiert
 totalrevidiert
 geändert
@@ -973,6 +1001,8 @@ eingefügt
 
 AGS Fundstelle
 2010, 2407
+2018-002
+2018-002
 2016-001
 2016-001
 2010, 2491
