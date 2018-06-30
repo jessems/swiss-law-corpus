@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "612.110"
 title: "Personal- und Besoldungsgesetz für die Lehrpersonen an der Volksschule"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/84840/de"
+version: "2018-07-01"
+source: "https://www.lexfind.ch/tolv/84843/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17196"
 format: "pdf"
 ---
@@ -17,6 +17,7 @@ Der Kantonsrat des Kantons Schwyz,
 nach Einsicht in Bericht und Vorlage des Regierungsrates,
 
 beschliesst:
+
 I. Allgemeine Bestimmungen
 §1
 
@@ -63,8 +64,7 @@ b) Anstellungsbehörde
 Anstellungsbehörde ist:
 a) der Bezirksrat bzw. der Gemeinderat, wenn der Bezirk bzw. die Gemeinde
 Schulträger ist. Der Bezirks- bzw. Gemeinderat kann die Anstellungskompetenz ganz oder teilweise dem Schulrat oder der Schulleitung übertragen.
-
-SRSZ 1.1.2015
+SRSZ 1.2.2019
 
 1
 
@@ -74,16 +74,19 @@ Heilpädagogischen Zentren. Das Amt kann die Anstellungskompetenz ganz
 oder teilweise der Schulleitung übertragen.
 c) das in den Statuten als zuständig erklärte Organ, wenn ein Zweckverband
 Schulträger ist.
+2
+Ist der Schulrat nicht zugleich Anstellungsbehörde, ist er bei Anstellung einer
+Lehrperson vorgängig anzuhören.
 §6
 
 Anforderungen
 
+1
 Als Lehrpersonen dürfen grundsätzlich nur Personen angestellt werden, die
 über einen anerkannten Ausbildungsabschluss verfügen.
 2
 Ausnahmsweise können Lehrpersonen ohne anerkannten Ausbildungsabschluss
 angestellt werden. Der Erziehungsrat regelt die Einzelheiten.
-1
 
 §7
 
@@ -100,6 +103,7 @@ Das Arbeitsverhältnis von Stellvertretungen ist befristet.
 Das Arbeitsverhältnis kann überdies befristet werden, wenn eine Lehrperson
 voraussichtlich nur während einer begrenzten Zeitdauer beschäftigt werden
 kann.
+
 1
 2
 
@@ -127,6 +131,9 @@ c) Erreichen der Altersgrenze am Ende des auf die Vollendung des 65. Altersjahre
 d) Tod.
 1
 
+2
+
+612.110
 § 11
 
 Kündigung
@@ -134,21 +141,17 @@ Kündigung
 Das unbefristete Arbeitsverhältnis kann seitens der Lehrperson und seitens der
 Anstellungsbehörde mit einer Kündigungsfrist von vier Monaten jeweils auf den
 31. Januar und den 31. Juli jeden Jahres schriftlich gekündigt werden.
-1
-
 2
-
-612.110
 Beträgt die Dauer eines befristeten Arbeitsverhältnisses über zwei Jahre, kann
 es wie ein unbefristetes Arbeitsverhältnis gekündigt werden.
-
-2
+1
 
 § 12 3
 
 Kündigungsschutz
 a) Verfahren
 
+1
 Die Anstellungsbehörde hat der Lehrperson vor der Kündigung das rechtliche
 Gehör zu gewähren.
 2
@@ -157,7 +160,6 @@ Die Kündigung ist von der Anstellungsbehörde schriftlich zu begründen.
 Bevor einer Lehrperson gekündigt werden kann, die nicht geeignet ist, ihren
 schulischen Auftrag zu erfüllen oder deren Leistung und Verhalten nicht befriedigen, sind ihr die Beanstandungen durch eine Beurteilung vorzuhalten und ihr
 ist eine Bewährungsfrist von mindestens einem Monat anzusetzen.
-1
 
 § 13
 
@@ -189,30 +191,31 @@ b) während eines unbesoldeten Urlaubs, der für eine freiwillige gemeinnützige
 Dienstleistung bewilligt worden ist;
 c) während der Schwangerschaft einer Lehrerin und in den 16 Wochen nach
 der Niederkunft;
+
+1
+
+SRSZ 1.2.2019
+
+3
+
+612.110
 d) während 30 Tagen im ersten Dienstjahr und während 180 Tagen ab zweitem
 Dienstjahr im Falle unverschuldeter ganzer oder teilweiser Arbeitsunfähigkeit
 wegen Krankheit oder Unfall.
 2
 Ist die Kündigung vor Beginn einer Sperrfrist erfolgt, aber die Kündigungsfrist
 bis zum Beginn der Sperrfrist noch nicht abgelaufen, so wird die Kündigungsfrist bis zum Ablauf der Sperrfrist unterbrochen.
-1
-
-SRSZ 1.1.2015
-
-3
-
-612.110
 § 15
 
 Auflösung aus wichtigen Gründen
 
-1
 Das Arbeitsverhältnis kann aus wichtigen Gründen jederzeit aufgelöst werden.
 Das rechtliche Gehör ist vor der Auflösung zu gewähren. Die Auflösung hat
 schriftlich und mit Begründung zu erfolgen.
 2
 Als wichtiger Grund gilt jeder Umstand, bei dessen Vorhandensein nach Treu
 und Glauben die Fortsetzung des Arbeitsverhältnisses nicht zumutbar ist.
+1
 
 § 16 4
 
@@ -229,7 +232,6 @@ Die Anstellungsbehörde kann eine Lehrperson nach Vollendung des 63. Altersjahre
 
 b) Überbrückungsrente
 
-1
 Lehrpersonen, die sich vorzeitig pensionieren lassen oder die vorzeitig in den
 Ruhestand versetzt werden, haben frühestens ab Vollendung des 63. Altersjahres Anspruch auf eine monatliche Überbrückungsrente, wenn sie nach Massgabe
 des Vorsorgereglementes der Pensionskasse des Kantons Schwyz ganze Altersleistungen erhalten. Der Anspruch erlischt mit Erreichen des ordentlichen AHVRentenalters.
@@ -242,6 +244,7 @@ der Eidg. Invalidenversicherung, entspricht die Höhe der Überbrückungsrente
 drei Vierteln, der Hälfte bzw. einem Viertel davon. Besteht ein Anspruch auf eine
 ganze Rente der Eidg. Invalidenversicherung, entfällt der Anspruch auf eine
 Überbrückungsrente.
+1
 
 § 18
 
@@ -251,14 +254,14 @@ Eine Kündigung, die von der Anstellungsbehörde während einer Sperrfrist nach
 § 14 ausgesprochen wird, ist nichtig und entfaltet keine Rechtswirkung.
 2
 Ist eine Kündigung missbräuchlich nach den Bestimmungen des Obligationenrechts, ist eine Kündigung ohne sachlich zureichenden Grund nach § 13 oder in
-Missachtung der Verfahrensvorschriften nach § 12 ausgesprochen worden oder
-ist eine fristlose Entlassung ohne wichtigen Grund nach § 15 erfolgt, entstehen
-finanzielle Ansprüche nach § 19, sofern die betroffene Lehrperson nicht wiedereingestellt wird. Hingegen kann in diesen Fällen kein Anspruch auf die Fortführung des Arbeitsverhältnisses abgeleitet werden.
 1
 
 4
 
 612.110
+Missachtung der Verfahrensvorschriften nach § 12 ausgesprochen worden oder
+ist eine fristlose Entlassung ohne wichtigen Grund nach § 15 erfolgt, entstehen
+finanzielle Ansprüche nach § 19, sofern die betroffene Lehrperson nicht wiedereingestellt wird. Hingegen kann in diesen Fällen kein Anspruch auf die Fortführung des Arbeitsverhältnisses abgeleitet werden.
 § 19 6
 
 Abfindung und Entschädigung
@@ -302,15 +305,17 @@ sofern der ordentliche Schulbetrieb sichergestellt ist.
 2
 Während des besoldeten Urlaubes ist ein bestimmter Auftrag im Interesse der
 Volksschulen oder des Schulträgers zu erfüllen.
-3
-In den Vollzugserlassen werden die Zuständigkeit für die Gewährung von Urlaub, der besoldete Kurzurlaub für persönliche Anlässe sowie der Mutterschaftsurlaub geregelt.
 1
 
-SRSZ 1.1.2015
+SRSZ 1.2.2019
 
 5
 
 612.110
+In den Vollzugserlassen werden die Zuständigkeit für die Gewährung von Urlaub, der besoldete Kurzurlaub für persönliche Anlässe sowie der Mutterschaftsurlaub geregelt.
+
+3
+
 § 23
 
 Organisationen, Mitwirkung
@@ -382,11 +387,11 @@ leistet der Kanton Beiträge.
 6
 
 612.110
+2
 Der Regierungsrat kann an die Kosten der Zusatzausbildung der Lehrpersonen
 Kantonsbeiträge ausrichten.
 3
 Der Regierungsrat regelt die Einzelheiten durch Verordnung.
-2
 
 § 26c 10
 
@@ -437,19 +442,16 @@ Der Regierungsrat regelt den Umfang der persönlichen Arbeitsleistung der Lehrpe
 c) Zusatzaufgaben
 
 Die Lehrpersonen sind verpflichtet, ausnahmsweise und in zumutbarem Ausmass Zusatzlektionen zu übernehmen. In den Vollzugserlassen werden die Kompensation und die Vergütung der Zusatzlektionen geregelt.
-
+2
+Die Lehrpersonen haben nach Anordnung des Schulrates Spezialaufgaben zu
+übernehmen. Deren Abgeltung regelt der Schulträger.
 1
 
-SRSZ 1.1.2015
+SRSZ 1.2.2019
 
 7
 
 612.110
-Die Lehrpersonen haben nach Anordnung des Schulrates Spezialaufgaben zu
-übernehmen. Deren Abgeltung regelt der Schulträger.
-
-2
-
 § 31
 
 Nebenbeschäftigung
@@ -507,13 +509,9 @@ IV. Besoldung
 § 35 11
 1
 
-8
-
 Jahreslohn
 
 Der Jahreslohn der vollbeschäftigten Lehrpersonen beträgt:
-
-612.110
 Minimum
 
 Maximum
@@ -530,6 +528,9 @@ Primarstufe:
 
 116 637
 
+8
+
+612.110
 Sonderpädagogik, Sonderschulung:
 
 82 466
@@ -600,22 +601,20 @@ Einreihung
 
 Die Anstellungsbehörde reiht die Lehrpersonen in die Lohnstufen ein.
 Für die Einreihung in die Lohnstufen sind die erfüllten Dienstjahre massgebend.
-
-1
-2
-
-SRSZ 1.1.2015
-
-9
-
-612.110
+3
 Als volle Dienstjahre zählen die Jahre, während denen eine Lehrperson unterrichtet hat oder an der Volksschule therapeutisch tätig war. Der Regierungsrat
 regelt, inwieweit andere Tätigkeiten und Kindererziehung als Dienstjahre angerechnet werden.
 4
 In Abzug gebracht werden die Jahre, während denen der Lohnanstieg gemäss
 § 36 Abs. 3 ausgesetzt war.
-3
+1
+2
 
+SRSZ 1.2.2019
+
+9
+
+612.110
 § 39
 
 Anpassung der Lohnansätze
@@ -665,9 +664,6 @@ Die Lehrpersonen haben Anspruch auf eine Familienzulage nach Massgabe der
 Vollzugserlasse. Die Familienzulage entspricht derjenigen für das Kantonspersonal.
 1
 
-10
-
-612.110
 § 44
 
 Anteilmässige Besoldung
@@ -676,6 +672,10 @@ Ein anteilmässiger Besoldungsanspruch auf Leistungen nach den §§ 35, 40, 4243
 a) ein Teilpensum unterrichtet wird;
 b) das Arbeitsverhältnis nicht während des ganzen Kalenderjahres besteht;
 c) während eines Kalenderjahres ein unbesoldeter Urlaub bezogen wird.
+
+10
+
+612.110
 § 45
 
 Lohnfortzahlung
@@ -683,6 +683,7 @@ Lohnfortzahlung
 In den Vollzugserlassen wird die Lohnfortzahlung während militärischen und
 ähnlichen Dienstleistungen, während der Krankheit und des Unfalls, während
 der Schwangerschaft und nach der Niederkunft sowie nach dem Todesfall geregelt.
+
 V. Finanzierung
 § 46
 
@@ -700,6 +701,7 @@ und Stellvertretungen sofort nach Abschluss dem zuständigen Departement
 einreichen. Der Regierungsrat kürzt oder verweigert die Beitragsleistungen, wenn
 die Beitragsvoraussetzungen nicht eingehalten werden.
 § 48 16
+
 VI. Rechtsschutz
 § 49
 
@@ -717,17 +719,10 @@ Veranlassung nachgeholt wurde und wenn die beklagte Partei die Forderung
 nicht anerkennt.
 3
 Für Streitigkeiten bis zu einem Streitwert von Fr. 30 000.-- werden den Parteien keine Kosten auferlegt.
-1
-
-SRSZ 1.1.2015
-
-11
-
-612.110
+4
 Vorbehalten bleiben die Verfahrensregelungen bei Diskriminierungen im
 Erwerbsleben.
-
-4
+1
 
 § 50
 
@@ -735,6 +730,11 @@ Verjährung
 
 Forderungen aus dem Arbeitsverhältnis zwischen den Schulträgern und den
 Lehrpersonen verjähren mit Ablauf von fünf Jahren.
+SRSZ 1.2.2019
+
+11
+
+612.110
 VII. Übergangs- und Schlussbestimmungen
 § 51
 
@@ -773,6 +773,7 @@ eine genügende Ausbildung nachgewiesen wird.
 Abs. 2 und 3 werden aufgehoben.
 § 41
 3. Verbot der Lehrtätigkeit
+1
 Der Erziehungsrat kann Lehrern, die ihre Verpflichtungen in schwer wiegender
 Weise missachtet, sich grober Verfehlungen schuldig gemacht oder sich den
 Anforderungen ihres Berufs nicht gewachsen gezeigt haben, die Lehrtätigkeit an
@@ -780,24 +781,20 @@ den öffentlichen Volksschulen des Kantons untersagen.
 2
 Die Lehrtätigkeit kann vom Erziehungsrat unabhängig von einem Strafverfahren und einer allfälligen Nebenstrafe im Sinne von Art. 51 des Schweizerischen
 Strafgesetzbuches untersagt werden.
-1
-
-12
-
-612.110
-
+3
 Auf Gesuch hin kann der Erziehungsrat dem Lehrer die Lehrtätigkeit wieder
 bewilligen, wenn dieser glaubhaft macht, dass die Ursachen entfallen sind, die
 zum Verbot der Lehrtätigkeit geführt haben.
-
-3
-
 §§ 42 – 48 werden aufgehoben
 § 49
 
+12
+
 8. Weiter- und Zusatzausbildung
 a) Begriffe
-1
+
+612.110
+
 Die Weiterbildung dient der Erweiterung der Kenntnisse und Fähigkeiten der
 Lehrkräfte. Sie erneuert und vertieft die Unterrichtspraxis.
 2
@@ -806,6 +803,8 @@ Mit einer Zusatzausbildung erwerben Lehrkräfte zusätzliche berufliche Qualifik
 Der Schulträger kann Lehrkräften unter besonderen Voraussetzungen eine
 Intensivweiterbildung gewähren.
 Abs. 4 - 5 werden aufgehoben.
+1
+
 § 50
 b) Finanzierung
 Die Kurskosten der obligatorischen Lehrerweiterbildung und der Intensivweiterbildung trägt der Kanton. An die Kurskosten der freiwilligen Weiterbildung
@@ -825,14 +824,15 @@ Die Besoldung während des Urlaubs geht zu Lasten des Auftraggebers.
 
 §§ 52-54 werden aufgehoben.
 § 56 Abs. 2
+2
 Er stellt die Lehrer und das übrige Personal der Schule an, soweit die Anstellungskompetenz nicht dem Schulrat oder der Schulleitung übertragen worden
 ist.
-2
-
 § 59 Abs. 2
-2
 Er weist nach Anhören der Lehrerschaft den Lehrern ihre Klassen oder Abteilungen zu. Ihm obliegen ferner alle weiteren Aufgaben, die nicht einem andern
 Organ des Schulträgers zugewiesen sind.
+
+2
+
 b) Das Gesetz vom 29. Oktober 1969 über die Organisation der Gemeinden
 und Bezirke 19 wird wie folgt geändert:
 
@@ -842,17 +842,9 @@ Der Gemeinderat stellt die Lehrer an. Er hört vorher den Schulrat an.
 2
 Der Gemeinderat kann die Anstellungskompetenz ganz oder teilweise dem
 Schulrat oder der Schulleitung übertragen.
-SRSZ 1.1.2015
-
-13
-
-612.110
-
+3
 Die Anstellungsvoraussetzungen, das Arbeitsverhältnis und die Besoldung der
 Lehrer richten sich nach den kantonalen Vorschriften.
-
-3
-
 § 54 20
 
 Referendum, Publikation
@@ -864,6 +856,11 @@ Es wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlun
 Der Regierungsrat wird mit dem Vollzug beauftragt.
 1
 
+SRSZ 1.2.2019
+
+13
+
+612.110
 § 55
 
 Inkrafttreten
@@ -874,10 +871,10 @@ Diese Verordnung tritt am 1. Januar 2003 21 in Kraft.
 Dieses Gesetz wurde als dem fakultativen Referendum unterstehende Verordnung erlassen: GS
 20-306 mit Änderungen vom 19. Mai 2004 (PensionskassenV, GS 20-567), vom 24. Juni 2004
 (GS 20-575), vom 19. Oktober 2005 (V über die Volksschule, GS 21-38b), vom 28. März 2012
-(GS 23-29), vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97)
-und vom 21. Mai 2014 (Pensionskassengesetz, GS 24-7b).
+(GS 23-29), vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97),
+vom 21. Mai 2014 (Pensionskassengesetz, GS 24-7b) und vom 25. Oktober 2017 (GOG, GS 2510l).
 2
-Bst. b in der Fassung vom 28. März 2012.
+Abs. 1 Bst. b in der Fassung vom 28. März 2012; Abs. 2 neu eingefügt am 25. Oktober 2017.
 3
 Abs. 3 in der Fassung vom 28. März 2012.
 4
@@ -918,6 +915,7 @@ SRSZ 152.100.
 Abl 2002 2118; Änderungen vom 19. Mai 2004 und vom 24. Juni 2004 am 1. Januar 2005
 (Abl 2004 1418, 1530), vom 19. Oktober 2005 am 1. August 2006 (Abl 2006 1058), vom 28.
 März 2012 am 1. August 2013 (Abl 2012 1538), vom 17. Dezember 2013 am 1. Januar 2014
-(Abl 2013 2974) und vom 21. Mai 2014 am 1. Januar 2015 (Abl 2014 1906) in Kraft getreten.
+(Abl 2013 2974), vom 21. Mai 2014 am 1. Januar 2015 (Abl 2014 1906) und vom 25. Oktober
+2017 am 1. Juli 2018 (Abl 2018 498) in Kraft getreten.
 
 14
