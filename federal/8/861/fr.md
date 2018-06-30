@@ -4,42 +4,74 @@ sr: "861"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/31"
 title: "Loi fédérale du 4 octobre 2002 sur les aides financières à l'accueil extra-familial pour enfants (LAAcc)"
 lang: "fr"
-version: "2015-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/31/20150201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-31-20150201-fr-pdf-a.pdf"
+version: "2018-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/31/20180701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-31-20180701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
-861
 Loi fédérale
-sur les aides financières à l’accueil
-extra-familial pour enfants
-du 4 octobre 2002 (Etat le 1er février 2015)
+sur les aides financières à l’accueil extra-familial
+pour enfants
+
+861
+
+(LAAcc)1
+du 4 octobre 2002 (Etat le 1er juillet 2018)
 
 L’Assemblée fédérale de la Confédération suisse,
-vu l’art. 116, al. 1, de la Constitution1,
+vu l’art. 116, al. 1, de la Constitution2,
 vu le rapport de la Commission de la sécurité sociale et de la santé publique
-du Conseil national du 22 février 20022,
-vu l’avis du Conseil fédéral du 27 mars 20023,
+du Conseil national du 22 février 20023,
+vu l’avis du Conseil fédéral du 27 mars 20024,
 arrête:
 
-Section 1
+Section 15
 
-Principes
+But et mesures
 
 Art. 1
-1 La Confédération octroie, dans la limite des crédits ouverts, des aides financières à
+1 Par la présente loi, la Confédération entend favoriser une meilleure conciliation
 
-la création de places d’accueil extra-familial pour enfants afin d’aider les parents à
-mieux concilier famille et travail ou formation.
-2 Les aides financières fédérales ne sont allouées que si les cantons, les collectivités
+entre vie familiale et vie professionnelle ou formation.
+2 Dans ce but, elle octroie, dans la limite des crédits ouverts, des aides financières:
 
-locales de droit public, des employeurs ou d’autres tiers fournissent une participation
-financière appropriée.
+a.
+
+à la création de places d’accueil extra-familial pour enfants;
+
+b.
+
+à l’augmentation des subventions cantonales et communales à l’accueil
+extra-familial pour enfants, à condition que les frais à la charge des parents
+pour la garde des enfants par des tiers puissent ainsi être réduits;
+
+c.
+
+aux projets visant une meilleure adéquation de l’offre d’accueil extra-familial aux besoins des parents.
+
+RO 2003 229
+1
+Nouvelle teneur selon le ch. I de la LF du 16 juin 2017, en vigueur depuis le 1er juil. 2018
+(RO 2018 2247; FF 2016 6161).
+2
+RS 101
+3
+FF 2002 3925
+4
+FF 2002 3970
+5
+Nouvelle teneur selon le ch. I de la LF du 16 juin 2017, en vigueur depuis le 1er juil. 2018
+(RO 2018 2247; FF 2016 6161).
+
+1
+
+861
+
+Protection de la famille
 
 Section 2
-
-Aides financières
-
+Aides financières à la création de places d’accueil extra-familial pour
+enfants et aux projets à caractère novateur6
 Art. 2
 
 Bénéficiaires
@@ -58,22 +90,11 @@ c.
 
 aux structures coordonnant l’accueil familial de jour;
 
-RO 2003 229
-1
-RS 101
-2
-FF 2002 3925
-3
-FF 2002 3970
+d.7
 
-1
-
-861
-
-Protection de la famille
-
-d.4 aux personnes physiques, aux cantons, aux communes et à d’autres personnes morales pour des projets à caractère novateur dans le domaine de
+aux personnes physiques, aux cantons, aux communes et à d’autres personnes morales pour des projets à caractère novateur dans le domaine de
 l’accueil extra-familial pour enfants d’âge préscolaire.
+
 2 Les aides financières sont destinées en priorité aux structures nouvelles. Elles peu-
 
 vent être allouées également aux structures existantes qui augmentent leur offre de
@@ -85,7 +106,7 @@ Conditions
 1 Les aides financières peuvent être octroyées aux structures d’accueil collectif de
 
 jour et d’accueil parascolaire aux conditions suivantes:
-a.5 elles sont gérées par des personnes physiques, des cantons, des communes
+a.8 elles sont gérées par des personnes physiques, des cantons, des communes
 ou d’autres personnes morales;
 b.
 
@@ -111,17 +132,26 @@ soit à la promotion de la formation des parents de jour.
 3 Les aides financières aux projets à caractère novateur peuvent être octroyées aux
 
 conditions suivantes:
+a.
 
-4
-5
 6
+7
+8
 
 2
 
-a.
-
 le projet a valeur de modèle pour le développement de l’accueil extrafamilial pour enfants d’âge préscolaire et contribue à la création de places
 d’accueil;
+Nouvelle teneur selon le ch. I de la LF du 16 juin 2017, en vigueur depuis le 1er juil. 2018
+(RO 2018 2247; FF 2016 6161).
+Introduite par le ch. I de la LF du 1er oct. 2010, en vigueur depuis 1er fév. 2011
+(RO 2011 307; FF 2010 1483).
+Nouvelle teneur selon le ch. I de la LF du 1er oct. 2010, en vigueur depuis 1er fév. 2011
+(RO 2011 307; FF 2010 1483).
+
+Aides financières à l’accueil extra-familial pour enfants. LF
+
+861
 
 b.
 
@@ -133,37 +163,101 @@ c.
 les cantons ou les communes qui déposent une demande d’aides financières
 ou soutiennent financièrement le projet réalisé par un tiers, fournissent au total une participation financière à l’accueil extra-familial pour enfants d’âge
 préscolaire au moins aussi élevée que pendant l’année civile précédant le
-début du projet. 6
+début du projet.9
 
-Introduite par le ch. I de la LF du 1er oct. 2010, en vigueur du 1er fév. 2011 au
-31 janv. 2015 (RO 2011 307; FF 2010 1483).
-Nouvelle teneur selon le ch. I de la LF du 1er oct. 2010, en vigueur du 1er fév. 2011 au
-31 janv. 2015 (RO 2011 307; FF 2010 1483).
-Introduit par le ch. I de la LF du 1er oct. 2010, en vigueur du 1er fév. 2011 au
-31 janv. 2015 (RO 2011 307; FF 2010 1483).
+4 Les aides financières ne sont allouées que si les cantons, les collectivités locales de
 
-Aides financières à l’accueil extra-familial pour enfants. LF
+droit public, les employeurs ou d’autres tiers fournissent une participation financière
+appropriée.10
 
-Art. 4
+Section 2a11
+Aides financières à l’augmentation des subventions et aux projets
+visant une meilleure adéquation de l’offre d’accueil extra-familial
+aux besoins des parents
+Art. 3a
+
+Aides financières à l’augmentation des subventions cantonales et
+communales à l’accueil extra-familial pour enfants
+
+1 Les aides financières à l’augmentation des subventions cantonales et communales
+
+à l’accueil extra-familial pour enfants peuvent être octroyées aux cantons qui garantissent l’augmentation de la somme des subventions versées par le canton et les
+communes à l’accueil extra-familial pour enfants dans le but de réduire les frais à la
+charge des parents pour la garde des enfants par des tiers. L’année civile précédant
+l’octroi des aides financières sert de référence pour la comparaison. Les contributions des employeurs à l’augmentation des subventions sont prises en compte si elles
+sont prescrites légalement par les cantons ou les communes.
+2 Les aides financières peuvent être octroyées aux cantons si le financement de
+l’augmentation des subventions paraît assuré à long terme, pour une durée de six ans
+au moins.
+3 Elles ne peuvent être octroyées à un canton donné qu’une fois pendant la durée de
+
+validité de la présente loi.
+Art. 3b
+
+Aides financières aux projets visant une meilleure adéquation
+de l’offre d’accueil extra-familial aux besoins des parents
+
+1 Les
+
+aides financières aux projets visant une meilleure adéquation de l’offre
+d’accueil extra-familial aux besoins des parents peuvent être octroyées aux cantons,
+aux communes, à d’autres personnes morales et aux personnes physiques.
+
+9
+10
+11
+
+Introduit par le ch. I de la LF du 1er oct. 2010, en vigueur depuis 1er fév. 2011
+(RO 2011 307; FF 2010 1483).
+Introduit par le ch. I de la LF du 16 juin 2017, en vigueur depuis le 1er juil. 2018
+(RO 2018 2247; FF 2016 6161).
+Introduite par le ch. I de la LF du 16 juin 2017, en vigueur depuis le 1er juil. 2018
+(RO 2018 2247; FF 2016 6161).
+
+3
 
 861
 
+Protection de la famille
+
+2 Elles peuvent être octroyées pour des projets qui visent à mieux adapter, au niveau
+
+cantonal, régional ou communal, l’offre d’accueil extra-familial aux besoins des
+parents. Cela vaut en particulier pour les projets qui mettent à disposition:
+a.
+
+des offres d’accueil extra-familial pour les enfants d’âge scolaire globales et
+organisées conjointement avec l’école;
+
+b.
+
+des offres d’accueil extra-familial destinées aux parents ayant des horaires
+irréguliers ou des engagements professionnels variables; ou
+
+c.
+
+des offres d’accueil extra-familial en dehors des heures d’ouverture habituelles, notamment pendant les heures à faible fréquentation et les vacances
+scolaires.
+
+3 Les projets doivent satisfaire aux exigences cantonales de qualité.
+
+Section 2b Moyens à disposition, calcul et durée des aides
+financières12
+Art. 4
+
 Moyens à disposition
 
-1 L’Assemblée fédérale vote sous la forme d’un crédit d’engagement pluriannuel les
+1 L’Assemblée fédérale vote deux crédits d’engagement pluriannuels distincts pour
 
-moyens nécessaires au financement des aides financières.
-2 Le personnel et les dépenses nécessaires à la mise en œuvre de la présente loi sont
-
-financés par les moyens prévus à l’al. 1.
-2bis 15 % au plus des moyens mis à disposition par le crédit d’engagement sont
-
-alloués aux projets à caractère novateur. 7
+les aides financières visées aux sections 2 (art. 2 et 3) et 2a (art. 3a et 3b).13
+2 …14
+2bis Les projets à caractère novateur selon l’art. 2, al. 1, let. d, bénéficient de 15 % au
+plus des moyens mis à disposition par le crédit d’engagement pour les aides financières visées à la section 2 (art. 2 et 3).15
 3 Si les aides demandées excèdent les moyens à disposition, le Département fédéral
 
 de l’intérieur édicte un ordre de priorité en s’efforçant de répartir ces derniers de
 manière équilibrée entre les régions.
-Art. 58
+Art. 516
 
 Calcul et durée des aides financières
 
@@ -171,19 +265,52 @@ Calcul et durée des aides financières
 
 parascolaire couvrent un tiers au plus des frais d’investissement et d’exploitation.
 Elles ne peuvent excéder 5000 francs par place et par an.
+
+12
+13
+14
+15
+
+16
+
+4
+
+Introduit par le ch. I de la LF du 16 juin 2017, en vigueur depuis le 1er juil. 2018
+(RO 2018 2247; FF 2016 6161).
+Nouvelle teneur selon le ch. I de la LF du 16 juin 2017, en vigueur depuis le 1er juil. 2018
+(RO 2018 2247; FF 2016 6161).
+Abrogé par le ch. I de la LF du 16 juin 2017, avec effet au 1er juil. 2018 (RO 2018 2247;
+FF 2016 6161).
+Introduit par le ch. I de la LF du 1er oct. 2010 (RO 2011 307; FF 2010 1483). Nouvelle
+teneur selon le ch. I de la LF du 16 juin 2017, en vigueur depuis le 1er juil. 2018
+(RO 2018 2247; FF 2016 6161).
+Nouvelle teneur selon le ch. I de la LF du 1er oct. 2010, en vigueur depuis 1er fév. 2011
+(RO 2011 307; FF 2010 1483).
+
+Aides financières à l’accueil extra-familial pour enfants. LF
+
+861
+
 2 Les aides financières allouées aux structures coordonnant l’accueil familial de jour
 
 couvrent un tiers au plus des frais liés à la mesure visée à l’art. 3, al. 2, let. a ou b.
 3 Les aides financières aux projets à caractère novateur couvrent un tiers au plus des
 
 coûts du projet, y compris les coûts relatifs à son évaluation.
+3bis Les aides financières selon l’art. 3a sont octroyées pendant les trois premières
+
+années de l’augmentation des subventions. Elles couvrent 65 % de l’augmentation
+des subventions au cours de la première année, 35 % au cours de la deuxième année
+et 10 % au cours de la troisième année.17
+3ter Les aides financières selon l’art. 3b couvrent la moitié au plus des coûts du
+projet, y compris les coûts relatifs à son évaluation.18
 4 Les aides financières sont accordées pendant trois ans au plus.
 
 Section 3
 
-Procédure9
+Procédure19
 
-Art. 610
+Art. 620
 
 Demandes d’aides financières
 
@@ -199,31 +326,44 @@ avant le début de l’exécution des mesures.
 4 Les personnes physiques, les cantons, les communes et les autres personnes mo-
 
 rales doivent déposer leur demande avant le début du projet à caractère novateur.
-7
-8
-9
+5 Les cantons doivent déposer leur demande d’aide financière au sens de l’art. 3a
 
-10
+avant l’augmentation des subventions cantonales et communales à l’accueil extrafamilial pour enfants.21
+6 Les cantons, les communes, les autres personnes morales et les personnes phy-
 
-Introduit par le ch. I de la LF du 1er oct. 2010, en vigueur du 1er fév. 2011 au
-31 janv. 2015 (RO 2011 307; FF 2010 1483).
-Nouvelle teneur selon le ch. I de la LF du 1er oct. 2010, en vigueur du 1er fév. 2011 au
-31 janv. 2015 (RO 2011 307; FF 2010 1483).
+siques doivent déposer leur demande d’aide financière au sens de l’art. 3b avant le
+début du projet. Un avis des cantons concernés est joint à la demande lorsque celleci n’émane pas d’un canton.22
+17
+18
+19
+
+20
+21
+22
+
+Introduit par le ch. I de la LF du 16 juin 2017, en vigueur depuis le 1er juil. 2018
+(RO 2018 2247; FF 2016 6161).
+Introduit par le ch. I de la LF du 16 juin 2017, en vigueur depuis le 1er juil. 2018
+(RO 2018 2247; FF 2016 6161).
 Nouvelle teneur selon le ch. 121 de l’annexe à la loi du 17 juin 2005 sur le Tribunal
 administratif fédéral, en vigueur depuis le 1er janv. 2007 (RO 2006 2197 1069;
 FF 2001 4000).
-Nouvelle teneur selon le ch. I de la LF du 1er oct. 2010, en vigueur du 1er fév. 2011 au
-31 janv. 2015 (RO 2011 307; FF 2010 1483).
+Nouvelle teneur selon le ch. I de la LF du 1er oct. 2010, en vigueur depuis 1er fév. 2011
+(RO 2011 307; FF 2010 1483).
+Introduit par le ch. I de la LF du 16 juin 2017, en vigueur depuis le 1er juil. 2018
+(RO 2018 2247; FF 2016 6161).
+Introduit par le ch. I de la LF du 16 juin 2017, en vigueur depuis le 1er juil. 2018
+(RO 2018 2247; FF 2016 6161).
 
-3
+5
 
 861
 
 Protection de la famille
 
-Art. 711
+Art. 723
 
-Octroi des aides financières
+Décision et contrat de prestations24
 
 1 L’OFAS statue par voie de décision sur les demandes déposées par les structures
 
@@ -234,6 +374,12 @@ compétente.
 
 contrats de prestations. Pour les projets gérés par une personne physique, une commune ou une autre personne morale, il consulte au préalable l’autorité cantonale
 compétente.
+3 L’OFAS
+
+statue par voie de décision sur les demandes d’aides financières à
+l’augmentation des subventions à l’accueil extra-familial pour enfants et aux projets
+visant une meilleure adéquation de l’offre d’accueil extra-familial aux besoins des
+parents.25
 
 Section 4
 
@@ -246,36 +392,74 @@ Section 5
 
 Dispositions finales
 
-Art. 9
+Art. 926
 
-Exécution
+Dispositions d’exécution
 
-Le Conseil fédéral édicte les dispositions d’exécution après avoir entendu les organisations spécialisées compétentes.
+Le Conseil fédéral édicte les dispositions d’exécution.
+Art. 9a27
+
+Disposition transitoire de la modification du 16 juin 2017
+
+L’OFAS octroie des aides financières au sens de la section 2 (art. 2 et 3) jusqu’au
+31 janvier 2019 au plus tard.
 Art. 10
 
 Référendum, durée de validité et entrée en vigueur
 
 1 La présente loi est sujette au référendum.
 2 Sa durée de validité est de huit ans.
+
+23
+24
+25
+26
+27
+
+6
+
+Nouvelle teneur selon le ch. I de la LF du 1er oct. 2010, en vigueur depuis 1er fév. 2011
+(RO 2011 307; FF 2010 1483).
+Nouvelle teneur selon le ch. I de la LF du 16 juin 2017, en vigueur depuis le 1er juil. 2018
+(RO 2018 2247; FF 2016 6161).
+Introduit par le ch. I de la LF du 16 juin 2017, en vigueur depuis le 1er juil. 2018
+(RO 2018 2247; FF 2016 6161).
+Nouvelle teneur selon le ch. I de la LF du 16 juin 2017, en vigueur depuis le 1er juil. 2018
+(RO 2018 2247; FF 2016 6161).
+Introduit par le ch. I de la LF du 16 juin 2017, en vigueur depuis le 1er juil. 2018
+(RO 2018 2247; FF 2016 6161).
+
+Aides financières à l’accueil extra-familial pour enfants. LF
+
+861
+
 3 Le Conseil fédéral fixe la date de l’entrée en vigueur.
 4 La durée de validité de la présente loi est prolongée pour la dernière fois jusqu’au
 
-31 janvier 2015.12
-5 En dérogation à l’al. 4, la présente loi est prorogée jusqu’au 31 janvier 2019.13
+31 janvier 2015.28
+5 En dérogation à l’al. 4, la présente loi est prorogée jusqu’au 31 janvier 2019.29
+6 La durée de validité de la présente loi est prolongée de cinq ans à compter de
 
-Date de l’entrée en vigueur: 1er février 200314
+l’entrée en vigueur de la modification du 16 juin 2017.30
+Date de l’entrée en vigueur: 1er février 200331
 
-11
-12
-13
-14
+28
+29
+30
+31
 
-4
-
-Nouvelle teneur selon le ch. I de la LF du 1er oct. 2010, en vigueur du 1er fév. 2011 au
-31 janv. 2015 (RO 2011 307; FF 2010 1483).
-Introduit par le ch. I de la LF du 1er oct. 2010, en vigueur du 1er fév. 2011 au
-31 janv. 2015 (RO 2011 307; FF 2010 1483).
-Introduit par le ch. I de la LF du 26 sept. 2014, en vigueur du 1er fév. 2015 au
-31 janv. 2019 (RO 2015 513; FF 2014 6369 6393).
+Introduit par le ch. I de la LF du 1er oct. 2010, en vigueur depuis le 1er fév. 2011
+(RO 2011 307; FF 2010 1483).
+Introduit par le ch. I de la LF du 26 sept. 2014, en vigueur depuis le 1er fév. 2015
+(RO 2015 513; FF 2014 6369 6393).
+Introduit par le ch. I de la LF du 16 juin 2017, en vigueur depuis le 1er juil. 2018
+(RO 2018 2247; FF 2016 6161).
 ACF du 9 déc. 2002
+
+7
+
+861
+
+8
+
+Protection de la famille
