@@ -4,8 +4,8 @@ sr: "812.214.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/443"
 title: "Verordnung des Schweizerischen Heilmittelinstituts vom 9. November 2001 über den Erlass der Pharmakopöe und die Anerkennung von Arzneibüchern"
 lang: "de"
-version: "2018-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/443/20180401/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-443-20180401-de-pdf-a.pdf"
+version: "2018-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/443/20180701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-443-20180701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung
 des Schweizerischen Heilmittelinstituts
 über den Erlass der Pharmakopöe und die Anerkennung
 von Arzneibüchern1
-vom 9. November 2001 (Stand am 1. April 2018)
+vom 9. November 2001 (Stand am 1. Juli 2018)
 
 Der Institutsrat des Schweizerischen Heilmittelinstituts (Institutsrat),
 gestützt auf Artikel 52 Absatz 1 des Heilmittelgesetzes vom 15. Dezember 20002
@@ -33,11 +33,12 @@ Als Pharmakopöe gelten:
 a.
 
 Pharmacopoea Europaea, 9. Ausgabe7 (Ph. Eur. 9), vom November 2015,
-Nachtrag 9.1 zur Pharmacopoea Europaea vom März 2016, die dringliche
-Änderung der Monografie Erythromycinethylsuccinat zur Pharmacopoea
-Europaea vom März 20178, Nachtrag 9.2 zur Pharmacopoea Europaea vom
-Juni 2016, Nachtrag 9.3 zur Pharmacopoea Europaea vom November 2016,
-Nachtrag 9.4 zur Pharmacopoea Europaea vom März 2017 und die dringliche Änderung der Monografie Fermentationsprodukte vom Februar 20189;
+Nachtrag 9.1 vom März 2016 zur Pharmacopoea Europaea, die dringliche
+Änderung vom März 20178 der Monografie Erythromycinethylsuccinat zur
+Pharmacopoea Europaea, Nachtrag 9.2 vom Juni 2016 zur Pharmacopoea
+Europaea, Nachtrag 9.3 vom November 2016 zur Pharmacopoea Europaea,
+Nachtrag 9.4 vom März 2017 zur Pharmacopoea Europaea, die dringliche
+Änderung vom Februar 20189 der Monografie Fermentationsprodukte zur
 
 AS 2001 3008
 1
@@ -53,8 +54,8 @@ SR 812.216
 Fassung gemäss Anhang 7 Ziff. I der Komplementär- und Phytoarzneimittelverordnung
 vom 22. Juni 2006, in Kraft seit 1. Okt. 2006 (AS 2006 3641).
 6
-Fassung gemäss Ziff. I der V des Instituts vom 14. Febr. 2018, in Kraft seit 1. April 2018
-(AS 2018 1107).
+Fassung gemäss Ziff. I der V des Institutsrats vom 4. Mai 2018, in Kraft seit 1. Juli 2018
+(AS 2018 2283).
 7
 Die Pharmacopoea Europaea wird im Original vom Europarat herausgegeben.
 Die französische Originalausgabe kann beim Bundesamt für Bauten und Logistik (BBL),
@@ -72,12 +73,14 @@ unter der Internet-Adresse www.swissmedic.ch abgerufen werden.
 1
 
 812.214.11
-b.
 
 Heilmittel
 
+Pharmacopoea Europaea und Nachtrag 9.5 vom Juni 2017 zur Pharmacopoea Europaea;
+b.
+
 Pharmacopoea Helvetica, 11. Ausgabe10 (Ph. Helv. 11) vom März 2012,
-Supplement 11.1 zur Pharmacopoea Helvetica vom Juni 2013 und Supplement 11.2 zur Pharmacopoea Helvetica vom Mai 2015.
+Supplement 11.1 vom Juni 2013 zur Pharmacopoea Helvetica und Supplement 11.2 vom Mai 2015 zur Pharmacopoea Helvetica.
 
 Art. 1a11
 
