@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "423.411.1"
 title: "Kantonale Kulturförderungsverordnung"
 lang: "de"
-version: "2018-03-01"
-source: "https://www.lexfind.ch/tolv/117700/de"
+version: "2018-07-01"
+source: "https://www.lexfind.ch/tolv/117704/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21392"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 423.411.1
 
 Kantonale Kulturförderungsverordnung (KKFV)
-vom 13.11.2013 (Stand 01.03.2018)
+vom 13.11.2013 (Stand 01.07.2018)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 38 des Kantonalen Kulturförderungsgesetzes vom 12. Juni
@@ -628,7 +628,19 @@ Die Bau-, Verkehrs- und Energiedirektion wirkt bei der Ernennung der Mitglieder 
 3
 
 Vor der Ernennung von Mitgliedern der französischsprachigen Kommission
-für allgemeine kulturelle Fragen aus dem Amtsbezirk Biel hört die Erziehungsdirektion den Rat für französischsprachige Angelegenheiten des zweisprachigen Amtsbezirks Biel an.
+für allgemeine kulturelle Fragen aus dem Verwaltungskreis Biel/Bienne hört die
+Erziehungsdirektion den Rat für französischsprachige Angelegenheiten des
+zweisprachigen Amtsbezirks Biel an. *
+4
+
+a
+b
+
+Die Erziehungsdirektion hört *
+vor der Ernennung von Bibliothekskommissionmitgliedern aus dem Berner
+Jura den Bernjurassischen Rat an,
+vor der Ernennung von Bibliothekskommissionmitgliedern aus dem Verwaltungskreis Biel/Bienne den Rat für französischsprachige Angelegenheiten des zweisprachigen Amtsbezirks Biel an.
+
 Art. 39
 Beschlussfähigkeit, Beschlüsse
 1
@@ -646,14 +658,7 @@ Ausstand
 1
 Die Pflicht zum Ausstand richtet sich nach Artikel 59 des Personalgesetzes
 vom 16. September 2004 (PG)1).
-Art. 41
-Geschäftsstelle
-1
-Das Amt für Kultur führt die Geschäftsstelle für die Kulturkommissionen, soweit diese Verordnung nichts anderes bestimmt oder das Amt und die Kommission im Einzelfall nichts anderes vereinbaren.
-2
 
-Das Amt für Grundstücke und Gebäude der Bau-, Verkehrs- und Energiedirektion führt die Geschäftsstelle der Kunstkommission, soweit sich diese mit
-Aufträgen für Kunst im öffentlichen Raum oder für öffentliche Bauten und Anlagen befasst.
 1)
 
 BSG 153.01
@@ -662,6 +667,14 @@ BSG 153.01
 
 423.411.1
 
+Art. 41
+Geschäftsstelle
+1
+Das Amt für Kultur führt die Geschäftsstelle für die Kulturkommissionen, soweit diese Verordnung nichts anderes bestimmt oder das Amt und die Kommission im Einzelfall nichts anderes vereinbaren.
+2
+
+Das Amt für Grundstücke und Gebäude der Bau-, Verkehrs- und Energiedirektion führt die Geschäftsstelle der Kunstkommission, soweit sich diese mit
+Aufträgen für Kunst im öffentlichen Raum oder für öffentliche Bauten und Anlagen befasst.
 Art. 42
 Verhältnis zur Verwaltung
 1
@@ -695,15 +708,6 @@ Auslagenersatz nach Massgabe der Verordnung vom 2. Juli 1980 über die Taggelder
 
 Freischaffende und selbständigerwerbende Mitglieder haben Anspruch auf ein
 doppeltes Taggeld.
-Art. 46
-Jahresentschädigungen
-1
-Die Präsidentinnen und Präsidenten der Kulturkommissionen erhalten für ihre
-Funktion zusätzlich zum Taggeld eine Jahresentschädigung.
-2
-
-Der Kanton kann Mitgliedern von Kulturkommissionen mit aufwendigen Aufgaben zusätzlich zum Taggeld eine Jahresentschädigung ausrichten.
-
 1)
 
 BSG 152.256
@@ -712,6 +716,14 @@ BSG 152.256
 
 14
 
+Art. 46
+Jahresentschädigungen
+1
+Die Präsidentinnen und Präsidenten der Kulturkommissionen erhalten für ihre
+Funktion zusätzlich zum Taggeld eine Jahresentschädigung.
+2
+
+Der Kanton kann Mitgliedern von Kulturkommissionen mit aufwendigen Aufgaben zusätzlich zum Taggeld eine Jahresentschädigung ausrichten.
 Art. 47
 Weitere Bestimmungen
 1
@@ -747,23 +759,20 @@ soweit die Mitgliederzahl nach Artikel 32 Absatz 1 nicht überschritten wird.
 2
 
 Nach bisherigem Recht geleistete Amtsdauern werden für die Amtszeitbeschränkung nach Artikel 37 Absatz 3 berücksichtigt.
+
+15
+
+423.411.1
+
 Art. 50
 Änderung von Erlassen
 1
 Folgende Erlasse werden geändert:
 1.
-
-1)
+2.
 
 Verordnung vom 10. Juni 1998 über die Leistungen des Kantons an
 Massnahmen und Entschädigungen im Interesse der Raumplanung (Planungsfinanzierungsverordnung, PFV)1):
-
-BSG 706.111
-
-15
-2.
-
-423.411.1
 Lotterieverordnung vom 20. Oktober 2004 (LV)2):
 
 Art. 51
@@ -797,6 +806,26 @@ Inkrafttreten
 1
 Diese Verordnung tritt am 1. Januar 2014 in Kraft.
 
+T1 Übergangsbestimmung der Änderung vom 23.05.2018 *
+Art. T1-1 *
+1
+Die Betriebsbeiträge an die Kulturinstitutionen nach Artikel A1-4 Absatz 2
+Buchstabe o und p werden ab dem 1. Januar 2020 nach den Bestimmungen
+der kantonalen Kulturförderungsgesetzgebung ausgerichtet.
+2
+
+Lastenverschiebungen zwischen Kanton und Gemeinden aufgrund dieser Änderung werden ab dem Zeitpunkt ihres Eintretens dem Lastenausgleich nach
+Artikel 29b FILAG angerechnet.
+1)
+2)
+
+BSG 706.111
+BSG 935.520
+
+423.411.1
+
+16
+
 A1 Anhang 1: zu Artikel 10 *
 Art. A1-1 * Region Biel/Bienne-Seeland-Jura Bernois
 1
@@ -804,17 +833,7 @@ Zur Region Biel/Bienne-Seeland-Jura Bernois gehören die Gemeinden nach
 Anhang 1 Ziffer 1 der Verordnung vom 24. Oktober 2007 über die Regionalkonferenzen (RKV)3). Sie ist unterteilt in zwei Teilregionen.
 2
 
-2)
-3)
-
 Zur Teilregion Biel/Bienne-Seeland gehören folgende Gemeinden:
-
-BSG 935.520
-BSG 170.211
-
-423.411.1
-
-16
 
 Aarberg, Aegerten, Arch, Bargen (BE), Bellmund, Biel/Bienne, Brügg, Brüttelen,
 Büetigen, Bühl, Büren an der Aare, Diessbach bei Büren, Dotzigen, Epsach,
@@ -842,6 +861,7 @@ f
 g
 h
 i
+3)
 
 Theater Orchester Biel Solothurn (Standortgemeinde Biel/Bienne),
 Spectacles français (Standortgemeinde Biel/Bienne),
@@ -852,7 +872,14 @@ PhotoforumPasquArt (Standortgemeinde Biel/Bienne),
 Théâtre de la Grenouille (Standortgemeinde Biel/Bienne),
 Bieler Fototage (Standortgemeinde Biel/Bienne),
 Festival du Film Français d'Helvétie (Standortgemeinde Biel/Bienne).
+BSG 170.211
+
+17
+
+423.411.1
+
 5
+
 Folgende Kulturinstitutionen werden in der Teilregion Biel/Bienne-Seeland unterstützt:
 a
 b
@@ -865,20 +892,19 @@ unterstützt:
 a
 b
 c
-
-Centre de culture et de loisirs (Standortgemeinde Saint-Imier),
-Centre culturel de la Prévôté (Standortgemeinde Moutier),
-Café-Théâtre de la Tour de Rive (Standortgemeinde La Neuveville),
-
-17
-
-423.411.1
-
 d
 e
 f
 g
+h
+i
+k
+l
+m
 
+Centre de culture et de loisirs (Standortgemeinde Saint-Imier),
+Centre culturel de la Prévôté (Standortgemeinde Moutier),
+Café-Théâtre de la Tour de Rive (Standortgemeinde La Neuveville),
 Centre culturel Le Royal (Standortgemeinde Tavannes),
 Zeitschrift «Intervalles» (Standortgemeinde Plateau de Diesse),
 Musée de St-Imier (Standortgemeinde Saint-Imier),
@@ -889,12 +915,6 @@ Regionalbibliothek St-Imier (Standortgemeinde Saint-Imier),
 Regionalbibliothek Moutier (Standortgemeinde Moutier),
 Regionalbibliothek Tavannes (Standortgemeinde Tavannes),
 Regionalbibliothek La Neuveville (Standortgemeinde La Neuveville).
-
-h
-i
-k
-l
-m
 
 Art. A1-2 * Region Oberaargau
 1
@@ -923,13 +943,18 @@ a
 b
 c
 d
-e
 
 Folgende Kulturinstitutionen werden in der Region Emmental unterstützt:
 Casino Theater Burgdorf (Standortgemeinde Burgdorf),
 Stadtbibliothek Burgdorf (Standortgemeinde Burgdorf),
 Kulturschloss Burgdorf (Standortgemeinde Burgdorf),
 Regionalbibliothek Langnau (Standortgemeinde Langnau),
+
+423.411.1
+e
+
+18
+
 Regionalmuseum Chüechlihus (Standortgemeinde Langnau).
 
 Art. A1-4 * Region Bern-Mittelland
@@ -938,18 +963,12 @@ Zur Region Bern-Mittelland gehören die Gemeinden nach Anhang 1 Ziffer 4
 RKV.
 2
 
+Folgende Kulturinstitutionen werden in der Region Bern-Mittelland unterstützt:
+
 a
 b
 c
 d
-
-Folgende Kulturinstitutionen werden in der Region Bern-Mittelland unterstützt:
-BeJazz (Standortgemeinde Köniz),
-Berner Kammerorchester (Standortgemeinde Bern),
-Bernisches Historisches Museum (Standortgemeinde Bern),
-Buskers Bern (Standortgemeinde Bern),
-
-423.411.1
 e
 f
 g
@@ -958,10 +977,14 @@ i
 k
 l
 m
-n
+n*
+o*
+p*
 
-18
-
+BeJazz (Standortgemeinde Köniz),
+Berner Kammerorchester (Standortgemeinde Bern),
+Bernisches Historisches Museum (Standortgemeinde Bern),
+Buskers Bern (Standortgemeinde Bern),
 CAMERATA BERN (Standortgemeinde Bern),
 DAS Theater an der Effingerstrasse (Standortgemeinde Bern),
 Konzert Theater Bern (Standortgemeinde Bern),
@@ -970,7 +993,9 @@ Kornhausforum (Standortgemeinde Bern),
 Kulturhof Schloss Köniz (Standortgemeinde Köniz),
 La Cappella (Standortgemeinde Bern),
 Mühle Hunziken (Standortgemeinde Rubigen),
-Reberhaus Bolligen (Standortgemeinde Bolligen).
+Reberhaus Bolligen (Standortgemeinde Bolligen),
+Swiss Jazz Orchestra (Standortgemeinde Bern),
+Schloss Jegenstorf (Standortgemeinde Jegenstorf).
 
 Art. A1-5 * Region Thun Oberland-West
 1
@@ -990,6 +1015,10 @@ Frutigen, Kandergrund, Kandersteg, Krattigen, Oberwil im Simmental, Reichenbach 
 4
 
 Zur Teilregion Obersimmental-Saanen gehören folgende Gemeinden:
+
+19
+
+423.411.1
 
 Boltigen, Gsteig, Lauenen, Lenk, Saanen, St. Stephan, Zweisimmen.
 5
@@ -1012,17 +1041,11 @@ Museum Schloss Oberhofen (Standortgemeinde Oberhofen).
 6
 Folgende Kulturinstitutionen werden in der Teilregion Frutigen-Niedersimmental unterstützt:
 a
-
-Schloss Spiez (Standortgemeinde Spiez),
-
-19
-
-423.411.1
-
 b
 c
 d
 
+Schloss Spiez (Standortgemeinde Spiez),
 Bibliothek Spiez (Standortgemeinde Spiez),
 Swiss Chamber Music Festival (Standortgemeinde Adelboden),
 Talmuseum Agensteinhaus (Standortgemeinde Erlenbach).
@@ -1085,6 +1108,13 @@ Beschluss
 06.12.2017
 06.12.2017
 06.12.2017
+23.05.2018
+23.05.2018
+23.05.2018
+23.05.2018
+23.05.2018
+23.05.2018
+23.05.2018
 
 Inkrafttreten
 01.01.2014
@@ -1105,6 +1135,13 @@ Inkrafttreten
 01.03.2018
 01.03.2018
 01.03.2018
+01.07.2018
+01.07.2018
+01.07.2018
+01.07.2018
+01.07.2018
+01.07.2018
+01.07.2018
 
 Element
 Erlass
@@ -1125,6 +1162,13 @@ Art. 16 Abs. 2a
 Art. 16 Abs. 2, a
 Art. 16 Abs. 2, b
 Art. 16 Abs. 2, c
+Titel T1
+Art. T1-1
+Art. A1-4 Abs. 2, n
+Art. A1-4 Abs. 2, o
+Art. A1-4 Abs. 2, p
+Art. 38 Abs. 3
+Art. 38 Abs. 4
 
 Änderung
 Erstfassung
@@ -1145,6 +1189,13 @@ eingefügt
 geändert
 geändert
 geändert
+eingefügt
+eingefügt
+geändert
+eingefügt
+eingefügt
+geändert
+eingefügt
 
 BAG-Fundstelle
 13-103
@@ -1165,6 +1216,13 @@ BAG-Fundstelle
 18-003
 18-003
 18-003
+18-041
+18-041
+18-041
+18-041
+18-041
+18-043
+18-043
 
 21
 
@@ -1177,6 +1235,10 @@ Art. 16 Abs. 2, a
 Art. 16 Abs. 2, b
 Art. 16 Abs. 2, c
 Art. 16 Abs. 2a
+Art. 38 Abs. 3
+Art. 38 Abs. 4
+Titel T1
+Art. T1-1
 Titel A1
 Titel A1
 Art. A1-1
@@ -1188,6 +1250,9 @@ Art. A1-3
 Art. A1-4
 Art. A1-4
 Art. A1-4
+Art. A1-4 Abs. 2, n
+Art. A1-4 Abs. 2, o
+Art. A1-4 Abs. 2, p
 Art. A1-5
 Art. A1-6
 
@@ -1197,6 +1262,10 @@ Beschluss
 06.12.2017
 06.12.2017
 21.12.2016
+23.05.2018
+23.05.2018
+23.05.2018
+23.05.2018
 14.05.2014
 09.09.2015
 17.09.2014
@@ -1208,6 +1277,9 @@ Beschluss
 14.05.2014
 17.09.2014
 09.09.2015
+23.05.2018
+23.05.2018
+23.05.2018
 09.09.2015
 09.09.2015
 
@@ -1217,6 +1289,10 @@ Inkrafttreten
 01.03.2018
 01.03.2018
 01.01.2017
+01.07.2018
+01.07.2018
+01.07.2018
+01.07.2018
 01.07.2014
 01.11.2015
 01.12.2014
@@ -1228,6 +1304,9 @@ Inkrafttreten
 01.07.2014
 01.12.2014
 01.11.2015
+01.07.2018
+01.07.2018
+01.07.2018
 01.11.2015
 01.11.2015
 
@@ -1237,6 +1316,10 @@ geändert
 geändert
 geändert
 eingefügt
+geändert
+eingefügt
+eingefügt
+eingefügt
 eingefügt
 geändert
 eingefügt
@@ -1248,6 +1331,9 @@ geändert
 eingefügt
 geändert
 geändert
+geändert
+eingefügt
+eingefügt
 geändert
 geändert
 
@@ -1257,6 +1343,10 @@ BAG-Fundstelle
 18-003
 18-003
 17-002
+18-043
+18-043
+18-041
+18-041
 14-50
 15-63
 14-83
@@ -1268,5 +1358,8 @@ BAG-Fundstelle
 14-50
 14-83
 15-63
+18-041
+18-041
+18-041
 15-63
 15-63
