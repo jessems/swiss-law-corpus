@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "314.100"
 title: "Kurtaxengesetz"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/86099/de"
+version: "2018-07-01"
+source: "https://www.lexfind.ch/tolv/86101/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17512"
 format: "pdf-layout"
 ---
@@ -68,9 +68,9 @@ Die Kurtaxe wird erhoben für:
 
 <sup>3</sup> Abgabepflichtige nach § 5 Bst. b können verpflichtet oder vor die Wahl gestellt werden, die Kurtaxe unabhängig von Dauer und Häufigkeit der Übernachtungen mittels einer Jahrespauschale zu entrichten. Mit dieser Pauschale sind auch Übernachtungen von Angehörigen der Abgabepflichtigen abgegolten.
 
-###### § 7 Kurtaxenreglement
+###### § 7[^2] Kurtaxenreglement
 
-<sup>1</sup> Die Gemeindeversammlung erlässt ein Reglement über die Erhebung von Kurtaxen, in welchem insbesondere zu regeln ist:
+<sup>1</sup> Die Stimmberechtigten erlassen ein Reglement über die Erhebung von Kurtaxen, in welchem insbesondere zu regeln ist:
 
 - a) die Höhe der Abgaben;
 - b) ob Jahrespauschalen eingeführt werden und welche Berechnungsart dafür vorgesehen ist;
@@ -104,7 +104,7 @@ Personen, die mit der Erhebung von Kurtaxen betraut sind, unterstehen dem Amtsge
 
 <sup>1</sup> Im Streitfall erlässt der Gemeinderat eine Veranlagungsverfügung.
 
-<sup>2</sup> Gegen die Veranlagungsverfügung kann gemäss Verwaltungsrechtspflegegesetz vom 6. Juni 1974[^2] innert 20 Tagen beim Verwaltungsgericht Beschwerde erhoben werden.
+<sup>2</sup> Gegen die Veranlagungsverfügung kann gemäss Verwaltungsrechtspflegegesetz vom 6. Juni 1974[^3] innert 20 Tagen beim Verwaltungsgericht Beschwerde erhoben werden.
 
 ###### § 12 Widerhandlungen
 
@@ -125,7 +125,7 @@ Bestehende Kurtaxenreglemente der Gemeinden sind binnen zweier Jahre nach Inkraf
 
 ###### § 14 Aufhebung bisherigen Rechts
 
-Mit Inkrafttreten dieses Gesetzes wird das Gesetz über die Erhebung einer Kurtaxe durch die Gemeinden vom 10. September 1970[^3] aufgehoben.
+Mit Inkrafttreten dieses Gesetzes wird das Gesetz über die Erhebung einer Kurtaxe durch die Gemeinden vom 10. September 1970[^4] aufgehoben.
 
 ###### § 15 Vollzug
 
@@ -137,9 +137,10 @@ Der Regierungsrat wird mit dem Vollzug beauftragt, soweit der Vollzug nicht Sach
 
 <sup>2</sup> Er wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzessammlung aufgenommen.
 
-<sup>3</sup> Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.[^4]
+<sup>3</sup> Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.[^5]
 
-[^1]: GS 24-79.
-[^2]: SRSZ 234.110.
-[^3]: GS 15-784.
-[^4]: 1. Januar 2017 (Abl 2016 2866).
+[^1]: GS 24-79 mit Änderungen vom 25. Oktober 2017 (GOG, GS 25-10g).
+[^2]: Abs. 1 Einleitungssatz in der Fassung vom 25. Oktober 2017.
+[^3]: SRSZ 234.110.
+[^4]: GS 15-784.
+[^5]: 1. Januar 2017 (Abl 2016 2866); Änderungen vom 25. Oktober 2017 am 1. Juli 2018 (Abl 2018 498) in Kraft getreten.
