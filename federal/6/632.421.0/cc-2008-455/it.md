@@ -4,3542 +4,1036 @@ sr: "632.421.0"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/455"
 title: "Ordinanza del 18 giugno 2008 sulle aliquote di dazio per le merci nel traffico con gli Stati membri dell'UE e dell'AELS (Ordinanza sul libero scambio 1)"
 lang: "it"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/455/20170101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-455-20170101-it-pdf-a.pdf"
-format: "pdf"
+version: "2018-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/455/20180701/it/xml/fedlex-data-admin-ch-eli-cc-2008-455-20180701-it-xml-1.xml"
+format: "akn"
 ---
 
-Ordinanza
-sulle aliquote di dazio per le merci nel traffico
-con gli Stati membri dell’UE e dell’AELS
-
 632.421.0
+
+Ordinanza<br>sulle aliquote di dazio per le merci nel traffico <br>con gli Stati membri dell’UE e dell’AELS
 
 (Ordinanza sul libero scambio 1)
-del 18 giugno 2008 (Stato 1° gennaio 2017)
+
+del 18 giugno 2008 (Stato 1° luglio 2018)
 
 Il Consiglio federale svizzero,
-visto l’articolo 3 della legge federale del 25 giugno 19821 sulle misure
-economiche esterne;
-visto l’articolo 130 della legge del 18 marzo 20052 sulle dogane;
-visti gli articoli 4 e 10 della legge del 9 ottobre 19863 sulla tariffa delle dogane;
-viste le disposizioni delle convenzioni, degli accordi e degli scambi di lettere
-menzionati nell’allegato 1,4
+
+visto l’articolo 3 della legge federale del 25 giugno 1982[^1] sulle misure <br>economiche esterne; <br>visto l’articolo 130 della legge del 18 marzo 2005[^2] sulle dogane; <br>visti gli articoli 4 e 10 della legge del 9 ottobre 1986[^3] sulla tariffa delle dogane; <br>viste le disposizioni delle convenzioni, degli accordi e degli scambi di lettere <br>menzionati nell’allegato 1,[^4]
+
 decreta:
 
-Art. 1
+###### Art. 1 Dazi d’importazione
 
-Dazi d’importazione
+<sup>1</sup> Per le merci provenienti dall’Unione europea (UE) e dall’Associazione europea di libero scambio (AELS) cui è accordato il trattamento preferenziale ai sensi delle convenzioni, degli accordi e degli scambi di lettere menzionati nell’allegato 1 fanno stato le aliquote di dazio fissate nell’allegato 2.
 
-1 Per le merci provenienti dall’Unione europea (UE) e dall’Associazione europea di
+<sup>2</sup> Per i prodotti agricoli contrassegnati dalla dicitura «em» nell’allegato 2, si applicano le aliquote di dazio stabilite dal Dipartimento federale delle finanze secondo l’articolo 3 dell’ordinanza del 23 novembre 2011[^5] concernente gli elementi di protezione industriale e gli elementi mobili applicabili all’importazione di prodotti agricoli trasformati.[^6]
 
-libero scambio (AELS) cui è accordato il trattamento preferenziale ai sensi delle
-convenzioni, degli accordi e degli scambi di lettere menzionati nell’allegato 1 fanno
-stato le aliquote di dazio fissate nell’allegato 2.
-2 Per i prodotti agricoli contrassegnati dalla dicitura «em» nell’allegato 2, si applicano le aliquote di dazio stabilite dal Dipartimento federale delle finanze secondo
-l’articolo 3 dell’ordinanza del 23 novembre 20115 concernente gli elementi di protezione industriale e gli elementi mobili applicabili all’importazione di prodotti
-agricoli trasformati.6
+###### Art. 2 Contingenti doganali
 
-Art. 2
+<sup>1</sup> Le merci il cui quantitativo importato con trattamento preferenziale è limitato (contingenti doganali) sono specificate con le quantità corrispondenti nell’allegato 3.
 
-Contingenti doganali
+<sup>2</sup> La dichiarazione doganale di merci che fanno parte di contingenti doganali deve essere effettuata per via elettronica. D’intesa con l’Ufficio federale dell’agricoltura, l’Amministrazione federale delle dogane può concedere deroghe alla dichiarazione doganale elettronica, ad esempio in caso di piccoli invii e importazioni occasionali.
 
-1 Le merci il cui quantitativo importato con trattamento preferenziale è limitato
+<sup>3</sup> Per le importazioni di merci appartenenti ai contingenti doganali, le aliquote di dazio preferenziali riportate nell’allegato 2 sono attribuite in funzione dell’ordine di accettazione delle dichiarazioni doganali d’importazione fino ad esaurimento del rispettivo contingente. Sono fatte salve le disposizioni speciali previste dall’ordinanza del 26 ottobre 2011[^7] sulle importazioni agricole (OIAgr) e dalle rispettive regolamentazioni di mercato della legislazione in materia di agricoltura.[^8]
 
-(contingenti doganali) sono specificate con le quantità corrispondenti nell’allegato 3.
-2 La dichiarazione doganale di merci che fanno parte di contingenti doganali deve
+<sup>4</sup> Se sono applicabili disposizioni speciali ai sensi del capoverso 3, le quote di contingenti doganali sono attribuite solo se una quota di contingente doganale è stata previamente attribuita in virtù dell’OIAgr e delle rispettive regolamentazioni di mercato della legislazione in materia di agricoltura.
 
-essere effettuata per via elettronica. D’intesa con l’Ufficio federale dell’agricoltura,
-l’Amministrazione federale delle dogane può concedere deroghe alla dichiarazione
-doganale elettronica, ad esempio in caso di piccoli invii e importazioni occasionali.
-RU 2008 3519
-1
-RS 946.201
-2
-RS 631.0
-3
-RS 632.10
-4
-Nuovo testo giusta il n. I dell’O del 7 mar. 2014, in vigore dal 1° apr. 2014
-(RU 2014 607).
-5
-RS 632.111.722
-6
-Introdotto dal n. I dell’O del 7 mar. 2014, in vigore dal 1° apr. 2014 (RU 2014 607).
+<sup>5</sup> All’esaurimento di un contingente doganale ai sensi dell’OIAgr, l’Ufficio federale dell’agricoltura può autorizzare l’importazione di una merce all’aliquota preferenziale di cui all’allegato 2 fino ad esaurimento del contingente corrispondente.
 
-1
+<sup>6</sup> L’Amministrazione federale delle dogane pubblica periodicamente, per via elettronica, il saldo dei contingenti doganali.
 
-632.421.0
+###### Art. 3 e 4[^9]
 
-Tariffe doganali
+###### Art. 5 Disposizioni in materia d’origine
 
-3 Per le importazioni di merci appartenenti ai contingenti doganali, le aliquote di
+<sup>1</sup> Fatto salvo il capoverso 2, le aliquote di dazio fissate nell’allegato 2 della presente ordinanza sono applicabili solo alle merci che adempiono le condizioni d’origine stabilite nelle convenzioni, negli accordi e negli scambi di lettere menzionati nell’allegato 1.
 
-dazio preferenziali riportate nell’allegato 2 sono attribuite in funzione dell’ordine di
-accettazione delle dichiarazioni doganali d’importazione fino ad esaurimento del
-rispettivo contingente. Sono fatte salve le disposizioni speciali previste dall’ordinanza del 26 ottobre 20117 sulle importazioni agricole (OIAgr) e dalle rispettive
-regolamentazioni di mercato della legislazione in materia di agricoltura.8
-4 Se sono applicabili disposizioni speciali ai sensi del capoverso 3, le quote di con-
+<sup>2</sup>
 
-tingenti doganali sono attribuite solo se una quota di contingente doganale è stata
-previamente attribuita in virtù dell’OIAgr e delle rispettive regolamentazioni di
-mercato della legislazione in materia di agricoltura.
-5 All’esaurimento di un contingente doganale ai sensi dell’OIAgr, l’Ufficio federale
+L’«aliquota preferenziale UE» di cui all’allegato 2 è applicabile alle merci delle voci di tariffa 2309.1021 e 2309.1029, qualora la domanda di attribuzione di una quota del contingente doganale n. 32 sia corredata del rispettivo titolo d’esportazione UE AGREX, fornendo la prova che:
 
-dell’agricoltura può autorizzare l’importazione di una merce all’aliquota preferenziale di cui all’allegato 2 fino ad esaurimento del contingente corrispondente.
-6 L’Amministrazione federale delle dogane pubblica periodicamente, per via elettro-
+- a. tutte le materie prime utilizzate sono state prodotte interamente nell’UE; e
+- b. l’UE non ha accordato sovvenzioni per l’esportazione delle merci in questione.
 
-nica, il saldo dei contingenti doganali.
-Art. 3 e 49
-Art. 5
+###### Art. 6 Preferenza doganale in base all’utilizzo della merce
 
-Disposizioni in materia d’origine
+Se l’attribuzione di preferenze doganali è vincolata a un determinato utilizzo della merce, si applicano le disposizioni degli articoli 50–54 dell’ordinanza del 1° novembre 2006[^10] sulle dogane.
 
-1 Fatto salvo il capoverso 2, le aliquote di dazio fissate nell’allegato 2 della presente
+###### Art. 7 Diritto previgente: abrogazione
 
-ordinanza sono applicabili solo alle merci che adempiono le condizioni d’origine
-stabilite nelle convenzioni, negli accordi e negli scambi di lettere menzionati
-nell’allegato 1.
-2 L’«aliquota preferenziale UE» di cui all’allegato 2 è applicabile alle merci delle
+L’ordinanza del 8 marzo 2002[^11] sulle aliquote di dazio per le merci nel traffico con l’AELS e la CE è abrogata.
 
-voci di tariffa 2309.1021 e 2309.1029, qualora la domanda di attribuzione di una
-quota del contingente doganale n. 32 sia corredata del rispettivo titolo d’esportazione UE AGREX, fornendo la prova che:
-a.
+###### Art. 8 Modifica del diritto vigente
 
-tutte le materie prime utilizzate sono state prodotte interamente nell’UE; e
+…[^12]
 
-b.
-
-l’UE non ha accordato sovvenzioni per l’esportazione delle merci in questione.
-
-Art. 6
-
-Preferenza doganale in base all’utilizzo della merce
-
-Se l’attribuzione di preferenze doganali è vincolata a un determinato utilizzo della
-merce, si applicano le disposizioni degli articoli 50–54 dell’ordinanza del
-1° novembre 200610 sulle dogane.
-
-7
-8
-9
-10
-
-2
-
-RS 916.01
-Nuovo testo giusta il n. 5 dell’all. 7 all’O del 26 ott. 2011 sulle importazioni agricole,
-in vigore dal 1° gen. 2012 (RU 2011 5325).
-Abrogati dal n. I dell’O del 7 mar. 2014, con effetto dal 1° apr. 2014 (RU 2014 607).
-RS 631.01
-
-O sul libero scambio 1
-
-Art. 7
-
-632.421.0
-
-Diritto previgente: abrogazione
-
-L’ordinanza del 8 marzo 200211 sulle aliquote di dazio per le merci nel traffico con
-l’AELS e la CE è abrogata.
-Art. 8
-
-Modifica del diritto vigente
-
-…12
-Art. 9
-
-Entrata in vigore
+###### Art. 9 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° agosto 2008.
 
-11
-12
+Allegato 1
 
-[RU 2002 1158, 2004 4599 4971, 2005 569, 2006 867 all. n. 3 2901 2995 all. 4 n. II 8
-4659, 2007 1469 all. 4 n. 22 2273 3417]
-Le mod. possono essere consultate alla RU 2008 3519
-
-3
-
-632.421.0
-
-Tariffe doganali
-
-Allegato 113
 (art. 1 cpv. 1, 5 cpv. 1)
 
-Elenco delle convenzioni, degli accordi e degli scambi di lettere
-1.
+# Elenco delle convenzioni, degli accordi e degli scambi di lettere
 
-Accordi e scambi di lettere con l’Unione europea (UE):
-a. Accordo del 22 luglio 197214 tra la Confederazione Svizzera e la Comunità Economica Europea (con allegati e scambio di lettere);
-b. Scambio di lettere del 14 luglio 198615 tra la Svizzera e la Commissione delle CE relativo agli adeguamenti degli accordi agricoli esistenti e
-alle concessioni reciproche su taluni prodotti agricoli (con allegato);
-c. Scambio di lettere del 30 giugno 199616 tra la Svizzera e la Commissione delle Comunità europee relativo ai negoziati tra la Svizzera e la
-Comunità europea nel quadro dell’OMC;
-d. Accordo del 21 giugno 199917 tra la Confederazione Svizzera e la
-Comunità europea sul commercio di prodotti agricoli (con allegati e
-Atto finale).
+- 1.
+  Accordi e scambi di lettere con l’Unione europea (UE):
+  - a. Accordo del 22 luglio 1972[^13] tra la Confederazione Svizzera e la Comunità Economica Europea (con allegati e scambio di lettere);
+  - b. Scambio di lettere del 14 luglio 1986[^14] tra la Svizzera e la Commissione delle CE relativo agli adeguamenti degli accordi agricoli esistenti e alle concessioni reciproche su taluni prodotti agricoli (con allegato);
+  - c. Scambio di lettere del 30 giugno 1996[^15] tra la Svizzera e la Commissione delle Comunità europee relativo ai negoziati tra la Svizzera e la Comunità europea nel quadro dell’OMC;
+  - d. Accordo del 21 giugno 1999[^16] tra la Confederazione Svizzera e la Comunità europea sul commercio di prodotti agricoli (con allegati e Atto finale).
+- 2. Convenzione del 4 gennaio 1960[^17] istitutiva dell’Associazione europea di libero scambio (con allegati, atto finale e dichiarazioni) incluso l’emendamento del 21 giugno 2001.
 
-2.
+Allegato 2
 
-Convenzione del 4 gennaio 196018 istitutiva dell’Associazione europea di
-libero scambio (con allegati, atto finale e dichiarazioni) incluso l’emendamento del 21 giugno 2001.
-
-13
-14
-15
-16
-17
-18
-
-4
-
-Nuovo testo giusta il n. II cpv. 1 dell’O del 7 mar. 2014, in vigore dal 1° apr. 2014
-(RU 2014 607).
-RS 0.632.401
-RS 0.632.401.813
-FF 1997 II 592
-RS 0.916.026.81
-RS 0.632.31
-
-632.421.0
-
-O sul libero scambio 1
-
-Allegato 219
 (art. 1 cpv. 1 e 2, 2 cpv. 3 e 5, 5 cpv. 1 e 2)
 
-Aliquote di dazio all’importazione: merci e aliquote
-Voce di tariffa
+# Aliquote di dazio all’importazione: merci e aliquote
+
+| Voce di tariffa | Aliquota preferenziale |  |  |  | Contingenti doganali; disposizioni particolari |
+|---|---|---|---|---|---|
+|  | EU |  | AELS |  |  |
+|  | applicabile | aliquota<br>normale meno | applicabile | aliquota<br>normale meno |  |
+| 0101. 2110 |  |  | esente |  |  |
+| 2911 |  |  | 80.— |  |  |
+| 2991 | esente |  | esente |  | contingente doganale n. 119 |
+| 0102. 2911 |  |  | 85.— |  |  |
+| 2991 |  |  | esente |  |  |
+| 3911 |  |  | 85.— |  |  |
+| 3991 |  |  | esente |  |  |
+| 9012 |  |  | 85.— |  |  |
+| 9092 |  |  | esente |  |  |
+| [tab]0103. 9110 |  |  | esente |  |  |
+| 9120 |  |  | 30.— |  |  |
+| 9210 |  |  | esente |  |  |
+| 9220 |  |  | 30.— |  |  |
+| 0104. 1010 |  |  |  | 5.— |  |
+| 1020 |  |  | 20.— |  |  |
+| 2010 |  |  |  | 3.— |  |
+| 2020 |  |  | 40.— |  |  |
+| [tab]0105. 1100/1500 |  |  | esente |  |  |
+| [tab]0106. 1100/3200 |  |  | esente |  |  |
+| 3990/9000 |  |  | esente |  |  |
+| [tab]0201. 1011 |  |  | 85.— |  |  |
+| 1091 |  |  |  | 9.— |  |
+| 2011 |  |  |  | 38.— |  |
+| 2091 |  |  |  | 56.— |  |
+| 3011 |  |  |  | 38.— |  |
+| 3091 |  |  |  | 56.— |  |
+| [tab]0202. 1011 |  |  | 85.— |  |  |
+| 1091 |  |  |  | 9.— |  |
+| 2011 |  |  |  | 38.— |  |
+| 2091 |  |  |  | 56.— |  |
+| 3011 |  |  |  | 38.— |  |
+| 3091 |  |  |  | 56.— |  |
+| [tab]0203. 1110 |  |  | esente |  |  |
+| 1191 |  |  | 30.— |  |  |
+| 1210 |  |  | esente |  |  |
+| 1291 |  |  | 40.— |  |  |
+| 1910 |  |  | esente |  |  |
+| 1981 |  |  | 40.— |  |  |
+| 2110 |  |  | esente |  |  |
+| 2191 |  |  | 30.— |  |  |
+| 2210 |  |  | esente |  |  |
+| 2291 |  |  | 40.— |  |  |
+| 2910 |  |  | esente |  |  |
+| 2981 |  |  | 40.— |  |  |
+| [tab]0204. 1010 |  |  | esente |  |  |
+| 2110 |  |  | esente |  |  |
+| 2210 |  |  | esente |  |  |
+| 2310 |  |  | esente |  |  |
+| 3010 |  |  | esente |  |  |
+| 4110 |  |  | esente |  |  |
+| 4210 |  |  | esente |  |  |
+| 4310 |  |  | esente |  |  |
+| 5010 | 40.— |  |  |  | contingente doganale n. 151 |
+|  |  |  | 20.— |  |  |
+| [tab]0205. 0010 |  |  | esente |  |  |
+| [tab]0206. 1011 |  |  |  | 20.— |  |
+| 1021 |  |  | 100.— |  |  |
+| 1091 |  |  |  | 40.— |  |
+| 2110 |  |  | 50.— |  |  |
+| 2210 |  |  |  | 80.— |  |
+| 2910 |  |  | 100.— |  |  |
+| 3010 |  |  | esente |  |  |
+| 3091 |  |  | 40.— |  |  |
+| 4110 |  |  | esente |  |  |
+| 4191 |  |  | 38.— |  |  |
+| 4910 |  |  | esente |  |  |
+| 4991 |  |  | 38.— |  |  |
+| 8010 |  |  |  | 9.— |  |
+| 9010 |  |  |  | 10.— |  |
+| [tab]0207. 1110 |  |  |  | 15.— |  |
+| 1210 |  |  |  | 15.— |  |
+| 1481 | 15.— |  |  |  | contingente doganale n. 120 |
+|  |  |  |  | 15.— |  |
+| 1491 | 15.— |  |  |  | contingente doganale n. 121 |
+|  |  |  |  | 15.— |  |
+| 2410 |  |  |  | 6.— |  |
+| 2510 |  |  |  | 6.— |  |
+| 2781 | 15.— |  |  |  | contingente doganale n. 122 |
+|  |  |  |  | 15.— |  |
+| 2791 | 15.— |  |  |  | contingente doganale n. 123 |
+|  |  |  |  | 30.— |  |
+| 4110 |  |  |  | 6.— |  |
+| 4210 | 15.— |  |  |  | contingente doganale n. 124 |
+|  |  |  |  | 15.— |  |
+| 4300 | 9.50 |  |  |  | contingente doganale n. 125 |
+|  |  |  | esente |  |  |
+| 4510 |  |  | esente |  |  |
+| 4591 | 15.— |  |  |  | contingente doganale n. 126 |
+|  |  |  |  | 30.— |  |
+| 5110 |  |  |  | 6.— |  |
+| 5210 |  |  |  | 15.— |  |
+| 5300 | 9.50 |  |  |  | contingente doganale n. 125 |
+|  |  |  | esente |  |  |
+| 5510 |  |  | esente |  |  |
+| 5591 | 15.— |  |  |  | contingente doganale n. 126 |
+|  |  |  |  | 30.— |  |
+| 6011 |  |  |  | 6.— |  |
+| 6021 |  |  |  | 15.— |  |
+| 6051 | 9.50 |  |  |  | contingente doganale n. 125 |
+| 6091 | 15.— |  |  |  | contingente doganale n. 126 |
+|  |  |  |  | 30.— |  |
+| [tab]0208. 1000 | 11.— |  |  |  | [tab]contingente doganale n. 127 |
+|  |  |  | 11.— |  |  |
+| 3000/4000 |  |  | esente |  |  |
+| 6000 |  |  | esente |  |  |
+| 9010 | esente |  |  |  | contingente doganale n. 128 |
+|  |  |  | esente |  |  |
+| 9090 |  |  | esente |  |  |
+| [tab]0210. 1110 |  |  | esente |  |  |
+| 1191 | esente |  |  |  | prosciutti e loro pezzi, non disossati; contingente doganale n. 101 |
+|  |  |  | esente |  |  |
+| 1910 |  |  | esente |  |  |
+| 1991 | esente |  |  |  | prosciutti e loro pezzi, disossati; contingente doganale n. 101 |
+|  | esente |  |  |  | coppa, prosciutto in vesciche e noce di prosciutto; contingente doganale n. 301 |
+|  |  |  | esente |  |  |
+| 2010 | esente |  |  |  | carne secca; contingente doganale n. 102 |
+|  |  |  | esente |  |  |
+| 9911 |  |  | 50.— |  |  |
+| [tab]0301. 1100/ |  |  |  |  |  |
+| 0308.9000 |  |  | esente |  |  |
+| [tab]0403. 1010 | em |  | em |  |  |
+| 1020 | em |  | em |  |  |
+| 9031 | em |  | em |  |  |
+| 9041 | em |  | em |  |  |
+| 9049 | em |  | em |  |  |
+| 9061 | em |  | em |  |  |
+| 9072 | em |  | em |  |  |
+| 9079 | em |  | em |  |  |
+| [tab]0405. 2011 | em |  |  |  |  |
+| 2091 | em |  |  |  |  |
+| [tab]0406. 1010/4010 | esente |  |  |  |  |
+|  |  |  | esente |  |  |
+| 4021 | esente |  |  |  |  |
+| 4029/9099 | esente |  |  |  |  |
+|  |  |  | esente |  |  |
+| [tab]0407. 1110 |  |  | 47.— |  |  |
+| 1910 |  |  | 47.— |  |  |
+| 2110 | 47.— |  |  |  | per il consumo; contingente doganale n. 129 |
+|  |  |  | 47.— |  |  |
+| 2910 | 47.— |  |  |  | per il consumo; contingente doganale n. 129 |
+|  |  |  | 47.— |  |  |
+| 9010 | 47.— |  |  |  | per il consumo; contingente doganale n. 129 |
+|  |  |  | 47.— |  |  |
+| [tab]0408. 9110 |  |  | 239.— |  |  |
+| 9910 |  |  | 71.— |  |  |
+| [tab]0409. 0000 | 8.— |  |  | [tab] | [tab]miele d’acacia; contingente doganale n. 130 |
+|  | 26.— |  |  |  | diverso dal miele d’acacia; contingente doganale n. 131 |
+|  |  |  | esente |  |  |
+| [tab]0410. 0000 |  |  | esente |  |  |
+| [tab]0501. 0000/ |  |  |  |  |  |
+| 0502.9000 | esente |  | esente |  |  |
+| [tab]0504. 0010 |  |  | esente |  |  |
+| 0039/0090 |  |  | esente |  |  |
+| [tab]0505. 1010/1090 | esente |  | esente |  |  |
+| 9019/ |  |  |  |  |  |
+| 0508.0010 | esente |  | esente |  |  |
+| [tab]0508. 0099/ |  |  |  |  |  |
+| 0510.0000 | esente |  | esente |  |  |
+| [tab]0511. 1010 |  |  | esente |  |  |
+| 9190 |  |  | esente |  |  |
+| 9980 |  |  | esente |  |  |
+| [tab]0601. 1010 |  |  |  | 20.— |  |
+| 1090/2099 |  |  | esente |  |  |
+| [tab]0602. 1000 | esente |  | esente |  |  |
+| 2011/2039 | esente |  |  |  | contingente doganale n. 104 |
+|  |  |  | esente |  |  |
+| 2041/2049 | esente |  |  |  | contingente doganale n. 104 |
+| 2051/2059 | esente |  | esente |  |  |
+| 2071/2072 | esente |  |  |  | contingente doganale n. 104 |
+| 2079 | esente |  | esente |  |  |
+| 2081/2082 | esente |  |  |  | contingente doganale n. 104 |
+| 2089/4010 | esente |  | esente |  |  |
+| 4091/4099 | esente |  |  |  |  |
+|  |  |  | 3.80 |  |  |
+| 9011/9099 | esente |  | esente |  |  |
+| [tab]0603. 1110 | esente |  |  |  | contingente doganale n. 105 |
+|  |  |  | esente |  |  |
+| 1130 |  |  | esente |  |  |
+| 1210 | esente |  |  |  | contingente doganale n. 105 |
+|  |  |  | esente |  |  |
+| 1230 |  |  | esente |  |  |
+| 1310 | esente |  |  |  | contingente doganale n. 105 |
+|  |  |  | 20.— |  |  |
+| 1330 |  |  | esente |  |  |
+| 1410 | esente |  |  |  | contingente doganale n. 105 |
+|  |  |  | esente |  |  |
+| 1430 |  |  | esente |  |  |
+| 1510 | esente |  |  |  | contingente doganale n. 105 |
+|  |  |  | 20.— |  |  |
+| 1530 | esente |  | esente |  |  |
+| 1911/1918 | esente |  |  |  | contingente doganale n. 105 |
+|  |  |  | 20.— |  |  |
+| 1930/1938 | esente |  | esente |  |  |
+| 9010/9090 |  |  | esente |  |  |
+| [tab]0604. 2010/9099 |  |  | esente |  |  |
+| [tab]0701. 1010 |  |  | esente |  |  |
+| [tab]0702. 0010 | esente |  |  |  | [tab]contingente doganale n. 106 |
+|  |  |  | esente |  |  |
+| 0020 | esente |  |  |  | contingente doganale n. 106 |
+|  |  |  | esente |  |  |
+| 0030 | esente |  |  |  | contingente doganale n. 106 |
+|  |  |  | esente |  |  |
+| 0090 | esente |  |  |  | contingente doganale n. 106 |
+|  |  |  | esente |  |  |
+| [tab]0703. 1011/1013 |  |  | esente |  |  |
+| 1020/1021 |  |  | esente |  |  |
+| 1030/1031 |  |  | esente |  |  |
+| 1040/1041 |  |  | esente |  |  |
+| 1050/1051 |  |  | esente |  |  |
+| 1060/1061 |  |  | esente |  |  |
+| 1070/1071 |  |  | esente |  |  |
+| 1080/9011 |  |  | esente |  |  |
+| 9020/9021 |  |  | esente |  |  |
+| 9090 |  |  | esente |  |  |
+| [tab]0704. 1010/1011 |  |  | esente |  |  |
+| 1020/1021 |  |  | esente |  |  |
+| 1090/1091 |  |  | esente |  |  |
+| 2010/2011 |  |  | esente |  |  |
+| 9011/9018 |  |  | esente |  |  |
+| 9020/9021 |  |  | esente |  |  |
+| 9030/9031 |  |  | esente |  |  |
+| 9040/9041 |  |  | esente |  |  |
+| 050/9051 |  |  | esente |  |  |
+| 9060/9061 |  |  | esente |  |  |
+| 9063/9064 |  |  | esente |  |  |
+| 9070/9071 |  |  | esente |  |  |
+| 9080/9081 |  |  | esente |  |  |
+| 9090 |  |  | 5.— |  |  |
+| [tab]0705. 1111 | esente |  |  |  | [tab]contingente doganale n. 107 |
+|  |  |  | esente |  |  |
+| 1118 |  |  | esente |  |  |
+| 1120/1121 |  |  | esente |  |  |
+| 1191/1198 |  |  | esente |  |  |
+| 1910/1911 |  |  | esente |  |  |
+| 1920/1921 |  |  | esente |  |  |
+| 1930/1931 |  |  | esente |  |  |
+| 1940/1941 |  |  | esente |  |  |
+| 1950/1951 |  |  | esente |  |  |
+| 1990/1991 |  |  | esente |  |  |
+| 2110 | esente |  |  |  | contingente doganale n. 108 |
+|  |  |  | esente |  |  |
+| 2111 |  |  | esente |  |  |
+| [tab]0706. 1010/1011 |  |  | esente |  |  |
+| 1020/1021 |  |  | esente |  |  |
+| 1030/1031 |  |  | esente |  |  |
+| 9011/9018 |  |  | esente |  |  |
+| 9021/9028 |  |  | esente |  |  |
+| 9030/9031 |  |  | esente |  |  |
+| 9040/9041 |  |  | esente |  |  |
+| 9050/9051 |  |  | esente |  |  |
+| 9060/9061 |  |  | esente |  |  |
+| 9090 |  |  | 5.— |  |  |
+| [tab]0707. 0010 | 5.— |  |  |  | [tab]contingente doganale n. 152 |
+|  |  |  | esente |  |  |
+| 0011 |  |  | esente |  |  |
+| 0020/0021 |  |  | esente |  |  |
+| 0030 | 5.— |  |  |  | contingente doganale n. 132 |
+|  |  |  | esente |  |  |
+| 0031 | 5.— |  |  |  | contingente doganale n. 133 |
+|  |  |  | esente |  |  |
+| 0040/0041 |  |  | esente |  |  |
+| 0050 | 3.50 |  |  |  | contingente doganale n. 134 |
+|  |  |  | esente |  |  |
+| [tab]0708. 1010/1011 |  |  | esente |  |  |
+| 1020/1021 |  |  | esente |  |  |
+| 2010/2028 |  |  | esente |  |  |
+| 2031/2038 |  |  | esente |  |  |
+| 2041/2048 |  |  | esente |  |  |
+| 2091/2098 |  |  | esente |  |  |
+| 9080/9081 |  |  | esente |  |  |
+| 9090 |  |  | esente |  |  |
+| [tab]0709. 2010/2011 |  |  | esente |  |  |
+| 2090 |  |  | esente |  |  |
+| 3010 | esente |  |  |  | contingente doganale n. 109 |
+|  |  |  | esente |  |  |
+| 3011 |  |  | esente |  |  |
+| 4010/4011 |  |  | esente |  |  |
+| 4020/4021 |  |  | esente |  |  |
+| 4090/4091 |  |  | esente |  |  |
+| 5100/5900 | esente |  | esente |  |  |
+| 6011 | 2.50 |  | esente |  |  |
+| 6012 | 5.— |  |  |  | contingente doganale n. 135 |
+|  |  |  | 5.— |  |  |
+| 6090/7011 |  |  | esente |  |  |
+| 7090 |  |  | esente |  |  |
+| 9110/9120 |  |  | esente |  |  |
+| 9200/9300 |  |  | esente |  |  |
+| 9940/9941 |  |  | esente |  |  |
+| 9950 | esente |  |  |  | contingente doganale n. 110 |
+|  |  |  | esente |  |  |
+| 9951 |  |  | esente |  |  |
+| 9980 |  |  | esente |  |  |
+| 9999 |  |  | esente |  |  |
+| [tab]0710. 4000 | esente |  | esente |  |  |
+| 8090 | esente |  | esente |  | funghi commestibili |
+| [tab]0711. 2000/5900 |  |  | esente |  |  |
+| 9010 | esente |  | esente |  |  |
+| 9020 |  |  | esente |  |  |
+| 9090 | esente |  |  |  | contingente doganale n. 136 |
+|  |  |  | esente |  |  |
+| [tab]0712. 2000 | esente |  |  |  | [tab]contingente doganale n. 137 |
+|  |  |  | esente |  |  |
+| 3100/3900 |  |  | esente |  |  |
+| 9021 |  |  | 10.— |  |  |
+| 9081/9089 |  |  | esente |  | aglio, pomodori, cerfoglio, rucola, dragoncello, prezzemolo |
+| [tab]0713. 1011 |  | –.90 |  |  | [tab]contingente doganale n. 138 |
+| 1019 | esente |  |  |  | contingente doganale n. 139 |
+|  |  |  | esente |  |  |
+| 1099 |  |  | esente |  |  |
+| 2019 |  |  | esente |  |  |
+| 2099 |  |  | esente |  |  |
+| 3119 |  |  | esente |  |  |
+| 3199 |  |  | esente |  |  |
+| 3219 |  |  | esente |  |  |
+| 3299 |  |  | esente |  |  |
+| 3319 |  |  | esente |  |  |
+| 3399 |  |  | esente |  |  |
+| 3419 |  |  | esente |  |  |
+| 3499 |  |  | esente |  |  |
+| 3519 |  |  | esente |  |  |
+| 3599 |  |  | esente |  |  |
+| 3919 |  |  | esente |  |  |
+| 3999 |  |  | esente |  |  |
+| 4019 |  |  | esente |  |  |
+| 4099 |  |  | esente |  |  |
+| 5015/5019 |  |  | esente |  |  |
+| 5099 |  |  | esente |  |  |
+| 6019 |  |  | esente |  |  |
+| 6099 |  |  | esente |  |  |
+| 9029 |  |  | esente |  |  |
+| 9089 |  |  | esente |  |  |
+| [tab]0714. 1090 |  |  | esente |  |  |
+| 2090 |  |  | esente |  |  |
+| 3090 |  |  | esente |  |  |
+| 4090 |  |  | esente |  |  |
+| 5090 |  |  | esente |  |  |
+| 9080 |  |  | esente |  |  |
+| [tab]0801. 1100/3200 |  |  | esente |  |  |
+| [tab]0802. 1100/1200 |  |  | esente |  |  |
+| 2190 | esente |  | esente |  |  |
+| 2290 | esente |  | esente |  |  |
+| 3190 |  |  | esente |  |  |
+| 3290 | esente |  |  |  | contingente doganale n. 153 |
+|  |  |  | esente |  |  |
+| 4100/9030 |  |  | esente |  |  |
+| 9090 | esente |  |  |  | pinoli |
+|  |  |  | esente |  |  |
+| [tab]0804. 1000/5000 |  |  | esente |  |  |
+| [tab]0805. 1000/2900 | esente |  | esente |  |  |
+| 4000/9000 |  |  | esente |  |  |
+| [tab]0806. 2000 |  |  | esente |  |  |
+| [tab]0807. 1100/1900 | esente |  | esente |  |  |
+| 2000 |  |  | esente |  |  |
+| [tab]0808. 1011 |  |  | esente |  |  |
+| 1021/1022 |  |  | esente |  |  |
+| 1031/1032 |  |  | esente |  |  |
+| 3011 |  |  | esente |  |  |
+| 3021/3022 |  |  | esente |  |  |
+| 3031/3032 |  |  | esente |  |  |
+| 4011 |  |  | esente |  |  |
+| 4021/4022 |  |  | esente |  |  |
+| 4031/4032 |  |  | esente |  |  |
+| [tab]0809. 1011 | esente |  |  |  | [tab]contingente doganale n. 111 |
+|  |  |  | esente |  |  |
+| 1018 |  |  | esente |  |  |
+| 1091 | esente |  |  |  | contingente doganale n. 111 |
+|  |  |  | esente |  |  |
+| 1098 |  |  | esente |  |  |
+| 2110/2111 |  |  | esente |  |  |
+| 2910/2911 |  |  | esente |  |  |
+| 4012 |  |  | esente |  |  |
+| 4013 | esente |  |  |  | contingente doganale n. 140 |
+|  |  |  | esente |  |  |
+| 4015/4093 |  |  | esente |  |  |
+| 4095 |  |  | esente |  |  |
+| [tab]0810. 1010 | esente |  |  |  | [tab]contingente doganale n. 112 |
+|  |  |  | esente |  |  |
+| 1011 | esente |  |  |  | contingente doganale n. 141 |
+|  |  |  | esente |  |  |
+| 2010 |  |  | esente |  |  |
+| 2011 | esente |  |  |  | contingente doganale n. 142 |
+|  |  |  | esente |  |  |
+| 2020/2021 |  |  | esente |  |  |
+| 2030/3022 |  |  | esente |  |  |
+| 4000 |  |  | esente |  |  |
+| 5000 | esente |  | esente |  |  |
+| 6000/9098 |  |  | esente |  |  |
+| [tab]0811. 1000 | 10.— |  |  |  | [tab]senza aggiunta di zuccheri o di altri dolcificanti, sfuse, per l’ulteriore lavorazione; contingente doganale n. 143 |
+|  |  |  | 15.— |  |  |
+| 2010 |  |  | 26.— |  |  |
+| 2090 | 10.— |  |  |  | senza aggiunta di zuccheri o di altri dolcificanti, sfuse, per l’ulteriore lavorazione; <br>contingente doganale n. 144 |
+|  |  |  | 15.— |  |  |
+| 9010 | esente |  |  |  | contingente doganale n. 145 |
+|  |  |  | esente |  |  |
+| 9021/9029 |  |  | esente |  |  |
+| 9090 | esente |  |  |  | contingente doganale n. 146 |
+|  |  |  | esente |  |  |
+| [tab]0812. 9010 |  |  | esente |  |  |
+| 9080 |  |  | 3.50 |  |  |
+| [tab]0813. 1000/2090 |  |  | esente |  |  |
+| 3000 |  |  | 29.— |  |  |
+| 4011 |  |  | 7.60 |  |  |
+| 4019 |  |  | esente |  |  |
+| 4089 |  |  | esente |  |  |
+| 5019 |  |  | esente |  |  |
+| 5029 |  |  | esente |  |  |
+| [tab]0814. 0000 |  |  | esente |  |  |
+| [tab]0901. 1100/2200 | esente |  | esente |  |  |
+| 9011 | esente |  |  |  |  |
+| 9019/ |  |  |  |  |  |
+| 0902.4000 | esente |  | esente |  |  |
+| [tab]0903. 0000 | esente |  |  |  |  |
+| [tab]0904. 1100/2100 |  |  | esente |  |  |
+| 2200 | esente |  |  |  | contingente doganale n. 147 |
+|  |  |  | esente |  |  |
+| [tab]0905. 1000/ |  |  |  |  |  |
+| 0910.1200 |  |  | esente |  |  |
+| [tab]0910. 2000 | esente |  | esente |  |  |
+| 3000/9900 |  |  | esente |  |  |
+| [tab]1001. 1921 |  |  | esente |  |  |
+| 9931/9939 |  | –.60 |  |  | contingente doganale n. 148 |
+| 9990 |  |  | esente |  |  |
+| [tab]1002. 9090 |  |  | esente |  |  |
+| [tab]1003. 9090 |  |  | esente |  |  |
+| [tab]1004. 9090 |  |  | esente |  |  |
+| [tab]1005. 9031/9039 |  | –.50 |  |  | [tab]contingente doganale n. 149 |
+| 9090 |  |  | esente |  |  |
+| [tab]1006. 1090 |  |  | esente |  |  |
+| 2090 |  |  | esente |  |  |
+| 3090 |  |  | esente |  |  |
+| 4090 |  |  | esente |  |  |
+| [tab]1007. 1000 |  |  | esente |  |  |
+| 9090 |  |  | esente |  |  |
+| [tab]1008. 1090/2100 |  |  | esente |  |  |
+| 2990 |  |  | esente |  |  |
+| 3090 |  |  | esente |  |  |
+| 4090 |  |  | esente |  |  |
+| 5090 |  |  | esente |  |  |
+| 6090 |  |  | esente |  |  |
+| 9024 |  |  | esente |  |  |
+| 9090 |  |  | esente |  |  |
+| [tab]1101. 0090 |  |  | esente |  |  |
+| [tab]1102. 2090 |  |  | esente |  |  |
+| 9018 |  |  | esente |  |  |
+| 9048 |  |  | esente |  |  |
+| 9069 |  |  | esente |  |  |
+| [tab]1106. 1090 |  |  | esente |  |  |
+| 2090 |  |  | esente |  |  |
+| 3090 |  |  | esente |  |  |
+| [tab]1107. 1092/1093 |  |  |  | 5.— |  |
+| 1099 |  |  |  | 5.— |  |
+| [tab]1108. 1190 |  |  | esente |  |  |
+| 1290 |  |  | esente |  |  |
+| 1390 |  |  | esente |  |  |
+| 1490 |  |  | esente |  |  |
+| 1919 |  |  | esente |  |  |
+| 1999 |  |  | esente |  |  |
+| 2090 |  |  | esente |  |  |
+| [tab]1202. 3000 |  |  | esente |  |  |
+| 4191/4199 |  |  | esente |  |  |
+| 4291/4299 |  |  | esente |  |  |
+| [tab]1203. 0090 |  |  | esente |  |  |
+| [tab]1204. 0091/0099 |  |  | esente |  |  |
+| [tab]1205. 1031/1039 |  |  | esente |  |  |
+| 1061/1069 |  |  | esente |  |  |
+| 9031/9039 |  |  | esente |  |  |
+| 9061/9069 |  |  | esente |  |  |
+| [tab]1206. 0031/0039 |  |  | esente |  |  |
+| 0061/0069 |  |  | esente |  |  |
+| [tab]1207. 1091/2100 |  |  | esente |  |  |
+| 2991/2999 |  |  | esente |  |  |
+| 3091/3099 |  |  | esente |  |  |
+| 4091/4099 |  |  | esente |  |  |
+| 5091/5099 |  |  | esente |  |  |
+| 6091/6099 |  |  | esente |  |  |
+| 7091/7099 |  |  | esente |  |  |
+| 9118/9119 |  |  | esente |  |  |
+| 9927/9929 |  |  | esente |  |  |
+| 9989 |  |  | esente |  |  |
+| [tab]1208. 1090 |  |  | esente |  |  |
+| 9090 |  |  | esente |  |  |
+| [tab]1209. 1090/2500 |  |  | esente |  |  |
+| 2919/2960 |  |  | esente |  |  |
+| 2980/9100 |  |  | esente |  |  |
+| 9999/ |  |  |  |  |  |
+| 1211.9000 |  |  | esente |  |  |
+| [tab]1212. 2100 | esente |  |  |  |  |
+| 2990 | esente |  |  |  |  |
+| 9190/9210 |  |  | esente |  |  |
+| 9299 |  |  | esente |  |  |
+| 9390 |  |  | esente |  |  |
+| 9490 |  |  | esente |  |  |
+| 9990 |  |  | esente |  |  |
+| [tab]1213. 0010 |  |  | esente |  |  |
+| [tab]1214. 1090 |  |  | esente |  |  |
+| 9090 |  |  | esente |  |  |
+| [tab]1301. 2000/9080 |  |  | esente |  |  |
+| [tab]1302. 1100 | esente |  |  |  |  |
+| 1200/3900 | esente |  | esente |  |  |
+| [tab]1401. 1000/ |  |  |  |  |  |
+| 1404.2090 | esente |  | esente |  |  |
+| [tab]1404. 9080 | esente |  | esente |  |  |
+| [tab]1501. 1091/1099 |  |  | esente |  | [tab]per usi tecnici |
+| 2091/2099 |  |  | esente |  | per usi tecnici |
+| 9091/9099 |  |  | esente |  | per usi tecnici |
+| [tab]1502. 1091/1099 |  |  | esente |  |  |
+| 9091/9099 |  |  | esente |  |  |
+| [tab]1504. 1091 |  |  | esente |  |  |
+| 1098/1099 |  |  | esente |  | per usi tecnici |
+| 2010 |  |  | esente |  |  |
+| 2091/2099 |  |  | esente |  | per usi tecnici |
+| 3010 |  |  | esente |  |  |
+| 3091/3099 |  |  | esente |  | per usi tecnici |
+| [tab]1505. 0019 | esente |  | esente |  |  |
+| 0099 | esente |  | esente |  |  |
+| [tab]1506. 0091/0099 |  |  | esente |  | [tab]per usi tecnici |
+| [tab]1507. 1090 |  |  |  | 67.— |  |
+| 1509. 1091 | 49.70 |  |  |  |  |
+| 1099 | 70.35 |  |  |  |  |
+| 9091 | 49.70 |  |  |  |  |
+| 9099 | 70.35 |  |  |  |  |
+| [tab]1515. 9021 |  |  |  | 12. — |  |
+| 9028/9029 |  |  | esente |  | per usi tecnici |
+| [tab]1516. 1010 |  |  | esente |  | [tab]ottenuti esclusivamente da pesci o mammiferi marini |
+| 1091/1099 |  |  | esente |  | per usi tecnici, ottenuti esclusivamente da pesci o mammiferi marini |
+| 2010 | esente |  | esente |  | olio di ricino idrogenato («opal-wax») |
+| 2092 | esente |  | esente |  |  |
+| 2093 |  |  | esente |  | per usi tecnici |
+| 2097 | esente |  | esente |  |  |
+| 2098 |  |  | esente |  | per usi tecnici |
+| [tab]1517. 1062 | [tab]em | [tab] | [tab]em |  |  |
+| 1067 | em |  | em |  |  |
+| 1072 | em |  | em |  |  |
+| 1077 | em |  | em |  |  |
+| 1082 | em |  | em |  |  |
+| 1087 | em |  | em |  |  |
+| 1092 | em |  | em |  |  |
+| 1097 | em |  | em |  |  |
+| 9020 | esente |  | esente |  |  |
+| 9062 | em |  | em |  |  |
+| 9067 | em |  | em |  |  |
+| [tab]1518. 0019 |  |  | esente |  | [tab]per usi tecnici |
+| 0081 |  |  |  | 5.— |  |
+| 0089 |  |  | esente |  |  |
+| 0092 | esente |  | esente |  |  |
+| 0093 |  |  |  | 40.— |  |
+| 0097 |  |  | esente |  |  |
+| [tab]1520. 0000/ |  |  |  |  |  |
+| 1522.0000 | esente |  | esente |  |  |
+| [tab]1601. 0011 | esente |  |  |  | [tab]contingente doganale n. 301 |
+|  |  |  | esente |  |  |
+| 0021 | esente |  |  |  | contingente doganale n. 301 |
+|  |  |  | esente |  |  |
+| 0031 |  |  | 60.— |  |  |
+| 0049 |  |  | 110.— |  |  |
+| [tab]1602. 1010 |  |  |  | 42.50 |  |
+| 2010 |  |  | esente |  |  |
+| 3110 |  |  |  | 25.— |  |
+| 3210 |  |  |  | 25.— |  |
+| 3910 |  |  |  | 25.— |  |
+| 4910 | esente |  |  |  | coppa; contingente doganale n. 301 |
+|  |  |  | esente |  |  |
+| 5011 |  |  |  | 40.— |  |
+| 5091 |  |  |  | 40.— |  |
+| [tab]1603. 0000 |  |  | esente | [tab] | [tab]estratti e sughi di carne di balena, di pesci, di crostacei, molluschi o di altri invertebrati acquatici |
+| [tab]1604. 1100/ |  |  |  |  |  |
+| 1605.6900 |  |  | esente |  |  |
+| [tab]1702. 5000 | esente |  | esente |  |  |
+| 9024 | esente |  |  |  |  |
+|  |  |  | esente |  | non destinati all'alimentazione di animali |
+| [tab]1704. 1010/9031 | em |  | em |  |  |
+| 9032 | em |  | em |  |  |
+| 9041/9093 | em |  | em |  |  |
+| [tab]1801. 0000 |  |  | esente |  |  |
+| [tab]1803. 1000/ |  |  |  |  |  |
+| 1805.0000 | esente |  | esente |  |  |
+| [tab]1806. 1010/9069 | em |  | em |  |  |
+| [tab]1901. 1011/9096 | em |  | em |  |  |
+| 9099 | esente |  | esente |  |  |
+| [tab]1902. 1110/4090 | em |  | em |  |  |
+| [tab]1903. 0000 | esente |  | esente |  |  |
+| [tab]1904. 1010 | em |  | em |  |  |
+| 1090 | em |  | em |  |  |
+| 2000 | em |  | em |  |  |
+| 3000 | em |  | em |  |  |
+| 9010 | em |  | em |  |  |
+| 9020 | esente |  | esente |  |  |
+| 9090 | 4.80 |  | 4.80 |  | cereali, frantumati e preparati, per la fabbricazione di corn flakes e prodotti simili |
+|  | em |  | em |  | diversi dai cereali, frantumati e preparati, per la fabbricazione di corn flakes e prodotti simili |
+| [tab]1905. 1010/4029 | em |  | em |  |  |
+| 9025/9039 | em |  | em |  |  |
+| 9040 | esente |  | esente |  |  |
+| 9071/9089 | em |  | em |  |  |
+| [tab]2001. 9011 |  |  | esente |  |  |
+| 9020 | esente |  | esente |  |  |
+| 9092 | esente |  | esente |  |  |
+| 9098 |  |  | esente |  |  |
+| [tab]2002. 1010 | 2.50 |  | 2.50 |  |  |
+| 1020 | 4.50 |  | 4.50 |  |  |
+| 9010/9029 | esente |  | esente |  |  |
+| [tab]2003. 1000 | esente |  |  |  | [tab]contingente doganale n. 150 |
+|  |  |  | esente |  |  |
+| 9010/9090 |  |  | esente |  |  |
+| [tab]2004. 1012 | em |  | em |  |  |
+| 1014 | em |  | em |  |  |
+| 1092 | em |  | em |  |  |
+| 1094 | em |  | em |  |  |
+| 9011 |  |  | 20.60 |  |  |
+| 9012 |  |  | esente |  |  |
+| 9013 | esente |  | esente |  |  |
+| 9018 | 17.50 |  |  |  | carciofi |
+|  |  |  | 32.50 |  |  |
+| 9039 |  |  | 32.50 |  |  |
+| 9041 |  |  | 11.— |  |  |
+| 9042 |  |  | esente |  |  |
+| 9043 | esente |  | esente |  |  |
+| 9049 | 24.50 |  |  |  | carciofi |
+|  |  |  | 45.50 |  |  |
+| 9069 |  |  | 45.50 |  |  |
+| [tab]2005. 2011/2012 | em |  | em |  |  |
+| 4090 |  |  | 45.50 |  |  |
+| 5190 |  |  | 45.50 |  |  |
+| 6010/7090 | esente |  | esente |  |  |
+| 8000 | esente |  | esente |  |  |
+| 9911 | 17.50 |  |  |  | capperi e carciofi |
+|  |  |  | 17.50 |  |  |
+| 9939 |  |  | 17.50 |  |  |
+| 9941 | 24.50 |  |  |  | capperi e carciofi |
+|  |  |  | 24.50 |  |  |
+| 9969 |  |  | 24.50 |  |  |
+| [tab]2006. 0010 |  |  | esente |  |  |
+| 0020 | esente |  | esente |  |  |
+| 0080 |  |  | 9.50 |  |  |
+| [tab]2007. 1000 | esente |  | em |  |  |
+| 9110 | esente |  | esente |  |  |
+| 9120 | esente |  | em |  |  |
+| 9911/9919 | esente |  | esente |  |  |
+| 9921/9929 | esente |  | em |  |  |
+| [tab]2008. 1110 | em |  | em |  |  |
+| 1190 | esente |  | esente |  | arachidi tostate |
+| 1910 |  |  | esente |  |  |
+| 1990 |  |  | 3.50 |  |  |
+| 2000 |  |  | esente |  |  |
+| 3010 |  |  | 5.50 |  |  |
+| 3090 | esente |  | esente |  |  |
+| 5010 | 10.— |  |  |  |  |
+| 5090 | 15.— |  |  |  |  |
+| 7010/7090 | esente |  |  |  |  |
+| 8000 |  |  | 19.50 |  |  |
+| 9100 | esente |  | esente |  |  |
+| 9310 |  |  | 13.— |  |  |
+| 9390 |  |  | 20.— |  |  |
+| 9711 |  |  | esente |  |  |
+| 9799 |  |  | 8.— |  |  |
+| 9911 |  |  | esente |  |  |
+| 9919 |  |  | 13.— |  |  |
+| 9996 |  |  | esente |  |  |
+| 9997 |  |  | 20.— |  |  |
+| 9998 | esente |  | esente |  |  |
+| [tab]2009. 1110 |  |  | esente |  |  |
+| 1120 |  |  | 35.— |  |  |
+| 1210 |  |  | esente |  |  |
+| 1220 |  |  | 35.— |  |  |
+| 1930 |  |  | esente |  |  |
+| 1940 |  |  | 35.— |  |  |
+| 2120 |  |  | 35.— |  |  |
+| 2910 |  |  | esente |  |  |
+| 2920 |  |  | 35.— |  |  |
+| 3111 |  |  | esente |  |  |
+| 3119 |  |  | 6.— |  |  |
+| 3911 |  |  | esente |  |  |
+| 3919 | 6.— |  | 6.— |  |  |
+| 3920 | 14.— |  | 14.— |  | concentrati |
+| 4110/5000 |  |  | esente |  |  |
+| 6910 |  |  | 50.— |  |  |
+| 8110 |  |  | esente |  |  |
+| 8120 |  |  | 45.50 |  |  |
+| 8910 |  |  | 10.— |  |  |
+| 8981/8991 |  |  | esente |  |  |
+| 8999 |  |  | 45.50 |  |  |
+| 9011 |  |  | 16.— |  |  |
+| 9029 |  |  | 13.— |  |  |
+| 9061/9069 |  |  | esente |  |  |
+| 9098/9099 |  |  | esente |  |  |
+| [tab]2101. 1100 | esente |  | esente |  |  |
+| 1211 | em |  | em |  |  |
+| 1219 | esente |  | esente |  |  |
+| 1291 | em |  | em |  |  |
+| 1299 | esente |  | esente |  |  |
+| 2011 | em |  | em |  |  |
+| 2019 | esente |  | esente |  |  |
+| 2091 | em |  | em |  |  |
+| 2099 | esente |  | esente |  |  |
+| 3000 | esente |  | esente |  |  |
+| [tab]2102. 1099 | esente |  | esente |  |  |
+| 2019 | esente |  | esente |  |  |
+| 2029 | esente |  | esente |  |  |
+| 3000 | esente |  | esente |  |  |
+| [tab]2103. 1000 | esente |  | esente |  |  |
+| 2000 | esente |  | esente |  |  |
+| 3011 |  |  | esente |  |  |
+| 3018 | esente |  | esente |  |  |
+| 3019 | esente |  | esente |  |  |
+| 9000 | esente |  | esente |  |  |
+| [tab]2104. 1000 | esente |  | esente |  |  |
+| 2000 | em |  | em |  |  |
+| [tab]2105. 0010/0053 | em |  | em |  |  |
+| [tab]2106. 1011 | em |  | em |  |  |
+| 1019 | esente |  | esente |  |  |
+| 9010 | esente |  | esente |  |  |
+| 9021/9023 | em |  |  |  |  |
+|  |  |  | em |  | diversi dagli sciroppi di zucchero colorati o aromatizzati |
+| 9024 | esente |  | esente |  |  |
+| 9029 | esente |  | esente |  |  |
+| 9030 | esente |  | esente |  |  |
+| 9040 | esente |  | esente |  |  |
+| 9050 | em |  | em |  |  |
+| 9060/9096 | em |  | em |  |  |
+| 9099 | esente |  | esente |  |  |
+| [tab]2201. 1000/9000 | esente |  | esente |  |  |
+| [tab]2202. 1000 | esente |  | esente |  |  |
+| 9100 | esente |  | esente |  |  |
+| 9931 |  |  | 4.— |  | succhi di pesche, di mirtilli, di more e di uvaspina, diluiti con acqua |
+| 9932 |  |  | 7.— |  | succhi di pesche, di mirtilli, di more e di uvaspina, diluiti con acqua |
+| 9990 | esente |  | esente |  |  |
+| 2203.0010/0039 | esente |  | esente |  |  |
+| 2204. 1000 |  |  | 65.— |  |  |
+| 2121 | esente |  |  |  | Retsina (vino bianco greco), nei limiti del contingente doganale n. 116 e secondo la<br>descrizione nell’allegato 3 |
+| 2150 | esente |  |  |  | Porto, nei limiti del contingente doganale n. 115 e secondo la descrizione nell’allegato 3 |
+|  | 8.50 |  |  |  | altri vini dolci, specialità e mistelle (riguarda solo i prodotti ai sensi dell’allegato 7 dell’accordo) |
+|  |  |  | esente |  |  |
+| 2221/2222 | esente |  |  |  | Retsina (vino bianco greco), nei limiti del contingente doganale n. 116 e secondo la<br>descrizione nell’allegato 3 |
+| 2241/2242 |  |  | esente |  |  |
+| 2250 | 8.50 |  |  |  | riguarda solo i prodotti ai sensi dell’allegato 7 dell’accordo |
+|  |  |  | esente |  |  |
+| 2923/2924 | esente |  |  |  | Retsina (vino bianco greco), nei limiti del contingente doganale n. 116 e secondo la<br>descrizione nell’allegato 3 |
+| 2943/2944 |  |  | esente |  |  |
+| 2960 | 8.50 |  |  |  | riguarda solo i prodotti ai sensi dell’allegato 7 dell’accordo |
+|  |  |  | esente |  |  |
+| 3000 |  |  | esente |  |  |
+| 2205. 1010/9020 | esente |  | esente |  |  |
+| 2207. 1000/2000 | esente |  | esente |  |  |
+| 2208. 2011/7000 | esente |  | esente |  |  |
+| 9010/9022 | esente |  | esente |  |  |
+| 9099 | esente |  | esente |  |  |
+| 2209. 0000 | esente |  | esente |  |  |
+| 2301. 1090 |  |  | esente |  |  |
+| 2090 |  |  | esente |  |  |
+| 2302. 1090 |  |  | esente |  |  |
+| 3090 |  |  | esente |  |  |
+| 4080 |  |  | esente |  |  |
+| 4099 |  |  | esente |  |  |
+| 5090 |  |  | esente |  |  |
+| 2303. 1090 |  |  | esente |  |  |
+| 2090 |  |  | esente |  |  |
+| 3090 |  |  | esente |  |  |
+| 2304. 0090 |  |  | esente |  |  |
+| 2305. 0090 |  |  | esente |  |  |
+| 2306. 1090 |  |  | esente |  |  |
+| 2090 |  |  | esente |  |  |
+| 3090 |  |  | esente |  |  |
+| 4190 |  |  | esente |  |  |
+| 4990 |  |  | esente |  |  |
+| 5090 |  |  | esente |  |  |
+| 6090 |  |  | esente |  |  |
+| 9019 |  |  | esente |  |  |
+| 9029 |  |  | esente |  |  |
+| 2307. 0000 |  |  | esente |  |  |
+| 2308. 0090 |  |  | esente |  |  |
+| 2309. 1010 |  |  | esente |  |  |
+| 1021/1029 | esente |  |  |  | contingente doganale n. 32 |
+|  |  |  | esente |  |  |
+| 1091/9030 |  |  | esente |  |  |
+| 9049 |  |  | esente |  |  |
+| 9081/9090 |  |  | esente |  |  |
+| 2401. 1010 |  |  | esente |  |  |
+| 2010 |  |  | esente |  |  |
+| 3010 |  |  | esente |  |  |
+| 2402. 1000/9000 |  |  | esente |  |  |
+| 2403. 9100/9940 |  |  | esente |  |  |
+| 2501. 0010/ |  |  |  |  |  |
+| 2905.4200 | esente |  | esente |  |  |
+| 2905.4300 | em |  | em |  |  |
+| 4400/ |  |  |  |  |  |
+| 3407.0000 | esente |  | esente |  |  |
+| 3501. 1010/1090 | em |  |  |  |  |
+| 9011 | esente |  |  |  |  |
+| 9019 | em |  |  |  |  |
+| 9091 | esente |  |  |  |  |
+| 9099 | em |  |  |  |  |
+| 3502. 2000 |  |  | esente |  |  |
+| 9000 | esente |  | esente |  |  |
+| 3503. 0000/ |  |  |  |  |  |
+| 3504.0000 | esente |  | esente |  |  |
+| 3505. 2090 |  |  | esente |  |  |
+| 3506. 1000/ |  |  |  |  |  |
+| 3808.9900 | esente |  | esente |  |  |
+| 3809. 1010 |  | 4.50 |  |  |  |
+| 3809. 1090/ |  |  |  |  |  |
+| 3822.0000 | esente |  | esente |  |  |
+| 3823. 1190 |  |  | esente |  |  |
+| 1290 |  |  | esente |  |  |
+| 1300 | esente |  | esente |  |  |
+| 1990/7000 |  |  | esente |  |  |
+| 3824. 1010/ |  |  |  |  |  |
+| 5212.2500 | esente |  | esente |  |  |
+| 5301. 1000/ |  |  |  |  |  |
+| 5302.9000 |  |  | esente |  |  |
+| 5303. 1000/ |  |  |  |  |  |
+| 9706.0000 | esente |  | esente |  |  |
+
+Allegato 3
 
-Aliquota preferenziale
-UE
-applicabile
-
-0101. 2110
-2911
-2991
-0102. 2911
-2991
-3911
-3991
-9012
-9092
-0103. 9110
-9120
-9210
-9220
-0104. 1010
-1020
-2010
-19
-
-5
-
-esente
-
-Contingenti doganali; disposizioni particolari
-AELS
-
-aliquota
-normale meno
-
-applicabile
-
-aliquota
-normale meno
-
-esente
-80.—
-
-contingente doganale n. 119
-
-esente
-85.—
-esente
-85.—
-esente
-85.—
-esente
-esente
-30.—
-esente
-30.—
-20.—
-
-5.—
-3.—
-
-Nuovo testo giusta il n. I cpv. 1 dell’O del 14 giu. 2013 (RU 2013 1879). Aggiornato dal n. II cpv. 2 dell’O del 7 mar. 2014 (RU 2014 607) e dal n. 7 dell’all. 3
-all’O del 10 giu. 2016 concernente la modifica della tariffa doganale, in vigore dal 1° gen. 2017 (RU 2016 2445).
-
-632.421.0
-
-Tariffe doganali
-
-Voce di tariffa
-
-Aliquota preferenziale
-UE
-applicabile
-
-2020
-0105. 1100/1500
-0106. 1100/3200
-3990/9000
-0201. 1011
-1091
-2011
-2091
-3011
-3091
-0202. 1011
-1091
-2011
-2091
-3011
-3091
-0203. 1110
-1191
-1210
-1291
-1910
-1981
-2110
-2191
-2210
-2291
-2910
-2981
-
-6
-
-Contingenti doganali; disposizioni particolari
-AELS
-
-aliquota
-normale meno
-
-applicabile
-
-40.—
-esente
-esente
-esente
-85.—
-
-85.—
-
-esente
-30.—
-esente
-40.—
-esente
-40.—
-esente
-30.—
-esente
-40.—
-esente
-40.—
-
-aliquota
-normale meno
-
-9.—
-38.—
-56.—
-38.—
-56.—
-9.—
-38.—
-56.—
-38.—
-56.—
-
-632.421.0
-
-O sul libero scambio 1
-
-Voce di tariffa
-
-Aliquota preferenziale
-UE
-applicabile
-
-0204. 1010
-2110
-2210
-2310
-3010
-4110
-4210
-4310
-5010
-0205. 0010
-0206. 1011
-1021
-1091
-2110
-2210
-2910
-3010
-3091
-4110
-4191
-4910
-4991
-8010
-9010
-0207. 1110
-1210
-1481
-
-7
-
-40.—
-
-Contingenti doganali; disposizioni particolari
-AELS
-
-aliquota
-normale meno
-
-applicabile
-
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-
-contingente doganale n. 151
-
-20.—
-esente
-100.—
-50.—
-100.—
-esente
-40.—
-esente
-38.—
-esente
-38.—
-
-15.—
-
-aliquota
-normale meno
-
-20.—
-40.—
-80.—
-
-9.—
-10.—
-15.—
-15.—
-15.—
-
-contingente doganale n. 120
-
-632.421.0
-
-Tariffe doganali
-
-Voce di tariffa
-
-Aliquota preferenziale
-UE
-applicabile
-
-1491
-
-15.—
-
-2410
-2510
-2781
-
-15.—
-
-2791
-
-15.—
-
-4110
-4210
-
-15.—
-
-4300
-
-9.50
-
-4510
-4591
-
-15.—
-
-5110
-5210
-5300
-
-9.50
-
-5510
-5591
-
-15.—
-
-6011
-6021
-6051
-6091
-
-9.50
-15.—
-
-0208. 1000
-
-11.—
-
-8
-
-Contingenti doganali; disposizioni particolari
-AELS
-
-aliquota
-normale meno
-
-applicabile
-
-aliquota
-normale meno
-
-15.—
-6.—
-6.—
-15.—
-30.—
-6.—
-15.—
-esente
-esente
-30.—
-6.—
-15.—
-esente
-esente
-30.—
-6.—
-15.—
-30.—
-11.—
-
-contingente doganale n. 121
-
-contingente doganale n. 122
-contingente doganale n. 123
-contingente doganale n. 124
-contingente doganale n. 125
-contingente doganale n. 126
-
-contingente doganale n. 125
-contingente doganale n. 126
-
-contingente doganale n. 125
-contingente doganale n. 126
-contingente doganale n. 127
-
-632.421.0
-
-O sul libero scambio 1
-
-Voce di tariffa
-
-Aliquota preferenziale
-UE
-applicabile
-
-3000/4000
-6000
-9010
-9090
-0210. 1110
-1191
-1910
-1991
-
-esente
-
-esente
-esente
-esente
-
-2010
-
-esente
-
-9911
-0301. 1100/
-0308.9000
-0403. 1010
-1020
-9031
-9041
-9049
-9061
-9072
-9079
-0405. 2011
-2091
-0406. 1010/4010
-
-em
-em
-em
-em
-em
-em
-em
-em
-em
-em
-esente
-
-9
-
-Contingenti doganali; disposizioni particolari
-AELS
-
-aliquota
-normale meno
-
-applicabile
-
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-50.—
-esente
-em
-em
-em
-em
-em
-em
-em
-em
-
-aliquota
-normale meno
-
-contingente doganale n. 128
-
-prosciutti e loro pezzi, non disossati; contingente doganale n. 101
-prosciutti e loro pezzi, disossati; contingente doganale n. 101
-coppa, prosciutto in vesciche e noce di prosciutto; contingente doganale n. 301
-carne secca; contingente doganale n. 102
-
-632.421.0
-
-Tariffe doganali
-
-Voce di tariffa
-
-Aliquota preferenziale
-UE
-applicabile
-
-4021
-4029/9099
-
-esente
-esente
-
-0407. 1110
-1910
-2110
-
-47.—
-
-2910
-
-47.—
-
-9010
-
-47.—
-
-0408. 9110
-9910
-0409. 0000
-0410. 0000
-0501. 0000/
-0502.9000
-0504. 0010
-0039/0090
-0505. 1010/1090
-9019/
-0508.0010
-0508. 0099/
-0510.0000
-
-10
-
-8.—
-26.—
-
-esente
-
-Contingenti doganali; disposizioni particolari
-AELS
-
-aliquota
-normale meno
-
-applicabile
-
-aliquota
-normale meno
-
-esente
-esente
-47.—
-47.—
-47.—
-47.—
-47.—
-239.—
-71.—
-esente
-esente
-
-esente
-
-esente
-esente
-esente
-esente
-
-esente
-
-esente
-
-esente
-
-esente
-
-per il consumo; contingente doganale n. 129
-per il consumo; contingente doganale n. 129
-per il consumo; contingente doganale n. 129
-
-miele d’acacia; contingente doganale n. 130
-diverso dal miele d’acacia; contingente doganale n. 131
-
-632.421.0
-
-O sul libero scambio 1
-
-Voce di tariffa
-
-Aliquota preferenziale
-UE
-applicabile
-
-0511. 1010
-9190
-9980
-0601. 1010
-1090/2099
-0602. 1000
-2011/2039
-
-esente
-esente
-
-2041/2049
-2051/2059
-2071/2072
-2079
-2081/2082
-2089/4010
-4091/4099
-
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-
-9011/9099
-0603. 1110
-
-esente
-esente
-
-1130
-1210
-
-esente
-
-1230
-1310
-
-esente
-
-1330
-1410
-
-esente
-
-1430
-
-11
-
-Contingenti doganali; disposizioni particolari
-AELS
-
-aliquota
-normale meno
-
-applicabile
-
-aliquota
-normale meno
-
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-
-20.—
-contingente doganale n. 104
-contingente doganale n. 104
-contingente doganale n. 104
-contingente doganale n. 104
-
-3.80
-esente
-esente
-esente
-esente
-esente
-20.—
-esente
-esente
-esente
-
-contingente doganale n. 105
-contingente doganale n. 105
-contingente doganale n. 105
-contingente doganale n. 105
-
-632.421.0
-
-Tariffe doganali
-
-Voce di tariffa
-
-Aliquota preferenziale
-UE
-applicabile
-
-1510
-
-esente
-
-1530
-1911/1918
-
-esente
-esente
-
-1930/1938
-9010/9090
-0604. 2010/9099
-0701. 1010
-0702. 0010
-
-esente
-
-0020
-
-esente
-
-0030
-
-esente
-
-0090
-
-esente
-
-0703. 1011/1013
-1020/1021
-1030/1031
-1040/1041
-1050/1051
-1060/1061
-1070/1071
-1080/9011
-9020/9021
-9090
-0704. 1010/1011
-
-12
-
-esente
-
-Contingenti doganali; disposizioni particolari
-AELS
-
-aliquota
-normale meno
-
-applicabile
-
-20.—
-esente
-20.—
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-
-aliquota
-normale meno
-
-contingente doganale n. 105
-contingente doganale n. 105
-
-contingente doganale n. 106
-contingente doganale n. 106
-contingente doganale n. 106
-contingente doganale n. 106
-
-632.421.0
-
-O sul libero scambio 1
-
-Voce di tariffa
-
-Aliquota preferenziale
-UE
-applicabile
-
-1020/1021
-1090/1091
-2010/2011
-9011/9018
-9020/9021
-9030/9031
-9040/9041
-9050/9051
-9060/9061
-9063/9064
-9070/9071
-9080/9081
-9090
-0705. 1111
-
-esente
-
-1118
-1120/1121
-1191/1198
-1910/1911
-1920/1921
-1930/1931
-1940/1941
-1950/1951
-1990/1991
-2110
-
-esente
-
-2111
-0706. 1010/1011
-1020/1021
-
-13
-
-Contingenti doganali; disposizioni particolari
-AELS
-
-aliquota
-normale meno
-
-applicabile
-
-aliquota
-normale meno
-
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-5.—
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-
-contingente doganale n. 107
-
-contingente doganale n. 108
-
-632.421.0
-
-Tariffe doganali
-
-Voce di tariffa
-
-Aliquota preferenziale
-UE
-applicabile
-
-1030/1031
-9011/9018
-9021/9028
-9030/9031
-9040/9041
-9050/9051
-9060/9061
-9090
-0707. 0010
-
-5.—
-
-0011
-0020/0021
-0030
-
-5.—
-
-0031
-
-5.—
-
-0040/0041
-0050
-
-3.50
-
-0708. 1010/1011
-1020/1021
-2010/2028
-2031/2038
-2041/2048
-2091/2098
-9080/9081
-9090
-0709. 2010/2011
-2090
-
-14
-
-Contingenti doganali; disposizioni particolari
-AELS
-
-aliquota
-normale meno
-
-applicabile
-
-aliquota
-normale meno
-
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-5.—
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-
-contingente doganale n. 152
-
-contingente doganale n. 132
-contingente doganale n. 133
-contingente doganale n. 134
-
-632.421.0
-
-O sul libero scambio 1
-
-Voce di tariffa
-
-Aliquota preferenziale
-UE
-applicabile
-
-3010
-
-esente
-
-3011
-4010/4011
-4020/4021
-4090/4091
-5100/5900
-6011
-6012
-
-esente
-2.50
-5.—
-
-6090/7011
-7090
-9110/9120
-9200/9300
-9940/9941
-9950
-
-esente
-
-9951
-9980
-9999
-0710. 4000
-8090
-0711. 2000/5900
-9010
-9020
-9090
-
-esente
-esente
-
-0712. 2000
-
-esente
-
-15
-
-esente
-esente
-
-Contingenti doganali; disposizioni particolari
-AELS
-
-aliquota
-normale meno
-
-applicabile
-
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-5.—
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-
-aliquota
-normale meno
-
-contingente doganale n. 109
-
-contingente doganale n. 135
-
-contingente doganale n. 110
-
-funghi commestibili
-
-contingente doganale n. 136
-contingente doganale n. 137
-
-632.421.0
-
-Tariffe doganali
-
-Voce di tariffa
-
-Aliquota preferenziale
-UE
-applicabile
-
-3100/3900
-9021
-9081/9089
-0713. 1011
-1019
-1099
-2019
-2099
-3119
-3199
-3219
-3299
-3319
-3399
-3419
-3499
-3519
-3599
-3919
-3999
-4019
-4099
-5015/5019
-5099
-6019
-6099
-9029
-9089
-
-16
-
-Contingenti doganali; disposizioni particolari
-AELS
-
-aliquota
-normale meno
-
-applicabile
-
-esente
-10.—
-esente
-esente
-
-–.90
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-
-aliquota
-normale meno
-
-aglio, pomodori, cerfoglio, rucola, dragoncello, prezzemolo
-contingente doganale n. 138
-contingente doganale n. 139
-
-632.421.0
-
-O sul libero scambio 1
-
-Voce di tariffa
-
-Aliquota preferenziale
-UE
-applicabile
-
-0714. 1090
-2090
-3090
-4090
-5090
-9080
-0801. 1100/3200
-0802. 1100/1200
-2190
-2290
-3190
-3290
-4100/9030
-9090
-0804. 1000/5000
-0805. 1000/2900
-4000/9000
-0806. 2000
-0807. 1100/1900
-2000
-0808. 1011
-1021/1022
-1031/1032
-3011
-3021/3022
-
-17
-
-esente
-esente
-esente
-esente
-
-esente
-
-esente
-
-Contingenti doganali; disposizioni particolari
-AELS
-
-aliquota
-normale meno
-
-applicabile
-
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-
-aliquota
-normale meno
-
-contingente doganale n. 153
-pinoli
-
-632.421.0
-
-Tariffe doganali
-
-Voce di tariffa
-
-Aliquota preferenziale
-UE
-applicabile
-
-3031/3032
-4011
-4021/4022
-4031/4032
-0809. 1011
-
-esente
-
-1018
-1091
-
-esente
-
-1098
-2110/2111
-2910/2911
-4012
-4013
-
-esente
-
-4015/4093
-4095
-0810. 1010
-
-esente
-
-1011
-
-esente
-
-2010
-2011
-
-esente
-
-2020/2021
-2030/3022
-4000
-5000
-6000/9098
-
-18
-
-Contingenti doganali; disposizioni particolari
-AELS
-
-aliquota
-normale meno
-
-applicabile
-
-aliquota
-normale meno
-
-esente
-esente
-esente
-esente
-
-esente
-
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-
-contingente doganale n. 111
-contingente doganale n. 111
-
-contingente doganale n. 140
-
-contingente doganale n. 112
-contingente doganale n. 141
-contingente doganale n. 142
-
-632.421.0
-
-O sul libero scambio 1
-
-Voce di tariffa
-
-Aliquota preferenziale
-UE
-applicabile
-
-0811. 1000
-
-19
-
-aliquota
-normale meno
-
-applicabile
-
-10.—
-
-2010
-2090
-
-10.—
-
-9010
-
-esente
-
-9021/9029
-9090
-
-esente
-
-0812. 9010
-9080
-0813. 1000/2090
-3000
-4011
-4019
-4089
-5019
-5029
-0814. 0000
-0901. 1100/2200
-9011
-9019/
-0902.4000
-0903. 0000
-0904. 1100/2100
-
-Contingenti doganali; disposizioni particolari
-AELS
-
-esente
-esente
-esente
-esente
-
-15.—
-26.—
-15.—
-esente
-esente
-esente
-esente
-3.50
-esente
-29.—
-7.60
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-
-aliquota
-normale meno
-
-senza aggiunta di zuccheri o di altri dolcificanti, sfuse, per l’ulteriore lavorazione;
-contingente doganale n. 143
-senza aggiunta di zuccheri o di altri dolcificanti, sfuse, per l’ulteriore lavorazione;
-contingente doganale n. 144
-contingente doganale n. 145
-contingente doganale n. 146
-
-632.421.0
-
-Tariffe doganali
-
-Voce di tariffa
-
-Aliquota preferenziale
-UE
-applicabile
-
-2200
-0905. 1000/
-0910.1200
-0910. 2000
-3000/9900
-1001. 1921
-9931/9939
-9990
-1002. 9090
-1003. 9090
-1004. 9090
-1005. 9031/9039
-9090
-1006. 1090
-2090
-3090
-4090
-1007. 1000
-9090
-1008. 1090/2100
-2990
-3090
-4090
-5090
-6090
-9024
-
-20
-
-Contingenti doganali; disposizioni particolari
-AELS
-
-aliquota
-normale meno
-
-esente
-
-applicabile
-
-esente
-esente
-esente
-esente
-esente
-
-esente
-–.60
-
-esente
-esente
-esente
-esente
-–.50
-
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-
-aliquota
-normale meno
-
-contingente doganale n. 147
-
-contingente doganale n. 148
-
-contingente doganale n. 149
-
-632.421.0
-
-O sul libero scambio 1
-
-Voce di tariffa
-
-Aliquota preferenziale
-UE
-applicabile
-
-9090
-1101. 0090
-1102. 2090
-9018
-9048
-9069
-1106. 1090
-2090
-3090
-1107. 1092/1093
-1099
-1108. 1190
-1290
-1390
-1490
-1919
-1999
-2090
-1202. 3000
-4191/4199
-4291/4299
-1203. 0090
-1204. 0091/0099
-1205. 1031/1039
-1061/1069
-9031/9039
-9061/9069
-
-21
-
-Contingenti doganali; disposizioni particolari
-AELS
-
-aliquota
-normale meno
-
-applicabile
-
-aliquota
-normale meno
-
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-5.—
-5.—
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-
-632.421.0
-
-Tariffe doganali
-
-Voce di tariffa
-
-Aliquota preferenziale
-UE
-applicabile
-
-1206. 0031/0039
-0061/0069
-1207. 1091/2100
-2991/2999
-3091/3099
-4091/4099
-5091/5099
-6091/6099
-7091/7099
-9118/9119
-9927/9929
-9989
-1208. 1090
-9090
-1209. 1090/2500
-2919/2960
-2980/9100
-9999/
-1211.9000
-1212. 2100
-2990
-9190/9210
-9299
-9390
-9490
-9990
-1213. 0010
-1214. 1090
-
-22
-
-Contingenti doganali; disposizioni particolari
-AELS
-
-aliquota
-normale meno
-
-applicabile
-
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-
-aliquota
-normale meno
-
-632.421.0
-
-O sul libero scambio 1
-
-Voce di tariffa
-
-Aliquota preferenziale
-UE
-applicabile
-
-9090
-1301. 2000/9080
-1302. 1100
-1200/3900
-1401. 1000/
-1404.2090
-1404. 9080
-1501. 1091/1099
-2091/2099
-9091/9099
-1502. 1091/1099
-9091/9099
-1504. 1091
-1098/1099
-2010
-2091/2099
-3010
-3091/3099
-1505. 0019
-0099
-1506. 0091/0099
-1507. 1090
-1509. 1091
-1099
-9091
-9099
-
-23
-
-Contingenti doganali; disposizioni particolari
-AELS
-
-aliquota
-normale meno
-
-applicabile
-
-aliquota
-normale meno
-
-esente
-esente
-esente
-esente
-esente
-esente
-
-esente
-esente
-
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-
-per usi tecnici
-per usi tecnici
-per usi tecnici
-
-per usi tecnici
-per usi tecnici
-per usi tecnici
-
-per usi tecnici
-67.—
-
-54.55
-77.75
-54.55
-77.75
-
-632.421.0
-
-Tariffe doganali
-
-Voce di tariffa
-
-Aliquota preferenziale
-UE
-applicabile
-
-1515. 9021
-9028/9029
-1516. 1010
-1091/1099
-2010
-2092
-2093
-2097
-2098
-1517. 1062
-1067
-1072
-1077
-1082
-1087
-1092
-1097
-9020
-9062
-9067
-1518. 0019
-0081
-0089
-0092
-0093
-0097
-1520. 0000/
-1522.0000
-
-24
-
-esente
-esente
-esente
-em
-em
-em
-em
-em
-em
-em
-em
-esente
-em
-em
-
-esente
-
-Contingenti doganali; disposizioni particolari
-AELS
-
-aliquota
-normale meno
-
-applicabile
-
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-em
-em
-em
-em
-em
-em
-em
-em
-esente
-em
-em
-esente
-esente
-esente
-esente
-
-esente
-
-esente
-
-aliquota
-normale meno
-
-12. —
-
-per usi tecnici
-ottenuti esclusivamente da pesci o mammiferi marini
-per usi tecnici, ottenuti esclusivamente da pesci o mammiferi marini
-olio di ricino idrogenato («opal-wax»)
-per usi tecnici
-per usi tecnici
-
-5.—
-40.—
-
-per usi tecnici
-
-632.421.0
-
-O sul libero scambio 1
-
-Voce di tariffa
-
-Aliquota preferenziale
-UE
-applicabile
-
-1601. 0011
-
-esente
-
-0021
-
-esente
-
-0031
-0049
-1602. 1010
-2010
-3110
-3210
-3910
-4910
-
-1704. 1010/9031
-9032
-9041/9093
-1801. 0000
-1803. 1000/
-
-25
-
-aliquota
-normale meno
-
-applicabile
-
-esente
-
-em
-em
-em
-
-contingente doganale n. 301
-contingente doganale n. 301
-
-esente
-60.—
-110.—
-
-esente
-esente
-
-esente
-esente
-
-aliquota
-normale meno
-
-esente
-
-esente
-
-5011
-5091
-1603. 0000
-1604. 1100/
-1605.6900
-1702. 5000
-9024
-
-Contingenti doganali; disposizioni particolari
-AELS
-
-42.50
-25.—
-25.—
-25.—
-
-coppa; contingente doganale n. 301
-
-40.—
-40.—
-estratti e sughi di carne di balena, di pesci, di crostacei, molluschi o di altri invertebrati
-acquatici
-
-esente
-esente
-esente
-em
-em
-em
-esente
-
-non destinati all'alimentazione di animali
-
-632.421.0
-
-Tariffe doganali
-
-Voce di tariffa
-
-Aliquota preferenziale
-UE
-applicabile
-
-Contingenti doganali; disposizioni particolari
-AELS
-
-aliquota
-normale meno
-
-applicabile
-
-1805.0000
-1806. 1010/9069
-1901. 1011/9096
-9099
-1902. 1110/4090
-1903. 0000
-1904. 1010
-1090
-2000
-3000
-9010
-9020
-9090
-
-esente
-em
-em
-esente
-em
-esente
-em
-em
-em
-em
-em
-esente
-4.80
-em
-
-esente
-em
-em
-esente
-em
-esente
-em
-em
-em
-em
-em
-esente
-4.80
-em
-
-1905. 1010/4029
-9025/9039
-9040
-9071/9089
-2001. 9011
-9020
-9092
-9098
-2002. 1010
-1020
-9010/9029
-
-em
-em
-esente
-em
-
-em
-em
-esente
-em
-esente
-esente
-esente
-esente
-2.50
-4.50
-esente
-
-26
-
-esente
-esente
-2.50
-4.50
-esente
-
-aliquota
-normale meno
-
-cereali, frantumati e preparati, per la fabbricazione di corn flakes e prodotti simili
-diversi dai cereali, frantumati e preparati, per la fabbricazione di corn flakes e prodotti
-simili
-
-632.421.0
-
-O sul libero scambio 1
-
-Voce di tariffa
-
-Aliquota preferenziale
-UE
-applicabile
-
-2003. 1000
-
-esente
-
-9010/9090
-2004. 1012
-em
-1014
-em
-1092
-em
-1094
-em
-9011
-9012
-9013
-esente
-9018
-17.50
-9039
-9041
-9042
-9043
-9049
-
-esente
-24.50
-
-9069
-2005. 2011/2012
-4090
-5190
-6010/7090
-8000
-9911
-
-esente
-esente
-17.50
-
-9939
-9941
-
-24.50
-
-27
-
-em
-
-Contingenti doganali; disposizioni particolari
-AELS
-
-aliquota
-normale meno
-
-applicabile
-
-esente
-esente
-em
-em
-em
-em
-20.60
-esente
-esente
-32.50
-32.50
-11.—
-esente
-esente
-45.50
-45.50
-em
-45.50
-45.50
-esente
-esente
-17.50
-17.50
-24.50
-
-aliquota
-normale meno
-
-contingente doganale n. 150
-
-carciofi
-
-carciofi
-
-capperi e carciofi
-capperi e carciofi
-
-632.421.0
-
-Tariffe doganali
-
-Voce di tariffa
-
-Aliquota preferenziale
-UE
-applicabile
-
-9969
-2006. 0010
-0020
-0080
-2007. 1000
-9110
-9120
-9911/9919
-9921/9929
-2008. 1110
-1190
-1910
-1990
-2000
-3010
-3090
-5010
-5090
-7010/7090
-8000
-9100
-9310
-9390
-9711
-9799
-9911
-9919
-9996
-9997
-
-28
-
-esente
-esente
-esente
-esente
-esente
-esente
-em
-esente
-
-esente
-10.—
-15.—
-esente
-esente
-
-Contingenti doganali; disposizioni particolari
-AELS
-
-aliquota
-normale meno
-
-applicabile
-
-24.50
-esente
-esente
-9.50
-em
-esente
-em
-esente
-em
-em
-esente
-esente
-3.50
-esente
-5.50
-esente
-
-19.50
-esente
-13.—
-20.—
-esente
-8.—
-esente
-13.—
-esente
-20.—
-
-aliquota
-normale meno
-
-arachidi tostate
-
-632.421.0
-
-O sul libero scambio 1
-
-Voce di tariffa
-
-Aliquota preferenziale
-UE
-applicabile
-
-9998
-2009. 1110
-1120
-1210
-1220
-1930
-1940
-2120
-2910
-2920
-3111
-3119
-3911
-3919
-3920
-4110/5000
-6910
-8110
-8120
-8910
-8981/8991
-8999
-9011
-9029
-9061/9069
-9098/9099
-2101. 1100
-1211
-1219
-
-29
-
-esente
-
-6.—
-14.—
-
-esente
-em
-esente
-
-Contingenti doganali; disposizioni particolari
-AELS
-
-aliquota
-normale meno
-
-applicabile
-
-esente
-esente
-35.—
-esente
-35.—
-esente
-35.—
-35.—
-esente
-35.—
-esente
-6.—
-esente
-6.—
-14.—
-esente
-50.—
-esente
-45.50
-10.—
-esente
-45.50
-16.—
-13.—
-esente
-esente
-esente
-em
-esente
-
-aliquota
-normale meno
-
-concentrati
-
-632.421.0
-
-Tariffe doganali
-
-Voce di tariffa
-
-Aliquota preferenziale
-UE
-applicabile
-
-1291
-1299
-2011
-2019
-2091
-2099
-3000
-2102. 1099
-2019
-2029
-3000
-2103. 1000
-2000
-3011
-3018
-3019
-9000
-2104. 1000
-2000
-2105. 0010/0053
-2106. 1011
-1019
-9010
-9021/9023
-
-em
-esente
-em
-esente
-em
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-
-9024
-9029
-9030
-
-esente
-esente
-esente
-
-30
-
-esente
-esente
-esente
-esente
-em
-em
-em
-esente
-esente
-em
-
-Contingenti doganali; disposizioni particolari
-AELS
-
-aliquota
-normale meno
-
-applicabile
-
-aliquota
-normale meno
-
-em
-esente
-em
-esente
-em
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-em
-em
-em
-esente
-esente
-em
-esente
-esente
-esente
-
-diversi dagli sciroppi di zucchero colorati o aromatizzati
-
-632.421.0
-
-O sul libero scambio 1
-
-Voce di tariffa
-
-Aliquota preferenziale
-UE
-applicabile
-
-9040
-9050
-9060/9096
-9099
-2201. 1000/9000
-2202. 1000
-9100
-9931
-9932
-9990
-2203. 0010/0039
-2204. 1000
-2121
-
-esente
-em
-em
-esente
-esente
-esente
-esente
-
-2150
-
-esente
-8.50
-
-2221/2222
-
-esente
-
-2241/2242
-2250
-
-8.50
-
-2923/2924
-
-esente
-
-2943/2944
-2960
-
-8.50
-
-3000
-
-31
-
-esente
-esente
-esente
-
-Contingenti doganali; disposizioni particolari
-AELS
-
-aliquota
-normale meno
-
-applicabile
-
-esente
-em
-em
-esente
-esente
-esente
-esente
-4.—
-7.—
-esente
-esente
-65.—
-
-esente
-esente
-esente
-esente
-esente
-esente
-
-aliquota
-normale meno
-
-succhi di pesche, di mirtilli, di more e di uvaspina, diluiti con acqua
-succhi di pesche, di mirtilli, di more e di uvaspina, diluiti con acqua
-
-Retsina (vino bianco greco), nei limiti del contingente doganale n. 116 e secondo la
-descrizione nell’allegato 3
-Porto, nei limiti del contingente doganale n. 115 e secondo la descrizione nell’allegato 3
-altri vini dolci, specialità e mistelle (riguarda solo i prodotti ai sensi dell’allegato 7
-dell’accordo)
-Retsina (vino bianco greco), nei limiti del contingente doganale n. 116 e secondo la
-descrizione nell’allegato 3
-riguarda solo i prodotti ai sensi dell’allegato 7 dell’accordo
-Retsina (vino bianco greco), nei limiti del contingente doganale n. 116 e secondo la
-descrizione nell’allegato 3
-riguarda solo i prodotti ai sensi dell’allegato 7 dell’accordo
-
-632.421.0
-
-Tariffe doganali
-
-Voce di tariffa
-
-Aliquota preferenziale
-UE
-applicabile
-
-2205. 1010/9020
-2207. 1000/2000
-2208. 2011/7000
-9010/9022
-9099
-2209. 0000
-2301. 1090
-2090
-2302. 1090
-3090
-4080
-4099
-5090
-2303. 1090
-2090
-3090
-2304. 0090
-2305. 0090
-2306. 1090
-2090
-3090
-4190
-4990
-5090
-6090
-9019
-
-32
-
-esente
-esente
-esente
-esente
-esente
-esente
-
-Contingenti doganali; disposizioni particolari
-AELS
-
-aliquota
-normale meno
-
-applicabile
-
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-
-aliquota
-normale meno
-
-632.421.0
-
-O sul libero scambio 1
-
-Voce di tariffa
-
-Aliquota preferenziale
-UE
-applicabile
-
-9029
-2307. 0000
-2308. 0090
-2309. 1010
-
-Contingenti doganali; disposizioni particolari
-AELS
-
-aliquota
-normale meno
-
-applicabile
-
-esente
-esente
-esente
-esente
-
-1021/1029
-
-esente
-
-1091/9030
-9049
-9081/9090
-2401. 1010
-2010
-3010
-2402. 1000/9000
-2403. 9100/9940
-2501. 0010/
-2905.4200
-2905. 4300
-4400/
-3407.0000
-3501. 1010/1090
-9011
-9019
-9091
-9099
-3502. 2000
-9000
-
-esente
-em
-
-esente
-em
-
-esente
-em
-esente
-em
-esente
-em
-
-esente
-
-33
-
-aliquota
-normale meno
-
-esente
-
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-
-esente
-esente
-
-contingente doganale n. 32
-
-632.421.0
-
-Tariffe doganali
-
-Voce di tariffa
-
-Aliquota preferenziale
-UE
-applicabile
-
-3503. 0000/
-3504.0000
-3505. 2090
-3506. 1000/
-3808.9900
-3809. 1010
-3809. 1090/
-3822.0000
-3823. 1190
-1290
-1300
-1990/7000
-3824. 1010/
-5212.2500
-5301. 1000/
-5302.9000
-5303. 1000/
-9706.0000
-
-34
-
-Contingenti doganali; disposizioni particolari
-AELS
-
-aliquota
-normale meno
-
-esente
-
-applicabile
-
-esente
-esente
-
-esente
-
-esente
-4.50
-
-esente
-esente
-esente
-
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-
-esente
-
-esente
-
-aliquota
-normale meno
-
-632.421.0
-
-O sul libero scambio 1
-
-Allegato 320
 (art. 2 cpv. 1)
 
-Contingenti doganali
-N. del
-Voce di tariffa21
-contingente
-doganale
-
-32
-101
-
-102
-104
-
-105
-
-20
-
-21
-
-Designazione della merce
-
-2309.1021/1029 Alimenti per cani o gatti condizionati per la
-vendita al minuto, in recipienti ermeticamente
-chiusi
-ex 0210.1191
-Prosciutti e loro pezzi, non disossati, di animali
-della specie suina, escluso il cinghiale, salati o in
-salamoia, secchi o affumicati
-ex 0210.1991
-Prosciutti e loro pezzi, disossati, di animali della
-specie suina, escluso il cinghiale, salati o in
-salamoia, secchi o affumicati
-ex 0210.2010
-Carni di animali della specie bovina, secche
-Portinnesto di frutta a granella (ottenuti con semi
-o da moltiplicazione vegetativa):
-– innestati, con radici nude
-0602.2011
-0602.2019
-– innestati, con piote
-0602.2021
-– non innestati, con radici nude
-– non innestati, con piote
-0602.2029
-Portinnesto di frutta a nocciolo (ottenuti con
-semi o da moltiplicazione vegetativa):
-– innestati, con radici nude
-0602.2031
-0602.2039
-– innestati, con piote
-0602.2041
-– non innestati, con radici nude
-– non innestati, con piote
-0602.2049
-Alberi, arbusti, arboscelli e cespugli da frutta
-commestibile con radici nude:
-– di frutta a granella
-0602.2071
-0602.2072
-– di frutta a nocciolo
-Alberi, arbusti, arboscelli e cespugli da frutta
-commestibile con piote:
-0602.2081
-– di frutta a granella
-0602.2082
-– di frutta a nocciolo
-0603.1210
-Garofani, recisi, per mazzi o per ornamento,
-freschi, dal 1° maggio al 25 ottobre
-0603.1110
-Rose, recise, per mazzi o per ornamento,
-fresche, dal 1° maggio al 25 ottobre
-Fiori e boccioli di fiori (esclusi garofani e rose),
-recisi, per mazzi o per ornamento
-dal 1° maggio al 25 ottobre:
-0603.1911
-– legnosi
-0603.1310
-– diversi dai legnosi
-
-Volume del
-contingente
-doganale
-
-6 000 t lorde
-1 000 t nette
-
-200 t nette
-60 000 pezzi
-
-1 000 t nette
-
-Aggiornata dal n. 10 dell’all. 3 all’O del 22 giu. 2011 concernente la modifica della tariffa
-doganale (RU 2011 3331) e dal n. I cpv. 2 dell’O del 14 giu. 2013 (RU 2013 1879) e dal
-n. 7 dell’all. 3 all’O del 10 giu. 2016 concernente la modifica della tariffa doganale, in vigore dal 1° gen. 2017 (RU 2016 2445).
-RS 632.10 all.
-
-35
-
-632.421.0
-
-N. del
-Voce di tariffa
-contingente
-doganale
-
-Tariffe doganali
-
-Designazione della merce
-
-Volume del
-contingente
-doganale
-
-0603.1410
-0603.1510
-0603.1918
-106
-
-0702.0010
-0702.0020
-0702.0030
-
-107
-
-0702.0090
-0705.1111
-
-108
-
-0705.2110
-
-109
-
-0709.3010
-
-110
-
-0709.9950
-
-111
-
-0809.1011
-0809.1091
-
-112
-115
-
-0810.1010
-2204.2150
-
-116
-
-ex 2204.2121
-ex 2204.2221
-ex 2204.2222
-
-119
-
-ex 2204.2923
-ex 2204.2924
-0101.2991
-
-120
-121
-
-0207.1481
-0207.1491
-
-122
-123
-
-0207.2781
-0207.2791
-
-124
-
-0207.4210
-
-36
-
-Pomodori, freschi o refrigerati:
-– pomodori ciliegia (cherry):
-dal 21 ottobre al 30 aprile
-– pomodori peretti (di forma allungata):
-dal 21 ottobre al 30 aprile
-– altri pomodori con diametro di 80 mm o più
-(pomodori carnosi): dal 21 ottobre
-al 30 aprile
-– altri: dal 21 ottobre al 30 aprile
-Lattuga iceberg, senza corona: dal 1° gennaio a
-fine febbraio
-Witloof, fresca o refrigerata:
-dal 21 maggio al 30 settembre
-Melanzane, fresche o refrigerate:
-dal 16 ottobre al 31 maggio
-Zucchine (incluse le zucchine con fiore), fresche
-o refrigerate: dal 31 ottobre al 19 aprile
-Albicocche, fresche:
-– in imballaggio aperto:
-dal 1° settembre al 30 giugno
-– in altro imballaggio:
-dal 1° settembre al 30 giugno
-Fragole, fresche: dal 1° settembre al 14 maggio
-Porto (vino di qualità proveniente dalla zona
-geografica di produzione di Porto in Portogallo
-secondo l’ordinanza [CEE] n. 823/87),
-in recipienti di capacità non eccedente 2 l
-Retsina (vino da tavola ai sensi delle
-disposizioni comunitarie (art. 17 e allegato I del
-regolamento [CEE] n. 822/87), in recipienti di
-capacità:
-– non eccedente 2 l
-– eccedente 2 l ma non eccedente 10 l:
-– – eccedente 13 % vol
-– – non eccedente 13 % vol
-– altri:
-– – eccedente 13 % vol
-– – non eccedente 13 % vol
-Cavalli, vivi (esclusi i riproduttori di razza pura
-e quelli da macello)
-Petti di galli e galline, congelati
-Pezzi e frattaglie di galli e galline, fegati
-compresi, all’esclusione dei petti, congelati
-Petti di tacchini e tacchine, congelati
-Pezzi e frattaglie di tacchini e tacchine, fegati
-compresi, all’esclusione dei petti, congelati
-Anatre, non tagliate in pezzi, congelate
-
-10 000 t nette
-
-2 000 t nette
-2 000 t nette
-1 000 t nette
-2 000 t nette
-2100 t nette
-
-10 000 t nette
-100 000 l
-
-50 000 l
-
-100 capi
-2100 t nette
-1 200 t netto
-800 t nette
-600 t nette
-700 t nette
-
-632.421.0
-
-O sul libero scambio 1
-
-N. del
-Voce di tariffa21
-contingente
-doganale
-
-Designazione della merce
-
-Volume del
-contingente
-doganale
-
-125
-
-fegati grassi, freschi o refrigerati
-– di anatre
-– di oche
-
-20 t nette
-
-pezzi e frattaglie, senza fegati grassi, congelati
-– di anatre
-– di oche
-– di faraone
-Carni e frattaglie commestibili di conigli o di
-lepri, fresche, refrigerate o congelate
-Carni e frattaglie commestibili di selvaggina,
-escluse le lepri e i cinghiali, fresche, refrigerate
-o congelate
-uova di volatili, in guscio, per il consumo
-– fresche:
-– – di volatili della specie Gallus
-domesticus
-– – altri
-– conservate o cotte
-Miele d’acacia
-Altro miele naturale, diverso da quello d’acacia
-Cetrioli per conserva, di una lunghezza
-superiore a 6 ma non eccedente 12 cm,
-dal 21 ottobre al 14 aprile
-Cetrioli per conserva, di una lunghezza superiore
-a 6 ma non eccedente 12 cm, freschi o
-refrigerati, dal 15 aprile al 20 ottobre
-Cetriolini, freschi o refrigerati
-Peperoni, freschi o refrigerati, dal 1° aprile
-al 31 ottobre
-Ortaggi o legumi e loro miscele, temporaneamente conservati (per esempio, con anidride
-solforosa o in acqua salata, solforata o con
-aggiunta di altre sostanze atte ad assicurarne
-temporaneamente la conservazione), ma non atti
-per l’alimentazione nello stato in cui sono
-presentati
-Cipolle, secche, anche tagliate in pezzi o a fette
-oppure tritate o polverizzate, ma non altrimenti
-preparate
-Piselli [Pisum sativum], in grani intieri, non
-lavorati, per l’alimentazione di animali
-Piselli [Pisum sativum], in grani intieri, non
-lavorati, diversi da quelli per l’alimentazione di
-animali o per fabbricare la birra
-Prugne e prugnole, fresche, alla rinfusa,
-dal 1° luglio al 30 settembre
-
-100 t nette
-
-126
-
-0207.4300
-0207.5300
-
-127
-
-0207.4591
-0207.5591
-ex 0207.6091
-0208.1000
-
-128
-
-0208.9010
-
-129
-0407.2110
-
-130
-131
-132
-
-0407.2910
-0407.9010
-ex 0409.0000
-ex 0409.0000
-0707.0030
-
-133
-
-0707.0031
-
-134
-135
-
-0707.0050
-0709.6012
-
-136
-
-0711.9090
-
-137
-
-0712.2000
-
-138
-
-0713.1011
-
-139
-
-0713.1019
-
-140
-
-0809.4013
-
-1 700 t nette
-100 t nette
-150 t nette
-
-200 t nette
-50 t nette
-100 t nette
-2100 t nette
-800 t nette
-1 300 t nette
-150 t nette
-
-100 t nette
-1 000 t nette
-1 000 t nette
-600 t nette
-
-37
-
-632.421.0
-
-N. del
-Voce di tariffa21
-contingente
-doganale
-
-141
-142
-143
-144
-
-145
-146
-
-147
-148
-149
-150
-151
-152
-153
-301
-
-38
-
-0810.1011
-0810.2011
-ex 0811.1000
-
-Tariffe doganali
-
-Designazione della merce
-
-Fragole, fresche, dal 15 maggio al 31 agosto
-Lamponi, freschi, dal 1° giugno al 14 settembre
-Fragole, anche cotte in acqua o al vapore,
-congelate, senza aggiunta di zuccheri o di altri
-dolcificanti, sfuse, per l’ulteriore lavorazione
-ex 0811.2090
-Lamponi, more di rovo o di gelso, morelamponi, ribes a grappoli e uva spina, anche cotti
-in acqua o al vapore, congelati, senza aggiunta
-di zuccheri o di altri dolcificanti, sfusi, per
-l’ulteriore lavorazione
-0811.9010
-Mirtilli, anche cotti in acqua o al vapore,
-congelati, anche con aggiunta di zuccheri o di
-altri dolcificanti
-0811.9090
-Frutta, escluse fragole, lamponi, more di rovo o
-di gelso, more-lamponi, ribes a grappoli e uva
-spina, mirtilli e frutta tropicali, anche cotte in
-acqua o al vapore, congelate, anche con aggiunta
-di zuccheri o di altri dolcificanti
-0904.2200
-pimenti del genere Capsicum o Pimenta,
-tritati o polverizzati
-1001.9931/9939 frumento (grano) e frumento segalato (escluso
-il grano duro), per l’alimentazione di animali
-1005.9031/9039 Granoturco, per l’alimentazione di animali
-2003.1000
-Funghi del genere Agaricus, preparati o conservati, ma non nell’aceto o nell’acido acetico
-0204.5010
-Carne di animali della specie caprina; fresca,
-refrigerata o congelata
-0707.0010
-Cetrioli per insalata; freschi o refrigerati:
-dal 21 ottobre al 14 aprile
-0802.3290
-Noci comuni, fresche o secche, sgusciate, anche
-decorticate, non atte per l’alimentazione di
-animali né per la fabbricazione di oli
-ex0210.1991
-Coppa, prosciutto in vesciche e noce di
-prosciutto
-1601.0011
-Cotechini, mortadelle, salami, salamini, zamponi
-1601.0021
-Altre salsicce di animali della specie equina,
-bovina, suina, ovina, caprina, esclusi i cinghiali
-ex 1602.4910
-Coppa
-
-Volume del
-contingente
-doganale
-
-200 t nette
-250 t nette
-1 000 t nette
-1200 t nette
-
-200 t nette
-1 000 t nette
-
-150 t nette
-50 000 t nette
-13 000 t nette
-1 700 t nette
-100 t nette
-200 t nette
-100 t nette
-3715 t nette
-
-O sul libero scambio 1
-
-632.421.0
-Allegato 422
-
-22
-
-Abrogato dal n. II cpv. 3 dell’O del 7 mar. 2014, con effetto dal 1° apr. 2014
-(RU 2014 607).
-
-39
-
-632.421.0
-
-40
-
-Tariffe doganali
+# Contingenti doganali
+
+| N. del <br>contingente doganale | Voce di tariffa[^18] | Designazione della merce | Volume del<br>contingente doganale |
+|---|---|---|---|
+| 32 | 2309.1021/1029 | Alimenti per cani o gatti condizionati per la vendita al minuto, in recipienti ermeticamente chiusi | 6 000 t lorde |
+| 101 | ex 0210.1191 | Prosciutti e loro pezzi, non disossati, di animali della specie suina, escluso il cinghiale, salati o in salamoia, secchi o affumicati | 1 000 t nette |
+|  | ex 0210.1991 | Prosciutti e loro pezzi, disossati, di animali della specie suina, escluso il cinghiale, salati o in salamoia, secchi o affumicati |  |
+| 102 | ex 0210.2010 | Carni di animali della specie bovina, secche | 200 t nette |
+| 104 |  | Portinnesto di frutta a granella (ottenuti con semi o da moltiplicazione vegetativa): | 60 000 pezzi |
+|  | 0602.2011 | – innestati, con radici nude |  |
+|  | 0602.2019 | – innestati, con piote |  |
+|  | 0602.2021 | – non innestati, con radici nude |  |
+|  | 0602.2029 | – non innestati, con piote |  |
+|  |  | Portinnesto di frutta a nocciolo (ottenuti con semi o da moltiplicazione vegetativa): |  |
+|  | 0602.2031 | – innestati, con radici nude |  |
+|  | 0602.2039 | – innestati, con piote |  |
+|  | 0602.2041 | – non innestati, con radici nude |  |
+|  | 0602.2049 | – non innestati, con piote |  |
+|  |  | Alberi, arbusti, arboscelli e cespugli da frutta commestibile con radici nude: |  |
+|  | 0602.2071 | – di frutta a granella |  |
+|  | 0602.2072 | – di frutta a nocciolo |  |
+|  |  | Alberi, arbusti, arboscelli e cespugli da frutta commestibile con piote: |  |
+|  | 0602.2081 | – di frutta a granella |  |
+|  | 0602.2082 | – di frutta a nocciolo |  |
+| 105 | 0603.1210 | Garofani, recisi, per mazzi o per ornamento, freschi, dal 1° maggio al 25 ottobre | 1 000 t nette |
+|  | 0603.1110 | Rose, recise, per mazzi o per ornamento, fresche, dal 1° maggio al 25 ottobre |  |
+|  |  | Fiori e boccioli di fiori (esclusi garofani e rose), recisi, per mazzi o per ornamento dal 1° maggio al 25 ottobre: |  |
+|  | 0603.1911 | – legnosi |  |
+|  | 0603.1310 | – diversi dai legnosi |  |
+
+| N. del <br>contingente doganale | Voce di tariffa | Designazione della merce | Volume del<br>contingente doganale |
+|---|---|---|---|
+|  | 0603.1410 |  |  |
+|  | 0603.1510 |  |  |
+|  | 0603.1918 |  |  |
+| 106 |  | Pomodori, freschi o refrigerati: | 10 000 t nette |
+|  | 0702.0010 | – pomodori ciliegia (cherry): <br>dal 21 ottobre al 30 aprile |  |
+|  | 0702.0020 | – pomodori peretti (di forma allungata): <br>dal 21 ottobre al 30 aprile |  |
+|  | 0702.0030 | – altri pomodori con diametro di 80 mm o più (pomodori carnosi): dal 21 ottobre al 30 aprile |  |
+|  | 0702.0090 | – altri: dal 21 ottobre al 30 aprile |  |
+| 107 | 0705.1111 | Lattuga iceberg, senza corona: dal 1° gennaio a fine febbraio | 2 000 t nette |
+| 108 | 0705.2110 | Witloof, fresca o refrigerata: <br>dal 21 maggio al 30 settembre | 2 000 t nette |
+| 109 | 0709.3010 | Melanzane, fresche o refrigerate: <br>dal 16 ottobre al 31 maggio | 1 000 t nette |
+| 110 | 0709.9950 | Zucchine (incluse le zucchine con fiore), fresche o refrigerate: dal 31 ottobre al 19 aprile | 2 000 t nette |
+| 111 |  | Albicocche, fresche: | 2100 t nette |
+|  | 0809.1011 | – in imballaggio aperto:<br>dal 1° settembre al 30 giugno |  |
+|  | 0809.1091 | – in altro imballaggio:<br>dal 1° settembre al 30 giugno |  |
+| 112 | 0810.1010 | Fragole, fresche: dal 1° settembre al 14 maggio | 10 000 t nette |
+| 115 | 2204.2150 | Porto (vino di qualità proveniente dalla zona geografica di produzione di Porto in Portogallo secondo l’ordinanza [CEE] n. 823/87),<br>in recipienti di capacità non eccedente 2 l | 100 000 l |
+| 116 |  | Retsina (vino da tavola ai sensi delle disposizioni comunitarie (art. 17 e allegato I del regolamento [CEE] n. 822/87), in recipienti di capacità: | 50 000 l |
+|  | ex 2204.2121 | – non eccedente 2 l |  |
+|  |  | – eccedente 2 l ma non eccedente 10 l: |  |
+|  | ex 2204.2221 | – – eccedente 13 % vol |  |
+|  | ex 2204.2222 | – – non eccedente 13 % vol |  |
+|  |  | – altri: |  |
+|  | ex 2204.2923 | – – eccedente 13 % vol |  |
+|  | ex 2204.2924 | – – non eccedente 13 % vol |  |
+| 119 | 0101.2991 | Cavalli, vivi (esclusi i riproduttori di razza pura e quelli da macello) | 100 capi |
+| 120 | 0207.1481 | Petti di galli e galline, congelati | 2100 t nette |
+| 121 | 0207.1491 | Pezzi e frattaglie di galli e galline, fegati<br>compresi, all’esclusione dei petti, congelati | 1 200 t netto |
+| 122 | 0207.2781 | Petti di tacchini e tacchine, congelati | 800 t nette |
+| 123 | 0207.2791 | Pezzi e frattaglie di tacchini e tacchine, fegati compresi, all’esclusione dei petti, congelati | 600 t nette |
+| 124 | 0207.4210 | Anatre, non tagliate in pezzi, congelate | 700 t nette |
+| 125 |  | fegati grassi, freschi o refrigerati | 20 t nette |
+|  | 0207.4300 | – di anatre |  |
+|  | 0207.5300 | – di oche |  |
+| 126 |  | pezzi e frattaglie, senza fegati grassi, congelati | 100 t nette |
+|  | 0207.4591 | – di anatre |  |
+|  | 0207.5591 | – di oche |  |
+|  | ex 0207.6091 | – di faraone |  |
+| 127 | 0208.1000 | Carni e frattaglie commestibili di conigli o di lepri, fresche, refrigerate o congelate | 1 700 t nette |
+| 128 | 0208.9010 | Carni e frattaglie commestibili di selvaggina, escluse le lepri e i cinghiali, fresche, refrigerate o congelate | 100 t nette |
+| 129 |  | uova di volatili, in guscio, per il consumo | 150 t nette |
+|  |  | – fresche: |  |
+|  | 0407.2110 | – – di volatili della specie Gallus <br> domesticus |  |
+|  | 0407.2910 | – – altri |  |
+|  | 0407.9010 | – conservate o cotte |  |
+| 130 | ex 0409.0000 | Miele d’acacia | 200 t nette |
+| 131 | ex 0409.0000 | Altro miele naturale, diverso da quello d’acacia | 50 t nette |
+| 132 | 0707.0030 | Cetrioli per conserva, di una lunghezza<br>superiore a 6 ma non eccedente 12 cm,<br>dal 21 ottobre al 14 aprile | 100 t nette |
+| 133 | 0707.0031 | Cetrioli per conserva, di una lunghezza superiore a 6 ma non eccedente 12 cm, freschi o<br>refrigerati, dal 15 aprile al 20 ottobre | 2100 t nette |
+| 134 | 0707.0050 | Cetriolini, freschi o refrigerati | 800 t nette |
+| 135 | 0709.6012 | Peperoni, freschi o refrigerati, dal 1° aprile <br>al 31 ottobre | 1 300 t nette |
+| 136 | 0711.9090 | Ortaggi o legumi e loro miscele, temporaneamente conservati (per esempio, con anidride solforosa o in acqua salata, solforata o con aggiunta di altre sostanze atte ad assicurarne temporaneamente la conservazione), ma non atti per l’alimentazione nello stato in cui sono presentati | 150 t nette |
+| 137 | 0712.2000 | Cipolle, secche, anche tagliate in pezzi o a fette oppure tritate o polverizzate, ma non altrimenti preparate | 100 t nette |
+| 138 | 0713.1011 | Piselli [*Pisum sativum*], in grani intieri, non lavorati, per l’alimentazione di animali | 1 000 t nette |
+| 139 | 0713.1019 | Piselli [*Pisum sativum*], in grani intieri, non lavorati, diversi da quelli per l’alimentazione di animali o per fabbricare la birra | 1 000 t nette |
+| 140 | 0809.4013 | Prugne e prugnole, fresche, alla rinfusa, <br>dal 1° luglio al 30 settembre | 600 t nette |
+| 141 | 0810.1011 | Fragole, fresche, dal 15 maggio al 31 agosto | 200 t nette |
+| 142 | 0810.2011 | Lamponi, freschi, dal 1° giugno al 14 settembre | 250 t nette |
+| 143 | ex 0811.1000 | Fragole, anche cotte in acqua o al vapore, congelate, senza aggiunta di zuccheri o di altri dolcificanti, sfuse, per l’ulteriore lavorazione | 1 000 t nette |
+| 144 | ex 0811.2090 | Lamponi, more di rovo o di gelso, more-lamponi, ribes a grappoli e uva spina, anche cotti in acqua o al vapore, congelati, senza aggiunta di zuccheri o di altri dolcificanti, sfusi, per l’ulteriore lavorazione | 1200 t nette |
+| 145 | 0811.9010 | Mirtilli, anche cotti in acqua o al vapore,<br>congelati, anche con aggiunta di zuccheri o di altri dolcificanti | 200 t nette |
+| 146 | 0811.9090 | Frutta, escluse fragole, lamponi, more di rovo o di gelso, more-lamponi, ribes a grappoli e uva spina, mirtilli e frutta tropicali, anche cotte in acqua o al vapore, congelate, anche con aggiunta di zuccheri o di altri dolcificanti | 1 000 t nette |
+| 147 | 0904.2200 | pimenti del genere *Capsicum* o *Pimenta*, <br>tritati o polverizzati | 150 t nette |
+| 148 | 1001.9931/9939 | frumento (grano) e frumento segalato (escluso <br>il grano duro), per l’alimentazione di animali | 50 000 t nette |
+| 149 | 1005.9031/9039 | Granoturco, per l’alimentazione di animali | 13 000 t nette |
+| 150 | 2003.1000 | Funghi del genere *Agaricus*, preparati o conservati, ma non nell’aceto o nell’acido acetico | 1 700 t nette |
+| 151 | 0204.5010 | Carne di animali della specie caprina; fresca, refrigerata o congelata | 100 t nette |
+| 152 | 0707.0010 | Cetrioli per insalata; freschi o refrigerati: <br>dal 21 ottobre al 14 aprile | 200 t nette |
+| 153 | 0802.3290 | Noci comuni, fresche o secche, sgusciate, anche decorticate, non atte per l’alimentazione di animali né per la fabbricazione di oli | 100 t nette |
+| 301 | ex0210.1991 | Coppa, prosciutto in vesciche e noce di<br>prosciutto | 3715 t nette |
+|  | 1601.0011 | Cotechini, mortadelle, salami, salamini, zamponi |  |
+|  | 1601.0021 | Altre salsicce di animali della specie equina, bovina, suina, ovina, caprina, esclusi i cinghiali |  |
+|  | ex 1602.4910 | Coppa |  |
+
+Allegato 4
+
+[^1]: RS 946.201
+[^2]: RS 631.0
+[^3]: RS 632.10
+[^4]: Nuovo testo giusta il n. I dell’O del 7 mar. 2014, in vigore dal 1° apr. 2014 (RU 2014 607).
+[^5]: RS 632.111.722
+[^6]: Introdotto dal n. I dell’O del 7 mar. 2014, in vigore dal 1° apr. 2014 (RU 2014 607).
+[^7]: RS 916.01
+[^8]: Nuovo testo giusta il n. 5 dell’all. 7 all’O del 26 ott. 2011 sulle importazioni agricole, in vigore dal 1° gen. 2012 (RU 2011 5325).
+[^9]: Abrogati dal n. I dell’O del 7 mar. 2014, con effetto dal 1° apr. 2014 (RU 2014 607).
+[^10]: RS 631.01
+[^11]: [RU 2002 1158,2004 45994971,2005 569,2006 867 all. n. 329012995 all. 4 n. II 84659,2007 1469 all. 4 n. 2222733417]
+[^12]: Le mod. possono essere consultate alla RU 2008 3519
+[^13]: RS 0.632.401
+[^14]: RS 0.632.401.813
+[^15]: FF 1997 II 592
+[^16]: RS 0.916.026.81
+[^17]: RS 0.632.31
+[^18]: RS 632.10 all.
