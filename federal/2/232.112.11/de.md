@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/709"
 title: "Verordnung des WBF vom 15. November 2016 über die Verwendung von schweizerischen Herkunftsangaben für Lebensmittel (HasLV-WBF)"
 short: "HasLV-WBF"
 lang: "de"
-version: "2018-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/709/20180201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2016-709-20180201-de-pdf-a.pdf"
+version: "2018-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/709/20180701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2016-709-20180701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ Herkunftsangaben für Lebensmittel
 232.112.11
 
 (HasLV-WBF)
-vom 15. November 2016 (Stand am 1. Februar 2018)
+vom 15. November 2016 (Stand am 1. Juli 2018)
 
 Das Eidgenössische Departement für Wirtschaft, Bildung und Forschung (WBF),
 gestützt auf die Artikel 8 und 9 Absatz 1 der Verordnung vom 2. September 20151
@@ -144,8 +144,8 @@ Hart- und Weichbonbons, Gelée-Zuckerwaren und InstantGetränken.
 31.12.2018
 
 Bereinigt gemäss Ziff. I 1 der V des WBF vom 7. Juni 2017 (AS 2017 3403), Ziff. I der V
-des WBF vom 13. Nov. 2017 (AS 2017 6557) und vom 8. Jan. 2018, in Kraft seit
-1. Febr. 2018 (AS 2018 49).
+des WBF vom 13. Nov. 2017 (AS 2017 6557), vom 8. Jan. 2018 (AS 2018 49) und vom
+1. Juni 2018, in Kraft seit 1. Juli 2018 (AS 2018 2333).
 
 Verwendung von schweizerischen Herkunftsangaben für Lebensmittel.
 V des WBF
@@ -237,17 +237,17 @@ Himbeersaftkonzentrat
 Unter Vakuum eingedampftes Konzentrat aus Himbeersaft.
 Brix-Wert 50°–70°. Für die Verwendung in Bonbons.
 
-Industriewein
-zur Herstellung
-von Essig
+31.12.2018
 
-Industriewein rot und weiss zur Herstellung von Essig, der bei 31.12.2018
-der Produktion von Essiggemüse eingesetzt wird.
+Industrieäpfel,
+frisch
+
+Für die Verwendung in Apfelmus
+
+30.9.2018
 
 3
 4
-
-31.12.2018
 
 31.12.2018
 
@@ -264,8 +264,12 @@ Naturprodukte
 
 Spezifikation
 
-Befristung
-der Ausnahme
+Industriewein
+zur Herstellung
+von Essig
+
+Industriewein rot und weiss zur Herstellung von Essig, der bei 31.12.2018
+der Produktion von Essiggemüse eingesetzt wird.
 
 Industriewein
 zur Herstellung
@@ -274,11 +278,14 @@ von Fonduezubereitungen
 Industriewein in gleichbleibender Qualität für die Verwendung in Fonduezubereitungen gemäss Art. 56, 58, 59 und 60
 VLtH.
 
-31.12.2018
-
 IndustrieIndustriell gefertigte Waffeln für Speiseeis-Cornets.
 Waffeln für
 Speiseeis-Cornets
+
+Befristung
+der Ausnahme
+
+31.12.2018
 
 31.12.2018
 
@@ -343,17 +350,8 @@ Proteingehalt: 48–52 %; Laktosegehalt: 30–38 %; Fettgeh31.12.2018
 Milchproteinpulver als Milch- alt: 13 %, für die Verwendung in Mager-Joghurt und anderen
 proteinfermentierten Milchprodukten.
 stabilisator
-Molkenprotein
-Pulver, 35 %
-Proteingehalt,
-52 % Laktosegehalt
 
 4
-
-Molkenprotein in Pulverform
-31.12.2018
-Trockensubstanz 96 %, Protein 35 %, Laktose 52 %.
-Für die Verwendung in Schmelzkäse, Schmelzkäsezubereitungen, Füllmassen für Backwaren, Käsezubereitungen.
 
 Verwendung von schweizerischen Herkunftsangaben für Lebensmittel.
 V des WBF
@@ -368,6 +366,16 @@ Befristung
 der Ausnahme
 
 Molkenprotein
+Pulver, 35 %
+Proteingehalt,
+52 % Laktosegehalt
+
+Molkenprotein in Pulverform
+31.12.2018
+Trockensubstanz 96 %, Protein 35 %, Laktose 52 %.
+Für die Verwendung in Schmelzkäse, Schmelzkäsezubereitungen, Füllmassen für Backwaren, Käsezubereitungen.
+
+Molkenprotein
 Pulver, 50 %
 Proteingehalt,
 35 % Laktosegehalt
@@ -377,14 +385,14 @@ Trockensubstanz max. 85 %,
 Protein 50 %,
 Laktose 35 %. Für die Verwendung in Füllmassen für Backwaren und Käsezubereitungen.
 
-31.12.2018
-
 NatriumKaseinat Pulver
 
 Natrium-Kaseinat sprühgetrocknet min. 93 % Protein.
 31.12.2018
 Für die Verwendung in Pulverprodukten (sog. Butterpulver aus
 Milchfett/Magermilch-Emulsionen), Butterzopfmischungen.
+
+31.12.2018
 
 Schwarze Johan- Püree aus schwarzen Johannisbeeren mit max. 10 % Saccha- 31.12.2018
 nisbeerpüree
