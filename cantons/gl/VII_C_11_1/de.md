@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "VII C/11/1"
 title: "Strassengesetz"
 lang: "de"
-version: "2011-07-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/VII%20C/11/1/versions/1255/show_as_json"
+version: "2018-07-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/VII%20C/11/1/versions/2039/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7218"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ VII C/11/1
 
 Strassengesetz
 
-Vom 02.05.1971 (Stand 01.07.2011)
+Vom 02.05.1971 (Stand 01.07.2018)
 
 (Erlassen von der Landsgemeinde am 2. Mai 1971)
 
@@ -35,7 +35,7 @@ Vom 02.05.1971 (Stand 01.07.2011)
   -  Nationalstrassen I., II. und III. Klasse,
   -  Kantonsstrassen I. Klasse (Hauptstrassen),
   -  Kantonsstrassen II. Klasse;
-- b. Gemeindeverbindungsstrassen;
+- b. \* …
 - c. Gemeindestrassen;
 - d. Korporationsstrassen;
 - e. Güterstrassen, Flurwege und Waldstrassen;
@@ -46,12 +46,12 @@ Vom 02.05.1971 (Stand 01.07.2011)
 <sup>1</sup> Zur Einreihung der Strassen in die verschiedenen Kategorien und Klassen sind zuständig:
 
 - a. der Landrat für die Kantonsstrassen I. und II. Klasse;
-- b. der Regierungsrat für die Gemeindeverbindungsstrassen und Korporationsstrassen, die verschiedene Gemeinden umfassen;
+- b. \* der Regierungsrat für die Korporationsstrassen, die verschiedene Gemeinden umfassen;
 - c. der Gemeinderat für die Gemeindestrassen und übrigen Korporationsstrassen.
 
 <sup>2</sup> Zur Versetzung von Strassen in eine andere Kategorie sind zuständig:
 
-- a. der Landrat für eine Gemeindeverbindungs- und Gemeindestrasse in eine Kantonsstrasse und von einer Kantonsstrasse II. Klasse in eine solche I. Klasse und umgekehrt;
+- a. \* der Landrat für eine Gemeindestrasse in eine Kantonsstrasse und von einer Kantonsstrasse II. Klasse in eine solche I. Klasse und umgekehrt;
 - b. der Regierungsrat nach Anhören des zuständigen Gemeinderates für eine Korporations-, Wald- oder Güterstrasse oder andere private Fahrstrasse in die Kategorie der Gemeindestrassen und umgekehrt.
 
 ###### Art. 4 Voraussetzungen für die Aufnahme in die Strassenkategorien
@@ -84,13 +84,11 @@ Vom 02.05.1971 (Stand 01.07.2011)
 
 <sup>2</sup> Kantonsstrassen II. Klasse sind vorwiegend dem inneren Verkehr einzelner Kantonsteile untereinander und der Verbindung mit einer Kantonsstrasse I. Klasse dienende öffentliche Strassen.
 
-###### Art. 9 Gemeindeverbindungsstrassen
-
-<sup>1</sup> Gemeindeverbindungsstrassen sind vorwiegend dem inneren Verkehr der Gemeinden untereinander oder zur Verbindung mit Kantonsstrassen dienende öffentliche Strassen.
+###### Art. 9 \* …
 
 ###### Art. 10 Gemeindestrassen
 
-<sup>1</sup> Gemeindestrassen sind vorwiegend dem inneren Verkehr der Gemeinde und der Erschliessung dienende öffentliche Strassen, welche Teile einer Ortschaft miteinander oder mit Kantons- oder Gemeindeverbindungsstrassen verbinden.
+<sup>1</sup> Gemeindestrassen sind vorwiegend dem inneren Verkehr der Gemeinde und der Erschliessung dienende öffentliche Strassen, welche Teile einer Gemeinde miteinander, mit anderen Gemeinde- oder Kantonsstrassen verbinden. \*
 
 ###### Art. 11 Korporationsstrassen
 
@@ -147,7 +145,7 @@ Vom 02.05.1971 (Stand 01.07.2011)
 
 ###### Art. 19 Strassenverzeichnisse
 
-<sup>1</sup> Die Strassenverzeichnisse für die Kantonsstrassen, Gemeindeverbindungsstrassen, alten Landstrassen, Passwege und mit Kantonsbeiträgen erstellten Wanderwege werden vom zuständigen Departement, für die übrigen Strassen vom Gemeinderat geführt. \*
+<sup>1</sup> Die Strassenverzeichnisse für die Kantonsstrassen, alten Landstrassen, Passwege und mit Kantonsbeiträgen erstellten Wanderwege werden vom zuständigen Departement, für die übrigen Strassen vom Gemeinderat geführt. \*
 
 <sup>2</sup> Der Inhalt und die Art und Weise der Führung der Verzeichnisse werden durch ein Reglement des Regierungsrates festgelegt.
 
@@ -268,65 +266,17 @@ Vom 02.05.1971 (Stand 01.07.2011)
 
 <sup>1</sup> Der Kanton ist Eigentümer der Kantonsstrassen und trägt für diese die Strassenbaulast.
 
-###### Art. 36 Gemeindebeiträge an die Erstellungskosten
-
-<sup>1</sup> Gemeinden, durch deren Gebiet sich die Kantonsstrasse zieht, oder welche in der Umgebung des Strassenzuges liegen und ein besonderes Interesse an der Strasse haben, sind zu einer angemessenen Beitragsleistung an die Neubau-, Korrektions-, Belagseinbau- und Belagsänderungskosten der Strassenstrecken innerhalb der geschlossenen Ortslage verpflichtet.
-
-<sup>2</sup> Diese Beiträge werden vom zuständigen Departement festgesetzt und betragen 10–40 Prozent der nach Abzug einer allfälligen Bundessubvention verbleibenden Nettoanlagekosten. \*
-
-<sup>3</sup> Bei Festsetzung des Beitrages sind insbesondere zu berücksichtigen:
-
-- a. die Grösse und Bevölkerungsdichte der Gemeinde;
-- b. \* …
-- c. die bisherigen Leistungen der Gemeinde im Strassenwesen;
-- d. die Vorteile, welche die Strasse der Gemeinde bringt;
-- e. die Entfernung der Gemeinde von der Strasse.
+###### Art. 36 \* …
 
 ###### Art. 37 Ortsumfahrungen und andere Strassenverlegungen
 
-<sup>1</sup> Die Strassenbaulast für Ortsumfahrungen von Kantonsstrassen obliegt dem Kanton. Die Beiträge der Gemeinden an die Erstellungskosten richten sich nach Artikel 36.
+<sup>1</sup> Die Strassenbaulast für Ortsumfahrungen von Kantonsstrassen obliegt dem Kanton. \*
 
-<sup>2</sup> Bei Ortsumfahrungen und Verlegungen von Kantonsstrassen und Gemeindeverbindungsstrassen entscheidet der Regierungsrat nach Anhören des Gemeinderates über Eigentum und Baulast der bisherigen Strasse.
+<sup>2</sup> Bei Ortsumfahrungen und Verlegungen von Kantonsstrassen entscheidet der Regierungsrat nach Anhören des Gemeinderates über Eigentum und Baulast der bisherigen Strasse. \*
 
-## 2.3. Gemeindeverbindungsstrassen
+## 2.3. … \*
 
-###### Art. 38 Baubeschlusskompetenz
-
-<sup>1</sup> Die Gemeinde beschliesst den Bau neuer und die Korrektion bestehender Gemeindeverbindungsstrassen.
-
-<sup>2</sup> Der Regierungsrat kann eine Gemeinde zur Korrektion einer Gemeindeverbindungsstrasse verhalten, wenn das Verkehrsinteresse den durchgehenden Ausbau eines Strassenzuges erfordert.
-
-###### Art. 39 Eigentum und Strassenbaulast
-
-<sup>1</sup> Die Gemeinde ist Eigentümerin der Gemeindeverbindungsstrassen und trägt für diese die Strassenbaulast.
-
-###### Art. 40 Gemeindebeiträge an die Erstellungskosten
-
-<sup>1</sup> Die Gemeinden können zu einer angemessenen Beitragsleistung an die Erstellungs-, Korrektions-, Belagseinbau- und Belagsänderungskosten für Gemeindeverbindungsstrassen verpflichtet werden, die nicht in ihrem Gebiet liegen, an denen sie aber ein besonderes Interesse haben.
-
-<sup>2</sup> An Gemeindeverbindungsstrassen, die bloss äussere Teile einer Gemeinde durchziehen, ohne dem Verkehr eines erheblichen Teiles der Gemeinde zu dienen, sollen diejenigen Gemeinden, welche dadurch unmittelbar miteinander verbunden werden, einen angemessenen Beitrag leisten.
-
-<sup>3</sup> Das zuständige Departement setzt die Beiträge fest. \*
-
-###### Art. 41 Kantonsbeitrag an die Erstellungskosten
-
-<sup>1</sup> Von den Kosten für Neubau, Korrektion, Belagseinbau und Belagsänderung der Gemeindeverbindungsstrassen übernimmt der Kanton 25–35 Prozent.
-
-<sup>2</sup> Die Festsetzung erfolgt nach Massgabe von Artikel 36 Absatz 3. \*
-
-<sup>3</sup> Beiträge bis zu 100'000 Franken beschliesst das zuständige Departement, höhere Beiträge der Regierungsrat. \*
-
-###### Art. 42 \* Gemeindebeiträge an die Unterhaltskosten
-
-<sup>1</sup> Bei dem in Artikel 40 Absatz 2 vorgesehenen Fall können die unmittelbar verbundenen Gemeinden auch zu einer Beitragsleistung an den Unterhalt desjenigen Strassenstückes, welches bloss äussere Teile einer andern Gemeinde durchzieht und nicht dem Verkehr eines erheblichen Teiles dieser Gemeinde dient, angehalten werden.
-
-<sup>2</sup> Das zuständige Departement setzt die Beiträge fest.
-
-###### Art. 43 \* Kantonsbeitrag an die Unterhaltskosten
-
-<sup>1</sup> Bei Gemeindeverbindungsstrassen mit besonders beschwerlichem Unterhalt kann der Kanton einen Beitrag an die Unterhaltskosten ausrichten. \*
-
-<sup>2</sup> Beiträge bis zu 100'000 Franken beschliesst das zuständige Departement, höhere Beiträge der Regierungsrat.
+###### Art. 38–43 \* …
 
 ## 2.4. Gemeindestrassen
 
@@ -338,13 +288,7 @@ Vom 02.05.1971 (Stand 01.07.2011)
 
 <sup>1</sup> Die Gemeinde ist Eigentümerin der Gemeindestrassen und trägt für diese die Strassenbaulast.
 
-###### Art. 46 Kantonsbeitrag an die Erstellungskosten
-
-<sup>1</sup> Der Kanton kann an die Erstellungs-, Korrektions-, Belagseinbau- und Belagsänderungskosten der Gemeindestrassen von besonderer Bedeutung Beiträge bis zu höchstens 30 Prozent ausrichten.
-
-<sup>2</sup> Die Höhe der Beiträge wird nach der Bedeutung der Strasse festgesetzt. \*
-
-<sup>3</sup> Beiträge bis zu 100'000 Franken beschliesst das zuständige Departement, höhere Beiträge der Regierungsrat. \*
+###### Art. 46 \* …
 
 ###### Art. 47 Anstösser und Interessentenbeiträge an die Erstellungskosten
 
@@ -352,9 +296,7 @@ Vom 02.05.1971 (Stand 01.07.2011)
 
 <sup>2</sup> Der Gemeinderat setzt den Perimeter fest.
 
-###### Art. 48 Kantonsbeitrag an die Unterhaltskosten
-
-<sup>1</sup> Der Kanton richtet an die Unterhaltskosten der Gemeindestrassen Beiträge aus, gemäss den Bestimmungen des Gesetzes über die Motorfahrzeugsteuern[^3].
+###### Art. 48 \* …
 
 ## 2.5. Korporationsstrassen
 
@@ -370,7 +312,7 @@ Vom 02.05.1971 (Stand 01.07.2011)
 
 <sup>1</sup> Der Kanton kann an die Erstellungs-, Korrektions-, Belagseinbau- und Belagsänderungskosten der Korporationsstrassen von besonderer Bedeutung Beiträge bis zu höchstens 20 Prozent ausrichten, sofern aufgrund anderer Bestimmungen keine Beiträge ausgerichtet werden können.
 
-<sup>2</sup> Wenn Korporationsstrassen die Funktion von Gemeindestrassen mit besonderer Bedeutung erfüllen, können Beiträge gemäss Artikel 46 ausgerichtet werden.
+<sup>2</sup> Wenn Korporationsstrassen die Funktion von Gemeindestrassen mit besonderer Bedeutung erfüllen, können Beiträge bis zu höchstens 30 Prozent ausgerichtet werden. \*
 
 <sup>3</sup> Die Höhe der Beiträge wird nach den ökonomischen Verhältnissen privater Korporationsmitglieder und nach der Bedeutung der Strasse festgesetzt. \*
 
@@ -386,7 +328,7 @@ Vom 02.05.1971 (Stand 01.07.2011)
 
 ###### Art. 53 \* Wanderwege
 
-<sup>1</sup> Die Planung des Wanderwegnetzes, die Gewährleistung der Wanderwegnutzung und die Förderung der Wanderwege durch den Kanton richten sich nach der Verordnung über die Fuss- und Wanderwege[^4].
+<sup>1</sup> Die Planung des Wanderwegnetzes, die Gewährleistung der Wanderwegnutzung und die Förderung der Wanderwege durch den Kanton richten sich nach der Verordnung über die Fuss- und Wanderwege[^3].
 
 # 3. Beleuchtung, Reinigung und Winterdienst
 
@@ -406,7 +348,7 @@ Vom 02.05.1971 (Stand 01.07.2011)
 
 <sup>1</sup> Die Schneeräumung auf den Kantonsstrassen ist Sache des Kantons.
 
-<sup>2</sup> Auf den Gemeindeverbindungs- und Gemeindestrassen obliegt die Schneeräumung den Gemeinden und auf den übrigen Strassen den Strasseneigentümern.
+<sup>2</sup> Auf den Gemeindestrassen obliegt die Schneeräumung den Gemeinden und auf den übrigen Strassen den Strasseneigentümern. \*
 
 <sup>3</sup> Die Glatteisbekämpfung ist Sache des Strasseneigentümers. Auf den Trottoirs innerhalb der geschlossenen Ortslage längs der Kantonsstrassen obliegt sie der Gemeinde.
 
@@ -436,7 +378,7 @@ Vom 02.05.1971 (Stand 01.07.2011)
 
 ###### Art. 60 Genehmigungsverfahren
 
-<sup>1</sup> Nach Ablauf der Einsprachefrist hat der Gemeinderat die Strassenpläne betreffend die Kantons- und Gemeindeverbindungsstrassen nebst allfälligen Einsprachen mit seiner Vernehmlassung dem Regierungsrat zur Genehmigung einzureichen. Die übrigen Strassenpläne unterliegen der Genehmigung durch den Gemeinderat.
+<sup>1</sup> Nach Ablauf der Einsprachefrist hat der Gemeinderat die Strassenpläne betreffend die Kantonsstrassen nebst allfälligen Einsprachen mit seiner Vernehmlassung dem Regierungsrat zur Genehmigung einzureichen. Die übrigen Strassenpläne unterliegen der Genehmigung durch den Gemeinderat. \*
 
 <sup>2</sup> Der Beschluss der Genehmigungsbehörde ist durch den Gemeinderat sofort öffentlich bekannt zu geben, womit die Rechtswirkungen des Strassenplanes eintreten.
 
@@ -492,7 +434,7 @@ Vom 02.05.1971 (Stand 01.07.2011)
 
 <sup>1</sup> Mit der Genehmigung des Strassenplanes bzw. des Ausführungsprojektes wird dem Träger der Strassenbaulast das Enteignungsrecht erteilt, soweit eine Enteignung zur Erfüllung der Aufgaben aus der Strassenbaulast erforderlich und ein gütliches Übereinkommen nicht erhältlich ist.
 
-<sup>2</sup> Das genehmigte Ausführungsprojekt ist dem Enteignungsverfahren[^5] zugrunde zu legen. Es ist für die Enteignungsbehörde verbindlich.
+<sup>2</sup> Das genehmigte Ausführungsprojekt ist dem Enteignungsverfahren[^4] zugrunde zu legen. Es ist für die Enteignungsbehörde verbindlich.
 
 ###### Art. 69 Entschädigung
 
@@ -507,11 +449,11 @@ Vom 02.05.1971 (Stand 01.07.2011)
 <sup>1</sup> Neue bauliche Anlagen, einschliesslich Tankanlagen, Verkaufsautomaten, Schaukästen und dergleichen, die sich über das Erdniveau erheben, müssen mit der Flucht folgende Mindestabstände zur Strassengrenze einhalten:
 
 - a. an Kantonsstrassen 6 Meter;
-- b. an Gemeindeverbindungsstrassen 5 Meter;
+- b. \* …
 - c. an Gemeindestrassen 4 Meter;
 - d. an den übrigen, dem öffentlichen Verkehr dienenden Strassen 3 Meter.
 
-<sup>2</sup> Bei neuen baulichen Anlagen unter der Erdoberfläche beträgt der Mindestabstand zu den Kantons-, Gemeindeverbindungsstrassen und Gemeindestrassen 4 Meter und zu allen übrigen, dem öffentlichen Verkehr dienenden Strassen 2 Meter.
+<sup>2</sup> Bei neuen baulichen Anlagen unter der Erdoberfläche beträgt der Mindestabstand zu den Kantons- und Gemeindestrassen 4 Meter und zu allen übrigen, dem öffentlichen Verkehr dienenden Strassen 2 Meter. \*
 
 <sup>3</sup> Sofern ein genehmigter Bebauungs- oder Strassenplan vorliegt, sind die in diesem Plan festgelegten Strassenabstände massgebend. Die Normalien des Bundes bleiben vorbehalten.
 
@@ -557,7 +499,7 @@ Vom 02.05.1971 (Stand 01.07.2011)
 
 <sup>2</sup> Einfriedungen, Zäune usw., die ausschliesslich der Sicherheit des Strassenverkehrs dienen, müssen durch den Strasseneigentümer erstellt und unterhalten werden.
 
-<sup>3</sup> Entlang von Kantons-, Gemeindeverbindungs- und Gemeindestrassen ausserhalb des eigentlichen Alpgebietes besteht bei freiem Weidgang für den Anstösser Abschrankungspflicht.
+<sup>3</sup> Entlang von Kantons- und Gemeindestrassen ausserhalb des eigentlichen Alpgebietes besteht bei freiem Weidgang für den Anstösser Abschrankungspflicht. \*
 
 ###### Art. 78 Kostentragung bei Änderungen bestehender Anlagen
 
@@ -575,7 +517,7 @@ Vom 02.05.1971 (Stand 01.07.2011)
 
 ###### Art. 80 Strassenabstand für Wald
 
-<sup>1</sup> Für Wälder längs öffentlicher Strassen ist von der Strassengrenze bei Kantonsstrassen ein Abstand von 3 bis 6 Meter, bei Gemeindeverbindungsstrassen von 3 bis 4 Meter und bei Gemeindestrassen ein solcher von 2 bis 3 Meter einzuhalten.
+<sup>1</sup> Für Wälder längs öffentlicher Strassen ist von der Strassengrenze bei Kantonsstrassen ein Abstand von 3 bis 6 Meter und bei Gemeindestrassen ein solcher von 2 bis 3 Meter einzuhalten. \*
 
 <sup>2</sup> Wo bei Inkrafttreten dieses Gesetzes die Abstandsvorschriften nicht erfüllt sind, ist durch den natürlichen Abgang und die normale Waldnutzung die Einhaltung der Abstände anzustreben.
 
@@ -637,22 +579,13 @@ Vom 02.05.1971 (Stand 01.07.2011)
 
 <sup>1</sup> Gegen Verfügungen der Gemeindebehörden betreffend die Erhebung von Gebühren für das Dauerparkieren auf öffentlichem Grund (Art. 21) kann binnen 30 Tagen beim Gemeinderat Einsprache erhoben werden.
 
-<sup>2</sup> Im Übrigen richtet sich der Rechtsschutz gegen Verfügungen gestützt auf dieses Gesetz und seine Ausführungsbestimmungen nach dem Verwaltungsrechtspflegegesetz[^6] und bei Verfügungen, die in koordinierten Verfahren zu erlassen sind, nach dem Raumentwicklungs- und Baugesetz[^7]. \*
+<sup>2</sup> Im Übrigen richtet sich der Rechtsschutz gegen Verfügungen gestützt auf dieses Gesetz und seine Ausführungsbestimmungen nach dem Verwaltungsrechtspflegegesetz[^5] und bei Verfügungen, die in koordinierten Verfahren zu erlassen sind, nach dem Raumentwicklungs- und Baugesetz[^6]. \*
 
 <sup>3</sup> … \*
 
 # 7. Finanzierung
 
-###### Art. 88 Zweckgebundene Einnahmen, weitere Einnahmen
-
-<sup>1</sup> Für die Finanzierung der Erstellungs-, Korrektions-, Belagseinbau-, Belagsänderungs-, Betriebs- und Unterhaltskosten der Strassen verwendet der Kanton folgende Einnahmen:
-
-- a. die Beiträge des Bundes;
-- b. die dem Kanton zufallenden Anteile am Benzinzoll;
-- c. die Nettoeinnahmen aus dem Motorfahrzeug- und Fahrradverkehr;
-- d. die Beiträge der Gemeinden.
-
-<sup>2</sup> Reichen die zweckgebundenen Einnahmen gemäss Absatz 1 nicht aus, können durch den Landrat weitere Einnahmen aus der ordentlichen Verwaltungsrechnung für die Finanzierung beschlossen werden.
+###### Art. 88 \* …
 
 # 8. Vereinbarungen \*
 
@@ -672,8 +605,6 @@ Vom 02.05.1971 (Stand 01.07.2011)
 
 ###### Art. 91 Neueinteilung
 
-<sup>1</sup> Bei Strassen, die infolge Neueinteilung in eine höhere Kategorie versetzt werden, sind die allfällig notwendigen Erweiterungen oder Verbesserungen als Erstellung oder Korrektion im Sinne der Artikel 36, 40 und 41 dieses Gesetzes zu behandeln.
-
 ###### Art. 92 Ablösung der privatrechtlichen Unterhaltspflicht bei Neubau und Korrektion
 
 <sup>1</sup> Gemeinden (Korporationen) oder Private, auf denen bisher eine privatrechtliche Verpflichtung zum Unterhalt von Brücken, Dolen oder Strassen lastete und welchen durch den Neubau oder die Korrektion von Strassen diese Pflicht abgenommen oder vermindert wird, haben dafür an die nunmehr Unterhaltspflichtigen eine der abgenommenen oder verminderten Last entsprechende Entschädigung zu leisten, welche, sofern sie nicht auf gütlichem Wege vereinbart werden kann, auf dem Weg des Expropriationsverfahrens zu ermitteln ist.
@@ -688,7 +619,7 @@ Vom 02.05.1971 (Stand 01.07.2011)
 
 <sup>2</sup> Ausser dem Eigentümer, Besitzer oder Bauherr sind auch die Bauleitung, der Bauunternehmer und dessen leitende Organe sowie Bauhandwerker strafbar, wenn sie bei solchen Übertretungen mitgewirkt haben.
 
-<sup>3</sup> Die Bestimmungen des Schweizerischen Strafgesetzbuches und des Bundesgesetzes über den Strassenverkehr sowie des Einführungsgesetzes zum Schweizerischen Strafgesetzbuch[^8] bleiben vorbehalten.
+<sup>3</sup> Die Bestimmungen des Schweizerischen Strafgesetzbuches und des Bundesgesetzes über den Strassenverkehr sowie des Einführungsgesetzes zum Schweizerischen Strafgesetzbuch[^7] bleiben vorbehalten.
 
 ###### Art. 95 \* Beseitigung widerrechtlich erstellter Bauten
 
@@ -704,10 +635,10 @@ Vom 02.05.1971 (Stand 01.07.2011)
 
 <sup>2</sup> Insbesondere treten folgende Vorschriften ausser Kraft:
 
-- 1. das Strassengesetz für den Kanton Glarus vom 3. Mai 1925[^9];
-- 2. die Vollziehungsverordnung zum Strassengesetz für den Kanton Glarus vom 20. Januar 1926[^10];
+- 1. das Strassengesetz für den Kanton Glarus vom 3. Mai 1925[^8];
+- 2. die Vollziehungsverordnung zum Strassengesetz für den Kanton Glarus vom 20. Januar 1926[^9];
 - 3. die Artikel 12 (mit Ausnahme von Abs. 2, Abs. 3 erster Satz und Abs. 5) bis 15 des Baugesetzes für den Kanton Glarus vom 4. Mai 1952;
-- 4. der Beschluss des Landrates vom 10. März 1954 betreffend Ausrichtung von Landesbeiträgen an den Unterhalt und die Korrektion der Schwändi- und Soolstrasse[^11].
+- 4. der Beschluss des Landrates vom 10. März 1954 betreffend Ausrichtung von Landesbeiträgen an den Unterhalt und die Korrektion der Schwändi- und Soolstrasse[^10].
 
 ###### Art. 98 Inkrafttreten und Vollzug
 
@@ -715,7 +646,7 @@ Vom 02.05.1971 (Stand 01.07.2011)
 
 <sup>2</sup> Der Regierungsrat ist mit dem Vollzug dieses Gesetzes beauftragt.
 
-<sup>3</sup> Artikel 48 tritt gleichzeitig mit dem neuen Gesetz über die Motorfahrzeugsteuern in Kraft[^12].
+<sup>3</sup> Artikel 48 tritt gleichzeitig mit dem neuen Gesetz über die Motorfahrzeugsteuern in Kraft[^11].
 
 N 35 2518
 
@@ -773,15 +704,48 @@ N 35 2518
 | 02.05.2010 | 01.07.2011 | Art. 74 | aufgehoben | SBE XI/5 379 |
 | 02.05.2010 | 01.07.2011 | Art. 87 Abs. 2 | geändert | SBE XI/5 379 |
 | 02.05.2010 | 01.07.2011 | Art. 87 Abs. 3 | aufgehoben | SBE XI/5 379 |
+| 06.05.2018 | 01.07.2018 | Art. 2 Abs. 1, b. | aufgehoben | SBE 2018 28 |
+| 06.05.2018 | 01.07.2018 | Art. 3 Abs. 1, b. | geändert | SBE 2018 28 |
+| 06.05.2018 | 01.07.2018 | Art. 3 Abs. 2, a. | geändert | SBE 2018 28 |
+| 06.05.2018 | 01.07.2018 | Art. 9 | aufgehoben | SBE 2018 28 |
+| 06.05.2018 | 01.07.2018 | Art. 10 Abs. 1 | geändert | SBE 2018 28 |
+| 06.05.2018 | 01.07.2018 | Art. 19 Abs. 1 | geändert | SBE 2018 28 |
+| 06.05.2018 | 01.07.2018 | Art. 36 | aufgehoben | SBE 2018 28 |
+| 06.05.2018 | 01.07.2018 | Art. 37 Abs. 1 | geändert | SBE 2018 28 |
+| 06.05.2018 | 01.07.2018 | Art. 37 Abs. 2 | geändert | SBE 2018 28 |
+| 06.05.2018 | 01.07.2018 | Titel 2.3. | aufgehoben | SBE 2018 28 |
+| 06.05.2018 | 01.07.2018 | Art. 38 | aufgehoben | SBE 2018 28 |
+| 06.05.2018 | 01.07.2018 | Art. 39 | aufgehoben | SBE 2018 28 |
+| 06.05.2018 | 01.07.2018 | Art. 40 | aufgehoben | SBE 2018 28 |
+| 06.05.2018 | 01.07.2018 | Art. 41 | aufgehoben | SBE 2018 28 |
+| 06.05.2018 | 01.07.2018 | Art. 42 | aufgehoben | SBE 2018 28 |
+| 06.05.2018 | 01.07.2018 | Art. 43 | aufgehoben | SBE 2018 28 |
+| 06.05.2018 | 01.07.2018 | Art. 46 | aufgehoben | SBE 2018 28 |
+| 06.05.2018 | 01.07.2018 | Art. 48 | aufgehoben | SBE 2018 28 |
+| 06.05.2018 | 01.07.2018 | Art. 51 Abs. 2 | geändert | SBE 2018 28 |
+| 06.05.2018 | 01.07.2018 | Art. 56 Abs. 2 | geändert | SBE 2018 28 |
+| 06.05.2018 | 01.07.2018 | Art. 60 Abs. 1 | geändert | SBE 2018 28 |
+| 06.05.2018 | 01.07.2018 | Art. 70 Abs. 1, b. | aufgehoben | SBE 2018 28 |
+| 06.05.2018 | 01.07.2018 | Art. 70 Abs. 2 | geändert | SBE 2018 28 |
+| 06.05.2018 | 01.07.2018 | Art. 77 Abs. 3 | geändert | SBE 2018 28 |
+| 06.05.2018 | 01.07.2018 | Art. 80 Abs. 1 | geändert | SBE 2018 28 |
+| 06.05.2018 | 01.07.2018 | Art. 88 | aufgehoben | SBE 2018 28 |
+| 06.05.2018 | 01.07.2018 | Art. 91 Abs. 1 | aufgehoben | SBE 2018 28 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | Erlass | 02.05.1971 | 01.01.1972 | Erstfassung | N 35 2518 |
+| Art. 2 Abs. 1, b. | 06.05.2018 | 01.07.2018 | aufgehoben | SBE 2018 28 |
+| Art. 3 Abs. 1, b. | 06.05.2018 | 01.07.2018 | geändert | SBE 2018 28 |
+| Art. 3 Abs. 2, a. | 06.05.2018 | 01.07.2018 | geändert | SBE 2018 28 |
+| Art. 9 | 06.05.2018 | 01.07.2018 | aufgehoben | SBE 2018 28 |
+| Art. 10 Abs. 1 | 06.05.2018 | 01.07.2018 | geändert | SBE 2018 28 |
 | Art. 12 Abs. 3 | 07.05.1995 | 01.07.1995 | eingefügt | SBE VI/1 97 |
 | Art. 17 Abs. 3 | 07.05.2006 | 07.05.2006 | geändert | SBE X/1 55 |
 | Art. 19 Abs. 1 | 07.05.2006 | 07.05.2006 | geändert | SBE X/1 55 |
+| Art. 19 Abs. 1 | 06.05.2018 | 01.07.2018 | geändert | SBE 2018 28 |
 | Art. 20 | 06.05.2001 | 06.05.2001 | Sachüberschrift geänd. | SBE VII/9 481 |
 | Art. 21 | 06.05.2001 | 06.05.2001 | totalrevidiert | SBE VII/9 481 |
 | Art. 21 Abs. 3 | 07.05.2006 | 07.05.2006 | geändert | SBE X/1 55 |
@@ -791,29 +755,48 @@ N 35 2518
 | Art. 28 Abs. 3 | 03.05.1987 | 03.05.1987 | geändert | SBE III/3 174 |
 | Art. 31 Abs. 3 | 07.05.2006 | 07.05.2006 | geändert | SBE X/1 55 |
 | Art. 34 | 03.05.1987 | 03.05.1987 | totalrevidiert | SBE III/3 174 |
+| Art. 36 | 06.05.2018 | 01.07.2018 | aufgehoben | SBE 2018 28 |
 | Art. 36 Abs. 2 | 07.05.2006 | 07.05.2006 | geändert | SBE X/1 55 |
 | Art. 36 Abs. 3, b. | 02.05.2010 | 01.01.2011 | aufgehoben | SBE XI/5 340 |
+| Art. 37 Abs. 1 | 06.05.2018 | 01.07.2018 | geändert | SBE 2018 28 |
+| Art. 37 Abs. 2 | 06.05.2018 | 01.07.2018 | geändert | SBE 2018 28 |
+| Titel 2.3. | 06.05.2018 | 01.07.2018 | aufgehoben | SBE 2018 28 |
+| Art. 38 | 06.05.2018 | 01.07.2018 | aufgehoben | SBE 2018 28 |
+| Art. 39 | 06.05.2018 | 01.07.2018 | aufgehoben | SBE 2018 28 |
+| Art. 40 | 06.05.2018 | 01.07.2018 | aufgehoben | SBE 2018 28 |
 | Art. 40 Abs. 3 | 07.05.2006 | 07.05.2006 | geändert | SBE X/1 55 |
+| Art. 41 | 06.05.2018 | 01.07.2018 | aufgehoben | SBE 2018 28 |
 | Art. 41 Abs. 2 | 07.05.2006 | 07.05.2006 | geändert | SBE X/1 55 |
 | Art. 41 Abs. 3 | 07.05.2006 | 07.05.2006 | eingefügt | SBE X/1 55 |
 | Art. 42 | 07.05.2006 | 07.05.2006 | totalrevidiert | SBE X/1 55 |
+| Art. 42 | 06.05.2018 | 01.07.2018 | aufgehoben | SBE 2018 28 |
 | Art. 43 | 07.05.2006 | 07.05.2006 | totalrevidiert | SBE X/1 55 |
+| Art. 43 | 06.05.2018 | 01.07.2018 | aufgehoben | SBE 2018 28 |
 | Art. 43 Abs. 1 | 02.05.2010 | 01.01.2011 | geändert | SBE XI/5 340 |
+| Art. 46 | 06.05.2018 | 01.07.2018 | aufgehoben | SBE 2018 28 |
 | Art. 46 Abs. 2 | 07.05.2006 | 07.05.2006 | geändert | SBE X/1 55 |
 | Art. 46 Abs. 2 | 02.05.2010 | 01.01.2011 | geändert | SBE XI/5 340 |
 | Art. 46 Abs. 3 | 07.05.2006 | 07.05.2006 | eingefügt | SBE X/1 55 |
+| Art. 48 | 06.05.2018 | 01.07.2018 | aufgehoben | SBE 2018 28 |
+| Art. 51 Abs. 2 | 06.05.2018 | 01.07.2018 | geändert | SBE 2018 28 |
 | Art. 51 Abs. 3 | 07.05.2006 | 07.05.2006 | geändert | SBE X/1 55 |
 | Art. 51 Abs. 3 | 02.05.2010 | 01.01.2011 | geändert | SBE XI/5 340 |
 | Art. 51 Abs. 4 | 07.05.2006 | 07.05.2006 | eingefügt | SBE X/1 55 |
 | Art. 52 Abs. 1 | 07.05.2006 | 07.05.2006 | geändert | SBE X/1 55 |
 | Art. 53 | 07.05.2006 | 07.05.2006 | totalrevidiert | SBE X/1 55 |
+| Art. 56 Abs. 2 | 06.05.2018 | 01.07.2018 | geändert | SBE 2018 28 |
 | Art. 59 Abs. 3 | 03.05.1987 | 01.10.1987 | geändert | SBE III/3 219 |
 | Art. 59 Abs. 4 | 07.05.1995 | 01.07.1995 | eingefügt | SBE VI/1 97 |
+| Art. 60 Abs. 1 | 06.05.2018 | 01.07.2018 | geändert | SBE 2018 28 |
 | Art. 63 Abs. 2 | 07.05.2006 | 07.05.2006 | geändert | SBE X/1 55 |
+| Art. 70 Abs. 1, b. | 06.05.2018 | 01.07.2018 | aufgehoben | SBE 2018 28 |
+| Art. 70 Abs. 2 | 06.05.2018 | 01.07.2018 | geändert | SBE 2018 28 |
 | Art. 71 Abs. 3 | 07.05.2006 | 07.05.2006 | geändert | SBE X/1 55 |
 | Art. 71 Abs. 4 | 07.05.2006 | 07.05.2006 | geändert | SBE X/1 55 |
 | Art. 73 | 02.05.2010 | 01.07.2011 | aufgehoben | SBE XI/5 379 |
 | Art. 74 | 02.05.2010 | 01.07.2011 | aufgehoben | SBE XI/5 379 |
+| Art. 77 Abs. 3 | 06.05.2018 | 01.07.2018 | geändert | SBE 2018 28 |
+| Art. 80 Abs. 1 | 06.05.2018 | 01.07.2018 | geändert | SBE 2018 28 |
 | Art. 83 Abs. 2, a. | 07.05.2006 | 07.05.2006 | geändert | SBE X/1 55 |
 | Art. 83 Abs. 3 | 07.05.2006 | 07.05.2006 | eingefügt | SBE X/1 55 |
 | Art. 85 Abs. 2 | 07.05.2006 | 07.05.2006 | geändert | SBE X/1 55 |
@@ -823,21 +806,22 @@ N 35 2518
 | Art. 87 Abs. 2 | 02.05.2010 | 01.07.2011 | geändert | SBE XI/5 379 |
 | Art. 87 Abs. 3 | 07.05.2006 | 07.05.2006 | eingefügt | SBE X/1 55 |
 | Art. 87 Abs. 3 | 02.05.2010 | 01.07.2011 | aufgehoben | SBE XI/5 379 |
+| Art. 88 | 06.05.2018 | 01.07.2018 | aufgehoben | SBE 2018 28 |
 | Titel 8. | 06.05.2007 | 01.01.2008 | geändert | SBE X/5 324 |
 | Art. 88a | 06.05.2007 | 01.01.2008 | eingefügt | SBE X/5 324 |
 | Titel 9. | 06.05.2007 | 01.01.2008 | eingefügt | SBE X/5 324 |
 | Art. 89 | 07.05.2006 | 07.05.2006 | totalrevidiert | SBE X/1 55 |
+| Art. 91 Abs. 1 | 06.05.2018 | 01.07.2018 | aufgehoben | SBE 2018 28 |
 | Art. 95 | 03.05.1987 | 01.10.1987 | totalrevidiert | SBE III/3 219 |
 
 [^1]: Vgl. kant. VV zum BG vom 8. März 1960 über die Nationalstrassen GS VII C/12/1
 [^2]: GS IX E/1/1
-[^3]: nun in Art. 10 EG SVG (GS VII D/11/1) geregelt
-[^4]: GS VII C/11/9
-[^5]: Vgl. Art. 148–158 EG ZGB (GS III B/1/1)
-[^6]: GS III G/1
-[^7]: GS VII B/1/1
-[^8]: GS III E/1
-[^9]: LB 2 241
-[^10]: LB 2 251
-[^11]: Nicht veröffentlicht
-[^12]: 1. Januar 1974
+[^3]: GS VII C/11/9
+[^4]: Vgl. Art. 148–158 EG ZGB (GS III B/1/1)
+[^5]: GS III G/1
+[^6]: GS VII B/1/1
+[^7]: GS III E/1
+[^8]: LB 2 241
+[^9]: LB 2 251
+[^10]: Nicht veröffentlicht
+[^11]: 1. Januar 1974
