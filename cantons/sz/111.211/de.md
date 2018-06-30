@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "111.211"
 title: "Vollzugsverordnung zum Kantonalen Gesetz zum Bundesgesetz über die Ausländerinnen und Ausländer und zum Asylgesetz"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/82445/de"
+version: "2018-07-01"
+source: "https://www.lexfind.ch/tolv/82447/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16720"
 format: "pdf-layout"
 ---
@@ -25,25 +25,31 @@ beschliesst:
 
 Diese Verordnung regelt den Vollzug des Kantonalen Gesetzes zum Bundesgesetz über die Ausländerinnen und Ausländer und zum Asylgesetz (MigG).
 
-###### § 2 Begriffe
+###### § 2[^3] Begriffe
 
-Unter Vorbehalt abweichender Bestimmungen gilt:
+<sup>1</sup> Asylsuchenden gleichgestellt sind:
 
-- a) Schutzbedürftige ohne Aufenthaltsbewilligung sind Asylsuchenden gleichstellt;
-- b) Schutzbedürftige mit Aufenthaltsbewilligung sind Flüchtlingen gleichgestellt;
-- c) Vorläufig aufgenommene Asylsuchende sind Asylsuchenden gleichgestellt;
-- d) Vorläufig aufgenommene Flüchtlinge sind Flüchtlingen gleichgestellt.
+- a) Schutzbedürftige ohne Aufenthaltsbewilligung;
+- b) vorläufig aufgenommene Ausländer.
+
+<sup>2</sup> Flüchtlingen gleichgestellt sind:
+
+- a) Schutzbedürfte mit Aufenthaltsbewilligung;
+- b) anerkannte und vorläufig aufgenommene Staatenlose;
+- c) vorläufig aufgenommene Flüchtlinge.
+
+<sup>3</sup> Vorbehalten bleiben ausdrücklich abweichende Bestimmungen.
 
 # II. Zuständigkeiten
 
-###### § 3 Regierungsrat
+###### § 3[^4] Regierungsrat
 
 Der Regierungsrat ist zuständig für:
 
-- a) den Abschluss von Vereinbarungen über Integrationsmassnahmen mit dem Bund (Art. 55 AuG[^3]);
-- b) den Abschluss von Vereinbarungen zur Errichtung von interkantonalen Stellen für die Erfüllung von Aufgaben nach dem Asylgesetz (Art. 15 AsylG[^4]);
+- a) den Abschluss von Vereinbarungen über Integrationsmassnahmen mit dem Bund (Art. 55 AuG[^5]);
+- b) den Abschluss von Vereinbarungen zur Errichtung von interkantonalen Stellen für die Erfüllung von Aufgaben nach dem Asylgesetz (Art. 15 AsylG[^6]);
 - c) die interkantonale Verständigung über die Verteilung von Asylsuchenden und grösseren Flüchtlingsgruppen auf die Kantone (Art. 27 und 57 AsylG);
-- d) die Festsetzung des innerkantonalen Verteilschlüssels für die Zuteilung von Asylsuchenden, vorläufig Aufgenommenen und Flüchtlingen auf die Gemeinden (§ 12 Abs. 2 MigG).
+- d) die Festsetzung des innerkantonalen Verteilschlüssels für die Zuteilung von Asylsuchenden und Flüchtlingen auf die Gemeinden (§ 12 Abs. 2 MigG).
 
 ###### § 4 Volkswirtschaftsdepartement
 
@@ -56,7 +62,7 @@ Der Regierungsrat ist zuständig für:
 - c) die Bezeichnung einer Rückkehrberatungsstelle (Art. 93 AsylG);
 - d) den Erlass von Weisungen für den Vollzug.
 
-###### § 5 Amt für Migration
+###### § 5[^7] Amt für Migration
 
 <sup>1</sup> Das Amt für Migration ist das zuständige Amt gemäss § 4 MigG.
 
@@ -65,7 +71,7 @@ Der Regierungsrat ist zuständig für:
 - a) die Bewilligung des Aufenthalts bis zum Bewilligungsentscheid (Art. 17 Abs. 2 AuG);
 - b) die Erteilung von Kurzaufenthalts-, Aufenthalts- und Niederlassungsbewilligungen (Art. 32 ff. AuG) sowie die Bewilligung des Kantonswechsels (Art. 37 ff. AuG) und des Familiennachzugs (Art. 42 ff. und 85 Abs. 7 AuG);
 - c) den Abschluss von Integrationsvereinbarungen (§ 18 Abs. 2 MigG);
-- d) die Beantragung der Anordnung und Beendigung der vorläufigen Aufnahme beim zuständigen Bundesamt (Art. 83 Abs. 6 und 84 Abs. 3 AuG);
+- d) die Beantragung der Anordnung und Beendigung der vorläufigen Aufnahme bei der zuständigen Bundesbehörde (Art. 83 Abs. 6 und 84 Abs. 3 AuG);
 - e) die Erteilung von Aufenthaltsbewilligungen an vorläufig Aufgenommene (Art. 84 Abs. 5 AuG);
 - f) den Widerruf von Bewilligungen und anderen Verfügungen (Art. 62 und 63 AuG);
 - g) die formlose und ordentliche Wegweisung (Art. 64 und 66 AuG) sowie die Ausschaffung (Art. 69 AuG);
@@ -79,12 +85,12 @@ Der Regierungsrat ist zuständig für:
 
 <sup>3</sup> Es ist gemäss Asylgesetzgebung insbesondere zuständig für:
 
-- a) die Erteilung von Aufenthaltsbewilligungen an Asylsuchende nach Zustimmung des Bundesamtes (Art. 14 Abs. 2 AsylG);
-- b) die Ernennung einer Vertrauensperson für minderjährige Asylsuchende zur Begleitung und Unterstützung im Asylverfahren (Art. 17 Abs. 3 AsylG);
-- c) die Zuweisung von Asylsuchenden, vorläufig Aufgenommenen und Flüchtlinge an die Gemeinden gemäss Verteilschlüssel (§ 12 MigG);
+- a) die Erteilung von Aufenthaltsbewilligungen an Asylsuchende nach Zustimmung der zuständigen Bundesbehörde (Art. 14 Abs. 2 AsylG);
+- b) die Ernennung einer Vertrauensperson für unbegleitete minderjährige Asylsuchende zur Begleitung und Unterstützung im Asylverfahren (Art. 17 Abs. 3 AsylG);
+- c) die Zuweisung von Asylsuchenden und Flüchtlingen an die Gemeinden gemäss Verteilschlüssel (§ 12 MigG);
 - d) die Durchführung von Bildungs- und Beschäftigungsprogrammen für Asylsuchende (§ 17 Abs. 1 MigG);
-- e) die Leistung von Sozialhilfe an Asylsuchende, vorläufig Aufgenommene und Flüchtlinge im kantonalen Durchgangszentrum (§ 20 MigG);
-- f) die Leistung von Nothilfe an Asylsuchende mit rechtskräftigem Wegweisungsentscheid und an Ausländerinnen und Ausländer mit rechtskräftigem Nichteintretensentscheid (Art. 82 AsylG);
+- e) die Leistung von Sozialhilfe an Asylsuchende und Flüchtlinge im kantonalen Durchgangszentrum (§ 20 MigG);
+- f) die Leistung von Nothilfe an Asylsuchende mit rechtskräftigem Wegweisungsentscheid und an Ausländer mit rechtskräftigem Nichteintretensentscheid (Art. 82 AsylG) sowie an Asylsuchende, die ein Wiedererwägungsgesuch oder ein Mehrfachgesuch eingereicht haben (Art. 111b und Art. 111c AsylG);
 - g) die Geltendmachung der Bundesbeiträge für die Sozialhilfe an Asylsuchende und Flüchtlinge (Art. 88 AsylG);
 - h) die Auszahlung der pauschalen Beiträge an die Sozialhilfekosten der Gemeinden (§ 24 MigG);
 - i) die Geltendmachung der Bundesbeiträge an die Rückkehrberatungsstelle.
@@ -132,7 +138,7 @@ Der Regierungsrat ist zuständig für:
 
 Die Kantonspolizei ist die zuständige kantonale Behörde nach Art. 16 AuG.
 
-###### § 11[^5] Richterliche Behörde
+###### § 11[^8] Richterliche Behörde
 
 Die Einzelrichterin oder der Einzelrichter am Zwangsmassnahmengericht ist zuständig für:
 
@@ -152,15 +158,15 @@ Die Einzelrichterin oder der Einzelrichter am Zwangsmassnahmengericht ist zustä
 
 <sup>3,</sup> Das Durchgangszentrum vermittelt den Asylsuchenden und Flüchtlingen Grundinformationen über das Leben in der Schweiz sowie Deutschkenntnisse.
 
-###### § 13 Verteilschlüssel
+###### § 13[^9] Verteilschlüssel
 
 <sup>1</sup> Die Zuweisung an die Gemeinden erfolgt proportional zur Wohnbevölkerung.
 
-<sup>2</sup> Mindestens jährlich legt der Regierungsrat für die Gemeinden je eine Maximalzahl für Personen, deren Verbleibdauer ungeklärt ist (Asylsuchende im laufenden Verfahren und Schutzbedürftige ohne Aufenthaltsbewilligung) sowie für Personen mit längerfristigem Bleiberecht (vorläufig aufgenommene Asylsuchende, Flüchtlinge und vorläufig aufgenommene Flüchtlinge sowie Schutzbedürftige mit Aufenthaltsbewilligung) fest.
+<sup>2</sup> Der Regierungsrat legt für die Gemeinden je eine Maximalzahl für Asylsuchende und Flüchtlinge fest.
 
 <sup>3</sup> Der Regierungsrat kann Standortgemeinden von Durchgangszentren von der Zuweisung ausnehmen.
 
-###### § 14 Zuweisung
+###### § 14[^10] Zuweisung
 
 <sup>1</sup> Das Amt für Migration beurteilt laufend die Lage im Asylwesen und legt die Ausnützungsziffern der Maximalzahlen fest.
 
@@ -168,10 +174,10 @@ Die Einzelrichterin oder der Einzelrichter am Zwangsmassnahmengericht ist zustä
 
 <sup>3</sup> Die bereits in der Gemeinde wohnhaften Asylsuchenden und Flüchtlinge werden dabei wie folgt berücksichtigt:
 
-- a) Asylsuchende bis zum Abschluss des Verfahrens;
-- b) Schutzbedürftige bis zum Erhalt der Aufenthaltsbewilligung;
-- c) Vorläufig aufgenommene Asylsuchende und Flüchtlinge während je sieben Jahren;
-- d) Flüchtlinge bis zum Erhalt der Niederlassungsbewilligung C.
+- a) Asylsuchende bis längstens zum rechtskräftigen Abschluss des Verfahrens;
+- b) Schutzbedürftige bis längstens zum Erhalt der Aufenthaltsbewilligung;
+- c) Vorläufig Aufgenommene während längstens sieben Jahren;
+- d) Flüchtlinge und anerkannte Staatenlose während längstens fünf Jahren.
 
 <sup>4</sup> Die Gemeinden haben die zugewiesenen Asylsuchenden und Flüchtlinge innert sechs Wochen aufzunehmen.
 
@@ -179,25 +185,25 @@ Die Einzelrichterin oder der Einzelrichter am Zwangsmassnahmengericht ist zustä
 
 <sup>6</sup> Für vorläufig Aufgenommene und Flüchtlinge gilt die Zuweisung nur bis sie von ihrem Recht Gebrauch machen, den Wohnsitz innerhalb des Kantons frei zu wählen (Art. 85 AuG).
 
-###### § 15 Ersatzvornahme
+###### § 15[^11] Ersatzvornahme
 
 Muss der Kanton anstelle einer säumigen Gemeinde Asylsuchende unterbringen, erhebt er eine Ersatzabgabe (§ 13 MigG) wie folgt:
 
 (AS = Asylsuchende; T = Tag)
 
-| Anzahl Asylsuchende | Ersatzabgabe je AS/T im 1. Mt. | Ersatzabgabe je AS/T im 2. Mt. | Ersatzabgabe je AS/T im 3. Mt. | Ersatzabgabe je AS/T ab 4. Mt. |
+| Anzahl Asylsuchende | Ersatzabgabe je AS/T 1. Mt. | Ersatzabgabe im je AS/T 2. Mt. | Ersatzabgabe im je AS/T 3. Mt. | Ersatzabgabe im je AS/T ab 4. Mt. |
 |---|---|---|---|---|
-| 1 bis 5 | Fr. 25.-- | Fr. 30.-- | Fr. 35.-- | Fr. 40.-- |
-| 6 bis 10 | Fr. 30.-- | Fr. 35.-- | Fr. 40.-- | Fr. 45.-- |
-| 11 und mehr | Fr. 35.-- | Fr. 40.-- | Fr. 45.-- | Fr. 50.-- |
+| 1 bis 5 | Fr. 55.-- | Fr. 66.-- | Fr. 77.-- | Fr. 88.-- |
+| 6 bis 10 | Fr. 66.-- | Fr. 77.-- | Fr. 88.-- | Fr. 99.-- |
+| 11 und mehr | Fr. 77.-- | Fr. 88.-- | Fr. 99.-- | Fr. 110.-- |
 
 # IV. Integration
 
-###### § 16 Grundsatz
+###### § 16[^12] Grundsatz
 
 <sup>1</sup> Die Förderung der Integration von Ausländerinnen und Ausländern erfolgt primär über die Regelstrukturen, insbesondere über Schulen, Berufsbildung, Arbeitswelt, Gesundheitsförderung und öffentliche Stellenvermittlung. Spezifische Massnahmen für Ausländerinnen und Ausländer sind nur ergänzend und subsidiär zu ergreifen.
 
-<sup>2</sup> Asylsuchende sind hiervon ausgenommen. Vorbehalten bleibt § 17 Abs. 1 MigG.
+<sup>2</sup> Asylsuchende sowie Schutzbedürftige ohne Aufenthaltsbewilligung sind hiervon ausgenommen. Vorbehalten bleibt § 17 Abs. 1 MigG.
 
 ###### § 17 Gemeinden
 
@@ -230,11 +236,11 @@ Muss der Kanton anstelle einer säumigen Gemeinde Asylsuchende unterbringen, erh
 
 # V. Sozialhilfe für Asylsuchende
 
-###### § 20 Grundsätze – a) Geltungsbereich
+###### § 20[^13] Grundsätze – a) Geltungsbereich
 
-<sup>1</sup> Diese Verordnung regelt die Sozialhilfe für Asylsuchende, vorläufig aufgenommene Asylsuchende sowie Schutzbedürftige ohne Aufenthaltsbewilligung.
+<sup>1</sup> Diese Verordnung regelt die Sozialhilfe für Asylsuchende.
 
-<sup>2</sup> Für alle anderen Personen richtet sich die Sozialhilfe nach dem Gesetz über die Sozialhilfe (ShG) vom 18. Mai 1983[^6] und der Vollziehungsverordnung zum Gesetz über die Sozialhilfe (ShV) vom 30. Oktober 1984.[^7]
+<sup>2</sup> Für alle anderen Personen richtet sich die Sozialhilfe nach dem Gesetz über die Sozialhilfe (ShG) vom 18. Mai 1983[^14] und der Vollziehungsverordnung zum Gesetz über die Sozialhilfe (ShV) vom 30. Oktober 1984.[^15]
 
 ###### § 21 b) Gemeinden
 
@@ -277,7 +283,7 @@ Einzelpersonenhaushalte: Fr. 14.--;
 
 ###### § 25 d) AHV-Minimalbeiträge
 
-Die Wohnsitzgemeinde übernimmt im Risikofall die AHV-Minimalbeträge ab Datum der Einreise der betroffenen Person (Art. 14 Abs. 2<sup>bis</sup> AHVG[^8]).
+Die Wohnsitzgemeinde übernimmt im Risikofall die AHV-Minimalbeträge ab Datum der Einreise der betroffenen Person (Art. 14 Abs. 2<sup>bis</sup> AHVG[^16]).
 
 ###### § 26 e) Einschränkungen der Sozialhilfe
 
@@ -289,13 +295,13 @@ Die Wohnsitzgemeinde übernimmt im Risikofall die AHV-Minimalbeträge ab Datum d
 
 <sup>4</sup> Einschränkungen der Sozialhilfe sind immer zu befristen, um der betroffenen Person Gelegenheit zu geben, ihr Verhalten zu ändern.
 
-###### § 27 Persönliche Hilfe
+###### § 27[^17] Persönliche Hilfe
 
 <sup>1</sup> Asylsuchende haben Anspruch auf persönliche Hilfe.
 
 <sup>2</sup> Diese umfasst insbesondere die Beratung und Betreuung, die Vermittlung von ärztlicher, pflegerischer oder psychologischer Behandlung, von Heimplätzen und von wirtschaftlicher Hilfe.
 
-<sup>3</sup> Anspruch auf Unterstützung bei der Suche nach Lehr- und Arbeitsstellen haben nur vorläufig aufgenommene Asylsuchende.
+<sup>3</sup> Anspruch auf Unterstützung bei der Suche nach Lehr- und Arbeitsstellen haben nur vorläufig aufgenommene Ausländer.
 
 <sup>4</sup> Nicht zur persönlichen Hilfe gehört die Beratung im Asylverfahren.
 
@@ -307,7 +313,7 @@ Die Wohnsitzgemeinde übernimmt im Risikofall die AHV-Minimalbeträge ab Datum d
 
 <sup>2</sup> Für erwerbstätige Personen werden keine Beiträge entrichtet.
 
-<sup>3</sup> Die Beitragsdauer entspricht der Dauer der Kostenerstattungspflicht des Bundes gemäss Art. 20 der Asylverordnung 2 über Finanzierungsfragen (AsylV 2[^9]).
+<sup>3</sup> Die Beitragsdauer entspricht der Dauer der Kostenerstattungspflicht des Bundes gemäss Art. 20 der Asylverordnung 2 über Finanzierungsfragen (AsylV 2[^18]).
 
 ###### § 29 Pauschale für Asylsuchende
 
@@ -343,16 +349,18 @@ Die Wohnsitzgemeinde übernimmt im Risikofall die AHV-Minimalbeträge ab Datum d
 
 # VII. Nothilfe
 
-###### § 32 Grundsatz
+###### § 32[^19] Grundsatz
 
-<sup>1</sup> Durch die Nothilfe ist das Recht auf Existenzsicherung (Art. 12 BV[^10]) zu wahren.
+<sup>1</sup> Durch die Nothilfe ist das Recht auf Existenzsicherung (Art. 12 BV[^20]) zu wahren.
 
 <sup>2</sup> Nothilfe erhalten bei Bedarf:
 
 - a) Ausländerinnen und Ausländer mit rechtskräftigem Nichteintretensentscheid;
-- b) Asylsuchende mit rechtskräftigem Wegweisungsentscheid, denen eine Ausreisefrist gesetzt worden ist.
+- b) Asylsuchende mit rechtskräftigem Wegweisungsentscheid, denen eine Ausreisefrist gesetzt worden ist;
+- c) Asylsuchende, die ein Wiedererwägungsgesuch oder ein Mehrfachgesuch eingereicht haben;
+- d) Personen mit einer rechtskräftigen Landesverweisung.
 
-<sup>3</sup> Nothilfe wird in der Regel in Form von Sachleistungen ausgerichtet.
+<sup>3</sup> Nothilfe wird in Form von Sach- oder Geldleistungen ausgerichtet.
 
 ###### § 33 Umfang
 
@@ -483,9 +491,9 @@ Die Wohnsitzgemeinde übernimmt im Risikofall die AHV-Minimalbeträge ab Datum d
 
 ###### § 45 Höhe
 
-<sup>1</sup> Für die in Art. 8 Verordnung über die Gebühren zum Bundesgesetz über die Ausländerinnen und Ausländer (GebV-AuG[^11]) bezeichneten ausländerrechtlichen Verfügungen und Dienstleistungen werden die bundesrechtlichen Höchstansätze erhoben.
+<sup>1</sup> Für die in Art. 8 Verordnung über die Gebühren zum Bundesgesetz über die Ausländerinnen und Ausländer (GebV-AuG[^21]) bezeichneten ausländerrechtlichen Verfügungen und Dienstleistungen werden die bundesrechtlichen Höchstansätze erhoben.
 
-<sup>2</sup> Die Gebühren für andere ausländerrechtliche Verfügungen und Dienstleistungen sowie für arbeitsmarktliche Verfügungen (Art. 9 GebV-AuG) richten sich nach der Gebührenordnung für die Verwaltung und die Rechtspflege im Kanton Schwyz.[^12]
+<sup>2</sup> Die Gebühren für andere ausländerrechtliche Verfügungen und Dienstleistungen sowie für arbeitsmarktliche Verfügungen (Art. 9 GebV-AuG) richten sich nach der Gebührenordnung für die Verwaltung und die Rechtspflege im Kanton Schwyz.[^22]
 
 ###### § 46 Gebühreneinzug und -anteil
 
@@ -497,25 +505,35 @@ Die Wohnsitzgemeinde übernimmt im Risikofall die AHV-Minimalbeträge ab Datum d
 
 ###### § 47 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 19. Dezember 1989 zum Bundesgesetz über die Ausländerinnen und Ausländer und zum Asylgesetz[^13] wird auf den Zeitpunkt des Inkrafttretens dieser Vollzugsverordnung aufgehoben.
+Die Verordnung vom 19. Dezember 1989 zum Bundesgesetz über die Ausländerinnen und Ausländer und zum Asylgesetz[^23] wird auf den Zeitpunkt des Inkrafttretens dieser Vollzugsverordnung aufgehoben.
 
 ###### § 48 Inkraftsetzung
 
-<sup>1</sup> Diese Vollzugsverordnung tritt am 1. Januar 2009 in Kraft.[^14]
+<sup>1</sup> Diese Vollzugsverordnung tritt am 1. Januar 2009 in Kraft.[^24]
 
 <sup>2</sup> Sie wird im Amtsblatt veröffentlicht und in die Gesetzsammlung aufgenommen.
 
-[^1]: GS 22-47 mit Änderung vom 7. Dezember 2010 (Anpassung StPO und JV, GS 22-131e).
+[^1]: GS 22-47 mit Änderung vom 7. Dezember 2010 (Anpassung StPO und JV, GS 22-131e) und vom 26. Juni 2018 (GS 25-26).
 [^2]: SRSZ 111.210.
-[^3]: SR 142.20.
-[^4]: SR 142.31.
-[^5]: Fassung vom 7. Dezember 2010.
-[^6]: SRSZ 380.100.
-[^7]: SRSZ 380.111.
-[^8]: SR 831.10.
-[^9]: SR 142.312.
-[^10]: SR 101.
-[^11]: SR 142.209.
-[^12]: SRSZ 173.111.
-[^13]: GS 18-70.
-[^14]: Abl 2008 2517. Änderung vom 7. Dezember 2010 ist am 1. Januar 2011 (Abl 2010 2714) in Kraft getreten.
+[^3]: Fassung vom 26. Juni 2018.
+[^4]: Bst. d in der Fassung vom 26. Juni 2018.
+[^5]: SR 142.20.
+[^6]: SR 142.31.
+[^7]: Abs. 2 Bst. d, Abs. 3 Bst. a, b, c, e und f in der Fassung vom 26. Juni 2018.
+[^8]: Fassung vom 7. Dezember 2010.
+[^9]: Abs. 2 in der Fassung vom 26. Juni 2018.
+[^10]: Abs. 3 Bst. a bis d in der Fassung vom 26. Juni 2018.
+[^11]: Fassung vom 26. Juni 2018.
+[^12]: Abs. 2 in der Fassung vom 26. Juni 2018.
+[^13]: Abs. 1 in der Fassung vom 26. Juni 2018.
+[^14]: SRSZ 380.100.
+[^15]: SRSZ 380.111.
+[^16]: SR 831.10.
+[^17]: Abs. 3 in der Fassung vom 26. Juni 2018.
+[^18]: SR 142.312.
+[^19]: Abs. 2 Bst. c und d neu eingefügt am und Abs. 3 in der Fassung vom 26. Juni 2018.
+[^20]: SR 101.
+[^21]: SR 142.209.
+[^22]: SRSZ 173.111.
+[^23]: GS 18-70.
+[^24]: Abl 2008 2517. Änderungen vom 7. Dezember 2010 sind am 1. Januar 2011 (Abl 2010 2714) und vom 26. Juni 2018 am 1. Juli 2018 (Abl 2018 1493) in Kraft getreten.
