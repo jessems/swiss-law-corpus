@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "153.15"
 title: "Verordnung über die Kantonsvertreterinnen und Kantonsvertreter"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/125672/de"
+version: "2018-07-01"
+source: "https://www.lexfind.ch/tolv/125674/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22506"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 über die Kantonsvertreterinnen und Kantonsvertreter
-vom 24.08.1994 (Stand 01.01.2017)
+vom 24.08.1994 (Stand 01.07.2018)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 95 der Kantonsverfassung1),
@@ -25,7 +25,7 @@ Art. 1
 Amtsdauer und Altersgrenze
 1
 Kantonsvertreterinnen und Kantonsvertreter in Verwaltungsräten, Verwaltungen, Stiftungsräten und Aufsichtskommissionen werden vom Regierungsrat für
-die Amtsdauer von vier Jahren gewählt; Wiederwahl ist zulässig.
+die Amtsdauer von in der Regel vier Jahren gewählt; Wiederwahl ist zulässig. *
 2
 
 Das Mandat von Mitarbeiterinnen und Mitarbeitern des Kantons endet mit
@@ -99,6 +99,7 @@ Beschluss
 27.03.2013
 09.11.2016
 09.11.2016
+23.05.2018
 
 Inkrafttreten
 01.01.1995
@@ -107,6 +108,7 @@ Inkrafttreten
 01.06.2013
 01.01.2017
 01.01.2017
+01.07.2018
 
 Element
 Erlass
@@ -115,6 +117,7 @@ Art. 1 Abs. 3
 Art. 2a
 Art. 2 Abs. 3
 Art. 2a
+Art. 1 Abs. 1
 
 Änderung
 Erstfassung
@@ -123,6 +126,7 @@ geändert
 eingefügt
 geändert
 aufgehoben
+geändert
 
 BAG-Fundstelle
 94-85
@@ -131,6 +135,7 @@ BAG-Fundstelle
 13-21
 16-080
 16-080
+18-040
 
 153.15
 
@@ -139,6 +144,7 @@ BAG-Fundstelle
 Änderungstabelle - nach Artikel
 Element
 Erlass
+Art. 1 Abs. 1
 Art. 1 Abs. 2
 Art. 1 Abs. 3
 Art. 2 Abs. 3
@@ -147,6 +153,7 @@ Art. 2a
 
 Beschluss
 24.08.1994
+23.05.2018
 15.10.2008
 27.03.2013
 09.11.2016
@@ -155,6 +162,7 @@ Beschluss
 
 Inkrafttreten
 01.01.1995
+01.07.2018
 01.01.2009
 01.06.2013
 01.01.2017
@@ -166,11 +174,13 @@ Erstfassung
 geändert
 geändert
 geändert
+geändert
 eingefügt
 aufgehoben
 
 BAG-Fundstelle
 94-85
+18-040
 08-114
 13-21
 16-080
