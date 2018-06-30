@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "115.11"
 title: "Reglement über die Ausübung der politischen Rechte"
 lang: "fr"
-version: "2016-10-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/115.11/versions/4983/show_as_json"
+version: "2018-07-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/115.11/versions/5760/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4403"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Règlement sur l'exercice des droits politiques
 
 (REDP)
 
-du 10.07.2001 (version entrée en vigueur le 01.10.2016)
+du 10.07.2001 (version entrée en vigueur le 01.07.2018)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -234,9 +234,9 @@ Arrête:
 
 <sup>2</sup> Un exemplaire du procès-verbal des résultats concernant chaque scrutin est conservé dans les archives de la Chancellerie d'Etat ou de la commune.
 
-<sup>3</sup> Les pièces relatives aux votations fédérales, cantonales et communales (enveloppes, bulletins, tableaux récapitulatifs et autres) sont déposées à la commune; elles sont détruites après l'expiration des délais de recours, selon les instructions données par le Conseil d'Etat.
+<sup>3</sup> Les pièces relatives aux votations et aux élections (enveloppes, bulletins, listes, tableaux récapitulatifs, certificats de capacité civique et autres) sont conservées à la commune.
 
-<sup>4</sup> Les pièces relatives aux élections fédérales, cantonales et communales (listes, tableaux récapitulatifs et autres) sont déposées à la préfecture; elles sont détruites après l'expiration des délais de recours, selon les instructions données par le Conseil d'Etat.
+<sup>4</sup> Les pièces relatives aux votations et élections fédérales et cantonales ainsi que les pièces relatives aux élections communales générales sont détruites conformément aux instructions de la Chancellerie d'Etat. Les pièces relatives aux autres élections communales ainsi qu'aux votations communales sont détruites conformément aux instructions de la préfecture concernée.
 
 <sup>5</sup> Les mesures ordonnées par le Conseil d'Etat, notamment en cas de recours, sont réservées.
 
@@ -420,6 +420,8 @@ BL/AGS 2001 f 330 / d 333
 | 19.09.2016 | Art. 27a | introduit | 01.10.2016 | 2016_120 |
 | 19.09.2016 | Art. 28 | modifié | 01.10.2016 | 2016_120 |
 | 19.09.2016 | Art. 3 | modifié | 01.10.2016 | 2016_120 (f) |
+| 26.06.2018 | Art. 19 al. 3 | modifié | 01.07.2018 | 2018_048 |
+| 26.06.2018 | Art. 19 al. 4 | modifié | 01.07.2018 | 2018_048 |
 
 # Tableau des modifications – Par article
 
@@ -448,6 +450,8 @@ BL/AGS 2001 f 330 / d 333
 | Art. 16a | introduit | 19.09.2016 | 01.10.2016 | 2016_120 |
 | Art. 17 | modifié | 19.09.2016 | 01.10.2016 | 2016_120 |
 | Art. 18 | modifié | 19.09.2016 | 01.10.2016 | 2016_120 |
+| Art. 19 al. 3 | modifié | 26.06.2018 | 01.07.2018 | 2018_048 |
+| Art. 19 al. 4 | modifié | 26.06.2018 | 01.07.2018 | 2018_048 |
 | Art. 20a | introduit | 19.09.2016 | 01.10.2016 | 2016_120 |
 | Art. 21 | modifié | 19.09.2016 | 01.10.2016 | 2016_120 |
 | Art. 22 | modifié | 19.09.2016 | 01.10.2016 | 2016_120 |
