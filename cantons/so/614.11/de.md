@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "614.11"
 title: "Gesetz über die Staats- und Gemeindesteuern"
 lang: "de"
-version: "2018-01-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/614.11/versions/4618/show_as_json"
+version: "2018-07-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/614.11/versions/4721/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14917"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über die Staats- und Gemeindesteuern
 
 (Steuergesetz)
 
-Vom 01.12.1985 (Stand 01.01.2018)
+Vom 01.12.1985 (Stand 01.07.2018)
 
 Der Kantonsrat von Solothurn
 
@@ -725,7 +725,8 @@ Für Einkommen ab 310‘000 Franken beträgt die Steuer 10,50% des gesamten Eink
 
 - a) Kosten für Erschliessungen, Bauten, Umbauten und andere dauernde Verbesserungen, die eine Wertvermehrung des Grundstückes bewirkt haben;
 - b) Erschliessungsbeiträge und Anschlussgebühren sowie Beiträge für Bodenverbesserungen;
-- c) Kosten und Abgaben, die mit dem Erwerb und der Veräusserung des Grundstückes verbunden sind, mit Einschluss der üblichen Provisionen und Vermittlungsgebühren.
+- c)\* Kosten und Abgaben, die mit dem Erwerb und der Veräusserung des Grundstückes verbunden sind, mit Einschluss der üblichen Provisionen und Vermittlungsgebühren;
+- d)\* Ausgleichsabgaben nach dem Planungsausgleichsgesetz (PAG) vom 31. Januar 2018.
 
 <sup>2</sup> Aufwendungen, die bei der Einkommenssteuer als Abzüge berücksichtigt worden sind, und der Wert eigener Arbeit, der nicht als Einkommen versteuert worden ist, können nicht geltend gemacht werden.
 
@@ -3478,6 +3479,8 @@ GS 90, 185
 | 23.06.2015 | 01.01.2016 | § 288 | eingefügt | GS 2015, 27 |
 | 09.05.2017 | 01.01.2018 | § 95<sup>bis</sup> | eingefügt | GS 2017, 21 |
 | 09.05.2017 | 01.01.2018 | § 106<sup>bis</sup> | eingefügt | GS 2017, 21 |
+| 31.01.2018 | 01.07.2018 | § 56 Abs. 1, c) | geändert | GS 2018, 3 |
+| 31.01.2018 | 01.07.2018 | § 56 Abs. 1, d) | eingefügt | GS 2018, 3 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -3660,6 +3663,8 @@ GS 90, 185
 | § 53 Abs. 4 | 22.05.2002 | 01.01.2004 | eingefügt | - |
 | § 54 Abs. 3 | 22.05.2002 | 01.01.2004 | aufgehoben | - |
 | § 55 Abs. 1 | 22.05.2002 | 01.01.2004 | geändert | - |
+| § 56 Abs. 1, c) | 31.01.2018 | 01.07.2018 | geändert | GS 2018, 3 |
+| § 56 Abs. 1, d) | 31.01.2018 | 01.07.2018 | eingefügt | GS 2018, 3 |
 | § 57 Abs. 2 | 28.08.2012 | 01.01.2013 | geändert | GS 2012, 51 |
 | § 57 Abs. 3, c) | 22.05.2002 | 01.01.2004 | geändert | - |
 | § 58 Abs. 1 | 21.10.2007 | 01.01.2008 | geändert | - |
