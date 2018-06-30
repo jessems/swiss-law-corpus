@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "III F/1"
 title: "Einführungsgesetz zur Schweizerischen Strafprozessordnung und zur Schweizerischen Jugendstrafprozessordnung"
 lang: "de"
-version: "2014-09-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/III%20F/1/versions/1660/show_as_json"
+version: "2018-07-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/III%20F/1/versions/2128/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7130"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Einführungsgesetz zur Schweizerischen Strafprozessordnung und zur Schweizerisch
 
 (EG StPO)
 
-Vom 02.05.2010 (Stand 01.09.2014)
+Vom 02.05.2010 (Stand 01.07.2018)
 
 (Erlassen von der Landsgemeinde am 2. Mai 2010)
 
@@ -145,11 +145,11 @@ Vom 02.05.2010 (Stand 01.09.2014)
 
 <sup>1</sup> Das Verfahren bei der internationalen Rechtshilfe richtet sich unter dem Vorbehalt abweichender Bestimmungen des Bundesrechts sinngemäss nach der Schweizerischen Strafprozessordnung.
 
-###### Art. 18 Anzeigepflicht (Art. 302 Abs. 2 StPO)
+###### Art. 18 Anzeigerecht und Anzeigepflicht (Art. 302 Abs. 2 StPO) \*
 
-<sup>1</sup> Die Anzeigepflicht der Strafbehörden richtet sich nach Artikel 302 StPO.
+<sup>1</sup> Behördenmitglieder sowie Hauptabteilungs- und Abteilungsleiter des Kantons oder der Gemeinden sind bei Übertretungen, die sie oder ihnen unterstellte Personen anlässlich ihrer amtlichen Tätigkeit wahrnehmen, anzeigeberechtigt. Bei Verbrechen und Vergehen besteht eine entsprechende Anzeigepflicht. \*
 
-<sup>2</sup> Die Anzeigepflicht anderer Behörden und von Privaten richtet sich nach den entsprechenden Sonderbestimmungen.
+<sup>2</sup> Vorbehalten bleiben die Anzeigepflichten und -rechte gemäss anderen Erlassen des Bundes, des Kantons und der Gemeinde. Absatz 1 gelangt für die öffentlich-rechtlichen Anstalten des Kantons und der Gemeinden sinngemäss zur Anwendung. \*
 
 ###### Art. 19 Mitteilungsrechte, Mitteilungspflichten und Zusammenarbeit (Art. 75 Abs. 4 StPO, Art. 31 JStPO)
 
@@ -277,16 +277,22 @@ SBE XI/6 387
 | 06.05.2012 | 01.01.2013 | Art. 32 Abs. 1 | geändert | SBE XII/4 282 |
 | 06.05.2012 | 01.01.2013 | Art. 35 Abs. 2 | geändert | SBE XII/4 282 |
 | 04.05.2014 | 01.09.2014 | Art. 27 Abs. 1 | geändert | SBE 2014 41 |
+| 07.05.2017 | 01.07.2018 | Art. 18 | Sachüberschrift geänd. | SBE 2018 05 |
+| 07.05.2017 | 01.07.2018 | Art. 18 Abs. 1 | geändert | SBE 2018 05 |
+| 07.05.2017 | 01.07.2018 | Art. 18 Abs. 2 | geändert | SBE 2018 05 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | Erlass | 02.05.2010 | 01.01.2011 | Erstfassung | SBE XI/6 387 |
+| Art. 18 | 07.05.2017 | 01.07.2018 | Sachüberschrift geänd. | SBE 2018 05 |
+| Art. 18 Abs. 1 | 07.05.2017 | 01.07.2018 | geändert | SBE 2018 05 |
+| Art. 18 Abs. 2 | 07.05.2017 | 01.07.2018 | geändert | SBE 2018 05 |
 | Art. 27 Abs. 1 | 04.05.2014 | 01.09.2014 | geändert | SBE 2014 41 |
 | Art. 32 Abs. 1 | 06.05.2012 | 01.01.2013 | geändert | SBE XII/4 282 |
 | Art. 35 Abs. 2 | 06.05.2012 | 01.01.2013 | geändert | SBE XII/4 282 |
 
 [^1]: GS III A/2
-[^2]: GS V A /11/1
-[^3]: GS II A /2/3
+[^2]: GS V A/11/1
+[^3]: GS II A/2/3
