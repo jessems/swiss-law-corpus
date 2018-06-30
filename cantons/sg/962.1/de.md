@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "962.1"
 title: "Einführungsgesetz zur Schweizerischen Straf- und Jugendstrafprozessordnung"
 lang: "de"
-version: "2018-01-30"
-source: "https://www.lexfind.ch/tolv/80764/de"
+version: "2018-07-01"
+source: "https://www.lexfind.ch/tolv/80766/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16343"
 format: "pdf"
 ---
@@ -15,13 +15,13 @@ Gesetzessammlung des Kantons St.Gallen
 
 Einführungsgesetz
 zur Schweizerischen Straf- und Jugendstrafprozessordnung
-vom 3. August 2010 (Stand 30. Januar 2018)
+vom 3. August 2010 (Stand 1. Juli 2018)
 
 Der Kantonsrat des Kantons St.Gallen
 hat von der Botschaft der Regierung vom 20. Oktober 20091 Kenntnis genommen
 und
-erlässt in Ausführung von Art. 445 der Schweizerischen Strafprozessordnung vom
-5. Oktober 20072 (StPO) und Art. 3 der Schweizerischen Jugendstrafprozessordnung vom 20. März 20093 (JStPO)
+erlässt in Ausführung von Art. 445 der Schweizerischen Strafprozessordnung
+vom 5. Oktober 20072 (StPO) und Art. 3 der Schweizerischen Jugendstrafprozessordnung vom 20. März 20093 (JStPO)
 als Gesetz:4
 
 I. Einleitung
@@ -74,8 +74,8 @@ Art. 2a*
 
 Kantonales Strafrecht
 
-Die Schweizerische Strafprozessordnung vom 5. Oktober 20077, die Schweizerische Jugendstrafprozessordnung vom 20. März 20098 und dieser Erlass werden unter Vorbehalt besonderer Bestimmungen auch für die Verfolgung und Beurteilung
-der kantonalen Straftatbestände angewendet.
+Die Schweizerische Strafprozessordnung vom 5. Oktober 20077, die Schweizerische Jugendstrafprozessordnung vom 20. März 20098 und dieser Erlass werden
+unter Vorbehalt besonderer Bestimmungen auch für die Verfolgung und Beurtei lung der kantonalen Straftatbestände angewendet.
 1
 
 Art. 3
@@ -87,14 +87,18 @@ Vorschriften des Gerichtsgesetzes vom 2. April 19879, soweit die Schweizerische
 Strafprozessordnung vom 5. Oktober 200710 und die Schweizerische Jugendstrafprozessordnung vom 20. März 200911 oder dieser Erlass keine Regelung enthalten.
 1
 
+Für die Staatsanwältinnen und Staatsanwälte, die Jugendanwältinnen und Jugendanwälte sowie für die Sachbearbeiterinnen und Sachbearbeiter mit staatsan waltlichen Befugnissen gelten die Vorschriften des Gerichtsgesetzes vom 2. April
+198712 über die Interessenbindung von Richterinnen und Richtern sachgemäss.*
+2
+
 II. Behörden der Strafrechtspflege
-1. Strafverfolgungsbehörden12
+1. Strafverfolgungsbehörden13
 Art. 4
 
 (2.)
 (2.1.)
 
-Polizei13
+Polizei14
 a) Organisation
 
 Als gerichtliche Polizei gelten:
@@ -102,9 +106,6 @@ a) Kantonspolizei;
 b) andere Organe, denen das Gesetz ausdrücklich eine entsprechende Befugnis
 zuweist.
 1
-
-Die gerichtliche Polizei untersteht in fachlicher Hinsicht der Aufsicht und Weisungsbefugnis der Staatsanwaltschaft14.
-2
 
 7
 8
@@ -122,15 +123,17 @@ Schweizerische Jugendstrafprozessordnung vom 20. März 2009 (SR 312.1; abgekürz
 sGS 941.1.
 Schweizerische Strafprozessordnung vom 5. Oktober 2007 (SR 312.0; abgekürzt StPO).
 Schweizerische Jugendstrafprozessordnung vom 20. März 2009 (SR 312.1; abgekürzt JStPO).
+sGS 941.1.
 Art. 12 der Schweizerischen Strafprozessordnung vom 5. Oktober 2007 (SR 312.0; abgekürzt
 StPO) und Art. 6 der Schweizerischen Jugendstrafprozessordnung vom 20. März 2009 (SR
 312.1; abgekürzt JStPO).
 Art. 15 der Schweizerischen Strafprozessordnung vom 5. Oktober 2007 (SR 312.0; abgekürzt
 StPO).
-Art. 15 Abs. 2 und Art. 307 der Schweizerischen Strafprozessordnung vom 5. Oktober 2007
-(SR 312.0; abgekürzt StPO).
 
 962.1
+Die gerichtliche Polizei untersteht in fachlicher Hinsicht der Aufsicht und Wei sungsbefugnis der Staatsanwaltschaft 15.
+2
+
 Art. 5
 
 b) Zuständigkeit
@@ -138,12 +141,12 @@ b) Zuständigkeit
 Die gerichtliche Polizei:
 a) nimmt Anzeigen von Privatpersonen und Behörden entgegen;
 b) führt das polizeiliche Ermittlungsverfahren durch;
-c) erhebt Bussen auf der Stelle in den durch das Gesetz15 genannten Fällen.
+c) erhebt Bussen auf der Stelle in den durch das Gesetz 16 genannten Fällen.
 1
 
 Art. 6
 
-Staatsanwaltschaf16
+Staatsanwaltschaft 17
 a) Organisation
 
 Die Staatsanwaltschaft besteht aus regionalen Untersuchungsämtern, einem für
@@ -164,23 +167,24 @@ b) Zusammensetzung
 Der Staatsanwaltschaft gehören an:
 a) die Erste Staatsanwältin oder der Erste Staatsanwalt;
 b) die Leitenden Staatsanwältinnen und Staatsanwälte sowie die Leitende Jugendanwältin oder der Leitende Jugendanwalt;
-c) die Staatsanwältinnen und Staatsanwälte, die Jugendanwältinnen und Jugendanwälte, die Sachbearbeiterinnen und Sachbearbeiter mit staatsanwaltlichen
-oder jugendanwaltlichen Befugnissen, die Sozialarbeiterinnen und Sozialarbeiter, Fachspezialistinnen und Fachspezialisten sowie das Verwaltungspersonal.
+c) die Staatsanwältinnen und Staatsanwälte, die Jugendanwältinnen und Jugendanwälte, die Sachbearbeiterinnen und Sachbearbeiter mit staatsanwaltlichen oder jugendanwaltlichen Befugnissen, die Sozialarbeiterinnen und Sozialarbeiter, Fachspezialistinnen und Fachspezialisten sowie das Verwaltungspersonal.
 1
 
 Art. 8
 
 c) Zuständigkeit
-1. Staatsanwaltschaf
+1. Staatsanwaltschaft
 
 Die Staatsanwaltschaft:
 a) erfüllt die Aufgaben der Untersuchungs- und Anklagebehörde;
-b) wirkt bei der Abklärung von aussergewöhnlichen Todesfällen und von Brandursachen mit;
 1
 
 15
 16
+17
 
+Art. 15 Abs. 2 und Art. 307 der Schweizerischen Strafprozessordnung vom 5. Oktober 2007
+(SR 312.0; abgekürzt StPO).
 Siehe Art. 49 dieses Erlasses.
 Art. 16 der Schweizerischen Strafprozessordnung vom 5. Oktober 2007 (SR 312.0; abgekürzt
 StPO).
@@ -188,20 +192,21 @@ StPO).
 3
 
 962.1
-c)* erfüllt die Aufgaben der Koordinationsstelle für das automatisierte Strafregister17 und betreibt die kantonalen zentralen Stellen für die Meldung des Eintretens der gesetzlichen Voraussetzungen für die Löschung von DNA-Profilen 18
-und von biometrischen erkennungsdienstlichen Daten, die im Rahmen eines
-Strafverfahrens erfasst wurden19.
+b) wirkt bei der Abklärung von aussergewöhnlichen Todesfällen und von
+Brandursachen mit;
+c)* erfüllt die Aufgaben der Koordinationsstelle für das automatisierte Strafregister 18 und betreibt die kantonalen zentralen Stellen für die Meldung des
+Eintretens der gesetzlichen Voraussetzungen für die Löschung von DNAProfilen19 und von biometrischen erkennungsdienstlichen Daten, die im Rahmen eines Strafverfahrens erfasst wurden 20.
 Art. 9
 
 2. Konferenz
 
-Die Erste Staatsanwältin oder der Erste Staatsanwalt, die Leitenden Staatsanwältinnen und Staatsanwälte sowie die Leitende Jugendanwältin oder der Leitende Jugendanwalt bilden die Konferenz der Staatsanwaltschaft. Diese:
-a) sorgt für die einheitliche Gesetzesanwendung und die sachgerechte Aufgabenerfüllung durch die Strafverfolgungsbehörden;
+Die Erste Staatsanwältin oder der Erste Staatsanwalt, die Leitenden Staatsanwäl tinnen und Staatsanwälte sowie die Leitende Jugendanwältin oder der Leitende
+Jugendanwalt bilden die Konferenz der Staatsanwaltschaft. Diese:
+a) sorgt für die einheitliche Gesetzesanwendung und die sachgerechte Aufga benerfüllung durch die Strafverfolgungsbehörden;
 b) bezeichnet die Stellvertretung der Ersten Staatsanwältin oder des Ersten
 Staatsanwalts, der Leitenden Staatsanwältinnen und Staatsanwälte sowie der
 Leitenden Jugendanwältin oder des Leitenden Jugendanwaltes;
-c) bestimmt durch Reglement die interne Organisation der Untersuchungsämter
-und der Jugendanwaltschaft sowie die Zuweisung besonderer Aufgabenbereiche an ein Untersuchungsamt.
+c) bestimmt durch Reglement die interne Organisation der Untersuchungsämter und der Jugendanwaltschaft sowie die Zuweisung besonderer Aufgaben bereiche an ein Untersuchungsamt.
 1
 
 Art. 10
@@ -219,17 +224,16 @@ f) übt im Übrigen die Funktionen einer Leitenden Staatsanwältin bzw. eines
 Leitenden Staatsanwaltes aus.
 1
 
-17
 18
 19
+20
 
 4
 
-Art. 367 Abs. 5 des Schweizerischen Strafgesetzbuches vom 21. Dezember 1937 (SR 311.0;
-abgekürzt StGB).
+Art. 367 Abs. 5 des Schweizerischen Strafgesetzbuches vom 21. Dezember 1937 (SR 311.0; abgekürzt StGB).
 Art. 12 Abs. 1 eidgV über die Verwendung von DNA-Profilen im Strafverfahren und zur
-Identifizierung von unbekannten oder vermissten Personen vom 3. Dezember 2004 (SR
-363.1; abgekürzt DNA-Profil-Verordnung).
+Identifizierung von unbekannten oder vermissten Personen vom 3. Dezember 2004 (SR 363.1;
+abgekürzt DNA-Profil-Verordnung).
 Art. 22 Abs. 3 der eidgV über die Bearbeitung biometrischer erkennungsdienstlicher Daten
 vom 6. Dezember 2013 (SR 361.3).
 
@@ -238,15 +242,15 @@ Art. 11
 
 4. Leitender Staatsanwalt und Leitender Jugendanwalt
 
-Die Leitende Staatsanwältin oder der Leitende Staatsanwalt bzw. die Leitende Jugendanwältin oder der Leitende Jugendanwalt:
+Die Leitende Staatsanwältin oder der Leitende Staatsanwalt bzw. die Leitende
+Jugendanwältin oder der Leitende Jugendanwalt:
 a) leitet ein Untersuchungsamt bzw. die Jugendanwaltschaft in personeller, organisatorischer und fachlicher Hinsicht;
 b) überträgt den Mitarbeitenden einzelne Untersuchungen mit den abschliessenden Verfügungen;
 c) beauftragt diese mit der Anklagevertretung;
 d) kann ihnen Weisungen erteilen;
 e) kann einzelne Untersuchungshandlungen selber vornehmen sowie in besonderen Fällen die Untersuchung selbst durchführen und die Anklage vertreten;
 f)* ergreift Rechtsmittel und kann diese zurückziehen. Im Rechtsmittelverfahren
-übt er oder sie die Rechte einer Partei aus. Diese Befugnisse können im Ein zelfall einer Staatsanwältin oder einem Staatsanwalt bzw. einer Jugendanwältin
-oder einem Jugendanwalt übertragen werden;
+übt er oder sie die Rechte einer Partei aus. Diese Befugnisse können im Ein zelfall einer Staatsanwältin oder einem Staatsanwalt bzw. einer Jugendanwäl tin oder einem Jugendanwalt übertragen werden;
 g)* erfüllt weitere vom Gesetz übertragene Aufgaben.
 1
 
@@ -262,43 +266,42 @@ d)* vertritt auf Anordnung der Leitenden Staatsanwältin oder des Leitenden
 Staatsanwaltes bzw. der Leitenden Jugendanwältin oder des Leitenden Jugendanwaltes die Anklage;
 e)* vertritt die Staatsanwaltschaft auf Anordnung der Leitenden Staatsanwältin
 oder des Leitenden Staatsanwaltes bzw. der Leitenden Jugendanwältin oder
-des Leitenden Jugendanwaltes im Rechtsmittelverfahren und in Verfahren bei
-selbständigen nachträglichen Entscheiden des Gerichtes 20;
-f)* beaufsichtigt die ihr oder ihm unterstellten Sachbearbeiterinnen oder Sachbearbeiter mit staats- und jugendanwaltlichen Befugnissen fachlich, kann ihnen
-Weisungen erteilen und ihre Schlussverfügungen kontrollieren.
+des Leitenden Jugendanwaltes im Rechtsmittelverfahren und in Verfahren
+bei selbständigen nachträglichen Entscheiden des Gerichtes 21;
+f)* beaufsichtigt die ihr oder ihm unterstellten Sachbearbeiterinnen oder Sachbearbeiter mit staats- und jugendanwaltlichen Befugnissen fachlich, kann ihnen Weisungen erteilen und ihre Schlussverfügungen kontrollieren.
 1
 
-Die Erste Staatsanwältin oder der Erste Staatsanwalt kann in Ausnahmefällen Jugendstrafverfahren oder einzelne Untersuchungshandlungen an eine Staatsanwältin oder einen Staatsanwalt und Erwachsenenstrafverfahren oder einzelne Untersuchungshandlungen an eine Jugendanwältin oder einen Jugendanwalt übertragen.*
-1.* …
-2
-
-20
+21
 
 Art. 363 ff. der Schweizerischen Strafprozessordnung vom 5. Oktober 2007 (SR 312.0; abgekürzt StPO) und Art. 50 f. dieses Erlasses.
 
 5
 
 962.1
+Die Erste Staatsanwältin oder der Erste Staatsanwalt kann in Ausnahmefällen
+Jugendstrafverfahren oder einzelne Untersuchungshandlungen an eine Staatsanwältin oder einen Staatsanwalt und Erwachsenenstrafverfahren oder einzelne Untersuchungshandlungen an eine Jugendanwältin oder einen Jugendanwalt übertragen.*
+1.* …
 2.* …
 3.* …
 4.* …
+2
+
 Art. 13
 
 6. Sachbearbeiter mit staatsanwaltlichen und jugendanwaltlichen Befugnissen
 
-Die Sachbearbeiterin oder der Sachbearbeiter mit staatsanwaltlichen Befugnissen
-führt Untersuchungen, verfügt die Nichtanhandnahme 21, sistiert22 das Verfahren
-oder stellt es ein23, erlässt einen Strafbefehl24 oder erhebt Anklage25, wenn als Sanktion voraussichtlich eine Busse, eine Geldstrafe oder eine Freiheitsstrafe von
-höchstens sechs Monaten in Betracht kommt.*
+Die Sachbearbeiterin oder der Sachbearbeiter mit staatsanwaltlichen Befugnis sen führt Untersuchungen, verfügt die Nichtanhandnahme 22, sistiert 23 das Verfahren oder stellt es ein 24, erlässt einen Strafbefehl 25 oder erhebt Anklage 26, wenn
+als Sanktion voraussichtlich eine Busse, eine Geldstrafe oder eine Freiheitsstrafe
+von höchstens sechs Monaten in Betracht kommt.*
 1
 
-Die Sachbearbeiterin oder der Sachbearbeiter mit jugendanwaltlichen Befugnissen führt Untersuchungen und erlässt Verfügungen bei strafbaren Handlungen
+Die Sachbearbeiterin oder der Sachbearbeiter mit jugendanwaltlichen Befugnis sen führt Untersuchungen und erlässt Verfügungen bei strafbaren Handlungen
 von Jugendlichen, wenn die Beurteilung der Straftat voraussichtlich nicht in die
 Zuständigkeit des Jugendgerichtes fällt.*
 2
 
-Die Leitende Staatsanwältin oder der Leitende Staatsanwalt bzw. die Leitende Jugendanwältin oder der Leitende Jugendanwalt kann die Befugnisse beschränken
-oder im Einzelfall erweitern.*
+Die Leitende Staatsanwältin oder der Leitende Staatsanwalt bzw. die Leitende
+Jugendanwältin oder der Leitende Jugendanwalt kann die Befugnisse beschränken oder im Einzelfall erweitern.*
 3
 
 Art. 14*
@@ -306,23 +309,18 @@ Art. 14*
 d) Wahrnehmung der Arbeitgeberrechte
 
 Als Arbeitgeberin oder Arbeitgeber nach dem Personalgesetz vom 25. Januar
-201126 handeln:
+201127 handeln:
 a) die Regierung für die Erste Staatsanwältin oder den Ersten Staatsanwalt, für
 die Leitenden Staatsanwältinnen und Leitenden Staatsanwälte sowie für die
 Leitende Jugendanwältin oder den Leitenden Jugendanwalt;
-b) die Konferenz der Staatsanwaltschaft für die Staatsanwältinnen und Staatsanwälte sowie die Jugendanwältinnen und Jugendanwälte;
-c) die Leitende Staatsanwältin oder der Leitende Staatsanwalt bzw. die Leitende
-Jugendanwältin oder der Leitende Jugendanwalt für die Sachbearbeiterinnen
-und Sachbearbeiter mit staatsanwaltlichen oder jugendanwaltlichen Befugnissen, für die Sozialarbeiterinnen und Sozialarbeiter, für die Fachspezialistinnen
-und Fachspezialisten sowie für das Verwaltungspersonal.
 1
 
-21
 22
 23
 24
 25
 26
+27
 
 6
 
@@ -336,7 +334,11 @@ Art. 324 ff. der Schweizerischen Strafprozessordnung vom 5. Oktober 2007 (SR 312
 sGS 143.1
 
 962.1
-Das zuständige Departement kann auf Antrag der Konferenz der Staatsanwaltschaft ausserordentliche Staatsanwältinnen und Staatsanwälte sowie ausserordentliche Jugendanwältinnen und Jugendanwälte ernennen. Die Gestaltung des
+b) die Konferenz der Staatsanwaltschaft für die Staatsanwältinnen und Staatsanwälte sowie die Jugendanwältinnen und Jugendanwälte;
+c) die Leitende Staatsanwältin oder der Leitende Staatsanwalt bzw. die Leitende
+Jugendanwältin oder der Leitende Jugendanwalt für die Sachbearbeiterinnen
+und Sachbearbeiter mit staatsanwaltlichen oder jugendanwaltlichen Befugnissen, für die Sozialarbeiterinnen und Sozialarbeiter, für die Fachspezialis tinnen und Fachspezialisten sowie für das Verwaltungspersonal.
+Das zuständige Departement kann auf Antrag der Konferenz der Staatsanwaltschaft ausserordentliche Staatsanwältinnen und Staatsanwälte sowie ausseror dentliche Jugendanwältinnen und Jugendanwälte ernennen. Die Gestaltung des
 Arbeitsverhältnisses obliegt in diesen Fällen der Konferenz der Staatsanwaltschaft.
 2
 
@@ -345,23 +347,23 @@ Art. 14bis
 e) disziplinarische Verantwortlichkeit
 
 Anstelle der personalrechtlichen Massnahmen nach dem Personalgesetz vom
-25. Januar 201127 gelten für die Erste Staatsanwältin oder den Ersten Staatsanwalt,
+25. Januar 201128 gelten für die Erste Staatsanwältin oder den Ersten Staatsanwalt,
 für die Leitenden Staatsanwältinnen und Leitenden Staatsanwälte sowie für die
-Leitende Jugendanwältin oder den Leitenden Jugendanwalt die Bestimmungen des
-Disziplinargesetzes vom 28. März 1974.28
+Leitende Jugendanwältin oder den Leitenden Jugendanwalt die Bestimmungen
+des Disziplinargesetzes vom 28. März 1974.29
 1
 
-2. Gerichte29
+2. Gerichte30
 Art. 15
 
 (2.2.)
 
-Zwangsmassnahmengericht30
+Zwangsmassnahmengericht31
 
 Als Zwangsmassnahmengericht amten:
 a) regionale Zwangsmassnahmenrichterinnen und -richter für die Anordnung
-und Verlängerung von Untersuchungs- und Sicherheitshaft und die damit im
-Zusammenhang stehenden Anordnungen;
+und Verlängerung von Untersuchungs- und Sicherheitshaft und die damit
+im Zusammenhang stehenden Anordnungen;
 b) für das gesamte Kantonsgebiet zuständige Zwangsmassnahmenrichterinnen
 und -richter für die übrigen Aufgaben, die dem Zwangsmassnahmengericht
 übertragen sind.
@@ -371,23 +373,10 @@ Zwangsmassnahmenrichterinnen und -richter entscheiden einzelrichterlich. Sie
 können Amtshandlungen im ganzen Kanton St.Gallen vornehmen.
 2
 
-Das Kantonsgericht bezeichnet als Zwangsmassnahmenrichterinnen und -richter
-hauptamtliche oder teilamtliche Mitglieder der Kreisgerichte, bestimmt ihren Aufgabenbereich und regelt ihren Einsatz. Zuvor hört es Kreisgerichte und Staatsanwaltschaft an.*
-3
-
-Art. 16
-1
-
-Kreisgericht
-
-Das Kreisgericht ist erstinstanzliches Gericht 31 und Jugendgericht32.
-
-27
 28
 29
 30
 31
-32
 
 sGS 143.1.
 sGS 161.3.
@@ -396,16 +385,26 @@ StPO) und Art. 7 der Schweizerischen Jugendstrafprozessordnung vom 20. März 200
 312.1; abgekürzt JStPO).
 Art. 18 der Schweizerischen Strafprozessordnung vom 5. Oktober 2007 (SR 312.0; abgekürzt
 StPO) sowie Art. 7 Abs. 1 Bst. a und Art. 26 ff. der Schweizerischen Jugendstrafprozessordnung vom 20. März 2009 (SR 312.1; abgekürzt JStPO).
-Art. 19 der Schweizerischen Strafprozessordnung vom 5. Oktober 2007 (SR 312.0; abgekürzt
-StPO).
-Art. 7 Abs. 1 Bst. b der Schweizerischen Jugendstrafprozessordnung vom 20. März 2009 (SR
 
 7
 
 962.1
+Das Kantonsgericht bezeichnet als Zwangsmassnahmenrichterinnen und -richter hauptamtliche oder teilamtliche Mitglieder der Kreisgerichte, bestimmt ihren
+Aufgabenbereich und regelt ihren Einsatz. Zuvor hört es Kreisgerichte und
+Staatsanwaltschaft an.*
+3
+
+Art. 16
+1
+
+Kreisgericht
+
+Das Kreisgericht ist erstinstanzliches Gericht 32 und Jugendgericht33.
+
 Die Einzelrichterin oder der Einzelrichter:
 a) beurteilt strafbare Handlungen, wenn nicht eine Freiheitsstrafe von mehr als
-zwölf Monaten oder eine freiheitsentziehende Massnahme in Betracht kommt;
+zwölf Monaten oder eine freiheitsentziehende Massnahme in Betracht
+kommt;
 b) entscheidet über Einsprachen gegen Strafbefehle;
 c) beurteilt Anklagen im Anschluss an Einsprachen gegen Strafbefehle in Jugendstrafverfahren, die Übertretungen zum Gegenstand haben.
 2
@@ -415,24 +414,48 @@ Art. 17
 
 Anklagekammer
 
-Die Anklagekammer ist Beschwerdeinstanz33.
+Die Anklagekammer ist Beschwerdeinstanz 34.
 
 Sie:
 a) wacht über die Einhaltung des Gesetzes durch die Strafverfolgungsbehörden
-und kann ihnen allgemeine Weisungen erteilen;34
+und kann ihnen allgemeine Weisungen erteilen; 35
 b)* entscheidet über die Ermächtigung zur Eröffnung des Strafverfahrens gegen
-Behördemitglieder oder Mitarbeitende des Kantons und der Gemeinden 35 wegen Verbrechen und Vergehen, die deren Amtsführung betreffen, soweit nicht
-der Kantonsrat zuständig ist.
+Behördemitglieder oder Mitarbeitende des Kantons und der Gemeinden 36
+wegen Verbrechen und Vergehen, die deren Amtsführung betreffen, soweit
+nicht der Kantonsrat zuständig ist.
 2
 
 Art. 18
 1
 
+Das Kantonsgericht ist Berufungsgericht 37
+
+32
+33
+34
+35
+36
+37
+
+8
+
 Kantonsgericht
 
-Das Kantonsgericht ist Berufungsgericht36
+Art. 19 der Schweizerischen Strafprozessordnung vom 5. Oktober 2007 (SR 312.0; abgekürzt
+StPO).
+Art. 7 Abs. 1 Bst. b der Schweizerischen Jugendstrafprozessordnung vom 20. März 2009 (SR
+312.1; abgekürzt JStPO).
+Art. 20 der Schweizerischen Strafprozessordnung vom 5. Oktober 2007 (SR 312.0; abgekürzt
+StPO) und Art. 7 Abs. 1 Bst. c der Schweizerischen Jugendstrafprozessordnung vom 20. März
+2009 (SR 312.1; abgekürzt JStPO)
+Art. 14 Abs. 5 der Schweizerischen Strafprozessordnung vom 5. Oktober 2007 (SR 312.0; abgekürzt StPO).
+Art. 110 Abs. 3 des Schweizerischen Strafgesetzbuches vom 21. Dezember 1937 (SR 311.0; abgekürzt StGB).
+Art. 21 der Schweizerischen Strafprozessordnung vom 5. Oktober 2007 (SR 312.0; abgekürzt
+StPO) und Art. 7 Abs. 1 Bst. d der Schweizerischen Jugendstrafprozessordnung vom 20. März
+2009 (SR 312.1; abgekürzt JStPO).
 
-3. Vollzugsbehörden37
+962.1
+3. Vollzugsbehörden 38
 Art. 19
 
 (2.3.)
@@ -446,38 +469,14 @@ b) unbedingte Freiheitsstrafen;
 c) stationäre therapeutische Massnahmen;
 d) Verwahrungen;
 e) ambulante Behandlungen;
+f) Weisungen.
 1
 
-33
-34
-35
-36
-37
-
-8
-
-312.1; abgekürzt JStPO).
-Art. 20 der Schweizerischen Strafprozessordnung vom 5. Oktober 2007 (SR 312.0; abgekürzt
-StPO) und Art. 7 Abs. 1 Bst. c der Schweizerischen Jugendstrafprozessordnung vom 20. März
-2009 (SR 312.1; abgekürzt JStPO)
-Art. 14 Abs. 5 der Schweizerischen Strafprozessordnung vom 5. Oktober 2007 (SR 312.0; abgekürzt StPO).
-Art. 110 Abs. 3 des Schweizerischen Strafgesetzbuches vom 21. Dezember 1937 (SR 311.0;
-abgekürzt StGB).
-Art. 21 der Schweizerischen Strafprozessordnung vom 5. Oktober 2007 (SR 312.0; abgekürzt
-StPO) und Art. 7 Abs. 1 Bst. d der Schweizerischen Jugendstrafprozessordnung vom 20. März
-2009 (SR 312.1; abgekürzt JStPO).
-Art. 439 Abs. 1 der Schweizerischen Strafprozessordnung vom 5. Oktober 2007 (SR 312.0;
-abgekürzt StPO).
-
-962.1
-f)
 2
-
-Weisungen.
 
 Es übt die Bewährungshilfe aus.
 
-Es erlässt die notwendigen Verfügungen und stellt dem Gericht oder der Staatsanwaltschaft in diesen Fällen im Verfahren betreffend nachträgliche richterliche
+Es erlässt die notwendigen Verfügungen und stellt dem Gericht oder der Staats anwaltschaft in diesen Fällen im Verfahren betreffend nachträgliche richterliche
 Entscheide Antrag.
 3
 
@@ -490,42 +489,41 @@ Das Migrationsamt vollzieht die Landesverweisungen. Es erlässt die dafür notwe
 
 Art. 20
 
-b) Staatsanwaltschaf
+b) Staatsanwaltschaft
 
-Die Staatsanwaltschaft vollzieht die übrigen Entscheide und stellt dem Gericht im
-Verfahren betreffend nachträgliche richterliche Entscheide Antrag, wenn sie nicht
-selbst zum Entscheid befugt ist. Insbesondere:
+Die Staatsanwaltschaft vollzieht die übrigen Entscheide und stellt dem Gericht
+im Verfahren betreffend nachträgliche richterliche Entscheide Antrag, wenn sie
+nicht selbst zum Entscheid befugt ist. Insbesondere:
 a) zieht sie die Geldstrafen, Bussen und Kosten ein;
-b) entscheidet sie bei Forderungen aus Verfahrenskosten über deren Stundung 38,
-Verrechnung39, Abschreibung bei offensichtlicher Uneinbringlichkeit und teilweisen Erlass im Rahmen von Schuldenregulierungen;
+b) entscheidet sie bei Forderungen aus Verfahrenskosten über deren Stun dung39, Verrechnung 40, Abschreibung bei offensichtlicher Uneinbringlichkeit
+und teilweisen Erlass im Rahmen von Schuldenregulierungen;
 c) vollzieht sie die anderen Massnahmen, ausgenommen das Fahrverbot;
 d) verwertet oder vernichtet sie eingezogene oder beschlagnahmte Gegenstände
 und Vermögenswerte.
-1
-
-Art. 21
-
-Jugendstrafrecht
-
-Die Jugendanwältin oder der Jugendanwalt vollzieht die Urteile gegen Jugendliche40, erlässt die notwendigen Verfügungen und stellt dem Gericht im Verfahren
-betreffend nachträgliche richterliche Entscheide Antrag, wenn sie oder er nicht
-selbst zum Entscheid befugt ist.
 1
 
 38
 39
 40
 
+Art. 439 Abs. 1 der Schweizerischen Strafprozessordnung vom 5. Oktober 2007 (SR 312.0; abgekürzt StPO).
 Art. 425 der Schweizerischen Strafprozessordnung vom 5. Oktober 2007 (SR 312.0; abgekürzt
 StPO).
-Art. 442 Abs. 4 der Schweizerischen Strafprozessordnung vom 5. Oktober 2007 (SR 312.0;
-abgekürzt StPO).
-Art. 42 der Schweizerischen Jugendstrafprozessordnung vom 20. März 2009 (SR 312.1; abgekürzt JStPO).
+Art. 442 Abs. 4 der Schweizerischen Strafprozessordnung vom 5. Oktober 2007 (SR 312.0; abgekürzt StPO).
 
 9
 
 962.1
-4. Aufsichtsbehörden41
+Art. 21
+
+Jugendstrafrecht
+
+Die Jugendanwältin oder der Jugendanwalt vollzieht die Urteile gegen Jugendliche41, erlässt die notwendigen Verfügungen und stellt dem Gericht im Verfahren
+betreffend nachträgliche richterliche Entscheide Antrag, wenn sie oder er nicht
+selbst zum Entscheid befugt ist.
+1
+
+4. Aufsichtsbehörden 42
 Art. 22
 
 (2.4.)
@@ -546,7 +544,7 @@ Der Kantonsrat übt die Oberaufsicht über die Strafrechtspflege aus.
 Er entscheidet über die Ermächtigung zur Eröffnung des Strafverfahrens gegen
 die Mitglieder der Regierung, des Kantons- und des Verwaltungsgerichtes sowie
 der Anklagekammer wegen Verbrechen und Vergehen, die deren Amtsführung
-betreffen42.*
+betreffen43.*
 2
 
 III. Verfahrensregeln
@@ -559,9 +557,25 @@ Sachliche Zuständigkeit und Gerichtsstand
 Die örtlich zuständige Leitende Staatsanwältin oder der Leitende Staatsanwalt
 bzw. die Leitende Jugendanwältin oder der Leitende Jugendanwalt vertritt den
 Kanton St.Gallen bei der Festlegung der sachlichen Zuständigkeit gegenüber den
-Bundesbehörden43 und regelt den interkantonalen Gerichtsstand44.
+Bundesbehörden44 und regelt den interkantonalen Gerichtsstand 45.
 1
 
+41
+42
+43
+44
+45
+
+10
+
+Art. 42 der Schweizerischen Jugendstrafprozessordnung vom 20. März 2009 (SR 312.1; abgekürzt JStPO).
+Art. 14 Abs. 5 der Schweizerischen Strafprozessordnung vom 5. Oktober 2007 (SR 312.0; abgekürzt StPO).
+Vgl. Art. 7 Abs. 2 der Schweizerischen Strafprozessordnung vom 5. Oktober 2007 (SR 312.0;
+abgekürzt StPO).
+Art. 22 ff. der Schweizerischen Strafprozessordnung vom 5. Oktober 2007 (SR 312.0; abgekürzt StPO).
+Art. 39 ff. der Schweizerischen Strafprozessordnung vom 5. Oktober 2007 (SR 312.0; abgekürzt StPO).
+
+962.1
 Art. 25
 1
 
@@ -578,20 +592,6 @@ Die st.gallischen Behörden können Rechtshilfe in Strafsachen des kantonalen
 Rechts gewähren.
 1
 
-41
-42
-43
-44
-
-10
-
-Art. 14 Abs. 5 der Schweizerischen Strafprozessordnung vom 5. Oktober 2007 (SR 312.0; abgekürzt StPO).
-Vgl. Art. 7 Abs. 2 der Schweizerischen Strafprozessordnung vom 5. Oktober 2007 (SR 312.0;
-abgekürzt StPO).
-Art. 22 ff. der Schweizerischen Strafprozessordnung vom 5. Oktober 2007 (SR 312.0; abgekürzt StPO).
-Art. 39 ff. der Schweizerischen Strafprozessordnung vom 5. Oktober 2007 (SR 312.0; abgekürzt StPO).
-
-962.1
 Sie können Übertretungen ausserkantonalen Rechts verfolgen und beurteilen,
 wenn sie auch nach st.gallischem Recht mit Strafe bedroht sind und der andere
 Kanton das Strafverfahren abgetreten hat. Anwendbar ist das mildere Recht.
@@ -601,8 +601,8 @@ Art. 27
 
 c) Durchführung
 
-Soweit das Bundesrecht nichts anderes vorsieht, behandelt Rechtshilfegesuche die
-Behörde, die zur Durchführung der anbegehrten Amtshandlung zuständig ist.
+Soweit das Bundesrecht nichts anderes vorsieht, behandelt Rechtshilfegesuche
+die Behörde, die zur Durchführung der anbegehrten Amtshandlung zuständig ist.
 1
 
 Art. 28
@@ -610,54 +610,52 @@ Art. 28
 d) Strafübernahme
 
 Die Staatsanwaltschaft entscheidet über das Gesuch eines ausländischen Staates
-um Übernahme der Strafverfolgung oder nimmt Stellung dazu. Sie stellt das Gesuch um Übernahme des Verfahrens an die Staatsanwaltschaft des Bundes 45 und
-tritt die Strafverfolgung an einen ausländischen Staat ab oder stellt ein entsprechendes Gesuch.
+um Übernahme der Strafverfolgung oder nimmt Stellung dazu. Sie stellt das Gesuch um Übernahme des Verfahrens an die Staatsanwaltschaft des Bundes 46 und
+tritt die Strafverfolgung an einen ausländischen Staat ab oder stellt ein entspre chendes Gesuch.
 1
 
-Das zuständige Departement nimmt zum Gesuch eines ausländischen Staates um
-Übernahme der Strafvollstreckung Stellung. Es stellt das Gesuch um Übertragung
-der Strafvollstreckung an einen ausländischen Staat.
+Das zuständige Departement nimmt zum Gesuch eines ausländischen Staates
+um Übernahme der Strafvollstreckung Stellung. Es stellt das Gesuch um Übertragung der Strafvollstreckung an einen ausländischen Staat.
 2
 
 Die Anklagekammer entscheidet über die Vollstreckbarerklärung ausländischer
-Strafurteile. Ihr Entscheid kann innert vierzehn Tagen an das Kantonsgericht weitergezogen werden.
+Strafurteile. Ihr Entscheid kann innert vierzehn Tagen an das Kantonsgericht
+weitergezogen werden.
 3
 
 Art. 29
 
-Verfahrenssprache46
+Verfahrenssprache47
 
 Die Verfahrensbeteiligten und mitwirkende Dritte bedienen sich der deutschen
 Sprache.
 1
 
-Ist ihnen eine andere Sprache verständlich, kann die Verfahrensleitung ihre Verwendung zulassen.
+Ist ihnen eine andere Sprache verständlich, kann die Verfahrensleitung ihre
+Verwendung zulassen.
 2
 
-Art. 30
-
-Ansprüche nach Opferhilfegesetz
-a) Beratungsstellen
-
-Die Regierung regelt die Organisation der Beratungsstellen nach dem eidgenössischen Opferhilfegesetz vom 23. März 200747 durch Verordnung.
-1
-
-Sie kann private Einrichtungen als Beratungsstellen bestimmen und mit anderen
-Kantonen gemeinsame Beratungsstellen betreiben.
-2
-
-45
 46
 47
 
 Art. 24 Abs. 2 Bst. b der Schweizerischen Strafprozessordnung vom 5. Oktober 2007 (SR
 312.0; abgekürzt StPO).
 Vgl. Art. 58 GerG, sGS 941.1.
-BG über die Hilfe an Opfer von Straftaten vom 23. März 2007 (SR 312.5; abgekürzt OHG).
 
 11
 
 962.1
+Art. 30
+
+Ansprüche nach Opferhilfegesetz
+a) Beratungsstellen
+
+Die Regierung regelt die Organisation der Beratungsstellen nach dem eidgenössischen Opferhilfegesetz vom 23. März 200748 durch Verordnung.
+1
+
+Sie kann private Einrichtungen als Beratungsstellen bestimmen und mit anderen Kantonen gemeinsame Beratungsstellen betreiben.
+2
+
 Art. 31
 
 b) Entschädigung und Genugtuung
@@ -678,25 +676,35 @@ beim Versicherungsgericht angefochten werden.
 
 Art. 33
 
-Mitteilung an andere Behörden48 und an Privatpersonen
+Mitteilung an andere Behörden 49 und an Privatpersonen
 
-Die Strafbehörden informieren andere Behörden über ihre Strafverfahren, soweit
-diese zur Erfüllung ihrer gesetzlichen Aufgaben auf die Information angewiesen
-sind und das öffentliche Interesse an der Information gegenüber den Persönlichkeitsrechten der Parteien überwiegt. Vorbehalten bleiben Mitteilungsrechte und
--pflichten aufgrund anderer Gesetze.
+Die Strafbehörden informieren andere Behörden über ihre Strafverfahren, soweit diese zur Erfüllung ihrer gesetzlichen Aufgaben auf die Information ange wiesen sind und das öffentliche Interesse an der Information gegenüber den Persönlichkeitsrechten der Parteien überwiegt. Vorbehalten bleiben Mitteilungsrechte und -pflichten aufgrund anderer Gesetze.
 1
 
-Betreffen Anzeigen und Klagen Bereiche, in denen der Staat oder eine Gemeinde
-Aufsichtsfunktionen wahrnimmt und erscheinen nichtstrafrechtliche Massnahmen
-als notwendig, namentlich zur Sicherstellung eines geordneten Schulbetriebs, machen dem zuständigen Departement, dem Gemeindepräsidium oder dem Schulratspräsidium Mitteilung:
-a) die Staatsanwaltschaft von der Eröffnung eines Strafverfahrens und dessen Erledigung;
+Betreffen Anzeigen und Klagen Bereiche, in denen der Staat oder eine
+Gemeinde Aufsichtsfunktionen wahrnimmt und erscheinen nichtstrafrechtliche
+Massnahmen als notwendig, namentlich zur Sicherstellung eines geordneten
+Schulbetriebs, machen dem zuständigen Departement, dem Gemeindepräsidium
+oder dem Schulratspräsidium Mitteilung:
+a) die Staatsanwaltschaft von der Eröffnung eines Strafverfahrens und dessen
+Erledigung;
 b)* die Polizei bei Ahndung einer Übertretung mit Ordnungsbusse.
 2
 
-Die Regierung regelt durch Verordnung, für welche Bereiche die Mitteilungspflicht gilt.
+Die Regierung regelt durch Verordnung, für welche Bereiche die Mitteilungs pflicht gilt.
 3
 
-Die Strafbehörden können Privatpersonen über Strafverfahren informieren, soweit diese ein schützenswertes Interesse haben und das Interesse an der Information gegenüber den Persönlichkeitsrechten der betroffenen Personen eindeutig überwiegt.*
+48
+49
+
+12
+
+BG über die Hilfe an Opfer von Straftaten vom 23. März 2007 (SR 312.5; abgekürzt OHG).
+Art. 75 der Schweizerischen Strafprozessordnung vom 5. Oktober 2007 (SR 312.0; abgekürzt
+StPO).
+
+962.1
+Die Strafbehörden können Privatpersonen über Strafverfahren informieren, soweit diese ein schützenswertes Interesse haben und das Interesse an der In formation gegenüber den Persönlichkeitsrechten der betroffenen Personen eindeutig überwiegt.*
 4
 
 Art. 33a*
@@ -704,23 +712,13 @@ Art. 33a*
 Verwendung von Identifikationsnummern
 
 Die Behörden der Strafrechtspflege können bei der Erfüllung ihrer gesetzlichen
-Aufgaben die Sozialversicherungs- und die Unternehmens-Identifikationsnummer
-zur Identifikation von natürlichen Personen und Unternehmen systematisch verwenden49.
+Aufgaben die Sozialversicherungs- und die Unternehmens-Identifikationsnummer zur Identifikation von natürlichen Personen und Unternehmen systematisch
+verwenden 50.
 1
 
-48
-49
-
-12
-
-Art. 75 der Schweizerischen Strafprozessordnung vom 5. Oktober 2007 (SR 312.0; abgekürzt
-StPO).
-Vgl. Art. 50e Abs. 3 des Bundesgesetzes über die Alters- und Hinterlassenenversicherung
-
-962.1
 Art. 34
 
-Akten50
+Akten51
 a) Aufbewahrung
 
 1
@@ -736,7 +734,7 @@ Art. 35
 b) Verfügung über Strafakten nach Abschluss des Verfahrens
 
 Über die Herausgabe von Strafakten und die Erteilung von Auskünften nach
-rechtskräftigem Abschluss des Strafverfahrens entscheidet die Leitende Staatsanwältin oder der Leitende Staatsanwalt bzw. die Leitende Jugendanwältin oder der
+rechtskräftigem Abschluss des Strafverfahrens entscheidet die Leitende Staatsan wältin oder der Leitende Staatsanwalt bzw. die Leitende Jugendanwältin oder der
 Leitende Jugendanwalt.*
 1
 
@@ -748,32 +746,36 @@ c) an schweizerische Vollzugsbehörden, wenn diese für die Begutachtung einer
 verurteilten Person durch eine sachverständige Person oder für die Beurteilung der Gefährlichkeit benötigt werden;
 d) an schweizerische Behörden, denen ein gesetzlicher Einsichts- oder Auskunftsanspruch zusteht, wenn sie für die Aufgabenerfüllung von Bedeutung
 sein können;
-e) an schweizerische Behörden, wenn sie für die Bearbeitung hängiger Ziviloder Verwaltungsverfahren von Bedeutung sein können und keine überwiegenden öffentlichen oder privaten Interessen entgegenstehen;
-f) an in der Schweiz domizilierte Versicherungsgesellschaften, wenn sie zur Abklärung von Versicherungsansprüchen, die sich gegen die beschuldigte Person
-richten und aus der strafbaren Handlung ableiten, von Bedeutung sein können;
-g) an andere Gesuchsteller, wenn ein schützenswertes Interesse glaubhaft gemacht wird und der Einsichtnahme keine überwiegenden öffentlichen oder
-privaten Interessen entgegenstehen.
+e) an schweizerische Behörden, wenn sie für die Bearbeitung hängiger Ziviloder Verwaltungsverfahren von Bedeutung sein können und keine überwie genden öffentlichen oder privaten Interessen entgegenstehen;
 2
 
-3
-
-Die Anklagekammer regelt die Einzelheiten.*
-
 50
+51
 
-vom 20. Dezember 1946 (SR 831.10); Bundesgesetz über die Unternehmens-Identifikationsnummer vom 18. Juni 2010 (SR 431.03).
+Vgl. Art. 50e Abs. 3 des Bundesgesetzes über die Alters- und Hinterlassenenversicherung vom
+20. Dezember 1946 (SR 831.10); Bundesgesetz über die Unternehmens-Identifikationsnummer vom 18. Juni 2010 (SR 431.03).
 Art. 100 ff. der Schweizerischen Strafprozessordnung vom 5. Oktober 2007 (SR 312.0; abgekürzt StPO).
 
 13
 
 962.1
+f)
+
+an in der Schweiz domizilierte Versicherungsgesellschaften, wenn sie zur Abklärung von Versicherungsansprüchen, die sich gegen die beschuldigte Person richten und aus der strafbaren Handlung ableiten, von Bedeutung sein
+können;
+g) an andere Gesuchsteller, wenn ein schützenswertes Interesse glaubhaft gemacht wird und der Einsichtnahme keine überwiegenden öffentlichen oder
+privaten Interessen entgegenstehen.
+3
+
+Die Anklagekammer regelt die Einzelheiten.*
+
 Art. 36
 
 c) Ablieferung
 
-Staatsanwaltschaft und Vollzugsbehörde liefern die Akten dem Staatsarchiv nach
-Ablauf der Verfolgungs- bzw. der Vollstreckungsverjährung ab, wenn sie diese
-nicht mehr benötigen.
+Staatsanwaltschaft und Vollzugsbehörde liefern die Akten dem Staatsarchiv
+nach Ablauf der Verfolgungs- bzw. der Vollstreckungsverjährung ab, wenn sie
+diese nicht mehr benötigen.
 1
 
 Das Staatsarchiv kann angewiesen werden, Akten während einer bestimmten
@@ -784,53 +786,51 @@ Art. 37
 
 Amtsgeheimnis
 
-Behördemitglieder sowie Mitarbeitende des Kantons und der Gemeinden 51 bedürfen für die Herausgabe amtlicher Akten und für die Erteilung von Auskünften
-über Tatsachen, die dem Amtsgeheimnis unterstehen 52, der Zustimmung der vorgesetzten Behörde, wenn sich die Untersuchung nicht gegen sie selbst richtet. Vorbehalten bleiben abweichende gesetzliche Bestimmungen.
+Behördemitglieder sowie Mitarbeitende des Kantons und der Gemeinden 52 bedürfen für die Herausgabe amtlicher Akten und für die Erteilung von Auskünften
+über Tatsachen, die dem Amtsgeheimnis unterstehen 53, der Zustimmung der vorgesetzten Behörde, wenn sich die Untersuchung nicht gegen sie selbst richtet.
+Vorbehalten bleiben abweichende gesetzliche Bestimmungen.
 1
 
 Art. 38
 
-Rechte der Verwaltung53
+Rechte der Verwaltung54
 
-Dem zuständigen Departement werden bei Widerhandlungen gegen Bestimmungen des Tier- und Umweltschutzes, der Waldgesetzgebung sowie in Jagd- und Fischereiangelegenheiten Parteirechte eingeräumt.
+Dem zuständigen Departement werden bei Widerhandlungen gegen Bestimmungen des Tier- und Umweltschutzes, der Waldgesetzgebung sowie in Jagdund Fischereiangelegenheiten Parteirechte eingeräumt.
 1
 
 Bei Vernachlässigung von Unterhaltspflichten können neben der geschädigten
-Person die Erwachsenenschutz- und Sozialbehörde Strafantrag einreichen und die
-Rechte der Privatklägerschaft ausüben.
+Person die Erwachsenenschutz- und Sozialbehörde Strafantrag einreichen und
+die Rechte der Privatklägerschaft ausüben.
 2
 
-Art. 39
-
-Zeugeneinvernahmen durch die Polizei54
-
-Die Einvernahme von Zeugen wird im Untersuchungsverfahren von der Staatsanwaltschaft durchgeführt.
-1
-
-Die Staatsanwaltschaft kann im Einzelfall Mitarbeitende der Fachdienste der Kriminalpolizei und weitere von der Kommandantin oder dem Kommandanten der
-Kantonspolizei bezeichnete Mitarbeitende mit der Einvernahme von Zeugen beauftragen.
-2
-
-51
 52
 53
 54
 
 14
 
-Art. 110 Abs. 3 des Schweizerischen Strafgesetzbuches vom 21. Dezember 1937 (SR 311.0;
-abgekürzt StGB).
+Art. 110 Abs. 3 des Schweizerischen Strafgesetzbuches vom 21. Dezember 1937 (SR 311.0; abgekürzt StGB).
 Art. 170 und Art. 265 Abs. 2 Bst. b der Schweizerischen Strafprozessordnung vom 5. Oktober
 2007 (SR 312.0; abgekürzt StPO).
-Art. 104 Abs. 2 der Schweizerischen Strafprozessordnung vom 5. Oktober 2007 (SR 312.0;
-abgekürzt StPO).
-Art. 142 Abs. 2 der Schweizerischen Strafprozessordnung vom 5. Oktober 2007 (SR 312.0;
-abgekürzt StPO).
+Art. 104 Abs. 2 der Schweizerischen Strafprozessordnung vom 5. Oktober 2007 (SR 312.0; abgekürzt StPO).
 
 962.1
+Art. 39
+
+Zeugeneinvernahmen durch die Polizei 55
+
+Die Einvernahme von Zeugen wird im Untersuchungsverfahren von der Staatsanwaltschaft durchgeführt.
+1
+
+Die Staatsanwaltschaft kann im Einzelfall Mitarbeitende der Fachdienste der
+Kriminalpolizei und weitere von der Kommandantin oder dem Kommandanten
+der Kantonspolizei bezeichnete Mitarbeitende mit der Einvernahme von Zeugen
+beauftragen.
+2
+
 Art. 40
 
-Amtliche Sachverständige55
+Amtliche Sachverständige 56
 
 Amtliche Sachverständige sind die Fachpersonen:
 a) des Instituts für Rechtsmedizin am Kantonsspital St.Gallen für die Bereiche
@@ -843,7 +843,7 @@ Strassenverkehr.
 
 Art. 41
 
-Belohnung56
+Belohnung57
 
 Das zuständige Departement kann auf Antrag der Staatsanwaltschaft für die erfolgreiche Mitwirkung bei der Aufklärung einer strafbaren Handlung, namentlich
 bei der Fahndung nach einer tatverdächtigen Person, eine Belohnung aussetzen,
@@ -852,47 +852,45 @@ wenn es die Schwere oder die Umstände der Tat rechtfertigen.
 
 Art. 42
 
-Vorläufige Festnahme bei Übertretungen57
+Vorläufige Festnahme bei Übertretungen58
 
 Das Kommando der Kantonspolizei bestimmt die Kadermitglieder, die das Festhalten von vorläufig festgenommenen Personen für länger als drei Stunden anordnen können.
 1
-
-Art. 43
-
-Vollzug der Untersuchungshaf58
-
-Die Regierung erlässt die näheren Vorschriften zum Vollzug der Untersuchungshaft, insbesondere über die Stellung der inhaftierten Person, ihre Unterbringung
-und Betreuung, den Verkehr mit der Aussenwelt, die Aufsicht über die Vollzugseinrichtungen, die Beschwerdemöglichkeiten sowie die Sicherungs- und Disziplinarmassnahmen.
-1
-
-Art. 62 Abs. 2 dieses Erlasses wird auf Personen in Untersuchungs- und Sicherheitshaft sachgemäss angewendet.
-2
 
 55
 56
 57
 58
 
-Art. 183 Abs. 2 der Schweizerischen Strafprozessordnung vom 5. Oktober 2007 (SR 312.0;
-abgekürzt StPO).
-Art. 211 Abs. 2 der Schweizerischen Strafprozessordnung vom 5. Oktober 2007 (SR 312.0;
-abgekürzt StPO).
-Art. 219 Abs. 5 der Schweizerischen Strafprozessordnung vom 5. Oktober 2007 (SR 312.0;
-abgekürzt StPO).
-Art. 235 Abs. 5 der Schweizerischen Strafprozessordnung vom 5. Oktober 2007 (SR 312.0;
-abgekürzt StPO).
+Art. 142 Abs. 2 der Schweizerischen Strafprozessordnung vom 5. Oktober 2007 (SR 312.0; abgekürzt StPO).
+Art. 183 Abs. 2 der Schweizerischen Strafprozessordnung vom 5. Oktober 2007 (SR 312.0; abgekürzt StPO).
+Art. 211 Abs. 2 der Schweizerischen Strafprozessordnung vom 5. Oktober 2007 (SR 312.0; abgekürzt StPO).
+Art. 219 Abs. 5 der Schweizerischen Strafprozessordnung vom 5. Oktober 2007 (SR 312.0; abgekürzt StPO).
 
 15
 
 962.1
-Art. 44
+Art. 43
 
-Vorzeitiger Massnahmenvollzug59
+Vollzug der Untersuchungshaft 59
 
-Die Anordnung des vorzeitigen Massnahmenvollzugs setzt voraus, dass eine geeignete Vollzugseinrichtung zur Verfügung steht 60
+Die Regierung erlässt die näheren Vorschriften zum Vollzug der Untersuchungshaft, insbesondere über die Stellung der inhaftierten Person, ihre Unterbringung und Betreuung, den Verkehr mit der Aussenwelt, die Aufsicht über die
+Vollzugseinrichtungen, die Beschwerdemöglichkeiten sowie die Sicherungs- und
+Disziplinarmassnahmen.
 1
 
-Die Verfahrensleitung kann dazu bei der Vollzugsbehörde einen Amtsbericht einholen.
+Art. 62 Abs. 2 dieses Erlasses wird auf Personen in Untersuchungs- und Sicherheitshaft sachgemäss angewendet.
+2
+
+Art. 44
+
+Vorzeitiger Massnahmenvollzug 60
+
+Die Anordnung des vorzeitigen Massnahmenvollzugs setzt voraus, dass eine geeignete Vollzugseinrichtung zur Verfügung steht61
+1
+
+Die Verfahrensleitung kann dazu bei der Vollzugsbehörde einen Amtsbericht
+einholen.
 2
 
 Art. 45*
@@ -901,11 +899,11 @@ Art. 45*
 
 Art. 46
 
-Aussergewöhnliche Todesfälle61
+Aussergewöhnliche Todesfälle62
 
 Wer beim Tod einer unbekannten Person zugegen ist, eine Leiche findet, vom
 Tod einer unbekannten Person oder von einem Todesfall mit aussergewöhnlicher
-Ursache Kenntnis erhält, erstattet der Polizei oder der Staatsanwaltschaft unverzüglich Anzeige.
+Ursache Kenntnis erhält, erstattet der Polizei oder der Staatsanwaltschaft unver züglich Anzeige.
 1
 
 Stellt eine Ärztin oder ein Arzt bei der Leichenschau fest, dass eine ausserge wöhnliche Todesursache vorliegt oder dass beim Tod eine Einwirkung Dritter
@@ -914,22 +912,20 @@ nicht ausgeschlossen werden kann, wird unverzüglich die Staatsanwaltschaft bena
 
 Aussergewöhnlich im Sinn dieses Erlasses ist insbesondere jeder Todesfall:
 a) der plötzlich und unerwartet erfolgte;
-b) bei dem Fremdeinwirkung oder Gewaltanwendung nicht ausgeschlossen werden kann;
+b) bei dem Fremdeinwirkung oder Gewaltanwendung nicht ausgeschlossen
+werden kann;
 c) mit besonderer Vorgeschichte, in besonderer Situation oder mit besonderen
 Befunden an der Leiche.
 3
 
-Die Polizei nimmt im Auftrag der Staatsanwaltschaft unter Beizug der Amtsärztin
-oder des Amtsarztes eine amtliche Untersuchung des Leichnams vor und erstattet
-der Auftraggeberin Bericht.
-4
-
 59
 60
 61
+62
 
 16
 
+Art. 235 Abs. 5 der Schweizerischen Strafprozessordnung vom 5. Oktober 2007 (SR 312.0; abgekürzt StPO).
 Art. 236 der Schweizerischen Strafprozessordnung vom 5. Oktober 2007 (SR 312.0; abgekürzt
 StPO).
 Vgl. Art. 56 Abs. 5 des Schweizerischen Strafgesetzbuches vom 21. Dezember 1937 (SR 311.0;
@@ -938,12 +934,15 @@ Art. 253 der Schweizerischen Strafprozessordnung vom 5. Oktober 2007 (SR 312.0; 
 StPO).
 
 962.1
+Die Polizei nimmt im Auftrag der Staatsanwaltschaft unter Beizug der Amtsärz tin oder des Amtsarztes eine amtliche Untersuchung des Leichnams vor und er stattet der Auftraggeberin Bericht.
+4
+
 Art. 47
 
-Anzeigerecht62
+Anzeigerecht63
 
-Behörden und Mitarbeitende des Kantons und der Gemeinden 63 sind berechtigt,
-Anzeige zu erstatten, wenn sie Kenntnis von einer von Amtes wegen zu verfolgenden strafbaren Handlung erhalten.
+Behörden und Mitarbeitende des Kantons und der Gemeinden 64 sind berechtigt,
+Anzeige zu erstatten, wenn sie Kenntnis von einer von Amtes wegen zu verfol genden strafbaren Handlung erhalten.
 1
 
 Ärzte, Zahnärzte, Apotheker und Hebammen sind ohne Rücksicht auf die Bindung an das Berufsgeheimnis berechtigt, der Polizei oder der Staatsanwaltschaft
@@ -957,21 +956,18 @@ Vorbehalten bleiben Mitteilungspflichten aufgrund anderer Gesetze.
 
 Art. 48
 
-Anzeigepflicht64
+Anzeigepflicht65
 
-Behörden und Mitarbeitende des Kantons und der Gemeinden 65 sind zur Anzeige
-verpflichtet, wenn sie von einer strafbaren Handlung Kenntnis erhalten, die als
-vorsätzliche Tötung66, Mord67, Totschlag68, schwere Körperverletzung69, Raub70,
-Freiheitsberaubung oder Entführung unter erschwerenden Umständen 71, Geiselnahme72, sexuelle Handlungen mit Kindern 73, sexuelle Nötigung74, Vergewaltigung75 oder Schändung76 beurteilt werden könnte.
+Behörden und Mitarbeitende des Kantons und der Gemeinden 66 sind zur Anzeige verpflichtet, wenn sie von einer strafbaren Handlung Kenntnis erhalten, die
+als vorsätzliche Tötung 67, Mord68, Totschlag 69, schwere Körperverletzung 70,
+Raub71, Freiheitsberaubung oder Entführung unter erschwerenden Umständen 72,
+Geiselnahme 73, sexuelle Handlungen mit Kindern 74, sexuelle Nötigung 75, Vergewaltigung 76 oder Schändung 77 beurteilt werden könnte.
 1
 
 Von der Anzeigepflicht ist befreit:
-a) wer die Aussage oder das Zeugnis verweigern könnte77;
-b) das zuständige Departement bei Entschädigungs- und Genugtuungsbegehren
-nach dem eidgenössischen Opferhilfegesetz vom 23. März 200778.
+a) wer die Aussage oder das Zeugnis verweigern könnte 78;
 2
 
-62
 63
 64
 65
@@ -991,11 +987,9 @@ nach dem eidgenössischen Opferhilfegesetz vom 23. März 200778.
 
 Art. 301 und Art. 302 Abs. 2 der Schweizerischen Strafprozessordnung vom 5. Oktober 2007
 (SR 312.0; abgekürzt StPO).
-Art. 110 Abs. 3 des Schweizerischen Strafgesetzbuches vom 21. Dezember 1937 (SR 311.0;
-abgekürzt StGB).
+Art. 110 Abs. 3 des Schweizerischen Strafgesetzbuches vom 21. Dezember 1937 (SR 311.0; abgekürzt StGB).
 Art. 302 Abs. 2 StPO, SR 312.0.
-Art. 110 Abs. 3 des Schweizerischen Strafgesetzbuches vom 21. Dezember 1937 (SR 311.0;
-abgekürzt StGB).
+Art. 110 Abs. 3 des Schweizerischen Strafgesetzbuches vom 21. Dezember 1937 (SR 311.0; abgekürzt StGB).
 Art. 111 StGB, SR 311.0.
 Art. 112 StGB, SR 311.0.
 Art. 113 StGB, SR 311.0.
@@ -1008,24 +1002,26 @@ Art. 189 StGB, SR 311.0.
 Art. 190 StGB, SR 311.0.
 Art. 191 StGB, SR 311.0.
 Art. 113 Abs. 1, Art. 168, Art. 169, Art. 171 und Art. 180 Abs. 1 der Schweizerischen Strafprozessordnung vom 5. Oktober 2007 (SR 312.0; abgekürzt StPO).
-BG über die Hilfe an Opfer von Straftaten vom 23. März 2007 (SR 312.5; abgekürzt OHG).
 
 17
 
 962.1
+b) das zuständige Departement bei Entschädigungs- und Genugtuungsbegehren
+nach dem eidgenössischen Opferhilfegesetz vom 23. März 200779.
 Art. 49
 
-Übertretungsstrafverfahren79
+Übertretungsstrafverfahren 80
 
-Polizei- und Kontrollorgane von Kanton und Gemeinden können bei bestimmten
-Übertretungen die Busse auf der Stelle erheben, wenn der Fall in tatsächlicher und
-rechtlicher Hinsicht klar ist, keine höhere Busse in Betracht kommt und die fehlbare Person einverstanden ist. Die Regierung regelt durch Verordnung, für welche
-Übertretungen die Busse auf der Stelle erhoben werden kann.
+Polizei- und Kontrollorgane von Kanton und Gemeinden können bei bestimmten Übertretungen die Busse auf der Stelle erheben, wenn der Fall in tatsächlicher
+und rechtlicher Hinsicht klar ist, keine höhere Busse in Betracht kommt und die
+fehlbare Person einverstanden ist. Die Regierung regelt durch Verordnung, für
+welche Übertretungen die Busse auf der Stelle erhoben werden kann.
 1
 
-Mit der Bezahlung wird die Busse rechtskräftig. Vorbehalten bleibt Art. 11 Abs. 2
-des eidgenössischen Ordnungsbussengesetzes vom 24. Juni 197080 Bussen, die von
-Polizei- oder Kontrollorganen der Gemeinde erhoben werden, fallen der Gemeindekasse zu.
+Mit der Bezahlung wird die Busse rechtskräftig. Vorbehalten bleibt
+Art. 11 Abs. 2 des eidgenössischen Ordnungsbussengesetzes vom 24. Juni 197081
+Bussen, die von Polizei- oder Kontrollorganen der Gemeinde erhoben werden,
+fallen der Gemeindekasse zu.
 2
 
 Wird die Busse innert dreissig Tagen nicht bezahlt, erstatten die Polizei- oder
@@ -1034,7 +1030,7 @@ Kontrollorgane der Staatsanwaltschaft Anzeige.
 
 Art. 50
 
-Nachträgliche richterliche Entscheide81
+Nachträgliche richterliche Entscheide82
 a) Einleitung
 
 Das Verfahren wird eingeleitet:
@@ -1042,22 +1038,11 @@ a) vom zuständigen Departement bei nachträglichen Anordnungen im Zusammenhang 
 1.* …
 2. der Rückversetzung in den Straf- oder Massnahmenvollzug nach
 Art. 95 Abs. 5 des Schweizerischen Strafgesetzbuches vom 21. Dezember
-193782;
+193783;
 3. dem Vollzug von therapeutischen Massnahmen;
 4. dem Vollzug der Verwahrung;
 b) von der Staatsanwaltschaft in den übrigen Fällen.
 1
-
-In dringenden Fällen nach Bst. a dieser Bestimmung kann das zuständige Departement die verurteilte Person in Sicherheitshaft setzen, wenn Fluchtgefahr besteht
-oder Wiederholungs- bzw. Ausführungsgefahr droht. Es unterbreitet den Fall innert 48 Stunden dem Zwangsmassnahmengericht. Das weitere Verfahren richtet
-sich sachgemäss nach Art. 229 Abs. 3 der Schweizerischen Strafprozessordnung
-vom 5. Oktober 200783.*
-2
-
-Die Behörde, die das Verfahren einleitet, nimmt Erhebungen über die Tatsachen
-vor, die für die nachträgliche richterliche Anordnung von Bedeutung sein können.
-Im Gerichtsverfahren übt die Staatsanwaltschaft die Rechte einer Partei aus.
-3
 
 79
 80
@@ -1067,14 +1052,23 @@ Im Gerichtsverfahren übt die Staatsanwaltschaft die Rechte einer Partei aus.
 
 18
 
+BG über die Hilfe an Opfer von Straftaten vom 23. März 2007 (SR 312.5; abgekürzt OHG).
 Art. 357 der Schweizerischen Strafprozessordnung vom 5. Oktober 2007 (SR 312.0; abgekürzt
 StPO).
 Eidgenössisches Ordnungsbussengesetz vom 24. Juni 1970 (SR 741.03; abgekürzt OBG).
 Art. 363 ff. der Schweizerischen Strafprozessordnung vom 5. Oktober 2007 (SR 312.0; abgekürzt StPO).
 Schweizerisches Strafgesetzbuch vom 21. Dezember 1937 (SR 311.0; abgekürzt StGB).
-Schweizerische Strafprozessordnung vom 5. Oktober 2007 (SR 312.0; abgekürzt StPO).
 
 962.1
+In dringenden Fällen nach Bst. a dieser Bestimmung kann das zuständige Departement die verurteilte Person in Sicherheitshaft setzen, wenn Fluchtgefahr besteht oder Wiederholungs- bzw. Ausführungsgefahr droht. Es unterbreitet den
+Fall innert 48 Stunden dem Zwangsmassnahmengericht. Das weitere Verfahren
+richtet sich sachgemäss nach Art. 229 Abs. 3 der Schweizerischen Strafprozessordnung vom 5. Oktober 200784.*
+2
+
+Die Behörde, die das Verfahren einleitet, nimmt Erhebungen über die Tatsachen
+vor, die für die nachträgliche richterliche Anordnung von Bedeutung sein können. Im Gerichtsverfahren übt die Staatsanwaltschaft die Rechte einer Partei aus.
+3
+
 Art. 51
 
 b) Entscheid
@@ -1083,40 +1077,44 @@ Für nachträgliche richterliche Anordnungen ist das Gericht zuständig, welches
 das rechtskräftige Urteil gefällt hat. Die Einzelrichterin oder der Einzelrichter entscheidet bei:
 a)* …
 b)* …
-c) bedingten und teilbedingten Strafen sowie nach bedingter Entlassung aus dem
-Strafvollzug über die Verwarnung, die Verlängerung der Probezeit, die Anordnung oder Aufhebung der Bewährungshilfe sowie die Änderung oder Aufhebung von Weisungen und die Erteilung neuer Weisungen;
+c) bedingten und teilbedingten Strafen sowie nach bedingter Entlassung aus
+dem Strafvollzug über die Verwarnung, die Verlängerung der Probezeit, die
+Anordnung oder Aufhebung der Bewährungshilfe sowie die Änderung oder
+Aufhebung von Weisungen und die Erteilung neuer Weisungen;
 d) stationären therapeutischen Massnahmen über die Verlängerung der Probezeit, die Verwarnung, die Anordnung einer ambulanten Behandlung oder einer Bewährungshilfe, die Erteilung von Weisungen und die Mitteilung an die
 Erwachsenenschutzbehörde;
 e) ambulanten Behandlungen über deren Verlängerung.
 1
 
-Ist das Verfahren mit Strafbefehl erledigt worden, ist die Staatsanwaltschaft zuständig. Sie entscheidet über die Ersatzfreiheitsstrafe, wenn eine Verwaltungsbehörde eine Geldstrafe oder Busse ausgesprochen hat.
+Ist das Verfahren mit Strafbefehl erledigt worden, ist die Staatsanwaltschaft zuständig. Sie entscheidet über die Ersatzfreiheitsstrafe, wenn eine Verwaltungsbe hörde eine Geldstrafe oder Busse ausgesprochen hat.
 2
 
 Steht bei einer Rückversetzung in den Strafvollzug eine Restfreiheitsstrafe von
-mehr als sechs Monaten zur Diskussion, überweist die Staatsanwaltschaft die Akten mit ihrem Antrag dem Gericht, in dessen Zuständigkeitsbereich die zuletzt beurteilten Straftaten begangen wurden.
+mehr als sechs Monaten zur Diskussion, überweist die Staatsanwaltschaft die Akten mit ihrem Antrag dem Gericht, in dessen Zuständigkeitsbereich die zuletzt
+beurteilten Straftaten begangen wurden.
 3
 
 Art. 52
 
-Stundung und Erlass von Verfahrenskosten84
+Stundung und Erlass von Verfahrenskosten85
 
-Die Staatsanwaltschaft und die Gerichte können Verfahrenskosten im Strafbefehl
-oder im Urteil ganz oder teilweise erlassen, wenn die:
+Die Staatsanwaltschaft und die Gerichte können Verfahrenskosten im Strafbefehl oder im Urteil ganz oder teilweise erlassen, wenn die:
 a) kostenpflichtige Person eine Notlage nachweist;
-b) Forderung auf Dauer auch auf dem Weg der Zwangsvollstreckung voraussichtlich nicht eingetrieben werden kann.
 1
 
 84
+85
 
+Schweizerische Strafprozessordnung vom 5. Oktober 2007 (SR 312.0; abgekürzt StPO).
 Art. 425 der Schweizerischen Strafprozessordnung vom 5. Oktober 2007 (SR 312.0; abgekürzt
 StPO).
 
 19
 
 962.1
+b) Forderung auf Dauer auch auf dem Weg der Zwangsvollstreckung voraus sichtlich nicht eingetrieben werden kann.
 
-IV. Begnadigung85
+IV. Begnadigung 86
 Art. 53
 
 (4.)
@@ -1124,12 +1122,12 @@ Art. 53
 Grundsatz
 
 Mit der Begnadigung können rechtskräftige Strafen ganz oder teilweise erlassen
-oder in mildere Strafen umgewandelt werden, wenn aussergewöhnliche Umstände
-vorliegen, die den Vollzug der Strafe im konkreten Fall als eine unbillige, nicht gerechtfertigte Massnahme erscheinen lassen.
+oder in mildere Strafen umgewandelt werden, wenn aussergewöhnliche Umstände vorliegen, die den Vollzug der Strafe im konkreten Fall als eine unbillige,
+nicht gerechtfertigte Massnahme erscheinen lassen.
 1
 
-Der Kantonsrat übt das Begnadigungsrecht bei Freiheitsstrafen von mehr als fünf
-Jahren aus. Im Übrigen übt die Regierung das Begnadigungsrecht aus.
+Der Kantonsrat übt das Begnadigungsrecht bei Freiheitsstrafen von mehr als
+fünf Jahren aus. Im Übrigen übt die Regierung das Begnadigungsrecht aus.
 2
 
 Art. 54
@@ -1137,13 +1135,14 @@ Art. 54
 Gesuch und Verfahren
 
 Die verurteilte Person oder eine andere in Art. 382 Abs. 1 des Schweizerischen
-Strafgesetzbuches vom 21. Dezember 193786 bezeichnete Person reicht das Begnadigungsgesuch schriftlich und begründet der Regierung ein. Ist diese zum Entscheid nicht zuständig, stellt sie dem Kantonsrat Antrag.
+Strafgesetzbuches vom 21. Dezember 193787 bezeichnete Person reicht das Begnadigungsgesuch schriftlich und begründet der Regierung ein. Ist diese zum Entscheid nicht zuständig, stellt sie dem Kantonsrat Antrag.
 1
 
 Ist das Begnadigungsgesuch nicht offensichtlich unzulässig oder unbegründet,
 führt das zuständige Departement die notwendigen Erhebungen durch. Es kann
-den Strafvollzug bis zum Entscheid der Begnadigungsinstanz aufschieben oder unterbrechen. Auf Verfahren und Kosten werden die Vorschriften des Gesetzes über
-die Verwaltungsrechtspflege vom 16. Mai 196587 sachgemäss angewendet.
+den Strafvollzug bis zum Entscheid der Begnadigungsinstanz aufschieben oder
+unterbrechen. Auf Verfahren und Kosten werden die Vorschriften des Gesetzes
+über die Verwaltungsrechtspflege vom 16. Mai 196588 sachgemäss angewendet.
 2
 
 Der Entscheid über das Begnadigungsgesuch muss nicht begründet werden. Die
@@ -1157,17 +1156,13 @@ Art. 55
 
 Verfahrensordnung
 
-Auf den Vollzug werden die Vorschriften des Gesetzes über die Verwaltungsrechtspflege vom 16. Mai 196588 sachgemäss angewendet.
+Auf den Vollzug werden die Vorschriften des Gesetzes über die Verwaltungs rechtspflege vom 16. Mai 196589 sachgemäss angewendet.
 1
 
-Gegen Verfügungen der Staatsanwaltschaft, des Polizeikommandos des Migrationsamtes im Zusammenhang mit dem Vollzug der Landesverweisung und der Leitungen der Vollzugseinrichtungen ist der Rekurs an das zuständige Departement
-zulässig.*
-2
-
-85
 86
 87
 88
+89
 
 20
 
@@ -1177,22 +1172,25 @@ sGS 951.1.
 sGS 951.1.
 
 962.1
-Gegen Verfügungen und Rekursentscheide des zuständigen Departementes ist die
-Beschwerde an die Anklagekammer zulässig, ausgenommen Rekursentscheide im
-Zusammenhang mit dem Vollzug der Landesverweisung. Diese können nach dem
-Gesetz über die Verwaltungsrechtspflege vom 16. Mai 196589 beim Verwaltungsgericht angefochten werden.*
+Gegen Verfügungen der Staatsanwaltschaft, des Polizeikommandos des Migrationsamtes im Zusammenhang mit dem Vollzug der Landesverweisung und der
+Leitungen der Vollzugseinrichtungen ist der Rekurs an das zuständige Departement zulässig.*
+2
+
+Gegen Verfügungen und Rekursentscheide des zuständigen Departementes ist
+die Beschwerde an die Anklagekammer zulässig, ausgenommen Rekursentscheide im Zusammenhang mit dem Vollzug der Landesverweisung. Diese können nach dem Gesetz über die Verwaltungsrechtspflege vom 16. Mai 196590 beim
+Verwaltungsgericht angefochten werden.*
 3
 
 Auf das Beschwerdeverfahren vor der Anklagekammer werden Art. 379 ff. der
-Schweizerischen Strafprozessordnung vom 5. Oktober 2007 90 sachgemäss angewendet. Ausgenommen ist Art. 381 der Schweizerischen Strafprozessordnung vom
-5. Oktober 200791.*
+Schweizerischen Strafprozessordnung vom 5. Oktober 2007 91 sachgemäss angewendet. Ausgenommen ist Art. 381 der Schweizerischen Strafprozessordnung
+vom 5. Oktober 200792.*
 4
 
 Art. 56
 
 Urteilszustellung
 
-Das Gericht stellt den Vollzugsbehörden das rechtskräftige Urteil zu 92 Es meldet
+Das Gericht stellt den Vollzugsbehörden das rechtskräftige Urteil zu 93 Es meldet
 den Rechtsspruch umgehend, wenn der verurteilten Person die Freiheit bereits
 entzogen ist.
 1
@@ -1205,7 +1203,8 @@ c) Bewährungshilfe;
 d) eine Weisung.
 2
 
-Gericht und Staatsanwaltschaft legen eine Kopie des Strafregisterauszugs, des allfälligen psychiatrischen Gutachtens und bei Abwesenheitsurteilen einen Empfangsschein bei.
+Gericht und Staatsanwaltschaft legen eine Kopie des Strafregisterauszugs, des
+allfälligen psychiatrischen Gutachtens und bei Abwesenheitsurteilen einen Empfangsschein bei.
 3
 
 Art. 57
@@ -1214,21 +1213,14 @@ Mitteilungen über den Straf- und Massnahmenvollzug
 
 Das zuständige Departement informiert das Opfer und seine Angehörigen sowie
 Dritte, soweit diese über ein schützenswertes Interesse verfügen, auf Gesuch über
-den Straf- und Massnahmenvollzug.93*
+den Straf- und Massnahmenvollzug. 94*
 1
 
-Es hört die eingewiesene Person vorher an. Auf die Anhörung wird verzichtet,
-wenn die Gesuchstellerin oder der Gesuchsteller glaubhaft macht, dass sie oder er
-oder eine nahestehende Person einer erheblichen Gefahr für Leib und Leben oder
-einem anderen schweren Nachteil ausgesetzt ist, falls die eingewiesene Person über
-das Gesuch orientiert wird.*
-1bis
-
-89
 90
 91
 92
 93
+94
 
 sGS 951.1.
 Schweizerische Strafprozessordnung vom 5. Oktober 2007 (SR 312.0; abgekürzt StPO).
@@ -1240,6 +1232,13 @@ StGB).
 21
 
 962.1
+Es hört die eingewiesene Person vorher an. Auf die Anhörung wird verzichtet,
+wenn die Gesuchstellerin oder der Gesuchsteller glaubhaft macht, dass sie oder er
+oder eine nahestehende Person einer erheblichen Gefahr für Leib und Leben oder
+einem anderen schweren Nachteil ausgesetzt ist, falls die eingewiesene Person
+über das Gesuch orientiert wird.*
+1bis
+
 2
 
 Die Mitteilungen an Behörden richten sich nach Art. 33 Abs. 1 dieses Erlasses.
@@ -1253,11 +1252,9 @@ Art. 58a*
 Freiheitsstrafen und freiheitsentziehende Massnahmen
 a) Ziel und Grundsätze
 
-Ziel des Vollzugs strafrechtlicher Sanktionen ist die Vermeidung von Rückfällen.
-Die Vollzugsarbeit orientiert sich an den Delikten, dem Risikopotenzial sowie dem
-Entwicklungsbedarf und den Entwicklungsmöglichkeiten der verurteilten Person.
-Der Vollzug wird unter dem Vorbehalt überwiegender Sicherheitsinteressen auf
-die schrittweise Rückkehr in die Freiheit ausgerichtet.
+Ziel des Vollzugs strafrechtlicher Sanktionen ist die Vermeidung von Rückfällen. Die Vollzugsarbeit orientiert sich an den Delikten, dem Risikopotenzial sowie
+dem Entwicklungsbedarf und den Entwicklungsmöglichkeiten der verurteilten
+Person. Der Vollzug wird unter dem Vorbehalt überwiegender Sicherheitsinteressen auf die schrittweise Rückkehr in die Freiheit ausgerichtet.
 1
 
 Art. 59
@@ -1265,7 +1262,7 @@ Art. 59
 b) Aufgaben des zuständigen Departementes*
 
 Das zuständige Departement:
-a)* trifft die geeigneten Anordnungen zur Sicherung des Vollzugs 94, namentlich
+a)* trifft die geeigneten Anordnungen zur Sicherung des Vollzugs 95, namentlich
 kann es die verurteilte Person in einem Gefängnis unterbringen, wenn eine
 freiheitsentziehende Massnahme vorübergehend nicht durchführbar ist und
 bei einer Entlassung in Freiheit die öffentliche Sicherheit oder der Massnahmenzweck gefährdet ist;
@@ -1273,19 +1270,14 @@ b)* entscheidet über die Bewilligung und den Abbruch der Halbgefangenschaft,
 der gemeinnützigen Arbeit und der elektronischen Überwachung;
 c) bestimmt den Vollzugsort;
 d) fordert die verurteilte Person, die sich in Freiheit befindet, mit Vollzugsbefehl
-zum Antritt der Strafe oder Massnahme innert drei Monaten nach Vollstreckbarkeit des Urteils auf. Der Vollzugsbefehl ist mit ordentlichen Rechtsmitteln
-nicht anfechtbar;
+zum Antritt der Strafe oder Massnahme innert drei Monaten nach Vollstreckbarkeit des Urteils auf. Der Vollzugsbefehl ist mit ordentlichen Rechtsmitteln nicht anfechtbar;
 e) bewilligt auf begründetes Gesuch einen Strafaufschub um höchstens ein Jahr,
 wenn die verurteilte Person für sich oder ihre Familie schwerwiegende Nachteile glaubhaft macht;
-f) verschiebt den Vollzugszeitpunkt und entscheidet über abweichende Vollzugsregeln, wenn es der Gesundheitszustand der verurteilten Person erfordert;
-g) wirkt bei der Vollzugsplanung mit und entscheidet im Rahmen der Regelungen des Ostschweizer Strafvollzugskonkordats insbesondere über die Unterbrechung des Vollzugs, die Versetzung der verurteilten Person und über
-Vollzugsöffnungen wie:
-1. die Bewilligung von Urlaub;
-2. den Vollzug in Form des Arbeitsexternats sowie des Wohn- und
-Arbeitsexternats;
+f) verschiebt den Vollzugszeitpunkt und entscheidet über abweichende
+Vollzugsregeln, wenn es der Gesundheitszustand der verurteilten Person erfordert;
 1
 
-94
+95
 
 22
 
@@ -1293,10 +1285,12 @@ Art. 439 Abs. 3 und Art. 440 der Schweizerischen Strafprozessordnung vom 5. Okto
 (SR 312.0; abgekürzt StPO).
 
 962.1
-3.
-
-die bedingte Entlassung. Vorbehalten bleibt die Delegation der Entscheidkompetenz an die Leitung der Vollzugseinrichtung für die Bewilligung
-von Urlaub sowie des Arbeits- und Wohnexternats;
+g) wirkt bei der Vollzugsplanung mit und entscheidet im Rahmen der Regelungen des Ostschweizer Strafvollzugskonkordats insbesondere über die Unterbrechung des Vollzugs, die Versetzung der verurteilten Person und über
+Vollzugsöffnungen wie:
+1. die Bewilligung von Urlaub;
+2. den Vollzug in Form des Arbeitsexternats sowie des Wohn- und
+Arbeitsexternats;
+3. die bedingte Entlassung. Vorbehalten bleibt die Delegation der Entscheidkompetenz an die Leitung der Vollzugseinrichtung für die Bewilligung von Urlaub sowie des Arbeits- und Wohnexternats;
 h) prüft, ob und wann die verurteilte Person aus dem Vollzug einer Massnahme
 bedingt zu entlassen oder ob die Massnahme aufzuheben ist;
 i) beantragt dem Richter die nachträgliche Änderung der Sanktion.
@@ -1313,8 +1307,7 @@ Art. 59a*
 c) Mitwirkung der verurteilten Person
 
 Die verurteilte Person hat:
-a) an der Verwirklichung der Vollzugsziele aktiv mitzuwirken und sich mit ihren
-Straftaten, deren Ursachen und Folgen auseinanderzusetzen;
+a) an der Verwirklichung der Vollzugsziele aktiv mitzuwirken und sich mit ih ren Straftaten, deren Ursachen und Folgen auseinanderzusetzen;
 b) die Vollzugsvorschriften und den Vollzugsplan einzuhalten;
 c) sich den angeordneten erkennungsdienstlichen Massnahmen, medizinischen
 Untersuchungen und Kontrollen zu unterziehen;
@@ -1329,22 +1322,14 @@ Ambulante Behandlungen und Weisungen
 
 Das zuständige Departement:
 a) klärt in regelmässigen Abständen ab, ob die verurteilte Person die ambulante
-Behandlung95 einhält;
+Behandlung 96 einhält;
 b) entscheidet über die vorübergehende stationäre Behandlung der verurteilten
-Person zur Einleitung der ambulanten Behandlung96;
+Person zur Einleitung der ambulanten Behandlung 97;
 c) prüft, ob die ambulante Behandlung fortzusetzen oder aufzuheben ist;
-d) beantragt dem Gericht die Verlängerung der Behandlung, den Vollzug aufgeschobener Strafen oder die Anordnung einer stationären therapeutischen
-Massnahme;
-e) überweist nach Anhören der verurteilten Person die Akten mit Bericht und
-Antrag der zuständigen Behörde, wenn die Weisung missachtet wird, nicht
-durchführbar oder nicht mehr erforderlich ist.
 1
 
-Therapien dienen der Verminderung des Rückfallrisikos und erfolgen grundsätzlich deliktorientiert.
-2
-
-95
 96
+97
 
 Art. 63 des Schweizerischen Strafgesetzbuches vom 21. Dezember 1937 (SR 311.0; abgekürzt
 StGB). oder die Weisung{{fn|Art. 94 des Schweizerischen Strafgesetzbuches vom 21. Dezember 1937 (SR 311.0; abgekürzt StGB).
@@ -1353,9 +1338,16 @@ Art. 63 Abs. 3 des Schweizerischen Strafgesetzbuches vom 21. Dezember 1937 (SR 3
 23
 
 962.1
-Die Vollzugsbehörde beauftragt eine geeignete Fachperson mit der Durchführung
-der Therapie. Ziele, Art, Form und Ablauf der Behandlung werden in einer Vereinbarung festgelegt. Die Fachperson ist verpflichtet, über den Therapieverlauf zu berichten und die Vollzugsbehörde bei besonderen Vorkommnissen unverzüglich zu
-orientieren.
+d) beantragt dem Gericht die Verlängerung der Behandlung, den Vollzug aufgeschobener Strafen oder die Anordnung einer stationären therapeutischen
+Massnahme;
+e) überweist nach Anhören der verurteilten Person die Akten mit Bericht und
+Antrag der zuständigen Behörde, wenn die Weisung missachtet wird, nicht
+durchführbar oder nicht mehr erforderlich ist.
+Therapien dienen der Verminderung des Rückfallrisikos und erfolgen grundsätzlich deliktorientiert.
+2
+
+Die Vollzugsbehörde beauftragt eine geeignete Fachperson mit der Durchführung der Therapie. Ziele, Art, Form und Ablauf der Behandlung werden in einer
+Vereinbarung festgelegt. Die Fachperson ist verpflichtet, über den Therapieverlauf zu berichten und die Vollzugsbehörde bei besonderen Vorkommnissen unverzüglich zu orientieren.
 3
 
 Art. 60a*
@@ -1366,7 +1358,8 @@ Die für den Vollzug der strafrechtlichen Sanktionen zuständigen Behörden koor
 1
 
 Sie orientieren das Migrationsamt insbesondere über die Rechtskraft des Urteils,
-mit dem eine Landesverweisung angeordnet wird, sowie über den Vollzug der unbedingten Strafen oder Strafteile und der freiheitsentziehenden Massnahmen.
+mit dem eine Landesverweisung angeordnet wird, sowie über den Vollzug der
+unbedingten Strafen oder Strafteile und der freiheitsentziehenden Massnahmen.
 2
 
 Das Migrationsamt entscheidet über den Aufschub des Vollzugs einer Landesverweisung.
@@ -1376,41 +1369,41 @@ Art. 61
 
 Medizinische Massnahmen
 
-Medizinische Behandlungen oder andere medizinisch indizierte Vorkehren während eines Straf- oder Massnahmenvollzugs bedürfen der Zustimmung der betroffenen Person.
+Medizinische Behandlungen oder andere medizinisch indizierte Vorkehren
+während eines Straf- oder Massnahmenvollzugs bedürfen der Zustimmung der
+betroffenen Person.
 1
 
-Wenn keine andere Massnahme zur Verfügung steht, die weniger einschneidend
-ist, dürfen medizinische Massnahmen ohne Zustimmung oder gegen den Willen
-der betroffenen Person durchgeführt werden:
+Wenn keine andere Massnahme zur Verfügung steht, die weniger einschnei dend ist, dürfen medizinische Massnahmen ohne Zustimmung oder gegen den
+Willen der betroffenen Person durchgeführt werden:
 a) im Rahmen einer strafrechtlichen Massnahme gestützt auf Art. 59 bis 61, 63
-oder 64 des Schweizerischen Strafgesetzbuches vom 21. Dezember 193797 oder
-b) falls eine Notfallsituation vorliegt, in der die betroffene Person bezüglich ihrer
-Behandlungsbedürftigkeit nicht urteilsfähig ist und ohne Behandlung das
+oder 64 des Schweizerischen Strafgesetzbuches vom 21. Dezember 193798
+oder
+b) falls eine Notfallsituation vorliegt, in der die betroffene Person bezüglich ih rer Behandlungsbedürftigkeit nicht urteilsfähig ist und ohne Behandlung das
 Leben oder die körperliche Integrität von sich selbst oder von Dritten ernsthaft gefährdet.
 2
 
-Ist keine Gefahr im Verzug, wird die betroffene Person über die geplante Massnahme aufgeklärt.
+98
+
+24
+
+Schweizerisches Strafgesetzbuch vom 21. Dezember 1937 (SR 311.0; abgekürzt StGB).
+
+962.1
+Ist keine Gefahr im Verzug, wird die betroffene Person über die geplante Mass nahme aufgeklärt.
 3
 
 Art. 62
 
 Vollzugskosten
 
-Der Kanton trägt die Kosten des Vollzugs von Freiheitsstrafen, stationären therapeutischen Massnahmen und der Verwahrung. Vorbehalten bleiben
-Art. 380 Abs. 2 des Schweizerischen Strafgesetzbuches vom 21. Dezember 193798
+Der Kanton trägt die Kosten des Vollzugs von Freiheitsstrafen, stationären
+therapeutischen Massnahmen und der Verwahrung. Vorbehalten bleiben
+Art. 380 Abs. 2 des Schweizerischen Strafgesetzbuches vom 21. Dezember 193799
 sowie die Kostentragung durch andere Kostenträger, namentlich durch Versicherungen.
 1
 
-97
-98
-
-24
-
-Schweizerisches Strafgesetzbuch vom 21. Dezember 1937 (SR 311.0; abgekürzt StGB).
-Schweizerisches Strafgesetzbuch vom 21. Dezember 1937 (SR 311.0; abgekürzt StGB).
-
-962.1
-Der Kanton kommt für die Folgen von vollzugsbedingten Unfällen und Krankheiten auf, soweit die verurteilte Person nicht versichert ist und diese nicht vorsätzlich herbeigeführt hat. Bei grober Fahrlässigkeit können die Leistungen angemessen herabgesetzt werden.
+Der Kanton kommt für die Folgen von vollzugsbedingten Unfällen und Krank heiten auf, soweit die verurteilte Person nicht versichert ist und diese nicht vorsätzlich herbeigeführt hat. Bei grober Fahrlässigkeit können die Leistungen ange messen herabgesetzt werden.
 2
 
 Die verurteilte Person:
@@ -1418,30 +1411,36 @@ a) bezahlt persönliche Anschaffungen, insbesondere Raucherwaren, Genussmittel, 
 b)* wird an den Kosten der Halbgefangenschaft, der elektronischen Überwachung, des Arbeitsexternats sowie des Wohn- und Arbeitsexternats angemessen beteiligt;
 c) trägt die Kosten für Sozialversicherungsbeiträge, eingeschlossen Franchisen
 und Selbstbehalte, besondere Weiterbildungsmassnahmen und Heimschaffung, soweit es ihr möglich und zumutbar ist;
-d) trägt die Kosten von ambulanten Behandlungen und von Weisungen. In besonderen Fällen kann das zuständige Departement den Kanton an den Kosten
-beteiligen.
+d) trägt die Kosten von ambulanten Behandlungen und von Weisungen. In besonderen Fällen kann das zuständige Departement den Kanton an den
+Kosten beteiligen.
 3
 
 Art. 63
 
 Verordnung
 
-Die Regierung erlässt die näheren Vorschriften über den Vollzug von Strafen und
-Massnahmen, die Bewährungshilfe, das Strafregister sowie über die Gefängnisse
-und Vollzugseinrichtungen. Sie berücksichtigt dabei, dass:
+Die Regierung erlässt die näheren Vorschriften über den Vollzug von Strafen
+und Massnahmen, die Bewährungshilfe, das Strafregister sowie über die Gefäng nisse und Vollzugseinrichtungen. Sie berücksichtigt dabei, dass:
 a) der Straf- und Massnahmenvollzug im Interesse der Rückfallprävention die
-Fähigkeiten der verurteilten Person zu sozialem Verhalten fördern und sie befähigen soll, ein eigenverantwortliches, straffreies Leben zu führen;
-b) dem Schutz der Allgemeinheit, des Vollzugspersonals und der mitgefangenen
-Personen angemessen Rechnung getragen wird.
+Fähigkeiten der verurteilten Person zu sozialem Verhalten fördern und sie
+befähigen soll, ein eigenverantwortliches, straffreies Leben zu führen;
+b) dem Schutz der Allgemeinheit, des Vollzugspersonals und der mitgefangenen Personen angemessen Rechnung getragen wird.
 1
 
+99
+
+Schweizerisches Strafgesetzbuch vom 21. Dezember 1937 (SR 311.0; abgekürzt StGB).
+
+25
+
+962.1
 Die Vollzugsvorschriften regeln im Rahmen der Richtlinien des Ostschweizer
 Strafvollzugskonkordats insbesondere die besonderen Vollzugsformen, die
 Vollzugsplanung und den risikoorientierten Sanktionenvollzug, den Umgang mit
 potentiell gefährlichen Tätern, die Beschäftigung und das Arbeitsentgelt sowie die
 Aus- und Weiterbildung der verurteilten Person, stellen ihre medizinische und
-soziale Betreuung sicher, regeln die Wiedergutmachung, die Beziehungen zur Aussenwelt und die bedingte Entlassung sowie die Einzelheiten der Sicherungs- und
-Disziplinarmassnahmen.*
+soziale Betreuung sicher, regeln die Wiedergutmachung, die Beziehungen zur
+Aussenwelt und die bedingte Entlassung sowie die Einzelheiten der Sicherungsund Disziplinarmassnahmen.*
 2
 
 Art. 64
@@ -1451,10 +1450,8 @@ Anstalten
 Der Kanton stellt geeignete Einrichtungen für den Straf- und Massnahmenvollzug sowie für den Vollzug der Untersuchungshaft zur Verfügung.
 1
 
-25
-
-962.1
-Die Regierung kann mit Kantonen und Dritten Vereinbarungen über die gemeinsame Benutzung sowie über die Errichtung und den Betrieb von Vollzugseinrichtungen abschliessen.
+Die Regierung kann mit Kantonen und Dritten Vereinbarungen über die
+gemeinsame Benutzung sowie über die Errichtung und den Betrieb von Vollzugs einrichtungen abschliessen.
 2
 
 Art. 64a*
@@ -1469,10 +1466,9 @@ Die Leitung der Vollzugseinrichtung sorgt dafür, dass die eingewiesenen Persone
 
 Sie ist für die Sicherheit und einen geordneten Betrieb verantwortlich.
 
-Die Mitarbeiterinnen und Mitarbeiter ergreifen die nach den konkreten Umständen gebotenen und zumutbaren Zwangsmassnahmen, um eine Straftat oder eine
-Flucht einer eingewiesenen Person zu verhindern, eine flüchtige Person wieder zu
-ergreifen oder die betriebliche Sicherheit und Ordnung aufrechtzuerhalten oder
-wieder herzustellen. Sie beachten dabei den Verhältnismässigkeitsgrundsatz.
+Die Mitarbeiterinnen und Mitarbeiter ergreifen die nach den konkreten Umständen gebotenen und zumutbaren Zwangsmassnahmen, um eine Straftat oder
+eine Flucht einer eingewiesenen Person zu verhindern, eine flüchtige Person wie der zu ergreifen oder die betriebliche Sicherheit und Ordnung aufrechtzuerhalten
+oder wieder herzustellen. Sie beachten dabei den Verhältnismässigkeitsgrundsatz.
 3
 
 Art. 64b*
@@ -1481,31 +1477,28 @@ b) besondere Sicherungsmassnahmen
 
 Besondere Sicherungsmassnahmen können getroffen werden bei:
 a) erhöhter Fluchtgefahr;
-b) Gefahr von Gewaltanwendung gegenüber Dritten, sich selbst oder Sachen;
-c) Gefahr einer anderweitigen schweren Störung der Ordnung in der Vollzugseinrichtung.
+b) Gefahr von Gewaltanwendung gegenüber Dritten, sich selbst oder Sachen;
+c) Gefahr einer anderweitigen schweren Störung der Ordnung in der Vollzugs einrichtung.
 1
 
-Als besondere Sicherungsmassnahmen kann die Leitung der Vollzugseinrichtung
-insbesondere anordnen:
+Als besondere Sicherungsmassnahmen kann die Leitung der Vollzugseinrichtung insbesondere anordnen:
 a) den Entzug von Gegenständen, deren missbräuchliche Verwendung zu befürchten ist;
-b) die vorübergehende Beschränkung des Spazierrechts;
-c) die Beschränkung des Verkehrs mit der Aussenwelt, insbesondere des Besuchsrechts und des Postverkehrs;
-d) die Fesselung;
-e) die Unterbringung in einer besonderen Zelle.
 2
-
-In dringenden Fällen ergreifen die Mitarbeiterinnen und Mitarbeiter die nötigen
-Massnahmen. Die Leitung wird sofort orientiert. Diese entscheidet unverzüglich
-über die Aufrechterhaltung oder Aufhebung der Massnahmen.
-3
-
-Die besondere Sicherungsmassnahme wird unter Beachtung des Verhältnismässigkeitsgrundsatzes so lange aufrechterhalten, als die Gefahr andauert. Die Leitung
-der Vollzugseinrichtung überprüft regelmässig, ob die Massnahme noch notwendig ist. Die Überprüfung wird dokumentiert.
-4
 
 26
 
 962.1
+b) die vorübergehende Beschränkung des Spazierrechts;
+c) die Beschränkung des Verkehrs mit der Aussenwelt, insbesondere des Besuchsrechts und des Postverkehrs;
+d) die Fesselung;
+e) die Unterbringung in einer besonderen Zelle.
+In dringenden Fällen ergreifen die Mitarbeiterinnen und Mitarbeiter die nötigen Massnahmen. Die Leitung wird sofort orientiert. Diese entscheidet unverzüglich über die Aufrechterhaltung oder Aufhebung der Massnahmen.
+3
+
+Die besondere Sicherungsmassnahme wird unter Beachtung des Verhältnismässigkeitsgrundsatzes so lange aufrechterhalten, als die Gefahr andauert. Die Leitung der Vollzugseinrichtung überprüft regelmässig, ob die Massnahme noch
+notwendig ist. Die Überprüfung wird dokumentiert.
+4
+
 Art. 64c*
 
 c) Disziplinarmassnahmen
@@ -1517,8 +1510,8 @@ c) Arbeitsverweigerung und Aufwiegelung dazu sowie Nichtrückkehr von einer
 externen Beschäftigung;
 d) Missbrauch des Urlaubs-, Ausgangs- oder Besuchsrechts;
 e) unerlaubter Verkehr mit Personen ausserhalb der Vollzugseinrichtung;
-f) Ein- und Ausfuhr, Herstellung, Besitz und Weitergabe von verbotenen Gegenständen, insbesondere von Waffen oder waffenähnlichen Gegenständen, oder
-von Schriftstücken und nicht bewilligtem Geld unter Umgehung der
+f) Ein- und Ausfuhr, Herstellung, Besitz und Weitergabe von verbotenen Gegenständen, insbesondere von Waffen oder waffenähnlichen Gegenständen,
+oder von Schriftstücken und nicht bewilligtem Geld unter Umgehung der
 Kontrolle;
 g) Beschädigung von Gebäuden und Gegenständen, Verschleuderung von Material oder mangelnde Sorgfalt im Umgang mit Tieren;
 h) Einfuhr, Besitz, Herstellung, Konsum von oder Handel mit Drogen oder Alkohol sowie Missbrauch von Medikamenten;
@@ -1531,53 +1524,59 @@ k) Missachtung von ausdrüklichen Anordnungen.
 Die Leitung der Vollzugseinrichtung übt die Disziplinargewalt aus und kann anordnen:
 a) Verweis;
 b) zeitweisen Entzug oder zeitweise Beschränkung der Verfügung über Geldmittel;
-c) zeitweisen Entzug oder zeitweise Beschränkung von Freizeitbeschäftigungen,
-insbesondere der Benützung von Ton- und Bildwiedergabegeräten sowie der
-Teilnahme an Veranstaltungen, Kursen oder an gemeinschaftlichen Aktivitäten;
-d) zeitweisen Entzug oder zeitweise Beschränkung der Aussenkontakte, insbesondere Besuchs-, Ausgangs- und Urlaubssperre. Vorbehalten bleibt der Verkehr mit Behörden und der Rechtsvertretung;
-e) Busse bis zu Fr. 200.–;
-f) Zellen- oder Zimmereinschluss bis zu 14 Tagen;
-g) Arrest bis zu 14 Tagen.
 2
-
-Die Disziplinargewalt kann in den Vorschriften der Vollzugseinrichtung an
-andere Leitungspersonen delegiert werden.
-3
 
 27
 
 962.1
-Mehrere Disziplinarmassnahmen können miteinander verbunden werden. Wenn
-es das bisherige Verhalten der eingewiesenen Person rechtfertigt, kann der Vollzug
-der Disziplinarmassnahme unter Ansetzung einer Probezeit bis zu drei Monaten
-aufgeschoben werden.
+c)
+
+zeitweisen Entzug oder zeitweise Beschränkung von Freizeitbeschäftigungen,
+insbesondere der Benützung von Ton- und Bildwiedergabegeräten sowie der
+Teilnahme an Veranstaltungen, Kursen oder an gemeinschaftlichen Aktivitä ten;
+d) zeitweisen Entzug oder zeitweise Beschränkung der Aussenkontakte, insbesondere Besuchs-, Ausgangs- und Urlaubssperre. Vorbehalten bleibt der Verkehr mit Behörden und der Rechtsvertretung;
+e) Busse bis zu Fr. 200.–;
+f) Zellen- oder Zimmereinschluss bis zu 14 Tagen;
+g) Arrest bis zu 14 Tagen.
+Die Disziplinargewalt kann in den Vorschriften der Vollzugseinrichtung an
+andere Leitungspersonen delegiert werden.
+3
+
+Mehrere Disziplinarmassnahmen können miteinander verbunden werden.
+Wenn es das bisherige Verhalten der eingewiesenen Person rechtfertigt, kann der
+Vollzug der Disziplinarmassnahme unter Ansetzung einer Probezeit bis zu drei
+Monaten aufgeschoben werden.
 4
 
-In leichten Fällen kann von Disziplinarmassnahmen abgesehen werden, wenn der
-Disziplinarfehler auf andere Weise erledigt werden kann. Das Disziplinarverfahren
-wird schriftlich eingestellt und allfällige Vereinbarungen mit der eingewiesenen
-Person werden festgehalten.
+In leichten Fällen kann von Disziplinarmassnahmen abgesehen werden, wenn
+der Disziplinarfehler auf andere Weise erledigt werden kann. Das Disziplinarver fahren wird schriftlich eingestellt und allfällige Vereinbarungen mit der eingewie senen Person werden festgehalten.
 5
 
+28
+
+962.1
 Art. 64d*
 
 d) Verfahren
 
 Die Leitung der Vollzugseinrichtung sorgt für die Klärung des Sachverhalts. Die
-eingewiesene Person erhält vor Erlass der Verfügung Gelegenheit zur Stellungnahme, ausgenommen wenn wegen Gefahr sofort verfügt werden muss.
+eingewiesene Person erhält vor Erlass der Verfügung Gelegenheit zur Stellungnahme, ausgenommen wenn wegen Gefahr sofort verfügt werden muss.
 1
 
-Die Verfügung wird unverzüglich nach Abschluss der Untersuchung aufgrund einer umfassenden Würdigung der Gefährdung und der objektiven Schwere des Disziplinarfehlers sowie des bisherigen Verhaltens und der Beweggründe der eingewiesenen Person erlassen.
+Die Verfügung wird unverzüglich nach Abschluss der Untersuchung aufgrund
+einer umfassenden Würdigung der Gefährdung und der objektiven Schwere des
+Disziplinarfehlers sowie des bisherigen Verhaltens und der Beweggründe der eingewiesenen Person erlassen.
 2
 
-Im Übrigen richtet sich das Verfahren nach dem Gesetz über die Verwaltungsrechtspflege vom 16. Mai 196599.
+Im Übrigen richtet sich das Verfahren nach dem Gesetz über die Verwaltungsrechtspflege vom 16. Mai 1965100.
 3
 
 Art. 65
 
 Aus- und Weiterbildung
 
-Die Regierung sorgt im Rahmen der Richtlinien des Ostschweizer Strafvollzugskonkordats für die Aus-, Fort- und Weiterbildung der im Justizvollzug tätigen Mitarbeitenden.
+Die Regierung sorgt im Rahmen der Richtlinien des Ostschweizer Strafvollzugskonkordats für die Aus-, Fort- und Weiterbildung der im Justizvollzug tätigen
+Mitarbeitenden.
 1
 
 Sie kann zu diesem Zweck mit Kantonen und Dritten Vereinbarungen über den
@@ -1593,16 +1592,9 @@ Ergänzende Bestimmungen
 
 Soweit dieser Abschnitt keine Regelung enthält, werden die Bestimmungen über
 den Erwachsenenstrafprozess unter Berücksichtigung der Grundsätze von Art. 4
-der Schweizerischen Jugendstrafprozessordnung vom 20. März 2009100 sachgemäss
-angewendet.
+der Schweizerischen Jugendstrafprozessordnung vom 20. März 2009101 sachgemäss angewendet.
 1
 
-99 sGS 951.1.
-100 Schweizerische Jugendstrafprozessordnung vom 20. März 2009 (SR 312.1; abgekürzt JStPO).
-
-28
-
-962.1
 Art. 67
 
 Zusammenarbeit
@@ -1615,14 +1607,19 @@ Die Informationen an andere Behörden und Privatpersonen richten sich nach
 Art. 33 dieses Erlasses.
 2
 
+100 sGS 951.1.
+101 Schweizerische Jugendstrafprozessordnung vom 20. März 2009 (SR 312.1; abgekürzt JStPO).
+
+29
+
+962.1
 Art. 68
 
-Mediation101
+Mediation102
 a) Einleitung
 
-Die Jugendanwaltschaft kann das Strafverfahren sistieren und eine geeignete Organisation oder Person mit der Durchführung eines Mediationsverfahrens beauftragen. Die Leitende Jugendanwältin oder der Leitende Jugendanwalt bestimmt,
-welche Personen und Organisationen zur Durchführung des Mediationsverfahrens
-geeignet sind.
+Die Jugendanwaltschaft kann das Strafverfahren sistieren und eine geeignete
+Organisation oder Person mit der Durchführung eines Mediationsverfahrens beauftragen. Die Leitende Jugendanwältin oder der Leitende Jugendanwalt bestimmt, welche Personen und Organisationen zur Durchführung des Mediationsverfahrens geeignet sind.
 1
 
 Der Auftrag erfolgt schriftlich. Er bezeichnet die Parteien, den Sachverhalt, die
@@ -1636,73 +1633,78 @@ Art. 69
 
 b) Verfahren
 
-Die Mediatorin oder der Mediator sorgt für einen fairen Ablauf des Mediationsverfahrens und versucht, eine Verständigung zwischen den Parteien herbeizuführen. Beweise werden nicht erhoben.
+Die Mediatorin oder der Mediator sorgt für einen fairen Ablauf des Mediations verfahrens und versucht, eine Verständigung zwischen den Parteien herbeizuführen. Beweise werden nicht erhoben.
 1
 
-Zieht eine Partei ihr Einverständnis zurück oder nimmt sie am Verfahren unentschuldigt nicht teil, gilt die Mediation als gescheitert.
+Zieht eine Partei ihr Einverständnis zurück oder nimmt sie am Verfahren un entschuldigt nicht teil, gilt die Mediation als gescheitert.
 2
 
-Die Mediatorin oder der Mediator erstattet der Jugendanwaltschaft schriftlich Bericht über das Ergebnis des Mediationsverfahrens und reicht eine allfällige Vereinbarung zwischen den Parteien ein. Ohne Zustimmung der Parteien werden keine
-Angaben über Zugeständnisse während des Mediationsverfahrens gemacht.
+Die Mediatorin oder der Mediator erstattet der Jugendanwaltschaft schriftlich
+Bericht über das Ergebnis des Mediationsverfahrens und reicht eine allfällige
+Vereinbarung zwischen den Parteien ein. Ohne Zustimmung der Parteien werden keine Angaben über Zugeständnisse während des Mediationsverfahrens gemacht.
 3
 
 Art. 70
 
 c) Abschluss
 
-Die Jugendanwaltschaft stellt das Verfahren ein, wenn zwischen den Parteien eine
-Einigung zustande gekommen ist und kein offensichtliches Missverhältnis zwischen deren Interessen vorliegt. Andernfalls wird das Strafverfahren weitergeführt.
+Die Jugendanwaltschaft stellt das Verfahren ein, wenn zwischen den Parteien
+eine Einigung zustande gekommen ist und kein offensichtliches Missverhältnis
+zwischen deren Interessen vorliegt. Andernfalls wird das Strafverfahren weitergeführt.
 1
 
-101 Art. 17 der Schweizerischen Jugendstrafprozessordnung vom 20. März 2009 (SR 312.1; abgekürzt JStPO).
-
-29
-
-962.1
-Das Verfahren kann offengehalten werden, bis die vereinbarten Leistungen erfüllt
-sind.
+Das Verfahren kann offengehalten werden, bis die vereinbarten Leistungen erfüllt sind.
 2
 
 3
 
 Die Einstellungsverfügung enthält die Parteivereinbarung.
 
+102 Art. 17 der Schweizerischen Jugendstrafprozessordnung vom 20. März 2009 (SR 312.1; abgekürzt JStPO).
+
+30
+
+962.1
 Art. 71
 
-Amtliche Verteidigung102
+Amtliche Verteidigung103
 
-Zuständig für die Anordnung einer amtlichen Verteidigung ist die Verfahrensleitung.
+Zuständig für die Anordnung einer amtlichen Verteidigung ist die Verfahrens leitung.
 1
 
 Art. 72
 
-Vorsorgliche Schutzmassnahmen103
+Vorsorgliche Schutzmassnahmen104
 
 Die Jugendanwaltschaft ordnet eine Schutzmassnahme vorsorglich an, wenn die
-persönliche, erzieherische oder gesundheitliche Betreuung auf andere Weise nicht
-gewährleistet werden kann.
+persönliche, erzieherische oder gesundheitliche Betreuung auf andere Weise
+nicht gewährleistet werden kann.
 1
 
 Art. 73
 1
 
-Vollzug der Untersuchungshaf104
+Vollzug der Untersuchungshaft 105
 
 Die Untersuchungshaft wird in der Regel im Jugendheim Platanenhof vollzogen.
 
 Der Vollzug an einem anderen Ort ist ausnahmsweise zulässig, sofern die oder
-der Jugendliche getrennt von erwachsenen Gefangenen untergebracht und die persönliche Betreuung durch eine Fachkraft gewährleistet sind.
+der Jugendliche getrennt von erwachsenen Gefangenen untergebracht und die
+persönliche Betreuung durch eine Fachkraft gewährleistet sind.
 2
 
 Art. 74
 
-Vollzug von Sanktionen105
+Vollzug von Sanktionen106
 a) Zuständigkeit
 
-Die Jugendanwältin oder der Jugendanwalt ordnet den Vollzug der gegenüber Jugendlichen verhängten Schutzmassnahmen und Strafen an und beaufsichtigt ihn.
+Die Jugendanwältin oder der Jugendanwalt ordnet den Vollzug der gegenüber
+Jugendlichen verhängten Schutzmassnahmen und Strafen an und beaufsichtigt
+ihn.
 1
 
-Der Sozialarbeiterin oder dem Sozialarbeiter der Jugendanwaltschaft können insbesondere übertragen werden:
+Der Sozialarbeiterin oder dem Sozialarbeiter der Jugendanwaltschaft können
+insbesondere übertragen werden:
 a) Aufsicht, persönliche Betreuung und Überwachung der ambulanten Behandlung;
 b) Begleitung während der Unterbringung und des Freiheitsentzugs;
 c) Organisation und Überwachung der persönlichen Leistung;
@@ -1710,15 +1712,6 @@ d) Begleitung während der Probezeit;
 e) Abklärung der finanziellen Verhältnisse von Unterhaltspflichtigen.
 2
 
-102 Art. 25 der Schweizerischen Jugendstrafprozessordnung vom 20. März 2009 (SR 312.1; abgekürzt JStPO).
-103 Art. 26 Bst. c der Schweizerischen Jugendstrafprozessordnung vom 20. März 2009 (SR 312.1;
-abgekürzt JStPO).
-104 Art. 28 der Schweizerischen Jugendstrafprozessordnung vom 20. März 2009 (SR 312.1; abgekürzt JStPO).
-105 Art. 42 f. der Schweizerischen Jugendstrafprozessordnung vom 20. März 2009 (SR 312.1; abgekürzt JStPO).
-
-30
-
-962.1
 Art. 75
 1
 
@@ -1726,9 +1719,16 @@ b) Freiheitsentzug
 
 Der Freiheitsentzug wird in einer geeigneten Einrichtung vollzogen.
 
-Der Vollzug in einem Gefängnis ist bei Fluchtgefahr oder Gefährdung der öffentlichen Sicherheit ausnahmsweise zulässig, sofern die oder der Jugendliche getrennt
-von erwachsenen Gefangenen untergebracht und die persönliche Betreuung durch
-eine Fachkraft gewährleistet sind.*
+103 Art. 25 der Schweizerischen Jugendstrafprozessordnung vom 20. März 2009 (SR 312.1; abgekürzt JStPO).
+104 Art. 26 Bst. c der Schweizerischen Jugendstrafprozessordnung vom 20. März 2009 (SR 312.1;
+abgekürzt JStPO).
+105 Art. 28 der Schweizerischen Jugendstrafprozessordnung vom 20. März 2009 (SR 312.1; abgekürzt JStPO).
+106 Art. 42 f. der Schweizerischen Jugendstrafprozessordnung vom 20. März 2009 (SR 312.1; abgekürzt JStPO).
+
+31
+
+962.1
+Der Vollzug in einem Gefängnis ist bei Fluchtgefahr oder Gefährdung der öffentlichen Sicherheit ausnahmsweise zulässig, sofern die oder der Jugendliche getrennt von erwachsenen Gefangenen untergebracht und die persönliche Betreuung durch eine Fachkraft gewährleistet sind.*
 2
 
 Die Jugendanwaltschaft kann den Vollzug des Freiheitsentzugs in einer besonderen Vollzugsform bewilligen.
@@ -1764,43 +1764,42 @@ Leitende Jugendanwältin oder der Leitende Jugendanwalt kann die Frist ausnahmsw
 
 Art. 77
 
-d) Vollzugskosten106
+d) Vollzugskosten107
 
 Kommt eine Kostenbeteiligung in Betracht, klärt die Jugendanwaltschaft die finanziellen Verhältnisse der Unterhaltspflichtigen und der oder des Jugendlichen
-ab. Die Unterhaltspflichtigen und die oder der Jugendliche geben die erforderlichen Auskünfte.
+ab. Die Unterhaltspflichtigen und die oder der Jugendliche geben die erforderli chen Auskünfte.
 1
 
-106 Art. 45 der Schweizerischen Jugendstrafprozessordnung vom 20. März 2009 (SR 312.1; abgekürzt JStPO).
-
-31
-
-962.1
 Die Jugendanwaltschaft verfügt die Kostenbeteiligung der oder des Jugendlichen
 und der Eltern.*
 a)* …
 b)* …
 2
 
+107 Art. 45 der Schweizerischen Jugendstrafprozessordnung vom 20. März 2009 (SR 312.1; abgekürzt JStPO).
+
+32
+
+962.1
 Art. 78
 
 e) Private Einrichtungen
 
-Das zuständige Departement kann privaten Einrichtungen die Bewilligung erteilen, Sanktionen des Bundesgesetzes über das Jugendstrafrecht vom 20. Juni 2003107
-zu vollziehen, sofern diese:
+Das zuständige Departement kann privaten Einrichtungen die Bewilligung erteilen, Sanktionen des Bundesgesetzes über das Jugendstrafrecht vom 20. Juni
+2003108 zu vollziehen, sofern diese:
 a) über eine klare Organisationsstruktur, ein schriftliches Vollzugskonzept und
 eine Hausordnung verfügen;
-b) Gewähr für eine korrekte und konsequente Führung und Betreuung der eingewiesenen Personen bieten.
+b) Gewähr für eine korrekte und konsequente Führung und Betreuung der ein gewiesenen Personen bieten.
 1
 
 Die Leitung der privaten Einrichtung kann besondere Sicherungsmassnahmen
-wie die Unterbringung in einem besonderen Zimmer oder einer Zelle und Disziplinarmassnahmen wie Zellen- oder Zimmereinschluss bis zu sieben Tagen anordnen, wenn:*
-1. die eingewiesene Person erhöht fluchtgefährlich ist, sich selbst oder Dritte gefährdet oder die Ordnung in der Einrichtung unmittelbar und schwer stört;
+wie die Unterbringung in einem besonderen Zimmer oder einer Zelle und Diszi plinarmassnahmen wie Zellen- oder Zimmereinschluss bis zu sieben Tagen anordnen, wenn:*
+1. die eingewiesene Person erhöht fluchtgefährlich ist, sich selbst oder Dritte ge fährdet oder die Ordnung in der Einrichtung unmittelbar und schwer stört;
 2. schwer oder wiederholt vorsätzlich oder grobfahrlässig die Ordnung in der
 Einrichtung verletzt hat, namentlich durch Flucht, Fluchtversuch und Fluchthilfe, Tätlichkeiten oder Drohungen gegen das Betreuungspersonal, gegen
-Miteingewiesene oder Drittpersonen, Ein- und Ausführen, Herstellung, Besitz
-und Weitergabe von verbotenen Gegenständen und Suchtmitteln, insbesondere von Waffen, Drogen und Alkohol;
-3. die Disziplinarfehler, die Disziplinarmassnahmen und das Verfahren in einem
-Disziplinarreglement schriftlich festgehalten sind.
+Miteingewiesene oder Drittpersonen, Ein- und Ausführen, Herstellung,
+Besitz und Weitergabe von verbotenen Gegenständen und Suchtmitteln, insbesondere von Waffen, Drogen und Alkohol;
+3. die Disziplinarfehler, die Disziplinarmassnahmen und das Verfahren in ei nem Disziplinarreglement schriftlich festgehalten sind.
 2
 
 3
@@ -1810,40 +1809,42 @@ Die Einrichtungen unterstehen der Aufsicht des zuständigen Departementes.
 VII. Schlussbestimmungen
 Art. 79
 
-108
+109
 
 Art. 80
 
-109
+110
 
 Art. 81
 
-110
+111
 
-(7.)
-
-107 Art. 16 Abs. 4 und Art. 27 Abs. 6 des Bundesgesetzes über das Jugendstrafrecht vom 20. Juni
-2003 (SR 311.1; abgekürzt JStG).
-108 Änderungen bisherigen Rechts werden nicht aufgeführt.
-109 Änderungen bisherigen Rechts werden nicht aufgeführt.
-110 Änderungen bisherigen Rechts werden nicht aufgeführt.
-
-32
-
-962.1
 Art. 82
-1
 
 Aufhebung bisherigen Rechts
 
-Das Strafprozessgesetz vom 1. Juli 19991111 wird aufgehoben.
+1
 
+(7.)
+
+Das Strafprozessgesetz vom 1. Juli 19991112 wird aufgehoben.
+
+108 Art. 16 Abs. 4 und Art. 27 Abs. 6 des Bundesgesetzes über das Jugendstrafrecht vom 20. Juni
+2003 (SR 311.1; abgekürzt JStG).
+109 Änderungen bisherigen Rechts werden nicht aufgeführt.
+110 Änderungen bisherigen Rechts werden nicht aufgeführt.
+111 Änderungen bisherigen Rechts werden nicht aufgeführt.
+112 nGS 42–31 (sGS 962.1).
+
+33
+
+962.1
 Art. 83
 
 Übergangsrecht
 
 Die Übergangsbestimmungen der Schweizerischen Strafprozessordnung vom
-5. Oktober 2007112 werden sachgemäss angewendet.
+5. Oktober 2007113 werden sachgemäss angewendet.
 1
 
 Art. 84
@@ -1853,11 +1854,10 @@ Vollzugsbeginn
 
 Dieser Erlass wird ab 1. Januar 2011 angewendet.
 
-111 nGS 42–31 (sGS 962.1).
-112 Art. 448 bis 456 der Schweizerischen Strafprozessordnung vom 5. Oktober 2007 (SR 312.0;
+113 Art. 448 bis 456 der Schweizerischen Strafprozessordnung vom 5. Oktober 2007 (SR 312.0;
 abgekürzt StPO).
 
-33
+34
 
 962.1
 
@@ -1866,6 +1866,7 @@ Bestimmung
 Erlass
 Art. 1
 Art. 2a
+Art. 3, Abs. 2
 Art. 8, Abs. 1, c)
 Art. 10, Abs. 1, c)
 Art. 11, Abs. 1, f)
@@ -1903,11 +1904,10 @@ Art. 55, Abs. 2
 Art. 55, Abs. 3
 Art. 55, Abs. 4
 
-34
-
 Änderungstyp
 Grunderlass
 geändert
+eingefügt
 eingefügt
 geändert
 aufgehoben
@@ -1950,6 +1950,7 @@ nGS-Fundstelle
 45-102
 47–31
 2018-028
+2018-038
 2018-028
 2018-028
 2018-028
@@ -2007,6 +2008,7 @@ Erlassdatum
 30.01.2018
 30.01.2018
 30.01.2018
+30.01.2018
 25.01.2011
 29.04.2014
 30.01.2018
@@ -2032,6 +2034,7 @@ Vollzugsbeginn
 01.01.2011
 keine Angabe
 30.01.2018
+01.07.2018
 30.01.2018
 30.01.2018
 30.01.2018
@@ -2068,6 +2071,8 @@ keine Angabe
 01.01.2018
 01.01.2018
 01.01.2018
+
+35
 
 962.1
 Bestimmung
@@ -2209,6 +2214,7 @@ geändert
 geändert
 geändert
 eingefügt
+eingefügt
 geändert
 aufgehoben
 geändert
@@ -2224,6 +2230,7 @@ nGS-Fundstelle
 47–31
 2015-049
 2018-028
+2018-038
 2018-028
 2018-028
 2018-028
@@ -2248,6 +2255,9 @@ Erlassdatum
 30.01.2018
 30.01.2018
 30.01.2018
+30.01.2018
+
+36
 
 Vollzugsbeginn
 01.01.2011
@@ -2255,6 +2265,7 @@ keine Angabe
 keine Angabe
 01.06.2015
 30.01.2018
+01.07.2018
 30.01.2018
 30.01.2018
 30.01.2018
@@ -2270,6 +2281,7 @@ Art. 1
 Art. 14
 Art. 15, Abs. 3
 Art. 2a
+Art. 3, Abs. 2
 Art. 8, Abs. 1, c)
 Art. 10, Abs. 1, c)
 Art. 11, Abs. 1, f)
@@ -2278,8 +2290,6 @@ Art. 12, Abs. 1
 Art. 12, Abs. 1, d)
 Art. 12, Abs. 1, e)
 Art. 12, Abs. 1, f)
-
-35
 
 962.1
 Erlassdatum
@@ -2394,6 +2404,7 @@ Art. 59
 30.01.2018
 30.01.2018
 30.01.2018
+30.01.2018
 
 01.01.2018
 01.01.2018
@@ -2403,6 +2414,7 @@ Art. 59
 01.01.2018
 01.01.2018
 01.01.2018
+30.01.2018
 30.01.2018
 30.01.2018
 
@@ -2416,8 +2428,7 @@ Art. 62, Abs. 3, b)
 Art. 63, Abs. 2
 Art. 64a
 Art. 64b
-
-36
+Art. 64c
 
 Änderungstyp
 geändert
@@ -2462,6 +2473,7 @@ geändert
 geändert
 eingefügt
 eingefügt
+eingefügt
 
 nGS-Fundstelle
 2018-028
@@ -2499,56 +2511,6 @@ nGS-Fundstelle
 2018-028
 2018-028
 2018-028
-2018-028
-2018-028
-2018-028
-2018-028
-2018-028
-2018-028
-2018-028
-
-962.1
-Erlassdatum
-30.01.2018
-30.01.2018
-30.01.2018
-30.01.2018
-30.01.2018
-30.01.2018
-30.01.2018
-30.01.2018
-
-Vollzugsbeginn
-30.01.2018
-30.01.2018
-30.01.2018
-30.01.2018
-30.01.2018
-30.01.2018
-30.01.2018
-30.01.2018
-
-Bestimmung
-Art. 64c
-Art. 64d
-Art. 75, Abs. 2
-Art. 75a
-Art. 77, Abs. 2
-Art. 77, Abs. 2, a)
-Art. 77, Abs. 2, b)
-Art. 78, Abs. 2
-
-Änderungstyp
-eingefügt
-eingefügt
-geändert
-eingefügt
-geändert
-aufgehoben
-aufgehoben
-geändert
-
-nGS-Fundstelle
 2018-028
 2018-028
 2018-028
@@ -2559,3 +2521,51 @@ nGS-Fundstelle
 2018-028
 
 37
+
+962.1
+Erlassdatum
+30.01.2018
+30.01.2018
+30.01.2018
+30.01.2018
+30.01.2018
+30.01.2018
+30.01.2018
+
+38
+
+Vollzugsbeginn
+30.01.2018
+30.01.2018
+30.01.2018
+30.01.2018
+30.01.2018
+30.01.2018
+30.01.2018
+
+Bestimmung
+Art. 64d
+Art. 75, Abs. 2
+Art. 75a
+Art. 77, Abs. 2
+Art. 77, Abs. 2, a)
+Art. 77, Abs. 2, b)
+Art. 78, Abs. 2
+
+Änderungstyp
+eingefügt
+geändert
+eingefügt
+geändert
+aufgehoben
+aufgehoben
+geändert
+
+nGS-Fundstelle
+2018-028
+2018-028
+2018-028
+2018-028
+2018-028
+2018-028
+2018-028
