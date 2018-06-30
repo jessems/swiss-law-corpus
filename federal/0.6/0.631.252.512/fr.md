@@ -4,8 +4,8 @@ sr: "0.631.252.512"
 eli: "https://fedlex.data.admin.ch/eli/cc/1978/1281_1281_1281"
 title: "Convention douanière du 14 novembre 1975 relative au transport international de marchandises sous le couvert de carnets TIR (Convention TIR) (avec annexes)"
 lang: "fr"
-version: "2018-02-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/1281_1281_1281/20180223/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1978-1281_1281_1281-20180223-fr-pdf-a.pdf"
+version: "2018-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/1281_1281_1281/20180701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1978-1281_1281_1281-20180701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approuvée par l’Assemblée fédérale le 27 septembre 19771
 Instrument de ratification déposé par la Suisse le 3 février 1978
 Entrée en vigueur pour la Suisse le 3 août 1978
 
-(Etat le 23 février 2018)
+(Etat le 1er juillet 2018)
 
 Les Parties contractantes,
 désireuses de faciliter les transports internationaux de marchandises par véhicules
@@ -2016,7 +2016,6 @@ départ ou de destination sont situés dans un ou plusieurs pays, il peut y avoi
 plusieurs opérations TIR dans une même Partie contractante. Dans ces conditions, le segment national d’un transport TIR réalisé entre deux bureaux de
 douane consécutifs, que ce soit des bureaux de départ, de destination ou de
 passage, peut être considéré comme une opération TIR.
-
 59
 
 54
@@ -2030,8 +2029,9 @@ approuvées par le CF le 2 juin 1980 (RO 1980 1017), le 8 juil. 1981 (RO 1981 14
 (RO 2003 664 663; FF 1998 3293), par le CF le 8 mars 2002 (RO 2003 915), le
 26 sept. 2003 (RO 2004 2421), le 14 sept. 2005 (RO 2006 2045), la mod. en vigueur depuis le 12 août 2006 (RO 2007 1345), les mod. approuvées par le DFF le 3 oct. 2008
 (RO 2009 2507), le 1er juil. 2009 (RO 2009 4349), la mod. en vigueur pour la Suisse depuis le 1er janv. 2012 (RO 2012 6925), les mod. des 3 et 4 fév. 2011 (RO 2012 4567), les
-mod. approuvées par le DFF le 30 sept. 2014 (RO 2014 4423) et le 1er nov. 2016,
-en vigueur pour la Suisse depuis le 1er janv. 2017 (RO 2016 5263).
+mod. approuvées par le DFF le 30 sept. 2014 (RO 2014 4423), le 1er nov. 2016
+(RO 2016 5263) et la mod. du 30 mars 2018, en vigueur pour la Suisse depuis le
+1er juil. 2018 (RO 2018 3053).
 
 Conv. TIR 1975
 
@@ -2158,8 +2158,8 @@ augmenté des intérêts de retard éventuels.
 
 0.8.3
 
-Il est recommandé aux parties contractantes de limiter à une somme équivalente à 50 000 dollars des Etats-Unis par carnet TIR le montant maximum
-éventuellement exigible de l’association garante.
+Il est recommandé aux parties contractantes de limiter à une somme équivalente à 100 000 euros par carnet TIR le montant maximum éventuellement
+exigible de l’association garante.
 Pour un transport d’alcool et de tabac, dont le détail est donné ci-après et qui
 excède les seuils définis ci-dessous, il est recommandé aux autorités douanières de porter le montant maximum éventuellement exigible des associations garantes à une somme équivalant à 200 000 dollars des Etats-Unis:
 1. Alcool éthylique non dénaturé d’un titre alcoométrique volumique de
@@ -2731,6 +2731,11 @@ no 11 prévue à cet effet, la mention «Défectuosités réparées», le nom, l
 
 Annexe 8
 
+8.1a.6 Le Comité peut demander aux services compétents de l’ONU d’effectuer
+l’examen supplémentaire. A titre subsidiaire, le Comité peut décider
+d’engager un vérificateur externe indépendant et charger la Commission de
+contrôle TIR d’établir son mandat en fonction de l’objet et du but de la vérification tels que déterminés par lui. Ce mandat doit être approuvé par le
+Comité. Tout examen supplémentaire mené par un vérificateur externe indépendant donne lieu à l’établissement d’un rapport et d’une lettre d’observations qui sont soumis au Comité. Dans ce cas, le coût financier de l’engagement d’un vérificateur externe indépendant, y compris la procédure de passation de marché y relative, est imputé au budget de la Commission de contrôle TIR.
 8.9.1
 
 Les membres de la Commission de contrôle TIR sont compétents et expérimentés en matière d’application des procédures douanières, en particulier de
@@ -2744,13 +2749,6 @@ TIR peut élire un membre de remplacement. Dans ce cas, le membre qui sera
 élu ne restera en fonctions que pour la période de temps restante du mandat
 de son prédécesseur. Lorsqu’un membre de la Commission de contrôle TIR
 n’est pas en mesure, pour des raisons autres qu’une démission, d’honorer
-son mandat jusqu’à son terme, l’administration nationale du membre concerné devrait en aviser, par écrit, la Commission de contrôle TIR et le secrétariat TIR. Dans ce cas, le Comité de gestion peut élire un remplaçant pour
-la période de temps restante du mandat.
-
-8.10 b) Art. 10 let. b
-L’accord mentionné dans la note explicative à l’art. 6.2bis régira également
-les responsabilités de l’organisation internationale énoncées à l’al. b) du présent article, au cas où l’impression et la délivrance centralisées des carnets
-TIR seraient assurées par l’organisation internationale susmentionnée.
 
 68
 
@@ -2758,6 +2756,12 @@ Conv. TIR 1975
 
 0.631.252.512
 
+son mandat jusqu’à son terme, l’administration nationale du membre concerné devrait en aviser, par écrit, la Commission de contrôle TIR et le secrétariat TIR. Dans ce cas, le Comité de gestion peut élire un remplaçant pour
+la période de temps restante du mandat.
+8.10 b) Art. 10 let. b
+L’accord mentionné dans la note explicative à l’art. 6.2bis régira également
+les responsabilités de l’organisation internationale énoncées à l’al. b) du présent article, au cas où l’impression et la délivrance centralisées des carnets
+TIR seraient assurées par l’organisation internationale susmentionnée.
 8.13.1–1 Dispositions financières
 Au terme d’une période initiale de deux ans, les Parties contractantes à la
 Convention envisagent le financement de la Commission de contrôle TIR et
@@ -3919,20 +3923,23 @@ prise par les Parties contractantes, les associations et les organisations inter
 (3) Le Comité, par l’intermédiaire de la Commission de contrôle TIR, supervise
 l’application de la Convention aux niveaux national et international et apporte son
 appui.
-Art. 2
-Le secrétaire général de l’Organisation des Nations Unies fournit au Comité des services de secrétariat.
-Art. 3
-Le Comité procède, à sa première session de chaque année, à l’élection de son Président et de son Vice-Président.
-Art. 4
-Le Secrétaire général de l’Organisation des Nations Unies convoque le Comité, sous
-les auspices de la Commission économique pour l’Europe tous les ans, ainsi que sur
-
+(4) Le Comité doit recevoir et examiner les états financiers annuels vérifiés et le(s)
+rapport(s) de vérification soumis par l’organisation internationale en applications des
+obligations qui lui incombent en vertu des dispositions de la troisième partie de
+l’annexe 9. Dans le cadre de son examen et dans les limites de ces attributions à cet
+égard, le Comité peut demander à l’organisation internationale ou au vérificateur
+externe indépendant de lui communiquer des renseignements, précisions ou documents complémentaires.
+(5) Sans préjudice du contrôle mentionné au par. 4, le Comité peut, en se fondant sur
+une évaluation des risques, demander à ce qu’il soit procédé à des contrôles supplémentaires. Le Comité charge la Commission de contrôle TIR ou demande aux services compétents de l’ONU de procéder à l’évaluation des risques.
+Le Comité détermine l’étendue de ces contrôles supplémentaires, compte tenu de
+l’évaluation des risques effectuée par la Commission de contrôle TIR ou les services
+compétents des Nations unies.
 64
 
 Mise à jour selon la mod. approuvée par le CF le 14 mars 1994 (RO 1994 1161), la mod.
 du 27 juin 1997, approuvée par l’Ass. féd. le 24 sept. 1998 (RO 2003 664 663;
-FF 1998 3293) et la mod. approuvée par le DFF le 3 oct. 2008, en vigueur depuis le
-1er janv. 2009 (RO 2009 2507).
+FF 1998 3293), la mod. approuvée par le DFF le 3 oct. 2008 (RO 2009 2507) et la mod.
+du 30 mars 2018, en vigueur pour la Suisse depuis le 1er juil. 2018 (RO 2018 3053).
 
 111
 
@@ -3940,6 +3947,17 @@ FF 1998 3293) et la mod. approuvée par le DFF le 3 oct. 2008, en vigueur depuis
 
 Régime général douanier
 
+Les résultats de tous les examens visés au présent article doivent être conservés par
+la Commission de contrôle TIR et fournis pour examen à toutes les Parties contractantes.
+(6) La procédure de réalisation de contrôles supplémentaires doit être approuver par
+le Comité.
+Art. 2
+Le secrétaire général de l’Organisation des Nations Unies fournit au Comité des services de secrétariat.
+Art. 3
+Le Comité procède, à sa première session de chaque année, à l’élection de son Président et de son Vice-Président.
+Art. 4
+Le Secrétaire général de l’Organisation des Nations Unies convoque le Comité, sous
+les auspices de la Commission économique pour l’Europe tous les ans, ainsi que sur
 la demande des administrations compétentes d’au moins cinq Etats qui sont Parties
 contractantes.
 Art. 5
@@ -3957,6 +3975,12 @@ Art. 8
 En l’absence de dispositions pertinentes dans la présente annexe, le Règlement intérieur de la Commission économique pour l’Europe est applicable sauf si le Comité
 en décide autrement.
 
+112
+
+Conv. TIR 1975
+
+0.631.252.512
+
 Composition, fonctions et règlement intérieur de la Commission
 de contrôle TIR
 Art. 9
@@ -3969,13 +3993,6 @@ contrôle TIR sont rééligibles. Le mandat de la Commission de contrôle TIR do
 établi par le Comité de gestion.
 Art. 10
 La Commission de contrôle TIR:
-
-112
-
-Conv. TIR 1975
-
-0.631.252.512
-
 a)
 
 supervise l’application de la Convention, y compris le fonctionnement du
@@ -4018,6 +4035,12 @@ h)
 
 surveille le prix des carnets TIR.
 
+113
+
+0.631.252.512
+
+Régime général douanier
+
 Art. 11
 (1) Le Secrétaire de la Convention TIR convoque une session de la Commission à la
 demande du Comité de gestion ou à celle d’au moins trois membres de la Commission.
@@ -4032,12 +4055,6 @@ des comptes vérifiés. La Commission est représentée au Comité de gestion pa
 président.
 (5) La Commission examine toute information et toute question qui lui sont transmises par le Comité de gestion, les Parties contractantes, le Secrétaire de la Convention TIR, les associations nationales et les organisations internationales auxquelles il
 est fait référence dans l’art. 6 de la Convention. Ces organisations internationales ont
-113
-
-0.631.252.512
-
-Régime général douanier
-
 le droit de participer aux sessions de la Commission de contrôle TIR en qualité
 d’observateurs, à moins que le Président n’en décide autrement. Si nécessaire, toute
 autre organisation peut, à l’invitation du Président, participer en qualité d’observateur aux sessions de la Commission.
@@ -4065,10 +4082,10 @@ Accès au régime TIR
 Première partie
 Habilitation des associations à délivrer des carnets TIR et
 à se porter caution
-Conditions et prescriptions
+Conditions et prescriptions minimales
 (1) Pour être habilitée par les Parties contractantes à délivrer des carnets TIR et à se
 porter caution selon l’art. 6 de la Convention, une association devra satisfaire aux
-conditions et prescriptions ci-après:
+conditions et prescriptions minimales ci-après:
 a)
 
 Preuve qu’elle opère officiellement en tant qu’organisation établie sur le territoire de la Partie contractante où l’habilitation a été délivrée depuis au
@@ -4114,8 +4131,8 @@ Introduite par la mod. du 27 juin 1997, approuvée par l’Ass. féd. le 24 sept
 (RO 2003 663 664; FF 1998 3293). Mise à jour selon la mod. approuvée par le CF le
 21 déc. 2005, en vigueur pour la Suisse depuis le 1er avril 2006 (RO 2006 1157), la mod.
 en vigueur pour la Suisse depuis le 1er janv. 2012 (RO 2012 6925), les mod. approuvées
-par le DFF le 26 juin 2013 (RO 2013 2789) et le 30 sept. 2014, en vigueur pour la Suisse
-depuis le 1er janv. 2015 (RO 2014 4423).
+par le DFF le 26 juin 2013 (RO 2013 2789), le 30 sept. 2014 (RO 2014 4423) et la mod.
+du 30 mars 2018, en vigueur pour la Suisse depuis le 1er juil. 2018 (RO 2018 3053).
 
 115
 
@@ -4175,7 +4192,7 @@ Conv. TIR 1975
 trois (3) mois après la date de la révocation.
 (6) L’habilitation d’une association dans les conditions énoncées ci dessus ne préjugera pas les responsabilités et engagements incombant à cette association en vertu de
 la Convention.
-(7) Les conditions et prescriptions stipulées plus haut ne préjugent pas les conditions et prescriptions supplémentaires que les Parties contractantes souhaiteraient
+(7) Les conditions et prescriptions stipulées plus haut ne préjugent pas les conditions et prescriptions supplémentaires que chaque Partie contractante souhaiterait
 éventuellement prescrire.
 
 Deuxième partie
@@ -4288,7 +4305,7 @@ si disponible
 le cas échéant
 
 Pour toute personne faisant l’objet d’une demande d’habilitation transmise par
-l’association agréée, les informations ci-après, au minimum, devront être fournies
+l’association autorisée, les informations ci-après, au minimum, devront être fournies
 aux autorités compétentes:
 
 118
@@ -4432,6 +4449,25 @@ agissant en son nom, un accord écrit qui prévoira l’acceptation par l’orga
 Conv. TIR 1975
 
 0.631.252.512
+
+o)
+
+Tenir des registres et des comptes séparés comprenant des renseignements et
+documents relatifs à l’organisation et au fonctionnement d’un système de garantie international et à l’impression et à la distribution des carnets TIR;
+
+p)
+
+Coopérer pleinement et diligemment, notamment en donnant au personnel
+des services compétents de l’ONU, ou de toute autre entité compétente
+dûment autorisée l’accès au registres et au comptes susmentionnés et en facilitant à tout moment la réalisation par ledit personnel de contrôles et vérifications supplémentaires au nom des Parties contractantes, conformément
+aux dispositions des par. 5 et 6 de l’art. 1a de l’annexe 8;
+
+q)
+
+Engager un vérificateur externe indépendant pour vérifier chaque année les
+registres et comptes mentionnés à l’al. o). La vérification externe se déroule
+dans le respect des Normes d’audit internationales (ISA) et doit donner lieu
+à l’établissement d’un rapport annuel de vérification et d’une lettre d’observations qui sont communiqués au Comité.
 
 (3) Lorsque l’organisation internationale est informée par une association garante
 d’une demande de paiement, elle doit, dans un délai de trois (3) mois, informer
@@ -4733,8 +4769,6 @@ Signature sans
 réserve de ratification
 (Si)
 
-Entrée en vigueur
-
 Afghanistan*
 Albanie*
 Algérie*
@@ -4771,63 +4805,83 @@ Israël
 Italie*
 Jordanie
 
-23 septembre 1982 A
+23 septembre
 4 janvier
-1985 A
 28 février
-1989 A
-20 décembre 1982
-8 décembre 1993 A
+20 décembre
+8 décembre
 13 mai
-1977
 12 juin
-1996 A
 5 avril
-1993 A
-20 décembre 1982
-1er septembre 1993 S
+20 décembre
+1er septembre
 20 octobre
-1977
 21 octobre
-1980 A
 6 octobre
-1982 A
 5 juillet
-2016 A
 7 août
-1981 A
 29 janvier
-1982 A
 3 août
-1992 S
-20 décembre 1982
-20 décembre 1982
+20 décembre
+20 décembre
 20 avril
-2007 A
 11 août
-1982 A
-21 septembre 1992 A
-18 septembre 1981 A
+21 septembre
+18 septembre
 27 février
-1978
-30 décembre 1976 Si
+30 décembre
 24 mars
-1994 A
 15 mai
-1980
 9 mars
-1978
 15 juin
-2017 A
 11 octobre
-1989 A
 16 août
-1984 A
-20 décembre 1982
+20 décembre
 14 février
+20 décembre
+24 décembre
+
+67
+
+126
+
+Entrée en vigueur
+
+1982 A
+1985 A
+1989 A
+1982
+1993 A
+1977
+1996 A
+1993 A
+1982
+1993 S
+1977
+1980 A
+1982 A
+2016 A
+1981 A
+1982 A
+1992 S
+1982
+1982
+2007 A
+1982 A
+1992 A
+1981 A
+1978
+1976 Si
+1994 A
+1980
+1978
+2017 A
+1989 A
 1984 A
-20 décembre 1982
-24 décembre 1985 A
+1982
+1984 A
+1982
+1985 A
 
 23 mars
 4 juillet
@@ -4864,10 +4918,6 @@ Jordanie
 14 août
 20 juin
 24 juin
-
-67
-
-126
 
 1983
 1985
