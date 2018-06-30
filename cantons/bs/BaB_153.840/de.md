@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "BaB 153.840"
 title: "Gebührenreglement der Zentralen Dienste"
 lang: "de"
-version: "2014-04-25"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/BaB%20153.840/versions/2926/show_as_json"
+version: "2018-07-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/BaB%20153.840/versions/4429/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5088"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ BaB 153.840
 
 Gebührenreglement der Zentralen Dienste
 
-Vom 4. Februar 2014 (Stand 25. April 2014)
+Vom 4. Februar 2014 (Stand 1. Juli 2018)
 
 Der Bürgerrat der Stadt Basel,
 
@@ -46,6 +46,20 @@ beschliesst:
 - b) die Bearbeitung eines Gesuchs für die vollständige/teilweise Befreiung vom Sprachtest
 
 <sup>2</sup> Bei einer teilweisen Befreiung vom Sprachtest reduziert sich die Sprachtestgebühr um die Hälfte.
+
+###### § 3a \* Kurse
+
+<sup>1</sup> Die Zentralen Dienste erheben folgende Gebühren:
+
+- a) Kompaktkurs
+  -  Einzelperson
+  -  Ehepaar/Familie
+- b) Fit für Basel
+  -  Einzelperson
+  -  Ehepaar/Familie
+- c) Politische Rechte
+  -  Einzelperson
+  -  Ehepaar/Familie
 
 ###### § 4 Vorauszahlungspflicht
 
@@ -97,12 +111,14 @@ KB 24.04.2014
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
 | 04.02.2014 | 25.04.2014 | Erlass | Erstfassung | KB 24.04.2014 |
+| 19.12.2017 | 01.07.2018 | § 3a | eingefügt | KB 09.05.2018 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 04.02.2014 | 25.04.2014 | Erstfassung | KB 24.04.2014 |
+| § 3a | 19.12.2017 | 01.07.2018 | eingefügt | KB 09.05.2018 |
 
 [^1]: SG 121.100.
 [^2]: SG 153.800.
