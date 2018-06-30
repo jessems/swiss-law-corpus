@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "643.11"
 title: "Verordnung über das Gymnasium (Maturitätsschule und Fachmittelschule)"
 lang: "de"
-version: "2016-08-01"
-source: "https://www.lexfind.ch/tolv/7371/de"
+version: "2018-07-01"
+source: "https://www.lexfind.ch/tolv/7375/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2034"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Verordnung
 über das Gymnasium * (Maturitätsschule und
 Fachmittelschule)
-Vom 13. Mai 2003 (Stand 1. August 2016)
+Vom 13. Mai 2003 (Stand 1. Juli 2018)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf § 74 Absatz 2 der Verfassung des Kantons Basel-Landschaft vom
@@ -35,7 +35,7 @@ für die Maturitätsschule des Regionalen Gymnasiums Laufental-Thierstein und de
 § 2
 Schultermine
 1
-Die Bildungs-, Kultur- und Sportdirektion legt Beginn und Dauer des Schuljahres sowie die Schulferien fest.
+Die Bildungs-, Kultur- und Sportdirektion legt Beginn und Dauer des Schul jahres sowie die Schulferien fest.
 2
 Die Termine werden mindestens 18 Monate vor Beginn des Schuljahres allen
 Schulbeteiligten mitgeteilt und in den Medien veröffentlicht.
@@ -90,7 +90,8 @@ Die Bildungs-, Kultur- und Sportdirektion kann Schuleinstellungen in Rücksprach
 festlegen.
 3
 Für die Bewilligung der nicht von der Bildungs-, Kultur- und Sportdirektion
-festgelegten Schuleinstellungen ist der Schulrat auf Antrag der Schulleitung zuständig.
+festgelegten Schuleinstellungen ist der Schulrat auf Antrag der Schulleitung
+zuständig.
 § 5
 Unterrichtszeiten
 1
@@ -123,7 +124,7 @@ Ausserordentlicher Schulaustritt
 Schülerinnen und Schüler, welche vor Beendigung des Gymnasiums austreten, melden sich bei der Schulleitung schriftlich ab.
 2
 Vorzeitig austretende Schülerinnen und Schüler erhalten auf ihren Wunsch
-von der Schulleitung eine schriftliche Bestätigung für die Zeit ihres Schulbesuches am Gymnasium und die zuletzt besuchte Klasse.
+von der Schulleitung eine schriftliche Bestätigung für die Zeit ihres Schulbesu ches am Gymnasium und die zuletzt besuchte Klasse.
 
 2 Klassen- und Kursbildung
 § 8*
@@ -139,8 +140,7 @@ d. * Italienisch;
 e. * Spanisch;
 f. * Wirtschaft und Recht;
 g. * Bildnerisches Gestalten;
-h. * Musik (an den Gymnasien in Liestal, Münchenstein, Muttenz und
-Oberwil);
+h. * Musik (an den Gymnasien in Liestal, Münchenstein, Muttenz und Oberwil);
 *
 i.
 Griechisch (am Gymnasium Liestal);
@@ -186,7 +186,7 @@ Klassenbildung
 Die Dienststelle Gymnasien koordiniert die Klassenbildung der Gymnasien
 und genehmigt deren Klassenbildungspläne. *
 2
-Sie berücksichtigt dabei die verfügbaren Kapazitäten, die kantonalen Klassenbildungsnormen sowie die Bestimmungen des Regionalen Schulabkommens vom 19. August 20081), des Vertrags vom 27. November 20012) über das
+Sie berücksichtigt dabei die verfügbaren Kapazitäten, die kantonalen Klas senbildungsnormen sowie die Bestimmungen des Regionalen Schulabkommens vom 19. August 20081), des Vertrags vom 27. November 20012) über das
 Regionale Gymnasium Laufental-Thierstein und des Vertrags vom 2. Juni
 19983) über die Aufnahme von Schülerinnen und Schülern des Kantons Aargau
 an basellandschaftlichen Gymnasien. *
@@ -300,11 +300,11 @@ für die Berufsfeld-Ergänzungskurse beträgt die mittlere Teilnehmerzahl
 andern Berufsfeld-Fächern oder Freifächern zusammengelegt werden,
 werden geführt, falls die entsprechenden Fächer zustande gekommen
 sind;
-f. * der Berufsfeld-Ergänzungskurs Instrumentalunterricht wird in Abweichung
-von Buchstabe e im Einzelunterricht erteilt und zählt nicht mit zur mittleren Teilnehmerzahl.
+f. * der Berufsfeld-Ergänzungskurs Instrumentalunterricht wird in Abweichung von Buchstabe e im Einzelunterricht erteilt und zählt nicht mit zur
+mittleren Teilnehmerzahl.
 4
 Für den Methodenzentrierten Unterricht stehen zusätzlich 0,5 Jahreslektionen
-als Pool für die Arbeit am Portfolio, selbst organisierten Lernen und Lernberatung zur Verfügung. *
+als Pool für die Arbeit am Portfolio, selbst organisierten Lernen und Lernbera tung zur Verfügung. *
 5
 Für die Projektarbeit stehen pro 3 laut Stundentafel zu erteilenden Lektionen
 zusätzlich höchstens 3 weitere zur Verfügung. In diesem Rahmen können
@@ -378,7 +378,8 @@ l. * das Medienkonzept.
 § 15
 Zielsetzung
 1
-Die Schulen führen selber regelmässig eine interne Evaluation über die Qualität ihrer Arbeit durch, um Steuerungswissen für ihre weitere Entwicklung zu erhalten.
+Die Schulen führen selber regelmässig eine interne Evaluation über die Qualität ihrer Arbeit durch, um Steuerungswissen für ihre weitere Entwicklung zu
+erhalten.
 § 16
 Inhalt
 1
@@ -451,7 +452,7 @@ die Integration der Genderthematik als Querschnittsaufgabe.
 § 20
 Durchführung
 1
-Die Bildungs-, Kultur- und Sportdirektion ist für die regelmässige Durchführung der externen Evaluation verantwortlich und bestimmt die Evaluationsbereiche. Die Schulen haben das Recht, einen Evaluationsbereich selber festzulegen.
+Die Bildungs-, Kultur- und Sportdirektion ist für die regelmässige Durchführung der externen Evaluation verantwortlich und bestimmt die Evaluationsbereiche. Die Schulen haben das Recht, einen Evaluationsbereich selber festzu legen.
 2
 Die externe Evaluation wird von interdisziplinär zusammengesetzten Evaluationsteams durchgeführt, die vom Amt für Volksschulen eingesetzt werden.
 3
@@ -467,8 +468,7 @@ GS 34.0985
 
 4
 
-Nach der Durchführung verfasst das Evaluationsteam zuhanden des Schulrats, der Schulleitung und der Evaluationsstelle einen Bericht, der seine Beobachtungen, eine Beurteilung und Empfehlungen zur Qualitätsentwicklung enthält. Die Evaluationsstelle und das Evaluationsteam haben kein Weisungsrecht
-gegenüber der Schule.
+Nach der Durchführung verfasst das Evaluationsteam zuhanden des Schulrats, der Schulleitung und der Evaluationsstelle einen Bericht, der seine Beob achtungen, eine Beurteilung und Empfehlungen zur Qualitätsentwicklung enthält. Die Evaluationsstelle und das Evaluationsteam haben kein Weisungsrecht gegenüber der Schule.
 § 21 *
 Evaluationsstelle
 1
@@ -593,7 +593,8 @@ administrativen Belange ihrer Schulen zuständig;
 b.
 sie beteiligen die Lehrerinnen und Lehrer an wichtigen Entscheidungsprozessen ihrer Schulen;
 c.
-sie sorgen für eine altersgemässe Mitwirkung der Schülerinnen und Schüler an wichtigen Entscheidungsprozessen ihrer Schulen;
+sie sorgen für eine altersgemässe Mitwirkung der Schülerinnen und
+Schüler an wichtigen Entscheidungsprozessen ihrer Schulen;
 d.
 sie gewährleisten die Mitwirkung der Erziehungsberechtigten am Entwicklungsprozess ihrer Schulen;
 e.
@@ -697,6 +698,74 @@ Der Aufgabenkatalog kann nach den Bedürfnissen und Schulen ergänzt werden.
 
 …
 
+5.1a Schulleitungskonferenz *
+§ 35a * Schulleitungskonferenz Gymnasien
+1
+Die Mitglieder der Schulleitungen der Gymnasien bilden die Schulleitungskonferenz der Gymnasien.
+2
+Die Schulleitungskonferenz berät und unterstützt die Hauptabteilungsleitung
+Mittelschulen der Dienststelle Berufsbildung, Mittelschulen und Hochschulen.
+3
+Zu ihren Aufgaben gehören insbesondere:
+a.
+die Behandlung der schulübergreifenden Geschäfte, insbesondere die
+Weiterentwicklung der Gymnasien in pädagogischen Belangen;
+b.
+die Koordination der Klassen- und Kursbildung;
+c.
+die Festlegung des Anmeldetermins für die aus der Sekundarschule eintretenden Schülerinnen und Schüler in Absprache mit dem Amt für Volks schulen;
+d.
+die Absprache über die Aufnahme von Schülerinnen und Schülern in
+Spezialfällen;
+e.
+die Koordination der Lehrpläne und des Unterrichtsbetriebs;
+f.
+die Koordination der Beurlaubungspraxis für die Schülerinnen und Schüler und die Lehrerinnen und Lehrer;
+g.
+die Festlegung der Termine der Abschlussprüfungen und Abschlussfeiern;
+h.
+die Koordination der Abschlussprüfungen, insbesondere der Erlass von
+inhaltlichen und formalen Rahmenbedingungen zur Sicherstellung der
+Vergleichbarkeit und Qualität derselben;
+i.
+die Konzeption der externen Evaluation der Gymnasien;
+j.
+die Umsetzung der Anstellungspolitik im Bereich der Lehrkräfte und
+Schuldienstangestellten im Rahmen der kantonalen Vorgaben;
+k.
+die Planung des Bedarfs und der Nutzung des Schulraums;
+l.
+die regelmässige Konsultation der Interessenvertreter und Organe der
+Gymnasiallehrerinnen- und Gymnasiallehrer über ihre das Bildungsangebot betreffenden Absichten;
+m. die Sicherstellung der Information der Öffentlichkeit über die Ausbildungen an den Gymnasien (Maturitätsschule und Fachmittelschule);
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0985
+
+14
+
+643.11
+
+n.
+
+die Vertretung der Gymnasien in sie betreffenden Fragen auf regionaler
+und schweizerischer Ebene sowie gegenüber Zubringer- und Abnehmerschulen;
+die Koordination der Bildungsgänge mit den Abteilungen P und E der Sekundarschulen.
+
+o.
+
+§ 35b * Leitungskonferenz der Fachmittelschulen
+1
+Die Leiterinnen oder Leiter der Fachmittelschulen bilden die Leitungskonferenz der Fachmittelschulen.
+2
+Die Leitung der Konferenz wird in zweijährigem Turnus von einer Leiterin
+oder einem Leiter einer Fachmittelschule wahrgenommen.
+3
+Die Leitungskonferenz der Fachmittelschulen berät und unterstützt die Hauptabteilungsleitung Mittelschulen der Dienstelle Berufsbildung, Mittelschulen und
+Hochschulen.
+4
+Ihre Tätigkeiten richten sich nach den in § 35a vorgesehenen Aufgaben in
+Bezug auf die Fachmittelschulen, soweit diese nicht der Schulleitungskonferenz Gymnasien zugeordnet sind.
 5.2 Schulrat
 § 36
 Zusammensetzung
@@ -713,10 +782,8 @@ er legt auf Antrag der Schulleitung deren Organisation fest;
 c.
 er unterstützt die Lehrkräfte in ihrem Auftrag.
 2
-Die Schulräte der Gymnasien können sich zur Koordination ihrer Aufgaben zu
-gemeinsamen Sitzungen treffen, die von der Präsidentin oder dem Präsidenten
-des Schulrats desjenigen Gymnasiums geleitet werden, das den Vorsitz der
-Schulleitungskonferenz innehat.
+Die Schulräte der Gymnasien können sich zur Koordination ihrer Aufgaben
+zu gemeinsamen Sitzungen treffen, die von der Präsidentin oder dem Präsidenten des Schulrats desjenigen Gymnasiums geleitet werden, das den Vorsitz der Schulleitungskonferenz innehat.
 § 38 *
 
 …
@@ -726,27 +793,28 @@ Unterrichtsbesuche
 1
 Die Mitglieder des Schulrates können bei Lehrerinnen und Lehrern ihrer
 Schule nach vorheriger Absprache Unterrichtsbesuche durchzuführen.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0985
+
+15
+
+643.11
+
 2
+
 Sie verschaffen sich dabei einen Einblick in die Arbeit der Schule und ihrer
 Lehrerinnen und Lehrer.
 § 40
 Lehrerinnen- und Lehrervertretung
 1
 Die Vertretung der Lehrerinnen und Lehrer im Schulrat besteht aus 1 bis
-2 Personen, die für eine Amtszeit von 2 Jahren gewählt werden. Eine Wieder wahl ist möglich.
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.0985
-
-14
-
-643.11
-
+2 Personen, die für eine Amtszeit von 2 Jahren gewählt werden. Eine Wiederwahl ist möglich.
 § 41
 Schülerinnen- und Schülervertretung
 1
-Die Schülerinnen- und Schülervertretung im Schulrat besteht aus 1 bis 2 Personen, die für eine Amtszeit von 1 Jahr gewählt werden. Eine Wiederwahl ist
+Die Schülerinnen- und Schülervertretung im Schulrat besteht aus 1 bis 2 Per sonen, die für eine Amtszeit von 1 Jahr gewählt werden. Eine Wiederwahl ist
 möglich.
 
 6 Disziplinarwesen
@@ -760,7 +828,9 @@ b.
 zusätzliche Hausaufgaben;
 c.
 kurze Wegweisung vom Unterricht;
-d. * Zusatzarbeit innerhalb der Unterrichtszeit;
+*
+d.
+Zusatzarbeit innerhalb der Unterrichtszeit;
 e.
 Aussprache mit den Erziehungsberechtigten bzw. mit den volljährigen
 Schülerinnen und Schülern;
@@ -777,21 +847,22 @@ Schülers.
 Eingezogene Gegenstände sind spätestens nach dem Ende des Nachmittagsunterrichtes der Schülerin oder dem Schüler zurückzugeben. Die weitere
 Behandlung gefährlicher Gegenstände besprechen die Lehrerinnen und Lehrer
 mit der Schulleitung.
-3
-Macht das Verhalten einer Schülerin oder eines Schülers eine Weiterführung
-des Unterrichts unzumutbar, kann die Lehrerin oder der Lehrer bei der Schulleitung die sofortige Versetzung der fehlbaren Schülerin oder des fehlbaren
-Schülers in eine andere Klasse für die Dauer des Verfahrens beantragen. Die
-Schulleitung verfügt die sofortige provisorische Versetzung, sofern sie nach einer summarischen Prüfung des Sachverhalts zur Auffassung gelangt, dass
-eine solche gerechtfertigt ist.
 
 * Änderungstabellen am Schluss des Erlasses
 
 GS 34.0985
 
-15
+16
 
 643.11
 
+3
+
+Macht das Verhalten einer Schülerin oder eines Schülers eine Weiterführung
+des Unterrichts unzumutbar, kann die Lehrerin oder der Lehrer bei der Schulleitung die sofortige Versetzung der fehlbaren Schülerin oder des fehlbaren
+Schülers in eine andere Klasse für die Dauer des Verfahrens beantragen. Die
+Schulleitung verfügt die sofortige provisorische Versetzung, sofern sie nach einer summarischen Prüfung des Sachverhalts zur Auffassung gelangt, dass
+eine solche gerechtfertigt ist.
 § 43 *
 Massnahmen der Schulleitung
 1
@@ -819,14 +890,8 @@ Art und Dauer der Massnahme werden nach dem Verschulden der Schülerin
 oder des Schülers, nach den Umständen des Falles und nach der Beeinträchtigung des Schulbetriebes festgesetzt.
 § 43c * Rechtliches Gehör
 1
-Jede Schülerin und jeder Schüler, gegen die oder den eine Massnahme gemäss § 42 Absatz 1 Buchstaben d-i, § 43 und § 43a vorgesehen ist, hat Anspruch darauf, vorher angehört zu werden. Die Anhörung erfolgt in der Regel
+Jede Schülerin und jeder Schüler, gegen die oder den eine Massnahme ge mäss § 42 Absatz 1 Buchstaben d-i, § 43 und § 43a vorgesehen ist, hat Anspruch darauf, vorher angehört zu werden. Die Anhörung erfolgt in der Regel
 mündlich.
-2
-Vor der Verfügung von Disziplinarmassnahmen durch die Schulleitung und
-den Schulrat gemäss § 43 Buchstaben b-e und § 43a sind bei minderjährigen
-Schülerinnen und Schülern auch die Erziehungsberechtigten anzuhören. Bei
-volljährigen Schülerinnen und Schülern werden die Eltern oder Inhaberinnen
-oder Inhaber eines vormundschaftlichen Mandats, das die persönliche Fürsorge umfasst, informiert.
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -834,9 +899,16 @@ GS 34.0985
 
 643.11
 
-16
-7 Schlussbestimmungen
+17
+2
 
+Vor der Verfügung von Disziplinarmassnahmen durch die Schulleitung und
+den Schulrat gemäss § 43 Buchstaben b-e und § 43a sind bei minderjährigen
+Schülerinnen und Schülern auch die Erziehungsberechtigten anzuhören. Bei
+volljährigen Schülerinnen und Schülern werden die Eltern oder Inhaberinnen
+oder Inhaber eines vormundschaftlichen Mandats, das die persönliche Fürsorge umfasst, informiert.
+
+7 Schlussbestimmungen
 § 44
 Aufhebung bisherigen Rechts
 1
@@ -844,10 +916,10 @@ Mit dieser Verordnung werden aufgehoben:
 a.
 Schulordnung vom 19. März 19851) für die Gymnasien;
 b.
-Reglement vom 20. August 20022) über die Bildung von Klassen und
+Reglement vom 20. August 2002 2) über die Bildung von Klassen und
 Kursen an den Gymnasien (Klassenbildungsreglement Gymnasien);
 c.
-Verordnung vom 5. Januar 1988 3) über die Typenverteilung an den Gymnasien.
+Verordnung vom 5. Januar 19883) über die Typenverteilung an den Gymnasien.
 § 44a * Übergangsbestimmung zur Änderung vom 17. Mai 2010
 1
 Für Schülerinnen und Schüler, die im Schuljahr 2011/2012 die 3. Klasse der
@@ -873,7 +945,7 @@ GS 34.0985
 
 643.11
 
-17
+18
 
 Änderungstabelle - Nach Beschluss
 Beschluss
@@ -1272,7 +1344,7 @@ GS 34.0985
 
 643.11
 
-18
+19
 Beschluss
 
 Inkraft seit
@@ -1633,13 +1705,43 @@ aufgehoben
 
 GS 2016.036
 
+10.04.2018
+
+01.07.2018
+
+Titel 5.1a
+
+eingefügt
+
+GS 2018.026
+
+10.04.2018
+
+01.07.2018
+
+§ 35a
+
+eingefügt
+
+GS 2018.026
+
+10.04.2018
+
+01.07.2018
+
+§ 35b
+
+eingefügt
+
+GS 2018.026
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 34.0985
 
 643.11
 
-19
+20
 
 Änderungstabelle - Nach Artikel
 Element
@@ -2038,7 +2140,7 @@ GS 34.0985
 
 643.11
 
-20
+21
 Element
 
 Beschluss
@@ -2258,6 +2360,36 @@ GS 37.530
 aufgehoben
 
 GS 37.69
+
+Titel 5.1a
+
+10.04.2018
+
+01.07.2018
+
+eingefügt
+
+GS 2018.026
+
+§ 35a
+
+10.04.2018
+
+01.07.2018
+
+eingefügt
+
+GS 2018.026
+
+§ 35b
+
+10.04.2018
+
+01.07.2018
+
+eingefügt
+
+GS 2018.026
 
 § 37 Abs. 1, lit. a.
 
