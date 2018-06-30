@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "941.1"
 title: "Gerichtsgesetz"
 lang: "de"
-version: "2017-06-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/941.1/versions/2224/show_as_json"
+version: "2018-07-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/941.1/versions/2403/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14101"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gerichtsgesetz
 
 (GerG)
 
-vom 02.04.1987 (Stand 01.06.2017)
+vom 02.04.1987 (Stand 01.07.2018)
 
 Der Grosse Rat des Kantons St.Gallen
 
@@ -135,9 +135,9 @@ als Gesetz:[^5]
 
 ###### Art. 11\* Kantonsgericht a) Zusammensetzung
 
-<sup>1</sup> Dem Kantonsgericht gehören als Mitglieder hauptamtliche Richterinnen oder Richter in der erforderlichen Zahl an.
+<sup>1</sup> Dem Kantonsgericht gehören als Mitglieder hauptamtliche und nebenamtliche Richterinnen oder Richter in der erforderlichen Zahl an.\*
 
-<sup>2</sup> Die hauptamtlichen Mitglieder des Kreisgerichtes sind Ersatzrichterinnen oder Ersatzrichter. Weitere Ersatzrichterinnen oder Ersatzrichter werden nach Bedarf bestellt.
+<sup>2</sup> Die hauptamtlichen Mitglieder des Kreisgerichtes sind Ersatzrichterinnen oder Ersatzrichter.\*
 
 ###### Art. 12\* b) Rechtsprechung
 
@@ -145,7 +145,13 @@ als Gesetz:[^5]
 
 ###### Art. 13\* Handelsgericht
 
-<sup>1</sup> Dem Handelsgericht gehören zwei Mitglieder des Kantonsgerichtes als Präsidentin bzw. Präsident und als Vizepräsidentin bzw. Vizepräsident sowie Handelsrichterinnen oder Handelsrichter in der erforderlichen Zahl an.
+<sup>1</sup> Dem Handelsgericht gehören an:\*
+
+- a)\* ein hauptamtliches Mitglied des Kantonsgerichtes als Präsidentin bzw. Präsident;
+- b)\* drei hauptamtliche Mitglieder des Kantonsgerichtes als Vizepräsidentinnen bzw. Vizepräsidenten;
+- c)\* Handelsrichterinnen oder Handelsrichter in der erforderlichen Zahl.
+
+<sup>1<sup>bis</sup></sup> Die weiteren Mitglieder des Kantonsgerichtes sind Ersatzrichterinnen und Ersatzrichter.\*
 
 <sup>2</sup> Das Handelsgericht spricht Recht in der Besetzung von zwei Kantonsrichterinnen oder Kantonsrichtern und drei Handelsrichterinnen oder Handelsrichtern. Vorbehalten bleibt die Zuständigkeit der Präsidentin oder des Präsidenten als Einzelrichterin bzw. Einzelrichter.
 
@@ -222,7 +228,7 @@ als Gesetz:[^5]
 
 <sup>1</sup> Der Kantonsrat wählt:
 
-- a) die Mitglieder, die Ersatzrichterinnen oder Ersatzrichter und aus den Mitgliedern Präsidentin oder Präsident des Kantonsgerichtes;
+- a)\* die hauptamtlichen und nebenamtlichen Mitglieder und aus den hauptamtlichen Mitgliedern Präsidentin oder Präsident des Kantonsgerichtes;
 - b) die Handelsrichterinnen oder Handelsrichter;
 - c) …
 - d) die Präsidentin oder den Präsidenten und die weiteren Mitglieder der Anklagekammer;
@@ -276,7 +282,10 @@ als Gesetz:[^5]
 
 <sup>2</sup> Die Präsidentin oder der Präsident der Regierung vereidigt die Kreisgerichtspräsidentinnen oder Kreisgerichtspräsidenten.
 
-<sup>3</sup> Die Präsidentin oder der Präsident des Verwaltungsgerichtes vereidigt die nebenamtlichen Richterinnen oder Richter und die Fachrichterinnen oder Fachrichter der Verwaltungsrekurskommission und des Versicherungsgerichtes.
+<sup>3</sup> Die Präsidentin oder der Präsident des Verwaltungsgerichtes vereidigt:\*
+
+- a)\* die nebenamtlichen Richterinnen oder Richter und die Fachrichterinnen oder Fachrichter der Verwaltungsrekurskommission;
+- b)\* die nebenamtlichen Richterinnen oder Richter des Versicherungsgerichtes.
 
 <sup>4</sup> Wer wiedergewählt wird oder ein anderes Amt übernimmt, muss Pflichteid oder Handgelübde nicht wiederholen.
 
@@ -385,6 +394,27 @@ als Gesetz:[^5]
 ###### Art. 42\* Ergänzendes Recht
 
 <sup>1</sup> Die Bestimmungen des Personalgesetzes vom 25. Januar 2011[^15] werden als ergänzendes Recht sachgemäss angewendet.
+
+###### Art. 42<sup>bis</sup>\* Interessenbindung a) Offenlegung
+
+<sup>1</sup> Bei Amtsantritt legt die Richterin oder der Richter offen:
+
+- a) berufliche Tätigkeit und Arbeitgeber;
+- b) Tätigkeit in Führungs- und Aufsichtsgremien wirtschaftlicher Unternehmen und Körperschaften, Anstalten und Stiftungen des privaten und des öffentlichen Rechts;
+- c) dauernde Leitungs- und Beratungsfunktionen für wichtige Interessengruppen und Verbände;
+- d) Mitwirkung in Kommissionen und anderen Organen von Bund, Kanton und Gemeinde;
+- e) Ausübung öffentlicher Ämter;
+- f) Parteizugehörigkeit.
+
+<sup>2</sup> Das Berufsgeheimnis bleibt vorbehalten.
+
+<sup>3</sup> Die Richterin oder der Richter meldet Veränderungen.
+
+###### Art. 42<sup>ter</sup>\* b) Register
+
+<sup>1</sup> Die Gerichte führen ein Register über die Angaben der Richterinnen und Richter.
+
+<sup>2</sup> Das Register ist öffentlich.
 
 ## (2.5.) V. Aufsicht und Justizverwaltung
 
@@ -721,8 +751,15 @@ nGS 46-39
 | Art. 10 | eingefügt | 44–52 | 01.06.2008 | *keine Angabe* |
 | Art. 10<sup>bis</sup> | eingefügt | 44–52 | 01.06.2008 | *keine Angabe* |
 | Art. 11 | geändert | 44–52 | 01.06.2008 | *keine Angabe* |
+| Art. 11, Abs. 1 | geändert | 2018-040 | 30.01.2018 | 01.07.2018 |
+| Art. 11, Abs. 2 | geändert | 2018-040 | 30.01.2018 | 01.07.2018 |
 | Art. 12 | geändert | 44–52 | 01.06.2008 | *keine Angabe* |
 | Art. 13 | geändert | 44–52 | 01.06.2008 | *keine Angabe* |
+| Art. 13, Abs. 1 | geändert | 2018-040 | 30.01.2018 | 01.07.2018 |
+| Art. 13, Abs. 1, a) | eingefügt | 2018-040 | 30.01.2018 | 01.07.2018 |
+| Art. 13, Abs. 1, b) | eingefügt | 2018-040 | 30.01.2018 | 01.07.2018 |
+| Art. 13, Abs. 1, c) | eingefügt | 2018-040 | 30.01.2018 | 01.07.2018 |
+| Art. 13, Abs. 1<sup>bis</sup> | eingefügt | 2018-040 | 30.01.2018 | 01.07.2018 |
 | Art. 14 | aufgehoben | 44–52 | 01.06.2008 | 01.01.2011 |
 | Art. 15 | geändert | 44–52 | 01.06.2008 | *keine Angabe* |
 | Art. 15, Abs. 1 | geändert | 2017-032 | 31.01.2017 | 01.06.2017 |
@@ -747,6 +784,7 @@ nGS 46-39
 | Art. 22 | geändert | 44–52 | 01.06.2008 | *keine Angabe* |
 | Art. 23 | geändert | 44–52 | 01.06.2008 | *keine Angabe* |
 | Art. 24 | geändert | 44–52 | 01.06.2008 | 01.01.2011 |
+| Art. 24, Abs. 1, a) | geändert | 2018-040 | 30.01.2018 | 01.07.2018 |
 | Art. 24, Abs. 1, e) | geändert | 2015-049 | 29.04.2014 | 01.06.2015 |
 | Art. 24, Abs. 1, e) | geändert | 2017-032 | 31.01.2017 | 01.06.2017 |
 | Art. 24, Abs. 1, e<sup>bis</sup>) | eingefügt | 2017-032 | 31.01.2017 | 01.06.2017 |
@@ -761,6 +799,9 @@ nGS 46-39
 | Art. 28 | geändert | 44–52 | 01.06.2008 | *keine Angabe* |
 | Art. 28, Abs. 1 | geändert | 2017-032 | 31.01.2017 | 01.06.2017 |
 | Art. 29 | geändert | 44–52 | 01.06.2008 | *keine Angabe* |
+| Art. 29, Abs. 3 | geändert | 2018-040 | 30.01.2018 | 01.07.2018 |
+| Art. 29, Abs. 3, a) | eingefügt | 2018-040 | 30.01.2018 | 01.07.2018 |
+| Art. 29, Abs. 3, b) | eingefügt | 2018-040 | 30.01.2018 | 01.07.2018 |
 | Art. 30 | geändert | 44–52 | 01.06.2008 | *keine Angabe* |
 | Art. 31 | geändert | 44–52 | 01.06.2008 | *keine Angabe* |
 | Art. 31<sup>bis</sup> | eingefügt | 44–52 | 01.06.2008 | *keine Angabe* |
@@ -792,6 +833,8 @@ nGS 46-39
 | Art. 41<sup>bis</sup>, Abs. 1, b) | geändert | 2015-049 | 29.04.2014 | 01.06.2015 |
 | Art. 41<sup>bis</sup>, Abs. 1, b) | geändert | 2017-032 | 31.01.2017 | 01.06.2017 |
 | Art. 42 | geändert | 47–31 | 25.01.2011 | *keine Angabe* |
+| Art. 42<sup>bis</sup> | eingefügt | 2018-038 | 30.01.2018 | 01.07.2018 |
+| Art. 42<sup>ter</sup> | eingefügt | 2018-038 | 30.01.2018 | 01.07.2018 |
 | Art. 43 | geändert | 44–52 | 01.06.2008 | *keine Angabe* |
 | Art. 43, Abs. 1, c) | geändert | 2017-032 | 31.01.2017 | 01.06.2017 |
 | Art. 44 | geändert | 44–52 | 01.06.2008 | *keine Angabe* |
@@ -1041,6 +1084,19 @@ nGS 46-39
 | 31.01.2017 | 01.06.2017 | Art. 98, Abs. 3 | geändert | 2017-032 |
 | 31.01.2017 | 01.06.2017 | Art. 99, Abs. 2 | geändert | 2017-032 |
 | 31.01.2017 | 01.06.2017 | Art. 99, Abs. 3 | geändert | 2017-032 |
+| 30.01.2018 | 01.07.2018 | Art. 11, Abs. 1 | geändert | 2018-040 |
+| 30.01.2018 | 01.07.2018 | Art. 11, Abs. 2 | geändert | 2018-040 |
+| 30.01.2018 | 01.07.2018 | Art. 13, Abs. 1 | geändert | 2018-040 |
+| 30.01.2018 | 01.07.2018 | Art. 13, Abs. 1, a) | eingefügt | 2018-040 |
+| 30.01.2018 | 01.07.2018 | Art. 13, Abs. 1, b) | eingefügt | 2018-040 |
+| 30.01.2018 | 01.07.2018 | Art. 13, Abs. 1, c) | eingefügt | 2018-040 |
+| 30.01.2018 | 01.07.2018 | Art. 13, Abs. 1<sup>bis</sup> | eingefügt | 2018-040 |
+| 30.01.2018 | 01.07.2018 | Art. 24, Abs. 1, a) | geändert | 2018-040 |
+| 30.01.2018 | 01.07.2018 | Art. 29, Abs. 3 | geändert | 2018-040 |
+| 30.01.2018 | 01.07.2018 | Art. 29, Abs. 3, a) | eingefügt | 2018-040 |
+| 30.01.2018 | 01.07.2018 | Art. 29, Abs. 3, b) | eingefügt | 2018-040 |
+| 30.01.2018 | 01.07.2018 | Art. 42<sup>bis</sup> | eingefügt | 2018-038 |
+| 30.01.2018 | 01.07.2018 | Art. 42<sup>ter</sup> | eingefügt | 2018-038 |
 
 [^1]: ABl 1986, 861.
 [^2]: ABl 1986, 1944.
