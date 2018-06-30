@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "922.111"
 title: "Jagdverordnung"
 lang: "de"
-version: "2017-05-01"
-source: "https://www.lexfind.ch/tolv/100526/de"
+version: "2018-07-01"
+source: "https://www.lexfind.ch/tolv/100532/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19601"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 922.111
 
 Jagdverordnung (JaV)
-vom 26.02.2003 (Stand 01.05.2017)
+vom 26.02.2003 (Stand 01.07.2018)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 7 Absatz 4 und Artikel 34 des Gesetzes vom 25. März 2002
@@ -643,6 +643,11 @@ des Tierschutzes (eine Person).
 2
 Die Mitglieder der KJW sind so auszuwählen, dass auch die Interessen des
 Sports und des Tourismus vertreten werden.
+2a
+
+Die Volkswirtschaftsdirektion gewährt dem Bernjurassischen Rat und dem
+Rat für französischsprachige Angelegenheiten des zweisprachigen Amtsbezirks
+Biel das Recht, vorgängig eine Kandidatin oder einen Kandidaten vorzuschlagen. *
 3
 
 Die KJW ist das begutachtende und vorberatende Organ der Volkswirtschaftsdirektion für Fragen des Jagdwesens, der Jagdplanung, der jagdbaren
@@ -664,6 +669,10 @@ nach Bedarf geeignete freiwillige Jagdaufseherinnen und Jagdaufseher. *
 
 Es erlässt ein Dienstreglement über die Rechte und die Pflichten der freiwilli gen Jagdaufseherinnen und Jagdaufseher und regelt deren Aus- und Weiterbildung.
 
+13
+
+922.111
+
 8 Ausführungsvorschriften
 Art. 36
 1
@@ -673,13 +682,6 @@ a
 b
 c
 d
-
-Kategorien von jagdbaren Wildtierarten,
-die Ausgabe von Jagdbewilligungen,
-den Nachtansitz,
-den Einsatz von Jagdhunden,
-
-13
 e
 f
 g
@@ -688,7 +690,10 @@ i
 k
 l
 
-922.111
+Kategorien von jagdbaren Wildtierarten,
+die Ausgabe von Jagdbewilligungen,
+den Nachtansitz,
+den Einsatz von Jagdhunden,
 zulässige Waffen, Munition, Fallen und Lockmittel,
 die gemeinsame Jagdausübung,
 die Nachsuche,
@@ -721,12 +726,21 @@ von Erlassen
 Folgende Erlasse werden aufgehoben:
 1.
 2.
-3.
+1)
+2)
 
 Verordnung vom 25. März 1992 über Jagd, Wild- und Vogelschutz
 (JWVV) (BSG 922.111),
 Verordnung vom 4. Juni 1975 über die Eignungsprüfung für Jäger (BSG
 922.21),
+BSG 922.51
+BSG 426.111
+
+922.111
+3.
+
+14
+
 Verordnung vom 14. Oktober 1992 über die Zusatzprüfung für Jäger
 (ZPV) (BSG 922.25).
 
@@ -735,16 +749,8 @@ Inkrafttreten
 1
 Diese Verordnung tritt am 1. Mai 2003 in Kraft.
 
-1)
-2)
-
-BSG 922.51
-BSG 426.111
-
-922.111
 Bern, 26. Februar 2003
 
-14
 Im Namen des Regierungsrates
 Die Präsidentin: Zölch-Balmer
 Der Staatsschreiber: Nuspliger
@@ -1011,8 +1017,10 @@ Inkrafttreten
 01.05.2017
 
 29.06.2016
+23.05.2018
 
 01.05.2017
+01.07.2018
 
 Element
 Art. 21 Abs. 1, Tabelle, "August"
@@ -1028,6 +1036,7 @@ Art. 21 Abs. 1, Tabelle, "Ende der
 Sommerzeit – 15.
 November"
 Art. 34 Abs. 3
+Art. 34 Abs. 2a
 
 Änderung
 umbenannt
@@ -1060,8 +1069,10 @@ eingefügt
 16-049
 
 geändert
+eingefügt
 
 16-049
+18-043
 
 17
 
@@ -1276,6 +1287,7 @@ Art. 22a
 Art. 23 Abs. 4
 Art. 23 Abs. 4
 Art. 24 Abs. 1
+Art. 34 Abs. 2a
 Art. 34 Abs. 3
 Art. 34 Abs. 3
 Art. 35 Abs. 1
@@ -1319,6 +1331,7 @@ eingefügt
 22.10.2003
 04.12.2013
 22.10.2003
+23.05.2018
 22.10.2003
 29.06.2016
 22.10.2003
@@ -1333,6 +1346,7 @@ eingefügt
 01.01.2004
 01.01.2016
 01.01.2004
+01.07.2018
 01.01.2004
 01.05.2017
 01.01.2004
@@ -1347,6 +1361,7 @@ eingefügt
 geändert
 aufgehoben
 geändert
+eingefügt
 geändert
 geändert
 geändert
@@ -1361,6 +1376,7 @@ Inhalt geändert
 03-97
 14-11
 03-97
+18-043
 03-97
 16-049
 03-97
