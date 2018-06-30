@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "IX D/1/2"
 title: "Kantonale Landwirtschaftsverordnung"
 lang: "de"
-version: "2015-01-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/IX%20D/1/2/versions/1730/show_as_json"
+version: "2018-07-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/IX%20D/1/2/versions/2031/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6990"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Kantonale Landwirtschaftsverordnung
 
 (LwVO)
 
-Vom 16.12.2014 (Stand 01.01.2015)
+Vom 16.12.2014 (Stand 01.07.2018)
 
 Der Regierungsrat,
 
@@ -27,7 +27,7 @@ verordnet:
 
 ###### Art. 1 Gegenstand
 
-<sup>1</sup> Die Verordnung regelt die Zuständigkeiten, Modalitäten der Beitragsgewährung, die Bewirtschaftung der Alpen sowie das Boden- und Pachtrecht.
+<sup>1</sup> Diese Verordnung regelt die Zuständigkeiten, die Modalitäten der Beitragsgewährung, die Bewirtschaftung der Alpen sowie das Boden- und Pachtrecht. \*
 
 <sup>2</sup> Sie regelt zudem den Vollzug der eidgenössischen und kantonalen Landwirtschaftsgesetzgebung, soweit dieser nicht in Spezialverordnungen geregelt wird.
 
@@ -46,19 +46,22 @@ verordnet:
 
 - a. überwacht den Vollzug der eidgenössischen und kantonalen Landwirtschaftsgesetzgebung und des bäuerlichen Boden- und Pachtrechts;
 - b. vertritt den Kanton in interkantonalen Institutionen der Landwirtschaft sowie des bäuerlichen Boden- und Pachtrechts;
-- c. erlässt Richtlinien für die Verwendung der Marke Glarnerland im Lebensmittelbereich;
+- c. \* erlässt Richtlinien, namentlich eine solche über die Verwendung der Marke Glarnerland im Lebensmittelbereich;
 - d. ist die beschwerdeberechtigte Aufsichtsbehörde im Sinne von Artikel 90 Buchstabe b des Bundesgesetzes über das bäuerliche Bodenrecht (BGBB);
 - e. kann die Kontrolle für den Vollzug der Förderung der Biodiversität und der Landschaftsqualität Organisationen übertragen, die für eine sachgemässe und unabhängige Kontrolle Gewähr bieten;
-- f. kann für Beratungsangebote Leistungsvereinbarungen mit Dritten abschliessen;
-- g. kann Richtlinien erlassen.
+- f. \* regelt die landwirtschaftliche Beratung über eine Leistungsvereinbarung mit dem Landwirtschaftlichen Bildungs- und Beratungszentrum Plantahof;
+- g. \* …
+- h. \* kann für Beratungsangebote weitere Leistungsvereinbarungen mit Dritten abschliessen.
 
 ###### Art. 4 Abteilung Landwirtschaft
 
-<sup>1</sup> Soweit keine andere Zuständigkeit vorgesehen ist, ist die Abteilung Landwirtschaft die kantonale Vollzugsbehörde. Sie ist insbesondere die zuständige kantonale Fachstelle im Sinne der eidgenössischen Verordnung über die Direktzahlungen an die Landwirtschaft (DZV) und zuständig für:
+<sup>1</sup> Soweit keine andere Zuständigkeit vorgesehen ist, ist die Abteilung Landwirtschaft die kantonale Vollzugsbehörde. Sie ist insbesondere die zuständige kantonale Fachstelle im Sinne der Verordnung über die Direktzahlungen an die Landwirtschaft (DZV)[^2] und zuständig für: \*
 
 - b. die Aufsicht über die Kontrollorganisationen gemäss DZV;
-- c. die Genehmigung der Alpordnung, die Führung des Alpurbars, Änderungen der höchstzulässigen Bestossung und der Bewirtschaftung sowie die Bewilligung des höchstzulässigen Pachtzinses;
+- c. \* die Genehmigung der Alpordnung, die Führung des Alpurbars, Änderungen der Bewirtschaftung, die Bewilligung des höchstzulässigen Pachtzinses und die Festlegung des Normalbesatzes;
 - d. die Bewilligungen nach Artikel 84 und 90 Buchstaben a, c, d und e BGBB sowie Artikel 49 und 53 des Bundesgesetzes über die landwirtschaftliche Pacht.
+
+<sup>1a</sup> Vor der Festlegung des Normalbesatzes nach Absatz 1 Buchstabe c holt sie die Stellungnahme der Landwirtschaftskommission ein. Diese kann eine Änderung des Normalbesatzes beantragen. \*
 
 <sup>2</sup> Sie sorgt für die landwirtschaftliche Beratung:
 
@@ -85,7 +88,7 @@ verordnet:
 
 ###### Art. 7 Örtlicher Anwendungsbereich
 
-<sup>1</sup> Die Förderung der Biodiversität und der Landschaftsqualität durch Beiträge bezieht sich auf beitragsberechtigte Flächen im Kanton Glarus.
+<sup>1</sup> Zur Förderung der Biodiversität und der Landschaftsqualität können Beiträge für beitragsberechtigte Flächen im Kanton Glarus ausgerichtet werden. \*
 
 ###### Art. 8 Förderung spezieller Bewirtschaftungsmethoden
 
@@ -95,7 +98,7 @@ verordnet:
 
 <sup>1</sup> Der jährliche Beitrag an eine landwirtschaftliche Organisation beträgt maximal 1000 Franken. Davon ausgenommen sind Mitgliederbeiträge an landwirtschaftliche Organisationen, bei welchen der Kanton Mitglied ist.
 
-<sup>2</sup> Für weitergehende Beiträge ist eine Leistungsvereinbarung nötig.
+<sup>2</sup> Für weitergehende Beiträge bedarf es einer Leistungsvereinbarung. \*
 
 ###### Art. 10 Tierzuchtförderung
 
@@ -103,7 +106,7 @@ verordnet:
 
 <sup>2</sup> Sie veranstalten jährlich eine Rindvieh- und eine Kleinviehschau und erlassen die dazu nötigen Bestimmungen.
 
-<sup>3</sup> Das Departement legt in einer Leistungsvereinbarung mit den kantonalen Zuchtorgansationen die Rahmenbedingungen und die finanzielle Abgeltung fest.
+<sup>3</sup> Das Departement legt in einer Leistungsvereinbarung mit den kantonalen Zuchtorgansationen die Rahmenbedingungen und die finanziellen Abgeltungen fest. \*
 
 ###### Art. 11 Qualitätsförderung
 
@@ -117,7 +120,7 @@ verordnet:
 
 <sup>1</sup> Beitragsberechtigt nach Artikel 9 bis 12 sind Organisationen mit Sitz im Kanton Glarus. Sofern ein Projekt oder eine Massnahme von wesentlicher Bedeutung für die Glarner Land- und Alpwirtschaft ist, können ausnahmsweise auch ausserkantonale Organisationen unterstützt werden.
 
-<sup>2</sup> Die Beitragsleistung setzt Eigenleistung von mindestens 30 Prozent der Projektkosten voraus.
+<sup>2</sup> Die Beitragsgewährung setzt Eigenleistungen von mindestens 30 Prozent der Projektkosten voraus. \*
 
 ###### Art. 14 Verfahren
 
@@ -139,27 +142,23 @@ verordnet:
 
 ###### Art. 16 Klein- und Grossvieh
 
-<sup>1</sup> Als Grossvieh gelten Tiere der Rinder-, der Pferdegattung und Wasserbüffel und als Kleinvieh Schafe, Ziegen, Alpakas und Lamas gemäss Anhang zu Artikel 27 der eidgenössischen Verordnung über landwirtschaftliche Begriffe und die Anerkennung von Betriebsformen (LBV).
+<sup>1</sup> Als Grossvieh gelten Tiere der Rinder- und der Pferdegattung sowie Wasserbüffel. Als Kleinvieh gelten Schafe, Ziegen, Alpakas und Lamas. \*
 
 ###### Art. 17 Alpurbar
 
 <sup>1</sup> Das Alpurbar ist das kantonale Verzeichnis aller Alpen.
 
-<sup>2</sup> Es hält die jeweilige höchstzulässige Bestossung mit Gross- und Kleinvieh und den Normalbesatz fest.
+<sup>2</sup> Es hält den Normalbesatz und die Nutzung mit Gross- und Kleinvieh fest. \*
 
 ###### Art. 18 Anforderungen an die Bewirtschaftung
 
-<sup>1</sup> Die Aufgabe der Bewirtschaftung von grösseren Weideflächen ist vom Alpeigentümer der Vollzugsbehörde zu melden. Diese veranlasst die Überprüfung der höchstzulässigen Bestossung.
+<sup>1</sup> Der Alpeigentümer hat die Aufgabe der Bewirtschaftung grösserer Weideflächen der Vollzugsbehörde zu melden. \*
 
 ###### Art. 19 Alpordnung
 
 <sup>1</sup> Geltendem Recht widersprechende Alpordnungen sind bis zur nächstfolgenden Alpsaison anzupassen und genehmigen zu lassen.
 
-###### Art. 20 Berechnung der Bestossung
-
-<sup>1</sup> Für die Umrechnung der Tierkategorien in Stösse gelten die Faktoren für die Berechnung von rauhfutterverzehrenden Grossvieheinheiten der LBV.
-
-<sup>2</sup> Das Ersetzen von Grossvieh durch Kleinvieh der Gattung Ziegen im Sinne von Artikel 4 Absatz 3 des EG LwG ist nur für Alpen erlaubt, die ausschliesslich mit Grossvieh und/oder Kleinvieh der Gattung Schafe bestossen sind.
+###### Art. 20 \* …
 
 ###### Art. 21 Alpviehzählung
 
@@ -167,21 +166,13 @@ verordnet:
 
 <sup>2</sup> Die Vollzugsbehörde kann Alpviehzählungen durchführen oder durch die Gemeinde anordnen.
 
-###### Art. 22 Höchstzulässigen Bestossung
-
-<sup>1</sup> Die höchstzulässige Bestossung wird auf Gesuch des Alpeigentümers oder des Bewirtschafters mit Zustimmung des Alpeigentümers oder auf Antrag der Landwirtschaftskommission, gestützt auf den alpeigenen Futterertrag bei umweltschonender Bewirtschaftung und die betriebsnotwendige Infrastruktur, befristet auf mindestens drei und maximal fünf Jahre, festgesetzt.
-
-<sup>2</sup> Einer befristeten Änderung kann eine weitere befristete Änderung der höchstzulässigen Bestossung folgen, wobei die Befristung insgesamt nicht länger als zehn Jahre dauern darf.
-
-<sup>3</sup> Die definitive Änderung der höchstzulässigen Bestossung setzt voraus, dass sich die befristete höchstzulässige Bestossung während einer Versuchsperiode von mindestens drei Jahren bewährt hat.
-
-<sup>4</sup> Vor ihrem Entscheid holt die Vollzugsbehörde die Stellungnahme der Landwirtschaftskommission ein. Diese kann eine Änderung der höchstzulässigen Bestossung beantragen.
+###### Art. 22 \* …
 
 ###### Art. 23 Alpauf- und Alpabfahrt
 
 <sup>1</sup> Soweit in der Alpordnung nichts anderes geregelt ist, bestimmt der Alpbewirtschafter den Zeitpunkt der Alpauffahrt. Die genügende Futterversorgung der Tiere ist zu gewährleisten.
 
-<sup>2</sup> Das Auswechseln von Tieren während der Alpzeit ist zulässig, sofern die höchstzulässige Bestossung nicht überschritten wird.
+<sup>2</sup> … \*
 
 <sup>3</sup> Wird in der Alpordnung ein Alpabfahrtstermin festgelegt, hat er sich nach den durchschnittlichen Vegetationsverhältnissen mehrerer Jahre zu richten.
 
@@ -205,9 +196,9 @@ verordnet:
 
 ###### Art. 26 Ertragswertschätzung
 
-<sup>1</sup> Verpächter und Pächter tragen die Kosten einer amtlichen Ertragswertschätzung je zur Hälfte.
+<sup>1</sup> Ertragswertschätzungen werden dem Auftraggeber in Rechnung gestellt. \*
 
-<sup>2</sup> In den übrigen Fällen wird dem Auftraggeber Rechnung gestellt.
+<sup>2</sup> … \*
 
 <sup>3</sup> Die Kosten werden nach Aufwand berechnet.
 
@@ -222,11 +213,52 @@ SBE 2014 69
 | Beschluss | Inkrafttreten | Element | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | 16.12.2014 | 01.01.2015 | Erlass | Erstfassung | SBE 2014 69 |
+| 26.06.2018 | 01.07.2018 | Art. 1 Abs. 1 | geändert | SBE 2018 19 |
+| 26.06.2018 | 01.07.2018 | Art. 3 Abs. 1, c. | geändert | SBE 2018 19 |
+| 26.06.2018 | 01.07.2018 | Art. 3 Abs. 1, f. | geändert | SBE 2018 19 |
+| 26.06.2018 | 01.07.2018 | Art. 3 Abs. 1, g. | aufgehoben | SBE 2018 19 |
+| 26.06.2018 | 01.07.2018 | Art. 3 Abs. 1, h. | eingefügt | SBE 2018 19 |
+| 26.06.2018 | 01.07.2018 | Art. 4 Abs. 1 | geändert | SBE 2018 19 |
+| 26.06.2018 | 01.07.2018 | Art. 4 Abs. 1, c. | geändert | SBE 2018 19 |
+| 26.06.2018 | 01.07.2018 | Art. 4 Abs. 1a | eingefügt | SBE 2018 19 |
+| 26.06.2018 | 01.07.2018 | Art. 7 Abs. 1 | geändert | SBE 2018 19 |
+| 26.06.2018 | 01.07.2018 | Art. 9 Abs. 2 | geändert | SBE 2018 19 |
+| 26.06.2018 | 01.07.2018 | Art. 10 Abs. 3 | geändert | SBE 2018 19 |
+| 26.06.2018 | 01.07.2018 | Art. 13 Abs. 2 | geändert | SBE 2018 19 |
+| 26.06.2018 | 01.07.2018 | Art. 16 Abs. 1 | geändert | SBE 2018 19 |
+| 26.06.2018 | 01.07.2018 | Art. 17 Abs. 2 | geändert | SBE 2018 19 |
+| 26.06.2018 | 01.07.2018 | Art. 18 Abs. 1 | geändert | SBE 2018 19 |
+| 26.06.2018 | 01.07.2018 | Art. 20 | aufgehoben | SBE 2018 19 |
+| 26.06.2018 | 01.07.2018 | Art. 22 | aufgehoben | SBE 2018 19 |
+| 26.06.2018 | 01.07.2018 | Art. 23 Abs. 2 | aufgehoben | SBE 2018 19 |
+| 26.06.2018 | 01.07.2018 | Art. 26 Abs. 1 | geändert | SBE 2018 19 |
+| 26.06.2018 | 01.07.2018 | Art. 26 Abs. 2 | aufgehoben | SBE 2018 19 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | Erlass | 16.12.2014 | 01.01.2015 | Erstfassung | SBE 2014 69 |
+| Art. 1 Abs. 1 | 26.06.2018 | 01.07.2018 | geändert | SBE 2018 19 |
+| Art. 3 Abs. 1, c. | 26.06.2018 | 01.07.2018 | geändert | SBE 2018 19 |
+| Art. 3 Abs. 1, f. | 26.06.2018 | 01.07.2018 | geändert | SBE 2018 19 |
+| Art. 3 Abs. 1, g. | 26.06.2018 | 01.07.2018 | aufgehoben | SBE 2018 19 |
+| Art. 3 Abs. 1, h. | 26.06.2018 | 01.07.2018 | eingefügt | SBE 2018 19 |
+| Art. 4 Abs. 1 | 26.06.2018 | 01.07.2018 | geändert | SBE 2018 19 |
+| Art. 4 Abs. 1, c. | 26.06.2018 | 01.07.2018 | geändert | SBE 2018 19 |
+| Art. 4 Abs. 1a | 26.06.2018 | 01.07.2018 | eingefügt | SBE 2018 19 |
+| Art. 7 Abs. 1 | 26.06.2018 | 01.07.2018 | geändert | SBE 2018 19 |
+| Art. 9 Abs. 2 | 26.06.2018 | 01.07.2018 | geändert | SBE 2018 19 |
+| Art. 10 Abs. 3 | 26.06.2018 | 01.07.2018 | geändert | SBE 2018 19 |
+| Art. 13 Abs. 2 | 26.06.2018 | 01.07.2018 | geändert | SBE 2018 19 |
+| Art. 16 Abs. 1 | 26.06.2018 | 01.07.2018 | geändert | SBE 2018 19 |
+| Art. 17 Abs. 2 | 26.06.2018 | 01.07.2018 | geändert | SBE 2018 19 |
+| Art. 18 Abs. 1 | 26.06.2018 | 01.07.2018 | geändert | SBE 2018 19 |
+| Art. 20 | 26.06.2018 | 01.07.2018 | aufgehoben | SBE 2018 19 |
+| Art. 22 | 26.06.2018 | 01.07.2018 | aufgehoben | SBE 2018 19 |
+| Art. 23 Abs. 2 | 26.06.2018 | 01.07.2018 | aufgehoben | SBE 2018 19 |
+| Art. 26 Abs. 1 | 26.06.2018 | 01.07.2018 | geändert | SBE 2018 19 |
+| Art. 26 Abs. 2 | 26.06.2018 | 01.07.2018 | aufgehoben | SBE 2018 19 |
 
 [^1]: GS IX D/1/1
+[^2]: SR 910.13
