@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "170.340"
 title: "Verordnung betreffend die Übertragung von Befugnissen der Regierung auf die Departemente und Dienststellen"
 lang: "de"
-version: "2012-11-01"
-source: "https://www.lexfind.ch/tolv/50090/de"
+version: "2018-07-01"
+source: "https://www.lexfind.ch/tolv/50092/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9456"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Verordnung betreffend die Übertragung von Befugnissen
 der Regierung auf die Departemente und Dienststellen
-Vom 28. Oktober 2008 (Stand 1. November 2012)
+Vom 28. Oktober 2008 (Stand 1. Juli 2018)
 
 Gestützt auf Art. 22 des Regierungs- und Verwaltungsorganisationsgesetzes
 (RVOG)1)
@@ -22,13 +22,10 @@ Art. 1
 
 Anzupassende Erlasse2)
 
-Art. 2
+Art. 2 *
 
-Weitere Kompetenzdelegationen
-1. Genehmigung von Statuten der Bürgergemeinden (Art. 77 Abs. 4
-Gemeindegesetz; BR 175.050)
-1
-Die Befugnis zur Genehmigung von Erlass und Änderung von Statuten der Bürgergemeinden gemäss Artikel 77 Absatz 4 des Gemeindegesetzes wird an das Departement delegiert.
+…
+
 Art. 3
 
 2. Befugnisse gemäss Art. 15 des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch (BR 210.100)
@@ -47,6 +44,7 @@ Art. 4
 1
 Die Befugnis zur Bestimmung von Beginn und Beizugsgebiet des Einführungsverfahrens gemäss Artikel 5 der Verordnung betreffend das Grundbuch im Kanton
 Graubünden wird an das Departement delegiert.
+
 1)
 2)
 
@@ -172,24 +170,28 @@ Beschluss
 28.10.2008
 21.08.2012
 25.09.2012
+20.02.2018
 
 Inkrafttreten
 01.01.2009
 01.10.2012
 01.11.2012
+01.07.2018
 
 Element
 Erlass
 Art. 14a
 Art. 3 Abs. 1
+Art. 2
 
 Änderung
 Erstfassung
 eingefügt
 geändert
+aufgehoben
 
 AGS Fundstelle
--
+2018-003
 
 5
 
@@ -198,6 +200,7 @@ AGS Fundstelle
 Änderungstabelle - Nach Artikel
 Element
 Erlass
+Art. 2
 Art. 3 Abs. 1
 Art. 14a
 
@@ -205,18 +208,22 @@ Art. 14a
 
 Beschluss
 28.10.2008
+20.02.2018
 25.09.2012
 21.08.2012
 
 Inkrafttreten
 01.01.2009
+01.07.2018
 01.11.2012
 01.10.2012
 
 Änderung
 Erstfassung
+aufgehoben
 geändert
 eingefügt
 
 AGS Fundstelle
+2018-003
 -
