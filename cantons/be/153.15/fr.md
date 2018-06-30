@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "153.15"
 title: "Verordnung über die Kantonsvertreterinnen und Kantonsvertreter"
 lang: "fr"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/125672/fr"
+version: "2018-07-01"
+source: "https://www.lexfind.ch/tolv/125674/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22506"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Ordonnance
 sur les représentants et les représentantes du canton
-du 24.08.1994 (état au 01.01.2017)
+du 24.08.1994 (état au 01.07.2018)
 
 Le Conseil-exécutif du canton de Berne,
 vu l'article 95 de la Constitution cantonale1),
@@ -24,8 +24,9 @@ arrête:
 Art. 1
 Période de fonction et limite d'âge
 1
-Les représentants et représentantes du canton au sein de conseils d'administration, d'administrations, de conseils de fondations et de commissions de surveillance sont nommés par le Conseil-exécutif pour une période de quatre ans
-au bout de laquelle ils peuvent être reconduits dans leurs fonctions.
+Les représentants et représentantes du canton au sein de conseils d'administration, d'administrations, de conseils de fondations et de commissions de surveillance sont nommés par le Conseil-exécutif pour une période dont la durée
+est en général de quatre ans, à l'issue de laquelle ils peuvent être reconduits
+dans leurs fonctions. *
 2
 
 Le mandat des agents et agentes cantonaux prend fin lorsqu’ils quittent le
@@ -52,7 +53,6 @@ instructions de la Direction concernée ou de la Chancellerie d'Etat.
 
 Ils veillent à ce que les dispositions de la législation cantonale soient observées et interviennent en faveur d'une gestion économe, rentable et axée sur
 l'égalité des sexes. *
-
 1)
 
 RSB 101.1
@@ -103,6 +103,7 @@ Décision
 27.03.2013
 09.11.2016
 09.11.2016
+23.05.2018
 
 Entrée en vigueur
 01.01.1995
@@ -111,6 +112,7 @@ Entrée en vigueur
 01.06.2013
 01.01.2017
 01.01.2017
+01.07.2018
 
 Elément
 
@@ -124,6 +126,7 @@ Art. 1 al. 3
 Art. 2a
 Art. 2 al. 3
 Art. 2a
+Art. 1 al. 1
 
 première version
 modifié
@@ -131,6 +134,7 @@ modifié
 introduit
 modifié
 abrogé
+modifié
 
 94-85
 08-114
@@ -138,6 +142,7 @@ abrogé
 13-21
 16-080
 16-080
+18-040
 
 153.15
 
@@ -149,6 +154,7 @@ Elément
 Décision
 
 Texte législatif
+Art. 1 al. 1
 Art. 1 al. 2
 Art. 1 al. 3
 Art. 2 al. 3
@@ -156,6 +162,7 @@ Art. 2a
 Art. 2a
 
 24.08.1994
+23.05.2018
 15.10.2008
 27.03.2013
 09.11.2016
@@ -164,6 +171,7 @@ Art. 2a
 
 Entrée en vigueur
 01.01.1995
+01.07.2018
 01.01.2009
 01.06.2013
 01.01.2017
@@ -178,10 +186,12 @@ première version
 modifié
 modifié
 modifié
+modifié
 introduit
 abrogé
 
 94-85
+18-040
 08-114
 13-21
 16-080
