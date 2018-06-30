@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/709"
 title: "Ordonnance du DEFR du 15 novembre 2016 sur l'utilisation des indications de provenance suisses pour les denrées alimentaires (OIPSD-DEFR)"
 short: "OIPSD-DEFR"
 lang: "fr"
-version: "2018-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/709/20180201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2016-709-20180201-fr-pdf-a.pdf"
+version: "2018-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/709/20180701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2016-709-20180701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance du DEFR
 sur l’utilisation des indications de provenance suisses
 pour les denrées alimentaires
 (OIPSD-DEFR)
-du 15 novembre 2016 (Etat le 1er février 2018)
+du 15 novembre 2016 (Etat le 1er juillet 2018)
 
 Le Département fédéral de l’économie, de la formation et de la recherche (DEFR),
 vu les art. 8 et 9, al. 1, de l’ordonnance du 2 septembre 2015 sur l’utilisation des
@@ -161,12 +161,12 @@ et les sauces à dessert.
 2
 
 Mise à jour selon le ch. I 1 de l’O du DEFR du 7 juin 2017 (RO 2017 3403) et le ch. I des
-O du DEFR du 13 nov. 2017 (RO 2017 6557) et du 8 janv. 2018, en vigueur depuis le
-1er fév. 2018 (RO 2018 49).
+O du DEFR du 13 nov. 2017 (RO 2017 6557), du 8 janv. 2018 (RO 2018 49) et du
+1er juin 2018, en vigueur depuis le 1er juil. 2018 (RU 2018 2333).
 RS 817.022.17
 
-Utilisation des indications de provenance suisses
-pour les denrées alimentaires. O du DEFR
+Utilisation des indications de provenance suisses pour les denrées alimentaires.
+O du DEFR
 
 232.112.11
 
@@ -361,12 +361,20 @@ A base de blé, de carotte et de psyllium. Teneur en fibres
 alimentaires d’au moins 85 %, pour utilisation dans des
 denrées alimentaires pour régime végétarien.
 
+31.12.2018
+
 Pommes bio pour Pour utilisation dans les mélanges de céréales pour le
 l’industrie de
 petit-déjeuner
 transformation
 
-31.12.2018
+30.9.2018
+
+Pommes pour
+Pour utilisation dans la purée aux pommes
+l’industrie de
+transformation,
+fraîches
 
 30.9.2018
 
@@ -385,6 +393,22 @@ fromage fondu, dans les préparations à base de fromage
 fondu, dans la masse de remplissage pour articles de
 boulangerie et dans les préparations à base de fromage
 
+4
+
+31.12.2018
+
+Utilisation des indications de provenance suisses pour les denrées alimentaires.
+O du DEFR
+
+232.112.11
+
+Produits naturels
+
+Spécification
+
+Limitation
+de la dérogation
+
 Poudre de
 fruits, taille
 des particules
@@ -398,22 +422,6 @@ maltodextrine ou amidon. Pour la coloration et
 l’aromatisation de boissons instantanées, de sucres de raisin,
 de comprimés de sorbitol, de comprimés de xylitol et autres
 confiseries
-
-4
-
-31.12.2018
-
-Utilisation des indications de provenance suisses
-pour les denrées alimentaires. O du DEFR
-
-232.112.11
-
-Produits naturels
-
-Spécification
-
-Limitation
-de la dérogation
 
 Poudre de
 protéine de lait
@@ -492,6 +500,18 @@ Pour utilisation dans le fromage fondu, dans les préparations
 articles de boulangerie et dans les préparations à base de
 fromage
 
+31.12.2018
+
+5
+
+232.112.11
+
+Propriété industrielle
+
+Produits naturels
+
+Spécification
+
 Protéines du
 petit-lait en
 poudre, teneur
@@ -519,18 +539,6 @@ Purée de framboise avec ou sans pépins. Pour utilisation dans31.12.2018
 la glace comestible au sens du chap. 4 ODAlOV dans la
 marmelade pour pâtissiers-boulangers, dans les gels de
 glaçage et dans les sauces à dessert.
-
-31.12.2018
-
-5
-
-232.112.11
-
-Propriété industrielle
-
-Produits naturels
-
-Spécification
 
 Sucre caramélisé en poudre
 
@@ -567,8 +575,8 @@ de la dérogation
 
 31.12.2018
 
-Utilisation des indications de provenance suisses
-pour les denrées alimentaires. O du DEFR
+Utilisation des indications de provenance suisses pour les denrées alimentaires.
+O du DEFR
 
 232.112.11
 
@@ -832,8 +840,8 @@ dans l’extrait sec
 Lactose < 0,1 %
 Matière grasse < 0,3 %
 
-Utilisation des indications de provenance suisses
-pour les denrées alimentaires. O du DEFR
+Utilisation des indications de provenance suisses pour les denrées alimentaires.
+O du DEFR
 
 232.112.11
 

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/709"
 title: "Ordinanza del DEFR del 15 novembre 2016 sull'utilizzo di indicazioni di provenienza svizzere per le derrate alimentari (OIPSDA-DEFR)"
 short: "OIPSDA-DEFR"
 lang: "it"
-version: "2018-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/709/20180201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2016-709-20180201-it-pdf-a.pdf"
+version: "2018-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/709/20180701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2016-709-20180701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza del DEFR
 sull’utilizzo di indicazioni di provenienza svizzere
 per le derrate alimentari
 (OIPSDA-DEFR)
-del 15 novembre 2016 (Stato 1° febbraio 2018)
+del 15 novembre 2016 (Stato 1° luglio 2018)
 
 Il Dipartimento federale dell’economia, della formazione e della ricerca (DEFR),
 visti gli articoli 8 e 9 capoverso 1 dell’ordinanza del 2 settembre 20151 sull’utilizzo
@@ -165,8 +165,8 @@ Per l’utilizzo in caramelle.
 2
 
 Aggiornato dal n. I cpv. 1 dell’O del DEFR del 7 giu. 2017 (RU 2017 3403), dai n. I delle
-O del DEFR del 13 nov. 2017 (RU 2017 6557) e dell’8 gen. 2018, in vigore dal
-1° feb. 2018 (RU 2018 49).
+O del DEFR del 13 nov. 2017 (RU 2017 6557), dell’8 gen. 2018 (RU 2018 49) e del 1°
+giu. 2018, in vigore dal 1° lug. 2018 (RU 2018 2333).
 RS 817.022.17
 
 Utilizzo di indicazioni di provenienza svizzere
@@ -350,6 +350,12 @@ industriale
 
 30.9.2018
 
+Mele destinate Per l’utilizzo in composta di mele
+alla trasformazione industriale,
+fresche
+
+30.9.2018
+
 Miscela di fibre Di frumento, carote e psyllium. Contenuto di fibre: min. 85 %, 31.12.2018
 per l’utilizzo in derrate alimentari vegetariane.
 Paracaseina
@@ -373,18 +379,8 @@ monoidrato): 0,7–28,0 %, sostanze di supporto: glucosio,
 saccarosio, maltodestrina o amido. Per colorare e aromatizzare
 bevande istantanee, zuccheri d’uva, compresse di sorbitolo,
 compresse di xilitolo e altri prodotti di confetteria.
-Preparato
-a base di frutta
-da ribes nero,
-con pezzettini
 
 4
-
-Valore Brix: 40°, pezzettini: 45 %
-Per l’utilizzo nel gelato commestibile conformemente al
-capitolo 4 dell’ODOV.
-
-31.12.2018
 
 Utilizzo di indicazioni di provenienza svizzere
 per le derrate alimentari. O del DEFR
@@ -393,13 +389,24 @@ per le derrate alimentari. O del DEFR
 
 Prodotto naturale
 
+Specifica
+
 Termine
 dell’esclusione
 
-Specifica
+Preparato
+a base di frutta
+da ribes nero,
+con pezzettini
 
-Proteina del
+Valore Brix: 40°, pezzettini: 45 %
+Per l’utilizzo nel gelato commestibile conformemente al
+capitolo 4 dell’ODOV.
+
+31.12.2018
+
 Tenore di proteine: 48–52 %, tenore di lattosio: 30–38 %,
+Proteina del
 latte in polvere tenore di grasso: 13 %, per l’utilizzo nello yogurt scremato
 come stabiliz- e in altri latticini fermentati.
 zante della
@@ -489,25 +496,24 @@ di fondue
 
 31.12.2018
 
-Zucchero bian- Zucchero cristallizzato biologico da barbabietole da zucchero, 31.12.2018
-co biologico
-per l’utilizzo in prodotti biologici.
-da barbabietole
-da zucchero
-
 5
 
 232.112.11
 
-Proprietà industriale
-
 Prodotto naturale
+
+Proprietà industriale
 
 Specifica
 
 Termine
 dell’esclusione
 
+Zucchero bian- Zucchero cristallizzato biologico da barbabietole da zucchero, 31.12.2018
+per l’utilizzo in prodotti biologici.
+co biologico
+da barbabietole
+da zucchero
 Zucchero caramellato in
 polvere
 
