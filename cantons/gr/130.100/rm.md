@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "130.100"
 title: "Bürgerrechtsgesetz des Kantons Graubünden"
 lang: "rm"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/50566/rm"
+version: "2018-07-01"
+source: "https://www.lexfind.ch/tolv/242112/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9553"
 format: "pdf"
 ---
@@ -13,12 +13,12 @@ format: "pdf"
 
 Lescha dal dretg da burgais dal chantun Grischun
 (LDBchant)
-dals 13-06-2017 (versiun dals 01-01-2018)
+dals 13-06-2017 (versiun dals 01-07-2018)
 
 Il cussegl grond dal chantun Grischun1),
 
 sa basond sin l'art. 31 al. 1 da la constituziun chantunala2),
-suenter avair gì invista da la missiva da la regenza dals 21 da favrer 2017 3),
+suenter avair gì invista da la missiva da la regenza dals 21 da favrer 20173),
 concluda:
 
 1. Basas
@@ -58,8 +58,8 @@ pagina 723
 130.100
 3
 
-L'artitgel 78 alinea 3
-correspundentamain.
+L'artitgel 86 alinea 2
+correspundentamain. *
 
 da
 
@@ -303,8 +303,8 @@ Persunas minorennas
 1. integraziun
 1
 Ils uffants minorens da la petenta u dal petent vegnan per regla inclus en la
-natiralisaziun u en la relaschada or dal dretg da burgais, sch'els vivan ensemen cun la
-petenta u il petent.
+natiralisaziun u en la relaschada or dal dretg da burgais, sch'els vivan ensemen cun
+la petenta u il petent.
 2
 L'inclusiun vala er per ils uffants minorens senza dretg da burgais grischun, en cas
 nua ch'il genitur grischun dumonda da survegnir in ulteriur dretg da burgais
@@ -409,37 +409,47 @@ vertent.
 Tabella da las modificaziuns - tenor conclus
 Conclus
 13-06-2017
+17-10-2017
 
 8
 
 Entrada en vigur
 01-01-2018
+01-07-2018
 
 Element
 relasch
+Art. 3 al. 3
 
 Modificaziun
 emprima versiun
+midada
 
 Publicaziun en la CUL
 2017-045
+2018-002
 
 130.100
 
 Tabella da las modificaziuns - tenor element
 Element
 relasch
+Art. 3 al. 3
 
 Conclus
 13-06-2017
+17-10-2017
 
 Entrada en vigur
 01-01-2018
+01-07-2018
 
 Modificaziun
 emprima versiun
+midada
 
 Publicaziun en la CUL
 2017-045
+2018-002
 
 9
