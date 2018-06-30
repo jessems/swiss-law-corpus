@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "711.1"
 title: "Planungs- und Baugesetz"
 lang: "de"
-version: "2014-04-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/711.1/versions/4287/show_as_json"
+version: "2018-07-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/711.1/versions/5436/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15094"
 format: "lexwork"
 ---
@@ -13,7 +13,9 @@ format: "lexwork"
 
 Planungs- und Baugesetz\*
 
-Vom 03.12.1978 (Stand 01.04.2014)
+(PBG)
+
+Vom 03.12.1978 (Stand 01.07.2018)
 
 Der Kantonsrat von Solothurn
 
@@ -604,7 +606,7 @@ beschliesst:
 
 <sup>3</sup> In den vom Bau- und Justizdepartement festgelegten Planungszonen bedürfen bauliche Anlagen der Zustimmung des Bau- und Justizdepartementes, sofern nicht eine andere kantonale Behörde zuständig ist.
 
-###### § 72 5. Ausgleich von Vor- und Nachteilen unter den Einwohner-gemeinden
+###### § 72 5. Ausgleich von Vor- und Nachteilen unter den Einwohnergemeinden
 
 <sup>1</sup> Einwohnergemeinden, denen aus kantonalen Richt- und Nutzungsplänen erhebliche Vorteile erwachsen, haben Beiträge an Einwohnergemeinden zu leisten, die durch solche Pläne erheblich benachteiligt werden.
 
@@ -640,13 +642,7 @@ beschliesst:
 
 <sup>2</sup> Beziehen sich kantonale Nutzungspläne auf regionale Zonen und Anlagen, kann das Bau- und Justizdepartement angemessene Beiträge der interessierten Einwohnergemeinden festsetzen.
 
-###### § 77 B. Kostentragung bei Entschädigungen für Planungsmassnahmen
-
-<sup>1</sup> Die mit einer Planungsmassnahme verbundenen Entschädigungen sind unter Vorbehalt der folgenden Absätze vom Gemeinwesen zu tragen, das die Massnahme angeordnet hat.
-
-<sup>2</sup> Bei Massnahmen von kantonaler oder regionaler Bedeutung gewährt der Kanton Beiträge. Die interessierten Einwohnergemeinden leisten Beiträge an das nach Absatz 1 kostenpflichtige Gemeinwesen. Bei Streitigkeiten entscheidet das Verwaltungsgericht.
-
-<sup>3</sup> Grundsätzlich soll kein Gemeinwesen dadurch, dass es die Massnahme erfordert, finanziell mehr belastet werden, als wenn es die Anordnung einem anderen Gemeinwesen überliesse.
+###### § 77\* …
 
 # 3. Landumlegungen
 
@@ -1578,6 +1574,7 @@ GS 87, 644
 | 05.09.2012 | 01.03.2013 | § 143<sup>bis</sup> Abs. 2 | geändert | GS 2012, 62 |
 | 05.09.2012 | 01.03.2013 | § 158<sup>bis</sup> | eingefügt | GS 2012, 62 |
 | 03.07.2013 | 01.04.2014 | § 9<sup>bis</sup> | aufgehoben | GS 2013, 28 |
+| 31.01.2018 | 01.07.2018 | § 77 | aufgehoben | GS 2018, 3 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -1690,6 +1687,7 @@ GS 87, 644
 | § 70 Abs. 1 | 17.05.1992 | 01.07.1992 | geändert | - |
 | § 74 Abs. 2 | 22.09.1996 | 01.01.1997 | geändert | - |
 | § 75 Abs. 3 | 17.05.1992 | 01.07.1992 | geändert | - |
+| § 77 | 31.01.2018 | 01.07.2018 | aufgehoben | GS 2018, 3 |
 | § 78 Abs. 1 | 17.05.1992 | 01.07.1992 | geändert | - |
 | § 83 Abs. 2, d) | 17.05.1992 | 01.07.1992 | eingefügt | - |
 | § 83 Abs. 3 | 17.05.1992 | 01.07.1992 | eingefügt | - |
