@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "510.110"
 title: "Verordnung betreffend die Kantonspolizei des Kantons Basel-Stadt"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/180673/de"
+version: "2018-07-01"
+source: "https://www.lexfind.ch/tolv/180678/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32082"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Polizeiverordnung
 510.110
 
 Verordnung betreffend die Kantonspolizei des Kantons BaselStadt 1) (Polizeiverordnung, PolV)
-Vom 3. Juni 1997 (Stand 1. Januar 2018)
+Vom 3. Juni 1997 (Stand 1. Juli 2018)
 Der Regierungsrat des Kantons Basel-Stadt,
 gestützt auf die §§ 63 Abs. 4, 67 Abs. 2, 71 Abs. 4 und 72 Abs. 1 des
 Gesetzes betreffend die Kantonspolizei des Kantons Basel-Stadt (Polizeigesetz, PolG) vom 13. November 1996 2),
@@ -43,9 +43,10 @@ b)
 Bundesgesetz über die Betäubungsmittel und die psychotropen Stoffe (Betäubungsmittelgesetz) vom 3. Oktober 1951 5).
 1
 
-Infolge Regierungs- und Verwaltungsreform RV09 sind etliche Zuständigkeiten innerhalb der kantonalen Verwaltung geändert worden. Mit der Zuständigkeitsverordnung vom 9. 12. 2008, § 3 Ziff. 51 (wirksam seit 1. 1. 2009, publiziert am 18. 3. 2009, SG 153.110) ist die vorliegende V an die damals neuen
-Zuständigkeitsregelungen angepasst worden (betr. §§ 1 Abs. 2; 18 Abs. 1 Ziff.
-3 Lemma 1 und 4 sowie Abs. 3).
+Infolge Regierungs- und Verwaltungsreform RV09 sind etliche Zuständigkeiten innerhalb der kantonalen Verwaltung geändert worden. Mit der Zuständigkeitsverordnung vom 9. 12. 2008, § 3 Ziff. 51 (wirksam seit 1. 1. 2009,
+publiziert am 18. 3. 2009, SG 153.110) ist die vorliegende V an die damals
+neuen Zuständigkeitsregelungen angepasst worden (betr. §§ 1 Abs. 2; 18
+Abs. 1 Ziff. 3 Lemma 1 und 4 sowie Abs. 3).
 2)
 SG 510.100.
 3)
@@ -67,7 +68,8 @@ Aufnahmebedingungen
 
 Über die nötige Beziehungsnähe zu unserem Gemeinwesen verfügt,
 wer mit den schweizerischen Lebensgewohnheiten, Sitten und Gebräuchen sowie mit Sprache und Recht vertraut ist und eine innere
-Verbundenheit mit der gesellschaftlichen und kulturellen Eigenart unseres Kantons beweist.
+Verbundenheit mit der gesellschaftlichen und kulturellen Eigenart
+unseres Kantons beweist.
 2
 Die Vorsteherin oder der Vorsteher des zuständigen Departementes
 entscheidet über die Aufnahme von Polizeibeamtinnen und Polizeibeamten in das Polizeikorps.
@@ -95,8 +97,8 @@ namentlich
 1.
 wenn eine Person unmittelbar an Leib und Leben bedroht ist;
 2.
-zur unmittelbaren Verhinderung von schweren Straftaten und
-zur Verfolgung der Täterschaft solcher Delikte;
+zur unmittelbaren Verhinderung von schweren Straftaten
+und zur Verfolgung der Täterschaft solcher Delikte;
 3.
 wenn eine erhebliche Störung der öffentlichen Sicherheit und
 Ordnung unmittelbar droht;
@@ -219,7 +221,7 @@ Kann die berechtigte Person nicht erreicht werden, wird die Abholungsaufforderun
 
 Kaution
 
-Die Kantonspolizei kann, gestützt auf § 2 Abs. 1 Ziff. 4 PolG, zur Si cherung der Bezahlung von Bussen und Verfahrenskosten Kautionen
+Die Kantonspolizei kann, gestützt auf § 2 Abs. 1 Ziff. 4 PolG, zur Sicherung der Bezahlung von Bussen und Verfahrenskosten Kautionen
 zuhanden des Gerichts erheben, wenn die betroffene Person keinen
 Wohnsitz in der Schweiz hat.
 1
@@ -276,8 +278,7 @@ die Kantonspolizei über ausreichende personelle Einsatzmöglichkeiten verfügt;
 4
 
 § 13a eingefügt durch RRB vom 16. 12. 1997 (wirksam seit 1. 1. 1998).
-§ 17 Abs. 1 Einleitungssatz in der Fassung des RRB vom 17. 5. 2011 (wirksam
-seit 22. 5. 2011).
+§ 17 Abs. 1 Einleitungssatz in der Fassung des RRB vom 17. 5. 2011 (wirksam seit 22. 5. 2011).
 
 Polizeiverordnung
 
@@ -330,17 +331,17 @@ Die Leitung der Kantonspolizei regelt die Einzelheiten in einer
 Dienstvorschrift.
 1
 
-§ 17 Abs. 1 Ziff. 4 in der Fassung des RRB vom 17. 5. 2011 (wirksam seit 22. 5.
-2011).
+§ 17 Abs. 1 Ziff. 4 in der Fassung des RRB vom 17. 5. 2011 (wirksam seit 22.
+5. 2011).
 10)
-§ 17 Abs. 1 Ziff. 5 aufgehoben durch RRB vom 17. 5. 2011 (wirksam seit 22. 5.
-2011).
+§ 17 Abs. 1 Ziff. 5 aufgehoben durch RRB vom 17. 5. 2011 (wirksam seit 22.
+5. 2011).
 11)
 Softwarebedingte, redaktionelle Einfügung von Gliederungsbuchstaben oder
 -ziffern.
 12)
-§ 17 Abs. 1 Ziff. 7 in der Fassung des RRB vom 17. 5. 2011 (wirksam seit 22. 5.
-2011).
+§ 17 Abs. 1 Ziff. 7 in der Fassung des RRB vom 17. 5. 2011 (wirksam seit 22.
+5. 2011).
 13)
 Titel IIIbis eingefügt durch RRB vom 17. 5. 2011 (wirksam seit 22. 5. 2011).
 14)
@@ -368,15 +369,13 @@ wird bis 30 Minuten die Hälfte davon erhoben, darüber hinaus die volle Gebühr
 2.
 Die Gebühr ist unabhängig vom Dienstgrad und beinhaltet
 Inkonvenienzentschädigungen, die Kosten für persönliche
-Ausrüstung, Verpflegung und allgemeines Verbrauchsmaterial
-sowie die Kosten für kantonseigene Motorräder, Personenwagen und Kleinbusse. Kosten für Spezialfahrzeuge und einsatzspezifisches Material sowie Drittkosten sind hingegen nicht
-darin enthalten und werden separat verrechnet.
+Ausrüstung, Verpflegung und allgemeines Verbrauchsmaterial sowie die Kosten für kantonseigene Motorräder, Personenwagen und Kleinbusse. Kosten für Spezialfahrzeuge und einsatzspezifisches Material sowie Drittkosten sind hingegen
+nicht darin enthalten und werden separat verrechnet.
 3.
 Der Stundensatz wird periodisch überprüft und dem Schweizerischen Landesindex der Konsumentenpreise angepasst
 (Stand 1. 1. 2011).
 4.
-Dieser Tarif wie auch die indexierte Anpassung gelten ebenso
-für allfällig pauschalierte Beträge in § 18.
+Dieser Tarif wie auch die indexierte Anpassung gelten ebenso für allfällig pauschalierte Beträge in § 18.
 1
 
 § 18
@@ -408,8 +407,8 @@ CHF 30 bis 400, je nach Aufwand;
 § 18 Abs. 1 Ziff. 2 in der Fassung des RRB vom 5. 12. 2006 (wirksam seit 14.
 12. 2006).
 18)
-§ 18 Abs. 1 Ziff. 3 in der Fassung des RRB vom 17. 5. 2011 (wirksam seit 22. 5.
-2011).
+§ 18 Abs. 1 Ziff. 3 in der Fassung des RRB vom 17. 5. 2011 (wirksam seit 22.
+5. 2011).
 15)
 16)
 17)
@@ -421,14 +420,26 @@ Polizeiverordnung
 e)
 f)
 
-4. 19)
+510.110
+Bewilligung für Dienstleistungen im Sicherheitsbereich (§ 62 Abs. 5 PolG): CHF 300 bis 500, je nach
+Aufwand;
+Abklärung der Handlungsfähigkeit und des Leumunds (§ 63 Abs. 1 PolG): Verrechnung analog
+Bund Art. 30 der Verordnung über das Strafregister
+(VOSTRA-Verordnung, SR 331);
 
+4. 19)
 a)
 b)
 c)
 
-5. 20)
+Einmalige Aufschaltgebühr zu den Alarmeinrichtungen der Polizei: CHF 300;
+Gebühr für das erstmalige Erstellen des Alarmeinsatzdispositivs (§ 67 Abs. 2 Ziff. 4 PolG): je nach
+Aufwand CHF 130 / Stunde; maximal CHF 1'100;
+Jährliche Anschlussgebühren an die Alarmeinrichtungen der Polizei: CHF 390. Diese Gebühr beinhaltet die jährliche Aufschaltgebühr zu den Alarmeinrichtungen der Polizei sowie die Stammdatenpflege.
+Wird diese Stammdatenpflege überdurchschnittlich
+beansprucht, so kann auf die Verrechnung nach effektivem Aufwand gewechselt werden;
 
+5. 20)
 a)
 aa)
 ab)
@@ -439,20 +450,6 @@ b)
 c)
 d)
 
-19)
-
-20)
-
-510.110
-Bewilligung für Dienstleistungen im Sicherheitsbereich (§ 62 Abs. 5 PolG): CHF 300 bis 500, je nach
-Aufwand;
-Abklärung der Handlungsfähigkeit und des Leumunds (§ 63 Abs. 1 PolG): Verrechnung analog Bund
-Art. 30 der Verordnung über das Strafregister (VOSTRA-Verordnung, SR 331);
-Einmalige Aufschaltgebühr zu den Alarmeinrichtungen der Polizei: CHF 300;
-Gebühr für das erstmalige Erstellen des Alarmeinsatzdispositivs (§ 67 Abs. 2 Ziff. 4 PolG): je nach Aufwand CHF 130 / Stunde; maximal CHF 1'100;
-Jährliche Anschlussgebühren an die Alarmeinrichtungen der Polizei: CHF 390. Diese Gebühr beinhaltet die jährliche Aufschaltgebühr zu den Alarmeinrichtungen der Polizei sowie die Stammdatenpflege.
-Wird diese Stammdatenpflege überdurchschnittlich
-beansprucht, so kann auf die Verrechnung nach effektivem Aufwand gewechselt werden;
 Polizeiliche Einsätze, die durch
 einen Fehlalarm verursacht wurden oder durch
 Missbrauch von öffentlichen Alarmeinrichtungen
@@ -462,19 +459,20 @@ verursacht werden, welches unmittelbar drohende
 Gefährdungen oder eintretende Störungen der öffentlichen Sicherheit und Ordnung sowie der Umwelt zur Folge haben, werden nach lit. b) und c) verrechnet.
 In Fällen von lit. aa) gilt ein Kostenrahmen von CHF
 260 bis CHF 1'300, sofern die Einsatzzeit (gemäss §
-17 Ziff. 7) für die Alarmbearbeitung und Klärung der
-Alarmursache 45 Minuten nicht überschreiten. Längere Einsatzzeiten werden nach effektivem Aufwand
-verrechnet.
-Fälle von lit. ab) und ac) werden nach dem effektiven
-Aufwand abgerechnet.
+17 Ziff. 7) für die Alarmbearbeitung und Klärung
+der Alarmursache 45 Minuten nicht überschreiten.
+Längere Einsatzzeiten werden nach effektivem Aufwand verrechnet.
+Fälle von lit. ab) und ac) werden nach dem effektiven Aufwand abgerechnet.
 Für polizeiliche Einsätze, die durch öffentliche Gefährdung oder Ärgerniserregung im Rauschzustand
 verursacht werden, kommen folgende pauschalierten
 Beträge zur Anwendung:
 
-§ 18 Abs. 1 Ziff. 4 in der Fassung des RRB vom 17. 5. 2011 (wirksam seit 22. 5.
-2011).
-§ 18 Abs. 1 Ziff. 5 in der Fassung des RRB vom 17. 5. 2011 (wirksam seit 22. 5.
-2011).
+§ 18 Abs. 1 Ziff. 4 in der Fassung des RRB vom 17. 5. 2011 (wirksam seit 22.
+5. 2011).
+20)
+§ 18 Abs. 1 Ziff. 5 in der Fassung des RRB vom 17. 5. 2011 (wirksam seit 22.
+5. 2011).
+19)
 
 7
 
@@ -485,8 +483,6 @@ Polizei
 da)
 
 6. 21)
-
-7. 22)
 
 beeinträchtigte Personen, welche für medizinische
 Abklärungen des Rauschzustandes (z. Bsp. durch Sanität, Ärztinnen und Ärzte oder Spitäler) polizeilich
@@ -502,9 +498,9 @@ dd)
 unmündige Personen mit Rauschsymptomen, bei
 welchen die Obhutsberechtigten ihrer fürsorglichen
 Pflicht nicht nachkommen (zum Beispiel weil sie der
-Abholung der Unmündigen nicht nachkommen, oder
-diese über Gebühr in polizeilicher Obhut gelassen
-werden oder die Unmündigen an den Wohnort zugeführt werden müssen): CHF 455.
+Abholung der Unmündigen nicht nachkommen,
+oder diese über Gebühr in polizeilicher Obhut gelassen werden oder die Unmündigen an den Wohnort
+zugeführt werden müssen): CHF 455.
 e)
 In Fällen von lit. d) werden
 ea)
@@ -521,47 +517,55 @@ Dienstleistungserbringer werden von der Kantonspolizei nicht vorfinanziert.
 Missbräuchliche Beanspruchung polizeilicher Übermittlungseinrichtungen (Funk, Telefax usw.), sofern ein Verschulden
 der Verursacherin oder des Verursachers vorliegt und bei der
 Polizei ein Aufwand von mehr als zwei Einsatzstunden entsteht: CHF 260 bis 1'100;
+
+7. 22)
 a)
 
 b)
-
-21)
-
-22)
-
-8
 
 Polizeieinsätze für sicherheits-, verkehrs- und kriminalpolizeiliche Massnahmen und Einsätze, welche
 über die Sicherstellung des polizeilichen Grundauftrags hinausgehen: Nach effektivem Aufwand
 Ausserordentliche Polizeieinsätze an Veranstaltungen sind grundsätzlich kostenpflichtig:
 
-§ 18 Abs. 1 Ziff. 6 in der Fassung des RRB vom 17. 5. 2011 (wirksam seit 22. 5.
-2011).
-§ 18 Abs. 1 Ziff. 7 in der Fassung des RRB vom 17. 5. 2011 (wirksam seit 22. 5.
-2011).
+§ 18 Abs. 1 Ziff. 6 in der Fassung des RRB vom 17. 5. 2011 (wirksam seit 22.
+5. 2011).
+22)
+§ 18 Abs. 1 Ziff. 7 lit. a) und b) in der Fassung des RRB vom 17. 5. 2011
+(wirksam seit 22. 5. 2011).
+21)
+
+8
 
 510.110
 
 Polizeiverordnung
 
-ba)
+ba) 23)
 
-bb)
+bb) 24)
 
-bc)
-8. 23)
+bc) 25)
 
-Messeveranstaltungen der MCH Messe Schweiz (Basel) AG sowie der MCH Group AG erhalten eine
-Kostenreduktion von maximal 50%. Der Umfang der
-Kostenreduktion wird vom Regierungsrat festgelegt.
-Für Sportveranstaltungen, Konzertanlässe, Veranstaltungen mit vorwiegend öffentlichem Interesse oder
-Veranstaltungen mit ideellem, volkstümlichem oder
-kulturellem Interesse kann bei der Allmendverwaltung ein Gesuch auf partiellen oder vollständigen
-Kostenerlass gestellt werden.
-Finden die Anlässe nach lit. bb) auf privatem Grund
-statt, so muss das Gesuch um Kostenerlass an den
-Regierungsrat gestellt werden.
+c) 26)
 
+Messeveranstaltungen der MCH Messe Schweiz (Basel) AG sowie der MCH Group AG erhalten bei der
+Verrechnung der Einsätze von Kantonspolizei, Feuerwehr und Sanität eine Kostenreduktion von 50%.
+Bei Sport- und Konzertveranstaltungen verzichten
+die Kantonspolizei, die Feuerwehr und die Sanität
+insgesamt auf die Verrechnung einer Basisdienstleistung im Gegenwert von 250 Einsatzstunden. Die darüber hinausgehenden Einsatzkosten werden zu 50%
+verrechnet.
+Für Veranstaltungen im öffentlichen Raum mit ideellem, volkstümlichem oder kulturellem Interesse
+kann bei der Allmendverwaltung ein Gesuch auf
+partiellen oder vollständigen Kostenerlass gestellt
+werden.
+Der Regierungsrat kann bei der Festsetzung der
+Kosten für die allgemeinen staatlichen Dienstleistungen ausnahmsweise von den Ansätzen gemäss Abs. 1
+Ziff. 7 lit. a und b hiervor abweichen und über Gesuche um Ermässigung oder Erlass entscheiden. Dieser
+Entscheid steht der Departementsvorsteherin oder
+dem Departementsvorsteher zu, sofern nur geringe
+Kosten anfallen.
+
+8. 27)
 a)
 
 Zustellung von Betreibungsurkunden (gem. Art. 64
@@ -574,10 +578,7 @@ Schuldnern im Pfändungs- und Konkursverfahren
 2
 Für verkehrspolizeiliche Leistungen gelten die in der Strassenverkehrsordnung aufgeführten Gebühren.
 3
-Der Regierungsrat kann bei der Festsetzung der Kosten für die allgemeinen staatlichen Dienstleistungen ausnahmsweise von den Ansätzen gemäss Abs. 1 Ziff. 7 lit. a und b hiervor abweichen und über Gesuche um Ermässigung oder Erlass entscheiden. Dieser Entscheid
-steht der Departementsvorsteherin oder dem Departementsvorsteher
-zu, sofern ausserhalb des Justiz- und Sicherheitsdepartements keine
-oder nur geringe Kosten anfallen. 24)
+… 28)
 
 V. Schlussbestimmungen
 § 19
@@ -589,36 +590,45 @@ Folgende Erlasse werden aufgehoben:
 1.
 Reglement über die Befugnisse der Polizeimannschaft vom 6.
 Mai 1932;
-2.
-Verordnung betreffend die Erhebung von Gebühren für polizeiliche Bewilligungen, Besichtigungen, Bescheinigungen,
-Einsätze und Verrichtungen vom 30. Januar 1973;
-3.
-Verordnung über die Errichtung und den Betrieb von Wachund Schliessgeschäften vom 2. Dezember 1949;
-4.
-Verordnung betreffend die Privatdetektive vom 9. Januar
-1962.
 
-§ 18 Abs. 1 Ziff. 8 (eingefügt durch RRB vom 20. 11. 2001) in der Fassung des
-RRB vom 22. 11. 2005 (wirksam seit 4. 12. 2005).
-24)
-§ 18 Abs. 3 in der Fassung des RRB vom 17. 5. 2011 (wirksam seit 22. 5. 2011).
+Fassung vom 29. August 2017, in Kraft seit 1. Juli 2018 (KB 02.09.2017)
+Fassung vom 29. August 2017, in Kraft seit 1. Juli 2018 (KB 02.09.2017)
+Fassung vom 29. August 2017, in Kraft seit 1. Juli 2018 (KB 02.09.2017)
+26)
+Eingefügt am 29. August 2017, in Kraft seit 1. Juli 2018 (KB 02.09.2017)
+27)
+§ 18 Abs. 1 Ziff. 8 (eingefügt durch RRB vom 20. 11. 2001) in der Fassung
+des RRB vom 22. 11. 2005 (wirksam seit 4. 12. 2005).
+28)
+Aufgehoben am 29. August 2017, in Kraft seit 1. Juli 2018 (KB 02.09.2017)
 23)
+24)
+25)
 
 9
 
 510.110
+2.
+3.
+4.
+
 § 20
 
 Polizei
 
+Verordnung betreffend die Erhebung von Gebühren für polizeiliche Bewilligungen, Besichtigungen, Bescheinigungen,
+Einsätze und Verrichtungen vom 30. Januar 1973;
+Verordnung über die Errichtung und den Betrieb von Wachund Schliessgeschäften vom 2. Dezember 1949;
+Verordnung betreffend die Privatdetektive vom 9. Januar
+1962.
 Wirksamkeit
 
 Diese Verordnung ist zu publizieren; sie wird auf den 1. Juli 1997
-wirksam. 25)
+wirksam. 29)
 1
 
-25)
+29)
 
-§ 20: § 9 infolge staatsrechtlicher Beschwerde gleichzeitig mit § 33 des Polizeigesetzes auf den 1. 7. 1999 wirksam erklärt.
+§ 20: § 9 infolge staatsrechtlicher Beschwerde gleichzeitig mit § 33 des Poli zeigesetzes auf den 1. 7. 1999 wirksam erklärt.
 
 10
