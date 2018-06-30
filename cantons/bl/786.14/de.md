@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "786.14"
 title: "Verordnung über die Verschärfung von Emissionsbegrenzungen für stationäre Anlagen"
 lang: "de"
-version: "2013-01-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/786.14/versions/2251/show_as_json"
+version: "2018-07-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/786.14/versions/3952/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3557"
 format: "lexwork"
 ---
@@ -13,11 +13,11 @@ format: "lexwork"
 
 Verordnung<br>über die Verschärfung von Emissionsbegrenzungen für stationäre Anlagen
 
-Vom 14.08.1990 (Stand 01.01.2013)
+Vom 14.08.1990 (Stand 01.07.2018)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
-gestützt auf § 74 Absatz 2 der Verfassung des Kantons Basel-Landschaft vom 17. Mai 1984[^1],
+gestützt auf § 74 Abs. 2 der Verfassung des Kantons Basel-Landschaft vom 17. Mai 1984[^1],
 
 beschliesst:
 
@@ -79,10 +79,10 @@ beschliesst:
 
 <sup>1</sup> Diese Bestimmungen gelten für Stoffe nach Anhang 1 Ziffer 72 der Luftreinhalte-Verordnung.
 
-<sup>2</sup> Die Emissionskonzentration von Stoffen der Klasse 2 und 3 sowie die Summe der Emissionskonzentrationen von Stoffen der Klassen 1 bis 3 darf folgende Werte nicht übersteigen:
+<sup>2</sup> Die Emissionskonzentration von Stoffen der Klasse 2 und 3 sowie die Summe der Emissionskonzentrationen von Stoffen der Klassen 1–3 darf folgende Werte nicht übersteigen:
 
-- a. bei einer Fracht von 5 bis 10 t/Jahr sowie einem Massenstrom von 1,5 kg/h oder mehr: 75 mg/m³;
-- b. bei einer Fracht über 10 t/Jahr: 50 mg/m³.
+- a. bei einer Fracht von 5–10 t/Jahr sowie einem Massenstrom von 1,5 kg/h oder mehr:
+- b. bei einer Fracht über 10 t/Jahr:
 
 <sup>3</sup> ... \*
 
@@ -90,11 +90,11 @@ beschliesst:
 
 ###### § 6a \* Reduktion der Emissionen von organischen gas-, dampf- oder partikelförmigen Stoffen
 
-<sup>1</sup> Firmen, deren stationäre Anlagen auf dem Firmenareal pro Jahr zusammen mehr als 3000 kg organische Stoffe (Grenzfracht) der Klassen 1 bis 3 gemäss Anhang 1 Ziffer 72 der Luftreinhalte-Verordnung[^4] emittieren, müssen diese Emissionen so weit reduzieren, wie es dem neusten Stand der Technik entspricht und verhältnismässig ist.
+<sup>1</sup> Firmen, deren stationäre Anlagen auf dem Firmenareal pro Jahr zusammen mehr als 3000 kg organische Stoffe (Grenzfracht) der Klassen 1–3 gemäss Anhang 1 Ziffer 72 der Luftreinhalte-Verordnung[^4] emittieren, müssen diese Emissionen so weit reduzieren, wie es dem neusten Stand der Technik entspricht und verhältnismässig ist.
 
 <sup>2</sup> Bei der Ermittlung der Emissionsfracht sind auch die Emissionen organischer Gase und Dämpfe auf dem Firmenareal mit einzubeziehen, die nicht an der Quelle erfasst werden (diffuse Emissionen).
 
-<sup>3</sup> Betroffene Firmen erstellen einen Massnahmenkatalog zur Reduktion der Emissionen, wenn eine Überschreitung der Emissionsfracht gemäss Absatz 1 festgestellt wird oder wenn infolge der Inbetriebnahme einer neuen oder wesentlich geänderten Anlage eine solche Überschreitung zu erwarten ist.
+<sup>3</sup> Betroffene Firmen erstellen einen Massnahmenkatalog zur Reduktion der Emissionen, wenn eine Überschreitung der Emissionsfracht gemäss Abs. 1 festgestellt wird oder wenn infolge der Inbetriebnahme einer neuen oder wesentlich geänderten Anlage eine solche Überschreitung zu erwarten ist.
 
 <sup>4</sup> Firmen, die nachweisen, dass sie Vorkehrungen nach dem neusten Stand der Technik getroffen haben, sind von der Pflicht zur Erstellung eines Massnahmenkatalogs befreit.
 
@@ -112,17 +112,17 @@ beschliesst:
 
 ###### § 7b \* Anlagen für Reinigungs- und Entfettungsprozesse
 
-<sup>1</sup> Firmen, deren stationäre Anlagen für Reinigungs- und Entfettungsprozesse auf dem Firmenareal pro Jahr zusammen mehr als 400 kg organische Stoffe (Grenzfracht) der Klassen 1 bis 3 gemäss Anhang 1 Ziffer 72 der Luftreinhalte-Verordnung[^5] emittieren, müssen so weit auf wässerige oder lösungsmittelarme Prozesse umstellen, als dies dem neusten Stand der Technik entspricht und verhältnismässig ist.
+<sup>1</sup> Firmen, deren stationäre Anlagen für Reinigungs- und Entfettungsprozesse auf dem Firmenareal pro Jahr zusammen mehr als 400 kg organische Stoffe (Grenzfracht) der Klassen 1–3 gemäss Anhang 1 Ziffer 72 der Luftreinhalte-Verordnung[^5] emittieren, müssen so weit auf wässerige oder lösungsmittelarme Prozesse umstellen, als dies dem neusten Stand der Technik entspricht und verhältnismässig ist.
 
 <sup>2</sup> Bei der Ermittlung der Emissionsfracht sind auch die Emissionen organischer Gase und Dämpfe auf dem Firmenareal mit einzubeziehen, die nicht an der Quelle erfasst werden (diffuse Emissionen).
 
-<sup>3</sup> Betroffene Firmen erstellen einen Massnahmenkatalog zur Reduktion der Emissionen, wenn eine Überschreitung der Emissionsfracht gemäss Absatz 1 festgestellt wird oder wenn infolge der Inbetriebnahme einer neuen oder wesentlich geänderten Anlage eine solche Überschreitung zu erwarten ist.
+<sup>3</sup> Betroffene Firmen erstellen einen Massnahmenkatalog zur Reduktion der Emissionen, wenn eine Überschreitung der Emissionsfracht gemäss Abs. 1 festgestellt wird oder wenn infolge der Inbetriebnahme einer neuen oder wesentlich geänderten Anlage eine solche Überschreitung zu erwarten ist.
 
 <sup>4</sup> Firmen, die nachweisen, dass sie Vorkehrungen nach dem neusten Stand der Technik getroffen haben, sind von der Pflicht zur Erstellung eines Massnahmenkatalogs befreit.
 
 ###### § 7c \* Massnahmenkatalog
 
-<sup>1</sup> Der Massnahmenkatalog gemäss § 6a Absatz 3 oder § 7b Absatz 3 ist innert 1 Jahr ab Feststellung der Überschreitung der Emissionsfracht beziehungsweise vor Inbetriebnahme einer neuen oder wesentlich geänderten Anlage zu erstellen.
+<sup>1</sup> Der Massnahmenkatalog gemäss § 6a Abs. 3 oder § 7b Abs. 3 ist innert 1 Jahr ab Feststellung der Überschreitung der Emissionsfracht beziehungsweise vor Inbetriebnahme einer neuen oder wesentlich geänderten Anlage zu erstellen.
 
 <sup>2</sup> Der Massnahmenkatalog enthält:
 
@@ -135,30 +135,37 @@ beschliesst:
 
 <sup>4</sup> Die Behörde ordnet die Umsetzung der Massnahmen innert 2 Jahren an.
 
-<sup>5</sup> Sofern die Grenzfracht gemäss § 6a Absatz 1 oder § 7b Absatz 1 trotz Umsetzung der Massnahmen nicht eingehalten werden kann, ist der Massnahmenkatalog in der Regel 5 Jahre nach Umsetzung der Massnahmen zu überarbeiten.
+<sup>5</sup> Sofern die Grenzfracht gemäss § 6a Abs. 1 oder § 7b Abs. 1 trotz Umsetzung der Massnahmen nicht eingehalten werden kann, ist der Massnahmenkatalog in der Regel 5 Jahre nach Umsetzung der Massnahmen zu überarbeiten.
 
 ###### § 8 \* Anlagen zum Beschichten und Bedrucken mit organischen Stoffen
 
-<sup>1</sup> Für Anlagen zum Beschichten und Bedrucken mit organischen Stoffen gilt § 6 Absatz 2 dieser Verordnung.
+<sup>1</sup> Für Anlagen zum Beschichten und Bedrucken mit organischen Stoffen gilt § 6 Abs. 2 dieser Verordnung.
 
 ###### § 9 \* Abfallverbrennungsanlagen
 
 <sup>1</sup> ... \*
 
-<sup>2</sup> In Abweichung von Anhang 2 Ziffer 714 Absatz 1 Buchstabe e gilt der Emissionsgrenzwert unabhängig von dem dort festgelegten Massenstrom.
+<sup>2</sup> In Abweichung von Anhang 2 Ziffer 714 Abs. 1 Bst. e gilt der Emissionsgrenzwert unabhängig von dem dort festgelegten Massenstrom.
 
 ###### § 10 Stationäre Verbrennungsmotoren
 
 <sup>1</sup> Diese Bestimmungen gelten für alle stationären Otto- und Dieselmotoren, unabhängig vom Treibstoffverbrauch.
 
-<sup>2</sup> Notstromgruppen müssen mit einem Betriebsstundenzähler ausgerüstet werden. Die verschärften Emissionsbegrenzungen gelten nicht für Notstromgruppen, die während höchstens 30 Stunden im Jahr betrieben werden.
+<sup>2</sup> Notstromgruppen müssen mit einem Betriebsstundenzähler ausgerüstet werden. \*
 
-<sup>3</sup> Die Emissionen von Stickoxiden, angegeben als Stickstoffdioxid, dürfen folgende Werte nicht überschreiten:
+<sup>2<sup>bis</sup></sup> Neue Notstromgruppen ab einer Motorleistung von 19 kW müssen mit einem den geltenden Anforderungen der Filterliste des Bundesamtes für Umwelt entsprechenden Partikelfiltersystem ausgerüstet sein. \*
 
-- a. bei Verwendung von Gasbrennstoffen: 70 mg/m³;
-- b. bei Verwendung von Dieselöl: 110 mg/m³.
+<sup>3</sup> Die Emissionen von Stickoxiden, angegeben als Stickstoffdioxid, dürfen bei Anlagen, welche mehr als 30 Stunden im Jahr betrieben werden, folgende Werte nicht überschreiten: \*
 
-<sup>4</sup> Diese Grenzwerte beziehen sich auf einen Sauerstoffgehalt im Abgas von 5%.
+- a. bei Verwendung von Gasbrennstoffen:
+- b. bei Verwendung von Dieselöl:
+
+<sup>3<sup>bis</sup></sup> Für Notstromgruppen, die während höchstens 30 Stunden im Jahr betrieben werden, gelten folgende Grenzwerte: \*
+
+- a. Kohlenmonoxid:
+- b. Stickoxide:
+
+<sup>4</sup> Diese Grenzwerte beziehen sich auf einen Sauerstoffgehalt im Abgas von 5 %.
 
 <sup>5</sup> ... \*
 
@@ -168,8 +175,8 @@ beschliesst:
 
 <sup>1</sup> Die Emissionen von Stickoxiden, angegeben als Stickstoffdioxid, dürfen folgende Werte nicht überschreiten:
 
-- a. bei Verbrennung von Gasbrennstoffen: 40 mg/m³;
-- b. bei Verwendung von Heizöl "Extra leicht": 50 mg/m³.
+- a. bei Verbrennung von Gasbrennstoffen:
+- b. bei Verwendung von Heizöl «Extra leicht»:
 
 <sup>2</sup> Diese Grenzwerte beziehen sich auf einen Sauerstoffgehalt im Abgas von 15%.
 
@@ -177,9 +184,7 @@ beschliesst:
 
 <sup>4</sup> .... \*
 
-###### § 11a \* Baustellen
-
-<sup>1</sup> Dieselbetriebene Maschinen und Geräte mit einer Leistung des Verbrennungsmotors von mehr als 55 kW für den Einsatz auf Baustellen dürfen nur verwendet werden, wenn diese mit einem den geltenden Anforderungen der Filterliste des Bundesamtes für Umwelt entsprechenden Partikelfiltersystem ausgerüstet sind.
+###### § 11a \* …
 
 ###### § 11b \* Dieselbetriebene Maschinen und Geräte auf baustellenähnlichen Anlagen
 
@@ -193,7 +198,7 @@ beschliesst:
 
 ###### § 13 Feuerungsanlagen für Heizöl «Mittel», Heizöl «Schwer» und Kohle
 
-<sup>1</sup> Die Verbrennung von Kohle, Kohlebriketts oder Koks in Anlagen mit einer Feuerungswärmeleistung über 70 kW sowie von Heizöl «Mittel» und Heizöl «Schwer» ist nur in Anlagen gestattet, deren Stickoxid-Emissionen (beim jeweils gültigen Sauerstoffbezugsgehalt gemäss LRV) nicht höher sind als bei der Verwendung von Heizöl "Extra leicht".
+<sup>1</sup> Die Verbrennung von Kohle, Kohlebriketts oder Koks in Anlagen mit einer Feuerungswärmeleistung über 70 kW sowie von Heizöl «Mittel» und Heizöl «Schwer» ist nur in Anlagen gestattet, deren Stickoxidemissionen (beim jeweils gültigen Sauerstoffbezugsgehalt gemäss LRV) nicht höher sind als bei der Verwendung von Heizöl «Extra leicht».
 
 <sup>2</sup> ... \*
 
@@ -201,12 +206,12 @@ beschliesst:
 
 <sup>1</sup> Diese Bestimmungen gelten für Holzfeuerungen für Holzbrennstoffe gemäss der Luftreinhalte-Verordnung mit einer Feuerungswärmeleistung über 350 kW, die nach dem 1. Januar 1997 bewilligt oder ersetzt werden.
 
-<sup>2</sup> Die Emissionen von Stickoxiden, angegeben als Stickstoffdioxid, dürfen folgende Grenzwerte nicht überschreiten:
+<sup>2</sup> Die Emissionen von Stickoxiden, angegeben als Stickstoffdioxid, dürfen folgende Grenzwerte nicht überschreiten: \*
 
-- a. für Anlagen mit einer Feuerungswärmeleistung von 350 kW bis 1 MW
-- b. für Anlagen mit einer Feuerungswärmeleistung über 1 MW
+- a. für Anlagen mit einer Feuerungswärmeleistung von 350 kW–1 MW:
+- b. \* für Anlagen mit einer Feuerungswärmeleistung über 1 MW:
 
-Die Bezugswerte des Sauerstoffgehaltes im Abgas richten sich nach der Luftreinhalte-Verordnung.
+Die Bezugswerte des Sauerstoffgehalts im Abgas richten sich nach der Luftreinhalte-Verordnung[^7].
 
 # 5 Schlussbestimmungen
 
@@ -255,6 +260,13 @@ GS 30.346
 | 18.12.2012 | 01.01.2013 | § 7c | eingefügt | GS 37.1244 |
 | 18.12.2012 | 01.01.2013 | § 11a | eingefügt | GS 37.1244 |
 | 18.12.2012 | 01.01.2013 | § 11b | eingefügt | GS 37.1244 |
+| 19.06.2018 | 01.07.2018 | § 10 Abs. 2 | geändert | GS 2018.044 |
+| 19.06.2018 | 01.07.2018 | § 10 Abs. 2<sup>bis</sup> | eingefügt | GS 2018.044 |
+| 19.06.2018 | 01.07.2018 | § 10 Abs. 3 | geändert | GS 2018.044 |
+| 19.06.2018 | 01.07.2018 | § 10 Abs. 3<sup>bis</sup> | eingefügt | GS 2018.044 |
+| 19.06.2018 | 01.07.2018 | § 11a | aufgehoben | GS 2018.044 |
+| 19.06.2018 | 01.07.2018 | § 14 Abs. 2 | geändert | GS 2018.044 |
+| 19.06.2018 | 01.07.2018 | § 14 Abs. 2, Bst. b. | geändert | GS 2018.044 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -279,20 +291,28 @@ GS 30.346
 | § 8 | 10.06.2008 | 01.07.2008 | totalrevidiert | GS 36.676 |
 | § 9 | 28.01.1992 | 01.05.1992 | totalrevidiert | GS 31.44 |
 | § 9 Abs. 1 | 10.06.2008 | 01.07.2008 | aufgehoben | GS 36.676 |
+| § 10 Abs. 2 | 19.06.2018 | 01.07.2018 | geändert | GS 2018.044 |
+| § 10 Abs. 2<sup>bis</sup> | 19.06.2018 | 01.07.2018 | eingefügt | GS 2018.044 |
+| § 10 Abs. 3 | 19.06.2018 | 01.07.2018 | geändert | GS 2018.044 |
+| § 10 Abs. 3<sup>bis</sup> | 19.06.2018 | 01.07.2018 | eingefügt | GS 2018.044 |
 | § 10 Abs. 5 | 10.06.2008 | 01.07.2008 | aufgehoben | GS 36.676 |
 | § 10 Abs. 6 | 10.06.2008 | 01.07.2008 | aufgehoben | GS 36.676 |
 | § 11 Abs. 3 | 10.06.2008 | 01.07.2008 | aufgehoben | GS 36.676 |
 | § 11 Abs. 4 | 10.06.2008 | 01.07.2008 | aufgehoben | GS 36.676 |
 | § 11a | 18.12.2012 | 01.01.2013 | eingefügt | GS 37.1244 |
+| § 11a | 19.06.2018 | 01.07.2018 | aufgehoben | GS 2018.044 |
 | § 11b | 18.12.2012 | 01.01.2013 | eingefügt | GS 37.1244 |
 | § 12 | 10.06.2008 | 01.07.2008 | aufgehoben | GS 36.676 |
 | § 13 Abs. 2 | 10.06.2008 | 01.07.2008 | aufgehoben | GS 36.676 |
 | § 14 | 07.01.1997 | 01.01.1997 | totalrevidiert | GS 32.740 |
+| § 14 Abs. 2 | 19.06.2018 | 01.07.2018 | geändert | GS 2018.044 |
+| § 14 Abs. 2, Bst. b. | 19.06.2018 | 01.07.2018 | geändert | GS 2018.044 |
 | § 15 Abs. 2 | 10.06.2008 | 01.07.2008 | aufgehoben | GS 36.676 |
 
-[^1]: GS 29.276, SGS 100
-[^2]: Art. 7 Abs. 7 USG; SR 814.01
+[^1]: SGS 100
+[^2]: Art. 7 Abs. 7 USG; SR 814.01.
 [^3]: SR 814.318.142.1
 [^4]: SR 814.318.142.1
 [^5]: SR 814.318.142.1
 [^6]: SR 814.318.142.1
+[^7]: SR 814.318.142.1
