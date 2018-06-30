@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "681.11"
 title: "Verordnung für die Berufsbildung"
 lang: "de"
-version: "2016-08-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/681.11/versions/1599/show_as_json"
+version: "2018-07-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/681.11/versions/2191/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1885"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>für die Berufsbildung
 
-Vom 17.03.2009 (Stand 01.08.2016)
+Vom 17.03.2009 (Stand 01.07.2018)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
@@ -530,6 +530,23 @@ beschliesst:
 
 <sup>4</sup> Die Konferenz untersteht der Leiterin oder dem Leiter des Amtes für Berufsbildung und Berufsberatung.
 
+## 4.1a Schulleitungskonferenz \*
+
+###### § 51a \* Schulleitungskonferenz der berufsbildenden Schulen des Kantons Basel-Landschaft
+
+<sup>1</sup> Die Schulleitungen der dem Bundesgesetz vom 13. Dezember 2002[^8] über die Berufsbildung unterstellten Berufsfachschulen und der Schulen des Bildungszentrums kvBL Muttenz sowie die Dienststellenleitung bilden zusammen die Schulleitungskonferenz der berufsbildenden Schulen (Schulleitungskonferenz).
+
+<sup>2</sup> Die Schulleitungskonferenz wird von der Hauptabteilungsleitung Berufsbildung der Dienststelle Berufsbildung, Mittelschulen und Hochschulen geleitet.
+
+<sup>3</sup> Der Schulleitungskonferenz obliegen insbesondere folgende Aufgaben:
+
+- a. die Koordination der schulischen Ausbildung und der Weiterbildung;
+- b. die Weiterentwicklung des Berufsfachschulwesens;
+- c. die Bearbeitung von Schulentwicklungsprojekten;
+- d. die Delegation in verschiedene Gremien der Berufsbildung;
+- e. die Erarbeitung von Stellungnahmen zur Berufsbildung bei Vernehmlassungen;
+- f. die Koordination und Durchführung der Berufsmaturitätsprüfungen.
+
 ## 4.2 Schulrat
 
 ###### § 52 Zusammensetzung
@@ -716,7 +733,7 @@ beschliesst:
 
 ###### § 74 Aufhebung bisherigen Rechts
 
-<sup>1</sup> Die Verordnung vom 13. Mai 2003[^8] für die Berufsbildung wird aufgehoben.
+<sup>1</sup> Die Verordnung vom 13. Mai 2003[^9] für die Berufsbildung wird aufgehoben.
 
 ###### § 75 Inkrafttreten
 
@@ -749,6 +766,8 @@ GS 36.1022
 | 22.12.2015 | 01.01.2016 | § 26 Abs. 2, Bst. l. | eingefügt | GS 2015.094 |
 | 01.03.2016 | 01.08.2016 | § 23 | aufgehoben | GS 2016.006 |
 | 23.08.2016 | 01.08.2016 | § 49 Abs. 3 | aufgehoben | GS 2016.036 |
+| 10.04.2018 | 01.07.2018 | Titel 4.1a | eingefügt | GS 2018.026 |
+| 10.04.2018 | 01.07.2018 | § 51a | eingefügt | GS 2018.026 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -774,6 +793,8 @@ GS 36.1022
 | § 37 Abs. 1 | 07.06.2011 | 01.08.2011 | geändert | GS 37.557 |
 | § 38 Abs. 1 | 07.06.2011 | 01.08.2011 | geändert | GS 37.557 |
 | § 49 Abs. 3 | 23.08.2016 | 01.08.2016 | aufgehoben | GS 2016.036 |
+| Titel 4.1a | 10.04.2018 | 01.07.2018 | eingefügt | GS 2018.026 |
+| § 51a | 10.04.2018 | 01.07.2018 | eingefügt | GS 2018.026 |
 | § 62 Abs. 1, Bst. g. | 11.06.2013 | 01.08.2014 | aufgehoben | wg. GS 38.147 |
 
 [^1]: GS 29.276, SGS 100
@@ -783,4 +804,5 @@ GS 36.1022
 [^5]: SR 412.103.1
 [^6]: GS 36.0854, SGS 681.22
 [^7]: Zahl = Richtzahl
-[^8]: GS 34.999, SGS 681.11
+[^8]: SR 412.10
+[^9]: GS 34.999, SGS 681.11
