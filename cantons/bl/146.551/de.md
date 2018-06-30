@@ -1,10 +1,10 @@
 ---
 jurisdiction: "BL"
 number: "146.551"
-title: "Verordnung über die Gebühren des Amtes für Berufsbildung und Berufsberatung"
+title: "Verordnung über die Gebühren der Hauptabteilung Berufsbildung und Berufsberatung der Dienststelle Berufsbildung, Mittelschulen und Hochschulen (BMH)"
 lang: "de"
-version: "2010-04-01"
-source: "https://www.lexfind.ch/tolv/12335/de"
+version: "2018-07-01"
+source: "https://www.lexfind.ch/tolv/188779/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3090"
 format: "pdf"
 ---
@@ -14,44 +14,47 @@ format: "pdf"
 146.551
 
 Verordnung
-über die Gebühren des Amtes für Berufsbildung und
-Berufsberatung
-Vom 9. März 2010 (Stand 1. April 2010)
+über die Gebühren der Hauptabteilung Berufsbildung und
+Berufsberatung der Dienststelle Berufsbildung,
+Mittelschulen und Hochschulen (BMH) *
+Vom 9. März 2010 (Stand 1. Juli 2018)
 
-Der Regierungsrat des Kantons Basel-Landschaft, gestützt auf § 9 Buchstabe g der Dienstordnung vom 9. März 20101) des Amtes für Berufsbildung und
-Berufsberatung in Verbindung mit Artikel 45 Absatz 4 des Bundesgesetzes
-vom 13. Dezember 20022) über die Berufsbildung, beschliesst:
+Der Regierungsrat des Kantons Basel-Landschaft,
+gestützt auf § 7 Abs. 1 Bst. g der Dienstordnung vom 10. April 2018 1) der
+Dienststelle Berufsbildung, Mittelschulen und Hochschulen (BMH) in Verbindung mit Art. 45 Abs. 4 des Bundesgesetzes vom 13. Dezember 20022) über
+die Berufsbildung, *
+beschliesst:
 § 1
 Grundsatz
 1
-Das Amt für Berufsbildung und Berufsberatung (Amt) kann Gebühren erheben.
+Die Hauptabteilung Berufsbildung und Berufsberatung (Hauptabteilung) der
+Dienststelle Berufsbildung, Mittelschulen und Hochschulen (BMH) kann Gebühren erheben. *
 § 2
 Kursgebühren
 1
-Das Amt erhebt die folgenden Kursgebühren:
+Die Hauptabteilung erhebt die folgenden Kursgebühren: *
 a.
-Obligatorische Ausbildungskurse für Berufsbildnerinnen und Berufsbildner
-(Handbuch für Berufsbildnerinnen und Berufsbildner wird separat in
-Rechnung gestellt): 300 Fr.
+obligatorische Ausbildungskurse für Berufsbildnerinnen und
+Berufsbildner (Handbuch für Berufsbildnerinnen und Berufsbildner wird separat in Rechnung gestellt)
+CHF 300.–;
 b.
-Freiwillige Weiterbildungskurse für Berufsbildnerinnen und Berufsbildner
-pro Tag: 150 Fr.
+freiwillige Weiterbildungskurse für Berufsbildnerinnen und
+Berufsbildner pro Tag
+CHF 150.–.
 § 3
 Umtriebsgebühren
 1
-Das Amt erhebt die folgenden Umtriebsgebühren:
+Die Hauptabteilung erhebt die folgenden Umtriebsgebühren: *
 a.
-Gebühr für Umtriebe bei Abmeldung vom Qualifikationsverfahren ohne
-triftige Gründe nach Erhalt des Aufgebotes: 200 Fr.
+Gebühr für Umtriebe bei Abmeldung vom Qualifikationsverfahren ohne triftige Gründe nach Erhalt des Aufgebotes
+CHF 200.–;
 b.
-Gebühr für Umtriebe bei unentschuldigtem Fernbleiben vom Qualifikationsverfahren (Material wird separat verrechnet): 250 Fr.
-c.
-Gebühr für die Begleitung von Dossiers bei Eintritt in andere Qualifikationsverfahren gemäss Art. 31 der Bundesverordnung vom 19. November
-20033) über die Berufsbildung: 300 Fr.
+Gebühr für Umtriebe bei unentschuldigtem Fernbleiben vom
+Qualifikationsverfahren (Material wird separat verrechnet)
+CHF 250.–;
 
-1) GS 37.29, SGS 146.54
+1) SGS 146.55
 2) SR 412.10
-3) SR 412.101
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -61,43 +64,56 @@ GS 37.0035
 
 146.551
 
+c.
+
+Gebühr für die Begleitung von Dossiers bei Eintritt in andere
+Qualifikationsverfahren gemäss Art. 31 der Bundesverordnung vom 19. November 20031) über die Berufsbildung
+CHF 300.–.
+
 § 4
 Dienstleistungsgebühren
 1
-Das Amt erhebt die folgenden Dienstleistungsgebühren:
+Die Hauptabteilung erhebt die folgenden Dienstleistungsgebühren: *
 a.
-Duplikat Fähigkeitszeugnis, Berufsattest und/oder Notenblatt, Ausweis
-über den bestandenen Berufsbildnerinnen- und Berufsbildnerkurs: 40 Fr.
+Duplikat Fähigkeitszeugnis, Berufsattest und/oder Notenblatt, Ausweis über den bestandenen Berufsbildnerinnenund Berufsbildnerkurs
+CHF 40.–;
 b.
-Übersetzung Fähigkeitszeugnis, Berufsattest und/oder Notenblatt: 40 Fr.
+Übersetzung Fähigkeitszeugnis, Berufsattest und/oder
+Notenblatt
+CHF 40.–;
 c.
-Beglaubigung Fähigkeitszeugnis, Berufsattest und/oder Notenblatt: 20 Fr.
+Beglaubigung Fähigkeitszeugnis, Berufsattest und/oder
+Notenblatt
+CHF 20.–.
 § 5
 Materialgebühren
 1
-Das Amt erhebt die folgenden Materialgebühren:
+Die Hauptabteilung erhebt die folgenden Materialgebühren: *
 a.
-Lerndokumentation der Schweizerischen Berufsbildungsämter-Konferenz
-(SBBK): 27 Fr.
+Lerndokumentation der Schweizerischen Berufsbildungsämter-Konferenz (SBBK)
+CHF 27.–;
 b.
-Handbuch betriebliche Grundbildung: 70 Fr.
+Handbuch betriebliche Grundbildung
+CHF 70.–;
 c.
-Drucksachen/Vervielfältigungen zu den Selbstkosten
+Drucksachen/Vervielfältigungen
+zu den Selbstkosten.
 § 6
 Härtefall
 1
-Das Amt kann bei Vorliegen eines Härtefalls Gebühren auf begründetes Gesuch hin ganz oder teilweise erlassen.
+Die Hauptabteilung kann bei Vorliegen eines Härtefalls Gebühren auf begründetes Gesuch hin ganz oder teilweise erlassen. *
 § 7
 Aufhebung bisherigen Rechts
 1
-Die Verordnung vom 3. Dezember 2002 1) über die Gebühren des Amtes für
+Die Verordnung vom 3. Dezember 20022) über die Gebühren des Amtes für
 Berufsbildung wird aufgehoben.
 § 8
 Inkrafttreten
 1
 Diese Verordnung tritt am 1. April 2010 in Kraft.
 
-1) GS 34.707, SGS 146.551
+1) SR 412.101
+2) GS 34.707
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -128,6 +144,86 @@ Erstfassung
 
 GS 37.0035
 
+10.04.2018
+
+01.07.2018
+
+Erlasstitel
+
+geändert
+
+GS 2018.026
+
+10.04.2018
+
+01.07.2018
+
+Ingress
+
+geändert
+
+GS 2018.026
+
+10.04.2018
+
+01.07.2018
+
+§ 1 Abs. 1
+
+geändert
+
+GS 2018.026
+
+10.04.2018
+
+01.07.2018
+
+§ 2 Abs. 1
+
+geändert
+
+GS 2018.026
+
+10.04.2018
+
+01.07.2018
+
+§ 3 Abs. 1
+
+geändert
+
+GS 2018.026
+
+10.04.2018
+
+01.07.2018
+
+§ 4 Abs. 1
+
+geändert
+
+GS 2018.026
+
+10.04.2018
+
+01.07.2018
+
+§ 5 Abs. 1
+
+geändert
+
+GS 2018.026
+
+10.04.2018
+
+01.07.2018
+
+§ 6 Abs. 1
+
+geändert
+
+GS 2018.026
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 37.0035
@@ -156,6 +252,86 @@ Erlass
 Erstfassung
 
 GS 37.0035
+
+Erlasstitel
+
+10.04.2018
+
+01.07.2018
+
+geändert
+
+GS 2018.026
+
+Ingress
+
+10.04.2018
+
+01.07.2018
+
+geändert
+
+GS 2018.026
+
+§ 1 Abs. 1
+
+10.04.2018
+
+01.07.2018
+
+geändert
+
+GS 2018.026
+
+§ 2 Abs. 1
+
+10.04.2018
+
+01.07.2018
+
+geändert
+
+GS 2018.026
+
+§ 3 Abs. 1
+
+10.04.2018
+
+01.07.2018
+
+geändert
+
+GS 2018.026
+
+§ 4 Abs. 1
+
+10.04.2018
+
+01.07.2018
+
+geändert
+
+GS 2018.026
+
+§ 5 Abs. 1
+
+10.04.2018
+
+01.07.2018
+
+geändert
+
+GS 2018.026
+
+§ 6 Abs. 1
+
+10.04.2018
+
+01.07.2018
+
+geändert
+
+GS 2018.026
 
 * Änderungstabellen am Schluss des Erlasses
 
