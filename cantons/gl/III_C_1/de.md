@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "III C/1"
 title: "Einführungsgesetz zur Schweizerischen Zivilprozessordnung"
 lang: "de"
-version: "2011-01-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/III%20C/1/versions/739/show_as_json"
+version: "2018-07-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/III%20C/1/versions/1950/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7597"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Einführungsgesetz zur Schweizerischen Zivilprozessordnung
 
 (EG ZPO)
 
-Vom 02.05.2010 (Stand 01.01.2011)
+Vom 02.05.2010 (Stand 01.07.2018)
 
 (Erlassen von der Landsgemeinde am 2. Mai 2010)
 
@@ -41,9 +41,8 @@ Vom 02.05.2010 (Stand 01.01.2011)
 - b. das Obergerichtspräsidium;
 - c. das Kantonsgericht;
 - d. das Kantonsgerichtspräsidium;
-- e. die Schlichtungsbehörde für Mietverhältnisse;
-- f. die Schlichtungsstelle für Gleichstellungssachen;
-- g. die Vermittlerämter.
+- e. \* die Kantonale Schlichtungsbehörde;
+- f.–g. \* …
 
 # 2. Besondere Zuständigkeiten
 
@@ -83,33 +82,9 @@ Vom 02.05.2010 (Stand 01.01.2011)
 - c. Verkauf und Hinterlegung von Frachtgut (Art. 444, 445 und 453 OR);
 - d. Hinterlegung der Wechselsumme mangels Vorlegung des Wechsels zur Zahlung (Art. 1032 OR).
 
-# 3. Schlichtungsbehörden und Rechtsberatungsstellen
+# 3. … \*
 
-###### Art. 8 Schlichtungsbehörde für Mietverhältnisse
-
-<sup>1</sup> Die kantonale Schlichtungsbehörde für Mietverhältnisse führt bei Streitigkeiten aus Miete und Pacht das Schlichtungsverfahren nach den Artikeln 197ff. ZPO durch.
-
-<sup>2</sup> Sie besteht aus dem Präsidium, dem Vizepräsidium und vier paritätischen Vertretern im Sinne von Artikel 200 Absatz 1 ZPO. Sie entscheidet in der Besetzung mit drei Mitgliedern.
-
-<sup>3</sup> Der Regierungsrat wählt die Mitglieder der Schlichtungsbehörde auf eine verfassungsmässige Amtsdauer. Es können auch Personen mit Schweizer Bürgerrecht gewählt werden, die im Kanton nicht stimmberechtigt sind.
-
-<sup>4</sup> Das zuständige Departement bestellt und führt das Sekretariat.
-
-###### Art. 9 Schlichtungsstelle für Gleichstellungssachen
-
-<sup>1</sup> Die kantonale Schlichtungsstelle für Gleichstellungssachen führt bei Streitigkeiten nach dem Bundesgesetz über die Gleichstellung von Mann und Frau das Schlichtungsverfahren nach den Artikeln 197 ff. ZPO durch.
-
-###### Art. 10 Vermittleramt
-
-<sup>1</sup> Das Vermittleramt führt alle Schlichtungsverfahren durch, welche dieses Gesetz nicht einer anderen Schlichtungsbehörde zuweist.
-
-<sup>2</sup> Innerhalb des Kantons Glarus bestimmt sich die örtliche Zuständigkeit der Vermittlerämter nach den Artikeln 9 ff. ZPO.
-
-###### Art. 11 Rechtsberatungsstellen
-
-<sup>1</sup> Das Sekretariat der kantonalen Schlichtungsbehörde für Mietverhältnisse und das Sekretariat der kantonalen Schlichtungsstelle für Gleichstellungssachen sind Rechtsberatungsstellen im Sinne von Artikel 201 Absatz 2 ZPO.
-
-<sup>2</sup> Das Sekretariat ist insbesondere bei der Einleitung des Verfahrens behilflich.
+###### Art. 8–11 \* …
 
 # 4. Ergänzende Verfahrensbestimmungen
 
@@ -200,11 +175,27 @@ SBE XI/6 409
 | Beschluss | Inkrafttreten | Element | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | 02.05.2010 | 01.01.2011 | Erlass | Erstfassung | SBE XI/6 409 |
+| 07.05.2017 | 01.07.2018 | Art. 3 Abs. 1, e. | geändert | SBE 2017 16 |
+| 07.05.2017 | 01.07.2018 | Art. 3 Abs. 1, f. | aufgehoben | SBE 2017 16 |
+| 07.05.2017 | 01.07.2018 | Art. 3 Abs. 1, g. | aufgehoben | SBE 2017 16 |
+| 07.05.2017 | 01.07.2018 | Titel 3. | aufgehoben | SBE 2017 16 |
+| 07.05.2017 | 01.07.2018 | Art. 8 | aufgehoben | SBE 2017 16 |
+| 07.05.2017 | 01.07.2018 | Art. 9 | aufgehoben | SBE 2017 16 |
+| 07.05.2017 | 01.07.2018 | Art. 10 | aufgehoben | SBE 2017 16 |
+| 07.05.2017 | 01.07.2018 | Art. 11 | aufgehoben | SBE 2017 16 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | Erlass | 02.05.2010 | 01.01.2011 | Erstfassung | SBE XI/6 409 |
+| Art. 3 Abs. 1, e. | 07.05.2017 | 01.07.2018 | geändert | SBE 2017 16 |
+| Art. 3 Abs. 1, f. | 07.05.2017 | 01.07.2018 | aufgehoben | SBE 2017 16 |
+| Art. 3 Abs. 1, g. | 07.05.2017 | 01.07.2018 | aufgehoben | SBE 2017 16 |
+| Titel 3. | 07.05.2017 | 01.07.2018 | aufgehoben | SBE 2017 16 |
+| Art. 8 | 07.05.2017 | 01.07.2018 | aufgehoben | SBE 2017 16 |
+| Art. 9 | 07.05.2017 | 01.07.2018 | aufgehoben | SBE 2017 16 |
+| Art. 10 | 07.05.2017 | 01.07.2018 | aufgehoben | SBE 2017 16 |
+| Art. 11 | 07.05.2017 | 01.07.2018 | aufgehoben | SBE 2017 16 |
 
 [^1]: GS III A/2
