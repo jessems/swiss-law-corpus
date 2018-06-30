@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "720.200"
 title: "Gesetz über die Gemeinde- und Kirchensteuern"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/51177/de"
+version: "2018-07-01"
+source: "https://www.lexfind.ch/tolv/51179/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9689"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 720.200
 
 Gesetz über die Gemeinde- und Kirchensteuern (GKStG)
-Vom 31. August 2006 (Stand 1. Januar 2018)
+Vom 31. August 2006 (Stand 1. Juli 2018)
 
 Der Grosse Rat des Kantons Graubünden1),
 gestützt auf Art. 31 und Art. 94 der Kantonsverfassung2),
@@ -60,8 +60,7 @@ Seite 181
 1
 
 720.200
-b)
-eine Kurtaxe;
+b) * eine Gästetaxe oder eine Beherbergungsabgabe;
 c)
 eine Tourismusförderungsabgabe.
 4
@@ -97,15 +96,16 @@ Veranlagung und Bezug der Aufwandsteuer der Gemeinden fallen in die Zuständigke
 Art. 5
 Fraktionssteuer
 1
-Zur Erleichterung von Gemeindezusammenschlüssen kann die Gemeinde den
-Fraktionen, die als Gebietskörperschaften ausgestaltet sind, für die Dauer von zehn
-Jahren die Erhebung von Einkommens- und Vermögenssteuern delegieren.
+…*
 2
 Bestehende Fraktionen mit Gebietskörperschaft, die am 1. Januar 2009 eine Einkommens- und Vermögenssteuer erheben, können dies für die Dauer von zehn
 Jahren weiterhin tun.
 3
 Artikel 4 findet sinngemäss Anwendung.
-
+Art. 6
+Grundstückgewinnsteuer
+1
+Die Gemeinde erhebt eine Grundstückgewinnsteuer in der Höhe der Kantonssteuer.
 1)
 
 2
@@ -113,13 +113,10 @@ Artikel 4 findet sinngemäss Anwendung.
 BR 720.000
 
 720.200
-Art. 6
-Grundstückgewinnsteuer
-1
-Die Gemeinde erhebt eine Grundstückgewinnsteuer in der Höhe der Kantonssteuer.
 2
+
 Steuersubjekt, Steuerobjekt, Steuersatz und Bemessung der Steuer richten sich
-nach den Bestimmungen des kantonalen Steuergesetzes 1).
+nach den Bestimmungen des kantonalen Steuergesetzes 2).
 3
 Verlustverrechnung und Satzbestimmung sind auf das Gemeindegebiet begrenzt.
 4
@@ -165,7 +162,8 @@ Art. 9
 Von der Handänderungssteuer sind befreit:
 a)
 Handänderungen zufolge Erbfolge, Erbteilung, Vermächtnisses, Erbvorbezuges und Schenkung;
-1)
+
+2)
 
 BR 720.000
 
@@ -255,7 +253,7 @@ Die Steuer ist innert 90 Tagen seit Rechnungstellung zu bezahlen.
 Art. 15
 9. Sicherstellung
 1
-Die Handänderungssteuer ist gemäss Einführungsgesetz zum Schweizerischen Zivilgesetzbuch1) grundpfandgesichert.
+Die Handänderungssteuer ist gemäss Einführungsgesetz zum Schweizerischen Zivilgesetzbuch2) grundpfandgesichert.
 
 2.3. LIEGENSCHAFTENSTEUER
 Art. 16
@@ -268,7 +266,7 @@ Art. 17
 2. Steuersubjekt
 1
 Steuerpflichtig sind die natürlichen und juristischen Personen, die am Ende des Kalenderjahres Eigentümer oder Nutzungsberechtigte des Grundstücks sind.
-1)
+2)
 
 BR 210.100
 
@@ -341,21 +339,55 @@ b)
 c)
 25 Prozent: für die übrigen Begünstigten.
 Art. 22
-Kurtaxe
+Gästetaxe *
 1
-Die Gemeinde kann eine Kurtaxe erheben.
+Die Gemeinde kann eine Gästetaxe erheben. *
 2
 Steuerobjekt ist die Übernachtung, Steuersubjekt der übernachtende Gast. Dem
 übernachtenden Gast gleichgestellt sind Personen, die in der betreffenden Gemeinde
 unbeschränkt steuerpflichtig sind und dort über eine selbst genutzte Ferienliegenschaft verfügen, es sei denn, die Gemeinde leistet aus den Einkommens- und Vermögenssteuern der unbeschränkt steuerpflichtigen Personen einen wesentlichen Beitrag
 an die Tourismusentwicklung. *
 3
-Die Erträge aus der Kurtaxe müssen zur Finanzierung von touristischen Einrichtungen und Veranstaltungen verwendet werden. Sie dürfen nicht für die Finanzierung
-ordentlicher Gemeindeaufgaben eingesetzt werden.
+Die Erträge aus der Gästetaxe müssen zur Finanzierung von touristischen Einrichtungen und Veranstaltungen verwendet werden. Sie dürfen nicht für die Finanzierung ordentlicher Gemeindeaufgaben eingesetzt werden. *
 4
-Erhebung, Bezug und Verwendung der Kurtaxe können an eine kommunale oder
+Erhebung, Bezug und Verwendung der Gästetaxe können an eine kommunale oder
 regionale Tourismusorganisation delegiert werden. Für Einsprachen muss jedenfalls
-ein Gemeindeorgan bestimmt werden.
+ein Gemeindeorgan bestimmt werden. *
+5
+Die Gemeinden beziehungsweise die Tourismusorganisationen sind verpflichtet,
+die Mittelverwendung detailliert offenzulegen. *
+Art. 22a *
+Beherbergungsabgabe
+1
+Die Gemeinde kann eine Beherbergungsabgabe erheben.
+2
+Steuersubjekt sind der Beherberger und der Eigennutzer. Als Eigennutzer gilt auch,
+wer in der betreffenden Gemeinde unbeschränkt steuerpflichtig ist und dort über
+eine selbst genutzte Ferienliegenschaft verfügt, es sei denn, die Gemeinde leistet aus
+den Einkommens- und Vermögenssteuern der unbeschränkt steuerpflichtigen Personen einen wesentlichen Beitrag an die Tourismusentwicklung. Der Dauermieter ist
+dem Eigennutzer gleichgestellt.
+3
+Von der Abgabe ausgenommen ist, wer in der betreffenden Gemeinde unbeschränkt
+steuerpflichtig ist und dort nicht über eine selbst genutzte Ferienliegenschaft verfügt.
+4
+Steuerobjekt ist der direkte oder indirekte Tourismusnutzen.
+5
+Die Bemessung erfolgt aufgrund der vorhandenen Kapazitäten.
+
+7
+
+720.200
+6
+
+Die Erträge aus der Beherbergungsabgabe müssen zur Finanzierung von Ausgaben
+im Interesse und zum Nutzen der Abgabepflichtigen verwendet werden. Sie dürfen
+nicht für die Finanzierung traditioneller Gemeindeaufgaben verwendet werden.
+7
+Erhebung, Bezug und Verwendung der Beherbergungsabgabe können an eine kommunale oder regionale Tourismusorganisation delegiert werden. Für Einsprachen
+muss jedenfalls ein Gemeindeorgan bestimmt werden.
+8
+Die Gemeinden beziehungsweise die Tourismusorganisationen sind verpflichtet,
+die Mittelverwendung detailliert offenzulegen.
 Art. 23
 Tourismusförderungsabgabe
 1
@@ -369,10 +401,10 @@ für die Finanzierung ordentlicher Gemeindeaufgaben eingesetzt werden.
 4
 Erhebung, Bezug und Verwendung der Tourismusförderungsabgabe können an eine
 kommunale oder regionale Tourismusorganisation delegiert werden. Für Einsprachen muss jedenfalls ein Gemeindeorgan bestimmt werden.
+5
+Die Gemeinden beziehungsweise die Tourismusorganisationen sind verpflichtet,
+die Mittelverwendung detailliert offenzulegen. *
 
-7
-
-720.200
 3. Die Kirchensteuern
 Art. 24
 Kirchensteuern
@@ -390,7 +422,15 @@ demjenigen der Gemeindesteuern.
 Die Veranlagung erfolgt zusammen mit der Gemeindesteuer durch die dafür zuständige Behörde. Gleiches gilt für Einsprache-, Rechtsmittel- und weitere Entscheide.
 5
 Für die Beurteilung der subjektiven Steuerpflicht ist die Kirchgemeinde zuständig.
+1)
+
+8
+
+BR 720.000
+
+720.200
 6
+
 Der Steuerbezug fällt in die Zuständigkeit der Gemeinde.
 
 4. Nach- und Strafsteuern sowie Ordnungsbussen
@@ -409,15 +449,6 @@ Die Veranlagung der Nach- und Strafsteuern betreffend Einkommens- und Vermögens
 5
 Wo die Veranlagung zusammen mit der Kantonssteuer erfolgt, werden die Nachund Strafsteuerverfahren zusammengelegt.
 
-1)
-2)
-
-8
-
-BR 720.000
-BR 720.000
-
-720.200
 5. Vollzug und Verfahren
 Art. 26
 Gesetzliche Grundlage
@@ -445,6 +476,13 @@ Die Exekutive der Gemeinde ist zuständig für Steuererleichterungen. Sie kann w
 5
 Die Gemeinde bestimmt eine Behörde für den Entscheid über Steuererlass und
 administrative Abschreibung.
+2)
+
+BR 720.000
+
+9
+
+720.200
 Art. 28
 2. Kirchenbehörden
 1
@@ -462,12 +500,7 @@ Entschädigung des Kantons
 Die Gemeinden entschädigen die Kantonale Steuerverwaltung für die Veranlagung
 der Grundstückgewinnsteuer mit einer Fallpauschale. Die Regierung legt deren
 Höhe fest.
-
-9
-
-720.200
 2
-
 Die Landeskirchen und Kirchgemeinden entschädigen die Kantonale Steuerverwaltung mit eins Prozent und die Gemeinde mit maximal zwei Prozent der bezogenen
 Steuern.
 3
@@ -490,8 +523,15 @@ Die Gesetze über die Kurtaxe, die Tourismusförderungsabgabe sowie die Sonderst
 sind, bedürfen keiner Revision und keiner erneuten Genehmigung.
 Art. 32
 
+1)
+
+10
+
 Änderung bisherigen Rechts1)
 
+Änderungen bisherigen Rechts werden nicht aufgeführt.
+
+720.200
 Art. 33
 Übergangsbestimmung
 1
@@ -509,13 +549,11 @@ Es tritt auf den 1. Januar 2007 in Kraft und findet unter Vorbehalt von Absatz 3
 Die Befreiung der Ehegatten und der direkten Nachkommen gemäss Artikel 21 Absatz 2 und 3 von der Erbschafts- und Schenkungssteuer gilt bereits ab 1. Januar 2008
 für alle Gemeinden zwingend.
 
-1)
 2)
 
-10
-
-Änderungen bisherigen Rechts werden nicht aufgeführt.
 Die Referendumsfrist ist am 13. Dezember 2006 unbenutzt abgelaufen.
+
+11
 
 720.200
 
@@ -528,7 +566,18 @@ Beschluss
 31.08.2012
 13.01.2015
 02.02.2016
+17.10.2017
 05.12.2017
+12.02.2018
+12.02.2018
+12.02.2018
+12.02.2018
+12.02.2018
+12.02.2018
+12.02.2018
+12.02.2018
+
+12
 
 Inkrafttreten
 01.01.2007
@@ -538,7 +587,16 @@ Inkrafttreten
 01.01.2013
 01.01.2016
 01.01.2017
+01.07.2018
 01.01.2018
+01.07.2018
+01.07.2018
+01.07.2018
+01.07.2018
+01.07.2018
+01.07.2018
+01.07.2018
+01.07.2018
 
 Element
 Erlass
@@ -548,7 +606,16 @@ Art. 9 Abs. 1, b)
 Art. 21 Abs. 4
 Art. 11 Abs. 1, d)
 Art. 11 Abs. 1, d)
+Art. 5 Abs. 1
 Art. 22 Abs. 2
+Art. 2 Abs. 3, b)
+Art. 22
+Art. 22 Abs. 1
+Art. 22 Abs. 3
+Art. 22 Abs. 4
+Art. 22 Abs. 5
+Art. 22a
+Art. 23 Abs. 5
 
 Änderung
 Erstfassung
@@ -558,61 +625,122 @@ geändert
 geändert
 geändert
 geändert
+aufgehoben
 geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
 
 AGS Fundstelle
 2015-005
 2016-001
+2018-002
 2018-005
-
-11
+2018-010
+2018-010
+2018-010
+2018-010
+2018-010
+2018-010
+2018-010
+2018-010
 
 720.200
 
 Änderungstabelle - Nach Artikel
 Element
 Erlass
+Art. 2 Abs. 3, b)
 Art. 4 Abs. 5
+Art. 5 Abs. 1
 Art. 8 Abs. 2, b)
 Art. 9 Abs. 1, b)
 Art. 11 Abs. 1, d)
 Art. 11 Abs. 1, d)
 Art. 21 Abs. 4
+Art. 22
+Art. 22 Abs. 1
 Art. 22 Abs. 2
-
-12
+Art. 22 Abs. 3
+Art. 22 Abs. 4
+Art. 22 Abs. 5
+Art. 22a
+Art. 23 Abs. 5
 
 Beschluss
 31.08.2006
+12.02.2018
 31.08.2012
+17.10.2017
 31.08.2012
 31.08.2012
 13.01.2015
 02.02.2016
 31.08.2012
+12.02.2018
+12.02.2018
 05.12.2017
+12.02.2018
+12.02.2018
+12.02.2018
+12.02.2018
+12.02.2018
 
 Inkrafttreten
 01.01.2007
+01.07.2018
 01.01.2013
+01.07.2018
 01.01.2013
 01.01.2013
 01.01.2016
 01.01.2017
 01.01.2013
+01.07.2018
+01.07.2018
 01.01.2018
+01.07.2018
+01.07.2018
+01.07.2018
+01.07.2018
+01.07.2018
 
 Änderung
 Erstfassung
+geändert
 eingefügt
+aufgehoben
 geändert
 geändert
 geändert
 geändert
 geändert
+Titel geändert
 geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
 
 AGS Fundstelle
+2018-010
+2018-002
 2015-005
 2016-001
+2018-010
+2018-010
 2018-005
+2018-010
+2018-010
+2018-010
+2018-010
+2018-010
+
+13
