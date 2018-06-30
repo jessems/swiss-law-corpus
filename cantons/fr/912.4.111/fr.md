@@ -1,491 +1,446 @@
 ---
 jurisdiction: "FR"
 number: "912.4.111"
-title: "Verordnung über die Reben und den Wein"
+title: "Verordnung ILFD über die Reben und den Wein"
 lang: "fr"
-version: "2015-07-01"
-source: "https://www.lexfind.ch/tolv/30702/fr"
+version: "2018-07-01"
+source: "https://www.lexfind.ch/tolv/30707/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6367"
 format: "pdf"
 ---
 
 912.4.111
-Ordonnance
-du 1er octobre 2009
+Ordonnance DIAF sur la vigne et le vin
+du 01.10.2009 (version entrée en vigueur le 01.07.2018)
 
-sur la vigne et le vin
-
-La Direction des institutions, de l’agriculture et des forêts
-Vu la loi fédérale du 29 avril 1998 sur l’agriculture (LAgr) et l’ordonnance
-fédérale du 14 novembre 2007 sur la viticulture et l’importation de vin
-(ordonnance sur le vin) ;
-Vu la loi fédérale du 9 octobre 1992 sur les denrées alimentaires et les
-objets usuels (LDAl) et l’ordonnance du DFI du 23 novembre 2005 sur les
-boissons alcooliques ;
-Vu la loi du 3 octobre 2006 sur l’agriculture (LAgri) ;
-Vu la loi du 9 mai 1995 d’application de la loi fédérale sur les denrées
-alimentaires et les objets usuels ;
-Vu le règlement du 27 mars 2007 sur l’agriculture (RAgri) ;
+La Direction des institutions, de l'agriculture et des forêts
+Vu la loi fédérale du 29 avril 1998 sur l'agriculture (LAgr) et l'ordonnance
+fédérale du 14 novembre 2007 sur la viticulture et l'importation de vin (ordonnance sur le vin);
+Vu la loi fédérale du 9 octobre 1992 sur les denrées alimentaires et les ob jets usuels (LDAl) et l'ordonnance du DFI du 23 novembre 2005 sur les
+boissons alcooliques;
+Vu la loi du 3 octobre 2006 sur l'agriculture (LAgri);
+Vu la loi du 9 mai 1995 d'application de la loi fédérale sur les denrées ali mentaires et les objets usuels;
+Vu le règlement du 27 mars 2007 sur l'agriculture (RAgri);
 Sur le préavis de la Commission de viticulture,
 
-Adopte ce qui suit :
-CHAPITRE PREMIER
+Adopte ce qui suit:
+1
+
 Dispositions générales
+
 Art. 1
-
 Objet
-
-1 La présente ordonnance a pour objet la réglementation de la mise en
-
-œuvre des mesures d’exécution se rapportant à la vigne et au vin,
-notamment au sens des articles 6 et 23 et suivants LAgri et des articles 10
-et suivants et 60 et suivants RAgri.
-2 Sont réservées les dispositions spéciales prévues par la législation sur les
+1
+La présente ordonnance a pour objet la réglementation de la mise en
+œuvre des mesures d'exécution se rapportant à la vigne et au vin, notamment au sens des articles 6 et 23 et suivants LAgri et des articles 10 et sui vants et 60 et suivants RAgri.
+2
+Sont réservées les dispositions spéciales prévues par la législation sur les
 denrées alimentaires.
 Art. 2
-
 But
-
-Les dispositions ainsi édictées visent à promouvoir la qualité et
-l’authenticité du raisin et du vin, à assurer la pérennité du secteur
+1
+Les dispositions ainsi édictées visent à promouvoir la qualité et l'authenti cité du raisin et du vin, à assurer la pérennité du secteur vitivinicole et à fa voriser la commercialisation des vins issus des vignobles du Vully et de
+Cheyres/Font.
 
 1
 
-Vigne et vin – O
-
 912.4.111
 
-vitivinicole et à favoriser la commercialisation des vins issus des vignobles
-du Vully et de Cheyres/Font.
-CHAPITRE 2
-Culture de la vigne
-Art. 3
-
-Zone vinicole
-
-1 Par zone vinicole, on entend la zone groupant les surfaces propices à la
-
-production de vin, au sens de l'article 2 al. 2 et de l'article 5 de
-l’ordonnance fédérale sur le vin.
-2 Elle est définie par le plan d’affectation des zones au sens de la loi sur
-l’aménagement du territoire et les constructions (LATeC).
-Art. 4
-
-Cadastre viticole
-a) Définition
-Le cadastre englobe toutes les surfaces plantées et cultivées uniformément
-en vigne (art. 1 de l’ordonnance fédérale sur le vin), dont :
-a) les biens-fonds situés dans la zone vinicole ;
-b) les parcelles situées en dehors de la zone vinicole qui sont au bénéfice
-d’une autorisation de plantation conformément à l’article 9.
-Art. 5
-
-b) Etablissement et contenu
-
-1 Le cadastre est établi sur la base du cadastre des biens-fonds.
-2 Une fiche est constituée pour chaque immeuble immatriculé au registre
-
-foncier. Elle comprend :
-a) le nom de la commune où le bien-fonds est situé ;
-b) le numéro d’article correspondant au numéro du registre foncier,
-éventuellement avec le nom de la localité ou du lieu-dit ;
-c) les nom et prénom du ou des propriétaires et de l'exploitant ou des
-exploitants ;
-d) la surface viticole en mètres carrés ;
-e) le ou les cépages avec la surface correspondante ;
-f) la ou les désignations des vins issus de l’immeuble ou la parcelle en
-cause ;
-g) la mention selon laquelle ladite surface est destinée ou non à la
-production de vin.
+Vigne et vin – O
 
 2
 
-Vigne et vin – O
+Culture de la vigne
 
+Art. 3
+Zone vinicole
+1
+Par zone vinicole, on entend la zone groupant les surfaces propices à la
+production de vin, au sens de l'article 2 al. 2 et de l'article 5 de l'ordonnance
+fédérale sur le vin.
+2
+Elle est définie par le plan d'affectation des zones au sens de la loi sur
+l'aménagement du territoire et les constructions (LATeC).
+Art. 4
+Cadastre viticole – Définition
+1
+Le cadastre englobe toutes les surfaces plantées et cultivées uniformément
+en vigne (art. 1 de l'ordonnance fédérale sur le vin), dont:
+a) les biens-fonds situés dans la zone vinicole;
+b) les parcelles situées en dehors de la zone vinicole qui sont au bénéfice
+d'une autorisation de plantation conformément à l'article 9.
+Art. 5
+Cadastre viticole – Etablissement et contenu
+1
+Le cadastre est établi sur la base du cadastre des biens-fonds.
+2
+Une fiche est constituée pour chaque immeuble immatriculé au registre
+foncier. Elle comprend:
+a) le nom de la commune où le bien-fonds est situé;
+b) le numéro d'article correspondant au numéro du registre foncier, éventuellement avec le nom de la localité ou du lieu-dit;
+c) les nom et prénom du ou des propriétaires et de l'exploitant ou des ex ploitants;
+d) la surface viticole en mètres carrés;
+e) le ou les cépages avec la surface correspondante;
+f)
+la ou les désignations des vins issus de l'immeuble ou la parcelle en
+cause;
+g) la mention selon laquelle ladite surface est destinée ou non à la production de vin.
 Art. 6
+Cadastre viticole – Validation des données
+1
+Les inscriptions ou les enregistrements des données requises ne sont portés
+au cadastre viticole qu'après leur validation par le Service de l'agriculture
+(ci-après: le Service).
+
+2
 
 912.4.111
 
-c) Validation des données
+Vigne et vin – O
 
-Les inscriptions ou les enregistrements des données requises ne sont portés
-au cadastre viticole qu’après leur validation par le Service de l’agriculture
-(ci-après : le Service).
 Art. 7
-
-d) Publicité
-
-Quiconque justifie d’un intérêt peut consulter le cadastre viticole.
+Cadastre viticole – Publicité
+1
+Quiconque justifie d'un intérêt peut consulter le cadastre viticole.
 Art. 8
-
 Obligations des propriétaires et des exploitants
-
-Les propriétaires ou les exploitants des biens-fonds viticoles doivent
-annoncer au Service au fur et à mesure, mais au plus tard le 30 juin de
-chaque année, toutes les modifications qui se rapportent aux mentions
-figurant à l’article 5.
+1
+Les propriétaires ou les exploitants des biens-fonds viticoles doivent an noncer au Service au fur et à mesure, mais au plus tard le 30 juin de chaque
+année, toutes les modifications qui se rapportent aux mentions figurant à
+l'article 5.
 Art. 9
 Plantation
-1 Quiconque plante des nouvelles vignes, au sens de l’article 2 de
-l’ordonnance fédérale sur le vin, doit requérir préalablement une
-autorisation de la Direction des institutions, de l’agriculture et des forêts
-(ci-après : la Direction).
-2 En principe, la plantation de toute nouvelle vigne destinée à la production
-vinicole ne peut être autorisée que dans la zone vinicole.
-3 Des plantations hors zone vinicole peuvent être autorisées à titre
-exceptionnel. Dans ce cas, les exigences de l’article 2 al. 2 de l’ordonnance
-fédérale sur le vin doivent être prises en compte.
-4 Aucune autorisation n’est requise pour une nouvelle plantation unique
-d’une surface de 100 m2 au maximum, dont les produits sont exclusivement
-destinés aux besoins privés de l’exploitant, à la condition que ce dernier ne
-possède ni n’exploite aucune autre vigne.
-Art. 10
-
-Reconstitution
-
 1
-
-Toute reconstitution de surfaces viticoles, au sens de l’article 3 de
-l’ordonnance fédérale sur le vin, doit être obligatoirement notifiée au
-Service en vue de son enregistrement au cadastre viticole.
-2 Le Service établit à cet égard les formules types qui comprennent les
-données essentielles pour l’enregistrement au cadastre viticole.
+Quiconque plante des nouvelles vignes, au sens de l'article 2 de l'ordonnance fédérale sur le vin, doit requérir préalablement une autorisation de la
+Direction des institutions, de l'agriculture et des forêts (ci-après: la Direc tion).
+2
+En principe, la plantation de toute nouvelle vigne destinée à la production
+vinicole ne peut être autorisée que dans la zone vinicole.
+3
+Des plantations hors zone vinicole peuvent être autorisées à titre exceptionnel. Dans ce cas, les exigences de l'article 2 al. 2 de l'ordonnance fédé rale sur le vin doivent être prises en compte.
+4
+Aucune autorisation n'est requise pour une nouvelle plantation unique
+d'une surface de 100 m² au maximum, dont les produits sont exclusivement
+destinés aux besoins privés de l'exploitant, à la condition que ce dernier ne
+possède ni n'exploite aucune autre vigne.
+Art. 10
+Reconstitution
+1
+Toute reconstitution de surfaces viticoles, au sens de l'article 3 de l'ordonnance fédérale sur le vin, doit être obligatoirement notifiée au Service en
+vue de son enregistrement au cadastre viticole.
+2
+Le Service établit à cet égard les formules types qui comprennent les données essentielles pour l'enregistrement au cadastre viticole.
 Art. 11
-
 Méthode de plantation et de culture de la vigne
-
-1 Les plantations de nouvelle vigne, la reconstitution de surface viticole
-
-ainsi que les méthodes de culture sont régies par les prescriptions fédérales
-en vigueur et les recommandations des services techniques concernés.
+1
+Les plantations de nouvelle vigne, la reconstitution de surface viticole ainsi que les méthodes de culture sont régies par les prescriptions fédérales en
+vigueur et les recommandations des services techniques concernés.
+2
+En particulier, chaque exploitant et, à défaut, le propriétaire est tenu:
+a) de cultiver et d'entretenir les surfaces sises en zone vinicole en vigne
+productive;
 
 3
 
-Vigne et vin – O
-
 912.4.111
 
-2 En particulier, chaque exploitant et, à défaut, le propriétaire est tenu :
+Vigne et vin – O
 
-a) de cultiver et d’entretenir les surfaces sises en zone vinicole en vigne
-productive ;
-b) de procéder en temps utile à des traitements appropriés contre les
-parasites ;
+b)
+
+de procéder en temps utile à des traitements appropriés contre les parasites;
 c) de prendre les mesures nécessaires pour détruire les végétaux nuisibles
 qui constituent un danger sanitaire pour les parcelles voisines.
-3 En cas de carence, le Service peut ordonner que les travaux nécessaires
+3
+En cas de carence, le Service peut ordonner que les travaux nécessaires
 soient exécutés par des tiers à charge des personnes concernées.
 Art. 12
-
 Encépagement
+1
+Sont autorisés les cépages établis par l'assortiment de la Confédération.
+2
+La plantation de cépages non autorisés peut être admise à titre d'essai,
+avec l'autorisation de la Direction. L'autorisation peut être assortie de condi tions.
+3
 
-1 Sont autorisés les cépages établis par l’assortiment de la Confédération.
-2 La plantation de cépages non autorisés peut être admise à titre d’essai,
-
-avec l’autorisation de la Direction. L’autorisation peut être assortie de
-conditions.
-CHAPITRE 3
 Désignation
+
 Art. 13
 
-Appellation d’origine contrôlée (AOC)
-a) Appellations reconnues
-Sont reconnues les appellations suivantes :
-a) pour le vignoble du Vully, l’appellation « Vully Appellation d’origine
-contrôlée » ;
-b) pour le vignoble de Cheyres/Font, l’appellation « Cheyres Appellation
-d’origine contrôlée ».
+Appellation d'origine contrôlée (AOC) – Appellations reconnues
+1
+Sont reconnues les appellations suivantes:
+a) pour le vignoble du Vully, l'appellation «Vully Appellation d'origine
+contrôlée»;
+b) pour le vignoble de Cheyres/Font, l'appellation «Cheyres Appellation
+d'origine contrôlée».
 Art. 14
-
-b) Cépages
-
-Les cépages autorisés en vue de la production de vin d’appellation
-d’origine contrôlée figurent dans l’annexe 1.
+Appellation d'origine contrôlée (AOC) – Cépages
+1
+Les cépages autorisés en vue de la production de vin d'appellation d'origine contrôlée figurent dans l'annexe 1.
 Art. 15
-
-c) Qualités
-
-1 Seuls les vins qui proviennent de vignes cultivées selon les prescriptions
-
-légales et les directives techniques peuvent bénéficier de l’appellation
-d’origine contrôlée.
-2 Ils doivent en plus répondre aux exigences figurant aux articles 16 à 19.
-3 En outre, l’arrosage des vignes est interdit au-delà de la véraison.
+Appellation d'origine contrôlée (AOC) – Qualités
+1
+Seuls les vins qui proviennent de vignes cultivées selon les prescriptions
+légales et les directives techniques peuvent bénéficier de l'appellation d'origine contrôlée.
+2
+Ils doivent en plus répondre aux exigences figurant aux articles 16 à 19.
+3
+En outre, l'arrosage des vignes est interdit au-delà de la véraison.
+Art. 16
+Appellation d'origine contrôlée (AOC) – Aires de production
+1
+Peuvent bénéficier des appellations définies à l'article 13 les vins issus des
+aires de production de raisins, respectivement du vignoble du Vully et du vi gnoble de Cheyres/Font.
 
 4
 
-Vigne et vin – O
-
-Art. 16
-
 912.4.111
 
-d) Aires de production
+Vigne et vin – O
+2
 
-1 Peuvent bénéficier des appellations définies à l’article 13 les vins issus
-
-des aires de production de raisins, respectivement du vignoble du Vully et
-du vignoble de Cheyres/Font.
-2 Le vignoble du Vully comprend les aires de production de raisins sises sur
-les communes fribourgeoises de Bas-Vully et Haut-Vully et sur la
-commune vaudoise de Vully-les-Lacs.
+Le vignoble du Vully comprend les aires de production de raisins sises sur
+la commune fribourgeoise de Mont-Vully et sur la commune vaudoise de
+Vully-les-Lacs.
 Art. 17
 
-e) Teneur en sucre et rendement
-
-1 Les teneurs naturelles minimales en sucre et les limitations de production
-
-fixées chaque année par la Direction, conformément à l’article 10 RAgri,
+Appellation d'origine contrôlée (AOC) – Teneur en sucre et rendement
+1
+Les teneurs naturelles minimales en sucre et les limitations de production
+fixées chaque année par la Direction, conformément à l'article 10 RAgri,
 doivent être respectées.
-2 Pour le vignoble du Vully, les teneurs naturelles minimales en sucre sont
-les suivantes :
-– Chasselas
-64° Oechslé
-– Autres blancs
-70° Oechslé
-– Pinot noir
-75° Oechslé
-– Autres rouges
-70° Oechslé
+2
+Pour le vignoble du Vully, les teneurs naturelles minimales en sucre sont
+les suivantes:
+a) Chasselas: 64° Oechslé
+b) Autres blancs: 70° Oechslé
+c) Pinot noir: 75° Oechslé
+d) Autres rouges: 70° Oechslé
 Art. 18
-f) Vinification
-1 Les procédés de vinification doivent être conformes aux pratiques et
-traitements œnologiques admis par le droit fédéral. Les procédés énumérés
-dans l’annexe 2 sont applicables aux vins d’appellation d’origine contrôlée.
-2 En particulier, pour être mis au bénéfice d’une appellation d’origine
+Appellation d'origine contrôlée (AOC) – Vinification
+1
+Les procédés de vinification doivent être conformes aux pratiques et traite ments œnologiques admis par le droit fédéral. Les procédés énumérés dans
+l'annexe 2 sont applicables aux vins d'appellation d'origine contrôlée.
+2
+En particulier, pour être mis au bénéfice d'une appellation d'origine
 contrôlée, les moûts doivent être logés dans des cuves séparées, portant de
-façon visible l’origine ou la provenance du vin.
-2bis Le coupage ne peut être effectué qu’avec des vins suisses de même
-couleur et de même classe.
-3 Par ailleurs, l’utilisation de morceaux ou de copeaux de chêne à des fins
-d’aromatisation est interdite.
+façon visible l'origine ou la provenance du vin.
+2bis
+Le coupage ne peut être effectué qu'avec des vins suisses de même couleur et de même classe.
+3
+Par ailleurs, l'utilisation de morceaux ou de copeaux de chêne à des fins
+d'aromatisation est interdite.
 Art. 19
-
-g) Qualité organoleptique
-
-Les vins destinés à être mis au bénéfice d’une appellation d’origine
-contrôlée font l’objet d’une analyse et d’un examen organoleptique par la
-Commission de dégustation prévue à l’article 31, selon un standard de
-qualité généralement reconnu par les professionnels de l’œnologie.
+Appellation d'origine contrôlée (AOC) – Qualité organoleptique
+1
+Les vins destinés à être mis au bénéfice d'une appellation d'origine contrô lée font l'objet d'une analyse et d'un examen organoleptique par la Commission de dégustation prévue à l'article 31, selon un standard de qualité géné ralement reconnu par les professionnels de l'œnologie.
+Art. 20
+Conditions générales
+1
+Les dénominations prévues aux articles 20a à 25b ne sont applicables que
+pour les apports de vendange répondant aux critères AOC définis aux articles 13 à 19.
 
 5
 
-Vigne et vin – O
-
-Art. 20
-
 912.4.111
 
-Conditions générales
+Vigne et vin – O
 
-Les dénominations prévues aux articles 20a à 25b ne sont applicables que
-pour les apports de vendange répondant aux critères AOC définis aux
-articles 13 à 19.
-Art. 20a
-
-Désignation des cépages blancs
-
-1 Pour les vins blancs issus d’un seul cépage autre que le chasselas, la
-
-désignation de ce cépage est obligatoire.
-2 Pour les vins blancs issus d’un assemblage de cépages dont les noms ne
-figurent pas sur l’étiquette, la mention « Assemblage de cépages » est
-obligatoire.
+Art. 20a Désignation des cépages blancs
+1
+Pour les vins blancs issus d'un seul cépage autre que le chasselas, la désignation de ce cépage est obligatoire.
+2
+Pour les vins blancs issus d'un assemblage de cépages dont les noms ne fi gurent pas sur l'étiquette, la mention «Assemblage de cépages» est obligatoire.
 Art. 21
-
 Dénomination de cru
-
+1
 Peuvent être utilisées, comme dénomination de cru, les expressions telles
-que « clos », « château », « domaine », suivies d’un nom cadastral ou d’un
-lieu-dit.
+que «clos», «château», «domaine», suivies d'un nom cadastral ou d'un lieudit.
 Art. 22
-
 Dénomination cadastrale
-
-1 Un nom cadastral peut être utilisé pour désigner un vin issu de la récolte
-
+1
+Un nom cadastral peut être utilisé pour désigner un vin issu de la récolte
 de parcelles cadastrées sous ce nom.
-2 La dénomination cadastrale peut être étendue à une ou plusieurs parcelles
+2
+La dénomination cadastrale peut être étendue à une ou plusieurs parcelles
 contiguës, à la condition que ces dernières représentent des qualités de sol
-et des conditions d’exposition identiques.
+et des conditions d'exposition identiques.
 Art. 23
-
 Lieu-dit
-
-La dénomination d’un lieu-dit s’applique aux vins issus de parcelles de
+1
+La dénomination d'un lieu-dit s'applique aux vins issus de parcelles de
 vignes situées dans une aire connue sous ce nom.
 Art. 24
-
 Domaine
-
-1 La dénomination de domaine s’applique à la récolte d’une ou plusieurs
-
-parcelles formant une unité d’exploitation.
-2 La dénomination est formée du terme « domaine » associé au nom du
-bâtiment d’exploitation, au nom du lieu-dit sur lequel se trouvent les
-vignes, au nom cadastral de la ou des parcelles constituant la propriété ou à
-une dénomination de fantaisie choisie par l’exploitant.
-3 Seule la dénomination d’un domaine répondant aux conditions précitées
+1
+La dénomination de domaine s'applique à la récolte d'une ou plusieurs parcelles formant une unité d'exploitation.
+2
+La dénomination est formée du terme «domaine» associé au nom du bâti ment d'exploitation, au nom du lieu-dit sur lequel se trouvent les vignes, au
+nom cadastral de la ou des parcelles constituant la propriété ou à une dénomination de fantaisie choisie par l'exploitant.
+3
+Seule la dénomination d'un domaine répondant aux conditions précitées
 peut être fournie avec le nom du propriétaire.
 Art. 25
-
 Clos
-
-1 La dénomination de « clos » s’applique à la récolte d’une ou de plusieurs
-
+1
+La dénomination de «clos» s'applique à la récolte d'une ou de plusieurs
 parcelles qui sont cadastrées comme telles.
+2
+L'appellation est suivie du nom cadastral associé au mot «clos».
 
 6
 
-Vigne et vin – O
-
 912.4.111
 
-2 L’appellation est suivie du nom cadastral associé au mot « clos ».
+Vigne et vin – O
 
 Art. 25a Vendanges tardives
-1 La mention « Vendanges tardives » est réservée aux vins issus de raisins
-récoltés au moins quatorze jours après la date usuelle des vendanges de
-l’appellation et du cépage considérés.
-2 La richesse naturelle en sucre doit être supérieure à la moyenne de
-l’année.
-3 Les opérations d’enrichissement ou de concentration du moût sont
-interdites.
+1
+La mention «Vendanges tardives» est réservée aux vins issus de raisins ré coltés au moins quatorze jours après la date usuelle des vendanges de l'ap pellation et du cépage considérés.
+2
+La richesse naturelle en sucre doit être supérieure à la moyenne de l'année.
+3
+Les opérations d'enrichissement ou de concentration du moût sont interdites.
 Art. 25b Sélection de grains nobles
-1 La mention « Sélection de grains nobles » est réservée aux vins élaborés
+1
+La mention «Sélection de grains nobles» est réservée aux vins élaborés
 avec des raisins atteints par la pourriture noble.
-2 La teneur naturelle en sucre est au minimum de 26,0 % Brix (110° Oe).
-3 Les opérations d’enrichissement ou de concentration du moût sont
-interdites.
-CHAPITRE 4
+2
+La teneur naturelle en sucre est au minimum de 26,0 % Brix (110° Oe).
+3
+Les opérations d'enrichissement ou de concentration du moût sont interdites.
+4
+
 Contrôles
+
 Art. 26
 
-Contrôle qualitatif et quantitatif de la vendange
-a) Champ d’application
-Le contrôle qualitatif et quantitatif de la vendange porte sur toute la récolte
-de raisins destinés à la commercialisation de vin, à l’exception du raisin de
-table.
+Contrôle qualitatif et quantitatif de la vendange – Champ d'application
+1
+Le contrôle qualitatif et quantitatif de la vendange porte sur toute la ré colte de raisins destinés à la commercialisation de vin, à l'exception du rai sin de table.
 Art. 27
-b) Contrôle de la vendange
-1 En vue de l’exécution des contrôles, la Direction, sur la proposition des
-commissaires viticoles, engage, selon les besoins, des contrôleurs officiels
-de la vendange.
-2 Les contrôleurs officiels sont assermentés par le préfet.
-3 Les commissaires viticoles sont chargés de leur formation et exercent la
-surveillance de leurs activités.
+Contrôle qualitatif et quantitatif de la vendange – Acquit
+1
+Avant le début de chaque vendange, sur la base des données du cadastre
+viticole, le Service délivre à l'exploitant un certificat fixant la quantité
+maximale de raisin pouvant être utilisée pour la production de vin (art. 24b
+de l'ordonnance fédérale sur le vin).
+2
+Lors de chaque apport de vendange, l'acquit doit être présenté à l'encaveur
 Art. 28
 
-c) Détermination quantitative de la production
-
-1 Au début de chaque vendange, chaque producteur de raisins destinés à la
-
-commercialisation de vin reçoit du Service une fiche de quota indiquant
+Contrôle qualitatif et quantitatif de la vendange – Système de
+contrôle
+1
+Le contrôle de la vendange est effectué selon le principe de l'autocontrôle
+par l'encaveur et de la surveillance de l'autocontrôle sur la base d'une ana lyse des risques.
 
 7
 
-Vigne et vin – O
-
 912.4.111
 
-l’apport maximal de vendange, en fonction de la surface de référence, le
-cépage et la quantité autorisée.
-2 Lors de chaque apport de vendange, le fournisseur de raisins présente la
-fiche de quota. Le contrôleur officiel indique au verso de la fiche la
-quantité livrée et le cépage de chaque apport de vendange. La quantité
-livrée est également attestée par l’encaveur.
-3 Les fiches de quota doivent être renvoyées au Service à la date indiquée.
+Vigne et vin – O
+
 Art. 29
 
-d) Détermination qualitative de la vendange
-
+Contrôle qualitatif et quantitatif de la vendange – Obligations
+de l'encaveur
 1
+Pour chaque lot de vendange, l'encaveur doit saisir les données prévues à
+l'article 29 de l'ordonnance fédérale sur le vin, au moyen de l'outil informa tique mis à sa disposition par le Service.
+2
+Les données saisies doivent être transmises au Service au plus tard le 30
+novembre de l'année du millésime, sauf pour les vendanges tardives pour
+lesquelles le délai est reporté au 31 décembre.
+Art. 29a
 
-Les contrôleurs officiels déterminent, sur la base d’un échantillon
-représentatif de chaque apport de vendange, la teneur naturelle en sucre, au
-moyen d’un réfractomètre contrôlé et agréé par le Service de la sécurité
-alimentaire et des affaires vétérinaires.
-2 Les résultats sont consignés dans une formule d’attestation de sondage qui
-comprend en outre les données nécessaires à l’identification de l’apport de
-vendange.
+Contrôle qualitatif et quantitatif de la vendange – Surveillance
+de l'autocontrôle
+1
+Le Service est chargé de la surveillance de l'autocontrôle de l'encaveur sur
+la base d'une analyse des risques.
+2
+A cet effet, il dispose des commissaires viticoles et peut requérir l'appui du
+Service de la sécurité alimentaire et des affaires vétérinaires pour assurer
+l'exécution de contrôles spécialisés.
+3
+Le Service établit une fiche de cave pour chaque encaveur qui a encavé
+des raisins au titre des acquits délivrés par le Service.
+Art. 29b
+
+Contrôle qualitatif et quantitatif de la vendange – Résultats du
+contrôle et statistiques
+1
+Le Service est responsable de la communication des résultats du contrôle
+de la vendange et des statistiques prévus à l'article 30b de l'ordonnance fé dérale sur le vin.
 Art. 30
-
 Contrôle du commerce des vins
-
-Le contrôle du commerce des vins est réglé conformément aux dispositions
-spéciales de la législation en matière de sécurité alimentaire.
+1
+Le contrôle du commerce des vins est réglé conformément aux dispositions spéciales de la législation en matière de sécurité alimentaire.
 Art. 31
-
-Dégustation
-a) Commission
-1 En vue du contrôle organoleptique des vins (art. 19), la Direction nomme
+Dégustation – Commission
+1
+En vue du contrôle organoleptique des vins (art. 19), la Direction nomme
 pour chaque période administrative une Commission de dégustation des
-vins d'appellation d'origine contrôlée (AOC) ; celle-ci est composée d’un
+vins d'appellation d'origine contrôlée (AOC); celle-ci est composée d'un
 président et de quatre membres.
-2 Le président doit disposer d’une formation adéquate, d’une large
-expérience dans le domaine de l’œnologie et ne pas avoir d’intérêt
-particulier dans la production vitivinicole du Vully et de Cheyres.
-3 Les membres doivent être issus des milieux professionnels concernés et
+2
+Le président doit disposer d'une formation adéquate, d'une large expérience dans le domaine de l'œnologie et ne pas avoir d'intérêt particulier
+dans la production vitivinicole du Vully et de Cheyres.
+3
+Les membres doivent être issus des milieux professionnels concernés et
 disposer des connaissances nécessaires en la matière.
-4 Les modalités et l’organisation des dégustations font l’objet d’une
-ordonnance séparée.
-Art. 32
-b) Périodicité
-Le Service veille à ce que la production de chaque cave fasse l’objet d’une
-dégustation officielle en moyenne tous les trois ans.
 
 8
 
-Vigne et vin – O
-
-Art. 33
-
 912.4.111
 
+Vigne et vin – O
+4
+
+Les modalités et l'organisation des dégustations font l'objet d'une ordonnance séparée.
+Art. 32
+Dégustation – Périodicité
+1
+Le Service veille à ce que la production de chaque cave fasse l'objet d'une
+dégustation officielle en moyenne tous les trois ans.
+Art. 33
 Financement
-
-Les coûts des divers contrôles prévus aux articles 26 à 32 sont pris en
-charge par le budget de l’Etat.
+1
+Les coûts relatifs à la surveillance de l'autocontrôle de la vendange et au
+contrôle organoleptique des vins sont pris en charge par le budget de l'Etat.
 Art. 34
+5
 
-Statistiques
+...
 
-Le Service est responsable de la communication des statistiques selon
-l’article 30 al. 4 de l’ordonnance fédérale sur le vin.
-CHAPITRE 5
 Dispositions finales
+
 Art. 35
-
 Mise à jour du cadastre viticole
-
-1 Le Service procède à la mise à jour du cadastre viticole au plus tard
-
-jusqu’à la fin de l’année 2015.
-2 Les surfaces de vigne situées hors de la zone vinicole qui ne peuvent être
-mises au bénéfice d’une autorisation doivent être arrachées.
+1
+Le Service procède à la mise à jour du cadastre viticole au plus tard jus qu'à la fin de l'année 2015.
+2
+Les surfaces de vigne situées hors de la zone vinicole qui ne peuvent être
+mises au bénéfice d'une autorisation doivent être arrachées.
 3
-Toutefois, les surfaces sur lesquelles la production vinicole
-professionnelle a été légalement pratiquée jusqu’à l’entrée en vigueur de la
-présente ordonnance sont mises au bénéfice d’une autorisation.
-Art. 35a
-
-Appellations reconnues
-
-L’utilisation des appellations « Vully AOC » et « Cheyres AOC » est
-autorisée pour les vins issus des vendanges 2009 ou antérieures à 2009,
-jusqu’à épuisement des stocks.
-Art. 35b
-
-Procédés de vinification et désignation des cépages blancs
-
-1 Les dispositions relatives aux procédés de vinification (annexe 2) sont
-
-applicables à partir du millésime 2015.
-2 Les dispositions relatives à la désignation des cépages blancs (art. 20a)
+Toutefois, les surfaces sur lesquelles la production vinicole professionnelle
+a été légalement pratiquée jusqu'à l'entrée en vigueur de la présente ordon nance sont mises au bénéfice d'une autorisation.
+Art. 35a Appellations reconnues
+1
+L'utilisation des appellations «Vully AOC» et «Cheyres AOC» est autori sée pour les vins issus des vendanges 2009 ou antérieures à 2009, jusqu'à
+épuisement des stocks.
+Art. 35b Procédés de vinification et désignation des cépages blancs
+1
+Les dispositions relatives aux procédés de vinification (annexe 2) sont ap plicables à partir du millésime 2015.
+2
+Les dispositions relatives à la désignation des cépages blancs (art. 20a)
 sont applicables à partir du millésime 2016.
 Art. 36
 Entrée en vigueur
-Cette ordonnance entre en vigueur le 1er octobre 2009.
+1
+Cette ordonnance entre en vigueur le 1 er octobre 2009.
 
 9
 
@@ -493,65 +448,444 @@ Cette ordonnance entre en vigueur le 1er octobre 2009.
 
 Vigne et vin – O
 
-ANNEXE 1 (art. 14)
-Liste des cépages autorisés en vue de la production
-de vin d’appellation d’origine contrôlée
+ANNEXES SOUS FORME DE DOCUMENTS SÉPARÉS
+Annexe 1:
+Annexe 2:
+
+Liste des cépages autorisés en vue de la production de vin
+d’appellation d’origine contrôlée (art. 14)
+Procédés de vinification admis pour les vins d’appellation
+d’origine contrôlée (art. 18)
+
+10
+
+912.4.111
+
+Vigne et vin – O
+Tableau des modifications – Par date d'adoption
+Adoption
+
+Elément touché
+
+01.10.2009
+11.03.2010
+11.03.2010
+11.03.2010
+11.03.2010
+01.07.2011
+01.07.2011
+01.07.2011
+01.07.2011
+01.07.2011
+18.12.2013
+01.07.2015
+01.07.2015
+01.07.2015
+01.07.2015
+01.07.2015
+01.07.2015
+01.07.2015
+01.07.2015
+25.04.2018
+25.04.2018
+25.04.2018
+25.04.2018
+25.04.2018
+25.04.2018
+25.04.2018
+25.04.2018
+
+Acte
+Art. 13
+Art. 18
+Art. 35a
+Annexe 1
+Art. 15
+Art. 16
+Art. 17
+Art. 18
+Annexe 1
+Annexe 1
+Art. 14
+Art. 18
+Art. 20
+Art. 20a
+Art. 25a
+Art. 25b
+Art. 35b
+Annexe 2
+Art. 16
+Art. 27
+Art. 28
+Art. 29
+Art. 29a
+Art. 29b
+Art. 33
+Art. 34
+
+Type de
+modification
+acte de base
+modifié
+modifié
+introduit
+contenu modifié
+modifié
+modifié
+modifié
+modifié
+contenu modifié
+contenu modifié
+modifié
+modifié
+modifié
+introduit
+introduit
+introduit
+introduit
+introduit
+modifié
+modifié
+modifié
+modifié
+introduit
+introduit
+modifié
+abrogé
+
+Entrée en
+vigueur
+01.10.2009
+01.10.2009
+01.10.2009
+01.10.2009
+01.10.2009
+01.07.2011
+01.07.2011
+01.07.2011
+01.07.2011
+01.07.2011
+01.10.2013
+01.07.2015
+01.07.2015
+01.07.2015
+01.07.2015
+01.07.2015
+01.07.2015
+01.07.2015
+01.07.2015
+01.07.2018
+01.07.2018
+01.07.2018
+01.07.2015
+01.07.2018
+01.07.2018
+01.07.2018
+01.07.2018
+
+Source (ROF depuis 2002)
+
+Entrée en
+vigueur
+01.10.2009
+01.10.2009
+01.07.2015
+01.07.2011
+01.07.2011
+01.07.2018
+01.07.2011
+01.10.2009
+01.07.2011
+01.07.2015
+01.07.2015
+01.07.2015
+01.07.2015
+01.07.2015
+
+Source (ROF depuis 2002)
+
+2009_113
+2010_040
+2010_040
+2010_040
+2010_040
+2011_060
+2011_060
+2011_060
+2011_060
+2011_060
+2013_134
+2015_071
+2015_071
+2015_071
+2015_071
+2015_071
+2015_071
+2015_071
+2015_071
+2018_028
+2018_028
+2018_028
+2018_028
+2018_028
+2018_028
+2018_028
+2018_028
+
+Tableau des modifications – Par article
+Elément touché
+Acte
+Art. 13
+Art. 14
+Art. 15
+Art. 16
+Art. 16
+Art. 17
+Art. 18
+Art. 18
+Art. 18
+Art. 20
+Art. 20a
+Art. 25a
+Art. 25b
+
+Type de
+modification
+acte de base
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+introduit
+introduit
+
+Adoption
+01.10.2009
+11.03.2010
+01.07.2015
+01.07.2011
+01.07.2011
+25.04.2018
+01.07.2011
+11.03.2010
+01.07.2011
+01.07.2015
+01.07.2015
+01.07.2015
+01.07.2015
+01.07.2015
+
+11
+
+2009_113
+2010_040
+2015_071
+2011_060
+2011_060
+2018_028
+2011_060
+2010_040
+2011_060
+2015_071
+2015_071
+2015_071
+2015_071
+2015_071
+
+912.4.111
+
+Vigne et vin – O
+Elément touché
+Art. 27
+Art. 28
+Art. 29
+Art. 29a
+Art. 29b
+Art. 33
+Art. 34
+Art. 35a
+Art. 35b
+Annexe 1
+Annexe 1
+Annexe 1
+Annexe 2
+
+Type de
+modification
+modifié
+modifié
+modifié
+introduit
+introduit
+modifié
+abrogé
+introduit
+introduit
+contenu modifié
+contenu modifié
+contenu modifié
+introduit
+
+Adoption
+25.04.2018
+25.04.2018
+25.04.2018
+25.04.2018
+25.04.2018
+25.04.2018
+25.04.2018
+11.03.2010
+01.07.2015
+11.03.2010
+01.07.2011
+18.12.2013
+01.07.2015
+
+12
+
+Entrée en
+vigueur
+01.07.2018
+01.07.2018
+01.07.2015
+01.07.2018
+01.07.2018
+01.07.2018
+01.07.2018
+01.10.2009
+01.07.2015
+01.10.2009
+01.07.2011
+01.10.2013
+01.07.2015
+
+Source (ROF depuis 2002)
+2018_028
+2018_028
+2018_028
+2018_028
+2018_028
+2018_028
+2018_028
+2010_040
+2015_071
+2010_040
+2011_060
+2013_134
+2015_071
+
+912.4.111
+
+Vigne et vin – O
+
+ANNEXE 1
+Liste des cépages autorisés en vue de la production de vin d’appellation
+d’origine contrôlée (art. 14)
 Cépages blancs
 
 Cépages rouges
 
 Auxerrois
-Bouvier
-Chardonnay
-Charmont
-Chasselas
-Doral
-Freiburger
-Gewürztraminer
-Johanniter
-Kerner
-Muscat
-Pinot Blanc
-Pinot Gris
-Riesling
-Riesling-Sylvaner
-Sauvignon blanc
-Sauvignon Gris
-Savagnin blanc
-Seyval blanc
-Solaris
-Sylvaner
-Viognier
 
 Cabernet Dorsa
+
+Bouvier
+
 Cabernet franc
+
+Chardonnay
+
 Cabernet Jura
+
+Charmont
+
 Cabernet-Sauvignon
+
+Chasselas
+
 Carminoir
+
+Doral
+
 Dakapo
+
+Freiburger
+
 Diolinoir
+
+Gewürztraminer
+
 Divico
+
+Johanniter
+
 Dornfelder
+
+Kerner
+
 Dunkelfelder
+
+Muscat
+
 Gallota
+
+Pinot Blanc
+
 Gamaret
+
+Pinot Gris
+
 Gamay
+
+Riesling
+
 Garanoir
+
+Riesling-Sylvaner
+
 Malbec
+
+Sauvignon blanc
+
 Mara (C41)
+
+Sauvignon Gris
+
 Merlot
+
+Savagnin blanc
+
 Pinot Noir
+
+Seyval blanc
+
 Regent
+
+Solaris
+
 Saint-Laurent
+
+Sylvaner
+
 Siramé
+
+Viognier
+
 Syrah
 Zweigelt
 
-10
-
-Vigne et vin – O
+1
 
 912.4.111
+
+Vigne et vin – O
 
 ANNEXE 2
 Procédés de vinification admis pour les vins d’appellation d’origine
@@ -587,4 +921,4 @@ b) pour les vins liquoreux, 27 milliéquivalents par litre ou 1,6 g/l exprimé
 en acide acétique.
 Par méthodes particulières, on entend les productions de vins doux au sens
 du chiffre 3, de vendanges tardives et de sélection de grains nobles.
-11
+1
