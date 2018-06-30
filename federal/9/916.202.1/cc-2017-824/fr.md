@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/824"
 title: "Ordonnance de l'OFAG du 29 novembre 2017 sur les mesures phytosanitaires pour l'agriculture et l'horticulture productrice (OMP-OFAG)"
 short: "OMP-OFAG"
 lang: "fr"
-version: "2018-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/824/20180301/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2017-824-20180301-fr-pdf-a.pdf"
+version: "2018-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/824/20180701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2017-824-20180701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ et l’horticulture productrice
 916.202.1
 
 (OMP-OFAG)
-du 29 novembre 2017 (Etat le 1er mars 2018)
+du 29 novembre 2017 (Etat le 1er juillet 2018)
 
 L’Office fédéral de l’agriculture (OFAG),
 vu les art. 12, al. 1, et 52, al. 6 et 7, de l’ordonnance du 27 octobre 2010
@@ -656,8 +656,8 @@ Les tests supplémentaires visés à l’art. 3, al. 2, de la décision d’exé
 (UE) 2015/789 en cas de résultats positifs sont réalisés sous la supervision
 du SPF.
 
-Mise à jour selon le ch. II de l’O de l’OFAG du 14 fév. 2018, en vigueur depuis le
-1er mars 2018 (RO 2018 847).
+Mise à jour selon le ch. II de l’O de l’OFAG du 14 fév. 2018 (RO 2018 847) et le ch. I de
+l’O de l’OFAG du 12 juin 2018, en vigueur depuis le 1er juil. 2018 (RO 2018 2383).
 Décision 98/109/CE de la Commission du 2 février 1998 autorisant les États membres à
 prendre provisoirement des mesures d’urgence contre la propagation de Thrips palmi
 Karny à l’égard de la Thaïlande, version du JO L 27 du 3.2.1998, p. 47.
@@ -706,11 +706,15 @@ délai aux cantons sous une forme appropriée.
 Sont considérés en Europe comme plantes hôtes de Xylella fastidiosa (Wells
 et al.) les végétaux destinés à la plantation suivants, à l’exception des
 semences:
+Calicotome spinosa (L.) Link
 Coffea
+Genista lucida Cambess.
+Juglans regia L.
 Lavandula dentata L.
 Nerium oleander L.
 Polygala myrtifolia L.
 Prunus dulcis (Mill.) D.A Webb
+Rhamnus alaternus L.
 Rosmarinus officinalis L.
 
 2.2.9
@@ -725,15 +729,10 @@ Erysimum
 Vitis vinifera L.
 b. Plantes hôtes de Xylella fastidiosa subsp. multiplex:
 Acacia dealbata Link
+Acacia saligna (Labill.) Wendl
 Acer pseudoplatanus L.
 Anthyllis hermanniae L.
 Artemisia arborescens L.
-Asparagus acutifolius L.
-Calicotome villosa (Poiret) Link
-Cercis siliquastrum L.
-Cistus creticus L.
-Cistus monspeliensis L.
-Cistus salviifolius L.
 13
 
 916.202.1
@@ -744,9 +743,17 @@ c.
 
 Production agricole
 
+Asparagus acutifolius L.
+Calicotome villosa (Poiret) Link
+Cercis siliquastrum L.
+Cistus creticus L.
+Cistus monspeliensis L.
+Cistus salviifolius L.
+Coronilla glauca L.
 Coronilla valentina L.
 Cytisus scoparius (L.) Link
 Cytisus villosus Pourr.
+Euryops chrysanthemoides (DC.) B.Nord
 Ficus carica L.
 Fraxinus angustifolia Vahl
 Genista x spachiana (syn. Cytisus racemosus Broom)
@@ -759,12 +766,15 @@ Lavandula dentata L.
 Lavandula stoechas L.
 Lavandula x allardii (syn. Lavandula x heterophylla)
 Lavandula x intermedia
+Medicago sativa L.
 Metrosideros excelsa Sol. ex Gaertn.
 Myrtus communis L.
 Olea europaea L.
 Pelargonium graveolens L’Hér
 Phagnalon saxatile (L.) Cass.
 Prunus cerasifera Ehrh.
+Prunus cerasus L.
+Prunus domestica L.
 Quercus suber L.
 Rosa canina L.
 Spartium junceum L.
@@ -780,6 +790,12 @@ Eremophila maculata F. Muell.
 Erigeron sumatrensis Retz.
 Erigeron bonariensis L.
 Euphorbia terracina L.
+
+Mesures phytosanitaires pour l’agriculture et l’horticulture productrice.
+O de l’OFAG
+
+916.202.1
+
 Grevillea juniperina L.
 Heliotropium europaeum L.
 Laurus nobilis L.
@@ -790,13 +806,7 @@ Myoporum insulare R. Br.
 Olea europaea L.
 Pelargonium x fragrans
 Phillyrea latifolia L.
-Prunus avium (L.) L.
-
-Mesures phytosanitaires pour l’agriculture et l’horticulture productrice.
-O de l’OFAG
-
-916.202.1
-
+Prunus avium L.
 Rhamnus alaternus L.
 Spartium junceum L.
 Vinca
@@ -830,15 +840,6 @@ sans délai dans les installations de transformation visées à l’art. 15 de l
 décision d’exécution susmentionnée ou dans une installation de stockage,
 impérativement sous le contrôle du SPF.
 
-3.2.3
-
-Les fruits spécifiés ne peuvent être réexportés dans l’UE qu’avec l’autorisation du SPF.
-
-3.2.4
-
-En Suisse, le service officiel compétent visé aux art. 13 à 15 de la décision
-d’exécution (UE) 2016/715 est le SPF.
-
 16
 
 17
@@ -857,6 +858,57 @@ Van der Aa, version du JO L 196 du 3.7.2014, p. 21.
 
 916.202.1
 
+Production agricole
+
+3.2.3
+
+Les fruits spécifiés ne peuvent être réexportés dans l’UE qu’avec l’autorisation du SPF.
+
+3.2.4
+
+En Suisse, le service officiel compétent visé aux art. 13 à 15 de la décision
+d’exécution (UE) 2016/715 est le SPF.
+
+4
+4.1
+
+Spodoptera frugiperda (Smith)
+Mesures contre l’introduction et la propagation
+
+Les art. 1 à 5, 6, al. 1 et 2, et 8 de la décision d’exécution (UE) 2018/63818
+s’appliquent afin de prévenir l’introduction et la propagation de Spodoptera frugiperda (Smith).
+
+4.2
+
+Dispositions spéciales
+
+4.2.1
+
+En Suisse, l’organisme officiel responsable visé aux art. 2, al. 1 à 3, et 6,
+al. 2, de la décision d’exécution (UE) 2018/638 est le Service phytosanitaire
+cantonal. Font exception les enquêtes dans les entreprises agréées au sens
+des art. 29 et 30 OPV, qui sont menées par le SPF.
+
+4.2.2
+
+Aux art. 3 et 5 de la décision d’exécution (UE) 2018/638, on entend par
+introduction des végétaux spécifiés l’importation dans l’UEou en Suisse.
+
+4.2.3
+
+L’organisme officiel responsable visé aux art. 3, let. c, et 5, al. 2, de la
+décision d’exécution (UE) 2018/638 est l’organisation nationale de protection des végétaux de l’Etat membre de l’UE dans lequel se trouve le point
+d’entrée pour les végétaux spécifiés. Dans les cas visés à l’art. 15, al. 1, let. a
+et b, OPV, l’organisme officiel responsable est le SPF.
+
+4.2.4
+
+Les cantons communiquent au SPF, au plus tard le 31 mars de chaque année,
+les résultats des enquêtes effectuées au cours de l’année civile précédente.
+
+18
+
 16
 
-Production agricole
+Décision d’exécution (UE) 2018/638 de la Commission du 23 avril 2018 établissant des
+mesures d’urgence destinées à éviter l’introduction et la propagation de l’organisme nuisible Spodoptera frugiperda (Smith) dans l’Union, JO L 105 du 25.4.2018, p. 31
