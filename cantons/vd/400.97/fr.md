@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "400.97"
 title: "CONVENTION sur la création et l'exploitation du Gymnase intercantonal de la Broye"
 lang: "fr"
-version: "2003-06-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/f34cfd49-133f-4e33-97d1-0a1bbb6f82fc/html"
+version: "2018-07-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/e86d1065-3aa8-4ba7-969f-49f27b5cc521/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20084"
 format: "portal-html"
 ---
@@ -47,7 +47,7 @@ conviennent de ce qui suit
 
 <sup>1</sup> L'aire de recrutement s'étend :
 
-- a. pour le Canton de Fribourg : aux communes du district de la Broye, aux communes de Bas-Vully, Haut-Vully et Villarepos (district du Lac), Châtonnaye, Middes et Torny-le-Grand (district de la Glâne) ;
+- a. pour le canton de Fribourg : aux communes du district de la Broye, à la commune de Villarepos (district du Lac) ainsi qu'à la commune de Châtonnaye (district de la Glâne) ;
 - b. pour le Canton de Vaud : aux communes des districts d'Avenches et de Payerne ainsi qu'aux communes de Brenles, Bussy-sur-Moudon, Chavannes-sur-Moudon, Chesalles-sur-Moudon, Cremin, Curtilles, Denezy, Dompierre, Forel-sur-Lucens, Hermenches, Lovatens, Lucens, Martherenges, Moudon, Neyruz-sur-Moudon, Oulens-sur-Lucens, Prévonloup, Rossenges, Sarzens et Villars-le-Comte (district de Moudon)[^5] .
 
 <sup>2</sup> L'aire de recrutement peut être modifiée par les Conseils d'Etat des deux cantons, sur proposition du Conseil du Gymnase.
