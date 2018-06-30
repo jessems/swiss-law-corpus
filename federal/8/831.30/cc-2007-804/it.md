@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/804"
 title: "Legge federale del 6 ottobre 2006 sulle prestazioni complementari all'assicurazione per la vecchiaia, i superstiti e l'invalidità (LPC)"
 short: "LPC"
 lang: "it"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/804/20170101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-804-20170101-it-pdf-a.pdf"
+version: "2018-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/804/20180701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-804-20180701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,16 +17,16 @@ per la vecchiaia, i superstiti e l’invalidità
 831.30
 
 (LPC)
-del 6 ottobre 20061 (Stato 1° gennaio 2017)
+del 6 ottobre 2006 (Stato 1° luglio 2018)
 
 L’Assemblea federale della Confederazione Svizzera,
-visti gli articoli 112a e 112c capoverso 2 della Costituzione federale2;
-visto il messaggio del Consiglio federale del 7 settembre 20053,
+visti gli articoli 112a e 112c capoverso 2 della Costituzione federale1;
+visto il messaggio del Consiglio federale del 7 settembre 20052,
 decreta:
 
 Capitolo 1: Applicabilità della LPGA
 Art. 1
-1 Le disposizioni della legge federale del 6 ottobre 20004 sulla parte generale del
+1 Le disposizioni della legge federale del 6 ottobre 20003 sulla parte generale del
 
 diritto delle assicurazioni sociali (LPGA) si applicano alle prestazioni di cui al
 capitolo 2, sempre che la presente legge non preveda espressamente una deroga.
@@ -46,24 +46,7 @@ esistenziale.
 2 I Cantoni possono accordare prestazioni oltre i limiti della presente legge e stabilire al riguardo particolari condizioni. La riscossione di contributi dei datori di
 lavoro è esclusa.
 
-RU 2007 6055
-1
-Cifra I n. 3 della LF che emana e modifica atti legislativi per la nuova impostazione della
-perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni
-(NPC) (RU 2007 5779).
-2
-RS 101
-3
-FF 2005 5349
-4
-RS 830.1
-
-1
-
-831.30
 Art. 3
-
-Assicurazione per la vecchiaia, i superstiti e l’invalidità
 
 Componenti delle prestazioni complementari
 
@@ -73,14 +56,27 @@ a.
 
 la prestazione complementare annua;
 
+RU 2007 6055
+1
+RS 101
+2
+FF 2005 5349
+3
+RS 830.1
+
+1
+
+831.30
 b.
+
+Assicurazione per la vecchiaia, i superstiti e l’invalidità
 
 il rimborso delle spese di malattia e d’invalidità.
 
 2 La
 
 prestazione complementare annua è una prestazione pecuniaria (art. 15
-LPGA5); il rimborso delle spese di malattia e d’invalidità è una prestazione in natura
+LPGA4); il rimborso delle spese di malattia e d’invalidità è una prestazione in natura
 (art. 14 LPGA).
 
 Sezione 2: Diritto alle prestazioni complementari
@@ -88,23 +84,30 @@ Art. 4
 
 Condizioni generali
 
-1 Le persone domiciliate e dimoranti abitualmente in Svizzera (art. 13 LPGA6) han-
+1 Le persone domiciliate e dimoranti abitualmente in Svizzera (art. 13 LPGA5) han-
 
 no diritto a prestazioni complementari se:
-a.7 ricevono una rendita di vecchiaia dell’assicurazione vecchiaia e superstiti
+a.6 ricevono una rendita di vecchiaia dell’assicurazione vecchiaia e superstiti
 (AVS);
-abis.8 hanno diritto a una rendita vedovile dell’AVS, finché non hanno ancora raggiunto l’età di pensionamento prevista dall’articolo 21 della legge federale
-del 20 dicembre 19469 sull’assicurazione per la vecchiaia e per i superstiti
+abis.7 hanno diritto a una rendita vedovile dell’AVS, finché non hanno ancora raggiunto l’età di pensionamento prevista dall’articolo 21 della legge federale
+del 20 dicembre 19468 sull’assicurazione per la vecchiaia e per i superstiti
 (LAVS), o hanno diritto a una rendita per orfani dell’AVS;
-ater.10 in virtù dell’articolo 24b LAVS, ricevono una rendita vedovile in luogo di
+ater.9 in virtù dell’articolo 24b LAVS, ricevono una rendita vedovile in luogo di
 una rendita di vecchiaia;
-b.11 avrebbero diritto a una rendita dell’AVS se:
+b.10 avrebbero diritto a una rendita dell’AVS se:
 1. avessero compiuto il periodo di contributo minimo previsto dall’articolo 29 capoverso 1 LAVS, o
 2. la persona deceduta l’avesse compiuto, purché le persone vedove od
 orfane non abbiano ancora raggiunto l’età di pensionamento prevista
 dall’articolo 21 LAVS;
 c.
 
+hanno diritto a una rendita o a un assegno per grandi invalidi dell’assicurazione invalidità (AI) o hanno beneficiato di un’indennità giornaliera dell’AI
+ininterrottamente per almeno sei mesi; oppure
+
+d.11 avrebbero diritto a una rendita dell’AI se avessero compiuto il periodo di
+contributo minimo previsto dall’articolo 36 capoverso 1 della legge federale
+del 19 giugno 195912 sull’assicurazione per l’invalidità (LAI).
+4
 5
 6
 7
@@ -112,11 +115,9 @@ c.
 9
 10
 11
+12
 
 2
-
-hanno diritto a una rendita o a un assegno per grandi invalidi dell’assicurazione invalidità (AI) o hanno beneficiato di un’indennità giornaliera dell’AI
-ininterrottamente per almeno sei mesi; oppure
 
 RS 830.1
 RS 830.1
@@ -129,15 +130,15 @@ Introdotta dal n. 3 dell’all. alla LF del 17 giu. 2011 (Miglioramento dell’e
 in vigore dal 1° gen. 2012 (RU 2011 4745; FF 2011 497).
 Nuovo testo giusta il n. 3 dell’all. alla LF del 17 giu. 2011 (Miglioramento
 dell’esecuzione), in vigore dal 1° gen. 2012 (RU 2011 4745; FF 2011 497).
+Nuovo testo giusta il n. IV della LF del 6 ott. 2006, in vigore dal 1° gen. 2008
+(RU 2007 5129; FF 2005 3989).
+RS 831.20
 
 Prestazioni complementari all’assicurazione per la
 vecchiaia, i superstiti e l’invalidità. LF
 
 831.30
 
-d.12 avrebbero diritto a una rendita dell’AI se avessero compiuto il periodo di
-contributo minimo previsto dall’articolo 36 capoverso 1 della legge federale
-del 19 giugno 195913 sull’assicurazione per l’invalidità (LAI).
 2 Hanno diritto a prestazioni complementari anche i coniugi separati e le persone
 
 divorziate con domicilio e dimora abituale in Svizzera (art. 13 LPGA) se ricevono
@@ -146,9 +147,11 @@ Art. 5
 
 Condizioni supplementari per stranieri
 
-1 Gli stranieri devono aver dimorato ininterrottamente in Svizzera durante dieci anni
+1 Gli stranieri hanno diritto alle prestazioni complementari solamente se dimorano
 
-immediatamente prima della data a partire dalla quale è chiesta la prestazione complementare (termine d’attesa).
+legalmente in Svizzera. Devono inoltre aver dimorato ininterrottamente in Svizzera
+durante dieci anni immediatamente prima della data a partire dalla quale è chiesta la
+prestazione complementare (termine d’attesa).13
 2 Per i rifugiati e gli apolidi il termine d’attesa è di cinque anni.
 3 Finché non adempiono il termine d’attesa di cui al capoverso 1, gli stranieri che, in
 
@@ -177,14 +180,13 @@ Rifiuto della prestazione complementare
 Le prestazioni complementari sono rifiutate definitivamente o temporaneamente se
 una rendita è stata negata sulla base dell’articolo 21 capoversi 1 o 2 LPGA15.
 
-12
 13
+
 14
 15
 
-Nuovo testo giusta il n. IV della LF del 6 ott. 2006, in vigore dal 1° gen. 2008
-(RU 2007 5129; FF 2005 3989).
-RS 831.20
+Nuovo testo giusta il n. 1 dell’all. alla LF del 16 dic. 2016 (Regolazione
+dell’immigrazione e miglioramenti nell’esecuzione degli accordi sulla libera circolazione), in vigore dal 1° lug. 2018 (RU 2018 733; FF 2016 2621).
 Nuovo testo giusta il n. 3 dell’all. alla LF del 17 giu. 2011 (Miglioramento
 dell’esecuzione), in vigore dal 1° gen. 2012 (RU 2011 4745; FF 2011 497).
 RS 830.1
@@ -824,6 +826,13 @@ Le disposizioni della LAVS34 concernenti il trattamento di dati personali e la c
 anche per le disposizioni della LAVS concernenti il numero d’assicurato.
 Art. 26a36
 
+Comunicazione di dati alle autorità di migrazione
+
+Ai fini dell’accertamento del diritto di soggiorno, gli organi competenti per la determinazione e il versamento delle prestazioni complementari comunicano spontaneamente alle autorità competenti in materia di migrazione, conformemente all’articolo 97 capoverso 3 della legge federale del 16 dicembre 200537 sugli stranieri
+e in deroga all’articolo 33 LPGA38, il versamento a cittadini stranieri di una prestazione complementare annua secondo l’articolo 3 capoverso 1 lettera a. Se sono rimborsate solamente le spese di malattia e d’invalidità di cui all’articolo 3 capoverso 1
+lettera b, comunicano alle autorità competenti in materia di migrazione i casi di rimborsi di una certa entità.
+Art. 26b39
+
 Registro delle prestazioni complementari
 
 L’Ufficio centrale di compensazione tiene un registro dei beneficiari di prestazioni
@@ -832,8 +841,43 @@ Art. 27
 
 Effetto sospensivo
 
-L’articolo 97 LAVS37 sulla revoca dell’effetto sospensivo si applica per analogia.
+L’articolo 97 LAVS40 sulla revoca dell’effetto sospensivo si applica per analogia.
+
+32
+33
+
+34
+35
+36
+
+37
+38
+39
+40
+
+12
+
+RS 830.1
+Nuovo testo giusta il n. III 2 della LF del 6 ott. 2006 sulla nuova impostazione della
+perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni,
+in vigore dal 1° gen. 2008 (RU 2007 5779; FF 2005 5349).
+RS 831.10
+RS 830.1
+Introdotto dal n. 1 dell’all. alla LF del 16 dic. 2016 (Regolazione dell’immigrazione e
+miglioramenti nell’esecuzione degli accordi sulla libera circolazione), in vigore dal 1°
+lug. 2018 (RU 2018 733; FF 2016 2621).
+RS 142.20
+RS 830.1
+Originario art. 26a. Introdotto dal n. 3 dell’all. alla LF del 17 giu. 2011 (Miglioramento
+dell’esecuzione), in vigore dal 1° gen. 2012 (RU 2011 4745; FF 2011 497).
+RS 831.10
+
+Prestazioni complementari all’assicurazione per la
+vecchiaia, i superstiti e l’invalidità. LF
+
 Art. 28
+
+831.30
 
 Vigilanza della Confederazione
 
@@ -851,32 +895,6 @@ Approvazione delle disposizioni d’esecuzione e dei principi
 1 Le disposizioni d’esecuzione emanate dai Cantoni sono sottoposte per approva-
 
 zione alla Confederazione.
-
-32
-33
-
-34
-35
-36
-37
-
-12
-
-RS 830.1
-Nuovo testo giusta il n. III 2 della LF del 6 ott. 2006 sulla nuova impostazione della
-perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni,
-in vigore dal 1° gen. 2008 (RU 2007 5779; FF 2005 5349).
-RS 831.10
-RS 830.1
-Introdotto dal n. 3 dell’all. alla LF del 17 giu. 2011 (Miglioramento dell’esecuzione),
-in vigore dal 1° gen. 2012 (RU 2011 4745; FF 2011 497).
-RS 831.10
-
-Prestazioni complementari all’assicurazione per la
-vecchiaia, i superstiti e l’invalidità. LF
-
-831.30
-
 2 I principi delle istituzioni di utilità pubblica sono sottoposti per approvazione
 
 all’Ufficio federale delle assicurazioni sociali e sono vincolanti per gli organi delle
@@ -885,14 +903,14 @@ Art. 30
 
 Esclusione del regresso
 
-Gli articoli 72–75 LPGA38 non sono applicabili.
+Gli articoli 72–75 LPGA41 non sono applicabili.
 Art. 31
 
 Disposizioni penali
 
 1 È punito con una pena pecuniaria fino a 180 aliquote giornaliere, sempre che non
 
-sia dato un crimine o un delitto per cui il Codice penale39 commina una pena più
+sia dato un crimine o un delitto per cui il Codice penale42 commina una pena più
 grave, chiunque:
 a.
 
@@ -911,10 +929,27 @@ viola l’obbligo del segreto oppure, nell’applicazione della presente legge,
 abusa della sua posizione ufficiale o professionale, a danno di terzi o a suo
 vantaggio;
 
-d.40 non ottempera all’obbligo di comunicazione che gli incombe (art. 31 cpv. 1
-LPGA41).
+d.43 non ottempera all’obbligo di comunicazione che gli incombe (art. 31 cpv. 1
+LPGA44).
 2 È punito con la multa fino a 5000 franchi, sempre che non sia data una fattispecie
 descritta nel capoverso 1, chiunque:
+
+41
+42
+43
+44
+
+RS 830.1
+RS 311.0
+Introdotta dal n. IV della LF del 6 ott. 2006, in vigore dal 1° gen. 2008 (RU 2007 5129;
+FF 2005 3989).
+RS 830.1
+
+13
+
+831.30
+
+Assicurazione per la vecchiaia, i superstiti e l’invalidità
 
 a.
 
@@ -925,75 +960,51 @@ b.
 si oppone a un controllo ordinato dall’autorità competente o in qualsiasi
 modo lo impedisce.
 
-3 L’articolo 90 LAVS42 è applicabile.
-
-38
-39
-40
-41
-42
-
-RS 830.1
-RS 311.0
-Introdotta dal n. IV della LF del 6 ott. 2006, in vigore dal 1° gen. 2008 (RU 2007 5129;
-FF 2005 3989).
-RS 830.1
-RS 831.10
-
-13
-
-831.30
-
-Assicurazione per la vecchiaia, i superstiti e l’invalidità
+3 L’articolo 90 LAVS45 è applicabile.
 
 Capitolo 5: Rapporto con il diritto europeo
-Art. 3243
+Art. 3246
 1 Ai cittadini svizzeri o di uno Stato membro dell’Unione europea che sono o sono
 
 stati soggetti alla legislazione in materia di sicurezza sociale della Svizzera o di uno
 o più Stati membri dell’Unione europea, ai rifugiati o agli apolidi residenti in Svizzera o in uno Stato membro dell’Unione europea, nonché ai familiari e ai superstiti
 di queste persone, in merito alle prestazioni che rientrano nel campo d’applicazione
 della presente legge, si applicano i seguenti atti normativi nella versione vincolante
-per la Svizzera dell’allegato II sezione A dell’Accordo del 21 giugno 199944 tra la
+per la Svizzera dell’allegato II sezione A dell’Accordo del 21 giugno 199947 tra la
 Confederazione Svizzera, da una parte, e la Comunità europea ed i suoi Stati membri, dall’altra, sulla libera circolazione delle persone (Accordo sulla libera circolazione delle persone):
 a.
 
-regolamento (CE) n. 883/200445;
+regolamento (CE) n. 883/200448;
 
 b.
 
-regolamento (CE) n. 987/200946;
+regolamento (CE) n. 987/200949;
 
 c.
 
-regolamento (CEE) n. 1408/7147;
+regolamento (CEE) n. 1408/7150;
 
 d.
 
-regolamento (CEE) n. 574/7248.
+regolamento (CEE) n. 574/7251.
 
 2 Ai cittadini svizzeri, islandesi, norvegesi o del Principato del Liechtenstein che
 
 sono o sono stati soggetti alla legislazione in materia di sicurezza sociale della
-Svizzera, dell’Islanda, della Norvegia o del Principato del Liechtenstein, agli apolidi
-o ai rifugiati residenti in Svizzera o nel territorio dell’Islanda, della Norvegia o del
-Principato del Liechtenstein, nonché ai familiari e ai superstiti di queste persone, in
-merito alle prestazioni che rientrano nel campo d’applicazione della presente legge,
-si applicano i seguenti atti normativi nella versione vincolante per la Svizzera dell’allegato K appendice 2 della Convenzione del 4 gennaio 196049 istitutiva dell’Associazione europea di libero scambio (Convenzione AELS):
-43
-
-44
 45
 46
 
 47
-
 48
-
 49
+
+50
+
+51
 
 14
 
+RS 831.10
 Nuovo testo giusta il n. 3 dell’all. al DF del 17 giu. 2016 (estensione alla Croazia
 dell’Accordo sulla libera circolazione delle persone), in vigore dal 1° gen. 2017
 (RU 2016 5233; FF 2016 1899).
@@ -1011,11 +1022,17 @@ Regolamento (CEE) n. 574/72 del Consiglio, del 21 marzo 1972, che stabilisce le 
 di sicurezza sociale ai lavoratori subordinati, ai lavoratori autonomi e ai loro familiari che
 si spostano all’interno della Comunità; nella versione in vigore dell’Accordo sulla libera
 circolazione delle persone (RU 2005 3909, 2008 4273, 2009 621 4845) e della Convenzione AELS riveduta.
-RS 0.632.31
 
 Prestazioni complementari all’assicurazione per la
 vecchiaia, i superstiti e l’invalidità. LF
 
+831.30
+
+Svizzera, dell’Islanda, della Norvegia o del Principato del Liechtenstein, agli apolidi
+o ai rifugiati residenti in Svizzera o nel territorio dell’Islanda, della Norvegia o del
+Principato del Liechtenstein, nonché ai familiari e ai superstiti di queste persone, in
+merito alle prestazioni che rientrano nel campo d’applicazione della presente legge,
+si applicano i seguenti atti normativi nella versione vincolante per la Svizzera dell’allegato K appendice 2 della Convenzione del 4 gennaio 196052 istitutiva dell’Associazione europea di libero scambio (Convenzione AELS):
 a.
 
 regolamento (CE) n. 883/2004;
@@ -1032,9 +1049,8 @@ d.
 
 regolamento (CEE) n. 574/72.
 
-831.30
-
 3 Il Consiglio federale adegua i rimandi agli atti normativi dell’Unione europea di
+
 cui ai capoversi 1 e 2 ogniqualvolta è adottata una modifica dell’allegato II dell’Accordo sulla libera circolazione delle persone e dell’allegato K appendice 2 della
 Convenzione AELS.
 4 Nella presente legge le espressioni «Stati membri dell’Unione europea», «Stati
@@ -1052,45 +1068,48 @@ Art. 34
 
 Disposizione transitoria
 
-Finché i Cantoni non hanno designato le spese che possono essere rimborsate secondo l’articolo 14 capoverso 1, gli articoli 3–18 dell’ordinanza del 29 dicembre 199750
+Finché i Cantoni non hanno designato le spese che possono essere rimborsate secondo l’articolo 14 capoverso 1, gli articoli 3–18 dell’ordinanza del 29 dicembre 199753
 sul rimborso delle spese di malattia e delle spese dovute all’invalidità in materia di
-prestazioni complementarinella versione in vigore il 31 dicembre dell’anno precedente l’entrata in vigore della legge federale del 6 ottobre 200651 che emana e modifica atti legislativi per la nuova impostazione della perequazione finanziaria e della
+prestazioni complementarinella versione in vigore il 31 dicembre dell’anno precedente l’entrata in vigore della legge federale del 6 ottobre 200654 che emana e modifica atti legislativi per la nuova impostazione della perequazione finanziaria e della
 ripartizione dei compiti tra Confederazione e Cantoni si applicano per analogia, ma
 per una durata massima di tre anni a contare dall’entrata in vigore della presente
 legge.
-Art. 35
 
-Diritto previgente: abrogazione
-
-La legge federale del 19 marzo 196552 sulle prestazioni complementari all’assicurazione per la vecchiaia, i superstiti e l’invalidità è abrogata.
-Data dell’entrata in vigore: 1° gennaio 200853
-50
-51
 52
-
 53
+54
 
+RS 0.632.31
 [RU 1998 239, 2000 81, 2002 3728, 2003 4299, 2004 5399. RU 2007 5823 n. II 9]
 RU 2007 5779
-[RU 1965 535, 1972 2314 n. III, 1974 1589, 1978 391 n. II 2, 1985 2017, 1986 699,
-1996 2466 all. n. 4, 1997 2952, 2000 2687, 2002 701 n. I 6 3371 all. n. 9 3453,
-2003 3837 all. n. 4, 2006 979 art. 2 n. 8, 2007 5259 n. IV].
-DCF del 7 nov. 2007.
 
 15
 
 831.30
+Art. 35
 
 Assicurazione per la vecchiaia, i superstiti e l’invalidità
 
-Disposizione transitoria della modifica del 19 marzo 201054
-I Cantoni sono autorizzati ad applicare l’articolo 21a soltanto a partire dall’entrata in
-vigore della modifica del sistema di riduzione dei premi di cui all’articolo 65 capoverso 1 LAMal55.
+Diritto previgente: abrogazione
 
-54
+La legge federale del 19 marzo 196555 sulle prestazioni complementari all’assicurazione per la vecchiaia, i superstiti e l’invalidità è abrogata.
+Data dell’entrata in vigore: 1° gennaio 200856
+
+Disposizione transitoria della modifica del 19 marzo 201057
+I Cantoni sono autorizzati ad applicare l’articolo 21a soltanto a partire dall’entrata in
+vigore della modifica del sistema di riduzione dei premi di cui all’articolo 65 capoverso 1 LAMal58.
+
 55
+
+56
+57
+58
 
 16
 
+[RU 1965 535, 1972 2314 n. III, 1974 1589, 1978 391 n. II 2, 1985 2017, 1986 699,
+1996 2466 all. n. 4, 1997 2952, 2000 2687, 2002 701 n. I 6 3371 all. n. 9 3453,
+2003 3837 all. n. 4, 2006 979 art. 2 n. 8, 2007 5259 n. IV].
+DCF del 7 nov. 2007.
 RU 2011 3523; FF 2009 5757 5771
 RS 832.10
