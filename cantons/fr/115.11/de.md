@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "115.11"
 title: "Reglement über die Ausübung der politischen Rechte"
 lang: "de"
-version: "2016-10-01"
-source: "https://www.lexfind.ch/tolv/18917/de"
+version: "2018-07-01"
+source: "https://www.lexfind.ch/tolv/18921/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4403"
 format: "pdf"
 ---
 
 115.11
 Reglement über die Ausübung der politischen Rechte (PRR)
-vom 10.07.2001 (Fassung in Kraft getreten am 01.10.2016)
+vom 10.07.2001 (Fassung in Kraft getreten am 01.07.2018)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf das Gesetz vom 6. April 2001 über die Ausübung der politischen Rechte (PRG);
@@ -364,12 +364,14 @@ Ein Exemplar des Protokolls über die Handlungen des Wahlbüros bei je dem Urnen
 Ein Exemplar des Protokolls über die Ergebnisse jedes Urnengangs wird
 im Archiv der Staatskanzlei oder der Gemeinde aufbewahrt.
 3
-Die Akten der eidgenössischen, kantonalen und kommunalen Abstimmungen (Couverts, Stimmzettel, Rekapitulationstabellen usw.) werden bei der
-Gemeinde hinterlegt. Sie werden nach Ablauf der Beschwerdefristen gemäss den Weisungen des Staatsrats vernichtet.
+Die Akten der Abstimmungen und Wahlen (Couverts, Stimmzettel, Listen,
+Rekapitulationstabellen, Stimmrechtsausweise usw.) werden bei der
+Gemeinde aufbewahrt.
 4
-Die Akten der eidgenössischen, kantonalen und kommunalen Wahlen (Listen, Rekapitulationstabellen usw.) werden auf dem Oberamt hinterlegt. Sie
-werden nach Ablauf der Beschwerdefristen gemäss den Weisungen des
-Staatsrats vernichtet.
+Die Akten der eidgenössischen und kantonalen Abstimmungen und Wahlen
+und die Akten der Gesamterneuerungswahlen der Gemeinden werden gemäss den Weisungen der Staatskanzlei vernichtet. Die Akten der übrigen
+Gemeindewahlen und der Gemeindeabstimmungen werden gemäss den
+Weisungen des betroffenen Oberamts vernichtet.
 5
 Die vom Staatsrat insbesondere bei Beschwerden angeordneten Massnahmen bleiben vorbehalten.
 6
@@ -651,6 +653,8 @@ Beschluss
 19.09.2016
 19.09.2016
 19.09.2016
+26.06.2018
+26.06.2018
 
 Berührtes Element
 Erlass
@@ -686,6 +690,8 @@ Art. 24b
 Art. 25
 Art. 27a
 Art. 28
+Art. 19 Abs. 3
+Art. 19 Abs. 4
 
 Änderungstyp
 Grunderlass
@@ -720,6 +726,8 @@ eingefügt
 eingefügt
 geändert
 eingefügt
+geändert
+geändert
 geändert
 
 Inkrafttreten
@@ -756,6 +764,8 @@ Inkrafttreten
 01.10.2016
 01.10.2016
 01.10.2016
+01.07.2018
+01.07.2018
 
 Quelle (ASF seit 2002)
 BL/AGS 2001 f 330 / d 333
@@ -791,6 +801,8 @@ BL/AGS 2001 f 330 / d 333
 2016_120
 2016_120
 2016_120
+2018_048
+2018_048
 
 Inkrafttreten
 01.08.2001
@@ -801,8 +813,6 @@ Inkrafttreten
 01.10.2016
 01.01.2006
 01.10.2016
-01.10.2016
-01.10.2016
 
 Quelle (ASF seit 2002)
 BL/AGS 2001 f 330 / d 333
@@ -812,8 +822,6 @@ BL/AGS 2001 f 330 / d 333
 2005_114
 2016_120
 2005_114
-2016_120
-2016_120 (f)
 2016_120
 
 Änderungstabelle – Nach Artikel
@@ -826,8 +834,6 @@ Art. 2a
 Art. 2a
 Art. 2b
 Art. 2b
-Art. 3
-Art. 5
 
 Änderungstyp
 Grunderlass
@@ -838,8 +844,6 @@ eingefügt
 geändert
 eingefügt
 aufgehoben
-geändert
-geändert
 
 Beschluss
 10.07.2001
@@ -850,8 +854,6 @@ Beschluss
 19.09.2016
 14.11.2005
 19.09.2016
-19.09.2016
-19.09.2016
 
 14
 
@@ -859,6 +861,8 @@ Beschluss
 
 Politische Rechte – R
 Berührtes Element
+Art. 3
+Art. 5
 Art. 7
 Art. 7
 Art. 8
@@ -872,6 +876,8 @@ Art. 16
 Art. 16a
 Art. 17
 Art. 18
+Art. 19 Abs. 3
+Art. 19 Abs. 4
 Art. 20a
 Art. 21
 Art. 22
@@ -894,7 +900,11 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
 eingefügt
+geändert
+geändert
 geändert
 geändert
 eingefügt
@@ -909,6 +919,8 @@ eingefügt
 geändert
 
 Beschluss
+19.09.2016
+19.09.2016
 03.12.2002
 19.09.2016
 19.09.2016
@@ -922,6 +934,8 @@ Beschluss
 19.09.2016
 19.09.2016
 19.09.2016
+26.06.2018
+26.06.2018
 19.09.2016
 19.09.2016
 19.09.2016
@@ -936,6 +950,8 @@ Beschluss
 15
 
 Inkrafttreten
+01.10.2016
+01.10.2016
 01.01.2003
 01.10.2016
 01.10.2016
@@ -949,6 +965,8 @@ Inkrafttreten
 01.10.2016
 01.10.2016
 01.10.2016
+01.07.2018
+01.07.2018
 01.10.2016
 01.10.2016
 01.10.2016
@@ -961,6 +979,8 @@ Inkrafttreten
 01.10.2016
 
 Quelle (ASF seit 2002)
+2016_120 (f)
+2016_120
 2002_132
 2016_120
 2016_120
@@ -974,6 +994,8 @@ Quelle (ASF seit 2002)
 2016_120
 2016_120
 2016_120
+2018_048
+2018_048
 2016_120
 2016_120
 2016_120

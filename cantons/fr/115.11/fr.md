@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "115.11"
 title: "Reglement über die Ausübung der politischen Rechte"
 lang: "fr"
-version: "2016-10-01"
-source: "https://www.lexfind.ch/tolv/18917/fr"
+version: "2018-07-01"
+source: "https://www.lexfind.ch/tolv/18921/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4403"
 format: "pdf"
 ---
 
 115.11
 Règlement sur l'exercice des droits politiques (REDP)
-du 10.07.2001 (version entrée en vigueur le 01.10.2016)
+du 10.07.2001 (version entrée en vigueur le 01.07.2018)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu la loi du 6 avril 2001 sur l'exercice des droits politiques (LEDP);
@@ -380,15 +380,14 @@ Un exemplaire du procès-verbal des opérations du bureau électoral concernant 
 Un exemplaire du procès-verbal des résultats concernant chaque scrutin est
 conservé dans les archives de la Chancellerie d'Etat ou de la commune.
 3
-Les pièces relatives aux votations fédérales, cantonales et communales
-(enveloppes, bulletins, tableaux récapitulatifs et autres) sont déposées à la
-commune; elles sont détruites après l'expiration des délais de recours, selon
-les instructions données par le Conseil d'Etat.
+Les pièces relatives aux votations et aux élections (enveloppes, bulletins,
+listes, tableaux récapitulatifs, certificats de capacité civique et autres) sont
+conservées à la commune.
 4
-Les pièces relatives aux élections fédérales, cantonales et communales
-(listes, tableaux récapitulatifs et autres) sont déposées à la préfecture; elles
-sont détruites après l'expiration des délais de recours, selon les instructions
-données par le Conseil d'Etat.
+Les pièces relatives aux votations et élections fédérales et cantonales ainsi
+que les pièces relatives aux élections communales générales sont détruites
+conformément aux instructions de la Chancellerie d'Etat. Les pièces rela tives aux autres élections communales ainsi qu'aux votations communales
+sont détruites conformément aux instructions de la préfecture concernée.
 5
 Les mesures ordonnées par le Conseil d'Etat, notamment en cas de recours,
 sont réservées.
@@ -689,6 +688,8 @@ Elément touché
 19.09.2016
 19.09.2016
 19.09.2016
+26.06.2018
+26.06.2018
 
 Acte
 Art. 7
@@ -723,6 +724,8 @@ Art. 24b
 Art. 25
 Art. 27a
 Art. 28
+Art. 19 al. 3
+Art. 19 al. 4
 
 Type de
 modification
@@ -758,6 +761,8 @@ introduit
 introduit
 modifié
 introduit
+modifié
+modifié
 modifié
 
 Entrée en
@@ -795,6 +800,8 @@ vigueur
 01.10.2016
 01.10.2016
 01.10.2016
+01.07.2018
+01.07.2018
 
 Source (ROF depuis 2002)
 
@@ -804,8 +811,6 @@ vigueur
 01.01.2006
 01.10.2016
 01.01.2006
-01.01.2006
-01.10.2016
 01.01.2006
 01.10.2016
 
@@ -844,6 +849,8 @@ BL/AGS 2001 f 330 / d 333
 2016_120
 2016_120
 2016_120
+2018_048
+2018_048
 
 Tableau des modifications – Par article
 Elément touché
@@ -853,8 +860,6 @@ Art. 1
 Art. 2
 Art. 2a
 Art. 2a
-Art. 2b
-Art. 2b
 
 Type de
 modification
@@ -864,16 +869,12 @@ modifié
 modifié
 introduit
 modifié
-introduit
-abrogé
 
 Adoption
 10.07.2001
 14.11.2005
 19.09.2016
 14.11.2005
-14.11.2005
-19.09.2016
 14.11.2005
 19.09.2016
 
@@ -885,13 +886,13 @@ BL/AGS 2001 f 330 / d 333
 2005_114
 2005_114
 2016_120
-2005_114
-2016_120
 
 115.11
 
 Droits politiques – R
 Elément touché
+Art. 2b
+Art. 2b
 Art. 3
 Art. 5
 Art. 7
@@ -907,6 +908,8 @@ Art. 16
 Art. 16a
 Art. 17
 Art. 18
+Art. 19 al. 3
+Art. 19 al. 4
 Art. 20a
 Art. 21
 Art. 22
@@ -920,6 +923,8 @@ Art. 28
 
 Type de
 modification
+introduit
+abrogé
 modifié
 modifié
 modifié
@@ -933,6 +938,8 @@ modifié
 modifié
 modifié
 introduit
+modifié
+modifié
 modifié
 modifié
 introduit
@@ -947,6 +954,8 @@ introduit
 modifié
 
 Adoption
+14.11.2005
+19.09.2016
 19.09.2016
 19.09.2016
 03.12.2002
@@ -962,6 +971,8 @@ Adoption
 19.09.2016
 19.09.2016
 19.09.2016
+26.06.2018
+26.06.2018
 19.09.2016
 19.09.2016
 19.09.2016
@@ -977,6 +988,8 @@ Adoption
 
 Entrée en
 vigueur
+01.01.2006
+01.10.2016
 01.10.2016
 01.10.2016
 01.01.2003
@@ -992,6 +1005,8 @@ vigueur
 01.10.2016
 01.10.2016
 01.10.2016
+01.07.2018
+01.07.2018
 01.10.2016
 01.10.2016
 01.10.2016
@@ -1004,6 +1019,8 @@ vigueur
 01.10.2016
 
 Source (ROF depuis 2002)
+2005_114
+2016_120
 2016_120 (f)
 2016_120
 2002_132
@@ -1019,6 +1036,8 @@ Source (ROF depuis 2002)
 2016_120
 2016_120
 2016_120
+2018_048
+2018_048
 2016_120
 2016_120
 2016_120
