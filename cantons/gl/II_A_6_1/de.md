@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "II A/6/1"
 title: "Gesetz über das Personalwesen"
 lang: "de"
-version: "2017-08-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/II%20A/6/1/versions/1938/show_as_json"
+version: "2018-07-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/II%20A/6/1/versions/2225/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7320"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über das Personalwesen \*
 
 (Personalgesetz, PG)
 
-Vom 05.05.2002 (Stand 01.08.2017)
+Vom 05.05.2002 (Stand 01.07.2018)
 
 (Erlassen von der Landsgemeinde am 5. Mai 2002)
 
@@ -198,7 +198,7 @@ Vom 05.05.2002 (Stand 01.08.2017)
 
 ###### Art. 24 Ferien und Urlaub; Ausgleich von Mehrarbeit
 
-<sup>1</sup> Der Regierungsrat regelt die Ferien und die Urlaube[^4] sowie den Ausgleich für angeordnete Mehrarbeit von erheblichem Umfang.
+<sup>1</sup> Der Regierungsrat regelt die Ferien und die Urlaube sowie den Ausgleich für angeordnete Mehrarbeit von erheblichem Umfang.
 
 # 4. Pflichten des Personals
 
@@ -241,7 +241,8 @@ Vom 05.05.2002 (Stand 01.08.2017)
 - f. \* die Mitglieder der Schulleitungen kantonaler Schulen;
 - g. \* die ordentlichen Staats- und Jugendanwältinnen und -anwälte;
 - h. \* die ordentlichen Gerichtsschreiberinnen und -schreiber;
-- i. \* die ständigen Mitglieder der Kindes- und Erwachsenenschutzbehörde.
+- i. \* die ständigen Mitglieder der Kindes- und Erwachsenenschutzbehörde;
+- j. \* der Präsident bzw. die Präsidentin sowie der Vizepräsident bzw. die Vizepräsidentin der Kantonalen Schlichtungsbehörde.
 
 ###### Art. 29 Arbeitszeit
 
@@ -253,11 +254,11 @@ Vom 05.05.2002 (Stand 01.08.2017)
 
 ###### Art. 31 Haftung für Schaden
 
-<sup>1</sup> Die Haftung für Schaden, den Angestellte des Kantons diesem oder Dritten zufügen, richtet sich nach dem Staatshaftungsgesetz[^5].
+<sup>1</sup> Die Haftung für Schaden, den Angestellte des Kantons diesem oder Dritten zufügen, richtet sich nach dem Staatshaftungsgesetz[^4].
 
 ###### Art. 32 Ausstand
 
-<sup>1</sup> Der Ausstand der Angestellten richtet sich nach Artikel 77 der Kantonsverfassung[^6] und nach den gesetzlichen Verfahrensordnungen.
+<sup>1</sup> Der Ausstand der Angestellten richtet sich nach Artikel 77 der Kantonsverfassung[^5] und nach den gesetzlichen Verfahrensordnungen.
 
 ###### Art. 33 \* Zuwendungen und andere Vorteile
 
@@ -380,7 +381,7 @@ Vom 05.05.2002 (Stand 01.08.2017)
 
 <sup>1</sup> Die Wahlbehörden können von der Wiederwahl von Angestellten absehen, wenn zureichende Gründe vorliegen.
 
-<sup>2</sup> Das Wiederwahlverfahren im Landrat richtet sich nach der Landratsverordnung[^7]. Wird eine Nichtwiederwahl erwogen, so führt der Regierungsrat die Stellungnahme der betreffenden Person im Bericht zuhanden des Landrates auf.
+<sup>2</sup> Das Wiederwahlverfahren im Landrat richtet sich nach der Landratsverordnung[^6]. Wird eine Nichtwiederwahl erwogen, so führt der Regierungsrat die Stellungnahme der betreffenden Person im Bericht zuhanden des Landrates auf.
 
 <sup>3</sup> Bei Beschwerden betreffend das Wiederwahlverfahren vor dem Landrat gilt Artikel 55 Absatz 3 sinngemäss.
 
@@ -441,7 +442,7 @@ Vom 05.05.2002 (Stand 01.08.2017)
 
 <sup>3</sup> Beschwerden gegen vorsorgliche Massnahmen gemäss Artikel 54a und gegen durch den Kanton ausgesprochene ordentliche Kündigungen, Kündigungen aus wichtigem Grund, angeordnete vorzeitige Pensionierungen oder disziplinarische Entlassungen von auf Amtsdauer gewählten Angestellten haben nur aufschiebende Wirkung, sofern dies die Beschwerdeinstanz von Amtes wegen oder auf Antrag anordnet. \*
 
-<sup>4</sup> Im Übrigen richtet sich der Rechtsschutz gegen Verfügungen und Entscheide gestützt auf dieses Gesetz und seine Ausführungsbestimmungen nach dem Verwaltungsrechtspflegegesetz.[^8]
+<sup>4</sup> Im Übrigen richtet sich der Rechtsschutz gegen Verfügungen und Entscheide gestützt auf dieses Gesetz und seine Ausführungsbestimmungen nach dem Verwaltungsrechtspflegegesetz.[^7]
 
 ###### Art. 55a \* Beschwerdeentscheid bei Kündigungen
 
@@ -495,7 +496,7 @@ Vom 05.05.2002 (Stand 01.08.2017)
 
 ###### Art. 61 Änderung bisherigen Rechts
 
-<sup>1</sup> Mit dem Inkrafttreten dieses Gesetzes werden die folgenden Gesetze geändert:[^9]
+<sup>1</sup> Mit dem Inkrafttreten dieses Gesetzes werden die folgenden Gesetze geändert:[^8]
 
 ###### Art. 62 Inkrafttreten
 
@@ -623,6 +624,7 @@ SBE VIII/4 238
 | 01.05.2016 | 01.08.2017 | Art. 55a | eingefügt | SBE 2017 11 |
 | 01.05.2016 | 01.08.2017 | Art. 57 | aufgehoben | SBE 2017 11 |
 | 01.05.2016 | 01.08.2017 | Art. 58a | eingefügt | SBE 2017 11 |
+| 07.05.2017 | 01.07.2018 | Art. 28 Abs. 1, j. | eingefügt | SBE 2017 16 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -692,6 +694,7 @@ SBE VIII/4 238
 | Art. 28 Abs. 1, h. | 05.05.2013 | 25.06.2014 | eingefügt | SBE 2013 19 |
 | Art. 28 Abs. 1, h. | 01.05.2016 | 01.08.2017 | geändert | SBE 2017 11 |
 | Art. 28 Abs. 1, i. | 01.05.2016 | 01.08.2017 | eingefügt | SBE 2017 11 |
+| Art. 28 Abs. 1, j. | 07.05.2017 | 01.07.2018 | eingefügt | SBE 2017 16 |
 | Art. 33 | 02.05.2004 | 07.05.2006 | totalrevidiert | SBE IX/2 122 |
 | Art. 36 | 01.05.2016 | 01.08.2017 | aufgehoben | SBE 2017 11 |
 | Art. 37 | 01.05.2016 | 01.08.2017 | Sachüberschrift geänd. | SBE 2017 11 |
@@ -748,9 +751,8 @@ SBE VIII/4 238
 [^1]: GS III A/2
 [^2]: SR 834.1
 [^3]: GS II D/2/1
-[^4]: GS II A/6/6
-[^5]: GS II F/2
-[^6]: GS I A/1/1
-[^7]: GS II A/2/3
-[^8]: GS III G/1
-[^9]: Die Änderungen wurden in den betroffenen Erlassen eingefügt.
+[^4]: GS II F/2
+[^5]: GS I A/1/1
+[^6]: GS II A/2/3
+[^7]: GS III G/1
+[^8]: Die Änderungen wurden in den betroffenen Erlassen eingefügt.
