@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "720.11"
 title: "Submissionsverordnung"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/128948/de"
+version: "2018-07-01"
+source: "https://www.lexfind.ch/tolv/128950/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22971"
 format: "pdf"
 ---
@@ -45,18 +45,15 @@ ein Auftrag in mehrere gleichartige Einzelaufträge unterteilt, gilt als Berechn
 geschätzten Gesamtwerts für die Laufzeit des Vertrags; bei Verträgen
 mit unbestimmter Laufzeit berechnet sich der Auftragswert anhand
 der jährlichen Rate multipliziert mit vier.
-1. 1. 18 - 99
+1. 10. 18 - 102
 
 1
 
 720.11
-Lehrlingsausbildung
 
 Submissionsverordnung
 
-§ 5. Bei der Auswahl im freihändigen Verfahren und im Einladungsverfahren gemäss Anhang 2 der IVöB3 sind nach Möglichkeit
-Anbietende zu berücksichtigen, die Lehrstellen in einem für die
-Branche und die Betriebsgrösse angemessenen Umfang anbieten.
+§ 5.12
 
 II. Anbietende
 Arbeits- oder
@@ -131,7 +128,7 @@ angewendet werden kann,
 h. die Vergabestelle beschafft Erstanfertigungen von Gütern (Prototypen) oder neuartige Dienstleistungen, die auf ihr Ersuchen im
 Rahmen eines Forschungs-, Versuchs-, Studien- oder Neuentwicklungsauftrags hergestellt oder entwickelt werden,
 
-1. 1. 18 - 99
+1. 10. 18 - 102
 
 3
 
@@ -222,7 +219,7 @@ lagen die erforderlichen technischen Spezifikationen. Diese werden: Spezifikatio
 a. eher in Bezug auf den Nutzen der Leistung als auf die Konstruktion
 umschrieben,
 
-1. 1. 18 - 99
+1. 10. 18 - 102
 
 5
 
@@ -310,7 +307,7 @@ folgende Angaben:
 a. Aufzählung der geführten Listen,
 b. Aufnahmebedingungen und Prüfungsmethoden,
 c. Dauer der Gültigkeit und Verfahren zur Erneuerung der Listen.
-1. 1. 18 - 99
+1. 10. 18 - 102
 
 7
 
@@ -390,14 +387,15 @@ Anbieter Erkundigungen einziehen, um sich zu vergewissern, dass diese Angebote
 oder dieser die Teilnahmebedingungen einhält und die Auftragsbedingungen erfüllen kann.
 
 VII. Zuschlag des Auftrags
-§ 33. 1 Das wirtschaftlich günstigste Angebot erhält den Zuschlag. ZuschlagsEs können neben dem Preis insbesondere folgende Kriterien berück- kriterien
+§ 33.11 1 Das wirtschaftlich günstigste Angebot erhält den Zuschlag. ZuschlagsEs können neben dem Preis insbesondere folgende Kriterien berück- kriterien
 sichtigt werden: Qualität, Zweckmässigkeit, Termine, technischer Wert,
 Ästhetik, Betriebskosten, Nachhaltigkeit, Kreativität, Kundendienst,
-Lehrlingsausbildung, Infrastruktur.
+Infrastruktur.
 2 Der Zuschlag für weitgehend standardisierte Güter kann auch
 ausschliesslich nach dem Kriterium des niedrigsten Preises erfolgen.
-
-1. 1. 18 - 99
+3 Ausserhalb des Staatsvertragsbereichs darf das Zuschlagskriterium
+Ausbildung von Lernenden in der beruflichen Grundbildung nicht ausser Acht gelassen werden.
+1. 10. 18 - 102
 
 9
 
@@ -486,7 +484,7 @@ Direktion der Justiz und des Innern mit. Diese leitet sie dem Interkantonalen Or
 § 42. 1 Soweit nicht weiter gehende Bestimmungen bestehen, Archivierung
 werden die Vergabeakten während dreier Jahre nach dem rechtsgültigen Abschluss des Verfahrens aufbewahrt.
 
-1. 1. 18 - 99
+1. 10. 18 - 102
 
 11
 
@@ -542,10 +540,23 @@ LS 720.1.
 Kraft seit 1. Dezember 2013.
 8 Eingefügt durch RRB vom 20. November 2013 (OS 69, 331; ABl 2013-11-29).
 In Kraft seit 1. August 2014.
-9 Fassung gemäss RRB vom 20. November 2013 (OS 69, 331; ABl 2013-11-29).
-In Kraft seit 1. August 2014.
-10 Fassung gemäss RRB vom 22. Oktober 2014 (OS 72, 545; ABl 2014-11-07). In
-Kraft seit 1. Januar 2018 (ABl 2017-12-22).
 2
 
 12
+
+Submissionsverordnung
+
+720.11
+
+9
+
+Fassung gemäss RRB vom 20. November 2013 (OS 69, 331; ABl 2013-11-29).
+In Kraft seit 1. August 2014.
+10 Fassung gemäss RRB vom 22. Oktober 2014 (OS 72, 545; ABl 2014-11-07). In
+Kraft seit 1. Januar 2018 (ABl 2017-12-22).
+11 Fassung gemäss RRB vom 29. November 2017 (OS 73, 316; ABl 2017-12-15).
+In Kraft seit 1. Juli 2018.
+12 Aufgehoben durch RRB vom 29. November 2017 (OS 73, 316; ABl 2017-1215). In Kraft seit 1. Juli 2018.
+1. 10. 18 - 102
+
+13
