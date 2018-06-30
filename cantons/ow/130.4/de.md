@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "130.4"
 title: "Gesetz über die Entlöhnung und Entschädigung von Behörden und Kommissionen"
 lang: "de"
-version: "2012-01-01"
-source: "https://gdb.ow.ch/api/de/texts_of_law/130.4/versions/81/show_as_json"
+version: "2018-07-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/130.4/versions/1294/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12931"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Entlöhnung und Entschädigung von Behörden und Kommissione
 
 (Behördengesetz)
 
-vom 03.09.1999 (Stand 01.01.2012)
+vom 03.09.1999 (Stand 01.07.2018)
 
 Der Kantonsrat des Kantons Obwalden,
 
@@ -102,6 +102,7 @@ beschliesst:
 - a. Ober- und Verwaltungsgerichtspräsidium
 - b. geschäftsleitendes Kantonsgerichtspräsidium
 - c. weitere Kantonsgerichtspräsidien
+- d. \* Präsidium der Steuerrekurskommission
 
 <sup>2</sup> Der Bereitschaftsdienst des Kantonsgerichtspräsidiums (als Einzelgericht für Zwangsmassnahmen) wird mit Fr. 7 500.– pro Jahr entschädigt.
 
@@ -192,6 +193,7 @@ geändert durch:
 - Nachtrag vom 23. Oktober 2008, in Kraft seit 1. Januar 2009 (OGS 2008, 81),
 - Gesetz über die Justizreform vom 21. Mai 2010, in Kraft seit 1. Januar 2011 (OGS 2010, 33 und 41)
 - Nachtrag vom 3. November 2011, in Kraft seit 1. Januar 2012 (OGS 2011, 62)
+- Nachtrag vom 26. April 2018, (OGS 2018, 10), Botschaft und Vorlage des Regierungsrates vom 16. Januar 2018, Kantonsratssitzungen vom 15. März 2018 und 26. April 2018 (22.18.01), in Kraft seit 1. Juli 2018 (OGS 2018, 20)
 
 OGS 1999, 96
 
@@ -214,6 +216,7 @@ OGS 1999, 96
 | 03.11.2011 | 01.01.2012 | Art. 10 Abs. 3 | geändert | OGS 2011, 62 |
 | 03.11.2011 | 01.01.2012 | Art. 10 Abs. 4 | eingefügt | OGS 2011, 62 |
 | 03.11.2011 | 01.01.2012 | Art. 10a | eingefügt | OGS 2011, 62 |
+| 26.04.2018 | 01.07.2018 | Art. 9 Abs. 1, d. | eingefügt | OGS 2018, 10 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -226,6 +229,7 @@ OGS 1999, 96
 | Art. 8a | 02.12.2001 | 01.07.2002 | eingefügt | OGS 2001, 84 |
 | Art. 9 | 21.05.2010 | 01.01.2011 | totalrevidiert | OGS 2010, 33 |
 | Art. 9 Abs. 1 | 10.04.2003 | 01.01.2003 | geändert | OGS 2003, 16 |
+| Art. 9 Abs. 1, d. | 26.04.2018 | 01.07.2018 | eingefügt | OGS 2018, 10 |
 | Art. 10 Abs. 1 | 03.11.2011 | 01.01.2012 | geändert | OGS 2011, 62 |
 | Art. 10 Abs. 3 | 03.11.2011 | 01.01.2012 | geändert | OGS 2011, 62 |
 | Art. 10 Abs. 4 | 03.11.2011 | 01.01.2012 | eingefügt | OGS 2011, 62 |
