@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "IX D/633/2"
 title: "Verordnung zum kantonalen Tierschutz- und Tierseuchengesetz"
 lang: "de"
-version: "2017-08-01"
-source: "https://www.lexfind.ch/tolv/34570/de"
+version: "2018-07-01"
+source: "https://www.lexfind.ch/tolv/194243/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6981"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ IX D/633/2
 Verordnung zum kantonalen Tierschutz- und
 Tierseuchengesetz *
 (Veterinärverordnung, VetV)
-Vom 17. September 2013 (Stand 1. August 2017)
+Vom 17. September 2013 (Stand 1. Juli 2018)
 
 Der Regierungsrat,
 gestützt auf die Artikel 5, 8, 13, 17, 19–23, 26–28, 33, 38 und 39 des Einführungsgesetzes zum Tierschutzgesetz und zum Tierseuchengesetz 1) und Artikel 9 des Bevölkerungsschutzgesetzes 2),
@@ -24,44 +24,44 @@ Art. 1
 
 Geltungsbereich
 
-1
-
 Diese Verordnung enthält die Ausführungsbestimmungen zum kantonalen
 Tierschutz- und Tierseuchengesetz (Gesetz) soweit diese nicht Gegenstand
 von Spezialerlassen sind. Vorbehalten bleiben insbesondere die Bestimmungen über die Viehsteuer und über die Berufe der Tiergesundheitspflege.
+1
+
 Art. 2
 
 Aufgabenverteilung Kanton und Gemeinden
 
-1
-
 Die Gemeinden erfüllen die ihnen durch das Gesetz und diese Verordnung
 zugewiesenen Aufgaben. Alle übrigen Aufgaben erfüllt der Kanton.
+1
+
 Art. 3
 
 Beizug der Gemeinden zu Kantonsaufgaben
 
-1
-
 Sind aussergewöhnliche Fälle im Sinne von Artikel 3 Absatz 3 des Gesetzes, die einen Beizug der Gemeinden zur Unterstützung bei kantonalen
-Vollzugsaufgaben bedingen, voraussehbar, orientiert die kantonale
-Vollzugsbehörde rechtzeitig den Gemeinderat über den Bedarf. In den übrigen Fällen gelangt sie direkt an die betreffenden Gemeindestellen.
+Vollzugsaufgaben bedingen, voraussehbar, orientiert die kantonale Vollzugsbehörde rechtzeitig den Gemeinderat über den Bedarf. In den übrigen Fällen
+gelangt sie direkt an die betreffenden Gemeindestellen.
 2
 Die Entschädigung richtet sich nach dem Zeitaufwand und den Kosten der
 beigezogenen kommunalen Arbeitskräfte.
 3
 Über Streitigkeiten entscheidet der Regierungsrat.
+1
+
 Art. 4
 
 Kantonale Vollzugsorgane
-
-1
 
 Nebst den im Gesetz aufgeführten Organen sind im Vollzug die Abteilung
 Landwirtschaft sowie die vom eidgenössischen Recht vorgeschriebenen
 Funktionsträger tätig.
 2
 Zuständiges Departement im Sinne des Gesetzes ist das Departement Finanzen und Gesundheit (Departement).
+1
+
 1)
 2)
 
@@ -73,18 +73,16 @@ SBE 2013 35
 1
 
 IX D/633/2
-3
-
 Der kantonstierärztliche Dienst erfüllt die Funktionen der Fachstelle für
 Tierschutz und des Veterinärdienstes. Er wird vom Kantonstierarzt oder der
 Kantonstierärztin geführt.
 4
 …… *
+3
+
 Art. 5
 
 Zuständigkeitsordnung
-
-1
 
 Soweit eine Zuständigkeit nicht im Gesetz oder in dieser Verordnung einem
 andern Vollzugsorgan zugewiesen ist, obliegt der Vollzug dem Kantonstierarzt oder der Kantonstierärztin. Er oder sie überwacht die Einhaltung der
@@ -92,44 +90,44 @@ eidgenössischen und kantonalen Vorschriften und führt die hierzu erforderliche
 2
 Er oder sie kann Tierärztinnen oder Tierärzte respektive Hilfspersonal mit
 Leistungen beauftragen.
+1
+
 Art. 5a *
 
 Kantonstierarzt oder Kantonstierärztin
 
-1
-
 Der Kantonstierarzt oder die Kantonstierärztin des Kantons Graubünden
 amtet als Kantonstierarzt oder Kantonstierärztin des Kantons Glarus. Anwendbares Recht ist das Glarner Recht.
+1
 
 2. Tierschutz
 Art. 6
 
 Kaution für gewerbsmässigen Handel und Wildtierhaltung
 
-1
-
 Die Höhe der Kaution für gewerbsmässige Wildtierhaltungen und für den
 gewerbsmässigen Handel mit Tieren richtet sich nach dem Schadenspotenzial einer Wildtierhaltung.
 2
-Anstelle der Leistung einer Kaution kann auch eine entsprechende Haftpflichtversicherung abgeschlossen werden.
+Anstelle der Leistung einer Kaution kann auch eine entsprechende Haft pflichtversicherung abgeschlossen werden.
+1
+
 Art. 7
 
 Weidezäune
 
-1
-
 Meldungen über das Nichteinhalten der Vorgaben bei Weidezäunen nimmt
 die Abteilung Landwirtschaft entgegen. Nötigenfalls werden Massnahmen
 durchgesetzt.
+1
 
 3. Tierseuchen
 Art. 8
-1
 
 Tierhaltungsregister
 
 Die Abteilung Landwirtschaft führt nach Weisung des Kantonstierarztes
 oder der Kantonstierärztin die Register der Tierhaltungen gemäss der eidgenössischen Tierseuchenverordnung.
+1
 
 2
 
@@ -138,27 +136,25 @@ Art. 9
 
 Bieneninspektoren und Desinfektoren; Wasenmeister
 
-1
-
 Der Kantonstierarzt oder die Kantonstierärztin ernennt die erforderlichen
 Bieneninspektoren und Desinfektoren. *
 2
 Die Gemeinden melden dem Kantonstierarzt oder der Kantonstierärztin die
 von ihnen bezeichneten Wasenmeister und deren Stellvertretungen. *
+1
+
 Art. 10
 
 Hausierhandel
 
-1
-
 Verbotener Tierhandel im Sinne von Artikel 19 des Gesetzes liegt vor, wenn
 für die gehandelten Tiere keine Haltungseinrichtung vorhanden ist, die den
 tierschutz- und den tierseuchenpolizeilichen Anforderungen genügt.
+1
+
 Art. 11
 
 Entsorgung von tierischen Nebenprodukten
-
-1
 
 Kanton und Gemeinden entsorgen tierische Abfälle über die TMF Extraktionswerk AG Bazenheid (Extraktionswerk).
 2
@@ -171,17 +167,17 @@ dass die vorschriftsgemässe Entsorgung für mindestens zwei Jahre gesichert ist
 4
 Die Gemeinden melden dem Kantonstierarzt oder der Kantonstierärztin die
 Standorte der von ihnen ausgeschiedenen Wasenplätze. Diese müssen die
-Anforderungen von Anhang 7 der Verordnung über die Entsorgung von tierischen Nebenprodukten erfüllen 1). *
+Anforderungen von Anhang 7 der Verordnung über die Entsorgung von tierischen Nebenprodukten erfüllen1). *
+1
+
 Art. 12
 
 Aufteilung der Entsorgungskosten
 
-1
-
 Die Kosten der Entsorgung durch das Extraktionswerk werden wie folgt finanziert:
 a.
-durch Entsorgungsgebühren der Ablieferer von tierischen Abfällen aus
-Schlachtbetrieben und Metzgereien;
+durch Entsorgungsgebühren der Ablieferer von tierischen Abfällen
+aus Schlachtbetrieben und Metzgereien;
 b.
 durch Entsorgungsbeiträge der Nutztierhalter als Zuschlag auf die
 Viehsteuer;
@@ -194,6 +190,7 @@ Der Beitrag des Kantons an die Entsorgungskosten beträgt 25 Prozent der
 dem Extraktionswerk gesamthaft zu bezahlenden Kosten. Er wird mittels einer Entnahme aus dem Tierseuchenfonds gedeckt.
 3
 Im Seuchenfall übernimmt der Kanton sämtliche Entsorgungskosten.
+1
 
 1)
 
@@ -206,21 +203,25 @@ Art. 13
 
 Entsorgungsgebühren und -beiträge
 
-1
-
 Die von den Schlachtbetrieben zu entrichtenden Gebühren für die Entsorgung tierischer Abfälle errechnen sich aus den Halte- und den Transportkosten sowie den Entsorgungsgebühren des Extraktionswerkes. Sie betragen
 pro Stück:
-a. * Grossvieh
+a. *
+Grossvieh
 11.00 Franken;
-b. * Kalb (jünger als sechs Wochen)
+b. *
+Kalb (jünger als sechs Wochen)
 6.00 Franken;
-c. * Schwein
+c. *
+Schwein
 3.00 Franken;
-d. * Schaf und Ziege
+d. *
+Schaf und Ziege
 2.00 Franken;
-e. * Zicklein, Milchlamm
+e. *
+Zicklein, Milchlamm
 1.00 Franken;
-f. * Geflügel
+f. *
+Geflügel
 0.18 Franken.
 2
 Für die Entsorgung von Fett und Knochen leistet jeder Metzgereibetrieb
@@ -232,40 +233,41 @@ oder der Kantonstierärztin festgelegt. Der Einzug erfolgt zusammen mit jenem de
 4
 Der Entsorgungsbeitrag der Jäger und Jägerinnen beträgt 10 Franken pro
 gelöstes Patent.
+1
+
 Art. 14
 
 Verseuchte und seuchenverdächtige Tiere
 
-1
-
 Tierkörper, welche von verseuchten oder seuchenverdächtigen Tieren
 stammen, sind gemäss den Weisungen des Kantonstierarztes oder der
 Kantonstierärztin so zu beseitigen, dass kein Schaden entsteht.
+1
+
 Art. 15
 
 Tierfutter für Fleischfresser; Lagerräume
-
-1
 
 Die Abgabe von Tierkörpern, die Lagerung von tierischen Abfällen sowie
 die Herstellung von Tierfutter richten sich nach der Verordnung über die Entsorgung von tierischen Nebenprodukten.
 2
 Der Kantonstierarzt oder die Kantonstierärztin erlässt Weisungen über die
 Voraussetzungen für die Abgabe, Verarbeitung und Lagerung von Tierkörpern sowie tierischen Abfällen. *
-Art. 16
 1
+
+Art. 16
 
 Verhaltenspflichten
 
 Ein Tierarzt oder eine Tierärztin, dem oder der eine Seuche oder ein Seuchenverdacht gemeldet wird, klärt den Sachverhalt unverzüglich ab und
 meldet ihn dem kantonstierärztlichen Dienst.
 2
-Er oder sie hat alles vorzukehren, um eine Seuchenverschleppung zu verhindern.
+Er oder sie hat alles vorzukehren, um eine Seuchenverschleppung zu ver hindern.
+1
+
 4
 
 IX D/633/2
-3
-
 Ärzte oder Ärztinnen und Tierärzte oder Tierärztinnen, welche bei einem
 Patienten oder einer Patientin eine Zoonose diagnostizieren, melden dies
 unverzüglich dem Kantonsarzt oder der Kantonsärztin und dem kantonstierärztlichen Dienst.
@@ -274,11 +276,11 @@ Tierpfleger oder Tierpflegerinnen melden jeden Verdacht respektive Ausbruch eine
 oder der Betriebsinhaberin. Dieser oder diese veranlasst die Abklärung der
 Krankheitsursache. Im Falle einer Krankheit gemäss Artikel 11 des eidgenössischen Tierseuchengesetzes erstattet er oder sie Meldung beim
 kantonstierärztlichen Dienst.
+3
+
 Art. 17
 
 Kosten bei Bekämpfungsmassnahmen; indirekte Kosten
-
-1
 
 Die Kosten für Schutz- und Heilimpfungen sowie andere prophylaktische
 und therapeutische Behandlungen werden vom Kanton übernommen, wenn
@@ -287,20 +289,19 @@ sie der Verhütung oder Verminderung von Schäden gemäss Artikel 22 Absatz 1 de
 Zu den dem Tierhalter oder der Tierhalterin verbleibenden indirekten
 Kosten im Sinne von Artikel 23 Absatz 2 des Gesetzes gehören insbesondere die Mithilfe bei der Seuchenbekämpfung, Ertragsausfälle sowie Verluste
 an Futter, Stroh und Düngemittel.
+1
+
 Art. 18
 
 Einsichtsrecht in Tierverkehrsdatenbank
 
-1
-
 Die Kantonspolizei verfügt über ein Einsichtsrecht in sämtliche Tierverkehrsdatenbanken.
+1
 
 4. Hundehaltung
 Art. 19
 
 Hunde mit erhöhtem Gefährdungspotenzial
-
-1
 
 Zu den Hunden mit erhöhtem Gefährdungspotenzial gemäss Artikel 27 des
 Gesetzes gehören folgende Rassen:
@@ -328,30 +329,30 @@ k.
 Deutscher Schäferhund;
 l.
 Belgischer Schäferhund;
-m. Mischlinge dieser Rassen.
+1
+
 5
 
 IX D/633/2
-Art. 20
+m.
 
-Mehrhundehaltung
+Mischlinge dieser Rassen.
 
-1
+Art. 20 *
 
-Mehrhundehaltung im Sinne von Artikel 27 Absatz 1 des Gesetzes liegt vor,
-wenn mehr als ein Hund in derselben Wohneinheit länger als drei Monate
-gehalten wird. Das gilt auch für Hunde, die auf verschiedene Personen registriert sind. *
-2
-Für Arbeitshunde auf Alpen wird die Meldepflicht in den Sömmerungsvorschriften geregelt. *
+……
+
 Art. 21
-1
 
 Bewilligungsvoraussetzungen
 
 Personen, die einen oder mehrere Hunde mit erhöhtem Gefährdungspotenzial (Art. 19) halten, haben folgende Voraussetzungen zu erfüllen: *
-a. * Erlangung eines Nachweises über Kenntnisse und Fähigkeiten betreffend die Haltung von Hunden und den Umgang mit ihnen (Art. 23a) innert eines Jahres nach Erwerb des Hundes;
-b. * Bestehen einer anerkannten Prüfung über Gehorsam und Führigkeit
-(Art. 24 f.).
+a. *
+Erlangung eines Nachweises über Kenntnisse und Fähigkeiten
+betreffend die Haltung von Hunden und den Umgang mit ihnen
+(Art. 23a) innert eines Jahres nach Erwerb des Hundes;
+b. *
+Bestehen einer anerkannten Prüfung über Gehorsam und Führigkeit (Art. 24 f.).
 1a
 Das Erfordernis gemäss Absatz 1 Buchstabe b entfällt, wenn eine Halterbewilligung eines anderen Kantons vorliegt. Der Kantonstierarzt oder die
 Kantonstierärztin kann in besonderen Fällen vom Erfordernis befreien, sofern die Sicherheit der Tierhaltung und Beachtung des Tierschutzes anderweitig beurteilt werden können. *
@@ -359,62 +360,54 @@ Kantonstierärztin kann in besonderen Fällen vom Erfordernis befreien, sofern d
 Für die Haltung von Hunden gemäss Artikel 19 Buchstaben a–f sowie
 Mischlingen mit Anteilen der betreffenden Rassen wird zudem vorausgesetzt, dass der Halter oder die Halterin mindestens 18 Jahre alt ist und die
 Lebensführung eine sichere und tierschutzkonforme Haltung des Hundes erwarten lässt.
-3
-Die Bewilligung zur Mehrhundehaltung (Art. 20) wird erteilt, wenn innert eines Jahres nach Erwerb des Hundes ein Nachweis über Kenntnisse und Fähigkeiten betreffend die Haltung von Hunden und den Umgang mit ihnen
-(Art. 23a) erbracht wird sowie kein spezielles Risiko und keine Missachtung
-des Tierschutzes erkennbar sind. *
-4
-Gehört zur Mehrhundehaltung mindestens ein Hund der in Artikel 19 aufgelisteten Rassen, setzt die Bewilligungserteilung grundsätzlich voraus, dass
-alle Hunde die Prüfung über Gehorsam und Führigkeit bestanden haben.
-Stösst ein solcher Hund zu einer bereits bewilligten Hundegruppe, so bedarf
-es einer neuen Bewilligung.
+3–4
+…… *
 5
 Vorbehalten bleibt die Übergangsbestimmung (Art. 37).
+1
 
-6
-
-IX D/633/2
 Art. 22
 
 Zeitpunkt der Gesuchseinreichung
 
-1
-
-Das Gesuch zur Erteilung der Bewilligung ist, sofern möglich, vor, spätes tens aber vierzehn Tage nach Übernahme des Hundes beim kantonstierärztlichen Dienst einzureichen. Für aus anderen Kantonen oder dem Ausland
-zugezogene Hundehalter beträgt die Frist zur Gesuchseinreichung einen
-Monat seit Wohnsitznahme.
+Das Gesuch zur Erteilung der Bewilligung ist, sofern möglich, vor, spätestens aber vierzehn Tage nach Übernahme des Hundes beim kantonstierärztlichen Dienst einzureichen. Für aus anderen Kantonen oder dem Ausland zugezogene Hundehalter beträgt die Frist zur Gesuchseinreichung einen Monat seit Wohnsitznahme.
 2
 Vorbehalten bleibt die Übergangsbestimmung (Art. 37).
+1
+
 Art. 23
 
 Gesuchsunterlagen
 
-1
-
 Mit dem Gesuch sind folgende Unterlagen einzureichen:
 a.
 Personenausweis;
-b. * ……
+b. *
+……
 c.
-gültige Privathaftpflichtversicherung, die den Hund oder die Hunde in
-die versicherte Summe mit einschliesst.
+gültige Privathaftpflichtversicherung, die den Hund oder die Hunde in die versicherte Summe mit einschliesst.
 2
 Für die Bewilligung zur Haltung eines oder mehrerer Hunde gemäss Artikel 21 Absatz 2 sind zusätzlich folgende Dokumente neuen Datums einzureichen:
 a.
 Auszug aus dem Strafregister;
+1
+
+6
+
+IX D/633/2
 b.
 Auszug aus dem Betreibungsregister;
 c.
 Handlungsfähigkeitszeugnis.
 3
 Innert 14 Tagen nach Erhalt nachzureichen sind:
-a. * Nachweis über Kenntnisse und Fähigkeiten betreffend die Haltung von
-Hunden und den Umgang mit ihnen gemäss Artikel 23a;
+a. *
+Nachweis über Kenntnisse und Fähigkeiten betreffend die Haltung
+von Hunden und den Umgang mit ihnen gemäss Artikel 23a;
 b.
-Bestätigung der bestandenen Prüfung gemäss den Artikeln 24 und 25.
+Bestätigung der bestandenen Prüfung gemäss den Artikeln 24 und
+25.
 Art. 23a * Nachweis über Kenntnisse und Fähigkeiten der Hundehaltung
-1
-
 Als Nachweis über Kenntnisse und Fähigkeiten betreffend die Haltung von
 Hunden und den Umgang mit ihnen werden anerkannt:
 a.
@@ -423,119 +416,124 @@ b.
 das Bestehen des kantonalen Ausbildungslehrganges.
 2
 Bei Hunden mit erhöhtem Gefährdungspotenzial (Art. 19) ist der Nachweis
-gemäss Absatz 1 mit jedem Hund zu erbringen. Bei Mehrhundehaltungen
-(Art. 20) ist der Nachweis gemäss Absatz 1 einmalig zu erbringen.
+gemäss Absatz 1 mit jedem Hund zu erbringen. *
 3
 Der Kantonstierarzt bzw. die Kantonstierärztin regelt die Einzelheiten des
 kantonalen Ausbildungslehrganges.
+4
+Ersthundehalter sind verpflichtet, spätestens einen Monat nach Erwerb des
+Nachweises dem Einwohneramt der Wohngemeinde unaufgefordert eine
+Kopie zuzustellen. *
+1
+
 Art. 24
 
 Anerkannte Prüfungen
 
-1
-
 Im Sinne von Artikel 21 Absatz 1 Buchstabe b gelten Prüfungen für Sportund Gebrauchshunde der Schweizerischen und der Internationalen Kynologischen Gesellschaft (SKG/FCI) mit einem Prüfungsteil Unterordnung und
 Führigkeit sowie bestimmte Spezialausbildungen für Hunde als anerkannt.
 Die anerkannten Prüfungen und Spezialausbildungen sind im Anhang aufgeführt. *
-7
-
-IX D/633/2
 2
-
 Der Kantonstierarzt oder die Kantonstierärztin kann andere Prüfungen mit
 einem Prüfungsteil Unterordnung und Führigkeit anerkennen, sofern sie inhaltlich gleichwertig sind und von einer neutralen Prüfstelle abgenommen
 werden. *
+1
+
 Art. 25
 
 Prüfungsbestehen; fehlender Prüfungserfolg
-
-1
 
 Der Hund muss die Prüfung spätestens am Ende des zweiten Lebensjahres
 bestanden haben. Ist dies nicht der Fall, prüft der Kantonstierarzt oder die
 Kantonstierärztin, ob die Haltung des Hundes unter Auflagen zum Schutz
 der Allgemeinheit bewilligt werden kann. Andernfalls wird die Bewilligung
 verweigert.
-Art. 25a * Geltungsbereich der Leinen- und Maulkorbpflicht für Hunde
-auswärtiger Halter
 1
 
+7
+
+IX D/633/2
+Art. 25a * Geltungsbereich der Leinen- und Maulkorbpflicht für Hunde
+auswärtiger Halter
 Die Leinen- und Maulkorbpflicht gemäss Artikel 31 Absatz 2 des Gesetzes
 entfällt, wenn die auswärtigen Halter oder Halterinnen:
 a.
-von Hunden gemäss Artikel 19 Buchstaben a–f sowie Mischlingen mit
-Anteilen der betreffenden Rassen über eine Erlaubnis des kantonstierärztlichen Dienstes zum freien Ausführen verfügen; eine solche Erlaubnis wird Haltern und Halterinnen erteilt, welche die persönlichen Voraussetzungen gemäss Artikel 21 Absatz 2 erfüllen und eine Prüfung
-gemäss Artikel 24 bestanden haben oder über eine Halterbewilligung
-eines andern Kantons verfügen; zur Gesuchstellung sind die Unterlagen gemäss Artikel 23 einzureichen;
+von Hunden gemäss Artikel 19 Buchstaben a–f sowie Mischlingen
+mit Anteilen der betreffenden Rassen über eine Erlaubnis des
+kantonstierärztlichen Dienstes zum freien Ausführen verfügen;
+eine solche Erlaubnis wird Haltern und Halterinnen erteilt, welche
+die persönlichen Voraussetzungen gemäss Artikel 21 Absatz 2 erfüllen und eine Prüfung gemäss Artikel 24 bestanden haben oder
+über eine Halterbewilligung eines andern Kantons verfügen; zur
+Gesuchstellung sind die Unterlagen gemäss Artikel 23 einzureichen;
 b.
-von Hunden gemäss Artikel 19 Buchstaben g–l und deren Mischlingen
-eine Prüfung gemäss Artikel 24 bestanden haben oder über eine Halterbewilligung eines anderen Kantons verfügen.
+von Hunden gemäss Artikel 19 Buchstaben g–l und deren Mischlingen eine Prüfung gemäss Artikel 24 bestanden haben oder über
+eine Halterbewilligung eines anderen Kantons verfügen.
 2
 Die entsprechenden Nachweise sind stets mitzuführen und auf Verlangen
 den zur Kontrolle befugten Personen vorzuweisen.
+1
+
 Art. 26
+1
+2
 
 Melde- und Registrierstelle; Vereinbarung
 
-1
-
 Das Departement bezeichnet eine Melde- und Registrierstelle für Hunde. *
-2
 Es schliesst mit ihr eine entsprechende Vereinbarung ab. *
+
 Art. 27
-1
 
 Stammdaten; Datenerfassung und Datenzugriff der Gemeinden
 
 Als Stammdaten registriert werden die in Artikel 16 Absatz 4 der eidgenössischen Tierseuchenverordnung aufgeführten Daten. *
 2
-Das Departement kann in der Vereinbarung mit der Melde- und Registrier stelle vorsehen, dass zusätzlich zu den Daten gemäss Absatz 1 folgende
+Das Departement kann in der Vereinbarung mit der Melde- und Registrierstelle vorsehen, dass zusätzlich zu den Daten gemäss Absatz 1 folgende
 Angaben registriert werden: *
-a. * die Erlangung eines Nachweises über Kenntnisse und Fähigkeiten
+a. *
+die Erlangung eines Nachweises über Kenntnisse und Fähigkeiten
 betreffend die Haltung von Hunden und den Umgang mit ihnen
 (Art. 23a);
-8
-
-IX D/633/2
-die Erteilung der Bewilligung zur Haltung eines Hundes mit erhöhtem
-Gefährdungspotenzial oder zur Mehrhundehaltung mit dem Bewilligungsdatum;
+b.
+die Erteilung der Bewilligung zur Haltung eines Hundes mit erhöhtem Gefährdungspotenzial oder zur Mehrhundehaltung mit dem
+Bewilligungsdatum;
 c.
 Auflagen zur Hundehaltung.
 3
 Es kann für die Registrierung der Zusatzdaten eine andere Stelle vorsehen.
-b.
+1
 
 Art. 28
 
 Versicherungspflicht *
 
+Die Hundehalter sind verpflichtet, spätestens einen Monat nach Erwerb
+des Hundes dem Einwohneramt der Wohngemeinde unaufgefordert eine Kopie der Versicherungspolice zuzustellen. *
 1
 
-Die Hundehalter sind verpflichtet, spätestens einen Monat nach Erwerb
-des Hundes dem Einwohneramt der Wohngemeinde unaufgefordert eine
-Kopie der Versicherungspolice zuzustellen. *
+8
+
+IX D/633/2
 Art. 29
 
 Zugriffsberechtigung weiterer Stellen
 
-1
-
 Der Glarner Kantonale Tierschutzverein und alle zur selbstständigen Berufsausübung im Kanton Glarus berechtigten Tierärzte und Tierärztinnen dürfen Einzelabfragen in der Datenbank vornehmen. *
 2
 Umfassende Nutzungsrechte an den Dienstleistungen der Datenbank haben der kantonstierärztliche Dienst, das Departement und die Gemeinden.
+1
+
 Art. 30
 
 Meldepflichten des Kantonstierarztes oder der Kantonstierärztin
 
-1
-
 Der Kantonstierarzt meldet der Melde- und Registrierstelle rechtskräftig
 verfügte Massnahmen zu verhaltensauffälligen Hunden. *
+1
+
 Art. 31
 
 Hundetaxe; Zuschlag
-
-1
 
 Die von den Hundehaltern oder Hundehalterinnen jährlich zu entrichtende
 Taxe beträgt 55 Franken pro Hund ab dem sechsten Lebensmonat.
@@ -556,25 +554,21 @@ Die Einwohnerämter besorgen den Einzug.
 5
 Die Gemeinden entscheiden nach Massgabe von Artikel 33 Absatz 2 des
 Gesetzes über die Erhebung des Gemeindezuschlages.
+1
+
 Art. 32
 
 Übertragung von Hundetaxe und Zuschlag; Rückerstattung
 
-1
-
-Stirbt ein Hund oder wird er dauerhaft nach ausserhalb des Kantons verbracht, können für ihn geleistete Tax- und Zuschlagszahlungen des laufenden Jahres auf einen neu angeschafften Hund übertragen werden.
-
-9
-
-IX D/633/2
+Stirbt ein Hund oder wird er dauerhaft nach ausserhalb des Kantons ver bracht, können für ihn geleistete Tax- und Zuschlagszahlungen des laufenden Jahres auf einen neu angeschafften Hund übertragen werden.
 2
-
 Die hälftige Rückerstattung von Taxe und Zuschlag kann verlangt werden,
 wenn das betreffende Tier im ersten Halbjahr abgeht und nicht durch ein
 anderes ersetzt wird. Das Einwohneramt entscheidet über entsprechende
 Gesuche.
-Art. 33
 1
+
+Art. 33
 
 Befreiungsgründe
 
@@ -582,97 +576,86 @@ Von Hundetaxe und Zuschlag befreit sind:
 a.
 aktive Blindenführhunde;
 b.
-Therapiehunde, die regelmässig im Einsatz sind und eine aktuelle Ausbildung des Vereins Therapiehunde Schweiz (VTHS) aufweisen;
+Therapiehunde, die regelmässig im Einsatz sind und eine aktuelle
+Ausbildung des Vereins Therapiehunde Schweiz (VTHS) aufweisen;
 c.
 Diensthunde der Polizei mit einer Bescheinigung des Polizeikommandos;
-d.
-aktive Katastrophen- und Flächensuchhunde mit einem gültigen Ausweis des Schweizerischen Vereins für Katastrophenhunde (SVKA) über
-die Einsatzfähigkeit;
+1
+
+9
+
+IX D/633/2
+aktive Katastrophen- und Flächensuchhunde mit einem gültigen
+Ausweis des Schweizerischen Vereins für Katastrophenhunde
+(SVKA) über die Einsatzfähigkeit;
 e.
-Lawinenhunde und Geländesuchhunde mit einer gültigen Bescheinigung der Alpinen Rettung Schweiz oder einem gültigen Nachweis über
-eine in der Stufe III mit Ausbildungskennzeichen absolvierten Prüfung
-in der Klasse der Lawinenhunde gemäss Leistungsheft der SKG, Leistungsklassen III gemäss Vielseitigkeitsprüfung für Gebrauchshunde
-(VPG) beziehungsweise der FCI (IPO);
+Lawinenhunde und Geländesuchhunde mit einer gültigen Bescheinigung der Alpinen Rettung Schweiz oder einem gültigen Nachweis über eine in der Stufe III mit Ausbildungskennzeichen absolvierten Prüfung in der Klasse der Lawinenhunde gemäss Leistungsheft der SKG, Leistungsklassen III gemäss Vielseitigkeitsprüfung für Gebrauchshunde (VPG) beziehungsweise der FCI (IPO);
 f.
 Hunde der Wildhüter zur Ausübung ihres Berufes;
 g.
-geprüfte Schweisshunde gemäss jährlicher Liste der Jagdverwaltung,
-die dem jagdlichen Pikettdienst zur Nachsuche zur Verfügung stehen;
+geprüfte Schweisshunde gemäss jährlicher Liste der Jagdverwaltung, die dem jagdlichen Pikettdienst zur Nachsuche zur Verfügung stehen;
 h.
-nach SKG-Normen geprüfte Gebrauchshunde der Leistungsklassen III
-gemäss VPG beziehungsweise IPO, sofern sie jährlich die Prüfung bestehen und im Bedarfsfall dem Kanton zur Verfügung stehen;
+nach SKG-Normen geprüfte Gebrauchshunde der Leistungsklassen III gemäss VPG beziehungsweise IPO, sofern sie jährlich die
+Prüfung bestehen und im Bedarfsfall dem Kanton zur Verfügung
+stehen;
 i.
-Diensthunde der Armee mit einem Verbal für Militärhunde sowie einer
-Militärhundemarke;
+Diensthunde der Armee mit einem Verbal für Militärhunde sowie
+einer Militärhundemarke;
 j.
 ausgebildete Herdenschutzhunde.
 2
 Der Kantonstierarzt oder die Kantonstierärztin entscheidet über entsprechende Gesuche.
+d.
 
-10
-
-IX D/633/2
 5. Gebühren und Entschädigungen
 Art. 34
 
 Gebühren
-
-1
 
 Die Gebühren für Verwaltungsentscheide richten sich nach der Verordnung
 über amtliche Kosten im Verwaltungsverfahren und in der Verwaltungsrechtspflege1).
 2
 Die Gebühren für Dienstleistungen, die mit einem über die Amtstätigkeit
 hinausgehenden Aufwand verbunden sind, werden nach Personal-, Sachund weiterem Aufwand erhoben.
+1
+
 Art. 35
 
 Entschädigung Dritter für Leistungen im Auftrag des Kantons
 
+Leistungen von beauftragten Tierärzten oder Tierärztinnen respektive deren Hilfspersonal werden gemäss dem Gebührentarif für Aufgaben im Bereich der Tiergesundheit des Kantons Graubünden 2) entschädigt. *
+2–5
+…… *
 1
 
-Leistungen von beauftragten Tierärzten oder Tierärztinnen respektive deren Hilfspersonal werden gemäss dem Gebührentarif für Aufgaben im Bereich der Tiergesundheit des Kantons Graubünden 2) entschädigt. *
-2
-…… *
-3
-…… *
-4
-…… *
-5
-…… *
+1)
+2)
 
+10
+
+GS III G/2
+Gebührentarif, BR 914.350.
+
+IX D/633/2
 6. Rechtsschutz
 Art. 36
-1
-
 Zur Erhebung der Entsorgungsgebühren und der Entsorgungsbeiträge gemäss Artikel 12 Absatz 1 Buchstaben a und b werden die Rechnungen als
 Verfügungen ausgestaltet.
 2
 Gegen diese Rechnungen kann binnen 30 Tagen beim Kantonstierarzt oder
 bei der Kantonstierärztin Einsprache erhoben werden.
+1
 
 7. Übergangs- und Schlussbestimmungen
 Art. 37
 
 Bewilligungspflicht von Hundehaltungen
 
-1
-
 Für bereits gehaltene Hunde mit erhöhtem Gefährdungspotenzial (Art. 19)
 und für bestehende Mehrhundehaltungen (Art. 20) muss innert drei Monaten
 seit Inkrafttreten dieser Verordnung ein Bewilligungsgesuch eingereicht werden. Die Anforderungen an die Gesuchsunterlagen richten sich sinngemäss
 nach Artikel 23.
-
-1)
-2)
-
-GS III G/2
-Gebührentarif, BR 914.350.
-
-11
-
-IX D/633/2
 2
-
 Für Hunde mit erhöhtem Gefährungspotenzial, die vor dem 1. Juli 2013 geboren sind, entfällt die Bewilligungsvoraussetzung des Bestehens einer anerkannten Prüfung gemäss den Artikeln 24 und 25. Die Bewilligung wird erteilt, wenn kein spezielles Risiko und keine Missachtung des Tierschutzes
 erkennbar sind.
 3
@@ -680,22 +663,36 @@ Kann eine ordentliche Bewilligung nicht erteilt werden, entscheidet der
 Kantonstierarzt oder die Kantonstierärztin im Einzelfall, ob die Verweigerung
 der weiteren Haltung unter den konkreten Umständen gerechtfertigt ist;
 andernfalls erteilt er eine Übergangsbewilligung mit den erforderlichen Auflagen zum Schutz der Allgemeinheit.
+1
+
 Art. 38
 
 Aufhebung bisherigen Rechts
-
-1
 
 Mit dem Inkrafttreten der vorliegenden Verordnung werden folgende Erlasse aufgehoben:
 a.
 kantonale Verordnung zum eidgenössischen Tierseuchengesetz; 1)
 b.
-Verordnung über die Beseitigung von Tierkörpern;2)
+Verordnung über die Beseitigung von Tierkörpern; 2)
 c.
 Beschluss vom 18. November 1996 über die Hundetaxen; 3)
 d.
-Verordnung über die Bezeichnung und Nutzung des Hunderegisters
-(Hundedatenbank).4)
+Verordnung über die Bezeichnung und Nutzung des Hunderegisters (Hundedatenbank).4)
+1
+
+1)
+2)
+3)
+4)
+
+GS IX D/633/2
+GS IX D/633/3
+GS VI C/4/6
+GS IX D/633/4
+
+11
+
+IX D/633/2
 Art. 39
 1
 
@@ -705,11 +702,9 @@ Die Verordnung tritt am 1. Januar 2014 in Kraft.
 
 A1. Anhang: Anerkannte Prüfungen
 Art. A1-1 Liste
-1
-
 Als anerkannte Prüfungen im Sinne von Artikel 24 gelten:
-1.
-Hundehalterbrevet (HHB);
+1. *
+Nationales Hundehalterbrevet (NHB);
 2.
 Begleithund (BH);
 3.
@@ -726,33 +721,27 @@ Gehorsamkeitsprüfung (Obedience);
 Lawinenhund (LawH);
 9.
 Katastrophenhund (KH);
-10. * Wasserarbeitshund (WAH);
-11. * andere vom Kantonstierarzt oder von der Kantonstierärztin als gleichwertig anerkannte Prüfungen.
-1)
-2)
-3)
-4)
-
-12
-
-GS IX D/633/2
-GS IX D/633/3
-GS VI C/4/6
-GS IX D/633/4
-
-IX D/633/2
+10. *
+Wasserarbeitshund (WAH);
+11. *
+andere vom Kantonstierarzt oder von der Kantonstierärztin als
+gleichwertig anerkannte Prüfungen.
 2
-
 Ebenso anerkannt sind:
 1.
 Jagdhunde mit erfüllter Anlageprüfung;
 2.
-Dienst- und Einsatzhunde von Polizei, Militär, REDOG, SAC und Zoll;
-3. * einsatzfähige Blindenführhunde;
-4. * einsatzfähige Therapie- und Assistenzhunde;
-5. * einsatzfähige Herdenschutzhunde.
+Dienst- und Einsatzhunde von Polizei, Militär, REDOG, SAC und
+Zoll;
+3. *
+einsatzfähige Blindenführhunde;
+4. *
+einsatzfähige Therapie- und Assistenzhunde;
+5. *
+einsatzfähige Herdenschutzhunde.
+1
 
-13
+12
 
 IX D/633/2
 
@@ -1137,7 +1126,7 @@ geändert
 
 SBE 2017 13
 
-14
+13
 
 IX D/633/2
 Beschluss
@@ -1240,7 +1229,67 @@ eingefügt
 
 SBE 2017 13
 
-15
+26.06.2018
+
+01.07.2018
+
+Art. 20
+
+aufgehoben
+
+SBE 2018 17
+
+26.06.2018
+
+01.07.2018
+
+Art. 21 Abs. 3
+
+aufgehoben
+
+SBE 2018 17
+
+26.06.2018
+
+01.07.2018
+
+Art. 21 Abs. 4
+
+aufgehoben
+
+SBE 2018 17
+
+26.06.2018
+
+01.07.2018
+
+Art. 23a Abs. 2
+
+geändert
+
+SBE 2018 17
+
+26.06.2018
+
+01.07.2018
+
+Art. 23a Abs. 4
+
+eingefügt
+
+SBE 2018 17
+
+26.06.2018
+
+01.07.2018
+
+Art. A1-1 Abs. 1, 1.
+
+geändert
+
+SBE 2018 17
+
+14
 
 IX D/633/2
 
@@ -1395,6 +1444,16 @@ geändert
 
 SBE 2016 04
 
+Art. 20
+
+26.06.2018
+
+01.07.2018
+
+aufgehoben
+
+SBE 2018 17
+
 Art. 20 Abs. 1
 
 26.01.2016
@@ -1465,6 +1524,26 @@ geändert
 
 SBE 2017 13
 
+Art. 21 Abs. 3
+
+26.06.2018
+
+01.07.2018
+
+aufgehoben
+
+SBE 2018 17
+
+Art. 21 Abs. 4
+
+26.06.2018
+
+01.07.2018
+
+aufgehoben
+
+SBE 2018 17
+
 Art. 23 Abs. 1, b.
 
 06.07.2017
@@ -1494,6 +1573,26 @@ Art. 23a
 eingefügt
 
 SBE 2017 13
+
+Art. 23a Abs. 2
+
+26.06.2018
+
+01.07.2018
+
+geändert
+
+SBE 2018 17
+
+Art. 23a Abs. 4
+
+26.06.2018
+
+01.07.2018
+
+eingefügt
+
+SBE 2018 17
 
 Art. 24 Abs. 1
 
@@ -1575,6 +1674,19 @@ geändert
 
 SBE 2017 13
 
+15
+
+IX D/633/2
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+SBE Fundstelle
+
 Art. 28
 
 06.07.2017
@@ -1625,19 +1737,6 @@ geändert
 
 SBE 2016 04
 
-16
-
-IX D/633/2
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-SBE Fundstelle
-
 Art. 35 Abs. 2
 
 26.01.2016
@@ -1677,6 +1776,16 @@ Art. 35 Abs. 5
 aufgehoben
 
 SBE 2016 04
+
+Art. A1-1 Abs. 1, 1.
+
+26.06.2018
+
+01.07.2018
+
+geändert
+
+SBE 2018 17
 
 Art. A1-1 Abs. 1, 10.
 
@@ -1728,4 +1837,4 @@ eingefügt
 
 SBE 2017 13
 
-17
+16
