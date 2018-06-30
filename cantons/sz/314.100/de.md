@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "314.100"
 title: "Kurtaxengesetz"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/86099/de"
+version: "2018-07-01"
+source: "https://www.lexfind.ch/tolv/86101/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17512"
 format: "pdf"
 ---
@@ -26,7 +26,6 @@ I. Allgemeine Bestimmungen
 
 Zweck
 
-1
 Für die Finanzierung von touristischen Einrichtungen, Veranstaltungen und
 Dienstleistungen, die überwiegend im Interesse der Gäste liegen, können die
 Gemeinden eine Kurtaxe erheben.
@@ -35,6 +34,7 @@ Kurtaxen dürfen nicht für Werbezwecke und die Finanzierung von ordentlichen
 Gemeindeaufgaben eingesetzt werden.
 3
 Die Gemeinde kann die Einnahmen der Kurtaxen auch für die regionale touristische Zusammenarbeit verwenden.
+1
 
 II. Abgabe
 §2
@@ -44,7 +44,6 @@ Abgabesubjekt
 Die Kurtaxe ist von Gästen zu entrichten.
 Gast ist jede natürliche Person, die in der betreffenden Gemeinde übernachtet,
 ohne steuerrechtlichen Wohnsitz oder Aufenthalt zu begründen.
-
 1
 2
 
@@ -67,7 +66,7 @@ d) in Einrichtungen der Gesundheitspflege sowie Altersheimen, sofern sie die
 touristischen Einrichtungen nicht nutzen können;
 1
 
-SRSZ 1.2.2017
+SRSZ 1.2.2019
 
 1
 
@@ -100,11 +99,11 @@ mittels einer Jahrespauschale zu entrichten. Mit dieser Pauschale sind auch
 1
 2
 
-§7
+§72
 
 Kurtaxenreglement
 
-Die Gemeindeversammlung erlässt ein Reglement über die Erhebung von Kurtaxen, in welchem insbesondere zu regeln ist:
+Die Stimmberechtigten erlassen ein Reglement über die Erhebung von Kurtaxen, in welchem insbesondere zu regeln ist:
 a) die Höhe der Abgaben;
 b) ob Jahrespauschalen eingeführt werden und welche Berechnungsart dafür
 vorgesehen ist;
@@ -137,7 +136,6 @@ III. Verfahrens- und Strafbestimmungen
 
 Auskunfts- und Meldepflicht
 
-1
 Die Abgabepflichtigen und die zum Einzug Verpflichteten sind gegenüber der
 Bezugsstelle, dem Gemeinderat und der beauftragten Rechnungsprüfungskommission oder der Revisionsunternehmung zur Auskunft über alle die Abgabe
 betreffenden Tatsachen verpflichtet.
@@ -145,6 +143,7 @@ betreffenden Tatsachen verpflichtet.
 Die Verwaltungsbehörden des Kantons, der Bezirke und Gemeinden haben den
 Bezugsstellen und dem Gemeinderat die für die Veranlagung notwendigen Daten
 zugänglich zu machen.
+1
 
 § 10
 
@@ -158,7 +157,7 @@ Veranlagung
 
 Im Streitfall erlässt der Gemeinderat eine Veranlagungsverfügung.
 Gegen die Veranlagungsverfügung kann gemäss Verwaltungsrechtspflegegesetz
-vom 6. Juni 1974 2 innert 20 Tagen beim Verwaltungsgericht Beschwerde erhoben werden.
+vom 6. Juni 1974 3 innert 20 Tagen beim Verwaltungsgericht Beschwerde erhoben werden.
 1
 2
 
@@ -188,8 +187,8 @@ Inkrafttreten dieses Gesetzes anzupassen.
 
 Aufhebung bisherigen Rechts
 
-Mit Inkrafttreten dieses Gesetzes wird das Gesetz über die Erhebung einer Kurtaxe durch die Gemeinden vom 10. September 1970 3 aufgehoben.
-SRSZ 1.2.2017
+Mit Inkrafttreten dieses Gesetzes wird das Gesetz über die Erhebung einer Kurtaxe durch die Gemeinden vom 10. September 1970 4 aufgehoben.
+SRSZ 1.2.2019
 
 3
 
@@ -208,17 +207,20 @@ Dieser Beschluss wird dem Referendum gemäss §§ 34 und 35 der Kantonsverfassun
 2
 Er wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzessammlung aufgenommen.
 3
-Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens. 4
+Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens. 5
 1
 
 1
 
-GS 24-79.
-SRSZ 234.110.
+GS 24-79 mit Änderungen vom 25. Oktober 2017 (GOG, GS 25-10g).
+Abs. 1 Einleitungssatz in der Fassung vom 25. Oktober 2017.
 3
-GS 15-784.
+SRSZ 234.110.
 4
-1. Januar 2017 (Abl 2016 2866).
+GS 15-784.
+5
+1. Januar 2017 (Abl 2016 2866); Änderungen vom 25. Oktober 2017 am 1. Juli 2018 (Abl
+2018 498) in Kraft getreten.
 2
 
 4
