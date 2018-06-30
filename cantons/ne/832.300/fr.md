@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "832.300"
 title: "Règlement provisoire d'exécution de la loi sur le financement des établissements médico - sociaux"
 lang: "fr"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/64429/fr"
+version: "2018-07-01"
+source: "https://www.lexfind.ch/tolv/64431/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12348"
 format: "pdf"
 ---
@@ -20,7 +20,7 @@ provisoire d'exécution de la loi sur le financement des
 
 Etat au
 er
-1 janvier 2017
+1 juillet 2018
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur le financement des établissements médico-sociaux (LFinEMS), du
@@ -223,16 +223,19 @@ majoration étant toutefois inférieure à celle prévue à l'article 13.
 journalières
 LAMal
 
-Art. 15 1Les prestations journalières LAMal sont rémunérées dans les EMS
+Art. 154) 1Les prestations journalières LAMal sont rémunérées dans les EMS
 bénéficiant d'une reconnaissance LAMal au sens de l'article 8, alinéa 1
-LFinEMS et selon les dispositions prévues dans le Règlement d'introduction de
-la loi fédérale sur le nouveaux régime de financement des soins, du 19
-décembre 2012.
+LFinEMS et selon les dispositions prévues dans le règlement sur le
+financement résiduel des soins en cas de maladie (RFRS), du 9 juillet 2018.
+
 3)
+4)
 
 er
 
 Teneur selon A du 21 décembre 2016 (FO 2016 N° 51) avec effet au 1 janvier 2017
+er
+Teneur selon R du 9 juillet 2018 (RSN 821.107 ; FO 2018 N° 28) avec effet au 1 juillet 2018
 
 3
 
