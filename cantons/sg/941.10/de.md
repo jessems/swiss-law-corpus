@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "941.10"
 title: "Kantonsratsbeschluss über die Zahl der Richter"
 lang: "de"
-version: "2017-06-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/941.10/versions/2214/show_as_json"
+version: "2018-07-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/941.10/versions/2401/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16204"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Kantonsratsbeschluss<br>über die Zahl der Richter\*
 
-vom 27.11.1990 (Stand 01.06.2017)
+vom 27.11.1990 (Stand 01.07.2018)
 
 Der Grosse Rat des Kantons St.Gallen
 
@@ -46,11 +46,11 @@ als Beschluss:[^3]
 <sup>1</sup> Dem Kantonsgericht gehören an:
 
 - a) neun hauptamtliche Richter;
-- b) ausser den Kreisgerichtspräsidenten fünf bis acht Ersatzrichter.
+- b)\* fünf bis acht nebenamtliche Richter.
 
 ###### Art. 4 Handelsgericht
 
-<sup>1</sup> Dem Handelsgericht gehören ausser Präsident und Vizepräsident 25 Handelsrichter an.[^5]
+<sup>1</sup> Dem Handelsgericht gehören ausser dem Präsidenten und den Vizepräsidenten 25 Handelsrichter an.[^5]\*
 
 ###### Art. 5 Verwaltungsgericht
 
@@ -81,6 +81,8 @@ nGS 26–28
 | Art. 1 | geändert | 44–54 | 01.06.2008 | *keine Angabe* |
 | Art. 2 | aufgehoben | 38–55 | 25.09.2002 | *keine Angabe* |
 | Art. 3 | geändert | 40–46 | 25.04.2005 | *keine Angabe* |
+| Art. 3, Abs. 1, b) | geändert | 2018-039 | 28.11.2017 | 01.07.2018 |
+| Art. 4, Abs. 1 | geändert | 2018-039 | 28.11.2017 | 01.07.2018 |
 | Art. 5, Abs. 1 | geändert | 2017-027 | 20.09.2016 | 01.06.2017 |
 | Art. 5, Abs. 1, a) | geändert | 2017-027 | 20.09.2016 | 01.06.2017 |
 | Art. 5, Abs. 1, b) | geändert | 2017-027 | 20.09.2016 | 01.06.2017 |
@@ -97,6 +99,8 @@ nGS 26–28
 | 20.09.2016 | 01.06.2017 | Art. 5, Abs. 1 | geändert | 2017-027 |
 | 20.09.2016 | 01.06.2017 | Art. 5, Abs. 1, a) | geändert | 2017-027 |
 | 20.09.2016 | 01.06.2017 | Art. 5, Abs. 1, b) | geändert | 2017-027 |
+| 28.11.2017 | 01.07.2018 | Art. 3, Abs. 1, b) | geändert | 2018-039 |
+| 28.11.2017 | 01.07.2018 | Art. 4, Abs. 1 | geändert | 2018-039 |
 
 [^1]: ABl 1990,1889 ff.
 [^2]: sGS 941.1.
