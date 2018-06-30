@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "130.100"
 title: "Bürgerrechtsgesetz des Kantons Graubünden"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/50566/de"
+version: "2018-07-01"
+source: "https://www.lexfind.ch/tolv/242112/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9553"
 format: "pdf"
 ---
@@ -12,18 +12,18 @@ format: "pdf"
 130.100
 
 Bürgerrechtsgesetz des Kantons Graubünden (KBüG)
-Vom 13. Juni 2017 (Stand 1. Januar 2018)
+Vom 13. Juni 2017 (Stand 1. Juli 2018)
 
 Der Grosse Rat des Kantons Graubünden1),
 gestützt auf Art. 31 Abs. 1 der Kantonsverfassung2),
-nach Einsicht in die Botschaft der Regierung vom 21. Februar 2017 3),
+nach Einsicht in die Botschaft der Regierung vom 21. Februar 20173),
 beschliesst:
 
 1. Grundlagen
 Art. 1
 Geltungsbereich
 1
-Dieses Gesetz regelt den Erwerb und den Verlust des Kantons- und Gemeindebür gerrechts, soweit der Bund keine Regelung getroffen hat.
+Dieses Gesetz regelt den Erwerb und den Verlust des Kantons- und Gemeindebürgerrechts, soweit der Bund keine Regelung getroffen hat.
 Art. 2
 Verhältnis von Kantons- und Gemeindebürgerrecht
 1
@@ -37,7 +37,7 @@ und Verweigerung des Gemeindebürgerrechts zu erlassen.
 Sie haben insbesondere die Zuständigkeiten, das Verfahren und die Gebühren zu
 regeln.
 3
-Artikel 78 Absatz 3 des Gemeindegesetzes4) findet entsprechende Anwendung.
+Artikel 86 Absatz 2 des Gemeindegesetzes4) findet entsprechende Anwendung. *
 
 1)
 2)
@@ -81,7 +81,8 @@ erfolgreich in die kantonale und kommunale Gemeinschaft integriert ist;
 b)
 mit den kantonalen und kommunalen Verhältnissen vertraut ist; und
 c)
-in den vergangenen zehn Jahren bezogene Sozialhilfegelder zurückbezahlt hat.
+in den vergangenen zehn Jahren bezogene Sozialhilfegelder zurückbezahlt
+hat.
 Art. 6
 3. Integrationskriterien
 1
@@ -158,7 +159,7 @@ rechtswirksam.
 Art. 12
 Schweizerinnen und Schweizer
 1
-Das Einbürgerungsgesuch ist mit den erforderlichen Unterlagen bei der Bürgerge meinde einzureichen.
+Das Einbürgerungsgesuch ist mit den erforderlichen Unterlagen bei der Bürgergemeinde einzureichen.
 2
 Bei Kantonsbürgerinnen und -bürgern entscheidet die Bürgergemeinde rechtswirksam über die Erteilung oder Verweigerung des Gemeindebürgerrechts.
 3
@@ -189,7 +190,8 @@ Art. 16
 1
 Es sind keine kommunalen Wohnsitzerfordernisse zu erfüllen.
 2
-Über den Verzicht auf die kantonalen Wohnsitzvoraussetzungen entscheidet die Regierung im Rahmen der Erteilung des Kantonsbürgerrechts.
+Über den Verzicht auf die kantonalen Wohnsitzvoraussetzungen entscheidet die
+Regierung im Rahmen der Erteilung des Kantonsbürgerrechts.
 
 4
 
@@ -253,7 +255,7 @@ In die Einbürgerung oder die Entlassung aus dem Bürgerrecht werden in der Rege
 die minderjährigen Kinder der Gesuchstellerin oder des Gesuchstellers einbezogen,
 wenn sie mit dieser oder diesem zusammenleben.
 2
-Der Einbezug gilt auch bezüglich minderjähriger Kinder ohne Bündner Bürgerrecht, deren Bündner Elternteil um die Erteilung eines weiteren Gemeindebürger rechts nachsucht.
+Der Einbezug gilt auch bezüglich minderjähriger Kinder ohne Bündner Bürgerrecht, deren Bündner Elternteil um die Erteilung eines weiteren Gemeindebürgerrechts nachsucht.
 3
 Für Minderjährige über 16 Jahre gilt dies nur, wenn sie schriftlich zustimmen.
 4
@@ -338,37 +340,47 @@ Rechts zu beurteilen.
 Änderungstabelle - Nach Beschluss
 Beschluss
 13.06.2017
+17.10.2017
 
 8
 
 Inkrafttreten
 01.01.2018
+01.07.2018
 
 Element
 Erlass
+Art. 3 Abs. 3
 
 Änderung
 Erstfassung
+geändert
 
 AGS Fundstelle
 2017-045
+2018-002
 
 130.100
 
 Änderungstabelle - Nach Artikel
 Element
 Erlass
+Art. 3 Abs. 3
 
 Beschluss
 13.06.2017
+17.10.2017
 
 Inkrafttreten
 01.01.2018
+01.07.2018
 
 Änderung
 Erstfassung
+geändert
 
 AGS Fundstelle
 2017-045
+2018-002
 
 9

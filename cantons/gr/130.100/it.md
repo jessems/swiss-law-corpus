@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "130.100"
 title: "Bürgerrechtsgesetz des Kantons Graubünden"
 lang: "it"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/50566/it"
+version: "2018-07-01"
+source: "https://www.lexfind.ch/tolv/242112/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9553"
 format: "pdf"
 ---
@@ -12,9 +12,9 @@ format: "pdf"
 130.100
 
 Legge sulla cittadinanza del Cantone dei Grigioni (LCCit)
-del 13 giugno 2017 (stato 1 gennaio 2018)
+del 13 giugno 2017 (stato 1 luglio 2018)
 
-Il Gran Consiglio del Cantone dei Grigioni 1),
+Il Gran Consiglio del Cantone dei Grigioni1),
 visto l'art. 31 cpv. 1 della Costituzione cantonale2),
 visto il messaggio del Governo del 21 febbraio 20173),
 decide:
@@ -24,8 +24,7 @@ Art. 1
 Campo d'applicazione
 1
 La presente legge disciplina l'acquisizione e la perdita della cittadinanza cantonale
-e dell'attinenza comunale, per quanto la Confederazione non abbia deciso alcuna
-regolamentazione.
+e dell'attinenza comunale, per quanto la Confederazione non abbia deciso alcuna regolamentazione.
 Art. 2
 Rapporto tra cittadinanza cantonale e attinenza comunale
 1
@@ -33,14 +32,12 @@ L'attinenza comunale e la cittadinanza cantonale sono interdipendenti.
 Art. 3
 Diritto comunale
 1
-Per quanto le legislazioni di Confederazione e Cantone non contengano
-disposizioni, i comuni patriziali sono tenuti a emanare norme sulla concessione,
-l'assicurazione e il rifiuto dell'attinenza comunale.
+Per quanto le legislazioni di Confederazione e Cantone non contengano disposizioni, i comuni patriziali sono tenuti a emanare norme sulla concessione, l'assicurazione
+e il rifiuto dell'attinenza comunale.
 2
-Essi devono in particolare disciplinare le competenze, la procedura e gli
-emolumenti.
+Essi devono in particolare disciplinare le competenze, la procedura e gli emolumenti.
 3
-Si applica per analogia l'articolo 78 capoverso 3 della legge sui comuni 4).
+Si applica per analogia l'articolo 86 capoverso 2 della legge sui comuni4). *
 
 1)
 2)
@@ -67,11 +64,9 @@ Stranieri
 1
 L'acquisizione della cittadinanza cantonale e dell'attinenza comunale presuppone,
 oltre al permesso di domicilio, un domicilio di almeno cinque anni nel comune di
-naturalizzazione, due dei quali immediatamente prima della presentazione della
-domanda.
+naturalizzazione, due dei quali immediatamente prima della presentazione della domanda.
 2
-Se la durata complessiva del domicilio nel comune non supera i dodici anni, i
-comuni patriziali possono richiedere una durata del domicilio ininterrotta che può
+Se la durata complessiva del domicilio nel comune non supera i dodici anni, i comuni patriziali possono richiedere una durata del domicilio ininterrotta che può
 estendersi fino a cinque anni prima della presentazione della domanda.
 3
 Per le persone che vivono da almeno tre anni in unione domestica registrata con un
@@ -102,8 +97,7 @@ c)
 dalla facoltà di esprimersi nella vita quotidiana, oralmente e per iscritto, in una
 lingua cantonale;
 d)
-dalla partecipazione sicura alla vita economica o dall'acquisizione di una
-formazione, nonché da una situazione finanziaria ordinata; e
+dalla partecipazione sicura alla vita economica o dall'acquisizione di una formazione, nonché da una situazione finanziaria ordinata; e
 e)
 dall'incoraggiamento e dal sostegno all'integrazione del coniuge, del partner
 registrato o dei figli minorenni sui quali è esercitata l'autorità parentale.
@@ -116,8 +110,7 @@ Cittadini svizzeri
 1
 I cittadini svizzeri che non hanno precedenti penali gravi e che fanno fronte ai loro
 impegni finanziari possono richiedere la concessione della cittadinanza cantonale e
-dell'attinenza comunale se da almeno due anni sono domiciliati nel comune del
-quale intendono acquisire l'attinenza.
+dell'attinenza comunale se da almeno due anni sono domiciliati nel comune del quale intendono acquisire l'attinenza.
 2
 I comuni patriziali possono prevedere condizioni supplementari, che tuttavia non
 possono essere più severe di quelle vigenti per gli stranieri.
@@ -134,25 +127,19 @@ Art. 9
 Stranieri
 1. Presentazione della domanda
 1
-La domanda di naturalizzazione deve essere presentata all'Ufficio cantonale
-competente, unitamente alla documentazione necessaria.
+La domanda di naturalizzazione deve essere presentata all'Ufficio cantonale competente, unitamente alla documentazione necessaria.
 2
-Dopo l'esame dei termini di domicilio, dei precedenti penali e dell'integrazione
-linguistica, l'Ufficio cantonale competente inoltra la domanda al comune patriziale
+Dopo l'esame dei termini di domicilio, dei precedenti penali e dell'integrazione linguistica, l'Ufficio cantonale competente inoltra la domanda al comune patriziale
 competente.
 Art. 10
 2. Attinenza comunale
 1
-Il comune patriziale effettua le indagini necessarie per la valutazione della
-sussistenza delle condizioni di naturalizzazione entro sei mesi dalla ricezione della
-domanda di naturalizzazione.
+Il comune patriziale effettua le indagini necessarie per la valutazione della sussistenza delle condizioni di naturalizzazione entro sei mesi dalla ricezione della domanda di naturalizzazione.
 2
 Entro altri sei mesi, l'assemblea patriziale decide con decisione a maggioranza in
 merito all'assicurazione o al rifiuto dell'attinenza comunale.
 3
-Richieste contrarie devono essere motivate. La motivazione deve riferirsi alle
-condizioni legali di naturalizzazione per la cui valutazione è competente il comune
-patriziale.
+Richieste contrarie devono essere motivate. La motivazione deve riferirsi alle condizioni legali di naturalizzazione per la cui valutazione è competente il comune patriziale.
 4
 Il comune patriziale può delegare queste competenze alla sovrastanza patriziale o a
 una commissione speciale.
@@ -174,11 +161,9 @@ Art. 12
 Cittadini svizzeri
 1
 La domanda relativa alla concessione della cittadinanza cantonale e dell'attinenza
-comunale deve essere presentata al comune patriziale unitamente alla
-documentazione necessaria.
+comunale deve essere presentata al comune patriziale unitamente alla documentazione necessaria.
 2
-Nel caso di cittadini grigionesi, il comune patriziale decide in modo legalmente
-valido in merito alla concessione o al rifiuto dell'attinenza comunale.
+Nel caso di cittadini grigionesi, il comune patriziale decide in modo legalmente va lido in merito alla concessione o al rifiuto dell'attinenza comunale.
 3
 Per il resto fanno stato per analogia gli articoli 10 e 11.
 Art. 13
@@ -202,8 +187,7 @@ Cittadinanza onoraria con effetti sullo stato civile
 1
 Il comune patriziale può assicurare oppure, in caso di persone già in possesso della
 cittadinanza cantonale, conferire l'attinenza comunale onoraria a persone che si sono
-rese particolarmente benemerite in attività a favore della collettività o del bene
-comune.
+rese particolarmente benemerite in attività a favore della collettività o del bene co mune.
 Art. 16
 2. Rinuncia ai requisiti del domicilio
 1
@@ -217,8 +201,7 @@ Art. 17
 La cittadinanza onoraria ha gli stessi effetti dell'attinenza comunale acquisita nella
 procedura ordinaria.
 2
-Per gli stranieri è fatto salvo il rilascio dell'autorizzazione federale di
-naturalizzazione.
+Per gli stranieri è fatto salvo il rilascio dell'autorizzazione federale di naturalizzazione.
 
 4
 
@@ -248,9 +231,7 @@ ha perso la cittadinanza cantonale e/o l'attinenza comunale per svincolo o per
 legge;
 b)
 ha vissuto durante cinque anni ritenendo in buona fede di essere attinente di
-un comune grigionese e, durante questo periodo, è effettivamente stato
-considerato come attinente del rispettivo comune dalle autorità cantonali o
-comunali; oppure
+un comune grigionese e, durante questo periodo, è effettivamente stato considerato come attinente del rispettivo comune dalle autorità cantonali o comunali; oppure
 c)
 porta il cognome da celibe/nubile di un genitore che per filiazione possiede
 l'attinenza comunale.
@@ -263,9 +244,8 @@ La procedura e la competenza si conformano all'articolo 12.
 Art. 20
 Condizioni
 1
-Chi possiede un'altra cittadinanza cantonale o un'altra attinenza comunale o se
-questa gli è stata assicurata, su richiesta scritta può essere svincolato dalla
-cittadinanza cantonale o dall'attinenza comunale.
+Chi possiede un'altra cittadinanza cantonale o un'altra attinenza comunale o se questa gli è stata assicurata, su richiesta scritta può essere svincolato dalla cittadinanza
+cantonale o dall'attinenza comunale.
 Art. 21
 Competenza
 1
@@ -281,9 +261,8 @@ Art. 22
 Minorenni
 1. Coinvolgimento
 1
-Di norma i figli minorenni del richiedente sono inclusi nella concessione della
-cittadinanza cantonale e dell'attinenza comunale o nello svincolo dalle stesse se
-vivono con il richiedente.
+Di norma i figli minorenni del richiedente sono inclusi nella concessione della cittadinanza cantonale e dell'attinenza comunale o nello svincolo dalle stesse se vivono
+con il richiedente.
 2
 L'inclusione vale anche per i figli minorenni senza cittadinanza grigionese il cui
 genitore grigionese chiede la concessione di un'ulteriore attinenza comunale.
@@ -297,19 +276,14 @@ Art. 23
 1
 Le domande indipendenti di minorenni relative alla concessione della cittadinanza
 cantonale e dell'attinenza comunale o allo svincolo dalle stesse sono possibili non
-prima del compimento del 12° anno d'età e devono essere presentate dal
-rappresentante legale. I minorenni di oltre 16 anni devono esprimere il loro consenso
-scritto.
+prima del compimento del 12° anno d'età e devono essere presentate dal rappresentante legale. I minorenni di oltre 16 anni devono esprimere il loro consenso scritto.
 2
-In sede di esame conforme all'età delle condizioni materiali di cui agli
-articoli da 5 a 7 ci si può basare sulla situazione finanziaria dei genitori.
+In sede di esame conforme all'età delle condizioni materiali di cui agli articoli da 5 a 7 ci si può basare sulla situazione finanziaria dei genitori.
 Art. 24
 Trattamento di dati personali
 1
 Per adempiere i compiti conformemente alla presente legge, le competenti autorità
-cantonali e comunali, nonché gli uffici da essi incaricati, possono trattare dati,
-compresi profili di personalità e dati personali degni di particolare protezione,
-concernenti:
+cantonali e comunali, nonché gli uffici da essi incaricati, possono trattare dati, compresi profili di personalità e dati personali degni di particolare protezione, concernenti:
 a)
 opinioni religiose o visioni del mondo;
 b)
@@ -341,13 +315,11 @@ spese per il loro lavoro e le loro decisioni.
 2
 
 Il Cantone e i comuni patriziali possono riscuotere emolumenti per un importo
-massimo pari a 2000 franchi ciascuno per cittadino straniero e a 1000 franchi
-ciascuno per cittadino svizzero.
+massimo pari a 2000 franchi ciascuno per cittadino straniero e a 1000 franchi ciascuno per cittadino svizzero.
 3
 Il Cantone e i comuni patriziali possono richiedere adeguati anticipi delle spese.
 4
-Per il conferimento della cittadinanza onoraria e la corrispondente concessione
-della cittadinanza cantonale non possono essere riscossi emolumenti.
+Per il conferimento della cittadinanza onoraria e la corrispondente concessione della cittadinanza cantonale non possono essere riscossi emolumenti.
 Art. 26
 Protezione giuridica
 1
@@ -357,8 +329,7 @@ Le decisioni del comune patriziale possono essere impugnate mediante ricorso al
 Tribunale amministrativo.
 3
 Le decisioni dell'Ufficio cantonale o del Dipartimento competente possono essere
-impugnate mediante ricorso amministrativo. Le decisioni del Governo possono
-essere impugnate mediante ricorso al Tribunale amministrativo.
+impugnate mediante ricorso amministrativo. Le decisioni del Governo possono essere impugnate mediante ricorso al Tribunale amministrativo.
 
 5. Disposizioni finali
 Art. 27
@@ -371,16 +342,13 @@ emanarne di nuovi entro un anno dall'entrata in vigore della presente legge e de
 trasmetterli per conoscenza all'Ufficio competente.
 Art. 28
 
-2. Concessione della cittadinanza cantonale e dell'attinenza
-comunale
+2. Concessione della cittadinanza cantonale e dell'attinenza comunale
 1
-Le procedure pendenti al momento dell'entrata in vigore della presente legge
-vengono evase secondo le disposizioni del diritto previgente.
+Le procedure pendenti al momento dell'entrata in vigore della presente legge vengono evase secondo le disposizioni del diritto previgente.
 2
 Le domande di cittadini svizzeri presentate nel primo anno successivo all'entrata in
 vigore della presente legge, ma prima dell'emanazione del regolamento comunale in
-materia di attinenza adeguato o nuovo, devono essere valutate in applicazione del
-diritto previgente.
+materia di attinenza adeguato o nuovo, devono essere valutate in applicazione del diritto previgente.
 
 7
 
@@ -389,37 +357,47 @@ diritto previgente.
 Tabella modifiche - Secondo decisione
 Decisione
 13.06.2017
+17.10.2017
 
 8
 
 Entrata in vigore
 01.01.2018
+01.07.2018
 
 Elemento
 atto normativo
+Art. 3 cpv. 3
 
 Cambiamento
 prima versione
+modifica
 
 Rimando AGS
 2017-045
+2018-002
 
 130.100
 
 Tabella modifiche - Secondo articolo
 Elemento
 atto normativo
+Art. 3 cpv. 3
 
 Decisione
 13.06.2017
+17.10.2017
 
 Entrata in vigore
 01.01.2018
+01.07.2018
 
 Cambiamento
 prima versione
+modifica
 
 Rimando AGS
 2017-045
+2018-002
 
 9
