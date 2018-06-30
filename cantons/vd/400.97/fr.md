@@ -3,14 +3,14 @@ jurisdiction: "VD"
 number: "400.97"
 title: "CONVENTION sur la création et l'exploitation du Gymnase intercantonal de la Broye"
 lang: "fr"
-version: "2003-06-01"
-source: "https://www.lexfind.ch/tolv/210389/fr"
+version: "2018-07-01"
+source: "https://www.lexfind.ch/tolv/233158/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20084"
 format: "pdf"
 ---
 
-Entrée en vigueur dès le 01.06.2003 (Actuelle)
-Document généré le : 11.11.2021
+Entrée en vigueur dès le 01.07.2018 jusqu'au 31.12.2023 (Actuelle)
+Document généré le : 29.12.2023
 
 CONVENTION
 400.97
@@ -69,14 +69,14 @@ Site
 
 Art. 5
 
-Aire de recrutement
+Aire de recrutement 1
 
 1 L'aire de recrutement s'étend :
 
 a.
 
-pour le Canton de Fribourg : aux communes du district de la Broye, aux communes de Bas-Vully,
-Haut-Vully et Villarepos (district du Lac), Châtonnaye, Middes et Torny-le-Grand (district de la Glâne) ;
+pour le canton de Fribourg : aux communes du district de la Broye, à la commune de Villarepos
+(district du Lac) ainsi qu'à la commune de Châtonnaye (district de la Glâne) ;
 
 b.
 
@@ -127,10 +127,15 @@ initiaux nécessaires.
 
 canton en désigne quatre, selon sa propre procédure interne.
 
+1
+
+Modifié par la convention du 23.05.2018 entrée en vigueur le 01.07.2018
+
+2
+
 3 Les Conseils d'Etat fixent, par un règlement commun, les compétences de la commission de
 
 construction, notamment en matière d'adjudication. Pour le surplus, elle s'organise elle-même.
-2
 
 Art. 9
 
