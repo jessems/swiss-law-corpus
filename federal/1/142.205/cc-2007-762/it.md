@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/762"
 title: "Ordinanza del 24 ottobre 2007 sull'integrazione degli stranieri (OIntS)"
 short: "OIntS"
 lang: "it"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/762/20180101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-762-20180101-it-pdf-a.pdf"
+version: "2018-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/762/20180701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-762-20180701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sull’integrazione degli stranieri
 142.205
 
 (OIntS)
-del 24 ottobre 2007 (Stato 1° gennaio 2018)
+del 24 ottobre 2007 (Stato 1° luglio 2018)
 
 Il Consiglio federale svizzero,
 visti gli articoli 55 capoverso 3, 58 capoverso 5 e 87 capoverso 1 lettera a della
@@ -52,7 +52,9 @@ Art. 2
 Principi e obiettivi
 (art. 4 e 53 LStr)
 
-1 L’obiettivo dell’integrazione è di garantire agli stranieri pari opportunità di partecipazione alla società svizzera.
+1 L’obiettivo dell’integrazione è di garantire agli stranieri pari opportunità di parte-
+
+cipazione alla società svizzera.
 2 L’integrazione è un compito trasversale svolto dalle autorità federali, cantonali e
 
 comunali assieme alle organizzazioni non governative, comprese le parti sociali e le
@@ -124,11 +126,9 @@ Accordo d’integrazione
 
 soggiorno di breve durata, le autorità competenti possono stipulare con gli stranieri
 un accordo d’integrazione.
-
 2 In seguito alla valutazione del singolo caso, l’accordo d’integrazione stabilisce gli
 
 obiettivi, le misure concordate e le possibili conseguenze in caso di inadempimento.
-
 3 L’obiettivo dell’accordo d’integrazione è in particolare di promuovere l’apprendi-
 
 mento della lingua nazionale parlata nel luogo di residenza, nonché l’acquisizione di
@@ -164,6 +164,7 @@ Obbligo di partecipare a misure d’integrazione
 
 rifugiati e le persone ammesse provvisoriamente che beneficiano dell’aiuto
 sociale possono essere obbligati a partecipare a misure d’integrazione quali i programmi di formazione e d’occupazione.
+
 2 Se non adempiono tale obbligo senza che vi siano motivi validi, le prestazioni di
 
 aiuto sociale possono essere ridotte in virtù del diritto cantonale o dell’articolo 83
@@ -201,7 +202,6 @@ conoscenze agli stranieri cui offrono consulenza.
 sono adempiute, il permesso può essere rilasciato eccezionalmente se la persona in
 questione s’impegna, nel quadro di un accordo d’integrazione secondo l’articolo 5,
 ad adempierle entro la data della proroga del permesso.
-
 3 Il permesso è negato o non è prorogato se sussiste un motivo di revoca ai sensi
 
 dell’articolo 62 LStr in combinato disposto con l’articolo 80 dell’ordinanza del
@@ -227,10 +227,9 @@ Coordinamento e scambio d’informazioni
 
 autorità federali competenti coinvolgono la SEM nella pianificazione di misure
 rilevanti per l’integrazione.
-
 2 La SEM e i Cantoni coinvolgono in modo adeguato i Comuni nello scambio
-d’informazioni e di esperienze.
 
+d’informazioni e di esperienze.
 Art. 9
 
 Interlocutori cantonali per le questioni inerenti all’integrazione e
@@ -241,7 +240,6 @@ coordinamento intracantonale
 
 all’integrazione si sostengono reciprocamente nell’adempimento dei loro compiti. Si
 scambiano regolarmente opinioni ed esperienze.
-
 2 I servizi che fungono da interlocutori cantonali per le questioni inerenti all’inte-
 
 grazione informano la SEM circa:
@@ -272,15 +270,12 @@ Informazione
 
 giuridico e sulle conseguenze in caso di inosservanza, sulle norme e regole fondamentali per partecipare con pari opportunità alla vita sociale, economica e culturale,
 nonché sull’importanza delle conoscenze linguistiche, della formazione e del lavoro.
-
 2 Informano il pubblico sulla politica in materia di migrazione, sulla situazione
 
 particolare degli stranieri e sugli obiettivi dell’integrazione.
-
 3 Le autorità competenti informano gli stranieri sulle offerte esistenti volte a pro-
 
 muovere l’integrazione, compreso l’orientamento professionale e nella carriera.
-
 4 Le autorità competenti segnalano le offerte di corsi pertinenti agli stranieri che nel
 
 quadro di un accordo d’integrazione hanno l’obbligo di frequentare un corso di
@@ -290,24 +285,55 @@ lingua o d’integrazione.
 
 Integrazione degli stranieri. O
 
+Art. 10a6
+
 142.205
 
+Notifica di rifugiati riconosciuti e persone ammesse
+provvisoriamente in cerca di un impiego
+(art. 53 cpv. 6 LStr)
+
+1 I Cantoni disciplinano la procedura per la notifica al servizio pubblico di colloca-
+
+mento dei rifugiati riconosciuti e delle persone ammesse provvisoriamente in cerca
+di un impiego.
+2 L’obbligo di notifica si applica alle persone di cui è stata accertata la concorrenzia-
+
+lità sul mercato del lavoro.
+3 Ogni anno i Cantoni rendono conto delle loro notifiche alla SEM. Il loro rapporto
+
+verte:
+a.
+
+sulle competenze e le modalità relative all’accertamento della concorrenzialità sul mercato del lavoro;
+
+b.
+
+sul numero di notifiche e di collocamenti.
+
 Capitolo 4: Contributi finanziari per promuovere l’integrazione
-Sezione 1: Disposizioni generali6
-Art. 117
+Sezione 1: Disposizioni generali7
+Art. 118
 
 Concessione dei contributi
 
 Nel quadro dei crediti stanziati, la SEM concede contributi finanziari secondo
 l’articolo 55 capoversi 2 e 3 LStr. Gli importi dei contributi finanziari sono retti
 dagli articoli 17b e 18.
-Art. 128
+Art. 129
 Art. 13
 
 Settori da promuovere
-(art. 55 cpv. 3 e 5 LStr) 9
+
+(art. 55 cpv. 3 e 5 LStr) 10
 
 1 I contributi finanziari possono essere concessi in particolare per:
+
+6
+7
+8
+9
+10
 
 a.
 
@@ -322,55 +348,45 @@ c.
 
 garantire agli stranieri l’accesso con pari opportunità alle strutture ordinarie,
 in particolare alla scuola, alla formazione professionale, al mercato del lavoro e alle strutture sanitarie;
+Introdotto dal n. I dell’O dell’8 dic. 2017, in vigore dal 1° lug. 2018 (RU 2018 745).
+Nuovo testo giusta il n. I dell’O del 13 dic. 2013, in vigore dal 1° gen. 2014
+(RU 2013 5351).
+Nuovo testo giusta il n. I dell’O del 13 dic. 2013, in vigore dal 1° gen. 2014
+(RU 2013 5351).
+Abrogato dal n. I dell’O del 13 dic. 2013, con effetto dal 1° gen. 2014 (RU 2013 5351).
+Nuovo testo giusta il n. I dell’O del 13 dic. 2013, in vigore dal 1° gen. 2014
+(RU 2013 5351).
 
+5
+
+142.205
 d.
+
+Migrazione
 
 sostenere progetti modello che servono segnatamente a promuovere le innovazioni di interesse nazionale e che garantiscono lo scambio di esperienze
 tra i servizi competenti per le questioni inerenti all’integrazione, nonché terzi.
 
 2 Il Dipartimento federale di giustizia e polizia (Dipartimento) può definire altri
-settori da promuovere.
 
-Art. 1410
+settori da promuovere.
+Art. 1411
 Art. 15
 
 Presentazione ed esame delle domande
 
 1 Le domande per i contributi finanziari (art. 11) sono presentate di regola alla SEM.
-2 e 3 ... 11
+2 e 3 ... 12
 4 La SEM emana istruzioni concernenti le modalità della procedura di domanda.
 
-6
-7
-8
-9
-10
-11
-
-Nuovo testo giusta il n. I dell’O del 13 dic. 2013, in vigore dal 1° gen. 2014
-(RU 2013 5351).
-Nuovo testo giusta il n. I dell’O del 13 dic. 2013, in vigore dal 1° gen. 2014
-(RU 2013 5351).
-Abrogato dal n. I dell’O del 13 dic. 2013, con effetto dal 1° gen. 2014 (RU 2013 5351).
-Nuovo testo giusta il n. I dell’O del 13 dic. 2013, in vigore dal 1° gen. 2014
-(RU 2013 5351).
-Abrogato dal n. I dell’O del 13 dic. 2013, con effetto dal 1° gen. 2014 (RU 2013 5351).
-Abrogati dal n. I dell’O del 13 dic. 2013, con effetto dal 1° gen. 2014 (RU 2013 5351).
-
-5
-
-142.205
-
-Migrazione
-
-Art. 1612
+Art. 1613
 Art. 17
 
 Decisione e modalità del versamento
 
 La SEM decide della concessione di contributi finanziari nei limiti dei crediti stanziati; emana istruzioni concernenti le modalità del versamento.
 
-Sezione 1a:13 Programmi cantonali d’integrazione
+Sezione 1a:14 Programmi cantonali d’integrazione
 Art. 17a
 
 Programmi cantonali d’integrazione
@@ -379,24 +395,38 @@ Programmi cantonali d’integrazione
 1 Gli obiettivi strategici della promozione dell’integrazione convenuti da Confedera-
 
 zione e Cantoni sono realizzati grazie a programmi cantonali d’integrazione.
-
 2 La SEM concede i contributi finanziari per l’attuazione dei programmi cantonali
 
 d’integrazione sulla base di un accordo di programma secondo l’articolo 20a della
-legge del 5 ottobre 199014 sui sussidi. In via eccezionale, i contributi finanziari
+legge del 5 ottobre 199015 sui sussidi. In via eccezionale, i contributi finanziari
 possono essere concessi anche sulla base di convenzioni o mediante decisione.
 3 L’accordo di programma fissa in particolare la prestazione della Confederazione,
 
 gli obiettivi strategici del programma e gli indicatori per misurare il raggiungimento
 degli obiettivi. È rinnovato al più tardi dopo quattro anni.
-4 I Comuni vanno coinvolti adeguatamente nell’elaborazione dei programmi canto-
+4 I Comuni vanno coinvolti adeguatamente nell’elaborazione dei programmi cantonali d’integrazione.
 
-nali d’integrazione.
+11
+12
+13
+14
+15
+
+6
+
+Abrogato dal n. I dell’O del 13 dic. 2013, con effetto dal 1° gen. 2014 (RU 2013 5351).
+Abrogati dal n. I dell’O del 13 dic. 2013, con effetto dal 1° gen. 2014 (RU 2013 5351).
+Abrogato dal n. I dell’O del 13 dic. 2013, con effetto dal 1° gen. 2014 (RU 2013 5351).
+Introdotta dal n. I dell’O del 13 dic. 2013, in vigore dal 1° gen. 2014 (RU 2013 5351).
+RS 616.1
+
+Integrazione degli stranieri. O
+
+142.205
 
 5 I Cantoni decidono nel quadro dei loro programmi d’integrazione circa la conces-
 
 sione di contributi finanziari a singoli progetti.
-
 6 La SEM collabora strettamente con i Cantoni all’attuazione del programma.
 
 Art. 17b
@@ -411,33 +441,16 @@ d’integrazione.
 
 l’articolo 55 capoverso 3 LStr corrispondono almeno all’importo del contributo
 federale.
-
 3 Il contributo federale ai programmi cantonali d’integrazione secondo l’articolo 55
 
 capoverso 2 LStr è retto dall’articolo 18.
-
-12
-13
-14
-
-6
-
-Abrogato dal n. I dell’O del 13 dic. 2013, con effetto dal 1° gen. 2014 (RU 2013 5351).
-Introdotta dal n. I dell’O del 13 dic. 2013, in vigore dal 1° gen. 2014 (RU 2013 5351).
-RS 616.1
-
-Integrazione degli stranieri. O
-
 Art. 17c
-
-142.205
 
 Spese sussidiabili
 
 1 I contributi finanziari ai programmi cantonali d’integrazione sono concessi per la
 
 realizzazione nei Cantoni di misure di promozione specifica dell’integrazione esulanti dall’offerta delle strutture ordinarie.
-
 2 Possono essere concessi eccezionalmente, quale finanziamento iniziale nell’ambito
 
 dei programmi cantonali d’integrazione, anche contributi a misure rientranti
@@ -453,34 +466,16 @@ Rapporto e controllo
 1 I Cantoni riferiscono annualmente alla SEM in merito all’utilizzo dei contributi
 
 finanziari.
-
 2 I rapporti riferiscono segnatamente in merito ai progressi nel raggiungimento degli
 
 obiettivi strategici dei programmi cantonali d’integrazione, sulla base degli indicatori convenuti o delle prestazioni fornite.
-3 La vigilanza finanziaria è retta dalle disposizioni della legge del 5 ottobre 199015
+3 La vigilanza finanziaria è retta dalle disposizioni della legge del 5 ottobre 199016
 
 sui sussidi.
 
-Sezione 1b:16 Programmi e progetti d’importanza nazionale
-Art. 17e
-
-Programmi e progetti
-
-1 La SEM concede contributi finanziari a programmi e progetti o indagini scientifi-
-
-che d’importanza nazionale.
-
-2 La SEM può delegare a terzi l’esecuzione e il coordinamento delle attività di
-
-progetto di cui al capoverso 1.
-
-3 Sulla base di una convenzione con la SEM, la Commissione può svolgere e coordinare programmi e progetti o indagini scientifiche d’importanza nazionale.
-
-15
 16
 
 RS 616.1
-Introdotta dal n. I dell’O del 13 dic. 2013, in vigore dal 1° gen. 2014 (RU 2013 5351).
 
 7
 
@@ -488,7 +483,22 @@ Introdotta dal n. I dell’O del 13 dic. 2013, in vigore dal 1° gen. 2014 (RU 2
 
 Migrazione
 
-Sezione 2:17
+Sezione 1b:17 Programmi e progetti d’importanza nazionale
+Art. 17e
+
+Programmi e progetti
+
+1 La SEM concede contributi finanziari a programmi e progetti o indagini scientifi-
+
+che d’importanza nazionale.
+2 La SEM può delegare a terzi l’esecuzione e il coordinamento delle attività di
+
+progetto di cui al capoverso 1.
+3 Sulla base di una convenzione con la SEM, la Commissione può svolgere e coor-
+
+dinare programmi e progetti o indagini scientifiche d’importanza nazionale.
+
+Sezione 2:18
 Contributi finanziari per l’integrazione di persone ammesse
 provvisoriamente, di rifugiati riconosciuti e di persone bisognose di
 protezione titolari di un permesso di dimora
@@ -503,29 +513,18 @@ per ogni persona ammessa provvisoriamente, per ogni rifugiato riconosciuto e per
 ogni persona bisognosa di protezione titolare di un permesso di dimora. Tale somma
 è vincolata allo scopo previsto e commisurata ai bisogni e serve segnatamente a
 promuovere l’integrazione professionale e l’apprendimento di una lingua nazionale.
-
 2 La somma forfettaria di cui al capoverso 1 si basa sull’indice nazionale dei prezzi
 
 al consumo al 31 ottobre 2007. Alla fine di ogni anno la SEM adatta a tale indice la
 somma per l’anno civile seguente.
 3 La SEM può concedere la somma forfettaria di cui al capoverso 1 sulla base di un
-
 accordo di programma a favore dei programmi cantonali d’integrazione. La Confederazione versa ai Cantoni due volte l’anno la somma forfettaria in funzione del
 numero di decisioni effettive concernenti le persone di cui al capoverso 1; il suo
-importo è definito fondandosi sulle cifre della banca dati finanziamento asilo (Finasi) con data di riferimento al 1° giugno e al 1° dicembre.18
-4 ... 19
+importo è definito fondandosi sulle cifre della banca dati finanziamento asilo (Finasi) con data di riferimento al 1° giugno e al 1° dicembre.19
+4 ... 20
 5 Qualora non sia convenuto alcun programma d’integrazione, la SEM versa la
 
 somma forfettaria di cui al capoverso 1 ai servizi cantonali che fungono da interlocutori per le questioni inerenti all’integrazione (art. 9). Essi vegliano a che le misure di
-promozione siano coordinate con i progetti e i programmi di cui agli articoli 17a e
-17e.
-6 I Cantoni possono impiegare la somma forfettaria a favore dell’integrazione anche
-
-per far beneficiare le persone ammesse provvisoriamente, i rifugiati riconosciuti e le
-persone bisognose di protezione titolari di un permesso di dimora delle misure
-integrative in atto nelle strutture ordinarie dell’aiuto sociale cantonale e considerate
-alla stregua di prestazioni assistenziali secondo l’articolo 3 della legge federale del
-24 giugno 197720 sull’assistenza.
 
 17
 18
@@ -534,18 +533,27 @@ alla stregua di prestazioni assistenziali secondo l’articolo 3 della legge fed
 
 8
 
+Introdotta dal n. I dell’O del 13 dic. 2013, in vigore dal 1° gen. 2014 (RU 2013 5351).
 Nuovo testo giusta il n. I dell’O del 13 dic. 2013, in vigore dal 1° gen. 2014
 (RU 2013 5351).
 Nuovo testo giusta il n. I dell’O del 15 nov. 2017, in vigore dal 1° gen. 2018
 (RU 2017 6543).
 Abrogato dal n. I dell’O del 15 nov. 2017, con effetto dal 1° gen. 2018 (RU 2017 6543).
-RS 851.1
 
 Integrazione degli stranieri. O
 
-Art. 1921
-
 142.205
+
+promozione siano coordinate con i progetti e i programmi di cui agli articoli 17a e
+17e.
+6 I Cantoni possono impiegare la somma forfettaria a favore dell’integrazione anche
+
+per far beneficiare le persone ammesse provvisoriamente, i rifugiati riconosciuti e le
+persone bisognose di protezione titolari di un permesso di dimora delle misure
+integrative in atto nelle strutture ordinarie dell’aiuto sociale cantonale e considerate
+alla stregua di prestazioni assistenziali secondo l’articolo 3 della legge federale del
+24 giugno 197721 sull’assistenza.
+Art. 1922
 
 Rimborso di contributi finanziari della Confederazione
 
@@ -570,7 +578,6 @@ il Cantone non dimostra di essere esente da colpa.
 supplementare convenuto e non è in grado di dimostrare di essere esente da colpa, il
 Cantone rimborsa alla Confederazione i contributi di cui all’articolo 55 capoversi 2 e
 3 LStr.
-
 3 Se ha raggiunto gli obiettivi convenuti e rimangono dei contributi, il Cantone li
 
 impiega per lo scopo previsto entro due anni dalla conclusione del programma
@@ -587,7 +594,19 @@ Campo d’attività
 in Svizzera, compresi i richiedenti l’asilo, i rifugiati riconosciuti e le persone ammesse provvisoriamente.
 2 Essa coordina le proprie attività con quelle di altre Commissioni federali.
 
+21
+22
+
+RS 851.1
+Nuovo testo giusta il n. I dell’O del 15 nov. 2017, in vigore dal 1° gen. 2018
+(RU 2017 6543).
+
+9
+
+142.205
 Art. 21
+
+Migrazione
 
 Informazione
 
@@ -598,18 +617,7 @@ Parere e raccomandazioni
 
 Il Consiglio federale e i dipartimenti possono chiedere il parere e le raccomandazioni della Commissione su questioni inerenti alla migrazione. Essi decidono della loro
 pubblicazione.
-
-21
-
-Nuovo testo giusta il n. I dell’O del 15 nov. 2017, in vigore dal 1° gen. 2018
-(RU 2017 6543).
-
-9
-
-142.205
 Art. 23
-
-Migrazione
 
 Mediazione
 
@@ -633,7 +641,6 @@ Organizzazione
 1 La Commissione è composta di 30 membri nominati dal Consiglio federale, tenen-
 
 do conto di un numero adeguato di membri di cittadinanza straniera.
-
 2 La presidenza è composta di un presidente e due vicepresidenti.
 3 La Commissione è aggregata amministrativamente alla SEM.
 4 Per il rimanente, la Commissione si organizza autonomamente.
@@ -646,12 +653,18 @@ Relazione con la SEM
 1 La SEM partecipa alle sedute della Commissione con voto consultivo.
 2 Esso mette a disposizione della Commissione una segreteria indipendente.
 
+10
+
+Integrazione degli stranieri. O
+
+142.205
+
 Capitolo 6: Disposizioni finali
 Art. 28
 
 Diritto previgente: abrogazione
 
-L’ordinanza del 13 settembre 200022 sull’integrazione degli stranieri è abrogata.
+L’ordinanza del 13 settembre 200023 sull’integrazione degli stranieri è abrogata.
 Art. 29
 
 Disposizione transitoria
@@ -665,8 +678,14 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2008.
 
-22
-
-10
+23
 
 [RU 2000 2281, 2005 4769]
+
+11
+
+142.205
+
+12
+
+Migrazione
