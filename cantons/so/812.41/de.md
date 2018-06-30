@@ -1,154 +1,203 @@
 ---
 jurisdiction: "SO"
 number: "812.41"
-title: "Luftreinhalte-Verordnung des Kantons Solothurn"
+title: "Luftreinhalte-Verordnung"
 lang: "de"
-version: "2008-09-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/812.41/versions/3574/show_as_json"
+version: "2018-07-01"
+source: "https://www.lexfind.ch/tolv/75220/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14956"
-format: "lexwork"
+format: "pdf"
 ---
 
 812.41
-
-Luftreinhalte-Verordnung des Kantons Solothurn
-
-(LRV-SO)
-
-Vom 18.11.1986 (Stand 01.09.2008)
+Luftreinhalte-Verordnung (LRV-SO)
+Vom 23. Januar 2018 (Stand 1. Juli 2018)
 
 Der Regierungsrat des Kantons Solothurn
-
-gestützt auf Artikel 36 des Bundesgesetzes über den Umweltschutz (USG) vom 7. Oktober 1983[^1] und Artikel 35 der Luftreinhalte-Verordnung (LRV) des Bundesrates von 16. Dezember 1985[^2]
-
+gestützt auf Artikel 36 des Bundesgesetzes über den Umweltschutz (USG)
+vom 7. Oktober 19831), Artikel 35 der Luftreinhalte-Verordnung (LRV) des
+Bundesrates vom 16. Dezember 19852) und auf § 2 Absatz 1 und § 4 Absatz
+1 des Einführungsgesetzes zum Vollzug der eidgenössischen Umweltschutzgesetzgebung und weiterer Erlasse (EG USG) vom 27. Juni 20173)
 beschliesst:
 
-# 1. Allgemeine Bestimmungen
+1. Allgemeine Bestimmungen
+§ 1
+Zweck
+1
+Diese Verordnung regelt den Vollzug der LRV4) im Kanton Solothurn.
+§ 2
+Verfahren und Rechtspflege
+Das Verfahren richtet sich nach dem Gesetz über den Rechtsschutz in
+Verwaltungssachen (Verwaltungsrechtspflege-Gesetz) vom 15. November
+19705) und dem Gesetz über die Gerichtsorganisation vom 13. März 19776).
+2
+Im Baubewilligungsverfahren unterbreiten die Baubehörden die Akten
+dem Amt für Umwelt, sofern Belange der Luftreinhaltung betroffen sind.
+1
 
-###### § 1 Zweck
+2. Vollzug
+§ 3
+Allgemein
+Das Departement vollzieht die LRV7) soweit nicht eine andere Behörde als
+zuständig bezeichnet ist.
+2
+Die Einsprachen im Baubewilligungsverfahren entscheidet das Departement.
+1
 
-<sup>1</sup> Diese Verordnung regelt den Vollzug der Luftreinhalte-Verordnung (LRV) des Bundesrates vom 16. Dezember 1985 im Kanton Solothurn.
+1)
+2)
+3)
+4)
+5)
+6)
+7)
 
-###### § 2 Verfahren und Rechtspflege
+SR 814.01.
+SR 814.318.142.1.
+BGS 812.1.
+SR 814.318.142.1.
+BGS 124.11.
+BGS 125.12.
+SR 814.318.142.1.
 
-<sup>1</sup> Das Verfahren richtet sich nach dem Gesetz über den Rechtsschutz in Verwaltungssachen vom 15. November 1970[^3] (Verwaltungsrechtspflege-Gesetz) und dem Gesetz über die Gerichtsorganisation vom 13. März 1977[^4].
+GS 2018, 2
 
-<sup>2</sup> Im Baubewilligungsverfahren unterbreiten die Baubehörden nach durchgeführtem Einspracheverfahren die Akten dem Amt für Umwelt[^5], sofern Belange der Luftreinhaltung betroffen sind.
+1
 
-# 2. Emissionen
+812.41
+§ 4
 
-###### § 3\* Emissionsbegrenzung bei neuen stationären Anlagen
+Temporäre Massnahmen bei ausserordentlich hoher Luftbelastung
+1
+Zuständige Behörde für den Erlass kurzfristiger Massnahmen aufgrund
+interkantonaler Notfallkonzepte im Sinne von Artikel 11 Absatz 3 USG1) ist
+der Regierungsrat.
+§ 5
+Mindesthöhe von Kaminen und Abluftkanälen
+Kamine und Abluftkanäle, welche den Kamin-Empfehlungen des Bundes
+„Mindesthöhe von Kaminen über Dach“ entsprechen, bewilligt die Baubehörde. Im Zweifelsfall sind die Baugesuche dem Amt für Umwelt vorzulegen. Über Einsprachen entscheidet das Departement.
+2
+Zuständig für die Erteilung von Erleichterungen oder weitergehende Anforderungen an die Mindesthöhe von Kaminen und Abluftkanälen gemäss
+den Empfehlungen des Bundes ist das Departement.
+1
 
-<sup>1</sup> Zuständige Behörde für den Erlass von Verfügungen nach den Artikeln 3-6 LRV ist das Departement.
+§ 6
 
-###### § 4\* Emissionsbegrenzung bei bestehenden stationären Anlagen
+Verbrennen von Wald-, Feld- und Gartenabfällen ausserhalb von
+Anlagen
+1
+Die Bewilligung für das Verbrennen von Waldabfällen gemäss Artikel 26b
+Absatz 2 und 3 LRV2) erteilt das Amt für Wald, Jagd und Fischerei.
+2
+Die Bewilligung für das Verbrennen von Feld- und Gartenabfällen gemäss
+Artikel 26b Absatz 2 und 3 LRV3) erteilen die zuständigen Gemeindebehörden.
+§ 7
+Massnahmen gegen übermässige Immissionen
+1
+Für Massnahmenpläne nach Artikeln 31 bis 33 LRV4) und Antragstellung
+nach Artikel 34 LRV5) ist der Regierungsrat zuständig.
+2
+Verfügungen gestützt auf die vom Regierungsrat beschlossenen Massnahmenpläne erlässt das Departement.
 
-<sup>1</sup> Zuständige Behörde für den Erlass von Verfügungen nach den Artikeln 7-11 LRV ist das Departement.
+3. Kleine Feuerungsanlagen
+§ 8
+Definition
+Als kleine Feuerungsanlagen gelten Holzfeuerungen mit einer Feuerungswärmeleistung von bis zu 70 kW sowie Öl- und Gasfeuerungen mit
+einer Feuerungswärmeleistung von bis zu 1 MW.
 
-###### § 4<sup>bis</sup>\* Temporäre Massnahmen bei ausserordentlich hoher Luftbelastung
+1
 
-<sup>1</sup> Zuständige Behörde für den Erlass kurzfristiger Massnahmen aufgrund interkantonaler Notfallkonzepte im Sinne von Artikel 11 Absatz 3 USG ist der Regierungsrat.
+§ 9
+Kontrollheft
+Es ist ein Kontrollheft zu führen, in dem sämtliche Reinigungs- und Revisionsarbeiten, Messergebnisse und Kontrollen eingetragen werden.
+2
+Das Kontrollheft ist in der Nähe der Anlage aufzubewahren.
+1
 
-###### § 5\* Kontrolle von stationären Anlagen
+1)
+2)
+3)
+4)
+5)
 
-<sup>1</sup> Zuständige Behörde für den Erlass von Verfügungen nach den Artikeln 12-16 LRV ist das Departement.
+2
 
-###### § 5<sup>bis</sup>\* Kontrolle der kleinen Feuerungsanlagen
+SR 814.01.
+SR 814.318.142.1.
+SR 814.318.142.1.
+SR 814.318.142.1.
+SR 814.318.142.1.
 
-<sup>1</sup> Zuständig für die Kontrolle und Messung der kleinen Feuerungsanlagen ist die Gemeinde. Ausgenommen sind die messpflichtigen Feuerungen mit Restholz.
+812.41
+§ 10
+Messungen und andere Kontrollen
+1
+Die Messung und Beurteilung der Emissionen erfolgen gemäss LRV1).
+2
+Für die Messungen sind Messgeräte zu verwenden, die vom Eidgenössischen Institut für Metrologie (METAS) zugelassen sind.
+3
+Messungen sind gemäss den Messempfehlungen des Bundesamtes für
+Umwelt (BAFU) durchzuführen.
+4
+Die Übermittlung der Daten neuer Anlagen und der Mess- sowie Kontrollergebnisse der Anlagen an das Amt für Umwelt erfolgt innert 30 Tagen
+über eine elektronische Webplattform.
+5
+Das Departement erhebt für seine Beratungen und Dienstleistungen von
+den Fachpersonen pro Kontrolle Gebühren gemäss kantonalem Gebührentarif (GT) vom 8. März 20162).
+§ 11
+Kontrollfristen
+Der Inhaber oder die Inhaberin der Anlage lässt die Messung oder Kontrolle nach Artikel 13 Absatz 2 und 3 LRV3) durchführen.
+2
+Das Amt für Umwelt erlässt Richtlinien über die Voraussetzungen für
+grössere Kontrollabstände.
+1
 
-<sup>2</sup> Als kleine Feuerungsanlagen gelten Holzfeuerungen mit einer Feuerungswärmeleistung von bis zu 70 kW und alle übrigen Einzelfeuerungsanlagen mit einer Feuerungswärmeleistung von bis zu 1 MW.
+§ 12
+Neue Anlagen
+1
+Nach Inbetriebnahme einer neuen Anlage hat die Installationsfirma den
+Inbetriebnahmerapport und den Konformitätsnachweis innert 30 Tagen
+dem Amt für Umwelt zuzustellen.
+2
+Der Inbetriebnahmerapport gilt als Abnahmekontrolle, sofern daraus
+ersichtlich ist, dass die lufthygienischen Vorschriften (Messung) eingehalten sind.
+§ 13
+Fachperson
+Messungen und Kontrollen gelten nur dann als nach den Vorschriften der
+LRV4) ausgeführt, wenn das durch die ausführende Firma eingesetzte Personal die vom BAFU vorgesehenen Ausbildungsmodule erfolgreich mit
+Zertifikat abgeschlossen hat und auf der im Internet publizierten Liste aufgeführt ist.
+2
+Die Ausbildungsnachweise sind dem Amt für Umwelt zuzustellen.
+3
+Das Amt für Umwelt führt eine im Internet publizierte Liste, in der die
+zugelassenen Fachpersonen aufgeführt sind. Fachpersonen, die sich nicht
+an die Vorschriften halten, kann das Amt für Umwelt von der Liste streichen.
+1
 
-###### § 6 Emissionen von Fahrzeugen und Verkehrsanlagen
+§ 14
+Übergangsbestimmungen
+Die Gemeinden haben dem Amt für Umwelt alle vorhandenen Daten
+betreffend kleine Feuerungsanlagen zu übermitteln.
+2
+Gemeinden, die nach altem Recht die Feuerungsanlagen mit Personal der
+Gemeinde kontrolliert haben, können bis maximal drei Jahre ab Inkrafttreten dieser Verordnung die Kontrolle nach altem Recht mit Personal der
+Gemeinde durchführen.
+1
 
-<sup>1</sup> Zuständige Behörde für den Erlass von vorsorglichen Emissionsbegrenzungen bei Verkehrsanlagen und gegen übermässige Immissionen aus dem Verkehr nach Artikeln 17 und 19 der LRV ist der Regierungsrat.
+1)
+2)
+3)
+4)
 
-###### § 7\* Typenprüfung für Feuerungsanlagen
+SR 814.318.142.1.
+BGS 615.11.
+SR 814.318.142.1.
+SR 814.318.142.1.
 
-<sup>1</sup> Die Baupolizeibehörden haben vor Erteilung einer Baubewilligung zu prüfen, ob die vorgesehenen Feuerungsanlagen im Sinne von Artikel 20 LRV typengeprüft sind. Im Zweifelsfalle sind die Baugesuche dem Amt für Umwelt vorzulegen.
+3
 
-###### § 7<sup>bis</sup>\* Mindesthöhe von Kaminen und Abluftkanälen
+812.41
+RRB Nr. 2018/92 vom 23. Januar 2018.
+Veto Nr. 411, Ablauf der Einspruchsfrist: 26. März 2018.
 
-<sup>1</sup> Zuständig für die Erteilung von Erleichterungen oder weitergehende Anforderungen an die Mindesthöhe von Kaminen und Abluftkanälen gemäss den Empfehlungen des Bundes ist die Baubewilligungsbehörde. Im Zweifelsfall sind die Baugesuche dem Amt für Umwelt vorzulegen.
-
-###### § 7<sup>ter</sup>\* Verbrennen von Wald, Feld- und Gartenabfällen ausserhalb von Anlagen
-
-<sup>1</sup> Die Bewilligung für das Verbrennen von Waldabfällen gemäss Artikel 26b Absatz 2 und 3 LRV erteilt das Amt für Wald, Jagd und Fischerei.
-
-<sup>2</sup> Die Bewilligung für das Verbrennen von nicht ausreichend trockenen Feld- und Gartenabfällen gemäss Artikel 26b Absatz 2 und 3 LRV erteilen die zuständigen Gemeindebehörden.
-
-###### § 8\* …
-
-# 3. Immissionen
-
-###### § 9 Ermittlung und Beurteilung
-
-<sup>1</sup> Zuständige Behörde für den Vollzug der Artikel 27 bis 30 sowie 31 Absatz 4 LRV ist das Amt für Umwelt.
-
-###### § 10 Massnahmen gegen übermässige Immissionen
-
-<sup>1</sup> Für Massnahmenpläne nach Artikeln 31 bis 33 LRV und Antragstellung nach Artikel 34 LRV ist der Regierungsrat zuständig.
-
-<sup>2</sup> Verfügungen gestützt auf die vom Regierungsrat beschlossenen Massnahmenpläne erlässt das Amt für Umwelt.
-
-# 4. Schlussbestimmungen
-
-###### § 11 Änderung bisherigen Rechtes
-
-<sup>1</sup> Die Änderungen wurden im entsprechenden Erlass nachgeführt.
-
-###### § 12 Kompetenzdelegationen
-
-<sup>1</sup> Die Kompetenzdelegationen in §§ 3, 4, 5, 8, 9, 10 Absatz 2 und 11 dieser Verordnung bedürfen der Genehmigung durch den Kantonsrat.
-
-###### § 13 Genehmigung durch den Bundesrat
-
-<sup>1</sup> Die Vorschriften dieser Verordnung über die Sanierung bedürfen der Genehmigung durch den Bundesrat.
-
-###### § 14 Inkrafttreten
-
-<sup>1</sup> Die Verordnung tritt nach Genehmigung durch den Bundesrat und der in § 12 erwähnten Kompetenzdelegationen durch den Kantonsrat nach der Publikation im Amtsblatt rückwirkend auf den 1. März 1986 in Kraft.
-
-<sup>2</sup> Die Änderung der Verordnung über die Kontrolle von Ölfeuerungsanlagen tritt nach der Publikation im Amtsblatt in Kraft.
-
-Kompetenzdelegationen vom Kantonsrat am 20. Januar 1987 genehmigt.
-
-Vorschriften über Sanierung vom Bundesrat am 10. Februar 1987 genehmigt.
-
-GS 90, 626
-
-# \* Änderungstabelle - Nach Beschluss
-
-| Beschluss | Inkrafttreten | Element | Änderung | GS Fundstelle |
-|---|---|---|---|---|
-| 18.11.1986 | 01.03.1986 | Erlass | Erstfassung | GS 90, 626 |
-| 29.04.2008 | 01.09.2008 | § 3 | totalrevidiert | - |
-| 29.04.2008 | 01.09.2008 | § 4 | totalrevidiert | - |
-| 29.04.2008 | 01.09.2008 | § 4<sup>bis</sup> | eingefügt | - |
-| 29.04.2008 | 01.09.2008 | § 5 | totalrevidiert | - |
-| 29.04.2008 | 01.09.2008 | § 5<sup>bis</sup> | eingefügt | - |
-| 29.04.2008 | 01.09.2008 | § 7 | totalrevidiert | - |
-| 29.04.2008 | 01.09.2008 | § 7<sup>bis</sup> | eingefügt | - |
-| 29.04.2008 | 01.09.2008 | § 7<sup>ter</sup> | eingefügt | - |
-| 29.04.2008 | 01.09.2008 | § 8 | aufgehoben | - |
-
-# \* Änderungstabelle - Nach Artikel
-
-| Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
-|---|---|---|---|---|
-| Erlass | 18.11.1986 | 01.03.1986 | Erstfassung | GS 90, 626 |
-| § 3 | 29.04.2008 | 01.09.2008 | totalrevidiert | - |
-| § 4 | 29.04.2008 | 01.09.2008 | totalrevidiert | - |
-| § 4<sup>bis</sup> | 29.04.2008 | 01.09.2008 | eingefügt | - |
-| § 5 | 29.04.2008 | 01.09.2008 | totalrevidiert | - |
-| § 5<sup>bis</sup> | 29.04.2008 | 01.09.2008 | eingefügt | - |
-| § 7 | 29.04.2008 | 01.09.2008 | totalrevidiert | - |
-| § 7<sup>bis</sup> | 29.04.2008 | 01.09.2008 | eingefügt | - |
-| § 7<sup>ter</sup> | 29.04.2008 | 01.09.2008 | eingefügt | - |
-| § 8 | 29.04.2008 | 01.09.2008 | aufgehoben | - |
-
-[^1]: SR 814.01.
-[^2]: SR 814.318.142.1.
-[^3]: BGS 124.11.
-[^4]: BGS 125.12.
-[^5]: Im ganzen Erlass neue Bezeichnung ab 1. Januar 2001.
+4
