@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "211.1"
 title: "Dekret über das Zivilstandswesen"
 lang: "de"
-version: "2014-01-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/211.1/versions/1814/show_as_json"
+version: "2018-07-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/211.1/versions/2256/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2908"
 format: "lexwork"
 ---
@@ -13,13 +13,13 @@ format: "lexwork"
 
 Dekret<br>über das Zivilstandswesen
 
-Vom 12.03.1998 (Stand 01.01.2014)
+Vom 12.03.1998 (Stand 01.07.2018)
 
 Der Landrat des Kantons Basel-Landschaft,
 
-gestützt auf Art. 2 der bundesrätlichen Zivilstandsverordnung vom 1. Juni 1953[^1] sowie auf § 28 des Gesetzes vom 30. Mai 1911[^2] über die Einführung des Zivilgesetzbuches,
+gestützt auf Art. 1 der Zivilstandsverordnung vom 28. April 2004[^1] sowie auf § 50 des Gesetzes vom 16. November 2006[^2] über die Einführung des Zivilgesetzbuches, \*
 
-beschliesst:[^3][^4]
+beschliesst:[^3] [^4]
 
 # 1 Organisation der Zivilstandsämter
 
@@ -74,7 +74,7 @@ beschliesst:[^3][^4]
 <sup>1</sup> Die Sicherheitsdirektion ist zuständig für: \*
 
 - a. \* ...
-- b. Entscheid über das Bestehen eines umstrittenen Schweizer- und Kantonsbürgerrechts;
+- b. \* …
 - c. Prüfung der Namensführung, wenn ausländisches Recht anwendbar ist oder sein könnte, sofern kein schweizerisches Zivilstandsregister betroffen ist;
 - d. Entgegennahme der Erklärung ausländischer Staatsangehöriger, den Namen dem Heimatrecht zu unterstellen (Art. 37 Absatz 2 IPRG[^6]) im Zusammenhang mit Zivilstandsfällen, die kein schweizerisches Zivilstandsregister betreffen;
 - e. \* vorfrageweise Prüfung der Anerkennbarkeit im Ausland erfolgter Eheschliessungen, Ehetrennungen, Ehescheidungen, Eintragungen von Partnerschaften gleichgeschlechtlicher Paare, Auflösungen eingetragener Partnerschaften, Kindesanerkennungen, Legitimationen und Adoptionen, die ausländische Staatsangehörige betreffen und nicht in ein schweizerisches Zivilstandsregister einzutragen sind;
@@ -88,7 +88,7 @@ beschliesst:[^3][^4]
 
 ###### § 10 Zivilstandsregistereintragungen mit Auslandbezug
 
-<sup>1</sup> Das Zivilstandsamt hat in den von der Justiz-, Polizei- und Militärdirektion bezeichneten Fällen jener die Dokumente zur Prüfung zu unterbreiten, wenn es folgende Eintragungen in die Zivilstandsregister betrifft:
+<sup>1</sup> Das Zivilstandsamt hat in den von der Sicherheitsdirektion bezeichneten Fällen dieser die Dokumente zur Prüfung zu unterbreiten, wenn es folgende Eintragungen in die Zivilstandsregister betrifft: \*
 
 - a. Namensführung, sofern ausländisches Recht auf den Namen anwendbar ist oder sein könnte;
 - b. Kindesanerkennung, sofern der Anerkennende oder das Kind nicht die schweizerische Staatsangehörigkeit besitzt;
@@ -132,37 +132,37 @@ beschliesst:[^3][^4]
 
 ###### § 18 Übergangsbestimmung
 
-<sup>1</sup> Die Neuorganisation des Zivilstandswesens gemäss diesem Dekret wird auf den 1. Januar 2000 wirksam. Bis zu diesem Zeitpunkt führt die Justiz-, Polizei- und Militärdirektion die Neuorganisation ein. Mit dem Zeitpunkt der Einführung der Neuorganisation werden die Bestimmungen dieses Dekrets wirksam. Vorbehalten bleiben die Absätze 2 bis 7.
+<sup>1</sup> Die Neuorganisation des Zivilstandswesens gemäss diesem Dekret wird auf den 1. Januar 2000 wirksam. Bis zu diesem Zeitpunkt führt die Justiz-, Polizei- und Militärdirektion[^7] die Neuorganisation ein. Mit dem Zeitpunkt der Einführung der Neuorganisation werden die Bestimmungen dieses Dekrets wirksam. Vorbehalten bleiben die Absätze 2-7. \*
 
 <sup>2</sup> Die Gemeinden des Bezirks Laufen haben innert 6 Monaten seit In-Kraft-Treten dieses Dekrets Stellung zu nehmen, ob sie der Einführung der Neuorganisation im Sinne dieses Dekrets auf den 1. Januar 2000 zustimmen.
 
 <sup>3</sup> Hinsichtlich derjenigen Gemeinden des Bezirks Laufen, deren Gemeinde- und Bürgerrat der Einführung der Neuorganisation im Sinne von Absatz 2 zustimmen, wird die Neuorganisation auf den 1. Januar 2000 eingeführt, sofern die zivilstandsamtliche Tätigkeit betreffend dieser Gemeinden mindestens ein Halbpensum ergibt. Mit dem Zeitpunkt der Einführung der Neuorganisation werden die Bestimmungen dieses Dekrets wirksam; vorbehalten bleibt Absatz 7.
 
-<sup>4</sup> Erteilen Gemeinden des Bezirks Laufen ihre Zustimmung zur Einführung der Neuorganisation auf den 1. Januar 2000 und die zivilstandsamtliche Tätigkeit betreffend dieser Gemeinden ergibt kein Halbpensum, kann die Justiz-, Polizei- und Militärdirektion diese Gemeinden mit Zustimmung von deren Gemeinde- und Bürgerrat einem anderen Zivilstandskreis im Sinne dieses Dekrets zuordnen, bis die Neuorganisation im ganzen Kanton eingeführt ist.
+<sup>4</sup> Erteilen Gemeinden des Bezirks Laufen ihre Zustimmung zur Einführung der Neuorganisation auf den 1. Januar 2000 und ergibt die zivilstandsamtliche Tätigkeit betreffend dieser Gemeinden kein Halbpensum, kann die Justiz-, Polizei- und Militärdirektion[^8] diese Gemeinden mit Zustimmung von deren Gemeinde- und Bürgerrat einem anderen Zivilstandskreis im Sinne dieses Dekrets zuordnen, bis die Neuorganisation im ganzen Kanton eingeführt ist. \*
 
-<sup>5</sup> Hinsichtlich derjenigen Gemeinden des Bezirks Laufen, die der Einführung der Neuorganisation auf den 1. Januar 2000 nicht zustimmen, findet bis zum 31. Dezember 2003 das Dekret vom 11. November 1991[^7] über das Zivilstandswesen weiterhin Anwendung. Dies gilt auch hinsichtlich derjenigen Gemeinden des Bezirks Laufen, die der Einführung der Neuorganisation auf den 1. Januar 2000 zugestimmt haben, diese Einführung aber mangels Vorliegen der notwendigen Voraussetzungen im Sinne von Absatz 4 nicht realisiert werden kann. Vorbehalten bleibt Absatz 7.
+<sup>5</sup> Hinsichtlich derjenigen Gemeinden des Bezirks Laufen, die der Einführung der Neuorganisation auf den 1. Januar 2000 nicht zustimmen, findet bis zum 31. Dezember 2003 das Dekret vom 11. November 1991[^9] über das Zivilstandswesen weiterhin Anwendung. Dies gilt auch hinsichtlich derjenigen Gemeinden des Bezirks Laufen, die der Einführung der Neuorganisation auf den 1. Januar 2000 zugestimmt haben, diese Einführung aber mangels Vorliegen der notwendigen Voraussetzungen im Sinne von Absatz 4 nicht realisiert werden kann. Vorbehalten bleibt Absatz 7.
 
-<sup>6</sup> Dieses Dekret wird ab 1. Januar 2004 für den ganzen Kanton wirksam. Die Justiz-, Polizei- und Militärdirektion führt bis zu diesem Zeitpunkt die Neuorganisation hinsichtlich derjenigen Gemeinden des Bezirks Laufen ein, bei denen die Neuorganisation im Sinne dieses Dekrets nicht auf den 1. Januar 2000 eingeführt wird.
+<sup>6</sup> Dieses Dekret wird ab 1. Januar 2004 für den ganzen Kanton wirksam. Die Justiz-, Polizei- und Militärdirektion[^10] führt bis zu diesem Zeitpunkt die Neuorganisation hinsichtlich derjenigen Gemeinden des Bezirks Laufen ein, bei denen die Neuorganisation im Sinne dieses Dekrets nicht auf den 1. Januar 2000 eingeführt wird. \*
 
 <sup>7</sup> Der Gebührentarif gemäss den §§ 15 und 16 findet mit In-Kraft-Treten dieses Dekrets Anwendung.
 
-<sup>8</sup> Zivilstandsbeamtinnen und Zivilstandsbeamten, deren Amt auf den 31. Dezember 1999 aufgehoben wird und denen keine Anstellung als Mitarbeiterin bzw. Mitarbeiter eines Zivilstandsamtes im Sinne dieses Dekrets angeboten wird, kann der Regierungsrat bei Vorliegen eines finanziellen Härtefalles eine Abgangsentschädigung ausrichten. Die Abgangsentschädigung beträgt maximal eine Jahresentschädigung. Diese berechnet sich auf der Grundlage der jährlichen Entschädigungen des Kantons sowie der Einwohner- und Bürgergemeinden im Sinne der §§ 16, 17 und 18 des Dekrets vom 11. November 1991[^8] über das Zivilstandswesen, wobei der Durchschnitt der Jahre 1997 bis und mit 1999 massgebend ist. Diese Regelung findet keine Anwendung auf die Stellvertreter der Zivilstandsbeamtinnen und Zivilstandsbeamten.
+<sup>8</sup> Zivilstandsbeamtinnen und Zivilstandsbeamten, deren Amt auf den 31. Dezember 1999 aufgehoben wird und denen keine Anstellung als Mitarbeiterin bzw. Mitarbeiter eines Zivilstandsamtes im Sinne dieses Dekrets angeboten wird, kann der Regierungsrat bei Vorliegen eines finanziellen Härtefalles eine Abgangsentschädigung ausrichten. Die Abgangsentschädigung beträgt maximal eine Jahresentschädigung. Diese berechnet sich auf der Grundlage der jährlichen Entschädigungen des Kantons sowie der Einwohner- und Bürgergemeinden im Sinne der §§ 16, 17 und 18 des Dekrets vom 11. November 1991[^11] über das Zivilstandswesen, wobei der Durchschnitt der Jahre 1997 bis und mit 1999 massgebend ist. Diese Regelung findet keine Anwendung auf die Stellvertreter der Zivilstandsbeamtinnen und Zivilstandsbeamten.
 
-<sup>9</sup> Die Zivilstandsbeamtinnen und Zivilstandsbeamten sowie deren Stellvertreterinnen und Stellvertreter im Sinne von § 10 Absatz 1 des Dekrets vom 11. November 1991[^9] über das Zivilstandswesen sind Inhaber eines kantonalen Nebenamtes.
+<sup>9</sup> Die Zivilstandsbeamtinnen und Zivilstandsbeamten sowie deren Stellvertreterinnen und Stellvertreter im Sinne von § 10 Absatz 1 des Dekrets vom 11. November 1991[^12] über das Zivilstandswesen sind Inhaber eines kantonalen Nebenamtes.
 
 ###### § 19 Aufhebung bisherigen Rechts
 
-<sup>1</sup> Mit der Wirksamkeit dieses Dekrets wird das Dekret vom 11. November 1991[^10] über das Zivilstandswesen aufgehoben.
+<sup>1</sup> Mit der Wirksamkeit dieses Dekrets wird das Dekret vom 11. November 1991[^13] über das Zivilstandswesen aufgehoben.
 
 ###### § 20 In-Kraft-Treten
 
-<sup>1</sup> Der Regierungsrat beschliesst das In-Kraft-Treten[^11] dieses Dekrets nach dessen Genehmigung durch den Bund[^12].
+<sup>1</sup> Der Regierungsrat beschliesst das In-Kraft-Treten[^14] dieses Dekrets nach dessen Genehmigung durch den Bund[^15].
 
 GS 33.0140
 
 # Anhänge
 
-- [Anhang 1: Vademekum](https://bl.clex.ch/api/annex_document_dictionaries/2930)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/3516)
 
 # Änderungstabelle - Nach Beschlussdatum
 
@@ -190,12 +190,20 @@ GS 33.0140
 | 22.03.2012 | 01.01.2014 | § 9 | totalrevidiert | GS 37.1084 |
 | 22.03.2012 | 01.01.2014 | § 12 Abs. 1, Bst. b. | geändert | GS 37.1084 |
 | 22.03.2012 | 01.01.2014 | § 13 | totalrevidiert | GS 37.1084 |
+| 19.04.2018 | 01.07.2018 | Ingress | geändert | GS 2018.047 |
+| 19.04.2018 | 01.07.2018 | § 8 Abs. 1, Bst. b. | aufgehoben | GS 2018.047 |
+| 19.04.2018 | 01.07.2018 | § 10 Abs. 1 | geändert | GS 2018.047 |
+| 19.04.2018 | 01.07.2018 | § 18 Abs. 1 | geändert | GS 2018.047 |
+| 19.04.2018 | 01.07.2018 | § 18 Abs. 4 | geändert | GS 2018.047 |
+| 19.04.2018 | 01.07.2018 | § 18 Abs. 6 | geändert | GS 2018.047 |
+| 19.04.2018 | 01.07.2018 | Anhang 1 | Name und Inhalt geändert | GS 2018.047 |
 
 # Änderungstabelle - Nach Paragraf
 
 | Element | Beschlussdatum | Inkraft seit | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | Erlass | 12.03.1998 | 01.07.1998 | Erstfassung | GS 33.0140 |
+| Ingress | 19.04.2018 | 01.07.2018 | geändert | GS 2018.047 |
 | § 1 | 22.03.2012 | 01.01.2014 | totalrevidiert | GS 37.1084 |
 | § 2 | 22.03.2012 | 01.01.2014 | totalrevidiert | GS 37.1084 |
 | § 3 Abs. 2 | 22.03.2012 | 01.01.2014 | geändert | GS 37.1084 |
@@ -208,25 +216,34 @@ GS 33.0140
 | § 8 Abs. 1 | 22.03.2012 | 01.01.2014 | geändert | GS 37.1084 |
 | § 8 Abs. 1 | 22.03.2012 | 01.01.2014 | geändert | GS 37.1084 |
 | § 8 Abs. 1, Bst. a. | 28.11.2002 | 01.04.2003 | aufgehoben | GS 34.869 |
+| § 8 Abs. 1, Bst. b. | 19.04.2018 | 01.07.2018 | aufgehoben | GS 2018.047 |
 | § 8 Abs. 1, Bst. e. | 02.11.2006 | 01.01.2007 | geändert | GS 36.11 |
 | § 8 Abs. 1, Bst. f. | 22.03.2012 | 01.01.2014 | geändert | GS 37.1084 |
 | § 9 | 22.03.2012 | 01.01.2014 | totalrevidiert | GS 37.1084 |
+| § 10 Abs. 1 | 19.04.2018 | 01.07.2018 | geändert | GS 2018.047 |
 | § 10 Abs. 1, Bst. d. | 02.11.2006 | 01.01.2007 | eingefügt | GS 36.11 |
 | § 12 Abs. 1, Bst. b. | 22.03.2012 | 01.01.2014 | geändert | GS 37.1084 |
 | § 13 | 22.03.2012 | 01.01.2014 | totalrevidiert | GS 37.1084 |
 | § 14 | 16.11.2006 | 01.08.2007 | aufgehoben | GS 36.204 |
 | § 15 | 28.11.2002 | 01.04.2003 | aufgehoben | GS 34.869 |
 | § 16 | 28.11.2002 | 01.04.2003 | aufgehoben | GS 34.869 |
+| § 18 Abs. 1 | 19.04.2018 | 01.07.2018 | geändert | GS 2018.047 |
+| § 18 Abs. 4 | 19.04.2018 | 01.07.2018 | geändert | GS 2018.047 |
+| § 18 Abs. 6 | 19.04.2018 | 01.07.2018 | geändert | GS 2018.047 |
+| Anhang 1 | 19.04.2018 | 01.07.2018 | Name und Inhalt geändert | GS 2018.047 |
 
-[^1]: SR 211.112.1
-[^2]: GS 16.104, SGS 211
+[^1]: SR 211.112.2
+[^2]: GS 36.0153, SGS 211
 [^3]: Vom Bund genehmigt am 6. Mai 1998.
 [^4]: Früher SGS 211.1A; Nummer formlos geändert am 1. Oktober 2014.
 [^5]: SR 211.112.1
 [^6]: SR 291
-[^7]: GS 30.750, SGS 211.1
-[^8]: GS 30.750, SGS 211.1
+[^7]: Heute: Sicherheitsdirektion.
+[^8]: Heute: Sicherheitsdirektion.
 [^9]: GS 30.750, SGS 211.1
-[^10]: GS 30.750, SGS 211.1
-[^11]: Vom Regierungsrat am 19. Mai 1998 auf den 1. Juli 1998 in Kraft gesetzt.
-[^12]: Vom Bund genehmigt am 6. Mai 1998.
+[^10]: Heute: Sicherheitsdirektion.
+[^11]: GS 30.750, SGS 211.1
+[^12]: GS 30.750, SGS 211.1
+[^13]: GS 30.750, SGS 211.1
+[^14]: Vom Regierungsrat am 19. Mai 1998 auf den 1. Juli 1998 in Kraft gesetzt.
+[^15]: Vom Bund genehmigt am 6. Mai 1998.
