@@ -3,19 +3,19 @@ jurisdiction: "GL"
 number: "VIII B/1/3"
 title: "Einführungsgesetz zum Bundesgesetz über den Umweltschutz"
 lang: "de"
-version: "2011-07-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/VIII%20B/1/3/versions/1359/show_as_json"
+version: "2018-07-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/VIII%20B/1/3/versions/2033/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7368"
 format: "lexwork"
 ---
 
 VIII B/1/3
 
-Einführungsgesetz zum Bundesgesetz über den Umweltschutz
+Einführungsgesetz zum Bundesgesetz über den Umweltschutz \*
 
-(Kantonales Umweltschutzgesetz)
+(Kantonales Umweltschutzgesetz, EG USG)
 
-Vom 07.05.1989 (Stand 01.07.2011)
+Vom 07.05.1989 (Stand 01.07.2018)
 
 (Erlassen von der Landsgemeinde am 7. Mai 1989)
 
@@ -63,6 +63,12 @@ Vom 07.05.1989 (Stand 01.07.2011)
 
 <sup>3</sup> Die Gemeinden sorgen für die Information ihrer Bevölkerung.
 
+###### Art. 7a \* Private Kontrolle
+
+<sup>1</sup> Die Vollzugsbehörden von Kanton und Gemeinden können Private mit Vollzugsaufgaben bei der Kontrolle und Überwachung betrauen.
+
+<sup>2</sup> Der Regierungsrat kann interkantonale Vereinbarungen über die Kontrolle umweltrechtlicher Vorgaben durch Private abschliessen.
+
 ###### Art. 8 Forschung und Entwicklung
 
 <sup>1</sup> Der Kanton kann Forschungs- und Pilotprojekte im Umweltschutzbereich fördern.
@@ -81,6 +87,12 @@ Vom 07.05.1989 (Stand 01.07.2011)
 
 <sup>1</sup> Der Regierungsrat erlässt eine Verordnung über die Durchführung der Umweltverträglichkeitsprüfung[^2] und bezeichnet das massgebliche Verfahren.
 
+###### Art. 11a \* Geodaten
+
+<sup>1</sup> Umweltrechtliche Geodaten und Geoinformationen sind öffentlich zugänglich und gemäss den Bestimmungen der Geoinformationsgesetzgebung frei nutzbar.
+
+<sup>2</sup> Für behördliche Zwecke dürfen umweltrechtliche Geodaten mit Personendaten verknüpft werden. Weitergehende Bestimmungen in der Geoinformationsgesetzgebung des Bundes oder des Kantons bleiben vorbehalten.
+
 # 2. Begrenzung der Umweltbelastung
 
 ## 2.1. Schutz vor Luftverunreinigungen
@@ -91,7 +103,7 @@ Vom 07.05.1989 (Stand 01.07.2011)
 
 <sup>2</sup> Die landrätliche Verordnung legt fest, welche Anlagen dem Kanton und welche den Gemeinden zur Kontrolle unterstellt sind.
 
-<sup>3</sup> Der Gemeinderat oder, wenn die Kontrolle dem Kanton obliegt, das zuständige Departement kann die sofortige Stilllegung einer Anlage verfügen, wenn diese eine Umweltgefährdung darstellt oder wenn die massgebenden Grenzwerte deutlich oder seit langer Zeit überschritten werden. \*
+<sup>3</sup> Die Gemeinde oder, wenn die Kontrolle dem Kanton obliegt, das zuständige Departement kann die sofortige Stilllegung einer Anlage verfügen, wenn diese eine Umweltgefährdung darstellt oder wenn die massgebenden Grenzwerte deutlich oder seit langer Zeit überschritten werden. \*
 
 ###### Art. 13 Aufgaben der Gemeinden
 
@@ -118,9 +130,9 @@ Vom 07.05.1989 (Stand 01.07.2011)
 
 ###### Art. 16 Verbote
 
-<sup>1</sup> Abfälle dürfen ausserhalb von Anlagen nicht verbrannt werden; ausgenommen ist das Verbrennen natürlicher Wald-, Feld- und Gartenabfälle, wenn dadurch keine übermässigen Immissionen entstehen. Der Gemeinderat ist zuständig für die Durchsetzung dieses Verbotes. Er veranlasst Kontrollen von Anlagen, die zu Klagen Anlass geben, und kann vorbeugende Kontrollen bei allen Holzfeuerungen durchführen.
+<sup>1</sup> Abfälle dürfen ausserhalb von Anlagen nicht verbrannt werden; ausgenommen ist das Verbrennen natürlicher Wald-, Feld- und Gartenabfälle, wenn dadurch keine übermässigen Immissionen entstehen. Die Gemeinden sind zuständig für die Durchsetzung dieses Verbots. Sie veranlassen Kontrollen von Anlagen, die zu Klagen Anlass geben, und führen periodische Kontrollen bei allen Holzfeuerungen durch. \*
 
-<sup>2</sup> Gewerbliche Tätigkeiten, bei denen lästige oder schädliche Luftverunreinigungen entstehen und die nach dem Stand der Technik in Gebäuden oder Anlagen durchgeführt werden, sind im Freien verboten. Der Gemeinderat ordnet die notwendigen Massnahmen an.
+<sup>2</sup> Gewerbliche Tätigkeiten, bei denen lästige oder schädliche Luftverunreinigungen entstehen und die nach dem Stand der Technik in Gebäuden oder Anlagen durchgeführt werden, sind im Freien verboten. Die Gemeinden ordnen die notwendigen Massnahmen an. \*
 
 ###### Art. 17 Ergänzendes Recht
 
@@ -134,11 +146,11 @@ Vom 07.05.1989 (Stand 01.07.2011)
 
 ###### Art. 19 Aufgaben der Gemeinden
 
-<sup>1</sup> Soweit nicht privatrechtliche Verhältnisse vorliegen oder eine andere Behörde zuständig ist, ergreift der Gemeinderat die notwendigen Massnahmen gegen übermässigen Lärm. Die Umweltschutzfachstelle unterstützt die Gemeinden mit Empfehlungen und Beratungen. \*
+<sup>1</sup> Soweit weder eine kantonale Behörde noch eine Bundesbehörde zuständig ist, ergreift die Gemeinde die notwendigen Massnahmen gegen übermässigen Lärm. Die Umweltschutzfachstelle unterstützt die Gemeinden mit Empfehlungen und Beratungen. \*
 
-<sup>2</sup> Unter Vorbehalt von Artikel 20 vollzieht der Gemeinderat im Rahmen des Baubewilligungsverfahrens die Vorschriften der eidgenössischen Lärmschutzverordnung und erteilt die Zustimmung zu Bau und Änderung von lärmigen Anlagen, die keine Baubewilligung bzw. keine Bewilligung nach dem eidgenössischen Arbeitsgesetz benötigen.
+<sup>2</sup> Unter Vorbehalt von Artikel 20 vollzieht die Gemeinde im Rahmen des Baubewilligungsverfahrens die Vorschriften der eidgenössischen Lärmschutzverordnung[^4] und erteilt die Zustimmung zu Bau und Änderung von lärmigen Anlagen, die keine Baubewilligung bzw. keine Bewilligung nach dem eidgenössischen Arbeitsgesetz[^5] benötigen. \*
 
-<sup>3</sup> Der Gemeinderat kann seine Kontrollaufgaben auch Privaten übertragen. \*
+<sup>3</sup> Die Gemeinde kann ihre Kontrollaufgaben auch Privaten übertragen. \*
 
 ###### Art. 19a \* Aufgaben der kantonalen Behörden
 
@@ -153,11 +165,11 @@ Vom 07.05.1989 (Stand 01.07.2011)
 
 ###### Art. 19b \* Lärmschutz bei Strassen
 
-<sup>1</sup> Verfahren und Finanzierung von Lärmschutzmassnahmen bei Kantonsstrassen richten sich nach den Artikeln 34 ff. des Strassengesetzes[^4].
+<sup>1</sup> Verfahren und Finanzierung von Lärmschutzmassnahmen bei Kantonsstrassen richten sich nach den Artikeln 34 ff. des Strassengesetzes[^6].
 
 <sup>2</sup> Die Realisierung von Lärmschutzmassnahmen an Gemeindeverbindungs- und Gemeindestrassen richtet sich nach den Artikeln 38 ff. bzw. 44 ff. des Strassengesetzes.
 
-<sup>3</sup> Die Realisierung von Lärmschutzmassnahmen an Nationalstrassen richtet sich nach der kantonalen Vollziehungsverordnung zum Bundesgesetz über die Nationalstrassen[^5].
+<sup>3</sup> Die Realisierung von Lärmschutzmassnahmen an Nationalstrassen richtet sich nach der kantonalen Vollziehungsverordnung zum Bundesgesetz über die Nationalstrassen[^7].
 
 ###### Art. 20 Verteilung der weiteren Aufgaben; Ausführungsbestimmungen \*
 
@@ -171,9 +183,9 @@ Vom 07.05.1989 (Stand 01.07.2011)
 
 ## 2.3. Umweltgefährdende Chemikalien und Organismen \*
 
-###### Art. 23 \* Aufgabe der Gemeinden
+###### Art. 23 \* Aufgaben der Gemeinden \*
 
-<sup>1</sup> Die Gemeinden sorgen in Zusammenarbeit mit der zuständigen kantonalen Verwaltungsbehörde für den Vollzug und die Kontrolle der im Rahmen der eidgenössischen Chemikalienrisikoreduktionsverordnung erlassenen Anwendungseinschränkungen von Dünger (Anhang 2.6 Ziff. 32 und 33). Die zuständige kantonale Verwaltungsbehörde koordiniert die Massnahmen der Gemeinden.
+<sup>1</sup> Die Gemeinden sorgen in Zusammenarbeit mit der zuständigen kantonalen Verwaltungsbehörde für den Vollzug und die Kontrolle der im Rahmen der eidgenössischen Chemikalienrisikoreduktionsverordnung (ChemRRV)[^8] und der Gewässerschutzverordnung (GSchV)[^9] erlassenen Anwendungseinschränkungen von Dünger (Anhang 2.6 Ziff. 32 und 33 ChemRRV und Art. 41c Abs. 3 GSchV). Die zuständige kantonale Verwaltungsbehörde koordiniert die Massnahmen der Gemeinden. \*
 
 ###### Art. 24 Unkrautvertilgungsmittel
 
@@ -183,9 +195,11 @@ Vom 07.05.1989 (Stand 01.07.2011)
 
 ## 2.4. Bodenschutz
 
-###### Art. 25 \*
+###### Art. 25 \* Bodenschutz \*
 
 <sup>1</sup> Das zuständige Departement sorgt für die Beobachtung der physikalischen und chemischen Belastung des Bodens im Kanton. Für den Erlass von Massnahmenplänen zur Verringerung der Schadstoff-Belastung des Bodens und zur Erhaltung der Bodenfruchtbarkeit ist der Regierungsrat zuständig.
+
+<sup>1a</sup> Das zuständige Departement kann Richtlinien über den Schutz des Bodens erlassen. \*
 
 <sup>2</sup> Die zuständige kantonale Verwaltungsbehörde veranlasst die erforderlichen Massnahmen im Sinne von Artikel 34 Absatz 1 des Bundesgesetzes, wenn die Bodenfruchtbarkeit langfristig nicht mehr gewährleistet ist.
 
@@ -205,7 +219,7 @@ Vom 07.05.1989 (Stand 01.07.2011)
 
 <sup>1</sup> Der Regierungsrat sorgt für den Aufbau und den Unterhalt der Dienste für den Katastrophenschutz und bezeichnet eine Melde- und Koordinationsstelle.
 
-<sup>2</sup> Die Kosten des Einsatzes des Katastrophenschutzes trägt grundsätzlich der Verursacher.
+<sup>2</sup> Die Kosten des Einsatzes des Katastrophenschutzes trägt grundsätzlich der Verursacher. Die zuständige kantonale Verwaltungsbehörde erlässt die entsprechenden Anordnungen. \*
 
 <sup>3</sup> Der Regierungsrat bezeichnet in der Vollzugsverordnung die im Sinne der Strahlenschutzverordnung zuständige Behörde. \*
 
@@ -229,17 +243,23 @@ Vom 07.05.1989 (Stand 01.07.2011)
 
 ###### Art. 30 Aufgaben der Gemeinden
 
-<sup>1</sup> Die Gemeinden sorgen dafür, dass die festen Siedlungsabfälle aus Haushalt, Gewerbe und Industrie durch getrennte Einsammlung, stoffgerechte Verwertung oder Beseitigung umweltschonend entsorgt werden. Sie können Betrieben und Privaten vorschreiben, dass wiederverwertbare oder kompostierbare Abfälle gesondert der Verwertung zu übergeben sind.
+<sup>1</sup> Die Gemeinden sorgen dafür, dass die festen Siedlungsabfälle aus Haushalt und Unternehmen gemäss den Vorgaben des Bundesrechts durch getrennte Einsammlung, stoffgerechte Verwertung oder Beseitigung umweltschonend entsorgt werden. Sie können Betrieben und Privaten vorschreiben, dass wiederverwertbare oder kompostierbare Abfälle gesondert der Verwertung zu übergeben sind. \*
 
 <sup>2</sup> Die Gemeinden erlassen ein Kehrichtreglement, das vom zuständigen Departement zu genehmigen ist. \*
 
 <sup>3</sup> Die Gemeinden finanzieren ihre Aufgaben auf dem Gebiet der Abfallentsorgung mit kostendeckenden Gebühren. Die Gebührentarife haben dem Verursacherprinzip Rechnung zu tragen.
 
+<sup>4</sup> Die Gemeinden sorgen für die notwendige Infrastruktur und die Durchführung von Sammlungen für Siedlungsabfall und verwertbare Abfälle. \*
+
+<sup>5</sup> Sie können bei Bauvorhaben vorschreiben, dass zentrale ober- oder unterirdische Sammelbehälter für Siedlungsabfall und einzelne verwertbare Abfälle errichtet werden und Vorgaben für deren Lage, den Bau, den Benutzerkreis, den Betrieb und die erforderlichen technischen Einrichtungen machen. Die Gemeinden regeln die massgebenden Kriterien im Abfallreglement. \*
+
+<sup>6</sup> Die Gemeinden können an die Errichtung und den Betrieb dieser Behälter Beiträge ausrichten. \*
+
 ###### Art. 31 Aufgaben des Kantons \*
 
-<sup>1</sup> Der Regierungsrat erlässt ein Konzept für die Abfallbewirtschaftung. Er überprüft alle fünf Jahre die Wirksamkeit der Massnahmenpläne und nimmt die erforderlichen Anpassungen vor. \*
+<sup>1</sup> Das zuständige Departement erlässt eine Abfallplanung. Es überprüft alle fünf Jahre die Wirksamkeit der Abfallplanung und nimmt die erforderlichen Anpassungen vor. \*
 
-<sup>2</sup> Das Konzept für die Abfallbewirtschaftung gibt den Bedarf an Entsorgungs- und Aufbereitungsanlagen an und hält deren mögliche Standorte fest.
+<sup>2</sup> Die Abfallplanung gibt den Bedarf an Entsorgungs- und Aufbereitungsanlagen an und hält deren mögliche Standorte fest. \*
 
 <sup>3</sup> Das zuständige Departement überwacht die Massnahmen der Gemeinden und erlässt dazu Weisungen. Es fördert insbesondere die Vermeidung und Verminderung von Abfällen. \*
 
@@ -247,7 +267,7 @@ Vom 07.05.1989 (Stand 01.07.2011)
 
 ###### Art. 31a \* Pflichten der Verursacher und Inhaber von Abfällen
 
-<sup>1</sup> Die zuständige kantonale Verwaltungsbehörde kann die Verursacher von Abfällen verpflichten, ihre Abfälle geeigneten Entsorgungs- oder Verwertungsanlagen zuzuführen, wenn dies zur Sicherstellung einer stoffgerechten Behandlung nötig ist oder wenn ein Abgeber grössere Abfallmengen in einer weiter entfernten Anlage entsorgen bzw. verwerten will, obwohl eine näher gelegene Anlage dazu gleichermassen geeignet wäre.
+<sup>1</sup> Die zuständige kantonale Verwaltungsbehörde kann im Rahmen des Bundesrechts die Verursacher von Abfällen verpflichten, ihre Abfälle geeigneten Entsorgungs- oder Verwertungsanlagen zuzuführen, wenn dies zur Sicherstellung einer stoffgerechten Behandlung nötig ist oder wenn ein Abgeber grössere Abfallmengen in einer weiter entfernten Anlage entsorgen bzw. verwerten will, obwohl eine näher gelegene Anlage dazu gleichermassen geeignet wäre. \*
 
 <sup>2</sup> Kann der Inhaber von Abfällen nicht ermittelt werden oder kann er die Pflicht nach Artikel 32 Absatz 1 des Bundesgesetzes wegen Zahlungsunfähigkeit nicht erfüllen, so tragen grundsätzlich die Gemeinden die Kosten der Entsorgung. Ausnahmen regelt die landrätliche Verordnung.
 
@@ -265,17 +285,19 @@ Vom 07.05.1989 (Stand 01.07.2011)
 
 <sup>1</sup> Die Entsorgung von Sonderabfällen aus Industrie-, Gewerbe- und Landwirtschaftsbetrieben obliegt dem Verursacher.
 
-<sup>2</sup> Wer Gifte oder schadstoffhaltige Produkte verkauft, muss die entstandenen Abfälle oder Resten zurücknehmen und einer umweltgerechten Entsorgung zuführen.
+<sup>2</sup> Wer gefährliche Stoffe oder Zubereitungen im Sinne der Chemikaliengesetzgebung verkauft, muss die entstandenen Abfälle oder Reste von nicht gewerblichen Verwenderinnen und Verwendern zurücknehmen und einer umweltgerechten Entsorgung zuführen. \*
 
-<sup>3</sup> Fallen in einem privaten Haushalt kleine Mengen von Sonderabfällen an, müssen diese dem Verkäufer des ursprünglichen Produkts oder einer öffentlichen Sammelstelle übergeben werden.
+<sup>3</sup> Fallen in einem privaten Haushalt kleine Mengen von Sonderabfällen, gefährlichen Stoffen oder Zubereitungen an, müssen diese den Verkaufsstellen derartiger Produkte oder einer öffentlichen Sammelstelle übergeben werden. Die Verkaufsstellen sind verpflichtet, diese Abfälle anzunehmen und korrekt zu entsorgen. \*
 
-<sup>4</sup> Der Kanton sorgt zusammen mit den Betroffenen für die Einrichtung von Sammelstellen für Sonderabfälle aus Haushaltungen. Die landrätliche Verordnung regelt die Einzelheiten.
+<sup>4</sup> Der Kanton bzw. ab dem 1. Juli 2021 die Gemeinden sorgen dafür, dass Sonderabfälle aus Haushalten und nicht betriebsspezifische Sonderabfälle bis zu 20 Kilogramm pro Anlieferung aus Unternehmen mit weniger als zehn Vollzeitstellen getrennt gesammelt und entsorgt werden. Sie sorgen für die Bereitstellung der notwendigen Infrastruktur, insbesondere für die Einrichtung von Sammelstellen. \*
+
+<sup>5</sup> Die Gemeinden können sich für die Sammlung von Sonderabfällen zusammenschliessen oder Dritte damit beauftragen. \*
 
 ###### Art. 34 Deponien und andere durch Abfälle belastete Standorte
 
-<sup>1</sup> Das zuständige Departement erstellt ein öffentlich zugängliches Verzeichnis der Deponien und der anderen durch Abfälle belasteten Standorte im Kantonsgebiet. \*
+<sup>1</sup> Das zuständige Departement erstellt ein öffentlich zugängliches Verzeichnis der Deponien und der anderen durch Abfälle belasteten Standorte im Kantonsgebiet. Die zuständige kantonale Verwaltungsbehörde sorgt dafür, dass die nötigen Untersuchungen dieser Standorte durchgeführt werden. \*
 
-<sup>2</sup> Es sorgt dafür, dass Deponien und andere durch Abfälle belastete Standorte saniert werden, wenn sie zu schädlichen oder lästigen Einwirkungen führen oder die konkrete Gefahr besteht, dass solche Einwirkungen entstehen. \*
+<sup>2</sup> Das zuständige Departement sorgt dafür, dass Deponien und andere durch Abfälle belastete Standorte saniert werden, wenn sie zu schädlichen oder lästigen Einwirkungen führen oder die konkrete Gefahr besteht, dass solche Einwirkungen entstehen. \*
 
 <sup>3</sup> Die Pflicht zur Kostentragung bei Sanierungen richtet sich nach Artikel 32d des Bundesgesetzes.
 
@@ -285,7 +307,7 @@ Vom 07.05.1989 (Stand 01.07.2011)
 
 ###### Art. 35 Abfallabgabe
 
-<sup>1</sup> Der Regierungsrat kann vorschreiben, dass der Inhaber einer Deponie dem Kanton für die Ablagerung von Abfällen eine Abgabe entsprechend derjenigen von Artikel 32e des Bundesgesetzes entrichtet.[^6] Die Abgaben dürfen nur zur Abgeltung der Kosten für die Sanierung von Deponien oder von anderen durch Abfälle belasteten Standorten verwendet werden.
+<sup>1</sup> Der Regierungsrat kann vorschreiben, dass der Inhaber einer Deponie dem Kanton für die Ablagerung von Abfällen eine Abgabe entsprechend derjenigen von Artikel 32e des Bundesgesetzes entrichtet.[^10] Die Abgaben dürfen nur zur Abgeltung der Kosten für die Sanierung von Deponien oder von anderen durch Abfälle belasteten Standorten verwendet werden.
 
 ###### Art. 36 Beiträge des Kantons
 
@@ -295,15 +317,41 @@ Vom 07.05.1989 (Stand 01.07.2011)
 
 <sup>3</sup> Der Landrat erlässt die näheren Bestimmungen. \*
 
+## 2.7. Invasive gebietsfremde Organismen \*
+
+###### Art. 36a \* Melde- und Bekämpfungspflicht
+
+<sup>1</sup> Der Kanton kann die an Grundstücken berechtigten Personen verpflichten, den zuständigen Behörden invasive gebietsfremde Organismen auf ihrem Grundstück zu melden.
+
+<sup>2</sup> Er kann sie, ergänzend zu den bundesrechtlichen Bestimmungen, zur Bekämpfung invasiver gebietsfremder Organismen auf dem entsprechenden Grundstück verpflichten, sofern zu erwarten ist, dass durch das Vorhandensein der jeweiligen Organismen oder ihre Ausbreitung Schutzgüter gemäss Artikel 52 der Freisetzungsverordnung[^11] beeinträchtigt werden.
+
+<sup>3</sup> Der Kanton leistet an die Kosten dieser Bekämpfungsmassnahmen einen finanziellen Beitrag.
+
+<sup>4</sup> Der Kanton übernimmt die Kosten von Pilotversuchen zur Bekämpfung von invasiven gebietsfremden Arten.
+
+<sup>5</sup> Der Landrat regelt die Einzelheiten der Meldepflicht, die Voraussetzungen und den Umfang der Bekämpfungspflicht, die Bemessung der Kantonsbeiträge an Bekämpfungsmassnahmen und die Definition von Pilotversuchen.
+
+###### Art. 36b \* Aufgaben des Kantons
+
+<sup>1</sup> Die zuständige kantonale Verwaltungsbehörde:
+
+- a. informiert die Öffentlichkeit über den Umgang mit invasiven gebietsfremden Organismen;
+- b. erfasst die Standorte von invasiven gebietsfremden Organismen in einem Verzeichnis;
+- c. ordnet die notwendigen Bekämpfungsmassnahmen gemäss der Freisetzungsverordnung an.
+
+###### Art. 36c \* Aufgaben der Gemeinden
+
+<sup>1</sup> Die Gemeinden sorgen im Rahmen der Abfallentsorgung dafür, dass Kleinmengen an invasiven gebietsfremden Organismen aus Haushalten korrekt entsorgt werden können.
+
 # 3. Schlussbestimmungen
 
 ###### Art. 37 \* Rechtsschutz
 
-<sup>1</sup> Der Rechtsschutz richtet sich unter Vorbehalt der bundesrechtlichen Bestimmungen sowie der nachfolgenden Absätze nach dem Verwaltungsrechtspflegegesetz[^7].
+<sup>1</sup> Der Rechtsschutz richtet sich unter Vorbehalt der bundesrechtlichen Bestimmungen sowie der nachfolgenden Absätze nach dem Verwaltungsrechtspflegegesetz[^12].
 
 <sup>2</sup> Ist bei einem erstinstanzlichen umweltrechtlichen Entscheid die direkte Information der Betroffenen mit einem unverhältnismässigen Aufwand verbunden oder können die Betroffenen nicht abschliessend bezeichnet werden, so wird der Entscheid im Amtsblatt ausgeschrieben und mit einer Einsprachefrist von 30 Tagen öffentlich aufgelegt. Vorbehalten bleiben spezielle Verfahrensregelungen.
 
-<sup>3</sup> Die Beschwerdeinstanz gegenüber Verfügungen, die in koordinierten Verfahren zu erlassen sind, bestimmt sich nach dem Raumentwicklungs- und Baugesetz[^8].
+<sup>3</sup> Die Beschwerdeinstanz gegenüber Verfügungen, die in koordinierten Verfahren zu erlassen sind, bestimmt sich nach dem Raumentwicklungs- und Baugesetz[^13].
 
 <sup>4</sup> Gegen Entscheide betreffend Kantonsbeiträge gemäss Artikel 36 ist die Beschwerde an das Verwaltungsgericht ausgeschlossen; vorbehalten bleiben in einem koordinierten Verfahren zu erlassende Verfügungen des Regierungsrates mit unmittelbarem Einfluss auf die raumwirksame Ausgestaltung des Vorhabens sowie Verfügungen betreffend die Rückforderung gewährter Beiträge.
 
@@ -315,7 +363,7 @@ Vom 07.05.1989 (Stand 01.07.2011)
 
 <sup>1</sup> Für Kontrollen und besondere Dienstleistungen nach diesem Gesetz und den zugehörigen Ausführungsvorschriften werden Gebühren erhoben.
 
-<sup>2</sup> Der Regierungsrat erlässt eine Gebührenverordnung.
+<sup>2</sup> … \*
 
 ###### Art. 40 Strafbestimmungen
 
@@ -342,7 +390,7 @@ wird mit Haft oder Busse bis 50 000 Franken, bei Gewinnsucht mit Busse in unbesc
 
 <sup>1</sup> Der Regierungsrat bestimmt das Inkrafttreten dieses Gesetzes.
 
-Datum des Inkrafttretens: 1. Januar 1990[^9]
+Datum des Inkrafttretens: 1. Januar 1990[^14]
 
 Dieser Erlass wurde nach der Landsgemeinde vom 3. Mai 1998 neu nummeriert; s. SBE 7. Bd. Heft 1 S. 33: Art. 2 (n), Art. 2–10 bisher zu 3–11, (3 Abs. 4, 5 [n]), (5 bisher zu 6), 11 bisher (+), 12 Abs. 2 (+), 4, 3 und 4 zu 2 und (3), 13 Abs. 1, (15 Abs. 1 und 3 [n]), 16 Abs. 1, 17 Abs. 1 (+), 19 Abs. 2, (20), [[(21 [n]),]] (21) und (22) bisher zu (22) und (23), (22), (Titel III. [n]), (23), (24 [n]),
 
@@ -400,22 +448,63 @@ SBE IV/1 68
 | 04.05.2008 | 01.01.2009 | Art. 37 | totalrevidiert | SBE X/7 519 |
 | 02.05.2010 | 01.07.2011 | Art. 37 | totalrevidiert | SBE XI/5 380 |
 | 02.05.2010 | 01.07.2011 | Art. 38 | totalrevidiert | SBE XI/5 380 |
+| 06.05.2018 | 01.07.2018 | Erlasstitel | geändert | SBE 2018 20 |
+| 06.05.2018 | 01.07.2018 | Art. 7a | eingefügt | SBE 2018 20 |
+| 06.05.2018 | 01.07.2018 | Art. 11a | eingefügt | SBE 2018 20 |
+| 06.05.2018 | 01.07.2018 | Art. 12 Abs. 3 | geändert | SBE 2018 20 |
+| 06.05.2018 | 01.07.2018 | Art. 16 Abs. 1 | geändert | SBE 2018 20 |
+| 06.05.2018 | 01.07.2018 | Art. 16 Abs. 2 | geändert | SBE 2018 20 |
+| 06.05.2018 | 01.07.2018 | Art. 19 Abs. 1 | geändert | SBE 2018 20 |
+| 06.05.2018 | 01.07.2018 | Art. 19 Abs. 2 | geändert | SBE 2018 20 |
+| 06.05.2018 | 01.07.2018 | Art. 19 Abs. 3 | geändert | SBE 2018 20 |
+| 06.05.2018 | 01.07.2018 | Art. 23 | Sachüberschrift geänd. | SBE 2018 20 |
+| 06.05.2018 | 01.07.2018 | Art. 23 Abs. 1 | geändert | SBE 2018 20 |
+| 06.05.2018 | 01.07.2018 | Art. 25 | Sachüberschrift geänd. | SBE 2018 20 |
+| 06.05.2018 | 01.07.2018 | Art. 25 Abs. 1a | eingefügt | SBE 2018 20 |
+| 06.05.2018 | 01.07.2018 | Art. 27 Abs. 2 | geändert | SBE 2018 20 |
+| 06.05.2018 | 01.07.2018 | Art. 30 Abs. 1 | geändert | SBE 2018 20 |
+| 06.05.2018 | 01.07.2018 | Art. 30 Abs. 4 | eingefügt | SBE 2018 20 |
+| 06.05.2018 | 01.07.2018 | Art. 30 Abs. 5 | eingefügt | SBE 2018 20 |
+| 06.05.2018 | 01.07.2018 | Art. 30 Abs. 6 | eingefügt | SBE 2018 20 |
+| 06.05.2018 | 01.07.2018 | Art. 31 Abs. 1 | geändert | SBE 2018 20 |
+| 06.05.2018 | 01.07.2018 | Art. 31 Abs. 2 | geändert | SBE 2018 20 |
+| 06.05.2018 | 01.07.2018 | Art. 31a Abs. 1 | geändert | SBE 2018 20 |
+| 06.05.2018 | 01.07.2018 | Art. 33 Abs. 2 | geändert | SBE 2018 20 |
+| 06.05.2018 | 01.07.2018 | Art. 33 Abs. 3 | geändert | SBE 2018 20 |
+| 06.05.2018 | 01.07.2018 | Art. 33 Abs. 4 | geändert | SBE 2018 20 |
+| 06.05.2018 | 01.07.2018 | Art. 33 Abs. 5 | eingefügt | SBE 2018 20 |
+| 06.05.2018 | 01.07.2018 | Art. 34 Abs. 1 | geändert | SBE 2018 20 |
+| 06.05.2018 | 01.07.2018 | Art. 34 Abs. 2 | geändert | SBE 2018 20 |
+| 06.05.2018 | 01.07.2018 | Titel 2.7. | eingefügt | SBE 2018 20 |
+| 06.05.2018 | 01.07.2018 | Art. 36a | eingefügt | SBE 2018 20 |
+| 06.05.2018 | 01.07.2018 | Art. 36b | eingefügt | SBE 2018 20 |
+| 06.05.2018 | 01.07.2018 | Art. 36c | eingefügt | SBE 2018 20 |
+| 06.05.2018 | 01.07.2018 | Art. 39 Abs. 2 | aufgehoben | SBE 2018 20 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | Erlass | 07.05.1989 | 01.01.1990 | Erstfassung | SBE IV/1 68 |
+| Erlasstitel | 06.05.2018 | 01.07.2018 | geändert | SBE 2018 20 |
 | Art. 3 | 07.05.2006 | 07.05.2006 | totalrevidiert | SBE X/1 65 |
 | Art. 6 Abs. 2 | 07.05.2006 | 07.05.2006 | geändert | SBE X/1 65 |
+| Art. 7a | 06.05.2018 | 01.07.2018 | eingefügt | SBE 2018 20 |
 | Art. 11 | 07.05.2006 | 07.05.2006 | totalrevidiert | SBE X/1 65 |
+| Art. 11a | 06.05.2018 | 01.07.2018 | eingefügt | SBE 2018 20 |
 | Art. 12 Abs. 3 | 07.05.2006 | 07.05.2006 | geändert | SBE X/1 65 |
+| Art. 12 Abs. 3 | 06.05.2018 | 01.07.2018 | geändert | SBE 2018 20 |
 | Art. 13 Abs. 3 | 07.05.2006 | 07.05.2006 | geändert | SBE X/1 65 |
 | Art. 14 | 07.05.2006 | 07.05.2006 | totalrevidiert | SBE X/1 65 |
 | Art. 15 Abs. 1 | 07.05.2006 | 07.05.2006 | geändert | SBE X/1 65 |
 | Art. 15 Abs. 3 | 07.05.2006 | 07.05.2006 | geändert | SBE X/1 65 |
+| Art. 16 Abs. 1 | 06.05.2018 | 01.07.2018 | geändert | SBE 2018 20 |
+| Art. 16 Abs. 2 | 06.05.2018 | 01.07.2018 | geändert | SBE 2018 20 |
 | Art. 19 Abs. 1 | 07.05.2006 | 07.05.2006 | geändert | SBE X/1 65 |
+| Art. 19 Abs. 1 | 06.05.2018 | 01.07.2018 | geändert | SBE 2018 20 |
+| Art. 19 Abs. 2 | 06.05.2018 | 01.07.2018 | geändert | SBE 2018 20 |
 | Art. 19 Abs. 3 | 07.05.2006 | 07.05.2006 | geändert | SBE X/1 65 |
+| Art. 19 Abs. 3 | 06.05.2018 | 01.07.2018 | geändert | SBE 2018 20 |
 | Art. 19a | 07.05.2006 | 07.05.2006 | eingefügt | SBE X/1 65 |
 | Art. 19b | 07.05.2006 | 07.05.2006 | eingefügt | SBE X/1 65 |
 | Art. 20 | 07.05.2006 | 07.05.2006 | Sachüberschrift geänd. | SBE X/1 65 |
@@ -426,38 +515,66 @@ SBE IV/1 68
 | Art. 22 \* | 02.05.2004 | 01.05.2004 | aufgehoben | SBE IX/2 91 |
 | Titel 2.3. | 07.05.2006 | 07.05.2006 | geändert | SBE X/1 65 |
 | Art. 23 | 07.05.2006 | 07.05.2006 | totalrevidiert | SBE X/1 65 |
+| Art. 23 | 06.05.2018 | 01.07.2018 | Sachüberschrift geänd. | SBE 2018 20 |
+| Art. 23 Abs. 1 | 06.05.2018 | 01.07.2018 | geändert | SBE 2018 20 |
 | Art. 24 Abs. 2 | 07.05.2006 | 07.05.2006 | geändert | SBE X/1 65 |
 | Art. 25 | 07.05.2006 | 07.05.2006 | totalrevidiert | SBE X/1 65 |
+| Art. 25 | 06.05.2018 | 01.07.2018 | Sachüberschrift geänd. | SBE 2018 20 |
+| Art. 25 Abs. 1a | 06.05.2018 | 01.07.2018 | eingefügt | SBE 2018 20 |
 | Art. 26 Abs. 2 | 07.05.2006 | 07.05.2006 | geändert | SBE X/1 65 |
 | Art. 26 Abs. 3 | 07.05.2006 | 07.05.2006 | geändert | SBE X/1 65 |
+| Art. 27 Abs. 2 | 06.05.2018 | 01.07.2018 | geändert | SBE 2018 20 |
 | Art. 27 Abs. 3 | 07.05.2006 | 07.05.2006 | geändert | SBE X/1 65 |
 | Art. 28 Abs. 3 | 07.05.2006 | 07.05.2006 | geändert | SBE X/1 65 |
+| Art. 30 Abs. 1 | 06.05.2018 | 01.07.2018 | geändert | SBE 2018 20 |
 | Art. 30 Abs. 2 | 07.05.2006 | 07.05.2006 | geändert | SBE X/1 65 |
+| Art. 30 Abs. 4 | 06.05.2018 | 01.07.2018 | eingefügt | SBE 2018 20 |
+| Art. 30 Abs. 5 | 06.05.2018 | 01.07.2018 | eingefügt | SBE 2018 20 |
+| Art. 30 Abs. 6 | 06.05.2018 | 01.07.2018 | eingefügt | SBE 2018 20 |
 | Art. 31 | 07.05.2006 | 07.05.2006 | Sachüberschrift geänd. | SBE X/1 65 |
 | Art. 31 Abs. 1 | 07.05.2006 | 07.05.2006 | geändert | SBE X/1 65 |
+| Art. 31 Abs. 1 | 06.05.2018 | 01.07.2018 | geändert | SBE 2018 20 |
+| Art. 31 Abs. 2 | 06.05.2018 | 01.07.2018 | geändert | SBE 2018 20 |
 | Art. 31 Abs. 3 | 07.05.2006 | 07.05.2006 | geändert | SBE X/1 65 |
 | Art. 31 Abs. 4 | 07.05.2006 | 07.05.2006 | aufgehoben | SBE X/1 65 |
 | Art. 31 Abs. 5 | 07.05.2006 | 07.05.2006 | aufgehoben | SBE X/1 65 |
 | Art. 31a | 07.05.2006 | 07.05.2006 | eingefügt | SBE X/1 65 |
+| Art. 31a Abs. 1 | 06.05.2018 | 01.07.2018 | geändert | SBE 2018 20 |
 | Art. 32 | 07.05.2006 | 07.05.2006 | Sachüberschrift geänd. | SBE X/1 65 |
 | Art. 32 Abs. 1 | 07.05.2006 | 07.05.2006 | geändert | SBE X/1 65 |
 | Art. 32 Abs. 2 | 07.05.2006 | 07.05.2006 | geändert | SBE X/1 65 |
 | Art. 32 Abs. 4 | 07.05.2006 | 07.05.2006 | eingefügt | SBE X/1 65 |
+| Art. 33 Abs. 2 | 06.05.2018 | 01.07.2018 | geändert | SBE 2018 20 |
+| Art. 33 Abs. 3 | 06.05.2018 | 01.07.2018 | geändert | SBE 2018 20 |
+| Art. 33 Abs. 4 | 06.05.2018 | 01.07.2018 | geändert | SBE 2018 20 |
+| Art. 33 Abs. 5 | 06.05.2018 | 01.07.2018 | eingefügt | SBE 2018 20 |
 | Art. 34 Abs. 1 | 07.05.2006 | 07.05.2006 | geändert | SBE X/1 65 |
+| Art. 34 Abs. 1 | 06.05.2018 | 01.07.2018 | geändert | SBE 2018 20 |
 | Art. 34 Abs. 2 | 07.05.2006 | 07.05.2006 | geändert | SBE X/1 65 |
+| Art. 34 Abs. 2 | 06.05.2018 | 01.07.2018 | geändert | SBE 2018 20 |
 | Art. 34 Abs. 5 | 07.05.2006 | 07.05.2006 | geändert | SBE X/1 65 |
 | Art. 36 Abs. 3 | 07.05.2006 | 07.05.2006 | geändert | SBE X/1 65 |
+| Titel 2.7. | 06.05.2018 | 01.07.2018 | eingefügt | SBE 2018 20 |
+| Art. 36a | 06.05.2018 | 01.07.2018 | eingefügt | SBE 2018 20 |
+| Art. 36b | 06.05.2018 | 01.07.2018 | eingefügt | SBE 2018 20 |
+| Art. 36c | 06.05.2018 | 01.07.2018 | eingefügt | SBE 2018 20 |
 | Art. 37 | 04.05.2008 | 01.01.2009 | totalrevidiert | SBE X/7 519 |
 | Art. 37 | 02.05.2010 | 01.07.2011 | totalrevidiert | SBE XI/5 380 |
 | Art. 38 | 02.05.2010 | 01.07.2011 | totalrevidiert | SBE XI/5 380 |
+| Art. 39 Abs. 2 | 06.05.2018 | 01.07.2018 | aufgehoben | SBE 2018 20 |
 | Art. 40 Abs. 4 | 07.05.2006 | 07.05.2006 | geändert | SBE X/1 65 |
 
 [^1]: GS VIII B/1/4
 [^2]: GS VIII B/1/5
 [^3]: GS VIII B/1/6
-[^4]: GS VII C/11/1
-[^5]: GS VII C/12/1
-[^6]: GS VIII B/3/4
-[^7]: GS III G/1
-[^8]: GS VII B/1/1
-[^9]: B des RR vom 19. Dezember 1989
+[^4]: SR 814.41
+[^5]: SR 822.11
+[^6]: GS VII C/11/1
+[^7]: GS VII C/12/1
+[^8]: SR 814.81
+[^9]: SR 814.201
+[^10]: GS VIII B/3/4
+[^11]: SR 814.911
+[^12]: GS III G/1
+[^13]: GS VII B/1/1
+[^14]: B des RR vom 19. Dezember 1989
