@@ -3,14 +3,17 @@ jurisdiction: "SZ"
 number: "530.110"
 title: "Feuerschutzgesetz"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/83257/de"
+version: "2018-07-01"
+source: "https://www.lexfind.ch/tolv/83259/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16856"
 format: "pdf"
 ---
 
 530.110
-Feuerschutzgesetz (FSG) 1
+Feuerschutzgesetz (FSG)
+
+1
+
 (Vom 12. Dezember 2012)
 
 Der Kantonsrat des Kantons Schwyz,
@@ -56,7 +59,7 @@ b) Pflichten zur Reinigung und Wartung der Feuerungsanlagen;
 c) Bemessung der Kantonsbeiträge.
 1
 
-SRSZ 1.1.2015
+SRSZ 1.2.2019
 
 1
 
@@ -182,7 +185,7 @@ Baugesetzes vom 14. Mai 1987 (PBG) 4 vorbehalten bleibt.
 
 1
 
-SRSZ 1.1.2015
+SRSZ 1.2.2019
 
 3
 
@@ -240,15 +243,18 @@ Das zuständige Amt inspiziert die Führung, Einsatzfähigkeit, Ausbildung und
 Ausrüstung der Feuerwehren und Brandschutzorgane.
 1
 
-4
-
-530.110
 § 16
 
 2. Aufgaben
 a) Hilfeleistungen
 
 Die Feuerwehr leistet Hilfe bei Rettungen, Brandfällen, Explosionen, Katastrophen, Elementarereignissen, Öl- und Wasserschäden sowie bei Ereignissen, die
+
+1
+
+4
+
+530.110
 einen technischen Einsatz erfordern oder welche die Umwelt gefährden oder
 schädigen.
 2
@@ -256,8 +262,6 @@ Sie führt die Sofortmassnahmen bei Chemie- und Strahlenwehreinsätzen
 durch.
 3
 Sie hat auf Verlangen in anderen Gemeinden Hilfe zu leisten.
-1
-
 § 17
 
 b) Dienstleistungen
@@ -277,7 +281,6 @@ nur in deren Auftrag ausgeführt werden.
 c) weitere Aufgaben
 
 Die Gemeinden können der Feuerwehr den Seerettungsdienst und das sanitätsdienstliche Ersteinsatzelement übertragen.
-
 § 19
 
 3. Beanspruchung von Sachen
@@ -302,11 +305,6 @@ Das zuständige Amt überwacht den Ausbau einer effizienten Löschwasserversorgu
 1
 2
 
-SRSZ 1.1.2015
-
-5
-
-530.110
 § 21
 
 b) Versorgung
@@ -316,9 +314,14 @@ Löschwassers und regeln die Kostentragung für die der Löschwasserversorgung
 dienenden Anlagen.
 2
 In abgelegenen Ortsteilen, in denen ein Anschluss an die zentrale Wasserversorgung und die Erstellung einer eigenen Hydrantenanlage einen übermässigen
-Aufwand verursachen würde, sorgen die Gemeinden im Rahmen der Verhältnismässigkeit für ortsfeste Löschwasserreserven oder andere zweckdienliche Wasserbezugsorte an stehenden und fliessenden Gewässern.
 1
 
+SRSZ 1.2.2019
+
+5
+
+530.110
+Aufwand verursachen würde, sorgen die Gemeinden im Rahmen der Verhältnismässigkeit für ortsfeste Löschwasserreserven oder andere zweckdienliche Wasserbezugsorte an stehenden und fliessenden Gewässern.
 § 22
 
 c) Duldungs- und Mitwirkungspflicht
@@ -365,9 +368,6 @@ Eigentümer der Alarmanlage auferlegt werden.
 Die Gemeinden regeln die Kosten von Einsätzen nach § 18.
 1
 
-6
-
-530.110
 § 25
 
 6. Feuerwehrpflicht
@@ -380,6 +380,9 @@ Die Feuerwehrpflicht beginnt am 1. Januar des 20. Altersjahres und endet am
 1
 2
 
+6
+
+530.110
 § 26
 
 b) Umfang
@@ -430,12 +433,6 @@ j) Finanzierung der Feuerwehr.
 Das Reglement bedarf der Genehmigung des Regierungsrates.
 1
 
-SRSZ 1.1.2015
-
-7
-
-530.110
-
 B. Betriebsfeuerwehren
 § 29
 
@@ -443,13 +440,20 @@ Aufgaben
 
 Den Betriebsfeuerwehren obliegen in ihrem Betriebsareal dieselben Aufgaben
 wie den Gemeindefeuerwehren. Sie können von den Gemeindefeuerwehren für
+
+1
+
+SRSZ 1.2.2019
+
+7
+
+530.110
 Hilfeleistungen beigezogen werden und unterstehen bei den gemeinsamen Einsätzen deren Kommando.
 2
 Die Betriebe müssen die vom zuständigen Amt vorgeschriebenen Einrichtungen, Ausrüstungen, Geräte, Maschinen, Fahrzeuge und Gerätelokale bereitstellen.
 3
 Die Träger der Betriebsfeuerwehren erlassen ein Betriebs-Feuerwehrreglement,
 das die Anforderungen von § 28 zu erfüllen hat.
-1
 
 C. Stützpunktfeuerwehren
 § 30
@@ -485,9 +489,6 @@ sie die Hilfe des kantonalen Chemiestabes beanspruchen.
 Der Kanton übernimmt die ungedeckten Kosten der Einsätze der Chemiewehr.
 1
 
-8
-
-530.110
 § 33
 
 c) Einsätze bei Ereignissen auf Nationalstrassen
@@ -500,6 +501,10 @@ unterstellen.
 3
 Der Kanton übernimmt die ungedeckten Kosten solcher Einsätze.
 1
+
+8
+
+530.110
 
 D. Strahlenwehr
 § 34
@@ -538,7 +543,6 @@ erklärt werden können.
 
 2. Anforderungen
 
-1
 Die Gemeinde-, Betriebs- und Stützpunktfeuerwehren sind gemäss den kantonalen Vorgaben so aus- und weiterzubilden, dass sie rasch und wirkungsvoll
 eingesetzt werden können. Die Gemeinden und Betriebe beteiligten sich hälftig
 an den Kosten der von den Angehörigen ihrer Feuerwehren absolvierten Aus- und
@@ -548,12 +552,7 @@ Die Ernennung und Beförderung von Feuerwehrspezialisten, -kader, -instruktoren 
 3
 Die Ernennung und Beförderung der Feuerwehrinstruktoren und -fachinstruktoren erfolgen durch das zuständige Amt. Die übrigen Ernennungen und
 Beförderungen sind Sache der Gemeinden und Betriebe.
-
-SRSZ 1.1.2015
-
-9
-
-530.110
+1
 
 F. Alarmierung
 § 37
@@ -563,15 +562,21 @@ Alarmzentrale
 Der Kanton betreibt eine Alarmzentrale, die:
 a) Meldungen über Ereignisse entgegennimmt, die den Einsatz der Feuerwehr
 erfordern;
+
+1
+
+SRSZ 1.2.2019
+
+9
+
+530.110
 b) das Aufgebot der zuständigen Gemeinde-, Betriebs- und Stützpunktfeuerwehr und allenfalls weiterer Kräfte auslöst und
 c) nach Möglichkeit den Einsatz der aufzubietenden Kräfte koordiniert, solange
 der Einsatz nicht vor Ort geleitet werden kann.
 2
 Der Regierungsrat regelt die Zuständigkeiten und die Finanzierung.
-1
 
 VI. Finanzierung des Feuerschutzes
-
 § 38
 
 1. Ersatzabgabe
@@ -597,11 +602,12 @@ ebenfalls eine abgestufte Pauschale festlegen.
 1
 2
 
-§ 40
+§ 40 7
 
 2. Feuerwehrbeitrag
 
-Die Gemeinden können durch besonderen Beschluss der Gemeindeversammlung einen Feuerwehrbeitrag einführen, der von den Gebäude- und Anlageeigentümern erhoben wird.
+Die Gemeinden können durch Beschluss der Stimmberechtigten einen Feuerwehrbeitrag einführen, der von den Gebäude- und Anlageeigentümern erhoben
+wird.
 2
 Der Feuerwehrbeitrag wird nach dem Neubauwert bemessen. Er darf 0.25
 Promille dieses Wertes nicht überschreiten.
@@ -611,9 +617,6 @@ die Veranlagung des Feuerwehrbeitrages notwendigen Unterlagen zur Verfügung
 zu stellen.
 1
 
-10
-
-530.110
 § 41
 
 3. Veranlagung
@@ -627,7 +630,10 @@ Beschwerde an das kantonale Verwaltungsgericht erhoben werden.
 1
 2
 
-§ 42 7
+10
+
+530.110
+§ 42 8
 
 4. Kostendeckung
 
@@ -652,14 +658,14 @@ im Rahmen dieser Vorgaben fest.
 
 5. Besoldung und Versicherung
 
-1
 Die Gemeinden haben die Hilfe- und Dienstleistungen der Gemeinde- und
 Stützpunktfeuerwehren angemessen zu besolden.
 2
 Die Gemeinden und die Betriebe mit einer Betriebsfeuerwehr sind verpflichtet,
 die für die Feuerwehr notwendigen Personen-, Sach- und Haftpflichtversicherungen abzuschliessen.
+1
 
-§ 44 8
+§ 44 9
 
 6. Kantonsbeiträge
 
@@ -678,16 +684,17 @@ können bis auf 50% erhöht werden, wenn ein Objekt oder eine Beschaffung
 einem regionalen Nutzen dient.
 1
 
-SRSZ 1.1.2015
-
-11
-
-530.110
 § 45
 
 7. Gebühren
 
 Der Regierungsrat bezeichnet die gebührenpflichtigen Tätigkeiten des zuständigen Amtes und legt die Gebührenansätze fest.
+
+SRSZ 1.2.2019
+
+11
+
+530.110
 VII. Schlussbestimmungen
 § 46
 
@@ -703,11 +710,11 @@ f) die Duldungs- und Mitwirkungspflicht verletzt (§ 22);
 g) die Feuerwehrpflicht verletzt (§ 25).
 2
 Ist das Verhalten auch nach einem anderen Erlass strafbar, namentlich nach
-dem Planungs- und Baugesetz vom 14. Mai 1987, 9 gilt die vorliegende Strafbestimmung nur subsidiär.
+dem Planungs- und Baugesetz vom 14. Mai 1987, 10 gilt die vorliegende Strafbestimmung nur subsidiär.
 3
 Die Strafverfolgung verjährt in sieben Jahren. Im Übrigen richtet sich das
 Verfahren nach den Vorschriften der Schweizerischen Strafprozessordnung vom
-5. Oktober 2007. 10
+5. Oktober 2007. 11
 1
 
 § 47
@@ -727,44 +734,45 @@ anzupassen.
 
 3. Aufhebung und Änderung von Erlassen
 
-Mit dem Inkrafttreten dieses Erlasses wird die Verordnung über die Schadenwehr vom 27. Januar 1994 11 aufgehoben.
+Mit dem Inkrafttreten dieses Erlasses wird die Verordnung über die Schadenwehr vom 27. Januar 1994 12 aufgehoben.
 2
 Die nachstehenden Erlasse werden wie folgt geändert:
 1
 
-a) Steuergesetz vom 9. Februar 2000 12
+a) Steuergesetz vom 9. Februar 2000 13
 
 § 25 Bst. f
 (Der Einkommenssteuer sind nicht unterworfen:)
-12
-
-530.110
-
 f) der Sold für Milizfeuerwehrdienst bis zum Betrag von jährlich Fr. 5000.--,
 der Sold für Militär- und Schutzdienst sowie das Taschengeld für Zivildienst;
-b) Verordnung über die Kantonspolizei vom 22. März 2000 13
+b) Verordnung über die Kantonspolizei vom 22. März 2000 14
 
 § 19 Bst. b
 (Die Kantonspolizei kann vorübergehend Personen von einem Ort wegweisen
 oder fernhalten, wenn sie):
+
+12
+
+530.110
+
 b) Einsätze zur Wiederherstellung oder Aufrechterhaltung der Sicherheit und
 Ordnung, insbesondere durch Polizeikräfte, Feuerwehr oder Rettungsdienste,
 behindern;
 c) Kantonale Verordnung zum Bundesgesetz über den Schutz der Gewässer
-vom 19. April 2000 14
+vom 19. April 2000 15
 
 § 25 Überschrift, Abs. 1 und 3
 
 1. Feuerwehr
 
-1
 Der Gemeinde obliegt die Sorge für die Gewässer vor Ort und die örtliche Hilfeleistung bei drohenden oder eingetretenen Gewässerverschmutzungen.
 3
 Im Übrigen gilt die Verordnung über den Feuerschutz vom 12. Dezember 2012
 sowie das Gesetz über den Bevölkerungsschutz und den Zivilschutz vom
-16. März 2005. 15
+16. März 2005. 16
+1
 
-§ 49 16
+§ 49 17
 
 4. Referendum, Publikation, Inkrafttreten
 
@@ -772,14 +780,15 @@ Dieses Gesetz unterliegt dem Referendum gemäss §§ 34 oder 35 der Kantonsverfa
 2
 Es wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 3
-Der Regierungsrat wird mit dem Vollzug beauftragt und bestimmt den Zeitpunkt des lnkrafttretens. 17
+Der Regierungsrat wird mit dem Vollzug beauftragt und bestimmt den Zeitpunkt des lnkrafttretens. 18
 1
 
 1
 
 Dieses Gesetz wurde als dem fakultativen Referendum unterstehende Verordnung erlassen: GS
 23-61 mit Änderungen vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung,
-GS 23-97) und vom 21. Mai 2014 (KRB Entlastungsprogramm 2014-2017, GS 24-10d).
+GS 23-97), vom 21. Mai 2014 (KRB Entlastungsprogramm 2014-2017, GS 24-10d) und vom
+25. Oktober 2017 (GOG, GS 25-10i).
 2
 SRSZ 311.410.1.
 3
@@ -791,35 +800,32 @@ SRSZ 234.110.
 6
 Abs. 1 in der Fassung vom 21. Mai 2014.
 7
-Abs. 1 Bst. a in der Fassung vom 21. Mai 2014.
+Abs. 1 in der Fassung vom 25. Oktober 2017.
 8
-Abs. 3 in der Fassung vom 21. Mai 2014.
+Abs. 1 Bst. a in der Fassung vom 21. Mai 2014.
 9
-SRSZ 400.100.
+Abs. 3 in der Fassung vom 21. Mai 2014.
 10
-SR 312.0.
+SRSZ 400.100.
 11
-GS 18-381.
+SR 312.0.
 12
+GS 18-381.
+13
 SRSZ 172.200.
-
-SRSZ 1.1.2015
-
-13
-
-530.110
-13
-
+14
 SRSZ 520.110.
-SRSZ 712.110.
 15
-SRSZ 512.100.
+SRSZ 712.110.
 16
-Überschrift, Abs. 1 und 2 in der Fassung vom 17. Dezember 2013.
+SRSZ 512.100.
 17
+Überschrift, Abs. 1 und 2 in der Fassung vom 17. Dezember 2013.
+18
 Am 1. Januar 2013 in Kraft getreten (Abl 2013 813); Änderungen vom 17. Dezember 2013
-am 1. Januar 2014 (Abl 2013 2974) und vom 21. Mai 2014 am 1. Januar 2015 (Abl 2014
-2178) in Kraft getreten.
-14
+am 1. Januar 2014 (Abl 2013 2974), vom 21. Mai 2014 am 1. Januar 2015 (Abl 2014 2178)
+und vom 25. Oktober 2017 am 1. Juli 2018 (Abl 2018 498) in Kraft getreten.
 
-14
+SRSZ 1.2.2019
+
+13
