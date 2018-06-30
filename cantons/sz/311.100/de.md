@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "311.100"
 title: "Gesetz über die Wirtschaftsförderung"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/82989/de"
+version: "2018-07-01"
+source: "https://www.lexfind.ch/tolv/82991/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16807"
 format: "pdf-layout"
 ---
@@ -69,10 +69,13 @@ beschliesst:
 <sup>1</sup> Der Regierungsrat ist zuständig für:
 
 - a) den Abschluss von Programmvereinbarungen mit dem Bund (Art. 16 Abs. 2 Bundesgesetz über Regionalpolitik);
-- b) den Abschluss von Leistungsvereinbarungen mit den regionalen Entwicklungsträgern (Art. 5 und 15 Abs. 2 Bundesgesetz über Regionalpolitik);
+- b) den Abschluss von Leistungsvereinbarungen mit den regionalen Entwicklungs-
+
+trägern (Art. 5 und 15 Abs. 2 Bundesgesetz über Regionalpolitik);
+
 - c) die Regelung der weiteren Zuständigkeiten, namentlich für die Zusicherung von Leistungen nach §§ 3 und 3a.
 
-<sup>2</sup> Die Gemeindeversammlung beschliesst über Massnahmen nach § 3 Abs. 1 Bst. d und e. Sie kann diese Befugnisse generell oder im Einzelfall dem Gemeinderat übertragen und ihn ermächtigen, Grundstücke zu Gewerbe-, Industrie- und Dienstleistungszwecken an Interessenten zu bestimmten Bedingungen abzugeben.
+<sup>2</sup> Die Stimmberechtigten beschliessen über Massnahmen nach § 3 Abs. 1 Bst. d und e. Sie können diese Befugnisse generell oder im Einzelfall dem Gemeinderat übertragen und ihn ermächtigen, Grundstücke zu Gewerbe-, Industrie- und Dienstleistungszwecken an Interessenten zu bestimmten Bedingungen abzugeben.
 
 ###### § 6[^9] Wirtschaftsrat
 
@@ -88,15 +91,15 @@ Der Regierungsrat bestellt eine Fachkommission, die ihn in Fragen der Wirtschaft
 
 <sup>3</sup> Der Regierungsrat wird mit dem Vollzug beauftragt. Er bestimmt den Zeitpunkt des Inkrafttretens.[^12]
 
-[^1]: GS 17-657 mit Änderungen vom 13. März 2002 (GS 20-244), vom 17. Dezember 2007 (GS 21-161), vom 25. September 2013 (KRB Anpassung an neue Kantonsverfassung, GS 23-80ac) und vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97).
+[^1]: GS 17-657 mit Änderungen vom 13. März 2002 (GS 20-244), vom 17. Dezember 2007 (GS 21-161), vom 25. September 2013 (KRB Anpassung an neue Kantonsverfassung, GS 23-80ac), vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97) und vom 25. Oktober 2017 (GOG; GS 25-10f).
 [^2]: Angenommen in der Volksabstimmung vom 21. Juni 1987 mit 7781 Ja gegen 5700 Nein (Abl 1987 604) und Änderung vom 13. März 2002 am 2. Juni 2002 mit 26 520 Ja gegen 8 993 Nein (Abl 2002 917).
 [^3]: Überschrift in der Fassung vom 17. Dezember 2007.
 [^4]: Überschrift und Abs. 1 Bst. b in der Fassung vom 17. Dezember 2007.
 [^5]: Überschrift und Abs. 1 Bst. a, b, c und f in der Fassung vom 17. Dezember 2007. Abs. 1 Bst. g und h sowie Abs. 2 aufgehoben am 17. Dezember 2007; bisheriger Abs. 3 wird zu Abs. 2.
 [^6]: Neu eingefügt am 17. Dezember 2007.
 [^7]: Überschrift, Abs. 1 und 2 in der Fassung vom 17. Dezember 2007.
-[^8]: Fassung vom 17. Dezember 2007.
+[^8]: Abs. 1 in der Fassung vom 17. Dezember 2007; Abs. 2 in der Fassung vom 25. Oktober 2017.
 [^9]: Überschrift in der Fassung vom 17. Dezember 2007.
 [^10]: Aufgehoben am 25. September 2013.
 [^11]: Überschrift, Abs. 1 und 3 in der Fassung vom 17. Dezember 2013.
-[^12]: 1. Januar 1988 (GS 17-659); Änderungen vom 13. März 2002 am 1. Juli 2002 (Abl 2002 1090), vom 17. Dezember 2007 am 1. Januar 2008 (Abl 2008 419), vom 25. September 2013 am 1. Januar 2014 (Abl 2013 2851) und vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) in Kraft getreten.
+[^12]: 1. Januar 1988 (GS 17-659); Änderungen vom 13. März 2002 am 1. Juli 2002 (Abl 2002 1090), vom 17. Dezember 2007 am 1. Januar 2008 (Abl 2008 419), vom 25. September 2013 am 1. Januar 2014 (Abl 2013 2851), vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) und vom 25. Oktober 2017 am 1. Juli 2018 (Abl 2018 498) in Kraft getreten.
