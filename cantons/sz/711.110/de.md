@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "711.110"
 title: "Einführungsgesetz zum Umweltschutzgesetz"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/84944/de"
+version: "2018-07-01"
+source: "https://www.lexfind.ch/tolv/84946/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17214"
 format: "pdf"
 ---
@@ -26,7 +26,6 @@ I. Allgemeine Bestimmungen
 
 1. Geltungsbereich
 
-1
 Dieses Gesetz stellt den Vollzug des Bundesrechts über den Schutz der Umwelt
 sicher.
 2
@@ -36,6 +35,7 @@ zum Schutze der Umwelt durch Kanton, Bezirke und Gemeinden.
 Abweichende Vorschriften zu anderen Bundesgesetzen, die dem Schutze des
 Menschen und seiner natürlichen Umwelt dienen, sowie Regelungen anderer
 kantonaler Erlasse in verwandten Bereichen bleiben vorbehalten.
+1
 
 §2
 
@@ -48,7 +48,6 @@ Grundeigentümer, Inhaber, Verursacher usw. gelten für Personen beider Geschlec
 3. Zuständigkeiten
 a) Regierungsrat
 
-1
 Der Regierungsrat übt die Oberaufsicht über den Vollzug der Umweltschutzgesetzgebung aus. Er regelt Zuständigkeit und Verfahren des Vollzugs, soweit
 dieses Gesetz keine Bestimmungen enthält.
 2
@@ -58,16 +57,17 @@ anderer Massnahmen zum Schutze des Menschen und seiner natürlichen Umwelt diene
 an.
 3
 Er kann Normen und Richtlinien von Fachinstanzen als verbindlich erklären.
+1
 
 §4
 
 b) Departement
 
-1
 Das vom Regierungsrat bezeichnete Departement nimmt für den Regierungsrat
 die Aufsicht über den Schutz der Umwelt und die Tätigkeit der damit beauftragten Behörden, Amtsstellen und Privaten wahr.
+1
 
-SRSZ 1.1.2015
+SRSZ 1.2.2019
 
 1
 
@@ -124,21 +124,21 @@ II. Abfallbewirtschaftung
 1. Abfallplanung
 
 Der Regierungsrat erlässt die Abfallplanung (Art. 31 USG).
+2
 Er legt das Einzugsgebiet für Siedlungsabfälle fest (Art. 31b USG). Für die
 übrigen Abfälle kann er ebenfalls Einzugsgebiete festlegen (Art. 31c USG).
 3
 Die Abfallplanung ist für die Gemeinden und Zweckverbände verbindlich.
 1
-2
 
 2
 
 711.110
-§9
+§93
 
 2. Abfallreglemente
 
-Die Gemeindeversammlung erlässt ein Reglement über die Abfallentsorgung.
+Die Stimmberechtigten erlassen ein Reglement über die Abfallentsorgung.
 Dieses muss mindestens Bestimmungen enthalten über:
 a) die Entsorgungspflicht;
 b) die Durchführung der Abfallentsorgung;
@@ -163,13 +163,13 @@ Die Gemeinden betreiben öffentliche Abfallbeseitigungsanlagen für Siedlungsabf
 
 b) Benützungs- und Entsorgungspflicht
 
+1
 Die Inhaber von Siedlungsabfällen sind verpflichtet, für deren Beseitigung
 ausschliesslich die öffentlichen Abfall- und Sammeleinrichtungen ihrer Wohnbzw. Standortgemeinde zu benützen. Für kompostierbare Abfälle und Wertstoffe
 (Alttextilien, Altpapier usw.) kann die Gemeinde eine andere Entsorgung zulassen.
 2
 Abfälle aus dem öffentlichen Strassenunterhalt und der öffentlichen Abwasserreinigung werden von den Trägern dieser Anlagen entsorgt. Abfälle, deren Inhaber unbekannt oder zahlungsunfähig sind, werden von der Gemeinde entsorgt.
 Für die Entsorgung der übrigen Abfälle ist deren Inhaber selbst verantwortlich.
-1
 
 § 12
 
@@ -178,6 +178,7 @@ c) Ablagerungsverbot
 Das Entsorgen, Abstellen oder Lagern von Abfällen, insbesondere auch das
 Abstellen und Lagern von Altfahrzeugen und ausgediente Geräten aller Art sowie
 Bestandteilen davon, ist ausserhalb der dafür vorgesehenen Anlagen verboten.
+
 § 13
 
 d) Bewilligung
@@ -187,6 +188,11 @@ Abfallanlagen und Deponien dürfen der kantonalen Abfallplanung nicht widersprec
 2
 Errichtung und Betrieb bedürfen einer Bewilligung der kantonalen Umweltschutzfachstelle (Art. 30e, 30h USG).
 
+SRSZ 1.2.2019
+
+3
+
+711.110
 § 14
 
 4. Deponien und andere durch Abfälle belastete Standorte
@@ -194,16 +200,9 @@ a) Kataster
 
 Die kantonale Umweltschutzfachstelle erstellt den öffentlich zugänglichen
 Kataster der belasteten Standorte (Art. 32c Abs. 2 USG) und führt diesen nach.
-
-1
-
-SRSZ 1.1.2015
-
-3
-
-711.110
-Sie teilt den Inhabern der Standorte die zur Eintragung in den Kataster vorgesehenen Angaben mit und gibt ihnen Gelegenheit dazu Stellung zu nehmen.
 2
+Sie teilt den Inhabern der Standorte die zur Eintragung in den Kataster vorgesehenen Angaben mit und gibt ihnen Gelegenheit dazu Stellung zu nehmen.
+1
 
 § 15
 
@@ -254,12 +253,12 @@ a) Bauzonen
 Die Gemeinden sorgen dafür,
 a) dass die Anforderungen betreffend Lärmschutz in neuen Bauzonen erfüllt
 werden (Art. 24 Abs. 1 USG);
-b) dass in rechtskräftig ausgeschiedenen, aber noch nicht erschlossenen
-Bauzonen die Einhaltung der Planungswerte geprüft und nötigenfalls das
-Geeignete angeordnet wird (Art. 24 Abs. 2 USG).
 4
 
 711.110
+b) dass in rechtskräftig ausgeschiedenen, aber noch nicht erschlossenen
+Bauzonen die Einhaltung der Planungswerte geprüft und nötigenfalls das
+Geeignete angeordnet wird (Art. 24 Abs. 2 USG).
 § 20
 
 b) Bauten und Anlagen
@@ -286,7 +285,7 @@ wenn die Immissionsgrenzwerte überschritten sind (Art. 22 USG).
 
 3. Schall- und Laserschutz
 
-Die Gemeinden vollziehen die Bestimmungen der Schall- und Laserverordnung. 3
+Die Gemeinden vollziehen die Bestimmungen der Schall- und Laserverordnung. 4
 § 22
 
 4. Bodenschutz
@@ -312,16 +311,16 @@ a) für die Entsorgung aller Abfälle, deren Inhaber unbekannt oder zahlungsunf�
 b) für die Sanierung einer Altlast, wenn die Kosten keinem Verursacher überbunden werden können.
 3
 Kann der Gemeinde die volle Kostentragung für die Entsorgung von Sonderabfällen oder die Sanierung einer Altlast gemäss Abs. 2 nicht zugemutet werden,
-so leistet der Kanton Beiträge von mindestens 50 Prozent an die Restkosten
-nach Abzug allfälliger Abgeltungen des Bundes. Der Regierungsrat legt die Höhe
-der Beiträge im Einzelfall abschliessend fest.
 1
 
-SRSZ 1.1.2015
+SRSZ 1.2.2019
 
 5
 
 711.110
+so leistet der Kanton Beiträge von mindestens 50 Prozent an die Restkosten
+nach Abzug allfälliger Abgeltungen des Bundes. Der Regierungsrat legt die Höhe
+der Beiträge im Einzelfall abschliessend fest.
 § 24
 
 2. Abfallgebühren
@@ -357,11 +356,11 @@ Im Reglement kann die Grundgebühr differenziert ausgestaltet werden.
 
 c) Mengengebühr
 
+1
 Die Mengengebühr hat die übrigen Kosten für die Entsorgung des Kehrichts zu
 decken.
 2
 Sie wird von den Verursachern nach Gewicht oder Volumen des Kehrichts erhoben. Die Bemessungskriterien können kombiniert werden.
-1
 
 § 27
 
@@ -376,20 +375,21 @@ Der Kanton leistet an Abfallanlagen Beiträge von 20 Prozent, sofern und solange
 1
 
 § 28
+1
+
+6
 
 b) Beitragsverfahren
 
 Die anrechenbaren Kosten bestimmen sich nach der Bundesgesetzgebung.
+
+711.110
 Mit einem beitragsberechtigten Vorhaben darf erst begonnen werden, wenn vom
 Kanton eine Beitragszusicherung erteilt worden ist.
 3
 Der Regierungsrat regelt die Einzelheiten des Beitragsverfahrens.
-1
 2
 
-6
-
-711.110
 § 29
 
 c) Rückforderung
@@ -401,7 +401,7 @@ Die Ansprüche des Kantons verjähren zehn Jahre nach ihrer Entstehung.
 1
 
 V. Verfahrensbestimmungen
-§ 30 4
+§ 30 5
 
 1. Allgemeines
 
@@ -427,6 +427,7 @@ Ausführungsrecht stützen, die Rechtsmittel des kantonalen Rechts ergreifen.
 
 3. Sicherstellung
 
+1
 Zur Sicherstellung der Erfüllung der an eine Bewilligung geknüpften Bedingungen und Auflagen kann die zuständige Behörde eine angemessene Sicherheit
 (Abschluss einer Versicherung, Solidarbürgschaft, Kaution usw.) verlangen.
 2
@@ -435,8 +436,7 @@ Bedingungen und Auflagen können auf Kosten des Gesuchstellers im Grundbuch ange
 Zudem steht dem Gemeinwesen für alle Forderungen, die sich auf die Umweltschutzgesetzgebung des Bundes und des Kantons sowie das Abfallreglement der
 Gemeinde stützen und für die der Grundeigentümer haftet, ein gesetzliches
 Grundpfandrecht gemäss den Bestimmungen des Einführungsgesetzes zum
-schweizerischen Zivilgesetzbuch 5 zu.
-1
+schweizerischen Zivilgesetzbuch 6 zu.
 
 § 33
 
@@ -444,15 +444,18 @@ schweizerischen Zivilgesetzbuch 5 zu.
 
 Für Enteignungen durch Kanton, Bezirke und Gemeinden gilt das kantonale
 Enteignungs- und Schätzungsverfahren.
-2
-Der Regierungsrat kann Zweckverbänden und anderen öffentlich- oder privatrechtlichen Körperschaften für Massnahmen des Umweltschutzes das Enteignungsrecht erteilen.
+
 1
 
-SRSZ 1.1.2015
+SRSZ 1.2.2019
 
 7
 
 711.110
+Der Regierungsrat kann Zweckverbänden und anderen öffentlich- oder privatrechtlichen Körperschaften für Massnahmen des Umweltschutzes das Enteignungsrecht erteilen.
+
+2
+
 § 34
 
 5. Zutrittsrecht und Auskunftspflicht
@@ -465,7 +468,7 @@ Sie haben Untersuchungen in und um die Anlagen zu dulden.
 3
 Das zuständige Departement gibt Kontrollausweise ab.
 
-§ 35 6
+§ 35 7
 
 6. Ersatzvornahme
 
@@ -483,7 +486,7 @@ kann die betroffene Gemeinde nach den Vorschriften des Verwaltungsrechtspflegege
 1
 
 VI. Straf-, Übergangs- und Schlussbestimmungen
-§ 36 7
+§ 36 8
 
 1. Strafbestimmungen
 a) Strafbare Widerhandlungen
@@ -504,18 +507,18 @@ Vorbehalten bleiben die Strafbestimmungen des Bundesrechts.
 
 b) Mitteilungspflicht
 
-1
 Alle Polizeirapporte sowie die Verfügungen und Urteile der Strafbehörden, die
 sich auf das Umweltschutzgesetz oder dessen Ausführungsrecht stützen, sind
+1
+
+8
+
+711.110
 der kantonalen Umweltschutzfachstelle und dem betreffenden Gemeinwesen
 mitzuteilen.
 2
 Die kantonale Umweltschutzfachstelle kann im Strafverfahren Parteirechte
 ausüben.
-
-8
-
-711.110
 § 38
 
 2. Anpassung kommunaler Erlasse
@@ -526,8 +529,8 @@ Abfallreglemente, die Bestimmungen dieses Erlasses, insbesondere dem Verursacher
 3. Aufhebung von Erlassen
 
 Mit dem Inkrafttreten dieses Erlasses wird die Kantonale Vollzugsverordnung
-zum Bundesgesetz über den Umweltschutz vom 18. September 1985 8 aufgehoben.
-§ 39a 9
+zum Bundesgesetz über den Umweltschutz vom 18. September 1985 9 aufgehoben.
+§ 39a 10
 
 4. Übergangsbestimmung
 
@@ -539,7 +542,7 @@ Die Abgeltungen betragen 30% der anrechenbaren Kosten gemäss Bundesrecht.
 Die Abgeltungen werden längstens für bis am 31. Dezember 2025 abgeschlossene Massnahmen gewährt. Sie werden rückwirkend für alle Schiessanlagen
 geleistet, die nach dem 1. Januar 2001 saniert worden sind.
 
-§ 40 10
+§ 40 11
 
 5. Referendum, Publikation, Inkrafttreten
 
@@ -547,50 +550,66 @@ Dieses Gesetz unterliegt dem Referendum gemäss §§ 34 oder 35 der Kantonsverfa
 2
 Es wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 3
-Der Regierungsrat bestimmt nach der Genehmigung durch den Bund 11 den
-Zeitpunkt des Inkrafttretens. 12
+Der Regierungsrat bestimmt nach der Genehmigung durch den Bund 12 den
+Zeitpunkt des Inkrafttretens. 13
 1
 
 1
 Dieses Gesetz wurde als dem fakultativen Referendum unterstehende Verordnung erlassen: GS
 19-603 mit Änderungen vom 19. September 2007 (PBG, GS 21-146b), vom 24. Oktober 2007
-(VRP, GS 21-148h), vom 15. September 2010 (GS 22-114) und vom 17. Dezember 2013 (RRB
-Anpassung an neue Kantonsverfassung, GS 23-97).
+(VRP, GS 21-148h), vom 15. September 2010 (GS 22-114), vom 17. Dezember 2013 (RRB
+Anpassung an neue Kantonsverfassung, GS 23-97) und vom 25. Oktober 2017 (GOG, GS 2510m).
 2
 SR 814.01.
 3
+
+Abs. 1 in der Fassung vom 25. Oktober 2017.
+
 4
-5
-6
-7
-8
-9
 
 SR 814.49.
+
+5
+
 Abs. 1 in der Fassung vom 19. September 2007.
-SRSZ 210.100.
-Abs. 3 Satz 2 aufgehoben am 24. Oktober 2007.
-Abs. 1 Einleitungssatz in der Fassung vom 17. Dezember 2013.
-GS 17-707.
-Neu eingefügt am 15. September 2010.
 
-10
-
-Überschrift, Abs. 1 und 2 in der Fassung vom 17. Dezember 2013.
-
-SRSZ 1.1.2015
+SRSZ 1.2.2019
 
 9
 
 711.110
+6
+
+SRSZ 210.100.
+
+7
+
+Abs. 3 Satz 2 aufgehoben am 24. Oktober 2007.
+
+8
+
+Abs. 1 Einleitungssatz in der Fassung vom 17. Dezember 2013.
+
+9
+
+GS 17-707.
+
+10
+
+Neu eingefügt am 15. September 2010.
+
 11
 
-Vom Eidg. Departement für Umwelt, Verkehr, Energie und Kommunikation am 21. September
-2000 genehmigt
+Überschrift, Abs. 1 und 2 in der Fassung vom 17. Dezember 2013.
+
 12
+
+Vom Eidg. Departement für Umwelt, Verkehr, Energie und Kommunikation am 21. September
+2000 genehmigt.
+13
 1. Januar 2001 (Abl 2000 1900). Änderungen vom 19. September 2007 am 1. Juli 2008 (Abl
 2008 1314), vom 24. Oktober 2007 am 1. Januar 2009 (Abl 2008 2697), vom 15. September
-2010 am 1. Januar 2011 (Abl 2010 2705) und vom 17. Dezember 2013 am 1. Januar 2014 (Abl
-2013 2974) in Kraft getreten.
+2010 am 1. Januar 2011 (Abl 2010 2705), vom 17. Dezember 2013 am 1. Januar 2014 (Abl
+2013 2974) und vom 25. Oktober 2017 am 1. Juli 2018 (Abl 2018 498) in Kraft getreten.
 
 10
