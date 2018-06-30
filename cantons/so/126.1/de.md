@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "126.1"
 title: "Gesetz über das Staatspersonal"
 lang: "de"
-version: "2017-10-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/126.1/versions/4629/show_as_json"
+version: "2018-07-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/126.1/versions/4726/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15992"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Gesetz über das Staatspersonal
 
-Vom 27.09.1992 (Stand 01.10.2017)
+Vom 27.09.1992 (Stand 01.07.2018)
 
 Der Kantonsrat von Solothurn
 
@@ -216,6 +216,8 @@ beschliesst:
 
 <sup>2</sup> Die Frist für die Kündigung des Anstellungsverhältnisses nach Ablauf der Probezeit beträgt beidseitig drei Monate. Wenn das Anstellungsverhältnis bis zu einem Jahr eingegangen wird, beträgt die Kündigungsfrist beidseitig einen Monat. Wird eine Stelle aufgehoben und kann der betroffenen Person kein anderer Arbeitsbereich zugewiesen werden, beträgt die Kündigungsfrist für den Arbeitgeber sechs Monate. Vorbehalten bleibt Absatz 3.
 
+<sup>2<sup>bis</sup></sup> Bei einer Kündigung gemäss § 27 Absatz 4 Buchstabe d beträgt die Kündigungsfrist für den Arbeitgeber sechs Monate.\*
+
 <sup>3</sup> Im Anstellungsvertrag kann eine längere Kündigungsfrist vereinbart werden. Sie darf sechs Monate nicht übersteigen.
 
 <sup>4</sup> Die Kündigung wird auf Ende eines Monats ausgesprochen. Sie hat beidseits schriftlich zu erfolgen.
@@ -249,9 +251,10 @@ beschliesst:
 
 <sup>4</sup> Wesentliche Gründe liegen vor, wenn
 
-- a) die Arbeitsstelle aufgehoben wird und die Zuweisung eines andern Arbeitsbereiches nicht möglich ist;
+- a)\* die Arbeitsstelle ganz oder teilweise aufgehoben wird und die Zuweisung eines andern Arbeitsbereiches nicht möglich ist;
 - b) der oder die Angestellte wegen mangelnder Eignung (Fach-, Führungs- oder Sozialkompetenz) nicht in der Lage ist, seine oder ihre Aufgaben zu erfüllen oder wenn er oder sie ungenügende Leistungen erbringt oder sein oder ihr Verhalten zu berechtigten Klagen Anlass gibt;
-- c) der oder die Angestellte eine strafbare Handlung begangen hat, die nach Treu und Glauben mit der korrekten Aufgabenerfüllung nicht vereinbar ist.
+- c)\* der oder die Angestellte eine strafbare Handlung begangen hat, die nach Treu und Glauben mit der korrekten Aufgabenerfüllung nicht vereinbar ist;
+- d)\* dem oder der Angestellten geänderte Anstellungsbedingungen gemäss § 35<sup>bis</sup> unterbreitet werden und dieser oder diese sich innert Monatsfrist damit nicht einverstanden erklärt.
 
 <sup>5</sup> Eine Kündigung durch die Anstellungsbehörde nach Absatz 4 Buchstabe b kann nur ausgesprochen werden, wenn dem oder der Angestellten vorgängig eine angemessene Bewährungsfrist eingeräumt und für den Fall der Nichtbewährung die Kündigung angedroht worden ist. Die Verordnung regelt das Verfahren.
 
@@ -329,7 +332,7 @@ Einzelheiten regelt der Regierungsrat in der Verordnung.
 
 ## 2.3. Inhalt des Dienstverhältnisses
 
-### 2.3.1. Pflichten
+### 2.3.1. Pflichten und Umgestaltung des Anstellungsverhältnisses\*
 
 ###### § 34\* …
 
@@ -338,6 +341,10 @@ Einzelheiten regelt der Regierungsrat in der Verordnung.
 <sup>1</sup> Staatsbedienstete sind verpflichtet, ihre dienstlichen Aufgaben gewissenhaft zu erfüllen und sich den aktuellen Wissensstand in ihrem Fachgebiet anzueignen.\*
 
 <sup>2</sup> Sie können verpflichtet werden, vorübergehend oder dauernd andere zumutbare Aufgaben innerhalb des Staatsdienstes zu erfüllen.
+
+###### § 35<sup>bis</sup>\* Umgestaltung des Anstellungsverhältnisses
+
+<sup>1</sup> Der Arbeitgeber kann Staatsbediensteten im Zusammenhang mit einer Reorganisation die Umgestaltung des Anstellungsverhältnisses mit zumutbar geänderten Arbeitsbedingungen anbieten, welche spätestens nach Ablauf einer Frist von sieben Monaten auf den Ersten des darauffolgenden Monats in Kraft treten soll.
 
 ###### § 36\* Arbeitszeit
 
@@ -464,7 +471,7 @@ Einzelheiten regelt der Regierungsrat in der Verordnung.
 - a) während der Probezeit für die Dauer von sechs Monaten;
 - b) nach Ablauf der Probezeit für die Dauer von zwölf Monaten.
 
-<sup>2</sup> Während krankheits- oder unfallbedingten Absenzen besteht kein Anspruch auf die Ausrichtung von Zulagen für Bereitschaftsdienste, Nachtdienste, unregelmässige Arbeitszeiten oder Sondereinsätze. Der Anspruch auf Lohnfortzahlung kann gekürzt werden, wenn der Arbeitnehmer oder die Arbeitnehmerin die Krankheit oder den Unfall vorsätzlich oder grobfahrlässig herbeigeführt hat.\*
+<sup>2</sup> Während krankheits- oder unfallbedingten Absenzen besteht Anspruch auf die Ausrichtung von Zulagen für Bereitschaftsdienste, Nachtdienste, unregelmässige Arbeitszeiten oder Sondereinsätze. Der Anspruch auf Lohnfortzahlung kann gekürzt werden, wenn der Arbeitnehmer oder die Arbeitnehmerin die Krankheit oder den Unfall vorsätzlich oder grobfahrlässig herbeigeführt hat.\*
 
 <sup>3</sup> Der Regierungsrat beziehungsweise das zuständige Organ nach § 2<sup>bis</sup> regelt den Anspruch auf Lohnfortzahlung für Arbeitnehmer und Arbeitnehmerinnen im befristeten Anstellungsverhältnis.\*
 
@@ -791,10 +798,16 @@ GS 92, 594
 | 27.01.2016 | 01.06.2016 | § 47<sup>novies</sup> | eingefügt | GS 2016, 3 |
 | 09.05.2017 | 01.10.2017 | § 2<sup>bis</sup> | eingefügt | GS 2017, 19 |
 | 09.05.2017 | 01.10.2017 | § 19 Abs. 2 | geändert | GS 2017, 19 |
+| 09.05.2017 | 01.07.2018 | § 26 Abs. 2<sup>bis</sup> | eingefügt | GS 2017, 18 |
+| 09.05.2017 | 01.07.2018 | § 27 Abs. 4, a) | geändert | GS 2017, 18 |
+| 09.05.2017 | 01.07.2018 | § 27 Abs. 4, c) | geändert | GS 2017, 18 |
+| 09.05.2017 | 01.07.2018 | § 27 Abs. 4, d) | eingefügt | GS 2017, 18 |
 | 09.05.2017 | 01.10.2017 | § 28 Abs. 4, a<sup>ter</sup>) | eingefügt | GS 2017, 19 |
 | 09.05.2017 | 01.10.2017 | § 31 Abs. 2 | eingefügt | GS 2017, 19 |
 | 09.05.2017 | 01.10.2017 | § 33 Abs. 2 | geändert | GS 2017, 19 |
 | 09.05.2017 | 01.10.2017 | § 33 Abs. 4 | aufgehoben | GS 2017, 19 |
+| 09.05.2017 | 01.07.2018 | Titel 2.3.1. | geändert | GS 2017, 18 |
+| 09.05.2017 | 01.07.2018 | § 35<sup>bis</sup> | eingefügt | GS 2017, 18 |
 | 09.05.2017 | 01.10.2017 | § 36 Abs. 2 | eingefügt | GS 2017, 19 |
 | 09.05.2017 | 01.10.2017 | § 39 Abs. 4<sup>bis</sup> | eingefügt | GS 2017, 19 |
 | 09.05.2017 | 01.10.2017 | § 45 Abs. 2 | geändert | GS 2017, 19 |
@@ -802,6 +815,7 @@ GS 92, 594
 | 09.05.2017 | 01.10.2017 | § 46 | Sachüberschrift geändert | GS 2017, 19 |
 | 09.05.2017 | 01.10.2017 | § 46 Abs. 1 | geändert | GS 2017, 19 |
 | 09.05.2017 | 01.10.2017 | § 46 Abs. 2 | aufgehoben | GS 2017, 19 |
+| 09.05.2017 | 01.07.2018 | § 47 Abs. 2 | geändert | GS 2017, 18 |
 | 09.05.2017 | 01.10.2017 | § 47 Abs. 3 | geändert | GS 2017, 19 |
 | 09.05.2017 | 01.10.2017 | § 47<sup>bis</sup> Abs. 2 | geändert | GS 2017, 19 |
 | 09.05.2017 | 01.10.2017 | § 47<sup>quater</sup> Abs. 1 | geändert | GS 2017, 19 |
@@ -853,10 +867,14 @@ GS 92, 594
 | § 26 | 08.11.2000 | 01.08.2001 | totalrevidiert | - |
 | § 26 | 22.03.2011 | 01.09.2011 | Sachüberschrift geändert | GS 9, 2011 |
 | § 26 Abs. 1 | 22.03.2011 | 01.09.2011 | geändert | GS 9, 2011 |
+| § 26 Abs. 2<sup>bis</sup> | 09.05.2017 | 01.07.2018 | eingefügt | GS 2017, 18 |
 | § 26<sup>bis</sup> | 22.03.2011 | 01.09.2011 | eingefügt | GS 9, 2011 |
 | § 27 | 08.11.2000 | 01.08.2001 | totalrevidiert | - |
 | § 27 Abs. 1 | 22.03.2011 | 01.09.2011 | geändert | GS 9, 2011 |
 | § 27 Abs. 2 | 22.03.2011 | 01.09.2011 | aufgehoben | GS 9, 2011 |
+| § 27 Abs. 4, a) | 09.05.2017 | 01.07.2018 | geändert | GS 2017, 18 |
+| § 27 Abs. 4, c) | 09.05.2017 | 01.07.2018 | geändert | GS 2017, 18 |
+| § 27 Abs. 4, d) | 09.05.2017 | 01.07.2018 | eingefügt | GS 2017, 18 |
 | § 27<sup>bis</sup> | 08.11.2000 | 01.08.2001 | eingefügt | - |
 | § 27<sup>ter</sup> | 08.11.2000 | 01.08.2001 | eingefügt | - |
 | § 28 | 08.11.2000 | 01.08.2001 | totalrevidiert | - |
@@ -870,8 +888,10 @@ GS 92, 594
 | § 33 | 08.11.2000 | 01.08.2001 | totalrevidiert | - |
 | § 33 Abs. 2 | 09.05.2017 | 01.10.2017 | geändert | GS 2017, 19 |
 | § 33 Abs. 4 | 09.05.2017 | 01.10.2017 | aufgehoben | GS 2017, 19 |
+| Titel 2.3.1. | 09.05.2017 | 01.07.2018 | geändert | GS 2017, 18 |
 | § 34 | 08.11.2000 | 01.08.2001 | aufgehoben | - |
 | § 35 Abs. 1 | 08.11.2000 | 01.08.2001 | geändert | - |
+| § 35<sup>bis</sup> | 09.05.2017 | 01.07.2018 | eingefügt | GS 2017, 18 |
 | § 36 | 21.02.2001 | 01.01.2004 | totalrevidiert | - |
 | § 36 Abs. 2 | 09.05.2017 | 01.10.2017 | eingefügt | GS 2017, 19 |
 | § 37 | 08.11.2000 | 01.08.2001 | totalrevidiert | - |
@@ -903,6 +923,7 @@ GS 92, 594
 | § 47 Abs. 1 | 27.01.2016 | 01.06.2016 | geändert | GS 2016, 3 |
 | § 47 Abs. 2 | 08.11.2000 | 01.08.2001 | geändert | - |
 | § 47 Abs. 2 | 27.01.2016 | 01.06.2016 | geändert | GS 2016, 3 |
+| § 47 Abs. 2 | 09.05.2017 | 01.07.2018 | geändert | GS 2017, 18 |
 | § 47 Abs. 3 | 23.06.2004 | 01.01.2005 | geändert | - |
 | § 47 Abs. 3 | 03.07.2013 | 01.01.2014 | geändert | GS 2013, 29 |
 | § 47 Abs. 3 | 27.01.2016 | 01.06.2016 | geändert | GS 2016, 3 |
