@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "413.313"
 title: "Verordnung über den Berufsbildungsfonds"
 lang: "de"
-version: "2011-01-01"
-source: "https://zh.odat.ch/cc/413.313-072.html"
+version: "2018-07-01"
+source: "https://zh.odat.ch/cc/413.313-101.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23796"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -18,22 +18,17 @@ Der Regierungsrat beschliesst:
 
 # A. Organisation
 
-###### § 1 Berufsbildungskommission – a. Mitglieder und Präsidium
+###### § 1[^3] Berufsbildungskommission – a. Mitglieder und Präsidium
 
-<sup>1</sup> Die Berufsbildungskommission gemäss § 26 d des Einführungsgesetzes zum Bundesgesetz über die Berufsbildung vom 14. Januar 2008 (EG BBG)[^3] setzt sich zusammen aus
+<sup>1</sup> Die Berufsbildungskommission gemäss § 26 d des Einführungsgesetzes zum Bundesgesetz über die Berufsbildung vom 14. Januar 2008 (EG BBG)[^4] setzt sich zusammen aus
 
-- a. zwei Personen von Arbeitgeberorganisationen,
-- b. zwei Personen von Arbeitnehmerorganisationen,
-- c. drei Personen von Arbeitgeberorganisationen aus Branchen, die über keinen Branchenfonds gemäss Art. 60 des Bundesgesetzes vom
+- a. zwei Vertreterinnen oder Vertretern von Arbeitgeberorganisationen,
+- b. zwei Vertreterinnen oder Vertretern von Arbeitnehmerorganisationen,
+- c. drei Vertreterinnen oder Vertretern von Arbeitgeberorganisationen aus Branchen, die über keinen Branchenfonds gemäss Art. 60 des Bundesgesetzes vom 13. Dezember 2002 über die Berufsbildung (BBG)[^5] verfügen,
+- d. einer Vertreterin oder einem Vertreter des Bildungsrates,
+- e. einer Vertreterin oder einem Vertreter der Bildungsdirektion.
 
-  -
-
-verfügen,
-
-- d. einer Vertretung des Bildungsrates,
-- e. einer Vertretung der Bildungsdirektion.
-
-<sup>2</sup> Die Berufsbildungskommission konstituiert sich selbst.
+<sup>2</sup> Die Berufsbildungskommission konstituiert sich selbst. Sie bestimmt eine Präsidentin oder einen Präsidenten.
 
 ###### § 2 b. Aufgaben
 
@@ -48,7 +43,7 @@ Die Berufsbildungskommission
 
 ###### § 3 Geschäftsstelle
 
-<sup>1</sup> Das Mittelschul- und Berufsbildungsamt führt die Geschäftsstelle. Es bezeichnet eine Geschäftsführerin oder einen Geschäftsführer. Diese oder dieser nimmt an den Sitzungen der Berufsbildungskommission mit beratender Stimme teil.
+<sup>1</sup> Die Präsidentin oder der Präsident der Berufsbildungskommission führt die Geschäftsstelle und bezeichnet eine Geschäftsführerin oder einen Geschäftsführer. Die Geschäftsführerin oder der Geschäftsführer nimmt an den Sitzungen der Berufsbildungskommission mit beratender Stimme teil.[^3]
 
 <sup>2</sup> Die Geschäftsstelle
 
@@ -67,27 +62,25 @@ Die Berufsbildungskommission
 
 ###### § 5 Massgebende Lohnsumme
 
-Als Lohnsumme im Sinne von
-
-§ 26 c Abs. 2 EG BBG[^3] gilt die Lohnsumme, die für die Festsetzung der Beitragspflicht gemäss Einführungsgesetz zum Bundesgesetz über die Familienzulagen vom 19. Januar 2009[^4]
+Als Lohnsumme im Sinne von § 26 c Abs. 2 EG BBG[^4] gilt die Lohnsumme, die für die Festsetzung der Beitragspflicht gemäss Einführungsgesetz zum Bundesgesetz über die Familienzulagen vom 19. Januar 2009[^6]
 
 massgebend ist.
 
-###### § 6 Befreiung von der Beitragspflicht
+###### § 6[^3] Befreiung von der Beitragspflicht
 
 <sup>1</sup> Von der Beitragspflicht befreit sind Betriebe,
 
-- a. die Lernende mit Lehrvertrag ausbilden, sofern der Standort der betrieblich organisierten Grundbildung im Kanton liegt,
+- a. die Lernende mit Lehrvertrag ausbilden, sofern der Standort des für die betrieblich organisierte Grundbildung verantwortlichen Betriebes im Kanton liegt,
 - b. die einem Lehrbetriebsverbund angehören,
-- c. die einem Branchenfonds gemäss Art. 60 BBG[^5] unterstellt sind oder
+- c. die einem allgemeinverbindlich erklärten Branchenfonds gemäss Art. 60 BBG unterstellt sind oder
 - d. deren Lohnsumme weniger als Fr. 250 000 beträgt.
 
 <sup>2</sup> Die Berufsbildungskommission befreit weitere Betriebe von der Beitragspflicht, wenn sie
 
 - a. eine mit dem Betriebsaufwand einer Lehre vergleichbare Ausbildungsmöglichkeit anbieten,
-- b. einem anderen Branchenfonds unterstellt sind, der vergleichbare Leistungen wie ein Branchenfonds gemäss Art. 60 BBG[^5] erbringt.
+- b. einem Branchenfonds unterstellt sind, der vergleichbare Leistungen wie ein allgemeinverbindlich erklärter Branchenfonds gemäss Art. 60 BBG erbringt.
 
-<sup>3</sup> Für die Betriebe gemäss Abs. 1 lit. a–c sowie Abs. 2 sind die Verhältnisse am 1. Januar des Jahres, in welchem die Beiträge erhoben werden, massgebend.
+<sup>3</sup> Für die Betriebe gemäss Abs. 1 lit. a–c sowie Abs. 2 sind die Verhältnisse am 1. Januar des Jahres, für das die Beiträge erhoben werden, massgebend.
 
 ###### § 7 Verfahren – a. Meldungen der Betriebe
 
@@ -97,7 +90,7 @@ Die Geschäftsstelle meldet den Familienausgleichskassen die nach § 6 Abs. 1 li
 
 <sup>1</sup> Die Familienausgleichskassen berechnen gestützt auf die Jahresabrechnung der Lohnsumme die Beiträge und erheben diese bei den Betrieben.
 
-<sup>2</sup> Die Regelungen der Verordnung vom 31. Oktober 1947 über die Alters- und Hinterlassenenversicherung[^6] betreffend Mahnungen (Art. 34 a), Zahlungsaufschub (Art. 34 b), Abschreibung von uneinbringlichen Beträgen (Art. 34 c Abs. 1) und Verzugszinsen (Art. 41<sup>bis</sup> ) gelten sinngemäss für den Bezug von Fondsbeiträgen.
+<sup>2</sup> Die Regelungen der Verordnung vom 31. Oktober 1947 über die Alters- und Hinterlassenenversicherung[^7] betreffend Mahnungen (Art. 34a), Zahlungsaufschub (Art. 34b), Abschreibung von uneinbringlichen Beträgen (Art. 34 c Abs. 1) und Verzugszinsen (Art. 41<sup>bis</sup> ) gelten sinngemäss für den Bezug von Fondsbeiträgen.
 
 <sup>3</sup> Die Familienausgleichskassen überweisen die Beiträge an die Geschäftsstelle.
 
@@ -105,18 +98,18 @@ Die Geschäftsstelle meldet den Familienausgleichskassen die nach § 6 Abs. 1 li
 
 ###### § 9 Leistungen
 
-Im Rahmen des Fondsbudgets werden Beiträge gemäss § 26 b EG BBG[^3] ausgerichtet an
+Im Rahmen des Fondsbudgets werden Beiträge gemäss § 26 b EG BBG[^4] ausgerichtet an
 
 - a. die Aufwendungen von Betrieben und Lernenden für überbetriebliche Kurse in Ergänzung zu den interkantonal vereinbarten Pauschalbeiträgen,
-- b. die den Betrieben überbundenen Kosten des Qualifikationsverfahrens (Raummiete und Material gemäss Art. 39 Abs. 1 der Verordnung vom 19. November 2003 über die Berufsbildung[^7]),
+- b. die den Betrieben überbundenen Kosten des Qualifikationsverfahrens (Raummiete und Material gemäss Art. 39 Abs. 1 der Verordnung vom 19. November 2003 über die Berufsbildung[^8]),
 - c. die Kosten der Berufsbildnerkurse,
 - d. Lehrbetriebsverbünde zur Anschubfinanzierung,
 - e. Massnahmen zur Erhaltung der Ausbildungsbereitschaft von Betrieben oder Branchen, sofern sich ergänzende finanzielle Mittel als unerlässlich erweisen,
 - f. weitere Massnahmen.
 
-###### § 10 Vollzugskosten
+###### § 10[^3] Vollzugskosten
 
-Die Vollzugskosten der Berufsbildungskommission, der Geschäftsstelle und der Familienausgleichskassen werden dem Fonds belastet.
+Der Berufsbildungsfonds trägt die Vollzugskosten der Berufsbildungskommission, der Geschäftsstelle und der Familienausgleichskassen.
 
 # D. Rechtspflege
 
@@ -128,8 +121,9 @@ Die Vollzugskosten der Berufsbildungskommission, der Geschäftsstelle und der Fa
 
 [^1]: OS 66, 2; Begründung siehe ABl 2010, 3082.
 [^2]: Inkrafttreten: 1. Januar 2011.
-[^3]: LS 413.31.
-[^4]: LS 836.1.
+[^3]: Fassung gemäss RRB vom 18. April 2018 (OS 73, 203; ABl 2018-04-27). In Kraft seit 1. Juli 2018.
+[^4]: LS 413.31.
 [^5]: SR 412.10.
-[^6]: SR 831.101.
-[^7]: SR 412.101.
+[^6]: LS 836.1.
+[^7]: SR 831.101.
+[^8]: SR 412.101.
