@@ -3,1056 +3,445 @@ jurisdiction: "GL"
 number: "II C/1/1"
 title: "Verordnung über die Entlöhnung der Behördenmitglieder sowie des Staats- und Lehrpersonals"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/37015/de"
+version: "2018-07-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/II%20C/1/1/versions/2023/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7350"
-format: "pdf"
+format: "lexwork"
 ---
 
 II C/1/1
-Verordnung über die Entlöhnung der
-Behördenmitglieder sowie des Staats- und
-Lehrpersonals
-(Lohnverordnung)
-Vom 21. November 2007 (Stand 1. Januar 2016)
-
-Der Landrat des Kantons Glarus,
-gestützt auf Artikel 91 Buchstabe f der Kantonsverfassung1)sowie auf die Artikel 17 des Personalgesetzes2) und 74 des Bildungsgesetzes3),
-beschliesst:
-
-1. Allgemeine Bestimmungen
-Art. 1
-
-Gegenstand
-
-1
-
-Die Lohnverordnung regelt die Entlöhnung und weitere finanzielle Massnahmen und Leistungen.
-Art. 2
-
-Geltungsbereich
-
-1
-
-Die Lohnverordnung regelt die Anstellungsbedingungen der Behörden mitglieder abschliessend.
-2
-Sie gilt für die Mitarbeiterinnen und Mitarbeiter der Verwaltung, der Schu len, der Gerichte sowie der öffentlich-rechtlichen Anstalten und Körperschaften des Kantons, soweit nicht Spezialvorschriften etwas anderes vorsehen.
-Art. 3
-
-Lohnbänder
-
-1
-
-Die Jahresgehälter werden im Rahmen folgender Lohnbänder festgesetzt
-(Index: 109,681 Punkte auf der Basis Mai 1993):
-Lohnband
-Lohnband 1
-Lohnband 2
-Lohnband 3
-Lohnband 4
-Lohnband 5
-Lohnband 6
-Lohnband 7
-Lohnband 8
-Lohnband 9
-1)
-2)
-3)
-
-LB Minimum
-39 000
-41 865
-44 940
-48 241
-51 785
-55 588
-59 671
-64 055
-68 760
-
-LB Maximum
-62 400
-66 984
-71 904
-77 186
-82 855
-88 941
-95 474
-102 487
-110 015
-
-GS I A/1/1
-GS II A/6/1
-GS IV B/1/3
-
-SBE X/6 388
-
-1
-
-II C/1/1
-Lohnband
-Lohnband 10
-Lohnband 11
-Lohnband 12
-Lohnband 13
-Lohnband 14
-Lohnband 15
-Lohnband 16
-2
-
-LB Minimum
-73 810
-79 232
-85 052
-91 299
-98 005
-105 204
-112 932
-
-LB Maximum
-118 096
-126 771
-136 083
-146 079
-156 809
-168 327
-176 760
 
-Das Lohnbandminimum entspricht dem Funktionslohn, also dem jährlichen
-Grundlohn unabhängig von Leistung und Erfahrung.
-3
-Das Lohnbandmaximum entspricht zusätzlichen 60 Prozent, in Lohnband 16 zusätzlichen 56,5 Prozent, des Funktionslohnes.
-4
-Die Lohnbänder werden in Ausrichtung auf den Arbeitsmarkt positioniert
-und segmentiert. Die Lohnbandsegmente ergeben fünf Bandpositionen. Das
-Weitere bestimmt der Regierungsrat.
-5
-Das Lohnband bildet den Rahmen für die individuelle Lohnentwicklung aufgrund der erbrachten und beurteilten Leistungen. Der Regierungsrat bestimmt das Weitere, insbesondere die Positionierung und Ausgestaltung der
-Lohnbänder sowie die Grundsätze für eine zweckmässige Umsetzung des
-Leistungslohnes.
-Art. 4
-
-Zuordnung zu den Lohnbändern
+Verordnung über die Entlöhnung der Behördenmitglieder sowie des Staats- und Lehrpersonals
 
-1
-
-Der Regierungsrat bestimmt Instrument und Methode der Funktionsbewer tung.
-2
-Der Funktionswert und daraus abgeleitet die Lohnbandzuordnung der
-Funktionen ergibt sich aus der Bewertung der Anforderungen und Belastun gen.
-3
-Ändern sich die Aufgaben einer Funktion unbefristet und wesentlich, ist die
-Zuordnung zu überprüfen und nötigenfalls anzupassen.
-4
-Der Regierungsrat bzw. die Verwaltungskommission der Gerichte legt die
-Lohnbandzuordnung der Funktionen und damit den Einreihungsplan im
-Rahmen des im Anhang zu dieser Verordnung erstellten Funktionsrasters
-abschliessend fest.
-Art. 5
-1
-
-Anpassung der Lohnsumme
-
-Der Landrat setzt jährlich mit dem Budget die Lohnsumme aufgrund des
-Indexanstiegs bei den Lebenskosten, des wirtschaftlichen Umfeldes sowie
-der finanziellen Lage von Kanton und Gemeinden fest.
-2
-Der Regierungsrat bestimmt das Verhältnis zwischen genereller und individueller Lohnanpassung.
-
-2
-
-II C/1/1
-Art. 6
-
-Lohnauszahlung
+(Lohnverordnung, LohnV)
 
-1
-
-Monatlich gelangt ein Dreizehntel des Jahreslohnes, der dreizehnte Teil je
-zur Hälfte zusätzlich in den Monaten Juni und Dezember, zur Auszahlung.
-
-2. Entschädigung/Entlöhnung der Behördenmitglieder
-Art. 7
-
-Sitzungsgeld des Landrates
-
-1
-
-Die Ratsmitglieder erhalten für jede Sitzung des Landrates, des Büros und
-der Kommissionen ein Sitzungsgeld von 150 Franken.
-2
-Das Landratspräsidium und die Kommissionspräsidien erhalten für die von
-ihnen geleiteten Sitzungen das doppelte Sitzungsgeld.
-Art. 8 *
-
-Entschädigung des Landratspräsidiums und der Kommissionspräsidien
-
-1
-
-Dem Landratspräsidium steht für das Amtsjahr eine Entschädigung von
-5 Prozent des Lohnmaximums in Lohnband 16 zu, den Präsidien der ständigen Kommissionen im Landrat eine Entschädigung von 3 Prozent.
-Art. 9
-
-Ausserordentliche Entschädigung
-
-1
-
-Das Büro kann Präsidien oder Mitgliedern von Kommissionen eine ausserordentliche Aufwand- und Spesenentschädigung zusprechen, wenn sie
-durch eine Aufgabe ungewöhnlich beansprucht wurden.
-Art. 10
-
-Kontrolle und Auszahlung
-
-1
-
-Dem Landratspräsidium bzw. den Kommissionspräsidien obliegt die
-Kontrolle über die Sitzungsgelder und Reiseentschädigungen der Ratsmitglieder.
-2
-Die Auszahlung der Sitzungs- und Reiseentschädigungen erfolgt jeweils im
-Januar und Juni.
-Art. 11
-
-Jahresgehalt der Regierungsräte
-
-1
-
-Das Jahresgehalt entspricht 110 Prozent des Lohnmaximums in Lohnband 16.
-2
-Landammann und Landesstatthalter beziehen eine Zulage. Sie entspricht
-für den Landammann 12 Prozent und für den Landesstatthalter 3 Prozent
-des Lohnmaximums in Lohnband 16.
-Art. 12
-
-Spesenpauschale der Regierungsräte
-
-1
-
-Als Entgelt für tägliche kleine Auslagen gelangt eine Spesenpauschale von
-5 Prozent des Lohnmaximums in Lohnband 16 jährlich zur Auszahlung.
-2
-Ausserordentliche Spesen werden gemäss effektivem Aufwand vergütet.
-3
-
-II C/1/1
-Art. 13
-
-Jahresgehalt der Gerichtspräsidien
-
-1
-
-Das Jahresgehalt für ein vollamtliches Gerichtspräsidium beträgt:
-a.
-im ersten Dienstjahr 99 Prozent des Lohnmaximums in Lohnband 16;
-b.
-im zweiten Dienstjahr 100,5 Prozent des Lohnmaximums in Lohnband 16;
-c.
-im dritten Dienstjahr 102 Prozent des Lohnmaximums in Lohnband 16;
-d.
-im vierten Dienstjahr 103,5 Prozent des Lohnmaximums in Lohnband 16;
-e.
-ab dem fünften Dienstjahr 105 Prozent des Lohnmaximums in Lohnband 16.
-2
-Das Pensum des Obergerichtspräsidiums beträgt 50 Prozent. Es wird mit
-der Hälfte des Jahresgehalts der vollamtlichen Gerichtspräsidien entschädigt.
-Art. 14 *
-
-…… *
-
-Art. 15
-
-Besoldungsnachgenuss
-
-1
-
-Wird ein Behördenmitglied nicht mehr gewählt, hat es Anspruch auf einen
-Besoldungsnachgenuss von sechs Monaten.
-2
-Verstirbt ein Behördenmitglied im Amt und hinterlässt es Familienangehörige, für die es im Zeitpunkt des Ablebens zu sorgen hatte, haben diese Anspruch auf einen Besoldungsnachgenuss von sechs Monaten. Im Übrigen
-gelten die Bestimmungen der Lohnfortzahlung bei Todesfall.
-Art. 16
-1
-
-Sitzungsgelder
-
-Die Mitglieder der Gerichte, der Schlichtungsbehörde in Mietsachen, der
-Schlichtungsstelle gemäss Bundesgesetz über die Gleichstellung von Frau
-und Mann, der Rekurskommission gemäss Artikel 8 Energiegesetz, der Anwaltskommission (einschliesslich der Anwaltsprüfungskommission), der
-Steuerrekurskommission und die weiteren Mitglieder der Kindes- und Erwachsenenschutzbehörde beziehen ein Sitzungsgeld von 200 Franken, die
-nicht vollamtlichen Präsidien ein solches von 250 Franken. *
-2
-Die Gerichte, die obgenannten Behörden und Kommissionen können für
-das Studium umfangreicher Akten oder Rechtsschriften ein zusätzliches Sitzungsgeld, in besonders aufwändigen Fällen auch ein doppeltes Sitzungsgeld beschliessen.
-3
-Die übrigen Kommissionen beziehen ein Sitzungsgeld analog der Regelung
-des Sitzungsgeldes für den Landrat.
-4
-Der Regierungsrat bzw. die Verwaltungskommission der Gerichte kann
-Präsidien oder Mitgliedern von Kommissionen eine ausserordentliche Aufwand- und Spesenentschädigung zusprechen, wenn sie durch eine Aufgabe
-ungewöhnlich beansprucht wurden.
-4
-
-II C/1/1
-Art. 17
-
-Reiseentschädigung
-
-1
-
-Die Reiseentschädigung für Sitzungen des Landrates, des Büros und der
-Kommissionen wird jedem Ratsmitglied ausgerichtet, das an der betreffenden Sitzung teilgenommen hat. Pro Tag wird nur eine Reiseentschädigung
-ausbezahlt.
-2
-Das Landratspräsidium und die Mitglieder des Büros erhalten die Reiseentschädigung ebenfalls für die Vertretung des Landrats an Veranstaltungen, zu
-denen sie aufgrund ihrer Funktion eingeladen wurden.
-3
-Sind Augenscheine auf Bergen und Alpen mit einem Fussmarsch von mindestens 1 Stunde verbunden, kann zur Reiseentschädigung eine Zulage von
-10 Franken in Rechnung gestellt werden.
-4
-Im Übrigen gelten die Bestimmungen der Personalverordnung.
-
-3. Entlöhnung des Staats- und Lehrpersonals
-Art. 18
-
-Lohnfindung bei Neuanstellungen
-
-1
-
-Die Anstellungsinstanz legt das Anfangsgehalt im Einvernehmen mit dem
-zuständigen Personaldienst fest.
-2
-Das Anfangsgehalt hängt von der Funktion und der nutzbaren Erfahrung
-ab. Ergänzend werden interne Lohnvergleiche und die Lage auf dem
-Arbeitsmarkt berücksichtigt. Für besondere Berufsgruppen kann die zuständige Instanz Richtlinien erlassen.
-3
-Das Anfangsgehalt kann unter dem für eine Funktion vorgesehenen Lohnband liegen, wenn noch nicht alle nötigen Voraussetzungen erfüllt werden.
-Der Lohn wird in diesem Fall innerhalb von drei Jahren schrittweise angehoben.
-4
-Es kann befristet ein festes Gehalt vereinbart werden.
-Art. 19
-
-Lohnfestsetzung
-
-1
-
-Individuelle Lohnerhöhungen sowie Lohnkürzungen sind vom Ergebnis der
-Gesamtbeurteilung (Leistung, Verhalten, Zielerreichung) sowie von der
-Bandposition abhängig.
-2
-Die Lohnvorschläge werden aufgrund der Budgetvorgaben innerhalb der
-vom Regierungsrat bestimmten Abrechnungskreise rechnerisch ermittelt. In
-begründeten Fällen kann die Anstellungsinstanz im Einvernehmen mit dem
-Personaldienst von den berechneten Lohnvorschlägen abweichen. Dabei ist
-die den betreffenden Abrechnungskreisen zur Verfügung stehende Lohnsumme einzuhalten.
-3
-Erfolgt der Eintritt oder die Festlegung eines neuen Lohnes nach dem 1.
-August, so tritt die erste individuelle Lohnanpassung in der Regel auf Beginn
-des übernächsten Kalenderjahres ein.
-
-5
-
-II C/1/1
-4
-
-Auf eine Lohnerhöhung kann verzichtet werden, wenn die Abwesenheit einer Mitarbeiterin oder eines Mitarbeiters vom Arbeitsplatz sechs Monate
-übersteigt oder wenn aus anderen Gründen eine Leistungsbeurteilung nicht
-sinnvoll ist.
-5
-In gekündigten Arbeitsverhältnissen wird keine Lohnerhöhung gewährt.
-Art. 20
-
-Zulagen und Entschädigungen
-
-1
-
-Zulagen und Entschädigungen für unregelmässige oder zusätzliche Dienstleistungen werden vom Regierungsrat festgelegt.
-2
-Zur Gewinnung und Erhaltung hervorragend qualifizierter Mitarbeiterinnen
-und Mitarbeiter kann der Regierungsrat bzw. die Verwaltungskommission
-der Gerichte ausnahmsweise eine angemessene Zulage von maximal
-10 Prozent des Lohnbandmaximums beschliessen.
-3
-Die Mitarbeiterinnen und Mitarbeiter haben im Ausmass ihrer Anspruchsberechtigung auf Kinderzulagen Anspruch auf eine Familienzulage von 840
-Franken pro Jahr.
-Art. 21
-
-Leistungsprämien
-
-1
-
-Einmalige Leistungen oder besondere Belastungen können speziell belohnt
-werden, insbesondere durch Ausrichtung von Einzel- oder Gruppenprämien
-oder Gewährung von zusätzlichen freien Tagen.
-2
-Der Regierungsrat beantragt dem Landrat mit dem Voranschlag die für
-Prämien zur Verfügung stehenden Mittel. Er beschliesst über die Zuteilung
-der Mittel und die Grundsätze der Verteilung.
-Art. 22
-1
-
-Treueprämien
-
-Mitarbeiterinnen und Mitarbeiter erhalten ab dem 10. Dienstjahr alle fünf
-Jahre eine Treueprämie. Diese beträgt 1,5 Prozent des Lohnmaximums in
-Lohnband 16. *
-2
-Anstelle des Barbetrags kann den Mitarbeiterinnen und Mitarbeitern, sofern es die dienstlichen Verhältnisse zulassen und für den Arbeitgeber keine
-weiteren Kostenfolgen entstehen, ein bezahlter Urlaub von fünf Tagen
-gewährt werden. *
-3
-Als Bemessungsgrundlage gilt der durchschnittliche Beschäftigungsumfang der letzten fünf Jahre. *
-4
-Die Treueprämie wird anteilsmässig ausgerichtet, wenn die Mitarbeiterin
-oder der Mitarbeiter nach mehr als zehn Dienstjahren aus dem Arbeitsverhältnis wegen Altersrücktritt, Versetzung in den Ruhestand, Beendigung infolge krankheitsbedingter Pensionierung oder infolge Erreichen des AHVAlters ausscheidet. *
-5
-Bei Wiedereintritt werden frühere Dienstjahre angerechnet; Lehrjahre werden nicht angerechnet. *
-
-6
-
-II C/1/1
-Art. 23
-
-Lohnfortzahlung bei Todesfall
-
-1
-
-Hinterlassen Mitarbeiterinnen und Mitarbeiter Familienangehörige, für die
-sie im Zeitpunkt des Ablebens zu sorgen hatten, so haben sie Anspruch auf
-einen Besoldungsnachgenuss, der dem zuletzt bezogenen Gehalt (ohne Zulagen) entspricht. Der Besoldungsnachgenuss wird bei weniger als 15
-Dienstjahren für drei Monate, ab dem 15. Dienstjahr für sechs Monate ausgerichtet; ein angebrochener Monat wird nicht mitgezählt.
-2
-Allfällige Leistungen der Sozialversicherungen werden mit dem Besoldungsnachgenuss verrechnet.
-
-4. Ergänzende Bestimmungen für das Lehrpersonal
-Art. 24
-
-Lohnfindung bei Neuanstellung
-
-1
-
-Der Regierungsrat bestimmt die zuständige Instanz für die Lohnfestsetzungen von Lehrpersonen und regelt die Besoldung von Lehrpersonen ohne
-entsprechende Ausbildung.
-2
-Unterrichtet eine Lehrperson an einem Schultypus, für den sie den erforderlichen Abschluss nicht besitzt, wird sie ihrer Ausbildung entsprechend
-mindestens ein Lohnband tiefer eingereiht.
-Art. 25
-
-Lohnfestsetzung
-
-1
-
-Liegen keine Leistungsbeurteilungen vor, orientiert sich der vom Regierungsrat gemäss Artikel 5 Absatz 2 für individuelle Lohnanpassungen festgesetzte Wert am Durchschnitt der Beurteilungen des Staatspersonals.
-Art. 26
-
-Zusatzlektionen
-
-1
-
-Lektionen, welche die wöchentlichen Pflichtunterrichtslektionen übersteigen, gelten als Zusatzlektionen. Es dürfen höchstens vier Zusatzlektionen
-erteilt werden.
-
-5. Schlussbestimmungen
-Art. 27
-
-Überführung in die neue Lohnstruktur
-
-1
-
-Gestützt auf die Zuordnung der Funktionen zu den Lohnbändern werden
-die Ist-Löhne in die Lohnbänder überführt.
-2
-Der Regierungsrat legt die Einzelheiten fest, insbesondere den Einbau allfälliger Entschädigungen und Zulagen, welche in den für die Überführung
-massgebenden Lohn einzurechnen sind.
-3
-Die Anstellungsinstanz gibt die Einreihung durch schriftliche Mitteilung bekannt.
-
-7
-
-II C/1/1
-4
-
-Mitarbeiterinnen und Mitarbeitern, deren Lohn unter dem Minimum des neu
-vorgesehenen Lohnbands liegt, wird der Lohn abgestuft so angehoben,
-dass nach drei Jahren das Minimum des neuen Lohnbandes erreicht wird.
-5
-Mitarbeiterinnen und Mitarbeiter, deren Lohn über dem Maximum des für
-ihre Funktion bestimmten Lohnbands liegt, erhalten so lange keine generellen und individuellen Lohnerhöhungen, bis ihr Lohn innerhalb des Lohnbands liegt. Ist dies nach drei Jahren nicht der Fall, wird der Lohn auf das
-Maximum des für ihre Funktion bestimmten Lohnbands festgesetzt.
-Art. 28
-
-Informationsunterlagen
-
-1
-
-Die folgenden Unterlagen sind öffentlich zugänglich und können von Mitarbeiterinnen und Mitarbeitern über den Personaldienst bezogen werden:
-a.
-eine Übersicht der Lohnbänder;
-b.
-der Funktionsraster;
-c.
-die Lohnentwicklungsmatrix mit Berechnungsbeispielen.
-Art. 29
-
-Übergangsregelung
-
-1
-
-Die Entschädigungen, Gehälter und Jahrespauschalen der Behördenmitglieder werden unter Vorbehalt von Absatz 2 auf den 1. Januar 2008 in Kraft
-gesetzt.
-2
-Die Gehälter der Gerichtspräsidien (Art. 13 Abs. 1) werden nach Ablauf der
-Amtsdauer angepasst. Auf den 1. Januar 2008 in Kraft gesetzt wird die Festlegung des Pensums des Obergerichtspräsidiums auf 50 Prozent
-(Art. 13 Abs. 2) mit entsprechender Anpassung des Jahresgehalts auf der
-Grundlage des bisherigen Rechts.
-3
-Die Löhne der Kindergarten-, Primar- und Sekundarlehrpersonen werden in
-den ersten acht Dienstjahren auf den 1. Januar 2008 wie folgt angehoben:
-im ersten Dienstjahr um 5 Prozent, im zweiten Dienstjahr um 4 Prozent, im
-dritten Dienstjahr um 3 Prozent, im vierten Dienstjahr um 2,5 Prozent, im
-fünften Dienstjahr um 2 Prozent, im sechsten Dienstjahr um 1,5 Prozent, im
-siebten Dienstjahr um 1 Prozent und im achten Dienstjahr um 0,5 Prozent.
-4
-Die individuellen Löhne der Kindergartenlehrpersonen werden auf den
-1. Januar 2008 grundsätzlich um 12 Prozent angehoben.
-5
-Die Löhne der Berufsfachschullehrpersonen I werden auf den 1. Januar
-2008 grundsätzlich um 3 Prozent angehoben.
-6
-Die Löhne der Staatsangestellten und der Lehrpersonen werden auf den
-1. Januar 2010 in die neuen Lohnbänder überführt.
-Art. 30
-1
-
-Aufhebung bisherigen Rechts
-
-Mit Inkrafttreten dieser Verordnung werden aufgehoben:
-a.
-Verordnung vom 26. Juni 1996 über die Besoldungen der Staatsbediensteten;
-b.
-Verordnung vom 26. Juni 2002 über die Besoldung der Lehrpersonen;
-8
-
-II C/1/1
-c.
-d.
-e.
-f.
-
-Beschluss vom 2. Dezember 1987 über die Besoldungen und Entschädigungen für die Mitglieder des Regierungsrates;
-Beschluss vom 2. Dezember 1987 über die Besoldungen der Behördenmitglieder;
-Beschluss vom 16. Dezember 1981 über die Taggelder und Reiseentschädigungen für Behörden- und Kommissionsmitglieder;
-Kapitel IX der Landratsverordnung vom 13. April 1994 über die Entschädigungen der Ratsmitglieder.
-
-Art. 31
-1
-
-Inkrafttreten
-
-Diese Verordnung tritt am 1. Januar 2008 in Kraft.
-
-A1. Anhang 1: Funktionsraster
-Art. A1-1 *
-1
-
-Leistungsband Kader, Verwaltung allgemein, Sicherheit/Justiz und Schulen
-
-LB
-
-Kader
-
-16
-
-Hauptabteilungsleiter/in I
-HauptabteiErster Staatslungsleiter/in II
-anwalt
-HauptabteiJurist/in I, Öko- Gerichtsschreilungsleiter/in III, nom/in I
-ber/in I, StaatsAbteilungsleiund Jugendanter/in I
-wälte
-HauptabteiIngenieur/in I
-Kantonsschullungsleiter/in IV,
-lehrer/in
-Abteilungsleiter/in II
-Abteilungslei- Ingenieur/in II, Gerichtsschrei- Berufsfachter/in III, Fach- Jurist/in II, Öko- ber/in II
-schullehrer/in I
-stellenleiter/in I nom/in II, Steuerrevisor/in,
-Psychologe/in I,
-Qualitätsbeauftragte/r I
-
-15
-14
-
-13
-
-12
-
-Verwaltung all- Sicherheit /
-gemein
-Justiz
-
-Schulen
-
-9
-
-II C/1/1
-LB
-11
-
-10
-
-9
-
-8
-
-7
-
-6
-5
-
-10
-
-Kader
-
-Verwaltung all- Sicherheit /
-Schulen
-gemein
-Justiz
-Abteilungslei- Jurist/in III,
-Fachspezialist/i Berufsfachter/in IV, Fach- Ökonom/in III, n I Polizei
-schullehrer/in II,
-stellenleiter/in II Ingenieur/in III,
-Sekundarschul,
-Psychologe/in II
-lehrer/in
-Gruppenleiter/i Sozialarbeiter/i
-nI
-n I, kfm.
-Fachspezialist/i
-n I, techn.
-Fachspezialist/i
-nI
-Abteilungslei- Psychologe/in II Fachspezialist/i Berufsfachter/in V, Fach- I, Sozialarbei- n II Polizei
-schullehrer/in III
-stellenleiter/in II ter/in II, TeamI, Gruppenlei- leiter/in IV, kfm.
-ter/in II
-Fachspezialist/i
-n II, techn.
-Fachspezialist/i
-n II, Qualitätsbeauftragte/r II
-Abteilungslei- Sozialarbeiter/i Sachbearbeiter/ Primarlehrer/in
-ter/in VI, Fach- n III, kfm. Sach- in I Polizei,
-stellenleiter/in I bearbeiter/in I, FachstellenleiV, Gruppenlei- techn. Sachbe- ter Migration
-ter/in III
-arbeiter/in I
-Fachstellenlei- Kfm. Sachbear- Sachbearbeiter/ Kindergärtner/i
-ter/in V, Grup- beiter/in II,
-in II Polizei
-n
-penleiter/in IV techn. Sachbearbeiter/in II
-Fachstellenlei- Kfm. Sachbear- Sachbearbeiter/
-ter/in VI, Grup- beiter/in III,
-in III Polizei
-penleiter/in V techn. Sachbearbeiter/in III
-Gruppenleiter/i Kfm. Angestell- Gefangenenn VI
-te/r I, techn.
-wart/in
-Angestellte/r I
-Kfm. Angestellte/r II, techn.
-Angestellte/r II
+Vom 28.06.2017 (Stand 01.07.2018)
 
-II C/1/1
-LB
-4
+Der Landrat,
 
-3
+gestützt auf Artikel 91 Absatz 1 Buchstabe f der Kantonsverfassung[^1], Artikel 17 des Personalgesetzes[^2] und Artikel 74 des Bildungsgesetzes[^3],
 
-2
+erlässt:
 
-1
+# 1. Allgemeine Bestimmungen
 
-Kader
+## 1.1. Gegenstand und Geltungsbereich
 
-Verwaltung all- Sicherheit /
-gemein
-Justiz
-Kfm. Angestellte/r III, techn.
-Angestellte/r III,
-Büroangestellte/r I,
-Betriebsangestellte/r I
-Büroangestellte/r II,
-Betriebsangestellte/r II
-Betriebsangestellte/r III, Angelerntes Personal I
-Angelerntes
-Personal II
+###### Art. 1 Gegenstand
 
-Schulen
+<sup>1</sup> Diese Verordnung regelt die Entlöhnung der Behördenmitglieder, Angestellten und Lehrpersonen.
 
-11
+<sup>2</sup> Sie legt den Auslagenersatz der Behördenmitglieder fest.
 
-II C/1/1
+###### Art. 2 Geltungsbereich
 
-Änderungstabelle - Nach Beschluss
-Beschluss
+<sup>1</sup> Diese Verordnung gilt für:
 
-Inkrafttreten
+- a. die Angestellten des Kantons;
+- b. die Lehrpersonen des Kantons und der Gemeinden;
+- c. die Richterinnen und Richter;
+- d. die Mitglieder des Regierungsrates;
+- e. die Mitglieder des Landrates;
+- f. weitere, ausdrücklich bezeichnete Behördenmitglieder.
 
-Element
+<sup>2</sup> Als Angestellte des Kantons gemäss Absatz 1 Buchstabe a gelten die nach Personalgesetz angestellten Personen der Verwaltung, der Gerichte sowie der öffentlich-rechtlichen kantonalen Anstalten und Körperschaften, soweit nicht besondere Bestimmungen etwas anderes vorsehen.
 
-Änderung
+<sup>3</sup> Die Gemeinden sind berechtigt, die Ansprüche ihrer Lehrpersonen auf Prämien, Zulagen, Inkonvenienzentschädigungen sowie Leistungen im Todesfall abweichend festzusetzen. Die entsprechenden Bestimmungen dieser Verordnung sind soweit anwendbar, als die Gemeinden keine eigenen Bestimmungen erlassen.
 
-SBE Fundstelle
+## 1.2. Lohnpolitik
 
-05.05.2010
+###### Art. 3 Grundsätze
 
-30.06.2010
+<sup>1</sup> Die Lohnpolitik richtet sich nach folgenden Grundsätzen:
 
-Art. 8
+- a. die Lohnpolitik ist frei von Diskriminierung;
+- b. die Löhne sind arbeitsmarktfähig;
+- c. der Lohn folgt der Funktion;
+- d. die Lohngestaltung berücksichtigt die Diversität der Funktionen;
+- e. das Lohnsystem bildet Teil eines Gesamtführungssystems;
+- f. die Lohnentwicklung richtet sich nach den finanziellen Möglichkeiten des Kantons;
+- g. Leistung ist ein wesentlicher Faktor für die individuelle Lohnentwicklung;
+- h. besondere Leistungen werden honoriert;
+- i. die nutzbare Erfahrung wird bei der Festlegung des Anfangslohns berücksichtigt;
+- j. die Lohnfestlegung ist Führungsaufgabe.
 
-totalrevidiert
+## 1.3. Lohnbänder und Lohnsumme
 
-SBE XI/6 436
+###### Art. 4 Lohnbänder der Angestellten
 
-07.09.2010
+<sup>1</sup> Die Lohnskala umfasst 16 Lohnbänder.
 
-01.10.2010
+<sup>2</sup> Jedes Lohnband umfasst eine Bandbreite von 100 bis 145 Prozent.
 
-Art. A1-1
+<sup>3</sup> Die Differenz vom Minimum eines Lohnbands zum Minimum des nächsthöheren Lohnbands beträgt zwischen den Lohnbändern 1 und 12 je 7,3 Prozent und zwischen den Lohnbändern 12 und 16 je 6,6 Prozent.
 
-totalrevidiert
+<sup>4</sup> Der minimale Jahreslohn des Lohnbands 1 beträgt mindestens 49 028 Franken.
 
-SBE XI/7 468
+<sup>5</sup> Der Landrat passt das betragsmässige Minimum jedes Lohnbands mindestens alle vier Jahre und unter Mitberücksichtigung der Finanzlage des Kantons an die Arbeitsmarktentwicklung der Löhne an.
 
-22.09.2010
+<sup>6</sup> Die Lohnskala ist öffentlich und im Anhang verfügbar.
 
-01.01.2011
+###### Art. 5 Lohnbänder der Lehrpersonen
 
-Art. 14
+<sup>1</sup> Die Lohnskala für die Lehrpersonen umfasst drei Lohnbänder.
 
-totalrevidiert
+<sup>2</sup> Im ersten Lohnband beträgt der Jahreslohn mindestens 76 500 Franken und maximal 117 000 Franken.
 
-SBE XI/7 475
+<sup>3</sup> Im zweiten Lohnband beträgt der Jahreslohn mindestens 88 900 Franken und maximal 142 000 Franken.
 
-22.09.2010
+<sup>4</sup> Im dritten Lohnband beträgt der Jahreslohn mindestens 98 000 Franken und maximal 153 000 Franken.
 
-01.01.2011
+<sup>5</sup> Der Landrat passt das betragsmässige Minimum und Maximum jedes Lohnbands mindestens alle vier Jahre und unter Mitberücksichtigung der Finanzlage des Kantons an die Arbeitsmarktentwicklung der Löhne an.
 
-Art. 16 Abs. 1
+###### Art. 6 Lohnsumme
 
-geändert
+<sup>1</sup> Der Regierungsrat beantragt dem Landrat mit dem Budget die erforderlichen Mittel für die Lohnanpassungen, die Stellenbewirtschaftung sowie für die Ausrichtung von Leistungsprämien.
 
-SBE XI/7 475
+<sup>2</sup> Für den Budgetantrag und den Budgetbeschluss sind insbesondere zu berücksichtigen:
 
-22.09.2010
+- a. die Gesamtheit der zu erfüllenden Aufgaben;
+- b. die personal- und lohnpolitischen Grundsätze;
+- c. die Finanzlage des Kantons;
+- d. die allgemeine Wirtschaftslage;
+- e. die Verhältnisse auf dem Arbeitsmarkt;
+- f. die Entwicklung der Lebenshaltungskosten;
+- g. die Lohnentwicklung in den öffentlichen Verwaltungen und in der Privatwirtschaft.
 
-01.01.2011
+<sup>3</sup> Über die Verwendung der bewilligten Lohnsumme entscheidet der Regierungsrat.
 
-Art. A1-1
+# 2. Entlöhnung der Angestellten und Lehrpersonen
 
-totalrevidiert
+## 2.1. Einreihung der Stellen und Lohnfestsetzung der Angestellten
 
-SBE XI/7 475
+###### Art. 7 Einreihung der Stellen, Einreihungsplan
 
-10.05.2011
+<sup>1</sup> Jede Stelle wird einer analytisch bewerteten, objektiven Funktion zugeordnet.
 
-01.06.2011
+<sup>2</sup> Die Bewertung der Funktion bestimmt die Einreihung der Stelle in die Lohnbänder.
 
-Art. A1-1
+<sup>3</sup> Die Einreihung aller Stellen in die Lohnbänder nach Funktionen ergibt den Einreihungsplan.
 
-totalrevidiert
+<sup>4</sup> Ändern sich die Aufgaben einer Stelle wesentlich und unbefristet, ist die Zuordnung zu überprüfen und die Einreihung nötigenfalls anzupassen.
 
-SBE XII/2 122
+<sup>5</sup> Der Regierungsrat beziehungsweise die Verwaltungskommission der Gerichte bestimmen die Kriterien der Funktionsbewertung und sind zuständig für die Zuordnung und Einreihung der Stellen sowie deren Überprüfung.
 
-15.02.2012
+<sup>6</sup> Der Einreihungsplan ist im Anhang der Lohnverordnung zu veröffentlichen.
 
-01.01.2013
+###### Art. 8 Besitzstand
 
-Art. 14
+<sup>1</sup> Wird eine Stelle ohne Einfluss der oder des Angestellten tiefer eingereiht, wird der betragsmässige Besitzstand des Lohns gewährt.
 
-totalrevidiert
+<sup>2</sup> Der Regierungsrat regelt die Befristung des Besitzstands und die Möglichkeit der Lohnentwicklung.
 
-SBE XII/5
+###### Art. 9 Lohnfestsetzung
 
-15.02.2012
+<sup>1</sup> Für die Lohnfestsetzung der Angestellten ist die Einreihung der Stelle in die Lohnbänder massgebend.
 
-01.01.2013
+<sup>2</sup> Erfüllt die oder der Angestellte die Anforderungen der Stelle noch nicht, kann der Lohn unterhalb des massgebenden Lohnbands liegen.
 
-Art. 16 Abs. 1
+<sup>3</sup> Die Anstellungsinstanz legt den Anfangslohn im Einvernehmen mit dem Personaldienst fest. Sie trägt dabei den beruflich wie ausserberuflich erworbenen, relevanten Erfahrungen und Kenntnissen angemessen Rechnung.
 
-geändert
+<sup>4</sup> Die zuständigen Instanzen legen den Lohn ihrer Angestellten nach den finanziellen Vorgaben und unter Berücksichtigung der Kriterien und Vorgaben des Regierungsrates jährlich neu fest.
 
-SBE XII/5
+## 2.2. Einreihung der Stellen und Lohnfestsetzung der Lehrpersonen
 
-20.02.2013
+###### Art. 10 Einreihung der Lehrpersonen
 
-01.01.2013
+<sup>1</sup> Die Lehrpersonen der Primarstufe werden in das erste Lehrpersonenlohnband eingereiht.
 
-Art. 14
+<sup>2</sup> Die Lehrpersonen der Sekundarstufe (Oberstufe) werden in das zweite Lehrpersonenlohnband eingereiht.
 
-Sachüberschrift geänd.
+<sup>3</sup> Die Einreihung der kantonalen Lehrpersonen in ein Lehrpersonenlohnband erfolgt gemäss Artikel 7 Absatz 5.
 
-SBE 2013 07
+<sup>4</sup> Entspricht die Ausbildung einer Lehrperson nicht der Stufe, auf der sie tätig ist, wird ihr Lohn sieben Prozent tiefer festgesetzt.
 
-20.02.2013
+<sup>5</sup> Der Regierungsrat regelt die Besoldung der kantonalen Lehrpersonen ohne entsprechende Ausbildung.
 
-01.01.2013
+###### Art. 11 Lohnfestsetzung bei Lehrpersonen
 
-Art. 14 Abs. 2
+<sup>1</sup> Für die Lohnfestsetzung kantonaler Lehrpersonen gilt Artikel 9.
 
-aufgehoben
+<sup>2</sup> Die Gemeinden befinden in eigener Kompetenz über die Lohnfestsetzung ihrer Lehrpersonen.
 
-SBE 2013 07
+## 2.3. Lohnbestandteile
 
-20.02.2013
+###### Art. 12 Lohn
 
-01.01.2013
+<sup>1</sup> Die Angestellten haben für ihre Arbeit Anspruch auf einen Lohn.
 
-Art. 16 Abs. 1
+<sup>2</sup> Der Lohn setzt sich zusammen aus:
 
-geändert
+- a. dem vertraglich geschuldeten Jahreslohn;
+- b. Leistungsprämien;
+- c. Arbeitsmarktzulagen;
+- d. Inkonvenienzentschädigungen;
+- e. Sozialzulagen.
 
-SBE 2013 07
+<sup>3</sup> Der vertraglich geschuldete Lohn nach Absatz 2 Buchstabe a wird entweder in 13 gleichen Teilen oder als Stundenlohn ausgerichtet.
 
-30.09.2015
+###### Art. 13 Leistungsprämie
 
-01.01.2016
+<sup>1</sup> Eine Leistungsprämie kann ausgerichtet werden für:
 
-Art. 14
+- a. Leistungen, die über die in der entsprechenden Funktion erwarteten Resultate hinausgehen;
+- b. Leistungen, die mit einem überdurchschnittlichen Aufwand oder besonderem Engagement erbracht wurden.
 
-aufgehoben
+<sup>2</sup> Die Prämien können einzeln oder als Gruppenprämie ausgerichtet werden.
 
-SBE 2015 42
+<sup>3</sup> Der Regierungsrat legt die Höhe der Leistungsprämien fest, die Angestellten höchstens ausgerichtet werden dürfen. Anstelle von Prämien kann er die Gewährung von zusätzlichen bezahlten Urlaubstagen vorsehen.
 
-30.09.2015
+###### Art. 14 Arbeitsmarktzulage
 
-01.01.2016
+<sup>1</sup> Zur Gewinnung oder Erhaltung hervorragend qualifizierter Angestellter kann der Regierungsrat beziehungsweise die Verwaltungskommission der Gerichte eine Zulage von maximal 20 000 Franken pro Jahr gewähren.
 
-Art. 22 Abs. 1
+###### Art. 15 Inkonvenienzentschädigung
 
-geändert
+<sup>1</sup> Besondere Arbeitsleistungen wie Arbeit an Feiertagen, Sonntags-, Nacht-, Schicht- oder Bereitschaftsdienst oder zusätzliche Dienstleistungen werden durch Inkonvenienzentschädigungen abgegolten.
 
-SBE 2015 42
+<sup>2</sup> Der Regierungsrat regelt die weiteren Voraussetzungen der Inkonvenienzentschädigung und legt deren Höhe fest.
 
-30.09.2015
+###### Art. 16 Sozialzulagen
 
-01.01.2016
+<sup>1</sup> Die Kinder- und Ausbildungszulagen richten sich nach dem Einführungsgesetz zum Bundesgesetz über Familienzulagen[^4].
 
-Art. 22 Abs. 2
+<sup>2</sup> Im Ausmass ihrer Anspruchsberechtigung auf Kinder- oder Ausbildungszulagen nach Absatz 1 haben die Angestellten Anspruch auf eine besondere Familienzulage von 70 Franken pro Monat.
 
-geändert
+###### Art. 17 Treueprämie
 
-SBE 2015 42
+<sup>1</sup> Langjährige Angestellte haben ab dem vollendeten zehnten Dienstjahr alle fünf Jahre einen Anspruch auf eine Treueprämie.
 
-30.09.2015
+<sup>2</sup> Diese beträgt 1,5 Prozent des Maximums des Lohnbands 16.
 
-01.01.2016
+<sup>3</sup> Der Regierungsrat regelt:
 
-Art. 22 Abs. 3
+- a. die Berechnung der Treueprämie bei schwankendem Beschäftigungsumfang;
+- b. die Umwandlung der Treueprämie in Urlaubstage;
+- c. die anteilmässige Ausrichtung bei Beendigung des Arbeitsverhältnisses;
+- d. die Anrechnung früherer Dienstjahre bei einem Wiedereintritt.
 
-geändert
+###### Art. 18 Leistungen im Todesfall
 
-SBE 2015 42
+<sup>1</sup> Beim Tod einer oder eines Angestellten wird der Lohn inklusive Zulagen und Inkonvenienzentschädigungen für den Sterbemonat ausgerichtet.
 
-30.09.2015
+<sup>2</sup> Hinterbliebenen, gegenüber denen der Angestellte unterstützungspflichtig war, wird der Lohn ohne Zulagen und Inkonvenienzentschädigungen für weitere drei und ab vollendetem 15. Dienstjahr für weitere sechs Monate ausgerichtet.
 
-01.01.2016
+<sup>3</sup> Allfällige Leistungen der Sozialversicherungen werden an den Lohnnachgenuss nach Absatz 2 angerechnet.
 
-Art. 22 Abs. 4
+# 3. Entlöhnung von Behördenmitgliedern
 
-eingefügt
+## 3.1. Regierungsrat
 
-SBE 2015 42
+###### Art. 19 Jahreslohn
 
-30.09.2015
+<sup>1</sup> Der Jahreslohn beträgt 216 000 Franken.
 
-01.01.2016
+<sup>2</sup> Landammann und Landesstatthalter beziehen zusätzlich zum Jahreslohn eine Zulage, die sich in Prozenten desselben berechnet.
 
-Art. 22 Abs. 5
+<sup>3</sup> Sie beträgt:
 
-eingefügt
+- a. für den Landammann:
+- b. für den Landesstatthalter:
 
-SBE 2015 42
+###### Art. 20 Auslagenersatz
 
-12
+<sup>1</sup> Die Mitglieder des Regierungsrates haben Anspruch auf Auslagenersatz.
 
-II C/1/1
+<sup>2</sup> Der Ersatz ordentlicher Auslagen erfolgt durch eine Pauschale von 10 000 Franken.
 
-Änderungstabelle - Nach Artikel
-Element
+<sup>3</sup> Ausserordentliche Auslagen werden separat nach effektivem Aufwand vergütet.
 
-Beschluss
+###### Art. 21 Leistungen bei Nichtwiederwahl oder Tod
 
-Inkrafttreten
+<sup>1</sup> Wird ein Mitglied des Regierungsrates nicht wieder gewählt, hat es Anspruch auf eine Lohnfortzahlung von sechs Monaten.
 
-Änderung
+<sup>2</sup> Verstirbt ein Mitglied des Regierungsrates im Amt, wird den Hinterbliebenen, gegenüber denen es unterstützungspflichtig war, der Lohn über den Sterbemonat hinaus für weitere sechs Monate ausgerichtet.
 
-SBE Fundstelle
+<sup>3</sup> Allfällige Leistungen der Sozialversicherungen werden an den Lohnnachgenuss nach Absatz 2 angerechnet.
 
-Art. 8
+## 3.2. Gerichte
 
-05.05.2010
+###### Art. 22 Gerichtspräsidium
 
-30.06.2010
+<sup>1</sup> Der Jahreslohn für ein vollamtliches Gerichtspräsidium beträgt 206 000 Franken.
 
-totalrevidiert
+<sup>2</sup> Das Pensum des Obergerichtspräsidiums ist auf 50 Prozent beschränkt.
 
-SBE XI/6 436
+###### Art. 23 Richterinnen und Richter
 
-Art. 14
+<sup>1</sup> Richterinnen und Richter haben Anspruch auf ein Sitzungsgeld von 200 Franken, die nicht vollamtlichen Präsidien auf ein solches von 250 Franken.
 
-22.09.2010
+<sup>2</sup> Für das Studium umfangreicher Akten oder Rechtsschriften kann ein zusätzliches Sitzungsgeld und in besonders aufwändigen Streitsachen ein doppeltes Sitzungsgeld ausgerichtet werden.
 
-01.01.2011
+<sup>3</sup> Werden Richterinnen oder Richter durch eine Aufgabe ungewöhnlich stark beansprucht, kann die Verwaltungskommission der Gerichte ihnen eine ausserordentliche Vergütung ausrichten.
 
-totalrevidiert
+<sup>4</sup> Die Ansätze für Auslagenersatz richten sich nach den personalrechtlichen Vorgaben.
 
-SBE XI/7 475
+###### Art. 24 Leistungen bei Nichtwiederwahl oder Tod
 
-Art. 14
+<sup>1</sup> Die Leistungen bei Nichtwiederwahl oder Tod richten sich nach Artikel 21.
 
-15.02.2012
+## 3.3. Landrat
 
-01.01.2013
+###### Art. 25 Sitzungsgeld
 
-totalrevidiert
+<sup>1</sup> Die Ratsmitglieder haben Anspruch auf ein Sitzungsgeld von 150 Franken.
 
-SBE XII/5
+<sup>2</sup> Das Sitzungsgeld wird ausgerichtet für:
 
-Art. 14
+- a. Landratssitzungen;
+- b. Sitzungen des Büros;
+- c. Sitzungen der Kommissionen.
 
-20.02.2013
+<sup>3</sup> Das Landratspräsidium und die Kommissionspräsidien haben für die von ihnen geleiteten Sitzungen Anspruch auf das doppelte Sitzungsgeld.
 
-01.01.2013
+###### Art. 26 Präsidien
 
-Sachüberschrift geänd.
+<sup>1</sup> Das Landratspräsidium und die Präsidien der ständigen Kommissionen werden mit einer Pauschale vergütet.
 
-SBE 2013 07
+<sup>2</sup> Die Vergütung beträgt:
 
-Art. 14
+- a. für das Landratspräsidium:
+- b. für das Präsidium ständiger Kommissionen:
 
-30.09.2015
+###### Art. 27 Ausserordentliche Vergütung
 
-01.01.2016
+<sup>1</sup> Werden Präsidien oder Mitglieder von Kommissionen durch eine Aufgabe ungewöhnlich stark beansprucht, kann das Büro ihnen eine ausserordentliche Vergütung ausrichten.
 
-aufgehoben
+###### Art. 28 Reiseentschädigung
 
-SBE 2015 42
+<sup>1</sup> Die Reiseentschädigung für Sitzungen des Landrates, des Büros und der Kommissionen wird jedem Ratsmitglied ausgerichtet, das an der betreffenden Sitzung teilgenommen hat.
 
-Art. 14 Abs. 2
+<sup>2</sup> Pro Tag wird nur eine Reiseentschädigung ausgerichtet.
 
-20.02.2013
+<sup>3</sup> Das Landratspräsidium und die Mitglieder des Büros erhalten die Reiseentschädigung ebenfalls für die Vertretung des Landrates an Veranstaltungen, zu denen sie aufgrund ihrer Funktion eingeladen worden sind.
 
-01.01.2013
+<sup>4</sup> Die Höhe der Reiseentschädigung richtet sich nach den personalrechtlichen Vorgaben.
 
-aufgehoben
+###### Art. 29 Kontrolle und Auszahlung
 
-SBE 2013 07
+<sup>1</sup> Die Präsidien des Landrates und der Kommissionen sind für die Kontrolle der Sitzungsgelder und der Reiseentschädigung verantwortlich.
 
-Art. 16 Abs. 1
+<sup>2</sup> Die Auszahlung erfolgt zweimal jährlich im Januar und im Juni.
 
-22.09.2010
+## 3.4. Weitere Behörden und Kommissionen
 
-01.01.2011
+###### Art. 30 Kantonale Schlichtungsbehörde
 
-geändert
+<sup>1</sup> Die Mitglieder der Kantonalen Schlichtungsbehörde haben Anspruch auf ein Sitzungsgeld von 200 Franken, das vorsitzende Mitglied auf ein solches von 250 Franken.
 
-SBE XI/7 475
+<sup>2</sup> Für das Studium umfangreicher Akten oder Rechtsschriften kann ein zusätzliches Sitzungsgeld und in besonders aufwändigen Streitsachen ein doppeltes Sitzungsgeld ausgerichtet werden.
 
-Art. 16 Abs. 1
+<sup>3</sup> Werden Mitglieder durch eine Aufgabe ungewöhnlich stark beansprucht, kann ihnen die Verwaltungskommission der Gerichte eine ausserordentliche Vergütung ausrichten.
 
-15.02.2012
+<sup>4</sup> Das dem Personalgesetz unterstellte Präsidium und Vizepräsidium haben keinen Anspruch auf ein Sitzungsgeld.
 
-01.01.2013
+<sup>5</sup> Die Ansätze für Auslagenersatz richten sich nach den personalrechtlichen Vorgaben.
 
-geändert
+###### Art. 31 Kindes- und Erwachsenenschutzbehörden, Rekurs- und Anwaltskommissionen
 
-SBE XII/5
+<sup>1</sup> Die Mitglieder der Rekurskommissionen, der Anwaltskommission, der Anwaltsprüfungskommission und die Mitglieder der Kindes- und Erwachsenenschutzbehörde haben Anspruch auf ein Sitzungsgeld von 200 Franken, die nicht vollamtlichen Präsidien auf ein solches von 250 Franken.
 
-Art. 16 Abs. 1
+<sup>2</sup> Für das Studium umfangreicher Akten oder Rechtsschriften kann ein zusätzliches Sitzungsgeld und in besonders aufwändigen Streitsachen ein doppeltes Sitzungsgeld ausgerichtet werden.
 
-20.02.2013
+<sup>3</sup> Werden die Präsidien oder Mitglieder durch eine Aufgabe ungewöhnlich stark beansprucht, kann ihnen der Regierungsrat oder die Verwaltungskommission der Gerichte eine ausserordentliche Vergütung ausrichten.
 
-01.01.2013
+###### Art. 32 Übrige Kommissionen
 
-geändert
+<sup>1</sup> Die Mitglieder der übrigen Kommissionen haben Anspruch auf ein Sitzungsgeld von 150 Franken.
 
-SBE 2013 07
+<sup>2</sup> Bei ungewöhnlich starker Beanspruchung kann ihnen der Regierungsrat oder die Verwaltungskommission der Gerichte eine ausserordentliche Vergütung ausrichten.
 
-Art. 22 Abs. 1
+# A1. Anhang 1: Lohnbänder
 
-30.09.2015
+###### Art. A1-1
 
-01.01.2016
+<sup>1</sup>
 
-geändert
+| Lohnband | LB Minimum | LB Maximum |
+|---|---|---|
+| Lohnband 1 | 49 028 | 71 091 |
+| Lohnband 2 | 52 630 | 76 314 |
+| Lohnband 3 | 56 495 | 81 918 |
+| Lohnband 4 | 60 646 | 87 936 |
+| Lohnband 5 | 65 100 | 94 395 |
+| Lohnband 6 | 69 881 | 101 328 |
+| Lohnband 7 | 75 015 | 108 772 |
+| Lohnband 8 | 80 525 | 116 761 |
+| Lohnband 9 | 86 439 | 125 337 |
+| Lohnband 10 | 92 789 | 134 544 |
+| Lohnband 11 | 99 605 | 144 427 |
+| Lohnband 12 | 106 921 | 155 036 |
+| Lohnband 13 | 113 950 | 165 227 |
+| Lohnband 14 | 121 440 | 176 089 |
+| Lohnband 15 | 129 423 | 187 664 |
+| Lohnband 16 | 137 931 | 200 000 |
 
-SBE 2015 42
+# A2. Anhang 2: Einreihungsplan
 
-Art. 22 Abs. 2
+###### Art. A2-1 Leitungsfunktionen
 
-30.09.2015
+<sup>1</sup>
 
-01.01.2016
+| Lohnband | Funktion |
+|---|---|
+| 16 | Hauptabteilungsleiterin, Hauptabteilungsleiter 4 |
+| 15 | Hauptabteilungsleiterin, Hauptabteilungsleiter 3 |
+| 14 | Hauptabteilungsleiterin, Hauptabteilungsleiter 2; Abteilungsleiterin, Abteilungsleiter 5 |
+| 13 | Hauptabteilungsleiterin, Hauptabteilungsleiter 1; Abteilungsleiterin, Abteilungsleiter 4 |
+| 12 | Abteilungsleiterin, Abteilungsleiter 3 |
+| 11 | Abteilungsleiterin, Abteilungsleiter 2; Fachstellenleiterin, Fachstellenleiter 6 |
+| 10 | Abteilungsleiterin, Abteilungsleiter 1; Fachstellenleiterin, Fachstellenleiter 5 |
+| 9 | Fachstellenleiterin, Fachstellenleiter 4; Gruppenleiterin, Gruppenleiter 4 |
+| 8 | Fachstellenleiterin, Fachstellenleiter 3; Gruppenleiterin, Gruppenleiter 3 |
+| 7 | Fachstellenleiterin, Fachstellenleiter 2; Gruppenleiterin, Gruppenleiter 2 |
+| 6 | Fachstellenleiterin, Fachstellenleiter 1; Gruppenleiterin, Gruppenleiter 1 |
 
-geändert
+###### Art. A2-2 Verwaltung
 
-SBE 2015 42
+<sup>1</sup>
 
-Art. 22 Abs. 3
+| Lohnband | Funktion |
+|---|---|
+| 11 | Ingenieurin, Ingenieur 3; Juristin, Jurist / Ökonomin, Ökonom 3; Kaufm. Fachspezialistin, Fachspezialist 5; Techn. Fachspezialistin, Fachspezialist 5 |
+| 10 | Psychologin, Psychologe; Ingenieurin, Ingenieur 2; Juristin, Jurist / Ökonomin, Ökonom 2; Kaufm. Fachspezialistin, Fachspezialist 4; Techn. Fachspezialistin, Fachspezialist 4 |
+| 9 | Ingenieurin, Ingenieur 1; Juristin, Jurist / Ökonomin, Ökonom 1; Kaufm. Fachspezialistin, Fachspezialist 3; Techn. Fachspezialistin, Fachspezialist 3 |
+| 8 | Kaufm. Fachspezialistin, Fachspezialist 2; Techn. Fachspezialistin, Fachspezialist 2 |
+| 7 | Kaufm. Fachspezialistin, Fachspezialist 1; Techn. Fachspezialistin, Fachspezialist 1 |
+| 6 | Kaufm. Sachbearbeiterin, Sachbearbeiter 3; Techn. Sachbearbeiterin, Sachbearbeiter 3 |
+| 5 | Kaufm. Sachbearbeiterin, Sachbearbeiter 2; Techn. Sachbearbeiterin, Sachbearbeiter 2 |
+| 4 | Kaufm. Sachbearbeiterin, Sachbearbeiter 1; Techn. Sachbearbeiterin, Sachbearbeiter 1 |
+| 3 | Kaufm. Angestellte, Angestellter; Techn. Angestellte, Angestellter |
+| 2 | Betriebsangestellte, Betriebsangestellter |
 
-30.09.2015
+###### Art. A2-3 Sicherheit
 
-01.01.2016
+<sup>1</sup>
 
-geändert
+| Lohnband | Funktion |
+|---|---|
+| 16 | Kommandantin, Kommandant; Erste Staatsanwältin, Erster Staatsanwalt |
+| 14 | Leitende Staatsanwältin, Leitender Staatsanwalt |
+| 12 | Abteilungsleiterin, Abteilungsleiter Polizei; Staats- und Jugendanwältin, Staats- und Jugendanwalt |
+| 11 | Fachstellenleiterin, Fachstellenleiter Polizei; Gruppenleiterin, Gruppenleiter Polizei |
+| 9 | Sachbearbeiterin, Sachbearbeiter 3 Polizei |
+| 8 | Sachbearbeiterin, Sachbearbeiter 2 Polizei |
+| 7 | Sachbearbeiterin, Sachbearbeiter 1 Polizei |
 
-SBE 2015 42
+SBE 2018 14
 
-Art. 22 Abs. 4
+# Änderungstabelle - Nach Beschluss
 
-30.09.2015
+| Beschluss | Inkrafttreten | Element | Änderung | SBE Fundstelle |
+|---|---|---|---|---|
+| 28.06.2017 | 01.07.2018 | Erlass | Erstfassung | SBE 2018 14 |
 
-01.01.2016
+# Änderungstabelle - Nach Artikel
 
-eingefügt
+| Element | Beschluss | Inkrafttreten | Änderung | SBE Fundstelle |
+|---|---|---|---|---|
+| Erlass | 28.06.2017 | 01.07.2018 | Erstfassung | SBE 2018 14 |
 
-SBE 2015 42
-
-Art. 22 Abs. 5
-
-30.09.2015
-
-01.01.2016
-
-eingefügt
-
-SBE 2015 42
-
-Art. A1-1
-
-07.09.2010
-
-01.10.2010
-
-totalrevidiert
-
-SBE XI/7 468
-
-Art. A1-1
-
-22.09.2010
-
-01.01.2011
-
-totalrevidiert
-
-SBE XI/7 475
-
-Art. A1-1
-
-10.05.2011
-
-01.06.2011
-
-totalrevidiert
-
-SBE XII/2 122
-
-13
+[^1]: GS I A/1/1
+[^2]: GS II A/6/1
+[^3]: GS IV B/1/3
+[^4]: GS VIII D/5/1
