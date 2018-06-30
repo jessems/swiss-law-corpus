@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "343.4"
 title: "Konkordat über den Vollzug der strafrechtlichen Einschliessung Jugendlicher aus den Westschweizer Kantonen (und teilweise aus dem Kanton Tessin)"
 lang: "fr"
-version: "2007-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/343.4/versions/1526/show_as_json"
+version: "2018-07-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/343.4/versions/3045/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19352"
 format: "lexwork"
 ---
@@ -15,13 +15,13 @@ Concordat sur l’exécution de la détention pénale des personnes mineures des
 
 (Concordat latin sur la détention pénale des mineurs)
 
-du 24.03.2005 (état 01.01.2007)
+du 24.03.2005 (état 01.07.2018)
 
 Les cantons de Fribourg, Vaud, Valais, Neuchâtel, Genève et Jura, ainsi que partiellement le canton du Tessin,
 
-vu les articles 6, 15, 25, 27 et 48 de la loi fédérale régissant la condition pénale des mineurs (DPMin) du 20 juin 2003;
+Vu les articles 15, 25, 27 et 48 de la loi fédérale régissant la condition pénale des mineurs (DPMin) du 20 juin 2003;
 
-vu les principes retenus pour l’unification de la procédure pénale à venir (Loi fédérale sur la procédure pénale applicable aux mineurs, LFPPM);
+vu les articles 4, 8, 28, 42, 44 et 45 de la Loi fédérale sur la procédure pénale applicable aux mineurs (PPMin) du 20 mars 2009;
 
 vu également les articles 37 et 40 de la Convention des Nations Unies relative aux droits de l’enfant du 20 novembre 1989;
 
@@ -29,19 +29,19 @@ vu notamment les Règles des Nations Unies pour la protection des mineurs privé
 
 Considérant:
 
-La nécessité de mettre à la disposition des personnes mineures privées de liberté des possibilités d’exécution de leur détention ou de leur placement en établissement fermé, dans des conditions susceptibles de leur garantir la protection particulière due à leur âge et à leur vulnérabilité, le respect de leurs droits et la préparation nécessaire à leur insertion dans la société;
+la nécessité de mettre à la disposition des personnes mineures privées de liberté des possibilités d’exécution de leur détention ou de leur placement en établissement fermé, dans des conditions susceptibles de leur garantir la protection particulière due à leur âge et à leur vulnérabilité, le respect de leurs droits et la préparation nécessaire à leur insertion dans la société;
 
 la nécessité de donner aux instances compétentes les établissements appropriés pour l’exécution de la détention pénale et du placement en établissement fermé des personnes mineures et d’harmoniser les conditions d’exécution de ces décisions,
 
 Conviennent:
 
-du présent concordat sur la détention pénale des personnes mineures des cantons romands (et partiellement du Tessin) (ci-après: le concordat).
+du présent concordat sur la détention pénale des personnes mineures des cantons romands (et partiellement du Tessin) (ci-après: "le concordat"). \*
 
 # 1 Champ d’application
 
 ###### Art. 1 Principes
 
-<sup>1</sup> Le présent concordat régit l’exécution des privations de liberté désignées aux articles 2 et 3 ci-après, l’exécution des mesures de placement en établissement fermé tel que défini par l’article 15 alinéa 2 lettre b DPMin et l’exécution des mesures disciplinaires indiquées à l’article 5 ci-après, prononcées à l’égard des personnes mineures:
+<sup>1</sup> Le présent concordat régit l’exécution des privations de liberté désignées aux articles 2 et 3 ci-après, l’exécution des mesures de placement en établissement fermé tel que défini par l’article 15, alinéa 2 DPMin et l’exécution des mesures disciplinaires indiquées à l’article 5 ci-après, prononcées à l’égard des personnes mineures: \*
 
 - a) si elle incombe à un canton signataire et
 - b) si elle a lieu dans un établissement concordataire.
@@ -52,12 +52,12 @@ du présent concordat sur la détention pénale des personnes mineures des canto
 
 ###### Art. 2 Décisions de détention avant jugement confiées au concordat
 
-<sup>1</sup> Est régie par le présent concordat l’exécution des décisions de détention avant jugement:
+<sup>1</sup> Est régie par le présent concordat l’exécution des décisions de détention avant jugement prises à l’égard des personnes mineures. \*
 
-- a) prises à l’égard de personnes mineures de moins de 15 ans, lorsqu’elles dépassent cinq jours;
-- b) prises à l’égard de personnes mineures de plus de 15 ans, lorsqu’elles dé-passent quatorze jours.
+- a) \* …
+- b) \* …
 
-<sup>2</sup> A la demande des autorités d’instruction, l’exécution de toutes les autres décisions de détention avant jugement peut être régie par le présent concordat.
+<sup>2</sup> … \*
 
 ###### Art. 3 Décisions de détention après jugement confiées au concordat
 
@@ -69,9 +69,9 @@ du présent concordat sur la détention pénale des personnes mineures des canto
 
 ###### Art. 4 Décisions de placement en établissement fermé confiées au concordat
 
-<sup>1</sup> Est régie par le présent concordat l’exécution des décisions de placement en établissement fermé au sens de l’article 15 alinéa 2 lettre b DPMin.
+<sup>1</sup> Est régie par le présent concordat, l’exécution des décisions de placement en établissement fermé au sens de l’article 15, alinea 2 DPMin. \*
 
-<sup>2</sup> L’exécution du placement en établissement fermé à but thérapeutique au sens de l’article 15 alinéa 2 lettre a DPMin n’est pas régie par le présent concordat.
+<sup>2</sup> … \*
 
 ###### Art. 5 Décisions de mesures disciplinaires confiées au concordat
 
@@ -86,7 +86,9 @@ du présent concordat sur la détention pénale des personnes mineures des canto
 - a) la Conférence du concordat sur l’exécution de la détention pénale des personnes mineures de Suisse romande (et partiellement du Tessin) (ci-après: la Conférence);
 - b) le Secrétariat de la Conférence;
 - c) la Commission concordataire;
-- d) la Commission consultative socio-éducative.
+- d) \* la Commission consultative socio-éducative;
+- e) \* l’Autorité concordataire de recours;
+- f) \* la Commission concordataire spécialisée.
 
 ## 2.1 Conférence du concordat
 
@@ -98,8 +100,8 @@ du présent concordat sur la détention pénale des personnes mineures des canto
 - b) surveiller l’application et l’interprétation du concordat;
 - c) élaborer les règlements d’application du concordat;
 - d) adopter les directives utiles à l’intention des cantons concordataires en vue d’harmoniser l’exécution des mesures et peines confiées;
-- e) faire pour les cantons concordataires des recommandations ou des propositions, notamment pour la mise à disposition de nouveaux établissements ou pour l’amélioration de conditions d’exécution;
-- f) proposer la modification de l’affectation de tel établissement, si les circonstances le justifient;
+- e) \* élire, sur proposition des cantons partenaires, les membres de l’Autorité concordataire de recours;
+- f) \* élire, sur propositions des cantons partenaires, les membres de la Commission concordataire spécialisée;
 - g) proposer de passer une convention avec un canton non concordataire ou une organisation intercantonale en vue de l’exécution extra-concordataire de la détention pénale de personnes mineures;
 - h) entretenir les relations avec la Confédération;
 - i) assurer les relations nécessaires avec les tiers concernés, notamment avec les médias;
@@ -156,7 +158,7 @@ du présent concordat sur la détention pénale des personnes mineures des canto
 
 - a) étudier les questions qui lui sont soumises par la Conférence, l’un des ses membres ou le secrétariat;
 - b) soumettre à la Conférence, par l’intermédiaire de la personne qui la préside, toutes les propositions utiles à l’application ou à l’amélioration du concordat;
-- c) désigner parmi ses membres les trois personnes qui constituent l’autorité ad hoc de plainte au sens de l’article 29 alinéa 3 du concordat, étant entendu que la personne qui préside la Commission concordataire ne peut pas faire partie de cet organe.
+- c) \* …
 
 ## 2.4 Commission consultative socio-éducative
 
@@ -176,6 +178,44 @@ du présent concordat sur la détention pénale des personnes mineures des canto
 
 - a) étudier les questions qui lui sont soumises par la Conférence ou par la personne qui assume la fonction de secrétaire ou par la Commission concordataire;
 - b) soumettre à la Conférence, par l’intermédiaire de la personne qui assume la fonction de secrétaire de celle-ci, ou à la Commission concordataire, par l’intermédiaire de la personne qui préside celle-ci, toutes les propositions qu’elle juge opportunes.
+
+## 2.5 Autorité concordataire de recours \*
+
+###### Art. 14a \* Composition
+
+<sup>1</sup> L’Autorité concordataire de recours se compose de trois membres et de deux suppléants choisis parmi les juges des cantons latins.
+
+<sup>2</sup> L’élection vaut pour une période de fonction de quatre ans; une réelection est possible.
+
+<sup>3</sup> Les membres de l’Autorité concordataire de recours ne peuvent pas appartenir à un des autres organes du concordat.
+
+###### Art. 14b \* Organisation
+
+<sup>1</sup> L’Autorité concordataire de recours se constitue elle-même.
+
+<sup>2</sup> Elle édicte un règlement interne qui doit être approuvé par la Conférence.
+
+###### Art. 14c \* Compétence
+
+<sup>1</sup> L'autorité de recours statue en tant qu’autorité judiciaire intercantonale ded ernière instance sur les recours interjetés contre les décisions disciplinaires prononcées en application du droit concordataire.
+
+## 2.6 Commission concordataire spécialisée \*
+
+###### Art. 14d \* Composition
+
+<sup>1</sup> La Commission concordataire spécialisée se compose de cinq membres et de deux suppléants.
+
+<sup>2</sup> L’élection vaut pour une période de fonction de quatre ans; une réelection est possible.
+
+<sup>3</sup> Les membres de la Commission concordataire specialisée ne peuvent pas appartenir à un des autres organes du concordat.
+
+<sup>4</sup> La Conférence édictera par voie de règlement les conditions et qualifications pour être membre de la dite Commission, ainsi que les modalités de sa constitution et de son fonctionnement.
+
+###### Art. 14e \* Compétence
+
+<sup>1</sup> La Commission concordataire spécialisée est l’autorité compétente pour donner son préavis sur la libération conditionnelle, conformément a l’art. 28 al. 3 DPMin.
+
+<sup>2</sup> Elle peut également donner un préavis sur toute autre requête de l’autorité pénale des mineurs.
 
 # 3 Etablissements concordataires
 
@@ -216,7 +256,7 @@ du présent concordat sur la détention pénale des personnes mineures des canto
 
 ###### Art. 20 Séparation des personnes mineures des adultes
 
-<sup>1</sup> Les personnes mineures détenues ou placées en établissement fermé sont totalement séparées des personnes détenues adultes. Sous réserve de l’article 1 alinéa 2 paragraphe 2 ci-dessus, les établissements concordataires prévus aux articles 15 à 18 ne peuvent pas recevoir de personnes détenues adultes.
+<sup>1</sup> Sous réserve de l’article 1 alinéa 2 paragraphe 2 ci-dessus, les établissements concordataires prévus aux articles 15 à 18 ne peuvent pas recevoir de personnes détenues adultes. \*
 
 ###### Art. 21 Hébergement
 
@@ -284,13 +324,13 @@ du présent concordat sur la détention pénale des personnes mineures des canto
 
 <sup>2</sup> Les traitements inhumains et dégradants sont interdits, notamment les châtiments corporels, la privation de nourriture et l’interdiction de contacts avec la famille. Les personnes mineures détenues ne feront pas l’objet de mesure disciplinaire collective.
 
-<sup>3</sup> Les recours contre les mesures disciplinaires doivent être adressés à une délégation de trois membres de la Commission concordataire, qui les traitera avec diligence. En principe, la présidence de cette délégation sera assurée par un juge des mineurs.
+<sup>3</sup> Les recours contre les sanctions disciplinaires doivent être adressés à l’autorité concordataire de recours qui les traitera dans les 10 jours dès leur réception. \*
 
 ###### Art. 30 Entretien et plainte
 
 <sup>1</sup> Les personnes mineures détenues ou placées en établissement fermé ont le droit d’obtenir dans un délai raisonnable un entretien de la direction de l’établissement où elles sont placées.
 
-<sup>2</sup> Elles ont également le droit de formuler une dénonciation à l’égard de leurs conditions de détention auprès de la direction de l’établissement qui la trans-mettra, avec son préavis, à l’autorité cantonale compétente.
+<sup>2</sup> Elles ont également le droit de formuler une plainte contre le personnel, la direction de l’établissement ou contre les conditions de détention. Une décision du concordat fixe la procédure. \*
 
 ###### Art. 31 Personnel
 
@@ -338,7 +378,7 @@ du présent concordat sur la détention pénale des personnes mineures des canto
 
 <sup>1</sup> Les autorités compétentes des cantons placent dans les établissements concordataires les personnes mineures qui répondent aux critères énoncés aux articles 2 à 5 du concordat, relevant de leur autorité. Les établissements concordataires sont tenus de recevoir ces personnes mineures.
 
-<sup>2</sup> Les autorités compétentes effectuent toutes les formalités administratives relatives à l’admission des personnes mineures, notamment remettent à la direction de l’établissement copie des décisions d’exécution pertinentes. Elles sont aussi responsables de déposer la garantie exigée par l’article 15 de la Convention relative aux institutions du 2 février 1984 ou de la CIIS.
+<sup>2</sup> Les autorités compétentes effectuent toutes les formalités administratives relatives à l’admission des personnes mineures, notamment remettent à la direction de l’établissement copie des décisions d’exécution pertinentes. Elles sont aussi responsables de régler la question de la garantie de prise en charge des frais (GPCF) prévue par la Convention intercantonale relative aux institutions sociales du 13 décembre 2002 (CIIS). \*
 
 <sup>3</sup> Exceptionnellement et pour les cas de détention avant jugement, les autorités compétentes se réservent la possibilité de placer les personnes mineures répondant pourtant aux critères des articles 2 à 5 du concordat dans un établissement non concordataire, pour autant qu’elles disposent déjà d’une structure appropriée ou pour des raisons de sécurité ou de santé.
 
@@ -352,11 +392,13 @@ du présent concordat sur la détention pénale des personnes mineures des canto
 
 ###### Art. 37 Etablissement et facturation du prix de revient journalier
 
-<sup>1</sup> La fixation du prix de revient journalier de chaque établissement concordataire est régie par les principes de la Convention relative aux institutions du 2 février 1984 ou de la CIIS.
+<sup>1</sup> La fixation du prix de revient journalier de chaque établissement concordataire est régie par les principes de la Convention intercantonale relative aux institutions sociales du 13 décembre 2002 (CIIS). \*
 
 <sup>2</sup> Les mêmes principes sont appliqués pour la facturation du prix de pension à l’autorité d’exécution qui est responsable du paiement envers l’établissement.
 
-<sup>3</sup> La répartition des frais entre la personne mineure détenue, sa famille et les entités publiques responsables relève du droit cantonal.
+<sup>3</sup> Si un établissement opte pour le système forfaitaire, le forfait doit être actualisé tous les deux ans. \*
+
+<sup>4</sup> La répartition des frais entre la personne mineure détenue, sa famille et les entités publiques responsables relève du droit cantonal. \*
 
 ###### Art. 38 Contribution extraordinaire des cantons concordataires
 
@@ -410,11 +452,11 @@ du présent concordat sur la détention pénale des personnes mineures des canto
 
 ###### Art. 44 Contrôle parlementaire
 
-<sup>1</sup> Le contrôle parlementaire coordonné est institué conformément à l’article 8 de la Convention du 9 mars 2001 relative à la négociation, à la ratification, à l’exécution et à la modification des conventions intercantonales et des traités avec l’étranger (ci-après: la Convention).
+<sup>1</sup> Le contrôle parlementaire coordonné est institué conformément à l’article 15 de la Convention relative à la participation des Parlements cantonaux dans le cadre de l’élaboration, de la ratification, de l’exécution et de la modification des conventions intercantonales et des traités des cantons avec l’étranger (Convention sur la participation des parlements, CoParl). \*
 
 <sup>2</sup> La Commission est composée de trois membres par canton, désignés par le Parlement dudit canton.
 
-<sup>3</sup> L’article 8 de la Convention indique le mandat et les modalités de fonctionnement de cette commission interparlementaire.
+<sup>3</sup> L’article 15 CoParl indique le mandat et les modalités de fonctionnement de cette commission interparlementaire. \*
 
 ###### Art. 45 Entrée en vigueur
 
@@ -451,11 +493,71 @@ RCV BO/Abl. 38/2006, 4/2007
 | Adoption | Entrée en vigueur | Elément | Modification | Source publication |
 |---|---|---|---|---|
 | 24.03.2005 | 01.01.2007 | Acte législatif | première version | BO/Abl. 38/2006, 4/2007 |
+| 24.03.2005 | 01.07.2018 | Préambule | modifié | BO/Abl. 38/2006, 4/2007 |
+| 24.03.2005 | 01.07.2018 | Art. 1 al. 1 | modifié | BO/Abl. 38/2006, 4/2007 |
+| 24.03.2005 | 01.07.2018 | Art. 2 al. 1 | modifié | BO/Abl. 38/2006, 4/2007 |
+| 24.03.2005 | 01.07.2018 | Art. 2 al. 1, a) | abrogé | BO/Abl. 38/2006, 4/2007 |
+| 24.03.2005 | 01.07.2018 | Art. 2 al. 1, b) | abrogé | BO/Abl. 38/2006, 4/2007 |
+| 24.03.2005 | 01.07.2018 | Art. 2 al. 2 | abrogé | BO/Abl. 38/2006, 4/2007 |
+| 24.03.2005 | 01.07.2018 | Art. 4 al. 1 | modifié | BO/Abl. 38/2006, 4/2007 |
+| 24.03.2005 | 01.07.2018 | Art. 4 al. 2 | abrogé | BO/Abl. 38/2006, 4/2007 |
+| 24.03.2005 | 01.07.2018 | Art. 6 al. 1, d) | modifié | BO/Abl. 38/2006, 4/2007 |
+| 24.03.2005 | 01.07.2018 | Art. 6 al. 1, e) | introduit | BO/Abl. 38/2006, 4/2007 |
+| 24.03.2005 | 01.07.2018 | Art. 6 al. 1, f) | introduit | BO/Abl. 38/2006, 4/2007 |
+| 24.03.2005 | 01.07.2018 | Art. 7 al. 1, e) | modifié | BO/Abl. 38/2006, 4/2007 |
+| 24.03.2005 | 01.07.2018 | Art. 7 al. 1, f) | modifié | BO/Abl. 38/2006, 4/2007 |
+| 24.03.2005 | 01.07.2018 | Art. 12 al. 1, c) | abrogé | BO/Abl. 38/2006, 4/2007 |
+| 24.03.2005 | 01.07.2018 | Titre 2.5 | introduit | BO/Abl. 38/2006, 4/2007 |
+| 24.03.2005 | 01.07.2018 | Art. 14a | introduit | BO/Abl. 38/2006, 4/2007 |
+| 24.03.2005 | 01.07.2018 | Art. 14b | introduit | BO/Abl. 38/2006, 4/2007 |
+| 24.03.2005 | 01.07.2018 | Art. 14c | introduit | BO/Abl. 38/2006, 4/2007 |
+| 24.03.2005 | 01.07.2018 | Titre 2.6 | introduit | BO/Abl. 38/2006, 4/2007 |
+| 24.03.2005 | 01.07.2018 | Art. 14d | introduit | BO/Abl. 38/2006, 4/2007 |
+| 24.03.2005 | 01.07.2018 | Art. 14e | introduit | BO/Abl. 38/2006, 4/2007 |
+| 24.03.2005 | 01.07.2018 | Art. 20 al. 1 | modifié | BO/Abl. 38/2006, 4/2007 |
+| 24.03.2005 | 01.07.2018 | Art. 29 al. 3 | modifié | BO/Abl. 38/2006, 4/2007 |
+| 24.03.2005 | 01.07.2018 | Art. 30 al. 2 | modifié | BO/Abl. 38/2006, 4/2007 |
+| 24.03.2005 | 01.07.2018 | Art. 35 al. 2 | modifié | BO/Abl. 38/2006, 4/2007 |
+| 24.03.2005 | 01.07.2018 | Art. 37 al. 1 | modifié | BO/Abl. 38/2006, 4/2007 |
+| 24.03.2005 | 01.07.2018 | Art. 37 al. 3 | modifié | BO/Abl. 38/2006, 4/2007 |
+| 24.03.2005 | 01.07.2018 | Art. 37 al. 4 | introduit | BO/Abl. 38/2006, 4/2007 |
+| 24.03.2005 | 01.07.2018 | Art. 44 al. 1 | modifié | BO/Abl. 38/2006, 4/2007 |
+| 24.03.2005 | 01.07.2018 | Art. 44 al. 3 | modifié | BO/Abl. 38/2006, 4/2007 |
 
 # Tableau des modifications par disposition
 
 | Elément | Adoption | Entrée en vigueur | Modification | Source publication |
 |---|---|---|---|---|
 | Acte législatif | 24.03.2005 | 01.01.2007 | première version | BO/Abl. 38/2006, 4/2007 |
+| Préambule | 24.03.2005 | 01.07.2018 | modifié | BO/Abl. 38/2006, 4/2007 |
+| Art. 1 al. 1 | 24.03.2005 | 01.07.2018 | modifié | BO/Abl. 38/2006, 4/2007 |
+| Art. 2 al. 1 | 24.03.2005 | 01.07.2018 | modifié | BO/Abl. 38/2006, 4/2007 |
+| Art. 2 al. 1, a) | 24.03.2005 | 01.07.2018 | abrogé | BO/Abl. 38/2006, 4/2007 |
+| Art. 2 al. 1, b) | 24.03.2005 | 01.07.2018 | abrogé | BO/Abl. 38/2006, 4/2007 |
+| Art. 2 al. 2 | 24.03.2005 | 01.07.2018 | abrogé | BO/Abl. 38/2006, 4/2007 |
+| Art. 4 al. 1 | 24.03.2005 | 01.07.2018 | modifié | BO/Abl. 38/2006, 4/2007 |
+| Art. 4 al. 2 | 24.03.2005 | 01.07.2018 | abrogé | BO/Abl. 38/2006, 4/2007 |
+| Art. 6 al. 1, d) | 24.03.2005 | 01.07.2018 | modifié | BO/Abl. 38/2006, 4/2007 |
+| Art. 6 al. 1, e) | 24.03.2005 | 01.07.2018 | introduit | BO/Abl. 38/2006, 4/2007 |
+| Art. 6 al. 1, f) | 24.03.2005 | 01.07.2018 | introduit | BO/Abl. 38/2006, 4/2007 |
+| Art. 7 al. 1, e) | 24.03.2005 | 01.07.2018 | modifié | BO/Abl. 38/2006, 4/2007 |
+| Art. 7 al. 1, f) | 24.03.2005 | 01.07.2018 | modifié | BO/Abl. 38/2006, 4/2007 |
+| Art. 12 al. 1, c) | 24.03.2005 | 01.07.2018 | abrogé | BO/Abl. 38/2006, 4/2007 |
+| Titre 2.5 | 24.03.2005 | 01.07.2018 | introduit | BO/Abl. 38/2006, 4/2007 |
+| Art. 14a | 24.03.2005 | 01.07.2018 | introduit | BO/Abl. 38/2006, 4/2007 |
+| Art. 14b | 24.03.2005 | 01.07.2018 | introduit | BO/Abl. 38/2006, 4/2007 |
+| Art. 14c | 24.03.2005 | 01.07.2018 | introduit | BO/Abl. 38/2006, 4/2007 |
+| Titre 2.6 | 24.03.2005 | 01.07.2018 | introduit | BO/Abl. 38/2006, 4/2007 |
+| Art. 14d | 24.03.2005 | 01.07.2018 | introduit | BO/Abl. 38/2006, 4/2007 |
+| Art. 14e | 24.03.2005 | 01.07.2018 | introduit | BO/Abl. 38/2006, 4/2007 |
+| Art. 20 al. 1 | 24.03.2005 | 01.07.2018 | modifié | BO/Abl. 38/2006, 4/2007 |
+| Art. 29 al. 3 | 24.03.2005 | 01.07.2018 | modifié | BO/Abl. 38/2006, 4/2007 |
+| Art. 30 al. 2 | 24.03.2005 | 01.07.2018 | modifié | BO/Abl. 38/2006, 4/2007 |
+| Art. 35 al. 2 | 24.03.2005 | 01.07.2018 | modifié | BO/Abl. 38/2006, 4/2007 |
+| Art. 37 al. 1 | 24.03.2005 | 01.07.2018 | modifié | BO/Abl. 38/2006, 4/2007 |
+| Art. 37 al. 3 | 24.03.2005 | 01.07.2018 | modifié | BO/Abl. 38/2006, 4/2007 |
+| Art. 37 al. 4 | 24.03.2005 | 01.07.2018 | introduit | BO/Abl. 38/2006, 4/2007 |
+| Art. 44 al. 1 | 24.03.2005 | 01.07.2018 | modifié | BO/Abl. 38/2006, 4/2007 |
+| Art. 44 al. 3 | 24.03.2005 | 01.07.2018 | modifié | BO/Abl. 38/2006, 4/2007 |
 
 [^1]: Adhésion par le canton du Valais le 14.09.2006. Entrée en vigueur le 01.01.2007.

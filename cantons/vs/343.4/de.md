@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "343.4"
 title: "Konkordat über den Vollzug der strafrechtlichen Einschliessung Jugendlicher aus den Westschweizer Kantonen (und teilweise aus dem Kanton Tessin)"
 lang: "de"
-version: "2007-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/343.4/versions/1526/show_as_json"
+version: "2018-07-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/343.4/versions/3045/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19352"
 format: "lexwork"
 ---
@@ -15,15 +15,15 @@ Konkordat über den Vollzug der strafrechtlichen Einschliessung Jugendlicher aus
 
 (Konkordat über die strafrechtliche Einschliessung Jugendlicher)
 
-vom 24.03.2005 (Stand 01.01.2007)
+vom 24.03.2005 (Stand 01.07.2018)
 
 Die Kantone Freiburg, Waadt, Wallis, Neuenburg, Genf und Jura und teilweise der Kanton Tessin
 
 Gestützt auf:
 
-die Artikel 6, 15, 25, 27 und 48 des Bundesgesetzes über das Jugendstrafrecht (JStG) vom 20. Juni 2003;
+die Artikel 15, 25, 27 und 48 des Bundesgesetzes über das Jugendstrafrecht (JStG) vom 20. Juni 2003;
 
-die im Hinblick auf die künftige Vereinheitlichung des Strafverfahrens erarbeiteten Grundsätze (Bundesgesetz über das Schweizerische Jugendstrafverfahren, JStPO);
+die Artikel 4, 8, 28, 42, 44 und 45 der Schweizerischen Jugendstrafprozessordnung (JStPO) vom 20. März 2009;
 
 die Artikel 37 und 40 des Abkommens der Vereinten Nationen vom 20. November 1989 über die Rechte des Kindes;
 
@@ -37,13 +37,13 @@ Weiter ist es notwendig, den zuständigen Instanzen geeignete Einrichtungen für
 
 Beschliessen:
 
-Die Annahme des vorliegenden Konkordats über den Vollzug der strafrechtlichen Einschliessung Jugendlicher aus den Westschweizer Kantonen (und teilweise aus dem Kanton Tessin) (nachstehend: das Konkordat).
+Die Annahme des vorliegenden Konkordats über den Vollzug der strafrechtlichen Einschliessung Jugendlicher aus den Westschweizer Kantonen (und teilweise aus dem Kanton Tessin) (nachstehend: "das Konkordat"). \*
 
 # 1 Geltungsbereich
 
 ###### Art. 1 Grundsätze
 
-<sup>1</sup> Das Konkordat regelt den Vollzug der verschiedenen Formen des Freiheitsentzuges gemäss den nachstehenden Artikeln 2 und 3, den Vollzug der geschlossenen Unterbringung gemäss Artikel 15 Absatz 2 Buchstabe b JStG und den Vollzug der Disziplinarmassnahmen gemäss nachstehendem Artikel 5, welche gegenüber Jugendlichen ausgesprochen werden:
+<sup>1</sup> Das Konkordat regelt den Vollzug der verschiedenen Formen des Freiheitsentzuges gemäss den nachstehenden Artikeln 2 und 3, den Vollzug der geschlossenen Unterbringung gemäss Artikel 15 Abs. 2 JStG und den Vollzug der Disziplinarmassnahmen gemäss nachstehendem Artikel 5, welche gegenüber Jugendlichen ausgesprochen werden: \*
 
 - a) wenn dieser Vollzug einem Vertragskanton obliegt und
 - b) wenn er in einer Konkordatseinrichtung erfolgt.
@@ -54,12 +54,12 @@ Die Annahme des vorliegenden Konkordats über den Vollzug der strafrechtlichen E
 
 ###### Art. 2 Untersuchungshaft in der Zuständigkeit des Konkordats
 
-<sup>1</sup> Das Konkordat regelt den Vollzug der Untersuchungshaft:
+<sup>1</sup> Das Konkordat regelt den Vollzug der Untersuchungshaft von Jugendlichen. \*
 
-- a) wenn sie gegen Jugendliche unter 15 Jahre angeordnet wird und 5 Tage übersteigt;
-- b) wenn sie gegen Jugendliche über 15 Jahre angeordnet wird und 14 Tage übersteigt.
+- a) \* …
+- b) \* …
 
-<sup>2</sup> Auf Verlangen der Untersuchungsbehörden kann der Vollzug aller anderen Entscheide über Untersuchungshaft dem Konkordat unterstellt werden.
+<sup>2</sup> … \*
 
 ###### Art. 3 Freiheitsentzug in der Zuständigkeit des Konkordats
 
@@ -71,9 +71,9 @@ Die Annahme des vorliegenden Konkordats über den Vollzug der strafrechtlichen E
 
 ###### Art. 4 Geschlossene Unterbringung in der Zuständigkeit des Konkordats
 
-<sup>1</sup> Das Konkordat regelt den Vollzug der geschlossenen Unterbringung gemäss Artikel 15 Absatz 2 Buchstabe b JStG.
+<sup>1</sup> Das Konkordat regelt den Vollzug der geschlossenen Unterbringung gemäss Artikel 15 Absatz 2 JStG. \*
 
-<sup>2</sup> Der Vollzug der geschlossenen Unterbringung zu Therapiezwecken gemäss Artikel 15 Absatz 2 Buchstabe a JStG untersteht nicht dem Konkordat.
+<sup>2</sup> … \*
 
 ###### Art. 5 Disziplinarische Massnahmen in der Zuständigkeit des Konkordats
 
@@ -88,7 +88,9 @@ Die Annahme des vorliegenden Konkordats über den Vollzug der strafrechtlichen E
 - a) die Konferenz des Konkordats über den Vollzug der strafrechtlichen Einschliessung Jugendlicher aus den Westschweizer Kantonen (und teilweise auch aus dem Kanton Tessin) (nachstehend: die Konferenz);
 - b) das Sekretariat der Konferenz;
 - c) die Konkordatskommission;
-- d) die Sozialpädagogische Konsultativkommission.
+- d) \* die Sozialpädagogische Konsultativkommission.
+- e) \* die Beschwerdeinstanz des Konkordats;
+- f) \* die Fachkommission des Konkordats.
 
 ## 2.1 Die Konferenz des Konkordats
 
@@ -100,8 +102,8 @@ Die Annahme des vorliegenden Konkordats über den Vollzug der strafrechtlichen E
 - b) die Überwachung der Anwendung und der Auslegung des Konkordats;
 - c) die Erarbeitung der Ausführungsreglemente des Konkordats;
 - d) die Verabschiedung der Richtlinien zuhanden der Konkordatskantone zur Harmonisierung des Massnahmen- und Strafvollzuges;
-- e) Empfehlungen und Vorschläge zuhanden der Konkordatskantone, insbesondere zur Schaffung neuer Einrichtungen und zur Verbesserung der Vollzugsbedingungen;
-- f) den Vorschlag, die Zweckbestimmung einer Einrichtung zu ändern, wenn die Umstände dies rechtfertigen;
+- e) \* die Wahl der Mitglieder der Beschwerdeinstanz auf Vorschlag der Konkordatskantone;
+- f) \* die Wahl der Mitglieder der Fachkommission des Konkordats auf Vorschlag der Konkordatskantone;
 - g) den Vorschlag, eine Vereinbarung mit einem Nichtkonkordatskanton oder mit einer interkantonalen Organisation im Hinblick auf die strafrechtliche Einschliessung Jugendlicher ausserhalb des Konkordats zu schliessen;
 - h) die Pflege der Beziehungen mit dem Bund;
 - i) die Pflege der notwendigen Beziehungen mit betroffenen Dritten und namentlich mit den Medien;
@@ -158,7 +160,7 @@ Die Annahme des vorliegenden Konkordats über den Vollzug der strafrechtlichen E
 
 - a) Fragen abzuklären, die ihr von der Konferenz, von einem ihrer Mitglieder oder vom Sekretariat vorgelegt werden;
 - b) der Konferenz über ihren Präsidenten Vorschläge zu unterbreiten, die der Anwendung oder der Verbesserung des Konkordats dienen;
-- c) unter ihren Mitgliedern jene drei Personen zu bezeichnen, die die Ad-hoc-Behörde zur Behandlung der Beschwerden gemäss Artikel 29 Absatz 3 des Konkordats bilden. Die Person, die die Konkordatskommission präsidiert, kann diesem Organ nicht angehören.
+- c) \* …
 
 ## 2.4 Die Sozialpädagogische Konsultativkommission (nachstehend: Konsultativkommission)
 
@@ -178,6 +180,44 @@ Die Annahme des vorliegenden Konkordats über den Vollzug der strafrechtlichen E
 
 - a) Sie prüft die Fragen, die ihr von der Konferenz, vom Konferenzsekretariat oder von der Konkordatskommission vorgelegt werden.
 - b) Sie unterbreitet der Konferenz über deren Sekretär/in oder der Konkordatskommission über deren Präsidenten bzw. deren Präsidentin alle Vorschläge, die sie für zweckdienlich hält.
+
+## 2.5 Beschwerdeinstanz des Konkordats \*
+
+###### Art. 14a \* Zusammensetzung
+
+<sup>1</sup> Die Beschwerdeinstanz des Konkordats besteht aus drei Mitgliedern und zwei stellvertretenden Mitgliedern, die aus den Richtern der Kantone der lateinischen Schweiz gewählt werden.
+
+<sup>2</sup> Die Wahl erfolgt für eine Amtszeit von vier Jahren; eine Wiederwahl ist möglich.
+
+<sup>3</sup> Die Mitglieder der Beschwerdeinstanz des Konkordats dürfen keinem anderen Organ des Konkordats angehören.
+
+###### Art. 14b \* Organisation
+
+<sup>1</sup> Die Beschwerdeinstanz des Konkordats konstituiert sich selbst.
+
+<sup>2</sup> Sie erlasst eine Geschäftsordnung, die von der Konferenz zu genehmigen ist.
+
+###### Art. 14c \* Befugnisse
+
+<sup>1</sup> Die Beschwerdeinstanz entscheidet als interkantonale Gerichtsbehörde als letzte Instanz über Beschwerden gegen Disziplinarentscheide, die auf der Grundlage des Konkordatsrechts verhängt wurden.
+
+## 2.6 Fachkommission des Konkordats \*
+
+###### Art. 14d \* Zusammensetzung
+
+<sup>1</sup> Die Fachkommission des Konkordats besteht aus fünf Mitgliedern und zwei stellvertretenden Mitgliedern.
+
+<sup>2</sup> Die Wahl erfolgt für eine Amtszeit von vier Jahren; eine Wiederwahl ist möglich.
+
+<sup>3</sup> Die Mitglieder der Fachkommission des Konkordats dürfen keinem anderen Organ des Konkordats angehören.
+
+<sup>4</sup> Die Konferenz erlässt ein Reglement, in dem die Bedingungen und Qualifikationen für die Mitglieder sowie die Modalitäten der Konstituierung und die Funktionsweise der Kommission festgelegt werden.
+
+###### Art. 14e \* Befugnisse
+
+<sup>1</sup> Die Fachkommission des Konkordats ist zuständig, um nach Artikel 28 Absatz 3 JStG zur bedingten Entlassung Stellung zu nehmen.
+
+<sup>2</sup> Sie kann auch zu allen anderen Antragen der Jugendstrafbehörde angehört werden.
 
 # 3 Konkordatseinrichtungen
 
@@ -218,7 +258,7 @@ Die Annahme des vorliegenden Konkordats über den Vollzug der strafrechtlichen E
 
 ###### Art. 20 Trennung der Jugendlichen von den Erwachsenen
 
-<sup>1</sup> Die eingeschlossenen oder geschlossen untergebrachten Jugendlichen sind von den Erwachsenen vollständig zu trennen. Unter Vorbehalt von Artikel 1 Absatz 2 Satz 2 dürfen die in den Artikeln 15 bis 18 vorgesehenen Konkordatseinrichtungen keine erwachsenen Personen aufnehmen.
+<sup>1</sup> Unter Vorbehalt von Artikel 1 Absatz 2 Satz 2 dürfen die in den Artikeln 15 bis 18 vorgesehenen Konkordatseinrichtungen keine erwachsenen Personen aufnehmen. \*
 
 ###### Art. 21 Unterkunft
 
@@ -286,13 +326,13 @@ Die Annahme des vorliegenden Konkordats über den Vollzug der strafrechtlichen E
 
 <sup>2</sup> Menschenunwürdige oder erniedrigende Handlungen, wie z.B. Körperstrafen, Nahrungsentzug oder Kontaktabbruch zur Familie sind untersagt. Ebenso sind Kollektivstrafen untersagt.
 
-<sup>3</sup> Beschwerden gegen Disziplinarmassnahmen sind an den Dreierausschuss der Konkordatskommission zu richten, der sie rasch zu erledigen hat. Dieser Ausschuss wird im Prinzip von einem Jugendrichter präsidiert.
+<sup>3</sup> Beschwerden gegen Disziplinarstrafen sind an die Beschwerdeinstanz des Konkordats zu richten, die sie innert zehn Tagen nach Erhalt zu erledigen hat. \*
 
 ###### Art. 30 Unterredung und Beschwerde
 
 <sup>1</sup> Die eingeschlossenen oder geschlossen untergebrachten Jugendlichen haben innert vernünftiger Frist Anspruch auf eine Unterredung mit der Direktion der Einrichtung, in der sie sich befinden.
 
-<sup>2</sup> Sie haben ferner Anspruch darauf, bei der Direktion der Einrichtung eine Anzeige gegen die Einschliessungsbedingungen zu erstatten. Diese leitet die Anzeige samt Stellungnahme an die zuständige kantonale Behörde weiter.
+<sup>2</sup> Sie haben ferner Anspruch darauf, eine Beschwerde gegen das Personal, die Direktion der Einrichtung oder gegen die Einschliessungsbedingungen zu erstatten. Das Verfahren wird in einem Beschluss des Konkordats festgelegt. \*
 
 ###### Art. 31 Personal
 
@@ -340,7 +380,7 @@ Die Annahme des vorliegenden Konkordats über den Vollzug der strafrechtlichen E
 
 <sup>1</sup> Die zuständigen kantonalen Behörden weisen jene Jugendlichen in die Konkordatseinrichtungen ein, die den Kriterien gemäss den Artikeln 2 bis 5 des Konkordats entsprechen und für die sie zuständig sind. Die Konkordatseinrichtungen sind zur Aufnahme dieser Jugendlichen verpflichtet.
 
-<sup>2</sup> Die zuständigen Behörden besorgen sämtliche Verwaltungsformalitäten für die Aufnahme des Jugendlichen und übermitteln der Direktion der Einrichtung unter anderem die wesentlichen Vollzugsentscheide. Sie haben auch dafür zu sorgen, dass die Kostengutsprache gemäss Artikel 15 der Heimvereinbarung vom 2. Februar 1984 (oder der künftigen IVSE) hinterlegt wird.
+<sup>2</sup> Die zuständigen Behörden besorgen sämtliche Verwaltungsformalitäten für die Aufnahme des Jugendlichen und übermitteln der Direktion der Einrichtung unter anderem die wesentlichen Vollzugsentscheide. Sie haben auch dafür zu sorgen, dass die Frage der Kostenübernahmegarantie (KÜG), die in der Interkantonalen Vereinbarung für soziale Einrichtungen vom 13. Dezember 2002 (IVSE) vorgesehen ist, geregelt wird. \*
 
 <sup>3</sup> Ausnahmsweise und für die Fälle der Untersuchungshaft behalten sich die zuständigen Behörden das Recht vor, Jugendliche, die zwar den Kriterien gemäss den Artikeln 2 bis 5 entsprechen, in eine Einrichtung ausserhalb des Konkordats einzuweisen, wenn es sich um eine für den konkreten Fall geeignete Einrichtung handelt oder Sicherheits- oder gesundheitliche Gründe vorliegen.
 
@@ -354,11 +394,13 @@ Die Annahme des vorliegenden Konkordats über den Vollzug der strafrechtlichen E
 
 ###### Art. 37 Berechnung und Fakturierung der Nettotageskosten
 
-<sup>1</sup> Die Berechnung der Nettotageskosten wird durch die Heimvereinbarung vom 2. Februar 1984 oder durch die künftige IVSE geregelt.
+<sup>1</sup> Die Berechnung der Nettotageskosten wird durch die Interkantonale Vereinbarung für soziale Einrichtungen vom 13. Dezember 2002 (IVSE) geregelt. \*
 
 <sup>2</sup> Diese Texte finden auch für die Fakturierung des Pensionspreises an die Vollzugsbehörde Anwendung; die Vollzugsbehörde ist für die Begleichung der von den Einrichtungen ausgestellten Rechnungen zuständig.
 
-<sup>3</sup> Die Aufteilung der Kosten zwischen dem Jugendlichen, seiner Familie und den öffentlichen Körperschaften erfolgt nach kantonalem Recht.
+<sup>3</sup> Wahlt eine Einrichtung das Pauschalsystem, so muss die Pauschale alle zwei Jahre aktualisiert werden. \*
+
+<sup>4</sup> Die Aufteilung der Kosten zwischen dem Jugendlichen, seiner Familie und den öffentlichen Körperschaften erfolgt nach kantonalem Recht. \*
 
 ###### Art. 38 Ausserordentlicher Beitrag der Konkordatskantone
 
@@ -412,11 +454,11 @@ Die Annahme des vorliegenden Konkordats über den Vollzug der strafrechtlichen E
 
 ###### Art. 44 Parlamentarische Kontrolle
 
-<sup>1</sup> Die koordinierte parlamentarische Kontrolle erfolgt gemäss Artikel 8 der Vereinbarung vom 9. März 2001 über die Aushandlung, Ratifikation, Ausführung und Änderung der interkantonalen Verträge und der Vereinbarungen der Kantone mit dem Ausland (nachstehend: die Vereinbarung).
+<sup>1</sup> Die koordinierte parlamentarische Kontrolle erfolgt gemäss Artikel 15 des Vertrags über die Mitwirkung der Kantonsparlamente bei der Ausarbeitung, der Ratifizierung, dem Vollzug und der Änderung von interkantonalen Verträgen und von Verträgen mit dem Ausland (Vertrag über die Mitwirkung der Parlamente, ParlVer). \*
 
 <sup>2</sup> Die Kommission setzt sich zusammen aus drei Mitgliedern pro Kanton; diese werden vom Parlament des jeweiligen Kantons bezeichnet.
 
-<sup>3</sup> Artikel 8 der Vereinbarung umschreibt den Auftrag und die Arbeitsweise dieser interparlamentarischen Kommission.
+<sup>3</sup> Artikel 15 ParlVer umschreibt den Auftrag und die Arbeitsweise der interparlamentarischen Kommission. \*
 
 ###### Art. 45 Inkrafttreten
 
@@ -453,11 +495,71 @@ CSW BO/Abl. 38/2006, 4/2007
 | Beschluss | Inkrafttreten | Element | Änderung | Quelle Publikation |
 |---|---|---|---|---|
 | 24.03.2005 | 01.01.2007 | Erlass | Erstfassung | BO/Abl. 38/2006, 4/2007 |
+| 24.03.2005 | 01.07.2018 | Ingress | geändert | BO/Abl. 38/2006, 4/2007 |
+| 24.03.2005 | 01.07.2018 | Art. 1 Abs. 1 | geändert | BO/Abl. 38/2006, 4/2007 |
+| 24.03.2005 | 01.07.2018 | Art. 2 Abs. 1 | geändert | BO/Abl. 38/2006, 4/2007 |
+| 24.03.2005 | 01.07.2018 | Art. 2 Abs. 1, a) | aufgehoben | BO/Abl. 38/2006, 4/2007 |
+| 24.03.2005 | 01.07.2018 | Art. 2 Abs. 1, b) | aufgehoben | BO/Abl. 38/2006, 4/2007 |
+| 24.03.2005 | 01.07.2018 | Art. 2 Abs. 2 | aufgehoben | BO/Abl. 38/2006, 4/2007 |
+| 24.03.2005 | 01.07.2018 | Art. 4 Abs. 1 | geändert | BO/Abl. 38/2006, 4/2007 |
+| 24.03.2005 | 01.07.2018 | Art. 4 Abs. 2 | aufgehoben | BO/Abl. 38/2006, 4/2007 |
+| 24.03.2005 | 01.07.2018 | Art. 6 Abs. 1, d) | geändert | BO/Abl. 38/2006, 4/2007 |
+| 24.03.2005 | 01.07.2018 | Art. 6 Abs. 1, e) | eingefügt | BO/Abl. 38/2006, 4/2007 |
+| 24.03.2005 | 01.07.2018 | Art. 6 Abs. 1, f) | eingefügt | BO/Abl. 38/2006, 4/2007 |
+| 24.03.2005 | 01.07.2018 | Art. 7 Abs. 1, e) | geändert | BO/Abl. 38/2006, 4/2007 |
+| 24.03.2005 | 01.07.2018 | Art. 7 Abs. 1, f) | geändert | BO/Abl. 38/2006, 4/2007 |
+| 24.03.2005 | 01.07.2018 | Art. 12 Abs. 1, c) | aufgehoben | BO/Abl. 38/2006, 4/2007 |
+| 24.03.2005 | 01.07.2018 | Titel 2.5 | eingefügt | BO/Abl. 38/2006, 4/2007 |
+| 24.03.2005 | 01.07.2018 | Art. 14a | eingefügt | BO/Abl. 38/2006, 4/2007 |
+| 24.03.2005 | 01.07.2018 | Art. 14b | eingefügt | BO/Abl. 38/2006, 4/2007 |
+| 24.03.2005 | 01.07.2018 | Art. 14c | eingefügt | BO/Abl. 38/2006, 4/2007 |
+| 24.03.2005 | 01.07.2018 | Titel 2.6 | eingefügt | BO/Abl. 38/2006, 4/2007 |
+| 24.03.2005 | 01.07.2018 | Art. 14d | eingefügt | BO/Abl. 38/2006, 4/2007 |
+| 24.03.2005 | 01.07.2018 | Art. 14e | eingefügt | BO/Abl. 38/2006, 4/2007 |
+| 24.03.2005 | 01.07.2018 | Art. 20 Abs. 1 | geändert | BO/Abl. 38/2006, 4/2007 |
+| 24.03.2005 | 01.07.2018 | Art. 29 Abs. 3 | geändert | BO/Abl. 38/2006, 4/2007 |
+| 24.03.2005 | 01.07.2018 | Art. 30 Abs. 2 | geändert | BO/Abl. 38/2006, 4/2007 |
+| 24.03.2005 | 01.07.2018 | Art. 35 Abs. 2 | geändert | BO/Abl. 38/2006, 4/2007 |
+| 24.03.2005 | 01.07.2018 | Art. 37 Abs. 1 | geändert | BO/Abl. 38/2006, 4/2007 |
+| 24.03.2005 | 01.07.2018 | Art. 37 Abs. 3 | geändert | BO/Abl. 38/2006, 4/2007 |
+| 24.03.2005 | 01.07.2018 | Art. 37 Abs. 4 | eingefügt | BO/Abl. 38/2006, 4/2007 |
+| 24.03.2005 | 01.07.2018 | Art. 44 Abs. 1 | geändert | BO/Abl. 38/2006, 4/2007 |
+| 24.03.2005 | 01.07.2018 | Art. 44 Abs. 3 | geändert | BO/Abl. 38/2006, 4/2007 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
 |---|---|---|---|---|
 | Erlass | 24.03.2005 | 01.01.2007 | Erstfassung | BO/Abl. 38/2006, 4/2007 |
+| Ingress | 24.03.2005 | 01.07.2018 | geändert | BO/Abl. 38/2006, 4/2007 |
+| Art. 1 Abs. 1 | 24.03.2005 | 01.07.2018 | geändert | BO/Abl. 38/2006, 4/2007 |
+| Art. 2 Abs. 1 | 24.03.2005 | 01.07.2018 | geändert | BO/Abl. 38/2006, 4/2007 |
+| Art. 2 Abs. 1, a) | 24.03.2005 | 01.07.2018 | aufgehoben | BO/Abl. 38/2006, 4/2007 |
+| Art. 2 Abs. 1, b) | 24.03.2005 | 01.07.2018 | aufgehoben | BO/Abl. 38/2006, 4/2007 |
+| Art. 2 Abs. 2 | 24.03.2005 | 01.07.2018 | aufgehoben | BO/Abl. 38/2006, 4/2007 |
+| Art. 4 Abs. 1 | 24.03.2005 | 01.07.2018 | geändert | BO/Abl. 38/2006, 4/2007 |
+| Art. 4 Abs. 2 | 24.03.2005 | 01.07.2018 | aufgehoben | BO/Abl. 38/2006, 4/2007 |
+| Art. 6 Abs. 1, d) | 24.03.2005 | 01.07.2018 | geändert | BO/Abl. 38/2006, 4/2007 |
+| Art. 6 Abs. 1, e) | 24.03.2005 | 01.07.2018 | eingefügt | BO/Abl. 38/2006, 4/2007 |
+| Art. 6 Abs. 1, f) | 24.03.2005 | 01.07.2018 | eingefügt | BO/Abl. 38/2006, 4/2007 |
+| Art. 7 Abs. 1, e) | 24.03.2005 | 01.07.2018 | geändert | BO/Abl. 38/2006, 4/2007 |
+| Art. 7 Abs. 1, f) | 24.03.2005 | 01.07.2018 | geändert | BO/Abl. 38/2006, 4/2007 |
+| Art. 12 Abs. 1, c) | 24.03.2005 | 01.07.2018 | aufgehoben | BO/Abl. 38/2006, 4/2007 |
+| Titel 2.5 | 24.03.2005 | 01.07.2018 | eingefügt | BO/Abl. 38/2006, 4/2007 |
+| Art. 14a | 24.03.2005 | 01.07.2018 | eingefügt | BO/Abl. 38/2006, 4/2007 |
+| Art. 14b | 24.03.2005 | 01.07.2018 | eingefügt | BO/Abl. 38/2006, 4/2007 |
+| Art. 14c | 24.03.2005 | 01.07.2018 | eingefügt | BO/Abl. 38/2006, 4/2007 |
+| Titel 2.6 | 24.03.2005 | 01.07.2018 | eingefügt | BO/Abl. 38/2006, 4/2007 |
+| Art. 14d | 24.03.2005 | 01.07.2018 | eingefügt | BO/Abl. 38/2006, 4/2007 |
+| Art. 14e | 24.03.2005 | 01.07.2018 | eingefügt | BO/Abl. 38/2006, 4/2007 |
+| Art. 20 Abs. 1 | 24.03.2005 | 01.07.2018 | geändert | BO/Abl. 38/2006, 4/2007 |
+| Art. 29 Abs. 3 | 24.03.2005 | 01.07.2018 | geändert | BO/Abl. 38/2006, 4/2007 |
+| Art. 30 Abs. 2 | 24.03.2005 | 01.07.2018 | geändert | BO/Abl. 38/2006, 4/2007 |
+| Art. 35 Abs. 2 | 24.03.2005 | 01.07.2018 | geändert | BO/Abl. 38/2006, 4/2007 |
+| Art. 37 Abs. 1 | 24.03.2005 | 01.07.2018 | geändert | BO/Abl. 38/2006, 4/2007 |
+| Art. 37 Abs. 3 | 24.03.2005 | 01.07.2018 | geändert | BO/Abl. 38/2006, 4/2007 |
+| Art. 37 Abs. 4 | 24.03.2005 | 01.07.2018 | eingefügt | BO/Abl. 38/2006, 4/2007 |
+| Art. 44 Abs. 1 | 24.03.2005 | 01.07.2018 | geändert | BO/Abl. 38/2006, 4/2007 |
+| Art. 44 Abs. 3 | 24.03.2005 | 01.07.2018 | geändert | BO/Abl. 38/2006, 4/2007 |
 
 [^1]: Beitritt des Kantons Wallis am 14.09.2006. Inkrafttreten am 01.01.2007.
