@@ -1,22 +1,22 @@
 ---
 jurisdiction: "ZH"
 number: "182.15"
-title: "Reglement über die Entschädigung der Mitglieder von Synode, Synodalrat und Rekurskommission der Römisch-katholischen Körperschaft des Kantons Zürich"
+title: "Entschädigungsreglement der Römisch-katholischen Körperschaft des Kantons Zürich"
 lang: "de"
-version: "2010-01-01"
-source: "https://zh.odat.ch/cc/182.15-070.html"
+version: "2018-07-01"
+source: "https://zh.odat.ch/cc/182.15-101.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23707"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
 ---
 
-Reglement über die Entschädigung der Mitglieder von Synode, Synodalrat und Rekurskommission der Römisch-katholischen Körperschaft des Kantons Zürich (Entschädigungsreglement, ER)
+Entschädigungsreglement der Römisch-katholischen Körperschaft des Kantons Zürich (Entschädigungsreglement, ER)[^1]
 
-(vom 1. Oktober 2009)[^1]
+(vom 1. Oktober 2009)[^2]
 
 Die Synode,
 
-nach Einsichtnahme in Antrag und Bericht von Synodenbüro und Zentralkommission vom 6. Juli 2009 sowie gestützt auf Art. 27 lit. f der Kirchenordnung[^2],
+nach Einsichtnahme in Antrag und Bericht von Synodenbüro und Zentralkommission vom 6. Juli 2009 sowie gestützt auf Art. 27 lit. f der Kirchenordnung[^3],
 
 beschliesst folgendes Entschädigungsreglement:
 
@@ -39,7 +39,7 @@ beschliesst folgendes Entschädigungsreglement:
 | b. für Sitzungen bis 4 Stunden (Halbtagessitzungen der Synode) | Fr. 150 |
 
 - c. für Sitzungen über 4 Stunden (Ganztagessitzungen der Synode) Fr. 250
-- d. [^3] für die Teilnahme an Fraktionssitzungen Fr. 150
+- d. [^4] für die Teilnahme an Fraktionssitzungen Fr. 150
 
 <sup>2</sup> Für die Berechnung der Sitzungsdauer ist das Protokoll massgebend.
 
@@ -94,7 +94,9 @@ Der Geschäftsleitung steht für besondere Auslagen ein freier Kredit von Fr. 50
 
 Den ständigen Kommissionen steht für besondere Auslagen ein freier Kredit von Fr. 1000 pro Jahr zur Verfügung.
 
-# B. Synodalrat
+# B. Synodalrat und Kommissionen[^1]
+
+## I. Entschädigung Synodalrat[^5]
 
 ###### Art. 12 Präsidentin oder Präsident
 
@@ -111,6 +113,27 @@ Die übrigen Mitglieder des Synodalrates erhalten eine Jahresentschädigung in d
 ###### Art. 15 Spesenersatz
 
 Der Spesenersatz der Mitglieder des Synodalrates richtet sich sinngemäss nach den Bestimmungen der Anstellungsordnung.
+
+## II. Entschädigung Kommissionen[^5]
+
+###### Art. 15a[^5] Grundentschädigung
+
+Den Mitgliedern der Aufsichtskommission über Kirchgemeinden und Zweckverbände wird folgende Grundentschädigung ausgerichtet:
+
+- a. für die Mitglieder Fr. 3000 pro Jahr,
+- b. für die Vizepräsidentin oder den Vizepräsidenten Fr. 4500 pro Jahr,
+- c. für die Präsidentin oder den Präsidenten Fr. 6000 pro Jahr.
+
+###### Art. 15b[^5] Entschädigung für Visitationen und Sitzungen
+
+Die Entschädigung für die Mitglieder der Aufsichtskommission über Kirchgemeinden und Zweckverbände für Visitationen und Sitzungen beträgt:
+
+- a. für Visitationen pauschal Fr. 240,
+- b. für Sitzungen Fr. 60 pro Stunde.
+
+###### Art. 15c[^5] Spesenersatz
+
+Der Spesenersatz richtet sich sinngemäss nach den Bestimmungen der Anstellungsordnung.
 
 # C. Rekurskommission
 
@@ -130,8 +153,6 @@ Der Spesenersatz der Mitglieder des Synodalrates richtet sich sinngemäss nach d
 
 Der Spesenersatz der Mitglieder der Rekurskommission richtet sich sinngemäss nach den Bestimmungen der Anstellungsordnung.
 
-# D. Schlussbestimmungen
-
 ###### Art. 19 Inkrafttreten
 
 Dieses Reglement tritt auf den 1. Januar 2010 in Kraft.
@@ -140,6 +161,8 @@ Dieses Reglement tritt auf den 1. Januar 2010 in Kraft.
 
 Für den Synodalrat beträgt die Jahresentschädigung ab dem 1. Januar 2010 bis zum Ende der Amtsdauer 2007–2011 anteilsmässig 90% der Ansätze gemäss Art. 12, 13 und 14 dieses Reglementes.
 
-[^1]: OS 64, 811.
-[^2]: LS 182.10.
-[^3]: Fassung gemäss Berichtigung vom 2. Juli 2010 (OS 65, 479).
+[^1]: Fassung gemäss B vom 12. April 2018 (OS 73, 197; ABl 2018-05-04). In Kraft seit 1. Juli 2018.
+[^2]: OS 64, 811.
+[^3]: LS 182.10.
+[^4]: Fassung gemäss Berichtigung vom 2. Juli 2010 (OS 65, 479).
+[^5]: Eingefügt durch B vom 12. April 2018 (OS 73, 197; ABl 2018-05-04). In Kraft seit 1. Juli 2018.
