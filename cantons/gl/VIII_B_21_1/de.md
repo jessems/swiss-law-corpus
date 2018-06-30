@@ -3,19 +3,19 @@ jurisdiction: "GL"
 number: "VIII B/21/1"
 title: "Einführungsgesetz zum Bundesgesetz über den Schutz der Gewässer"
 lang: "de"
-version: "2011-07-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/VIII%20B/21/1/versions/1350/show_as_json"
+version: "2018-07-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/VIII%20B/21/1/versions/2035/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7073"
 format: "lexwork"
 ---
 
 VIII B/21/1
 
-Einführungsgesetz zum Bundesgesetz über den Schutz der Gewässer
+Einführungsgesetz zum Bundesgesetz über den Schutz der Gewässer \*
 
-(Einführungsgesetz zum Gewässerschutzgesetz)
+(Einführungsgesetz zum Gewässerschutzgesetz, EG GSchG)
 
-Vom 07.05.1995 (Stand 01.07.2011)
+Vom 07.05.1995 (Stand 01.07.2018)
 
 Die Landsgemeinde,
 
@@ -32,6 +32,8 @@ beschliesst:
 ###### Art. 2 \* Ausführung der Gewässerschutzgesetzgebung
 
 <sup>1</sup> Die Gemeinden sind zuständig für den Vollzug der gesetzlichen Vorschriften, sofern weder Bundesrecht noch kantonales Recht eine andere Instanz als zuständig bezeichnen. Sie sorgen im Baubewilligungsverfahren dafür, dass die Vorschriften des Gewässerschutzes, insbesondere Artikel 17 und 18 des Bundesgesetzes, eingehalten werden.
+
+<sup>1a</sup> Die Gemeinden sind zuständig für die Erteilung von Bewilligungen mit Ausnahme von Artikel 7, 12, 14 und 15. \*
 
 <sup>2</sup> Das zuständige Departement übt die Aufsicht über den Vollzug der Gewässerschutzgesetzgebung aus.
 
@@ -51,6 +53,12 @@ beschliesst:
 
 <sup>3</sup> Die Gemeinden erlassen ein Abwasserreglement, das vom zuständigen Departement zu genehmigen ist.
 
+###### Art. 3a \* Geodaten
+
+<sup>1</sup> Gewässerschutzrechtliche Geodaten und Geoinformationen sind öffentlich zugänglich und gemäss den Bestimmungen der Geoinformationsgesetzgebung frei nutzbar.
+
+<sup>2</sup> Für behördliche Zwecke dürfen gewässerschutzrechtliche Geodaten mit Personendaten verknüpft werden. Weitergehende Bestimmungen in der Geoinformationsgesetzgebung des Bundes oder des Kantons bleiben vorbehalten.
+
 # 2. Reinhaltung der Gewässer
 
 ###### Art. 4 Genereller Entwässerungsplan
@@ -63,27 +71,27 @@ beschliesst:
 
 ###### Art. 5 \* Nicht verschmutztes Abwasser
 
-<sup>1</sup> Die Gemeinden sorgen dafür, dass die Grundeigentümer das nicht verschmutzte Abwasser versickern lassen. Erlauben dies die örtlichen Verhältnisse gemäss dem GEP nicht, so kann es mit Bewilligung der zuständigen kantonalen Verwaltungsbehörde in ein oberirdisches Gewässer geleitet werden. Das zuständige Departement erarbeitet dazu Richtlinien.
+<sup>1</sup> Die Gemeinden sorgen dafür, dass die Grundeigentümer das nicht verschmutzte Abwasser versickern lassen. Das Versickernlassen von nicht verschmutztem Abwasser bewilligt die Gemeinde. Das zuständige Departement erarbeitet dazu Richtlinien. \*
 
-<sup>2</sup> Das Versickernlassen von nicht verschmutztem Abwasser bei Industrie und Gewerbebauten bewilligt die zuständige kantonale Verwaltungsbehörde, bei allen anderen Bauten die Gemeinde.
+<sup>2</sup> Erlauben die örtlichen Verhältnisse das Versickernlassen von nicht verschmutztem Abwasser gemäss dem GEP oder aufgrund von Detailabklärungen nicht, so kann es mit Bewilligung der Gemeinde in ein oberirdisches Gewässer geleitet werden. Das zuständige Departement erarbeitet dazu Richtlinien. \*
 
 <sup>3</sup> Die zuständige kantonale Verwaltungsbehörde entscheidet über Ausnahmebewilligungen betreffend Zuleitung von stetig anfallendem, nicht verschmutztem Abwasser in eine zentrale Abwasserreinigungsanlage im Sinne von Artikel 12 Absatz 3 des Bundesgesetzes.
 
 ###### Art. 6 Verschmutztes Abwasser; Aufgaben der Gemeinden
 
-<sup>1</sup> Die Gemeinden sorgen für Planung, Bau, Betrieb und Unterhalt öffentlicher Kanalisationen und zentraler Abwasserreinigungsanlagen einschliesslich der Verwertung oder Entsorgung der Rückstände.
+<sup>1</sup> Die Gemeinden sorgen für Planung, Bau, Betrieb und Unterhalt öffentlicher Kanalisationen und zentraler Abwasserreinigungsanlagen einschliesslich der Verwertung oder Entsorgung der Rückstände. Sie sind zuständig für die Bewilligung und Kontrolle aller Abwasseranlagen mit Ausnahme von Artikel 7 Absatz 1. \*
 
 <sup>2</sup> Die Gemeinden erteilen die Bewilligungen zum Anschluss an die öffentliche Kanalisation. Sie legen dabei die Bedingungen und bautechnischen Auflagen fest. Vorbehalten bleiben Auflagen und Bedingungen des Kantons zur Sicherstellung der erforderlichen Abwasserqualität (Art. 7 Abs. 1).
 
-<sup>3</sup> Ausserhalb des Bereichs öffentlicher Kanalisationen ordnet die Gemeinde in Zusammenarbeit mit der kantonalen Gewässerschutzfachstelle eine den Verhältnissen entsprechende und dem Stand der Technik angepasste andere zweckmässige Behandlung und Beseitigung der Abwässer an.
+<sup>3</sup> Ausserhalb des Bereichs öffentlicher Kanalisationen ordnet die Gemeinde eine den Verhältnissen entsprechende und dem Stand der Technik angepasste andere zweckmässige Behandlung und Beseitigung der Abwässer an. Das zuständige Departement erarbeitet dazu Richtlinien. \*
 
 <sup>4</sup> Die Gemeinden führen einen Kataster- und Übersichtsplan über alle öffentlichen Abwasser- und Versickerungsanlagen und die privaten Sammelleitungen und Versickerungsanlagen.
 
 ###### Art. 7 \* Verschmutztes Abwasser; Aufgaben des Kantons
 
-<sup>1</sup> Die zuständige kantonale Verwaltungsbehörde prüft bei Abwassereinleitungen aus Industrie und Gewerbe, ob die Einleitbedingungen erfüllt sind. Sie legt Auflagen und Bedingungen zur Sicherstellung der erforderlichen Wasserqualität fest.
+<sup>1</sup> Die zuständige kantonale Verwaltungsbehörde ist für die Bewilligung und Kontrolle von Abwasser-Vorbehandlungsanlagen in Industrie- und Gewerbebetrieben, von kommunalen und privaten Kläranlagen sowie für die Kontrolle von Lagereinrichtungen für Hofdünger und flüssiges Gärgut zuständig. \*
 
-<sup>2</sup> Die Errichtung oder Änderung von Abwasseranlagen sowie von Anlagen zur Vorbehandlung von Abwasser bedürfen einer Bewilligung der zuständigen kantonalen Verwaltungsbehörde.
+<sup>2</sup> … \*
 
 <sup>3</sup> Für die periodische Kontrolle von Anlagen im Sinne von Artikel 15 des Bundesgesetzes kann das zuständige Departement die Gemeinden beiziehen.
 
@@ -94,10 +102,10 @@ beschliesst:
 <sup>2</sup> Der zuständigen kantonalen Verwaltungsbehörde obliegen: \*
 
 - a. der Entscheid über die Anordnung von grösseren und die Bewilligung von kleineren Lagerkapazitäten für Hofdünger im Sinne von Artikel 14 Absatz 3 des Bundesgesetzes;
-- b. die Genehmigung von Düngerabnahmeverträgen;
-- c. der Entscheid über Ausnahmen von den Anforderungen an die Nutzfläche im Sinne von Artikel 25 Absatz 5 der eidgenössischen Gewässerschutzverordnung.
+- b. \* …
+- c. \* der Entscheid über Ausnahmen von den Anforderungen an die Nutzfläche im Sinne von Artikel 25 Absatz 5 der eidgenössischen Gewässerschutzverordnung (GSchV).[^3]
 
-<sup>3</sup> Für Landwirtschaftsbetriebe mit erheblichem Rindvieh- und Schweinebestand entscheidet der Gemeinderat über die Verwertung von häuslichem Abwasser gemäss Artikel 12 Absatz 4 des Bundesgesetzes.
+<sup>3</sup> Für Landwirtschaftsbetriebe mit erheblichem Rindvieh- und Schweinebestand entscheidet die Gemeinde über die Verwertung von häuslichem Abwasser gemäss Artikel 12 Absätze 4 und 5 des Bundesgesetzes. \*
 
 ###### Art. 8a \* Düngerberatung
 
@@ -107,23 +115,23 @@ beschliesst:
 
 <sup>1</sup> Das zuständige Departement nimmt nach Anhören der Gemeinden die Einteilung in Gewässerschutzbereiche vor und scheidet Grundwasserschutzareale aus.
 
-<sup>2</sup> Die Gemeinden scheiden die Grundwasserschutzzonen im Sinne von Artikel 20 des Bundesgesetzes aus und legen die notwendigen Eigentumsbeschränkungen fest. Die Ausscheidung der Schutzzonen und die dazu gehörigen Reglemente bedürfen der Genehmigung des zuständigen Departements.
+<sup>2</sup> Die Gemeinden scheiden die Grundwasserschutzzonen für Fassungen im öffentlichen Interesse im Sinne von Artikel 20 des Bundesgesetzes aus und legen die notwendigen Eigentumsbeschränkungen fest. Die Ausscheidung sowie die Aufhebung von Schutzzonen und die dazu gehörigen Reglemente bedürfen der Genehmigung des zuständigen Departements. \*
 
-<sup>3</sup> Die Schutzzonenpläne und die zugehörigen Reglemente werden in der Gemeinde während 30 Tagen öffentlich aufgelegt. Wer ein eigenes schutzwürdiges Interesse hat, kann innerhalb der Auflagefrist beim Gemeinderat schriftlich Einsprache erheben. Dieser leitet die Einsprache mit seiner Stellungnahme an das zuständige Departement weiter, welches darüber im Rahmen des Genehmigungsverfahrens entscheidet.
+<sup>3</sup> Die Schutzzonenpläne und die zugehörigen Reglemente werden in der Gemeinde während 30 Tagen öffentlich aufgelegt. Wer ein eigenes schutzwürdiges Interesse hat, kann innerhalb der Auflagefrist bei der Gemeinde schriftlich Einsprache erheben. Diese leitet die Einsprache mit ihrer Stellungnahme an das zuständige Departement weiter, welches darüber im Rahmen des Genehmigungsverfahrens entscheidet. \*
 
 ###### Art. 9a \* Schutz von besonders gefährdeten Gewässerschutzbereichen
 
-<sup>1</sup> Die zuständige kantonale Verwaltungsbehörde entscheidet über die Bewilligung für Vorkehrungen in besonders gefährdeten Bereichen im Sinne von Artikel 19 Absatz 2 des Bundesgesetzes.
+<sup>1</sup> Die zuständige kantonale Verwaltungsbehörde entscheidet über die Bewilligung für Eingriffe und Vorkehrungen in besonders gefährdeten Bereichen im Sinne von Artikel 19 Absatz 2 des Bundesgesetzes. \*
 
 <sup>2</sup> Sie trifft nötigenfalls die Schutzmassnahmen im Sinne von Artikel 31 Absatz 2 der eidgenössischen Gewässerschutzverordnung.
 
 ###### Art. 10 \* Ablagerung ausgedienter Gegenstände
 
-<sup>1</sup> Das Ablagern von wassergefährdenden Abfällen sowie das Stehenlassen ausgedienter Fahrzeuge, Geräte und dergleichen ist verboten. Sammelplätze für derartige Abfälle werden von der zuständigen kantonalen Verwaltungsbehörde bewilligt.
+<sup>1</sup> Das Ablagern von wassergefährdenden Abfällen sowie das Stehenlassen ausgedienter Fahrzeuge, Fahrzeugteile, Pneus, Geräte und dergleichen ist verboten. Die Gemeinden sind für den Vollzug zuständig. \*
 
 ###### Art. 11 Schadendienst; Gewässerschutzpolizei
 
-<sup>1</sup> Der Regierungsrat sorgt für einen Schadendienst. Er verpflichtet Betriebe, von denen eine erhebliche Gefährdung ausgeht, einen eigenen Schadendienst oder geeignete Einsatzmittel bereitzustellen.
+<sup>1</sup> Der Regierungsrat sorgt für einen Schadendienst. Er kann Betriebe, von denen eine erhebliche Gefährdung ausgeht, verpflichten, einen eigenen Schadendienst oder geeignete Einsatzmittel bereitzustellen. \*
 
 <sup>2</sup> Die Aufgaben der Gewässerschutzpolizei werden von der Kantonspolizei wahrgenommen. Sie wird dabei in fachtechnischer Hinsicht durch die kantonale Gewässerschutzfachstelle unterstützt. \*
 
@@ -153,17 +161,17 @@ beschliesst:
 
 ###### Art. 13 Bewilligung für Wasserentnahmen; Sanierungen
 
-<sup>1</sup> Für Wasserentnahmen aus ober- und unterirdischen Gewässern ist eine Bewilligung des zuständigen Departements erforderlich; Ausnahmen regelt die landrätliche Verordnung[^3]. Bei Entnahmen aus dem Grundwasser bis höchstens 200 l/min. wird die Bewilligung von der zuständigen kantonalen Verwaltungsbehörde erteilt. Die Bestimmungen des Energiegesetzes[^4] bleiben vorbehalten. \*
+<sup>1</sup> Für Wasserentnahmen aus ober- und unterirdischen Gewässern ist eine Bewilligung des zuständigen Departements erforderlich; Ausnahmen regelt die landrätliche Verordnung[^4]. Bei Entnahmen aus dem Grundwasser bis höchstens 200 l/min. wird die Bewilligung von der zuständigen kantonalen Verwaltungsbehörde erteilt. Die Bestimmungen des Energiegesetzes[^5] bleiben vorbehalten. \*
 
 <sup>2</sup> Das Gesuch wird während 30 Tagen öffentlich aufgelegt und die Auflage im Amtsblatt ausgeschrieben. Wer ein eigenes schutzwürdiges Interesse hat, kann innerhalb der Auflagefrist bei der Bewilligungsbehörde schriftlich Einsprache erheben. \*
 
-<sup>3</sup> Der Landrat regelt die Gebührenpflicht für Wasserentnahmen nach Absatz 1, soweit sie nicht nach der Energiegesetzgebung festgelegt ist.
+<sup>3</sup> Der Landrat regelt die Gebührenpflicht für Wasserentnahmen nach Absatz 1, soweit sie nicht nach der Energiegesetzgebung festgelegt ist. Entnahmen für im öffentlichen Interesse liegende Trinkwasserversorgungen sind von Gebühren befreit. \*
 
 <sup>4</sup> Das zuständige Departement entscheidet bei bestehenden Wasserentnahmen, ob und in welchem Ausmass eine Sanierung nach Artikel 80 ff. des Bundesgesetzes notwendig ist. \*
 
 ###### Art. 14 Erdsonden
 
-<sup>1</sup> Für den Betrieb von Erdsonden zur Gewinnung von Wärme bedarf es einer Bewilligung des zuständigen Departements. \*
+<sup>1</sup> Für den Betrieb von Erdsonden zur Gewinnung von Wärme bedarf es einer Bewilligung der zuständigen kantonalen Verwaltungsbehörde. \*
 
 <sup>2</sup> Erdsonden dürfen in der Regel nur ausserhalb von nutzbaren Grundwasservorkommen bewilligt werden.
 
@@ -172,6 +180,16 @@ beschliesst:
 ###### Art. 15 \* Bohrungen und Pumpversuche
 
 <sup>1</sup> Für Bohrungen und Pumpversuche bedarf es einer Bewilligung der zuständigen kantonalen Verwaltungsbehörde.
+
+###### Art. 15a \* Gewässerraum und Revitalisierung von Gewässern
+
+<sup>1</sup> Planungen von Revitalisierungen im Sinne von Artikel 41d GSchV werden vom Regierungsrat erlassen.
+
+<sup>2</sup> Die Gemeinden sind zuständig für die Kontrolle des Ausbringens von Dünger und Pflanzenschutzmitteln im Gewässerraum.
+
+<sup>3</sup> Die kantonale Verwaltungsbehörde ist Bewilligungsinstanz für Ausnahmen gemäss Artikel 41c Absatz 4<sup>bis</sup> GSchV.
+
+<sup>4</sup> Das zuständige Departement ordnet Massnahmen zur Verbesserung von Schwall und Sunk bzw. des Geschiebehaushaltes an.
 
 ###### Art. 16 \* …
 
@@ -185,15 +203,7 @@ beschliesst:
 
 ###### Art. 18 \* Kantonsbeiträge
 
-<sup>1</sup> … \*
-
-<sup>2</sup> Der Kanton kann ausnahmsweise Beiträge an den Bau neuer öffentlicher Gewässerschutzanlagen leisten, wenn
-
-- a. eine deutliche Verbesserung bezüglich des Gewässerschutzes zu erwarten ist oder an den Anlagen ein spezielles öffentliches Interesse besteht und
-- b. deren Errichtung ohne Kantonsbeiträge unzumutbar wäre und
-- c. die Gemeinden einen Beitrag ausrichten und die Anlage in öffentlichen Besitz nehmen.
-
-Der Beitragssatz beträgt maximal 40 Prozent der vom Kanton anerkannten Kosten. Das Einzelne regelt die landrätliche Verordnung.
+<sup>1–2</sup> … \*
 
 <sup>3</sup> Der Kanton leistet im Rahmen der bewilligten Budgetkredite nach Massgabe von Artikel 62a des Bundesgesetzes und auf der Grundlage von Programmvereinbarungen mit dem Bund Beiträge an Massnahmen der Landwirtschaft zur Verhinderung der Abschwemmung und Auswaschung von Stoffen. \*
 
@@ -214,7 +224,7 @@ Der Beitragssatz beträgt maximal 40 Prozent der vom Kanton anerkannten Kosten. 
 
 ###### Art. 18b \* Finanzierung
 
-<sup>1</sup> Der Gewässerrenaturierungsfonds wird als Spezialfinanzierung gemäss der Gesetzgebung über den Finanzhaushalt[^5] geführt.
+<sup>1</sup> Der Gewässerrenaturierungsfonds wird als Spezialfinanzierung gemäss der Gesetzgebung über den Finanzhaushalt[^6] geführt.
 
 <sup>2</sup> Er wird mit einer Entnahme aus den Steuerreserven von 4 Millionen Franken dotiert.
 
@@ -222,7 +232,7 @@ Der Beitragssatz beträgt maximal 40 Prozent der vom Kanton anerkannten Kosten. 
 
 <sup>4</sup> Sämtliche in diesem Zusammenhang stehenden Einnahmen und Ausgaben werden über die Erfolgsrechnung abgewickelt. Der Gewässerrenaturierungsfonds gleicht den Nettoaufwand aus.
 
-<sup>5</sup> Das Kapital des Fonds wird gemäss den Vorgaben der Verordnung zum Finanzhaushaltgesetz[^6] verzinst.
+<sup>5</sup> Das Kapital des Fonds wird gemäss den Vorgaben der Verordnung zum Finanzhaushaltgesetz[^7] verzinst.
 
 ###### Art. 18c \* Fondsverwaltung
 
@@ -242,7 +252,7 @@ Der Beitragssatz beträgt maximal 40 Prozent der vom Kanton anerkannten Kosten. 
 
 <sup>1</sup> Die Förderung der Massnahmen erfolgt in der Regel über einmalige Beiträge.
 
-<sup>2</sup> Der Landrat kann pro Massnahmenbereich Maximalbeiträge festlegen. Die Beitragshöhe beträgt in der Regel maximal 50 Prozent der anfallenden Kosten.
+<sup>2</sup> Der Landrat kann pro Massnahmenbereich Maximalbeiträge festlegen. Die Beitragshöhe beträgt in der Regel maximal 50 Prozent der anfallenden Kosten. Für Projekte des Kantons kann ein höherer Beitrag ausgesprochen werden. \*
 
 <sup>3</sup> Beiträge werden in Form von Pauschalbeiträgen, Darlehen oder in anderer Form ausgerichtet.
 
@@ -277,7 +287,7 @@ Der Beitragssatz beträgt maximal 40 Prozent der vom Kanton anerkannten Kosten. 
 
 <sup>1</sup> Für Kontrollen und besondere Dienstleistungen nach diesem Gesetz und den dazugehörigen Ausführungsbestimmungen werden Gebühren erhoben.
 
-<sup>2</sup> Der Regierungsrat erlässt eine Gebührenverordnung.
+<sup>2</sup> … \*
 
 # 6. Rechtsschutz und Strafbestimmungen \*
 
@@ -285,13 +295,9 @@ Der Beitragssatz beträgt maximal 40 Prozent der vom Kanton anerkannten Kosten. 
 
 <sup>1</sup> Gegen Verfügungen der Gemeindebehörden über die Erhebung von Abgaben gemäss Artikel 17 dieses Gesetzes kann innert 30 Tagen Einsprache beim Gemeinderat erhoben werden.
 
-<sup>2</sup> Im Übrigen richtet sich der Rechtsschutz gegen Verfügungen gestützt auf dieses Gesetz und seine Ausführungsbestimmungen nach dem Verwaltungsrechtspflegegesetz[^7] und bei Verfügungen, die in koordinierten Verfahren zu erlassen sind, nach dem Raumentwicklungs- und Baugesetz[^8]. \*
+<sup>2</sup> Im Übrigen richtet sich der Rechtsschutz gegen Verfügungen gestützt auf dieses Gesetz und seine Ausführungsbestimmungen nach dem Verwaltungsrechtspflegegesetz[^8] und bei Verfügungen, die in koordinierten Verfahren zu erlassen sind, nach dem Raumentwicklungs- und Baugesetz[^9]. \*
 
-###### Art. 23a \* Übergangsbestimmungen
-
-<sup>1</sup> Für die Beurteilung von Gesuchen nach Abgeltungen gemäss Artikel 18 Absätze 1 und 2 des Einführungsgesetzes zum Gewässerschutzgesetz in der Fassung vom 7. Mai 1995, die vor dem 31. Juli 1998 gestellt worden sind, gilt uneingeschränkt das alte Recht.
-
-<sup>2</sup> Auf Gesuche mit vollständigen Gesuchsunterlagen, die im Zeitraum vom 1. August 1998 bis 30. Juni 1999 eingereicht worden sind bzw. eingereicht werden, ist noch das alte Recht anwendbar, wenn die Realisierung des betreffenden Vorhabens bis zum 31. Dezember 2002 abgeschlossen und abgerechnet ist.
+###### Art. 23a \* …
 
 ###### Art. 24 Strafbestimmungen
 
@@ -300,7 +306,7 @@ Der Beitragssatz beträgt maximal 40 Prozent der vom Kanton anerkannten Kosten. 
 - a. wassergefährdende Abfälle unrechtmässig ablagert oder stehenlässt (Art. 10);
 - b. Verfügungen, die gestützt auf dieses Gesetz erlassen werden, nicht befolgt;
 - c. Kontrollen durch die zuständigen Organe erschwert oder verunmöglicht;
-- d. \* kantonale Vorschriften über Tankanlagen missachtet.
+- d. \* Vorschriften über Tankanlagen für wassergefährdende Flüssigkeiten missachtet.
 
 <sup>2</sup> Versuch und Gehilfenschaft sind strafbar.
 
@@ -371,24 +377,66 @@ SBE VI/1 76
 | 02.05.2010 | 01.07.2011 | Art. 13 Abs. 2 | geändert | SBE XI/5 381 |
 | 02.05.2010 | 01.07.2011 | Art. 14 Abs. 3 | geändert | SBE XI/5 381 |
 | 02.05.2010 | 01.07.2011 | Art. 23 Abs. 2 | geändert | SBE XI/5 381 |
+| 06.05.2018 | 01.07.2018 | Erlasstitel | geändert | SBE SBE 2018 22 |
+| 06.05.2018 | 01.07.2018 | Art. 2 Abs. 1a | eingefügt | SBE SBE 2018 22 |
+| 06.05.2018 | 01.07.2018 | Art. 3a | eingefügt | SBE SBE 2018 22 |
+| 06.05.2018 | 01.07.2018 | Art. 5 Abs. 1 | geändert | SBE SBE 2018 22 |
+| 06.05.2018 | 01.07.2018 | Art. 5 Abs. 2 | geändert | SBE SBE 2018 22 |
+| 06.05.2018 | 01.07.2018 | Art. 6 Abs. 1 | geändert | SBE SBE 2018 22 |
+| 06.05.2018 | 01.07.2018 | Art. 6 Abs. 3 | geändert | SBE SBE 2018 22 |
+| 06.05.2018 | 01.07.2018 | Art. 7 Abs. 1 | geändert | SBE SBE 2018 22 |
+| 06.05.2018 | 01.07.2018 | Art. 7 Abs. 2 | aufgehoben | SBE SBE 2018 22 |
+| 06.05.2018 | 01.07.2018 | Art. 8 Abs. 2, b. | aufgehoben | SBE SBE 2018 22 |
+| 06.05.2018 | 01.07.2018 | Art. 8 Abs. 2, c. | geändert | SBE SBE 2018 22 |
+| 06.05.2018 | 01.07.2018 | Art. 8 Abs. 3 | geändert | SBE SBE 2018 22 |
+| 06.05.2018 | 01.07.2018 | Art. 9 Abs. 2 | geändert | SBE SBE 2018 22 |
+| 06.05.2018 | 01.07.2018 | Art. 9 Abs. 3 | geändert | SBE SBE 2018 22 |
+| 06.05.2018 | 01.07.2018 | Art. 9a Abs. 1 | geändert | SBE SBE 2018 22 |
+| 06.05.2018 | 01.07.2018 | Art. 10 Abs. 1 | geändert | SBE SBE 2018 22 |
+| 06.05.2018 | 01.07.2018 | Art. 11 Abs. 1 | geändert | SBE SBE 2018 22 |
+| 06.05.2018 | 01.07.2018 | Art. 13 Abs. 3 | geändert | SBE SBE 2018 22 |
+| 06.05.2018 | 01.07.2018 | Art. 14 Abs. 1 | geändert | SBE SBE 2018 22 |
+| 06.05.2018 | 01.07.2018 | Art. 15a | eingefügt | SBE SBE 2018 22 |
+| 06.05.2018 | 01.07.2018 | Art. 18 Abs. 2 | aufgehoben | SBE SBE 2018 22 |
+| 06.05.2018 | 01.07.2018 | Art. 18e Abs. 2 | geändert | SBE SBE 2018 22 |
+| 06.05.2018 | 01.07.2018 | Art. 22a Abs. 2 | aufgehoben | SBE SBE 2018 22 |
+| 06.05.2018 | 01.07.2018 | Art. 23a | aufgehoben | SBE SBE 2018 22 |
+| 06.05.2018 | 01.07.2018 | Art. 24 Abs. 1, d. | geändert | SBE SBE 2018 22 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | Erlass | 07.05.1995 | 01.01.1996 | Erstfassung | SBE VI/1 76 |
+| Erlasstitel | 06.05.2018 | 01.07.2018 | geändert | SBE SBE 2018 22 |
 | Art. 2 | 07.05.2006 | 07.05.2006 | totalrevidiert | SBE X/1 70 |
+| Art. 2 Abs. 1a | 06.05.2018 | 01.07.2018 | eingefügt | SBE SBE 2018 22 |
 | Art. 2a | 02.05.2010 | 01.07.2011 | eingefügt | SBE XI/5 381 |
 | Art. 3 | 07.05.2006 | 07.05.2006 | totalrevidiert | SBE X/1 70 |
+| Art. 3a | 06.05.2018 | 01.07.2018 | eingefügt | SBE SBE 2018 22 |
 | Art. 4 Abs. 1 | 07.05.2006 | 07.05.2006 | geändert | SBE X/1 70 |
 | Art. 4 Abs. 3 | 07.05.2006 | 07.05.2006 | geändert | SBE X/1 70 |
 | Art. 5 | 07.05.2006 | 07.05.2006 | totalrevidiert | SBE X/1 70 |
+| Art. 5 Abs. 1 | 06.05.2018 | 01.07.2018 | geändert | SBE SBE 2018 22 |
+| Art. 5 Abs. 2 | 06.05.2018 | 01.07.2018 | geändert | SBE SBE 2018 22 |
+| Art. 6 Abs. 1 | 06.05.2018 | 01.07.2018 | geändert | SBE SBE 2018 22 |
+| Art. 6 Abs. 3 | 06.05.2018 | 01.07.2018 | geändert | SBE SBE 2018 22 |
 | Art. 7 | 07.05.2006 | 07.05.2006 | totalrevidiert | SBE X/1 70 |
+| Art. 7 Abs. 1 | 06.05.2018 | 01.07.2018 | geändert | SBE SBE 2018 22 |
+| Art. 7 Abs. 2 | 06.05.2018 | 01.07.2018 | aufgehoben | SBE SBE 2018 22 |
 | Art. 8 Abs. 2 | 07.05.2006 | 07.05.2006 | geändert | SBE X/1 70 |
+| Art. 8 Abs. 2, b. | 06.05.2018 | 01.07.2018 | aufgehoben | SBE SBE 2018 22 |
+| Art. 8 Abs. 2, c. | 06.05.2018 | 01.07.2018 | geändert | SBE SBE 2018 22 |
+| Art. 8 Abs. 3 | 06.05.2018 | 01.07.2018 | geändert | SBE SBE 2018 22 |
 | Art. 8a | 07.05.2006 | 07.05.2006 | eingefügt | SBE X/1 70 |
 | Art. 9 | 07.05.2006 | 07.05.2006 | totalrevidiert | SBE X/1 70 |
+| Art. 9 Abs. 2 | 06.05.2018 | 01.07.2018 | geändert | SBE SBE 2018 22 |
+| Art. 9 Abs. 3 | 06.05.2018 | 01.07.2018 | geändert | SBE SBE 2018 22 |
 | Art. 9a | 07.05.2006 | 07.05.2006 | eingefügt | SBE X/1 70 |
+| Art. 9a Abs. 1 | 06.05.2018 | 01.07.2018 | geändert | SBE SBE 2018 22 |
 | Art. 10 | 07.05.2006 | 07.05.2006 | totalrevidiert | SBE X/1 70 |
+| Art. 10 Abs. 1 | 06.05.2018 | 01.07.2018 | geändert | SBE SBE 2018 22 |
+| Art. 11 Abs. 1 | 06.05.2018 | 01.07.2018 | geändert | SBE SBE 2018 22 |
 | Art. 11 Abs. 2 | 07.05.2006 | 07.05.2006 | geändert | SBE X/1 70 |
 | Art. 11a | 07.05.2006 | 07.05.2006 | eingefügt | SBE X/1 70 |
 | Art. 11b | 07.05.2006 | 07.05.2006 | eingefügt | SBE X/1 70 |
@@ -398,14 +446,18 @@ SBE VI/1 76
 | Art. 13 Abs. 1 | 07.05.2006 | 07.05.2006 | geändert | SBE X/1 70 |
 | Art. 13 Abs. 2 | 07.05.2006 | 07.05.2006 | geändert | SBE X/1 70 |
 | Art. 13 Abs. 2 | 02.05.2010 | 01.07.2011 | geändert | SBE XI/5 381 |
+| Art. 13 Abs. 3 | 06.05.2018 | 01.07.2018 | geändert | SBE SBE 2018 22 |
 | Art. 13 Abs. 4 | 07.05.2006 | 07.05.2006 | geändert | SBE X/1 70 |
 | Art. 14 Abs. 1 | 07.05.2006 | 07.05.2006 | geändert | SBE X/1 70 |
+| Art. 14 Abs. 1 | 06.05.2018 | 01.07.2018 | geändert | SBE SBE 2018 22 |
 | Art. 14 Abs. 3 | 07.05.2006 | 07.05.2006 | geändert | SBE X/1 70 |
 | Art. 14 Abs. 3 | 02.05.2010 | 01.07.2011 | geändert | SBE XI/5 381 |
 | Art. 15 | 07.05.2006 | 07.05.2006 | totalrevidiert | SBE X/1 70 |
+| Art. 15a | 06.05.2018 | 01.07.2018 | eingefügt | SBE SBE 2018 22 |
 | Art. 16 | 07.05.2006 | 07.05.2006 | aufgehoben | SBE X/1 70 |
 | Art. 18 | 02.05.1999 | 01.07.1999 | totalrevidiert | SBE VII/3 111 |
 | Art. 18 Abs. 1 | 02.05.2004 | 01.05.2004 | aufgehoben | SBE IX/2 92 |
+| Art. 18 Abs. 2 | 06.05.2018 | 01.07.2018 | aufgehoben | SBE SBE 2018 22 |
 | Art. 18 Abs. 3 | 06.05.2007 | 01.01.2008 | eingefügt | SBE X/5 324 |
 | Titel 5. | 02.05.2010 | 01.07.2010 | geändert | SBE XI/5 331 |
 | Art. 18a | 02.05.2010 | 01.07.2010 | eingefügt | SBE XI/5 331 |
@@ -413,24 +465,29 @@ SBE VI/1 76
 | Art. 18c | 02.05.2010 | 01.07.2010 | eingefügt | SBE XI/5 331 |
 | Art. 18d | 02.05.2010 | 01.07.2010 | eingefügt | SBE XI/5 331 |
 | Art. 18e | 02.05.2010 | 01.07.2010 | eingefügt | SBE XI/5 331 |
+| Art. 18e Abs. 2 | 06.05.2018 | 01.07.2018 | geändert | SBE SBE 2018 22 |
 | Art. 18f | 02.05.2010 | 01.07.2010 | eingefügt | SBE XI/5 331 |
 | Art. 18g | 02.05.2010 | 01.07.2010 | eingefügt | SBE XI/5 331 |
 | Art. 19 | 02.05.1999 | 01.07.1999 | aufgehoben | SBE VII/3 111 |
 | Art. 19 Abs. 1 | 05.05.1996 | 05.05.1996 | geändert | SBE VI/3 227 |
 | Art. 20 | 07.05.2006 | 07.05.2006 | aufgehoben | SBE X/1 70 |
 | Art. 22a | 02.05.2004 | 01.05.2004 | eingefügt | SBE IX/2 92 |
+| Art. 22a Abs. 2 | 06.05.2018 | 01.07.2018 | aufgehoben | SBE SBE 2018 22 |
 | Titel 6. | 02.05.2010 | 01.07.2010 | geändert | SBE XI/5 331 |
 | Art. 23 | 07.05.2006 | 07.05.2006 | totalrevidiert | SBE X/1 70 |
 | Art. 23 Abs. 2 | 02.05.2010 | 01.07.2011 | geändert | SBE XI/5 381 |
 | Art. 23a | 02.05.1999 | 01.07.1999 | eingefügt | SBE VII/3 111 |
+| Art. 23a | 06.05.2018 | 01.07.2018 | aufgehoben | SBE SBE 2018 22 |
 | Art. 24 Abs. 1, d. | 02.05.2004 | 01.05.2004 | eingefügt | SBE IX/2 92 |
+| Art. 24 Abs. 1, d. | 06.05.2018 | 01.07.2018 | geändert | SBE SBE 2018 22 |
 | Titel 7. | 02.05.2010 | 01.07.2010 | eingefügt | SBE XI/5 331 |
 
 [^1]: GS VII B/1/1
 [^2]: GS II E/2
-[^3]: GS VIII B/21/4
-[^4]: GS VII E/1/1
-[^5]: GS VI A/1
-[^6]: GS VI A/1/2/1
-[^7]: GS III G/1
-[^8]: GS VII B/1/1
+[^3]: SR 814.201
+[^4]: GS VIII B/21/4
+[^5]: GS VII E/1/1
+[^6]: GS VI A/1
+[^7]: GS VI A/1/2/1
+[^8]: GS III G/1
+[^9]: GS VII B/1/1
