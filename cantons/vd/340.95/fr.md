@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "340.95"
 title: "CONCORDAT sur l'exécution de la détention pénale des personnes mineures des cantons romands (et partiellement du Tessin)"
 lang: "fr"
-version: "2007-01-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/f448f877-1afc-4a6f-ab34-13373f1cc2dd/html"
+version: "2018-07-01"
+source: "https://prestations.vd.ch/pub/blv-publication/actes/consolide/340.95?id=361e569e-9054-4ad5-bbd3-5e2315bf5fdb"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24153"
 format: "portal-html"
 ---
@@ -21,9 +21,9 @@ Les Cantons de Fribourg, Vaud, Valais, Neuchâtel, Genève et Jura, ainsi que pa
 
 vu les articles 6, 15, 25, 27 et 48 de la loi fédérale régissant la condition pénale des mineurs (DPMin) du 20 juin 2003[^1]
 
-vu les principes retenus pour l'unification de la procédure pénale à venir (Loi fédérale sur la procédure pénale applicable aux mineurs, LFPPM)[^2]
+vu les principes retenus pour l'unification de la procédure pénale à venir (Loi fédérale sur la procédure pénale applicable aux mineurs, LFPPM)
 
-vu également les articles 37 et 40 de la Convention des Nations Unies relative aux droits de l'enfant du 20 novembre 1989[^3]
+vu également les articles 37 et 40 de la Convention des Nations Unies relative aux droits de l'enfant du 20 novembre 1989[^2]
 
 vu notamment les Règles des Nations Unies pour la protection des mineurs privés de liberté (Règles de la Havane) du 14 décembre 1990
 
@@ -39,9 +39,9 @@ Du présent concordat sur la détention pénale des personnes mineures des canto
 
 # Chapitre I Champ d'application
 
-###### Art. 1 Principes[^4]
+###### Art. 1 Principes[^3]
 
-<sup>1</sup> Le présent concordat régit l'exécution des privations de liberté désignées aux articles 2 et 3 ci-après, l'exécution des mesures de placement en établissement fermé tel que défini par l'article 15, alinéa 2, lettre b) DPMin et l'exécution des mesures disciplinaires indiquées à l'article 5 ci-après, prononcées à l'égard des personnes mineures :
+<sup>1</sup> Le présent concordat régit l'exécution des privations de liberté désignées aux articles 2 et 3 ci-après, l'exécution des mesures de placement en établissement fermé tel que défini par l'article 15, alinéa 2 DPMin[^1] et l'exécution des mesures disciplinaires indiquées à l'article 5 ci-après, prononcées à l'égard des personnes mineures :
 
 - a. si elle incombe à un canton signataire et
 - b. si elle a lieu dans un établissement concordataire.
@@ -50,14 +50,11 @@ Du présent concordat sur la détention pénale des personnes mineures des canto
 
 <sup>3</sup> Lorsque le concordat n'est pas impérativement applicable, c'est le droit cantonal qui s'applique, le droit concordataire intervenant à titre supplétif.
 
-###### Art. 2 Décisions de détention avant jugement confiées au concordat[^5]
+###### Art. 2 Décisions de détention avant jugement confiées au concordat[^4]
 
-<sup>1</sup> Est régie par le présent concordat, l'exécution des décisions de détention avant jugement :
+<sup>1</sup> Est régie par le présent concordat, l'exécution des décisions de détention avant jugement prises à l'égard des personnes mineures.
 
-- a. prises à l'égard de personnes mineures de moins de 15 ans, lorsqu'elles dépassent cinq jours ;
-- b. prises à l'égard de personnes mineures de plus de 15 ans, lorsqu'elles dépassent quatorze jours.
-
-<sup>2</sup> A la demande des autorités d'instruction, l'exécution de toutes les autres décisions de détention avant jugement peut être régie par le présent concordat.
+<sup>2</sup> …
 
 ###### Art. 3 Décisions de détention après jugement confiées au concordat
 
@@ -67,11 +64,11 @@ Du présent concordat sur la détention pénale des personnes mineures des canto
 
 <sup>3</sup> L'exécution des privations de liberté exécutées en régime de semi-détention n'est pas régie par le présent concordat, sauf demande des autorités d'exécution (art. 27, al. 1 in fine DPMin).
 
-###### Art. 4 Décisions de placement en établissement fermé confiées au concordat[^6]
+###### Art. 4 Décisions de placement en établissement fermé confiées au concordat[^5]
 
-<sup>1</sup> Est régie par le présent concordat, l'exécution des décisions de placement en établissement fermé au sens de l'article 15, alinéa 2, lettre b) DPMin.
+<sup>1</sup> Est régie par le présent concordat, l'exécution des décisions de placement en établissement fermé au sens de l'article 15, alinéa 2 DPMin[^1]
 
-<sup>2</sup> L'exécution du placement en établissement fermé à but thérapeutique au sens de l'article 15, alinéa 2, lettre a) DPMin n'est pas régie par le présent concordat.
+<sup>2</sup> …
 
 ###### Art. 5 Décisions de mesures disciplinaires confiées au concordat
 
@@ -79,18 +76,20 @@ Du présent concordat sur la détention pénale des personnes mineures des canto
 
 # Chapitre II Organes du concordat
 
-###### Art. 6 Organes[^7]
+###### Art. 6 Organes[^6]
 
 <sup>1</sup> Les organes du concordat sont :
 
 - a. la Conférence du Concordat sur l'exécution de la détention pénale des personnes mineures de Suisse romande (et partiellement du Tessin) (ci-après : "la Conférence") ;
 - b. le Secrétariat de la Conférence ;
 - c. la Commission concordataire ;
-- d. la Commission consultative socio-éducative.
+- d. la Commission consultative socio-éducative ;
+- e. l'Autorité concordataire de recours ;
+- f. la Commission concordataire spécialisée.
 
 ## Section I La Conférence du Concordat
 
-###### Art. 7 Attributions[^8]
+###### Art. 7 Attributions[^7]
 
 <sup>1</sup> La Conférence est l'organe décisionnel du concordat. Elle est compétente pour :
 
@@ -98,6 +97,8 @@ Du présent concordat sur la détention pénale des personnes mineures des canto
 - surveiller l'application et l'interprétation du concordat ;
 - élaborer les règlements d'application du concordat ;
 - adopter les directives utiles à l'intention des cantons concordataires en vue d'harmoniser l'exécution des mesures et peines confiées ;
+- élire, sur proposition des cantons partenaires, les membres de l'Autorité concordataire de recours ;
+- élire, sur proposition des cantons partenaires, les membres de la Commission concordataire spécialisée ;
 - faire pour les cantons concordataires des recommandations ou des propositions, notamment pour la mise à disposition de nouveaux établissements ou pour l'amélioration de conditions d'exécution ;
 - proposer la modification de l'affectation de tel établissement, si les circonstances le justifient ;
 - proposer de passer une convention avec un canton non concordataire ou une organisation intercantonale en vue de l'exécution extra-concordataire de la détention pénale de personnes mineures ;
@@ -108,7 +109,7 @@ Du présent concordat sur la détention pénale des personnes mineures des canto
 
 ###### Art. 8 Composition
 
-<sup>1</sup> La Conférence est composée du Chef du Département concerné de chacun des cantons romands , de deux juges des mineurs désignés par l'Association de Suisse latine des Juges des Mineurs, d'une personne représentant les directions des institutions concordataires, désignée par la Commission concordataire et de la personne qui assume la fonction de secrétaire du Concordat (avec voix consultative).
+<sup>1</sup> La Conférence est composée du Chef du Département concerné de chacun des cantons romands[^8] , de deux juges des mineurs désignés par l'Association de Suisse latine des Juges des Mineurs, d'une personne représentant les directions des institutions concordataires, désignée par la Commission concordataire et de la personne qui assume la fonction de secrétaire du Concordat (avec voix consultative).
 
 <sup>2</sup> Les cantons qui ont adhéré partiellement au concordat ont droit à un représentant, désigné par le Gouvernement cantonal, qui dispose d'une voix consultative.
 
@@ -156,7 +157,7 @@ Du présent concordat sur la détention pénale des personnes mineures des canto
 
 - étudier les questions qui lui sont soumises par la Conférence, l'un des ses membres ou le secrétariat ;
 - soumettre à la Conférence, par l'intermédiaire de la personne qui la préside, toutes propositions utiles à l'application ou à l'amélioration du concordat ;
-- désigner parmi ses membres les trois personnes qui constituent l'autorité ad hoc de plainte au sens de l'article 29, alinéa 3 du concordat, étant entendu que la personne qui préside la Commission concordataire ne peut pas faire partie de cet organe.
+- ...
 
 ## Section IV Commission consultative socio-éducative (ci-après : "Commission consultative")
 
@@ -176,6 +177,44 @@ Du présent concordat sur la détention pénale des personnes mineures des canto
 
 - étudier les questions qui lui sont soumises par la Conférence ou par la personne qui assume la fonction de secrétaire ou par la Commission concordataire;
 - soumettre à la Conférence, par l'intermédiaire de la personne qui assume la fonction de secrétaire de celle-ci, ou à la Commission concordataire, par l'intermédiaire de la personne qui préside celle-ci, toutes les propositions qu'elle juge opportunes.
+
+## Section V Autorité concordataire de recours[^10]
+
+###### Art. 14a Composition[^11]
+
+<sup>1</sup> L'Autorité concordataire de recours se compose de trois membres et de deux suppléants choisis parmi les juges des cantons latins.
+
+<sup>2</sup> L'élection vaut pour une période de fonction de quatre ans ; une réélection est possible.
+
+<sup>3</sup> Les membres de l'Autorité concordataire de recours ne peuvent pas appartenir à un des autres organes du concordat.
+
+###### Art. 14b Organisation[^12]
+
+<sup>1</sup> L'Autorité concordataire de recours se constitue elle-même.
+
+<sup>2</sup> Elle édicte un règlement interne qui doit être approuvé par la Conférence.
+
+###### Art. 14c Compétence[^13]
+
+<sup>1</sup> L'Autorité de recours statue en tant qu'autorité judiciaire intercantonale de dernière instance sur les recours interjetés contre les décisions disciplinaires prononcées en application du droit concordataire.
+
+## Section VI Commission concordataire spécialisée[^14]
+
+###### Art. 14d Composition[^15]
+
+<sup>1</sup> La Commission concordataire spécialisée se compose de cinq membres et de deux suppléants.
+
+<sup>2</sup> L'élection vaut pour une période de fonction de quatre ans ; une réélection est possible.
+
+<sup>3</sup> Les membres de la Commission concordataire spécialisée ne peuvent pas appartenir à un des autres organes du concordat.
+
+<sup>4</sup> La Conférence édictera par voie de règlement les conditions et qualifications pour être membre de dite Commission, ainsi que les modalités de sa constitution et de son fonctionnement.
+
+###### Art. 14e Compétence[^16]
+
+<sup>1</sup> La Commission concordataire spécialisée est l'autorité compétente pour donner son préavis sur la libération conditionnelle, conformément à l'article 28, alinéa 3 DPMin[^1].
+
+<sup>2</sup> Elle peut également donner un préavis sur toute autre requête de l'autorité pénale des mineurs.
 
 # Chapitre III Etablissements concordataires
 
@@ -214,9 +253,9 @@ Du présent concordat sur la détention pénale des personnes mineures des canto
 
 <sup>5</sup> Dès le début de la détention ou du placement, la personne mineure et celle qui est son représentant légal sont informées sur les principes ci-dessus.
 
-###### Art. 20 Séparation des personnes mineures des adultes[^10]
+###### Art. 20 Séparation des personnes mineures des adultes[^17]
 
-<sup>1</sup> Les personnes mineures détenues ou placées en établissement fermé sont totalement séparées des personnes détenues adultes. Sous réserve de l'article 1, alinéa 2, paragraphe 2 ci-dessus, les établissements concordataires prévus aux articles 15 à 18 ne peuvent pas recevoir de personnes détenues adultes.
+<sup>1</sup> Sous réserve de l'article 1, alinéa 2, paragraphe 2 ci-dessus, les établissements concordataires prévus aux articles 15 à 18 ne peuvent pas recevoir de personnes détenues adultes.
 
 ###### Art. 21 Hébergement
 
@@ -278,19 +317,19 @@ Du présent concordat sur la détention pénale des personnes mineures des canto
 
 <sup>4</sup> Tout prosélytisme est interdit.
 
-###### Art. 29 Procédures disciplinaires[^11]
+###### Art. 29 Procédures disciplinaires[^18]
 
 <sup>1</sup> Les personnes mineures détenues ou placées en établissement fermé ont le droit de connaître les conduites constituant des infractions au règlement, la nature et la durée des mesures applicables, l'autorité habilitée à les prononcer et la possibilité de recourir.
 
 <sup>2</sup> Les traitements inhumains et dégradants sont interdits, notamment les châtiments corporels, la privation de nourriture et l'interdiction de contacts avec la famille. Les personnes mineures détenues ne feront pas l'objet de mesure disciplinaire collective.
 
-<sup>3</sup> Les recours contre les mesures disciplinaires doivent être adressés à une délégation de trois membres de la Commission concordataire, qui les traitera avec diligence. En principe, la présidence de cette délégation sera assurée par un juge des mineurs.
+<sup>3</sup> Les recours contre les sanctions disciplinaires doivent être adressés à l'autorité concordataire de recours qui les traitera dans les 10 jours dès leur réception.
 
-###### Art. 30 Entretien et plainte[^12]
+###### Art. 30 Entretien et plainte[^19]
 
 <sup>1</sup> Les personnes mineures détenues ou placées en établissement fermé ont droit d'obtenir dans un délai raisonnable un entretien de la direction de l'établissement où elles sont placées.
 
-<sup>2</sup> Elles ont également le droit de formuler une dénonciation à l'égard de leurs conditions de détention auprès de la direction de l'établissement qui la transmettra, avec son préavis, à l'autorité cantonale compétente.
+<sup>2</sup> Elles ont également le droit de formuler une plainte contre le personnel, la direction de l'établissement ou contre les conditions de détention. Une décision du concordat fixe la procédure.
 
 ###### Art. 31 Personnel
 
@@ -334,11 +373,11 @@ Du présent concordat sur la détention pénale des personnes mineures des canto
 
 <sup>3</sup> En principe, la direction de l'établissement fera accompagner la personne mineure détenue aux audiences de l'autorité d'exécution par une personne qualifiée, susceptible de fournir les renseignements utiles pour statuer.
 
-###### Art. 35 Placements[^13]
+###### Art. 35 Placements[^20]
 
 <sup>1</sup> Les autorités compétentes des cantons placent dans les établissements concordataires les personnes mineures qui répondent aux critères énoncés aux articles 2 à 5 du concordat, relevant de leur autorité. Les établissements concordataires sont tenus de recevoir ces personnes mineures.
 
-<sup>2</sup> Les autorités compétentes effectuent toutes les formalités administratives relatives à l'admission des personnes mineures, notamment remettent à la direction de l'établissement copie des décisions d'exécution pertinentes. Elles sont aussi responsables de déposer la garantie exigée par l'article 15 de la Convention relative aux institutions du 2 février 1984 ou de la CIIS.
+<sup>2</sup> Les autorités compétentes effectuent toutes les formalités administratives relatives à l'admission des personnes mineures, notamment remettent à la direction de l'établissement copie des décisions d'exécution pertinentes. Elles sont aussi responsables de régler la question de la garantie de prise en charge des frais (GPCF) prévue par la Convention intercantonale relative aux institutions sociales du 13 décembre 2002 (CIIS).
 
 <sup>3</sup> Exceptionnellement et pour les cas de détention avant jugement, les autorités compétentes se réservent la possibilité de placer les personnes mineures répondant pourtant aux critères des articles 2 à 5 du concordat dans un établissement non concordataire, pour autant qu'elles disposent déjà d'une structure appropriée ou pour des raisons de sécurité ou de santé.
 
@@ -350,11 +389,13 @@ Du présent concordat sur la détention pénale des personnes mineures des canto
 
 <sup>3</sup> La direction des établissements est habilitée à autoriser d'autres personnes justifiant d'un intérêt légitime à visiter les lieux de détention pénale, ou du placement en établissement fermé, des personnes mineures détenues.
 
-###### Art. 37 Etablissement et facturation du prix de revient journalier[^14]
+###### Art. 37 Etablissement et facturation du prix de revient journalier[^21]
 
-<sup>1</sup> La fixation du prix de revient journalier de chaque établissement concordataire est régie par les principes de la Convention relative aux institutions du 2 février 1984 ou de la CIIS.
+<sup>1</sup> La fixation du prix de revient journalier de chaque établissement concordataire est régie par les principes de la Convention intercantonale relative aux institutions sociales du 13 décembre 2002 (CIIS).
 
 <sup>2</sup> Les mêmes principes sont appliqués pour la facturation du prix de pension à l'autorité d'exécution qui est responsable du paiement envers l'établissement.
+
+<sup>2bis</sup> Si un établissement opte pour le système forfaitaire, le forfait doit être actualisé tous les deux ans.
 
 <sup>3</sup> La répartition des frais entre la personne mineure détenue, sa famille et les entités publiques responsables relève du droit cantonal.
 
@@ -408,13 +449,13 @@ Du présent concordat sur la détention pénale des personnes mineures des canto
 
 <sup>1</sup> Tout litige entre les cantons concordataires ou organes subordonnés au concordat est tranché par la Conférence en instance unique.
 
-###### Art. 44 Contrôle parlementaire[^15]
+###### Art. 44 Contrôle parlementaire[^22]
 
-<sup>1</sup> Le contrôle parlementaire coordonné est institué conformément à l'article 8 de la Convention du 9 mars 2001 relative à la négociation, à la ratification, à l'exécution et à la modification des conventions intercantonales et des traités avec l'étranger (ci-après : "la Convention").
+<sup>1</sup> Le contrôle parlementaire coordonné est institué conformément à l'article 15 de la Convention relative à la participation des Parlements cantonaux dans le cadre de l'élaboration, de la ratification, de l'exécution et de la modification des conventions intercantonales et des traités des cantons avec l'étranger (Convention sur la participation des parlements, CoParl).
 
 <sup>2</sup> La Commission est composée de trois membres par canton, désignés par le Parlement dudit canton.
 
-<sup>3</sup> L'article 8 de la Convention indique le mandat et les modalités de fonctionnement de cette commission interparlementaire.
+<sup>3</sup> L'article 15 CoParl indique le mandat et les modalités de fonctionnement de cette commission interparlementaire.
 
 ###### Art. 45 Entrée en vigueur
 
@@ -445,18 +486,25 @@ Du présent concordat sur la détention pénale des personnes mineures des canto
 <sup>2</sup> La déclaration de résiliation doit être adressée par le Gouvernement cantonal au membre qui préside la Conférence.
 
 [^1]: Loi fédérale du 20.06.2003 régissant la condition pénale des mineurs (RS 311.1)
-[^2]: Pas encore en vigueur
-[^3]: Convention des Nations Unies du 20.11.1989 relative aux droits de l'enfant (RS 0.107)
-[^4]: Historique: Modif. 1 du 26.03.2015 (Modification Al. 1; entrée en vigueur au 01.07.2018; Introduction Art. 6, Al. 1 e,f; entrée en vigueur au 01.07.2018; Introduction Art. 7, Al. 1 Tiret 4bis, 1 Tiret 4ter; entrée en vigueur au 01.07.2018; Introduction Art. 14a; entrée en vigueur au 01.07.2018; Introduction Art. 14b; entrée en vigueur au 01.07.2018; Introduction Art. 14c; entrée en vigueur au 01.07.2018; Introduction Art. 14d; entrée en vigueur au 01.07.2018; Introduction Art. 14e; entrée en vigueur au 01.07.2018; Introduction Art. 37, Al. 2bis; entrée en vigueur au 01.07.2018)
-[^5]: Historique: Modif. 1 du 26.03.2015 (Modification Al. 1; entrée en vigueur au 01.07.2018; Abrogation Al. 2; entrée en vigueur au 01.07.2018; Introduction Art. 6, Al. 1 e,f; entrée en vigueur au 01.07.2018; Introduction Art. 7, Al. 1 Tiret 4bis, 1 Tiret 4ter; entrée en vigueur au 01.07.2018; Introduction Art. 14a; entrée en vigueur au 01.07.2018; Introduction Art. 14b; entrée en vigueur au 01.07.2018; Introduction Art. 14c; entrée en vigueur au 01.07.2018; Introduction Art. 14d; entrée en vigueur au 01.07.2018; Introduction Art. 14e; entrée en vigueur au 01.07.2018; Introduction Art. 37, Al. 2bis; entrée en vigueur au 01.07.2018)
-[^6]: Historique: Modif. 1 du 26.03.2015 (Modification Al. 1; entrée en vigueur au 01.07.2018; Abrogation Al. 2; entrée en vigueur au 01.07.2018; Introduction Art. 6, Al. 1 e,f; entrée en vigueur au 01.07.2018; Introduction Art. 7, Al. 1 Tiret 4bis, 1 Tiret 4ter; entrée en vigueur au 01.07.2018; Introduction Art. 14a; entrée en vigueur au 01.07.2018; Introduction Art. 14b; entrée en vigueur au 01.07.2018; Introduction Art. 14c; entrée en vigueur au 01.07.2018; Introduction Art. 14d; entrée en vigueur au 01.07.2018; Introduction Art. 14e; entrée en vigueur au 01.07.2018; Introduction Art. 37, Al. 2bis; entrée en vigueur au 01.07.2018)
-[^7]: Historique: Modif. 1 du 26.03.2015 (Introduction Al. 1 e,f; entrée en vigueur au 01.07.2018; Introduction Art. 7, Al. 1 Tiret 4bis, 1 Tiret 4ter; entrée en vigueur au 01.07.2018; Introduction Art. 14a; entrée en vigueur au 01.07.2018; Introduction Art. 14b; entrée en vigueur au 01.07.2018; Introduction Art. 14c; entrée en vigueur au 01.07.2018; Introduction Art. 14d; entrée en vigueur au 01.07.2018; Introduction Art. 14e; entrée en vigueur au 01.07.2018; Introduction Art. 37, Al. 2bis; entrée en vigueur au 01.07.2018)
-[^8]: Historique: Modif. 1 du 26.03.2015 (Introduction Art. 6, Al. 1 e,f; entrée en vigueur au 01.07.2018; Introduction Al. 1 Tiret 4bis, 1 Tiret 4ter; entrée en vigueur au 01.07.2018; Introduction Art. 14a; entrée en vigueur au 01.07.2018; Introduction Art. 14b; entrée en vigueur au 01.07.2018; Introduction Art. 14c; entrée en vigueur au 01.07.2018; Introduction Art. 14d; entrée en vigueur au 01.07.2018; Introduction Art. 14e; entrée en vigueur au 01.07.2018; Introduction Art. 37, Al. 2bis; entrée en vigueur au 01.07.2018)
-[^9]: Historique: Modif. 1 du 26.03.2015 (Introduction Art. 6, Al. 1 e,f; entrée en vigueur au 01.07.2018; Introduction Art. 7, Al. 1 Tiret 4bis, 1 Tiret 4ter; entrée en vigueur au 01.07.2018; Abrogation Al. 1 Tiret 3; entrée en vigueur au 01.07.2018; Introduction Art. 14a; entrée en vigueur au 01.07.2018; Introduction Art. 14b; entrée en vigueur au 01.07.2018; Introduction Art. 14c; entrée en vigueur au 01.07.2018; Introduction Art. 14d; entrée en vigueur au 01.07.2018; Introduction Art. 14e; entrée en vigueur au 01.07.2018; Introduction Art. 37, Al. 2bis; entrée en vigueur au 01.07.2018)
-[^10]: Historique: Modif. 1 du 26.03.2015 (Introduction Art. 6, Al. 1 e,f; entrée en vigueur au 01.07.2018; Introduction Art. 7, Al. 1 Tiret 4bis, 1 Tiret 4ter; entrée en vigueur au 01.07.2018; Introduction Art. 14a; entrée en vigueur au 01.07.2018; Introduction Art. 14b; entrée en vigueur au 01.07.2018; Introduction Art. 14c; entrée en vigueur au 01.07.2018; Introduction Art. 14d; entrée en vigueur au 01.07.2018; Introduction Art. 14e; entrée en vigueur au 01.07.2018; Modification Al. 1; entrée en vigueur au 01.07.2018; Introduction Art. 37, Al. 2bis; entrée en vigueur au 01.07.2018)
-[^11]: Historique: Modif. 1 du 26.03.2015 (Introduction Art. 6, Al. 1 e,f; entrée en vigueur au 01.07.2018; Introduction Art. 7, Al. 1 Tiret 4bis, 1 Tiret 4ter; entrée en vigueur au 01.07.2018; Introduction Art. 14a; entrée en vigueur au 01.07.2018; Introduction Art. 14b; entrée en vigueur au 01.07.2018; Introduction Art. 14c; entrée en vigueur au 01.07.2018; Introduction Art. 14d; entrée en vigueur au 01.07.2018; Introduction Art. 14e; entrée en vigueur au 01.07.2018; Modification Al. 3; entrée en vigueur au 01.07.2018; Introduction Art. 37, Al. 2bis; entrée en vigueur au 01.07.2018)
-[^12]: Historique: Modif. 1 du 26.03.2015 (Introduction Art. 6, Al. 1 e,f; entrée en vigueur au 01.07.2018; Introduction Art. 7, Al. 1 Tiret 4bis, 1 Tiret 4ter; entrée en vigueur au 01.07.2018; Introduction Art. 14a; entrée en vigueur au 01.07.2018; Introduction Art. 14b; entrée en vigueur au 01.07.2018; Introduction Art. 14c; entrée en vigueur au 01.07.2018; Introduction Art. 14d; entrée en vigueur au 01.07.2018; Introduction Art. 14e; entrée en vigueur au 01.07.2018; Modification Al. 2; entrée en vigueur au 01.07.2018; Introduction Art. 37, Al. 2bis; entrée en vigueur au 01.07.2018)
-[^13]: Historique: Modif. 1 du 26.03.2015 (Introduction Art. 6, Al. 1 e,f; entrée en vigueur au 01.07.2018; Introduction Art. 7, Al. 1 Tiret 4bis, 1 Tiret 4ter; entrée en vigueur au 01.07.2018; Introduction Art. 14a; entrée en vigueur au 01.07.2018; Introduction Art. 14b; entrée en vigueur au 01.07.2018; Introduction Art. 14c; entrée en vigueur au 01.07.2018; Introduction Art. 14d; entrée en vigueur au 01.07.2018; Introduction Art. 14e; entrée en vigueur au 01.07.2018; Modification Al. 2; entrée en vigueur au 01.07.2018; Introduction Art. 37, Al. 2bis; entrée en vigueur au 01.07.2018)
-[^14]: Historique: Modif. 1 du 26.03.2015 (Introduction Art. 6, Al. 1 e,f; entrée en vigueur au 01.07.2018; Introduction Art. 7, Al. 1 Tiret 4bis, 1 Tiret 4ter; entrée en vigueur au 01.07.2018; Introduction Art. 14a; entrée en vigueur au 01.07.2018; Introduction Art. 14b; entrée en vigueur au 01.07.2018; Introduction Art. 14c; entrée en vigueur au 01.07.2018; Introduction Art. 14d; entrée en vigueur au 01.07.2018; Introduction Art. 14e; entrée en vigueur au 01.07.2018; Modification Al. 1; entrée en vigueur au 01.07.2018; Introduction Al. 2bis; entrée en vigueur au 01.07.2018)
-[^15]: Historique: Modif. 1 du 26.03.2015 (Introduction Art. 6, Al. 1 e,f; entrée en vigueur au 01.07.2018; Introduction Art. 7, Al. 1 Tiret 4bis, 1 Tiret 4ter; entrée en vigueur au 01.07.2018; Introduction Art. 14a; entrée en vigueur au 01.07.2018; Introduction Art. 14b; entrée en vigueur au 01.07.2018; Introduction Art. 14c; entrée en vigueur au 01.07.2018; Introduction Art. 14d; entrée en vigueur au 01.07.2018; Introduction Art. 14e; entrée en vigueur au 01.07.2018; Introduction Art. 37, Al. 2bis; entrée en vigueur au 01.07.2018; Modification Al. 1,3; entrée en vigueur au 01.07.2018)
-[^16]: Voir l'organigramme de l'Etat de Vaud
+[^2]: Convention des Nations Unies du 20.11.1989 relative aux droits de l'enfant (RS 0.107)
+[^3]: Historique: Modif. 1 du 26.03.2015 (Modification Al. 1; entrée en vigueur au 01.07.2018)
+[^4]: Historique: Modif. 1 du 26.03.2015 (Modification Al. 1; entrée en vigueur au 01.07.2018; Abrogation Al. 2; entrée en vigueur au 01.07.2018)
+[^5]: Historique: Modif. 1 du 26.03.2015 (Modification Al. 1; entrée en vigueur au 01.07.2018; Abrogation Al. 2; entrée en vigueur au 01.07.2018)
+[^6]: Historique: Modif. 1 du 26.03.2015 (Introduction Al. 1 e,f; entrée en vigueur au 01.07.2018)
+[^7]: Historique: Modif. 1 du 26.03.2015 (Introduction Al. 1 Tiret 4bis, 1 Tiret 4ter; entrée en vigueur au 01.07.2018)
+[^8]: Voir l'organigramme de l'Etat de Vaud
+[^9]: Historique: Modif. 1 du 26.03.2015 (Abrogation Al. 1 Tiret 3; entrée en vigueur au 01.07.2018)
+[^10]: Historique: Modif. 1 du 26.03.2015 (Introduction ; entrée en vigueur au 01.07.2018)
+[^11]: Historique: Modif. 1 du 26.03.2015 (Introduction Art. 14a; entrée en vigueur au 01.07.2018)
+[^12]: Historique: Modif. 1 du 26.03.2015 (Introduction Art. 14b; entrée en vigueur au 01.07.2018)
+[^13]: Historique: Modif. 1 du 26.03.2015 (Introduction Art. 14c; entrée en vigueur au 01.07.2018)
+[^14]: Historique: Modif. 1 du 26.03.2015 (Introduction ; entrée en vigueur au 01.07.2018)
+[^15]: Historique: Modif. 1 du 26.03.2015 (Introduction Art. 14d; entrée en vigueur au 01.07.2018)
+[^16]: Historique: Modif. 1 du 26.03.2015 (Introduction Art. 14e; entrée en vigueur au 01.07.2018)
+[^17]: Historique: Modif. 1 du 26.03.2015 (Modification Al. 1; entrée en vigueur au 01.07.2018)
+[^18]: Historique: Modif. 1 du 26.03.2015 (Modification Al. 3; entrée en vigueur au 01.07.2018)
+[^19]: Historique: Modif. 1 du 26.03.2015 (Modification Al. 2; entrée en vigueur au 01.07.2018)
+[^20]: Historique: Modif. 1 du 26.03.2015 (Modification Al. 2; entrée en vigueur au 01.07.2018)
+[^21]: Historique: Modif. 1 du 26.03.2015 (Modification Al. 1; entrée en vigueur au 01.07.2018; Introduction Al. 2bis; entrée en vigueur au 01.07.2018)
+[^22]: Historique: Modif. 1 du 26.03.2015 (Modification Al. 1,3; entrée en vigueur au 01.07.2018)
+[^23]: Pas encore en vigueur
