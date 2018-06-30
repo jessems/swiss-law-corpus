@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "831.02"
 title: "Arrêté fixant les normes pour le calcul de l'aide matérielle"
 lang: "fr"
-version: "2018-02-01"
-source: "https://www.lexfind.ch/tolv/56758/fr"
+version: "2018-07-01"
+source: "https://www.lexfind.ch/tolv/56759/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10749"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ fixant les normes pour le calcul de l'aide matérielle
 
 Etat au
 er
-1 février 2018
+1 juillet 2018
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu l'article 38 de la loi sur l'action sociale (LASoc), du 25 juin 19961);
@@ -47,8 +47,8 @@ d'enfants.
 2
 
 Les personnes de 35 ans ou plus, les personnes de moins de 35 ans avec
-enfants à charge, ainsi que les enfants de moins de 16 ans reçoivent les
-montants forfaitaires suivants :
+enfants à charge, ainsi que les personnes mineures reçoivent les montants
+forfaitaires suivants:
 Nombre de personnes dans le
 ménage
 
@@ -59,33 +59,33 @@ Montant total
 
 1
 
-977.–
+986.–
 
-977.–
+986.–
 
 2
 
-748.–
+755.–
 
-1.496.–
+1.510.–
 
 3
 
-606.–
+611.–
 
-1.818.–
+1.833.–
 
 4
 
-523.–
+528.–
 
-2.092.–
+2.112.–
 
 5
 
-473.–
+477.–
 
-2.365.–
+2.385.–
 
 Par personne supplémentaire
 
@@ -93,7 +93,7 @@ Par personne supplémentaire
 
 3
 
-Les personnes âgées de 16 ans ou plus mais de moins de 35 ans, sans
+Les personnes âgées de 18 ans ou plus mais de moins de 35 ans, sans
 enfants à charge mais exerçant une activité lucrative, suivant une formation ou
 
 o
@@ -103,11 +103,11 @@ FO 2011 N 49
 RSN 831.0
 2)
 er
-Teneur selon A du 7 janvier 2014 (FO 2014 N° 2) avec effet au 1 mars 2014, A du 18
+Teneur selon A du 18 janvier 2017 (FO 2017 N° 3) avec effet au 1 mars 2017, A du 14
 er
-janvier 2017 (FO 2017 N° 3) avec effet au 1 mars 2017 et A du 14 novembre 2017 (FO
+novembre 2017 (FO 2017 N° 46) avec effet au 1 février 2018 et A du 20 juin 2018 (FO 2018
 er
-2017 N° 46) avec effet au 1 février 2018
+N° 25) avec effet au 1 juillet 2018
 
 1
 
@@ -116,7 +116,7 @@ fournissant une prestation d’intégration sociale et/ou professionnelle reçoi
 le forfait déterminé selon l'alinéa 2 diminué de 15%.
 4
 
-Les personnes âgées de 16 ans ou plus mais de moins de 35 ans, sans
+Les personnes âgées de 18 ans ou plus mais de moins de 35 ans, sans
 enfants à charge mais n’exerçant pas d’activité lucrative, ne suivant pas une
 formation ou ne fournissant pas une prestation d’intégration sociale et/ou
 professionnelle reçoivent le forfait déterminé selon l'alinéa 2 diminué de 20%.
