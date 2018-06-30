@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "VII B/1/4"
 title: "Verordnung über den Vollzug der Raumentwicklungs- und Baugesetzgebung"
 lang: "de"
-version: "2016-01-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/VII%20B/1/4/versions/1854/show_as_json"
+version: "2018-07-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/VII%20B/1/4/versions/2015/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6830"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über den Vollzug der Raumentwicklungs- und Baugesetzgebung \*
 
 (Raumentwicklungs- und Baugesetzgebungsvollzugsverordnung, RBGVV)
 
-Vom 07.06.2011 (Stand 01.01.2016)
+Vom 07.06.2011 (Stand 01.07.2018)
 
 Der Regierungsrat,
 
@@ -57,10 +57,11 @@ verordnet:
 
 <sup>1</sup> Mit dem Baugesuch sind folgende Pläne einzureichen:
 
-- a. aktueller, vom Geometer unterzeichneter Katasterplan;
-- b. der Situationsplan im Massstab des Grundbuchplans, aus welchem die Stellung und der Abstand der Baute oder der Anlage zum öffentlichen Grund und zu den anstossenden Gebäuden und Grundstücken ersichtlich ist;
-- c. die Grundrisse aller Stockwerke, des Kellers und des Dachgeschosses und die zur Klarlegung erforderlichen Schnitte im Massstab 1:100;
-- d. die Fassadenpläne im Massstab 1:100 mit genauer Angabe der Höhenlage des Erdgeschossbodens gegenüber dem bestehenden Terrain, Schnittplan mit dem Terrain sowie der neue Terrainverlauf mit Anschüttungen und Abgrabungen.
+- a. \* …
+- b. \* Situationsplan, aus welchem die Stellung und der Abstand der Baute oder der Anlage zum öffentlichen Grund und zu den anstossenden Gebäuden und Grundstücken ersichtlich ist;
+- c. \* Grundrisse aller Stockwerke, des Kellers und des Dachgeschosses und die zur Klarlegung erforderlichen Schnitte im Massstab 1:100;
+- d. \* Fassadenpläne im Massstab 1:100 mit genauer Angabe der Höhenlage des Erdgeschossbodens gegenüber dem bestehenden Terrain, Schnittplan mit dem Terrain sowie der neue Terrainverlauf mit Anschüttungen und Abgrabungen;
+- e. \* Umgebungsplan bei Neubauten oder einer Veränderung der Umgebung.
 
 In Absprache mit der Baubehörde können auch Pläne im Massstab 1:200 eingereicht werden.
 
@@ -103,17 +104,17 @@ In Absprache mit der Baubehörde können auch Pläne im Massstab 1:200 eingereic
 <sup>1</sup> Die Kontrollpflicht gilt mindestens für folgende Baustadien:
 
 - a. schriftliche Meldung an die zuständige Gemeindebaubehörde:
-  -  tatsächlicher Baubeginn,
-  -  Erstellung des Schnurgerüstes,
-  -  Fertigstellung des Rohbaus nach erfolgter Raumunterteilung,
-  -  Fertigstellung der Rohplanie,
-  -  Fertigstellung der Bauarbeiten vor Bezug oder Inbetriebnahme;
+  -  tatsächlicher Baubeginn;
+  -  Erstellung des Schnurgerüstes;
+  -  Fertigstellung des Rohbaus nach erfolgter Raumunterteilung;
+  -  Fertigstellung der Rohplanie;
+  -  Fertigstellung der Bauarbeiten vor Bezug oder Inbetriebnahme.
 - b. mündliche Meldung an die zuständige Gemeindebaubehörde:
-  -  alle Kanalisationsleitungen vor dem Eindecken;
+  -  alle Kanalisationsleitungen vor dem Eindecken.
 - c. mündliche Meldung an die Brandschutzbehörde:
   -  Erstellung der Kamine und Feuerstätten.
 
-<sup>2</sup> Die Erstellung bewilligungsfreier Solaranlagen ist 30 Tage vor dem tatsächlichen Baubeginn der zuständigen Gemeindebaubehörde schriftlich und unter Einreichung des Projektbeschriebs, des Dachaufsichts- und -ansichtsplans und des Schnittplans zu melden. \*
+<sup>2</sup> Die Erstellung bewilligungsfreier Solaranlagen ist 30 Tage vor dem Baubeginn der zuständigen Gemeindebaubehörde schriftlich und unter Einreichung des Projektbeschriebs, des Dachaufsichts- und -ansichtsplans und des Schnittplans anzuzeigen. \*
 
 # 4. Verbindliche Normen von Fachorganisationen
 
@@ -172,6 +173,18 @@ SBE XII/2 140
 | 26.01.2016 | 01.01.2016 | Titel 4a. | eingefügt | SBE 2016 01 |
 | 26.01.2016 | 01.01.2016 | Art. 14a | eingefügt | SBE 2016 01 |
 | 26.01.2016 | 01.01.2016 | Art. 14b | eingefügt | SBE 2016 01 |
+| 17.04.2018 | 01.07.2018 | Art. 6 Abs. 1, a. | aufgehoben | SBE 2018 07 |
+| 17.04.2018 | 01.07.2018 | Art. 6 Abs. 1, b. | geändert | SBE 2018 07 |
+| 17.04.2018 | 01.07.2018 | Art. 6 Abs. 1, c. | geändert | SBE 2018 07 |
+| 17.04.2018 | 01.07.2018 | Art. 6 Abs. 1, d. | geändert | SBE 2018 07 |
+| 17.04.2018 | 01.07.2018 | Art. 6 Abs. 1, e. | eingefügt | SBE 2018 07 |
+| 17.04.2018 | 01.07.2018 | Art. 12 Abs. 1, a., 1. | geändert | SBE 2018 07 |
+| 17.04.2018 | 01.07.2018 | Art. 12 Abs. 1, a., 2. | geändert | SBE 2018 07 |
+| 17.04.2018 | 01.07.2018 | Art. 12 Abs. 1, a., 3. | geändert | SBE 2018 07 |
+| 17.04.2018 | 01.07.2018 | Art. 12 Abs. 1, a., 4. | geändert | SBE 2018 07 |
+| 17.04.2018 | 01.07.2018 | Art. 12 Abs. 1, a., 5. | geändert | SBE 2018 07 |
+| 17.04.2018 | 01.07.2018 | Art. 12 Abs. 1, b., 1. | geändert | SBE 2018 07 |
+| 17.04.2018 | 01.07.2018 | Art. 12 Abs. 2 | geändert | SBE 2018 07 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -182,7 +195,19 @@ SBE XII/2 140
 | Erlasstitel | 26.01.2016 | 01.01.2016 | geändert | SBE 2016 01 |
 | Ingress | 26.01.2016 | 01.01.2016 | geändert | SBE 2016 01 |
 | Art. 4 Abs. 1 | 03.07.2014 | 01.09.2014 | geändert | SBE 2014 56 |
+| Art. 6 Abs. 1, a. | 17.04.2018 | 01.07.2018 | aufgehoben | SBE 2018 07 |
+| Art. 6 Abs. 1, b. | 17.04.2018 | 01.07.2018 | geändert | SBE 2018 07 |
+| Art. 6 Abs. 1, c. | 17.04.2018 | 01.07.2018 | geändert | SBE 2018 07 |
+| Art. 6 Abs. 1, d. | 17.04.2018 | 01.07.2018 | geändert | SBE 2018 07 |
+| Art. 6 Abs. 1, e. | 17.04.2018 | 01.07.2018 | eingefügt | SBE 2018 07 |
+| Art. 12 Abs. 1, a., 1. | 17.04.2018 | 01.07.2018 | geändert | SBE 2018 07 |
+| Art. 12 Abs. 1, a., 2. | 17.04.2018 | 01.07.2018 | geändert | SBE 2018 07 |
+| Art. 12 Abs. 1, a., 3. | 17.04.2018 | 01.07.2018 | geändert | SBE 2018 07 |
+| Art. 12 Abs. 1, a., 4. | 17.04.2018 | 01.07.2018 | geändert | SBE 2018 07 |
+| Art. 12 Abs. 1, a., 5. | 17.04.2018 | 01.07.2018 | geändert | SBE 2018 07 |
+| Art. 12 Abs. 1, b., 1. | 17.04.2018 | 01.07.2018 | geändert | SBE 2018 07 |
 | Art. 12 Abs. 2 | 29.04.2014 | 01.05.2014 | eingefügt | SBE 2014 14 |
+| Art. 12 Abs. 2 | 17.04.2018 | 01.07.2018 | geändert | SBE 2018 07 |
 | Titel 4a. | 26.01.2016 | 01.01.2016 | eingefügt | SBE 2016 01 |
 | Art. 14a | 26.01.2016 | 01.01.2016 | eingefügt | SBE 2016 01 |
 | Art. 14b | 26.01.2016 | 01.01.2016 | eingefügt | SBE 2016 01 |
