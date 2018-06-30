@@ -4,514 +4,252 @@ sr: "943.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/452"
 title: "Loi fédérale du 23 mars 2001 sur le commerce itinérant"
 lang: "fr"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/452/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-452-20130101-fr-pdf-a.pdf"
-format: "pdf"
+version: "2018-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/452/20180701/fr/xml/fedlex-data-admin-ch-eli-cc-2002-452-20180701-fr-xml-6.xml"
+format: "akn"
 ---
 
-Loi fédérale
-sur le commerce itinérant
-
 943.1
 
-du 23 mars 2001 (Etat le 1er janvier 2013)
+Loi fédérale <br>sur le commerce itinérant
+
+du 23 mars 2001 (État le 1<sup>er</sup> juillet 2018)
 
 L’Assemblée fédérale de la Confédération suisse,
-vu les art. 95 et 97 de la Constitution1,
-vu le ch. II, al. 2, let. a, de l’arrêté fédéral du 18 décembre 1998 relatif à une mise
-à jour de la Constitution fédérale2,
-vu le message du Conseil fédéral du 28 juin 20003,
+
+vu les art. 95 et 97 de la Constitution[^1],<br>vu le ch. II, al. 2, let. a, de l’arrêté fédéral du 18 décembre 1998 <br>relatif à une mise à jour de la Constitution fédérale[^2],<br>vu le message du Conseil fédéral du 28 juin 2000[^3],
+
 arrête:
 
-Section 1
+# Section 1 Objet
 
-Objet
+###### Art. 1
 
-Art. 1
-1 La présente loi régit l’exercice du commerce itinérant, qui consiste à offrir aux
+<sup>1</sup> La présente loi régit l’exercice du commerce itinérant, qui consiste à offrir aux consommateurs des marchandises ou des services.
 
-consommateurs des marchandises ou des services.
-2 La présente loi:
+<sup>2</sup>
 
-a.
+La présente loi:
 
-garantit aux personnes qui pratiquent le commerce itinérant la possibilité
-d’exercer leur activité sur l’ensemble du territoire national;
+- a. garantit aux personnes qui pratiquent le commerce itinérant la possibilité d’exercer leur activité sur l’ensemble du territoire national;
+- b. fixe, en vue de protéger le public, les exigences minimales requises pour l’exercice du commerce itinérant.
 
-b.
+<sup>3</sup> Les collectes à des fins d’utilité publique ou de bienfaisance et les ventes aux enchères publiques volontaires sont soumises au droit cantonal. Les dispositions du code civil[^4] sur les fonds recueillis sont réservées.[^5]
 
-fixe, en vue de protéger le public, les exigences minimales requises pour
-l’exercice du commerce itinérant.
+# Section 2 Autorisation
 
-3 Les collectes à des fins d’utilité publique ou de bienfaisance et les ventes aux
+###### Art. 2 Régime de l’autorisation
 
-enchères publiques volontaires sont soumises au droit cantonal. Les dispositions du
-code civil4 sur les fonds recueillis sont réservées.5
+<sup>1</sup>
 
-Section 2
+Doit être titulaire d’une autorisation délivrée par l’autorité cantonale compétente toute personne qui, à titre lucratif:
 
-Autorisation
+- a. prend commande de marchandises auprès des consommateurs ou leur en vend, que ce soit par une activité itinérante, par la sollicitation spontanée de particuliers à domicile ou par un déballage de durée limitée en plein air, dans un local ou à partir d’un véhicule;
+- b. offre aux consommateurs des services en tous genres, que ce soit par une activité itinérante ou par la sollicitation spontanée de particuliers à domicile;
+- c. exerce une activité foraine ou exploite un cirque.
 
-Art. 2
+<sup>2</sup> Le canton désigne l’autorité compétente.
 
-Régime de l’autorisation
+###### Art. 3 Exceptions au régime de l’autorisation
 
-1 Doit être titulaire d’une autorisation délivrée par l’autorité cantonale compétente
+<sup>1</sup>
 
-toute personne qui, à titre lucratif:
+Aucune autorisation n’est nécessaire pour la personne qui:
 
-RO 2002 3080
-1
-RS 101
-2
-RS 101 disp. fin.
-3
-FF 2000 3849
-4
-RS 210
-5
-Phrase introduite par le ch. 35 de l’annexe à la LF du 19 déc. 2008 (Protection de l’adulte,
-droit des personnes et droit de la filiation), en vigueur depuis le 1er janv. 2013
-(RO 2011 725; FF 2006 6635).
+- a. offre des marchandises ou des services en dehors de locaux commerciaux permanents lors d’une vente publique limitée dans le temps et dans l’espace et fixée par l’autorité compétente (marché);
+- b. offre des marchandises ou des services ou en prend commande lors d’expositions ou de foires;
+- c. exerce une activité pour laquelle elle-même ou la personne pour laquelle elle travaille a déjà obtenu une autorisation officielle.
 
-1
+<sup>2</sup> Le Conseil fédéral peut dispenser de l’autorisation les personnes qui pratiquent le déballage temporaire en plein air proposant des marchandises telles que des journaux ou des produits agricoles issus de leur exploitation.
 
-943.1
+###### Art. 4 Conditions d’octroi de l’autorisation de pratiquer le commerce itinérant
 
-Exercice du commerce
+<sup>1</sup> Toute personne a droit à une autorisation, à moins qu’elle n’ait fait l’objet, dans les deux années précédant le dépôt de la demande, d’une condamnation pénale en raison d’un crime ou d’un délit pour lesquels l’exercice du commerce itinérant présente un risque de récidive. Si elle a subi une peine privative de liberté, le délai court à partir du jour de sa libération.
 
-a.
+<sup>2</sup>
 
-prend commande de marchandises auprès des consommateurs ou leur en
-vend, que ce soit par une activité itinérante, par la sollicitation spontanée de
-particuliers à domicile ou par un déballage de durée limitée en plein air, dans
-un local ou à partir d’un véhicule;
+La demande d’autorisation doit être accompagnée des documents suivants:
 
-b.
+- a. un extrait du registre du commerce de l’entreprise pour laquelle le requérant travaille ou une pièce d’identité si le requérant lui-même ou l’entreprise pour laquelle il travaille n’est pas soumis à l’obligation de s’inscrire au registre du commerce;
+- b. un extrait du casier judiciaire délivré par le service fédéral compétent pour le requérant établi en Suisse, ou un acte équivalent, une attestation ou une légalisation officielle pour celui qui est établi à l’étranger;
+- c. une attestation de domicile;
+- d.[^6] l’accord écrit du représentant légal si le requérant est mineur ou sous curatelle de portée générale;
+- e.[^7] le cas échéant, l’accord écrit du propriétaire de la parcelle sur laquelle le requérant envisage de stationner son véhicule pour la nuit.
 
-offre aux consommateurs des services en tous genres, que ce soit par une activité itinérante ou par la sollicitation spontanée de particuliers à domicile;
+<sup>3</sup> La limite d’âge pour l’exercice du commerce itinérant est déterminée conformément aux art. 29 ss de la loi du 13 mars 1964 sur le travail[^8].
 
-c.
+<sup>3bis</sup> L’autorisation prévue à l’al. 1 peut être refusée ou révoquée si le requérant a causé des troubles à l’ordre public, notamment en occupant sans droit des parcelles privées ou publiques.[^9]
 
-exerce une activité foraine ou exploite un cirque.
+<sup>4</sup> Le Conseil fédéral fixe les modalités.
 
-2 Le canton désigne l’autorité compétente.
+###### Art. 5 Conditions d’octroi de l’autorisation aux forains et aux exploitants de cirque
 
-Art. 3
+<sup>1</sup>
 
-Exceptions au régime de l’autorisation
+Les forains et les exploitants de cirque obtiennent une autorisation:
 
-1 Aucune autorisation n’est nécessaire pour la personne qui:
+- a. s’ils peuvent attester qu’une assurance responsabilité civile garantissant une couverture suffisante a été conclue;
+- b. si la sécurité des installations exploitées est garantie.
 
-a.
+<sup>2</sup>
 
-offre des marchandises ou des services en dehors de locaux commerciaux
-permanents lors d’une vente publique limitée dans le temps et dans l’espace
-et fixée par l’autorité compétente (marché);
+La demande d’autorisation doit être accompagnée des documents suivants:
 
-b.
+- a. un extrait du registre du commerce de l’entreprise pour laquelle le requérant travaille ou une pièce d’identité si le requérant lui-même ou l’entreprise pour laquelle il travaille n’est pas soumis à l’obligation de s’inscrire au registre du commerce;
+- b. un document attestant qu’une assurance responsabilité civile garantissant une couverture suffisante a été conclue;
+- c. un document attestant que les conditions de sécurité sont respectées.
 
-offre des marchandises ou des services ou en prend commande lors
-d’expositions ou de foires;
+<sup>3</sup> Le Conseil fédéral fixe les modalités, notamment les exigences techniques et les délais à respecter en matière de sécurité.
 
-c.
+###### Art. 6 Conditions d’octroi de l’autorisation aux ressortissants étrangers qui ont leur domicile ou leur siège à l’étranger ou qui y séjournent
 
-exerce une activité pour laquelle elle-même ou la personne pour laquelle elle
-travaille a déjà obtenu une autorisation officielle.
+<sup>1</sup> Les ressortissants étrangers qui ont leur domicile ou leur siège à l’étranger ou qui y séjournent ont droit à une autorisation pour autant qu’ils remplissent les conditions énoncées dans la présente loi, sous réserve des accords internationaux.
 
-2 Le Conseil fédéral peut dispenser de l’autorisation les personnes qui pratiquent le
+<sup>2</sup> Les dispositions de la législation sur les étrangers sont réservées.
 
-déballage temporaire en plein air proposant des marchandises telles que des journaux ou des produits agricoles issus de leur exploitation.
-Art. 4
+###### Art. 7 Octroi de l’autorisation
 
-Conditions d’octroi de l’autorisation de pratiquer
-le commerce itinérant
+<sup>1</sup> L’autorité cantonale compétente délivre l’autorisation si les conditions énoncées aux art. 4 ou 5 sont remplies. L’autorisation est accordée sous la forme d’une carte de légitimation, hormis aux forains et aux exploitants de cirque.
 
-1 Toute personne a droit à une autorisation, à moins qu’elle n’ait fait l’objet, dans les
+<sup>2</sup> L’autorité cantonale demande un préavis à l’autorité fédérale désignée par le Conseil fédéral si elle envisage de refuser l’autorisation en vertu de l’art. 4, al. 1. L’autorité fédérale est habilitée à prendre connaissance du dossier judiciaire du requérant.
 
-deux années précédant le dépôt de la demande, d’une condamnation pénale en raison
-d’un crime ou d’un délit pour lesquels l’exercice du commerce itinérant présente un
-risque de récidive. Si elle a subi une peine privative de liberté, le délai court à partir
-du jour de sa libération.
-2 La demande d’autorisation doit être accompagnée des documents suivants:
+###### Art. 8 Remise des cartes de légitimation par les entreprises et les associations économiques
 
-2
+<sup>1</sup> L’autorité cantonale compétente habilite une entreprise à remettre la carte de légitimation à ses employés lorsque cette entreprise garantit qu’ils remplissent les conditions énoncées dans la présente loi. Elle habilite, aux mêmes conditions, une association économique à remettre une carte de légitimation à ses membres. Si un de ces membres n’exerce pas une activité commerciale à titre individuel, l’association économique remet elle-même la carte de légitimation aux personnes qui travaillent pour ce membre.
 
-a.
+<sup>2</sup> L’entreprise ou l’association économique communique à l’autorité cantonale compétente l’identité de l’employé, du membre ou de la personne travaillant pour ce membre qui reçoit une carte de légitimation. Elle joint une copie de l’extrait du casier judiciaire de la personne pratiquant le commerce itinérant. L’autorité cantonale compétente effectue des contrôles par sondage afin de vérifier si les entreprises et les associations économiques habilitées respectent les conditions fixées par la loi.
 
-un extrait du registre du commerce de l’entreprise pour laquelle le requérant
-travaille ou une pièce d’identité si le requérant lui-même ou l’entreprise pour
-laquelle il travaille n’est pas soumis à l’obligation de s’inscrire au registre du
-commerce;
+<sup>3</sup> Si l’entreprise ou l’association économique envisage de refuser l’autorisation en vertu de l’art. 4, al. 1, elle transmet la demande d’autorisation à l’autorité cantonale compétente. Celle-ci demande un préavis au sens de l’art. 7, al. 2, et statue.
 
-b.
+###### Art. 9 Validité de l’autorisation
 
-un extrait du casier judiciaire délivré par le service fédéral compétent pour le
-requérant établi en Suisse, ou un acte équivalent, une attestation ou une légalisation officielle pour celui qui est établi à l’étranger;
+<sup>1</sup> Les titulaires de l’autorisation délivrée par l’autorité cantonale compétente peuvent pratiquer le commerce itinérant sur l’ensemble du territoire national. Cette règle s’applique également aux titulaires d’une carte de légitimation remise par une entreprise ou une association économique habilitée.
 
-c.
+<sup>2</sup> L’autorisation ne limite pas la compétence des cantons de contrôler la sécurité des installations des forains et des exploitants de cirque lors du montage ou de l’exploitation.
 
-une attestation de domicile;
+<sup>3</sup> L’autorisation est personnelle et non transmissible. Elle est valable cinq ans. L’autorisation accordée aux forains et aux exploitants de cirque est valable une année. Les renouvellements s’effectuent dans le cadre d’une procédure simplifiée.
 
-Commerce itinérant - LF
+<sup>4</sup> Une autorisation d’une durée de validité plus courte peut être octroyée aux ressortissants étrangers qui ont leur domicile ou leur siège à l’étranger ou qui y séjournent.
 
-943.1
+<sup>5</sup> Le Conseil fédéral édicte les dispositions relatives à l’octroi et au renouvellement de l’autorisation ainsi qu’à la remise de la carte de légitimation.
 
-d.6 l’accord écrit du représentant légal si le requérant est mineur ou sous curatelle de portée générale.
-3 La limite d’âge pour l’exercice du commerce itinérant est déterminée conformé-
+###### Art. 10 Retrait de l’autorisation
 
-ment aux art. 29 ss de la loi du 20 mars 1998 sur le travail7.
-4 Le Conseil fédéral fixe les modalités.
+<sup>1</sup>
 
-Art. 5
+L’autorité cantonale compétente retire l’autorisation:
 
-Conditions d’octroi de l’autorisation aux forains et
-aux exploitants de cirque
+- a. lorsque les conditions exigées pour l’obtenir cessent d’être remplies;
+- b. lorsqu’il n’est plus garanti que le commerce itinérant est pratiqué conformément aux règles en vigueur.
 
-1 Les forains et les exploitants de cirque obtiennent une autorisation:
+<sup>2</sup> L’autorité cantonale compétente peut demander un préavis à l’autorité fédérale prévue à l’art. 7, al. 2, qui s’applique par analogie.
 
-a.
+<sup>3</sup> Les cartes de légitimation remises par les entreprises et les associations économiques sont retirées par celles-ci.
 
-s’ils peuvent attester qu’une assurance responsabilité civile garantissant une
-couverture suffisante a été conclue;
+<sup>4</sup> L’habilitation à remettre la carte de légitimation est retirée à l’entreprise ou à l’association économique qui n’est plus à même de garantir le respect des conditions fixées par la loi.
 
-b.
+###### Art. 11 Marchandises et services exclus du commerce itinérant
 
-si la sécurité des installations exploitées est garantie.
+<sup>1</sup> La vente itinérante de boissons alcooliques est interdite. Sont toutefois autorisées la prise de commande de boissons fermentées ainsi que la prise de commande et la vente de boissons fermentées dans les marchés (art. 3, al. 1, let. a). La loi fédérale du 21 juin 1932 sur l’alcool[^10] est réservée.
 
-2 La demande d’autorisation doit être accompagnée des documents suivants:
+<sup>2</sup> Le Conseil fédéral peut, pour des motifs de police, restreindre l’offre d’autres marchandises ou services ou les exclure du commerce itinérant.
 
-a.
+<sup>3</sup> Sont réservées les dispositions du droit fédéral qui excluent du commerce itinérant certaines marchandises ou certains services ou qui les soumettent à des restrictions ou à une autorisation spéciale.
 
-un extrait du registre du commerce de l’entreprise pour laquelle le requérant
-travaille ou une pièce d’identité si le requérant lui-même ou l’entreprise pour
-laquelle il travaille n’est pas soumis à l’obligation de s’inscrire au registre du
-commerce;
+# Section 3 Emoluments
 
-b.
+###### Art. 12
 
-un document attestant qu’une assurance responsabilité civile garantissant
-une couverture suffisante a été conclue;
+<sup>1</sup> Les cantons perçoivent un émolument pour l’octroi, le renouvellement et le retrait de l’autorisation.
 
-c.
+<sup>2</sup> Le Conseil fédéral fixe le montant de l’émolument.
 
-un document attestant que les conditions de sécurité sont respectées.
+# Section 4 Protection des données
 
-3 Le Conseil fédéral fixe les modalités, notamment les exigences techniques et les
+###### Art. 13
 
-délais à respecter en matière de sécurité.
-Art. 6
+<sup>1</sup> L’autorité cantonale compétente traite les données personnelles nécessaires à l’octroi, au renouvellement et au retrait des autorisations. Elle est seule autorisée à accéder à ces données; le droit d’accès de l’autorité fédérale compétente en tant qu’autorité de surveillance est réservé.
 
-Conditions d’octroi de l’autorisation aux ressortissants étrangers
-qui ont leur domicile ou leur siège à l’étranger ou qui y séjournent
+<sup>2</sup> L’al. 1, 1<sup>re</sup> phrase, est applicable par analogie aux associations économiques et aux entreprises.
 
-1 Les ressortissants étrangers qui ont leur domicile ou leur siège à l’étranger ou qui y
+<sup>3</sup> L’autorité cantonale compétente peut communiquer à des tiers qui justifient d’un intérêt légitime le fait qu’une personne pratiquant le commerce itinérant est titulaire ou non d’une autorisation.
 
-séjournent ont droit à une autorisation pour autant qu’ils remplissent les conditions
-énoncées dans la présente loi, sous réserve des accords internationaux.
-2 Les dispositions de la législation sur les étrangers sont réservées.
+<sup>4</sup> L’autorité fédérale compétente traite les données personnelles nécessaires à l’accomplissement de ses tâches, en particulier la demande d’autorisation, l’extrait du casier judiciaire ainsi que les éventuels actes judiciaires du requérant.
 
-Art. 7
+<sup>5</sup> Le Conseil fédéral règle l’exploitation du système d’information, les catégories de données à saisir, la durée de la conservation et la sécurité des données.
 
-Octroi de l’autorisation
+# Section 5 Dispositions pénales
 
-1 L’autorité cantonale compétente délivre l’autorisation si les conditions énoncées
+###### Art. 14 Contraventions
 
-aux art. 4 ou 5 sont remplies. L’autorisation est accordée sous la forme d’une carte
-de légitimation, hormis aux forains et aux exploitants de cirque.
+<sup>1</sup>
 
-6
+Est passible d’une amende de 20 000 francs au plus, quiconque, intentionnellement:[^11]
 
-7
+- a. donne des indications incomplètes, inexactes ou fallacieuses pour obtenir une autorisation;
+- b. pratique le commerce itinérant sans autorisation;
+- c. délivre une carte de légitimation sans y être habilité;
+- d. remet une carte de légitimation à ses employés, à ses membres ou aux personnes travaillant pour ces membres sans qu’ils remplissent les conditions légales;
+- e. offre des marchandises ou des services en violation de l’interdiction ou des restrictions fixées à l’art. 11, al. 1 et 2;
+- f. ne porte pas d’autorisation sur soi dans l’exercice de son activité.
 
-Nouvelle teneur selon le ch. 35 de l’annexe à la LF du 19 déc. 2008 (Protection de
-l’adulte, droit des personnes et droit de la filiation), en vigueur depuis le 1er janv. 2013
-(RO 2011 725; FF 2006 6635).
-RS 822.11
+<sup>2</sup> Quiconque agit par négligence est passible d’une amende de 5000 francs au plus.
 
-3
+###### Art. 15 Infractions commises dans une entreprise
 
-943.1
+Les art. 6 et 7 de la loi fédérale du 22 mars 1974 sur le droit pénal administratif[^12] s’appliquent aux infractions commises dans une entreprise par un mandataire ou une personne occupant une fonction analogue.
 
-Exercice du commerce
-
-2 L’autorité cantonale demande un préavis à l’autorité fédérale désignée par le Con-
-
-seil fédéral si elle envisage de refuser l’autorisation en vertu de l’art. 4, al. 1.
-L’autorité fédérale est habilitée à prendre connaissance du dossier judiciaire du
-requérant.
-Art. 8
-
-Remise des cartes de légitimation par les entreprises et
-les associations économiques
-
-1 L’autorité cantonale compétente habilite une entreprise à remettre la carte de légi-
-
-timation à ses employés lorsque cette entreprise garantit qu’ils remplissent les conditions énoncées dans la présente loi. Elle habilite, aux mêmes conditions, une association économique à remettre une carte de légitimation à ses membres. Si un de ces
-membres n’exerce pas une activité commerciale à titre individuel, l’association économique remet elle-même la carte de légitimation aux personnes qui travaillent pour
-ce membre.
-2 L’entreprise ou l’association économique communique à l’autorité cantonale com-
-
-pétente l’identité de l’employé, du membre ou de la personne travaillant pour ce
-membre qui reçoit une carte de légitimation. Elle joint une copie de l’extrait du
-casier judiciaire de la personne pratiquant le commerce itinérant. L’autorité cantonale compétente effectue des contrôles par sondage afin de vérifier si les entreprises et
-les associations économiques habilitées respectent les conditions fixées par la loi.
-3 Si l’entreprise ou l’association économique envisage de refuser l’autorisation en
-
-vertu de l’art. 4, al. 1, elle transmet la demande d’autorisation à l’autorité cantonale
-compétente. Celle-ci demande un préavis au sens de l’art. 7, al. 2, et statue.
-Art. 9
-
-Validité de l’autorisation
-
-1 Les titulaires de l’autorisation délivrée par l’autorité cantonale compétente peuvent
-
-pratiquer le commerce itinérant sur l’ensemble du territoire national. Cette règle
-s’applique également aux titulaires d’une carte de légitimation remise par une entreprise ou une association économique habilitée.
-2 L’autorisation ne limite pas la compétence des cantons de contrôler la sécurité des
-installations des forains et des exploitants de cirque lors du montage ou de l’exploitation.
-3 L’autorisation
-
-est personnelle et non transmissible. Elle est valable cinq ans.
-L’autorisation accordée aux forains et aux exploitants de cirque est valable une
-année. Les renouvellements s’effectuent dans le cadre d’une procédure simplifiée.
-
-4 Une autorisation d’une durée de validité plus courte peut être octroyée aux ressor-
-
-tissants étrangers qui ont leur domicile ou leur siège à l’étranger ou qui y séjournent.
-5 Le Conseil fédéral édicte les dispositions relatives à l’octroi et au renouvellement
-
-de l’autorisation ainsi qu’à la remise de la carte de légitimation.
-
-4
-
-Commerce itinérant - LF
-
-Art. 10
-
-943.1
-
-Retrait de l’autorisation
-
-1 L’autorité cantonale compétente retire l’autorisation:
-
-a.
-
-lorsque les conditions exigées pour l’obtenir cessent d’être remplies;
-
-b.
-
-lorsqu’il n’est plus garanti que le commerce itinérant est pratiqué conformément aux règles en vigueur.
-
-2 L’autorité cantonale compétente peut demander un préavis à l’autorité fédérale
-
-prévue à l’art. 7, al. 2, qui s’applique par analogie.
-3 Les cartes de légitimation remises par les entreprises et les associations économi-
-
-ques sont retirées par celles-ci.
-4 L’habilitation à remettre la carte de légitimation est retirée à l’entreprise ou à
-
-l’association économique qui n’est plus à même de garantir le respect des conditions
-fixées par la loi.
-Art. 11
-
-Marchandises et services exclus du commerce itinérant
-
-1 La vente itinérante de boissons alcooliques est interdite. Sont toutefois autorisées
-
-la prise de commande de boissons fermentées ainsi que la prise de commande et la
-vente de boissons fermentées dans les marchés (art. 3, al. 1, let. a). La loi fédérale du
-21 juin 1932 sur l’alcool8 est réservée.
-2 Le Conseil fédéral peut, pour des motifs de police, restreindre l’offre d’autres mar-
-
-chandises ou services ou les exclure du commerce itinérant.
-3 Sont réservées les dispositions du droit fédéral qui excluent du commerce itinérant
-
-certaines marchandises ou certains services ou qui les soumettent à des restrictions
-ou à une autorisation spéciale.
-
-Section 3
-
-Emoluments
-
-Art. 12
-1 Les cantons perçoivent un émolument pour l’octroi, le renouvellement et le retrait
-
-de l’autorisation.
-2 Le Conseil fédéral fixe le montant de l’émolument.
-
-Section 4
-
-Protection des données
-
-Art. 13
-1 L’autorité
-
-cantonale compétente traite les données personnelles nécessaires à
-l’octroi, au renouvellement et au retrait des autorisations. Elle est seule autorisée à
-
-8
-
-RS 680
-
-5
-
-943.1
-
-Exercice du commerce
-
-accéder à ces données; le droit d’accès de l’autorité fédérale compétente en tant
-qu’autorité de surveillance est réservé.
-2 L’al. 1, 1re phrase, est applicable par analogie aux associations économiques et aux
-entreprises.
-3 L’autorité cantonale compétente peut communiquer à des tiers qui justifient d’un
-
-intérêt légitime le fait qu’une personne pratiquant le commerce itinérant est titulaire
-ou non d’une autorisation.
-4 L’autorité
-
-fédérale compétente traite les données personnelles nécessaires à
-l’accomplissement de ses tâches, en particulier la demande d’autorisation, l’extrait
-du casier judiciaire ainsi que les éventuels actes judiciaires du requérant.
-
-5 Le Conseil fédéral règle l’exploitation du système d’information, les catégories de
-données à saisir, la durée de la conservation et la sécurité des données.
-
-Section 5
-
-Dispositions pénales
-
-Art. 14
-
-Contraventions
-
-1 Est passible d’une amende de 20 000 francs au plus, quiconque, intentionnelle-
-
-ment:9
-a.
-
-donne des indications incomplètes, inexactes ou fallacieuses pour obtenir
-une autorisation;
-
-b.
-
-pratique le commerce itinérant sans autorisation;
-
-c.
-
-délivre une carte de légitimation sans y être habilité;
-
-d.
-
-remet une carte de légitimation à ses employés, à ses membres ou aux personnes travaillant pour ces membres sans qu’ils remplissent les conditions
-légales;
-
-e.
-
-offre des marchandises ou des services en violation de l’interdiction ou des
-restrictions fixées à l’art. 11, al. 1 et 2;
-
-f.
-
-ne porte pas d’autorisation sur soi dans l’exercice de son activité.
-
-2 Quiconque agit par négligence est passible d’une amende de 5000 francs au plus.
-
-Art. 15
-
-Infractions commises dans une entreprise
-
-Les art. 6 et 7 de la loi fédérale du 22 mars 1974 sur le droit pénal administratif10
-s’appliquent aux infractions commises dans une entreprise par un mandataire ou une
-personne occupant une fonction analogue.
-
-9
-10
-
-6
-
-Nouvelle teneur selon l'art. 333 du code pénal (RS 311.0), dans la teneur de la LF du
-13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459; FF 1999 1787).
-RS 313.0
-
-Commerce itinérant - LF
-
-Art. 16
-
-943.1
-
-Poursuite pénale
+###### Art. 16 Poursuite pénale
 
 La poursuite pénale incombe aux cantons.
 
-Section 6
+# Section 6 Dispositions finales
 
-Dispositions finales
+###### Art. 17 Exécution
 
-Art. 17
+<sup>1</sup> Les cantons sont chargés de l’exécution de la présente loi à moins que celle-ci confère cette compétence à la Confédération.
 
-Exécution
+<sup>2</sup> Le Conseil fédéral surveille l’exécution de la loi par les cantons.
 
-1 Les cantons sont chargés de l’exécution de la présente loi à moins que celle-ci
+###### Art. 18 Carte internationale de légitimation pour les voyageurs de commerce en gros
 
-confère cette compétence à la Confédération.
-2 Le Conseil fédéral surveille l’exécution de la loi par les cantons.
+Le Conseil fédéral règle la remise de la carte internationale de légitimation pour les voyageurs de commerce en gros au sens de la Convention internationale du 3 novembre 1923 pour la simplification des formalités douanières[^13].
 
-Art. 18
-
-Carte internationale de légitimation pour les voyageurs de commerce
-en gros
-
-Le Conseil fédéral règle la remise de la carte internationale de légitimation pour les
-voyageurs de commerce en gros au sens de la Convention internationale du
-3 novembre 1923 pour la simplification des formalités douanières11.
-Art. 19
-
-Dispositions édictées par le Conseil fédéral
+###### Art. 19 Dispositions édictées par le Conseil fédéral
 
 Le Conseil fédéral édicte les dispositions d’exécution.
-Art. 20
 
-Abrogation du droit en vigueur
+###### Art. 20 Abrogation du droit en vigueur
 
-La loi fédérale du 4 octobre 1930 sur les voyageurs de commerce12 est abrogée.
-Art. 21
+La loi fédérale du 4 octobre 1930 sur les voyageurs de commerce[^14] est abrogée.
 
-Dispositions transitoires
+###### Art. 21 Dispositions transitoires
 
-1 Les cartes de légitimation délivrées en vertu de la loi fédérale du 4 octobre 1930
+<sup>1</sup> Les cartes de légitimation délivrées en vertu de la loi fédérale du 4 octobre 1930 sur les voyageurs de commerce[^15] ainsi que les autorisations octroyées en vertu du droit cantonal sur la police du commerce restent valables jusqu’à leur expiration.
 
-sur les voyageurs de commerce13 ainsi que les autorisations octroyées en vertu du
-droit cantonal sur la police du commerce restent valables jusqu’à leur expiration.
-2 Le Conseil fédéral fixe, en ce qui concerne les conditions de sécurité visées à
-l’art. 5, al. 1, let. b, les exigences techniques que les installations en exploitation à
-l’entrée en vigueur de la présente loi doivent respecter et les délais dans lesquels
-elles doivent les respecter.
+<sup>2</sup> Le Conseil fédéral fixe, en ce qui concerne les conditions de sécurité visées à l’art. 5, al. 1, let. b, les exigences techniques que les installations en exploitation à l’entrée en vigueur de la présente loi doivent respecter et les délais dans lesquels elles doivent les respecter.
 
-11
-12
-13
+###### Art. 22 Référendum et entrée en vigueur
 
-RS 0.631.121.1
-[RS 10 214; RO 2000 2355 annexe ch. 26]
-[RS 10 214; RO 2000 2355 annexe ch. 26]
+<sup>1</sup> La présente loi est sujette au référendum.
 
-7
+<sup>2</sup> Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-943.1
-Art. 22
+Date de l’entrée en vigueur: 1<sup>er</sup> janvier 2003[^16]
 
-Exercice du commerce
-
-Référendum et entrée en vigueur
-
-1 La présente loi est sujette au référendum.
-2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
-
-Date de l’entrée en vigueur: 1er janvier 200314
-
-14
-
-8
-
-ACF du 4 sept. 2002
+[^1]: RS 101
+[^2]: RS 101 disp. fin.
+[^3]: FF 2000 3849
+[^4]: RS 210
+[^5]: Phrase introduite par le ch. 35 de l’annexe à la LF du 19 déc. 2008 (Protection de l’adulte, droit des personnes et droit de la filiation), en vigueur depuis le 1er janv. 2013 (RO 2011 725; FF 2006 6635).
+[^6]: Nouvelle teneur selon le ch. 35 de l’annexe à la LF du 19 déc. 2008 (Protection de l’adulte, droit des personnes et droit de la filiation), en vigueur depuis le 1er janv. 2013 (RO 2011 725; FF 2006 6635).
+[^7]: Introduite par le ch. 3 de l’annexe à la LF du 16 déc. 2016 (Gestion de l’immigration et amélioration de la mise en œuvre des accords sur la libre circulation des personnes), en vigueur depuis le 1er juil. 2017 (RO 2018 733; FF 2016 2835).
+[^8]: RS 822.11
+[^9]: Introduit par le ch. 3 de l’annexe à la LF du 16 déc. 2016 (Gestion de l’immigration et amélioration de la mise en œuvre des accords sur la libre circulation des personnes), en vigueur depuis le 1er juil. 2017 (RO 2018 733; FF 2016 2835).
+[^10]: RS 680
+[^11]: Nouvelle teneur selon l’art. 333 du code pénal (RS 311.0), dans la teneur de la LF du 13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459; FF 1999 1787).
+[^12]: RS 313.0
+[^13]: RS 0.631.121.1
+[^14]: [RS 10 214; RO 2000 2355 annexe ch. 26]
+[^15]: [RS 10 214; RO 2000 2355 annexe ch. 26]
+[^16]: ACF du 4 sept. 2002
