@@ -1,124 +1,118 @@
 ---
 jurisdiction: "VD"
 number: "173.63.1"
-title: "RÈGLEMENT sur l'égalité entre les femmes et les hommes dans l'administration cantonale vaudoise"
+title: "RÈGLEMENT d'application de la loi du 24 juin 1996 d'application dans le Canton de Vaud de la loi fédérale du 24 mars 1995 sur l'égalité entre femmes et hommes"
 lang: "fr"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/98355/fr"
+version: "2018-07-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/d59a3b18-c91f-48bb-99e0-8950d5b9b7dc/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19273"
-format: "pdf"
+format: "portal-html"
 ---
 
-Adopté le 23.12.2004, entrée en vigueur le 01.01.2005 - Etat au 01.01.2005 (en vigueur)
-
 RÈGLEMENT
-173.63.1
-sur l'égalité entre les femmes et les hommes dans l'administration cantonale vaudoise
-(Régal)
-du 23 décembre 2004
+
+d'application de la loi du 24 juin 1996 d'application dans le Canton de Vaud de la loi fédérale du 24 mars 1995 sur l'égalité entre femmes et hommes
+
+(RLVLEg)
+
+du 20 juin 2018
 
 LE CONSEIL D'ÉTAT DU CANTON DE VAUD
 
-vu l'article 8, alinéas 2 et 3 de la Constitution fédérale du 18 avril 1999 A
-vu l'article 10, alinéas 2 à 4 de la Constitution vaudoise du 14 avril 2003 B
-vu l'article 3, alinéa 3 de la loi fédérale sur l'égalité entre femmes et hommes du 24 mars 1995 C
-vu l'article 4, alinéa 2 de la loi du 24 juin 1996 d'application dans le Canton de Vaud de la loi fédérale du 24 mars 1995 sur
-l'égalité entre femmes et hommes D
-vu l'article 5, alinéa 3 de la loi du 12 novembre 2001 sur le personnel de l'Etat de Vaud E
-vu le préavis du Département de l'économie
+vu l'article 8, alinéas 2 et 3 de la Constitution fédérale du 18 avril 1999
+
+vu l'article 10, alinéas 2 à 4 de la Constitution vaudoise du 14 avril 2003
+
+vu l'article 3 de la loi fédérale du 24 mars 1995 sur l'égalité entre femmes et hommes[^1]
+
+vu la loi du 24 juin 1996 d'application dans le Canton de Vaud de la loi fédérale du 24 mars 1995 sur l'égalité entre femmes et hommes[^2]
+
+vu l'article 5, alinéas 3 et 4 de la loi du 12 novembre 2001 sur le personnel de l'Etat de Vaud[^3]
+
+vu le préavis du Département du territoire et de l'environnement
+
 arrête
 
-Art. 1
-1
+# Chapitre I Dispositions générales
 
-Le Conseil d'Etat mène une politique active de promotion de l'égalité entre femmes et hommes.
+###### Art. 1 Promotion de l'égalité entre femmes et hommes
 
-2
+<sup>1</sup> Le Conseil d'Etat mène une politique active de promotion de l'égalité entre femmes et hommes.
 
-Il adopte des mesures visant à concrétiser dans les faits le principe de l'égalité des chances entre femmes et hommes au
-sein de l'administration cantonale vaudoise.
-Art. 2
-1
+<sup>2</sup> Il adopte des mesures visant à concrétiser dans les faits le principe de l'égalité entre femmes et hommes, notamment au sein de l'administration cantonale vaudoise.
 
-Le Conseil d'Etat veille à :
-a. garantir l'existence de conditions de travail non discriminatoires;
-b. encourager une représentation équitable des deux sexes à tous les niveaux hiérarchiques et favoriser l'accession
-des femmes aux postes d'encadrement;
-c. favoriser la conciliation entre l'activité professionnelle et les responsabilités familiales.
+<sup>3</sup> Il fait respecter, dans le cadre des marchés publics et des subventions accordées par l'Etat, l'égalité salariale entre femmes et hommes en introduisant des mécanismes de contrôle.
 
-Art. 3
-1
+###### Art. 2 Exemplarité de l'Etat
 
-Le Conseil d'Etat charge le Bureau de l'égalité entre les femmes et les hommes :
-a.
-b.
-c.
-d.
-e.
-f.
+<sup>1</sup> Le Conseil d'Etat veille notamment, au sein de l'administration cantonale vaudoise, à :
 
-de proposer les mesures propres à garantir l'égalité des chances entre femmes et hommes dans l'administration
-cantonale vaudoise ;
-d'assurer, en collaboration avec les services concernés, leur mise en oeuvre et leur suivi ;
-de récolter et d'analyser, en collaboration avec le Service de recherche et d'information statistiques (SCRIS) A
-les données disponibles relatives à l'égalité dans l'administration cantonale vaudoise ;
-d'organiser, avec les instances spécialisées, la formation et le perfectionnement sur les questions relatives à
-l'égalité ;
-de gérer un réseau de places d'accueil pour la petite enfance destinées aux enfants des collaborateurs et
-collaboratrices de l'administration cantonale vaudoise ;
-d'examiner les questions et les requêtes des collaborateurs et des collaboratrices relatives à l'égalité entre les
-femmes et les hommes et, au besoin, d'émettre un préavis qu'il peut transmettre à l'autorité d'engagement.
+- a. garantir l'existence de conditions de travail non discriminatoires, notamment en contrôlant ou faisant contrôler régulièrement l'égalité salariale entre femmes et hommes ;
+- b. encourager une représentation équitable des deux sexes à tous les niveaux hiérarchiques et favoriser l'accession des femmes aux postes d'encadrement ;
+- c. favoriser la conciliation entre l'activité professionnelle et les responsabilités familiales.
 
-Art. 4
-1
+###### Art. 3 Bureau de l'égalité entre les femmes et les hommes (BEFH)
 
-Pour assurer la mise en oeuvre, le suivi et l'évaluation des mesures propres à garantir l'égalité des chances entre les
-femmes et les hommes dans l'administration cantonale vaudoise, le Bureau de l'égalité peut s'appuyer sur un groupe de
-travail interdépartemental.
-Art. 5
-1
+<sup>1</sup> Le Conseil d'Etat charge le BEFH :
 
-Le Département de l'économie est chargé de l'exécution du présent règlement qui entre en vigueur le 1er janvier 2005.
+- a. de proposer les mesures propres à garantir l'égalité entre femmes et hommes dans l'administration cantonale vaudoise ;
+- b. d'assurer, en collaboration avec les services concernés, leur mise en oeuvre et leur suivi ;
+- c. de récolter et d'analyser, en collaboration avec Statistique Vaud et le Service du personnel de l'Etat de Vaud les données cantonales disponibles relatives à l'égalité dans le canton et l'administration cantonale vaudoise ;
+- d. d'organiser, avec les instances spécialisées, la formation et le perfectionnement sur les questions relatives à l'égalité ;
+- e. d'examiner les questions et les requêtes des collaborateurs et des collaboratrices relatives à l'égalité entre les femmes et les hommes et, au besoin, d'émettre un préavis qu'il peut transmettre à l'autorité d'engagement.
 
-Tableau des modifications ( Régal )
+###### Art. 4 Groupe de travail interdépartemental
 
-173.63.1
+<sup>1</sup> Pour assurer la mise en œuvre, le suivi et l'évaluation des mesures propres à garantir l'égalité entre les femmes et les hommes dans l'administration cantonale vaudoise, le BEFH peut s'appuyer sur un groupe de travail interdépartemental.
 
-en vigueur
-Etat au 01.01.2005
+# Chapitre II Commission de contrôle des marchés publics et des subventions
 
-Règlement sur l'égalité entre les femmes et les hommes dans
-l'administration cantonale vaudoise (Régal)
-du 23.12.2004
+###### Art. 5 Nomination et composition
 
-(RA/FAO 2004 1049)
+<sup>1</sup> Dans les trois mois suivant le début de chaque législature, et pour la durée de celle-ci, le Conseil d'Etat nomme les membres de la commission de contrôle des marchés publics et des subventions (CoMPS) et leurs suppléants.
 
-ev le 01.01.2005
+<sup>2</sup> La CoMPS comprend cinq membres représentant :
 
-(RA/FAO 2004 1049)
+- a. le BEFH ;
+- b. le Centre de compétencessur les marchés publics (CCMP-VD) ;
+- c. le département en charge des finances ;
+- d. les associations syndicales ;
+- e. les associations patronales.
 
-173.63.1
+<sup>3</sup> Au moins deux femmes et deux hommes doivent être nommés parmi les membres, respectivement parmi les personnes assurant la suppléance.
 
-Tableau des commentaires (Régal)
+<sup>4</sup> Les membres et leurs suppléants peuvent être reconduits.
 
-en vigueur
+###### Art. 6 Fonctionnement
 
-lien vers acte en vigueur
+<sup>1</sup> La présidence de la CoMPS revient au membre représentant le BEFH. Elle gère la communication, définit les sujets à traiter ainsi que l'ordre du jour des séances. Le secrétariat de la CoMPS est assuré par le BEFH.
 
-Règlement sur l'égalité entre les femmes et les hommes dans l'administration
-cantonale vaudoise (Régal)
-du 23.12.2004
-Préambule
-Comm. A : Constitution fédérale de la Confédération suisse du 18.04.1999 (RS 101)
-Comm. B : Constitution du Canton de Vaud du 14.04.2003 (RSV 101.01)
-Comm. C : Loi fédérale du 24.03.1995 sur l’égalité entre femmes et hommes (RS 151.1)
-Comm. D : Loi du 24.06.1996 d'application dans le Canton de Vaud de la loi fédérale du 24.03.1995 sur
-l'égalité entre femmes et hommes (RSV 173.63)
-Comm. E : Loi du 12.11.2001 sur le personnel de l'Etat de Vaud (RSV 172.31)
+<sup>2</sup> La CoMPS se réunit aussi souvent que nécessaire mais au moins deux fois par an sur convocation de la présidence.
 
-Art. 3
+<sup>3</sup> Elle décide à la majorité simple. En cas d'égalité des voix, la présidence tranche.
 
-lien vers article
+<sup>4</sup> Ses membres sont indemnisés selon les règles applicables aux commissions cantonales.
 
-Comm. A : Actuellement Statistique Vaud, entité stratégique rattachée au Département des ﬁnances et
-des relations extérieures
+###### Art. 7 Financement
+
+<sup>1</sup> L'Etat alloue à la CoMPS les ressources permettant de mener à bien ses missions, notamment de faire réaliser les contrôles et d'en assurer le suivi.
+
+###### Art. 8 Secret de fonction
+
+<sup>1</sup> Les membres et autres personnes assistant aux séances de la CoMPS sont soumis au secret de fonction.
+
+# Chapitre III Dispositions finales
+
+###### Art. 9 Abrogation
+
+<sup>1</sup> Le règlement du 23 décembre 2004 sur l'égalité entre les femmes et les hommes dans l'administration cantonale vaudoise est abrogé.
+
+###### Art. 10
+
+<sup>1</sup> Le Département du territoire et de l'environnement est chargé de l'exécution du présent règlement qui entre en vigueur le 1er juillet 2018.
+
+[^1]: Loi fédérale du 24.03.1995 sur l’égalité entre femmes et hommes (RS 151.1)
+[^2]: Loi du 24.06.1996 d'application dans le Canton de Vaud de la loi fédérale du 24.03.1995 sur l'égalité entre femmes et hommes (BLV 173.63)
+[^3]: Loi du 12.11.2001 sur le personnel de l'Etat de Vaud (BLV 172.31)
+[^4]: Constitution fédérale de la Confédération suisse du 18.04.1999, RS 101
+[^5]: Constitution du Canton de Vaud du 14.04.2003 (BLV 101.01)
