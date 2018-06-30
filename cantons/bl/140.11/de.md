@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "140.11"
 title: "Verordnung zum Regierungs- und Verwaltungsorganisationsgesetz Basel-Landschaft"
 lang: "de"
-version: "2018-01-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/140.11/versions/2085/show_as_json"
+version: "2018-07-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/140.11/versions/2259/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3700"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>zum Regierungs- und Verwaltungsorganisationsgesetz Basel-Landschaf
 
 (Regierungs- und Verwaltungsorganisationsverordnung Basel-Landschaft, RVOV BL)
 
-Vom 19.12.2017 (Stand 01.01.2018)
+Vom 19.12.2017 (Stand 01.07.2018)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
@@ -103,11 +103,11 @@ beschliesst:
 <sup>1</sup> Die Bildungs-, Kultur- und Sportdirektion umfasst folgende Dienststellen:
 
 - a. Generalsekretariat;
-- b. Amt für Berufsbildung und Berufsberatung;
+- b. \* …
 - c. Amt für Kind, Jugend und Behindertenangebote;
 - d. Amt für Kultur;
 - e. Amt für Volksschulen;
-- f. Dienststelle Gymnasien;
+- f. \* Dienststelle Berufsbildung, Mittelschulen und Hochschulen;
 - g. Fachstelle Erwachsenenbildung;
 - h. Schulpsychologischer Dienst;
 - i. Schul- und Büromaterialverwaltung und Verlag des Kantons Basel-Landschaft;
@@ -153,14 +153,14 @@ beschliesst:
 
 <sup>1</sup> Die Volkswirtschafts- und Gesundheitsdirektion umfasst folgende Dienststellen:
 
-- a. Generalsekretariat;
-- b. Amt für Geoinformation;
-- c. Amt für Gesundheit;
-- d. Amt für Industrie, Gewerbe und Arbeit;
-- e. Amt für Lebensmittelsicherheit und Veterinärwesen;
-- f. Amt für Wald beider Basel;
-- g. Landwirtschaftliches Zentrum Ebenrain;
-- h. Standortförderung Baselland.
+- a. \* Generalsekretariat (GS);
+- b. \* Standortförderung Baselland (StaFö Baselland);
+- c. \* Amt für Industrie, Gewerbe und Arbeit (KIGA Baselland);
+- d. \* Amt für Geoinformation (AGI);
+- e. \* Amt für Wald beider Basel (AfW beider Basel);
+- f. \* Ebenrain-Zentrum für Landwirtschaft, Natur und Ernährung (Ebenrain);
+- g. \* Amt für Lebensmittelsicherheit und Veterinärwesen (ALV);
+- h. \* Amt für Gesundheit (AfG).
 
 GS 2017.086
 
@@ -169,12 +169,32 @@ GS 2017.086
 | Beschlussdatum | Inkraft seit | Element | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | 19.12.2017 | 01.01.2018 | Erlass | Erstfassung | GS 2017.086 |
+| 10.04.2018 | 01.07.2018 | § 8 Abs. 1, Bst. b. | aufgehoben | GS 2018.026 |
+| 10.04.2018 | 01.07.2018 | § 8 Abs. 1, Bst. f. | geändert | GS 2018.026 |
+| 26.06.2018 | 01.07.2018 | § 11 Abs. 1, Bst. a. | geändert | GS 2018.048 |
+| 26.06.2018 | 01.07.2018 | § 11 Abs. 1, Bst. b. | geändert | GS 2018.048 |
+| 26.06.2018 | 01.07.2018 | § 11 Abs. 1, Bst. c. | geändert | GS 2018.048 |
+| 26.06.2018 | 01.07.2018 | § 11 Abs. 1, Bst. d. | geändert | GS 2018.048 |
+| 26.06.2018 | 01.07.2018 | § 11 Abs. 1, Bst. e. | geändert | GS 2018.048 |
+| 26.06.2018 | 01.07.2018 | § 11 Abs. 1, Bst. f. | geändert | GS 2018.048 |
+| 26.06.2018 | 01.07.2018 | § 11 Abs. 1, Bst. g. | geändert | GS 2018.048 |
+| 26.06.2018 | 01.07.2018 | § 11 Abs. 1, Bst. h. | geändert | GS 2018.048 |
 
 # Änderungstabelle - Nach Paragraf
 
 | Element | Beschlussdatum | Inkraft seit | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | Erlass | 19.12.2017 | 01.01.2018 | Erstfassung | GS 2017.086 |
+| § 8 Abs. 1, Bst. b. | 10.04.2018 | 01.07.2018 | aufgehoben | GS 2018.026 |
+| § 8 Abs. 1, Bst. f. | 10.04.2018 | 01.07.2018 | geändert | GS 2018.026 |
+| § 11 Abs. 1, Bst. a. | 26.06.2018 | 01.07.2018 | geändert | GS 2018.048 |
+| § 11 Abs. 1, Bst. b. | 26.06.2018 | 01.07.2018 | geändert | GS 2018.048 |
+| § 11 Abs. 1, Bst. c. | 26.06.2018 | 01.07.2018 | geändert | GS 2018.048 |
+| § 11 Abs. 1, Bst. d. | 26.06.2018 | 01.07.2018 | geändert | GS 2018.048 |
+| § 11 Abs. 1, Bst. e. | 26.06.2018 | 01.07.2018 | geändert | GS 2018.048 |
+| § 11 Abs. 1, Bst. f. | 26.06.2018 | 01.07.2018 | geändert | GS 2018.048 |
+| § 11 Abs. 1, Bst. g. | 26.06.2018 | 01.07.2018 | geändert | GS 2018.048 |
+| § 11 Abs. 1, Bst. h. | 26.06.2018 | 01.07.2018 | geändert | GS 2018.048 |
 
 [^1]: GS 2017.083, SGS 140
 [^2]: GS 29.276, SGS 100
