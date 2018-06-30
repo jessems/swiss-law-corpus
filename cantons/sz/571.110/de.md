@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "571.110"
 title: "Gesundheitsgesetz"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/83816/de"
+version: "2018-07-01"
+source: "https://www.lexfind.ch/tolv/83820/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16971"
 format: "pdf-layout"
 ---
@@ -204,7 +204,7 @@ Jede Gemeinde kann Massnahmen zur Sicherstellung der ambulanten medizinischen Ve
 
 <sup>2</sup> Der Regierungsrat erlässt die näheren Bestimmungen über die Art der Friedhöfe, deren Bewilligungsvoraussetzungen und die gesundheitspolizeilichen Anforderungen, die Graböffnungen und das Vorgehen bei Todesfällen. Er bestimmt, welche Anforderungen die kirchlichen und privaten Friedhöfe erfüllen müssen.
 
-<sup>3</sup> Die Gemeindeversammlung erlässt für den öffentlichen Friedhof ein Reglement. Darin sind mindestens zu regeln:
+<sup>3</sup> Die Stimmberechtigten erlassen für den öffentlichen Friedhof ein Reglement. Darin sind mindestens zu regeln:
 
 - a) Einrichtung und Betrieb einer allfälligen Aufbahrungsstelle;
 - b) Gestaltung und Benützung des Friedhofes;
@@ -628,7 +628,7 @@ Die nachstehenden Erlasse werden wie folgt geändert:
 
 <sup>3</sup> Der Regierungsrat wird mit dem Vollzug beauftragt. Er bestimmt den Zeitpunkt des Inkrafttretens.[^60]
 
-[^1]: Dieses Gesetz wurde als dem fakultativen Referendum unterstehende Verordnung erlassen: GS 20-364 mit Änderungen vom 15. Februar 2006 (Rechtspflegeerlasse, GS 21-61l), vom 18. November 2009 (JV, GS 22-82aj sowie GS 22-80), vom 20. Mai 2010 (KRB Neuordnung Pflegefinanzierung, GS 22-102c), vom 14. September 2011 (Einführungsgesetz zum schweizerischen Zivilgesetzbuch, GS 23-14j), vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97), vom 19. November 2014 (Spitalgesetz, GS 24-21a) und vom 25. Juni 2015 (GS 24-46).
+[^1]: Dieses Gesetz wurde als dem fakultativen Referendum unterstehende Verordnung erlassen: GS 20-364 mit Änderungen vom 15. Februar 2006 (Rechtspflegeerlasse, GS 21-61l), vom 18. November 2009 (JV, GS 22-82aj sowie GS 22-80), vom 20. Mai 2010 (KRB Neuordnung Pflegefinanzierung, GS 22-102c), vom 14. September 2011 (Einführungsgesetz zum schweizerischen Zivilgesetzbuch, GS 23-14j), vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97), vom 19. November 2014 (Spitalgesetz, GS 24-21a), vom 25. Juni 2015 (GS 24-46) und vom 25. Oktober 2017 (GOG, GS 25-10k).
 [^2]: Abs. 2 Bst. b und g (neu) in der Fassung vom 18. November 2009; Abs. 2 Bst. h bis j neu eingefügt am 25. Juni 2015.
 [^3]: Bundesgesetz über Arzneimittel und Medizinprodukte vom 15. Dezember 2000, SR 812.21; Bundesgesetz über die Betäubungsmittel und die psychotropen Stoffe vom 3. Oktober 1951, SR 812.121.
 [^4]: Bundesgesetz über die Transplantation von Organen, Geweben und Zellen (Transplantationsgesetz) vom 8. Oktober 2004, SR 810.21.
@@ -645,7 +645,7 @@ Die nachstehenden Erlasse werden wie folgt geändert:
 [^15]: Fassung vom 20. Mai 2010.
 [^16]: Neu eingefügt am 25. Juni 2015.
 [^17]: Überschrift in der Fassung vom 25. Juni 2015.
-[^18]: Überschrift in der Fassung vom 25. Juni 2015.
+[^18]: Überschrift in der Fassung vom 25. Juni 2015; Abs. 3 in der Fassung vom 25. Oktober 2017.
 [^19]: Bundesgesetz über die Krankenversicherung (KVG) vom 18. März 1994, SR 832.10; Verordnung über die Krankenversicherung (KVV) vom 27. Juni 1995, SR 832.102.
 [^20]: Bst. b in der Fassung vom 25. Juni 2015.
 [^21]: Bundesgesetz über die universitären Medizinalberufe (Medizinalberufegesetz, MedBG) vom 23. Juni 2006, SR 811.11.
@@ -687,4 +687,4 @@ Die nachstehenden Erlasse werden wie folgt geändert:
 [^57]: GS 15-117.
 [^58]: SRSZ 573.210.
 [^59]: Überschrift, Abs. 1 und 2 in der Fassung vom 17. Dezember 2013.
-[^60]: In Kraft getreten am 1. Januar 2004 (Abl 2003 1514); Änderungen vom 15. Februar 2006 am 1. Januar 2007 (Abl 2006 2090), vom 18. November 2009 am 1. Januar 2010 und 1. Mai 2010 (§ 9a) (Abl 2010 67) sowie am 1. Januar 2011 (Änderungen JV), vom 20. Mai 2010 am 1. Januar 2011 (Abl 2010 2418), vom 14. September 2011 am 1. Januar 2013 (Abl 2012 2962), vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974), vom 19. November 2014 am 1. Januar 2015 (Abl 2015 546) und vom 25. Juni 2015 am 1. Januar 2016 (Abl 2015 2833) in Kraft getreten.
+[^60]: In Kraft getreten am 1. Januar 2004 (Abl 2003 1514); Änderungen vom 15. Februar 2006 am 1. Januar 2007 (Abl 2006 2090), vom 18. November 2009 am 1. Januar 2010 und 1. Mai 2010 (§ 9a) (Abl 2010 67) sowie am 1. Januar 2011 (Änderungen JV), vom 20. Mai 2010 am 1. Januar 2011 (Abl 2010 2418), vom 14. September 2011 am 1. Januar 2013 (Abl 2012 2962), vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974), vom 19. November 2014 am 1. Januar 2015 (Abl 2015 546), vom 25. Juni 2015 am 1. Januar 2016 (Abl 2015 2833) und vom 25. Oktober 2017 am 1. Juli 2018 (Abl 2018 498) in Kraft getreten.
