@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "213.500"
 title: "Zivilstandsverordnung des Kantons Graubünden"
 lang: "rm"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/49029/rm"
+version: "2018-07-01"
+source: "https://www.lexfind.ch/tolv/208081/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9247"
 format: "pdf"
 ---
@@ -13,10 +13,10 @@ format: "pdf"
 
 Ordinaziun davart il stadi civil dal chantun Grischun
 (OSCC)
-dals 20-03-2007 (versiun dals 01-01-2018)
+dals 20-03-2007 (versiun dals 01-07-2018)
 
 sa basond sin l'art. 45 da la constituziun chantunala1) e sin l'art. 20 da la lescha
-introductiva tar il cudesch civil svizzer 2)
+introductiva tar il cudesch civil svizzer2)
 relaschada da la regenza ils 20 da mars 2007
 
 1. Disposiziuns generalas
@@ -236,11 +236,11 @@ Renviament a la derivanza en cas dal dretg da burgais (supplement
 en parantesas)
 1. dumonda
 1
-Dumondas tenor l'artitgel 89 alinea 2bis da la lescha da vischnancas dal chantun
+Dumondas tenor l'artitgel 71 alinea 3 da la lescha da vischnancas dal chantun
 Grischun1) ston vegnir inoltradas cun il formular uffizial a l'uffizi da stadi civil ch'è
 cumpetent per il lieu d'origin, agiuntond ina copia dal passaport u da la carta
 d'identitad. Persunas che n'abitan betg en il chantun Grischun ston er anc agiuntar in
-attest da domicil.
+attest da domicil. *
 2
 Conjugals u persunas che vivan en in partenadi registrà pon inoltrar ina dumonda
 cuminaivla, sche la medema anteriura vischnanca burgaisa duai vegnir inscritta en
@@ -349,6 +349,7 @@ Conclus
 12-12-2017
 12-12-2017
 12-12-2017
+20-02-2018
 
 Entrada en vigur
 01-04-2007
@@ -392,6 +393,7 @@ Entrada en vigur
 01-01-2018
 01-01-2018
 01-01-2018
+01-07-2018
 
 Element
 relasch
@@ -435,6 +437,7 @@ Art. 1 al. 2, 6.
 Art. 1 al. 2, 10.
 Art. 14a
 Art. 14b
+Art. 14a al. 1
 
 Modificaziun
 emprima versiun
@@ -478,6 +481,7 @@ midada
 midada
 integraziun
 integraziun
+midada
 
 Publicaziun en la CUL
 2015-043
@@ -514,6 +518,7 @@ Publicaziun en la CUL
 2017-044
 2017-044
 2017-044
+2018-003
 
 7
 
@@ -561,6 +566,7 @@ Art. 11
 Art. 12 al. 1
 Art. 14
 Art. 14a
+Art. 14a al. 1
 Art. 14b
 
 8
@@ -606,6 +612,7 @@ Conclus
 21-12-2010
 01-12-2015
 12-12-2017
+20-02-2018
 12-12-2017
 
 Entrada en vigur
@@ -649,6 +656,7 @@ Entrada en vigur
 01-01-2011
 01-01-2016
 01-01-2018
+01-07-2018
 01-01-2018
 
 Modificaziun
@@ -692,6 +700,7 @@ revisiun totala
 midada
 aboliziun
 integraziun
+midada
 integraziun
 
 Publicaziun en la CUL
@@ -728,4 +737,5 @@ Publicaziun en la CUL
 2015-043
 2015-043
 2017-044
+2018-003
 2017-044
