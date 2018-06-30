@@ -3,31 +3,32 @@ jurisdiction: "SG"
 number: "941.10"
 title: "Kantonsratsbeschluss über die Zahl der Richter"
 lang: "de"
-version: "2017-06-01"
-source: "https://www.lexfind.ch/tolv/80190/de"
+version: "2018-07-01"
+source: "https://www.lexfind.ch/tolv/185229/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16204"
 format: "pdf"
 ---
 
-941.10
-
 Gesetzessammlung des Kantons St.Gallen
+
+941.10
 
 Kantonsratsbeschluss
 über die Zahl der Richter*
-vom 27. November 1990 (Stand 1. Juni 2017)
+vom 27. November 1990 (Stand 1. Juli 2018)
 
 Der Grosse Rat des Kantons St.Gallen
 hat von der Botschaft des Regierungsrates vom 14. August 19901 Kenntnis genommen und
 erlässt
 gestützt auf Art. 97 des Gerichtsgesetzes vom 2. April 19872
-als Beschluss: 3
+als Beschluss:3
 Art. 1*
-1
 
 Kreisgerichte
 
 Die Zahl der Richter beträgt:
+
+1
 
 Gerichtskreis
 St.Gallen
@@ -43,9 +44,20 @@ Mindestzahl
 12
 16
 16
+
+Höchstzahl
+36
+16
+20
+20
+
 16
 12
 16
+
+20
+16
+20
 
 Art. 2*
 
@@ -55,18 +67,9 @@ Art. 3*
 
 Kantonsgericht4
 
-Höchstzahl
-36
-16
-20
-20
-20
-16
-20
-
 Dem Kantonsgericht gehören an:
 a) neun hauptamtliche Richter;
-b) ausser den Kreisgerichtspräsidenten fünf bis acht Ersatzrichter.
+b)* fünf bis acht nebenamtliche Richter.
 1
 
 1
@@ -87,7 +90,8 @@ Art. 4
 
 Handelsgericht
 
-Dem Handelsgericht gehören ausser Präsident und Vizepräsident 25 Handelsrichter an.5
+Dem Handelsgericht gehören ausser dem Präsidenten und den Vizepräsidenten
+25 Handelsrichter an.5*
 1
 
 Art. 5
@@ -134,6 +138,8 @@ Erlasstitel
 Art. 1
 Art. 2
 Art. 3
+Art. 3, Abs. 1, b)
+Art. 4, Abs. 1
 Art. 5, Abs. 1
 Art. 5, Abs. 1, a)
 Art. 5, Abs. 1, b)
@@ -147,6 +153,8 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
 
 nGS-Fundstelle
 26–28
@@ -154,6 +162,8 @@ nGS-Fundstelle
 44–54
 38–55
 40–46
+2018-039
+2018-039
 2017-027
 2017-027
 2017-027
@@ -164,6 +174,8 @@ Erlassdatum
 01.06.2008
 25.09.2002
 25.04.2005
+28.11.2017
+28.11.2017
 20.09.2016
 20.09.2016
 20.09.2016
@@ -174,6 +186,8 @@ keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
+01.07.2018
+01.07.2018
 01.06.2017
 01.06.2017
 01.06.2017
@@ -187,6 +201,8 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
 
 nGS-Fundstelle
 26–28
@@ -197,6 +213,8 @@ nGS-Fundstelle
 2017-027
 2017-027
 2017-027
+2018-039
+2018-039
 
 * Änderungstabelle - Nach Erlassdatum
 Erlassdatum
@@ -208,6 +226,8 @@ Erlassdatum
 20.09.2016
 20.09.2016
 20.09.2016
+28.11.2017
+28.11.2017
 
 Vollzugsbeginn
 01.07.1990
@@ -218,6 +238,8 @@ keine Angabe
 01.06.2017
 01.06.2017
 01.06.2017
+01.07.2018
+01.07.2018
 
 Bestimmung
 Erlass
@@ -228,5 +250,7 @@ Art. 1
 Art. 5, Abs. 1
 Art. 5, Abs. 1, a)
 Art. 5, Abs. 1, b)
+Art. 3, Abs. 1, b)
+Art. 4, Abs. 1
 
 3
