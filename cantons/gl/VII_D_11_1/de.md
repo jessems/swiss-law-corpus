@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "VII D/11/1"
 title: "Einführungsgesetz zum Bundesgesetz über den Strassenverkehr"
 lang: "de"
-version: "2012-01-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/VII%20D/11/1/versions/1151/show_as_json"
+version: "2018-07-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/VII%20D/11/1/versions/2040/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7166"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Einführungsgesetz zum Bundesgesetz über den Strassenverkehr
 
 (EG SVG)
 
-Vom 05.05.1985 (Stand 01.01.2012)
+Vom 05.05.1985 (Stand 01.07.2018)
 
 (Erlassen von der Landsgemeinde am 5. Mai 1985)
 
@@ -109,17 +109,20 @@ Vom 05.05.1985 (Stand 01.01.2012)
 
 ###### Art. 10 \* Verwendung des Steuerertrages
 
-<sup>1</sup> Ein Sechstel der Verkehrssteuern wird gemäss Artikel 48 des Strassengesetzes[^2] auf die Ortsgemeinden als Beitrag an die Unterhaltskosten der Gemeindestrassen gemäss einem vom Landrat aufzustellenden Schlüssel verteilt.
+<sup>1</sup> Die Verkehrssteuern sind zur Deckung der mit dem Strassenverkehr zusammenhängenden Kosten zu verwenden. \*
 
-<sup>2</sup> Von den übrig bleibenden fünf Sechsteln werden 10 Prozent für die Verzinsung und Abschreibung der Anlagekosten der für den Einzug von Strassenverkehrsabgaben und Gebühren zuständigen Behörde und 15 Prozent für die Verzinsung und Abschreibung der Kantonsleistung (Darlehen und à fonds perdu Beitrag) für die Erneuerung der Standseilbahn Linthal-Braunwald verwendet. \*
+<sup>2</sup> Sie werden wie folgt aufgeteilt: \*
 
-<sup>3</sup> Der übrig bleibende Teil der Verkehrssteuern sowie die andern Erträge des Strassenverkehrsamtes werden für die laufenden Kosten der für den Einzug von Strassenverkehrsabgaben und Gebühren zuständigen Behörde, der Kantonsstrassen sowie für die Tilgung der Strassenbauschuld verwendet. \*
+- a. \* fünf Sechstel zugunsten des Kantons;
+- b. \* ein Sechstel zugunsten der Gemeinden.
+
+<sup>3</sup> Der den Gemeinden zustehende Anteil wird gemäss einem vom Landrat definierten Schlüssel verteilt. \*
 
 ###### Art. 11 Strassenverkehrsgebühren
 
 <sup>1</sup> Der Kanton erhebt Gebühren für amtliche Verrichtungen im Zusammenhang mit dem Strassenverkehr, insbesondere für die Durchführung von Prüfungen, die Erteilung von Bewilligungen, den Erlass von Verfügungen und das Beschwerdeverfahren.
 
-<sup>2</sup> Der Regierungsrat erlässt einen Gebührentarif[^3].
+<sup>2</sup> Der Regierungsrat erlässt einen Gebührentarif[^2].
 
 # 3. Schluss- und Übergangsbestimmungen
 
@@ -131,11 +134,11 @@ Vom 05.05.1985 (Stand 01.01.2012)
 
 ###### Art. 12 Vorbehalt
 
-<sup>1</sup> Vorbehalten bleiben die Bestimmungen des Gesetzes vom 12. Mai 1974 über die Verwendung von Motorfahrzeugen ausserhalb der öffentlichen Strassen und Wege[^4].
+<sup>1</sup> Vorbehalten bleiben die Bestimmungen des Gesetzes vom 12. Mai 1974 über die Verwendung von Motorfahrzeugen ausserhalb der öffentlichen Strassen und Wege[^3].
 
 ###### Art. 13 \* Verordnung
 
-<sup>1</sup> Der Landrat erlässt eine Verordnung[^5] zu diesem Gesetz.
+<sup>1</sup> Der Landrat erlässt eine Verordnung[^4] zu diesem Gesetz.
 
 ###### Art. 14 Vorschriften über die Beseitigung von Altautos
 
@@ -193,6 +196,11 @@ SBE II/9 438
 | 01.05.2011 | 01.01.2012 | Art. 8a | eingefügt | SBE XII/2 120 |
 | 01.05.2011 | 01.01.2012 | Art. 11a | eingefügt | SBE XII/2 120 |
 | 01.05.2011 | 01.01.2012 | Art. 15 | aufgehoben | SBE XII/2 120 |
+| 06.05.2018 | 01.07.2018 | Art. 10 Abs. 1 | geändert | SBE 2018 28 |
+| 06.05.2018 | 01.07.2018 | Art. 10 Abs. 2 | geändert | SBE 2018 28 |
+| 06.05.2018 | 01.07.2018 | Art. 10 Abs. 2, a. | eingefügt | SBE 2018 28 |
+| 06.05.2018 | 01.07.2018 | Art. 10 Abs. 2, b. | eingefügt | SBE 2018 28 |
+| 06.05.2018 | 01.07.2018 | Art. 10 Abs. 3 | geändert | SBE 2018 28 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -226,10 +234,15 @@ SBE II/9 438
 | Art. 8a | 01.05.2011 | 01.01.2012 | eingefügt | SBE XII/2 120 |
 | Art. 10 | 01.05.1994 | 01.01.1995 | totalrevidiert | SBE V/7 420 |
 | Art. 10 | 07.05.1995 | 01.01.1995 | totalrevidiert | SBE VI/1 43 |
+| Art. 10 Abs. 1 | 06.05.2018 | 01.07.2018 | geändert | SBE 2018 28 |
 | Art. 10 Abs. 2 | 07.05.2006 | 07.05.2006 | geändert | SBE X/1 58 |
 | Art. 10 Abs. 2 | 02.05.2010 | 01.01.2011 | geändert | SBE XI/6 406 |
+| Art. 10 Abs. 2 | 06.05.2018 | 01.07.2018 | geändert | SBE 2018 28 |
+| Art. 10 Abs. 2, a. | 06.05.2018 | 01.07.2018 | eingefügt | SBE 2018 28 |
+| Art. 10 Abs. 2, b. | 06.05.2018 | 01.07.2018 | eingefügt | SBE 2018 28 |
 | Art. 10 Abs. 3 | 07.05.2006 | 07.05.2006 | geändert | SBE X/1 58 |
 | Art. 10 Abs. 3 | 02.05.2010 | 01.01.2011 | geändert | SBE XI/6 406 |
+| Art. 10 Abs. 3 | 06.05.2018 | 01.07.2018 | geändert | SBE 2018 28 |
 | Art. 11a | 01.05.2011 | 01.01.2012 | eingefügt | SBE XII/2 120 |
 | Art. 13 | 07.05.2006 | 07.05.2006 | totalrevidiert | SBE X/1 58 |
 | Art. 15 | 05.05.1991 | 01.01.1992 | totalrevidiert | SBE V/1 30 |
@@ -238,7 +251,6 @@ SBE II/9 438
 | Art. 15 Abs. 4 | 02.05.2010 | 01.01.2011 | geändert | SBE XI/6 406 |
 
 [^1]: GS III G/1
-[^2]: GS VII C/11/1
-[^3]: GS VII D/12/3
-[^4]: GS VII D/11/3
-[^5]: GS VII D/11/2
+[^2]: GS VII D/12/3
+[^3]: GS VII D/11/3
+[^4]: GS VII D/11/2
