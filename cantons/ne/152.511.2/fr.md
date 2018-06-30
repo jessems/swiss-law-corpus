@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "152.511.2"
 title: "Règlement concernant les indemnités versées aux titulaires de fonctions publiques"
 lang: "fr"
-version: "2017-04-19"
-source: "https://www.lexfind.ch/tolv/61969/fr"
+version: "2018-07-01"
+source: "https://www.lexfind.ch/tolv/61971/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11709"
 format: "pdf"
 ---
@@ -19,7 +19,8 @@ concernant les indemnités versées aux titulaires de
 fonctions publiques
 
 Etat au
-19 avril 2017
+er
+1 juillet 2018
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur le statut de la fonction publique, du 28 juin 19951);
@@ -35,9 +36,9 @@ CHAPITRE PREMIER
 Dispositions générales
 Subsistance
 
-Article premier 1Les repas principaux pris hors du domicile par obligation de
-service et consécutifs à un déplacement sont indemnisés par un montant
-forfaitaire de 25 francs.
+Article premier3) 1Les repas principaux pris hors du domicile par obligation
+de service et consécutifs à un déplacement sont indemnisés par un montant
+forfaitaire de 22 francs.
 2
 
 Les indemnités de subsistance ne sont pas dues dans un rayon de 4 km du
@@ -74,6 +75,9 @@ FO 2002 N 97
 RSN 152.510
 2)
 FO 1999 N° 5; actuellement R du 9 mars 2005 (RSN 152.512)
+3)
+er
+Teneur selon A du 11 avril 2018 (FO 2018 N° 15) avec effet au 1 juillet 2018
 
 1
 
@@ -81,7 +85,7 @@ FO 1999 N° 5; actuellement R du 9 mars 2005 (RSN 152.512)
 Transport
 a) principe
 
-Art. 33)
+Art. 34)
 
 1
 
@@ -153,7 +157,7 @@ Les décomptes des frais de déplacement doivent être remis à la cheffe ou au
 chef de service dans les trois mois à compter du déplacement, sous peine de
 perte du droit au remboursement.
 
-3)
+4)
 
 2
 
@@ -168,26 +172,26 @@ Dispositions concernant les enseignant-e-s
 Frais non
 remboursables
 
-Art. 94)
+Art. 95)
 
 Cours de
 formation continue
 a) obligatoires
 
-Art. 105)
+Art. 106)
 
 b) facultatifs
 aa)dont les frais
 ne sont pas
 remboursés
 
-Art. 116)
+Art. 117)
 
 bb)dont les frais
 sont
 remboursés
 
-Art. 127)
+Art. 128)
 
 TITRE II
 Autres indemnités
@@ -223,7 +227,7 @@ forfaitaire.
 
 Déménagement
 
-Art. 15a8) 1En cas de déménagement justifié par un changement de lieu de
+Art. 15a9) 1En cas de déménagement justifié par un changement de lieu de
 travail ordonné par l'autorité compétente, les titulaires de fonctions publiques
 ont en principe droit au remboursement des frais effectifs du déménagement.
 2
@@ -232,11 +236,11 @@ Aucune indemnité n'est versée si le changement de lieu de travail est la
 conséquence d'un déplacement pour justes motifs au sens de l'article 48,
 alinéa 4, de la loi sur le statut de la fonction publique, du 28 juin 1995.
 
-4)
 5)
 6)
 7)
 8)
+9)
 
 Abrogé par R du 21 décembre 2005 (FO 2005 N° 100)
 Abrogé par R du 21 décembre 2005 (FO 2005 N° 100)
@@ -251,7 +255,7 @@ Introduit par A du 9 mars 2005 (FO 2005 N° 20) avec effet rétroactif au 1 janv
 Logement de
 fonction
 
-Art. 15b9) 1L'indemnité relative à l'obligation d'habiter un logement déterminé
+Art. 15b10) 1L'indemnité relative à l'obligation d'habiter un logement déterminé
 pour les besoins du service, conformément à l'article 35 du règlement général
 d'application de la loi sur le statut de la fonction publique (RSt), du 9 mars
 2005, est de CHF 200.— pour le collaborateur ainsi que, s'ils font ménage
@@ -271,7 +275,7 @@ L'indemnité est soumise aux cotisations sociales, à l'exclusion de la
 prévoyance professionnelle.
 
 CHAPITRE 2
-Service de la faune, des forêts et de la nature10)
+Service de la faune, des forêts et de la nature11)
 Utilisation de
 véhicules privés
 a) régulière
@@ -305,28 +309,28 @@ Cette indemnité est fixée selon les normes de la SUVA.
 
 CHAPITRE 3
 Service des ponts et chaussées et Centre neuchâtelois d'entretien
-des routes nationales11)
+des routes nationales12)
 Indemnités
 spéciales
 
-Art. 1912) Sous réserve de l'approbation de la cheffe ou du chef de service,
+Art. 1913) Sous réserve de l'approbation de la cheffe ou du chef de service,
 respectivement d'exploitation, le chef ou la cheffe du garage de l'Etat et les
 voyers-chefs ou voyères-cheffes peuvent accorder une indemnité
-9)
+10)
 
 Introduit par A du 19 avril 2017 (FO 2017 N° 16) avec effet immédiat
 Teneur selon A du 12 novembre 2008 (FO 2008 N° 52)
-11)
+12)
 er
 Teneur selon A du 31 octobre 2016 (FO 2016 N° 44) avec effet au 1 novembre 2016
-12)
+13)
 er
 Teneur selon A du 9 mars 2005 (FO 2005 N° 20) avec effet rétroactif au 1 janvier 2005, A
 er
 du 6 septembre 2011 (FO 2011 N° 36) avec effet au 1 octobre 2011 et A du 31 octobre
 er
 2016 (FO 2016 N° 44) avec effet au 1 novembre 2016
-10)
+11)
 
 4
 
@@ -343,11 +347,11 @@ Personnel enseignant des institutions pour enfants et adolescente-s
 Allocation
 mensuelle
 
-Art. 2013)
+Art. 2014)
 
 Limitation
 
-Art. 2114)
+Art. 2115)
 
 CHAPITRE 5
 Service pénitentiaire
@@ -370,29 +374,29 @@ Renvoi
 
 Art. 24 Les indemnités spéciales versées aux membres de la police
 cantonale sont fixées par le règlement d'exécution de la loi sur la police
-cantonale, du 19 avril 198915).
+cantonale, du 19 avril 198916).
 
-CHAPITRE 7BIS16)
+CHAPITRE 7BIS17)
 Office et musée d’archéologie
 Indemnité de
 départ
 
-Art. 24a17) En cas de licenciement inhérent à une suppression de poste, les
+Art. 24a18) En cas de licenciement inhérent à une suppression de poste, les
 membres du personnel de l’office et musée d’archéologie engagés sous
 contrat de droit privé sont mis au bénéfice d’une indemnité de départ égale à
 un mois de traitement par tranche de cinq années de service ininterrompu.
 
-13)
+14)
 
 Abrogé par R du 21 décembre 2005 (FO 2005 N° 100)
 Abrogé par R du 21 décembre 2005 (FO 2005 N° 100)
-15)
-RSN 561.10
 16)
-Introduit par A du 24 septembre 2008 (FO 2008 N° 45)
+RSN 561.10
 17)
 Introduit par A du 24 septembre 2008 (FO 2008 N° 45)
-14)
+18)
+Introduit par A du 24 septembre 2008 (FO 2008 N° 45)
+15)
 
 5
 
@@ -401,7 +405,7 @@ CHAPITRE 8
 Dispositions finales
 Abrogation du droit Art. 25 Le règlement transitoire concernant les indemnités versées
 antérieur
-titulaires de fonctions publiques, du 18 décembre 199618), est abrogé.
+titulaires de fonctions publiques, du 18 décembre 199619), est abrogé.
 Entrée en vigueur
 
 Art. 26
@@ -417,7 +421,7 @@ Le présent règlement entre en vigueur le 1er janvier 2003.
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-18)
+19)
 
 6
 
