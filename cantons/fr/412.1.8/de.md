@@ -3,18 +3,17 @@ jurisdiction: "FR"
 number: "412.1.8"
 title: "Interkantonale Vereinbarung über die Schaffung und den Betrieb des Interkantonalen Gymnasiums der Region Broye"
 lang: "de"
-version: "2003-06-01"
-source: "https://www.lexfind.ch/tolv/25835/de"
+version: "2018-07-01"
+source: "https://www.lexfind.ch/tolv/25839/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5688"
 format: "pdf"
 ---
 
 412.1.8
-Interkantonale Vereinbarung
-vom 9. Dezember 2002
-
-über die Schaffung und den Betrieb des Interkantonalen
-Gymnasiums der Region Broye (CIGB)
+Interkantonale Vereinbarung über die Schaffung und den
+Betrieb des Interkantonalen Gymnasiums der Region
+Broye (CIGB)
+vom 09.12.2002 (Fassung in Kraft getreten am 01.07.2018)
 
 Der Kanton Freiburg und der Kanton Waadt
 gestützt auf den Artikel 48 der Bundesverfassung;
@@ -31,39 +30,34 @@ vereinbaren Folgendes:
 1. KAPITEL
 Allgemeines
 Art. 1
-
 Schaffung des Gymnasiums
-
 Die Kantone Freiburg und Waadt (die beiden Kantone) beschliessen,
 gemeinsam eine Mittelschule, das «Interkantonale Gymnasium der Region
 Broye» (das Gymnasium), zu schaffen und zu betreiben.
 Art. 2
-
 Rechtsform
-
-1
-
-Das Gymnasium ist eine öffentlich-rechtliche Anstalt mit eigener
+1 Das Gymnasium ist eine öffentlich-rechtliche Anstalt mit eigener
 Rechtspersönlichkeit.
 2 Das Gymnasium ist von jeglichen Kantons- und Gemeindesteuern,
 inklusive Stempelgebühr, befreit.
-
-1
-
-Interkantonales Gymnasium der Region Broye - Vereinbarung
-
 Art. 3
-
-412.1.8
 
 Autonomie
 
 Um seine Aufgaben zu erfüllen, ist das Gymnasium im Rahmen dieser
 Vereinbarung autonom. Vorbehalten bleibt die Aufsicht der Staatsräte und
+1
+
+Interkantonales Gymnasium der Region Broye - Vereinbarung
+
+412.1.8
+
 der Grossen Räte der beiden Kantone und die Kontrolle durch die
 interparlamentarische Kommission.
 Art. 4
+
 Standort
+
 Das Gymnasium steht in Payerne.
 Art. 5
 
@@ -72,8 +66,7 @@ Einzugsgebiet
 1 Das Einzugsgebiet erstreckt sich:
 
 a) für den Kanton Freiburg: auf die Gemeinden des Broyebezirks, auf die
-Gemeinden Bas-Vully, Haut-Vully und Villarepos (Seebezirk),
-Châtonnaye, Middes und Torny-le-Grand (Glanebezirk);
+Gemeinden Villarepos (Seebezirk) und Châtonnaye (Glanebezirk);
 b) für den Kanton Waadt: auf die Gemeinden der Bezirke Avenches und
 Payerne sowie die Gemeinden Brenles, Bussy-sur-Moudon, Chavannessur-Moudon, Chesalles-sur-Moudon, Cremin, Curtilles, Denezy,
 Dompierre, Forel-sur-Lucens, Hermenches, Lovatens, Lucens,
@@ -102,6 +95,9 @@ Baukommission
 
 Mitgliedern zusammensetzt. Jeder Kanton bezeichnet nach eigenem
 Verfahren vier Mitglieder.
+3 Die Staatsräte legen die Zuständigkeiten der Baukommission,
+insbesondere bei der Arbeitsvergabe, in einem gemeinsamen Reglement
+fest. Im Übrigen organisiert sich die Kommission selbst.
 
 2
 
@@ -109,40 +105,26 @@ Interkantonales Gymnasium der Region Broye - Vereinbarung
 
 412.1.8
 
-3
-
-Die Staatsräte legen die Zuständigkeiten der Baukommission,
-insbesondere bei der Arbeitsvergabe, in einem gemeinsamen Reglement
-fest. Im Übrigen organisiert sich die Kommission selbst.
 Art. 9
-
 Buchführung
-
 1 Der Kanton Waadt führt Buch über die Finanzierung des Baus und die
-
 damit verbundenen Kosten. Der Kanton Freiburg begleicht seinen Teil auf
 der Grundlage einer dreimonatlichen Abrechnung.
 2 Nach Abschluss der Arbeiten wird eine Schlussabrechnung erstellt und
 den beiden Kantonen zur Genehmigung vorgelegt.
 Art. 10
-
 Erstinvestitionskosten
-
 Nach Abzug der Subventionen übernimmt jeder Kanton die Hälfte der
 Erstinvestitionskosten, das sind die Kosten für:
 a) Studien und Bau der Gebäude;
 b) Infrastruktur und Umgebungsarbeiten;
 c) Erstausrüstung.
 Art. 11
-
 Spätere Investitionskosten
-
 Für allfällige spätere Investitionen, das sind einmalige Ausgaben von mehr
 als 500 000 Franken, gelten die Artikel 8, 9 und 10 dieser Vereinbarung.
 Art. 12
-
 Baurecht
-
 Nach Abschluss der Arbeiten, spätestens jedoch ein Jahr nach der
 definitiven Abnahme des Baus, begründen die Kantone für das Gymnasium
 ein unveräusserliches Baurecht, das alle Gebäude betrifft. Es wird keine
@@ -150,39 +132,50 @@ Gebühr erhoben.
 3. KAPITEL
 Organisation der Schule
 Art. 13
+
 Organe
+
 Die Organe des Gymnasiums sind:
 a) der Aufsichtsrat;
 b) das Büro des Aufsichtsrats (das Büro);
 c) der Direktor;
 d) die Lehrerkonferenz;
 e) die Schülerversammlung;
-
+f) die Prüfungskommission;
+g) die beratende Kommission;
+h) die Beschwerdekommission.
 3
 
 Interkantonales Gymnasium der Region Broye - Vereinbarung
 
-412.1.8
-
-f) die Prüfungskommission;
-g) die beratende Kommission;
-h) die Beschwerdekommission.
 Art. 14
+
+412.1.8
 
 Aufsichtsrat
 a) Zusammensetzung, Konstitution, Arbeitsweise
+
 1 Der Aufsichtsrat setzt sich aus elf Mitgliedern zusammen.
 2 Jeder Staatsrat bezeichnet fünf Vertreter, unter ihnen den Vorsteher der
+
 Erziehungsdirektion und den Abteilungsleiter für Mittelschulunterricht.
+
 3 Die zehn Mitglieder bezeichnen anschliessend ein elftes Mitglied.
-4 Der Vorsitz wird in einem Turnus von zwei Jahren abwechselnd von
+
+Der Vorsitz wird in einem Turnus von zwei Jahren abwechselnd von
 einem der beiden Staatsräte geführt.
+
+4
+
 5 Der Direktor nimmt mit beratender Stimme an den Sitzungen teil.
-6 Mit Ausnahme der Staatsräte und der Abteilungsleiter werden die
+
+Mit Ausnahme der Staatsräte und der Abteilungsleiter werden die
 Mitglieder für ein Mandat von vier Jahren bezeichnet, das zweimal erneuert
 werden kann.
 7 Die Staatsräte halten die Beziehungen mit der Schweizerischen und der
 regionalen Erziehungsdirektorenkonferenz aufrecht.
+6
+
 Art. 15
 
 b) Befugnisse
@@ -204,19 +197,20 @@ h) Er stellt den Direktor an.
 i) Er erlässt die Stundentafel und den Lehrplan.
 j) Er legt die Regeln für die Aufnahme fest.
 k) Er entscheidet jährlich über die Eröffnung von Klassen.
+l) Er legt den Kalender des Schuljahres fest.
+m) Er erstellt die Vereinbarung über die Seelsorge.
+n) Er sorgt für den Unterhalt der Bausubstanz.
 4
 
 Interkantonales Gymnasium der Region Broye - Vereinbarung
 
 412.1.8
 
-l) Er legt den Kalender des Schuljahres fest.
-m) Er erstellt die Vereinbarung über die Seelsorge.
-n) Er sorgt für den Unterhalt der Bausubstanz.
 o) Er entscheidet bei Beschwerden gegen den Direktor.
 p) Er übt alle Befugnisse aus, die nicht ausdrücklich einem anderen Organ
 übertragen sind.
 2 Der Aufsichtsrat kann bestimmte Befugnisse dem Büro übertragen.
+
 Art. 16
 
 Büro
@@ -226,6 +220,7 @@ Büro
 die Mitglieder des Aufsichtsrats sind. Der Direktor nimmt an den Sitzungen
 mit beratender Stimme teil.
 2 Das Büro hat folgende Befugnisse:
+
 a) Es bereitet die Sitzungen des Aufsichtsrates vor.
 b) Es stellt das Lehrpersonal nach Stellungnahme des Direktors an.
 c) Es führt die Entscheide des Aufsichtsrats aus.
@@ -236,14 +231,12 @@ informiert den Aufsichtsrat darüber.
 3 Mit der Zustimmung des Aufsichtsrates kann es bestimmte Befugnisse
 dem Direktor übertragen.
 Art. 17
-
 Direktor
-
-1
-
 Der Direktor übt die für den ordentlichen Schulbetrieb nötigen
 pädagogischen und administrativen Verantwortlichkeiten aus; dazu hat er
 insbesondere folgende Befugnisse:
+1
+
 a) Er stellt die pädagogische Führung des Gymnasiums sicher.
 b) Er verteilt die pädagogischen und administrativen Aufgaben unter den
 Mitarbeitern.
@@ -253,15 +246,15 @@ d) Er nimmt Anstellung und Kündigung des Verwaltungs-, des Hilfs- und
 des vorübergehend angestellten Personals vor.
 e) Er besorgt die laufende Verwaltung der Schule, insbesondere durch die
 Ausführung des Budgets und die Rechnungsführung.
+f) Er informiert das Büro regelmässig und teilt ihm Schwierigkeiten in der
+Verwaltung unverzüglich mit.
+g) Er pflegt den Kontakt mit den politischen und örtlichen Schulbehörden.
 5
 
 Interkantonales Gymnasium der Region Broye - Vereinbarung
 
 412.1.8
 
-f) Er informiert das Büro regelmässig und teilt ihm Schwierigkeiten in der
-Verwaltung unverzüglich mit.
-g) Er pflegt den Kontakt mit den politischen und örtlichen Schulbehörden.
 h) Er nimmt Stellung zur Anstellung der Lehrpersonen.
 i) Er entscheidet über die Schüleraufnahme.
 j) Er entscheidet über Beschwerden von Schülern und Eltern.
@@ -272,11 +265,8 @@ Ausweisen.
 2 Der Direktor kann von einem oder mehreren Adjunkten unterstützt
 werden.
 Art. 18
-
 Lehrerkonferenz
-
 1 Der Lehrerkonferenz gehören alle Lehrpersonen an, die länger als drei
-
 Monate an der Schule unterrichten.
 2 Die Lehrerkonferenz hat folgende Befugnisse:
 
@@ -293,35 +283,26 @@ Promotionen sowie zum definitiven Ausschluss.
 e) Sie behandelt alle Fragen, die ihr der Aufsichtsrat, das Büro oder der
 Direktor unterbreiten.
 Art. 19
-
 Schülerversammlung
-
 Die Schülerversammlung tagt mindestens einmal im Jahr und behandelt
 schülerbezogene Fragen sowie Anliegen des Schullebens. Sie beantragt
 dem Aufsichtsrat ihre Vertretung für die beratende Kommission. Sie gibt
 sich ein internes Reglement.
+Art. 20
+Prüfungskommission
+1 Die Prüfungskommission sorgt für die Organisation und den guten Ablauf
+der Prüfungen.
+2 Der Aufsichtsrat legt ihre Zusammensetzung und ihre Befugnisse fest.
 
 6
 
 Interkantonales Gymnasium der Region Broye - Vereinbarung
 
-Art. 20
-
 412.1.8
 
-Prüfungskommission
-
-1 Die Prüfungskommission sorgt für die Organisation und den guten Ablauf
-
-der Prüfungen.
-2 Der Aufsichtsrat legt ihre Zusammensetzung und ihre Befugnisse fest.
-
 Art. 21
-
 Beratende Kommission
-
 1 Die beratende Kommission setzt sich aus einem Präsidenten und zehn bis
-
 zwanzig Mitgliedern zusammen, die der Aufsichtsrat aus den Eltern, der
 von der Schülerversammlung vorgeschlagenen Vertretung, den
 Lehrpersonen und den örtlichen Behörden in einem Verhältnis auswählt,
@@ -336,11 +317,8 @@ c) Transport;
 d) Essraum;
 e) kulturelle und nebenschulische Aktivitäten.
 Art. 22
-
 Beschwerdekommission
-
 1 Die Beschwerdekommission behandelt letztinstanzlich die Beschwerden
-
 gegen alle Entscheide in Anwendung dieser Vereinbarung und ihrer
 Ausführungsreglemente.
 2
@@ -356,6 +334,9 @@ Legislaturperiode von den entsprechenden Verwaltungsgerichten
 bezeichnet werden.
 5 Sie organisiert sich selbst, insbesondere was ihren Vorsitz betrifft. Sie tagt
 mit einem oder drei Richtern.
+6 Ein Reglement des Aufsichtsrats legt den Sitz der Kommission, die
+Entschädigung der Richter und die ihr insbesondere für das Sekretariat zur
+Verfügung stehenden Mittel fest.
 
 7
 
@@ -363,11 +344,6 @@ Interkantonales Gymnasium der Region Broye - Vereinbarung
 
 412.1.8
 
-6
-
-Ein Reglement des Aufsichtsrats legt den Sitz der Kommission, die
-Entschädigung der Richter und die ihr insbesondere für das Sekretariat zur
-Verfügung stehenden Mittel fest.
 4. KAPITEL
 Ausbildungsorganisation
 Art. 23
@@ -390,11 +366,8 @@ d) Kaufmännische Berufsmaturität gemäss Verordnung des BBT vom
 2 Der Aufsichtsrat kann neue, in beiden Kantonen bekannte Ausbildungen
 einführen.
 Art. 24
-
 Reglement
-
 1 Gestützt auf die Reglemente der beiden Kantone erlässt der Aufsichtsrat
-
 die reglementarischen Bestimmungen über die Organisation der
 Ausbildungen und der Prüfungen.
 2 Wer ihnen untersteht, kann sich auf keine anderen, im Kanton Freiburg
@@ -403,18 +376,21 @@ Art. 25
 
 Aufnahme
 
-1
-
 In das Gymnasium können Schüler aufgenommen werden, die in den
 entsprechenden Ausbildungsgängen ihres Wohnsitzkantons zugelassen
 sind.
 2 Zum „Raccordement de type 2“ zugelassene waadtländische Schüler
 können ins 1. Jahr der Gymnasialmaturität aufgenommen werden.
+1
+
 Art. 26
 
 Maturität
 
 1 Die auf die Gymnasialmaturität vorbereitende Ausbildung dauert 4 Jahre.
+2 Die Schüler können zu den im Reglement des Aufsichtsrates festgelegten
+
+Bedingungen ins erste oder zweite Jahr eintreten.
 
 8
 
@@ -422,18 +398,11 @@ Interkantonales Gymnasium der Region Broye - Vereinbarung
 
 412.1.8
 
-2 Die Schüler können zu den im Reglement des Aufsichtsrates festgelegten
-
-Bedingungen ins erste oder zweite Jahr eintreten.
 Art. 27
-
 Diplome und kaufmännische Berufsmaturität
-
 1 Die Dauer der Ausbildung bis zum Diplom beträgt 3 Jahre mit einem
-
 gemeinsamen Stamm im ersten Jahr.
 2 Die kaufmännische Berufsmaturität wird nach dem Handelsdiplom und
-
 einem Jahr Berufspraxis erlangt.
 Art. 28
 
@@ -446,26 +415,19 @@ Wohnsitz
 
 1 Die im Einzugsgebiet wohnhaften Schüler besuchen das Gymnasium.
 2 Das Büro prüft Ausnahmegesuche für Schüler, die im Einzugsgebiet oder
-
 ausserhalb des Einzugsgebiets wohnhaft sind.
+
 Art. 30
-
 Schuljahr und Stundenplan
-
 1 Die Dauer des Schuljahres beträgt 38 Wochen und mindestens 183 Tage.
-
 Der Aufsichtsrat legt die Ferien und die schulfreien Tage der Schüler fest.
 2 Der Direktor legt den Wochen- und Tagesstundenplan fest.
 
 Art. 31
-
 Pädagogische Koordination
-
 1 Der Direktor wird in die Arbeiten der Mittelschuldirektorenkonferenzen
-
 der beiden Kantone einbezogen.
 2 Die Lehrpersonen werden gemäss Entscheid des Direktors in die Arbeiten
-
 ihrer Kollegen der beiden Kantone und die Weiterbildung, die in jedem
 Kanton organisiert wird, einbezogen.
 Art. 32
@@ -474,33 +436,27 @@ Zum Gymnasium gehört eine Seelsorge, die von den in beiden Kantonen
 anerkannten Kirchen ausgeübt wird. Ihre Organisation wird in einer
 Vereinbarung festgelegt.
 Art. 33
-
 Schulgelder und Gebühren
-
 1 Die Schüler müssen ein Schulgeld und gegebenenfalls Einschreibe- und
-
 Prüfungsgebühren bezahlen.
 2 Die Beträge werden im Reglement festgelegt.
+
+Art. 34
+Stipendien und Ausbildungsbeiträge
+Die Schüler des Gymnasiums können in ihrem Wohnsitzkanton kantonale
+Stipendien und Ausbildungsbeiträge beantragen.
 
 9
 
 Interkantonales Gymnasium der Region Broye - Vereinbarung
 
-Art. 34
-
 412.1.8
 
-Stipendien und Ausbildungsbeiträge
-
-Die Schüler des Gymnasiums können in ihrem Wohnsitzkanton kantonale
-Stipendien und Ausbildungsbeiträge beantragen.
 5. KAPITEL
 Dienstverhältnis des Personals
 Art. 35
 
 Allgemeines
-
-1
 
 Die Grundsätze über das Dienstverhältnis der Mitarbeiter des
 Gymnasiums werden in dieser Vereinbarung festgelegt.
@@ -510,6 +466,8 @@ Bestimmungen erlassen, bei denen er sich an den bestehenden Vorschriften
 der beiden Kantone orientiert. Liegen keine Bestimmungen vor, so sind die
 Gesetzgebung und die Reglementierung des Kantons Waadt sinngemäss
 anwendbar.
+1
+
 Art. 36
 
 Vertrag und Anstellung
@@ -540,27 +498,21 @@ Art. 38
 Offizielle Anerkennung
 
 Nach der Probezeit erhält der Mitarbeiter eine offizielle Anerkennung.
-
-10
-
-Interkantonales Gymnasium der Region Broye - Vereinbarung
-
 Art. 39
-
-412.1.8
-
 Anstellungsverfahren
-
 Der Aufsichtsrat erlässt die Bestimmungen über das Anstellungsverfahren,
 namentlich über die Ausschreibung, die Anstellungsbedingungen, die
 erforderlichen Diplome und die Gleichwertigkeit der Diplome.
+
+10
+
+412.1.8
+
+Interkantonales Gymnasium der Region Broye - Vereinbarung
+
 Art. 40
-
 Pflichten des Personals
-
-1
-
-Der Aufsichtsrat erlässt in Anlehnung an die Vorschriften der beiden
+1 Der Aufsichtsrat erlässt in Anlehnung an die Vorschriften der beiden
 Kantone die Bestimmungen über die Pflichten des Personals, insbesondere
 in den folgenden Bereichen:
 a) allgemeine und besondere Pflichten;
@@ -569,13 +521,24 @@ c) Überstunden;
 d) Amtsgeheimnis;
 e) Nebenbeschäftigungen;
 f) Berufsbildung.
-2
-Der Aufsichtsrat erlässt Bestimmungen für den Fall von
+Der Aufsichtsrat erlässt Bestimmungen
 Pflichtverletzungen des Personals.
+
+2
+
 Art. 41
+
+für
+
+den
+
+Fall
+
+von
 
 Besoldung
 a) Elemente
+
 Die Besoldung des Personals umfasst:
 a) das Gehalt;
 b) Zulagen und Gratifikationen;
@@ -594,23 +557,25 @@ der entsprechenden Skalen der beiden Kantone.
 2
 
 Art. 43
+
 c) Anpassung
+
 Jedes Jahr passt der Aufsichtsrat die Gehälter anhand des Durchschnitts
 allfälliger Anpassungen der beiden Kantone an.
-
-11
-
-Interkantonales Gymnasium der Region Broye - Vereinbarung
-
 Art. 44
-
-412.1.8
 
 d) Festlegung der Anfangsbesoldung
 
 1 Die Anstellungsbehörde ist zur Festlegung der Anfangsbesoldung eines
 
 Mitarbeiters befugt.
+
+11
+
+Interkantonales Gymnasium der Region Broye - Vereinbarung
+
+412.1.8
+
 2 Die Anfangsbesoldung wird mit Rücksicht auf die Berufserfahrung des
 
 Mitarbeiters zwischen dem Mindest- und dem Höchstbetrag der Funktion
@@ -628,24 +593,18 @@ Erhöhung von einer oder zwei Stufen, wenn die folgenden Bedingungen
 erfüllt sind:
 a) Der Mitarbeiter ist nicht mehr in der Probezeit.
 b) Beide Kantone gewähren ihrem Personal eine jährliche Erhöhung.
+
 Art. 46
-
 b) Streichung oder Herabsetzung
-
 1 Erfüllt der Mitarbeiter die Anforderungen der Funktion in Bezug auf die
-
 Fähigkeiten oder das Verhalten nicht oder nur teilweise, so wird die
 jährliche Erhöhung nicht oder nur teilweise ausgerichtet.
 2 Die Streichung oder die Herabsetzung wird, nach vorgängigem Anhören
 des Mitarbeiters, mit einem begründeten Entscheid von der
 Anstellungsbehörde beschlossen.
 Art. 47
-
 Zulagen und Gratifikationen
-
-1
-
-Der Aufsichtsrat erlässt Bestimmungen über die Zulagen und
+1 Der Aufsichtsrat erlässt Bestimmungen über die Zulagen und
 Gratifikationen.
 2 Die Höhe der Zulagen entspricht dem Mittelwert zwischen den Beträgen,
 die für die Mitarbeiter beider Kantone vorgesehen sind.
@@ -658,22 +617,17 @@ Sozialer Schutz und Beiträge an Sozialversicherungen
 
 Grundsatz, wonach der Prozentsatz der sozialen Lasten des Arbeitgebers
 nicht über dem durchschnittlichen Satz der beiden Kantone liegen darf.
-
+Art. 49
+Ferien und Urlaub
+1 Der Aufsichtsrat legt die Dauer der Ferien mit Rücksicht auf die
+Gesetzgebung der beiden Kantone fest. Sie kann nach Kategorien und Alter
+des Mitarbeiters variieren.
 12
 
 Interkantonales Gymnasium der Region Broye - Vereinbarung
 
-Art. 49
-
 412.1.8
 
-Ferien und Urlaub
-
-1
-
-Der Aufsichtsrat legt die Dauer der Ferien mit Rücksicht auf die
-Gesetzgebung der beiden Kantone fest. Sie kann nach Kategorien und Alter
-des Mitarbeiters variieren.
 2 Er legt die Liste der dienstfreien Tage fest.
 3 Der Mitarbeiter hat im Zusammenhang mit der Erfüllung von gesetzlichen
 Pflichten oder besonderen Ereignissen, die vom Aufsichtsrat festgelegt
@@ -683,10 +637,9 @@ anderen wichtigen Gründen längere Urlaube bewilligen. Der Aufsichtsrat
 entscheidet in den Fällen, in denen die Besoldung ganz oder teilweise
 bezahlt wird.
 5 Der Aufsichtsrat regelt den Mutterschafts- und Adoptionsurlaub.
+
 Art. 50
-
 Personalbeurteilung
-
 Der Aufsichtsrat erlässt ein allgemeines System zur periodischen
 Personalbeurteilung; er richtet sich dabei nach der Praxis der beiden
 Kantone.
@@ -697,16 +650,14 @@ Weiterbildung
 1 Das Gymnasium und die Mitarbeiter teilen die Verantwortung für die
 
 Aufrechterhaltung einer genügenden Ausbildung.
+
 2 Der Mitarbeiter hat Anrecht auf Weiterbildung und ist verpflichtet dafür
 
 zu sorgen.
-Er hat das Recht sich beruflich weiterzubilden. Er kann gemäss den
+3 Er hat das Recht sich beruflich weiterzubilden. Er kann gemäss den
 Modalitäten, die der Aufsichtsrat in Anlehnung an die den beiden Kantonen
 eigenen Bestimmungen beschliesst, zu Weiterbildungsaktivitäten
 angehalten werden.
-
-3
-
 Art. 52
 
 Unbefristeter Vertrag
@@ -716,80 +667,72 @@ Leistungen oder seinem Verhalten her nicht den Anforderungen der
 Funktion entspricht.
 2 Die Kündigungsgründe werden im Rahmen einer formellen Beurteilung
 des Mitarbeiters aufgestellt.
-
-13
-
-Interkantonales Gymnasium der Region Broye - Vereinbarung
-
 Art. 53
-
-412.1.8
 
 b) Verwarnung
 
 Der Entlassung muss eine schriftliche und begründete Verwarnung
 vorausgehen. Sie muss früh genug erfolgen und dem Mitarbeiter
 ermöglichen, den Anforderungen seines Postens zu entsprechen.
+
+13
+
+Interkantonales Gymnasium der Region Broye - Vereinbarung
+
+412.1.8
+
 Art. 54
-
 c) Entlassungsverfahren
-
-1
-
-Die Entlassung erfolgt im Anschluss an ein Verfahren, das vom
+1 Die Entlassung erfolgt im Anschluss an ein Verfahren, das vom
 Aufsichtsrat festgelegt wird und dem Mitarbeiter das Recht auf Anhörung
 einräumt.
 2 Die Kündigung kann mit einer Frist von drei Monaten auf das Ende eines
 Monats ausgesprochen werden.
 Art. 55
-
 Rücktritt
-
-1
-
-Der Mitarbeiter kann unter Einhaltung der vertraglich festgelegten
+1 Der Mitarbeiter kann unter Einhaltung der vertraglich festgelegten
 Kündigungsfrist zurücktreten.
 2 Die Kündigung ist eingeschrieben an die Anstellungsbehörde zu richten.
-3 Soweit nicht die Interessen des Dienstes entgegenstehen, kann die
+
+Soweit nicht die Interessen des Dienstes entgegenstehen, kann die
 Anstellungsbehörde einen Rücktritt in einer kürzeren als der vertraglich
 festgelegten Frist annehmen.
+
+3
+
 Art. 56
+
 Kündigung im gegenseitigen Einvernehmen
+
 Das Arbeitsverhältnis kann im gegenseitigen Einvernehmen auf eine
 gewählte Zeit und nach Modalitäten, die in einer Vereinbarung festgelegt
 wurden, aufgelöst werden.
 Art. 57
-
 Entlassung aus wichtigen Gründen
-
 1 Bei schweren oder wiederholten Verstössen gegen die allgemeinen und
-
 besonderen Aufgaben oder bei anderen Umständen, die nach Treu und
 Glauben der Anstellungsbehörde keine Aufrechterhaltung des
 Arbeitsverhältnisses erlauben, kann die Anstellungsbehörde die Entlassung
 aus wichtigen Gründen beschliessen.
 2 Die Entlassung aus wichtigen Gründen hat sofortige Wirkung.
 3 Das Verfahren wird vom Aufsichtsrat in einem Reglement festgelegt.
+
 Art. 58
-
 Stellenaufhebung
-
-1
-
-Bei einer Stellenaufhebung wird das Anstellungsverhältnis aufgelöst,
+1 Bei einer Stellenaufhebung wird das Anstellungsverhältnis aufgelöst,
 wenn keine Stelle im Gymnasium frei ist, die dem Können und den
 Fähigkeiten des Mitarbeiters entspricht.
 2 Die Kündigung kann mit einer Frist von sechs Monaten auf das Ende
 eines Monats ausgesprochen werden.
+3 Bei einer Kündigung bemühen sich die beiden Kantone soweit möglich,
+eine gleichwertige Stelle anzubieten.
+
 14
 
 Interkantonales Gymnasium der Region Broye - Vereinbarung
 
 412.1.8
 
-3 Bei einer Kündigung bemühen sich die beiden Kantone soweit möglich,
-
-eine gleichwertige Stelle anzubieten.
 4 Unter dem Vorbehalt von Absatz 5 hat der Mitarbeiter im Falle einer
 
 Entlassung oder Verlegung in eine geringer entlohnte Stelle Anspruch auf
@@ -811,7 +754,9 @@ Ruhestand zu treten.
 wenn dieser das Mindestalter erreicht und Anspruch auf eine volle Rente
 hat.
 Art. 60
+
 b) Altersgrenze
+
 Erreicht
 der
 Mitarbeiter
@@ -829,38 +774,32 @@ Aufsichtsrat geregelt.
 2 Dasselbe gilt für die Fälle langer Arbeitsunfähigkeit, von Tod oder
 Verschwinden.
 Art. 62
-
 Recht auf Konsultation und Information
-
-1
-
-Der Mitarbeiter hat das Recht, zu Entwürfen von reglementarischen
+1 Der Mitarbeiter hat das Recht, zu Entwürfen von reglementarischen
 Bestimmungen und zu Entwürfen von gewisser Tragweite, die ihn
 betreffen, konsultiert und darüber informiert zu werden.
 2 Der Mitarbeiter wird über die Organe und über die Personalverbände des
 Gymnasiums konsultiert.
-
+Art. 63
+Berufsverbände und Gewerkschaften
+1 Im Rahmen des Rechtes auf Konsultation und Information kann der
+Aufsichtsrat die Berufsverbände und Gewerkschaften des Gymnasiums als
+Partner anerkennen.
 15
 
 Interkantonales Gymnasium der Region Broye - Vereinbarung
 
-Art. 63
-
 412.1.8
 
-Berufsverbände und Gewerkschaften
-
-1
-
-Im Rahmen des Rechtes auf Konsultation und Information kann der
-Aufsichtsrat die Berufsverbände und Gewerkschaften des Gymnasiums als
-Partner anerkennen.
 2 Der Aufsichtrat verhandelt mit diesen Partnern, wenn er beschliesst, dem
+
 Personal gewisse Geschäfte von allgemeiner Tragweite zu unterbreiten.
 6. KAPITEL
 Betriebskosten, Budget, Rechnung und Kontrolle
 Art. 64
+
 Betriebskosten
+
 Die Betriebskosten umfassen alle für den Betrieb des Gymnasiums nötigen
 Ausgaben, ausgenommen die Kosten der Erstausrüstung und der späteren
 Investitionen, die 500 000 Franken übersteigen.
@@ -878,9 +817,7 @@ Der Aufsichtsrat genehmigt auf Antrag des Direktors die Budget- und die
 Finanzplanentwürfe, die anhand des harmonisierten Kontenplans erstellt
 werden.
 Art. 67
-
 Verteilerschlüssel
-
 Nach Abzug der Subventionen, der Einnahmen und des
 Reservefondsüberschusses wird der Nettobetriebsaufwand wie folgt auf die
 beiden Kantone aufgeteilt:
@@ -893,27 +830,27 @@ b) Der Restbetrag des Nettobetriebsaufwands wird proportional zu der am
 1. September beschlossenen Anzahl der im einzelnen Kanton
 wohnhaften Schüler aufgeteilt.
 Art. 68
-
 Verabschiedung und Bewirtschaftung des Budgets
-
 1 Das Budget wird nach dem ordentlichen Budgetgenehmigungsverfahren
-
 in beiden Kantonen verabschiedet.
+2 Das Budget wird global, nach Kontengruppen für den Personalaufwand
+auf der einen und den übrigen Aufwand auf der anderen Seite
+bewirtschaftet.
+
 16
 
 Interkantonales Gymnasium der Region Broye - Vereinbarung
 
 412.1.8
 
-2 Das Budget wird global, nach Kontengruppen für den Personalaufwand
-
-auf der einen und den übrigen Aufwand auf der anderen Seite
-bewirtschaftet.
-3 Die das Budget einer Kontengruppe übersteigenden Betriebskosten
+Die das Budget einer Kontengruppe übersteigenden Betriebskosten
 werden dem Reservefonds entnommen. Falls dies nicht genügt, beantragt
 der Aufsichtsrat bei jedem Kanton einen Zusatzkredit nach dem
 Verteilerschlüssel gemäss Artikel 67 Bst. b. Das Zusatzkreditbegehren ist
 nach dem ordentlichen Verfahren des jeweiligen Kantons einzureichen.
+
+3
+
 Art. 69
 
 Reservefonds
@@ -922,13 +859,10 @@ Reservefonds
 
 Reservefonds gutgeschrieben.
 2 Der im Fonds verfügbare Betrag darf 5 % der Nettobetriebskosten nicht
-
 übersteigen. Was darüber liegt, wird von den Betriebskosten des folgenden
 Jahres abgezogen.
 Art. 70
-
 Reglementierung
-
 Der Aufsichtsrat erlässt in Zusammenarbeit mit den Finanzdepartementen
 der beiden Kantone ein Reglement, das die Regeln für die Führung des
 Finanzhaushalts, insbesondere des Reservefonds und seiner Verwaltung,
@@ -937,18 +871,15 @@ Art. 71
 
 Kontrolle
 
-1
-
 Die allgemeine Kontrolle wird durch den Aufsichtsrat ausgeübt. Der
 Aufsichtsrat kann insbesondere die Revision in Auftrag geben.
 2 Die Rechnung des Gymnasiums wird den Kontrollen unterzogen, die von
 den Gesetzgebungen der beiden Kantone vorgesehen sind.
+1
+
 Art. 72
-
 Interparlamentarische Kommission
-
 1 Die Interparlamentarische Kommission gemäss den Artikeln 5 und 7 der
-
 Vereinbarung vom 9. März 2001 über die Aushandlung, Ratifikation,
 Ausführung und Änderung der interkantonalen Verträge und der
 Vereinbarungen der Kantone mit dem Ausland besteht aus sieben
@@ -960,18 +891,18 @@ Art. 73
 
 Vollzug der Vereinbarung
 
-1
-
 Die interparlamentarische Kommission übt über das Gymnasium eine
 koordinierte Kontrolle aus über:
+1
+
+a) die strategischen Ziele und ihre Umsetzung;
+b) die mehrjährige Finanzplanung;
 17
 
 Interkantonales Gymnasium der Region Broye - Vereinbarung
 
 412.1.8
 
-a) die strategischen Ziele und ihre Umsetzung;
-b) die mehrjährige Finanzplanung;
 c) das Jahresbudget;
 d) die Jahresrechnung;
 e) die Beurteilung der erzielten Resultate;
@@ -1000,8 +931,11 @@ drei Schiedsrichtern vor.
 die Modalitäten für die Bezeichnung der Schiedsrichter und das
 anwendbare Schiedsgerichtsverfahren enthält.
 3 Der Entscheid des Schiedsgerichts ist endgültig.
+
 Art. 76
+
 Gültigkeitsdauer der Vereinbarung
+
 Die Vereinbarung ist unbefristet.
 Art. 77
 
@@ -1010,24 +944,20 @@ Kündigung
 1 Die beiden Kantone können die Vereinbarung durch ihre Staatsräte fünf
 
 Jahre im Voraus auf Beginn eines Schuljahres kündigen.
-In diesem Fall regeln die beiden Staatsräte die Einzelheiten der
+2 In diesem Fall regeln die beiden Staatsräte die Einzelheiten der
 Auflösung.
 3 Schüler, die ihre Ausbildung vor der Kündigung der Vereinbarung
 begonnen haben, können sie zu den gleichen Bedingungen abschliessen.
-2
 
 18
 
 Interkantonales Gymnasium der Region Broye - Vereinbarung
 
-Art. 78
-
 412.1.8
 
+Art. 78
 Änderung
-
 1 Die beiden Staatsräte beurteilen innert vier Jahren seit der Eröffnung des
-
 Gymnasiums den Vollzug der Vereinbarung und schlagen gegebenenfalls
 Änderungen vor.
 2 Nach der ersten Beurteilung kann jeder Staatsrat jederzeit Änderungen
@@ -1039,9 +969,7 @@ a) Betriebskosten bis zur Eröffnung des Gymnasiums
 Bis Ende des Kalenderjahres, in dem das Gymnasium eröffnet wird, werden
 alle Betriebskosten zu gleichen Teilen auf die beiden Kantone aufgeteilt.
 Art. 80
-
 b) Erworbene Besoldungssituation
-
 Bis zur vollständigen Eröffnung des Gymnasiums kann der Aufsichtsrat zur
 Sicherstellung der Dienste erfahrene Mitarbeiter, die bei den Verwaltungen
 der beiden Kantone angestellt sind und deren Besoldung den Höchstbetrag
@@ -1062,9 +990,7 @@ Das Konkordat I vom 7. März 2000 über den Kauf des Grundstücks und die
 Studien für den Bau der Interkantonalen Mittelschule der Region Broye
 wird aufgehoben.
 Art. 83
-
 Inkrafttreten
-
 Die beiden Staatsräte werden mit dem Vollzug dieser Vereinbarung
 beauftragt. Sie legen das Datum des Inkrafttretens in einem gemeinsamen
 Beschluss fest, der ein gestaffeltes Inkrafttreten vorsehen kann.
@@ -1076,5 +1002,47 @@ Inkrafttreten für den Kanton Freiburg: 1.6.2003
 Interkantonales Gymnasium der Region Broye - Vereinbarung
 
 412.1.8
+
+Änderungstabelle – Nach Beschlussdatum
+Beschluss
+09.12.2002
+23.05.2018
+
+Berührtes Element
+Erlass
+Art. 5
+
+Änderungstyp
+Grunderlass
+geändert
+
+Inkrafttreten
+01.06.2003
+01.07.2018
+
+Quelle (ASF seit 2002)
+2003_033
+2018_036
+
+Beschluss
+09.12.2002
+23.05.2018
+
+Inkrafttreten
+01.06.2003
+01.07.2018
+
+Quelle (ASF seit 2002)
+2003_033
+2018_036
+
+Änderungstabelle – Nach Artikel
+Berührtes Element
+Erlass
+Art. 5
+
+Änderungstyp
+Grunderlass
+geändert
 
 20
