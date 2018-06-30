@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "115.11"
 title: "Reglement über die Ausübung der politischen Rechte"
 lang: "de"
-version: "2016-10-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/115.11/versions/4983/show_as_json"
+version: "2018-07-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/115.11/versions/5760/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4403"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Reglement über die Ausübung der politischen Rechte
 
 (PRR)
 
-vom 10.07.2001 (Fassung in Kraft getreten am 01.10.2016)
+vom 10.07.2001 (Fassung in Kraft getreten am 01.07.2018)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -234,9 +234,9 @@ beschliesst:
 
 <sup>2</sup> Ein Exemplar des Protokolls über die Ergebnisse jedes Urnengangs wird im Archiv der Staatskanzlei oder der Gemeinde aufbewahrt.
 
-<sup>3</sup> Die Akten der eidgenössischen, kantonalen und kommunalen Abstimmungen (Couverts, Stimmzettel, Rekapitulationstabellen usw.) werden bei der Gemeinde hinterlegt. Sie werden nach Ablauf der Beschwerdefristen gemäss den Weisungen des Staatsrats vernichtet.
+<sup>3</sup> Die Akten der Abstimmungen und Wahlen (Couverts, Stimmzettel, Listen, Rekapitulationstabellen, Stimmrechtsausweise usw.) werden bei der Gemeinde aufbewahrt.
 
-<sup>4</sup> Die Akten der eidgenössischen, kantonalen und kommunalen Wahlen (Listen, Rekapitulationstabellen usw.) werden auf dem Oberamt hinterlegt. Sie werden nach Ablauf der Beschwerdefristen gemäss den Weisungen des Staatsrats vernichtet.
+<sup>4</sup> Die Akten der eidgenössischen und kantonalen Abstimmungen und Wahlen und die Akten der Gesamterneuerungswahlen der Gemeinden werden gemäss den Weisungen der Staatskanzlei vernichtet. Die Akten der übrigen Gemeindewahlen und der Gemeindeabstimmungen werden gemäss den Weisungen des betroffenen Oberamts vernichtet.
 
 <sup>5</sup> Die vom Staatsrat insbesondere bei Beschwerden angeordneten Massnahmen bleiben vorbehalten.
 
@@ -420,6 +420,8 @@ BL/AGS 2001 f 330 / d 333
 | 19.09.2016 | Art. 27a | eingefügt | 01.10.2016 | 2016_120 |
 | 19.09.2016 | Art. 28 | geändert | 01.10.2016 | 2016_120 |
 | 19.09.2016 | Art. 3 | geändert | 01.10.2016 | 2016_120 (f) |
+| 26.06.2018 | Art. 19 Abs. 3 | geändert | 01.07.2018 | 2018_048 |
+| 26.06.2018 | Art. 19 Abs. 4 | geändert | 01.07.2018 | 2018_048 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -448,6 +450,8 @@ BL/AGS 2001 f 330 / d 333
 | Art. 16a | eingefügt | 19.09.2016 | 01.10.2016 | 2016_120 |
 | Art. 17 | geändert | 19.09.2016 | 01.10.2016 | 2016_120 |
 | Art. 18 | geändert | 19.09.2016 | 01.10.2016 | 2016_120 |
+| Art. 19 Abs. 3 | geändert | 26.06.2018 | 01.07.2018 | 2018_048 |
+| Art. 19 Abs. 4 | geändert | 26.06.2018 | 01.07.2018 | 2018_048 |
 | Art. 20a | eingefügt | 19.09.2016 | 01.10.2016 | 2016_120 |
 | Art. 21 | geändert | 19.09.2016 | 01.10.2016 | 2016_120 |
 | Art. 22 | geändert | 19.09.2016 | 01.10.2016 | 2016_120 |
