@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "545.110"
 title: "Ruhetagsgesetz"
 lang: "de"
-version: "2017-04-01"
-source: "https://www.lexfind.ch/tolv/85100/de"
+version: "2018-07-01"
+source: "https://www.lexfind.ch/tolv/85104/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17255"
 format: "pdf"
 ---
@@ -27,7 +27,7 @@ Zweck
 Das Gesetz will den Menschen an öffentlichen Ruhetagen Ruhe und Erholung
 sowie gemeinsame religiöse, soziale, kulturelle und sportliche Betätigungen
 ermöglichen.
-§2
+§22
 
 Geltungsbereich
 
@@ -38,9 +38,9 @@ Bettag, Allerheiligen und Weihnachten;
 3. Feiertage: Neujahr, Dreikönige, St. Josef, Ostermontag, Pfingstmontag,
 Auffahrt, Fronleichnam, 1. August, Maria Himmelfahrt, Maria Empfängnis,
 und Stephanstag;
-4. die von der Gemeindeversammlung bezeichneten Feiertage.
+4. die von den Stimmberechtigten bezeichneten Feiertage.
 2
-Neujahr, St. Josef, Karfreitag, Auffahrt, Fronleichnam, 1. August, Maria Himmelfahrt, Allerheiligen und Weihnachten sind im Sinne des Arbeitsgesetzes 2 den
+Neujahr, St. Josef, Karfreitag, Auffahrt, Fronleichnam, 1. August, Maria Himmelfahrt, Allerheiligen und Weihnachten sind im Sinne des Arbeitsgesetzes 3 den
 Sonntagen gleichgestellt
 1
 
@@ -51,7 +51,7 @@ Sonntags- und Feiertagsruhe
 Tätigkeiten und Veranstaltungen, welche die dem Sonn- oder Feiertag angemessene Ruhe und Würde ernstlich stören, sind untersagt.
 2
 Ausgenommen sind:
-1. Betriebsarten, die gemäss Verordnung 2 zum Arbeitsgesetz 3 vom Verbot der
+1. Betriebsarten, die gemäss Verordnung 2 zum Arbeitsgesetz 4 vom Verbot der
 Sonntagsarbeit ausgenommen sind, oder für die eine Bewilligung von Sonntagsarbeit nach dem Arbeitsgesetz vorliegt;
 2. Personenbeförderungen und dringende Warentransporte;
 3. Unaufschiebbare Arbeiten in Gärtnerei- und Landwirtschaftsbetrieben sowie
@@ -65,12 +65,12 @@ Der Gemeinderat kann aus wichtigen Gründen an Gemeindefeiertagen weitere
 Ausnahmen bewilligen.
 1
 
-SRSZ 1.2.2018
+SRSZ 1.2.2019
 
 1
 
 545.110
-§44
+§45
 
 Hohe Feiertage
 
@@ -101,7 +101,7 @@ Vollzug
 
 Der Regierungsrat erlässt Ausführungsbestimmungen und übt die Aufsicht über
 den Vollzug dieses Gesetzes aus.
-§75
+§76
 
 Strafbestimmung
 
@@ -114,18 +114,18 @@ c) wer ein Verkaufsgeschäft an öffentlichen Ruhetagen unbefugterweise offen
 hält (§ 5).
 2
 Widerrechtliche Gewinne sind nach den Bestimmungen des Schweizerischen
-Strafgesetzbuches 6 einzuziehen.
+Strafgesetzbuches 7 einzuziehen.
 1
 
 §8
 
 Änderung bisherigen Rechts
 
-1
-Die Verordnung über die öffentlichen Ruhetage vom 5. Februar 1981 7 wird
+Die Verordnung über die öffentlichen Ruhetage vom 5. Februar 1981 8 wird
 aufgehoben.
 2
-Die Verordnung über die gewerbsmässige Verwendung von Spiel- und Unterhaltungsautomaten vom 18. September 1980 8 wird wie folgt geändert:
+Die Verordnung über die gewerbsmässige Verwendung von Spiel- und Unterhaltungsautomaten vom 18. September 1980 9 wird wie folgt geändert:
+1
 
 § 9 Abs. 2
 2
@@ -133,7 +133,7 @@ Am Karfreitag, Ostersonntag, Pfingstsonntag, Eidgenössischen Bettag, Allerheili
 2
 
 545.110
-§99
+§ 9 10
 
 Referendum, Publikation, Inkrafttreten
 
@@ -141,33 +141,36 @@ Dieses Gesetz unterliegt dem Referendum gemäss §§ 34 oder 35 der Kantonsverfa
 2
 Es wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 3
-Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens. 10
+Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens. 11
 1
 
 1
-
 Dieses Gesetz wurde als dem fakultativen Referendum unterstehende Verordnung erlassen: Abl
-2001 1904 mit Änderungen vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97) und vom 14. Dezember 2016 (GS 24-92).
+2001 1904 mit Änderungen vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97), vom 14. Dezember 2016 (GS 24-92) und vom 25. Oktober 2017 (GOG, GS
+25-10j).
 2
-SR 822.11.
+Abs. 1 in der Fassung vom 25. Oktober 2017.
 3
-SR 822.112.
+SR 822.11.
 4
-Ziff. 4 in der Fassung vom 14. Dezember 2016.
+SR 822.112.
 5
-Abs. 1 Einleitungssatz in der Fassung vom 17. Dezember 2013.
+Ziff. 4 in der Fassung vom 14. Dezember 2016.
 6
-SR 311.0.
+Abs. 1 Einleitungssatz in der Fassung vom 17. Dezember 2013.
 7
-GS 17-301.
+SR 311.0.
 8
-SRSZ 542.110.
+GS 17-301.
 9
-Überschrift, Abs. 1 und 2 in der Fassung vom 17. Dezember 2013.
+SRSZ 542.110.
 10
+Überschrift, Abs. 1 und 2 in der Fassung vom 17. Dezember 2013.
+11
 1. Januar 2002 (Abl 2002 54); Änderungen vom 17. Dezember 2013 am 1. Januar 2014 (Abl
-2013 2974) und vom 14. Dezember 2016 am 1. April 2017 (Abl 2017 530) in Kraft getreten.
+2013 2974) , vom 14. Dezember 2016 am 1. April 2017 (Abl 2017 530) und vom 25. Oktober
+2017 am 1. Juli 2018 (Abl 2018 498) in Kraft getreten.
 
-SRSZ 1.2.2018
+SRSZ 1.2.2019
 
 3
