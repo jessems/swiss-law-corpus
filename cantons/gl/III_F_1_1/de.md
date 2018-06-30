@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "III F/1/1"
 title: "Kantonale Ordnungsbussenverordnung"
 lang: "de"
-version: "2017-07-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/III%20F/1/1/versions/1917/show_as_json"
+version: "2018-07-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/III%20F/1/1/versions/2050/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7642"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ III F/1/1
 
 Kantonale Ordnungsbussenverordnung
 
-Vom 17.09.2013 (Stand 01.07.2017)
+Vom 17.09.2013 (Stand 01.07.2018)
 
 Der Regierungsrat,
 
@@ -36,7 +36,7 @@ verordnet:
 <sup>2</sup> Nicht zur Anwendung gelangt das Ordnungsbussenverfahren, wenn:
 
 - a. die beschuldigte Person jemanden gefährdet oder verletzt oder erheblichen Sachschaden verursacht hat;
-- b. der beschuldigten Person eine Widerhandlung vorgeworfen wird, die im konkreten Fall offensichtlich nicht mehr leicht wiegt oder in den Artikeln 12–16 nicht aufgeführt ist;
+- b. \* der beschuldigten Person eine Widerhandlung vorgeworfen wird, die im konkreten Fall offensichtlich nicht mehr leicht wiegt;
 - c. die beschuldigte Person das Ordnungsbussenverfahren für die ihr vorgeworfene Widerhandlung oder für einen Teil der ihr vorgeworfenen Widerhandlungen ablehnt.
 
 <sup>3</sup> Liegt nur ein geringfügiges Versehen vor, kann vom zuständigen Polizei- oder Kontrollorgan von einer Ordnungsbusse abgesehen werden.
@@ -159,10 +159,7 @@ verordnet:
 - 3. Abbrennen von dürrem Gras, Streue, Schilf oder Hecken (Art. 22 Abs. 3 Kantonale Natur- und Heimatschutzverordnung
 - 4. Ausführen oder ausführen lassen gewerbsmässiger Holzernte- und Motorsägearbeiten ohne Grundausbildung (Art. 27 Einführungsgesetz zum Bundesgesetz über den Wald)[^19]
 - 5. Unrechtmässiges Entfachen von Feuer im Wald (Art. 26 Einführungsgesetz zum Bundesgesetz über den Wald)
-- 6. Unbewilligtes Einsetzen von alpfremden Dünger auf Alpen (Art. 12 Abs. 2 Kantonales Landwirtschaftsgesetz)[^20]
-- 7. Wegführen von Raufutter und Dünger von Alpen (Art. 12 Abs. 4 Kantonales Landwirtschaftsgesetz)
-- 8. Vornahme einer unbewilligten Überstossung einer Alp (Art. 13 Abs. 1 und 2 Kantonales Landwirtschaftsgesetz)
-- 9. Missachtung des Alpabfahrtstermins (Art. 14 Kantonales Landwirtschaftsgesetz)
+- 6.–9. \* …
 
 ###### Art. 15 Jagd
 
@@ -172,14 +169,14 @@ verordnet:
 - 2. Leisten von Jagdbeihilfe ohne Jagdberechtigung (Art. 24 Jagdverordnung)
 - 3. \* Unnötige Beunruhigung oder Störung des Wildes (Art. 33 Abs. 1 Jagdverordnung, Art. 5 Wildruhezonenverordnung)
 - 4. \* Verstoss gegen die Leinenpflicht (Art. 30 Abs. 1 Jagdverordnung, Art. 6 Abs. 1 Bst. a Wildruhezonenverordnung)
-- 5. Verstoss gegen den Einsatz von Jagdhunden (Art. 4 Jagdhundeverordnung)[^21]
+- 5. Verstoss gegen den Einsatz von Jagdhunden (Art. 4 Jagdhundeverordnung)[^20]
 - 6. Verstoss gegen das Führen von Hunden auf der Jagd (Art. 8 Jagdhundeverordnung)
-- 7. Verstoss gegen die Vorweisungspflicht bei markierten Tieren (Art. 7 Abs. 3 Jagdgesetz,[^22] Jagdvorschriften)
+- 7. Verstoss gegen die Vorweisungspflicht bei markierten Tieren (Art. 7 Abs. 3 Jagdgesetz,[^21] Jagdvorschriften)
 - 8. Unvollständiges Ausfüllen der Abschussmeldung ohne die zwingenden Angaben wie Geschlecht des Schalenwildes, Laktationszustand des Gesäuges (Art. 7 Abs. 3 Jagdgesetz; Jagdvorschriften)
 - 9. Nichtmitführen der Abschussmeldung oder des Abschusskontrollbuches während dem Wildtransport (Art. 7 Abs. 3 Jagdgesetz; Jagdvorschriften)
 - 10. Verstoss gegen die Bestimmungen über die Benützung von Motorfahrzeugen (Art. 7 Abs. 3 Jagdgesetz; Jagdvorschriften)
 - 11. Verstoss gegen die Deklarationspflicht von Fahrzeugen inklusive unerlaubtes Parkieren auf Waldstrassen während der Jagd (Art. 7 Abs. 3 Jagdgesetz; Jagdvorschriften)
-- 12. Verstoss gegen die Kennzeichnungspflicht von Katasterfallen (Art. 7 Abs. 3 Jagdgesetz; Jagdvorschriften)
+- 12. Verstoss gegen die Kennzeichnungspflicht von Kastenfallen (Art. 7 Abs. 3 Jagdgesetz; Jagdvorschriften)
 - 13. \* Betreten der Wildruhezonen mit Hängegleitern, Fallschirmen und ähnlichen Fluggeräten (Art. 6 Abs. 1 Bst. c Wildruhezonenverordnung)
 - 14. \* Starten, Landen und Überfliegen mit unbemannten Fluggeräten bis 30 Kilogramm (Art. 6 Abs. 1 Bst. d Wildruhezonenverordnung)
 
@@ -191,8 +188,8 @@ verordnet:
 - 2. Missachtung eines Uferbegehungsverbotes (Art. 13 Abs. 3 Kantonales Fischereigesetz)
 - 3. Betreten und Befischen von Schilfgebieten in stehenden Gewässern (Art. 14 Kantonales Fischereigesetz)
 - 4. Das freie Laufenlassen von Enten und Gänsen in öffentlichen Gewässern vom 1. Oktober bis 31. März (Art. 16 Kantonales Fischereigesetz)
-- 5. Nichtmitführen des Fischereipatentes (Art. 10 Abs. 1 Verordnung über die Fischerei)[^23]
-- 6. \* Verstoss gegen die zulässige Anzahl Angelgeräte (Art. 1 Abs. 2 Verordnung über die Fischerei; Art. 6 Abs. 2 Verordnung über den Vollzug zur Fischereigesetzgebung[^24])
+- 5. Nichtmitführen des Fischereipatentes (Art. 10 Abs. 1 Verordnung über die Fischerei)[^22]
+- 6. \* Verstoss gegen die zulässige Anzahl Angelgeräte (Art. 1 Abs. 2 Verordnung über die Fischerei; Art. 6 Abs. 2 Verordnung über den Vollzug zur Fischereigesetzgebung[^23])
 - 7. \* Fischen von einem Boot oder einem anderen schwimmenden Gegenstand aus (ausser im Klöntalersee) (Art. 9 Abs. 1 Verordnung über den Vollzug zur Fischereigesetzgebung)
 - 8. \* Verstoss gegen das Wat- und Betretungsverbot (Art. 14 Abs. 2 Verordnung über den Vollzug zur Fischereigesetzgebung)
 - 9. \* Verstoss gegen das Nachtfangverbot (Art. 14 Abs. 1 Verordnung über den Vollzug zur Fischereigesetzgebung)
@@ -225,12 +222,22 @@ SBE 2013 36
 | 25.10.2016 | 01.07.2017 | Art. 15 Abs. 1, 4. | geändert | SBE 2016 31 |
 | 25.10.2016 | 01.07.2017 | Art. 15 Abs. 1, 13. | eingefügt | SBE 2016 31 |
 | 25.10.2016 | 01.07.2017 | Art. 15 Abs. 1, 14. | eingefügt | SBE 2016 31 |
+| 26.06.2018 | 01.07.2018 | Art. 2 Abs. 2, b. | geändert | SBE 2018 19 |
+| 26.06.2018 | 01.07.2018 | Art. 14 Abs. 1, 6. | aufgehoben | SBE 2018 19 |
+| 26.06.2018 | 01.07.2018 | Art. 14 Abs. 1, 7. | aufgehoben | SBE 2018 19 |
+| 26.06.2018 | 01.07.2018 | Art. 14 Abs. 1, 8. | aufgehoben | SBE 2018 19 |
+| 26.06.2018 | 01.07.2018 | Art. 14 Abs. 1, 9. | aufgehoben | SBE 2018 19 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | Erlass | 17.09.2013 | 01.01.2014 | Erstfassung | SBE 2013 36 |
+| Art. 2 Abs. 2, b. | 26.06.2018 | 01.07.2018 | geändert | SBE 2018 19 |
+| Art. 14 Abs. 1, 6. | 26.06.2018 | 01.07.2018 | aufgehoben | SBE 2018 19 |
+| Art. 14 Abs. 1, 7. | 26.06.2018 | 01.07.2018 | aufgehoben | SBE 2018 19 |
+| Art. 14 Abs. 1, 8. | 26.06.2018 | 01.07.2018 | aufgehoben | SBE 2018 19 |
+| Art. 14 Abs. 1, 9. | 26.06.2018 | 01.07.2018 | aufgehoben | SBE 2018 19 |
 | Art. 15 Abs. 1, 3. | 25.10.2016 | 01.07.2017 | geändert | SBE 2016 31 |
 | Art. 15 Abs. 1, 4. | 25.10.2016 | 01.07.2017 | geändert | SBE 2016 31 |
 | Art. 15 Abs. 1, 13. | 25.10.2016 | 01.07.2017 | eingefügt | SBE 2016 31 |
@@ -263,8 +270,7 @@ SBE 2013 36
 [^17]: GS VIII B/21/1
 [^18]: GS VIII B/1/3
 [^19]: GS IX E/1/1
-[^20]: GS IX D/1/1
-[^21]: GS VI E/212/3
-[^22]: GS VI E/211/1
-[^23]: GS VI E/31/2
-[^24]: GS VI E/31/3
+[^20]: GS VI E/212/3
+[^21]: GS VI E/211/1
+[^22]: GS VI E/31/2
+[^23]: GS VI E/31/3
