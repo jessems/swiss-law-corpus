@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "860.111"
 title: "Verordnung über die öffentliche Sozialhilfe"
 lang: "de"
-version: "2018-04-01"
-source: "https://www.lexfind.ch/tolv/102364/de"
+version: "2018-07-01"
+source: "https://www.lexfind.ch/tolv/102371/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19815"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 über die öffentliche Sozialhilfe (Sozialhilfeverordnung, SHV)
-vom 24.10.2001 (Stand 01.04.2018)
+vom 24.10.2001 (Stand 01.07.2018)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 13 Buchstabe d, Artikel 18 Absatz 2, Artikel 20 Absatz 3, Artikel 31 Absatz 1, Artikel 47 Absatz 3, Artikel 48 Absatz 3, Artikel 74 Absatz 3,
@@ -237,6 +237,9 @@ Art. 7
 4 Ernennung, Amtsdauer, Organisation und Geschäftsgang *
 1
 Die Mitglieder der Kommission werden auf Antrag der GEF vom Regierungsrat ernannt. Sie können sich im Verhinderungsfall an Sitzungen vertreten lassen. *
+1a
+
+Der Berner Jura und die französischsprachige Bevölkerung des Verwaltungskreises Biel/Bienne müssen angemessen vertreten sein. *
 2
 
 Die Amtsdauer beträgt vier Jahre. Die Mitglieder sind wieder wählbar. *
@@ -276,7 +279,6 @@ c*
 d*
 e*
 f*
-
 1)
 
 eine Person
@@ -3964,6 +3966,8 @@ Beschluss
 09.02.2018
 09.02.2018
 09.02.2018
+23.05.2018
+23.05.2018
 
 44
 Inkrafttreten
@@ -4000,6 +4004,8 @@ Inkrafttreten
 01.01.2018
 01.01.2018
 01.01.2018
+01.07.2018
+01.07.2018
 
 Element
 Art. 25a Abs. 1, e
@@ -4035,6 +4041,8 @@ Art. 34d Abs. 1
 Art. 34e Abs. 1
 Art. 34f Abs. 1
 Art. 34g Abs. 1
+Art. 7 Abs. 1
+Art. 7 Abs. 1a
 
 Änderung
 geändert
@@ -4070,6 +4078,8 @@ geändert
 geändert
 geändert
 geändert
+geändert
+eingefügt
 
 BAG-Fundstelle
 16-065
@@ -4105,6 +4115,8 @@ BAG-Fundstelle
 18-016
 18-016
 18-016
+18-043
+18-043
 
 45
 
@@ -4350,6 +4362,8 @@ Art. 6 Abs. 2
 Art. 6 Abs. 3
 Art. 7
 Art. 7 Abs. 1
+Art. 7 Abs. 1
+Art. 7 Abs. 1a
 Art. 7 Abs. 2
 Art. 7 Abs. 3
 Art. 7 Abs. 4
@@ -4376,8 +4390,6 @@ Art. 8a Abs. 1
 Art. 8a Abs. 1
 Art. 8a Abs. 2
 Art. 8a Abs. 2
-Art. 8a Abs. 2
-Art. 8a Abs. 2
 
 46
 Beschluss
@@ -4398,6 +4410,8 @@ Beschluss
 02.11.2011
 02.11.2011
 02.11.2011
+23.05.2018
+23.05.2018
 02.11.2011
 02.11.2011
 02.11.2011
@@ -4424,8 +4438,6 @@ Beschluss
 27.04.2016
 17.01.2007
 27.10.2010
-04.12.2013
-27.04.2016
 
 Inkrafttreten
 01.01.2012
@@ -4445,6 +4457,8 @@ Inkrafttreten
 01.01.2012
 01.01.2012
 01.01.2012
+01.07.2018
+01.07.2018
 01.01.2012
 01.01.2012
 01.01.2012
@@ -4471,8 +4485,6 @@ Inkrafttreten
 01.05.2016
 01.04.2007
 01.01.2011
-01.01.2014
-01.05.2016
 
 Änderung
 geändert
@@ -4492,6 +4504,8 @@ eingefügt
 eingefügt
 Titel geändert
 geändert
+geändert
+eingefügt
 geändert
 geändert
 eingefügt
@@ -4518,8 +4532,6 @@ geändert
 aufgehoben
 eingefügt
 geändert
-geändert
-geändert
 
 BAG-Fundstelle
 11-132
@@ -4539,6 +4551,8 @@ BAG-Fundstelle
 11-132
 11-132
 11-132
+18-043
+18-043
 11-132
 11-132
 11-132
@@ -4565,11 +4579,11 @@ BAG-Fundstelle
 16-036
 07-26
 10-100
-14-10
-16-036
 
 47
 Element
+Art. 8a Abs. 2
+Art. 8a Abs. 2
 Art. 8a Abs. 2, a
 Art. 8a Abs. 2, a
 Art. 8a Abs. 2, a
@@ -4613,11 +4627,11 @@ Art. 8h Abs. 2
 Art. 8h Abs. 3
 Art. 8i
 Art. 8k
-Art. 8l
-Art. 8m
 
 860.111
 Beschluss
+04.12.2013
+27.04.2016
 27.10.2010
 04.12.2013
 27.04.2016
@@ -4661,10 +4675,10 @@ Beschluss
 02.11.2011
 23.10.2013
 23.10.2013
-23.10.2013
-23.10.2013
 
 Inkrafttreten
+01.01.2014
+01.05.2016
 01.01.2011
 01.01.2014
 01.05.2016
@@ -4708,10 +4722,10 @@ Inkrafttreten
 01.01.2012
 01.01.2014
 01.01.2014
-01.01.2014
-01.01.2014
 
 Änderung
+geändert
+geändert
 eingefügt
 geändert
 aufgehoben
@@ -4751,14 +4765,14 @@ eingefügt
 geändert
 eingefügt
 geändert
-eingefügt
-eingefügt
 eingefügt
 eingefügt
 eingefügt
 eingefügt
 
 BAG-Fundstelle
+14-10
+16-036
 10-100
 14-10
 16-036
@@ -4802,11 +4816,11 @@ BAG-Fundstelle
 11-132
 13-92
 13-92
-13-92
-13-92
 
 860.111
 Element
+Art. 8l
+Art. 8m
 Art. 10a
 Art. 11
 Art. 11
@@ -4850,11 +4864,11 @@ Art. 25a Abs. 1, d
 Art. 25a Abs. 1, d
 Art. 25a Abs. 1, d
 Art. 25a Abs. 1, d
-Art. 25a Abs. 1, d
-Art. 25a Abs. 1, e
 
 48
 Beschluss
+23.10.2013
+23.10.2013
 02.11.2011
 17.09.2003
 20.10.2004
@@ -4898,10 +4912,10 @@ Beschluss
 17.09.2014
 16.09.2015
 19.10.2016
-13.12.2017
-29.05.2013
 
 Inkrafttreten
+01.01.2014
+01.01.2014
 01.01.2012
 01.01.2004
 01.01.2005
@@ -4945,28 +4959,28 @@ Inkrafttreten
 01.01.2015
 01.01.2016
 01.01.2017
-01.01.2018
-01.01.2013
 
 Änderung
 eingefügt
-geändert
-Titel geändert
-geändert
-geändert
-geändert
-eingefügt
-Titel geändert
 eingefügt
 eingefügt
-eingefügt
-Titel geändert
 geändert
 geändert
 Titel geändert
 geändert
 geändert
 eingefügt
+Titel geändert
+eingefügt
+eingefügt
+eingefügt
+Titel geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+eingefügt
 geändert
 geändert
 Titel geändert
@@ -4981,8 +4995,6 @@ eingefügt
 eingefügt
 geändert
 eingefügt
-geändert
-geändert
 geändert
 geändert
 geändert
@@ -4996,6 +5008,8 @@ geändert
 geändert
 
 BAG-Fundstelle
+13-92
+13-92
 11-132
 03-88
 04-82
@@ -5039,16 +5053,16 @@ BAG-Fundstelle
 14-85
 15-79
 16-065
-17-068
-13-44
 
 49
 Element
+Art. 25a Abs. 1, d
 Art. 25a Abs. 1, e
 Art. 25a Abs. 1, e
 Art. 25a Abs. 1, e
 Art. 25a Abs. 1, e
 Art. 25a Abs. 1, e
+Art. 25a Abs. 1, e
 Art. 25a Abs. 1, f
 Art. 25a Abs. 1, f
 Art. 25a Abs. 1, f
@@ -5085,17 +5099,11 @@ Art. 25a Abs. 1, l
 Art. 25a Abs. 1, l
 Art. 25a Abs. 1, l
 Art. 25a Abs. 1, l
-Art. 25a Abs. 1, m
-Art. 25a Abs. 1, m
 Art. 25a Abs. 1, m
 Art. 25a Abs. 1, m
 
 860.111
 Beschluss
-04.12.2013
-17.09.2014
-16.09.2015
-19.10.2016
 13.12.2017
 29.05.2013
 04.12.2013
@@ -5137,12 +5145,12 @@ Beschluss
 04.12.2013
 17.09.2014
 16.09.2015
+19.10.2016
+13.12.2017
+29.05.2013
+04.12.2013
 
 Inkrafttreten
-01.01.2014
-01.01.2015
-01.01.2016
-01.01.2017
 01.01.2018
 01.01.2013
 01.01.2014
@@ -5184,6 +5192,10 @@ Inkrafttreten
 01.01.2014
 01.01.2015
 01.01.2016
+01.01.2017
+01.01.2018
+01.01.2013
+01.01.2014
 
 Änderung
 geändert
@@ -5233,10 +5245,6 @@ geändert
 geändert
 
 BAG-Fundstelle
-14-10
-14-85
-15-79
-16-065
 17-068
 13-44
 14-10
@@ -5278,9 +5286,15 @@ BAG-Fundstelle
 14-10
 14-85
 15-79
+16-065
+17-068
+13-44
+14-10
 
 860.111
 Element
+Art. 25a Abs. 1, m
+Art. 25a Abs. 1, m
 Art. 25a Abs. 1, m
 Art. 25a Abs. 1, m
 Art. 25b
@@ -5324,11 +5338,11 @@ Art. 33 Abs. 2, a
 Art. 33 Abs. 2, b
 Art. 33 Abs. 2, c
 Art. 33 Abs. 2, c
-Art. 33 Abs. 3
-Art. 33 Abs. 3, a
 
 50
 Beschluss
+17.09.2014
+16.09.2015
 19.10.2016
 13.12.2017
 02.11.2011
@@ -5372,10 +5386,10 @@ Beschluss
 20.10.2004
 20.10.2004
 02.11.2011
-20.10.2004
-20.10.2004
 
 Inkrafttreten
+01.01.2015
+01.01.2016
 01.01.2017
 01.01.2018
 01.01.2012
@@ -5419,10 +5433,10 @@ Inkrafttreten
 01.01.2005
 01.01.2005
 01.01.2012
-01.01.2005
-01.01.2005
 
 Änderung
+geändert
+geändert
 geändert
 geändert
 eingefügt
@@ -5466,10 +5480,10 @@ geändert
 geändert
 geändert
 geändert
-geändert
-eingefügt
 
 BAG-Fundstelle
+14-85
+15-79
 16-065
 17-068
 11-132
@@ -5513,11 +5527,11 @@ BAG-Fundstelle
 04-82
 04-82
 11-132
-04-82
-04-82
 
 51
 Element
+Art. 33 Abs. 3
+Art. 33 Abs. 3, a
 Art. 33 Abs. 3, b
 Art. 33 Abs. 3, b
 Art. 33 Abs. 3, c
@@ -5561,11 +5575,11 @@ Art. 34 Abs. 3
 Art. 34 Abs. 3
 Art. 34 Abs. 4
 Art. 34 Abs. 4
-Art. 34 Abs. 5
-Art. 34a
 
 860.111
 Beschluss
+20.10.2004
+20.10.2004
 20.10.2004
 04.12.2013
 20.10.2004
@@ -5609,10 +5623,10 @@ Beschluss
 25.01.2016
 21.09.2005
 02.11.2011
-04.12.2013
-04.12.2013
 
 Inkrafttreten
+01.01.2005
+01.01.2005
 01.01.2005
 01.01.2015
 01.01.2005
@@ -5656,10 +5670,10 @@ Inkrafttreten
 01.01.2016
 01.01.2006
 01.01.2013
-01.01.2015
-01.01.2015
 
 Änderung
+geändert
+eingefügt
 eingefügt
 aufgehoben
 eingefügt
@@ -5703,10 +5717,10 @@ geändert
 geändert
 geändert
 geändert
-geändert
-eingefügt
 
 BAG-Fundstelle
+04-82
+04-82
 04-82
 14-10
 04-82
@@ -5750,11 +5764,11 @@ BAG-Fundstelle
 16-009
 05-110
 11-132
-14-10
-14-10
 
 860.111
 Element
+Art. 34 Abs. 5
+Art. 34a
 Art. 34a
 Art. 34a Abs. 1
 Art. 34a Abs. 1, a
@@ -5798,11 +5812,11 @@ Art. 38 Abs. 2
 Art. 38 Abs. 3
 Art. 38 Abs. 3
 Art. 38 Abs. 3
-Art. 38 Abs. 4
-Art. 38 Abs. 4
 
 52
 Beschluss
+04.12.2013
+04.12.2013
 19.10.2016
 29.10.2014
 29.10.2014
@@ -5846,10 +5860,10 @@ Beschluss
 20.10.2004
 19.09.2012
 04.12.2013
-20.10.2004
-02.11.2011
 
 Inkrafttreten
+01.01.2015
+01.01.2015
 01.01.2017
 01.01.2015
 01.01.2015
@@ -5893,10 +5907,10 @@ Inkrafttreten
 01.01.2005
 01.01.2013
 01.01.2015
-01.01.2005
-01.01.2013
 
 Änderung
+geändert
+eingefügt
 aufgehoben
 geändert
 eingefügt
@@ -5926,8 +5940,8 @@ aufgehoben
 geändert
 geändert
 eingefügt
+geändert
 Titel geändert
-geändert
 aufgehoben
 aufgehoben
 geändert
@@ -5940,10 +5954,10 @@ geändert
 geändert
 geändert
 geändert
-eingefügt
-aufgehoben
 
 BAG-Fundstelle
+14-10
+14-10
 16-063
 14-107
 14-107
@@ -5987,11 +6001,11 @@ BAG-Fundstelle
 04-82
 12-78
 14-10
-04-82
-11-132
 
 53
 Element
+Art. 38 Abs. 4
+Art. 38 Abs. 4
 Art. 38 Abs. 4
 Art. 38 Abs. 5
 Art. 38 Abs. 5
@@ -6035,11 +6049,11 @@ Art. 41c
 Art. 42
 Art. 42 Abs. 1
 Art. 42 Abs. 2
-Art. 42 Abs. 2
-Art. 42 Abs. 3
 
 860.111
 Beschluss
+20.10.2004
+02.11.2011
 04.12.2013
 04.03.2009
 02.11.2011
@@ -6083,10 +6097,10 @@ Beschluss
 20.10.2004
 20.10.2004
 20.10.2004
-27.10.2010
-20.10.2004
 
 Inkrafttreten
+01.01.2005
+01.01.2013
 01.01.2015
 01.01.2009
 01.01.2013
@@ -6129,11 +6143,11 @@ Inkrafttreten
 01.01.2017
 01.01.2005
 01.01.2005
-01.01.2005
-01.01.2011
 01.01.2005
 
 Änderung
+eingefügt
+aufgehoben
 geändert
 eingefügt
 aufgehoben
@@ -6177,10 +6191,10 @@ Titel geändert
 Titel geändert
 geändert
 geändert
-geändert
-eingefügt
 
 BAG-Fundstelle
+04-82
+11-132
 14-10
 09-31
 11-132
@@ -6223,12 +6237,12 @@ BAG-Fundstelle
 16-063
 04-82
 04-82
-04-82
-10-100
 04-82
 
 860.111
 Element
+Art. 42 Abs. 2
+Art. 42 Abs. 3
 Art. 42 Abs. 4
 Art. 44 Abs. 1
 Art. 44 Abs. 2a
@@ -6265,6 +6279,8 @@ Anhang 6
 
 54
 Beschluss
+27.10.2010
+20.10.2004
 20.10.2004
 19.10.2016
 19.10.2016
@@ -6300,6 +6316,8 @@ Beschluss
 23.10.2013
 
 Inkrafttreten
+01.01.2011
+01.01.2005
 01.01.2005
 01.01.2017
 01.01.2017
@@ -6335,6 +6353,8 @@ Inkrafttreten
 01.01.2014
 
 Änderung
+geändert
+eingefügt
 eingefügt
 geändert
 eingefügt
@@ -6370,6 +6390,8 @@ Inhalt geändert
 Inhalt geändert
 
 BAG-Fundstelle
+10-100
+04-82
 04-82
 16-063
 16-063
