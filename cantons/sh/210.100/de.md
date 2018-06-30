@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "210.100"
 title: "Gesetz über die Einführung des Schweizerischen Zivilgesetzbuches"
 lang: "de"
-version: "2016-05-01"
-source: "https://www.lexfind.ch/tolv/72944/de"
+version: "2018-07-01"
+source: "https://www.lexfind.ch/tolv/72947/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14429"
 format: "pdf"
 ---
@@ -732,7 +732,7 @@ das Verhandlungsprotokoll und redigieren die Entscheide.
 
 Schaffhauser Rechtsbuch 1997
 
-1/2016
+1/2019
 
 15
 
@@ -761,9 +761,9 @@ Art. 52 104)
 1 Falls eine Anordnung der Kindes- und Erwachsenenschutzbehörde eine Änderung des Eintrags im Einwohnerregister zur Folge
 hat, informiert die Behörde die Register führende Gemeinde.
 2 Vor der Anordnung von kindes- und erwachsenenschutzrechtlichen Massnahmen mit voraussichtlich erheblicher Kostenfolge für
-die Gemeinden, insbesondere bei Fremdplatzierungen, wird die
-zuständige Berufsbeistandschaft sowie die betroffene Gemeinde in
-der Regel informiert. Vorsorgliche Massnahmen bleiben vorbehalten.
+die Gemeinden, insbesondere bei Fremdplatzierungen, werden die
+zuständige Berufsbeistandschaft informiert sowie die betroffene
+Gemeinde zur Stellungnahme eingeladen. Vorsorgliche Massnahmen bleiben vorbehalten. 116)
 
 h)
 
@@ -2011,7 +2011,7 @@ Nachlässe von Todesfällen vor Inkrafttreten dieser Gesetzesänderung werden na
 
 Schaffhauser Rechtsbuch 1997
 
-1/2017
+1/2019
 
 45
 
@@ -2025,6 +2025,8 @@ Nachlässe von Todesfällen vor Inkrafttreten dieser Gesetzesänderung werden na
 115) Eingefügt durch G vom 10. November 2014, in Kraft getreten am
 1. Mai 2016 (Amtsblatt 2014, S. 1655, Amtsblatt 2016, S. 283);
 Nachlässe von Todesfällen vor Inkrafttreten dieser Gesetzesänderung werden nach dem bisherigen Recht abgewickelt.
+116) Fassung gemäss G vom 22. Januar 2018, in Kraft getreten am
+1. Juli 2018 (Amtsblatt 2018, S. 144, 1100).
 
 46
 
