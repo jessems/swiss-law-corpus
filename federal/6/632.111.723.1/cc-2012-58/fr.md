@@ -4,8 +4,8 @@ sr: "632.111.723.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/58"
 title: "Ordonnance du DFF du 9 janvier 2012 sur les taux des contributions à l'exportation de produits agricoles de base"
 lang: "fr"
-version: "2018-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/58/20180501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2012-58-20180501-fr-pdf-a.pdf"
+version: "2018-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/58/20180701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2012-58-20180701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ de produits agricoles de base
 
 632.111.723.1
 
-du 9 janvier 2012 (Etat le 1er mai 2018)
+du 9 janvier 2012 (Etat le 1er juillet 2018)
 
 Le Département fédéral des finances (DFF),
 vu les art. 6, al. 2 à 4, et 7, al. 1, de l’ordonnance du 23 novembre 2011 sur les
@@ -38,10 +38,10 @@ Exportations vers des pays déterminés
 
 Ceuta et Melilla et des enclaves douanières suisses sont assimilées aux exportations
 vers les Etats membres de l’UE.
-2 Pour les marchandises exportées qui sont importées dans dans le pays de destina-
+2 Pour les marchandises exportées qui sont importées dans le pays de destination le
 
-tion le cadre d’un accord bilatéral avec la Suisse, les taux des contributions à
-l’exportation sont soumis aux dispositions de cet accord.
+cadre d’un accord bilatéral avec la Suisse, les taux des contributions à l’exportation
+sont soumis aux dispositions de cet accord.
 Art. 3
 
 Abrogation du droit en vigueur
@@ -149,25 +149,25 @@ prot. n° 26
 Différence de prix
 déterminante Suisse – UE
 
-247.40
-303.95
-474.45
+240.75
+283.00
+364.15
 
-185.55
-227.95
-355.85
+192.60
+226.40
+291.35
 
 198.80
 226.55
 368.20
 
-185.55
-226.55
-355.85
+192.60
+226.40
+291.35
 
-25
-25
-25
+20
+20
+20
 
  
 
@@ -203,21 +203,21 @@ réduction
 Différence de prix déterminante Suisse –
 autres pays
 
-240.85
-309.75
-541.10
+232.50
+285.60
+503.15
 
-25
-25
-25
+20
+20
+20
 
-180.65
-232.30
-405.85
+186.00
+228.50
+402.55
 
-180.65
-232.30
-405.85
+186.00
+228.50
+402.55
 
 fr./100 kg
 
@@ -225,8 +225,8 @@ fr./100 kg
 monde
 
 Nouvelle teneur selon le ch. I de l’O du DFF du 2 juin 2014 (RO 2014 1395). Mise
-à jour selon le ch. I de l’O du DFF du 9 mai 2018, en vigueur depuis le 1er mai 2018
-(RO 2018 2163).
+à jour selon le ch. I de l’O du DFF du 17 juil. 2018, en vigueur depuis le 1er juil. 2018
+(RO 2018 2969).
 RS 632.10, annexe
 Prot. no 2 du 22 juillet 1972 concernant certains produits agricoles transformés
 (RS 0.632.401.2).
@@ -279,11 +279,11 @@ b
 
 =
 
-353.10
+332.50
 
 =
 
-538.90
+559.80
 
 3.2 Exportations vers d’autres pays, sous réserve de l’art. 2, al. 2
 Taux en fr.
@@ -323,11 +323,11 @@ MMP
 
 =
 
-389.40
+359.40
 
 =
 
-542.20
+540.20
 
 VMP
 
@@ -373,11 +373,11 @@ VMP
 
 =
 
-428.30
+348.70
 
 =
 
-460.70
+543.00
 
 BUT
 
@@ -427,11 +427,11 @@ VMP
 
 =
 
-489.80
+485.90
 
 =
 
-419.80
+408.60
 
 BUT
 
@@ -465,10 +465,10 @@ les Etats membres de l’UE
 Pour les exportations
 vers les autres pays
 
-41 %
+39 %
 15 %
 
-30 %
+33 %
 15 %
 
 Taux des contributions à l’exportation de produits agricoles de base.
@@ -511,24 +511,24 @@ les Etats membres de l’UE
 Pour les exportations
 vers les autres pays
 
-46.85a
-46.85a
-46.85a
-46.85a
-46.85a
-46.85a
-46.85a
-46.85a
+45.65a
+45.65a
+45.65a
+45.65a
+45.65a
+45.65a
+45.65a
+45.65a
 25.90c
 
-45.25b
-45.25b
-45.25b
-45.25b
-45.25b
-45.25b
-45.25b
-45.25b
+43.00b
+43.00b
+43.00b
+43.00b
+43.00b
+43.00b
+43.00b
+43.00b
 25.90c
 
 Le taux des contributions à l’exportation se calcule sur la base de la
