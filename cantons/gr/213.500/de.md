@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "213.500"
 title: "Zivilstandsverordnung des Kantons Graubünden"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/49029/de"
+version: "2018-07-01"
+source: "https://www.lexfind.ch/tolv/208081/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9247"
 format: "pdf"
 ---
@@ -12,10 +12,10 @@ format: "pdf"
 213.500
 
 Zivilstandsverordnung des Kantons Graubünden (KZStV)
-Vom 20. März 2007 (Stand 1. Januar 2018)
+Vom 20. März 2007 (Stand 1. Juli 2018)
 
 Gestützt auf Art. 45 der Kantonsverfassung1) und Art. 20 des Einführungsgesetzes
-zum Schweizerischen Zivilgesetzbuch 2)
+zum Schweizerischen Zivilgesetzbuch2)
 von der Regierung erlassen am 20. März 2007
 
 1. Allgemeine Bestimmungen
@@ -73,7 +73,7 @@ erwerben. Die kantonale Aufsichtsbehörde kann diese Frist in begründeten Ausna
 Art. 4
 2. Stellvertretung
 1
-Mit Zustimmung der Trägerschaft kann eine Zivilstandsbeamtin oder ein Zivilstandsbeamter mit der Stellvertretung eines anderen Zivilstandskreises betraut wer den. *
+Mit Zustimmung der Trägerschaft kann eine Zivilstandsbeamtin oder ein Zivilstandsbeamter mit der Stellvertretung eines anderen Zivilstandskreises betraut werden. *
 2
 Bei Vorliegen besonderer Umstände bezeichnet die kantonale Aufsichtsbehörde
 eine ausserordentliche Stellvertretung. Dabei kann der Aufgabenbereich den besonderen Umständen angepasst werden.
@@ -90,7 +90,7 @@ Amtsräume und Öffnungszeiten
 Die Trägerschaft stellt dem Zivilstandsamt mindestens ein würdiges Lokal zur Vornahme der Trauungen und zur Beurkundung von eingetragenen Partnerschaften sowie zweckdienliche Räumlichkeiten für die übrigen zivilstandsamtlichen Tätigkeiten
 zur Verfügung. *
 2
-Sie legt die Öffnungszeiten des Zivilstandsamtes und die Zeiten fest, während de nen Brautleute getraut und eingetragene Partnerschaften beurkundet werden. *
+Sie legt die Öffnungszeiten des Zivilstandsamtes und die Zeiten fest, während denen Brautleute getraut und eingetragene Partnerschaften beurkundet werden. *
 3
 Sie bestimmt einen Samstag pro Monat, an dem Trauungen und Beurkundungen
 von eingetragenen Partnerschaften durchgeführt werden können. Dabei sind die bezeichneten Lokale bedarfsgerecht zu berücksichtigen. Bei Streitigkeiten entscheidet
@@ -210,9 +210,9 @@ Art. 14a *
 Hinweis auf Herkunft bei Bürgerrecht (Klammerzusatz)
 1. Antrag
 1
-Anträge gemäss Artikel 89 Absatz 2bis des Gemeindegesetzes des Kantons Graubünden1) sind auf dem amtlichen Formular unter Beilage einer Kopie des Reisepasses oder der Identitätskarte bei dem für den Heimatort zuständigen Zivilstandsamt
-einzureichen. Nicht im Kanton Graubünden wohnhafte Personen haben zusätzlich
-eine Wohnsitzbestätigung beizulegen.
+Anträge gemäss Artikel 71 Absatz 3 des Gemeindegesetzes des Kantons Graubünden1) sind auf dem amtlichen Formular unter Beilage einer Kopie des Reisepasses
+oder der Identitätskarte bei dem für den Heimatort zuständigen Zivilstandsamt einzureichen. Nicht im Kanton Graubünden wohnhafte Personen haben zusätzlich eine
+Wohnsitzbestätigung beizulegen. *
 2
 Eheleute oder Personen, die in einer eingetragenen Partnerschaft leben, können ein
 gemeinsames Gesuch stellen, wenn die gleiche frühere Heimatgemeinde in Klammern eingetragen werden soll.
@@ -237,7 +237,7 @@ Im Übrigen sind die Bestimmungen der Verordnung über die Kosten in Verwaltungs
 Art. 15
 Beschwerdeverfahren
 1
-Das Beschwerdeverfahren richtet sich nach den Bestimmungen des Verwaltungs rechtspflegegesetzes 3) über die Verwaltungsbeschwerde.
+Das Beschwerdeverfahren richtet sich nach den Bestimmungen des Verwaltungsrechtspflegegesetzes3) über die Verwaltungsbeschwerde.
 
 3. Schlussbestimmungen
 Art. 16
@@ -317,6 +317,7 @@ Beschluss
 12.12.2017
 12.12.2017
 12.12.2017
+20.02.2018
 
 Inkrafttreten
 01.04.2007
@@ -360,6 +361,7 @@ Inkrafttreten
 01.01.2018
 01.01.2018
 01.01.2018
+01.07.2018
 
 Element
 Erlass
@@ -403,6 +405,7 @@ Art. 1 Abs. 2, 6.
 Art. 1 Abs. 2, 10.
 Art. 14a
 Art. 14b
+Art. 14a Abs. 1
 
 Änderung
 Erstfassung
@@ -446,6 +449,7 @@ geändert
 geändert
 eingefügt
 eingefügt
+geändert
 
 AGS Fundstelle
 2015-043
@@ -482,6 +486,7 @@ AGS Fundstelle
 2017-044
 2017-044
 2017-044
+2018-003
 
 7
 
@@ -529,6 +534,7 @@ Art. 11
 Art. 12 Abs. 1
 Art. 14
 Art. 14a
+Art. 14a Abs. 1
 Art. 14b
 
 8
@@ -574,6 +580,7 @@ Beschluss
 21.12.2010
 01.12.2015
 12.12.2017
+20.02.2018
 12.12.2017
 
 Inkrafttreten
@@ -617,6 +624,7 @@ Inkrafttreten
 01.01.2011
 01.01.2016
 01.01.2018
+01.07.2018
 01.01.2018
 
 Änderung
@@ -660,6 +668,7 @@ totalrevidiert
 geändert
 aufgehoben
 eingefügt
+geändert
 eingefügt
 
 AGS Fundstelle
@@ -696,4 +705,5 @@ AGS Fundstelle
 2015-043
 2015-043
 2017-044
+2018-003
 2017-044
