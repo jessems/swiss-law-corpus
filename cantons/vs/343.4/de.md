@@ -3,976 +3,563 @@ jurisdiction: "VS"
 number: "343.4"
 title: "Konkordat über den Vollzug der strafrechtlichen Einschliessung Jugendlicher aus den Westschweizer Kantonen (und teilweise aus dem Kanton Tessin)"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/98860/de"
+version: "2018-07-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/343.4/versions/3045/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19352"
-format: "pdf"
+format: "lexwork"
 ---
 
 343.4
 
-Konkordat über den Vollzug der
-strafrechtlichen Einschliessung Jugendlicher
-aus den Westschweizer Kantonen (und
-teilweise aus dem Kanton Tessin)1)
-(Konkordat über die strafrechtliche
-Einschliessung Jugendlicher)
-vom 24.03.2005 (Stand 01.01.2007)
+Konkordat über den Vollzug der strafrechtlichen Einschliessung Jugendlicher aus den Westschweizer Kantonen (und teilweise aus dem Kanton Tessin)[^1]
 
-Die Kantone Freiburg, Waadt, Wallis, Neuenburg, Genf und Jura und
-teilweise der Kanton Tessin
+(Konkordat über die strafrechtliche Einschliessung Jugendlicher)
+
+vom 24.03.2005 (Stand 01.07.2018)
+
+Die Kantone Freiburg, Waadt, Wallis, Neuenburg, Genf und Jura und teilweise der Kanton Tessin
+
 Gestützt auf:
-die Artikel 6, 15, 25, 27 und 48 des Bundesgesetzes über das Jugendstrafrecht (JStG) vom 20. Juni 2003;
-die im Hinblick auf die künftige Vereinheitlichung des Strafverfahrens erarbeiteten Grundsätze (Bundesgesetz über das Schweizerische Jugendstrafverfahren, JStPO);
+
+die Artikel 15, 25, 27 und 48 des Bundesgesetzes über das Jugendstrafrecht (JStG) vom 20. Juni 2003;
+
+die Artikel 4, 8, 28, 42, 44 und 45 der Schweizerischen Jugendstrafprozessordnung (JStPO) vom 20. März 2009;
+
 die Artikel 37 und 40 des Abkommens der Vereinten Nationen vom 20. November 1989 über die Rechte des Kindes;
-die Regeln der Vereinten Nationen zum Schutze Jugendlicher unter
-Freiheitsentzug (Regeln von Havanna) vom 14. Dezember 1990,
+
+die Regeln der Vereinten Nationen zum Schutze Jugendlicher unter Freiheitsentzug (Regeln von Havanna) vom 14. Dezember 1990,
+
 In Erwägung:
-Es besteht eine Notwendigkeit, Jugendlichen, denen die Freiheit entzogen
-ist, beim Vollzug der Einschliessung bzw. der geschlossenen Unterbringung
-Bedingungen zu schaffen, die den gebotenen Schutz im Hinblick auf das Alter und die Verletzlichkeit der Betroffenen, die Beachtung ihrer Rechte und
-die Vorbereitung auf ihre Eingliederung in die Gesellschaft gewährleisten.
-Weiter ist es notwendig, den zuständigen Instanzen geeignete Einrichtungen für den Vollzug der strafrechtlichen Einschliessung und der geschlossenen Unterbringung Jugendlicher zu bieten und die Vollzugsbedingungen
-zu harmonisieren.
+
+Es besteht eine Notwendigkeit, Jugendlichen, denen die Freiheit entzogen ist, beim Vollzug der Einschliessung bzw. der geschlossenen Unterbringung Bedingungen zu schaffen, die den gebotenen Schutz im Hinblick auf das Alter und die Verletzlichkeit der Betroffenen, die Beachtung ihrer Rechte und die Vorbereitung auf ihre Eingliederung in die Gesellschaft gewährleisten.
+
+Weiter ist es notwendig, den zuständigen Instanzen geeignete Einrichtungen für den Vollzug der strafrechtlichen Einschliessung und der geschlossenen Unterbringung Jugendlicher zu bieten und die Vollzugsbedingungen zu harmonisieren.
+
 Beschliessen:
-Die Annahme des vorliegenden Konkordats über den Vollzug der strafrecht1)
 
-Beitritt des Kantons Wallis am 14.09.2006. Inkrafttreten am 01.01.2007.
-* Änderungstabellen am Schluss des Erlasses
+Die Annahme des vorliegenden Konkordats über den Vollzug der strafrechtlichen Einschliessung Jugendlicher aus den Westschweizer Kantonen (und teilweise aus dem Kanton Tessin) (nachstehend: "das Konkordat"). \*
 
-1
+# 1 Geltungsbereich
 
-343.4
-lichen Einschliessung Jugendlicher aus den Westschweizer Kantonen (und
-teilweise aus dem Kanton Tessin) (nachstehend: das Konkordat).
+###### Art. 1 Grundsätze
 
-1 Geltungsbereich
-Art. 1
+<sup>1</sup> Das Konkordat regelt den Vollzug der verschiedenen Formen des Freiheitsentzuges gemäss den nachstehenden Artikeln 2 und 3, den Vollzug der geschlossenen Unterbringung gemäss Artikel 15 Abs. 2 JStG und den Vollzug der Disziplinarmassnahmen gemäss nachstehendem Artikel 5, welche gegenüber Jugendlichen ausgesprochen werden: \*
 
-Grundsätze
+- a) wenn dieser Vollzug einem Vertragskanton obliegt und
+- b) wenn er in einer Konkordatseinrichtung erfolgt.
 
-Das Konkordat regelt den Vollzug der verschiedenen Formen des
-Freiheitsentzuges gemäss den nachstehenden Artikeln 2 und 3, den
-Vollzug der geschlossenen Unterbringung gemäss Artikel 15 Absatz 2
-Buchstabe b JStG und den Vollzug der Disziplinarmassnahmen gemäss
-nachstehendem Artikel 5, welche gegenüber Jugendlichen ausgesprochen
-werden:
-1
+<sup>2</sup> Als Jugendliche gelten alle Personen unter 18 Jahren. Das Konkordat kommt ebenfalls bei Personen über 18 Jahren zur Anwendung, über die von einer Jugendstrafbehörde Untersuchungshaft, eine Strafe oder eine Massnahme ausgesprochen wurde oder die im Laufe des Vollzuges volljährig geworden sind.
 
-a)
-b)
+<sup>3</sup> Kommt das Konkordat nicht zwingend zur Anwendung, so ist kantonales Recht anzuwenden, wobei die Regeln des Konkordats ergänzend heranzuziehen sind.
 
-wenn dieser Vollzug einem Vertragskanton obliegt und
-wenn er in einer Konkordatseinrichtung erfolgt.
+###### Art. 2 Untersuchungshaft in der Zuständigkeit des Konkordats
 
-Als Jugendliche gelten alle Personen unter 18 Jahren. Das Konkordat
-kommt ebenfalls bei Personen über 18 Jahren zur Anwendung, über die
-von einer Jugendstrafbehörde Untersuchungshaft, eine Strafe oder eine
-Massnahme ausgesprochen wurde oder die im Laufe des Vollzuges volljährig geworden sind.
-2
+<sup>1</sup> Das Konkordat regelt den Vollzug der Untersuchungshaft von Jugendlichen. \*
 
-Kommt das Konkordat nicht zwingend zur Anwendung, so ist kantonales
-Recht anzuwenden, wobei die Regeln des Konkordats ergänzend heranzuziehen sind.
-3
+- a) \* …
+- b) \* …
 
-Art. 2
-1
+<sup>2</sup> … \*
 
-Untersuchungshaft in der Zuständigkeit des Konkordats
+###### Art. 3 Freiheitsentzug in der Zuständigkeit des Konkordats
 
-Das Konkordat regelt den Vollzug der Untersuchungshaft:
+<sup>1</sup> Das Konkordat regelt den Vollzug des Freiheitsentzugs gegenüber Jugendlichen (Art. 25 JStG).
 
-a)
-b)
+<sup>2</sup> Der tageweise Vollzug des Freiheitsentzugs (Art. 27 Abs. 1 JStG) untersteht nicht dem Konkordat.
 
-wenn sie gegen Jugendliche unter 15 Jahre angeordnet wird und 5
-Tage übersteigt;
-wenn sie gegen Jugendliche über 15 Jahre angeordnet wird und 14
-Tage übersteigt.
+<sup>3</sup> Der Vollzug des Freiheitsentzugs in der Form der Halbgefangenschaft (Art. 27 Abs. 1 in fine JStG) untersteht nicht dem Konkordat, es sei denn, die Vollzugsbehörde ersucht ausdrücklich darum.
 
-Auf Verlangen der Untersuchungsbehörden kann der Vollzug aller anderen Entscheide über Untersuchungshaft dem Konkordat unterstellt werden.
-2
+###### Art. 4 Geschlossene Unterbringung in der Zuständigkeit des Konkordats
 
-Art. 3
+<sup>1</sup> Das Konkordat regelt den Vollzug der geschlossenen Unterbringung gemäss Artikel 15 Absatz 2 JStG. \*
 
-Freiheitsentzug in der Zuständigkeit des Konkordats
+<sup>2</sup> … \*
 
-Das Konkordat regelt den Vollzug des Freiheitsentzugs gegenüber Jugendlichen (Art. 25 JStG).
-1
+###### Art. 5 Disziplinarische Massnahmen in der Zuständigkeit des Konkordats
 
-2
+<sup>1</sup> Auf ausdrückliches Verlangen der Direktion einer Einrichtung kann der Vollzug einer disziplinarischen Massnahme nach Artikel 16 Absatz 2 JStG der in den Artikeln 15 und 16 des Konkordats vorgesehenen zentralisierten Einrichtung anvertraut werden.
 
-343.4
-Der tageweise Vollzug des Freiheitsentzugs (Art. 27 Abs. 1 JStG) unter steht nicht dem Konkordat.
-2
+# 2 Organe des Konkordats
 
-Der Vollzug des Freiheitsentzugs in der Form der Halbgefangenschaft
-(Art. 27 Abs. 1 in fine JStG) untersteht nicht dem Konkordat, es sei denn,
-die Vollzugsbehörde ersucht ausdrücklich darum.
-3
+###### Art. 6 Organe
 
-Art. 4
+<sup>1</sup> Die Organe des Konkordats sind:
 
-Geschlossene Unterbringung in der Zuständigkeit des Konkordats
+- a) die Konferenz des Konkordats über den Vollzug der strafrechtlichen Einschliessung Jugendlicher aus den Westschweizer Kantonen (und teilweise auch aus dem Kanton Tessin) (nachstehend: die Konferenz);
+- b) das Sekretariat der Konferenz;
+- c) die Konkordatskommission;
+- d) \* die Sozialpädagogische Konsultativkommission.
+- e) \* die Beschwerdeinstanz des Konkordats;
+- f) \* die Fachkommission des Konkordats.
 
-Das Konkordat regelt den Vollzug der geschlossenen Unterbringung gemäss Artikel 15 Absatz 2 Buchstabe b JStG.
-1
+## 2.1 Die Konferenz des Konkordats
 
-Der Vollzug der geschlossenen Unterbringung zu Therapiezwecken gemäss Artikel 15 Absatz 2 Buchstabe a JStG untersteht nicht dem Konkordat.
-2
+###### Art. 7 I. Befugnisse
 
-Art. 5
+<sup>1</sup> Die Konferenz ist das Entscheidungsorgan des Konkordats. Sie ist zuständig für:
 
-Disziplinarische Massnahmen in der Zuständigkeit des Konkordats
+- a) alle Entscheide, die ihr vom Konkordat zugewiesen werden;
+- b) die Überwachung der Anwendung und der Auslegung des Konkordats;
+- c) die Erarbeitung der Ausführungsreglemente des Konkordats;
+- d) die Verabschiedung der Richtlinien zuhanden der Konkordatskantone zur Harmonisierung des Massnahmen- und Strafvollzuges;
+- e) \* die Wahl der Mitglieder der Beschwerdeinstanz auf Vorschlag der Konkordatskantone;
+- f) \* die Wahl der Mitglieder der Fachkommission des Konkordats auf Vorschlag der Konkordatskantone;
+- g) den Vorschlag, eine Vereinbarung mit einem Nichtkonkordatskanton oder mit einer interkantonalen Organisation im Hinblick auf die strafrechtliche Einschliessung Jugendlicher ausserhalb des Konkordats zu schliessen;
+- h) die Pflege der Beziehungen mit dem Bund;
+- i) die Pflege der notwendigen Beziehungen mit betroffenen Dritten und namentlich mit den Medien;
+- j) die Aus- und Weiterbildung des Personals der Einrichtungen, in denen die strafrechtliche Einschliessung Jugendlicher vollzogen wird;
+- k) die Schlichtung von Streitigkeiten zwischen dem Besucherkomitee und den kantonalen Kontrollorganen.
 
-Auf ausdrückliches Verlangen der Direktion einer Einrichtung kann der
-Vollzug einer disziplinarischen Massnahme nach Artikel 16 Absatz 2 JStG
-der in den Artikeln 15 und 16 des Konkordats vorgesehenen zentralisierten
-Einrichtung anvertraut werden.
-1
+###### Art. 8 II. Zusammensetzung
 
-2 Organe des Konkordats
-Art. 6
-1
+<sup>1</sup> Die Konferenz setzt sich zusammen aus dem zuständigen Departementschef jedes Westschweizer Kantons, zwei Jugendrichtern, die von der Vereinigung der Jugendrichter der lateinischen Schweiz bezeichnet werden, einem von der Konkordatskommission bezeichneten Vertreter der Direktoren der Konkordatseinrichtungen sowie dem Sekretär des Konkordats (letzterer mit beratender Stimme).
 
-Organe
+<sup>2</sup> Die Kantone, die dem Konkordat teilweise beigetreten sind, haben Anspruch auf einen Vertreter, welcher durch die kantonale Regierung bezeichnet wird und über beratende Stimme verfügt.
 
-Die Organe des Konkordats sind:
+<sup>3</sup> Die Konferenz kann Mitglieder der Konkordatskommission oder der Konsultativkommission zur Teilnahme an den Sitzungen einladen.
 
-a)
+###### Art. 9 III. Organisation
 
-b)
-c)
-d)
+<sup>1</sup> Die Konferenz wählt aus ihren Mitgliedern einen Präsidenten / eine Präsidentin.
 
-die Konferenz des Konkordats über den Vollzug der strafrechtlichen
-Einschliessung Jugendlicher aus den Westschweizer Kantonen (und
-teilweise auch aus dem Kanton Tessin) (nachstehend: die Konferenz);
-das Sekretariat der Konferenz;
-die Konkordatskommission;
-die Sozialpädagogische Konsultativkommission.
+<sup>2</sup> Sie bestellt das Sekretariat, dessen Kosten von den Konkordatskantonen gemeinsam getragen werden. Sie setzt den Beitrag der einzelnen Kantone fest.
 
-3
+<sup>3</sup> Sie tritt so oft als notwendig zusammen, mindestens jedoch einmal im Jahr oder immer dann, wenn ein Konkordatskanton es verlangt.
 
-343.4
-2.1 Die Konferenz des Konkordats
-Art. 7
+<sup>4</sup> Sie bestimmt ihre Vorgehensweise.
 
-I. Befugnisse
+## 2.2 Das Sekretariat der Konferenz
 
-Die Konferenz ist das Entscheidungsorgan des Konkordats. Sie ist zuständig für:
-1
+###### Art. 10 Sekretariat
 
-a)
-b)
-c)
-d)
-e)
+<sup>1</sup> Die Konferenz bezeichnet eine Person als Sekretär oder Sekretärin. Grundsätzlich wird diese Aufgabe von der Person wahrgenommen, die das Amt des Sekretärs der lateinischen Konferenz der in Straf- und Massnahmenvollzugsangelegenheiten zuständigen kantonalen Behörden innehat.
 
-f)
-g)
+<sup>2</sup> Diese Person bereitet die Sitzungen der Konferenz vor, unterbreitet ihr Vorschläge und führt das Protokoll.
 
-h)
-i)
-j)
-k)
+<sup>3</sup> Sie sorgt für die Ausführung der Konferenzbeschlüsse und erledigt die ihr von der Konferenz zugewiesenen Aufgaben.
 
-alle Entscheide, die ihr vom Konkordat zugewiesen werden;
-die Überwachung der Anwendung und der Auslegung des Konkordats;
-die Erarbeitung der Ausführungsreglemente des Konkordats;
-die Verabschiedung der Richtlinien zuhanden der Konkordatskantone
-zur Harmonisierung des Massnahmen- und Strafvollzuges;
-Empfehlungen und Vorschläge zuhanden der Konkordatskantone,
-insbesondere zur Schaffung neuer Einrichtungen und zur Verbesserung der Vollzugsbedingungen;
-den Vorschlag, die Zweckbestimmung einer Einrichtung zu ändern,
-wenn die Umstände dies rechtfertigen;
-den Vorschlag, eine Vereinbarung mit einem Nichtkonkordatskanton
-oder mit einer interkantonalen Organisation im Hinblick auf die strafrechtliche Einschliessung Jugendlicher ausserhalb des Konkordats zu
-schliessen;
-die Pflege der Beziehungen mit dem Bund;
-die Pflege der notwendigen Beziehungen mit betroffenen Dritten und
-namentlich mit den Medien;
-die Aus- und Weiterbildung des Personals der Einrichtungen, in denen
-die strafrechtliche Einschliessung Jugendlicher vollzogen wird;
-die Schlichtung von Streitigkeiten zwischen dem Besucherkomitee
-und den kantonalen Kontrollorganen.
+## 2.3 Die Konkordatskommission
 
-Art. 8
+###### Art. 11 I. Zusammensetzung. Organisation
 
-II. Zusammensetzung
+<sup>1</sup> Die Konkordatskommission setzt sich zusammen aus:
 
-Die Konferenz setzt sich zusammen aus dem zuständigen Departementschef jedes Westschweizer Kantons, zwei Jugendrichtern, die von der Vereinigung der Jugendrichter der lateinischen Schweiz bezeichnet werden, einem von der Konkordatskommission bezeichneten Vertreter der Direktoren
-der Konkordatseinrichtungen sowie dem Sekretär des Konkordats (letzterer
-mit beratender Stimme).
-1
+- a) drei Jugendrichtern, die von der Konferenz auf Vorschlag der Vereinigung der Jugendrichter der lateinischen Schweiz bezeichnet werden;
+- b) je einem Vertreter oder einer Vertreterin der durch das Konkordat geschaffenen Einrichtungen;
+- c) je einem Vertreter oder einer Vertreterin des kantonalen Amtes des Konkordatskantons.
 
-Die Kantone, die dem Konkordat teilweise beigetreten sind, haben Anspruch auf einen Vertreter, welcher durch die kantonale Regierung bezeichnet wird und über beratende Stimme verfügt.
-2
+<sup>2</sup> Ein Mitglied der Schweizerischen Konferenz der Direktorinnen und Direktoren der Jugendämter, das von dieser Konferenz aus dem Kreise der Westschweizer Mitglieder bezeichnet wird, nimmt an den Sitzungen mit beratender Stimme teil.
 
-4
+<sup>3</sup> Die Konkordatskommission wird vom Konferenzsekretär präsidiert.
 
-343.4
-Die Konferenz kann Mitglieder der Konkordatskommission oder der Konsultativkommission zur Teilnahme an den Sitzungen einladen.
-3
+<sup>4</sup> Die Konkordatskommission ist ein ständiges Organ und bestimmt ihr Vorgehen selbst.
 
-Art. 9
+###### Art. 12 II. Befugnisse
 
-III. Organisation
+<sup>1</sup> Die Konkordatskommission hat zur Aufgabe:
 
-Die Konferenz wählt aus ihren Mitgliedern einen Präsidenten / eine Präsidentin.
-1
+- a) Fragen abzuklären, die ihr von der Konferenz, von einem ihrer Mitglieder oder vom Sekretariat vorgelegt werden;
+- b) der Konferenz über ihren Präsidenten Vorschläge zu unterbreiten, die der Anwendung oder der Verbesserung des Konkordats dienen;
+- c) \* …
 
-Sie bestellt das Sekretariat, dessen Kosten von den Konkordatskantonen
-gemeinsam getragen werden. Sie setzt den Beitrag der einzelnen Kantone
-fest.
-2
+## 2.4 Die Sozialpädagogische Konsultativkommission (nachstehend: Konsultativkommission)
 
-Sie tritt so oft als notwendig zusammen, mindestens jedoch einmal im
-Jahr oder immer dann, wenn ein Konkordatskanton es verlangt.
-3
+###### Art. 13 I. Zusammensetzung - Organisation
 
-4
+<sup>1</sup> Die Konsultativkommission setzt sich aus einem Vertreter / einer Vertreterin pro Kanton zusammen. Diese Person wird grundsätzlich ausserhalb der Verwaltung und der Behörden bestellt und verfügt über besondere Kenntnisse im Bereich des Kindesrechts, des Jugendschutzes oder des Freiheitsentzugs. Sie wird durch die jeweilige Kantonsregierung bezeichnet.
 
-Sie bestimmt ihre Vorgehensweise.
+<sup>2</sup> Der Sekretär oder die Sekretärin der Konferenz sowie eine von der Konkordatskommission aus ihren Mitgliedern bezeichnete Person nehmen an den Sitzungen teil.
 
-2.2 Das Sekretariat der Konferenz
-Art. 10
+<sup>3</sup> Die Konsultativkommission wählt ihren Präsidenten / ihre Präsidentin.
 
-Sekretariat
+<sup>4</sup> Die Konsultativkommission bestimmt ihre Vorgehensweise.
 
-Die Konferenz bezeichnet eine Person als Sekretär oder Sekretärin.
-Grundsätzlich wird diese Aufgabe von der Person wahrgenommen, die das
-Amt des Sekretärs der lateinischen Konferenz der in Straf- und Massnahmenvollzugsangelegenheiten zuständigen kantonalen Behörden innehat.
-1
+###### Art. 14 II. Befugnisse
 
-Diese Person bereitet die Sitzungen der Konferenz vor, unterbreitet ihr
-Vorschläge und führt das Protokoll.
-2
+<sup>1</sup> Die Konsultativkommission hat folgende Aufgaben:
 
-Sie sorgt für die Ausführung der Konferenzbeschlüsse und erledigt die ihr
-von der Konferenz zugewiesenen Aufgaben.
-3
+- a) Sie prüft die Fragen, die ihr von der Konferenz, vom Konferenzsekretariat oder von der Konkordatskommission vorgelegt werden.
+- b) Sie unterbreitet der Konferenz über deren Sekretär/in oder der Konkordatskommission über deren Präsidenten bzw. deren Präsidentin alle Vorschläge, die sie für zweckdienlich hält.
 
-2.3 Die Konkordatskommission
-Art. 11
-1
+## 2.5 Beschwerdeinstanz des Konkordats \*
 
-I. Zusammensetzung. Organisation
+###### Art. 14a \* Zusammensetzung
 
-Die Konkordatskommission setzt sich zusammen aus:
+<sup>1</sup> Die Beschwerdeinstanz des Konkordats besteht aus drei Mitgliedern und zwei stellvertretenden Mitgliedern, die aus den Richtern der Kantone der lateinischen Schweiz gewählt werden.
 
-a)
-b)
-c)
+<sup>2</sup> Die Wahl erfolgt für eine Amtszeit von vier Jahren; eine Wiederwahl ist möglich.
 
-drei Jugendrichtern, die von der Konferenz auf Vorschlag der Vereinigung der Jugendrichter der lateinischen Schweiz bezeichnet werden;
-je einem Vertreter oder einer Vertreterin der durch das Konkordat geschaffenen Einrichtungen;
-je einem Vertreter oder einer Vertreterin des kantonalen Amtes des
-Konkordatskantons.
-5
+<sup>3</sup> Die Mitglieder der Beschwerdeinstanz des Konkordats dürfen keinem anderen Organ des Konkordats angehören.
 
-343.4
-Ein Mitglied der Schweizerischen Konferenz der Direktorinnen und Direktoren der Jugendämter, das von dieser Konferenz aus dem Kreise der
-Westschweizer Mitglieder bezeichnet wird, nimmt an den Sitzungen mit beratender Stimme teil.
-2
+###### Art. 14b \* Organisation
 
-3
+<sup>1</sup> Die Beschwerdeinstanz des Konkordats konstituiert sich selbst.
 
-Die Konkordatskommission wird vom Konferenzsekretär präsidiert.
+<sup>2</sup> Sie erlasst eine Geschäftsordnung, die von der Konferenz zu genehmigen ist.
 
-Die Konkordatskommission ist ein ständiges Organ und bestimmt ihr Vorgehen selbst.
-4
+###### Art. 14c \* Befugnisse
 
-Art. 12
-1
+<sup>1</sup> Die Beschwerdeinstanz entscheidet als interkantonale Gerichtsbehörde als letzte Instanz über Beschwerden gegen Disziplinarentscheide, die auf der Grundlage des Konkordatsrechts verhängt wurden.
 
-II. Befugnisse
+## 2.6 Fachkommission des Konkordats \*
 
-Die Konkordatskommission hat zur Aufgabe:
+###### Art. 14d \* Zusammensetzung
 
-a)
-b)
-c)
+<sup>1</sup> Die Fachkommission des Konkordats besteht aus fünf Mitgliedern und zwei stellvertretenden Mitgliedern.
 
-Fragen abzuklären, die ihr von der Konferenz, von einem ihrer Mit glieder oder vom Sekretariat vorgelegt werden;
-der Konferenz über ihren Präsidenten Vorschläge zu unterbreiten, die
-der Anwendung oder der Verbesserung des Konkordats dienen;
-unter ihren Mitgliedern jene drei Personen zu bezeichnen, die die Adhoc-Behörde zur Behandlung der Beschwerden gemäss Artikel 29 Absatz 3 des Konkordats bilden. Die Person, die die Konkordatskommission präsidiert, kann diesem Organ nicht angehören.
+<sup>2</sup> Die Wahl erfolgt für eine Amtszeit von vier Jahren; eine Wiederwahl ist möglich.
 
-2.4 Die Sozialpädagogische Konsultativkommission (nachstehend:
-Konsultativkommission)
-Art. 13
+<sup>3</sup> Die Mitglieder der Fachkommission des Konkordats dürfen keinem anderen Organ des Konkordats angehören.
 
-I. Zusammensetzung - Organisation
+<sup>4</sup> Die Konferenz erlässt ein Reglement, in dem die Bedingungen und Qualifikationen für die Mitglieder sowie die Modalitäten der Konstituierung und die Funktionsweise der Kommission festgelegt werden.
 
-Die Konsultativkommission setzt sich aus einem Vertreter / einer Vertreterin pro Kanton zusammen. Diese Person wird grundsätzlich ausserhalb der
-Verwaltung und der Behörden bestellt und verfügt über besondere Kenntnisse im Bereich des Kindesrechts, des Jugendschutzes oder des
-Freiheitsentzugs. Sie wird durch die jeweilige Kantonsregierung bezeichnet.
-1
+###### Art. 14e \* Befugnisse
 
-Der Sekretär oder die Sekretärin der Konferenz sowie eine von der Konkordatskommission aus ihren Mitgliedern bezeichnete Person nehmen an
-den Sitzungen teil.
-2
+<sup>1</sup> Die Fachkommission des Konkordats ist zuständig, um nach Artikel 28 Absatz 3 JStG zur bedingten Entlassung Stellung zu nehmen.
 
-3
+<sup>2</sup> Sie kann auch zu allen anderen Antragen der Jugendstrafbehörde angehört werden.
 
-Die Konsultativkommission wählt ihren Präsidenten / ihre Präsidentin.
+# 3 Konkordatseinrichtungen
 
-4
+###### Art. 15 Untersuchungshaft
 
-Die Konsultativkommission bestimmt ihre Vorgehensweise.
+<sup>1</sup> Die Konkordatskantone verfügen zum Vollzug der Untersuchungshaft gemäss Artikel 2 über eine zentralisierte Einrichtung im Kanton Waadt. Diese Einrichtung ist in verschiedene Module aufgegliedert, so dass die Jugendlichen nach Geschlecht, Alter und Aufenthaltsdauer voneinander getrennt werden können.
 
-6
+###### Art. 16 Freiheitsentzugstrafe
 
-343.4
-Art. 14
-1
+<sup>1</sup> Die Konkordatskantone verfügen zum Vollzug der Freiheitsentzugstrafen gemäss Artikel 3 über eine zentralisierte Einrichtung, welche derart in Module gegliedert ist, dass die Jugendlichen nach Geschlecht, Alter und Aufenthaltsdauer getrennt werden können. Es kann sich um die in Artikel 15 aufgeführte Einrichtung handeln, doch muss sie eine von der Untersuchungshaft getrennte Einheit bilden.
 
-II. Befugnisse
+###### Art. 17 Geschlossene Unterbringung
 
-Die Konsultativkommission hat folgende Aufgaben:
+<sup>1</sup> Die Konkordatskantone verfügen zum Vollzug der geschlossenen Unterbringung:
 
-a)
-b)
+- a) über eine geeignete Einrichtung für Mädchen im Kanton Neuenburg;
+- b) über eine geeignete Einrichtung für Knaben im Kanton Wallis.
 
-Sie prüft die Fragen, die ihr von der Konferenz, vom Konferenzsekretariat oder von der Konkordatskommission vorgelegt werden.
-Sie unterbreitet der Konferenz über deren Sekretär/in oder der Konkordatskommission über deren Präsidenten bzw. deren Präsidentin
-alle Vorschläge, die sie für zweckdienlich hält.
+<sup>2</sup> Diese Einrichtungen sind so zu gestalten, dass den Bedürfnissen jederzeit entsprochen werden kann und dass die Jugendlichen nötigenfalls voneinander je nach der Art der begangenen Straftaten und nach der einzuleitenden Betreuung getrennt werden können.
 
-3 Konkordatseinrichtungen
-Art. 15
+###### Art. 18 Vollzug disziplinarischer Massnahmen
 
-Untersuchungshaft
+<sup>1</sup> Die Konkordatskantone verfügen zum Vollzug der disziplinarischen Massnahmen nach Artikel 5 über eine zentralisierte Einrichtung, welche in Module gegliedert ist, so dass die Jugendlichen je nach Geschlecht, Alter und Aufenthaltsdauer voneinander getrennt werden können. Es kann sich um die gleiche Einrichtung wie jene nach Artikel 15 handeln.
 
-Die Konkordatskantone verfügen zum Vollzug der Untersuchungshaft gemäss Artikel 2 über eine zentralisierte Einrichtung im Kanton Waadt. Diese
-Einrichtung ist in verschiedene Module aufgegliedert, so dass die Jugendlichen nach Geschlecht, Alter und Aufenthaltsdauer voneinander getrennt
-werden können.
-1
+# 4 Regime der strafrechtlichen Einschliessung Jugendlicher, beziehungsweise der geschlossenen Unterbringung
 
-Art. 16
+###### Art. 19 Grundsätze
 
-Freiheitsentzugstrafe
+<sup>1</sup> Die eingeschlossene oder geschlossen untergebrachte jugendliche Person hat Anspruch auf die Achtung ihrer Rechte und auf einen besonderen Schutz in Berücksichtigung ihres Alters und ihrer Verletzlichkeit.
 
-Die Konkordatskantone verfügen zum Vollzug der Freiheitsentzugstrafen
-gemäss Artikel 3 über eine zentralisierte Einrichtung, welche derart in Module gegliedert ist, dass die Jugendlichen nach Geschlecht, Alter und Aufenthaltsdauer getrennt werden können. Es kann sich um die in Artikel 15
-aufgeführte Einrichtung handeln, doch muss sie eine von der Untersuchungshaft getrennte Einheit bilden.
-1
+<sup>2</sup> Sie darf nicht wegen ihrer Rasse, ihrer Hautfarbe, ihres Geschlechts, ihres Alters, ihrer Sprache, ihrer Staatszugehörigkeit, ihrer Religion, ihrer religiösen Überzeugungen oder ihrer kulturellen Gewohnheiten diskriminiert werden.
 
-Art. 17
+<sup>3</sup> Sie hat Anspruch auf die Achtung ihrer leiblichen und seelischen Integrität und auf Wahrung ihrer Sicherheit. Die Massnahme zielt darauf ab, ihre gesellschaftliche Eingliederung zu fördern.
 
-Geschlossene Unterbringung
+<sup>4</sup> Die jugendliche Person darf in der Ausübung ihrer Rechte nur in dem Masse eingeschränkt werden, als dies durch den Freiheitsentzug, durch die Erfordernisse des Lebens in der Gemeinschaft und durch den normalen Betrieb der Einrichtung notwendig ist.
 
-Die Konkordatskantone verfügen zum Vollzug der geschlossenen Unterbringung:
-1
+<sup>5</sup> Zu Beginn ihrer Einschliessung oder Unterbringung wird die jugendliche Person sowie ihr gesetzlicher Vertreter / ihre gesetzliche Vertreterin auf die oben aufgeführten Grundsätze hingewiesen.
 
-a)
-b)
+###### Art. 20 Trennung der Jugendlichen von den Erwachsenen
 
-über eine geeignete Einrichtung für Mädchen im Kanton Neuenburg;
-über eine geeignete Einrichtung für Knaben im Kanton Wallis.
+<sup>1</sup> Unter Vorbehalt von Artikel 1 Absatz 2 Satz 2 dürfen die in den Artikeln 15 bis 18 vorgesehenen Konkordatseinrichtungen keine erwachsenen Personen aufnehmen. \*
 
-Diese Einrichtungen sind so zu gestalten, dass den Bedürfnissen jederzeit
-entsprochen werden kann und dass die Jugendlichen nötigenfalls voneinander je nach der Art der begangenen Straftaten und nach der einzuleitenden Betreuung getrennt werden können.
-2
+###### Art. 21 Unterkunft
 
-7
+<sup>1</sup> Die eingeschlossenen oder geschlossen untergebrachten Jugendlichen werden in Räumen einquartiert, die den Zielen der Eingliederung entsprechen und die das Bedürfnis der Jugendlichen nach Intimität berücksichtigen und zugleich das nötige Mass an zeitweiligem Zusammensein mit den anderen Jugendlichen ermöglichen.
 
-343.4
-Art. 18
+<sup>2</sup> Den Jugendlichen stehen sanitäre Anlagen, Schulungsräume sowie Einrichtungen für sportliche und kulturelle Betätigungen zur Verfügung.
 
-Vollzug disziplinarischer Massnahmen
+<sup>3</sup> Die jugendlichen Personen müssen ihre persönliche Ausrüstung behalten und in vertretbaren Verhältnissen aufbewahren können.
 
-Die Konkordatskantone verfügen zum Vollzug der disziplinarischen Massnahmen nach Artikel 5 über eine zentralisierte Einrichtung, welche in Module gegliedert ist, so dass die Jugendlichen je nach Geschlecht, Alter und
-Aufenthaltsdauer voneinander getrennt werden können. Es kann sich um
-die gleiche Einrichtung wie jene nach Artikel 15 handeln.
-1
+###### Art. 22 Kontrolle und Inspektionen
 
-4 Regime der strafrechtlichen Einschliessung Jugendlicher,
-beziehungsweise der geschlossenen Unterbringung
-Art. 19
+<sup>1</sup> Die persönlichen Effekten und die Unterkunft der jugendlichen Personen können aus Gründen der Ordnung und der Sicherheit inspiziert werden.
 
-Grundsätze
+<sup>2</sup> Besteht der Verdacht, dass die jugendliche Person verbotene Gegenstände auf oder in sich trägt, so kann sie einer Leibesvisitation unterzogen werden. Diese ist durch eine Person des gleichen Geschlechts vorzunehmen. Muss die jugendliche Person entkleidet werden, so hat dies unter Ausschluss der anderen Jugendlichen zu erfolgen. Die Untersuchung im Körperinnern muss durch einen Arzt oder eine andere Medizinalperson vorgenommen werden.
 
-Die eingeschlossene oder geschlossen untergebrachte jugendliche Person hat Anspruch auf die Achtung ihrer Rechte und auf einen besonderen
-Schutz in Berücksichtigung ihres Alters und ihrer Verletzlichkeit.
-1
+###### Art. 23 Beziehungen zur Aussenwelt
 
-Sie darf nicht wegen ihrer Rasse, ihrer Hautfarbe, ihres Geschlechts, ihres Alters, ihrer Sprache, ihrer Staatszugehörigkeit, ihrer Religion, ihrer religiösen Überzeugungen oder ihrer kulturellen Gewohnheiten diskriminiert
-werden.
-2
+<sup>1</sup> Unter Vorbehalt der Untersuchungshaft, wo die Beziehungen zur Aussenwelt durch die zuständige Untersuchungsbehörde geregelt werden, ist es den eingeschlossenen oder geschlossen untergebrachten Jugendlichen gestattet, regelmässig mit ihren Familien und Angehörigen, mit den Jugendämtern sowie mit Organisationen zur Betreuung eingeschlossener Jugendlicher zu verkehren.
 
-Sie hat Anspruch auf die Achtung ihrer leiblichen und seelischen Integrität
-und auf Wahrung ihrer Sicherheit. Die Massnahme zielt darauf ab, ihre gesellschaftliche Eingliederung zu fördern.
-3
+<sup>2</sup> Sie dürfen Besuche erhalten, Briefwechsel führen und mit ihren Familien und Angehörigen telefonische Kontakte pflegen, sofern dies mit dem Reglement der Einrichtung vereinbar ist.
 
-Die jugendliche Person darf in der Ausübung ihrer Rechte nur in dem
-Masse eingeschränkt werden, als dies durch den Freiheitsentzug, durch die
-Erfordernisse des Lebens in der Gemeinschaft und durch den normalen
-Betrieb der Einrichtung notwendig ist.
-4
+<sup>3</sup> Sobald dies aufgrund des Reglements der Einrichtung möglich ist und die Zustimmung der zuständigen Behörde vorliegt, dürfen sie die Einrichtung verlassen, um ihre Familien und Angehörigen aufzusuchen oder um sich zum Jugendamt oder zu einer Organisation zur Betreuung eingeschlossener Jugendlicher zu begeben.
 
-Zu Beginn ihrer Einschliessung oder Unterbringung wird die jugendliche
-Person sowie ihr gesetzlicher Vertreter / ihre gesetzliche Vertreterin auf die
-oben aufgeführten Grundsätze hingewiesen.
-5
+###### Art. 24 Beschäftigung
 
-Art. 20
+<sup>1</sup> Unter Vorbehalt der Untersuchungshaft, wo die Beschäftigungsvoraussetzungen durch die zuständige Untersuchungsbehörde geregelt werden, müssen die eingeschlossenen oder geschlossen untergebrachten Jugendlichen sobald als möglich eine Tätigkeit ausüben können; sie müssen namentlich studieren können und Zugang zu Programmen erhalten, mit denen sie ihr Wissen erweitern können.
 
-Trennung der Jugendlichen von den Erwachsenen
+<sup>2</sup> Die Jugendlichen müssen für ihre Arbeit entlöhnt werden. Ein Teil dieser Entlöhnung muss ihnen für ihre persönlichen Bedürfnisse zur Verfügung stehen. Ein weiterer Teil ist als Beitrag für den Aufenthalt und zur Entschädigung der Opfer und der geschädigten Personen einzusetzen.
 
-Die eingeschlossenen oder geschlossen untergebrachten Jugendlichen
-sind von den Erwachsenen vollständig zu trennen. Unter Vorbehalt von Artikel 1 Absatz 2 Satz 2 dürfen die in den Artikeln 15 bis 18 vorgesehenen
-Konkordatseinrichtungen keine erwachsenen Personen aufnehmen.
-1
+<sup>3</sup> Soweit dies mit den individuellen Fähigkeiten, den Sachzwängen des Freiheitsentzuges und den konkreten internen und externen Möglichkeiten der Einrichtung vereinbar ist, soll den Jugendlichen die Möglichkeit geboten werden, ihr Betätigungsfeld selbst auszuwählen.
 
-8
+###### Art. 25 Externe Tätigkeit
 
-343.4
-Art. 21
+<sup>1</sup> Unter Vorbehalt der Untersuchungshaft, wo die externe Tätigkeit grundsätzlich nicht in Frage kommt, müssen die eingeschlossenen oder geschlossen untergebrachten Jugendlichen mit der Zustimmung der zuständigen Behörde ihre Ausbildungs- oder Arbeitstätigkeit ausserhalb der Einrichtung ausüben können, sobald dies aus erzieherischen Gründen und in Bezug auf die Ausbildung angezeigt ist.
 
-Unterkunft
+<sup>2</sup> Einer Ausbildung oder Tätigkeit, die nach der Entlassung weitergeführt werden kann, ist der Vorrang einzuräumen.
 
-Die eingeschlossenen oder geschlossen untergebrachten Jugendlichen
-werden in Räumen einquartiert, die den Zielen der Eingliederung entsprechen und die das Bedürfnis der Jugendlichen nach Intimität berücksichtigen
-und zugleich das nötige Mass an zeitweiligem Zusammensein mit den
-anderen Jugendlichen ermöglichen.
-1
+###### Art. 26 Medizinische Betreuung
 
-Den Jugendlichen stehen sanitäre Anlagen, Schulungsräume sowie Einrichtungen für sportliche und kulturelle Betätigungen zur Verfügung.
-2
+<sup>1</sup> Die eingeschlossenen oder geschlossen untergebrachten Jugendlichen haben ab ihrem Eintritt Anspruch darauf, den Arzt der Einrichtung zu konsultieren, um einen allfälligen physischen oder seelischen Gesundheitszustand, der eine angemessene Behandlung erheischt, zu identifizieren.
 
-Die jugendlichen Personen müssen ihre persönliche Ausrüstung behalten
-und in vertretbaren Verhältnissen aufbewahren können.
-3
+<sup>2</sup> Sie haben Anspruch auf medizinische Pflege heilender und präventiver Natur sowie auf die Medikamente, die zur Behandlung ihrer Leiden notwendig sind.
 
-Art. 22
+<sup>3</sup> Die Konkordatseinrichtungen bieten Präventionsprogramme gegen Gewalttätigkeit, Sucht erzeugende Betäubungsmittel sowie gegen übertragbare Krankheiten an.
 
-Kontrolle und Inspektionen
+###### Art. 27 Freizeit
 
-Die persönlichen Effekten und die Unterkunft der jugendlichen Personen
-können aus Gründen der Ordnung und der Sicherheit inspiziert werden.
-1
+<sup>1</sup> Die eingeschlossenen oder geschlossen untergebrachten Jugendlichen haben einen Anspruch auf eine angemessene tägliche Stundenzahl für die Freizeit.
 
-Besteht der Verdacht, dass die jugendliche Person verbotene Gegenstände auf oder in sich trägt, so kann sie einer Leibesvisitation unterzogen werden. Diese ist durch eine Person des gleichen Geschlechts vorzunehmen.
-Muss die jugendliche Person entkleidet werden, so hat dies unter Ausschluss der anderen Jugendlichen zu erfolgen. Die Untersuchung im Körperinnern muss durch einen Arzt oder eine andere Medizinalperson vorgenommen werden.
-2
+<sup>2</sup> Unter Vorbehalt der Untersuchungshaft, wo die ungehinderte Freizeitgestaltung grundsätzlich nicht in Frage kommt, und unter Vorbehalt des disziplinarischen Massnahmevollzugs müssen die Jugendlichen täglich über einige Stunden verfügen, die sie nach ihrem Wunsch für kulturelle, sportliche, künstlerische oder handwerkliche Betätigungen verwenden dürfen. Die für solche Betätigungen erforderlichen Räume und Einrichtungen müssen vorhanden sein.
 
-Art. 23
+###### Art. 28 Religion
 
-Beziehungen zur Aussenwelt
+<sup>1</sup> Sofern dies dem geordneten Betrieb der Einrichtung nicht zuwiderläuft, haben die eingeschlossenen oder geschlossen untergebrachten Jugendlichen Anspruch darauf, ihren religiösen oder spirituellen Pflichten nachzugehen und unter anderem einen akkreditierten Vertreter ihrer Religion zu empfangen und den in der Einrichtung abgehaltenen religiösen Zeremonien beizuwohnen.
 
-Unter Vorbehalt der Untersuchungshaft, wo die Beziehungen zur Aussenwelt durch die zuständige Untersuchungsbehörde geregelt werden, ist es
-den eingeschlossenen oder geschlossen untergebrachten Jugendlichen gestattet, regelmässig mit ihren Familien und Angehörigen, mit den Jugendämtern sowie mit Organisationen zur Betreuung eingeschlossener Jugendlicher zu verkehren.
-1
+<sup>2</sup> Falls eine genügend grosse Anzahl Jugendlicher der gleichen Religion angehört, werden entsprechende Gottesdienste organisiert, und es darf ein bevollmächtigter Vertreter dieser Religion die Jugendlichen besuchen.
 
-Sie dürfen Besuche erhalten, Briefwechsel führen und mit ihren Familien
-und Angehörigen telefonische Kontakte pflegen, sofern dies mit dem Reglement der Einrichtung vereinbar ist.
-2
+<sup>3</sup> Die Jugendlichen haben das Recht, den Besuch des Gottesdienstes oder sonstige religiöse Erziehungsangebote und Ratschläge zu verweigern.
 
-Sobald dies aufgrund des Reglements der Einrichtung möglich ist und die
-Zustimmung der zuständigen Behörde vorliegt, dürfen sie die Einrichtung
-verlassen, um ihre Familien und Angehörigen aufzusuchen oder um sich
-zum Jugendamt oder zu einer Organisation zur Betreuung eingeschlossener Jugendlicher zu begeben.
-3
+<sup>4</sup> Jegliche Art von Bekehrungsversuchen ist untersagt.
 
-9
+###### Art. 29 Disziplinarische Massnahmen
 
-343.4
-Art. 24
+<sup>1</sup> Die eingeschlossenen oder geschlossen untergebrachten Jugendlichen haben das Recht, die als Verfehlungen gegen das Einrichtungsreglement eingestuften Verhalten, die Art und Dauer der anwendbaren disziplinarischen Sanktionen, die Sanktionsbehörde und den Beschwerdeweg zu kennen.
 
-Beschäftigung
+<sup>2</sup> Menschenunwürdige oder erniedrigende Handlungen, wie z.B. Körperstrafen, Nahrungsentzug oder Kontaktabbruch zur Familie sind untersagt. Ebenso sind Kollektivstrafen untersagt.
 
-Unter Vorbehalt der Untersuchungshaft, wo die Beschäftigungsvoraussetzungen durch die zuständige Untersuchungsbehörde geregelt werden,
-müssen die eingeschlossenen oder geschlossen untergebrachten Jugendlichen sobald als möglich eine Tätigkeit ausüben können; sie müssen namentlich studieren können und Zugang zu Programmen erhalten, mit denen sie ihr Wissen erweitern können.
-1
+<sup>3</sup> Beschwerden gegen Disziplinarstrafen sind an die Beschwerdeinstanz des Konkordats zu richten, die sie innert zehn Tagen nach Erhalt zu erledigen hat. \*
 
-Die Jugendlichen müssen für ihre Arbeit entlöhnt werden. Ein Teil dieser
-Entlöhnung muss ihnen für ihre persönlichen Bedürfnisse zur Verfügung
-stehen. Ein weiterer Teil ist als Beitrag für den Aufenthalt und zur Entschädigung der Opfer und der geschädigten Personen einzusetzen.
-2
+###### Art. 30 Unterredung und Beschwerde
 
-Soweit dies mit den individuellen Fähigkeiten, den Sachzwängen des
-Freiheitsentzuges und den konkreten internen und externen Möglichkeiten
-der Einrichtung vereinbar ist, soll den Jugendlichen die Möglichkeit geboten
-werden, ihr Betätigungsfeld selbst auszuwählen.
-3
+<sup>1</sup> Die eingeschlossenen oder geschlossen untergebrachten Jugendlichen haben innert vernünftiger Frist Anspruch auf eine Unterredung mit der Direktion der Einrichtung, in der sie sich befinden.
 
-Art. 25
+<sup>2</sup> Sie haben ferner Anspruch darauf, eine Beschwerde gegen das Personal, die Direktion der Einrichtung oder gegen die Einschliessungsbedingungen zu erstatten. Das Verfahren wird in einem Beschluss des Konkordats festgelegt. \*
 
-Externe Tätigkeit
+###### Art. 31 Personal
 
-Unter Vorbehalt der Untersuchungshaft, wo die externe Tätigkeit grundsätzlich nicht in Frage kommt, müssen die eingeschlossenen oder geschlossen untergebrachten Jugendlichen mit der Zustimmung der zuständigen Behörde ihre Ausbildungs- oder Arbeitstätigkeit ausserhalb der Einrichtung ausüben können, sobald dies aus erzieherischen Gründen und in Bezug auf die Ausbildung angezeigt ist.
-1
+<sup>1</sup> Das Personal der Konkordatseinrichtungen umfasst Aufseher, Erzieher, sozialpädagogisch ausgebildete Lehrmeister, Lehrer, Psychologen und Verwaltungsangestellte. Spezialisten wie Gesundheits- und Pflegepersonal sowie Anstaltsgeistliche stehen regelmässig oder auf Verlangen zur Verfügung.
 
-Einer Ausbildung oder Tätigkeit, die nach der Entlassung weitergeführt
-werden kann, ist der Vorrang einzuräumen.
-2
+<sup>2</sup> Die Wahl des Personals erfolgt in Berücksichtigung der beruflichen Fähigkeiten und der besonderen Eignung, mit Jugendlichen im Freiheitsentzug umzugehen. Es ist auf eine ausgewogene Verteilung der verschiedenen Personalkategorien zu achten.
 
-Art. 26
+<sup>3</sup> Das Personal muss eine Ausbildung erhalten, die auf der Kenntnis der Jugendpsychologie, der Eigenheiten der Arbeit in geschlossenem Rahmen sowie des Schutzes und der Rechte des Kindes, insbesondere jener der eingeschlossenen Jugendlichen beruht. Das Personal muss seine spezifischen Kenntnisse erhalten und vervollständigen, indem es Weiterbildungskurse besucht.
 
-Medizinische Betreuung
+<sup>4</sup> Die Person, die die Leitung einer Konkordatseinrichtung wahrnimmt, ist auf Grund ihrer Kenntnisse im Bereich des Freiheitsentzuges Jugendlicher, ihrer Fähigkeit zur Führung interdisziplinär arbeitender Angestellter und ihrer Eignung, eine sozialpädagogische Betreuung zu fördern, auszuwählen.
 
-Die eingeschlossenen oder geschlossen untergebrachten Jugendlichen
-haben ab ihrem Eintritt Anspruch darauf, den Arzt der Einrichtung zu konsultieren, um einen allfälligen physischen oder seelischen Gesundheitszustand, der eine angemessene Behandlung erheischt, zu identifizieren.
-1
+###### Art. 32 Verweis auf das Reglement
 
-Sie haben Anspruch auf medizinische Pflege heilender und präventiver
-Natur sowie auf die Medikamente, die zur Behandlung ihrer Leiden notwendig sind.
-2
+<sup>1</sup> Für das Weitere wird ein Konkordatsreglement ausgearbeitet, das das Regime und die Vollzugsmodalitäten der strafrechtlichen Einschliessung und der geschlossenen Unterbringung Jugendlicher festlegt.
 
-Die Konkordatseinrichtungen bieten Präventionsprogramme gegen
-Gewalttätigkeit, Sucht erzeugende Betäubungsmittel sowie gegen übertragbare Krankheiten an.
-3
+<sup>2</sup> Darin wird ebenfalls das Verfahren zur Anordnung der disziplinarischen Massnahmen und das Beschwerdeverfahren festgelegt.
 
-10
+# 5 Beziehungen zu den zuständigen Vollzugsbehörden
 
-343.4
-Art. 27
+###### Art. 33 Zuständigkeiten
 
-Freizeit
+<sup>1</sup> Die zuständigen kantonalen Vollzugsbehörden behalten alle Kompetenzen, welche ihnen das JStG hinsichtlich des Vollzugs gegenüber eingeschlossenen Jugendlichen, die ihnen unterstellt sind und Konkordatseinrichtungen anvertraut werden, einräumt; sie sind namentlich zuständig für:
 
-Die eingeschlossenen oder geschlossen untergebrachten Jugendlichen
-haben einen Anspruch auf eine angemessene tägliche Stundenzahl für die
-Freizeit.
-1
+- a) die Beendigung der Untersuchungshaft;
+- b) die bedingte oder endgültige Entlassung;
+- c) die Versetzung in eine andere Einrichtung;
+- d) der Übertritt von einem Einschliessungsregime beziehungsweise Platzierungsregime in ein anderes;
+- e) die Beendigung oder den Unterbruch einer Massnahme;
+- f) die Gewährung des ersten Urlaubes oder die ausserordentliche Beurlaubung;
+- g) die Möglichkeit externer Arbeit oder Ausbildung;
+- h) besondere Bedingungen in Abweichung vom allgemeinen Haftregime;
+- i) alle anderen Entscheide, die den Status der eingeschlossenen Jugendlichen verändern.
 
-Unter Vorbehalt der Untersuchungshaft, wo die ungehinderte Freizeitgestaltung grundsätzlich nicht in Frage kommt, und unter Vorbehalt des disziplinarischen Massnahmevollzugs müssen die Jugendlichen täglich über einige Stunden verfügen, die sie nach ihrem Wunsch für kulturelle, sportliche,
-künstlerische oder handwerkliche Betätigungen verwenden dürfen. Die für
-solche Betätigungen erforderlichen Räume und Einrichtungen müssen vorhanden sein.
-2
+<sup>2</sup> Sie sind ferner für die Betreuung des eingeschlossenen Jugendlichen durch eine Vertrauensperson ausserhalb der Einrichtung zuständig.
 
-Art. 28
+###### Art. 34 Berichte und Stellungnahmen
 
-Religion
+<sup>1</sup> Die zuständigen kantonalen Behörden sind unverzüglich durch schriftlichen Bericht der Direktion der Einrichtung über jedes Ereignis zu informieren, welches eine Änderung des Status des Jugendlichen nach sich ziehen könnte. Die Direktion der Einrichtung verfasst periodische Berichte über die Entwicklung der ihr anvertrauten Jugendlichen.
 
-Sofern dies dem geordneten Betrieb der Einrichtung nicht zuwiderläuft,
-haben die eingeschlossenen oder geschlossen untergebrachten Jugendlichen Anspruch darauf, ihren religiösen oder spirituellen Pflichten nachzugehen und unter anderem einen akkreditierten Vertreter ihrer Religion zu
-empfangen und den in der Einrichtung abgehaltenen religiösen Zeremonien
-beizuwohnen.
-1
+<sup>2</sup> Die zuständigen kantonalen Behörden holen bei der Direktion der Einrichtung deren Stellungnahme zu jedem Gesuch des Jugendlichen, seiner Familie, seiner Angehörigen oder seiner Vertrauensperson ein, welches darauf abzielt, seinen Status in der Einrichtung zu ändern, einen Vorteil zu erlangen oder seine Versetzung bzw. seine Entlassung zu erzielen.
 
-Falls eine genügend grosse Anzahl Jugendlicher der gleichen Religion
-angehört, werden entsprechende Gottesdienste organisiert, und es darf ein
-bevollmächtigter Vertreter dieser Religion die Jugendlichen besuchen.
-2
+<sup>3</sup> Grundsätzlich hat die Direktion der Einrichtung den Jugendlichen zu den Sitzungen vor der Vollzugsbehörde durch eine befähigte Person begleiten zu lassen, welche alle dienlichen Auskünfte zur Beschlussfassung erteilen kann.
 
-Die Jugendlichen haben das Recht, den Besuch des Gottesdienstes oder
-sonstige religiöse Erziehungsangebote und Ratschläge zu verweigern.
-3
+###### Art. 35 Einweisungen
 
-4
+<sup>1</sup> Die zuständigen kantonalen Behörden weisen jene Jugendlichen in die Konkordatseinrichtungen ein, die den Kriterien gemäss den Artikeln 2 bis 5 des Konkordats entsprechen und für die sie zuständig sind. Die Konkordatseinrichtungen sind zur Aufnahme dieser Jugendlichen verpflichtet.
 
-Jegliche Art von Bekehrungsversuchen ist untersagt.
+<sup>2</sup> Die zuständigen Behörden besorgen sämtliche Verwaltungsformalitäten für die Aufnahme des Jugendlichen und übermitteln der Direktion der Einrichtung unter anderem die wesentlichen Vollzugsentscheide. Sie haben auch dafür zu sorgen, dass die Frage der Kostenübernahmegarantie (KÜG), die in der Interkantonalen Vereinbarung für soziale Einrichtungen vom 13. Dezember 2002 (IVSE) vorgesehen ist, geregelt wird. \*
 
-Art. 29
+<sup>3</sup> Ausnahmsweise und für die Fälle der Untersuchungshaft behalten sich die zuständigen Behörden das Recht vor, Jugendliche, die zwar den Kriterien gemäss den Artikeln 2 bis 5 entsprechen, in eine Einrichtung ausserhalb des Konkordats einzuweisen, wenn es sich um eine für den konkreten Fall geeignete Einrichtung handelt oder Sicherheits- oder gesundheitliche Gründe vorliegen.
 
-Disziplinarische Massnahmen
+###### Art. 36 Zutritt zu den Einrichtungen
 
-Die eingeschlossenen oder geschlossen untergebrachten Jugendlichen
-haben das Recht, die als Verfehlungen gegen das Einrichtungsreglement
-eingestuften Verhalten, die Art und Dauer der anwendbaren disziplinarischen Sanktionen, die Sanktionsbehörde und den Beschwerdeweg zu kennen.
-1
+<sup>1</sup> Die durch die Kantone anerkannten zuständigen Behörden haben freien Zutritt zu allen Konkordatseinrichtungen und zu allen Jugendlichen, für die sie zuständig sind.
 
-Menschenunwürdige oder erniedrigende Handlungen, wie z.B. Körperstrafen, Nahrungsentzug oder Kontaktabbruch zur Familie sind untersagt.
-Ebenso sind Kollektivstrafen untersagt.
-2
+<sup>2</sup> Die Vollzugsbehörden und die Konkordatskantone bezeichnen jene Beamten, die zum Besuch der Einrichtungen berechtigt sind; die Befugnisse des Besucherkomitees bleiben vorbehalten.
 
-11
+<sup>3</sup> Die Direktion einer Einrichtung kann Drittpersonen, die ein legitimes Interesse vorweisen können, den Besuch der Räumlichkeiten gestatten, in denen Jugendliche inhaftiert bzw. untergebracht sind.
 
-343.4
-Beschwerden gegen Disziplinarmassnahmen sind an den Dreierausschuss der Konkordatskommission zu richten, der sie rasch zu erledigen
-hat. Dieser Ausschuss wird im Prinzip von einem Jugendrichter präsidiert.
-3
+###### Art. 37 Berechnung und Fakturierung der Nettotageskosten
 
-Art. 30
+<sup>1</sup> Die Berechnung der Nettotageskosten wird durch die Interkantonale Vereinbarung für soziale Einrichtungen vom 13. Dezember 2002 (IVSE) geregelt. \*
 
-Unterredung und Beschwerde
+<sup>2</sup> Diese Texte finden auch für die Fakturierung des Pensionspreises an die Vollzugsbehörde Anwendung; die Vollzugsbehörde ist für die Begleichung der von den Einrichtungen ausgestellten Rechnungen zuständig.
 
-Die eingeschlossenen oder geschlossen untergebrachten Jugendlichen
-haben innert vernünftiger Frist Anspruch auf eine Unterredung mit der Direktion der Einrichtung, in der sie sich befinden.
-1
+<sup>3</sup> Wahlt eine Einrichtung das Pauschalsystem, so muss die Pauschale alle zwei Jahre aktualisiert werden. \*
 
-Sie haben ferner Anspruch darauf, bei der Direktion der Einrichtung eine
-Anzeige gegen die Einschliessungsbedingungen zu erstatten. Diese leitet
-die Anzeige samt Stellungnahme an die zuständige kantonale Behörde weiter.
-2
+<sup>4</sup> Die Aufteilung der Kosten zwischen dem Jugendlichen, seiner Familie und den öffentlichen Körperschaften erfolgt nach kantonalem Recht. \*
 
-Art. 31
+###### Art. 38 Ausserordentlicher Beitrag der Konkordatskantone
 
-Personal
+<sup>1</sup> Wenn sich in der Jahresabschlussrechnung herausstellt, dass die Belegung einer Konkordatseinrichtung unter 50 Prozent liegt, legt die Konferenz einen ausserordentlichen Finanzierungsbeitrag fest, den die Konkordatskantone der Einrichtung zu überweisen haben. Dieser Betrag wird unter den Kantonen aufgrund ihres Bevölkerungsanteils aufgeteilt.
 
-Das Personal der Konkordatseinrichtungen umfasst Aufseher, Erzieher,
-sozialpädagogisch ausgebildete Lehrmeister, Lehrer, Psychologen und Verwaltungsangestellte. Spezialisten wie Gesundheits- und Pflegepersonal sowie Anstaltsgeistliche stehen regelmässig oder auf Verlangen zur Verfügung.
-1
+<sup>2</sup> Die Kantone, die dem Konkordat nur teilweise beigetreten sind, bezahlen den von der Konferenz festgelegten Beitrag, soweit sie die betroffene Einrichtung benutzen.
 
-Die Wahl des Personals erfolgt in Berücksichtigung der beruflichen Fähigkeiten und der besonderen Eignung, mit Jugendlichen im Freiheitsentzug
-umzugehen. Es ist auf eine ausgewogene Verteilung der verschiedenen
-Personalkategorien zu achten.
-2
+###### Art. 39 Arzt- und Pflegekosten
 
-Das Personal muss eine Ausbildung erhalten, die auf der Kenntnis der Jugendpsychologie, der Eigenheiten der Arbeit in geschlossenem Rahmen
-sowie des Schutzes und der Rechte des Kindes, insbesondere jener der
-eingeschlossenen Jugendlichen beruht. Das Personal muss seine spezifischen Kenntnisse erhalten und vervollständigen, indem es Weiterbildungskurse besucht.
-3
+<sup>1</sup> Die notwendigen Arzt- und Pflegekosten (bei Krankheit und Unfall) werden vom Jugendlichen, seinen gesetzlichen Vertretern oder von Dritten (Versicherungen) übernommen; subsidiär sind sie von der Vollzugsbehörde zu begleichen.
 
-Die Person, die die Leitung einer Konkordatseinrichtung wahrnimmt, ist
-auf Grund ihrer Kenntnisse im Bereich des Freiheitsentzuges Jugendlicher,
-ihrer Fähigkeit zur Führung interdisziplinär arbeitender Angestellter und ihrer Eignung, eine sozialpädagogische Betreuung zu fördern, auszuwählen.
-4
+<sup>2</sup> Die Folgen eines Unfalls während der Aufenthaltsdauer des Jugendlichen in der Konkordatseinrichtung werden von der Einrichtung getragen.
 
-Art. 32
+# 6 Beaufsichtigung der Haftbedingungen
 
-Verweis auf das Reglement
+###### Art. 40 Besucherkomitee
 
-Für das Weitere wird ein Konkordatsreglement ausgearbeitet, das das Regime und die Vollzugsmodalitäten der strafrechtlichen Einschliessung und
-der geschlossenen Unterbringung Jugendlicher festlegt.
-1
+<sup>1</sup> Die Vollzugsbedingungen der strafrechtlichen Einschliessung bzw. der geschlossenen Unterbringung Jugendlicher werden durch ein Besucherkomitee (nachstehend: das Komitee) beaufsichtigt.
 
-12
+<sup>2</sup> Das Komitee besteht aus drei bis sechs Personen (jede aus einem anderen Kanton), welche auf Grund ihrer besonderen Kenntnisse im Bereich des Freiheitsentzuges bei Jugendlichen oder ihrer Erfahrung in der Leitung von Einrichtungen, ihrer Unabhängigkeit und ihrer politischen Neutralität bezeichnet werden. Sie werden von der Konferenz für eine Dauer von vier Jahren ernannt und sind wieder wählbar.
 
-343.4
-Darin wird ebenfalls das Verfahren zur Anordnung der disziplinarischen
-Massnahmen und das Beschwerdeverfahren festgelegt.
-2
+<sup>3</sup> Das Komitee legt seine Vorgehensweise und seine Organisation selber fest. Es kann externe Personen berufen, um zeitlich begrenzte Expertenmandate oder Übersetzungsmandate wahrzunehmen. Solche Mandate sind der Konferenz mitzuteilen. Die Auslagen des Komitees werden auf die Rechnung des Konferenzsekretariates genommen.
 
-5 Beziehungen zu den zuständigen Vollzugsbehörden
-Art. 33
+###### Art. 41 Modalitäten der Beaufsichtigung
 
-Zuständigkeiten
+<sup>1</sup> Die Aufsicht durch das Komitee wird ausgeübt:
 
-Die zuständigen kantonalen Vollzugsbehörden behalten alle Kompetenzen, welche ihnen das JStG hinsichtlich des Vollzugs gegenüber eingeschlossenen Jugendlichen, die ihnen unterstellt sind und Konkordatseinrichtungen anvertraut werden, einräumt; sie sind namentlich zuständig für:
-1
+- a) durch Besuche der Einrichtungen;
+- b) durch Besuche bei inhaftierten oder geschlossen untergebrachten Jugendlichen, mit denen es sich ohne Zeugen unterhalten kann;
+- c) im Rahmen von Besprechungen mit der Direktion und dem Personal der Einrichtungen;
+- d) durch die Mitteilung aller zweckdienlichen Unterlagen, die sich auf die Modalitäten des Freiheitsentzuges beziehen;
+- e) durch das Anhören von Personen, deren Aussagen dem Komitee als nützlich erscheinen.
 
-a)
-b)
-c)
-d)
-e)
-f)
-g)
-h)
-i)
+<sup>2</sup> Das Komitee erstattet der Konferenz jährlich einen schriftlichen Bericht über seine Tätigkeit. Es kann Empfehlungen und Vorschläge anbringen. Es kann auch auf Anfrage der Konferenz oder eines Konkordatskantons zu einem bestimmten Thema Bericht erstatten. Diese Berichte sind vertraulich; Ausnahmen von diesem Grundsatz sind jedoch im gegenseitigen Einverständnis zwischen der Konferenz und dem Komitee möglich, vor allem aus wissenschaftlichen Gründen. Der Persönlichkeitsschutz muss jederzeit gewährleistet sein.
 
-die Beendigung der Untersuchungshaft;
-die bedingte oder endgültige Entlassung;
-die Versetzung in eine andere Einrichtung;
-der Übertritt von einem Einschliessungsregime beziehungsweise Platzierungsregime in ein anderes;
-die Beendigung oder den Unterbruch einer Massnahme;
-die Gewährung des ersten Urlaubes oder die ausserordentliche Beurlaubung;
-die Möglichkeit externer Arbeit oder Ausbildung;
-besondere Bedingungen in Abweichung vom allgemeinen Haftregime;
-alle anderen Entscheide, die den Status der eingeschlossenen Jugendlichen verändern.
+<sup>3</sup> Das Komitee und jedes seiner Mitglieder haben freien Zugang zu allen Räumlichkeiten und zu allen eingeschlossenen Jugendlichen.
 
-Sie sind ferner für die Betreuung des eingeschlossenen Jugendlichen
-durch eine Vertrauensperson ausserhalb der Einrichtung zuständig.
-2
+# 7 Schlussbestimmungen
 
-Art. 34
+###### Art. 42 Vorbehalt der kantonalen Zuständigkeit
 
-Berichte und Stellungnahmen
+<sup>1</sup> Gemäss den Bestimmungen seiner Verfassung ist jeder Kanton zuständig für:
 
-Die zuständigen kantonalen Behörden sind unverzüglich durch schriftlichen Bericht der Direktion der Einrichtung über jedes Ereignis zu informieren, welches eine Änderung des Status des Jugendlichen nach sich ziehen
-könnte. Die Direktion der Einrichtung verfasst periodische Berichte über die
-Entwicklung der ihr anvertrauten Jugendlichen.
-1
+- a) den Erlass der Ausführungsreglemente zum Konkordat;
+- b) den Entscheid über die Änderung der Zweckbestimmung einer Einrichtung, die sich auf seinem Gebiet befindet;
+- c) den Abschluss einer Vereinbarung mit einem Nichtkonkordatskanton oder einem sonstigen interkantonalen Organ im Hinblick auf den die strafrechtliche Einschliessung Jugendlicher ausserhalb des Konkordats.
 
-Die zuständigen kantonalen Behörden holen bei der Direktion der Einrichtung deren Stellungnahme zu jedem Gesuch des Jugendlichen, seiner Familie, seiner Angehörigen oder seiner Vertrauensperson ein, welches darauf
-abzielt, seinen Status in der Einrichtung zu ändern, einen Vorteil zu erlangen oder seine Versetzung bzw. seine Entlassung zu erzielen.
-2
+###### Art. 43 Streitigkeiten innerhalb des Konkordats
 
-13
+<sup>1</sup> Alle Streitfragen zwischen den Konkordatskantonen oder den dem Konkordat untergeordneten Organen werden von der Konferenz als einziger Instanz entschieden.
 
-343.4
-Grundsätzlich hat die Direktion der Einrichtung den Jugendlichen zu den
-Sitzungen vor der Vollzugsbehörde durch eine befähigte Person begleiten
-zu lassen, welche alle dienlichen Auskünfte zur Beschlussfassung erteilen
-kann.
-3
+###### Art. 44 Parlamentarische Kontrolle
 
-Art. 35
+<sup>1</sup> Die koordinierte parlamentarische Kontrolle erfolgt gemäss Artikel 15 des Vertrags über die Mitwirkung der Kantonsparlamente bei der Ausarbeitung, der Ratifizierung, dem Vollzug und der Änderung von interkantonalen Verträgen und von Verträgen mit dem Ausland (Vertrag über die Mitwirkung der Parlamente, ParlVer). \*
 
-Einweisungen
+<sup>2</sup> Die Kommission setzt sich zusammen aus drei Mitgliedern pro Kanton; diese werden vom Parlament des jeweiligen Kantons bezeichnet.
 
-Die zuständigen kantonalen Behörden weisen jene Jugendlichen in die
-Konkordatseinrichtungen ein, die den Kriterien gemäss den Artikeln 2 bis 5
-des Konkordats entsprechen und für die sie zuständig sind. Die Konkordatseinrichtungen sind zur Aufnahme dieser Jugendlichen verpflichtet.
-1
+<sup>3</sup> Artikel 15 ParlVer umschreibt den Auftrag und die Arbeitsweise der interparlamentarischen Kommission. \*
 
-Die zuständigen Behörden besorgen sämtliche Verwaltungsformalitäten
-für die Aufnahme des Jugendlichen und übermitteln der Direktion der Einrichtung unter anderem die wesentlichen Vollzugsentscheide. Sie haben
-auch dafür zu sorgen, dass die Kostengutsprache gemäss Artikel 15 der
-Heimvereinbarung vom 2. Februar 1984 (oder der künftigen IVSE) hinterlegt wird.
-2
+###### Art. 45 Inkrafttreten
 
-Ausnahmsweise und für die Fälle der Untersuchungshaft behalten sich die
-zuständigen Behörden das Recht vor, Jugendliche, die zwar den Kriterien
-gemäss den Artikeln 2 bis 5 entsprechen, in eine Einrichtung ausserhalb
-des Konkordats einzuweisen, wenn es sich um eine für den konkreten Fall
-geeignete Einrichtung handelt oder Sicherheits- oder gesundheitliche Gründe vorliegen.
-3
+<sup>1</sup> Das Konkordat tritt am 1. Januar 2007 in Kraft, sofern es rechtsgültig durch die zuständigen Behörden aller Vertragskantone genehmigt worden ist.
 
-Art. 36
+<sup>2</sup> Die übrigen Bestimmungen des Konkordats treten an dem von der Konferenz festgelegten Datum in Kraft.
 
-Zutritt zu den Einrichtungen
+<sup>3</sup> Die Konferenz sorgt dafür, dass die Vorstudien und Arbeiten für die Konkordatseinrichtungen rasch realisiert werden.
 
-Die durch die Kantone anerkannten zuständigen Behörden haben freien
-Zutritt zu allen Konkordatseinrichtungen und zu allen Jugendlichen, für die
-sie zuständig sind.
-1
+###### Art. 46 Teilweiser oder späterer Beitritt
 
-Die Vollzugsbehörden und die Konkordatskantone bezeichnen jene Beamten, die zum Besuch der Einrichtungen berechtigt sind; die Befugnisse des
-Besucherkomitees bleiben vorbehalten.
-2
+<sup>1</sup> Der teilweise oder spätere Beitritt zum Konkordat steht jedem schweizerischen Kanton, der dies wünscht, unter der Voraussetzung offen, dass er sich auf das Konkordat verpflichtet. Das Beitrittsgesuch wird an die Konferenz gerichtet, welche die Beitrittsmodalitäten festlegt.
 
-Die Direktion einer Einrichtung kann Drittpersonen, die ein legitimes Interesse vorweisen können, den Besuch der Räumlichkeiten gestatten, in denen Jugendliche inhaftiert bzw. untergebracht sind.
-3
+###### Art. 47 Übergangsrecht
 
-Art. 37
+<sup>1</sup> Der beim Inkrafttreten dieses Konkordats laufende Vollzug von Untersuchungshaft, Freiheitsentzug und geschlossener Unterbringung bleibt in der Zuständigkeit der Vollzugsbehörden, die von Fall zu Fall über die Versetzung in die verfügbaren Konkordatseinrichtungen entscheiden.
 
-Berechnung und Fakturierung der Nettotageskosten
+<sup>2</sup> Die Konferenz erlässt die weiteren notwendigen Bestimmungen für die Übergangszeit.
 
-Die Berechnung der Nettotageskosten wird durch die Heimvereinbarung
-vom 2. Februar 1984 oder durch die künftige IVSE geregelt.
-1
+###### Art. 48 Konkordatswidrige Vereinbarungen
 
-14
+<sup>1</sup> Die Kantone sehen vom Abschluss konkordatswidriger Vereinbarungen ab.
 
-343.4
-Diese Texte finden auch für die Fakturierung des Pensionspreises an die
-Vollzugsbehörde Anwendung; die Vollzugsbehörde ist für die Begleichung
-der von den Einrichtungen ausgestellten Rechnungen zuständig.
-2
+###### Art. 49 Kündigung
 
-Die Aufteilung der Kosten zwischen dem Jugendlichen, seiner Familie und
-den öffentlichen Körperschaften erfolgt nach kantonalem Recht.
-3
+<sup>1</sup> Jeder Konkordatskanton kann das Konkordat, unter Wahrung einer Kündigungsfrist von fünf Jahren, auf das Ende eines Kalenderjahres aufkündigen.
 
-Art. 38
+<sup>2</sup> Die Kündigungserklärung ist von der Kantonsregierung an den Präsidenten / die Präsidentin der Konferenz zu richten.
 
-Ausserordentlicher Beitrag der Konkordatskantone
+CSW BO/Abl. 38/2006, 4/2007
 
-Wenn sich in der Jahresabschlussrechnung herausstellt, dass die Belegung einer Konkordatseinrichtung unter 50 Prozent liegt, legt die Konferenz
-einen ausserordentlichen Finanzierungsbeitrag fest, den die Konkordatskantone der Einrichtung zu überweisen haben. Dieser Betrag wird unter
-den Kantonen aufgrund ihres Bevölkerungsanteils aufgeteilt.
-1
+# Änderungstabelle - Nach Beschluss
 
-Die Kantone, die dem Konkordat nur teilweise beigetreten sind, bezahlen
-den von der Konferenz festgelegten Beitrag, soweit sie die betroffene Einrichtung benutzen.
-2
+| Beschluss | Inkrafttreten | Element | Änderung | Quelle Publikation |
+|---|---|---|---|---|
+| 24.03.2005 | 01.01.2007 | Erlass | Erstfassung | BO/Abl. 38/2006, 4/2007 |
+| 24.03.2005 | 01.07.2018 | Ingress | geändert | BO/Abl. 38/2006, 4/2007 |
+| 24.03.2005 | 01.07.2018 | Art. 1 Abs. 1 | geändert | BO/Abl. 38/2006, 4/2007 |
+| 24.03.2005 | 01.07.2018 | Art. 2 Abs. 1 | geändert | BO/Abl. 38/2006, 4/2007 |
+| 24.03.2005 | 01.07.2018 | Art. 2 Abs. 1, a) | aufgehoben | BO/Abl. 38/2006, 4/2007 |
+| 24.03.2005 | 01.07.2018 | Art. 2 Abs. 1, b) | aufgehoben | BO/Abl. 38/2006, 4/2007 |
+| 24.03.2005 | 01.07.2018 | Art. 2 Abs. 2 | aufgehoben | BO/Abl. 38/2006, 4/2007 |
+| 24.03.2005 | 01.07.2018 | Art. 4 Abs. 1 | geändert | BO/Abl. 38/2006, 4/2007 |
+| 24.03.2005 | 01.07.2018 | Art. 4 Abs. 2 | aufgehoben | BO/Abl. 38/2006, 4/2007 |
+| 24.03.2005 | 01.07.2018 | Art. 6 Abs. 1, d) | geändert | BO/Abl. 38/2006, 4/2007 |
+| 24.03.2005 | 01.07.2018 | Art. 6 Abs. 1, e) | eingefügt | BO/Abl. 38/2006, 4/2007 |
+| 24.03.2005 | 01.07.2018 | Art. 6 Abs. 1, f) | eingefügt | BO/Abl. 38/2006, 4/2007 |
+| 24.03.2005 | 01.07.2018 | Art. 7 Abs. 1, e) | geändert | BO/Abl. 38/2006, 4/2007 |
+| 24.03.2005 | 01.07.2018 | Art. 7 Abs. 1, f) | geändert | BO/Abl. 38/2006, 4/2007 |
+| 24.03.2005 | 01.07.2018 | Art. 12 Abs. 1, c) | aufgehoben | BO/Abl. 38/2006, 4/2007 |
+| 24.03.2005 | 01.07.2018 | Titel 2.5 | eingefügt | BO/Abl. 38/2006, 4/2007 |
+| 24.03.2005 | 01.07.2018 | Art. 14a | eingefügt | BO/Abl. 38/2006, 4/2007 |
+| 24.03.2005 | 01.07.2018 | Art. 14b | eingefügt | BO/Abl. 38/2006, 4/2007 |
+| 24.03.2005 | 01.07.2018 | Art. 14c | eingefügt | BO/Abl. 38/2006, 4/2007 |
+| 24.03.2005 | 01.07.2018 | Titel 2.6 | eingefügt | BO/Abl. 38/2006, 4/2007 |
+| 24.03.2005 | 01.07.2018 | Art. 14d | eingefügt | BO/Abl. 38/2006, 4/2007 |
+| 24.03.2005 | 01.07.2018 | Art. 14e | eingefügt | BO/Abl. 38/2006, 4/2007 |
+| 24.03.2005 | 01.07.2018 | Art. 20 Abs. 1 | geändert | BO/Abl. 38/2006, 4/2007 |
+| 24.03.2005 | 01.07.2018 | Art. 29 Abs. 3 | geändert | BO/Abl. 38/2006, 4/2007 |
+| 24.03.2005 | 01.07.2018 | Art. 30 Abs. 2 | geändert | BO/Abl. 38/2006, 4/2007 |
+| 24.03.2005 | 01.07.2018 | Art. 35 Abs. 2 | geändert | BO/Abl. 38/2006, 4/2007 |
+| 24.03.2005 | 01.07.2018 | Art. 37 Abs. 1 | geändert | BO/Abl. 38/2006, 4/2007 |
+| 24.03.2005 | 01.07.2018 | Art. 37 Abs. 3 | geändert | BO/Abl. 38/2006, 4/2007 |
+| 24.03.2005 | 01.07.2018 | Art. 37 Abs. 4 | eingefügt | BO/Abl. 38/2006, 4/2007 |
+| 24.03.2005 | 01.07.2018 | Art. 44 Abs. 1 | geändert | BO/Abl. 38/2006, 4/2007 |
+| 24.03.2005 | 01.07.2018 | Art. 44 Abs. 3 | geändert | BO/Abl. 38/2006, 4/2007 |
 
-Art. 39
+# Änderungstabelle - Nach Artikel
 
-Arzt- und Pflegekosten
+| Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
+|---|---|---|---|---|
+| Erlass | 24.03.2005 | 01.01.2007 | Erstfassung | BO/Abl. 38/2006, 4/2007 |
+| Ingress | 24.03.2005 | 01.07.2018 | geändert | BO/Abl. 38/2006, 4/2007 |
+| Art. 1 Abs. 1 | 24.03.2005 | 01.07.2018 | geändert | BO/Abl. 38/2006, 4/2007 |
+| Art. 2 Abs. 1 | 24.03.2005 | 01.07.2018 | geändert | BO/Abl. 38/2006, 4/2007 |
+| Art. 2 Abs. 1, a) | 24.03.2005 | 01.07.2018 | aufgehoben | BO/Abl. 38/2006, 4/2007 |
+| Art. 2 Abs. 1, b) | 24.03.2005 | 01.07.2018 | aufgehoben | BO/Abl. 38/2006, 4/2007 |
+| Art. 2 Abs. 2 | 24.03.2005 | 01.07.2018 | aufgehoben | BO/Abl. 38/2006, 4/2007 |
+| Art. 4 Abs. 1 | 24.03.2005 | 01.07.2018 | geändert | BO/Abl. 38/2006, 4/2007 |
+| Art. 4 Abs. 2 | 24.03.2005 | 01.07.2018 | aufgehoben | BO/Abl. 38/2006, 4/2007 |
+| Art. 6 Abs. 1, d) | 24.03.2005 | 01.07.2018 | geändert | BO/Abl. 38/2006, 4/2007 |
+| Art. 6 Abs. 1, e) | 24.03.2005 | 01.07.2018 | eingefügt | BO/Abl. 38/2006, 4/2007 |
+| Art. 6 Abs. 1, f) | 24.03.2005 | 01.07.2018 | eingefügt | BO/Abl. 38/2006, 4/2007 |
+| Art. 7 Abs. 1, e) | 24.03.2005 | 01.07.2018 | geändert | BO/Abl. 38/2006, 4/2007 |
+| Art. 7 Abs. 1, f) | 24.03.2005 | 01.07.2018 | geändert | BO/Abl. 38/2006, 4/2007 |
+| Art. 12 Abs. 1, c) | 24.03.2005 | 01.07.2018 | aufgehoben | BO/Abl. 38/2006, 4/2007 |
+| Titel 2.5 | 24.03.2005 | 01.07.2018 | eingefügt | BO/Abl. 38/2006, 4/2007 |
+| Art. 14a | 24.03.2005 | 01.07.2018 | eingefügt | BO/Abl. 38/2006, 4/2007 |
+| Art. 14b | 24.03.2005 | 01.07.2018 | eingefügt | BO/Abl. 38/2006, 4/2007 |
+| Art. 14c | 24.03.2005 | 01.07.2018 | eingefügt | BO/Abl. 38/2006, 4/2007 |
+| Titel 2.6 | 24.03.2005 | 01.07.2018 | eingefügt | BO/Abl. 38/2006, 4/2007 |
+| Art. 14d | 24.03.2005 | 01.07.2018 | eingefügt | BO/Abl. 38/2006, 4/2007 |
+| Art. 14e | 24.03.2005 | 01.07.2018 | eingefügt | BO/Abl. 38/2006, 4/2007 |
+| Art. 20 Abs. 1 | 24.03.2005 | 01.07.2018 | geändert | BO/Abl. 38/2006, 4/2007 |
+| Art. 29 Abs. 3 | 24.03.2005 | 01.07.2018 | geändert | BO/Abl. 38/2006, 4/2007 |
+| Art. 30 Abs. 2 | 24.03.2005 | 01.07.2018 | geändert | BO/Abl. 38/2006, 4/2007 |
+| Art. 35 Abs. 2 | 24.03.2005 | 01.07.2018 | geändert | BO/Abl. 38/2006, 4/2007 |
+| Art. 37 Abs. 1 | 24.03.2005 | 01.07.2018 | geändert | BO/Abl. 38/2006, 4/2007 |
+| Art. 37 Abs. 3 | 24.03.2005 | 01.07.2018 | geändert | BO/Abl. 38/2006, 4/2007 |
+| Art. 37 Abs. 4 | 24.03.2005 | 01.07.2018 | eingefügt | BO/Abl. 38/2006, 4/2007 |
+| Art. 44 Abs. 1 | 24.03.2005 | 01.07.2018 | geändert | BO/Abl. 38/2006, 4/2007 |
+| Art. 44 Abs. 3 | 24.03.2005 | 01.07.2018 | geändert | BO/Abl. 38/2006, 4/2007 |
 
-Die notwendigen Arzt- und Pflegekosten (bei Krankheit und Unfall) werden
-vom Jugendlichen, seinen gesetzlichen Vertretern oder von Dritten (Versicherungen) übernommen; subsidiär sind sie von der Vollzugsbehörde zu
-begleichen.
-1
-
-Die Folgen eines Unfalls während der Aufenthaltsdauer des Jugendlichen
-in der Konkordatseinrichtung werden von der Einrichtung getragen.
-2
-
-6 Beaufsichtigung der Haftbedingungen
-Art. 40
-
-Besucherkomitee
-
-Die Vollzugsbedingungen der strafrechtlichen Einschliessung bzw. der geschlossenen Unterbringung Jugendlicher werden durch ein Besucherkomitee (nachstehend: das Komitee) beaufsichtigt.
-1
-
-Das Komitee besteht aus drei bis sechs Personen (jede aus einem anderen Kanton), welche auf Grund ihrer besonderen Kenntnisse im Bereich
-des Freiheitsentzuges bei Jugendlichen oder ihrer Erfahrung in der Leitung
-von Einrichtungen, ihrer Unabhängigkeit und ihrer politischen Neutralität bezeichnet werden. Sie werden von der Konferenz für eine Dauer von vier
-Jahren ernannt und sind wieder wählbar.
-2
-
-15
-
-343.4
-Das Komitee legt seine Vorgehensweise und seine Organisation selber
-fest. Es kann externe Personen berufen, um zeitlich begrenzte Expertenmandate oder Übersetzungsmandate wahrzunehmen. Solche Mandate sind
-der Konferenz mitzuteilen. Die Auslagen des Komitees werden auf die
-Rechnung des Konferenzsekretariates genommen.
-3
-
-Art. 41
-1
-
-Modalitäten der Beaufsichtigung
-
-Die Aufsicht durch das Komitee wird ausgeübt:
-
-a)
-b)
-c)
-d)
-e)
-
-durch Besuche der Einrichtungen;
-durch Besuche bei inhaftierten oder geschlossen untergebrachten Jugendlichen, mit denen es sich ohne Zeugen unterhalten kann;
-im Rahmen von Besprechungen mit der Direktion und dem Personal
-der Einrichtungen;
-durch die Mitteilung aller zweckdienlichen Unterlagen, die sich auf die
-Modalitäten des Freiheitsentzuges beziehen;
-durch das Anhören von Personen, deren Aussagen dem Komitee als
-nützlich erscheinen.
-
-Das Komitee erstattet der Konferenz jährlich einen schriftlichen Bericht
-über seine Tätigkeit. Es kann Empfehlungen und Vorschläge anbringen. Es
-kann auch auf Anfrage der Konferenz oder eines Konkordatskantons zu einem bestimmten Thema Bericht erstatten. Diese Berichte sind vertraulich;
-Ausnahmen von diesem Grundsatz sind jedoch im gegenseitigen Einverständnis zwischen der Konferenz und dem Komitee möglich, vor allem aus
-wissenschaftlichen Gründen. Der Persönlichkeitsschutz muss jederzeit
-gewährleistet sein.
-2
-
-Das Komitee und jedes seiner Mitglieder haben freien Zugang zu allen
-Räumlichkeiten und zu allen eingeschlossenen Jugendlichen.
-3
-
-7 Schlussbestimmungen
-Art. 42
-
-Vorbehalt der kantonalen Zuständigkeit
-
-Gemäss den Bestimmungen seiner Verfassung ist jeder Kanton zuständig
-für:
-1
-
-a)
-b)
-
-16
-
-den Erlass der Ausführungsreglemente zum Konkordat;
-den Entscheid über die Änderung der Zweckbestimmung einer Einrichtung, die sich auf seinem Gebiet befindet;
-
-343.4
-c)
-
-den Abschluss einer Vereinbarung mit einem Nichtkonkordatskanton
-oder einem sonstigen interkantonalen Organ im Hinblick auf den die
-strafrechtliche Einschliessung Jugendlicher ausserhalb des Konkordats.
-
-Art. 43
-
-Streitigkeiten innerhalb des Konkordats
-
-Alle Streitfragen zwischen den Konkordatskantonen oder den dem Konkordat untergeordneten Organen werden von der Konferenz als einziger Instanz entschieden.
-1
-
-Art. 44
-
-Parlamentarische Kontrolle
-
-Die koordinierte parlamentarische Kontrolle erfolgt gemäss Artikel 8 der
-Vereinbarung vom 9. März 2001 über die Aushandlung, Ratifikation, Ausführung und Änderung der interkantonalen Verträge und der Vereinbarungen der Kantone mit dem Ausland (nachstehend: die Vereinbarung).
-1
-
-Die Kommission setzt sich zusammen aus drei Mitgliedern pro Kanton;
-diese werden vom Parlament des jeweiligen Kantons bezeichnet.
-2
-
-Artikel 8 der Vereinbarung umschreibt den Auftrag und die Arbeitsweise
-dieser interparlamentarischen Kommission.
-3
-
-Art. 45
-
-Inkrafttreten
-
-Das Konkordat tritt am 1. Januar 2007 in Kraft, sofern es rechtsgültig
-durch die zuständigen Behörden aller Vertragskantone genehmigt worden
-ist.
-1
-
-Die übrigen Bestimmungen des Konkordats treten an dem von der Konferenz festgelegten Datum in Kraft.
-2
-
-Die Konferenz sorgt dafür, dass die Vorstudien und Arbeiten für die Konkordatseinrichtungen rasch realisiert werden.
-3
-
-Art. 46
-
-Teilweiser oder späterer Beitritt
-
-Der teilweise oder spätere Beitritt zum Konkordat steht jedem schweizerischen Kanton, der dies wünscht, unter der Voraussetzung offen, dass er
-sich auf das Konkordat verpflichtet. Das Beitrittsgesuch wird an die Konfe renz gerichtet, welche die Beitrittsmodalitäten festlegt.
-1
-
-17
-
-343.4
-Art. 47
-
-Übergangsrecht
-
-Der beim Inkrafttreten dieses Konkordats laufende Vollzug von Untersuchungshaft, Freiheitsentzug und geschlossener Unterbringung bleibt in der
-Zuständigkeit der Vollzugsbehörden, die von Fall zu Fall über die Versetzung in die verfügbaren Konkordatseinrichtungen entscheiden.
-1
-
-Die Konferenz erlässt die weiteren notwendigen Bestimmungen für die
-Übergangszeit.
-2
-
-Art. 48
-
-Konkordatswidrige Vereinbarungen
-
-Die Kantone sehen vom Abschluss konkordatswidriger Vereinbarungen
-ab.
-1
-
-Art. 49
-
-Kündigung
-
-Jeder Konkordatskanton kann das Konkordat, unter Wahrung einer Kündigungsfrist von fünf Jahren, auf das Ende eines Kalenderjahres aufkündigen.
-1
-
-Die Kündigungserklärung ist von der Kantonsregierung an den Präsidenten / die Präsidentin der Konferenz zu richten.
-2
-
-18
-
-343.4
-
-Änderungstabelle - Nach Beschluss
-Beschluss
-24.03.2005
-
-Inkrafttreten
-01.01.2007
-
-Element
-Erlass
-
-Änderung
-Erstfassung
-
-Quelle Publikation
-BO/Abl. 38/2006,
-4/2007
-
-19
-
-343.4
-
-Änderungstabelle - Nach Artikel
-Element
-Erlass
-
-20
-
-Beschluss
-24.03.2005
-
-Inkrafttreten
-01.01.2007
-
-Änderung
-Erstfassung
-
-Quelle Publikation
-BO/Abl. 38/2006,
-4/2007
+[^1]: Beitritt des Kantons Wallis am 14.09.2006. Inkrafttreten am 01.01.2007.
