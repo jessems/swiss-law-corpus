@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "122.70.1"
 title: "Gesetz über das Staatspersonal"
 lang: "fr"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/28878/fr"
+version: "2018-07-01"
+source: "https://www.lexfind.ch/tolv/28881/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6105"
 format: "pdf"
 ---
 
 122.70.1
 Loi sur le personnel de l'Etat (LPers)
-du 17.10.2001 (version entrée en vigueur le 01.01.2018)
+du 17.10.2001 (version entrée en vigueur le 01.07.2018)
 
 Le Grand Conseil du canton de Fribourg
 Vu le message du Conseil d'Etat du 28 novembre 2000;
@@ -130,7 +130,7 @@ c) il engage les directeurs et directrices d'établissement et les chef-fe-s
 des services centraux;
 d) il approuve l'engagement des autres cadres supérieurs dépendant des
 Directions;
-e) il approuve les délégations de compétences aux chef fe s de service ou
+e) il approuve les délégations de compétences aux chef-fe-s de service ou
 aux préfets décidées par les Directions et les établissements en application de la présente loi;
 f)
 il représente l'Etat-employeur face à la Fédération des associations du
@@ -369,6 +369,24 @@ l'accord du candidat ou de la candidate, faire procéder à des tests de personn
 3
 Selon la nature du poste de travail à pourvoir, l'autorité d'engagement pro cède aux contrôles de sécurité nécessaires. Le candidat ou la candidate
 donne son accord par écrit. Il ou elle est informé-e du résultat du contrôle.
+3bis
+Pour toutes les fonctions impliquant des contacts réguliers avec des personnes mineures, le candidat ou la candidate retenu-e doit produire un extrait spécial de son casier judiciaire, au sens de l'article 371a du code pénal
+suisse, ou, pour les ressortissants et ressortissantes étrangers, un document
+équivalent. Le Conseil d'Etat détermine, par voie de directive, quelles sont
+les fonctions soumises à cette obligation.
+3ter
+Les autorités d'engagement des Directions et des établissements peuvent
+également étendre le contrôle à l'engagement à d'autres fonctions considérées à risques.
+
+8
+
+122.70.1
+
+Personnel de l'Etat – L
+3quater
+
+Durant une période transitoire expirant le 31 décembre 2041, le candidat ou la candidate retenu-e doit produire en sus un extrait ordinaire de son
+casier judiciaire.
 4
 Les incompatibilités constitutionnelles et légales sont réservées.
 Art. 27
@@ -379,13 +397,6 @@ Le candidat ou la candidate n'a en aucun cas un droit à être engagé-e.
 Lorsque le candidat ou la candidate fait valoir, sur la base d'indices
 concrets, qu'un motif discriminatoire lié notamment au sexe, à l'état civil ou
 à l'origine est la cause du refus d'embauche, il ou elle peut demander à l'au torité d'engagement de motiver son refus.
-
-8
-
-122.70.1
-
-Personnel de l'Etat – L
-
 Art. 28
 Examen médical
 1
@@ -421,6 +432,13 @@ Il est conclu pour une durée déterminée ou indéterminée.
 Le contrat revêt la forme écrite. Toutefois, lorsque le contrat est conclu
 pour une période inférieure à trois mois et que les circonstances le justifient,
 le contrat oral suffit.
+
+9
+
+122.70.1
+
+Personnel de l'Etat – L
+
 Art. 31
 Période probatoire – Principe
 1
@@ -434,14 +452,7 @@ communiquée par pli recommandé.
 Durant les trois premiers mois de la période probatoire, les rapports de ser vice peuvent être résiliés de part et d'autre une semaine d'avance pour la fin
 d'une semaine. Dès le quatrième mois, le délai de résiliation est d'un mois
 pour la fin d'un mois.
-
-9
-
-122.70.1
-
-Personnel de l'Etat – L
 4
-
 Il peut être renoncé, dès l'engagement ou pendant la période probatoire, à
 tout ou partie de celle-ci, pour les contrats de durée déterminée, ou lorsque
 le collaborateur ou la collaboratrice a déjà exercé antérieurement la fonc tion concernée, ou encore lorsque les prestations, le comportement et les ap titudes sont comparables à celles d'une personne expérimentée. Les articles
@@ -462,6 +473,13 @@ probatoire d'une année au plus. Au plus tard au terme de la période probatoire
 Durant la prolongation, les rapports de service peuvent être résiliés librement de part et d'autre deux mois d'avance pour la fin d'un mois. Une nouvelle prolongation n'est pas possible.
 4
 Les lois spéciales prévoyant une nomination du collaborateur ou de la collaboratrice sont réservées.
+
+10
+
+122.70.1
+
+Personnel de l'Etat – L
+
 5.3
 
 Modification des rapports de service
@@ -478,14 +496,7 @@ d'engagement.
 Lorsque des motifs sérieux indiquent que le maintien des rapports de service au-delà de la suspension d'activité n'est pas envisageable en raison
 d'une faute du collaborateur ou de la collaboratrice, la suspension d'activité
 peut être assortie d'une suspension de traitement.
-
-10
-
-122.70.1
-
-Personnel de l'Etat – L
 3
-
 Si la suspension ou le déplacement d'activité se révèle infondé, le collabo rateur ou la collaboratrice a droit à une réparation appropriée du tort moral.
 Si la suspension de traitement se révèle infondée, le collaborateur ou la collaboratrice a droit en plus au remboursement du traitement.
 Art. 34
@@ -510,7 +521,14 @@ Transfert – Conditions
 La modification temporaire ou peu importante du cahier des charges peut
 intervenir en tout temps et sans délai, pour les motifs énumérés à l'article
 34.
+
+11
+
+122.70.1
+
+Personnel de l'Etat – L
 2
+
 En cas de modification durable et importante du cahier des charges déci dée en application de l'article 34 let. b, le transfert est assimilé à une suppression de poste, au sens de l'article 47 applicable par analogie, suivie d'un
 réengagement sans période probatoire.
 3
@@ -520,13 +538,6 @@ En cas de modification durable et importante du cahier des charges déci dée en
 5
 Dans les cas visés par les alinéas 2, 3 et 4, le traitement est adapté à la
 classification de la nouvelle fonction.
-
-11
-
-122.70.1
-
-Personnel de l'Etat – L
-
 5.4
 
 Résiliation ordinaire des rapports de service
@@ -556,6 +567,13 @@ des prestations, du comportement ou des aptitudes.
 2
 Les motifs de licenciement sont attestés dans le cadre d'une évaluation des
 prestations au sens de l'article 22.
+
+12
+
+122.70.1
+
+Personnel de l'Etat – L
+
 Art. 39
 Contrat de durée indéterminée – Avertissement
 1
@@ -573,13 +591,6 @@ Le licenciement est communiqué par pli recommandé.
 4
 Pour le surplus, la procédure de licenciement est régie par le code de pro cédure et de juridiction administrative et par les dispositions d'exécution de
 la présente loi.
-
-12
-
-122.70.1
-
-Personnel de l'Etat – L
-
 Art. 41
 
 Contrat de durée indéterminée – Conséquences d'un licenciement injustifié
@@ -607,6 +618,12 @@ Dans des cas exceptionnels et pour des motifs pertinents d'intérêt public,
 elle peut exiger du ou de la démissionnaire qu'il ou elle reste en fonction
 jusqu'à l'entrée en fonction d'un remplaçant ou d'une remplaçante qualifié-e,
 mais au maximum pendant six mois.
+13
+
+122.70.1
+
+Personnel de l'Etat – L
+
 Art. 43
 Résiliation par entente réciproque
 1
@@ -625,13 +642,6 @@ pas d'exiger de l'autorité d'engagement le maintien des rapports de service,
 l'autorité d'engagement peut décider du renvoi pour de justes motifs du col laborateur ou de la collaboratrice.
 2
 La décision de renvoi a un effet immédiat.
-
-13
-
-122.70.1
-
-Personnel de l'Etat – L
-
 Art. 45
 Renvoi pour de justes motifs – Procédure
 1
@@ -659,7 +669,15 @@ b) en raison de l'exercice par le collaborateur ou la collaboratrice d'un
 droit constitutionnel, à moins que l'exercice de ce droit ne viole une
 obligation découlant de la présente loi, des dispositions d'exécution et
 du contrat ou ne porte un préjudice grave aux intérêts de l'Etat;
-c) afin d'empêcher la naissance ou l'exercice de bonne foi de prétentions
+14
+
+122.70.1
+
+Personnel de l'Etat – L
+
+c)
+
+afin d'empêcher la naissance ou l'exercice de bonne foi de prétentions
 juridiques résultant de la présente loi, des dispositions d'exécution et
 du contrat;
 d) en raison de l'accomplissement de service militaire, de protection civile et de service civil;
@@ -673,15 +691,7 @@ g) durant toute la grossesse, à l'exception de la période probatoire et sous
 réserve de l'article 44;
 h) en raison de l'appartenance du collaborateur ou de la collaboratrice à
 une organisation de travailleurs;
-
-14
-
-122.70.1
-
-Personnel de l'Etat – L
-
 i)
-
 en raison de l'exercice d'une activité syndicale, à moins que le comportement du collaborateur ou de la collaboratrice dans ce cadre n'ait
 pour effet de perturber fortement la bonne marche du service.
 2
@@ -706,15 +716,18 @@ supprimé. Elle n'est pas due non plus lorsque l'Etat a procuré au collabora te
 privé, à des conditions comparables à celles dont il ou elle bénéficiait.
 6
 Les articles 50 à 55 relatifs à la mise à la retraite sont réservés.
+
+15
+
+122.70.1
+
+Personnel de l'Etat – L
+
 Art. 48
 Incapacité durable de travail
 1
-L'incapacité durable de travail par suite de maladie ou d'accident entraîne
-une cessation de plein droit des rapports de service lorsque sa durée dépasse
-360 jours complets ou partiels d'absence dans une période de 540 jours
-consécutifs. L'autorité d'engagement peut réengager le collaborateur ou la
-collaboratrice, soit dès la cessation des rapports de service, soit de manière
-différée.
+L'incapacité de travail par suite de maladie ou d'accident entraîne une cessation de plein droit des rapports de service lorsque sa durée dépasse 365
+jours complets ou partiels d'absence, dans une période de 547 jours consé cutifs. L'autorité d'engagement peut réengager le collaborateur ou la colla boratrice, soit dès la cessation des rapports de service, soit de manière diffé rée.
 2
 L'article 110 relatif au droit au traitement en cas d'incapacité de travail
 pour cause de maladie ou d'accident reste réservé.
@@ -722,14 +735,7 @@ Art. 49
 Décès et disparition
 1
 Les rapports de service cessent de plein droit le jour du décès.
-
-15
-
-122.70.1
-
-Personnel de l'Etat – L
 2
-
 Si le collaborateur ou la collaboratrice disparaît en danger de mort ou sans
 donner de nouvelles, les rapports de service cessent de plein droit trois mois
 après le jour de la disparition.
@@ -762,7 +768,14 @@ Art. 51
 Retraite de plein droit
 1
 Lorsque le collaborateur ou la collaboratrice atteint l'âge limite de la retraite, les rapports de service cessent de plein droit.
+
+16
+
+122.70.1
+
+Personnel de l'Etat – L
 2
+
 L'âge limite de la retraite est fixé par les dispositions d'exécution. Il peut
 différer suivant les catégories de personnel.
 3
@@ -775,12 +788,6 @@ au-delà de cet âge, au terme convenu. Lorsque la spécificité de la fonction
 l'exige, notamment pour le personnel enseignant, les dispositions d'exécution peuvent prévoir un terme différent pour la cessation de plein droit.
 5
 Dans des cas particuliers, le Conseil d'Etat peut, en accord avec le collabo rateur ou la collaboratrice, retarder la cessation des rapports de service audelà de l'âge limite fixé selon l'alinéa 2, mais pas au-delà de l'âge de 70 ans.
-16
-
-122.70.1
-
-Personnel de l'Etat – L
-
 Art. 52
 Mise à la retraite – En cas d'insuffisance
 1
@@ -800,6 +807,13 @@ place du licenciement consécutif à une suppression de poste.
 2
 La décision prend effet six mois plus tard. L'article 47 al. 4 et 5 n'est pas
 applicable.
+
+17
+
+122.70.1
+
+Personnel de l'Etat – L
+
 Art. 54
 Mise à la retraite – Prestations de l'Etat
 1
@@ -825,13 +839,7 @@ Le collaborateur ou la collaboratrice accomplit son travail avec diligence,
 conscience professionnelle et fidélité à son employeur. Il ou elle s'engage à
 servir les intérêts de l'Etat et du service public en fournissant des prestations
 de qualité.
-17
-
-122.70.1
-
-Personnel de l'Etat – L
 2
-
 Le collaborateur ou la collaboratrice planifie et organise son travail et fait
 preuve d'initiative, dans le but d'atteindre les objectifs fixés.
 3
@@ -851,6 +859,13 @@ contrôler la bonne exécution du travail;
 d) traiter son personnel avec respect et équité.
 2
 Il ou elle est responsable des actes accomplis conformément aux instruc tions qu'il ou elle a données.
+
+18
+
+122.70.1
+
+Personnel de l'Etat – L
+
 Art. 58
 Durée du travail et horaire
 1
@@ -870,14 +885,7 @@ Heures supplémentaires et services spéciaux
 Le collaborateur ou la collaboratrice peut être tenu-e d'accomplir des
 heures supplémentaires. Celles-ci doivent être compensées dans l'année. A
 défaut de compensation, elles donnent droit à la rémunération prévue à l'ar ticle 91.
-
-18
-
-122.70.1
-
-Personnel de l'Etat – L
 2
-
 Lorsque la fonction l'exige, le collaborateur ou la collaboratrice peut être
 tenu-e d'accomplir des services spéciaux tels que des services de nuit, de pi quet, de permanence ou de garde. Les dispositions d'exécution fixent les li mites de ces services ainsi que la compensation et la rémunération aux quelles ils donnent droit.
 Art. 60
@@ -900,6 +908,13 @@ Le collaborateur ou la collaboratrice qui fait l'objet d'une poursuite pénale
 est tenu-e d'en informer son autorité d'engagement, à moins que l'infraction
 reprochée ne soit de peu de gravité et sans aucun rapport avec la fonction
 exercée.
+
+19
+
+122.70.1
+
+Personnel de l'Etat – L
+
 Art. 62
 
 Obligation d'information – Infraction constatée par un membre
@@ -916,13 +931,6 @@ Les dispositions d'exécution peuvent, pour certaines catégories de person nel,
 les infractions commises par des tiers dont le collaborateur ou la collabora trice a eu connaissance dans le cadre de l'exercice de sa fonction.
 4
 L'article 302 al. 1 du code de procédure pénale imposant un devoir de dénonciation aux agents et agentes de la Police cantonale reste réservé.
-
-19
-
-122.70.1
-
-Personnel de l'Etat – L
-
 Art. 63
 Coopération entre services
 1
@@ -950,6 +958,12 @@ Avantages injustifiés
 1
 Il est interdit au collaborateur ou à la collaboratrice de solliciter, d'accepter
 ou de se faire promettre pour lui ou elle ou pour autrui des avantages en re lation avec son activité. Les dispositions du code pénal sont en outre réservées.
+20
+
+122.70.1
+
+Personnel de l'Etat – L
+
 Art. 67
 Activités accessoires
 1
@@ -965,14 +979,7 @@ Art. 69
 Relations de service entre les membres du personnel
 1
 Le respect, la courtoisie et l'esprit de solidarité doivent présider aux rela tions de service entre les membres du personnel.
-
-20
-
-122.70.1
-
-Personnel de l'Etat – L
 2
-
 Dans les limites de leurs compétences, les collaborateurs et collaboratrices
 sont tenus de s'entraider et de se remplacer dans leur service sans en être
 spécialement requis.
@@ -998,6 +1005,13 @@ Formation professionnelle
 1
 Le collaborateur ou la collaboratrice est tenu-e de suivre les programmes
 obligatoires de formation.
+
+21
+
+122.70.1
+
+Personnel de l'Etat – L
+
 Art. 74
 Inventions
 1
@@ -1009,13 +1023,6 @@ les droits des collaborateurs et collaboratrices sur les inventions sont cédés
 l'Etat. L'article 95 est réservé.
 3
 Les lois spéciales, notamment la loi sur l'Université, sont en outre réser vées.
-
-21
-
-122.70.1
-
-Personnel de l'Etat – L
-
 7
 
 Violation des devoirs du personnel
@@ -1054,16 +1061,21 @@ Art. 78
 1
 La rémunération du personnel comprend:
 a) le traitement;
-b) les allocations et gratifications;
-c) les primes et récompenses;
-d) les indemnités spéciales;
-e) les contributions aux assurances sociales.
-
 22
 
 122.70.1
 
 Personnel de l'Etat – L
+
+b)
+c)
+d)
+e)
+
+les allocations et gratifications;
+les primes et récompenses;
+les indemnités spéciales;
+les contributions aux assurances sociales.
 
 8.2
 
@@ -1102,17 +1114,17 @@ a) l'évolution de l'indice des prix à la consommation;
 b) l'évolution des salaires réels;
 c) la situation financière de l'Etat;
 d) la situation économique et sociale.
-3
-Le Conseil d'Etat procède à une adaptation à l'indice des prix à la consommation au moins tous les trois ans; lorsque la situation financière de l'Etat le
-justifie, l'adaptation peut n'être que partielle.
 
 23
 
 122.70.1
 
 Personnel de l'Etat – L
-4
+3
 
+Le Conseil d'Etat procède à une adaptation à l'indice des prix à la consommation au moins tous les trois ans; lorsque la situation financière de l'Etat le
+justifie, l'adaptation peut n'être que partielle.
+4
 Selon la même périodicité que celle qui est prévue à l'alinéa 3, le Conseil
 d'Etat procède à une adaptation des échelles à l'évolution des salaires réels.
 Lorsque l'évolution est négative, l'adaptation peut toutefois tenir compte des
@@ -1259,53 +1271,7 @@ compensation prévue par l'article 59 al. 2, à une rétribution supplémentaire
 la collaboratrice ne tienne déjà compte de ces éléments.
 8.7
 
-Primes et récompenses
-
-Art. 92
-[Prime individuelle] 1)
-1
-[Les dispositions d'exécution peuvent introduire un système de prime récompensant les prestations exceptionnelles.]
-2
-[La prime n'est octroyée que pour autant que le collaborateur ou la colla boratrice ait fait l'objet d'une évaluation des prestations.]
-3
-[Elle peut être octroyée annuellement.]
-4
-[Elle est assurée auprès de la Caisse de prévoyance du personnel de l'Etat.]
-Art. 93
-[Prime d'équipe] 2)
-1
-[Les dispositions d'éxécution peuvent introduire un système de prime récompensant un groupe de collaborateurs ou collaboratrices.]
-2
-[La prime ne peut être octroyée qu'aux conditions minimales suivantes:]
-a) [le groupe a reçu de l'autorité compétente un mandat;]
-b) [dans l'exécution du mandat, le groupe a fourni des prestations qui dépassent de manière substantielle celles qui sont exigées.]
-3
-[Lorsqu'un membre du groupe ne répond, par ailleurs, pas aux exigences
-de son poste de travail, il ne reçoit pas la prime d'équipe.]
-4
-[La part de la prime d'équipe perçue par chaque membre du groupe est as surée à la Caisse de prévoyance du personnel de l'Etat.]
-Art. 94
-[Modalités d'octroi] 3)
-1
-[Le Conseil d'Etat fixe chaque année un montant global destiné au versement des primes ainsi qu'une fourchette concernant le montant de celles-ci.
-Sur cette base, il attribue à chaque Direction et établissement une enveloppe
-calculée en fonction du nombre de collaborateurs et collaboratrices.]
-2
-[La date d'octroi de la prime est fixée par le Conseil d'Etat.]
-
-1)
-2)
-3)
-
-Disposition pas encore en vigueur: cf. note ad art. 143.
-Disposition pas encore en vigueur: cf. note ad art. 143.
-Disposition pas encore en vigueur: cf. note ad art. 143.
-
-27
-
-122.70.1
-
-Personnel de l'Etat – L
+Primes et récompenses 1)
 
 Art. 95
 Récompense pour inventions et suggestions
@@ -1344,6 +1310,16 @@ En cas d'invalidité ou de décès d'un collaborateur ou d'une collaboratrice,
 une allocation allant jusqu'au montant d'un traitement annuel au maximum
 peut être octroyée respectivement au collaborateur, à la collaboratrice ou à
 leurs survivants eu égard à leur situation matérielle.
+1)
+
+Art. 92 à 94: dispositions pas encore en vigueur, cf. note ad art. 143.
+
+27
+
+122.70.1
+
+Personnel de l'Etat – L
+
 Art. 98
 Gratification d'ancienneté
 1
@@ -1351,14 +1327,7 @@ Une gratification d'ancienneté est octroyée au collaborateur ou à la collabor
 2
 La gratification consiste, au choix de la personne concernée, en une
 somme d'argent, un congé payé, ou encore en une combinaison des deux.
-
-28
-
-122.70.1
-
-Personnel de l'Etat – L
 3
-
 Le congé payé peut être pris en une fois ou utilisé dans le cadre de l'amé nagement du temps de travail du collaborateur ou de la collaboratrice si les
 besoins du service le permettent.
 4
@@ -1388,6 +1357,13 @@ Art. 102 Indemnité de déménagement
 Le collaborateur ou la collaboratrice qui, sur ordre, doit changer de lieu de
 résidence dans le cadre de l'exécution de sa fonction a droit à une indemnité
 de déménagement.
+
+28
+
+122.70.1
+
+Personnel de l'Etat – L
+
 8.10
 
 Contributions d'employeur aux assurances sociales
@@ -1400,16 +1376,7 @@ caisses chargées de leur encaissement pour le compte, notamment:
 a) de l'assurance-vieillesse et survivants (AVS);
 b) de l'assurance-invalidité (AI);
 c) de l'assurance perte de gain en cas de maladie ou d'accident;
-
-29
-
-122.70.1
-
-Personnel de l'Etat – L
-
-d)
-
-des allocations pour perte de gain en faveur des personnes astreintes
+d) des allocations pour perte de gain en faveur des personnes astreintes
 au service militaire ou à la protection civile (APG);
 e) de l'assurance-chômage (AC);
 f)
@@ -1439,6 +1406,13 @@ Art. 106 Prescription
 1
 La créance en paiement du traitement, des allocations et des indemnités se
 prescrit par cinq ans à compter de son exigibilité.
+
+29
+
+122.70.1
+
+Personnel de l'Etat – L
+
 Art. 107 Répétition de l'indû
 1
 Le collaborateur ou la collaboratrice qui a reçu un traitement, une alloca tion ou une indemnité qui ne lui étaient pas dus ou qui ne lui étaient que
@@ -1451,13 +1425,6 @@ cas, par cinq ans dès le versement de l'indu.
 Dans des cas de rigueur et lorsque le collaborateur ou la collaboratrice
 concerné-e était de bonne foi, il peut être renoncé à la répétition de tout ou
 partie de l'indu.
-
-30
-
-122.70.1
-
-Personnel de l'Etat – L
-
 9
 
 Protection sociale
@@ -1478,7 +1445,7 @@ maladie non professionnelle, conformément à la législation sur l'assurancemal
 Art. 110 Assurance perte de gain – Maladie et accident
 1
 En cas d'incapacité de travail, la rémunération du collaborateur ou de la
-collaboratrice est garantie pendant 720 jours.
+collaboratrice est garantie pendant 730 jours.
 2
 Le collaborateur ou la collaboratrice participe aux frais de cette assurance
 de manière dégressive selon le nombre d'années de service.
@@ -1488,6 +1455,13 @@ Ne bénéficient pas de la totalité de la garantie prévue à l'alinéa 1 les c
 Les dispositions d'exécution fixent les conditions de l'assurance ainsi que
 l'étendue de la couverture des collaborateurs et collaboratrices engagés pour
 une période non durable.
+
+30
+
+122.70.1
+
+Personnel de l'Etat – L
+
 Art. 111 Assurance perte de gain – Service militaire ou service civil
 1
 En cas d'absence pour cause de service militaire, de service civil ou de ser vice de protection civile, le collaborateur ou la collaboratrice a droit au ver sement de l'entier de son traitement pendant un mois.
@@ -1500,12 +1474,6 @@ et à 70 % de son traitement s'il ou si elle est célibataire, sans charge de fa
 Les allocations pour perte de gain sont acquises à l'Etat, jusqu'à concur rence du traitement dû.
 4
 Le cas de service actif est réservé.
-31
-
-122.70.1
-
-Personnel de l'Etat – L
-
 Art. 112 Grossesse
 1
 La collaboratrice enceinte peut, sur simple avis, s'absenter du travail.
@@ -1532,6 +1500,13 @@ Lors de la naissance de son enfant, le collaborateur a droit à un congé payé
 de paternité de cinq jours ouvrables.
 2
 Le Conseil d'Etat fixe les modalités d'octroi de ce congé payé.
+
+31
+
+122.70.1
+
+Personnel de l'Etat – L
+
 Art. 115 Aide sociale
 1
 Le collaborateur ou la collaboratrice en difficulté peut demander une aide
@@ -1543,13 +1518,6 @@ Art. 116 Prévoyance professionnelle
 La prévoyance professionnelle vieillesse, survivants et invalidité est régie
 par la législation spéciale, notamment celle sur la Caisse de prévoyance du
 personnel de l'Etat.
-
-32
-
-122.70.1
-
-Personnel de l'Etat – L
-
 10
 
 Vacances et congés
@@ -1578,7 +1546,14 @@ L'exercice d'une charge publique est soumis à autorisation. Celle-ci ne
 peut être refusée que si la charge publique n'est pas compatible avec la
 fonction exercée au service de l'Etat. Elle doit être requise à temps, de sorte
 que la situation en cas d'élection soit déterminée avant l'acte de candidature.
+
+32
+
+122.70.1
+
+Personnel de l'Etat – L
 3
+
 Lorsque la charge publique sollicite des absences du collaborateur ou de la
 collaboratrice pour une durée supérieure au congé payé, le solde des absences est pris sur les vacances ou fait l'objet d'un congé non payé. S'il est à
 prévoir que la durée des absences sera régulièrement supérieure à la durée
@@ -1587,13 +1562,6 @@ une diminution du taux d'activité ou un transfert.
 Art. 120 Congés non payés
 1
 Pour les motifs évoqués aux articles 118 et 119, le collaborateur ou la collaboratrice peut également bénéficier de congés non payés.
-
-33
-
-122.70.1
-
-Personnel de l'Etat – L
-
 11
 
 Autres droits
@@ -1623,20 +1591,20 @@ Art. 124 Protection des données relatives au personnel
 1
 Les organes de l'Etat ne peuvent traiter les données personnelles néces saires à la gestion des dossiers du personnel et à la gestion des salaires que
 pour l'établissement et l'administration des rapports de service.
+33
+
+122.70.1
+
+Personnel de l'Etat – L
 2
+
 La législation sur la protection des données est applicable.
+
 Art. 125 Entretien d'évaluation
 1
 Quelle que soit la périodicité du système d'évaluation des prestations
 adopté selon l'article 22, le collaborateur ou la collaboratrice peut exiger, au
 moins une fois par année, un entretien d'évaluation portant sur ses prestations, son comportement et ses aptitudes.
-
-34
-
-122.70.1
-
-Personnel de l'Etat – L
-
 Art. 126 Certificat de service
 1
 Le collaborateur ou la collaboratrice peut demander en tout temps à l'auto rité compétente un certificat portant sur la nature et la durée des rapports de
@@ -1659,6 +1627,13 @@ celui-ci intente une action en justice.
 Les frais d'assistance sont mis totalement ou partiellement à la charge du
 collaborateur ou de la collaboratrice si celui-ci ou celle-ci est reconnu-e
 coupable, pour autant qu'il ou elle ait violé intentionnellement ou par négli gence grave ses devoirs de service.
+
+34
+
+122.70.1
+
+Personnel de l'Etat – L
+
 12
 
 Associations professionnelles et syndicats
@@ -1672,13 +1647,6 @@ et les organisations syndicales.
 2
 Le Conseil d'Etat traite avec ces mêmes partenaires lorsqu'il décide de
 soumettre certains objets de portée générale, en négociation avec le personnel.
-
-35
-
-122.70.1
-
-Personnel de l'Etat – L
-
 Art. 128a Contribution de soutien facultative
 1
 Le collaborateur ou la collaboratrice engagé-e pour une période indétermi née est appelé-e à verser facultativement une contribution annuelle de soutien en faveur de la Fédération des associations du personnel des services
@@ -1704,7 +1672,14 @@ l'encontre d'un collaborateur ou d'une collaboratrice.
 3
 Les résultats de l'enquête administrative ne peuvent être utilisés à l'en contre d'un collaborateur ou d'une collaboratrice que s'ils sont portés à sa
 connaissance, aux fins du droit d'être entendu-e.
+
+35
+
+122.70.1
+
+Personnel de l'Etat – L
 4
+
 Les témoignages recueillis dans le cadre de l'enquête administrative ne
 peuvent être retenus contre un collaborateur ou une collaboratrice. Si nécessaire, ils sont requis à nouveau dans le cadre de la procédure ouverte contre
 le collaborateur ou la collaboratrice et soumise aux dispositions du code de
@@ -1718,14 +1693,7 @@ Art. 130 Procédure en cas d'atteinte à la personnalité
 Le Conseil d'Etat prend les mesures nécessaires à la prévention, à la
 constatation et à la cessation de toute atteinte à la personnalité du collabora teur ou de la collaboratrice, notamment les cas de harcèlement sexuel et
 psychologique causés au lieu ou dans le cadre du travail par des collaborateurs ou collaboratrices.
-
-36
-
-122.70.1
-
-Personnel de l'Etat – L
 2
-
 Les dispositions d'exécution instituent une procédure informelle de plainte
 et de conciliation.
 Art. 131 Procédure de réexamen de l'évaluation des prestations
@@ -1750,6 +1718,12 @@ Le recours préalable au Conseil d'Etat peut être prévu par voie réglemen tai
 d'une collaboratrice (p. ex. l'octroi d'une place de stationnement).
 3
 Les décisions relatives à l'évaluation des prestations ne sont pas suscep tibles de recours séparé.
+36
+
+122.70.1
+
+Personnel de l'Etat – L
+
 Art. 133 Recours – Procédure
 1
 La procédure de recours est régie par le code de procédure et de juridiction
@@ -1760,13 +1734,6 @@ sur requête du recourant ou de la recourante, attribuer un effet suspensif au
 recours.
 3
 …
-
-37
-
-122.70.1
-
-Personnel de l'Etat – L
-
 15
 
 Dispositions finales et transitoires
@@ -1797,7 +1764,14 @@ Art. 137 Prime de fidélité
 Les collaborateurs et collaboratrices qui bénéficient de la prime de fidélité
 telle qu'elle est prévue dans le cadre de l'ancienne loi continuent à la rece voir chaque année, sous réserve de l'alinéa 2. Toutefois, son montant est
 bloqué au niveau acquis.
+
+37
+
+122.70.1
+
+Personnel de l'Etat – L
 2
+
 Une partie de la prime de fidélité peut être intégrée dans les échelles de
 traitement lors d'adaptations annuelles des traitements à l'évolution des sa laires réels décidées en application de l'article 81. La première adaptation
 intégrant une partie de la prime de fidélité a lieu dès l'entrée en vigueur de
@@ -1810,12 +1784,6 @@ maladie, accident, grossesse, maternité, service militaire, lors de l'entrée e
 vigueur de la présente loi.
 2
 En principe, l'ancien droit reste applicable.
-38
-
-122.70.1
-
-Personnel de l'Etat – L
-
 Art. 138a … (droit transitoire devenu sans objet)
 Art. 138b … (droit transitoire devenu sans objet)
 Art. 139
@@ -1843,14 +1811,21 @@ Art. 142 Abrogation et modification d'autres lois – Autres lois
 1
 Les modifications d'autres lois et règlements rendues nécessaires par l'entrée en vigueur de la présente loi sont opérées par une loi et un arrêté
 d'adaptation.
+
+38
+
+122.70.1
+
+Personnel de l'Etat – L
+
 Art. 143 Exécution et entrée en vigueur
 1
 Le Conseil d'Etat est chargé de l'exécution de la présente loi dont il fixe la
-date d'entrée en vigueur. 4)
+date d'entrée en vigueur. 2)
 2
 Il peut prévoir une entrée en vigueur différée de certaines dispositions.
 
-4)
+2)
 
 Date d'entrée en vigueur: 1 er janvier 2003, à l'exception des articles 48 al. 2, 78 à 90, 96 à
 107, 110, 136 à 138 et 140 qui sont entrés en vigueur le 1 er janvier 2004 (O 03.11.2003) et des
@@ -1861,7 +1836,6 @@ art. 92 à 94 dont l'entrée en vigueur sera fixée ultérieurement (O 25.06.200
 122.70.1
 
 Personnel de l'Etat – L
-
 Tableau des modifications – Par date d'adoption
 Adoption
 
@@ -2444,6 +2418,11 @@ Elément touché
 10.09.2015
 10.09.2015
 10.09.2015
+17.11.2017
+17.11.2017
+17.11.2017
+17.11.2017
+17.11.2017
 13.12.2017
 13.12.2017
 
@@ -2464,6 +2443,11 @@ Art. 8
 Art. 131a
 Art. 132
 Art. 133
+Art. 26 al. 3bis
+Art. 26 al. 3ter
+Art. 26 al. 3quater
+Art. 48 al. 1
+Art. 110 al. 1
 Art. 8
 Art. 9
 
@@ -2483,6 +2467,11 @@ modifié
 modifié
 modifié
 modifié
+introduit
+modifié
+modifié
+introduit
+introduit
 introduit
 modifié
 modifié
@@ -2508,108 +2497,15 @@ vigueur
 01.07.2016
 01.07.2016
 01.07.2016
+01.07.2018
+01.07.2018
+01.07.2018
+01.07.2018
+01.07.2018
 01.01.2018
 01.01.2018
 
 Source (ROF depuis 2002)
-
-Source (ROF depuis 2002)
-
-2010_066
-2010_066
-2010_066
-2011_041
-2011_041
-2011_041
-2011_041
-2011_041
-2013_077
-2013_077
-2014_103
-2015_076
-2015_076
-2015_090
-2015_090
-2015_090
-2015_090
-2017_117
-2017_117
-
-Tableau des modifications – Par article
-Elément touché
-
-Adoption
-
-Acte
-Art. 2
-Art. 3
-Art. 3
-Art. 6
-Art. 8
-Art. 8
-Art. 8
-Art. 9
-Art. 9
-Art. 9
-Art. 11
-Art. 12
-Art. 13
-Art. 16
-Art. 18
-Art. 18
-Art. 20
-Art. 22
-Art. 43
-Art. 46
-Art. 48
-
-Type de
-modification
-acte de base
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-
-17.10.2001
-19.11.2004
-14.11.2007
-31.05.2010
-14.11.2002
-10.07.2015
-10.09.2015
-13.12.2017
-14.11.2002
-19.11.2004
-13.12.2017
-14.11.2002
-14.11.2002
-14.11.2002
-14.11.2002
-14.11.2002
-09.09.2009
-14.11.2002
-14.11.2002
-14.11.2002
-21.11.2003
-17.10.2001
 
 Entrée en
 vigueur
@@ -2632,17 +2528,98 @@ vigueur
 01.01.2011
 01.01.2003
 01.01.2003
-01.01.2003
-01.01.2003
-01.01.2004
 
-Art. 50
+Source (ROF depuis 2002)
 
+2010_066
+2010_066
+2010_066
+2011_041
+2011_041
+2011_041
+2011_041
+2011_041
+2013_077
+2013_077
+2014_103
+2015_076
+2015_076
+2015_090
+2015_090
+2015_090
+2015_090
+2017_102
+2017_102
+2017_102
+2017_102
+2017_102
+2017_117
+2017_117
+
+Tableau des modifications – Par article
+Elément touché
+Acte
+Art. 2
+Art. 3
+Art. 3
+Art. 6
+Art. 8
+Art. 8
+Art. 8
+Art. 9
+Art. 9
+Art. 9
+Art. 11
+Art. 12
+Art. 13
+Art. 16
+Art. 18
+Art. 18
+Art. 20
+Art. 22
+
+Type de
+modification
+acte de base
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
 modifié
 
-12.05.2011
-
-01.01.2012
+Adoption
+17.10.2001
+19.11.2004
+14.11.2007
+31.05.2010
+14.11.2002
+10.07.2015
+10.09.2015
+13.12.2017
+14.11.2002
+19.11.2004
+13.12.2017
+14.11.2002
+14.11.2002
+14.11.2002
+14.11.2002
+14.11.2002
+09.09.2009
+14.11.2002
+14.11.2002
 
 42
 
@@ -2665,11 +2642,6 @@ BL/AGS 2001 f 471 / d 478
 2009_096
 2002_120
 2002_120
-2002_120
-2003_47 (d)
-BL/AGS 2001 f 471 / d 478
-+ 2003_148
-2011_041
 
 122.70.1
 
@@ -2678,6 +2650,40 @@ Elément touché
 
 Adoption
 
+Art. 26 al. 3bis
+Art. 26 al. 3ter
+Art. 26 al. 3quater
+Art. 43
+Art. 46
+Art. 48
+
+Type de
+modification
+introduit
+introduit
+introduit
+modifié
+modifié
+modifié
+
+17.11.2017
+17.11.2017
+17.11.2017
+14.11.2002
+21.11.2003
+17.10.2001
+
+Entrée en
+vigueur
+01.07.2018
+01.07.2018
+01.07.2018
+01.01.2003
+01.01.2003
+01.01.2004
+
+Art. 48 al. 1
+Art. 50
 Art. 51
 Art. 52
 Art. 54
@@ -2688,8 +2694,8 @@ Art. 62
 Art. 65
 Section 8.1
 
-Type de
-modification
+modifié
+modifié
 modifié
 modifié
 modifié
@@ -2700,6 +2706,8 @@ modifié
 modifié
 modifié
 
+17.11.2017
+12.05.2011
 12.05.2011
 12.05.2011
 14.11.2002
@@ -2710,8 +2718,8 @@ modifié
 31.05.2010
 17.10.2001
 
-Entrée en
-vigueur
+01.07.2018
+01.01.2012
 01.01.2012
 01.01.2012
 01.01.2003
@@ -2862,12 +2870,81 @@ modifié
 
 01.01.2004
 
+43
+
+Source (ROF depuis 2002)
+2017_102
+2017_102
+2017_102
+2002_120
+2003_47 (d)
+BL/AGS 2001 f 471 / d 478
++ 2003_148
+2017_102
+2011_041
+2011_041
+2011_041
+2002_120
+2011_041
+2002_120
+2011_041
+2010_066
+2010_066
+BL/AGS 2001 f 471 / d 478
++ 2003_148
+BL/AGS 2001 f 471 / d 478
++ 2003_148
+BL/AGS 2001 f 471 / d 478
++ 2003_148
+BL/AGS 2001 f 471 / d 478
++ 2003_148
+BL/AGS 2001 f 471 / d 478
++ 2003_148
+BL/AGS 2001 f 471 / d 478
++ 2003_148
+BL/AGS 2001 f 471 / d 478
++ 2003_148
+BL/AGS 2001 f 471 / d 478
++ 2003_148
+BL/AGS 2001 f 471 / d 478
++ 2003_148
+BL/AGS 2001 f 471 / d 478
++ 2003_148
+BL/AGS 2001 f 471 / d 478
++ 2003_148
+BL/AGS 2001 f 471 / d 478
++ 2003_148
+BL/AGS 2001 f 471 / d 478
++ 2003_148
+2002_120
+BL/AGS 2001 f 471 / d 478
++ 2003_148
+BL/AGS 2001 f 471 / d 478
++ 2003_148
+BL/AGS 2001 f 471 / d 478
++ 2003_148
+BL/AGS 2001 f 471 / d 478
++ 2003_148
+BL/AGS 2001 f 471 / d 478
++ 2003_148
+
+122.70.1
+
+Personnel de l'Etat – L
+Elément touché
+
+Adoption
+
 Section 8.8
 
+Type de
+modification
 modifié
 
 17.10.2001
 
+Entrée en
+vigueur
 01.01.2004
 
 Art. 96
@@ -2898,81 +2975,12 @@ modifié
 
 01.01.2004
 
-43
-
-Source (ROF depuis 2002)
-2011_041
-2011_041
-2002_120
-2011_041
-2002_120
-2011_041
-2010_066
-2010_066
-BL/AGS 2001 f 471 / d 478
-+ 2003_148
-BL/AGS 2001 f 471 / d 478
-+ 2003_148
-BL/AGS 2001 f 471 / d 478
-+ 2003_148
-BL/AGS 2001 f 471 / d 478
-+ 2003_148
-BL/AGS 2001 f 471 / d 478
-+ 2003_148
-BL/AGS 2001 f 471 / d 478
-+ 2003_148
-BL/AGS 2001 f 471 / d 478
-+ 2003_148
-BL/AGS 2001 f 471 / d 478
-+ 2003_148
-BL/AGS 2001 f 471 / d 478
-+ 2003_148
-BL/AGS 2001 f 471 / d 478
-+ 2003_148
-BL/AGS 2001 f 471 / d 478
-+ 2003_148
-BL/AGS 2001 f 471 / d 478
-+ 2003_148
-BL/AGS 2001 f 471 / d 478
-+ 2003_148
-2002_120
-BL/AGS 2001 f 471 / d 478
-+ 2003_148
-BL/AGS 2001 f 471 / d 478
-+ 2003_148
-BL/AGS 2001 f 471 / d 478
-+ 2003_148
-BL/AGS 2001 f 471 / d 478
-+ 2003_148
-BL/AGS 2001 f 471 / d 478
-+ 2003_148
-BL/AGS 2001 f 471 / d 478
-+ 2003_148
-BL/AGS 2001 f 471 / d 478
-+ 2003_148
-2009_097
-BL/AGS 2001 f 471 / d 478
-+ 2003_148
-BL/AGS 2001 f 471 / d 478
-+ 2003_148
-
-122.70.1
-
-Personnel de l'Etat – L
-Elément touché
-
-Adoption
-
 Section 8.9
 
-Type de
-modification
 modifié
 
 17.10.2001
 
-Entrée en
-vigueur
 01.01.2004
 
 Art. 99
@@ -3071,6 +3079,7 @@ modifié
 
 01.01.2004
 
+Art. 110 al. 1
 Art. 111
 Art. 114a
 Art. 124
@@ -3085,6 +3094,7 @@ Art. 133
 Art. 136
 
 modifié
+modifié
 introduit
 modifié
 modifié
@@ -3097,6 +3107,7 @@ modifié
 modifié
 modifié
 
+17.11.2017
 26.06.2006
 09.09.2009
 09.09.2009
@@ -3110,6 +3121,7 @@ modifié
 10.09.2015
 17.10.2001
 
+01.07.2018
 01.01.2007
 01.01.2010
 01.01.2011
@@ -3140,20 +3152,12 @@ modifié
 01.01.2004
 
 Art. 138a
-Art. 138b
-Art. 140
 
 introduit
-introduit
-modifié
 
 08.10.2013
-08.10.2013
-17.10.2001
 
 01.01.2014
-01.01.2014
-01.01.2004
 
 44
 
@@ -3162,6 +3166,7 @@ BL/AGS 2001 f 471 / d 478
 + 2003_148
 BL/AGS 2001 f 471 / d 478
 + 2003_148
+2009_097
 BL/AGS 2001 f 471 / d 478
 + 2003_148
 BL/AGS 2001 f 471 / d 478
@@ -3184,6 +3189,15 @@ BL/AGS 2001 f 471 / d 478
 + 2003_148
 BL/AGS 2001 f 471 / d 478
 + 2003_148
+BL/AGS 2001 f 471 / d 478
++ 2003_148
+BL/AGS 2001 f 471 / d 478
++ 2003_148
+BL/AGS 2001 f 471 / d 478
++ 2003_148
+BL/AGS 2001 f 471 / d 478
++ 2003_148
+2017_102
 2006_058
 2009_097
 2009_096
@@ -3202,6 +3216,31 @@ BL/AGS 2001 f 471 / d 478
 BL/AGS 2001 f 471 / d 478
 + 2003_148
 2013_077
+
+122.70.1
+
+Personnel de l'Etat – L
+Elément touché
+Art. 138b
+Art. 140
+
+Type de
+modification
+introduit
+modifié
+
+Adoption
+08.10.2013
+17.10.2001
+
+45
+
+Entrée en
+vigueur
+01.01.2014
+01.01.2004
+
+Source (ROF depuis 2002)
 2013_077
 BL/AGS 2001 f 471 / d 478
 + 2003_148
