@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "571.110"
 title: "Gesundheitsgesetz"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/83816/de"
+version: "2018-07-01"
+source: "https://www.lexfind.ch/tolv/83820/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16971"
 format: "pdf"
 ---
@@ -20,6 +20,7 @@ Der Kantonsrat des Kantons Schwyz,
 nach Einsicht in Bericht und Vorlage des Regierungsrates,
 
 beschliesst:
+
 I. Allgemeine Bestimmungen
 §1
 
@@ -60,24 +61,18 @@ a) Aufsichts- und Regelungskompetenz
 Der Regierungsrat übt die Oberaufsicht über das Gesundheitswesen aus.
 Er kann insbesondere nähere Bestimmungen erlassen über:
 a) die Zulassung und die Tätigkeit der Berufe, Organisationen und Einrichtungen des Gesundheitswesens;
-
+b) den Vollzug des Heilmittel- und Betäubungsmittelrechts; 3
 1
 2
 
-SRSZ 1.2.2016
+SRSZ 1.2.2019
 
 1
 
 571.110
-b)
-c)
-d)
-e)
-
-den Vollzug des Heilmittel- und Betäubungsmittelrechts; 3
-die medizinische Katastrophen- und Nothilfe;
-das Bestattungs- und Friedhofwesen;
-die Aufgaben der Kantonsärztin oder des Kantonsarztes, der Kantonszahnärztin oder des Kantonszahnarztes, der Kantonsapothekerin oder des Kantonsapothekers sowie von weiteren Personen, die im öffentlichen Gesundheitswesen hoheitliche Funktionen wahrnehmen;
+c) die medizinische Katastrophen- und Nothilfe;
+d) das Bestattungs- und Friedhofwesen;
+e) die Aufgaben der Kantonsärztin oder des Kantonsarztes, der Kantonszahnärztin oder des Kantonszahnarztes, der Kantonsapothekerin oder des Kantonsapothekers sowie von weiteren Personen, die im öffentlichen Gesundheitswesen hoheitliche Funktionen wahrnehmen;
 f) die Rechte und Pflichten der Patientinnen und Patienten;
 g) den Vollzug des Transplantationsgesetzes; 4
 h) den Vollzug des Humanforschungsgesetzes; 5
@@ -85,7 +80,6 @@ i) den Vollzug des Epidemiengesetzes; 6
 j) den Vollzug des Bundesgesetzes über das elektronische Patientendossier.
 3
 Er kann Weisungen und Richtlinien erlassen.
-
 §5
 
 b) Abschluss von Verträgen
@@ -120,14 +114,15 @@ f) die Durchführung von Massnahmen gegen ansteckende Krankheiten.
 
 1. Bezirksärztinnen und Bezirksärzte
 
-1
 Die Bezirksärztinnen und die Bezirksärzte sowie ihre Stellvertreter werden vom
 Bezirksrat gewählt. Fachtechnisch unterstehen sie der vom Regierungsrat bezeichneten Stelle.
+2
+Die Bezirksärztinnen und Bezirksärzte erfüllen die ihnen durch die Gesetzgebung übertragenen Aufgaben, insbesondere:
+1
 
 2
 
 571.110
-Die Bezirksärztinnen und Bezirksärzte erfüllen die ihnen durch die Gesetzgebung übertragenen Aufgaben, insbesondere:
 a) überwachen sie das Gesundheitswesen sowie die hygienischen Verhältnisse
 in ihrem Bezirk und beantragen den zuständigen Stellen die nötigen Anordnungen;
 b) überwachen sie den ärztlichen Notfalldienst in ihrem Bezirk und sorgen für
@@ -138,18 +133,16 @@ d) erstatten sie dem zuständigen Amt jährlich Bericht über ihre Tätigkeit.
 3
 Das zuständige Amt kann den Bezirksärztinnen und den Bezirksärzten weitere
 Aufgaben übertragen.
-2
-
 §8
 
 2. Gemeinderat
 
-1
 Dem Gemeinderat obliegt namentlich die Sorge für die Orts- und Wohnhygiene
 im Einvernehmen mit der Bezirksärztin oder dem Bezirksarzt.
 2
 Er trifft Massnahmen gegen gesundheitsschädliche Immissionen, soweit nicht
 eine andere Behörde oder Amtsstelle zuständig ist.
+1
 
 III. Gesundheitsförderung, Krankenpflege und sanitätsdienstliches Rettungswesen 9
 
@@ -158,7 +151,6 @@ III. Gesundheitsförderung, Krankenpflege und sanitätsdienstliches Rettungswese
 
 1. Grundsatz
 
-1
 Der Kanton koordiniert die Massnahmen der Gesundheitsförderung und der
 Krankenpflege. Er kann diese Aufgabe für einzelne Bereiche Dritten übertragen.
 2
@@ -166,6 +158,7 @@ Kanton, Bezirke und Gemeinden sowie die im Gesundheitswesen tätigen Organisatio
 bekämpfen die Suchtgefahren.
 3
 Im Sinne der Vorsorge ist insbesondere auf allen Schulstufen eine angemessene Gesundheitserziehung zu vermitteln.
+1
 
 § 9a 11
 
@@ -174,17 +167,16 @@ Im Sinne der Vorsorge ist insbesondere auf allen Schulstufen eine angemessene Ge
 Für den Schutz vor Passivrauchen gelten die Mindestbestimmungen des Bundesrechts.
 2
 Die für die Gastgewerbebewilligung zuständige Behörde entscheidet auf Gesuch hin über die Einrichtung von Raucherräumen und die Führung eines Restaurationsbetriebes als Raucherlokal.
+3
+Im Übrigen vollziehen die Gemeinden die Bestimmungen zum Schutz vor
+Passivrauchen. Das zuständige Departement kann Weisungen erlassen.
 1
 
-SRSZ 1.2.2016
+SRSZ 1.2.2019
 
 3
 
 571.110
-Im Übrigen vollziehen die Gemeinden die Bestimmungen zum Schutz vor
-Passivrauchen. Das zuständige Departement kann Weisungen erlassen.
-
-3
 
 2. Aufgaben des Kantons
 § 10 12
@@ -205,7 +197,6 @@ Organisation des Notfalldienstes mitfinanzieren.
 
 2. Medizinische Katastrophen- und Nothilfe
 
-1
 Der Kanton koordiniert die medizinische Katastrophen- und Nothilfe. Er sorgt
 für den Sanitätsnotruf und die notwendige sanitätsdienstliche Vorratshaltung.
 2
@@ -216,6 +207,7 @@ Wohnsitz nahe gelegenen sanitätsdienstlichen Einrichtung zum Dienst zu
 verpflichten.
 3
 Der Kanton trägt den Aufwand für Planung, Organisation und Ausbildung.
+1
 
 § 12 13
 
@@ -230,18 +222,16 @@ oder Dritten überbunden werden können.
 1
 
 § 12a 14
-1
 
 4. Akut- und Übergangspflege
+
+1
 
 Die Kosten der Akut- und Übergangspflege, welche durch zugelassene Leistungserbringer für Personen mit Wohnsitz im Kanton Schwyz erbracht wird, werden für
 längstens zwei Wochen vom Kanton übernommen, soweit sie nicht durch gesetzliche Verpflichtungen Dritter gedeckt sind.
 2
 Der Regierungsrat regelt die Einzelheiten, insbesondere das Durchführungs- und
 Abrechnungsverfahren.
-4
-
-571.110
 
 3. Aufgaben der Bezirke
 § 13
@@ -250,10 +240,16 @@ Rettungsdienste
 
 Die Bezirke sorgen für Rettungsdienste. Sie stellen den strassengebundenen
 Notfall- und Krankentransport sicher.
-2
+
+1
+
+4
+
+571.110
 Der Regierungsrat kann Organisations- und Qualitätsvorschriften erlassen oder
 Normen und Richtlinien von Fachinstanzen verbindlich erklären.
-1
+
+2
 
 4. Aufgaben der Gemeinden
 § 14
@@ -303,25 +299,29 @@ gedeckt werden.
 1
 2
 
-SRSZ 1.2.2016
-
-5
-
-571.110
 § 17 18
 
 5. Bestattungs- und Friedhofwesen
 
 Das Bestattungs- und Friedhofwesen ist Sache der Gemeinden.
-Der Regierungsrat erlässt die näheren Bestimmungen über die Art der Friedhöfe, deren Bewilligungsvoraussetzungen und die gesundheitspolizeilichen Anforderungen, die Graböffnungen und das Vorgehen bei Todesfällen. Er bestimmt,
+Der Regierungsrat erlässt die näheren Bestimmungen über die Art der Friedhöfe, deren Bewilligungsvoraussetzungen und die gesundheitspolizeilichen Anfor-
+
+1
+2
+
+SRSZ 1.2.2019
+
+5
+
+571.110
+derungen, die Graböffnungen und das Vorgehen bei Todesfällen. Er bestimmt,
 welche Anforderungen die kirchlichen und privaten Friedhöfe erfüllen müssen.
 3
-Die Gemeindeversammlung erlässt für den öffentlichen Friedhof ein Reglement. Darin sind mindestens zu regeln:
+Die Stimmberechtigten erlassen für den öffentlichen Friedhof ein Reglement.
+Darin sind mindestens zu regeln:
 a) Einrichtung und Betrieb einer allfälligen Aufbahrungsstelle;
 b) Gestaltung und Benützung des Friedhofes;
 c) Grundzüge der Gebührenregelung.
-1
-2
 
 IV. Gesundheitsberufe
 
@@ -359,16 +359,14 @@ konservierende und orthodontische Behandlungen, Setzen von Implantatpfeilern, Be
 e) Gelenksmanipulationen mit Impuls;
 f) das Ausstellen von medizinischen Zeugnissen und Berichten;
 g) die Abgabe und die Verschreibung von Arzneimitteln.
+2
+Der Regierungsrat kann weitere Tätigkeiten den bewilligungspflichtigen Berufen vorbehalten, wenn dies im Interesse des Gesundheitsschutzes erforderlich
+ist.
 1
 
 6
 
 571.110
-Der Regierungsrat kann weitere Tätigkeiten den bewilligungspflichtigen Berufen vorbehalten, wenn dies im Interesse des Gesundheitsschutzes erforderlich
-ist.
-
-2
-
 § 20 20
 
 3. Ausnahmen von der Bewilligungspflicht
@@ -393,7 +391,6 @@ im ganzen Kantonsgebiet frei ausgeübt werden.
 
 5. Bewilligungsvoraussetzungen
 
-1
 Die Bewilligung wird erteilt, wenn die Fachperson:
 a) einen nach Staatsvertrag, Bundesrecht, interkantonalem oder kantonalem
 Recht anerkannten Fähigkeitsausweis besitzt;
@@ -406,6 +403,7 @@ Die Bewilligung kann mit Auflagen und Bedingungen verbunden sowie befristet
 werden.
 3
 Der Regierungsrat regelt das Bewilligungsverfahren.
+1
 
 § 23 23
 
@@ -421,18 +419,19 @@ Ausgenommen im Todesfall ist das Erlöschen der Bewilligung im Amtsblatt zu
 veröffentlichen.
 1
 
-SRSZ 1.2.2016
-
-7
-
-571.110
 § 24
 
 7. Bewilligungsentzug
 
-1
 Die Bewilligung kann durch das zuständige Amt auf bestimmte oder unbestimmte Zeit ganz oder teilweise entzogen werden:
 a) sofern eine Voraussetzung für die Erteilung der Bewilligung nicht mehr besteht;
+1
+
+SRSZ 1.2.2019
+
+7
+
+571.110
 b) bei schwerwiegenden oder trotz Ermahnung wiederholten Verletzungen der
 beruflichen Sorgfaltspflicht;
 c) bei schwerwiegenden oder trotz Ermahnung wiederholten Verstössen gegen
@@ -484,9 +483,6 @@ Sie sind verpflichtet, in dringenden Fällen sowie bei schweren Unglücksfällen
 und Katastrophen Hilfe zu leisten.
 1
 
-8
-
-571.110
 § 28
 
 2. Aufzeichnungspflicht
@@ -496,13 +492,16 @@ Beruf notwendigen Aufzeichnungen zu machen.
 2
 Die Aufzeichnungen sind solange aufzubewahren, als sie für die Gesundheit
 der Patientin oder des Patienten von Interesse sind, mindestens aber während
+1
+
+8
+
+571.110
 zehn Jahren. Der Regierungsrat kann für bestimmte Tätigkeiten längere Aufbewahrungsfristen vorsehen, wenn dies im Interesse der Patientinnen und Patienten liegt.
 3
 Wird eine selbstständige Praxistätigkeit aufgegeben, so ist für eine sichere
 Aufbewahrung der Aufzeichnungen zu sorgen, sofern diese nicht mit Einverständnis der Patientinnen oder Patienten der Nachfolgerin oder dem Nachfolger
 übergeben werden können.
-1
-
 § 29
 
 3. Verschwiegenheit
@@ -537,7 +536,6 @@ hindeuten.
 
 5. Notfalldienst
 
-1
 Ärztinnen und Ärzte sowie Zahnärztinnen und Zahnärzte mit einer Berufsausübungsbewilligung sind verpflichtet, sich an einem Notfalldienst zu beteiligen.
 2
 Sie sorgen für eine zweckmässige Organisation dieses Dienstes und erarbeiten
@@ -545,12 +543,8 @@ ein Reglement, das den allgemeinen und spezialärztlichen Notfalldienst sicherst
 3
 Das zuständige Amt genehmigt das Reglement und erlässt die erforderlichen
 Anordnungen.
+1
 
-SRSZ 1.2.2016
-
-9
-
-571.110
 § 31a 29
 
 6. Ersatzabgabe
@@ -562,18 +556,22 @@ Die Höhe der Ersatzabgabe beträgt Fr. 8000.-- pro Jahr. Sie wird auf Gesuch
 hin im Verhältnis zum AHV-pflichtigen Einkommen aus ärztlicher Tätigkeit am
 Patienten reduziert, wenn dieses weniger als Fr. 80 000.-- pro Jahr beträgt. Die
 Einzelheiten regelt das Notfalldienstreglement.
-3
-Die Ersatzabgabe ist zweckgebunden für die Deckung der Kosten der Organisation und Durchführung des Notfalldienstes zu verwenden.
 1
 
-4. Abgabe von Arzneimitteln
+SRSZ 1.2.2019
 
+9
+
+571.110
+3
+Die Ersatzabgabe ist zweckgebunden für die Deckung der Kosten der Organisation und Durchführung des Notfalldienstes zu verwenden.
+
+4. Abgabe von Arzneimitteln
 § 32
 
 1. Grundsatz
 
 Die Abgabe von Arzneimitteln ist unter Vorbehalt der nachfolgenden Bestimmungen nur den Apothekerinnen und Apothekern gestattet.
-
 § 33 30
 
 2. Ausnahmen für Medizinalpersonen
@@ -602,9 +600,6 @@ nur die unmittelbare Anwendung der für die Behandlung notwendigen Arzneimittel 
 Spitäler und Heime dürfen für ihre Patientinnen und Patienten eine Spitalbzw. Heimapotheke führen.
 1
 
-10
-
-571.110
 § 35
 
 4. Rezeptbefugnis
@@ -613,6 +608,9 @@ Verschreibungspflichtige Arzneimittel dürfen nur durch Ärztinnen und Ärzte,
 Zahnärztinnen und Zahnärzte und ausnahmsweise durch Apothekerinnen und
 Apotheker verordnet werden.
 
+10
+
+571.110
 V. Medizinische Organisationen und Einrichtungen
 § 36
 
@@ -659,24 +657,24 @@ a) Grundsatz
 
 1
 Sämtliche medizinischen und pflegerischen Massnahmen bedürfen der Zustimmung der Patientin oder des Patienten.
-
-SRSZ 1.2.2016
-
-11
-
-571.110
+2
 Die Vertretung von urteilsunfähigen Personen bei medizinischen Massnahmen
 richtet sich nach Art. 377 ff. ZGB.
 3
 Für den Gegenstand, die Errichtung und die Wirkungen von Patientenverfügungen gelten die Bestimmungen von Art. 370 ff. ZGB.
-2
 
 § 40 34
 
 b) Ausnahme
 
-1
-Zwangsmassnahmen wie physischer Zwang, Fixation, Isolation und Zwangsmedikation dürfen nur angeordnet werden, um eine unmittelbare schwere Gefährdung des Lebens oder der Gesundheit der Patientin, des Patienten oder Dritter
+Zwangsmassnahmen wie physischer Zwang, Fixation, Isolation und Zwangsmedikation dürfen nur angeordnet werden, um eine unmittelbare schwere Gefähr1
+
+SRSZ 1.2.2019
+
+11
+
+571.110
+dung des Lebens oder der Gesundheit der Patientin, des Patienten oder Dritter
 abzuwenden oder eine schwerwiegende akute Störung des Zusammenlebens zu
 beseitigen.
 2
@@ -689,17 +687,16 @@ Sie sind in der Krankengeschichte detailliert festzuhalten.
 4
 Für Zwangsmassnahmen gegenüber Personen, die fürsorgerisch untergebracht
 worden sind, gelten Art. 433 ff. ZGB.
-
 § 41
 
 c) Rechtsschutz
 
-1
 Gegen die Anordnung einer Zwangsmassnahme kann beim Verwaltungsgericht
 Beschwerde erhoben werden. Diese ist spätestens zehn Tage nach Beendigung
 der Zwangsmassnahme einzureichen.
 2
 Der Beschwerde kommt keine aufschiebende Wirkung zu.
+1
 
 § 42
 
@@ -719,13 +716,9 @@ Vorbehalten bleiben die gesetzlichen Auskunftspflichten.
 
 4. Einsicht in die Krankengeschichte
 
-1
 Die Patientin oder der Patient kann Einsicht in die Krankengeschichte und die
 dazu gehörenden Unterlagen nehmen oder Kopien davon verlangen.
-
-12
-
-571.110
+2
 Dieses Recht steht bei minderjährigen oder unter umfassender Beistandschaft
 stehenden Personen auch der gesetzlichen Vertretung zu, soweit urteilsfähige
 Patientinnen oder Patienten dem nicht widersprechen. Ebenso steht dieses
@@ -736,17 +729,22 @@ Nicht dem Einsichtsrecht unterliegen persönliche Notizen der behandelnden
 Personen sowie Angaben, die diesen von aussenstehenden Dritten anvertraut
 worden sind und die unter dem Schutz des Berufs- oder Amtsgeheimnisses
 stehen.
-2
+1
 
 § 44
 
 5. Mitwirkungspflicht
 
 Der Patientin oder dem Patienten obliegt die zumutbare Mitwirkung und Unterstützung im Rahmen der erforderlichen Behandlung.
+
+1
+
+12
+
+571.110
 2
 Sie haben Auskünfte über ihre Person und ihre Umgebung zu erteilen, soweit
 dies für die Behandlung und Administration erforderlich ist.
-1
 
 § 44a 36
 
@@ -766,7 +764,6 @@ technischen Massnahmen gegen unbefugtes Bearbeiten.
 1
 
 2. In Spitälern und ähnlichen Einrichtungen
-
 § 45
 
 1. Verhaltensgrundsätze
@@ -780,11 +777,6 @@ Hausordnung zu beachten.
 Sie haben das Recht, im Rahmen der Hausordnung und soweit es der Gesundheitszustand zulässt, Besuche zu empfangen.
 1
 
-SRSZ 1.2.2016
-
-13
-
-571.110
 § 46 37
 
 2. Beschränkungen
@@ -808,6 +800,11 @@ werden, wenn besondere gesetzliche Voraussetzungen vorliegen.
 2
 Besteht eine Patientin oder ein Patient gegen den ärztlichen Rat auf Entlassung, kann eine schriftliche Bestätigung verlangt werden.
 
+SRSZ 1.2.2019
+
+13
+
+571.110
 § 48 38
 
 4. Obduktion
@@ -841,11 +838,6 @@ a) Beanstandungen aussprechen und eine Frist zur Wiederherstellung des
 rechtmässigen Zustandes ansetzen;
 b) Bewilligungen auf bestimmte oder unbestimmte Zeit ganz oder teilweise
 entziehen;
-1
-
-14
-
-571.110
 c) Einrichtungen, Geräte, Drucksachen und Stoffe vorsorglich einziehen, wenn
 eine unmittelbare Gefahr für die öffentliche Gesundheit droht, und deren
 Verwertung oder Vernichtung anordnen, wenn mit einer dauernden Gefährdung zu rechnen ist;
@@ -853,6 +845,8 @@ d) die Anpassung oder Schliessung von Räumen anordnen, die für die Ausübung d
 Patienten nicht zumutbar sind.
 3
 Vorbehalten bleiben die Bestimmungen der Schweizerischen Strafprozessordnung. 41
+1
+
 § 50a 42
 
 3. Inspektionen
@@ -866,6 +860,9 @@ Den Inspektoren ist Zugang zu allen Räumlichkeiten und Einrichtungen zu
 gewähren. Die Aufzeichnungen sind auf Verlangen herauszugeben.
 1
 
+14
+
+571.110
 § 51
 
 3. Gebühren
@@ -890,6 +887,7 @@ Das Schiedsgericht ist beschlussfähig, wenn neben den Vertretern der Beteiligte
 
 b) Wahl der Vertreter
 
+1
 Der Regierungsrat wählt auf die Dauer von vier Jahren als Vertreter der Beteiligten je eine Vertreterin oder einen Vertreter sowie ein Ersatzmitglied der Versicherer und der Hauptgruppen der Leistungserbringer.
 2
 Kann infolge Ausstands von Vertretern nach Abs. 1 das Gericht nicht ordentlich
@@ -898,19 +896,14 @@ Mitglieder.
 3
 Die Schiedsrichterinnen und Schiedsrichter werden durch die Präsidentin oder
 den Präsidenten des Verwaltungsgerichts in ihr Amt eingewiesen und vereidigt.
-1
 
-SRSZ 1.2.2016
-
-15
-
-571.110
 § 54 44
 
 c) Verfahren
 
 Das Verfahren richtet sich, soweit es nicht bundesrechtlich geregelt ist, nach
 den Bestimmungen für die verwaltungsgerichtliche Klage gemäss dem Verwaltungsrechtspflegegesetz und nach den Bestimmungen des Justizgesetzes.
+
 VIII. Straf-, Übergangs- und Schlussbestimmungen
 § 55 45
 
@@ -924,9 +917,14 @@ um eine Bewilligung zur Berufsausübung zu erhalten;
 d) wer als Inhaberin oder Inhaber einer nach diesem Gesetz ausgestellten Bewilligung seiner Aufzeichnungs- und Aufbewahrungspflicht nicht nachkommt
 (§ 28), das Schweigegebot missachtet (§ 29) oder eine Anzeige unterlässt (§
 30).
-2
+1
+
+SRSZ 1.2.2019
+
+15
+
+571.110
 Versuch und Gehilfenschaft sind strafbar.
-3
 Die Strafverfolgung verjährt in sieben Jahren.
 4
 Dem zuständigen Amt sind mitzuteilen:
@@ -935,7 +933,8 @@ diesem Gesetz ausgestellten Bewilligung wegen Verbrechen und Vergehen,
 die mit der Berufsausübung in Zusammenhang stehen;
 b) Strafurteile, die auf Grund der eidgenössischen oder der kantonalen Gesundheitsgesetzgebung ergehen oder die einen Entzugsgrund im Sinne von
 § 24 Abs. 1 darstellen können.
-1
+2
+3
 
 § 56 46
 § 57 47
@@ -952,16 +951,12 @@ Ist eine Tätigkeit nach diesem Erlass nicht mehr bewilligungspflichtig, so erli
 Wer bisher eine Tätigkeit ausgeübt hat, die neu bewilligungspflichtig ist, hat
 innerhalb von zwölf Monaten seit Inkrafttreten dieses Erlasses ein Bewilligungsgesuch einzureichen, ansonsten die weitere Ausübung dieser Tätigkeit untersagt
 ist.
-1
-
-16
-
-571.110
+4
 Das zuständige Amt kann Personen, die vor Inkrafttreten dieses Erlasses einen
 neu der Bewilligungspflicht unterstellten Beruf während mindestens drei Jahren
 selbstständig ausgeübt haben, bei genügender Qualifikation die Bewilligung zur
 Berufsausübung erteilen, auch wenn die von diesem Erlass und den Ausführungserlassen geforderten Voraussetzungen nicht erfüllt sind.
-4
+1
 
 § 58 48
 § 59 49
@@ -975,6 +970,11 @@ a) Verordnung über die Volksschulen vom 25. Januar 1973 50
 § 61 Abs. 3
 Der Regierungsrat ist befugt, Vereinbarungen über den Besuch von Schulen und
 Heimen, über die Weiter- und Fortbildung der Lehrer, über gemeinsame Lehrmittel und weitere dem Vollzug dieser Verordnung dienende Massnahmen abzuschliessen und finanzielle Verpflichtungen einzugehen. Vorbehalten bleibt die
+
+16
+
+571.110
+
 Zuständigkeit des Kantonsrates für Verträge, die Investitionsbeiträge oder die
 Beteiligung an interkantonalen Trägerschaften vorsehen.
 b) Verordnung über die Berufsbildung und Berufsberatung vom 19. Mai
@@ -991,17 +991,10 @@ Trägerschaften vorsehen.
 § 29 Abs. 2
 In den übrigen Fällen, insbesondere für die Ausbildung zum vom Bund, vom
 Schweizerischen Roten Kreuz oder vom Kanton geregelten Berufen der Gesundheits- und Krankenpflege, leistet der Kanton die Beiträge.
-SRSZ 1.2.2016
-
-17
-
-571.110
-
 § 52 Abs. 3 (neu)
 Dazu kann der Regierungsrat Vereinbarungen abschliessen und finanzielle Verpflichtungen eingehen. Vorbehalten bleibt die Zuständigkeit des Kantonsrates
 für Verträge, die Investitionsbeiträge oder die Beteiligung an interkantonalen
 Trägerschaften vorsehen.
-
 c) Verordnung über die Mittelschulen vom 9. Mai 1973 52
 
 § 31 Abs. 4
@@ -1009,12 +1002,17 @@ Der Regierungsrat kann mit Dritten Vereinbarungen, welche Kantonseinwohnern
 den Besuch von Mittelschulen ermöglichen oder erleichtern, abschliessen und
 finanzielle Verpflichtungen eingehen. Vorbehalten bleibt die Zuständigkeit des
 Kantonsrates für Verträge, die Investitionsbeiträge oder die Beteiligung an interkantonalen Trägerschaften vorsehen.
-
 d) Gesetz über die Landwirtschaft vom 5. Februar 1976 53
 
 § 4 Abs. 2 und 3 (neu)
 2
 Er kann hiezu eigene Schulen führen.
+
+SRSZ 1.2.2019
+
+17
+
+571.110
 3
 Der Regierungsrat kann mit Dritten hierüber auch Vereinbarungen abschliessen
 und finanzielle Verpflichtungen eingehen. Vorbehalten bleibt die Zuständigkeit
@@ -1027,7 +1025,6 @@ e) Verordnung über das landwirtschaftliche Bildungs- und Beratungswesen vom
 § 21 Abs. 3 (neu)
 Er kann dazu Vereinbarungen mit Dritten abschliessen und finanzielle Verpflichtungen eingehen. Vorbehalten bleibt die Zuständigkeit des Kantonsrates für
 Verträge, die Investitionsbeiträge oder die Beteiligung an interkantonalen Trägerschaften vorsehen.
-
 f) Kantonale Verordnung zum Bundesgesetz über den Wald vom 21. Oktober
 1998 55
 
@@ -1035,14 +1032,10 @@ f) Kantonale Verordnung zum Bundesgesetz über den Wald vom 21. Oktober
 5. der Abschluss von Vereinbarungen über die forstliche Aus-, Weiter- und Fortbildung. Vorbehalten bleibt die Zuständigkeit des Kantonsrates für Verträge, die
 Investitionsbeiträge oder die Beteiligung an interkantonalen Trägerschaften
 vorsehen.
-18
-
-571.110
 § 61
 
 4. Aufhebung bisherigen Rechts
 
-1
 Mit dem Inkrafttreten dieses Erlasses werden aufgehoben:
 a) die Verordnung über das Gesundheitswesen im Kanton Schwyz vom 9. September 1971; 56
 b) die Verordnung über die schiedsgerichtliche Erledigung von Streitigkeiten
@@ -1054,6 +1047,7 @@ c) § 14 der Verordnung über den Verkehr mit Heilmitteln vom 6. Juni 1974. 58
 Der Regierungsrat wird ermächtigt, nach Inkrafttreten des Bundesgesetzes über
 die Heilmittel alle mit diesem Bundesgesetz in Widerspruch stehenden Erlasse
 und Bestimmungen des kantonalen Rechts aufzuheben.
+1
 
 § 62 59
 
@@ -1067,13 +1061,16 @@ Der Regierungsrat wird mit dem Vollzug beauftragt. Er bestimmt den Zeitpunkt
 des Inkrafttretens. 60
 1
 
+18
+
+571.110
 1
 
 Dieses Gesetz wurde als dem fakultativen Referendum unterstehende Verordnung erlassen: GS
 20-364 mit Änderungen vom 15. Februar 2006 (Rechtspflegeerlasse, GS 21-61l), vom 18.
 November 2009 (JV, GS 22-82aj sowie GS 22-80), vom 20. Mai 2010 (KRB Neuordnung Pflegefinanzierung, GS 22-102c), vom 14. September 2011 (Einführungsgesetz zum schweizerischen
-Zivilgesetzbuch, GS 23-14j), vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97), vom 19. November 2014 (Spitalgesetz, GS 24-21a) und vom 25. Juni 2015
-(GS 24-46).
+Zivilgesetzbuch, GS 23-14j), vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97), vom 19. November 2014 (Spitalgesetz, GS 24-21a), vom 25. Juni 2015 (GS
+24-46) und vom 25. Oktober 2017 (GOG, GS 25-10k).
 2
 Abs. 2 Bst. b und g (neu) in der Fassung vom 18. November 2009; Abs. 2 Bst. h bis j neu
 eingefügt am 25. Juni 2015.
@@ -1106,17 +1103,12 @@ Abs. 3 neu eingefügt am 25. Juni 2015.
 Neu eingefügt am 19. November 2014.
 15
 Fassung vom 20. Mai 2010.
-SRSZ 1.2.2016
-
-19
-
-571.110
 16
-
 Neu eingefügt am 25. Juni 2015.
+17
 Überschrift in der Fassung vom 25. Juni 2015.
 18
-Überschrift in der Fassung vom 25. Juni 2015.
+Überschrift in der Fassung vom 25. Juni 2015; Abs. 3 in der Fassung vom 25. Oktober 2017.
 19
 Bundesgesetz über die Krankenversicherung (KVG) vom 18. März 1994, SR 832.10; Verordnung über die Krankenversicherung (KVV) vom 27. Juni 1995, SR 832.102.
 20
@@ -1154,9 +1146,15 @@ Abs. 4 neu eingefügt am 14. September 2011.
 Abs. 2 in der Fassung vom 14. September 2011.
 36
 Neu eingefügt am 25. Juni 2015.
+
+SRSZ 1.2.2019
+
+19
+
+571.110
 37
+
 Abs. 3 neu eingefügt am 14. September 2011.
-38
 Abs. 2 in der Fassung vom 18. November 2009.
 39
 SRSZ 234.110.
@@ -1205,16 +1203,10 @@ SRSZ 573.210.
 In Kraft getreten am 1. Januar 2004 (Abl 2003 1514); Änderungen vom 15. Februar 2006 am
 1. Januar 2007 (Abl 2006 2090), vom 18. November 2009 am 1. Januar 2010 und 1. Mai
 2010 (§ 9a) (Abl 2010 67) sowie am 1. Januar 2011 (Änderungen JV), vom 20. Mai 2010 am 1.
-17
-
-20
-
-571.110
 Januar 2011 (Abl 2010 2418), vom 14. September 2011 am 1. Januar 2013 (Abl 2012 2962),
 vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974), vom 19. November 2014 am 1.
-Januar 2015 (Abl 2015 546) und vom 25. Juni 2015 am 1. Januar 2016 (Abl 2015 2833) in
-Kraft getreten.
+Januar 2015 (Abl 2015 546), vom 25. Juni 2015 am 1. Januar 2016 (Abl 2015 2833) und vom
+25. Oktober 2017 am 1. Juli 2018 (Abl 2018 498) in Kraft getreten.
+38
 
-SRSZ 1.2.2016
-
-21
+20
