@@ -4,8 +4,8 @@ sr: "0.631.252.512"
 eli: "https://fedlex.data.admin.ch/eli/cc/1978/1281_1281_1281"
 title: "Convenzione doganale del 14 novembre 1975 concernente il trasporto internazionale di merci con libretti TIR (Convenzione TIR) (con allegati)"
 lang: "it"
-version: "2018-02-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/1281_1281_1281/20180223/it/pdf-a/fedlex-data-admin-ch-eli-cc-1978-1281_1281_1281-20180223-it-pdf-a.pdf"
+version: "2018-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/1281_1281_1281/20180701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1978-1281_1281_1281-20180701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approvata dall’Assemblea federale il 27 settembre 19771
 Istrumento di ratificazione depositato dalla Svizzera il 3 febbraio 1978
 Entrata in vigore per la Svizzera il 3 agosto 1978
 
-(Stato 23 febbraio 2018)
+(Stato 1° luglio 2018)
 
 Le Parti Contraenti,
 desiderose di facilitare i trasporti internazionali di merci con veicoli stradali;
@@ -1901,6 +1901,28 @@ costruzione che non soddisfano a tali disposizioni.
 iv) Le note esplicative permettono di applicare le disposizioni della presente
 Convenzione e dei suoi allegati tenendo conto dell’evoluzione tecnica e delle esigenze d’ordine economico.
 
+57
+
+52
+
+Aggiornato dalle mod. approvate dal CF il 1° ago. 1979 (RU 1979 1258), il 2 giu. 1980
+(RU 1980 1017), l’8 lug. 1981 (RU 1981 1434), l’11 ago. 1982 (RU 1982 1994),
+l’11 apr. 1984 (RU 1984 738), il 14 ago. 1985 (RU 1985 1254), il 16 giu. 1986
+(RU 1986 1395), il 4 nov. 1987 (RU 1988 216), il 23 mag. 1990 (RU 1990 1163),
+il 18 dic. 1991 (RU 1992 86), il 29 giu. 1994 (RU 1994 1921), il 12 mag. 1995
+(RU 1997 881), dall’AF il 24 set. 1998 (RU 2003 664 663; FF 1998 3293), dal CF
+l’8 mar. 2002 (RU 2003 915), il 26 set. 2003 (RU 2004 2421), il 14 set. 2005
+(RU 2006 2045), dalla mod. in vigore dal 12 ago. 2006 (RU 2007 1345), dalle mod.
+approvate dal DFF il 3 ott. 2008 (RU 2009 2507) e il 1° lug. 2009 (RU 2009 4349), dalla
+mod. in vigore per la Svizzera dal 1° gen. 2012 (RU 2012 6925), dalle mod. dei 3 e 4 feb.
+2011 (RU 2012 4567), del 30 set. 2014 (RU 2014 4423), dalla mod. approvata dal DFF il
+1° nov. 2016 (RU 2016 5263) e dalla mod. del 30 mar. 2018, in vigore per la Svizzera il
+1° lug. 2018 (RU 2018 3053).
+
+0.631.252.512
+
+Conv. TIR 1975
+
 0
 
 Tenore principale della Convenzione
@@ -1916,27 +1938,6 @@ uffici doganali di partenza o di destinazione, nella stessa Parte contraente vi 
 il segmento nazionale di un trasporto TIR realizzato tra due uffici
 doganali consecutivi, indipendentemente dal fatto che si tratti di
 uffici di partenza, di destinazione o di passaggio, può essere considerato un’operazione TIR.
-
-57
-
-52
-
-Aggiornato dalle mod. approvate dal CF il 1° ago. 1979 (RU 1979 1258), il 2 giu. 1980
-(RU 1980 1017), l’8 lug. 1981 (RU 1981 1434), l’11 ago. 1982 (RU 1982 1994),
-l’11 apr. 1984 (RU 1984 738), il 14 ago. 1985 (RU 1985 1254), il 16 giu. 1986
-(RU 1986 1395), il 4 nov. 1987 (RU 1988 216), il 23 mag. 1990 (RU 1990 1163),
-il 18 dic. 1991 (RU 1992 86), il 29 giu. 1994 (RU 1994 1921), il 12 mag. 1995
-(RU 1997 881), dall’AF il 24 set. 1998 (RU 2003 664 663; FF 1998 3293), dal CF
-l’8 mar. 2002 (RU 2003 915), il 26 set. 2003 (RU 2004 2421), il 14 set. 2005
-(RU 2006 2045), dalla mod. in vigore dal 12 ago. 2006 (RU 2007 1345), dalle mod.
-approvate dal DFF il 3 ott. 2008 (RU 2009 2507) e il 1° lug. 2009 (RU 2009 4349), dalla
-mod. in vigore per la Svizzera dal 1° gen. 2012 (RU 2012 6925), dalle mod. dei 3 e 4 feb.
-2011 (RU 2012 4567) e del 30 set. 2014 (RU 2014 4423) e dalla mod. approvata dal DFF
-il 1° nov. 2016, in vigore per la Svizzera dal 1° gen. 2017 (RU 2016 5263).
-
-0.631.252.512
-
-Conv. TIR 1975
 
 0.1 f)
 
@@ -1982,6 +1983,11 @@ genere possono parimenti essere provvisti di una o più pareti laterali
 o frontali. Taluni di detti contenitori sono costituiti solo da un tetto
 collegato al pavimento mediante montanti verticali. I contenitori di
 tal genere sono segnatamente utilizzati per il trasporto di merci voluminose (ad esempio autovetture).
+53
+
+0.631.252.512
+
+Ordinamento generale delle dogane
 
 02
 
@@ -1997,11 +2003,6 @@ nazionale destinato a garantire la libera reimportazione delle merci.
 Si raccomanda tuttavia alle autorità doganali di rinunciare ad un tale
 documento, sostituendolo con un’annotazione particolare sul libretto
 TIR.
-53
-
-0.631.252.512
-
-Ordinamento generale delle dogane
 
 0.2.2
 
@@ -2047,15 +2048,15 @@ Paese possono ammettere più associazioni, ciascuna delle quali assume la respon
 che essa ha rilasciato o che sono stati rilasciati dalle associazioni con
 cui essa è in relazione.
 
-0.6.2bis-1
-
-Le relazioni tra un’organizzazione internazionale e le sue associazioni membro sono definite in accordi scritti che trattano del funzionamento del sistema di garanzia internazionale.
-
 54
 
 0.631.252.512
 
 Conv. TIR 1975
+
+0.6.2bis-1
+
+Le relazioni tra un’organizzazione internazionale e le sue associazioni membro sono definite in accordi scritti che trattano del funzionamento del sistema di garanzia internazionale.
 
 0.6.2bis-2
 
@@ -2086,7 +2087,8 @@ eventuali interessi di mora.
 
 0.8.3
 
-Si raccomanda alle Parti contraenti di limitare a una somma corrispondente a 50 000 dollari degli Stati Uniti, per libretto TIR, l’importo massimo eventualmente esigibile dall’associazione garante.
+Si raccomanda alle Parti contraenti di limitare a una somma corrispondente a 100 000 EUR, per libretto TIR, l’importo massimo
+eventualmente esigibile dall’associazione garante.
 Per un trasporto di alcool e di tabacco, il cui dettaglio figura qui di
 seguito ed eccede i valori soglia qui sotto definiti, si raccomanda alle
 Parti contraenti di portare l’importo massimo eventualmente esigibile dalle associazioni garanti a una somma corrispondente a 200 000
@@ -2105,6 +2107,12 @@ per la fabbricazione di bevande (codice SH: 2208);
 
 sigari (compresi quelli a punta tagliata) e cigarillos, contenenti tabacco (codice SH: 2402.10);
 
+55
+
+0.631.252.512
+
+Ordinamento generale delle dogane
+
 4.
 
 sigarette contenenti tabacco (codice SH: 2402.20);
@@ -2113,11 +2121,6 @@ sigarette contenenti tabacco (codice SH: 2402.20);
 
 tabacco da fumare anche se contiene succedanei del tabacco
 in ogni proporzione (codice SH: 2403.11 e 2403.19).
-55
-
-0.631.252.512
-
-Ordinamento generale delle dogane
 
 Si raccomanda di limitare a una somma corrispondente a 50 000 dollari degli Stati Uniti l’importo massimo eventualmente esigibile dalle
 associazioni garanti, se le quantità qui sotto elencate non sono sorpassate per le categorie di tabacco e di alcool di cui sopra:
@@ -2803,6 +2806,18 @@ Ordinamento generale delle dogane
 
 Annesso 8
 
+8.1a.6
+
+Il comitato può chiedere al servizio competente delle Nazioni Unite
+di svolgere verifiche supplementari. In alternativa il comitato può
+decidere di assumere un revisore esterno indipendente e incaricare il
+comitato esecutivo TIR di preparare il disciplinare dell’audit, sulla
+base dell’oggetto e della finalità dell’audit definiti dal comitato. Il
+disciplinare deve essere approvato dal comitato. La verifica supplementare da parte di un revisore indipendente esterno deve dare luogo
+a una relazione e a una lettera di raccomandazione da presentare al
+comitato. In tal caso, il costo finanziario dell’assunzione di un revisore esterno indipendente, compresa la relativa procedura di appalto,
+è a carico del bilancio del comitato esecutivo TIR.
+
 8.9.1
 
 I membri della Commissione di controllo TIR hanno competenza ed
@@ -2841,6 +2856,12 @@ Al termine di un periodo iniziale di due anni, le Parti contraenti prevedono di 
 Nazioni Unite. Ciò non esclude una proroga delle disposizioni finanziarie originali qualora venisse meno un finanziamento da parte
 dell’Organizzazione delle Nazioni Unite o di altre fonti.
 
+68
+
+0.631.252.512
+
+Conv. TIR 1975
+
 8.13.1.2
 
 Funzionamento della Commissione di controllo TIR
@@ -2854,12 +2875,6 @@ L’importo di cui al paragrafo 1 è basato (a) sul bilancio e sul piano
 dei costi della Commissione di controllo TIR e del Segretariato TIR
 approvato dal Comitato di gestione e (b) sul numero di libretti TIR
 che l’organizzazione internazionale prevede di distribuire.
-
-68
-
-0.631.252.512
-
-Conv. TIR 1975
 
 8.13.2
 
@@ -3214,8 +3229,8 @@ ii) anelli e occhielli rispondenti alle condizioni del paragrafo 8 del presente
 articolo; gli anelli devono essere di metallo; e
 iii) una cinghia, costituita da materiale idoneo, d’un sol pezzo e inestensibile, d’una larghezza di almeno 20 mm e d’uno spessore di almeno 3
 mm, la quale sarà introdotta negli anelli in modo da riunire entrambi gli
-orli del copertone e la raddoppiatura; la correggia dev’essere fissata
-alla parte interna del copertone e provvista:
+orli del copertone e la raddoppiatura; la correggia dev’essere fissata alla
+parte interna del copertone e provvista:
 – sia di un occhiello per introdurvi il cavo o la corda menzionati al
 paragrafo 9 del presente articolo,
 – sia di un occhiello per accogliere l’anello metallico menzionato al
@@ -3716,21 +3731,20 @@ Convenzione doganale concernente il trasporto internazionaledi merci con
 libretti TIR (1975)
 Certificato d’ammissione secondo il tipo di costruzione
 1. Numero del certificato59____________________________________________
-2. Si attesta che il tipo di contenitore descritto qui appresso è stato ammesso e
-che i contenitori costruiti secondo detto tipo possono essere ammessi per il
-trasporto di merci sotto chiusura doganale.
+2. Si attesta che il tipo di contenitore descritto qui appresso è stato ammesso e che
+i contenitori costruiti secondo detto tipo possono essere ammessi per il trasporto
+di merci sotto chiusura doganale.
 3. Genere del contenitore ____________________________________________
 4. Numero o lettere di riconoscimento del tipo di costruzione ________________
 5. Numero di riconoscimento dei disegni di costruzione ____________________
 6. Numero di riconoscimento della descrizione della costruzione _____________
 7. Peso effettivo ____________________________________________________
 8. Dimensioni esterne, in cm __________________________________________
-9. Caratteristiche essenziali di costruzione (genere del materiale, genere di
-costruzione, ecc.)
+9. Caratteristiche essenziali di costruzione (genere del materiale, genere di costruzione, ecc.)
 ________________________________________________________________
 ________________________________________________________________
-10. Il presente certificato è valido per tutti i contenitori costruiti secondo i disegni
-e la descrizione suindicati
+10. Il presente certificato è valido per tutti i contenitori costruiti secondo i disegni e
+la descrizione suindicati
 11. Rilasciato al _____________________________________________________
 (Nome e indirizzo del costruttore)
 
@@ -3760,13 +3774,17 @@ Ordinamento generale delle dogane
 
 Avviso importante
 (Paragrafi 6 e 7 della Parte II dell’allegato 7 della Convenzione doganale concernente il trasporto internazionale di merci con libretti TIR, 1975)
-6. Se un contenitore non adempie più le condizioni tecniche prescritte per la
-sua ammissione, prima di riutilizzarlo per il trasporto di merci sotto chiusura doganale dovrà essere rimesso nello stato che aveva giustificato la
-sua ammissione, affinché adempia nuovamente le condizioni tecniche.
-7. La modificazione delle caratteristiche essenziali di un contenitore annulla
-la validità del certificato rilasciato; prima di poterlo utilizzare per il
-trasporto di merci sotto chiusura doganale, il contenitore dovrà essere
-nuovamente ammesso dall’autorità competente.
+6.
+
+Se un contenitore non adempie più le condizioni tecniche prescritte per la sua
+ammissione, prima di riutilizzarlo per il trasporto di merci sotto chiusura
+doganale dovrà essere rimesso nello stato che aveva giustificato la sua ammissione, affinché adempia nuovamente le condizioni tecniche.
+
+7.
+
+La modificazione delle caratteristiche essenziali di un contenitore annulla la
+validità del certificato rilasciato; prima di poterlo utilizzare per il trasporto di
+merci sotto chiusura doganale, il contenitore dovrà essere nuovamente ammesso dall’autorità competente.
 
 104
 
@@ -3803,8 +3821,8 @@ Caratteristiche essenziali di costruzione (genere del materiale, genere di costr
 
 4.
 
-__________________________________________________________
-__________________________________________________________
+________________________________________________________
+________________________________________________________
 8.
 
 Rilasciato al _____________________________________________________
@@ -3913,19 +3931,26 @@ misura adottata dalle Parti contraenti, dalle associazioni e dalle organizzazion
 Convenzione.
 3. Il Comitato, per il tramite della Commissione di controllo TIR, vigila e sostiene
 l’applicazione della Convenzione TIR a livello nazionale ed internazionale.
-Art. 2
-Il Segretario generale dell’Organizzazione delle Nazioni Unite mette a disposizione
-del Comitato i necessari servizi di segreteria.
-Art. 3
-Ogni anno, in occasione della prima sessione, il Comitato nomina il suo presidente e
-il suo vicepresidente.
+4) Il comitato riceve ed esamina i rendiconti finanziari annuali oggetto di audit e le
+relazioni di audit presentate dall’organizzazione internazionale conformemente agli
+obblighi previsti all’allegato 9, parte terza. Nel quadro e nei limiti della portata della
+sua verifica, il comitato può chiedere che informazioni, chiarimenti o documenti
+supplementari siano forniti dall’organizzazione internazionale o dal revisore esterno
+indipendente.
+5) Fatta salva la verifica di cui al paragrafo 4, il comitato ha il diritto, sulla base di
+un’analisi dei rischi, di chiedere che siano effettuate verifiche supplementari. Il
+comitato incarica il comitato esecutivo TIR o chiede ai servizi competenti delle
+Nazioni Unite di effettuare la valutazione dei rischi.
+La portata delle verifiche supplementari è definita dal comitato, tenendo conto della
+valutazione dei rischi effettuata dal comitato esecutivo TIR o dai servizi competenti
+delle Nazioni Unite.
 
 61
 
 Aggiornato dalla mod. approvata dal CF il 14 mar. 1994 (RU 1994 1161), dalla mod. del
-27 giu. 1997, approvata dall’AF il 24 set. 1998 (RU 2003 664 663;
-FF 1998 3293) e dalla mod. approvata dal DFF il 3 ott. 2008 ed entrata in vigore il
-1° gen. 2009 (RU 2009 2507).
+27 giu. 1997, approvata dall’AF il 24 set. 1998 (RU 2003 664 663; FF 1998 3293), dalla
+mod. approvata dal DFF il 3 ott. 2008 (RU 2009 2507) e dalla mod. del 30 mar. 2018, in
+vigore per la Svizzera il 1° lug. 2018 (RU 2018 3053).
 
 109
 
@@ -3933,6 +3958,16 @@ FF 1998 3293) e dalla mod. approvata dal DFF il 3 ott. 2008 ed entrata in vigore
 
 Ordinamento generale delle dogane
 
+I risultati di tutte le verifiche di cui al presente articolo sono conservati dal comitato
+esecutivo TIR e forniti a tutte la parti contraenti, che sono invitate a tenerne debitamente conto.
+6) La procedura per lo svolgimento delle verifiche supplementari è approvata dal
+comitato.
+Art. 2
+Il Segretario generale dell’Organizzazione delle Nazioni Unite mette a disposizione
+del Comitato i necessari servizi di segreteria.
+Art. 3
+Ogni anno, in occasione della prima sessione, il Comitato nomina il suo presidente e
+il suo vicepresidente.
 Art. 4
 Il Segretario generale dell’Organizzazione delle Nazioni Unite convoca il Comitato,
 sotto gli auspici della Commissione economica per l’Europa tutti gli anni, nonché su
@@ -3954,6 +3989,12 @@ Se il presente allegato non prevede disposizioni pertinenti, fa stato il Regolam
 interno della Commissione economica per l’Europa, salvo che il Comitato decida
 diversamente.
 
+110
+
+Conv. TIR 1975
+
+0.631.252.512
+
 Composizione, funzioni e Regolamento interno della Commissione di
 controllo TIR
 Art. 9
@@ -3962,13 +4003,6 @@ Art. 9
 della Commissione di controllo TIR è di due anni. I membri della Commissione di
 controllo TIR sono rieleggibili. Il mandato della Commissione di controllo TIR deve
 essere stabilito dal Comitato di gestione.
-
-110
-
-Conv. TIR 1975
-
-0.631.252.512
-
 Art. 10
 La Commissione di controllo TIR:
 a)
@@ -4017,6 +4051,12 @@ Art. 11
 richiesta del Comitato di gestione o di almeno tre membri della Commissione.
 2. La Commissione si sforza di prendere decisioni consensuali. In mancanza di
 consenso le decisioni saranno messe al voto e adottate alla maggioranza dei voti
+111
+
+0.631.252.512
+
+Ordinamento generale delle dogane
+
 espressi dai membri presenti e votanti. Per prendere le decisioni è necessario un
 quorum di cinque membri. Il Segretario della Convenzione TIR non partecipa al
 voto.
@@ -4028,13 +4068,7 @@ verificati. La Commissione è rappresentata nel Comitato di gestione dal proprio
 presidente.
 5. La Commissione esamina tutte le informazioni e tutte le questioni che le sono
 trasmesse dal Comitato di gestione, dalle Parti contraenti, dal Segretario della Convenzione TIR, dalle associazioni nazionali e dalle organizzazioni internazionali di
-cui è menzione nell’articolo 6 della Convenzione. Dette organizzazioni internaziona111
-
-0.631.252.512
-
-Ordinamento generale delle dogane
-
-li hanno il diritto di partecipare alle sessioni della Commissione di controllo TIR in
+cui è menzione nell’articolo 6 della Convenzione. Dette organizzazioni internazionali hanno il diritto di partecipare alle sessioni della Commissione di controllo TIR in
 veste di osservatori, sempre che il Presidente non decida altrimenti. Se necessario e
 su invito del Presidente, ogni altra organizzazione può partecipare alle sessioni della
 Commissione in veste di osservatore.
@@ -4062,8 +4096,8 @@ Accesso al regime TIR
 Parte prima
 Autorizzazione delle associazioni a rilasciare i libretti TIR e ad agire
 come garanti
-Condizioni e requisiti
-1. Le condizioni e i requisiti che le associazioni devono rispettare per essere
+Condizioni e requisiti minimi
+1. Le condizioni e i requisiti minimi che le associazioni devono rispettare per essere
 autorizzate dalle Parti contraenti a rilasciare i libretti TIR e ad agire come garanti
 secondo quanto disposto nell’articolo 6 della Convenzione sono i seguenti:
 a)
@@ -4104,21 +4138,24 @@ e dei requisiti minimi da parte delle stesse, così come stabilito nella seconda
 parte del presente allegato;
 iv) prestare la propria garanzia per tutte le obbligazioni a suo carico nel Paese in
 cui è stabilita relative alle operazioni accompagnate dai libretti TIR rilasciati
-da essa stessa o da associazioni estere affiliate alla medesima organizzazione
-internazionale cui essa stessa è affiliata;
+
 62
 
 Introdotto dalla mod. del 27 giu. 1997, approvata dall’AF il 24 set. 1998 (RU 2003 664
 663; FF 1998 3293). Aggiornato dalla mod. in vigore per la Svizzera dal 1° apr. 2006
 (RU 2006 1157), dalla mod. in vigore per la Svizzera dal 1° gen. 2012 (RU 2012 6925),
-dalla mod. in vigore per la Svizzera dal 10 ott. 2013 (RU 2013 2789).
+dalla mod. in vigore per la Svizzera dal 10 ott. 2013 (RU 2013 2789) e dalla mod. del 30
+mar. 2018, in vigore per la Svizzera il 1° lug. 2018 (RU 2018 3053).
 
 113
 
 0.631.252.512
-v)
 
 Ordinamento generale delle dogane
+
+da essa stessa o da associazioni estere affiliate alla medesima organizzazione
+internazionale cui essa stessa è affiliata;
+v)
 
 coprire le proprie obbligazioni, con soddisfazione delle competenti autorità
 della Parte contraente sul territorio della quale è stabilita, presso una compagnia assicurativa, un gruppo di assicurazioni o un istituto finanziario. Il contratto o i contratti di assicurazione o garanzia finanziaria riguardano tutte le
@@ -4155,12 +4192,13 @@ l’autorizzazione, la decisione diviene esecutiva non prima di tre (3) mesi dal
 della revoca.
 6. L’autorizzazione di un’associazione nei termini sopra stabiliti non pregiudica le
 responsabilità e gli obblighi dell’associazione previsti dalla Convenzione.
-7. Le condizioni e i requisiti sopra stabiliti non pregiudicano le condizioni e i requisiti ulteriori che le Parti contraenti possano voler prescrivere.
 114
 
 Conv. TIR 1975
 
 0.631.252.512
+
+7. Le condizioni e i requisiti sopra stabiliti non pregiudicano le condizioni e i requisiti ulteriori che ciascuna Parte contraente possa voler prescrivere.
 
 Parte seconda
 Autorizzazione di persone fisiche e giuridiche a utilizzare i libretti TIR
@@ -4209,14 +4247,16 @@ libretti TIR, le dovute precisazioni su ciascuna persona.
 tutte le persone autorizzate e di quelle a cui è stata ritirata l’autorizzazione. L’elenco
 è trasmesso alle autorità competenti la settimana successiva al 31 dicembre. Le
 autorità competenti ne inviano copia alla Commissione di controllo TIR.
-6. L’autorizzazione ad accedere al regime TIR non costituisce di per sé un diritto al
-rilascio dei libretti TIR da parte delle associazioni.
-7. L’autorizzazione concessa ad una persona di utilizzare i libretti TIR conformemente alle condizioni e prescrizioni minime di cui sopra, non pregiudica le responsabilità e gli obblighi di detta persona nei confronti della Convenzione.
+
 115
 
 0.631.252.512
 
 Ordinamento generale delle dogane
+
+6. L’autorizzazione ad accedere al regime TIR non costituisce di per sé un diritto al
+rilascio dei libretti TIR da parte delle associazioni.
+7. L’autorizzazione concessa ad una persona di utilizzare i libretti TIR conformemente alle condizioni e prescrizioni minime di cui sopra, non pregiudica le responsabilità e gli obblighi di detta persona nei confronti della Convenzione.
 
 Modulo tipo di autorizzazione (MTA)
 Nome dell’associazione:
@@ -4267,7 +4307,8 @@ firma
 * Se disponibile
 ** All’occorrenza
 
-Per ogni persona oggetto di una domanda di autorizzazione presentata dall’associazione scelta, dovranno essere forniti all’autorità competente almeno i seguenti dati:
+Per ogni persona oggetto di una domanda di autorizzazione presentata dall’associazione autorizzata, dovranno essere forniti all’autorità competente almeno i seguenti
+dati:
 –
 
 Numero di identificazione individuale e unico (ID) assegnato alla persona
@@ -4398,7 +4439,26 @@ concludere, almeno due mesi prima della data provvisoria di entrata in vigore o 
 dell’articolo 6 della Convenzione, un accordo scritto con il segretariato della
 Commissione economica per l’Europa delle Nazioni Unite, su mandato del
 Comitato di gestione e agendo per conto dello stesso, che comprenda
-l’accettazione da parte dell’organizzazione internazionale dei compiti indicati nel presente paragrafo.
+l’accettazione da parte dell’organizzazione internazionale dei compiti indicati nel presente paragrafo;
+
+o)
+
+conservare fascicoli e conti distinti contenenti informazioni e documentazione che si riferiscono all’organizzazione e al funzionamento di un sistema di
+garanzia internazionale e alla stampa e distribuzione dei carnet TIR;
+
+p)
+
+fornire la sua piena e puntuale cooperazione, anche, ma non esclusivamente,
+consentendo ai servizi competenti delle Nazioni Unite o a qualsiasi altra entità competente debitamente autorizzata di accedere ai fascicoli e ai conti e,
+in qualsiasi momento, agevolando le ispezioni e gli audit complementari che
+effettuano a nome delle parti contraenti, conformemente all’allegato 8, articolo 1a, paragrafi 5 e 6;
+
+q)
+
+assumere un revisore esterno indipendente per effettuare audit annuali dei
+fascicoli e dei conti di cui alla lettera o). L’audit esterno deve essere
+effettuato conformemente ai principi internazionali di revisione (ISA) e deve
+dar luogo a una relazione di audit e a una lettera di raccomandazione da presentare al comitato amministrativo.
 
 (3) Quando è informata da un’associazione garante in merito a una richiesta di
 pagamento, l’organizzazione internazionale comunica entro tre (3) mesi a tale associazione la propria posizione in merito alla richiesta.
@@ -4406,6 +4466,12 @@ pagamento, l’organizzazione internazionale comunica entro tre (3) mesi a tale 
 Convenzione sono coperte dal secreto professionale e non sono utilizzate né trattate
 per finalità commerciali o per finalità diverse da quelle per cui sono state fornite, né
 comunicate a terzi senza il permesso esplicito della persona o dell’autorità che le ha
+118
+
+Conv. TIR 1975
+
+0.631.252.512
+
 fornite. Tali informazioni possono tuttavia essere divulgate senza permesso alle
 autorità competenti delle Parti contraenti della presente Convenzione ove esista
 un’autorizzazione o un obbligo in tal senso a norma di disposizioni del diritto
@@ -4417,14 +4483,15 @@ norma del paragrafo 2bis dell’articolo 6 in caso di non conformità alle condi
 requisiti di cui sopra. Se il Comitato di gestione decide di revocare l’autorizzazione,
 la decisione diviene esecutiva non prima di sei (6) mesi dalla data della revoca.
 (6) L’autorizzazione di un’organizzazione internazionale alle condizioni sopra
-enunciate non pregiudica le responsabilità e gli obblighi dell’organizzazione
-previsti dalla Convenzione.
+enunciate non pregiudica le responsabilità e gli obblighi dell’organizzazione previsti
+dalla Convenzione.
 
-118
-
-Conv. TIR 1975
+119
 
 0.631.252.512
+
+Ordinamento generale delle dogane
+
 Allegato 1063
 
 Informazioni che le Parti contraenti devono fornire alle
@@ -4441,9 +4508,6 @@ TIR per raccogliere i dati sulla fine delle operazioni TIR agli uffici doganali 
 destinazione. Questi dati vengono trasmessi dalle autorità doganali e sono accessibili
 alle associazioni e alle amministrazioni doganali. Affinché le associazioni possano
 soddisfare completamente i loro impegni, le Parti contraenti trasmettono tali informazioni al sistema di controllo secondo la seguente procedura.
-
-63
-
 1)
 
 Le autorità doganali trasmettono a un’organizzazione internazionale o ad
@@ -4468,14 +4532,16 @@ Il modulo tipo di richiesta di riconciliazione (MTR) figurante in appendice
 può essere indirizzato alle autorità doganali dalle associazioni nazionali o da
 un’organizzazione internazionale:
 
+63
+
+120
+
 Introdotto dalla mod. approvata dal CF il 3 mag. 2006, in vigore dal 12 ago. 2006
 (RU 2007 1187).
 
-119
+Conv. TIR 1975
 
 0.631.252.512
-
-Ordinamento generale delle dogane
 
 a)
 
@@ -4493,11 +4559,11 @@ Per tutelare gli scambi dei summenzionati dati, le autorità doganali e le assoc
 Un’organizzazione internazionale fornisce alle autorità doganali l’accesso
 alla banca dati rispettivamente dei libretti TIR terminati nonché di quelli invalidati.
 
-120
+121
 
 0.631.252.512
 
-Conv. TIR 1975
+Ordinamento generale delle dogane
 
 Appendice
 
@@ -4539,6 +4605,8 @@ di destinazione*
 
 Documenti allegati:
 
+122
+
 □ Libretto TIR
 Numero di
 riferimento
@@ -4576,6 +4644,8 @@ Fine
 parziale/
 definitiva
 
+Altro:
+
 Fine
 dell’operazione TIR
 certificata
@@ -4589,13 +4659,9 @@ Numero di
 pacchi
 (facoltativo)
 
-Altro:
-
-121
-
 0.631.252.512
 
-Ordinamento generale delle dogane
+Conv. TIR 1975
 
 Risposta dell’ufficio doganale di destinazione
 
@@ -4658,6 +4724,10 @@ mall’ufficio
 doganale di
 destinazione
 
+Numerodi
+pacchi
+(facoltativo)
+
 Osservazioni:
 Timbro e firma
 dell’ufficio doganale
@@ -4669,17 +4739,13 @@ Timbro e/o
 firma
 Data:
 * I dati si riferiscono all’ufficio doganale di destinazione nel quale si è conclusa
-l’operazione TIR.»
+l’operazione TIR.
 
-122
-
-Numerodi
-pacchi
-(facoltativo)
+123
 
 0.631.252.512
 
-Conv. TIR 1975
+Ordinamento generale delle dogane
 
 Campo d’applicazione il 23 febbraio 201864
 Stati partecipanti
@@ -4766,6 +4832,8 @@ Kuwait*
 23 novembre
 
 64
+
+124
 
 Entrata in vigore
 
@@ -4885,11 +4953,9 @@ RU 1978 1281, 1979 1258, 1980 1716, 1981 1434, 1982 1445, 1983 246, 1984 570 875
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
 DFAE (www.dfae.admin.ch/trattati).
 
-123
-
 0.631.252.512
 
-Ordinamento generale delle dogane
+Conv. TIR 1975
 
 Entrata in vigore
 
@@ -5112,12 +5178,11 @@ Turchia
 1997
 1978
 1985
-
-124
+125
 
 0.631.252.512
 
-Conv. TIR 1975
+Ordinamento generale delle dogane
 
 Stati partecipanti
 
@@ -5173,10 +5238,4 @@ http://treaties.un.org/ oppure ottenuto presso la Direzione del diritto internaz
 (DDIP), Sezione Trattati internazionali, 3003 Berna.
 a La Conv. non si applica a Hong Kong e Macao.
 
-125
-
-0.631.252.512
-
 126
-
-Ordinamento generale delle dogane
