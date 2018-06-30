@@ -1,10 +1,10 @@
 ---
 jurisdiction: "ZH"
 number: "182.15"
-title: "Reglement über die Entschädigung der Mitglieder von Synode, Synodalrat und Rekurskommission der Römisch-katholischen Körperschaft des Kantons Zürich"
+title: "Entschädigungsreglement der Römisch-katholischen Körperschaft des Kantons Zürich"
 lang: "de"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/133050/de"
+version: "2018-07-01"
+source: "https://www.lexfind.ch/tolv/133051/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23707"
 format: "pdf"
 ---
@@ -13,10 +13,10 @@ Entschädigungsreglement, ER
 
 182.15
 
-Reglement
-über die Entschädigung der Mitglieder von Synode,
-Synodalrat und Rekurskommission der Römischkatholischen Körperschaft des Kantons Zürich
-(Entschädigungsreglement, ER)
+Entschädigungsreglement
+der Römisch-katholischen Körperschaft
+des Kantons Zürich
+(Entschädigungsreglement, ER)5
 (vom 1. Oktober 2009)1
 Die Synode,
 nach Einsichtnahme in Antrag und Bericht von Synodenbüro und
@@ -45,7 +45,7 @@ a. für Sitzungen bis zu 2 Stunden Dauer
 b. für Sitzungen bis 4 Stunden
 (Halbtagessitzungen der Synode)
 
-1. 10. 10 - 70
+1. 7. 18 - 101
 
 Sitzungsgeld
 
@@ -91,8 +91,7 @@ Art. 6 1 Für die Teilnahme an den Sitzungen der Synode wird eine
 Verpflegungspauschale von Fr. 20 ausgerichtet.
 2 Für die Teilnahme an den Sitzungen der Geschäftsleitung und von
 Kommissionen wird eine Verpflegungspauschale von Fr. 10 ausgerichtet.
-3 Finden am gleichen Tag mehrere Sitzungen statt, wird der Zuschlag
-nur einmal ausgerichtet.
+3 Finden am gleichen Tag mehrere Sitzungen statt, wird der Zuschlag nur einmal ausgerichtet.
 
 Weitere Spesen
 
@@ -131,7 +130,8 @@ lagen ein freier Kredit von Fr. 1000 pro Jahr zur Verfügung.
 
 Kommissionen
 
-B. Synodalrat
+B. Synodalrat und Kommissionen5
+I. Entschädigung Synodalrat4
 Art. 12 Die Präsidentin oder der Präsident erhält eine Jahresent- Präsidentin
 schädigung in der Höhe von 55% der Lohnklasse 25, Leistungsstufe 12, oder Präsident
 gemäss Anstellungsordnung.
@@ -144,29 +144,53 @@ tungsstufe 12, gemäss Anstellungsordnung.
 Art. 15 Der Spesenersatz der Mitglieder des Synodalrates richtet Spesenersatz
 sich sinngemäss nach den Bestimmungen der Anstellungsordnung.
 
-C. Rekurskommission
-Art. 16 1 Die Entschädigung der Präsidentin oder des Präsiden- Präsidentin
-ten bemisst sich nach dem zeitlichen Jahresaufwand. Grundlage für die oder Präsident
-Bemessung ist die Lohnklasse 25, Leistungsstufe 12 gemäss Anstellungsordnung.
-2 Die Auszahlung erfolgt monatlich gemäss dem Arbeitsrapport.
-Art. 17 1 Die Entschädigung der Mitglieder bemisst sich nach Mitglieder
-dem zeitlichen Jahresaufwand. Grundlage für die Bemessung ist die
-Lohnklasse 23, Leistungsstufe 12 gemäss Anstellungsordnung.
-2 Die Auszahlung erfolgt monatlich gemäss dem Arbeitsrapport.
+II. Entschädigung Kommissionen4
+Art. 15 a4 Den Mitgliedern der Aufsichtskommission über Kirch- Grundgemeinden und Zweckverbände wird folgende Grundentschädigung entschädigung
+ausgerichtet:
+a. für die Mitglieder Fr. 3000 pro Jahr,
+b. für die Vizepräsidentin oder den Vizepräsidenten Fr. 4500 pro Jahr,
+c. für die Präsidentin oder den Präsidenten Fr. 6000 pro Jahr.
 
-1. 10. 10 - 70
+1. 7. 18 - 101
 
 3
 
 182.15
-Spesenersatz
 
 Entschädigungsreglement, ER
+
+Entschädigung
+für Visitationen
+und Sitzungen
+
+Art. 15 b4 Die Entschädigung für die Mitglieder der Aufsichtskommission über Kirchgemeinden und Zweckverbände für Visitationen und Sitzungen beträgt:
+a. für Visitationen pauschal Fr. 240,
+b. für Sitzungen Fr. 60 pro Stunde.
+
+Spesenersatz
+
+Art. 15 c4 Der Spesenersatz richtet sich sinngemäss nach den Bestimmungen der Anstellungsordnung.
+
+C. Rekurskommission
+Präsidentin
+oder Präsident
+
+Art. 16 1 Die Entschädigung der Präsidentin oder des Präsidenten bemisst sich nach dem zeitlichen Jahresaufwand. Grundlage für die
+Bemessung ist die Lohnklasse 25, Leistungsstufe 12 gemäss Anstellungsordnung.
+2 Die Auszahlung erfolgt monatlich gemäss dem Arbeitsrapport.
+
+Mitglieder
+
+Art. 17 1 Die Entschädigung der Mitglieder bemisst sich nach
+dem zeitlichen Jahresaufwand. Grundlage für die Bemessung ist die
+Lohnklasse 23, Leistungsstufe 12 gemäss Anstellungsordnung.
+2 Die Auszahlung erfolgt monatlich gemäss dem Arbeitsrapport.
+
+Spesenersatz
 
 Art. 18 Der Spesenersatz der Mitglieder der Rekurskommission
 richtet sich sinngemäss nach den Bestimmungen der Anstellungsordnung.
 
-D. Schlussbestimmungen
 Inkrafttreten
 
 Art. 19 Dieses Reglement tritt auf den 1. Januar 2010 in Kraft.
@@ -181,6 +205,10 @@ dem 1. Januar 2010 bis zum Ende der Amtsdauer 2007–2011 anteilsmässig 90% der
 OS 64, 811.
 LS 182.10.
 3 Fassung gemäss Berichtigung vom 2. Juli 2010 (OS 65, 479).
+4 Eingefügt durch B vom 12. April 2018 (OS 73, 197; ABl 2018-05-04). In Kraft
+seit 1. Juli 2018.
+5 Fassung gemäss B vom 12. April 2018 (OS 73, 197; ABl 2018-05-04). In Kraft
+seit 1. Juli 2018.
 2
 
 4
