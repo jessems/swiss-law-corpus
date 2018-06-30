@@ -1,1173 +1,869 @@
 ---
 jurisdiction: "NW"
 number: "613.1"
-title: "Gesetz über den Feuerschutz"
+title: "Gesetz über den Brandschutz und die Feuerwehr"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/65249/de"
+version: "2018-07-01"
+source: "https://www.lexfind.ch/tolv/65251/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12622"
 format: "pdf"
 ---
 
 613.1
 Gesetz
-über den Feuerschutz
-(Feuerschutzgesetz, FSG)19
-vom 29. April 19731
+über den Brandschutz und die Feuerwehr
+(Brandschutz- und Feuerwehrgesetz, BFG)
+vom 13. Dezember 20171
 
-Di e Lands geme in de,
-gestützt auf Art. 52 der Kantonsverfassung,
-b e sch li e s st:
+Der L a n dra t v o n Ni d w a ld e n ,
+gestützt auf Art. 60 der Kantonsverfassung,
+bes c h l ies s t:
+
 I.
 
-ORGANISATION
-
-1.
-
-Politische Gemeinden
+ALLGEMEINE BESTIMMUNGEN
 
 Art. 1
 
-Zuständigkeit
+Zweck
 
-Der öffentliche Feuerschutz obliegt den politischen Gemeinden, soweit
-er nach diesem Gesetz nicht Sache des Kantons ist.
+Dieses Gesetz bezweckt, Personen, Tiere und Sachen vor Brand- und
+Explosionsschäden zu schützen.
+1
+
+2 Es stellt den Einsatz der Feuerwehr als allgemeine Schadenwehr sicher.
+
 Art. 2
 
-Zusammenarbeit von Gemeinden
+Zuständigkeit, Aufsicht
 
-Mehrere Gemeinden können vereinbaren, bestimmte Aufgaben des
-Feuerschutzes gemeinsam zu erfüllen; solche Vereinbarungen bedürfen
-der Genehmigung durch den Regierungsrat.
-1
+1 Die Nidwaldner Sachversicherung (NSV) erfüllt alle Aufgaben dieses
+Gesetzes, soweit sie nicht durch die Gesetzgebung einer anderen Instanz übertragen sind.
+2 Dem Regierungsrat obliegt die Aufsicht über den Vollzug der Gesetzgebung.
 
-Der Regierungsrat kann Gemeinden verpflichten, bestimmte Aufgaben des Feuerschutzes gemeinsam zu erfüllen, wenn dadurch der Feuerschutz langfristig sichergestellt und verbessert werden kann.19
-2
-
-Die Verpflichtung zur Zusammenarbeit ist gestützt auf die Grundsätze der Feuerwehr Koordination Schweiz20 zu beurteilen.19
-3
-
-Art. 3
-
-Feuerschutzorgane der Gemeinde
-1. allgemein
-
-Feuerschutzorgane der Gemeinde sind:
-1. der Gemeinderat;
-2. die Feuerschutzkommission;
-Stand: 1. Januar 2016
+Stand: 1. Juli 2018
 
 1
 
 613.1
-3.
-4.
-5.
 
-die Feuerschauer;
-die Kaminfeger;
-die Feuerwehr.
-
-Art. 4
-1
-
-Feuerschutzgesetz, FSG
-
-2. Gemeinderat
-
-Der Gemeinderat überwacht den öffentlichen Feuerschutz.
-
-Er kann von den übrigen Feuerschutzorganen Berichte einholen und
-ihnen allgemeine Weisungen erteilen.
-2
-
-Dem Gemeinderat obliegen insbesondere der Abschluss von Vereinbarungen gemäss Art. 2 Abs. 1 im Rahmen seiner Finanzkompetenzen
-und die Vornahme der Wahl der Feuerschutzorgane gemäss Art. 3 Ziff. 2
-bis 5.
-3
-
-Dem Gemeinderat können durch die Gesetzgebung weitere Aufgaben übertragen werden.
-4
-
-Art. 5
-
-3. Feuerschutzkommission
-
-Der Gemeinderat bestellt auf die verfassungsmässige Amtsdauer eine Feuerschutzkommission von mindestens fünf Mitgliedern; dieser
-müssen mindestens ein Mitglied des Gemeinderates sowie der Feuerwehrkommandant angehören.
-1
-
-Die Feuerschutzkommission hat zuhanden des Gemeinderates ein
-Vorschlagsrecht für die Ernennung des Feuerwehrkommandanten und
-dessen Stellvertreters, der Feuerschauer und der Kaminfeger.
-2
-
-Ihr obliegt unter der Aufsicht und nach den Weisungen des Gemeinderates der Vollzug der Feuerschutzvorschriften, soweit nach Massgabe
-der Gesetzgebung nicht andere Organe zuständig sind.
-3
-
-Die Feuerschutzkommission überwacht die Tätigkeit der Feuerschauer, der Kaminfeger und der Feuerwehr und erteilt ihnen Weisungen.
-4
-
-Art. 6
-
-Übertragung von Aufgaben
-
-Der gleichen Person können ganz oder teilweise die Aufgaben des
-Feuerwehrkommandanten und des Feuerschauers übertragen werden.
-
-2
-
-Feuerschutzgesetz, FSG
-
-2.
-
-613.1
-
-Kanton
-
-Art. 7
-
-Amt für Feuerschutz
-1. Zuständigkeit
-
-Die dem Kanton obliegenden Aufgaben des öffentlichen Feuerschutzes
-besorgt unter der Aufsicht der zuständigen Direktion11 das kantonale Amt
-für Feuerschutz, soweit die Gesetzgebung nichts anderes bestimmt.
-Art. 8
-
-2. Aufgaben
-
-Das kantonale Amt für Feuerschutz überwacht den Vollzug der Feuerschutzvorschriften, erteilt den untergeordneten Organen Weisungen
-und sorgt für ihre Ausbildung und Weiterbildung, soweit diese Aufgabe
-nicht den politischen Gemeinden zugewiesen wird.
-1
-
-Das Amt für Feuerschutz ist in den von der Gesetzgebung genannten
-Fällen Bewilligungs- und Kontrollorgan und macht Fachkreise und die
-Öffentlichkeit auf Gefahrenquellen und Feuerschutzvorschriften aufmerksam.
-2
-
-Das Amt für Feuerschutz kann zur Erfüllung seiner Aufgaben die
-Feuerschutzorgane der Gemeinden zur Mithilfe heranziehen.
-3
-
-Art. 9
-
-Feuerwehrinspektorat
-
-Der Regierungsrat wählt auf die verfassungsmässige Amtsdauer den
-Feuerwehrinspektor und dessen Stellvertreter.
-1
-
-2
-
-Der Feuerwehrinspektor übt die Aufsicht über die Feuerwehren aus.
-
-Art. 10
-
-Besondere Organe
-
-Der Landrat kann die Aufgabe des kantonalen Amtes für Feuerschutz
-und des Feuerwehrinspektorats ganz oder teilweise der kantonalen
-Sachversicherung10 übertragen.12
-1
-
-Er kann überdies Aufgaben des kantonalen Amtes für Feuerschutz
-auf andere kantonale Verwaltungsstellen und Anstalten oder auf Fachorgane übertragen, wenn die Natur der Aufgabe oder wesentliche organisatorische oder verfahrensmässige Vorteile dies rechtfertigen.
-2
-
-Der Regierungsrat sorgt für die Zusammenarbeit zwischen dem kantonalen Amt für Feuerschutz und den Gemeinden.
-3
-
-Stand: 1. Januar 2016
-
-3
-
-613.1
-Art. 10a
-
-Feuerschutzgesetz, FSG
-
-Stützpunktfeuerwehr13
-1. Begriff und Umfang
-
-Die Stützpunktfeuerwehr ist eine Unterstützungseinheit mit schweren
-Geräten und spezifischen Einsatzmitteln.
-1
-
-Sie muss über einen Alarm- und Pikettdienst sowie über einen
-Mannschafts- und Fahrzeugbestand verfügen, der gleichzeitig mehr als
-einen Einsatz erlaubt.
-2
-
-Art. 10b
-
-2. Bestimmung und Trägerschaft13
-
-Der Regierungsrat bezeichnet eine Gemeindefeuerwehr, welche die
-Aufgaben als Stützpunktfeuerwehr zu übernehmen hat.
-1
-
-2
-
-Trägerin der Stützpunktfeuerwehr ist die kantonale Sachversicherung.
-
-Sie schliesst mit der betreffenden Gemeinde eine Vereinbarung über
-die Führung der Stützpunktfeuerwehr ab.
-3
-
-Art. 10c
-
-3. Reglement13
-
-Die kantonale Sachversicherung erlässt ein Reglement über die Organisation, die Aufgaben, die Ausrüstung, den Einsatz und die Besoldung
-der Stützpunktfeuerwehr.
-Art. 10d
-
-4. Finanzierung13
-
-Die Kosten der Stützpunktfeuerwehr werden nach Abzug der Bundesbeiträge sowie der den Verursacherinnen oder Verursachern in
-Rechnung gestellten Kosten durch die kantonale Sachversicherung
-getragen.
-1
-
-Als Kosten im Sinne von Absatz 1 gelten die Betriebskosten, die Gebäudekosten, der Baurechtszins sowie die Anschaffung der Maschinen
-und Geräte.
-2
-
-Nicht als Kosten für die Stützpunktfeuerwehr gelten:
-1. Aufwendungen, die sich aus dem Zuständigkeitsbereich der Stützpunktfeuerwehr als ordentliche Gemeindefeuerwehr ergeben;
-2. Kosten für die Nachbarhilfe auf Verlangen;
-3. Aufwendungen, die sich im Zusammenhang mit Ölwehr- und Bergungseinsätzen ergeben.15
-3
-
-4
-
-Feuerschutzgesetz, FSG
+Brandschutz- und Feuerwehrgesetz, BFG
 
 II.
 
-BRANDVERHÜTUNG
+BRANDSCHUTZ
 
-1.
+A.
 
-Allgemein
+Anforderungen an den Brandschutz
 
-Art. 11
-
-613.1
+Art. 3
 
 Sorgfaltspflicht
-1. im allgemeinen
 
-Jedermann hat mit Feuer, Licht, Wärme, feuer- und explosionsgefährlichen Stoffen sowie mit entsprechenden Geräten vorsichtig umzugehen, damit keine Brände und Explosionen entstehen.
+1 Mit Feuer und offenen Flammen, Wärme, Elektrizität und anderen
+Energiearten, feuer- oder explosionsgefährlichen Stoffen sowie mit Maschinen, Apparaten und dergleichen ist so umzugehen, dass keine
+Brände oder Explosionen verursacht werden oder entstehen können.
+2 Wer Hilfspersonen einsetzt oder andere Personen zu beaufsichtigen
+hat, sorgt dafür, dass die nötigen Vorsichtsmassnahmen getroffen werden.
+
+Art. 4
+
+Baulicher und betrieblicher Brandschutz
+
+1 Bauten, Anlagen und Betriebseinrichtungen sind so zu erstellen, zu
+betreiben und zu unterhalten, dass:
+1. der Entstehung von Bränden und Explosionen sowie der Ausbreitung von Flammen, Hitze und Rauch ausreichend vorgebeugt wird;
+2. die Sicherheit von Personen gewährleistet ist;
+3. Tiere und Sachen genügend geschützt sind;
+4. Umwelt- und Gesundheitsschäden als Folge von Bränden vermieden werden;
+5. eine wirksame Brandbekämpfung ermöglicht wird.
+2 Der Brandschutz umfasst bauliche, technische, betriebliche und organisatorische Massnahmen.
+
+Art. 5
+
+Brandschutzvorschriften
+
+Es gelten die Brandschutzvorschriften2, die vom zuständigen Organ
+gemäss der Interkantonalen Vereinbarung zum Abbau technischer Handelshemmnisse (IVTH)3 verbindlich erklärt werden.
 1
 
-Haushaltvorstände sowie Leiter von Betrieben und Heimen haben
-über die Beachtung der Feuerschutzvorschriften durch die ihnen unterstellten Personen zu wachen.
-2
+2 Der Regierungsrat kann in einer Verordnung weitere Richtlinien anerkannter Fachverbände sowie der NSV verbindlich erklären und zusätzliche Vorschriften erlassen.
 
-Art. 12
-
-2. im besonderen
-
-Bauten und Anlagen sind so zu erstellen, Änderungen daran so auszuführen sowie feuer- und explosionsgefährliche Stoffe so herzustellen,
-zu lagern und zu behandeln, dass keine Brände und Explosionen entstehen.
-1
-
-Die Anforderungen, die an die Sorgfaltspflicht gestellt werden, müssen nach der Erfahrung notwendig, nach dem Stande der Technik möglich und den Verhältnissen angemessen sein.
-2
-
-Die Sorgfaltspflicht obliegt neben dem Eigentümer, dem Betriebsinhaber und dem Beauftragten auch den Personen, die mit der Herstellung von Bauten, Anlagen und Einrichtungen sowie mit der Herstellung,
-Lagerung und Behandlung von feuer- und explosionsgefährlichen Stoffen beauftragt sind.
-3
-
-Art. 13
-
-Verbote
-
-Alle Handlungen und Unterlassungen, welche die Gefahr von Feuerund Explosionsschäden herbeiführen, sind verboten.
-1
-
-Das Verbot gilt insbesondere für:
-1. das Rauchen und die Verwendung offener Flammen und anderer
-Zündquellen an Orten, wo leicht brennbare Stoffe hergestellt, gelagert, verarbeitet oder umgefüllt werden;
-2. die Verwendung und Lagerung brennbarer Stoffe in der Nähe von
-Wärmeerzeugungs- und Wärmeverteilanlagen, von Rauchgasableitungen sowie von wärmeerzeugenden und wärmeverbrauchenden
-Licht- und Kraftquellen;
-2
-
-Stand: 1. Januar 2016
-
-5
-
-613.1
-3.
-
-Feuerschutzgesetz, FSG
-
-die Aufbewahrung leicht- und selbstentzündlicher Stoffe sowie von
-Raucherzeugabfällen, Asche und dergleichen in nicht wärmefesten
-Gefässen.
-
-Art. 14
-
-Meldepflicht
-
-Zustände, die offensichtlich die Gefahr von Feuer- und Explosionsschäden oder von schadenstiftenden Elementarereignissen herbeiführen,
-sind einem Feuerschutzorgan der Gemeinde zu melden.
-2.
-
-Bewilligungspflicht
-
-Art. 15
-
-Bewilligungsfälle
-
-Einer Bewilligung bedürfen:
-1. die Errichtung und die Änderung von Gebäuden und Gebäudeteilen, soweit der Feuerschutz berührt wird, insbesondere die Erstellung, Einrichtung oder Änderung von Feuerungs- und Rauchabzugsanlagen und Abgasleitungen;
-2. der Bau, der Umbau und die Erweiterung von industriellen Betrieben im Sinne des eidgenössischen Arbeitsgesetzes2 sowie von andern Gebäuden, die ein erhöhtes Brandrisiko aufweisen oder der
-Aufnahme einer grösseren Anzahl von Personen dienen; eine Bewilligung ist auch für bestehende Bauten einzuholen, wenn durch
-die veränderte Benützung ein erhöhtes Risiko für Personen und
-Sachen entsteht;
-3. die Einrichtung von Ölfeuerungen;
-4. die Aufstellung und der Betrieb von ortsfesten Wärmekraftanlagen;
-5. die Herstellung, Lagerung und Verarbeitung feuer- und explosionsgefährlicher Stoffe.
-1
-
-Die Bewilligung ist zu erteilen, wenn die Vorschriften über den Feuerschutz erfüllt werden.
-2
-
-Art. 16
-
-Zuständigkeit
-
-Für die Erteilung der Bewilligung ist zuständig:
-1. der Gemeinderat für die Fälle gemäss Art. 15 Ziff. 1 und 2; er hat
-vorgängig die Begutachtung des Amtes für Feuerschutz einzuholen;
-2. das Amt für Feuerschutz für die Fälle gemäss Art. 15 Ziff. 3 bis 5.
-
-6
-
-Feuerschutzgesetz, FSG
-
-Art. 17
-1
-
-613.1
-
-Verfahren
-
-Der Bauherr hat vor dem Baubeginn die Bewilligung einzuholen.
-
-Die Bauleitung, der Ersteller und die Lieferanten bewilligungspflichtiger
-Bauten, Anlagen und Einrichtungen dürfen ihre Aufträge erst ausführen,
-nachdem sie sich über die Erteilung der Bewilligung vergewissert haben.
-2
-
-Das Bewilligungsverfahren ist mit andern Bewilligungsverfahren zu
-verbinden, wenn damit eine Vereinfachung erzielt werden kann.
-3
-
-Art. 18
-
-Bezugs- und Betriebsbewilligung
-
-Bewilligungspflichtige Bauten dürfen in der Regel erst bezogen und
-bewilligungspflichtige Anlagen erst in Betrieb genommen werden, wenn
-das Amt für Feuerschutz durch Verfügung festgestellt hat, dass die mit
-der Bewilligung verbundenen Pflichten erfüllt worden sind.
-3.
-
-Feuerschau
-
-Art. 19
-
-Grundsatz
-
-Die Einhaltung der Feuerschutzvorschriften wird periodisch und von
-Fall zu Fall durch Feuerschauen überprüft.
-1
-
-Die Feuerschauer kontrollieren insbesondere die Feuerungs- und
-Rauchabzugsanlagen, die Lagerung und Verwendung feuergefährlicher
-Stoffe sowie Gebäude und Betriebe, die eine erhöhte Brandgefahr aufweisen.
-2
-
-Vorbehalten bleiben besondere Kontrollen, die durch die Gesetzgebung vorgeschrieben werden.
-3
-
-Art. 20
-
-Zuständigkeit
-
-Der Gemeinderat ernennt auf die verfassungsmässige Amtsdauer einen Feuerschauer und einen Ersatzmann; der Landrat kann durch Verordnung die Durchführung der Feuerschau der kantonalen Sachversicherung10 übertragen.
-1
-
-Das kantonale Amt für Feuerschutz kann auf Verlangen oder von
-sich aus Feuerschauen durchführen.
-2
-
-Stand: 1. Januar 2016
-
-7
-
-613.1
-Art. 21
-
-Feuerschutzgesetz, FSG
-
-Durchführung
-1. Zeitpunkt
-
-Die periodische Feuerschau ist alle zwei bis fünf Jahre durchzuführen.
-Art. 22
-
-2. Mitwirkung des Besitzers
-
-Die Feuerschau ist wenn möglich im Beisein des Besitzers oder seines Vertreters vorzunehmen; dem Eigentümer ist auf Verlangen Gelegenheit zu geben, der Feuerschau beizuwohnen.
-1
-
-Der Besitzer oder sein Vertreter ist verpflichtet, Zutritt zu den
-Grundstücken, Gebäuden und Räumen zu gewähren und auf Verlangen
-Auskunft zu geben; auskunftspflichtig sind auch andere mit den Gebäuden oder Einrichtungen vertraute Personen.
-2
-
-Die Wahrnehmungen bei der Feuerschau dürfen nur für den Feuerschutz verwertet werden.
-3
-
-Art. 23
-
-Mängelbehebung
-
-Die Feuerschauer haben dem Eigentümer die Mängel unter Ansetzung einer Frist zur Behebung sofort mitzuteilen; mündliche Mitteilungen
-sind ohne Verzug schriftlich zu bestätigen, und eine Kopie ist der Feuerschutzkommission zuzustellen.
-1
-
-Besteht eine unmittelbare Gefahr, haben die Feuerschauer die nötigen Massnahmen anzuordnen oder sofort durchzuführen.
-2
-
-Die Feuerschauer haben die Mängelbehebung zu kontrollieren; nach
-ungenützt abgelaufener Frist hat der Gemeinderat die Mängel auf Kosten des Eigentümers beheben zu lassen.
-3
-
-4.
-
-Kaminfegerdienst
-
-Art. 24
-
-Grundsatz
-
-Feuerungs- und Rauchabzugsanlagen, Abgasleitungen, Rauchkammern und dergleichen werden auf Kosten des Besitzers vom amtlich
-bestellten Kaminfeger gereinigt.
-1
-
-Der Regierungsrat erlässt über die Tätigkeit und die Entschädigungen der Kaminfeger Vorschriften und einen Tarif3.
-2
-
-Spezialanlagen können mit Bewilligung des Amtes für Feuerschutz
-durch betriebseigenes Personal gereinigt werden.
-3
-
-8
-
-Feuerschutzgesetz, FSG
-
-Art. 25
-
-613.1
-
-Kaminfegerkreise
-
-Der Regierungsrat teilt das Kantonsgebiet nach Anhören der Gemeinden in Kaminfegerkreise ein.
-1
-
-Für jeden Kaminfegerkreis ist ein Kaminfeger und ein Stellvertreter
-zu bestimmen.
-2
-
-Art. 26
-
-Wahl des Kaminfegers
-
-Als Kaminfeger ist nur wählbar, wer das eidgenössische Diplom oder
-den Fachausweis gemäss dem Bundesgesetz über die Berufsbildung4
-oder einen gleichwertigen ausländischen Ausweis besitzt.
-1
-
-Sind mehrere politische Gemeinden zu einem Kaminfegerkreis zusammengefasst, haben sich die Gemeinderäte über die Wahl des Kaminfegers zu einigen; kommt keine Wahl zustande, wird der Kaminfeger
-von der zuständigen Direktion bezeichnet.
-2
-
-Art. 27
-
-Mängelbehebung
-
-Stellt der Kaminfeger beim Reinigen fest, dass Feuerschutzvorschriften nicht eingehalten sind, hat er die Mängel der Feuerschutzkommission zu melden; mündliche Meldungen sind ohne Verzug schriftlich zu
-bestätigen.
-1
-
-Der Eigentümer ist durch die Feuerschutzkommission unter Ansetzung einer Frist zur Behebung der Mängel aufzufordern.
-2
-
-Die Mängelbehebung ist zu kontrollieren; nach unbenützt abgelaufener Frist hat der Gemeinderat die Mängel auf Kosten des Eigentümers
-beheben zu lassen.
-3
-
-5.
-
-Blitzschutz
-
-Art. 28
-
-...16
-
-Art. 29
-
-Kontrolle
-
-Neue Blitzschutzanlagen sowie die Änderung oder Erweiterung bestehender Anlagen sind durch das Amt für Feuerschutz zu kontrollieren.
-1
-
-Die Blitzschutzanlagen unterliegen einer periodischen Kontrolle durch
-das Amt für Feuerschutz.
-2
-
-Stand: 1. Januar 2016
-
-9
-
-613.1
-
-Feuerschutzgesetz, FSG
-
-III.
-
-BRANDBEKÄMPFUNG
-
-1.
-
-Feuerwehr
-
-Art. 30
-
-Gemeindefeuerwehr
-1. allgemein19
-
-Die politischen Gemeinden haben den örtlichen Verhältnissen und
-Bedürfnissen entsprechende Feuerwehren zu organisieren, auszurüsten
-und zu unterhalten.
-1
-
-Jede Feuerwehr wird von einer Kommandantin oder einem Kommandanten geführt.
-2
-
-Art. 31
-
-2. Ausrüstung
-
-Die erforderlichen Ausrüstungen, Geräte, Fahrzeuge, Maschinen und
-Gebäulichkeiten sind der Gemeindefeuerwehr zur Verfügung zu stellen.
-Art. 32
-
-Betriebsfeuerwehr
-
-Grössere Betriebe können vom Regierungsrat verpflichtet werden,
-auf ihre Kosten Betriebsfeuerwehren aufzustellen, zu unterhalten und
-mit den erforderlichen Rettungs- und Löschgeräten auszurüsten.
-1
-
-Betriebsfeuerwehren werden als Teil der Gemeindefeuerwehr anerkannt.
-2
-
-Für jede anerkannte Betriebsfeuerwehr ist ein Reglement zu erlassen,
-das zu seiner Gültigkeit der Genehmigung des Gemeinderates bedarf.
-3
-
-Art. 33
-1
-
-Feuerwehrpflicht14
-1. Grundsatz
-
-Frauen und Männer sind in ihrer Wohnsitzgemeinde feuerwehrpflichtig.
-
-Sie erfüllen die Feuerwehrpflicht, indem sie:
-1. persönlich Feuerwehrdienst in einer Nidwaldner Gemeinde- oder
-Stützpunktfeuerwehr oder in einer anerkannten inner- oder ausserkantonalen Betriebsfeuerwehr leisten;
-2. eine Ersatzabgabe für den nicht geleisteten Dienst entrichten.
-2
-
-Die Feuerschutzkommission bestimmt, wer dienst- und wer abgabepflichtig ist. Sie berücksichtigt insbesondere die Eignung für den Dienst,
-die beruflichen Verhältnisse sowie persönliche Gründe.
-3
-
-10
-
-Feuerschutzgesetz, FSG
-
-Art. 34
-
-613.1
-
-2. Dauer14
-
-Die Feuerwehrpflicht beginnt am 1. Januar desjenigen Jahres, in dem
-das 20. Altersjahr vollendet wird. Sie endet entweder am 31. Dezember
-desjenigen Jahres, in dem das 48. Altersjahr vollendet wird oder nach
-25 erfüllten Dienstjahren.19
-1
-
-Die Feuerschutzkommission kann nicht feuerwehrpflichtige Personen
-im Dienst belassen oder in den Dienst aufnehmen.
-2
-
-Art. 35
-
-3. Besoldung19
-
-Der Regierungsrat legt die Entschädigungen für die Feuerwehrdienstleistenden in einer Verordnung fest.
-Art. 36
-
-4. Pflicht zur Bekleidung eines Grades
-
-Jeder Feuerwehrpflichtige kann zur Bekleidung eines Grades und zur
-Leistung des damit verbundenen Dienstes verpflichtet werden.
-Art. 37
-
-5. Befreiung14
-
-Von der Feuerwehrpflicht befreit sind:
-1. chronischkranke und behinderte Personen, die zum Dienst nicht
-befähigt sind;
-2. je Haushalt eine Person, welche in diesem allein oder hauptverantwortlich entweder mindestens ein Kind bis zum Ende des nach
-der Vollendung des 16. Altersjahres laufenden Kalenderjahres oder
-pflegebedürftige Angehörige betreut, soweit die Betreuung nicht in
-Ausübung einer beruflichen Pflicht erfolgt.
-1
-
-Die Befreiung von Personen, die pflegebedürftige Angehörige gemäss Abs. 1 Ziff. 2 betreuen, erfolgt auf deren Antrag hin.
-2
-
-Art. 38
-
-6. Ersatzabgabe14
-a) Grundsatz
-
-Feuerwehrpflichtige, die keinen Dienst leisten, entrichten unter Vorbehalt von Abs. 2 und 3 in ihrer Wohnsitzgemeinde jährlich eine Ersatzabgabe von Fr. 250.–.19
-1
-
-Personen, die keine Einkommenssteuer gemäss Art. 40 des Steuergesetzes5 zu entrichten haben, leisten jährlich eine Ersatzabgabe von
-Fr. 80.–.19
-2
-
-Stand: 1. Januar 2016
-
-11
-
-613.1
-
-Feuerschutzgesetz, FSG
-
-Die Ehegattin oder der Ehegatte beziehungsweise die Partnerin oder
-der Partner aus eingetragener Partnerschaft, welche beziehungsweise
-welcher mit der Dienst leistenden Person in rechtlich und tatsächlich
-ungetrennter Ehe beziehungsweise eingetragener Partnerschaft lebt, ist
-von der Leistung der Ersatzabgabe befreit.18
-3
-
-4
-
-Der Regierungsrat kann die Ersatzabgabe der Teuerung anpassen.
-
-Art. 39
-1
-
-b) Bezug14
-
-Der Bezug der Ersatzabgabe erfolgt durch das kantonale Steueramt.
-
-Die Ersatzabgabe kann im Rahmen der kantonalen Steuergesetzgebung5 an der Quelle bezogen werden.
-2
-
-Massgebend für den Bezug der Ersatzabgabe sind die Verhältnisse
-am Ende des Jahres.
-3
-
-Für den Bezug der Ersatzabgabe sind im Übrigen die Bestimmungen
-der kantonalen Steuergesetzgebung5 anwendbar.
-4
-
-Art. 40
-
-8. Verwendung der Ersatzabgabe
-
-Die Gemeinden haben den Ertrag der Ersatzabgabe ausschliesslich
-für Feuerwehrzwecke zu verwenden.
-1
-
-Soweit der Ertrag nicht für laufende Bedürfnisse benötigt wird, ist er
-zur Schuldentilgung oder zur Reservebildung zu verwenden.
-2
-
-Art. 41
-
-Aufgaben
-1. Hilfe bei Bränden und Elementarereignissen
-
-Die Feuerwehr hat bei Bränden, Explosionen, Hochwasser, Erdbeben und andern Elementarereignissen in der Gemeinde unverzüglich
-Hilfe zu leisten.
-1
-
-Die Feuerwehr ist verpflichtet, auch ausserhalb ihrer Gemeinde und
-in der Regel unentgeltlich Hilfe zu leisten.
-2
-
-Der Regierungsrat kann mit andern Kantonen Vereinbarungen über
-die Zusammenarbeit im öffentlichen Feuerschutz abschliessen, namentlich über die nachbarliche Hilfe der Feuerwehren.
-3
-
-Art. 42
-
-2. Feuerwachen
-
-Feuerwachen sind bei grösseren Veranstaltungen und unter aussergewöhnlichen Umständen aufzustellen.
-1
-
-12
-
-Feuerschutzgesetz, FSG
-
-613.1
-
-Die Feuerwachen haben dafür zu sorgen, dass Brandgefahren begegnet wird; sie treffen die ersten Massnahmen zur Vermeidung von
-Panik und zur Rettung von Personen.
-2
-
-Art. 43
-
-3. andere Dienstleistungen
-
-Der Gemeinderat kann den Einsatz der Feuerwehr auch bei andern
-Ereignissen anordnen, die eine rasche und grössere Hilfe erfordern.
-1
-
-Der Gemeinderat kann die Feuerwehr für bestimmte Vollzugsaufgaben der Umweltschutz- und Gewässerschutzgesetzgebung sowie zum
-Ordnungs- und Verkehrsdienst, insbesondere bei Festanlässen, Ausstellungen, Umzügen, Stossverkehr usw. heranziehen.9
-2
-
-Art. 44
-
-4. Koordination mit dem Zivilschutz19
-
-Die Feuerwehren der Gemeinden und der Zivilschutz haben im Hinblick
-auf eine wirkungsvolle Zusammenarbeit ihre Tätigkeiten in personeller,
-taktischer und ausrüstungsmässiger Hinsicht zu koordinieren.
-Art. 45
-
-Heranziehung Privater
-1. Alarmpflicht
-
-Wer annehmen muss, dass ohne sein Eingreifen grösserer Schaden
-entstehen könnte, hat Brände und schadenstiftende Elementarereignisse sowie Wahrnehmungen, die auf solche Ereignisse deuten, sofort zu
-melden und Betroffene und Bedrohte zu alarmieren.
-Art. 46
-
-2. Hilfeleistungspflicht
-
-Wer sich auf dem Schadenplatz oder in dessen unmittelbarer Nähe
-befindet, kann im Ernstfall von der Feuerwehr zur Mithilfe bei Rettungs-,
-Lösch- und Sicherungsarbeiten herangezogen werden.
-Art. 47
-
-3. Inanspruchnahme von Sachen
-
-Die Feuerwehr kann sowohl im Ernstfall als auch zu Übungszwecken
-Liegenschaften, Gebäude, Fahrzeuge und andere Sachen Dritter benützen.
-1
-
-Die Eigentümer der beanspruchten Sachen sind im Übungsfalle vorgängig und im Ernstfall so rasch als möglich vom Feuerwehrkommandanten oder dessen Stellvertretung zu orientieren.
-2
-
-3
-
-Auf schutzwürdige Interessen der Betroffenen ist Rücksicht zu nehmen.
-
-Stand: 1. Januar 2016
-
-13
-
-613.1
-Art. 48
-1
-
-Feuerschutzgesetz, FSG
-
-Finanzielle Bestimmungen9
-1. Kosten von Einsätzen
-
-Die Hilfeleistung der Feuerwehr ist unentgeltlich.
-
-Die Dienstleistungskosten der Feuerwehr in den Fällen von Art. 42
-Abs. 1 und Art. 43 Abs. 2 können dem Veranstalter belastet werden;
-überträgt der Gemeinderat bestimmte Vollzugsaufgaben der Umweltund Gewässerschutzgesetzgebung der Feuerwehr, hat die politische
-Gemeinde sämtliche damit verbundenen Kosten zu tragen.
-2
-
-An die Kosten des Vollzuges der Umwelt- und Gewässerschutzmassnahmen gemäss Art. 43 Abs. 2 leistet die Nidwaldner Gebäudeund Mobiliarversicherung keine Beiträge.
-3
-
-Art. 49
-
-2. Krankheit und Unfall
-
-Die politischen Gemeinden und die Betriebe haben auf ihre Kosten alle
-dienstleistenden Feuerwehrpflichtigen gegen die Folgen von Krankheit
-und Unfall zu versichern.
-Art. 50
-
-3. Haftung
-
-Die politischen Gemeinden haften für Schäden, die Feuerwehrpflichtige in Ausübung ihrer Dienstpflicht und hilfeleistende Zivilpersonen
-erleiden, sowie für Schäden, welche die Feuerwehr verursacht.
-1
-
-Die Haftung entfällt, wenn von anderer Seite Ersatz geleistet wird, oder
-wenn der Geschädigte den Schaden vorsätzlich verursacht hat; hat der
-Geschädigte den Schaden grobfahrlässig herbeigeführt, entfällt die Haftung in einem dem Grade des Verschuldens entsprechenden Ausmass.
-2
-
-Die politischen Gemeinden haben eine Versicherung abzuschliessen,
-die das Risiko aus der Haftung gemäss diesen Bestimmungen deckt;
-der Landrat kann durch Verordnung diese Versicherungspflicht der kantonalen Sachversicherung10 überbinden.
-3
-
-Art. 51
-
-4. Rückgriff
-
-Auf Personen, die den Einsatz der Feuerwehr durch eine vorsätzliche
-oder grobfahrlässige rechtswidrige Handlung oder Unterlassung nötig
-gemacht oder veranlasst haben, kann für alle Auslagen aus dem Einsatz Rückgriff genommen werden.
-
-14
-
-Feuerschutzgesetz, FSG
-
-2.
-
-613.1
-
-Rettungs- und Löscheinrichtungen
-
-Art. 52
-
-Grundsatz
-
-Die politischen Gemeinden haben dafür zu sorgen, dass jederzeit genügend Rettungs- und Löscheinrichtungen sowie Löschwasser und andere
-Löschmittel zur Verfügung stehen.
-Art. 53
-
-Löschwasser
-1. Sicherstellung
-
-Ist die politische Gemeinde nicht Trägerin der Gemeinde Löschwasserversorgung, hat sie sich an den Kosten der Sicherstellung von
-Löschwasser angemessen zu beteiligen.
-1
-
-Die politische Gemeinde kann unter Kostenbeteiligung den Träger
-der Löschwasserversorgung verpflichten, das nötige Löschwasser sicherzustellen und die erforderlichen Anlagen zu errichten oder zu erweitern.
-2
-
-Art. 54
-
-2. Beiträge Privater
-
-Die politischen Gemeinden können durch Reglement vorsehen, dass
-Private, in deren Interesse Anlagen für die Sicherstellung von Löschwasser errichtet oder erweitert werden, an die Kosten Beiträge zu leisten haben.
-1
-
-Wo die Löschwasserversorgung ausschliesslich im Interesse von touristischen Erschliessungen liegt, können die Gemeinden ohne Kostenbeteiligung die erforderlichen Verfügungen erlassen.
-2
-
-Art. 55
-
-Löschmittel Dritter
-
-Eigentümer von Löschwasser oder anderer Löschmittel sind verpflichtet, diese im Brandfall zur Verfügung zu stellen.
-1
-
-Die politische Gemeinde des Brandortes hat den entstandenen
-Schaden, soweit dieser nicht anderweitig ersetzt wird, zu vergüten.
-2
-
-IV.
-
-STRAF- UND RECHTSSCHUTZBESTIMMUNGEN14
-
-Art. 56
-
-Übertretungen
-
-Widerhandlungen gegen Vorschriften dieses Gesetzes und der sich
-darauf stützenden Erlasse werden mit Busse17 bestraft.
-1
-
-Stand: 1. Januar 2016
-
-15
-
-613.1
-2
-
-Feuerschutzgesetz, FSG
-
-In leichten Fällen kann eine Verwarnung ausgesprochen werden.
-
-Art. 57
-
-Dienstvergehen
-
-Dienstvergehen von Feuerwehrpflichtigen und von Organen des öffentlichen Feuerschutzes werden nach den gesetzlichen Vorschriften über
-das Disziplinarrecht für Beamte6 geahndet.
-Art. 57a
-
-Rechtsmittel14
-
-Gegen den Bezug der Ersatzabgabe durch das kantonale Steueramt
-kann binnen 20 Tagen nach erfolgter Rechnungsstellung Beschwerde
-beim Feuerwehrinspektorat erhoben werden.
-1
-
-Gegen diese Beschwerdeentscheide des Feuerwehrinspektorats
-kann binnen 20 Tagen nach erfolgter Zustellung Beschwerde beim Verwaltungsgericht erhoben werden.21
-2
-
-Im Übrigen richten sich die Rechtsmittel nach dem Verwaltungsrechtspflegegesetz22. 21
-3
-
-Streitigkeiten oder Schadenersatzansprüche von Motorfahrzeughalterinnen und -haltern oder Grundeigentümerinnen und -eigentümern gegenüber Gemeinden sowie das Rückgriffsrecht gemäss § 145 Abs. 3
-der Feuerschutzverordnung7 unterliegen der Beurteilung durch die Zivilgerichte.
-4
-
-V.
-
-ÜBERGANGS- UND SCHLUSSBESTIMMUNGEN
-
-Art. 58
+Art. 6
 
 Bestehende Bauten und Anlagen
 
-Die beim Inkrafttreten dieses Gesetzes bestehenden Bauten, Anlagen und Einrichtungen, die den neuen Vorschriften nicht genügen, sind
-zulässig, wenn sie den bisherigen Vorschriften entsprechen und keine
-besondere Gefahr bilden.
-1
+Bestehende Bauten und Anlagen sind unter Berücksichtigung der Verhältnismässigkeit an neue Brandschutzvorschriften anzupassen, wenn:
 
-Werden bestehende Bauten, Anlagen und Einrichtungen geändert
-oder einem andern Zweck zugeführt, sind sie den neuen Vorschriften
-anzupassen.
 2
 
-Hotels, Heime und Industriebetriebe können zur Anschaffung von
-Brandmeldeanlagen und örtlichen Löschposten verpflichtet werden.
+Brandschutz- und Feuerwehrgesetz, BFG
+
+1.
+2.
+
+613.1
+
+wesentliche bauliche oder betriebliche Änderungen, Erweiterungen
+oder Nutzungsänderungen vorgenommen werden; oder
+die Gefahr für Personen besonders gross ist.
+
+Art. 7
+
+Brandschutznachweis
+1. Grundsatz
+
+1 Die Errichtung sowie die bauliche oder nutzungsbezogene Änderung
+von Bauten und Anlagen benötigen einen Brandschutznachweis, soweit
+solche Vorhaben mit einer Brand- oder Explosionsgefahr verbunden sind.
+2 Der Regierungsrat regelt die Einzelheiten in einer Verordnung und
+kann Ausnahmen vom Erfordernis des Brandschutznachweises vorsehen.
+
+Art. 8
+
+2. Genehmigung
+
+1 Die NSV prüft den Brandschutznachweis auf Vollständigkeit, Nachvollziehbarkeit und Plausibilität.
+2 Weist ein Brandschutznachweis wesentliche Mängel auf, wird dieser
+zur Verbesserung oder Ergänzung zurückgewiesen.
+3 Enthält er keine oder nur unwesentliche Mängel, wird er von der NSV
+mit allfälligen Ergänzungen oder Auflagen genehmigt.
+
+Art. 9
+
+3. Übereinstimmungserklärung
+
+Die Eigentümerinnen und Eigentümer haben vor Bezug der Baute oder
+Inbetriebnahme der Anlage in einer Übereinstimmungserklärung die vollständige und mängelfreie Umsetzung der Massnahmen gemäss Brandschutznachweis zu bestätigen.
+Art. 10
+
+Information, Beratung
+
+1 Die NSV informiert die Öffentlichkeit über Gefahrenquellen und Brandschutzvorschriften.
+2 Sie berät die Gemeinden, die Eigentümerinnen und Eigentümer sowie
+die Nutzungsberechtigten von Bauten und Anlagen in Brandschutzfragen.
+
+Stand: 1. Juli 2018
+
 3
 
-16
+613.1
+B.
 
-Feuerschutzgesetz, FSG
+Brandschutz- und Feuerwehrgesetz, BFG
 
-Art. 59
+Wärmetechnische Anlagen1
+
+Art. 11
+
+Unterhaltspflicht
+
+1 Der Unterhalt wärmetechnischer Anlagen, die mit Brennstoffen betrieben werden, liegt in der Eigenverantwortung der Eigentümerinnen und
+Eigentümern der Anlagen.
+2 Die Unterhaltspflicht gilt als erfüllt, wenn in zweckmässigen Zeitabständen durch eine zugelassene Fachperson eine sicherheitstechnische
+Wartung vorgenommen wird und festgestellte Mängel behoben sind.
+3
+
+Die NSV kann die erforderlichen Richtlinien erlassen.
+
+Art. 12
+
+Dokumentations- und Meldepflicht
+
+1 Die Eigentümerinnen und Eigentümer der Anlagen müssen die sicherheitstechnische Wartung in geeigneter Weise dokumentieren und bei Bedarf belegen können. Sie werden dabei von der Fachperson unterstützt.
+2 Die Fachperson hat den Eigentümerinnen und Eigentümern die festgestellten Mängel schriftlich mitzuteilen.
+3 Bei erheblicher Gefahr oder wenn Mängel trotz wiederholter Mitteilung
+nicht behoben werden, hat die Fachperson der NSV Meldung zu erstatten.
+
+Art. 13
+
+Zulassung als Fachperson
+1. Voraussetzungen
+
+1 Für die selbständige Ausführung der sicherheitstechnischen Wartung
+wärmetechnischer Anlagen ist eine Zulassung der NSV erforderlich.
+2 Die Zulassung setzt das eidgenössische Fähigkeitszeugnis Kaminfegerin oder Kaminfeger oder den Nachweis einer gleichwertigen Ausbildung voraus.
+
+Die zugelassenen Fachpersonen sind verpflichtet:
+zur Übernahme der sicherheitstechnischen Wartung zu angemessenen Kosten im ganzen Kanton, auch in abgelegenen Gebieten;
+2. zur regelmässigen Aus- und Weiterbildung.
+3
+
+1.
+
+4 Die Arbeiten können auch durch Mitarbeitende unter Aufsicht der
+Fachperson durchgeführt werden.
+5
+
+4
+
+Die NSV führt eine öffentliche Liste der zugelassenen Fachpersonen.
+
+Brandschutz- und Feuerwehrgesetz, BFG
+
+Art. 14
 
 613.1
 
-Organisation des Feuerschutzes
+2. Entzug
 
-Die Organisation des Feuerschutzes ist binnen Jahresfrist nach dem
-Inkrafttreten dieses Gesetzes den neuen Vorschriften anzupassen.
-Art. 60
+Die Zulassung kann entzogen werden, wenn die Fachperson wiederholt
+oder in grober Weise gegen Wartungs- oder Brandschutzvorschriften oder gegen die mit der Zulassung verbundenen Pflichten verstösst.
+C.
+Art. 15
 
-Wählbarkeit als Kaminfeger
+Brandschutzkontrollen
+Kontrollen
 
-Wer schon vor dem Inkrafttreten dieses Gesetzes als Kaminfeger gewählt war, kann weiterhin als Kaminfeger gewählt werden, auch wenn er
-keinen Ausweis im Sinne von Art. 26 Abs. 1 besitzt.
-Art. 60a
+1 Die NSV kann unter Berücksichtigung eines angemessenen Aufwands
+die folgenden Kontrollen durchführen:
+1. Bau- und Abnahmekontrollen von sich aus oder auf Hinweis der
+Baubewilligungsbehörde;
+2. periodische Kontrollen wärmetechnischer und anderer sicherheitstechnisch relevanter Anlagen;
+3. periodische Kontrollen von Bauten, Anlagen und Betrieben, die ein
+erhöhtes Brandrisiko oder eine erhebliche Personengefährdung aufweisen.
+2 Sie kann von den Eigentümerinnen und Eigentümern oder den Nutzungsberechtigten die Erstellung fachtechnischer Gutachten auf deren
+Kosten verlangen.
 
-Stützpunktfeuerwehr13
-1. bestehende Vereinbarungen
+Art. 16
 
-Bis zum Inkrafttreten einer Vereinbarung gemäss Art. 10b Absatz 3
-gelten die Vereinbarungen zwischen dem Kanton Nidwalden und der
-Gemeinde Stans vom 5. April / 30. Mai 1994 über Bildung und Betrieb
-einer Stützpunktfeuerwehr sowie vom 12. Juni / 28. August / 25. September 1995 betreffend die Mitbenutzung des Feuerwehrgebäudes
-Stans für die Stützpunktfeuerwehr.
-1
+Mitwirkungspflicht
 
-Auf den 1. Januar 1999 tritt die kantonale Sachversicherung in die
-Rechte und Pflichten des Kantons gemäss diesen Vereinbarungen ein.
-2
+1 Die Kontrolle ist wenn möglich im Beisein der Eigentümerinnen und
+Eigentümer, der Nutzungsberechtigten oder ihrer Vertretung vorzunehmen.
+2 Die Eigentümerinnen und Eigentümer sowie die Nutzungsberechtigten
+sind verpflichtet, Zutritt zu den Grundstücken, Gebäuden und Räumen zu
+gewähren und auf Verlangen Auskunft zu geben; auskunftspflichtig sind
+auch andere mit den Gebäuden oder Einrichtungen vertraute Personen.
 
-Art. 60b
+Art. 17
 
-2. Abgeltung für die Investition13
+Mängelbehebung
 
-Nebst den Kosten gemäss Art. 10d Abs. 2 hat die kantonale Sachversicherung an den Kanton jährlich eine Abgeltung für die Investition
-des Kantons für die Stützpunktfeuerwehr von Fr. 100'000.- bis zu einem
-Gesamtbetrag von Fr. 2.2 Mio. zu leisten.
-1
+1 Festgestellte Mängel sind den Eigentümerinnen und Eigentümern unter Ansetzung einer angemessenen Frist zur Mängelbehebung unverzüglich schriftlich mitzuteilen.
+2 Besteht eine unmittelbare Gefahr, sind die erforderlichen Massnahmen sofort zu treffen.
 
-Eine allfällige Entschädigung der Gemeinde Stans im Sinne von
-Art. 8 der Vereinbarung vom 12. Juni / 28. August / 25. September 1995
-betreffend die Mitbenutzung des Feuerwehrgebäudes Stans für die
-Stützpunktfeuerwehr wird anteilsmässig zwischen dem Kanton und der
-kantonalen Sachversicherung aufgeteilt.
-2
+Stand: 1. Juli 2018
 
-Art. 60c
-
-Feuerwehrpflicht für Kadermitglieder14
-
-Feuerwehrpflichtige Personen, die beim Inkrafttreten der Änderung vom
-23. Oktober 2002 einem Kader angehören, können durch die Feuerschutzkommission während der ersten fünf Jahre nach dem Inkrafttreten dieser Änderung über die ordentliche Dauer der Feuerwehrpflicht
-hinaus der Dienstpflicht unterstellt werden.
-
-Stand: 1. Januar 2016
-
-17
+5
 
 613.1
-Art. 60d
 
-Feuerschutzgesetz, FSG
+Brandschutz- und Feuerwehrgesetz, BFG
 
-Übergangsbestimmung zur Änderung
-vom 28. März 201219
+3 Bei nicht fristgerecht behobenen Mängeln trifft die NSV auf Kosten der
+Eigentümerinnen und Eigentümer die erforderlichen Massnahmen.
 
-Feuerwehrpflichtige, die beim Inkrafttreten der Änderung vom 28. März
-2012 das 41. Altersjahr vollendet haben, sind von der Feuerwehrpflicht
-befreit.
-Art. 61
+D.
+
+Gebühren
+
+Art. 18
+
+Gebührenpflicht
+
+1 Für alle Amtshandlungen, Dienstleistungen, Verfügungen und Entscheide, welche die NSV im Rahmen des Brandschutzes wahrnimmt,
+werden amtliche Kosten erhoben, sofern nicht die Unentgeltlichkeit vorgesehen ist.
+2 Für Auskünfte, Informationen und dergleichen ohne besonderen Aufwand werden keine amtlichen Kosten erhoben.
+3 Die Gebührenfestsetzung, die Zahlungsmodalitäten und der Rechtsschutz richten sich nach dem Gebührengesetz4.
+
+Art. 19
+1
+
+Gebührentarif
+
+Die NSV legt die Gebühren in einem Tarif fest.
+
+2 Sie überprüft die Gebühren regelmässig und passt sie der Kostenentwicklung an.
+3
+
+Der Tarif ist vom Regierungsrat zu genehmigen.
+
+III.
+
+FEUERWEHR
+
+A.
+
+Organisation
+
+Art. 20
+
+Gemeindefeuerwehr
+1. Allgemeines
+
+1 Die politischen Gemeinden haben den örtlichen Verhältnissen und Bedürfnissen entsprechende Feuerwehren zu organisieren, auszurüsten
+und zu unterhalten.
+2 Sie tragen deren Kosten, soweit sie nicht durch Dritte finanziert werden.
+3 Die Gemeinden erlassen ein Feuerwehrreglement. Der Regierungsrat
+regelt in einer Verordnung den Mindestinhalt.
+
+6
+
+Brandschutz- und Feuerwehrgesetz, BFG
+
+Art. 21
+
+613.1
+
+2. Kernaufgabe
+
+1 Kernaufgabe der Gemeindefeuerwehr ist die Intervention bei Bränden,
+Explosionen, Naturereignissen, Einstürzen, Unfällen oder ABCEreignissen zum Schutz von Mensch, Tier, Umwelt und Sachwerten.
+2 Den Feuerwehren obliegt die Aufgabe des unverzüglichen befristeten
+Einsatzes in Kooperation mit Polizei und Sanität sowie im Rahmen der
+Katastrophenhilfe.
+
+Art. 22
+
+3. andere Dienstleistungen
+
+Die Gemeinde kann im Reglement den Einsatz der Feuerwehr bei weiteren Ereignissen vorsehen.
+Art. 23
+
+4. Zusammenarbeit von Gemeinden
+
+1 Vereinbarungen der Gemeinden über die gemeinsame Organisation
+der Feuerwehr, über den gemeinsamen Einsatz von Mannschaften und
+über den Pikettdienst bedürfen der Genehmigung durch den Regierungsrat.
+2 Der Regierungsrat ist befugt, zur Gewährleistung der Feuerwehrbereitschaft auf Antrag der NSV für mehrere Gemeinden die gemeinsame
+Organisation der Feuerwehr oder andere Massnahmen anzuordnen und
+die von den Gemeinden zu erfüllenden Bedingungen festzulegen.
+3 Das Feuerwehrinspektorat ordnet die gemeinsame Beschaffung von
+Feuerwehrmaterial, Geräten und Fahrzeugen an, sofern sich daraus wesentliche betriebliche, technische oder finanzielle Vorteile ergeben.
+4 Die Verpflichtung zur Zusammenarbeit ist gestützt auf die Grundsätze
+der Feuerwehr Koordination Schweiz5 zu beurteilen.
+
+Art. 24
+
+Betriebsfeuerwehr
+
+1 Grössere Betriebe sind berechtigt oder können von der NSV verpflichtet werden, auf ihre Kosten Betriebsfeuerwehren aufzustellen, zu unterhalten und mit den erforderlichen Rettungs- und Löschgeräten auszurüsten.
+2 Die NSV anerkennt die Betriebsfeuerwehr, indem sie deren Reglement
+genehmigt.
+3
+
+Anerkannte Betriebsfeuerwehren sind Teil der Gemeindefeuerwehr.
+
+Stand: 1. Juli 2018
+
+7
+
+613.1
+Art. 25
+
+Brandschutz- und Feuerwehrgesetz, BFG
+
+Nachbarhilfe
+
+1 Jede Gemeinde- und Betriebsfeuerwehr ist verpflichtet, bei Wehrdiensten auf Verlangen einer anderen Feuerwehr unverzüglich und in der
+Regel unentgeltlich Hilfe zu leisten.
+2 Der Regierungsrat und die Gemeinden können mit anderen ausserkantonalen Gemeinwesen Vereinbarungen über die nachbarliche Hilfe
+der Feuerwehren abschliessen.
+3 Vereinbarungen der Gemeinden bedürfen der Genehmigung des Regierungsrates.
+
+Art. 26
+
+Stützpunktfeuerwehr
+1. Begriff, Aufgaben
+
+1 Die Stützpunktfeuerwehr ist eine Unterstützungseinheit mit schweren
+Geräten und spezifischen Einsatzmitteln.
+2
+
+1.
+2.
+3.
+
+Ihre Aufgaben umfassen insbesondere:
+Hilfeleistungen bei Unfällen mit Verkehrsmitteln;
+technische Hilfeleistungen in Notfällen;
+Unterstützung der Gemeinde- und Betriebsfeuerwehren bei Ereignissen, die sie mit den eigenen Geräten und Einsatzmitteln nicht bewältigen können.
+
+3 Die NSV erlässt ein Reglement über die Organisation, die Aufgaben,
+den Mannschafts- und Fahrzeugbestand, die Ausrüstung und den Einsatz der Stützpunktfeuerwehr.
+
+Art. 27
+
+2. Bezeichnung
+
+1 Der Regierungsrat bezeichnet eine Gemeindefeuerwehr, welche die
+Aufgaben als Stützpunktfeuerwehr zu übernehmen hat.
+2 Die NSV schliesst mit der betreffenden Gemeinde eine Vereinbarung
+über die Führung der Stützpunktfeuerwehr ab.
+
+Art. 28
+
+3. Finanzierung
+
+1 Die Kosten der Stützpunktfeuerwehr werden nach Abzug der Bundesbeiträge, der Abgeltung aus Leistungsvereinbarungen mit Dritten sowie
+der den Verursacherinnen oder Verursachern in Rechnung gestellten
+Kosten durch die NSV getragen.
+2 Die Rechnung der Stützpunktfeuerwehr ist als Spezialfinanzierung zu
+führen.
+
+8
+
+Brandschutz- und Feuerwehrgesetz, BFG
+
+613.1
+
+3 Als Kosten gemäss Abs. 1 gelten die Betriebskosten, die Gebäudekosten, der Baurechtszins sowie die Anschaffung der Maschinen und Geräte.
+
+Nicht als Kosten für die Stützpunktfeuerwehr gelten:
+Aufwendungen, die sich aus dem Zuständigkeitsbereich der Stützpunktfeuerwehr als ordentliche Gemeindefeuerwehr ergeben;
+2. Kosten für die Nachbarhilfe auf Verlangen;
+3. Aufwendungen, die sich im Zusammenhang mit Ölwehr- und Bergungseinsätzen ergeben.
+4
+
+1.
+
+Art. 29
+1
+
+Feuerwehrinspektorat
+
+Das Feuerwehrinspektorat übt die Aufsicht über die Feuerwehren aus.
+
+2 Die NSV führt das Feuerwehrinspektorat als eigene Organisationseinheit und bezeichnet die Feuerwehrinspektorin oder den Feuerwehrinspektor.
+3 Der Regierungsrat regelt in einer Verordnung die Aufgaben des Feuerwehrinspektorats.
+
+B.
+
+Feuerwehrpflicht
+
+Art. 30
+
+Feuerwehrpflichtige Personen
+
+Frauen und Männer sind in ihrer Wohnsitzgemeinde feuerwehrpflichtig
+ab Beginn des Kalenderjahres, in dem sie 20 Jahre alt werden.
+1
+
+2 Die Feuerwehrpflicht endet entweder am Ende des Kalenderjahres, in
+dem sie 48 Jahre alt geworden sind oder nach 25 erfüllten Dienstjahren.
+
+Art. 31
+
+Befreiung von der Feuerwehrpflicht
+
+Von der Feuerwehrpflicht befreit sind:
+Personen, die aufgrund einer körperlichen oder geistigen Beeinträchtigung dienstuntauglich sind;
+2. je Haushalt eine Person, welche in diesem allein oder hauptverantwortlich entweder mindestens ein Kind bis zum Ende des nach der
+Vollendung des 16. Altersjahres laufenden Kalenderjahres oder pflegebedürftige Angehörige betreut, soweit die Betreuung nicht in Ausübung einer beruflichen Pflicht erfolgt;
+3. die Ehegattin oder der Ehegatte beziehungsweise die Partnerin oder
+der Partner aus eingetragener Partnerschaft, welche beziehungsweise welcher mit einer Dienst leistenden Person oder einer Person,
+1
+
+1.
+
+Stand: 1. Juli 2018
+
+9
+
+613.1
+
+Brandschutz- und Feuerwehrgesetz, BFG
+
+welche die Dienstpflicht erfüllt hat, in rechtlich und tatsächlich ungetrennter Ehe beziehungsweise eingetragener Partnerschaft lebt.
+2
+
+Die Befreiung von Personen gemäss Abs. 1 Ziff. 2 erfolgt auf Antrag.
+
+3 Die Wohnsitzgemeinde entscheidet über die Befreiung von der Feuerwehrpflicht.
+
+Art. 32
+
+Freiwilliger Feuerwehrdienst
+
+Die Gemeinde kann Angehörige der Feuerwehr, die das Ende der Dienstpflicht erreicht haben, im Dienst belassen oder nicht feuerwehrpflichtige
+Personen in den Dienst aufnehmen.
+Art. 33
+1
+
+1.
+2.
+
+Erfüllung der Feuerwehrpflicht
+
+Die Feuerwehrpflicht wird erfüllt durch:
+aktiven Feuerwehrdienst; und
+Entrichten einer Ersatzabgabe für den nicht geleisteten Dienst.
+
+2 Die Gemeinde bestimmt, wer dienst- und wer abgabepflichtig ist. Sie
+berücksichtigt insbesondere die Eignung für den Dienst, die beruflichen
+Verhältnisse sowie persönliche Gründe.
+
+Art. 34
+
+Aktiver Feuerwehrdienst
+1. massgebende Feuerwehr
+
+1 Der aktive Feuerwehrdienst wird grundsätzlich in der Gemeindefeuerwehr oder einer von der NSV anerkannten Betriebsfeuerwehr der Wohnsitzgemeinde geleistet.
+2 Er kann auf Gesuch hin in einer anderen Nidwaldner Gemeinde- oder
+Stützpunktfeuerwehr oder in einer anerkannten inner- oder ausserkantonalen Betriebsfeuerwehr erfüllt werden, sofern dies:
+1. unter den gegebenen Umständen, insbesondere der Arbeitssituation
+der feuerwehrpflichtigen Person, zweckmässig ist; und/oder
+2. der Mannschaftsbestand der Wohnsitzgemeinde es zulässt.
+3 Über das Gesuch entscheidet, unter Anhörung der Wohnsitzgemeinde, das Feuerwehrinspektorat. Eine Bewilligung ist zu befristen.
+
+Art. 35
+
+2. Dienstpflicht, Entschädigung
+
+Jeder Dienstleistende ist verpflichtet, den ihm aufgetragenen Dienst
+auszuführen, die überbundene Funktion zu übernehmen sowie die vorgeschriebenen Übungen und Kurse zu besuchen.
+1
+
+10
+
+Brandschutz- und Feuerwehrgesetz, BFG
+
+613.1
+
+2 Der Regierungsrat regelt in einer Verordnung die Entschädigung für
+die Leistung des Feuerwehrdienstes.
+
+Art. 36
+
+3. Unfallversicherung
+
+Die Gemeinden haben auf ihre Kosten alle dienstleistenden Personen
+gegen die Folgen von Unfall zu versichern, soweit diese nicht selber über
+einen ausreichenden Versicherungsschutz verfügen.
+Art. 37
+
+Ersatzabgabe
+1. Grundsatz
+
+Feuerwehrpflichtige, die keinen aktiven Feuerwehrdienst leisten, haben
+in ihrer Wohnsitzgemeinde eine jährliche Ersatzabgabe zu entrichten.
+Art. 38
+
+2. Bemessung
+
+1 Die Ersatzabgabe beträgt 4 Promille des steuerbaren Einkommens,
+mindestens aber Fr. 50.- und höchstens Fr. 400.-.
+2 Der Regierungsrat kann in einer Verordnung den Mindest- und Höchstbetrag der Teuerung anpassen.
+
+Art. 39
+
+3. Veranlagung, Bezug
+
+1 Die Veranlagung und der Bezug der Ersatzabgabe erfolgen durch die
+Veranlagungs- beziehungsweise Inkassoinstanz gemäss kantonaler
+Steuergesetzgebung6.
+2 Die Ersatzabgabe kann im Rahmen der kantonalen Steuergesetzgebung an der Quelle bezogen werden.
+3 Massgebend für die Veranlagung der Ersatzabgabe sind die Verhältnisse am Ende des Jahres.
+4 Für die Veranlagung und den Bezug der Ersatzabgabe sowie das Verfahren sind im Übrigen die Bestimmungen der kantonalen Steuergesetzgebung6 anwendbar.
+
+C.
+
+Pflichten der Privatpersonen
+
+Art. 40
+
+Alarmpflicht
+
+Brände und schadenstiftende Elementarereignisse sowie Wahrnehmungen, die auf solche Ereignisse deuten, sind sofort zu melden. Betroffene
+und Bedrohte sind zu alarmieren.
+Stand: 1. Juli 2018
+
+11
+
+613.1
+Art. 41
+
+Brandschutz- und Feuerwehrgesetz, BFG
+
+Hilfeleistungspflicht
+
+1 Wer sich auf dem Schadenplatz oder in dessen unmittelbarer Nähe
+befindet, kann im Ernstfall von der Feuerwehr zur Mithilfe bei Rettungs-,
+Lösch- und Sicherungsarbeiten herangezogen werden.
+2 Die Gemeinden sorgen auf ihre Kosten für einen angemessenen Unfallversicherungsschutz für nicht feuerwehrpflichtige Personen, die bei einem Ernstfalleinsatz Hilfe leisten.
+
+Art. 42
+
+Inanspruchnahme von Sachen
+
+1 Die Feuerwehr kann sowohl im Ernstfall als auch zu Übungszwecken
+Liegenschaften, Gebäude, Fahrzeuge und andere Sachen Dritter benützen.
+2 Sie ist befugt, in Ernstfällen, bei drohender Gefahr sowie bei Übungen
+das Betreten von Wegen und Strassen sowie öffentlichen und privaten
+Grundstücken zu verbieten und Verkehrsumleitungen vorzunehmen.
+3 Die Eigentümerinnen und Eigentümer der beanspruchten Sachen ist
+im Übungsfalle vorgängig und im Ernstfall so rasch als möglich zu orientieren.
+4 Die Halterinnen und Halter requirierter Fahrzeuge sind angemessen
+zu entschädigen.
+
+Art. 43
+1
+
+Ersatzpflicht für Einsatzkosten
+
+Die Hilfeleistungen der Feuerwehr sind grundsätzlich unentgeltlich.
+
+Die effektiven Einsatzkosten haben zu tragen:
+die Person, die den Einsatz der Feuerwehr vorsätzlich oder grobfahrlässig nötig gemacht oder veranlasst hat;
+2. die Verursacherin oder der Verursacher bei Einsätzen der ABCWehr sowie bei Unfällen mit Verkehrsmitteln;
+3. die Verursacherin oder der Verursacher von Rettungs-, Bergungsund Sucheinsätzen, soweit sie nicht im Rahmen einer Intervention
+bei Bränden, Explosionen, Naturereignissen oder Einstürzen erfolgen;
+4. die Bezügerin oder der Bezüger von Dienstleistungen gemäss
+Art. 22;
+5. die Betreiberin oder der Betreiber einer Alarmanlage für das Ausrücken bei Fehlalarm.
+2
+
+1.
+
+3
+
+12
+
+Mehrere Ersatzpflichtige haften für die Einsatzkosten solidarisch.
+
+Brandschutz- und Feuerwehrgesetz, BFG
+
+D.
+
+613.1
+
+Löschwasserversorgung
+
+Art. 44
+
+Sicherstellung
+
+1 Die politischen Gemeinden haben dafür zu sorgen, dass genügend
+Löschwasser und Löscheinrichtungen zur Verfügung stehen.
+2 Soweit die Gemeinde nicht selber Trägerin der öffentlichen Wasserversorgung ist, kann sie unter Kostenbeteiligung den Träger der Wasserversorgung verpflichten, das nötige Löschwasser sicherzustellen und die
+erforderlichen Einrichtungen zu erstellen oder zu erweitern und zu unterhalten.
+3 In schwach besiedelten Gebieten, in denen ein Anschluss an die zentrale Wasserversorgung und die Erstellung einer eigenen Hydrantenanlage einen übermässigen Aufwand verursachen würde, sorgen die Gemeinden im Rahmen der Verhältnismässigkeit für ortsfeste Löschwasserreserven oder andere zweckdienliche Wasserbezugsorte an stehenden
+oder fliessenden Gewässern.
+
+Art. 45
+
+Beiträge Privater
+
+1 Die politischen Gemeinden können durch Reglement vorsehen, dass
+Private, in deren Interesse Anlagen für die Sicherstellung von Löschwasser errichtet oder erweitert werden, an die Kosten Beiträge zu leisten haben.
+2 Soweit die Löschwasserversorgung ausschliesslich im Interesse von
+touristischen Erschliessungen liegt, können die Kosten den interessierten
+Eigentümerinnen und Eigentümern oder den Betreiberinnen und Betreibern von touristischen Anlagen vollumfänglich überbunden werden. Eine
+Rückerstattung im Falle einer späteren Nutzungsänderung ist ausgeschlossen.
+
+Art. 46
+
+Duldungs- und Mitwirkungspflicht
+
+1 Die Grundeigentümerinnen und Grundeigentümer haben die Erstellung, den Unterhalt und die Benützung der erforderlichen Wasserbezugsorte für die Feuerwehr wie Hydranten, Feuerweiher und ähnliche Einrichtungen, entschädigungslos zu dulden.
+2 Die Eigentümerinnen und Eigentümer von Löscheinrichtungen, Löschwasser und Speziallöschmitteln ist verpflichtet, diese der Feuerwehr für
+Einsatz- und Übungszwecke zur Verfügung zu stellen. Speziallöschmittel
+werden gleichwertig ersetzt oder entschädigt.
+
+Stand: 1. Juli 2018
+
+13
+
+613.1
+
+Brandschutz- und Feuerwehrgesetz, BFG
+
+3 Vorbehalten bleibt eine angemessene Vergütung für entstandenen
+Schaden.
+
+Art. 47
+
+Besondere Lösch- und Rettungseinrichtungen
+
+1 In grösseren gewerblichen und industriellen Betrieben sowie in allen
+feuer- oder explosionsgefährlichen Betrieben, ebenso in Bauten und
+Räumen, die der Aufnahme einer grösseren Zahl von Personen dienen,
+haben die Betriebsinhaber auf ihre Kosten die zur ersten Brandbekämpfung erforderlichen Löscheinrichtungen anzubringen und für zweckdienliche Rettungseinrichtungen zu sorgen.
+2 Die NSV kann jederzeit die Bereitstellung solcher Einrichtungen anordnen.
+3 Zur Handhabung der Einrichtungen ist das nötige Bedienungspersonal
+zu bestellen und auszubilden.
+
+E.
+
+Beitragsleistungen an die Brandbekämpfung
+
+Art. 48
+
+Beitragsberechtigte Massnahmen
+
+Die NSV leistet Beiträge an:
+die Neuerstellung und Erweiterung von Hydrantenanlagen;
+die Neuerstellung und Erweiterung von zweckgebundenen Feuerlöschwasserreserven;
+3. die Anschaffung von Löschgeräten, Feuerwehrmaterial, Ausrüstungsgegenständen und Rettungsgeräten der Gemeinde- und Betriebsfeuerwehren, soweit die Objekte der Betriebe bei der NSV versichert sind;
+4. die Kosten der Alarmeinrichtungen und die Abonnementsgebühren
+der Gemeinde- und Betriebsfeuerwehren, soweit die Objekte der Betriebe bei der NSV versichert sind;
+5. Neu- und Umbauten von zweckmässigen Feuerwehrlokalen, Löschund Materialdepots;
+6. die Anschaffung von Löschmitteln Privater.
+1
+
+1.
+2.
+
+2 Der Regierungsrat legt die Beitragsansätze sowie die Einzelheiten der
+Beitragsgewährung in der Verordnung fest; er kann die NSV ermächtigen, Ausführungsbestimmungen zu erlassen.
+
+14
+
+Brandschutz- und Feuerwehrgesetz, BFG
+
+IV.
+
+613.1
+
+DISZIPLINAR- UND STRAFBESTIMMUNGEN
+
+Art. 49
+
+Disziplinarvergehen
+
+Die Gemeinden können Disziplinarvergehen von Feuerwehrpflichtigen
+ahnden mit:
+1. einem mündlichen oder schriftlichen Verweis;
+2. einer Ordnungsbusse bis Fr. 1'000.-;
+3. dem Ausschluss aus der Feuerwehr.
+Art. 50
+
+Strafbestimmungen
+
+1 Mit Busse bis Fr. 10'000.- wird bestraft, wer den Sorgfaltspflichten
+(Art. 3), dem baulichen und betrieblichen Brandschutz (Art. 4), den
+Brandschutzvorschriften (Art. 5), der Unterhaltspflicht (Art. 11) oder der
+Alarmpflicht (Art. 40) dieses Gesetzes und der Ausführungsbestimmungen zuwiderhandelt und dadurch eine konkrete Gefährdung für Leib, Leben oder fremdes Eigentum schafft.
+2 In besonders schweren Fällen und bei wiederholten Vergehen kann
+auf Busse bis Fr. 50'000.- erkannt werden.
+3
+
+V.
+
+In leichten Fällen kann eine Verwarnung ausgesprochen werden.
+
+VOLLZUGS-, ÜBERGANGS- UND SCHLUSSBESTIMMUNGEN
+
+Art. 51
 
 Vollzug
 
-Der Landrat erlässt die zum Vollzug dieses Gesetzes erforderlichen
-Vorschriften.
-1
+Der Regierungsrat erlässt in einer Verordnung die zum Vollzug dieses
+Gesetzes erforderlichen Vorschriften.
+Art. 52
 
-Er erlässt insbesondere Vorschriften über:
-1. die Erstellung, die Änderung und den Unterhalt von Gebäuden und
-Anlagen;
-2. die Lagerung und die Verarbeitung von feuergefährlichen und explosiven Stoffen;
-3. die von Gebäudeeigentümern und Betriebsinhabern zu beschaffenden Feuerschutzeinrichtungen und Geräte;
-4. die Organisation des öffentlichen Feuerschutzes, wobei er auch die
-Schaffung von Stützpunktfeuerwehren für den regionalen Einsatz
-vorsehen kann;
-5. die Rechtsmittel;
-6.16 ...
+Anpassung der kommunalen Feuerwehrreglemente
+
+1 Die Gemeinden haben ihr Feuerwehrreglement bis am 1. Januar 2021
+an die Bestimmungen dieses Gesetzes anzupassen.
 2
 
-Der Landrat kann auf dem Verordnungsweg Richtlinien anerkannter
-Fachinstanzen ganz oder teilweise allgemeinverbindlich erklären.
+Bis zu diesem Zeitpunkt gilt die bestehende Organisation.
+
+Art. 53
+
+Änderung bisherigen Rechts
+1. Notstandsverordnung
+
+Die Verordnung vom 11. März 1998 zum Gesetz für den Fall von Katastrophen und kriegerischen Ereignissen (Notstandsverordnung) 8 wird wie
+folgt geändert: …
+
+Stand: 1. Juli 2018
+
+15
+
+613.1
+Art. 54
+
+Brandschutz- und Feuerwehrgesetz, BFG
+
+2. Baugesetz
+
+Das Gesetz vom 24. April 1988 über die Raumplanung und das öffentliche Baurecht (Baugesetz, BauG)9 wird wie folgt geändert: …
+Art. 55
+
+3. Kantonales Umweltschutzgesetz
+
+Das Einführungsgesetz vom 26. Januar 2005 zum Bundesgesetz über
+den Umweltschutz (Kantonales Umweltschutzgesetz, kUSG)10 wird wie
+folgt geändert: …
+Art. 56
+
+4. Katastropheneinsatzgesetz
+
+Das Gesetz vom 26. April 1987 über den Katastropheneinsatz (Katastropheneinsatzgesetz, KatEG) 11 wird wie folgt geändert: …
+Art. 57
+
+5. Kantonale Sprengstoffverordnung
+
+Die Einführungsverordnung vom 3. Juli 1982 zur Bundesgesetzgebung
+über explosionsgefährliche Stoffe (Kantonale Sprengstoffverordnung,
+kSprstV)12 wird wie folgt geändert: …
+Art. 58
+
+Aufhebung bisherigen Rechts
+
+Folgende Erlasse werden aufgehoben:
+1. Gesetz vom 29. April 1973 über den Feuerschutz (Feuerschutzgesetz, FSG)7;
+2. Vollziehungsverordnung vom 14. Oktober 1978 zum Gesetz über
+den Feuerschutz (Feuerschutzverordnung, FSV)13.
+Art. 59
+1
+
+Inkrafttreten
+
+Dieses Gesetz untersteht dem fakultativen Referendum.
+
+Es tritt unter dem Vorbehalt des Inkrafttretens des Gesetzes vom
+13. Dezember 2017 über die Nidwaldner Sachversicherung (Sachversicherungsgesetz, NSVG)14 in Kraft.
+2
+
 3
 
-Art. 62
+Der Regierungsrat legt den Zeitpunkt des Inkrafttretens fest.
 
-Vorschriften der politischen Gemeinden
-
-Die politischen Gemeinden haben im Rahmen des kantonalen Rechts
-Vorschriften über die Organisation und das Verfahren des öffentlichen
-Feuerschutzes in den Gemeinden, namentlich über die Organisation der
-Gemeindefeuerwehr, zu erlassen.
-Art. 63
-
-Vorübergehende Vorschriften
-
-Unter besonderen, die Feuergefahr erhöhenden Umständen, wie ausserordentliche Trockenheit, Wasserknappheit, Grossanlässe usw. können
-der Gemeinderat oder die zuständige Direktion vorübergehende besondere Feuerschutzvorschriften erlassen.
+____________________
 1
 
-Die Vorschriften des Gemeinderates sind der zuständigen Direktion
-mitzuteilen; diese kann abweichende Anordnungen treffen.
+A 2017, 2188, A 2018, 584; in Kraft seit 1. Juli 2018 (Inkrafttreten der Art. 11-14 am
+1. Januar 2019)
 2
+www.vkf.ch
+3
+NG 861.1
+4
+NG 265.5
 
-18
+16
 
-Feuerschutzgesetz, FSG
-
-Art. 64
+Brandschutz- und Feuerwehrgesetz, BFG
 
 613.1
 
-Rechtskraft
-
-Dieses Gesetz tritt mit der zugehörigen Vollziehungsverordnung in
-Kraft7.
-1
-
-2
-
-Alle mit ihm in Widerspruch stehenden Bestimmungen sind aufgehoben.
-
-_____________________
-1
-
-A 1973, 697
-SR 822.11
-3
-NG 613.111
-4
-SR 412.10
 5
-NG 521
-6
-NG 165.11 (heute aufgehoben)
-7
-NG 613.11; in Kraft seit 21. Dezember 1978, A 1979, 30
-8
-Fassung gemäss Landsgemeindebeschluss vom 24. April 1977, A 1977, 644
-9
-Fassung gemäss Landsgemeindebeschluss vom 27. April 1986, A 1986, 743; in Kraft
-seit 28. August 1986
-10
-Fassung gemäss Landsgemeindebeschluss vom 27. April 1986, 701, in Kraft seit 1.
-Januar 1987
-11
-Der Begriff «zuständiges Departement» ist durch den Begriff «zuständige Direktion»
-ersetzt; Fassung gemäss Landsgemeindebeschluss vom 24. April 1994, A 1994, 682
-12
-Fassung gemäss Landratsbeschluss vom 19. November 1997, A 1997, 1954, A 1998,
-150; in Kraft seit 1. Januar 1998
-13
-Fassung Gemäss Landratsbeschluss vom 19. April 2000, A 2000, 677, 1250; in Kraft
-seit 1. Januar 1999
-14
-Fassung Gemäss Landratsbeschluss vom 23. Oktober 2002, A 2002, 1679, A 2003, 22;
-in Kraft seit 1. Januar 2003
-15
-Fassung gemäss Landratsbeschluss vom 26. Januar 2005, A 2005, 153, 1258; in Kraft
-seit 1. September 2005
-16
-Fassung gemäss Landratsbeschluss vom 23. November 2005, A 2005, 1821, A 2006,
-249; in Kraft seit 1. März 2006
-17
-Fassung gemäss Landratsbeschluss vom 25. Oktober 2006, A 2006, 1705, A 2007, 5; in
-Kraft seit 1. Januar 2007
-18
-Fassung gemäss Landratsbeschluss vom 23. Januar 2008, A 2008, 179, 694; in Kraft
-seit 1. Mai 2008
-19
-Fassung gemäss Landratsbeschluss vom 28. März 2012, A 2012, 529, 996; in Kraft seit
-1. Januar 2013
-20
+
 www.feukos.ch
-21
-Fassung gemäss Landratsbeschluss vom 27. Mai 2015, A 2015, 881, 1338; in Kraft seit
-1. Januar 2016
-22
-NG 265.1
-2
+NG 521.1
+A 1973, 697
+8
+NG 152.51
+9
+NG 611.01
+10
+NG 721.1
+11
+NG 911.0
+12
+NG 931.2
+13
+A 1978, 1515; 1979, 30
+14
+NG 867.1; A 2017, 2207; A 2018, 584; in Kraft seit 1. Juli 2018
+6
+7
 
-Stand: 1. Januar 2016
+Stand: 1. Juli 2018
 
-19
+17
