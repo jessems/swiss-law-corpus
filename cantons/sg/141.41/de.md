@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "141.41"
 title: "Ermächtigungsverordnung"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/79380/de"
+version: "2018-07-01"
+source: "https://www.lexfind.ch/tolv/79383/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15975"
 format: "pdf"
 ---
@@ -14,12 +14,12 @@ Gesetzessammlung des Kantons St.Gallen
 141.41
 
 Ermächtigungsverordnung
-vom 4. Januar 2011 (Stand 1. Januar 2018)
+vom 4. Januar 2011 (Stand 1. Juli 2018)
 
 Die Regierung des Kantons St.Gallen
 erlässt
 gestützt auf Art. 27 des Staatsverwaltungsgesetzes vom 16. Juni 19941
-als Verordnung:2
+als Verordnung: 2
 Art. 1
 
 Handeln im Namen der Staatskanzlei, des Departementes oder einer
@@ -45,10 +45,12 @@ b) Verwaltungsrechtspflege
 
 Die Leiterin oder der Leiter des Rechtsdienstes des Departementes oder des mit
 der Angelegenheit betrauten Amtes:*
-a)* handelt, unter Vorbehalt von Art. 43 bis Abs. 2 Bst. d des Gesetzes über die Verwaltungsrechtspflege vom 16. Mai 19653, für das Departement:
-1. wenn dieses die Regierung in Verwaltungsverfahren und in Verfahren der
-Verwaltungsrechtspflege vertritt;
-2. wenn Verfügungen oder Entscheide des Departementes angefochten werden;
+a)* handelt, unter Vorbehalt von Art. 43 bis Abs. 2 Bst. d des Gesetzes über die
+Verwaltungsrechtspflege vom 16. Mai 19653, für das Departement:
+1. wenn dieses die Regierung in Verwaltungsverfahren und in Verfahren
+der Verwaltungsrechtspflege vertritt;
+2. wenn Verfügungen oder Entscheide des Departementes angefochten
+werden;
 1
 
 1
@@ -62,10 +64,12 @@ sGS 951.1.
 nGS 46–2
 
 141.41
-b) schreibt Verfahren nach Art. 57 und Art. 96 Abs. 2 des Gesetzes über die Verwaltungsrechtspflege vom 16. Mai 19654 ab, wenn Kosten zu erheben oder zu
-verlegen sind;
-c) erlässt für das Departement aufsichtsrechtliche Genehmigungen und Bewilligungen nach dem Gemeindegesetz vom 21. April 20095, soweit nach dem Anhang zu diesem Erlass nicht andere Mitarbeiterinnen oder Mitarbeiter dazu
-ermächtigt sind;
+b) schreibt Verfahren nach Art. 57 und Art. 96 Abs. 2 des Gesetzes über die
+Verwaltungsrechtspflege vom 16. Mai 19654 ab, wenn Kosten zu erheben
+oder zu verlegen sind;
+c) erlässt für das Departement aufsichtsrechtliche Genehmigungen und Bewilligungen nach dem Gemeindegesetz vom 21. April 20095, soweit nach dem
+Anhang zu diesem Erlass nicht andere Mitarbeiterinnen oder Mitarbeiter
+dazu ermächtigt sind;
 d) ermächtigt zur Aussage und Aktenedition nach Art. 166 Abs. 1 Bst. c der
 Schweizerischen Zivilprozessordnung vom 19. Dezember 20086 sowie
 Art. 170 Abs. 2 und 3 und Art. 194 Abs. 2 der Schweizerischen Strafprozessordnung vom 5. Oktober 2007.7
@@ -73,8 +77,8 @@ Art. 3
 
 2. Sachbearbeiterin oder Sachbearbeiter
 
-Die Sachbearbeiterin oder der Sachbearbeiter trifft verfahrensleitende Anordnungen nach dem Gesetz über die Verwaltungsrechtspflege vom 16. Mai 1965 (VRP)8,
-insbesondere:
+Die Sachbearbeiterin oder der Sachbearbeiter trifft verfahrensleitende Anordnungen nach dem Gesetz über die Verwaltungsrechtspflege vom 16. Mai 1965
+(VRP) 8, insbesondere:
 a) Ermittlung des Sachverhalts und Erhebung der Beweise nach Art. 12 VRP;
 b) Fristansetzung nach Art. 17 Abs. 1, Art. 48 Abs. 2 und Art. 50 Abs. 2 VRP;
 c) Einladung zur Vernehmlassung nach Art. 15 Abs. 1 und Art. 53 Abs. 1 VRP;
@@ -92,8 +96,7 @@ Das Generalsekretariat bescheinigt, ob beim Departement Verfügungen oder
 Entscheide der Vorinstanz angefochten wurden.
 1
 
-Die Staatskanzlei bescheinigt, ob bei der Regierung Verfügungen oder Entscheide
-der Vorinstanz angefochten wurden.
+Die Staatskanzlei bescheinigt, ob bei der Regierung Verfügungen oder Entscheide der Vorinstanz angefochten wurden.
 2
 
 4
@@ -120,8 +123,7 @@ Soweit nach dem Anhang zu diesem Erlass nicht andere Mitarbeiterinnen oder
 Mitarbeiter dazu ermächtigt sind, erlässt die Amtsleiterin oder der Amtsleiter für
 das Departement Verfügungen nach der Verordnung über das öffentliche Beschaffungswesen vom 21. April 19989 über:
 a) Verzeichnisse über geeignete Anbieter;
-b)* die Ausschreibung sowie die Auswahl und den Ausschluss von Anbieterinnen
-und Anbietern;
+b)* die Ausschreibung sowie die Auswahl und den Ausschluss von Anbieterinnen und Anbietern;
 c) den Abbruch des Verfahrens.
 1
 
@@ -148,8 +150,7 @@ Art. 6a*
 4. Verjährungsverzicht
 
 Die Generalsekretärin oder der Generalsekretär des Departementes oder die
-Staatssekretärin oder der Staatssekretär gibt die Erklärung des Verzichts auf Erhebung der Verjährungseinrede nach Art. 4 Abs. 2 des Verantwortlichkeitsgesetzes
-vom 7. Dezember 195911 ab.
+Staatssekretärin oder der Staatssekretär gibt die Erklärung des Verzichts auf Erhebung der Verjährungseinrede nach Art. 4 Abs. 2 des Verantwortlichkeitsgesetzes vom 7. Dezember 195911 ab.
 1
 
 Art. 7
@@ -205,6 +206,7 @@ Anhang 3
 Anhang 3
 Anhang 3
 Anhang 3
+Anhang 3
 Anhang 4
 Anhang 4
 Anhang 5
@@ -218,6 +220,7 @@ Anhang 7
 Anhang 7
 Anhang 7
 Anhang 7
+Anhang 8
 Anhang 8
 
 4
@@ -233,6 +236,8 @@ eingefügt
 Artikeltitel geändert
 geändert
 eingefügt
+Inhalt geändert
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -309,6 +314,7 @@ Vollzugsbeginn
 2017-046
 2018-001
 2018-017
+2018-052
 2015-020
 2018-001
 2015-019
@@ -323,6 +329,7 @@ Vollzugsbeginn
 2017-008
 2018-001
 2017-017
+2018-001
 
 05.12.2017
 05.12.2017
@@ -339,6 +346,7 @@ Vollzugsbeginn
 27.06.2017
 05.12.2017
 05.12.2017
+19.06.2018
 03.02.2015
 05.12.2017
 27.01.2015
@@ -353,6 +361,7 @@ Vollzugsbeginn
 22.11.2016
 05.12.2017
 13.12.2016
+05.12.2017
 
 01.01.2018
 01.01.2018
@@ -369,6 +378,7 @@ Vollzugsbeginn
 01.10.2017
 01.01.2018
 01.01.2018
+01.07.2018
 01.01.2015
 01.01.2018
 01.01.2015
@@ -383,18 +393,9 @@ Vollzugsbeginn
 01.01.2017
 01.01.2018
 01.06.2017
-
-141.41
-Bestimmung
-Anhang 8
-
-Änderungstyp nGS-Fundstelle
-Inhalt geändert 2018-001
-
-Erlassdatum Vollzugsbeginn
-05.12.2017
 01.01.2018
 
+141.41
 * Änderungstabelle - Nach Erlassdatum
 Erlassdatum
 04.01.2011
@@ -496,6 +497,10 @@ Art. 6
 05.12.2017
 05.12.2017
 05.12.2017
+05.12.2017
+05.12.2017
+05.12.2017
+19.06.2018
 
 01.01.2018
 01.01.2018
@@ -504,6 +509,10 @@ Art. 6
 01.01.2018
 01.01.2018
 01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.07.2018
 
 Art. 6, Abs. 1
 Art. 6a
@@ -512,6 +521,10 @@ Anhang 3
 Anhang 3
 Anhang 4
 Anhang 5
+Anhang 6
+Anhang 7
+Anhang 8
+Anhang 3
 
 Änderungstyp
 Grunderlass
@@ -549,14 +562,18 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
 
 nGS-Fundstelle
 46–2
 2013-001
 2013-016
 2014-020
-2015-042
 2015-041
+2015-042
 2015-019
 2015-020
 2016-001
@@ -586,36 +603,12 @@ nGS-Fundstelle
 2018-001
 2018-001
 2018-001
+2018-001
+2018-001
+2018-001
+2018-052
 
 5
-
-141.41
-Erlassdatum
-05.12.2017
-05.12.2017
-05.12.2017
-
-6
-
-Vollzugsbeginn
-01.01.2018
-01.01.2018
-01.01.2018
-
-Bestimmung
-Anhang 6
-Anhang 7
-Anhang 8
-
-Änderungstyp
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-
-nGS-Fundstelle
-2018-001
-2018-001
-2018-001
 
 141.41
 Anhang
@@ -3436,47 +3429,30 @@ Soziales
 22 sGS 914.1.
 
 141.41
-Angelegenheit
-
-Ermächtigte
-Mitarbeiterinnen
-und Mitarbeiter
 
 Nr.
 
 Zuständige
 Dienststelle
 
+Angelegenheit
 Umschreibung
 
 Grundlage
 
+Ermächtigte
+Mitarbeiterinnen
+und Mitarbeiter
+
 DI.B.0523
 
-Amt für Kultur
+…
 
-Abschluss von
-Vereinbarungen
-betreffend Inventare
-der schützenswerten
-Kulturgüter von
-kantonaler und
-nationaler
-Bedeutung
+…
 
-Art. 4 der
-Verordnung über
-Kantonsbeiträge
-an Erhaltung und
-Pflege schützenswerter Kulturgüter
+…
 
-Leiterin oder Leiter
-der Abteilung
-Denkmalpflege für
-Baudenkmäler
-und Leiterin oder
-Leiter der Abteilung
-Kantonsarchäologie für archäologische Denkmäler
+…
 
 DI.B.05.0124
 
@@ -3534,8 +3510,8 @@ Art. 10 Bst. d
 der Verordnung
 zum Planungsund Baugesetz
 
-23	Eingefügt durch V über Kantonsbeiträge an Erhaltung und Pflege schützenswerter Kulturgüter
-vom 15. Dezember 2015, nGS 2016-025.
+23	Aufgehoben durch Abschnitt II der V über Kantonsbeiträge an unbewegliche Kulturgüter
+vom 19. Juni 2018, nGS 2018-052.
 24	Eingefügt durch VIII. Nachtrag vom 27. Juni 2017, nGS 2017-046.
 
 141.41
