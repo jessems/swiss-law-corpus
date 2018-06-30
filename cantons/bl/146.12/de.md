@@ -3,24 +3,25 @@ jurisdiction: "BL"
 number: "146.12"
 title: "Dienstordnung des Generalsekretariates der Bildungs-, Kultur und Sportdirektion BL"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/12405/de"
+version: "2018-07-01"
+source: "https://www.lexfind.ch/tolv/12411/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3102"
 format: "pdf"
 ---
 
-1
-
 146.12
+
+1
 
 Dienstordnung
 des Generalsekretariates der Bildungs-, Kultur und
 Sportdirektion BL
-Vom 15. Januar 2013 (Stand 1. Januar 2013)
+Vom 15. Januar 2013 (Stand 1. Juli 2018)
 
-Der Regierungsrat des Kantons Basel-Landschaft, gestützt auf § 8 des Gesetzes vom 6. Juni 19831) über die Organisation des Regierungsrates und der
-kantonalen Verwaltung (Verwaltungsorganisationsgesetz) und § 6 des Dekrets
-vom 6. Juni 19832) zum Verwaltungsorganisationsgesetz, beschliesst:
+Der Regierungsrat des Kantons Basel-Landschaft,
+gestützt auf § 8 des Gesetzes vom 6. Juni 19831) über die Organisation des
+Regierungsrates und der kantonalen Verwaltung (Verwaltungsorganisationsgesetz) und § 6 des Dekrets vom 6. Juni 19832) zum Verwaltungsorganisationsgesetz,
+beschliesst:
 § 1
 Aufgaben
 1
@@ -50,12 +51,6 @@ c.
 Informatik
 d.
 Personal
-e.
-Recht
-f.
-Bildung
-g.
-Hochschulen
 1) GS 28.436, SGS 140
 2) GS 28.448, SGS 140.1
 
@@ -63,13 +58,18 @@ Hochschulen
 
 GS 38.0006
 
+2
+
 146.12
 
+e.
+Recht
+f.
+Bildung
+g.
+Hochschulen
 2
-2
-
 Es verfügt über Assistenzen und Dienste.
-
 § 3
 Führung Generalsekretariat
 1
@@ -77,11 +77,10 @@ Die Generalsekretärin oder der Generalsekretär führt das Generalsekretariat
 und ist für die operative Umsetzung der Planungsziele des Generalsekretariats
 sowie die Koordinations- und Qualitätssicherungsaufgaben der Direktion gesamtverantwortlich.
 2
-Zur Koordination der Aufgaben des Generalsekretariats und zum Informationsaustausch finden unter der Leitung der Generalsekretärin oder des Generalsekretärs in der Regel wöchentlich Konferenzen und bei Bedarf Klausuren
+Zur Koordination der Aufgaben des Generalsekretariats und zum Informationsaustausch finden unter der Leitung der Generalsekretärin oder des Gene ralsekretärs in der Regel wöchentlich Konferenzen und bei Bedarf Klausuren
 der Stäbe statt.
 3
-Die Konferenzen dienen insbesondere der Aufgabenkoordination im Generalsekretariat, dem Austausch geschäftsrelevanter Informationen, der Meinungsbildung in für die Führung der Dienststelle relevanten Fragestellungen, dem Erkennen von Handlungsbedarf und Entwickeln von Lösungsansätzen im Bereich
-der ganzen Direktion.
+Die Konferenzen dienen insbesondere der Aufgabenkoordination im Generalsekretariat, dem Austausch geschäftsrelevanter Informationen, der Meinungsbildung in für die Führung der Dienststelle relevanten Fragestellungen, dem Erkennen von Handlungsbedarf und Entwickeln von Lösungsansätzen im Be reich der ganzen Direktion.
 4
 Bei Abwesenheiten von Leiterinnen oder Leitern Stäbe nehmen in der Regel
 deren Stellvertreterinnen oder Stellvertreter an den Konferenzen teil.
@@ -113,7 +112,6 @@ operative Einzelfallentscheide, die nicht andernorts geregelt sind.
 Die Generalsekretärin oder der Generalsekretär regelt die Aufgabendelegation auf der Grundlage der Fachlichkeiten der Stelleninhabenden mit ihrer bzw.
 seiner Stellvertretung und unterbreitet diese der Direktionsvorsteherin oder
 dem Direktionsvorsteher zur Genehmigung.
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 38.0006
@@ -126,17 +124,14 @@ GS 38.0006
 Fachführung
 1
 Die Stäbe vertreten ihren Fachbereich in Projekten und Arbeitsgruppen. In
-Aufgaben, die in hohem Masse in ihren fachlichen Zuständigkeitsbereich fallen,
-kann ihnen durch die Generalsekretärin oder den Generalsekretär die Leitung
-von Projekten und Arbeitsgruppen übertragen werden.
+Aufgaben, die in hohem Masse in ihren fachlichen Zuständigkeitsbereich fallen, kann ihnen durch die Generalsekretärin oder den Generalsekretär die Leitung von Projekten und Arbeitsgruppen übertragen werden.
 2
 Die Leiterinnen und Leiter Stäbe sind unterschriftberechtigt, sofern ihnen diese Kompetenz durch einen Rechtserlass zugewiesen ist oder der operativen
 Umsetzung eines Beschlusses des Regierungsrates oder eines Entscheids der
 Direktionsvorsteherin oder des Direktionsvorstehers in ihrem Fachbereich
 dient.
 3
-In den Bereichen Controlling und Ressourcenplanung, Zentrales Rechnungswesen, Informatik, Personal, Recht, Kommunikation sowie in Bildungsprojekten
-liegt die Fachführungskompetenz für die ganze Direktion beim Generalsekretariat.
+In den Bereichen Controlling und Ressourcenplanung, Zentrales Rechnungswesen, Informatik, Personal, Recht, Kommunikation sowie in Bildungsprojekten liegt die Fachführungskompetenz für die ganze Direktion beim Generalsekretariat.
 4
 Die für die in Absatz 3 aufgeführten Bereiche zuständigen Stäbe sind berechtigt, den Dienststellen Fachweisungen zu erteilen und die Fachaufsicht auszuüben.
 § 6
@@ -191,7 +186,8 @@ Informatik
 1
 Der Stab Informatik hat insbesondere folgende Aufgaben:
 a.
-die bedarfsgestützte Koordination und Betreuung der Informatik in der Zuständigkeit der Direktion und der kantonalen Schulen,
+die bedarfsgestützte Koordination und Betreuung der Informatik in der
+Zuständigkeit der Direktion und der kantonalen Schulen,
 b.
 die Entwicklung von IT-strategischen Vorgaben und deren Umsetzung in
 Zusammenarbeit mit den zuständigen Dienststellen,
@@ -212,8 +208,7 @@ die Beratung der Direktionsvorsteherin oder des Direktionsvorstehers in
 Fragen der direktionsinternen Personalpolitik;
 b.
 die Beratung und Unterstützung der Dienststellen, Schulleitungen und
-Schulräte in Fragen der Personalrekrutierung, -führung, -entwicklung,
--erhaltung und der Beendigung von Arbeitsverhältnissen sowie bei organisatorischen Entwicklungen und strategischen Fragestellungen;
+Schulräte in Fragen der Personalrekrutierung, -führung, -entwicklung, erhaltung und der Beendigung von Arbeitsverhältnissen sowie bei organisatorischen Entwicklungen und strategischen Fragestellungen;
 c.
 Gewährleistung einer einheitlichen Praxis in der Direktion im Umgang mit
 Lohneinreihungen, Funktionsänderungen, Leistungsprämien, Zulagen
@@ -250,8 +245,8 @@ die rechtliche Beratung der Direktionsvorsteherin oder des Direktionsvorstehers,
 die rechtliche Prüfung von Leistungsvereinbarungen und Verträgen;
 die Umsetzung des Öffentlichkeitsprinzips und rechtliche Beurteilung von
 Datenschutzfragen;
-die aktive Pflege der Gesetzesbestimmungen in den Bereichen Kultur und
-Schulen.
+die aktive Pflege der Gesetzesbestimmungen in den Bereichen Kultur
+und Schulen.
 
 c.
 d.
@@ -276,7 +271,8 @@ d.
 die Koordination der kantonalen Umsetzung des schweizerischen Bildungsmonitorings und mit den kantonalen und schweizerischen Stellen
 die Bereitstellung von Daten der Bildungsstatistik und -prognostik,
 e.
-die Erarbeitung des Bildungsberichts über die Qualität des kantonalen Bildungswesens im Rahmen des vierkantonalen Bildungsberichts in Zusammenarbeit mit den Dienststellen,
+die Erarbeitung des Bildungsberichts über die Qualität des kantonalen
+Bildungswesens im Rahmen des vierkantonalen Bildungsberichts in Zusammenarbeit mit den Dienststellen,
 f.
 die Mitwirkung in der interkantonalen und eidgenössischen Schulkoordination sowie die Koordination und Begleitung von trinationalen Projekten
 im Bildungsbereich,
@@ -284,9 +280,12 @@ g.
 die Führung des Sekretariats Bildungsrat.
 2
 Im Bereich Projekte der Bildungsentwicklung entscheidet der Stab Bildung im
-Rahmen der bewilligten Kredite über Vereinbarungen und Aufträge bis zu einem Auftragswert von 50'000 Franken sofern deren Tragweite nicht von übergeordnetem Interesse ist oder die Kompetenz zum Vertragsschluss nicht durch
+Rahmen der bewilligten Kredite über Vereinbarungen und Aufträge bis zu einem Auftragswert von CHF 50'000, sofern deren Tragweite nicht von übergeordnetem Interesse ist oder die Kompetenz zum Vertragsschluss nicht durch
 einen Rechtserlass oder den Entscheid einer übergeordneten Behörde an eine
 andere Instanz delegiert ist.
+§ 12 *
+
+…
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -296,20 +295,6 @@ GS 38.0006
 
 146.12
 
-§ 12
-Hochschulen
-1
-Der Stab Hochschulen hat insbesondere folgende Aufgaben:
-a.
-die Beratung der Direktionsvorsteherin oder des Direktionsvorstehers in
-strategischen Fragen der Hochschulentwicklung sowie der Forschungsund Innovationspolitik,
-b.
-die Koordination und Durchführung von Projekten der Hochschulentwicklung im Verantwortungsbereich der Trägerschaft,
-c.
-die Aufsicht und Fachführung im Rahmen der Trägerschaftsverantwortung für die Hochschulen,
-d.
-die Mitwirkung in der interkantonalen und eidgenössischen Hochschulkoordination sowie die Koordination und Begleitung von trinationalen
-Projekten im Hochschul- und Forschungsbereich.
 § 13
 Assistenz und Dienste
 1
@@ -343,6 +328,9 @@ Schlussbestimmungen
 1
 Die Dienstordnung vom 9. September 2003 1) des Generalsekretariates der
 Bildungs-, Kultur- und Sportdirektion wird aufgehoben.
+2
+Diese Dienstordnung tritt rückwirkend am 1. Januar 2013 in Kraft.
+
 1) GS 34.1184, SGS 146.12
 
 * Änderungstabellen am Schluss des Erlasses
@@ -352,17 +340,6 @@ GS 38.0006
 146.12
 
 7
-2
-
-Diese Dienstordnung tritt rückwirkend am 1. Januar 2013 in Kraft.
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 38.0006
-
-146.12
-
-8
 
 Änderungstabelle - Nach Beschluss
 Beschluss
@@ -385,13 +362,23 @@ Erstfassung
 
 GS 38.0006
 
+10.04.2018
+
+01.07.2018
+
+§ 12
+
+aufgehoben
+
+GS 2018.026
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 38.0006
 
 146.12
 
-9
+8
 
 Änderungstabelle - Nach Artikel
 Element
@@ -413,6 +400,16 @@ Erlass
 Erstfassung
 
 GS 38.0006
+
+§ 12
+
+10.04.2018
+
+01.07.2018
+
+aufgehoben
+
+GS 2018.026
 
 * Änderungstabellen am Schluss des Erlasses
 
