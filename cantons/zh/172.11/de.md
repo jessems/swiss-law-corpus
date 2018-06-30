@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "172.11"
 title: "Verordnung über die Organisation des Regierungsrates und der kantonalen Verwaltung"
 lang: "de"
-version: "2018-06-01"
-source: "https://www.lexfind.ch/tolv/123577/de"
+version: "2018-07-01"
+source: "https://www.lexfind.ch/tolv/123579/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22227"
 format: "pdf"
 ---
@@ -211,10 +211,10 @@ b. die Finanzverwaltung für den Bereich der Staatsfinanzen,
 c. das Immobilienamt für die Liegenschaften des Finanz- und des
 Verwaltungsvermögens,
 d. das Personalamt für das Personalwesen,
-e. das Kantonale IT-Team für den Bereich der Informatik,
-f. die Koordinationsstelle für Umweltschutz für den Bereich Umweltschutz,
-g. die Fachstelle für Gleichberechtigungsfragen für die Gleichstellung
-der Geschlechter,
+e.42 das Amt für Informatik für den Bereich der Informatik,
+f.
+die Koordinationsstelle für Umweltschutz für den Bereich Umweltschutz,
+g. die Fachstelle für Gleichberechtigungsfragen für die Gleichstellung der Geschlechter,
 h. die Fachstelle für Integrationsfragen für die Integration der ausländischen Wohnbevölkerung.
 § 17. 1 Die Controllingdienste erfüllen die in diesem oder in b. Aufgaben
 andern Erlassen vorgesehenen Aufgaben. Sie beobachten die Entwicklungen in ihrem Zuständigkeitsbereich, koordinieren die diesbezüglichen staatlichen Tätigkeiten und erstatten Berichte zuhanden
@@ -911,13 +911,7 @@ von der Regierungssprecherin oder dem Regierungssprecher geleitet.
 2 Sie koordiniert die Kommunikationsbelange des Regierungsrates
 mit denjenigen der Direktionen und der Staatskanzlei.
 3 Sie betreibt ein Monitoring für das kantonale Intranet.
-
-Kantonales
-IT-Team
-
-§ 76. Das Kantonale IT-Team (KITT) setzt sich aus je einer Vertretung der Direktionen und der Staatskanzlei zusammen. Es erfüllt
-die Aufgaben gemäss Verordnung über die direktionsübergreifende
-Informatik vom 14. Dezember 20054.
+§ 76.43
 
 20
 
@@ -935,7 +929,7 @@ Inkrafttreten
 OS 62, 273; Begründung siehe ABl 2007, 1333.
 LS 131.1.
 3 LS 170.4.
-4 LS 170.7.
+4 Obsolet.
 5 LS 171.1.
 6 LS 172.1.
 7 Fassung gemäss RRB vom 28. Mai 2008 (OS 63, 332; ABl 2008, 916). In Kraft
@@ -1019,6 +1013,10 @@ Kraft seit 1. Januar 2018.
 Kraft seit 1. Juni 2018.
 41 Fassung gemäss RRB vom 14. Februar 2018 (OS 73, 159; ABl 2018-02-23). In
 Kraft seit 1. Juni 2018.
+42 Fassung gemäss RRB vom 25. April 2018 (OS 73, 191; ABl 2018-05-18). In
+Kraft seit 1. Juli 2018.
+43 Aufgehoben durch RRB vom 25. April 2018 (OS 73, 191; ABl 2018-05-18). In
+Kraft seit 1. Juli 2018.
 
 22
 
