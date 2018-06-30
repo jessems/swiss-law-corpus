@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "700.6"
 title: "Bauverfahrensverordnung"
 lang: "de"
-version: "2018-06-01"
-source: "https://www.lexfind.ch/tolv/129050/de"
+version: "2018-07-01"
+source: "https://www.lexfind.ch/tolv/129061/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22982"
 format: "pdf"
 ---
@@ -547,6 +547,8 @@ Kraft seit 1. Juli 2016 (OS 71, 177; ABl 2016-03-18).
 seit 1. März 2017.
 44 Fassung gemäss RRB vom 4. April 2018 (OS 73, 187; ABl 2018-04-20). In Kraft
 seit 1. Juni 2018.
+45 Fassung gemäss RRB vom 14. März 2018 (OS 73, 183; ABl 2018-03-23). In Kraft
+seit 1. Juli 2018.
 
 12
 
@@ -615,6 +617,9 @@ Bauverfahrensverordnung (BVV)
 Besonderheiten des Vorhabens (der zu erstellenden
 oder von der Änderung betroffenen Baute oder Anlage)
 
+Beantragende
+Stelle
+
 1.
 
 Bauten und Anlagen in besonderer Lage25
@@ -622,8 +627,9 @@ Bauten und Anlagen in besonderer Lage25
 1.1
 
 an Staatsstrassen und Nationalstrassen
-1.1.1 an bestehenden oder geplanten Staatsstrassen
+1.1.1 an bestehenden oder geplanten Staatsstrassen AFV
 und an Routen für Ausnahmetransporte
+(Baupolizei)30
 (ausserhalb der Städte Zürich und Winterthur)
 bezüglich der Übereinstimmung mit den
 Vorschriften über die
@@ -638,89 +644,41 @@ des Strassenkörpers allgemein
 (Reklamen bedürfen keiner kantonalen
 strassenpolizeilichen Beurteilung)
 1.1.2 innerhalb von Projektierungszonen oder
+AFV
 Baulinien für Nationalstrassen
-1.1.331 mit Beanspruchung von kantonalem
+(Baupolizei)30
+31
+1.1.3 mit Beanspruchung von kantonalem
+TBA
 öffentlichem Grund
+(Fachstelle)
 ausserhalb der Bauzonen
+(raumplanungsrechtliche Bewilligung)
 1.2.131 in Landwirtschafts-, Freihalte- und
+ARE
 Reservezonen (unter Vorbehalt
+(Fachstelle)
 von 1.2.3 und 1.2.4)
-1.2.2 im Wald oder im Bereich einer Rodungsbewilligung (vor der Festsetzung einer
+1.2.2 im Wald oder im Bereich einer RodungsALN
+bewilligung (vor der Festsetzung einer
+(Fachstelle)20
 Nutzungszone)
 1.2.326 in Naturschutzgebieten, im Nahbereich von
-Ufervegetation und im Bereich von Lebensräumen geschützter Pflanzen und Tiere
+ALN
+Ufervegetation und im Bereich von Lebens(Fachstelle)
+räumen geschützter Pflanzen und Tiere
 1.2.442 in Erholungszonen, wenn das Vorhaben
+ARE
 nicht dem Zonenzweck entspricht
-im Waldabstandsbereich
-1.3.1 innerhalb der Waldabstandslinie bzw.
-wo keine solche festgesetzt ist, innerhalb
+(Fachstelle)
+im Wald und im Waldabstandsbereich
+(forstrechtliche Bewilligung)
+im Wald, innerhalb einer Waldabstandslinie
+ALN
+oder, wo keine festgesetzt ist, innerhalb
+(Fachstelle)
 eines Waldabstandes von 15 m
-1.3.2 forstrechtliche Bewilligung im Wald
-
-1.2
-
-1.339
-
-Beantragende
-Stelle
-
-Zum Entscheid
-zuständige Stelle
-
-AFV
-(Baupolizei)30
-
-AFV30
-
-x
-
-AFV
-(Baupolizei)30
-TBA
-(Fachstelle)
-
-AFV30
-
-x
-
-1. 7. 18 - 101
-
-§
-19
-
-TBA
-
-ARE
-(Fachstelle)
-
-ARE
-
-ALN
-(Fachstelle)20
-
-ALN20
-
-ALN
-(Fachstelle)
-
-ALN
-
-ARE
-(Fachstelle)
-
-ARE
-
-ALN
-(Fachstelle)
-
-ALN
-
-ALN
-(Fachstelle)
-
-ALN
-
-1.431 im Bereich von Natur- und Heimatschutzobjekten
+im Bereich von Natur- und Heimatschutzobjekten
 1.4.1 im Geltungsbereich einer überkommunalen
 Schutzanordnung oder im Geltungsbereich
 eines überkommunalen Inventars betreffend
@@ -732,8 +690,39 @@ ARE
 einer überkommunalen Schutzanordnung
 (Fachstelle)
 
+1.245
+
+1.345
+
+1.431
+
+1. 7. 18 - 101
+
+Zum Entscheid
+zuständige Stelle
+
 §
 8
+
+§
+19
+
+AFV30
+
+x
+
+AFV30
+
+x
+
+TBA
+
+ARE
+ALN20
+ALN
+ARE
+
+ALN
 
 ALN20
 
@@ -1107,7 +1096,9 @@ beim Betrieb Aussenlärm erzeugen, bezüglich ihrer
 Lärmschutz (ausserhalb der Städte Zürich und
 Winterthur)
 Vorhaben in durch ortsfeste Anlagen lärmbelasteten Gebieten, wenn trotz Ausschöpfen aller Massnahmen Immissionsgrenzwertüberschreitungen
-verbleiben.
+verbleiben, zur Zustimmung gemäss Art. 31 Abs. 2
+LSV15, allenfalls unter Anordnung von weiteren
+Massnahmen gemäss Art. 31 Abs. 1 LSV15
 Vorhaben an geplanten (neuen oder wesentlich
 geänderten)
 – National- und Staatsstrassen
@@ -1115,7 +1106,7 @@ geänderten)
 in den Städten Zürich und Winterthur
 – Eisenbahnanlagen
 
-3.237
+3.245
 
 3.331
 
