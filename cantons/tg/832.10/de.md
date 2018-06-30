@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "832.10"
 title: "Verordnung des Regierungsrates zum Gesetz über die Krankenversicherung"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/86824/de"
+version: "2018-07-01"
+source: "https://www.lexfind.ch/tolv/86828/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17636"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Verordnung des Regierungsrates zum Gesetz über die
 Krankenversicherung
-vom 20. Dezember 2011 (Stand 1. Januar 2018)
+vom 20. Dezember 2011 (Stand 1. Juli 2018)
 
 1. Allgemeine Bestimmungen
 § 1
@@ -1450,16 +1450,19 @@ Anhang 1
 Anhang 1
 Anhang 1
 Anhang 2
+Anhang 2
 
 18.08.2015
 13.09.2016
 24.10.2017
 05.12.2017
+06.08.2018
 
 01.01.2016
 01.01.2017
 01.01.2018
 01.01.2018
+01.07.2018
 
 26
 
@@ -1493,6 +1496,8 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 eingefügt
+Name und Inhalt
+geändert
 
 Amtsblatt
 40/2012
@@ -1521,6 +1526,7 @@ Amtsblatt
 37/2016
 43/2017
 49/2017
+32/2018
 
 832.10
 
@@ -1653,49 +1659,8 @@ Normkostenbeiträge in Pflegeheimen gemäss § 30
 
 Anhang 21)
 
-81 bis 100
-
-6
-7
-8
-
-101 bis 120
-121 bis 140
-141 bis 160
-
-9
-
-161 bis 180
-
-10
-11
-12
-
-181 bis 200
-201 bis 220
-mehr als 220
-
 Normkostenbeitrag
 für Mittel und Gegenstände
-
-5
-
-PA0
-PA1
-BA1; PA2
-IA1; BA2; PB1;
-PB2
-BB1; CA1; IB1;
-PC1
-BB2; PC2; IA2
-IB2; CA2; PD1
-PD2; CB1; RMA;
-RLA; CB2; SSA
-RMB; CC1; SSB;
-PE1; RLB; CC2
-PE2; SE1
-SSC
-RMC; SE2; SE3
 
 Eigenanteil Leistungsbezüger an
 Mittel und Gegenstände
@@ -1725,62 +1690,79 @@ RAI/RUG NHStufe
 Stufe3)
 
 Normkostenbeiträge gemäss § 30 betreffend die Abgeltung von
-ärztlich verordneten und durch Pflegefachpersonen in Pflegeheimen angewendeten Mitteln und Gegenstände der MiGeLGruppen2) 03, 14, 15, 34 sowie 99
+ärztlich verordneten und durch Pflegefachpersonen in Pflegeheimen angewendeten Mitteln und Gegenstände der MiGeLGruppen2) 03, 14, 15, 34, 35 sowie 99
 
+PA0
 0.50
 0.50
-1.50
-1.50
-
+0.00
+PA1
 0.50
 0.00
-0.00
-0.00
-
-0.00
 0.50
+BA1; PA2
 1.50
+0.00
 1.50
-
+IA1; BA2; PB1;
+1.50
+0.00
+1.50
+PB2
+5
+81 bis 100 BB1; CA1; IB1;
 2.00
-
 0.00
-
 2.00
-
+PC1
+6
+101 bis 120
+BB2; PC2; IA2
 2.00
+0.00
+2.00
+7
+121 bis 140
+IB2; CA2; PD1
 2.50
-3.00
-
 0.00
-0.00
-0.00
-
-2.00
 2.50
+8
+141 bis 160 PD2; CB1; RMA;
 3.00
-
-3.00
-
 0.00
-
 3.00
-
+RLA; CB2; SSA
+9
+161 bis 180 RMB; CC1; SSB;
 3.00
-3.00
-3.00
-
 0.00
+3.00
+PE1; RLB; CC2
+10
+181 bis 200
+PE2; SE1
+3.00
 0.00
+3.00
+11
+201 bis 220
+SSC
+3.00
 0.00
-
 3.00
+12
+mehr als 220
+RMC; SE2; SE3
 3.00
+0.00
 3.00
-
 Die effektiven Aufwendungen für vom Arzt verordnete Mittel und Gegenstände
-ausserhalb der MiGeL-Gruppen2) 03, 14, 15, 34 sowie 99 können von den Pflegeheimen zusätzlich zum MiGeL-Höchstpreis2) abzüglich 20 % abgerechnet werden.
-1) In Kraft gesetzt auf den 1. Januar 2018.
+ausserhalb der MiGeL-Gruppen2) 03, 14, 15, 34, 35 sowie 99 können von den Pflegeheimen zusätzlich zum MiGeL-Höchstpreis2) abzüglich 20 % abgerechnet werden.
+In der Rechnung sind die MiGeL-Nummer, die Bezeichnung, die Menge und der
+Betrag aufzuführen.
+
+1) In Kraft gesetzt auf den 1. Juli 2018.
 2) Entspricht der Einteilung der Mittel- und Gegenständeliste (MiGeL) gemäss Anhang 2 KLV.
 3) Entspricht der Einteilung a bis 1 gemäss Art. 7a Abs. 3 KLV.
 
