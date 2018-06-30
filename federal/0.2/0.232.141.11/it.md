@@ -4,8 +4,8 @@ sr: "0.232.141.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/1978/942_941_941"
 title: "Regolamento d'esecuzione del 19 giugno 1970 del Trattato di cooperazione in materia di brevetti"
 lang: "it"
-version: "2017-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/942_941_941/20170701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1978-942_941_941-20170701-it-pdf-a.pdf"
+version: "2018-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/942_941_941/20180701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1978-942_941_941-20180701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Istrumento di ratificazione depositato dalla Svizzera il 14 settembre 1977
 Entrato in vigore per la Svizzera il 24 gennaio 1978
 Testo in vigore al 1° luglio 20102
 
-(Stato 1° luglio 2017)
+(Stato 1° luglio 2018)
 
 Parte A:
 Regole introduttive
@@ -62,7 +62,7 @@ Il termine «mandatario» si estende ad un mandatario designato in virtù della
 regola 90.1, a meno che il contrario risulti chiaramente dalla formulazione o dalla
 natura della disposizione, oppure dal contesto in cui la disposizione è utilizzata.
 
-RU 1978 941
+RU 1978 941; FF 1976 II 1
 1
 Art. 1 n. 2 del DF del 29 nov. 1976 (RU 1977 1709).
 2
@@ -77,7 +77,6 @@ brevetti (Assemblea del PCT) il 14 apr. 1978, il 3 ott. 1978, il 1° mag. 1979, 
 1
 
 0.232.141.11
-
 2.2bis
 
 Proprietà industriale
@@ -177,17 +176,15 @@ iv) indicazioni relative all’inventore, qualora la legislazione nazionale di
 almeno uno Stato designato esiga che sia menzionato il nome
 dell’inventore all’atto del deposito di una domanda nazionale.
 
-b)
-
-Ove sia il caso, la richiesta deve contenere:
-i) una rivendicazione di priorità;
-ii) indicazioni riferentisi ad una ricerca precedente, come contemplato
-nelle regole 4.12.i) e 12bis.1.c) e f);
-iii) un riferimento ad una domanda principale o ad un brevetto principale;
-iv) un’indicazione dell’Amministrazione competente incaricata della
-ricerca internazionale scelta dal depositante.
-
+b)3 Ove sia il caso, la richiesta deve contenere:
+i) una rivendicazione di priorità; o
+ii) le indicazioni riferentisi a una ricerca precedente, come contemplato
+nelle regole 4.12.i) e 12bis.1.b) e d);
+iii) un riferimento ad una domanda principale o a un brevetto principale;
+iv) un’indicazione dell’Amministrazione competente incaricata della ricerca internazionale scelta dal depositante.
 c)
+
+3
 
 La richiesta può contenere:
 i) indicazioni relative all’inventore qualora la legislazione nazionale di
@@ -196,22 +193,26 @@ all’atto del deposito di una domanda nazionale;
 ii) una richiesta indirizzata all’Ufficio ricevente affinché prepari e trasmetta il documento di priorità all’Ufficio internazionale qualora la
 domanda di cui è rivendicata la priorità, sia stata depositata presso
 l’Ufficio nazionale o presso l’Amministrazione intergovernativa che è
-l’Ufficio ricevente,
+l’Ufficio ricevente;
 iii) le dichiarazioni previste nella regola 4.17;
 iv) una dichiarazione come contemplato nella regola 4.18;
-v) una richiesta di ripristino del diritto di priorità;
-vi) una dichiarazione come contemplato nella regola 4.12.ii).
 
-d)
+Nuovo testo giusta la mod. adottata dall’Assemblea del PCT l’11 ott. 2017, in vigore dal
+1° lug. 2018 (RU 2018 3155). Si applica a tutte le domande internazionali, la cui data di
+deposito cade il 1° lug. 2018 o posteriore a questa data.
 
-La richiesta deve essere firmata.
 3
 
 0.232.141.11
-4.2
 
 Proprietà industriale
 
+v) una richiesta di ripristino del diritto di priorità;
+vi) una dichiarazione come contemplato nella regola 4.12.ii).
+d)
+4.2
+
+La richiesta deve essere firmata.
 Istanza
 
 L’istanza deve tendere ad ottenere quanto segue ed essere preferibilmente redatta nel
@@ -277,22 +278,23 @@ c)
 Il domicilio del depositante deve essere indicato col nome dello Stato nel
 quale egli è domiciliato.
 
+Tratt. di cooperazione in materia di brevetti. RE
+
+0.232.141.11
+
 d)
 
 Diversi depositanti possono essere indicati nella richiesta per diversi Stati
 designati. In questo caso, il o i depositanti devono esservi indicati per ogni
 Stato o gruppo di Stati designati.
 
-Tratt. di cooperazione in materia di brevetti. RE
-
 e)
-
-4.6
-
-0.232.141.11
 
 Quando il depositante é registrato presso l’Ufficio nazionale che agisce in
 qualità di Ufficio ricevente, la richiesta può indicare il numero od altra indicazione sotto cui é annotata la registrazione del depositante.
+
+4.6
+
 Inventore
 
 a)
@@ -352,24 +354,24 @@ b)
 Nonostante il paragrafo a)i) se, alla data del 5 ottobre 2005, la legislazione
 nazionale di uno Stato Contraente prevede che il deposito di una domanda
 internazionale la quale contiene la designazione di questo Stato e rivendica
-la priorità di una domanda internazionale precedente che ha effetto in questo
-Stato, ha come conseguenza che la domanda nazionale precedente cessa di
-avere effetto con le medesime conseguenze del ritiro della domanda nazio5
+5
 
 0.232.141.11
 
 Proprietà industriale
 
-nale precedente, qualsiasi richiesta, in cui viene rivendicata la priorità di una
+la priorità di una domanda internazionale precedente che ha effetto in questo
+Stato, ha come conseguenza che la domanda nazionale precedente cessa di
+avere effetto con le medesime conseguenze del ritiro della domanda nazionale precedente, qualsiasi richiesta, in cui viene rivendicata la priorità di una
 domanda nazionale precedente depositata in quello Stato, può contenere
 un’indicazione secondo la quale la designazione di questo Stato non è fatta,
 a condizione che l’Ufficio designato notifichi l’Ufficio internazionale entro
 il 5 gennaio 2006, che si deve applicare questo paragrafo nei confronti delle
 designazioni di questo Stato e che la notifica sia ancora valida nei confronti
-della data del deposito internazionale. Le informazioni ricevute devono essere sollecitamente pubblicate dall’Ufficio internazionale nella gazzetta.3
+della data del deposito internazionale. Le informazioni ricevute devono essere sollecitamente pubblicate dall’Ufficio internazionale nella gazzetta.4
 4.10
 
-3
+4
 
 6
 
@@ -407,9 +409,6 @@ più Paesi parte della Convenzione di Parigi per la protezione della proprietà 
 domanda precedente;
 ii) laddove la domanda precedente é una domanda regionale ed almeno
 uno dei Paesi parte del Trattato regionale per i brevetti non é parte della
-Convenzione di Parigi per la protezione della Proprietà industriale e
-neppure membro dell’Organizzazione internazionale per il commercio,
-la rivendicazione di priorità deve indicare almeno un Paese parte di tale
 
 Nota dell’editore: Queste informazioni sono anche pubblicate sul sito web dell’OMPI
 sotto: www.wipo.int/pct/en/texts/reservations/resincomp.html.
@@ -418,13 +417,19 @@ Tratt. di cooperazione in materia di brevetti. RE
 
 0.232.141.11
 
+Convenzione di Parigi per la protezione della Proprietà industriale e
+neppure membro dell’Organizzazione internazionale per il commercio,
+la rivendicazione di priorità deve indicare almeno un Paese parte di tale
 Convenzione o un membro di quell’Organizzazione per conto dei quali
 tale domanda precedente era stata depositata.
 c)
 
 Ai fini dei paragrafi a) e b), non si applica l’articolo 2.vi).
 
-d)4 ...
+d)5
+
+...
+
 4.11
 
 Riferimento a una domanda di «continuation» o di «continuation in part»
@@ -470,13 +475,10 @@ domanda internazionale é la medesima, o sostanzialmente la medesima,
 della domanda precedente salvo che essa é depositata in una lingua diversa.
 
 4.13 e 4.14
-4.14bis
 
-4
+5
 
 [Soppressi]
-
-Scelta dell’Amministrazione incaricata della ricerca internazionale
 
 Abrogata dalla mod. adottata dall’Assemblea del PCT l’11 ott. 2016, con effetto dal
 1° lug. 2017 (RU 2017 3527).
@@ -487,6 +489,7 @@ Abrogata dalla mod. adottata dall’Assemblea del PCT l’11 ott. 2016, con effe
 
 Proprietà industriale
 
+4.14bis Scelta dell’Amministrazione incaricata della ricerca internazionale
 Se più Amministrazioni incaricate della ricerca internazionale sono competenti a
 eseguire la ricerca per la domanda internazionale, il depositante deve indicare nella
 richiesta l’Amministrazione incaricata della ricerca internazionale da lui prescelta.
@@ -495,7 +498,7 @@ richiesta l’Amministrazione incaricata della ricerca internazionale da lui pre
 Firma
 
 La richiesta deve essere firmata dal depositante o, se vi sono più depositanti, da
-ognuno di essi.5
+ognuno di essi.6
 4.16
 
 Traslitterazione o traduzione di talune parole
@@ -511,10 +514,11 @@ tradotte.
 b)
 
 Se il nome di un Paese non è scritto in caratteri latini, esso deve essere indicato anche in lingua inglese.
-Dichiarazioni relative ad esigenze nazionali di cui alla regola 51bis.1.a)i) a
-v)
 
 4.17
+
+Dichiarazioni relative ad esigenze nazionali di cui alla regola 51bis.1.a)i) a
+v)
 
 Ai fini della legislazione nazionale applicabile in uno o più Stati designati, la richiesta può contenere una o piu’ dichiarazioni, elencate qui appresso, formulate secondo
 le prescrizioni delle istruzioni amministrative:
@@ -546,7 +550,7 @@ nell’articolo 11.1)iii) sono stati ricevuti per primi dall’Ufficio ricevente
 priorità di una domanda precedente, la richiesta puo’ contenere una dichiarazione
 che, qualora un elemento della domanda interrnazionale ai sensi dell’articolo 11.1)iii)d) oppure e) od una parte della descrizione, delle rivendicazioni e dei
 disegni citati nella regola 20.5.a) non sia contenuto in altro modo nella domanda
-internazionale ma sia contenuto interamente nella domanda precedente, tale ele5
+6
 
 8
 
@@ -557,7 +561,7 @@ Tratt. di cooperazione in materia di brevetti. RE
 
 0.232.141.11
 
-mento o parte, fatta salva una conferma ai sensi della regola 20.6, é annessa per
+internazionale ma sia contenuto interamente nella domanda precedente, tale elemento o parte, fatta salva una conferma ai sensi della regola 20.6, é annessa per
 riferimento,nella domanda internazionale ai fini della regola 20.6. Tale dichiarazione, se non é contenuta nella richiesta a tale data, può essere aggiunta alla richiesta
 se, e soltanto se, era contenuta in altro modo nella domanda internazionale a tale
 data, o se era stata presentata unitamente alla domanda internazionale a tale data.
@@ -603,7 +607,6 @@ vi) indicare esplicitamente, se ciò non risulta in maniera evidente dalla descr
 dell’invenzione è suscettibile di sfruttamento nell’industria e può essere
 prodotto e utilizzato, o, se può solamente essere utilizzato, in qual modo
 può esserlo; il termine «industria» deve essere inteso nel suo senso più
-
 9
 
 0.232.141.11
@@ -876,7 +879,7 @@ volontà. In tal caso l’Ufficio ricevente, l’Amministrazione incaricata dell
 Proprietà industriale
 
 internazionale, l’Amministrazione competente incaricata della ricerca supplementare
-e l’Ufficio internazionale, a seconda dei casi, saranno informati di quanto proposto.6
+e l’Ufficio internazionale, a seconda dei casi, saranno informati di quanto proposto.7
 9.3
 
 Riferimento all’articolo 21.6)
@@ -930,7 +933,7 @@ La terminologia e i segni della domanda internazionale devono essere costanti.
 Regola 11
 11.1
 
-6
+7
 
 14
 
@@ -1313,11 +1316,11 @@ internazionale ai sensi della regola 12.3.a) oppure 12.4.a), tale indicazione ve
 fornita sia nella lingua in cui la domanda é presentata che nella lingua di tale traduzione.
 12.2
 
-7
+8
 
 Lingua dei cambiamenti apportati alla domanda internazionale
 
-a)7
+a)8
 
 Qualsiasi modifica della domanda internazionale deve essere redatta nella
 lingua in cui tale domanda è depositata, fatte salve le regole 46.3 e 55.3.
@@ -1458,7 +1461,7 @@ superi i 30 fogli.
 
 Proprietà industriale
 
-Regola 12bis 8 Presentazione da parte del depositante dei documenti relativi
+Regola 12bis 9 Presentazione da parte del depositante dei documenti relativi
 a una ricerca precedente
 12bis.1 Presentazione da parte del depositante dei documenti relativi a una ricerca
 precedente in caso di una richiesta ai sensi della regola 4.12
@@ -1497,7 +1500,7 @@ a presentare i documenti relativi a una ricerca precedente in caso di una
 richiesta ai sensi della regola 4.12
 a)
 
-8
+9
 
 22
 
@@ -1786,7 +1789,6 @@ incaricata della ricerca internazionale trasmette tale correzione all’Ufficio 
 13ter.2 Procedura presso l’Amministrazione incaricata dell’esame preliminare
 internazionale
 La regola 13ter.1 si applica mutatis mutandis alla procedura presso l’Amministrazione incaricata dell’esame preliminare internazionale.
-13ter.3 Elenco di sequenze per l’Ufficio designato
 
 27
 
@@ -1794,6 +1796,7 @@ La regola 13ter.1 si applica mutatis mutandis alla procedura presso l’Amminist
 
 Proprietà industriale
 
+13ter.3 Elenco di sequenze per l’Ufficio designato
 Nessun Ufficio designato può richiedere che il depositante gli fornisca un elenco di
 sequenze diverso da un elenco di sequenze conforme alla norma prescritta nelle
 direttive amministrative.
@@ -1861,13 +1864,14 @@ dall’Assemblea, e l’importo in tale valuta viene trasferito senza indugio
 dall’Ufficio ricevente all’Ufficio internazionale;
 ii) non é liberamente convertibile in franchi svizzeri, l’Ufficio ricevente é
 incaricato di convertire in franchi svizzeri l’importo della tassa internazionale di deposito espresso nella valuta prescritta e trasferisce senza
-indugio all’Ufficio internazionale l’importo di tale tassa in franchi svizzeri come precisato nella tabella delle tasse. O altrimenti, qualora
-l’Ufficio ricevente lo ritenga opportuno, tale Ufficio può convertire in
+indugio all’Ufficio internazionale l’importo di tale tassa in franchi sviz-
 
 Tratt. di cooperazione in materia di brevetti. RE
 
 0.232.141.11
 
+zeri come precisato nella tabella delle tasse. O altrimenti, qualora
+l’Ufficio ricevente lo ritenga opportuno, tale Ufficio può convertire in
 euro o in dollari USA la tassa internazionale di deposito espressa nella
 valuta prescritta e trasferire senza indugio all’Ufficio internazionale
 l’importo equivalente a tale tassa in euro o in dollari USA fissato dal
@@ -1930,14 +1934,13 @@ prescritta in conformità alle direttive espresse dall’Assemblea, e
 l’importo in tale valuta viene trasferito sollecitamente dall’Ufficio ricevente all’Amministrazione incaricata della ricerca internazionale;
 ii) non é liberamente convertibile nella valuta fissata, l’Ufficio ricevente é
 incaricato di convertire nella valuta fissata l’importo della tassa di
-ricerca espresso nella valuta prescritta e trasferisce sollecitamente
-
 29
 
 0.232.141.11
 
 Proprietà industriale
 
+ricerca espresso nella valuta prescritta e trasferisce sollecitamente
 all’Amministrazione incaricata della ricerca internazionale l’importo di
 tale tassa nella valuta fissata come previsto da tale Amministrazione.
 e)
@@ -1980,13 +1983,12 @@ una ricerca internazionale, detta Amministrazione rimborsa la tassa di ricerca p
 per la domanda internazionale nei limiti ed alle condizioni stabiliti nell’accordo di
 cui all’articolo 16.3)b).
 Regola 16bis
-16bis.1
-
-30
 
 Proroga dei termini di pagamento delle tasse
 
-Invito da parte dell’Ufficio ricevente
+16bis.1 Invito da parte dell’Ufficio ricevente
+
+30
 
 a)
 
@@ -2076,7 +2078,7 @@ tale fine deve essere avanzata al più tardi entro sedici mesi a decorrere dalla
 data di priorità e può essere assoggettata, da parte dell’Ufficio ricevente, al
 pagamento di una tassa.
 
-bbis)9 Se il documento di priorità, in conformità con le norme amministrative, è
+bbis)10 Se il documento di priorità, in conformità con le norme amministrative, è
 accessibile all’Ufficio internazionale presso una biblioteca digitale prima
 della data di pubblicazione internazionale della domanda internazionale, il
 depositante può, invece di presentare il documento di priorità, richiedere
@@ -2100,7 +2102,7 @@ norme amministative, è accessibile a tal Ufficio una biblioteca digitale.
 
 17.2
 
-9
+10
 
 32
 
@@ -2342,7 +2344,7 @@ legislazione nazionale applicata dall’Ufficio ricevente, tale paragrafo non si
 applica a codesto Ufficio ricevente fintantoché esso resta incompatibile con
 la suddetta legislazione, a condizione che il suddetto Ufficio ne informi
 l’Ufficio internazionale entro e non oltre il 31 dicembre 1997. Quest’ultimo
-pubblica senza indugio nella gazzetta le informazioni ricevute.10
+pubblica senza indugio nella gazzetta le informazioni ricevute.11
 
 20.2
 
@@ -2387,7 +2389,7 @@ e a presentare osservazioni, nel caso, entro i termini di scadenza quali risulta
 domanda di cui si rivendica la priorità, l’Ufficio ricevente segnala questo
 fatto all’attenzione dl depositante.
 
-10
+11
 
 36
 
@@ -2565,7 +2567,7 @@ decorrere dalla data in cui uno o piu’ elementi di cui all’articolo 11.1)iii
 
 Proprietà industriale
 
-b)11 Se nessuna correzione di cui all’articolo 11.2) né alcuna dichiarazione di cui
+b)12 Se nessuna correzione di cui all’articolo 11.2) né alcuna dichiarazione di cui
 alla regola 20.6.a) a conferma dell’annessione per riferimento di un elemento di cui all’articolo 11.1)iii)d) oppure e) perviene prima della scadenza
 applicabile ai sensi del paragrafo a), qualsivoglia correzione o dichiarazione
 che perviene all’Ufficio ricevente dopo la scadenza del termine menzionato
@@ -2583,15 +2585,15 @@ dall’Ufficio ricevente, le regole di cui sopra non si applicano ad una
 domanda internazionale depositata presso tale Ufficio ricevente per il
 periodo in cui continuano a non essere compatibili con tale legislazione, a
 condizione che il suddetto Ufficio ne informi l’Ufficio internazionale entro il
-5 aprile 2006. Le informazioni ricevute devono essere sollecitamente pubblicate nella gazzetta a cura dell’Ufficio internazionale.12
+5 aprile 2006. Le informazioni ricevute devono essere sollecitamente pubblicate nella gazzetta a cura dell’Ufficio internazionale.13
 
 abis) Quando un elemento mancante od una parte non possono essere annesse per
 riferimento nella domanda internazionale ai sensi delle regole 4.18 e 20.6 a
 causa dell’azione del paragrafo a) di questa regola, l’Ufficio ricevente procede come previsto alla regola 20.3.b)i), 20.5.b) oppure 20.5.c), a seconda
 del caso. Quando l’Ufficio ricevente procede come previsto alla regola 20.5.c), il depositante può procedere come previsto alla regola 20.5.e).
 
-11
 12
+13
 
 40
 
@@ -2602,7 +2604,7 @@ d), e 20.6 non risultano compatibili con la legge nazionale applicata
 dall’Ufficio designato, tali regole non devono essere applicate nei confronti
 di tale Ufficio per quanto riguarda una domanda internazionale nei cui confronti le procedure di cui all’articolo 22 sono state effettuate presso tale Ufficio per tutto il periodo in cui continuano a risultare non compatibili con tale legislazione, a condizione che il suddetto Ufficio ne informi l’Ufficio
 internazionale entro il 5 aprile 2006. Le informazioni ricevute devono essere
-sollecitamente pubblicate nella gazzetta a cura dell’Ufficio internazionale.12
+sollecitamente pubblicate nella gazzetta a cura dell’Ufficio internazionale.13
 
 c)
 
@@ -2775,14 +2777,14 @@ della regola 13ter ma presentato all’Ufficio ricevente invece che all’Ammini
 trasmesso da codesto Ufficio all’Amministrazione incaricata della ricerca
 internazionale.
 
-Regola 23bis 13 Trasmissione di documenti relativi a una ricerca o classificazione
-precedente14
+Regola 23bis 14 Trasmissione di documenti relativi a una ricerca o classificazione
+precedente15
 23bis.1 Trasmissione dei documenti relativi a una ricerca precedente ai sensi della
 regola 4.12
 
-13
-
 14
+
+15
 
 a)
 
@@ -2817,8 +2819,8 @@ Nuovo testo giusta la mod. adottata dall’Assemblea del PCT l’11 ott. 2016, i
 Proprietà industriale
 
 23bis.2 Trasmissione di documenti relativi a una ricerca o classificazione precedente
-ai fini della regola 41.215
-a)16 Ai fini della regola 41.2, quando la domanda internazionale rivendica la
+ai fini della regola 41.216
+a)17 Ai fini della regola 41.2, quando la domanda internazionale rivendica la
 priorità di una o più domande precedenti depositate presso l’Ufficio che agisce in qualità di Ufficio ricevente e allorquando tale l’Ufficio ha effettuato
 una ricerca precedente in relazione a una domanda precedente o ha classificato la domanda precedente stessa, fatti salvi l’articolo 30.2)a) applicabile ai
 sensi dell’articolo 30.3) e i paragrafi b), d) ed e), l’Ufficio ricevente trasmette all’Amministrazione incaricata della ricerca internazionale, unitamente alla copia di ricerca, una copia dei risultati della ricerca precedente, sotto qualsiasi forma (ad esempio sotto forma di un rapporto di ricerca, di un elenco di
@@ -2829,9 +2831,9 @@ dell’articolo 30.3), trasmettere all’Amministrazione incaricata della ricerc
 internazionale anche qualsiasi altro documento relativo alla ricerca precedente che considera utile per l’adempimento della ricerca internazionale da
 parte dell’Amministrazione.
 
-15
-
 16
+
+17
 
 44
 
@@ -3021,7 +3023,7 @@ Se, il primo ottobre 1997, il paragrafo a) non è compatibile con la legislazion
 applica a codesto Ufficio ricevente fintantoché esso risulti incompatibile con
 la suddetta legislazione, a condizione che il suddetto Ufficio ne informi
 l’Ufficio internazionale entro e non oltre il 31 dicembre 1997. Quest’ultimo
-pubblica senza indugio nella gazzetta le informazioni ricevute.17
+pubblica senza indugio nella gazzetta le informazioni ricevute.18
 
 c)
 
@@ -3037,7 +3039,7 @@ legislazione nazionale applicata dall’Ufficio ricevente, tale paragrafo non si
 applica all’Ufficio ricevente fintantoché esso risulta incompatibile con la
 suddetta legislazione, a condizione che il suddetto Ufficio ne informi
 l’Ufficio internazionale entro e non oltre il 31 dicembre 1997. Quest’ultimo
-pubblica senza indugio nella gazzetta le informazioni ricevute.17
+pubblica senza indugio nella gazzetta le informazioni ricevute.18
 
 26.4
 
@@ -3046,7 +3048,7 @@ Procedura
 Una correzione della richiesta presentata all’Ufficio ricevente può figurare in una
 lettera inviata a questo Ufficio se essa è tale da poter essere riportata nella richiesta
 senza nuocere alla chiarezza e alla possibilità di riprodurre direttamente il foglio sul
-17
+18
 
 Nota dell’editore: Queste informazioni sono anche pubblicate sul sito web dell’OMPI
 sotto: www.wipo.int/pct/en/texts/reservations/res_incomp.html.
@@ -3230,7 +3232,7 @@ ai sensi del paragrafo a) o qualunque dichiarazione presentata ai sensi del
 paragrafo c), o qualunque tassa pagata ai sensi del paragrafo d) dopo il completamento della preparazione tecnica per la pubblicazione internazionale,
 siano da considerarsi come non presentate o non pagate a tempo.
 
-f)18 L’Ufficio ricevente ha la facoltà di esigere che una dichiarazione o altra prova a sostegno dell’esposizione dei motivi di cui al paragrafo b)ii) sia presentata entro un lasso di tempo che risulti ragionevole date le circostanze.
+f)19 L’Ufficio ricevente ha la facoltà di esigere che una dichiarazione o altra prova a sostegno dell’esposizione dei motivi di cui al paragrafo b)ii) sia presentata entro un lasso di tempo che risulti ragionevole date le circostanze.
 g)
 
 L’Ufficio ricevente non deve rifiutare nel suo complesso o in parte, una
@@ -3245,22 +3247,22 @@ L’Ufficio ricevente dovrà sollecitamente:
 i) notificare all’Ufficio internazionale il ricevimento di una richiesta ai
 sensi del paragrafo a);
 ii) prendere una decisione in merito a tale richiesta;
-iii)19 notificare al depositante e all’Ufficio internazionale la propria decisione
+iii)20 notificare al depositante e all’Ufficio internazionale la propria decisione
 e il criterio di ripristino su cui si è basata tale decisione;
-iv)20 fatto salvo il paragrafo hbis), trasmettere all’Ufficio internazionale tutti i
+iv)21 fatto salvo il paragrafo hbis), trasmettere all’Ufficio internazionale tutti i
 documenti ricevuti dal depositante in relazione alla richiesta di cui al
 paragrafo a) (compresa una copia della richiesta stessa, eventuali esposizioni dei motivi di cui al paragrafo b)ii) ed eventuali dichiarazioni o
 altre prove di cui al paragrafo f)).
 
-hbis)21 Su richiesta motivata da parte del depositante o in base ad una sua decisione, l’Ufficio ricevente non trasmette i documenti ricevuti, o parte di essi, relativi alla richiesta di cui al paragrafo a) se accerta che:
+hbis)22 Su richiesta motivata da parte del depositante o in base ad una sua decisione, l’Ufficio ricevente non trasmette i documenti ricevuti, o parte di essi, relativi alla richiesta di cui al paragrafo a) se accerta che:
 i) il documento in questione o parte di esso non ha evidentemente lo scopo di informare il pubblico sulla domanda internazionale;
 ii) la pubblicazione o l’accesso pubblico a tale documento o parte di esso
 pregiudicherebbe chiaramente gli interessi personali o economici di una
 determinata persona; e
-18
 19
 20
 21
+22
 
 Nuovo testo giusta la mod. adottata dall’Assemblea del PCT il 14 ott. 2015, in vigore dal
 1° lug. 2016 (RU 2016 3491).
@@ -3293,7 +3295,7 @@ j)
 Se, alla data del 5 ottobre 2005, i paragrafi a) a i) non risultano compatibili
 con la legislazione nazionale applicata dall’Ufficio ricevente, tali paragrafi
 non si applicano nei confronti di tale Ufficio per tutto il periodo in cui continuano a non essere compatibili con tale legislazione, a condizione che detto
-Ufficio ne informi l’Ufficio internazionale entro il 5 aprile 2006. Le informazioni ricevute devono essere sollecitamente pubblicate dall’Ufficio internazionale nella gazzetta.22
+Ufficio ne informi l’Ufficio internazionale entro il 5 aprile 2006. Le informazioni ricevute devono essere sollecitamente pubblicate dall’Ufficio internazionale nella gazzetta.23
 
 Regola 26ter
 
@@ -3308,6 +3310,11 @@ termini é considerata come ricevuta l’ultimo giorno di tale scadenza se essa 
 all’Ufficio internazionale prima del completamento dei preparativi tecnici per la
 pubblicazione internazionale.
 26ter.2 Trattamento delle dichiarazioni
+
+23
+
+52
+
 a)
 
 Quando l’Ufficio ricevente o l’Ufficio internazionale accerta che una dichiarazione di cui alla regola 4.17 non é formulata come richiesto oppure, nel
@@ -3321,23 +3328,19 @@ Quando l’Ufficio internazionale riceve una dichiarazione di correzione in
 virtù della regola 26ter.1 dopo la scadenza dei termini previsti dalla regola 26ter.1, l’Ufficio internazionale notifica il depositante di conseguenza e
 procede come previsto secondo le istruzioni amministrative.
 
-Regola 27
-27.1
-
-22
-
-52
-
-Mancato versamento di tasse
-
-Tasse
-
 Nota dell’editore: Queste informazioni sono anche pubblicate sul sito web dell’OMPI
 sotto: www.wipo.int/pct/en/texts/reservations/res_incomp.html.
 
 Tratt. di cooperazione in materia di brevetti. RE
 
+Regola 27
+27.1
+
 0.232.141.11
+
+Mancato versamento di tasse
+
+Tasse
 
 a)
 
@@ -3394,14 +3397,14 @@ regola 23 o, se la trasmissione è già avvenuta, notifica questa dichiarazione 
 iv) l’Ufficio internazionale non è tenuto a notificare al depositante il ricevimento dell’esemplare originale;
 v) nessuna pubblicazione internazionale della domanda internazionale
 deve essere effettuata se la notifica di tale dichiarazione trasmessa
-dall’Ufficio ricevente perviene all’Ufficio internazionale prima che sia
-stata completata la preparazione tecnica per la pubblicazione internazionale.
 53
 
 0.232.141.11
 
 Proprietà industriale
 
+dall’Ufficio ricevente perviene all’Ufficio internazionale prima che sia
+stata completata la preparazione tecnica per la pubblicazione internazionale.
 29.2
 
 [Soppresso]
@@ -3452,15 +3455,13 @@ I termini di scadenza di cui all’articolo 14.4) sono di quattro mesi a decorre
 data del deposito internazionale.
 Regola 31
 31.1
+a)
 
 54
 
 Copie previste nell’articolo 13
 
 Richiesta di copie
-
-a)
-
 Le richieste di copie secondo l’articolo 13.1) possono concernere tutte le
 domande internazionali, taluni tipi di domande internazionali o singole
 domande internazionali, nelle quali l’Ufficio nazionale che fa la richiesta è
@@ -3468,18 +3469,17 @@ indicato come Ufficio designato. Le richieste di copie per tutte le domande
 internazionali o per taluni tipi di esse devono essere rinnovate, per ogni
 anno, mediante notifica indirizzata dall’Ufficio nazionale all’Ufficio internazionale prima del 30 novembre dell’anno precedente.
 
-b)
-
-Le richieste di consegna di copie secondo l’articolo 13.2)b) sono soggette al
-pagamento di una tassa atta a coprire le spese di preparazione e di spedizione
-delle copie.
-
 Tratt. di cooperazione in materia di brevetti. RE
+
+b)
 
 31.2
 
 0.232.141.11
 
+Le richieste di consegna di copie secondo l’articolo 13.2)b) sono soggette al
+pagamento di una tassa atta a coprire le spese di preparazione e di spedizione
+delle copie.
 Preparazione delle copie
 
 L’Ufficio internazionale è responsabile della preparazione delle copie di cui all’articolo 13.
@@ -3521,26 +3521,24 @@ L’Ufficio internazionale pubblica nella gazzetta le informazioni su tutte le
 domande internazionali la cui data di deposito cade entro il periodo applicabile secondo il paragrafo b) ed il cui effetto è esteso all Stato successore.
 
 32.2
-
-Effetti dell’estensione allo Stato successore
-
 a)
 
+Effetti dell’estensione allo Stato successore
 Qualora gli effetti della domanda internazionale siano estesi allo Stato successore conformemente alla regola 32.1,
 i) lo Stato successore è considerato come designato nella domanda internazionale, e
 ii) il termine applicabile secondo l’articolo 22 o 39.1) per quanto riguarda
 questo Stato, è prorogato fino alla scadenza di almeno sei mesi a decorrere dalla data della pubblicazione di tali informazioni conformemente
 alla regola 32.1.c).
 
+55
+
+0.232.141.11
 b)
 
 Lo Stato successore può fissare un termine che scada piu’ tardi del termine
 previsto dal paragrafo a)ii). L’Ufficio internazionale pubblica nella gazzetta
 le informazioni su tale termine di scadenza.
 
-55
-
-0.232.141.11
 Regola 33
 33.1
 
@@ -3576,6 +3574,10 @@ rapporto di ricerca internazionale.
 
 33.2
 
+56
+
+Proprietà industriale
+
 Rami della tecnica a cui deve estendersi la ricerca internazionale
 
 a)
@@ -3601,18 +3603,17 @@ domanda internazionale.
 d)
 
 La ricerca internazionale deve estendersi a tutti gli elementi che sono generalmente considerati come equivalenti agli elementi dell’invenzione di cui si
+
+Tratt. di cooperazione in materia di brevetti. RE
+
+0.232.141.11
+
 richiede la protezione per tutte o per talune delle sue caratteristiche, anche
 se, nei suoi dettagli, l’invenzione descritta nella domanda internazionale è
 differente.
-
 33.3
-56
-
-Proprietà industriale
 
 Orientamento della ricerca internazionale
-
-Tratt. di cooperazione in materia di brevetti. RE
 
 a)
 
@@ -3630,9 +3631,7 @@ loro modifica.
 Regola 34
 34.1
 
-23
-
-0.232.141.11
+24
 
 Documentazione minima
 
@@ -3661,16 +3660,13 @@ i) i brevetti rilasciati a decorrere dal 1920 per la Francia, per l’antico
 Reichspatentamt tedesco, per gli Stati Uniti d’America, la Francia, il
 Giappone, il Regno Unito, la Svizzera (soltanto nelle lingue tedesca e
 francese) e per l’ex Unione Sovietica;
-ii)23 i brevetti rilasciati dalla Repubblica federale tedesca, dalla Repubblica
+ii)24 i brevetti rilasciati dalla Repubblica federale tedesca, dalla Repubblica
 di Corea, dalla Federazione di Russia e dalla Repubblica popolare
 cinese;
 iii) le eventuali domande di brevetto pubblicate dal 1920 in poi dai paesi
 menzionati nei punti i) e ii);
 iv) i certificati d’autore d’invenzione rilasciati dall’ex Unione Sovietica;
 v) i certificati di utilità rilasciati dalla Francia nonché le domande pubblicate di tali certificati;
-vi) i brevetti rilasciati dopo il 1920 da qualsiasi altro paese se sono redatti
-nelle lingue francese, inglese, spagnola o tedesca e se non contengono
-rivendicazioni di priorità, come pure le domande di tali brevetti pubblicate dopo il 1920, a condizione che l’Ufficio nazionale del paese in
 
 Nuovo testo giusta la mod. adottata dall’Assemblea del PCT il 5 ott. 2011, in vigore dal
 1° lug. 2012 (RU 2012 3541).
@@ -3681,6 +3677,9 @@ Nuovo testo giusta la mod. adottata dall’Assemblea del PCT il 5 ott. 2011, in 
 
 Proprietà industriale
 
+vi) i brevetti rilasciati dopo il 1920 da qualsiasi altro paese se sono redatti
+nelle lingue francese, inglese, spagnola o tedesca e se non contengono
+rivendicazioni di priorità, come pure le domande di tali brevetti pubblicate dopo il 1920, a condizione che l’Ufficio nazionale del paese in
 questione faccia la cernita di questi brevetti e di queste domande e li
 metta a disposizione di ogni Amministrazione incaricata della ricerca
 internazionale.
@@ -3695,7 +3694,7 @@ di conservare nella sua documentazione la domanda e il relativo brevetto o
 certificato di utilità (Francia); di conseguenza, ogni Amministrazione incaricata della ricerca internazionale è autorizzata a conservare soltanto la
 domanda o soltanto il brevetto e il certificato di utilità (Francia).
 
-e)24 Qualsiasi Amministrazione incaricata della ricerca internazionale la cui lingua ufficiale non è il cinese, il giapponese, il coreano, il russo o lo spagnolo
+e)25 Qualsiasi Amministrazione incaricata della ricerca internazionale la cui lingua ufficiale non è il cinese, il giapponese, il coreano, il russo o lo spagnolo
 o che non annovera una di queste lingue fra le proprie lingue ufficiali, è
 autorizzata a non far figurare nella sua documentazione, rispettivamente, gli
 elementi della documentazione di brevetti della Repubblica popolare cinese,
@@ -3710,11 +3709,22 @@ quali degli estratti in inglese risultavano generalmente disponibili, l’Assemb
 tali servizi in questi rami della tecnica.
 f)
 
+25
+
+58
+
 Ai fini della presente regola, le domande che sono state messe a disposizione
 del pubblico soltanto per visione non sono considerate come domande pubblicate.
 
+Nuovo testo giusta la mod. adottata dall’Assemblea del PCT il 5 ott. 2011, in vigore dal
+1° lug. 2012 (RU 2012 3541).
+
+Tratt. di cooperazione in materia di brevetti. RE
+
 Regola 35
 35.1
+
+0.232.141.11
 
 Amministrazione competente incaricata della ricerca internazionale
 
@@ -3723,20 +3733,7 @@ competente
 
 Ogni Ufficio ricevente indica all’Ufficio internazionale, conformemente ai termini
 dell’accordo applicabile citato nell’articolo 16.3)b), l’Amministrazione incaricata
-della ricerca internazionale competente a eseguire la ricerca per le domande interna-
-
-24
-
-58
-
-Nuovo testo giusta la mod. adottata dall’Assemblea del PCT il 5 ott. 2011, in vigore dal
-1° lug. 2012 (RU 2012 3541).
-
-Tratt. di cooperazione in materia di brevetti. RE
-
-0.232.141.11
-
-zionali depositate presso detto Ufficio; l’Ufficio internazionale pubblica sollecitamente questa informazione.
+della ricerca internazionale competente a eseguire la ricerca per le domande internazionali depositate presso detto Ufficio; l’Ufficio internazionale pubblica sollecitamente questa informazione.
 35.2
 
 Quando più Amministrazioni incaricate della ricerca internazionale sono
@@ -3781,8 +3778,13 @@ c)
 Le regole 35.1 e 35.2 non si applicano all’Ufficio internazionale che agisce
 in quanto Ufficio ricevente in virtù della regola 19.1.a)iii).
 
+59
+
+0.232.141.11
 Regola 36
 36.1
+
+Proprietà industriale
 
 Esigenze minime per le Amministrazioni incaricate della ricerca
 internazionale
@@ -3796,12 +3798,7 @@ l’Ufficio nazionale o l’organizzazione intergovernativa deve avere almeno
 cento impiegati a tempo pieno aventi qualificazioni tecniche sufficienti per
 eseguire le ricerche;
 
-59
-
-0.232.141.11
 ii)
-
-Proprietà industriale
 
 l’Ufficio internazionale o l’organizzazione intergovernativa deve possedere
 almeno la documentazione minima prevista dalla regola 34, o avere accesso
@@ -3840,8 +3837,15 @@ questa Amministrazione formula essa stessa un titolo. Tale titolo è formulato n
 lingua in cui la domanda internazionale deve essere pubblicata oppure, se una traduzione in un’altra lingua è stata trasmessa in virtù della regola 23.1.b) e se
 l’Amministrazione incaricata della ricerca internazionale lo desidera, nella lingua di
 tale traduzione.
+
+60
+
+Tratt. di cooperazione in materia di brevetti. RE
+
 Regola 38
 38.1
+
+0.232.141.11
 
 Estratto mancante o irregolare
 
@@ -3851,14 +3855,7 @@ Se la domanda internazionale non contiene l’estratto e se l’Ufficio ricevent
 notificato all’Amministrazione incaricata della ricerca di aver invitato il depositante
 a correggere questa irregolarità, detta Amministrazione esegue la ricerca internazionale, a meno che non le sia notificato che detta domanda internazionale deve essere
 considerata come ritirata.
-
-60
-
-Tratt. di cooperazione in materia di brevetti. RE
-
 38.2
-
-0.232.141.11
 
 Redazione dell’estratto
 
@@ -3909,6 +3906,11 @@ e metodi di diagnosi;
 v)
 
 semplici presentazioni di informazioni;
+61
+
+0.232.141.11
+
+Proprietà industriale
 
 vi) programmi di ordinatori nella misura in cui l’Amministrazione incaricata
 della ricerca internazionale non è organizzata per eseguire la ricerca dello
@@ -3919,11 +3921,6 @@ Regola 40
 Assenza dell’unità dell’invenzione (ricerca internazionale)
 
 Invito a versare tasse addizionali; termini di scadenza
-61
-
-0.232.141.11
-
-Proprietà industriale
 
 L’invito a versare tasse addizionali previsto all’articolo 17.3)a) deve:
 i)
@@ -3989,15 +3986,15 @@ Regola 41
 0.232.141.11
 
 Presa in considerazione dei risultati di una ricerca e classificazione
-precedenti25
+precedenti26
 
 Presa in considerazione dei risultati di una ricerca precedente ai sensi della
-regola 4.1226
+regola 4.12 27
 
 Quando il depositante, ai sensi della regola 4.12, ha richiesto all’Amministrazione
 incaricata della ricerca internazionale di prendere in considerazione i risultati di una
 ricerca precedente, quando le condizioni di cui alla regola 12bis.1 sono soddisfatte e
-quando:27
+quando:28
 i)
 
 la ricerca precedente é stata effettuata dalla medesima Amministrazione
@@ -4010,28 +4007,23 @@ la ricerca precedente é stata effettuata da un’altra Amministrazione incarica
 in qualità di Amministrazione incaricata della ricerca internazionale,
 l’Amministrazione incaricata della ricerca internazionale ha facoltà di prendere in considerazione tali risultati nell’effettuare la ricerca internazionale.
 
-41.228 Presa in considerazione dei risultati di una ricerca e classificazione precedenti in altri casi
-
-25
-
-26
-
-27
-
-28
-
+41.229 Presa in considerazione dei risultati di una ricerca e classificazione precedenti in altri casi
 a)
 
 Quando la domanda internazionale rivendica la priorità di una o più domande precedenti nei confronti delle quali è stata effettuata una ricerca precedente dalla medesima Amministrazione incaricata della ricerca internazionale, o
 dal medesimo Ufficio che agisce in qualità di Amministrazione incaricata
 della ricerca internazionale, l’Amministrazione incaricata della ricerca internazionale deve prendere in considerazione, nei limiti del possibile, tali risultati nell’effettuare la ricerca internazionale.
 
-b)
+b)30 Quando l’Ufficio ricevente ha trasmesso all’Amministrazione incaricata della ricerca internazionale una copia dei risultati di una ricerca o di una classificazione precedente ai sensi della regola 23bis.2.a) o c), o quando tale copia
+26
 
-Quando l’Ufficio ricevente ha trasmesso all’Amministrazione incaricata della ricerca internazionale una copia dei risultati di ogni ricerca o di ogni classificazione precedenti ai sensi della regola 23bis.2a) o b), o quando tale copia
-è a disposizione dell’Amministrazione incaricata della ricerca internazionale
-sotto una forma e modi ritenuti accettabili, ad esempio presso una biblioteca
-digitale, l’Amministrazione incaricata della ricerca internazionale ha facoltà
+27
+
+28
+
+29
+
+30
 
 Nuovo testo giusta la mod. adottata dall’Assemblea del PCT il 14 ott. 2015, in vigore dal
 1° lug. 2017 (RU 2017 3521). Si applica a tutte le domande internazionali, la cui data di
@@ -4045,6 +4037,9 @@ deposito cade il 1° lug. 2017 o in data successiva.
 Introdotto dalla mod. adottata dall’Assemblea del PCT il 14 ott. 2015, in vigore dal
 1° lug. 2017 (RU 2017 3521). Si applica a tutte le domande internazionali, la cui data di
 deposito cade il 1° lug. 2017 o in data successiva.
+Nuovo testo giusta la mod. adottata dall’Assemblea del PCT l’11 ott. 2017, in vigore dal
+1° lug. 2018 (RU 2018 3155). Si applica a tutte le domande internazionali, la cui data di
+deposito cade il 1° lug. 2018 o posteriore a questa data.
 
 63
 
@@ -4052,7 +4047,10 @@ deposito cade il 1° lug. 2017 o in data successiva.
 
 Proprietà industriale
 
-di prendere in considerazione tali risultati nell’effettuare la ricerca internazionale.
+è a disposizione dell’Amministrazione incaricata della ricerca internazionale
+sotto una forma e modi ritenuti accettabili, ad esempio presso una biblioteca
+digitale, l’Amministrazione incaricata della ricerca internazionale ha facoltà
+di prendere in considerazione tali risultati nell’effettuare la ricerca internazionale in corso.
 Regola 42
 42.1
 
@@ -4104,27 +4102,25 @@ Lingua
 Ogni rapporto di ricerca internazionale e ogni dichiarazione effettuati secondo
 l’articolo 17.2)a) sono redatti nella lingua in cui deve essere pubblicata la domanda
 internazionale, a condizione che:
+i)
 
 64
-
-i)
 
 se una traduzione della domanda internazionale in un’altra lingua é stata trasmessa ai sensi della regola 23.1.b) e se l’Amministrazione incaricata della
 ricerca internazionale lo ritiene opportuno, il rapporto della ricerca internazionale e qualsiasi dichiarazione fatta ai sensi dell’articolo 17.2)a) può essere redatta nella lingua di tale traduzione;
 
+Tratt. di cooperazione in materia di brevetti. RE
+
 ii)
 
-se la domanda internazionale deve essere pubblicata nella lingua di una traduzione presentata ai sensi della regola 12.4 che non é accettata dall’Amministrazione incaricata della ricerca internazionale e se tale Amministrazione
-
-Tratt. di cooperazione in materia di brevetti. RE
+43.5
 
 0.232.141.11
 
+se la domanda internazionale deve essere pubblicata nella lingua di una traduzione presentata ai sensi della regola 12.4 che non é accettata dall’Amministrazione incaricata della ricerca internazionale e se tale Amministrazione
 lo ritiene opportuno, il rapporto di ricerca internazionale e qualsiasi dichiarazione fatta ai sensi dell’articolo 17.2)a) possono essere redatti sia in una
 lingua accettata da tale Amministrazione che in una lingua di pubblicazione
 ai sensi della regola 48.3.a).
-43.5
-
 Citazioni
 
 a)
@@ -4182,16 +4178,17 @@ a)
 
 Una rettifica di un errore manifesto, autorizzata ai sensi della regola 91.1,
 deve essere presa in considerazione dall’Amministrazione incaricata della
-ricerca internazionale, ai sensi del paragrafo b), ai fini della ricerca internazionale ed il rapporto di ricerca internazionale deve indicare questo fatto.
 
 65
 
 0.232.141.11
+
+Proprietà industriale
+
+ricerca internazionale, ai sensi del paragrafo b), ai fini della ricerca internazionale ed il rapporto di ricerca internazionale deve indicare questo fatto.
 b)
 
 43.7
-
-Proprietà industriale
 
 Non é necessario che una rettifica di un errore manifesto sia presa in considerazione dall’Amministrazione della ricerca internazionale ai fini della ricerca internazionale se la rettifica é autorizzata da tale Amministrazione o a
 questa notificata, a seconda del caso, dopo che tale Amministrazione ha iniziato a redigere il rapporto di ricerca internazionale, nel qual caso il rapporto
@@ -4235,15 +4232,16 @@ a)
 
 Fatta salva la regola 69.1.bbis), l’Amministrazione incaricata della ricerca
 internazionale redige, contemporaneamente al rapporto di ricerca internazionale o alla dichiarazione di cui all’articolo 17.2)a), un parere scritto riguardante i seguenti punti:
-i) se l’invenzione rivendicata sembri inedita, se essa comporti un’attività
-inventiva (essere non evidente) e se sia adatta ad un’applicazione industriale;
 
 Tratt. di cooperazione in materia di brevetti. RE
 
+i)
 ii)
 
 0.232.141.11
 
+se l’invenzione rivendicata sembri inedita, se essa comporti un’attività
+inventiva (essere non evidente) e se sia adatta ad un’applicazione industriale;
 se la domanda internazionale soddisfi i requisiti del Trattato e di questo
 Regolamento d’esecuzione nei limiti in cui tali requisiti sono controllati
 dall’Amministrazione incaricata della ricerca internazionale.
@@ -4304,18 +4302,19 @@ L’Amministrazione incaricata della ricerca internazionale può esigere dal
 depositante o dall’Ufficio designato che ha rivolto la richiesta, il pagamento
 delle spese per la preparazione e la spedizione delle copie. L’importo delle
 spese sarà stabilito negli accordi di cui all’articolo 16.3)b) conclusi tra le
-Amministrazioni incaricate della ricerca internazionale e l’Ufficio internazionale.
-
-c)
-
-[Soppresso]
 
 67
 
 0.232.141.11
-d)
 
 Proprietà industriale
+
+Amministrazioni incaricate della ricerca internazionale e l’Ufficio internazionale.
+c)
+
+[Soppresso]
+
+d)
 
 Ogni Amministrazione incaricata della ricerca internazionale può affidare lo
 svolgimento dei compiti previsti nei paragrafi a) e b) ad un altro organismo
@@ -4377,17 +4376,17 @@ b)
 Qualsiasi traduzione richiesta in virtù del paragrafo a), deve essere redatta
 dall’Ufficio internazionale o sotto la sua responsabilità.
 
+Tratt. di cooperazione in materia di brevetti. RE
+
+0.232.141.11
+
 c)
 
 L’Ufficio internazionale trasmette una copia della traduzione a qualsiasi
 Ufficio designato che ne sia interessato nonché al depositante, e trasmette
 contemporaneamente il rapporto a tale Ufficio.
 
-Tratt. di cooperazione in materia di brevetti. RE
-
 d)
-
-0.232.141.11
 
 Nel caso contemplato nella regola 44bis.2.b), il parere scritto fissato dalla regola 43bis.1, dietro richiesta dell’Ufficio designato interessato è tradottto in
 inglese dall’Ufficio internazionale o sotto la sua responsabilità. L’Ufficio
@@ -4398,7 +4397,7 @@ ricevimento della richiesta di traduzione.
 Il depositante può presentare osservazioni scritte sull’esattezza della traduzione
 contemplata nella regola 44bis.3.b) oppure d) e, in tal caso, deve inviare una copia di
 queste osservazioni ad ogni Ufficio designato interessato nonché all’Ufficio internazionale.
-Regola 44ter 29
+Regola 44ter 31
 Regola 45
 45.1
 
@@ -4409,28 +4408,24 @@ Lingue
 I rapporti di ricerca internazionale e le dichiarazioni di cui all’articolo 17.2)a) che
 non sono redatti in inglese devono essere tradotti in questa lingua.
 Regola 45bis
-45bis.1
 
 Ricerche internazionali supplementari
 
-Richiesta di ricerca supplementare
-
-a)30 Il depositante ha facoltà, in qualunque momento prima della scadenza di
+45bis.1 Richiesta di ricerca supplementare
+a)32 Il depositante ha facoltà, in qualunque momento prima della scadenza di
 22 mesi a decorrere dalla data di priorità, di richiedere che venga effettuata
 una ricerca internazionale supplementare nei confronti della domanda internazionale da parte di un’Amministrazione incaricata della ricerca internazionale competente ai sensi della regola 45bis.9. Tali richieste possono
 essere presentate nei confronti di più Amministrazioni.
 b)
 
-29
-30
+31
+32
 
 Una richiesta ai sensi del paragrafo a) («richiesta di ricerca supplementare»)
 deve essere presentata all’Ufficio internazionale e deve indicare:
 i) il nome e l’indirizzo del depositante e dell’eventuale mandatario, il
 titolo dell’invenzione, la data del deposito internazionale ed il numero
 della domanda internazionale;
-ii) l’Amministrazione incaricata della ricerca internazionale a cui si
-richiede di effettuare la ricerca internazionale supplementare («Amministrazione incaricata della ricerca supplementare»); e
 
 Abrogata dalla mod. adottata dall’Assemblea del PCT il 2 ott. 2013, con effetto dal
 1° lug. 2014 (RU 2014 2387).
@@ -4446,6 +4441,10 @@ deposito di una richiesta di ricerca internazionale supplementare ai sensi della
 
 Proprietà industriale
 
+ii)
+
+l’Amministrazione incaricata della ricerca internazionale a cui si
+richiede di effettuare la ricerca internazionale supplementare («Amministrazione incaricata della ricerca supplementare»); e
 iii) allorquando la domanda internazionale é stata depositata in una lingua
 che non é accettata da tale Amministrazione, se qualsiasi traduzione
 presentata all’Ufficio ricevente ai sensi della regola 12.3 oppure 12.4
@@ -4496,14 +4495,15 @@ nella gazzetta.
 c)
 
 La tassa di trattamento per una ricerca supplementare deve essere pagata
-all’Ufficio internazionale entro un mese a decorrere dalla data di ricevimento della richiesta di una ricerca supplementare. L’ammontare da pagare deve
-corrispondere all’ammontare applicabile alla data di pagamento.
+all’Ufficio internazionale entro un mese a decorrere dalla data di ricevimen-
 
 Tratt. di cooperazione in materia di brevetti. RE
 
-d)
-
 0.232.141.11
+
+to della richiesta di una ricerca supplementare. L’ammontare da pagare deve
+corrispondere all’ammontare applicabile alla data di pagamento.
+d)
 
 L’Ufficio internazionale rimborsa al depositante la tassa di trattamento della
 ricerca supplementare se, prima della trasmissione all’Amministrazione
@@ -4553,15 +4553,14 @@ b)
 
 Allorquando, al momento in cui devono essere pagate ai sensi delle regole 45bis.2.c) e 45bis.3.c), l’Ufficio internazionale accerta che la tassa di trattamento per una ricerca supplementare e la tassa di ricerca supplementare
 non sono state completamente pagate, detto Ufficio deve invitare il depositante a pagare l’ammontare richiesto per coprire tali tasse, unitamente alla
-tassa di mora di cui al paragrafo c), entro la scadenza di un mese a decorrere
-dalla data dell’invito.
-
 71
 
 0.232.141.11
 
 Proprietà industriale
 
+tassa di mora di cui al paragrafo c), entro la scadenza di un mese a decorrere
+dalla data dell’invito.
 c)
 
 Il pagamento di tasse in risposta ad un invito ai sensi del paragrafo b) deve
@@ -4919,7 +4918,7 @@ L’Ufficio internazionale comunica senza indugio agli Uffici designati, qualsia
 era compresa nella comunicazione di cui all’articolo 20, e ne dà notifica al
 depositante.
 
-c)31 L’Ufficio internazionale indirizza sollecitamente al depositante, dopo la scadenza di 28 mesi a decorrere dalla data di priorità, un avviso indicante:
+c)33 L’Ufficio internazionale indirizza sollecitamente al depositante, dopo la scadenza di 28 mesi a decorrere dalla data di priorità, un avviso indicante:
 i) gli Uffici designati che hanno richiesto che la comunicazione prevista
 nell’articolo 20 sia effettuata in virtù della regola 93bis.1 e la data di
 questa comunicazione a tali Uffici; e
@@ -4938,11 +4937,11 @@ Ogni Ufficio designato riceve, a richiesta, i rapporti di ricerca internazionale
 e le dichiarazioni di cui all’articolo 17.2)a) e le relative traduzioni secondo la
 regola 45.1.
 
-e)32 Se un Ufficio designato, prima della scadenza di 28 mesi a decorrere dalla
+e)34 Se un Ufficio designato, prima della scadenza di 28 mesi a decorrere dalla
 data di priorità, non ha chiesto all’Ufficio internazionale, conformemente
-31
+33
 
-32
+34
 
 78
 
@@ -5076,13 +5075,13 @@ Tratt. di cooperazione in materia di brevetti. RE
 
 0.232.141.11
 
-vii)33 laddove applicabile, un’indicazione che la domanda internazionale
+vii)35 laddove applicabile, un’indicazione che la domanda internazionale
 pubblicata contenga informazioni riguardanti una richiesta ai sensi della
 regola 26bis.3 di ripristino del diritto di priorità e la decisione dell’Ufficio ricevente circa tale richiesta.
-viii)34...
+viii)36...
 
-33
-34
+35
+36
 
 c)
 
@@ -5136,7 +5135,7 @@ Abrogato dala mod. adottata dall’Assemblea del PCT il 14 ott. 2015, con effett
 
 Proprietà industriale
 
-i)35 Se l’autorizzazione concessa dall’Ufficio ricevente, dall’amministrazione
+i)37 Se l’autorizzazione concessa dall’Ufficio ricevente, dall’amministrazione
 incaricata della ricerca internazionale o dall’Ufficio internazionale ad effettuare la rettifica di un evidente errore nella domanda internazionale di cui
 alla regola 91.1 viene ricevuta o, all’occorrenza, concessa dall’Ufficio internazionale dopo completamento della preparazione tecnica per la pubblicazione internazionale, sarà pubblicata una dichiarazione che rispecchi tutte le
 rettifiche, unitamente ai fogli contenenti tali rettifiche, o ai fogli sostitutivi
@@ -5158,7 +5157,7 @@ ogni commento riferiti a tale regola devono essere sollecitamente pubblicati
 dopo ricezione di tale richiesta di pubblicazione, e la pagina di copertina
 deve essere ripubblicata.
 
-l)36 su richiesta motivata da parte del depositante ricevuta dall’Ufficio internazionale prima del completamento della preparazione tecnica della pubblicazione internazionale, l’Ufficio internazionale esclude dalla pubblicazione
+l)38 su richiesta motivata da parte del depositante ricevuta dall’Ufficio internazionale prima del completamento della preparazione tecnica della pubblicazione internazionale, l’Ufficio internazionale esclude dalla pubblicazione
 una determinata informazione se accerta che:
 i) tale informazione non ha evidentemente lo scopo di informare il pubblico sulla domanda internazionale;
 ii) la pubblicazione di tale informazione pregiudicherebbe chiaramente gli
@@ -5167,12 +5166,12 @@ iii) non sussiste alcun interesse pubblico prevalente per l’accesso a tale
 informazione.
 La regola 26.4 si applica mutatis mutandis alla procedura che il depositante
 deve seguire per presentare le informazioni oggetto di una richiesta presentata in base al presente paragrafo.
-m)37 Quando l’Ufficio ricevente, l’Amministrazione incaricata della ricerca internazionale, l’Amministrazione incaricata della ricerca supplementare o
+m)39 Quando l’Ufficio ricevente, l’Amministrazione incaricata della ricerca internazionale, l’Amministrazione incaricata della ricerca supplementare o
 l’Ufficio internazionale accerta la presenza di informazioni che soddisfano i
 criteri di cui al paragrafo l), l’Ufficio o l’Amministrazione in questione può
-35
-36
 37
+38
+39
 
 82
 
@@ -5188,7 +5187,7 @@ Tratt. di cooperazione in materia di brevetti. RE
 0.232.141.11
 
 proporre al depositante di richiederne l’esclusione dalla pubblicazione internazionale conformemente al paragrafo l).
-n)38 Quando l’Ufficio internazionale ha escluso informazioni dalla pubblicazione
+n)40 Quando l’Ufficio internazionale ha escluso informazioni dalla pubblicazione
 internazionale conformemente al paragrafo l) e tali informazioni sono contenute negli archivi della domanda internazionale giacenti presso l’Ufficio ricevente, l’Amministrazione incaricata della ricerca internazionale, l’Amministrazione incaricata della ricerca supplementare o l’Amministrazione incaricata dell’esame preliminare internazionale, l’Ufficio internazionale ne
 informa prontamente l’Ufficio o l’Amministrazione in questione.
 48.3
@@ -5240,7 +5239,7 @@ tassa.
 Notifica della pubblicazione nazionale
 
 Se la pubblicazione della domanda internazionale da parte dell’Ufficio internazionale è regolata dall’articolo 64.3)c)ii), l’Ufficio nazionale notifica sollecitamente
-38
+40
 
 Introdotta dalla mod. adottata dall’Assemblea del PCT il 14 ott. 2015, in vigore dal
 1° lug. 2016 (RU 2016 3491).
@@ -5294,6 +5293,9 @@ ater) Ogni Stato contraente che, in conformità all’articolo 24.2), mantiene, 
 uno Stato designato, gli effetti previsti dall’articolo 11.3) anche se il depositante non consegna una copia della domanda internazionale alla scadenza del
 termine applicabile in virtù dell’articolo 22, notifica questo fatto all’Ufficio
 internazionale.
+
+84
+
 b)
 
 L’Ufficio internazionale pubblica sollecitamente nella gazzetta ogni notifica
@@ -5306,14 +5308,13 @@ queste devono essere notificate dallo Stato contraente all’Ufficio internazion
 modifica ha per oggetto l’esigenza di una traduzione in una lingua non prevista precedentemente, essa ha effetto soltanto per quelle domande internazionali che sono state depositate oltre due mesi dopo la pubblicazione della
 notifica nella gazzetta. Per gli altri casi, la data di applicazione della modifica è stabilita dallo Stato contraente.
 
-49.2
-84
-
-Lingue
-
 Tratt. di cooperazione in materia di brevetti. RE
 
+49.2
+
 0.232.141.11
+
+Lingue
 
 La lingua nella quale una traduzione può essere richiesta deve essere una lingua
 ufficiale dell’Ufficio designato. Se vi sono più lingue ufficiali, non possono essere
@@ -5321,9 +5322,9 @@ richieste traduzioni se la domanda internazionale è redatta in una di queste li
 Se vi sono più lingue ufficiali e vi è necessità di fornire una traduzione, il depositante può scegliere una qualsivoglia di queste lingue. Nonostante le disposizioni del
 presente paragrafo, se vi sono più lingue ufficiali ma la legislazione nazionale prescrive agli stranieri l’impiego di una determinata lingua ufficiale, una traduzione in
 questa lingua può essere richiesta.
-49.3
-
 Dichiarazioni secondo l’articolo 19; indicazioni secondo la regola 13bis.4
+
+49.3
 
 Ai fini dell’articolo 22 e della presente regola, ogni dichiarazione fatta secondo
 l’articolo 19.1) e ogni indicazione data secondo la regola 13bis.4 sono, fatte salve le
@@ -5338,12 +5339,12 @@ atti contemplati all’articolo 22.
 
 Contenuto e requisiti formali della traduzione
 
-a)39 Ai fini dell’articolo 22, la traduzione della domanda internazionale deve
+a)41 Ai fini dell’articolo 22, la traduzione della domanda internazionale deve
 contenere la descrizione (fatto salvo il paragrafo (abis)), le rivendicazioni,
 l’eventuale testo dei disegni e l’estratto. Inoltre, se l’Ufficio designato lo
 esige, fatti salvi i paragrafi (b), (cbis), ed (e), la traduzione deve anche:
 i) contenere la richiesta;
-ii)40 contenere le rivendicazioni depositate e le rivendicazioni modificate,
+ii)42 contenere le rivendicazioni depositate e le rivendicazioni modificate,
 se le rivendicazioni sono state modificate secondo l’articolo 19 (le
 rivendicazioni modificate devono essere fornite sotto forma di traduzione della serie completa di rivendicazioni presentate in virtù della
 regola 46.5(a) al fine di sostituire tutte le rivendicazioni inizialmente
@@ -5354,13 +5355,12 @@ descrizione riservata all’elenco di sequenze se codesta parte della descrizion
 regola 5.2.b).
 b)
 
-39
-40
+41
+42
 
 Ogni Ufficio designato che esige la consegna di una traduzione della richiesta rilascia gratuitamente ai depositanti degli esemplari del modulo di richiesta nella lingua della traduzione. La forma ed il contenuto del modulo di
 richiesta nella lingua della traduzione non devono differire da quelli della
 richiesta secondo le regole 3 e 4; in particolare, il modulo di richiesta nella
-lingua della traduzione non deve domandare informazioni che non figurano
 
 Nuovo testo giusta la mod. adottata dall’Assemblea del PCT il 29 set. 2010, in vigore dal
 1° lug. 2011 (RU 2011 4311).
@@ -5373,6 +5373,7 @@ Nuovo testo giusta la mod. adottata dall’Assemblea del PCT il 29 set. 2010, in
 
 Proprietà industriale
 
+lingua della traduzione non deve domandare informazioni che non figurano
 nella richiesta depositata. L’utilizzazione del modulo di richiesta nella lingua
 della traduzione è facoltativa.
 c)
@@ -5450,11 +5451,11 @@ compatibile con la legislazione nazionale applicabile dall’Ufficio designato,
 esso non si applica a quest’ultimo fintantoché rimane incompatibile con la
 suddetta legislazione, a condizione che l’Ufficio in questione ne informi
 l’Ufficio internazionale entro e non oltre il 31 dicembre 1991. L’Ufficio
-internazionale pubblica sollecitamente nella gazzetta le informazioni ricevute.41
+internazionale pubblica sollecitamente nella gazzetta le informazioni ricevute.43
 
 49.6
 
-Ripristino dei diritti in seguito all’incapacità di attuare le procedure previste dall’articolo 2242
+Ripristino dei diritti in seguito all’incapacità di attuare le procedure previste dall’articolo 2244
 
 a)
 
@@ -5471,8 +5472,8 @@ i) due mesi a decorrere dalla data di rimozione della causa che ha impedito il r
 ii) 12 mesi a decorrere dalla data di scadenza dei termini applicabili
 secondo l’articolo 22, oppure
 
-41
-42
+43
+44
 
 Nota dell’editore: Queste informazioni sono anche pubblicate sul sito web dell’OMPI
 sotto: www.wipo.int/pct/en/texts/reservations/res_incomp.html.
@@ -5525,7 +5526,7 @@ con la legislazione applicata dall’Ufficio designato, tali paragrafi non sono
 applicabili nei confronti di tale Ufficio designato per tutto il periodo in cui
 perdura la loro incompatibilità con tale legislazione, fermo restando che il
 suddetto Ufficio ne informi l’Ufficio internazionale entro il 1° gennaio 2003.
-L’Ufficio internazionale provvede sollecitamente a pubblicare le informazioni ricevute nella gazzetta.43
+L’Ufficio internazionale provvede sollecitamente a pubblicare le informazioni ricevute nella gazzetta.45
 
 Regola 49bis
 
@@ -5534,7 +5535,7 @@ nazionale
 
 49bis.1 Scelta di taluni titoli di protezione
 
-43
+45
 
 88
 
@@ -5668,12 +5669,12 @@ Se, alla data del 5 ottobre 2005, i paragrafi a) a d) risultano incompatibili
 con la legislazione nazionale applicata dall’Ufficio designato, tali paragrafi
 non si applicano nei confronti di tale Ufficio per tutto il periodo in cui continuano a risultare incompatibili con tale legislazione, a condizione che il suddetto Ufficio ne informi l’Ufficio internazionale entro il 5 aprile 2006. Le
 informazioni ricevute devono essere sollecitamente pubblicate nella gazzetta
-da parte dell’Ufficio internazionale.44
+da parte dell’Ufficio internazionale.46
 
 49ter.2 Ripristino del diritto di priorità da parte di un Ufficio designato
 a)
 
-44
+46
 
 90
 
@@ -5695,12 +5696,12 @@ Tratt. di cooperazione in materia di brevetti. RE
 
 Tutti gli Uffici designati devono applicare almeno uno di tali criteri e possono applicarli entrambi.
 
-45
+47
 
 b)
 
 Una richiesta ai sensi del paragrafo a) deve:
-i)45 essere depositata presso l’Ufficio designato entro un lasso di tempo di
+i)47 essere depositata presso l’Ufficio designato entro un lasso di tempo di
 un mese a partire dal lasso di tempo applicabile ai sensi dell’articolo 22
 oppure, nel caso in cui il depositante invia all’Ufficio designato la
 richiesta esplicita di cui all’articolo 23.2), entro un mese a decorrere
@@ -5758,7 +5759,7 @@ Nuovo testo giusta la mod. adottata dall’Assemblea del PCT il 30 set. 2014, in
 Proprietà industriale
 
 informazioni ricevute devono essere sollecitamente pubblicate nella gazzetta
-da parte dell’Ufficio internazionale.46
+da parte dell’Ufficio internazionale.48
 Regola 50
 50.1
 
@@ -5814,25 +5815,25 @@ traduzione
 
 I termini di cui all’articolo 25.2)a) scadono contemporaneamente ai termini stabiliti
 dalla regola 51.1.
-Regola 51bis
-51bis.1
 
-46
+48
 
 92
-
-Talune esigenze nazionali ammesse in virtù dell’articolo 27
-
-Talune esigenze nazionali ammesse
 
 Nota dell’editore: Queste informazioni sono anche pubblicate sul sito web dell’OMPI
 sotto: www.wipo.int/pct/en/texts/reservations/res_incomp.html.
 
 Tratt. di cooperazione in materia di brevetti. RE
 
-47
+Regola 51bis
 
 0.232.141.11
+
+Talune esigenze nazionali ammesse in virtù dell’articolo 27
+
+51bis.1 Talune esigenze nazionali ammesse
+
+49
 
 a)
 
@@ -5846,7 +5847,7 @@ iii) qualsiasi documento atto ad attestare il diritto del depositante a rivendic
 il depositante che aveva presentato la domanda precedente oppure
 quando il nome del depositante é mutato a decorrere dalla data in cui
 era stata depositata la domanda precedente;
-iv)47 quando la domanda internazionale designa uno Stato la cui legislazione
+iv)49 quando la domanda internazionale designa uno Stato la cui legislazione
 nazionale richiede, il 9 ottobre 2012, che sia presentato un giuramento o
 una dichiarazione d’invenzione, qualsiasi documento contenente un
 giuramento o una dichiarazione d’invenzione;
@@ -5880,9 +5881,6 @@ d)
 La legislazione nazionale applicabile da parte dell’Ufficio designato può
 esigere, in conformità all’articolo 27.2)ii), che la traduzione della domanda
 internazionale consegnata dal depositante in virtù dell’articolo 22 sia:
-i) verificata dal depositante o dalla persona che ha tradotto la domanda
-internazionale in una dichiarazione precisante che, a sua conoscenza, la
-traduzione è completa e fedele;
 
 Nuovo testo giusta la mod. adottata dall’Assemblea del PCT il 9 ott. 2012, in vigore dal
 1° gen. 2013 (RU 2013 823).
@@ -5890,12 +5888,16 @@ Nuovo testo giusta la mod. adottata dall’Assemblea del PCT il 9 ott. 2012, in 
 93
 
 0.232.141.11
+i)
 ii)
 
 e)
 
 Proprietà industriale
 
+verificata dal depositante o dalla persona che ha tradotto la domanda
+internazionale in una dichiarazione precisante che, a sua conoscenza, la
+traduzione è completa e fedele;
 certificata da una pubblica autorità o da un traduttore giurato, ma unicamente quando l’Ufficio designato può avere ragionevoli dubbi
 sull’accuratezza della traduzione.
 
@@ -5914,7 +5916,7 @@ presentare, nel caso di una parte della descrizione, delle rivendicazioni
 o dei disegni, un’indicazione sul punto in cui é contenuta tale parte
 nella traduzione del documento di priorità.
 
-f)48 ...
+f)50 ...
 51bis.2 Casi in cui non è obbligatoria la presentazione di documenti o di prove
 L’Ufficio designato, salvo quando esistano ragionevoli dubbi circa la veracità delle indicazioni o della dichiarazione in oggetto, non esige alcun documento o prova:
 i) riguardanti l’identità dell’inventore (regola 51bis.1.a)i)) (diversi da un
@@ -5925,8 +5927,7 @@ all’Ufficio designato;
 ii) riguardanti il diritto del depositante, alla data del deposito internazionale, a richiedere ed a ottenere un brevetto (regola 51bis.1.a)ii)), se una
 dichiarazione in tal senso, in conformità con la regola 4.17.ii), é contenuta nella richiesta oppure é sottoposta direttamente all’Ufficio designato;
 iii) riguardanti il diritto del depositante, alla data del deposito internazionale, a rivendicare la priorità di una domanda precedente (regola
-51bis.1.a)iii)), se una dichiarazione in tal senso, in conformità con la regola 4.17.iii), è contenuta nella richiesta oppure è sottoposta direttamente all’Ufficio designato;
-48
+50
 
 94
 
@@ -5937,9 +5938,10 @@ Tratt. di cooperazione in materia di brevetti. RE
 
 0.232.141.11
 
+51bis.1.a)iii)), se una dichiarazione in tal senso, in conformità con la regola 4.17.iii), è contenuta nella richiesta oppure è sottoposta direttamente all’Ufficio designato;
 iv) contenenti un giuramento o una dichiarazione di invenzione (regola
 51bis.1.a)iv)), se una dichiarazione d’invenzione, in conformità con la
-regola 4.17.iv), è contenuta nella richiesta oppure è sottoposta direttamente all’Ufficio designato.49
+regola 4.17.iv), è contenuta nella richiesta oppure è sottoposta direttamente all’Ufficio designato.51
 b)
 
 Quando la legislazione nazionale applicabile esige che le domande internazionali siano depositate dall’inventore, l’Ufficio designato, salvo nel caso in
@@ -5960,13 +5962,13 @@ quanto riguarda un qualsiasi punto di tale paragrafo, con la legislazione
 nazionale applicata dall’Ufficio designato, il paragrafo a) non si applica nei
 confronti di tale Ufficio per quanto riguarda tale punto per tutta la durata in
 cui continua a risultare incompatibile con tale legislazione, fermo restando
-che il suddetto Ufficio ne informi l’Ufficio internazionale entro il 30 novembre 2000. L’Ufficio internazionale pubblica sollecitamente le informazioni ricevute nella gazzetta.50
+che il suddetto Ufficio ne informi l’Ufficio internazionale entro il 30 novembre 2000. L’Ufficio internazionale pubblica sollecitamente le informazioni ricevute nella gazzetta.52
 
 51bis.3 Possibilità di soddisfare le esigenze nazionali
 a)
 
-49
-50
+51
+52
 
 Se una delle esigenze di cui alla regola 51bis.1.a)i) a iv) e c) a e), o qualsiasi
 altra esigenza della legislazione nazionale applicabile da parte dell’Ufficio
@@ -5975,7 +5977,6 @@ oppure 2), non è già soddisfatta entro il termine applicabile all’osservanza
 delle esigenze secondo l’articolo 22, l’Ufficio designato invita il depositante
 a soddisfare tale esigenza entro un termine che non deve risultare inferiore a
 due mesi a decorrere dalla data dell’invito. Ogni Ufficio designato può
-richiedere al depositante il pagamento di una tassa per ottemperare alle esigenze nazionali in risposta all’invito.
 
 Nuovo testo giusta la mod. adottata dall’Assemblea del PCT il 9 ott. 2012, in vigore dal
 1° gen. 2013 (RU 2013 823).
@@ -5988,6 +5989,7 @@ sotto: www.wipo.int/pct/en/texts/reservations/res_incomp.html.
 
 Proprietà industriale
 
+richiedere al depositante il pagamento di una tassa per ottemperare alle esigenze nazionali in risposta all’invito.
 b)
 
 Quando nessuna esigenza della legislazione nazionale applicabile
@@ -6001,10 +6003,14 @@ c)
 Se, alla data del 17 marzo 000, il paragrafo a) non é compatibile con la legislazione nazionale applicata dall’Ufficio designato in rapporto ai termini di
 scadenza di cui a tale paragrafo, il suddetto paragrafo non si applica nei confronti di tale Ufficio per quanto riguarda tale scadenza per tutta la durata in
 cui il suddetto paragrafo continua ad essere incompatibile con tale legislazione, fermo restando il fatto che il suddetto Ufficio ne informi l’Ufficio internazionale entro il 30 novembre 2000. L’Ufficio internazionale pubblica
-sollecitamente le informazioni ricevute nella gazzetta.51
+sollecitamente le informazioni ricevute nella gazzetta.53
 
 Regola 52
 52.1
+
+53
+
+96
 
 Modifica delle rivendicazioni, della descrizione e dei disegni presso
 gli Uffici designati
@@ -6030,23 +6036,21 @@ deposito di modifiche in caso di esame di domande nazionali in seguito a
 una richiesta speciale, a condizione che questo termine non scada prima della scadenza del termine applicabile secondo il paragrafo a) o a condizione
 che questo momento non preceda la scadenza di quest’ultimo termine.
 
-Parte C:
-Regole relative al capitolo II del Trattato
-Regola 53
-53.1
-51
-
-96
-
-Richiesta di esame preliminare internazionale
-
-Forma della presentazione
 Nota dell’editore: Queste informazioni sono anche pubblicate sul sito web dell’OMPI
 sotto: www.wipo.int/pct/en/texts/reservations/res_incomp.html.
 
 Tratt. di cooperazione in materia di brevetti. RE
 
 0.232.141.11
+
+Parte C:
+Regole relative al capitolo II del Trattato
+Regola 53
+53.1
+
+Richiesta di esame preliminare internazionale
+
+Forma della presentazione
 
 a)
 
@@ -6107,25 +6111,23 @@ titolo dell’invenzione, la data del deposito internazionale (qualora il deposi
 sia a conoscenza) e il numero della domanda internazionale o, qualora il depositante
 non sia a conoscenza di tale numero, il nome dell’Ufficio ricevente presso il quale è
 stata depositata la domanda internazionale.
+97
+
+0.232.141.11
 53.7
+
+Proprietà industriale
 
 Elezione di Stati
 
 Il deposito di una domanda di esame preliminare internazionale costituisce l’elezione di tutti gli Stati contraenti designati che sono vincolati dal capitolo II del
 Trattato.
-
-97
-
-0.232.141.11
-
 53.8
-
-Proprietà industriale
 
 Firma
 
 La richiesta di esame preliminare internazionale deve essere firmata dal depositante
-o, se vi sono più depositanti, da tutti i depositanti che la presentano.52
+o, se vi sono più depositanti, da tutti i depositanti che la presentano.54
 53.9
 
 Dichiarazione riguardante le modifiche
@@ -6134,8 +6136,8 @@ a)
 
 Qualora si siano effettuate delle modifiche in virtù dell’articolo 19, la
 dichiarazione riguardante le modifiche deve indicare se, ai fini dell’esame
-preliminare internazionale, il depositante desidera che queste modifiche:53
-i)54 siano tenute in considerazione, nel qual caso una copia delle modifiche
+preliminare internazionale, il depositante desidera che queste modifiche:55
+i)56 siano tenute in considerazione, nel qual caso una copia delle modifiche
 e della lettera richiesta in virtù della regola 46.5(b) deve preferibilmente
 essere presentata unitamente alla richiesta di esame preliminare internazionale; o
 ii) siano considerate nulle mediante una modifica effettuata in virtù
@@ -6157,9 +6159,9 @@ deve indicare questo fatto.
 Regola 54
 54.1
 
-52
-53
 54
+55
+56
 
 98
 
@@ -6177,9 +6179,6 @@ regola 18.l.a) e b).
 b)
 
 L’Amministrazione incaricata dell’esame preliminare internazionale domanda, nei casi indicati nelle istruzioni amministrative, all’Ufficio ricevente o,
-se la domanda internazionale è stata depositata presso l’Ufficio internazionale che agisce in quanto Ufficio ricevente, all’Ufficio nazionale dello Stato
-contraente interessato o all’Ufficio che agisce per tale Stato di risolvere la
-questione se il depositante è domiciliato nello Stato contraente dove egli pre-
 
 Nuovo testo giusta la mod. adottata dall’Assemblea del PCT il 9 ott. 2012, in vigore dal
 1° gen. 2013 (RU 2013 823).
@@ -6192,7 +6191,10 @@ Tratt. di cooperazione in materia di brevetti. RE
 
 0.232.141.11
 
-tende avere il domicilio o se è cittadino dello Stato contraente del quale pretende avere la nazionalità. L’Amministrazione incaricata dell’esame preliminare internazionale informa il depositante di ogni richiesta fatta in tal senso. Il depositante ha la possibilità di presentare le proprie argomentazioni
+se la domanda internazionale è stata depositata presso l’Ufficio internazionale che agisce in quanto Ufficio ricevente, all’Ufficio nazionale dello Stato
+contraente interessato o all’Ufficio che agisce per tale Stato di risolvere la
+questione se il depositante è domiciliato nello Stato contraente dove egli pretende avere il domicilio o se è cittadino dello Stato contraente del quale pretende avere la nazionalità. L’Amministrazione incaricata dell’esame preliminare internazionale informa il depositante di ogni richiesta fatta in tal
+senso. Il depositante ha la possibilità di presentare le proprie argomentazioni
 direttamente all’Ufficio nazionale. Quest’ultimo risolve la questione senza
 indugio.
 54.2
@@ -6241,18 +6243,17 @@ Qualsiasi domanda di esame preliminare internazionale presentata dopo la
 scadenza dei termini applicabili in virtù del paragrafo a) è considerata come
 non presentata e l’Amministrazione incaricata dell’esame preliminare redige
 una dichiarazione in tal senso.
+99
 
+0.232.141.11
 Regola 55
 55.1
+
+Proprietà industriale
 
 Lingue (esame preliminare internazionale)
 
 Lingua della richiesta di esame preliminare internazionale
-99
-
-0.232.141.11
-
-Proprietà industriale
 
 La richiesta di esame preliminare internazionale deve essere presentata nella lingua
 della domanda internazionale o, se la domanda internazionale è stata depositata in
@@ -6293,8 +6294,7 @@ c)
 Qualora una prescrizione di cui ai paragrafi a), abis) e ater) non sia rispettata e
 qualora non si applichi il paragrafo b), l’Amministrazione incaricata
 dell’esame preliminare internazionale invita il depositante a presentare la
-traduzione richiesta o la rettifica richiesta, a seconda del caso, entro un termine ragionevole tenuto conto delle circostanze. Tale termine deve essere di
-almeno un mese a decorrere dalla data dell’invito. Esso può essere prorogato
+traduzione richiesta o la rettifica richiesta, a seconda del caso, entro un ter-
 
 100
 
@@ -6302,6 +6302,8 @@ Tratt. di cooperazione in materia di brevetti. RE
 
 0.232.141.11
 
+mine ragionevole tenuto conto delle circostanze. Tale termine deve essere di
+almeno un mese a decorrere dalla data dell’invito. Esso può essere prorogato
 in qualsiasi momento dall’Amministrazione incaricata dell’esame preliminare internazionale prima che una decisione sia presa.
 d)
 
@@ -6332,7 +6334,7 @@ deve essere redatta nella lingua di tale traduzione. Qualora una tale modifica
 o lettera sia stata o sia presentata in un’altra lingua, una traduzione deve
 altresì essere trasmessa.
 
-55
+57
 
 c)
 
@@ -6349,7 +6351,7 @@ d)
 Se il depositante non risponde all’invito di presentare una modifica nella lingua richiesta entro il termine di cui al paragrafo (c), la modifica non è presa
 in considerazione ai fini dell’esame preliminare internazionale. Se il depositante non risponde all’invito di presentare una lettera di cui al paragrafo (a)
 nella lingua richiesta, entro il termine di cui al paragrafo (c), non è necessario che la modifica sia presa in considerazione ai fini dell’esame preliminare
-internazionale.55
+internazionale.57
 
 Nuovo testo giusta la mod. adottata dall’Assemblea del PCT il 29 set. 2010, in vigore dal
 1° lug. 2011 (RU 2011 4311).
@@ -6807,7 +6809,7 @@ Tratt. di cooperazione in materia di brevetti. RE
 
 zione internazionale della domanda internazionale, delle indicazioni relative alla
 domanda di esame preliminare internazionale e agli Stati eletti interessati, in conformità alle direttive amministrative.
-Regola 6256
+Regola 6258
 
 62.1
 
@@ -6856,7 +6858,7 @@ dell’esame preliminare internazionale
 62bis.1 Traduzioni e osservazioni
 a)
 
-56
+58
 
 Dietro richiesta dell’Amministrazione incaricata dell’esame preliminare
 internazionale, il parere scritto stabilito in virtù della regola 43bis.1, qualora
@@ -6999,7 +7001,7 @@ Regola 66
 66.1
 
 Procedura in seno all’Amministrazione incaricata dell’esame
-preliminare internazionale57
+preliminare internazionale59
 
 Base dell’esame preliminare internazionale
 
@@ -7038,7 +7040,7 @@ rapporto di ricerca internazionale.
 66.1bis Parere scritto dell’Amministrazione incaricata della ricerca internazionale
 a)
 
-57
+59
 
 112
 
@@ -7060,7 +7062,7 @@ alla procedura che la riguarda nei confronti dei pareri scritti stabiliti in vir
 della regola 43bis.1 dall’Amministrazione incaricata della ricerca internazionale o dalle Amministrazioni indicate nella notifica, a condizione che tale
 notifica non sia applicabile nel caso in cui l’Ufficio nazionale oppure
 l’organizzazione intergovernativa che ha agito in qualità di Amministrazione
-incaricata della ricerca internazionale, agisca altresì in qualità di Amministrazione incaricata dell’esame preliminare internazionale. L’Ufficio internazionale pubblica senza indugio qualsiasi notifica di questo tipo nella gazzetta.58
+incaricata della ricerca internazionale, agisca altresì in qualità di Amministrazione incaricata dell’esame preliminare internazionale. L’Ufficio internazionale pubblica senza indugio qualsiasi notifica di questo tipo nella gazzetta.60
 
 c)
 
@@ -7083,7 +7085,7 @@ di ricerca dopo la data in cui il rapporto di ricerca internazionale è stato re
 meno che essa ritenga la ricerca priva di interesse. Se l’amministrazione constata che
 sussiste una delle situazioni di cui all’articolo 34.3) o 4) o alla regola 66.1.e), la
 ricerca supplementare verte esclusivamente sulle parti della domanda internazionale
-oggetto dell’esame preliminare internazionale.59
+oggetto dell’esame preliminare internazionale.61
 66.2
 
 Parere scritto dell’Amministrazione incaricata dell’esame preliminare
@@ -7091,8 +7093,8 @@ internazionale
 
 a)
 
-58
-59
+60
+61
 
 Se l’Amministrazione incaricata dell’esame preliminare internazionale:
 i) stima che esista una delle situazioni di cui all’articolo 34.4);
@@ -7251,7 +7253,7 @@ mutandis. L’insieme delle rivendicazioni presentato ai sensi della regola 46.5
 rivendicazioni depositate originariamente o modificate precedentemente
 secondo gli articoli 19 oppure 34, a seconda del caso.
 
-66.960 ...
+66.962 ...
 Regola 67
 67.1
 
@@ -7264,7 +7266,7 @@ l’esame preliminare internazionale in merito a una domanda internazionale se e
 quanto l’oggetto della domanda è uno dei seguenti:
 i)
 
-60
+62
 
 116
 
@@ -7491,7 +7493,7 @@ Regola 70
 
 Rapporto preliminare internazionale sulla brevettabilità stabilito
 dall’Amministrazione incaricata dell’esame preliminare
-internazionale (rapporto d’esame internazionale)61
+internazionale (rapporto d’esame internazionale)63
 
 Definizione
 
@@ -7519,10 +7521,10 @@ questa modifica non fosse stata effettuata e precisa questo fatto. Esso indica
 inoltre i motivi per cui detta Amministrazione considera che la modifica
 oltrepassa i limiti di detta esposizione.
 
-cbis)62 Se le rivendicazioni, la descrizione o i disegni sono stati modificati ma se il
+cbis)64 Se le rivendicazioni, la descrizione o i disegni sono stati modificati ma se il
 foglio o i fogli sostitutivi non erano corredati da una lettera che indicasse la
-base della modifica nella domanda così come è stata depositata, ai sensi del61
-62
+base della modifica nella domanda così come è stata depositata, ai sensi del63
+64
 
 120
 
@@ -7554,7 +7556,7 @@ errore manifesto non é presa in considerazione in conformità alla regola 66.4b
 contrario l’Amministrazione incaricata dell’esame preliminare internazionale ne darà notifica all’Ufficio internazionale e l’Ufficio internazionale
 procederà come previsto dalle direttive amministrative.
 
-f)63 Il rapporto indica la data in cui è stata eseguita una ricerca supplementare ai
+f)65 Il rapporto indica la data in cui è stata eseguita una ricerca supplementare ai
 sensi della regola 66.1ter o che la ricerca supplementare non è stata eseguita.
 70.3
 
@@ -7595,7 +7597,7 @@ Dichiarazione secondo l’articolo 35.2)
 
 a)
 
-63
+65
 
 La dichiarazione menzionata nell’articolo 35.2) consiste in un «SI» o in un
 «NO», o nell’equivalente di queste parole nella lingua del rapporto, o in un
@@ -7758,14 +7760,14 @@ che indichi la base della modifica nella domanda così come è stata
 depositata e il rapporto sia stato stabilito come se la modifica non fosse
 stata effettuata e contenga l’indicazione di cui alla regola 70.2(cbis).
 In tale caso, il foglio sostitutivo sostituito o revocato deve essere segnato
-come previsto dalle direttive amministrative.64
+come previsto dalle direttive amministrative.66
 
 70.17 Lingue del rapporto e degli allegati
 Il rapporto ed ogni allegato sono redatti nella lingua della pubblicazione della
 domanda internazionale alla quale essi si riferiscono oppure, se l’esame preliminare
 internazionale è effettuato conformemente alla regola 55.2, sulla base di una traduzione della domanda internazionale, nella lingua di tale traduzione.
 
-64
+66
 
 124
 
@@ -7963,14 +7965,14 @@ i)
 ogni riferimento all’Ufficio designato o allo Stato designato sia inteso come
 riferimento all’Ufficio eletto o allo Stato eletto;
 
-ii)65 ogni riferimento nelle suddette regole all’articolo 22, all’articolo 23.2) o
+ii)67 ogni riferimento nelle suddette regole all’articolo 22, all’articolo 23.2) o
 all’articolo 24.2) sia inteso come riferimento all’articolo 39.1), all’articolo 40.2) o all’articolo 39.3);
 iii) le parole «le domande internazionali che sono state depositate» quali figurano nella regola 49.1.c) siano sostituite dalle parole «una richiesta di esame
 preliminare internazionale che é stata presentata»;
 iv) ai fini dell’articolo 39.1), se é stato redatto un rapporto di esame preliminare
 internazionale, la traduzione di una modifica effettuata in virtù dell’articolo 19 sia richiesta soltanto se tale modifica è allegata al rapporto;
 
-65
+67
 
 Nuovo testo giusta la mod. adottata dall’Assemblea del PCT il 30 set. 2014, in vigore dal
 1° lug. 2015 (RU 2015 4287).
@@ -8304,7 +8306,7 @@ che, all’occorrenza, sono stati indicati in tale notifica; oppure
 ii) anche se questo Ufficio o questa organizzazione internazionale non ha
 inviato notifica all’Ufficio internazionale in virtù del paragrafo d).
 
-82.266 ...
+82.268 ...
 Regola 82bis
 
 Giustificazione da parte dello Stato designato o eletto dei ritardi
@@ -8312,7 +8314,7 @@ nell’osservanza di taluni termini
 
 82bis.1 Significato di «termine» nell’articolo 48.2)
 Il riferimento a «un termine» nell’articolo 48.2) deve intendersi come riferimento:
-66
+68
 
 132
 
@@ -8396,9 +8398,9 @@ mancante considerata non sia presa in considerazione ai fini della procedura
 nazionale davanti a questi Uffici, nel qual caso tale parte deve considerarsi
 come non presentata e questi Uffici non devono trattare la domanda internazionale come se la data del deposito internazionale fosse stata rettificata.
 
-Regola 82quater 67 Giustificazione dei ritardi nell’osservanza di termini
+Regola 82quater 69 Giustificazione dei ritardi nell’osservanza di termini
 82quater.1 Giustificazione dei ritardi nell’osservanza di termini
-a)68 Ogni parte interessata può produrre la prova che un termine previsto nel Regolamento d’esecuzione per l’espletamento di un atto nei confronti
+a)70 Ogni parte interessata può produrre la prova che un termine previsto nel Regolamento d’esecuzione per l’espletamento di un atto nei confronti
 dell’Ufficio ricevente, all’Amministrazione incaricata della ricerca internazionale, all’Amministrazione incaricata della ricerca supplementare,
 all’Amministrazione incaricata dell’esame preliminare internazionale o
 all’Ufficio internazionale, non è stato osservato per causa di guerra, rivoluzione, disordini civili, sciopero, catastrofe naturale, indisponibilità generale
@@ -8406,8 +8408,8 @@ dei servizi di comunicazione elettronica o per altri motivi analoghi, nella loca
 ragionevolmente possibile.
 b)
 
-67
-68
+69
+70
 
 134
 
@@ -8512,7 +8514,7 @@ Gazzetta
 
 Contenuto
 
-La gazzetta di cui all’articolo 55.4) contiene:69
+La gazzetta di cui all’articolo 55.4) contiene:71
 i)
 
 per ogni domanda internazionale pubblicata, le indicazioni stabilite dalle direttive amministrative riprese dalla pagina di copertina della pubblicazione
@@ -8525,11 +8527,11 @@ la tabella delle tasse da pagare agli Uffici riceventi, all’Ufficio internazio
 
 iii) le notificazioni la cui pubblicazione è prescritta dal Trattato o dal presente
 Regolamento d’esecuzione;
-iv)70 le informazioni relative agli atti adempiti presso gli Uffici designati ed eletti
+iv)72 le informazioni relative agli atti adempiti presso gli Uffici designati ed eletti
 che sono notificate all’Ufficio internazionale ai sensi della regola 95.1 riguardanti le domande internazionali pubblicate;
-69
+71
 
-70
+72
 
 136
 
@@ -8900,7 +8902,7 @@ Se più mandatari rappresentano il medesimo o i medesimi depositanti, ogni
 atto compiuto da uno qualsiasi di questi mandatari o nei suoi confronti ha gli
 effetti di un atto compiuto da detto o da detti depositanti o nei loro confronti.
 
-c)71 Fatta salva la regola 90bis.5, seconda frase, ogni atto effettuato da un rappresentante comune o dal suo mandatario o nei loro confronti ha gli effetti di un
+c)73 Fatta salva la regola 90bis.5, seconda frase, ogni atto effettuato da un rappresentante comune o dal suo mandatario o nei loro confronti ha gli effetti di un
 atto compiuto da tutti i depositanti o nei loro confronti.
 90.4
 
@@ -8929,7 +8931,7 @@ d)
 
 Fatto salvo il paragrafo e), qualsiasi Ufficio ricevente, qualsiasi Amministrazione incaricata della ricerca internazionale, qualsiasi Amministrazione
 
-71
+73
 
 142
 
@@ -8977,7 +8979,7 @@ ricerca internazionale, qualsiasi Amministrazione competente nel condurre
 ricerche supplementari può ricusare la prescrizione in conformità al paragrafo a)ii) secondo il quale una copia della procura generale deve essere
 allegata alla richiesta, alla domanda o ad una dichiarazione separata, a seconda del caso.
 
-d)72 Nonostante il paragrafo c), allorquando il mandatario presenta una dichiarazione di ritiro di cui alle regole da 90bis.1 a 90bis.4 all’Ufficio ricevente,
+d)74 Nonostante il paragrafo c), allorquando il mandatario presenta una dichiarazione di ritiro di cui alle regole da 90bis.1 a 90bis.4 all’Ufficio ricevente,
 all’Amministrazione incaricata della ricerca supplementare, all’Amministrazione incaricata dell’esame preliminare internazionale o all’Ufficio Internazionale, a seconda del caso, una copia della procura generale deve essere
 presentata a tale Ufficio, a tali Amministrazioni o all’Ufficio internazionale.
 90.6
@@ -8986,7 +8988,7 @@ Revoca e rinuncia
 
 a)
 
-72
+74
 
 Ogni designazione di un mandatario o di un rappresentante comune può
 essere revocata dalle persone che hanno effettuato la designazione o dai loro
@@ -9157,7 +9159,7 @@ annota la data del ricevimento e la trasmette sollecitamente all’Ufficio inter
 Qualsiasi dichiarazione di ritiro contemplata in una delle regole 90bis.1 − 90bis.4
 deve essere firmata dal depositante o, nel caso di più depositanti, da ciascuno di essi.
 Uno dei depositanti che è considerato come rappresentante comune in virtù della
-regola 90.2.b) non è abilitato a firmare tale dichiarazione a nome degli altri depositanti.73
+regola 90.2.b) non è abilitato a firmare tale dichiarazione a nome degli altri depositanti.75
 90bis.6 Effetto di un ritiro
 a)
 
@@ -9184,7 +9186,7 @@ domanda internazionale.
 90bis.7 Facoltà secondo l’articolo 37.4)b)
 a)
 
-73
+75
 
 146
 
@@ -9403,12 +9405,12 @@ se il documento viene preso in considerazione nella procedura internazionale, l�
 
 Lingue
 
-a)74 Fatte salve le regole 55.1 e 55.3 e il paragrafo (b) della presente regola, qualsiasi lettera o qualsiasi documento presentato dal depositante all’Amministrazione incaricata della ricerca internazionale oppure all’Amministrazione incaricata dell’esame preliminare internazionale deve essere redatto
+a)76 Fatte salve le regole 55.1 e 55.3 e il paragrafo (b) della presente regola, qualsiasi lettera o qualsiasi documento presentato dal depositante all’Amministrazione incaricata della ricerca internazionale oppure all’Amministrazione incaricata dell’esame preliminare internazionale deve essere redatto
 nella lingua della domanda internazionale cui si riferisce. Se tuttavia una
 traduzione della domanda internazionale è stata trasmessa in virtù della
 regola 23.1(b) oppure presentata in virtù della regola 55.2, deve usarsi la lingua di tale traduzione.
 
-74
+76
 
 150
 
@@ -9430,7 +9432,7 @@ c)
 
 [Soppresso]
 
-d)75 Ogni lettera indirizzata dal depositante all’Ufficio internazionale deve essere
+d)77 Ogni lettera indirizzata dal depositante all’Ufficio internazionale deve essere
 redatta in francese, inglese o in un’altra lingua di pubblicazione autorizzata
 dalle istruzioni amministrative.
 e)
@@ -9450,7 +9452,7 @@ corrispondenza trasmessa dalla prima arriva normalmente a destinazione entro due
 giorni dalla sua consegna, sia quando non esiste un servizio di posta aerea.
 92.4
 
-75
+77
 
 Utilizzazione di telegrafi, telescriventi, telefax, ecc.
 
@@ -9530,19 +9532,18 @@ essere disponibili a ricevere un documento siffatto mediante tale mezzo e a
 meno che l’Ufficio internazionale ne abbia effettuato la pubblicazione nella
 gazzetta.
 
+152
+
+Tratt. di cooperazione in materia di brevetti. RE
+
 Regola 92bis
+
+0.232.141.11
 
 Registrazione di cambiamenti relativi a talune indicazioni della
 richiesta o della domanda di esame preliminare internazionale
 
 92bis.l Registrazione dei cambiamenti da parte dell’Ufficio internazionale
-
-152
-
-Tratt. di cooperazione in materia di brevetti. RE
-
-0.232.141.11
-
 a)
 
 A richiesta del depositante o dell’Ufficio ricevente, l’Ufficio internazionale
@@ -9595,23 +9596,24 @@ Riproduzioni
 
 Ai fini della presente regola, gli archivi, le copie ed i registri possono essere conservati sotto forma di riproduzioni fotografiche, elettroniche o di altro genere, a condizione che tali riproduzioni soddisfino i requisiti di cui alle regole 93.1 a 93.3 per ciò
 che concerne la conservazione di archivi, copie e registri.
+
+153
+
+0.232.141.11
 Regola 93bis
+
+Proprietà industriale
 
 Modalità di comunicazione dei documenti
 
 93bis.1 Comunicazione su richiesta; comunicazione tramite una biblioteca digitale
 a)
 
-Quando il Trattato, questo Regolamento d’esecuzione o le direttive amministrative prevedono la comunicazione, la notifica o la trasmissione («comunicazione») di una domanda internazionale, di una notifica, di una comunica153
-
-0.232.141.11
-
-Proprietà industriale
-
-zione, di corrispondenza o di altro documento («documento») da parte
+Quando il Trattato, questo Regolamento d’esecuzione o le direttive amministrative prevedono la comunicazione, la notifica o la trasmissione («comunicazione») di una domanda internazionale, di una notifica, di una comunicazione, di corrispondenza o di altro documento («documento») da parte
 dell’Ufficio internazionale a qualsiasi Ufficio designato o eletto, tale comunicazione viene effettuata unicamente su richiesta dell’Ufficio interessato e
 nel momento indicato da questo Ufficio. Tale domanda può essere presentata
 nei confronti di qualsiasi documento o di una o più categorie di documenti.
+
 b)
 
 Qualsiasi comunicazione contemplata nel paragrafo a) è considerata, se
@@ -9621,7 +9623,7 @@ accessibile al suddetto Ufficio sotto forma elettronica, conformemente alle
 direttive amministrative, presso una biblioteca elettronica dove il suddetto
 Ufficio è abilitato a procurarsi tale documento.
 
-Regola 9476
+Regola 9478
 94.1
 
 Accesso agli archivi
@@ -9633,17 +9635,16 @@ a)
 Dietro richiesta del depositante o di qualsiasi persona autorizzata dal depositante, l’Ufficio internazionale rilascia, dietro rimborso delle spese di questo
 servizio, copie di qualsiasi documento contenuto nei propri archivi.
 
-b)77 L’Ufficio internazionale, su richiesta di qualsiasi persona, ma non prima della pubblicazione internazionale della domanda internazionale e fatto salvo
+b)79 L’Ufficio internazionale, su richiesta di qualsiasi persona, ma non prima della pubblicazione internazionale della domanda internazionale e fatto salvo
 l’articolo 38 e i paragrafi dal d) al g), rilascia copia di qualsiasi documento
 contenuto nei propri archivi. Il rilascio delle copie può essere soggetto al
 rimborso delle spese per tale servizio.
-c)78 Dietro richiesta di un Ufficio eletto, l’Ufficio internazionale rilascia a nome
+c)80 Dietro richiesta di un Ufficio eletto, l’Ufficio internazionale rilascia a nome
 di questo Ufficio copie del rapporto di esame preliminare internazionale in
-
-76
-
-77
 78
+
+79
+80
 
 154
 
@@ -9664,20 +9665,18 @@ Nuovo testo giusta la mod. adottata dall’Assemblea del PCT il 14 ott. 2015, in
 Nota dell’editore: La regola 94.1.c) in vigore dal 1° gen. 2004, si applica alle domande
 internazionali depositate in quella data o in data successiva. La regola 94.1.c) si applica
 inoltre al rilascio in data 1° gen. 2004 o in data successiva, di copie del rapporto di esame
-preliminare internazionale nei confronti di qualsiasi domanda internazionale, quando la
-data del deposito internazionale cade il 1° gen. 2004, o in data precedente o successiva.
 
 Tratt. di cooperazione in materia di brevetti. RE
 
 0.232.141.11
 
 virtù del paragrafo b). L’Ufficio internazionale pubblica senza indugio nella
-gazzetta le informazioni relative a qualsiasi richiesta di questo tipo.79
-d)80 L’Ufficio internazionale non consente l’accesso alle informazioni contenute
+gazzetta le informazioni relative a qualsiasi richiesta di questo tipo.81
+d)82 L’Ufficio internazionale non consente l’accesso alle informazioni contenute
 nei propri archivi che sono state escluse dalla pubblicazione in virtù della
 regola 48.2 l) e ai documenti contenuti nei propri archivi relativi ad eventuali
 richieste depositate in virtù di tale regola.
-e)81 Su richiesta motivata da parte del depositante, l’Ufficio internazionale non
+e)83 Su richiesta motivata da parte del depositante, l’Ufficio internazionale non
 consente l’accesso alle informazioni e ai documenti contenuti nei propri archivi relativi alla suddetta richiesta se accerta che:
 i) tali informazioni non hanno evidentemente lo scopo di informare il
 pubblico sulla domanda internazionale;
@@ -9687,25 +9686,27 @@ iii) non sussiste alcun interesse pubblico prevalente per l’accesso a tali
 informazioni.
 La regola 26.4 si applica mutatis mutandis alla procedura che il depositante
 deve seguire per presentare le informazioni oggetto di una richiesta presentata in base al presente paragrafo.
-f)82 Quando l’Ufficio internazionale ha escluso l’accesso da parte del pubblico
+f)84 Quando l’Ufficio internazionale ha escluso l’accesso da parte del pubblico
 alle informazioni di cui ai paragrafi d) o e) e tali informazioni sono contenute negli archivi della domanda internazionale giacenti presso l’Ufficio ricevente, l’Amministrazione incaricata della ricerca internazionale, l’Amministrazione incaricata della ricerca supplementare o l’Amministrazione
 incaricata dell’esame preliminare internazionale, l’Ufficio internazionale
 deve informarne prontamente l’Ufficio o l’Amministrazione in questione.
-g)83 L’Ufficio internazionale non consente l’accesso ai documenti contenuti nei
+g)85 L’Ufficio internazionale non consente l’accesso ai documenti contenuti nei
 propri archivi redatti ad uso esclusivo interno dell’Ufficio internazionale.
 94.1bis Accesso agli archivi giacenti presso l’Ufficio ricevente
 a)
 
-79
-
-80
 81
+
 82
 83
+84
+85
 
 Su richiesta del depositante o di qualsiasi persona autorizzata dal depositante, l’Ufficio ricevente può consentire l’accesso ai documenti contenuti nei
 propri archivi. Il rilascio di copie di documenti può essere soggetto al rimborso delle spese per tale servizio.
 
+preliminare internazionale nei confronti di qualsiasi domanda internazionale, quando la
+data del deposito internazionale cade il 1° gen. 2004, o in data precedente o successiva.
 Nota dell’editore: Le informazioni riguardanti gli Uffici eletti che hanno richiesto
 all’Ufficio internazionale di rilasciare copie dei rapporti per loro conto sono anche pubblicate sul sito web dell’OMPI sotto: www.wipo.int/pct/en/texts/access_iper.html.
 Introdotta dalla mod. adottata dall’Assemblea del PCT il 14 ott. 2015, in vigore dal
@@ -9734,7 +9735,7 @@ c)
 
 L’Ufficio ricevente non consente l’accesso di cui al paragrafo b) alle
 informazioni in merito alle quali è stato informato dall’Ufficio internazionale che sono state escluse dalla pubblicazione conformemente alla regola
-48.2.l) o alle quali il pubblico non ha accesso conformemente alla regola 94.1.d) o e).84
+48.2.l) o alle quali il pubblico non ha accesso conformemente alla regola 94.1.d) o e).86
 
 94.1ter Accesso agli archivi giacenti presso l’Amministrazione incaricata
 della ricerca internazionale
@@ -9757,7 +9758,7 @@ informata dall’Ufficio internazionale che sono state escluse dalla pubblicazio
 
 d)
 
-I paragrafi da a) a c) si applicano mutatis mutandis all’Amministrazione incaricata della ricerca supplementare.85
+I paragrafi da a) a c) si applicano mutatis mutandis all’Amministrazione incaricata della ricerca supplementare.87
 
 94.2
 
@@ -9776,8 +9777,8 @@ esame preliminare internazionale e fatto salvo il paragrafo c), l’Amministrazi
 ai documenti contenuti nei propri archivi. Il rilascio di copie di documenti
 può essere soggetto al rimborso delle spese per tale servizio.
 
-84
-85
+86
+87
 
 156
 
@@ -9795,7 +9796,7 @@ c)
 L’Amministrazione incaricata dell’esame preliminare internazionale non
 consente l’accesso di cui al paragrafo b) alle informazioni in merito alle quali è stata informata dall’Ufficio internazionale che sono state escluse dalla
 pubblicazione conformemente alla regola 48.2.l) o alle quali il pubblico non
-ha accesso conformemente alla regola 94.1.d) o e).86
+ha accesso conformemente alla regola 94.1.d) o e).88
 
 94.2bis Accesso agli archivi giacenti presso l’Ufficio designato
 Se la legislazione nazionale applicabile da un Ufficio designato autorizza l’accesso
@@ -9804,7 +9805,7 @@ Ufficio può concedere l’accesso a qualsiasi documento collegato alla domanda
 internazionale contenuto nei propri archivi, come previsto dalla legislazione nazionale per ciò che riguarda l’accesso alla documentazione in archivio di una domanda
 nazionale, ma non prima della più remota delle date di cui all’articolo 30.2)a). Il
 rilascio di copie di documenti può essere soggetto al rimborso delle spese per tale
-servizio.87
+servizio.89
 94.3
 
 Accesso agli archivi giacenti presso l’Ufficio eletto
@@ -9816,8 +9817,8 @@ internazionale, incluso qualsiasi documento concernente l’esame preliminare in
 per ciò che riguarda l’accesso alla documentazione in archivio di una domanda
 nazionale, ma non prima della più remota delle date di cui all’articolo 30.2)a). Il
 rilascio di copie di documenti può essere soggetto al rimborso delle spese per tale
-servizio.88
-Regola 9589
+servizio.90
+Regola 9591
 95.1
 
 Informazioni e traduzioni degli Uffici designati ed eletti
@@ -9829,10 +9830,10 @@ seguenti informazioni su un’eventuale domanda internazionale entro due mesi,
 oppure non appena ragionevolmente possibile, dall’adempimento dei seguenti atti:
 i)
 
-86
-87
 88
 89
+90
+91
 
 a seguito dell’adempimento da parte del depositante degli atti di cui agli articoli 22 o 39, la data in cui tali atti sono stati adempiti e il numero della domanda nazionale assegnato alla domanda internazionale;
 
@@ -9892,7 +9893,7 @@ Viene indicato nella tabella delle tasse allegata al presente Regolamento d’es
 
 Tratt. di cooperazione in materia di brevetti. RE
 
-Allegato90
+Allegato92
 
 Tabella delle tasse
 Tasse
@@ -9929,10 +9930,10 @@ c) sotto forma elettronica, in cui la richiesta, la
 descrizione, le rivendicazioni e il contenuto
 sono in formato con codici di caratteri:
 300 franchi svizzeri
-5. La tassa internazionale di deposito di cui al punto 1 (ove sia il caso e come risulta
+5. La tassa internazionale di deposito di cui al punto 1 (ove sia il caso, come risulta
 ridotta ai sensi del punto 4), la tassa di trattamento per ricerca supplementare di
-cui al punto 2 e la tassa di trattamento di cui al punto 3 sono ridotte del 90% se la
-domanda internazionale è depositata da:
+cui al punto 2 e la tassa di trattamento di cui al punto 3 sono ridotte del 90 % se
+la domanda internazionale è depositata da:
 a) un depositante che sia una persona fisica e che sia cittadino di uno Stato e
 domiciliato in uno Stato il cui prodotto interno lordo pro capite sia inferiore a
 25 000 dollari USA (calcolato sulla base della media degli ultimi dieci anni
@@ -9941,12 +9942,12 @@ Nazioni Unite sulla base del valore costante del dollaro USA nel 2005) e i cui
 cittadini e residenti che sono persone fisiche abbiano depositato un numero di
 domande internazionali all’anno inferiore a dieci (per milione di abitanti)
 oppure un numero di domande internazionali all’anno inferiore a 50 (in termini assoluti) in relazione alla media del numero di depositi degli ultimi cinque
-anni pubblicati dall’Ufficio internazionale; oppure
+92
 
-90
-
-Nuovo testo giusta la mod. adottata dall’Assemblea del PCT il 30 set. 2014, in vigore dal
-1° lug. 2015 (RU 2015 4287).
+Nuovo testo giusta la mod. adottata dall’Assemblea del PCT il 30 set. 2014 (RU 2015
+4287). Aggiornato dalla mod. adottata dall’Assemblea del PCT l’11 ott. 2017, in vigore
+dal 1° lug. 2018 (RU 2018 3155). Si applica a tutte le domande internazionali, la cui data
+di deposito cade il 1° lug. 2018 o posteriore a questa data.
 
 159
 
@@ -9954,16 +9955,24 @@ Nuovo testo giusta la mod. adottata dall’Assemblea del PCT il 30 set. 2014, in
 
 Proprietà industriale
 
+anni pubblicati dall’Ufficio internazionale; oppure
 b) un depositante, che sia una persona fisica o no, e che sia cittadino di uno Stato
 e domiciliato in uno Stato classificato dall’Organizzazione delle Nazioni
 Unite tra i Paesi meno sviluppati,
-a condizione che, se vi sono più depositanti, ognuno soddisfi i criteri esposti nel
-comma a) oppure b). Gli elenchi degli Stati ai quali si fa riferimento nei comma
-a) e b) sono aggiornati dal Direttore Generale almeno ogni cinque anni in
-conformità con le direttive disposte dall’Assemblea. I criteri definiti nei comma
-a) e b) sono rivisti dall’Assemblea ogni cinque anni.
+a condizione che all’atto del deposito di una domanda internazionale non vi siano
+titolari effettivi della domanda internazionale che non soddisfino i criteri esposti
+nel comma a) oppure b) e a condizione che, se vi sono più depositanti, ognuno
+soddisfi i criteri esposti nel comma a) oppure b). Gli elenchi degli Stati ai quali si
+fa riferimento nei comma a) e b)93 sono aggiornati dal Direttore generale almeno
+ogni cinque anni in conformità con le direttive disposte dall’Assemblea. I criteri
+definiti nei comma a) e b) sono rivisti dall’Assemblea almeno ogni cinque anni.
+
+93
 
 160
+
+Nota dell’editore: I primi elenchi degli Stati sono stati pubblicati a pagina 32 della
+Gazzetta del 12 febbraio 2015 (www.wipo.int/pct/en/official_notices/index.html).
 
 Tratt. di cooperazione in materia di brevetti. RE
 
