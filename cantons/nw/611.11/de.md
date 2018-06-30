@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "611.11"
 title: "Vollzugsverordnung zum Planungs- und Baugesetz"
 lang: "de"
-version: "2018-04-01"
-source: "https://www.lexfind.ch/tolv/65370/de"
+version: "2018-07-01"
+source: "https://www.lexfind.ch/tolv/65373/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12652"
 format: "pdf"
 ---
@@ -47,7 +47,7 @@ Information im Zonenplanungsverfahren
 über das Recht zur Erhebung von Einwendungen zu informieren.
 2 Wenn die Änderung nur wenige Grundstücke betrifft, sind nur die betroffenen Personen zu informieren.
 
-Stand: 1. April 2018
+Stand: 1. Juli 2018
 
 Grau hinterlegte Paragraphen treten gemäss Art. 207 PBG
 gemeindeweise in Kraft (vgl. NG 611.111)
@@ -143,7 +143,7 @@ für Fahrzeuge, Gewässern und Flächen für die Entsorgung;
 10. den energetischen Baustandard und die vorgesehenen Anlagen zur
 Energieerzeugung;
 11. Vorkehrungen zum Schutz vor Naturgefahren;
-Stand: 1. April 2018
+Stand: 1. Juli 2018
 
 Grau hinterlegte Paragraphen treten gemäss Art. 207 PBG
 gemeindeweise in Kraft (vgl. NG 611.111).
@@ -260,7 +260,7 @@ bei allen übrigen Gefährdungen.
 Allgemeine Bestimmungen
 1. Grundsatz
 
-Stand: 1. April 2018
+Stand: 1. Juli 2018
 
 Grau hinterlegte Paragraphen treten gemäss Art. 207 PBG
 gemeindeweise in Kraft (vgl. NG 611.111).
@@ -358,7 +358,7 @@ durch Naturgefahren schadlos standhalten, insbesondere bei:
 6. Rutschen des gesamten Geländes;
 7. partieller oder differentieller Rutschung.
 
-Stand: 1. April 2018
+Stand: 1. Juli 2018
 
 Grau hinterlegte Paragraphen treten gemäss Art. 207 PBG
 gemeindeweise in Kraft (vgl. NG 611.111).
@@ -451,7 +451,7 @@ zu achten.
 5 Die statischen Kräfte, die erforderlich sind, um eine maximal zulässige
 dynamische Verformung zu bewirken (statische Ersatzlasten), sind im
 
-Stand: 1. April 2018
+Stand: 1. Juli 2018
 
 Grau hinterlegte Paragraphen treten gemäss Art. 207 PBG
 gemeindeweise in Kraft (vgl. NG 611.111).
@@ -544,7 +544,7 @@ c) für die betriebseigenen Fahrzeuge sind zusätzliche Abstellplätze zu erstel
 
 1.
 
-Stand: 1. April 2018
+Stand: 1. Juli 2018
 
 Grau hinterlegte Paragraphen treten gemäss Art. 207 PBG
 gemeindeweise in Kraft (vgl. NG 611.111).
@@ -647,7 +647,7 @@ V.
 BAUBEWILLIGUNG UND BAUKONTROLLE
 Bewilligungspflicht
 
-Stand: 1. April 2018
+Stand: 1. Juli 2018
 
 Grau hinterlegte Paragraphen treten gemäss Art. 207 PBG
 gemeindeweise in Kraft (vgl. NG 611.111).
@@ -743,7 +743,7 @@ e) sämtliche Abstände und Baulinien;
 f)
 die Abstellflächen für Fahrzeuge;
 
-Stand: 1. April 2018
+Stand: 1. Juli 2018
 
 Grau hinterlegte Paragraphen treten gemäss Art. 207 PBG
 gemeindeweise in Kraft (vgl. NG 611.111).
@@ -835,8 +835,9 @@ Meldepflicht für Solaranlagen
 1 Bauvorhaben für bewilligungsfreie Solaranlagen gemäss Art. 18a
 Abs. 1 RPG4 und Art. 32a der eidgenössischen Raumplanungsverordnung (RPV)7 sind mindestens 30 Tage vor Baubeginn auf dem amtlichen
 Formular der Gemeinde zu melden. Es sind Ansichts- und Situationspläne beizulegen, welche die genügende Anpassung auf dem Dach belegen.
-2 Die Gemeinde hat die Meldung an das Amt für Feuerschutz sowie bei
-Bauvorhaben ausserhalb der Bauzone an die Direktion weiterzuleiten.
+2 Die Gemeinde hat die Meldung an die Nidwaldner Sachversicherung
+(NSV) sowie bei Bauvorhaben ausserhalb der Bauzone an die Direktion
+weiterzuleiten.22
 3 Widerspricht das Bauvorhaben den bundesrechtlichen Vorschriften,
 hat der Gemeinderat spätestens fünf Arbeitstage vor Baubeginn ein Bauverbot für das gemeldete Bauvorhaben zu verfügen. Einem allfälligen
 Rechtsmittel kommt keine aufschiebende Wirkung zu.
@@ -845,16 +846,18 @@ Mitteilung
 1 Der Gemeinderat teilt die den Parteien eröffnete Baubewilligung zusätzlich mit:
 1. der Nachführungsgeometerin oder dem Nachführungsgeometer;
 und
-2. den am Baubewilligungsverfahren beteiligten Instanzen.
-Stand: 1. April 2018
+Stand: 1. Juli 2018
 
 Grau hinterlegte Paragraphen treten gemäss Art. 207 PBG
 gemeindeweise in Kraft (vgl. NG 611.111).
 17
 
 611.11
+2.
 
 Planungs- und Bauverordnung, PBV
+
+den am Baubewilligungsverfahren beteiligten Instanzen.
 
 2 Der Gesuchstellerin oder dem Gesuchsteller ist mit der Baubewilligung
 ein Satz der Pläne auszuhändigen, die mit dem Genehmigungsvermerk
@@ -878,7 +881,7 @@ Wechsel von Beteiligten
 dem Gemeinderat binnen fünf Tagen schriftlich zu melden.
 2 Enthält diese Mitteilung keine anderslautende Erklärung, tritt die neue
 Gesuchstellerin oder der neue Gesuchsteller als Partei in die Rechte und
-Pflichten der bisherigen Gesuchstellerin oder des bisherigen Gesuchsteller in das Baubewilligungsverfahren ein.
+Pflichten der bisherigen Gesuchstellerin oder des bisherigen Gesuchstellers in das Baubewilligungsverfahren ein.
 
 § 51
 
@@ -895,25 +898,24 @@ c) an den einschlägigen Bau- und Nutzungsbestimmungen.
 
 § 52
 
+18
+
 Baukontrolle
 1. allgemeine Kontrolltätigkeit
-
-1 Der Gemeinderat hat regelmässig die Bauausführung auf ihre Übereinstimmung mit der Baubewilligung und den bewilligten Plänen zu kontrollieren.
-
-18
 
 Grau hinterlegte Paragraphen treten gemäss Art. 207 PBG
 gemeindeweise in Kraft (vgl. NG 611.111).
 
 Planungs- und Bauverordnung, PBV
 
+611.11
+
+1 Der Gemeinderat hat regelmässig die Bauausführung auf ihre Übereinstimmung mit der Baubewilligung und den bewilligten Plänen zu kontrollieren.
 2
 
 1.
 2.
 3.
-
-611.11
 
 Er ist dabei insbesondere zuständig für:
 die Kontrolle des Baugespanns und des Schnurgerüsts;
@@ -956,9 +958,7 @@ LANDUMLEGUNG UND GRENZREGULIERUNG
 § 56
 Vorprüfung
 1 Vor der Einleitung eines Landumlegungsverfahrens ist bei der Direktion ein Vorprüfungsverfahren durchzuführen.
-2 Das Vorprüfungsgesuch umschreibt den Zweck der Landumlegung in
-einem Bericht und bezeichnet das Gebiet in einem Plan.
-Stand: 1. April 2018
+Stand: 1. Juli 2018
 
 Grau hinterlegte Paragraphen treten gemäss Art. 207 PBG
 gemeindeweise in Kraft (vgl. NG 611.111).
@@ -967,6 +967,9 @@ gemeindeweise in Kraft (vgl. NG 611.111).
 611.11
 
 Planungs- und Bauverordnung, PBV
+
+2 Das Vorprüfungsgesuch umschreibt den Zweck der Landumlegung in
+einem Bericht und bezeichnet das Gebiet in einem Plan.
 
 § 57
 Fälligkeit von Ausgleichszahlungen
@@ -1064,7 +1067,7 @@ folgt geändert: …
 
 Die Vollzugsverordnung vom 19. Februar 2002 zum Landwirtschaftsgesetz (Kantonale Landwirtschaftsverordnung, kLwV) 17 wird wie folgt geändert: …
 
-Stand: 1. April 2018
+Stand: 1. Juli 2018
 
 Grau hinterlegte Paragraphen treten gemäss Art. 207 PBG
 gemeindeweise in Kraft (vgl. NG 611.111).
@@ -1093,7 +1096,7 @@ gemeindeweise in Kraft20.
 ____________________
 1
 
-A 2014, 2144
+A 2014, 2144; Inkrafttreten gemäss NG 611.111
 Aufgehoben durch FN 20
 3
 NG 611.1
@@ -1131,12 +1134,13 @@ NG 831.11
 Fassung gemäss Regierungsratsbeschluss vom 12. Dezember 2017, A 2018, 16; in
 Kraft seit 1. März 2018
 20
-gemeindeweises Inkrafttreten gemäss Regierungsratsbeschluss vom 6. März 2018 über
-das Inkrafttreten der Planungs- und Baugesetzgebung; A 2018, 489; Inkrafttreten am
-1. April 2018 (NG 611.111)
+Gemeindeweises Inkrafttreten gemäss NG 611.111
 21
 Fassung gemäss Regierungsratsbeschluss vom 20. März 2018, A 2018, 591; in Kraft
 seit 1. April 2018
+22
+Fassung gemäss Regierungsratsbeschluss vom 27. März 2018, A 2018, 640; in Kraft
+seit 1. Juli 2018
 2
 
 22
