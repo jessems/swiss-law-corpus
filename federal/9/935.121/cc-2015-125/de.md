@@ -4,8 +4,8 @@ sr: "935.121"
 eli: "https://fedlex.data.admin.ch/eli/cc/2015/125"
 title: "Verordnung vom 18. Februar 2015 über die Förderung der Beherbergungswirtschaft"
 lang: "de"
-version: "2017-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/125/20170701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2015-125-20170701-de-pdf-a.pdf"
+version: "2018-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/125/20180701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2015-125-20180701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung
 
 935.121
 
-vom 18. Februar 2015 (Stand am 1. Juli 2017)
+vom 18. Februar 2015 (Stand am 1. Juli 2018)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 5 Absatz 2, 7 Absatz 2 und 12 Absatz 1 des Bundesgesetzes
@@ -513,7 +513,7 @@ Als Fremdenverkehrsgebiete und Badekurorte gelten:
 
 die Kantone Appenzell Ausserrhoden, Appenzell Innerrhoden, Glarus,
 Graubünden, Jura, Luzern, Neuenburg, Nidwalden, Obwalden, St. Gallen,
-Thurgau, Tessin, Uri, Wallis.
+Thurgau, Tessin, Uri, Wallis;
 
 2.
 
@@ -529,35 +529,37 @@ Hausen (AG), Hendschiken, Herznach, Hirschthal, Holderbank (AG),
 Holziken, Hornussen, Hunzenschwil, Kaisten, Kallern, Klingnau, Koblenz, Kölliken, Küttigen, Laufenburg, Leibstadt, Leimbach (AG),
 Lengnau (AG), Lenzburg, Leuggern, Leutwil, Lupfig, Mägenwil, Mandach, Meisterschwanden, Mellikon, Menziken, Merenschwand,
 Mettauertal, Mönthal, Möriken-Wildegg, Mühlau, Mülligen, Münchwilen (AG), Muhen, Murgenthal, Muri (AG), Neuenhof, Niederlenz, Niederrohrdorf, Oberentfelden, Oberhof, Oberkulm, Oberrohrdorf, Oberrüti, Obersiggenthal, Oeschgen, Oftringen, Othmarsingen, Reinach
-(AG), Rekingen (AG), Remigen, Rheinfelden, Rietheim, Riniken, Rothrist, Rüfenach, Rümikon, Rupperswil, Safenwil, Schafisheim, Scherz,
-Schinznach, Schinznach-Bad, Schupfart, Schwaderloch, Seengen, Seon,
-Sins, Sisseln, Staufen, Stein (AG), Strengelbach, Suhr, Tegerfelden,
-Teufenthal (AG), Thalheim (AG), Turgi, Ueken, Uerkheim, Unterentfelden, Unterkulm, Untersiggenthal, Veltheim (AG), Villigen, Villnachern, Vordemwald, Waltenschwil, Wettingen, Windisch, Wislikofen,
-Wittnau, Wölflinswil, Würenlingen, Zeihen, Zetzwil, Zofingen.
+(AG), Rekingen (AG), Remigen, Rheinfelden, Rietheim, Riniken, Rothrist, Rüfenach, Rümikon, Rupperswil, Safenwil, Schafisheim, Schinznach, Schinznach-Bad, Schupfart, Schwaderloch, Seengen, Seon, Sins,
+Sisseln, Staufen, Stein (AG), Strengelbach, Suhr, Tegerfelden, Teufenthal (AG), Thalheim (AG), Turgi, Ueken, Uerkheim, Unterentfelden,
+Unterkulm, Untersiggenthal, Veltheim (AG), Villigen, Villnachern,
+Vordemwald, Waltenschwil, Wettingen, Windisch, Wislikofen, Wittnau, Wölflinswil, Würenlingen, Zeihen, Zetzwil, Zofingen;
 
 3.
 
 im Kanton Basel-Landschaft die Gemeinden:
 – Anwil, Eptingen, Häfelfingen, Kilchberg (BL), Läufelfingen, Langenbruck, Liedertswil, Liesberg, Oltingen, Roggenburg, Rothenfluh,
-Waldenburg, Zeglingen.
+Waldenburg, Zeglingen;
+
+4.
+
+im Kanton Bern die Gemeinden:
 
 4
 
 8
 
-Fassung gemäss Ziff. I der V des WBF vom 29. Mai 2017, in Kraft seit 1. Juli 2017
-(AS 2017 3347).
+Fassung gemäss Ziff. I der V des WBF vom 7. Mai 2018, in Kraft seit 1. Juli 2018
+(AS 2018 2289).
 
 Förderung der Beherbergungswirtschaft. V
 
-4.
+–
 
 935.121
 
-im Kanton Bern die Gemeinden:
-– Aarberg, Aarwangen, Adelboden, Aefligen, Aegerten, Aeschi bei
+Aarberg, Aarwangen, Adelboden, Aefligen, Aegerten, Aeschi bei
 Spiez, Affoltern im Emmental, Alchenstorf, Amsoldingen, Arch, Arni
-(BE), Attiswil, Auswil, Bannwil, Bargen (BE), Bätterkinden, Beatenberg, Bellmund, Belprahon, Berken, Bettenhausen, Biel/ Bienne, Bleienbach, Blumenstein, Boltigen, Bönigen, Bowil, Brenzikofen, Brienz
+(BE), Attiswil, Auswil, Bannwil, Bargen (BE), Bätterkinden, Beatenberg, Bellmund, Belprahon, Berken, Bettenhausen, Biel/Bienne, Bleienbach, Blumenstein, Boltigen, Bönigen, Bowil, Brenzikofen, Brienz
 (BE), Brienzwiler, Brügg, Brüttelen, Buchholterberg, Büetigen, Bühl,
 Büren an der Aare, Burgdorf, Burgistein, Busswil bei Melchnau,
 Champoz, Clavaleyres, Corcelles (BE), Corgémont, Cormoret,
@@ -576,28 +578,27 @@ Lotzwil, Loveresse, Lüscherz, Lütschental, Lützelflüh, Lyss, Lyssach,
 Madiswil, Matten bei Interlaken, Meienried, Meinisberg, Meiringen,
 Melchnau, Merzligen, Mirchel, Mont-Tramelan, Mörigen, Mötschwil,
 Moutier, Münchenwiler, Müntschemier, Nidau, Niederbipp, Niederönz,
-Niederried bei Interlaken, Nods, Noflen, Oberbipp, Oberburg, Oberdiessbach, Oberhofen am Thunersee, Oberhünigen, Oberlangenegg,
-Oberried am Brienzersee, Obersteckholz, Oberthal, Oberwil bei Büren,
-Oberwil im Simmental, Ochlenberg, Oeschenbach, Orpund, Orvin, Perrefitte, Péry-La Heutte, Petit-Val, Pieterlen, Plateau de Diesse, Pohlern,
-Port, Rebévelier, Reconvilier, Reichenbach im Kandertal, Reisiswil,
-Renan (BE), Reutigen, Riggisberg, Ringgenberg (BE), Roches (BE),
-Roggwil (BE), Rohrbach, Rohrbachgraben, Romont (BE), Röthenbach
-im Emmental, Rüderswil, Rüdtligen-Alchenflüh, Rüeggisberg, Rüegsau, Rumendingen, Rumisberg, Rüschegg, Rüti bei Büren, Rüti bei
-Lyssach, Rütschelen, Saanen, Safnern, Saicourt, Saint-Imier, Sauge,
-Saules (BE), Saxeten, Schangnau, Schattenhalb, Schelten, Scheuren,
-Schwadernau, Schwanden bei Brienz, Schwarzhäusern, Schwendibach,
-Seeberg, Seedorf (BE), Seehof, Seftigen, Signau, Sigriswil, Siselen,
-Sonceboz-Sombeval, Sonvilier, Sorvilier, Spiez, St. Stephan, Steffisburg, Stocken-Höfen, Studen (BE), Sumiswald, Sutz-Lattrigen, Täuffelen, Tavannes, Teuffenthal (BE), Thierachern, Thörigen, Thun,
-Thunstetten, Trachselwald, Tramelan, Treiten, Trub, Trubschachen,
-Tschugg, Twann-Tüscherz, Uebeschi, Uetendorf, Unterlangenegg, Un9
+Niederried bei Interlaken, Nods, Oberbipp, Oberburg, Oberdiessbach,
+Oberhofen am Thunersee, Oberhünigen, Oberlangenegg, Oberried am
+Brienzersee, Obersteckholz, Oberthal, Oberwil bei Büren, Oberwil im
+Simmental, Ochlenberg, Oeschenbach, Orpund, Orvin, Perrefitte, PéryLa Heutte, Petit-Val, Pieterlen, Plateau de Diesse, Pohlern, Port,
+Rebévelier, Reconvilier, Reichenbach im Kandertal, Reisiswil, Renan
+(BE), Reutigen, Riggisberg, Ringgenberg (BE), Roches (BE), Roggwil
+(BE), Rohrbach, Rohrbachgraben, Romont (BE), Röthenbach im Emmental, Rüderswil, Rüdtligen-Alchenflüh, Rüeggisberg, Rüegsau, Rumendingen, Rumisberg, Rüschegg, Rüti bei Büren, Rüti bei Lyssach,
+Rütschelen, Saanen, Safnern, Saicourt, Saint-Imier, Sauge, Saules (BE),
+Saxeten, Schangnau, Schattenhalb, Schelten, Scheuren, Schwadernau,
+Schwanden bei Brienz, Schwarzhäusern, Schwendibach, Seeberg, Seedorf (BE), Seehof, Seftigen, Signau, Sigriswil, Siselen, SoncebozSombeval, Sonvilier, Sorvilier, Spiez, St. Stephan, Steffisburg, Stocken-Höfen, Studen (BE), Sumiswald, Sutz-Lattrigen, Täuffelen, Tavannes, Teuffenthal (BE), Thierachern, Thörigen, Thun, Thunstetten,
+Trachselwald, Tramelan, Treiten, Trub, Trubschachen, Tschugg,
+Twann-Tüscherz, Uebeschi, Uetendorf, Unterlangenegg, Unterseen,
+Ursenbach, Utzenstorf, Valbirse, Villeret, Vinelz, Wachseldorn, Walk9
 
 935.121
 
 Dienstleistungsgewerbe
 
-terseen, Ursenbach, Utzenstorf, Valbirse, Villeret, Vinelz, Wachseldorn, Walkringen, Walliswil bei Niederbipp, Walliswil bei Wangen,
-Walperswil, Walterswil (BE), Wangen an der Aare, Wangenried, Wattenwil, Wengi, Wiedlisbach, Wilderswil, Wiler bei Utzenstorf, Wileroltigen, Willadingen, Wimmis, Wolfisberg, Worben, Wynau, Wynigen,
-Wyssachen, Zielebach, Zweisimmen, Zwieselberg.
+ringen, Walliswil bei Niederbipp, Walliswil bei Wangen, Walperswil,
+Walterswil (BE), Wangen an der Aare, Wangenried, Wattenwil, Wengi,
+Wiedlisbach, Wilderswil, Wiler bei Utzenstorf, Wileroltigen, Willadingen, Wimmis, Wolfisberg, Worben, Wynau, Wynigen, Wyssachen, Zielebach, Zweisimmen, Zwieselberg;
 5.
 
 im Kanton Freiburg die Gemeinden:
@@ -617,25 +618,26 @@ Pont-la-Ville, Prévondavaux, Prez-vers-Noréaz, Rechthalten, Remaufens, Riaz, R
 Saint-Martin (FR), Sâles, Schmitten (FR), Semsales, Senèdes, Sévaz,
 Siviriez, Sorens, St. Antoni, St. Silvester, St. Ursen, Surpierre, Tafers,
 Tentlingen, Torny, Treyvaux, Ursy, Val-de-Charmey, Vallon, Vaulruz,
-Villarsel-sur-Marly, Villars-sur-Glâne, Villaz-Saint-Pierre, Villorsonnens, Vuadens, Vuisternens-devant-Romont.
+Villarsel-sur-Marly, Villars-sur-Glâne, Villaz-Saint-Pierre, Villorsonnens, Vuadens, Vuisternens-devant-Romont;
 
 6.
 
 im Kanton Schaffhausen die Gemeinden:
 – Bargen (SH), Beggingen, Beringen, Buch (SH), Büttenhardt, Dörflingen, Gächlingen, Hallau, Hemishofen, Lohn (SH), Löhningen, Merishausen, Neuhausen am Rheinfall, Neunkirch, Oberhallau, Ramsen,
 Schaffhausen, Schleitheim, Siblingen, Stein am Rhein, Stetten (SH),
-Thayngen, Trasadingen, Wilchingen.
+Thayngen, Trasadingen, Wilchingen;
 
 7.
 
 im Kanton Schwyz die Gemeinden:
 – Alpthal, Altendorf, Arth, Einsiedeln, Galgenen, Gersau, Illgau, Ingenbohl, Innerthal, Küssnacht (SZ), Lachen, Lauerz, Morschach, Muotathal, Oberiberg, Reichenburg, Riemenstalden, Rothenthurm, Sattel,
-Schübelbach, Schwyz, Steinen, Steinerberg, Tuggen, Unteriberg, Vorderthal, Wangen (SZ).
+Schübelbach, Schwyz, Steinen, Steinerberg, Tuggen, Unteriberg, Vorderthal, Wangen (SZ);
 
 8.
 
 im Kanton Waadt die Gemeinden:
 – Agiez, Aigle, Allaman, Arnex-sur-Orbe, Aubonne, Avenches, Ballaigues, Baulmes, Belmont-sur-Yverdon, Berolle, Bex, Bière, Blonay,
+Bofflens, Bonvillars, Bougy-Villars, Bretonnières, Buchillon, Bullet,
 
 10
 
@@ -643,22 +645,21 @@ Förderung der Beherbergungswirtschaft. V
 
 935.121
 
-Bofflens, Bonvillars, Bougy-Villars, Bretonnières, Buchillon, Bullet,
-Burtigny, Chamblon, Champagne, Champtauroz, Champvent, Chardonne, Château-d’Oex, Chavannes-le-Chêne, Chêne-Pâquier, Cheseaux-Noréaz, Chessel, Chevroux, Concise, Corbeyrier, Corcelles-prèsConcise, Corcelles-près-Payerne, Corseaux, Corsier-sur-Vevey,
-Cronay, Cuarny, Cudrefin, Curtilles, Démoret, Dompierre (VD),
-Donneloye, Ependes (VD), Essertines-sur-Rolle, Essertines-surYverdon, Etoy, Faoug, Féchy, Fiez, Fontaines-sur-Grandson, Giez, Gimel, Grandcour, Grandevent, Grandson, Gryon, Henniez, Jongny, Juriens, La Praz, La Tour-de-Peilz, L’Abbaye, L’Abergement, LaveyMorcles, Lavigny, Le Chenit, Le Lieu, Les Clées, Leysin, Lignerolle,
-Lovatens, Lucens, Mathod, Mauborget, Missy, Moiry, Molondin, Montagny-près-Yverdon, Montcherand, Montherod, Mont-la-Ville, Montreux, Moudon, Mutrux, Novalles, Noville, Ollon, Onnens (VD), Oppens, Orbe, Orges, Ormont-Dessous, Ormont-Dessus, Orzens, Pailly,
-Payerne, Perroy, Pompaples, Pomy, Premier, Prévonloup, Provence,
-Rances, Rennaz, Roche (VD), Romainmôtier-Envy, Rossinière,
-Rougemont, Rovray, Sainte-Croix, Saint-Légier-La Chiésaz, SaintLivres, Saint-Oyens, Saubraz, Sergey, Suchy, Suscévaz, Tartegnin,
-Tévenon, Trey, Treycovagnes, Treytorrens (Payerne), Ursins, Valbroye,
-Valeyres-sous-Montagny, Valeyres-sous-Rances, Valeyres-sous-Ursins,
-Vallorbe, Vaulion, Vevey, Veytaux, Villars-Epeney, Villars-le-Comte,
-Villarzel, Villeneuve (VD), Vugelles-La Mothe, Vuiteboeuf, Vully-lesLacs, Yverdon-les-Bains, Yvonand, Yvorne.
+Burtigny, Chamblon, Champagne, Champtauroz, Champvent, Chardonne, Château-d’Oex, Chavannes-le-Chêne, Chêne-Pâquier, Cheseaux-Noréaz, Chessel, Chevroux, Concise, Corbeyrier, Corcelles-prèsConcise, Corcelles-près-Payerne, Corseaux, Corsier-sur-Vevey, Cronay, Cuarny, Cudrefin, Curtilles, Démoret, Dompierre (VD), Donneloye, Ependes (VD), Essertines-sur-Rolle, Essertines-sur-Yverdon, Etoy, Faoug, Féchy, Fiez, Fontaines-sur-Grandson, Giez, Gimel,
+Grandcour, Grandevent, Grandson, Gryon, Henniez, Jongny, Juriens,
+La Praz, La Tour-de-Peilz, L’Abbaye, L’Abergement, Lavey-Morcles,
+Lavigny, Le Chenit, Le Lieu, Les Clées, Leysin, Lignerolle, Lovatens,
+Lucens, Mathod, Mauborget, Missy, Moiry, Molondin, Montagny-prèsYverdon, Montcherand, Montherod, Mont-la-Ville, Montreux, Moudon, Mutrux, Novalles, Noville, Ollon, Onnens (VD), Oppens, Orbe,
+Orges, Ormont-Dessous, Ormont-Dessus, Orzens, Pailly, Payerne, Perroy, Pompaples, Pomy, Premier, Prévonloup, Provence, Rances, Rennaz, Roche (VD), Romainmôtier-Envy, Rossinière, Rougemont, Rovray, Sainte-Croix, Saint-Légier-La Chiésaz, Saint-Livres, Saint-Oyens,
+Saubraz, Sergey, Suchy, Suscévaz, Tartegnin, Tévenon, Trey,
+Treycovagnes, Treytorrens (Payerne), Ursins, Valbroye, Valeyres-sousMontagny, Valeyres-sous-Rances, Valeyres-sous-Ursins, Vallorbe,
+Vaulion, Vevey, Veytaux, Villars-Epeney, Villars-le-Comte, Villarzel,
+Villeneuve (VD), Vugelles-La Mothe, Vuiteboeuf, Vully-les-Lacs,
+Yverdon-les-Bains, Yvonand, Yvorne;
 9.
 
 im Kanton Zürich die Gemeinden:
-– Bauma, Fischenthal, Hofstetten, Schlatt, Turbenthal, Wald, Wila.
+– Bauma, Fischenthal, Elgg, Schlatt, Turbenthal, Wald, Wila;
 
 10.
 
