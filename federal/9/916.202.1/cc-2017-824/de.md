@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/824"
 title: "Verordnung des BLW vom 29. November 2017 über phytosanitäre Massnahmen für die Landwirtschaft und den produzierenden Gartenbau (VpM-BLW)"
 short: "VpM-BLW"
 lang: "de"
-version: "2018-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/824/20180301/de/pdf-a/fedlex-data-admin-ch-eli-cc-2017-824-20180301-de-pdf-a.pdf"
+version: "2018-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/824/20180701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2017-824-20180701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Verordnung des BLW
 über phytosanitäre Massnahmen für die Landwirtschaft
 und den produzierenden Gartenbau
 (VpM-BLW)
-vom 29. November 2017 (Stand am 1. März 2018)
+vom 29. November 2017 (Stand am 1. Juli 2018)
 
 Das Bundesamt für Landwirtschaft (BLW),
 gestützt auf die Artikel 12 Absatz 1 und 52 Absätze 6 und 7 der
@@ -180,10 +180,11 @@ die Einzelheiten ihrer Registrierung,
 ABl. L 344 vom 26.11.1992, S. 38.
 Art. 34–36 PSV
 Richtlinie 92/105/EWG der Kommission vom 3. Dezember 1992 über eine
-begrenzte Vereinheitlichung der bei der
-Verbringung bestimmter Pflanzen, Pflanzenerzeugnisse oder anderer Gegenstände innerhalb der Gemeinschaft zu
-verwendenden Pflanzenpässe, zur Festlegung des Verfahrens für ihre Ausstellung sowie der Kriterien und des Verfahrens betreffend Austauschpässe, ABl. L 4
-vom 8.1.1993, S. 22
+be-grenzte Vereinheitlichung der bei der
+Verbringung bestimmter Pflanzen, Pflanzenerzeugnisse oder anderer Gegenstände innerhalb der Gemeinschaft zu vewendenden Pflanzenpässe, zur Festlegung
+des Verfahrens für ihre Ausstellung sowie
+der Kriterien und des Verfahrens betreffend Austauschpässe, ABl. L 4 vom
+8.1.1993, S. 22
 Richtlinie 93/50/EWG der Kommission Anhang 4 Teil A Abschnitt II Ziff. 18.5
 PSV
 vom 24. Juni 1993 über die amtliche
@@ -192,23 +193,28 @@ nicht in Anhang V Teil A der Richtlinie
 77/93/EWG des Rates aufgeführter Pflanzen bzw. der Sammel- und Versandstellen
 im Gebiet der Erzeugung, ABl. L 205
 vom 17.8.1993, S. 22.
-PSV
-Richtlinie 2000/29/EG des Rates vom
-8. Mai 2000 über Massnahmen zum
-Schutz der Gemeinschaft gegen die Einschleppung und Ausbreitung von Schadorganismen der Pflanzen und Pflanzen4
+
+4
 
 Phytosanitäre Massnahmen für die Landwirtschaft und den produzierenden
 Gartenbau. V des BLW
 
 Europäische Union
 
-erzeugnisse, ABl. L 169 vom 10.7.2000,
+Schweiz
+
+Richtlinie 2000/29/EG des Rates vom
+8. Mai 2000 über Massnahmen zum
+Schutz der Gemeinschaft gegen die Einschleppung und Ausbreitung von Schadorganismen der Pflanzen und Pflanzenerzeugnisse, ABl. L 169 vom 10.7.2000,
 S. 1.
 Art. 4 Abs. 1
 Art. 13 Abs. 1
 Art. 13a Abs. 1
 Art. 13c Abs. 1
 Art. 13c Abs. 8
+
+PSV
+
 Art. 16 Abs. 1
 Art. 16 Abs. 2
 Anh. I
@@ -218,8 +224,6 @@ Anh. IV
 Anh. V
 
 916.202.1
-
-Schweiz
 
 Art. 7 Abs. 5 PSV
 Art. 9 Abs. 1 PSV
@@ -250,11 +254,7 @@ vom 17.6.2008 mit den Bedingungen,
 unter denen bestimmte Pflanzen, Pflanzenerzeugnisse und andere Gegenstände
 gemäss den Anhängen I bis V der Richtlinie 2000/29/EG des Rates zu Versuchs-,
 Forschungs- und Züchtungszwecken in
-die Gemeinschaft oder bestimmte Schutzgebiete derselben eingeführt oder darin
-verbracht werden dürfen, ABl. L 158
-vom 18.6.2008, S. 41.
-
-3
+die Gemeinschaft oder bestimmte Schutz3
 
 SR 0.916.20
 
@@ -268,6 +268,9 @@ Landwirtschaftliche Produktion
 
 Schweiz
 
+gebiete derselben eingeführt oder darin
+verbracht werden dürfen, ABl. L 158
+vom 18.6.2008, S. 41.
 Durchführungsbeschluss 2014/917/EU Art. 9 Abs. 1 von Anhang 4 des Abkommens vom 21. Juni 19994 zwischen der
 der Kommission vom 15. Dezember
 2014 mit Durchführungsvorschriften
@@ -327,6 +330,14 @@ Ziffer 2.1 des Durchführungsbeschlusses 2011/787/EU durchgeführt werden, oder
 anlässlich der Einfuhrkontrollen gemäss Ziffer 1.4 ein Befall von Ralstonia solanacearum (Smith) Yabuuchi et al. festgestellt, so gilt für Kartoffeln aus dem betroffenen Ursprungsgebiet mindestens so lange wieder ein Einfuhrverbot, bis das
 betreffende Gebiet aufgrund der Ergebnisse der von Ägypten durchgeführten Untersuchungen wieder als schadorganismusfrei gilt.
 
+1.3
+
+Anmeldung von Einfuhrsendungen
+
+Der voraussichtliche Zeitpunkt der Ankunft einer Einfuhrsendung mit Kartoffeln aus
+Ägypten, deren Menge sowie der Ort der Ausschiffung der Sendung in der EU sind
+dem Eidgenössischen Pflanzenschutzdienst (EPSD) mindestens eine Woche im
+Voraus anzumelden.
 5
 
 6
@@ -342,16 +353,7 @@ treffen, Fassung gemäss ABl. L 319 vom 2.12.2011, S. 112.
 
 916.202.1
 
-1.3
-
 Landwirtschaftliche Produktion
-
-Anmeldung von Einfuhrsendungen
-
-Der voraussichtliche Zeitpunkt der Ankunft einer Einfuhrsendung mit Kartoffeln aus
-Ägypten, deren Menge sowie der Ort der Ausschiffung der Sendung in der EU sind
-dem Eidgenössischen Pflanzenschutzdienst (EPSD) mindestens eine Woche im
-Voraus anzumelden.
 
 1.4
 
@@ -422,6 +424,16 @@ Zum Schutz gegen die Einschleppung und Ausbreitung von Rhynchophoruns
 ferrugineus (Olivier) gelten die Artikel 1–6 der Entscheidung der Kommission
 2007/365/EG9 sowie die darin genannten Anhänge I und II.
 
+2.2
+
+Besondere Bestimmungen
+
+2.2.1
+
+Anfällige Pflanzen, die in der EU die Anforderungen an die Verbringung
+innerhalb der EU gemäss der Entscheidung 2007/365/EG erfüllen, dürfen
+auch in die Schweiz eingeführt werden.
+
 7
 8
 
@@ -441,16 +453,6 @@ durch Beschluss der Kommission 2010/467/EU vom 17.8.2010, ABl. L 226 vom
 916.202.1
 
 Landwirtschaftliche Produktion
-
-2.2
-
-Besondere Bestimmungen
-
-2.2.1
-
-Anfällige Pflanzen, die in der EU die Anforderungen an die Verbringung
-innerhalb der EU gemäss der Entscheidung 2007/365/EG erfüllen, dürfen
-auch in die Schweiz eingeführt werden.
 
 2.2.2
 
@@ -501,6 +503,15 @@ Zum Schutz gegen die Einschleppung und Ausbreitung der Schneckenarten der
 Gattung Pomacea (Perry) gelten die Artikel 1–5 des Durchführungsbeschlusses
 2012/697/EU11 sowie die darin genannten Anhänge I und II.
 
+4.2
+
+Besondere Bestimmungen
+
+4.2.1
+
+Spezifizierte Pflanzen, die in der EU die Anforderungen an die Verbringung
+innerhalb der EU gemäss dem Durchführungsbeschluss 2012/697/EU erfüllen, dürfen auch in die Schweiz eingeführt werden.
+
 10
 
 11
@@ -519,15 +530,6 @@ Phytosanitäre Massnahmen für die Landwirtschaft und den produzierenden
 Gartenbau. V des BLW
 
 916.202.1
-
-4.2
-
-Besondere Bestimmungen
-
-4.2.1
-
-Spezifizierte Pflanzen, die in der EU die Anforderungen an die Verbringung
-innerhalb der EU gemäss dem Durchführungsbeschluss 2012/697/EU erfüllen, dürfen auch in die Schweiz eingeführt werden.
 
 4.2.2
 
@@ -618,6 +620,12 @@ Besondere Bestimmungen
 Anstelle der in den Artikeln 3 Absatz 1 und 6 Absatz 7 des Durchführungsbeschlusses (EU) 2015/789 genannten technischen Leitlinien haben die Kantone für die Durchführung der Erhebungen die entsprechende Richtlinie des
 EPSD zu beachten.
 
+2.2.2
+
+Die in Artikel 3 Absatz 2 des Durchführungsbeschlusses (EU) 2015/789
+erwähnten Bestätigungstests im Fall eines positiven Befunds sind unter der
+Oberaufsicht des EPSD durchzuführen.
+
 13
 14
 
@@ -625,8 +633,8 @@ EPSD zu beachten.
 
 12
 
-Bereinigt gemäss Ziff. II der V des BLW vom 14. Febr. 2018, in Kraft seit 1. März 2018
-(AS 2018 847).
+Bereinigt gemäss Ziff. II der V des BLW vom 14. Febr. 2018 (AS 2018 847) und Ziff. I
+der V des BLW vom 12. Juni 2018, in Kraft seit 1. Juli 2018 (AS 2018 2383).
 Entscheidung der Kommission 98/109/EG vom 2. Februar 1998 zur Ermächtigung der
 Mitgliedstaaten, vorübergehend Sofortmassnahmen gegen die Verbreitung von Thrips
 palmi Karny hinsichtlich Thailands zu treffen, Fassung gemäss ABl. L 27 vom 3.2.1998,
@@ -640,12 +648,6 @@ Phytosanitäre Massnahmen für die Landwirtschaft und den produzierenden
 Gartenbau. V des BLW
 
 916.202.1
-
-2.2.2
-
-Die in Artikel 3 Absatz 2 des Durchführungsbeschlusses (EU) 2015/789
-erwähnten Bestätigungstests im Fall eines positiven Befunds sind unter der
-Oberaufsicht des EPSD durchzuführen.
 
 2.2.3
 
@@ -675,11 +677,15 @@ Anstelle der Frist nach Artikel 14 des Durchführungsbeschlusses (EU)
 
 Als Wirtspflanzen von Xylella fastidiosa (Wells et al.) gelten in Europa die
 folgenden zum Anpflanzen bestimmten Pflanzen, ausser Samen:
+Calicotome spinosa (L.) Link
 Coffea
+Genista lucida Cambess.
+Juglans regia L.
 Lavandula dentata L.
 Nerium oleander L.
 Polygala myrtifolia L.
 Prunus dulcis (Mill.) D.A Webb
+Rhamnus alaternus L.
 Rosmarinus officinalis L.
 
 2.2.9
@@ -693,11 +699,10 @@ Erysimum
 Vitis vinifera L.
 b. Wirtspflanzen von Xylella fastidiosa subsp. multiplex:
 Acacia dealbata Link
+Acacia saligna (Labill.) Wendl
 Acer pseudoplatanus L.
 Anthyllis hermanniae L.
 Artemisia arborescens L.
-Asparagus acutifolius L.
-Calicotome villosa (Poiret) Link
 13
 
 916.202.1
@@ -708,13 +713,17 @@ c.
 
 Landwirtschaftliche Produktion
 
+Asparagus acutifolius L.
+Calicotome villosa (Poiret) Link
 Cercis siliquastrum L.
 Cistus creticus L.
 Cistus monspeliensis L.
 Cistus salviifolius L.
+Coronilla glauca L.
 Coronilla valentina L.
 Cytisus scoparius (L.) Link
 Cytisus villosus Pourr.
+Euryops chrysanthemoides (DC.) B.Nord
 Ficus carica L.
 Fraxinus angustifolia Vahl
 Genista x spachiana (syn. Cytisus racemosus Broom)
@@ -727,12 +736,15 @@ Lavandula dentata L.
 Lavandula stoechas L.
 Lavandula x allardii (syn. Lavandula x heterophylla)
 Lavandula x intermedia
+Medicago sativa L.
 Metrosideros excelsa Sol. ex Gaertn.
 Myrtus communis L.
 Olea europaea L.
 Pelargonium graveolens L’Hér
 Phagnalon saxatile (L.) Cass.
 Prunus cerasifera Ehrh.
+Prunus cerasus L.
+Prunus domestica L.
 Quercus suber L.
 Rosa canina L.
 Spartium junceum L.
@@ -748,6 +760,12 @@ Eremophila maculata F. Muell.
 Erigeron sumatrensis Retz.
 Erigeron bonariensis L.
 Euphorbia terracina L.
+
+Phytosanitäre Massnahmen für die Landwirtschaft und den produzierenden
+Gartenbau. V des BLW
+
+916.202.1
+
 Grevillea juniperina L.
 Heliotropium europaeum L.
 Laurus nobilis L.
@@ -755,16 +773,10 @@ Lavandula angustifolia Mill.
 Lavandula stoechas L.
 Myrtus communis L.
 Myoporum insulare R. Br.
-
-Phytosanitäre Massnahmen für die Landwirtschaft und den produzierenden
-Gartenbau. V des BLW
-
-916.202.1
-
 Olea europaea L.
 Pelargonium x fragrans
 Phillyrea latifolia L.
-Prunus avium (L.) L.
+Prunus avium L.
 Rhamnus alaternus L.
 Spartium junceum L.
 Vinca
@@ -796,16 +808,6 @@ Nach Abschluss der in Artikel 12 des Durchführungsbeschlusses (EU)
 2016/715 genannten Kontrollen der in die Schweiz eingeführten spezifizierten Früchte werden diese direkt und unverzüglich in die Verarbeitungsbetriebe gemäss Artikel 15 des genannten Durchführungsbeschlusses oder in
 ein Lager gebracht, in jedem Fall unter Aufsicht des EPSD.
 
-3.2.3
-
-Spezifizierte Früchte dürfen nur dann wieder in die EU ausgeführt werden,
-wenn eine solche Verbringung vom EPSD bewilligt wird.
-
-3.2.4
-
-In der Schweiz ist die in den Artikeln 13–15 des Durchführungsbeschlusses
-(EU) 2016/715 genannte zuständige amtliche Stelle der EPSD.
-
 16
 
 17
@@ -821,6 +823,59 @@ Fassung gemäss ABl. L 196 vom 3.7.2014, S. 21.
 
 916.202.1
 
+Landwirtschaftliche Produktion
+
+3.2.3
+
+Spezifizierte Früchte dürfen nur dann wieder in die EU ausgeführt werden,
+wenn eine solche Verbringung vom EPSD bewilligt wird.
+
+3.2.4
+
+In der Schweiz ist die in den Artikeln 13–15 des Durchführungsbeschlusses
+(EU) 2016/715 genannte zuständige amtliche Stelle der EPSD.
+
+4
+4.1
+
+Spodoptera frugiperda (Smith)
+Massnahmen gegen die Einschleppung und Ausbreitung
+
+Zum Schutz gegen die Einschleppung und Ausbreitung von Spodoptera frugiperda
+(Smith) gelten die Artikel 1–5, 6 Absätze 1 und 2 sowie Artikel 8 des Durchführungsbeschlusses (EU) 2018/63818.
+
+4.2
+
+Besondere Bestimmungen
+
+4.2.1
+
+In der Schweiz ist die in den Artikeln 2 Absätze 1–3 und 6 Absatz 2 des
+Durchführungsbeschlusses (EU) 2018/638 genannte zuständige amtliche
+Stelle der Kantonale Pflanzenschutzdienst. Ausgenommen sind die Erhebungen auf zugelassenen Betrieben im Sinne der Artikel 29–30 PSV; diese
+werden vom EPSD sichergestellt.
+
+4.2.2
+
+In den Artikeln 3 und 5 des Durchführungsbeschlusses (EU) 2018/638 ist
+unter Verbringung der spezifizierten Pflanzen in die Union die Einfuhr in die
+EU oder in die Schweiz gemeint.
+
+4.2.3
+
+Die in den Artikeln 3 Buchstabe c und 5 Absatz 2 des Durchführungsbeschlusses (EU) 2018/638 genannte zuständige amtliche Stelle ist die nationale Pflanzenschutzorganisation des EU-Mitgliedstaates, in dem sich für die
+spezifizierten Pflanzen der Ort des Eingangs in die EU befindet. In Fällen
+nach Artikel 15 Absatz 1 Buchstaben a und b PSV ist die zuständige amtliche Stelle der EPSD.
+
+4.2.4
+
+Die Kantone teilen dem EPSD jeweils bis zum 31. März die Ergebnisse der
+im vorangegangenen Kalenderjahr durchgeführten Erhebungen mit.
+
+18
+
 16
 
-Landwirtschaftliche Produktion
+Durchführungsbeschluss (EU) 20185/638 der Kommission vom 23. April 2018 über
+Dringlichkeitsmassnahmen zum Schutz der Union gegen die Einschleppung und Ausbreitung des Schadorganismus Spodoptera frugiperda (Smith), ABl. L 105 vom 25.4.2018,
+S. 31.
