@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "213.500"
 title: "Zivilstandsverordnung des Kantons Graubünden"
 lang: "it"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/49029/it"
+version: "2018-07-01"
+source: "https://www.lexfind.ch/tolv/208081/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9247"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Ordinanza sullo stato civile del Cantone dei Grigioni
 (OSCC)
-del 20 marzo 2007 (stato 1 gennaio 2018)
+del 20 marzo 2007 (stato 1 luglio 2018)
 
 emanata dal Governo il 20 marzo 2007
 visti l'art. 45 della Costituzione cantonale1) e l'art. 20 della legge d'introduzione al
@@ -119,7 +119,7 @@ compiti attribuitigli dalla legge. Il diritto d'accesso non si estende a dati pe
 2
 L'accesso ai dati può avvenire tramite una procedura di richiamo. Sono possibili interrogazioni di massa.
 3
-Per il resto si applicano le disposizioni della legge sui registri degli abitanti e su al tri registri delle persone e degli oggetti 1).
+Per il resto si applicano le disposizioni della legge sui registri degli abitanti e su al tri registri delle persone e degli oggetti1).
 Art. 8
 
 Costi
@@ -148,7 +148,7 @@ decisioni estere,
 2.
 documenti esteri,
 3.
-decisioni amministrative della Confederazione;
+decisioni amministrative della Confederazione,
 1)
 
 CSC 171.200
@@ -158,16 +158,16 @@ CSC 171.200
 213.500
 4. * …
 5.
-naturalizzazioni (nel nuovo luogo di attinenza);
+naturalizzazioni (nel nuovo luogo di attinenza),
 6.
-svincoli dall'attinenza (nel precedente luogo di attinenza);
+svincoli dall'attinenza (nel precedente luogo di attinenza),
 7. * curatele generali e loro annullamento;
 b)
 l'ufficio dello stato civile competente nel luogo della decisione per:
 1.
-sentenze giudiziarie emanate in Svizzera (nella sede del tribunale di prima istanza);
-2. * cambiamenti di nome;
-3. * riconoscimenti testamentari di bambini;
+sentenze giudiziarie emanate in Svizzera (nella sede del tribunale di prima istanza),
+2. * cambiamenti di nome,
+3. * riconoscimenti testamentari di bambini,
 4. * decisioni d'adozione delle autorità di protezione dei minori e degli adulti.
 2
 Negli altri casi la competenza spetta all'ufficio dello stato civile del domicilio
@@ -216,10 +216,9 @@ Art. 14a *
 Indicazione dell'origine in caso di attinenza (aggiunta tra parentesi)
 1. Richiesta
 1
-Richieste secondo l'articolo 89 capoverso 2bis della legge sui comuni del Cantone
-dei Grigioni1) devono essere presentate su modulo ufficiale, allegando una fotocopia
-del passaporto o della carta d'identità, all'ufficio dello stato civile competente per il
-luogo di attinenza. Persone non residenti nel Cantone dei Grigioni devono inoltre allegare un certificato di domicilio.
+Richieste secondo l'articolo 71 capoverso 3 della legge sui comuni del Cantone dei
+Grigioni1) devono essere presentate su modulo ufficiale, allegando una fotocopia del
+passaporto o della carta d'identità, all'ufficio dello stato civile competente per il luo go di attinenza. Persone non residenti nel Cantone dei Grigioni devono inoltre allegare un certificato di domicilio. *
 2
 I coniugi o le persone che vivono in unione domestica registrata possono presentare richiesta congiunta, se il comune di attinenza precedente che deve essere iscritto
 tra parentesi è lo stesso.
@@ -240,7 +239,7 @@ Art. 14b *
 L'emolumento in caso di accoglimento della richiesta ammonta a 75 franchi per
 una persona singola e a 10 franchi di supplemento per ogni persona inclusa in una richiesta congiunta.
 2
-Per il resto sono applicabili le disposizioni dell'ordinanza sulle spese nelle procedure amministrative 2).
+Per il resto sono applicabili le disposizioni dell'ordinanza sulle spese nelle procedure amministrative2).
 Art. 15
 Procedura di ricorso
 1
@@ -325,6 +324,7 @@ Decisione
 12.12.2017
 12.12.2017
 12.12.2017
+20.02.2018
 
 Entrata in vigore
 01.04.2007
@@ -368,6 +368,7 @@ Entrata in vigore
 01.01.2018
 01.01.2018
 01.01.2018
+01.07.2018
 
 Elemento
 atto normativo
@@ -411,6 +412,7 @@ Art. 1 cpv. 2, 6.
 Art. 1 cpv. 2, 10.
 Art. 14a
 Art. 14b
+Art. 14a cpv. 1
 
 Cambiamento
 prima versione
@@ -454,6 +456,7 @@ modifica
 modifica
 introduzione
 introduzione
+modifica
 
 Rimando AGS
 2015-043
@@ -490,6 +493,7 @@ Rimando AGS
 2017-044
 2017-044
 2017-044
+2018-003
 
 7
 
@@ -537,6 +541,7 @@ Art. 11
 Art. 12 cpv. 1
 Art. 14
 Art. 14a
+Art. 14a cpv. 1
 Art. 14b
 
 8
@@ -582,6 +587,7 @@ Decisione
 21.12.2010
 01.12.2015
 12.12.2017
+20.02.2018
 12.12.2017
 
 Entrata in vigore
@@ -625,6 +631,7 @@ Entrata in vigore
 01.01.2011
 01.01.2016
 01.01.2018
+01.07.2018
 01.01.2018
 
 Cambiamento
@@ -668,6 +675,7 @@ revisione totale
 modifica
 abrogazione
 introduzione
+modifica
 introduzione
 
 Rimando AGS
@@ -704,4 +712,5 @@ Rimando AGS
 2015-043
 2015-043
 2017-044
+2018-003
 2017-044
