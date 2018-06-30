@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "IX D/633/2"
 title: "Verordnung zum kantonalen Tierschutz- und Tierseuchengesetz"
 lang: "de"
-version: "2017-08-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/IX%20D/633/2/versions/1943/show_as_json"
+version: "2018-07-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/IX%20D/633/2/versions/2029/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6981"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung zum kantonalen Tierschutz- und Tierseuchengesetz \*
 
 (Veterinärverordnung, VetV)
 
-Vom 17.09.2013 (Stand 01.08.2017)
+Vom 17.09.2013 (Stand 01.07.2018)
 
 Der Regierungsrat,
 
@@ -179,11 +179,7 @@ verordnet:
 - l. Belgischer Schäferhund;
 - m. Mischlinge dieser Rassen.
 
-###### Art. 20 Mehrhundehaltung
-
-<sup>1</sup> Mehrhundehaltung im Sinne von Artikel 27 Absatz 1 des Gesetzes liegt vor, wenn mehr als ein Hund in derselben Wohneinheit länger als drei Monate gehalten wird. Das gilt auch für Hunde, die auf verschiedene Personen registriert sind. \*
-
-<sup>2</sup> Für Arbeitshunde auf Alpen wird die Meldepflicht in den Sömmerungsvorschriften geregelt. \*
+###### Art. 20 \* …
 
 ###### Art. 21 Bewilligungsvoraussetzungen
 
@@ -196,9 +192,7 @@ verordnet:
 
 <sup>2</sup> Für die Haltung von Hunden gemäss Artikel 19 Buchstaben a–f sowie Mischlingen mit Anteilen der betreffenden Rassen wird zudem vorausgesetzt, dass der Halter oder die Halterin mindestens 18 Jahre alt ist und die Lebensführung eine sichere und tierschutzkonforme Haltung des Hundes erwarten lässt.
 
-<sup>3</sup> Die Bewilligung zur Mehrhundehaltung (Art. 20) wird erteilt, wenn innert eines Jahres nach Erwerb des Hundes ein Nachweis über Kenntnisse und Fähigkeiten betreffend die Haltung von Hunden und den Umgang mit ihnen (Art. 23a) erbracht wird sowie kein spezielles Risiko und keine Missachtung des Tierschutzes erkennbar sind. \*
-
-<sup>4</sup> Gehört zur Mehrhundehaltung mindestens ein Hund der in Artikel 19 aufgelisteten Rassen, setzt die Bewilligungserteilung grundsätzlich voraus, dass alle Hunde die Prüfung über Gehorsam und Führigkeit bestanden haben. Stösst ein solcher Hund zu einer bereits bewilligten Hundegruppe, so bedarf es einer neuen Bewilligung.
+<sup>3–4</sup> … \*
 
 <sup>5</sup> Vorbehalten bleibt die Übergangsbestimmung (Art. 37).
 
@@ -234,9 +228,11 @@ verordnet:
 - a. ein eidgenössischer Sachkundenachweis oder
 - b. das Bestehen des kantonalen Ausbildungslehrganges.
 
-<sup>2</sup> Bei Hunden mit erhöhtem Gefährdungspotenzial (Art. 19) ist der Nachweis gemäss Absatz 1 mit jedem Hund zu erbringen. Bei Mehrhundehaltungen (Art. 20) ist der Nachweis gemäss Absatz 1 einmalig zu erbringen.
+<sup>2</sup> Bei Hunden mit erhöhtem Gefährdungspotenzial (Art. 19) ist der Nachweis gemäss Absatz 1 mit jedem Hund zu erbringen. \*
 
 <sup>3</sup> Der Kantonstierarzt bzw. die Kantonstierärztin regelt die Einzelheiten des kantonalen Ausbildungslehrganges.
+
+<sup>4</sup> Ersthundehalter sind verpflichtet, spätestens einen Monat nach Erwerb des Nachweises dem Einwohneramt der Wohngemeinde unaufgefordert eine Kopie zuzustellen. \*
 
 ###### Art. 24 Anerkannte Prüfungen
 
@@ -378,7 +374,7 @@ verordnet:
 
 <sup>1</sup> Als anerkannte Prüfungen im Sinne von Artikel 24 gelten:
 
-- 1. Hundehalterbrevet (HHB);
+- 1. \* Nationales Hundehalterbrevet (NHB);
 - 2. Begleithund (BH);
 - 3. Vielseitigkeitsprüfung für Gebrauchshunde (VPG);
 - 4. Sanitätshunde (SanH);
@@ -451,6 +447,12 @@ SBE 2013 35
 | 06.07.2017 | 01.08.2017 | Art. A1-1 Abs. 2, 3. | geändert | SBE 2017 13 |
 | 06.07.2017 | 01.08.2017 | Art. A1-1 Abs. 2, 4. | geändert | SBE 2017 13 |
 | 06.07.2017 | 01.08.2017 | Art. A1-1 Abs. 2, 5. | eingefügt | SBE 2017 13 |
+| 26.06.2018 | 01.07.2018 | Art. 20 | aufgehoben | SBE 2018 17 |
+| 26.06.2018 | 01.07.2018 | Art. 21 Abs. 3 | aufgehoben | SBE 2018 17 |
+| 26.06.2018 | 01.07.2018 | Art. 21 Abs. 4 | aufgehoben | SBE 2018 17 |
+| 26.06.2018 | 01.07.2018 | Art. 23a Abs. 2 | geändert | SBE 2018 17 |
+| 26.06.2018 | 01.07.2018 | Art. 23a Abs. 4 | eingefügt | SBE 2018 17 |
+| 26.06.2018 | 01.07.2018 | Art. A1-1 Abs. 1, 1. | geändert | SBE 2018 17 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -471,6 +473,7 @@ SBE 2013 35
 | Art. 13 Abs. 1, f. | 22.04.2014 | 01.01.2014 | geändert | SBE 2014 11 |
 | Art. 13 Abs. 3 | 22.04.2014 | 01.01.2014 | geändert | SBE 2014 11 |
 | Art. 15 Abs. 2 | 26.01.2016 | 01.03.2016 | geändert | SBE 2016 04 |
+| Art. 20 | 26.06.2018 | 01.07.2018 | aufgehoben | SBE 2018 17 |
 | Art. 20 Abs. 1 | 26.01.2016 | 01.03.2016 | geändert | SBE 2016 04 |
 | Art. 20 Abs. 2 | 26.01.2016 | 01.03.2016 | eingefügt | SBE 2016 04 |
 | Art. 21 Abs. 1 | 06.07.2017 | 01.08.2017 | geändert | SBE 2017 13 |
@@ -478,9 +481,13 @@ SBE 2013 35
 | Art. 21 Abs. 1, b. | 06.07.2017 | 01.08.2017 | eingefügt | SBE 2017 13 |
 | Art. 21 Abs. 1a | 06.07.2017 | 01.08.2017 | eingefügt | SBE 2017 13 |
 | Art. 21 Abs. 3 | 06.07.2017 | 01.08.2017 | geändert | SBE 2017 13 |
+| Art. 21 Abs. 3 | 26.06.2018 | 01.07.2018 | aufgehoben | SBE 2018 17 |
+| Art. 21 Abs. 4 | 26.06.2018 | 01.07.2018 | aufgehoben | SBE 2018 17 |
 | Art. 23 Abs. 1, b. | 06.07.2017 | 01.08.2017 | aufgehoben | SBE 2017 13 |
 | Art. 23 Abs. 3, a. | 06.07.2017 | 01.08.2017 | geändert | SBE 2017 13 |
 | Art. 23a | 06.07.2017 | 01.08.2017 | eingefügt | SBE 2017 13 |
+| Art. 23a Abs. 2 | 26.06.2018 | 01.07.2018 | geändert | SBE 2018 17 |
+| Art. 23a Abs. 4 | 26.06.2018 | 01.07.2018 | eingefügt | SBE 2018 17 |
 | Art. 24 Abs. 1 | 06.07.2017 | 01.08.2017 | geändert | SBE 2017 13 |
 | Art. 24 Abs. 2 | 06.07.2017 | 01.08.2017 | eingefügt | SBE 2017 13 |
 | Art. 25a | 11.02.2014 | 11.02.2014 | eingefügt | SBE 2014 04 |
@@ -498,6 +505,7 @@ SBE 2013 35
 | Art. 35 Abs. 3 | 26.01.2016 | 01.03.2016 | aufgehoben | SBE 2016 04 |
 | Art. 35 Abs. 4 | 26.01.2016 | 01.03.2016 | aufgehoben | SBE 2016 04 |
 | Art. 35 Abs. 5 | 26.01.2016 | 01.03.2016 | aufgehoben | SBE 2016 04 |
+| Art. A1-1 Abs. 1, 1. | 26.06.2018 | 01.07.2018 | geändert | SBE 2018 17 |
 | Art. A1-1 Abs. 1, 10. | 06.07.2017 | 01.08.2017 | geändert | SBE 2017 13 |
 | Art. A1-1 Abs. 1, 11. | 06.07.2017 | 01.08.2017 | eingefügt | SBE 2017 13 |
 | Art. A1-1 Abs. 2, 3. | 06.07.2017 | 01.08.2017 | geändert | SBE 2017 13 |
