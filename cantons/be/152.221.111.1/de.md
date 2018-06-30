@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.221.111.1"
 title: "Verordnung über die Volkswirtschaftskommission"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/127620/de"
+version: "2018-07-01"
+source: "https://www.lexfind.ch/tolv/127621/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22776"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 über die Volkswirtschaftskommission
-vom 18.11.1992 (Stand 01.01.2011)
+vom 18.11.1992 (Stand 01.07.2018)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 37 Absatz 2 des Gesetzes vom 20. Juni 1995 über die Or ganisation des Regierungsrates und der Verwaltung (Organisationsgesetz,
@@ -100,6 +100,12 @@ Wahl
 Der Regierungsrat wählt gestützt auf die Anträge der betroffenen Organisationen bzw. der Volkswirtschaftsdirektion die Präsidentin oder den Präsidenten,
 die Mitglieder der VWK sowie die Stellvertreterinnen und Stellvertreter auf vier
 Jahre. *
+1a
+
+Die Volkswirtschaftsdirektion gewährt dem Bernjurassischen Rat und dem
+Rat für französischsprachige Angelegenheiten des zweisprachigen Amtsbezirks
+Biel das Recht, in Absprache mit der betroffenen Organisation eine Kandidatin
+oder einen Kandidaten vorzuschlagen. *
 2
 
 Die Wiederwahl ist zulässig.
@@ -117,14 +123,14 @@ Antrag der Volkswirtschaftsdirektion oder von mindestens fünf Mitgliedern zusam
 
 Ist ein Mitglied verhindert, an einer Kommissionssitzung teilzunehmen, hat es
 rechtzeitig seine Stellvertreterin oder seinen Stellvertreter aufzubieten. *
-3
-
-Die Volkswirtschaftsdirektion kann zur Vorberatung dringender Fragen einzelne Mitglieder der VWK beiziehen.
 
 3
 
 152.221.111.1
 
+3
+
+Die Volkswirtschaftsdirektion kann zur Vorberatung dringender Fragen einzelne Mitglieder der VWK beiziehen.
 Art. 6
 Beizug Dritter
 1
@@ -207,6 +213,7 @@ Beschluss
 03.08.2005
 03.08.2005
 27.10.2010
+23.05.2018
 
 Inkrafttreten
 01.01.1993
@@ -227,6 +234,7 @@ Inkrafttreten
 01.11.2005
 01.11.2005
 01.01.2011
+01.07.2018
 
 Element
 Erlass
@@ -247,6 +255,7 @@ Art. 5 Abs. 2
 Art. 7 Abs. 1
 Art. 9 Abs. 1
 Art. 2 Abs. 1, c
+Art. 4 Abs. 1a
 
 Änderung
 Erstfassung
@@ -267,6 +276,7 @@ geändert
 geändert
 geändert
 geändert
+eingefügt
 
 BAG-Fundstelle
 1992 d 428 | f 449
@@ -287,6 +297,7 @@ BAG-Fundstelle
 05-72
 05-72
 10-108
+18-043
 
 152.221.111.1
 
@@ -308,6 +319,7 @@ Art. 3 Abs. 3, c
 Art. 3 Abs. 3, e
 Art. 3 Abs. 4
 Art. 4 Abs. 1
+Art. 4 Abs. 1a
 Art. 5 Abs. 2
 Art. 7 Abs. 1
 Art. 9 Abs. 1
@@ -328,6 +340,7 @@ Beschluss
 03.08.2005
 03.08.2005
 03.08.2005
+23.05.2018
 03.08.2005
 03.08.2005
 03.08.2005
@@ -348,6 +361,7 @@ Inkrafttreten
 01.11.2005
 01.11.2005
 01.11.2005
+01.07.2018
 01.11.2005
 01.11.2005
 01.11.2005
@@ -368,6 +382,7 @@ geändert
 geändert
 geändert
 geändert
+eingefügt
 geändert
 geändert
 geändert
@@ -388,6 +403,7 @@ BAG-Fundstelle
 05-72
 05-72
 05-72
+18-043
 05-72
 05-72
 05-72
