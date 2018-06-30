@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "610.111"
 title: "Ausführungsbestimmungen über den Vollzug des Finanzhaushaltsgesetzes durch den Kanton"
 lang: "de"
-version: "2017-01-01"
-source: "https://gdb.ow.ch/api/de/texts_of_law/610.111/versions/1136/show_as_json"
+version: "2018-07-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/610.111/versions/1287/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13325"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ausführungsbestimmungen<br>über den Vollzug des Finanzhaushaltsgesetzes durch den Kanton
 
-vom 27.11.2012 (Stand 01.01.2017)
+vom 27.11.2012 (Stand 01.07.2018)
 
 Der Regierungsrat des Kantons Obwalden,
 
@@ -182,7 +182,7 @@ beschliesst:
 
 <sup>2</sup> Sie kann für jene Verwaltungsbereiche erstellt werden, welche ein ausgewiesenes Bedürfnis haben. In diesem Falle richtet sie sich in erster Linie nach den Bedürfnissen der Führung dieses Verwaltungsbereichs.
 
-<sup>3</sup> Über die ganze Verwaltung wird eine Kostenstellenrechnung geführt. Die Gliederung der Kostenstellen folgt dabei der Organisationsstruktur der Verwaltung und ist dabei bis auf Stufe Abteilung einzuhalten. Die Totale werden dabei pro Departement und Amtsstelle zusammengefasst.
+<sup>3</sup> Über die ganze Verwaltung wird eine Kostenstellenrechnung geführt. Die Gliederung der Kostenstellen folgt dabei in der Regel der Organisationsstruktur der Verwaltung und ist dabei bis auf Stufe Abteilung einzuhalten. Die Totale werden dabei pro Departement und Amtsstelle zusammengefasst. \*
 
 ###### Art. 17 Leistungsverrechnung
 
@@ -254,7 +254,8 @@ Ursprüngliches Inkrafttreten: 1. Januar 2013
 
 Geändert durch:
 
-- Ausführungsbestimmungen über das Konsolidierung- und Aufgabenüberprüfungspaket vom 8. November 2016 (OGS 2016, 64)
+- Ausführungsbestimmungen über das Konsolidierung- und Aufgabenüberprüfungspaket vom 8. November 2016 (OGS 2016, 64),
+- Nachtrag vom 10. April 2018, in Kraft seit 1. Juli 2018 (OGS 2018, 6)
 
 OGS 2012, 71
 
@@ -264,6 +265,7 @@ OGS 2012, 71
 |---|---|---|---|---|
 | 27.11.2012 | 01.01.2013 | Erlass | Erstfassung | OGS 2012, 71 |
 | 08.11.2016 | 01.01.2017 | Art. 12 Abs. 3 | geändert | OGS 2016, 64 |
+| 10.04.2018 | 01.07.2018 | Art. 16 Abs. 3 | geändert | OGS 2018, 6 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -271,6 +273,7 @@ OGS 2012, 71
 |---|---|---|---|---|
 | Erlass | 27.11.2012 | 01.01.2013 | Erstfassung | OGS 2012, 71 |
 | Art. 12 Abs. 3 | 08.11.2016 | 01.01.2017 | geändert | OGS 2016, 64 |
+| Art. 16 Abs. 3 | 10.04.2018 | 01.07.2018 | geändert | OGS 2018, 6 |
 
 [^1]: GDB 610.1
 [^2]: OGS 2000, 29, OGS 2007, 26 und 35
