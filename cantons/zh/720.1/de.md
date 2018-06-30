@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "720.1"
 title: "Gesetz über den Beitritt zur revidierten Interkantonalen Vereinbarung über das öffentliche Beschaffungswesen vom 15. März 2001"
 lang: "de"
-version: "2013-12-01"
-source: "https://zh.odat.ch/cc/720.1-083.html"
+version: "2018-07-01"
+source: "https://zh.odat.ch/cc/720.1-102.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22278"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -419,11 +419,15 @@ Inkrafttreten
 - a. ob eine Anbieterin oder ein Anbieter auf der Liste verzeichnet ist,
 - b. auf welcher Grundlage und für welche Dauer ein Ausschluss verfügt wurde.
 
+###### § 4c[^12]
+
+Die Vergabestelle wendet bei den Vergaben ausserhalb des Staatsvertragsbereichs das Zuschlagskriterium Ausbildung von Lernenden in der beruflichen Grundbildung an und gewichtet es mit mindestens 5% und höchstens 10%.
+
 ###### § 5
 
 Der Regierungsrat ist ermächtigt, spätere Anpassungen der Interkantonalen Vereinbarung, soweit sie nicht grundlegender Art sind, zu ratifizieren.
 
-###### § 6[^12]
+###### § 6[^13]
 
 [^1]: OS 58, 337.
 [^2]: In Kraft seit 1. Januar 2004 (OS 58, 364).
@@ -436,4 +440,5 @@ Der Regierungsrat ist ermächtigt, spätere Anpassungen der Interkantonalen Vere
 [^9]: LS 720.11.
 [^10]: Eingefügt durch G vom 25. März 2013 (OS 68, 367; ABl 2012, 506). In Kraft seit 1. Dezember 2013.
 [^11]: SR 822.41.
-[^12]: Aufgehoben durch G vom 25. März 2013 (OS 68, 367; ABl 2012, 506). In Kraft seit 1. Dezember 2013.
+[^12]: Eingefügt durch G vom 27. März 2017 (OS 73, 314; ABl 2016-04-08). In Kraft seit 1. Juli 2018.
+[^13]: Aufgehoben durch G vom 25. März 2013 (OS 68, 367; ABl 2012, 506). In Kraft seit 1. Dezember 2013.
