@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "610.111"
 title: "Ausführungsbestimmungen über den Vollzug des Finanzhaushaltsgesetzes durch den Kanton"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/68308/de"
+version: "2018-07-01"
+source: "https://www.lexfind.ch/tolv/68309/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13325"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 Ausführungsbestimmungen
 über den Vollzug des Finanzhaushaltsgesetzes
 durch den Kanton
-vom 27. November 2012 (Stand 1. Januar 2017)
+vom 27. November 2012 (Stand 1. Juli 2018)
 Der Regierungsrat des Kantons Obwalden,
 gestützt auf Artikel 56 Absatz 3, Artikel 59 Absatz 4, Artikel 66 Absatz 3
 sowie Artikel 71 Absatz 2 des Finanzhaushaltsgesetzes vom 11. März
@@ -370,9 +370,8 @@ Sie kann für jene Verwaltungsbereiche erstellt werden, welche ein ausgewiesenes
 3
 
 Über die ganze Verwaltung wird eine Kostenstellenrechnung geführt. Die
-Gliederung der Kostenstellen folgt dabei der Organisationsstruktur der
-Verwaltung und ist dabei bis auf Stufe Abteilung einzuhalten. Die Totale
-werden dabei pro Departement und Amtsstelle zusammengefasst.
+Gliederung der Kostenstellen folgt dabei in der Regel der Organisationsstruktur der Verwaltung und ist dabei bis auf Stufe Abteilung einzuhalten.
+Die Totale werden dabei pro Departement und Amtsstelle zusammengefasst. *
 Art. 17
 
 Leistungsverrechnung
@@ -404,7 +403,6 @@ Konsolidierung
 Auf eine Konsolidierung der selbstständigen und der unselbstständigen
 öffentlich-rechtlichen Anstalten sowie auf Beteiligungen des Kantons wird
 verzichtet.
-
 8
 
 610.111
@@ -494,7 +492,8 @@ Informationen zum Erlass
 Ursprüngliche Fundstelle: OGS 2012, 17
 Ursprüngliches Inkrafttreten: 1. Januar 2013
 Geändert durch:
-- Ausführungsbestimmungen über das Konsolidierung- und Aufgabenüberprüfungspaket vom 8. November 2016 (OGS 2016, 64)
+- Ausführungsbestimmungen über das Konsolidierung- und Aufgabenüberprüfungspaket vom 8. November 2016 (OGS 2016, 64),
+- Nachtrag vom 10. April 2018, in Kraft seit 1. Juli 2018 (OGS 2018, 6)
 
 2)
 3)
@@ -521,18 +520,23 @@ Fundstelle
 
 27.11.2012
 08.11.2016
+10.04.2018
 
 01.01.2013
 01.01.2017
+01.07.2018
 
 Erlass
 Art. 12 Abs. 3
+Art. 16 Abs. 3
 
 Erstfassung
+geändert
 geändert
 
 OGS 2012, 71
 OGS 2016, 64
+OGS 2018, 6
 
 11
 
@@ -551,17 +555,22 @@ Fundstelle
 
 Erlass
 Art. 12 Abs. 3
+Art. 16 Abs. 3
 
 27.11.2012
 08.11.2016
+10.04.2018
 
 01.01.2013
 01.01.2017
+01.07.2018
 
 Erstfassung
+geändert
 geändert
 
 OGS 2012, 71
 OGS 2016, 64
+OGS 2018, 6
 
 12
