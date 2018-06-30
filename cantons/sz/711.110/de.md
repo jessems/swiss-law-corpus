@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "711.110"
 title: "Einführungsgesetz zum Umweltschutzgesetz"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/84944/de"
+version: "2018-07-01"
+source: "https://www.lexfind.ch/tolv/84946/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17214"
 format: "pdf-layout"
 ---
@@ -79,9 +79,9 @@ Die in diesem Gesetz und den Ausführungserlassen verwendeten Begriffe wie Grund
 
 <sup>3</sup> Die Abfallplanung ist für die Gemeinden und Zweckverbände verbindlich.
 
-###### § 9 2. Abfallreglemente
+###### § 9[^3] 2. Abfallreglemente
 
-<sup>1</sup> Die Gemeindeversammlung erlässt ein Reglement über die Abfallentsorgung.
+<sup>1</sup> Die Stimmberechtigten erlassen ein Reglement über die Abfallentsorgung.
 
 <sup>2</sup> Dieses muss mindestens Bestimmungen enthalten über:
 
@@ -164,7 +164,7 @@ Die Gemeinden sorgen dafür,
 
 ###### § 21 3. Schall- und Laserschutz
 
-Die Gemeinden vollziehen die Bestimmungen der Schall- und Laserverordnung.[^3]
+Die Gemeinden vollziehen die Bestimmungen der Schall- und Laserverordnung.[^4]
 
 ###### § 22 4. Bodenschutz
 
@@ -236,7 +236,7 @@ Die Gemeinden vollziehen die Bestimmungen der Schall- und Laserverordnung.[^3]
 
 # V. Verfahrensbestimmungen
 
-###### § 30[^4] 1. Allgemeines
+###### § 30[^5] 1. Allgemeines
 
 <sup>1</sup> Das Verfahren für den Erlass von Verfügungen und Entscheiden richtet sich nach dem Verwaltungsrechtspflegegesetz. Das Baubewilligungsverfahren richtet sich nach den Bestimmungen der Planungs- und Baugesetzgebung.
 
@@ -254,7 +254,7 @@ Die kantonale Umweltschutzfachstelle kann gegen Verfügungen und Entscheide der 
 
 <sup>2</sup> Bedingungen und Auflagen können auf Kosten des Gesuchstellers im Grundbuch angemerkt werden.
 
-<sup>3</sup> Zudem steht dem Gemeinwesen für alle Forderungen, die sich auf die Umweltschutzgesetzgebung des Bundes und des Kantons sowie das Abfallreglement der Gemeinde stützen und für die der Grundeigentümer haftet, ein gesetzliches Grundpfandrecht gemäss den Bestimmungen des Einführungsgesetzes zum schweizerischen Zivilgesetzbuch[^5] zu.
+<sup>3</sup> Zudem steht dem Gemeinwesen für alle Forderungen, die sich auf die Umweltschutzgesetzgebung des Bundes und des Kantons sowie das Abfallreglement der Gemeinde stützen und für die der Grundeigentümer haftet, ein gesetzliches Grundpfandrecht gemäss den Bestimmungen des Einführungsgesetzes zum schweizerischen Zivilgesetzbuch[^6] zu.
 
 ###### § 33 4. Enteignung
 
@@ -270,7 +270,7 @@ Die kantonale Umweltschutzfachstelle kann gegen Verfügungen und Entscheide der 
 
 <sup>3</sup> Das zuständige Departement gibt Kontrollausweise ab.
 
-###### § 35[^6] 6. Ersatzvornahme
+###### § 35[^7] 6. Ersatzvornahme
 
 <sup>1</sup> Für die Kosten einer Ersatzvornahme besteht auf dem Grundstück, auf dem sie durchgeführt wird, zu Gunsten des Gemeinwesens ein gesetzliches Grundpfandrecht gemäss den Bestimmungen des Einführungsgesetzes zum schweizerischen Zivilgesetzbuch.
 
@@ -280,7 +280,7 @@ Die kantonale Umweltschutzfachstelle kann gegen Verfügungen und Entscheide der 
 
 # VI. Straf-, Übergangs- und Schlussbestimmungen
 
-###### § 36[^7] 1. Strafbestimmungen – a) Strafbare Widerhandlungen
+###### § 36[^8] 1. Strafbestimmungen – a) Strafbare Widerhandlungen
 
 <sup>1</sup> Mit Busse bis Fr. 20 000.-- wird bestraft,
 
@@ -302,9 +302,9 @@ Abfallreglemente, die Bestimmungen dieses Erlasses, insbesondere dem Verursacher
 
 ###### § 39 3. Aufhebung von Erlassen
 
-Mit dem Inkrafttreten dieses Erlasses wird die Kantonale Vollzugsverordnung zum Bundesgesetz über den Umweltschutz vom 18. September 1985[^8] aufgehoben.
+Mit dem Inkrafttreten dieses Erlasses wird die Kantonale Vollzugsverordnung zum Bundesgesetz über den Umweltschutz vom 18. September 1985[^9] aufgehoben.
 
-###### § 39a[^9] 4. Übergangsbestimmung
+###### § 39a[^10] 4. Übergangsbestimmung
 
 <sup>1</sup> Der Kanton leistet in Abweichung von § 23 Abs. 3 Abgeltungen an die Untersuchung, Überwachung und Sanierung von belasteten Standorten bei Schiessanlagen, sofern der Bund seinerseits Abgeltungen gewährt.
 
@@ -312,23 +312,24 @@ Mit dem Inkrafttreten dieses Erlasses wird die Kantonale Vollzugsverordnung zum 
 
 <sup>3</sup> Die Abgeltungen werden längstens für bis am 31. Dezember 2025 abgeschlossene Massnahmen gewährt. Sie werden rückwirkend für alle Schiessanlagen geleistet, die nach dem 1. Januar 2001 saniert worden sind.
 
-###### § 40[^10] 5. Referendum, Publikation, Inkrafttreten
+###### § 40[^11] 5. Referendum, Publikation, Inkrafttreten
 
 <sup>1</sup> Dieses Gesetz unterliegt dem Referendum gemäss §§ 34 oder 35 der Kantonsverfassung.
 
 <sup>2</sup> Es wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 
-<sup>3</sup> Der Regierungsrat bestimmt nach der Genehmigung durch den Bund[^11] den Zeitpunkt des Inkrafttretens.[^12]
+<sup>3</sup> Der Regierungsrat bestimmt nach der Genehmigung durch den Bund[^12] den Zeitpunkt des Inkrafttretens.[^13]
 
-[^1]: Dieses Gesetz wurde als dem fakultativen Referendum unterstehende Verordnung erlassen: GS 19-603 mit Änderungen vom 19. September 2007 (PBG, GS 21-146b), vom 24. Oktober 2007 (VRP, GS 21-148h), vom 15. September 2010 (GS 22-114) und vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97).
+[^1]: Dieses Gesetz wurde als dem fakultativen Referendum unterstehende Verordnung erlassen: GS 19-603 mit Änderungen vom 19. September 2007 (PBG, GS 21-146b), vom 24. Oktober 2007 (VRP, GS 21-148h), vom 15. September 2010 (GS 22-114), vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97) und vom 25. Oktober 2017 (GOG, GS 25-10m).
 [^2]: SR 814.01.
-[^3]: SR 814.49.
-[^4]: Abs. 1 in der Fassung vom 19. September 2007.
-[^5]: SRSZ 210.100.
-[^6]: Abs. 3 Satz 2 aufgehoben am 24. Oktober 2007.
-[^7]: Abs. 1 Einleitungssatz in der Fassung vom 17. Dezember 2013.
-[^8]: GS 17-707.
-[^9]: Neu eingefügt am 15. September 2010.
-[^10]: Überschrift, Abs. 1 und 2 in der Fassung vom 17. Dezember 2013.
-[^11]: Vom Eidg. Departement für Umwelt, Verkehr, Energie und Kommunikation am 21. September 2000 genehmigt
-[^12]: 1. Januar 2001 (Abl 2000 1900). Änderungen vom 19. September 2007 am 1. Juli 2008 (Abl 2008 1314), vom 24. Oktober 2007 am 1. Januar 2009 (Abl 2008 2697), vom 15. September 2010 am 1. Januar 2011 (Abl 2010 2705) und vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) in Kraft getreten.
+[^3]: Abs. 1 in der Fassung vom 25. Oktober 2017.
+[^4]: SR 814.49.
+[^5]: Abs. 1 in der Fassung vom 19. September 2007.
+[^6]: SRSZ 210.100.
+[^7]: Abs. 3 Satz 2 aufgehoben am 24. Oktober 2007.
+[^8]: Abs. 1 Einleitungssatz in der Fassung vom 17. Dezember 2013.
+[^9]: GS 17-707.
+[^10]: Neu eingefügt am 15. September 2010.
+[^11]: Überschrift, Abs. 1 und 2 in der Fassung vom 17. Dezember 2013.
+[^12]: Vom Eidg. Departement für Umwelt, Verkehr, Energie und Kommunikation am 21. September 2000 genehmigt.
+[^13]: 1. Januar 2001 (Abl 2000 1900). Änderungen vom 19. September 2007 am 1. Juli 2008 (Abl 2008 1314), vom 24. Oktober 2007 am 1. Januar 2009 (Abl 2008 2697), vom 15. September 2010 am 1. Januar 2011 (Abl 2010 2705), vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) und vom 25. Oktober 2017 am 1. Juli 2018 (Abl 2018 498) in Kraft getreten.
