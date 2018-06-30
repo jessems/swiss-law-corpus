@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "720.1"
 title: "Gesetz über den Beitritt zur revidierten Interkantonalen Vereinbarung über das öffentliche Beschaffungswesen vom 15. März 2001"
 lang: "de"
-version: "2013-12-01"
-source: "https://www.lexfind.ch/tolv/123898/de"
+version: "2018-07-01"
+source: "https://www.lexfind.ch/tolv/123902/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22278"
 format: "pdf"
 ---
@@ -43,7 +43,7 @@ Government Procurement Agreement (GPA) und dem Abkommen
 zwischen der Europäischen Gemeinschaft und der Schweizerischen
 Eidgenossenschaft über bestimmte Aspekte des öffentlichen Beschaffungswesens ins kantonale Recht umsetzen.
 
-1. 1. 14 - 83
+1. 10. 18 - 102
 
 1
 
@@ -130,7 +130,7 @@ Staatsverträgen nicht erfassten Bereich unterschieden.
 internationalen Verträgen ins kantonale Recht umgesetzt.
 3 Im von Staatsverträgen nicht erfassten Bereich werden innerstaatliche Bestimmungen der Kantone harmonisiert.
 
-1. 1. 14 - 83
+1. 10. 18 - 102
 
 3
 
@@ -213,7 +213,7 @@ Art. 10 Ausnahmen
 a. Aufträge an Behinderteninstitutionen, Wohltätigkeitseinrichtungen
 und Strafanstalten,
 
-1. 1. 14 - 83
+1. 10. 18 - 102
 
 5
 
@@ -290,7 +290,7 @@ gemäss den internationalen Verträgen können sie im freihändigen Verfahren ve
 2 Aufträge im von Staatsverträgen nicht erfassten Bereich können
 gemäss den Schwellenwerten im Anhang 2 überdies im Einladungsoder im freihändigen Verfahren vergeben werden.
 
-1. 1. 14 - 83
+1. 10. 18 - 102
 
 7
 
@@ -366,7 +366,7 @@ Art. 17 Aufschiebende Wirkung
 
 Die Beschwerde hat keine aufschiebende Wirkung.
 
-1. 1. 14 - 83
+1. 10. 18 - 102
 
 9
 
@@ -432,7 +432,7 @@ wurden.
 Aufträgen, die vor dem Ende des Kalenderjahres, auf das der Austritt
 wirksam wird, ausgeschrieben werden.
 
-1. 1. 14 - 83
+1. 10. 18 - 102
 
 11
 
@@ -511,13 +511,6 @@ Dienstleistungen
 700 000
 (480 000)
 
-Öffentliche sowie aufgrund eines
-besonderen oder ausschliesslichen
-Rechts tätige private Unternehmen
-im Bereich des Schienenverkehrs
-und im Bereich der Gas- und
-Wärmeversorgung
-
 8 000 000
 (5 000 000)
 
@@ -529,11 +522,9 @@ Wärmeversorgung
 
 Öffentliche sowie aufgrund eines
 besonderen oder ausschliesslichen
-Rechts tätige private Unternehmen
+8 000 000
+Rechts tätige private Unternehmen (5 000 000)
 im Bereich der Telekommunikation
-
-8 000 000
-(5 000 000)
 
 960 000
 (600 000)
@@ -545,6 +536,12 @@ Gemeinden/Bezirke
 Private Unternehmen mit ausschliesslichen oder besonderen
 Rechten in den Sektoren Wasser,
 Energie und Verkehr (inkl. Drahtseilbahnen und Skiliftanlagen)
+Öffentliche sowie aufgrund eines
+besonderen oder ausschliesslichen
+Rechts tätige private Unternehmen
+im Bereich des Schienenverkehrs
+und im Bereich der Gas- und
+Wärmeversorgung
 
 12
 
@@ -627,7 +624,7 @@ anwendbare Haftpflichtrecht.
 3 Der Regierungsrat ordnet die Überwachung im Sinne von Abschnitt 6 der Interkantonalen Vereinbarung. Zur Kontrolle, ob die
 Arbeitsschutzbestimmungen, die Arbeitsbedingungen und die Gleichbehandlung von Frau und Mann eingehalten werden, kann er den Beizug Dritter vorsehen.11
 
-1. 1. 14 - 83
+1. 10. 18 - 102
 
 13
 
@@ -662,15 +659,16 @@ des Auftraggebers begangen oder gegen die anerkannten Berufsregeln verstossen ha
 l. von der Vergabestelle angeordnete Kontrollen nicht zulässt.
 2 Die Vergabestelle kann den Zuschlag gegenüber der Anbieterin
 oder dem Anbieter unter den Voraussetzungen von Abs. 1 widerrufen.
-3 Unter den gleichen Voraussetzungen kann die Vergabestelle die
-Anbieterin oder den Anbieter aus einer ständigen Liste nach Art. 13
-lit. e der Interkantonalen Vereinbarung ausschliessen. Der Rechtsschutz richtet sich nach den Bestimmungen des 5. Abschnitts der Interkantonalen Vereinbarung.
 
 14
 
 Vereinbarung über das öffentliche Beschaffungswesen
 
 720.1
+
+3 Unter den gleichen Voraussetzungen kann die Vergabestelle die
+Anbieterin oder den Anbieter aus einer ständigen Liste nach Art. 13
+lit. e der Interkantonalen Vereinbarung ausschliessen. Der Rechtsschutz richtet sich nach den Bestimmungen des 5. Abschnitts der Interkantonalen Vereinbarung.
 
 § 4 b.10 1 Unter den Voraussetzungen von § 4 a Abs. 1 lit. f, g, h, i,
 j, k oder l kann die Auftraggeberin oder der Auftraggeber eine Anbieterin oder einen Anbieter verwarnen oder in schweren Fällen für bis
@@ -686,9 +684,22 @@ die zuständige Stelle.
 4 Der Kanton führt eine Liste über die in Kraft stehenden Ausschlüsse. Er kann Vergabestellen nach diesem Gesetz darüber Auskunft erteilen,
 a. ob eine Anbieterin oder ein Anbieter auf der Liste verzeichnet ist,
 b. auf welcher Grundlage und für welche Dauer ein Ausschluss verfügt wurde.
+§ 4 c.13 Die Vergabestelle wendet bei den Vergaben ausserhalb
+des Staatsvertragsbereichs das Zuschlagskriterium Ausbildung von
+Lernenden in der beruflichen Grundbildung an und gewichtet es mit
+mindestens 5% und höchstens 10%.
 § 5. Der Regierungsrat ist ermächtigt, spätere Anpassungen der
 Interkantonalen Vereinbarung, soweit sie nicht grundlegender Art
 sind, zu ratifizieren.
+
+1. 10. 18 - 102
+
+15
+
+720.1
+
+Vereinbarung über das öffentliche Beschaffungswesen
+
 § 6.12
 
 1
@@ -700,20 +711,8 @@ In Kraft seit 1. Januar 2004 (OS 58, 364).
 5 LS 175.2.
 6 LS 720.11.
 7 SR 822.41.
-2
-
-1. 1. 14 - 83
-
-15
-
-720.1
-
-8
-
-Vereinbarung über das öffentliche Beschaffungswesen
-
-Fassung gemäss Beschluss des InöB vom 15. März 2001 (SR 172.056.5).
-Fassung gemäss Beschluss des InöB vom 31. Mai 2010 (OS 65, 441). In Kraft
+8 Fassung gemäss Beschluss des InöB vom 15. März 2001 (SR 172.056.5).
+9 Fassung gemäss Beschluss des InöB vom 31. Mai 2010 (OS 65, 441). In Kraft
 seit 1. Juli 2010.
 10 Eingefügt durch G vom 25. März 2013 (OS 68, 367; ABl 2012, 506). In Kraft
 seit 1. Dezember 2013.
@@ -721,6 +720,8 @@ seit 1. Dezember 2013.
 seit 1. Dezember 2013.
 12 Aufgehoben durch G vom 25. März 2013 (OS 68, 367; ABl 2012, 506). In Kraft
 seit 1. Dezember 2013.
-9
+13 Eingefügt durch G vom 27. März 2017 (OS 73, 314; ABl 2016-04-08). In Kraft
+seit 1. Juli 2018.
+2
 
 16
