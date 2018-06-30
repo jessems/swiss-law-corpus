@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "946"
 title: "Kantonale Waldverordnung"
 lang: "de"
-version: "2014-03-01"
-source: "https://www.lexfind.ch/tolv/57316/de"
+version: "2018-07-01"
+source: "https://www.lexfind.ch/tolv/57318/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10843"
 format: "pdf"
 ---
@@ -12,12 +12,12 @@ format: "pdf"
 Nr. 946
 Kantonale Waldverordnung
 (KWaV)
-vom 24. August 1999 (Stand 1. März 2014)
+vom 24. August 1999 (Stand 1. Juli 2018)
 
 Der Regierungsrat des Kantons Luzern,
-gestützt auf die §§ 2a, 8 Absatz 3, 9 Absatz 1, 10, 12 Absatz 3, 17 Absatz 3, 23 Absatz 3,
-26 Absatz 3, 28 Absatz 1, 33 Absatz 2, 35 Absatz 2 und 38 Absatz 2 des Kantonalen
-Waldgesetzes vom 1. Februar 19991,
+gestützt auf die §§ 2a, 8 Absatz 3, 9 Absatz 1, 10, 12 Absatz 3, 17 Absatz 3, 18a Absatz
+4, 23 Absatz 3, 26 Absatz 3, 28 Absatz 1, 33 Absatz 2, 35 Absatz 2 und 38 Absatz 2 des
+Kantonalen Waldgesetzes vom 1. Februar 19991,
 auf Antrag des Volkswirtschaftsdepartementes, *
 beschliesst:
 
@@ -297,22 +297,43 @@ Für die Projektierung und Ausführung der Massnahmen zur Sicherung von Gefahren
 Wasserbaugesetzes5. Die in diesem Gesetz der zuständigen Dienststelle übertragenen
 Aufgaben nimmt die Dienststelle Verkehr und Infrastruktur wahr. *
 
-4 Pflege und Nutzung des Waldes
-§ 13
-1
-2
 4
 5
 
-Waldreservate und Naturobjekte im Wald
-Waldreservate können als Totalreservate oder als Teilreservate ausgeschieden werden.
-In Totalreservaten sind forstliche Eingriffe untersagt.
 SR 921.0
 SRL Nr. 760
 
 6
 
 Nr. 946
+
+4 Pflege und Nutzung des Waldes
+§ 12a *
+
+Bearbeiten von Sach- und Personendaten
+Für die Planung der Waldbewirtschaftung und für die Pflege und Nutzung des Waldes
+kann die Dienststelle Landwirtschaft und Wald folgende Sach- und Personendaten von
+Waldeigentümerinnen und -eigentümern bearbeiten und den Organisationen, denen gemäss § 40 KWaG Aufgaben übertragen worden sind, bekannt geben oder zugänglich
+machen:
+a.
+Parzellendaten und Adressen,
+b.
+Daten zum Waldbestand, zur Holznutzung, zur Waldpflege und zu Förderprojekten,
+c.
+Daten zu Infrastrukturanlagen in den Bereichen Walderschliessung, Erholung, Naturschutz und Wildschadenverhütung.
+2
+Die Dienststelle Landwirtschaft und Wald kann Daten zur Holznutzung sowie die Parzellendaten und Adressen der Waldeigentümerinnen und -eigentümer, die nicht Mitglied
+einer Organisation sind, der gemäss § 40 KWaG Aufgaben übertragen worden sind, der
+Inkassostelle der privaten Institution der Wald- und Holzwirtschaft bekannt geben.
+1
+
+§ 13
+1
+2
+
+Waldreservate und Naturobjekte im Wald
+Waldreservate können als Totalreservate oder als Teilreservate ausgeschieden werden.
+In Totalreservaten sind forstliche Eingriffe untersagt.
 
 3
 
@@ -341,6 +362,10 @@ Stock zu setzen.
 
 Holznutzung
 Nutzungsbewilligungen können mit Auflagen und Bedingungen verbunden werden.
+
+Nr. 946
+
+7
 
 § 16 *
 
@@ -375,14 +400,6 @@ Bedarf die Veräusserung oder die Teilung von Privatwald zugleich einer Bewillig
 nach dem Bundesgesetz über das bäuerliche Bodenrecht 6, fällt die Dienststelle Landwirtschaft und Wald einen Gesamtentscheid.
 1
 
-6
-
-SR 211.412.11
-
-Nr. 946
-
-7
-
 § 19
 
 Feuern im Wald oder am Waldrand
@@ -407,6 +424,18 @@ Treten trotz Regulierung der Wildbestände Wildschäden auf, erarbeitet die Dien
 Landwirtschaft und Wald ein Konzept gemäss Artikel 31 der Verordnung über den
 Wald8.
 
+6
+7
+8
+
+SR 211.412.11
+SRL Nr. 725
+SR 921.01
+
+8
+
+Nr. 946
+
 5 Förderungsmassnahmen
 § 21 *
 
@@ -426,22 +455,37 @@ Beratung zur Schutz-, Erholungs- und Bildungsfunktion des Waldes.
 Weitere Dienstleistungen können gegen Entgelt angeboten werden.
 1
 
+§ 21b *
+
+Beteiligung an Selbsthilfemassnahmen
+Namentlich bei folgenden Förderungsmassnahmen werden die finanziellen Leistungen
+des Kantons im Sinn von § 31 Absatz 3f KWaG von der Beteiligung der Leistungsempfängerinnen und -empfänger an Selbsthilfemassnahmen der Wald- und Holzwirtschaft
+abhängig gemacht:
+a.
+Seilkraneinsätze,
+b.
+Beförsterung gemäss Leistungsvereinbarung,
+c.
+Jungwaldpflege.
+1
+
+§ 21c *
+
+Verfahren für Abfindung
+Gesuche um Abfindung der Kosten nach Artikel 37b des Waldgesetzes sind nach Feststellung des Schadens, spätestens aber ein Jahr nach Durchführung der Massnahmen, bei
+der Dienststelle Landwirtschaft und Wald einzureichen und zu begründen.
+1
+
+2
+
+Diese entscheidet endgültig über die Abfindung in einem kostenlosen Verfahren.
+
 § 22
 
 Fonds für Walderhaltung
 Die Mittel des Fonds sind für Massnahmen im Bereich der Walderhaltung zu verwenden. Insbesondere können damit Pflegemassnahmen und ökologische Aufwertungen von
 Wäldern unterstützt werden.
 1
-
-7
-8
-
-SRL Nr. 725
-SR 921.01
-
-8
-
-Nr. 946
 
 6 Investitionskredite des Bundes
 § 23 *
@@ -450,6 +494,10 @@ Einreichung der Gesuche
 Gesuche um forstliche Investitionskredite sind der Dienststelle Landwirtschaft und
 Wald einzureichen.
 1
+
+Nr. 946
+
+9
 
 2
 
@@ -471,15 +519,45 @@ Die Dienststelle Landwirtschaft und Wald übermittelt das Gesuch mit seiner Stel
 § 25 *
 
 Rechtsmittel
-Die Entscheide des Vorstandes der Landwirtschaftlichen Kreditkasse des Kantons Luzern können nach den Vorschriften des Gesetzes über die Verwaltungsrechtspflege 9 angefochten werden.
+Die Entscheide des Vorstandes der Landwirtschaftlichen Kreditkasse des Kantons Luzern können nach den Vorschriften des Gesetzes über die Verwaltungsrechtspflege 9
+angefochten werden.
 1
 
-7 Waldgenossenschaften
+7 Forstorganisation *
 § 26 *
-1
 
+Waldgenossenschaften *
 Die Bildung von Waldgenossenschaften richtet sich nach den §§ 58–61 der Kantonalen
 Landwirtschaftsverordnung10.
+1
+
+§ 26a *
+
+Übertragung von Aufgaben
+Die Beratung der nicht organisierten Waldeigentümerinnen und -eigentümer kann Organisationen im Sinn von § 40 KWaG übertragen und die Ermächtigung zur einvernehmlichen Vertretung bei Holznutzungs- und Förderprojektbewilligungsverfahren kann
+diesen erteilt werden, wenn
+a.
+sie einen hohen Organisationsgrad aufweisen,
+b.
+die personellen Ressourcen der zuständigen Forstfachpersonen vorhanden sind,
+c.
+sie die Leistungsvereinbarung bisher erfüllt haben und
+d.
+sie die übergeordneten, insbesondere die wettbewerbsrechtlichen Bestimmungen
+einhalten.
+2
+In Wäldern mit hohem öffentlichem Interesse, wie Schutzwald oder Wald mit Naturvorrang, erfolgt die Beratung unter der Leitung der Revierförsterin oder des Revierförsters.
+1
+
+9
+10
+
+SRL Nr. 40
+SRL Nr. 903
+
+10
+
+Nr. 946
 
 8 Schlussbestimmungen
 § 27
@@ -489,29 +567,15 @@ Folgende Erlasse werden aufgehoben:
 a.
 Beschluss über die Höhe der Beitragsleistungen an die Besoldungskosten des
 Kantons für das Forstpersonal vom 28. Juli 196911,
-1
-
-9
-10
-11
-
-SRL Nr. 40
-SRL Nr. 903
-V XVII 752 (SRL Nr. 107)
-
-Nr. 946
 b.
-
-9
-
 Vollziehungsverordnung zum Forstgesetz (Forstverordnung) vom 22. September
 196912,
+c.
 Tarif über die Entschädigung von Arbeiten der kantonalen Forstverwaltung vom
 26. Juni 198113,
-Vollzugsverordnung zum Bundesgesetz über den Wald betreffend forstliche Investitionskredite vom 25. November 199414.
-
-c.
 d.
+Vollzugsverordnung zum Bundesgesetz über den Wald betreffend forstliche Investitionskredite vom 25. November 199414.
+1
 
 § 28
 
@@ -537,6 +601,7 @@ vom 12. Juni 195819.
 § 29
 1
 
+11
 12
 13
 14
@@ -551,6 +616,7 @@ Inkrafttreten
 
 Die Verordnung tritt am 1. September 1999 in Kraft. 20 Sie ist zu veröffentlichen.
 
+V XVII 752 (SRL Nr. 107)
 V XVII 759 (SRL Nr. 946)
 K 1981 732 (SRL Nr. 947)
 G 1994 421 (SRL Nr. 948)
@@ -561,13 +627,14 @@ SRL Nr. 903
 SRL Nr. 244
 Vom Bund genehmigt am 17. Dezember 1999.
 
-10
-
 Nr. 946
+
+11
 
 Änderungstabelle - nach Paragraf
 Element
 Erlass
+Ingress
 Ingress
 § 1a
 § 1a Abs. 2
@@ -583,19 +650,26 @@ Ingress
 §9
 § 12 Abs. 3
 § 12 Abs. 4
+§ 12a
 § 15
 § 16
 § 18
 § 20
 § 21
 § 21a
+§ 21b
+§ 21c
 § 23
 § 25
+Titel 7
 § 26
+§ 26
+§ 26a
 
 Beschlussdatum
 24.08.1999
 11.02.2014
+12.06.2018
 23.03.2004
 23.01.2009
 11.02.2014
@@ -610,19 +684,26 @@ Beschlussdatum
 23.03.2004
 23.01.2009
 23.01.2009
+12.06.2018
 11.02.2014
 11.02.2014
 23.03.2004
 13.02.2004
 30.11.2007
 11.02.2014
+12.06.2018
+12.06.2018
 30.11.2007
 23.03.2004
+12.06.2018
 23.03.2004
+12.06.2018
+12.06.2018
 
 Inkrafttreten
 01.09.1999
 01.03.2014
+01.07.2018
 01.04.2004
 01.04.2009
 01.03.2014
@@ -637,23 +718,29 @@ Inkrafttreten
 01.04.2004
 01.04.2009
 01.04.2009
+01.07.2018
 01.03.2014
 01.03.2014
 01.04.2004
 01.04.2004
 01.01.2008
 01.03.2014
+01.07.2018
+01.07.2018
 01.01.2008
 01.04.2004
+01.07.2018
 01.04.2004
+01.07.2018
+01.07.2018
 
 Änderung
 Erstfassung
 geändert
-eingefügt
 geändert
 eingefügt
 geändert
+eingefügt
 geändert
 geändert
 geändert
@@ -663,6 +750,8 @@ geändert
 geändert
 geändert
 geändert
+geändert
+eingefügt
 eingefügt
 geändert
 geändert
@@ -670,13 +759,19 @@ geändert
 geändert
 aufgehoben
 eingefügt
+eingefügt
+eingefügt
 geändert
 geändert
 geändert
+geändert
+Titel geändert
+eingefügt
 
 Fundstelle G
 K 1999 2099 | G 1999 271
 G 2014 33
+G 2018-038
 G 2004 262
 G 2009 5
 G 2014 33
@@ -691,19 +786,25 @@ G 2004 262
 G 2004 262
 G 2009 5
 G 2009 5
+G 2018-038
 G 2014 33
 G 2014 33
 G 2004 262
 G 2004 76
 G 2007 440
 G 2014 33
+G 2018-038
+G 2018-038
 G 2007 440
 G 2004 262
+G 2018-038
 G 2004 262
+G 2018-038
+G 2018-038
+
+12
 
 Nr. 946
-
-11
 
 Änderungstabelle - nach Beschlussdatum
 Beschlussdatum
@@ -732,6 +833,13 @@ Beschlussdatum
 11.02.2014
 11.02.2014
 11.02.2014
+12.06.2018
+12.06.2018
+12.06.2018
+12.06.2018
+12.06.2018
+12.06.2018
+12.06.2018
 
 Inkrafttreten
 01.09.1999
@@ -759,6 +867,13 @@ Inkrafttreten
 01.03.2014
 01.03.2014
 01.03.2014
+01.07.2018
+01.07.2018
+01.07.2018
+01.07.2018
+01.07.2018
+01.07.2018
+01.07.2018
 
 Element
 Erlass
@@ -786,6 +901,13 @@ Ingress
 § 15
 § 16
 § 21a
+Ingress
+§ 12a
+§ 21b
+§ 21c
+Titel 7
+§ 26
+§ 26a
 
 Änderung
 Erstfassung
@@ -812,6 +934,13 @@ eingefügt
 geändert
 geändert
 geändert
+eingefügt
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+Titel geändert
 eingefügt
 
 Fundstelle G
@@ -840,3 +969,10 @@ G 2014 33
 G 2014 33
 G 2014 33
 G 2014 33
+G 2018-038
+G 2018-038
+G 2018-038
+G 2018-038
+G 2018-038
+G 2018-038
+G 2018-038
