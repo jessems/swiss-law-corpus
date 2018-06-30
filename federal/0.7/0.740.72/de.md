@@ -4,8 +4,8 @@ sr: "0.740.72"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/257"
 title: "Abkommen vom 21. Juni 1999 zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft über den Güter- und Personenverkehr auf Schiene und Strasse (mit Anhängen und Schlussakte)"
 lang: "de"
-version: "2016-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/257/20160701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-257-20160701-de-pdf-a.pdf"
+version: "2018-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/257/20180701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-257-20180701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Von der Bundesversammlung genehmigt am 8. Oktober 19991
 Schweizerische Ratifikationsurkunde hinterlegt am 16. Oktober 2000
 In Kraft getreten am 1. Juni 2002
 
-(Stand am 1. Juli 2016)
+(Stand am 1. Juli 2018)
 
 Die Schweizerische Eidgenossenschaft,
 nachstehend «Schweiz» genannt,
@@ -336,8 +336,8 @@ Nr. 881/924, deren Muster sich in Anhang 3 befindet, und einer ähnlichen schwei
 
 6
 
-In der aktuellen Fassung (zuletzt geändert durch Verordnung [EG] Nr. 484/2002) (Siehe
-Art. 3 des Beschlusses Nr. 2/2004 des Gemischten Landverkehrsausschusses
+In der aktuellen Fassung (zuletzt geändert durch Verordnung [EG] Nr. 484/2002)
+(Siehe Art. 3 des Beschlusses Nr. 2/2004 des Gemischten Landverkehrsausschusses
 Gemeinschaft/Schweiz vom 22. Juni 2004 – AS 2004 3679).
 
 Güter- und Personenverkehr auf Schiene und Strasse. Abk. mit der EG
@@ -430,8 +430,8 @@ Art. 16
 
 Aufhebung bestimmter Ausnahmen von der Gewichtsbegrenzung
 
-Die Bestimmungen des Anhangs 6 Ziffer II Nummern 3 und 4 des Abkommens von
-1992 werden mit Inkrafttreten des vorliegenden Abkommens aufgehoben.
+Die Bestimmungen des Anhangs 6 Ziffer II Nummern 3 und 4 des Abkommens
+von 1992 werden mit Inkrafttreten des vorliegenden Abkommens aufgehoben.
 
 8
 
@@ -475,7 +475,8 @@ Fahrzeuge erfüllt.
 (3) Zur Durchführung des grenzüberschreitenden Personenverkehrs mit Kraftomnibussen muss jeder Verkehrsunternehmer, der die Kriterien des Absatzes 1 erfüllt,
 eine Gemeinschaftslizenz für Verkehrsunternehmer der Gemeinschaft oder eine ähnliche schweizerische Lizenz für schweizerische Verkehrsunternehmer besitzen.
 Die Muster sowie die Verfahren zur Erteilung, Benutzung und Erneuerung der
-Lizenzen unterliegen den Bestimmungen der Verordnung (EWG) Nr. 684/92, geändert durch die Verordnung (EG) Nr. 11/98, für die Verkehrsunternehmer der Gemeinschaft sowie den gleichwertigen schweizerischen Bestimmungen.
+Lizenzen unterliegen den Bestimmungen der Verordnung (EWG) Nr. 684/92, geändert durch die Verordnung (EG) Nr. 11/98, für die Verkehrsunternehmer der
+Gemeinschaft sowie den gleichwertigen schweizerischen Bestimmungen.
 Art. 18
 
 Zugang zum Markt
@@ -700,7 +701,8 @@ Beschwerderecht
 sicherzustellen, dass gegen Entscheidungen über die Zuweisung von Fahrwegkapazität oder die Erhebung der Wegeentgelte bei einer unabhängigen Stelle Beschwerde
 eingelegt werden kann. Diese Stelle entscheidet binnen zwei Monaten nach Vorlage
 aller sachdienlichen Angaben.
-(2) Die Vertragsparteien treffen die erforderlichen Massnahmen, um sicherzustellen, dass die Entscheidungen nach Absatz 1 und nach Artikel 25 Absatz 3 der richterlichen Überprüfung unterliegen.
+(2) Die Vertragsparteien treffen die erforderlichen Massnahmen, um sicherzustellen, dass die Entscheidungen nach Absatz 1 und nach Artikel 25 Absatz 3 der
+richterlichen Überprüfung unterliegen.
 
 Titel IV
 Koordinierte Verkehrspolitik
@@ -715,19 +717,19 @@ des Umweltschutzes in Einklang zu bringen und so eine auf Dauer tragbare Mobilit
 (2) Die Vertragsparteien bemühen sich darum, eine weitgehende Vergleichbarkeit
 der Bedingungen im Verkehrsbereich, einschliesslich betreffend die Steuervorschriften, in ihrem jeweiligen Gebiet zu schaffen, insbesondere um Umwegverkehr im
 Alpenraum zu vermeiden oder dort eine bessere Verkehrsverteilung zu erzielen.
-
-14
-
-Güter- und Personenverkehr auf Schiene und Strasse. Abk. mit der EG
-
 Art. 31
-
-0.740.72
 
 Massnahmen
 
 (1) Zur Verwirklichung dieses Ziels ergreifen die Vertragsparteien Massnahmen,
 die darauf abzielen, einen lauteren Wettbewerb zwischen den Verkehrsträgern und
+
+14
+
+Güter- und Personenverkehr auf Schiene und Strasse. Abk. mit der EG
+
+0.740.72
+
 innerhalb der Verkehrsträger zu gewährleisten und den Einsatz umweltverträglicherer Verkehrsmittel im Güter- und Personenverkehr zu erleichtern.
 (2) Ergänzend zu den Bestimmungen der Titel II und III umfassen die Massnahmen:
 –
@@ -752,8 +754,7 @@ Vorbehaltlich der Bestimmungen des Artikels 47 stehen die Massnahmen des Artikel
 –
 
 dem Grundsatz einer weder direkten noch indirekten Diskriminierung auf
-Grund der Staatsangehörigkeit des Verkehrsunternehmers, des Zulassungsortes des Fahrzeugs oder des Herkunfts- bzw. Bestimmungsortes der
-Beförderung;
+Grund der Staatsangehörigkeit des Verkehrsunternehmers, des Zulassungsortes des Fahrzeugs oder des Herkunfts- bzw. Bestimmungsortes der Beförderung;
 
 –
 
@@ -795,14 +796,14 @@ Art. 33
 Ziele
 
 (1) Die Vertragsparteien kommen überein, ein von der Kapazität her ausreichendes
-und hinsichtlich der Wirtschaftlichkeit und der Dienstequalität gegenüber dem Stras15
+und hinsichtlich der Wirtschaftlichkeit und der Dienstequalität gegenüber dem Strassenverkehr wettbewerbsfähiges Angebot für den Eisenbahnverkehr und den kombinierten Verkehr im Alpenraum bereitzustellen, das den Grundsätzen des Artikels 32
+entspricht und das freie Spiel der Marktkräfte, insbesondere im Rahmen der Öffnung
+15
 
 0.740.72
 
 Allgemeine Bestimmungen und kombinierter Verkehr
 
-senverkehr wettbewerbsfähiges Angebot für den Eisenbahnverkehr und den kombinierten Verkehr im Alpenraum bereitzustellen, das den Grundsätzen des Artikels 32
-entspricht und das freie Spiel der Marktkräfte, insbesondere im Rahmen der Öffnung
 des Zugangs zum Eisenbahnfahrweg gemäss Titel III, sowie die Unabhängigkeit der
 Eisenbahnunternehmen gewährleistet.
 (2) Zu diesem Zweck
@@ -847,6 +848,7 @@ Verpflichtungen notwendig sind, planen und ergreifen können und den Zeitplan de
 Arbeiten entsprechend den verlangten Kapazitäten anpassen können. Sie verfolgen
 dabei das Ziel, die Rentabilität der Investitionen zu sichern. Zu diesem Zweck
 beschliessen sie im Gemischten Ausschuss alle geeigneten Massnahmen.
+
 16
 
 Güter- und Personenverkehr auf Schiene und Strasse. Abk. mit der EG
@@ -998,9 +1000,9 @@ b)
 Abweichend von Buchstabe a erhält die Gemeinschaft für den Zeitraum vom
 1. Januar 2001 bis zum 31. Dezember 2004 ein jährliches Kontingent von
 220 000 einfachen Leerfahrten oder einfachen Fahrten zur Beförderung von
-leichten Waren im schweizerischen Alpentransit, sofern das tatsächliche Gesamtgewicht des Fahrzeugs im beladenen Zustand 28 Tonnen nicht überschreitet, gegen Entrichtung einer Gebühr für die Benutzung der Infrastruktur in Höhe von 50 SFR im Jahr 2001, 60 SFR im Jahr 2002, 70 SFR im Jahr
-2003 und 80 SFR im Jahr 2004. Die Schweiz erhält ebenfalls ein Kontingent
-zu denselben Bedingungen. Diese Fahrten unterliegen den üblichen Kontrollverfahren.
+leichten Waren im schweizerischen Alpentransit, sofern das tatsächliche Gesamtgewicht des Fahrzeugs im beladenen Zustand 28 Tonnen nicht überschreitet, gegen Entrichtung einer Gebühr für die Benutzung der Infrastruktur in Höhe von 50 SFR im Jahr 2001, 60 SFR im Jahr 2002, 70 SFR im
+Jahr 2003 und 80 SFR im Jahr 2004. Die Schweiz erhält ebenfalls ein Kontingent zu denselben Bedingungen. Diese Fahrten unterliegen den üblichen
+Kontrollverfahren.
 
 (4) In der ab dem 1. Januar 2005 geltenden Gebührenregelung beträgt der gewichtete Durchschnitt der Gebühren höchstens 325 SFR für ein Fahrzeug, dessen tatsächliches Gesamtgewicht in beladenem Zustand nicht über 40 Tonnen liegt und das eine
 alpenquerende Strecke von 300 km zurücklegt. Die Gebühr für die Kategorie mit
@@ -1210,17 +1212,16 @@ Vertretern der Vertragsparteien zusammen und ist für die Verwaltung und ordnung
 Empfehlungen aus. Er trifft Beschlüsse in den in diesem Abkommen vorgesehenen
 Fällen. Die Vertragsparteien führen diese Beschlüsse gemäss ihren eigenen Regeln
 aus. Der Gemischte Ausschuss äussert sich in gegenseitigem Einvernehmen.
-
+(2) Der Gemischte Ausschuss gewährleistet die Durchführung und Anwendung
+dieses Abkommens, insbesondere des Artikels 27 Absatz 6 und der Artikel 33, 34,
+35, 36, 39, 40, 42, 45, 46, 47 und 54. Er sorgt für die Durchführung der in den
+Artikeln 52 und 55 enthaltenen Anpassungs- und Revisionsbestimmungen.
 24
 
 Güter- und Personenverkehr auf Schiene und Strasse. Abk. mit der EG
 
 0.740.72
 
-(2) Der Gemischte Ausschuss gewährleistet die Durchführung und Anwendung
-dieses Abkommens, insbesondere des Artikels 27 Absatz 6 und der Artikel 33, 34,
-35, 36, 39, 40, 42, 45, 46, 47 und 54. Er sorgt für die Durchführung der in den
-Artikeln 52 und 55 enthaltenen Anpassungs- und Revisionsbestimmungen.
 (3) Zum Zweck der ordnungsgemässen Durchführung dieses Abkommens führen
 die Vertragsparteien regelmässig einen Informationsaustausch und auf Antrag einer
 der Vertragsparteien Beratungen im Gemischten Ausschuss durch. Sie unterrichten
@@ -1239,16 +1240,23 @@ Entwicklung des Rechts
 
 (1) Dieses Abkommen gilt unbeschadet des Rechts jeder Vertragspartei, ihre internen Rechtsvorschriften auf den in den Geltungsbereich dieses Abkommens fallenden
 Gebieten unter Wahrung des Grundsatzes der Nichtdiskriminierung und der Bestimmungen dieses Abkommens einseitig zu ändern.
-(2) Sobald eine Vertragspartei neue Rechtsvorschriften in einem Bereich ausgearbeitet hat, für den dieses Abkommen gilt, holt sie auf informellem Weg die Stellungnahme von Sachverständigen der anderen Vertragspartei ein. Während des
+(2) Sobald eine Vertragspartei neue Rechtsvorschriften in einem Bereich ausgearbeitet hat, für den dieses Abkommen gilt, holt sie auf informellem Weg die
+Stellungnahme von Sachverständigen der anderen Vertragspartei ein. Während des
 Zeitraums, der der formellen Verabschiedung dieser neuer Rechtsvorschriften vorausgeht, halten sich die Vertragsparteien auf dem Laufenden und nehmen, falls
 nötig, Beratungen auf. Auf Verlangen einer der Vertragsparteien kann ein erster
-Gedankenaustausch im Gemischten Ausschuss, insbesondere über die Auswirkungen, die eine solche Änderung auf das Funktionieren dieses Abkommens hat, stattfinden.
+Gedankenaustausch im Gemischten Ausschuss, insbesondere über die Auswirkungen, die eine solche Änderung auf das Funktionieren dieses Abkommens hat,
+stattfinden.
 (3) Sobald eine Vertragspartei eine Änderung der Rechtsvorschriften verabschiedet
 hat, spätestens jedoch acht Tage nach deren Veröffentlichung im Amtsblatt der
 Europäischen Gemeinschaften bzw. in der Amtlichen Sammlung des Bundesrechts,
 teilt sie der anderen Vertragspartei den Wortlaut dieser neuen Rechtsvorschriften
 mit. Auf Verlangen einer der Vertragsparteien erfolgt spätestens zwei Monate danach im Gemischten Ausschuss ein Meinungsaustausch über die Auswirkungen
 dieser Änderungen auf das Funktionieren dieses Abkommens.
+(4) Der Gemischte Ausschuss
+–
+
+fasst entweder einen Beschluss zur Änderung der Anhänge 1, 3, 4 und 7 oder
+schlägt, falls erforderlich, die Änderung der Bestimmungen dieses Abkom-
 
 25
 
@@ -1256,13 +1264,8 @@ dieser Änderungen auf das Funktionieren dieses Abkommens.
 
 Allgemeine Bestimmungen und kombinierter Verkehr
 
-(4) Der Gemischte Ausschuss
-–
-
-fasst entweder einen Beschluss zur Änderung der Anhänge 1, 3, 4 und 7 oder
-schlägt, falls erforderlich, die Änderung der Bestimmungen dieses Abkommens vor, um darin – soweit nötig, auf der Grundlage der Gegenseitigkeit –
+mens vor, um darin – soweit nötig, auf der Grundlage der Gegenseitigkeit –
 die Änderungen der betreffenden Rechtsvorschriften aufzunehmen, oder
-
 –
 
 fasst einen Beschluss, demzufolge die Änderungen der betreffenden Rechtsvorschriften als vereinbar mit diesem Abkommen anzusehen sind, oder
@@ -1300,16 +1303,16 @@ Revision
 
 (1) Wünscht eine Vertragspartei die Änderung von Bestimmungen dieses Abkommens, unterrichtet sie den Gemischten Ausschuss hiervon. Vorbehaltlich der nachstehenden Absätze 2 und 3 tritt die Änderung dieses Abkommens nach Abschluss
 der jeweiligen internen Verfahren in Kraft.
+(2) Die Anhänge 1, 3, 4 und 7 können durch Beschluss des Gemischten Ausschusses gemäss Artikel 51 Absatz 1 geändert werden, um die Entwicklung der einschlägigen Rechtsvorschriften der Gemeinschaft zu berücksichtigen.
+(3) Die Anhänge 5, 6, 8 und 9 können durch Beschluss des Gemischten Ausschusses gemäss Artikel 51 Absatz 1 geändert werden.
 
 26
 
 Güter- und Personenverkehr auf Schiene und Strasse. Abk. mit der EG
 
-0.740.72
-
-(2) Die Anhänge 1, 3, 4, und 7 können durch Beschluss des Gemischten Ausschusses gemäss Artikel 51 Absatz 1 geändert werden, um die Entwicklung der einschlägigen Rechtsvorschriften der Gemeinschaft zu berücksichtigen.
-(3) Die Anhänge 5, 6, 8 und 9 können durch Beschluss des Gemischten Ausschusses gemäss Artikel 51 Absatz 1 geändert werden.
 Art. 56
+
+0.740.72
 
 Anhänge
 
@@ -1359,6 +1362,12 @@ Abkommen über die wissenschaftliche und technologische Zusammenarbeit13.
 Schweiz der anderen Vertragspartei vor Ablauf der anfänglichen Geltungsdauer
 nichts Gegenteiliges notifiziert. Im Falle einer solchen Notifikation findet Absatz 4
 Anwendung.
+(3) Die Gemeinschaft oder die Schweiz kann dieses Abkommen durch Notifikation
+gegenüber der anderen Vertragspartei kündigen. Im Falle einer solchen Notifikation
+findet Absatz 4 Anwendung.
+(4) Die in Absatz 1 aufgeführten sieben Abkommen treten sechs Monate nach
+Erhalt der Notifikation über die Nichtverlängerung gemäss Absatz 2 oder über die
+Kündigung gemäss Absatz 3 ausser Kraft.
 
 8
 9
@@ -1380,12 +1389,6 @@ SR 0.420.513.1
 
 Allgemeine Bestimmungen und kombinierter Verkehr
 
-(3) Die Gemeinschaft oder die Schweiz kann dieses Abkommen durch Notifikation
-gegenüber der anderen Vertragspartei kündigen. Im Falle einer solchen Notifikation
-findet Absatz 4 Anwendung.
-(4) Die in Absatz 1 aufgeführten sieben Abkommen treten sechs Monate nach
-Erhalt der Notifikation über die Nichtverlängerung gemäss Absatz 2 oder über die
-Kündigung gemäss Absatz 3 ausser Kraft.
 Geschehen zu Luxemburg am einundzwanzigsten Juni neunzehnhundertneunundneunzig in zwei Urschriften in dänischer, deutscher, englischer, finnischer, französischer, griechischer, italienischer, niederländischer, portugiesischer, schwedischer
 und spanischer Sprache, wobei jeder Wortlaut gleichermassen verbindlich ist.
 
@@ -1422,8 +1425,8 @@ Anwendungsmodalitäten für die Gebühren gemäss Artikel 8
 Anhang 3
 
 Artikel 9 Absatz 1:
-Muster einer Lizenz für den grenzüberschreitenden gewerblichen
-Güterkraftverkehr
+Muster einer Lizenz für den grenzüberschreitenden
+gewerblichen Güterkraftverkehr
 
 Anhang 4
 
@@ -1434,33 +1437,33 @@ Genehmigungspflichten befreiten Beförderungen
 Anhang 5
 
 Artikel 12 und 13:
-Liste der im Rahmen der geltenden bilateralen Abkommen
-bestehenden Rechte
+Liste der im Rahmen der geltenden bilateralen
+Abkommen bestehenden Rechte
 
 Anhang 6
 
 Artikel 15 Absatz 2:
-Ausnahmen von der Gewichtsbegrenzung und vom Nacht- und Sonntagsfahrverbot
+Ausnahmen von der Gewichtsbegrenzung
+und vom Nacht- und Sonntagsfahrverbot
 
 Anhang 7
 
 Artikel 17, 18 und 21:
-Grenzüberschreitende Personenbeförderung und Genehmigungsverfahren
+Grenzüberschreitende Personenbeförderung
+und Genehmigungsverfahren
 
 Anhang 8
 
 Artikel 19 und 20:
-Liste der im Rahmen der geltenden bilateralen Abkommen
-bestehenden Rechte
+Liste der im Rahmen der geltenden bilateralen
+Abkommen bestehenden Rechte
 
 Anhang 9
 
 Artikel 36:
-Qualitätsparameter für den Eisenbahn- und den kombinierten Verkehr
+Qualitätsparameter für den Eisenbahnund den kombinierten Verkehr
 
-Anhang 10
-
-Artikel 40 Absatz 1:
+Anhang 10 Artikel 40 Absatz 1:
 Anwendungsmodalitäten für die Gebühren gemäss Artikel 40
 
 29
@@ -1477,11 +1480,11 @@ Einschlägige Bestimmungen des Rechts der Europäischen Union
 
 Abschnitt 1: Zugang zum Beruf
 Richtlinie 2006/1/EG des Europäischen Parlaments und des Rates vom 18. Januar
-2006 über die Verwendung von ohne Fahrer gemieteten Fahrzeugen im Güterkraftverkehr (kodifizierte Fassung), ABl. L 33, 14.02.2006, S. 82.
+2006 über die Verwendung von ohne Fahrer gemieteten Fahrzeugen im Güterkraftverkehr (kodifizierte Fassung), ABl. L 33, vom 4.02.2006, S. 82.
 Verordnung (EG) Nr. 1071/2009 des Europäischen Parlaments und des Rates vom
 21. Oktober 2009 zur Festlegung gemeinsamer Regeln für die Zulassung zum Beruf
 des Kraftverkehrsunternehmers und zur Aufhebung der Richtlinie 96/26/EG des
-Rates, ABl. L 300 vom 14.11.2009, S. 51; zuletzt geändert durch Verordnung (EU)
+Rates, ABl. L 300, vom 14.11.2009, S. 51; zuletzt geändert durch Verordnung (EU)
 Nr. 517/2013 des Rates vom 13. Mai 2013, ABl. L 158 vom 10.6.2013, S. 1.
 Verordnung (EG) Nr. 1072/2009 des Europäischen Parlaments und des Rates vom
 21. Oktober 2009 über gemeinsame Regeln für den Zugang zum Markt des grenzüberschreitenden Güterkraftverkehrs, ABl. L 300 vom 14.11.2009, S. 72; zuletzt
@@ -1501,37 +1504,44 @@ der Fahrerbescheinigung nur nach vorheriger Konsultation und mit Zustimmung der 
 
 c)
 
-gelten die Bestimmungen von Kapitel III der Verordnung (EG)
-Nr. 1072/2009 (Kabotage) nicht;
+gelten die Bestimmungen des Kapitels III der Verordnung (EG)
+Nr. 1072/2009 (bezüglich Kabotage) nicht;
 
 Verordnung (EG) Nr. 1073/2009 des Europäischen Parlaments und des Rates vom
 21. Oktober 2009 über gemeinsame Regeln für den Zugang zum grenzüberschreitenden Personenkraftverkehrsmarkt und zur Änderung der Verordnung (EG)
-Nr. 561/2006, ABl. L 300 vom 14.11.2009, S. 88; zuletzt geändert durch die Ver14
+Nr. 561/2006, ABl. L 300 vom 14.11.2009, S. 88; zuletzt geändert durch Verord-
+
+14
 
 30
 
-Fassung gemäss Art. 1 des Beschlusses Nr. 2/2016 des Gemischten
-Landverkehrsausschusses Gemeinschaft/Schweiz vom 10. Juni 2016, in Kraft für die
-Schweiz seit 1. Juli 2016 (AS 2016 2373).
+Fassung gemäss Art. 1 des Beschlusses Nr. 1/2018 des Gemischten
+Landverkehrsausschusses Gemeinschaft/Schweiz vom 12. Juni 2018, in Kraft für die
+Schweiz seit 1. Juli 2018 (AS 2018 2725).
 
 Güter- und Personenverkehr auf Schiene und Strasse. Abk. mit der EG
 
 0.740.72
 
-ordnung (EU) Nr. 517/2013 des Rates vom 13. Mai 2013, ABl. L 158 vom
-10.6.2013, S. 1.
-Für die Zwecke dieses Abkommens gelten die Bestimmungen von Kapitel V der
-Verordnung (EG) Nr. 1073/2009 (Kabotage) nicht.
+nung (EU) Nr. 517/2013 des Rates vom 13. Mai 2013, ABl. L 158 vom 10.6.2013,
+S. 1.
+Für die Zwecke dieses Abkommens gelten die Bestimmungen des Kapitels V der
+Verordnung (EG) Nr. 1073/2009 (bezüglich Kabotage) nicht.
 Beschluss 2009/992/EU der Kommission vom 17. Dezember 2009 über Mindestanforderungen an die Daten, die in die einzelstaatlichen elektronischen Register der
 Kraftverkehrsunternehmen einzugeben sind, ABl. L 339 vom 22.12.2009, S. 36.
 Verordnung (EU) Nr. 1213/2010 der Kommission vom 16. Dezember 2010 zur
 Festlegung gemeinsamer Regeln für die Vernetzung der einzelstaatlichen elektronischen Register der Kraftverkehrsunternehmen, ABl. L 335 vom 18.12.2010, S. 21.
 Verordnung (EU) Nr. 361/2014 der Kommission vom 9. April 2014 mit Durchführungsvorschriften zur Verordnung (EG) Nr. 1073/2009 hinsichtlich der Beförderungsdokumente für den grenzüberschreitenden Personenverkehr mit Kraftomnibussen und zur Aufhebung der Verordnung (EG) Nr. 2121/98 der Kommission,
 ABl. L 107 vom 10.4.2014, S. 39.
+Verordnung (EU) 2016/403 der Kommission vom 18. März 2016 zur Ergänzung der
+Verordnung (EG) Nr. 1071/2009 des Europäischen Parlaments und des Rates in
+Bezug auf die Einstufung schwerwiegender Verstösse gegen die Unionsvorschriften,
+die zur Aberkennung der Zuverlässigkeit der Kraftverkehrsunternehmer führen
+können, sowie zur Änderung von Anhang III der Richtlinie 2006/22/EG des Europäischen Parlaments und des Rates, ABl. L 74 vom 19.3.2016, S. 8.
 
 Abschnitt 2: Sozialvorschriften
 Verordnung (EWG) Nr. 3821/85 des Rates vom 20. Dezember 1985 über das Kontrollgerät im Strassenverkehr, ABl. L 370 vom 31.12.1985, S. 8; zuletzt geändert
-durch Verordnung (EU) Nr. 1161/2014 der Kommission vom 30. Oktober 2014,
+durch Verordnung (EG) Nr. 1161/2014 der Kommission vom 30. Oktober 2014,
 ABl. L 311 vom 31.10.2014, S. 19.
 Richtlinie 2002/15/EG des Europäischen Parlaments und des Rates vom 11. März
 2002 zur Regelung der Arbeitszeit von Personen, die Fahrtätigkeiten im Bereich des
@@ -1543,24 +1553,28 @@ S. 4.
 Verordnung (EG) Nr. 561/2006 des Europäischen Parlaments und des Rates vom
 15. März 2006 zur Harmonisierung bestimmter Sozialvorschriften im Strassenverkehr und zur Änderung der Verordnungen (EWG) Nr. 3821/85 und (EG)
 Nr. 2135/98 des Rates sowie zur Aufhebung der Verordnung (EWG) Nr. 3820/85
-des Rates, ABl. L 102 vom 11.4.2006, S. 1; geändert durch die Verordnung (EG) Nr.
-1073/2009 des Europäischen Parlaments und des Rates vom 21. Oktober 2009,
-ABl L 300 vom 14.11.2009, S. 88.
-Richtlinie 2006/22/EG des Europäischen Parlaments und des Rates vom
-15. März 2006 über Mindestbedingungen für die Durchführung der Verordnungen
-(EWG) Nr. 3820/85 und (EWG) Nr. 3821/85 des Rates über Sozialvorschriften für
-Tätigkeiten im Kraftverkehr sowie zur Aufhebung der Richtlinie 88/599/EWG des
-Rates, ABl. L 102 vom 11.4.2006, S. 35; zuletzt geändert durch Richtlinie
-2009/5/EG der Kommission vom 30. Januar 2009, ABl. L 29 vom 31.1.2009, S. 45.
+des Rates, ABl. L 102 vom 11.4.2006, S. 1; geändert durch die Verordnung (EG)
+Nr. 1073/2009 des Europäischen Parlaments und des Rates vom 21. Oktober 2009,
+ABl. L 300 vom 14.11.2009, S. 88.
 31
 
 0.740.72
 
 Allgemeine Bestimmungen und kombinierter Verkehr
 
+Richtlinie 2006/22/EG des Europäischen Parlaments und des Rates vom
+15. März 2006 über Mindestbedingungen für die Durchführung der Verordnungen
+(EWG) Nr. 3820/85 und (EWG) Nr. 3821/85 des Rates über Sozialvorschriften für
+Tätigkeiten im Kraftverkehr sowie zur Aufhebung der Richtlinie 88/599/EWG des
+Rates, ABl. L 102 vom 11.4.2006, S. 35; zuletzt geändert durch die Verordnung
+(EU) 2016/403 der Kommission vom 18. März 2016, ABl. L 74 vom 19.3.2016,
+S. 8.
 Verordnung (EU) Nr. 581/2010 der Kommission vom 1. Juli 2010 zur Festlegung
 der Höchstzeiträume für das Herunterladen relevanter Daten von Fahrzeugeinheiten
 und Fahrerkarten, ABl. L 168 vom 2.7.2010, S. 16.
+Durchführungsbeschluss (EU) 2017/1013 der Kommission vom 30. März 2017 über
+das in Artikel 17 der Verordnung (EG) Nr. 561/2006 des Europäischen Parlaments
+und des Rates genannte Berichtsmuster, ABl. L 153 vom 16.6.2017, S. 28.
 
 Abschnitt 3: Technische Vorschriften
 Kraftfahrzeuge
@@ -1573,82 +1587,82 @@ Richtlinie 88/77/EWG des Rates vom 3. Dezember 1987 zur Angleichung der
 Rechtsvorschriften der Mitgliedstaaten über Massnahmen gegen die Emission gasförmiger Schadstoffe und luftverunreinigender Partikel aus Selbstzündungsmotoren
 zum Antrieb von Fahrzeugen und die Emission gasförmiger Schadstoffe aus mit
 Erdgas oder Flüssiggas betriebenen Fremdzündungsmotoren zum Antrieb von
-Fahrzeugen an den technischen Fortschritt, ABl. L 36 vom 9.2.1988, S. 33; zuletzt
-geändert durch Richtlinie 2001/27/EG der Kommission vom 10. April 2001, ABl. L
-107 vom 18.4.2001, S. 10.
+Fahrzeugen, ABl. L 36 vom 9.2.1988, S. 33; zuletzt geändert durch Richtlinie
+2001/27/EG der Kommission vom 10. April 2001, ABl. L 107 vom 18.4.2001,
+S. 10.
 Richtlinie 91/671/EWG des Rates vom 16. Dezember 1991 zur Angleichung der
 Rechtsvorschriften der Mitgliedstaaten über die Gurtanlegepflicht in Kraftfahrzeugen mit einem Gewicht von weniger als 3,5 Tonnen, ABl. L 373 vom 31.12.1991,
 S. 26; zuletzt geändert durch Durchführungsrichtlinie 2014/37/EG der Kommission
 vom 27. Februar 2014, ABl. L 59 vom 28.2.2014, S. 32.
 Richtlinie 92/6/EWG des Rates vom 10. Februar 1992 über Einbau und Benutzung
-von Geschwindigkeitsbegrenzern für bestimmte Kraftfahrzeugklassen in der Gemeinschaft, ABl. L 57 vom 23.2.1992, S. 27; geändert durch Richtlinie 2002/85/EG
+von Geschwindigkeitsbegrenzern für bestimmte Kraftfahrzeugklassen in der Gemeinschaft, ABl. L 57 vom 2.3.1992, S. 27, geändert durch Richtlinie 2002/85/EG
 des Europäischen Parlaments und des Rates vom 5. November 2002, ABl. L 327
 vom 4.12.2002, S. 8.
-Richtlinie 92/24/EWG des Rates vom 31. März 1992 über Geschwindigkeitsbegrenzungseinrichtungen und vergleichbare Geschwindigkeitsbegrenzungssysteme
-für bestimmte Kraftfahrzeugklassen, ABl. L 129 vom 14.5.1992, S. 154; geändert
-durch Richtlinie 2004/11/EG des Europäischen Parlaments und des Rates vom 11.
-Februar 2004, ABl. L 44 vom 14.2.2004, S. 19.
 Richtlinie 96/53/EG des Rates vom 25. Juli 1996 zur Festlegung der höchstzulässigen Abmessungen für bestimmte Strassenfahrzeuge im innerstaatlichen und grenzüberschreitenden Verkehr in der Gemeinschaft sowie zur Festlegung der höchstzulässigen Gewichte im grenzüberschreitenden Verkehr, ABl. L 235 vom 17.9.1996,
-S. 59; geändert durch Richtlinie 2002/7/EG des Europäischen Parlaments und des
-Rates vom 18. Februar 2002, ABl. L 67 vom 9.3.2002, S. 47.
-Verordnung (EG) Nr. 2411/98 des Rates vom 3. November 1998 über die Anerkennung des Unterscheidungszeichens des Zulassungsmitgliedstaats von Kraftfahrzeu-
-
 32
 
 Güter- und Personenverkehr auf Schiene und Strasse. Abk. mit der EG
 
 0.740.72
 
-gen und Kraftfahrzeuganhängern im innergemeinschaftlichen Verkehr, ABl. L 299
+S. 59; geändert durch Richtlinie 2002/7/EG des Europäischen Parlaments und des
+Rates vom 18. Februar 2002, ABl. L 67 vom 9.3.2002, S. 47.
+Verordnung (EG) Nr. 2411/98 des Rates vom 3. November 1998 über die Anerkennung des Unterscheidungszeichens des Zulassungsmitgliedstaats von Kraftfahrzeugen und Kraftfahrzeuganhängern im innergemeinschaftlichen Verkehr, ABl. L 299
 vom 10.11.1998, S. 1.
 Richtlinie 2000/30/EG des Europäischen Parlaments und des Rates vom 6. Juni
 2000 über die technische Unterwegskontrolle von Nutzfahrzeugen, die in der Gemeinschaft am Strassenverkehr teilnehmen, ABl. L 203 vom 10.8.2000, S. 1; zuletzt
-geändert durch Richtlinie 2010/47/EU der Kommission vom 5. Juli 2010,
-ABl. L 173 vom 8.7.2010, S. 33.
+geändert durch Richtlinie 2010/47/EU, ABl. L 173 vom 8.7.2010, S. 33.
 Richtlinie 2005/55/EG des Europäischen Parlaments und des Rates vom 28. September 2005 zur Angleichung der Rechtsvorschriften der Mitgliedstaaten über
 Massnahmen gegen die Emission gasförmiger Schadstoffe und luftverunreinigender
 Partikel aus Selbstzündungsmotoren zum Antrieb von Fahrzeugen und die Emission
 gasförmiger Schadstoffe aus mit Erdgas oder Flüssiggas betriebenen Fremdzündungsmotoren zum Antrieb von Fahrzeugen, ABl. L 275 vom 20.10.2005, S. 1;
 zuletzt geändert durch Richtlinie 2008/74/EG der Kommission vom 18. Juli 2008,
 ABl. L 192 vom 19.7.2008, S. 51.
-Richtlinie 2009/40/EG des Europäischen Parlaments und des Rates vom 6. Mai 2009
-über die technische Überwachung der Kraftfahrzeuge und Kraftfahrzeuganhänger
-(Neufassung), ABl. L 141 vom 6.6.2009, S. 12.
 Verordnung (EG) Nr. 595/2009 des Europäischen Parlaments und des Rates vom
 18. Juni 2009 über die Typgenehmigung von Kraftfahrzeugen und Motoren hinsichtlich der Emissionen von schweren Nutzfahrzeugen (Euro VI) und über den Zugang
 zu Fahrzeugreparatur- und -wartungsinformationen, zur Änderung der Verordnung
 (EG) Nr. 715/2007 und der Richtlinie 2007/46/EG sowie zur Aufhebung der Richtlinien 80/1269/EWG, 2005/55/EG und 2005/78/EG. ABl. L 188 vom 18.7.2009,
 S. 1; zuletzt geändert durch Verordnung (EU) Nr. 133/2014 der Kommission vom
 31. Januar 2014, ABl. L 47 vom 18.2.2014, S. 1.
+Verordnung (EG) 661/2009 des Europäischen Parlaments und des Rates vom
+13. Juli 2009 über die Typgenehmigung von Kraftfahrzeugen, Kraftfahrzeuganhängern und von Systemen, Bauteilen und selbständigen technischen Einheiten für
+diese Fahrzeuge hinsichtlich ihrer allgemeinen Sicherheit, ABl. L 200 vom
+31.7.2009, S. 1.
 Verordnung (EU) Nr. 582/2011 der Kommission vom 25. Mai 2011 zur Durchführung und Änderung der Verordnung (EG) Nr. 595/2009 des Europäischen Parlaments und des Rates hinsichtlich der Emissionen von schweren Nutzfahrzeugen
 (Euro VI) und zur Änderung der Anhänge I und III der Richtlinie 2007/46/EG des
 Europäischen Parlaments und des Rates, ABl. L 167 vom 25.6.2011, S. 1; zuletzt
 geändert durch Verordnung (EU) Nr. 627/2014 der Kommission vom 12. Juni 2014,
 ABl. L 174 vom 13.6.2014, S. 28.
-Gefahrguttransporte
-Richtlinie 95/50/EG des Rates vom 6. Oktober 1995 über einheitliche Verfahren für
-die Kontrolle von Gefahrguttransporten auf der Strasse, ABl. L 249 vom
-17.10.1995, S. 35; zuletzt geändert durch Richtlinie 2008/54/EG, ABl. L 162 vom
-21.6.2008, S. 11.
-Richtlinie 2008/68/EG des Europäischen Parlaments und des Rates vom 24. September 2008 über die Beförderung gefährlicher Güter im Binnenland, ABl. L 260
-vom 30.9.2008, S. 13; zuletzt geändert durch Richtlinie 2014/103/EU der Kommission vom 21. November 2014, ABl. L 335 vom 22.11.2014, S. 15.
-
-33
+Richtlinie 2014/45/EU des Europäischen Parlaments und des Rates vom 3. April
+2014 über die regelmässige technische Überwachung von Kraftfahrzeugen und
+Kraftfahrzeuganhägern und zur Aufhebung der Richtlinie 2009/40/EG, ABl. L 127
+vom 29.4.2014, S. 51.
+Verordnung (EU) Nr. 540/2014 des Europäischen Parlaments und des Rates vom
+16. April 2014 über den Geräuschpegel von Kraftfahrzeugen und von Austausch33
 
 0.740.72
 
 Allgemeine Bestimmungen und kombinierter Verkehr
 
+schalldämpferanlagen sowie zur Änderung der Richtlinie 2007/46/EG und zur
+Aufhebung der Richtlinie 70/157/EWG, ABl. L 158 vom 27.5.2014, S. 131.
+Gefahrguttransporte
+Richtlinie 95/50/EG des Rates vom 6. Oktober 1995 über einheitliche Verfahren für
+die Kontrolle von Gefahrguttransporten auf der Strasse, ABl. L 249 vom
+17.10.1995, S. 35; zuletzt geändert durch Richtlinie 2008/54/EG des Europäischen
+Parlaments und des Rates vom 17. Juni 2018, ABl. L 162 vom 21.6.2008, S. 11.
+Richtlinie 2008/68/EG des Europäischen Parlaments und des Rates vom 24. September 2008 über die Beförderung gefährlicher Güter im Binnenland, ABl. L 260
+vom 30.9.2008, S. 13; zuletzt geändert durch Richtlinie (EU) 2018/217 der Kommission vom 31. Januar 2018, ABl. L 42 vom 15.2.2018, S. 52.
 Für die Zwecke dieses Abkommens gelten in Bezug auf die Richtlinie 2008/68/EG
 für die Schweiz folgende Ausnahmeregelungen:
 
 1. Strassenverkehr
 Ausnahmeregelungen für die Schweiz auf der Grundlage von Artikel 6 Absatz 2
-Buchstabe a der Richtlinie 2008/68/EG vom 24. September 2008 über die Beförderung gefährlicher Güter im Binnenland:
+Buchstabe a der Richtlinie 2008/68/EG vom 24. September 200815 über die Beförderung gefährlicher Güter im Binnenland:
 RO-a-CH-1
 Betrifft: Transport von Dieselkraftstoff und Heizöl mit der UN-Nummer 1202 in
 Tankcontainern.
-Bezugnahme auf Anhang I Abschnitt I.1 dieser Richtlinie: 1.1.3.6 und 6.8
+Bezugnahme auf Anhang I Abschnitt I.1 der Richtlinie: 1.1.3.6 und 6.8.
 Inhalt des Anhangs der Richtlinie: Ausnahmen bezüglich der je Beförderungseinheit
 transportierten Mengen, Bauvorschriften für Tanks.
 Inhalt der nationalen Rechtsvorschriften: Für Tankcontainer, die nicht gemäss Abschnitt 6.8, jedoch im Einklang mit den nationalen Rechtsvorschriften gebaut sind
@@ -1659,8 +1673,18 @@ auf der Strasse (SDR; SR 741.621).
 Ablauf der Geltungsdauer: 1. Januar 2023.
 RO-a-CH-2
 Betrifft: Ausnahme von der Vorschrift, nach der für bestimmte Mengen gefährlicher
-Güter im Sinne von 1.1.3.6 ein Beförderungspapiers mitzuführen ist.
-Bezugnahme auf Anhang I Abschnitt I.1 dieser Richtlinie: 1.1.3.6 und 5.4.1.
+Güter im Sinne von 1.1.3.6 ein Beförderungspapier mitzuführen ist.
+Bezugnahme auf Anhang I Abschnitt I.1 der Richtlinie: 1.1.3.6 und 5.4.1.
+15
+
+34
+
+ABl. L 260 vom 30.9.2008, S. 13.
+
+Güter- und Personenverkehr auf Schiene und Strasse. Abk. mit der EG
+
+0.740.72
+
 Inhalt des Anhangs der Richtlinie: Vorschrift, ein Beförderungspapier mitzuführen.
 Inhalt der nationalen Rechtsvorschriften: Die Beförderung von ungereinigten leeren
 Containern der Beförderungsklasse 4 sowie gefüllter oder leerer Gasflaschen für
@@ -1671,22 +1695,15 @@ Ursprüngliche Bezugnahme auf die nationalen Rechtsvorschriften: Anhang 1 Absatz
 1.1.3.6.3 (c) der Verordnung über die Beförderung gefährlicher Güter auf der Strasse
 (SDR; SR 741.621).
 Ablauf der Geltungsdauer: 1. Januar 2023.
-
-34
-
-Güter- und Personenverkehr auf Schiene und Strasse. Abk. mit der EG
-
-0.740.72
-
 RO-a-CH-3
 Betrifft: Beförderung leerer ungereinigter Tanks durch Unternehmen, die Lagereinrichtungen für wassergefährdende Flüssigkeiten warten.
-Bezugnahme auf Anhang I Abschnitt I.1 dieser Richtlinie: 6.5, 6.8, 8.2 und 9.
+Bezugnahme auf Anhang I Abschnitt I.1 der Richtlinie: 6.5, 6.8, 8.2 und 9.
 Inhalt des Anhangs der Richtlinie: Bau, Ausrüstung und Inspektion von Tanks und
 Fahrzeugen; Ausbildung der Fahrer/der Fahrerinnen.
 Inhalt der nationalen Rechtsvorschriften: Fahrzeuge und leere ungereinigte Tanks/
 Container, die von Unternehmen, die Lagereinrichtungen für wassergefährdende
 Flüssigkeiten warten, zur Aufnahme von Flüssigkeiten während der Wartung der
-ortfesten Tanks eingesetzt werden, unterliegen nicht den Bau-, Ausrüstungs- und
+ortsfesten Tanks eingesetzt werden, unterliegen nicht den Bau-, Ausrüstungs- und
 Inspektionsvorschriften sowie den Kennzeichnungsvorschriften und den Vorschriften für die orangefarbene Kennzeichnung des ADR. Für sie gelten besondere Kennzeichnungsvorschriften; ferner ist für den Fahrer/die Fahrerin eines solchen Fahrzeugs die Schulung nach 8.2 nicht vorgeschrieben.
 Ursprüngliche Bezugnahme auf die nationalen Rechtsvorschriften: Anhang 1 Absatz
 1.1.3.6.3.10 der Verordnung über die Beförderung gefährlicher Güter auf der Strasse
@@ -1698,29 +1715,28 @@ Beförderung gefährlicher Güter im Binnenland:
 RO-bi-CH-1
 Betrifft: Beförderung von Haushaltsabfällen, die gefährliche Güter enthalten, zu
 Abfallentsorgungsanlagen.
-Bezugnahme auf Anhang I Abschnitt I.1 dieser Richtlinie: 2, 4.1.10, 5.2 und 5.4.
+Bezugnahme auf Anhang I Abschnitt I.1 der Richtlinie: 2, 4.1.10, 5.2 und 5.4.
 Inhalt des Anhangs der Richtlinie: Einstufung, Zusammenpackung, Kennzeichnung
 und Etikettierung, Begleitpapiere.
 Inhalt der nationalen Rechtsvorschriften: Die Rechtsvorschriften beinhalten u.a.
 Vorschriften für eine vereinfachte Einstufung von Haushaltsabfällen, die gefährliche
 (Haushalts-)Güter enthalten, durch eine/n von der zuständigen Behörde anerkannte/n
-Sachverständige/n sowie für den Einsatz geeigneter Behälter und für die die Schulung der Fahrer/der Fahrerinnen. Haushaltsabfälle, die der oder die Sachverständige
-nicht einstufen kann, können in kleinen Mengen zu einer Behandlungsanlage transportiert werden, mit entsprechenden Angaben zu Paketen und Beförderungseinheiten.
-Ursprüngliche Bezugnahme auf die nationalen Rechtsvorschriften: Anhang 1 Absatz 1.1.3.7 der Verordnung über die Beförderung gefährlicher Güter auf der Strasse
-(SDR; SR 741.621).
-
 35
 
 0.740.72
 
 Allgemeine Bestimmungen und kombinierter Verkehr
 
+Sachverständige/n sowie für den Einsatz geeigneter Behälter und für die die Schulung der Fahrer/der Fahrerinnen. Haushaltsabfälle, die der oder die Sachverständige
+nicht einstufen kann, können in kleinen Mengen zu einer Behandlungsanlage transportiert werden, mit entsprechenden Angaben zu Paketen und Beförderungseinheiten.
+Ursprüngliche Bezugnahme auf die nationalen Rechtsvorschriften: Anhang 1 Absatz 1.1.3.7 der Verordnung über die Beförderung gefährlicher Güter auf der Strasse
+(SDR; SR 741.621).
 Anmerkungen: Diese Vorschriften gelten nur für die Beförderung von Haushaltsabfällen, die gefährliche Güter enthalten, zwischen öffentlichen Behandlungsanlagen
 und Abfallentsorgungsanlagen.
 Ablauf der Geltungsdauer: 1. Januar 2023.
 RO-bi-CH-2
-Betrifft: Rücktransport von Feuerwerkskörpern
-Bezugnahme auf Anhang I Abschnitt I.1 dieser Richtlinie: 2.1.2, 5.4.
+Betrifft: Rücktransport von Feuerwerkskörpern.
+Bezugnahme auf Anhang I Abschnitt I.1 der Richtlinie: 2.1.2, 5.4.
 Inhalt des Anhangs der Richtlinie: Einstufung, Begleitpapiere.
 Inhalt der nationalen Rechtsvorschriften: Zur Erleichterung des Rücktransports von
 Feuerwerkskörpern mit den UN-Nummern 0335, 0336 und 0337 von Einzelhändlern
@@ -1740,19 +1756,18 @@ müssen an entsprechenden Schulungen teilnehmen.
 Inhalt der nationalen Rechtsvorschriften: ADR-Ausbildungen und entsprechende
 Bescheinigungen sind nicht erforderlich für Fahrten zum Transport liegengebliebener Fahrzeuge, Testfahrten im Zusammenhang mit Reparaturen, Fahrten zur Überprüfung von Tankfahrzeugen oder ihrer Tanks sowie Fahrten von Sachverständigen
 mit Tankfahrzeugen, die sie überprüfen sollen.
-Ursprüngliche Bezugnahme auf die nationalen Rechtsvorschriften: Anweisungen des
-Eidgenössischen Departement für Umwelt, Verkehr, Energie und Kommunikation
-(UVEK) vom 30. September 2008 betreffend die Beförderung gefährlicher Güter auf
-der Strasse.
-Anmerkungen: In einigen Fällen enthalten liegengebliebene oder in Reparatur befindliche Fahrzeuge oder Tankfahrzeuge bei der technischen Inspektion oder bei der
-Vorbereitung dafür noch gefährliche Güter.
-
 36
 
 Güter- und Personenverkehr auf Schiene und Strasse. Abk. mit der EG
 
 0.740.72
 
+Ursprüngliche Bezugnahme auf die nationalen Rechtsvorschriften: Anweisungen des
+Eidgenössischen Departements für Umwelt, Verkehr, Energie und Kommunikation
+(UVEK) vom 30. September 2008 betreffend die Beförderung gefährlicher Güter auf
+der Strasse.
+Anmerkungen: In einigen Fällen enthalten liegengebliebene oder in Reparatur befindliche Fahrzeuge oder Tankfahrzeuge bei der technischen Inspektion oder bei der
+Vorbereitung dafür noch gefährliche Güter.
 Die Vorschriften unter 1.3 und 8.2.3 finden weiter Anwendung.
 Ablauf der Geltungsdauer: 1. Januar 2023.
 
@@ -1762,7 +1777,7 @@ Buchstabe a der Richtlinie 2008/68/EG vom 24. September 2008 über die Beförder
 RA-a-CH-1
 Betrifft: Transport von Dieselkraftstoff und Heizöl mit der UN-Nummer 1202 in
 Tankcontainern.
-Bezugnahme auf Anhang II Abschnitt II.1 dieser Richtlinie: 6.8
+Bezugnahme auf Anhang II Abschnitt II.1 der Richtlinie: 6.8.
 Inhalt des Anhangs der Richtlinie: Vorschriften für den Bau von Tanks.
 Inhalt der nationalen Rechtsvorschriften: Tankcontainer, die nicht gemäss Abschnitt
 6.8, jedoch im Einklang mit den nationalen Rechtsvorschriften gebaut sind und über
@@ -1773,13 +1788,20 @@ Güter mit der Eisenbahn und mit Seilbahnen (RSD, SR 742.401.6) und Anhang 1
 Kapitel 6.14 der Verordnung über die Beförderung gefährlicher Güter auf der Strasse (SDR; SR 741.621).
 Ablauf der Geltungsdauer: 1. Januar 2023.
 RA-a-CH-2
-Betrifft: Beförderungspapier
-Bezugnahme auf Anhang II Abschnitt II.1 dieser Richtlinie: 5.4.1.1.1
-Inhalt des Anhangs der Richtlinie: Für das Beförderungspapier vorgeschriebene
+Betrifft: Beförderungspapier.
+Bezugnahme auf Anhang II Abschnitt II.1 der Richtlinie: 5.4.1.1.1.
+Inhalt des Anhangs der Richtlinie: Für das Beförderungsdokument vorgeschriebene
 allgemeine Angaben.
 Inhalt der nationalen Rechtsvorschriften: Es darf eine Sammelbezeichnung im
 Beförderungspapier verwendet werden, wenn eine Liste mit den vorgeschriebenen
 Informationen (s. o) beigefügt wird.
+
+37
+
+0.740.72
+
+Allgemeine Bestimmungen und kombinierter Verkehr
+
 Ursprüngliche Bezugnahme auf die nationalen Rechtsvorschriften: Anhang der
 Verordnung des UVEK vom 3. Dezember 1996 über die Beförderung gefährlicher
 Güter mit der Eisenbahn und mit Seilbahnen (RSD, SR 742.401.6).
@@ -1788,11 +1810,6 @@ Richtlinie 2010/35/EU des Europäischen Parlaments und des Rates vom 16. Juni
 2010 über ortsbewegliche Druckgeräte und zur Aufhebung der Richtlinien des Rates
 76/767/EWG, 84/525/EWG, 84/526/EWG, 84/527/EWG und 1999/36/EG, ABl. L
 165 vom 30.6.2010, S. 1.
-37
-
-0.740.72
-
-Allgemeine Bestimmungen und kombinierter Verkehr
 
 Abschnitt 4: Zugangs- und Transitrechte im Eisenbahnverkehr
 Richtlinie 91/440/EWG des Rates vom 29. Juli 1991 zur Entwicklung der Eisenbahnunternehmen der Gemeinschaft, ABl. L 237 vom 24.8.1991, S. 25.
@@ -1801,50 +1818,47 @@ Richtlinie 95/19/EG des Rates vom 19. Juni 1995 über die Zuweisung von Fahrwegk
 vom 27.6.1995, S. 75.
 Richtlinie 2004/49/EG des Europäischen Parlaments und des Rates vom 29. April
 2004 über Eisenbahnsicherheit in der Gemeinschaft und zur Änderung der Richtlinie
-95/18/EG des Rates über die Erteilung von Genehmigungen an Eisenbahnunternehmen und der Richtlinie 2001/14/EG über die Zuweisung von Fahrwegkapazität der
-Eisenbahn, die Erhebung von Entgelten für die Nutzung von Eisenbahninfrastruktur
-und die Sicherheitsbescheinigung («Richtlinie über die Eisenbahnsicherheit»),
-ABl. L 164 vom 30.4.2004, S. 44; zuletzt geändert durch Richtlinie 2014/88/EU der
-Kommission vom 9. Juli 2014, ABl. L 201 vom 10.7.2014, S. 9.
+95/18/EG des Rates über die Erteilung von Genehmigungen an Eisenbahnunternehmen und der Richtlinie 2001/14/EG über die Zuweisung von Fahrwegkapazitäten
+der Eisenbahn, die Erhebung von Entgelten für die Nutzung von Eisenbahninfrastruktur und die Sicherheitsbescheinigung («Richtlinie über die Eisenbahnsicherheit»), ABl. L 164 vom 30.4.2004, S. 44; zuletzt geändert durch Richtlinie
+2014/88/EU der Kommission vom 9. Juli 2014, ABl. L 201 vom 10.7.2014, S. 9.
 Richtlinie 2007/59/EG des Europäischen Parlaments und des Rates vom 23. Oktober
 2007 über die Zertifizierung von Triebfahrzeugführern, die Lokomotiven und Züge
 im Eisenbahnsystem in der Gemeinschaft führen, ABl. L 315 vom 3.12.2007, S. 51;
-geändert durch Richtlinie 2014/82/EU der Kommission vom 24. Juni 2014, ABl. L
-184 vom 25.6.2014, S. 11.15
+zuletzt geändert durch Richtlinie (EU) 2016/882 der Kommission vom 1. Juni 2016,
+ABl. L 146 vom 3.6.2016, S. 22.16
 Verordnung (EG) Nr. 653/2007 der Kommission vom 13. Juni 2007 zur Verwendung eines einheitlichen europäischen Formats für Sicherheitsbescheinigungen und
 Antragsunterlagen gemäss Artikel 10 der Richtlinie 2004/49/EG des Europäischen
 Parlaments und des Rates und zur Gültigkeit von gemäss der Richtlinie 2001/14/EG
-des Europäischen Parlaments und des Rates ausgestellten Sicherheitsbescheinigungen, ABl. L 153 vom 14.6.2007, S. 9; geändert durch Verordnung (EU) Nr. 445/201
-der Kommission vom 10. Mai 2011, ABl. L 122 vom 11.5.2011, S. 22.
-Entscheidung 2007/756/EG der Kommission vom 9. November 2007 zur Annahme
-einer gemeinsamen Spezifikation für das nationale Einstellungsregister nach Artikel 14 Absätze 4 und 5 der Richtlinien 96/48/EG und 2001/16/EG, ABl. L 305 vom
-23.11.2007, S. 30; geändert durch den Beschluss 2011/107/EU der Kommission
-vom 10. Februar 2011, ABl. L 43 vom 17.2.2011, S. 33.
-15
+ausgestellten Sicherheitsbescheinigungen, ABl. L 153 vom 14.6.2007, S. 9; geändert
+16
 
 38
 
-Art. 2: Für die Zwecke der Richtlinie 2007/59/EG des Europäischen Parlaments und des
-Rates werden gemäss Artikel 4 Absatz 1 Buchstaben a und b dieser Richtlinie ausgestellte
-Fahrerlaubnisse und Zusatzbescheinigungen für Triebfahrzeugführer wechselseitig anerkannt.
-Art. 3: Gemäss Artikel 22 Absatz 1 der Richtlinie 2007/59/EG führen die zuständigen
-Behörden der Schweiz und der Mitgliedstaaten der Europäischen Union Register der
-Fahrerlaubnisse und erteilen auf begründete Anfrage Auskunft über deren Status. Auf
-begründete Anfrage werden diese Informationen auch jedem Arbeitgeber von Triebfahrzeugführern zur Verfügung gestellt.
-(Art. 2 und 3 des Beschlusses Nr. 2/2016 des Gemischten Landverkehrsausschusses
-Gemeinschaft/Schweiz vom 10. Juni 2016, in Kraft für die Schweiz seit 1. Juli 2016
-(AS 2016 2373).
+Für die Zwecke der Richtlinie 2007/59/EG des Europäischen Parlaments und des Rates
+vom 23. Oktober 2007 werden gemäss Artikel 4 Absatz 1 Buchstaben a und b dieser
+Richtlinie ausgestellte Fahrerlaubnisse und Zusatzbescheinigungen für Triebfahrzeugführer wechselseitig anerkannt. Auf der Grundlage von Artikel 22 Absatz 1 der Richtlinie
+2007/59/EG führen die Schweizerische Eidgenossenschaft und die Mitgliedstaaten der
+Europäischen Union Register der Fahrerlaubnisse und erteilen auf begründete Anfrage
+Auskunft über deren Status. Auf begründete Anfrage werden diese Informationen auch
+jedem Arbeitgeber von Triebfahrzeugführern zur Verfügung gestellt (Art. 2 und 3 des Beschlusses Nr. 2/2016 vom 10. Juni 2016 des Gemischten Ausschusses, AS 2016 2373).
 
 Güter- und Personenverkehr auf Schiene und Strasse. Abk. mit der EG
 
 0.740.72
 
+durch Verordnung (EU) Nr. 445/2011 der Kommission vom 10. Mai 2011, ABl. L
+122 vom 11.5.2011, S. 22.
+Entscheidung 2007/756/EG der Kommission vom 9. November 2007 zur Annahme
+einer gemeinsamen Spezifikation für das nationale Einstellungsregister nach Artikel 14 Absätze 4 und 5 der Richtlinien 96/48/EG und 2001/16/EG, ABl. L 305 vom
+23.11.2007, S. 30; geändert durch Beschluss 2011/107/EU der Kommission vom
+10. Februar 2011, ABl. L 43 vom 17.2.2011, S. 33.
 Richtlinie 2008/57/EG des Europäischen Parlaments und des Rates vom 17. Juni
 2008 über die Interoperabilität des Eisenbahnsystems in der Gemeinschaft (Neufassung), ABl. L 191 vom 18.7.2008, S. 1; zuletzt geändert durch Richtlinie
 2014/38/EU der Kommission vom 10. März 2014, ABl. L 70 vom 11.3.2014, S. 20.
-Verordnung (EG) Nr. 352/2009 der Kommission vom 24. April 2009 über die Festlegung einer gemeinsamen Sicherheitsmethode für die Evaluierung und Bewertung
-von Risiken gemäss Artikel 6 Absatz 3 Buchstabe a der Richtlinie 2004/49/EG des
-Europäischen Parlaments und des Rates, ABl. L 108 vom 29.4.2009, S. 4.
+Entscheidung 2009/965/EG der Kommission vom 30. November 2009 über das
+Referenzdokument gemäss Artikel 27 Absatz 4 der Richtlinie 2008/57/EG des
+Europäischen Parlaments und des Rates über die Interoperabilität des Eisenbahnsystems in der Gemeinschaft, ABl. L 341 vom 22.12.2009, S. 1; geändert durch Durchführungsbeschluss (EU) 2015/2299 der Kommission vom 17. November 2015,
+ABl. L 324 vom 10.12.2015, S. 15.
 Verordnung (EU) Nr. 36/2010 der Kommission vom 3. Dezember 2009 über Gemeinschaftsmodelle für die Fahrerlaubnis der Triebfahrzeugführer, Zusatzbescheinigungen, beglaubigte Kopien von Zusatzbescheinigungen und Formulare für den
 Antrag auf Erteilung einer Fahrerlaubnis für Triebfahrzeugführer gemäss der Richtlinie 2007/59/EG des Europäischen Parlaments und des Rates, ABl. L 13 vom
 19.1.2010, S. 1.
@@ -1868,19 +1882,18 @@ Beschluss 2011/275/EU der Kommission vom 26. April 2011 über die technische
 Spezifikation für die Interoperabilität des Teilsystems «Infrastruktur» des konventionellen transeuropäischen Eisenbahnsystems, ABl. L 126 vom 14.5.2011, S. 53;
 geändert durch Beschluss 2012/464/EU der Kommission vom 23. Juli 2012, ABl. L
 217 vom 14.8.2012, S. 20.
-Verordnung (EU) Nr. 445/2011 der Kommission vom 10. Mai 2011 über ein System
-zur Zertifizierung von für die Instandhaltung von Güterwagen zuständigen Stellen
-und zur Änderung der Verordnung (EG) Nr. 653/2007, ABl. L 122 vom 11.5.2011,
-S. 22.
-Verordnung (EU) Nr. 454/2011 der Kommission vom 5. Mai 2011 über die technische Spezifikation für die Interoperabilität (TSI) zum Teilsystem «Telematikanwendungen für den Personenverkehr» des transeuropäischen Eisenbahnsystems,
-ABl. L 123 vom 12.5.2011, S. 11; zuletzt geändert durch Verordnung (EU)
-
 39
 
 0.740.72
 
 Allgemeine Bestimmungen und kombinierter Verkehr
 
+Verordnung (EU) Nr. 445/2011 der Kommission vom 10. Mai 2011 über ein System
+zur Zertifizierung von für die Instandhaltung von Güterwagen zuständigen Stellen
+und zur Änderung der Verordnung (EG) Nr. 653/2007, ABl. L 122 vom 11.5.2011,
+S. 22.
+Verordnung (EU) Nr. 454/2011 der Kommission vom 5. Mai 2011 über die technische Spezifikation für die Interoperabilität (TSI) zum Teilsystem «Telematikanwendungen für den Personenverkehr» des transeuropäischen Eisenbahnsystems,
+ABl. L 123 vom 12.5.2011, S. 11; zuletzt geändert durch Verordnung (EU)
 Nr. 2015/302 der Kommission vom 25. Februar 2015, ABl. L 55 vom 26.2.2015,
 S. 2.
 Durchführungsbeschluss 2011/665/EU der Kommission vom 4. Oktober 2011 über
@@ -1893,8 +1906,8 @@ Richtlinie 2007/59/EG des Europäischen Parlaments und des Rates, ABl. L 314 vom
 Beschluss 2012/88/EU der Kommission vom 25. Januar 2012 über die technische
 Spezifikation für die Interoperabilität der Teilsysteme «Zugsteuerung, Zugsicherung
 und Signalgebung» des transeuropäischen Eisenbahnsystems, ABl. L 51 vom
-23.2.2012, S. 1; zuletzt geändert durch Beschluss (EU) 2015/14 der Kommission
-vom 5. Januar 2015, ABl. L 3 vom 7.1.2015, S. 44.
+23.2.2012, S. 1; zuletzt geändert durch Beschluss 2015/14/EU der Kommission vom
+5. Januar 2015, ABl. L 3 vom 7.1.2015, S. 44.
 Beschluss 2012/757/EU der Kommission vom 14. November 2012 über die technische Spezifikation für die Interoperabilität des Teilsystems «Verkehrsbetrieb und
 Verkehrssteuerung» des Eisenbahnsystems in der Europäischen Union und zur
 Änderung der Entscheidung 2007/756/EG, ABl. L 345 vom 15.12.2012, S. 1; geändert durch Beschluss 2013/710/EU der Kommission vom 2. Dezember 2013, ABl. L
@@ -1907,13 +1920,6 @@ eine gemeinsame Sicherheitsmethode für die Kontrolle, die von Eisenbahnunterneh
 zuständigen Stellen anzuwenden ist, ABl. L 320 vom 17.11.2012, S. 8.
 Verordnung (EU) Nr. 321/2013 der Kommission vom 13. März 2013 über die technische Spezifikation für die Interoperabilität des Teilsystems «Fahrzeuge – Güterwagen» des Eisenbahnsystems in der Europäischen Union und zur Aufhebung der
 Entscheidung 2006/861/EG der Kommission, ABl. L 104 vom 12.4.2013, S. 1;
-geändert durch Verordnung (EU) Nr. 1236/2013 der Kommission, ABl L 322 vom
-3.12.2013, S. 23.
-Durchführungsbeschluss 2014/880/EU der Kommission vom 26. November 2014 zu
-gemeinsamen Spezifikationen für das Eisenbahn-Infrastrukturregister und zur Aufhebung des Durchführungsbeschlusses 2011/633/EU der Kommission, ABl. L 356
-vom 12.12.2014, S. 489.
-Verordnung (EU) Nr. 1300/2014 der Kommission vom 18. November 2014 über die
-technischen Spezifikationen für die Interoperabilität bezüglich der Zugänglichkeit
 
 40
 
@@ -1921,6 +1927,18 @@ Güter- und Personenverkehr auf Schiene und Strasse. Abk. mit der EG
 
 0.740.72
 
+geändert durch Verordnung (EU) Nr. 1236/2013 der Kommission vom 2. Dezember
+2013, ABl. L 322 vom 3.12.2013, S. 23.
+Durchführungsverordnung (EU) Nr. 402/2013 der Kommission vom 30. April 2013
+über die gemeinsame Sicherheitsmethode für die Evaluierung und Bewertung von
+Risiken und zur Aufhebung der Verordnung (EG) Nr. 352/2009, ABl. L 121 vom
+3.5.2013, S. 8; geändert durch Durchführungsverordnung (EU) 2015/1136 der
+Kommission vom 13. Juli 2015, ABl. L 185 vom 14.7.2015, S. 6.
+Durchführungsbeschluss 2014/880/EU der Kommission vom 26. November 2014 zu
+gemeinsamen Spezifikationen für das Eisenbahn-Infrastrukturregister und zur Aufhebung des Durchführungsbeschlusses 2011/633/EU der Kommission, ABl. L 356
+vom 12.12.2014, S. 489.
+Verordnung (EU) Nr. 1300/2014 der Kommission vom 18. November 2014 über die
+technischen Spezifikationen für die Interoperabilität bezüglich der Zugänglichkeit
 des Eisenbahnsystems der Union für Menschen mit Behinderungen und Menschen
 mit eingeschränkter Mobilität, ABl. L 356 vom 12.12.2014, S. 110.
 Verordnung (EU) Nr. 1301/2014 der Kommission vom 18. November 2014 über die
@@ -1946,19 +1964,24 @@ Durchführungsverordnung (EU) 2015/171 der Kommission vom 4. Februar 2015
 Durchführungsverordnung (EU) 2015/909 der Kommission vom 12. Juni 2015 über
 die Modalitäten für die Berechnung der Kosten, die unmittelbar aufgrund des Zugbetriebs anfallen, ABl. L 148 vom 13.6.2015, S. 17.
 
-Abschnitt 5: Sonstige Bereiche
-Richtlinie 92/82/EWG des Rates vom 19. Oktober 1992 zur Annäherung der Verbrauchsteuersätze für Mineralöle, ABl. L 316 vom 31.10.1992, S. 19.
-Richtlinie 2004/54/EG des Europäischen Parlaments und des Rates vom 29. April
-2004 über Mindestanforderungen an die Sicherheit von Tunneln im transeuropäischen Strassennetz, ABl. L 167 vom 30.4.2004, S. 39.
-Richtlinie 2008/96/EG des Europäischen Parlaments und des Rates vom
-19. November 2008 über ein Sicherheitsmanagement für die Strassenverkehrsinfrastruktur, ABl. L 319 vom 29.11.2008, S. 59.
-
 41
 
 0.740.72
 
 Allgemeine Bestimmungen und kombinierter Verkehr
 
+Abschnitt 5: Sonstige Bereiche
+Richtlinie 92/82/EWG des Rates vom 19. Oktober 1992 zur Annäherung der Verbrauchsteuersätze für Mineralöle, ABl. L 316 vom 31.10.1992, S. 19.
+Richtlinie 2004/54/EG des Europäischen Parlaments und des Rates vom 29. April
+2004 über Mindestanforderungen an die Sicherheit von Tunneln im transeuropäischen Strassennetz, ABl. L 167 vom 30.4.2004, S. 39.
+Richtlinie 2008/96/EG des Europäischen Parlaments und des Rates vom 19. November 2008 über ein Sicherheitsmanagement für die Strassenverkehrsinfrastruktur,
+ABl. L 319, 29.11.2008, S. 59.
+
+42
+
+Güter- und Personenverkehr auf Schiene und Strasse. Abk. mit der EG
+
+0.740.72
 Anhang 2
 
 Anwendungsmodalitäten für die Gebühren gemäss Artikel 8
@@ -1985,12 +2008,13 @@ EURO-Norm I entsprechen und 210 SFR, wenn die Fahrzeuge mindestens der
 EURO-Norm II entsprechen. Die Modalitäten für die Erhebung der Gebühren sind
 in Artikel 40 festgelegt.
 
-42
-
-Güter- und Personenverkehr auf Schiene und Strasse. Abk. mit der EG
+43
 
 0.740.72
-Anhang 316
+
+Allgemeine Bestimmungen und kombinierter Verkehr
+
+Anhang 317
 
 Europäische Gemeinschaft
 (a)
@@ -1999,7 +2023,7 @@ Farbe so ähnlich wie möglich, im Format DIN A4)
 (Erste Seite der Lizenz)
 (Wortlaut in der, in den oder in einer der Amtssprachen des Mitgliedstaats, der die
 Lizenz erteilt)
-Nationalitätszeichen17 des Mitgliedstaates, der die Lizenz erteilt
+Nationalitätszeichen18 des Mitgliedstaates, der die Lizenz erteilt
 
 Bezeichnung der zuständigen Behörde
 oder Stelle
@@ -2008,7 +2032,7 @@ Lizenz Nr. ........
 oder
 beglaubigte Kopie der Gemeinschaftslizenz Nr. ........
 für den grenzüberschreitenden gewerblichen Güterkraftverkehr
-Diese Lizenz berechtigt18 ..............................................................................................
+Diese Lizenz berechtigt19...............................................................................................
 .......................................................................................................................................
 .......................................................................................................................................
 .......................................................................................................................................
@@ -2017,11 +2041,13 @@ grenzüberschreitenden gewerblichen Güterkraftverkehr im Sinne der Verordnung
 (EG) Nr. 1072/2009 des Europäischen Parlaments und des Rates vom 21. Oktober
 2009 über gemeinsame Regeln für den Zugang zum Markt des grenzüberschreitenden Güterkraftverkehrs und der allgemeinen Bestimmungen dieser Lizenz.
 
-16
-
 17
 
 18
+
+19
+
+44
 
 Fassung gemäss Art. 1 Ziff. 2 des Beschlusses Nr. 1/2015 des Gemischten
 Landverkehrsausschusses Gemeinschaft/Schweiz vom 16. Dez. 2015, in Kraft für die
@@ -2033,11 +2059,9 @@ Nationalitätszeichen: (B) Belgien, (BG) Bulgarien, (CZ) Tschechische Republik
 Republik, (FIN) Finnland, (S) Schweden, (UK) Vereinigtes Königreich.
 Name oder Firma und vollständige Anschrift des Transportunternehmers
 
-43
+Güter- und Personenverkehr auf Schiene und Strasse. Abk. mit der EG
 
 0.740.72
-
-Allgemeine Bestimmungen und kombinierter Verkehr
 
 Besondere Anmerkungen:
 ……………………………………...........................................................................................
@@ -2047,7 +2071,7 @@ Dieses Lizenz ist gültig vom
 ....................................................................... bis ……………………………………….......
 Erteilt in ………….......................................... am
 ……………………....................................
-………………………………………………………………………..19
+………………………………………………………………………..20
 
 (b)
 (Zweite Seite der Lizenz)
@@ -2079,38 +2103,10 @@ gilt diese Lizenz für die Wegstrecke im Gebiet der Gemeinschaft. In dem Mitglie
 hierzu erforderliche Abkommen zwischen der Gemeinschaft und dem betreffenden
 Drittland gemäss der Verordnung (EG) Nr. 1072/2009 geschlossen worden ist.
 Diese Lizenz ist persönlich und nicht übertragbar.
-Sie kann von der zuständigen Behörde des Mitgliedstaats, der sie ausgestellt hat,
-insbesondere dann entzogen werden, wenn der Lizenzinhaber
-–
-
-19
-
-44
-
-es unterlassen hat, alle Bedingungen für die Verwendung der Lizenz zu erfüllen,
-Unterschrift und Dienstsiegel der zuständigen Behörde oder Stelle, die die Lizenz erteilt.
-
-Güter- und Personenverkehr auf Schiene und Strasse. Abk. mit der EG
-
-–
-
-0.740.72
-
-zu Tatsachen, die für die Erteilung bzw. Erneuerung der Lizenz wesentlich
-waren, unrichtige Angaben gemacht hat.
-
-Das Original der Lizenz ist vom Transportunternehmen aufzubewahren.
-Eine beglaubigte Abschrift der Lizenz ist im Fahrzeug mitzuführen20. Bei Fahrzeugkombinationen ist sie im Kraftfahrzeug mitzuführen. Sie gilt für die gesamte Fahrzeugkombination auch dann, wenn der Anhänger oder Sattelanhänger nicht auf den
-Namen des Lizenzinhabers amtlich zugelassen oder zum Verkehr zugelassen sind
-oder wenn sie in einem anderen Staat amtlich zugelassen oder zum Verkehr zugelassen sind.
-Die Lizenz ist den Kontrollberechtigten auf Verlangen vorzuzeigen.
-Der Lizenzinhaber ist verpflichtet, im Gebiet jedes Mitgliedstaats die im jeweiligen
-Staat geltenden Rechts- und Verwaltungsvorschriften, insbesondere für Beförderungen und für den Straßenverkehr, einzuhalten.
 
 20
 
-«Fahrzeug» ist ein in einem Mitgliedstaat amtlich zugelassenes Kraftfahrzeug oder eine
-Fahrzeugkombination, bei der zumindest das Kraftfahrzeug in einem Mitgliedstaat amtlich zugelassen ist, sofern sie ausschliesslich für die Güterbeförderung verwendet werden.
+Unterschrift und Dienstsiegel der zuständigen Behörde oder Stelle, die die Lizenz erteilt.
 
 45
 
@@ -2118,7 +2114,37 @@ Fahrzeugkombination, bei der zumindest das Kraftfahrzeug in einem Mitgliedstaat 
 
 Allgemeine Bestimmungen und kombinierter Verkehr
 
-Anhang 421
+Sie kann von der zuständigen Behörde des Mitgliedstaats, der sie ausgestellt hat,
+insbesondere dann entzogen werden, wenn der Lizenzinhaber
+–
+
+es unterlassen hat, alle Bedingungen für die Verwendung der Lizenz zu erfüllen,
+
+–
+
+zu Tatsachen, die für die Erteilung bzw. Erneuerung der Lizenz wesentlich
+waren, unrichtige Angaben gemacht hat.
+
+Das Original der Lizenz ist vom Transportunternehmen aufzubewahren.
+Eine beglaubigte Abschrift der Lizenz ist im Fahrzeug mitzuführen21. Bei Fahrzeugkombinationen ist sie im Kraftfahrzeug mitzuführen. Sie gilt für die gesamte Fahrzeugkombination auch dann, wenn der Anhänger oder Sattelanhänger nicht auf den
+Namen des Lizenzinhabers amtlich zugelassen oder zum Verkehr zugelassen sind
+oder wenn sie in einem anderen Staat amtlich zugelassen oder zum Verkehr zugelassen sind.
+Die Lizenz ist den Kontrollberechtigten auf Verlangen vorzuzeigen.
+Der Lizenzinhaber ist verpflichtet, im Gebiet jedes Mitgliedstaats die im jeweiligen
+Staat geltenden Rechts- und Verwaltungsvorschriften, insbesondere für Beförderungen und für den Straßenverkehr, einzuhalten.
+
+21
+
+46
+
+«Fahrzeug» ist ein in einem Mitgliedstaat amtlich zugelassenes Kraftfahrzeug oder eine
+Fahrzeugkombination, bei der zumindest das Kraftfahrzeug in einem Mitgliedstaat amtlich zugelassen ist, sofern sie ausschliesslich für die Güterbeförderung verwendet werden.
+
+0.740.72
+
+Güter- und Personenverkehr auf Schiene und Strasse. Abk. mit der EG
+
+Anhang 422
 
 Beförderungen und Leerfahrten im Zusammenhang mit diesen
 Beförderungen, die von allen Lizenzregelungen und sonstigen
@@ -2149,7 +2175,7 @@ d)
 
 Die Güter befördernden Fahrzeuge gehören dem Unternehmen oder wurden
 von ihm auf Abzahlung gekauft oder gemietet, wobei sie in letzterem Fall
-die Voraussetzungen der Richtlinie 2006/1/EG22 erfüllen müssen.
+die Voraussetzungen der Richtlinie 2006/1/EG23 erfüllen müssen.
 Dies gilt nicht bei Einsatz eines Ersatzfahrzeugs für die Dauer eines kurzfristigen Ausfalls des sonst verwendeten Kraftfahrzeugs.
 
 e)
@@ -2159,11 +2185,9 @@ Die Beförderung darf nur eine Hilfstätigkeit im Rahmen der gesamten Tätigkeit
 5. Die Beförderung von Medikamenten, medizinischen Geräten und Ausrüstungen
 sowie anderen zur Hilfsleistung in dringenden Notfällen (insbesondere bei Naturkatastrophen) bestimmten Gütern.
 
-21
-
 22
 
-46
+23
 
 Fassung gemäss Art. 1 Ziff. 3 des Beschlusses Nr. 1/2015 des Gemischten
 Landverkehrsausschusses Gemeinschaft/Schweiz vom 16. Dez. 2015, in Kraft für die
@@ -2172,9 +2196,12 @@ Richtlinie 2006/1/EG des Europäischen Parlaments und des Rates vom 18. Januar 2
 über die Verwendung von ohne Fahrer gemieteten Fahrzeugen im Güterkraftverkehr
 (kodifizierte Fassung), ABl. L 33, 4.02.2006, S. 82
 
-Güter- und Personenverkehr auf Schiene und Strasse. Abk. mit der EG
+47
 
 0.740.72
+
+Allgemeine Bestimmungen und kombinierter Verkehr
+
 Anhang 5
 
 Verzeichnis der Bestimmungen in den bilateralen
@@ -2191,37 +2218,37 @@ Bedingungen
 
 Deutschland
 
-17.12.195323
+17.12.195324
 
 1.2.1954
 
 Österreich
 
-22.10.195824
+22.10.195825
 
 4.4.1959
 
 Belgien
 
-25.2.197525
+25.2.197526
 
 24.7.1975
 
 Dänemark
 
-27.8.198126
+27.8.198127
 
 25.3.1982
 
 Spanien
 
-23.1.196327
+23.1.196328
 
 21.8.1963
 
 Finnland
 
-16.1.198028
+16.1.198029
 
 28.5.1981
 
@@ -2233,8 +2260,7 @@ Zur Güterbeförderung berechtigte Unternehmer dürfen mit Fahrzeugen, die in
 einem der Vertragsstaaten zugelassen
 sind,
 a. Güter mit Bestimmungsort oder
-Ausgangsort in einem der Staaten
-befördern.
+Ausgangsort in einem der Staaten befördern.
 Echter Dreiländerverkehr zugelassen,
 unechter Dreiländerverkehr untersagt.
 Art. 4 Ziff. 1 Bst. b
@@ -2242,9 +2268,12 @@ Echter Dreiländerverkehr zugelassen,
 unechter Dreiländerverkehr untersagt.
 Art. 4 Ziff. 2
 Fahrten mit Ausgangsort in einem Drittland und Bestimmungsort im Land der
-anderen Vertragspartei oder mit Ausgangsort im Land der anderen Vertragspartei und Bestimmungsort in einem
-Drittland bedürfen von Fall zu Fall der
-Genehmigung durch die andere Vertragspartei.
+anderen Vertragspartei oder
+mit Ausgangsort im Land der anderen
+Vertragspartei und Bestimmungsort in
+einem Drittland bedürfen von Fall zu
+Fall der Genehmigung durch die andere
+Vertragspartei.
 Protokoll vom 29. Oktober 1971
 Echter Dreiländerverkehr zugelassen,
 unechter Dreiländerverkehr untersagt.
@@ -2253,12 +2282,14 @@ des Gemischten Ausschusses FinnlandSchweiz vom 23. und 24 Mai 1989 zu
 Punkt 2.2: echter und unechter Dreiländerverkehr sind mit Genehmigung
 zulässig.
 
-23
 24
 25
 26
 27
 28
+29
+
+48
 
 SR 0.741.619.136
 SR 0.741.619.163
@@ -2267,11 +2298,9 @@ SR 0.741.619.314
 SR 0.741.619.332
 SR 0.741.619.345
 
-47
+Güter- und Personenverkehr auf Schiene und Strasse. Abk. mit der EG
 
 0.740.72
-
-Allgemeine Bestimmungen und kombinierter Verkehr
 
 Land
 
@@ -2283,13 +2312,13 @@ Bedingungen
 
 Frankreich
 
-20.11.195129
+20.11.195130
 
 1.4.1952
 
 Griechenland
 
-8.8.197030
+8.8.197031
 
 6.9.1971
 
@@ -2307,7 +2336,7 @@ Irland
 
 Luxemburg
 
-17.5.197231
+17.5.197232
 
 1.6.1972
 
@@ -2334,11 +2363,10 @@ Echter Dreiländerverkehr ohne Genehmigung zulässig. Kontingentierte Genehmigun
 Nach nationalem Recht.
 Schweizerische Verkehrsunternehmen:
 Echter und unechter Dreiländerverkehr
-nur mit Genehmigung der irischen
-Behörden zulässig.
+nur mit Genehmigung der irischen Behörden zulässig.
 Irische Verkehrsunternehmen: Echter
-und unechter Dreiländerverkehr mit der
-Schweiz zulässig.
+und unechter Dreiländerverkehr mit
+der Schweiz zulässig.
 Das Abkommen gilt nur für die Personenbeförderung. Für die Güterbeförderung
 wurde keine Regelung getroffen.
 Der Dreiländerverkehr ist nach dem
@@ -2347,19 +2375,19 @@ des Grundsatzes der Gegenseitigkeit).
 Echter und unechter Dreiländerverkehr
 zulässig.
 
-29
 30
 31
-
-48
+32
 
 SR 0.741.619.349.1
 SR 0.741.619.372
 SR 0.741.619.518
 
-Güter- und Personenverkehr auf Schiene und Strasse. Abk. mit der EG
+49
 
 0.740.72
+
+Allgemeine Bestimmungen und kombinierter Verkehr
 
 Land
 
@@ -2371,26 +2399,26 @@ Bedingungen
 
 Niederlande
 
-20.5.195232
+20.5.195233
 
 15.6.1952
 
 Portugal
 
-28.6.197333
+28.6.197334
 
 1.1.1974
 
 Vereinigtes
 Königreich
 
-20.12.197434
+20.12.197435
 
 21.11.1975
 
 Schweden
 
-12.12.197335
+12.12.197336
 
 22.4.1974
 
@@ -2408,8 +2436,7 @@ Art. 3 Bst. b
 Echter Dreiländerverkehr zulässig.
 Unechter Dreiländerverkehr unzulässig.
 Art. 4 Ziff. 1 und 2
-Dreiländerverkehr zulässig über
-kontingentierte Sondergenehmigung
+Dreiländerverkehr zulässig über kontingentierte Sondergenehmigung
 
 Echter Dreiländerverkehr: Das Fahrzeug durchfährt auf der gewöhnlichen Route den Zulassungsstaat. Beispiel: Schweizerisches Fahrzeug führt einen Transport von Deutschland nach
 Italien im Transit durch die Schweiz durch.
@@ -2417,29 +2444,28 @@ Unechter Dreiländerverkehr: Das Fahrzeug durchfährt den Zulassungsstaat nicht.
 Schweizerisches Fahrzeug führt einen Transport von Deutschland nach Italien im Transit durch
 Österreich durch.
 
-32
 33
 34
 35
+36
+
+50
 
 SR 0.741.619.636
 SR 0.741.619.654
 SR 0.741.619.367
 SR 0.741.619.714
 
-49
+Güter- und Personenverkehr auf Schiene und Strasse. Abk. mit der EG
 
 0.740.72
-
-Allgemeine Bestimmungen und kombinierter Verkehr
-
 Anhang 6
 
 Ausnahmen von der Gewichtsbegrenzung
 und vom Nacht- und Sonntagsfahrverbot
 I. Ausnahmen von der Gewichtsbegrenzung für den Zeitraum bis zum
 31. Dezember 2004
-Bei Fahrten aus dem Ausland in das schweizerische Grenzgebiet36 (und umgekehrt)
+Bei Fahrten aus dem Ausland in das schweizerische Grenzgebiet37 (und umgekehrt)
 werden für sämtliche Güter bis zu einem Gesamtgewicht von 40 Tonnen und für die
 Beförderung von 40 Fuss langen ISO-Containern im kombinierten Verkehr bis zu
 einem Gesamtgewicht von 44 Tonnen Ausnahmen gebührenfrei genehmigt. Aus
@@ -2447,14 +2473,12 @@ strassenbautechnischen Gründen schreiben einige Zollämter niedrigere Gewichte
 vor.
 
 II. Sonstige Ausnahmen von der Gewichtsbegrenzung
-Bei Fahrten aus dem Ausland zu einem Ort ausserhalb des schweizerischen Grenzgebiets37 (und umgekehrt) sowie für den Transit durch die Schweiz kann für die
+Bei Fahrten aus dem Ausland zu einem Ort ausserhalb des schweizerischen Grenzgebiets38 (und umgekehrt) sowie für den Transit durch die Schweiz kann für die
 nicht unter Artikel 8 fallenden Fahrten ein tatsächliches Gesamtgewicht in beladenem Zustand genehmigt werden, das über dem in der Schweiz zugelassenen Höchstgewicht liegt:
-
-36
 
 37
 
-50
+38
 
 a)
 
@@ -2478,17 +2502,19 @@ für den Strassenvor- und -nachlauf im kombinierten Verkehr, in der Regel
 im Umkreis von 30 km eines Terminals.
 
 Das Grenzgebiet wird in Anhang 4 des Sitzungsberichts der 5. Sitzung des gemäss dem
-Abkommen von 1992 eingesetzten Gemischten Ausschusses definiert, die am
-2. April 1998 in Brüssel stattgefunden hat. In der Regel handelt es sich um das Gebiet im
-Umkreis von 10 km einer Zollstelle.
+Abkommen von 1992 eingesetzten Gemischten Ausschusses definiert, die am 2. April
+1998 in Brüssel stattgefunden hat. In der Regel handelt es sich um das Gebiet im Umkreis
+von 10 km einer Zollstelle.
 Das Grenzgebiet wird in Anhang 4 des Sitzungsberichts der 5. Sitzung des gemäss dem
-Abkommen von 1992 eingesetzten Gemischten Ausschusses definiert, die am
-2. April 1998 in Brüssel stattgefunden hat. In der Regel handelt es sich um das Gebiet im
-Umkreis von 10 km einer Zollstelle.
+Abkommen von 1992 eingesetzten Gemischten Ausschusses definiert, die am 2. April
+1998 in Brüssel stattgefunden hat. In der Regel handelt es sich um das Gebiet im Umkreis
+von 10 km einer Zollstelle.
 
-Güter- und Personenverkehr auf Schiene und Strasse. Abk. mit der EG
+51
 
 0.740.72
+
+Allgemeine Bestimmungen und kombinierter Verkehr
 
 III. Ausnahmen vom Nacht- und Sonntagsfahrverbot
 Vom Sonntags- und Nachtfahrverbot sollen ausgenommen sein:
@@ -2516,13 +2542,13 @@ Zur Vereinfachung der Genehmigungsverfahren können für eine beliebige Zahl von
 Fahrten Genehmigungen mit einer Geltungsdauer von bis zu zwölf Monaten erteilt
 werden, sofern alle diese Fahrten gleichartig sind.
 
-51
+52
 
 0.740.72
 
-Allgemeine Bestimmungen und kombinierter Verkehr
+Güter- und Personenverkehr auf Schiene und Strasse. Abk. mit der EG
 
-Anhang 738
+Anhang 739
 
 Grenzüberschreitender Personenverkehr mit Kraftomnibussen
 Art. 1
@@ -2571,17 +2597,17 @@ Gelegenheitsverkehr
 
 Gelegenheitsverkehr ist der Verkehrsdienst, der nicht der Begriffsbestimmung des Linienverkehrs, einschliesslich der Sonderformen des Linienverkehrs, entspricht und für den insbesondere kennzeichnend ist, dass auf Initia-
 
-38
-
-52
+39
 
 Fassung gemäss Art. 1 Ziff. 4 des Beschlusses Nr. 1/2015 des Gemischten
-Landverkehrsausschusses Gemeinschaft/Schweiz vom 16. Dez. 2015, in Kraft für die
-Schweiz seit 1. Jan. 2016 (AS 2016 433).
+Landverkehrsausschusses Gemeinschaft/Schweiz vom 16. Dez. 2015, in Kraft
+für die Schweiz seit 1. Jan. 2016 (AS 2016 433).
 
-Güter- und Personenverkehr auf Schiene und Strasse. Abk. mit der EG
+53
 
 0.740.72
+
+Allgemeine Bestimmungen und kombinierter Verkehr
 
 tive eines Auftraggebers oder des Verkehrsunternehmers selbst vorab gebildete Fahrgastgruppen befördert werden.
 Die Durchführung von parallelen oder zeitlich befristeten Verkehrsdiensten,
@@ -2623,15 +2649,15 @@ Art der Genehmigung
 sie ist nicht übertragbar. Das Unternehmen, das die Genehmigung erhalten hat, kann
 den Verkehrsdienst jedoch mit Einverständnis der in Artikel 3 Absatz 1 dieses
 Anhangs genannten Behörde durch einen Unterauftragnehmer durchführen lassen. In
-diesem Fall müssen der Name dieses Unternehmens und seine Stellung als Unterauftragnehmer in der Genehmigung angegeben werden. Der Unterauftragnehmer muss
-den Anforderungen des Artikels 17 des Abkommens genügen.
+diesem Fall müssen der Name dieses Unternehmens und seine Stellung als Unterauftragnehmer in der Genehmigung angegeben werden. Der Unterauftragnehmer
+muss den Anforderungen des Artikels 17 des Abkommens genügen.
 Bei für den Betrieb von Linienverkehrsdiensten gebildeten Unternehmensvereinigungen wird die Genehmigung auf den Namen aller Unternehmen ausgestellt. Sie
 
-53
+54
+
+Güter- und Personenverkehr auf Schiene und Strasse. Abk. mit der EG
 
 0.740.72
-
-Allgemeine Bestimmungen und kombinierter Verkehr
 
 wird dem geschäftsführenden Unternehmen mit Durchschrift für die anderen Unternehmen erteilt. In der Genehmigung werden die Namen aller Betreiber angegeben.
 (2) Die maximale Gültigkeitsdauer der Genehmigungen beträgt fünf Jahre.
@@ -2652,7 +2678,7 @@ d)
 
 die Haltestellen und die Fahrpläne.
 
-(4) Die Genehmigung muss dem in der Verordnung (EG) Nr. 361/201439 enthaltenen Muster entsprechen.
+(4) Die Genehmigung muss dem in der Verordnung (EG) Nr. 361/201440 enthaltenen Muster entsprechen.
 (5) Die Genehmigung berechtigt den oder die Genehmigungsinhaber zu Beförderungen im Rahmen des Linienverkehrs im Hoheitsgebiet der Vertragsparteien.
 (6) Der Betreiber eines Linienverkehrsdienstes darf zusätzliche Fahrzeuge einsetzen, um einer vorübergehenden oder aussergewöhnlichen Situation zu begegnen.
 In diesem Fall hat der Verkehrsunternehmer dafür zu sorgen, dass folgende Dokumente in den Fahrzeugen mitgeführt werden:
@@ -2676,28 +2702,28 @@ Art. 3
 Genehmigungsanträge
 
 (1) Die Einreichung der Genehmigungsanträge durch Verkehrsunternehmer der
-Europäischen Union erfolgt gemäss den Bestimmungen des Artikels 7 der Verordnung (EG) 1073/200940 und die Einreichung der Genehmigungsanträge durch
+Europäischen Union erfolgt gemäss den Bestimmungen des Artikels 7 der Verordnung (EG) Nr. 1073/200941 und die Einreichung der Genehmigungsanträge durch
 schweizerische Verkehrsunternehmer erfolgt gemäss den Bestimmungen des Kapi-
-
-39
 
 40
 
-54
+41
 
 Verordnung (EU) Nr. 361/2014 der Kommission vom 9. April 2014 mit Durchführungsvorschriften zur Verordnung (EG) Nr. 1073/2009 hinsichtlich der Beförderungsdokumente für den grenzüberschreitenden Personenverkehr mit Kraftomnibussen und zur Aufhebung der Verordnung (EG) Nr. 2121/98 der Kommission, ABl. L 107 vom 10.4.2014,
 S. 39.
 Verordnung (EG) Nr. 1073/2009 des Europäischen Parlaments und des Rates vom
 21. Oktober 2009 über gemeinsame Regeln für den Zugang zum grenzüberschreitenden
-Personenkraftverkehrsmarkt und zur Änderung der Verordnung (EG) Nr. 561/2006, ABl.
-L 300 vom 14.11.2009, S. 88; zuletzt geändert durch Verordnung (EU) Nr. 517/2013 des
-Rates vom 13. Mai 2013, ABl. L 158 vom 10.6.2013, S. 1.
+Personenkraftverkehrsmarkt und zur Änderung der Verordnung (EG) Nr. 561/2006,
+ABl. L 300 vom 14.11.2009, S. 88; zuletzt geändert durch Verordnung (EU)
+Nr. 517/2013 des Rates vom 13. Mai 2013, ABl. L 158 vom 10.6.2013, S. 1.
 
-Güter- und Personenverkehr auf Schiene und Strasse. Abk. mit der EG
+55
 
 0.740.72
 
-tels 3 der Verordnung vom 4. November 200941 über die Personenbeförderung
+Allgemeine Bestimmungen und kombinierter Verkehr
+
+tels 3 der Verordnung vom 4. November 200942 über die Personenbeförderung
 (VPB). Für Verkehrsdienste, die in der Schweiz genehmigungsfrei, in der Europäischen Union jedoch genehmigungspflichtig sind, beantragen die schweizerischen
 Verkehrsunternehmer die Genehmigung bei den zuständigen schweizerischen Behörden, wenn sich der Ausgangspunkt dieser Verkehrsdienste in der Schweiz befindet.
 (2) Die Genehmigungsanträge müssen dem in der Verordnung (EG) Nr. 361/2014
@@ -2726,18 +2752,18 @@ zu begründen.
 (4) Die Genehmigung wird erteilt, es sei denn:
 a)
 
-41
+42
+
+56
 
 der Antragsteller kann den Verkehr, für den der Antrag gestellt wurde, nicht
 mit ihm unmittelbar zu Verfügung stehenden Fahrzeugen durchführen;
 
 SR 745.11
 
-55
+Güter- und Personenverkehr auf Schiene und Strasse. Abk. mit der EG
 
 0.740.72
-
-Allgemeine Bestimmungen und kombinierter Verkehr
 
 b)
 
@@ -2776,11 +2802,11 @@ Kraftverkehrsunternehmen bedient, so rechtfertigt dies allein noch keine Ablehnu
 diesem Abkommen vereinbar sind.
 (6) Kommt das Einvernehmen gemäss Absatz 1 nicht zustande, so kann der Gemischte Ausschuss befasst werden.
 
-56
-
-Güter- und Personenverkehr auf Schiene und Strasse. Abk. mit der EG
+57
 
 0.740.72
+
+Allgemeine Bestimmungen und kombinierter Verkehr
 
 (7) Der Gemischte Ausschuss trifft so rasch wie möglich eine Entscheidung, die
 30 Tage nach ihrer Bekanntgabe an die Schweiz und die beteiligten Mitgliedstaaten
@@ -2821,11 +2847,11 @@ Fahrplan, die Fahrpreise und die sonstigen Beförderungsbedingungen für alle Be
 haben die Möglichkeit, im gegenseitigen Einvernehmen und im Einvernehmen mit
 dem Genehmigungsinhaber die Bedingungen für den Betrieb eines Linienverkehrsdienstes zu ändern.
 
-57
+58
+
+Güter- und Personenverkehr auf Schiene und Strasse. Abk. mit der EG
 
 0.740.72
-
-Allgemeine Bestimmungen und kombinierter Verkehr
 
 Abschnitt II:
 Gelegenheitsverkehr und andere nicht genehmigungspflichtige
@@ -2879,11 +2905,11 @@ Art. 11
 Kontrollen auf der Strasse und in den Unternehmen
 
 (1) Im gewerblichen Verkehr sind von den Verkehrsunternehmern der Europäischen
-Union die beglaubigte Kopie der Gemeinschaftslizenz bzw. von den schweizeri58
-
-Güter- und Personenverkehr auf Schiene und Strasse. Abk. mit der EG
+Union die beglaubigte Kopie der Gemeinschaftslizenz bzw. von den schweizeri59
 
 0.740.72
+
+Allgemeine Bestimmungen und kombinierter Verkehr
 
 schen Verkehrsunternehmern die beglaubigte Kopie der entsprechenden schweizerischen Lizenz sowie von beiden je nach Art des Dienstes die Genehmigung (oder
 eine beglaubigte Kopie davon) oder das Fahrtenblatt im Fahrzeug mitzuführen und
@@ -2897,9 +2923,10 @@ Art. 12
 
 Gegenseitige Amtshilfe und Sanktionen
 
-(1) Die zuständigen Behörden der Vertragsparteien leisten einander Amtshilfe bei
-der Durchführung und Überwachung der Bestimmungen dieses Anhangs. Sie tauschen Informationen über die gemäss Artikel 18 der Verordnung (EG) Nr.
-1071/200942 eingerichteten einzelstaatlichen Kontaktstellen aus.
+(1) Die zuständigen Behörden der Vertragsparteien leisten einander Amtshilfe
+bei der Durchführung und Überwachung der Bestimmungen dieses Anhangs. Sie
+tauschen Informationen über die gemäss Artikel 18 der Verordnung (EG)
+Nr. 1071/200943 eingerichteten einzelstaatlichen Kontaktstellen aus.
 (2) Die zuständigen Behörden der Vertragspartei, in deren Land der Verkehrsunternehmer ansässig ist, widerrufen die Gemeinschaftslizenz für die Verkehrsunternehmer der Europäischen Union oder die entsprechende Lizenz für die schweizerischen
 Verkehrsunternehmer, wenn der Lizenzinhaber:
 a)
@@ -2924,19 +2951,19 @@ nach Artikel 1 Ziffer 2.1 ohne entsprechende Genehmigung, können die zuständig
 Behörden der Vertragspartei, in deren Land der Verkehrsunternehmer ansässig ist,
 der den Verstoss begangen hat, insbesondere den Entzug der Gemeinschaftslizenz
 für die Verkehrsunternehmer der Europäischen Union oder der entsprechenden
-42
+43
+
+60
 
 Verordnung (EG) Nr. 1071/2009 des Europäischen Parlaments und des Rates vom
 21. Oktober 2009 zur Festlegung gemeinsamer Regeln für die Zulassung zum Beruf des
-Kraftverkehrsunternehmers und zur Aufhebung der Richtlinie 96/26/EG des Rates, ABl.
-L 300 vom 14.11.2009, S. 51; zuletzt geändert durch Verordnung (EU) Nr. 517/2013
-des Rates vom 13. Mai 2013, ABl. L 158 vom 10.6.2013, S. 1.
+Kraftverkehrsunternehmers und zur Aufhebung der Richtlinie 96/26/EG des Rates,
+ABl. L 300 vom 14.11.2009, S. 51; zuletzt geändert durch Verordnung (EU)
+Nr. 517/2013 des Rates vom 13. Mai 2013, ABl. L 158 vom 10.6.2013, S. 1.
 
-59
+Güter- und Personenverkehr auf Schiene und Strasse. Abk. mit der EG
 
 0.740.72
-
-Allgemeine Bestimmungen und kombinierter Verkehr
 
 schweizerischen Lizenz für die schweizerischen Verkehrsunternehmer oder den
 zeitlich befristeten und/oder teilweisen Entzug von beglaubigten Kopien der Gemeinschaftslizenz für die Verkehrsunternehmer der Europäischen Union oder der
@@ -2980,23 +3007,22 @@ Verkehrsunternehmern zuzurechnen sind und für die von den zuständigen Behörde
 eines Mitgliedstaats der Europäischen Union oder der Schweiz Sanktionen verhängt
 wurden, sowie jeder befristete oder dauerhafte Entzug der Gemeinschaftslizenz für
 die Verkehrsunternehmer der Europäischen Union bzw. der entsprechenden schweizerischen Lizenz für die schweizerischen Verkehrsunternehmer oder der beglaubigten Kopie der Gemeinschaftslizenz oder der entsprechenden schweizerischen Lizenz
-60
-
-Güter- und Personenverkehr auf Schiene und Strasse. Abk. mit der EG
-
-0.740.72
-
-in das einzelstaatliche elektronische Register der Kraftverkehrsunternehmen eingetragen werden. Einträge im Register, die einen befristeten oder dauerhaften Entzug
-einer Gemeinschaftslizenz für die Verkehrsunternehmer der Europäischen Union
-oder der entsprechenden schweizerischen Lizenz für die schweizerischen Verkehrsunternehmer betreffen, bleiben mindestens zwei Jahre in der Datenbank gespeichert;
-die Zweijahresfrist wird im Falle eines befristeten Entzugs ab dem Ablauf des Entzugszeitraums oder im Falle eines dauerhaften Entzugs ab dem Zeitpunkt des Entzugs berechnet.
-
 61
 
 0.740.72
 
 Allgemeine Bestimmungen und kombinierter Verkehr
 
+in das einzelstaatliche elektronische Register der Kraftverkehrsunternehmen eingetragen werden. Einträge im Register, die einen befristeten oder dauerhaften Entzug
+einer Gemeinschaftslizenz für die Verkehrsunternehmer der Europäischen Union
+oder der entsprechenden schweizerischen Lizenz für die schweizerischen Verkehrsunternehmer betreffen, bleiben mindestens zwei Jahre in der Datenbank gespeichert;
+die Zweijahresfrist wird im Falle eines befristeten Entzugs ab dem Ablauf des Entzugszeitraums oder im Falle eines dauerhaften Entzugs ab dem Zeitpunkt des Entzugs berechnet.
+
+62
+
+Güter- und Personenverkehr auf Schiene und Strasse. Abk. mit der EG
+
+0.740.72
 Anhang 8
 
 Verzeichnis der Bestimmungen in den bilateralen
@@ -3014,49 +3040,49 @@ Bedingungen
 
 Deutschland
 
-17.12.195343
+17.12.195344
 
 1.2.1954
 
 Österreich
 
-22.10.195844
+22.10.195845
 
 4.4.1959
 
 Belgien
 
-25.2.197545
+25.2.197546
 
 24.7.1975
 
 Dänemark
 
-27.8.198146
+27.8.198147
 
 25.3.1982
 
 Spanien
 
-23.1.196347
+23.1.196348
 
 21.8.1963
 
 Finnland
 
-16.1.198048
+16.1.198049
 
 28.5.1981
 
 Frankreich
 
-20.11.195149
+20.11.195150
 
 1.4.1952
 
 Griechenland
 
-08.08.197050
+08.08.197051
 
 6.9.1971
 
@@ -3074,7 +3100,7 @@ Irland
 
 Luxemburg
 
-17.5.197251
+17.5.197252
 
 1.6.1972
 
@@ -3091,16 +3117,14 @@ Art. 3 und 5
 Art. 2 und 3
 – ausdrückliche Genehmigung der
 anderen Vertragspartei
-– gemeinsames Einvernehmen
-(Gegenseitigkeit)
+– gemeinsames Einvernehmen (Gegenseitigkeit)
 Art. 3
 – nach nationalem Recht
 Kap. II
 – gemeinsames Einvernehmen
 – Wahrung der Gegenseitigkeit
 Art. 2
-– gemeinsames Einvernehmen
-(Gegenseitigkeit)
+– gemeinsames Einvernehmen (Gegenseitigkeit)
 Nach nationalem Recht (kein bilaterales
 Abkommen)
 Nach nationalem Recht (kein bilaterales
@@ -3108,7 +3132,6 @@ Abkommen)
 Art. 3
 – nach nationalem Recht
 
-43
 44
 45
 46
@@ -3117,8 +3140,7 @@ Art. 3
 49
 50
 51
-
-62
+52
 
 SR 0.741.619.136
 SR 0.741.619.163
@@ -3130,9 +3152,11 @@ SR 0.741.619.349.1
 SR 0.741.619.372
 SR 0.741.619.518
 
-Güter- und Personenverkehr auf Schiene und Strasse. Abk. mit der EG
+63
 
 0.740.72
+
+Allgemeine Bestimmungen und kombinierter Verkehr
 
 Land
 
@@ -3144,13 +3168,13 @@ Bedingungen
 
 Niederlande
 
-20.5.195252
+20.5.195253
 
 15.6.1952
 
 Portugal
 
-28.6.197353
+28.6.197354
 
 1.1.1974
 
@@ -3158,11 +3182,11 @@ Vereinigtes
 Königreich
 Schweden
 
-20.12.197454
+20.12.197455
 
 21.11.1975
 
-12.12.197355
+12.12.197356
 
 22.4.1974
 
@@ -3176,22 +3200,21 @@ betrifft nur den Güterverkehr)
 Art. 3
 – nach nationalem Recht
 
-52
 53
 54
 55
+56
+
+64
 
 SR 0.741.619.636
 SR 0.741.619.654
 SR 0.741.619.367
 SR 0.741.619.714
 
-63
+Güter- und Personenverkehr auf Schiene und Strasse. Abk. mit der EG
 
 0.740.72
-
-Allgemeine Bestimmungen und kombinierter Verkehr
-
 Anhang 9
 
 Anhang zur Qualität der Dienste im Eisenbahn- und
@@ -3199,14 +3222,11 @@ kombinierten Verkehr
 Damit die Schweiz von den in Artikel 46 des Abkommens genannten Schutzmassnahmen Gebrauch machen kann, müssen folgende Voraussetzungen erfüllt sein:
 1. Der mittlere Preis im Eisenbahn- oder kombinierten Verkehr durch die Schweiz
 liegt nicht über den Kosten eines Fahrzeugs mit einem höchstzulässigen Gesamtgewicht von 40 t bei einer alpenquerenden Strecke von 300 km. Insbesondere liegt
-der mittlere Preis für den begleiteten kombinierten Verkehr («Rollende Landstrasse») nicht über den Kosten der Strasse (Strassenbenutzungsgebühren und variable
-Kosten).
+der mittlere Preis für den begleiteten kombinierten Verkehr («Rollende Landstrasse») nicht über den Kosten der Strasse (Strassenbenutzungsgebühren und variable Kosten).
 2. Die Schweiz hat Massnahmen ergriffen, um die Wettbewerbsfähigkeit des kombinierten und des Eisenbahngüterverkehrs durch die Schweiz zu verbessern.
 3. Die Parameter zur Bewertung der Wettbewerbsfähigkeit des kombinierten und
 des Eisenbahngüterverkehrs umfassen mindestens:
 –
-
-64
 
 Abstimmung der Fahrpläne und Geschwindigkeiten auf die Bedürfnisse der
 Benutzer
@@ -3223,9 +3243,12 @@ Erfüllung der Qualitätsziele und Ausgleich für die Benutzer bei Nichteinhaltu
 
 Buchungsbedingungen.
 
-Güter- und Personenverkehr auf Schiene und Strasse. Abk. mit der EG
+65
 
 0.740.72
+
+Allgemeine Bestimmungen und kombinierter Verkehr
+
 Anhang 10
 
 Anwendungsmodalitäten für die Gebühren
@@ -3236,11 +3259,11 @@ in Artikel 40 vorgesehenen Gebühren wie folgt erhoben:
 die Schweiz verlaufen, werden die Gebühren im Verhältnis zu der tatsächlich in der Schweiz zurückgelegten Wegstrecke berechnet.
 (b) Die Gebühren werden entsprechend der Gewichtsklasse des Fahrzeugs berechnet.
 
-65
+66
+
+Güter- und Personenverkehr auf Schiene und Strasse. Abk. mit der EG
 
 0.740.72
-
-Allgemeine Bestimmungen und kombinierter Verkehr
 
 Schlussakte
 
@@ -3279,18 +3302,18 @@ zu Artikel 38 Absatz 6
 Die Vertragsparteien erklären, dass die Bestimmungen des Artikels 38 Absatz 6 die
 Anwendung des in der Schweiz geltenden Bundesfinanzausgleichssystems unberührt
 lassen.
-66
-
-Güter- und Personenverkehr auf Schiene und Strasse. Abk. mit der EG
+67
 
 0.740.72
+
+Allgemeine Bestimmungen und kombinierter Verkehr
 
 Gemeinsame Erklärung
 über künftige zusätzliche Verhandlungen
 Die Europäische Gemeinschaft und die Schweizerische Eidgenossenschaft erklären,
 dass sie beabsichtigen, Verhandlungen aufzunehmen im Hinblick auf den Abschluss
 von Abkommen in Bereichen von gemeinsamem Interesse wie der Aktualisierung
-des Protokolls 256 des Freihandelsabkommens von 1972 und der Beteiligung der
+des Protokolls 257 des Freihandelsabkommens von 1972 und der Beteiligung der
 Schweiz an bestimmten Gemeinschaftsprogrammen in den Bereichen Bildung,
 Jugend, Medien, Statistik und Umwelt. Diese Verhandlungen sollten bald nach
 Abschluss der derzeitigen bilateralen Verhandlungen vorbereitet werden.
@@ -3317,24 +3340,24 @@ Beratende Ausschüsse über Flugstrecken und die Anwendung der Wettbewerbsregeln
 
 Diese Ausschüsse treten ohne die Vertreter der Schweiz zu Abstimmungen zusammen.
 Was die übrigen Ausschüsse betrifft, die Bereiche behandeln, die unter diese Abkommen fallen und in denen die Schweiz den gemeinschaftlichen Besitzstand übernommen hat oder gleichwertige Rechtsvorschriften anwendet, so wird die Kommission die schweizerischen Sachverständigen gemäss der Regelung des Artikels 100
-EWR-Abkommen57 konsultieren.
+EWR-Abkommen58 konsultieren.
 
 Erklärung der Schweiz
 über die Verwendung der Kontingente (40 t)
 Die Schweiz erklärt, dass höchstens 50 % der in Artikel 8 des Abkommens vorgesehenen Kontingente für schweizerische Fahrzeuge, deren tatsächliches Gesamtgewicht nicht mehr als 40 t beträgt, für Beförderungen bei der Einfuhr, Ausfuhr und
 Durchfuhr verwendet werden.
 
-56
 57
+58
+
+68
 
 SR 0.632.401.2
 BBl 1992 IV 668
 
-67
+Güter- und Personenverkehr auf Schiene und Strasse. Abk. mit der EG
 
 0.740.72
-
-Allgemeine Bestimmungen und kombinierter Verkehr
 
 Erklärung der EG
 über die Verwendung der Kontingente (40 t)
@@ -3353,8 +3376,7 @@ Erklärung der Schweiz über die Erleichterung
 der Zollabfertigung (Art. 43 Abs. 1)
 Um die Zollabfertigung an den Strassengrenzübergangsstellen zwischen der Europäischen Union und der Schweiz zu erleichtern, verpflichtet sich die Schweiz, die
 nachstehenden Massnahmen anzunehmen, die im Laufe des Jahres 1999 von dem im
-Rahmen des Abkommens von 1992 eingesetzten Gemeinsamen Ausschuss als
-Priorität verabschiedet werden:
+Rahmen des Abkommens von 1992 eingesetzten Gemeinsamen Ausschuss als Priorität verabschiedet werden:
 In Zusammenarbeit mit den Zollämtern ihrer Nachbarländer sorgt die Schweiz dafür,
 dass die Geschäftszeiten der Zollämter an den wichtigsten Grenzübergangsstellen
 lang genug sind, um zu gewährleisten, dass die Lastkraftwagen ihre Fahrt durch die
@@ -3368,4 +3390,10 @@ den Grenzübertritt zwischen der Schweiz und der Europäischen Union bis zum
 ersten bis zum Verlassen des zweiten Zollamts) von 30 Minuten einführen und
 danach aufrechterhalten.
 
-68
+69
+
+0.740.72
+
+70
+
+Allgemeine Bestimmungen und kombinierter Verkehr
