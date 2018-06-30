@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "901.111"
 title: "Verordnung über den Beirat der Wirtschaftsförderung"
 lang: "fr"
-version: "2003-05-01"
-source: "https://www.lexfind.ch/tolv/101378/fr"
+version: "2018-07-01"
+source: "https://www.lexfind.ch/tolv/101381/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19760"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Ordonnance
 concernant le Collège de la Promotion économique
-du 05.11.1997 (état au 01.05.2003)
+du 05.11.1997 (état au 01.07.2018)
 
 Le Conseil-exécutif du canton de Berne,
 vu l'article 16 de la loi du 12 mars 1997 sur le développement de l'économie 1)
@@ -48,21 +48,16 @@ Composition
 Le collège comprend cinq à sept membres.
 2
 
-Il réunit en son sein des professionnels en activité choisis parmi les
-entrepreneurs et les employés ainsi que les milieux scientifiques et bancaires.
+Il réunit en son sein des professionnels en activité choisis parmi les entrepreneurs et les employés ainsi que les milieux scientifiques et bancaires.
+3
+
+La Direction de l’économie publique octroie au Conseil du Jura bernois et au
+Conseil des affaires francophones du district bilingue de Bienne le droit de proposer en priorité un candidat ou une candidate. *
 Art. 3
 Nomination
 1
-Le Conseil-exécutif nomme le collège pour une durée de quatre ans sur
-proposition de la Direction de l'économie publique.
-Art. 4
-Séances
-1
-L'Office de l'économie bernoise préside les séances et gère le secrétariat. *
-2
+Le Conseil-exécutif nomme le collège pour une durée de quatre ans sur proposition de la Direction de l'économie publique.
 
-Des personnes issues de l'administration et des spécialistes externes peuvent
-également être appelés à participer aux séances.
 1)
 
 RSB 901.1
@@ -73,6 +68,14 @@ RSB 901.1
 
 2
 
+Art. 4
+Séances
+1
+L'Office de l'économie bernoise préside les séances et gère le secrétariat. *
+2
+
+Des personnes issues de l'administration et des spécialistes externes peuvent
+également être appelés à participer aux séances.
 Art. 5
 Indemnités
 1
@@ -86,10 +89,8 @@ Les actes législatifs suivants sont abrogés:
 1.
 2.
 
-ordonnance du 17 mars 1993 concernant l'exécution des mesures de
-promotion de l'économie,
-règlement du 22 mars 1989 de la Commission consultative pour le
-développement de l'économie.
+ordonnance du 17 mars 1993 concernant l'exécution des mesures de promotion de l'économie,
+règlement du 22 mars 1989 de la Commission consultative pour le développement de l'économie.
 
 Art. 7
 Entrée en vigueur
@@ -110,11 +111,12 @@ Tableau des modifications par date de décision
 Décision
 05.11.1997
 26.02.2003
+23.05.2018
 
-Entrée en
-vigueur
+Entrée en vigueur
 01.01.1998
 01.05.2003
+01.07.2018
 
 Elément
 
@@ -124,12 +126,15 @@ Référence ROB
 
 Texte législatif
 Art. 4 al. 1
+Art. 2 al. 3
 
 première version
 modifié
+introduit
 
 97-116
 03-31
+18-043
 
 901.111
 
@@ -141,14 +146,16 @@ Elément
 Décision
 
 Texte législatif
+Art. 2 al. 3
 Art. 4 al. 1
 
 05.11.1997
+23.05.2018
 26.02.2003
 
-Entrée en
-vigueur
+Entrée en vigueur
 01.01.1998
+01.07.2018
 01.05.2003
 
 Modification
@@ -156,7 +163,9 @@ Modification
 Référence ROB
 
 première version
+introduit
 modifié
 
 97-116
+18-043
 03-31
