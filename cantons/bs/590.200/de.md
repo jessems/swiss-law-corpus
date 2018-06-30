@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "590.200"
 title: "Verordnung über die von der Feuerwehr zu erhebenden Gebühren"
 lang: "de"
-version: "2013-09-08"
-source: "https://www.lexfind.ch/tolv/11217/de"
+version: "2018-07-01"
+source: "https://www.lexfind.ch/tolv/11223/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2941"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Gebühren der Feuerwehr: Verordnung
 
 Verordnung über die von der Feuerwehr zu erhebenden
 Gebühren (FWGeV)
-Vom 3. September 2013 (Stand 8. September 2013)
+Vom 3. September 2013 (Stand 1. Juli 2018)
 Der Regierungsrat des Kantons Basel-Stadt,
 gestützt auf § 4 des Gesetzes über die Verwaltungsgebühren vom 9.
 März 1972 1) und auf die Verordnung zum Gesetz über die Verwaltungsgebühren vom 20. Juni 1972 2) sowie § 4 des Gesetzes betreffend
@@ -39,7 +39,8 @@ Fr. 120 / 30
 Personal der Mannschaft
 Fr. 108 / 27
 4.
-Administrative Mitarbeiter/Mitarbeiterin
+Administrative
+Mitarbeiter/Mitarbeiterin
 Fr. 108 / 27
 2
 Fahrzeuge, Anhänger, Wechselladebehälter (ohne Personalkosten)
@@ -92,9 +93,6 @@ Beiboot zu Feuerlöschboot
 10.1.
 Grundgebühr pro Einsatz
 Fr. 100
-10.2.
-pro angefangene 1/4 Stunde
-Fr. 25
 1
 
 SG 153.800.
@@ -107,10 +105,12 @@ SG 590.100.
 1
 
 590.200
-11.
 
 Feuerwehr / Feuerpolizei
 
+10.2.
+pro angefangene 1/4 Stunde
+Fr. 25
 Mehrzweckboot
 11.1.
 Grundgebühr pro Einsatz
@@ -124,14 +124,13 @@ Retablierungen/Revisionen
 Pumpe/Sauger
 pro Stk. und Einsatz Fr. 40
 13.
-Chemikalien Pumpe/Sauger
-pro Stk. und Einsatz Fr. 100
+Chemikalien Pumpe/Saugerpro Stk. und Einsatz Fr. 100
 14.
 Chemievollschutzanzug
-pro Stk. und Einsatz Fr. 800
+pro Stk. und Einsatz Fr.
+800
 15.
-Chemieschutzanzug leicht
-pro Stk. und Einsatz Fr. 50
+Chemieschutzanzug leichtpro Stk. und Einsatz Fr. 50
 16.
 Atemschutzgeräte
 Fr. 55
@@ -153,8 +152,7 @@ Automatische Gefahrenmeldeanlagen (GMA)
 Erstellung eines Einsatzplanes
 pro Std. Fr. 108
 22.
-Anschluss inkl. Datenaufnahme
-Pauschale einmalig Fr. 500
+Anschluss inkl. DatenaufnahmePauschale einmalig Fr. 500
 23.
 Schlüsseldepot
 jährlich pauschal Fr. 200
@@ -162,7 +160,8 @@ jährlich pauschal Fr. 200
 Fehlalarmeinsatz bei GMA
 pauschal Fr. 1'500
 24.1.
-nach 30 Min. Wartezeit pro angef. 1/4 Std.
+nach 30 Min. Wartezeit pro angef. 1/4
+Std.
 Fr. 375
 25.
 Abnahme einer GMA
@@ -175,8 +174,7 @@ Instruktion Handfeuerlöscher
 bis 10 teilnehmende Personen
 Fr. 1'400
 26.2.
-ab 11. teilnehmende Person pro zusätzliche Person Fr.
-50
+ab 11. teilnehmende Person prozusätzliche Person Fr. 50
 27.
 Führungen Wache
 27.1.
@@ -217,7 +215,16 @@ ganzer Tag
 31.2.
 halber Tag
 (4 Std.) pauschal Fr. 200
+11.
+
+2
+
+Gebühren der Feuerwehr: Verordnung
+
+590.200
+
 32.
+
 Theoriesaal klein
 32.1.
 ganzer Tag
@@ -240,29 +247,33 @@ gemäss Rechnung des Lieferanten
 Insektenbekämpfung pro Einsatz
 pauschal Fr. 150
 37.
-Feuersicherheitswachen nach Aufwand gemäss Abs. 1 und 2
+Feuersicherheitswachen
+nach Aufwand gemäss
+Abs. 1 und 2
 38.
 Unfugalarm
-nach Aufwand gemäss Abs. 1 und 2
-
+nach Aufwand gemäss Abs. 1 und
 2
-
-Gebühren der Feuerwehr: Verordnung
-
 39.
-40.
-41.
-§ 2
-
-590.200
-
-Abnahme von bewilligungspflichtigen In- und Outdoor
-Feuerwerken
+Abnahme von bewilligungspflichtigen In- und
+Outdoor Feuerwerken
 nach Aufwand
+40.
 Beratungen und Vorträge
 nach Aufwand
+41.
 Evakuierungsübungen
 nach Aufwand
+§ 1a 4)
+
+Sport- und Konzertveranstaltungen
+
+Leistungen der Feuerwehr im Zusammenhang mit Sport- und Konzertveranstaltungen werden nach Massgabe von § 18 Abs. 1 Ziff. 7 der
+Verordnung betreffend die Kantonspolizei des Kantons BaselStadt (Polizeiverordnung, PolV) vom 3. Juni 1997 in Rechnung gestellt.
+1
+
+§ 2
+
 Gebührenbefreiung
 
 Für folgende Hilfe- und Dienstleistungen werden gestützt auf § 4
@@ -282,7 +293,8 @@ Transporte für Museen des Kantons Basel-Stadt
 
 Kaution
 
-Die Feuerwehr kann eine Kaution im Betrag der mutmasslich zu erwartenden Gebührenhöhe erheben, wenn die Bezahlung der Gebühren als nicht gesichert erscheint oder wenn die gebührenpflichtige Person keinen Wohnsitz in der Schweiz hat.
+Die Feuerwehr kann eine Kaution im Betrag der mutmasslich zu erwartenden Gebührenhöhe erheben, wenn die Bezahlung der Gebühren als nicht gesichert erscheint oder wenn die gebührenpflichtige
+Person keinen Wohnsitz in der Schweiz hat.
 1
 
 § 4
@@ -292,7 +304,18 @@ Verzugszins, Mahngebühren
 Die Zahlungsfrist von Gebühren beträgt 30 Tage.
 2
 Nach Ablauf der Zahlungsfrist kann ein Verzugszins von 5% erhoben werden.
+1
+
+4)
+
+Eingefügt am 29. August 2017, in Kraft seit 1. Juli 2018 (KB 02.09.2017)
+
 3
+
+590.200
+
+Feuerwehr / Feuerpolizei
+
 Für nicht rechtzeitig bezahlte Gebühren können Mahngebühren und
 Umtriebsgebühren für Inkassomassnahmen erhoben werden. Diese
 betragen:
@@ -307,13 +330,13 @@ Umtriebsgebühr für Inkassomassnahmen
 Fr. 50
 4
 Vorbehalten bleibt die Einforderung weiterer Gebühren im Zusammenhang mit Betreibungsverfahren.
-1
+3
 
-Diese Verordnung ist zu publizieren. Sie wird sofort wirksam. 4)
+Diese Verordnung ist zu publizieren. Sie wird sofort wirksam. 5)
 
-4)
+5)
+
+4
 
 Wirksam seit 8. 9. 2013. Diese Verordnung ersetzt die Verordnung über die
 von der Feuerwehr zu erhebenden Gebühren vom 30. 4. 2002.
-
-3
