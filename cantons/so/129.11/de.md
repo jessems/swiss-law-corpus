@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "129.11"
 title: "Notariatsverordnung"
 lang: "de"
-version: "2016-01-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/129.11/versions/4483/show_as_json"
+version: "2018-07-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/129.11/versions/4732/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15638"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Notariatsverordnung
 
-Vom 21.08.1959 (Stand 01.01.2016)
+Vom 21.08.1959 (Stand 01.07.2018)
 
 Der Regierungsrat des Kantons Solothurn
 
@@ -39,7 +39,7 @@ beschliesst:
 
 ###### § 4 IV. Bewilligung zur Berufsausübung
 
-<sup>1</sup> Die Bewilligung zur Ausübung des Berufes als Notar wird vom Regierungsrat erteilt.
+<sup>1</sup> Die Bewilligung zur Ausübung des Berufes als Notar wird vom Regierungsrat erteilt. Das entsprechende Gesuch ist schriftlich bei der Staatskanzlei einzureichen.\*
 
 <sup>2</sup> Die Bewilligung erhält, wer
 
@@ -628,6 +628,7 @@ GS 81, 168
 | 19.10.2015 | 01.01.2016 | § 60 Abs. 3 | eingefügt | GS 2015, 49 |
 | 19.10.2015 | 01.01.2016 | § 60<sup>bis</sup> | eingefügt | GS 2015, 49 |
 | 19.10.2015 | 01.01.2016 | § 66<sup>bis</sup> | eingefügt | GS 2015, 49 |
+| 24.04.2018 | 01.07.2018 | § 4 Abs. 1 | geändert | GS 2018, 8 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -635,6 +636,7 @@ GS 81, 168
 |---|---|---|---|---|
 | Erlass | 21.08.1959 | 06.11.1959 | Erstfassung | GS 81, 168 |
 | § 1 Abs. 1 | 27.11.1979 | 01.01.1980 | geändert | - |
+| § 4 Abs. 1 | 24.04.2018 | 01.07.2018 | geändert | GS 2018, 8 |
 | § 4 Abs. 2, g) | 25.09.2012 | 01.01.2013 | geändert | GS 2012, 69 |
 | § 4 Abs. 3 | 09.11.2010 | 01.02.2011 | aufgehoben | - |
 | § 4<sup>bis</sup> | 25.09.2012 | 01.01.2013 | eingefügt | GS 2012, 69 |
