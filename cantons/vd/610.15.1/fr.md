@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "610.15.1"
 title: "RÈGLEMENT d'application de la loi du 22 février 2005 sur les subventions"
 lang: "fr"
-version: "2017-01-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/e2e4529f-8644-4a1c-81c1-9940f7534c45/html"
+version: "2018-07-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/a7b0e370-2ea8-4ad6-abde-ed6211678d6b/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24075"
 format: "portal-html"
 ---
@@ -42,6 +42,8 @@ arrête
 ###### Art. 3 Octroi de la subvention[^2]
 
 <sup>1</sup> Un système de contrôle interne est mis en place par l'autorité compétente pour l'octroi de la subvention.
+
+<sup>2</sup> L'autorité compétente pour l'octroi de subventions dès 5 millions de francs doit s'assurer que l'entité subventionnée a effectué l'autocontrôle de l'égalité salariale entre les femmes et les hommes selon une méthode éprouvée, par exemple l'outil "Logib" mis à disposition gratuitement par le Bureau fédéral de l'égalité entre les femmes et les hommes.
 
 ###### Art. 4 Contenu de la convention (art. 13 Lsubv)
 
