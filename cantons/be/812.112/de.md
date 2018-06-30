@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "812.112"
 title: "Spitalversorgungsverordnung"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/105475/de"
+version: "2018-07-01"
+source: "https://www.lexfind.ch/tolv/105477/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20136"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 812.112
 
 Spitalversorgungsverordnung (SpVV)
-vom 23.10.2013 (Stand 01.01.2017)
+vom 23.10.2013 (Stand 01.07.2018)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 4, Artikel 5, Artikel 39 Absatz 2, Artikel 54 Absatz 3, Artikel
@@ -33,6 +33,10 @@ Wahl
 Der Regierungsrat wählt auf Antrag der Gesundheits- und Fürsorgedirektion
 die Präsidentinnen oder Präsidenten der Kommissionen. Die Direktorin oder
 der Direktor der Gesundheits- und Fürsorgedirektion wählt die weiteren Mitglieder.
+1a
+
+Der Bernjurassische Rat und der Rat für französischsprachige Angelegenheiten des zweisprachigen Amtsbezirks Biel werden vorgängig zu den Mitgliedern
+aus dem Berner Jura oder aus dem Verwaltungskreis Biel/Bienne konsultiert. *
 2
 
 Die Amtsdauer beträgt vier Jahre. Die Mitglieder sind wiederwählbar.
@@ -49,11 +53,7 @@ Das Spitalamt führt das Sekretariat der Kommissionen.
 
 Es erstellt insbesondere über jede Kommissionssitzung ein Protokoll mit den
 Beschlüssen und wichtigsten Erwägungen.
-3
 
-Jede Kommission gibt sich ein Geschäftsreglement und regelt insbesondere
-die Sitzungshäufigkeit, die Stellvertretung der Präsidentin oder des Präsidenten, das Abstimmungsverfahren, den Ausstand von Mitgliedern und den Beizug
-von Sachverständigen.
 1)
 
 BSG 812.11
@@ -64,11 +64,16 @@ BSG 812.11
 
 2
 
+3
+
+Jede Kommission gibt sich ein Geschäftsreglement und regelt insbesondere
+die Sitzungshäufigkeit, die Stellvertretung der Präsidentin oder des Präsidenten, das Abstimmungsverfahren, den Ausstand von Mitgliedern und den Beizug
+von Sachverständigen.
 Art. 3
 Entschädigung
 1
 Die Entschädigung richtet sich nach der Verordnung vom 2. Juli 1980 über die
-Taggelder und Reiseentschädigungen der Mitglieder staatlicher Kommissionen2).
+Taggelder und Reiseentschädigungen der Mitglieder staatlicher Kommissionen1).
 2
 
 Die Entschädigung für beigezogene Sachverständige wird von der Gesundheits- und Fürsorgedirektion auf Antrag der Kommission festgesetzt und getragen.
@@ -99,12 +104,7 @@ der Spitalversorgung, insbesondere betreffend gesamtschweizerischen und internat
 Art. 6
 1
 Die Kommission Psychiatrie besteht aus 15 bis 20 stimmberechtigten Mitgliedern.
-2
-
-Ihr gehören insbesondere Vertreterinnen und Vertreter der Institutionen der
-Psychiatrieversorgung, der Patientenorganisationen, weiterer Fachbereiche sowie der Gesundheits- und Fürsorgedirektion an.
-
-2)
+1)
 
 BSG 152.256
 
@@ -112,6 +112,10 @@ BSG 152.256
 
 812.112
 
+2
+
+Ihr gehören insbesondere Vertreterinnen und Vertreter der Institutionen der
+Psychiatrieversorgung, der Patientenorganisationen, weiterer Fachbereiche sowie der Gesundheits- und Fürsorgedirektion an.
 3
 
 Die Kommission Psychiatrie nimmt Stellung zu Fragen der Psychiatrieversorgung, insbesondere betreffend gesamtschweizerischen und internationalen
@@ -141,7 +145,8 @@ einen Leistungsvertrag zur Führung einer Ombudsstelle ab.
 Art. 9
 Aufgaben
 1
-Die Ombudsstelle vermittelt zwischen den Beteiligten, schlägt einvernehmliche Lösungen vor, kann Empfehlungen aussprechen und informiert die Gesundheits- und Fürsorgedirektion, wenn sie behördliche Massnahmen als angezeigt erachtet.
+Die Ombudsstelle vermittelt zwischen den Beteiligten, schlägt einvernehmliche Lösungen vor, kann Empfehlungen aussprechen und informiert die Gesundheits- und Fürsorgedirektion, wenn sie behördliche Massnahmen als
+angezeigt erachtet.
 2
 
 Sie kann mit dem Einverständnis der Patientin oder des Patienten Einblick in
@@ -152,15 +157,16 @@ Kontaktaufnahme
 1
 Patientinnen und Patienten von Listenspitälern, Listengeburtshäusern oder
 Leistungserbringern des Rettungswesens können sich im Fall einer Beanstandung schriftlich oder mündlich an die Ombudsstelle wenden.
+
+812.112
+
+4
+
 2
 
 Bei Personen, die ihre Rechte nicht selber wahrnehmen können, steht das
 Recht gemäss Absatz 1 den ihnen nahestehenden Personen oder der mit ihrer
 gesetzlichen Vertretung betrauten Person zu.
-
-812.112
-
-4
 
 3 Spitalversorgung
 3.1 Finanzkontrolle
@@ -198,20 +204,23 @@ geeigneter Qualitätsindikatoren in den Bereichen Akutsomatik, Psychiatrie
 und Rehabilitation.
 4
 Für die Ergebnisqualität gilt Absatz 3 Buchstabe b sinngemäss.
-Art. 11c * Wirtschaftlichkeit
-1
-Die Wirtschaftlichkeit der Leistungserbringung beurteilt sich insbesondere anhand von
-a
-b
+
 1)
 
-schweregradbereinigten Fallkostenvergleichen im Bereich Akutsomatik,
-Kostenvergleichen in den Bereichen Psychiatrie und Rehabilitation.
 BSG 622.1
 
 5
 
 812.112
+
+Art. 11c * Wirtschaftlichkeit
+1
+Die Wirtschaftlichkeit der Leistungserbringung beurteilt sich insbesondere anhand von
+a
+b
+
+schweregradbereinigten Fallkostenvergleichen im Bereich Akutsomatik,
+Kostenvergleichen in den Bereichen Psychiatrie und Rehabilitation.
 
 Art. 11d * Zugang
 1
@@ -242,35 +251,36 @@ durch folgende Instrumente gewährleistet:
 a
 b
 c
+d
+
+1)
 
 die Versorgungsplanung,
 die Spital- und Geburtshausliste,
 die Genehmigung und Festsetzung von Tarifen nach dem Bundesgesetz
 vom 18. März 1994 über die Krankenversicherung (KVG)1),
-d
 die Beiträge nach SpVG.
+
+SR 832.10
+
+812.112
+
+6
+
 2
+
 Für die Eigentümerstrategie des Kantons als Aktionär legt der Regierungsrat
 insbesondere fest:
 a
 b
 c
-
-1)
+d
 
 die Anforderungen an die versorgungs-, finanz- und personalpolitischen
 Ziele der Aktiengesellschaft,
 die Mindestbeteiligung des Kantons an der Aktiengesellschaft und die Verkaufsbedingungen für seine Aktien,
 die Rahmenbedingungen für die Beteiligung der Aktiengesellschaft an
 anderen Gesellschaften,
-
-SR 832.10
-
-812.112
-d
-
-6
-
 die Anforderungen an die Organisation der Aktiengesellschaft, insbesondere betreffend Ausgestaltung der Statuten, Profil der Verwaltungsratsmitglieder und Bezeichnung der Revisionsstelle.
 
 3.3 Administrative Zuordnung der Universitätsspitäler *
@@ -306,24 +316,24 @@ die beiden Direktorinnen oder Direktoren Lehre und Forschung der Universitätssp
 Im Fakultätskollegium der medizinischen Fakultät sitzen als Mitglieder ein *
 a
 b
-c
-d
-e
 
 die beiden Vorsitzenden der Geschäftsleitung der Universitätsspitäler,
 die beiden ärztlichen Direktorinnen oder Direktoren der Universitätsspitäler,
-die beiden Direktorinnen oder Direktoren Lehre und Forschung der Universitätsspitäler,
-ein Mitglied des jeweiligen Verwaltungsrats der Universitätsspitäler, wobei
-das Wahlrecht dem jeweiligen Verwaltungsrat zusteht und
-zwei an den Universitätsspitälern tätige Assistenzärztinnen oder Assistenzärzte sowie zwei an den Universitätsspitälern tätige Oberärztinnen
-oder Oberärzte, wobei das Wahlrecht den Universitätsspitälern zusteht.
 
 7
 
 812.112
 
-7
+c
 
+die beiden Direktorinnen oder Direktoren Lehre und Forschung der Universitätsspitäler,
+d
+ein Mitglied des jeweiligen Verwaltungsrats der Universitätsspitäler, wobei
+das Wahlrecht dem jeweiligen Verwaltungsrat zusteht und
+e
+zwei an den Universitätsspitälern tätige Assistenzärztinnen oder Assistenzärzte sowie zwei an den Universitätsspitälern tätige Oberärztinnen
+oder Oberärzte, wobei das Wahlrecht den Universitätsspitälern zusteht.
+7
 Soweit an den Sitzungen des Senats der Universität Traktanden anstehen,
 die sich auf eines der beiden Universitätsspitäler auswirken, nimmt die Verwaltungsratspräsidentin oder der Verwaltungsratspräsident des jeweiligen Universitätsspitals beratend an diesen Sitzungen teil. *
 8
@@ -352,6 +362,11 @@ Art. 15b * 2. Massnahmen
 1
 Die Listenspitäler gewährleisten durch geeignete Massnahmen allen Patientinnen und Patienten sowie ihren Angehörigen unabhängig von ihrer Religion
 den Zugang zu seelsorglichen Leistungen.
+
+812.112
+
+8
+
 Art. 16
 Rechnungslegungsstandard
 1
@@ -363,10 +378,6 @@ c
 General Accepted Accounting Principles (GAAP FER) der Stiftung für Fachempfehlungen zur Rechnungslegung,
 International Financial Reporting Standards (IFRS) des International Accounting Standards Board (IASB),
 International Public Sector Accounting Standards (IPSAS) des International Public Sector Accounting Standards Board (IPSASB).
-
-812.112
-
-8
 
 Art. 17
 Kostenrechnungsstandard
@@ -413,6 +424,11 @@ Sie liefern die nach den Absätzen 1 bis 3 erhobenen Daten innert der in Anhang 
 
 Das Spitalamt organisiert und finanziert die Ersterhebung der Daten über den
 Zustand der Gebäude.
+
+9
+
+812.112
+
 Art. 19
 3. Auswertung *
 1
@@ -425,10 +441,6 @@ Die Gesundheits- und Fürsorgedirektion fasst ihre Erkenntnisse aus der Auswertu
 
 Sie bringt diesen Bericht dem Regierungsrat zur Kenntnis und pflegt auf dessen Grundlage mit den einzelnen Listenspitälern und Listengeburtshäusern
 den Dialog, damit diese ihre Investitionsstrategie gegebenenfalls anpassen.
-
-9
-
-812.112
 
 3.6 Finanzierung
 3.6.1 Pauschale Abgeltung *
@@ -462,16 +474,21 @@ Pauschalen
 Die Gesundheits- und Fürsorgedirektion kann den Listenspitälern für jede einzelne Leistung nach Artikel 20a Absatz 2 eine Pauschale pro Stunde entrichten.
 2
 
-Die Pauschale wird berechnet aus
-
 a
 b
 c
-d
 
+Die Pauschale wird berechnet aus
 den Lohnkosten,
 dem standardisierten prozentualen Zuschlag,
 dem Zuschlag für Support- und Managementkosten,
+
+812.112
+
+10
+
+d
+
 dem Zuschlag für Aus- und Weiterbildungskosten, die im Zusammenhang
 mit einem anerkannten Lehrgang entstehen.
 3
@@ -481,16 +498,11 @@ Art. 20c * 2. Lohnkosten
 1
 Die Lohnkosten werden in folgenden Schritten berechnet:
 a
-
-Die Listenspitäler können als Lohnkosten die von ihnen bezahlten Bruttojahreslöhne pro Berufsgruppe in die Berechnung eingeben.
-
-812.112
 b
 c
 d
 
-10
-
+Die Listenspitäler können als Lohnkosten die von ihnen bezahlten Bruttojahreslöhne pro Berufsgruppe in die Berechnung eingeben.
 Die Bruttojahreslöhne pro Berufsgruppe werden nach den Anteilen der
 Listenspitäler an der gesamten ambulanten Leistungserbringung gewichtet.
 Der Stundenlohn pro Berufsgruppe ergibt sich aus den gewichteten Bruttojahreslöhnen pro Berufsgruppe nach Buchstabe b dividiert durch die
@@ -515,6 +527,10 @@ innerhalb einer Standardabweichung ermittelt.
 Die Lohnkosten pro Stunde für eine einzelne Leistung werden um den
 Mittelwert nach Buchstabe c erhöht.
 
+11
+
+812.112
+
 Art. 20e * 4. Zuschlag für Support- und Managementkosten
 1
 Der Zuschlag für Support- und Managementkosten wird in folgenden Schritten berechnet:
@@ -528,10 +544,6 @@ Zeit ermittelt, die auf die Erbringung der gesamten Leistungen nach Artikel
 Die Lohnkosten pro Stunde für eine einzelne Leistung einschliesslich des
 standardisierten prozentualen Zuschlags für diese Leistung werden um
 den prozentualen Anteil nach Buchstabe a erhöht.
-
-11
-
-812.112
 
 Art. 20f * 5. Zuschlag für Aus- und Weiterbildungskosten
 1
@@ -568,33 +580,33 @@ Die Gesundheits- und Fürsorgedirektion kann den Listenspitälern Pauschalen
 für folgende Leistungen entrichten:
 a
 b
+
+von Dritten erbrachte Übersetzungsleistungen,
+Schultransportleistungen,
+
+812.112
+
+12
+
 c
 d
 e
 
-von Dritten erbrachte Übersetzungsleistungen,
-Schultransportleistungen,
 Notfall- und Bereitschaftsdienste,
 von einer Patientin oder einem Patienten nicht bezogene Leistungen,
 innerhalb der Tagesklinik erbrachte Rapportleistungen.
 2
 Die Pauschale pro Stunde für Übersetzungsleistungen beträgt
 a
-b
-c
 
 112 Franken für die Listenspitäler, deren Hauptstandort in den Städten
 Bern, Biel oder Thun liegt,
+b
 160 Franken für die Listenspitäler in der Umgebung von Interlaken und
 Meiringen,
+c
 131 Franken für die übrigen Listenspitäler.
-
-812.112
-
-12
-
 3
-
 Die Pauschale, die pro Pflegetag in der tagesklinischen Kinder- und Jugendpsychiatrie für Schultransportleistungen entrichtet werden kann, berechnet sich
 aus den Transportkosten des Listenspitals, die im Vorjahr anfielen, abzüglich
 der Erträge für die erbrachten Transportleistungen, die das Listenspital für das
@@ -628,21 +640,23 @@ Spital rund um die Uhr einsatzbereit sind.
 5
 Die Pauschale für nicht bezogene Leistungen beträgt
 a
+b
 
 einen Viertel der nach Artikel 20b bis 20f berechneten Pauschale für die
 bereitgestellte ambulante Leistung,
-b
 die Hälfte der nach Artikel 20b bis 20f berechneten Pauschale für die bereitgestellte tagesklinische Leistung.
+
+13
+
+812.112
+
 6
+
 Die Pauschale, die der Kanton pro Pflegetag in der Tagesklinik für Rapportleistungen entrichtet, berechnet sich analog nach Artikel 20b bis 20f aus den
 durchschnittlichen Kosten aller Listenspitäler pro Pflegetag.
 7
 
 Die Pauschalen werden in der Regel alle drei Jahre neu berechnet.
-
-13
-
-812.112
 
 3.6.4 Darlehen *
 Art. 21
@@ -688,13 +702,14 @@ Listengeburtshauses sowie die Art des finanzierten Vorhabens.
 3
 
 Vorzeitige Rückzahlungen des gesamten Darlehens oder der jährlichen Rückerstattungsrate sind zulässig.
-Art. 24a * Endabrechnung aus Leistungsverträgen
-1
-Das Spitalamt verfügt die Endabrechnungen aus den Leistungsverträgen spätestens ein Jahr nach Vertragsende.
 
 812.112
 
 14
+
+Art. 24a * Endabrechnung aus Leistungsverträgen
+1
+Das Spitalamt verfügt die Endabrechnungen aus den Leistungsverträgen spätestens ein Jahr nach Vertragsende.
 
 4 Rettungswesen
 Art. 25
@@ -739,14 +754,14 @@ Der Kanton entrichtet den Rettungsdiensten eine Abgeltung für die Aufrechterhal
 Der genormte Betriebsaufwand beträgt 1‘754‘572 Franken pro Rettungsteam
 und Jahr mit elf Vollzeitstellen, wobei die notärztlichen Stellen darin enthalten
 sind.
-3
-
-Sofern der Rettungsdienst den Versicherten oder deren Versicherern die geleisteten Einsätze nicht kostendeckend in Rechnung gestellt hat, wird die Abgeltung um den nicht in Rechnung gestellten Betrag gekürzt.
 
 15
 
 812.112
 
+3
+
+Sofern der Rettungsdienst den Versicherten oder deren Versicherern die geleisteten Einsätze nicht kostendeckend in Rechnung gestellt hat, wird die Abgeltung um den nicht in Rechnung gestellten Betrag gekürzt.
 4
 
 Sofern er pro Rettungsteam nicht elf Vollzeitstellen besetzt hat, wird die Abgeltung im Verhältnis zu den tatsächlich besetzten Vollzeitstellen gekürzt.
@@ -785,19 +800,18 @@ Art. 31
 Die Gesundheits- und Fürsorgedirektion entrichtet den Leistungserbringern
 für die ärztliche und pharmazeutische Weiterbildung eine Pauschale von
 15'000 Franken pro Jahr und Vollzeitäquivalent. *
-2
-
-a
-
-Die Pauschale wird gewährt für
-die Weiterbildung bis zur Erlangung des ersten Facharzttitels,
 
 812.112
+2
 
 16
 
+Die Pauschale wird gewährt für
+
+a
 b*
 
+die Weiterbildung bis zur Erlangung des ersten Facharzttitels,
 die Weiterbildung bis zur Erlangung eines weiteren Facharzttitels, sofern
 der bereits erlangte Facharzttitel in einem engen curricularen Bezug zum
 zusätzlich angestrebten Facharzttitel steht,
@@ -1531,10 +1545,13 @@ Anhang 4
 Anhang 5
 
 09.11.2016
+23.05.2018
 
 01.01.2017
+01.07.2018
 
 Anhang 6
+Art. 1 Abs. 1a
 
 Änderung
 eingefügt
@@ -1579,6 +1596,7 @@ Inhalt geändert
 Name und Inhalt
 geändert
 Inhalt geändert
+eingefügt
 
 BAG-Fundstelle
 16-070
@@ -1622,6 +1640,7 @@ BAG-Fundstelle
 16-077
 16-077
 16-077
+18-043
 
 812.112
 
@@ -1630,6 +1649,7 @@ BAG-Fundstelle
 Änderungstabelle - nach Artikel
 Element
 Erlass
+Art. 1 Abs. 1a
 Titel 3.1a
 Art. 11a
 Art. 11b
@@ -1670,10 +1690,10 @@ Titel 3.6.3
 Art. 20h
 Titel 3.6.4
 Art. 21
-Art. 21 Abs. 2
 
 Beschluss
 23.10.2013
+23.05.2018
 16.09.2015
 16.09.2015
 16.09.2015
@@ -1700,7 +1720,6 @@ Beschluss
 16.09.2015
 16.09.2015
 16.09.2015
-09.11.2016
 09.11.2016
 09.11.2016
 09.11.2016
@@ -1718,6 +1737,7 @@ Beschluss
 
 Inkrafttreten
 01.01.2014
+01.07.2018
 01.12.2015
 01.12.2015
 01.12.2015
@@ -1744,7 +1764,6 @@ Inkrafttreten
 01.12.2015
 01.12.2015
 01.12.2015
-01.01.2017
 01.01.2017
 01.01.2017
 01.01.2017
@@ -1767,6 +1786,7 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
+eingefügt
 geändert
 geändert
 aufgehoben
@@ -1802,10 +1822,10 @@ eingefügt
 eingefügt
 eingefügt
 Titel geändert
-geändert
 
 BAG-Fundstelle
 13-91
+18-043
 15-69
 15-69
 15-69
@@ -1832,7 +1852,6 @@ BAG-Fundstelle
 15-69
 15-69
 15-69
-16-077
 16-077
 16-077
 16-077
@@ -1853,6 +1872,7 @@ BAG-Fundstelle
 812.112
 
 Element
+Art. 21 Abs. 2
 Art. 22
 Art. 23
 Art. 24
@@ -1886,6 +1906,7 @@ Beschluss
 09.11.2016
 09.11.2016
 09.11.2016
+09.11.2016
 16.09.2015
 16.09.2015
 09.11.2016
@@ -1913,6 +1934,7 @@ Beschluss
 16.09.2015
 
 Inkrafttreten
+01.01.2017
 01.01.2017
 01.01.2017
 01.01.2017
@@ -1985,6 +2007,7 @@ Anhang 6
 01.01.2017
 
 Änderung
+geändert
 Titel geändert
 Titel geändert
 Titel geändert
@@ -2029,6 +2052,7 @@ Inhalt geändert
 Inhalt geändert
 
 BAG-Fundstelle
+16-077
 16-077
 16-077
 16-077

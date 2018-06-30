@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "812.112"
 title: "Spitalversorgungsverordnung"
 lang: "fr"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/105475/fr"
+version: "2018-07-01"
+source: "https://www.lexfind.ch/tolv/105477/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20136"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Ordonnance
 sur les soins hospitaliers (OSH)
-du 23.10.2013 (état au 01.01.2017)
+du 23.10.2013 (état au 01.07.2018)
 
 Le Conseil-exécutif du canton de Berne,
 vu les articles 4 et 5, l’article 39, alinéa 2, l’article 54, alinéa 3, l’article 55, alinéa 2, l’article 56, alinéa 4, l’article 72, alinéa 2, les articles 75 et 89, l’article
@@ -33,6 +33,11 @@ Nomination
 Le Conseil-exécutif nomme le président ou la présidente de chaque commission, sur proposition de la Direction de la santé publique et de la prévoyance
 sociale. Le directeur ou la directrice de la santé publique et de la prévoyance
 sociale nomme les autres membres.
+1a
+
+Le Conseil du Jura bernois et le Conseil des affaires francophones du district
+bilingue de Bienne sont consultés préalablement sur les candidatures issues
+du Jura bernois ou de l'arrondissement administratif de Biel/Bienne. *
 2
 
 Le mandat est de quatre ans. Il peut être reconduit.
@@ -49,7 +54,6 @@ L’Office des hôpitaux assure le secrétariat des commissions.
 
 En particulier, il établit pour chaque séance un procès-verbal présentant les
 décisions et les principaux arguments.
-
 1)
 
 RSB 812.11
@@ -1618,10 +1622,13 @@ Annexe 5
 16-077
 
 09.11.2016
+23.05.2018
 
 01.01.2017
+01.07.2018
 
 Annexe 6
+Art. 1 al. 1a
 
 abrogé
 introduit
@@ -1666,8 +1673,10 @@ Contenu modifié
 Titre et contenu
 modifiés
 Contenu modifié
+introduit
 
 16-077
+18-043
 
 812.112
 
@@ -1679,6 +1688,7 @@ Elément
 Décision
 
 Texte législatif
+Art. 1 al. 1a
 Titre 3.1a
 Art. 11a
 Art. 11b
@@ -1718,9 +1728,9 @@ Art. 20g
 Titre 3.6.3
 Art. 20h
 Titre 3.6.4
-Art. 21
 
 23.10.2013
+23.05.2018
 16.09.2015
 16.09.2015
 16.09.2015
@@ -1747,7 +1757,6 @@ Art. 21
 16.09.2015
 16.09.2015
 16.09.2015
-09.11.2016
 09.11.2016
 09.11.2016
 09.11.2016
@@ -1764,6 +1773,7 @@ Art. 21
 
 Entrée en vigueur
 01.01.2014
+01.07.2018
 01.12.2015
 01.12.2015
 01.12.2015
@@ -1790,7 +1800,6 @@ Entrée en vigueur
 01.12.2015
 01.12.2015
 01.12.2015
-01.01.2017
 01.01.2017
 01.01.2017
 01.01.2017
@@ -1815,6 +1824,7 @@ introduit
 introduit
 introduit
 introduit
+introduit
 modifié
 modifié
 abrogé
@@ -1849,9 +1859,9 @@ introduit
 introduit
 introduit
 introduit
-titre modifié
 
 13-91
+18-043
 15-69
 15-69
 15-69
@@ -1878,7 +1888,6 @@ titre modifié
 15-69
 15-69
 15-69
-16-077
 16-077
 16-077
 16-077
@@ -1901,6 +1910,7 @@ Elément
 
 Décision
 
+Art. 21
 Art. 21 al. 2
 Art. 22
 Art. 23
@@ -1931,6 +1941,7 @@ Annexe 1
 Annexe 1
 Annexe 2
 
+09.11.2016
 09.11.2016
 09.11.2016
 09.11.2016
@@ -1966,6 +1977,7 @@ Entrée en vigueur
 01.01.2017
 01.01.2017
 01.01.2017
+01.01.2017
 01.12.2015
 01.12.2015
 01.01.2017
@@ -2038,6 +2050,7 @@ Modification
 
 Référence ROB
 
+titre modifié
 modifié
 titre modifié
 titre modifié
@@ -2082,6 +2095,7 @@ modifiés
 Contenu modifié
 Contenu modifié
 
+16-077
 16-077
 16-077
 16-077
@@ -2120,6 +2134,10 @@ Contenu modifié
 16-077
 15-69
 16-077
+
+812.112
+
+28
 
 1
 
