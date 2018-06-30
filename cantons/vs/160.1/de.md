@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "160.1"
 title: "Gesetz über die politischen Rechte"
 lang: "de"
-version: "2017-04-09"
-source: "https://lex.vs.ch/api/fr/texts_of_law/160.1/versions/1375/show_as_json"
+version: "2018-07-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/160.1/versions/2442/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19034"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die politischen Rechte
 
 (kGPR)
 
-vom 13.05.2004 (Stand 09.04.2017)
+vom 13.05.2004 (Stand 01.07.2018)
 
 Der Grosse Rat des Kantons Wallis
 
@@ -93,7 +93,7 @@ verordnet:
 
 <sup>1</sup> Politischen Wohnsitz, der nicht dem zivilrechtlichen entspricht, können insbesondere haben:
 
-- a) Bevormundete;
+- a) \* Personen, die unter umfassender Beistandschaft stehen;
 - b) Wochenaufenthalter, namentlich Studenten;
 - c) Ehegatten, die sich mit dem Einverständnis des Ehepartners, auf richterliche Anordnung hin oder aufgrund unmittelbarer gesetzlicher Befugnis mit der Absicht dauernden Verbleibens ausserhalb des gemeinsamen Haushaltes aufhalten.
 
@@ -116,9 +116,9 @@ verordnet:
 
 ###### Art. 14 Ausschluss von den politischen Rechten
 
-<sup>1</sup> Von der Ausübung der politischen Rechte ist ausgeschlossen, wer wegen Geisteskrankheit oder Geistesschwäche (Art. 369 ZGB) entmündigt wurde.
+<sup>1</sup> Von der Ausübung der politischen Rechte sind Personen ausgeschlossen, die wegen dauernder Urteilsunfähigkeit unter umfassender Beistandschaft stehen oder durch eine vorsorgebeauftragte Person vertreten werden. \*
 
-<sup>2</sup> Die Vormundschaftsbehörden benachrichtigen die Wohnsitzgemeinden über die in Anwendung des Artikels 369 ZGB verfügten Entmündigungen. Die Gemeinde informiert im Bedarfsfall den für die Führung des Stimmregisters der Burgergemeinde verantwortlichen Vorsteher.
+<sup>2</sup> Die Kindes- und Erwachsenenschutzbehörden (KESB) benachrichtigen die Wohnsitzgemeinden über die gemäss Absatz 1 verfügten Massnahmen. Die Gemeinde informiert im Bedarfsfall den für die Führung des Stimmregisters der Burgergemeinde verantwortlichen Vorsteher. \*
 
 ###### Art. 15 Wählbarkeit
 
@@ -134,7 +134,7 @@ verordnet:
 
 <sup>3</sup> Es wird in alphabetischer Reihenfolge erstellt und enthält folgende Angaben:
 
-- a) die Namen, Vornamen und den Heimatort jedes Stimmbürgers und dessen Geburtsdatum;
+- a) \* Namen, Vornamen, Adresse, Heimatort und Geburtsdatum jedes Stimmbürgers;
 - b) das Datum der Hinterlegung der Schriften im Sinn von Artikel 10.
 
 <sup>4</sup> Der Staatsrat kann die Schaffung eines kantonalen Stimmregisters beschliessen. Er erlässt auf dem Verordnungsweg die notwendigen Bestimmungen. Er kann insbesondere die Gemeinden verpflichten, bei der Erstellung dieses Registers zusammenzuarbeiten, die Änderungen einzutragen und diese dem Kanton mitzuteilen. \*
@@ -151,13 +151,13 @@ verordnet:
 
 <sup>2</sup> Der Gemeinderat überwacht die Führung des Stimmregisters und kontrolliert es mindestens einmal pro Jahr. Vor jedem Urnengang vergewissert er sich, ob die Eintragungen und Streichungen vorgenommen worden sind.
 
-<sup>3</sup> Die örtlichen politischen Parteien können auf schriftliches Gesuch hin das Stimmregister in Kopie oder auf Datenträger erhalten. Der Gemeinderat kann die Vergütung der Kosten verlangen.
+<sup>3</sup> Die politischen Parteien können auf schriftliches Gesuch hin das Stimmregister in Kopie oder auf Datenträger erhalten. Der Gemeinderat kann die Vergütung der Kosten verlangen. \*
 
 ###### Art. 19 Einsprachen
 
 <sup>1</sup> Die Einsprachen gegen das Stimmregister müssen begründet beim Gemeinderat erhoben werden.
 
-<sup>2</sup> Sie können jederzeit von jedem Stimmbürger der Gemeinde erhoben werden, gleich ob es einen Bürger betrifft, dessen Eintragung in das Register verweigert oder zugelassen wurde.
+<sup>2</sup> Sie können jederzeit von jedem Stimmbürger der Gemeinde erhoben werden, unabhängig davon, ob es eine Person betrifft, deren Eintragung in das Register verweigert oder zugelassen wurde. \*
 
 <sup>3</sup> Indessen kann der Stimmbürger in den 30 Tagen, die den periodischen eidgenössischen, kantonalen oder kommunalen Wahlen vorausgehen, gegen die Eintragung oder Streichung anderer Bürger keine Einsprache mehr einreichen. Das gleiche gilt für die einspracheberechtigten politischen Parteien.
 
@@ -177,7 +177,7 @@ verordnet:
 
 ###### Art. 22 Schliessung des Stimmregisters
 
-<sup>1</sup> Das Stimmregister wird am Vorabend der tatsächlichen Eröffnung des Urnengangs um 17 Uhr unter Vorbehalt von Unterlassungen, Richtigstellungen von offenkundigen Irrtümern oder von hängigen Beschwerden an den Staatsrat als geschlossen erklärt; es werden nur jene Stimmbürger zur Urne zugelassen, die im Stimmregister eingetragen sind.
+<sup>1</sup> Das Stimmregister wird am Freitagabend vor dem Urnengang um 17 Uhr unter Vorbehalt von Unterlassungen, Richtigstellungen von offenkundigen Irrtümern oder von hängigen Beschwerden an den Staatsrat als geschlossen erklärt; es werden nur jene Stimmbürger zur Urne zugelassen, die im Stimmregister eingetragen sind. \*
 
 ###### Art. 23 Unterlassung oder offenkundiger Irrtum
 
@@ -189,6 +189,8 @@ verordnet:
 
 <sup>2</sup> Wird von dieser Möglichkeit Gebrauch gemacht, kann die Stimmabgabe in diesen Gemeinden in der Regel nur durch Vorweisung der Stimmkarte erfolgen.
 
+<sup>3</sup> Der Gemeinderat kann beschliessen, dass das Rücksendungsblatt als Stimmkarte dient. \*
+
 ### 1.2.3 Ausübung des Stimmrechts - Erleichterungen
 
 ###### Art. 25 Grundsatz
@@ -199,15 +201,15 @@ verordnet:
 
 <sup>3</sup> In ausserordentlichen Fällen kann der Staatsrat die briefliche Stimmabgabe in einer bestimmten Gemeinde untersagen.
 
-###### Art. 26 Arten der Stimmabgabe
+###### Art. 26 Briefliche Stimmabgabe \*
 
 <sup>1</sup> Statt seinen Stimmzettel persönlich in die Urne zu legen, kann der Stimmbürger ab Erhalt des Stimmmaterials stimmen, sei es brieflich oder durch Hinterlegung auf der Gemeinde. \*
 
-<sup>2</sup> Im Fall der brieflichen Stimmabgabe muss die Sendung über die Post an das Wahlbüro vor Schluss des Urnengangs gelangen. Die Versandkosten gehen zu Lasten des Stimmbürgers.
+<sup>2</sup> Im Fall der brieflichen Stimmabgabe muss die Sendung über die Post spätestens am Freitag vor der Wahl oder der Abstimmung bei der Gemeindeverwaltung eintreffen. Die Versandkosten gehen zulasten des Stimmbürgers. \*
 
 <sup>3</sup> Wer brieflich abstimmt, kann dies aus irgendeinem Ort in der Schweiz oder des Auslandes machen. Mit Ausnahme der Zustellung an die registrierten Auslandschweizer sind die Gemeinden nicht verpflichtet, das Stimmmaterial an den Aufenthaltsort im Ausland zuzustellen. \*
 
-<sup>4</sup> Die Gemeinden müssen die Hinterlegung des Übermittlungsumschlags direkt auf der Gemeindekanzlei bis zum Freitag, der dem Urnengang vorausgeht, um 17 Uhr ermöglichen und verfügen dazu über eine Urne, die zuvor in Anwesenheit von mindestens drei Mitgliedern des Auszählungsbüros, welche die politischen Parteien oder Gruppierungen angemessen repräsentieren, versiegelt wurde. Die Zeiten, während denen diese Hinterlegung erfolgen kann, sind den Bürgern mit der Anzeige der Einberufung zur Urversammlung bekannt zu geben. \*
+<sup>4</sup> Die Gemeinden müssen die Hinterlegung des Übermittlungsumschlags bis zum Freitag vor dem Urnengang direkt auf der Gemeindekanzlei ermöglichen und verfügen dazu über eine Urne, die zuvor in Anwesenheit von mindestens drei Mitgliedern des Auszählungsbüros, welche die politischen Parteien oder Gruppierungen angemessen repräsentieren, versiegelt wurde. Die Zeiten, während derer diese Hinterlegung erfolgen kann, sind den Bürgern mit der Anzeige der Einberufung zur Urversammlung bekannt zu geben. \*
 
 <sup>5</sup> Der Staatsrat erlässt auf dem Verordnungsweg die Bestimmungen über die Anwendungsmodalitäten der brieflichen Stimmabgabe und der Stimmabgabe durch Hinterlegung auf der Gemeinde. \*
 
@@ -247,21 +249,21 @@ verordnet:
 
 ###### Art. 32 Vorzeitige Öffnung der Stimmbüros
 
-<sup>1</sup> Der Gemeinderat hat die Stimmbüros zwingend auch am Samstag vor dem Abstimmungssonntag zu öffnen.
+<sup>1</sup> Der Gemeinderat kann die Stimmbüros am Samstag vor dem Abstimmungssonntag öffnen. \*
 
-<sup>2</sup> In den Gemeinden, in denen sektionsweise gestimmt wird, kann die vorzeitige Öffnung vom Samstag auf das Hauptbüro beschränkt werden.
+<sup>2</sup> … \*
 
 <sup>3</sup> Vorbehalten bleiben die Spezialbestimmungen betreffend die eidgenössischen Abstimmungen und Wahlen.
 
 ###### Art. 33 Dauer des Urnengangs
 
-<sup>1</sup> An den Tagen des Urnengangs (Samstag und Sonntag) sind die Abstimmungsbüros während mindestens einer Stunde geöffnet.
+<sup>1</sup> Am Abstimmungssonntag sind die Stimmbüros während mindestens einer Stunde geöffnet. \*
 
-<sup>2</sup> In Gemeinden mit mehr als 4'000 Stimmbürgern hat die gesamte Öffnungszeit des Hauptbüros mindestens drei Stunden zu betragen.
+<sup>2</sup> In Gemeinden mit mehr als 4'000 Stimmbürgern hat die gesamte Öffnungszeit des Hauptbüros mindestens zwei Stunden zu betragen. \*
 
 ###### Art. 34 Schluss des Urnengangs
 
-<sup>1</sup> Am Sonntag wird der Urnengang spätestens um zwölf Uhr geschlossen. In den Gemeinden, in denen sektionsweise abgestimmt wird, kann der Gemeinderat beschliessen, dass die Sektionsbüros früher als das Hauptbüro schliessen.
+<sup>1</sup> Am Sonntag wird der Urnengang spätestens um 12 Uhr geschlossen. In den Gemeinden, in denen sektionsweise abgestimmt wird, kann der Gemeinderat beschliessen, dass die Sektionsbüros früher als das Hauptbüro schliessen. \*
 
 ## 2.2 Vorbereitung des Urnengangs
 
@@ -279,7 +281,7 @@ verordnet:
 
 ###### Art. 37 Ernennung
 
-<sup>1</sup> Der Gemeinderat ernennt den Präsidenten, den Sekretär und die Mitglieder der verschiedenen Büros. Die Ernennung erfolgt zu Beginn der Verwaltungsperiode, nach Bedarf vor jedem Urnengang.
+<sup>1</sup> Der Gemeinderat ernennt den Präsidenten, den Sekretär und die Mitglieder der verschiedenen Büros, die im Stimmregister der Gemeinde eingetragen sein müssen. Die Ernennung erfolgt zu Beginn der Verwaltungsperiode, nach Bedarf vor jedem Urnengang. \*
 
 <sup>2</sup> In seiner Auswahl berücksichtigt er in angemessener Weise in der Gemeinde vertretene politische Parteien oder Gruppierungen. Diese können Kandidaturen vorschlagen, die unter Vorbehalt wichtiger Gründe vom Gemeinderat angenommen werden.
 
@@ -411,13 +413,13 @@ verordnet:
 - e) so viele Stimmkuverts wie es organisierte Urnengänge gibt;
 - f) gegebenenfalls die Stimmkarte.
 
-<sup>2</sup> Der Stimmbürger, der das Stimmmaterial nicht erhalten hat, kann es auf der Gemeindekanzlei verlangen.
+<sup>2</sup> Der Stimmbürger, der das Stimmmaterial nicht erhalten hat, kann auf der Gemeindekanzlei ein Doppel verlangen. Die Verordnung regelt die Modalitäten. \*
 
 ###### Art. 56 Frist
 
 <sup>1</sup> Die Gemeinden sorgen dafür, dass alle Stimmbürger spätestens 15 Tage vor der Wahl oder Abstimmung alle Dokumente erhalten. Diese Frist wird für die zweiten Wahlgänge auf fünf Tage herabgesetzt. \*
 
-<sup>2</sup> Finden am gleichen Tag eine eidgenössische und eine kantonale Abstimmung statt, erfolgt die Zustellung des Abstimmungsmaterials an die Stimmbürger gleichzeitig gemäss den bundesrechtlichen Fristen. \*
+<sup>2</sup> Finden am gleichen Tag ein eidgenössischer und ein kantonaler Urnengang statt, erfolgt die Zustellung des Stimmmaterials an die Stimmbürger gleichzeitig gemäss den bundesrechtlichen Fristen. \*
 
 ###### Art. 57 Sprache
 
@@ -433,7 +435,7 @@ verordnet:
 
 <sup>1</sup> Artikel 55 des vorliegenden Gesetzes gilt für die kommunalen Wahlen und Abstimmungen, die im geheimen Wahlgang gemäss den Artikeln 30 und folgende des vorliegenden Gesetzes stattfinden. Er ist nicht anwendbar auf organisierte Stimmabgaben während dem Ablauf einer Urversammlung oder die dieser unmittelbar nachfolgen.
 
-<sup>2</sup> Die Stimmbürger erhalten die Wahlzettel spätestens 15 Tage vor den Wahlen. Für die Wahlen im zweiten Wahlgang und die Ergänzungswahlen wird diese Frist jedoch auf fünf Tage herabgesetzt. \*
+<sup>2</sup> Die Stimmbürger erhalten die Wahlzettel spätestens 15 Tage vor dem Urnengang. Artikel 56 Absatz 2 des vorliegenden Gesetzes ist analog anwendbar. Für Wahlen im zweiten Wahlgang und Ergänzungswahlen wird diese Frist jedoch auf fünf Tage herabgesetzt. \*
 
 ## 2.5 Ablauf des Urnengangs
 
@@ -513,13 +515,13 @@ verordnet:
 
 ###### Art. 70 Ernennung
 
-<sup>1</sup> Der Gemeinderat ernennt den Präsidenten, den Sekretär und die Mitglieder der Auszählbüros. Die Ernennung erfolgt zu Beginn der Verwaltungsperiode, nach Bedarf vor jedem Urnengang.
+<sup>1</sup> Der Gemeinderat ernennt den Präsidenten, den Sekretär und die Mitglieder der Auszählbüros, die im Stimmregister der Gemeinde eingetragen sein müssen. Die Ernennung erfolgt zu Beginn der Verwaltungsperiode, nach Bedarf vor jedem Urnengang. \*
 
 <sup>2</sup> In seiner Auswahl berücksichtigt er in angemessener Weise in der Gemeinde vertretene politische Parteien oder Gruppierungen. Diese können Vorschläge machen.
 
 <sup>3</sup> Der Rat ersetzt ein verhindertes Mitglied, indem er nach Möglichkeit eine Person ernennt, die der gleichen politischen Partei oder Gruppierung angehört.
 
-<sup>4</sup> Jede politische Partei oder Gruppierung kann einen Vertreter bezeichnen, um den Auszählungshandlungen beizuwohnen. Das Gesuch muss mindestens drei Tage vor Urnenöffnung erfolgen.
+<sup>4</sup> Jede politische Partei oder Gruppierung kann einen Beobachter bezeichnen, um den Auszählungshandlungen beizuwohnen. Das Gesuch muss spätestens bis am Mittwoch vor dem Urnengang gestellt werden. \*
 
 ###### Art. 71 Amtspflicht, Entschädigung
 
@@ -527,21 +529,23 @@ verordnet:
 
 ### 2.6.2 Auszählungshandlungen
 
-###### Art. 72 Zusammenkunft des Büros
+###### Art. 72 Auszählung \*
 
-<sup>1</sup> Das Auszählbüro versammelt sich am Tag des Urnengangs unmittelbar nach dessen Schluss im zu diesem Zweck vorgesehenen Lokal. Die Auszählungshandlungen sind nicht öffentlich. Zutritt haben einzig die vom Büro bezeichneten Mitglieder sowie die angemeldeten Parteivertreter.
+<sup>1</sup> Das Auszählbüro versammelt sich am Tag des Urnengangs unmittelbar nach dessen Schluss im zu diesem Zweck vorgesehenen Lokal. Die Auszählungshandlungen sind nicht öffentlich. Zutritt haben einzig die vom Büro bezeichneten Mitglieder sowie die zugelassenen Beobachter. \*
+
+<sup>1<sup>bis</sup></sup> Bei Abstimmungen dürfen die brieflich versandten und hinterlegten Stimmen am Sonntagmorgen vor Urnenschluss ausgezählt werden. Es müssen alle Massnahmen ergriffen werden, um die Ergebnisse geheim zu halten und jegliche Einflussnahme auf den Urnengang zu verhindern. \*
 
 <sup>2</sup> Stimmt eine Gemeinde sektionsweise ab und ist die Auszählung zentralisiert, so werden die Urnen unter der Verantwortung des Präsidenten des Sektionsbüros, begleitet von einem Mitglied dieses Büros, in das Auszähllokal transportiert, wo sie entsiegelt werden. Der Inhalt der Urnen aller Wahlbüros wird vermischt bevor die Auszählung begonnen werden kann.
 
-<sup>3</sup> Der Gemeinderat kann die Mitglieder des Auszählbüros vor dem Tage des Urnengangs zu einer Instruktionssitzung einberufen.
+<sup>3</sup> Der Gemeinderat beruft die Mitglieder des Auszählbüros zu Beginn der Verwaltungsperiode und wenn nötig vor jedem Urnengang zu einer Instruktionssitzung ein. \*
 
 ###### Art. 73 Teilauszählung
 
-<sup>1</sup> Für alle eidgenössischen, kantonalen und kommunalen Wahlen und Abstimmungen nimmt das Auszählbüro vor der Öffnung der Wahlbüros eine Teilauszählung vor. \*
+<sup>1</sup> Für alle eidgenössischen, kantonalen und kommunalen Wahlen und Abstimmungen nimmt das Auszählbüro nach Schluss der brieflichen Stimmabgabe sowie jener durch Hinterlegung, aber vor der Öffnung der Stimmbüros, eine Teilauszählung vor. \*
 
 <sup>2</sup> Die Verordnung bestimmt die Modalitäten der Teilauszählung, insbesondere die getrennte Zählung der brieflichen Stimmabgaben und der Stimmabgaben durch Hinterlegung auf der Gemeinde. \*
 
-<sup>3</sup> Die Stimmkuverts dürfen indes nicht vor der tatsächlichen Schliessung des Urnengangs geöffnet werden. \*
+<sup>3</sup> Die Stimmkuverts dürfen indes nicht geöffnet werden. \*
 
 ###### Art. 74 Elektronische Auszählung
 
@@ -577,10 +581,10 @@ verordnet:
 - d) wenn sie handschriftlich, aber nicht auf dem amtlichen Stimmzettel ausgefüllt sind;
 - e) wenn das gleiche Stimmkuvert mehrere Stimmzettel beinhaltet, die nicht identisch sind und die gleiche Wahl oder Abstimmung betreffen; sind die Stimmzettel identisch, so wird nur einer von ihnen als gültig erklärt; beinhaltet das Stimmkuvert einen gültigen und einen leeren amtlichen Stimmzettel, so wird letzterer nicht in Betracht gezogen;
 - f) wenn sie gedruckt sind und nicht mit einer offiziellen hinterlegten Liste übereinstimmen;
-- g) wenn mit Listenbezeichnung oder Listennummer alle offiziell vorgeschlagenen kandidierenden Personen gestrichen sind;
+- g) \* wenn sie mit Listenbezeichnung oder Listennummer keinen Namen eines im Wahlkreis vorgeschlagenen Kandidaten tragen;
 - h) wenn sie nicht erlauben, den Willen des Stimmbürgers klar festzustellen;
 - i) wenn sie bei der Wahl eines einzigen Mitglieds einer Behörde mehr als einen Namen enthalten;
-- j) wenn sie bei der Majorzwahl mehr gedruckte Namen enthalten als es Mitglieder zu wählen gibt;
+- j) \* …
 - k) wenn sie nicht für die betreffende Wahl oder Abstimmung bestimmt sind;
 - l) wenn sie keinen lesbaren Namen enthalten;
 - m) wenn alle Stimmen ungültig sind;
@@ -588,7 +592,7 @@ verordnet:
 
 <sup>2</sup> Die Stimmkuverts, welche keinen Stimmzettel enthalten, werden einem ungültigen Stimmzettel gleichgestellt.
 
-<sup>3</sup> Vorbehalten bleiben die für die elektronische Stimmabgabe eigenen Ungültigkeitsgründe.
+<sup>3</sup> Vorbehalten bleiben die für die briefliche und elektronische Stimmabgabe eigenen Ungültigkeitsgründe. \*
 
 ###### Art. 78 Leere Stimmzettel
 
@@ -604,7 +608,7 @@ verordnet:
 
 <sup>1</sup> Das Auszählbüro übernimmt die Kontrolle und Verantwortung der Hilfsbüros und trifft alle notwendigen Anordnungen für die Sicherstellung der Regelmässigkeit der Auszählung, wobei es nach Bedarf stichprobenweise Prüfungen durchführt. Nur das Hauptbüro beurteilt die Gültigkeit der Stimmzettel und entscheidet zweifelhafte oder strittige Fälle.
 
-<sup>2</sup> Nach Beendigung der Auszählung unterschreiben die Mitglieder der Hilfsbüros die Zählbogen und übermitteln diese zusammen mit den Stimmzetteln an das Hauptbüro, welches ebenfalls die Zählbogen unterschreibt, erstellt das summarische Wahlprotokoll und schreitet zu dessen Zusammenfassung.
+<sup>2</sup> Nach Beendigung der Auszählung unterschreiben die Mitglieder der Hilfsbüros die Zählbogen und übermitteln diese zusammen mit den Stimmzetteln an das Hauptbüro, welches die Zählbogen ebenfalls unterschreibt, das summarische Wahlprotokoll erstellt und zu dessen Zusammenfassung schreitet. \*
 
 ###### Art. 81 Auszählung nach Sektionen
 
@@ -734,7 +738,7 @@ verordnet:
 
 ###### Art. 98 Fristen
 
-<sup>1</sup> Die Unterschriften, welche eine Initiative oder ein Referendum begleiten, müssen innert den vorgeschriebenen Fristen auf der Staatskanzlei vor 17 Uhr deponiert werden. Deren Hinterlegung auf dem Postweg ist nicht erlaubt.
+<sup>1</sup> Eine Initiative oder ein Referendum mit den entsprechenden Unterschriftenlisten muss innert den vorgeschriebenen Fristen vor 12 Uhr auf der Staatskanzlei hinterlegt werden. Die Einreichung auf dem Postweg ist nicht erlaubt. \*
 
 ## 4.2 Gemeinsame Bestimmungen zu den Initiativ- und Referendumsrechten
 
@@ -744,7 +748,7 @@ verordnet:
 
 ###### Art. 100 Unterschrift
 
-<sup>1</sup> Der Stimmbürger muss handschriftlich und leserlich Namen, Vornamen, Geburtsjahr und Adresse, sowie seine Unterschrift auf der Unterschriftenliste anbringen.
+<sup>1</sup> Der Stimmbürger muss handschriftlich und leserlich Namen, Vornamen, Geburtsdatum, Adresse sowie Unterschrift anbringen. \*
 
 <sup>2</sup> Er darf die gleiche Initiative oder das gleiche Referendumsbegehren nur einmal unterschreiben.
 
@@ -884,7 +888,7 @@ verordnet:
 
 ###### Art. 117 Listenhinterlegung
 
-<sup>1</sup> Die politischen Parteien oder Gruppierungen, die Kandidaturen vorschlagen, müssen die Liste mit den Namen der Kandidaturen spätestens am fünften Montag vor der Wahl um 17 Uhr gegen Empfangsbestätigung bei der Staatskanzlei hinterlegen.
+<sup>1</sup> Die politischen Parteien oder Gruppierungen, die Kandidaturen vorschlagen, müssen ihre Kandidatenliste spätestens am achten Montag vor der Wahl um 12 Uhr gegen Empfangsbestätigung bei der Staatskanzlei hinterlegen. \*
 
 <sup>2</sup> Die Staatskanzlei veröffentlicht die hinterlegten Listen mit den Namen der kandidierenden Personen ohne Verzug im Amtsblatt.
 
@@ -896,7 +900,7 @@ verordnet:
 
 <sup>3</sup> Eine Person darf nur auf einer Liste stehen und darf nach der Hinterlegung der Liste ihre Kandidatur nicht mehr ablehnen.
 
-<sup>4</sup> Der Vertreter der Liste darf diese nach deren Hinterlegung nur dann ändern, wenn eine Person nicht mehr wählbar geworden ist. Auf jeden Fall kann keine Veränderung der Liste nach Ablauf der Hinterlegungsfrist erfolgen (Montag der fünften Woche um 17 Uhr).
+<sup>4</sup> Der Vertreter der Liste darf diese nach deren Hinterlegung nur dann ändern, wenn eine Person nicht mehr wählbar ist. Auf jeden Fall kann nach Ablauf der Hinterlegungsfrist keine Veränderung der Liste mehr erfolgen (Montag der achten Woche um 12 Uhr). \*
 
 ###### Art. 119 Mehrfache Unterschriften
 
@@ -922,7 +926,7 @@ verordnet:
 
 <sup>3</sup> Eine Person darf nicht auf mehr als einem gedruckten Wahlzettel stehen.
 
-<sup>4</sup> Die Kandidaten von zwei oder mehreren hinterlegten Listen können einstimmig übereinkommen, auf ein und demselben Wahlzettel zu stehen. Diese Zustimmung muss der Staatskanzlei spätestens am fünften Montag vor der Wahl bis 18 Uhr schriftlich abgegeben werden.
+<sup>4</sup> Die Kandidaten von zwei oder mehreren hinterlegten Listen können einstimmig übereinkommen, auf ein und demselben Wahlzettel zu stehen. Diese Zustimmung muss der Staatskanzlei spätestens am achten Montag vor der Wahl bis 14 Uhr schriftlich abgegeben werden. \*
 
 ###### Art. 123 Druck der Wahlzettel
 
@@ -940,11 +944,11 @@ verordnet:
 
 <sup>1</sup> Wurde im ersten Wahlgang keine Liste hinterlegt, so dürfen die Stimmbürger für jede wählbare Person stimmen.
 
-<sup>2</sup> Die Personen, die das absolute Mehr erreicht haben, müssen ihre Wahl ausdrücklich annehmen. Diese Erklärung muss der Staatskanzlei am Montag nach der Wahl spätestens bis zwölf Uhr gemacht werden. Das Fehlen der Erklärung bedeutet den Verzicht. Wurden nicht alle Sitze bestellt, so findet ein zweiter Wahlgang statt.
+<sup>2</sup> Die Personen, die das absolute Mehr erreicht haben, müssen ihre Wahl ausdrücklich annehmen. Diese Erklärung muss der Staatskanzlei am Montag nach der Wahl spätestens bis 12 Uhr gemacht werden. Das Fehlen der Erklärung bedeutet Verzicht. Wurden nicht alle Sitze besetzt, so findet ein zweiter Wahlgang statt. \*
 
 ###### Art. 126 Bekanntgabe der Resultate
 
-<sup>1</sup> Die Resultate des ersten Wahlgangs werden von der Staatskanzlei spätestens am Montag Mittag bekannt gegeben, und danach in der nächsten Nummer des Amtsblatts veröffentlicht.
+<sup>1</sup> Die Resultate des ersten Wahlgangs werden von der Staatskanzlei spätestens am Montag um 12 Uhr bekannt gegeben und danach in der nächsten Ausgabe des Amtsblatts veröffentlicht. \*
 
 ## 5.3 Zweiter Wahlgang
 
@@ -952,12 +956,12 @@ verordnet:
 
 <sup>1</sup> Wenn im ersten Wahlgang nicht alle zu wählenden Kandidaten das absolute Mehr erreicht haben, findet ein zweiter Wahlgang (Stichwahl) statt.
 
-<sup>2</sup> Am zweiten Wahlgang können jene Kandidaten teilnehmen, die im ersten Wahlgang nicht gewählt wurden und mindestens acht Prozent der gültigen Stimmen erhalten haben. Überdies können die Listen, auf denen ein Kandidat figuriert, der mindestens acht Prozent der gültigen Stimmen erhalten hat: \*
+<sup>2</sup> Am zweiten Wahlgang können jene Kandidaten teilnehmen, die im ersten Wahlgang nicht gewählt wurden und eine Stimmenzahl grösser oder gleich acht Prozent der Gesamtzahl der Stimmenden erhalten haben. Überdies können die Listen, auf denen einer der Kandidaten eine Stimmenzahl grösser oder gleich acht Prozent der Gesamtzahl der Stimmenden erhalten hat: \*
 
 - a) \* einen oder mehrere neue Kandidaten enthalten;
-- b) \* die Ersetzung eines oder mehrerer Kandidaten vorsehen.
+- b) \* die Ersetzung eines oder mehrerer Kandidaten erfahren.
 
-Kandidaten für die Staatsratswahlen dürfen nur jene Personen sein, die die Wählbarkeitsvoraussetzungen gemäss Artikel 52 der Kantonsverfassung erfüllen (Vertretung der Bezirke und der verfassungsmässigen Regionen).
+Kandidaten für die Staatsratswahlen dürfen nur jene Personen sein, welche die Wählbarkeitsvoraussetzungen gemäss Artikel 52 der Kantonsverfassung erfüllen (Vertretung der Bezirke und der verfassungsmässigen Regionen).
 
 <sup>3</sup> Im zweiten Wahlgang ist einzig das einfache Mehr erforderlich. Bei Stimmengleichheit entscheidet das Los (Art. 84).
 
@@ -981,7 +985,7 @@ Kandidaten für die Staatsratswahlen dürfen nur jene Personen sein, die die Wä
 
 <sup>1</sup> Ist im zweiten Wahlgang keine Liste hinterlegt worden, können die Stimmbürger für jede wählbare Person stimmen.
 
-<sup>2</sup> Die mit dem erforderlichen Mehr im zweiten Wahlgang gewählten Personen, müssen ihre Wahl ausdrücklich annehmen. Diese Erklärung hat am Montag nach der Wahl gegenüber der Staatskanzlei zu erfolgen. Das Fehlen einer Erklärung bedeutet den Verzicht.
+<sup>2</sup> Die mit dem erforderlichen Mehr im zweiten Wahlgang gewählten Personen müssen ihre Wahl ausdrücklich annehmen. Diese Erklärung hat am Montag nach der Wahl spätestens bis 12 Uhr bei der Staatskanzlei zu erfolgen. Das Fehlen einer Erklärung bedeutet Verzicht. \*
 
 <sup>3</sup> Im Falle des Verzichts wird eine Ergänzungswahl nach Massgabe von Artikel 134 durchgeführt.
 
@@ -1005,7 +1009,7 @@ Kandidaten für die Staatsratswahlen dürfen nur jene Personen sein, die die Wä
 
 ###### Art. 133 Bereinigung der Stimmen
 
-<sup>1</sup> Trägt ein Wahlzettel mehr Namen als es zu wählende Personen hat, so streicht das Wahlbüro die Überzähligen, indem es mit den Namen auf der Rückseite des Wahlzettels beginnt. Die Streichung erfolgt von unten nach oben.
+<sup>1</sup> Trägt ein Wahlzettel mehr Namen als es zu wählende Personen gibt, so streicht das Auszählbüro die Überzähligen, indem es mit den Namen auf der Rückseite des Wahlzettels beginnt. Die Streichung erfolgt von unten nach oben. \*
 
 <sup>2</sup> Enthält der Wahlzettel mehrere parallele Kolonnen, beginnt das Büro mit der Streichung des letzten Namens der Kolonne rechts und fährt in aufsteigender Richtung in dieser Kolonne weiter; falls notwendig, macht das Büro in gleicher Weise weiter für die folgenden Kolonnen und zwar von rechts nach links. Die auf der Seite der senkrechten Kolonnen eingetragenen Namen werden an erster Stelle ebenfalls von rechts beginnend gestrichen.
 
@@ -1023,39 +1027,52 @@ Kandidaten für die Staatsratswahlen dürfen nur jene Personen sein, die die Wä
 
 <sup>1</sup> Die Verteilung der Sitze unter den Bezirken erfolgt gemäss Artikel 84 der Kantonsverfassung.
 
-<sup>2</sup> Der Staatsrat setzt in einem Beschluss, der im Amtsblatt veröffentlicht wird, die jedem Bezirk und Halbbezirk nach jeder eidgenössischen Volkszählung zugeteilte Anzahl Sitze fest, sobald die Ergebnisse dieser Volkszählung amtlich veröffentlicht sind.
+<sup>2</sup> Der Staatsrat setzt in einem Beschluss, der im Amtsblatt veröffentlicht wird, die jedem Bezirk und Halbbezirk aufgrund der letzten amtlich veröffentlichten Bevölkerungsstatistik zugeteilte Anzahl Sitze fest. \*
 
 ## 6.2 Wahlsystem
 
-###### Art. 136 Proporzvertretung
+###### Art. 136 Doppelt-proportionale Zuteilung \*
 
-<sup>1</sup> Die Abgeordneten und die Ersatzpersonen werden direkt vom Volk nach dem Proporzsystem gewählt. \*
+<sup>1</sup> Die Abgeordneten und die Suppleanten werden nach dem System der doppelt-proportionalen Zuteilung direkt vom Volk gewählt. \*
 
-<sup>2</sup> Die Wahl der Abgeordneten und Ersatzpersonen findet in einer gemeinsamen Wahl statt.
+<sup>2</sup> Die Wahl der Abgeordneten und der Suppleanten findet in getrennten Urnengängen statt. \*
 
-<sup>3</sup> Unter Nichtigkeitsstrafe muss die Liste mindestens die Kandidatur eines Abgeordneten und einer Ersatzperson enthalten.
+<sup>3</sup> Unter Nichtigkeitsstrafe muss die Liste mindestens die Kandidatur eines Abgeordneten und eines Suppleanten enthalten. \*
 
-###### Art. 136a \* ...
+###### Art. 136a \* Wahlkreise \*
 
-###### Art. 137 Wahlkreis \*
+<sup>1</sup> Das Kantonsgebiet ist in sechs Wahlkreise unterteilt, um die Verteilung der Sitze entsprechend den politischen Kräften zu gewährleisten. \*
 
-<sup>1</sup> Der Bezirk ist der Wahlkreis für die Grossratswahl.
+<sup>2</sup> Die sechs Wahlkreise sind: \*
 
-<sup>2</sup> Die Halbbezirke Östlich-Raron und Westlich-Raron bilden für sich einen getrennten Wahlkreis, sowohl für die Verteilung der Sitze unter die Bezirke als auch für die Wahl der Mitglieder des Grossen Rates.
+- a) der Wahlkreis Brig, unterteilt in drei Unterwahlkreise, die dem Bezirk Goms, dem Halbbezirk Östlich Raron und dem Bezirk Brig entsprechen;
+- b) der Wahlkreis Visp, unterteilt in drei Unterwahlkreise, die dem Bezirk Visp, dem Halbbezirk Westlich Raron und dem Bezirk Leuk entsprechen;
+- c) der Wahlkreis Siders, der aus einem einzigen Unterwahlkreis besteht, der dem Bezirk Siders entspricht;
+- d) der Wahlkreis Sitten, unterteilt in drei Unterwahlkreise, die den Bezirken Sitten, Ering und Gundis entsprechen;
+- e) der Wahlkreis Martinach, unterteilt in zwei Unterwahlkreise, die den Bezirken Martinach und Entremont entsprechen;
+- f) der Wahlkreis Monthey, unterteilt in zwei Unterwahlkreise, die den Bezirken Saint-Maurice und Monthey entsprechen.
+
+###### Art. 137 Unterwahlkreise \*
+
+<sup>1</sup> Der Bezirk ist der Unterwahlkreis für die Grossratswahl. \*
+
+<sup>2</sup> Die Halbbezirke Östlich-Raron und Westlich-Raron bilden je einen getrennten Unterwahlkreis, sowohl für die Verteilung der Sitze unter den Bezirken als auch für die Wahl der Mitglieder des Grossen Rates. \*
 
 <sup>3</sup> Die Wahl findet in den Gemeinden statt.
 
-## 6.3 Liste der Kandidaturen
+## 6.3 Kandidatenlisten und Listengruppen \*
 
 ###### Art. 138 Listenhinterlegung
 
-<sup>1</sup> In jedem Bezirk müssen die Listen beim Präfekten des Bezirks gegen Empfangsbestätigung spätestens am Montag der fünften Woche vor der Wahl um 18 Uhr hinterlegt sein.
+<sup>1</sup> In jedem Bezirk müssen die Listen spätestens am Montag der achten Woche vor der Wahl um 12 Uhr beim Präfekten des Bezirks gegen Empfangsbestätigung hinterlegt sein. \*
 
 <sup>2</sup> Der Versand der Listen auf dem Postweg oder mit anderen Mitteln (Fax, elektronisch) ist nicht zulässig.
 
 <sup>3</sup> Jede Liste muss eine Bezeichnung tragen, die sie von den anderen Listen unterscheidet.
 
-###### Art. 138a \* ...
+###### Art. 138a \* Listengruppen \*
+
+<sup>1</sup> Die Listen, welche die gleiche Bezeichnung und die gleiche Ordnungsnummer aufweisen, bilden auf der Ebene des Wahlkreises eine Listengruppe. \*
 
 ###### Art. 139 Annahme der Kandidaturen
 
@@ -1063,9 +1080,9 @@ Kandidaten für die Staatsratswahlen dürfen nur jene Personen sein, die die Wä
 
 ###### Art. 140 Anzahl und Bezeichnung der Kandidaten
 
-<sup>1</sup> Die Listen dürfen nicht mehr Kandidaten enthalten als Abgeordnete oder Ersatzpersonen im Bezirk zu wählen sind. Kein Name darf mehr als einmal vorkommen. Überzählige Namen werden gestrichen.
+<sup>1</sup> Die Listen dürfen nicht mehr Kandidaten enthalten als Abgeordnete und Suppleanten im Bezirk zu wählen sind. Kein Name darf mehr als einmal vorkommen. Überzählige Namen werden gestrichen. \*
 
-<sup>2</sup> Kein Name darf gleichzeitig auf der Liste der Abgeordneten und jener der Ersatzpersonen vorkommen. Ist dies der Fall wird er von der Liste der Ersatzpersonen gestrichen.
+<sup>2</sup> Kein Name darf gleichzeitig auf der Liste der Abgeordneten und jener der Suppleanten vorkommen. Ist dies der Fall wird er von der Liste der Suppleanten gestrichen. \*
 
 ###### Art. 141 Mehrfache Kandidaturen
 
@@ -1077,7 +1094,7 @@ Kandidaten für die Staatsratswahlen dürfen nur jene Personen sein, die die Wä
 
 ###### Art. 142 Listenunterzeichner - Vertreter
 
-<sup>1</sup> Die Liste muss von mindestens zehn Stimmbürgern, die im Bezirk stimmberechtigt sind, unterzeichnet werden.
+<sup>1</sup> Die Liste muss von mindestens zehn Bürgern, die im Bezirk stimmberechtigt sind, unterzeichnet werden. Jeder Listenunterzeichner muss handschriftlich und leserlich Namen, Vornamen, Beruf, Geburtsdatum, Wohnsitz und Unterschrift anbringen. \*
 
 <sup>2</sup> Die Listenunterzeichner bezeichnen einen Vertreter sowie einen Stellvertreter, der für die Verbindung zu den Behörden besorgt ist. Unterlassen sie dies, gilt der Erstunterzeichner als Vertreter und der Nächstfolgende als dessen Stellvertreter.
 
@@ -1111,19 +1128,19 @@ Kandidaten für die Staatsratswahlen dürfen nur jene Personen sein, die die Wä
 
 <sup>3</sup> Wird ein Mangel nicht innert der eingeräumten Frist beseitigt, wird die Liste als ungültig erklärt. Betrifft ein Mangel nur eine einzige Kandidatur, wird einzig der Name dieses Kandidaten gestrichen.
 
-<sup>4</sup> Die Entscheide des Präfekten sind spätestens am Freitag der fünften Woche vor der Wahl zu fällen und sofort mitzuteilen. Die Beschwerden gegen diese Entscheide sind innert 24 Stunden beim Staatsrat einzureichen, der spätestens am Mittwoch der vierten Woche vor der Wahl endgültig entscheidet.
+<sup>4</sup> Die Entscheide des Präfekten sind spätestens am Freitag der achten Woche vor der Wahl zu fällen und sofort mitzuteilen. Die Beschwerden gegen diese Entscheide sind innert 24 Stunden beim Staatsrat einzureichen, der spätestens am Mittwoch der siebten Woche vor der Wahl endgültig entscheidet. \*
 
-<sup>5</sup> Nach dem Donnerstag der vierten Woche vor der Wahl dürfen an den Listen keine Änderung mehr vorgenommen werden.
+<sup>5</sup> Nach dem Donnerstag der siebten Woche vor der Wahl darf an den Listen keine Änderung mehr vorgenommen werden. \*
 
 ###### Art. 148 Endgültige Listen
 
-<sup>1</sup> Die endgültig erstellten Listen der Kandidaturen bilden die offiziellen Listen.
+<sup>1</sup> Die endgültig erstellten Kandidatenlisten bilden die offiziellen Listen. Diese Listen werden so früh wie möglich im Amtsblatt publiziert. \*
 
-<sup>2</sup> Jede Liste wird durch den Präfekten mit einer Ordnungsnummer nach der Reihenfolge ihrer Vorlegung versehen. Die Ordnungsnummer bildet integrierenden Bestandteil der Liste. \*
+<sup>2</sup> Die Präfekten übermitteln die Listen zum Druck und zur Veröffentlichung im Amtsblatt mit ihrer Bezeichnung an das zuständige Departement. \*
 
-<sup>3</sup> Die Präfekten übermitteln die Listen an das zuständige Departement zum Druck und zu ihrer Veröffentlichung im Amtsblatt mit ihrer Bezeichnung und ihrer Ordnungsnummer. \*
+<sup>3</sup> Das zuständige Departement teilt jeder Listengruppe in jedem Wahlkreis eine Ordnungsnummer zu. Diese Ordnungsnummer bildet integrierenden Bestandteil jeder Liste. Die Zuteilung der Ordnungsnummern erfolgt mittels Losziehung zwischen den Listengruppen, die in allen Bezirken des Wahlkreises hinterlegt worden sind. Die anderen Listen oder Listengruppen erhalten eine nachfolgende Ordnungsnummer, nötigenfalls durch Losziehung. \*
 
-<sup>4</sup> Diese Veröffentlichung erfolgt im Amtsblatt am zweiten Freitag vor dem Urnengang oder spätestens am Mittwoch vor dem Urnengang.
+<sup>4</sup> … \*
 
 ###### Art. 149 Verbot der Listenverbindung
 
@@ -1139,7 +1156,7 @@ Kandidaten für die Staatsratswahlen dürfen nur jene Personen sein, die die Wä
 
 <sup>3</sup> Wer einen gedruckten Wahlzettel benutzt, kann Kandidatennamen streichen, Kandidatennamen von anderen Listen eintragen (panaschieren). Er kann auch die Bezeichnung und die Ordnungsnummer der Liste streichen oder diese durch eine andere Bezeichnung oder eine andere Ordnungsnummer ersetzen.
 
-<sup>4</sup> Man kann nur für Kandidaten stimmen, die auf einer im Wahlkreis gültig hinterlegten Liste stehen. \*
+<sup>4</sup> Man kann nur für Kandidaten stimmen, die auf einer im Unterwahlkreis gültig hinterlegten Liste stehen. \*
 
 <sup>5</sup> Kumulieren ist nicht zulässig und der Name eines Kandidaten, der mehr als einmal auf dem gleichen Wahlzettel aufgeführt ist, zählt nur als eine Kandidatenstimme.
 
@@ -1147,15 +1164,15 @@ Kandidaten für die Staatsratswahlen dürfen nur jene Personen sein, die die Wä
 
 ###### Art. 151 Gültigkeit der Stimmen, Zusatzstimmen und leere Stimmen
 
-<sup>1</sup> Der Stimmbürger verfügt über so viele Stimmen wie es Abgeordnete und Ersatzpersonen im Bezirk zu wählen gibt.
+<sup>1</sup> Für jede Wahl verfügt der Stimmbürger über so viele Stimmen wie es Abgeordnete und Suppleanten im Bezirk zu wählen gibt. \*
 
 <sup>2</sup> Enthält ein Wahlzettel weniger Kandidatennamen als zu wählende Mitglieder, gelten die nicht benützten Kandidatenstimmen als so viele Zusatzstimmen für die Liste, deren Bezeichnung oder Ordnungsnummer der Wahlzettel trägt. Trägt der Wahlzettel weder Bezeichnung noch Ordnungsnummer, oder trägt er mehrere Bezeichnungen, werden die nicht benutzten Stimmen als leere Stimmen bezeichnet.
 
 <sup>3</sup> Die Namen, die auf keiner Liste stehen, werden nicht berücksichtigt. Die auf sie entfallenden Stimmen zählen jedoch als Zusatzstimmen, sofern der Wahlzettel die Bezeichnung einer Liste oder eine Ordnungsnummer trägt und mindestens den Namen einer gültig hinterlegten Kandidatur beinhaltet.
 
-<sup>4</sup> Trägt ein Wahlzettel mehr Namen als zu wählende Mitglieder, streicht das Wahlbüro die überzähligen, indem es mit den Namen auf der Rückseite des Wahlzettels beginnt. Die Streichung erfolgt von unten nach oben. Enthält der Wahlzettel mehrere parallele Kolonnen, beginnt das Büro mit der Streichung der letzten Namen der Kolonne rechts und fährt in aufsteigender Richtung in dieser Kolonne weiter; falls notwendig, macht das Büro in gleicher Weise weiter für die folgenden Kolonnen und zwar von rechts nach links. Die auf der Seite der senkrechten Kolonnen eingetragenen Namen werden an erster Stelle ebenfalls von rechts beginnend gestrichen.
+<sup>4</sup> Trägt ein Wahlzettel mehr Namen als zu wählende Mitglieder, streicht das Auszählbüro die Überzähligen, indem es mit den Namen auf der Rückseite des Wahlzettels beginnt. Die Streichung erfolgt von unten nach oben. Enthält der Wahlzettel mehrere parallele Spalten, beginnt das Büro mit der Streichung der letzten Namen der Spalte rechts und fährt in aufsteigender Richtung in dieser Spalte weiter; falls notwendig, macht das Büro in gleicher Weise weiter für die folgenden Spalten und zwar von rechts nach links. Die auf der Seite der senkrechten Spalten eingetragenen Namen werden an erster Stelle ebenfalls von rechts beginnend gestrichen. \*
 
-<sup>5</sup> Wahlzettel, die eine Listenbezeichnung aber keinen Namen eines im Wahlkreis vorgeschlagenen Kandidaten tragen, sind ungültig. \*
+<sup>5</sup> Wahlzettel, die eine Listenbezeichnung, aber keinen Namen eines im Unterwahlkreis vorgeschlagenen Kandidaten tragen, sind ungültig. \*
 
 ## 6.5 Stimmenauszählung und Sitzverteilung
 
@@ -1163,36 +1180,43 @@ Kandidaten für die Staatsratswahlen dürfen nur jene Personen sein, die die Wä
 
 <sup>1</sup> Nach Schluss des Urnengangs gibt das Auszählbüro der Staatskanzlei sofort telefonisch oder durch ein anderes vorgeschriebenes oder vom Staatsrat erlaubtes Mittel die Resultate bekannt.
 
-<sup>2</sup> Es übermittelt dem Zentralbüro des Bezirks die Wahlprotokolle und die vom zuständigen Departement bereitgestellten Auszählformulare. \*
+<sup>2</sup> Es übermittelt dem Zentralbüro die Wahlprotokolle und die vom zuständigen Departement bereitgestellten Auszählformulare. \*
 
-###### Art. 153 \* Zentralbüro des Bezirks
+###### Art. 153 \* Zentralbüro \*
 
-<sup>1</sup> Der Präfekt und die Gemeindepräsidenten bilden das Zentralbüro des Bezirks.
+<sup>1</sup> Das Zentralbüro besteht aus einem Präfekten pro Wahlkreis, dem Staatskanzler, der dem Büro vorsteht, sowie einem Vizekanzler und einem Vertreter des zuständigen Departements. \*
 
-<sup>2</sup> Das Büro trifft sich spätestens am Vormittag des Montags, der der Wahl folgt und schreitet zum Zusammenzug der Resultate, zur Verteilung der Sitze auf die Listen. Es erstellt getrennt das Wahlprotokoll der Abgeordneten und der Ersatzpersonen seines Bezirks.
+<sup>2</sup> Das Büro trifft sich spätestens am Vormittag des Montags, der auf die Wahl folgt, und schreitet zum Zusammenzug der Resultate sowie zur Verteilung der Sitze auf die Wahlkreise und Unterwahlkreise. Es erstellt das Wahlprotokoll getrennt nach Abgeordneten und nach Suppleanten. \*
 
 ###### Art. 154 Quorum
 
-<sup>1</sup> Die Listen, die nicht acht Prozent der Summe der Parteistimmen erreicht haben, sind von der Verteilung ausgeschlossen. Die Stimmen der ausgeschlossenen Listen werden jedoch für die Bestimmung des Quotienten berücksichtigt. \*
+<sup>1</sup> Die Listengruppe, die in mindestens einem Unterwahlkreis acht Prozent erreicht, nimmt an der Oberzuteilung der Sitze teil. Die Stimmen der ausgeschlossenen Listen werden für die Bestimmung des Zuteilungsquotienten nicht berücksichtigt. \*
 
-###### Art. 155 \* Erste Verteilung
+###### Art. 155 \* Oberzuteilung nach Wahlkreis \*
 
-<sup>1</sup> Die Summe der Parteistimmen wird durch die um eins erhöhte Zahl der zu verteilenden Sitze geteilt. Die so erhaltene Zahl wird auf die nächst höhere ganze Zahl erhöht, die dann den Quotienten bildet.
+<sup>1</sup> Die gesamte Stimmenzahl jeder Liste pro Bezirk wird durch die Zahl der im betreffenden Bezirk zu vergebenden Sitze geteilt und auf die nächsthöhere oder -tiefere ganze Zahl gerundet. Das Ergebnis bestimmt die gewichtete Wählerzahl jeder Liste im entsprechenden Unterwahlkreis. \*
 
-<sup>2</sup> Jede Liste, die das Quorum erreicht hat, hat Anspruch auf so viele Abgeordnete und Ersatzpersonen, als der Quotient in der Summe der Parteistimmen enthalten ist.
+<sup>2</sup> In jeder Listengruppe werden die gewichteten Wählerzahlen der Listen zusammengezählt. Die Summe wird durch den Zuteilungsquotienten geteilt und auf die nächsthöhere oder -tiefere ganze Zahl gerundet. Das Ergebnis bezeichnet die Anzahl Sitze der betreffenden Listengruppe für den entsprechenden Wahlkreis. \*
 
-###### Art. 156 \* Weitere Verteilungen
+<sup>3</sup> Das zuständige Departement legt die Zuteilungsquotienten so fest, dass alle Sitze in jedem Wahlkreis zugeteilt werden. \*
 
-<sup>1</sup> Sind noch nicht alle Mandate verteilt, so werden die verbliebenen einzeln und nacheinander nach folgenden Regeln zugeteilt:
+<sup>4</sup> In den Wahlkreisen, die bloss aus einem einzigen Unterwahlkreis bestehen, ist diese Zuteilung definitiv. \*
 
-- a) die Stimmenzahl jeder Liste wird durch die um eins vergrösserte Anzahl der ihr bereits zugeteilten Sitze geteilt;
-- b) der nächste Sitz wird derjenigen Liste zugeteilt, die den grössten Quotienten aufweist;
-- c) haben mehrere Listen aufgrund des gleichen Quotienten den gleichen Anspruch auf den nächsten Sitz, so erhält jene unter diesen Listen den nächsten Sitz, welche bei der Teilung nach Artikel 155 Absatz 2 den grössten Rest erzielte;
-- d) falls noch immer mehrere Listen den gleichen Anspruch haben, geht der Sitz an jene dieser Listen, welche die grösste Parteistimmenzahl aufweist;
-- e) haben immer noch mehrere Listen den gleichen Anspruch, so erhält jene dieser Listen den nächsten Sitz, bei welcher der Kandidat die grösste Stimmenzahl aufweist;
-- f) falls mehrere solche Kandidaten die gleiche Stimmenzahl aufweisen, entscheidet das Los.
+###### Art. 156 \* Unterzuteilung nach Unterwahlkreis \*
 
-<sup>2</sup> Dieses Vorgehen wird so lange wiederholt, bis alle Sitze zugeteilt sind.
+<sup>1</sup> Die Stimmenzahl jeder Liste wird durch den Unterwahlkreis-Divisor und den Listengruppen-Divisor geteilt und auf die nächsthöhere oder -tiefere ganze Zahl gerundet. Das Ergebnis bezeichnet die Anzahl Sitze jeder Liste in den Bezirken. \*
+
+- a) \* …
+- b) \* …
+- c) \* …
+- d) \* …
+- e) \* …
+- f) \* …
+
+<sup>2</sup> Das zuständige Departement legt den Unterwahlkreis-Divisor und den Listengruppen-Divisor so fest, dass bei einem Vorgehen nach Absatz 1: \*
+
+- a) \* jeder Bezirk die ihm vom Staatsrat zugewiesene Anzahl Sitze erhält und
+- b) \* jede Listengruppe die ihr gemäss Oberzuteilung zustehende Anzahl Sitze erhält.
 
 ###### Art. 157 Ermittlung der Gewählten
 
@@ -1200,13 +1224,13 @@ Kandidaten für die Staatsratswahlen dürfen nur jene Personen sein, die die Wä
 
 <sup>2</sup> Bei Stimmengleichheit entscheidet das Los.
 
-<sup>3</sup> Werden einer Liste mehr Sitze zugeteilt als sie Kandidaten aufführt, so werden die verbleibenden Sitze den Ersatzpersonen in der Reihenfolge der erhaltenen Stimmen zugewiesen, gegebenenfalls durch Losziehung im Falle von Stimmengleichheit.
+<sup>3</sup> Werden einer Abgeordneten-Liste mehr Sitze zugeteilt als sie Kandidaten aufführt, so werden die verbleibenden Sitze in der Reihenfolge der erhaltenen Stimmen den Suppleanten zugewiesen, gegebenenfalls durch Losziehung im Falle von Stimmengleichheit. \*
 
-<sup>4</sup> Gibt es keine Ersatzpersonen mehr, sind die Listenunterzeichner der betreffenden Liste berechtigt, auf Verlangen des Staatsrates eine Liste der Kandidaturen vorzulegen. Diese muss von der Mehrheit der Unterzeichner genehmigt werden. Dasselbe Verfahren gilt, wenn einer Liste der Ersatzpersonen mehr Sitze zugeteilt werden, als sie Kandidaten enthält.
+<sup>4</sup> Gibt es keine Suppleanten mehr, sind die Listenunterzeichner der betreffenden Liste berechtigt, auf Verlangen des Staatsrates eine Kandidatenliste vorzulegen. Diese muss von der Mehrheit der Unterzeichner genehmigt werden. Dasselbe Verfahren gilt, wenn einer Suppleantenliste mehr Sitze zugeteilt werden, als sie Kandidaten enthält. \*
 
 <sup>5</sup> Die so ermittelten Personen gelten als in stiller Wahl gewählt.
 
-<sup>6</sup> Machen die Unterzeichner der Kandidatenliste keinen Gebrauch von ihrem Recht, findet eine Ergänzungswahl an einem vom Staatsrat festgelegten Datum statt. \*
+<sup>6</sup> Machen die Unterzeichner der Kandidatenliste keinen Gebrauch von ihrem Recht, findet im betroffenen Unterwahlkreis an einem vom Staatsrat festgelegten Datum eine Ergänzungswahl statt. \*
 
 ## 6.6 Besondere Fälle, Vakanz, Rücktritt und Verfassungsrat
 
@@ -1220,13 +1244,17 @@ Kandidaten für die Staatsratswahlen dürfen nur jene Personen sein, die die Wä
 
 <sup>4</sup> … \*
 
+<sup>4a</sup> Die Stimmen, die diesen Personen zugeteilt werden, werden in der Berechnung der Stimmen für die Oberzuteilung pro Wahlkreis nicht berücksichtigt. \*
+
 ###### Art. 159 Hinterlegung einer einzigen Liste
 
 <sup>1</sup> Liegt nur eine einzige hinterlegte Liste vor, sind alle Kandidaten dieser Liste ohne Urnengang gewählt.
 
-<sup>2</sup> Ist die Zahl der Kandidaten dieser Liste kleiner als die Zahl der zu bestellenden Sitze, findet an dem für den ordentlichen Urnengang vorgesehenen Datum eine Ergänzungswahl nach dem Majorzsystem statt. Gewählt sind die Personen mit der grössten Zahl erhaltener Stimmen (relatives Mehr). Im Falle von Stimmengleichheit entscheidet das Los.
+<sup>2</sup> Ist die Zahl der Kandidaten dieser Liste kleiner als die Zahl der zu besetzenden Sitze, findet an dem für den ordentlichen Urnengang vorgesehenen Datum eine Ergänzungswahl nach dem Majorzsystem ohne Listenhinterlegung statt. Gewählt sind die Personen mit der grössten Zahl erhaltener Stimmen (relatives Mehr). Im Falle von Stimmengleichheit entscheidet das Los. \*
 
 <sup>3</sup> … \*
+
+<sup>3a</sup> Die zugeteilten Stimmen und Sitze werden in der Berechnung der Stimmen für die Oberzuteilung pro Wahlkreis nicht berücksichtigt. \*
 
 ###### Art. 160 Vakanz während der Amtsdauer
 
@@ -1234,15 +1262,15 @@ Kandidaten für die Staatsratswahlen dürfen nur jene Personen sein, die die Wä
 
 <sup>2</sup> Der Staatsrat erklärt demnach den ersten Nichtgewählten dieser Liste zum Abgeordneten. Im Falle von Stimmengleichheit entscheidet das Los.
 
-<sup>3</sup> Hat die Liste, welcher dieser Sitz zugeteilt wurde, keine Nichtgewählten, so erklärt der Staatsrat die Ersatzperson in der Reihenfolge der erhaltenen Stimmen zum Abgeordneten.
+<sup>3</sup> Hat die Liste, welcher dieser Sitz zugeteilt wurde, keine Nichtgewählten, so erklärt der Staatsrat den Suppleant in der Reihenfolge der erhaltenen Stimmen zum Abgeordneten. \*
 
-<sup>4</sup> Im Falle von Tod, Wahlunfähigkeit oder Verzichts des ersten Nichtgewählten oder der Ersatzperson, so wird derjenige der unmittelbar nachfolgt, als gewählt erklärt.
+<sup>4</sup> Im Falle von Tod, Wahlunfähigkeit oder Verzichts des ersten Nichtgewählten oder des Suppleanten, so wird derjenige der unmittelbar nachfolgt, als gewählt erklärt. \*
 
-<sup>5</sup> Gibt es keine zusätzliche Kandidaten oder Ersatzpersonen, ist Artikel 157 Absätze 4 bis 6 anwendbar. Es findet keine Ersatzwahl statt, wenn die Erneuerung des Grossen Rats innert zwölf Monaten stattfindet. Für die Behebung der Vakanz einer Ersatzperson wird keine Ergänzungswahl organisiert.
+<sup>5</sup> Gibt es keine zusätzliche Kandidaten oder Suppleanten, ist Artikel 157 Absätze 4 bis 6 anwendbar. Es findet keine Ersatzwahl statt, wenn die Erneuerung des Grossen Rats innert zwölf Monaten stattfindet. Für die Behebung der Vakanz eines Suppleanten wird keine Ergänzungswahl organisiert. \*
 
 ###### Art. 161 Rücktritt
 
-<sup>1</sup> Die Abgeordneten und Ersatzpersonen, die zurücktreten, müssen hierüber den Staatsrat schriftlich in Kenntnis setzen, der die für deren Ersetzung notwendigen Massnahmen gemäss den vorstehenden Bestimmungen trifft.
+<sup>1</sup> Die Abgeordneten und Suppleanten, die zurücktreten, müssen hierüber den Staatsrat schriftlich in Kenntnis setzen, der die für deren Ersetzung notwendigen Massnahmen gemäss den vorstehenden Bestimmungen trifft. \*
 
 <sup>2</sup> Der Staatsrat nimmt von Amtes wegen die Ersetzung von Abgeordneten vor, die im Sinn von Artikel 10 des Gesetzes über die Organisation der Räte und die Beziehungen zwischen den Gewalten als Demissionäre gelten.
 
@@ -1278,7 +1306,7 @@ Kandidaten für die Staatsratswahlen dürfen nur jene Personen sein, die die Wä
 
 <sup>2</sup> Zu diesem Zweck wird die Urversammlung einberufen, sofern mindestens ein Fünftel der Stimmbürger diese schriftlich verlangen. In Gemeinden mit mehr als 5'000 Einwohnern ist dieses Begehren von zehn Prozent der Stimmbürger zu stellen.
 
-<sup>3</sup> Dieses Begehren ist im Jahr der Erneuerung der Gemeindebehörden, spätestens aber am 1. Mai des Wahljahres, dem Gemeinderat zu unterbreiten. Wird das Begehren als rechtmässig befunden, so ist es spätestens am 30. Juni dem Stimmvolk zu unterbreiten. \*
+<sup>3</sup> Dieses Begehren ist im Jahr der Erneuerung der Gemeindebehörden, spätestens aber am 1. Mai des Wahljahres, dem Gemeinderat zu unterbreiten. Wird das Begehren als rechtmässig befunden, so ist es spätestens am 30. Juni (Urnenabstimmung) dem Stimmvolk zu unterbreiten. \*
 
 <sup>4</sup> Die Einberufung des Stimmvolkes erfolgt in üblicher Form durch Veröffentlichung mindestens 20 Tage im Voraus.
 
@@ -1318,7 +1346,7 @@ Kandidaten für die Staatsratswahlen dürfen nur jene Personen sein, die die Wä
 
 <sup>2</sup> Das Begehren der Stimmbürger muss im Verlaufe des Jahres, in dem die Erneuerung der Gemeindebehörden stattfindet, spätestens jedoch am 1. Mai des Wahljahres schriftlich beim Gemeindepräsidenten eingereicht werden. Das Begehren der Räte muss innert der gleichen Frist gestellt werden. \*
 
-<sup>3</sup> Werden die Begehren als rechtmässig befunden, so sind sie bis spätestens am 30. Juni dem Stimmvolk vorzulegen. \*
+<sup>3</sup> Werden die Begehren als rechtmässig befunden, so sind sie bis spätestens am 30. Juni (Urnenabstimmung) dem Stimmvolk vorzulegen. \*
 
 <sup>4</sup> Die Einberufung der Stimmberechtigten erfolgt in üblicher Form durch Veröffentlichung mindestens 20 Tage im Voraus.
 
@@ -1368,7 +1396,7 @@ Kandidaten für die Staatsratswahlen dürfen nur jene Personen sein, die die Wä
 
 <sup>1</sup> Der Richter und der Vizerichter der Gemeinde, die alle vier Jahre gewählt werden, treten ihr Amt am ersten Tag des auf ihre Wahl folgenden Jahres an. \*
 
-<sup>2</sup> Die Wahl des Richters und des Vizerichters findet nach dem Majorzsystem statt (Art. 199 bis 205) mit obligatorischer Listenhinterlegung.
+<sup>2</sup> Die Wahl des Richters und des Vizerichters findet nach dem Majorzsystem (Art. 199 bis 205) mit obligatorischer Listenhinterlegung statt. \*
 
 ###### Art. 179 Wählbarkeit
 
@@ -1382,7 +1410,7 @@ Kandidaten für die Staatsratswahlen dürfen nur jene Personen sein, die die Wä
 
 ###### Art. 181 Bildung von interkommunalen Kreisen
 
-<sup>1</sup> Zwei oder mehrere Gemeinden können mittels einer von der Gemeindelegislative angenommenen und vom Staatsrat genehmigten Vereinbarung einen interkommunalen Gerichtskreis im Sinne von Artikel 62 der Kantonsverfassung bilden. Der Entscheid der Gemeindelegislative hat spätestens zwei Monate vor den Wahlen zu erfolgen.
+<sup>1</sup> Zwei oder mehrere Gemeinden können mittels einer von der Gemeindelegislative angenommenen und vom Staatsrat genehmigten Vereinbarung einen interkommunalen Gerichtskreis im Sinne von Artikel 62 der Kantonsverfassung bilden. Der Entscheid der Gemeindelegislative hat spätestens am 30. Juni des Wahljahres zu erfolgen. \*
 
 <sup>2</sup> In diesem Fall bildet der Kreis einen einzigen Wahlkreis für die Wahl eines einzigen Richters und eines einzigen Vizerichters.
 
@@ -1402,13 +1430,13 @@ Kandidaten für die Staatsratswahlen dürfen nur jene Personen sein, die die Wä
 
 <sup>1</sup> In den Gemeinden mit einem getrennten Burgerrat, setzt sich dieser aus mindestens drei und höchstens neun Mitgliedern zusammen.
 
-<sup>2</sup> Der Zahl der Mitglieder des Burgerrats muss immer ungerade sein.
+<sup>2</sup> Die Zahl der Mitglieder des Burgerrats muss immer ungerade sein. \*
 
 ###### Art. 184 Bildung eines getrennten Burgerrats
 
 <sup>1</sup> Im Jahr der Erneuerung der Gemeindebehörden, spätestens aber am 1. Mai des Wahljahres, kann ein Fünftel der in Burgerangelegenheiten stimmberechtigten Bürger (Art. 13 Abs. 1 Bst. b) auf der Gemeindekanzlei ein Gesuch hinterlegen, mit dem die Bildung eines getrennten Burgerrats verlangt wird. Das Gesuch muss die gewünschte Zahl der Burgerräte nennen. \*
 
-<sup>2</sup> Die Abstimmung hat spätestens am 30. Juni desselben Jahres stattzufinden und die Mehrheit der Stimmenden entscheidet, ob sie einen getrennten Rat wählen will. \*
+<sup>2</sup> Die Abstimmung hat spätestens am 30. Juni desselben Jahres stattzufinden und die Mehrheit der Stimmenden entscheidet, ob sie einen getrennten Rat wählen will (Urnenabstimmung). \*
 
 <sup>3</sup> Ist die Trennung der beiden Räte einmal beschlossen, so bleibt sie bis zum gegenteiligen Beschluss der stimmberechtigten Burger aufrechterhalten. Das Verfahren gemäss den Absätzen 1 und 2 ist anwendbar.
 
@@ -1416,11 +1444,11 @@ Kandidaten für die Staatsratswahlen dürfen nur jene Personen sein, die die Wä
 
 ###### Art. 185 Änderung der Zahl der Ratsmitglieder
 
-<sup>1</sup> Jedes Begehren auf Änderung der Zahl der Mitglieder des Burgerrats kann von einem Fünftel der Bürger, die in Burgerangelegenheiten stimmberechtigt sind (Art. 13 Abs. 1 Bst. b) oder vom Burgerrat selber gestellt werden. Das Begehren muss die gewünschte Zahl der Ratsmitglieder nennen.
+<sup>1</sup> Jedes Begehren auf Änderung der Zahl der Mitglieder des Burgerrats kann von einem Fünftel der Burger, die in Burgerangelegenheiten stimmberechtigt sind (Art. 13 Abs. 1 lit. b) oder vom Burgerrat selber gestellt werden. Das Begehren muss die gewünschte Zahl der Ratsmitglieder nennen. \*
 
-<sup>2</sup> Das Begehren der Bürger muss im Verlauf des Jahres der Erneuerung der Burgerbehörden, spätestens aber am 1. Mai des Wahljahres, schriftlich beim Burgerpräsidenten eingereicht werden. Das Begehren des Rats muss innert derselben Frist erfolgen. \*
+<sup>2</sup> Das Begehren der Burger muss im Verlauf des Jahres der Erneuerung der Burgerbehörden, spätestens aber am 1. Mai des Wahljahres, schriftlich beim Burgerpräsidenten eingereicht werden. Das Begehren des Rats muss innert derselben Frist erfolgen. \*
 
-<sup>3</sup> Werden die Begehren als rechtmässig erkannt, so sind sie spätestens am 30. Juni desselben Jahres den Burgern zur Genehmigung vorzulegen. \*
+<sup>3</sup> Werden die Begehren als rechtmässig erkannt, so sind sie spätestens am 30. Juni desselben Jahres den Burgern zur Genehmigung vorzulegen (Urnenabstimmung). \*
 
 <sup>4</sup> Die Einberufung der stimmberechtigten Burger erfolgt in der ordentlichen Form durch Veröffentlichung mindestens 20 Tage im Voraus.
 
@@ -1470,25 +1498,23 @@ Kandidaten für die Staatsratswahlen dürfen nur jene Personen sein, die die Wä
 
 ###### Art. 193 Verweis
 
-<sup>1</sup> Die Bestimmungen betreffend die Grossratswahl nach dem Proporzsystem gelten analog für die Wahl des Generalrats und der Gemeinde- und Burgerräte in den Gemeinden, wo diese Wahlen nach dem Proporzsystem erfolgen.
+<sup>1</sup> Die Bestimmungen betreffend die Grossratswahl gelten analog für die Wahl des Generalrats und der Gemeinde- und Burgerräte in den Gemeinden, in denen diese Wahlen nach dem Proporzsystem erfolgen. \*
 
-<sup>2</sup> Insbesondere gelten die Bestimmungen betreffend die Listenunterzeichner und der Vertreter (Art. 142), die mehrfachen Unterschriften und deren Rückzug (Art. 143 und 144), den Listenrückzug (Art. 145), das Verbot der Listenverbindung (Art. 149), die Stimmabgabe (Art. 150), die Gültigkeit der Stimmen (Art. 151), das Quorum (Art. 154), die Sitzverteilung (Art. 155 und 156), das Fehlen von hinterlegten Listen (Art. 158) und die Hinterlegung einer einzigen Liste (Art. 159).
+<sup>2</sup> Insbesondere gelten die Bestimmungen betreffend die Annahme der Kandidaturen (Art. 139), die Listenunterzeichner und die Vertreter (Art. 142), die mehrfachen Unterschriften und deren Rückzug (Art. 143 und 144), den Listenrückzug (Art. 145), das Verbot der Listenverbindung (Art. 149), die Stimmabgabe (Art. 150), die Gültigkeit der Stimmen (Art. 151), das Fehlen von hinterlegten Listen (Art. 158 Abs. 1 bis 3) und die Hinterlegung einer einzigen Liste (Art. 159 Abs. 1 und 2). \*
 
 <sup>3</sup> Vorbehalten bleiben die Spezialbestimmungen dieses Kapitels.
 
 ###### Art. 194 Listenhinterlegung
 
-<sup>1</sup> Die von den politischen Parteien oder Gruppierungen zusammengestellten Listen, müssen in einem verschlossenen Umschlag spätestens am vierten Montag vor dem betreffenden Urnengang um 18 Uhr gegen Empfangsbestätigung auf der Kanzlei des betreffenden Rats hinterlegt werden. Die Übergabe der Listen auf dem Postweg oder mit anderen Mitteln (Fax, elektronisch) ist nicht zulässig.
+<sup>1</sup> Die von den politischen Parteien oder Gruppierungen zusammengestellten Listen müssen spätestens am siebten Montag vor dem betreffenden Urnengang um 12 Uhr gegen Empfangsbestätigung auf der Kanzlei des betreffenden Rats hinterlegt werden. Die Übergabe der Listen auf dem Postweg oder mit anderen Mitteln (Fax, elektronisch) ist nicht zulässig. \*
 
-<sup>2</sup> Diese Umschläge werden ungeöffnet spätestens am darauf folgenden Tag dem zu einer Sitzung versammelten Rat übermittelt. Die Listen der Kandidaturen werden sodann öffentlich und können auf der betreffenden Gemeindekanzlei eingesehen werden.
+<sup>2</sup> Diese Umschläge werden spätestens am darauf folgenden Tag dem zu einer Sitzung versammelten Rat übermittelt. Die Listen der Kandidaten und der Listenunterzeichner werden sodann öffentlich und können auf der betreffenden Gemeindekanzlei eingesehen werden. \*
 
 <sup>3</sup> Die Hinterlegung der Liste ist im Namen der politischen Partei oder Gruppierung in den Gemeinden mit mehr als 1'000 Stimmbürgern von mindestens zehn und in Gemeinden von 1'000 und weniger Stimmbürgern von mindestens fünf in der Gemeinde wohnhaften Stimmbürgern zu unterzeichnen. Liegt keine Angabe vor, so gilt der Erstunterzeichner als Parteivertreter.
 
 <sup>4</sup> Jede politische Partei kann auf ihrer Liste so viele Kandidaten aufführen als Sitze zu vergeben sind; die zuviel aufgeführten Kandidaten werden am Ende der Liste von Amtes wegen gestrichen.
 
-###### Art. 195 Erzwungene Kandidaturen
-
-<sup>1</sup> Ein Bürger kann nicht gezwungen werden, auf einer Liste aufgeführt zu werden. Auf sein Begehren hin wird er von Amtes wegen von dieser Liste gestrichen.
+###### Art. 195 \* …
 
 ###### Art. 196 Mehrfache Kandidaturen
 
@@ -1502,15 +1528,50 @@ Kandidaten für die Staatsratswahlen dürfen nur jene Personen sein, die die Wä
 
 <sup>2</sup> Der betreffende Rat prüft jeden Wahlvorschlag, streicht die nicht wählbaren Personen, verlangt nötigenfalls die Vervollständigung der Unterzeichnerliste, lässt die von Amtes wegen ausgeschiedenen Personen ersetzen, lässt die Bezeichnung der Kandidaten ergänzen oder berichtigen oder den Namen der Liste abändern, damit diese nicht mit den Listen anderer politischer Parteien oder Gruppierungen verwechselt werden kann.
 
-<sup>3</sup> Diese Änderungen müssen bis zum vierten Donnerstag vor der Wahl um 18 Uhr vorgenommen werden.
+<sup>3</sup> Diese Änderungen müssen bis zum siebten Donnerstag vor der Wahl um 12 Uhr vorgenommen werden. \*
 
 <sup>4</sup> Im Falle von Meinungsverschiedenheiten bezüglich des Eigentums an der Benennung oder am Titel der Liste entscheidet der Staatsrat auf Vormeinung des übergeordneten Organs der beteiligten politischen Partei.
 
 ###### Art. 198 Anschlag
 
-<sup>1</sup> Der betreffende Ratspräsident lässt die rechtzeitig hinterlegten Listen der Kandidaturen am dritten Montag vor der Wahl im öffentlichen Anschlagkasten anschlagen.
+<sup>1</sup> Der betreffende Ratspräsident lässt die rechtzeitig hinterlegten Kandidatenlisten am sechsten Montag vor der Wahl im öffentlichen Anschlagkasten anschlagen. \*
 
 <sup>2</sup> Diese Listen müssen oben eine Ordnungsnummer, die der Reihenfolge ihrer Hinterlegung entspricht, tragen.
+
+###### Art. 198a \* Quorum
+
+<sup>1</sup> Die Listen, die nicht acht Prozent der Summe der Parteistimmen erreicht haben, sind von der Verteilung ausgeschlossen. Die Stimmen der ausgeschlossenen Listen werden jedoch für die Bestimmung des Quotienten berücksichtigt.
+
+###### Art. 198b \* Erste Verteilung
+
+<sup>1</sup> Die Summe der Parteistimmen wird durch die um eins erhöhte Zahl der zu verteilenden Sitze geteilt. Die so erhaltene Zahl wird auf die nächsthöhere ganze Zahl erhöht, die dann den Quotienten bildet.
+
+<sup>2</sup> Jede Liste, die das Quorum erreicht hat, hat Anspruch auf so viele Gewählte als der Quotient in der Summe der Parteistimmen enthalten ist.
+
+###### Art. 198c \* Weitere Verteilungen
+
+<sup>1</sup> Sind noch nicht alle Sitze verteilt, so werden die verbliebenen einzeln und nacheinander nach folgenden Regeln zugeteilt:
+
+- a) die Stimmenzahl jeder Liste wird durch die um eins vergrösserte Anzahl der ihr bereits zugeteilten Sitze geteilt;
+- b) der nächste Sitz wird derjenigen Liste zugeteilt, die den grössten Quotienten aufweist;
+- c) haben mehrere Listen aufgrund des gleichen Quotienten den gleichen Anspruch auf den nächsten Sitz, so erhält jene unter diesen Listen den nächsten Sitz, welche bei der Teilung nach Artikel 198b Absatz 2 den grössten Rest erzielte;
+- d) falls noch immer mehrere Listen den gleichen Anspruch haben, geht der Sitz an jene dieser Listen, welche die grösste Parteistimmenzahl aufweist;
+- e) haben immer noch mehrere Listen den gleichen Anspruch, so erhält jene dieser Listen den nächsten Sitz, bei welcher der Kandidat die grösste Stimmenzahl aufweist;
+- f) falls mehrere solche Kandidaten die gleiche Stimmenzahl aufweisen, entscheidet das Los.
+
+<sup>2</sup> Dieses Vorgehen wird so lange wiederholt, bis alle Sitze zugeteilt sind.
+
+###### Art. 198d \* Ermittlung der Gewählten
+
+<sup>1</sup> Von jeder Liste werden bis zur Zahl der erzielten Sitze die Kandidaten als gewählt erklärt, die am meisten Stimmen erhalten haben.
+
+<sup>2</sup> Bei Stimmengleichheit entscheidet das Los.
+
+<sup>3</sup> Werden einer Liste mehr Sitze zugeteilt als sie Kandidaten enthält, so sind die Listenunterzeichner der betreffenden Liste berechtigt, eine Kandidatenliste vorzulegen. Diese muss von der Mehrheit der Unterzeichner genehmigt werden.
+
+<sup>4</sup> Die so ermittelten Personen gelten als in stiller Wahl gewählt.
+
+<sup>5</sup> Machen die Unterzeichner der Kandidatenliste keinen Gebrauch von ihrem Recht, findet eine Ergänzungswahl an einem vom Gemeinderat festgelegten Datum statt.
 
 ### 7.3.2 Majorzsystem
 
@@ -1526,13 +1587,11 @@ Kandidaten für die Staatsratswahlen dürfen nur jene Personen sein, die die Wä
 
 ###### Art. 200 Kandidatenlisten
 
-<sup>1</sup> Die Wahl nach dem Majorzsystem findet mit amtlicher Listenhinterlegung statt. Die Listen dürfen nicht mehr Kandidaten aufweisen als Mitglieder zu wählen sind.
+<sup>1</sup> Die Wahl nach dem Majorzsystem findet mit amtlicher Listenhinterlegung statt. Die Listen dürfen nicht mehr Kandidaten aufweisen als Mitglieder zu wählen sind. \*
 
-\*
+<sup>2</sup> Im ersten Wahlgang müssen die Kandidatenlisten, mit oder ohne Bezeichnung, spätestens bis zu folgenden Terminen bei der Gemeindekanzlei hinterlegt werden: \*
 
-<sup>2</sup> Im ersten Wahlgang müssen die Kandidatenlisten, mit oder ohne Bezeichnung, bei der Gemeindekanzlei spätestens bis zu folgenden Terminen hinterlegt werden: \*
-
-- a) \* für die Gemeinderats- und Burgerratswahlen, die Wahl des Gemeinderichters- und des Vizerichters: spätestens am vierten Montag vor den Wahlen um 18 Uhr;
+- a) \* für die Gemeinderats- und Burgerratswahlen, die Wahl des Gemeinderichters- und des Vizerichters: spätestens am siebten Montag vor den Wahlen um 12 Uhr;
 - b) \* für die Präsidenten- und Vizepräsidentenwahlen: am Dienstag, der auf die Gemeinderats- bzw. Burgerratswahlen folgt, spätestens um 12 Uhr.
 
 Die hinterlegten Listen müssen von den Kandidaten vorgängig unterzeichnet sein und spätestens am darauf folgenden Tag im öffentlichen Anschlagkasten publiziert werden.
@@ -1559,7 +1618,7 @@ Die hinterlegten Listen müssen von den Kandidaten vorgängig unterzeichnet sein
 
 ###### Art. 203 Bereinigung der Stimmen
 
-<sup>1</sup> Trägt ein Wahlzettel mehr Namen als es zu wählende Kandidaten hat, so streicht das Wahlbüro die überzähligen, indem es mit den Namen auf der Rückseite des Wahlzettels beginnt. Die Streichung erfolgt von unten nach oben.
+<sup>1</sup> Trägt ein Wahlzettel mehr Namen als es zu wählende Kandidaten gibt, so streicht das Auszählbüro die Überzähligen, indem es mit den Namen auf der Rückseite des Wahlzettels beginnt. Die Streichung erfolgt von unten nach oben. \*
 
 <sup>2</sup> Enthält der Wahlzettel mehrere parallele Kolonnen, beginnt das Büro mit der Streichung des letzten Namens der Kolonne rechts und fährt in aufsteigender Richtung in dieser Kolonne weiter; falls notwendig, macht das Büro in gleicher Weise weiter für die folgenden Kolonnen und zwar von rechts nach links. Die auf der Seite der senkrechten Kolonnen eingetragenen Namen werden an erster Stelle ebenfalls von rechts beginnend gestrichen.
 
@@ -1579,7 +1638,7 @@ Die hinterlegten Listen müssen von den Kandidaten vorgängig unterzeichnet sein
 
 ### 7.3.3 Wechsel des Wahlsystems
 
-###### Art. 206 Begehren auf Einführung des Proporzsystems
+###### Art. 206 Wechsel des Systems \*
 
 <sup>1</sup> In den Gemeinden mit weniger als 1'500 Einwohnern beziehungsweise wohnsässigen Burgern kann ein Fünftel der Stimmberechtigten einen Wechsel des Wahlsystems verlangen. \*
 
@@ -1611,7 +1670,7 @@ Die hinterlegten Listen müssen von den Kandidaten vorgängig unterzeichnet sein
 
 ###### Art. 210 Ergänzungswahlen beim Majorzsystem
 
-<sup>1</sup> Den Ergänzungswahlen beim Majorzsystem geht die obligatorische Hinterlegung der Liste der Kandidaturen bei der Gemeindekanzlei spätestens am zweiten Dienstag, welcher der Wahl vorausgeht, um 18 Uhr, voraus.
+<sup>1</sup> Den Ergänzungswahlen beim Majorzsystem geht die obligatorische Hinterlegung der Kandidatenliste bei der Gemeindekanzlei spätestens am zweiten Dienstag vor der Wahl um 12 Uhr voraus. \*
 
 <sup>2</sup> Im Übrigen finden die Bestimmungen über die Wahl im Majorzsystem Anwendung.
 
@@ -1679,7 +1738,7 @@ Die hinterlegten Listen müssen von den Kandidaten vorgängig unterzeichnet sein
 
 ###### Art. 221 Disziplinarische Massnahmen
 
-<sup>1</sup> Der Staatsrat kann den Mitgliedern der kommunalen Behörden, den kommunalen Beamten und Angestellten sowie den Mitgliedern der Wahlbüros, welche die ihnen vom vorliegenden Gesetz und seinen Ausführungsbestimmungen auferlegten Amtspflichten vorsätzlich oder grobfahrlässig verletzen, eine Busse bis höchstens 5'000 Franken erteilen.
+<sup>1</sup> Der Staatsrat kann den Mitgliedern der kommunalen Behörden, den kommunalen Beamten und Angestellten sowie den Mitgliedern der Wahl- und Auszählbüros, welche die ihnen vom vorliegenden Gesetz und seinen Ausführungsbestimmungen auferlegten Amtspflichten vorsätzlich oder grobfahrlässig verletzen, eine Busse bis höchstens 5'000 Franken auferlegen. \*
 
 <sup>2</sup> Die administrativen Strafverfahren werden vom Gesetz über das Verwaltungsverfahren und die Verwaltungsrechtspflege sowie von der Strafprozessordnung geregelt.
 
@@ -1805,96 +1864,356 @@ CSW BO/Abl. 29/2004, 52/2004
 | 09.03.2016 | 09.04.2017 | Art. 158 Abs. 4 | aufgehoben | BO/Abl. 15/2016 |
 | 09.03.2016 | 08.04.2016 | Art. 159 Abs. 3 | eingefügt | BO/Abl. 15/2016 |
 | 09.03.2016 | 09.04.2017 | Art. 159 Abs. 3 | aufgehoben | BO/Abl. 15/2016 |
+| 14.12.2017 | 01.07.2018 | Art. 11 Abs. 1, a) | geändert | BO/Abl. 3/2018, 24/2018 |
+| 14.12.2017 | 01.07.2018 | Art. 14 Abs. 1 | geändert | BO/Abl. 3/2018, 24/2018 |
+| 14.12.2017 | 01.07.2018 | Art. 14 Abs. 2 | geändert | BO/Abl. 3/2018, 24/2018 |
+| 14.12.2017 | 01.07.2018 | Art. 16 Abs. 3, a) | geändert | BO/Abl. 3/2018, 24/2018 |
+| 14.12.2017 | 01.07.2018 | Art. 18 Abs. 3 | geändert | BO/Abl. 3/2018, 24/2018 |
+| 14.12.2017 | 01.07.2018 | Art. 19 Abs. 2 | geändert | BO/Abl. 3/2018, 24/2018 |
+| 14.12.2017 | 01.07.2018 | Art. 22 Abs. 1 | geändert | BO/Abl. 3/2018, 24/2018 |
+| 14.12.2017 | 01.07.2018 | Art. 24 Abs. 3 | eingefügt | BO/Abl. 3/2018, 24/2018 |
+| 14.12.2017 | 01.07.2018 | Art. 26 | Titel geändert | BO/Abl. 3/2018, 24/2018 |
+| 14.12.2017 | 01.07.2018 | Art. 26 Abs. 2 | geändert | BO/Abl. 3/2018, 24/2018 |
+| 14.12.2017 | 01.07.2018 | Art. 26 Abs. 4 | geändert | BO/Abl. 3/2018, 24/2018 |
+| 14.12.2017 | 01.07.2018 | Art. 32 Abs. 1 | geändert | BO/Abl. 3/2018, 24/2018 |
+| 14.12.2017 | 01.07.2018 | Art. 32 Abs. 2 | aufgehoben | BO/Abl. 3/2018, 24/2018 |
+| 14.12.2017 | 01.07.2018 | Art. 33 Abs. 1 | geändert | BO/Abl. 3/2018, 24/2018 |
+| 14.12.2017 | 01.07.2018 | Art. 33 Abs. 2 | geändert | BO/Abl. 3/2018, 24/2018 |
+| 14.12.2017 | 01.07.2018 | Art. 34 Abs. 1 | geändert | BO/Abl. 3/2018, 24/2018 |
+| 14.12.2017 | 01.07.2018 | Art. 37 Abs. 1 | geändert | BO/Abl. 3/2018, 24/2018 |
+| 14.12.2017 | 01.07.2018 | Art. 55 Abs. 2 | geändert | BO/Abl. 3/2018, 24/2018 |
+| 14.12.2017 | 01.07.2018 | Art. 56 Abs. 2 | geändert | BO/Abl. 3/2018, 24/2018 |
+| 14.12.2017 | 01.07.2018 | Art. 59 Abs. 2 | geändert | BO/Abl. 3/2018, 24/2018 |
+| 14.12.2017 | 01.07.2018 | Art. 70 Abs. 1 | geändert | BO/Abl. 3/2018, 24/2018 |
+| 14.12.2017 | 01.07.2018 | Art. 70 Abs. 4 | geändert | BO/Abl. 3/2018, 24/2018 |
+| 14.12.2017 | 01.07.2018 | Art. 72 | Titel geändert | BO/Abl. 3/2018, 24/2018 |
+| 14.12.2017 | 01.07.2018 | Art. 72 Abs. 1 | geändert | BO/Abl. 3/2018, 24/2018 |
+| 14.12.2017 | 01.07.2018 | Art. 72 Abs. 1<sup>bis</sup> | eingefügt | BO/Abl. 3/2018, 24/2018 |
+| 14.12.2017 | 01.07.2018 | Art. 72 Abs. 3 | geändert | BO/Abl. 3/2018, 24/2018 |
+| 14.12.2017 | 01.07.2018 | Art. 73 Abs. 1 | geändert | BO/Abl. 3/2018, 24/2018 |
+| 14.12.2017 | 01.07.2018 | Art. 73 Abs. 3 | geändert | BO/Abl. 3/2018, 24/2018 |
+| 14.12.2017 | 01.07.2018 | Art. 77 Abs. 1, g) | geändert | BO/Abl. 3/2018, 24/2018 |
+| 14.12.2017 | 01.07.2018 | Art. 77 Abs. 1, j) | aufgehoben | BO/Abl. 3/2018, 24/2018 |
+| 14.12.2017 | 01.07.2018 | Art. 77 Abs. 3 | geändert | BO/Abl. 3/2018, 24/2018 |
+| 14.12.2017 | 01.07.2018 | Art. 80 Abs. 2 | geändert | BO/Abl. 3/2018, 24/2018 |
+| 14.12.2017 | 01.07.2018 | Art. 98 Abs. 1 | geändert | BO/Abl. 3/2018, 24/2018 |
+| 14.12.2017 | 01.07.2018 | Art. 100 Abs. 1 | geändert | BO/Abl. 3/2018, 24/2018 |
+| 14.12.2017 | 01.07.2018 | Art. 117 Abs. 1 | geändert | BO/Abl. 3/2018, 24/2018 |
+| 14.12.2017 | 01.07.2018 | Art. 118 Abs. 1 | geändert | BO/Abl. 3/2018, 24/2018 |
+| 14.12.2017 | 01.07.2018 | Art. 118 Abs. 4 | geändert | BO/Abl. 3/2018, 24/2018 |
+| 14.12.2017 | 01.07.2018 | Art. 122 Abs. 4 | geändert | BO/Abl. 3/2018, 24/2018 |
+| 14.12.2017 | 01.07.2018 | Art. 125 Abs. 2 | geändert | BO/Abl. 3/2018, 24/2018 |
+| 14.12.2017 | 01.07.2018 | Art. 126 Abs. 1 | geändert | BO/Abl. 3/2018, 24/2018 |
+| 14.12.2017 | 01.07.2018 | Art. 127 Abs. 2 | geändert | BO/Abl. 3/2018, 24/2018 |
+| 14.12.2017 | 01.07.2018 | Art. 127 Abs. 2, b) | geändert | BO/Abl. 3/2018, 24/2018 |
+| 14.12.2017 | 01.07.2018 | Art. 130 Abs. 2 | geändert | BO/Abl. 3/2018, 24/2018 |
+| 14.12.2017 | 01.07.2018 | Art. 133 Abs. 1 | geändert | BO/Abl. 3/2018, 24/2018 |
+| 14.12.2017 | 01.07.2018 | Art. 135 Abs. 2 | geändert | BO/Abl. 3/2018, 24/2018 |
+| 14.12.2017 | 01.07.2018 | Art. 136 | Titel geändert | BO/Abl. 3/2018, 24/2018 |
+| 14.12.2017 | 01.07.2018 | Art. 136 Abs. 1 | geändert | BO/Abl. 3/2018, 24/2018 |
+| 14.12.2017 | 01.07.2018 | Art. 136 Abs. 2 | geändert | BO/Abl. 3/2018, 24/2018 |
+| 14.12.2017 | 01.07.2018 | Art. 136 Abs. 3 | geändert | BO/Abl. 3/2018, 24/2018 |
+| 14.12.2017 | 01.07.2018 | Art. 136a | Titel geändert | BO/Abl. 3/2018, 24/2018 |
+| 14.12.2017 | 01.07.2018 | Art. 136a Abs. 1 | eingefügt | BO/Abl. 3/2018, 24/2018 |
+| 14.12.2017 | 01.07.2018 | Art. 136a Abs. 2 | eingefügt | BO/Abl. 3/2018, 24/2018 |
+| 14.12.2017 | 01.07.2018 | Art. 137 | Titel geändert | BO/Abl. 3/2018, 24/2018 |
+| 14.12.2017 | 01.07.2018 | Art. 137 Abs. 1 | geändert | BO/Abl. 3/2018, 24/2018 |
+| 14.12.2017 | 01.07.2018 | Art. 137 Abs. 2 | geändert | BO/Abl. 3/2018, 24/2018 |
+| 14.12.2017 | 01.07.2018 | Titel 6.3 | geändert | BO/Abl. 3/2018, 24/2018 |
+| 14.12.2017 | 01.07.2018 | Art. 138 Abs. 1 | geändert | BO/Abl. 3/2018, 24/2018 |
+| 14.12.2017 | 01.07.2018 | Art. 138a | Titel geändert | BO/Abl. 3/2018, 24/2018 |
+| 14.12.2017 | 01.07.2018 | Art. 138a Abs. 1 | eingefügt | BO/Abl. 3/2018, 24/2018 |
+| 14.12.2017 | 01.07.2018 | Art. 140 Abs. 1 | geändert | BO/Abl. 3/2018, 24/2018 |
+| 14.12.2017 | 01.07.2018 | Art. 140 Abs. 2 | geändert | BO/Abl. 3/2018, 24/2018 |
+| 14.12.2017 | 01.07.2018 | Art. 142 Abs. 1 | geändert | BO/Abl. 3/2018, 24/2018 |
+| 14.12.2017 | 01.07.2018 | Art. 147 Abs. 4 | geändert | BO/Abl. 3/2018, 24/2018 |
+| 14.12.2017 | 01.07.2018 | Art. 147 Abs. 5 | geändert | BO/Abl. 3/2018, 24/2018 |
+| 14.12.2017 | 01.07.2018 | Art. 148 Abs. 1 | geändert | BO/Abl. 3/2018, 24/2018 |
+| 14.12.2017 | 01.07.2018 | Art. 148 Abs. 2 | geändert | BO/Abl. 3/2018, 24/2018 |
+| 14.12.2017 | 01.07.2018 | Art. 148 Abs. 3 | geändert | BO/Abl. 3/2018, 24/2018 |
+| 14.12.2017 | 01.07.2018 | Art. 148 Abs. 4 | aufgehoben | BO/Abl. 3/2018, 24/2018 |
+| 14.12.2017 | 01.07.2018 | Art. 150 Abs. 4 | geändert | BO/Abl. 3/2018, 24/2018 |
+| 14.12.2017 | 01.07.2018 | Art. 151 Abs. 1 | geändert | BO/Abl. 3/2018, 24/2018 |
+| 14.12.2017 | 01.07.2018 | Art. 151 Abs. 4 | geändert | BO/Abl. 3/2018, 24/2018 |
+| 14.12.2017 | 01.07.2018 | Art. 151 Abs. 5 | geändert | BO/Abl. 3/2018, 24/2018 |
+| 14.12.2017 | 01.07.2018 | Art. 152 Abs. 2 | geändert | BO/Abl. 3/2018, 24/2018 |
+| 14.12.2017 | 01.07.2018 | Art. 153 | Titel geändert | BO/Abl. 3/2018, 24/2018 |
+| 14.12.2017 | 01.07.2018 | Art. 153 Abs. 1 | geändert | BO/Abl. 3/2018, 24/2018 |
+| 14.12.2017 | 01.07.2018 | Art. 153 Abs. 2 | geändert | BO/Abl. 3/2018, 24/2018 |
+| 14.12.2017 | 01.07.2018 | Art. 154 Abs. 1 | geändert | BO/Abl. 3/2018, 24/2018 |
+| 14.12.2017 | 01.07.2018 | Art. 155 | Titel geändert | BO/Abl. 3/2018, 24/2018 |
+| 14.12.2017 | 01.07.2018 | Art. 155 Abs. 1 | geändert | BO/Abl. 3/2018, 24/2018 |
+| 14.12.2017 | 01.07.2018 | Art. 155 Abs. 2 | geändert | BO/Abl. 3/2018, 24/2018 |
+| 14.12.2017 | 01.07.2018 | Art. 155 Abs. 3 | eingefügt | BO/Abl. 3/2018, 24/2018 |
+| 14.12.2017 | 01.07.2018 | Art. 155 Abs. 4 | eingefügt | BO/Abl. 3/2018, 24/2018 |
+| 14.12.2017 | 01.07.2018 | Art. 156 | Titel geändert | BO/Abl. 3/2018, 24/2018 |
+| 14.12.2017 | 01.07.2018 | Art. 156 Abs. 1 | geändert | BO/Abl. 3/2018, 24/2018 |
+| 14.12.2017 | 01.07.2018 | Art. 156 Abs. 1, a) | aufgehoben | BO/Abl. 3/2018, 24/2018 |
+| 14.12.2017 | 01.07.2018 | Art. 156 Abs. 1, b) | aufgehoben | BO/Abl. 3/2018, 24/2018 |
+| 14.12.2017 | 01.07.2018 | Art. 156 Abs. 1, c) | aufgehoben | BO/Abl. 3/2018, 24/2018 |
+| 14.12.2017 | 01.07.2018 | Art. 156 Abs. 1, d) | aufgehoben | BO/Abl. 3/2018, 24/2018 |
+| 14.12.2017 | 01.07.2018 | Art. 156 Abs. 1, e) | aufgehoben | BO/Abl. 3/2018, 24/2018 |
+| 14.12.2017 | 01.07.2018 | Art. 156 Abs. 1, f) | aufgehoben | BO/Abl. 3/2018, 24/2018 |
+| 14.12.2017 | 01.07.2018 | Art. 156 Abs. 2 | geändert | BO/Abl. 3/2018, 24/2018 |
+| 14.12.2017 | 01.07.2018 | Art. 156 Abs. 2, a) | eingefügt | BO/Abl. 3/2018, 24/2018 |
+| 14.12.2017 | 01.07.2018 | Art. 156 Abs. 2, b) | eingefügt | BO/Abl. 3/2018, 24/2018 |
+| 14.12.2017 | 01.07.2018 | Art. 157 Abs. 3 | geändert | BO/Abl. 3/2018, 24/2018 |
+| 14.12.2017 | 01.07.2018 | Art. 157 Abs. 4 | geändert | BO/Abl. 3/2018, 24/2018 |
+| 14.12.2017 | 01.07.2018 | Art. 157 Abs. 6 | geändert | BO/Abl. 3/2018, 24/2018 |
+| 14.12.2017 | 01.07.2018 | Art. 158 Abs. 4a | eingefügt | BO/Abl. 3/2018, 24/2018 |
+| 14.12.2017 | 01.07.2018 | Art. 159 Abs. 2 | geändert | BO/Abl. 3/2018, 24/2018 |
+| 14.12.2017 | 01.07.2018 | Art. 159 Abs. 3a | eingefügt | BO/Abl. 3/2018, 24/2018 |
+| 14.12.2017 | 01.07.2018 | Art. 160 Abs. 3 | geändert | BO/Abl. 3/2018, 24/2018 |
+| 14.12.2017 | 01.07.2018 | Art. 160 Abs. 4 | geändert | BO/Abl. 3/2018, 24/2018 |
+| 14.12.2017 | 01.07.2018 | Art. 160 Abs. 5 | geändert | BO/Abl. 3/2018, 24/2018 |
+| 14.12.2017 | 01.07.2018 | Art. 161 Abs. 1 | geändert | BO/Abl. 3/2018, 24/2018 |
+| 14.12.2017 | 01.07.2018 | Art. 165 Abs. 3 | geändert | BO/Abl. 3/2018, 24/2018 |
+| 14.12.2017 | 01.07.2018 | Art. 170 Abs. 3 | geändert | BO/Abl. 3/2018, 24/2018 |
+| 14.12.2017 | 01.07.2018 | Art. 178 Abs. 2 | geändert | BO/Abl. 3/2018, 24/2018 |
+| 14.12.2017 | 01.07.2018 | Art. 181 Abs. 1 | geändert | BO/Abl. 3/2018, 24/2018 |
+| 14.12.2017 | 01.07.2018 | Art. 183 Abs. 2 | geändert | BO/Abl. 3/2018, 24/2018 |
+| 14.12.2017 | 01.07.2018 | Art. 184 Abs. 2 | geändert | BO/Abl. 3/2018, 24/2018 |
+| 14.12.2017 | 01.07.2018 | Art. 185 Abs. 1 | geändert | BO/Abl. 3/2018, 24/2018 |
+| 14.12.2017 | 01.07.2018 | Art. 185 Abs. 2 | geändert | BO/Abl. 3/2018, 24/2018 |
+| 14.12.2017 | 01.07.2018 | Art. 185 Abs. 3 | geändert | BO/Abl. 3/2018, 24/2018 |
+| 14.12.2017 | 01.07.2018 | Art. 193 Abs. 1 | geändert | BO/Abl. 3/2018, 24/2018 |
+| 14.12.2017 | 01.07.2018 | Art. 193 Abs. 2 | geändert | BO/Abl. 3/2018, 24/2018 |
+| 14.12.2017 | 01.07.2018 | Art. 194 Abs. 1 | geändert | BO/Abl. 3/2018, 24/2018 |
+| 14.12.2017 | 01.07.2018 | Art. 194 Abs. 2 | geändert | BO/Abl. 3/2018, 24/2018 |
+| 14.12.2017 | 01.07.2018 | Art. 195 | aufgehoben | BO/Abl. 3/2018, 24/2018 |
+| 14.12.2017 | 01.07.2018 | Art. 197 Abs. 3 | geändert | BO/Abl. 3/2018, 24/2018 |
+| 14.12.2017 | 01.07.2018 | Art. 198 Abs. 1 | geändert | BO/Abl. 3/2018, 24/2018 |
+| 14.12.2017 | 01.07.2018 | Art. 198a | eingefügt | BO/Abl. 3/2018, 24/2018 |
+| 14.12.2017 | 01.07.2018 | Art. 198b | eingefügt | BO/Abl. 3/2018, 24/2018 |
+| 14.12.2017 | 01.07.2018 | Art. 198c | eingefügt | BO/Abl. 3/2018, 24/2018 |
+| 14.12.2017 | 01.07.2018 | Art. 198d | eingefügt | BO/Abl. 3/2018, 24/2018 |
+| 14.12.2017 | 01.07.2018 | Art. 200 Abs. 1 | geändert | BO/Abl. 3/2018, 24/2018 |
+| 14.12.2017 | 01.07.2018 | Art. 200 Abs. 2 | geändert | BO/Abl. 3/2018, 24/2018 |
+| 14.12.2017 | 01.07.2018 | Art. 200 Abs. 2, a) | geändert | BO/Abl. 3/2018, 24/2018 |
+| 14.12.2017 | 01.07.2018 | Art. 203 Abs. 1 | geändert | BO/Abl. 3/2018, 24/2018 |
+| 14.12.2017 | 01.07.2018 | Art. 206 | Titel geändert | BO/Abl. 3/2018, 24/2018 |
+| 14.12.2017 | 01.07.2018 | Art. 210 Abs. 1 | geändert | BO/Abl. 3/2018, 24/2018 |
+| 14.12.2017 | 01.07.2018 | Art. 221 Abs. 1 | geändert | BO/Abl. 3/2018, 24/2018 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
 |---|---|---|---|---|
 | Erlass | 13.05.2004 | 01.01.2005 | Erstfassung | BO/Abl. 29/2004, 52/2004 |
+| Art. 11 Abs. 1, a) | 14.12.2017 | 01.07.2018 | geändert | BO/Abl. 3/2018, 24/2018 |
+| Art. 14 Abs. 1 | 14.12.2017 | 01.07.2018 | geändert | BO/Abl. 3/2018, 24/2018 |
+| Art. 14 Abs. 2 | 14.12.2017 | 01.07.2018 | geändert | BO/Abl. 3/2018, 24/2018 |
+| Art. 16 Abs. 3, a) | 14.12.2017 | 01.07.2018 | geändert | BO/Abl. 3/2018, 24/2018 |
 | Art. 16 Abs. 4 | 12.12.2007 | 01.04.2008 | eingefügt | BO/Abl. 51/2007, 13/2008 |
 | Art. 17 Abs. 2 | 12.12.2007 | 01.04.2008 | eingefügt | BO/Abl. 51/2007, 13/2008 |
+| Art. 18 Abs. 3 | 14.12.2017 | 01.07.2018 | geändert | BO/Abl. 3/2018, 24/2018 |
+| Art. 19 Abs. 2 | 14.12.2017 | 01.07.2018 | geändert | BO/Abl. 3/2018, 24/2018 |
+| Art. 22 Abs. 1 | 14.12.2017 | 01.07.2018 | geändert | BO/Abl. 3/2018, 24/2018 |
+| Art. 24 Abs. 3 | 14.12.2017 | 01.07.2018 | eingefügt | BO/Abl. 3/2018, 24/2018 |
 | Art. 25 Abs. 1 | 12.12.2007 | 01.04.2008 | geändert | BO/Abl. 51/2007, 13/2008 |
+| Art. 26 | 14.12.2017 | 01.07.2018 | Titel geändert | BO/Abl. 3/2018, 24/2018 |
 | Art. 26 Abs. 1 | 12.12.2007 | 01.04.2008 | geändert | BO/Abl. 51/2007, 13/2008 |
+| Art. 26 Abs. 2 | 14.12.2017 | 01.07.2018 | geändert | BO/Abl. 3/2018, 24/2018 |
 | Art. 26 Abs. 3 | 12.12.2007 | 01.04.2008 | geändert | BO/Abl. 51/2007, 13/2008 |
 | Art. 26 Abs. 4 | 12.12.2007 | 01.04.2008 | geändert | BO/Abl. 51/2007, 13/2008 |
+| Art. 26 Abs. 4 | 14.12.2017 | 01.07.2018 | geändert | BO/Abl. 3/2018, 24/2018 |
 | Art. 26 Abs. 5 | 12.12.2007 | 01.04.2008 | geändert | BO/Abl. 51/2007, 13/2008 |
+| Art. 32 Abs. 1 | 14.12.2017 | 01.07.2018 | geändert | BO/Abl. 3/2018, 24/2018 |
+| Art. 32 Abs. 2 | 14.12.2017 | 01.07.2018 | aufgehoben | BO/Abl. 3/2018, 24/2018 |
+| Art. 33 Abs. 1 | 14.12.2017 | 01.07.2018 | geändert | BO/Abl. 3/2018, 24/2018 |
+| Art. 33 Abs. 2 | 14.12.2017 | 01.07.2018 | geändert | BO/Abl. 3/2018, 24/2018 |
+| Art. 34 Abs. 1 | 14.12.2017 | 01.07.2018 | geändert | BO/Abl. 3/2018, 24/2018 |
+| Art. 37 Abs. 1 | 14.12.2017 | 01.07.2018 | geändert | BO/Abl. 3/2018, 24/2018 |
 | Art. 45 Abs. 4 | 12.12.2007 | 01.04.2008 | eingefügt | BO/Abl. 51/2007, 13/2008 |
 | Art. 55 Abs. 1, c) | 12.12.2007 | 01.04.2008 | geändert | BO/Abl. 51/2007, 13/2008 |
+| Art. 55 Abs. 2 | 14.12.2017 | 01.07.2018 | geändert | BO/Abl. 3/2018, 24/2018 |
 | Art. 56 Abs. 1 | 12.12.2007 | 01.04.2008 | geändert | BO/Abl. 51/2007, 13/2008 |
 | Art. 56 Abs. 2 | 12.12.2007 | 01.04.2008 | eingefügt | BO/Abl. 51/2007, 13/2008 |
+| Art. 56 Abs. 2 | 14.12.2017 | 01.07.2018 | geändert | BO/Abl. 3/2018, 24/2018 |
 | Art. 59 Abs. 2 | 12.12.2007 | 01.04.2008 | geändert | BO/Abl. 51/2007, 13/2008 |
+| Art. 59 Abs. 2 | 14.12.2017 | 01.07.2018 | geändert | BO/Abl. 3/2018, 24/2018 |
+| Art. 70 Abs. 1 | 14.12.2017 | 01.07.2018 | geändert | BO/Abl. 3/2018, 24/2018 |
+| Art. 70 Abs. 4 | 14.12.2017 | 01.07.2018 | geändert | BO/Abl. 3/2018, 24/2018 |
+| Art. 72 | 14.12.2017 | 01.07.2018 | Titel geändert | BO/Abl. 3/2018, 24/2018 |
+| Art. 72 Abs. 1 | 14.12.2017 | 01.07.2018 | geändert | BO/Abl. 3/2018, 24/2018 |
+| Art. 72 Abs. 1<sup>bis</sup> | 14.12.2017 | 01.07.2018 | eingefügt | BO/Abl. 3/2018, 24/2018 |
+| Art. 72 Abs. 3 | 14.12.2017 | 01.07.2018 | geändert | BO/Abl. 3/2018, 24/2018 |
 | Art. 73 Abs. 1 | 12.12.2007 | 01.04.2008 | geändert | BO/Abl. 51/2007, 13/2008 |
+| Art. 73 Abs. 1 | 14.12.2017 | 01.07.2018 | geändert | BO/Abl. 3/2018, 24/2018 |
 | Art. 73 Abs. 2 | 12.12.2007 | 01.04.2008 | eingefügt | BO/Abl. 51/2007, 13/2008 |
 | Art. 73 Abs. 3 | 12.12.2007 | 01.04.2008 | eingefügt | BO/Abl. 51/2007, 13/2008 |
+| Art. 73 Abs. 3 | 14.12.2017 | 01.07.2018 | geändert | BO/Abl. 3/2018, 24/2018 |
+| Art. 77 Abs. 1, g) | 14.12.2017 | 01.07.2018 | geändert | BO/Abl. 3/2018, 24/2018 |
+| Art. 77 Abs. 1, j) | 14.12.2017 | 01.07.2018 | aufgehoben | BO/Abl. 3/2018, 24/2018 |
+| Art. 77 Abs. 3 | 14.12.2017 | 01.07.2018 | geändert | BO/Abl. 3/2018, 24/2018 |
+| Art. 80 Abs. 2 | 14.12.2017 | 01.07.2018 | geändert | BO/Abl. 3/2018, 24/2018 |
+| Art. 98 Abs. 1 | 14.12.2017 | 01.07.2018 | geändert | BO/Abl. 3/2018, 24/2018 |
+| Art. 100 Abs. 1 | 14.12.2017 | 01.07.2018 | geändert | BO/Abl. 3/2018, 24/2018 |
+| Art. 117 Abs. 1 | 14.12.2017 | 01.07.2018 | geändert | BO/Abl. 3/2018, 24/2018 |
 | Art. 118 Abs. 1 | 12.12.2007 | 01.04.2008 | geändert | BO/Abl. 51/2007, 13/2008 |
+| Art. 118 Abs. 1 | 14.12.2017 | 01.07.2018 | geändert | BO/Abl. 3/2018, 24/2018 |
 | Art. 118 Abs. 2 | 12.12.2007 | 01.04.2008 | geändert | BO/Abl. 51/2007, 13/2008 |
+| Art. 118 Abs. 4 | 14.12.2017 | 01.07.2018 | geändert | BO/Abl. 3/2018, 24/2018 |
+| Art. 122 Abs. 4 | 14.12.2017 | 01.07.2018 | geändert | BO/Abl. 3/2018, 24/2018 |
+| Art. 125 Abs. 2 | 14.12.2017 | 01.07.2018 | geändert | BO/Abl. 3/2018, 24/2018 |
+| Art. 126 Abs. 1 | 14.12.2017 | 01.07.2018 | geändert | BO/Abl. 3/2018, 24/2018 |
 | Art. 127 Abs. 2 | 12.12.2007 | 01.04.2008 | geändert | BO/Abl. 51/2007, 13/2008 |
+| Art. 127 Abs. 2 | 14.12.2017 | 01.07.2018 | geändert | BO/Abl. 3/2018, 24/2018 |
 | Art. 127 Abs. 2, a) | 12.12.2007 | 01.04.2008 | eingefügt | BO/Abl. 51/2007, 13/2008 |
 | Art. 127 Abs. 2, b) | 12.12.2007 | 01.04.2008 | eingefügt | BO/Abl. 51/2007, 13/2008 |
+| Art. 127 Abs. 2, b) | 14.12.2017 | 01.07.2018 | geändert | BO/Abl. 3/2018, 24/2018 |
 | Art. 128 Abs. 1 | 12.12.2007 | 01.04.2008 | geändert | BO/Abl. 51/2007, 13/2008 |
+| Art. 130 Abs. 2 | 14.12.2017 | 01.07.2018 | geändert | BO/Abl. 3/2018, 24/2018 |
+| Art. 133 Abs. 1 | 14.12.2017 | 01.07.2018 | geändert | BO/Abl. 3/2018, 24/2018 |
+| Art. 135 Abs. 2 | 14.12.2017 | 01.07.2018 | geändert | BO/Abl. 3/2018, 24/2018 |
+| Art. 136 | 14.12.2017 | 01.07.2018 | Titel geändert | BO/Abl. 3/2018, 24/2018 |
 | Art. 136 Abs. 1 | 09.03.2016 | 08.04.2016 | geändert | BO/Abl. 15/2016 |
 | Art. 136 Abs. 1 | 09.03.2016 | 09.04.2017 | geändert | BO/Abl. 15/2016 |
+| Art. 136 Abs. 1 | 14.12.2017 | 01.07.2018 | geändert | BO/Abl. 3/2018, 24/2018 |
+| Art. 136 Abs. 2 | 14.12.2017 | 01.07.2018 | geändert | BO/Abl. 3/2018, 24/2018 |
+| Art. 136 Abs. 3 | 14.12.2017 | 01.07.2018 | geändert | BO/Abl. 3/2018, 24/2018 |
 | Art. 136a | 09.03.2016 | 08.04.2016 | eingefügt | BO/Abl. 15/2016 |
 | Art. 136a | 09.03.2016 | 09.04.2017 | aufgehoben | BO/Abl. 15/2016 |
+| Art. 136a | 14.12.2017 | 01.07.2018 | Titel geändert | BO/Abl. 3/2018, 24/2018 |
+| Art. 136a Abs. 1 | 14.12.2017 | 01.07.2018 | eingefügt | BO/Abl. 3/2018, 24/2018 |
+| Art. 136a Abs. 2 | 14.12.2017 | 01.07.2018 | eingefügt | BO/Abl. 3/2018, 24/2018 |
 | Art. 137 | 09.03.2016 | 08.04.2016 | Titel geändert | BO/Abl. 15/2016 |
 | Art. 137 | 09.03.2016 | 09.04.2017 | Titel geändert | BO/Abl. 15/2016 |
+| Art. 137 | 14.12.2017 | 01.07.2018 | Titel geändert | BO/Abl. 3/2018, 24/2018 |
+| Art. 137 Abs. 1 | 14.12.2017 | 01.07.2018 | geändert | BO/Abl. 3/2018, 24/2018 |
+| Art. 137 Abs. 2 | 14.12.2017 | 01.07.2018 | geändert | BO/Abl. 3/2018, 24/2018 |
+| Titel 6.3 | 14.12.2017 | 01.07.2018 | geändert | BO/Abl. 3/2018, 24/2018 |
+| Art. 138 Abs. 1 | 14.12.2017 | 01.07.2018 | geändert | BO/Abl. 3/2018, 24/2018 |
 | Art. 138a | 09.03.2016 | 08.04.2016 | eingefügt | BO/Abl. 15/2016 |
 | Art. 138a | 09.03.2016 | 09.04.2017 | aufgehoben | BO/Abl. 15/2016 |
+| Art. 138a | 14.12.2017 | 01.07.2018 | Titel geändert | BO/Abl. 3/2018, 24/2018 |
+| Art. 138a Abs. 1 | 14.12.2017 | 01.07.2018 | eingefügt | BO/Abl. 3/2018, 24/2018 |
+| Art. 140 Abs. 1 | 14.12.2017 | 01.07.2018 | geändert | BO/Abl. 3/2018, 24/2018 |
+| Art. 140 Abs. 2 | 14.12.2017 | 01.07.2018 | geändert | BO/Abl. 3/2018, 24/2018 |
+| Art. 142 Abs. 1 | 14.12.2017 | 01.07.2018 | geändert | BO/Abl. 3/2018, 24/2018 |
+| Art. 147 Abs. 4 | 14.12.2017 | 01.07.2018 | geändert | BO/Abl. 3/2018, 24/2018 |
+| Art. 147 Abs. 5 | 14.12.2017 | 01.07.2018 | geändert | BO/Abl. 3/2018, 24/2018 |
+| Art. 148 Abs. 1 | 14.12.2017 | 01.07.2018 | geändert | BO/Abl. 3/2018, 24/2018 |
 | Art. 148 Abs. 2 | 09.03.2016 | 08.04.2016 | geändert | BO/Abl. 15/2016 |
 | Art. 148 Abs. 2 | 09.03.2016 | 09.04.2017 | geändert | BO/Abl. 15/2016 |
+| Art. 148 Abs. 2 | 14.12.2017 | 01.07.2018 | geändert | BO/Abl. 3/2018, 24/2018 |
 | Art. 148 Abs. 3 | 09.03.2016 | 08.04.2016 | geändert | BO/Abl. 15/2016 |
 | Art. 148 Abs. 3 | 09.03.2016 | 09.04.2017 | geändert | BO/Abl. 15/2016 |
+| Art. 148 Abs. 3 | 14.12.2017 | 01.07.2018 | geändert | BO/Abl. 3/2018, 24/2018 |
+| Art. 148 Abs. 4 | 14.12.2017 | 01.07.2018 | aufgehoben | BO/Abl. 3/2018, 24/2018 |
 | Art. 150 Abs. 4 | 09.03.2016 | 08.04.2016 | geändert | BO/Abl. 15/2016 |
 | Art. 150 Abs. 4 | 09.03.2016 | 09.04.2017 | geändert | BO/Abl. 15/2016 |
+| Art. 150 Abs. 4 | 14.12.2017 | 01.07.2018 | geändert | BO/Abl. 3/2018, 24/2018 |
+| Art. 151 Abs. 1 | 14.12.2017 | 01.07.2018 | geändert | BO/Abl. 3/2018, 24/2018 |
+| Art. 151 Abs. 4 | 14.12.2017 | 01.07.2018 | geändert | BO/Abl. 3/2018, 24/2018 |
 | Art. 151 Abs. 5 | 09.03.2016 | 08.04.2016 | geändert | BO/Abl. 15/2016 |
 | Art. 151 Abs. 5 | 09.03.2016 | 09.04.2017 | geändert | BO/Abl. 15/2016 |
+| Art. 151 Abs. 5 | 14.12.2017 | 01.07.2018 | geändert | BO/Abl. 3/2018, 24/2018 |
 | Art. 152 Abs. 2 | 09.03.2016 | 08.04.2016 | geändert | BO/Abl. 15/2016 |
 | Art. 152 Abs. 2 | 09.03.2016 | 09.04.2017 | geändert | BO/Abl. 15/2016 |
+| Art. 152 Abs. 2 | 14.12.2017 | 01.07.2018 | geändert | BO/Abl. 3/2018, 24/2018 |
 | Art. 153 | 09.03.2016 | 08.04.2016 | totalrevidiert | BO/Abl. 15/2016 |
 | Art. 153 | 09.03.2016 | 09.04.2017 | totalrevidiert | BO/Abl. 15/2016 |
+| Art. 153 | 14.12.2017 | 01.07.2018 | Titel geändert | BO/Abl. 3/2018, 24/2018 |
+| Art. 153 Abs. 1 | 14.12.2017 | 01.07.2018 | geändert | BO/Abl. 3/2018, 24/2018 |
+| Art. 153 Abs. 2 | 14.12.2017 | 01.07.2018 | geändert | BO/Abl. 3/2018, 24/2018 |
 | Art. 154 Abs. 1 | 09.03.2016 | 08.04.2016 | geändert | BO/Abl. 15/2016 |
 | Art. 154 Abs. 1 | 09.03.2016 | 09.04.2017 | geändert | BO/Abl. 15/2016 |
+| Art. 154 Abs. 1 | 14.12.2017 | 01.07.2018 | geändert | BO/Abl. 3/2018, 24/2018 |
 | Art. 155 | 09.03.2016 | 08.04.2016 | totalrevidiert | BO/Abl. 15/2016 |
 | Art. 155 | 09.03.2016 | 09.04.2017 | totalrevidiert | BO/Abl. 15/2016 |
+| Art. 155 | 14.12.2017 | 01.07.2018 | Titel geändert | BO/Abl. 3/2018, 24/2018 |
+| Art. 155 Abs. 1 | 14.12.2017 | 01.07.2018 | geändert | BO/Abl. 3/2018, 24/2018 |
+| Art. 155 Abs. 2 | 14.12.2017 | 01.07.2018 | geändert | BO/Abl. 3/2018, 24/2018 |
+| Art. 155 Abs. 3 | 14.12.2017 | 01.07.2018 | eingefügt | BO/Abl. 3/2018, 24/2018 |
+| Art. 155 Abs. 4 | 14.12.2017 | 01.07.2018 | eingefügt | BO/Abl. 3/2018, 24/2018 |
 | Art. 156 | 09.03.2016 | 08.04.2016 | totalrevidiert | BO/Abl. 15/2016 |
 | Art. 156 | 09.03.2016 | 09.04.2017 | totalrevidiert | BO/Abl. 15/2016 |
+| Art. 156 | 14.12.2017 | 01.07.2018 | Titel geändert | BO/Abl. 3/2018, 24/2018 |
+| Art. 156 Abs. 1 | 14.12.2017 | 01.07.2018 | geändert | BO/Abl. 3/2018, 24/2018 |
+| Art. 156 Abs. 1, a) | 14.12.2017 | 01.07.2018 | aufgehoben | BO/Abl. 3/2018, 24/2018 |
+| Art. 156 Abs. 1, b) | 14.12.2017 | 01.07.2018 | aufgehoben | BO/Abl. 3/2018, 24/2018 |
+| Art. 156 Abs. 1, c) | 14.12.2017 | 01.07.2018 | aufgehoben | BO/Abl. 3/2018, 24/2018 |
+| Art. 156 Abs. 1, d) | 14.12.2017 | 01.07.2018 | aufgehoben | BO/Abl. 3/2018, 24/2018 |
+| Art. 156 Abs. 1, e) | 14.12.2017 | 01.07.2018 | aufgehoben | BO/Abl. 3/2018, 24/2018 |
+| Art. 156 Abs. 1, f) | 14.12.2017 | 01.07.2018 | aufgehoben | BO/Abl. 3/2018, 24/2018 |
+| Art. 156 Abs. 2 | 14.12.2017 | 01.07.2018 | geändert | BO/Abl. 3/2018, 24/2018 |
+| Art. 156 Abs. 2, a) | 14.12.2017 | 01.07.2018 | eingefügt | BO/Abl. 3/2018, 24/2018 |
+| Art. 156 Abs. 2, b) | 14.12.2017 | 01.07.2018 | eingefügt | BO/Abl. 3/2018, 24/2018 |
+| Art. 157 Abs. 3 | 14.12.2017 | 01.07.2018 | geändert | BO/Abl. 3/2018, 24/2018 |
+| Art. 157 Abs. 4 | 14.12.2017 | 01.07.2018 | geändert | BO/Abl. 3/2018, 24/2018 |
 | Art. 157 Abs. 6 | 09.03.2016 | 08.04.2016 | geändert | BO/Abl. 15/2016 |
 | Art. 157 Abs. 6 | 09.03.2016 | 09.04.2017 | geändert | BO/Abl. 15/2016 |
+| Art. 157 Abs. 6 | 14.12.2017 | 01.07.2018 | geändert | BO/Abl. 3/2018, 24/2018 |
 | Art. 158 Abs. 4 | 09.03.2016 | 08.04.2016 | eingefügt | BO/Abl. 15/2016 |
 | Art. 158 Abs. 4 | 09.03.2016 | 09.04.2017 | aufgehoben | BO/Abl. 15/2016 |
+| Art. 158 Abs. 4a | 14.12.2017 | 01.07.2018 | eingefügt | BO/Abl. 3/2018, 24/2018 |
+| Art. 159 Abs. 2 | 14.12.2017 | 01.07.2018 | geändert | BO/Abl. 3/2018, 24/2018 |
 | Art. 159 Abs. 3 | 09.03.2016 | 08.04.2016 | eingefügt | BO/Abl. 15/2016 |
 | Art. 159 Abs. 3 | 09.03.2016 | 09.04.2017 | aufgehoben | BO/Abl. 15/2016 |
+| Art. 159 Abs. 3a | 14.12.2017 | 01.07.2018 | eingefügt | BO/Abl. 3/2018, 24/2018 |
+| Art. 160 Abs. 3 | 14.12.2017 | 01.07.2018 | geändert | BO/Abl. 3/2018, 24/2018 |
+| Art. 160 Abs. 4 | 14.12.2017 | 01.07.2018 | geändert | BO/Abl. 3/2018, 24/2018 |
+| Art. 160 Abs. 5 | 14.12.2017 | 01.07.2018 | geändert | BO/Abl. 3/2018, 24/2018 |
+| Art. 161 Abs. 1 | 14.12.2017 | 01.07.2018 | geändert | BO/Abl. 3/2018, 24/2018 |
 | Art. 164 | 12.12.2007 | 01.04.2008 | totalrevidiert | BO/Abl. 51/2007, 13/2008 |
 | Art. 164a | 12.12.2007 | 01.04.2008 | eingefügt | BO/Abl. 51/2007, 13/2008 |
 | Art. 165 Abs. 3 | 12.12.2007 | 01.04.2008 | geändert | BO/Abl. 51/2007, 13/2008 |
+| Art. 165 Abs. 3 | 14.12.2017 | 01.07.2018 | geändert | BO/Abl. 3/2018, 24/2018 |
 | Art. 167 Abs. 1 | 12.12.2007 | 01.04.2008 | geändert | BO/Abl. 51/2007, 13/2008 |
 | Art. 167 Abs. 2 | 12.12.2007 | 01.04.2008 | geändert | BO/Abl. 51/2007, 13/2008 |
 | Art. 170 Abs. 2 | 12.12.2007 | 01.04.2008 | geändert | BO/Abl. 51/2007, 13/2008 |
 | Art. 170 Abs. 3 | 12.12.2007 | 01.04.2008 | geändert | BO/Abl. 51/2007, 13/2008 |
+| Art. 170 Abs. 3 | 14.12.2017 | 01.07.2018 | geändert | BO/Abl. 3/2018, 24/2018 |
 | Art. 172 Abs. 1 | 12.12.2007 | 01.04.2008 | geändert | BO/Abl. 51/2007, 13/2008 |
 | Art. 175 Abs. 1 | 12.12.2007 | 01.04.2008 | geändert | BO/Abl. 51/2007, 13/2008 |
 | Art. 175 Abs. 2 | 12.12.2007 | 01.04.2008 | geändert | BO/Abl. 51/2007, 13/2008 |
 | Art. 175 Abs. 3 | 12.12.2007 | 01.04.2008 | aufgehoben | BO/Abl. 51/2007, 13/2008 |
 | Art. 178 Abs. 1 | 12.12.2007 | 01.04.2008 | geändert | BO/Abl. 51/2007, 13/2008 |
+| Art. 178 Abs. 2 | 14.12.2017 | 01.07.2018 | geändert | BO/Abl. 3/2018, 24/2018 |
+| Art. 181 Abs. 1 | 14.12.2017 | 01.07.2018 | geändert | BO/Abl. 3/2018, 24/2018 |
+| Art. 183 Abs. 2 | 14.12.2017 | 01.07.2018 | geändert | BO/Abl. 3/2018, 24/2018 |
 | Art. 184 Abs. 1 | 12.12.2007 | 01.04.2008 | geändert | BO/Abl. 51/2007, 13/2008 |
 | Art. 184 Abs. 2 | 12.12.2007 | 01.04.2008 | geändert | BO/Abl. 51/2007, 13/2008 |
+| Art. 184 Abs. 2 | 14.12.2017 | 01.07.2018 | geändert | BO/Abl. 3/2018, 24/2018 |
+| Art. 185 Abs. 1 | 14.12.2017 | 01.07.2018 | geändert | BO/Abl. 3/2018, 24/2018 |
 | Art. 185 Abs. 2 | 12.12.2007 | 01.04.2008 | geändert | BO/Abl. 51/2007, 13/2008 |
+| Art. 185 Abs. 2 | 14.12.2017 | 01.07.2018 | geändert | BO/Abl. 3/2018, 24/2018 |
 | Art. 185 Abs. 3 | 12.12.2007 | 01.04.2008 | geändert | BO/Abl. 51/2007, 13/2008 |
+| Art. 185 Abs. 3 | 14.12.2017 | 01.07.2018 | geändert | BO/Abl. 3/2018, 24/2018 |
 | Art. 187 Abs. 1 | 12.12.2007 | 01.04.2008 | geändert | BO/Abl. 51/2007, 13/2008 |
 | Art. 190 Abs. 1 | 12.12.2007 | 01.04.2008 | geändert | BO/Abl. 51/2007, 13/2008 |
 | Art. 190 Abs. 2 | 12.12.2007 | 01.04.2008 | geändert | BO/Abl. 51/2007, 13/2008 |
 | Art. 190 Abs. 2 | 12.12.2007 | 01.04.2008 | aufgehoben | BO/Abl. 51/2007, 13/2008 |
+| Art. 193 Abs. 1 | 14.12.2017 | 01.07.2018 | geändert | BO/Abl. 3/2018, 24/2018 |
+| Art. 193 Abs. 2 | 14.12.2017 | 01.07.2018 | geändert | BO/Abl. 3/2018, 24/2018 |
+| Art. 194 Abs. 1 | 14.12.2017 | 01.07.2018 | geändert | BO/Abl. 3/2018, 24/2018 |
+| Art. 194 Abs. 2 | 14.12.2017 | 01.07.2018 | geändert | BO/Abl. 3/2018, 24/2018 |
+| Art. 195 | 14.12.2017 | 01.07.2018 | aufgehoben | BO/Abl. 3/2018, 24/2018 |
+| Art. 197 Abs. 3 | 14.12.2017 | 01.07.2018 | geändert | BO/Abl. 3/2018, 24/2018 |
+| Art. 198 Abs. 1 | 14.12.2017 | 01.07.2018 | geändert | BO/Abl. 3/2018, 24/2018 |
+| Art. 198a | 14.12.2017 | 01.07.2018 | eingefügt | BO/Abl. 3/2018, 24/2018 |
+| Art. 198b | 14.12.2017 | 01.07.2018 | eingefügt | BO/Abl. 3/2018, 24/2018 |
+| Art. 198c | 14.12.2017 | 01.07.2018 | eingefügt | BO/Abl. 3/2018, 24/2018 |
+| Art. 198d | 14.12.2017 | 01.07.2018 | eingefügt | BO/Abl. 3/2018, 24/2018 |
 | Art. 199 | 12.12.2007 | 01.04.2008 | totalrevidiert | BO/Abl. 51/2007, 13/2008 |
 | Art. 200 Abs. 1 | 12.12.2007 | 01.04.2008 | geändert | BO/Abl. 51/2007, 13/2008 |
+| Art. 200 Abs. 1 | 14.12.2017 | 01.07.2018 | geändert | BO/Abl. 3/2018, 24/2018 |
 | Art. 200 Abs. 2 | 12.12.2007 | 01.04.2008 | geändert | BO/Abl. 51/2007, 13/2008 |
+| Art. 200 Abs. 2 | 14.12.2017 | 01.07.2018 | geändert | BO/Abl. 3/2018, 24/2018 |
 | Art. 200 Abs. 2, a) | 12.12.2007 | 01.04.2008 | geändert | BO/Abl. 51/2007, 13/2008 |
+| Art. 200 Abs. 2, a) | 14.12.2017 | 01.07.2018 | geändert | BO/Abl. 3/2018, 24/2018 |
 | Art. 200 Abs. 2, b) | 12.12.2007 | 01.04.2008 | geändert | BO/Abl. 51/2007, 13/2008 |
 | Art. 200 Abs. 2, b) | 08.05.2008 | 01.09.2008 | geändert | BO/Abl. 20/2008, 35/2008 |
 | Art. 200 Abs. 3 | 12.12.2007 | 01.04.2008 | geändert | BO/Abl. 51/2007, 13/2008 |
 | Art. 200 Abs. 4 | 12.12.2007 | 01.04.2008 | eingefügt | BO/Abl. 51/2007, 13/2008 |
+| Art. 203 Abs. 1 | 14.12.2017 | 01.07.2018 | geändert | BO/Abl. 3/2018, 24/2018 |
+| Art. 206 | 14.12.2017 | 01.07.2018 | Titel geändert | BO/Abl. 3/2018, 24/2018 |
 | Art. 206 Abs. 1 | 12.12.2007 | 01.04.2008 | geändert | BO/Abl. 51/2007, 13/2008 |
 | Art. 206 Abs. 2 | 12.12.2007 | 01.04.2008 | geändert | BO/Abl. 51/2007, 13/2008 |
 | Art. 207 | 12.12.2007 | 01.04.2008 | aufgehoben | BO/Abl. 51/2007, 13/2008 |
 | Art. 208 Abs. 1 | 12.12.2007 | 01.04.2008 | geändert | BO/Abl. 51/2007, 13/2008 |
 | Art. 208a | 12.12.2007 | 01.04.2008 | eingefügt | BO/Abl. 51/2007, 13/2008 |
+| Art. 210 Abs. 1 | 14.12.2017 | 01.07.2018 | geändert | BO/Abl. 3/2018, 24/2018 |
+| Art. 221 Abs. 1 | 14.12.2017 | 01.07.2018 | geändert | BO/Abl. 3/2018, 24/2018 |
 | Art. 224 Abs. 2 | 12.12.2007 | 01.04.2008 | eingefügt | BO/Abl. 51/2007, 13/2008 |
