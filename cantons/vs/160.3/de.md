@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "160.3"
 title: "Ausführungsgesetz betreffend das Bundesgesetz über die politischen Rechte"
 lang: "de"
-version: "2011-03-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/160.3/versions/1585/show_as_json"
+version: "2018-07-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/160.3/versions/2440/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19288"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Ausführungsgesetz betreffend das Bundesgesetz über die politischen Rechte
 
 (AGBPR)
 
-vom 15.02.1995 (Stand 01.03.2011)
+vom 15.02.1995 (Stand 01.07.2018)
 
 Der Grosse Rat des Kantons Wallis
 
@@ -68,13 +68,15 @@ verordnet:
 
 ###### Art. 5 Öffnung der Büros
 
-<sup>1</sup> An den Abstimmungstagen (Samstag und Sonntag) sind die Stimmbüros mindestens während einer Stunde geöffnet. \*
+<sup>1</sup> Der Gemeinderat kann die Stimmbüros am Samstag vor dem Urnengang öffnen. \*
 
-<sup>2</sup> Am Sonntag ist der Urnengang spätestens um zwölf Uhr zu schliessen. \*
+<sup>2</sup> Am Abstimmungssonntag sind die Stimmbüros während mindestens einer Stunde geöffnet. \*
 
-<sup>3</sup> Die Gesamtöffnungszeit des Hauptbüros beträgt in den Gemeinden mit mehr als 4'000 Stimmbürgern mindestens drei Stunden. \*
+<sup>3</sup> Am Sonntag wird der Urnengang spätestens um 12 Uhr geschlossen. \*
 
-<sup>4</sup> Die Anzeige der Einberufung des Stimmvolks erwähnt die Tage und die Öffnungszeiten der Stimmbüros. \*
+<sup>4</sup> Die Gesamtöffnungszeit des Hauptbüros beträgt in den Gemeinden mit mehr als 4'000 Stimmbürgern mindestens zwei Stunden. \*
+
+<sup>5</sup> Die Anzeige der Einberufung des Stimmvolks erwähnt die Tage und die Öffnungszeiten der Stimmbüros. \*
 
 ###### Art. 6 Weiterleitung der Ergebnisse
 
@@ -94,21 +96,26 @@ verordnet:
 
 ###### Art. 9 Hinterlegung der Listen
 
-<sup>1</sup> Die Kandidatenlisten müssen auf der Staatskanzlei gegen Empfangsbescheinigung bis spätestens am siebtletzten Montag um 18 Uhr vor dem Wahlsonntag hinterlegt werden.
+<sup>1</sup> Die Kandidatenlisten müssen bis spätestens am zweiten Montag im August des Wahljahres um 12 Uhr auf der Staatskanzlei gegen Empfangsbescheinigung hinterlegt werden. \*
 
-<sup>2</sup> Auf den Kandidatenlisten kann nach dem ersten Montag nach dem festgelegten Datum der Hinterlage der Kandidatenlisten keine Abänderung vorgenommen werden.
+<sup>2</sup> An den Kandidatenlisten kann nach dem ersten Montag nach dem festgelegten Datum der Hinterlegung der Kandidatenlisten keine Änderung mehr vorgenommen werden. \*
 
 ###### Art. 10 Einsichtnahme in die Listen
 
 <sup>1</sup> Die Stimmberechtigten können die hinterlegten Listen (Kandidaten und Unterzeichner) vom folgenden Tag ihrer Hinterlegung an bei der Staatskanzlei einsehen.
 
-###### Art. 11 Bereinigung der Listen
+###### Art. 11 Bereinigung der Listen und Ungültig- erklärung von Kandidaturen \*
 
 <sup>1</sup> Der Staatsrat ist zuständig:
 
 - a) von der Liste den Namen jener Kandidaten zu streichen, die nicht vor Wahlanmeldeschluss schriftlich bestätigt haben, dass sie den Wahlvorschlag annehmen;
-- b) den Namen eines Kandidaten, der auf mehr als einer Liste des Wahlkreises steht, zu streichen;
+- b) \* den Namen eines Kandidaten, der auf mehr als einer Liste des Kantons steht, zu streichen;
 - c) die Bereinigung der hinterlegten Listen vorzunehmen und diese mit einer Ordnungsnummer nach der Reihenfolge ihrer Hinterlegung zu versehen.
+
+<sup>2</sup> Wird nach der Bereinigung der Listen eine Mehrfachkandidatur entdeckt, so wird die betreffende Kandidatur auf allen betroffenen Listen für ungültig erklärt: \*
+
+- a) vom Kanton, wenn derselbe Kandidat auf mehr als einer Liste des Kantons steht;
+- b) von der Bundeskanzlei, wenn derselbe Kandidat auf Listen mehrerer Kantone steht.
 
 ###### Art. 12 Stille Wahl
 
@@ -116,27 +123,27 @@ verordnet:
 
 ###### Art. 13 Listenverbindung
 
-<sup>1</sup> Die Erklärungen über Listen- und Unterlistenverbindungen müssen der Staatskanzlei bis spätestens am sechstletzten Montag um 18 Uhr vor dem Wahlsonntag abgegeben werden.
+<sup>1</sup> Die Erklärungen über Listen- und Unterlistenverbindungen müssen der Staatskanzlei bis spätestens am dritten Montag im August um 12 Uhr abgegeben werden. \*
 
 ###### Art. 14 Bekanntmachung
 
-<sup>1</sup> Die numerierten Listen sowie die Erklärungen über Listen- und Unterlistenverbindungen werden im Amtsblatt der sechsten Woche, welche dem Wahlsonntag vorausgeht, veröffentlicht.
+<sup>1</sup> Die nummerierten Listen sowie die Erklärungen über Listen- und Unterlistenverbindungen werden im Amtsblatt der vierten Woche im August veröffentlicht. \*
 
-###### Art. 15 Druck der Listen
+###### Art. 15 Druck der Wahlzettel \*
 
 <sup>1</sup> Die Kantonsverwaltung lässt die Wahlzettel der gültig hinterlegten Kandidatenlisten sowie Listen ohne Bezeichnung drucken.
 
 <sup>2</sup> Die Unterzeichner der Listen können bei der Staatskanzlei für ihren Gebrauch gedruckte Wahlzettel zum Selbstkostenpreis beziehen.
 
-<sup>3</sup> Die Bestellungen müssen bis Dienstag der sechsten Woche, die dem Wahlsonntag vorausgeht, bei der Staatskanzlei aufgegeben werden.
+<sup>3</sup> Die Bestellungen müssen bis spätestens am dritten Montag im August um 12 Uhr bei der Staatskanzlei aufgegeben werden. \*
 
 ###### Art. 16 Versand der Wahlzettel
 
-<sup>1</sup> Im Verlaufe der dritten Woche, welche dem Wahlsonntag vorausgeht, übermittelt die Kantonsverwaltung den Gemeinden die Wahlzettel aller Listen sowie Listen ohne Bezeichnung.
+<sup>1</sup> Spätestens im Verlaufe der fünften Woche vor dem Wahlsonntag übermittelt die Kantonsverwaltung den Gemeinden sämtliche Wahlzettel. \*
 
-<sup>2</sup> Die Gemeindeverwaltung stellt jedem Stimmberechtigten der Gemeinde spätestens zehn Tage vor dem Wahlsonntag einen vollständigen Satz aller Wahlzettel sowie die kurze Wahlanleitung der Bundeskanzlei zu.
+<sup>2</sup> Die Gemeindeverwaltung stellt jedem Stimmberechtigten der Gemeinde frühestens vier und spätestens drei Wochen vor dem Wahlsonntag einen vollständigen Satz aller Wahlzettel sowie die kurze Wahlanleitung der Bundeskanzlei zu. \*
 
-<sup>3</sup> Sie muss ebenfalls in jeder Stimmkabine dem Stimmberechtigten Wahlzettel jeder Liste sowie solche ohne Bezeichnung zur Auswahl zur Verfügung stellen.
+<sup>3</sup> Sie muss dem Stimmberechtigten zudem in jeder Stimmkabine sämtliche Wahlzettel zur Auswahl zur Verfügung stellen. \*
 
 ###### Art. 17 Veröffentlichung der Ergebnisse
 
@@ -150,7 +157,7 @@ verordnet:
 
 ###### Art. 19 Ersatz- und Ergänzungswahlen
 
-<sup>1</sup> Der Staatsrat ist für die Festsetzung des Datums der Ersatz- und Ergänzungwahlen zuständig.
+<sup>1</sup> Der Staatsrat ist für die Festsetzung des Datums der Ersatz- und Ergänzungswahlen zuständig. \*
 
 <sup>2</sup> Diese finden spätestens innerhalb der drei Monate, die der Feststellung der Vakanz folgen, statt.
 
@@ -160,7 +167,7 @@ verordnet:
 
 <sup>2</sup> Ist kein Nichtgewählter vorhanden, so räumt der Staatsrat den Unterzeichnern eine 30tägige Frist ein, von der Feststellung der Vakanz an gerechnet, um eine neue Kandidatur vorzuschlagen.
 
-<sup>3</sup> Diese muss der Staatskanzlei spätestens am letzten Tag der Frist um 18 Uhr eingereicht werden.
+<sup>3</sup> Diese muss der Staatskanzlei spätestens am letzten Tag der Frist um 12 Uhr eingereicht werden. \*
 
 <sup>4</sup> Im Falle einer Ergänzungswahl zur Wiederbesetzung eines einzigen vakanten Sitzes wird, wenn die Staatskanzlei bis zum dreissigsten Tag vor der Wahl nur eine einzige gültige Kandidatur erhalten hat, der Kandidat von der Kantonsregierung als gewählt erklärt.
 
@@ -241,6 +248,25 @@ CSW RO/AGS 1995 f 28 | d 30
 | 13.11.2009 | 01.03.2011 | Art. 6 Abs. 1 | geändert | BO/Abl. 7/2011 |
 | 13.11.2009 | 01.03.2011 | Art. 21 Abs. 1 | geändert | BO/Abl. 7/2011 |
 | 13.11.2009 | 01.03.2011 | Art. 21 Abs. 2 | geändert | BO/Abl. 7/2011 |
+| 14.12.2017 | 01.07.2018 | Art. 5 Abs. 1 | geändert | BO/Abl. 3/2018, 24/2018 |
+| 14.12.2017 | 01.07.2018 | Art. 5 Abs. 2 | geändert | BO/Abl. 3/2018, 24/2018 |
+| 14.12.2017 | 01.07.2018 | Art. 5 Abs. 3 | geändert | BO/Abl. 3/2018, 24/2018 |
+| 14.12.2017 | 01.07.2018 | Art. 5 Abs. 4 | geändert | BO/Abl. 3/2018, 24/2018 |
+| 14.12.2017 | 01.07.2018 | Art. 5 Abs. 5 | eingefügt | BO/Abl. 3/2018, 24/2018 |
+| 14.12.2017 | 01.07.2018 | Art. 9 Abs. 1 | geändert | BO/Abl. 3/2018, 24/2018 |
+| 14.12.2017 | 01.07.2018 | Art. 9 Abs. 2 | geändert | BO/Abl. 3/2018, 24/2018 |
+| 14.12.2017 | 01.07.2018 | Art. 11 | Titel geändert | BO/Abl. 3/2018, 24/2018 |
+| 14.12.2017 | 01.07.2018 | Art. 11 Abs. 1, b) | geändert | BO/Abl. 3/2018, 24/2018 |
+| 14.12.2017 | 01.07.2018 | Art. 11 Abs. 2 | eingefügt | BO/Abl. 3/2018, 24/2018 |
+| 14.12.2017 | 01.07.2018 | Art. 13 Abs. 1 | geändert | BO/Abl. 3/2018, 24/2018 |
+| 14.12.2017 | 01.07.2018 | Art. 14 Abs. 1 | geändert | BO/Abl. 3/2018, 24/2018 |
+| 14.12.2017 | 01.07.2018 | Art. 15 | Titel geändert | BO/Abl. 3/2018, 24/2018 |
+| 14.12.2017 | 01.07.2018 | Art. 15 Abs. 3 | geändert | BO/Abl. 3/2018, 24/2018 |
+| 14.12.2017 | 01.07.2018 | Art. 16 Abs. 1 | geändert | BO/Abl. 3/2018, 24/2018 |
+| 14.12.2017 | 01.07.2018 | Art. 16 Abs. 2 | geändert | BO/Abl. 3/2018, 24/2018 |
+| 14.12.2017 | 01.07.2018 | Art. 16 Abs. 3 | geändert | BO/Abl. 3/2018, 24/2018 |
+| 14.12.2017 | 01.07.2018 | Art. 19 Abs. 1 | geändert | BO/Abl. 3/2018, 24/2018 |
+| 14.12.2017 | 01.07.2018 | Art. 20 Abs. 3 | geändert | BO/Abl. 3/2018, 24/2018 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -259,9 +285,28 @@ CSW RO/AGS 1995 f 28 | d 30
 | Art. 4 Abs. 2 | 28.03.1996 | 01.10.1996 | geändert | BO/Abl. 29/2004, 52/2004 |
 | Art. 4 Abs. 2 | 13.05.2004 | 01.01.2005 | aufgehoben | BO/Abl. 29/2004, 52/2004 |
 | Art. 5 Abs. 1 | 13.05.2004 | 01.01.2005 | geändert | BO/Abl. 29/2004, 52/2004 |
+| Art. 5 Abs. 1 | 14.12.2017 | 01.07.2018 | geändert | BO/Abl. 3/2018, 24/2018 |
 | Art. 5 Abs. 2 | 13.05.2004 | 01.01.2005 | geändert | BO/Abl. 29/2004, 52/2004 |
+| Art. 5 Abs. 2 | 14.12.2017 | 01.07.2018 | geändert | BO/Abl. 3/2018, 24/2018 |
 | Art. 5 Abs. 3 | 13.05.2004 | 01.01.2005 | geändert | BO/Abl. 29/2004, 52/2004 |
+| Art. 5 Abs. 3 | 14.12.2017 | 01.07.2018 | geändert | BO/Abl. 3/2018, 24/2018 |
 | Art. 5 Abs. 4 | 13.05.2004 | 01.01.2005 | eingefügt | BO/Abl. 29/2004, 52/2004 |
+| Art. 5 Abs. 4 | 14.12.2017 | 01.07.2018 | geändert | BO/Abl. 3/2018, 24/2018 |
+| Art. 5 Abs. 5 | 14.12.2017 | 01.07.2018 | eingefügt | BO/Abl. 3/2018, 24/2018 |
 | Art. 6 Abs. 1 | 13.11.2009 | 01.03.2011 | geändert | BO/Abl. 7/2011 |
+| Art. 9 Abs. 1 | 14.12.2017 | 01.07.2018 | geändert | BO/Abl. 3/2018, 24/2018 |
+| Art. 9 Abs. 2 | 14.12.2017 | 01.07.2018 | geändert | BO/Abl. 3/2018, 24/2018 |
+| Art. 11 | 14.12.2017 | 01.07.2018 | Titel geändert | BO/Abl. 3/2018, 24/2018 |
+| Art. 11 Abs. 1, b) | 14.12.2017 | 01.07.2018 | geändert | BO/Abl. 3/2018, 24/2018 |
+| Art. 11 Abs. 2 | 14.12.2017 | 01.07.2018 | eingefügt | BO/Abl. 3/2018, 24/2018 |
+| Art. 13 Abs. 1 | 14.12.2017 | 01.07.2018 | geändert | BO/Abl. 3/2018, 24/2018 |
+| Art. 14 Abs. 1 | 14.12.2017 | 01.07.2018 | geändert | BO/Abl. 3/2018, 24/2018 |
+| Art. 15 | 14.12.2017 | 01.07.2018 | Titel geändert | BO/Abl. 3/2018, 24/2018 |
+| Art. 15 Abs. 3 | 14.12.2017 | 01.07.2018 | geändert | BO/Abl. 3/2018, 24/2018 |
+| Art. 16 Abs. 1 | 14.12.2017 | 01.07.2018 | geändert | BO/Abl. 3/2018, 24/2018 |
+| Art. 16 Abs. 2 | 14.12.2017 | 01.07.2018 | geändert | BO/Abl. 3/2018, 24/2018 |
+| Art. 16 Abs. 3 | 14.12.2017 | 01.07.2018 | geändert | BO/Abl. 3/2018, 24/2018 |
+| Art. 19 Abs. 1 | 14.12.2017 | 01.07.2018 | geändert | BO/Abl. 3/2018, 24/2018 |
+| Art. 20 Abs. 3 | 14.12.2017 | 01.07.2018 | geändert | BO/Abl. 3/2018, 24/2018 |
 | Art. 21 Abs. 1 | 13.11.2009 | 01.03.2011 | geändert | BO/Abl. 7/2011 |
 | Art. 21 Abs. 2 | 13.11.2009 | 01.03.2011 | geändert | BO/Abl. 7/2011 |
