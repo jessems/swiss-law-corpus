@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/695"
 title: "Verordnung vom 24. Oktober 2012 über die Organisation des öffentlichen Beschaffungswesens der Bundesverwaltung (Org-VöB)"
 short: "Org-VöB"
 lang: "de"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/695/20170101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2012-695-20170101-de-pdf-a.pdf"
+version: "2018-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/695/20180701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2012-695-20180701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Verordnung
 über die Organisation des öffentlichen Beschaffungswesens
 der Bundesverwaltung
 (Org-VöB)
-vom 24. Oktober 2012 (Stand am 1. Januar 2017)
+vom 24. Oktober 2012 (Stand am 1. Juli 2018)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 43 Absätze 2 und 3 sowie 47 Absatz 2 des Regierungs- und
@@ -211,7 +211,7 @@ definieren, welche diese zentral für das gesamte Departement beschafft.12
 Fassung gemäss Ziff. I der V vom 18. Nov. 2015, in Kraft seit 1. Jan. 2016
 (AS 2015 4873).
 Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
-Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2013 angepasst.
+Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) auf den 1. Jan. 2013 angepasst.
 Eingefügt durch Ziff. I der V vom 18. Nov. 2015, in Kraft seit 1. Jan. 2016
 (AS 2015 4873).
 
@@ -1053,6 +1053,10 @@ Bundesamt
 für Bauten
 und Logistik
 
+Bundesreise- Bundesamt
+zentrale
+für Strassen
+
 x
 
 2. Textilien und Bekleidung
@@ -1068,31 +1072,22 @@ inkl. Wartung und Reparatur
 
 x
 
-5. Medizinische Produkte und
-Pharmabereich
-
-x
-
-6. Transportdienstleistungen unter
-Vorbehalt der Zuständigkeit
+5. Medizinische Produkte und Pharmabe- x
+reich
+6. Transportdienstleistungen unter Vor- x
+behalt der Zuständigkeit
 der Bundesreisezentrale
-
-x
-
-7. Kraftfahrzeuge, Fahrzeugteile,
-Transportmittel inkl. Wartung
-und Reparatur
-
-x
-
+7. Kraftfahrzeuge, Fahrzeugteile, Trans- x
+portmittel inkl. Wartung und Reparatur
 8. Güter und Dienstleistungen
-im Zusammenhang mit Sport und
-Erholung
-
 x
-
+im Zusammenhang mit Sport und Erholung
 9. Publikationen, Drucksachen, elektronische Medien und Informationsträger
 inkl. Sicherheitsdokumente und Ausweisschriften
+
+x
+
+9a. Agenturleistungen
 
 x
 
@@ -1111,19 +1106,11 @@ EDV-Verbrauchsmaterial
 
 x
 
-13. Postdienstleistungen ohne
-diplomatischer Kurier
-
-x
-
 49
 
-Bundesreise- Bundesamt
-zentrale
-für Strassen
-
-Ursprünglich: Anhang. Bereinigt gemäss Ziff. II Abs. 1 der V vom 18. Nov. 2015, in
-Kraft seit 1. Jan. 2016 (AS 2015 4873).
+Ursprünglich: Anhang. Bereinigt gemäss Ziff. II Abs. 1 der V vom 18. Nov. 2015
+(AS 2015 4873) und Ziff. I der V vom 1. Juni 2018, in Kraft seit 1. Juli 2018
+(AS 2018 2429).
 
 17
 
@@ -1137,6 +1124,10 @@ armasuisse
 Bundesamt
 für Bauten
 und Logistik
+
+13. Postdienstleistungen ohne diplomatischer Kurier
+
+x
 
 14. Informations- und Kommunikationstechnik (IKT)
 
@@ -1162,19 +1153,17 @@ oder den Nachrichtendienst des Bundes
 unerlässlich sind, sonstigen Waren,
 Dienstleistungen, Bauten, Forschungen
 oder Entwicklungen
-18. IKT für die Bestandteile der
-Nationalstrassen
+18. IKT für die Bestandteile der Nationalstrassen
 
 x
 
 19. Güter und Dienstleistungen für
-Bestandteile der Nationalstrassen
-gemäss NSV
+Bestandteile der Nationalstrassen gemäss NSV
 
 x
 
-x
 20. Dienstleistungen, die für die Bereit- x
+x
 stellung, den Betrieb und den Untergemäss
 gemäss
 ZuständigZuständighalt der Güter notwendig sind
@@ -1184,10 +1173,8 @@ x
 
 21. Für den Geschäftsreisebereich des
 Bundes: Flugreisedienstleistungen;
-Einkauf von Hotelleistungen, Hotelbuchungen und Hotelvermittlung;
-Einkauf, Organisation, Buchung und
-Vermittlung von Mietwagenleistungen
-und Limousinenservices
+Einkauf von Hotelleistungen, Hotelbuchungen und Hotelvermittlung; Einkauf, Organisation, Buchung und Vermittlung von Mietwagenleistungen und
+Limousinenservices
 
 18
 
@@ -1470,8 +1457,7 @@ x
 4. Angabe ob
 – Zuständigkeit der zentralen Beschaffungsstelle gemäss Anhang 1,
 oder
-– Zuständigkeit der Bedarfsstelle (dezentral) gemäss Anhang 1,
-oder
+– Zuständigkeit der Bedarfsstelle (dezentral) gemäss Anhang 1, oder
 – Delegation durch zentrale Beschaffungsstelle an Bedarfsstelle
 5. Zuschlagswert / Vertragswert
 x
