@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "720.200"
 title: "Gesetz über die Gemeinde- und Kirchensteuern"
 lang: "it"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/51177/it"
+version: "2018-07-01"
+source: "https://www.lexfind.ch/tolv/51179/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9689"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 720.200
 
 Legge sulle imposte comunali e di culto (LImpCC)
-del 31 agosto 2006 (stato 1 gennaio 2018)
+del 31 agosto 2006 (stato 1 luglio 2018)
 
 Il Gran Consiglio del Cantone dei Grigioni 1),
 visti gli art. 31 e 94 della Costituzione cantonale2),
@@ -62,8 +62,7 @@ Pagina 181
 1
 
 720.200
-b)
-una tassa di soggiorno;
+b) * una tassa per ospiti o una tassa di alloggio;
 c)
 una tassa di promozione turistica.
 4
@@ -103,15 +102,14 @@ nella competenza del Cantone. *
 Art. 5
 Imposta di frazione
 1
-Per facilitare le aggregazioni di comuni il comune può delegare alle frazioni
-configurate quali enti territoriali la riscossione delle imposte sul reddito e sulla
-sostanza per la durata di dieci anni.
+…*
 2
 Frazioni esistenti configurate quali enti territoriali che al 1° gennaio 2009
 riscuotono un'imposta sul reddito e sulla sostanza possono continuare a farlo per la
 durata di dieci anni.
 3
 L’articolo 4 si applica per analogia.
+
 1)
 
 2
@@ -380,9 +378,9 @@ b)
 c)
 25 per cento per gli altri beneficiari.
 Art. 22
-Tassa di soggiorno
+Tassa per ospiti *
 1
-Il comune può riscuotere una tassa di soggiorno.
+Il comune può riscuotere una tassa per ospiti. *
 2
 L'oggetto fiscale è il pernottamento e il soggetto fiscale l'ospite che pernotta.
 All'ospite che pernotta sono equiparate le persone assoggettate in misura illimitata
@@ -391,13 +389,52 @@ adibito a uso proprio, salvo che il comune fornisca un contributo sostanziale al
 sviluppo del turismo attingendo alle imposte sul reddito e sulla sostanza delle
 persone assoggettate in misura illimitata all'imposizione. *
 3
-Le entrate derivanti dalla tassa di soggiorno devono essere utilizzate per il
+Le entrate derivanti dalla tassa per ospiti devono essere utilizzate per il
 finanziamento di infrastrutture e manifestazioni turistiche. Esse non possono venire
-impiegate per il finanziamento di compiti comunali ordinari.
+impiegate per il finanziamento di compiti comunali ordinari. *
 4
-La riscossione, l'incasso e l'utilizzo della tassa di soggiorno possono venire delegati
-ad un'organizzazione turistica comunale o regionale. Per le opposizioni deve in ogni
+La riscossione, l'incasso e l'utilizzo della tassa per ospiti possono venire delegati a
+un'organizzazione turistica comunale o regionale. Per le opposizioni deve in ogni
+caso essere stabilito un organo comunale. *
+5
+I comuni e le organizzazioni turistiche sono tenuti a rendere pubblico l'impiego dei
+fondi in maniera dettagliata. *
+Art. 22a *
+Tassa di alloggio
+1
+Il comune può riscuotere una tassa di alloggio.
+
+7
+
+720.200
+2
+
+Il soggetto fiscale è costituito dall'alloggiatore e dal proprietario occupante. È
+considerato alla stregua del proprietario occupante anche chi è assoggettato in
+misura illimitata all'imposizione nel relativo comune e in tale comune dispone di un
+immobile di vacanza adibito a uso proprio, salvo che il comune fornisca un
+contributo sostanziale allo sviluppo del turismo attingendo alle imposte sul reddito e
+sulla sostanza delle persone assoggettate in misura illimitata all'imposizione.
+L'inquilino permanente è equiparato al proprietario occupante.
+3
+Non è tenuto a versare la tassa chi è assoggettato in misura illimitata all'obbligo di
+imposizione nel relativo comune e non vi dispone di un immobile di vacanza adibito
+a uso proprio.
+4
+L'oggetto fiscale è costituito dal beneficio turistico diretto o indiretto.
+5
+Il calcolo avviene in base alle capacità disponibili.
+6
+Le entrate derivanti dalla tassa di alloggio devono essere utilizzate per finanziare
+spese nell'interesse e a beneficio dei contribuenti. Esse non possono essere utilizzate
+per il finanziamento di compiti comunali tradizionali.
+7
+La riscossione, l'incasso e l'utilizzo della tassa di alloggio possono venire delegati a
+un'organizzazione turistica comunale o regionale. Per le opposizioni deve in ogni
 caso essere stabilito un organo comunale.
+8
+I comuni e le organizzazioni turistiche sono tenuti a rendere pubblico l'impiego dei
+fondi in maniera dettagliata.
 Art. 23
 Tassa di promozione turistica
 1
@@ -409,15 +446,13 @@ che lavorano sul territorio comunale e traggono vantaggi dal turismo.
 Le entrate devono venire utilizzate nell'interesse dei contribuenti ed in particolare
 per un'attività di marketing efficace, nonché per eventi. Esse non possono venire
 impiegate per il finanziamento di compiti comunali ordinari.
-
-7
-
-720.200
 4
-
 La riscossione, l'incasso e l'utilizzo della tassa di promozione turistica possono
 venire delegati ad un'organizzazione turistica comunale o regionale. Per le
 opposizioni deve in ogni caso essere stabilito un organo comunale.
+5
+I comuni e le organizzazioni turistiche sono tenuti a rendere pubblico l'impiego dei
+fondi in maniera dettagliata. *
 
 3. Le imposte di culto
 Art. 24
@@ -427,7 +462,11 @@ Le Chiese riconosciute dallo Stato ed i loro comuni parrocchiali possono riscuot
 un'imposta sul reddito e sulla sostanza calcolata in per cento sull'imposta cantonale
 semplice. La Chiesa riconosciuta dallo Stato rispettivamente il comune parrocchiale
 stabilisce al più tardi nel mese di dicembre il tasso fiscale per l'anno successivo.
+8
+
+720.200
 2
+
 L'obbligo fiscale si basa sull'appartenenza alla Chiesa dei singoli contribuenti alla
 fine del periodo fiscale o dell'obbligo fiscale e sulle disposizioni della legge
 cantonale sulle imposte1). In caso di coniugi appartenenti a Chiese diverse i fattori
@@ -462,18 +501,7 @@ competente per l'esecuzione della relativa imposta.
 4
 La tassazione dei ricuperi d'imposta e delle imposte penali concernenti imposte sul
 reddito e sulla sostanza rientra nella sfera di competenza dell'autorità cantonale.
-
-1)
-2)
-
-8
-
-CSC 720.000
-CSC 720.000
-
-720.200
 5
-
 Laddove la tassazione viene eseguita insieme a quella dell'imposta cantonale, le
 procedure per il ricupero d'imposta e per l'imposta penale vengono riunite.
 
@@ -487,7 +515,17 @@ formale.
 2
 Le Chiese riconosciute dallo Stato ed i loro comuni parrocchiali disciplinano la
 riscossione delle imposte e le competenze in una legge in senso formale.
+1)
+2)
+
+CSC 720.000
+CSC 720.000
+
+9
+
+720.200
 3
+
 Le leggi secondo i capoversi 1 e 2 devono essere approvate dal Governo con effetto
 costitutivo.
 Art. 27
@@ -527,11 +565,7 @@ Indennizzo del Cantone
 I comuni indennizzano l'Amministrazione cantonale delle imposte per la tassazione
 dell'imposta sugli utili da sostanza immobiliare con una forfettaria per caso. Il
 Governo stabilisce l'ammontare.
-9
-
-720.200
 2
-
 Le Chiese riconosciute dallo Stato ed i comuni parrocchiali indennizzano
 l'Amministrazione cantonale delle imposte con l'1 per cento e il comune con al
 massimo il 2 per cento delle imposte riscosse.
@@ -540,6 +574,9 @@ Se nello stesso comune politico esistono più comuni parrocchiali, questi devono
 indennizzare l'Amministrazione cantonale delle imposte con l'1,5 per cento e il
 comune con al massimo il 2,5 per cento delle imposte riscosse.
 
+10
+
+720.200
 6. Disposizioni finali
 Art. 31
 Adeguamento della legislazione
@@ -580,10 +617,10 @@ applica obbligatoriamente già a partire dal 1° gennaio 2008 per tutti i comuni
 1)
 2)
 
-10
-
 Le modifiche del diritto previgente non vengono indicate.
 Il termine di referendum è scaduto inutilizzato il 13 dicembre 2006.
+
+11
 
 720.200
 
@@ -596,7 +633,18 @@ Decisione
 31.08.2012
 13.01.2015
 02.02.2016
+17.10.2017
 05.12.2017
+12.02.2018
+12.02.2018
+12.02.2018
+12.02.2018
+12.02.2018
+12.02.2018
+12.02.2018
+12.02.2018
+
+12
 
 Entrata in vigore
 01.01.2007
@@ -606,7 +654,16 @@ Entrata in vigore
 01.01.2013
 01.01.2016
 01.01.2017
+01.07.2018
 01.01.2018
+01.07.2018
+01.07.2018
+01.07.2018
+01.07.2018
+01.07.2018
+01.07.2018
+01.07.2018
+01.07.2018
 
 Elemento
 atto normativo
@@ -616,7 +673,16 @@ Art. 9 cpv. 1, b)
 Art. 21 cpv. 4
 Art. 11 cpv. 1, d)
 Art. 11 cpv. 1, d)
+Art. 5 cpv. 1
 Art. 22 cpv. 2
+Art. 2 cpv. 3, b)
+Art. 22
+Art. 22 cpv. 1
+Art. 22 cpv. 3
+Art. 22 cpv. 4
+Art. 22 cpv. 5
+Art. 22a
+Art. 23 cpv. 5
 
 Cambiamento
 prima versione
@@ -626,61 +692,122 @@ modifica
 modifica
 modifica
 modifica
+abrogazione
 modifica
+modifica
+modifica titolo
+modifica
+modifica
+modifica
+introduzione
+introduzione
+introduzione
 
 Rimando AGS
 2015-005
 2016-001
+2018-002
 2018-005
-
-11
+2018-010
+2018-010
+2018-010
+2018-010
+2018-010
+2018-010
+2018-010
+2018-010
 
 720.200
 
 Tabella modifiche - Secondo articolo
 Elemento
 atto normativo
+Art. 2 cpv. 3, b)
 Art. 4 cpv. 5
+Art. 5 cpv. 1
 Art. 8 cpv. 2, b)
 Art. 9 cpv. 1, b)
 Art. 11 cpv. 1, d)
 Art. 11 cpv. 1, d)
 Art. 21 cpv. 4
+Art. 22
+Art. 22 cpv. 1
 Art. 22 cpv. 2
-
-12
+Art. 22 cpv. 3
+Art. 22 cpv. 4
+Art. 22 cpv. 5
+Art. 22a
+Art. 23 cpv. 5
 
 Decisione
 31.08.2006
+12.02.2018
 31.08.2012
+17.10.2017
 31.08.2012
 31.08.2012
 13.01.2015
 02.02.2016
 31.08.2012
+12.02.2018
+12.02.2018
 05.12.2017
+12.02.2018
+12.02.2018
+12.02.2018
+12.02.2018
+12.02.2018
 
 Entrata in vigore
 01.01.2007
+01.07.2018
 01.01.2013
+01.07.2018
 01.01.2013
 01.01.2013
 01.01.2016
 01.01.2017
 01.01.2013
+01.07.2018
+01.07.2018
 01.01.2018
+01.07.2018
+01.07.2018
+01.07.2018
+01.07.2018
+01.07.2018
 
 Cambiamento
 prima versione
+modifica
 introduzione
+abrogazione
 modifica
 modifica
 modifica
 modifica
 modifica
+modifica titolo
 modifica
+modifica
+modifica
+modifica
+introduzione
+introduzione
+introduzione
 
 Rimando AGS
+2018-010
+2018-002
 2015-005
 2016-001
+2018-010
+2018-010
 2018-005
+2018-010
+2018-010
+2018-010
+2018-010
+2018-010
+
+13
