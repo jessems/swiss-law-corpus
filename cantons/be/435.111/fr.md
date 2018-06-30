@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "435.111"
 title: "Verordnung über die Berufsbildung, die Weiterbildung und die Berufsberatung"
 lang: "fr"
-version: "2017-08-01"
-source: "https://www.lexfind.ch/tolv/114766/fr"
+version: "2018-07-01"
+source: "https://www.lexfind.ch/tolv/114769/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21072"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Ordonnance
 sur la formation professionnelle, la formation continue et l'orientation
 professionnelle (OFOP)
-du 09.11.2005 (état au 01.08.2017)
+du 09.11.2005 (état au 01.07.2018)
 
 Le Conseil-exécutif du canton de Berne,
 vu l’article 59 de la loi du 14 juin 2005 sur la formation professionnelle, la formation continue et l’orientation professionnelle (LFOP)1),
@@ -69,13 +69,11 @@ Conseil pour la formation professionnelle (CFP)
 1
 La Direction de l'instruction publique nomme les membres du Conseil pour la
 formation professionnelle. Celui-ci comprend 15 membres et se compose *
-a
+a*
 
 de huit représentants ou représentantes des organisations du monde du
 travail,
-b
-de deux représentants ou représentantes de la partie francophone du
-canton,
+b * de deux représentants ou représentantes du Jura bernois ou des Francophones de l'arrondissement administratif de Biel/Bienne,
 c
 d’un représentant ou d’une représentante des écoles professionnelles,
 d
@@ -87,25 +85,28 @@ f * d'un représentant ou d'une représentante du degré secondaire I et
 g
 d’un représentant ou d’une représentante des milieux scientifiques.
 2
-Les organisations du monde du travail ont un droit de proposition pour les représentants ou les représentantes visés à l’alinéa 1, lettre a . Les représentants et les représentantes de la partie francophone du canton sont nommés
-sur proposition du Conseil du Jura bernois.
+Les organisations du monde du travail ont un droit de proposition pour leurs
+représentants ou représentantes. Les représentants et les représentantes du
+Jura bernois ou des Francophones de l'arrondissement administratif de
+Biel/Bienne sont nommés sur proposition commune du Conseil du Jura bernois
+et du Conseil des affaires francophones du district bilingue de Bienne. *
 3
 
 La représentation des hommes et des femmes au sein du Conseil pour la formation professionnelle est équilibrée.
 4
 
 Des collaborateurs et des collaboratrices de la Direction de l’instruction publique, de la Direction de l’économie publique et de la Direction de la santé publique et de la prévoyance sociale ainsi qu’un représentant ou une représentante des associations d’enseignants et d’enseignantes ainsi qu’un représentant ou une représentante de la «Vereinigung der Fachpersonen der Berner
-Berufs-, Studien- und Laufbahnberatung» peuvent siéger avec voix consultative au Conseil pour la formation professionnelle.
-Art. 5
-2. Organisation
-1
-Le Conseil pour la formation professionnelle se constitue lui-même. Il désigne
-un président ou une présidente et un vice-président ou une vice-présidente.
+Berufs-, Studien- und Laufbahnberatung» peuvent siéger avec voix consultative au Conseil pour la formation professionnelle. *
 
 3
 
 435.111
 
+Art. 5
+2. Organisation
+1
+Le Conseil pour la formation professionnelle se constitue lui-même. Il désigne
+un président ou une présidente et un vice-président ou une vice-présidente.
 2
 
 L’Office de l’enseignement secondaire du 2e degré et de la formation professionnelle assure le secrétariat et prépare les dossiers du Conseil pour la formation professionnelle.
@@ -152,16 +153,16 @@ d’experts.
 
 Le Conseil pour la formation professionnelle édicte un règlement interne pour
 les conseils d’experts.
-Art. 8
-Expériences pilotes
-1
-Le Conseil-exécutif autorise et suit des expériences pilotes. Il est responsable
-de leur évaluation.
 
 435.111
 
 4
 
+Art. 8
+Expériences pilotes
+1
+Le Conseil-exécutif autorise et suit des expériences pilotes. Il est responsable
+de leur évaluation.
 2
 
 Les compétences financières de la Direction de l’instruction publique sont réservées.
@@ -652,24 +653,29 @@ Le conseil d’école se compose de cinq à neuf membres nommés par la Directio
 majorité les organisations du monde du travail et la région. La représentation
 des hommes et des femmes doit être équilibrée. Les organisations du monde
 du travail et les communes-sièges disposent d’un droit de proposition.
+2a
+
+Le Conseil du Jura bernois a le droit de proposer en priorité un membre s'il
+s'agit d'une école ayant son siège dans le Jura bernois et le Conseil des affaires francophones du district bilingue de Bienne de même s'il s'agit d'une
+école proposant des filières pour les élèves francophones à Bienne. *
 3
 
-Il se constitue lui-même. Il désigne le président ou la présidente ainsi que le
-vice-président ou la vice-présidente.
+Le conseil se constitue lui-même. Il désigne le président ou la présidente ainsi
+que le vice-président ou la vice-présidente. *
 4
 
 La direction d’école et une représentation appropriée du corps enseignant
 participent aux séances avec voix consultative. Le règlement de l’école peut
 prévoir la participation aux séances avec voix consultative des personnes en
 formation ou d’autres représentations. *
-5
-
-Les membres avec voix consultative peuvent être exclus des séances lorsqu’elles portent sur des affaires relatives au personnel. *
 
 435.111
 
 14
 
+5
+
+Les membres avec voix consultative peuvent être exclus des séances lorsqu’elles portent sur des affaires relatives au personnel. *
 Art. 41
 2. Tâches
 1
@@ -716,15 +722,15 @@ professionnelles apparentées, d’agriculteurs et d’agricultrices en activit�
 paysannes, de formateurs et formatrices en agriculture et d’autres spécialistes.
 Le directeur ou la directrice de l’école ainsi qu’une représentation appropriée
 du corps enseignant y participent avec voix consultative.
-3
-
-Les organisations visées à l’alinéa 2 jouissent d’un droit de proposition pour
-leurs représentants et représentantes.
 
 15
 
 435.111
 
+3
+
+Les organisations visées à l’alinéa 2 jouissent d’un droit de proposition pour
+leurs représentants et représentantes.
 4
 
 L’OAN peut déléguer la gestion du secrétariat à une organisation telle que
@@ -767,21 +773,21 @@ Pool de direction au degré secondaire II *
 Un pool de direction exprimé en pourcentages de degré d’occupation est mis
 à la disposition des écoles pour l’accomplissement des tâches de direction au
 degré secondaire II. *
-2
-
-a
 1)
 
-Le volume du pool de direction est calculé sur la base *
-du nombre d’élèves dans l’école,
 RSB 430.251.0
 
 435.111
+2
 
 16
 
+Le volume du pool de direction est calculé sur la base *
+
+a
 b
 
+du nombre d’élèves dans l’école,
 du nombre de leçons ayant une incidence sur les traitements par semaine
 scolaire et
 c
@@ -1197,21 +1203,20 @@ Commission cantonale de maturité professionnelle (CCMP)
 1
 La Commission cantonale de maturité professionnelle est constituée de treize
 membres. La Direction de l’instruction publique les nomme sur proposition des
-organisations concernées et désigne le président ou la présidente. Les représentants et les représentantes de la partie francophone du canton sont nommés sur proposition du Conseil du Jura bernois.
+organisations concernées et désigne le président ou la présidente. Les représentants et les représentantes du Jura bernois ou des Francophones de l'arrondissement administratif de Biel/Bienne sont nommés sur proposition commune du Conseil du Jura bernois et du Conseil des affaires francophones du
+district bilingue de Bienne. *
 2
 
 La CCMP se compose de:
 
-a
-b
+a*
+b*
 
 quatre représentants ou représentantes des hautes écoles spécialisées,
 deux représentants ou représentantes des organisations du monde du
 travail,
-c
-deux représentants ou représentantes de la partie francophone du canton,
-d
-deux représentants ou représentantes de la CEPB,
+c * deux représentants ou représentantes du Jura bernois ou des Francophones de l'arrondissement administratif de Biel/Bienne,
+d * deux représentants ou représentantes de la CEPB,
 e
 un représentant ou une représentante de l’Université de Berne,
 f
@@ -1735,8 +1740,9 @@ Conseil de la formation continue
 Le Conseil de la formation continue se compose de huit spécialistes de la formation continue au plus.
 2
 
-Les régions linguistiques et les deux sexes sont représentés de manière appropriée. Les représentants et les représentantes de la partie francophone du
-canton sont nommés sur proposition du Conseil du Jura bernois.
+Les régions linguistiques et les deux sexes sont représentés de manière appropriée. Les représentants et les représentantes du Jura bernois ou des Francophones de l'arrondissement administratif de Biel/Bienne sont nommés sur
+proposition commune du Conseil du Jura bernois et du Conseil des affaires
+francophones du district bilingue de Bienne. *
 3
 
 Des collaborateurs et des collaboratrices de la Direction de l’instruction publique, de la Direction de l’économie publique et de la Direction de la santé publique et de la prévoyance sociale siègent au Conseil de la formation continue
@@ -3688,6 +3694,12 @@ Décision
 05.07.2017
 05.07.2017
 05.07.2017
+23.05.2018
+23.05.2018
+23.05.2018
+23.05.2018
+23.05.2018
+23.05.2018
 
 58
 Entrée en vigueur
@@ -3729,6 +3741,12 @@ Entrée en vigueur
 01.08.2017
 01.08.2017
 01.08.2017
+01.07.2018
+01.07.2018
+01.07.2018
+01.07.2018
+01.07.2018
+01.07.2018
 
 Elément
 
@@ -3774,6 +3792,12 @@ Art. 141 al. 1, g
 Titre T4
 Art. T4-1
 Art. T4-2
+Art. 4 al. 1, a
+Art. 4 al. 1, b
+Art. 4 al. 2
+Art. 4 al. 4
+Art. 40 al. 2a
+Art. 40 al. 3
 
 introduit
 abrogé
@@ -3813,6 +3837,12 @@ modifié
 introduit
 introduit
 introduit
+modifié
+modifié
+modifié
+modifié
+introduit
+modifié
 
 17-036
 17-036
@@ -3852,10 +3882,61 @@ introduit
 17-036
 17-036
 17-036
+18-043
+18-043
+18-043
+18-043
+18-043
+18-043
 
 59
+Décision
+23.05.2018
+23.05.2018
+23.05.2018
+23.05.2018
+23.05.2018
+23.05.2018
 
 435.111
+Entrée en vigueur
+01.07.2018
+01.07.2018
+01.07.2018
+01.07.2018
+01.07.2018
+01.07.2018
+
+Elément
+
+Modification
+
+Référence ROB
+
+Art. 69 al. 1
+Art. 69 al. 2, a
+Art. 69 al. 2, b
+Art. 69 al. 2, c
+Art. 69 al. 2, d
+Art. 102 al. 2
+
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+
+18-043
+18-043
+18-043
+18-043
+18-043
+18-043
+
+435.111
+
+60
 
 Tableau des modifications par disposition
 Elément
@@ -3864,7 +3945,11 @@ Décision
 
 Texte législatif
 Art. 4 al. 1
+Art. 4 al. 1, a
+Art. 4 al. 1, b
 Art. 4 al. 1, f
+Art. 4 al. 2
+Art. 4 al. 4
 Art. 9
 Art. 11a
 Art. 12 al. 1
@@ -3888,6 +3973,8 @@ Art. 39 al. 1
 Art. 39 al. 2
 Art. 39 al. 3
 Art. 40
+Art. 40 al. 2a
+Art. 40 al. 3
 Art. 40 al. 4
 Art. 40 al. 5
 Art. 41 al. 1, b
@@ -3897,16 +3984,14 @@ Art. 45 al. 1
 Art. 45 al. 3
 Art. 45 al. 4
 Art. 46
-Art. 46
-Art. 46 al. 1
-Art. 47
-Art. 47
-Art. 47 al. 1
-Art. 47 al. 2
 
 09.11.2005
 29.10.2014
+23.05.2018
+23.05.2018
 29.10.2014
+23.05.2018
+23.05.2018
 14.10.2009
 20.06.2012
 29.10.2014
@@ -3930,6 +4015,8 @@ Art. 47 al. 2
 08.04.2009
 08.04.2009
 28.03.2007
+23.05.2018
+23.05.2018
 08.04.2009
 08.04.2009
 28.03.2007
@@ -3939,17 +4026,15 @@ Art. 47 al. 2
 20.06.2012
 20.06.2012
 28.03.2007
-26.02.2014
-26.02.2014
-26.02.2014
-29.10.2014
-29.10.2014
-29.10.2014
 
 Entrée en vigueur
 01.01.2006
 01.01.2015
+01.07.2018
+01.07.2018
 01.01.2015
+01.07.2018
+01.07.2018
 01.01.2010
 01.09.2012
 01.01.2015
@@ -3973,6 +4058,8 @@ Entrée en vigueur
 01.07.2009
 01.07.2009
 01.08.2007
+01.07.2018
+01.07.2018
 01.07.2009
 01.07.2009
 01.08.2007
@@ -3982,12 +4069,6 @@ Entrée en vigueur
 01.09.2012
 01.09.2012
 01.08.2007
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
 
 Modification
 
@@ -3997,6 +4078,10 @@ première version
 modifié
 modifié
 modifié
+modifié
+modifié
+modifié
+modifié
 introduit
 modifié
 modifié
@@ -4019,6 +4104,8 @@ modifié
 modifié
 modifié
 modifié
+introduit
+modifié
 modifié
 introduit
 modifié
@@ -4028,16 +4115,14 @@ modifié
 modifié
 introduit
 modifié
-titre modifié
-modifié
-titre modifié
-titre modifié
-modifié
-introduit
 
 05-136
 14-104
+18-043
+18-043
 14-104
+18-043
+18-043
 09-119
 12-56
 14-104
@@ -4061,6 +4146,8 @@ introduit
 09-46
 09-46
 07-57
+18-043
+18-043
 09-46
 09-46
 07-57
@@ -4070,21 +4157,21 @@ introduit
 12-56
 12-56
 07-57
-14-31
-14-31
-14-31
-14-104
-14-104
-14-104
+
+61
 
 435.111
-
-60
 
 Elément
 
 Décision
 
+Art. 46
+Art. 46 al. 1
+Art. 47
+Art. 47
+Art. 47 al. 1
+Art. 47 al. 2
 Art. 47 al. 3
 Art. 47a
 Art. 47b
@@ -4111,6 +4198,11 @@ Art. 68a al. 1
 Art. 68b
 Art. 68b
 Art. 68b al. 2
+Art. 69 al. 1
+Art. 69 al. 2, a
+Art. 69 al. 2, b
+Art. 69 al. 2, c
+Art. 69 al. 2, d
 Art. 71 al. 1
 Art. 71 al. 2
 Art. 72
@@ -4118,6 +4210,200 @@ Art. 75 al. 4
 Art. 77
 Art. 77 al. 1
 Art. 77 al. 1
+
+26.02.2014
+26.02.2014
+26.02.2014
+29.10.2014
+29.10.2014
+29.10.2014
+29.10.2014
+29.10.2014
+29.10.2014
+05.07.2017
+05.07.2017
+05.07.2017
+29.10.2014
+08.04.2009
+08.04.2009
+20.06.2012
+29.10.2014
+08.04.2009
+05.07.2017
+05.07.2017
+05.07.2017
+29.10.2014
+29.10.2014
+05.07.2017
+05.07.2017
+05.07.2017
+29.10.2014
+20.06.2012
+29.10.2014
+29.10.2014
+05.07.2017
+05.07.2017
+23.05.2018
+23.05.2018
+23.05.2018
+23.05.2018
+23.05.2018
+29.10.2014
+29.10.2014
+29.10.2014
+29.10.2014
+20.06.2012
+20.06.2012
+05.07.2017
+
+Entrée en vigueur
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2017
+01.08.2017
+01.08.2017
+01.01.2015
+01.07.2009
+01.07.2009
+01.09.2012
+01.01.2015
+01.07.2009
+01.08.2017
+01.08.2017
+01.08.2017
+01.01.2015
+01.01.2015
+01.08.2017
+01.08.2017
+01.08.2017
+01.01.2015
+01.09.2012
+01.01.2015
+01.01.2015
+01.08.2017
+01.08.2017
+01.07.2018
+01.07.2018
+01.07.2018
+01.07.2018
+01.07.2018
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.09.2012
+01.09.2012
+01.08.2017
+
+Modification
+
+Référence ROB
+
+titre modifié
+modifié
+titre modifié
+titre modifié
+modifié
+introduit
+introduit
+introduit
+introduit
+modifié
+modifié
+introduit
+modifié
+modifié
+abrogé
+introduit
+modifié
+modifié
+introduit
+modifié
+introduit
+modifié
+modifié
+modifié
+introduit
+introduit
+modifié
+introduit
+modifié
+introduit
+titre modifié
+introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+titre modifié
+modifié
+modifié
+
+14-31
+14-31
+14-31
+14-104
+14-104
+14-104
+14-104
+14-104
+14-104
+17-036
+17-036
+17-036
+14-104
+09-46
+09-46
+12-56
+14-104
+09-46
+17-036
+17-036
+17-036
+14-104
+14-104
+17-036
+17-036
+17-036
+14-104
+12-56
+14-104
+14-104
+17-036
+17-036
+18-043
+18-043
+18-043
+18-043
+18-043
+14-104
+14-104
+14-104
+14-104
+12-56
+12-56
+17-036
+
+435.111
+
+62
+
+Elément
+
+Décision
+
 Art. 77 al. 1, c
 Art. 77 al. 2
 Art. 77 al. 3
@@ -4129,200 +4415,6 @@ Art. 78 al. 2, f
 Art. 79 al. 1
 Art. 79 al. 2
 Art. 79 al. 3
-
-29.10.2014
-29.10.2014
-29.10.2014
-05.07.2017
-05.07.2017
-05.07.2017
-29.10.2014
-08.04.2009
-08.04.2009
-20.06.2012
-29.10.2014
-08.04.2009
-05.07.2017
-05.07.2017
-05.07.2017
-29.10.2014
-29.10.2014
-05.07.2017
-05.07.2017
-05.07.2017
-29.10.2014
-20.06.2012
-29.10.2014
-29.10.2014
-05.07.2017
-05.07.2017
-29.10.2014
-29.10.2014
-29.10.2014
-29.10.2014
-20.06.2012
-20.06.2012
-05.07.2017
-05.07.2017
-08.04.2009
-20.06.2012
-05.07.2017
-08.04.2009
-08.04.2009
-08.04.2009
-08.04.2009
-29.10.2014
-29.10.2014
-29.10.2014
-
-Entrée en vigueur
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2017
-01.08.2017
-01.08.2017
-01.01.2015
-01.07.2009
-01.07.2009
-01.09.2012
-01.01.2015
-01.07.2009
-01.08.2017
-01.08.2017
-01.08.2017
-01.01.2015
-01.01.2015
-01.08.2017
-01.08.2017
-01.08.2017
-01.01.2015
-01.09.2012
-01.01.2015
-01.01.2015
-01.08.2017
-01.08.2017
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.09.2012
-01.09.2012
-01.08.2017
-01.08.2017
-01.07.2009
-01.09.2012
-01.08.2017
-01.07.2009
-01.07.2009
-01.07.2009
-01.07.2009
-01.01.2015
-01.01.2015
-01.01.2015
-
-Modification
-
-Référence ROB
-
-introduit
-introduit
-introduit
-modifié
-modifié
-introduit
-modifié
-modifié
-abrogé
-introduit
-modifié
-modifié
-introduit
-modifié
-introduit
-modifié
-modifié
-modifié
-introduit
-introduit
-modifié
-introduit
-modifié
-introduit
-titre modifié
-introduit
-modifié
-modifié
-modifié
-introduit
-titre modifié
-modifié
-modifié
-modifié
-modifié
-abrogé
-introduit
-titre modifié
-modifié
-modifié
-introduit
-modifié
-modifié
-modifié
-
-14-104
-14-104
-14-104
-17-036
-17-036
-17-036
-14-104
-09-46
-09-46
-12-56
-14-104
-09-46
-17-036
-17-036
-17-036
-14-104
-14-104
-17-036
-17-036
-17-036
-14-104
-12-56
-14-104
-14-104
-17-036
-17-036
-14-104
-14-104
-14-104
-14-104
-12-56
-12-56
-17-036
-17-036
-09-46
-12-56
-17-036
-09-46
-09-46
-09-46
-09-46
-14-104
-14-104
-14-104
-
-61
-
-435.111
-
-Elément
-
-Décision
-
 Art. 80 al. 1
 Art. 80 al. 2
 Art. 82
@@ -4356,6 +4448,200 @@ Art. 91c
 Art. 91c
 Art. 91d
 Art. 91d
+
+05.07.2017
+08.04.2009
+20.06.2012
+05.07.2017
+08.04.2009
+08.04.2009
+08.04.2009
+08.04.2009
+29.10.2014
+29.10.2014
+29.10.2014
+08.04.2009
+20.06.2012
+29.10.2014
+20.06.2012
+20.06.2012
+20.06.2012
+20.06.2012
+20.06.2012
+05.07.2017
+29.10.2014
+05.07.2017
+29.10.2014
+29.10.2014
+05.07.2017
+29.10.2014
+05.07.2017
+29.10.2014
+05.07.2017
+05.07.2017
+05.07.2017
+05.07.2017
+05.07.2017
+05.07.2017
+05.07.2017
+05.07.2017
+05.07.2017
+05.07.2017
+29.10.2014
+05.07.2017
+29.10.2014
+05.07.2017
+29.10.2014
+05.07.2017
+
+Entrée en vigueur
+01.08.2017
+01.07.2009
+01.09.2012
+01.08.2017
+01.07.2009
+01.07.2009
+01.07.2009
+01.07.2009
+01.01.2015
+01.01.2015
+01.01.2015
+01.07.2009
+01.09.2012
+01.01.2015
+01.09.2012
+01.09.2012
+01.09.2012
+01.09.2012
+01.09.2012
+01.08.2017
+01.01.2015
+01.08.2017
+01.01.2015
+01.01.2015
+01.08.2017
+01.01.2015
+01.08.2017
+01.01.2015
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.01.2015
+01.08.2017
+01.01.2015
+01.08.2017
+01.01.2015
+01.08.2017
+
+Modification
+
+Référence ROB
+
+modifié
+modifié
+abrogé
+introduit
+titre modifié
+modifié
+modifié
+introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+abrogé
+modifié
+modifié
+modifié
+modifié
+abrogé
+abrogé
+modifié
+abrogé
+abrogé
+abrogé
+modifié
+modifié
+modifié
+introduit
+titre modifié
+modifié
+abrogé
+abrogé
+modifié
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+abrogé
+introduit
+abrogé
+introduit
+titre modifié
+
+17-036
+09-46
+12-56
+17-036
+09-46
+09-46
+09-46
+09-46
+14-104
+14-104
+14-104
+09-46
+12-56
+14-104
+12-56
+12-56
+12-56
+12-56
+12-56
+17-036
+14-104
+17-036
+14-104
+14-104
+17-036
+14-104
+17-036
+14-104
+17-036
+17-036
+17-036
+17-036
+17-036
+17-036
+17-036
+17-036
+17-036
+17-036
+14-104
+17-036
+14-104
+17-036
+14-104
+17-036
+
+63
+
+435.111
+
+Elément
+
+Décision
+
 Art. 91d al. 1
 Art. 92
 Art. 94a
@@ -4366,201 +4652,8 @@ Art. 95 al. 1
 Art. 96 al. 1
 Art. 96 al. 2
 Art. 99 al. 2
+Art. 102 al. 2
 Art. 104 al. 1, f
-
-08.04.2009
-20.06.2012
-29.10.2014
-20.06.2012
-20.06.2012
-20.06.2012
-20.06.2012
-20.06.2012
-05.07.2017
-29.10.2014
-05.07.2017
-29.10.2014
-29.10.2014
-05.07.2017
-29.10.2014
-05.07.2017
-29.10.2014
-05.07.2017
-05.07.2017
-05.07.2017
-05.07.2017
-05.07.2017
-05.07.2017
-05.07.2017
-05.07.2017
-05.07.2017
-05.07.2017
-29.10.2014
-05.07.2017
-29.10.2014
-05.07.2017
-29.10.2014
-05.07.2017
-05.07.2017
-29.10.2014
-29.10.2014
-05.07.2017
-29.10.2014
-20.06.2012
-29.10.2014
-08.04.2009
-20.06.2012
-29.10.2014
-29.10.2014
-
-Entrée en vigueur
-01.07.2009
-01.09.2012
-01.01.2015
-01.09.2012
-01.09.2012
-01.09.2012
-01.09.2012
-01.09.2012
-01.08.2017
-01.01.2015
-01.08.2017
-01.01.2015
-01.01.2015
-01.08.2017
-01.01.2015
-01.08.2017
-01.01.2015
-01.08.2017
-01.08.2017
-01.08.2017
-01.08.2017
-01.08.2017
-01.08.2017
-01.08.2017
-01.08.2017
-01.08.2017
-01.08.2017
-01.01.2015
-01.08.2017
-01.01.2015
-01.08.2017
-01.01.2015
-01.08.2017
-01.08.2017
-01.01.2015
-01.01.2015
-01.08.2017
-01.01.2015
-01.09.2012
-01.01.2015
-01.07.2009
-01.09.2012
-01.01.2015
-01.01.2015
-
-Modification
-
-Référence ROB
-
-modifié
-modifié
-abrogé
-modifié
-modifié
-modifié
-modifié
-abrogé
-abrogé
-modifié
-abrogé
-abrogé
-abrogé
-modifié
-modifié
-modifié
-introduit
-titre modifié
-modifié
-abrogé
-abrogé
-modifié
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
-abrogé
-introduit
-abrogé
-introduit
-titre modifié
-modifié
-modifié
-introduit
-modifié
-introduit
-titre modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-
-09-46
-12-56
-14-104
-12-56
-12-56
-12-56
-12-56
-12-56
-17-036
-14-104
-17-036
-14-104
-14-104
-17-036
-14-104
-17-036
-14-104
-17-036
-17-036
-17-036
-17-036
-17-036
-17-036
-17-036
-17-036
-17-036
-17-036
-14-104
-17-036
-14-104
-17-036
-14-104
-17-036
-17-036
-14-104
-14-104
-17-036
-14-104
-12-56
-14-104
-09-46
-12-56
-14-104
-14-104
-
-435.111
-
-62
-
-Elément
-
-Décision
-
 Art. 104 al. 2
 Titre 4.3
 Art. 105 al. 3
@@ -4593,6 +4686,200 @@ Art. 121
 Art. 121 al. 1
 Art. 121 al. 2
 Art. 121 al. 3
+
+05.07.2017
+29.10.2014
+29.10.2014
+05.07.2017
+29.10.2014
+20.06.2012
+29.10.2014
+08.04.2009
+20.06.2012
+29.10.2014
+23.05.2018
+29.10.2014
+29.10.2014
+29.10.2014
+08.04.2009
+08.04.2009
+08.04.2009
+08.04.2009
+08.04.2009
+10.01.2013
+10.01.2013
+08.04.2009
+08.04.2009
+08.04.2009
+08.04.2009
+08.04.2009
+20.01.2010
+20.01.2010
+20.01.2010
+29.10.2014
+29.10.2014
+29.10.2014
+29.10.2014
+29.10.2014
+29.10.2014
+20.01.2010
+05.07.2017
+05.07.2017
+29.10.2014
+29.10.2014
+29.10.2014
+29.10.2014
+08.04.2009
+29.10.2014
+
+Entrée en vigueur
+01.08.2017
+01.01.2015
+01.01.2015
+01.08.2017
+01.01.2015
+01.09.2012
+01.01.2015
+01.07.2009
+01.09.2012
+01.01.2015
+01.07.2018
+01.01.2015
+01.01.2015
+01.01.2015
+01.07.2009
+01.07.2009
+01.07.2009
+01.07.2009
+01.07.2009
+01.08.2013
+01.08.2013
+01.07.2009
+01.07.2009
+01.07.2009
+01.07.2009
+01.07.2009
+01.01.2010
+01.01.2010
+01.01.2010
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2010
+01.08.2017
+01.08.2017
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.07.2009
+01.01.2015
+
+Modification
+
+Référence ROB
+
+modifié
+modifié
+introduit
+modifié
+introduit
+titre modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+abrogé
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+abrogé
+abrogé
+modifié
+modifié
+modifié
+introduit
+introduit
+titre modifié
+modifié
+modifié
+abrogé
+introduit
+modifié
+introduit
+modifié
+introduit
+titre modifié
+modifié
+titre modifié
+modifié
+modifié
+modifié
+
+17-036
+14-104
+14-104
+17-036
+14-104
+12-56
+14-104
+09-46
+12-56
+14-104
+18-043
+14-104
+14-104
+14-104
+09-46
+09-46
+09-46
+09-46
+09-46
+13-9
+13-9
+09-46
+09-46
+09-46
+09-46
+09-46
+10-20
+10-20
+10-20
+14-104
+14-104
+14-104
+14-104
+14-104
+14-104
+10-20
+17-036
+17-036
+14-104
+14-104
+14-104
+14-104
+09-46
+14-104
+
+435.111
+
+64
+
+Elément
+
+Décision
+
 Art. 122 al. 3
 Art. 123
 Art. 128 al. 1
@@ -4605,200 +4892,6 @@ Art. 130a al. 1
 Art. 130a al. 1, a
 Art. 130a al. 1, b
 Art. 130a al. 2
-
-29.10.2014
-29.10.2014
-08.04.2009
-08.04.2009
-08.04.2009
-08.04.2009
-08.04.2009
-10.01.2013
-10.01.2013
-08.04.2009
-08.04.2009
-08.04.2009
-08.04.2009
-08.04.2009
-20.01.2010
-20.01.2010
-20.01.2010
-29.10.2014
-29.10.2014
-29.10.2014
-29.10.2014
-29.10.2014
-29.10.2014
-20.01.2010
-05.07.2017
-05.07.2017
-29.10.2014
-29.10.2014
-29.10.2014
-29.10.2014
-08.04.2009
-29.10.2014
-20.01.2010
-29.10.2014
-08.04.2009
-08.04.2009
-20.06.2012
-20.06.2012
-29.10.2014
-29.10.2014
-05.07.2017
-05.07.2017
-05.07.2017
-05.07.2017
-
-Entrée en vigueur
-01.01.2015
-01.01.2015
-01.07.2009
-01.07.2009
-01.07.2009
-01.07.2009
-01.07.2009
-01.08.2013
-01.08.2013
-01.07.2009
-01.07.2009
-01.07.2009
-01.07.2009
-01.07.2009
-01.01.2010
-01.01.2010
-01.01.2010
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2010
-01.08.2017
-01.08.2017
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.07.2009
-01.01.2015
-01.01.2010
-01.01.2015
-01.07.2009
-01.07.2009
-01.09.2012
-01.09.2012
-01.01.2015
-01.01.2015
-01.08.2017
-01.08.2017
-01.08.2017
-01.08.2017
-
-Modification
-
-Référence ROB
-
-modifié
-modifié
-abrogé
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-abrogé
-abrogé
-modifié
-modifié
-modifié
-introduit
-introduit
-titre modifié
-modifié
-modifié
-abrogé
-introduit
-modifié
-introduit
-modifié
-introduit
-titre modifié
-modifié
-titre modifié
-modifié
-modifié
-modifié
-introduit
-modifié
-modifié
-modifié
-titre modifié
-modifié
-modifié
-introduit
-modifié
-introduit
-introduit
-modifié
-
-14-104
-14-104
-09-46
-09-46
-09-46
-09-46
-09-46
-13-9
-13-9
-09-46
-09-46
-09-46
-09-46
-09-46
-10-20
-10-20
-10-20
-14-104
-14-104
-14-104
-14-104
-14-104
-14-104
-10-20
-17-036
-17-036
-14-104
-14-104
-14-104
-14-104
-09-46
-14-104
-10-20
-14-104
-09-46
-09-46
-12-56
-12-56
-14-104
-14-104
-17-036
-17-036
-17-036
-17-036
-
-63
-
-435.111
-
-Elément
-
-Décision
-
 Art. 130a al. 3
 Art. 130a al. 3, a
 Art. 130a al. 3, b
@@ -4831,13 +4924,19 @@ Art. T2-1
 Titre T4
 Art. T4-1
 Art. T4-2
-Titre A1
-Art. A1-1
-Art. A1-1 al. 2, d
-Art. A1-2
-Art. A1-3
-Art. A1-4
 
+20.01.2010
+29.10.2014
+08.04.2009
+08.04.2009
+20.06.2012
+20.06.2012
+29.10.2014
+29.10.2014
+05.07.2017
+05.07.2017
+05.07.2017
+05.07.2017
 05.07.2017
 05.07.2017
 05.07.2017
@@ -4870,14 +4969,20 @@ Art. A1-4
 05.07.2017
 05.07.2017
 05.07.2017
-29.10.2014
-29.10.2014
-08.04.2009
-29.10.2014
-29.10.2014
-29.10.2014
 
 Entrée en vigueur
+01.01.2010
+01.01.2015
+01.07.2009
+01.07.2009
+01.09.2012
+01.09.2012
+01.01.2015
+01.01.2015
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
 01.08.2017
 01.08.2017
 01.08.2017
@@ -4910,17 +5015,23 @@ Entrée en vigueur
 01.08.2017
 01.08.2017
 01.08.2017
-01.08.2015
-01.08.2015
-01.07.2009
-01.08.2015
-01.08.2015
-01.08.2015
 
 Modification
 
 Référence ROB
 
+introduit
+modifié
+modifié
+modifié
+titre modifié
+modifié
+modifié
+introduit
+modifié
+introduit
+introduit
+modifié
 modifié
 abrogé
 abrogé
@@ -4953,13 +5064,19 @@ introduit
 introduit
 introduit
 introduit
-abrogé
-abrogé
-abrogé
-abrogé
-abrogé
-abrogé
 
+10-20
+14-104
+09-46
+09-46
+12-56
+12-56
+14-104
+14-104
+17-036
+17-036
+17-036
+17-036
 17-036
 17-036
 17-036
@@ -4992,6 +5109,48 @@ abrogé
 17-036
 17-036
 17-036
+
+65
+
+435.111
+
+Elément
+
+Décision
+
+Titre A1
+Art. A1-1
+Art. A1-1 al. 2, d
+Art. A1-2
+Art. A1-3
+Art. A1-4
+
+29.10.2014
+29.10.2014
+08.04.2009
+29.10.2014
+29.10.2014
+29.10.2014
+
+Entrée en vigueur
+01.08.2015
+01.08.2015
+01.07.2009
+01.08.2015
+01.08.2015
+01.08.2015
+
+Modification
+
+Référence ROB
+
+abrogé
+abrogé
+abrogé
+abrogé
+abrogé
+abrogé
+
 14-104
 14-104
 09-46
