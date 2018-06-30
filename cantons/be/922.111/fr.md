@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "922.111"
 title: "Jagdverordnung"
 lang: "fr"
-version: "2017-05-01"
-source: "https://www.lexfind.ch/tolv/100526/fr"
+version: "2018-07-01"
+source: "https://www.lexfind.ch/tolv/100532/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19601"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Ordonnance
 sur la chasse (OCh)
-du 26.02.2003 (état au 01.05.2017)
+du 26.02.2003 (état au 01.07.2018)
 
 Le Conseil-exécutif du canton de Berne,
 vu l'article 7, alinéa 4 et l'article 34 de la loi du 25 mars 2002 sur la chasse et la
@@ -31,8 +31,7 @@ La planification de la chasse a lieu dans des zones de gestion du gibier.
 2
 
 Les zones de gestion du gibier sont des périmètres délimités sur la base de
-considérations relatives à la biologie de la faune sauvage et de don-nées
-géographiques en vue de la gestion du gibier à grande échelle.
+considérations relatives à la biologie de la faune sauvage et de don-nées géo graphiques en vue de la gestion du gibier à grande échelle.
 Art. 2
 Espèces animales concernées par la planification de la chasse
 1
@@ -56,8 +55,7 @@ e
 
 les populations de gibier printanières estimées sans les jeunes,
 l'ampleur des dommages causés par la faune sauvage,
-l'influence des prédateurs sur les populations de gibier pouvant être
-chassées,
+l'influence des prédateurs sur les populations de gibier pouvant être chassées,
 les chiffres du gibier tiré et tombé des années précédentes,
 la situation des biotopes.
 
@@ -82,34 +80,29 @@ la limite visée des dommages causés par la faune sauvage,
 les tableaux de chasse nécessaires par catégorie de gibier (contingents
 de chasse),
 les mesures spéciales valables pour certaines zones,
-le nombre probablement nécessaire de patentes et de patentes
-supplémentaires.
+le nombre probablement nécessaire de patentes et de patentes supplémentaires.
 
 Art. 4
 Exécution de la planification de la chasse
 1
 L'Inspection de la chasse constate chaque année, d'entente avec les services
-concernés, pour chaque zone de gestion du gibier si sont intervenues des
-modifications essentielles des bases de la planification de la chasse au sens
-de l'article 3, alinéa 1, qui rendent nécessaires une adaptation de la
-planification de la chasse.
+concernés, pour chaque zone de gestion du gibier si sont intervenues des modifications essentielles des bases de la planification de la chasse au sens de
+l'article 3, alinéa 1, qui rendent nécessaires une adaptation de la planification
+de la chasse.
 2
 
 Là où tel est le cas, l'Inspection de la chasse exécute la planification de la
-chasse avec la participation des milieux de la chasse, des forêts, de
-l'agriculture et de la protection de la nature.
+chasse avec la participation des milieux de la chasse, des forêts, de l'agriculture et de la protection de la nature.
 3
 
 Se fondant sur les objectifs et les mesures de la planification de la chasse et
 après consultation de la Commission de la chasse et de la protection de la
-faune sauvage (CCPFS), la Direction de l'économie publique fixe les
-contingents de chasse annuels. Elle peut interdire entièrement ou partiellement
-la chasse pour de justes motifs.
+faune sauvage (CCPFS), la Direction de l'économie publique fixe les contingents de chasse annuels. Elle peut interdire entièrement ou partiellement la
+chasse pour de justes motifs.
 4
 
 L'Inspection de la chasse prend d'autres mesures nécessaires pour atteindre
-les objectifs de la planification de la chasse dans son propre domaine de
-compétence ou les indique aux services compétents.
+les objectifs de la planification de la chasse dans son propre domaine de compétence ou les indique aux services compétents.
 Art. 5
 Information
 1
@@ -135,36 +128,25 @@ reconnus.
 Art. 7
 Autorisations spéciales
 1
-L'Inspection de la chasse peut attribuer des autorisations de chasse
-spéciales, limitées dans le temps et l'espace, pour des animaux isolés ou des
-espèces particulières ainsi que pour la fauconnerie à des organes de
-surveillance et à des personnes ou groupes de personnes autorisés à se
-procurer une patente de chasse.
+L'Inspection de la chasse peut attribuer des autorisations de chasse spéciales, limitées dans le temps et l'espace, pour des animaux isolés ou des espèces particulières ainsi que pour la fauconnerie à des organes de surveillance
+et à des personnes ou groupes de personnes autorisés à se procurer une patente de chasse.
 2
 
-Elle fixe dans l'autorisation les dispositions dérogeant aux prescriptions
-générales sur la chasse et la manière d'établir le rapport.
+Elle fixe dans l'autorisation les dispositions dérogeant aux prescriptions générales sur la chasse et la manière d'établir le rapport.
 3
 
-Pour les autorisations spéciales, un émolument peut être perçu dont le
-montant dépend de l'importance de l'autorisation pour la gestion de la faune
-sauvage et de la valeur qu'elle représente pour le ou la titulaire de
-l'autorisation.
+Pour les autorisations spéciales, un émolument peut être perçu dont le montant dépend de l'importance de l'autorisation pour la gestion de la faune sauvage et de la valeur qu'elle représente pour le ou la titulaire de l'autorisation.
 Art. 8
 Mesures de défense personnelle autorisées
 1
-Une personne capable d'exercer les droits civils dont les animaux
-domestiques, les cultures agricoles ou les propriétés foncières exploitées en
-propre subissent des dommages causés par les renards, les blaireaux, les
-fouines et les martres, les ratons laveurs, les corneilles noires, les corbeaux
-freux, les pies, les geais, les tourterelles turques, les étourneaux, les merles et
-les pigeons domestiques retournés à l'état sauvage, est autorisée à
-effaroucher ou, si nécessaire, à tirer ou à capturer puis à tuer les animaux
-causant ces dommages. *
+Une personne capable d'exercer les droits civils dont les animaux domestiques, les cultures agricoles ou les propriétés foncières exploitées en propre
+subissent des dommages causés par les renards, les blaireaux, les fouines et
+les martres, les ratons laveurs, les corneilles noires, les corbeaux freux, les
+pies, les geais, les tourterelles turques, les étourneaux, les merles et les pigeons domestiques retournés à l'état sauvage, est autorisée à effaroucher ou,
+si nécessaire, à tirer ou à capturer puis à tuer les animaux causant ces dom mages. *
 2
 
-Elle prend toutes les précautions pour épargner à l'animal des souffrances
-inutiles et protéger sa dignité, ainsi que pour ménager les femelles pendant la
+Elle prend toutes les précautions pour épargner à l'animal des souffrances inutiles et protéger sa dignité, ainsi que pour ménager les femelles pendant la
 période de reproduction et de dépendance.
 3
 
@@ -175,16 +157,15 @@ des fusils de petit calibre.
 
 Des personnes qui ont réussi un examen de chasse reconnu peuvent prêter
 assistance lors de l'exécution des mesures de défense personnelle.
+5
+
+Les renards, les blaireaux, les fouines et les martres, ainsi que les ratons laveurs tirés dans le cadre de la défense personnelle doivent être annoncés
+dans les deux jours au ou à la garde-faune.
 
 922.111
 
 4
 
-5
-
-Les renards, les blaireaux, les fouines et les martres, ainsi que les ratons
-laveurs tirés dans le cadre de la défense personnelle doivent être annoncés
-dans les deux jours au ou à la garde-faune.
 Art. 9
 Mesures de défense personnelle interdites
 1
@@ -212,15 +193,13 @@ Art. 10 *
 Espèces animales pouvant être chassées, périodes de chasse et
 jours de relâche
 1
-L'annexe 1 à la présente ordonnance fixe pour chaque type de patente les
-espèces animales pouvant être chassées, les périodes de chasse et les jours
-de relâche.
+L'annexe 1 à la présente ordonnance fixe pour chaque type de patente les espèces animales pouvant être chassées, les périodes de chasse et les jours de
+relâche.
 2
 
 La Direction de l'économie publique peut, pour une saison de chasse donnée
 et certaines zones de gestion du gibier présentant une population que le
-nombre de ses individus rend intolérable, prolonger la chasse au sanglier
-jusqu'à fin février, si la CCPFS le propose en se fondant sur les objectifs et les
+nombre de ses individus rend intolérable, prolonger la chasse au sanglier jusqu'à fin février, si la CCPFS le propose en se fondant sur les objectifs et les
 mesures de la planification de la chasse.
 3
 
@@ -231,37 +210,36 @@ Art. 11
 Protection des femelles en lactation, tirs par méprise
 1
 Les chèvres de chamois et les biches en lactation ne peuvent pas être tirées.
-
-5
-
-922.111
-
 2
 
 Lorsque, malgré une identification soigneuse, une chèvre de chamois ou une
 biche en lactation n'est pas reconnue et est tirée, le chasseur ou la chasseuse
 doit inscrire l'animal dans le carnet de contrôle du gibier tiré et s'acquitter de
 l'émolument fixé à l'annexe 2.
+
+5
+
+922.111
+
 3
 
 Se fondant sur les objectifs et les mesures de la planification de la chasse et
 après consultation de la CCPFS, la Direction de l'économie publique peut, pour
-une saison de chasse donnée et certaines zones de gestion du gibier
-présentant une population que le nombre de ses individus rend intolérable,
-autoriser le tir de biches en lactation, à la condition impérative que la mère et
-son faon soient tirés ensemble et présentés simultanément au contrôle. *
+une saison de chasse donnée et certaines zones de gestion du gibier présentant une population que le nombre de ses individus rend intolérable, autoriser
+le tir de biches en lactation, à la condition impérative que la mère et son faon
+soient tirés ensemble et présentés simultanément au contrôle. *
 Art. 12
 Infractions aux règles de l'éthique de la chasse
 1
 Enfreint les règles de l'éthique de la chasse la personne qui
 a
-b
-c
 
-tire des chèvres de chamois, biches ou laies accompagnées de leurs
-petits,
+tire des chèvres de chamois, biches ou laies accompagnées de leurs petits,
 s'abstient de rechercher le gibier blessé en temps utile et dans les règles,
 inflige des souffrances inutiles à des animaux sauvages.
+
+b
+c
 
 3.2 Restrictions de chasse
 Art. 13
@@ -294,13 +272,17 @@ heures à 21 heures. *
 Du 2 août au 31 octobre, il est permis, au cours de la chasse à l'affût des
 sangliers, de tirer par visibilité suffisante jusqu'à deux heures après le coucher
 du soleil. *
-
-922.111
 3
 
-6
+1)
 
 L'affût de nuit est réservé.1)
+
+Ancien alinéa 2
+
+922.111
+
+6
 
 Art. 15
 Restrictions de lieu
@@ -310,16 +292,13 @@ a
 
 dans les zones de protection de la faune sauvage ou dans les réserves
 naturelles caractérisées par une interdiction de chasser, désignées de
-manière particulière dans l'ordonnance du 26 février 2003 sur la
-protection de la faune sauvage (OPFS)2),
+manière particulière dans l'ordonnance du 26 février 2003 sur la protection de la faune sauvage (OPFS)2),
 b
 dans les zones désignées par la Direction de l'économie publique sur la
 base de l'article 36 et dans les aires d'accès aux ouvrages de passage à
 faune,
-c * sous réserve de l’alinéa 4, dans un rayon de 100 mètres autour des
-bâtiments habités en permanence, pour autant qu’aucune forêt, aucun
-peuplement de type forestier ni aucune haie réduisant la visibilité ne se
-trouve entre le bâtiment et la personne autorisée à chasser.
+c * sous réserve de l’alinéa 4, dans un rayon de 100 mètres autour des bâtiments habités en permanence, pour autant qu’aucune forêt, aucun peuplement de type forestier ni aucune haie réduisant la visibilité ne se trouve
+entre le bâtiment et la personne autorisée à chasser.
 2
 Les défenses d'accès militaires ou d'autre type doivent être respectées.
 3
@@ -328,16 +307,13 @@ La chasse sur la partie neuchâteloise du lac de Bienne est autorisée pour les
 titulaires d'une patente de chasse bernoise.
 4
 
-Les titulaires d’une autorisation de chasser peuvent chasser le renard, le
-blaireau, la fouine, le chien viverrin ou le raton laveur avec le consentement
-des habitants et habitantes des bâtiments habités en permanence concernés, y
+Les titulaires d’une autorisation de chasser peuvent chasser le renard, le blaireau, la fouine, le chien viverrin ou le raton laveur avec le consentement des
+habitants et habitantes des bâtiments habités en permanence concernés, y
 compris à l’intérieur du rayon de 100 mètres visé à l’alinéa 1, lettre c. *
 Art. 16
 Exceptions
 1
-Aucune restriction de temps ou de lieu n'est applicable lorsqu'il s'agit de
-rechercher, d'achever un animal ainsi que de s'approprier le gibier tombé ou
-régulièrement tiré.
+Aucune restriction de temps ou de lieu n'est applicable lorsqu'il s'agit de rechercher, d'achever un animal ainsi que de s'approprier le gibier tombé ou régulièrement tiré.
 2
 
 Le ou la garde-faune doit être immédiatement informé(e) des actes au sens
@@ -348,27 +324,24 @@ La chasse avec des chiens dans les terriers des animaux sauvages (chasse
 au terrier) n’est autorisée qu’avec les restrictions suivantes:
 a
 b
-1)
+c
+d
 2)
 
 la chasse au terrier ne peut être exercée que jusqu’à fin décembre;
 il peut être utilisé au plus un chien de terrier par terrier;
-Ancien alinéa 2
+chaque chien de terrier doit porter un système de localisation;
+avant l’exercice de la chasse au terrier, le chasseur ou la chasseuse doit
+en annoncer le lieu et la date au ou à la garde-faune compétent(e).
 RSB 922.63
 
 7
 
 922.111
 
-c
-d
-
-chaque chien de terrier doit porter un système de localisation;
-avant l’exercice de la chasse au terrier, le chasseur ou la chasseuse doit
-en annoncer le lieu et la date au ou à la garde-faune compétent(e).
 2
-Les animaux sauvages blessés et les chiens de chasse restés dans les
-terriers ne peuvent être dégagés qu’avec le concours du ou de la garde-faune.
+
+Les animaux sauvages blessés et les chiens de chasse restés dans les terriers ne peuvent être dégagés qu’avec le concours du ou de la garde-faune.
 
 3.3 Interdiction de chiens impropres à la chasse
 Art. 17
@@ -399,8 +372,7 @@ Le programme de tir suivant doit avoir été rempli : *
 a*
 
 effectuer des tirs à balle à 100 mètres de distance au moins
-1. * sur une cible graduée jusqu'à dix, sachant que quatre coups
-consécutifs doivent avoir touché au moins la zone huit, ou
+1. * sur une cible graduée jusqu'à dix, sachant que quatre coups consécutifs doivent avoir touché au moins la zone huit, ou
 2. * sur une cible saint-galloise, sachant que quatre coups consécutifs
 doivent avoir touché le champ prévu à cet effet (Trefferfeld);
 b * effectuer des tirs à grenaille à une distance de 25 à 35 mètres
@@ -410,16 +382,16 @@ avant ou centrale doit avoir été touchée quatre fois de suite, ou
 que les doublés sont permis.
 3
 Le programme de tir peut être répété à volonté jusqu'à ce qu'il soit réussi. *
-
-922.111
-
-8
-
 4
 
 Le lieu et la date du contrôle de la sûreté du tir doivent être inscrits avant la
 première sortie en chasse avec l'arme de chasse utilisée à cette fin dans le
 carnet de contrôle des animaux tirés. *
+
+922.111
+
+8
+
 5
 
 Sur demande, la sûreté du tir doit être établie en présentant une attestation
@@ -451,10 +423,9 @@ ou de la remporter non chargée la veille ou le lendemain d’un jour de chasse
 en empruntant les chemins ordinaires.
 3
 
-Les armes à feu et les munitions ne peuvent être transportées que
-séparément dans le véhicule, y compris pendant la période de chasse,
-l’exécution de mesures de défense personnelle conformément à l’article 5,
-alinéa 2 LCh ou la chasse sur la base d’une autorisation spéciale.
+Les armes à feu et les munitions ne peuvent être transportées que séparément dans le véhicule, y compris pendant la période de chasse, l’exécution de
+mesures de défense personnelle conformément à l’article 5, alinéa 2 LCh ou la
+chasse sur la base d’une autorisation spéciale.
 Art. 20
 Utilisation de trappes
 1
@@ -467,17 +438,16 @@ chatières à l'intérieur de bâtiments ainsi que sous les avant-toits.
 
 Les chatières doivent être contrôlées au moins deux fois par jour.
 
-9
-
-922.111
-
 3.5 Utilisation de véhicules à moteur
 Art. 21
 Heures de circulation et routes ouvertes aux véhicules
 1
-En cas d'utilisation d'un véhicule à moteur privé pendant les périodes
-suivantes, il n'est plus possible d'exercer la chasse durant ces mêmes
-périodes:
+En cas d'utilisation d'un véhicule à moteur privé pendant les périodes suivantes, il n'est plus possible d'exercer la chasse durant ces mêmes périodes:
+
+9
+
+922.111
+
 Date
 
 matin
@@ -512,8 +482,7 @@ la fin de l'heure d'été *
 18.00 - 21.00 *
 
 Fin de l'heure d'été
-jusqu'au 15
-novembre *
+jusqu'au 15 novembre *
 
 09.00 - 12.30
 
@@ -524,17 +493,13 @@ novembre *
 2
 
 A l'extérieur de la forêt, l'utilisation d'un véhicule à moteur privé en septembre
-pour l'exercice de la chasse avec la patente de base et la patente E n'est
-soumise à aucune restriction quant aux heures de circulation.
+pour l'exercice de la chasse avec la patente de base et la patente E n'est sou mise à aucune restriction quant aux heures de circulation.
 3
 
-Les routes forestières peuvent être empruntées du 1 er septembre au 30
-novembre pour l'exercice de la chasse.
+Les routes forestières peuvent être empruntées du 1 er septembre au 30 novembre pour l'exercice de la chasse.
 4
 
-Les véhicules à moteur utilisés pour la chasse doivent être marqués à un
-endroit bien visible au moyen de la vignette délivrée par l'Inspection de la
-chasse.
+Les véhicules à moteur utilisés pour la chasse doivent être marqués à un endroit bien visible au moyen de la vignette délivrée par l'Inspection de la chasse.
 5
 
 En partant de son domicile permanent, la personne autorisée à chasser peut
@@ -546,26 +511,25 @@ Tir à partir d'un véhicule à moteur
 Il est interdit de tirer depuis l'intérieur d'un véhicule.
 2
 
-Il est permis de tirer à partir d'un bateau à condition que le moteur ait été
-enlevé.
+Il est permis de tirer à partir d'un bateau à condition que le moteur ait été enlevé.
 3
 
 Les pêcheurs et pêcheuses professionnels autorisés à chasser peuvent tirer
 depuis un bateau à moteur pour éviter tout endommagement des engins de
 pêche déployés. *
 
-922.111
-
-10
-
 3.6 Saisie électronique des données *
 Art. 22a *
 1
 Afin de faciliter le contrôle de l'exercice de la chasse par la voie électronique,
-l'Inspection exploite une banque de données indépendante de tout autre
-système, notamment pour la gestion des patentes de chasse et
-l'enregistrement des peines infligées et des mesures ordonnées en vertu de la
-législation sur la chasse.
+l'Inspection exploite une banque de données indépendante de tout autre système, notamment pour la gestion des patentes de chasse et l'enregistrement
+des peines infligées et des mesures ordonnées en vertu de la législation sur la
+chasse.
+
+922.111
+
+10
+
 2
 
 La banque de données décrite à l'alinéa 1 ne doit pas pouvoir être consultée
@@ -605,56 +569,45 @@ Art. 24
 Création et placement du patrimoine
 1
 Le service chargé par l'Office de l'agriculture et de la nature de la gestion de
-la Caisse pour la protection de la faune sauvage fait ouvrir pour les
-transactions financières un compte sous le nom «Caisse pour la protection de
-la faune sauvage du canton de Berne» auprès d'une institution bancaire de son
-choix. *
+la Caisse pour la protection de la faune sauvage fait ouvrir pour les transactions financières un compte sous le nom «Caisse pour la protection de la faune
+sauvage du canton de Berne» auprès d'une institution bancaire de son choix. *
+2
+
+Il place le patrimoine de manière à ce que soient garantis la sécurité, un rendement conforme au marché, une répartition appropriée des risques ainsi que
+des liquidités.
+3
+
+Il concède au canton des possibilités appropriées d'intervention auprès de
+l'institution bancaire afin que les droits du mandant et les devoirs de surveillance puissent être garantis.
 
 11
 
 922.111
 
-2
-
-Il place le patrimoine de manière à ce que soient garantis la sécurité, un
-rendement conforme au marché, une répartition appropriée des risques ainsi
-que des liquidités.
-3
-
-Il concède au canton des possibilités appropriées d'intervention auprès de
-l'institution bancaire afin que les droits du mandant et les devoirs de
-surveillance puissent être garantis.
 Art. 25
 
 Fixation du supplément destiné à la protection et du patrimoine de
 la Caisse
 1
-La Direction de l'économie publique fixe, après consultation du service
-mandaté, le montant du supplément destiné à la protection de la faune
-sauvage de manière à ce que le patrimoine de la Caisse pour la protection de
-la faune sauvage soit, à la fin de l'exercice annuel, d'au moins 100'000 francs
-et au maximum de 500'000 francs.
+La Direction de l'économie publique fixe, après consultation du service mandaté, le montant du supplément destiné à la protection de la faune sauvage de
+manière à ce que le patrimoine de la Caisse pour la protection de la faune sau vage soit, à la fin de l'exercice annuel, d'au moins 100'000 francs et au maximum de 500'000 francs.
 Art. 26
 Mesures donnant droit à des contributions, bénéficiaires
 1
 Peuvent être financés par la Caisse pour la protection de la faune sauvage:
 a
 
-les mesures de conservation ou de restauration des biotopes et de la
-biodiversité,
+les mesures de conservation ou de restauration des biotopes et de la biodiversité,
 b
 les frais découlant de l'aide à la recherche du gibier,
 c
-les mesures ciblées en faveur de la faune sauvage, telles que la
-préparation de places d'affouragement ou de nichoirs appropriés, les
-actions de sauvetage de faons et de prévention des accidents de la
-circulation,
+les mesures ciblées en faveur de la faune sauvage, telles que la préparation de places d'affouragement ou de nichoirs appropriés, les actions de
+sauvetage de faons et de prévention des accidents de la circulation,
 d
 la prise en charge des animaux sauvages orphelins, malades ou blessés
 et les soins qui leur sont dispensés,
 e
-l'information du public sur les prestations de la chasse en faveur de la
-protection de la faune sauvage,
+l'information du public sur les prestations de la chasse en faveur de la protection de la faune sauvage,
 f
 les dépenses pour la protection de la faune sauvage reconnues par le
 service mandaté,
@@ -664,11 +617,6 @@ les frais de gestion de la Caisse pour la protection de la faune sauvage.
 Peuvent être bénéficiaires de contributions tous les organes responsables de
 droit privé ou tous les particuliers qui exécutent des mesures de protection de
 la faune sauvage au sens de l'alinéa 1.
-
-922.111
-
-12
-
 Art. 27
 Conditions et charges
 1
@@ -680,12 +628,16 @@ Décompte final
 1
 Par le décompte final annuel, le ou la bénéficiaire rend compte de l'affectation
 des contributions touchées.
+
+922.111
+
+12
+
 Art. 29
 Garantie de l'objectif des contributions
 1
-Les dispositions de la loi du 16 septembre 1992 sur les subventions
-cantonales (LCSu)1) sont applicables par analogie pour la garantie de l'objectif
-des contributions.
+Les dispositions de la loi du 16 septembre 1992 sur les subventions canto nales (LCSu)1) sont applicables par analogie pour la garantie de l'objectif des
+contributions.
 
 5.2 Diverses prestations financières et remboursement
 Art. 30
@@ -693,8 +645,7 @@ Art. 30
 Montant du supplément pour les dommages causés par la faune
 sauvage
 1
-La Direction de l'économie publique fixe chaque année le montant du
-supplément pour les dommages causés par la faune sauvage.
+La Direction de l'économie publique fixe chaque année le montant du supplément pour les dommages causés par la faune sauvage.
 Art. 31
 Emoluments de tir
 1
@@ -711,14 +662,18 @@ fixée dans le jugement pénal. Lorsque l'animal tué illicitement peut être sa
 produit de sa vente sera déduit de la somme due.
 3
 
-Lorsque la créance en remboursement n'a aucun lien avec un acte
-punissable, elle est fixée lors d'une procédure administrative.
+Lorsque la créance en remboursement n'a aucun lien avec un acte punissable, elle est fixée lors d'une procédure administrative.
 Art. 33
 Remboursement et réduction
 1
-Les émoluments de patente sont remboursés, sous déduction des frais
-administratifs, pour autant que la patente concernée ait été restituée à
-l'Inspection de la chasse avant le début de sa validité.
+Les émoluments de patente sont remboursés, sous déduction des frais administratifs, pour autant que la patente concernée ait été restituée à l'Inspection
+de la chasse avant le début de sa validité.
+2
+
+En cas de ventes insuffisantes de patentes supplémentaires, la Direction de
+l'économie publique peut réduire de 40 francs au maximum la taxe régalienne
+par patente supplémentaire.
+
 1)
 
 RSB 641.1
@@ -726,12 +681,6 @@ RSB 641.1
 13
 
 922.111
-
-2
-
-En cas de ventes insuffisantes de patentes supplémentaires, la Direction de
-l'économie publique peut réduire de 40 francs au maximum la taxe régalienne
-par patente supplémentaire.
 
 6 Commission de la chasse et de la protection de la faune sauvage
 (CCPFS)
@@ -753,13 +702,14 @@ de la protection des animaux (une personne).
 2
 Les membres de la CCPFS sont choisis de manière à ce que les intérêts du
 sport et du tourisme soient aussi représentés.
+2a
+
+La Direction de l’économie publique octroie au Conseil du Jura bernois et au
+Conseil des affaires francophones du district bilingue de Bienne le droit de proposer en priorité un candidat ou une candidate. *
 3
 
-La CCPFS est l'organe d'expertise et de consultation de la Direction de
-l'économie publique dans les domaines de la chasse, de la planification de la
-chasse, du gibier, des dommages causés par la faune sauvage et de la
-protection des animaux. Elle apporte son soutien à l'Office de l'agriculture et de
-la nature et à l'Inspection de la chasse et les conseille. *
+La CCPFS est l'organe d'expertise et de consultation de la Direction de l'économie publique dans les domaines de la chasse, de la planification de la
+chasse, du gibier, des dommages causés par la faune sauvage et de la protection des animaux. Elle apporte son soutien à l'Office de l'agriculture et de la nature et à l'Inspection de la chasse et les conseille. *
 4
 
 Elle se constitue elle-même.
@@ -772,13 +722,11 @@ L'Inspection de la chasse assure le secrétariat de la CCPFS.
 Art. 35
 1
 Pour soutenir les gardes-faune, l'Office de l'agriculture et de la nature nomme
-au besoin des surveillants ou des surveillantes volontaires de la chasse
-qualifiés. *
+au besoin des surveillants ou des surveillantes volontaires de la chasse qualifiés. *
 2
 
-Il édicte un règlement de service sur les droits et les obligations des
-surveillants et des surveillantes volontaires de la chasse et règle leur formation
-et leur perfectionnement.
+Il édicte un règlement de service sur les droits et les obligations des surveillants et des surveillantes volontaires de la chasse et règle leur formation et
+leur perfectionnement.
 
 922.111
 
@@ -787,8 +735,7 @@ et leur perfectionnement.
 8 Prescriptions d'exécution
 Art. 36
 1
-La Direction de l'économie publique édictera dans une ordonnance de
-direction d'autres prescriptions d'exécution, en particulier sur
+La Direction de l'économie publique édictera dans une ordonnance de direction d'autres prescriptions d'exécution, en particulier sur
 a
 b
 c
@@ -827,9 +774,7 @@ Les actes législatifs suivants sont modifiés:
 1.
 2.
 
-Ordonnance du 22 novembre 1995 concernant la prévention et
-l'indemnisation des dommages causés par le gibier (Ordonnance sur les
-dommages causés par le gibier; ODG)1):
+Ordonnance du 22 novembre 1995 concernant la prévention et l'indemnisation des dommages causés par le gibier (Ordonnance sur les dommages causés par le gibier; ODG)1):
 Ordonnance du 10 novembre 1993 sur la protection de la nature (OPN) 2) :
 
 Art. 39
@@ -843,8 +788,7 @@ Les actes législatifs suivants sont abrogés:
 
 ordonnance du 25 mars 1992 sur la chasse et sur la protection du gibier
 et des oiseaux (OCh) (RSB 922.111),
-ordonnance du 4 juin 1975 concernant les examens d'aptitude des
-chasseurs (RSB 922.21),
+ordonnance du 4 juin 1975 concernant les examens d'aptitude des chasseurs (RSB 922.21),
 BSG 922.51
 BSG 426.111
 
@@ -909,8 +853,7 @@ Décision
 29.06.2016
 29.06.2016
 
-Entrée en
-vigueur
+Entrée en vigueur
 01.05.2003
 01.01.2004
 01.01.2004
@@ -1103,8 +1046,7 @@ Décision
 29.06.2016
 29.06.2016
 
-Entrée en
-vigueur
+Entrée en vigueur
 01.05.2017
 01.05.2017
 
@@ -1133,8 +1075,10 @@ vigueur
 01.05.2017
 
 29.06.2016
+23.05.2018
 
 01.05.2017
+01.07.2018
 
 Elément
 
@@ -1143,36 +1087,21 @@ Modification
 Référence ROB
 
 Art. 17a al. 5
-Art. 21 al. 1,
-Tableau, "Août"
-Art. 21 al. 1,
-Tableau,
-"Septembre"
-Art. 21 al. 1,
-Tableau,
-"Septembre" /
+Art. 21 al. 1, Tableau, "Août"
+Art. 21 al. 1, Tableau, "Septembre"
+Art. 21 al. 1, Tableau, "Septembre" / "soir"
+Art. 21 al. 1, Tableau, "Du 1 octobre jusqu'à la fin
+de l'heure d'été"
+Art. 21 al. 1, Tableau, "Du 1 octobre jusqu'à la fin
+de l'heure d'été" /
+"après-midi"
+Art. 21 al. 1, Tableau, "Du 1 octobre jusqu'à la fin
+de l'heure d'été" /
 "soir"
-Art. 21 al. 1,
-Tableau, "Du 1
-octobre jusqu'à la
-fin de l'heure
-d'été"
-Art. 21 al. 1,
-Tableau, "Du 1
-octobre jusqu'à la
-fin de l'heure
-d'été" / "aprèsmidi"
-Art. 21 al. 1,
-Tableau, "Du 1
-octobre jusqu'à la
-fin de l'heure
-d'été" / "soir"
-Art. 21 al. 1,
-Tableau, "Fin de
-l'heure d'été
-jusqu'au 15
-novembre"
+Art. 21 al. 1, Tableau, "Fin de
+l'heure d'été jusqu'au 15 novembre"
 Art. 34 al. 3
+Art. 34 al. 2a
 
 introduit
 renommé
@@ -1205,8 +1134,10 @@ introduit
 16-049
 
 modifié
+introduit
 
 16-049
+18-043
 
 922.111
 
@@ -1240,8 +1171,7 @@ Référence ROB
 29.06.2016
 29.06.2016
 
-Entrée en
-vigueur
+Entrée en vigueur
 01.05.2003
 01.06.2013
 01.05.2017
@@ -1291,15 +1221,9 @@ Art. 17a al. 3
 Art. 17a al. 4
 Art. 17a al. 5
 Art. 19
-Art. 21 al. 1,
-Tableau, "Août"
-Art. 21 al. 1,
-Tableau,
-"Septembre"
-Art. 21 al. 1,
-Tableau,
-"Septembre" /
-"soir"
+Art. 21 al. 1, Tableau, "Août"
+Art. 21 al. 1, Tableau, "Septembre"
+Art. 21 al. 1, Tableau, "Septembre" / "soir"
 
 première version
 modifié
@@ -1421,36 +1345,26 @@ Référence ROB
 
 29.06.2016
 
-Entrée en
-vigueur
+Entrée en vigueur
 01.05.2017
 
-Art. 21 al. 1,
-Tableau, "Du 1
-octobre jusqu'à la
-fin de l'heure
-d'été"
-Art. 21 al. 1,
-Tableau, "Du 1
-octobre jusqu'à la
-fin de l'heure
-d'été" / "aprèsmidi"
-Art. 21 al. 1,
-Tableau, "Du 1
-octobre jusqu'à la
-fin de l'heure
-d'été" / "soir"
-Art. 21 al. 1,
-Tableau, "Fin de
-l'heure d'été
-jusqu'au 15
-novembre"
+Art. 21 al. 1, Tableau, "Du 1 octobre jusqu'à la fin
+de l'heure d'été"
+Art. 21 al. 1, Tableau, "Du 1 octobre jusqu'à la fin
+de l'heure d'été" /
+"après-midi"
+Art. 21 al. 1, Tableau, "Du 1 octobre jusqu'à la fin
+de l'heure d'été" /
+"soir"
+Art. 21 al. 1, Tableau, "Fin de
+l'heure d'été jusqu'au 15 novembre"
 Art. 22 al. 3
 Titre 3.6
 Art. 22a
 Art. 23 al. 4
 Art. 23 al. 4
 Art. 24 al. 1
+Art. 34 al. 2a
 Art. 34 al. 3
 Art. 34 al. 3
 Art. 35 al. 1
@@ -1493,6 +1407,7 @@ introduit
 22.10.2003
 04.12.2013
 22.10.2003
+23.05.2018
 22.10.2003
 29.06.2016
 22.10.2003
@@ -1507,6 +1422,7 @@ introduit
 01.01.2004
 01.01.2016
 01.01.2004
+01.07.2018
 01.01.2004
 01.05.2017
 01.01.2004
@@ -1521,6 +1437,7 @@ introduit
 modifié
 abrogé
 modifié
+introduit
 modifié
 modifié
 modifié
@@ -1535,6 +1452,7 @@ Contenu modifié
 03-97
 14-11
 03-97
+18-043
 03-97
 16-049
 03-97
