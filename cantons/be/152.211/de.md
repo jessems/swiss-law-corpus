@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.211"
 title: "Verordnung über die Organisation und die Aufgaben der Staatskanzlei"
 lang: "de"
-version: "2018-06-01"
-source: "https://www.lexfind.ch/tolv/127770/de"
+version: "2018-07-01"
+source: "https://www.lexfind.ch/tolv/127778/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22778"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Verordnung
 über die Organisation und die Aufgaben der Staatskanzlei
 (Organisationsverordnung STA, OrV STA)
-vom 18.10.1995 (Stand 01.06.2018)
+vom 18.10.1995 (Stand 01.07.2018)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 21, 25, 34 und 50 Buchstabe b des Gesetzes vom 20. Juni
@@ -132,9 +132,7 @@ Fürstbistums Basel tätig.
 
 Die Staatskanzlei vertritt den Kanton gegenüber dieser Stiftung in allen Belangen. Sie sorgt für die rechtzeitige Information des Regierungsrates über we sentliche Fragen und stellt die notwendigen Anträge.
 Art. 5 *
-
-Kommissionen
-1. Allgemeines
+Kommissionen *
 1
 Der Staatskanzlei sind die folgenden ständigen Kommissionen zugeordnet:
 a
@@ -145,36 +143,62 @@ die Redaktionskommission,
 die Fachkommission für Gleichstellungsfragen,
 das Gleichstellungsnetzwerk "Réseau égalité Berne francophone".
 
-Art. 6
-2. Fachkommission für Gleichstellungsfragen
+Art. 5a *
+
+Fachkommission für Gleichstellungsfragen
+1. Zusammensetzung
 1
 Der Regierungsrat ernennt die 15 bis 21 Mitglieder der Fachkommission für
-Gleichstellungsfragen (Fachkommission). Dieser gehören Vertreterinnen und
-Vertreter verschiedener Organisationen und Institutionen sowie Einzelpersonen
-an, die sich mit Gleichstellungsfragen befassen. Dabei soll politisch und sozial
-ein möglichst breites Spektrum gewährleistet sein. Ein Sitz ist der Vertreterin
-oder dem Vertreter des Gleichstellungsnetzwerks "Réseau égalité Berne francophone" vorbehalten. *
+Gleichstellungsfragen (Fachkommission).
 2
 
-Die Fachkommission unterstützt die Fachstelle und berät sie sowie den Regierungsrat. Sie sorgt für ein Informations- und Kontaktnetz zwischen der Fachstelle und den verschiedenen Organisationen und Institutionen sowie den Institutionen, die sich mit Gleichstellungsfragen befassen. *
+Dieser gehören Vertreterinnen und Vertreter verschiedener Organisationen
+und Institutionen sowie Einzelpersonen an, die sich mit Gleichstellungsfragen
+befassen. Dabei soll politisch und sozial ein möglichst breites Spektrum
+gewährleistet sein.
 3
 
-Die Fachstelle nimmt mit beratender Stimme an den Sitzungen der Fachkommission teil und kann Anträge stellen. Sie führt das Sekretariat der Kommission.
+Ein Sitz ist der Vertreterin oder dem Vertreter des Gleichstellungsnetzwerks
+"Réseau égalité Berne francophone" vorbehalten.
 4
 
-Die Fachkommission konstituiert sich selbst.
+Der BJR und der RFB werden vorgängig zu Kandidaturen aus dem Berner
+Jura und aus dem Verwaltungskreis Biel/Bienne konsultiert.
+Art. 5b *
+2. Aufgaben
+1
+Die Fachkommission unterstützt die Fachstelle und berät sie sowie den Regierungsrat.
+2
+
+Sie sorgt für ein Informations- und Kontaktnetz zwischen der Fachstelle und
+den verschiedenen Organisationen und Institutionen, die sich mit Gleichstellungsfragen befassen.
+Art. 6
+3. Konstituierung und Sekretariat *
+1
+Die Fachkommission konstituiert sich selbst. *
+
+152.211
+
+4
+
+2
+
+Die Fachstelle nimmt mit beratender Stimme an den Sitzungen der Fachkommission teil und kann Anträge stellen. Sie führt das Sekretariat der Kommission. *
+3
+
+…*
+
+4
+
+…*
 
 Art. 6a *
-3. Gleichstellungsnetzwerk "Réseau égalité Berne francophone"
+Gleichstellungsnetzwerk "Réseau égalité Berne francophone" *
 1
 Der Regierungsrat ernennt die sieben bis dreizehn Mitglieder des Gleichstellungsnetzwerks "Réseau égalité Berne francophone" (Gleichstellungsnetzwerk)
 auf Antrag der Staatskanzlei. Der Bernjurassische Rat und der Rat für französischsprachige Angelegenheiten des zweisprachigen Amtsbezirks Biel werden
 vorgängig angehört.
-
-152.211
 2
-
-4
 
 Dem Gleichstellungsnetzwerk gehören an:
 
@@ -209,6 +233,11 @@ Staatsschreiberin oder Staatsschreiber
 Die Staatsschreiberin oder der Staatsschreiber führt die Staatskanzlei und
 trifft alle Entscheide im Geschäftsbereich der Staatskanzlei, soweit die Entscheidungsbefugnis nicht durch Gesetzgebung oder Geschäftsordnung einem
 Amt oder einer anderen Organisationseinheit übertragen ist. *
+
+5
+
+152.211
+
 2
 
 Sie oder er erlässt eine Geschäftsordnung und regelt die Organisation der
@@ -223,15 +252,6 @@ g* …
 3
 Sie oder er führt die ihr oder ihm direkt unterstellten Organisationseinheiten
 grundsätzlich mit Leistungsvereinbarungen gemäss Artikel 22 OrG 1). *
-
-1)
-
-BSG 152.01
-
-5
-
-152.211
-
 4
 
 Sie oder er erlässt die Stellenbeschreibungen aller ihr oder ihm direkt unterstellten Mitarbeiterinnen und Mitarbeiter und genehmigt die Reglemente der ihr
@@ -254,6 +274,8 @@ l*
 m
 n*
 
+1)
+
 ist die Stabschefin oder der Stabschef des Regierungsrates;
 unterstützt die Regierungspräsidentin oder den Regierungspräsidenten
 sowie den Regierungsrat bei der Wahrnehmung ihrer Aufgaben;
@@ -271,6 +293,12 @@ leitet die Konferenz der Generalsekretärinnen und Generalsekretäre;
 leitet die Redaktionskommission;
 vertritt ohne anderslautenden Beschluss des Regierungsrates die Geschäfte der Staatskanzlei im Grossen Rat.
 
+BSG 152.01
+
+152.211
+
+6
+
 Art. 9
 Vizestaatsschreiberin und Vizestaatsschreiber
 1
@@ -282,15 +310,7 @@ Sie beraten und unterstützen die Staatsschreiberin oder den Staatsschreiber
 bei der Erfüllung ihrer bzw. seiner Aufgaben. *
 3
 
-Sie stehen je einem Amt vor.2)
-
-2)
-
-Entspricht dem bisherigen Absatz 2
-
-152.211
-
-6
+Sie stehen je einem Amt vor.1)
 
 Art. 10
 Amtsvorsteherinnen und Amtsvorsteher *
@@ -322,10 +342,7 @@ b
 c
 d
 e
-f
-g
-h
-i
+1)
 
 unterstützt die Staatsschreiberin oder den Staatsschreiber bei der rechtlichen Beurteilung der Regierungsgeschäfte;
 unterstützt die Staatsschreiberin oder den Staatsschreiber im Bereich der
@@ -333,19 +350,21 @@ politischen Gesamtplanung;
 koordiniert den Geschäftsverkehr zwischen Kantonsverwaltung, Regierungsrat, Grossem Rat sowie den Ratsorganen;
 wirkt bei der Planung und Dokumentation der Sessionen des Grossen Rates mit und unterstützt den Grossen Rat, seine Organe und die Parlamentsdienste in weiteren wichtigen Belangen;
 betreut die Vor- und Nachbereitung der Sitzungen des Regierungsrates;
+Entspricht dem bisherigen Absatz 2
+
+7
+
+152.211
+
+f
+g
+
 besorgt die Durchführung von Wahlen und Abstimmungen;
 bearbeitet Rechtsfragen und erteilt Rechtsauskünfte in den Aufgabenbereichen der Staatskanzlei;
 bereitet die Gesetzgebung der Staatskanzlei vor, soweit sie nicht in den
 Aufgabenbereich eines anderen Amts fällt;
 instruiert Beschwerdeverfahren zuhanden des Regierungsrates und der
 Staatsschreiberin oder des Staatsschreibers;
-
-7
-
-152.211
-
-k
-
 sorgt unter Beizug der anderen Ämter dafür, dass die Antworten auf parlamentarische Vorstösse fristgerecht vorbereitet werden, und überwacht
 den Vollzug überwiesener Motionen und Postulate;
 betreut unter Beizug der anderen Ämter das Mitberichts- und Vernehmlassungsverfahren;
@@ -355,6 +374,9 @@ besorgt den Verkauf von ausgewählten kantonalen Drucksachen;
 koordiniert im Auftrag der Staatsschreiberin oder des Staatsschreibers
 ämterübergreifende Geschäfte und Gremien.
 
+h
+i
+k
 l
 m
 n
@@ -375,11 +397,6 @@ c
 d
 e
 f
-g
-
-h
-i
-k
 
 1)
 
@@ -394,22 +411,27 @@ betreut den Dienst der Juradelegation des Regierungsrates;
 führt das französischsprachige Sekretariat der Staatskanzlei;
 koordiniert die Simultandolmetschung für die Sitzungen des Grossen Rates;
 unterstützt das Sekretariat der Deputation;
-überprüft Texte, die vom Grossen Rat und vom Regierungsrat erlassen
-werden sowie stichprobenweise oder auf Wunsch alle anderen Texte, die
-innerhalb der Direktionen übersetzt werden, auf die Übereinstimmung der
-Fassungen in den beiden Amtssprachen und auf ihre sprachliche Richtigkeit;
-übersetzt für die Bedürfnisse der Staatskanzlei;
-unterstützt und berät die Übersetzungsdienste der Direktionen;
-leitet die Terminologiearbeiten und verwaltet die Terminologiedatenbank
-und die Terminologiebibliothek der Kantonsverwaltung;
+
 BSG 102.1
 
 152.211
 
 8
 
-l
+g
 
+überprüft Texte, die vom Grossen Rat und vom Regierungsrat erlassen
+werden sowie stichprobenweise oder auf Wunsch alle anderen Texte, die
+innerhalb der Direktionen übersetzt werden, auf die Übereinstimmung der
+Fassungen in den beiden Amtssprachen und auf ihre sprachliche Richtigkeit;
+h
+übersetzt für die Bedürfnisse der Staatskanzlei;
+i
+unterstützt und berät die Übersetzungsdienste der Direktionen;
+k
+leitet die Terminologiearbeiten und verwaltet die Terminologiedatenbank
+und die Terminologiebibliothek der Kantonsverwaltung;
+l
 betreut den Dienst für begleitende Rechtsetzung, jurassische Angelegenheiten und Zweisprachigkeit, einschliesslich Gesetzespublikationen;
 m führt das Sekretariat der Redaktionskommission;
 n
@@ -444,9 +466,6 @@ b
 c
 d
 e
-f
-g*
-h
 
 gewährleistet die Information der Öffentlichkeit über Beschlüsse und Absichten des Regierungsrates und über die Tätigkeit der Kantonsverwaltung;
 koordiniert die Informationstätigkeit der Kantonsverwaltung;
@@ -454,18 +473,19 @@ koordiniert die Information bei ausserordentlichen Ereignissen;
 ist Kontaktstelle für die Beziehung zwischen der Kantonsverwaltung und
 den Medien;
 bearbeitet medienpolitische Geschäfte des Regierungsrates;
-berät den Regierungsrat und die Kantonsverwaltung in Fragen der Öffentlichkeitsarbeit;
-steht dem Grossen Rat, dem Regierungsrat und der Kantonsverwaltung
-für die Schulung im Kommunikationsbereich zur Verfügung;
-berät die Organe des Grossen Rates in Fragen der Information der Öffentlichkeit und der Öffentlichkeitsarbeit und kann für die Verbreitung der Informationen beansprucht werden;
 
 9
 
 152.211
 
-i*
+f
 
-gewährleistet in Zusammenarbeit mit den betroffenen Verwaltungsstellen
+berät den Regierungsrat und die Kantonsverwaltung in Fragen der Öffentlichkeitsarbeit;
+g * steht dem Grossen Rat, dem Regierungsrat und der Kantonsverwaltung
+für die Schulung im Kommunikationsbereich zur Verfügung;
+h
+berät die Organe des Grossen Rates in Fragen der Information der Öffentlichkeit und der Öffentlichkeitsarbeit und kann für die Verbreitung der Informationen beansprucht werden;
+i * gewährleistet in Zusammenarbeit mit den betroffenen Verwaltungsstellen
 die verwaltungsübergreifende Information des Personals der Kantonsverwaltung über Beschlüsse des Regierungsrates und über die Tätigkeit der
 Kantonsverwaltung;
 k * betreut den Internetauftritt des Grossen Rates;
@@ -492,25 +512,21 @@ Fachstelle für die Gleichstellung von Frauen und Männern (FGS)
 1
 Die Fachstelle setzt sich ein für die Chancengleichheit zwischen Frauen und
 Männern, für ihre Gleichstellung in allen Lebensbereichen und für die Beseitigung direkter und indirekter Diskriminierung.
+
+152.211
 2
+
+10
 
 Die Fachstelle hat namentlich folgende Aufgaben:
 
 a*
-b*
 
 sie entwickelt Massnahmen und Projekte zur Förderung der tatsächlichen
 Gleichstellung von Frauen und Männern im Kanton Bern;
-sie fördert den Miteinbezug der Gleichstellungsperspektive in alle Politikbereiche der Verwaltung und unterstützt die zuständigen Stellen bei der
+b * sie fördert den Miteinbezug der Gleichstellungsperspektive in alle Politikbereiche der Verwaltung und unterstützt die zuständigen Stellen bei der
 Vorbereitung und Umsetzung von gleichstellungsrelevanten Massnahmen, Projekten und Erlassen;;
-
-152.211
-
-10
-
-c*
-
-sie kann kantonale Erlasse und Massnahmen auf ihre Vereinbarkeit mit
+c * sie kann kantonale Erlasse und Massnahmen auf ihre Vereinbarkeit mit
 Artikel 8 Absätze 2 und 3 der Bundesverfassung 1) und Artikel 10 Absätze 2
 und 3 der Kantonsverfassung2) überprüfen;
 d
@@ -541,8 +557,6 @@ Art. 16
 Die Fachstelle
 a
 b*
-c
-d
 
 1)
 2)
@@ -550,10 +564,6 @@ d
 kann im Rahmen ihres Auftrages die Mithilfe sämtlicher Dienststellen der
 Kantonsverwaltung beanspruchen;
 wird von den Direktionen von Anfang an über geplante Regierungsratsgeschäfte orientiert, die Gleichstellungsfragen betreffen, und kann ihre weitere Mitwirkung bei der Vorbereitung beantragen;
-nimmt selbständig am verwaltungsinternen Mitberichtsverfahren zu Geschäften teil, welche die Gleichstellung von Frauen und Männern betreffen;
-kann im Auftrag des Regierungsrates bei grundsätzlichen Fragen, die die
-Stellung von Frauen und Männern innerhalb der Kantonsverwaltung
-betreffen, Einsicht in die entsprechenden verwaltungsinternen Akten nehmen;
 
 SR 101
 BSG 101.1
@@ -562,8 +572,14 @@ BSG 101.1
 
 152.211
 
-e
+c
 
+nimmt selbständig am verwaltungsinternen Mitberichtsverfahren zu Geschäften teil, welche die Gleichstellung von Frauen und Männern betreffen;
+d
+kann im Auftrag des Regierungsrates bei grundsätzlichen Fragen, die die
+Stellung von Frauen und Männern innerhalb der Kantonsverwaltung
+betreffen, Einsicht in die entsprechenden verwaltungsinternen Akten nehmen;
+e
 kann beantragen, dass sie Einsitz in verwaltungsinterne, ausserparlamentarische und universitäre Kommissionen bzw. Arbeitsgruppen erhält, die
 sich mit Fragen aus ihrem Aufgabenbereich befassen.
 2
@@ -611,28 +627,24 @@ eine der genannten Personen muss französischer Muttersprache sein.
 3
 Die Geschäftsordnung bezeichnet die übrigen Kaderstellen.
 
+152.211
+
+12
+
 6 Schlussbestimmungen
 Art. 19
 Änderung von Erlassen
 1
 Folgende Erlasse werden geändert:
 1.
-
-1)
-
-Gesetz vom 2. November 1993 über die Information der Bevölkerung (Informationsgesetz; IG) 1)
-BSG 107.1
-
-152.211
 2.
 3.
 
-12
-
+Gesetz vom 2. November 1993 über die Information der Bevölkerung (Informationsgesetz; IG) 1)
 Verordnung vom 26. Oktober 1994 über die Information der Bevölkerung
-(Informationsverordnung; IV) 1)
+(Informationsverordnung; IV) 2)
 Die Verordnung vom 24. Juni 1992 über das Staatsarchiv des Kantons
-Bern 2)
+Bern 3)
 
 Art. 20
 Aufhebung eines Erlasses
@@ -662,11 +674,13 @@ Bern, 18. Oktober 1995
 
 1)
 2)
+3)
 
 Im Namen des Regierungsrates
 Die Regierungspräsidentin: Schaer
 Der Staatsschreiber: Nuspliger
 
+BSG 107.1
 BSG 107.111
 Aufgehoben durch V vom 4. 11. 2009 über die Archivierung, BSG 108.111
 
@@ -1387,6 +1401,15 @@ Beschluss
 29.11.2017
 29.11.2017
 29.11.2017
+23.05.2018
+23.05.2018
+23.05.2018
+23.05.2018
+23.05.2018
+23.05.2018
+23.05.2018
+23.05.2018
+23.05.2018
 
 16
 Inkrafttreten
@@ -1406,6 +1429,15 @@ Inkrafttreten
 01.06.2018
 01.06.2018
 01.06.2018
+01.07.2018
+01.07.2018
+01.07.2018
+01.07.2018
+01.07.2018
+01.07.2018
+01.07.2018
+01.07.2018
+01.07.2018
 
 Element
 Art. 7 Abs. 1
@@ -1424,6 +1456,15 @@ Art. 12a
 Art. 13
 Art. 18 Abs. 1, b
 Anhang 1
+Art. 5
+Art. 5a
+Art. 5b
+Art. 6
+Art. 6 Abs. 1
+Art. 6 Abs. 2
+Art. 6 Abs. 3
+Art. 6 Abs. 4
+Art. 6a
 
 Änderung
 geändert
@@ -1442,6 +1483,15 @@ eingefügt
 Titel geändert
 aufgehoben
 Inhalt geändert
+Titel geändert
+eingefügt
+eingefügt
+Titel geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+Titel geändert
 
 BAG-Fundstelle
 17-064
@@ -1460,6 +1510,15 @@ BAG-Fundstelle
 17-064
 17-064
 17-064
+18-043
+18-043
+18-043
+18-043
+18-043
+18-043
+18-043
+18-043
+18-043
 
 17
 
@@ -1498,17 +1557,17 @@ Art. 2 Abs. 3
 Art. 2 Abs. 3
 Art. 3
 Art. 5
+Art. 5
 Art. 5 Abs. 1, b
 Art. 5 Abs. 1, c
+Art. 5a
+Art. 5b
+Art. 6
+Art. 6 Abs. 1
 Art. 6 Abs. 1
 Art. 6 Abs. 1
 Art. 6 Abs. 2
-Art. 6a
-Art. 7 Abs. 1
-Art. 7 Abs. 1
-Art. 7 Abs. 1
-Art. 7 Abs. 2, a
-Art. 7 Abs. 2, a
+Art. 6 Abs. 2
 
 Beschluss
 18.10.1995
@@ -1542,17 +1601,17 @@ Beschluss
 29.11.2017
 19.02.2014
 19.02.2014
+23.05.2018
 08.06.2016
 08.06.2016
+23.05.2018
+23.05.2018
+23.05.2018
 19.02.2014
 08.06.2016
+23.05.2018
 19.02.2014
-08.06.2016
-19.02.2014
-20.01.2016
-29.11.2017
-12.05.2010
-20.01.2016
+23.05.2018
 
 Inkrafttreten
 01.01.1996
@@ -1586,17 +1645,17 @@ Inkrafttreten
 01.06.2018
 01.06.2014
 01.06.2014
+01.07.2018
 01.08.2016
 01.08.2016
+01.07.2018
+01.07.2018
+01.07.2018
 01.06.2014
 01.08.2016
+01.07.2018
 01.06.2014
-01.08.2016
-01.03.2014
-01.03.2016
-01.06.2018
-01.08.2010
-01.03.2016
+01.07.2018
 
 Änderung
 Erstfassung
@@ -1630,12 +1689,12 @@ geändert
 geändert
 aufgehoben
 geändert
+Titel geändert
 geändert
 eingefügt
-geändert
-geändert
-geändert
 eingefügt
+eingefügt
+Titel geändert
 geändert
 geändert
 geändert
@@ -1674,20 +1733,29 @@ BAG-Fundstelle
 17-064
 14-28
 14-28
+18-043
 16-041
 16-041
+18-043
+18-043
+18-043
 14-28
 16-041
+18-043
 14-28
-16-041
-14-28
-16-007
-17-064
-10-41
-16-007
+18-043
 
 152.211
 Element
+Art. 6 Abs. 3
+Art. 6 Abs. 4
+Art. 6a
+Art. 6a
+Art. 7 Abs. 1
+Art. 7 Abs. 1
+Art. 7 Abs. 1
+Art. 7 Abs. 2, a
+Art. 7 Abs. 2, a
 Art. 7 Abs. 2, a
 Art. 7 Abs. 2, b
 Art. 7 Abs. 2, c
@@ -1724,18 +1792,18 @@ Art. 10a
 Art. 10a
 Art. 10a
 Art. 10a Abs. 1
-Art. 10a Abs. 1
-Art. 10a Abs. 1, a
-Art. 10a Abs. 1, d
-Art. 10a Abs. 1, e
-Art. 10a Abs. 1, f
-Art. 10a Abs. 1, g
-Art. 10a Abs. 1, h
-Art. 10a Abs. 1, l
-Art. 11
 
 18
 Beschluss
+23.05.2018
+23.05.2018
+08.06.2016
+23.05.2018
+19.02.2014
+20.01.2016
+29.11.2017
+12.05.2010
+20.01.2016
 29.11.2017
 19.02.2014
 19.02.2014
@@ -1772,17 +1840,17 @@ Beschluss
 08.06.2016
 29.11.2017
 12.05.2010
-20.01.2016
-20.01.2016
-19.02.2014
-19.02.2014
-20.01.2016
-20.01.2016
-20.01.2016
-20.01.2016
-15.11.2006
 
 Inkrafttreten
+01.07.2018
+01.07.2018
+01.08.2016
+01.07.2018
+01.03.2014
+01.03.2016
+01.06.2018
+01.08.2010
+01.03.2016
 01.06.2018
 01.03.2014
 01.03.2014
@@ -1819,17 +1887,17 @@ Inkrafttreten
 01.08.2016
 01.06.2018
 01.08.2010
-01.03.2016
-01.03.2016
-01.03.2014
-01.03.2014
-01.03.2016
-01.03.2016
-01.03.2016
-01.03.2016
-01.01.2007
 
 Änderung
+aufgehoben
+aufgehoben
+eingefügt
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -1865,18 +1933,18 @@ Titel geändert
 Titel geändert
 Titel geändert
 aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-geändert
-geändert
-geändert
 geändert
 
 BAG-Fundstelle
+18-043
+18-043
+16-041
+18-043
+14-28
+16-007
+17-064
+10-41
+16-007
 17-064
 14-28
 14-28
@@ -1913,18 +1981,18 @@ BAG-Fundstelle
 16-041
 17-064
 10-41
-16-007
-16-007
-14-28
-14-28
-16-007
-16-007
-16-007
-16-007
-07-10
 
 19
 Element
+Art. 10a Abs. 1
+Art. 10a Abs. 1, a
+Art. 10a Abs. 1, d
+Art. 10a Abs. 1, e
+Art. 10a Abs. 1, f
+Art. 10a Abs. 1, g
+Art. 10a Abs. 1, h
+Art. 10a Abs. 1, l
+Art. 11
 Art. 11
 Art. 11
 Art. 11 Abs. 1
@@ -1961,18 +2029,18 @@ Art. 13 Abs. 1, m
 Art. 13 Abs. 1, n
 Art. 13 Abs. 1, o
 Art. 13 Abs. 1, p
-Art. 13 Abs. 1, q
-Art. 14
-Art. 15 Abs. 2, a
-Art. 15 Abs. 2, b
-Art. 15 Abs. 2, c
-Art. 15 Abs. 2, e
-Art. 15 Abs. 2, i
-Art. 15 Abs. 2, k
-Art. 15 Abs. 4
 
 152.211
 Beschluss
+20.01.2016
+20.01.2016
+19.02.2014
+19.02.2014
+20.01.2016
+20.01.2016
+20.01.2016
+20.01.2016
+15.11.2006
 19.02.2014
 29.11.2017
 19.02.2014
@@ -2009,17 +2077,17 @@ Beschluss
 12.05.2010
 19.02.2014
 19.02.2014
-19.02.2014
-04.11.2009
-03.11.2004
-03.11.2004
-03.11.2004
-03.11.2004
-03.11.2004
-19.02.2014
-23.03.2011
 
 Inkrafttreten
+01.03.2016
+01.03.2016
+01.03.2014
+01.03.2014
+01.03.2016
+01.03.2016
+01.03.2016
+01.03.2016
+01.01.2007
 01.03.2014
 01.06.2018
 01.03.2014
@@ -2056,17 +2124,17 @@ Inkrafttreten
 01.08.2010
 01.03.2014
 01.03.2014
-01.03.2014
-01.01.2010
-01.01.2005
-01.01.2005
-01.01.2005
-01.01.2005
-01.01.2005
-01.06.2014
-01.06.2011
 
 Änderung
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
 Titel geändert
 aufgehoben
 geändert
@@ -2103,17 +2171,17 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
-eingefügt
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-aufgehoben
-geändert
-geändert
 
 BAG-Fundstelle
+16-007
+16-007
+14-28
+14-28
+16-007
+16-007
+16-007
+16-007
+07-10
 14-28
 17-064
 14-28
@@ -2150,18 +2218,18 @@ BAG-Fundstelle
 10-41
 14-28
 14-28
-14-28
-09-137
-04-96
-04-96
-04-96
-04-96
-04-96
-14-28
-11-33
 
 152.211
 Element
+Art. 13 Abs. 1, q
+Art. 14
+Art. 15 Abs. 2, a
+Art. 15 Abs. 2, b
+Art. 15 Abs. 2, c
+Art. 15 Abs. 2, e
+Art. 15 Abs. 2, i
+Art. 15 Abs. 2, k
+Art. 15 Abs. 4
 Art. 15 Abs. 4
 Art. 16 Abs. 1, b
 Art. 17
@@ -2181,6 +2249,15 @@ Anhang 1
 
 20
 Beschluss
+19.02.2014
+04.11.2009
+03.11.2004
+03.11.2004
+03.11.2004
+03.11.2004
+03.11.2004
+19.02.2014
+23.03.2011
 08.06.2016
 19.02.2014
 19.02.2014
@@ -2199,6 +2276,15 @@ Beschluss
 29.11.2017
 
 Inkrafttreten
+01.03.2014
+01.01.2010
+01.01.2005
+01.01.2005
+01.01.2005
+01.01.2005
+01.01.2005
+01.06.2014
+01.06.2011
 01.08.2016
 01.06.2014
 01.06.2014
@@ -2217,6 +2303,15 @@ Inkrafttreten
 01.06.2018
 
 Änderung
+eingefügt
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+geändert
+geändert
 geändert
 geändert
 aufgehoben
@@ -2235,6 +2330,15 @@ Inhalt geändert
 Inhalt geändert
 
 BAG-Fundstelle
+14-28
+09-137
+04-96
+04-96
+04-96
+04-96
+04-96
+14-28
+11-33
 16-041
 14-28
 14-28
