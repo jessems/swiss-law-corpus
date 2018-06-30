@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "781.220"
 title: "Verordnung über die Verschärfung von Emissionsbegrenzungen für stationäre Anlagen"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/781.220/versions/4337/show_as_json"
+version: "2018-07-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/781.220/versions/4456/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3770"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über die Verschärfung von Emissionsbegrenzungen für stationäre An
 
 (Massnahmenverordnung)
 
-Vom 14. August 1990 (Stand 1. Januar 2013)
+Vom 14. August 1990 (Stand 1. Juli 2018)
 
 Der Regierungsrat des Kantons Basel-Stadt,
 
@@ -123,12 +123,19 @@ beschliesst:
 
 <sup>1</sup> Diese Bestimmungen gelten für alle stationären Otto- und Dieselmotoren, unabhängig vom Treibstoffverbrauch.
 
-<sup>2</sup> Notstromgruppen müssen mit einem Betriebsstundenzähler ausgerüstet werden. Die verschärften Emissionsbegrenzungen gelten nicht für Notstromgruppen, die während höchstens 30 Stunden im Jahr betrieben werden.
+<sup>2</sup> Notstromgruppen müssen mit einem Betriebsstundenzähler ausgerüstet werden. \*
 
-<sup>3</sup> Die Emissionen von Stickoxiden, angegeben als Stickstoffdioxid, dürfen folgende Werte nicht überschreiten:
+<sup>2<sup>bis</sup></sup> Neue Notstromgruppen ab einer Motorleistung von 19 kW müssen mit einem den geltenden Anforderungen der Filterliste des Bundesamtes für Umwelt entsprechenden Partikelfiltersystem ausgerüstet sein. \*
+
+<sup>3</sup> Die Emissionen von Stickoxiden, angegeben als Stickstoffdioxid, dürfen bei Anlagen, welche mehr als 30 Stunden im Jahr betrieben werden, folgende Werte nicht überschreiten: \*
 
 - a) bei Verwendung von Gasbrennstoffen
 - b) bei Verwendung von Dieselöl
+
+<sup>3<sup>bis</sup></sup> Für Notstromgruppen, die während höchstens 30 Stunden im Jahr betrieben werden, gelten folgende Grenzwerte: \*
+
+- a) Kohlenmonoxid
+- b) Stickoxide
 
 <sup>4</sup> Diese Grenzwerte beziehen sich auf einen Sauerstoffgehalt im Abgas von 5%.
 
@@ -151,7 +158,7 @@ beschliesst:
 
 ###### § 11a \* Baustellen
 
-<sup>1</sup> Dieselbetriebene Maschinen und Geräte mit einer Leistung des Verbrennungsmotors von mehr als 55 kW für den Einsatz auf Baustellen dürfen nur verwendet werden, wenn diese mit einem den geltenden Anforderungen der Filterliste des Bundesamtes für Umwelt entsprechenden Partikelfiltersystem ausgerüstet sind.
+<sup>1</sup> … \*
 
 ###### § 11b \* Dieselbetriebene Maschinen und Geräte auf baustellen- ähnlichen Anlagen
 
@@ -192,7 +199,7 @@ beschliesst:
 <sup>2</sup> Die Emissionen von Stickoxiden, angegeben als Stickstoffdioxid, dürfen folgende Grenzwerte nicht überschreiten:
 
 - a) für Anlagen mit einer Feuerungswärmeleistung von 350 kW bis 1 MW: 200 mg/m³
-- b) für Anlagen mit einer Feuerungswärmeleistung über 1 MW: 150 mg/m³. Die Bezugswerte des Sauerstoffgehaltes im Abgas richten sich nach der Luftreinhalte-Verordnung.
+- b) \* für Anlagen mit einer Feuerungswärmeleistung über 1 MW in der Regel: 150 mg/m³. Die Bezugswerte des Sauerstoffgehaltes im Abgas richten sich nach der Luftreinhalte-Verordnung.
 
 # E. Schlussbestimmungen
 
@@ -233,6 +240,12 @@ KB 22.08.1990
 | 18.12.2012 | 01.01.2013 | § 7c | eingefügt | - |
 | 18.12.2012 | 01.01.2013 | § 11a | eingefügt | - |
 | 18.12.2012 | 01.01.2013 | § 11b | eingefügt | - |
+| 19.06.2018 | 01.07.2018 | § 10 Abs. 2 | geändert | KB 26.06.2018 |
+| 19.06.2018 | 01.07.2018 | § 10 Abs. 2<sup>bis</sup> | eingefügt | KB 26.06.2018 |
+| 19.06.2018 | 01.07.2018 | § 10 Abs. 3 | geändert | KB 26.06.2018 |
+| 19.06.2018 | 01.07.2018 | § 10 Abs. 3<sup>bis</sup> | eingefügt | KB 26.06.2018 |
+| 19.06.2018 | 01.07.2018 | § 11a Abs. 1 | aufgehoben | KB 26.06.2018 |
+| 19.06.2018 | 01.07.2018 | § 14 Abs. 2, lit. b) | geändert | KB 26.06.2018 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -252,7 +265,12 @@ KB 22.08.1990
 | § 7c | 18.12.2012 | 01.01.2013 | eingefügt | - |
 | § 8 | 24.11.1992 | 01.04.1993 | totalrevidiert | - |
 | § 9 | 24.11.1992 | 01.04.1993 | totalrevidiert | - |
+| § 10 Abs. 2 | 19.06.2018 | 01.07.2018 | geändert | KB 26.06.2018 |
+| § 10 Abs. 2<sup>bis</sup> | 19.06.2018 | 01.07.2018 | eingefügt | KB 26.06.2018 |
+| § 10 Abs. 3 | 19.06.2018 | 01.07.2018 | geändert | KB 26.06.2018 |
+| § 10 Abs. 3<sup>bis</sup> | 19.06.2018 | 01.07.2018 | eingefügt | KB 26.06.2018 |
 | § 11a | 18.12.2012 | 01.01.2013 | eingefügt | - |
+| § 11a Abs. 1 | 19.06.2018 | 01.07.2018 | aufgehoben | KB 26.06.2018 |
 | § 11b | 18.12.2012 | 01.01.2013 | eingefügt | - |
 | § 12 Abs. 2 | 24.11.1992 | 01.04.1993 | geändert | - |
 | § 12 Abs. 3 | 24.11.1992 | 01.04.1993 | geändert | - |
@@ -260,6 +278,7 @@ KB 22.08.1990
 | § 12 Abs. 5 | 24.11.1992 | 01.04.1993 | aufgehoben | - |
 | § 12 Abs. 6 | 24.11.1992 | 01.04.1993 | aufgehoben | - |
 | § 14 | 14.01.1997 | 01.01.1997 | totalrevidiert | - |
+| § 14 Abs. 2, lit. b) | 19.06.2018 | 01.07.2018 | geändert | KB 26.06.2018 |
 | § 15 Abs. 1 | 03.06.2008 | 01.06.2008 | geändert | - |
 
 [^1]: SR 814.318.142.1.
