@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "510.110"
 title: "Verordnung betreffend die Kantonspolizei des Kantons Basel-Stadt"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/510.110/versions/4224/show_as_json"
+version: "2018-07-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/510.110/versions/4441/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32082"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung betreffend die Kantonspolizei des Kantons Basel-Stadt[^1]
 
 (Polizeiverordnung, PolV)
 
-Vom 3. Juni 1997 (Stand 1. Januar 2018)
+Vom 3. Juni 1997 (Stand 1. Juli 2018)
 
 Der Regierungsrat des Kantons Basel-Stadt,
 
@@ -216,16 +216,17 @@ unterschieden werden kann.
 - 7. \*
   -  Polizeieinsätze für sicherheits-, verkehrs- und kriminalpolizeiliche Massnahmen und Einsätze, welche über die Sicherstellung des polizeilichen Grundauftrags hinausgehen: Nach effektivem Aufwand
   -  Ausserordentliche Polizeieinsätze an Veranstaltungen sind grundsätzlich kostenpflichtig:
-  -  Messeveranstaltungen der MCH Messe Schweiz (Basel) AG sowie der MCH Group AG erhalten eine Kostenreduktion von maximal 50%. Der Umfang der Kostenreduktion wird vom Regierungsrat festgelegt.
-  -  Für Sportveranstaltungen, Konzertanlässe, Veranstaltungen mit vorwiegend öffentlichem Interesse oder Veranstaltungen mit ideellem, volkstümlichem oder kulturellem Interesse kann bei der Allmendverwaltung ein Gesuch auf partiellen oder vollständigen Kostenerlass gestellt werden.
-  -  Finden die Anlässe nach lit. bb) auf privatem Grund statt, so muss das Gesuch um Kostenerlass an den Regierungsrat gestellt werden.
+  -  Messeveranstaltungen der MCH Messe Schweiz (Basel) AG sowie der MCH Group AG erhalten bei der Verrechnung der Einsätze von Kantonspolizei, Feuerwehr und Sanität eine Kostenreduktion von 50%.
+  -  Bei Sport- und Konzertveranstaltungen verzichten die Kantonspolizei, die Feuerwehr und die Sanität insgesamt auf die Verrechnung einer Basisdienstleistung im Gegenwert von 250 Einsatzstunden. Die darüber hinausgehenden Einsatzkosten werden zu 50% verrechnet.
+  -  Für Veranstaltungen im öffentlichen Raum mit ideellem, volkstümlichem oder kulturellem Interesse kann bei der Allmendverwaltung ein Gesuch auf partiellen oder vollständigen Kostenerlass gestellt werden.
+  -  Der Regierungsrat kann bei der Festsetzung der Kosten für die allgemeinen staatlichen Dienstleistungen ausnahmsweise von den Ansätzen gemäss Abs. 1 Ziff. 7 lit. a und b hiervor abweichen und über Gesuche um Ermässigung oder Erlass entscheiden. Dieser Entscheid steht der Departementsvorsteherin oder dem Departementsvorsteher zu, sofern nur geringe Kosten anfallen.
 - 8. \*
   -  Zustellung von Betreibungsurkunden (gem. Art. 64 Abs. 2 SchKG): CHF 40;
   -  polizeiliche Vorführungen von Schuldnerinnen und Schuldnern im Pfändungs- und Konkursverfahren (gemäss Art. 91 Abs. 2 und 229 Abs. 1 SchKG): CHF 75 pro Vorführung.
 
 <sup>2</sup> Für verkehrspolizeiliche Leistungen gelten die in der Strassenverkehrsordnung aufgeführten Gebühren.
 
-<sup>3</sup> Der Regierungsrat kann bei der Festsetzung der Kosten für die allgemeinen staatlichen Dienstleistungen ausnahmsweise von den Ansätzen gemäss Abs. 1 Ziff. 7 lit. a und b hiervor abweichen und über Gesuche um Ermässigung oder Erlass entscheiden. Dieser Entscheid steht der Departementsvorsteherin oder dem Departementsvorsteher zu, sofern ausserhalb des Justiz- und Sicherheitsdepartements keine oder nur geringe Kosten anfallen. \*
+<sup>3</sup> … \*
 
 # V. Schlussbestimmungen
 
@@ -265,9 +266,13 @@ KB 11.06.1997
 | 17.05.2011 | 22.05.2011 | § 18 Abs. 1, lit. 5. | geändert | - |
 | 17.05.2011 | 22.05.2011 | § 18 Abs. 1, lit. 6. | geändert | - |
 | 17.05.2011 | 22.05.2011 | § 18 Abs. 1, lit. 7. | geändert | - |
-| 17.05.2011 | 22.05.2011 | § 18 Abs. 3 | geändert | - |
 | 28.06.2016 | 01.07.2016 | § 1a | eingefügt | KB 02.07.2016 |
 | 22.08.2017 | 01.01.2018 | § 7 Abs. 1 | geändert | KB 26.08.2017 |
+| 29.08.2017 | 01.07.2018 | § 18 Abs. 1, lit. 7., ba) | geändert | KB 02.09.2017 |
+| 29.08.2017 | 01.07.2018 | § 18 Abs. 1, lit. 7., bb) | geändert | KB 02.09.2017 |
+| 29.08.2017 | 01.07.2018 | § 18 Abs. 1, lit. 7., bc) | geändert | KB 02.09.2017 |
+| 29.08.2017 | 01.07.2018 | § 18 Abs. 1, lit. 7., c) | eingefügt | KB 02.09.2017 |
+| 29.08.2017 | 01.07.2018 | § 18 Abs. 3 | aufgehoben | KB 02.09.2017 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -291,8 +296,12 @@ KB 11.06.1997
 | § 18 Abs. 1, lit. 5. | 17.05.2011 | 22.05.2011 | geändert | - |
 | § 18 Abs. 1, lit. 6. | 17.05.2011 | 22.05.2011 | geändert | - |
 | § 18 Abs. 1, lit. 7. | 17.05.2011 | 22.05.2011 | geändert | - |
+| § 18 Abs. 1, lit. 7., ba) | 29.08.2017 | 01.07.2018 | geändert | KB 02.09.2017 |
+| § 18 Abs. 1, lit. 7., bb) | 29.08.2017 | 01.07.2018 | geändert | KB 02.09.2017 |
+| § 18 Abs. 1, lit. 7., bc) | 29.08.2017 | 01.07.2018 | geändert | KB 02.09.2017 |
+| § 18 Abs. 1, lit. 7., c) | 29.08.2017 | 01.07.2018 | eingefügt | KB 02.09.2017 |
 | § 18 Abs. 1, lit. 8. | 22.11.2005 | 04.12.2005 | geändert | - |
-| § 18 Abs. 3 | 17.05.2011 | 22.05.2011 | geändert | - |
+| § 18 Abs. 3 | 29.08.2017 | 01.07.2018 | aufgehoben | KB 02.09.2017 |
 
 [^1]: Infolge Regierungs- und Verwaltungsreform RV09 sind etliche Zuständigkeiten innerhalb der kantonalen Verwaltung geändert worden. Mit der Zuständigkeitsverordnung vom 9. 12. 2008, § 3 Ziff. 51 (wirksam seit 1. 1. 2009, publiziert am 18. 3. 2009, SG 153.110) ist die vorliegende V an die damals neuen Zuständigkeitsregelungen angepasst worden (betr. §§ 1 Abs. 2; 18 Abs. 1 Ziff. 3 Lemma 1 und 4 sowie Abs. 3).
 [^2]: SG 510.100.
