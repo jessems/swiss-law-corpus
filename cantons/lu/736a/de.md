@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "736a"
 title: "Beschluss über die gemeindeweise Inkraftsetzung von neuen Bestimmungen im Planungs- und Baurecht"
 lang: "de"
-version: "2017-11-21"
-source: "https://www.lexfind.ch/tolv/62781/de"
+version: "2018-07-03"
+source: "https://www.lexfind.ch/tolv/62783/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11904"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ Nr. 736a
 Beschluss
 über die gemeindeweise Inkraftsetzung von neuen
 Bestimmungen im Planungs- und Baurecht
-vom 4. Juli 2017 (Stand 21. November 2017)
+vom 4. Juli 2017 (Stand 3. Juli 2018)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf Teil III der Änderung des Planungs- und Baugesetzes vom 17. Juni 2013 1
@@ -73,6 +73,22 @@ K 2017 1947 | G 2017-084
 
 Nr. 736a
 
+Gemeinde
+
+Beschlussfassung Gemeinde
+
+Inkrafttreten
+
+Schüpfheim *
+
+4. März 2018
+
+3. Juli 2018
+
+Nr. 736a
+
+3
+
 Änderungstabelle - nach Paragraf
 Element
 Erlass
@@ -88,6 +104,8 @@ Erstfassung
 
 Ziff. 1 Abs. 1, Tabelle,
 "Menznau"
+Ziff. 1 Abs. 1, Tabelle,
+"Schüpfheim"
 
 21.11.2017
 
@@ -99,9 +117,17 @@ Fundstelle G
 K 2017 1947 | G 2017084
 G 2017-103
 
-Nr. 736a
+03.07.2018
 
-3
+03.07.2018
+
+eingefügt
+
+G 2018-046
+
+4
+
+Nr. 736a
 
 Änderungstabelle - nach Beschlussdatum
 Beschlussdatum
@@ -120,11 +146,21 @@ Erstfassung
 
 21.11.2017
 
+eingefügt
+
+03.07.2018
+
+03.07.2018
+
 Ziff. 1 Abs. 1, Tabelle,
 "Menznau"
-
-eingefügt
+Ziff. 1 Abs. 1, Tabelle,
+"Schüpfheim"
 
 Fundstelle G
 K 2017 1947 | G 2017084
 G 2017-103
+
+eingefügt
+
+G 2018-046
