@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2018/32"
 title: "Ordonnance du 15 novembre 2017 sur la surveillance de la correspondance par poste et télécommunication (OSCPT)"
 short: "OSCPT"
 lang: "fr"
-version: "2018-03-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/32/20180306/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2018-32-20180306-fr-pdf-a.pdf"
+version: "2018-07-03"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/32/20180703/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2018-32-20180703-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ par poste et télécommunication
 780.11
 
 (OSCPT)
-du 15 novembre 2017 (Etat le 6 mars 2018)
+du 15 novembre 2017 (Etat le 3 juillet 2018)
 
 Le Conseil fédéral suisse,
 vu la loi fédérale du 18 mars 2016 sur la surveillance de la correspondance par poste
@@ -70,7 +70,7 @@ relevant du droit pénal administratif;
 
 g.
 
-au Service de surveillance de la correspondance par poste et télécommunication (Service SCPT);
+au Service Surveillance de la correspondance par poste et télécommunication (Service SCPT);
 
 h.
 
@@ -882,7 +882,9 @@ autres renseignements:
 3. copies de factures (art. 46),
 4. copies des documents contractuels (art. 47),
 5. renseignements sur les données techniques de systèmes de télécommunication et d’éléments de réseau (art. 48).
+
 2 Les autorités ne peuvent demander des renseignements que les fournisseurs sont
+
 tenus de livrer sur la base de la présente ordonnance que conformément à la procédure qui y est définie.
 Art. 27
 
@@ -2154,7 +2156,7 @@ nication dérivés comme ayant des obligations étendues en matière de surveill
 (art. 27, al. 3, LSCPT) lorsque celui-ci atteint une des valeurs suivantes:
 a.
 
-des mandats de surveillance concernant 10 cibles différentes au cours des
+des mandats de surveillance concernant dix cibles différentes au cours des
 douze derniers mois (date de référence: 30 juin);
 
 b.
@@ -2723,9 +2725,10 @@ Type de surveillance AS_34: recherche par champ d’antennes
 
 1 Le type de surveillance AS_34 a pour objet la surveillance rétroactive de toutes les
 
-communications tentatives d’établissement de communications et de tous les accès
+communications, tentatives d’établissement de communications et de tous les accès
 au réseau effectués via une cellule de téléphonie mobile ou un point d’accès public
-déterminé au réseau WLAN pendant une période pouvant aller jusqu’à deux heures.
+déterminé au réseau WLAN pendant une période pouvant aller jusqu’à deux
+heures.11
 2 Le FST livre les données secondaires selon les art. 60 et 61 des communications au
 
 sens de l’al. 1.
@@ -2740,19 +2743,22 @@ Les types de surveillance pouvant être ordonnés pour une recherche en cas
 d’urgence selon l’art. 35 LSCPT sont les suivants:
 a.
 
+11
+
 36
 
 le type EP_35_PAGING: détermination de la dernière activité constatée
 (services d’accès au réseau et services de téléphonie et multimédia) par
 l’opérateur de communication mobile de l’équipement terminal mobile de la
-personne disparue ou d’un tiers et indication du MSISDN, de l’IMSI et de
-l’IMEI (si disponible), du type de technologie de communication mobile, de
-la bande de fréquence, de l’identifiant du réseau de communication mobile,
+Erratum du 3 juil. 2018, ne concerne que le texte italien (RO 2018 2551).
 
 Surveillance de la correspondance par poste et télécommunication. O
 
 780.11
 
+personne disparue ou d’un tiers et indication du MSISDN, de l’IMSI et de
+l’IMEI (si disponible), du type de technologie de communication mobile, de
+la bande de fréquence, de l’identifiant du réseau de communication mobile,
 de la date et de l’heure de la dernière activité constatée, ainsi que de l’une
 des indications ci-après nécessaires aux fins de la localisation:
 1. les indications relatives à la cellule activée: l’identifiant ou une combinaison d’identifiants (par ex. CGI, ECGI, SAI, RAI, TAI), l’adresse
@@ -2800,16 +2806,15 @@ c.
 
 un des types de surveillance rétroactive des données secondaires de services
 d’accès au réseau ou d’applications selon les art. 60 à 63;
-
-d.
-
-une recherche par champ d’antennes selon l’art. 66 et les mesures préalables
-s’y rapportant selon les art. 64 et 65.
 37
 
 780.11
+d.
 
 Mesures de surveillance
+
+une recherche par champ d’antennes selon l’art. 66 et les mesures préalables
+s’y rapportant selon les art. 64 et 65.
 
 Section 12
 
@@ -2865,27 +2870,27 @@ Service SCPT.
 par un accès en ligne à son système de traitement et instaurer une procédure
 d’autorisation électronique pour les mesures qui requièrent une autorisation. Les
 formulaires électroniques continueront d’être utilisés lorsque l’accès en ligne au
-système de traitement n’est pas possible pour des raisons techniques ou lorsque le
-système de traitement est hors service.
 
 38
 
 Surveillance de la correspondance par poste et télécommunication. O
 
-Art. 72
-
 780.11
+
+système de traitement n’est pas possible pour des raisons techniques ou lorsque le
+système de traitement est hors service.
+Art. 72
 
 Abrogation d’un autre acte
 
 L’ordonnance du 31 octobre 2001 sur la surveillance de la correspondance par poste
-et télécommunication11 est abrogée.
+et télécommunication12 est abrogée.
 Art. 73
 
 Modification d’autres actes
 
 Les ordonnances mentionnées ci-après sont modifiées comme suit:
-…12
+…13
 Art. 74
 
 Dispositions transitoires
@@ -2919,20 +2924,12 @@ visés à l’art. 51, et les fournisseurs de services de communication dérivé
 obligations étendues en matière de surveillance visés à l’art. 52 adaptent leurs systèmes pour être en mesure de livrer les renseignements visés aux art. 38 et 39.
 6 Au plus tard 24 mois après l’entrée en vigueur de la présente ordonnance:
 
-11
-12
-
 a.
+12
+13
 
 les données secondaires de tentatives d’établissement de communications
 doivent pouvoir être livrées dans le cadre de surveillances rétroactives;
-
-b.
-
-les FST doivent avoir procédé aux adaptations techniques nécessaires de
-leurs systèmes pour être en mesure de livrer les données des services de
-courrier électronique selon les art. 58, 59 et 62; jusque-là, ils continuent de
-
 [RO 2001 3111, 2004 1431 2021 art. 7 3383, 2006 4705 ch. II 77, 2007 4029, 2011 5955,
 2016 4337 ch. II, 2017 4151 annexe 4 ch. II 11]
 Les mod. peuvent être cosultées au RO 2018 147.
@@ -2940,14 +2937,19 @@ Les mod. peuvent être cosultées au RO 2018 147.
 39
 
 780.11
+b.
 
 Mesures de surveillance
 
+les FST doivent avoir procédé aux adaptations techniques nécessaires de
+leurs systèmes pour être en mesure de livrer les données des services de
+courrier électronique selon les art. 58, 59 et 62; jusque-là, ils continuent de
 livrer les données relatives aux services de courrier électronique comme ils
 le faisaient auparavant.
+
 7 Jusqu’à la mise en service du nouveau système de traitement dont l’acquisition est
 
-prévue avec le programme «Surveillance des télécommunications»13:
+prévue avec le programme «Surveillance des télécommunications»14:
 a.
 
 le Service SCPT peut établir les statistiques (art. 12) selon l’ancien droit;
@@ -2979,7 +2981,7 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er mars 2018.
 
-13
+14
 
 40
 
