@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2018/32"
 title: "Verordnung vom 15. November 2017 über die Überwachung des Post- und Fernmeldeverkehrs (VÜPF)"
 short: "VÜPF"
 lang: "de"
-version: "2018-03-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/32/20180306/de/pdf-a/fedlex-data-admin-ch-eli-cc-2018-32-20180306-de-pdf-a.pdf"
+version: "2018-07-03"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/32/20180703/de/pdf-a/fedlex-data-admin-ch-eli-cc-2018-32-20180703-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 über die Überwachung des Post- und Fernmeldeverkehrs
 (VÜPF)
-vom 15. November 2017 (Stand am 6. März 2018)
+vom 15. November 2017 (Stand am 3. Juli 2018)
 
 Der Schweizerische Bundesrat,
 gestützt auf das Bundesgesetz vom 18. März 20161 betreffend die Überwachung
@@ -2571,16 +2571,21 @@ Art. 66
 Überwachungstyp AS_34 umfasst die rückwirkende Überwachung aller
 Kommunikationen, Kommunikationsversuche und Netzzugänge, welche über eine
 bestimmte Mobilfunkzelle beziehungsweise über einen bestimmten öffentlichen
-WLAN-Zugangspunkt während eines Zeitraumes von bis zu zwei Stunden stattgefunden haben.
+WLAN-Zugangspunkt während eines Zeitraumes von bis zu zwei Stunden stattgefunden haben.10
 
-2 Die FDA übermittelt die aus Absatz 1 resultierenden Randdaten des vergangenen
+10
 
-Fernmeldeverkehrs gemäss Artikel 60 und 61.
+Die Berichtigung vom 3. Juli 2018 betrifft nur den italienischen Text (AS 2018 2551).
+
 35
 
 780.11
 
 Überwachung
+
+2 Die FDA übermittelt die aus Absatz 1 resultierenden Randdaten des vergangenen
+
+Fernmeldeverkehrs gemäss Artikel 60 und 61.
 
 11. Abschnitt: Notsuche und Fahndung
 Art. 67
@@ -2624,15 +2629,14 @@ Art. 68
 Fahndung
 
 Für die Fahndung nach verurteilten Personen gemäss Artikel 36 BÜPF können die
-folgenden Überwachungstypen angeordnet werden, wobei in der Überwachungsanordnung als Grund der Überwachung (Art. 49 Abs. 1 Bst. e) «Fahndung» anzugeben
-ist:
-
-36
+folgenden Überwachungstypen angeordnet werden, wobei in der Überwachungsan36
 
 Überwachung des Post- und Fernmeldeverkehrs. V
 
 780.11
 
+ordnung als Grund der Überwachung (Art. 49 Abs. 1 Bst. e) «Fahndung» anzugeben
+ist:
 a.
 
 einer der Überwachungstypen der Echtzeitüberwachung von Inhalten und
@@ -2682,14 +2686,17 @@ b.
 
 dem Dienst ÜPF:
 1. die Mitwirkungspflichtigen mit der Durchführung einer Überwachungsmassnahme zu beauftragen,
-2. ein Auskunftsgesuch an die Mitwirkungspflichtigen weiterzuleiten und
-deren Antworten an die anfragende Behörde zu übermitteln;
 37
 
 780.11
-c.
 
 Überwachung
+
+2.
+c.
+
+ein Auskunftsgesuch an die Mitwirkungspflichtigen weiterzuleiten und
+deren Antworten an die anfragende Behörde zu übermitteln;
 
 den berechtigten Behörden ein Auskunftsgesuch beim Dienst ÜPF einzureichen.
 
@@ -2703,14 +2710,14 @@ Art. 72
 
 Aufhebung eines anderen Erlasses
 
-Die Verordnung vom 31. Oktober 200110 über die Überwachung des Post- und
+Die Verordnung vom 31. Oktober 200111 über die Überwachung des Post- und
 Fernmeldeverkehrs wird aufgehoben.
 Art. 73
 
 Änderung anderer Erlasse
 
 Die nachstehenden Verordnungen werden wie folgt geändert:
-1. und 2. …11
+1. und 2. …12
 Art. 74
 
 Übergangsbestimmungen
@@ -2740,10 +2747,8 @@ Identifikation der Teilnehmenden (Art. 19) und die Erfassung von Angaben zur
 Person bei Mobilfunkdiensten (Art. 20) umzusetzen.
 5 Spätestens 6 Monate nach Inkrafttreten dieser Verordnung passen die FDA, ausser
 
-jenen mit reduzierten Überwachungspflichten gemäss Artikel 51, und die Anbieterinnen abgeleiteter Kommunikationsdienste mit weitergehenden Überwachungs-
-
-10
-11
+jenen mit reduzierten Überwachungspflichten gemäss Artikel 51, und die Anbiete11
+12
 
 38
 
@@ -2755,7 +2760,7 @@ Die Änderungen können unter AS 2018 147 konsultiert werden.
 
 780.11
 
-pflichten gemäss Artikel 52 ihre Systeme an, um die Auskünfte gemäss den Artikeln 38 und 39 erteilen zu können.
+rinnen abgeleiteter Kommunikationsdienste mit weitergehenden Überwachungspflichten gemäss Artikel 52 ihre Systeme an, um die Auskünfte gemäss den Artikeln 38 und 39 erteilen zu können.
 6 Spätestens 24 Monate nach Inkrafttreten dieser Verordnung:
 
 a.
@@ -2771,7 +2776,7 @@ liefern.
 
 7 Bis zur Inbetriebnahme des neuen Verarbeitungssystems, das mit dem Programm
 
-FMÜ12 beschafft wird:
+FMÜ13 beschafft wird:
 a.
 
 kann der Dienst ÜPF die Statistiken (Art. 12) noch nach bisherigem Recht
@@ -2802,7 +2807,7 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. März 2018 in Kraft.
 
-12
+13
 
 BBl 2015 3033
 

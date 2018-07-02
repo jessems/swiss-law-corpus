@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2018/32"
 title: "Ordinanza del 15 novembre 2017 sulla sorveglianza della corrispondenza postale e del traffico delle telecomunicazioni (OSCPT)"
 short: "OSCPT"
 lang: "it"
-version: "2018-03-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/32/20180306/it/pdf-a/fedlex-data-admin-ch-eli-cc-2018-32-20180306-it-pdf-a.pdf"
+version: "2018-07-03"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/32/20180703/it/pdf-a/fedlex-data-admin-ch-eli-cc-2018-32-20180703-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ e del traffico delle telecomunicazioni
 780.11
 
 (OSCPT)
-del 15 novembre 2017 (Stato 6 marzo 2018)
+del 15 novembre 2017 (Stato 3 luglio 2018)
 
 Il Consiglio federale svizzero,
 vista la legge federale del 18 marzo 20161 sulla sorveglianza della corrispondenza
@@ -68,8 +68,7 @@ diritto penale amministrativo;
 
 g.
 
-al Servizio di sorveglianza della corrispondenza postale e del traffico delle
-telecomunicazioni (Servizio SCPT);
+al Servizio Sorveglianza della corrispondenza postale e del traffico delle telecomunicazioni (Servizio SCPT);
 
 h.
 
@@ -2609,8 +2608,8 @@ dell’antenna
 1 Il tipo di sorveglianza AS_34 comprende la sorveglianza retroattiva di tutte le
 
 comunicazioni, i tentativi di comunicazione e gli accessi alla rete che hanno avuto
-luogo in un periodo da una a due ore mediante una determinata cella radio o un
-determinato punto di accesso WLAN pubblico.
+luogo in un periodo di al massimo due ore mediante una determinata cella radio o un
+determinato punto di accesso WLAN pubblico.10
 2 Il FST trasmette i metadati del traffico delle telecomunicazioni secondo gli artico-
 
 li 60 e 61 risultanti dal capoverso 1.
@@ -2622,6 +2621,9 @@ Tipo di sorveglianza EP: ricerca d’emergenza
 
 Per la ricerca d’emergenza secondo l’articolo 35 LSCPT possono essere ordinati i
 seguenti tipi di sorveglianza:
+
+10
+
 a.
 
 il tipo EP_35_PAGING: la determinazione dell’ultima attività (servizi di accesso alla rete, di telefonia e multimedia) rilevata dal fornitore di telefonia
@@ -2647,6 +2649,8 @@ c.
 
 il tipo EP_37_RT_IRI (sorveglianza in tempo reale di metadati): la combinazione dei tipi di sorveglianza secondo l’articolo 54 (servizi di accesso alla
 rete) e secondo l’articolo 56 (servizi di telefonia e multimedia);
+
+Correzione del 3 lug. 2018 (RU 2018 2551).
 
 35
 
@@ -2739,14 +2743,14 @@ Art. 72
 
 Abrogazione di un altro atto normativo
 
-L’ordinanza del 31 ottobre 200110 sulla sorveglianza della corrispondenza postale e
+L’ordinanza del 31 ottobre 200111 sulla sorveglianza della corrispondenza postale e
 del traffico delle telecomunicazioni è abrogata.
 Art. 73
 
 Modifica di altri atti normativi
 
 Le ordinanze qui appresso sono modificate come segue:
-...11
+...12
 Art. 74
 
 Disposizioni transitorie
@@ -2770,8 +2774,8 @@ telecomunicazione finora assoggettati all’obbligo di notifica.
 4 Al più tardi tre mesi dopo l’entrata in vigore della presente ordinanza, i FST e i
 
 fornitori di servizi di comunicazione con obblighi di sorveglianza supplementari
-10
 11
+12
 
 [RU 2001 3111, 2004 1431 2021 art. 7 3383, 2006 4705 n. II 77, 2007 4029, 2011 5955,
 2016 4337 n. II, 2017 4151 all. 4 n. II 11]
@@ -2806,7 +2810,7 @@ elettronica secondo la prassi seguita sino ad allora.
 
 7 Fino alla messa in esercizio del nuovo sistema di trattamento, acquistato con il
 
-programma STC12:
+programma STC13:
 a.
 
 il Servizio SCPT può allestire le statistiche (art. 12) secondo il diritto anteriore;
@@ -2836,7 +2840,7 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° marzo 2018.
 
-12
+13
 
 38
 
