@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 1 10.12"
 title: "Règlement concernant l’utilisation du domaine public"
 lang: "fr"
-version: "2018-04-25"
-source: "https://www.lexfind.ch/tolv/173573/fr"
+version: "2018-07-04"
+source: "https://www.lexfind.ch/tolv/173574/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31249"
 format: "pdf"
 ---
@@ -246,13 +246,13 @@ Art. 50(4) Coordination
 1 Les collectivités, corporations ou établissements de droit public, planifient, coordonnent et gèrent les travaux nécessités par la pose et/ou la réfection des installations et/ou conduites
 
 souterraines, publiques ou privées.
-2 Ils se réunissent en un collège des partenaires dénommé l’OGETA (Eau, Gaz, Electricité, Télécommunications, Assainissement), dont la présidence est assurée alternativement par
-le directeur de l’office de l’urbanisme du département de l’aménagement, du logement et de l’énergie(12) et par l’ingénieur cantonal du département de l’environnement, des transports
-et de l’agriculture(12).
-3 L’OGETA peut s’adjoindre la collaboration de toute autre entité de droit public ou privé dont les activités, de par leur nature et leur importance, rejoignent celles des partenaires.
-4 L’OGETA crée et organise une commission exécutive de coordination placée sous son contrôle, la commission de coordination des travaux en sous-sols (CCTSS), qui regroupe les
-principaux utilisateurs, publics ou privés, du sous-sol incorporé au domaine public. Cette commission délivre les attestations de demande de coordination.
-5 Une charte, signée par l’ensemble des partenaires, fixe les engagements réciproques et règle le fonctionnement de l’OGETA.
+2 Les entités mentionnées à l'alinéa 1 forment une organisation dénommée l'OGETTA (Eau, Gaz, Electricité, Télécommunications, Thermique, Assainissement). (15)
+3 L’OGETTA peut s’adjoindre la collaboration de toute autre entité de droit public ou privé dont les activités, de par leur nature et leur importance, rejoignent celles des partenaires. (15)
+4 Le fonctionnement de l'OGETTA est garanti par une commission de gouvernance des travaux en sous-sol dont la présidence est assurée alternativement par l'office de l'urbanisme et
+par l'ingénieur cantonal. Cette commission de gouvernance crée et organise 2 commissions exécutives placées sous son contrôle, à savoir la commission de planification des travaux
+en sous-sol et la commission de coordination des travaux en sous-sol, qui délivre les attestations de demande de coordination. (15)
+5 Une charte, signée par l'ensemble des partenaires de l'OGETTA, règle le fonctionnement de celle-ci et fixe les engagements réciproques, notamment l’encouragement à une
+utilisation rationnelle du sous-sol en lien avec l'aménagement en surface. Cette coordination vise la limitation des nuisances temporelles et spatiales sur le domaine public.(15)
 Art. 51 Panneaux clôturés
 1 Dans tous les cas où les circonstances l’imposent, l’autorité compétente exige que l’emplacement soit clôturé au moyen de panneaux pleins ayant au minimum 2,50 m de hauteur.
 2 Sur ces clôtures, l’emploi des procédés de réclame est régi par la loi sur les procédés de réclame, du 9 juin 2000 et ses dispositions d’exécution. (3)
@@ -332,6 +332,7 @@ R concernant l’utilisation du domaine public
 15.05.2014
 25.06.2014
 18.04.2018
+27.06.2018
 
 15.11.2001
 15.09.2005
@@ -344,6 +345,7 @@ R concernant l’utilisation du domaine public
 15.05.2014
 02.07.2014
 25.04.2018
+04.07.2018
 
 Modifications :
 1. n.t. : dénomination du département (1/1a, 7/1-2, 7/5, 11/2, 40, 48/2, 49/2-3, 50/1, 56/2, 57)
@@ -364,3 +366,4 @@ a. : 2, 12-17
 12. n.t. : rectification selon 7C/1, B 2 05 (1/1c, 2 (note), 2/1 phr. 1, 2/2, 7/1, 7/2, 7/5, 9A, 32/1, 40, 48/2, 49/2, 49/3, 49B/1, 49C/1, 49C/2, 49/3, 50/2, 56/2, 57)
 13. n.t. : 1/1a
 14. n.t. : 1/4 phr. 1
+15. n.t. : 50/2, 50/3, 50/4, 50/5
