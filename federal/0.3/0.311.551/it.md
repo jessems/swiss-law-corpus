@@ -4,29 +4,29 @@ sr: "0.311.551"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/368"
 title: "Protocollo aggiuntivo del 15 maggio 2003 alla Convenzione penale sulla corruzione"
 lang: "it"
-version: "2015-11-12"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/368/20151112/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-368-20151112-it-pdf-a.pdf"
+version: "2018-07-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/368/20180704/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-368-20180704-it-pdf-a.pdf"
 format: "pdf"
 ---
 
 0.311.551
 
-Traduzione1
+Traduzione
 
 Protocollo aggiuntivo
 alla Convenzione penale sulla corruzione
 Concluso a Strasburgo il 15 maggio 2003
-Approvato dall’Assemblea federale il 7 ottobre 20052
+Approvato dall’Assemblea federale il 7 ottobre 20051
 Ratificato con strumenti depositati dalla Svizzera il 31 marzo 2006
 Entrato in vigore per la Svizzera il 1° luglio 2006
 
-(Stato 12 novembre 2015)
+(Stato 4 luglio 2018)
 
 Gli Stati membri del Consiglio d’Europa
 e
 gli altri Stati
 firmatari del presente Protocollo,
-considerando l’opportunità di completare la Convenzione penale sulla corruzione3
+considerando l’opportunità di completare la Convenzione penale sulla corruzione2
 (STE n. 173, qui di seguito «la Convenzione») al fine di prevenire e di lottare contro
 la corruzione;
 considerando altresì che il presente Protocollo consentirà un’attuazione più ampia
@@ -50,12 +50,12 @@ Parte al presente Protocollo e, in ogni caso, include la persona che agisce in q
 membro non professionale di un organo collegiale incaricato di pronunciarsi sulla
 colpevolezza di un imputato nell’ambito di un processo penale.
 4. Nel caso di procedimenti che coinvolgono un arbitro o un giurato straniero, lo
-Stato che promuove il procedimento può applicare la definizione di arbitro o di giuRU 2006 2393; FF 2004 6189
+Stato che promuove il procedimento può applicare la definizione di arbitro o di giu-
+
+RU 2006 2393; FF 2004 6189
 1
-Dal testo originale francese.
-2
 Art. 1 cpv. 2 del DF del 7 ott. 2005 (RU 2006 2371).
-3
+2
 RS 0.311.55
 
 1
@@ -258,7 +258,7 @@ copia certificata conforme a ciascuna Parte firmataria e aderente.
 
 Repressione di taluni reati
 
-Campo d’applicazione il 12 novembre 20154
+Campo d’applicazione il 4 luglio 20183
 Stati partecipanti
 
 Ratifica
@@ -266,6 +266,7 @@ Ratifica
 Albania
 Andorra
 Armenia
+Austria
 Azerbaigian*
 Belgio
 Bielorussia
@@ -276,6 +277,8 @@ Croazia
 Danimarca*
 Finlandia
 Francia
+Georgia
+Germania
 Grecia*
 Irlanda
 Islanda
@@ -292,19 +295,19 @@ Paesi Bassi
 Parte caraibica (Bonaire,
 Sant’Eustachio e Saba)
 Polonia
+Portogallo*
 Regno Unito
 Romania
+San Marino
 Serbia
 Slovacchia
 Slovenia
 Spagna*
-Svezia
-Svizzera* a
-Turchia
 
 15 novembre
 20 febbraio
 9 gennaio
+13 dicembre
 3 aprile
 26 febbraio
 5 febbraio
@@ -315,6 +318,8 @@ Turchia
 16 novembre
 24 giugno
 25 aprile
+10 gennaio
+10 maggio
 10 luglio
 11 luglio
 6 marzo
@@ -333,6 +338,7 @@ Turchia
 2015
 2006
 2013
+2013
 2009
 2015
 2011
@@ -342,6 +348,8 @@ Turchia
 2005
 2011
 2008
+2014
+2017
 2007
 2005
 2013
@@ -362,6 +370,8 @@ Turchia
 2015
 1° maggio
 2006
+1° aprile
+2014
 1° agosto
 2013
 1° giugno
@@ -379,6 +389,9 @@ Turchia
 2011
 1° agosto
 2008
+1° maggio
+2014
+1° settembre 2017
 1° novembre 2007
 1° novembre 2005
 1° luglio
@@ -399,61 +412,57 @@ Turchia
 
 10 ottobre
 30 aprile
+12 marzo
 9 dicembre
 29 novembre
+30 agosto
 9 gennaio
 7 aprile
 11 ottobre
 17 gennaio
-25 giugno
-31 marzo
-16 dicembre
 
 2010
 2014
+2015
 2003
 2004
+2016
 2008
 2005
 2004
 2011
-2004
-2006
-2014
 
 10 ottobre
 1° agosto
+1° luglio
 1° febbraio
 1° marzo
+1° dicembre
 1° maggio
 1° agosto
 1° febbraio
 1° maggio
-1° febbraio
-1° luglio
-1° aprile
 
-4
+3
 
 6
 
 Entrata in vigore
 
-RU 2006 2393, 2008 4061, 2012 467, 2013 2079 e 2015 5949.
-Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet
-del DFAE (www.dfae.admin.ch/trattati).
+RU 2006 2393, 2008 4061, 2012 467, 2013 2079, 2015 5949 e 2018 2701.
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (www.dfae.admin.ch/trattati).
 
 2010
 2014
+2015
 2005
 2005
+2016
 2008
 2005
 2005
 2011
-2005
-2006
-2015
 
 0.311.551
 
@@ -463,20 +472,35 @@ Stati partecipanti
 
 Ratifica
 
+Svezia
+Svizzera* a
+Turchia
 Ucraina*
 Ungheria
 
+25 giugno
+31 marzo
+16 dicembre
 27 novembre
 27 febbraio
 
 Entrata in vigore
 
+2004
+2006
+2014
 2009
 2015
 
+1° febbraio
+1° luglio
+1° aprile
 1° marzo
 1° giugno
 
+2005
+2006
+2015
 2010
 2015
 
@@ -485,17 +509,18 @@ Le riserve e le dichiarazioni non sono pubblicate nella RU, eccetto quelle della
 Il testo, in francese e inglese, può essere consultato sul sito Internet del Consiglio d’Europa:
 http://conventions.coe.int oppure ottenuto presso la Direzione del diritto internazionale
 pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
-a Con lettera del 25 marzo 2015 la Svizzera ha comunicato al depositario di voler mantenere
-la sua dichiarazione secondo l’articolo 36 e le sue riserve secondo l’articolo 37 della
-Convenzione in applicazione dell’articolo 38 nella loro integralità per un nuovo periodo
-di tre anni, dal 1° luglio 2015 al 1° luglio 2018.
+a Con lettera dell’8 mar. 2018 la Svizzera ha comunicato al depositario di voler mantenere la
+sua dichiarazione secondo l’art. 36 e le sue riserve secondo l’art. 37 della Convenzione in
+applicazione dell’art. 38 nella loro integralità per un nuovo periodo di tre anni, dal
+1° lug. 2018 al 1° lug. 2021 e questo vale anche in applicazione dell’art. 9 del Protocollo
+aggiuntivo.
 
 Dichiarazione
-Svizzera5
+Svizzera4
 La Svizzera dichiara che punirà i fatti ai sensi degli articoli 4 e 6 soltanto nella
 misura in cui il comportamento della persona corrotta costituisce un atto o un’omissione contrastante coi suoi doveri d’ufficio o sottostante al suo potere d’apprezzamento.
 
-5
+4
 
 Art. 1 cpv. 2 del DF del 7 ott. 2005 (RU 2006 2371).
 
