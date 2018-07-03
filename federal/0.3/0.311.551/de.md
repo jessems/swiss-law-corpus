@@ -4,30 +4,30 @@ sr: "0.311.551"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/368"
 title: "Zusatzprotokoll vom 15. Mai 2003 zu dem Strafrechtsübereinkommen über Korruption"
 lang: "de"
-version: "2015-11-12"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/368/20151112/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-368-20151112-de-pdf-a.pdf"
+version: "2018-07-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/368/20180704/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-368-20180704-de-pdf-a.pdf"
 format: "pdf"
 ---
 
 0.311.551
 
-Übersetzung1
+Übersetzung
 
 Zusatzprotokoll
 zu dem Strafrechtsübereinkommen über Korruption
 Abgeschlossen in Strassburg am 15. Mai 2003
-Von der Bundesversammlung genehmigt am 7. Oktober 20052
+Von der Bundesversammlung genehmigt am 7. Oktober 20051
 Ratifikationsurkunde von der Schweiz hinterlegt am 31. März 2006
 In Kraft getreten für die Schweiz am 1. Juli 2006
 
-(Stand am 12. November 2015)
+(Stand am 4. Juli 2018)
 
 Die Mitgliedstaaten des Europarats
 und
 die anderen Unterzeichnerstaaten
 dieses Protokolls,
 in der Erwägung, dass es wünschenswert ist, das Strafrechtsübereinkommen über
-Korruption3 (SEV Nr. 173, im Folgenden als «das Übereinkommen» bezeichnet)
+Korruption2 (SEV Nr. 173, im Folgenden als «das Übereinkommen» bezeichnet)
 zwecks Verhütung und Bekämpfung der Korruption zu ergänzen;
 in der Erwägung gleichfalls, dass dieses Protokoll zu einer grösseren Umsetzung des
 Aktionsprogramms von 1996 gegen Korruption beiträgt;
@@ -47,19 +47,16 @@ vorgelegten Rechtsstreitigkeit zu treffen.
 2. Gilt als «Schiedsvereinbarung» eine nach dem innerstaatlichen Recht anerkannte
 Vereinbarung, mit der die Parteien übereinkommen, eine Rechtsstreitigkeit einem
 Schiedsrichter zwecks Entscheidung vorzulegen.
-3. Wird der Ausdruck «Schöffe»4 entsprechend dem innerstaatlichen Recht der
+3. Wird der Ausdruck «Schöffe»3 entsprechend dem innerstaatlichen Recht der
 Vertragsparteien dieses Protokolls ausgelegt, wobei er aber in jedem Fall einen
 Laien umfasst, der als Angehöriger eines Kollegialorgans tätig ist, welches dafür
-
+verantwortlich ist, im Rahmen eines Gerichtsverfahrens über die Schuld eines Angeklagten zu entscheiden.
 AS 2006 2393; BBl 2004 6983
 1
-Der Originaltext findet sich unter der gleichen Nummer in der französischen Ausgabe
-dieser Sammlung.
-2
 Art. 1 Abs. 2 des BB vom 7. Okt. 2005 (AS 2006 2371).
-3
+2
 SR 0.311.55
-4
+3
 CH: Geschworener.
 
 1
@@ -68,7 +65,6 @@ CH: Geschworener.
 
 Unterdrückung von bestimmten Verbrechen und Vergehen
 
-verantwortlich ist, im Rahmen eines Gerichtsverfahrens über die Schuld eines Angeklagten zu entscheiden.
 4. Im Falle von Verfahren unter Mitwirkung eines ausländischen Schiedsrichters
 oder Schöffen kann der verfolgende Staat die Bestimmung des Begriffs Schiedsrichter oder Schöffe nur insoweit anwenden, als sie mit seinem innerstaatlichen Recht
 vereinbar ist.
@@ -103,18 +99,17 @@ Bestechung inländischer Schöffen
 Jede Vertragspartei trifft die erforderlichen gesetzgeberischen und anderen Massnahmen, um die in den Artikeln 2 und 3 genannten Handlungen, wenn eine Person
 beteiligt ist, welche ihre Aufgabe als Schöffe im Gerichtswesen wahrnimmt, nach
 ihrem innerstaatlichen Recht als Straftaten zu umschreiben.
-
-2
-
-Strafrechtsübereinkommen über Korruption. Zusatzprotokoll
-
 Art. 6
-
-0.311.551
 
 Bestechung ausländischer Schöffen
 
 Jede Vertragspartei trifft die erforderlichen gesetzgeberischen und anderen Massnahmen, um die in den Artikeln 2 und 3 genannten Handlungen, wenn eine Person
+2
+
+Strafrechtsübereinkommen über Korruption. Zusatzprotokoll
+
+0.311.551
+
 beteiligt ist, welche ihre Aufgabe als Schöffe im Gerichtswesen eines anderen Staates wahrnimmt, nach ihrem innerstaatlichen Recht als Straftaten zu umschreiben.
 
 Kapitel III:
@@ -153,13 +148,6 @@ Unterzeichnung und Inkrafttreten
 
 1. Dieses Protokoll liegt für die Unterzeichnerstaaten des Übereinkommens zur
 Unterzeichnung auf. Diese können ihre Zustimmung, gebunden zu sein, ausdrücken:
-
-3
-
-0.311.551
-
-Unterdrückung von bestimmten Verbrechen und Vergehen
-
 a.
 
 indem sie es ohne Vorbehalt der Ratifikation, Annahme oder Genehmigung
@@ -169,6 +157,12 @@ b.
 
 indem sie es unter Vorbehalt der Ratifikation, Annahme oder Genehmigung
 unterzeichnen und später ratifizieren, annehmen oder genehmigen.
+
+3
+
+0.311.551
+
+Unterdrückung von bestimmten Verbrechen und Vergehen
 
 2. Ratifikations-, Annahme- oder Genehmigungsurkunden werden beim Generalsekretär des Europarates hinterlegt.
 3. Dieses Protokoll tritt, am ersten Tag des Monats in Kraft, der auf einen Zeitabschnitt von drei Monaten nach dem Tag folgt, an dem fünf Staaten ihre Zustimmung
@@ -209,15 +203,15 @@ dem Tag folgt, an dem diese Erklärung bei Generalsekretär eingegangen ist.
 3. Jede nach den Ziffern 1 und 2 abgegebene Erklärung kann in Bezug auf jedes in
 der Erklärung bezeichnete Hoheitsgebiet durch eine an den Generalsekretär des
 Europarates gerichtete Notifikation zurückgenommen werden. Die Rücknahme wird
+am ersten Tag des Monats wirksam, der auf einen Zeitabschnitt von drei Monaten
+nach Eingang der Notifikation beim Generalsekretär des Europarates folgt.
 
 4
 
-Strafrechtsübereinkommen über Korruption. Zusatzprotokoll
-
 0.311.551
 
-am ersten Tag des Monats wirksam, der auf einen Zeitabschnitt von drei Monaten
-nach Eingang der Notifikation beim Generalsekretär des Europarates folgt.
+Strafrechtsübereinkommen über Korruption. Zusatzprotokoll
+
 Art. 13
 
 Kündigung
@@ -261,19 +255,44 @@ Archiv des Europarates hinterlegt wird. Der Generalsekretär des Europarates üb
 beglaubigte Abschriften.
 (Es folgen die Unterschriften)
 
-5
-
-0.311.551
-
-Unterdrückung von bestimmten Verbrechen und Vergehen
-
-Geltungsbereich am 12. November 20155
+Geltungsbereich am 4. Juli 20184
 Vertragsstaaten
 
 Ratifikation
 
 Albanien
 Andorra
+
+15. November
+20. Februar
+
+4
+
+Inkrafttreten
+
+2004
+2015
+
+1. März
+1. Juni
+
+2005
+2015
+
+AS 2006 2393, 2008 4061, 2012 467, 2013 2079, 2015 5949, 2018 2701.
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (www.eda.admin.ch/vertraege).
+
+5
+
+0.311.551
+
+Unterdrückung von bestimmten Verbrechen und Vergehen
+
+Vertragsstaaten
+
+Ratifikation
+
 Armenien
 Aserbaidschan*
 Belarus
@@ -281,8 +300,10 @@ Belgien
 Bosnien und Herzegowina
 Bulgarien
 Dänemark*
+Deutschland
 Finnland
 Frankreich
+Georgien
 Griechenland*
 Irland
 Island
@@ -299,8 +320,11 @@ Niederlande*
 Karibische Gebiete (Bonaire,
 Sint Eustatius und Saba)
 Norwegen
+Österreich
 Polen
+Portugal*
 Rumänien
+San Marino
 Schweden*
 Schweiz* a
 Serbien
@@ -311,8 +335,6 @@ Türkei
 Ukraine*
 Ungarn
 
-15. November
-20. Februar
 9. Januar
 3. April
 5. Februar
@@ -320,8 +342,10 @@ Ungarn
 7. September
 4. Februar
 16. November
+10. Mai
 24. Juni
 25. April
+10. Januar
 10. Juli
 11. Juli
 6. März
@@ -336,8 +360,6 @@ Ungarn
 17. März
 16. November
 
-2004
-2015
 2006
 2013
 2015
@@ -345,8 +367,10 @@ Ungarn
 2011
 2004
 2005
+2017
 2011
 2008
+2014
 2007
 2005
 2013
@@ -361,8 +385,6 @@ Ungarn
 2008
 2005
 
-1. März
-1. Juni
 1. Mai
 1. August
 1. Juni
@@ -370,8 +392,10 @@ Ungarn
 1. Januar
 1. Februar
 1. März
+1. September
 1. Oktober
 1. August
+1. Mai
 1. November
 1. November
 1. Juli
@@ -386,8 +410,6 @@ Ungarn
 1. Juli
 1. März
 
-2005
-2015
 2006
 2013
 2015
@@ -395,8 +417,10 @@ Ungarn
 2012
 2005
 2006
+2017
 2011
 2008
+2014
 2007
 2005
 2013
@@ -413,8 +437,11 @@ Ungarn
 
 10. Oktober
 2. März
+13. Dezember
 30. April
+12. März
 29. November
+30. August
 25. Juni
 31. März
 9. Januar
@@ -423,11 +450,15 @@ Ungarn
 17. Januar
 16. Dezember
 27. November
+27. Februar
 
 2010
 2004
+2013
 2014
+2015
 2004
+2016
 2004
 2006
 2008
@@ -436,11 +467,15 @@ Ungarn
 2011
 2014
 2009
+2015
 
 10. Oktober
 1. Februar
+1. April
 1. August
+1. Juli
 1. März
+1. Dezember
 1. Februar
 1. Juli
 1. Mai
@@ -449,11 +484,15 @@ Ungarn
 1. Mai
 1. April
 1. März
+1. Juni
 
 2010
 2005
 2014
+2014
+2015
 2005
+2016
 2005
 2006
 2008
@@ -462,24 +501,11 @@ Ungarn
 2011
 2015
 2010
-
-27. Februar
-
 2015
-
-1. Juni
-
-2015
-
-5
 
 6
 
 Inkrafttreten
-
-AS 2006 2393, 2008 4061, 2012 467, 2013 2079, 2015 5949.
-Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (www.eda.admin.ch/vertraege).
 
 0.311.551
 
@@ -507,21 +533,21 @@ Inkrafttreten
 2007
 
 * Vorbehalte und Erklärungen.
-Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme
-jener der Schweiz. Die französischen und englischen Texte können auf der Internetseite des
-Europarates: http://conventions.coe.int eingesehen oder bei der Direktion für Völkerrecht,
-Sektion Staatsverträge, 3003 Bern, bezogen werden.
-a Mittels Schreiben vom 25. März 2015 hat die Schweiz dem Depositar mitgeteilt, dass sie
-die Erklärung gem. Art. 36 und die Vorbehalte gemäss Art. 37 in Anwendung des Artikels 38 des Übereinkommens für weitere drei Jahre in ihrer Gesamtheit aufrechterhält und
-dies vom 1. Juli 2015 bis zum 1. Juli 2018.
+Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme jener
+der Schweiz. Die französischen und englischen Texte können auf der Internetseite des Europarates: http://conventions.coe.int eingesehen oder bei der Direktion für Völkerrecht, Sektion
+Staatsverträge, 3003 Bern, bezogen werden.
+a Mittels Schreiben vom 8. März 2018 hat die Schweiz dem Depositar mitgeteilt, dass sie die
+Erklärung gemäss Art. 36 und die Vorbehalte gemäss Art. 37 in Anwendung des Artikels 38
+des Übereinkommens für weitere drei Jahre in ihrer Gesamtheit aufrechterhält und dies vom
+1. Juli 2018 bis zum 1. Juli 2021 und dies gilt auch in Anwendung des Artikels 9 des Zusatzprotokolls.
 
 Erklärungen
-Schweiz6
+Schweiz5
 Die Schweiz erklärt, dass sie die Taten im Sinne der Artikel 4 und 6 nur insoweit
 bestraft, als das Verhalten der bestochenen Person eine pflichtwidrige oder eine im
 Ermessen stehende Handlung oder Unterlassung bildet.
 
-6
+5
 
 Art. 1 Abs. 2 des BB vom 7. Okt. 2005 (AS 2006 2371).
 
