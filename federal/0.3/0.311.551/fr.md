@@ -4,8 +4,8 @@ sr: "0.311.551"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/368"
 title: "Protocole additionnel du 15 mai 2003 à la Convention pénale sur la corruption"
 lang: "fr"
-version: "2015-11-12"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/368/20151112/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-368-20151112-fr-pdf-a.pdf"
+version: "2018-07-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/368/20180704/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-368-20180704-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,9 +20,9 @@ Approuvé par l’Assemblée fédérale le 7 octobre 20051
 Instrument de ratification déposé par la Suisse le 31 mars 2006
 Entré en vigueur pour la Suisse le 1er juillet 2006
 
-(Etat le 12
+(Etat le 4
 
-novembre 2015)
+juillet 2018)
 
 Les Etats membres du Conseil de l’Europe
 et
@@ -271,14 +271,16 @@ certifiée conforme à chacune des Parties signataires et adhérentes.
 
 Répression de certains délits
 
-Champ d’application le 12 novembre 20153
+Champ d’application le 4 juillet 20183
 Etats parties
 
 Ratification
 
 Albanie
+Allemagne
 Andorre
 Arménie
+Autriche
 Azerbaïdjan*
 Bélarus
 Belgique
@@ -290,6 +292,7 @@ Danemark*
 Espagne*
 Finlande
 France
+Géorgie
 Grèce*
 Hongrie
 Irlande
@@ -307,19 +310,18 @@ Pays-Bas*
 Partie caraïbe (Bonaire,
 Sint Eustatius et Saba)
 Pologne
+Portugal*
 Roumanie
 Royaume-Uni
+Saint-Marin
 Serbie
 Slovaquie
-Slovénie
-Suède*
-Suisse* a
-Turquie
-Ukraine*
 
 15 novembre
+10 mai
 20 février
 9 janvier
+13 décembre
 3 avril
 5 février
 26 février
@@ -331,6 +333,7 @@ Ukraine*
 17 janvier
 24 juin
 25 avril
+10 janvier
 10 juillet
 27 février
 11 juillet
@@ -347,8 +350,10 @@ Ukraine*
 16 novembre
 
 2004
+2017
 2015
 2006
+2013
 2013
 2015
 2009
@@ -360,6 +365,7 @@ Ukraine*
 2011
 2011
 2008
+2014
 2007
 2015
 2005
@@ -376,8 +382,10 @@ Ukraine*
 2005
 
 1er mars
+1er septembre
 1er juin
 1er mai
+1er avril
 1er août
 1er juin
 1er juin
@@ -389,6 +397,7 @@ Ukraine*
 1er mai
 1er octobre
 1er août
+1er mai
 1er novembre
 1er juin
 1er novembre
@@ -405,8 +414,10 @@ Ukraine*
 1er mars
 
 2005
+2017
 2015
 2006
+2014
 2013
 2015
 2009
@@ -418,6 +429,7 @@ Ukraine*
 2011
 2011
 2008
+2014
 2007
 2015
 2005
@@ -435,51 +447,39 @@ Ukraine*
 
 10 octobre
 30 avril
+12 mars
 29 novembre
 9 décembre
+30 août
 9 janvier
 7 avril
-11 octobre
-25 juin
-31 mars
-16 décembre
-27 novembre
 
 2010
 2014
+2015
 2004
 2003
+2016
 2008
 2005
-2004
-2004
-2006
-2014
-2009
 
 10 octobre
 1er août
+1er juillet
 1er mars
 1er février
+1er décembre
 1er mai
 1er août
-1er février
-1er février
-1er juillet
-1er avril
-1er mars
 
 2010
 2014
+2015
 2005
 2005
+2016
 2008
 2005
-2005
-2005
-2006
-2015
-2010
 
 3
 
@@ -487,7 +487,7 @@ Ukraine*
 
 Entrée en vigueur
 
-RO 2006 2398, 2008 4061, 2012 467, 2013 2079, 2015 5949.
+RO 2006 2393, 2008 4061, 2012 467, 2013 2079, 2015 5949, 2018 2701.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (www.dfae.admin.ch/traites).
 
@@ -499,17 +499,45 @@ Etats parties
 
 Ratification
 
+Slovénie
+Suède*
+Suisse* a
+Turquie
+Ukraine*
+
+11 octobre
+25 juin
+31 mars
+16 décembre
+27 novembre
+
 Entrée en vigueur
+
+2004
+2004
+2006
+2014
+2009
+
+1er février
+1er février
+1er juillet
+1er avril
+1er mars
+
+2005
+2005
+2006
+2015
+2010
 
 * Réserves et déclarations.
 Les réserves et déclarations, à l’exception de celles de la Suisse, ne sont pas publiées au
-RO. Les textes en français et en anglais peuvent être consultées à l’adresse du site Internet
-du Conseil de l’Europe: http://conventions.coe.int ou obtenus à la Direction du droit
+RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet
+du Conseil de l’Europe: www.coe.int/fr/web/conventions ou obtenus à la Direction du droit
 international public (DDIP), Section des traités internationaux, 3003 Berne.
-a Par lettre du 25 mars 2015, la Suisse a confirmé au dépositaire qu’elle maintient sa
-declaration selon art. 36 et ses réserves selon art. 37, en application de l’art. 38 de la
-Convention dans leur intégralité pour une nouvelle période de 3 ans, soit du 1er juillet 2015
-au 1er juillet 2018..
+a Par lettre du 8 mars 2018, la Suisse a confirmé au dépositaire qu’elle maintient sa déclaration selon l’art. 36 et ses réserves selon l’art. 37, en application de l’art. 38 de la Convention dans leur intégralité pour une nouvelle période de 3 ans, soit du 1er juillet 2018 au
+1er juillet 2021, et ceci vaut également en application de l’art. 9 du Protocole additionnel.
 
 Déclaration
 Suisse4
