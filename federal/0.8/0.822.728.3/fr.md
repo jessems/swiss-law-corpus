@@ -4,8 +4,8 @@ sr: "0.822.728.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2015/251"
 title: "Convention n<sup>o</sup> 183 du 15 juin 2000 sur la protection de la maternité, 2000"
 lang: "fr"
-version: "2015-06-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/251/20150604/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2015-251-20150604-fr-pdf-a.pdf"
+version: "2018-07-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/251/20180706/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2015-251-20180706-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approuvée par l’Assemblée fédérale le 14 décembre 20121
 Instrument de ratification déposé par la Suisse le 4 juin 2014
 Entrée en vigueur pour la Suisse le 4 juin 2015
 
-(Etat le 4 juin 2015)
+(Etat le 6 juillet 2018)
 
 Préambule
 La Conférence générale de l’Organisation internationale du Travail,
@@ -334,19 +334,13 @@ Les versions française et anglaise du texte de la présente Convention font ég
 foi.
 (Suivent les signatures)
 
-Champ d’application le 20 avril 20157
-
-7
-
 8
-
-Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(www.dfae.admin.ch/traites).
 
 0.822.728.3
 
 Protection de la maternité. Conv. n° 183
 
+Champ d’application le 6 juillet 20187
 Etats parties
 
 Ratification
@@ -373,8 +367,11 @@ Mali
 Maroc
 Moldova
 Monténégro
+Norvège
 Pays-Bas
+Pérou
 Portugal
+République dominicaine
 Roumanie
 Serbie
 Slovaquie
@@ -403,13 +400,18 @@ Suisse
 13 avril
 28 août
 19 avril
+9 novembre
 15 janvier
+9 mai
 8 novembre
+9 février
 23 octobre
 31 août
 12 décembre
 1er mars
 4 juin
+
+7
 
 Entrée en vigueur
 
@@ -435,8 +437,11 @@ Entrée en vigueur
 2011
 2006
 2012
+2015
 2009
+2016
 2012
+2016
 2002
 2010
 2000
@@ -465,8 +470,11 @@ Entrée en vigueur
 13 avril
 28 août
 19 avril
+9 novembre
 15 janvier
+9 mai
 8 novembre
+9 février
 23 octobre
 31 août
 7 février
@@ -495,13 +503,20 @@ Entrée en vigueur
 2012
 2007
 2013
+2016
 2010
+2017
 2013
+2017
 2003
 2011
 2002
 2011
 2015
+
+RO 2015 1233, 2018 2787.
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(www.dfae.admin.ch/traites).
 
 9
 
