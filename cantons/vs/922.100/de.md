@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "922.100"
 title: "Ausführungsreglement zum Jagdgesetz"
 lang: "de"
-version: "2016-07-08"
-source: "https://lex.vs.ch/api/fr/texts_of_law/922.100/versions/2217/show_as_json"
+version: "2018-07-06"
+source: "https://lex.vs.ch/api/fr/texts_of_law/922.100/versions/2454/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18797"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ausführungsreglement zum Jagdgesetz
 
-vom 22.06.2016 (Stand 08.07.2016)
+vom 22.06.2016 (Stand 06.07.2018)
 
 Der Staatsrat des Kantons Wallis
 
@@ -247,6 +247,18 @@ beschliesst:
 
 <sup>1</sup> Das Jagdpatent ist persönlich und unübertragbar. Es muss alle Angaben enthalten aus denen hervorgeht, dass der Inhaber wirklich die jagdberechtigte Person ist und bezeichnen, welche Art Patent diese gelöst hat.
 
+###### Art. 22a \*
+
+<sup>1</sup> Die Gästekarte ist persönlich und nicht übertragbar.
+
+<sup>2</sup> Ein einladender Jäger darf höchstens eine Gästekarte pro Jagdsaison beantragen.
+
+<sup>3</sup> Der gleiche Jäger darf nur einmal pro Jahr eingeladen werden.
+
+<sup>4</sup> Die Gästekarte erlaubt die Teilnahme an der Jagd an zwei aufeinander folgenden oder zeitlich getrennten Tagen ausserhalb der ersten drei Tage der Hochjagd.
+
+<sup>5</sup> Die zuständige Dienststelle kann die Abgabe von Gästekarten in ihrer jährlichen Gesamtanzahl und nach Anzahl und Art der jagdbaren Wildtiere und der Anzahl Patentnehmer beschränken.
+
 ###### Art. 23 Ständige Weiterbildung
 
 <sup>1</sup> Der Patentinhaber erhält jährlich als Mittel zur Weiterbildung die Fachzeitschrift seines Verbandes. Der Abonnementspreis dieser Zeitung ist im Jagdpatentpreis inbegriffen.
@@ -416,7 +428,7 @@ beschliesst:
 
 ###### Art. 40 Geschütztes Wild
 
-<sup>1</sup> Unter Vorbehalt gegenteiliger Bestimmungen im 5-Jahresbeschluss oder Nachtrag sind folgende Tiere geschützt: das Muffelwild, melke Gäms- und Rehgeissen, Gäms- und Rehkitze, das Murmeltierkätzchen und melke Bachen.
+<sup>1</sup> Unter Vorbehalt gegenteiliger Bestimmungen im 5-Jahresbeschluss oder Nachtrag sind folgende Tiere geschützt: das Muffelwild, melke Gäms- und Rehgeissen, Gämskitze, das Murmeltierkätzchen, melke Bachen sowie Rotwild das einen Halsbandsender trägt. \*
 
 ###### Art. 41 Abschuss von geschütztem oder nicht erlaubtem Wild
 
@@ -467,9 +479,19 @@ beschliesst:
 
 ###### Art. 46 Verkauf von Wildbret; Fleischschau
 
-<sup>1</sup> Alles Wildbret, welches an Metzger oder Dritte verkauft wird, untersteht der Fleischschau des Standortes. Diese Fleischschau ist obligatorisch für das Wildbret vom Wildschwein, auch wenn es zu persönlichem Gebrauch verwendet wird (Trichinenträger).
+<sup>1</sup> Alles erlegte Schalenwild, das nicht in den Räumen des Jägers zerlegt und verwertet wird, muss durch eine fachkundige Person kontrolliert und mit einer Kontrollmarke versehen werden sowie von einer Bescheinigung für die Abgabe als Lebensmittel (nachfolgend: Begleitschein Wild) begleitet sein. \*
 
-<sup>2</sup> Für alles durch Private, Wirte oder Geschäfte eingeführte Wildbret ist auf Verlangen der Jagdpolizei dessen Herkunft nachzuweisen.
+<sup>2</sup> Die Jäger, welche ihre Ausbildung und ihr Jagdexamen im Kanton Wallis absolviert haben, gelten als fachkundige Personen. Sie sind berechtigt die Kontrollen durchzuführen, die Kontrollmarken anzubringen und den Begleitschein Wild auszustellen. \*
+
+<sup>3</sup> Für die Gämsen gelten die Bracelets als Kontrollmarken. Für das übrige Schalenwild können die Kontrollmarken auf den Kontrollposten oder direkt beim Wildhüter bezogen werden. \*
+
+<sup>4</sup> Das Formular für den Begleitschein Wild kann von der Webseite der Dienststelle heruntergeladen werden. Es steht ebenfalls auf den Kontrollposten zur Verfügung. \*
+
+<sup>5</sup> Bei Schwarzwild ist in allen Fällen eine Trichinen Untersuchung obligatorisch. Diese ist in jedem Fall durchzuführen, auch wenn durch die fachkundige Person bei der Untersuchung des Wildschweins keine Auffälligkeiten festgestellt werden. \*
+
+<sup>6</sup> Die fachkundige Person entnimmt die Trichinenprobe und sendet diese zur Untersuchung ins Labor ein. \*
+
+<sup>7</sup> Für alles durch Private, Wirte oder Geschäfte eingeführte Wildbret ist auf Verlangen der Jagdpolizei dessen Herkunft nachzuweisen. \*
 
 ###### Art. 47 Kontrollbüchlein
 
@@ -611,9 +633,27 @@ CSW BO/Abl. 28/2016
 | Beschluss | Inkrafttreten | Element | Änderung | Quelle Publikation |
 |---|---|---|---|---|
 | 22.06.2016 | 08.07.2016 | Erlass | Erstfassung | BO/Abl. 28/2016 |
+| 20.06.2018 | 06.07.2018 | Art. 22a | eingefügt | BO/Abl. 27/2018 |
+| 20.06.2018 | 06.07.2018 | Art. 40 Abs. 1 | geändert | BO/Abl. 27/2018 |
+| 20.06.2018 | 06.07.2018 | Art. 46 Abs. 1 | geändert | BO/Abl. 27/2018 |
+| 20.06.2018 | 06.07.2018 | Art. 46 Abs. 2 | geändert | BO/Abl. 27/2018 |
+| 20.06.2018 | 06.07.2018 | Art. 46 Abs. 3 | eingefügt | BO/Abl. 27/2018 |
+| 20.06.2018 | 06.07.2018 | Art. 46 Abs. 4 | eingefügt | BO/Abl. 27/2018 |
+| 20.06.2018 | 06.07.2018 | Art. 46 Abs. 5 | eingefügt | BO/Abl. 27/2018 |
+| 20.06.2018 | 06.07.2018 | Art. 46 Abs. 6 | eingefügt | BO/Abl. 27/2018 |
+| 20.06.2018 | 06.07.2018 | Art. 46 Abs. 7 | eingefügt | BO/Abl. 27/2018 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
 |---|---|---|---|---|
 | Erlass | 22.06.2016 | 08.07.2016 | Erstfassung | BO/Abl. 28/2016 |
+| Art. 22a | 20.06.2018 | 06.07.2018 | eingefügt | BO/Abl. 27/2018 |
+| Art. 40 Abs. 1 | 20.06.2018 | 06.07.2018 | geändert | BO/Abl. 27/2018 |
+| Art. 46 Abs. 1 | 20.06.2018 | 06.07.2018 | geändert | BO/Abl. 27/2018 |
+| Art. 46 Abs. 2 | 20.06.2018 | 06.07.2018 | geändert | BO/Abl. 27/2018 |
+| Art. 46 Abs. 3 | 20.06.2018 | 06.07.2018 | eingefügt | BO/Abl. 27/2018 |
+| Art. 46 Abs. 4 | 20.06.2018 | 06.07.2018 | eingefügt | BO/Abl. 27/2018 |
+| Art. 46 Abs. 5 | 20.06.2018 | 06.07.2018 | eingefügt | BO/Abl. 27/2018 |
+| Art. 46 Abs. 6 | 20.06.2018 | 06.07.2018 | eingefügt | BO/Abl. 27/2018 |
+| Art. 46 Abs. 7 | 20.06.2018 | 06.07.2018 | eingefügt | BO/Abl. 27/2018 |
