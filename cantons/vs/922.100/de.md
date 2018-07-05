@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "922.100"
 title: "Ausführungsreglement zum Jagdgesetz"
 lang: "de"
-version: "2016-07-08"
-source: "https://www.lexfind.ch/tolv/94918/de"
+version: "2018-07-06"
+source: "https://www.lexfind.ch/tolv/94921/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18797"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 922.100
 
 Ausführungsreglement zum Jagdgesetz
-vom 22.06.2016 (Stand 08.07.2016)
+vom 22.06.2016 (Stand 06.07.2018)
 
 Der Staatsrat des Kantons Wallis
 eingesehen den Artikel 53 Absatz 2 der Kantonsverfassung;
@@ -499,6 +499,27 @@ Das Jagdpatent ist persönlich und unübertragbar. Es muss alle Angaben
 enthalten aus denen hervorgeht, dass der Inhaber wirklich die jagdberechtigte Person ist und bezeichnen, welche Art Patent diese gelöst hat.
 1
 
+Art. 22a *
+1
+
+Die Gästekarte ist persönlich und nicht übertragbar.
+
+Ein einladender Jäger darf höchstens eine Gästekarte pro Jagdsaison beantragen.
+2
+
+3
+
+Der gleiche Jäger darf nur einmal pro Jahr eingeladen werden.
+
+Die Gästekarte erlaubt die Teilnahme an der Jagd an zwei aufeinander folgenden oder zeitlich getrennten Tagen ausserhalb der ersten drei Tage der
+Hochjagd.
+4
+
+Die zuständige Dienststelle kann die Abgabe von Gästekarten in ihrer
+jährlichen Gesamtanzahl und nach Anzahl und Art der jagdbaren Wildtiere
+und der Anzahl Patentnehmer beschränken.
+5
+
 Art. 23
 
 Ständige Weiterbildung
@@ -511,6 +532,9 @@ Der Patentinhaber, der eine Jagdwaffe benutzt, muss dies sicher und
 ohne Selbst- oder Fremdgefährdung tun können; um diese Fähigkeit zu beweisen, muss er mindestens alle drei Jahre an einem organisierten Wiederholungsschiessen teilnehmen.
 2
 
+9
+
+922.100
 Die Dienststelle legt nach Anhörung des Kantonalen Walliser Jägerverbandes (WKJV) die Modalitäten dieses Schiessens fest.
 3
 
@@ -527,9 +551,6 @@ Ausserkantonale Schiessnachweise werden anerkannt, sofern diese den
 Mindestanforderungen des kantonalen Nachweises entsprechen.
 6
 
-9
-
-922.100
 Art. 24
 
 Kontrolle
@@ -569,6 +590,9 @@ Der 5-Jahresbeschluss legt ebenfalls das Datum der Jagderöffnung für
 das erste Jahr des jeweils folgenden Beschlusses fest.
 3
 
+10
+
+922.100
 Art. 27
 
 Jagdwaffen
@@ -587,9 +611,6 @@ Das Kaliber der Schrotwaffen beträgt 12 bis 20. Diese ein- oder zweiläufigen W
 Kleinkalibrige einschüssige Kugelwaffen sowie gemischte Waffen desselben Kugelkalibers sind für die Fuchspassjagd (Patent E) gestattet.
 4
 
-10
-
-922.100
 Der Staatsrat kann vorschreiben, dass die Jagdwaffen durch eine von ihm
 bestimmte Instanz kontrolliert und markiert werden.
 5
@@ -630,6 +651,9 @@ Meter. Beim Schätzen der Schussdistanzen wird ein Schätzfehler von
 höchstens zehn Prozent toleriert.
 1
 
+11
+
+922.100
 Ferner darf kein Wild näher als 100 Meter von einer bewohnten Ansiedlung, einem Friedhof, einem Sportplatz oder einem anderen öffentlichen Erholungspark erlegt werden. Dieselbe Sicherheitsdistanz gilt für das Beziehen von Jagdposten.
 2
 
@@ -650,9 +674,6 @@ Das Mitführen und Verwenden von Funkgeräten ist verboten.
 
 Das Mitführen eines Mobiltelefons ist gestattet.
 
-11
-
-922.100
 Optische Geräte wie Ferngläser, Fernrohre, Zielfernrohre oder Distanzmesser sind gestattet. Das Mitführen oder Verwenden von Geräten zum
 Beleuchten der Ziele wie etwa Infrarotgeräte oder Restlichtverstärker ist
 während der Jagdausübung verboten.
@@ -688,12 +709,16 @@ Hund der zugelassenen Kategorien benützen und zwar:
 
 a)
 b)
-c)
-d)
+12
 
 für die Niederjagd alle Hundearten, die als Jagdhunde zugelassen
 sind;
 für die Jagd auf Federwild einen Vorstehhund;
+
+922.100
+c)
+d)
+
 für die Jagd auf Haarraubwild einen Dackel oder Terrier;
 für die Jagd auf Wasserwild, einen Hund, der aus dem Wasser apportiert.
 
@@ -705,9 +730,6 @@ Alle eingesetzten Jagdhunde müssen so ausgebildet sein, dass sie die
 Fähigkeiten besitzen, die die jeweilige Jagdart erfordert.
 3
 
-12
-
-922.100
 Auf schriftlichen Bericht eines Wildhüters kann die Dienststelle die Verwendung eines offensichtlich ungeeigneten Hundes verbieten. Gegebenenfalls kann dieses Verbot aufgehoben werden, wenn dessen Besitzer ein
 entsprechendes Attest über eine bestandene Prüfung, die die Geeignetheit
 bezeugt, vorlegt.
@@ -746,6 +768,9 @@ Transport von Jagdhunden
 Der Transport von Hunden mittels Motorfahrzeugen untersteht der Tierschutzgesetzgebung.
 1
 
+13
+
+922.100
 Art. 33
 1
 
@@ -765,9 +790,7 @@ haben und danach im selben Rhythmus, mindestens alle drei Jahre,
 oder
 den Nachweis einer bestandenen Prüfung und einer regelmässigen
 erfolgreichen Nachsuchenpraxis auf verletztes Wild erbringen.
-13
 
-922.100
 Von der Dienststelle anerkannt werden neben der Prüfung des Kantonalverbandes (WKJV) alle Schweissprüfungen, welche den Anforderungen, die
 im Reglement der TKJ über Schweissprüfungen enthalten sind und von
 TKJ anerkannten Vereinen durchgeführt werden, entsprechen.
@@ -798,10 +821,13 @@ Fällen erfolgen und muss in jedem Fall vorgängig dem Berufswildhüter mitgetei
 Art. 34
 1
 
+14
+
 Jagd an Sonn- und Feiertagen
 
 An Sonntagen und offiziellen Feiertagen ist die Jagd verboten.
 
+922.100
 Art. 35
 
 Schontage
@@ -817,23 +843,19 @@ Für die Jagd auf Raub- und Wasserwild gibt es keine Schontage.
 Art. 36
 1
 
+Jagd während der Nacht
+
 Ausgenommen für die Raubwildjagd, ist die Jagd zur Nachtzeit verboten:
 
 a)
 b)
 c)
-14
-
-Jagd während der Nacht
+d)
+e)
 
 im September von 20.30 Uhr bis 06.30 Uhr;
 vom 1. bis 15. Oktober von 20 Uhr bis 06.45 Uhr;
 vom 16. bis 31. Oktober von 19 Uhr bis 07.30 Uhr;
-
-922.100
-d)
-e)
-
 vom 1. November bis 30. November von 18 Uhr bis 7 Uhr;
 vom 1. Dezember bis 15. Februar von 18 Uhr bis 8 Uhr.
 
@@ -869,13 +891,17 @@ Das Auslegen von Futter oder anderen Locksubstanzen zum Anlocken,
 zur Lokalisierung oder Stabilisierung des Wildes ist verboten, ausgenommen für die Ausübung der Jagd auf Raubwild.
 1
 
+15
+
+922.100
 Art. 40
 
 Geschütztes Wild
 
 Unter Vorbehalt gegenteiliger Bestimmungen im 5-Jahresbeschluss oder
 Nachtrag sind folgende Tiere geschützt: das Muffelwild, melke Gäms- und
-Rehgeissen, Gäms- und Rehkitze, das Murmeltierkätzchen und melke Bachen.
+Rehgeissen, Gämskitze, das Murmeltierkätzchen, melke Bachen sowie
+Rotwild das einen Halsbandsender trägt. *
 1
 
 Art. 41
@@ -887,9 +913,6 @@ verpflichtet, dieses unverzüglich zu melden und persönlich dem Wildhüter
 oder auf dem nächstgelegenen Kontrollposten vorzuzeigen und sofern erforderlich mit dem nötigen Bracelet zu versehen.
 1
 
-15
-
-922.100
 Er hat die nötigen Vorkehrungen zu treffen, damit das Wildbret erhalten
 und das Wildtier identifizierbar bleibt. Der Jäger, der dieser Bestimmung
 nicht Folge leistet, der versucht das Wild zu seinen Gunsten zu unterschlagen, es freiwillig an Ort und Stelle belässt, es verstümmelt, damit es nicht
@@ -908,11 +931,6 @@ d)
 e)
 
 f)
-g)
-
-h)
-i)
-j)
 
 16
 
@@ -923,12 +941,24 @@ von 180 Franken und die Trophäe wird ab einer Schlauchlänge von
 23 Zentimetern konfisziert;
 bei einer melken Rehgeiss während der Hochjagd durch den Inhaber
 des Patentes A+B oder G: Pauschalbetrag von 200 Franken;
-beim Abschuss einer Rehgeiss während der Rehkitzjagd einen Pauschalbe trag von 180 Franken und einen Betrag von 200 Franken für
-eine melke Geiss;
+beim Abschuss einer Rehgeiss während der Rehkitzjagd einen
+Pauschalbe trag von 180 Franken und einen Betrag von 200 Franken
+für eine melke Geiss;
 bei einem Rehkitz während der Hochjagd durch den Inhaber des Patentes A+B oder G bezahlt der Jäger einen Pauschalbetrag von 180
 Franken;
 bei einer dritten nicht erlaubten Hirschkuh/Schmaltier während der
 Hochjagd: Pauschalbetrag von 500 Franken;
+
+922.100
+g)
+
+h)
+i)
+j)
+
+k)
+l)
+
 der Abschuss eines Spiessers, dessen Gewicht und durchschnittliche
 Geweihlänge oberhalb der für den geringen Spiesser festgelegten Limiten liegt und sofern bereits ein anderer männlicher Hirsch oder ein
 geringer Spiesser erlegt wurde, wird wie folgt sanktioniert: Busse von
@@ -938,11 +968,6 @@ bei einer melken Bache: Pauschalbetrag von 250 Franken;
 in allen anderen Fällen wird für den Abschuss eines geschützten oder
 nicht erlaubten Wildes eine Busse ausgesprochen und der Jäger bezahlt zusätzlich für das erlegte Wild den vom Staatsrat festgesetzten
 Fleischwert (Tier ausgeworfen im Fell);
-
-922.100
-k)
-l)
-
 bei den mit Busse geahndeten Fällen, ausser bei den Spiessern, wird
 die Trophäe beim Vorzeigen des Wildes direkt beschlagnahmt;
 der Jäger ist in allen vorgenannten Fällen verpflichtet, das von ihm erlegte Tier zu den vorgenannten Bedingungen zu übernehmen.
@@ -975,6 +1000,9 @@ Alle Hirsche, Rehe, Wildschweine und Gämsen müssen gemäss den im
 Beschluss oder Nachtrag enthaltenen Bestimmungen vorgezeigt werden.
 1
 
+17
+
+922.100
 Art. 45
 
 Transport von Waffen
@@ -995,9 +1023,6 @@ Waffen müssen während der Verschiebung mit einem Fahrzeug entladen
 sein und im Wageninneren in einem Schutzüberzug oder aber im Kofferraum transportiert werden.
 4
 
-17
-
-922.100
 Die Tatsache, Inhaber von mehreren Patentarten zu sein, erlaubt es nicht,
 gleichzeitig zwei unterschiedliche Waffentypen (Büchse und Flinte) mit sich
 zu führen.
@@ -1007,15 +1032,41 @@ Art. 46
 
 Verkauf von Wildbret; Fleischschau
 
-Alles Wildbret, welches an Metzger oder Dritte verkauft wird, untersteht
-der Fleischschau des Standortes. Diese Fleischschau ist obligatorisch für
-das Wildbret vom Wildschwein, auch wenn es zu persönlichem Gebrauch
-verwendet wird (Trichinenträger).
+Alles erlegte Schalenwild, das nicht in den Räumen des Jägers zerlegt
+und verwertet wird, muss durch eine fachkundige Person kontrolliert und
+mit einer Kontrollmarke versehen werden sowie von einer Bescheinigung
+für die Abgabe als Lebensmittel (nachfolgend: Begleitschein Wild) begleitet
+sein. *
 1
 
-Für alles durch Private, Wirte oder Geschäfte eingeführte Wildbret ist auf
-Verlangen der Jagdpolizei dessen Herkunft nachzuweisen.
+Die Jäger, welche ihre Ausbildung und ihr Jagdexamen im Kanton Wallis
+absolviert haben, gelten als fachkundige Personen. Sie sind berechtigt die
+Kontrollen durchzuführen, die Kontrollmarken anzubringen und den Begleitschein Wild auszustellen. *
 2
+
+Für die Gämsen gelten die Bracelets als Kontrollmarken. Für das übrige
+Schalenwild können die Kontrollmarken auf den Kontrollposten oder direkt
+beim Wildhüter bezogen werden. *
+3
+
+Das Formular für den Begleitschein Wild kann von der Webseite der
+Dienststelle heruntergeladen werden. Es steht ebenfalls auf den Kontrollposten zur Verfügung. *
+4
+
+Bei Schwarzwild ist in allen Fällen eine Trichinen Untersuchung obligatorisch. Diese ist in jedem Fall durchzuführen, auch wenn durch die fachkundige Person bei der Untersuchung des Wildschweins keine Auffälligkeiten
+festgestellt werden. *
+5
+
+18
+
+922.100
+Die fachkundige Person entnimmt die Trichinenprobe und sendet diese
+zur Untersuchung ins Labor ein. *
+6
+
+Für alles durch Private, Wirte oder Geschäfte eingeführte Wildbret ist auf
+Verlangen der Jagdpolizei dessen Herkunft nachzuweisen. *
+7
 
 Art. 47
 
@@ -1044,13 +1095,10 @@ aus.
 Art. 48
 1
 
-18
-
 Streunende Katzen
 
 Einzig Wildschutzorgane sind ermächtigt, streunende Katzen zu erlegen.
 
-922.100
 Art. 49
 
 Beschlüsse und Nachträge
@@ -1060,6 +1108,9 @@ sowie in den Spezialbeschlüssen die Bestimmungen über die Ausübung der
 Jagd fest.
 1
 
+19
+
+922.100
 4 Wildschäden
 Art. 50
 
@@ -1105,9 +1156,6 @@ Die Herabsetzung beträgt im Prinzip mindestens 20 und höchstens 80
 Prozent.
 2
 
-19
-
-922.100
 Art. 52
 
 Aufhebung der Entschädigung
@@ -1120,12 +1168,17 @@ Wer durch grobes Verschulden nicht die angemessenen Vorbeugungsmassnahmen trifft
 Eines groben Verschuldens macht sich insbesondere schuldig, wer:
 
 a)
+
+20
+
+es unterlässt, Vorsichtsmassnahmen zu treffen, die sich unter denselben Umständen jeder vernünftigen Person aufgedrängt hätten;
+
+922.100
 b)
 
 c)
 d)
 
-es unterlässt, Vorsichtsmassnahmen zu treffen, die sich unter denselben Umständen jeder vernünftigen Person aufgedrängt hätten;
 es unterlässt, Massnahmen zu treffen, die ihm die Dienststelle oder
 ein Wildschutzorgan empfiehlt, sofern ein vernünftiges Verhältnis zwischen den effektiven Kosten dieser Massnahmen und der Höhe des
 vorzubeugenden Schadens besteht;
@@ -1158,9 +1211,6 @@ Kantonaler Fonds
 Ein jährlicher Minimalbetrag von 25 Franken pro Patent wird vom Patentpreis entnommen.
 1
 
-20
-
-922.100
 5 Allgemeine Bestimmungen
 Art. 55
 
@@ -1171,6 +1221,9 @@ für die Jagd auf Stein- und Gämswild fest. Die Verwaltungskosten und Entscheid
 Wallis wohnhaften Antragsteller gilt ein vom Staatsrat festgesetzter ermässigter Tarif.
 1
 
+21
+
+922.100
 Die Dienststelle ist berechtigt, den Abschusspreis der erlegten Tiere zu
 senken, wenn die Trophäen schlecht veranlagt oder beschädigt sind.
 2
@@ -1205,9 +1258,6 @@ b)
 während der Jagdperiode: jede für die entsprechende Jagd nicht bewilligte Schusswaffe;
 ausserhalb der Jagdperiode: jede Schusswaffe.
 
-21
-
-922.100
 Art. 58
 
 Art von Zäunen
@@ -1230,6 +1280,9 @@ einen oder anderen Banngebietes abändern.
 Bei Nichtübereinstimmung zwischen dem Text des Banngebietsbeschlusses und dem Kartenauszug ist der Text massgebend.
 3
 
+22
+
+922.100
 4
 
 Bei der Festlegung der Perimeter sind zu berücksichtigen:
@@ -1263,7 +1316,11 @@ d)
 e)
 
 f)
-22
+g)
+h)
+i)
+
+j)
 
 das nicht sofortige Eintragen oder Markieren von erlegtem Wild;
 der Austausch von Markierungsbracelets;
@@ -1273,14 +1330,6 @@ das Unterlassen der Nachsuche eines beschossenen und nicht an Ort
 und Stelle liegenden Wildtieres sowie das nicht Beiziehen eines
 Schweisshundes beim Vorliegen von Pirschzeichen;
 das Überschreiten der maximalen Schussdistanzen;
-
-922.100
-g)
-h)
-i)
-
-j)
-
 das unerlaubte Benutzen eines Motorfahrzeugs im Wiederholungsfall;
 Drohungen oder tätliche Angriffe gegenüber anderen Jägern während
 der Jagdausübung;
@@ -1289,6 +1338,9 @@ Umgang mit Jagdwaffen während der Jagdausübung, insbesondere
 betreffend Kugelfang, Sichtbereich und Identifikation des Jagdobjektes;
 die Nichtbeachtung der Vorschriften über die Nachsuche von verletztem Wild.
 
+23
+
+922.100
 Art. 61
 
 Aufhebung
@@ -1304,44 +1356,134 @@ Das vorliegende Reglement tritt mit seiner Veröffentlichung im Amtsblatt in
 Kraft.
 1
 
-23
+24
 
 922.100
 
 Änderungstabelle - Nach Beschluss
 Beschluss
 22.06.2016
-
-24
+20.06.2018
+20.06.2018
+20.06.2018
+20.06.2018
+20.06.2018
+20.06.2018
+20.06.2018
+20.06.2018
+20.06.2018
 
 Inkrafttreten
 08.07.2016
+06.07.2018
+06.07.2018
+06.07.2018
+06.07.2018
+06.07.2018
+06.07.2018
+06.07.2018
+06.07.2018
+06.07.2018
 
 Element
 Erlass
+Art. 22a
+Art. 40 Abs. 1
+Art. 46 Abs. 1
+Art. 46 Abs. 2
+Art. 46 Abs. 3
+Art. 46 Abs. 4
+Art. 46 Abs. 5
+Art. 46 Abs. 6
+Art. 46 Abs. 7
 
 Änderung
 Erstfassung
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
 
 Quelle Publikation
 BO/Abl. 28/2016
+BO/Abl. 27/2018
+BO/Abl. 27/2018
+BO/Abl. 27/2018
+BO/Abl. 27/2018
+BO/Abl. 27/2018
+BO/Abl. 27/2018
+BO/Abl. 27/2018
+BO/Abl. 27/2018
+BO/Abl. 27/2018
+
+25
 
 922.100
 
 Änderungstabelle - Nach Artikel
 Element
 Erlass
+Art. 22a
+Art. 40 Abs. 1
+Art. 46 Abs. 1
+Art. 46 Abs. 2
+Art. 46 Abs. 3
+Art. 46 Abs. 4
+Art. 46 Abs. 5
+Art. 46 Abs. 6
+Art. 46 Abs. 7
+
+26
 
 Beschluss
 22.06.2016
+20.06.2018
+20.06.2018
+20.06.2018
+20.06.2018
+20.06.2018
+20.06.2018
+20.06.2018
+20.06.2018
+20.06.2018
 
 Inkrafttreten
 08.07.2016
+06.07.2018
+06.07.2018
+06.07.2018
+06.07.2018
+06.07.2018
+06.07.2018
+06.07.2018
+06.07.2018
+06.07.2018
 
 Änderung
 Erstfassung
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
 
 Quelle Publikation
 BO/Abl. 28/2016
-
-25
+BO/Abl. 27/2018
+BO/Abl. 27/2018
+BO/Abl. 27/2018
+BO/Abl. 27/2018
+BO/Abl. 27/2018
+BO/Abl. 27/2018
+BO/Abl. 27/2018
+BO/Abl. 27/2018
+BO/Abl. 27/2018

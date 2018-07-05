@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "922.100"
 title: "Ausführungsreglement zum Jagdgesetz"
 lang: "fr"
-version: "2016-07-08"
-source: "https://www.lexfind.ch/tolv/94918/fr"
+version: "2018-07-06"
+source: "https://www.lexfind.ch/tolv/94921/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18797"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Règlement
 d'exécution de la loi sur la chasse
-du 22.06.2016 (état 08.07.2016)
+du 22.06.2016 (état 06.07.2018)
 
 Le Conseil d'Etat du canton du Valais
 vu l'article 53 alinéa 2 de la Constitution cantonale;
@@ -517,6 +517,26 @@ Le permis de chasse est personnel et incessible. Il doit contenir tous les
 éléments attestant que son porteur est bien la personne autorisée à chasser et préciser le genre de permis qu'elle a pris.
 1
 
+Art. 22a * Carte d'invité
+1
+
+La carte d’invité est personnelle et incessible.
+
+Le chasseur titulaire du permis valaisan ne peut solliciter qu’une seule
+carte d’invité par année.
+2
+
+Le chasseur hôte ne peut bénéficier que d’une seule carte d’invité par année.
+3
+
+La carte d’invité permet de chasser durant deux journées consécutives ou
+dissociées, à l’exclusion des trois premiers jours de la chasse haute.
+4
+
+Le nombre de cartes d’invité annuellement délivrées peut être fixé par le
+service en fonction des plans de chasse adoptés pour les différentes espèces concernées, et du nombre de preneurs de permis.
+5
+
 Art. 23
 
 Formation continue
@@ -530,6 +550,9 @@ Le preneur de permis qui utilise une carabine ou un fusil doit être en me sure 
 pour autrui; afin de justifier de ses capacités, il est tenu de participer au minimum à un exercice périodique de tir, chaque trois ans.
 2
 
+9
+
+922.100
 La FVSC entendue, le service fixe les modalités des exercices périodiques d'entente avec la Fédération valaisanne des sociétés de chasse
 (FVSC).
 3
@@ -545,9 +568,6 @@ Les attestations validant la réussite de l'exercice périodique de tir dans un
 autre canton sont reconnues pour autant que les exigences minimales correspondent à celles fixées par le canton du Valais.
 6
 
-9
-
-922.100
 Art. 24
 
 Contrôle
@@ -586,6 +606,9 @@ L'arrêté quinquennal mentionne également la date d'ouverture du permis
 A pour la première année du quinquennat suivant.
 3
 
+10
+
+922.100
 Art. 27
 
 Armes de chasse
@@ -607,9 +630,6 @@ d'un calibre identique sont autorisés lors de la chasse au renard à l'affût
 (permis E).
 4
 
-10
-
-922.100
 Le Conseil d'Etat peut ordonner le contrôle et le poinçonnage des armes
 de chasse par l'instance qu'il désigne.
 5
@@ -649,6 +669,9 @@ plus de 250 mètres et la marmotte à une distance de plus de 150 mètres.
 La distance de 40 mètres est un maximum pour le tir à grenaille. Une er reur d'estimation des distances de tir d'au maximum dix pourcent est tolérée.
 1
 
+11
+
+922.100
 En outre, aucun gibier ne peut être abattu à moins de 100 mètres d'une
 habitation, d'un cimetière, d'un terrain de sport ou d'un autre terrain d'agrément public. Une distance identique de sécurité est à conserver pour l'utilisation d'un poste de chasse.
 2
@@ -667,9 +690,6 @@ La détention et l'utilisation d'un poste de radio sont interdites.
 
 La détention d'un téléphone portable est autorisée.
 
-11
-
-922.100
 Les instruments d'optique tels que les jumelles, longues-vues, lunettes de
 visée et télémètres sont autorisés. L'utilisation ou le transport d'appareils
 permettant d'éclairer la cible, tels que les systèmes infrarouges ou les amplificateurs de lumière sont interdits lors de l'exercice de la chasse.
@@ -698,6 +718,9 @@ autres exigences légales en la matière (forêt, aménagement du territoire,
 règlements communaux, etc.).
 11
 
+12
+
+922.100
 Art. 30
 
 Chiens autorisés
@@ -725,9 +748,6 @@ disposer de toutes les aptitudes nécessaires à l'exercice de la chasse pour
 laquelle il est engagé.
 3
 
-12
-
-922.100
 Sur rapport écrit d'un garde-chasse professionnel, le service peut interdire
 l'utilisation d'un chien manifestement inapte; le cas échéant cette interdiction peut être levée dès que le propriétaire de l'animal pourra attester de la
 réussite d'une épreuve confirmant l'aptitude du chien concerné.
@@ -767,6 +787,9 @@ Le transport de chiens au moyen d'un véhicule à moteur est soumis aux
 dispositions de la législation sur la protection des animaux.
 1
 
+13
+
+922.100
 Art. 33
 
 Chien de rouge, liste officielle et utilisation
@@ -789,9 +812,6 @@ pouvoir attester la réussite d'un examen d'aptitude et apporter la
 preuve de recherches régulières et réussies, opérées sur du gibier
 blessé.
 
-13
-
-922.100
 Seuls les examens d'aptitudes effectués par la FVSC, ainsi que les
 épreuves dont les exigences correspondent à celles prévues par le règlement du Conseil d'administration de la Communauté de travail pour chiens
 de chasse (ci-après: CTCH), et qui sont organisées par des associations
@@ -823,10 +843,13 @@ Le lâcher du chien, au-delà de la laisse longue, doit être motivé et annonc�
 Art. 34
 1
 
+14
+
 Chasse les dimanches et jours fériés
 
 Il est interdit de chasser les dimanches et les jours fériés officiels.
 
+922.100
 Art. 35
 
 Jours de trêve
@@ -841,23 +864,19 @@ d'eau.
 Art. 36
 1
 
+Chasse de nuit
+
 Hormis la chasse aux carnassiers, la chasse de nuit est interdite, soit:
 
 a)
 b)
 c)
-14
-
-Chasse de nuit
+d)
+e)
 
 en septembre de 20h30 à 06h30;
 du 1er au 15 octobre de 20h00 à 06h45;
 du 16 au 31 octobre de 19h00 à 07h30;
-
-922.100
-d)
-e)
-
 du 1er novembre au 30 novembre de 18h00 à 07h00;
 du 1er décembre au 15 février de 18h00 à 08h00.
 
@@ -896,13 +915,15 @@ ou stabiliser le gibier est interdite à l'exception des appâts admis pour
 l'exercice de la chasse aux carnassiers.
 1
 
+15
+
+922.100
 Art. 40
 
 Gibier protégé
 
 Sous réserve d'une disposition contraire dans un arrêté ou un avenant,
-les animaux suivants sont protégés: le mouflon, la chèvre de chamois allaitante et la chevrette allaitante, le cabri de chamois et le faon de chevreuil,
-la marmotte de l'année, ainsi que la laie allaitante.
+les animaux suivants sont protégés: le mouflon, la chèvre de chamois allaitante, la chevrette allaitante et la laie allaitante, le cabri de chamois, la marmotte de l'année, ainsi que le cerf portant un collier émetteur. *
 1
 
 Art. 41
@@ -915,9 +936,6 @@ garde-chasse professionnel ou au poste de contrôle le plus proche de l'endroit 
 contrôle.
 1
 
-15
-
-922.100
 Il devra prendre toutes les mesures nécessaires à la conservation et à
 l'identification de ce gibier. Le chasseur qui ne se conforme pas à ces dispositions, qui cherche à soustraire le gibier aux organes de contrôle, à le
 mutiler en vue de le rendre méconnaissable, à l'abandonner volontairement
@@ -937,13 +955,6 @@ d)
 
 e)
 f)
-g)
-
-h)
-i)
-j)
-
-k)
 
 16
 
@@ -962,6 +973,18 @@ tir d'un faon de chevreuil, durant la chasse à balle, par le porteur du
 permis A+B ou G: taxe forfaitaire de 180 francs;
 tir d'une troisième biche ou bichette pendant la chasse haute: taxe
 forfaitaire de 500 francs;
+
+922.100
+g)
+
+h)
+i)
+j)
+
+k)
+
+l)
+
 le tir d'un daguet dépassant le poids autorisé et dont la longueur
 moyenne des bois est supérieure à la limite prescrite pour définir le
 daguet chétif, alors qu'un autre cerf mâle ou un daguet chétif a déjà
@@ -976,10 +999,6 @@ est sanctionné par une amende et par le paiement de la bête au tarif
 officiel fixé par le Conseil d'Etat, bête vidée dans la peau;
 dans les cas sanctionnés par une amende, le trophée est confisqué
 au moment de la présentation du gibier, à l'exception de celui du daguet;
-
-922.100
-l)
-
 dans tous les cas susmentionnés, le chasseur a l'obligation de
 prendre en charge le gibier qu'il a abattu.
 
@@ -1011,6 +1030,9 @@ Le cerf, le chamois, le chevreuil et le sanglier doivent être présentés
 conformément aux dispositions de l'arrêté ou de l'avenant.
 1
 
+17
+
+922.100
 Art. 45
 
 Transport d'armes
@@ -1040,21 +1062,45 @@ Le fait d'être en possession de plusieurs permis n'autorise pas à chasser
 en étant porteur de deux fusils différents, l'un à balle et l'autre à grenaille.
 5
 
-17
-
-922.100
 Art. 46
 
 Vente de gibier, contrôle des viandes
 
-Toute viande de gibier vendue à des bouchers ou à des tiers est soumise
-à l'inspection des viandes du lieu de stationnement. Cette inspection est
-obligatoire pour la viande de sanglier, même pour la consommation personnelle (risque de trichines).
+Toutes les carcasses d'ongulés qui ne sont pas transformées et exploitées
+dans les locaux du chasseur, doivent systématiquement être contrôlées par
+une personne qualifiée, puis munies d'une marque de contrôle et accompagnées d'une attestation de mise en circulation comme denrée alimentaire
+(ci-après: fiche d’accompagnement du gibier). *
 1
 
-Les privés, restaurateurs et commerçants qui importent du gibier doivent,
-sur la demande de la police de la chasse, en établir la provenance.
+Les chasseurs ayant suivi leur formation et passé leurs examens de
+chasse en Valais sont considérés comme des personne qualifiées. Ils sont
+habilités à effectuer les contrôles, à poser les marques de contrôle et à établir la fiche d’accompagnement du gibier. *
 2
+
+Pour les chamois, les bracelets ont valeur de marques de contrôle et pour
+les autres ongulés les marques de contrôle sont disponibles aux postes de
+contrôle du gibier, elles peuvent également être demandées aux gardeschasse professionnels. *
+3
+
+La fiche d’accompagnement du gibier peut être téléchargée sur le site Internet du service, elle est également disponible aux postes de contrôle du
+gibier. *
+4
+
+18
+
+922.100
+Pour les sangliers, l’examen de dépistage des trichines est obligatoire.
+Cet examen doit être effectué dans tous les cas, même si aucune anomalie
+n’a été constatée par la personne qualifiée. *
+5
+
+Les échantillons requis pour l’examen de dépistage doivent être prélevés
+par la personne qualifiée et transmise par celle-ci au laboratoire d’analyse. *
+6
+
+Les privés, restaurateurs et commerçants qui importent du gibier doivent,
+sur la demande de la police de la chasse, en établir la provenance. *
+7
 
 Art. 47
 
@@ -1094,7 +1140,7 @@ Arrêté et avenants
 Le Conseil d'Etat fixe pour le surplus, dans l'arrêté périodique et ses avenants, ainsi que dans les arrêtés spéciaux, les dispositions régissant la pratique de la chasse.
 1
 
-18
+19
 
 922.100
 4 Dommages causés par la faune sauvage
@@ -1156,9 +1202,9 @@ Se rend en principe coupable d'une faute grave celui qui, notamment:
 
 a)
 
-néglige de prendre les précautions qui, dans les mêmes circonstances, se seraient imposées à toute personne raisonnable;
+20
 
-19
+néglige de prendre les précautions qui, dans les mêmes circonstances, se seraient imposées à toute personne raisonnable;
 
 922.100
 b)
@@ -1215,7 +1261,7 @@ Le service est compétent pour réduire le montant de la taxe pour tenir
 compte des malformations et autres tares du gibier abattu.
 2
 
-20
+21
 
 922.100
 Une autorisation particulière de chasse gratuite peut être accordée par le
@@ -1279,7 +1325,7 @@ En cas de divergence entre l'extrait de la carte de chasse et le texte de
 l'arrêté sur les districts francs, ce dernier l'emporte.
 3
 
-21
+22
 
 922.100
 4
@@ -1324,8 +1370,6 @@ i)
 
 j)
 
-22
-
 toute inscription ou marquage non immédiat du gibier abattu;
 l'échange de bracelets de marquage;
 l'inscription d'un gibier abattu par un autre chasseur;
@@ -1341,6 +1385,8 @@ arme durant la pratique de la chasse, en particulier les tirs non fichant, le ma
 cible;
 le non-respect des prescriptions relatives à la recherche du gibier
 blessé.
+
+23
 
 922.100
 Art. 61
@@ -1358,19 +1404,12 @@ Entrée en vigueur
 Le présent règlement entre en vigueur dès sa publication au Bulletin officiel.
 1
 
-23
+24
 
 922.100
 
 Tableau des modifications par date de décision
 Décision
-22.06.2016
-
-24
-
-Entrée en
-vigueur
-08.07.2016
 
 Elément
 
@@ -1378,12 +1417,69 @@ Modification
 
 Source publication
 
+22.06.2016
+
+Entrée en
+vigueur
+08.07.2016
+
 Acte législatif
+
+BO/Abl. 28/2016
+
+20.06.2018
+20.06.2018
+20.06.2018
+20.06.2018
+20.06.2018
+20.06.2018
+20.06.2018
+20.06.2018
+20.06.2018
+
+06.07.2018
+06.07.2018
+06.07.2018
+06.07.2018
+06.07.2018
+06.07.2018
+06.07.2018
+06.07.2018
+06.07.2018
+
+Art. 22a
+Art. 40 al. 1
+Art. 46 al. 1
+Art. 46 al. 2
+Art. 46 al. 3
+Art. 46 al. 4
+Art. 46 al. 5
+Art. 46 al. 6
+Art. 46 al. 7
 
 première
 version
+introduit
+modifié
+modifié
+modifié
+introduit
+introduit
+introduit
+introduit
+introduit
 
-BO/Abl. 28/2016
+BO/Abl. 27/2018
+BO/Abl. 27/2018
+BO/Abl. 27/2018
+BO/Abl. 27/2018
+BO/Abl. 27/2018
+BO/Abl. 27/2018
+BO/Abl. 27/2018
+BO/Abl. 27/2018
+BO/Abl. 27/2018
+
+25
 
 922.100
 
@@ -1400,13 +1496,61 @@ Entrée en
 vigueur
 08.07.2016
 
+Art. 22a
+Art. 40 al. 1
+Art. 46 al. 1
+Art. 46 al. 2
+Art. 46 al. 3
+Art. 46 al. 4
+Art. 46 al. 5
+Art. 46 al. 6
+Art. 46 al. 7
+
+20.06.2018
+20.06.2018
+20.06.2018
+20.06.2018
+20.06.2018
+20.06.2018
+20.06.2018
+20.06.2018
+20.06.2018
+
+06.07.2018
+06.07.2018
+06.07.2018
+06.07.2018
+06.07.2018
+06.07.2018
+06.07.2018
+06.07.2018
+06.07.2018
+
+26
+
 Modification
 
 Source publication
 
 première
 version
+introduit
+modifié
+modifié
+modifié
+introduit
+introduit
+introduit
+introduit
+introduit
 
 BO/Abl. 28/2016
-
-25
+BO/Abl. 27/2018
+BO/Abl. 27/2018
+BO/Abl. 27/2018
+BO/Abl. 27/2018
+BO/Abl. 27/2018
+BO/Abl. 27/2018
+BO/Abl. 27/2018
+BO/Abl. 27/2018
+BO/Abl. 27/2018
