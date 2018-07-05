@@ -4,23 +4,23 @@ sr: "0.822.728.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2015/251"
 title: "Convenzione n. 183 del 15 giugno 2000 sulla protezione della maternità, 2000"
 lang: "it"
-version: "2015-06-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/251/20150604/it/pdf-a/fedlex-data-admin-ch-eli-cc-2015-251-20150604-it-pdf-a.pdf"
+version: "2018-07-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/251/20180706/it/pdf-a/fedlex-data-admin-ch-eli-cc-2015-251-20180706-it-pdf-a.pdf"
 format: "pdf"
 ---
 
-Traduzione1
+Traduzione
 
 0.822.728.3
 
 Convenzione n. 183
 sulla protezione della maternità, 2000
 Conclusa a Ginevra il 15 giugno 2000
-Approvata dall’Assemblea federale il 14 dicembre 20122
+Approvata dall’Assemblea federale il 14 dicembre 20121
 Strumento di ratifica depositato dalla Svizzera il 4 giugno 2014
 Entrata in vigore per la Svizzera il 4 giugno 2015
 
-(Stato 4 giugno 2015)
+(Stato 6 luglio 2018)
 
 Preambolo
 La Conferenza generale dell’Organizzazione Internazionale del Lavoro,
@@ -32,8 +32,8 @@ considerata la necessità di rivedere la Convenzione sulla protezione della mate
 diversità delle imprese e lo sviluppo della protezione della maternità nelle legislazioni e nelle pratiche nazionali;
 richiamate le disposizioni della Dichiarazione universale dei diritti dell’uomo
 (1948), della Convenzione delle Nazioni Unite sull’eliminazione di ogni forma di
-discriminazione nei confronti della donna3 (1979), della Convenzione delle Nazioni
-Unite sui diritti dell’infanzia4 (1989), della Dichiarazione e del Programma d’azione
+discriminazione nei confronti della donna2 (1979), della Convenzione delle Nazioni
+Unite sui diritti dell’infanzia3 (1989), della Dichiarazione e del Programma d’azione
 di Beijing (1995), della Dichiarazione dell’Organizzazione Internazionale del Lavoro sulla parità di opportunità e di trattamento per le lavoratrici (1975), della Dichiarazione dell’Organizzazione Internazionale del Lavoro relativa ai principi e ai diritti
 fondamentali al lavoro e alle misure successive (1998), nonché delle convenzioni e
 delle raccomandazioni internazionali del lavoro volte a garantire la parità di opportunità e di trattamento ai lavoratori e alle lavoratrici, segnatamente la Convenzione
@@ -45,12 +45,10 @@ avendo deciso di adottare diverse proposte relative alla revisione della Convenz
 questione che costituisce il quarto punto all’ordine del giorno della sessione;
 RU 2015 1233; FF 2012 1503 1529
 1
-Dal testo originale francese.
-2
 RU 2015 1231
-3
+2
 RS 0.108
-4
+3
 RS 0.107
 
 1
@@ -77,7 +75,7 @@ particolare rilevanza.
 3. Ogni Stato membro in cui si preveda la possibilità di cui al paragrafo 2 deve, nel
 suo primo rapporto sull’applicazione della Convenzione, presentato secondo quanto
 previsto all’articolo 22 della Costituzione dell’Organizzazione Internazionale del
-Lavoro5, indicare le categorie di lavoratori così esclusi e le ragioni della loro esclusione. Nei suoi rapporti successivi, lo Stato membro deve descrivere le misure prese
+Lavoro4, indicare le categorie di lavoratori così esclusi e le ragioni della loro esclusione. Nei suoi rapporti successivi, lo Stato membro deve descrivere le misure prese
 al fine di estendere progressivamente le disposizioni della Convenzione a queste
 categorie.
 
@@ -89,7 +87,7 @@ pregiudizievole per la loro salute o per quella del loro bambino o per il quale 
 stabilito, attraverso una valutazione, che comporta un rischio significativo per la
 salute della madre o del bambino.
 
-5
+4
 
 2
 
@@ -189,7 +187,7 @@ Protezione della maternità. Conv. n. 183
 
 0.822.728.3
 
-Lavoro6. Nei suoi successivi rapporti lo Stato membro deve descrivere le misure
+Lavoro5. Nei suoi successivi rapporti lo Stato membro deve descrivere le misure
 prese per elevare progressivamente questo tasso.
 
 Tutela dell’occupazione e non discriminazione
@@ -225,7 +223,7 @@ dell’orario di lavoro sono permesse, il numero e la durata delle pause nonché
 modalità di riduzione giornaliera dell’orario di lavoro debbono essere stabilite dalla
 legislazione e dalla prassi nazionali. Queste pause o la riduzione dell’orario di lavoro
 dovranno essere considerate tempo di lavoro e retribuite conseguentemente.
-6
+5
 
 RS 0.820.1
 
@@ -288,7 +286,7 @@ registrazione della seconda ratifica, il Direttore generale richiamerà l’atte
 degli Stati membri sulla data di entrata in vigore della presente Convenzione.
 Art. 18
 Il Direttore generale dell’Ufficio Internazionale del Lavoro sottoporrà al Segretario
-generale delle Nazioni Unite, ai fini della registrazione, conformemente all’articolo 102 dello Statuto delle Nazioni Unite7, relazioni complete in merito ad ogni
+generale delle Nazioni Unite, ai fini della registrazione, conformemente all’articolo 102 dello Statuto delle Nazioni Unite6, relazioni complete in merito ad ogni
 ratifica e ad ogni denuncia da lui registrata conformemente agli articoli precedenti.
 Art. 19
 Ogni volta che lo giudicherà necessario, il Consiglio di Amministrazione dell’Ufficio Internazionale del Lavoro presenterà alla Conferenza generale un rapporto
@@ -300,7 +298,7 @@ Art. 20
 parziale o totale della presente Convenzione, e a meno che la nuova Convenzione
 non disponga diversamente:
 
-7
+6
 
 a)
 
@@ -334,7 +332,7 @@ Le versioni francese ed inglese del testo fanno egualmente fede.
 
 Protezione della maternità. Conv. n. 183
 
-Campo d’applicazione il 20 aprile 20158
+Campo d’applicazione il 6 luglio 20187
 Stati partecipanti
 
 Ratifica
@@ -350,6 +348,7 @@ Bulgaria
 Burkina Faso
 Cipro
 Cuba
+Dominicana, Repubblica
 Italia
 Kazakhistan
 Lettonia
@@ -360,7 +359,9 @@ Mali
 Marocco
 Moldova
 Montenegro
+Norvegia
 Paesi Bassi
+Perù
 Portogallo
 Romania
 Serbia
@@ -380,6 +381,7 @@ Ungheria
 4 marzo
 12 gennaio
 1° giugno
+9 febbraio
 7 febbraio
 13 giugno
 9 febbraio
@@ -390,7 +392,9 @@ Ungheria
 13 aprile
 28 agosto
 19 aprile
+9 novembre
 15 gennaio
+9 maggio
 8 novembre
 23 ottobre
 31 agosto
@@ -399,7 +403,7 @@ Ungheria
 4 giugno
 4 novembre
 
-8
+7
 
 Entrata in vigore
 
@@ -414,6 +418,7 @@ Entrata in vigore
 2013
 2005
 2004
+2016
 2001
 2012
 2009
@@ -424,7 +429,9 @@ Entrata in vigore
 2011
 2006
 2012
+2015
 2009
+2016
 2012
 2002
 2010
@@ -444,6 +451,7 @@ Entrata in vigore
 4 marzo
 12 gennaio
 1° giugno
+9 febbraio
 7 febbraio
 13 giugno
 9 febbraio
@@ -454,7 +462,9 @@ Entrata in vigore
 13 aprile
 28 agosto
 19 aprile
+9 novembre
 15 gennaio
+9 maggio
 8 novembre
 23 ottobre
 31 agosto
@@ -474,6 +484,7 @@ Entrata in vigore
 2014
 2006
 2005
+2017
 2002
 2013
 2010
@@ -484,7 +495,9 @@ Entrata in vigore
 2012
 2007
 2013
+2016
 2010
+2017
 2013
 2003
 2011
@@ -493,8 +506,9 @@ Entrata in vigore
 2015
 2004
 
-Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE (www.dfae.admin.ch/trattati).
+RU 2015 1233 e 2018 2787
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet
+del DFAE (www.dfae.admin.ch/trattati).
 
 9
 
