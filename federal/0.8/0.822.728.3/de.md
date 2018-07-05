@@ -4,23 +4,23 @@ sr: "0.822.728.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2015/251"
 title: "Übereinkommen Nr. 183 vom 15. Juni 2000 über den Mutterschutz, 2000"
 lang: "de"
-version: "2015-06-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/251/20150604/de/pdf-a/fedlex-data-admin-ch-eli-cc-2015-251-20150604-de-pdf-a.pdf"
+version: "2018-07-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/251/20180706/de/pdf-a/fedlex-data-admin-ch-eli-cc-2015-251-20180706-de-pdf-a.pdf"
 format: "pdf"
 ---
 
-Übersetzung1
+Übersetzung
 
 0.822.728.3
 
 Übereinkommen Nr. 183
 über den Mutterschutz, 2000
 Abgeschlossen in Genf am 15. Juni 2000
-Von der Bundesversammlung genehmigt am 14. Dezember 20122
+Von der Bundesversammlung genehmigt am 14. Dezember 20121
 Ratifikationsurkunde von der Schweiz hinterlegt am 4. Juni 2014
 In Kraft getreten für die Schweiz am 4. Juni 2015
 
-(Stand am 4. Juni 2015)
+(Stand am 6. Juli 2018)
 
 Präambel
 Die Allgemeine Konferenz der Internationalen Arbeitsorganisation,
@@ -34,8 +34,8 @@ der Unternehmen und die Entwicklung des Mutterschutzes in der innerstaatlichen
 Gesetzgebung und Praxis anzuerkennen;
 verweist auf die Bestimmungen der Allgemeinen Erklärung der Menschenrechte
 (1948), der Konvention der Vereinten Nationen zur Beseitigung jeder Form von
-Diskriminierung der Frau3 (1979), der Konvention der Vereinten Nationen über die
-Rechte des Kindes4 (1989), der Erklärung und der Aktionsplattform von Beijing
+Diskriminierung der Frau2 (1979), der Konvention der Vereinten Nationen über die
+Rechte des Kindes3 (1989), der Erklärung und der Aktionsplattform von Beijing
 (1995), der Erklärung der Internationalen Arbeitsorganisation über die Chancengleichheit und die Gleichbehandlung der berufstätigen Frauen (1975), der Erklärung
 der Internationalen Arbeitsorganisation über grundlegende Prinzipien und Rechte
 bei der Arbeit und ihrer Folgemassnahmen (1998) sowie der internationalen Arbeitsübereinkommen und -empfehlungen, die auf die Gewährleistung der Chancengleichheit und Gleichbehandlung männlicher und weiblicher Arbeitnehmer abzielen,
@@ -45,12 +45,10 @@ und der Gesellschaft fällt;
 
 AS 2015 1233; BBl 2012 1797 1823
 1
-Übersetzung des französischen Originaltextes.
-2
 AS 2015 1231
-3
+2
 SR 0.108
-4
+3
 SR 0.107
 
 1
@@ -79,7 +77,7 @@ Arbeitnehmer begrenzte Gruppen von Arbeitnehmern ganz oder teilweise aus dem
 Geltungsbereich des Übereinkommens ausnehmen, wenn die Anwendung des Übereinkommens auf diese Gruppen besondere Probleme von erheblicher Bedeutung
 aufwerfen würde.
 3. Jedes Mitglied, das die im vorstehenden Absatz gebotene Möglichkeit für sich in
-Anspruch nimmt, hat in seinem ersten Bericht über die Durchführung des Übereinkommens nach Artikel 22 der Verfassung der Internationalen Arbeitsorganisation5
+Anspruch nimmt, hat in seinem ersten Bericht über die Durchführung des Übereinkommens nach Artikel 22 der Verfassung der Internationalen Arbeitsorganisation4
 die auf diese Weise ausgenommenen Gruppen von Arbeitnehmern und die Gründe
 für ihre Ausnahme zu benennen. In seinen späteren Berichten hat das Mitglied die
 Massnahmen anzugeben, die getroffen worden sind, um die Bestimmungen des
@@ -90,7 +88,7 @@ Art. 3
 Jedes Mitglied hat nach Anhörung der repräsentativen Verbände der Arbeitgeber
 und der Arbeitnehmer geeignete Massnahmen zu treffen, um sicherzustellen, dass
 schwangere oder bruststillende Frauen nicht gezwungen sind, Arbeit zu verrichten,
-5
+4
 
 2
 
@@ -120,8 +118,7 @@ Ebene von der Regierung und den repräsentativen Verbänden der Arbeitgeber und
 der Arbeitnehmer nichts anderes vereinbart wird.
 5. Der Teil des Mutterschaftsurlaubs vor der Geburt ist um jeden Zeitraum zu
 verlängern, der zwischen dem voraussichtlichen und dem tatsächlichen Zeitpunkt
-der Entbindung verstreicht, ohne dass die Dauer des obligatorischen Teils des
-Urlaubs nach der Geburt verringert wird.
+der Entbindung verstreicht, ohne dass die Dauer des obligatorischen Teils des Urlaubs nach der Geburt verringert wird.
 
 Urlaub im Fall einer Krankheit oder von Komplikationen
 Art. 5
@@ -180,8 +177,7 @@ b)
 
 0.822.728.3
 
-dass dies später auf innerstaatlicher Ebene durch die Regierung und die
-repräsentativen Verbände der Arbeitgeber und der Arbeitnehmer vereinbart
+dass dies später auf innerstaatlicher Ebene durch die Regierung und die repräsentativen Verbände der Arbeitgeber und der Arbeitnehmer vereinbart
 wird.
 
 Art. 7
@@ -189,7 +185,7 @@ Art. 7
 Mitglied, dessen Wirtschaft und System der Sozialen Sicherheit unzureichend entwickelt sind, Geldleistungen zu einem Satz gewährt, der nicht niedriger ist als der
 Satz, der bei Krankheit oder vorübergehender Arbeitsunfähigkeit in Übereinstimmung mit der innerstaatlichen Gesetzgebung zu zahlen ist.
 2. Ein Mitglied, das die im vorstehenden Absatz gebotene Möglichkeit für sich in
-Anspruch nimmt, hat in seinem ersten Bericht über die Durchführung des Übereinkommens nach Artikel 22 der Verfassung der Internationalen Arbeitsorganisation6
+Anspruch nimmt, hat in seinem ersten Bericht über die Durchführung des Übereinkommens nach Artikel 22 der Verfassung der Internationalen Arbeitsorganisation5
 die Gründe dafür zu erläutern und den Satz anzugeben, zu dem Geldleistungen
 gewährt werden. In seinen späteren Berichten hat das Mitglied die Massnahmen
 anzugeben, die getroffen worden sind, um den Leistungssatz schrittweise anzuheben.
@@ -212,7 +208,7 @@ Art. 9
 Mutterschaft keinen Grund für eine Diskriminierung in der Beschäftigung, einschliesslich – ungeachtet Artikel 2 Absatz 1 – des Zugangs zur Beschäftigung,
 darstellt.
 
-6
+5
 
 SR 0.820.1
 
@@ -298,7 +294,7 @@ Zeitpunkt aufmerksam machen, zu dem dieses Übereinkommen in Kraft tritt.
 Arbeitnehmerschutz
 
 Art. 18
-Der Generaldirektor des Internationalen Arbeitsamtes übermittelt dem Generalsekretär der Vereinten Nationen zur Eintragung nach Artikel 102 der Charta der Vereinten Nationen7 vollständige Auskünfte über alle von ihm nach Massgabe der vorausgehenden Artikel eingetragenen Ratifikationen und Kündigungen.
+Der Generaldirektor des Internationalen Arbeitsamtes übermittelt dem Generalsekretär der Vereinten Nationen zur Eintragung nach Artikel 102 der Charta der Vereinten Nationen6 vollständige Auskünfte über alle von ihm nach Massgabe der vorausgehenden Artikel eingetragenen Ratifikationen und Kündigungen.
 Art. 19
 Der Verwaltungsrat des Internationalen Arbeitsamtes erstattet der Allgemeinen
 Konferenz, wann immer er es für nötig erachtet, einen Bericht über die Durchführung dieses Übereinkommens und prüft, ob die Frage seiner gänzlichen oder teilweisen Neufassung auf die Tagesordnung der Konferenz gesetzt werden soll.
@@ -324,7 +320,7 @@ Art. 21
 Der französische und der englische Wortlaut dieses Übereinkommens sind in gleicher Weise verbindlich.
 (Es folgen die Unterschriften)
 
-7
+6
 
 8
 
@@ -334,7 +330,7 @@ SR 0.120
 
 Mutterschutz. Übereink. Nr. 183
 
-Geltungsbereich am 20. April 20158
+Geltungsbereich am 6. Juli 20187
 Vertragsstaaten
 
 Ratifikation
@@ -349,6 +345,7 @@ Benin
 Bosnien und Herzegowina
 Bulgarien
 Burkina Faso
+Dominikanische Republik
 Italien
 Kasachstan
 Kuba
@@ -361,6 +358,9 @@ Mazedonien
 Moldau
 Montenegro
 Niederlande
+Norwegen
+Österreich
+Peru
 Portugal
 Rumänien
 Schweiz
@@ -369,7 +369,6 @@ Slowakei
 Slowenien
 Ungarn
 Zypern
-Österreich
 
 18. August
 2004
@@ -385,6 +384,8 @@ Zypern
 6. Dezember 2001
 4. März
 2013
+9. Februar
+2016
 7. Februar
 2001
 13. Juni
@@ -408,6 +409,11 @@ Zypern
 2012
 15. Januar
 2009
+9. November 2015
+30. April
+2004
+9. Mai
+2016
 8. November 2012
 23. Oktober
 2002
@@ -421,8 +427,6 @@ Zypern
 4. November 2003
 12. Januar
 2005
-30. April
-2004
 
 18. August
 2005
@@ -438,6 +442,8 @@ Zypern
 6. Dezember 2002
 4. März
 2014
+9. Februar
+2017
 7. Februar
 2002
 13. Juni
@@ -461,6 +467,11 @@ Zypern
 2013
 15. Januar
 2010
+9. November 2016
+30. April
+2005
+9. Mai
+2017
 8. November 2013
 23. Oktober
 2003
@@ -475,13 +486,11 @@ Zypern
 4. November 2004
 12. Januar
 2006
-30. April
-2005
 
-8
+7
 
-Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (www.eda.admin.ch/vertraege).
+AS 2015 1233, 2018 2787. Eine aktualisierte Fassung des Geltungsbereiches findet sich
+auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
 
 9
 
