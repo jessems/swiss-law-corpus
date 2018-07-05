@@ -3,103 +3,84 @@ jurisdiction: "AR"
 number: "822.111"
 title: "Gebührentarif zum Bundesgesetz vom 13. März 1964 über die Arbeit in Industrie, Gewerbe und Handel (Arbeitsgesetz)"
 lang: "de"
-version: "1985-01-01"
-source: "https://www.lexfind.ch/tolv/6781/de"
+version: "2018-07-06"
+source: "https://ar.clex.ch/api/de/texts_of_law/822.111/versions/1225/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1871"
-format: "pdf"
+format: "lexwork"
 ---
 
 822.111
 
-Gebührentarif
-zum Bundesgesetz vom 13. März 1964 über
-die Arbeit in Industrie, Gewerbe und Handel
-(Arbeitsgesetz)
-vom 18. Dezember 1984 (Stand 1. Januar 1985)
+Gebührentarif<br>zum Bundesgesetz vom 13. März 1964 über die Arbeit in Industrie, Gewerbe und Handel (Arbeitsgesetz)
+
+vom 18.12.1984 (Stand 06.07.2018)
 
 Der Regierungsrat des Kantons Appenzell A.Rh.,
-gestützt auf Art. 10 Abs. 1 der Verordnung vom 21. Februar 1966 zum Arbeitsgesetz1),
+
+gestützt auf Art. 10 Abs. 1 der Verordnung vom 21. Februar 1966 zum Arbeitsgesetz[^1],
+
 verordnet:
-Art. 1
-1
 
-Im Genehmigungs- und Bewilligungsverfahren aufgrund des Arbeitsgesetzes werden folgende Gebühren erhoben:
-1.
+###### Art. 1
 
-2.
+<sup>1</sup> Im Genehmigungs- und Bewilligungsverfahren aufgrund des Arbeitsgesetzes werden folgende Gebühren erhoben:
 
-Plangenehmigung für die Errichtung oder Umgestaltung von Betrieben
-(Art. 7 und 8):
-a)
-Umbauter Raum bis 1 000 m³
-Fr. 50.–
-b)
-Umbauter Raum bis 2 000 m³
-Fr. 70.–
-c)
-Umbauter Raum bis 3 000 m³
-Fr. 90.–
-d)
-Umbauter Raum bis 4 000 m³
-Fr. 110.–
-e)
-Umbauter Raum bis 5 000 m³
-Fr. 130.–
-f)
-Umbauter Raum bis 6 000 m³
-Fr. 150.–
-g)
-Umbauter Raum bis 7 000 m³
-Fr. 170.–
-h)
-Umbauter Raum bis 8 000 m³
-Fr. 190.–
-i)
-Umbauter Raum bis 9 000 m³
-Fr. 200.–
-j)
-je weitere 1 000 m³
-Fr. 10.–
-Betriebsbewilligung (Art. 7)
-Fr. 50.–
+- 1. Plangenehmigung für die Errichtung oder Umgestaltung von Betrieben (Art. 7 und 8):
+  -  umbauter Raum bis 1 000 m³:
+  -  je weitere 1 000 m³:
+  -  …
+- 2. \* Betriebsbewilligung (Art. 7), nach Aufwand:
+- 3. \* Arbeitszeitbewilligung (Nachtarbeit Art. 17, Sonntagsarbeit Art. 19, vorübergehender ununterbrochener Betrieb Art. 24), nach Aufwand:
+- 4. \* Bewilligung für die Beschäftigung von Jugendlichen (Art. 30), wobei unter besonderen Voraussetzungen (insbesondere bei administrativen Massnahmen) von der Erhebung der Gebühr abgesehen werden kann:
+- 5. \* …
 
-1)
+###### Art. 2
 
-bGS 822.11
-* vgl. Änderungstabelle am Schluss des Erlasses
-165
+<sup>1</sup> Diese Verordnung tritt am 1. Januar 1985 in Kraft.
 
-1
+<sup>2</sup> Mit ihrem Inkrafttreten wird die Verordnung vom 30. Dezember 1966 über die aufgrund des Arbeitsgesetzes vom 13. März 1964 zu erhebenden Gebühren[^2] aufgehoben.
 
-822.111
-3.
+Lf. Nr. / Abl. 165
 
-4.
-5.
+# Änderungstabelle - Nach Beschluss
 
-Ausserrhodische Gesetzessammlung
+| Beschluss | Inkrafttreten | Element | Änderung | Lf. Nr. / Abl. |
+|---|---|---|---|---|
+| 18.12.1984 | 01.01.1985 | Erlass | Erstfassung | 165 |
+| 03.07.2018 | 06.07.2018 | Art. 1 Abs. 1, 1., a) | geändert | 1362 / 2018, S. 996 |
+| 03.07.2018 | 06.07.2018 | Art. 1 Abs. 1, 1., b) | geändert | 1362 / 2018, S. 996 |
+| 03.07.2018 | 06.07.2018 | Art. 1 Abs. 1, 1., c) | aufgehoben | 1362 / 2018, S. 996 |
+| 03.07.2018 | 06.07.2018 | Art. 1 Abs. 1, 1., d) | aufgehoben | 1362 / 2018, S. 996 |
+| 03.07.2018 | 06.07.2018 | Art. 1 Abs. 1, 1., e) | aufgehoben | 1362 / 2018, S. 996 |
+| 03.07.2018 | 06.07.2018 | Art. 1 Abs. 1, 1., f) | aufgehoben | 1362 / 2018, S. 996 |
+| 03.07.2018 | 06.07.2018 | Art. 1 Abs. 1, 1., g) | aufgehoben | 1362 / 2018, S. 996 |
+| 03.07.2018 | 06.07.2018 | Art. 1 Abs. 1, 1., h) | aufgehoben | 1362 / 2018, S. 996 |
+| 03.07.2018 | 06.07.2018 | Art. 1 Abs. 1, 1., i) | aufgehoben | 1362 / 2018, S. 996 |
+| 03.07.2018 | 06.07.2018 | Art. 1 Abs. 1, 1., j) | aufgehoben | 1362 / 2018, S. 996 |
+| 03.07.2018 | 06.07.2018 | Art. 1 Abs. 1, 2. | geändert | 1362 / 2018, S. 996 |
+| 03.07.2018 | 06.07.2018 | Art. 1 Abs. 1, 3. | geändert | 1362 / 2018, S. 996 |
+| 03.07.2018 | 06.07.2018 | Art. 1 Abs. 1, 4. | geändert | 1362 / 2018, S. 996 |
+| 03.07.2018 | 06.07.2018 | Art. 1 Abs. 1, 5. | aufgehoben | 1362 / 2018, S. 996 |
 
-Arbeitszeitbewilligung (Verschiebung der Grenzen der Tagesarbeit
-Art.10, Überzeitarbeit Art. 12, Nachtarbeit Art. 17, Sonntagsarbeit
-Art. 19, zweischichtige Tagesarbeit Art. 23, drei- und mehrschichtige
-Arbeit Art. 24, ununterbrochener Betrieb Art. 25) je nach der Anzahl
-Stunden und Arbeitnehmer zwischen Fr. 20.– und Fr. 150.–
-Bewilligung für die Beschäftigung von Jugendlichen (Art. 30) Fr. 20.–
-Bewilligung zur Aufstellung und lnbetriebnahme von Dampfkesseln,
-Druckbehältern, Ölfeuerungen usw. Fr. 30.– je Seite.
+# Änderungstabelle - Nach Artikel
 
-Art. 2
-1
+| Element | Beschluss | Inkrafttreten | Änderung | Lf. Nr. / Abl. |
+|---|---|---|---|---|
+| Erlass | 18.12.1984 | 01.01.1985 | Erstfassung | 165 |
+| Art. 1 Abs. 1, 1., a) | 03.07.2018 | 06.07.2018 | geändert | 1362 / 2018, S. 996 |
+| Art. 1 Abs. 1, 1., b) | 03.07.2018 | 06.07.2018 | geändert | 1362 / 2018, S. 996 |
+| Art. 1 Abs. 1, 1., c) | 03.07.2018 | 06.07.2018 | aufgehoben | 1362 / 2018, S. 996 |
+| Art. 1 Abs. 1, 1., d) | 03.07.2018 | 06.07.2018 | aufgehoben | 1362 / 2018, S. 996 |
+| Art. 1 Abs. 1, 1., e) | 03.07.2018 | 06.07.2018 | aufgehoben | 1362 / 2018, S. 996 |
+| Art. 1 Abs. 1, 1., f) | 03.07.2018 | 06.07.2018 | aufgehoben | 1362 / 2018, S. 996 |
+| Art. 1 Abs. 1, 1., g) | 03.07.2018 | 06.07.2018 | aufgehoben | 1362 / 2018, S. 996 |
+| Art. 1 Abs. 1, 1., h) | 03.07.2018 | 06.07.2018 | aufgehoben | 1362 / 2018, S. 996 |
+| Art. 1 Abs. 1, 1., i) | 03.07.2018 | 06.07.2018 | aufgehoben | 1362 / 2018, S. 996 |
+| Art. 1 Abs. 1, 1., j) | 03.07.2018 | 06.07.2018 | aufgehoben | 1362 / 2018, S. 996 |
+| Art. 1 Abs. 1, 2. | 03.07.2018 | 06.07.2018 | geändert | 1362 / 2018, S. 996 |
+| Art. 1 Abs. 1, 3. | 03.07.2018 | 06.07.2018 | geändert | 1362 / 2018, S. 996 |
+| Art. 1 Abs. 1, 4. | 03.07.2018 | 06.07.2018 | geändert | 1362 / 2018, S. 996 |
+| Art. 1 Abs. 1, 5. | 03.07.2018 | 06.07.2018 | aufgehoben | 1362 / 2018, S. 996 |
 
-Diese Verordnung tritt am 1. Januar 1985 in Kraft.
-
-2
-
-Mit ihrem Inkrafttreten wird die Verordnung vom 30. Dezember 1966 über
-die aufgrund des Arbeitsgesetzes vom 13. März 1964 zu erhebenden Gebühren1) aufgehoben.
-
-1)
-
-2
-
-bGS 822.111 (aGS III/461)
+[^1]: bGS 822.11
+[^2]: bGS 822.111 (aGS III/461)
