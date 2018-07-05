@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "922.100"
 title: "Ausführungsreglement zum Jagdgesetz"
 lang: "fr"
-version: "2016-07-08"
-source: "https://lex.vs.ch/api/fr/texts_of_law/922.100/versions/2217/show_as_json"
+version: "2018-07-06"
+source: "https://lex.vs.ch/api/fr/texts_of_law/922.100/versions/2454/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18797"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Règlement<br>d'exécution de la loi sur la chasse
 
-du 22.06.2016 (état 08.07.2016)
+du 22.06.2016 (état 06.07.2018)
 
 Le Conseil d'Etat du canton du Valais
 
@@ -247,6 +247,18 @@ arrête:
 
 <sup>1</sup> Le permis de chasse est personnel et incessible. Il doit contenir tous les éléments attestant que son porteur est bien la personne autorisée à chasser et préciser le genre de permis qu'elle a pris.
 
+###### Art. 22a \* Carte d'invité
+
+<sup>1</sup> La carte d’invité est personnelle et incessible.
+
+<sup>2</sup> Le chasseur titulaire du permis valaisan ne peut solliciter qu’une seule carte d’invité par année.
+
+<sup>3</sup> Le chasseur hôte ne peut bénéficier que d’une seule carte d’invité par année.
+
+<sup>4</sup> La carte d’invité permet de chasser durant deux journées consécutives ou dissociées, à l’exclusion des trois premiers jours de la chasse haute.
+
+<sup>5</sup> Le nombre de cartes d’invité annuellement délivrées peut être fixé par le service en fonction des plans de chasse adoptés pour les différentes espèces concernées, et du nombre de preneurs de permis.
+
 ###### Art. 23 Formation continue
 
 <sup>1</sup> Le porteur du permis de chasse reçoit annuellement, à titre de formation continue, le journal de sa corporation. La taxe d'abonnement à ce journal est comprise dans le prix du permis de chasse.
@@ -416,7 +428,7 @@ arrête:
 
 ###### Art. 40 Gibier protégé
 
-<sup>1</sup> Sous réserve d'une disposition contraire dans un arrêté ou un avenant, les animaux suivants sont protégés: le mouflon, la chèvre de chamois allaitante et la chevrette allaitante, le cabri de chamois et le faon de chevreuil, la marmotte de l'année, ainsi que la laie allaitante.
+<sup>1</sup> Sous réserve d'une disposition contraire dans un arrêté ou un avenant, les animaux suivants sont protégés: le mouflon, la chèvre de chamois allaitante, la chevrette allaitante et la laie allaitante, le cabri de chamois, la marmotte de l'année, ainsi que le cerf portant un collier émetteur. \*
 
 ###### Art. 41 Tir du gibier protégé ou non autorisé
 
@@ -467,9 +479,19 @@ arrête:
 
 ###### Art. 46 Vente de gibier, contrôle des viandes
 
-<sup>1</sup> Toute viande de gibier vendue à des bouchers ou à des tiers est soumise à l'inspection des viandes du lieu de stationnement. Cette inspection est obligatoire pour la viande de sanglier, même pour la consommation personnelle (risque de trichines).
+<sup>1</sup> Toutes les carcasses d'ongulés qui ne sont pas transformées et exploitées dans les locaux du chasseur, doivent systématiquement être contrôlées par une personne qualifiée, puis munies d'une marque de contrôle et accompagnées d'une attestation de mise en circulation comme denrée alimentaire (ci-après: fiche d’accompagnement du gibier). \*
 
-<sup>2</sup> Les privés, restaurateurs et commerçants qui importent du gibier doivent, sur la demande de la police de la chasse, en établir la provenance.
+<sup>2</sup> Les chasseurs ayant suivi leur formation et passé leurs examens de chasse en Valais sont considérés comme des personne qualifiées. Ils sont habilités à effectuer les contrôles, à poser les marques de contrôle et à établir la fiche d’accompagnement du gibier. \*
+
+<sup>3</sup> Pour les chamois, les bracelets ont valeur de marques de contrôle et pour les autres ongulés les marques de contrôle sont disponibles aux postes de contrôle du gibier, elles peuvent également être demandées aux gardes-chasse professionnels. \*
+
+<sup>4</sup> La fiche d’accompagnement du gibier peut être téléchargée sur le site Internet du service, elle est également disponible aux postes de contrôle du gibier. \*
+
+<sup>5</sup> Pour les sangliers, l’examen de dépistage des trichines est obligatoire. Cet examen doit être effectué dans tous les cas, même si aucune anomalie n’a été constatée par la personne qualifiée. \*
+
+<sup>6</sup> Les échantillons requis pour l’examen de dépistage doivent être prélevés par la personne qualifiée et transmise par celle-ci au laboratoire d’analyse. \*
+
+<sup>7</sup> Les privés, restaurateurs et commerçants qui importent du gibier doivent, sur la demande de la police de la chasse, en établir la provenance. \*
 
 ###### Art. 47 Carnet de contrôle
 
@@ -611,9 +633,27 @@ RCV BO/Abl. 28/2016
 | Adoption | Entrée en vigueur | Elément | Modification | Source publication |
 |---|---|---|---|---|
 | 22.06.2016 | 08.07.2016 | Acte législatif | première version | BO/Abl. 28/2016 |
+| 20.06.2018 | 06.07.2018 | Art. 22a | introduit | BO/Abl. 27/2018 |
+| 20.06.2018 | 06.07.2018 | Art. 40 al. 1 | modifié | BO/Abl. 27/2018 |
+| 20.06.2018 | 06.07.2018 | Art. 46 al. 1 | modifié | BO/Abl. 27/2018 |
+| 20.06.2018 | 06.07.2018 | Art. 46 al. 2 | modifié | BO/Abl. 27/2018 |
+| 20.06.2018 | 06.07.2018 | Art. 46 al. 3 | introduit | BO/Abl. 27/2018 |
+| 20.06.2018 | 06.07.2018 | Art. 46 al. 4 | introduit | BO/Abl. 27/2018 |
+| 20.06.2018 | 06.07.2018 | Art. 46 al. 5 | introduit | BO/Abl. 27/2018 |
+| 20.06.2018 | 06.07.2018 | Art. 46 al. 6 | introduit | BO/Abl. 27/2018 |
+| 20.06.2018 | 06.07.2018 | Art. 46 al. 7 | introduit | BO/Abl. 27/2018 |
 
 # Tableau des modifications par disposition
 
 | Elément | Adoption | Entrée en vigueur | Modification | Source publication |
 |---|---|---|---|---|
 | Acte législatif | 22.06.2016 | 08.07.2016 | première version | BO/Abl. 28/2016 |
+| Art. 22a | 20.06.2018 | 06.07.2018 | introduit | BO/Abl. 27/2018 |
+| Art. 40 al. 1 | 20.06.2018 | 06.07.2018 | modifié | BO/Abl. 27/2018 |
+| Art. 46 al. 1 | 20.06.2018 | 06.07.2018 | modifié | BO/Abl. 27/2018 |
+| Art. 46 al. 2 | 20.06.2018 | 06.07.2018 | modifié | BO/Abl. 27/2018 |
+| Art. 46 al. 3 | 20.06.2018 | 06.07.2018 | introduit | BO/Abl. 27/2018 |
+| Art. 46 al. 4 | 20.06.2018 | 06.07.2018 | introduit | BO/Abl. 27/2018 |
+| Art. 46 al. 5 | 20.06.2018 | 06.07.2018 | introduit | BO/Abl. 27/2018 |
+| Art. 46 al. 6 | 20.06.2018 | 06.07.2018 | introduit | BO/Abl. 27/2018 |
+| Art. 46 al. 7 | 20.06.2018 | 06.07.2018 | introduit | BO/Abl. 27/2018 |
