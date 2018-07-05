@@ -3,13 +3,14 @@ jurisdiction: "TI"
 number: "173.310"
 title: "Regolamento concernente le funzioni e le classificazioni dei dipendenti dello Stato"
 lang: "it"
-version: "2018-06-15"
-source: "https://www.lexfind.ch/tolv/115298/it"
+version: "2018-07-06"
+source: "https://www.lexfind.ch/tolv/115301/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21126"
 format: "pdf"
 ---
 
-2.5.4.1.2
+173.310
+
 Regolamento
 concernente le funzioni e le classificazioni dei dipendenti dello Stato
 (dell’11 luglio 2017)
@@ -19,9 +20,8 @@ richiamata la legge sugli stipendi degli impiegati dello Stato e dei docenti del
 particolare l’art. 2 Elenco e classificazioni delle funzioni,
 decreta:
 Generalità
-1
 1Ai dipendenti dello Stato sono attribuite le seguenti funzioni e classi di stipendio.
-Art. 1
+Art. 11
 2Le funzioni dirigenti sono seguite dalla sigla (FD).
 3Le funzioni di Segretario/a aggiunto/a e Collaboratore/trice amministrativo/a vengono iscritte
 globalmente presso la Cancelleria dello Stato, i Dipartimenti e le Magistrature permanenti. Esse
@@ -39,6 +39,7 @@ Segretario/a aggiunto/a
 Collaboratore/trice amministrativo/a
 
 Classe
+
 FD
 
 AREA DELLE RELAZIONI ESTERNE
@@ -75,7 +76,6 @@ SERVIZIO DELL’INFORMAZIONE E DELLA COMUNICAZIONE DEL
 CONSIGLIO DI STATO
 Collaboratore/trice scientifico/a I
 Collaboratore/trice scientifico/a II
-1
 
 20
 10
@@ -126,6 +126,11 @@ FD
 Art. modificato dal R 17.11.2017; in vigore dal 1.1.2018 - BU 2017, 402; precedente modifica: BU
 2017, 383.
 
+1
+
+1
+
+173.310
 Dipartimenti / Funzioni
 SERVIZIO DEI RICORSI DEL CONSIGLIO DI STATO
 Direttore/trice Servizio dei ricorsi del Consiglio di Stato
@@ -205,6 +210,8 @@ Capo ufficio III
 Giurista sostituto/a capo ufficio
 Collaboratore/trice scientifico/a I
 
+2
+
 16
 12
 10
@@ -283,6 +290,7 @@ FD
 11
 10
 
+173.310
 Dipartimenti / Funzioni
 Giurista I
 Collaboratore/trice scientifico/a II
@@ -338,7 +346,9 @@ Cursore
 Segretario/a II
 Uffici dei fallimenti
 Ufficiale (Ufficio dei fallimenti)
+Collaboratore scientifico I
 Supplente ufficiale (Ufficio dei fallimenti)
+Collaboratore scientifico II
 Collaboratore/trice tecnico-amministrativo
 Capo servizio II
 Gestore fallimentare I
@@ -353,8 +363,6 @@ Strutture carcerarie
 Direttore/trice Strutture carcerarie
 Aggiunto/a e sostituto/a direttore
 Collaboratore/trice scientifico/a I
-Collaboratore/trice scientifico/a II
-Capo servizio I
 
 Classe
 10
@@ -421,6 +429,8 @@ FD
 FD
 
 13
+10
+9
 9
 7
 7
@@ -441,10 +451,13 @@ FD
 15
 12
 10
-9
-8
 
+3
+
+173.310
 Dipartimenti / Funzioni
+Collaboratore/trice scientifico/a II
+Capo servizio I
 Formatore/trice
 Capo agenti
 Capo sorveglianti
@@ -518,10 +531,12 @@ Tecnico/a delle telecomunicazioni
 Caporale
 Appuntato
 Assistente di polizia I
-Gendarme
-Segretario/a II
+
+4
 
 Classe
+9
+8
 8
 7
 7
@@ -598,14 +613,15 @@ FD
 5
 5
 4
-4
-4
 
 FD
 FD
 FD
 
+173.310
 Dipartimenti / Funzioni
+Gendarme
+Segretario/a II
 Assistente di polizia II
 Operaio/a specialista
 Consulente telefonico/a
@@ -677,9 +693,10 @@ Aggiunto/a al direttore II
 Collaboratore/trice scientifico/a I
 Collaboratore/trice scientifico/a II
 Segretario/a II
-Ufficio del medico cantonale
 
 Classe
+4
+4
 3
 3
 3
@@ -764,7 +781,11 @@ FD
 9
 4
 
+5
+
+173.310
 Dipartimenti / Funzioni
+Ufficio del medico cantonale
 Medico cantonale
 Medico cantonale aggiunto/a
 Medico capo servizio
@@ -838,12 +859,13 @@ Operaio/a specialista
 Cuoco/a
 Operaio/a
 Ausiliario/a d’ospedale
-Capo gruppo personale ai servizi generali
-Personale ai servizi generali
+
+6
+
+Classe
 
 FD
 
-Classe
 Contratto speciale
 14
 14
@@ -928,10 +950,11 @@ Contratto speciale
 2
 2
 2
-2
-1
 
+173.310
 Dipartimenti / Funzioni
+Capo gruppo personale ai servizi generali
+Personale ai servizi generali
 Laboratorio cantonale
 Direttore/trice Laboratorio cantonale
 Vicedirettore/trice Laboratorio cantonale
@@ -995,16 +1018,10 @@ Curatore/trice
 Operatore/trice sociale I
 Operatore/trice sociale II
 Segretario/a II
-Ufficio del sostegno sociale e dell’inserimento
-Servizio prestazioni
-Servizio ricuperi e contabilità
-Servizio richiedenti l’asilo
-Servizio dell’abitazione
-Capo ufficio III
-Collaboratore/trice scientifico/a I
 
 Classe
-
+2
+1
 FD
 
 16
@@ -1082,12 +1099,18 @@ Contratto speciale
 5
 4
 
-FD
+Ufficio del sostegno sociale e dell’inserimento
+Servizio prestazioni
+Servizio ricuperi e contabilità
+Servizio richiedenti l’asilo
+Servizio dell’abitazione
 
-12
-10
+7
 
+173.310
 Dipartimenti / Funzioni
+Capo ufficio III
+Collaboratore/trice scientifico/a I
 Collaboratore/trice scientifico/a II
 Capo servizio I
 Ispettore/trice sociale
@@ -1121,7 +1144,11 @@ Custode
 Cuoco/a
 Personale ai servizi alberghieri
 
+FD
+
 Classe
+12
+10
 9
 8
 7
@@ -1129,6 +1156,7 @@ Classe
 5
 5
 4
+
 FD
 
 12
@@ -1236,9 +1264,15 @@ Autista monitore/trice
 Cuoco/a
 Operaio/a
 Aiuto cucina
-DIVISIONE DELLA SCUOLA
 
+8
+
+173.310
 Dipartimenti / Funzioni
+
+Classe
+
+DIVISIONE DELLA SCUOLA
 Ufficio dell’orientamento scolastico e professionale
 Centro di risorse didattiche e digitali
 Direttore/trice Divisione della scuola
@@ -1311,10 +1345,6 @@ Capo sezione II
 Direttore/trice SMS
 Vicedirettore/trice SMS
 Docente SMS
-Docente di musica strumentale
-Bibliotecario/a del sistema
-
-Classe
 
 FD
 FD
@@ -1396,10 +1426,13 @@ FD
 13
 11
 10
-9
-7
 
+9
+
+173.310
 Dipartimenti / Funzioni
+Docente di musica strumentale
+Bibliotecario/a del sistema
 Collaboratore/trice per il laboratorio informatico
 Bibliotecario/a I
 Segretario/a I
@@ -1455,6 +1488,8 @@ Ispettore/trice di formazione senza titolo
 Ispettore/trice del tirocinio (docente)
 
 Classe
+9
+7
 7
 6
 5
@@ -1536,8 +1571,8 @@ Capo sezione II
 Direttore/trice di centro professionale con SSS
 Direttore/trice di centro professionale
 Vicedirettore/trice di centro professionale con SSS
-Vicedirettore/trice di centro professionale
-Docente SSS con titolo accademico (BA o MA)
+
+10
 
 FD
 FD
@@ -1547,10 +1582,11 @@ FD
 12
 11
 11
-10
-10
 
+173.310
 Dipartimenti / Funzioni
+Vicedirettore/trice di centro professionale
+Docente SSS con titolo accademico (BA o MA)
 Capo laboratorio SAM
 Collaboratore/trice scientifico/a I
 Vicedirettore/trice di centro professionale
@@ -1622,9 +1658,10 @@ Direttore/trice Pinacoteca Züst
 Collaboratore/trice scientifico/a I
 Collaboratore/trice scientifico/a II
 Custode
-Centro di dialettologia e di etnografia
 
 Classe
+10
+10
 10
 10
 10
@@ -1698,7 +1735,11 @@ FD
 9
 3
 
+11
+
+173.310
 Dipartimenti / Funzioni
+Centro di dialettologia e di etnografia
 Direttore/trice Centro di dialettologia e di etnografia
 Collaboratore/trice scientifico/a I
 Collaboratore/trice scientifico/a II
@@ -1769,12 +1810,13 @@ Segretario/a II
 Operaio/a specialista
 Messaggero/a autista
 Operaio/a
-Sezione amministrativa immobiliare
-Ufficio del demanio
+
+12
+
+Classe
 
 FD
 
-Classe
 12
 10
 9
@@ -1851,7 +1893,10 @@ FD
 2
 2
 
+173.310
 Dipartimenti / Funzioni
+Sezione amministrativa immobiliare
+Ufficio del demanio
 Ufficio acquisizioni
 Ufficio della geomatica
 Capo sezione II
@@ -1923,8 +1968,6 @@ Responsabile di settore
 Collaboratore/trice scientifico/a I
 Collaboratore/trice scientifico/a II
 Collaboratore/trice tecnico/a
-Collaboratore/trice tecnico-amministrativo
-Forestale
 
 Classe
 
@@ -2005,10 +2048,13 @@ FD
 10
 9
 9
-7
-6
 
+13
+
+173.310
 Dipartimenti / Funzioni
+Collaboratore/trice tecnico-amministrativo
+Forestale
 Segretario/a II
 Capo operai/e
 Operaio/a
@@ -2080,10 +2126,12 @@ Assistente
 Capo operai/e
 Disegnatore/trice
 Operaio/a specialista
-Sostituto/a capo operai/e
-Operaio/a
+
+14
 
 Classe
+7
+6
 4
 4
 2
@@ -2160,10 +2208,11 @@ FD
 4
 3
 3
-3
-2
 
+173.310
 Dipartimenti / Funzioni
+Sostituto/a capo operai/e
+Operaio/a
 Area del supporto e del coordinamento
 Ufficio delle commesse pubbliche e della programmazione
 Ufficio della gestione dei manufatti
@@ -2237,10 +2286,10 @@ Capo servizio III
 Tecnico/a assistente
 Tecnico/a disegnatore/trice
 Segretario/a I
-Capo elettricisti/e
-Capo meccanici/che
 
 Classe
+3
+2
 
 FD
 FD
@@ -2321,10 +2370,13 @@ FD
 5
 5
 5
-5
-5
 
+15
+
+173.310
 Dipartimenti / Funzioni
+Capo elettricisti/e
+Capo meccanici/che
 Assistente
 Capo operai/e
 Operaio/a specialista
@@ -2394,10 +2446,12 @@ Sistemista I
 Perito/a organizzatore/trice I
 Consulente informatico/a II
 Informatico aziendale II
-Pianificatore/trice di architetture II
-Progettista II
+
+16
 
 Classe
+5
+5
 4
 4
 3
@@ -2474,10 +2528,11 @@ FD
 10
 9
 9
-9
-9
 
+173.310
 Dipartimenti / Funzioni
+Pianificatore/trice di architetture II
+Progettista II
 Relationship manager II
 Sistemista II
 Perito/a organizzatore/trice II
@@ -2552,10 +2607,10 @@ Acquisitore/trice
 Capo servizio III
 Tecnico/a disegnatore/trice
 Tecnico/a assistente
-Segretario/a I
-Segretario/a II
 
 Classe
+9
+9
 9
 9
 9
@@ -2629,10 +2684,13 @@ FD
 6
 5
 5
-5
-4
 
+17
+
+173.310
 Dipartimenti / Funzioni
+Segretario/a I
+Segretario/a II
 Capo operai/e
 Disegnatore/trice
 Operaio/a specialista
@@ -2703,10 +2761,12 @@ Segretario/a II
 Ufficio dell’ispettorato del lavoro
 Capo ufficio III
 Collaboratore/trice scientifico/a I
-Collaboratore/trice scientifico/a II
-Ispettore/trice cantonale del lavoro I
+
+18
 
 Classe
+5
+4
 4
 3
 3
@@ -2784,10 +2844,11 @@ FD
 
 12
 10
-9
-9
 
+173.310
 Dipartimenti / Funzioni
+Collaboratore/trice scientifico/a II
+Ispettore/trice cantonale del lavoro I
 Collaboratore/trice tecnico-amministrativo
 Ispettore/trice cantonale del lavoro II
 Ispettore/trice cantonale del lavoro III
@@ -2858,10 +2919,10 @@ Segretario/a II
 SERVIZI DEL GRAN CONSIGLIO
 Segretario/a generale del Gran Consiglio
 Consulente giuridico del Gran Consiglio
-Collaboratore/trice scientifico/a I
-Segretario/a di commissione e redattore/trice I
 
 Classe
+9
+9
 7
 6
 5
@@ -2941,9 +3002,13 @@ FD
 
 17
 15
-10
-10
 
+19
+
+173.310
+Dipartimenti / Funzioni
+Collaboratore/trice scientifico/a I
+Segretario/a di commissione e redattore/trice I
 Collaboratore/trice scientifico/a II
 Segretario/a di commissione e redattore/trice II
 Responsabile della gestione amministrativa
@@ -2952,6 +3017,9 @@ Segretario/a II
 Segretario/a aggiunto/a
 Collaboratore/trice amministrativo/a
 
+Classe
+10
+10
 9
 9
 6
@@ -2979,8 +3047,6 @@ Bibliotecario/a I
 Segretario/a delle camere
 Capo servizio III
 Segretario/a II
-
-FD
 
 14
 11
@@ -3074,13 +3140,20 @@ Segretario/a II
 
 PRETURA PENALE
 Cancelliere/a Pretura penale
-Vice-cancelliere/a I
-Vice-cancelliere/a II
-Segretario/a II
+
+20
+
+FD
 
 FD
 
 12
+
+173.310
+Vice-cancelliere/a I
+Vice-cancelliere/a II
+Segretario/a II
+
 11
 10
 4
@@ -3100,7 +3173,6 @@ Agli impiegati a cui si applica la norma transitoria dell’art. 41 cpv. 4 LStip
 applicabili il regolamento concernente le funzioni e classificazioni dei dipendenti dello Stato del 24
 febbraio 2016 e le norme di promozione e avanzamento in classi alternative e tra parentesi
 (risoluzione governativa n. 811 del 24 febbraio 2016).
-
 Abrogazione
 Art. 3
 Riservata la norma dell’art. 2, il regolamento concernente le funzioni e le classificazioni
@@ -3111,5 +3183,6 @@ Il presente regolamento è pubblicato nel Bollettino ufficiale delle leggi ed en
 il 1° gennaio 2018.
 
 Pubblicato nel BU 2017, 253.
+Successive modifiche: BU 2017, 383 e 402; BU 2018, 4, 5, 6, 206, 220 e 265.
 
-Successive modifiche: BU 2017, 383 e 402; BU 2018, 4, 5, 6 e 220.
+21
