@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "711.32"
 title: "Kantonaler Richtplan, Richtplankarte"
 lang: "de"
-version: "2017-06-01"
-source: "https://www.lexfind.ch/tolv/118701/de"
+version: "2018-07-07"
+source: "https://www.lexfind.ch/tolv/118704/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21527"
 format: "pdf"
 ---
@@ -35,18 +35,22 @@ B
 
 C
 
-Teilkarte G 1.1: Teilräume
-1 Agglomeration Zug
-2 Gebiete im Umkreis der Agglomeration
+Teilkarte G 9: Räumliche Gliederung
+Kulturlandschaft
+Naturlandschaft
+
+Stadtlandschaft
+Zwischenlandschaft
 
 Massstab 1:150'000
-3 Ländlich geprägte Ortschaften
-4 Flusslandschaften
 
 Teilkarte S 7.3: Archäologische Fundstätten
 
-5 Zuger- und Walchwilerberg/Höhronen
-6 Zugersee und Ägerisee
+NEAT
+Hirzeltunnel
+
+Regionales Zentrum
+Zentrum in Stadtlandschaft
 
 Massstab 1:150'000
 
@@ -79,7 +83,7 @@ Naherholungsgebiet
 
 Kantonaler Richtplan
 Richtplankarte
-Kantonsratsbeschlüsse bis: 1. Juni 2017
+Kantonsratsbeschlüsse bis: 28. Juni 2018
 Vom Bundesrat genehmigt sind Kantonsratsbeschlüsse bis: 1. Juni 2017
 
 C
@@ -155,24 +159,15 @@ Walchwil
 
 E
 
-Koordinationsaufgaben
-mit dem Kanton Zürich
-
 1 230 000
 
 Kanton Zug
-
-22
-
-21
 
 23
 
 2 695 000
 
 24
-
-Ausgangslage
 
 25
 
@@ -188,7 +183,7 @@ Siedlungsgebiet
 
 S1
 
-Gebiet für Siedlungserweiterung
+Vorranggebiet Arbeitsnutzung
 
 S2
 
@@ -296,25 +291,13 @@ K
 
 K
 
+1 225 000
+
+L
+
 L
 
 M
-
-1 225 000
-
-Koordinationsaufgaben
-mit dem Kanton Aargau
-
-L
-
-- Anbindung Oberes Freiamt an
-Arbeitsregion Zug
-- Erholung/Naturschutz Reusstal
-- Ufer- und Auenrenaturierung Reuss
-- Wasserqualität Lorze
-- Gewässerschutz Zugersee
-- Hochwasserschutz Reuss
-- Lärmschutz Huckepack-Korridor
 
 M
 
@@ -325,19 +308,19 @@ N
 L
 
 1 225 000
-
-Amt für Raumplanung
 
 V 2 - V 3 National-/Kantonsstrasse (offene Strecke / Tunnel)
 V 4 - V 5 Bahnverkehr/Grob- und Mittelverteiler (offene Strecke / Tunnel)
 
 O
 
+V5
+
 Bahnhof/Station / Abstellanlage
 
 V6
 
-Busverkehr/Feinverteiler auf Eigentrassee
+Busverkehr/Feinverteiler, u.a. auf Eigentrassee
 
 V6
 
@@ -391,31 +374,33 @@ E 15
 
 Hochspannungsleitung
 
+E 15
+
+Raumfreihaltung Stollenportal/Muffenschacht
+
+E 13
+
+Raumfreihaltung Erdverlegung Hochspannungsleitung (Graben)
+
+E 15
+
+Raumfreihaltung Erdverlegung Hochspannungsleitung (Stollen)
+
 P
 
 P
+
+V
+
+O
 
 Q
 
 Q
 
-Koordinationsaufgaben
-mit dem Kanton Luzern
+R
 
-Koordinationsaufgaben
-mit dem Kanton Schwyz
-
-- Erholung/Naturschutz Reuss - Rooterberg - Zugersee
-- NEAT-Linienführung Litti - Talkessel Schwyz
-- Zuteilung Trasseebelegung öffentlicher Verkehr
-- Gewässerschutz Zugersee
-- Regulierung Ausfluss Vierwaldstättersee
-- Renaturierung Aabach Risch
-
-- Erholungsinfrastruktur um den Zugersee
-- Gewässerschutz Zugersee/Ägerisee
-- Restwasser Sihl
-- NEAT-Linienführung Litti - Talkessel Schwyz
+R
 
 1
 
@@ -460,7 +445,7 @@ Teilkarte V9: Radstreckennetz
 
 24
 
-R
+25
 
 E
 
@@ -468,15 +453,6 @@ E
 
 1 220 000
 
-R
-
-V5
-
-V
-
-O
-
-25
 Massstab 1:150'000
 
 Radstreckennetz
@@ -488,8 +464,8 @@ Daten der Nachbarkantone (Stand 2013): © Kantone Aargau, Luzern, Schwyz, Züric
 Die dargestellten Inhalte der Nachbarkantone dienen zur Information und entsprechen sinngemäss etwa den Bezeichnungen
 in der Richtplankarte des Kantons Zug. Die genauen Definitionen sind den kantonalen Richtplänen der Nachbarkantone zu
 entnehmen. Verschiedene Aussagen werden in regionalen Richtplänen behandelt, diese sind nicht überall dargestellt. Alle Angaben ohne Gewähr.
-Kartendaten: Swiss Map Raster 25, Swiss Map Raster 100; reproduziert mit Bewilligung von swisstopo (BA100134).
-Nachführungsstand der Landeskarten 1:25'000:
+Kartendaten: SMR25, SMR100; Reproduziert mit Bewilligung von swisstopo (BA100134).
+Nachführungsstand der Landeskarte 1:25'000:
 
 U
 
@@ -531,9 +507,7 @@ V
 
 500
 
-1000
-
-© Amt für Raumplanung |6. November 2017 | wa
+© Amt für Raumplanung | 05. Juli 2018 | wa
 
 680000
 
@@ -565,33 +539,38 @@ V
 
 20
 
+1000
+
 Siedlung
 
-G
+22
+
+21
+
+Ausgangslage
+
+Amt für Raumplanung
 
 S
 
 G
 
-F
-
 Landschaft
 
-F
+G
 
 Verkehr
 
-- Landschaftsentwicklungskonzept (LEK) koordinieren
-- Wildtierkorridore
-- Naturraum Sihl
-- Erholung/Naturschutz Reusstal und Lorze
-- Hirzeltunnel
-- Kiesabbau
+F
 
 2000
 
 Ver- und Entsorgung
 
-1 230 000
+F
 
 3000m
+
+E
+
+1 230 000
