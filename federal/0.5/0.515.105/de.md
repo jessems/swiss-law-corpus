@@ -4,12 +4,12 @@ sr: "0.515.105"
 eli: "https://fedlex.data.admin.ch/eli/cc/48/375_387_405"
 title: "Protokoll vom 17. Juni 1925 über das Verbot der Verwendung von erstickenden, giftigen oder ähnlichen Gasen sowie von bakteriologischen Mitteln im Kriege"
 lang: "de"
-version: "2013-08-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/48/375_387_405/20130815/de/pdf-a/fedlex-data-admin-ch-eli-cc-48-375_387_405-20130815-de-pdf-a.pdf"
+version: "2018-07-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/48/375_387_405/20180709/de/pdf-a/fedlex-data-admin-ch-eli-cc-48-375_387_405-20180709-de-pdf-a.pdf"
 format: "pdf"
 ---
 
-Übersetzung1
+Übersetzung
 
 0.515.105
 
@@ -18,11 +18,11 @@ Protokoll
 von erstickenden, giftigen oder ähnlichen Gasen
 sowie von bakteriologischen Mitteln im Kriege
 Unterzeichnet in Genf am 17. Juni 1925
-Von der Bundesversammlung genehmigt am 17. März 19322
+Von der Bundesversammlung genehmigt am 17. März 19321
 Schweizerische Ratifikationsurkunde hinterlegt am 12. Juli 1932
 In Kraft getreten für die Schweiz am 12. Juli 1932
 
-(Stand am 15. August 2013)
+(Stand am 9. Juli 2018)
 
 In der Erwägung, dass der Gebrauch von erstickenden, giftigen oder ähnlichen
 Gasen sowie von allen derartigen Flüssigkeiten, Stoffen oder Verfahrensarten im
@@ -46,22 +46,18 @@ angezeigt wird.
 Das vorliegende Protokoll, dessen französischer und englischer Text massgebend
 sind, soll sobald wie möglich ratifiziert werden. Es trägt das Datum des heutigen
 Tages.
-
+Die Ratifikationsurkunden des vorliegenden Protokolls werden der Regierung der
+Französischen Republik übermittelt; diese teilt die Hinterlegung jeder der Signataroder beitretenden Mächte mit.
 BS 11 434; BBl 1931 II 777
 1
-Der französische Originaltext findet sich unter der gleichen Nummer in der französischen
-Ausgabe dieser Sammlung.
-2
 AS 48 373
 
 1
 
 0.515.105
 
-Gesetze und Gebräuche des Krieges
+Kriegsverhütung. Gesetze und Gebräuche des Krieges. Neutralität
 
-Die Ratifikationsurkunden des vorliegenden Protokolls werden der Regierung der
-Französischen Republik übermittelt; diese teilt die Hinterlegung jeder der Signataroder beitretenden Mächte mit.
 Die Ratifikations- oder Beitrittsurkunden bleiben in den Archiven der Regierung der
 Französischen Republik hinterlegt.
 Das vorliegende Protokoll tritt für jede Signatarmacht mit dem Tage der Hinterlegung ihrer Ratifikationsurkunde in Kraft; von diesem Zeitpunkt an ist diese Macht
@@ -73,12 +69,12 @@ Geschehen zu Genf, in einer einzigen Ausfertigung, am siebzehnten Juni eintausen
 
 2
 
+Verbot der Verwendung von erstickenden, giftigen oder ähnlichen Gasen
+sowie von bakteriologischen Mitteln im Kriege. Prot.
+
 0.515.105
 
-Verbot der Verwendung von erstickenden und giftigen Gasen
-sowie von bakteriologischen Mitteln
-
-Geltungsbereich am 15. August 20133
+Geltungsbereich am 9. Juli 20182
 Vertragsstaaten
 
 Ratifikation
@@ -95,6 +91,7 @@ Angola*
 Antigua und Barbuda
 Äquatorialguinea
 Argentinien
+Armenien
 Äthiopien
 Australien*
 Bahrain
@@ -109,8 +106,8 @@ Bulgarien
 Burkina Faso
 Chile
 China
-Hongkonga
-Macaub
+Hongkong a
+Macau b
 Costa Rica
 Côte d’Ivoire
 Dänemark
@@ -134,6 +131,8 @@ Frankreich
 1989 B
 8. Mai
 1969 B
+13. März
+2018 B
 20. September 1935
 22. Januar
 1930 B
@@ -193,6 +192,8 @@ Frankreich
 1989
 12. Mai
 1969
+13. März
+2018
 20. September 1935
 24. Mai
 1930
@@ -240,10 +241,10 @@ Frankreich
 9. Mai
 1926
 
-3
+2
 
 AS 1969 1229, 1972 1571, 1979 959, 1982 1317, 1983 1197, 1986 717, 1987 1014,
-1990 1759, 1991 1032, 2005 1209, 2010 27 und 2013 2785.
+1990 1759, 1991 1032, 2005 1209, 2010 27, 2013 2785, 2018 2765.
 Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
 EDA (www.eda.admin.ch/vertraege).
 
@@ -251,7 +252,7 @@ EDA (www.eda.admin.ch/vertraege).
 
 0.515.105
 
-Gesetze und Gebräuche des Krieges
+Kriegsverhütung. Gesetze und Gebräuche des Krieges. Neutralität
 
 Vertragsstaaten
 
@@ -285,6 +286,7 @@ Kanada
 Kap Verde
 Katar
 Kenia
+Kolumbien
 Korea (Nord-)*
 Korea (Süd-)*
 Kroatien
@@ -304,7 +306,6 @@ Malawi
 Malaysia
 Malediven
 Malta
-Marokko
 
 5. November 1966 N
 2. Mai
@@ -351,6 +352,7 @@ Marokko
 16. September 1976 B
 17. Juni
 1970 B
+24. November 2015 B
 22. Dezember 1988 B
 29. Dezember 1988 B
 18. Dezember 2006 B
@@ -379,8 +381,6 @@ Marokko
 27. Dezember 1966 B
 9. Oktober
 1970 N
-7. Oktober
-1970 B
 
 18. Februar
 1965
@@ -426,6 +426,7 @@ Marokko
 1976
 6. Juli
 1970
+24. November 2015
 4. Januar
 1989
 4. Januar
@@ -456,15 +457,13 @@ Marokko
 6. Januar
 1967
 21. September 1964
-13. Oktober
-1970
 
 4
 
-0.515.105
+Verbot der Verwendung von erstickenden, giftigen oder ähnlichen Gasen
+sowie von bakteriologischen Mitteln im Kriege. Prot.
 
-Verbot der Verwendung von erstickenden und giftigen Gasen
-sowie von bakteriologischen Mitteln
+0.515.105
 
 Vertragsstaaten
 
@@ -474,7 +473,9 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Marokko
 Mauritius
+Mazedonien
 Mexiko
 Moldau
 Monaco
@@ -515,10 +516,12 @@ Slowenien
 Spanien
 Sri Lanka
 St. Kitts und Nevis
-St. Lucia
-St. Vincent und die Grenadinen
 
+7. Oktober
+1970 B
 23. Dezember 1970 N
+20. August
+2015 B
 15. März
 1932 B
 31. Januar
@@ -538,8 +541,12 @@ St. Vincent und die Grenadinen
 31. Oktober
 1930
 
+13. Oktober
+1970
 12. März
 1968
+20. August
+2015
 15. März
 1932
 31. Januar
@@ -615,9 +622,6 @@ St. Vincent und die Grenadinen
 18. Dezember 1953 B
 26. Oktober
 1989 B
-5. Dezember 1988 N
-23. April
-1999 N
 
 31. Oktober
 1930
@@ -674,15 +678,11 @@ St. Vincent und die Grenadinen
 3. Februar
 1954
 15. November 1989
-22. Februar
-1979
-8. Mai
-1999
 5
 
 0.515.105
 
-Gesetze und Gebräuche des Krieges
+Kriegsverhütung. Gesetze und Gebräuche des Krieges. Neutralität
 
 Vertragsstaaten
 
@@ -692,6 +692,8 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+St. Lucia
+St. Vincent und die Grenadinen
 Südafrika
 Sudan
 Swasiland
@@ -716,6 +718,9 @@ Vietnam*
 Zentralafrikanische Republik
 Zypern
 
+5. Dezember 1988 N
+23. April
+1999 N
 22. Januar
 1930 B
 17. Dezember 1980 B
@@ -756,6 +761,10 @@ Zypern
 1970 B
 29. November 1966 N
 
+22. Februar
+1979
+8. Mai
+1999
 24. Mai
 1930
 17. Dezember 1980
@@ -800,19 +809,13 @@ Zypern
 16. August
 1960
 
-*
-
-a
-b
+* Vorbehalte und Erklärungen.
+Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen
+und englischen Texte können auf der Internetseite des Internationalen Komitees vom Roten
+Kreuz: www.icrc.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
+a Auf Grund einer Erklärung der Volksrepublik China vom 20. Juni 1997 ist das Protokoll
+seit dem 1. Juli 1997 auf die Besondere Verwaltungsregion (SAR) Hongkong anwendbar.
+b Auf Grund einer Erklärung der Volksrepublik China vom 13. Dez. 1999 ist das Übereink.
+seit dem 20. Dez. 1999 auf die Besondere Verwaltungsregion (SAR) Macau anwendbar.
 
 6
-
-Vorbehalte und Erklärungen.
-Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen
-und englischen Texte können auf der Internetseite des Internationalen Komitees vom
-Roten Kreuz: www.icrc.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion
-Staatsverträge, 3003 Bern, bezogen werden.
-Auf Grund einer Erklärung der Volksrepublik China vom 20. Juni 1997 ist das Protokoll
-seit dem 1. Juli 1997 auf die Besondere Verwaltungsregion (SAR) Hongkong anwendbar.
-Auf Grund einer Erklärung der Volksrepublik China vom 13. Dez. 1999 ist das Übereink.
-seit dem 20. Dez. 1999 auf die Besondere Verwaltungsregion (SAR) Macau anwendbar.

@@ -4,12 +4,12 @@ sr: "0.515.105"
 eli: "https://fedlex.data.admin.ch/eli/cc/48/375_387_405"
 title: "Protocollo del 17 giugno 1925 concernente la proibizione di usare in guerra gas asfissianti, tossici o simili e mezzi batteriologici"
 lang: "it"
-version: "2013-08-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/48/375_387_405/20130815/it/pdf-a/fedlex-data-admin-ch-eli-cc-48-375_387_405-20130815-it-pdf-a.pdf"
+version: "2018-07-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/48/375_387_405/20180709/it/pdf-a/fedlex-data-admin-ch-eli-cc-48-375_387_405-20180709-it-pdf-a.pdf"
 format: "pdf"
 ---
 
-Traduzione1
+Traduzione
 
 0.515.105
 
@@ -17,11 +17,11 @@ Protocollo
 concernente la proibizione di usare in guerra
 gas asfissianti, tossici o simili e mezzi batteriologici
 Firmato a Ginevra il 17 giugno 1925
-Approvato dall’Assemblea federale il 17 marzo 19322
+Approvato dall’Assemblea federale il 17 marzo 19321
 Istrumento di ratificazione depositato dalla Svizzera il 12 luglio 1932
 Entrato in vigore per la Svizzera il 12 luglio 1932
 
-(Stato 15 agosto 2013)
+(Stato 9 luglio 2018)
 
 I plenipotenziari sottoscritti a nome dei loro rispettivi Governi:
 considerando che l’uso in guerra dei gas asfissianti, tossici o simili, nonché di tutti i
@@ -47,17 +47,15 @@ Gli atti di ratificazione o di adesione resteranno depositati negli archivi del 
 della Repubblica francese.
 
 CS 11 411; FF 1931 II 777 ediz. ted. 1931 II 795 ediz. franc.
-1
-Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc.
-della presente Raccolta.
-2
 RU 48 403
+
+1
 
 1
 
 0.515.105
 
-Diritto e consuetudini della guerra
+Prevenzione della guerra. Diritto e consuetudini della guerra. Neutralità
 
 Il presente Protocollo entrerà in vigore per ciascuna Potenza firmataria a contare dal
 deposito della sua ratificazione e, da questo momento, detta Potenza sarà vincolata di
@@ -68,11 +66,12 @@ Fatto a Ginevra, in un solo esemplare, il diciassette giugno mille novecento ven
 
 2
 
+Proibizione di usare in guerra gas asfissianti, tossici o simili e mezzi
+batteriologici. Prot.
+
 0.515.105
 
-Proibizione di gas tossici e di mezzi batteriologici
-
-Campo di applicazione il 15 agosto 20133
+Campo d’applicazione il 9 luglio 20182
 Stati partecipanti
 
 Ratifica
@@ -87,6 +86,7 @@ Angola*
 Antigua e Barbuda
 Arabia Saudita
 Argentina
+Armenia
 Australia*
 Austria
 Bahrein
@@ -106,17 +106,15 @@ Capo Verde
 Ceca, Repubblica
 Cile
 Cina
-Hong Konga
-Macaob
+Hong Kong a
+Macao b
 Cipro
 Città del Vaticano
+Colombia
 Corea (Nord)*
 Corea (Sud)*
 Costa Rica
-Côte d'Ivoire
-Croazia
-Cuba
-Danimarca
+Côte d’Ivoire
 
 2 settembre
 12 dicembre
@@ -125,6 +123,7 @@ Danimarca
 26 dicembre
 25 gennaio
 8 maggio
+13 marzo
 22 gennaio
 9 maggio
 9 novembre
@@ -148,15 +147,13 @@ Danimarca
 13 dicembre
 29 novembre
 12 ottobre
+24 novembre
 22 dicembre
 29 dicembre
 17 giugno
 21 luglio
-18 dicembre
-24 maggio
-5 maggio
 
-3
+2
 
 Entrata in vigore
 
@@ -167,6 +164,7 @@ Entrata in vigore
 1988 S
 1971 A
 1969 A
+2018 A
 1930 A
 1928
 1988 A
@@ -190,13 +188,11 @@ Entrata in vigore
 1999
 1966 S
 1966 A
+2015 A
 1988 A
 1988 A
 2009 A
 1970 A
-2006 A
-1966 A
-1930
 
 9 dicembre 1986
 20 dicembre 1989
@@ -208,6 +204,8 @@ Entrata in vigore
 1971
 12 maggio
 1969
+13 marzo
+2018
 24 maggio
 1930
 9 maggio
@@ -248,6 +246,7 @@ Entrata in vigore
 1960
 18 ottobre
 1966
+24 novembre 2015
 4 gennaio
 1989
 4 gennaio
@@ -256,14 +255,9 @@ Entrata in vigore
 2009
 27 luglio
 1970
-18 dicembre 2006
-24 giugno
-1966
-5 maggio
-1930
 
-RU 1969 1248, 1972 1774, 1979 959, 1982 1317, 1983 1197, 1986 717, 1987 1014,
-1990 1759, 1991 1032, 2005 1209, 2010 27 e 2013 2785.
+RU 1969 1248, 1972 1774, 1979 959, 1982 1317, 1983 1197, 1986 717, 1987 1014, 1990
+1759, 1991 1032, 2005 1209, 2010 27, 2013 2785 e 2018 2765.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del DFAE
 (www.dfae.admin.ch/trattati).
 
@@ -271,7 +265,7 @@ Una versione aggiornata del campo d’applicazione è pubblicata sul sito Intern
 
 0.515.105
 
-Diritto e consuetudini della guerra
+Prevenzione della guerra. Diritto e consuetudini della guerra. Neutralità
 
 Stati partecipanti
 
@@ -280,6 +274,9 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Croazia
+Cuba
+Danimarca
 Dominicana, Repubblica
 Ecuador
 Egitto
@@ -320,11 +317,11 @@ Libia*
 Liechtenstein
 Lituania
 Lussemburgo
-Madagascar
-Malawi
-Malaysia
-Maldive
+Macedonia
 
+18 dicembre
+24 maggio
+5 maggio
 4 dicembre
 10 settembre
 6 dicembre
@@ -365,15 +362,15 @@ Maldive
 6 settembre
 15 giugno
 1° settembre
-1° giugno
-4 settembre
-7 dicembre
-27 dicembre
+20 agosto
 
 4
 
 Entrata in vigore
 
+2006 A
+1966 A
+1930
 1970 A
 1970 A
 1928
@@ -414,11 +411,11 @@ Entrata in vigore
 1991 A
 1933
 1936
-1967 A
-1970 A
-1970 A
-1966 A
+2015 A
 
+18 dicembre
+24 giugno
+5 maggio
 8 dicembre
 16 settembre
 6 dicembre
@@ -459,11 +456,11 @@ Entrata in vigore
 6 settembre
 15 giugno
 1° settembre
-2 agosto
-14 settembre
-10 dicembre
-6 gennaio
+20 agosto
 
+2006
+1966
+1930
 1970
 1970
 1928
@@ -504,14 +501,14 @@ Entrata in vigore
 1991
 1933
 1936
-1967
-1970
-1970
-1967
+2015
+
+Proibizione di usare in guerra gas asfissianti, tossici o simili e mezzi
+batteriologici. Prot.
 
 0.515.105
 
-Proibizione di gas tossici e di mezzi batteriologici
+Entrata in vigore
 
 Stati partecipanti
 
@@ -520,95 +517,75 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Madagascar
+Malawi
+Malaysia
+Maldive
 Malta
-9 ottobre
 Marocco
-7 ottobre
 Maurizio
-23 dicembre
 Messico
-15 marzo
 Moldova
-31 gennaio
 Monaco
-15 dicembre
 Mongolia
-26 novembre
 Nepal
-7 maggio
 Nicaragua
-5 ottobre
 Niger
-5 aprile
 Nigeria*
-9 ottobre
 Norvegia
-27 luglio
 Nuova Zelanda
-22 gennaio
 Paesi Bassi
-31 ottobre
 Aruba
-31 ottobre
 Curaçao
-31 ottobre
-Parte caraibica
-(Bonaire, Sant’Eustachio e Saba) 31 ottobre
+Parte caraibica (Bonaire,
+Sant’Eustachio e Saba)
 Sint Maarten
-31 ottobre
 Pakistan
-13 aprile
 Panama
-26 novembre
 Papua Nuova Guinea*
-2 settembre
 Paraguay
-22 ottobre
 Perù
-5 giugno
 Polonia
-4 febbraio
 Portogallo
-1° luglio
 Qatar
-16 settembre
 Regno Unito*
-9 aprile
 Rep. Centrafricana
-30 luglio
 Romania
-23 agosto
 Ruanda
-21 marzo
 Russia
-5 aprile
 Saint Kitts e Nevis
-26 ottobre
 Saint Lucia
-5 dicembre
 Saint Vincent e Grenadine
-23 aprile
 Salomone, Isole
-1° giugno
 Senegal
-15 giugno
 Serbia
-12 aprile
 Sierra Leone
-20 febbraio
-Siria*
-29 novembre
-Slovacchia
-30 giugno
-Slovenia
-8 aprile
-Spagna
-22 agosto
-Sri Lanka
-18 dicembre
 
-Entrata in vigore
+1° giugno
+4 settembre
+7 dicembre
+27 dicembre
+9 ottobre
+7 ottobre
+23 dicembre
+15 marzo
+31 gennaio
+15 dicembre
+26 novembre
+7 maggio
+5 ottobre
+5 aprile
+9 ottobre
+27 luglio
+22 gennaio
+31 ottobre
+31 ottobre
+31 ottobre
 
+1967 A
+1970 A
+1970 A
+1966 A
 1970 S
 1970 A
 1970 S
@@ -626,6 +603,10 @@ Entrata in vigore
 1930
 1930
 
+2 agosto
+14 settembre
+10 dicembre
+6 gennaio
 21 settembre
 13 ottobre
 12 marzo
@@ -643,6 +624,10 @@ Entrata in vigore
 31 ottobre
 31 ottobre
 
+1967
+1970
+1970
+1967
 1964
 1970
 1968
@@ -659,6 +644,29 @@ Entrata in vigore
 1930
 1930
 1930
+
+31 ottobre
+31 ottobre
+13 aprile
+26 novembre
+2 settembre
+22 ottobre
+5 giugno
+4 febbraio
+1° luglio
+16 settembre
+9 aprile
+30 luglio
+23 agosto
+21 marzo
+5 aprile
+26 ottobre
+5 dicembre
+23 aprile
+1° giugno
+15 giugno
+12 aprile
+20 febbraio
 
 1930
 1930
@@ -682,11 +690,6 @@ Entrata in vigore
 1977 A
 1929
 1967 A
-1968 A
-1997 S
-2008 A
-1929
-1953 A
 
 31 ottobre
 31 ottobre
@@ -710,11 +713,6 @@ Entrata in vigore
 20 luglio
 12 aprile
 20 marzo
-17 dicembre
-1° gennaio
-8 aprile
-22 agosto
-3 febbraio
 
 1930
 1930
@@ -738,16 +736,11 @@ Entrata in vigore
 1977
 1929
 1967
-1968
-1993
-2008
-1929
-1954
 5
 
 0.515.105
 
-Diritto e consuetudini della guerra
+Prevenzione della guerra. Diritto e consuetudini della guerra. Neutralità
 
 Stati partecipanti
 
@@ -756,6 +749,11 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Siria*
+Slovacchia
+Slovenia
+Spagna
+Sri Lanka
 Stati Uniti*
 Sudafrica
 Sudan
@@ -777,6 +775,11 @@ Venezuela
 Vietnam*
 Yemen
 
+29 novembre
+30 giugno
+8 aprile
+22 agosto
+18 dicembre
 10 aprile
 22 gennaio
 17 dicembre
@@ -798,15 +801,13 @@ Yemen
 23 settembre
 11 marzo
 
-*
-
-a
-b
-
-6
-
 Entrata in vigore
 
+1968 A
+1997 S
+2008 A
+1929
+1953 A
 1975
 1930 A
 1980 A
@@ -828,6 +829,11 @@ Entrata in vigore
 1980 A
 1971 A
 
+17 dicembre
+1° gennaio
+8 aprile
+22 agosto
+3 febbraio
 10 aprile
 24 maggio
 17 dicembre
@@ -849,6 +855,11 @@ Entrata in vigore
 23 settembre
 17 marzo
 
+1968
+1993
+2008
+1929
+1954
 1975
 1930
 1980
@@ -870,12 +881,13 @@ Entrata in vigore
 1980
 1971
 
-Riserve e dichiarazioni.
+* Riserve e dichiarazioni.
 Le riserve e dichiarazioni non sono pubblicate nella RU. I testi francesi e inglesi si possono
-consultare sul Sito Internet del Comitato internazionale della Croce Rossa: www.icrc.org/
-od ottenere presso la Direzione del diritto internazionale pubblico (DDIP), Sezione trattati
-internazionali, 3003 Berna.
-In base a una dichiarazione della Repubblica Popolare Cinese del 20 giu. 1997, la Conv. è
+consultare sul Sito Internet del Comitato internazionale della Croce Rossa: www.icrc.org/ od
+ottenere presso la Direzione del diritto internazionale pubblico (DDIP), Sezione trattati internazionali, 3003 Berna.
+a In base a una dichiarazione della Repubblica Popolare Cinese del 20 giu. 1997, la Conv. è
 applicabile dal 1° lug. 1997 alla Regione amministrativa speciale (RAS) di Hong Kong.
-In base a una dichiarazione della Repubblica Popolare Cinese del 13 dic. 19994, la Conv. è
+b In base a una dichiarazione della Repubblica Popolare Cinese del 13 dic. 19994, la Conv. è
 applicabile dal 20 dic. 1999 alla Regione amministrativa speciale (RAS) di Macao.
+
+6
