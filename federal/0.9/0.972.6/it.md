@@ -4,8 +4,8 @@ sr: "0.972.6"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/389"
 title: "Statuto del 29 giugno 2015 Banca asiatica d'investimento per le infrastrutture (con all.)"
 lang: "it"
-version: "2017-12-22"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/389/20171222/it/pdf-a/fedlex-data-admin-ch-eli-cc-2016-389-20171222-it-pdf-a.pdf"
+version: "2018-07-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/389/20180709/it/pdf-a/fedlex-data-admin-ch-eli-cc-2016-389-20180709-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approvato dall’Assemblea federale il 18 dicembre 20151
 Strumento di ratifica depositato dalla Svizzera il 25 aprile 2016
 Entrato in vigore per la Svizzera il 25 aprile 2016
 
-(Stato 22 dicembre 2017)
+(Stato 9 luglio 2018)
 
 Gli Stati a nome dei quali è firmato il presente Accordo,
 considerando l’importanza della cooperazione regionale per sostenere la crescita e
@@ -1757,7 +1757,7 @@ della sua circoscrizione a titolo permanente o a rotazione.
 
 Aiuto finanziario multilaterale
 
-Campo d’applicazione il 22 dicembre 20172
+Campo d’applicazione il 9 luglio 20182
 Stati partecipanti
 
 Ratifica
@@ -1770,9 +1770,11 @@ Austria
 Azerbaigian
 Bangladesh
 Brunei
+Canada
 Cambogia
 Cina
 Hong Kong
+Cipro
 Corea (Sud)
 Danimarca
 Egitto
@@ -1795,11 +1797,9 @@ Kazakstan
 Kirghizistan
 Laos
 Lussemburgo
+Madagascar
 Malaysia
 Maldive
-Malta
-Mongolia
-Myanmar
 
 13 ottobre
 19 febbraio
@@ -1808,9 +1808,11 @@ Myanmar
 24 giugno
 22 marzo
 12 ottobre
+19 marzo
 17 maggio
 26 novembre
 2 dicembre
+25 giugno
 11 dicembre
 15 gennaio
 4 agosto
@@ -1833,11 +1835,9 @@ Myanmar
 11 aprile
 15 gennaio
 8 dicembre
+25 giugno
 27 marzo
 4 gennaio
-7 gennaio
-27 novembre
-1° luglio
 
 2
 
@@ -1852,9 +1852,11 @@ Entrata in vigore
 2016
 2016
 2015
+2018 A
 2016
 2015
 2015
+2018 A
 2015
 2016
 2016
@@ -1877,11 +1879,9 @@ Entrata in vigore
 2016
 2016
 2015
+2018 A
 2017 A
 2016
-2016
-2015
-2015
 
 13 ottobre
 19 febbraio
@@ -1890,9 +1890,11 @@ Entrata in vigore
 24 giugno
 22 marzo
 25 dicembre
+19 marzo
 17 maggio
 25 dicembre
 25 dicembre
+25 giugno
 25 dicembre
 15 gennaio
 4 agosto
@@ -1915,13 +1917,11 @@ Entrata in vigore
 11 aprile
 15 gennaio
 25 dicembre
+25 giugno
 27 marzo
 4 gennaio
-7 gennaio
-25 dicembre
-25 dicembre
 
-RU 2016 2391 e 2018 35.
+RU 2016 2391, 2018 35 e 2789.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet
 del DFAE (www.dfae.admin.ch/trattati).
 
@@ -1932,9 +1932,11 @@ del DFAE (www.dfae.admin.ch/trattati).
 2016
 2016
 2015
+2018
 2016
 2015
 2015
+2018
 2015
 2016
 2016
@@ -1957,11 +1959,9 @@ del DFAE (www.dfae.admin.ch/trattati).
 2016
 2016
 2015
+2018
 2017
 2016
-2016
-2015
-2015
 
 0.972.6
 
@@ -1972,6 +1972,9 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Malta
+Mongolia
+Myanmar
 Nepal
 Norvegia
 Nuova Zelanda
@@ -1983,7 +1986,9 @@ Portogallo
 Qatar
 Regno Unito*
 Russia
+Samoa
 Singapore
+Spagna
 Sri Lanka
 Svezia*
 Svizzera*
@@ -1993,8 +1998,12 @@ Timor Est
 Turchia
 Ungheria
 Uzbekistan
+Vanuatu
 Vietnam*
 
+7 gennaio
+27 novembre
+1° luglio
 13 gennaio
 22 dicembre
 7 dicembre
@@ -2006,7 +2015,9 @@ Vietnam*
 24 giugno
 3 dicembre
 28 dicembre
+3 aprile
 10 settembre
+19 dicembre
 22 giugno
 23 giugno
 25 aprile
@@ -2016,6 +2027,7 @@ Vietnam*
 15 gennaio
 16 giugno
 30 novembre
+6 marzo
 11 aprile
 
 Entrata in vigore
@@ -2027,11 +2039,16 @@ Entrata in vigore
 2015
 2015
 2016
+2015
+2015
+2016
 2017
 2016
 2015
 2015
+2018 A
 2015
+2017
 2016
 2016
 2016
@@ -2041,8 +2058,12 @@ Entrata in vigore
 2016
 2017 A
 2016
+2018 A
 2016
 
+7 gennaio
+25 dicembre
+25 dicembre
 13 gennaio
 25 dicembre
 25 dicembre
@@ -2054,7 +2075,9 @@ Entrata in vigore
 24 giugno
 25 dicembre
 28 dicembre
+3 aprile
 25 dicembre
+19 dicembre
 22 giugno
 23 giugno
 25 aprile
@@ -2064,6 +2087,7 @@ Entrata in vigore
 15 gennaio
 16 giugno
 30 novembre
+6 marzo
 11 aprile
 
 2016
@@ -2073,11 +2097,16 @@ Entrata in vigore
 2015
 2015
 2016
+2015
+2015
+2016
 2017
 2016
 2015
 2015
+2018
 2015
+2017
 2016
 2016
 2016
@@ -2087,6 +2116,7 @@ Entrata in vigore
 2016
 2017
 2016
+2018
 2016
 
 * Riserve e dichiarazioni.

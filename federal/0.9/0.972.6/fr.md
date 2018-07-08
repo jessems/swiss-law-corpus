@@ -4,8 +4,8 @@ sr: "0.972.6"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/389"
 title: "Statuts du 29 juin 2015 de la Banque asiatique d'investissement dans les infrastructures (avec annexes)"
 lang: "fr"
-version: "2017-12-22"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/389/20171222/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2016-389-20171222-fr-pdf-a.pdf"
+version: "2018-07-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/389/20180709/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2016-389-20180709-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approuvés par l’Assemblée fédérale le 18 décembre 20151
 Instrument de ratification déposé par la Suisse le 25 avril 2016
 Entrés en vigueur pour la Suisse le 25 avril 2016
 
-(Etat le 22 décembre 2017)
+(Etat le 9 juillet 2018)
 
 Les pays au nom desquels est signé le présent Accord,
 considérant l’importance que revêt la coopération régionale pour soutenir la croissance et promouvoir le développement économique et social des économies d’Asie
@@ -79,13 +79,11 @@ promouvoir l’investissement de capitaux publics et privés dans la région à
 des fins de développement, en particulier pour le développement des infrastructures et d’autres secteurs productifs;
 
 (ii) utiliser les ressources dont elle dispose pour financer ce développement dans
-la région, y compris les projets et programmes qui contribuent le plus efficacement à la croissance économique harmonieuse de la région dans son
-ensemble, en accordant une attention particulière aux besoins des membres
-les moins avancés de la région;
+la région, y compris les projets et programmes qui contribuent le plus efficacement à la croissance économique harmonieuse de la région dans son ensemble, en accordant une attention particulière aux besoins des membres les
+moins avancés de la région;
 (iii) encourager les investissements privés dans des projets, des entreprises et des
 activités qui contribuent au développement économique de la région, en particulier dans l’infrastructure et d’autres secteurs productifs, et suppléer
-l’investissement privé lorsque des capitaux privés ne sont pas disponibles
-selon des modalités et à des conditions raisonnables; et
+l’investissement privé lorsque des capitaux privés ne sont pas disponibles selon des modalités et à des conditions raisonnables; et
 (iv) mener toute autre action et fournir tout autre service susceptibles de favoriser l’exercice de ces fonctions.
 Art. 3
 
@@ -227,9 +225,8 @@ un délai raisonnable, le montant complémentaire dans sa monnaie nécessaire po
 cette monnaie par la Banque au titre de sa souscription.
 (iv) Si la Banque estime que la valeur de change de la monnaie d’un
 membre s’est appréciée dans une mesure significative, elle verse à ce
-membre, dans un délai raisonnable, le montant dans cette monnaie
-nécessaire pour ajuster la valeur de l’ensemble des montants détenus
-dans cette monnaie par la Banque au titre de sa souscription.
+membre, dans un délai raisonnable, le montant dans cette monnaie nécessaire pour ajuster la valeur de l’ensemble des montants détenus dans
+cette monnaie par la Banque au titre de sa souscription.
 (v) La Banque peut renoncer à ses droits à versement découlant du point
 (iii) et le membre peut renoncer à ses droits à versement découlant du
 point (iv).
@@ -512,8 +509,7 @@ portée sur le titre.
 7.
 
 La Banque peut, conformément à un cadre applicable aux fonds en fiducie
-approuvé par le Conseil des gouverneurs, établir et gérer des fonds en fiducie pour d’autres parties, pour autant qu’ils correspondent à son objet et
-relèvent de ses fonctions.
+approuvé par le Conseil des gouverneurs, établir et gérer des fonds en fiducie pour d’autres parties, pour autant qu’ils correspondent à son objet et relèvent de ses fonctions.
 
 8.
 
@@ -535,14 +531,13 @@ Banque. La totalité des frais de gestion d’un fonds spécial est imputée à 
 2. Les fonds spéciaux acceptés par la Banque peuvent être utilisés selon des modalités et conditions compatibles avec l’objet et les fonctions de la Banque et conformes
 à l’accord relatif à ces fonds.
 3. La Banque adopte les règles et règlements particuliers qui sont requis pour la
-mise en place, la gestion et l’utilisation de chaque fonds spécial. Ces règles et
-10
+mise en place, la gestion et l’utilisation de chaque fonds spécial. Ces règles et rè10
 
 Banque asiatique d’investissement dans les infrastructures. Statuts
 
 0.972.6
 
-règlements doivent être compatibles avec les dispositions du présent Accord, à
+glements doivent être compatibles avec les dispositions du présent Accord, à
 l’exception des dispositions expressément applicables aux seules opérations ordinaires de la Banque.
 4. L’expression «ressources de fonds spéciaux» s’entend des ressources de tout
 fonds spécial et comprend:
@@ -652,13 +647,11 @@ Banque asiatique d’investissement dans les infrastructures. Statuts
 éventuelle conformément à l’art. 25, par. 6;
 (vi) d’élire le président, de le suspendre ou de le relever de ses fonctions et de
 déterminer sa rémunération et les autres conditions d’exercice de ses fonctions;
-(vii) d’approuver, après examen du rapport des commissaires aux comptes, le
-bilan général et le compte de profits et pertes de la Banque;
+(vii) d’approuver, après examen du rapport des commissaires aux comptes, le bilan général et le compte de profits et pertes de la Banque;
 (viii) de déterminer le montant des réserves ainsi que l’affectation et la répartition
 des bénéfices nets de la Banque;
 (ix) de modifier le présent Accord;
-(x) de décider de mettre fin aux opérations de la Banque et d’en répartir les
-actifs; et
+(x) de décider de mettre fin aux opérations de la Banque et d’en répartir les actifs; et
 (xi) d’exercer les autres pouvoirs expressément conférés par le présent Accord
 au Conseil des gouverneurs.
 3. Le Conseil des gouverneurs conserve tout pouvoir pour exercer son autorité sur
@@ -820,8 +813,7 @@ nombre de voix dont disposent les gouverneurs qui l’ont élu et de celui dont 
 de l’Annexe B.
 (i)
 
-Un administrateur qui dispose des voix de plus d’un membre peut voter
-séparément pour ces membres.
+Un administrateur qui dispose des voix de plus d’un membre peut voter séparément pour ces membres.
 
 (ii) Sauf disposition contraire expressément énoncée par le présent Accord, le
 Conseil d’administration statue sur toutes les questions qui lui sont soumises
@@ -1025,11 +1017,10 @@ prix de rachat.
 la Banque et qu’elle détermine en tenant compte de sa situation financière.
 (iv) Si la Banque subit des pertes sur des prêts, garanties, prises de participation
 ou autres financements figurant à son bilan à la date à laquelle le pays cesse
-d’être membre et que le montant de ces pertes excède le montant de la
-réserve pour pertes à cette date, le pays concerné rembourse, sur demande, le
+d’être membre et que le montant de ces pertes excède le montant de la réserve pour pertes à cette date, le pays concerné rembourse, sur demande, le
 montant à hauteur duquel le prix de rachat de ses parts aurait été réduit si les
-pertes avaient été prises en compte à la date de détermination du prix de
-rachat. En outre, l’ancien membre reste redevable de tout appel à souscription non libérée conformément à l’art. 6, par. 3, dans la même mesure qu’il
+pertes avaient été prises en compte à la date de détermination du prix de rachat. En outre, l’ancien membre reste redevable de tout appel à souscription
+non libérée conformément à l’art. 6, par. 3, dans la même mesure qu’il aurait
 
 20
 
@@ -1037,8 +1028,8 @@ Banque asiatique d’investissement dans les infrastructures. Statuts
 
 0.972.6
 
-aurait été tenu d’y répondre si l’insuffisance des capitaux propres et l’appel
-étaient intervenus à la date de détermination du prix de rachat de ses parts.
+été tenu d’y répondre si l’insuffisance des capitaux propres et l’appel étaient
+intervenus à la date de détermination du prix de rachat de ses parts.
 4. Si la Banque met fin à ses opérations conformément à l’art. 41 dans les six (6)
 mois suivant la date à laquelle un pays cesse d’être membre, tous les droits du pays
 concerné sont déterminés conformément aux dispositions des art. 41 à 43. Ce pays
@@ -1124,8 +1115,7 @@ de conclure des contrats;
 
 (ii) d’acquérir et d’aliéner des biens immobiliers et mobiliers;
 (iii) d’ester et de se défendre en justice; et
-(iv) de prendre toutes les autres mesures nécessaires ou utiles aux fins de son
-objet et de ses activités.
+(iv) de prendre toutes les autres mesures nécessaires ou utiles aux fins de son objet et de ses activités.
 Art. 46
 
 Immunité de procédure judiciaire
@@ -1192,8 +1182,7 @@ actions menées dans l’exercice de leurs fonctions officielles, sauf si la
 Banque lève leur immunité, et bénéficient de l’inviolabilité de tous leurs documents et dossiers officiels;
 
 (ii) s’ils ne sont pas des citoyens ou des ressortissants du pays concerné, bénéficient des mêmes immunités au regard des restrictions à l’immigration, des
-obligations d’enregistrement des étrangers et des obligations du service
-national, ainsi que des mêmes facilités au regard de la législation sur les
+obligations d’enregistrement des étrangers et des obligations du service national, ainsi que des mêmes facilités au regard de la législation sur les
 23
 
 0.972.6
@@ -1651,8 +1640,7 @@ un pourcentage du total des voix dont disposent les gouverneurs représentant
 les membres régionaux (gouverneurs régionaux). Le pourcentage minimum
 initial pour les administrateurs régionaux est fixé à 6 %.
 (b) Le pourcentage minimum pour les administrateurs non-régionaux est fixé
-comme un pourcentage du total des voix dont disposent les gouverneurs
-représentant les membres non-régionaux (gouverneurs non-régionaux). Le
+comme un pourcentage du total des voix dont disposent les gouverneurs représentant les membres non-régionaux (gouverneurs non-régionaux). Le
 pourcentage minimum initial pour les administrateurs non-régionaux est fixé
 à 15 %.
 3. Pourcentage d’ajustement. Pour ajuster les droits de vote entre les circonscriptions lorsque plusieurs tours de scrutin sont nécessaires conformément au par. 7
@@ -1661,9 +1649,7 @@ d’ajustement pour les administrateurs régionaux et un pourcentage d’ajustem
 pour les administrateurs non-régionaux. Chacun des pourcentages d’ajustement doit
 être supérieur au pourcentage minimum correspondant.
 (a) Le pourcentage d’ajustement pour les administrateurs régionaux est fixé
-comme un pourcentage du total des voix dont disposent les gouverneurs
-régionaux. Le pourcentage d’ajustement initial pour les administrateurs
-régionaux est fixé à 15 %.
+comme un pourcentage du total des voix dont disposent les gouverneurs régionaux. Le pourcentage d’ajustement initial pour les administrateurs régionaux est fixé à 15 %.
 (b) Le pourcentage d’ajustement pour les administrateurs non-régionaux est fixé
 comme un pourcentage du total des voix dont disposent les gouverneurs
 non-régionaux. Le pourcentage d’ajustement initial pour les administrateurs
@@ -1737,7 +1723,7 @@ circonscription à titre permanent ou sur une base tournante.
 
 Banque asiatique d’investissement dans les infrastructures. Statuts
 
-Champ d’application le 22 décembre 20172
+Champ d’application le 9 juillet 20182
 Etats parties
 
 Ratification
@@ -1752,12 +1738,15 @@ Azerbaïdjan
 Bangladesh
 Brunéi
 Cambodge
+Canada
 Chine
 Hong Kong
 Corée (Sud)
+Chypre
 Danemark
 Egypte
 Emirats arabes unis
+Espagne
 Ethiopie
 Fidji
 Finlande
@@ -1775,14 +1764,10 @@ Kazakhstan
 Kirghizistan
 Laos
 Luxembourg
+Madagascar
 Malaisie
 Maldives
 Malte
-Mongolie
-Myanmar
-Norvège
-Nouvelle-Zélande
-Népal
 
 13 octobre
 21 décembre
@@ -1793,12 +1778,15 @@ Népal
 22 mars
 12 octobre
 17 mai
+19 mars
 26 novembre
 2 décembre
 11 décembre
+25 juin
 15 janvier
 4 août
 15 janvier
+19 décembre
 13 mai
 11 décembre
 7 janvier
@@ -1816,14 +1804,10 @@ Népal
 11 avril
 15 janvier
 8 décembre
+25 juin
 27 mars
 4 janvier
 7 janvier
-27 novembre
-1er juillet
-22 décembre
-7 décembre
-13 janvier
 
 2
 
@@ -1838,12 +1822,15 @@ Entrée en vigueur
 2016
 2015
 2016
+2018 A
 2015
 2015
 2015
+2018 A
 2016
 2016
 2016
+2017
 2017 A
 2017 A
 2016
@@ -1861,13 +1848,9 @@ Entrée en vigueur
 2016
 2016
 2015
+2018 A
 2017 A
 2016
-2016
-2015
-2015
-2015
-2015
 2016
 
 13 octobre
@@ -1879,12 +1862,15 @@ Entrée en vigueur
 22 mars
 25 décembre
 17 mai
+19 mars
 25 décembre
 25 décembre
 25 décembre
+25 juin
 15 janvier
 4 août
 15 janvier
+19 décembre
 13 mai
 11 décembre
 7 janvier
@@ -1902,14 +1888,10 @@ Entrée en vigueur
 11 avril
 15 janvier
 25 décembre
+25 juin
 27 mars
 4 janvier
 7 janvier
-25 décembre
-25 décembre
-25 décembre
-25 décembre
-13 janvier
 
 2017
 2015
@@ -1920,14 +1902,17 @@ Entrée en vigueur
 2016
 2015
 2016
+2018
 2015
 2015
 2015
+2018
 2016
 2016
 2016
 2017
 2017
+2017
 2016
 2015
 2017
@@ -1943,17 +1928,14 @@ Entrée en vigueur
 2016
 2016
 2015
+2018
 2017
 2016
-2016
-2015
-2015
-2015
-2015
 2016
 
-RO 2016 2391, 2018 35. Une version du champ d’application mise à jour est publiée sur
-le site web du DFAE (www.dfae.admin.ch/traites).
+RO 2016 2391, 2018 35 2789.
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(www.dfae.admin.ch/traites).
 
 33
 
@@ -1966,6 +1948,11 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Mongolie
+Myanmar
+Norvège
+Nouvelle-Zélande
+Népal
 Oman
 Ouzbékistan
 Pakistan
@@ -1976,6 +1963,7 @@ Portugal
 Qatar
 Royaume-Uni*
 Russie
+Samoa
 Singapour
 Sri Lanka
 Suède*
@@ -1984,8 +1972,14 @@ Tadjikistan
 Turquie
 Thaïlande*
 Timor-Leste
+Vanuatu
 Vietnam*
 
+27 novembre
+1er juillet
+22 décembre
+7 décembre
+13 janvier
 21 juin
 30 novembre
 22 décembre
@@ -1996,6 +1990,7 @@ Vietnam*
 24 juin
 3 décembre
 28 décembre
+3 avril
 10 septembre
 22 juin
 23 juin
@@ -2004,12 +1999,18 @@ Vietnam*
 15 janvier
 20 juin
 22 novembre
+6 mars
 11 avril
 
 *
 
 Entrée en vigueur
 
+2015
+2015
+2015
+2015
+2016
 2016
 2016
 2015
@@ -2020,6 +2021,7 @@ Entrée en vigueur
 2016
 2015
 2015
+2018 A
 2015
 2016
 2016
@@ -2028,8 +2030,14 @@ Entrée en vigueur
 2016
 2016
 2017 A
+2018 A
 2016
 
+25 décembre
+25 décembre
+25 décembre
+25 décembre
+13 janvier
 21 juin
 30 novembre
 25 décembre
@@ -2040,6 +2048,7 @@ Entrée en vigueur
 24 juin
 25 décembre
 28 décembre
+3 avril
 25 décembre
 22 juin
 23 juin
@@ -2048,8 +2057,14 @@ Entrée en vigueur
 15 janvier
 20 juin
 22 novembre
+6 mars
 11 avril
 
+2015
+2015
+2015
+2015
+2016
 2016
 2016
 2015
@@ -2060,6 +2075,7 @@ Entrée en vigueur
 2016
 2015
 2015
+2018
 2015
 2016
 2016
@@ -2068,6 +2084,7 @@ Entrée en vigueur
 2016
 2016
 2017
+2018
 2016
 
 Réserves et déclarations.
