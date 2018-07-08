@@ -4,8 +4,8 @@ sr: "0.972.6"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/389"
 title: "Übereinkommen vom 29. Juni 2015 Asiatische Infrastruktur-Investitionsbank (mit Anhängen)"
 lang: "de"
-version: "2017-12-22"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/389/20171222/de/pdf-a/fedlex-data-admin-ch-eli-cc-2016-389-20171222-de-pdf-a.pdf"
+version: "2018-07-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/389/20180709/de/pdf-a/fedlex-data-admin-ch-eli-cc-2016-389-20180709-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 18. Dezember 20151
 Ratifikationsurkunde von der Schweiz hinterlegt am 25. April 2016
 In Kraft getreten für die Schweiz am 25. April 2016
 
-(Stand am 22. Dezember 2017)
+(Stand am 9. Juli 2018)
 
 Die Staaten, in deren Namen dieses Übereinkommen unterzeichnet wird,
 eingedenk der Bedeutung der regionalen Zusammenarbeit für die Stützung des
@@ -1792,10 +1792,11 @@ Stellvertretender Direktoren durch die Direktoren gelten vorbehaltlich des Grund
 
 Multilaterale Finanzhilfe
 
-Geltungsbereich am 22. Dezember 20172
+Geltungsbereich am 9. Juli 20182
 Vertragsstaaten
 
 Ratifikation
+Beitritt (B)
 
 Inkrafttreten
 
@@ -1822,12 +1823,14 @@ Israel
 Italien
 Jordanien
 Kambodscha
+Kanada
 Kasachstan
 Katar
 Kirgisistan
 Korea (Süd-)
 Laos
 Luxemburg
+Madagaskar
 Malaysia
 Malediven
 Malta
@@ -1837,9 +1840,6 @@ Nepal
 Neuseeland
 Niederlande*
 Norwegen
-Oman
-Österreich
-Pakistan
 
 13. Oktober
 2017 B
@@ -1880,6 +1880,8 @@ Pakistan
 25. Dezember 2015
 17. Mai
 2016
+19. März
+2018 B
 18. April
 2016
 24. Juni
@@ -1890,6 +1892,8 @@ Pakistan
 15. Januar
 2016
 8. Dezember 2015
+25. Juni
+2018 B
 27. März
 2017 B
 4. Januar
@@ -1903,10 +1907,6 @@ Pakistan
 2016
 7. Dezember 2015
 16. Dezember 2015
-22. Dezember 2015
-21. Juni
-2016
-3. Dezember 2015
 22. Dezember 2015
 
 13. Oktober
@@ -1947,6 +1947,8 @@ Pakistan
 25. Dezember 2015
 17. Mai
 2016
+19. März
+2018
 18. April
 2016
 24. Juni
@@ -1957,6 +1959,8 @@ Pakistan
 15. Januar
 2016
 25. Dezember 2015
+25. Juni
+2018
 27. März
 2017
 4. Januar
@@ -1970,17 +1974,13 @@ Pakistan
 25. Dezember 2015
 25. Dezember 2015
 25. Dezember 2015
-21. Juni
-2016
-25. Dezember 2015
-25. Dezember 2015
 
 2
 
 34
 
-AS 2016 2391 und 2018 35. Eine aktualisierte Fassung des Geltungsbereiches findet sich
-auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
+AS 2016 2391, 2018 35 2789. Eine aktualisierte Fassung des Geltungsbereiches findet
+sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
 
 0.972.6
 
@@ -1989,17 +1989,23 @@ Asiatische Infrastruktur-Investitionsbank. Übereink.
 Vertragsstaaten
 
 Ratifikation
+Beitritt (B)
 
 Inkrafttreten
 
+Oman
+Österreich
+Pakistan
 Philippinen
 Polen
 Portugal
 Russland
+Samoa
 Saudi-Arabien
 Schweden*
 Schweiz*
 Singapur
+Spanien
 Sri Lanka
 Tadschikistan
 Thailand*
@@ -2007,16 +2013,24 @@ Timor-Leste
 Türkei
 Ungarn
 Usbekistan
+Vanuatu
 Vereinigte Arabische Emirate
 Vereinigtes Königreich*
 Vietnam*
+Zypern
 
+21. Juni
+2016
+3. Dezember 2015
+22. Dezember 2015
 28. Dezember 2016 B
 15. Juni
 2016
 8. Februar
 2017
 28. Dezember 2015
+3. April
+2018 B
 19. Februar
 2016
 23. Juni
@@ -2024,6 +2038,7 @@ Vietnam*
 25. April
 2016
 10. September 2015
+19. Dezember 2017
 22. Juni
 2016
 16. Januar
@@ -2036,18 +2051,28 @@ Vietnam*
 16. Juni
 2017 B
 30. November 2016
+6. März
+2018 B
 15. Januar
 2016
 3. Dezember 2015
 11. April
 2016
+25. Juni
+2018 B
 
+21. Juni
+2016
+25. Dezember 2015
+25. Dezember 2015
 28. Dezember 2016
 15. Juni
 2016
 8. Februar
 2017
 28. Dezember 2015
+3. April
+2018
 19. Februar
 2016
 23. Juni
@@ -2055,6 +2080,7 @@ Vietnam*
 25. April
 2016
 25. Dezember 2015
+19. Dezember 2017
 22. Juni
 2016
 16. Januar
@@ -2067,11 +2093,15 @@ Vietnam*
 16. Juni
 2017
 30. November 2016
+6. März
+2018
 15. Januar
 2016
 25. Dezember 2015
 11. April
 2016
+25. Juni
+2018
 
 * Vorbehalte und Erklärungen
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme
