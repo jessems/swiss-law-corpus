@@ -4,12 +4,12 @@ sr: "0.975.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1968/982_1022_938"
 title: "Convenzione del 18 marzo 1965 per la composizione delle controversie relative agli investimenti fra Stati e cittadini d'altri Stati"
 lang: "it"
-version: "2014-06-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1968/982_1022_938/20140618/it/pdf-a/fedlex-data-admin-ch-eli-cc-1968-982_1022_938-20140618-it-pdf-a.pdf"
+version: "2018-07-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1968/982_1022_938/20180709/it/pdf-a/fedlex-data-admin-ch-eli-cc-1968-982_1022_938-20180709-it-pdf-a.pdf"
 format: "pdf"
 ---
 
-Traduzione1
+Traduzione
 
 0.975.2
 
@@ -18,11 +18,11 @@ per la composizione delle controversie relative
 agli investimenti fra Stati e cittadini d’altri Stati
 Conchiusa a Washington il 18 marzo 1965
 Firmata dalla Svizzera il 22 settembre 1967
-Approvata dall’Assemblea federale il 12 marzo 19682
+Approvata dall’Assemblea federale il 12 marzo 19681
 Deposito dell’istrumento di ratificazione da parte della Svizzera: 15 maggio 1968
 Data dell’entrata in vigore per la Svizzera: 14 giugno 1968
 
-(Stato 18 giugno 2014)
+(Stato 9 luglio 2018)
 
 Preambolo
 Gli Stati contraenti
@@ -40,11 +40,8 @@ Dichiarando che senza espresso consenso in merito, nessuno Stato contraente, in
 quanto abbia ratificato, accettato od approvata la presente Convenzione, è considerata aver assunto alcun obbligo in quanto riguarda la conciliazione o l’arbitrato;
 hanno convenuto le seguenti disposizioni:
 
-RU 1968 938; FF 1967 II 1085
+RU 1968 938; FF 1967 II 1460 ediz. franc. 1442 ediz. ted.
 1
-Il testo originale francese è pubblicato sotto lo stesso numero nell’edizione francese della
-presente Raccolta.
-2
 RU 1968 937
 
 1
@@ -56,8 +53,7 @@ Protezione degli investimenti
 Capitolo I
 Ufficio internazionale per la composizione delle controversie
 relative agli investimenti
-Sezione 1
-Istituzione e organizzazione
+Sezione 1 Istituzione e organizzazione
 Art. 1
 1) Giusta la presente Convenzione, è istituito un Ufficio internazionale per la composizione delle controversie relative agli investimenti (appresso Ufficio).
 2) L’Ufficio ha lo scopo d’elargire, conformemente alle disposizioni della presente
@@ -73,8 +69,7 @@ Art. 3
 L’Ufficio si compone di un Consiglio amministrativo e di un Segretariato. Esso
 compila un elenco dei conciliatori ed uno degli arbitri.
 
-Sezione 2
-Del Consiglio amministrativo
+Sezione 2 Del Consiglio amministrativo
 Art. 4
 1) Il Consiglio amministrativo comprende un rappresentante di ogni Stato contraente. Un supplente può fungere da rappresentante se quest’ultimo è assente da una
 riunione o è impedito.
@@ -151,8 +146,7 @@ Le funzioni di membro del Consiglio amministrativo e di Presidente non sono rimu
 
 Protezione degli investimenti
 
-Sezione 3
-Del Segretariato
+Sezione 3 Del Segretariato
 Art. 9
 Il Segretariato è composto di un Segretario generale, di uno o più Segretari generali
 aggiunti e del personale.
@@ -170,14 +164,14 @@ Art. 11
 Il Segretario generale è il rappresentante legale dell’Ufficio, lo dirige, risponde
 dell’amministrazione e dell’assunzione del personale conformemente alle disposizioni della presente Convenzione ed ai regolamenti adottati dal Consiglio amministrativo. Esso svolge la funzione di cancelliere ed autentica le sentenze arbitrali giusta la presente Convenzione certificandone le copie.
 
-Sezione 4
-Degli elenchi
+Sezione 4 Degli elenchi
 Art. 12
 L’elenco dei conciliatori e quello degli arbitri sono composti di persone qualificate,
 designate come sotto, che hanno accettato di figurare su detti elenchi.
 Art. 13
 1) Ogni Stato contraente può designare, per ogni elenco, quattro persone non necessariamente suoi cittadini.
 2) Il Presidente ha la facoltà di designare, per ogni elenco, dieci persone. Tra le persone di un medesimo elenco non devono essercene di ugual cittadinanza.
+
 4
 
 Composizione delle controversie relative agli investimenti fra Stati
@@ -205,8 +199,7 @@ concorso alla sua designazione essa è reputata nominata da detto Stato.
 3) Ogni designazione dev’essere notificata al Segretario generale e entra in vigore
 alla data di ricezione della notifica.
 
-Sezione 5
-Del finanziamento dell’Ufficio
+Sezione 5 Del finanziamento dell’Ufficio
 Art. 17
 Se le spese di gestione dell’Ufficio non possono essere coperte dalle tasse pagate per
 l’utilizzazione dei servizi o da altre fonti di reddito, l’eccedenza è sopportata dagli
@@ -214,16 +207,15 @@ Stati contraenti membri della Banca, in proporzione alle rispettive sottoscrizio
 capitale, e dagli Stati contraenti che, conformemente ai regolamenti adottati dal
 Consiglio amministrativo, non sono membri della Banca.
 
+Sezione 6 Statuti, immunità e privilegi
+Art. 18
+L’Ufficio ha piena personalità giuridica internazionale. Inoltre esso ha facoltà di:
 5
 
 0.975.2
 
 Protezione degli investimenti
 
-Sezione 6
-Statuti, immunità e privilegi
-Art. 18
-L’Ufficio ha piena personalità giuridica internazionale. Inoltre esso ha facoltà di:
 a.
 
 vincolarsi per contratto;
@@ -261,6 +253,12 @@ Art. 22
 Le disposizioni dell’articolo 21 sono applicabili alle persone che partecipano alle
 istanze oggetto della presente Convenzione in qualità di Parti in causa, d’agenti, di
 consiglieri, d’avvocati, di testimoni o di periti; tuttavia la lettera b è applicabile soltanto ai trasferimenti ed al soggiorno di dette persone nel Paese ove ha luogo la procedura.
+Art. 23
+1) Gli archivi dell’Ufficio sono inviolabili ovunque essi si trovino.
+2) Ogni Stato contraente accorda alle comunicazioni ufficiali dell’Ufficio il medesimo trattamento di favore concesso ad altre istituzioni internazionali.
+Art. 24
+1) L’Ufficio, i suoi beni, averi e redditi come pure le operazioni che esso svolge
+nell’ambito della presente Convenzione sono esenti da ogni forma d’imposta o dazio
 
 6
 
@@ -269,12 +267,6 @@ e cittadini d’altri Stati. Conv.
 
 0.975.2
 
-Art. 23
-1) Gli archivi dell’Ufficio sono inviolabili ovunque essi si trovino.
-2) Ogni Stato contraente accorda alle comunicazioni ufficiali dell’Ufficio il medesimo trattamento di favore concesso ad altre istituzioni internazionali.
-Art. 24
-1) L’Ufficio, i suoi beni, averi e redditi come pure le operazioni che esso svolge
-nell’ambito della presente Convenzione sono esenti da ogni forma d’imposta o dazio
 doganale. L’Ufficio è parimenti esentato da ogni obbligo relativo al pagamento
 d’imposta o dazi doganali.
 2) Nessun genere d’imposta è prelevato sulle indennità che l’Ufficio paga al Presidente od ai membri del Consiglio amministrativo o sui salari sugli onorari o su altre
@@ -286,8 +278,7 @@ se, detta imposta ha, quale unico fondamento giuridico la sede dell’Ufficio o 
 ove si sta svolgendo l’istanza o quello in cui sono pagati i sopraccitati onorari e
 indennità.
 
-Capitolo II
-Della competenza dell’Ufficio
+Capitolo II Della competenza dell’Ufficio
 Art. 25
 1) Nell’ambito delle competenze dell’Ufficio rientrano le controversie d’ordine giuridico fra uno Stato contraente (od una collettività pubblica od un ente da esso
 dipendente e all’uopo designato) ed un cittadino di un altro Stato contraente in relazione diretta con un investimento, sottoposte all’Ufficio col consenso scritto delle
@@ -307,22 +298,23 @@ b.
 
 Tutte le persone giuridiche che possiedono la nazionalità di uno Stato contraente, che non sia Parte nella controversia, alla data in cui le Parti hanno
 convenuto di sottoporre la controversia alla procedura di conciliazione o
+d’arbitrato, come pure tutte le persone giuridiche aventi la nazionalità dello
+Stato contraente, Parte nella controversia alla data di cui sopra, ma che le
+Parti hanno convenuto, ai sensi della presente Convenzione, di considerare
+nazionali d’un altro Stato contraente, in ragione del controllo esercitato su di
+essi da interessi esteri.
+
+3) Il consenso dato da una collettività pubblica o da un ente dipendente da uno Stato
+contraente è subordinato all’approvazione di detto Stato, salvo se quest’ultimo
+comunichi all’Ufficio che l’approvazione di cui sopra non è necessaria.
+4) Ogni Stato contraente ha la facoltà, al momento della ratifica, dell’accettazione o
+dell’approvazione della Convenzione oppure ad una data ulteriore, di portare a
 7
 
 0.975.2
 
 Protezione degli investimenti
 
-d’arbitrato, come pure tutte le persone giuridiche aventi la nazionalità dello
-Stato contraente, Parte nella controversia alla data di cui sopra, ma che le
-Parti hanno convenuto, ai sensi della presente Convenzione, di considerare
-nazionali d’un altro Stato contraente, in ragione del controllo esercitato su di
-essi da interessi esteri.
-3) Il consenso dato da una collettività pubblica o da un ente dipendente da uno Stato
-contraente è subordinato all’approvazione di detto Stato, salvo se quest’ultimo
-comunichi all’Ufficio che l’approvazione di cui sopra non è necessaria.
-4) Ogni Stato contraente ha la facoltà, al momento della ratifica, dell’accettazione o
-dell’approvazione della Convenzione oppure ad una data ulteriore, di portare a
 conoscenza dell’Ufficio la o le categorie di controversie da esso giudicate sottoponibili alla competenza dell’Ufficio. Il Segretario generale ne dà immediata notizia a
 tutti gli altri Stati contraenti. Detta notifica non costituisce il consenso di cui al capoverso 1).
 Art. 26
@@ -339,14 +331,18 @@ Contraente, non si conformi alla sentenza resa per comporre la controversia.
 concerne gli approcci diplomatici unicamente intesi a sveltire la composizione della
 controversia.
 
-Capitolo III
-Della conciliazione
-Sezione 1
-Della richiesta di conciliazione
+Capitolo III Della conciliazione
+Sezione 1 Della richiesta di conciliazione
 Art. 28
 1) Lo Stato contraente od il cittadino di uno Stato contraente che intende avviare
 una procedura di conciliazione deve formulare, per iscritto, una richiesta in tal senso
 al Segretario generale che ne trasmette copia alla controparte.
+2) La richiesta deve contenere informazioni circa l’oggetto della controversia,
+l’identità delle Parti e il rispettivo consenso a procedere conformemente all’ordinamento procedurale attinente all’introduzione delle istanze di conciliazione e d’arbitrato.
+3) Il Segretario generale deve registrare la richiesta salvo che, giusta le informazioni
+contenute nella domanda, giudichi l’Ufficio manifestamente incompetente a regolare
+la vertenza. Egli deve immediatamente notificare alle Parti il rifiuto o l’avvenuta
+registrazione.
 
 8
 
@@ -355,15 +351,7 @@ e cittadini d’altri Stati. Conv.
 
 0.975.2
 
-2) La richiesta deve contenere informazioni circa l’oggetto della controversia,
-l’identità delle Parti e il rispettivo consenso a procedere conformemente all’ordinamento procedurale attinente all’introduzione delle istanze di conciliazione e d’arbitrato.
-3) Il Segretario generale deve registrare la richiesta salvo che, giusta le informazioni
-contenute nella domanda, giudichi l’Ufficio manifestamente incompetente a regolare
-la vertenza. Egli deve immediatamente notificare alle Parti il rifiuto o l’avvenuta
-registrazione.
-
-Sezione 2
-Della costituzione della Commissione di conciliazione
+Sezione 2 Della costituzione della Commissione di conciliazione
 Art. 29
 1) La Commissione di conciliazione (appresso Commissione) è costituita appena
 possibile dopo l’avvenuta registrazione della richiesta conformemente all’articolo 28.
@@ -390,14 +378,7 @@ caso di nomina da parte del Presidente giusta l’articolo 30.
 2) I conciliatori così designati devono possedere le qualità previste all’articolo 14,
 capoverso 1).
 
-9
-
-0.975.2
-
-Protezione degli investimenti
-
-Sezione 3
-Della procedura davanti alla Commissione
+Sezione 3 Della procedura davanti alla Commissione
 Art. 32
 1) La Commissione risolve circa la propria competenza.
 2) Qualsiasi contestazione, sollevata da una Parte e fondata sulla motivazione che la
@@ -406,6 +387,12 @@ deve essere esaminata da quest’ultima che decide se la contestazione va tratta
 Art. 33
 Ogni procedura di conciliazione è condotta conformemente alle disposizioni della
 presente Sezione e, salvo avviso contrario delle Parti, al Regolamento di conciliazione in vigore alla data in cui esse hanno consentito di ricorrere a tale procedura.
+9
+
+0.975.2
+
+Protezione degli investimenti
+
 Nel caso si verifichi un problema procedurale non contemplato dalla presente Sezione o dal Regolamento di conciliazione o da qualsiasi altro ordinamento adottato
 dalle Parti, esso è giudicato dalla Commissione.
 Art. 34
@@ -426,17 +413,8 @@ procedura arbitrale, giudiziaria o d’altro genere, invocare le opinioni espres
 dichiarazioni o le offerte di composizione che abbia ricevuto dalla controparte
 durante lo svolgimento della procedura come pure il processo verbale e le raccomandazioni della Commissione.
 
-10
-
-Composizione delle controversie relative agli investimenti fra Stati
-e cittadini d’altri Stati. Conv.
-
-0.975.2
-
-Capitolo IV
-Dell’arbitrato
-Sezione 1
-Della domanda d’arbitrato
+Capitolo IV Dell’arbitrato
+Sezione 1 Della domanda d’arbitrato
 Art. 36
 1) Lo Stato contraente o il cittadino d’uno Stato contraente che intende avviare una
 procedura d’arbitrato deve farne domanda scritta al Segretario generale che ne invia
@@ -449,8 +427,14 @@ contenute, egli non ritenga che la vertenza esuli manifestamente dalle competenz
 dell’Ufficio. Egli deve notificare senza indugio alle Parti la registrazione o il rifiuto
 di registrazione.
 
-Sezione II
-Della costituzione del Tribunale
+10
+
+Composizione delle controversie relative agli investimenti fra Stati
+e cittadini d’altri Stati. Conv.
+
+0.975.2
+
+Sezione II Della costituzione del Tribunale
 Art. 37
 1) Il Tribunale arbitrale (dappresso: Tribunale) è costituito il più presto possibile,
 dopo la registrazione d’una domanda conformemente all’articolo 36.
@@ -471,13 +455,6 @@ della registrazione della domanda da parte del Segretario generale giusta l’ar
 Parti, nomina l’arbitro o gli arbitri non ancora designati. Gli arbitri così nominati
 non possono essere cittadini dello Stato contraente che è Parte nella controversia o
 dello Stato contraente il cui cittadino è Parte della controversia.
-
-11
-
-0.975.2
-
-Protezione degli investimenti
-
 Art. 39
 Gli arbitri, componenti della maggioranza, devono essere cittadini di Stati diversi da
 quello contraente che è Parte nella controversia e da quello contraente il cui cittadino
@@ -489,12 +466,18 @@ essere scelti fuori dall’elenco degli arbitri.
 2) Gli arbitri nominati fuori dall’elenco degli arbitri devono possedere le qualità di
 cui all’articolo 14, capoverso 1).
 
-Sezione 3
-Dei poteri e delle funzioni del Tribunale
+Sezione 3 Dei poteri e delle funzioni del Tribunale
 Art. 41
 1) Il Tribunale risolve circa la propria competenza.
 2) Qualsiasi contestazione, sollevata da una Parte e fondata sulla motivazione che la
 controversia non compete all’Ufficio oppure, per altre ragioni, al Tribunale, deve
+
+11
+
+0.975.2
+
+Protezione degli investimenti
+
 essere esaminata da quest’ultimo che decide se la contestazione va trattata preliminarmente o assieme alla questione principale.
 Art. 42
 1) Il Tribunale risolve la controversia conformemente alle norme di diritto convenute dalle Parti. Se quest’ultime non s’accordano, il Tribunale applica il diritto dello
@@ -505,9 +488,6 @@ sia chiaro per quanto concerne il punto litigioso.
 Art. 43
 Salvo altro accordo delle Parti, il Tribunale, qualora lo ritenga necessario, può ogni
 momento durante i dibattiti:
-
-12
-
 a.
 
 chiedere alle Parti di produrre tutti i documenti o gli altri mezzi di prova, e
@@ -515,11 +495,6 @@ chiedere alle Parti di produrre tutti i documenti o gli altri mezzi di prova, e
 b.
 
 recarsi in loco e procedere a tutte le indagini ch’esso ritenga necessarie.
-
-Composizione delle controversie relative agli investimenti fra Stati
-e cittadini d’altri Stati. Conv.
-
-0.975.2
 
 Art. 44
 Le procedure d’arbitrato sono condotte conformemente alle disposizioni della presente sezione e, salvo altro accordo delle Parti, al Regolamento arbitrale in vigore
@@ -534,28 +509,28 @@ la richiesta alla Parte in mora, deve concederle un congruo termine prima di pro
 l’intenzione di comparire o di far valere i propri diritti.
 Art. 46
 Salvo altro accordo fra le Parti, il Tribunale deve, a richiesta di una di esse, statuire
-su tutte le domande incidentali, addizionali o riconvenzionali riferentesi direttamente all’oggetto della controversia, alla condizione che il consenso delle Parti si
-estenda anche a tali domande e che esse siano di competenza dell’ufficio.
+su tutte le domande incidentali, addizionali o riconvenzionali riferentesi direttamente
+all’oggetto della controversia, alla condizione che il consenso delle Parti si estenda
+anche a tali domande e che esse siano di competenza dell’ufficio.
+12
+
+Composizione delle controversie relative agli investimenti fra Stati
+e cittadini d’altri Stati. Conv.
+
+0.975.2
+
 Art. 47
 Salvo altro accordo fra le Parti, il Tribunale, ritenuto che le circostanze lo esigono,
 può raccomandare tutti i provvedimenti temporanei intesi a tutelare i diritti delle
 Parti.
 
-Sezione 4
-Della sentenza
+Sezione 4 Della sentenza
 Art. 48
 1) Il Tribunale statuisce su ogni questione a maggioranza del plenum.
 2) La sentenza è rilasciata per scritto e firmata da tutti i membri del Tribunale che
 l’hanno votata.
 3) La sentenza deve essere motivata e deve trattare tutte le conclusioni sottoposte al
 Tribunale.
-
-13
-
-0.975.2
-
-Protezione degli investimenti
-
 4) Ogni membro del Tribunale può allegare alla sentenza sia il parere personale –
 rispondente o meno a quello della maggioranza – sia la menzione della propria
 disapprovazione.
@@ -579,6 +554,12 @@ Art. 50
 portata della sentenza, può essere oggetto d’una domanda d’interpretazione indirizzata per scritto al Segretario generale da una delle Parti.
 2) Ove sia possibile, la domanda è sottoposta al Tribunale che ha pronunciato la
 sentenza. Altrimenti, va costituito un nuovo Tribunale conformemente alla sezione 2
+13
+
+0.975.2
+
+Protezione degli investimenti
+
 del presente capitolo. Il Tribunale, qualora ritenga che circostanze lo esigono, può
 decidere di sospendere l’esecuzione della sentenza fin che esso si sia pronunciato
 sulla domanda d’interpretazione.
@@ -592,14 +573,6 @@ nuovo e, in ogni caso, entro tre anni dalla data della sentenza.
 3) Ove sia possibile, la domanda è sottoposta al Tribunale che ha pronunciato la
 sentenza; altrimenti va costituito un nuovo Tribunale conformemente alla Sezione 2
 del presente capitolo.
-
-14
-
-Composizione delle controversie relative agli investimenti fra Stati
-e cittadini d’altri Stati. Conv.
-
-0.975.2
-
 4) Il Tribunale, qualora ritenga che le circostanze lo esigono, può decidere di
 sospendere l’esecuzione della sentenza fin che esso si sia pronunciato sulla domanda
 di revisione. Se la Parte ricorrente chiede anche la sospensione dell’esecuzione,
@@ -636,6 +609,14 @@ della controversia o dello Stato il cui cittadino è parte della controversia e 
 essere stati designati nell’elenco degli arbitri da uno degli Stati in questione o aver
 svolto le funzioni di conciliatore nell’affare in questione. Il Comitato ha la facoltà
 d’annullare la sentenza completamente o parzialmente per uno dei motivi menzionati nel capoverso 1).
+
+14
+
+Composizione delle controversie relative agli investimenti fra Stati
+e cittadini d’altri Stati. Conv.
+
+0.975.2
+
 4) Le disposizioni degli articoli da 41 a 45, 48, 49, 53 e 54 come anche dei capitoli
 VI e VII s’applicano mutatis mutandis alla procedura davanti al Comitato.
 5) Il Comitato, qualora ritenga che circostanze lo esigano, può decidere di sospendere l’esecuzione della sentenza finché si sia pronunciato sulla domanda d’annullamento. Se la parte ricorrente chiede anche la sospensione dell’esecuzione,
@@ -644,14 +625,7 @@ tale richiesta.
 6) Se la sentenza è annullata, la controversia è sottoposta, su domanda della Parte
 più diligente, a un nuovo Tribunale costituito conformemente alla Sezione 2 del presente capitolo.
 
-15
-
-0.975.2
-
-Protezione degli investimenti
-
-Sezione 6
-Del riconoscimento e dell’esecuzione della sentenza
+Sezione 6 Del riconoscimento e dell’esecuzione della sentenza
 Art. 53
 1) La sentenza è vincolante per le Parti e non può essere oggetto di ricorso o
 reclamo salvo quelli previsti nella presente Convenzione. Ciascuna Parte deve dare
@@ -674,6 +648,13 @@ al Segretario generale il Tribunale competente o l’autorità che esso ha desig
 tale scopo e lo aggiorna su eventuali mutazioni.
 3) Negli Stati sul cui territorio si cerca di procedere, l’esecuzione è disciplinata
 dalla legislazione, ivi in vigore, concernente l’esecuzione delle sentenze.
+
+15
+
+0.975.2
+
+Protezione degli investimenti
+
 Art. 55
 Nessuna disposizione dell’articolo 54 può essere interpretata quale eccezione al
 diritto, in vigore in uno Stato contraente, concernente l’immunità d’esecuzione per
@@ -685,13 +666,6 @@ Art. 56
 1) Una volta costituiti Commissione o Tribunale e avviate le procedure, la loro
 composizione non può più essere modificata. Tuttavia, in caso di decesso, incapacità
 o dimissione d’un conciliatore o d’un arbitro, è provveduto alla vacanza conformemente alle disposizioni del capitolo III, Sezione 2 o del capitolo IV, Sezione 2.
-16
-
-Composizione delle controversie relative agli investimenti fra Stati
-e cittadini d’altri Stati. Conv.
-
-0.975.2
-
 2) Ogni membro d’una Commissione o d’un Tribunale deve portare a termine il
 mandato anche se il suo nome non è più contenuto nell’elenco.
 3) Se un conciliatore o un arbitro designato da una Parte dimissiona senza il consenso della Commissione, rispettivamente del Tribunale, il Presidente provvede alla
@@ -706,33 +680,32 @@ Art. 58
 Gli altri membri della Commissione o, rispettivamente, del Tribunale, si pronunciano in merito alle domande di ricusazione. In caso di parità di voti o se la domanda
 concerne un arbitro o un conciliatore unico oppure la maggioranza della Commissione o del Tribunale, la decisione è presa dal Presidente. Se è riconosciuta la fondatezza della domanda, il membro ricusato è sostituito conformemente alle disposizioni del capitolo III, Sezione 2 o del capitolo IV Sezione 2.
 
-Capitolo VI
-Delle spese procedurali
+Capitolo VI Delle spese procedurali
 Art. 59
 Le tasse dovute dalle Parti per i Servizi dell’Ufficio sono stabilite dal Segretario
 generale, conformemente ai regolamenti adottati in proposito dal Consiglio amministrativo.
+
+16
+
+Composizione delle controversie relative agli investimenti fra Stati
+e cittadini d’altri Stati. Conv.
+
+0.975.2
+
 Art. 60
-1) Ciascuna Commissione e ciascun Tribunale stabiliscono gli onorari e le spese
-dei propri membri, entro i limiti definiti dal Consiglio amministrativo e dopo aver
+1) Ciascuna Commissione e ciascun Tribunale stabiliscono gli onorari e le spese dei
+propri membri, entro i limiti definiti dal Consiglio amministrativo e dopo aver
 consultato il Segretario generale.
 2) Nonostante le disposizioni del capoverso precedente, le Parti possono prestabilire, d’intesa con la Commissione o il Tribunale, gli onorari e le spese dei membri.
 Art. 61
 1) Nella procedura di conciliazione, gli onorari e le spese dei membri della Commissione e le tasse per i servizi dell’Ufficio sono ripartite ugualmente fra le Parti.
 Ciascuna Parte sopporta le altre proprie spese nate per bisogni della procedura.
-
-17
-
-0.975.2
-
-Protezione degli investimenti
-
 2) Nella procedura arbitrale il Tribunale stabilisce, salvo altro accordo fra le Parti,
 l’ammontare delle spese di esse nate per i bisogni della procedura, e decide le modalità di ripartizione e di pagamento di queste spese, degli onorari, delle spese dei
 membri del Tribunale e delle tasse per i servizi dell’Ufficio. Questa decisione è parte
 integrante della sentenza.
 
-Capitolo VII
-Del luogo di procedura
+Capitolo VII Del luogo di procedura
 Art. 62
 Le procedure di conciliazione e d’arbitrato si svolgono nella sede dell’Ufficio; sono
 riservate le disposizioni che seguono.
@@ -749,29 +722,25 @@ b.
 in qualsiasi altro luogo approvato dalla Commissione o dal Tribunale dopo
 aver consultato il Segretario generale.
 
-Capitolo VIII
-Controversie fra Stati contraenti
+Capitolo VIII Controversie fra Stati contraenti
 Art. 64
 Le controversie nell’interpretazione o l’applicazione della presente Convenzione che
 non fossero composte pacificamente vanno sottoposte alla Corte internazionale di
 giustizia su domanda d’una qualsiasi Parte alla controversia, a meno che gli Stati
 interessati non convengano un’altra composizione.
+17
 
-Capitolo IX
-Emendamenti
+0.975.2
+
+Protezione degli investimenti
+
+Capitolo IX Emendamenti
 Art. 65
 Ogni Stato contraente può proporre emendamenti alla presente Convenzione. Il
 tenore d’ogni emendamento deve essere comunicato al Segretario generale almeno
 90 giorni prima della riunione del Consiglio amministrativo durante la quale deve
 essere esaminato l’emendamento in questione. Il Segretario generale lo trasmette a
 tutti i membri del Consiglio amministrativo.
-18
-
-Composizione delle controversie relative agli investimenti fra Stati
-e cittadini d’altri Stati. Conv.
-
-0.975.2
-
 Art. 66
 1) Se il Consiglio amministrativo decide alla maggioranza dei due terzi del plenum,
 l’emendamento proposto è distribuito a tutti gli Stati contraenti per essere ratificato,
@@ -780,8 +749,7 @@ accettato o approvato. L’emendamento entra in vigore 30 giorni dopo che il dep
 cittadini, fondati sulla presente Convenzione e nati dal consenso alla competenza
 dell’Ufficio prima dell’entrata in vigore dell’emendamento.
 
-Capitolo X
-Disposizioni finali
+Capitolo X Disposizioni finali
 Art. 67
 La presente Convenzione è aperta alla firma degli Stati membri della Banca. Essa lo
 è parimenti per tutti gli altri Stati partecipanti allo Statuto della Corte internazionale
@@ -794,15 +762,16 @@ Stato che depositi ulteriormente lo strumento di ratificazione, accettazione o a
 Art. 69
 Ciascun Stato contraente deve prendere le misure legislative o altre che fossero
 necessarie per dare effetto, sul proprio territorio, alle disposizioni della Convenzione.
-Art. 70
-La presente Convenzione si applica a tutti i territori rappresentati sul piano internazionale da uno Stato contraente, tranne quelli che esso ha escluso mediante notificazione indirizzata al depositario della presente Convenzione nel momento della ratificazione, accettazione o approvazione o successivamente.
 
-19
+18
+
+Composizione delle controversie relative agli investimenti fra Stati
+e cittadini d’altri Stati. Conv.
 
 0.975.2
 
-Protezione degli investimenti
-
+Art. 70
+La presente Convenzione si applica a tutti i territori rappresentati sul piano internazionale da uno Stato contraente, tranne quelli che esso ha escluso mediante notificazione indirizzata al depositario della presente Convenzione nel momento della ratificazione, accettazione o approvazione o successivamente.
 Art. 71
 Ciascun Stato contraente può disdire la presente Convenzione mediante notificazione indirizzata al depositario. La disdetta prende effetto dopo 6 mesi dal ricevimento della notificazione.
 Art. 72
@@ -815,14 +784,12 @@ funge da depositario della presente Convenzione. Il depositario ne trasmette cop
 certificate conformi agli Stati membri della Banca e a ogni altro Stato invitato a firmare la Convenzione.
 Art. 74
 Il depositario registra la presente Convenzione presso il Segretariato delle Nazioni
-Unite conformemente all’articolo 102 della Carta delle Nazioni Unite3 e ai pertinenti
+Unite conformemente all’articolo 102 della Carta delle Nazioni Unite2 e ai pertinenti
 Regolamenti adottati dall’Assemblea generale.
 Art. 75
 Il depositario notifica a tutti gli Stati firmatari le informazioni concernenti:
 
-3
-
-20
+2
 
 a.
 
@@ -841,6 +808,14 @@ d.
 
 le esclusioni dell’applicazione territoriale conformemente all’articolo 70;
 
+RS 0.120
+
+19
+
+0.975.2
+
+Protezione degli investimenti
+
 e.
 
 la data d’entrata in vigore degli emendamenti conformemente all’articolo 66;
@@ -849,33 +824,29 @@ f.
 
 le disdette conformemente all’articolo 71.
 
-RS 0.120
-
-Composizione delle controversie relative agli investimenti fra Stati
-e cittadini d’altri Stati. Conv.
-
-0.975.2
-
 Fatto a Washington nelle lingue inglese, spagnola e francese, i tre testi facenti parimenti fede, in un solo esemplare depositato negli archivi della Banca Internazionale
 per la Ricostruzione e lo Sviluppo che ha significato mediante firma d’accettare le
 funzioni assegnatele in virtù della presente Convenzione.
-
 Per la Banca Internazionale per la Ricostruzione e il Promovimento economico:
-(firmato) George D. Woods
+
+George D. Woods
+
+A. Broches
+
 Presidente
 
-(firmato) A. Broches
 Consigliere giuridico
 
 18 marzo 1965
 
-21
+20
 
 0.975.2
 
-Protezione degli investimenti
+Composizione delle controversie relative agli investimenti fra Stati
+e cittadini d’altri Stati. Conv.
 
-Campo d’applicazione il 18 giugno 20144
+Campo d’applicazione il 9 luglio 20183
 Stati partecipanti
 
 Ratifica
@@ -919,8 +890,6 @@ Colombia
 Comore
 Congo (Brazzaville)
 Congo (Kinshasa)
-Corea (Sud)
-Costa Rica
 
 25 giugno
 1968
@@ -984,10 +953,6 @@ Costa Rica
 1966
 29 aprile
 1970
-21 febbraio
-1967
-27 aprile
-1993
 
 25 luglio
 14 novembre
@@ -1026,12 +991,8 @@ Costa Rica
 7 dicembre
 14 ottobre
 29 maggio
-23 marzo
-27 maggio
 
-4
-
-22
+3
 
 1968
 1991
@@ -1070,23 +1031,25 @@ Costa Rica
 1978
 1966
 1970
-1967
-1993
 
 RU 1972 1869, 1974 1411, 1976 503, 1977 10, 1978 310, 1980 1478, 1982 1996, 1986
-2059, 1987 1867, 1991 803, 1992 997, 2003 3365, 2006 2795, 2008 43 e 2014 2167.
+2059, 1987 1867, 1991 803, 1992 997, 2003 3365, 2006 2795, 2008 43, 2014 2167 e
+2018 2743.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
 DFAE (www.dfae.admin.ch/trattati).
 
+21
+
 0.975.2
 
-Composizione delle controversie relative agli investimenti fra Stati
-e cittadini d’altri Stati. Conv.
+Protezione degli investimenti
 
 Stati partecipanti
 
 Ratifica
 
+Corea (Sud)
+Costa Rica
 Côte d'Ivoire
 Croazia
 Danimarca
@@ -1115,6 +1078,7 @@ Guyana
 Haiti
 Honduras
 Indonesia
+Iraq
 Irlanda
 Islanda
 Israele
@@ -1130,9 +1094,9 @@ Liberia
 Lituania
 Lussemburgo
 Macedonia
-Madagascar
-Malawi
 
+21 febbraio
+27 aprile
 16 febbraio
 22 settembre
 24 aprile
@@ -1161,6 +1125,7 @@ Malawi
 27 ottobre
 14 febbraio
 28 settembre
+17 novembre
 7 aprile
 25 luglio
 22 giugno
@@ -1176,11 +1141,13 @@ Malawi
 6 luglio
 30 luglio
 27 ottobre
-6 settembre
-23 agosto
+
+22
 
 Entrata in vigore
 
+1967
+1993
 1966
 1998
 1968
@@ -1209,6 +1176,7 @@ Entrata in vigore
 2009
 1989
 1968
+2015
 1981
 1966
 1983
@@ -1224,9 +1192,9 @@ Entrata in vigore
 1992
 1970
 1998
-1966
-1966
 
+23 marzo
+27 maggio
 14 ottobre
 22 ottobre
 24 maggio
@@ -1255,6 +1223,7 @@ Entrata in vigore
 26 novembre
 16 marzo
 28 ottobre
+17 dicembre
 7 maggio
 14 ottobre
 22 luglio
@@ -1270,9 +1239,9 @@ Entrata in vigore
 5 agosto
 29 agosto
 26 novembre
-14 ottobre
-14 ottobre
 
+1967
+1993
 1966
 1998
 1968
@@ -1301,6 +1270,7 @@ Entrata in vigore
 2009
 1989
 1968
+2015
 1981
 1966
 1983
@@ -1316,18 +1286,20 @@ Entrata in vigore
 1992
 1970
 1998
-1966
-1966
-23
 
 0.975.2
 
-Protezione degli investimenti
+Composizione delle controversie relative agli investimenti fra Stati
+e cittadini d’altri Stati. Conv.
 
 Stati partecipanti
 
 Ratifica
 
+Entrata in vigore
+
+Madagascar
+Malawi
 Malaysia
 Mali
 Malta
@@ -1339,12 +1311,13 @@ Moldova
 Mongolia
 Montenegro
 Mozambico
+Nauru
 Nepal
 Nicaragua
 Niger
 Nigeria
 Norvegia
-Nuova Zelandaa
+Nuova Zelanda a
 Oman
 Paesi Bassi
 Aruba
@@ -1370,10 +1343,9 @@ Saint Kitts e Nevis
 Saint Lucia
 Saint Vincent e Grenadine
 Salomone, Isole
-Samoa
-São Tomé e Príncipe
-Seicelle
 
+6 settembre
+23 agosto
 8 agosto
 3 gennaio
 3 novembre
@@ -1385,6 +1357,7 @@ Seicelle
 14 giugno
 10 aprile
 7 giugno
+12 aprile
 7 gennaio
 20 marzo
 14 novembre
@@ -1397,6 +1370,8 @@ Seicelle
 14 settembre
 
 1966
+1966
+1966
 1978
 2003
 1967
@@ -1407,6 +1382,7 @@ Seicelle
 1991
 2013
 1995
+2016
 1969
 1995
 1966
@@ -1419,6 +1395,8 @@ Seicelle
 1966
 
 14 ottobre
+14 ottobre
+14 ottobre
 2 febbraio
 3 dicembre
 10 giugno
@@ -1429,6 +1407,7 @@ Seicelle
 14 luglio
 10 maggio
 7 luglio
+12 maggio
 6 febbraio
 19 aprile
 14 dicembre
@@ -1469,9 +1448,6 @@ Seicelle
 4 giugno
 16 dicembre
 8 settembre
-25 aprile
-20 maggio
-20 marzo
 
 1966
 1975
@@ -1480,9 +1456,6 @@ Seicelle
 1984
 2002
 1981
-1978
-2013
-1978
 
 14 ottobre
 1966
@@ -1518,17 +1491,9 @@ Seicelle
 2003
 8 ottobre
 1981
-25 maggio
-1978
-19 giugno
-2013
-19 aprile
-1978
 
-24
-
-Entrata in vigore
-
+1966
+1966
 1966
 1978
 2003
@@ -1540,6 +1505,7 @@ Entrata in vigore
 1991
 2013
 1995
+2016
 1969
 1995
 1966
@@ -1551,15 +1517,20 @@ Entrata in vigore
 1966
 1966
 
+23
+
 0.975.2
 
-Composizione delle controversie relative agli investimenti fra Stati
-e cittadini d’altri Stati. Conv.
+Protezione degli investimenti
 
 Stati partecipanti
 
 Ratifica
 
+Samoa
+San Marino
+São Tomé e Príncipe
+Seicelle
 Senegal
 Serbia
 Sierra Leone
@@ -1593,6 +1564,10 @@ Yemen
 Zambia
 Zimbabwe
 
+25 aprile
+18 aprile
+20 maggio
+20 marzo
 21 aprile
 9 maggio
 2 agosto
@@ -1627,10 +1602,17 @@ Zimbabwe
 20 maggio
 
 *
+
 a
+
+24
 
 Entrata in vigore
 
+1978
+2015
+2013
+1978
 1967
 2007
 1966
@@ -1664,6 +1646,10 @@ Entrata in vigore
 1970
 1994
 
+25 maggio
+18 maggio
+19 giugno
+19 aprile
 21 maggio
 8 giugno
 14 ottobre
@@ -1697,6 +1683,10 @@ Entrata in vigore
 17 luglio
 19 giugno
 
+1978
+2015
+2013
+1978
 1967
 2007
 1966
@@ -1730,38 +1720,9 @@ Entrata in vigore
 1970
 1994
 
-Riserve e dichiarazioni, vedi qui appresso.
+Riserve e dichiarazioni.
+Le riserve e dichiarazioni non sono pubblicate nella RU. I testi francesi e inglesi si possono
+consultare sul sito Internet dell’Organizzazione della Nazioni Unite:
+http://treaties.un.org/ od ottenere presso la Direzione del diritto internazionale pubblico
+(DDIP), Sezione trattati internazionali, 3003 Berna.
 La Conv. non vale per le Isole Cook, Niue e Tokélau.
-
-Riserve e dichiarazione
-Cina
-Conformemente all’articolo 25 par. 4 della convenzione, il Governo della Repubblica popolare di Cina dichiara che non sottoporrà i contenziosi relativi all’espropriazione o alla nazionalizzazione alla competenza del Centro.
-
-25
-
-0.975.2
-
-Protezione degli investimenti
-
-Regno Unito
-Giusta l’articolo 70 della convenzione, il Regno Unito ha escluso, al momento della
-ratificazione e sino a contraria notificazione scritta, i Territori seguenti, dei quali
-risponde quanto alle relazioni internazionali: Isole Anglonormanne, Isola di Man,
-Rodesia de Sud, Brunei, Aden, Protettorato d’Arabia del Sud, Kamaran, Isole Kuria
-Muria, Perim. Il Regno Unito ha cessato d’essere responsabile per Kamaran e il
-Protettorato d’Arabia del Sud, il 28 novembre 1967, e per Aden, Kuria Muria e
-Perim, il 30 novembre 1967. Con notificazione ricevuta il 10 novembre 1968, il
-Regno Unito ha tolto dall’elenco dei territori esclusi il Baliaggio di Guernesey che fa
-parte delle Isole Anglonormanne.
-Fino all’indipendenza delle Figi, il 10 ottobre 1970, di Mauritius, il 12 marzo 1968,
-e dello Swaziland, il 6 settembre 1968, la ratificazione del Regno Unito s’applicava
-a ciascuno dei detti Paesi. Il 4 giugno 1970, il Regno Unito ha abbandonato ogni
-responsabilità per le relazioni internazionali del Regno dei Tonga.
-Il 19 giugno 1973, la Gran Bretagna ha dichiarato che i territori qui appresso elencati
-sono esclusi dall’applicazione della convenzione: Territori britannici dell’Oceano
-Indiano, Isole Pitcairn, Antartico britannico, Zone sotto sovranità britannica in Cipro
-e Nuove Ebridi.
-La convenzione s’applica parimenti a Jersey.
-La convenzione s’applica all’isola di Man.
-
-26
