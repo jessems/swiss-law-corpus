@@ -4,12 +4,12 @@ sr: "0.975.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1968/982_1022_938"
 title: "Übereinkommen vom 18. März 1965 zur Beilegung von Investitionsstreitigkeiten zwischen Staaten und Angehörigen anderer Staaten"
 lang: "de"
-version: "2014-06-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1968/982_1022_938/20140618/de/pdf-a/fedlex-data-admin-ch-eli-cc-1968-982_1022_938-20140618-de-pdf-a.pdf"
+version: "2018-07-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1968/982_1022_938/20180709/de/pdf-a/fedlex-data-admin-ch-eli-cc-1968-982_1022_938-20180709-de-pdf-a.pdf"
 format: "pdf"
 ---
 
-Übersetzung1
+Übersetzung
 
 0.975.2
 
@@ -18,11 +18,11 @@ zur Beilegung von Investitionsstreitigkeiten
 zwischen Staaten und Angehörigen anderer Staaten
 Abgeschlossen in Washington am 18. März 1965
 Unterzeichnet von der Schweiz am 22. September 1967
-Genehmigt von der Bundesversammlung am 12. März 19682
+Genehmigt von der Bundesversammlung am 12. März 19681
 Schweizerische Ratifikationsurkunde hinterlegt am 15. Mai 1968
 In Kraft getreten für die Schweiz am 14. Juni 1968
 
-(Stand am 18. Juni 2014)
+(Stand am 9. Juli 2018)
 
 Präambel
 Die Vertragsstaaten,
@@ -45,9 +45,6 @@ Schiedsverfahren zu unterwerfen,
 sind wie folgt übereingekommen:
 AS 1968 982; BBl 1967 II 1442
 1
-Der französische Originaltext findet sich unter der gleichen Nummer in der
-entsprechenden Ausgabe dieser Sammlung.
-2
 AS 1968 981
 
 1
@@ -57,9 +54,9 @@ AS 1968 981
 Investitionsschutz
 
 Kapitel I
-Das Internationale Zentrum zur Beilegung von Investitionsstreitigkeiten
-Abschnitt 1
-Gründung und Organisation
+Das Internationale Zentrum zur Beilegung von
+Investitions-streitigkeiten
+Abschnitt 1 Gründung und Organisation
 Art. 1
 (1) Hiermit wird ein Internationales Zentrum zur Beilegung von Investitionsstreitigkeiten im (Folgenden als Zentrum bezeichnet) errichtet.
 (2) Zweck des Zentrums ist es, nach Massgabe dieses Übereinkommens Vergleichsund Schiedseinrichtungen zur Beilegung von Investitionsstreitigkeiten zwischen
@@ -72,8 +69,7 @@ Art. 3
 Das Zentrum besteht aus einem Verwaltungsrat und einem Sekretariat. Es führt je
 ein Verzeichnis von Vermittlern und von Schiedsrichtern.
 
-Abschnitt 2
-Der Verwaltungsrat
+Abschnitt 2 Der Verwaltungsrat
 Art. 4
 (1) Der Verwaltungsrat besteht aus einem Vertreter jedes Vertragsstaats. Nimmt ein
 Vertreter an einer Sitzung nicht teil oder ist er verhindert, so kann ein Stellvertreter
@@ -157,8 +153,7 @@ Art. 8
 Für die Wahrnehmung ihrer Aufgaben erhalten die Mitglieder und der Vorsitzende
 des Verwaltungsrats vom Zentrum keine Vergütung.
 
-Abschnitt 3
-Das Sekretariat
+Abschnitt 3 Das Sekretariat
 Art. 9
 Das Sekretariat besteht aus einem Generalsekretär, einem oder mehreren Stellvertretenden Generalsekretären und dem Personal.
 Art. 10
@@ -182,6 +177,11 @@ dieses Übereinkommens und der vom Verwaltungsrat beschlossenen Regelungen
 verantwortlich. Er amtiert als Kanzler und ist befugt, die auf Grund dieses Übereinkommens erlassenen Schiedssprüche zu beurkunden und Abschriften davon zu
 beglaubigen.
 
+Abschnitt 4 Verzeichnisse
+Art. 12
+Das Vermittlerverzeichnis und das Schiedsrichterverzeichnis enthalten die Namen
+geeigneter Personen, die nach den folgenden Bestimmungen benannt worden sind
+und der Aufnahme in das Verzeichnis zugestimmt haben.
 4
 
 Beilegung von Investitionsstreitigkeiten
@@ -189,12 +189,6 @@ zwischen Staaten und Angehörigen anderer Staaten. Übereink.
 
 0.975.2
 
-Abschnitt 4
-Verzeichnisse
-Art. 12
-Das Vermittlerverzeichnis und das Schiedsrichterverzeichnis enthalten die Namen
-geeigneter Personen, die nach den folgenden Bestimmungen benannt worden sind
-und der Aufnahme in das Verzeichnis zugestimmt haben.
 Art. 13
 (1) Jeder Vertragsstaat kann für jedes Verzeichnis vier Personen benennen, die nicht
 seine Staatsangehörigen zu sein brauchen.
@@ -220,17 +214,16 @@ Vertragsstaat und dem Vorsitzenden für dasselbe Verzeichnis benannt, so gilt si
 von der Stelle benannt, die sie zuerst benannt hat; ist jedoch die Person auch von
 dem Staat benannt worden, dessen Staatsangehörigkeit sie besitzt, so gilt sie als von
 diesem Staat benannt.
+(3) Alle Benennungen werden dem Generalsekretär notifiziert und werden mit
+Eingang der Notifikation wirksam.
+
 5
 
 0.975.2
 
 Investitionsschutz
 
-(3) Alle Benennungen werden dem Generalsekretär notifiziert und werden mit
-Eingang der Notifikation wirksam.
-
-Abschnitt 5
-Finanzierung des Zentrums
+Abschnitt 5 Finanzierung des Zentrums
 Art. 17
 Können die Ausgaben des Zentrums nicht aus den für die Inanspruchnahme seiner
 Dienste gezahlter Gebühren oder aus anderen Einkünften bestritten werden, so wird
@@ -239,8 +232,7 @@ ihrer Zeichnungen auf das Grundkapital der Bank und von den Staaten, die nicht
 Mitglieder der Bank sind, nach Massgabe der vom Verwaltungsrat beschlossenen
 Regelungen gedeckt.
 
-Abschnitt 6
-Rechtsstellung, Immunitäten und Vorrechte
+Abschnitt 6 Rechtsstellung, Immunitäten und Vorrechte
 Art. 18
 Das Zentrum besitzt volle internationale Rechtspersönlichkeit. Es besitzt unter
 anderem die Fähigkeit,
@@ -267,11 +259,6 @@ tätigen Personen sowie die Bediensteten des Sekretariats
 
 6
 
-Beilegung von Investitionsstreitigkeiten
-zwischen Staaten und Angehörigen anderer Staaten. Übereink.
-
-0.975.2
-
 a.
 
 sind wegen der von ihnen in Ausübung ihrer amtlichen Tätigkeit vorgenommenen Handlungen von der Gerichtsbarkeit befreit, falls nicht das Zentrum diese Immunität aufhebt,
@@ -279,10 +266,15 @@ sind wegen der von ihnen in Ausübung ihrer amtlichen Tätigkeit vorgenommenen H
 b.
 
 geniessen, falls sie nicht Angehörige des Staates sind, in dem sie ihre amtliche Tätigkeit ausüben, dieselben Befreiungen auf dem Gebiet der Einwanderung, der Ausländermeldepflicht, der Wehrpflicht und der Pflicht zu ähnlichen Leistungen sowie dieselben Erleichterungen im Devisen- und
+
+Beilegung von Investitionsstreitigkeiten
+zwischen Staaten und Angehörigen anderer Staaten. Übereink.
+
+0.975.2
+
 Reiseverkehr, wie sie von den Vertragsstaaten den in vergleichbarem Rang
 stehenden Vertretern und Bediensteten anderer Vertragsstaaten gewährt
 werden.
-
 Art. 22
 Artikel 21 findet auf die Personen Anwendung, die als Parteien, Bevollmächtigte,
 Rechtsbeistände, Anwälte, Zeugen oder Sachverständige an Verfahren nach diesem
@@ -306,20 +298,19 @@ Steuern befreit, wenn die einzige Rechtsgrundlage für eine solche Steuer der Si
 Zentrums oder der Ort ist, an dem ein solches Verfahren stattfindet oder an dem
 solche Honorare oder Aufwandsentschädigungen gezahlt werden.
 
-7
-
-0.975.2
-
-Investitionsschutz
-
-Kapitel II
-Die Zuständigkeit des Zentrums
+Kapitel II Die Zuständigkeit des Zentrums
 Art. 25
 (1) Die Zuständigkeit des Zentrums erstreckt sich auf alle unmittelbar mit einer
 Investition zusammenhängenden Rechtsstreitigkeiten zwischen einem Vertragsstaat
 (oder einer von diesem abhängigen Gebietskörperschaft oder Stelle, die er dem
 Zentrum benennt) einerseits und einem Angehörigen eines anderen Vertragsstaats
 andererseits, wenn die Parteien schriftlich eingewilligt haben, die Streitigkeiten dem
+7
+
+0.975.2
+
+Investitionsschutz
+
 Zentrum zu unterbreiten. Haben die Parteien ihre Zustimmung erteilt, so kann keine
 von ihnen sie einseitig zurücknehmen.
 (2) Der Ausdruck «Angehöriger eines anderen Vertragsstaats» bedeutet:
@@ -350,6 +341,11 @@ Absatz 1 erforderliche Zustimmung dar.
 Art. 26
 Die Zustimmung der Parteien zum Schiedsverfahren im Rahmen dieses Übereinkommens gilt, sofern nicht etwas anderes erklärt wird, zugleich als Verzicht auf
 jeden anderen Rechtsbehelf. Als Bedingung für seine Zustimmung zum Schiedsverfahren nach diesem Übereinkommen kann ein Vertragsstaat Erschöpfung der innerstaatlichen Verwaltungs- oder Gerichtsverfahren verlangen.
+Art. 27
+(1) Kein Vertragsstaat wird hinsichtlich einer Streitigkeit, die einer seiner Angehörigen und ein anderer Vertragsstaat im gegenseitigen Einvernehmen dem Schiedsverfahren nach diesem Übereinkommen unterwerfen wollen oder bereits unterworfen haben, diplomatischen Schutz gewähren oder einen völkerrechtlichen Anspruch
+geltend machen, es sei denn, dass der andere Vertragsstaat den in der Streitsache
+erlassenen Schiedsspruch nicht befolgt.
+
 8
 
 Beilegung von Investitionsstreitigkeiten
@@ -357,17 +353,11 @@ zwischen Staaten und Angehörigen anderer Staaten. Übereink.
 
 0.975.2
 
-Art. 27
-(1) Kein Vertragsstaat wird hinsichtlich einer Streitigkeit, die einer seiner Angehörigen und ein anderer Vertragsstaat im gegenseitigen Einvernehmen dem Schiedsverfahren nach diesem Übereinkommen unterwerfen wollen oder bereits unterworfen haben, diplomatischen Schutz gewähren oder einen völkerrechtlichen Anspruch
-geltend machen, es sei denn, dass der andere Vertragsstaat den in der Streitsache
-erlassenen Schiedsspruch nicht befolgt.
 (2) Informelle diplomatische Schritte, die lediglich darauf gerichtet sind, die Beilegung der Streitigkeit zu erleichtern, fallen nicht unter den Begriff des diplomatischen
 Schutzes im Sinne von Absatz 1.
 
-Kapitel III
-Das Vergleichsverfahren
-Abschnitt 1
-Antrag auf Einleitung des Vergleichsverfahrens
+Kapitel III Das Vergleichsverfahren
+Abschnitt 1 Antrag auf Einleitung des Vergleichsverfahrens
 Art. 28
 (1) Wünscht ein Vertragsstaat oder ein Angehöriger eines Vertragsstaats ein Vergleichsverfahren einzuleiten, so richtet er ein diesbezügliches schriftliches Begehren
 an den Generalsekretär, der es der anderen Partei in Abschrift zuleitet.
@@ -376,8 +366,7 @@ und ihre Zustimmung zum Vergleichsverfahren nach Massgabe der Verfahrensordnung 
 (3) Der Generalsekretär registriert das Begehren, sofern er nicht auf Grund der darin
 enthaltenen Angaben feststellt, dass die Streitigkeit offensichtlich nicht in die Zuständigkeit des Zentrums fällt. Er notifiziert den Parteien unverzüglich die Registrierung oder deren Ablehnung.
 
-Abschnitt 2
-Bildung der Vergleichskommission
+Abschnitt 2 Bildung der Vergleichskommission
 Art. 29
 (1) Die Vergleichskommission im (Folgenden als Kommission bezeichnet) wird so
 bald wie möglich nach der gemäss Artikel 28 erfolgten Registrierung des Begehrens
@@ -391,19 +380,21 @@ b.
 
 Können die Parteien sich nicht über die Anzahl der Vermittler und die Art
 ihrer Ernennung einigen, so besteht die Kommission aus drei Vermittlern,
+wobei jede Partei einen Vermittler ernennt und der dritte, der von Vorsitz in
+der Kommission führt, in gegenseitigen Einvernehmen von den Parteien ernannt wird.
+
+Art. 30
+Ist die Kommission nicht binnen 90 Tagen nach der gemäss Artikel 28 Absatz 3
+vorgenommenen Absendung der Notifikation der Registrierung des Begehrens durch
+den Generalsekretär oder binnen einer anderen von den Parteien vereinbarten Frist
+gebildet worden, so ernennt der Vorsitzende auf Antrag einer der Parteien und,
+
 9
 
 0.975.2
 
 Investitionsschutz
 
-wobei jede Partei einen Vermittler ernennt und der dritte, der von Vorsitz in
-der Kommission führt, in gegenseitigen Einvernehmen von den Parteien ernannt wird.
-Art. 30
-Ist die Kommission nicht binnen 90 Tagen nach der gemäss Artikel 28 Absatz 3
-vorgenommenen Absendung der Notifikation der Registrierung des Begehrens durch
-den Generalsekretär oder binnen einer anderen von den Parteien vereinbarten Frist
-gebildet worden, so ernennt der Vorsitzende auf Antrag einer der Parteien und,
 soweit möglich, nach Konsultierung beider Parteien den oder die noch nicht ernannten Vermittler.
 Art. 31
 (1) Zu Vermittlern können, ausser bei Ernennung durch den Vorsitzenden nach
@@ -412,8 +403,7 @@ sind.
 (2) Zu Vermittlern ernannte Personen, die nicht im Vermittlerverzeichnis geführt
 sind, müssen die in Artikel 14 Absatz 1 vorgesehenen Eigenschaften besitzen.
 
-Abschnitt 3
-Das Verfahren vor der Kommission
+Abschnitt 3 Das Verfahren vor der Kommission
 Art. 32
 (1) Die Kommission entscheidet selbst über ihre Zuständigkeit.
 (2) Jede Einrede, die eine Partei mit der Begründung erhebt, dass die Streitigkeit
@@ -427,8 +417,15 @@ der Zustimmung der Parteien zum Vergleichsverfahren gilt. Ergibt sich eine Verfa
 einer anderen von den Parteien angenommenen Regelung behandelt ist, so wird sie
 von der Kommission entschieden.
 Art. 34
-(1) Die Kommission hat die Aufgabe, die zwischen den Parteien bestehenden Streitfragen zu klären und sich zu bemühen, eine für beide Seiten annehmbare
-
+(1) Die Kommission hat die Aufgabe, die zwischen den Parteien bestehenden Streitfragen zu klären und sich zu bemühen, eine für beide Seiten annehmbare Lösung
+herbeizuführen. Zu diesem Zweck kann die Kommission in jedem Stadium des
+Verfahrens und wiederholt Empfehlungen für die Beilegung an die Parteien richten.
+Die Parteien haben nach Treu und Glauben mit der Kommission zusammenzuarbeiten, um ihr die Erfüllung ihrer Aufgaben zu ermöglichen, und haben ihren Empfehlungen grösste Beachtung zu schenken.
+(2) Gelangen die Parteien zu einer Einigung, so fertigt die Kommission einen Bericht an, in dem die Streitfragen aufgezählt werden und die Einigung zwischen den
+Parteien festgestellt wird. Kommt die Kommission in irgendeinem Stadium des
+Verfahrens zu der Auffassung, dass keine Möglichkeit einer Einigung zwischen den
+Parteien besteht, so schliesst sie das Verfahren und fertigt einen Bericht an, in dem
+festgestellt wird, dass die Streitigkeit Gegenstand eines Vergleichsverfahrens war
 10
 
 Beilegung von Investitionsstreitigkeiten
@@ -436,15 +433,6 @@ zwischen Staaten und Angehörigen anderer Staaten. Übereink.
 
 0.975.2
 
-Lösung herbeizuführen. Zu diesem Zweck kann die Kommission in jedem Stadium
-des Verfahrens und wiederholt Empfehlungen für die Beilegung an die Parteien
-richten. Die Parteien haben nach Treu und Glauben mit der Kommission zusammenzuarbeiten, um ihr die Erfüllung ihrer Aufgaben zu ermöglichen, und haben ihren
-Empfehlungen grösste Beachtung zu schenken.
-(2) Gelangen die Parteien zu einer Einigung, so fertigt die Kommission einen Bericht an, in dem die Streitfragen aufgezählt werden und die Einigung zwischen den
-Parteien festgestellt wird. Kommt die Kommission in irgendeinem Stadium des
-Verfahrens zu der Auffassung, dass keine Möglichkeit einer Einigung zwischen den
-Parteien besteht, so schliesst sie das Verfahren und fertigt einen Bericht an, in dem
-festgestellt wird, dass die Streitigkeit Gegenstand eines Vergleichsverfahrens war
 und die Parteien keine Einigung erzielt haben. Erscheint eine Partei nicht vor der
 Kommission oder nimmt sie nicht am Verfahren teil, so schliesst die Kommission
 das Verfahren und fertigt einen Bericht an, in dem festgestellt wird, dass die Partei
@@ -453,10 +441,8 @@ Art. 35
 Sofern die Parteien nichts anderes vereinbaren, kann sich keine von ihnen anlässlich
 eines anderen Verfahrens vor einem Schiedsgericht, einem Gericht oder einer sonstigen Stelle auf die von der anderen Partei während des Vergleichsverfahrens abgegebenen Meinungsäusserungen, Erklärungen, Zugeständnisse oder Beilegungsangebote, auf den Bericht oder die Empfehlungen der Kommission berufen.
 
-Kapitel IV
-Das Schiedsverfahren
-Abschnitt 1
-Antrag auf Einleitung des Schiedsverfahrens
+Kapitel IV Das Schiedsverfahren
+Abschnitt 1 Antrag auf Einleitung des Schiedsverfahrens
 Art. 36
 (1) Wünscht ein Vertragsstaat oder ein Angehöriger eines Vertragsstaats ein
 Schiedsverfahren einzuleiten, so richtet er ein diesbezügliches schriftliches Begehren an den Generalsekretär, der es der anderen Partei in Abschrift zuleitet.
@@ -466,14 +452,7 @@ für die Einleitung von Vergleichs- und von Schiedsverfahren zu enthalten.
 (3) Der Generalsekretär registriert das Begehren, sofern er nicht auf Grund der darin
 enthaltenen Angaben feststellt, dass die Streitigkeit offensichtlich nicht in die Zuständigkeit des Zentrums fällt. Er notifiziert den Parteien unverzüglich die Registrierung oder deren Ablehnung.
 
-11
-
-0.975.2
-
-Investitionsschutz
-
-Abschnitt 2
-Bildung des Gerichts
+Abschnitt 2 Bildung des Gerichts
 Art. 37
 (1) Das Schiedsgericht im (Folgenden als Gericht bezeichnet) wird so bald wie
 möglich nach der gemäss Artikel 36 erfolgten Registrierung des Begehrens gebildet.
@@ -490,6 +469,11 @@ Art ihrer Ernennung einigen, so besteht das Gericht aus drei Schiedsrichtern,
 wobei jede Partei einen Schiedsrichter ernennt und der dritte, der den Vorsitz
 im Gericht führt, im gegenseitigen Einvernehmen von den Parteien ernannt
 wird.
+11
+
+0.975.2
+
+Investitionsschutz
 
 Art. 38
 Ist das Gericht nicht binnen 90 Tagen nach der gemäss Artikel 36 Absatz 3 vorgenommenen Absendung der Notifikation der Registrierung des Begehrens durch den
@@ -507,15 +491,7 @@ sind.
 (2) Zu Schiedsrichtern ernannte Personen, die nicht im Schiedsrichterverzeichnis
 geführt sind, müssen die in Artikel 14 Absatz 1 vorgesehenen Eigenschaften besitzen.
 
-12
-
-Beilegung von Investitionsstreitigkeiten
-zwischen Staaten und Angehörigen anderer Staaten. Übereink.
-
-0.975.2
-
-Abschnitt 3
-Befugnisse und Aufgaben des Gerichts
+Abschnitt 3 Befugnisse und Aufgaben des Gerichts
 Art. 41
 (1) Das Gericht entscheidet selbst über seine Zuständigkeit.
 (2) Jede Einrede, die eine Partei mit der Begründung erhebt, dass die Streitigkeit
@@ -527,6 +503,14 @@ Gericht das Recht des Vertragsstaats, der Streitpartei ist, – einschliesslich 
 internationalen Privatrechts – sowie die einschlägigen Regeln des Völkerrechts an.
 (2) Das Gericht kann eine Entscheidung nicht mit der Begründung ablehnen, dass
 das Recht zu dem streitigen Punkt schweigt oder unklar ist.
+
+12
+
+Beilegung von Investitionsstreitigkeiten
+zwischen Staaten und Angehörigen anderer Staaten. Übereink.
+
+0.975.2
+
 (3) Die Absätze 1 und 2 lassen die Befugnisse des Gerichts unberührt, bei Einwilligung der Parteien ex aequo et bono zu entscheiden.
 Art. 43
 Sofern die Parteien nicht anderes vereinbaren, kann das Gericht, wenn es dies für
@@ -549,13 +533,6 @@ Gericht entschieden.
 Art. 45
 (1) Erscheint eine Partei nicht vor dem Gericht oder vertritt sie ihre Sache nicht, so
 bedeutet das nicht, dass sie dem Vorbringen der anderen Partei zustimmt.
-
-13
-
-0.975.2
-
-Investitionsschutz
-
 (2) Wenn eine Partei in irgendeinem Stadium des Verfahrens nicht vor dem Gericht
 erscheint oder ihre Sache nicht vertritt, kann die andere Partei das Gericht ersuchen,
 die ihm vorgelegten Rechtsbegehren zu behandeln und einen Schiedsspruch zu
@@ -572,9 +549,13 @@ Zuständigkeit des Zentrums fallen.
 Art. 47
 Sofern die Parteien nichts anderes vereinbaren, kann das Gericht, wenn die Umstände dies nach seiner Ansicht erfordern, vorläufige Massnahmen zur Sicherung der
 Rechte beider Parteien empfehlen.
+13
 
-Abschnitt 4
-Der Schiedsspruch
+0.975.2
+
+Investitionsschutz
+
+Abschnitt 4 Der Schiedsspruch
 Art. 48
 (1) Das Gericht entscheidet alle Fragen mit Stimmenmehrheit aller seiner Mitglieder.
 (2) Der Schiedsspruch ist schriftlich zu erlassen und von den Mitgliedern des Gerichts zu unterzeichnen, die für ihn gestimmt haben.
@@ -586,14 +567,6 @@ Feststellung seiner abweichenden Meinung beifügen.
 Art. 49
 (1) Der Generalsekretär übermittelt den Parteien unverzüglich beglaubigte Abschriften des Schiedsspruchs. Der Schiedsspruch gilt als an dem Tag der Absendung
 dieser Abschriften erlassen.
-
-14
-
-Beilegung von Investitionsstreitigkeiten
-zwischen Staaten und Angehörigen anderer Staaten. Übereink.
-
-0.975.2
-
 (2) Auf einen binnen 45 Tagen nach Erlass des Schiedsspruchs einzureichenden
 Antrag einer Partei kann das Gericht nach Benachrichtigung der anderen Partei über
 jede Frage entscheiden, die es in dem Schiedsspruch zu behandeln unterlassen hat,
@@ -604,8 +577,8 @@ Artikel 51 Absatz 2 und Artikel 52 Absatz 2 vorgesehenen Fristen beginnen mit de
 Tag des Erlasses der Entscheidung zu laufen.
 
 Abschnitt 5
-Auslegung des Schiedsspruchs, Wiederaufnahmeverfahren
-und Aufhebung des Schiedsspruchs
+Auslegung des Schiedsspruchs, Wiederaufnahmeverfahren und
+Aufhebung des Schiedsspruchs
 Art. 50
 (1) Entstehen Streitigkeiten zwischen den Parteien über Sinn oder Tragweite des
 Schiedsspruchs, so kann jede Partei einen schriftlichen Antrag auf Auslegung des
@@ -614,6 +587,14 @@ Schiedsspruchs an den Generalsekretär richten.
 2 dieses Kapitels gebildet. Das Gericht kann beschliessen, die Vollstreckung des
 Schiedsspruchs bis zur Entscheidung über den Auslegungsantrag auszusetzen, wenn
 dies die Umstände nach seiner Auffassung erfordern.
+
+14
+
+Beilegung von Investitionsstreitigkeiten
+zwischen Staaten und Angehörigen anderer Staaten. Übereink.
+
+0.975.2
+
 Art. 51
 (1) Wird einer Partei eine Tatsache bekannt, die geeignet ist, den Schiedsspruch
 entscheidend zu beeinflussen, so kann sie beim Generalsekretär schriftlich ein Wiederaufnahmeverfahren beantragen, sofern die Tatsache dem Gericht und der antragstellenden Partei vor Erlass des Schiedsspruchs unbekannt war und die Unkenntnis
@@ -625,13 +606,6 @@ und in jedem Fall binnen drei Jahren nach Erlass des Schiedsspruchs zu stellen.
 (4) Das Gericht kann beschliessen, die Vollstreckung des Schiedsspruchs bis zur
 Entscheidung über den Wiederaufnahmeantrag auszusetzen, wenn dies die Umstände nach seiner Auffassung erfordern. Ersucht die antragstellende Partei um einen
 Aufschub der Vollstreckung des Schiedsspruchs, so wird die Vollstreckung vorläufig ausgesetzt, bis das Gericht über dieses Ersuchen entschieden hat.
-
-15
-
-0.975.2
-
-Investitionsschutz
-
 Art. 52
 (1) Jede Partei kann beim Generalsekretär schriftlich die Aufhebung eines Schiedsspruchs aus einem oder mehreren der folgenden Gründe beantragen:
 a.
@@ -666,6 +640,13 @@ gleiche Staatsangehörigkeit besitzen wie ein Mitglied des Gerichts, noch die St
 Streitpartei ist, besitzen, noch von einem dieser Staaten für das Schiedsrichterverzeichnis benannt worden sein, noch das Amt eines Vermittlers in der gleichen Sache
 ausgeübt haben. Der Ausschuss ist befugt, den Schiedsspruch aus einem der in
 Absatz 1 aufgeführten Gründe ganz oder teilweise aufzuheben.
+
+15
+
+0.975.2
+
+Investitionsschutz
+
 (4) die Artikel 41 bis 45, 48, 49, 53 und 54 sowie die Kapitel VI und VII sind auf
 das Verfahren vor dem Ausschuss sinngemäss anzuwenden.
 (5) Der Ausschuss kann beschliessen, die Vollstreckung des Schiedsspruchs bis zur
@@ -675,20 +656,10 @@ ausgesetzt, bis der Ausschuss über dieses Ersuchen entschieden hat.
 (6) Wird der Schiedsspruch aufgehoben, so ist die Streitigkeit auf Antrag einer der
 Parteien einem neuen nach Abschnitt 2 dieses Kapitels gebildeten Gericht zu unterbreiten.
 
-Abschnitt 6
-Anerkennung und Vollstreckung des Schiedsspruchs
+Abschnitt 6 Anerkennung und Vollstreckung des Schiedsspruchs
 Art. 53
 (1) Der Schiedsspruch ist für die Partei bindend und unterliegt keiner Berufung und
-auch keinen anderen Rechtsmitteln als denen, die in diesem Übereinkommen vorge-
-
-16
-
-Beilegung von Investitionsstreitigkeiten
-zwischen Staaten und Angehörigen anderer Staaten. Übereink.
-
-0.975.2
-
-sehen sind. Jede Partei hat den Schiedsspruch genau zu befolgen, soweit nicht die
+auch keinen anderen Rechtsmitteln als denen, die in diesem Übereinkommen vorgesehen sind. Jede Partei hat den Schiedsspruch genau zu befolgen, soweit nicht die
 Vollstreckung auf Grund dieses Übereinkommens ausgesetzt ist.
 (2) Im Sinne dieses Abschnitts umfasst der Ausdruck «Schiedsspruch» jede Entscheidung über die Auslegung, die Wiederaufnahme oder die Aufhebung nach den
 Artikeln 50, 51 oder 52.
@@ -697,14 +668,20 @@ Art. 54
 rechtskräftiges Urteil eines seiner innerstaatlichen Gerichte. Ein Vertragsstaat mit
 bundesstaatlicher Verfassung kann für die Vollstreckung des Schiedsspruchs durch
 seine Bundesgerichte sorgen und bestimmen, dass diese einen derartigen Schiedsspruch als rechtskräftiges Urteil der Gerichte eines Gliedstaats behandeln.
-(2) Eine Partei, die Anerkennung und Vollstreckung eines Schiedsspruchs im
-Hoheitsgebiet eines Vertragsstaats begehrt, hat dem zuständigen innerstaatlichen
-Gericht oder einer anderen von diesem Staat dafür bestimmten amtlichen Stelle eine
+(2) Eine Partei, die Anerkennung und Vollstreckung eines Schiedsspruchs im Hoheitsgebiet eines Vertragsstaats begehrt, hat dem zuständigen innerstaatlichen Gericht oder einer anderen von diesem Staat dafür bestimmten amtlichen Stelle eine
 vom Generalsekretär beglaubigte Abschrift des Schiedsspruchs vorzulegen. Jeder
 Vertragsstaat teilt dem Generalsekretär mit, welches Gericht zuständig oder welche
 amtliche Stelle bestimmt ist, und unterrichtet ihn über etwaige Änderungen.
 (3) Auf die Vollstreckung des Schiedsspruchs sind die Rechtsvorschriften für die
 Vollstreckung von Urteilen anzuwenden, die in dem Staat gelten, in dessen Hoheitsgebiet die Vollstreckung begehrt wird.
+
+16
+
+Beilegung von Investitionsstreitigkeiten
+zwischen Staaten und Angehörigen anderer Staaten. Übereink.
+
+0.975.2
+
 Art. 55
 Artikel 54 darf nicht so ausgelegt werden, als schaffe er eine Ausnahme von dem in
 einem Vertragsstaat geltenden Recht über die Immunität dieses Staates oder eines
@@ -720,17 +697,8 @@ Vermittlers oder Schiedsrichters freigewordenen Stellen nach Kapitel III Abschni
 oder Kapitel IV Abschnitt 2 besetzt.
 (2) Jedes Mitglied einer Kommission oder eines Gerichts übt dieses Amt weiterhin
 aus, auch wenn sein Name nicht mehr in dem Verzeichnis steht.
-
-17
-
-0.975.2
-
-Investitionsschutz
-
-(3) Tritt ein von einer Partei ernannter Vermittler oder Schiedsrichter ohne
-Zustimmung der Kommission, der er angehört, oder des Gerichts, dem er angehört,
-zurück, so besetzt der Vorsitzende die freie Stelle, indem er eine Person aus dem
-entsprechenden Verzeichnis auswählt.
+(3) Tritt ein von einer Partei ernannter Vermittler oder Schiedsrichter ohne Zustimmung der Kommission, der er angehört, oder des Gerichts, dem er angehört, zurück,
+so besetzt der Vorsitzende die freie Stelle, indem er eine Person aus dem entsprechenden Verzeichnis auswählt.
 Art. 57
 Eine Partei kann der Kommission oder dem Gericht gegenüber ein Mitglied mit der
 Begründung ablehnen, dass dieses offensichtlich nicht die in Artikel 14 Absatz 1
@@ -743,8 +711,13 @@ Die Entscheidung über einen Antrag auf Ablehnung eines Vermittlers oder Schieds
 wird die Entscheidung vom Vorsitzenden des Verwaltungsrats getroffen. Wird der
 Antrag als begründet anerkannt, so wird der betreffende Vermittler oder Schiedsrichter nach Kapitel III Abschnitt 2 oder Kapitel IV Abschnitt 2 ersetzt.
 
-Kapitel VI
-Kosten des Verfahrens
+17
+
+0.975.2
+
+Investitionsschutz
+
+Kapitel VI Kosten des Verfahrens
 Art. 59
 die von den Parteien für die Inanspruchnahme der Einrichtungen des Zentrums zu
 entrichtenden Gebühren werden vom Generalsekretär nach den vom Verwaltungsrat
@@ -756,14 +729,6 @@ die zu erstattenden Kosten ihrer Mitglieder fest.
 (2) Ungeachtet des Absatzes 1 können die Parteien im Einvernehmen mit der
 Kommission oder dem Gericht die Honorare und die zu erstattenden Kosten der
 Mitglieder im Voraus festsetzen.
-
-18
-
-Beilegung von Investitionsstreitigkeiten
-zwischen Staaten und Angehörigen anderer Staaten. Übereink.
-
-0.975.2
-
 Art. 61
 (1) Im Vergleichsverfahren werden die Honorare und die zu erstattenden Kosten der
 Kommissionsmitglieder sowie die Gebühren für die Inanspruchnahme der Einrichtungen des Zentrums zu gleichen Teilen von den Parteien getragen. Jede Partei trägt
@@ -773,13 +738,15 @@ und entscheidet über die Aufteilung und die Art der Zahlung dieser Kosten, der
 Honorare und Kosten der Gerichtsmitglieder sowie der Gebühren für die Inanspruchnahme der Einrichtungen des Zentrums. Diese Entscheidung ist Bestandteil
 des Schiedsspruchs.
 
-Kapitel VII
-Ort des Verfahrens
+Kapitel VII Ort des Verfahrens
 Art. 62
 Die Vergleichs- und Schiedsverfahren finden vorbehaltlich der folgenden Bestimmungen am Sitz des Zentrums statt.
 Art. 63
 Wenn die Parteien dies beschliessen, können Vergleichs- und Schiedsverfahren
 stattfinden:
+
+18
+
 a.
 
 am Sitz des Ständigen Schiedshofs oder einer anderen geeigneten öffentlichen oder privaten Institution, mit der das Zentrum entsprechende Abmachungen getroffen hat,
@@ -788,22 +755,19 @@ b.
 
 an jedem anderen von der Kommission oder dem Gericht nach Konsultierung des Generalsekretärs gebilligten Ort.
 
-Kapitel VIII
-Streitigkeiten zwischen Vertragsstaaten
+Beilegung von Investitionsstreitigkeiten
+zwischen Staaten und Angehörigen anderer Staaten. Übereink.
+
+0.975.2
+
+Kapitel VIII Streitigkeiten zwischen Vertragsstaaten
 Art. 64
 Jede zwischen Vertragsstaaten entstehende Streitigkeit über die Auslegung oder
 Anwendung dieses Übereinkommens, die nicht auf gütlichem Wege beigelegt wird,
 ist auf Antrag einer Streitpartei dem Internationalen Gerichtshof zu unterbreiten,
 sofern sich die beteiligten Staaten nicht auf eine andere Art der Beilegung einigen.
 
-19
-
-0.975.2
-
-Investitionsschutz
-
-Kapitel IX
-Änderungen
+Kapitel IX Änderungen
 Art. 65
 Jeder Vertragsstaat kann Änderungen dieses Übereinkommens vorschlagen. Ein
 Änderungsvorschlag ist dem Generalsekretär spätestens 90 Tage vor der Tagung des
@@ -820,26 +784,24 @@ und Pflichten eines Vertragsstaats, einer von diesem abhängigen Gebietskörpers
 Inkrafttreten der Änderung erteilten Zustimmung zur Zuständigkeit des Zentrums
 ergeben.
 
-Kapitel X
-Schlussbestimmungen
+Kapitel X Schlussbestimmungen
 Art. 67
 Dieses Übereinkommen liegt für die Mitgliedstaaten der Bank zur Unterzeichnung
 auf. Es liegt ferner für jeden anderen Staat zur Unterzeichnung auf, der Vertragspartei des Statuts des Internationalen Gerichtshofs ist und den der Verwaltungsrat mit
 Zweidrittelmehrheit seiner Mitglieder zur Unterzeichnung des Übereinkommens
 eingeladen hat.
+
+19
+
+0.975.2
+
+Investitionsschutz
+
 Art. 68
 (1) Dieses Übereinkommen bedarf der Ratifikation, der Annahme oder der Genehmigung der Unterzeichnerstaaten im Einklang mit ihren verfassungsmässigen Verfahren.
 (2) Dieses Übereinkommen tritt 30 Tage nach Hinterlegung der zwanzigsten Ratifikations-, Annahme- oder Genehmigungsurkunde in Kraft. Für jeden Staat, der seine
 Ratifikations-, Annahme- oder Genehmigungsurkunde später hinterlegt, tritt es
 30 Tage nach dieser Hinterlegung in Kraft.
-
-20
-
-Beilegung von Investitionsstreitigkeiten
-zwischen Staaten und Angehörigen anderer Staaten. Übereink.
-
-0.975.2
-
 Art. 69
 Jeder Vertragsstaat trifft alle gesetzgeberischen oder sonstigen Massnahmen, die
 erforderlich sind, um diesem Übereinkommen in seinem Hoheitsgebiet Wirksamkeit
@@ -862,25 +824,26 @@ Art. 73
 Die Ratifikations-, Annahme- oder Genehmigungsurkunden zu diesem Übereinkommen und allen etwaigen Änderungen werden bei der Bank hinterlegt, die als
 Verwahrstelle dieses Übereinkommens handelt. Die Verwahrstelle übermittelt den
 Mitgliedstaaten der Bank und allen anderen zur Unterzeichnung dieses Übereinkommens eingeladenen Staaten beglaubigte Abschriften dieses Übereinkommens.
+
+20
+
+0.975.2
+
+Beilegung von Investitionsstreitigkeiten
+zwischen Staaten und Angehörigen anderer Staaten. Übereink.
+
 Art. 74
 Die Verwahrstelle lässt dieses Übereinkommen nach Artikel 102 der Satzung der
-Vereinten Nationen3 und nach den Regelungen, die auf Grund dieser Bestimmung
+Vereinten Nationen2 und nach den Regelungen, die auf Grund dieser Bestimmung
 von der Generalversammlung angenommen worden sind, beim Sekretariat der
 Vereinten Nationen registrieren.
 Art. 75
 Die Verwahrstelle notifiziert allen Unterzeichnerstaaten
 a.
-3
 
 die Unterzeichnungen nach Artikel 67,
-SR 0.120
 
-21
-
-0.975.2
 b.
-
-Investitionsschutz
 
 die Hinterlegung von Ratifikations-, Annahme- oder Genehmigungsurkunden nach Artikel 73,
 
@@ -905,23 +868,29 @@ wobei jeder Wortlauf gleichermassen verbindlich ist, in einer Urschrift, die im
 Archiv der Internationalen Bank für Wiederaufbau und Entwicklung hinterlegt
 bleibt, welche durch ihre nachstehende Unterschrift angezeigt hat, dass sie die ihr in
 diesem Übereinkommen zugewiesenen Aufgaben annimmt.
-
 Für die Internationale Bank für Wiederaufbau und Entwicklung
-George D. Woods
-Präsident
-18. März 1965
 
-22
+George D. Woods
 
 A. Broches
+
+Präsident
+
 Leitender Rechtsberater
+
+18. März 1965
+
+2
+
+SR 0.120
+
+21
 
 0.975.2
 
-Beilegung von Investitionsstreitigkeiten
-zwischen Staaten und Angehörigen anderer Staaten. Übereink.
+Investitionsschutz
 
-Geltungsbereich am 18. Juni 20144
+Geltungsbereich am 9. Juli 20183
 Vertragsstaaten
 
 Ratifikation
@@ -966,6 +935,7 @@ Frankreich
 Gabun
 Gambia
 Georgien
+Ghana
 
 25. Juni
 1968
@@ -1035,6 +1005,8 @@ Georgien
 27. Dezember 1974
 7. August
 1992
+13. Juli
+1966
 
 25. Juli
 1968
@@ -1102,18 +1074,22 @@ Georgien
 26. Januar
 1975
 6. September 1992
+14. Oktober
+1966
 
-4
+3
 
-AS 1972 1666, 1974 1411, 1976 503, 1977 10, 1978 310, 1980 1478, 1982 1996,
-1986 2059, 1987 1867, 1991 803, 1992 997, 2003 3365, 2006 2795, 2008 43 und
-2014 2167. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
+22
 
-23
+AS 1972 1666, 1974 1411, 1976 504, 1977 10, 1978 310, 1980 1478, 1982 1996,
+1986 2059, 1987 1867, 1991 803, 1992 997, 2003 3365, 2006 2795, 2008 43, 2014 2167
+und 2018 2743. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der
+Internetseite des EDA (www.eda.admin.ch/vertraege).
 
 0.975.2
 
-Investitionsschutz
+Beilegung von Investitionsstreitigkeiten
+zwischen Staaten und Angehörigen anderer Staaten. Übereink.
 
 Vertragsstaaten
 
@@ -1121,7 +1097,6 @@ Ratifikation
 
 Inkrafttreten
 
-Ghana
 Grenada
 Griechenland
 Guatemala
@@ -1130,6 +1105,7 @@ Guyana
 Haiti
 Honduras
 Indonesien
+Irak
 Irland
 Island
 Israel
@@ -1165,10 +1141,7 @@ Malaysia
 Mali
 Malta
 Marokko
-Mauretanien
 
-13. Juli
-1966
 24. Mai
 1991
 21. April
@@ -1183,6 +1156,7 @@ Mauretanien
 14. Februar
 1989
 28. September 1968
+17. November 2015
 7. April
 1981
 25. Juli
@@ -1243,11 +1217,7 @@ Mauretanien
 3. November 2003
 11. Mai
 1967
-11. Januar
-1966
 
-14. Oktober
-1966
 23. Juni
 1991
 21. Mai
@@ -1262,6 +1232,7 @@ Mauretanien
 1989
 28. Oktober
 1968
+17. Dezember 2015
 7. Mai
 1981
 14. Oktober
@@ -1325,15 +1296,12 @@ Mauretanien
 3. Dezember 2003
 10. Juni
 1967
-14. Oktober
-1966
 
-24
+23
 
 0.975.2
 
-Beilegung von Investitionsstreitigkeiten
-zwischen Staaten und Angehörigen anderer Staaten. Übereink.
+Investitionsschutz
 
 Vertragsstaaten
 
@@ -1341,6 +1309,7 @@ Ratifikation
 
 Inkrafttreten
 
+Mauretanien
 Mauritius
 Mazedonien
 Mikronesien
@@ -1348,8 +1317,9 @@ Moldau
 Mongolei
 Montenegro
 Mosambik
+Nauru
 Nepal
-Neuseelanda
+Neuseeland a
 Nicaragua
 Niederlande
 Aruba
@@ -1376,6 +1346,7 @@ St. Lucia
 Salomoninseln
 Sambia
 Samoa
+San Marino
 São Tomé und Príncipe
 Saudi-Arabien
 Schweden
@@ -1383,10 +1354,9 @@ Schweiz
 Senegal
 Serbien
 Seychellen
-Sierra Leone
-Simbabwe
-Singapur
 
+11. Januar
+1966
 2. Juni
 1969
 27. Oktober
@@ -1401,6 +1371,8 @@ Singapur
 2013
 7. Juni
 1995
+12. April
+2016
 7. Januar
 1969
 2. April
@@ -1411,6 +1383,8 @@ Singapur
 14. September 1966
 14. September 1966
 
+14. Oktober
+1966
 2. Juli
 1969
 26. November 1998
@@ -1424,6 +1398,8 @@ Singapur
 2013
 7. Juli
 1995
+12. Mai
+2016
 6. Februar
 1969
 2. Mai
@@ -1472,6 +1448,8 @@ Singapur
 1970
 25. April
 1978
+18. April
+2015
 20. Mai
 2013
 8. Mai
@@ -1485,12 +1463,6 @@ Singapur
 2007
 20. März
 1978
-2. August
-1966
-20. Mai
-1994
-14. Oktober
-1968
 
 14. Oktober
 1966
@@ -1527,6 +1499,8 @@ Singapur
 1970
 25. Mai
 1978
+18. Mai
+2015
 19. Juni
 2013
 7. Juni
@@ -1541,16 +1515,13 @@ Singapur
 2007
 19. April
 1978
-14. Oktober
-1966
-19. Juni
-1994
-13. November 1968
-25
+
+24
 
 0.975.2
 
-Investitionsschutz
+Beilegung von Investitionsstreitigkeiten
+zwischen Staaten und Angehörigen anderer Staaten. Übereink.
 
 Vertragsstaaten
 
@@ -1558,6 +1529,9 @@ Ratifikation
 
 Inkrafttreten
 
+Sierra Leone
+Simbabwe
+Singapur
 Slowakei
 Slowenien
 Somalia
@@ -1592,6 +1566,12 @@ Jersey
 Zentralafrikanische Republik
 Zypern
 
+2. August
+1966
+20. Mai
+1994
+14. Oktober
+1968
 27. Mai
 1994
 7. März
@@ -1645,6 +1625,11 @@ Zypern
 1966
 19. Dezember 1966
 
+14. Oktober
+1966
+19. Juni
+1994
+13. November 1968
 26. Juni
 1994
 6. April
@@ -1705,51 +1690,20 @@ Zypern
 1966
 25. Dezember 1966
 
-*
-a
-
 23. Februar
 1966
 25. November 1966
 
-Vorbehalte und Erklärungen siehe hiernach.
-Das Übereinkommen gilt nicht für die Cook-Inseln, Niue und Tokelau.
+* Vorbehalte und Erklärungen.
+Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen
+und englischen Texte können auf der Internetseite der Vereinten Nationen:
+http://treaties.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden.
+a Das Übereinkommen gilt nicht für die Cook-Inseln, Niue und Tokelau.
 
-Vorbehalte und Erklärungen
-China
-Im Einklang mit Artikel 25 Absatz 4 des Übereinkommens, erklärt die Regierung
-der Volksrepublik China, dass sie nicht beabsichtigt die Streitigkeiten der Enteignung und Nationalisierung der Zuständigkeit des Zentrums zu unterwerfen.
+25
+
+0.975.2
 
 26
-
-Beilegung von Investitionsstreitigkeiten
-zwischen Staaten und Angehörigen anderer Staaten. Übereink.
-
-0.975.2
-
-Vereinigtes Königreich
-Gemäss Artikel 70 hat das Vereinigte Königreich im Zeitpunkt der Ratifikation und
-bis zur schriftlichen Notifikation des Gegenteils folgende Gebiete, für deren internationale Beziehungen es verantwortlich ist, ausgeschlossen: die Anglo-Normannischen Inseln, die Insel Man, Südrhodesien, Brunei, Aden, das Protektorat Südarabien, Kamaran, die Kuria Muria Inseln, Perim. Seit dem 28. November 1967 ist das
-Vereinigte Königreich für die internationalen Beziehungen von Kamaran und des
-Protektorats Südarabien und seit dem 30. November 1967 für diejenigen von Aden,
-der Kura Muria Inseln und Perim nicht mehr verantwortlich. Durch Notifikation,
-eingegangen am 10. November 1968, hat das Vereinigte Königreich die Landvogtei
-Guernesey, die zu den anglo-normannischen Inseln gehört, von der Liste der ausgeschlossenen Hoheitsgebiete zurückgezogen.
-Bis zur Unabhängigkeit der Fidschi am 10. Oktober 1970, von Mauritius am
-12. März 1968 und von Swasiland am 6. September 1968, hatte die Ratifikation des
-Vereinigten Königreichs auch für diese Gebiete Geltung. Am 4. Juni 1970 hat das
-Vereinigte Königreich jede Verantwortung für die Wahrung der internationalen
-Angelegenheiten des Königreichs Tonga aufgegeben.
-Am 19. Juni 1973 hat Grossbritannien erklärt, dass die nachstehenden britischen
-Gebiete von der Anwendung des Übereinkommens ausgeschlossen sind: Britische
-Gebiete im Indischen Ozean, Insel Pitcairn, Britische Antarktis, Zonen unter britischer Oberhoheit auf Zypern und Neue Hebriden.
-Das Übereinkommen gilt auch für Jersey.
-Das Übereinkommen gilt auch für die Insel Man.
-
-27
-
-0.975.2
-
-28
 
 Investitionsschutz
