@@ -4,8 +4,8 @@ sr: "946.231.178.5"
 eli: "https://fedlex.data.admin.ch/eli/cc/2018/191"
 title: "Ordinanza del 28 marzo 2018 che istituisce provvedimenti nei confronti del Venezuela"
 lang: "it"
-version: "2018-03-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/191/20180328/it/pdf-a/fedlex-data-admin-ch-eli-cc-2018-191-20180328-it-pdf-a.pdf"
+version: "2018-07-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/191/20180710/it/pdf-a/fedlex-data-admin-ch-eli-cc-2018-191-20180710-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ del Venezuela
 
 946.231.178.5
 
-del 28 marzo 2018 (Stato 28 marzo 2018)
+del 28 marzo 2018 (Stato 10 luglio 2018)
 
 Il Consiglio federale svizzero,
 visto l’articolo 2 della legge del 22 marzo 20021 sugli embarghi (LEmb);
@@ -324,11 +324,11 @@ soggette alle sanzioni finanziarie
 
 6
 
-L’all. non è pubblicato nella RU. E possibile ordinare il contenuto dell’all. presso il
-settore Sanzioni della SECO, Holzikofenweg 36, 3003 Berna oppure consultarlo al
-seguente indirizzo Internet: www.seco.admin.ch > Politica esterna e cooperazione
+Non è pubblicato nella RU (RU 2018 2571). È possibile ordinare il contenuto dell’all.
+presso il settore Sanzioni della SECO, Holzikofenweg 36, 3003 Berna oppure consultarlo
+al seguente indirizzo Internet: www.seco.admin.ch > Politica esterna e cooperazione
 economica > Relazioni economiche > Controlli all’esportazione e sanzioni >
-Sanzioni/Embarghi
+Sanzioni/Embarghi > Sanzioni della Svizzera.
 
 Provvedimenti nei confronti del Venezuela. O
 
