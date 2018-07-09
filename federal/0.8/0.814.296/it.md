@@ -4,8 +4,8 @@ sr: "0.814.296"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/459"
 title: "Convenzione internazionale del 2004 del 13 febbraio 2004 per il controllo e la gestione delle acque di zavorra e dei sedimenti delle navi (con all.)"
 lang: "it"
-version: "2017-10-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/459/20171018/it/pdf-a/fedlex-data-admin-ch-eli-cc-2017-459-20171018-it-pdf-a.pdf"
+version: "2018-07-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/459/20180710/it/pdf-a/fedlex-data-admin-ch-eli-cc-2017-459-20180710-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approvata dall’Assemblea federale il 22 marzo 20131
 Strumento di adesione depositato dalla Svizzera il 24 settembre 2013
 Entrata in vigore per la Svizzera l’8 settembre 2017
 
-(Stato 18 ottobre 2017)
+(Stato 10 luglio 2018)
 
 Le Parti alla presente Convenzione,
 ricordando l’articolo 196 paragrafo 1 della Convenzione delle Nazioni Unite del
@@ -898,7 +898,7 @@ vita di dieci anni o più; o
 
 che comporti modifiche del sistema di acque di zavorra diverse dalla sostituzione di componenti con altri dello stesso tipo. La trasformazione di una nave per soddisfare le disposizioni del regolamento D-1 non può essere considerata come una trasformazione rilevante ai fini del presente Allegato.
 
-Si veda il Codice ISM, adottato dall'Organizzazione con la risoluzione A.714(18), come
+Si veda il Codice ISM, adottato dall’Organizzazione con la risoluzione A.714(18), come
 modificato.
 
 Controllo e gestione delle acque di zavorra e dei sedimenti delle navi.
@@ -1609,7 +1609,7 @@ nave non è in grado di procedere in mare senza rappresentare una minaccia per
 7
 
 Si vedano le linee guida adottate dall’Organizzazione con la risoluzione A.739(18),
-passibili di modifiche da parte dell’Organizzazione, e i requisiti fissati dall’ Organizzazione con la risoluzione A.789(18), anch'essi passibili di modifiche da parte
+passibili di modifiche da parte dell’Organizzazione, e i requisiti fissati dall’ Organizzazione con la risoluzione A.789(18), anch’essi passibili di modifiche da parte
 dell’Organizzazione.
 
 25
@@ -2192,7 +2192,7 @@ Conv. internazionale del 2004
 
 0.814.296
 
-Campo d’applicazione il 18 ottobre 201711
+Campo d’applicazione il 10 luglio 201811
 Stati partecipanti
 
 Ratifica
@@ -2204,9 +2204,11 @@ Arabia Saudita
 Argentina
 Australia
 Bahamas
+Bangladesh
 Barbados
 Belgio
 Brasile
+Bulgaria
 Canada
 Congo (Kinshasa)
 Corea (Sud)
@@ -2215,7 +2217,9 @@ Danimarca* a
 Isole Faeröer
 Egitto
 Emirati Arabi Uniti
+Estonia
 Figi
+Filippine
 Finlandia*
 Francia*
 Georgia
@@ -2233,9 +2237,6 @@ Isole Marshall
 Kenya
 Kiribati
 Libano
-Liberia
-Madagascar
-Malaysia
 
 15 gennaio
 19 dicembre
@@ -2243,9 +2244,11 @@ Malaysia
 2 agosto
 7 giugno
 8 giugno
+7 giugno
 11 maggio
 7 marzo
 14 aprile
+30 aprile
 8 aprile
 19 maggio
 10 dicembre
@@ -2254,7 +2257,9 @@ Malaysia
 28 agosto
 11 maggio
 6 giugno
+17 aprile
 8 marzo
+6 giugno
 8 settembre
 24 settembre
 12 gennaio
@@ -2272,9 +2277,6 @@ Malaysia
 14 gennaio
 5 febbraio
 15 dicembre
-18 settembre
-27 luglio
-27 settembre
 
 11
 
@@ -2286,9 +2288,11 @@ Entrata in vigore
 2017
 2017
 2017 A
+2018 A
 2007 A
 2016
 2010
+2018 A
 2010 A
 2014 A
 2009 A
@@ -2297,7 +2301,9 @@ Entrata in vigore
 2015
 2007 A
 2017 A
+2018 A
 2016 A
+2018 A
 2016
 2008 A
 2015 A
@@ -2315,9 +2321,6 @@ Entrata in vigore
 2008
 2007 A
 2011 A
-2008 A
-2017 A
-2010 A
 
 8 settembre
 8 settembre
@@ -2325,6 +2328,11 @@ Entrata in vigore
 2 novembre
 8 settembre
 8 settembre
+7 settembre
+8 settembre
+8 settembre
+8 settembre
+30 luglio
 8 settembre
 8 settembre
 8 settembre
@@ -2333,10 +2341,9 @@ Entrata in vigore
 8 settembre
 8 settembre
 8 settembre
+17 luglio
 8 settembre
-8 settembre
-8 settembre
-8 settembre
+6 settembre
 8 settembre
 8 settembre
 8 settembre
@@ -2354,9 +2361,6 @@ Entrata in vigore
 8 settembre
 8 settembre
 8 settembre
-8 settembre
-27 ottobre
-8 settembre
 
 2017
 2017
@@ -2364,6 +2368,11 @@ Entrata in vigore
 2017
 2017
 2017
+2018
+2017
+2017
+2017
+2018
 2017
 2017
 2017
@@ -2372,13 +2381,9 @@ Entrata in vigore
 2017
 2017
 2017
+2018
 2017
-2017
-2017
-2017
-2017
-2017
-2017
+2018
 2017
 2017
 2017
@@ -2397,9 +2402,9 @@ Entrata in vigore
 2017
 2017
 
-RU 2017 3837 5879.
-Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE (www.dfae.admin.ch/trattati).
+RU 2017 3837 5879 e 2018 2785.
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet
+del DFAE (www.dfae.admin.ch/trattati).
 
 39
 
@@ -2407,13 +2412,17 @@ DFAE (www.dfae.admin.ch/trattati).
 
 Protezione dell’equilibrio ecologico
 
+Entrata in vigore
+
 Stati partecipanti
 
 Ratifica
 Adesione (A)
 
-Entrata in vigore
-
+Liberia
+Lituania
+Madagascar
+Malaysia
 Maldive
 Malta
 Marocco
@@ -2430,9 +2439,12 @@ Sant’Eustachio e Saba)
 Palau
 Panama*
 Perù
+Portogallo
+Qatar
 Russia
 Saint Kitts e Nevis
 Saint Lucia
+Seicelle
 Sierra Leone
 Singapore
 Siria
@@ -2445,6 +2457,10 @@ Trinidad e Tobago
 Turchia*
 Tuvalu
 
+18 settembre
+9 febbraio
+27 luglio
+27 settembre
 22 giugno
 7 settembre
 23 novembre
@@ -2457,6 +2473,10 @@ Tuvalu
 9 gennaio
 10 maggio
 
+2008 A
+2018 A
+2017 A
+2010 A
 2005
 2017 A
 2015
@@ -2470,6 +2490,10 @@ Tuvalu
 2010
 
 8 settembre
+9 maggio
+27 ottobre
+8 settembre
+8 settembre
 7 dicembre
 8 settembre
 8 settembre
@@ -2481,6 +2505,10 @@ Tuvalu
 8 settembre
 8 settembre
 
+2017
+2018
+2017
+2017
 2017
 2017
 2017
@@ -2497,9 +2525,12 @@ Tuvalu
 28 settembre
 19 ottobre
 10 giugno
+19 ottobre
+8 febbraio
 24 maggio
 30 agosto
 26 maggio
+27 novembre
 21 novembre
 8 giugno
 2 settembre
@@ -2516,9 +2547,12 @@ Tuvalu
 2011 A
 2016 A
 2016 A
+2017 A
+2018 A
 2012 A
 2005 A
 2016
+2017 A
 2007 A
 2017 A
 2005
@@ -2535,9 +2569,12 @@ Tuvalu
 8 settembre
 8 settembre
 8 settembre
+19 gennaio
+8 maggio
 8 settembre
 8 settembre
 8 settembre
+27 febbraio
 8 settembre
 8 settembre
 8 settembre
@@ -2554,9 +2591,12 @@ Tuvalu
 2017
 2017
 2017
+2018
+2018
 2017
 2017
 2017
+2018
 2017
 2017
 2017

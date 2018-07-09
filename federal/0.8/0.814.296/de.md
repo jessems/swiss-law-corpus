@@ -4,8 +4,8 @@ sr: "0.814.296"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/459"
 title: "Internationales Übereinkommen von 2004 vom 13. Februar 2004 zur Kontrolle und Behandlung von Ballastwasser und Sedimenten von Schiffen (mit Anhang)"
 lang: "de"
-version: "2017-10-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/459/20171018/de/pdf-a/fedlex-data-admin-ch-eli-cc-2017-459-20171018-de-pdf-a.pdf"
+version: "2018-07-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/459/20180710/de/pdf-a/fedlex-data-admin-ch-eli-cc-2017-459-20180710-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 22. März 20131
 Schweizerische Beitrittsurkunde hinterlegt am 24. September 2013
 In Kraft getreten für die Schweiz am 8. September 2017
 
-(Stand am 18. Oktober 2017)
+(Stand am 10. Juli 2018)
 
 Die Vertragsparteien dieses Übereinkommens,
 unter Berufung auf Artikel 196 Absatz 1 des Seerechtsübereinkommens der Vereinten Nationen von 19822 der wie folgt lautet, «Die Staaten ergreifen alle notwendigen
@@ -2247,7 +2247,7 @@ Internationales Übereink. von 2004
 
 0.814.296
 
-Geltungsbereich am 18. Oktober 201711
+Geltungsbereich am 10. Juli 201811
 Vertragsstaaten
 
 Ratifikation
@@ -2261,13 +2261,16 @@ Antigua und Barbuda
 Argentinien
 Australien
 Bahamas
+Bangladesch
 Barbados
 Belgien
 Brasilien
+Bulgarien
 Cook-Inseln
 Deutschland
 Dänemark* a
 Färöer
+Estland
 Fidschi
 Finnland*
 Frankreich*
@@ -2281,6 +2284,7 @@ Jamaika
 Japan*
 Jordanien
 Kanada
+Katar
 Kenia
 Kiribati
 Kongo (Kinshasa)
@@ -2288,12 +2292,7 @@ Korea (Süd-)
 Kroatien*
 Libanon
 Liberia
-Madagaskar
-Malaysia
-Malediven
-Malta
-Marokko
-Marshallinseln
+Litauen
 
 11. Mai
 2007 B
@@ -2306,12 +2305,16 @@ Marshallinseln
 2017
 8. Juni
 2017 B
+7. Juni
+2018 B
 11. Mai
 2007 B
 7. März
 2016
 14. April
 2010
+30. April
+2018 B
 2. Februar
 2010
 20. Juni
@@ -2319,6 +2322,8 @@ Marshallinseln
 11. September 2012
 28. August
 2015
+17. April
+2018 B
 8. März
 2016 B
 8. September 2016
@@ -2339,6 +2344,8 @@ Marshallinseln
 9. September 2014 B
 8. April
 2010 B
+8. Februar
+2018 B
 14. Januar
 2008
 5. Februar
@@ -2350,14 +2357,8 @@ Marshallinseln
 2010 B
 15. Dezember 2011 B
 18. September 2008 B
-27. Juli
-2017 B
-27. September 2010 B
-22. Juni
-2005
-7. September 2017 B
-23. November 2015
-26. November 2009 B
+9. Februar
+2018 B
 
 8. September 2017
 8. September 2017
@@ -2365,13 +2366,18 @@ Marshallinseln
 2. November 2017
 8. September 2017
 8. September 2017
+7. September 2018
+8. September 2017
+8. September 2017
+8. September 2017
+30. Juli
+2018
 8. September 2017
 8. September 2017
 8. September 2017
 8. September 2017
-8. September 2017
-8. September 2017
-8. September 2017
+17. Juli
+2018
 8. September 2017
 8. September 2017
 8. September 2017
@@ -2386,6 +2392,8 @@ Marshallinseln
 8. September 2017
 8. September 2017
 8. September 2017
+8. Mai
+2018
 8. September 2017
 8. September 2017
 8. September 2017
@@ -2393,18 +2401,13 @@ Marshallinseln
 8. September 2017
 8. September 2017
 8. September 2017
-27. Oktober
-2017
-8. September 2017
-8. September 2017
-7. Dezember 2017
-8. September 2017
-8. September 2017
+9. Mai
+2018
 
 11
 
-AS 2017 3837 und 5879. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf
-der Internetseite des EDA (www.eda.admin.ch/vertraege).
+AS 2017 3837 5879, 2018 2785. Eine aktualisierte Fassung des Geltungsbereiches findet
+sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
 
 43
 
@@ -2419,6 +2422,12 @@ Beitritt (B)
 
 Inkrafttreten
 
+Madagaskar
+Malaysia
+Malediven
+Malta
+Marokko
+Marshallinseln
 Mexiko
 Mongolei
 Montenegro
@@ -2432,10 +2441,13 @@ Norwegen
 Palau
 Panama*
 Peru
+Philippinen
+Portugal
 Russland
 Saudi-Arabien
 Schweden*
 Schweiz
+Seychellen
 Sierra Leone
 Singapur
 Spanien
@@ -2449,6 +2461,14 @@ Tuvalu
 Türkei*
 Vereinigte Arabische Emirate
 
+27. Juli
+2017 B
+27. September 2010 B
+22. Juni
+2005
+7. September 2017 B
+23. November 2015
+26. November 2009 B
 18. März
 2008 B
 28. September 2011 B
@@ -2458,6 +2478,13 @@ Vereinigte Arabische Emirate
 10. Mai
 2010
 
+27. Oktober
+2017
+8. September 2017
+8. September 2017
+7. Dezember 2017
+8. September 2017
+8. September 2017
 8. September 2017
 8. September 2017
 8. September 2017
@@ -2477,12 +2504,17 @@ Vereinigte Arabische Emirate
 2016 B
 10. Juni
 2016 B
+6. Juni
+2018 B
+19. Oktober
+2017 B
 24. Mai
 2012 B
 27. April
 2017 B
 24. November 2009
 24. September 2013 B
+27. November 2017 B
 21. November 2007 B
 8. Juni
 2017 B
@@ -2511,10 +2543,15 @@ Vereinigte Arabische Emirate
 8. September 2017
 8. September 2017
 8. September 2017
+6. September 2018
+19. Januar
+2018
 8. September 2017
 8. September 2017
 8. September 2017
 8. September 2017
+27. Februar
+2018
 8. September 2017
 8. September 2017
 8. September 2017
