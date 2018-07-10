@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "172.220"
 title: "Regolamento sulle deleghe di competenze decisionali"
 lang: "it"
-version: "2018-07-07"
-source: "https://www.lexfind.ch/tolv/123433/it"
+version: "2018-07-11"
+source: "https://www.lexfind.ch/tolv/123439/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22192"
 format: "pdf"
 ---
@@ -2215,40 +2215,12 @@ L
 
 801.100
 
-23 cpv. 1,
-55 cpv. 1
-legge
-sanitaria in
-
-nulla osta al libero esercizio di una professione medica
-DSS
-universitaria da parte di cittadini esteri che, in virtù di un
-trattato internazionale, possono esercitare liberamente per
-un periodo non superiore ai 90 giorni
-
-Ufficio di sanità
-
-no
-
-16
-
-172.220
-combinazio
-ne con 35
-cpv. 3
-LPMed
-L
-
-801.100
-
 23 cpv. 1
 revoca delle autorizzazioni al libero esercizio di una
 legge
 professione medica universitaria per mancanza requisiti
 sanitaria in
 combinazio
-ne con 38
-LPMed
 
 DSS
 
@@ -2257,6 +2229,11 @@ Commissione di vigilanza sanitaria
 
 no
 
+16
+
+172.220
+ne con 38
+LPMed
 L
 
 801.100
@@ -2339,19 +2316,15 @@ perseguimento penale per esami genetici eseguiti senza
 legge
 consenso
 sanitaria in
+combinazio
+ne con 36
+LEGU
 
 DSS
 
 Ufficio di sanità coadiuvato dal Medico no
 e dal Farmacista cantonali, salvo i casi
 di particolare gravità, di competenza
-17
-
-172.220
-combinazio
-ne con 36
-LEGU
-
 del Ministero pubblico
 
 L
@@ -2365,83 +2338,6 @@ autorizzazione
 sanitaria in
 combinazio
 ne con 37
-LEGU
-
-L
-
-801.100
-
-23 cpv. 1
-ordine di provvedere alla misurazione della concentrazione DSS
-legge
-di radon
-sanitaria in
-combinazio
-ne con 111
-ORaP
-
-Ufficio di sanità
-
-no
-
-L
-
-801.100
-
-23 cpv. 1
-ordine di risanamento in caso di superamento della
-legge
-concentrazione di radon
-sanitaria in
-combinazio
-ne con 113
-cpv. 2
-ORaP
-
-DSS
-
-Ufficio di sanità
-
-no
-
-L
-
-801.100
-
-23 cpv. 1
-controlli per campionatura del rispetto dei valori
-legge
-sanitaria in
-combinazio
-ne con 114
-cpv. 2
-ORaP
-
-DSS
-
-Ufficio di sanità
-
-no
-
-L
-
-801.100
-
-23 cpv. 1
-ordine di provvedere alla misurazione della concentrazione DSS
-legge
-di radon
-sanitaria in
-combinazio
-ne con 115
-cpv. 3
-ORaP
-
-Ufficio di sanità
-
-no
-
-18
 
 DSS
 
@@ -2450,20 +2346,249 @@ e dal Farmacista cantonali, salvo i casi
 di particolare gravità, di competenza
 del Ministero pubblico
 
+17
+
+172.220
+LEGU
+L
+
+801.100
+
+23 cpv. 1,
+53a cpv. 2
+legge
+sanitaria in
+combinazio
+ne con
+35 cpv. 3
+LPMed
+
+nulla osta al libero esercizio di una professione medica DSS
+universitaria da parte di cittadini esteri che, in virtù di un
+trattato internazionale, possono esercitare
+liberamente per un periodo non superiore ai 90 giorni
+
+Ufficio di sanità
+
+no
+
+L
+
+801.100
+
+23 cpv. 1, revoca delle autorizzazioni al libero esercizio di una DSS
+56 cpv. 5
+professione medica universitaria per mancanza requisiti
+legge
+sanitaria in
+combinazio
+ne con
+38 LPMed
+
+Ufficio di sanità
+
+no
+
+L
+
+801.100
+
+23 cpv. 1, vigilanza sulle persone che esercitano una professione DSS
+26 legge
+medica universitaria
+sanitaria in
+combinazio
+ne con 41
+LPMed
+
+Medico
+e Ufficio di sanità
+
+L
+
+801.100
+
+23 cpv. 1, misure disciplinari per violazione degli obblighi DSS
+59 cpv. 2 e professionali da parte di un operatore esercitante
+una professione medica universitaria
+4 legge
+sanitaria in
+combinazio
+ne con 43
+LPMed
+
+DSS, sentito
+no
+l’avviso della CVSan Ufficio di sanità
+per infrazione alle disposizioni sulla
+pubblicità, sull’obbligo di partecipare ai
+servizi di emergenza, sull’obbligo
+di aver concluso un’assicurazione di
+responsabilità civile e nei casi di
+esercizio abusivo
+
+L
+
+801.100
+
+23 cpv. 1
+perseguimento penale
+legge
+sanitaria in
+combinazio
+ne con
+58 LPMed
+
+Ufficio di sanità coadiuvato dal
+Medico, dal Farmacista e dal
+Veterinario cantonali, salvo i casi di
+particolare gravità, di competenza del
+Ministero pubblico
+
+18
+
+DSS
+
+cantonale no
+
+172.220
+L
+
+801.100
+
+23 cpv. 1, concessione autorizzazioni al libero esercizio
+55 cpv. 1
+della professione di psicoterapeuta
+legge
+sanitaria in
+combinazio
+ne con 22
+LPPsi
+
+DSS
+
+Ufficio di sanità
+
+no
+
+L
+
+801.100
+
+23 cpv. 1,
+53a cpv. 2
+legge
+sanitaria in
+combinazio
+ne con 23
+LPPsi
+
+nulla osta al libero esercizio della professione di DSS
+psicoterapeuta da parte di cittadini esteri che, in virtù di un
+trattato internazionale, possono esercitare liberamente per
+un periodo non superiore ai 90 giorni
+
+Ufficio di sanità
+
+no
+
+L
+
+801.100
+
+23 cpv. 1, revoca delle autorizzazioni al libero esercizio della DSS
+professione di psicoterapeuta per mancanza requisiti
+56 cpv. 5
+legge
+sanitaria in
+combinazio
+ne con 26
+LPPsi
+
+Ufficio di sanità
+
+no
+
+L
+
+801.100
+
+23 cpv. 1, vigilanza sulle persone che esercitano la professione DSS
+26 legge
+di psicoterapeuta
+sanitaria in
+combinazio
+ne con 28
+LPPsi
+
+Medico cantonale e Ufficio di sanità
+
+no
+
+L
+
+801.100
+
+23 cpv. 1, misure disciplinari per violazione degli obblighi
+59 cpv. 2 e professionali da parte di un operatore
+4 legge
+la professione di psicoterapeuta
+sanitaria in
+combinazio
+ne con 30
+LPPsi
+
+DSS, sentito
+no
+l’avviso della CVSan Ufficio di sanità
+per infrazione alle disposizioni sulla
+pubblicità, sull’obbligo di partecipare ai
+servizi di emergenza, sull’obbligo di
+aver concluso un’assicurazione di
+responsabilità civile e nei casi di
+esercizio abusivo
+
+DSS
+esercitante
+
+19
+
 172.220
 L
 
 801.100
 
 23 cpv. 1
-determinazione delle misure di risanamento da adottare per DSS
+perseguimento penale
 legge
-i locali in cui il valore limite è superato
 sanitaria in
 combinazio
-ne con 116
-cpv. 1
+ne con
+45 LPPsi
+
+DSS
+
+Ufficio di sanità coadiuvato dal
+no
+Medico cantonale, salvo i casi di
+particolare gravità,
+di competenza del Ministero pubblico
+
+L
+
+801.100
+
+23 cpv. 1
+esecuzione delle misure di protezione nei locali
+legge
+sanitaria in
+combinazio
+ne con
+158 lett. a)
+cifra 1
 ORaP
+
+DSS
 
 Ufficio di sanità
 
@@ -2474,14 +2599,30 @@ L
 801.100
 
 23 cpv. 1
-determinazione del termine entro il quale devono essere
+ordinare misurazioni del radon
 legge
-attuate le misure di risanamento
 sanitaria in
 combinazio
-ne con 116
-cpv. 2
-ORaP
+ne con
+164 ORaP
+
+DSS
+
+Ufficio di sanità
+
+no
+
+L
+
+801.100
+
+23 cpv. 1
+ordinare il risanamento del radon
+legge
+sanitaria in
+combinazio
+ne con
+166 ORaP
 
 DSS
 
@@ -2547,6 +2688,9 @@ no
 - fino a fr. 10'000: Ufficio del medico
 cantonale
 
+20
+
+172.220
 L
 
 801.100
@@ -2555,13 +2699,52 @@ L
 
 promozione dell’informazione sugli effetti nocivi del fumo
 
+L
+
+801.100
+
+53 cpv. 3
+
+L
+
+801.100
+
+53a cpv. 2
+
+L
+
+801.100
+
+L
+
 CdS
 
 Ufficio del medico cantonale
 
 no
 
-L
+Ufficio di sanità
+
+no
+
+Ufficio di sanità
+
+no
+
+53b
+
+applicazione delle leggi federali concernenti le professioni CdS
+sanitarie
+verifica delle qualifiche professionali dei prestatori
+DSS
+di servizi transfrontalieri, organizzazione della prova
+attitudinale e rilascio dei relativi nulla osta
+ricezione delle dichiarazioni
+DSS
+
+Ufficio di sanità
+
+no
 
 801.100
 
@@ -2577,10 +2760,33 @@ L
 
 801.100
 
+56 cpv. 5
+
+rifiuto autorizzazioni esercizio professioni sanitarie
+
+Ufficio di sanità
+
+no
+
+L
+
+801.100
+
+56 cpv. 5
+
+DSS
+
+no
+
+L
+
+801.100
+
 57 cpv. 1
 
+revoca amministrativa autorizzazione esercizio professioni CdS
+sanitarie
 concessione autorizzazioni eccezionali
-
 CdS
 
 Ufficio di sanità
@@ -2591,14 +2797,31 @@ L
 
 801.100
 
+58a
+
+autorizzazione esercizio attività sanitarie in formazione
+
+DSS
+
+Ufficio di sanità
+
+no
+
+L
+
+801.100
+
 59 cpv. 2
-lett. c
 
-verifica delle violazioni delle norme deontologiche
-
-CdS
+misure disciplinari per infrazione alle disposizioni
+sulla pubblicità, sull’obbligo di partecipare ai servizi
+di emergenza, sull’obbligo di aver concluso
+un’assicurazione di responsabilità civile e nei casi
+di esercizio abusivo
 
 DSS
+
+Ufficio di sanità
 
 no
 
@@ -2606,33 +2829,16 @@ L
 
 801.100
 
-59 cpv. 3
+62 cpv. 3
 
-ammonimento e revoca autorizzazione esercizio
-
-CdS
+decisione in merito alle eccezioni di disporre un diploma
 
 DSS
 
-no
-
-L
-
-801.100
-
-59 cpv. 4
-
-sospensione immediata autorizzazione
-
-CdS
-
-DSS
+Ufficio di sanità
 
 no
 
-19
-
-172.220
 L
 
 801.100
@@ -2667,6 +2873,19 @@ L
 
 801.100
 
+63d cpv. 2 ricezione delle comunicazioni dei guaritori
+lett. d)
+
+DSS
+
+Ufficio di sanità
+
+no
+
+L
+
+801.100
+
 65 cpv. 3
 
 verifica e ordine di modifica contratti associativi e di lavoro DSS
@@ -2679,10 +2898,43 @@ L
 
 801.100
 
-70 cpv. 2
+68a cpv. 2
 
-autorizzazioni a menzionare diplomi di istituti privati, titoli di DSS
-specialista e titoli accademici esteri
+ricezione notifica Direzioni sanitarie e amministrative
+
+DSS
+
+Ufficio di sanità
+
+no
+
+L
+
+801.100
+
+68b
+
+ricezione notifica Ministero pubblico
+
+DSS
+
+Ufficio di sanità
+
+no
+
+DSS
+
+21
+
+172.220
+L
+
+801.100
+
+71 cpv. 2
+
+dare indicazioni circa l’uso di titoli esteri che potrebbero CdS
+ingenerare confusione
 
 Ufficio di sanità
 
@@ -2694,9 +2946,8 @@ L
 
 72
 
-autorizzazione per supplenze
-
-DSS
+ricezione delle notifiche in merito alle supplenze e DSS
+autorizzazione delle relative eccezioni
 
 Ufficio di sanità
 
@@ -2865,6 +3116,8 @@ autorizzazione a fabbricare medicamenti secondo la
 sanitaria in formula magistralis, la formula officinalis o una propria
 combinazio formula
 ne con 9
+LATer e 6
+OAM
 
 CdS
 
@@ -2872,11 +3125,6 @@ Ufficio di sanità
 
 no
 
-20
-
-172.220
-LATer e 6
-OAM
 L
 
 801.100
@@ -2885,10 +3133,6 @@ L
 autorizzazione delle persone di cui all’art. 25 cpv. 1 lett. c
 sanitaria in LATer a utilizzare determinati medicamenti soggetti a
 combinazio prescrizione medica
-ne con 24
-cpv. 3
-LATer e 27a
-OM
 
 CdS
 
@@ -2896,6 +3140,13 @@ Ufficio di sanità
 
 no
 
+22
+
+172.220
+ne con 24
+cpv. 3
+LATer e 27a
+OM
 L
 
 801.100
@@ -2973,8 +3224,12 @@ L
 801.100
 
 90 legge
-
 adozione di provvedimenti amministrativi in caso di pericolo CdS
+sanitaria in grave e immediato per la salute
+combinazio
+ne con 58
+cpv. 5
+LATer
 
 Farmacista cantonale
 
@@ -2985,14 +3240,9 @@ smercio, della dispensazione e della pubblicità di agenti
 terapeutici; diritto di ottenere prelievi gratuiti; notificazione
 all’Istituto
 
-21
+23
 
 172.220
-sanitaria in grave e immediato per la salute
-combinazio
-ne con 58
-cpv. 5
-LATer
 L
 
 801.100
@@ -3075,23 +3325,16 @@ L
 perseguimento penale
 sanitaria in
 combinazio
+ne con 90
+cpv. 2, 3
+LATer
+
+CdS
 
 Ufficio di sanità coadiuvato dal
 no
 Farmacista cantonale, salvo i casi di
 particolare gravità, di competenza del
-
-22
-
-CdS
-
-CdS
-
-172.220
-ne con 90
-cpv. 2, 3
-LATer
-
 Ministero pubblico
 
 L
@@ -3101,33 +3344,42 @@ L
 90 legge
 autorizzazione a dispensare la «pillola del giorno dopo»
 sanitaria in
-combinazio
-ne con 25c
-OM
 
 CdS
 
 Ufficio di sanità
 
+24
+
+CdS
+
 no
 
+172.220
+combinazio
+ne con 25c
+OM
 L
 
 801.100
 
 95 cpv. 4
 
+L
+L
+
+801.100
+801.100
+
+L
+
+multe
+
 CdS
 
 Ufficio di sanità
 
 no
-
-L
-L
-
-801.100
-801.100
 
 96 cpv. 1
 confisca e altre misure
@@ -3139,8 +3391,6 @@ DSS
 Ufficio di sanità
 
 no
-
-L
 
 801.100
 
@@ -3201,22 +3451,13 @@ ne con 70
 legge sui
 trapianti
 
+DSS
+
 Ufficio di sanità coadiuvato dal Medico no
 cantonale, salvo i casi di particolare
 gravità, di competenza del Ministero
 pubblico
 
-multe
-
-designazione altri funzionari
-
-DSS
-
-no
-
-23
-
-172.220
 DL
 
 811.200
@@ -3242,16 +3483,25 @@ R
 12c
 
 accreditamento dei fornitori di prestazioni per il
-Programma di screening mammografico
 
 CdS
 
 Istituto cantonale di patologia per
+
+no
+
+designazione altri funzionari
+
+no
+
+25
+
+172.220
+Programma di screening mammografico
+
 sostituzioni o modifiche di
 accreditamenti di singoli operatori
 sanitari
-
-no
 
 L
 
@@ -3385,10 +3635,15 @@ L
 
 12 e 17
 
-ammissione o esclusione dei concorrenti ai colloqui
-d’assunzione
+L
 
-24
+173.100
+
+L
+
+173.100
+
+26
 
 Competenza
 originaria
@@ -3402,16 +3657,14 @@ DECS
 
 sì
 
+ammissione o esclusione dei concorrenti ai colloqui
+d’assunzione
+
 CdS
 
 DECS
 
 sì
-
-172.220
-L
-
-173.100
 
 12 e 17
 
@@ -3424,10 +3677,6 @@ DECS
 
 sì
 
-L
-
-173.100
-
 12 e 17
 
 accettazione notifiche di ritiro delle candidature a
@@ -3439,6 +3688,7 @@ Sezione Amministrativa DECS
 
 no
 
+172.220
 L
 
 442.100
@@ -3599,9 +3849,6 @@ CdS
 
 no
 
-25
-
-172.220
 L
 
 600.100
@@ -3612,6 +3859,8 @@ progettazione
 CdS
 
 fino a fr. 50’000: DC
+
+no
 
 L
 
@@ -3627,7 +3876,9 @@ CdS
 no
 fino a fr. 30’000: Divisione ambiente
 - fino a fr. 50’000: Dipartimento
+27
 
+172.220
 L
 
 600.100
@@ -3800,11 +4051,6 @@ Servizi generali
 
 no
 
-26
-
-no
-
-172.220
 R
 
 705.110
@@ -3816,6 +4062,8 @@ violazioni materiali
 DT
 
 Servizi generali
+
+no
 
 R
 
@@ -3829,6 +4077,9 @@ DT
 
 Ufficio delle domande di costruzione no
 
+28
+
+172.220
 L
 
 710.100
@@ -3977,19 +4228,6 @@ paesaggio
 
 sì
 
-- fino a fr. 30’000: Ufficio della
-geomatica
-- fino a fr. 50’000: SAI
-- fino a fr. 100’000: SG
-DA
-
-no
-
-no
-
-27
-
-172.220
 L
 
 725.100
@@ -4003,7 +4241,18 @@ alla misurazione ufficiale
 geomatica
 - fino a fr. 50’000: SAI
 - fino a fr. 100’000: SG
+DA
 
+no
+
+- fino a fr. 30’000: Ufficio della
+geomatica
+- fino a fr. 50’000: SAI
+- fino a fr. 100’000: SG
+
+29
+
+172.220
 L
 
 725.100
@@ -4014,8 +4263,6 @@ concessione di sussidi per la costruzione di passaggi
 pedonali, per l’esecuzione di impianti semaforici, per la
 realizzazione di piste ciclabili e per interventi da parte
 dei Comuni
-
-fino a fr. 100'000: DC e/o DSTM
 
 L
 
@@ -4175,11 +4422,6 @@ Ufficio appalti e lavori sussidiati
 
 no
 
-28
-
-CdS
-
-172.220
 L
 
 730.100
@@ -4210,6 +4452,13 @@ Ufficio dei corsi d’acqua
 
 no
 
+30
+
+CdS
+
+fino a fr. 100'000: DC e/o DSTM
+
+172.220
 L
 
 730.110
@@ -4335,8 +4584,17 @@ L
 
 44 e segg.
 
+L
+
+833.100
+
+45-50
+
 autorizzazione preventiva a costruire impianti di
+DT
 fognatura
+ordini di allacciamento alla rete delle canalizzazioni o per Dipartimento
+sistemi speciali di evacuazione e depurazione
 
 multe per infrazioni alla legge sulle funi metalliche sino a CdS
 500 franchi (1000 franchi per la recidiva)
@@ -4365,26 +4623,18 @@ acque e dell’approvigionamento
 idrico
 Sezione della protezione dell’aria
 dell’acqua e del suolo
+Ufficio competente della Sezione
+della protezione dell’aria
+dell’acqua e del suolo
 
 no
-
-DT
-
+no
 no
 no
 
-29
+31
 
 172.220
-L
-
-833.100
-
-45-50
-
-ordini di allacciamento alla rete delle canalizzazioni o per Dipartimento
-sistemi speciali di evacuazione e depurazione
-
 L
 
 833.100
@@ -4395,6 +4645,19 @@ approvazione impianti comunali o consortili per
 l’evacuazione o depurazione delle acque
 
 DA
+
+a) Ufficio della protezione delle
+no
+acque e dell’approvigionamento
+idrico per singoli collettori quali
+elementi di un Piano generale di
+smaltimento approvato;
+b) SPAAS per collettori al di fuori
+del criterio a), per impianti di
+depurazione pubblici, e per
+progetti generali consortili
+equiparabili ad un Piano generale
+di smaltimento
 
 L
 
@@ -4517,39 +4780,6 @@ ordini di risanamento e revisione impianti
 
 DT
 
-Ufficio della protezione delle
-acque e dell’approvigionamento
-idrico
-Ufficio della protezione delle
-acque e dell’approvigionamento
-idrico
-
-30
-
-Ufficio competente della Sezione no
-della protezione dell’aria
-dell’acqua e del suolo
-a) Ufficio della protezione delle
-no
-acque e dell’approvigionamento
-idrico per singoli collettori quali
-elementi di un Piano generale di
-smaltimento approvato;
-b) SPAAS per collettori al di fuori
-del criterio a), per impianti di
-depurazione pubblici, e per
-progetti generali consortili
-equiparabili ad un Piano generale
-di smaltimento
-
-no
-sì
-
-no
-
-sì
-
-172.220
 L
 
 833.100
@@ -4561,10 +4791,25 @@ depurazione delle acque e di smaltimento dei rifiuti
 
 CdS
 
+Ufficio della protezione delle
+acque e dell’approvigionamento
+idrico
+Ufficio della protezione delle
+acque e dell’approvigionamento
+idrico
 fino a fr. 100’000: DA
+
+32
+
+no
+sì
 
 no
 
+sì
+no
+
+172.220
 L
 
 833.100
@@ -4752,17 +4997,12 @@ L
 
 corsi, formazione, ricerca
 
+CdS
+
 Ufficio della caccia e della pesca
 
 no
 
-CdS
-
-no
-
-31
-
-172.220
 L
 
 922.100
@@ -4777,6 +5017,11 @@ Ufficio della caccia e della pesca
 
 no
 
+no
+
+33
+
+172.220
 L
 
 922.100
@@ -4857,6 +5102,14 @@ Art.
 
 Oggetto
 
+Competenza
+originaria
+CdS
+
+Delega a
+
+Reclamo
+
 L
 
 173.100
@@ -4872,34 +5125,17 @@ autorizzazione alla supplenza (interna, con colleghi) e
 relative retribuzioni e alla sostituzione (esterna, con
 personale ausiliario) degli impiegati
 
-L
-
-173.100
-
-10
-
-L
-
-173.100
-
-L
-L
-
-32
-
-Competenza
-originaria
-CdS
-
-Delega a
-
-Reclamo
-
 SRU,
 Direzione IAS e
 Direzione OSC
 
 no
+
+L
+
+173.100
+
+10
 
 riduzione del grado di occupazione su richiesta del
 dipendente e con l’accordo del funzionario dirigente
@@ -4910,6 +5146,10 @@ CdS
 SRU e Direzione IAS
 
 no
+
+L
+
+173.100
 
 12 e 17
 
@@ -4922,6 +5162,8 @@ CdS
 SRU e Direzione IAS
 
 sì
+
+L
 
 173.100
 
@@ -4936,6 +5178,8 @@ SRU e Direzione IAS
 
 no
 
+L
+
 173.100
 
 16 lett. g
@@ -4948,7 +5192,6 @@ SRU e Direzione IAS
 
 no
 
-172.220
 L
 
 173.100
@@ -4964,6 +5207,9 @@ CdS
 SRU, Sezione amministrativa DECS no
 e Direzione IAS
 
+34
+
+172.220
 L
 
 173.100
@@ -5127,9 +5373,6 @@ DR
 
 no
 
-33
-
-172.220
 L
 
 173.300
@@ -5138,13 +5381,16 @@ L
 
 concessioni di anticipo sullo stipendio mensile
 
-CdS
-
 SRU / Ufficio degli stipendi e delle
 assicurazioni e Direzione IAS
 
 sì
 
+CdS
+
+35
+
+172.220
 L
 
 173.300
@@ -5284,7 +5530,7 @@ eredi
 
 sì
 
-34
+36
 
 DFE
 
@@ -5411,7 +5657,7 @@ gestione
 
 no
 
-35
+37
 
 172.220
 - fino a fr. 30’000: SL
@@ -5600,7 +5846,7 @@ CdS
 
 no
 
-36
+38
 
 no
 
@@ -5700,11 +5946,18 @@ DL
 
 3 cpv. 2
 
+applicazione delle prescrizioni sulla prevenzione degli
+infortuni e delle malattie professionali previste dal titolo
+sesto della LAINF
+pagamento dei contributi agli Enti regionali per lo
+sviluppo
+
 CdS
 
-901.200
+Ufficio dell’amministrazione e del
+controlling
 
-4
+no
 
 DL
 
@@ -5712,7 +5965,30 @@ DL
 
 4
 
+firma dei contratti di mutuo
+
 CdS
+
+Ufficio dell’amministrazione e del
+controlling
+
+no
+
+DL
+
+901.200
+
+4
+
+pagamento acconti e liquidazioni in relazione agli aiuti
+concessi
+
+CdS
+
+Ufficio dell’amministrazione e del
+controlling
+
+no
 
 L
 
@@ -5726,42 +6002,20 @@ cani del
 BU 2009,
 121)
 
-pagamento acconti e liquidazioni in relazione agli aiuti
-concessi
 contravvenzioni
 
-Ufficio dell’amministrazione e del
-controlling
-Ufficio dell’amministrazione e del
-controlling
-Ufficio dell’amministrazione e del
-controlling
+DFE
+
 DR
 
 no
 
-DL
-
-applicazione delle prescrizioni sulla prevenzione degli
-infortuni e delle malattie professionali previste dal titolo
-sesto della LAINF
-pagamento dei contributi agli Enti regionali per lo
-sviluppo
-firma dei contratti di mutuo
-
-CdS
-
-DFE
-
 no
 
-no
-no
-no
-
-37
+39
 
 172.220
+
 Pubblicato nel BU 2000:, 167.
 Precedenti modifiche: BU 1994, 483; BU 1995, 1; BU 1995, 180; BU 1995, 186; BU 1995, 362; BU 1995, 587; BU 1996, 186; BU 1997, 71; BU 1997,
 164; BU 1997, 284; BU 1997, 308; BU 1997, 470; BU 1997, 518; BU 1998, 57; BU 1998, 65; BU 1998, 113; BU 1998, 145; BU 1998, 268; BU 1998, 433; BU
@@ -5777,6 +6031,6 @@ BU 2006, 259; BU 2006, 308; BU 2006, 429; BU 2006, 498; BU 2007, 3; BU 2007, 43;
 2013, 117; BU 2013, 138; BU 2013, 300; BU 2013, 427; BU 2014, 50; BU 2014, 68; BU 2014, 115; BU 2014, 126-127; BU 2014, 285-286; BU 2014, 301;
 BU 2014, 366; BU 2014, 440; BU 2014, 445; BU 2014, 456; BU 2015, 56; BU 2015, 139; BU 2015, 449; BU 2015, 472; BU 2015, 485; BU 2015, 589; BU
 2016, 19; BU 2016, 54-55; BU 2016, 184; BU 2016, 199; BU 2016, 409; BU 2016, 510; BU 2016, 524; BU 2017, 79; BU 2017, 209; BU 2017, 227; BU
-2017, 313; BU 2017, 337; BU 2018, 90; BU 2018, 250.
+2017, 313; BU 2017, 337; BU 2018, 90; BU 2018, 206; BU 2018, 250; BU 2018, 286.
 
-38
+40
