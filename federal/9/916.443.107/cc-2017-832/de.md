@@ -4,8 +4,8 @@ sr: "916.443.107"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/832"
 title: "Verordnung des BLV vom 18. Dezember 2017 über Massnahmen gegen die Verschleppung der Afrikanischen Schweinepest im Verkehr mit den Mitgliedstaaten der Europäischen Union, Island und Norwegen"
 lang: "de"
-version: "2018-06-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/832/20180630/de/pdf-a/fedlex-data-admin-ch-eli-cc-2017-832-20180630-de-pdf-a.pdf"
+version: "2018-07-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/832/20180711/de/pdf-a/fedlex-data-admin-ch-eli-cc-2017-832-20180711-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Verordnung des BLV
 über Massnahmen gegen die Verschleppung der
 Afrikanischen Schweinepest im Verkehr mit den Mitgliedstaaten der Europäischen Union, Island und Norwegen1
-vom 18. Dezember 2017 (Stand am 30. Juni 2018)
+vom 18. Dezember 2017 (Stand am 11. Juli 2018)
 
 Das Bundesamt für Lebensmittelsicherheit und Veterinärwesen (BLV),
 gestützt auf Artikel 24 Absatz 3 Buchstabe a des Tierseuchengesetzes
@@ -222,8 +222,8 @@ Durchführungsbeschluss Durchführungsbeschluss 2014/709/EU der Kommission vom
 Bekämpfung der Afrikanischen Schweinepest in bestimmten
 Mitgliedstaaten und zur Aufhebung des Durchführungsbeschlusses
 2014/178/EU, ABl. L 295 vom 11.10.2014, S. 63; zuletzt geändert
-durch Durchführungsbeschluss (EU) 2018/910, ABl. L 161 vom
-26.6.2018, S. 42.
+durch Durchführungsbeschluss (EU) 2018/950, ABl. L 167 vom
+4.7.2018, S. 11.
 
 Im Anhang des obengenannten Durchführungsbeschlusses werden bestimmte Gebiete von betroffenen Mitgliedstaaten entsprechend dem Risiko der Verschleppung des
 Virus der Afrikanischen Schweinepest in die folgenden vier Teile eingeteilt:
@@ -251,21 +251,21 @@ Estland
 Lettland
 Litauen
 Polen
-Rumänien
-Tschechien
 18
 
 4
 
 Fassung gemäss Ziff. II der V des BLV vom 13. Juni 2018 (AS 2018 2327). Bereinigt
-gemäss Ziff. I der V des BLV vom 28. Juni 2018, in Kraft seit 30. Juni 2018
-(AS 2018 2539).
+gemäss Ziff. I der V des BLV vom 9. Juli 2018, in Kraft seit 11. Juli 2018
+(AS 2018 2567).
 
 Massnahmen gegen die Verschleppung der Afrikanischen Schweinepest
 im Verkehr mit den Mitgliedstaaten der EU, Island und Norwegen. V des BLV
 
 916.443.107
 
+Rumänien
+Tschechien
 Ungarn
 
 Mitgliedstaaten mit Gebieten in Teil II
@@ -292,7 +292,13 @@ In folgendem Mitgliedstaat der EU bestehen Gebiete nach dem Anhang Teil IV des
 Durchführungsbeschlusses 2014/709/EU:
 Italien
 
+5
+
+916.443.107
+
 2
+
+Landwirtschaftliche Produktion
 
 Seuchengebiete
 
@@ -309,22 +315,6 @@ Durchführungsbeschluss Durchführungsbeschluss (EU) 2018/758 der Kommission vom
 23. Mai 2018 betreffend bestimmte vorläufige Massnahmen zum
 Schutz vor der Afrikanischen Schweinepest in Ungarn, Fassung
 gemäss ABl. L 128 vom 24.5.2018, S. 16.
-
-19
-
-Siehe Fussnote zu Art. 2 Bst. b.
-
-5
-
-916.443.107
-
-EU-Grunderlass
-
-Landwirtschaftliche Produktion
-
-Titel und Publikationsdatum des Grunderlasses sowie Änderungserlasse
-mit Publikationsdaten
-
 Durchführungsbeschluss Durchführungsbeschluss (EU) 2018/835 der Kommission vom
 (EU) 2018/835
 4. Juni 2018 betreffend bestimmte vorläufige Massnahmen zum
@@ -356,8 +346,10 @@ In folgendem Mitgliedstaat der EU wurden Schutzzonen und Überwachungszonen
 festgelegt:
 Rumänien
 
+19
 20
 
 6
 
+Siehe Fussnote zu Art. 2 Bst. b.
 Siehe Fussnote zu Art. 2 Bst. b.
