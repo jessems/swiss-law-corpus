@@ -4,8 +4,8 @@ sr: "916.443.115"
 eli: "https://fedlex.data.admin.ch/eli/cc/2018/377"
 title: "Ordonnance de l'OSAV du 4 juillet 2018 instituant des mesures destinées à prévenir l'introduction de la peste des petits ruminants présente en Bulgarie"
 lang: "fr"
-version: "2018-07-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/377/20180706/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2018-377-20180706-fr-pdf-a.pdf"
+version: "2018-07-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/377/20180712/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2018-377-20180712-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Ordonnance de l’OSAV
 instituant des mesures destinées à prévenir l’introduction
 de la peste des petits ruminants présente en Bulgarie
-du 4 juillet 2018 (Etat le 6 juillet 2018)
+du 4 juillet 2018 (Etat le 12 juillet 2018)
 
 L’Office fédéral de la sécurité alimentaire et des affaires vétérinaires (OSAV),
 vu l’art. 24, al. 3, let. a, de la loi du 1er juillet 1966 sur les épizooties1,
@@ -57,7 +57,7 @@ Art. 2
 Importation d’animaux vivants
 
 L’importation d’animaux visés à l’art. 1 al. 2, let. a, en provenance des zones réglementées figurant dans l’annexe est interdite.
-RU 2018 2553
+RO 2018 2553
 1
 RS 916.40
 2
@@ -101,19 +101,37 @@ produits d’origine animale destinés à la consommation humaine, JO L 18 du 23
 p. 11; modifiée en dernier lieu par la décision d’exécution 2013/417/UE, JO L 206
 du 2.8.2013, p. 134.
 
+916.443.115
+
 Institution des mesures destinées à prévenir l’introduction
 de la peste des petits ruminants présente en Bulgarie. O de l’OSAV
 
-916.443.115
-
-Annexe
+Annexe6
 (art. 2 et 3, al. 1)
 
 Zones réglementées
-Est classée «zone réglementée» la région de la Bulgarie suivante:
+Sont classées «zone réglementées» les régions de la Bulgarie suivantes:
 Région (Oblast)
 
-Yambol: toute la région
+Municipalité
+
+Yambol
+
+Bolyarovo
+Elhovo
+
+Bourgas
+
+Malko Tarnovo
+Primorsko
+Sozopol
+Sredets
+Tsarevo
+
+6
+
+Nouvelle teneur selon le ch. I de l’O de l’OSAV du 10 juil. 2018, en vigueur depuis le
+12 juil. 2018 (RO 2018 2573).
 
 3
 
