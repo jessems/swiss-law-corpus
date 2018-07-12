@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "922.1"
 title: "Gesetz über die Jagd und den Schutz wildlebender Säugetiere und Vögel"
 lang: "de"
-version: "1996-05-01"
-source: "https://www.lexfind.ch/tolv/97770/de"
+version: "2018-07-13"
+source: "https://www.lexfind.ch/tolv/243868/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19189"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Gesetz
 über die Jagd und den Schutz wildlebender
 Säugetiere und Vögel
 (Jagdgesetz, kJSG)
-vom 30.01.1991 (Stand 01.05.1996)
+vom 30.01.1991 (Stand 13.07.2018)
 
 Der Grosse Rat des Kantons Wallis
 eingesehen das Bundesgesetz über die Jagd und den Schutz der wildlebenden Säugetiere und Vögel vom 20. Juni 1986 (JSG);
@@ -29,6 +29,8 @@ beschliesst:
 Art. 1
 1
 
+Zweck
+
 Das vorliegende Gesetz bezweckt:
 
 a)
@@ -38,8 +40,6 @@ c)
 d)
 e)
 f)
-
-Zweck
 
 die Verwirklichung der im JSG definierten Zweckbestimmungen;
 die Zuständigkeiten der Behörden und die anwendbaren Verfahren
@@ -100,14 +100,14 @@ Art. 3
 
 Befugnisse des Staatsrates
 
-Die in den nachfolgenden Bereichen dem Kanton übertragenen Befugnisse fallen in die Zuständigkeit des Staatsrates, welcher diese durch Weisungen, Entscheide, Beschlüsse oder Reglemente ausübt:
+Die in den nachfolgenden Bereichen dem Kanton übertragenen Befugnisse
+fallen in die Zuständigkeit des Staatsrates, welcher diese durch Weisungen,
+Entscheide, Beschlüsse oder Reglemente ausübt:
 1
 
 a)
 b)
 c)
-
-2
 
 Artikel 5 Absätze 4 und 5 JSG: Abänderung der Schonzeiten und der
 Liste der jagdbaren Tierarten;
@@ -115,22 +115,24 @@ Artikel 11 Absätze 2 und 4 JSG: Ausscheiden von Jagdbanngebieten
 sowie Wasser- und Vogelreservaten;
 Artikel 8 Absätze 3 und 4 JSV: Aussetzen von Tieren.
 
-922.1
 Er übt die anderen Aufgaben aus, welche die kantonale Gesetzgebung in
 seine Zuständigkeit legt.
 2
 
+2
+
+922.1
 Art. 4
 
 Befugnisse des Departementes
 
-Das für die Jagd zuständige Departement (nachgenannt: Departement)
-übt alle Kompetenzen aus, die nicht ausdrücklich einer anderen Behörde
-zugewiesen sind.
+Das für die Jagd zuständige Departement (nachgenannt: Departement) übt
+alle Kompetenzen aus, die nicht ausdrücklich einer anderen Behörde zugewiesen sind.
 1
 
 Es kann seine Befugnisse durch eine zu veröffentlichende Verfügung an
-den Chef der mit der Jagd betrauten Dienststelle (nachgenannt: Jagddienst) übertragen, welcher in seinem Namen handelt.
+den Chef der mit der Jagd betrauten Dienststelle (nachgenannt: Jagddienst)
+übertragen, welcher in seinem Namen handelt.
 2
 
 Art. 5
@@ -177,15 +179,16 @@ Artikel 4: Regulierung von geschützten Tierarten,
 Artikel 5: Präparation von geschützten Tieren,
 4.
 Artikel 8 Absatz 2: Regulierung von wieder verwilderten Tierarten,
+5.
+Artikel 9 Absatz 2: Individuelle Selbsthilfemassnahmen,
+6.
+Artikel 13 Absatz 1: Markierung von Tieren,
+
 3
 
 922.1
-5.
-6.
 7.
 
-Artikel 9 Absatz 2: Individuelle Selbsthilfemassnahmen,
-Artikel 13 Absatz 1: Markierung von Tieren,
 Artikel 16 Absatz 1: Statistik über die Jagd und die Präparation
 von geschützten Tieren.
 
@@ -252,8 +255,7 @@ Jagdsystem
 
 Das Jagdsystem im Kanton Wallis ist dasjenige der Patentjagd.
 
-Unter Vorbehalt der wohlerworbenen Rechte und der einschränkenden
-Bestimmungen dieses Gesetzes oder solchen, die durch den Staatsrat erlassen werden können, berechtigt das Jagdpatent im ganzen Kanton zu jagen.
+Unter Vorbehalt der wohlerworbenen Rechte und der einschränkenden Bestimmungen dieses Gesetzes oder solchen, die durch den Staatsrat erlassen werden können, berechtigt das Jagdpatent im ganzen Kanton zu jagen.
 2
 
 Art. 11
@@ -295,20 +297,17 @@ Die Erteilung des Jagdpatentes unterliegt folgenden Voraussetzungen:
 
 a)
 
-b)
-c)
-d)
-
 obligatorischer Besuch der Ausbildungskurse sowie erfolgreiches Bestehen einer Eignungsprüfung gemäss den vom Staatsrat festgesetzten Modalitäten;
+b)
 Nachweis des Abschlusses einer genügenden Haftpflichtversicherung
 im Jagdwesen;
-Bezahlung des Patentpreises sowie der in der Jagdgesetzgebung
-vorgesehenen Taxen und Gebühren;
-kein Vorliegen von Ausschlussgründen für die Jagdbewilligung.
-
+c) * Erbringung des periodischen Nachweises der Treffsicherheit mit den
+für die ausgeübten Jagdarten geforderten Waffen;
+d) * Bezahlung des Patentpreises sowie der in der Jagdgesetzgebung vorgesehenen Taxen und Gebühren;
+e) * kein Vorliegen von Ausschlussgründen für die Jagdbewilligung.
 Die Voraussetzung des erfolgreichen Bestehens der Eignungsprüfung fällt
-für denjenigen dahin, der nachweist, das Jagdpatent im Kanton Wallis
-schon vor Einführung der Examenspflicht bezogen zu haben.
+für denjenigen dahin, der nachweist, das Jagdpatent im Kanton Wallis schon
+vor Einführung der Examenspflicht bezogen zu haben.
 2
 
 Der Inhaber eines anderen kantonalen Jagdpatentes kann nicht vom Besuch der in diesem Gesetz vorgesehenen obligatorischen Ausbildungskurse
@@ -329,29 +328,26 @@ Das Jagdpatent kann nicht erhalten:
 a)
 b)
 
-c)
-
-d)
-
 wer das 18. Altersjahr noch nicht erfüllt hat;
 wer nicht urteilsfähig ist oder wer durch seinen physischen oder
 psychischen Zustand das Leben oder das Eigentum anderer gefährden könnte;
+c)
 wer zu einer unbedingten Zuchthaus- oder Gefängnisstrafe von mehr
 als drei Monaten verurteilt worden und dessen Verurteilung nicht gelöscht ist;
-wem die Jagdberechtigung durch Urteil einer richterlichen oder
-administrativen Behörde entzogen wurde.
-
-Der Staatsrat kann auf schriftliches begründetes Gesuch hin Ausnahmen
-zum Buchstaben c verfügen. Dieses ist wenigstens 30 Tage vor Jagderöffnung beim Departement einzureichen.
-2
+d) * wem die Jagdberechtigung durch Urteil einer richterlichen oder
+administrativen Behörde entzogen wurde;
 
 6
 
 922.1
-Wer ein Jagdpatent verlangt, wird auf die strafrechtlichen und
-administrativen Folgen einer falschen Erklärung seinerseits aufmerksam
-gemacht. Die Ausgabestelle führt Stichproben durch; zu diesem Zweck
-kann sie alle nötigen Beweismittel einverlangen.
+e) * wer aufgrund eines nach Waffengesetzgebung ergangenen richterlichen oder behördlichen Entscheides keine Waffen besitzen, erwerben
+oder tragen darf oder dessen Waffen beschlagnahmt worden sind.
+Der Staatsrat kann auf schriftliches begründetes Gesuch hin Ausnahmen
+zum Buchstaben c verfügen. Dieses ist wenigstens 30 Tage vor Jagderöffnung beim Departement einzureichen.
+2
+
+Wer ein Jagdpatent verlangt, wird auf die strafrechtlichen und administrativen Folgen einer falschen Erklärung seinerseits aufmerksam gemacht. Die
+Ausgabestelle führt Stichproben durch; zu diesem Zweck kann sie alle nötigen Beweismittel einverlangen.
 3
 
 Art. 14
@@ -375,8 +371,7 @@ i)
 die gesetzlichen Bedingungen zur Erteilung nicht mehr erfüllt;
 durch seinen physischen oder psychischen Zustand das Leben oder
 das Eigentum anderer gefährden könnte;
-sich vorsätzlich der Feststellung seiner Identität durch ein Wildschutzorgan entzieht, dieses bedroht oder in seiner körperlichen Integrität
-beeinträchtigt;
+sich vorsätzlich der Feststellung seiner Identität durch ein Wildschutzorgan entzieht, dieses bedroht oder in seiner körperlichen Integrität beeinträchtigt;
 selbst erlegtes Wild vorsätzlich liegen lässt;
 erlegtes Wild verstümmelt, um es der Kontrolle zu entziehen;
 sich widerrechtlich erlegtes Wild aneignet;
@@ -398,6 +393,9 @@ mindestens drei Jahre, wenn seit Ablauf des letzten Entzuges nicht
 fünf Jahre vergangen sind;
 höchstens fünf Jahre.
 
+7
+
+922.1
 Art. 15
 
 Preis des Patentes
@@ -409,17 +407,14 @@ a)
 b)
 c)
 
-des Wohnsitzes;
-der durch das Patent erworbenen Rechte;
-der durch die Jagdbetreuung anfallenden Auslagen (namentlich Aufsicht, Fütterung, Wiederbevölkerung) und des effektiven Beitrags der
-Jäger an die Betreuung;
-7
-
-922.1
 d)
 
 e)
 
+des Wohnsitzes;
+der durch das Patent erworbenen Rechte;
+der durch die Jagdbetreuung anfallenden Auslagen (namentlich Aufsicht, Fütterung, Wiederbevölkerung) und des effektiven Beitrags der
+Jäger an die Betreuung;
 der angemessenen Deckung der durch die jagdbaren Tierarten verursachten Schäden, wobei diese Deckung 50 Prozent der totalen Höhe
 dieser Schadensumme nicht überschreiten darf;
 der effektiven Kosten für die Beilagen, die mit dem Patent abgegeben
@@ -443,8 +438,7 @@ Das Departement kann eine spezielle Jagdbewilligung im Sinne von Artikel
 a)
 b)
 
-unentgeltlich jedem Jäger für sein 40. Jagdpatent für den Abschuss
-eines Hirsches oder eines Steinbockes;
+unentgeltlich jedem Jäger für sein 40. Jagdpatent für den Abschuss eines Hirsches oder eines Steinbockes;
 einem anderen, für die Ausübung der Jagd als geeignet beurteilten
 Gesuchsteller, der die durch den Staatsrat festgesetzte Gebühr und
 die verursachten Auslagen entrichtet.
@@ -455,9 +449,28 @@ Die Spezialbewilligung wird den Gesuchstellern erteilt, die folgende Bedingungen
 a)
 b)
 
+8
+
 der Gesuchsteller muss von einem Jagdaufseher begleitet sein, der
 das zu erlegende Wild bezeichnet; und
 er muss sich über eine genügende Haftpflichtversicherung im Jagdwesen ausweisen.
+
+922.1
+Art. 16a * Gästekarte
+Die Gästekarte ermöglicht es, Jägern mit gültigem Jagdpatent nach Artikel
+12 ihr Jagdrecht mit Jagdgästen zu teilen.
+1
+
+Eingeladen werden kann nur, wer die Voraussetzungen zur Erteilung eines
+Jagdpatents im Kanton Wallis nach Artikel 12 dieses Gesetzes nicht erfüllt
+und wer über eine im laufenden Jahr gültige Jagdberechtigung in seinem
+Herkunftsort verfügt, für deren Erteilung mit dem Jagdpatent nach diesem
+Gesetz vergleichbare Grundsätze und Voraussetzungen gelten.
+2
+
+Der eingeladene Jäger darf die Jagd nur in gemeinsamer Jagd mit dem
+einladenden Jäger ausüben.
+3
 
 2.3 Jagdausübung
 Art. 17
@@ -474,14 +487,11 @@ die für den Eigentümer, Bauern oder Pächter schonendste Weise ausgeübt
 werden.
 2
 
-8
-
-922.1
 Art. 18
 
 Verbotenes Jagdgebiet
 
-Die Jagd auf jegliches Wild oder auf speziell bestimmte Tierarten ist ver boten:
+Die Jagd auf jegliches Wild oder auf speziell bestimmte Tierarten ist verboten:
 1
 
 a)
@@ -497,6 +507,9 @@ den Kulturen vor Ende der Ernte;
 an Orten, die für den öffentlichen Dienst bestimmt sind;
 in den infolge Epidemien oder Tierseuchen gesperrten Gebieten.
 
+9
+
+922.1
 Art. 19
 
 Legitimation
@@ -509,12 +522,11 @@ Art. 20
 
 Jagd in Gruppen
 
-Der Staatsrat kann für gewisse Sonderjagden entweder das Maximum
-oder Minimum der Gruppenteilnehmer vorschreiben, um den Geboten der
-Jagd-ethik nachzukommen und den Jagddruck zu regulieren.
+Der Staatsrat kann für gewisse Sonderjagden entweder das Maximum oder
+Minimum der Gruppenteilnehmer vorschreiben, um den Geboten der Jagdethik nachzukommen und den Jagddruck zu regulieren.
 1
 
-Unter Sonderjagd versteht man eine Jagd auf eine bestimmte Tierart, de ren Regulierung eine von der ordentlichen Jagd abweichende Organisation
+Unter Sonderjagd versteht man eine Jagd auf eine bestimmte Tierart, deren Regulierung eine von der ordentlichen Jagd abweichende Organisation
 und Mittel erfordert.
 2
 
@@ -538,29 +550,30 @@ Der Staatsrat legt die Arten der Fanggeräte, der Waffen, der Kaliber, der
 Munition und bewilligter Hilfsmittel sowie deren Benutzung fest.
 1
 
-9
-
-922.1
 Art. 23
 
 Waidgerechte Jagdausübung
 
-Das Wild muss auf angemessene Distanz und mit zweckmässiger Munition erlegt werden. Wird das Wild verletzt, so hat eine gründliche Nachsuche
-zu erfolgen.
+Das Wild muss auf angemessene Distanz und mit zweckmässiger Munition
+erlegt werden. Wird das Wild verletzt, so hat eine gründliche Nachsuche zu
+erfolgen.
 1
 
 Art. 24
 
 Unfallverhütung
 
-Vor der Schussabgabe hat sich der Jäger zu vergewissern, dass er das
-anvisierte Wild richtig angesprochen hat und durch die Schussabgabe weder Dritte gefährdet noch am Eigentum Dritter Schäden verursacht.
+Vor der Schussabgabe hat sich der Jäger zu vergewissern, dass er das anvisierte Wild richtig angesprochen hat und durch die Schussabgabe weder
+Dritte gefährdet noch am Eigentum Dritter Schäden verursacht.
 1
 
 2
 
+10
+
 Ausserhalb der Jagdhandlung muss jede Waffe entladen sein.
 
+922.1
 3 Planung der Jagd
 Art. 25
 
@@ -584,15 +597,11 @@ Art. 26
 
 Jagdausübung
 
-Der Staatsrat bestimmt die Jagdperioden, Tage, Stunden und Jagdgebiete; die Patent-, Waffen- und Munitionsarten; das kontingentierte Wild; die
-Verwendung der Jagdhunde; den Transport und Verkauf des Wildes; die
-Jagdbedingungen bei Schnee; die Vorschriften über die Statistik und die
-Ausübung der Jagd; die Beilagen, welche mit dem Patent abgegeben werden und die Mittel zur Weiterbildung.
+Der Staatsrat bestimmt die Jagdperioden, Tage, Stunden und Jagdgebiete;
+die Patent-, Waffen- und Munitionsarten; das kontingentierte Wild; die Verwendung der Jagdhunde; den Transport und Verkauf des Wildes; die Jagdbedingungen bei Schnee; die Vorschriften über die Statistik und die Ausübung der Jagd; die Beilagen, welche mit dem Patent abgegeben werden
+und die Mittel zur Weiterbildung.
 1
 
-10
-
-922.1
 4 Aufsicht über die Jagd und die wildlebenden Tiere
 Art. 27
 1
@@ -617,6 +626,9 @@ Die Ausbildung, Vereidigung, Weiterbildung und der Einsatz der Wildschutzorgane 
 durch den Staatsrat geregelt.
 2
 
+11
+
+922.1
 Art. 28
 1
 
@@ -635,7 +647,8 @@ sie treffen Vorbeugungsmassnahmen gegen Jagdwiderhandlungen
 und zum Schutz der wildlebenden Tiere;
 sie beobachten die Tierarten, um dem Jagddienst eine geeignete
 Betreuung der wildlebenden Tiere zu ermöglichen;
-sie treffen alle nützlichen Massnahmen zur Erhaltung und zur Regulierung der Tierarten sowie zur Verhütung von Wildschäden an Kulturen und Wäldern;
+sie treffen alle nützlichen Massnahmen zur Erhaltung und zur Regulierung der Tierarten sowie zur Verhütung von Wildschäden an Kulturen
+und Wäldern;
 sie sammeln Informationen über die wildlebenden Tiere und deren
 Lebensräume;
 sie verfolgen und zeigen alle Widerhandlungen gegen die Jagdvorschriften und den Schutz der wildlebenden Tiere dem Jagddienst an.
@@ -646,9 +659,6 @@ Die vereidigten Beamten des Jagddienstes sowie die Polizeiagenten können streun
 eingefangen werden können. Diese Handlung muss im öffentlichen Interesse liegen und dem Grundsatz der Verhältnismässigkeit entsprechen.
 2
 
-11
-
-922.1
 Art. 29
 
 Strafverfolgung
@@ -659,8 +669,7 @@ die Eigenschaft von Beamten der gerichtlichen Polizei.
 
 Für die Verfolgung von Widerhandlungen finden die Bestimmungen der
 Strafprozessordnung über die Gerichtspolizei und Untersuchung sowie die
-Bestimmungen des Ausführungsreglementes zum Gesetz über die
-Kantonspolizei betreffend das Vorgehen Anwendung.
+Bestimmungen des Ausführungsreglementes zum Gesetz über die Kantonspolizei betreffend das Vorgehen Anwendung.
 2
 
 3
@@ -671,20 +680,22 @@ a)
 b)
 c)
 
+12
+
 sich die Jagdpatente, Kontrollbüchlein und Jagdmaterial vorweisen zu
 lassen;
-bei begründetem Verdacht Rucksäcke zu untersuchen, Fahrzeuge
-anzuhalten und zu durchsuchen;
+bei begründetem Verdacht Rucksäcke zu untersuchen, Fahrzeuge anzuhalten und zu durchsuchen;
 auf frischer Tat, im Sinne der Strafprozessordnung, die Produkte der
-Widerhandlung, die Waffen und andere Hilfsmittel zu beschlagnahmen mit der Verpflichtung, die zuständige Behörde unverzüglich zu informieren.
+Widerhandlung, die Waffen und andere Hilfsmittel zu beschlagnahmen
+mit der Verpflichtung, die zuständige Behörde unverzüglich zu informieren.
 
+922.1
 Art. 30
 
 Amtsgeheimnis
 
-Die Wildschutzorgane haben in allen Dienstangelegenheiten, die sie
-selbst bearbeiten, oder die ihnen durch die Ausübung des Berufes zur
-Kenntnis gelangen, das Amtsgeheimnis zu wahren.
+Die Wildschutzorgane haben in allen Dienstangelegenheiten, die sie selbst
+bearbeiten, oder die ihnen durch die Ausübung des Berufes zur Kenntnis gelangen, das Amtsgeheimnis zu wahren.
 1
 
 2
@@ -700,24 +711,18 @@ Der Staatsrat kann sie jedoch davon entbinden.
 Art. 31
 1
 
+Gleichgewicht der Arten
+
 Das Gleichgewicht der Arten kann sichergestellt werden:
 
 a)
 b)
-
-12
-
-Gleichgewicht der Arten
+c)
 
 durch den Schutz seltener Arten und deren Lebensraum;
 durch die Beibehaltung eines tragbaren Raubwildbestandes;
-
-922.1
-c)
-
 durch einen an die Aufnahmefähigkeit der Lebensräume angepassten
-Abschussplan, welcher durch eine entsprechende Jagd vollzogen
-wird.
+Abschussplan, welcher durch eine entsprechende Jagd vollzogen wird.
 
 Im übrigen kann das Gleichgewicht der Arten durch Beschränkung der Anzahl Jagdpatente sichergestellt werden; zu diesem Zweck kann der Staatsrat unter Berücksichtigung der wohlerworbenen Rechte:
 2
@@ -727,8 +732,9 @@ a)
 b)
 c)
 
-die Anzahl der Patente beschränken, welche an Personen, die nicht
-im Kanton Wohnsitz haben, abgegeben werden, wobei Walliser Bürger Vorrang haben;
+die Anzahl der Patente beschränken, welche an Personen, die nicht im
+Kanton Wohnsitz haben, abgegeben werden, wobei Walliser Bürger
+Vorrang haben;
 die Ausgabe von Patenten an Personen mit Wohnsitz in der Schweiz
 beschränken;
 die Ausgabe von Patenten an Personen mit Wohnsitz im Wallis beschränken.
@@ -737,6 +743,9 @@ Der Staatsrat bestimmt die Art der Zäune, die für den angemessenen
 Schutz der wildlebenden Tiere geeignet sind.
 3
 
+13
+
+922.1
 Art. 32
 
 Artenvielfalt
@@ -762,7 +771,9 @@ Art. 33
 
 Haltung und Aufzucht von Wild
 
-Ausser den Fällen die durch die Bundesgesetzgebung über den Tierschutz geregelt sind, bedarf die Haltung und Aufzucht von Wild einer Bewilligung des Departementes.
+Ausser den Fällen die durch die Bundesgesetzgebung über den Tierschutz
+geregelt sind, bedarf die Haltung und Aufzucht von Wild einer Bewilligung
+des Departementes.
 1
 
 Unter den im Bundesrecht vorgesehenen Bedingungen zur Haltung geschützter Tiere und unter der Voraussetzung, dass die Wildlebensräume
@@ -771,28 +782,23 @@ Haltung und Aufzucht von Wild bewilligen:
 2
 
 a)
-
-wenn sie für die Wiederbevölkerung im Kanton bestimmt sind;
-13
-
-922.1
 b)
 c)
 d)
 
+wenn sie für die Wiederbevölkerung im Kanton bestimmt sind;
 wenn sie der Förderung der Forschung dienen;
 wenn sie touristischen Zwecken dienen;
-wenn es sich um Vögel handelt, die in Gefangenschaft geschlüpft
-sind.
+wenn es sich um Vögel handelt, die in Gefangenschaft geschlüpft sind.
 
 5.2 Lebensräume und Banngebiete
 Art. 34
 
 Lebensräume
 
-Der Staatsrat kann zweckmässige Massnahmen zur Erhaltung, Wiederherstellung oder Schaffung günstiger Lebensräume für die verschiedenen
-in diesem Gesetz vorgesehenen Tierarten treffen. Zu diesem Zweck kann
-er von Fall zu Fall Land erwerben oder pachten.
+Der Staatsrat kann zweckmässige Massnahmen zur Erhaltung, Wiederherstellung oder Schaffung günstiger Lebensräume für die verschiedenen in
+diesem Gesetz vorgesehenen Tierarten treffen. Zu diesem Zweck kann er
+von Fall zu Fall Land erwerben oder pachten.
 1
 
 Er wacht darüber, dass geeignete Massnahmen getroffen werden, zur
@@ -800,6 +806,9 @@ Schaffung oder Erhaltung von Lebensräumen, insbesondere im Rahmen
 von öffentlichen Projekten und Meliorationsarbeiten.
 2
 
+14
+
+922.1
 Art. 35
 
 Banngebiete
@@ -824,20 +833,17 @@ der Banngebiete. Für die Schaffung von neuen Banngebieten oder deren
 Aufhebung, sind die interessierten Kreise anzuhören.
 2
 
-14
-
-922.1
 5.3 Schutz vor Störungen
 Art. 36
 
 Umweltverträglichkeitsprüfung
 
-Wenn das Bundesrecht oder das kantonale Recht für eine bestimmte Anlage eine Umweltverträglichkeitsprüfung vorschreibt, wird der Jagddienst
-konsultiert.
+Wenn das Bundesrecht oder das kantonale Recht für eine bestimmte Anlage eine Umweltverträglichkeitsprüfung vorschreibt, wird der Jagddienst konsultiert.
 1
 
-Gegebenenfalls schlägt dieser der gemäss Verordnung über die Umweltverträglichkeitsprüfung zuständigen Behörde die Bedingungen und Auflagen vor, welche diese im Rahmen des Entscheidverfahrens vorschreiben
-kann, um die wildlebenden Säugetiere und Vögel vor Störungen zu schützen.
+Gegebenenfalls schlägt dieser der gemäss Verordnung über die Umweltverträglichkeitsprüfung zuständigen Behörde die Bedingungen und Auflagen
+vor, welche diese im Rahmen des Entscheidverfahrens vorschreiben kann,
+um die wildlebenden Säugetiere und Vögel vor Störungen zu schützen.
 2
 
 Art. 37
@@ -848,23 +854,23 @@ Wenn nötig, trifft der Staatsrat andere nützliche Massnahmen zum Schutz
 der wildlebenden Tiere vor Störungen. Diese Massnahmen werden in Zusammenarbeit mit den Störungsverursachern und anderen Dritten, namentlich den Gemeinden, dem Verband, den wichtigsten kantonalen Umweltschutzvereinigungen und den Verkehrsvereinen angeordnet.
 1
 
+15
+
+922.1
 5.4 Verfahren
 Art. 38
 In einem konkreten Fall hat die Annahme von Massnahmen, welche zum
 Schutz der wildlebenden Tiere bestimmt sind, unter Abwägung der Interessen und in Berücksichtigung des Prinzips der Verhältnismässigkeit zu erfolgen; im weiteren bleibt das Gesetz über die Geschäftsführung und den Finanzhaushalt des Kantons und deren Kontrolle vorbehalten.
 1
 
-15
-
-922.1
 6 Wildschäden
 Art. 39
 
 Verhütung
 a) Allgemeine Massnahmen
 
-Zur Verhütung von Schäden durch wildlebende Tiere an Wäldern, landwirtschaftlichen Kulturen und Nutztieren trifft der Jagddienst in Zusammenarbeit mit den Jagdvereinen, den Naturschutzvereinigungen, Forst- und
-Landwirtschaftsverbänden, Gemeinden, Burgerschaften und den betroffenen kantonalen Dienststellen die notwendigen Massnahmen, namentlich:
+Zur Verhütung von Schäden durch wildlebende Tiere an Wäldern, landwirtschaftlichen Kulturen und Nutztieren trifft der Jagddienst in Zusammenarbeit
+mit den Jagdvereinen, den Naturschutzvereinigungen, Forst- und Landwirtschaftsverbänden, Gemeinden, Burgerschaften und den betroffenen kantonalen Dienststellen die notwendigen Massnahmen, namentlich:
 1
 
 a)
@@ -890,12 +896,15 @@ Art. 40
 
 b) Selbsthilfemassnahmen
 
-Der Eigentümer, Pächter oder Mieter, der vom Staat Wildschadenersatz
-an seinen Kulturen, seinen Wäldern, oder Nutztieren erhalten will, muss die
+Der Eigentümer, Pächter oder Mieter, der vom Staat Wildschadenersatz an
+seinen Kulturen, seinen Wäldern, oder Nutztieren erhalten will, muss die
 durch die Umstände zumutbaren Verhütungsmassnahmen getroffen haben,
 ansonsten die Entschädigung vermindert oder in schweren Fällen total aufgehoben wird.
 1
 
+16
+
+922.1
 2
 
 Als wirksame Selbsthilfemassnahmen gelten namentlich:
@@ -915,9 +924,6 @@ Der Staat finanziert zu den vom Jagddienst festgesetzten Bedingungen
 ganz oder teilweise Drahtzäune, elektrische Zäune und Schutzbänder.
 3
 
-16
-
-922.1
 Art. 41
 
 Entschädigung
@@ -960,6 +966,9 @@ Jagddienst. Dieser führt das Schätzungsverfahren durch, gegebenenfalls
 unter Beizug von Experten, welche durch den Staatsrat ernannt werden.
 1
 
+17
+
+922.1
 Wenn der Geschädigte den Einigungsvorschlag der zuständigen Behörde,
 erstellt aufgrund der Schatzung, innert 30 Tagen annimmt, beendigt die so
 vereinbarte Entschädigung das Verfahren.
@@ -968,17 +977,15 @@ vereinbarte Entschädigung das Verfahren.
 Kommt keine Verständigung zustande, fällt die Angelegenheit in die Zuständigkeit des ordentlichen Zivilrichters, der die Bestimmungen der Zivilprozessordnung anwendet.
 3
 
-17
-
-922.1
 Art. 43
 
 Kantonaler Wildschadenfonds
 
 Die Finanzierung der durch wildlebende Tiere verursachten Wildschäden
-ist gedeckt durch die ordentliche Rechnung des Staates, der Beteiligung
-des Bundes und eventueller Dritter. Im Falle von Budgetüberschreitungen
-ist die teilweise Finanzierung durch einen kantonalen Wiederbevölkerungsund Wildschadenfonds gedeckt.
+ist gedeckt durch die ordentliche Rechnung des Staates, der Beteiligung des
+Bundes und eventueller Dritter. Im Falle von Budgetüberschreitungen ist die
+teilweise Finanzierung durch einen kantonalen Wiederbevölkerungs- und
+Wildschadenfonds gedeckt.
 1
 
 2
@@ -1021,9 +1028,13 @@ Der Staatsrat kann Massnahmen zur Förderung der Erforschung der wildlebenden Ti
 Er fördert insbesondere:
 
 a)
-b)
+18
 
 die Studien, deren Kosten teilweise durch den Bund getragen werden;
+
+922.1
+b)
+
 die Forschungen mit dem Ziel, die Schäden an Haustieren, Kulturen
 und Wäldern zu verhüten.
 
@@ -1031,9 +1042,6 @@ Zu Forschungszwecken kann das Departement von den eidgenössischen
 und kantonalen Schutzbestimmungen für wildlebende Tiere abweichen.
 3
 
-18
-
-922.1
 8 Strafbestimmungen
 Art. 46
 1
@@ -1045,13 +1053,11 @@ b)
 c)
 d)
 e)
-
 2
 
 Kantonale Strafbestimmungen
 
-Wild mittels Scheinwerfern oder Nachtsichtinstrumenten verfolgt,
-blendet oder sucht;
+Wild mittels Scheinwerfern oder Nachtsichtinstrumenten verfolgt, blendet oder sucht;
 aktiv an der Jagd als Treiber oder Führer teilnimmt, ohne im Besitze
 der Jagdbewilligung zu sein;
 Wild verstümmelt, um es der Kontrolle zu entziehen;
@@ -1086,6 +1092,9 @@ Das Departement ordnet die Einziehung oder den Verfall an den Staat an,
 wenn die Beurteilung der Straftat in seiner Befugnis liegt.
 2
 
+19
+
+922.1
 Art. 49
 
 Ertrag der Bussen, Einziehungen und Verfall an den Staat
@@ -1094,9 +1103,6 @@ Der Ertrag der Bussen, der Einziehungen der Ersatzforderungen und des
 Verfalls an den Staat ist an den kantonalen Wiederbevölkerungs- und Wildschadenfonds zu überweisen.
 1
 
-19
-
-922.1
 9 Übergangs- und Schlussbestimmungen
 Art. 50
 
@@ -1108,7 +1114,8 @@ alten Recht behandelt, wenn dies für den Betroffenen günstiger ist.
 
 Unter altem Recht versteht man das dringliche Dekret vom 1. Juli 1988
 betreffend die vorläufige Vollziehung des Bundesgesetzes über die Jagd
-und den Schutz der wildlebenden Säugetiere und Vögel und dessen Ausführungsreglement vom 5. Oktober 1988, dessen Wirkung bis zur Erledigung der in Absatz 1 angeführten Angelegenheiten bestehen bleibt.
+und den Schutz der wildlebenden Säugetiere und Vögel und dessen Ausführungsreglement vom 5. Oktober 1988, dessen Wirkung bis zur Erledigung
+der in Absatz 1 angeführten Angelegenheiten bestehen bleibt.
 2
 
 Art. 51
@@ -1138,8 +1145,11 @@ bundesrätlichen Verordnungen über die Jagd und den Schutz der wildlebenden Tie
 
 2
 
+20
+
 Er erlässt die Ausführungsbestimmungen zum vorliegenden Gesetz.
 
+922.1
 Art. 54
 
 Aufhebung
@@ -1149,9 +1159,6 @@ namentlich das Ausführungsdekret vom 13. Mai 1964 zum Bundesgesetz
 über die Jagd und der Schutz der Vögel vom 10. Juni 1925, 23. März 1962.
 1
 
-20
-
-922.1
 Art. 55
 
 Inkrafttreten
@@ -1169,61 +1176,95 @@ Der Staatsrat bestimmt den Zeitpunkt seines Inkrafttretens.
 922.1
 
 Änderungstabelle - Nach Beschluss
-Beschluss
-30.01.1991
-
-Inkrafttreten
-01.01.1992
-
-Element
+Beschluss Inkrafttreten Element
+30.01.1991 01.01.1992
 Erlass
-
-Änderung
-Erstfassung
-
-13.11.1995
-
-01.05.1996
+13.11.1995 01.05.1996
 
 Art. 2a
 
-eingefügt
+17.11.2017
+17.11.2017
+17.11.2017
+17.11.2017
+17.11.2017
+17.11.2017
+
+Art. 12 Abs. 1, c)
+Art. 12 Abs. 1, d)
+Art. 12 Abs. 1, e)
+Art. 13 Abs. 1, d)
+Art. 13 Abs. 1, e)
+Art. 16a
 
 22
 
+13.07.2018
+13.07.2018
+13.07.2018
+13.07.2018
+13.07.2018
+13.07.2018
+
+Änderung
 Quelle Publikation
-RO/AGS 1990 f 12, 268
-| d 14, 291
-RO/AGS 1996 f 54, 485
-| d 55, 492
+Erstfassung RO/AGS 1990 f 12, 268 | d 14,
+291
+eingefügt
+RO/AGS 1996 f 54, 485 | d 55,
+492
+geändert
+BO/Abl. 49/2017, 29/2018
+geändert
+BO/Abl. 49/2017, 29/2018
+eingefügt
+BO/Abl. 49/2017, 29/2018
+geändert
+BO/Abl. 49/2017, 29/2018
+eingefügt
+BO/Abl. 49/2017, 29/2018
+eingefügt
+BO/Abl. 49/2017, 29/2018
 
 922.1
 
 Änderungstabelle - Nach Artikel
 Element
 Erlass
-
-Beschluss
-30.01.1991
-
-Inkrafttreten
-01.01.1992
-
-Änderung
-Erstfassung
-
 Art. 2a
+Art. 12 Abs. 1, c)
+Art. 12 Abs. 1, d)
+Art. 12 Abs. 1, e)
+Art. 13 Abs. 1, d)
+Art. 13 Abs. 1, e)
+Art. 16a
 
-13.11.1995
-
-01.05.1996
-
-eingefügt
-
+Beschluss Inkrafttreten Änderung
 Quelle Publikation
-RO/AGS 1990 f 12, 268
-| d 14, 291
-RO/AGS 1996 f 54, 485
-| d 55, 492
+30.01.1991 01.01.1992
+Erstfassung RO/AGS 1990 f 12, 268 | d 14,
+291
+13.11.1995 01.05.1996
+eingefügt
+RO/AGS 1996 f 54, 485 | d 55,
+492
+17.11.2017 13.07.2018
+geändert
+BO/Abl. 49/2017, 29/2018
+17.11.2017 13.07.2018
+geändert
+BO/Abl. 49/2017, 29/2018
+17.11.2017 13.07.2018
+eingefügt
+BO/Abl. 49/2017, 29/2018
+17.11.2017 13.07.2018
+geändert
+BO/Abl. 49/2017, 29/2018
+17.11.2017 13.07.2018
+eingefügt
+BO/Abl. 49/2017, 29/2018
+17.11.2017 13.07.2018
+eingefügt
+BO/Abl. 49/2017, 29/2018
 
 23
