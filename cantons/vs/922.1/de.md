@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "922.1"
 title: "Gesetz über die Jagd und den Schutz wildlebender Säugetiere und Vögel"
 lang: "de"
-version: "1996-05-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/922.1/versions/2215/show_as_json"
+version: "2018-07-13"
+source: "https://lex.vs.ch/api/fr/texts_of_law/922.1/versions/2456/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19189"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Jagd und den Schutz wildlebender Säugetiere und Vögel
 
 (Jagdgesetz, kJSG)
 
-vom 30.01.1991 (Stand 01.05.1996)
+vom 30.01.1991 (Stand 13.07.2018)
 
 Der Grosse Rat des Kantons Wallis
 
@@ -160,8 +160,9 @@ beschliesst:
 
 - a) obligatorischer Besuch der Ausbildungskurse sowie erfolgreiches Bestehen einer Eignungsprüfung gemäss den vom Staatsrat festgesetzten Modalitäten;
 - b) Nachweis des Abschlusses einer genügenden Haftpflichtversicherung im Jagdwesen;
-- c) Bezahlung des Patentpreises sowie der in der Jagdgesetzgebung vorgesehenen Taxen und Gebühren;
-- d) kein Vorliegen von Ausschlussgründen für die Jagdbewilligung.
+- c) \* Erbringung des periodischen Nachweises der Treffsicherheit mit den für die ausgeübten Jagdarten geforderten Waffen;
+- d) \* Bezahlung des Patentpreises sowie der in der Jagdgesetzgebung vorgesehenen Taxen und Gebühren;
+- e) \* kein Vorliegen von Ausschlussgründen für die Jagdbewilligung.
 
 <sup>2</sup> Die Voraussetzung des erfolgreichen Bestehens der Eignungsprüfung fällt für denjenigen dahin, der nachweist, das Jagdpatent im Kanton Wallis schon vor Einführung der Examenspflicht bezogen zu haben.
 
@@ -176,7 +177,8 @@ beschliesst:
 - a) wer das 18. Altersjahr noch nicht erfüllt hat;
 - b) wer nicht urteilsfähig ist oder wer durch seinen physischen oder psychischen Zustand das Leben oder das Eigentum anderer gefährden könnte;
 - c) wer zu einer unbedingten Zuchthaus- oder Gefängnisstrafe von mehr als drei Monaten verurteilt worden und dessen Verurteilung nicht gelöscht ist;
-- d) wem die Jagdberechtigung durch Urteil einer richterlichen oder administrativen Behörde entzogen wurde.
+- d) \* wem die Jagdberechtigung durch Urteil einer richterlichen oder administrativen Behörde entzogen wurde;
+- e) \* wer aufgrund eines nach Waffengesetzgebung ergangenen richterlichen oder behördlichen Entscheides keine Waffen besitzen, erwerben oder tragen darf oder dessen Waffen beschlagnahmt worden sind.
 
 <sup>2</sup> Der Staatsrat kann auf schriftliches begründetes Gesuch hin Ausnahmen zum Buchstaben c verfügen. Dieses ist wenigstens 30 Tage vor Jagderöffnung beim Departement einzureichen.
 
@@ -227,6 +229,14 @@ beschliesst:
 
 - a) der Gesuchsteller muss von einem Jagdaufseher begleitet sein, der das zu erlegende Wild bezeichnet; und
 - b) er muss sich über eine genügende Haftpflichtversicherung im Jagdwesen ausweisen.
+
+###### Art. 16a \* Gästekarte
+
+<sup>1</sup> Die Gästekarte ermöglicht es, Jägern mit gültigem Jagdpatent nach Artikel 12 ihr Jagdrecht mit Jagdgästen zu teilen.
+
+<sup>2</sup> Eingeladen werden kann nur, wer die Voraussetzungen zur Erteilung eines Jagdpatents im Kanton Wallis nach Artikel 12 dieses Gesetzes nicht erfüllt und wer über eine im laufenden Jahr gültige Jagdberechtigung in seinem Herkunftsort verfügt, für deren Erteilung mit dem Jagdpatent nach diesem Gesetz vergleichbare Grundsätze und Voraussetzungen gelten.
+
+<sup>3</sup> Der eingeladene Jäger darf die Jagd nur in gemeinsamer Jagd mit dem einladenden Jäger ausüben.
 
 ## 2.3 Jagdausübung
 
@@ -562,6 +572,12 @@ CSW RO/AGS 1990 f 12, 268 | d 14, 291
 |---|---|---|---|---|
 | 30.01.1991 | 01.01.1992 | Erlass | Erstfassung | RO/AGS 1990 f 12, 268 \| d 14, 291 |
 | 13.11.1995 | 01.05.1996 | Art. 2a | eingefügt | RO/AGS 1996 f 54, 485 \| d 55, 492 |
+| 17.11.2017 | 13.07.2018 | Art. 12 Abs. 1, c) | geändert | BO/Abl. 49/2017, 29/2018 |
+| 17.11.2017 | 13.07.2018 | Art. 12 Abs. 1, d) | geändert | BO/Abl. 49/2017, 29/2018 |
+| 17.11.2017 | 13.07.2018 | Art. 12 Abs. 1, e) | eingefügt | BO/Abl. 49/2017, 29/2018 |
+| 17.11.2017 | 13.07.2018 | Art. 13 Abs. 1, d) | geändert | BO/Abl. 49/2017, 29/2018 |
+| 17.11.2017 | 13.07.2018 | Art. 13 Abs. 1, e) | eingefügt | BO/Abl. 49/2017, 29/2018 |
+| 17.11.2017 | 13.07.2018 | Art. 16a | eingefügt | BO/Abl. 49/2017, 29/2018 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -569,3 +585,9 @@ CSW RO/AGS 1990 f 12, 268 | d 14, 291
 |---|---|---|---|---|
 | Erlass | 30.01.1991 | 01.01.1992 | Erstfassung | RO/AGS 1990 f 12, 268 \| d 14, 291 |
 | Art. 2a | 13.11.1995 | 01.05.1996 | eingefügt | RO/AGS 1996 f 54, 485 \| d 55, 492 |
+| Art. 12 Abs. 1, c) | 17.11.2017 | 13.07.2018 | geändert | BO/Abl. 49/2017, 29/2018 |
+| Art. 12 Abs. 1, d) | 17.11.2017 | 13.07.2018 | geändert | BO/Abl. 49/2017, 29/2018 |
+| Art. 12 Abs. 1, e) | 17.11.2017 | 13.07.2018 | eingefügt | BO/Abl. 49/2017, 29/2018 |
+| Art. 13 Abs. 1, d) | 17.11.2017 | 13.07.2018 | geändert | BO/Abl. 49/2017, 29/2018 |
+| Art. 13 Abs. 1, e) | 17.11.2017 | 13.07.2018 | eingefügt | BO/Abl. 49/2017, 29/2018 |
+| Art. 16a | 17.11.2017 | 13.07.2018 | eingefügt | BO/Abl. 49/2017, 29/2018 |
