@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "922.1"
 title: "Gesetz über die Jagd und den Schutz wildlebender Säugetiere und Vögel"
 lang: "fr"
-version: "1996-05-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/922.1/versions/2215/show_as_json"
+version: "2018-07-13"
+source: "https://lex.vs.ch/api/fr/texts_of_law/922.1/versions/2456/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19189"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Loi<br>sur la chasse et la protection des mammifères et oiseaux sauvages
 
 (Loi sur la chasse, LcChP)
 
-du 30.01.1991 (état 01.05.1996)
+du 30.01.1991 (état 13.07.2018)
 
 Le Grand Conseil du canton du Valais
 
@@ -160,8 +160,9 @@ décrète:
 
 - a) avoir suivi la formation et subi avec succès l'examen de capacité selon les modalités fixées par le Conseil d'Etat;
 - b) fournir la preuve d'une couverture responsabilité civile suffisante en matière de chasse;
-- c) s'acquitter du prix du permis ainsi que des taxes et émoluments prescrits par la législation sur la chasse;
-- d) ne pas réaliser un motif de refus du permis.
+- c) \* fournir la preuve de la réussite des tirs périodiques correspondant aux armes requises pour la ou les chasses pratiquées;
+- d) \* s'acquitter du prix du permis ainsi que des taxes et émoluments prescrits par la législation sur la chasse;
+- e) \* ne pas réaliser un motif de refus du permis.
 
 <sup>2</sup> La condition de réussir l'examen de capacité n'est pas requise de celui qui justifie avoir déjà obtenu un permis de chasse en Valais avant l'introduction des examens.
 
@@ -176,7 +177,8 @@ décrète:
 - a) celui qui n'a pas atteint l'âge de 18 ans révolus;
 - b) celui qui est privé de sa capacité de discernement ou qui, en raison de son état physique ou mental, pourrait mettre en danger la vie ou les biens d'autrui;
 - c) celui qui a été condamné à une peine ferme de réclusion ou d'emprisonnement supérieure à trois mois et dont la condamnation n'est pas radiée;
-- d) celui qui est privé du droit de chasser ensuite d'un jugement ou d'une décision administrative rendu par une autorité.
+- d) \* celui qui est privé du droit de chasser ensuite d'un jugement ou d'une décision administrative rendu par une autorité;
+- e) \* celui qui, consécutivement à un jugement ou une décision administrative relevant de la législation sur les armes, est privé du droit de posséder, d’acquérir ou de porter des armes, ou à qui ses armes ont été séquestrées.
 
 <sup>2</sup> Des dérogations à la lettre c peuvent être décidées par le Conseil d'Etat sur requête écrite et motivée adressée au département au moins 30 jours avant le début de la chasse.
 
@@ -227,6 +229,14 @@ décrète:
 
 - a) être accompagné d'un garde qui désigne le gibier à abattre, et
 - b) avoir une couverture responsabilité civile suffisante en matière de chasse.
+
+###### Art. 16a \* Carte d'invité
+
+<sup>1</sup> La carte d'invité permet au chasseur ayant acquis son permis conformément aux dispositions de l'article 12 de partager son droit de chasse avec un chasseur invité (ci-après: chasseur hôte).
+
+<sup>2</sup> La carte d'invité peut être délivrée exclusivement à un chasseur qui ne remplit pas les conditions de délivrance du permis définies à l'article 12 de la présente loi et pour autant qu'il dispose d'un permis de chasse valable pour l'année en cours, délivré dans sa région de provenance. Les conditions de délivrance de ce permis de chasse doivent être comparables à celles en vigueur en Valais.
+
+<sup>3</sup> Le chasseur hôte peut exercer la chasse exclusivement en faisant chasse commune avec le chasseur qui l'a invité.
 
 ## 2.3 Exercice de la chasse
 
@@ -562,6 +572,12 @@ RCV RO/AGS 1990 f 12, 268 | d 14, 291
 |---|---|---|---|---|
 | 30.01.1991 | 01.01.1992 | Acte législatif | première version | RO/AGS 1990 f 12, 268 \| d 14, 291 |
 | 13.11.1995 | 01.05.1996 | Art. 2a | introduit | RO/AGS 1996 f 54, 485 \| d 55, 492 |
+| 17.11.2017 | 13.07.2018 | Art. 12 al. 1, c) | modifié | BO/Abl. 49/2017, 29/2018 |
+| 17.11.2017 | 13.07.2018 | Art. 12 al. 1, d) | modifié | BO/Abl. 49/2017, 29/2018 |
+| 17.11.2017 | 13.07.2018 | Art. 12 al. 1, e) | introduit | BO/Abl. 49/2017, 29/2018 |
+| 17.11.2017 | 13.07.2018 | Art. 13 al. 1, d) | modifié | BO/Abl. 49/2017, 29/2018 |
+| 17.11.2017 | 13.07.2018 | Art. 13 al. 1, e) | introduit | BO/Abl. 49/2017, 29/2018 |
+| 17.11.2017 | 13.07.2018 | Art. 16a | introduit | BO/Abl. 49/2017, 29/2018 |
 
 # Tableau des modifications par disposition
 
@@ -569,3 +585,9 @@ RCV RO/AGS 1990 f 12, 268 | d 14, 291
 |---|---|---|---|---|
 | Acte législatif | 30.01.1991 | 01.01.1992 | première version | RO/AGS 1990 f 12, 268 \| d 14, 291 |
 | Art. 2a | 13.11.1995 | 01.05.1996 | introduit | RO/AGS 1996 f 54, 485 \| d 55, 492 |
+| Art. 12 al. 1, c) | 17.11.2017 | 13.07.2018 | modifié | BO/Abl. 49/2017, 29/2018 |
+| Art. 12 al. 1, d) | 17.11.2017 | 13.07.2018 | modifié | BO/Abl. 49/2017, 29/2018 |
+| Art. 12 al. 1, e) | 17.11.2017 | 13.07.2018 | introduit | BO/Abl. 49/2017, 29/2018 |
+| Art. 13 al. 1, d) | 17.11.2017 | 13.07.2018 | modifié | BO/Abl. 49/2017, 29/2018 |
+| Art. 13 al. 1, e) | 17.11.2017 | 13.07.2018 | introduit | BO/Abl. 49/2017, 29/2018 |
+| Art. 16a | 17.11.2017 | 13.07.2018 | introduit | BO/Abl. 49/2017, 29/2018 |
