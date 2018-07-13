@@ -4,8 +4,8 @@ sr: "916.443.107"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/832"
 title: "Ordonnance de l'OSAV du 18 décembre 2017 instituant des mesures contre la propagation de la peste porcine africaine par les échanges d'importation, de transit et d'exportation aves les États membres de l'Union européenne, l'Islande et la Norvège"
 lang: "fr"
-version: "2018-07-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/832/20180711/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2017-832-20180711-fr-pdf-a.pdf"
+version: "2018-07-14"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/832/20180714/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2017-832-20180714-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ instituant des mesures contre la propagation de la peste
 porcine africaine par les échanges d’importation, de transit
 et d’exportation avec les États membres de l’Union
 européenne, l’Islande et la Norvège1
-du 18 décembre 2017 (Etat le 11 juillet 2018)
+du 18 décembre 2017 (Etat le 14 juillet 2018)
 
 L’Office fédéral de la sécurité alimentaire et des affaires vétérinaires (OSAV),
 vu l’art. 24, al. 3, let. a, de la loi du 1er juillet 1966 sur les épizooties2,
@@ -223,11 +223,11 @@ Décision d’exécution
 2014/709/UE
 
 Décision d’exécution 2014/709/UE de la Commission du
-9 octobre 2014 concernant des mesures zoosanitaires de lutte contre
-la peste porcine africaine dans certains États membres et abrogeant
-la décision d’exécution 2014/178/UE, JO L 295 du 11.10.2014,
-p. 63; modifiée en dernier lieu par la décision d’exécution
-(UE) 2018/950, JO L 167 du 4.7.2018, p. 11.
+9 octobre 2014 concernant des mesures zoosanitaires de lutte
+contre la peste porcine africaine dans certains États membres
+et abrogeant la décision d’exécution 2014/178/UE, JO L 295 du
+11.10.2014, p. 63; modifiée en dernier lieu par la décision
+d’exécution (UE) 2018/971, JO L 174 du 10.7.2018, p. 20.
 
 L’annexe de la décision d’exécution précitée classe certaines zones des États membres concernés dans les quatre parties ci-après en fonction du risque d’introduction
 du virus de la peste porcine africaine:
@@ -258,13 +258,13 @@ Estonie
 Hongrie
 Lettonie
 Lituanie
+Pologne
 18
 
 4
 
-Nouvelle teneur selon le ch. II de l’O de l’OSAV du 13 juin 2018 (RO 2018 2327). Mise
-à jour selon le ch. I de l’O de l’OSAV du 9 juil. 2018, en vigueur depuis le 11 juil. 2018
-(RO 2018 2567).
+Nouvelle teneur selon le ch. I de l’O de l’OSAV du 12 juil. 2018, en vigueur depuis le
+14 juil. 2018 (RO 2018 2575).
 
 Mesures contre la propagation de la peste porcine africaine par
 les échanges d’importation, de transit et d’exportation avec
@@ -272,7 +272,6 @@ les États membres de l’UE, l’Islande et la Norvège. O de l’OSAV
 
 916.443.107
 
-Pologne
 République tchèque
 Roumanie
 
@@ -319,18 +318,10 @@ Titre et date de publication de l’acte et dates de publication des actes modif
 Décision d’exécution
 (UE) 2018/758
 
-Décision d’exécution (UE) 2018/758 de la Commission du 23 mai
-2018 concernant certaines mesures provisoires de protection contre
-la peste porcine africaine en Hongrie, version du JO L 128 du
-24.5.2018, p. 16.
-
-Décision d’exécution
-(UE) 2018/835
-
-Décision d’exécution (UE) 2018/835 de la Commission du 4 juin
-2018 concernant certaines mesures provisoires de protection contre
-la peste porcine africaine en Hongrie, version du JO L 140 du
-6.6.2018, p. 104.
+Décision d’exécution (UE) 2018/758 de la Commission du
+23 mai 2018 concernant certaines mesures provisoires de protection
+contre la peste porcine africaine en Hongrie, version du JO L 128
+du 24.5.2018, p. 16.
 
 Des zones infectées ont été délimitées dans l’État membre de l’UE suivant:
 Hongrie
@@ -339,24 +330,9 @@ Hongrie
 
 Zones de protection et zones de surveillance
 
-Les États membres de l’UE et les zones de protection et de surveillance selon la
-directive 2002/60/CE20 situées hors des zones mentionnées au ch. 1 sont inscrits
-dans la décision d’exécution suivante:
-Acte de l’UE
-
-Titre et date de publication de l’acte et dates de publication des actes modificateurs
-
-Décision d’exécution
-(UE) 2018/419
-
-Décision d’exécution (UE) 2018/419 de la Commission du
-16 mars 2018 concernant certaines mesures de protection contre
-la peste porcine africaine en Roumanie, version du JO L 75
-du 19.3.2018, p. 38.
-
-Des zones de protection et de surveillance ont été délimitées dans l’État membre de
-l’UE suivant:
-Roumanie
+Aucune zone de protection ou de surveillance selon la directive 2002/60/CE20 et
+située hors des zones mentionnées au ch. 1 n’a été délimitée dans les États membres
+de l’UE.
 
 19
 20
