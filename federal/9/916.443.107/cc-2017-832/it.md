@@ -4,8 +4,8 @@ sr: "916.443.107"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/832"
 title: "Ordinanza dell'USAV del 18 dicembre 2017 che istituisce provvedimenti contro la propagazione della peste suina africana nel traffico con Stati membri dell'Unione europea, Islanda et Norvegia"
 lang: "it"
-version: "2018-07-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/832/20180711/it/pdf-a/fedlex-data-admin-ch-eli-cc-2017-832-20180711-it-pdf-a.pdf"
+version: "2018-07-14"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/832/20180714/it/pdf-a/fedlex-data-admin-ch-eli-cc-2017-832-20180714-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Ordinanza dell’USAV
 che istituisce provvedimenti contro la
 propagazione della peste suina africana nel traffico con
 Stati membri dell’Unione europea, Islanda e Norvegia1
-del 18 dicembre 2017 (Stato 11 luglio 2018)
+del 18 dicembre 2017 (Stato 14 luglio 2018)
 
 L’Ufficio federale della sicurezza alimentare e di veterinaria (USAV),
 visto l’articolo 24 capoverso 3 lettera a della legge del 1° luglio 19662
@@ -223,7 +223,7 @@ del 9 ottobre 2014, recante misure di protezione contro la peste
 suina africana in taluni Stati membri e che abroga la decisione
 di esecuzione 2014/178/UE della Commissione, GU L 295
 dell’11.10.2014, pag. 63; modificata da ultimo dalla decisione
-di esecuzione (UE) 2018/950, GU L 167 del 4.7.2018, pag. 11.
+di esecuzione (UE) 2018/971, GU L 174 del 10.7.2018, pag. 20.
 
 Nell’allegato della decisione di esecuzione sopra citata, determinate zone negli Stati
 membri interessati sono suddivise in base al rischio di introduzione della peste suina
@@ -246,21 +246,20 @@ Estonia
 Lettonia
 Lituania
 Polonia
-Repubblica Ceca
 
 18
 
 4
 
-Nuovo testo giusta il n. II dell’O dell’USAV del 13 giu. 2018 (RU 2018 2327).
-Aggiornato dal n. I dell’O dell’USAV del 9 lug. 2018, in vigore dall’11 lug. 2018
-(RU 2018 2567).
+Nuovo testo giusta il n. I dell’O dell’USAV del 12 lug. 2018, in vigore dal 14 lug. 2018
+(RU 2018 2575).
 
 Provvedimenti contro la propagazione della peste suina africana
 nel traffico con Stati membri dell’UE, Islanda e Norvegia. O dell’USAV
 
 916.443.107
 
+Repubblica Ceca
 Romania
 Ungheria
 
@@ -288,37 +287,28 @@ Nel seguente Stato membro dell’UE vi sono zone di cui all’allegato parte IV 
 decisione di esecuzione 2014/709/UE:
 Italia
 
+5
+
+916.443.107
+
 2
+
+Produzione agricola
 
 Zone infette
 
 Gli Stati membri dell’UE e le zone infette secondo la direttiva 2002/60/CE19 ubicate
 al di fuori delle zone di cui al numero 1 sono stabiliti nelle seguenti decisioni di esecuzione:
-
-19
-
-Cfr. nota a piè di pagina relativa all’art. 2 lett. b.
-
-5
-
-916.443.107
-
 Atto normativo di base UE
-
-Produzione agricola
 
 Titolo e data di pubblicazione dell’atto normativo di base nonché atti modificatori
 con date di pubblicazione
 
 Decisione di esecuzione Decisione di esecuzione (UE) 2018/758 della Commissione, del
 (UE) 2018/758
-23 maggio 2018, riguardante alcune misure di protezione temporanee in relazione alla peste suina africana in Ungheria, versione
-della GU L 128 del 24.5.2018, pag. 16.
-Decisione di esecuzione Decisione di esecuzione (UE) 2018/835 della Commissione, del
-(UE) 2018/835
-4 giugno 2018, relativa ad alcuni provvedimenti cautelari contro la
-peste suina africana in Ungheria, versione della GU L 140 del
-6.6.2018, pag. 104.
+23 maggio 2018, riguardante alcune misure di protezione
+temporanee in relazione alla peste suina africana in Ungheria,
+versione della GU L 128 del 24.5.2018, pag. 16.
 
 Nel seguente Stato membro dell’UE sono state stabilite zone infette:
 Ungheria
@@ -327,26 +317,13 @@ Ungheria
 
 Zone di protezione e zone di sorveglianza
 
-Gli Stati membri dell’UE nonché le zone di protezione e le zone di sorveglianza
-secondo la direttiva 2002/60/CE20 ubicate al di fuori delle zone di cui al numero 1
-sono stabiliti nella seguente decisione di esecuzione:
-Atto normativo di base UE
+Non vi sono Stati membri dell’UE con zone di protezione o zone di sorveglianza
+secondo la direttiva 2002/60/CE20 ubicate al di fuori delle zone di cui al numero 1.
 
-Titolo e data di pubblicazione dell’atto normativo di base nonché atti modificatori
-con date di pubblicazione
-
-Decisione di esecuzione Decisione di esecuzione (UE) 2018/419 della Commissione, del
-(UE) 2018/419
-16 marzo 2018, relativa ad alcuni provvedimenti cautelari contro
-la peste suina africana in Romania, versione della GU L 75 del
-19.3.2018, pag. 38.
-
-Nel seguente Stato membro dell’UE sono state stabilite zone di protezione e zone di
-sorveglianza:
-Romania
-
+19
 20
 
 6
 
+Cfr. nota a piè di pagina relativa all’art. 2 lett. b.
 Cfr. nota a piè di pagina relativa all’art. 2 lett. b.
