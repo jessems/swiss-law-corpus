@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/4964_4964_4964"
 title: "Ordinanza del DFI del 29 settembre 1995 sulle prestazioni dell'assicurazione obbligatoria delle cure medico-sanitarie (Ordinanza sulle prestazioni, OPre)"
 short: "OPre"
 lang: "it"
-version: "2018-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4964_4964_4964/20180701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4964_4964_4964-20180701-it-pdf-a.pdf"
+version: "2018-07-17"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4964_4964_4964/20180717/it/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4964_4964_4964-20180717-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ delle cure medico-sanitarie
 832.112.31
 
 (Ordinanza sulle prestazioni, OPre)1
-del 29 settembre 1995 (Stato 1° luglio 2018)
+del 29 settembre 1995 (Stato 17 luglio 2018)
 
 Il Dipartimento federale dell’interno (DFI),
 visti gli articoli 33, 36 capoverso 1, 54 capoversi 2–4, 59a, 62, 65 capoverso 3,
@@ -281,8 +281,8 @@ O sulle prestazioni
 
 2 L’assicurazione può assumere, nell’ambito di una convenzione tariffale, i costi di prestazioni più estese atte a contenere i costi, fornite a favore di un gruppo di assicurati.
 
-Sezione 5:19 Prestazioni di medicina complementare fornite da un
-medico
+Sezione 5:19
+Prestazioni di medicina complementare fornite da un medico
 Art. 4b
 L’assicurazione assume i costi delle prestazioni nelle discipline seguenti se sono
 soddisfatte le condizioni esposte qui di seguito:
@@ -1247,13 +1247,16 @@ Misura
 
 Condizione
 
-k.91 Vaccinazione contro i virus del papil- 1.92 Secondo il Calendario vaccinale
-loma umano (HPV)
+k.91 Vaccinazione contro i virus
+del papilloma umano (HPV)
+
+1.92 Secondo il Calendario vaccinale
 2018:
 a. vaccinazione di base delle ragazze d’età compresa tra gli 11 e i
 14 anni;
 b. vaccinazione delle ragazze e donne d’età compresa tra i 15 e i
-26 anni.
+26 anni;
+c. vaccinazione complementare deiragazzi e degli uomini d’età compresa tra gli 11 e i 26 anni.
 2. Vaccinazione nel quadro di
 programmi cantonali di vaccinazione
 che devono soddisfare i seguenti
@@ -1287,7 +1290,7 @@ forfettario.
 Nuovo testo giusta il n. I dell’O del DFI del 27 nov. 2015, in vigore dal 1° gen. 2016
 (RU 2015 5125).
 Nuovo testo giusta il n. I dell’O del DFI del 28 nov. 2017, in vigore dal 1° lug. 2018
-(RU 2017 7151).
+(RU 2017 7151). Correzione del 17 lug. 2018 (RU 2018 2745).
 
 19
 
