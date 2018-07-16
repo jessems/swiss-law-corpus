@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/4964_4964_4964"
 title: "Verordnung des EDI vom 29. September 1995 über Leistungen in der obligatorischen Krankenpflegeversicherung (Krankenpflege-Leistungsverordnung, KLV)"
 short: "KLV"
 lang: "de"
-version: "2018-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4964_4964_4964/20180701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4964_4964_4964-20180701-de-pdf-a.pdf"
+version: "2018-07-17"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4964_4964_4964/20180717/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4964_4964_4964-20180717-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ Krankenpflegeversicherung1
 832.112.31
 
 (Krankenpflege-Leistungsverordnung, KLV)
-vom 29. September 1995 (Stand am 1. Juli 2018)
+vom 29. September 1995 (Stand am 17. Juli 2018)
 
 Das Eidgenössische Departement des Innern (EDI),
 gestützt auf die Artikel 33, 36 Absatz 1, 54 Absätze 2–4, 59a, 62, 65 Absatz 3,
@@ -1265,13 +1265,14 @@ k.99 Impfung gegen Humane Papillomaviren (HPV)
 1.100 Gemäss Impfplan 2018:
 a. Basisimpfung der Mädchen im Alter von 11 bis 14 Jahren;
 b. Impfung der Mädchen und Frauen
-im Alter von 15 bis 26 Jahren.
+im Alter von 15 bis 26 Jahren;
+c. ergänzende Impfung bei Knaben
+und Männern im Alter von 11 bis
+26 Jahren.
 
 Bei beruflicher Indikation erfolgt keine
 Kostenübernahme durch die Versicherung.
 
-2. Impfung im Rahmen von kantonalen
-Impfprogrammen, die folgende Minimalanforderungen erfüllen:
 94
 
 Fassung gemäss Ziff. I der V des EDI vom 25. Nov. 2016, in Kraft seit 1. Jan. 2017
@@ -1292,7 +1293,7 @@ Fassung gemäss Ziff. I der V des EDI vom 16. Mai 2014, in Kraft seit 1. Juli 20
 Fassung gemäss Ziff. I der V des EDI vom 27. Nov. 2015, in Kraft seit 1. Juli 2016
 (AS 2015 5125).
 100 Fassung gemäss Ziff. I der V des EDI vom 28. Nov. 2017, in Kraft seit 1. Juli 2018
-(AS 2017 7151).
+(AS 2017 7151). Berichtigung vom 17. Juli 2018 (AS 2018 2745).
 
 19
 
@@ -1304,6 +1305,8 @@ Kranken- und Unfallversicherung
 
 Voraussetzung
 
+2. Impfung im Rahmen von kantonalen
+Impfprogrammen, die folgende Minimalanforderungen erfüllen:
 a. Die Information der Zielgruppen
 und von deren Eltern/gesetzlicher
 Vertretung über die Verfügbarkeit
@@ -1334,8 +1337,6 @@ Beziehung.
 Postexpositionelle Impfung innerhalb von
 sieben Tagen nach Exposition.
 Bei beruflicher und reisemedizinischer
-Indikation erfolgt keine Kostenübernahme
-durch die Versicherung.
 
 101
 
@@ -1352,13 +1353,14 @@ Massnahme
 
 Voraussetzung
 
+Indikation erfolgt keine Kostenübernahme
+durch die Versicherung.
 m.
-
-Postexpositionelle Impfung nach Biss
-durch ein tollwütiges oder tollwutverdächtiges Tier.
 
 Impfung gegen Tollwut
 
+Postexpositionelle Impfung nach Biss
+durch ein tollwütiges oder tollwutverdächtiges Tier.
 Bei beruflicher Indikation erfolgt keine
 Kostenübernahme durch die Versicherung.
 

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/4964_4964_4964"
 title: "Ordonnance du DFI du 29 septembre 1995 sur les prestations dans l'assurance obligatoire des soins en cas de maladie (Ordonnance sur les prestations de l'assurance des soins, OPAS)"
 short: "OPAS"
 lang: "fr"
-version: "2018-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4964_4964_4964/20180701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4964_4964_4964-20180701-fr-pdf-a.pdf"
+version: "2018-07-17"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4964_4964_4964/20180717/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4964_4964_4964-20180717-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ des soins en cas de maladie
 832.112.31
 
 (Ordonnance sur les prestations de l’assurance des soins, OPAS)1
-du 29 septembre 1995 (Etat le 1er juillet 2018)
+du 29 septembre 1995 (Etat le 17 juillet 2018)
 
 Le Département fédéral de l’intérieur (DFI),
 vu les art. 33, 36, al. 1, 54, al. 2 à 4, 59a, 62, 65, al. 3, 65b, al. 3, 65f, al. 5, 65g, al. 3,
@@ -1319,7 +1319,10 @@ papillomavirus humain (HPV)
 a. vaccination de base des filles de
 11 à 14 ans;
 b. vaccination des filles et des
-jeunes femmes de 15 à 26 ans.
+jeunes femmes de 15 à 26 ans;
+c. vaccination complémentaire pour
+les garçons et les jeunes hommes
+de 11 à 26 ans.
 
 En cas d’indication professionnelle, la
 vaccination n’est pas prise en charge par
@@ -1340,9 +1343,6 @@ des médecins chargés de la vaccination et des assureurs-maladie
 sont définies;
 d. la collecte des données, le
 décompte, les flux informatif et
-financier sont réglés.
-3. Aucune franchise n’est prélevée sur
-cette prestation. Une somme
 92
 93
 94
@@ -1358,7 +1358,7 @@ Nouvelle teneur selon le ch. I de l’O du DFI du 16 mai 2014, en vigueur depuis
 Nouvelle teneur selon le ch. I de l’O du DFI du 27 nov. 2015, en vigueur depuis le
 1er juil. 2016 (RO 2015 5125).
 Nouvelle teneur selon le ch. I de l’O du DFI du 28 nov. 2017, en vigueur depuis le
-1er juil. 2018 (RO 2017 7151).
+1er juil. 2018 (RO 2017 7151). Erratum du 17 juil. 2018 (RO 2018 2745).
 
 19
 
@@ -1370,6 +1370,9 @@ Assurance en cas de maladie et d’accidents
 
 Conditions
 
+financier sont réglés.
+3. Aucune franchise n’est prélevée sur
+cette prestation. Une somme
 forfaitaire est accordée pour la vaccination (vaccin compris).
 l.97
 
