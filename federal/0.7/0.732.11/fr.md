@@ -4,8 +4,8 @@ sr: "0.732.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/12"
 title: "Convention commune du 5 septembre 1997 sur la sûreté de la gestion du combustible usé et sur la sûreté de la gestion des déchets radioactifs"
 lang: "fr"
-version: "2016-11-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/12/20161116/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-12-20161116-fr-pdf-a.pdf"
+version: "2018-07-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/12/20180718/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-12-20180718-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,9 +21,9 @@ Approuvée par l’Assemblée fédérale le 14 décembre 19991
 Instrument de ratification déposé par la Suisse le 5 avril 2000
 Entrée en vigueur pour la Suisse le 18 juin 2001
 
-(Etat le 16
+(Etat le 18
 
-novembre 2016)
+juillet 2018)
 
 Préambule
 Les Parties contractantes,
@@ -1300,7 +1300,9 @@ Fait à Vienne, le 5 septembre 1997.
 
 Energie nucléaire
 
-Champ d’application le 16 novembre 20168
+Champ d’application le 18 juillet 20188
+Entrée en vigueur
+
 Etats parties
 
 Ratification
@@ -1329,6 +1331,7 @@ l’énergie atomique
 (CEEA/EURATOM)*
 Corée (Sud)
 Croatie
+Cuba
 Danemark b
 Emirats arabes unis
 Espagne
@@ -1343,7 +1346,6 @@ Grèce
 Hongrie
 Indonésie
 Irlande
-Islande
 
 15 novembre
 29 juin
@@ -1424,6 +1426,7 @@ Islande
 4 octobre
 16 novembre
 10 mai
+3 juillet
 3 septembre
 31 juillet
 11 mai
@@ -1438,11 +1441,11 @@ Islande
 2 juin
 1er avril
 20 mars
-27 janvier
 
 2005 A
 2002
 1999
+2017 A
 1999
 2009 A
 1999
@@ -1457,11 +1460,11 @@ Islande
 1998
 2011
 2001
-2006 A
 
 2 janvier
 15 décembre
 18 juin
+1er octobre
 18 juin
 29 octobre
 18 juin
@@ -1476,11 +1479,11 @@ Islande
 18 juin
 30 juin
 18 juin
-27 avril
 
 2006
 2002
 2001
+2017
 2001
 2009
 2001
@@ -1495,16 +1498,13 @@ Islande
 2001
 2011
 2001
-2006
 
 8
 
 24
 
-Entrée en vigueur
-
 La présente publication complète celles qui figurent au RO 2005 56, 2007 3935,
-2010 1627, 2011 4905, 2014 125, 2016 4191.
+2010 1627, 2011 4905, 2014 125, 2016 4191, 2018 3009.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (www.dfae.admin.ch/traites).
 
@@ -1516,6 +1516,7 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Islande
 Italie
 Japon*
 Jordanie
@@ -1526,12 +1527,15 @@ Lettonie
 Lituanie
 Luxembourg
 Macédoine
+Madagascar
 Malte
 Maroc
 Maurice
 Mauritanie
+Mexique
 Moldova*
 Monténégro
+Niger
 Nigéria
 Norvège
 Oman
@@ -1545,14 +1549,16 @@ Roumanie
 Royaume-Uni
 Russie
 Sénégal
+Serbie
 Slovaquie
 Slovénie
 Suède
 Suisse
 Tadjikistan
+Thaïlande
 Ukraine
-Uruguay
 
+27 janvier
 8 février
 26 août
 15 avril
@@ -1563,12 +1569,15 @@ Uruguay
 16 mars
 21 août
 31 décembre
+3 mars
 16 septembre
 23 juillet
 15 avril
 19 septembre
+16 février
 23 février
 9 août
+5 décembre
 4 avril
 12 janvier
 28 mai
@@ -1582,18 +1591,20 @@ Uruguay
 12 mars
 19 janvier
 24 décembre
+18 décembre
 6 octobre
 25 février
 29 juillet
 5 avril
 12 décembre
+3 juillet
 24 juillet
-28 décembre
 
 0.732.11
 
 Entrée en vigueur
 
+2006 A
 2006
 2003 A
 2016 A
@@ -1604,12 +1615,15 @@ Entrée en vigueur
 2004
 2001
 2009 A
+2017 A
 2013 A
 1999
 2013 A
 2011 A
+2018 A
 2010 A
 2010 A
+2016 A
 2007 A
 1998
 2013 A
@@ -1623,14 +1637,16 @@ Entrée en vigueur
 2001
 2006
 2008 A
+2017 A
 1998
 1999
 1999
 2000
 2007 A
+2018 A
 2000
-2005 A
 
+27 avril
 9 mai
 24 novembre
 17 juillet
@@ -1641,12 +1657,15 @@ Entrée en vigueur
 14 juin
 19 novembre
 31 mars
+1er juin
 15 décembre
 18 juin
 14 juillet
 18 décembre
+17 mai
 24 mai
 7 novembre
+5 mars
 3 juillet
 18 juin
 26 août
@@ -1660,14 +1679,16 @@ Entrée en vigueur
 18 juin
 19 avril
 24 mars
+18 mars
 18 juin
 18 juin
 18 juin
 18 juin
 11 mars
+1er octobre
 18 juin
-28 mars
 
+2006
 2006
 2003
 2016
@@ -1678,12 +1699,15 @@ Entrée en vigueur
 2004
 2001
 2010
+2017
 2013
 2001
 2013
 2011
+2018
 2010
 2010
+2017
 2007
 2001
 2013
@@ -1697,13 +1721,14 @@ Entrée en vigueur
 2001
 2006
 2009
+2018
 2001
 2001
 2001
 2001
 2008
+2018
 2001
-2006
 
 25
 
@@ -1716,16 +1741,21 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Uruguay
 Vietnam
 
+28 décembre
 9 octobre
 
 Entrée en vigueur
 
+2005 A
 2013 A
 
+28 mars
 7 janvier
 
+2006
 2014
 
 * Réserves et déclarations.
