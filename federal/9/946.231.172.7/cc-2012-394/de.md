@@ -4,8 +4,8 @@ sr: "946.231.172.7"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/394"
 title: "Verordnung vom 8. Juni 2012 über Massnahmen gegenüber Syrien"
 lang: "de"
-version: "2018-06-12"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/394/20180612/de/pdf-a/fedlex-data-admin-ch-eli-cc-2012-394-20180612-de-pdf-a.pdf"
+version: "2018-07-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/394/20180718/de/pdf-a/fedlex-data-admin-ch-eli-cc-2012-394-20180718-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung
 
 946.231.172.7
 
-vom 8. Juni 2012 (Stand am 12. Juni 2018)
+vom 8. Juni 2012 (Stand am 18. Juli 2018)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 2 des Embargogesetzes vom 22. März 20021 (EmbG),
@@ -378,32 +378,30 @@ Verbote betreffend Banknoten und Münzen
 Es ist verboten, auf die syrische Landeswährung lautende neue Banknoten und
 Münzen, die in der Schweiz gedruckt beziehungsweise geprägt wurden, der syrischen Zentralbank zu liefern, zu verkaufen oder ihr sonst wie zukommen zu lassen
 und in diesem Zusammenhang finanzielle oder technische Hilfe bereitzustellen.
-
-11
-12
-
-6
-
-Fassung gemäss Ziff. I der V vom 19. Dez. 2012, in Kraft seit 21. Dez. 2012
-(AS 2013 55).
-Fassung gemäss Ziff. I der V vom 17. Dez. 2014, in Kraft seit 17. Dez. 2014
-(AS 2015 45).
-
-Massnahmen gegenüber Syrien. V
-
 Art. 8
-
-946.231.172.7
 
 Verbote betreffend Edelmetalle und Diamanten
 
 Es ist verboten:
 a.
 
-Edelmetalle und Diamanten nach Anhang 6 direkt oder indirekt an die syrische Regierung, öffentliche Einrichtungen, Unternehmen und Agenturen, die
-syrische Zentralbank sowie Personen oder Organisationen, die in deren Namen oder auf deren Anweisung handeln oder von ihnen kontrolliert werden,
-zu verkaufen, zu liefern, weiterzugeben oder auszuführen.
+11
+12
 
+6
+
+Edelmetalle und Diamanten nach Anhang 6 direkt oder indirekt an die syrische Regierung, öffentliche Einrichtungen, Unternehmen und Agenturen, die
+syrische Zentralbank sowie Personen oder Organisationen, die in deren NaFassung gemäss Ziff. I der V vom 19. Dez. 2012, in Kraft seit 21. Dez. 2012
+(AS 2013 55).
+Fassung gemäss Ziff. I der V vom 17. Dez. 2014, in Kraft seit 17. Dez. 2014
+(AS 2015 45).
+
+Massnahmen gegenüber Syrien. V
+
+946.231.172.7
+
+men oder auf deren Anweisung handeln oder von ihnen kontrolliert werden,
+zu verkaufen, zu liefern, weiterzugeben oder auszuführen.
 b.
 
 Edelmetalle und Diamanten nach Anhang 6 direkt oder indirekt von der syrischen Regierung, öffentlichen Einrichtungen, Unternehmen und Agenturen,
@@ -746,6 +744,7 @@ Ein- und Durchreiseverbot
 1 Die Einreise in die Schweiz oder die Durchreise durch die Schweiz ist den in
 
 Anhang 7 aufgeführten natürlichen Personen verboten.
+2 Das Staatssekretariat für Migration (SEM)24 kann Ausnahmen gewähren:
 
 22
 23
@@ -760,8 +759,6 @@ Fassung gemäss Ziff. I der v vom 11. Febr. 2015, in Kraft seit 11. Febr. 2015
 946.231.172.7
 
 Aussenhandel
-
-2 Das Staatssekretariat für Migration (SEM)24 kann Ausnahmen gewähren:
 
 a.
 
@@ -815,6 +812,7 @@ Strafbestimmungen
 3 Verstösse nach den Absätzen 1 und 2 werden vom SECO verfolgt und beurteilt;
 
 dieses kann Beschlagnahmungen oder Einziehungen anordnen.
+
 24
 
 25
@@ -902,7 +900,12 @@ und nicht von Anhang 3 GKV erfasst werden, wie folgt:
 3.1 Geräte und Ausrüstung, besonders konstruiert zum Auslösen von Explosionen durch elektrische oder nicht elektrische Mittel, einschliesslich
 Zündvorrichtungen, Sprengkapseln, Zündern, Zündverstärkern, Sprengschnüren, sowie besonders konstruierte Bestandteile hierfür.
 Ausgenommen sind Geräte und Ausrüstung, die in industriellen Produkten zur Anwendung kommen, zum Beispiel Anzünder für Airbags.
-
+3.2 Andere Explosivstoffe und dazugehörige Stoffe, wie folgt:
+a. Amatol;
+b. Nitrocellulose (mit mehr als 12,5 % Stickstoff)
+c. Nitroglykol;
+d. Pentaerythrittetranitrat (PETN);
+e. Pikrylchlorid;
 SR 514.511
 SR 946.202.1.
 Anhang 3 GKV ist abrufbar unter folgender Internetadresse: www.seco.admin.ch > Aussenwirtschaft & Wirtschaftliche Zusammenarbeit > Exportkontrollen und Sanktionen >
@@ -912,15 +915,12 @@ Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom
 
 Massnahmen gegenüber Syrien. V
 
+f.
+
 946.231.172.7
 
-3.2 Andere Explosivstoffe und dazugehörige Stoffe, wie folgt:
-a. Amatol;
-b. Nitrocellulose (mit mehr als 12,5 % Stickstoff)
-c. Nitroglykol;
-d. Pentaerythrittetranitrat (PETN);
-e. Pikrylchlorid;
-f. 2,4,6-Trinitrotoluol (TNT).
+2,4,6-Trinitrotoluol (TNT).
+
 4
 
 Schutzausrüstung, die weder von Nummer ML 13 Anhang 3 GKV erfasst
@@ -967,6 +967,11 @@ behinderte Personen konstruiert sind;
 11.2 Fusseisen, Mehrpersonen-Fesseln, Fesseln und Einzelschellen oder Fesselarmbänder. Nicht erfasst sind Handschellen, deren Gesamtlänge einschliesslich Kette, gemessen im geschlossenen Zustand vom Aussenrand einer Schelle zum Aussenrand der anderen Schelle, zwischen 150
 und 280 mm beträgt und die nicht verändert wurden, um körperliche
 Schmerzen oder Leiden zu verursachen.
+11.3 Daumenschellen und Daumenschrauben, einschliesslich gezackter
+Daumenschellen.
+12 Tragbare Elektroschockgeräte, einschliesslich Elektroschock-Schlagstöcken,
+Elektroschock-Schilden, Elektroschockern (Paralysern) und ElektroschockPfeilwaffen, die eine Leerlaufspannung von mehr als 10 000 Volt haben und
+die nicht von Ziffer 1 des Anhangs 5 GKV erfasst werden.
 
 15
 
@@ -974,11 +979,6 @@ Schmerzen oder Leiden zu verursachen.
 
 Aussenhandel
 
-11.3 Daumenschellen und Daumenschrauben, einschliesslich gezackter
-Daumenschellen.
-12 Tragbare Elektroschockgeräte, einschliesslich Elektroschock-Schlagstöcken,
-Elektroschock-Schilden, Elektroschockern (Paralysern) und ElektroschockPfeilwaffen, die eine Leerlaufspannung von mehr als 10 000 Volt haben und
-die nicht von Ziffer 1 des Anhangs 5 GKV erfasst werden.
 Nicht erfasst sind einzelne Elektroschockgeräte, wenn diese zum persönlichen Schutz mitgeführt werden.
 13 Substanzen zur Bekämpfung von Ausschreitungen und Unruhen oder zum
 Selbstschutz sowie dazugehörige tragbare Ausbringungsausrüstung, wie
@@ -1182,6 +1182,8 @@ mit ähnlichen Leistungsmerkmalen
 
 2B352f2
 
+IX.A2.004 Reihenzentrifugen mit einer Rotorkapazität von mindestens 4 l,
+
 19
 
 946.231.172.7
@@ -1196,7 +1198,6 @@ Anhang 2 GKV
 
 Beschreibung
 
-IX.A2.004 Reihenzentrifugen mit einer Rotorkapazität von mindestens 4 l,
 geeignet zur Handhabung biologischer Stoffe
 2B352b
 IX.A2.005 Fermenter, geeignet zur Kultivierung von pathogenen Mikroorganismen oder Viren oder für die Erzeugung von Toxinen, ohne
@@ -1234,6 +1235,8 @@ ganz aus folgendem Material bestehen:
 1,2 Gewichtsprozent oder weniger;
 Technische Anmerkung:
 Die für Dichtungen und Verschlüsse und weitere Verschlussfunktionen verwendeten Materialien bestimmen nicht den Kontrollstatus des Wärmetauschers.
+e. Destillations- oder Absorptionskolonnen mit einem inneren
+Durchmesser grösser als 0,1 m, bei denen die medienberühren-
 
 20
 
@@ -1249,8 +1252,7 @@ Beschreibung
 Referenznummer in
 Anhang 2 GKV
 
-e. Destillations- oder Absorptionskolonnen mit einem inneren
-Durchmesser grösser als 0,1 m, bei denen die medienberührenden Flächen ganz aus folgendem Material bestehen:
+den Flächen ganz aus folgendem Material bestehen:
 1. Rostfreier Stahl mit einem Chromgehalt von 10,5 Gewichtsprozent oder mehr und einem Kohlenstoffgehalt von
 1,2 Gewichtsprozent oder weniger;
 f. Ventile mit einer Nennweite grösser als 10 mm sowie für solche
@@ -1285,6 +1287,9 @@ oder mehr,
 10. Titan oder Titan-‚Legierungen›,
 11. Zirkonium oder Zirkonium-Legierungen,
 12. Niob (Columbium) oder Niob-Legierungen;
+Technische Anmerkungen:
+1. Die für Membranen oder Dichtungen und Verschlüsse und
+weitere Verschlussfunktionen verwendeten Materialien bestimmen nicht den Kontrollstatus der Pumpe.
 
 21
 
@@ -1300,9 +1305,6 @@ Anhang 2 GKV
 
 Beschreibung
 
-Technische Anmerkungen:
-1. Die für Membranen oder Dichtungen und Verschlüsse und
-weitere Verschlussfunktionen verwendeten Materialien bestimmen nicht den Kontrollstatus der Pumpe.
 2. Carbon-Grafit besteht aus amorphem Kohlenstoff und Grafit, wobei der Grafitgehalt 8 Gewichtsprozent oder mehr beträgt.
 3. Ferrosiliziumguss ist eine Silizium-Eisen-Legierung mit einem Siliziumgehalt von mehr als 8 Gewichtsprozent.
 Für das in den obigen Unternummern aufgeführte Material sind
@@ -1339,6 +1341,10 @@ Die für Dichtungen und Verschlüsse und weitere Verschlussfunktionen verwendete
 des Wärmetauschers.
 Destillations- oder Absorptionskolonnen mit einem inneren Durchmesser grösser als 0,1 m sowie Flüssigkeitsverteiler, Dampfverteiler
 oder Flüssigkeitssammler, bei denen die medienberührenden Flächen ganz aus folgendem Material bestehen:
+Rostfreier Stahl mit einem Nickelgehalt von 20 Gewichtsprozent
+und einem Chromgehalt von 19 Gewichtsprozent oder mehr;
+Ventile mit einem Nenndurchmesser von mindestens 10 mm sowie
+für solche Ventile konstruierte Ventilgehäuse, Kugeln oder Kegel,
 
 22
 
@@ -1354,10 +1360,6 @@ Beschreibung
 Referenznummer in
 Anhang 2 GKV
 
-Rostfreier Stahl mit einem Nickelgehalt von 20 Gewichtsprozent
-und einem Chromgehalt von 19 Gewichtsprozent oder mehr;
-Ventile mit einem Nenndurchmesser von mindestens 10 mm sowie
-für solche Ventile konstruierte Ventilgehäuse, Kugeln oder Kegel,
 bei denen die medienberührenden Flächen ganz aus folgendem
 Material bestehen:
 Rostfreier Stahl mit einem Nickelgehalt von 20 Gewichtsprozent
@@ -1389,12 +1391,6 @@ Laborausrüstungen, einschliesslich Teilen und Zubehör, für die
 (zerstörungsfreie oder nicht zerstörungsfreie) Analyse oder den
 Nachweis von Chemikalien, mit Ausnahme von Ausrüstung, einschliesslich Teilen und Zubehör, die ausschliesslich zum medizinischen Gebrauch bestimmt ist.
 
-23
-
-946.231.172.7
-
-Aussenhandel
-
 3. Technologie
 Nummer
 der EU
@@ -1406,14 +1402,15 @@ IX.B.001
 Technologie, einschliesslich Software, die für die Entwicklung,
 Herstellung oder Verwendung der in den Teilen 1 und 2 aufgeführten Artikel unverzichtbar ist
 
-24
-
 Referenznummer in Anhang 2
 GKV
 
-Massnahmen gegenüber Syrien. V
+23
 
 946.231.172.7
+
+Aussenhandel
+
 Anhang 2
 (Art. 3 Abs. 1)
 
@@ -1454,12 +1451,11 @@ Asphaltite und Asphaltgesteine
 Bituminöse Mischungen auf der Grundlage von Naturasphalt oder
 Naturbitumen, Bitumen aus Erdöl, Mineralteer oder Mineralteerpech (z.B. Asphaltmastix, Verschnittbitumen)
 
-25
+24
+
+Massnahmen gegenüber Syrien. V
 
 946.231.172.7
-
-Aussenhandel
-
 Anhang 3
 (Art. 4 Abs. 1)
 
@@ -1495,11 +1491,12 @@ noch für die für Patentanmeldungen erforderlichen Mindestinformationen.
 Erdöl- und Erdgasexploration, sowie besonders konstruierte Bestandteile hierfür.
 2. Sensoren, besonders konstruiert zur Durchführung von Arbeiten in Erdgas- und
 Erdölbohrlöchern, einschliesslich Sensoren für Messungen während des Bohrvorgangs, sowie zugehörige Ausrüstung, besonders konstruiert zur Erhebung und Speicherung der von diesen Sensoren übermittelten Daten.
-26
 
-Massnahmen gegenüber Syrien. V
+25
 
 946.231.172.7
+
+Aussenhandel
 
 3. Bohrausrüstung, ausgelegt für Gesteinsbohrungen speziell zur Exploration oder
 zur Förderung von Erdöl, Erdgas und anderen natürlich vorkommenden Kohlenwasserstoffen.
@@ -1544,11 +1541,11 @@ Für die Zwecke dieser Nummer bezieht sich «API- und ISO-Spezifikationen» auf 
 Spezifikation 17 F des American Petroleum Institute und/oder die ISO-Norm 13268
 für Steuersysteme für die Unterwasser-Produktion.
 
-27
+26
+
+Massnahmen gegenüber Syrien. V
 
 946.231.172.7
-
-Aussenhandel
 
 11. Pumpen, in der Regel Hochleistungs- und Hochdruckpumpen (mit einer Förderleistung von mehr als 0,3 m 3 /min und/oder mit einem Druck von mehr als 40 bar),
 besonders konstruiert zum Einpumpen von Bohrschlämmen und/oder Zement in
@@ -1588,11 +1585,11 @@ Merkmale und des Verhaltens von Erdöl- und Erdgasvorkommen.
 3. «Software», besonders entwickelt zur «Verwendung» in Rohölförderungs- und
 -verarbeitungsanlagen oder in bestimmten Untereinheiten solcher Anlagen.
 
-28
-
-Massnahmen gegenüber Syrien. V
+27
 
 946.231.172.7
+
+Aussenhandel
 
 1. E. Technologie
 1. Für die «Entwicklung», «Herstellung» und «Verwendung» der von den Nummern 1.A.01 bis 1.A.11 erfassten Ausrüstung «unverzichtbare» «Technologie».
@@ -1634,11 +1631,11 @@ Dieselschnitten und Kerosin, sowie besonders konstruierte Bestandteile hierfür.
 10. Katalytische Reformer, besonders konstruiert zur Umwandlung von entschwefeltem Benzin in hochoktaniges Benzin, sowie besonders konstruierte Bestandteile
 hierfür.
 
-29
+28
+
+Massnahmen gegenüber Syrien. V
 
 946.231.172.7
-
-Aussenhandel
 
 11. Raffinerien zur C5-C6-Isomerisierung und Raffinerien zur Alkylierung von
 leichten Olefinen zwecks Verbesserung des Oktanindex von Kohlenwasserstoffschnitten.
@@ -1680,11 +1677,11 @@ besonders konstruiert zur Beförderung von Kohlenwasserstoffen und Injektionsfl�
 
 2. B. Prüf- und Inspektionsgeräte
 1. Geräte, besonders konstruiert zur Prüfung und Analyse der Qualität (Eigenschaften) von Rohöl und Kraftstoffen.
-30
-
-Massnahmen gegenüber Syrien. V
+29
 
 946.231.172.7
+
+Aussenhandel
 
 2. Schnittstellen-Kontrollsysteme, besonders konstruiert zur Kontrolle und Optimierung der Entsalzung.
 
@@ -1728,11 +1725,11 @@ Dazu zählen Ethyl-Tert-Butylether (ETBE) (CAS 637-92-3) und Methyl-Tert-Butylet
 3. «Technologie» zur Verschiffung von verflüssigtem Erdgas.
 4. «Technologie», die zur «Entwicklung», «Herstellung» oder «Verwendung» von
 zum Transport von flüssigem Erdgas besonders konstruierten Seeschiffen «unverzichtbar» ist.
-31
+30
+
+Massnahmen gegenüber Syrien. V
 
 946.231.172.7
-
-Aussenhandel
 
 5. «Technologie» zur Lagerung von Rohöl und Kraftstoffen.
 6. «Technologie», die zur «Entwicklung», «Herstellung» oder «Verwendung» von
@@ -1741,11 +1738,12 @@ Raffinerien «unverzichtbar» ist, wie etwa:
 6.2. Technologie zum katalytischen Reformieren und zur Isomerisierung,
 6.3. Technologie zum katalytischen und thermischen Cracken.
 
-32
-
-Massnahmen gegenüber Syrien. V
+31
 
 946.231.172.7
+
+Aussenhandel
+
 Anhang 4
 (Art. 5 Abs. 3 und 4)
 
@@ -1768,12 +1766,11 @@ ex 8501
 Alle Elektromotoren und elektrischen Generatoren mit einer
 Leistung von mehr als 3 MW oder 5000 kVA
 
-33
+32
+
+Massnahmen gegenüber Syrien. V
 
 946.231.172.7
-
-Aussenhandel
-
 Anhang 533
 (Art. 6 Abs. 1)
 
@@ -1782,8 +1779,6 @@ Ausrüstung, Technologie und Software zu
 1. Ausrüstungen
 
 33
-
-34
 
 –
 
@@ -1835,9 +1830,11 @@ UMTS (Universal Mobile Telecommunication System), CDMA (Code Division Multiple A
 Fassung gemäss Ziff. I Abs. 2 der V des WBF vom 9. Juni 2016, in Kraft seit
 10. Juni 2016 (AS 2016 1779).
 
-Massnahmen gegenüber Syrien. V
+33
 
 946.231.172.7
+
+Aussenhandel
 
 –
 
@@ -1877,6 +1874,9 @@ von Gesprächsinhalten oder Netzdaten.
 
 4. Ausnahmen
 Ausgenommen von den Ziffern 1–3 ist:
+
+34
+
 a.
 
 Software, die dazu entwickelt ist, um vom Benutzer ohne umfangreiche Unterstützung durch den Lieferanten installiert zu werden, und die frei erhältlich ist und im Einzelhandel ohne Einschränkungen mittels einer der folgenden Geschäftspraktiken verkauft wird:
@@ -1889,12 +1889,9 @@ b.
 
 Software, die allgemein zugänglich ist.
 
-35
+Massnahmen gegenüber Syrien. V
 
 946.231.172.7
-
-Aussenhandel
-
 Anhang 6
 (Art. 8)
 
@@ -1938,11 +1935,12 @@ Abfälle und Schrott, von Edelmetallen oder Edelmetallplattierungen; andere Abf�
 Edelmetallverbindungen enthaltend, wie sie hauptsächlich
 zur Wiedergewinnung von Edelmetallen verwendet werden.
 
-36
-
-Massnahmen gegenüber Syrien. V
+35
 
 946.231.172.7
+
+Aussenhandel
+
 Anhang 734
 (Art. 10 Abs. 1 und 17 Abs. 1)
 
@@ -1953,18 +1951,17 @@ Finanzsanktionen richten
 
 34
 
+36
+
 Der Anhang wird in der AS nicht veröffentlicht (AS 2013 255 583 1369 3675, 2014 1891
 2477 2941 4699, 2015 807 987 1681 2081 2227, 2016 267 1779 3433 3811 4147 4493,
-2017 2169 3399 3743 3885 5139, 2018 995 1207 2325). Der Text kann beim SECO,
-Ressort Sanktionen, Holzikofenweg 36, 3003 Bern bestellt werden oder unter
+2017 2169 3399 3743 3885 5139, 2018 995 1207 2325 2747). Der Text kann beim
+SECO, Ressort Sanktionen, Holzikofenweg 36, 3003 Bern bestellt werden oder unter
 www.seco.admin.ch > Aussenwirtschaft & Wirtschaftliche Zusammenarbeit > Wirtschaftsbeziehungen > Exportkontrollen und Sanktionen > Sanktionen/Embargos > Sanktionsmassnahmen eingesehen werden.
 
-37
+Massnahmen gegenüber Syrien. V
 
 946.231.172.7
-
-Aussenhandel
-
 Anhang 835
 (Art. 9)
 
@@ -2023,8 +2020,6 @@ ex 6912 00 30,
 ex 6912 00 50
 35
 
-38
-
 Zigarren und Zigarillos mit einem Verkaufspreis von mehr als
 Fr. 15.–/Stück
 Parfum und Toilettenwasser mit einem Verkaufspreis von mehr als
@@ -2044,9 +2039,11 @@ Geschirr aus Porzellan, Steingut oder feinen Erden mit einem Verkaufspreis von m
 Fassung gemäss Ziff. I Abs. 2 der V des WBF vom 16. Juli 2012, in Kraft seit
 18. Juli 2012 (AS 2012 4061).
 
-Massnahmen gegenüber Syrien. V
+37
 
 946.231.172.7
+
+Aussenhandel
 
 Zolltarif-Nr.
 
@@ -2113,6 +2110,8 @@ ex 6211 11 00,
 ex 6211 12 00,
 ex 6211 20,
 
+38
+
 Fahrzeuge für Luft-, Strassen- oder Wasserverkehr sowie Teile und
 Zubehör dazu; im Falle neuer Fahrzeuge: mit einem Verkaufspreis von
 mehr als Fr. 30 000.–; im Falle gebrauchter Fahrzeuge: mit einem
@@ -2125,9 +2124,7 @@ Kunstgegenstände, Sammlungsstücke und Antiquitäten
 Sportartikel und -ausrüstung für Ski-, Golf- und Wassersport mit einem
 Verkaufspreis von mehr als Fr. 600.–/Stück
 
-39
-
-946.231.172.7
+Massnahmen gegenüber Syrien. V
 
 Zolltarif-Nr.
 
@@ -2157,9 +2154,7 @@ ex 9504 30,
 ex 9504 40 00,
 ex 9504 90 80
 
-40
-
-Aussenhandel
+946.231.172.7
 
 Bezeichnung
 
@@ -2167,9 +2162,12 @@ Artikel und Ausrüstung für Billardspiele, automatische Kegelanlagen
 (z.B. Bowlingbahnen), Glücksspiele und mit Münzen oder Banknoten
 betriebene Spiele mit einem Verkaufspreis von mehr als Fr. 600.–/Stück
 
-Massnahmen gegenüber Syrien. V
+39
 
 946.231.172.7
+
+Aussenhandel
+
 Anhang 936
 (Art. 9a Abs. 1)
 
@@ -2242,18 +2240,19 @@ Trägern;
 
 36
 
+40
+
 Eingefügt durch Ziff. II der V vom 17. Dez. 2014, in Kraft seit 17. Dez. 2014
 (AS 2015 45).
 
-41
+Massnahmen gegenüber Syrien. V
 
-946.231.172.7
 13.
 
 a.
 b.
 
-Aussenhandel
+946.231.172.7
 
 Sammlungen und Einzelexemplare aus zoologischen, botanischen,
 mineralogischen oder anatomischen Sammlungen,
@@ -2283,11 +2282,12 @@ a. zwischen 50 und 100 Jahre alte Antiquitäten:
 – Waffen
 b. mehr als 100 Jahre alte Antiquitäten.
 
-42
-
-Massnahmen gegenüber Syrien. V
+41
 
 946.231.172.7
+
+Aussenhandel
+
 Anhang 1037
 (Art. 4a)
 
@@ -2336,6 +2336,8 @@ Mineralien von mindestens 70 GHT).
 
 37
 
+42
+
 Antioxidationsmittel
 Antioxidationsmittel, die in Kraftstoffzusätzen für Schmieröle
 verwendet werden:
@@ -2359,9 +2361,7 @@ Mineralöle verwendete Flüssigkeiten.
 Eingefügt durch Ziff. II der V vom 11. Febr. 2015, in Kraft seit 11. Febr. 2015
 (AS 2015 639).
 
-43
-
-946.231.172.7
+Massnahmen gegenüber Syrien. V
 
 Ziff.
 
@@ -2385,9 +2385,7 @@ Zolltarifnummer
 3811 29 00
 3811 90 90
 
-44
-
-Aussenhandel
+946.231.172.7
 
 Beschreibung
 
@@ -2416,3 +2414,11 @@ Schmierölen:
 – Erdöl enthaltend;
 – andere;
 Frostschutzmittel für Treibstoffanlagen für andere, zu denselben Zwecken wie Mineralöle verwendete Flüssigkeiten.
+
+43
+
+946.231.172.7
+
+44
+
+Aussenhandel
