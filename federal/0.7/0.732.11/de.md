@@ -4,8 +4,8 @@ sr: "0.732.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/12"
 title: "Gemeinsames Übereinkommen vom 5. September 1997 über die Sicherheit der Behandlung abgebrannter Brennelemente und über die Sicherheit der Behandlung radioaktiver Abfälle"
 lang: "de"
-version: "2016-11-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/12/20161116/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-12-20161116-de-pdf-a.pdf"
+version: "2018-07-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/12/20180718/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-12-20180718-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Von der Bundesversammlung genehmigt am 14. Dezember 19992
 Schweizerische Ratifikationsurkunde hinterlegt am 5. April 2000
 In Kraft getreten für die Schweiz am 18. Juni 2001
 
-(Stand am 16. November 2016)
+(Stand am 18. Juli 2018)
 
 Präambel
 Die Vertragsparteien,
@@ -1248,7 +1248,7 @@ Gemeinsames Übereink.
 
 0.732.11
 
-Geltungsbereich am 16. November 201611
+Geltungsbereich am 18. Juli 201811
 Vertragsstaaten
 
 Ratifikation
@@ -1290,11 +1290,9 @@ Kasachstan
 Kirgisistan
 Korea (Süd-)
 Kroatien
+Kuba
 Lesotho
 Lettland
-Litauen
-Luxemburg
-Malta
 
 29. Juni
 2011 B
@@ -1380,14 +1378,11 @@ Malta
 16. November 2002
 10. Mai
 1999
+3. Juli
+2017 B
 26. September 2016 B
 27. März
 2000
-16. März
-2004
-21. August
-2001
-16. September 2013 B
 
 2. Januar
 2006
@@ -1423,19 +1418,17 @@ Malta
 15. Dezember 2002
 18. Juni
 2001
+1. Oktober
+2017
 25. Dezember 2016
 18. Juni
 2001
-14. Juni
-2004
-19. November 2001
-15. Dezember 2013
 
 11
 
-AS 2005 33, 2007 3935, 2010 1627, 2011 4905, 2014 125, 2016 4191.
-Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA www.eda.admin.ch/vertraege).
+AS 2005 33, 2007 3935, 2010 1627, 2011 4905, 2014 125, 2016 4191, 2018 3009.
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite
+des EDA (www.eda.admin.ch/vertraege).
 
 25
 
@@ -1450,13 +1443,19 @@ Beitritt (B)
 
 Inkrafttreten
 
+Litauen
+Luxemburg
+Madagaskar
+Malta
 Marokko
 Mauretanien
 Mauritius
 Mazedonien
+Mexiko
 Moldau*
 Montenegro
 Niederlande c
+Niger
 Nigeria
 Norwegen
 Oman
@@ -1470,11 +1469,13 @@ Saudi-Arabien
 Schweden
 Schweiz
 Senegal
+Serbien
 Slowakei
 Slowenien
 Spanien
 Südafrika
 Tadschikistan
+Thailand
 Tschechische Republik
 Ukraine
 Ungarn
@@ -1483,21 +1484,29 @@ Usbekistan
 Vereinigte Arabische Emirate
 Vereinigte Staaten
 Vereinigtes Königreich
-Vietnam
-Zypern
 
+16. März
+2004
+21. August
+2001
+3. März
+2017 B
+16. September 2013 B
 23. Juli
 1999
 19. September 2011 B
 15. April
 2013 B
 31. Dezember 2009 B
+16. Februar
+2018 B
 23. Februar
 2010 B
 9. August
 2010 B
 26. April
 2000
+5. Dezember 2016 B
 4. April
 2007 B
 12. Januar
@@ -1521,6 +1530,7 @@ Zypern
 5. April
 2000
 24. Dezember 2008 B
+18. Dezember 2017 B
 6. Oktober
 1998
 25. Februar
@@ -1529,6 +1539,8 @@ Zypern
 1999
 15. November 2006 B
 12. Dezember 2007 B
+3. Juli
+2018 B
 25. März
 1999
 24. Juli
@@ -1544,11 +1556,13 @@ Zypern
 2003
 12. März
 2001
-9. Oktober
-2013 B
-21. Oktober
-2009 B
 
+14. Juni
+2004
+19. November 2001
+1. Juni
+2017
+15. Dezember 2013
 18. Juni
 2001
 18. Dezember 2011
@@ -1556,11 +1570,15 @@ Zypern
 2013
 31. März
 2010
+17. Mai
+2018
 24. Mai
 2010
 7. November 2010
 18. Juni
 2001
+5. März
+2017
 3. Juli
 2007
 18. Juni
@@ -1585,6 +1603,8 @@ Zypern
 2001
 24. März
 2009
+18. März
+2018
 18. Juni
 2001
 18. Juni
@@ -1595,6 +1615,8 @@ Zypern
 2007
 11. März
 2008
+1. Oktober
+2018
 18. Juni
 2001
 18. Juni
@@ -1611,24 +1633,49 @@ Zypern
 2003
 18. Juni
 2001
-7. Januar
-2014
-19. Januar
-2010
-
-*
-
-a
-b
-c
 
 26
 
-Vorbehalte und Erklärungen.
+Sicherheit der Behandlung abgebrannter Brennelemente und radioaktiver Abfälle.
+Gemeinsames Übereink.
+
+Vertragsstaaten
+
+Ratifikation
+Beitritt (B)
+
+Vietnam
+Zypern
+
+9. Oktober
+21. Oktober
+
+0.732.11
+
+Inkrafttreten
+
+2013 B
+2009 B
+
+7. Januar
+19. Januar
+
+2014
+2010
+
+* Vorbehalte und Erklärungen.
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Der englische Text
 kann auf der Internetseite der Internationalen Atomenergie Agentur (IAEA):
 http://ola.iaea.org/OLA/treaties/multi.asp eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
-Das Übereinkommen gilt nicht für die Besondere Verwaltungsregion (SAR) Macau der
+a Das Übereinkommen gilt nicht für die Besondere Verwaltungsregion (SAR) Macau der
 Volksrepublik China
-Das Übereinkommen gilt nicht für die Färöer und Grönland.
-Für das Königreich in Europa.
+b Das Übereinkommen gilt nicht für die Färöer und Grönland.
+c Für das Königreich in Europa.
+
+27
+
+0.732.11
+
+28
+
+Kernenergie
