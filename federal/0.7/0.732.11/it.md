@@ -4,12 +4,12 @@ sr: "0.732.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/12"
 title: "Convenzione comune del 5 settembre 1997 sulla sicurezza dello smaltimento di combustibile esaurito e sulla sicurezza dello smaltimento di rifiuti radioattivi"
 lang: "it"
-version: "2016-11-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/12/20161116/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-12-20161116-it-pdf-a.pdf"
+version: "2018-07-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/12/20180718/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-12-20180718-it-pdf-a.pdf"
 format: "pdf"
 ---
 
-Traduzione1
+Traduzione
 
 0.732.11
 
@@ -17,11 +17,11 @@ Convenzione comune
 sulla sicurezza dello smaltimento di combustibile esaurito
 e sulla sicurezza dello smaltimento di rifiuti radioattivi
 Conclusa a Vienna il 5 settembre 1997
-Approvata dall’Assemblea federale il 14 dicembre 19992
+Approvata dall’Assemblea federale il 14 dicembre 19991
 Strumento di ratifica depositato dalla Svizzera il 5 aprile 2000
 Entrata in vigore per la Svizzera il 18 giugno 2001
 
-(Stato 16 novembre 2016)
+(Stato 18 luglio 2018)
 
 Preambolo
 Le Parti contraenti,
@@ -58,21 +58,17 @@ difesa, dovrebbero essere gestiti in conformità degli obiettivi enunciati nella
 presente Convenzione;
 ix) dichiarando l’importanza della cooperazione internazionale per rafforzare la
 sicurezza della gestione del combustibile esaurito e dei rifiuti radioattivi,
-
+mediante meccanismi bilaterali e multilaterali, nonché la presente Convenzione incentivante;
 RU 2005 33; FF 1999 3788
 1
-Dal testo originale francese.
-2
 RU 2005 31
 
 1
 
 0.732.11
+x)
 
 Energia nucleare
-
-mediante meccanismi bilaterali e multilaterali, nonché la presente Convenzione incentivante;
-x)
 
 ricordando i bisogni dei paesi in via di sviluppo, in modo particolare dei paesi
 meno progrediti, e degli Stati ad economia di transizione, nonché
@@ -88,12 +84,12 @@ contraenti prevedendo di utilizzare impianti situati in una di esse a beneficio
 delle altre Parti, in particolare quando i rifiuti risultano da progetti comuni;
 xii) riconoscendo che ogni Stato ha il diritto di vietare l’importazione sul proprio
 territorio di combustibile esaurito e di rifiuti radioattivi di origine straniera;
-xiii) ricordando la Convenzione sulla sicurezza nucleare (1994)3, la Convenzione
-sulla notifica tempestiva di incidenti nucleari (1986) 4 , la Convenzione
+xiii) ricordando la Convenzione sulla sicurezza nucleare (1994)2, la Convenzione
+sulla notifica tempestiva di incidenti nucleari (1986) 3 , la Convenzione
 sull’assistenza in caso di incidenti nucleari o di emergenza radiologica
-(1986) 5 , la Convenzione per la protezione fisica dei materiali nucleari
-(1980) 6 , la Convenzione emendata per la prevenzione dell’inquinamento
-marino causato dall’immersione di rifiuti e di altri materiali (1994)7 e altri
+(1986) 4 , la Convenzione per la protezione fisica dei materiali nucleari
+(1980) 5 , la Convenzione emendata per la prevenzione dell’inquinamento
+marino causato dall’immersione di rifiuti e di altri materiali (1994)6 e altri
 strumenti internazionali pertinenti;
 xiv) ricordando i principi enunciati nelle Norme fondamentali internazionali sulla
 protezione contro le irradiazioni ionizzanti e la sicurezza delle fonti di irradiazioni (1996), stabilite sotto l’egida di varie organizzazioni, nel documento
@@ -106,14 +102,15 @@ ecologicamente razionale dei rifiuti radioattivi;
 xvi) riconoscendo l’opportunità di rafforzare il sistema di controllo internazionale
 che si applica specificamente alle materie radioattive di cui all’articolo 1.3)
 della Convenzione di Basilea sul controllo dei movimenti transfrontalieri di
-rifiuti pericolosi e della loro eliminazione (1989)8;
+rifiuti pericolosi e della loro eliminazione (1989)7;
 hanno convenuto quanto segue:
+
+2
 3
 4
 5
 6
 7
-8
 
 2
 
@@ -546,8 +543,7 @@ ii)
 le conseguenze delle prassi precedenti al fine di determinare se un intervento è
 necessario per motivi di radioprotezione, senza scordare che la riduzione del
 danno dovuta alla diminuzione della dose dovrebbe bastare per giustificare le
-ripercussioni negative e i costi vincolati all’intervento, compresi i costi
-sociali.
+ripercussioni negative e i costi vincolati all’intervento, compresi i costi sociali.
 
 Art. 13
 
@@ -559,9 +555,8 @@ procedure volte a:
 i)
 
 valutare tutti i fattori pertinenti connessi al sito che sono suscettibili di influire
-sulla sicurezza di questo impianto per la durata della sua vita utile
-e su quella di un impianto di stoccaggio definitivo dopo la chiusura dello
-stesso;
+sulla sicurezza di questo impianto per la durata della sua vita utile e su quella
+di un impianto di stoccaggio definitivo dopo la chiusura dello stesso;
 
 ii)
 
@@ -570,6 +565,7 @@ della sicurezza, sugli individui, sulla società e sull’ambiente, tenendo cont
 dell’eventuale evoluzione delle condizioni del sito degli impianti di stoccaggio definitivo dopo la loro chiusura.
 
 iii) mettere a disposizione del pubblico informazioni sulla sicurezza dell’impianto;
+
 9
 
 0.732.11
@@ -625,8 +621,7 @@ valutati in base ai criteri stabiliti dall’organismo di regolamentazione;
 
 iii) prima di utilizzare un impianto di smaltimento di rifiuti radioattivi siano
 redatte versioni aggiornate e particolareggiate delle valutazioni di sicurezza e
-ambientali, se ritenuto necessario per completare le valutazioni di cui al
-capoverso i).
+ambientali, se ritenuto necessario per completare le valutazioni di cui al capoverso i).
 
 10
 
@@ -822,8 +817,7 @@ all’impianto sia mantenuta al livello più basso che è ragionevolmente possib
 ii)
 
 nessun individuo sia esposto, in situazioni normali, a dosi d’irradiazione che
-oltrepassano i limiti di dose stabiliti a livello nazionale, e che tengono debitamente conto delle norme internazionalmente approvate in materia di
-radioprotezione;
+oltrepassano i limiti di dose stabiliti a livello nazionale, e che tengono debitamente conto delle norme internazionalmente approvate in materia di radioprotezione;
 
 iii) siano prese misure per impedire le emissioni non programmate e incontrollate
 di materie radioattive nell’ambiente.
@@ -884,8 +878,7 @@ e sicurezza dello smaltimento di rifiuti radioattivi. Conv. comune
 
 iii) siano applicate le disposizioni dell’articolo 25 sull’organizzazione per i casi
 di emergenza;
-iv) siano conservate le pratiche contenenti informazioni importanti per il
-declas-samento.
+iv) siano conservate le pratiche contenenti informazioni importanti per il declas-samento.
 
 Capitolo 5
 Disposizioni varie
@@ -900,9 +893,8 @@ Ciò facendo:
 i)
 
 una Parte contraente che è Stato d’origine prende le misure appropriate
-affinché il movimento transfrontaliero sia autorizzato e abbia luogo
-solo dopo averlo notificato allo Stato di destinazione e averne ricevuto il
-consenso;
+affinché il movimento transfrontaliero sia autorizzato e abbia luogo solo dopo
+averlo notificato allo Stato di destinazione e averne ricevuto il consenso;
 
 ii)
 
@@ -1026,9 +1018,8 @@ occasione di una riunione;
 ii)
 
 su richiesta scritta di una Parte contraente, entro un termine di sei mesi a
-decorrere dal momento in cui tale richiesta è stata comunicata alle Parti
-contraenti e in cui al segretariato di cui all’articolo 37 è stato notificato il fatto
-che la richiesta ha ricevuto l’appoggio della maggioranza delle Parti.
+decorrere dal momento in cui tale richiesta è stata comunicata alle Parti contraenti e in cui al segretariato di cui all’articolo 37 è stato notificato il fatto che
+la richiesta ha ricevuto l’appoggio della maggioranza delle Parti.
 
 Art. 32
 
@@ -1070,9 +1061,8 @@ applica, e che è in deposito o in stoccaggio definitivo. Questo inventario
 comprende una descrizione delle materie e, se disponibili, informazioni sulla
 massa e l’attività totale di queste materie;
 
-iii) un elenco degli impianti di smaltimento di rifiuti radioattivi ai quali la
-presente Convenzione si applica, con l’indicazione della loro localizzazione,
-del loro scopo principale e delle loro caratteristiche essenziali;
+iii) un elenco degli impianti di smaltimento di rifiuti radioattivi ai quali la presente Convenzione si applica, con l’indicazione della loro localizzazione, del
+loro scopo principale e delle loro caratteristiche essenziali;
 iv) un inventario dei rifiuti radioattivi ai quali la presente Convenzione si applica,
 e che:
 a) sono immagazzinati in impianti di smaltimento di rifiuti radioattivi e in
@@ -1169,8 +1159,7 @@ prepara e ne garantisce il buon funzionamento;
 
 ii)
 
-trasmette alle Parti contraenti le informazioni ricevute o predisposte in
-conformità delle disposizioni della presente Convenzione.
+trasmette alle Parti contraenti le informazioni ricevute o predisposte in conformità delle disposizioni della presente Convenzione.
 
 Le spese in cui incorre l’Agenzia per adempiere i compiti previsti ai capoversi i) e ii)
 di cui sopra, sono coperte a titolo del suo bilancio preventivo ordinario.
@@ -1229,8 +1218,7 @@ Stati membri, quali articoli della Convenzione le sono applicabili e qual è
 l’estensione della sua competenza nel settore coperto da tali articoli.
 iv) Tale organizzazione non dispone di un voto proprio oltre a quelli dei suoi Stati
 membri.
-5. Gli strumenti di ratifica, di accettazione, di approvazione, di adesione o di
-conferma sono depositati presso il depositario.
+5. Gli strumenti di ratifica, di accettazione, di approvazione, di adesione o di conferma sono depositati presso il depositario.
 
 20
 
@@ -1283,8 +1271,7 @@ confronti delle Parti contraenti che li hanno ratificati, accettati, approvati o
 il novantesimo giorno successivo al ricevimento, da parte del depositario, dei corrispondenti strumenti di almeno due terzi di tali Parti contraenti. Per quanto riguarda
 una Parte contraente che ratifica, accetta, approva o conferma ulteriormente tali
 emendamenti, questi entrano in vigore nei suoi confronti il novantesimo giorno
-successivo al deposito dello strumento corrispondente effettuato da tale Parte
-contraente.
+successivo al deposito dello strumento corrispondente effettuato da tale Parte contraente.
 21
 
 0.732.11
@@ -1339,7 +1326,9 @@ Fatto a Vienna il 5 settembre 1997.
 Sicurezza dello smaltimento di combustibile esaurito
 e sicurezza dello smaltimento di rifiuti radioattivi. Conv. comune
 
-Campo d’applicazione il 16 novembre 20169
+Campo d’applicazione il 18 luglio 20188
+Entrata in vigore
+
 Stati partecipanti
 
 Ratifica
@@ -1366,6 +1355,7 @@ Comunità Europea dell’Energia
 Atomica (CEEA/EURATOM)*
 Corea (Sud)
 Croazia
+Cuba
 Danimarca* b
 Emirati Arabi Uniti
 Estonia
@@ -1380,9 +1370,6 @@ Giordania
 Grecia
 Indonesia
 Irlanda
-Islanda
-Italia
-Kazakistan
 
 29 giugno
 19 settembre
@@ -1459,6 +1446,7 @@ Kazakistan
 4 ottobre
 16 novembre
 10 maggio
+3 luglio
 3 settembre
 31 luglio
 3 febbraio
@@ -1473,13 +1461,11 @@ Kazakistan
 18 luglio
 1° aprile
 20 marzo
-27 gennaio
-8 febbraio
-10 marzo
 
 2005 A
 2002
 1999
+2017 A
 1999
 2009 A
 2006
@@ -1494,13 +1480,11 @@ Kazakistan
 2000
 2011
 2001
-2006 A
-2006
-2010
 
 2 gennaio
 15 dicembre
 18 giugno
+1° ottobre
 18 giugno
 29 ottobre
 4 maggio
@@ -1515,13 +1499,11 @@ Kazakistan
 18 giugno
 30 giugno
 18 giugno
-27 aprile
-9 maggio
-8 giugno
 
 2006
 2002
 2001
+2017
 2001
 2009
 2006
@@ -1536,15 +1518,10 @@ Kazakistan
 2001
 2011
 2001
-2006
-2006
-2010
 
-9
+8
 
-Entrata in vigore
-
-RU 2005 33, 2007 3935, 2010 1627, 2011 4905, 2014 125 e 2016 4191.
+RU 2005 33, 2007 3935, 2010 1627, 2011 4905, 2014 125, 2016 4191 e 2018 3009.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del DFAE
 (www.dfae.admin.ch/trattati).
 
@@ -1559,18 +1536,24 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Islanda
+Italia
+Kazakistan
 Kirghizistan
 Lesotho
 Lettonia
 Lituania
 Lussemburgo
 Macedonia
+Madagascar
 Malta
 Marocco
 Mauritania
 Maurizio
+Messico
 Moldova*
 Montenegro
+Niger
 Nigeria
 Norvegia
 Oman
@@ -1582,6 +1565,7 @@ Regno Unito
 Romania
 Russia
 Senegal
+Serbia
 Slovacchia
 Slovenia
 Spagna
@@ -1590,24 +1574,29 @@ Sudafrica
 Svezia
 Svizzera
 Tagikistan
+Thailandia
 Ucraina
 Ungheria
 Uruguay
-Uzbekistan
-Vietnam
 
+27 gennaio
+8 febbraio
+10 marzo
 18 dicembre
 26 settembre
 27 marzo
 16 marzo
 21 agosto
 31 dicembre
+3 marzo
 16 settembre
 23 luglio
 19 settembre
 15 aprile
+16 febbraio
 23 febbraio
 9 agosto
+5 dicembre
 4 aprile
 12 gennaio
 28 maggio
@@ -1619,6 +1608,7 @@ Vietnam
 6 settembre
 19 gennaio
 24 dicembre
+18 dicembre
 6 ottobre
 25 febbraio
 11 maggio
@@ -1627,26 +1617,33 @@ Vietnam
 29 luglio
 5 aprile
 12 dicembre
+3 luglio
 24 luglio
 2 giugno
 28 dicembre
-19 luglio
-9 ottobre
+
+24
 
 Entrata in vigore
 
+2006 A
+2006
+2010
 2006 A
 2016 A
 2000
 2004
 2001
 2009 A
+2017 A
 2013 A
 1999
 2011 A
 2013 A
+2018 A
 2010 A
 2010 A
+2016 A
 2007 A
 1998
 2013 A
@@ -1658,6 +1655,7 @@ Entrata in vigore
 1999
 2006
 2008 A
+2017 A
 1998
 1999
 1999
@@ -1666,24 +1664,29 @@ Entrata in vigore
 1999
 2000
 2007 A
+2018 A
 2000
 1998
 2005 A
-2009 A
-2013 A
 
+27 aprile
+9 maggio
+8 giugno
 18 marzo
 25 dicembre
 18 giugno
 14 giugno
 19 novembre
 31 marzo
+1° giugno
 15 dicembre
 18 giugno
 18 dicembre
 14 luglio
+17 maggio
 24 maggio
 7 novembre
+5 marzo
 3 luglio
 18 giugno
 26 agosto
@@ -1695,6 +1698,7 @@ Entrata in vigore
 18 giugno
 19 aprile
 24 marzo
+18 marzo
 18 giugno
 18 giugno
 18 giugno
@@ -1703,24 +1707,29 @@ Entrata in vigore
 18 giugno
 18 giugno
 11 marzo
+1° ottobre
 18 giugno
 18 giugno
 28 marzo
-19 aprile
-7 gennaio
 
+2006
+2006
+2010
 2007
 2016
 2001
 2004
 2001
 2010
+2017
 2013
 2001
 2011
 2013
+2018
 2010
 2010
+2017
 2007
 2001
 2013
@@ -1732,6 +1741,7 @@ Entrata in vigore
 2001
 2006
 2009
+2018
 2001
 2001
 2001
@@ -1740,9 +1750,35 @@ Entrata in vigore
 2001
 2001
 2008
+2018
 2001
 2001
 2006
+
+0.732.11
+
+Sicurezza dello smaltimento di combustibile esaurito
+e sicurezza dello smaltimento di rifiuti radioattivi. Conv. comune
+
+Stati partecipanti
+
+Ratifica
+Adesione (A)
+
+Uzbekistan
+Vietnam
+
+19 luglio
+9 ottobre
+
+Entrata in vigore
+
+2009 A
+2013 A
+
+19 aprile
+7 gennaio
+
 2009
 2014
 
@@ -1756,4 +1792,10 @@ Cinese.
 b Non vale per le Isole Färöer e la Groenlandia.
 c Per il Regno in Europa.
 
-24
+25
+
+0.732.11
+
+26
+
+Energia nucleare
