@@ -4,24 +4,24 @@ sr: "0.732.321.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1988/1371_1371_1371"
 title: "Übereinkommen vom 26. September 1986 über Hilfeleistung bei nuklearen Unfällen oder strahlungsbedingten Notfällen"
 lang: "de"
-version: "2016-01-27"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1371_1371_1371/20160127/de/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1371_1371_1371-20160127-de-pdf-a.pdf"
+version: "2018-07-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1371_1371_1371/20180719/de/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1371_1371_1371-20180719-de-pdf-a.pdf"
 format: "pdf"
 ---
 
 0.732.321.2
 
-Übersetzung1
+Übersetzung
 
 Übereinkommen
 über Hilfeleistung bei nuklearen Unfällen
 oder strahlungsbedingten Notfällen
 Abgeschlossen in Wien am 26. September 1986
-Von der Bundesversammlung genehmigt am 3. März 19882
+Von der Bundesversammlung genehmigt am 3. März 19881
 Schweizerische Ratifikationsurkunde hinterlegt am 31. Mai 1988
 In Kraft getreten für die Schweiz am 1. Juli 1988
 
-(Stand am 27. Januar 2016)
+(Stand am 19. Juli 2018)
 
 Die Vertragsstaaten dieses Übereinkommens,
 in dem Bewusstsein, dass in einer Reihe von Staaten nukleare Tätigkeiten durchgeführt werden,
@@ -49,11 +49,10 @@ mit diesem Übereinkommen zusammen, um eine umgehende Hilfeleistung bei
 einem nuklearen Unfall oder strahlungsbedingten Notfall zu erleichtern, damit seine
 Folgen auf ein Mindestmass beschränkt und Leben, Sachwerte und Umwelt vor den
 Auswirkungen radioaktiver Freisetzungen geschützt werden.
+
 AS 1988 1371, BBl 1987 III 105
-Der französische Originaltext findet sich unter der gleichen Nummer in der
-entsprechenden Ausgabe dieser Sammlung.
-2
 AS 1988 1370
+
 1
 
 1
@@ -567,14 +566,8 @@ Angenommen von der Generalkonferenz der Internationalen Atomenergie-Organisation
 
 Kernenergie
 
-Geltungsbereich am 27. Januar 20163
+Geltungsbereich am 19. Juli 20182
 Vertragsstaaten
-
-Ratifikation
-Beitritt (B)
-Nachfolgeerklärung (N)
-Unterzeichnet ohne
-Ratifikationsvorbehalt (U)
 
 Ägypten*
 17. Oktober
@@ -631,6 +624,10 @@ Frankreich*
 6. März
 Gabun
 19. Februar
+Georgien
+10. April
+Ghana
+5. Mai
 Griechenland*
 6. Juni
 Guatemala
@@ -639,17 +636,18 @@ Indien*
 28. Januar
 Indonesien*
 12. November
-Irak*
-21. Juli
-Iran*
-9. Oktober
-Irland*
-13. September
-3
+
+2
 
 12
 
 Inkrafttreten
+
+Ratifikation
+Beitritt (B)
+Nachfolgeerklärung (N)
+Unterzeichnet ohne
+Ratifikationsvorbehalt (U)
 
 1988
 2003 B
@@ -665,7 +663,7 @@ Inkrafttreten
 2011 B
 1990
 1988
-2014
+2014 B
 2004
 1987
 1991
@@ -723,34 +721,32 @@ Inkrafttreten
 1990 B
 1989
 2008 B
+2018 B
+2016 B
 1991
 1988
 1988
 1993
-1988
-2000
-1991
 
 19. November 1990
 6. April
 1989
 20. März
 2008
+10. April
+2018
+5. Oktober
+2016
 7. Juli
 1991
 8. September 1988
 28. Februar
 1988
 13. Dezember 1993
-21. August
-1988
-9. November 2000
-14. Oktober
-1991
 
 AS 1988 1371, 1989 400, 1990 1625, 1991 2220, 2005 2231, 2007 3597, 2010 1631,
-2013 2311 und 2016 507. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf
-der Internetseite des EDA (www.eda.admin.ch/vertraege).
+2013 2311, 2016 507, 2018 3011. Eine aktualisierte Fassung des Geltungsbereiches findet
+sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
 
 Hilfeleistung bei nuklearen Unfällen oder strahlungsbedingten Notfällen.
 Übereink.
@@ -763,94 +759,95 @@ Nachfolgeerklärung (N)
 Unterzeichnet ohne
 Ratifikationsvorbehalt (U)
 
+Irak*
+Iran*
+Irland*
 Island
-27. Januar
 Israel*
-25. Mai
 Italien*
-25. Oktober
 Japan*
-9. Juni
 Jordanien
-11. Dezember
 Kamerun
-17. Januar
 Kanada*
-12. August
 Kasachstan
-10. März
 Katar
-4. November
 Kolumbien*
-23. Juni
 Korea (Süd-)*
-8. Juni
 Kroatien
-29. September
 Kuba*
-8. Januar
 Kuwait
-13. Mai
 Laos
-10. Mai
 Lesotho
-17. September
 Lettland
-28. Dezember
 Libanon
-17. April
 Libyen
-27. Juni
 Liechtenstein
-19. April
 Litauen
-21. September
 Luxemburg
-26. September
+Madagaskar
 Malaysia*
-1. September
 Mali
-1. Oktober
 Marokko
-7. Oktober
 Mauretanien
-19. September
 Mauritius*
-17. August
 Mazedonien
-20. September
 Mexiko
-10. Mai
 Moldau
-7. Mai
 Monaco*
-19. Juli
 Mongolei
-11. Juni
 Montenegro
-21. März
 Mosambik
-30. Oktober
 Neuseeland*
-11. März
 Nicaragua*
+
+21. Juli
+9. Oktober
+13. September
+27. Januar
+25. Mai
+25. Oktober
+9. Juni
+11. Dezember
+17. Januar
+12. August
+10. März
+4. November
+23. Juni
+8. Juni
+29. September
+8. Januar
+13. Mai
+10. Mai
+17. September
+28. Dezember
+17. April
+27. Juni
+19. April
+21. September
+26. September
+3. März
+1. September
+1. Oktober
+7. Oktober
+19. September
+17. August
+20. September
+10. Mai
+7. Mai
+19. Juli
+11. Juni
+21. März
+30. Oktober
+11. März
 11. November
-Niederlande*
-23. September
-Aruba
-23. September
-Curaçao
-10. Oktober
-Karibische Gebiete (Bonaire,
-Sint Eustatius und Saba)
-10. Oktober
-Sint Maarten
-10. Oktober
 
 0.732.321.2
 
 Inkrafttreten
 
+1988
+2000
+1991
 2006
 1989
 1990
@@ -873,6 +870,7 @@ Inkrafttreten
 1994
 2000 B
 2000 B
+2017 B
 1987 U
 2007
 1993
@@ -887,10 +885,12 @@ Inkrafttreten
 2009 B
 1987 B
 1993 B
-1991
-1991
-2010
 
+21. August
+1988
+9. November 2000
+14. Oktober
+1991
 26. Februar
 2006
 25. Juni
@@ -932,6 +932,8 @@ Inkrafttreten
 2000
 27. Oktober
 2000
+2. April
+2017
 2. Oktober
 1987
 31. Oktober
@@ -955,28 +957,102 @@ Inkrafttreten
 11. April
 1987
 12. Dezember 1993
-24. Oktober
-1991
-24. Oktober
-1991
-10. Oktober
-2010
 
-2010
-2010
-
-10. Oktober
-10. Oktober
-
-2010
-2010
 13
 
 0.732.321.2
 
+Vertragsstaaten
+
 Kernenergie
 
-Vertragsstaaten
+Niederlande*
+23. September
+Aruba
+23. September
+Curaçao
+10. Oktober
+Karibische Gebiete (Bonaire,
+Sint Eustatius und Saba)
+10. Oktober
+Sint Maarten
+10. Oktober
+Niger
+5. Dezember
+Nigeria
+10. August
+Norwegen*
+26. September
+Oman*
+9. Juli
+Österreich*
+21. November
+Pakistan*
+11. September
+Panama
+1. April
+Paraguay
+6. Februar
+Peru*
+17. Juli
+Philippinen
+5. Mai
+Polen
+24. März
+Portugal
+23. Oktober
+Rumänien*
+12. Juni
+Russland*
+23. Dezember
+Saudi-Arabien*
+3. November
+Schweden*
+24. Juni
+Schweiz
+31. Mai
+Senegal
+24. Dezember
+Serbien
+5. Februar
+Singapur
+15. Dezember
+Slowakei*
+10. Februar
+Slowenien
+7. Juli
+Spanien*
+13. September
+Sri Lanka*
+11. Januar
+St. Vincent und die Grenadinen 18. September
+Südafrika*
+10. August
+Tadschikistan
+23. September
+Tansania
+27. Januar
+Thailand*
+21. März
+Tschechische Republik
+24. März
+Tunesien
+24. Februar
+Türkei*
+3. Januar
+Ukraine*
+26. Januar
+Ungarn
+10. März
+Uruguay
+21. Dezember
+Vereinigte Arabische Emirate*
+2. Oktober
+Vereinigte Staaten*
+19. September
+14
+
+Inkrafttreten
 
 Ratifikation
 Beitritt (B)
@@ -984,86 +1060,21 @@ Nachfolgeerklärung (N)
 Unterzeichnet ohne
 Ratifikationsvorbehalt (U)
 
-Nigeria
-Norwegen*
-Oman*
-Österreich*
-Pakistan*
-Panama
-Paraguay
-Peru*
-Philippinen
-Polen
-Portugal
-Rumänien*
-Russland*
-Saudi-Arabien*
-Schweden*
-Schweiz
-Senegal
-Serbien
-Singapur
-Slowakei*
-Slowenien
-Spanien*
-Sri Lanka*
-St. Vincent und die Grenadinen
-Südafrika*
-Tadschikistan
-Tansania
-Thailand*
-Tschechische Republik
-Tunesien
-Türkei*
-Ukraine*
-Ungarn
-Uruguay
-Vereinigte Arabische Emirate*
-Vereinigte Staaten*
-Vereinigtes Königreich*
-Vietnam*
-Weltgesundheitsorganisation
-(WHO)*
+1991
+1991
+2010
 
-10. August
-26. September
-9. Juli
-21. November
-11. September
-1. April
-6. Februar
-17. Juli
-5. Mai
-24. März
-23. Oktober
-12. Juni
-23. Dezember
-3. November
-24. Juni
-31. Mai
-24. Dezember
-5. Februar
-15. Dezember
-10. Februar
-7. Juli
-13. September
-11. Januar
-18. September
-10. August
-23. September
-27. Januar
-21. März
-24. März
-24. Februar
-3. Januar
-26. Januar
-10. März
-21. Dezember
-2. Oktober
-19. September
-9. Februar
-29. September
+24. Oktober
+24. Oktober
+10. Oktober
 
+1991
+1991
+2010
+
+2010
+2010
+2016
 1990
 1986 U
 2009 B
@@ -1100,9 +1111,13 @@ Weltgesundheitsorganisation
 1989 B
 1987 B
 1988
-1990
-1987 B
 
+10. Oktober
+2010
+10. Oktober
+2010
+4. Januar
+2017
 10. September 1990
 26. Februar
 1987
@@ -1169,29 +1184,15 @@ Weltgesundheitsorganisation
 2. November 1987
 20. Oktober
 1988
-12. März
-1990
-30. Oktober
-1987
-
-10. August
-
-1988 B
-
-10. September 1988
-
-14
-
-Inkrafttreten
 
 Hilfeleistung bei nuklearen Unfällen oder strahlungsbedingten Notfällen.
 Übereink.
 
-Vertragsstaaten
+0.732.321.2
 
-Weltorganisation für
-Meteorologie (WMO)*
-Zypern
+Inkrafttreten
+
+Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
@@ -1199,18 +1200,40 @@ Nachfolgeerklärung (N)
 Unterzeichnet ohne
 Ratifikationsvorbehalt (U)
 
+Vereinigtes Königreich*
+Vietnam*
+Weltgesundheitsorganisation
+(WHO)*
+Weltorganisation für
+Meteorologie (WMO)*
+Zypern
+
+9. Februar
+29. September
+
+1990
+1987 B
+
+12. März
+30. Oktober
+
+10. August
+
+1988 B
+
+10. September 1988
+
 17. April
 4. Januar
-
-0.732.321.2
-
-Inkrafttreten
 
 1990 B
 1989 B
 
 18. Mai
 4. Februar
+
+1990
+1987
 
 1990
 1989
