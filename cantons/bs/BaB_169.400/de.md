@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "BaB 169.400"
 title: "Reglement für den Personalausschuss Bürgerspital Basel"
 lang: "de"
-version: "2012-04-22"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/BaB%20169.400/versions/2140/show_as_json"
+version: "2018-07-19"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/BaB%20169.400/versions/4467/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5019"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ BaB 169.400
 
 Reglement für den Personalausschuss Bürgerspital Basel[^1]
 
-Vom 13. Februar 2012 (Stand 22. April 2012)
+Vom 13. Februar 2012 (Stand 19. Juli 2018)
 
 Der Leitungsausschuss des Bürgerspitals,
 
@@ -45,15 +45,15 @@ Der Personalausschuss hat insbesondere folgende Aufgaben:
 
 ###### § 2 Zusammensetzung
 
-<sup>1</sup> Jeder der folgenden Bereiche bildet einen eigenen Wahlkreis:[^3]
+<sup>1</sup> Jeder der folgenden Bereiche bildet einen eigenen Wahlkreis:
 
-- a) Reha Chrischona
-- b) Betreuung Betagte: Jedes Alterszentrum bildet einen eigenen Wahlkreis
-- c) Begleitetes Wohnen
-- d) Arbeit und Integration
-- e) Direktion, Personal, Finanzen sowie Bau und Immobilien bilden einen Wahlkreis.
+- a) \* …
+- b) \* Betreuung Betagte: Jedes Alterszentrum bildet einen eigenen Wahlkreis
+- c) \* …
+- d) \* Integration
+- e) \* Direktion, Personal, Finanzen sowie Bau und Immobilien.
 
-<sup>2</sup> Aus dem Wahlkreis Arbeit und Integration werden drei Mitglieder, aus dem Wahlkreis Reha Chrischona zwei Mitglieder und aus den anderen Wahlkreisen je ein Mitglied gewählt.
+<sup>2</sup> … \*
 
 ###### § 3 Amtsdauer
 
@@ -139,7 +139,7 @@ Der Personalausschuss hat insbesondere folgende Aufgaben:
 
 ###### § 18 Veröffentlichung und Wirksamkeit
 
-<sup>1</sup> Dieses Reglement ist zu publizieren. Es bedarf der Genehmigung durch den Bürgerrat und wird sofort nach der Publikation wirksam.[^4] Auf den gleichen Zeitpunkt wird das Reglement für den Personalausschuss Bürgerspital Basel vom 28. August 1997 (mit den Anpassungen vom 1. September 2005) aufgehoben.
+<sup>1</sup> Dieses Reglement ist zu publizieren. Es bedarf der Genehmigung durch den Bürgerrat und wird sofort nach der Publikation wirksam.[^3] Auf den gleichen Zeitpunkt wird das Reglement für den Personalausschuss Bürgerspital Basel vom 28. August 1997 (mit den Anpassungen vom 1. September 2005) aufgehoben.
 
 21.04.2012
 
@@ -148,14 +148,25 @@ Der Personalausschuss hat insbesondere folgende Aufgaben:
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
 | 13.02.2012 | 22.04.2012 | Erlass | Erstfassung | 21.04.2012 |
+| 19.03.2018 | 19.07.2018 | § 2 Abs. 1, lit. a) | aufgehoben | KB 14.07.2018 |
+| 19.03.2018 | 19.07.2018 | § 2 Abs. 1, lit. b) | geändert | KB 14.07.2018 |
+| 19.03.2018 | 19.07.2018 | § 2 Abs. 1, lit. c) | aufgehoben | KB 14.07.2018 |
+| 19.03.2018 | 19.07.2018 | § 2 Abs. 1, lit. d) | geändert | KB 14.07.2018 |
+| 19.03.2018 | 19.07.2018 | § 2 Abs. 1, lit. e) | geändert | KB 14.07.2018 |
+| 19.03.2018 | 19.07.2018 | § 2 Abs. 2 | aufgehoben | KB 14.07.2018 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 13.02.2012 | 22.04.2012 | Erstfassung | 21.04.2012 |
+| § 2 Abs. 1, lit. a) | 19.03.2018 | 19.07.2018 | aufgehoben | KB 14.07.2018 |
+| § 2 Abs. 1, lit. b) | 19.03.2018 | 19.07.2018 | geändert | KB 14.07.2018 |
+| § 2 Abs. 1, lit. c) | 19.03.2018 | 19.07.2018 | aufgehoben | KB 14.07.2018 |
+| § 2 Abs. 1, lit. d) | 19.03.2018 | 19.07.2018 | geändert | KB 14.07.2018 |
+| § 2 Abs. 1, lit. e) | 19.03.2018 | 19.07.2018 | geändert | KB 14.07.2018 |
+| § 2 Abs. 2 | 19.03.2018 | 19.07.2018 | aufgehoben | KB 14.07.2018 |
 
 [^1]: Vom Bürgerrat genehmigt am 13. 3. 2012.
 [^2]: BaB 162.110.
-[^3]: Softwarebedingte, redaktionelle Einfügung von Gliederungsziffern oder -buchstaben.
-[^4]: Wirksam seit 22. 4. 2012.
+[^3]: Wirksam seit 22. 4. 2012.
