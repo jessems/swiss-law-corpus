@@ -4,8 +4,8 @@ sr: "0.732.321.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1988/1371_1371_1371"
 title: "Convention du 26 septembre 1986 sur l'assistance en cas d'accident nucléaire ou de situation d'urgence radiologique"
 lang: "fr"
-version: "2016-01-27"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1371_1371_1371/20160127/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1371_1371_1371-20160127-fr-pdf-a.pdf"
+version: "2018-07-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1371_1371_1371/20180719/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1371_1371_1371-20180719-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,9 +21,9 @@ Approuvée par l’Assemblée fédérale le 3 mars 19881
 Instrument de ratification déposé par la Suisse le 31 mai 1988
 Entrée en vigueur pour la Suisse le 1er juillet 1988
 
-(Etat le 27
+(Etat le 19
 
-janvier 2016)
+juillet 2018)
 
 Les Etats Parties à la présente Convention,
 sachant que des activités nucléaires sont menées dans un certain nombre d’Etats,
@@ -575,7 +575,9 @@ quatre-vingt-six.
 
 Energie nucléaire
 
-Champ d’application le 27 janvier 20162
+Champ d’application le 19 juillet 20182
+Entrée en vigueur
+
 Etats parties
 
 Ratification
@@ -664,7 +666,7 @@ Emirats arabes unis*
 2011 A
 1990
 1988
-2014
+2014 A
 2006
 2002
 2004
@@ -766,17 +768,15 @@ Emirats arabes unis*
 
 12
 
-Entrée en vigueur
-
 RO 1988 1371, 1989 400, 1990 1625, 1991 2220, 2005 2231, 2007 3597, 2010 1631,
-2013 2311, 2016 507.
+2013 2311, 2016 507, 2018 3011.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (www.dfae.admin.ch/traites).
 
+0.732.321.2
+
 Assistance en cas d’accident nucléaire ou de situation
 d’urgence radiologique. Conv.
-
-0.732.321.2
 
 Etats parties
 
@@ -788,14 +788,14 @@ Signature
 sans réserve de
 ratification (Si)
 
-Entrée en vigueur
-
 Espagne*
 Estonie
 Etats-Unis*
 Finlande*
 France*
 Gabon
+Géorgie
+Ghana
 Grèce*
 Guatemala
 Hongrie
@@ -820,6 +820,7 @@ Liechtenstein
 Lituanie
 Luxembourg
 Macédoine
+Madagascar
 Malaisie*
 Mali
 Maroc
@@ -828,79 +829,92 @@ Mauritanie
 Mexique
 Moldova
 Monaco*
-Mongolie
-Monténégro
-Mozambique
 
-13 septembre 1989
+13 septembre
 9 mai
-1994 A
-19 septembre 1988
-27 novembre 1990
+19 septembre
+27 novembre
 6 mars
-1989
 19 février
-2008 A
+10 avril
+5 mai
 6 juin
-1991
 8 août
-1988
 10 mars
-1987
 28 janvier
-1988
-12 novembre 1993
+12 novembre
 9 octobre
-2000
 21 juillet
-1988
-13 septembre 1991
+13 septembre
 27 janvier
-2006
 25 mai
-1989
 25 octobre
-1990
 9 juin
-1987
-11 décembre 1987
+11 décembre
 10 mars
-2010 A
 13 mai
-2003 A
 10 mai
-2013 A
-17 septembre 2013
-28 décembre 1992 A
+17 septembre
+28 décembre
 17 avril
-1997
 27 juin
-1990 A
 19 avril
-1994
-21 septembre 2000 A
-26 septembre 2000 A
-20 septembre 1996 S
-1er septembre 1987 Si
+21 septembre
+26 septembre
+20 septembre
+3 mars
+1er septembre
 1er octobre
-2007
 7 octobre
-1993
 17 août
-1992 A
-19 septembre 2011 A
+19 septembre
 10 mai
-1988
 7 mai
-1998 A
 19 juillet
+
+Entrée en vigueur
+
 1989
-11 juin
+1994 A
+1988
+1990
+1989
+2008 A
+2018 A
+2016 A
+1991
+1988
 1987
-21 mars
-2007 S
-30 octobre
-2009 A
+1988
+1993
+2000
+1988
+1991
+2006
+1989
+1990
+1987
+1987
+2010 A
+2003 A
+2013 A
+2013
+1992 A
+1997
+1990 A
+1994
+2000 A
+2000 A
+1996 S
+2017 A
+1987 Si
+2007
+1993
+1992 A
+2011 A
+1988
+1998 A
+1989
 
 14 octobre
 9 juin
@@ -908,6 +922,8 @@ Mozambique
 28 décembre
 6 avril
 20 mars
+10 avril
+5 octobre
 7 juillet
 8 septembre
 10 avril
@@ -932,6 +948,7 @@ Mozambique
 22 octobre
 27 octobre
 17 novembre
+2 avril
 2 octobre
 31 octobre
 7 novembre
@@ -940,9 +957,6 @@ Mozambique
 10 juin
 7 juin
 19 août
-12 juillet
-3 juin
-29 novembre
 
 1989
 1994
@@ -950,6 +964,8 @@ Mozambique
 1990
 1989
 2008
+2018
+2016
 1991
 1988
 1987
@@ -974,6 +990,7 @@ Mozambique
 2000
 2000
 1991
+2017
 1987
 2007
 1993
@@ -982,14 +999,13 @@ Mozambique
 1988
 1998
 1989
-1987
-2006
-2009
 13
 
 0.732.321.2
 
 Energie nucléaire
+
+Entrée en vigueur
 
 Etats parties
 
@@ -1001,7 +1017,11 @@ Signature
 sans réserve de
 ratification (Si)
 
+Mongolie
+Monténégro
+Mozambique
 Nicaragua*
+Niger
 Nigéria
 Norvège*
 Nouvelle-Zélande*
@@ -1039,30 +1059,42 @@ Slovaquie*
 Slovénie
 Sri Lanka*
 Suède*
-Suisse
-Tadjikistan
-Tanzanie
-Thaïlande*
 
+11 juin
+21 mars
+30 octobre
 11 novembre
+5 décembre
 10 août
 26 septembre
 11 mars
 9 juillet
 
+1987
+2007 S
+2009 A
 1993 A
+2016
 1990
 1986 Si
 1987 A
 2009 A
 
+12 juillet
+3 juin
+29 novembre
 12 décembre
+4 janvier
 10 septembre
 26 février
 11 avril
 8 août
 
+1987
+2006
+2009
 1993
+2017
 1990
 1987
 1987
@@ -1135,10 +1167,6 @@ Thaïlande*
 7 juillet
 11 janvier
 24 juin
-31 mai
-23 septembre
-27 janvier
-21 mars
 
 2010
 2010
@@ -1159,10 +1187,6 @@ Thaïlande*
 1992 S
 1991 A
 1992
-1988
-2011 A
-2005 A
-1989
 
 10 octobre
 10 octobre
@@ -1183,10 +1207,6 @@ Thaïlande*
 28 juin
 11 février
 25 juillet
-1er juillet
-23 octobre
-26 février
-21 avril
 
 2010
 2010
@@ -1207,14 +1227,8 @@ Thaïlande*
 1991
 1991
 1992
-1988
-2011
-2005
-1989
 
 14
-
-Entrée en vigueur
 
 0.732.321.2
 
@@ -1231,12 +1245,20 @@ Signature
 sans réserve de
 ratification (Si)
 
+Suisse
+Tadjikistan
+Tanzanie
+Thaïlande*
 Tunisie
 Turquie*
 Ukraine*
 Uruguay
 Vietnam*
 
+31 mai
+23 septembre
+27 janvier
+21 mars
 24 février
 3 janvier
 26 janvier
@@ -1245,18 +1267,30 @@ Vietnam*
 
 Entrée en vigueur
 
+1988
+2011 A
+2005 A
+1989
 1989
 1991
 1987
 1989 A
 1987 A
 
+1er juillet
+23 octobre
+26 février
+21 avril
 27 mars
 3 février
 26 février
 21 janvier
 30 octobre
 
+1988
+2011
+2005
+1989
 1989
 1991
 1987

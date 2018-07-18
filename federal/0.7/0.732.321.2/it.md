@@ -4,28 +4,27 @@ sr: "0.732.321.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1988/1371_1371_1371"
 title: "Convenzione del 26 settembre 1986 relativa all'assistenza in caso di incidente nucleare o di situazione di emergenza radiologica"
 lang: "it"
-version: "2016-01-27"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1371_1371_1371/20160127/it/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1371_1371_1371-20160127-it-pdf-a.pdf"
+version: "2018-07-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1371_1371_1371/20180719/it/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1371_1371_1371-20180719-it-pdf-a.pdf"
 format: "pdf"
 ---
 
 0.732.321.2
 
-Traduzione1
+Traduzione
 
 Convenzione
 relativa all’assistenza in caso di incidente nucleare
 o di situazione di emergenza radiologica
 Conclusa a Vienna il 26 settembre 1986
-Approvata dall’Assemblea federale il 3 marzo 19882
+Approvata dall’Assemblea federale il 3 marzo 19881
 Istrumenti di ratificazione depositati dalla Svizzera il 31 maggio 1988
 Entrata in vigore per la Svizzera il 1° luglio 1988
 
-(Stato 27 gennaio 2016)
+(Stato 19 luglio 2018)
 
 Gli Stati Parte alla presente Convenzione,
-essendo a conoscenza che in un certo numero di Stati vengono svolte attività
-nucleari;
+essendo a conoscenza che in un certo numero di Stati vengono svolte attività nucleari;
 constatando che sono state adottate e vengono adottate misure di insieme per assicurare un alto livello di sicurezza nelle attività nucleari, al fine di prevenire gli incidenti nucleari e limitare il più possibile le conseguenze dovute ad incidenti di questo
 tipo che potrebbero verificarsi;
 desiderosi di rafforzare maggiormente la cooperazione internazionale per uno sviluppo ed un uso sicuro dell’energia nucleare;
@@ -48,11 +47,9 @@ le conseguenze e proteggere la vita, i beni e l’ambiente dagli effetti delle s
 radioattive.
 
 RU 1988 1371; FF 1987 III 81
-Dal testo originale francese.
 RU 1988 1370
 
 1
-2
 
 1
 
@@ -90,10 +87,7 @@ quelle finanziarie, alle quali detta assistenza potrebbe essere fornita.
 5. Ogni Stato Parte può richiedere un’assistenza per quanto riguarda il trattamento
 medico o la sistemazione provvisoria sul territorio di un altro Stato Parte di persone
 colpite da un incidente nucleare o da una situazione di emergenza radiologica.
-6. L’Agenzia risponde, in conformità al suo Statuto ed alle disposizioni della
-presente Convenzione, alla richiesta di assistenza di uno Stato Parte che richiede
-assistenza o di uno Stato Membro in caso di incidente nucleare o di situazione di
-emergenza radiologica:
+6. L’Agenzia risponde, in conformità al suo Statuto ed alle disposizioni della presente Convenzione, alla richiesta di assistenza di uno Stato Parte che richiede assistenza o di uno Stato Membro in caso di incidente nucleare o di situazione di emergenza radiologica:
 a)
 
 2
@@ -182,8 +176,7 @@ radiologica.
 
 b)
 
-Fornire su richiesta il proprio aiuto ad uno Stato Parte o ad uno Stato Membro, per una qualsiasi delle questioni qui di seguito elencate o per altre
-questioni pertinenti:
+Fornire su richiesta il proprio aiuto ad uno Stato Parte o ad uno Stato Membro, per una qualsiasi delle questioni qui di seguito elencate o per altre questioni pertinenti:
 i) l’elaborazione di piani di emergenza in caso di incidenti nucleari e di situazioni di emergenza radiologica, nonché di un’adeguata legislazione;
 ii) la messa a punto di adeguati programmi di formazione per il personale
 chiamato ad intervenire in casi di incidenti nucleari e di situazioni di
@@ -234,9 +227,7 @@ Art. 7
 
 Rimborso spese
 
-1. La Parte che fornisce assistenza può offrirla gratuitamente allo Stato che la
-richiede. Nell’esaminare se dovrà fornire assistenza su questa base, la Parte che
-fornisce assistenza dovrà tener conto:
+1. La Parte che fornisce assistenza può offrirla gratuitamente allo Stato che la richiede. Nell’esaminare se dovrà fornire assistenza su questa base, la Parte che fornisce assistenza dovrà tener conto:
 a)
 
 della natura dell’incidente nucleare o della situazione di emergenza radiologica;
@@ -373,13 +364,10 @@ giudiziari di cui al paragrafo b).
 
 d)
 
-Pagherà una somma riparatrice alla Parte che fornisce l’assistenza o alle
-persone fisiche e giuridiche che agiscono per conto di quest’ultima in caso:
+Pagherà una somma riparatrice alla Parte che fornisce l’assistenza o alle persone fisiche e giuridiche che agiscono per conto di quest’ultima in caso:
 i) di decesso o ferimento del personale della Parte che fornisce l’assistenza, o di persone fisiche che agiscano per conto di quest’ultima;
-ii) di perdita di equipaggiamento o di materiali durevoli utilizzati per
-fornire l’assistenza, o di danni a quest’ultimi;
-tranne che in caso di errore intenzionale di coloro che abbiano causato il
-decesso, il ferimento, la perdita o il danno.
+ii) di perdita di equipaggiamento o di materiali durevoli utilizzati per fornire l’assistenza, o di danni a quest’ultimi;
+tranne che in caso di errore intenzionale di coloro che abbiano causato il decesso, il ferimento, la perdita o il danno.
 
 3. Il presente articolo non pregiudica il versamento di risarcimenti o di indennizzi
 previsti dagli Accordi internazionali o dalle leggi nazionali di ciascuno Stato che
@@ -423,9 +411,7 @@ Art. 13
 Composizione delle controversie
 
 1. In caso di controversia tra Stati Parte o tra uno Stato Parte e l’Agenzia, riguardo
-all’interpretazione o all’attuazione della presente Convenzione, le parti alla controversia si consulteranno in vista della sua composizione per le vie negoziali o
-mediante ogni altro mezzo pacifico di composizione delle controversie che sia
-accettabile per dette parti.
+all’interpretazione o all’attuazione della presente Convenzione, le parti alla controversia si consulteranno in vista della sua composizione per le vie negoziali o mediante ogni altro mezzo pacifico di composizione delle controversie che sia accettabile per dette parti.
 2. Nel caso in cui una controversia di questo tipo tra gli Stati Parte non possa essere
 composta entro un anno dalla domanda di consultazione prevista al paragrafo 1, essa
 verrà sottoposta, su richiesta di ciascuna parte alla controversia, ad arbitrato, o
@@ -585,7 +571,9 @@ Adottata dalla Conferenza generale dell’Agenzia Internazionale dell’Energia 
 
 Energia nucleare
 
-Campo d’applicazione il 27 gennaio 20163
+Campo d’applicazione il 19 luglio 20182
+Entrata in vigore
+
 Stati partecipanti
 
 Ratifica
@@ -671,7 +659,7 @@ Finlandia*
 2011 A
 1990
 1988
-2014
+2014 A
 2006
 2002
 1993 S
@@ -780,16 +768,14 @@ Finlandia*
 1997
 1990
 
-3
+2
 
 12
 
-Entrata in vigore
-
-RU 1988 1371, 1989 400, 1990 1625, 1991 2220, 2005 2231, 2007 3597, 2010 1631 e
-2013 2311 e 2016 507
-Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE (www.dfae.admin.ch/trattati).
+RU 1988 1371, 1989 400, 1990 1625, 1991 2220, 2005 2231, 2007 3597, 2010 1631,
+2013 2311, 2016 507 e 2018 3011.
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet
+del DFAE (www.dfae.admin.ch/trattati).
 
 0.732.321.2
 
@@ -807,7 +793,9 @@ di ratifica (F)
 
 Francia*
 Gabon
+Georgia
 Germania*
+Ghana
 Giappone*
 Giordania
 Grecia*
@@ -831,6 +819,7 @@ Liechtenstein
 Lituania
 Lussemburgo
 Macedonia
+Madagascar
 Malaysia*
 Mali
 Marocco
@@ -843,13 +832,12 @@ Mongolia
 Montenegro
 Mozambico
 Nicaragua*
-Nigeria
-Norvegia*
-Nuova Zelanda*
 
 6 marzo
 19 febbraio
+10 aprile
 14 settembre
+5 maggio
 9 giugno
 11 dicembre
 6 giugno
@@ -873,6 +861,7 @@ Nuova Zelanda*
 21 settembre
 26 settembre
 20 settembre
+3 marzo
 1° settembre
 1° ottobre
 7 ottobre
@@ -885,15 +874,14 @@ Nuova Zelanda*
 21 marzo
 30 ottobre
 11 novembre
-10 agosto
-26 settembre
-11 marzo
 
 Entrata in vigore
 
 1989
 2008 A
+2018 A
 1989
+2016 A
 1987
 1987
 1991
@@ -917,6 +905,7 @@ Entrata in vigore
 2000 A
 2000 A
 1996 S
+2017 A
 1987 F
 2007
 1993
@@ -929,13 +918,12 @@ Entrata in vigore
 2007 S
 2009 A
 1993 A
-1990
-1986 F
-1987 A
 
 6 aprile
 20 marzo
+10 aprile
 15 ottobre
+5 ottobre
 10 luglio
 11 gennaio
 7 luglio
@@ -959,6 +947,7 @@ Entrata in vigore
 22 ottobre
 27 ottobre
 17 novembre
+2 aprile
 2 ottobre
 31 ottobre
 7 novembre
@@ -971,13 +960,12 @@ Entrata in vigore
 3 giugno
 29 novembre
 12 dicembre
-10 settembre
-26 febbraio
-11 aprile
 
 1989
 2008
+2018
 1989
+2016
 1987
 1988
 1991
@@ -1001,6 +989,7 @@ Entrata in vigore
 2000
 2000
 1991
+2017
 1987
 2007
 1993
@@ -1013,9 +1002,6 @@ Entrata in vigore
 2006
 2009
 1993
-1990
-1987
-1987
 13
 
 0.732.321.2
@@ -1024,13 +1010,14 @@ Stati partecipanti
 
 Energia nucleare
 
-Ratifica
-Adesione (A)
-Dichiarazione di
-successione (S)
-Firmato senza riserva
-di ratifica (F)
-
+Niger
+5 dicembre
+Nigeria
+10 agosto
+Norvegia*
+26 settembre
+Nuova Zelanda*
+11 marzo
 Oman*
 9 luglio
 Organizzazione delle Nazioni Unite
@@ -1102,22 +1089,33 @@ Tagikistan
 23 settembre
 Tanzania
 27 gennaio
-Thailandia*
-21 marzo
-Tunisia
-24 febbraio
-Turchia*
-3 gennaio
-Ucraina*
-26 gennaio
 14
 
 Entrata in vigore
 
+Ratifica
+Adesione (A)
+Dichiarazione di
+successione (S)
+Firmato senza riserva
+di ratifica (F)
+
+2016
+1990
+1986 F
+1987 A
 2009 A
 
+4 gennaio
+10 settembre
+26 febbraio
+11 aprile
 8 agosto
 
+2017
+1990
+1987
+1987
 2009
 
 1990 A
@@ -1173,10 +1171,6 @@ Entrata in vigore
 1988
 2011 A
 2005 A
-1989
-1989
-1991
-1987
 
 10 ottobre
 10 ottobre
@@ -1203,10 +1197,6 @@ Entrata in vigore
 25 luglio
 1° luglio
 23 ottobre
-26 febbraio
-21 aprile
-27 marzo
-3 febbraio
 26 febbraio
 
 2010
@@ -1235,10 +1225,6 @@ Entrata in vigore
 1988
 2011
 2005
-1989
-1989
-1991
-1987
 
 0.732.321.2
 
@@ -1254,24 +1240,44 @@ successione (S)
 Firmato senza riserva
 di ratifica (F)
 
+Thailandia*
+Tunisia
+Turchia*
+Ucraina*
 Ungheria
 Uruguay
 Vietnam*
 
+21 marzo
+24 febbraio
+3 gennaio
+26 gennaio
 10 marzo
 21 dicembre
 29 settembre
 
 Entrata in vigore
 
+1989
+1989
+1991
+1987
 1987
 1989 A
 1987 A
 
+21 aprile
+27 marzo
+3 febbraio
+26 febbraio
 10 aprile
 21 gennaio
 30 ottobre
 
+1989
+1989
+1991
+1987
 1987
 1990
 1987
