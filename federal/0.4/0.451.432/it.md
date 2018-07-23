@@ -4,8 +4,8 @@ sr: "0.451.432"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/532"
 title: "Protocollo di Nagoya del 29 ottobre 2010 sull'accesso alle risorse genetiche e la giusta ed equa condivisione dei benefici derivanti dalla loro utilizzazione relativo alla Convenzione sulla diversità biologica (con all.)"
 lang: "it"
-version: "2017-09-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/532/20170905/it/pdf-a/fedlex-data-admin-ch-eli-cc-2014-532-20170905-it-pdf-a.pdf"
+version: "2018-07-24"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/532/20180724/it/pdf-a/fedlex-data-admin-ch-eli-cc-2014-532-20180724-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approvato dall’Assemblea federale il 21 marzo 20141
 Ratificato con strumenti depositati dalla Svizzera l’11 luglio 2014
 Entrato in vigore per la Svizzera il 12 ottobre 2014
 
-(Stato 5 settembre 2017)
+(Stato 24 luglio 2018)
 
 Le Parti del presente Protocollo,
 essendo Parti della Convenzione sulla diversità biologica2, qui di seguito denominata «la Convenzione»;
@@ -1268,16 +1268,18 @@ la proprietà congiunta dei relativi diritti di proprietà intellettuale.
 
 Protezione della natura, del paesaggio e degli animali
 
-Campo d’applicazione il 5 settembre 20175
+Campo d’applicazione il 24 luglio 20185
 Stati partecipanti
 
 Ratificazione
 Adesione (A)
 
-Angola
+Afghanistan
 Albania
+Angola
 Antigua e Barbuda
 Argentina*
+Austria
 Belgio*
 Benin
 Bhutan
@@ -1290,6 +1292,7 @@ Burundi
 Cambogia
 Camerun
 Ceca, Repubblica
+Ciad
 Cina a
 Comore
 Congo (Brazzaville)
@@ -1310,14 +1313,13 @@ Finlandia
 Francia*
 Gabon
 Gambia
-Germania
-Giappone
-Gibuti
 
-6 febbraio
+6 giugno
 29 gennaio
+6 febbraio
 12 dicembre
 9 dicembre
+20 luglio
 9 agosto
 22 gennaio
 30 settembre
@@ -1330,6 +1332,7 @@ Gibuti
 19 gennaio
 30 novembre
 6 maggio
+11 ottobre
 8 giugno
 28 maggio
 14 maggio
@@ -1350,9 +1353,6 @@ Gibuti
 31 agosto
 11 novembre
 3 luglio
-21 aprile
-22 maggio
-1° ottobre
 
 5
 
@@ -1360,10 +1360,12 @@ Gibuti
 
 Entrata in vigore
 
-2017 A
+2018 A
 2013 A
+2017 A
 2016
 2016
+2018
 2016
 2014
 2013
@@ -1376,6 +1378,7 @@ Entrata in vigore
 2015
 2016 A
 2016
+2017
 2016 A
 2013 A
 2015
@@ -1396,14 +1399,13 @@ Entrata in vigore
 2016
 2011
 2014 A
-2016
-2017
-2015
 
-7 maggio
+4 settembre
 12 ottobre
+7 maggio
 12 marzo
 9 marzo
+18 ottobre
 7 novembre
 12 ottobre
 12 ottobre
@@ -1416,6 +1418,7 @@ Entrata in vigore
 19 aprile
 28 febbraio
 4 agosto
+9 gennaio
 6 settembre
 12 ottobre
 12 agosto
@@ -1436,53 +1439,50 @@ Entrata in vigore
 29 novembre
 12 ottobre
 12 ottobre
-20 luglio
-20 agosto
-30 dicembre
 
-RU 2014 3141, 2015 695 3839, 2016 987 2291 3153 3859, 2017 505 5073.
-Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE (www.dfae.admin.ch/trattati).
+2018
+2014
+2017
+2017
+2017
+2018
+2016
+2014
+2014
+2014
+2017
+2014
+2016
+2014
+2014
+2015
+2017
+2016
+2018
+2016
+2014
+2015
+2015
+2017
+2014
+2015
+2015
+2014
+2015
+2017
+2014
+2014
+2014
+2014
+2015
+2016
+2016
+2014
+2014
 
-2017
-2014
-2017
-2017
-2016
-2014
-2014
-2014
-2017
-2014
-2016
-2014
-2014
-2015
-2017
-2016
-2016
-2014
-2015
-2015
-2017
-2014
-2015
-2015
-2014
-2015
-2017
-2014
-2014
-2014
-2014
-2015
-2016
-2016
-2014
-2014
-2016
-2017
-2015
+RU 2014 3141, 2015 695 3839, 2016 987 2291 3153 3859, 2017 505 5073 e 2018 2919.
+Una aggiornata versione del campo d’applicazione è pubblicata sul sito Internet
+del DFAE (www.dfae.admin.ch/trattati).
 
 Accesso alle risorse genetiche e giusta ed equa condivisione
 dei benefici derivanti dalla loro utilizzazione. Prot. di Nagoya
@@ -1496,6 +1496,9 @@ Adesione (A)
 
 Entrata in vigore
 
+Germania
+Giappone
+Gibuti
 Giordania
 Guatemala
 Guinea
@@ -1510,6 +1513,7 @@ Kirghizistan
 Kuwait
 Laos
 Lesotho
+Libano
 Liberia
 Lussemburgo
 Madagascar
@@ -1531,16 +1535,15 @@ Paesi Bassi
 Parte caraibica (Bonaire,
 Sant’Eustachio e Saba)
 Pakistan
+Palau
 Panama
 Perù
 Portogallo
 Qatar
-Regno Unito
-Ruanda
-Samoa
-São Tomé e Príncipe
-Seicelle
 
+21 aprile
+22 maggio
+1° ottobre
 10 gennaio
 18 giugno
 7 ottobre
@@ -1555,6 +1558,7 @@ Seicelle
 1° giugno
 26 settembre
 12 novembre
+13 ottobre
 17 agosto
 25 ottobre
 3 luglio
@@ -1574,6 +1578,9 @@ Seicelle
 1° ottobre
 19 agosto
 
+2016
+2017
+2015
 2012
 2014
 2014
@@ -1588,6 +1595,7 @@ Seicelle
 2017 A
 2012 A
 2014 A
+2017
 2015 A
 2016
 2014
@@ -1607,6 +1615,9 @@ Seicelle
 2013
 2016
 
+20 luglio
+20 agosto
+30 dicembre
 12 ottobre
 12 ottobre
 5 gennaio
@@ -1621,6 +1632,7 @@ Seicelle
 30 agosto
 12 ottobre
 10 febbraio
+11 gennaio
 15 novembre
 23 gennaio
 12 ottobre
@@ -1640,6 +1652,9 @@ Seicelle
 12 ottobre
 17 novembre
 
+2016
+2017
+2015
 2014
 2014
 2015
@@ -1654,6 +1669,7 @@ Seicelle
 2017
 2014
 2015
+2018
 2015
 2017
 2014
@@ -1675,51 +1691,35 @@ Seicelle
 
 19 agosto
 23 novembre
+13 giugno
 12 dicembre
 8 luglio
 11 aprile
 25 gennaio
-22 febbraio
-20 marzo
-20 maggio
-10 gennaio
-20 aprile
 
 2016
 2015 A
+2018
 2012
 2014
 2017
 2017 A
-2016
-2012
-2014 A
-2017 A
-2012
 
 17 novembre
 21 febbraio
+11 settembre
 12 ottobre
 12 ottobre
 10 luglio
 25 aprile
-22 maggio
-12 ottobre
-12 ottobre
-10 aprile
-12 ottobre
 
 2016
 2016
+2018
 2014
 2014
 2017
 2017
-2016
-2014
-2014
-2017
-2014
 25
 
 0.451.432
@@ -1733,6 +1733,11 @@ Adesione (A)
 
 Entrata in vigore
 
+Regno Unito
+Ruanda
+Samoa
+São Tomé e Príncipe
+Seicelle
 Senegal
 Sierra Leone
 Siria
@@ -1744,6 +1749,7 @@ Svezia
 Svizzera
 Swaziland
 Tagikistan
+Tanzania
 Togo
 Uganda
 Ungheria
@@ -1754,6 +1760,16 @@ Vietnam
 Zambia
 Zimbabwe
 
+22 febbraio
+2016
+20 marzo
+2012
+20 maggio
+2014 A
+10 gennaio
+2017 A
+20 aprile
+2012
 3 marzo
 2016
 1° novembre 2016 A
@@ -1771,6 +1787,8 @@ Zimbabwe
 2014
 21 settembre 2016 A
 12 settembre 2013
+19 gennaio
+2018 A
 10 febbraio
 2016
 25 giugno
@@ -1789,6 +1807,11 @@ Zimbabwe
 2016 A
 1° settembre 2017 A
 
+22 maggio
+12 ottobre
+12 ottobre
+10 aprile
+12 ottobre
 1° giugno
 30 gennaio
 12 ottobre
@@ -1800,6 +1823,7 @@ Zimbabwe
 12 ottobre
 20 dicembre
 12 ottobre
+19 aprile
 10 maggio
 12 ottobre
 12 ottobre
@@ -1811,6 +1835,11 @@ Zimbabwe
 30 novembre
 
 2016
+2014
+2014
+2017
+2014
+2016
 2017
 2014
 2016
@@ -1821,6 +1850,7 @@ Zimbabwe
 2014
 2016
 2014
+2018
 2016
 2014
 2014
