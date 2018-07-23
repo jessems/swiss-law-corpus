@@ -4,8 +4,8 @@ sr: "0.451.432"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/532"
 title: "Protocole de Nagoya du 29 octobre 2010 sur l'accès aux ressources génétiques et le partage juste et équitable des avantages découlant de leur utilisation relatif à la Convention sur la diversité biologique (avec annexe)"
 lang: "fr"
-version: "2017-09-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/532/20170905/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2014-532-20170905-fr-pdf-a.pdf"
+version: "2018-07-24"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/532/20180724/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2014-532-20180724-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approuvé par l’Assemblée fédérale le 21 mars 20141
 Instrument de ratification déposé par la Suisse le 11 juillet 2014
 Entré en vigueur pour la Suisse le 12 octobre 2014
 
-(Etat le 5 septembre 2017)
+(Etat le 24 juillet 2018)
 
 Les Parties au présent Protocole,
 étant Parties à la Convention sur la diversité biologique2, ci-après dénommée «la
@@ -1264,18 +1264,20 @@ découlant de leur utilisation. Prot. de Nagoya
 
 0.451.432
 
-Champ d’application le 5 septembre 20175
+Champ d’application le 24 juillet 20185
 Etats parties
 
 Ratification
 Adhésion (A)
 
-Allemagne
+Afghanistan
 Afrique du Sud
 Albanie
+Allemagne
 Angola
 Antigua-et-Barbuda
 Argentine*
+Autriche
 Belgique*
 Bhoutan
 Botswana
@@ -1306,15 +1308,15 @@ Fidji
 Finlande
 France*
 Gabon
-Gambie
-Guatemala
 
-21 avril
+6 juin
 10 janvier
 29 janvier
+21 avril
 6 février
 12 décembre
 9 décembre
+20 juillet
 9 août
 30 septembre
 21 février
@@ -1345,19 +1347,19 @@ Guatemala
 3 juin
 31 août
 11 novembre
-3 juillet
-18 juin
 
 5
 
 Entrée en vigueur
 
-2016
+2018 A
 2013
 2013 A
+2016
 2017 A
 2016
 2016
+2018
 2016
 2013
 2013 A
@@ -1388,15 +1390,15 @@ Entrée en vigueur
 2016
 2016
 2011
-2014 A
-2014
 
+4 septembre
+12 octobre
+12 octobre
 20 juillet
-12 octobre
-12 octobre
 7 mai
 12 mars
 9 mars
+18 octobre
 7 novembre
 12 octobre
 12 octobre
@@ -1427,15 +1429,15 @@ Entrée en vigueur
 1er septembre
 29 novembre
 12 octobre
-12 octobre
-12 octobre
 
+2018
+2014
+2014
 2016
-2014
-2014
 2017
 2017
 2017
+2018
 2016
 2014
 2014
@@ -1464,11 +1466,9 @@ Entrée en vigueur
 2014
 2016
 2016
-2014
-2014
 2014
 
-RO 2014 3141, 2015 695 3839, 2016 987 2291 3153 3859, 2017 505 5073.
+RO 2014 3141, 2015 695 3839, 2016 987 2291 3153 3859, 2017 505 5073, 2018 2919.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (www.dfae.admin.ch/traites).
 
@@ -1478,11 +1478,15 @@ Une version du champ d’application mise à jour est publiée sur le site web d
 
 Protection de la nature, du paysage et des animaux
 
+Entrée en vigueur
+
 Etats parties
 
 Ratification
 Adhésion (A)
 
+Gambie
+Guatemala
 Guinée
 Guinée-Bissau
 Guyana
@@ -1499,6 +1503,7 @@ Kirghizistan
 Koweït
 Laos
 Lesotho
+Liban
 Libéria
 Luxembourg
 Madagascar
@@ -1517,6 +1522,7 @@ Niger
 Norvège
 Ouganda
 Pakistan
+Palaos
 Panama
 Pays-Bas
 Partie caraïbe (Bonaire,
@@ -1524,11 +1530,9 @@ Sint Eustatius et Saba)
 Pérou
 Philippines
 Portugal
-Qatar
-République dominicaine
-République tchèque
-Royaume-Uni
 
+3 juillet
+18 juin
 7 octobre
 24 septembre
 22 avril
@@ -1545,6 +1549,7 @@ Royaume-Uni
 1er juin
 26 septembre
 12 novembre
+13 octobre
 17 août
 25 octobre
 3 juillet
@@ -1563,9 +1568,12 @@ Royaume-Uni
 1er octobre
 25 juin
 23 novembre
+13 juin
 12 décembre
 19 août
 
+2014 A
+2014
 2014
 2013
 2014 A
@@ -1582,6 +1590,7 @@ Royaume-Uni
 2017 A
 2012 A
 2014 A
+2017
 2015 A
 2016
 2014
@@ -1600,9 +1609,12 @@ Royaume-Uni
 2013
 2014 A
 2015 A
+2018
 2012
 2016
 
+12 octobre
+12 octobre
 5 janvier
 12 octobre
 12 octobre
@@ -1619,6 +1631,7 @@ Royaume-Uni
 30 août
 12 octobre
 10 février
+11 janvier
 15 novembre
 23 janvier
 12 octobre
@@ -1637,9 +1650,12 @@ Royaume-Uni
 12 octobre
 12 octobre
 21 février
+11 septembre
 12 octobre
 17 novembre
 
+2014
+2014
 2015
 2014
 2014
@@ -1656,6 +1672,7 @@ Royaume-Uni
 2017
 2014
 2015
+2018
 2015
 2017
 2014
@@ -1674,6 +1691,7 @@ Royaume-Uni
 2014
 2014
 2016
+2018
 2014
 2016
 
@@ -1681,41 +1699,23 @@ Royaume-Uni
 8 juillet
 29 septembre
 11 avril
-25 janvier
-13 novembre
-6 mai
-22 février
 
 2016
 2014
 2015 A
 2017
-2017 A
-2014
-2016
-2016
 
 17 novembre
 12 octobre
 28 décembre
 10 juillet
-25 avril
-11 février
-4 août
-22 mai
 
 2016
 2014
 2015
 2017
-2017
-2015
-2016
-2016
 
 24
-
-Entrée en vigueur
 
 Accès aux ressources génétiques et partage juste et équitable des avantages
 découlant de leur utilisation. Prot. de Nagoya
@@ -1725,6 +1725,10 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Qatar
+République dominicaine
+République tchèque
+Royaume-Uni
 Rwanda
 Sao Tomé-et-Principe
 Samoa
@@ -1738,6 +1742,8 @@ Suisse
 Swaziland
 Syrie
 Tadjikistan
+Tanzanie
+Tchad
 Togo
 Union européenne*
 Uruguay
@@ -1746,6 +1752,10 @@ Vietnam
 Zambie
 Zimbabwe
 
+25 janvier
+13 novembre
+6 mai
+22 février
 20 mars
 10 janvier
 20 mai
@@ -1759,6 +1769,8 @@ Zimbabwe
 21 septembre
 5 avril
 12 septembre
+19 janvier
+11 octobre
 10 février
 16 mai
 14 juillet
@@ -1771,6 +1783,10 @@ Zimbabwe
 
 Entrée en vigueur
 
+2017 A
+2014
+2016
+2016
 2012
 2017 A
 2014 A
@@ -1784,6 +1800,8 @@ Entrée en vigueur
 2016 A
 2013 A
 2013
+2018 A
+2017
 2016
 2014
 2014
@@ -1792,6 +1810,10 @@ Entrée en vigueur
 2016 A
 2017 A
 
+25 avril
+11 février
+4 août
+22 mai
 12 octobre
 10 avril
 12 octobre
@@ -1805,6 +1827,8 @@ Entrée en vigueur
 20 décembre
 12 octobre
 12 octobre
+19 avril
+9 janvier
 10 mai
 12 octobre
 12 octobre
@@ -1813,6 +1837,10 @@ Entrée en vigueur
 18 août
 30 novembre
 
+2017
+2015
+2016
+2016
 2014
 2017
 2014
@@ -1826,6 +1854,8 @@ Entrée en vigueur
 2016
 2014
 2014
+2018
+2018
 2016
 2014
 2014
@@ -1836,7 +1866,7 @@ Entrée en vigueur
 
 * Réserves et déclarations.
 Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais
-peuvent être consultés à l’adresse du site Internet des Nations Unies : http://treaties.un.org
+peuvent être consultés à l’adresse du site Internet des Nations Unies: http://treaties.un.org
 ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.
 a Le Protocole ne s’applique pas à Hong Kong et Macao
 b Le Protocole ne s’applique ni au Groenland ni aux îles Féroé.

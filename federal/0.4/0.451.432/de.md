@@ -4,8 +4,8 @@ sr: "0.451.432"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/532"
 title: "Protokoll von Nagoya vom 29. Oktober 2010 über den Zugang zu genetischen Ressourcen und die ausgewogene und gerechte Aufteilung der sich aus ihrer Nutzung ergebenden Vorteile zum Übereinkommen über die biologische Vielfalt (mit Anhang)"
 lang: "de"
-version: "2017-09-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/532/20170905/de/pdf-a/fedlex-data-admin-ch-eli-cc-2014-532-20170905-de-pdf-a.pdf"
+version: "2018-07-24"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/532/20180724/de/pdf-a/fedlex-data-admin-ch-eli-cc-2014-532-20180724-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Von der Bundesversammlung genehmigt am 21. März 20141
 Schweizerische Ratifikationsurkunde hinterlegt am 11. Juli 2014
 In Kraft getreten für die Schweiz am 12. Oktober 2014
 
-(Stand am 5. September 2017)
+(Stand am 24. Juli 2018)
 
 Die Vertragsparteien dieses Protokolls,
 als Vertragsparteien des Übereinkommens über die biologische Vielfalt2, im Folgenden als «Übereinkommen» bezeichnet;
@@ -1303,7 +1303,7 @@ der sich aus ihrer Nutzung ergebenden Vorteile. Prot. von Nagoya
 
 0.451.432
 
-Geltungsbereich am 5. September 20175
+Geltungsbereich am 24. Juli 20185
 Vertragsstaaten
 
 Ratifikation
@@ -1311,6 +1311,7 @@ Beitritt (B)
 
 Inkrafttreten
 
+Afghanistan
 Ägypten
 Albanien
 Angola
@@ -1349,8 +1350,9 @@ Indonesien
 Japan
 Jordanien
 Kambodscha
-Kamerun
 
+6. Juni
+2018 B
 28. Oktober
 2013
 29. Januar
@@ -1417,8 +1419,8 @@ Kamerun
 2012
 19. Januar
 2015
-30. November 2016 B
 
+4. September 2018
 12. Oktober
 2014
 12. Oktober
@@ -1488,14 +1490,12 @@ Kamerun
 2014
 19. April
 2015
-28. Februar
-2017
 
 5
 
-AS 2014 3141, 2015 695 3839, 2016 987 2291 3153 3859, 2017 505 5073.
-Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (www.eda.admin.ch/vertraege).
+AS 2014 3141, 2015 695 3839, 2016 987 2291 3153 3859, 2017 505 5073, 2018 2919.
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite
+des EDA (www.eda.admin.ch/vertraege).
 
 25
 
@@ -1510,6 +1510,7 @@ Beitritt (B)
 
 Inkrafttreten
 
+Kamerun
 Kasachstan
 Katar
 Kenia
@@ -1523,6 +1524,7 @@ Kuba
 Kuwait
 Laos
 Lesotho
+Libanon
 Liberia
 Luxemburg
 Madagaskar
@@ -1543,7 +1545,9 @@ Karibische Gebiete (Bonaire,
 Sint Eustatius und Saba)
 Niger
 Norwegen
+Österreich
 Pakistan
+Palau
 Panama
 Peru
 Philippinen
@@ -1551,11 +1555,8 @@ Portugal
 Ruanda
 Sambia
 Samoa
-São Tomé und Príncipe
-Schweden
-Schweiz
-Senegal
 
+30. November 2016 B
 17. Juni
 2015 B
 25. Januar
@@ -1578,6 +1579,8 @@ Senegal
 2017 B
 26. September 2012 B
 12. November 2014 B
+13. Oktober
+2017
 17. August
 2015 B
 25. Oktober
@@ -1609,6 +1612,8 @@ Senegal
 19. August
 2016
 
+28. Februar
+2017
 15. September 2015
 25. April
 2017
@@ -1631,6 +1636,8 @@ Senegal
 2014
 10. Februar
 2015
+11. Januar
+2018
 15. November 2015
 23. Januar
 2017
@@ -1665,7 +1672,11 @@ Senegal
 2014
 1. Oktober
 2013
+20. Juli
+2018
 23. November 2015 B
+13. Juni
+2018
 12. Dezember 2012
 8. Juli
 2014
@@ -1678,21 +1689,17 @@ Senegal
 2016 B
 20. Mai
 2014 B
-10. Januar
-2017 B
-8. September 2016
-11. Juli
-2014
-3. März
-2016
 
 17. November 2016
 12. Oktober
 2014
 12. Oktober
 2014
+18. Oktober
+2018
 21. Februar
 2016
+11. September 2018
 12. Oktober
 2014
 12. Oktober
@@ -1706,13 +1713,6 @@ Senegal
 2016
 12. Oktober
 2014
-10. April
-2017
-7. Dezember 2016
-12. Oktober
-2014
-1. Juni
-2016
 
 26
 
@@ -1728,6 +1728,10 @@ Beitritt (B)
 
 Inkrafttreten
 
+São Tomé und Príncipe
+Schweden
+Schweiz
+Senegal
 Seychellen
 Sierra Leone
 Simbabwe
@@ -1738,7 +1742,9 @@ Syrien
 Südafrika
 Swasiland
 Tadschikistan
+Tansania
 Togo
+Tschad
 Tschechische Republik
 Uganda
 Ungarn
@@ -1748,6 +1754,13 @@ Vereinigte Arabische Emirate
 Vereinigtes Königreich
 Vietnam
 
+10. Januar
+2017 B
+8. September 2016
+11. Juli
+2014
+3. März
+2016
 20. April
 2012
 1. November 2016 B
@@ -1763,8 +1776,12 @@ Vietnam
 2013
 21. September 2016 B
 12. September 2013
+19. Januar
+2018 B
 10. Februar
 2016
+11. Oktober
+2017
 6. Mai
 2016
 25. Juni
@@ -1781,6 +1798,13 @@ Vietnam
 23. April
 2014 B
 
+10. April
+2017
+7. Dezember 2016
+12. Oktober
+2014
+1. Juni
+2016
 12. Oktober
 2014
 30. Januar
@@ -1799,8 +1823,12 @@ Vietnam
 20. Dezember 2016
 12. Oktober
 2014
+19. April
+2018
 10. Mai
 2016
+9. Januar
+2018
 4. August
 2016
 12. Oktober
