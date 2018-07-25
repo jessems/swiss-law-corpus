@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "772.300"
 title: "Gesetz über die Industriellen Werke Basel"
 lang: "de"
-version: "2017-10-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/772.300/versions/4237/show_as_json"
+version: "2018-07-26"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/772.300/versions/4471/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2834"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über die Industriellen Werke Basel
 
 (IWB-Gesetz)
 
-Vom 11. Februar 2009 (Stand 1. Oktober 2017)
+Vom 11. Februar 2009 (Stand 26. Juli 2018)
 
 Der Grosse Rat des Kantons Basel-Stadt,
 
@@ -67,7 +67,7 @@ beschliesst:
 
 ###### § 5 c) Erfüllung von zusätzlichen öffentlichen Aufgaben
 
-<sup>1</sup> Die IWB stellen auf der Basis eines Leistungsauftrags Leistungen in den Bereichen öffentliche Beleuchtung, öffentliche Uhren und öffentliche Brunnen sicher und können diese als Zuschlag zur Netzgebühr finanzieren. Sie berücksichtigen dabei die Erfordernisse des Umweltschutzes.
+<sup>1</sup> Die IWB stellen auf der Basis eines Leistungsauftrags und unter Berücksichtigung der Erfordernisse des Umweltschutzes Leistungen in den Bereichen öffentliche Beleuchtung, öffentliche Uhren und öffentliche Brunnen sicher. Unter Berücksichtigung des Kostendeckungsprinzips können die IWB ihre Leistungen für die öffentliche Beleuchtung und die öffentlichen Uhren als Zuschlag zum Stromnetznutzungsentgelt bei den Strombezügerinnen und -bezügern und ihre Leistungen für die öffentlichen Brunnen als Zuschlag bei den Wasserbezügerinnen und -bezügern geltend machen. \*
 
 <sup>2</sup> Die IWB bieten Kundenberatung zum sparsamen Umgang mit Energie und zur Nutzung erneuerbarer Energie an und erfüllen die Aufgaben gemäss §§ 6 und 7 des kantonalen Energiegesetzes vom 9. September 1998. Die Mehrkosten, welche den IWB aufgrund der Erfüllung der Aufgaben gemäss §§ 14 und 15 des kantonalen Energiegesetzes vom 16. November 2016 entstehen, werden im Einklang mit Art. 14 Abs. 1 des Stromversorgungsgesetzes (StromVG) und Art. 7 Abs. 3 lit. k der Stromversorgungsverordnung (StromVV) zu den anrechenbaren Netzkosten gezählt. \*
 
@@ -326,9 +326,9 @@ beschliesst:
 
 <sup>1</sup> Zur Erreichung der Zwecke dieses Gesetzes schliesst der Kanton mit den IWB jeweils für eine Periode von vier Jahren einen Leistungsauftrag ab, in welchem die strategische Ausrichtung der IWB aufgeführt ist und die Gesamtinvestitionen pro Sparte dargelegt sind.
 
-<sup>2</sup> Für den Abschluss des Leistungsauftrages ist auf der Seite des Kantons der Regierungsrat zuständig. Der Leistungsauftrag und die Gesamtinvestitionen werden dem Grossen Rat zur Genehmigung vorgelegt. Der Entscheid des Grossen Rates zu den Gesamtinvestitionen untersteht dem fakultativen Referendum.
+<sup>2</sup> Für den Abschluss des Leistungsauftrages ist auf der Seite des Kantons der Regierungsrat zuständig. Der Leistungsauftrag und die Gesamtinvestitionen werden dem Grossen Rat zur Genehmigung vorgelegt. Der Entscheid des Grossen Rates zu den Gesamtinvestitionen untersteht dem fakultativen Referendum. Die Eignerstrategie des Regierungsrates für die IWB wird dem Grossen Rat zusammen mit dem Leistungsauftrag zur Kenntnis gebracht. \*
 
-<sup>3</sup> Investitionen betreffend den Aufbau eines Netzes für eine neue netzgebundene Technologie bedürfen einer eigenen Genehmigung durch den Grossen Rat. Der entsprechende Beschluss des Grossen Rates untersteht dem fakultativen Referendum. Die Eignerstrategie des Regierungsrates für die IWB wird dem Grossen Rat zusammen mit dem Leistungsauftrag zur Kenntnis gebracht. \*
+<sup>3</sup> Investitionen betreffend den Aufbau eines Netzes für eine neue netzgebundene Technologie bedürfen einer eigenen Genehmigung durch den Grossen Rat. Der entsprechende Beschluss des Grossen Rates untersteht dem fakultativen Referendum. \*
 
 <sup>4</sup> Investitionen in Neu- und Ersatzbauten von Anlagen auf dem Gebiet des Kantons Basel-Stadt mit einem Volumen von über 30 Millionen Franken bedürfen einer eigenen Genehmigung durch den Grossen Rat. Der entsprechende Beschluss des Grossen Rates untersteht dem fakultativen Referendum.
 
@@ -370,7 +370,7 @@ beschliesst:
 
 <sup>2</sup> Die Gemeinden Riehen und Bettingen sind von den IWB anzuhören, wenn ihre Allmend von den IWB in Anspruch genommen werden soll. Die Gemeinden Riehen und Bettingen können zudem ihre Allmend für die Brunn- und Notwasserversorgung und die Versorgung mit Fernwärme nutzen und entsprechende Konzessionen erteilen.
 
-<sup>3</sup> Für die Konzession zur Nutzung der Allmend für die Leitungen und Bauten der Versorgungsnetze entschädigen die IWB den Kanton mit einer jährlichen Konzessionsgebühr. Die Konzessionsgebühr wird vom Regierungsrat nach Anhörung der Gemeinden Bettingen und Riehen in einer Verordnung festgelegt.
+<sup>3</sup> Für die Konzession zur Nutzung der Allmend für die Leitungen und Bauten der Versorgungsnetze entschädigen die IWB den Kanton mit einer jährlichen Konzessionsgebühr von Fr. 11'000'000. Die IWB sind berechtigt, diese Gebühr auf ihre Energie- und Wasserbezügerinnen und -bezüger abzuwälzen. Hierbei ist der Nutzung der Allmend durch die verschiedenen Netze (Gas, Strom nach Netzebene, Wasser und Fernwärme) und dem individuellen Verbrauch der jeweiligen Energie- bzw. Wasserbezügerinnen und -bezüger Rechnung zu tragen. Allfällige Über- oder Unterdeckungen der Konzessionsgebühreneinnahmen werden den Energie- und Wasserbezügerinnen und -bezügern in den Folgeperioden gutgeschrieben oder belastet. Die Verteilung der Konzessionsgebühr zwischen dem Kanton und den Gemeinden Bettingen und Riehen wird vom Regierungsrat nach Anhörung der Gemeinden festgelegt. \*
 
 <sup>4</sup> Die von den IWB erstellten Leitungen und Bauten der Energie- und Trinkwasserversorgung bleiben im Eigentum der IWB.
 
@@ -504,19 +504,23 @@ KB 14.02.2009
 | 11.01.2017 | 26.02.2017 | § 10 Abs. 2, lit. c) | geändert | KB 14.01.2017 |
 | 11.01.2017 | 26.02.2017 | § 10 Abs. 2, lit. g) | geändert | KB 14.01.2017 |
 | 11.01.2017 | 26.02.2017 | § 12 Abs. 3 | eingefügt | KB 14.01.2017 |
-| 11.01.2017 | 26.02.2017 | § 27 Abs. 3 | geändert | KB 14.01.2017 |
 | 11.01.2017 | 26.02.2017 | § 28 Abs. 1<sup>bis</sup> | eingefügt | KB 14.01.2017 |
 | 11.01.2017 | 26.02.2017 | § 28<sup>bis</sup> | eingefügt | KB 14.01.2017 |
 | 11.01.2017 | 26.02.2017 | Titel VI. 3. | geändert | KB 14.01.2017 |
 | 11.01.2017 | 26.02.2017 | § 29 Abs. 1 | geändert | KB 14.01.2017 |
 | 11.01.2017 | 26.02.2017 | § 29 Abs. 2 | eingefügt | KB 14.01.2017 |
 | 11.01.2017 | 26.02.2017 | § 45 | eingefügt | KB 14.01.2017 |
+| 14.12.2017 | 26.07.2018 | § 5 Abs. 1 | geändert | KB 16.12.2017 |
+| 14.12.2017 | 26.07.2018 | § 27 Abs. 2 | geändert | KB 16.12.2017 |
+| 14.12.2017 | 26.07.2018 | § 27 Abs. 3 | geändert | KB 16.12.2017 |
+| 14.12.2017 | 26.07.2018 | § 30 Abs. 3 | geändert | KB 16.12.2017 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 11.02.2009 | 01.01.2010 | Erstfassung | KB 14.02.2009 |
+| § 5 Abs. 1 | 14.12.2017 | 26.07.2018 | geändert | KB 16.12.2017 |
 | § 5 Abs. 2 | 16.11.2016 | 01.10.2017 | geändert | KB 03.12.2016 |
 | § 8 Abs. 2 | 11.01.2017 | 26.02.2017 | eingefügt | KB 14.01.2017 |
 | § 9 Abs. 1 | 11.01.2017 | 26.02.2017 | geändert | KB 14.01.2017 |
@@ -526,12 +530,14 @@ KB 14.02.2009
 | § 10 Abs. 2, lit. c) | 11.01.2017 | 26.02.2017 | geändert | KB 14.01.2017 |
 | § 10 Abs. 2, lit. g) | 11.01.2017 | 26.02.2017 | geändert | KB 14.01.2017 |
 | § 12 Abs. 3 | 11.01.2017 | 26.02.2017 | eingefügt | KB 14.01.2017 |
-| § 27 Abs. 3 | 11.01.2017 | 26.02.2017 | geändert | KB 14.01.2017 |
+| § 27 Abs. 2 | 14.12.2017 | 26.07.2018 | geändert | KB 16.12.2017 |
+| § 27 Abs. 3 | 14.12.2017 | 26.07.2018 | geändert | KB 16.12.2017 |
 | § 28 Abs. 1<sup>bis</sup> | 11.01.2017 | 26.02.2017 | eingefügt | KB 14.01.2017 |
 | § 28<sup>bis</sup> | 11.01.2017 | 26.02.2017 | eingefügt | KB 14.01.2017 |
 | Titel VI. 3. | 11.01.2017 | 26.02.2017 | geändert | KB 14.01.2017 |
 | § 29 Abs. 1 | 11.01.2017 | 26.02.2017 | geändert | KB 14.01.2017 |
 | § 29 Abs. 2 | 11.01.2017 | 26.02.2017 | eingefügt | KB 14.01.2017 |
+| § 30 Abs. 3 | 14.12.2017 | 26.07.2018 | geändert | KB 16.12.2017 |
 | § 45 | 11.01.2017 | 26.02.2017 | eingefügt | KB 14.01.2017 |
 
 [^1]: Softwarebedingte redaktionelle Einfügung von Gliederungsziffern und -buchstaben.
