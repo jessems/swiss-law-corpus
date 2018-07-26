@@ -4,8 +4,8 @@ sr: "916.443.107"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/832"
 title: "Ordinanza dell'USAV del 18 dicembre 2017 che istituisce provvedimenti contro la propagazione della peste suina africana nel traffico con Stati membri dell'Unione europea, Islanda et Norvegia"
 lang: "it"
-version: "2018-07-21"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/832/20180721/it/pdf-a/fedlex-data-admin-ch-eli-cc-2017-832-20180721-it-pdf-a.pdf"
+version: "2018-07-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/832/20180727/it/pdf-a/fedlex-data-admin-ch-eli-cc-2017-832-20180727-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Ordinanza dell’USAV
 che istituisce provvedimenti contro la
 propagazione della peste suina africana nel traffico con
 Stati membri dell’Unione europea, Islanda e Norvegia1
-del 18 dicembre 2017 (Stato 21 luglio 2018)
+del 18 dicembre 2017 (Stato 27 luglio 2018)
 
 L’Ufficio federale della sicurezza alimentare e di veterinaria (USAV),
 visto l’articolo 24 capoverso 3 lettera a della legge del 1° luglio 19662
@@ -223,7 +223,7 @@ del 9 ottobre 2014, recante misure di protezione contro la peste
 suina africana in taluni Stati membri e che abroga la decisione
 di esecuzione 2014/178/UE della Commissione, GU L 295
 dell’11.10.2014, pag. 63; modificata da ultimo dalla decisione
-di esecuzione (UE) 2018/1008, GU L 180 del 17.7.2018, pag. 72.
+di esecuzione (UE) 2018/1036, GU L 185 del 23.7.2018, pag. 29.
 
 Nell’allegato della decisione di esecuzione sopra citata, determinate zone negli Stati
 membri interessati sono suddivise in base al rischio di introduzione della peste suina
@@ -252,8 +252,9 @@ Repubblica Ceca
 
 4
 
-Nuovo testo giusta il n. I dell’O dell’USAV del 19 lug. 2018, in vigore dal 21 lug. 2018
-(RU 2018 2749).
+Nuovo testo giusta il n. I dell’O dell’USAV del 12 lug. 2018 (RU 2018 2575).
+Aggiornato dal n. I dell’O dell’USAV del 25 lug. 2018, in vigore dal 27 lug. 2018
+(RU 2018 2795).
 
 Provvedimenti contro la propagazione della peste suina africana
 nel traffico con Stati membri dell’UE, Islanda e Norvegia. O dell’USAV
