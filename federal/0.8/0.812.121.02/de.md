@@ -4,2433 +4,749 @@ sr: "0.812.121.02"
 eli: "https://fedlex.data.admin.ch/eli/cc/1996/1752_1752_1752"
 title: "Übereinkommen vom 21. Februar 1971 über psychotrope Stoffe (mit Anhang)"
 lang: "de"
-version: "2007-04-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/1752_1752_1752/20070417/de/pdf-a/fedlex-data-admin-ch-eli-cc-1996-1752_1752_1752-20070417-de-pdf-a.pdf"
-format: "pdf"
+version: "2018-07-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/1752_1752_1752/20180727/de/xml/fedlex-data-admin-ch-eli-cc-1996-1752_1752_1752-20180727-de-xml-6.xml"
+format: "akn"
 ---
 
-Übersetzung1
-
 0.812.121.02
 
-Übereinkommen
-über psychotrope Stoffe
-Abgeschlossen in Wien am 21. Februar 1971
-Von der Bundesversammlung genehmigt am 21. März 19952
-Schweizerische Beitrittsurkunde hinterlegt am 22. April 1996
-Inkrafttreten für die Schweiz am 21. Juli 1996
+AS **1996** 1752; BBl **1994** III 1273
 
-(Stand am 17. April 2007)
+Übersetzung
 
-Präambel
+Übereinkommen<br>über psychotrope Stoffe
+
+Abgeschlossen in Wien am 21. Februar 1971 <br>Von der Bundesversammlung genehmigt am 21. März 1995[^1] <br>Schweizerische Beitrittsurkunde hinterlegt am 22. April 1996 <br>Inkrafttreten für die Schweiz am 21. Juli 1996
+
+(Stand am 27. Juli 2018)
+
+*Präambel*
+
 Die Vertragsparteien
+
 In der Sorge um die körperliche und sittliche Gesundheit der Menschheit;
-besorgt über das volksgesundheitliche und das soziale Problem, die sich aus dem
-Missbrauch bestimmter psychotroper Stoffe ergeben;
+
+besorgt über das volksgesundheitliche und das soziale Problem, die sich aus dem Missbrauch bestimmter psychotroper Stoffe ergeben;
+
 entschlossen, den Missbrauch dieser Stoffe und den dadurch veranlassten unerlaubten Verkehr zu verhüten und zu bekämpfen;
+
 in der Erwägung, dass strenge Massnahmen ergriffen werden müssen, um die Verwendung dieser Stoffe auf rechtlich zulässige Zwecke zu beschränken;
-in der Erkenntnis, dass die Verwendung psychotroper Stoffe für medizinische und
-wissenschaftliche Zwecke unerlässlich ist und dass die Möglichkeit ihrer Beschaffung für derartige Zwecke nicht ungerechtfertigterweise eingeschränkt werden
-sollte;
-in der Meinung, dass Massnahmen gegen den Missbrauch dieser Stoffe nur dann
-wirksam sein können, wenn sie aufeinander abgestimmt und weltweit sind;
-in der Anerkennung der Zuständigkeit der Organisation der Vereinten Nationen auf
-dem Gebiete der Kontrolle psychotroper Substanzen und vom Wunsche geleitet,
-dass die in Betracht kommenden internationalen Organe ihre Tätigkeit im Rahmen
-dieser Organisation ausüben;
+
+in der Erkenntnis, dass die Verwendung psychotroper Stoffe für medizinische und wissenschaftliche Zwecke unerlässlich ist und dass die Möglichkeit ihrer Beschaffung für derartige Zwecke nicht ungerechtfertigterweise eingeschränkt werden sollte;
+
+in der Meinung, dass Massnahmen gegen den Missbrauch dieser Stoffe nur dann wirksam sein können, wenn sie aufeinander abgestimmt und weltweit sind;
+
+in der Anerkennung der Zuständigkeit der Organisation der Vereinten Nationen auf dem Gebiete der Kontrolle psychotroper Substanzen und vom Wunsche geleitet, dass die in Betracht kommenden internationalen Organe ihre Tätigkeit im Rahmen dieser Organisation ausüben;
+
 überzeugt, dass ein internationales Übereinkommen erforderlich ist, um diese Zwecke zu erreichen;
+
 kommen wie folgt überein:
 
-AS 1996 1752; BBl 1994 III 1273
-1
-Der französische Originaltext findet sich unter der gleichen Nummer in der entsprechenden Ausgabe dieser Sammlung.
-2
-AS 1996 1751
+###### Art. 1 Verzeichnis der Ausdrücke
+
+Sofern nicht ausdrücklich etwas anderes bestimmt ist oder sich zwingend aus dem Zusammenhang ergibt, haben die folgenden Ausdrücke in diesem Übereinkommen die nachstehend angegebene Bedeutung:
+
+- a) Der Ausdruck «Rat» bezeichnet den Wirtschafts‑ und Sozialrat der Vereinten Nationen.
+- b) Der Ausdruck «Kommission» bezeichnet die Betäubungsmittelkommission des Rates.
+- c) Der Ausdruck «Organ» bezeichnet das aufgrund des Einheits‑Übereinkommens von 1961[^2] über die Betäubungsmittel eingesetzte internationale Betäubungsmittel‑Kontrollorgan.
+- d) Der Ausdruck «Generalsekretär» bezeichnet den Generalsekretär der Vereinten Nationen.
+- e) Der Ausdruck «psychotroper Stoff» bezeichnet jeden in den Tabellen I, II, III oder IV aufgeführten natürlichen oder synthetischen Stoff oder natürlichen Ausgangsstoff.
+- f)
+  Der Ausdruck «Zubereitung» bezeichnet:
+  - i) eine Lösung oder Mischung – ungeachtet ihres Aggregatzustandes –, die einen oder mehrere psychotrope Stoffe enthält, oder
+  - ii) einen oder mehrere in Einnahme‑Einheiten unterteilte psychotrope Stoffe.
+- g) Die Ausdrücke «Tabelle I», «Tabelle II», «Tabelle III» und «Tabelle IV» bezeichnen die entsprechend nummerierten, diesem Übereinkommen beigefügten Listen psychotroper Stoffe, die aufgrund von Artikel 2 jeweils abgeändert werden können.
+- h) Die Ausdrücke «Ausfuhr» und «Einfuhr» bezeichnen jeder in der ihm entsprechenden Bedeutung das tatsächliche Überführen psychotroper Stoffe von einem Staat in einen andern Staat.
+- i) Der Ausdruck «Herstellung» bezeichnet alle zur Erzeugung psychotroper Stoffe geeigneten Verfahren und umfasst sowohl das Reinigen psychotroper Stoffe als auch deren Umwandlung in andere psychotrope Stoffe. Dieser Ausdruck umfasst auch die Herstellung von Zubereitungen, die nicht aufgrund ärztlicher Verschreibung in Apotheken angefertigt werden.
+- j) Der Ausdruck «unerlaubter Verkehr» bezeichnet die gegen dieses Übereinkommen verstossende Herstellung psychotroper Stoffe oder den dagegen verstossenden Verkehr mit solchen.
+- k) Der Ausdruck «Region» bezeichnet jeden Teil eines Staates, der nach Artikel 28 für die Zwecke dieses Übereinkommens als gesonderte Einheit behandelt wird.
+- l) Der Ausdruck «Räumlichkeiten» bezeichnet Gebäude, Gebäudeteile sowie das zu diesen Gebäuden oder Gebäudeteilen gehörende Grundstück.
 
-1
+###### Art. 2 Bericht der Kontrolle der Stoffe
 
-0.812.121.02
-Art. 1
+<sup>1.</sup> Besitzt eine Vertragspartei oder die Weltgesundheitsorganisation Angaben über einen noch nicht unter internationaler Kontrolle stehenden Stoff, die nach ihrer Auffassung die Aufnahme dieses Stoffes in eine der Tabellen dieses Übereinkommens erforderlich machen, so übermittelt sie dem Generalsekretär eine Notifikation und legt zu deren Erhärtung alle einschlägigen Unterlagen bei. Dieses Verfahren ist ebenfalls anzuwenden, wenn eine Vertragspartei oder die Weltgesundheitsorganisation im Besitze von Angaben ist, welche die Übertragung eines Stoffes von einer Tabelle in eine andere Tabelle oder die Streichung eines Stoffes aus einer Tabelle rechtfertigen.
 
-Therapeutische Substanzen. Medizinisches und Laboratoriumsmaterial
+<sup>2.</sup> Der Generalsekretär übermittelt diese Notifikation und die ihm erheblich erscheinenden Unterlagen den Vertragsparteien, der Kommission und, falls die Notifikation von einer Vertragspartei stammt, der Weltgesundheitsorganisation.
 
-Verzeichnis der Ausdrücke
+<sup>3.</sup> Geht aus den mit der Notifikation übermittelten Angaben hervor, dass der Stoff aufgrund von Absatz 4 in die Tabelle I oder in die Tabelle II aufgenommen werden sollte, so prüfen die Vertragsparteien im Lichte aller ihnen zur Verfügung stehenden Angaben, ob die Möglichkeit besteht, vorläufig alle für die in Tabelle I oder Tabelle II aufgeführten Stoffe geltenden Kontrollmassnahmen auf diesen Stoff anzuwenden.
 
-Sofern nicht ausdrücklich etwas anderes bestimmt ist oder sich zwingend aus dem
-Zusammenhang ergibt, haben die folgenden Ausdrücke in diesem Übereinkommen
-die nachstehend angegebene Bedeutung:
+<sup>4.</sup>
 
-3
+Stellt die Weltgesundheitsorganisation fest:
 
-2
+- a) dass der Stoff die Fähigkeit besitzt
+  - i) 1) einen Zustand der Abhängigkeit, und
+    - 2) eine Anregung oder Dämpfung des zentralen Nervensystems, die zu Halluzinationen oder Störungen der motorischen Funktion, des Denkens, des Verhaltens, der Wahrnehmung oder der Stimmung führt, oder
+  - ii) einen ähnlichen Missbrauch oder ähnliche schädliche Wirkungen wie die in Tabelle I, II, III oder IV aufgeführten Stoffe zu erzeugen, und
+- b) dass genügend Grund für die Annahme vorliegt, der Stoff werde derart missbraucht oder könnte derart missbraucht werden, dass er ein volksgesundheitliches und soziales Problem darstellt, das seine Unterstellung unter internationale Kontrolle rechtfertigt,
 
-a)
+so übermittelt sie der Kommission eine Bewertung des Stoffes mit Angabe des Ausmasses oder der Gefahr eines Missbrauchs, der Schwere des volksgesundheitlichen und sozialen Problems sowie des Nutzens des Stoffes in der Therapie sowie der Empfehlungen über allfällige Kontrollmassnahmen, die aufgrund ihrer Bewertung des Stoffes angezeigt wären.
 
-Der Ausdruck «Rat» bezeichnet den Wirtschafts- und Sozialrat der Vereinten Nationen.
+<sup>5.</sup> Unter Berücksichtigung der Mitteilung der Weltgesundheitsorganisation, deren Bewertungen in medizinischer und wissenschaftlicher Hinsicht massgebend sind, sowie unter Beachtung der von ihr als erheblich erachteten wirtschaftlichen, sozialen, rechtlichen, verwaltungstechnischen und sonstigen Umstände kann die Kommission den Stoff in Tabelle I, II, III oder IV aufnehmen. Die Kommission kann zusätzliche Angaben von der Weltgesundheitsorganisation oder von sonstigen geeigneten Stellen erbitten.
 
-b)
+<sup>6.</sup> Bezieht sich eine Notifikation nach Absatz 1 auf einen bereits in einer der <br>Tabellen aufgeführten Stoff, so übermittelt die Weitgesundheitsorganisation der Kommission ihre neuen Feststellungen sowie eine allfällige nach Absatz 4 vorgenommene neue Bewertung des Stoffes und ihre allfälligen Empfehlungen über Kontrollmassnahmen, die sie aufgrund dieser Bewertung für angezeigt erachtet. Die Kommission kann unter Berücksichtigung der gemäss Absatz 5 von der Weltgesundheitsorganisation erhaltenen Mitteilung und unter Beachtung der in diesem Absatz genannten Umstände beschliessen, den Stoff von einer Tabelle in eine andere zu übertragen oder aus den Tabellen auszutragen.
 
-Der Ausdruck «Kommission» bezeichnet die Betäubungsmittelkommission
-des Rates.
+<sup>7.</sup> Der Generalsekretär gibt jeden aufgrund dieses Artikels gefassten Beschluss der Kommission allen Mitgliedstaaten der Organisation der Vereinten Nationen, den Nichtmitgliedstaaten, die Vertragsparteien des vorliegenden Übereinkommens sind, der Weltgesundheitsorganisation und dem Organ bekannt. Für jede Vertragspartei tritt der Beschluss 180 Tage nach dem Datum dieser Mitteilung uneingeschränkt in Kraft, ausgenommen für die Vertragspartei, die innerhalb dieser Frist und hinsichtlich eines Beschlusses, nach dem ein Stoff in eine Tabelle aufgenommen wurde, den Generalsekretär schriftlich wissen lässt, dass sie wegen ausserordentlicher Umstände nicht in der Lage ist, alle auf die in der betreffenden Tabelle aufgeführten Stoffe anwendbaren Bestimmungen des Übereinkommens auf den fraglichen Stoff anzuwenden. In der Notifikation sind die Gründe für den aussergewöhnlichen Entscheid aufzuführen. Ungeachtet dieser Notifikation hat jede Vertragspartei zum mindesten die folgenden Kontrollmassnahmen anzuwenden.
 
-c)
+- a) Die Vertragspartei, die dem Generalsekretär einen Beschluss betreffend <br>
+  einen zuvor nicht der Kontrolle unterstehenden und in Tabelle I aufgenommenen Stoff bekannt gegeben hat, berücksichtigt so weit wie möglich die in Artikel 7 aufgeführten besonderen Kontrollmassnahmen und hat, was diesen Stoff anbelangt:
+  - i) Lizenzen für Herstellung, Handel und Verteilung vorzuschreiben, entsprechend den nach Artikel 8 für die in Tabelle II aufgeführten Stoffe geltenden Bestimmungen;
+  - ii) die Rezeptpflicht für Auslieferung oder Abgabe vorzuschreiben, entsprechend den nach Artikel 9 für die in Tabelle II aufgeführten Stoffe geltenden Bestimmungen;
+  - iii) die in Artikel 12 vorgesehenen Verpflichtungen in Hinsicht auf die Ein- und Ausfuhr zu erfüllen, ausser gegenüber einer andern Vertragspartei, die ebenfalls eine Notifikation in Bezug auf den betreffenden Stoff an den Generalsekretär gerichtet hat;
+  - iv) die in Artikel 13 für die in Tabelle II aufgeführten Stoffe vorgesehenen Verpflichtungen betreffend Verbot oder Beschränkung der Ein‑ und Ausfuhr zu erfüllen;
+  - v) dem Organ statistische Berichte nach Artikel 16 Absatz 4 Buchstabe a vorzulegen;
+  - vi) nach Artikel 22 Massnahmen zur Unterdrückung jeder Widerhandlung gegen die in Erfüllung der vorstehenden Verpflichtungen erlassenen Gesetze oder sonstigen Reglemente zu treffen.
+- b) Die Vertragspartei, die dem Generalsekretär einen Beschluss betreffend <br>
+  einen zuvor nicht der Kontrolle unterstehenden in Tabelle Il aufgenommenen Stoff bekannt gegeben hat, hat hinsichtlich dieses Stoffes:
+  - i) nach Artikel 8 Lizenzen für Herstellung, Handel und Verteilung vorzuschreiben;
+  - ii) nach Artikel 9 die Rezeptpflicht für Auslieferung oder Abgabe vorzuschreiben;
+  - iii) die in Artikel 12 vorgesehenen Verpflichtungen betreffend Ein‑ oder Ausfuhr zu erfüllen, ausser gegenüber einer andern Vertragspartei, die gleichfalls eine Notifikation in Bezug auf den betreffenden Stoff an den Generalsekretär gerichtet hat;
+  - iv) die in Artikel 13 betreffend das Verbot sowie die Beschränkungen der Ein‑ und Ausfuhren vorgesehenen Verpflichtungen zu erfüllen;
+  - v) dem Organ statistische Berichte nach Artikel 16 Absatz 4 Buchstaben a, c und d vorzulegen und
+  - vi) nach Artikel 22 Massnahmen zur Unterdrückung jeder Widerhandlung gegen die in Erfüllung der vorstehenden Verpflichtungen erlassenen Gesetze oder Reglemente zu treffen.
+- c) Die Vertragspartei, die dem Generalsekretär einen Beschluss betreffend <br>
+  einen zuvor nicht der Kontrolle unterstehenden in Tabelle III aufgenommenen Stoff bekannt gegeben hat, hat, was diesen Stoff anbelangt:
+  - i) nach Artikel 8 Lizenzen für Herstellung, Handel und Verteilung vorzuschreiben;
+  - ii) nach Artikel 9 die Rezeptpflicht für Auslieferung oder Abgabe vorzuschreiben;
+  - iii) die in Artikel 12 vorgesehenen Verpflichtungen hinsichtlich der Ausfuhr zu erfüllen, ausser gegenüber einer andern Vertragspartei, die ebenfalls eine Notifikation in Bezug auf den betreffenden Stoff an den Generalsekretär gerichtet hat;
+  - iv) die in Artikel 13 hinsichtlich des Verbots sowie der Beschränkungen von Ein‑ und Ausfuhr vorgesehenen Verpflichtungen zu erfüllen und
+  - v) nach Artikel 22 Massnahmen zur Unterdrückung jeder Widerhandlung gegen die in Erfüllung der vorstehenden Verpflichtung erlassenen Gesetze und Reglemente zu treffen.
+- d) Die Vertragspartei, die dem Generalsekretär einen Beschluss betreffend <br>
+  einen zuvor nicht der Kontrolle unterstehenden in Tabelle IV aufgenommenen Stoff bekannt gegeben hat, hat hinsichtlich dieses Stoffes:
+  - i) nach Artikel 8 Lizenzen für Herstellung, Handel und Verteilung vorzuschreiben;
+  - ii) die in Artikel 13 betreffend das Verbot sowie die Beschränkungen von Ein‑ und Ausfuhr vorgesehenen Verpflichtungen zu erfüllen und
+  - iii) nach Artikel 22 Massnahmen zur Unterdrückung jeder Widerhandlung gegen die in Erfüllung der vorstehenden Verpflichtungen erlassenen Gesetze oder Reglemente zu treffen.
+- e) Die Vertragspartei, die dem Generalsekretär einen Beschluss hinsichtlich <br> eines Stoffes bekannt gegeben hat, der in eine Tabelle mit strengeren Kontrollmassnahmen und Verpflichtungen übertragen wurde, wendet zum mindesten alle für die Tabelle, aus welcher der Stoff übertragen wurde, geltenden Bestimmungen dieses Übereinkommens an.
+- 8. a) Die aufgrund dieses Artikels gefassten Beschlüsse der Kommission unterliegen der Nachprüfung durch den Rat, wenn eine Vertragspartei dies innert 180 Tagen nach Erhalt der Notifikation des Beschlusses verlangt. Das Begehren auf Nachprüfung ist gleichzeitig mit allen einschlägigen Angaben zu seiner Begründung beim Generalsekretär einzureichen.
+- b) Der Generalsekretär stellt der Kommission, der Weltgesundheitsorganisation und allen Vertragsparteien eine Abschrift des Nachprüfungsbegehrens und der einschlägigen Angaben mit der Aufforderung zu, innert einer Frist von 90 Tagen ihre Bemerkungen dazu anzubringen. Alle eingehenden Bemerkungen werden dem Rat zur Prüfung vorgelegt.
+- c) Der Rat kann den Beschluss der Kommission bestätigen, abändern oder aufheben. Sein Beschluss wird allen Mitgliedstaaten der Vereinten Nationen, den Nichtmitgliedstaaten, die Vertragsparteien dieses Übereinkommens sind, der Kommission, der Weltgesundheitsorganisation und dem Organ notifiziert.
+- d) Solange die Nachprüfung dauert, bleibt der ursprüngliche Beschluss der Kommission unter Vorbehalt des Absatzes 7 in Kraft.
 
-Der Ausdruck «Organ» bezeichnet das aufgrund des Einheits-Übereinkommens von 19613 über die Betäubungsmittel eingesetzte internationale
-Betäubungsmittel-Kontrollorgan.
+<sup>9.</sup> Die Vertragsparteien unternehmen alles in ihrer Macht stehende, um auf Stoffe, die nicht unter dieses Übereinkommen fallen, jedoch zur ungesetzlichen Herstellung psychotroper Substanzen verwendet werden können, möglichst alle Überwachungsmassnahmen anzuwenden.
 
-d)
+###### Art. 3 Sonderbestimmungen über die Kontrolle von Zubereitungen
 
-Der Ausdruck «Generalsekretär» bezeichnet den Generalsekretär der Vereinten Nationen.
+<sup>1.</sup> Unter Vorbehalt der Bestimmungen der folgenden Absätze des vorliegenden Artikels unterliegt eine Zubereitung denselben Kontrollmassnahmen wie der psychotrope Stoff, den sie enthält, und, wenn sie mehr als einen derartigen Stoff enthält, den auf den am strengsten kontrollierten Stoff angewendeten Massnahmen.
 
-e)
+<sup>2.</sup> Ist eine Zubereitung, die einen nicht in Tabelle I aufgeführten psychotropen Stoff enthält, so zusammengesetzt, dass keine oder nur eine zu vernachlässigende Gefahr des Missbrauchs besteht, und kann der Stoff nicht durch leicht anwendbare Mittel in einer zum Missbrauch geeigneten Menge zurückgewonnen werden, so dass die Zubereitung nicht zu einem volksgesundheitlichen und sozialen Problem Anlass gibt, so kann die betreffende Zubereitung nach Absatz 3 von bestimmten in diesem Übereinkommen vorgesehenen Kontrollmassnahmen ausgenommen werden.
 
-Der Ausdruck «psychotroper Stoff» bezeichnet jeden in den Tabellen I, II,
-III oder IV aufgeführten natürlichen oder synthetischen Stoff oder natürlichen Ausgangsstoff.
+<sup>3.</sup>
 
-f)
+Stellt eine Vertragspartei fest, dass die Bedingungen des vorhergehenden Absatzes erfüllt sind, so kann sie beschliessen, die Zubereitungen in ihrem Staat oder in einer ihrer Regionen von einzelnen oder allen in diesem Übereinkommen vorgesehenen Kontrollmassnahmen zu befreien; die Zubereitung bleibt jedoch den in den nachfolgenden Artikeln erwähnten Verpflichtungen unterstellt:
 
-Der Ausdruck «Zubereitung» bezeichnet:
-i) eine Lösung oder Mischung – ungeachtet ihres Aggregatzustandes –,
-die einen oder mehrere psychotrope Stoffe enthält, oder
-ii) einen oder mehrere in Einnahme-Einheiten unterteilte psychotrope Stoffe.
+- a) Artikel 8 (Lizenzen), was die Herstellung anbelangt;
+- b) Artikel 11 (Eintragungen), was die befreiten Zubereitungen anbelangt;
+- c) Artikel 13 (Verbot und Beschränkungen von Ein- und Ausfuhren);
+- d) Artikel 15 (Inspektion), was die Herstellung anbelangt;
+- e) Artikel 16 (von den Vertragsparteien zu erteilende Auskünfte), was die befreiten Präparate anbelangt; und
+- f) Artikel 22 (Strafbestimmungen), in dem zur Unterdrückung von Widerhandlungen gegen die in Erfüllung der vorstehenden Verpflichtungen erlassenen Gesetze oder Reglemente erforderlichen Ausmass.
 
-g)
+Die betreffende Vertragspartei notifiziert dem Generalsekretär alle derartigen Beschlüsse sowie Namen und Zusammensetzung der befreiten Zubereitung und die Kontrollmassnahmen, von denen sie ausgenommen wird. Der Generalsekretär übermittelt die Notifikation den andern Vertragsparteien, der Weitgesundheitsorganisation und dem Organ.
 
-Die Ausdrücke «Tabelle I», «Tabelle II», «Tabelle III» und «Tabelle IV»
-bezeichnen die entsprechend nummerierten, diesem Übereinkommen beigefügten Listen psychotroper Stoffe, die aufgrund von Artikel 2 jeweils abgeändert werden können.
+<sup>4.</sup> Ist eine Vertragspartei oder die Weltgesundheitsorganisation im Besitze von Angaben über eine nach Absatz 3 befreite Zubereitung, die nach ihrer Ansicht die völlige oder teilweise Aufhebung der Ausnahme erforderlich machen, so notifiziert sie diese dem Generalsekretär und stellt ihm alle diese Notifikation erhärtenden Angaben zur Verfügung. Der Generalsekretär übermittelt die Notifikation und alle ihm erheblich erscheinenden Angaben den Vertragsparteien, der Kommission und, wenn die Notifikation von einer Vertragspartei ausging, der Weltgesundheitsorganisation. Die Weltgesundheitsorganisation gibt der Kommission eine Bewertung der Zubereitung unter Berücksichtigung der in Absatz 2 genannten Umstände bekannt, begleitet von einer Empfehlung über die Kontrollmassnahmen, von denen die Zubereitung gegebenenfalls nicht länger ausgenommen werden sollte. Die Kommission kann unter Berücksichtigung der Mitteilung der Weltgesundheitsorganisation, deren Bewertung in medizinischer und wissenschaftlicher Hinsicht massgebend ist, sowie unter Beachtung der von ihr als erheblich betrachteten wirtschaftlichen, sozialen, rechtlichen, verwaltungstechnischen und andern Umstände beschliessen, die Ausnahme der betreffenden Zubereitungen von einzelnen oder allen Kontrollmassnahmen aufzuheben. Der Generalsekretär teilt jeden Beschluss der Kommission aufgrund dieses Absatzes allen Mitgliedstaaten der Vereinten Nationen, den Nichtmitgliedstaaten, die Vertragsparteien dieses Übereinkommens sind, der Weltgesundheitsorganisation und dem Organ mit. Alle Vertragsparteien ergreifen Massnahmen, um innerhalb von 180 Tagen nach Erlass der Mitteilung des Generalsekretärs die Ausnahme von der oder den betreffenden Kontrollmassnahmen aufzuheben.
 
-h)
+###### Art. 4 Weitere Sonderbestimmungen über den Kontrollbereich
 
-Die Ausdrücke «Ausfuhr» und «Einfuhr» bezeichnen jeder in der ihm entsprechenden Bedeutung das tatsächliche Überführen psychotroper Stoffe
-von einem Staat in einen andern Staat.
+Was die nicht in Tabelle I aufgeführten psychotropen Stoffe betrifft, können die Vertragsparteien folgendes zulassen:
 
-i)
+- a) Das Mitführen geringer Mengen von Zubereitungen zum persönlichen Gebrauch durch internationale Reisende; jede Vertragspartei ist jedoch berechtigt, den Nachweis zu fordern, dass derartige Zubereitungen auf rechtmässigem Wege erlangt wurden;
+- b) die Verwendung dieser Stoffe in der Industrie zur Herstellung nicht psychotroper Stoffe oder Erzeugnisse, wobei jedoch die durch dieses Übereinkommen vorgeschriebenen Kontrollmassnahmen bis zu dem Zeitpunkt anzuwenden sind, in dem psychotrope Stoffe in einen Zustand übergeführt sind, der in der Praxis ihren Missbrauch oder ihre Zurückgewinnung nicht erlaubt; und
+- c) die Verwendung derartiger Stoffe, unter Vorbehalt der durch dieses Übereinkommen vorgeschriebenen Kontrollmassnahmen, zum Tierfang durch Personen, denen die Verwendung derartiger Stoffe zu diesem Zwecke von den zuständigen Behörden ausdrücklich gestattet wurde.
 
-Der Ausdruck «Herstellung» bezeichnet alle zur Erzeugung psychotroper
-Stoffe geeigneten Verfahren und umfasst sowohl das Reinigen psychotroper
-Stoffe als auch deren Umwandlung in andere psychotrope Stoffe. Dieser
-Ausdruck umfasst auch die Herstellung von Zubereitungen, die nicht aufgrund ärztlicher Verschreibung in Apotheken angefertigt werden.
+###### Art. 5 Beschränkung der Verwendung auf medizinische <br>und wissenschaftliche Zwecke
 
-j)
+<sup>1.</sup> Jede Vertragspartei beschränkt die Verwendung der in Tabelle I aufgeführten Stoffe nach Massgabe des Artikels 7.
 
-Der Ausdruck «unerlaubter Verkehr» bezeichnet die gegen dieses Übereinkommen verstossende Herstellung psychotroper Stoffe oder den dagegen
-verstossenden Verkehr mit solchen.
+<sup>2.</sup> Jede Vertragspartei hat, unter Vorbehalt der Bestimmungen des Artikels 4, durch die ihr angebracht erscheinenden Massnahmen die Herstellung, die Ausfuhr, die Einfuhr, die Verteilung, die Vorratshaltung, die Verwendung und den Besitz von in den Tabellen II, III und IV aufgeführten Stoffen sowie den Handel damit auf medizinische und wissenschaftliche Zwecke zu beschränken.
 
-k)
+<sup>3.</sup> Es ist wünschenswert, dass die Vertragsparteien den Besitz von in den Tabellen II, III und IV aufgeführten Stoffen ohne gesetzliche Ermächtigung nicht gestatten.
 
-Der Ausdruck «Region» bezeichnet jeden Teil eines Staates, der nach Artikel 28 für die Zwecke dieses Übereinkommens als gesonderte Einheit behandelt wird.
+###### Art. 6 Besondere Verwaltungsstelle
 
-SR 0.812.121.0
+Es ist wünschenswert, dass jede Vertragspartei zur Anwendung der Bestimmungen dieses Übereinkommens eine besondere Verwaltungsstelle einrichtet und unterhält. Mit Vorteil ist diese Stelle die gleiche wie die nach den Übereinkommen zur Kontrolle der Betäubungsmittel geschaffene, besondere Verwaltungsstelle oder arbeitet mit dieser besonderen Verwaltungsstelle eng zusammen.
 
-Übereinkommen über psychotrope Stoffe
-
-l)
-
-Art. 2
-
-0.812.121.02
-
-Der Ausdruck «Räumlichkeiten» bezeichnet Gebäude, Gebäudeteile sowie
-das zu diesen Gebäuden oder Gebäudeteilen gehörende Grundstück.
-Bericht der Kontrolle der Stoffe
-
-1. Besitzt eine Vertragspartei oder die Weltgesundheitsorganisation Angaben über
-einen noch nicht unter internationaler Kontrolle stehenden Stoff, die nach ihrer
-Auffassung die Aufnahme dieses Stoffes in eine der Tabellen dieses Übereinkommens erforderlich machen, so übermittelt sie dem Generalsekretär eine Notifikation
-und legt zu deren Erhärtung alle einschlägigen Unterlagen bei. Dieses Verfahren ist
-ebenfalls anzuwenden, wenn eine Vertragspartei oder die Weltgesundheitsorganisation im Besitze von Angaben ist, welche die Übertragung eines Stoffes von einer
-Tabelle in eine andere Tabelle oder die Streichung eines Stoffes aus einer Tabelle
-rechtfertigen.
-2. Der Generalsekretär übermittelt diese Notifikation und die ihm erheblich erscheinenden Unterlagen den Vertragsparteien, der Kommission und, falls die Notifikation
-von einer Vertragspartei stammt, der Weltgesundheitsorganisation.
-3. Geht aus den mit der Notifikation übermittelten Angaben hervor, dass der Stoff
-aufgrund von Absatz 4 in die Tabelle I oder in die Tabelle II aufgenommen werden
-sollte, so prüfen die Vertragsparteien im Lichte aller ihnen zur Verfügung stehenden
-Angaben, ob die Möglichkeit besteht, vorläufig alle für die in Tabelle I oder Tabelle II
-aufgeführten Stoffe geltenden Kontrollmassnahmen auf diesen Stoff anzuwenden.
-4. Stellt die Weltgesundheitsorganisation fest:
-a)
-
-dass der Stoff die Fähigkeit besitzt
-i) 1) einen Zustand der Abhängigkeit, und
-2) eine Anregung oder Dämpfung des zentralen Nervensystems, die
-zu Halluzinationen oder Störungen der motorischen Funktion, des
-Denkens, des Verhaltens, der Wahrnehmung oder der Stimmung
-führt, oder
-ii) einen ähnlichen Missbrauch oder ähnliche schädliche Wirkungen wie
-die in Tabelle I, II, III oder IV aufgeführten Stoffe zu erzeugen, und
-
-b)
-
-dass genügend Grund für die Annahme vorliegt, der Stoff werde derart missbraucht oder könnte derart missbraucht werden, dass er ein volksgesundheitliches und soziales Problem darstellt, das seine Unterstellung unter internationale Kontrolle rechtfertigt,
-
-so übermittelt sie der Kommission eine Bewertung des Stoffes mit Angabe des Ausmasses oder der Gefahr eines Missbrauchs, der Schwere des volksgesundheitlichen
-und sozialen Problems sowie des Nutzens des Stoffes in der Therapie sowie der
-Empfehlungen über allfällige Kontrollmassnahmen, die aufgrund ihrer Bewertung
-des Stoffes angezeigt wären.
-5. Unter Berücksichtigung der Mitteilung der Weltgesundheitsorganisation, deren
-Bewertungen in medizinischer und wissenschaftlicher Hinsicht massgebend sind,
-sowie unter Beachtung der von ihr als erheblich erachteten wirtschaftlichen, sozialen, rechtlichen, verwaltungstechnischen und sonstigen Umstände kann die Kom-
-
-3
-
-0.812.121.02
-
-Therapeutische Substanzen. Medizinisches und Laboratoriumsmaterial
-
-mission den Stoff in Tabelle I, II, III oder IV aufnehmen. Die Kommission kann
-zusätzliche Angaben von der Weltgesundheitsorganisation oder von sonstigen geeigneten Stellen erbitten.
-6. Bezieht sich eine Notifikation nach Absatz 1 auf einen bereits in einer der
-Tabellen aufgeführten Stoff, so übermittelt die Weitgesundheitsorganisation der
-Kommission ihre neuen Feststellungen sowie eine allfällige nach Absatz 4 vorgenommene neue Bewertung des Stoffes und ihre allfälligen Empfehlungen über
-Kontrollmassnahmen, die sie aufgrund dieser Bewertung für angezeigt erachtet. Die
-Kommission kann unter Berücksichtigung der gemäss Absatz 5 von der Weltgesundheitsorganisation erhaltenen Mitteilung und unter Beachtung der in diesem
-Absatz genannten Umstände beschliessen, den Stoff von einer Tabelle in eine andere
-zu übertragen oder aus den Tabellen auszutragen.
-7. Der Generalsekretär gibt jeden aufgrund dieses Artikels gefassten Beschluss der
-Kommission allen Mitgliedstaaten der Organisation der Vereinten Nationen, den
-Nichtmitgliedstaaten, die Vertragsparteien des vorliegenden Übereinkommens sind,
-der Weltgesundheitsorganisation und dem Organ bekannt. Für jede Vertragspartei
-tritt der Beschluss 180 Tage nach dem Datum dieser Mitteilung uneingeschränkt in
-Kraft, ausgenommen für die Vertragspartei, die innerhalb dieser Frist und hinsichtlich eines Beschlusses, nach dem ein Stoff in eine Tabelle aufgenommen wurde, den
-Generalsekretär schriftlich wissen lässt, dass sie wegen ausserordentlicher Umstände
-nicht in der Lage ist, alle auf die in der betreffenden Tabelle aufgeführten Stoffe
-anwendbaren Bestimmungen des Übereinkommens auf den fraglichen Stoff anzuwenden. In der Notifikation sind die Gründe für den aussergewöhnlichen Entscheid
-aufzuführen. Ungeachtet dieser Notifikation hat jede Vertragspartei zum mindesten
-die folgenden Kontrollmassnahmen anzuwenden.
-a)
-
-4
-
-Die Vertragspartei, die dem Generalsekretär einen Beschluss betreffend
-einen zuvor nicht der Kontrolle unterstehenden und in Tabelle I aufgenommenen Stoff bekannt gegeben hat, berücksichtigt so weit wie möglich die in
-Artikel 7 aufgeführten besonderen Kontrollmassnahmen und hat, was diesen
-Stoff anbelangt:
-i) Lizenzen für Herstellung, Handel und Verteilung vorzuschreiben, entsprechend den nach Artikel 8 für die in Tabelle II aufgeführten Stoffe
-geltenden Bestimmungen;
-ii) die Rezeptpflicht für Auslieferung oder Abgabe vorzuschreiben, entsprechend den nach Artikel 9 für die in Tabelle II aufgeführten Stoffe
-geltenden Bestimmungen;
-iii) die in Artikel 12 vorgesehenen Verpflichtungen in Hinsicht auf die Einund Ausfuhr zu erfüllen, ausser gegenüber einer andern Vertragspartei,
-die ebenfalls eine Notifikation in Bezug auf den betreffenden Stoff an
-den Generalsekretär gerichtet hat;
-iv) die in Artikel 13 für die in Tabelle II aufgeführten Stoffe vorgesehenen
-Verpflichtungen betreffend Verbot oder Beschränkung der Ein- und
-Ausfuhr zu erfüllen;
-v) dem Organ statistische Berichte nach Artikel 16 Absatz 4 Buchstabe a
-vorzulegen;
-
-Übereinkommen über psychotrope Stoffe
-
-0.812.121.02
-
-vi) nach Artikel 22 Massnahmen zur Unterdrückung jeder Widerhandlung
-gegen die in Erfüllung der vorstehenden Verpflichtungen erlassenen
-Gesetze oder sonstigen Reglemente zu treffen.
-b)
-
-Die Vertragspartei, die dem Generalsekretär einen Beschluss betreffend
-einen zuvor nicht der Kontrolle unterstehenden in Tabelle Il aufgenommenen
-Stoff bekannt gegeben hat, hat hinsichtlich dieses Stoffes:
-i) nach Artikel 8 Lizenzen für Herstellung, Handel und Verteilung vorzuschreiben;
-ii) nach Artikel 9 die Rezeptpflicht für Auslieferung oder Abgabe vorzuschreiben;
-iii) die in Artikel 12 vorgesehenen Verpflichtungen betreffend Ein- oder
-Ausfuhr zu erfüllen, ausser gegenüber einer andern Vertragspartei, die
-gleichfalls eine Notifikation in Bezug auf den betreffenden Stoff an den
-Generalsekretär gerichtet hat;
-iv) die in Artikel 13 betreffend das Verbot sowie die Beschränkungen der
-Ein- und Ausfuhren vorgesehenen Verpflichtungen zu erfüllen;
-v) dem Organ statistische Berichte nach Artikel 16 Absatz 4 Buchstaben a,
-c und d vorzulegen und
-vi) nach Artikel 22 Massnahmen zur Unterdrückung jeder Widerhandlung
-gegen die in Erfüllung der vorstehenden Verpflichtungen erlassenen
-Gesetze oder Reglemente zu treffen.
-
-c)
-
-Die Vertragspartei, die dem Generalsekretär einen Beschluss betreffend
-einen zuvor nicht der Kontrolle unterstehenden in Tabelle III aufgenommenen Stoff bekannt gegeben hat, hat, was diesen Stoff anbelangt:
-i) nach Artikel 8 Lizenzen für Herstellung, Handel und Verteilung vorzuschreiben;
-ii) nach Artikel 9 die Rezeptpflicht für Auslieferung oder Abgabe vorzuschreiben;
-iii) die in Artikel 12 vorgesehenen Verpflichtungen hinsichtlich der Ausfuhr zu erfüllen, ausser gegenüber einer andern Vertragspartei, die ebenfalls eine Notifikation in Bezug auf den betreffenden Stoff an den
-Generalsekretär gerichtet hat;
-iv) die in Artikel 13 hinsichtlich des Verbots sowie der Beschränkungen
-von Ein- und Ausfuhr vorgesehenen Verpflichtungen zu erfüllen und
-v) nach Artikel 22 Massnahmen zur Unterdrückung jeder Widerhandlung
-gegen die in Erfüllung der vorstehenden Verpflichtung erlassenen Gesetze und Reglemente zu treffen.
-
-d)
-
-Die Vertragspartei, die dem Generalsekretär einen Beschluss betreffend
-einen zuvor nicht der Kontrolle unterstehenden in Tabelle IV aufgenommenen Stoff bekannt gegeben hat, hat hinsichtlich dieses Stoffes:
-i) nach Artikel 8 Lizenzen für Herstellung, Handel und Verteilung vorzuschreiben;
-ii) die in Artikel 13 betreffend das Verbot sowie die Beschränkungen von
-Ein- und Ausfuhr vorgesehenen Verpflichtungen zu erfüllen und
-5
-
-0.812.121.02
-
-Therapeutische Substanzen. Medizinisches und Laboratoriumsmaterial
-
-iii) nach Artikel 22 Massnahmen zur Unterdrückung jeder Widerhandlung
-gegen die in Erfüllung der vorstehenden Verpflichtungen erlassenen
-Gesetze oder Reglemente zu treffen.
-e)
-
-Die Vertragspartei, die dem Generalsekretär einen Beschluss hinsichtlich
-eines Stoffes bekannt gegeben hat, der in eine Tabelle mit strengeren Kontrollmassnahmen und Verpflichtungen übertragen wurde, wendet zum mindesten alle für die Tabelle, aus welcher der Stoff übertragen wurde, geltenden Bestimmungen dieses Übereinkommens an.
-
-8. a)
-
-Die aufgrund dieses Artikels gefassten Beschlüsse der Kommission unterliegen der Nachprüfung durch den Rat, wenn eine Vertragspartei dies innert
-180 Tagen nach Erhalt der Notifikation des Beschlusses verlangt. Das Begehren auf Nachprüfung ist gleichzeitig mit allen einschlägigen Angaben zu
-seiner Begründung beim Generalsekretär einzureichen.
-
-b)
-
-Der Generalsekretär stellt der Kommission, der Weltgesundheitsorganisation
-und allen Vertragsparteien eine Abschrift des Nachprüfungsbegehrens und
-der einschlägigen Angaben mit der Aufforderung zu, innert einer Frist von
-90 Tagen ihre Bemerkungen dazu anzubringen. Alle eingehenden Bemerkungen werden dem Rat zur Prüfung vorgelegt.
-
-c)
-
-Der Rat kann den Beschluss der Kommission bestätigen, abändern oder aufheben. Sein Beschluss wird allen Mitgliedstaaten der Vereinten Nationen,
-den Nichtmitgliedstaaten, die Vertragsparteien dieses Übereinkommens sind,
-der Kommission, der Weltgesundheitsorganisation und dem Organ notifiziert.
-
-d)
-
-Solange die Nachprüfung dauert, bleibt der ursprüngliche Beschluss der
-Kommission unter Vorbehalt des Absatzes 7 in Kraft.
-
-9. Die Vertragsparteien unternehmen alles in ihrer Macht stehende, um auf Stoffe,
-die nicht unter dieses Übereinkommen fallen, jedoch zur ungesetzlichen Herstellung
-psychotroper Substanzen verwendet werden können, möglichst alle Überwachungsmassnahmen anzuwenden.
-Art. 3
-
-Sonderbestimmungen über die Kontrolle von Zubereitungen
-
-1. Unter Vorbehalt der Bestimmungen der folgenden Absätze des vorliegenden
-Artikels unterliegt eine Zubereitung denselben Kontrollmassnahmen wie der psychotrope Stoff, den sie enthält, und, wenn sie mehr als einen derartigen Stoff enthält,
-den auf den am strengsten kontrollierten Stoff angewendeten Massnahmen.
-2. Ist eine Zubereitung, die einen nicht in Tabelle I aufgeführten psychotropen Stoff
-enthält, so zusammengesetzt, dass keine oder nur eine zu vernachlässigende Gefahr
-des Missbrauchs besteht, und kann der Stoff nicht durch leicht anwendbare Mittel in
-einer zum Missbrauch geeigneten Menge zurückgewonnen werden, so dass die
-Zubereitung nicht zu einem volksgesundheitlichen und sozialen Problem Anlass
-gibt, so kann die betreffende Zubereitung nach Absatz 3 von bestimmten in diesem
-Übereinkommen vorgesehenen Kontrollmassnahmen ausgenommen werden.
-
-6
-
-Übereinkommen über psychotrope Stoffe
-
-0.812.121.02
-
-3. Stellt eine Vertragspartei fest, dass die Bedingungen des vorhergehenden Absatzes erfüllt sind, so kann sie beschliessen, die Zubereitungen in ihrem Staat oder in
-einer ihrer Regionen von einzelnen oder allen in diesem Übereinkommen vorgesehenen Kontrollmassnahmen zu befreien; die Zubereitung bleibt jedoch den in den
-nachfolgenden Artikeln erwähnten Verpflichtungen unterstellt:
-a)
-
-Artikel 8 (Lizenzen), was die Herstellung anbelangt;
-
-b)
-
-Artikel 11 (Eintragungen), was die befreiten Zubereitungen anbelangt;
-
-c)
-
-Artikel 13 (Verbot und Beschränkungen von Ein- und Ausfuhren);
-
-d)
-
-Artikel 15 (Inspektion), was die Herstellung anbelangt;
-
-e)
-
-Artikel 16 (von den Vertragsparteien zu erteilende Auskünfte), was die befreiten Präparate anbelangt; und
-
-f)
-
-Artikel 22 (Strafbestimmungen), in dem zur Unterdrückung von Widerhandlungen gegen die in Erfüllung der vorstehenden Verpflichtungen erlassenen
-Gesetze oder Reglemente erforderlichen Ausmass.
-
-Die betreffende Vertragspartei notifiziert dem Generalsekretär alle derartigen Beschlüsse sowie Namen und Zusammensetzung der befreiten Zubereitung und die
-Kontrollmassnahmen, von denen sie ausgenommen wird. Der Generalsekretär übermittelt die Notifikation den andern Vertragsparteien, der Weitgesundheitsorganisation und dem Organ.
-4. Ist eine Vertragspartei oder die Weltgesundheitsorganisation im Besitze von
-Angaben über eine nach Absatz 3 befreite Zubereitung, die nach ihrer Ansicht die
-völlige oder teilweise Aufhebung der Ausnahme erforderlich machen, so notifiziert
-sie diese dem Generalsekretär und stellt ihm alle diese Notifikation erhärtenden
-Angaben zur Verfügung. Der Generalsekretär übermittelt die Notifikation und alle
-ihm erheblich erscheinenden Angaben den Vertragsparteien, der Kommission und,
-wenn die Notifikation von einer Vertragspartei ausging, der Weltgesundheitsorganisation. Die Weltgesundheitsorganisation gibt der Kommission eine Bewertung der
-Zubereitung unter Berücksichtigung der in Absatz 2 genannten Umstände bekannt,
-begleitet von einer Empfehlung über die Kontrollmassnahmen, von denen die Zubereitung gegebenenfalls nicht länger ausgenommen werden sollte. Die Kommission
-kann unter Berücksichtigung der Mitteilung der Weltgesundheitsorganisation, deren
-Bewertung in medizinischer und wissenschaftlicher Hinsicht massgebend ist, sowie
-unter Beachtung der von ihr als erheblich betrachteten wirtschaftlichen, sozialen,
-rechtlichen, verwaltungstechnischen und andern Umstände beschliessen, die Ausnahme der betreffenden Zubereitungen von einzelnen oder allen Kontrollmassnahmen aufzuheben. Der Generalsekretär teilt jeden Beschluss der Kommission aufgrund dieses Absatzes allen Mitgliedstaaten der Vereinten Nationen, den
-Nichtmitgliedstaaten, die Vertragsparteien dieses Übereinkommens sind, der Weltgesundheitsorganisation und dem Organ mit. Alle Vertragsparteien ergreifen Massnahmen, um innerhalb von 180 Tagen nach Erlass der Mitteilung des Generalsekretärs die Ausnahme von der oder den betreffenden Kontrollmassnahmen aufzuheben.
-
-7
-
-0.812.121.02
-Art. 4
-
-Therapeutische Substanzen. Medizinisches und Laboratoriumsmaterial
-
-Weitere Sonderbestimmungen über den Kontrollbereich
-
-Was die nicht in Tabelle I aufgeführten psychotropen Stoffe betrifft, können die
-Vertragsparteien folgendes zulassen:
-a)
-
-Das Mitführen geringer Mengen von Zubereitungen zum persönlichen
-Gebrauch durch internationale Reisende; jede Vertragspartei ist jedoch berechtigt, den Nachweis zu fordern, dass derartige Zubereitungen auf rechtmässigem Wege erlangt wurden;
-
-b)
-
-die Verwendung dieser Stoffe in der Industrie zur Herstellung nicht psychotroper Stoffe oder Erzeugnisse, wobei jedoch die durch dieses Übereinkommen vorgeschriebenen Kontrollmassnahmen bis zu dem Zeitpunkt anzuwenden sind, in dem psychotrope Stoffe in einen Zustand übergeführt
-sind, der in der Praxis ihren Missbrauch oder ihre Zurückgewinnung nicht
-erlaubt; und
-
-c)
-
-die Verwendung derartiger Stoffe, unter Vorbehalt der durch dieses Übereinkommen vorgeschriebenen Kontrollmassnahmen, zum Tierfang durch
-Personen, denen die Verwendung derartiger Stoffe zu diesem Zwecke von
-den zuständigen Behörden ausdrücklich gestattet wurde.
-
-Art. 5
-
-Beschränkung der Verwendung auf medizinische
-und wissenschaftliche Zwecke
-
-1. Jede Vertragspartei beschränkt die Verwendung der in Tabelle I aufgeführten
-Stoffe nach Massgabe des Artikels 7.
-2. Jede Vertragspartei hat, unter Vorbehalt der Bestimmungen des Artikels 4, durch
-die ihr angebracht erscheinenden Massnahmen die Herstellung, die Ausfuhr, die
-Einfuhr, die Verteilung, die Vorratshaltung, die Verwendung und den Besitz von in
-den Tabellen II, III und IV aufgeführten Stoffen sowie den Handel damit auf medizinische und wissenschaftliche Zwecke zu beschränken.
-3. Es ist wünschenswert, dass die Vertragsparteien den Besitz von in den Tabellen
-II, III und IV aufgeführten Stoffen ohne gesetzliche Ermächtigung nicht gestatten.
-Art. 6
-
-Besondere Verwaltungsstelle
-
-Es ist wünschenswert, dass jede Vertragspartei zur Anwendung der Bestimmungen
-dieses Übereinkommens eine besondere Verwaltungsstelle einrichtet und unterhält.
-Mit Vorteil ist diese Stelle die gleiche wie die nach den Übereinkommen zur Kontrolle der Betäubungsmittel geschaffene, besondere Verwaltungsstelle oder arbeitet
-mit dieser besonderen Verwaltungsstelle eng zusammen.
-Art. 7
-
-Sonderbestimmungen über die in Tabelle I aufgeführten Stoffe
+###### Art. 7 Sonderbestimmungen über die in Tabelle I aufgeführten Stoffe
 
 Was die in Tabelle I aufgeführten Stoffe betrifft, haben die Vertragsparteien:
-a)
 
-8
+- a) jede Verwendung dieser Substanzen zu verbieten, ausser für wissenschaftliche oder für sehr beschränkte medizinische Zwecke durch ordnungsgemäss ermächtigte Personen in medizinischen oder wissenschaftlichen Einrichtungen, die unmittelbar ihren Regierungen unterstehen oder von diesen ausdrücklich zugelassen sind;
+- b) für die Herstellung, den Handel, die Verteilung und den Besitz eine besondere Genehmigung oder vorherige Ermächtigung vorzuschreiben;
+- c) eine strenge Überwachung der unter den Absätzen a und b genannten Betätigungen und Handlungen vorzusehen;
+- d) an eine ordnungsgemäss ermächtigte Person nur die für die jeweils zugelassenen Zwecke benötigten Mengen abgeben zu lassen;
+- e) vorzuschreiben, dass Personen, die medizinische oder wissenschaftliche Aufgaben erfüllen, über den Bezug dieser Stoffe und die Einzelheiten ihrer Verwendung Buch führen, wobei die Unterlagen mindestens zwei Jahre nach der letzten darin eingetragenen Verwendung aufzubewahren sind;
+- f) die Ein‑ und Ausfuhr dieser Stoffe zu verbieten ausser in den Fällen, in denen der Importeur und Exporteur die zuständige Behörde oder Verwaltungsstelle des ein‑ bzw. ausführenden Staates oder der ein‑ bzw. ausführenden Region oder sonstige Personen und Unternehmen sind, denen von den zuständigen Behörden ihres Landes oder ihrer Region für diesen Zweck eine ausdrückliche Genehmigung erteilt wurde. Die in Absatz 1 des Artikels 12 vorgesehenen Vorschriften über Ein‑ und Ausfuhrgenehmigungen für die in Tabelle II aufgeführten Stoffe gelten auch für die in Tabelle I aufgeführten Stoffe.
 
-jede Verwendung dieser Substanzen zu verbieten, ausser für wissenschaftliche oder für sehr beschränkte medizinische Zwecke durch ordnungsgemäss
-ermächtigte Personen in medizinischen oder wissenschaftlichen Einrichtun-
+###### Art. 8 Lizenzen
 
-Übereinkommen über psychotrope Stoffe
+<sup>1.</sup> Die Vertragsparteien unterstellen die Herstellung und die Verteilung der in den Tabellen II, III und IV aufgeführten Stoffe sowie den Handel damit (einschliesslich des Ein‑ und Ausfuhrhandels) einer Lizenzpflicht oder einer andern ähnlichen Kontrollmassnahme.
 
-0.812.121.02
+<sup>2.</sup>
 
-gen, die unmittelbar ihren Regierungen unterstehen oder von diesen ausdrücklich zugelassen sind;
-b)
+Die Vertragsparteien:
 
-für die Herstellung, den Handel, die Verteilung und den Besitz eine besondere Genehmigung oder vorherige Ermächtigung vorzuschreiben;
+- a) überwachen alle ordnungsgemäss ermächtigten Personen und Unternehmen, die sich mit der Herstellung oder der Verteilung von Stoffen im Sinne des Absatzes 1 oder dem Handel damit (einschliesslich des Ein‑ und Ausfuhrhandels) befassen;
+- b) unterstellen Betriebe und Räumlichkeiten, in denen die Herstellung, der Handel oder die Verteilung ausgeübt werden können, der Lizenzpflicht oder einer andern ähnlichen Kontrollmassnahme; und
+- c) sind dafür besorgt, dass in derartigen Betrieben und Räumlichkeiten Sicherheitsmassnahmen getroffen werden, um Diebstähle oder andere Entwendungen von Vorräten zu verhüten.
 
-c)
+<sup>3.</sup> Die Bestimmungen der Absätze 1 und 2 des vorliegenden Artikels betreffend die Lizenzpflicht oder eine andere ähnliche Kontrollmassnahme brauchen nicht unbedingt auf Personen angewendet zu werden, die berechtigt sind, therapeutische oder wissenschaftliche Aufgaben zu erfüllen und in Ausübung dieser Aufgaben handeln.
 
-eine strenge Überwachung der unter den Absätzen a und b genannten Betätigungen und Handlungen vorzusehen;
+<sup>4.</sup> Die Vertragsparteien schreiben vor, dass alle Personen, die nach Massgabe dieses Übereinkommens Lizenzen erhalten haben oder die nach Absatz 1 des vorliegenden Artikels oder nach Absatz b des Artikels 7 gleichartige Bewilligungen besitzen, zur wirksamen und gewissenhaften Ausführung der aufgrund dieses Übereinkommens erlassenen Gesetze und sonstigen Vorschriften ausreichend befähigt sein müssen.
 
-d)
+###### Art. 9 Ärztliche Verordnungen
 
-an eine ordnungsgemäss ermächtigte Person nur die für die jeweils zugelassenen Zwecke benötigten Mengen abgeben zu lassen;
+<sup>1.</sup> Die Vertragsparteien schreiben vor, dass die in den Tabellen II, III und IV aufgeführten Stoffe zur Verwendung durch Einzelpersonen nur gegen ärztliches Rezept geliefert oder abgegeben werden dürfen, ausser in den Fällen, in denen Einzelpersonen diese Stoffe rechtmässig in der ordnungsgemäss genehmigten Ausübung therapeutischer oder wissenschaftlicher Aufgaben erwerben, verwenden, abgeben oder verabreichen dürfen.
 
-e)
+<sup>2.</sup> Die Vertragsparteien treffen die notwendigen Massnahmen, damit die Rezepte für die in den Tabellen II, III und IV aufgeführten Stoffe nach den medizinischen Regeln ausgestellt und Vorschriften, insbesondere über die Wiederholbarkeit und die Gültigkeitsdauer, unterstellt werden, wie sie zum Schutze der Gesundheit und des öffentlichen Wohls erforderlich sind.
 
-vorzuschreiben, dass Personen, die medizinische oder wissenschaftliche
-Aufgaben erfüllen, über den Bezug dieser Stoffe und die Einzelheiten ihrer
-Verwendung Buch führen, wobei die Unterlagen mindestens zwei Jahre nach
-der letzten darin eingetragenen Verwendung aufzubewahren sind;
+<sup>3.</sup> Ungeachtet der Bestimmungen des Absatzes 1 kann eine Vertragspartei, falls die örtlichen Gegebenheiten dies nach ihrer Auffassung erfordern und unter den von ihr vorgeschriebenen Bedingungen, einschliesslich des Registrierverfahrens, lizenzierte Apotheker oder sonstige von den für die Volksgesundheit in ihrem Lande oder <br>einem Teil desselben zuständigen Behörden zugelassene Detaillisten ermächtigen, nach ihrem Ermessen und ohne Rezept innerhalb der von den Vertragsparteien zu bestimmenden Grenzen geringe Mengen der in den Tabellen III und IV aufgeführten Stoffe zur Verwendung für medizinische Zwecke durch Einzelpersonen in Ausnahmefällen abzugeben.
 
-f)
+###### Art. 10 Warnvermerke auf Packungen und Werbeschriften
 
-die Ein- und Ausfuhr dieser Stoffe zu verbieten ausser in den Fällen, in denen der Importeur und Exporteur die zuständige Behörde oder Verwaltungsstelle des ein- bzw. ausführenden Staates oder der ein- bzw. ausführenden
-Region oder sonstige Personen und Unternehmen sind, denen von den zuständigen Behörden ihres Landes oder ihrer Region für diesen Zweck eine
-ausdrückliche Genehmigung erteilt wurde. Die in Absatz 1 des Artikels 12
-vorgesehenen Vorschriften über Ein- und Ausfuhrgenehmigungen für die in
-Tabelle II aufgeführten Stoffe gelten auch für die in Tabelle I aufgeführten
-Stoffe.
+<sup>1.</sup> Jede Vertragspartei schreibt unter Berücksichtigung der einschlägigen Vorschriften oder Empfehlungen der Weltgesundheitsorganisation die ihr für die Sicherheit des Verbrauchers notwendig erscheinenden Gebrauchsanweisungen einschliesslich Vorsichtsmassregeln und Warnvermerke vor; diese sind, soweit durchführbar, auf den Etiketten, in jedem Fall aber auf den für den Detailhandel bestimmten Packungen beigelegten Prospekten psychotroper Stoffe anzubringen.
 
-Art. 8
+<sup>2.</sup> Jede Vertragspartei verbietet unter gebührender Berücksichtigung ihrer Verfassungsbestimmungen die Publikumswerbung für psychotrope Substanzen.
 
-Lizenzen
+###### Art. 11 Eintragungen
 
-1. Die Vertragsparteien unterstellen die Herstellung und die Verteilung der in den
-Tabellen II, III und IV aufgeführten Stoffe sowie den Handel damit (einschliesslich
-des Ein- und Ausfuhrhandels) einer Lizenzpflicht oder einer andern ähnlichen Kontrollmassnahme.
-2. Die Vertragsparteien:
-a)
+<sup>1.</sup> Die Vertragsparteien schreiben vor, dass für die in Tabelle I aufgeführten Stoffe die Hersteller und alle andern nach Artikel 7 zum Handel damit und zu ihrer Verteilung ermächtigten Personen in der von jeder Vertragspartei zu bestimmenden Weise Buch führen, so dass die hergestellten und vorrätig gehaltenen Mengen sowie bei jedem Erwerb und jeder Abgabe Menge, Datum, Namen des Lieferanten und Empfängers genau ersichtlich sind.
 
-überwachen alle ordnungsgemäss ermächtigten Personen und Unternehmen,
-die sich mit der Herstellung oder der Verteilung von Stoffen im Sinne des
-Absatzes 1 oder dem Handel damit (einschliesslich des Ein- und Ausfuhrhandels) befassen;
+<sup>2.</sup> Die Vertragsparteien schreiben vor, dass hinsichtlich der in den Tabellen II und III aufgeführten Stoffe die Hersteller, die Grossverteiler, die Importeure und Exporteure in der von jeder Vertragspartei zu bestimmenden Weise Buch führen, so dass die hergestellten Mengen sowie bei jedem Erwerb und jeder Abgabe Menge, Datum, Namen des Lieferanten und Empfängers genau ersichtlich sind.
 
-b)
+<sup>3.</sup> Die Vertragsparteien schreiben vor, dass hinsichtlich der in Tabelle II aufgeführten Stoffe die Detailverteiler, Krankenanstalten, Behandlungsstellen und die wissenschaftlichen Institute in der von jeder Vertragspartei zu bestimmenden Weise Buch führen, so dass bei jedem Erwerb und jeder Abgabe Menge, Datum, Namen des Lieferanten und Empfängers genau ersichtlich sind.
 
-unterstellen Betriebe und Räumlichkeiten, in denen die Herstellung, der
-Handel oder die Verteilung ausgeübt werden können, der Lizenzpflicht oder
-einer andern ähnlichen Kontrollmassnahme; und
+<sup>4.</sup> Die Vertragsparteien sorgen durch geeignete Verfahren sowie unter Berücksichtigung der eigenen Berufs‑ und Handelsgepflogenheiten dafür, dass Angaben über Erwerb und Abgabe der in Tabelle III aufgeführten Stoffe durch Detailverteiler, Krankenanstalten, Behandlungsstellen und wissenschaftliche Institute ohne Schwierigkeiten eingesehen werden können.
 
-c)
+<sup>5.</sup> Die Vertragsparteien schreiben vor, dass hinsichtlich der in Tabelle IV aufgeführten Stoffe die Hersteller, Importeure und Exporteure in der von jeder Vertragspartei zu bestimmenden Weise Buch führen, so dass die hergestellten, eingeführten und ausgeführten Mengen ersichtlich sind.
 
-sind dafür besorgt, dass in derartigen Betrieben und Räumlichkeiten Sicherheitsmassnahmen getroffen werden, um Diebstähle oder andere Entwendungen von Vorräten zu verhüten.
+<sup>6.</sup> Die Vertragsparteien schreiben vor, dass die Hersteller der nach Absatz 3 des Artikels 3 ausgenommenen Zubereitungen über die Menge jedes zur Herstellung <br>einer ausgenommenen Zubereitung verwendeten psychotropen Stoffes sowie über Art, Gesamtmenge und erstmalige Abgabe der daraus hergestellten ausgenommenen Zubereitung Buch führen.
 
-3. Die Bestimmungen der Absätze 1 und 2 des vorliegenden Artikels betreffend die
-Lizenzpflicht oder eine andere ähnliche Kontrollmassnahme brauchen nicht unbedingt auf Personen angewendet zu werden, die berechtigt sind, therapeutische oder
-wissenschaftliche Aufgaben zu erfüllen und in Ausübung dieser Aufgaben handeln.
+<sup>7.</sup> Die Vertragsparteien sorgen dafür, dass die in diesem Artikel vorgesehenen Buchführungen und Angaben, soweit sie für Berichte nach Artikel 16 benötigt werden, mindestens zwei Jahre lang aufbewahrt werden.
 
-9
+###### Art. 12 Bestimmungen über den internationalen Handel
 
-0.812.121.02
+- 1. a) Jede Vertragspartei, welche die Ein‑ oder Ausfuhr der in Tabelle I oder II aufgeführten Stoffe zulässt, schreibt eine besondere Ein‑ oder Ausfuhrgenehmigung vor, die auf einem von der Kommission ausgearbeiteten Formular ausgestellt wird und für jede derartige Ein‑ oder Ausfuhr vorzulegen ist, gleichgültig, ob sie einen oder mehrere Stoffe umfasst.
+- b) In dieser Bewilligung sind die internationale abgekürzte Sachbezeichnung der Substanz oder, in Ermangelung einer solchen Bezeichnung, die in der Tabelle verwendete Bezeichnung des Stoffes, die ein‑ oder auszuführende Menge, die pharmazeutische Form, der Name und die Anschrift des Ein‑ und Ausführenden sowie die Frist, innerhalb welcher die Ein‑ oder Ausfuhr erfolgen muss, anzugeben. Wird der Stoff in Form einer Zubereitung aus‑ oder eingeführt, so ist deren Name, wenn vorhanden, ebenfalls anzugeben. In der Ausfuhrbewilligung sind ferner die Nummer und das Datum des Einfuhrzeugnisses sowie die Behörde, welche dieses ausgestellt hat, anzugeben.
+- c) Vor der Erteilung einer Ausfuhrbewilligung verlangen die Vertragsparteien ein von den zuständigen Behörden des Einfuhrstaates oder der Einfuhrregion ausgestelltes Einfuhrzeugnis, in dem bescheinigt wird, dass die Einfuhr des Stoffes oder der Stoffe genehmigt ist; dieses Einfuhrzeugnis ist durch die Person oder das Unternehmen, das um die Ausfuhrbewilligung ersucht, beizubringen.
+- d) Jeder Sendung ist eine Abschrift der Ausfuhrbewilligung beizulegen, und die Regierung, welche die Ausfuhrbewilligung ausstellt, übersendet eine Abschrift der Regierung des Einfuhrstaates oder der Einfuhrregion.
+- e) Wurde die Einfuhr durchgeführt, so sendet die Regierung des Einfuhrstaates oder der Einfuhrregion der Regierung des Ausfuhrstaates oder der Ausfuhrregion die Ausfuhrbewilligung mit einem Vermerk, der die tatsächlich eingeführte Menge bescheinigt, zurück.
+- 2. a)
+  Die Vertragsparteien schreiben vor, dass die Exporteure für jede Ausfuhr von in Tabelle III aufgeführten Stoffen auf einem von der Kommission ausgearbeiteten Formular in dreifacher Ausfertigung eine Erklärung abzugeben haben, die folgende Angaben enthält:
+  - i) den Namen und die Adresse des Exporteurs und des Importeurs;
+  - ii) die internationale abgekürzte Sachbezeichnung oder, in Ermangelung einer solchen, die in der Tabelle verwendete Bezeichnung des Stoffes;
+  - iii) die Menge des Stoffes und die pharmazeutische Form, in welcher der Stoff ausgeführt wird, und, sofern es sich um eine Zubereitung handelt, den Namen dieser Zubereitung, wenn ein solcher besteht;
+  - und
+  - iv) das Versanddatum.
+- b) Die Exporteure reichen den zuständigen Behörden ihres Staates oder ihrer Region zwei Exemplare dieser Erklärung ein. Das dritte Exemplar ist der Sendung beizufügen.
+- c) Die Vertragspartei, aus deren Hoheitsgebiet ein in Tabelle III aufgeführter Stoff ausgeführt wurde, sendet so bald als möglich, spätestens jedoch 90 Tage nach dem Versanddatum, ein Exemplar der vom Exporteur eingereichten Erklärung als Einschreibesendung mit Empfangsbescheinigung an die zuständigen Behörden des Einfuhrstaates oder der Einfuhrregion.
+- d) Die Vertragsparteien können vorschreiben, dass der Importeur nach Empfang der Sendung die dieser beigefügte Ausfertigung mit einem Vermerk über die ordnungsgemäss empfangenen Mengen und das Empfangsdatum versieht und an die zuständigen Behörden seines Staates oder seiner Region sendet.
 
-Therapeutische Substanzen. Medizinisches und Laboratoriumsmaterial
+<sup>3.</sup>
 
-4. Die Vertragsparteien schreiben vor, dass alle Personen, die nach Massgabe dieses
-Übereinkommens Lizenzen erhalten haben oder die nach Absatz 1 des vorliegenden
-Artikels oder nach Absatz b des Artikels 7 gleichartige Bewilligungen besitzen, zur
-wirksamen und gewissenhaften Ausführung der aufgrund dieses Übereinkommens
-erlassenen Gesetze und sonstigen Vorschriften ausreichend befähigt sein müssen.
-Art. 9
+Die in den Tabellen I und II aufgeführten Stoffe sind zusätzlich folgenden Bestimmungen unterstellt:
 
-Ärztliche Verordnungen
+- a) Die Vertragsparteien üben in Freihäfen und Freizonen die gleiche Überwachung und Kontrolle wie in andern Teilen ihres Gebietes aus, wobei sie jedoch strengere Massnahmen anwenden können.
+- b) Ausfuhren in Form von Sendungen an eine Bank auf das Konto einer andern als der in der Ausfuhrbewilligung angegebenen Person oder an ein Postfach sind verboten.
+- c) Ausfuhren von Substanzen der Tabelle I in Form von Sendungen an ein Zolllager sind verboten. Ausfuhren von Substanzen der Tabelle II in Form von Sendungen an ein Zolllager sind verboten, es sei denn, die Regierung des Einfuhrstaates bescheinige auf dem Einfuhrzeugnis, welches die eine Ausfuhrbewilligung beantragenden Personen oder Unternehmen vorzulegen haben, dass sie die Einfuhr der Sendung zur Hinterlegung in einem Zolllager genehmigt hat. In diesem Falle ist in der Ausfuhrbewilligung anzugeben, dass die Sendung zu diesem Zwecke ausgeführt wird. Für jede Entnahme aus dem Zolllager ist eine Erlaubnis der Behörden, denen das Lager untersteht, vorzuweisen; ist die Sendung für das Ausland bestimmt, so wird sie einer neuen Ausfuhr im Sinne dieses Übereinkommens gleichgestellt.
+- d) Sendungen, welche in das Gebiet einer Vertragspartei gelangen oder dieses verlassen, ohne von einer Ausfuhrbewilligung begleitet zu sein, werden von den zuständigen Behörden zurückgehalten.
+- e) Eine Vertragspartei gestattet die Durchfuhr einer Sendung irgendeines dieser Stoffe auf ihrem Gebiete in Richtung eines andern Staates nicht, gleichgültig, ob diese Sendung aus dem sie befördernden Fahrzeug ausgeladen wird oder nicht, es sei denn, eine Abschrift der für diese Sendung gültigen Ausfuhrbewilligung werde den zuständigen Behörden dieser Vertragspartei vorgelegt.
+- f) Die zuständigen Behörden eines Staates oder einer Region, durch welche die Durchfuhr einer Sendung dieser Stoffe gestattet wurde, treffen alle notwendigen Massnahmen, um zu verhindern, dass diese Sendung an eine andere als die in der sie begleitenden Abschrift der Ausfuhrbewilligung genannte Bestimmung gelangt, es sei denn, die Regierung des Durchfuhrstaates oder der Durchfuhrregion bewillige diese Bestimmungsänderung. Die Regierung dieses Staates oder der Region behandelt jedes Gesuch um eine Bestimmungsänderung als Ausfuhr aus dem Durchfuhrstaat oder der Durchfuhrregion nach dem neuen Bestimmungsstaat oder der Bestimmungsregion. Wird die Bestimmungsänderung bewilligt, so gelten die Bestimmungen von Buchstabe e von Absatz 1 auch für das Verhältnis zwischen dem Durchfuhrstaat oder der Durchfuhrregion und dem Staate oder der Region, aus dem die Sendung ursprünglich ausgeführt wurde.
+- g) Ein auf der Durchfuhr oder in einem Zolllager befindlicher Stoff darf keiner Behandlung unterzogen werden, welche die Beschaffenheit der Stoffe verändert. Die Verpackung darf nicht ohne Bewilligung der zuständigen Behörden verändert werden.
+- h) Die Bestimmungen der Absätze e bis g über die Durchfuhr dieser Stoffe durch das Gebiet einer Vertragspartei sind nicht anwendbar, wenn die Sendung auf dem Luftwege befördert wird und das Luftfahrzeug im Durchfuhrstaat oder der Durchfuhrregion keine Landung vornimmt. Landet das Luftfahrzeug dagegen im Durchfuhrstaat oder der Durchfuhrregion, so finden, soweit es die Umstände erfordern, die genannten Bestimmungen Anwendung.
+- i) Die Bestimmungen des vorliegenden Absatzes berühren diejenigen jedes internationalen Vertrages, durch den die von einer Vertragspartei bei der Durchfuhr dieser Stoffe ausgeübte Kontrolle eingeschränkt wird, nicht.
 
-1. Die Vertragsparteien schreiben vor, dass die in den Tabellen II, III und IV aufgeführten Stoffe zur Verwendung durch Einzelpersonen nur gegen ärztliches Rezept
-geliefert oder abgegeben werden dürfen, ausser in den Fällen, in denen Einzelpersonen diese Stoffe rechtmässig in der ordnungsgemäss genehmigten Ausübung therapeutischer oder wissenschaftlicher Aufgaben erwerben, verwenden, abgeben oder
-verabreichen dürfen.
-2. Die Vertragsparteien treffen die notwendigen Massnahmen, damit die Rezepte
-für die in den Tabellen II, III und IV aufgeführten Stoffe nach den medizinischen
-Regeln ausgestellt und Vorschriften, insbesondere über die Wiederholbarkeit und die
-Gültigkeitsdauer, unterstellt werden, wie sie zum Schutze der Gesundheit und des
-öffentlichen Wohls erforderlich sind.
-3. Ungeachtet der Bestimmungen des Absatzes 1 kann eine Vertragspartei, falls die
-örtlichen Gegebenheiten dies nach ihrer Auffassung erfordern und unter den von ihr
-vorgeschriebenen Bedingungen, einschliesslich des Registrierverfahrens, lizenzierte
-Apotheker oder sonstige von den für die Volksgesundheit in ihrem Lande oder
-einem Teil desselben zuständigen Behörden zugelassene Detaillisten ermächtigen,
-nach ihrem Ermessen und ohne Rezept innerhalb der von den Vertragsparteien zu
-bestimmenden Grenzen geringe Mengen der in den Tabellen III und IV aufgeführten
-Stoffe zur Verwendung für medizinische Zwecke durch Einzelpersonen in Ausnahmefällen abzugeben.
-Art. 10
+###### Art. 13 Verbote und Beschränkungen von Aus‑ und Einfuhr
 
-Warnvermerke auf Packungen und Werbeschriften
-
-1. Jede Vertragspartei schreibt unter Berücksichtigung der einschlägigen Vorschriften oder Empfehlungen der Weltgesundheitsorganisation die ihr für die Sicherheit
-des Verbrauchers notwendig erscheinenden Gebrauchsanweisungen einschliesslich
-Vorsichtsmassregeln und Warnvermerke vor; diese sind, soweit durchführbar, auf
-den Etiketten, in jedem Fall aber auf den für den Detailhandel bestimmten Packungen beigelegten Prospekten psychotroper Stoffe anzubringen.
-2. Jede Vertragspartei verbietet unter gebührender Berücksichtigung ihrer Verfassungsbestimmungen die Publikumswerbung für psychotrope Substanzen.
-Art. 11
-
-Eintragungen
+<sup>1.</sup> Eine Vertragspartei kann allen andern Vertragsparteien durch Vermittlung des Generalsekretärs notifizieren, dass sie die Einfuhr eines oder mehrerer in Tabelle II, III oder IV aufgeführter und in der Notifikation angegebener Stoffe in ihren Staat oder in eine ihrer Regionen verbietet. In dieser Notifikation hat die Vertragspartei den Namen des Stoffes gemäss Tabelle II, III oder IV anzugeben.
 
-1. Die Vertragsparteien schreiben vor, dass für die in Tabelle I aufgeführten Stoffe
-die Hersteller und alle andern nach Artikel 7 zum Handel damit und zu ihrer Verteilung ermächtigten Personen in der von jeder Vertragspartei zu bestimmenden Weise
-Buch führen, so dass die hergestellten und vorrätig gehaltenen Mengen sowie bei
+<sup>2.</sup> Ist einer Vertragspartei ein Verbot nach Absatz 1 notifiziert worden, so trifft sie die erforderlichen Massnahmen, damit keiner der in der Notifikation angegebenen Stoffe nach dem Staat oder einer der Regionen der Vertragspartei, welche die Notifikation vorgenommen hat, ausgeführt wird.
 
-10
+<sup>3.</sup> Ungeachtet der vorhergehenden Absätze kann eine Vertragspartei, die eine Notifikation nach Absatz 1 vorgenommen hat, von Fall zu Fall durch eine Sondereinfuhrbewilligung die Einfuhr bestimmter Mengen der betreffenden Stoffe oder von Zubereitungen, die derartige Stoffe enthalten, gestatten. Die die Bewilligung ausstellende Behörde des Einfuhrstaates sendet zwei Abschriften der Sondereinfuhrbewilligung unter Angabe von Name und Adresse des Importeurs und des Exporteurs an die zuständige Behörde des Ausfuhrstaates oder der Ausfuhrregion, die daraufhin den Exporteur ermächtigen kann, den Versand vorzunehmen. Eine ordnungsgemäss mit dem Visum der zuständigen Behörde des Ausfuhrstaates oder der Ausfuhrregion versehene Abschrift der Sondereinfuhrbewilligung ist der Sendung beizufügen.
 
-Übereinkommen über psychotrope Stoffe
+###### Art. 14 Besondere Bestimmungen über das Mitführen von psychotropen Substanzen in Ausrüstungen für die erste Hilfe auf Schiffen, <br>in Luftfahrzeugen oder sonstigen öffentlichen Verkehrsmitteln <br>im internationalen Verkehr
 
-0.812.121.02
+<sup>1.</sup> Das Mitführen beschränkter Mengen von Substanzen der Tabelle II, III oder IV, die während der Reise für die Leistung der ersten Hilfe und für dringende Fälle benötigt werden können, auf Schiffen, in Luftfahrzeugen oder andern Transportmitteln im internationalen Verkehr, gilt nicht als Ein‑, Aus‑ oder Durchfuhr im Sinne dieses Übereinkommens.
 
-jedem Erwerb und jeder Abgabe Menge, Datum, Namen des Lieferanten und Empfängers genau ersichtlich sind.
-2. Die Vertragsparteien schreiben vor, dass hinsichtlich der in den Tabellen II und
-III aufgeführten Stoffe die Hersteller, die Grossverteiler, die Importeure und Exporteure in der von jeder Vertragspartei zu bestimmenden Weise Buch führen, so dass
-die hergestellten Mengen sowie bei jedem Erwerb und jeder Abgabe Menge, Datum,
-Namen des Lieferanten und Empfängers genau ersichtlich sind.
-3. Die Vertragsparteien schreiben vor, dass hinsichtlich der in Tabelle II aufgeführten Stoffe die Detailverteiler, Krankenanstalten, Behandlungsstellen und die wissenschaftlichen Institute in der von jeder Vertragspartei zu bestimmenden Weise Buch
-führen, so dass bei jedem Erwerb und jeder Abgabe Menge, Datum, Namen des
-Lieferanten und Empfängers genau ersichtlich sind.
-4. Die Vertragsparteien sorgen durch geeignete Verfahren sowie unter Berücksichtigung der eigenen Berufs- und Handelsgepflogenheiten dafür, dass Angaben über
-Erwerb und Abgabe der in Tabelle III aufgeführten Stoffe durch Detailverteiler,
-Krankenanstalten, Behandlungsstellen und wissenschaftliche Institute ohne Schwierigkeiten eingesehen werden können.
-5. Die Vertragsparteien schreiben vor, dass hinsichtlich der in Tabelle IV aufgeführten Stoffe die Hersteller, Importeure und Exporteure in der von jeder Vertragspartei
-zu bestimmenden Weise Buch führen, so dass die hergestellten, eingeführten und
-ausgeführten Mengen ersichtlich sind.
-6. Die Vertragsparteien schreiben vor, dass die Hersteller der nach Absatz 3 des
-Artikels 3 ausgenommenen Zubereitungen über die Menge jedes zur Herstellung
-einer ausgenommenen Zubereitung verwendeten psychotropen Stoffes sowie über
-Art, Gesamtmenge und erstmalige Abgabe der daraus hergestellten ausgenommenen
-Zubereitung Buch führen.
-7. Die Vertragsparteien sorgen dafür, dass die in diesem Artikel vorgesehenen
-Buchführungen und Angaben, soweit sie für Berichte nach Artikel 16 benötigt
-werden, mindestens zwei Jahre lang aufbewahrt werden.
-Art. 12
+<sup>2.</sup> Der Eintragungsstaat hat geeignete Sicherheitsmassnahmen zu treffen, um zu verhindern, dass die in Absatz 1 bezeichneten Stoffe missbräuchlich verwendet oder unerlaubten Zwecken zugeführt werden. Die Kommission empfiehlt solche Massnahmen nach Rücksprache mit den zuständigen internationalen Organisationen.
 
-Bestimmungen über den internationalen Handel
+<sup>3.</sup> Für die nach den Bestimmungen des Absatzes 1 auf Schiffen, Luftfahrzeugen oder andern öffentlichen internationalen Transportmitteln wie internationalen Eisenbahnzügen und Omnibussen mitgeführten Stoffe gelten die Gesetze, Verordnungen, Erlaubnisse und Lizenzen des Eintragungsstaates, unbeschadet des Rechts der zuständigen örtlichen Behörden, an Bord des Transportmittels Überprüfungen, Inspektionen und andere Kontrollhandlungen durchzuführen. Die Verabreichung dieser Stoffe in dringenden Fällen gilt nicht als Verstoss gegen Bestimmungen des Absatzes 1 von Artikel 9.
 
-1. a)
+###### Art. 15 Inspektionen
 
-Jede Vertragspartei, welche die Ein- oder Ausfuhr der in Tabelle I oder II
-aufgeführten Stoffe zulässt, schreibt eine besondere Ein- oder Ausfuhrgenehmigung vor, die auf einem von der Kommission ausgearbeiteten Formular ausgestellt wird und für jede derartige Ein- oder Ausfuhr vorzulegen ist,
-gleichgültig, ob sie einen oder mehrere Stoffe umfasst.
+Die Vertragsparteien unterhalten ein Inspektionssystem für Hersteller, Exporteure, Importeure sowie Gross‑ und Einzelverteiler psychotroper Stoffe und für medizinische und wissenschaftliche Anstalten, die derartige Stoffe verwenden. Sie sehen Inspektionen der Räumlichkeiten, der Vorräte und Eintragungen vor, die so häufig durchgeführt werden, wie sie es für notwendig erachten.
 
-b)
+###### Art. 16 Von den Vertragsparteien zu erteilende Auskünfte
 
-In dieser Bewilligung sind die internationale abgekürzte Sachbezeichnung
-der Substanz oder, in Ermangelung einer solchen Bezeichnung, die in der
-Tabelle verwendete Bezeichnung des Stoffes, die ein- oder auszuführende
-Menge, die pharmazeutische Form, der Name und die Anschrift des Ein- und
-Ausführenden sowie die Frist, innerhalb welcher die Ein- oder Ausfuhr erfolgen muss, anzugeben. Wird der Stoff in Form einer Zubereitung aus- oder
-eingeführt, so ist deren Name, wenn vorhanden, ebenfalls anzugeben. In der
+<sup>1.</sup>
 
-11
+Die Vertragsparteien erteilen dem Generalsekretär die Auskünfte, welche die Kommission als zur Erfüllung ihrer Aufgaben notwendig anfordert, insbesondere <br>einen Jahresbericht über die Durchführung des Übereinkommens in jedem ihrer Gebiete mit Auskünften über:
 
-0.812.121.02
+- a) wichtige Änderungen in ihren Gesetzen und Verordnungen über psychotrope Stoffe;
+- b) besonders bedeutende Tatsachen im Missbrauch von und im unerlaubten Verkehr mit psychotropen Stoffen auf ihren Hoheitsgebieten.
 
-Therapeutische Substanzen. Medizinisches und Laboratoriumsmaterial
+<sup>2.</sup> Die Vertragsparteien teilen dem Generalsekretär ferner die Namen und Adressen der im Absatz f des Artikels 7, in Artikel 12 und im Absatz 3 des Artikels 13 bezeichneten staatlichen Behörden mit. Der Generalsekretär übermittelt diese Auskünfte allen Vertragsparteien.
 
-Ausfuhrbewilligung sind ferner die Nummer und das Datum des Einfuhrzeugnisses sowie die Behörde, welche dieses ausgestellt hat, anzugeben.
-c)
+<sup>3.</sup>
 
-Vor der Erteilung einer Ausfuhrbewilligung verlangen die Vertragsparteien
-ein von den zuständigen Behörden des Einfuhrstaates oder der Einfuhrregion
-ausgestelltes Einfuhrzeugnis, in dem bescheinigt wird, dass die Einfuhr des
-Stoffes oder der Stoffe genehmigt ist; dieses Einfuhrzeugnis ist durch die
-Person oder das Unternehmen, das um die Ausfuhrbewilligung ersucht, beizubringen.
+Die Vertragsparteien erstatten dem Generalsekretär unverzüglich Bericht über die Fälle von ungesetzlichem Handel mit psychotropen Stoffen und von Beschlagnahme von Stoffen im ungesetzlichen Handel, wenn sie solche Fälle wegen:
 
-d)
-
-Jeder Sendung ist eine Abschrift der Ausfuhrbewilligung beizulegen, und die
-Regierung, welche die Ausfuhrbewilligung ausstellt, übersendet eine Abschrift der Regierung des Einfuhrstaates oder der Einfuhrregion.
-
-e)
-
-Wurde die Einfuhr durchgeführt, so sendet die Regierung des Einfuhrstaates
-oder der Einfuhrregion der Regierung des Ausfuhrstaates oder der Ausfuhrregion die Ausfuhrbewilligung mit einem Vermerk, der die tatsächlich eingeführte Menge bescheinigt, zurück.
-
-2. a)
-
-Die Vertragsparteien schreiben vor, dass die Exporteure für jede Ausfuhr
-von in Tabelle III aufgeführten Stoffen auf einem von der Kommission ausgearbeiteten Formular in dreifacher Ausfertigung eine Erklärung abzugeben
-haben, die folgende Angaben enthält:
-i) den Namen und die Adresse des Exporteurs und des Importeurs;
-ii) die internationale abgekürzte Sachbezeichnung oder, in Ermangelung
-einer solchen, die in der Tabelle verwendete Bezeichnung des Stoffes;
-iii) die Menge des Stoffes und die pharmazeutische Form, in welcher der
-Stoff ausgeführt wird, und, sofern es sich um eine Zubereitung handelt,
-den Namen dieser Zubereitung, wenn ein solcher besteht;
-und
-iv) das Versanddatum.
-
-b)
-
-Die Exporteure reichen den zuständigen Behörden ihres Staates oder ihrer
-Region zwei Exemplare dieser Erklärung ein. Das dritte Exemplar ist der
-Sendung beizufügen.
-
-c)
-
-Die Vertragspartei, aus deren Hoheitsgebiet ein in Tabelle III aufgeführter
-Stoff ausgeführt wurde, sendet so bald als möglich, spätestens jedoch 90 Tage nach dem Versanddatum, ein Exemplar der vom Exporteur eingereichten
-Erklärung als Einschreibesendung mit Empfangsbescheinigung an die zuständigen Behörden des Einfuhrstaates oder der Einfuhrregion.
-
-d)
-
-Die Vertragsparteien können vorschreiben, dass der Importeur nach Empfang der Sendung die dieser beigefügte Ausfertigung mit einem Vermerk
-über die ordnungsgemäss empfangenen Mengen und das Empfangsdatum
-versieht und an die zuständigen Behörden seines Staates oder seiner Region
-sendet.
-
-3. Die in den Tabellen I und II aufgeführten Stoffe sind zusätzlich folgenden Bestimmungen unterstellt:
-
-12
-
-Übereinkommen über psychotrope Stoffe
-
-0.812.121.02
-
-a)
-
-Die Vertragsparteien üben in Freihäfen und Freizonen die gleiche Überwachung und Kontrolle wie in andern Teilen ihres Gebietes aus, wobei sie jedoch strengere Massnahmen anwenden können.
-
-b)
-
-Ausfuhren in Form von Sendungen an eine Bank auf das Konto einer andern
-als der in der Ausfuhrbewilligung angegebenen Person oder an ein Postfach
-sind verboten.
-
-c)
-
-Ausfuhren von Substanzen der Tabelle I in Form von Sendungen an ein
-Zolllager sind verboten. Ausfuhren von Substanzen der Tabelle II in Form
-von Sendungen an ein Zolllager sind verboten, es sei denn, die Regierung
-des Einfuhrstaates bescheinige auf dem Einfuhrzeugnis, welches die eine
-Ausfuhrbewilligung beantragenden Personen oder Unternehmen vorzulegen
-haben, dass sie die Einfuhr der Sendung zur Hinterlegung in einem Zolllager
-genehmigt hat. In diesem Falle ist in der Ausfuhrbewilligung anzugeben,
-dass die Sendung zu diesem Zwecke ausgeführt wird. Für jede Entnahme aus
-dem Zolllager ist eine Erlaubnis der Behörden, denen das Lager untersteht,
-vorzuweisen; ist die Sendung für das Ausland bestimmt, so wird sie einer
-neuen Ausfuhr im Sinne dieses Übereinkommens gleichgestellt.
-
-d)
-
-Sendungen, welche in das Gebiet einer Vertragspartei gelangen oder dieses
-verlassen, ohne von einer Ausfuhrbewilligung begleitet zu sein, werden von
-den zuständigen Behörden zurückgehalten.
-
-e)
-
-Eine Vertragspartei gestattet die Durchfuhr einer Sendung irgendeines dieser
-Stoffe auf ihrem Gebiete in Richtung eines andern Staates nicht, gleichgültig, ob diese Sendung aus dem sie befördernden Fahrzeug ausgeladen wird
-oder nicht, es sei denn, eine Abschrift der für diese Sendung gültigen Ausfuhrbewilligung werde den zuständigen Behörden dieser Vertragspartei vorgelegt.
-
-f)
-
-Die zuständigen Behörden eines Staates oder einer Region, durch welche die
-Durchfuhr einer Sendung dieser Stoffe gestattet wurde, treffen alle notwendigen Massnahmen, um zu verhindern, dass diese Sendung an eine andere
-als die in der sie begleitenden Abschrift der Ausfuhrbewilligung genannte
-Bestimmung gelangt, es sei denn, die Regierung des Durchfuhrstaates oder
-der Durchfuhrregion bewillige diese Bestimmungsänderung. Die Regierung
-dieses Staates oder der Region behandelt jedes Gesuch um eine Bestimmungsänderung als Ausfuhr aus dem Durchfuhrstaat oder der Durchfuhrregion nach dem neuen Bestimmungsstaat oder der Bestimmungsregion. Wird
-die Bestimmungsänderung bewilligt, so gelten die Bestimmungen von Buchstabe e von Absatz 1 auch für das Verhältnis zwischen dem Durchfuhrstaat
-oder der Durchfuhrregion und dem Staate oder der Region, aus dem die
-Sendung ursprünglich ausgeführt wurde.
-
-g)
-
-Ein auf der Durchfuhr oder in einem Zolllager befindlicher Stoff darf keiner
-Behandlung unterzogen werden, welche die Beschaffenheit der Stoffe verändert. Die Verpackung darf nicht ohne Bewilligung der zuständigen Behörden verändert werden.
-
-h)
-
-Die Bestimmungen der Absätze e bis g über die Durchfuhr dieser Stoffe
-durch das Gebiet einer Vertragspartei sind nicht anwendbar, wenn die Sen13
-
-0.812.121.02
-
-Therapeutische Substanzen. Medizinisches und Laboratoriumsmaterial
-
-dung auf dem Luftwege befördert wird und das Luftfahrzeug im Durchfuhrstaat oder der Durchfuhrregion keine Landung vornimmt. Landet das Luftfahrzeug dagegen im Durchfuhrstaat oder der Durchfuhrregion, so finden,
-soweit es die Umstände erfordern, die genannten Bestimmungen Anwendung.
-i)
-
-Art. 13
-
-Die Bestimmungen des vorliegenden Absatzes berühren diejenigen jedes internationalen Vertrages, durch den die von einer Vertragspartei bei der
-Durchfuhr dieser Stoffe ausgeübte Kontrolle eingeschränkt wird, nicht.
-Verbote und Beschränkungen von Aus- und Einfuhr
-
-1. Eine Vertragspartei kann allen andern Vertragsparteien durch Vermittlung des
-Generalsekretärs notifizieren, dass sie die Einfuhr eines oder mehrerer in Tabelle II,
-III oder IV aufgeführter und in der Notifikation angegebener Stoffe in ihren Staat
-oder in eine ihrer Regionen verbietet. In dieser Notifikation hat die Vertragspartei
-den Namen des Stoffes gemäss Tabelle II, III oder IV anzugeben.
-2. Ist einer Vertragspartei ein Verbot nach Absatz 1 notifiziert worden, so trifft sie
-die erforderlichen Massnahmen, damit keiner der in der Notifikation angegebenen
-Stoffe nach dem Staat oder einer der Regionen der Vertragspartei, welche die Notifikation vorgenommen hat, ausgeführt wird.
-3. Ungeachtet der vorhergehenden Absätze kann eine Vertragspartei, die eine Notifikation nach Absatz 1 vorgenommen hat, von Fall zu Fall durch eine Sondereinfuhrbewilligung die Einfuhr bestimmter Mengen der betreffenden Stoffe oder von
-Zubereitungen, die derartige Stoffe enthalten, gestatten. Die die Bewilligung ausstellende Behörde des Einfuhrstaates sendet zwei Abschriften der Sondereinfuhrbewilligung unter Angabe von Name und Adresse des Importeurs und des Exporteurs an
-die zuständige Behörde des Ausfuhrstaates oder der Ausfuhrregion, die daraufhin
-den Exporteur ermächtigen kann, den Versand vorzunehmen. Eine ordnungsgemäss
-mit dem Visum der zuständigen Behörde des Ausfuhrstaates oder der Ausfuhrregion
-versehene Abschrift der Sondereinfuhrbewilligung ist der Sendung beizufügen.
-Art. 14
-
-Besondere Bestimmungen über das Mitführen von psychotropen
-Substanzen in Ausrüstungen für die erste Hilfe auf Schiffen,
-in Luftfahrzeugen oder sonstigen öffentlichen Verkehrsmitteln
-im internationalen Verkehr
-
-1. Das Mitführen beschränkter Mengen von Substanzen der Tabelle II, III oder IV,
-die während der Reise für die Leistung der ersten Hilfe und für dringende Fälle
-benötigt werden können, auf Schiffen, in Luftfahrzeugen oder andern Transportmitteln im internationalen Verkehr, gilt nicht als Ein-, Aus- oder Durchfuhr im Sinne
-dieses Übereinkommens.
-2. Der Eintragungsstaat hat geeignete Sicherheitsmassnahmen zu treffen, um zu
-verhindern, dass die in Absatz 1 bezeichneten Stoffe missbräuchlich verwendet oder
-unerlaubten Zwecken zugeführt werden. Die Kommission empfiehlt solche Massnahmen nach Rücksprache mit den zuständigen internationalen Organisationen.
-
-14
-
-Übereinkommen über psychotrope Stoffe
-
-0.812.121.02
-
-3. Für die nach den Bestimmungen des Absatzes 1 auf Schiffen, Luftfahrzeugen
-oder andern öffentlichen internationalen Transportmitteln wie internationalen Eisenbahnzügen und Omnibussen mitgeführten Stoffe gelten die Gesetze, Verordnungen,
-Erlaubnisse und Lizenzen des Eintragungsstaates, unbeschadet des Rechts der zuständigen örtlichen Behörden, an Bord des Transportmittels Überprüfungen, Inspektionen und andere Kontrollhandlungen durchzuführen. Die Verabreichung dieser
-Stoffe in dringenden Fällen gilt nicht als Verstoss gegen Bestimmungen des Absatzes 1 von Artikel 9.
-Art. 15
-
-Inspektionen
-
-Die Vertragsparteien unterhalten ein Inspektionssystem für Hersteller, Exporteure,
-Importeure sowie Gross- und Einzelverteiler psychotroper Stoffe und für medizinische und wissenschaftliche Anstalten, die derartige Stoffe verwenden. Sie sehen
-Inspektionen der Räumlichkeiten, der Vorräte und Eintragungen vor, die so häufig
-durchgeführt werden, wie sie es für notwendig erachten.
-Art. 16
-
-Von den Vertragsparteien zu erteilende Auskünfte
-
-1. Die Vertragsparteien erteilen dem Generalsekretär die Auskünfte, welche die
-Kommission als zur Erfüllung ihrer Aufgaben notwendig anfordert, insbesondere
-einen Jahresbericht über die Durchführung des Übereinkommens in jedem ihrer
-Gebiete mit Auskünften über:
-a)
-
-wichtige Änderungen in ihren Gesetzen und Verordnungen über psychotrope
-Stoffe;
-
-b)
-
-besonders bedeutende Tatsachen im Missbrauch von und im unerlaubten
-Verkehr mit psychotropen Stoffen auf ihren Hoheitsgebieten.
-
-2. Die Vertragsparteien teilen dem Generalsekretär ferner die Namen und Adressen
-der im Absatz f des Artikels 7, in Artikel 12 und im Absatz 3 des Artikels 13 bezeichneten staatlichen Behörden mit. Der Generalsekretär übermittelt diese Auskünfte allen Vertragsparteien.
-3. Die Vertragsparteien erstatten dem Generalsekretär unverzüglich Bericht über die
-Fälle von ungesetzlichem Handel mit psychotropen Stoffen und von Beschlagnahme
-von Stoffen im ungesetzlichen Handel, wenn sie solche Fälle wegen
-a)
-
-der Aufdeckung neuer Entwicklungen,
-
-b)
-
-der betroffenen Mengen,
-
-c)
-
-des Hinweises auf Nachschubquellen oder
-
-d)
-
-der von den am ungesetzlichen Handel beteiligten angewendeten Methoden
-für wichtig halten.
+- a) der Aufdeckung neuer Entwicklungen,
+- b) der betroffenen Mengen,
+- c) des Hinweises auf Nachschubquellen oder
+- d) der von den am ungesetzlichen Handel beteiligten angewendeten Methoden für wichtig halten.
 
 Abschriften des Berichtes werden nach Absatz b des Artikels 21 übermittelt.
-4. Die Vertragsparteien liefern dem Organ auf Formularen, die dieses vorschreibt,
-jährlich statistische Berichte. Diese Berichte haben zu enthalten:
 
-15
+<sup>4.</sup>
 
-0.812.121.02
+Die Vertragsparteien liefern dem Organ auf Formularen, die dieses vorschreibt, jährlich statistische Berichte. Diese Berichte haben zu enthalten:
 
-Therapeutische Substanzen. Medizinisches und Laboratoriumsmaterial
+- a) hinsichtlich jedes in den Tabellen I und II aufgeführten Stoffes Angaben über die hergestellten, nach jedem Staat oder jeder Region ausgeführten und von dort eingeführten Mengen sowie die Vorräte der Hersteller;
+- b) hinsichtlich jedes in den Tabellen III und IV aufgeführten Stoffes Angaben über die hergestellten Mengen sowie die aus‑ und eingeführten Gesamtmengen;
+- c) hinsichtlich jedes in den Tabellen II und III aufgeführten Stoffes Angaben über die zur Herstellung ausgenommener Zubereitungen verwendeten Mengen und
+- d) hinsichtlich jedes in andern als in Tabelle I aufgeführten Stoffes Angaben über die nach den Bestimmungen des Absatzes b des Artikels 4 für industrielle Zwecke verwendeten Mengen.
 
-a)
+Die unter den Absätzen a und b bezeichneten hergestellten Mengen umfassen nicht die Mengen der hergestellten Zubereitungen.
 
-hinsichtlich jedes in den Tabellen I und II aufgeführten Stoffes Angaben über die hergestellten, nach jedem Staat oder jeder Region ausgeführten und
-von dort eingeführten Mengen sowie die Vorräte der Hersteller;
+<sup>5.</sup> Eine Vertragspartei legt dem Organ auf Verlangen zusätzliche statistische Auskünfte für künftige Zeiträume über die Mengen eines bestimmten in den Tabellen III und IV aufgeführten Stoffes vor, die nach jedem Staat oder jeder Region ausgeführt oder von dort eingeführt werden. Diese Vertragspartei kann verlangen, dass das Organ sowohl sein Ersuchen um Auskünfte als auch die nach diesem Absatz vorgelegten Auskünfte vertraulich behandelt.
 
-b)
+<sup>6.</sup> Die Vertragsparteien stellen die in den Absätzen 1 und 4 genannten Auskünfte in einer Weise und innerhalb einer Frist zur Verfügung, die von der Kommission oder dem Organ bestimmt werden.
 
-hinsichtlich jedes in den Tabellen III und IV aufgeführten Stoffes Angaben
-über die hergestellten Mengen sowie die aus- und eingeführten Gesamtmengen;
+###### Art. 17 Aufgaben der Kommission
 
-c)
+<sup>1.</sup> Die Kommission kann alle Fragen prüfen, die sich auf die Ziele dieses Übereinkommens und die Durchführung seiner Bestimmungen beziehen; sie kann entsprechende Empfehlungen abgeben.
 
-hinsichtlich jedes in den Tabellen II und III aufgeführten Stoffes Angaben
-über die zur Herstellung ausgenommener Zubereitungen verwendeten Mengen und
+<sup>2.</sup> Beschlüsse der Kommission aufgrund der Artikel 2 und 3 bedürfen der Zweidrittelsmehrheit ihrer Mitglieder.
 
-d)
+###### Art. 18 Berichte des Organs
 
-hinsichtlich jedes in andern als in Tabelle I aufgeführten Stoffes Angaben
-über die nach den Bestimmungen des Absatzes b des Artikels 4 für industrielle Zwecke verwendeten Mengen.
+<sup>1.</sup> Das Organ erstellt jährlich Berichte über seine Arbeit, die eine Auswertung der ihm vorliegenden statistischen Angaben und geeignetenfalls eine Darlegung der allfälligen von den Regierungen gelieferten oder verlangten Erläuterungen enthalten sowie irgendwelche Bemerkungen und Empfehlungen, die das Organ zu machen wünscht. Das Organ kann ebenfalls alle zusätzlichen Berichte, die es für notwendig hält, abgeben. Die Berichte sind dem Rat durch die Vermittlung der Kommission vorzulegen, die befugt ist, ihr gut scheinende Bemerkungen dazu anzubringen.
 
-Die unter den Absätzen a und b bezeichneten hergestellten Mengen umfassen nicht
-die Mengen der hergestellten Zubereitungen.
-5. Eine Vertragspartei legt dem Organ auf Verlangen zusätzliche statistische Auskünfte für künftige Zeiträume über die Mengen eines bestimmten in den Tabellen III
-und IV aufgeführten Stoffes vor, die nach jedem Staat oder jeder Region ausgeführt
-oder von dort eingeführt werden. Diese Vertragspartei kann verlangen, dass das
-Organ sowohl sein Ersuchen um Auskünfte als auch die nach diesem Absatz vorgelegten Auskünfte vertraulich behandelt.
-6. Die Vertragsparteien stellen die in den Absätzen 1 und 4 genannten Auskünfte in
-einer Weise und innerhalb einer Frist zur Verfügung, die von der Kommission oder
-dem Organ bestimmt werden.
-Art. 17
+<sup>2.</sup> Die Berichte sind den Vertragsparteien mitzuteilen und sodann vom Generalsekretär zu veröffentlichen. Die Vertragsparteien gestatten die unbeschränkte Verbreitung dieser Berichte.
 
-Aufgaben der Kommission
+###### Art. 19 Vom Organ zur Durchführung der Bestimmungen <br>des Übereinkommens zu treffende Massnahmen
 
-1. Die Kommission kann alle Fragen prüfen, die sich auf die Ziele dieses Übereinkommens und die Durchführung seiner Bestimmungen beziehen; sie kann entsprechende Empfehlungen abgeben.
-2. Beschlüsse der Kommission aufgrund der Artikel 2 und 3 bedürfen der Zweidrittelsmehrheit ihrer Mitglieder.
-Art. 18
+- 1. a) Hat das Organ nach Prüfung der ihm von den Regierungen oder von Organen der Vereinten Nationen mitgeteilten Auskünfte Grund zur Annahme, dass die Ziele dieses Übereinkommens in schwerwiegender Weise gefährdet sind, weil ein Staat oder eine Region dessen Bestimmungen nicht durchführt, so ist es berechtigt, bei der Regierung des betreffenden Staates oder der Region Erklärungen einzuholen. Unter Vorbehalt des dem Organ gemäss dem nachfolgenden Absatz c zustehenden Rechts, die Vertragsparteien, den Rat und die Kommission auf die Frage aufmerksam zu machen, behandelt es ein Ersuchen um Auskunft oder eine aufgrund des vorliegenden Absatzes abgegebene Erklärung einer Regierung als vertraulich.
+- b) Nachdem es gemäss dem vorstehenden Buchstabe a vorgegangen ist, und, wenn es dies als notwendig betrachtet, kann das Organ die betreffende Regierung auffordern, die unter den gegebenen Umständen zur Durchführung der Bestimmungen dieses Übereinkommens erforderlichen Abhilfemassnahmen zu treffen.
+- c) Stellt das Organ fest, dass die betreffende Regierung auf ein Ersuchen gemäss Buchstabe a keine zufrieden stellenden Erklärungen abgegeben oder nach Aufforderung gemäss Buchstabe b keine Abhilfemassnahmen getroffen hat, so kann es die Vertragsparteien, den Rat und die Kommission auf die Frage aufmerksam machen.
 
-Berichte des Organs
+<sup>2.</sup> Macht das Organ die Vertragsparteien, den Rat und die Kommission gemäss Buchstabe c des Absatzes 1 auf eine Angelegenheit aufmerksam, so kann es, wenn es diese Massnahme als notwendig erachtet, den Vertragsparteien empfehlen, die Ausfuhr von psychotropen Stoffen nach diesem Staate oder der betreffenden Region oder die Einfuhr von psychotropen Stoffen aus dem betreffenden Staate oder der Region oder gleichzeitig Aus‑ und Einfuhr entweder für eine bestimmte Zeit oder bis zu dem Zeitpunkt, in dem das Organ die Lage in diesem Staate oder dieser Region als zufrieden stellend betrachtet, zu unterbinden. Der betroffene Staat hat das Recht, die Angelegenheit vor den Rat zu bringen.
 
-1. Das Organ erstellt jährlich Berichte über seine Arbeit, die eine Auswertung der
-ihm vorliegenden statistischen Angaben und geeignetenfalls eine Darlegung der
-allfälligen von den Regierungen gelieferten oder verlangten Erläuterungen enthalten
-sowie irgendwelche Bemerkungen und Empfehlungen, die das Organ zu machen
-wünscht. Das Organ kann ebenfalls alle zusätzlichen Berichte, die es für notwendig
-hält, abgeben. Die Berichte sind dem Rat durch die Vermittlung der Kommission
-vorzulegen, die befugt ist, ihr gut scheinende Bemerkungen dazu anzubringen.
-2. Die Berichte sind den Vertragsparteien mitzuteilen und sodann vom Generalsekretär zu veröffentlichen. Die Vertragsparteien gestatten die unbeschränkte Verbreitung dieser Berichte.
+<sup>3.</sup> Das Organ ist berechtigt, über jede unter die Bestimmungen dieses Artikels fallende Angelegenheit einen Bericht zu veröffentlichen und dem Rat zu übermitteln, der ihn an alle Vertragsparteien weiterleitet. Veröffentlicht das Organ im Bericht <br>einen aufgrund dieses Artikels gefassten Beschluss oder auf den Beschluss bezügliche Angaben, so hat es auf Verlangen der betroffenen Regierung auch deren Auffassung zu veröffentlichen.
 
-16
+<sup>4.</sup> Wurde ein aufgrund des vorliegenden Artikels veröffentlichter Beschluss des Organs nicht einstimmig gefasst, so ist auch die Auffassung der Minderheit wiederzugeben.
 
-Übereinkommen über psychotrope Stoffe
+<sup>5.</sup> Jeder Staat wird eingeladen, sich an den Sitzungen des Organs vertreten zu lassen, an denen eine ihn unmittelbar interessierende Frage aufgrund dieses Artikels behandelt wird.
 
-Art. 19
+<sup>6.</sup> Die gemäss den Bestimmungen dieses Artikels vom Organ gefassten Beschlüsse bedürfen der Zweidrittelsmehrheit der Gesamtzahl aller seiner Mitglieder.
 
-0.812.121.02
+<sup>7.</sup> Die Bestimmungen der oben aufgeführten Absätze finden auch Anwendung, wenn das Organ Grund zur Annahme hat, dass die Ziele dieses Übereinkommens infolge eines von einer Vertragspartei nach Absatz 7 des Artikels 2 gefassten Beschlusses ernstlich gefährdet sind.
 
-Vom Organ zur Durchführung der Bestimmungen
-des Übereinkommens zu treffende Massnahmen
+###### Art. 20 Massnahmen gegen den Missbrauch psychotroper Stoffe
 
-1. a)
+<sup>1.</sup> Die Vertragsparteien treffen alle geeigneten Massnahmen zur Verhütung des Missbrauchs psychotroper Stoffe und zur raschen Erkennung sowie Behandlung, Erziehung, Nachbehandlung, Rehabilitierung und sozialen Wiedereingliederung der betroffenen Personen; sie koordinieren ihre diesbezüglichen Bemühungen.
 
-Hat das Organ nach Prüfung der ihm von den Regierungen oder von Organen der Vereinten Nationen mitgeteilten Auskünfte Grund zur Annahme,
-dass die Ziele dieses Übereinkommens in schwerwiegender Weise gefährdet
-sind, weil ein Staat oder eine Region dessen Bestimmungen nicht durchführt,
-so ist es berechtigt, bei der Regierung des betreffenden Staates oder der Region Erklärungen einzuholen. Unter Vorbehalt des dem Organ gemäss dem
-nachfolgenden Absatz c zustehenden Rechts, die Vertragsparteien, den Rat
-und die Kommission auf die Frage aufmerksam zu machen, behandelt es ein
-Ersuchen um Auskunft oder eine aufgrund des vorliegenden Absatzes abgegebene Erklärung einer Regierung als vertraulich.
+<sup>2.</sup> Die Vertragsparteien fördern soweit als möglich die Ausbildung von Personal für die Behandlung, die Nachbehandlung, die Rehabilitierung und soziale Wiedereingliederung von Personen, die psychotrope Stoffe missbrauchen.
 
-b)
+<sup>3.</sup> Die Vertragsparteien helfen Personen, die dies in der Ausübung ihres Berufes benötigen, sich Kenntnisse über die Probleme des Missbrauchs psychotroper Stoffe und seiner Verhütung anzueignen und fördern diese Kenntnis auch in der Öffentlichkeit, wenn die Gefahr besteht, dass sich der Missbrauch dieser Stoffe sehr stark ausbreitet.
 
-Nachdem es gemäss dem vorstehenden Buchstabe a vorgegangen ist, und,
-wenn es dies als notwendig betrachtet, kann das Organ die betreffende Regierung auffordern, die unter den gegebenen Umständen zur Durchführung
-der Bestimmungen dieses Übereinkommens erforderlichen Abhilfemassnahmen zu treffen.
+###### Art. 21 Bekämpfung des unerlaubten Handels
 
-c)
+Unter gebührender Berücksichtigung ihrer Verfassungs‑, Rechts‑ und Verwaltungsordnungen werden die Vertragsparteien:
 
-Stellt das Organ fest, dass die betreffende Regierung auf ein Ersuchen gemäss Buchstabe a keine zufrieden stellenden Erklärungen abgegeben oder
-nach Aufforderung gemäss Buchstabe b keine Abhilfemassnahmen getroffen
-hat, so kann es die Vertragsparteien, den Rat und die Kommission auf die
-Frage aufmerksam machen.
+- a) innerstaatlich dafür besorgt sein, dass die Massnahmen zur Verhütung und Unterdrückung des unerlaubten Handels aufeinander abgestimmt werden; zu diesem Zweck können sie mit Vorteil eine für diese Koordination zuständige Stelle bestimmen;
+- b) einander bei der Bekämpfung des unerlaubten Handels mit psychotropen Stoffen unterstützen und insbesondere den andern unmittelbar betroffenen Vertragsparteien umgehend auf diplomatischem Wege oder über die von den Vertragsparteien dafür bestimmten zuständigen Stellen eine Abschrift jedes nach Artikel 16 an den Generalsekretär gerichteten Berichtes im Zusammenhang mit der Aufdeckung eines Falles von unerlaubtem Handel oder einer Beschlagnahme übermitteln;
+- c) miteinander und mit den zuständigen internationalen Organisationen, deren Mitglieder sie sind, eng zusammenarbeiten, um den Kampf gegen den unerlaubten Verkehr koordiniert zu führen;
+- d) dafür sorgen, dass die internationale Zusammenarbeit zwischen den zuständigen Stellen sich rasch abspielt, und
+- e) sich vergewissern, dass Verfahrensschriftstücke, die zum Zweck von Gerichtsverfahren zwischenstaatlich übermittelt werden, den von den Vertragsparteien bezeichneten Amtsstellen rasch zugeleitet werden; diese Bestimmung berührt nicht das Recht einer Vertragspartei zu verlangen, dass ihr Verfahrensschriftstücke auf diplomatischem Wege zu übermitteln seien.
 
-2. Macht das Organ die Vertragsparteien, den Rat und die Kommission gemäss
-Buchstabe c des Absatzes 1 auf eine Angelegenheit aufmerksam, so kann es, wenn
-es diese Massnahme als notwendig erachtet, den Vertragsparteien empfehlen, die
-Ausfuhr von psychotropen Stoffen nach diesem Staate oder der betreffenden Region
-oder die Einfuhr von psychotropen Stoffen aus dem betreffenden Staate oder der
-Region oder gleichzeitig Aus- und Einfuhr entweder für eine bestimmte Zeit oder bis
-zu dem Zeitpunkt, in dem das Organ die Lage in diesem Staate oder dieser Region
-als zufrieden stellend betrachtet, zu unterbinden. Der betroffene Staat hat das Recht,
-die Angelegenheit vor den Rat zu bringen.
-3. Das Organ ist berechtigt, über jede unter die Bestimmungen dieses Artikels
-fallende Angelegenheit einen Bericht zu veröffentlichen und dem Rat zu übermitteln, der ihn an alle Vertragsparteien weiterleitet. Veröffentlicht das Organ im Bericht
-einen aufgrund dieses Artikels gefassten Beschluss oder auf den Beschluss bezügliche Angaben, so hat es auf Verlangen der betroffenen Regierung auch deren Auffassung zu veröffentlichen.
-4. Wurde ein aufgrund des vorliegenden Artikels veröffentlichter Beschluss des
-Organs nicht einstimmig gefasst, so ist auch die Auffassung der Minderheit wiederzugeben.
-5. Jeder Staat wird eingeladen, sich an den Sitzungen des Organs vertreten zu lassen, an denen eine ihn unmittelbar interessierende Frage aufgrund dieses Artikels
-behandelt wird.
+###### Art. 22 Strafbestimmungen
 
-17
+- 1. a) Unter Vorbehalt ihrer verfassungsrechtlichen Bestimmungen behandelt jede Vertragspartei eine gegen ein aufgrund ihrer Verpflichtungen nach diesem Übereinkommen erlassenes Gesetz oder eine Verordnung verstossende Handlung, die vorsätzlich begangen wurde, als strafbare Widerhandlung; sie wird die notwendigen Massnahmen ergreifen, damit schwere Widerhandlungen angemessen geahndet werden, z. B. mit Gefängnis oder einer andern Art des Freiheitsentzuges.
+- b) Wenn Personen, die psychotrope Substanzen missbrauchen, derartige Widerhandlungen begangen haben, können die Vertragsparteien ungeachtet der Bestimmungen des vorhergehenden Absatzes entweder an Stelle der Verurteilung oder der Bestrafung oder zusätzlich zu dieser vorsehen, dass diese Personen sich Massnahmen der Behandlung, der Erziehung, der Nachbehandlung, der Rehabilitierung und sozialen Wiedereingliederung nach Absatz 1 in Artikel 20 zu unterziehen haben.
 
-0.812.121.02
+<sup>2.</sup>
 
-Therapeutische Substanzen. Medizinisches und Laboratoriumsmaterial
+Unter Vorbehalt der verfassungsrechtlichen Bestimmungen, der Rechtsordnung und der nationalen Gesetzgebung jeder Vertragspartei:
 
-6. Die gemäss den Bestimmungen dieses Artikels vom Organ gefassten Beschlüsse
-bedürfen der Zweidrittelsmehrheit der Gesamtzahl aller seiner Mitglieder.
-7. Die Bestimmungen der oben aufgeführten Absätze finden auch Anwendung,
-wenn das Organ Grund zur Annahme hat, dass die Ziele dieses Übereinkommens
-infolge eines von einer Vertragspartei nach Absatz 7 des Artikels 2 gefassten Beschlusses ernstlich gefährdet sind.
-Art. 20
+- a) i) wird jede einzelne einer Reihe zusammenhängender Handlungen, die Widerhandlungen nach Absatz 1 darstellen und in verschiedenen Staaten begangen worden sind, als selbständige Widerhandlung angesehen;
+  - ii) werden die vorsätzliche Teilnahme an einer dieser Widerhandlungen, die Vereinigung oder Abmachung zu ihrer Begehung oder der Versuch ihrer Begehung sowie die vorsätzlich begangenen Vorbereitungshandlungen und Finanzoperationen im Zusammenhang mit den in diesem Artikel bezeichneten Widerhandlungen als mit Strafen im Sinne des Absatzes 1 bedrohte Widerhandlungen angesehen;
+  - iii) werden im Ausland ausgesprochene Verurteilungen wegen solcher Widerhandlungen bei der Feststellung des Rückfalls miteinbezogen; und
+  - iv) werden die oben erwähnten schweren Widerhandlungen, gleichgültig, ob sie von eigenen Staatsangehörigen oder Ausländern begangen wurden, von der Vertragspartei belangt, in deren Gebiet die Widerhandlung begangen wurde, oder von der Vertragspartei, in deren Gebiet der Täter sich aufhält, sofern dessen Auslieferung aufgrund der Gesetzgebung der Vertragspartei, an die das Gesuch gerichtet wurde, nicht vereinbar ist und sofern der betreffende Täter noch nicht belangt und verurteilt worden ist.
+- b) Es ist wünschenswert, dass die in Absatz 1 und im Teil ii des Buchstabens a von Absatz 2 bezeichneten Widerhandlungen in jedem bestehenden oder abzuschliessenden Auslieferungsvertrag zwischen Vertragsparteien und auch von den Vertragsparteien, welche die Auslieferung nicht vom Bestehen eines Vertrages oder von der Gegenseitigkeit abhängig machen, als Auslieferungsfall angesehen werden, wobei jedoch gilt, dass die Auslieferung im Einklang mit der Gesetzgebung der Vertragspartei bewilligt wird, an die das Auslieferungsgesuch gerichtet ist, und dass diese berechtigt ist, die Festnahme des Täters zu verweigern oder die Auslieferung abzulehnen, wenn die zuständigen Behörden die Widerhandlung als nicht schwerwiegend genug ansehen.
 
-Massnahmen gegen den Missbrauch psychotroper Stoffe
+<sup>3.</sup> Alle psychotropen oder sonstigen Stoffe sowie alle Gegenstände, die zu einer Widerhandlung im Sinne der Absätze 1 und 2 verwendet wurden oder dafür bestimmt waren, können beschlagnahmt und eingezogen werden.
 
-1. Die Vertragsparteien treffen alle geeigneten Massnahmen zur Verhütung des
-Missbrauchs psychotroper Stoffe und zur raschen Erkennung sowie Behandlung,
-Erziehung, Nachbehandlung, Rehabilitierung und sozialen Wiedereingliederung der
-betroffenen Personen; sie koordinieren ihre diesbezüglichen Bemühungen.
-2. Die Vertragsparteien fördern soweit als möglich die Ausbildung von Personal für
-die Behandlung, die Nachbehandlung, die Rehabilitierung und soziale Wiedereingliederung von Personen, die psychotrope Stoffe missbrauchen.
-3. Die Vertragsparteien helfen Personen, die dies in der Ausübung ihres Berufes
-benötigen, sich Kenntnisse über die Probleme des Missbrauchs psychotroper Stoffe
-und seiner Verhütung anzueignen und fördern diese Kenntnis auch in der Öffentlichkeit, wenn die Gefahr besteht, dass sich der Missbrauch dieser Stoffe sehr stark
-ausbreitet.
-Art. 21
+<sup>4.</sup> Keine Bestimmung dieses Artikels beeinträchtigt die in der nationalen Gesetzgebung einer Vertragspartei enthaltenen Bestimmungen über die Zuständigkeit.
 
-Bekämpfung des unerlaubten Handels
+<sup>5.</sup> Keine Bestimmung dieses Artikels beeinträchtigt den Grundsatz, dass die darin bezeichneten Widerhandlungen im Einklang mit der nationalen Gesetzgebung einer Vertragspartei definiert, verfolgt und geahndet werden soll.
 
-Unter gebührender Berücksichtigung ihrer Verfassungs-, Rechts- und Verwaltungsordnungen werden die Vertragsparteien:
+###### Art. 23 Anwendung strengerer Kontrollmassnahmen als der <br>im Übereinkommen vorgeschriebenen
 
-18
+Die Vertragsparteien können strengere oder schärfere Kontrollmassnahmen ergreifen als in diesem Übereinkommen vorgesehen, soweit dies nach ihrer Ansicht zum Schutze der Volksgesundheit und des öffentlichen Wohls wünschenswert oder notwendig ist.
 
-a)
+###### Art. 24 Den internationalen Organen bei der Durchführung <br>der Bestimmungen dieses Übereinkommens entstehende Kosten
 
-innerstaatlich dafür besorgt sein, dass die Massnahmen zur Verhütung und
-Unterdrückung des unerlaubten Handels aufeinander abgestimmt werden; zu
-diesem Zweck können sie mit Vorteil eine für diese Koordination zuständige
-Stelle bestimmen;
+Die Kosten, die der Kommission und dem Organ bei der Durchführung ihrer Aufgaben aufgrund dieses Übereinkommens entstehen, werden unter den von der Generalversammlung beschlossenen Bedingungen von der Organisation der Vereinten Nationen getragen. Die Vertragsparteien, die nicht Mitglieder der Organisation der Vereinten Nationen sind, beteiligen sich an diesen Kosten mit Beträgen, welche die Generalversammlung für angemessen erachtet und in regelmässigen Abständen nach Rücksprache mit den Regierungen dieser Vertragsparteien festsetzt.
 
-b)
+###### Art. 25 Verfahren für die Zulassung, die Unterzeichnung, die Ratifizierung und den Beitritt
 
-einander bei der Bekämpfung des unerlaubten Handels mit psychotropen
-Stoffen unterstützen und insbesondere den andern unmittelbar betroffenen
-Vertragsparteien umgehend auf diplomatischem Wege oder über die von den
-Vertragsparteien dafür bestimmten zuständigen Stellen eine Abschrift jedes
-nach Artikel 16 an den Generalsekretär gerichteten Berichtes im Zusammenhang mit der Aufdeckung eines Falles von unerlaubtem Handel oder einer
-Beschlagnahme übermitteln;
+<sup>1.</sup>
 
-c)
+Die Mitgliedstaaten der Organisation der Vereinten Nationen, die Nichtmitgliedstaaten der Organisation der Vereinten Nationen, die Mitglieder einer Spezialorganisation der Vereinten Nationen oder der Internationalen Atomenergie‑Organisation oder die Vertragsparteien des Statutes des Internationalen Gerichtshofes sind, sowie alle andern vom Rat eingeladenen Staaten können Vertragsparteien dieses Übereinkommens werden:
 
-miteinander und mit den zuständigen internationalen Organisationen, deren
-Mitglieder sie sind, eng zusammenarbeiten, um den Kampf gegen den unerlaubten Verkehr koordiniert zu führen;
+- a) indem sie es unterzeichnen oder
+- b) indem sie es ratifizieren, nachdem sie es unter Ratifikationsvorbehalt unterzeichnet haben, oder
+- c) indem sie ihm beitreten.
 
-d)
+<sup>2.</sup> Das vorliegende Übereinkommen liegt bis und mit 1. Januar 1972 zur Unterzeichnung auf. Danach liegt es zum Beitritt auf.
 
-dafür sorgen, dass die internationale Zusammenarbeit zwischen den zuständigen Stellen sich rasch abspielt, und
+<sup>3.</sup> Die Ratifikations‑ oder Beitrittsurkunden sind beim Generalsekretär zu hinterlegen.
 
-e)
+###### Art. 26 Inkrafttreten
 
-sich vergewissern, dass Verfahrensschriftstücke, die zum Zweck von Gerichtsverfahren zwischenstaatlich übermittelt werden, den von den Vertragsparteien bezeichneten Amtsstellen rasch zugeleitet werden; diese Bestim-
+<sup>1.</sup> Das vorliegende Übereinkommen tritt 90 Tage, nachdem 40 der in Absatz 1 des Artikels 25 genannten Staaten es ohne Ratifikationsvorbehalt unterzeichnet oder ihre Ratifikations‑ oder Beitrittsurkunden hinterlegt haben, in Kraft.
 
-Übereinkommen über psychotrope Stoffe
+<sup>2.</sup> Für jeden andern Staat, der es nach der letzten Unterzeichnung oder Hinterlegung nach Absatz 1 ohne Ratifikationsvorbehalt unterzeichnet oder eine Ratifikations‑ oder Beitrittsurkunde hinterlegt, tritt das vorliegende Übereinkommen 90 Tage nach dem Datum der Unterzeichnung oder der Hinterlegung seiner Ratifikations‑ oder Beitrittsurkunde in Kraft.
 
-0.812.121.02
+###### Art. 27 Territoriale Anwendung
 
-mung berührt nicht das Recht einer Vertragspartei zu verlangen, dass ihr
-Verfahrensschriftstücke auf diplomatischem Wege zu übermitteln seien.
-Art. 22
+Das vorliegende Übereinkommen findet auf alle Gebiete ausserhalb des Mutterlandes Anwendung, die eine Vertragspartei auf internationaler Ebene vertritt, ausgenommen dann, wenn die vorherige Zustimmung eines solchen Gebietes nach der Verfassung der Vertragspartei oder des betreffenden Gebietes oder gemäss Gewohnheitsrecht erforderlich ist. In diesem Fall wird sich die Vertragspartei bemühen, die notwendige Zustimmung des Gebietes möglichst bald zu erlangen und nach deren Erhalt dies dem Generalsekretär zu notifizieren. Das vorliegende Übereinkommen ist auf das Gebiet oder die Gebiete, die in der Notifikation erwähnt sind, vom Tage an anwendbar, an dem diese vom Generalsekretär empfangen wurde. In den Fällen, in denen keine vorhergehende Zustimmung des ausserhalb des Mutterlandes liegenden Gebietes notwendig ist, hat die betreffende Vertragspartei bei der Unterzeichnung, der Ratifizierung oder beim Beitritt das oder die Gebiete ausserhalb des Mutterlandes zu bezeichnen, auf welche das vorliegende Übereinkommen anwendbar ist.
 
-Strafbestimmungen
+###### Art. 28 Regionen im Sinne dieses Übereinkommens
 
-1. a)
+<sup>1.</sup> Jede Vertragspartei kann dem Generalsekretär notifizieren, dass ihr Gebiet im Sinne dieses Übereinkommens in zwei oder mehrere Regionen aufgeteilt ist oder dass zwei oder mehrere ihrer Regionen eine einzige Region bilden.
 
-Unter Vorbehalt ihrer verfassungsrechtlichen Bestimmungen behandelt jede
-Vertragspartei eine gegen ein aufgrund ihrer Verpflichtungen nach diesem
-Übereinkommen erlassenes Gesetz oder eine Verordnung verstossende
-Handlung, die vorsätzlich begangen wurde, als strafbare Widerhandlung; sie
-wird die notwendigen Massnahmen ergreifen, damit schwere Widerhandlungen angemessen geahndet werden, z. B. mit Gefängnis oder einer andern Art
-des Freiheitsentzuges.
+<sup>2.</sup> Zwei oder mehrere Vertragsparteien können dem Generalsekretär notifizieren, dass sie aufgrund einer untereinander errichteten Zollunion eine einzige Region im Sinne dieses Übereinkommens bilden.
 
-b)
+<sup>3.</sup> Jede aufgrund von Absatz 1 oder 2 erstattete Notifikation wird am 1. Januar des auf das Jahr der Notifizierung folgenden Jahres wirksam.
 
-Wenn Personen, die psychotrope Substanzen missbrauchen, derartige Widerhandlungen begangen haben, können die Vertragsparteien ungeachtet der
-Bestimmungen des vorhergehenden Absatzes entweder an Stelle der Verurteilung oder der Bestrafung oder zusätzlich zu dieser vorsehen, dass diese
-Personen sich Massnahmen der Behandlung, der Erziehung, der Nachbehandlung, der Rehabilitierung und sozialen Wiedereingliederung nach Absatz 1 in Artikel 20 zu unterziehen haben.
+###### Art. 29 Kündigung
 
-2. Unter Vorbehalt der verfassungsrechtlichen Bestimmungen, der Rechtsordnung
-und der nationalen Gesetzgebung jeder Vertragspartei:
-a)
+<sup>1.</sup> Nach Ablauf von zwei Jahren nach Inkrafttreten des vorliegenden Übereinkommens kann jede Vertragspartei im eigenen Namen oder im Namen eines Gebietes, das sie auf internationaler Ebene vertritt und das seine nach Artikel 27 erteilte Zustimmung zurückgezogen hat, dieses Übereinkommen durch Hinterlegung einer entsprechenden Urkunde beim Generalsekretär kündigen.
 
-i)
+<sup>2.</sup> Erhält der Generalsekretär die Kündigung vor dem 1. Juli oder an diesem Tage, so wird sie am 1. Januar des folgenden Jahres wirksam; erhält er die Kündigung nach dem 1. Juli, so wird sie wirksam, wie wenn er sie im folgenden Jahr vor dem 1. Juli oder an diesem Tag erhalten hätte.
 
-wird jede einzelne einer Reihe zusammenhängender Handlungen, die
-Widerhandlungen nach Absatz 1 darstellen und in verschiedenen Staaten begangen worden sind, als selbständige Widerhandlung angesehen;
-ii) werden die vorsätzliche Teilnahme an einer dieser Widerhandlungen,
-die Vereinigung oder Abmachung zu ihrer Begehung oder der Versuch
-ihrer Begehung sowie die vorsätzlich begangenen Vorbereitungshandlungen und Finanzoperationen im Zusammenhang mit den in diesem
-Artikel bezeichneten Widerhandlungen als mit Strafen im Sinne des
-Absatzes 1 bedrohte Widerhandlungen angesehen;
-iii) werden im Ausland ausgesprochene Verurteilungen wegen solcher Widerhandlungen bei der Feststellung des Rückfalls miteinbezogen; und
-iv) werden die oben erwähnten schweren Widerhandlungen, gleichgültig,
-ob sie von eigenen Staatsangehörigen oder Ausländern begangen wurden, von der Vertragspartei belangt, in deren Gebiet die Widerhandlung
-begangen wurde, oder von der Vertragspartei, in deren Gebiet der Täter
-sich aufhält, sofern dessen Auslieferung aufgrund der Gesetzgebung der
-Vertragspartei, an die das Gesuch gerichtet wurde, nicht vereinbar ist
-und sofern der betreffende Täter noch nicht belangt und verurteilt worden ist.
+<sup>3.</sup> Das vorliegende Übereinkommen tritt ausser Kraft, wenn infolge von nach den Bestimmungen der Absätze 1 und 2 notifizierten Kündigungen die in Absatz 1 des Artikels 26 bezeichneten Voraussetzungen für sein Inkrafttreten nicht mehr erfüllt sind.
 
-b)
+###### Art. 30 Änderungen
 
-Es ist wünschenswert, dass die in Absatz 1 und im Teil ii des Buchstabens a
-von Absatz 2 bezeichneten Widerhandlungen in jedem bestehenden oder abzuschliessenden Auslieferungsvertrag zwischen Vertragsparteien und auch
-von den Vertragsparteien, welche die Auslieferung nicht vom Bestehen eines
-Vertrages oder von der Gegenseitigkeit abhängig machen, als Auslieferungs-
+<sup>1.</sup>
 
-19
+Jede Vertragspartei kann zum vorliegenden Übereinkommen eine Änderung vorschlagen. Der Wortlaut dieser Änderung sowie ihre Begründung sind dem Generalsekretär zu übermitteln; dieser leitet sie den Vertragsparteien und dem Rat zu. Der Rat kann beschliessen, entweder:
 
-0.812.121.02
+- a) aufgrund von Absatz 4 des Artikels 62 der Satzung der Vereinten Nationen eine Konferenz zur Prüfung des Änderungsvorschlages einzuberufen oder
+- b) die Vertragsparteien anzufragen, ob sie die vorgeschlagene Änderung annehmen und auch sie zu ersuchen, dem Rat ihre Bemerkungen zu diesem Vorschlag einzureichen.
 
-Therapeutische Substanzen. Medizinisches und Laboratoriumsmaterial
+<sup>2.</sup> Wird ein nach Absatz 1 Buchstabe b des vorliegenden Artikels verteilter Änderungsvorschlag innert 18 Monaten nach seiner Bekanntgabe von keiner Vertragspartei abgelehnt, so tritt er sofort in Kraft. Wird er jedoch von einer Vertragspartei abgelehnt, so kann der Rat unter Berücksichtigung der von den Vertragsparteien gemachten Bemerkungen beschliessen, ob eine Konferenz zur Beratung des Änderungsvorschlages einzuberufen ist.
 
-fall angesehen werden, wobei jedoch gilt, dass die Auslieferung im Einklang
-mit der Gesetzgebung der Vertragspartei bewilligt wird, an die das Auslieferungsgesuch gerichtet ist, und dass diese berechtigt ist, die Festnahme des
-Täters zu verweigern oder die Auslieferung abzulehnen, wenn die zuständigen Behörden die Widerhandlung als nicht schwerwiegend genug ansehen.
-3. Alle psychotropen oder sonstigen Stoffe sowie alle Gegenstände, die zu einer
-Widerhandlung im Sinne der Absätze 1 und 2 verwendet wurden oder dafür bestimmt waren, können beschlagnahmt und eingezogen werden.
-4. Keine Bestimmung dieses Artikels beeinträchtigt die in der nationalen Gesetzgebung einer Vertragspartei enthaltenen Bestimmungen über die Zuständigkeit.
-5. Keine Bestimmung dieses Artikels beeinträchtigt den Grundsatz, dass die darin
-bezeichneten Widerhandlungen im Einklang mit der nationalen Gesetzgebung einer
-Vertragspartei definiert, verfolgt und geahndet werden soll.
-Art. 23
+###### Art. 31 Streitigkeiten
 
-Anwendung strengerer Kontrollmassnahmen als der
-im Übereinkommen vorgeschriebenen
+<sup>1.</sup> Entsteht zwischen zwei oder mehr Vertragsparteien über die Auslegung oder die Anwendung des vorliegenden Übereinkommens eine Streitigkeit, so beratschlagen die beteiligten Parteien, um die Streitigkeit durch Verhandlung, Untersuchung, Vermittlung, Vergleichs‑ oder Schiedsverfahren, Anrufung regionaler Organisationen, auf gerichtlichem Wege oder durch andere friedliche Mittel eigener Wahl, beizulegen.
 
-Die Vertragsparteien können strengere oder schärfere Kontrollmassnahmen ergreifen als in diesem Übereinkommen vorgesehen, soweit dies nach ihrer Ansicht zum
-Schutze der Volksgesundheit und des öffentlichen Wohls wünschenswert oder
-notwendig ist.
-Art. 24
+<sup>2.</sup> Jede Streitigkeit dieser Art, die durch die in Absatz 1 vorgesehenen Verfahren nicht beigelegt werden kann, ist auf Ersuchen einer der am Streit beteiligten Vertragsparteien dem Internationalen Gerichtshof zu unterbreiten.
 
-Den internationalen Organen bei der Durchführung
-der Bestimmungen dieses Übereinkommens entstehende Kosten
+###### Art. 32 Vorbehalte
 
-Die Kosten, die der Kommission und dem Organ bei der Durchführung ihrer Aufgaben aufgrund dieses Übereinkommens entstehen, werden unter den von der Generalversammlung beschlossenen Bedingungen von der Organisation der Vereinten
-Nationen getragen. Die Vertragsparteien, die nicht Mitglieder der Organisation der
-Vereinten Nationen sind, beteiligen sich an diesen Kosten mit Beträgen, welche die
-Generalversammlung für angemessen erachtet und in regelmässigen Abständen nach
-Rücksprache mit den Regierungen dieser Vertragsparteien festsetzt.
-Art. 25
+<sup>1.</sup> Andere als die nach den Absätzen 2, 3 und 4 dieses Artikels angebrachten Vorbehalte sind nicht zulässig.
 
-Verfahren für die Zulassung, die Unterzeichnung, die Ratifizierung
-und den Beitritt
+<sup>2.</sup>
 
-1. Die Mitgliedstaaten der Organisation der Vereinten Nationen, die Nichtmitgliedstaaten der Organisation der Vereinten Nationen, die Mitglieder einer Spezialorganisation der Vereinten Nationen oder der Internationalen Atomenergie-Organisation
-oder die Vertragsparteien des Statutes des Internationalen Gerichtshofes sind, sowie
-alle andern vom Rat eingeladenen Staaten können Vertragsparteien dieses Übereinkommens werden:
+Jeder Staat kann bei der Unterzeichnung, der Ratifikation oder dem Beitritt Vorbehalte zu folgenden Bestimmungen des vorliegenden Übereinkommens anbringen:
 
-20
+- a) Artikel 19 Absätze 1 und 2;
+- b) Artikel 27 und
+- c) Artikel 31.
 
-a)
+<sup>3.</sup> Jeder Staat, der Vertragspartei des Übereinkommens zu werden wünscht, der aber die Ermächtigung zu andern als den in den Absätzen 2 und 4 bezeichneten Vorbehalten zu erlangen beabsichtigt, kann dies dem Generalsekretär mitteilen. Hat innert zwölf Monaten, nachdem der Generalsekretär die Mitteilung über den betreffenden Vorbehalt bekannt gegeben hat, ein Drittel der Staaten, die vor Ablauf dieser Frist das Übereinkommen ohne Ratifikationsvorbehalt unterzeichnet oder ratifiziert haben oder ihm beigetreten sind, gegen diesen Vorbehalt keinen Einspruch erhoben, so gilt dieser als zugelassen, wobei jedoch Staaten, die gegen den Vorbehalt Einspruch erhoben haben, gegenüber dem Staate, der den Vorbehalt angebracht hat, keine vom Vorbehalt berührte Verpflichtung rechtlicher Art aus diesem Übereinkommen zu übernehmen brauchen.
 
-indem sie es unterzeichnen oder
+<sup>4.</sup> Jeder Staat, in dessen Hoheitsgebiet Pflanzen wild wachsen, die psychotrope Stoffe der in Tabelle I aufgeführten Arten enthalten und die von beschränkten, klar abgegrenzten Gruppen traditionsgemäss für magische oder religiöse Riten verwendet werden, kann bei der Unterzeichnung, der Ratifizierung oder dem Beitritt hinsichtlich dieser Pflanzen Vorbehalte zu den Bestimmungen des Artikels 7 mit Ausnahme der Bestimmungen über den internationalen Handel erheben.
 
-b)
+<sup>5.</sup> Ein Staat, der Vorbehalte erhoben hat, kann sie jederzeit ganz oder teilweise durch schriftliche Notifikation zurücknehmen.
 
-indem sie es ratifizieren, nachdem sie es unter Ratifikationsvorbehalt unterzeichnet haben, oder
-
-c)
-
-indem sie ihm beitreten.
-
-Übereinkommen über psychotrope Stoffe
-
-0.812.121.02
-
-2. Das vorliegende Übereinkommen liegt bis und mit 1. Januar 1972 zur Unterzeichnung auf. Danach liegt es zum Beitritt auf.
-3. Die Ratifikations- oder Beitrittsurkunden sind beim Generalsekretär zu hinterlegen.
-Art. 26
-
-Inkrafttreten
-
-1. Das vorliegende Übereinkommen tritt 90 Tage, nachdem 40 der in Absatz 1 des
-Artikels 25 genannten Staaten es ohne Ratifikationsvorbehalt unterzeichnet oder ihre
-Ratifikations- oder Beitrittsurkunden hinterlegt haben, in Kraft.
-2. Für jeden andern Staat, der es nach der letzten Unterzeichnung oder Hinterlegung
-nach Absatz 1 ohne Ratifikationsvorbehalt unterzeichnet oder eine Ratifikationsoder Beitrittsurkunde hinterlegt, tritt das vorliegende Übereinkommen 90 Tage nach
-dem Datum der Unterzeichnung oder der Hinterlegung seiner Ratifikations- oder
-Beitrittsurkunde in Kraft.
-Art. 27
-
-Territoriale Anwendung
-
-Das vorliegende Übereinkommen findet auf alle Gebiete ausserhalb des Mutterlandes Anwendung, die eine Vertragspartei auf internationaler Ebene vertritt, ausgenommen dann, wenn die vorherige Zustimmung eines solchen Gebietes nach der
-Verfassung der Vertragspartei oder des betreffenden Gebietes oder gemäss Gewohnheitsrecht erforderlich ist. In diesem Fall wird sich die Vertragspartei bemühen,
-die notwendige Zustimmung des Gebietes möglichst bald zu erlangen und nach
-deren Erhalt dies dem Generalsekretär zu notifizieren. Das vorliegende Übereinkommen ist auf das Gebiet oder die Gebiete, die in der Notifikation erwähnt sind,
-vom Tage an anwendbar, an dem diese vom Generalsekretär empfangen wurde. In
-den Fällen, in denen keine vorhergehende Zustimmung des ausserhalb des Mutterlandes liegenden Gebietes notwendig ist, hat die betreffende Vertragspartei bei der
-Unterzeichnung, der Ratifizierung oder beim Beitritt das oder die Gebiete ausserhalb
-des Mutterlandes zu bezeichnen, auf welche das vorliegende Übereinkommen anwendbar ist.
-Art. 28
-
-Regionen im Sinne dieses Übereinkommens
-
-1. Jede Vertragspartei kann dem Generalsekretär notifizieren, dass ihr Gebiet im
-Sinne dieses Übereinkommens in zwei oder mehrere Regionen aufgeteilt ist oder
-dass zwei oder mehrere ihrer Regionen eine einzige Region bilden.
-2. Zwei oder mehrere Vertragsparteien können dem Generalsekretär notifizieren,
-dass sie aufgrund einer untereinander errichteten Zollunion eine einzige Region im
-Sinne dieses Übereinkommens bilden.
-3. Jede aufgrund von Absatz 1 oder 2 erstattete Notifikation wird am 1. Januar des
-auf das Jahr der Notifizierung folgenden Jahres wirksam.
-Art. 29
-
-Kündigung
-
-1. Nach Ablauf von zwei Jahren nach Inkrafttreten des vorliegenden Übereinkommens kann jede Vertragspartei im eigenen Namen oder im Namen eines Gebietes,
-21
-
-0.812.121.02
-
-Therapeutische Substanzen. Medizinisches und Laboratoriumsmaterial
-
-das sie auf internationaler Ebene vertritt und das seine nach Artikel 27 erteilte Zustimmung zurückgezogen hat, dieses Übereinkommen durch Hinterlegung einer
-entsprechenden Urkunde beim Generalsekretär kündigen.
-2. Erhält der Generalsekretär die Kündigung vor dem 1. Juli oder an diesem Tage,
-so wird sie am 1. Januar des folgenden Jahres wirksam; erhält er die Kündigung
-nach dem 1. Juli, so wird sie wirksam, wie wenn er sie im folgenden Jahr vor dem
-1. Juli oder an diesem Tag erhalten hätte.
-3. Das vorliegende Übereinkommen tritt ausser Kraft, wenn infolge von nach den
-Bestimmungen der Absätze 1 und 2 notifizierten Kündigungen die in Absatz 1 des
-Artikels 26 bezeichneten Voraussetzungen für sein Inkrafttreten nicht mehr erfüllt
-sind.
-Art. 30
-
-Änderungen
-
-1. Jede Vertragspartei kann zum vorliegenden Übereinkommen eine Änderung
-vorschlagen. Der Wortlaut dieser Änderung sowie ihre Begründung sind dem Generalsekretär zu übermitteln; dieser leitet sie den Vertragsparteien und dem Rat zu. Der
-Rat kann beschliessen, entweder
-a)
-
-aufgrund von Absatz 4 des Artikels 62 der Satzung der Vereinten Nationen
-eine Konferenz zur Prüfung des Änderungsvorschlages einzuberufen oder
-
-b)
-
-die Vertragsparteien anzufragen, ob sie die vorgeschlagene Änderung annehmen und auch sie zu ersuchen, dem Rat ihre Bemerkungen zu diesem
-Vorschlag einzureichen.
-
-2. Wird ein nach Absatz 1 Buchstabe b des vorliegenden Artikels verteilter Änderungsvorschlag innert 18 Monaten nach seiner Bekanntgabe von keiner Vertragspartei abgelehnt, so tritt er sofort in Kraft. Wird er jedoch von einer Vertragspartei
-abgelehnt, so kann der Rat unter Berücksichtigung der von den Vertragsparteien
-gemachten Bemerkungen beschliessen, ob eine Konferenz zur Beratung des Änderungsvorschlages einzuberufen ist.
-Art. 31
-
-Streitigkeiten
-
-1. Entsteht zwischen zwei oder mehr Vertragsparteien über die Auslegung oder die
-Anwendung des vorliegenden Übereinkommens eine Streitigkeit, so beratschlagen
-die beteiligten Parteien, um die Streitigkeit durch Verhandlung, Untersuchung,
-Vermittlung, Vergleichs- oder Schiedsverfahren, Anrufung regionaler Organisationen, auf gerichtlichem Wege oder durch andere friedliche Mittel eigener Wahl,
-beizulegen.
-2. Jede Streitigkeit dieser Art, die durch die in Absatz 1 vorgesehenen Verfahren
-nicht beigelegt werden kann, ist auf Ersuchen einer der am Streit beteiligten Vertragsparteien dem Internationalen Gerichtshof zu unterbreiten.
-Art. 32
-
-Vorbehalte
-
-1. Andere als die nach den Absätzen 2, 3 und 4 dieses Artikels angebrachten Vorbehalte sind nicht zulässig.
-22
-
-Übereinkommen über psychotrope Stoffe
-
-0.812.121.02
-
-2. Jeder Staat kann bei der Unterzeichnung, der Ratifikation oder dem Beitritt Vorbehalte zu folgenden Bestimmungen des vorliegenden Übereinkommens anbringen:
-a)
-
-Artikel 19 Absätze 1 und 2;
-
-b)
-
-Artikel 27 und
-
-c)
-
-Artikel 31.
-
-3. Jeder Staat, der Vertragspartei des Übereinkommens zu werden wünscht, der aber
-die Ermächtigung zu andern als den in den Absätzen 2 und 4 bezeichneten Vorbehalten zu erlangen beabsichtigt, kann dies dem Generalsekretär mitteilen. Hat innert
-zwölf Monaten, nachdem der Generalsekretär die Mitteilung über den betreffenden
-Vorbehalt bekannt gegeben hat, ein Drittel der Staaten, die vor Ablauf dieser Frist
-das Übereinkommen ohne Ratifikationsvorbehalt unterzeichnet oder ratifiziert haben
-oder ihm beigetreten sind, gegen diesen Vorbehalt keinen Einspruch erhoben, so gilt
-dieser als zugelassen, wobei jedoch Staaten, die gegen den Vorbehalt Einspruch
-erhoben haben, gegenüber dem Staate, der den Vorbehalt angebracht hat, keine vom
-Vorbehalt berührte Verpflichtung rechtlicher Art aus diesem Übereinkommen zu
-übernehmen brauchen.
-4. Jeder Staat, in dessen Hoheitsgebiet Pflanzen wild wachsen, die psychotrope
-Stoffe der in Tabelle I aufgeführten Arten enthalten und die von beschränkten, klar
-abgegrenzten Gruppen traditionsgemäss für magische oder religiöse Riten verwendet
-werden, kann bei der Unterzeichnung, der Ratifizierung oder dem Beitritt hinsichtlich dieser Pflanzen Vorbehalte zu den Bestimmungen des Artikels 7 mit Ausnahme
-der Bestimmungen über den internationalen Handel erheben.
-5. Ein Staat, der Vorbehalte erhoben hat, kann sie jederzeit ganz oder teilweise durch
-schriftliche Notifikation zurücknehmen.
-Art. 33
-
-Notifikationen
+###### Art. 33 Notifikationen
 
 Der Generalsekretär notifiziert allen in Absatz 1 von Artikel 25 erwähnten Staaten:
-a)
 
-die Unterzeichnungen, Ratifikationen und Beitritte gemäss Artikel 25;
+- a) die Unterzeichnungen, Ratifikationen und Beitritte gemäss Artikel 25;
+- b) das Datum, an dem das vorliegende Übereinkommen gemäss Artikel 26 in Kraft tritt;
+- c) die Kündigungen gemäss Artikel 29 und
+- d) die Erklärungen und Notifikationen gemäss den Artikeln 27, 28, 30 und 32.
 
-b)
+*Zu Urkund dessen* haben die gehörig bevollmächtigten Unterzeichneten das vorliegende Übereinkommen im Namen ihrer Regierung unterschrieben.
 
-das Datum, an dem das vorliegende Übereinkommen gemäss Artikel 26 in
-Kraft tritt;
+Geschehen zu Wien, am einundzwanzigsten Februar tausendneunhunderteinundsiebzig in einem Exemplar in chinesischer, englischer, französischer, russischer und spanischer Sprache, wobei alle Texte gleichermassen verbindlich sind. Das Übereinkommen wird beim Generalsekretär der Organisation der Vereinten Nationen hinterlegt. Dieser übermittelt beglaubigte Abschriften allen Mitgliedstaaten der Organisation der Vereinten Nationen und den andern in Absatz 1 von Artikel 25 bezeichneten Staaten.
 
-c)
-
-die Kündigungen gemäss Artikel 29 und
-
-d)
-
-die Erklärungen und Notifikationen gemäss den Artikeln 27, 28, 30 und 32.
-
-Zu Urkund dessen haben die gehörig bevollmächtigten Unterzeichneten das vorliegende Übereinkommen im Namen ihrer Regierung unterschrieben.
-Geschehen zu Wien, am einundzwanzigsten Februar tausendneunhunderteinundsiebzig in einem Exemplar in chinesischer, englischer, französischer, russischer und
-spanischer Sprache, wobei alle Texte gleichermassen verbindlich sind. Das Übereinkommen wird beim Generalsekretär der Organisation der Vereinten Nationen hinterlegt. Dieser übermittelt beglaubigte Abschriften allen Mitgliedstaaten der Organisa23
-
-0.812.121.02
-
-Therapeutische Substanzen. Medizinisches und Laboratoriumsmaterial
-
-tion der Vereinten Nationen und den andern in Absatz 1 von Artikel 25 bezeichneten
-Staaten.
 (Es folgen die Unterschriften)
-
-24
-
-0.812.121.02
-
-Übereinkommen über psychotrope Stoffe
 
 Anhang
 
-Listen der in den Tabellen enthaltenen Stoffe*
-Liste der in Tabelle I enthaltenen Stoffe
-DCI
+# Listen der in den Tabellen enthaltenen Stoffe*
 
-Andere oder Laiennamen
+## Liste der in Tabelle I enthaltenen Stoffe
 
-Chemische Bezeichnung
+| DCI | Andere oder Laiennamen | Chemische Bezeichnung |
+|---|---|---|
+| 1. | DET | N,N‑diaethyltryptamin |
+| 2. | DMHP | 1‑Hydroxy‑3‑(1,2‑dimethylheptyl)‑<br>7,8,9,10‑tetrahydro‑6,6,9-<br>trimethyl‑6H‑dibenzo(b,d)‑pyran |
+| 3. | DMT | N,N‑Dimethyltryptamin |
+| 4. (+)‑Lysergid | LSD, LSD‑25 | d‑Lysergsäurediaethylamid |
+| 5. | Mescalin | 3,4,5 Trimethoxy‑phenaethylamin |
+| 6. | Parahexyl | 1‑Hydroxy‑3‑n‑hexyl-7,8,9,10‑tetra-hydro‑6,6,9‑trimethyl‑6H‑dibenzo(b,d)‑<br>pyran |
+| 7. | Psilocin, Psilotsin | 3‑(2´‑Dimethylaminoaethyl)‑4‑<br>hydroxyindol |
+| 8. Psilocybin |  | 3‑(2´‑Dimethylaminoaethyl)indol-<br>4‑yl dihydrogenphosphat |
+| 9. | STP, DOM | 2‑Amino‑1‑(2,5‑dimethoxy-4‑methyl) phenyl‑propan |
+| 10. | Tetrahydrocanna-binol, alle Isomere | 1‑Hydroxy‑3‑pentyl-6a,7,10,10a‑<br>tetrahydro‑6,6,9‑trimethyl‑6H‑<br>dibenzo(b,d)‑ pyran |
+| Die Salze der in dieser Tabelle aufgeführten Stoffe, falls das Bestehen solcher Salze möglich ist. |  |  |
+| * Die in dieser Kolonne links in grossen Buchstaben aufgeführten Namen sind internationale abgekürzte Sachbezeichnungen (DCI). Mit Ausnahme des (+)-Lysergid, sind die andern Bezeichnungen oder Sachnamen nur aufgeführt, wenn keine DCI vorgeschlagen worden ist. |  |  |
 
-1.
-2.
+## Liste der in Tabelle II enthaltenen Stoffe
 
-DET
-DMHP
-
-3.
-4. (+)-Lysergid
-5.
-6.
-
-DMT
-LSD, LSD-25
-Mescalin
-Parahexyl
-
-7.
-
-Psilocin, Psilotsin
-
-N,N-diaethyltryptamin
-1-Hydroxy-3-(1,2-dimethylheptyl)7,8,9,10-tetrahydro-6,6,9trimethyl-6H-dibenzo(b,d)-pyran
-N,N-Dimethyltryptamin
-d-Lysergsäurediaethylamid
-3,4,5 Trimethoxy-phenaethylamin
-1-Hydroxy-3-n-hexyl-7,8,9,10-tetrahydro-6,6,9-trimethyl-6H-dibenzo(b,d)pyran
-3-(2´-Dimethylaminoaethyl)-4hydroxyindol
-3-(2´-Dimethylaminoaethyl)indol4-yl dihydrogenphosphat
-2-Amino-1-(2,5-dimethoxy-4-methyl)
-phenyl-propan
-1-Hydroxy-3-pentyl-6a,7,10,10atetrahydro-6,6,9-trimethyl-6Hdibenzo(b,d)- pyran
-
-8. Psilocybin
-9.
-
-STP, DOM
-
-10.
-
-Tetrahydrocannabinol, alle Isomere
-
-Die Salze der in dieser Tabelle aufgeführten Stoffe, falls das Bestehen solcher Salze möglich
-ist.
-* Die in dieser Kolonne links in grossen Buchstaben aufgeführten Namen sind internationale
-abgekürzte Sachbezeichnungen (DCI). Mit Ausnahme des (+)-Lysergid, sind die andern
-Bezeichnungen oder Sachnamen nur aufgeführt, wenn keine DCI vorgeschlagen worden ist.
-
-25
-
-0.812.121.02
-
-Therapeutische Substanzen. Medizinisches und Laboratoriumsmaterial
-
-Liste der in Tabelle II enthaltenen Stoffe
-DCI
-
-Andere oder
-Laiennamen
-
-1. Amphetamin
-2. Dexamphetamin
-3. Methamphetamin
-4. Methylphenidat
-5. Phencyclidin
-6. Phenmetrazin
-
-Chemische Bezeichnung
-
-(+)-2-Amino-1-phenyl-propan
-(+)-2-Amino-1-phenyl-propan
-(+)-2-Methylamino-1-phenyl-propan
-2-Phenyl-2-(2-piperidyl)-essigsäure-methylester
-1-(1-Phenyl-cyclohexyl)-piperidin
-3-Methyl-2-phenyl-morpholin
-
-Die Salze der in dieser Tabelle aufgeführten Stoffe, falls das Bestehen solcher Salze möglich
-ist.
+| DCI | Andere oder <br>Laiennamen | Chemische Bezeichnung |
+|---|---|---|
+| 1. Amphetamin |  | (+)‑2‑Amino‑1‑phenyl‑propan |
+| 2. Dexamphetamin |  | (+)‑2‑Amino‑1‑phenyl‑propan |
+| 3. Methamphetamin |  | (+)‑2‑Methylamino‑1‑phenyl‑propan |
+| 4. Methylphenidat |  | 2‑Phenyl‑2‑(2‑piperidyl)‑essigsäure‑methylester |
+| 5. Phencyclidin |  | 1‑(1‑Phenyl‑cyclohexyl)‑piperidin |
+| 6. Phenmetrazin |  | 3‑Methyl‑2‑phenyl‑morpholin |
+| Die Salze der in dieser Tabelle aufgeführten Stoffe, falls das Bestehen solcher Salze möglich ist. |  |  |
 
 Liste der in Tabelle III enthaltenen Stoffe
-DCI
 
-Andere oder
-Laiennamen
-
-1. Amobarbital
-2. Cyclobarbital
-3. Glutethimid
-4. Pentobarbital
-5. Secobarbital
-
-Chemische Bezeichnung
-
-5-Aethyl-5-(3-methyl-butyl)-barbitursäure
-5-(Cyclohexen-(1)-yl)-5-aethylbarbitursäure
-2-Aethyl-2-phenyl-glutarsäureimid
-5-Aethyl-5-(1-methyl-butyl)-barbitursäure
-5-Allyl-5-(1-methyl-butyl)-barbitursäure
-
-Die Salze der in dieser Tabelle aufgeführten Stoffe, falls das Bestehen solcher Salze möglich
-ist.
+| DCI | Andere oder <br>Laiennamen | Chemische Bezeichnung |
+|---|---|---|
+| 1. Amobarbital |  | 5‑Aethyl‑5‑(3‑methyl‑butyl)‑barbitursäure |
+| 2. Cyclobarbital |  | 5‑(Cyclohexen‑(1)‑yl)‑5‑aethylbarbitursäure |
+| 3. Glutethimid |  | 2‑Aethyl‑2‑phenyl‑glutarsäureimid |
+| 4. Pentobarbital |  | 5‑Aethyl‑5‑(1‑methyl‑butyl)‑barbitursäure |
+| 5. Secobarbital |  | 5‑Allyl‑5‑(1‑methyl‑butyl)‑barbitursäure |
+| Die Salze der in dieser Tabelle aufgeführten Stoffe, falls das Bestehen solcher Salze möglich ist. |  |  |
 
 Liste der in Tabelle IV enthaltenen Stoffe
-DCI
 
-Andere oder
-Laiennamen
+| DCI | Andere oder <br>Laiennamen | Chemische Bezeichnung |
+|---|---|---|
+| 1. Amfepramon |  | 2‑(Diaethylamino)‑propiophenon |
+| 2. Barbital |  | 5,5‑Diaethyl‑barbitursäure |
+| 3. | Ethchlorvynol | 2‑Aethyl‑chlorovinyl‑aethinyl‑carbinol |
+| 4. Ethinamat |  | Carbamidsäure‑(aethinyl‑cyclohexylester) |
+| 5. Meprobamat |  | 2‑Methyl‑2propyl‑propandiol-(1,3)‑ dicarbamat |
+| 6. Methaqualon |  | 2‑Methyl‑3‑(o‑tolyl)‑3,4‑dihydro-quinazolin‑4‑on |
+| 7. Methylpheno-      barbital |  | <br>5‑Aethyl‑1‑methyl‑5‑phenyl‑barbitursäure |
+| 8. Methyprylon |  | 3,3‑Diaethyl‑5‑methyl‑piperidin-(2,4)‑dion |
+| 9. Phenobarbital |  | 5‑Aethyl‑5‑phenyl‑barbitursäure |
+| 10. Pipradol |  | 1,1‑Diphenyl‑1‑(2‑piperidyl)‑methanol |
+| 11. | SPA | (‑)1‑Diniethylamino‑ 1,2‑diphenylaethan |
+| <br> |  |  |
+| Die Salze der in dieser Tabelle aufgeführten Stoffe, falls das Bestehen solcher Salze möglich ist. |  |  |
 
-Chemische Bezeichnung
+Geltungsbereich am 27. Juli 2018
 
-1. Amfepramon
-2-(Diaethylamino)-propiophenon
-2. Barbital
-5,5-Diaethyl-barbitursäure
-3.
-Ethchlorvynol 2-Aethyl-chlorovinyl-aethinyl-carbinol
-4. Ethinamat
-Carbamidsäure-(aethinyl-cyclohexylester)
-5. Meprobamat
-2-Methyl-2propyl-propandiol-(1,3)- dicarbamat
-6. Methaqualon
-2-Methyl-3-(o-tolyl)-3,4-dihydro-quinazolin-4-on
-7. Methylphenobarbital
-5-Aethyl-1-methyl-5-phenyl-barbitursäure
-8. Methyprylon
-3,3-Diaethyl-5-methyl-piperidin-(2,4)-dion
-9. Phenobarbital
-5-Aethyl-5-phenyl-barbitursäure
-10. Pipradol
-1,1-Diphenyl-1-(2-piperidyl)-methanol
-11.
-SPA
-(-)1-Diniethylamino- 1,2-diphenylaethan
-Die Salze der in dieser Tabelle aufgeführten Stoffe, falls das Bestehen solcher Salze möglich
-ist.
+| Vertragsstaaten | Ratifikation<br>Beitritt (B)<br>Nachfolgeerklärung (N) |  | Inkrafttreten |  |
+|---|---|---|---|---|
+| Afghanistan* | 21. Mai | 1985 B | 19. August | 1985 |
+| Ägypten* | 14. Juni | 1972 | 16. August | 1976 |
+| Albanien | 24. Januar | 2003 B | 24. April | 2003 |
+| Algerien | 14. Juli | 1978 B | 12. Oktober | 1978 |
+| Andorra* | 13. Februar | 2007 B | 14. Mai | 2007 |
+| Angola | 26. Oktober | 2005 B | 24. Januar | 2006 |
+| Antigua und Barbuda | 5. April | 1993 B | 4. Juli | 1993 |
+| Argentinien* | 16. Februar | 1978 | 17. Mai | 1978 |
+| Armenien | 13. September | 1993 B | 12. Dezember | 1993 |
+| Aserbaidschan | 11. Januar | 1999 B | 11. April | 1999 |
+| Äthiopien | 23. Juni | 1980 B | 21. September | 1980 |
+| Australien* | 19. Mai | 1982 | 17. August | 1982 |
+| Bahamas | 31. August | 1987 B | 29. November | 1987 |
+| Bahrain* | 7. Februar | 1990 B | 8. Mai | 1990 |
+| Bangladesch* | 11. Oktober | 1990 B | 9. Januar | 1991 |
+| Barbados | 28. Januar | 1975 B | 16. August | 1976 |
+| Belarus* | 15. Dezember | 1978 | 15. März | 1979 |
+| Belgien | 25. Oktober | 1995 B | 23. Januar | 1996 |
+| Belize | 18. Dezember | 2001 B | 18. März | 2002 |
+| Benin | 6. November | 1973 B | 16. August | 1976 |
+| Bhutan | 18. August | 2005 B | 16. November | 2005 |
+| Bolivien | 20. März | 1985 B | 18. Juni | 1985 |
+| Bosnien und Herzegowina | 1. September | 1993 N | 6. März | 1992 |
+| Botsuana | 27. Dezember | 1984 B | 27. März | 1985 |
+| Brasilien* | 14. Februar | 1973 | 16. August | 1976 |
+| Brunei | 24. November | 1987 B | 22. Februar | 1988 |
+| Bulgarien | 18. Mai | 1972 B | 16. August | 1976 |
+| Burkina Faso | 20. Januar | 1987 B | 20. April | 1987 |
+| Burundi | 18. Februar | 1993 B | 19. Mai | 1993 |
+| Chile | 18. Mai | 1972 | 16. August | 1976 |
+| China | 23. August | 1985 | 21. November | 1985 |
+| Hongkong | 6. Juni | 1997 | 1. Juli | 1997 |
+| Macau | 3. Dezember | 1999 | 20. Dezember | 1999 |
+| Costa Rica | 16. Februar | 1977 | 17. Mai | 1977 |
+| Côte d'Ivoire | 11. April | 1984 B | 10. Juli | 1984 |
+| Dänemark | 18. April | 1975 | 16. August | 1976 |
+| Deutschland* | 2. Dezember | 1977 | 2. März | 1978 |
+| Dominica | 24. September | 1993 B | 23. Dezember | 1993 |
+| Dominikanische Republik | 19. November | 1975 B | 16. August | 1976 |
+| Dschibuti | 22. Februar | 2001 B | 23. Mai | 2001 |
+| Ecuador | 7. September | 1973 B | 16. August | 1976 |
+| El Salvador | 11. Juni | 1998 B | 9. September | 1998 |
+| Eritrea | 30. Januar | 2002 B | 30. April | 2002 |
+| Estland | 5. Juli | 1996 B | 3. Oktober | 1996 |
+| Eswatini | 3. Oktober | 1995 B | 1. Januar | 1996 |
+| Fidschi | 25. März | 1993 B | 23. Juni | 1993 |
+| Finnland | 20. November | 1972 | 16. August | 1976 |
+| Frankreich* | 28. Januar | 1975 | 16. August | 1976 |
+| Europäische Departemente, <br> Überseeische Departemente und <br> Überseeische Gebiete* | 28. Januar | 1975 | 16. August | 1976 |
+| Gabun | 14. Oktober | 1981 B | 12. Januar | 1982 |
+| Gambia | 23. April | 1996 B | 22. Juli | 1996 |
+| Georgien | 8. Januar | 1998 B | 8. April | 1998 |
+| Ghana | 10. April | 1990 | 9. Juli | 1990 |
+| Grenada | 25. April | 1980 B | 24. Juli | 1980 |
+| Griechenland | 10. Februar | 1977 | 11. Mai | 1977 |
+| Guatemala | 13. August | 1979 B | 11. November | 1979 |
+| Guinea | 27. Dezember | 1990 B | 27. März | 1991 |
+| Guinea-Bissau | 27. Oktober | 1995 B | 25. Januar | 1996 |
+| Guyana | 4. Mai | 1977 | 2. August | 1977 |
+| Heiliger Stuhl | 7. Januar | 1976 | 16. August | 1976 |
+| Honduras | 23. Mai | 2005 B | 21. August | 2005 |
+| Indien* | 23. April | 1975 B | 16. August | 1976 |
+| Indonesien* | 19. Dezember | 1996 B | 19. März | 1997 |
+| Irak* | 17. Mai | 1976 B | 16. August | 1976 |
+| Iran* | 9. August | 2000 | 7. November | 2000 |
+| Irland | 7. August | 1992 B | 5. November | 1992 |
+| Island | 18. Dezember | 1974 B | 16. August | 1976 |
+| Israel* | 10. Juni | 1993 B | 8. September | 1993 |
+| Italien | 27. November | 1981 B | 25. Februar | 1982 |
+| Jamaika | 6. Oktober | 1989 B | 4. Januar | 1990 |
+| Japan | 31. August | 1990 | 29. November | 1990 |
+| Jemen | 25. März | 1996 B | 23. Juni | 1996 |
+| Jordanien | 8. August | 1975 B | 16. August | 1976 |
+| Kambodscha | 7. Juli | 2005 B | 5. Oktober | 2005 |
+| Kamerun | 5. Juni | 1981 B | 3. September | 1981 |
+| Kanada* | 10. September | 1988 B | 9. Dezember | 1988 |
+| Kap Verde | 24. Mai | 1990 B | 22. August | 1990 |
+| Kasachstan | 29. April | 1997 B | 28. Juli | 1997 |
+| Katar | 18. Dezember | 1986 B | 18. März | 1987 |
+| Kenia | 18. Oktober | 2000 B | 16. Januar | 2001 |
+| Kirgisistan | 7. Oktober | 1994 B | 5. Januar | 1995 |
+| Kolumbien | 12. Mai | 1981 B | 10. August | 1981 |
+| Komoren | 1. März | 2000 B | 30. Mai | 2000 |
+| Kongo (Brazzaville) | 3. März | 2004 B | 1. Juni | 2004 |
+| Kongo (Kinshasa) | 12. Oktober | 1977 B | 10. Januar | 1978 |
+| Korea (Nord-) | 19. März | 2007 B | 17. Juni | 2007 |
+| Korea (Süd-) | 12. Januar | 1978 B | 12. April | 1978 |
+| Kroatien | 26. Juli | 1993 N | 8. Oktober | 1991 |
+| Kuba* | 26. April | 1976 B | 16. August | 1976 |
+| Kuwait | 13. Juli | 1979 B | 11. Oktober | 1979 |
+| Laos | 22. September | 1997 B | 21. Dezember | 1997 |
+| Lesotho | 23. April | 1975 B | 16. August | 1976 |
+| Lettland | 16. Juli | 1993 B | 14. Oktober | 1993 |
+| Libanon | 15. Dezember | 1994 | 15. März | 1995 |
+| Libyen* | 24. April | 1979 B | 23. Juli | 1979 |
+| Liechtenstein | 24. November | 1999 B | 22. Februar | 2000 |
+| Litauen | 28. Februar | 1994 B | 29. Mai | 1994 |
+| Luxemburg | 7. Februar | 1991 B | 8. Mai | 1991 |
+| Madagaskar | 20. Juni | 1974 B | 16. August | 1976 |
+| Malawi | 9. April | 1980 B | 8. Juli | 1980 |
+| Malaysia | 22. Juli | 1986 B | 20. Oktober | 1986 |
+| Malediven | 7. September | 2000 B | 6. Dezember | 2000 |
+| Mali | 31. Oktober | 1995 B | 29. Januar | 1996 |
+| Malta | 22. Februar | 1990 B | 23. Mai | 1990 |
+| Marokko | 11. Februar | 1980 B | 11. Mai | 1980 |
+| Marshallinseln | 9. August | 1991 B | 7. November | 1991 |
+| Mauretanien | 24. Oktober | 1989 B | 22. Januar | 1990 |
+| Mauritius | 8. Mai | 1973 B | 16. August | 1976 |
+| Mexiko* | 20. Februar | 1975 B | 16. August | 1976 |
+| Mikronesien | 29. April | 1991 B | 28. Juli | 1991 |
+| Moldau | 15. Februar | 1995 B | 16. Mai | 1995 |
+| Monaco | 6. Juli | 1977 | 4. Oktober | 1977 |
+| Mongolei | 15. Dezember | 1999 B | 14. März | 2000 |
+| Montenegro | 23. Oktober | 2006 N | 3. Juni | 2006 |
+| Mosambik | 8. Juni | 1998 B | 6. September | 1998 |
+| Myanmar* | 21. September | 1995 B | 20. Dezember | 1995 |
+| Namibia | 31. März | 1998 B | 29. Juni | 1998 |
+| Nepal | 9. Februar | 2007 B | 10. Mai | 2007 |
+| Neuseeland | 7. Juni | 1990 | 5. September | 1990 |
+| Nicaragua | 24. Oktober | 1973 B | 16. August | 1976 |
+| Niederlande* | 8. September | 1993 B | 7. Dezember | 1993 |
+| Curaçao | 10. März | 1999 B | 10. März | 1999 |
+| Karibische Gebiete (Bonaire, <br> Sint Eustatius und Saba) | 10. März | 1999 B | 10. März | 1999 |
+| Sint Maarten | 10. März | 1999 B | 10. März | 1999 |
+| Niger | 10. November | 1992 B | 8. Februar | 1993 |
+| Nigeria | 23. Juni | 1981 B | 21. September | 1981 |
+| Nordmazedonien | 13. Oktober | 1993 B | 11. Januar | 1994 |
+| Norwegen | 18. Juli | 1975 B | 16. August | 1976 |
+| Oman | 3. Juli | 1997 B | 1. Oktober | 1997 |
+| Österreich* | 23. Juni | 1997 B | 21. September | 1997 |
+| Pakistan | 9. Juni | 1977 B | 7. September | 1977 |
+| Palau | 19. August | 1998 B | 17. November | 1998 |
+| Palästina | 29. Dezember | 2017 B | 29. März | 2018 |
+| Panama | 18. Februar | 1972 B | 16. August | 1976 |
+| Papua-Neuguinea* | 20. November | 1981 B | 18. Februar | 1982 |
+| Paraguay | 3. Februar | 1972 | 16. August | 1976 |
+| Peru* | 28. Januar | 1980 B | 27. April | 1980 |
+| Philippinen | 7. Juni | 1974 B | 16. August | 1976 |
+| Polen* | 3. Januar | 1975 | 16. August | 1976 |
+| Portugal | 20. April | 1979 B | 19. Juli | 1979 |
+| Ruanda | 15. Juli | 1981 | 13. Oktober | 1981 |
+| Rumänien | 21. Januar | 1993 B | 21. Mai | 1993 |
+| Russland* | 3. November | 1978 | 1. Februar | 1979 |
+| Sambia | 28. Mai | 1993 B | 26. August | 1993 |
+| San Marino | 10. Oktober | 2000 B | 8. Januar | 2001 |
+| São Tomé und Príncipe | 20. Juni | 1996 B | 18. September | 1996 |
+| Saudi-Arabien | 29. Januar | 1975 B | 16. August | 1976 |
+| Schweden | 5. Dezember | 1972 | 16. August | 1976 |
+| Schweiz | 22. April | 1996 B | 21. Juli | 1996 |
+| Senegal | 10. Juni | 1977 B | 8. September | 1977 |
+| Serbien* | 12. März | 2001 B | 27. April | 1992 |
+| Seychellen | 27. Februar | 1992 B | 27. Mai | 1992 |
+| Sierra Leone | 6. Juni | 1994 B | 4. September | 1994 |
+| Simbabwe | 30. Juli | 1993 B | 28. Oktober | 1993 |
+| Singapur | 17. September | 1990 B | 16. Dezember | 1990 |
+| Slowakei | 28. Mai | 1993 N | 1. Januar | 1993 |
+| Slowenien | 6. Juli | 1992 N | 25. Juni | 1991 |
+| Somalia | 2. September | 1986 B | 1. Dezember | 1986 |
+| Spanien | 20. Juli | 1973 B | 16. August | 1976 |
+| Sri Lanka | 15. März | 1993 B | 13. Juni | 1993 |
+| St. Kitts und Nevis | 9. Mai | 1994 B | 7. August | 1994 |
+| St. Lucia | 16. Januar | 2003 B | 16. April | 2003 |
+| St. Vincent und die Grenadinen | 3. Dezember | 2001 B | 3. März | 2002 |
+| Südafrika* | 27. Januar | 1972 B | 16. August | 1976 |
+| Sudan | 26. Juli | 1993 B | 24. Oktober | 1993 |
+| Suriname | 29. März | 1990 B | 27. Juni | 1990 |
+| Syrien | 8. März | 1976 B | 16. August | 1976 |
+| Tadschikistan | 26. März | 1997 B | 24. Juni | 1997 |
+| Tansania | 7. Dezember | 2000 B | 7. März | 2001 |
+| Thailand | 21. November | 1975 B | 16. August | 1976 |
+| Togo | 18. Mai | 1976 | 16. August | 1976 |
+| Tonga | 24. Oktober | 1975 B | 16. August | 1976 |
+| Trinidad und Tobago | 14. März | 1979 | 12. Juni | 1979 |
+| Tschad | 9. Juni | 1995 B | 7. September | 1995 |
+| Tschechische Republik* | 30. Dezember | 1993 N | 1. Januar | 1993 |
+| Tunesien* | 23. Juli | 1979 B | 21. Oktober | 1979 |
+| Türkei* | 1. April | 1981 | 30. Juni | 1981 |
+| Turkmenistan | 21. Februar | 1996 B | 21. Mai | 1996 |
+| Uganda | 15. April | 1988 B | 14. Juli | 1988 |
+| Ukraine* | 20. November | 1978 | 18. Februar | 1979 |
+| Ungarn* | 19. Juli | 1979 | 17. Oktober | 1979 |
+| Uruguay | 16. März | 1976 B | 16. August | 1976 |
+| Usbekistan | 12. Juli | 1995 B | 10. Oktober | 1995 |
+| Venezuela | 23. Mai | 1972 | 16. August | 1976 |
+| Vereinigte Arabische Emirate | 17. Februar | 1988 B | 17. Mai | 1988 |
+| Vereinigte Staaten* | 16. April | 1980 | 15. Juli | 1980 |
+| Vereinigtes Königreich | 24. März | 1986 | 22. Juni | 1986 |
+| Anguilla | 3. Juni | 1993 | 3. Juni | 1993 |
+| Bermudas | 3. Juni | 1993 | 3. Juni | 1993 |
+| Britische Jungferninseln | 13. Dezember | 1990 | 13. Dezember | 1990 |
+| Britisches Antarktis-Territorium | 3. Juni | 1993 | 3. Juni | 1993 |
+| Falkland-Inseln und abhängige <br> Gebiete (Südgeorgien und <br> Südliche Sandwich-Inseln) | 3. Juni | 1993 | 3. Juni | 1993 |
+| Gibraltar | 3. Juni | 1993 | 3. Juni | 1993 |
+| Insel Man | 25. November | 2002 | 25. November | 2002 |
+| Jersey* | 11. April | 2003 | 11. April | 2003 |
+| Kaimaninseln | 3. Juni | 1993 | 3. Juni | 1993 |
+| Montserrat | 3. Juni | 1993 | 3. Juni | 1993 |
+| Turks- und Caicosinseln | 3. Juni | 1993 | 3. Juni | 1993 |
+| Vietnam* | 4. November | 1997 B | 2. Februar | 1998 |
+| Zentralafrikanische Republik | 15. Oktober | 2001 B | 13. Januar | 2002 |
+| Zypern | 26. November | 1973 B | 16. August | 1976 |
+| * Vorbehalte und Erklärungen.Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internetseite der Organisation der Vereinten Nationen (UNO): http://treaties.un.org eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden. |  |  |  |  |
 
-26
-
-0.812.121.02
-
-Übereinkommen über psychotrope Stoffe
-
-Geltungsbereich am 17. April 20074
-Vertragsstaaten
-
-Ratifikation
-Beitritt (B)
-Nachfolgeerklärung
-(N)
-
-Inkrafttreten
-
-Afghanistan*
-Ägypten*
-Albanien
-Algerien
-Andorra*
-Angola
-Antigua und Barbuda
-Argentinien*
-Armenien
-Aserbaidschan
-Äthiopien
-Australien*
-Bahamas
-Bahrain*
-Bangladesch*
-Barbados
-Belarus*
-Belgien
-Belize
-Benin
-Bhutan
-Bolivien
-Bosnien und Herzegowina
-Botsuana
-Brasilien*
-Brunei
-Bulgarien
-Burkina Faso
-Burundi
-Chile
-China
-Hongkong
-Macau
-Costa Rica
-Côte d'Ivoire
-Dänemark
-Deutschland*
-Dominica
-
-21. Mai
-1985 B
-14. Juni
-1972
-24. Januar
-2003 B
-14. Juli
-1978 B
-13. Februar
-2007 B
-26. Oktober
-2005 B
-5. April
-1993 B
-16. Februar
-1978
-13. September 1993 B
-11. Januar
-1999 B
-23. Juni
-1980 B
-19. Mai
-1982
-31. August
-1987 B
-7. Februar
-1990 B
-11. Oktober
-1990 B
-28. Januar
-1975 B
-15. Dezember 1978
-25. Oktober
-1995 B
-18. Dezember 2001 B
-6. November 1973 B
-18. August
-2005 B
-20. März
-1985 B
-1. September 1993 N
-27. Dezember 1984 B
-14. Februar
-1973
-24. November 1987 B
-18. Mai
-1972 B
-20. Januar
-1987 B
-18. Februar
-1993 B
-18. Mai
-1972
-23. August
-1985
-6. Juni
-1997
-3. Dezember 1999
-16. Februar
-1977
-11. April
-1984 B
-18. April
-1975
-2. Dezember 1977
-24. September 1993 B
-
-19. August
-1985
-16. August
-1976
-24. April
-2003
-12. Oktober
-1978
-14. Mai
-2007
-24. Januar
-2006
-4. Juli
-1993
-17. Mai
-1978
-12. Dezember 1993
-11. April
-1999
-21. September 1980
-17. August
-1982
-29. November 1987
-8. Mai
-1990
-9. Januar
-1991
-16. August
-1976
-15. März
-1979
-23. Januar
-1996
-18. März
-2002
-16. August
-1976
-16. November 2005
-18. Juni
-1985
-6. März
-1992
-27. März
-1985
-16. August
-1976
-22. Februar
-1988
-16. August
-1976
-20. April
-1987
-19. Mai
-1993
-16. August
-1976
-21. November 1985
-1. Juli
-1997
-20. Dezember 1999
-17. Mai
-1977
-10. Juli
-1984
-16. August
-1976
-2. März
-1978
-23. Dezember 1993
-
-4
-
-Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (http://www.eda.admin.ch/eda/de/home/topics/intla/intrea/dbstv.html).
-
-27
-
-0.812.121.02
-
-Vertragsstaaten
-
-Therapeutische Substanzen. Medizinisches und Laboratoriumsmaterial
-
-Ratifikation
-Beitritt (B)
-Nachfolgeerklärung
-(N)
-
-Dominikanische Republik
-19. November 1975 B
-Dschibuti
-22. Februar
-2001 B
-Ecuador
-7. September 1973 B
-El Salvador
-11. Juni
-1998 B
-Eritrea
-30. Januar
-2002 B
-Estland
-5. Juli
-1996 B
-Fidschi
-25. März
-1993 B
-Finnland
-20. November 1972
-Frankreich*
-28. Januar
-1975
-Europäische Departemente, Überseeische Departemente und
-Überseeische Gebiete*
-28. Januar
-1975
-Gabun
-14. Oktober
-1981 B
-Gambia
-23. April
-1996 B
-Georgien
-8. Januar
-1998 B
-Ghana
-10. April
-1990
-Grenada
-25. April
-1980 B
-Griechenland
-10. Februar
-1977
-Guatemala
-13. August
-1979 B
-Guinea
-27. Dezember 1990 B
-Guinea-Bissau
-27. Oktober
-1995 B
-Guyana
-4. Mai
-1977
-Heiliger Stuhl
-7. Januar
-1976
-Honduras
-23. Mai
-2005 B
-Indien*
-23. April
-1975 B
-Indonesien*
-19. Dezember 1996 B
-Irak*
-17. Mai
-1976 B
-Iran*
-9. August
-2000
-Irland
-7. August
-1992 B
-Island
-18. Dezember 1974 B
-Israel
-10. Juni
-1993 B
-Italien
-27. November 1981 B
-Jamaika
-6. Oktober
-1989 B
-Japan
-31. August
-1990
-Jemen
-25. März
-1996 B
-Jordanien
-8. August
-1975 B
-Kambodscha
-7. Juli
-2005 B
-Kamerun
-5. Juni
-1981 B
-Kanada*
-10. September 1988 B
-Kap Verde
-24. Mai
-1990 B
-Kasachstan
-29. April
-1997 B
-Katar
-18. Dezember 1986 B
-Kenia
-18. Oktober
-2000 B
-Kirgisistan
-7. Oktober
-1994 B
-28
-
-Inkrafttreten
-
-16. August
-1976
-23. Mai
-2001
-16. August
-1976
-9. September 1998
-30. April
-2002
-3. Oktober
-1996
-23. Juni
-1993
-16. August
-1976
-16. August
-1976
-16. August
-1976
-12. Januar
-1982
-22. Juli
-1996
-8. April
-1998
-9. Juli
-1990
-24. Juli
-1980
-11. Mai
-1977
-11. November 1979
-27. März
-1991
-25. Januar
-1996
-2. August
-1977
-16. August
-1976
-21. August
-2005
-16. August
-1976
-19. März
-1997
-16. August
-1976
-7. November 2000
-5. November 1992
-16. August
-1976
-8. September 1993
-25. Februar
-1982
-4. Januar
-1990
-29. November 1990
-23. Juni
-1996
-16. August
-1976
-5. Oktober
-2005
-3. September 1981
-9. Dezember 1988
-22. August
-1990
-28. Juli
-1997
-18. März
-1987
-16. Januar
-2001
-5. Januar
-1995
-
-0.812.121.02
-
-Übereinkommen über psychotrope Stoffe
-
-Vertragsstaaten
-
-Ratifikation
-Beitritt (B)
-Nachfolgeerklärung
-(N)
-
-Inkrafttreten
-
-Kolumbien
-Komoren
-Kongo (Brazzaville)
-Kongo (Kinshasa)
-Korea (Nord-)
-Korea (Süd-)
-Kroatien
-Kuba*
-Kuwait
-Laos
-Lesotho
-Lettland
-Libanon
-Libyen*
-Liechtenstein
-Litauen
-Luxemburg
-Madagaskar
-Malawi
-Malaysia
-Malediven
-Mali
-Malta
-Marokko
-Marshallinseln
-Mauretanien
-Mauritius
-Mazedonien
-Mexiko*
-Mikronesien
-Moldau
-Monaco
-Mongolei
-Montenegro
-Mosambik
-Myanmar*
-Namibia
-Nepal
-Neuseeland
-Nicaragua
-Niederlande*
-Niederländische Antillen
-Niger
-Nigeria
-
-12. Mai
-1981 B
-1. März
-2000 B
-3. März
-2004 B
-12. Oktober
-1977 B
-19. März
-2007 B
-12. Januar
-1978 B
-26. Juli
-1993 N
-26. April
-1976 B
-13. Juli
-1979 B
-22. September 1997 B
-23. April
-1975 B
-16. Juli
-1993 B
-15. Dezember 1994
-24. April
-1979 B
-24. November 1999 B
-28. Februar
-1994 B
-7. Februar
-1991 B
-20. Juni
-1974 B
-9. April
-1980 B
-22. Juli
-1986 B
-7. September 2000 B
-31. Oktober
-1995 B
-22. Februar
-1990 B
-11. Februar
-1980 B
-9. August
-1991 B
-24. Oktober
-1989 B
-8. Mai
-1973 B
-13. Oktober
-1993 B
-20. Februar
-1975 B
-29. April
-1991 B
-15. Februar
-1995 B
-6. Juli
-1977
-15. Dezember 1999 B
-23. Oktober
-2006 N
-8. Juni
-1998 B
-21. September 1995 B
-31. März
-1998 B
-9. Februar
-2007 B
-7. Juni
-1990
-24. Oktober
-1973 B
-8. September 1993 B
-10. März
-1999 B
-10. November 1992 B
-23. Juni
-1981 B
-
-10. August
-1981
-30. Mai
-2000
-1. Juni
-2004
-10. Januar
-1978
-17. Juni
-2007
-12. April
-1978
-8. Oktober
-1991
-16. August
-1976
-11. Oktober
-1979
-21. Dezember 1997
-16. August
-1976
-14. Oktober
-1993
-15. März
-1995
-23. Juli
-1979
-22. Februar
-2000
-29. Mai
-1994
-8. Mai
-1991
-16. August
-1976
-8. Juli
-1980
-20. Oktober
-1986
-6. Dezember 2000
-29. Januar
-1996
-23. Mai
-1990
-11. Mai
-1980
-7. November 1991
-22. Januar
-1990
-16. August
-1976
-11. Januar
-1994
-16. August
-1976
-28. Juli
-1991
-16. Mai
-1995
-4. Oktober
-1977
-14. März
-2000
-3. Juni
-2006
-6. September 1998
-20. Dezember 1995
-29. Juni
-1998
-10. Mai
-2007
-5. September 1990
-16. August
-1976
-7. Dezember 1993
-10. März
-1999
-8. Februar
-1993
-21. September 1981
-29
-
-0.812.121.02
-
-Therapeutische Substanzen. Medizinisches und Laboratoriumsmaterial
-
-Vertragsstaaten
-
-Ratifikation
-Beitritt (B)
-Nachfolgeerklärung
-(N)
-
-Inkrafttreten
-
-Norwegen
-Oman
-Österreich*
-Pakistan
-Palau
-Panama
-Papua-Neuguinea*
-Paraguay
-Peru*
-Philippinen
-Polen*
-Portugal
-Ruanda
-Rumänien
-Russland*
-Sambia
-San Marino
-São Tomé und Príncipe
-Saudi-Arabien
-Schweden
-Schweiz
-Senegal
-Serbien*
-Seychellen
-Sierra Leone
-Simbabwe
-Singapur
-Slowakei
-Slowenien
-Somalia
-Spanien
-Sri Lanka
-St. Kitts und Nevis
-St. Lucia
-St. Vincent und die Grenadinen
-Südafrika*
-Sudan
-Suriname
-Swasiland
-Syrien
-Tadschikistan
-Tansania
-Thailand
-Togo
-
-18. Juli
-1975 B
-3. Juli
-1997 B
-23. Juni
-1997 B
-9. Juni
-1977 B
-19. August
-1998 B
-18. Februar
-1972 B
-20. November 1981 B
-3. Februar
-1972
-28. Januar
-1980 B
-7. Juni
-1974 B
-3. Januar
-1975
-20. April
-1979 B
-15. Juli
-1981
-21. Januar
-1993 B
-3. November 1978
-28. Mai
-1993 B
-10. Oktober
-2000 B
-20. Juni
-1996 B
-29. Januar
-1975 B
-5. Dezember 1972
-22. April
-1996 B
-10. Juni
-1977 B
-12. März
-2001 B
-27. Februar
-1992 B
-6. Juni
-1994 B
-30. Juli
-1993 B
-17. September 1990 B
-28. Mai
-1993 N
-6. Juli
-1992 N
-2. September 1986 B
-20. Juli
-1973 B
-15. März
-1993 B
-9. Mai
-1994 B
-16. Januar
-2003 B
-3. Dezember 2001 B
-27. Januar
-1972 B
-26. Juli
-1993 B
-29. März
-1990 B
-3. Oktober
-1995 B
-8. März
-1976 B
-26. März
-1997 B
-7. Dezember 2000 B
-21. November 1975 B
-18. Mai
-1976
-
-16. August
-1976
-1. Oktober
-1997
-21. September 1997
-7. September 1977
-17. November 1998
-16. August
-1976
-18. Februar
-1982
-16. August
-1976
-27. April
-1980
-16. August
-1976
-16. August
-1976
-19. Juli
-1979
-13. Oktober
-1981
-21. Mai
-1993
-1. Februar
-1979
-26. August
-1993
-8. Januar
-2001
-18. September 1996
-16. August
-1976
-16. August
-1976
-21. Juli
-1996
-8. September 1977
-27. April
-1992
-27. Mai
-1992
-4. September 1994
-28. Oktober
-1993
-16. Dezember 1990
-1. Januar
-1993
-25. Juni
-1991
-1. Dezember 1986
-16. August
-1976
-13. Juni
-1993
-7. August
-1994
-16. April
-2003
-3. März
-2002
-16. August
-1976
-24. Oktober
-1993
-27. Juni
-1990
-1. Januar
-1996
-16. August
-1976
-24. Juni
-1997
-7. März
-2001
-16. August
-1976
-16. August
-1976
-
-30
-
-0.812.121.02
-
-Übereinkommen über psychotrope Stoffe
-
-Vertragsstaaten
-
-Ratifikation
-Beitritt (B)
-Nachfolgeerklärung
-(N)
-
-Tonga
-24. Oktober
-1975 B
-Trinidad und Tobago
-14. März
-1979
-Tschad
-9. Juni
-1995 B
-Tschechische Republik*
-30. Dezember 1993 N
-Tunesien*
-23. Juli
-1979 B
-Türkei*
-1. April
-1981
-Turkmenistan
-21. Februar
-1996 B
-Uganda
-15. April
-1988 B
-Ukraine*
-20. November 1978
-19. Juli
-1979
-Ungarn*
-Uruguay
-16. März
-1976 B
-Usbekistan
-12. Juli
-1995 B
-Venezuela
-23. Mai
-1972
-Vereinigte Arabische Emirate
-17. Februar
-1988 B
-Vereinigte Staaten*
-16. April
-1980
-Vereinigtes Königreich
-24. März
-1986
-Anguilla
-3. Juni
-1993
-Bermudas
-3. Juni
-1993
-Britische Jungferninseln
-13. Dezember 1990
-Britisches Antarktis-Territorium 3. Juni
-1993
-Falkland-Inseln und abhängige
-Gebiete (Südgeorgien und Südliche Sandwich-Inseln)
-3. Juni
-1993
-Gibraltar
-3. Juni
-1993
-Insel Man
-25. November 2002
-Jersey*
-11. April
-2003
-Kaimaninseln
-3. Juni
-1993
-Montserrat
-3. Juni
-1993
-Turks- und Caicosinseln
-3. Juni
-1993
-Vietnam*
-4. November 1997 B
-Zentralafrikanische Republik
-15. Oktober
-2001 B
-Zypern
-26. November 1973 B
-*
-
-Inkrafttreten
-
-16. August
-1976
-12. Juni
-1979
-7. September 1995
-1. Januar
-1993
-21. Oktober
-1979
-30. Juni
-1981
-21. Mai
-1996
-14. Juli
-1988
-18. Februar
-1979
-17. Oktober
-1979
-16. August
-1976
-10. Oktober
-1995
-16. August
-1976
-17. Mai
-1988
-15. Juli
-1980
-22. Juni
-1986
-3. Juni
-1993
-3. Juni
-1993
-13. Dezember 1990
-3. Juni
-1993
-3. Juni
-1993
-3. Juni
-1993
-25. November 2002
-11. April
-2003
-3. Juni
-1993
-3. Juni
-1993
-3. Juni
-1993
-2. Februar
-1998
-13. Januar
-2002
-16. August
-1976
-
-Vorbehalte und Erklärungen
-Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen
-und englischen Texte können auf der Internet-Seite der Vereinten Nationen:
-http://untreaty.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
-
-31
-
-0.812.121.02
-
-32
-
-Therapeutische Substanzen. Medizinisches und Laboratoriumsmaterial
+[^1]: AS 1996 1751
+[^2]: SR 0.812.121.0
