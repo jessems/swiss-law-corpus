@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 2 05"
 title: "Loi sur les établissements publics médicaux"
 lang: "fr"
-version: "2018-05-01"
-source: "https://www.lexfind.ch/tolv/177409/fr"
+version: "2018-07-28"
+source: "https://www.lexfind.ch/tolv/177410/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31598"
 format: "pdf"
 ---
@@ -46,12 +46,10 @@ e) soins palliatifs dispensés aux patients selon une approche globale, intégra
 Art. 2A (37) Contrats de prestations
 1 Les établissements concluent avec l’Etat un contrat de prestations d’une durée de 4 ans. (41)
 2 Ce contrat leur confère une autonomie de gestion accrue et assure des prestations de qualité au meilleur prix. Il contient notamment les prestations fournies par les établissements, le
-plan financier pluriannuel et le montant des indemnités annuelles de fonctionnement et d’investissement de l’Etat.(41)
-3 L’indemnité annuelle d’investissement comprend le renouvellement et les nouveaux objets en matière d’équipements, d’équipements médicaux, d’équipements informatiques et
-d’entretien des bâtiments, à l’exclusion des nouvelles constructions immobilières qui font l’objet de projets de loi spécifiques.
-4 Un projet de loi de financement pluriannuel, auquel est annexé le contrat de prestations entre l’Etat et les établissements, y compris le montant des contributions financières de l’Etat
+plan financier pluriannuel et le montant des indemnités annuelles de fonctionnement de l’Etat.(43)
+3 Un projet de loi de financement pluriannuel, auquel est annexé le contrat de prestations entre l’Etat et les établissements, y compris le montant des contributions financières de l’Etat
 qui sont fixées par tranche annuelle pour la durée totale du contrat, est soumis au Grand Conseil. L’adoption de la loi par le Grand Conseil porte ratification du contrat de
-prestations. (41)
+prestations. (43)
 Art. 3 (8) Fonctionnement des établissements
 1 Les établissements dispensent des soins hospitaliers et peuvent avoir une activité destinée à des malades traités ambulatoirement.
 2 Les soins ambulatoires comportent :
@@ -93,9 +91,9 @@ au secret professionnel institué par l’article 321 du code pénal.(41)
 2 Le secret de fonction couvre toutes les informations dont ils ont connaissance dans l’exercice de leurs fonctions dans la mesure où la loi sur l’information du public, l’accès aux
 documents et la protection des données personnelles(35), du 5 octobre 2001, ne leur permet pas de les communiquer à autrui.
 3 Le personnel médical et ses auxiliaires ne communiquent des indications sur les affections des malades et les traitements suivis par eux au personnel non médical que dans les
-
 limites nécessaires à l’administration des soins et à leur facturation.
 4 L’obligation de garder le secret subsiste après la cessation des rapports de service.
+
 5 Les membres du personnel cités à comparaître dans un procès civil, pénal ou administratif pour y être entendus comme témoins sur des informations parvenues à leur connaissance
 dans l’exercice de leurs fonctions doivent demander sans retard au conseil d’administration, par l’intermédiaire de leur direction générale, l’autorisation écrite de témoigner. Ils ne
 peuvent témoigner que dans le cadre de l’autorisation reçue.(41)
@@ -146,8 +144,8 @@ a) du produit de la facturation des frais relatifs aux services dispensés;
 b) des sommes versées pour l’enseignement et la recherche par le département de l’instruction publique, de la culture et du sport (34);
 c) des sommes versées pour la mise en œuvre de programmes de santé publique par le département chargé de la santé; (42)
 d) des revenus du patrimoine; (42)
-e) d’une indemnité de fonctionnement et d’une indemnité d’investissement déterminées par les contrats de prestations et octroyées par le Grand Conseil dans le cadre du vote du
-budget annuel.(42)
+e) d’une indemnité de fonctionnement déterminée par les contrats de prestations et octroyée par le Grand Conseil dans le cadre du vote du budget annuel; (43)
+f) d’indemnités d’investissement faisant l’objet de projets de loi spécifiques. (43)
 
 Chapitre V Facturation et contentieux
 Art. 13 Modalités
@@ -247,8 +245,8 @@ Art. 41(41) Dispositions transitoires du 21 avril 2016
 Gestion des biens des cliniques de Joli-Mont et de Montana, établissement dissout
 
 1 La gestion des biens propres mobiliers et immobiliers des cliniques de Joli‑Mont et de Montana, établissement dissout sans liquidation par reprise des biens par les Hôpitaux
-
 universitaires de Genève, est confiée auxdits Hôpitaux universitaires de Genève, dès le 1er juillet 2016.
+
 2 Les Hôpitaux universitaires de Genève reprennent les actifs et les passifs, ainsi que les charges et les revenus des cliniques à la valeur pour lesquels ils figurent dans les états
 financiers audités arrêtés à la date de reprise. Ce transfert de patrimoine porte également sur l’ensemble des droits et obligations contractés par les cliniques de Joli-Mont et de
 Montana.
@@ -343,6 +341,9 @@ a. : 2A/5, 15, chap. I du titre II, chap. V du titre II, 33, 34, 35, 35A
 42. n. : (d. : 12/2c-d >> 12/2d-e) 12/2c;
 n.t. : 5/2, 6, 7, 19/1;
 a. : 5/2, 5/3, 5/5 ( d. : 5/4 >> 5/2), 7A, 8, 20/1a ( d. : 20/1b-g >> 20/1a-e), 20/2, 20/3, 20/4, 20/5, 20/6, 20/7
+43. n. : 12/2f;
+n.t. : 2A/2, 12/2e;
+a. : 2A/3 ( d. : 2A/4 >> 2A/3)
 
 17.12.1981 01.02.1983
 21.01.1982 13.03.1982
@@ -394,3 +395,5 @@ a. : 5/2, 5/3, 5/5 ( d. : 5/4 >> 5/2), 7A, 8, 20/1a ( d. : 20/1b-g >> 20/1a-e), 
 21.04.2016 01.07.2016
 
 22.09.2017 01.05.2018
+
+23.03.2018 28.07.2018
