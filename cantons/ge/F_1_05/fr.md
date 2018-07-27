@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "F 1 05"
 title: "Loi sur la police"
 lang: "fr"
-version: "2017-03-01"
-source: "https://www.lexfind.ch/tolv/171196/fr"
+version: "2018-07-28"
+source: "https://www.lexfind.ch/tolv/171197/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31017"
 format: "pdf"
 ---
@@ -405,10 +405,21 @@ La loi sur la police, du 26 octobre 1957, est abrogée.
 Art. 66 Entrée en vigueur
 Le Conseil d’Etat fixe la date d’entrée en vigueur de la présente loi.
 Art. 67 Dispositions transitoires
-Jusqu’à l’entrée en vigueur d’une nouvelle grille salariale ayant fait l’objet d’une négociation avec les organisations représentatives du personnel, les éléments suivants, tels que prévus
-en faveur des policiers par les articles 47 et 52 de la loi sur la police, du 26 octobre 1957, sont maintenus :
+1 Jusqu’à l’entrée en vigueur d’une nouvelle grille salariale ayant fait l’objet d’une négociation avec les organisations représentatives du personnel, les éléments suivants, tels que
+prévus en faveur des policiers par les articles 47 et 52 de la loi sur la police, du 26 octobre 1957, sont maintenus :
 a) indemnité pour risques inhérents à la fonction;
 b) assurance-maladie.
+Modifications du 25 mai 2018
+
+2 La prise en charge de l’assurance-maladie, au sens de l’alinéa 1, lettre b, est remplacée, dès le 1 er janvier 2019, par le paiement d’une indemnité forfaitaire mensuelle de 583,30 F,
+pour les collaborateurs qui remplissent l’une des conditions suivantes :
+a) policiers au bénéfice d’une lettre d’engagement au 1 er janvier 2018;
+b) assistants de sécurité publique de niveau 4 au bénéfice d’une lettre d’engagement au 1 er janvier 2018;
+c) policiers ayant terminé au plus tard le 31 décembre 2018 l’école de police commencée en 2017;
+d) officiers supérieurs et policiers brevetés mis au bénéfice d’une lettre d’engagement entre le 1 er janvier 2018 et l’entrée en vigueur du présent alinéa. (3)
+3 L’indemnité prévue à l’alinéa 2 est réduite en cas de travail à temps partiel, proportionnellement au taux d’activité. (3)
+4 Dès le 1 er janvier 2019, à défaut de remplir les conditions posées à l’alinéa 2, les policiers et les assistants de sécurité publique de niveau 4 ne bénéficient d’aucun droit à la prise en
+charge de l’assurance-maladie ni au versement d’une indemnité. (3)
 
 RSG
 
@@ -434,9 +445,14 @@ Entrée en vigueur
 17.11.2016
 01.03.2017
 
+25.05.2018
+
+28.07.2018
+
 Modifications et commentaire :
 a. ad 56, 57, 58 : (autre date d’entrée en vigueur)
 1. a. : 44 (Arrêt de la chambre constitutionnelle de la Cour de justice ACST/11/2016)
 2. n. : 56/4, 56/5, 57/2, 57/3, 57/4;
 n.t. : 56/1a, 56/3, 57/1 phr. 1, 57/1a, 58/1 phr. 1, 58/1a, 58/2, 58/3, 58/4, 58/5;
 a. : 67/2
+3. n. : 67/2, 67/3, 67/4
