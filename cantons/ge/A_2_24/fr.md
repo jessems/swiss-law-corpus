@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "A 2 24"
 title: "Loi sur l’organisation des institutions de droit public"
 lang: "fr"
-version: "2018-05-01"
-source: "https://www.lexfind.ch/tolv/180513/fr"
+version: "2018-07-28"
+source: "https://www.lexfind.ch/tolv/180514/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32050"
 format: "pdf"
 ---
@@ -163,8 +163,9 @@ De par la loi
 
 1 La qualité de membre d’un conseil est incompatible avec celles :
 a) de membre du Conseil d’Etat, de chancelier d’Etat ou de vice-chancelier d’Etat;
-b) de magistrat du pouvoir judiciaire, sauf pour les juges prud’hommes et les juges assesseurs;
-c) de magistrat et de membre du personnel subordonné à la Cour des comptes et au service d’audit interne de l’Etat.
+b) de député au Grand Conseil. Cette restriction s’applique uniquement aux établissements de droit public principaux définis à l’article 3, alinéa 1 de la présente loi; (2)
+c) de magistrat du pouvoir judiciaire, sauf pour les juges prud’hommes et les juges assesseurs; (2)
+d) de magistrat et de membre du personnel subordonné à la Cour des comptes et au service d’audit interne de l’Etat. (2)
 2 Si le cas d’incompatibilité survient en cours de mandat, la personne concernée perd de plein droit la qualité de membre du conseil avec effet au jour de la survenance du cas
 d’incompatibilité.
 Autorisation préalable
@@ -196,9 +197,9 @@ Art. 19 Devoir de fidélité
 l’activité qu’ils déploient au sein de l’institution concernée que par leur comportement général.
 2 Ils se doivent de remplir tous les devoirs de leur fonction consciencieusement et avec diligence, en vue du bon accomplissement des tâches et missions de l’institution.
 3 Ils doivent éviter tout conflit d’intérêts dans cette activité.
+
 4 Ainsi, les membres du conseil, quel que soit leur mode de nomination, ne doivent être, ni directement ni indirectement, fournisseurs de l’institution ou chargés de travaux pour le
 compte de celle-ci.
-
 Art. 20 Récusation
 1 Les motifs de récusation prévus à l’article 15 de la loi sur la procédure administrative, du 12 septembre 1985, s’appliquent aux membres des conseils.
 2 Si un motif de récusation est réalisé, le membre concerné doit en informer immédiatement le président du conseil. Dans ce cas, il ne participe pas aux délibérations et aux prises de
@@ -280,8 +281,8 @@ l’institution concernée, fixent les compétences pour autoriser de telles op�
 est nécessaire pour la garantie des emprunts dépassant 50 millions de francs.
 Art. 32 Projet de budget
 1 Le projet de budget des institutions est soumis à l’approbation du Conseil d’Etat.
-2 Le Conseil d’Etat peut fixer des exigences de forme relatives à l’élaboration du projet de budget. Ces exigences peuvent être différentes selon les institutions.
 
+2 Le Conseil d’Etat peut fixer des exigences de forme relatives à l’élaboration du projet de budget. Ces exigences peuvent être différentes selon les institutions.
 Art. 33 Etats financiers
 1 Les états financiers sont établis conformément à la loi sur la gestion administrative et financière de l'Etat, du 4 octobre 2013.
 2 Les états financiers des entités faisant partie du périmètre de consolidation au sens de l’article 58, lettre h, de la loi sur la gestion administrative et financière de l’Etat, du 4 octobre
@@ -363,6 +364,7 @@ Art. 46 Organes
 Les organes des institutions sont :
 a) le conseil d’administration, le conseil de fondation ou la commission administrative;
 b) la direction ou le secrétariat;
+
 c) l’organe de révision.
 
 Chapitre II Conseil d’administration, conseil de fondation et commission administrative
@@ -412,8 +414,8 @@ l'article 18.
 6 Le montant de la rémunération des membres des conseils fixé pour la période 2014-2018 reste en vigueur jusqu'au premier renouvellement intégral suivant l'entrée en vigueur de la
 présente loi.
 7 Pour les institutions au bénéfice d’un contrat de prestations, l’article 35, alinéa 1, ne prend effet qu’au 1 er janvier de l’année suivant le renouvellement d’un éventuel contrat de
-prestations; pour les autres institutions, si la présente loi n’entre pas en vigueur un 1 er janvier, l’article 35, alinéa 1, prend effet au 1 er janvier de l’année qui suit l’entrée en vigueur de la
-présente loi.
+prestations; pour les autres institutions, si la présente loi n’entre pas en vigueur un 1 er janvier, l’article 35, alinéa 2, prend effet au 1 er janvier de l’année qui suit l’entrée en vigueur de la
+présente loi.(1)
 8 L’article 33 s’applique dès l’exercice comptable suivant l’année de l’entrée en vigueur de la présente loi.
 
 RSG
@@ -424,10 +426,20 @@ A 2 24
 
 L sur l’organisation des institutions de droit public
 
-Modification : néant
-
 Date d'adoption
-22.09.2017
 
 Entrée en vigueur
+
+22.09.2017
+
 01.05.2018
+
+27.04.2018
+24.05.2018
+
+27.04.2018
+28.07.2018
+
+Modifications :
+1. n.t. : rectification selon 216A/3a, B 1 01 (55/7)
+2. n. : (d. : 17/1b-c >> 17/1c-d) 17/1b
