@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 1 03"
 title: "Loi sur la santé"
 lang: "fr"
-version: "2016-05-14"
-source: "https://www.lexfind.ch/tolv/178817/fr"
+version: "2018-07-28"
+source: "https://www.lexfind.ch/tolv/178818/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31738"
 format: "pdf"
 ---
@@ -110,6 +110,20 @@ santé et un représentant d’organisations se vouant statutairement à la déf
 Cour de justice (8).
 6 Cette commission du secret professionnel est rattachée administrativement au département.
 7 Elle exerce en toute indépendance les compétences que la présente loi lui confère.
+Art. 12A(18) Commission de surveillance en matière d’assistance au suicide
+1 Il est institué une commission chargée de surveiller la pratique de l’assistance au suicide (ci-après : la commission).
+2 En sa qualité de commission officielle, la commission est placée sous la surveillance du Conseil d’Etat. Elle est rattachée administrativement au département chargé de la santé.
+3 Le Conseil d’Etat nomme les membres de la commission ainsi que des suppléants, lui attribue les ressources nécessaires à l’accomplissement de sa tâche et fixe ses règles de
+fonctionnement par voie réglementaire.
+4 La commission exerce en toute indépendance les compétences que le présent article lui confère.
+5 Les membres de la commission, y compris le personnel auxiliaire, sont soumis au secret professionnel au sens de l’article 321 du code pénal suisse.
+6 La commission est composée de 5 membres soit un médecin du Centre universitaire romand de médecine légale, qui assume la présidence, un représentant de la direction générale
+de la santé, un spécialiste de bioéthique, un avocat et un représentant d’organisations se vouant statutairement à la défense des droits des patients.
+7 La commission peut être saisie par toute personne qui, connaissant l’existence d’un projet d’assistance au suicide, aurait des raisons sérieuses de penser que la personne suicidante
+est sous influence ou incapable de discernement et n’est donc pas libre d’exprimer ses doutes, cas échéant de changer son projet de suicide.
+8 L’identité de la personne qui signale le cas reste confidentielle. Toute personne qui renseigne la commission en passant outre un secret de fonction ou un secret professionnel n’est
+pas punissable.
+9 Dans les cas qui le justifient, la commission alerte immédiatement le Ministère public.
 Art. 13 Communes
 1 Les communes veillent, dans le cadre de leurs compétences, au maintien de l’hygiène générale conformément à l’article 125 de la présente loi.
 2 Elles remplissent les autres tâches et compétences qui leur sont attribuées par la législation cantonale.
@@ -161,6 +175,7 @@ mesures visant à limiter les effets néfastes de ces maladies sur la santé et 
 3 Il encourage leur prévention, notamment par des campagnes de vaccinations qu’il peut rendre obligatoires si nécessaire, conformément aux dispositions de la loi fédérale.
 Art. 22 Prévention des atteintes à la santé liées à l’environnement
 L’Etat encourage les mesures destinées à prévenir les atteintes à la santé dues à l’environnement naturel et bâti, et soutient les actions visant à maintenir ou rétablir un environnement
+
 propice à la santé.
 Art. 23 Promotion de la santé mentale
 L’Etat soutient les actions de promotion de la santé mentale et de prévention des troubles psychiques.
@@ -173,7 +188,6 @@ Art. 26 Prévention des accidents
 1 L’Etat encourage les actions de prévention des accidents, comportant des mesures passives agissant sur l’environnement et des mesures actives agissant sur les comportements.
 2 Il soutient la diffusion dans les populations concernées d’informations sur les comportements sûrs et sur la gestion et la maîtrise des risques.
 Art. 27 Prévention des dépendances
-
 1 L’Etat soutient les actions de prévention des addictions ainsi que les mesures de réduction des risques dans ce domaine, en particulier auprès des mineurs.
 2 La publicité pour les boissons alcoolisées, les produits du tabac, les médicaments et les autres substances nuisibles à la santé est interdite dans les limites des dispositions fédérales
 et cantonales.
@@ -240,6 +254,7 @@ tenu des exigences des soins et du fonctionnement de l’institution de santé.
 4 Le patient a droit en tout temps aux visites de l’aumônier de l’institution de santé ainsi qu’à celle de son conseiller spirituel extérieur.
 Art. 38 Accompagnement des patients en institution de santé
 1 Le patient suivi par une institution de santé a droit à une assistance et à des conseils. Il a droit en particulier au soutien de ses proches.
+
 2 Le patient séjournant dans une institution de santé a le droit de demander un accompagnement par un représentant d'organisme ou une personne reconnue à cette fin par le
 département. Il a également droit à cet accompagnement pendant la durée de toutes les procédures découlant de la présente loi ou des dispositions du code civil suisse relatives au
 placement à des fins d'assistance. (11)
@@ -247,6 +262,24 @@ placement à des fins d'assistance. (11)
 Art. 39 Accompagnement des patients en fin de vie
 1 Les patients en fin de vie ont droit aux soins, au soulagement et au réconfort appropriés. Leurs proches doivent bénéficier d’une assistance et des conseils nécessaires.
 2 Les patients en fin de vie bénéficient d’un accompagnement adéquat et peuvent se faire entourer de leurs proches sans restriction horaire.
+Art. 39A(18) Assistance au suicide en EMPP et EMS
+1 Les établissements médicaux privés et publics (EMPP) et les établissements médico-sociaux (EMS) ne peuvent refuser la tenue d’une assistance au suicide en leur sein, demandée
+par un patient ou un résidant, si les conditions suivantes sont remplies :
+a) le patient ou le résidant :
+1° est capable de discernement pour ce qui est de sa décision de se suicider et persiste dans sa volonté de se suicider,
+2° souffre d’une maladie ou de séquelles d’accident, graves et incurables;
+b) des alternatives, en particulier celles liées aux soins palliatifs, ont été discutées avec le patient ou le résidant.
+2 Le médecin directement en charge du patient hospitalisé ou le médecin-traitant du résidant en EMS peut, en cas de doute sur les conditions énoncées à l’alinéa 1, solliciter l’avis d’un
+autre médecin autorisé à pratiquer dans le canton de Genève ou, si une telle commission existe, l’avis d’une commission d’évaluation interne à l’établissement ou représentative des
+établissements. Les mêmes prérogatives peuvent aussi être exercées par le médecin responsable de l’établissement.
+3 Cas échéant, le médecin mandaté, ou la commission d’évaluation, se détermine par écrit sur la demande d’assistance au suicide dans un délai raisonnable. Il en informe les
+instances de direction de l’établissement.
+4 Si le patient dispose d’un logement extérieur et lorsque l’établissement n’a pas une mission d’hébergement médico-social, le médecin responsable peut refuser que l’assistance au
+suicide se déroule au sein de l’établissement, à la condition que le retour du patient dans son logement soit raisonnablement exigible.
+5 Le personnel des établissements et les médecins (médecin directement en charge du patient, médecin responsable hospitalier, médecin-traitant, ou médecin-répondant des résidants
+en EMS) ne peuvent être contraints de participer à la procédure de mise en œuvre d’une assistance au suicide.
+6 Le moyen employé pour la mise en œuvre de l’assistance au suicide est soumis à prescription médicale.
+7 Le département précise les conditions d’application de cet article, après consultation des partenaires concernés.
 Art. 40 Devoirs des patients
 1 Les patients s’efforcent de contribuer au bon déroulement des soins, notamment en donnant aux professionnels de la santé les renseignements les plus complets sur leur santé et en
 suivant les prescriptions qu’ils ont acceptées.
@@ -302,6 +335,7 @@ a) si d'autres mesures moins restrictives de la liberté personnelle ont échou�
 b) si le comportement du patient présente un grave danger menaçant sa vie ou son intégrité corporelle ou celles d'un tiers. (11)
 3 Le médecin responsable d’une institution de santé peut déléguer cette prérogative à un autre professionnel de la santé compétent.
 4 La mise en cellule d'isolement à caractère carcéral est interdite.
+
 Art. 51 Mesures de contrainte – Modalités et protection des patients
 1 La surveillance du patient est renforcée pendant toute la durée de la mesure de contrainte, dont le maintien fait l’objet d’évaluations régulières et fréquentes. Un protocole comprenant
 le but et le type de chaque mesure utilisée, ainsi que le nom de la personne responsable et le résultat des évaluations est inséré dans le dossier du patient.
@@ -331,7 +365,6 @@ prépondérant de tiers.
 2 A cet effet, les proches désignent un médecin chargé de recueillir les données médicales nécessaires à leur information et de les leur transmettre.
 3 Les médecins concernés doivent saisir la commission chargée de statuer sur les demandes de levée du secret professionnel, au sens de l’article 321, alinéa 2, du code pénal suisse.
 4 Par proches, on entend les personnes visées à l’article 378, alinéa 1, du code civil suisse.
-
 Art. 56 Traitement des données
 1 Le traitement des données du patient, en particulier la communication de données à autrui, est régi par la législation fédérale, la législation cantonale sur la protection des données
 personnelles ainsi que par les dispositions spéciales de la présente loi.
@@ -381,6 +414,7 @@ Art. 65 Formation des professionnels de la santé
 patients devant toujours être respectée.
 2 Le patient a le droit de refuser de participer à une activité spécifique de formation des professionnels de la santé. Il peut également retirer, à tout moment, le consentement
 préalablement donné, sans crainte d’en subir un préjudice dans le cadre des soins dont il a besoin.
+
 3 La formation des professionnels de la santé doit être donnée dans le respect de la dignité et de la sphère privée des patients.
 Art. 66 Interruption de grossesse
 Le Conseil d’Etat fixe les modalités d’application des dispositions du code pénal suisse en matière d’interruption de grossesse. Il désigne en particulier les autorités compétentes.
@@ -409,7 +443,6 @@ Art. 71 Champ d’application
 1 Le présent chapitre s’applique aux professionnels de la santé qui fournissent des soins en étant en contact avec leurs patients ou en traitant leurs données médicales et dont l’activité
 doit être contrôlée pour des raisons de santé publique. (15)
 2 Tout soin qui, compte tenu de la formation et de l’expérience requises pour le prodiguer, relève spécifiquement d’une profession soumise à la présente loi ne peut être fourni que par
-
 une personne ayant le droit de pratiquer cette profession.
 3 Le Conseil d’Etat établit périodiquement par voie réglementaire la liste des professions soumises au présent chapitre ainsi que les conditions spécifiques de leur droit de pratique.
 Art. 71A(4) Professions médicales universitaires
@@ -460,6 +493,7 @@ pharmacie. Les autres professions de la santé ne sont pas exclusives les unes d
 associations professionnelles concernées.(4)
 
 Section 3 Droits et devoirs
+
 Art. 80(4) Devoirs professionnels
 Sauf dispositions contraires de la présente loi, les devoirs professionnels prévus à l’article 40 de la loi fédérale sur les professions médicales, du 23 juin 2006, s’appliquent à tous les
 professionnels de la santé.
@@ -488,7 +522,6 @@ Art. 85(4) Assurance responsabilité civile
 1 Les professionnels de la santé qui entendent exercer à titre indépendant ou dépendant sous leur propre responsabilité doivent être couverts par une assurance responsabilité civile
 professionnelle.
 2 L’assurance responsabilité civile professionnelle doit offrir une couverture adaptée à la nature et à l’étendue des risques liés aux activités développées.
-
 Art. 86 Formation continue
 1 Tout professionnel de la santé doit suivre régulièrement une formation continue.
 2 Le Conseil d’Etat encourage les professionnels de la santé à compléter leur formation.
@@ -537,6 +570,7 @@ Chapitre VII Pratiques complémentaires
 Art. 97 Principes
 1 Le professionnel de la santé peut recourir à toute pratique complémentaire pouvant répondre aux besoins de ses patients dûment informés et pour laquelle il a la formation et
 l’expérience nécessaires, après inscription dans les registres du département.
+
 2 Une personne qui ne pratique pas une profession de la santé peut recourir à une pratique complémentaire uniquement :
 a) si elle dispose d’une formation et de l’expérience nécessaires; (15)
 b) si elle est inscrite dans les registres du département; (15)
@@ -569,7 +603,6 @@ procéder aux contrôles nécessaires afin de s’assurer du respect des exigenc
 
 Chapitre VIII Institutions de santé
 Art. 100 Définition et champ d’application
-
 1 Par institution de santé, on entend tout établissement, organisation, institut ou service qui a, parmi ses missions, celle de fournir des soins.
 2 Le Conseil d’Etat détermine les catégories d’institutions de santé. (15)
 3 Les cabinets individuels ou de groupe ne sont pas soumis au présent chapitre.
@@ -648,7 +681,6 @@ renouvelable des médicaments à leurs patients dans les cas d’urgence.(4)
 Art. 115 Vente par correspondance
 Le département est compétent pour délivrer les autorisations de vente par correspondance conformément à la législation fédérale en la matière.
 Art. 116 Autorisation du commerce de détail
-
 1 La remise des médicaments doit se faire en pharmacie ou dans les lieux ou par les autres personnes désignées par ordonnance du Conseil fédéral.
 2 Les institutions de santé remettant des médicaments doivent posséder une autorisation délivrée par le département.
 3 Cette autorisation n’est accordée qu’aux institutions disposant du personnel, des locaux et des équipements tels que fixés par le Conseil d’Etat, les compétences de l’autorité fédérale
@@ -789,6 +821,7 @@ Les décisions définitives infligeant une amende administrative en application 
 la poursuite pour dettes et la faillite, du 11 avril 1889.
 Art. 133A(4) Prescription
 Les dispositions prévues à l’article 46 de la loi fédérale sur les professions médicales universitaires, du 23 juin 2006, en matière de prescription sont applicables aux procédures
+
 disciplinaires visées par la présente loi.
 Art. 134 Sanctions pénales
 1 Sous réserve des sanctions pénales visées par les lois fédérales spécifiques, est passible d’amende la personne qui : (15)
@@ -822,7 +855,6 @@ c) la loi sur les prélèvements et les transplantations d’organes et de tissu
 d) la loi concernant les rapports entre membres des professions de la santé et patients, du 6 décembre 1987;
 e) la loi sur l’exercice des professions de la santé, les établissements médicaux et diverses entreprises du domaine médical, du 11 mai 2001.
 Art. 137 Entrée en vigueur
-
 Le Conseil d'Etat fixe la date d'entrée en vigueur de la présente loi.
 Art. 138 Dispositions transitoires
 1 Les institutions de santé ainsi que les personnes souhaitant exercer une profession de la santé ou une pratique complémentaire sont assujetties aux dispositions relatives à celles-ci
@@ -891,9 +923,11 @@ L sur la santé
 
 29.01.2016
 18.03.2016
+24.05.2018
 
 30.03.2016
 14.05.2016
+28.07.2018
 
 Modifications et commentaire :
 a. ad 59, 136/c : (autre date d’entrée en vigueur)
@@ -919,3 +953,4 @@ n.t. : 25, 71/1, 75/1b, 75/1c, 78 phr. 2, 99/2d, 100/2, 120, chap. XI, 126/1 phr
 a. : 41
 16. n.t. : 61, 62, 63, 64
 17. n.t. : 74, 75/1, 79/1, 102/1, 102/3
+18. n. : 12A, 39A
