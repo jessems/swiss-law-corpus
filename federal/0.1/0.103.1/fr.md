@@ -4,8 +4,8 @@ sr: "0.103.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/725_725_725"
 title: "Pacte international du 16 décembre 1966 relatif aux droits économiques, sociaux et culturels"
 lang: "fr"
-version: "2015-03-13"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/725_725_725/20150313/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-725_725_725-20150313-fr-pdf-a.pdf"
+version: "2018-07-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/725_725_725/20180730/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-725_725_725-20180730-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approuvé par l’Assemblée fédérale le 13 décembre 19911
 Instrument d’adhésion déposé par la Suisse le 18 juin 1992
 Entré en vigueur pour la Suisse le 18 septembre 1992
 
-(Etat le 13 mars 2015)
+(Etat le 30 juillet 2018)
 
 Les Etats parties au présent Pacte,
 considérant que, conformément aux principes énoncés dans la Charte des Nations
@@ -117,28 +117,27 @@ Les Etats parties au présent Pacte reconnaissent le droit qu’a toute personne
 de conditions de travail justes et favorables, qui assurent notamment:
 a)
 
-La rémunération qui procure, au minimum, à tous les travailleurs:
-i) Un salaire équitable et une rémunération égale pour un travail de valeur
+la rémunération qui procure, au minimum, à tous les travailleurs:
+i) un salaire équitable et une rémunération égale pour un travail de valeur
 égale sans distinction aucune; en particulier, les femmes doivent avoir
 la garantie que les conditions de travail qui leur sont accordées ne sont
 pas inférieures à celles dont bénéficient les hommes et recevoir la
-même rémunération qu’eux pour un même travail;
-ii) Une existence décente pour eux et leur famille conformément aux dispositions du présent Pacte;
+même rémunération qu’eux pour un même travail,
+ii) une existence décente pour eux et leur famille conformément aux dispositions du présent Pacte;
 
 b)
 
-La sécurité et l’hygiène du travail;
+la sécurité et l’hygiène du travail;
 
 c)
 
-La même possibilité pour tous d’être promus, dans leur travail, à la catégorie
+la même possibilité pour tous d’être promus, dans leur travail, à la catégorie
 supérieure appropriée, sans autre considération que la durée des services
 accomplis et les aptitudes;
 
 d)
 
-Le repos, les loisirs, la limitation raisonnable de la durée du travail et les
-congés payés périodiques, ainsi que la rémunération des jours fériés.
+le repos, les loisirs, la limitation raisonnable de la durée du travail et les congés payés périodiques, ainsi que la rémunération des jours fériés.
 
 3
 
@@ -150,21 +149,21 @@ Art. 8
 1. Les Etats parties au présent Pacte s’engagent à assurer:
 a)
 
-Le droit qu’a toute personne de former avec d’autres des syndicats et de
+le droit qu’a toute personne de former avec d’autres des syndicats et de
 s’affilier au syndicat de son choix, sous la seule réserve des règles fixées par
 l’organisation intéressée, en vue de favoriser et de protéger ses intérêts économiques et sociaux. L’exercice de ce droit ne peut faire l’objet que des
 seules restrictions prévues par la loi et qui constituent des mesures nécessaires, dans une société démocratique, dans l’intérêt de la sécurité nationale
-ou de l’ordre public, ou pour protéger les droits et les libertés d’autrui.
+ou de l’ordre public, ou pour protéger les droits et les libertés d’autrui;
 
 b)
 
-Le droit qu’ont les syndicats de former des fédérations ou des confédérations
+le droit qu’ont les syndicats de former des fédérations ou des confédérations
 nationales et le droit qu’ont celles-ci de former des organisations syndicales
-internationales ou de s’y affilier.
+internationales ou de s’y affilier;
 
 c)
 
-Le droit qu’ont les syndicats d’exercer librement leur activité, sans limitations autres que celles qui sont prévues par la loi et qui constituent des mesures nécessaires, dans une société démocratique, dans l’intérêt de la sécurité
+le droit qu’ont les syndicats d’exercer librement leur activité, sans limitations autres que celles qui sont prévues par la loi et qui constituent des mesures nécessaires, dans une société démocratique, dans l’intérêt de la sécurité
 nationale ou de l’ordre public, ou pour protéger les droits et les libertés
 d’autrui.
 
@@ -230,14 +229,14 @@ coopération internationale, les mesures nécessaires, y compris des programmes
 concrets:
 a)
 
-Pour améliorer les méthodes de production, de conservation et de distribution des denrées alimentaires par la pleine utilisation des connaissances
+pour améliorer les méthodes de production, de conservation et de distribution des denrées alimentaires par la pleine utilisation des connaissances
 techniques et scientifiques, par la diffusion de principes d’éducation nutritionnelle et par le développement ou la réforme des régimes agraires, de
 manière à assurer au mieux la mise en valeur et l’utilisation des ressources
 naturelles;
 
 b)
 
-Pour assurer une répartition équitable des ressources alimentaires mondiales
+pour assurer une répartition équitable des ressources alimentaires mondiales
 par rapport aux besoins, compte tenu des problèmes qui se posent tant aux
 pays importateurs qu’aux pays exportateurs de denrées alimentaires.
 
@@ -283,30 +282,30 @@ des Nations Unies pour le maintien de la paix.
 exercice de ce droit:
 a)
 
-L’enseignement primaire doit être obligatoire et accessible gratuitement à
+l’enseignement primaire doit être obligatoire et accessible gratuitement à
 tous;
 
 b)
 
-L’enseignement secondaire, sous ses différentes formes, y compris l’enseignement secondaire technique et professionnel, doit être généralisé et
+l’enseignement secondaire, sous ses différentes formes, y compris l’enseignement secondaire technique et professionnel, doit être généralisé et
 rendu accessible à tous par tous les moyens appropriés et notamment par
 l’instauration progressive de la gratuité;
 
 c)
 
-L’enseignement supérieur doit être rendu accessible à tous en pleine égalité,
+l’enseignement supérieur doit être rendu accessible à tous en pleine égalité,
 en fonction des capacités de chacun, par tous les moyens appropriés et
 notamment par l’instauration progressive de la gratuité;
 
 d)
 
-L’éducation de base doit être encouragée ou intensifiée, dans toute la mesure
+l’éducation de base doit être encouragée ou intensifiée, dans toute la mesure
 possible, pour les personnes qui n’ont pas reçu d’instruction primaire ou qui
 ne l’ont pas reçue jusqu’à son terme;
 
 e)
 
-Il faut poursuivre activement le développement d’un réseau scolaire à tous
+il faut poursuivre activement le développement d’un réseau scolaire à tous
 les échelons, établir un système adéquat de bourses et améliorer de façon
 continue les conditions matérielles du personnel enseignant.
 
@@ -339,15 +338,15 @@ Art. 15
 1. Les Etats parties au présent Pacte reconnaissent à chacun le droit:
 a)
 
-De participer à la vie culturelle;
+de participer à la vie culturelle;
 
 b)
 
-De bénéficier du progrès scientifique et de ses applications;
+de bénéficier du progrès scientifique et de ses applications;
 
 c)
 
-De bénéficier de la protection des intérêts moraux et matériels découlant de
+de bénéficier de la protection des intérêts moraux et matériels découlant de
 toute production scientifique, littéraire ou artistique dont il est l’auteur.
 
 2. Les mesures que les Etats parties au présent Pacte prendront en vue d’assurer le
@@ -366,7 +365,7 @@ dans le Pacte.
 
 Tous les rapports sont adressés au Secrétaire général de l’Organisation des
 Nations Unies, qui en transmet copie au Conseil économique et social, pour
-examen, conformément aux dispositions du présent Pacte;
+examen, conformément aux dispositions du présent Pacte.
 
 7
 
@@ -506,14 +505,13 @@ Indépendamment des notifications prévues au par. 5 de l’art. 26, le Secréta
 Article:
 a)
 
-Des signatures apposées au présent Pacte et des instruments de ratification et
+des signatures apposées au présent Pacte et des instruments de ratification et
 d’adhésion déposés conformément à l’art. 26;
 
 b)
 
-De la date à laquelle le présent Pacte entrera en vigueur conformément à
-l’art. 27 et de la date à laquelle entreront en vigueur les amendements prévus
-à l’art. 29.
+de la date à laquelle le présent Pacte entrera en vigueur conformément à l’art. 27 et de la date à laquelle entreront en vigueur les amendements prévus à
+l’art. 29.
 
 Art. 31
 1. Le présent Pacte, dont les textes anglais, chinois, espagnol, français et russe font
@@ -528,7 +526,7 @@ certifiée conforme du présent Pacte à tous les Etats visés à l’art. 26.
 
 Droits de l’homme et libertés fondamentales
 
-Champ d’application le 13 mars 20155
+Champ d’application le 30 juillet 20185
 Etats parties
 
 Ratification
@@ -720,7 +718,7 @@ Congo (Kinshasa)
 1977
 
 RO 1993 725, 1993 3101, 1996 716, 2004 3875, 2006 591, 2007 413, 2009 587,
-2012 3147, 2015 989.
+2012 3147, 2015 989, 2018 2997.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (www.dfae.admin.ch/traites).
 
@@ -766,6 +764,7 @@ Guyana
 Haïti
 Honduras
 Hongrie*
+Iles Marshall
 Inde*
 Indonésie*
 Iran
@@ -778,7 +777,6 @@ Jamaïque
 Japon*
 Jordanie
 Kazakhstan
-Kenya*
 
 14 septembre
 10 avril
@@ -811,6 +809,7 @@ Kenya*
 8 octobre
 17 février
 17 janvier
+12 mars
 10 avril
 23 février
 24 juin
@@ -823,7 +822,6 @@ Kenya*
 21 juin
 28 mai
 24 janvier
-1er mai
 
 Entrée en vigueur
 
@@ -858,6 +856,7 @@ Entrée en vigueur
 2013 A
 1981
 1974
+2018 A
 1979 A
 2006 A
 1975
@@ -870,7 +869,6 @@ Entrée en vigueur
 1979
 1975
 2006
-1972 A
 
 14 décembre
 10 juillet
@@ -903,6 +901,7 @@ Entrée en vigueur
 8 janvier
 17 mai
 3 janvier
+12 juin
 10 juillet
 23 mai
 3 janvier
@@ -915,7 +914,6 @@ Entrée en vigueur
 21 septembre
 3 janvier
 24 avril
-3 janvier
 
 1981
 1990
@@ -948,6 +946,7 @@ Entrée en vigueur
 2014
 1981
 1976
+2018
 1979
 2006
 1976
@@ -960,7 +959,6 @@ Entrée en vigueur
 1979
 1976
 2006
-1976
 13
 
 0.103.1
@@ -974,6 +972,7 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Kenya*
 Kirghizistan
 Koweït*
 Laos
@@ -999,6 +998,7 @@ Moldova
 Monaco*
 Mongolie*
 Monténégro
+Myanmar*
 Namibie
 Népal
 Nicaragua
@@ -1013,12 +1013,11 @@ Palestine
 Panama
 Papouasie-Nouvelle-Guinée
 Paraguay
-Pays-Bas* **
+Pays-Bas**
 Aruba
 Curaçao
-Partie caraïbe (Bonaire,
-Sint Eustatius et Saba)
 
+1er mai
 7 octobre
 21 mai
 13 février
@@ -1044,6 +1043,7 @@ Sint Eustatius et Saba)
 28 août
 18 novembre
 23 octobre
+6 octobre
 28 novembre
 14 mai
 12 mars
@@ -1062,6 +1062,11 @@ Sint Eustatius et Saba)
 11 décembre
 11 décembre
 
+14
+
+Entrée en vigueur
+
+1972 A
 1994 A
 1996 A
 2007
@@ -1087,6 +1092,7 @@ Sint Eustatius et Saba)
 1997
 1974
 2006 S
+2017
 1994 A
 1991 A
 1980 A
@@ -1105,6 +1111,7 @@ Sint Eustatius et Saba)
 1978
 1978
 
+3 janvier
 7 janvier
 21 août
 13 mai
@@ -1130,6 +1137,7 @@ Sint Eustatius et Saba)
 28 novembre
 3 janvier
 3 juin
+6 janvier
 28 février
 14 août
 12 juin
@@ -1148,6 +1156,7 @@ Sint Eustatius et Saba)
 11 mars
 11 mars
 
+1976
 1995
 1996
 2007
@@ -1173,6 +1182,7 @@ Sint Eustatius et Saba)
 1997
 1976
 2006
+2018
 1995
 1991
 1980
@@ -1191,36 +1201,20 @@ Sint Eustatius et Saba)
 1979
 1979
 
-11 décembre
-
-1978
-
-11 mars
-
-1979
-
-14
-
-Entrée en vigueur
-
 0.103.1
 
 Droits économiques, sociaux et culturels. Pacte international
 
 Etats parties
 
-Ratification
-Adhésion (A)
-Déclaration de
-succession (S)
-
-Entrée en vigueur
-
+Partie caraïbe (Bonaire,
+Sint Eustatius et Saba)
 Sint Maarten
 Pérou
 Philippines
 Pologne
 Portugal* **
+Qatar*
 République centrafricaine
 République dominicaine
 République tchèque
@@ -1245,6 +1239,7 @@ Rwanda
 Saint-Marin
 Saint-Vincent-et-les Grenadines
 Salomon, Iles
+Sao Tomé-et-Principe
 Sénégal
 Serbie
 Seychelles
@@ -1256,16 +1251,21 @@ Soudan
 Sri Lanka
 Suède**
 Suisse
-Suriname
-Swaziland
-Syrie*
-Tadjikistan
 
+Entrée en vigueur
+
+Ratification
+Adhésion (A)
+Déclaration de
+succession (S)
+
+11 décembre
 11 décembre
 28 avril
 7 juin
 18 mars
 31 juillet
+21 mai
 8 mai
 4 janvier
 22 février
@@ -1280,9 +1280,11 @@ Tadjikistan
 
 1978
 1978
+1978
 1974
 1977
 1978
+2018 A
 1981 A
 1978 A
 1993 S
@@ -1296,10 +1298,12 @@ Tadjikistan
 1976
 
 11 mars
+11 mars
 28 juillet
 3 janvier
 18 juin
 31 octobre
+21 août
 8 août
 4 avril
 1er janvier
@@ -1313,10 +1317,12 @@ Tadjikistan
 20 août
 
 1979
+1979
 1978
 1976
 1977
 1978
+2018
 1981
 1978
 1993
@@ -1359,6 +1365,7 @@ Tadjikistan
 18 octobre
 9 novembre
 17 mars
+10 janvier
 13 février
 12 mars
 5 mai
@@ -1370,10 +1377,6 @@ Tadjikistan
 11 juin
 6 décembre
 18 juin
-28 décembre
-26 mars
-21 avril
-4 janvier
 
 1976
 1973
@@ -1381,6 +1384,7 @@ Tadjikistan
 1985 A
 1981 A
 1982 S
+2017
 1978
 2001 S
 1992 A
@@ -1392,10 +1396,6 @@ Tadjikistan
 1980 A
 1971
 1992 A
-1976 A
-2004 A
-1969 A
-1999 A
 
 20 août
 3 janvier
@@ -1403,6 +1403,7 @@ Tadjikistan
 18 janvier
 9 février
 7 juillet
+10 avril
 13 mai
 27 avril
 5 août
@@ -1414,10 +1415,6 @@ Tadjikistan
 11 septembre
 3 janvier
 18 septembre
-28 mars
-26 juin
-3 janvier
-4 avril
 
 1976
 1976
@@ -1425,6 +1422,7 @@ Tadjikistan
 1986
 1982
 1978
+2017
 1978
 1992
 1992
@@ -1436,10 +1434,6 @@ Tadjikistan
 1980
 1976
 1992
-1977
-2004
-1976
-1999
 15
 
 0.103.1
@@ -1453,6 +1447,10 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Suriname
+Swaziland
+Syrie*
+Tadjikistan
 Tanzanie
 Tchad
 Thaïlande*
@@ -1470,6 +1468,10 @@ Yémen*
 Zambie*
 Zimbabwe
 
+28 décembre
+26 mars
+21 avril
+4 janvier
 11 juin
 9 juin
 5 septembre
@@ -1490,6 +1492,10 @@ Zimbabwe
 Entrée en vigueur
 
 1976 A
+2004 A
+1969 A
+1999 A
+1976 A
 1995 A
 1999 A
 2003 A
@@ -1506,6 +1512,10 @@ Entrée en vigueur
 1984 A
 1991 A
 
+28 mars
+26 juin
+3 janvier
+4 avril
 11 septembre
 9 septembre
 5 décembre
@@ -1523,6 +1533,10 @@ Entrée en vigueur
 10 juillet
 13 août
 
+1977
+2004
+1976
+1999
 1976
 1995
 1999
@@ -1544,7 +1558,6 @@ Entrée en vigueur
 ** Objections.
 Les réserves, déclarations et objections ne sont pas publiées au RO. Les textes en français et
 en anglais peuvent être consultés à l’adresse du site Internet des Nations Unies:
-http://treaties.un.org/ ou obtenus à la Direction du droit international public
-(DDIP), Section des traités internationaux, 3003 Berne.
+http://treaties.un.org/ ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.
 
 16

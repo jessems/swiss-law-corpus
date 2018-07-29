@@ -4,26 +4,26 @@ sr: "0.103.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/725_725_725"
 title: "Internationaler Pakt vom 16. Dezember 1966 über wirtschaftliche, soziale und kulturelle Rechte"
 lang: "de"
-version: "2015-03-13"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/725_725_725/20150313/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-725_725_725-20150313-de-pdf-a.pdf"
+version: "2018-07-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/725_725_725/20180730/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-725_725_725-20180730-de-pdf-a.pdf"
 format: "pdf"
 ---
 
-Übersetzung1
+Übersetzung
 
 0.103.1
 
 Internationaler Pakt über wirtschaftliche,
 soziale und kulturelle Rechte
 Abgeschlossen in New York am 16. Dezember 1966
-Von der Bundesversammlung genehmigt am 13. Dezember 19912
+Von der Bundesversammlung genehmigt am 13. Dezember 19911
 Schweizerische Beitrittsurkunde hinterlegt am 18. Juni 1992
 In Kraft getreten für die Schweiz am 18. September 1992
 
-(Stand am 13. März 2015)
+(Stand am 30. Juli 2018)
 
 Die Vertragsstaaten dieses Paktes
-in der Erwägung, dass nach den in der Charta der Vereinten Nationen3 verkündeten
+in der Erwägung, dass nach den in der Charta der Vereinten Nationen2 verkündeten
 Grundsätzen die Anerkennung der allen Mitgliedern der menschlichen Gesellschaft
 innewohnenden Würde und der Gleichheit und Unveräusserlichkeit ihrer Rechte die
 Grundlage von Freiheit, Gerechtigkeit und Frieden in der Welt bildet,
@@ -40,13 +40,12 @@ der in diesem Pakt anerkannten Rechte einzutreten – vereinbaren folgende Artik
 Teil I
 Art. 1
 (1) Alle Völker haben das Recht auf Selbstbestimmung. Kraft dieses Rechts entscheiden sie frei über ihren politischen Status und gestalten in Freiheit ihre wirtschaftliche, soziale und kulturelle Entwicklung.
-(2) Alle Völker können für ihre eigenen Zwecke frei über ihre natürlichen Reichtümer und Mittel verfügen, unbeschadet aller Verpflichtungen, die aus der interAS 1993 725; BBl 1991 I 189
+(2) Alle Völker können für ihre eigenen Zwecke frei über ihre natürlichen Reichtümer und Mittel verfügen, unbeschadet aller Verpflichtungen, die aus der internationalen wirtschaftlichen Zusammenarbeit auf der Grundlage des gegenseitigen
+
+AS 1993 725; BBl 1991 I 189
 1
-Der französische Originaltext findet sich unter der gleichen Nummer in der
-entsprechenden Ausgabe dieser Sammlung.
-2
 AS 1993 724
-3
+2
 SR 0.120
 
 1
@@ -55,7 +54,6 @@ SR 0.120
 
 Menschenrechte und Grundfreiheiten
 
-nationalen wirtschaftlichen Zusammenarbeit auf der Grundlage des gegenseitigen
 Wohles sowie aus dem Völkerrecht erwachsen. In keinem Fall darf ein Volk seiner
 eigenen Existenzmittel beraubt werden.
 (3) Die Vertragsstaaten, einschliesslich der Staaten, die für die Verwaltung von
@@ -87,7 +85,9 @@ ausschliesslicher Zweck es ist, das allgemeine Wohl in einer demokratischen Gese
 Art. 5
 (l) Keine Bestimmung dieses Paktes darf dahin ausgelegt werden, dass sie für einen
 Staat, eine Gruppe oder eine Person das Recht begründet, eine Tätigkeit auszuüben
-oder eine Handlung zu begehen, die auf die Abschaffung der in diesem Pakt aner2
+oder eine Handlung zu begehen, die auf die Abschaffung der in diesem Pakt aner-
+
+2
 
 Wirtschaftliche, soziale und kulturelle Rechte. Internationaler Pakt
 
@@ -167,7 +167,7 @@ Rechtsordnung ausgeübt wird.
 
 (2) Dieser Artikel schliesst nicht aus, dass die Ausübung dieser Rechte durch Angehörige der Streitkräfte, der Polizei oder der öffentlichen Verwaltung rechtlichen
 Einschränkungen unterworfen wird.
-(3) Keine Bestimmung dieses Artikels ermächtigt die Vertragsstaaten des Übereinkommens der Internationalen Arbeitsorganisation von 19484 über die Vereinigungsfreiheit und den Schutz des Vereinigungsrechts, gesetzgeberische Massnahmen zu
+(3) Keine Bestimmung dieses Artikels ermächtigt die Vertragsstaaten des Übereinkommens der Internationalen Arbeitsorganisation von 19483 über die Vereinigungsfreiheit und den Schutz des Vereinigungsrechts, gesetzgeberische Massnahmen zu
 treffen oder Gesetze so anzuwenden, dass die Garantien des oben genannten Übereinkommens beeinträchtigt werden.
 Art. 9
 Die Vertragsstaaten erkennen das Recht eines jeden auf Soziale Sicherheit an; diese
@@ -176,7 +176,7 @@ Art. 10
 Die Vertragsstaaten erkennen an,
 1.
 
-4
+3
 
 4
 
@@ -407,12 +407,12 @@ Reichtümer und Mittel beeinträchtigt.
 Teil V
 Art. 26
 (1) Dieser Pakt liegt für alle Mitgliedstaaten der Vereinten Nationen, für alle Mitglieder einer ihrer Sonderorganisationen, für alle Vertragsstaaten der Satzung des
-Internationalen Gerichtshofs5 und für jeden anderen Staat. den die Generalversammlung der Vereinten Nationen einlädt, Vertragspartei dieses Paktes zu werden, zur
+Internationalen Gerichtshofs4 und für jeden anderen Staat. den die Generalversammlung der Vereinten Nationen einlädt, Vertragspartei dieses Paktes zu werden, zur
 Unterzeichnung auf.
 (2) Dieser Pakt bedarf der Ratifikation. Die Ratifikationsurkunden sind beim Generalsekretär der Vereinten Nationen zu hinterlegen.
 (3) Dieser Pakt liegt für jeden in Absatz 1 bezeichneten Staat zum Beitritt auf.
 
-5
+4
 
 SR 0.193.501
 
@@ -481,7 +481,7 @@ bezeichneten Staaten beglaubigte Abschriften dieses Paktes.
 
 Menschenrechte und Grundfreiheiten
 
-Geltungsbereich am 13. März 20156
+Geltungsbereich am 30. Juli 20185
 Vertragsstaaten
 
 Ratifikation
@@ -659,12 +659,13 @@ El Salvador
 29. Februar
 1980
 
-6
+5
 
 12
 
-AS 1993 725 3101, 1996 716, 2004 3875, 2006 591, 2007 413, 2009 587, 2012 3147 und
-2015 989. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
+AS 1993 725 3101, 1996 716, 2004 3875, 2006 591, 2007 413, 2009 587, 2012 3147,
+2015 989, 2018 2997. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf
+der Internetseite des EDA (www.eda.admin.ch/vertraege).
 
 0.103.1
 
@@ -711,6 +712,7 @@ Kamerun
 Kanada*
 Kap Verde
 Kasachstan
+Katar*
 Kenia*
 Kirgisistan
 Kolumbien
@@ -781,6 +783,8 @@ Kuwait*
 1993 B
 24. Januar
 2006
+21. Mai
+2018 B
 1. Mai
 1972 B
 7. Oktober
@@ -857,6 +861,8 @@ Kuwait*
 6. November 1993
 24. April
 2006
+21. August
+2018
 3. Januar
 1976
 7. Januar
@@ -904,6 +910,7 @@ Malediven
 Mali
 Malta*
 Marokko
+Marshallinseln
 Mauretanien
 Mauritius
 Mazedonien
@@ -912,11 +919,12 @@ Moldau
 Monaco*
 Mongolei*
 Montenegro
+Myanmar*
 Namibia
 Nepal
 Neuseeland*
 Nicaragua
-Niederlande* **
+Niederlande**
 Aruba
 Curaçao
 Karibische Gebiete (Bonaire,
@@ -930,8 +938,6 @@ Pakistan* **
 Palästina
 Panama
 Papua-Neuguinea
-Paraguay
-Peru
 
 13. Februar
 2007
@@ -954,6 +960,8 @@ Peru
 13. September 1990
 3. Mai
 1979
+12. März
+2018 B
 17. November 2004 B
 12. Dezember 1973 B
 18. Januar
@@ -967,6 +975,8 @@ Peru
 18. November 1974
 23. Oktober
 2006 N
+6. Oktober
+2017
 28. November 1994 B
 14. Mai
 1991 B
@@ -1002,6 +1012,8 @@ Peru
 13. Dezember 1990
 3. August
 1979
+12. Juni
+2018
 17. Februar
 2005
 3. Januar
@@ -1016,6 +1028,8 @@ Peru
 1976
 3. Juni
 2006
+6. Januar
+2018
 28. Februar
 1995
 14. August
@@ -1047,10 +1061,6 @@ Peru
 1977
 21. Juli
 2008 B
-10. Juni
-1992 B
-28. April
-1978
 
 11. März
 1979
@@ -1071,9 +1081,6 @@ Peru
 1977
 21. Oktober
 2008
-10. September 1992
-28. Juli
-1978
 
 14
 
@@ -1089,6 +1096,8 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Paraguay
+Peru
 Philippinen
 Polen
 Portugal**
@@ -1098,6 +1107,7 @@ Russland
 Salomoninseln
 Sambia*
 San Marino
+São Tomé und Príncipe
 Schweden* **
 Schweiz
 Senegal
@@ -1129,10 +1139,11 @@ Türkei*
 Turkmenistan
 Uganda
 Ukraine*
-Ungarn*
-Uruguay
-Usbekistan
 
+10. Juni
+1992 B
+28. April
+1978
 7. Juni
 1974
 18. März
@@ -1150,6 +1161,8 @@ Usbekistan
 1984 B
 18. Oktober
 1985 B
+10. Januar
+2017
 6. Dezember 1971
 18. Juni
 1992 B
@@ -1205,12 +1218,10 @@ Usbekistan
 21. Januar
 1987 B
 12. November 1973
-17. Januar
-1974
-1. April
-1970
-28. September 1995 B
 
+10. September 1992
+28. Juli
+1978
 3. Januar
 1976
 18. Juni
@@ -1229,6 +1240,8 @@ Usbekistan
 1984
 18. Januar
 1986
+10. April
+2017
 3. Januar
 1976
 18. September 1992
@@ -1284,11 +1297,6 @@ Usbekistan
 1987
 3. Januar
 1976
-3. Januar
-1976
-3. Januar
-1976
-28. Dezember 1995
 
 15
 
@@ -1304,6 +1312,9 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Ungarn*
+Uruguay
+Usbekistan
 Venezuela
 Vereinigtes Königreich* **
 Bermudas
@@ -1325,57 +1336,63 @@ Vietnam*
 Zentralafrikanische Republik
 Zypern**
 
+17. Januar
+1974
+1. April
+1970
+28. September 1995 B
 10. Mai
-20. Mai
-20. Mai
-20. Mai
-20. Mai
-20. Mai
-20. Mai
-20. Mai
-20. Mai
-20. Mai
-20. Mai
-
 1978
+20. Mai
 1976
+20. Mai
 1976
+20. Mai
 1976
+20. Mai
 1976
+20. Mai
 1976
+20. Mai
 1976
+20. Mai
 1976
+20. Mai
 1976
+20. Mai
 1976
+20. Mai
 1976
 
+3. Januar
+1976
+3. Januar
+1976
+28. Dezember 1995
 10. August
-20. August
-20. August
-20. August
-20. August
-20. August
-20. August
-20. August
-20. August
-20. August
-20. August
-
 1978
+20. August
 1976
+20. August
 1976
+20. August
 1976
+20. August
 1976
+20. August
 1976
+20. August
 1976
+20. August
 1976
+20. August
 1976
+20. August
 1976
+20. August
 1976
 
 20. Mai
-
-1976
 
 20. August
 
@@ -1391,6 +1408,8 @@ Zypern**
 2. April
 1969
 
+1976
+
 20. August
 1976
 20. August
@@ -1403,8 +1422,8 @@ Zypern**
 
 * Vorbehalte und Erklärungen.
 ** Einwendungen.
-Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen
-und englischen Texte können auf der Internetseite der Vereinten Nationen:
+Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht. Die
+französischen und englischen Texte können auf der Internetseite der Vereinten Nationen:
 http://treaties.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
 
 16
