@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/845"
 title: "Verordnung des EDI vom 18. November 2015 über die Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten im Verkehr mit Drittstaaten (EDAV-DS-EDI)"
 short: "EDAV-DS-EDI"
 lang: "de"
-version: "2018-05-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20180518/de/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20180518-de-pdf-a.pdf"
+version: "2018-07-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20180730/de/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20180730-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Verordnung des EDI
 über die Ein-, Durch- und Ausfuhr von Tieren und
 Tierprodukten im Verkehr mit Drittstaaten
 (EDAV-DS-EDI)
-vom 18. November 2015 (Stand am 18. Mai 2018)
+vom 18. November 2015 (Stand am 30. Juli 2018)
 
 Das Eidgenössische Departement des Innern (EDI),
 gestützt auf die Artikel 5 Absätze 2 und 3, 8 Absatz 3, 13 Absatz 1, 15 Absatz 1,
@@ -264,7 +264,8 @@ vom 24. März 2017 (AS 2017 1679), vom 27. Juni 2017 (AS 2017 3635), vom
 (AS 2017 6511), vom 27. Nov. 2017 (AS 2017 6507), vom 29. Dez. 2017 (AS 2018 1),
 vom 8. Febr. 2018 (AS 2018 557), vom 20. Febr. 2018 (AS 2018 861), vom
 22. Febr. 2018 (AS 2018 867), vom 7. März 2018 (AS 2018 997), vom 24. April 2018
-(AS 2018 1659) und vom 16. Mai 2018, in Kraft seit 18. Mai 2018 (AS 2018 1863).
+(AS 2018 1659), vom 16. Mai 2018 (AS 2018 1863) und vom 25. Juli 2018, in Kraft seit
+30. Juli 2018 (AS 2018 2793).
 
 4
 
@@ -368,7 +369,7 @@ Nr. 999/2001
 Verordnung (EG) Nr. 999/2001 des Europäischen Parlaments und des
 Rates vom 22. Mai 2001 mit Vorschriften zur Verhütung, Kontrolle
 und Tilgung bestimmter transmissibler spongiformer Enzephalopathien, ABl. L 147 vom 31.5.2001, S. 1; zuletzt geändert durch
-Verordnung (EU) 2017/893, ABl. L 138 vom 25.5.2017, S. 92.
+Verordnung (EU) 2018/969, ABl. L 174 vom 10.7.2018, S. 12.
 
 14. Verordnung (EG)
 Nr. 178/2002

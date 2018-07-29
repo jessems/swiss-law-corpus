@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/845"
 title: "Ordinanza del DFI del 18 novembre 2015 concernente l'importazione, il transito e l'esportazione di animali e prodotti animali nel traffico con Paesi terzi (OITE-PT-DFI)"
 short: "OITE-PT-DFI"
 lang: "it"
-version: "2018-05-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20180518/it/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20180518-it-pdf-a.pdf"
+version: "2018-07-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20180730/it/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20180730-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza del DFI
 concernente l’importazione, il transito e l’esportazione
 di animali e prodotti animali nel traffico con Paesi terzi
 (OITE-PT-DFI)
-del 18 novembre 2015 (Stato 18 maggio 2018)
+del 18 novembre 2015 (Stato 30 luglio 2018)
 
 Il Dipartimento federale dell’interno (DFI),
 visti gli articoli 5 capoversi 2 e 3, 8 capoverso 3, 13 capoverso 1, 15 capoverso 1,
@@ -261,8 +261,8 @@ nov. 2016 (RU 2016 3701), del 31 ott. 2016 (RU 2016 3697), del 4 gen. 2017 (RU 2
 16 ago. 2017 (RU 2017 4039), del 28 nov. 2017 (RU 2017 6511), del 27 nov. 2017 (RU
 2017 6507), del 29 dic. 2017 (RU 2018 1), dell’8 feb. 2018 (RU 2018 557), del 20 feb.
 2018 (RU 2018 861), del 22 feb. 2018 (RU 2018 867), del 7 mar. 2018 (RU 2018 997),
-del 24 apr. 2018 (RU 2018 1659) e del 16 mag. 2018, in vigore dal 18 mag. 2018 (RU
-2018 1863).
+del 24 apr. 2018 (RU 2018 1659), del 16 mag. 2018 (RU 2018 1863) e del 25 lug. 2018,
+in vigore dal 30 lug. 2018 (RU 2018 2793).
 
 4
 
@@ -350,8 +350,9 @@ del 23.9.2000, pag. 19; modificata da ultimo dalla decisione di esecuzione (UE) 
 
 13. Regolamento (CE) Regolamento (CE) n. 999/2001 del Parlamento europeo e del Conn. 999/2001
 siglio, del 22 maggio 2001, recante disposizioni per la prevenzione,
-il controllo e l’eradicazione di alcune encefalopatie spongiformi trasmissibili, GU L 147 del 31.5.2001, pag. 1; modificato da ultimo dal
-regolamento (UE) 2017/893, GU L 138 del 25.5.2017, pag. 92.
+il controllo e l’eradicazione di alcune encefalopatie spongiformi
+trasmissibili, GU L 147 del 31.5.2001, pag. 1; modificato da ultimo
+dal regolamento (UE) 2018/969, GU L 174 del 10.7.2018, pag. 12.
 
 5
 

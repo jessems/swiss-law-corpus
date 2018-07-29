@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/845"
 title: "Ordonnance du DFI du 18 novembre 2015 réglant les échanges d'importation, de transit et d'exportation d'animaux et de produits animaux avec les pays tiers (OITE-PT-DFI)"
 short: "OITE-PT-DFI"
 lang: "fr"
-version: "2018-05-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20180518/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20180518-fr-pdf-a.pdf"
+version: "2018-07-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20180730/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20180730-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ réglant les échanges d’importation, de transit
 et d’exportation d’animaux et de produits animaux
 avec les pays tiers
 (OITE-PT-DFI)
-du 18 novembre 2015 (Etat le 18 mai 2018)
+du 18 novembre 2015 (Etat le 30 juillet 2018)
 
 Le Département fédéral de l’intérieur (DFI),
 vu les art. 5, al. 2 et 3, 8, al. 3, 13, al. 1, 15, al. 1, 20, al. 2, 21, al. 3, 30, al. 2,
@@ -269,8 +269,8 @@ du 24 mars 2017 (RO 2017 1679), du 27 juin 2017 (RO 2017 3635), du 8 août 2017 
 2017 3969), du 16 août 2017 (RO 2017 4039), du 28 nov. 2017 (RO 2017 6511), du 27
 nov. 2017 (RO 2017 6507), du 29 déc. 2017 (RO 2018 1), du 8 févr. 2018 (RO 2018
 557), du 20 fév. 2018 (RO 2018 861), du 22 fév. 2018 (RO 2018 867), du 7 mars 2018
-(RO 2018 997), du 24 avr. 2018 (RO 2018 1659) et du 16 mai 2018, en vigueur depuis le
-18 mai 2018 (RO 2018 1863).
+(RO 2018 997), du 24 avr. 2018 (RO 2018 1659), du 16 mai 2018 (RO 2018 1863) et du
+25 juil. 2018, en vigueur depuis le 30 juil. 2018 (RO 2018 2793).
 
 4
 
@@ -359,7 +359,7 @@ no 999/2001
 Règlement (CE) no 999/2001 du Parlement européen et du Conseil
 du 22 mai 2001 fixant des règles pour la prévention, le contrôle et
 l’éradication de certaines encéphalopathies spongiformes transmissibles, JO L 147 du 31.5.2001, p. 1; modifié en dernier lieu par le
-règlement (UE) 2017/893, JO L 138 du 25.5.2017, p. 92.
+règlement (UE) 2018/969, JO L 174 du 10.7.2018, p. 12.
 
 5
 
