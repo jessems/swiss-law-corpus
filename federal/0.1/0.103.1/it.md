@@ -4,26 +4,26 @@ sr: "0.103.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/725_725_725"
 title: "Patto internazionale del 16 dicembre 1966 relativo ai diritti economici, sociali e culturali"
 lang: "it"
-version: "2015-03-13"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/725_725_725/20150313/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-725_725_725-20150313-it-pdf-a.pdf"
+version: "2018-07-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/725_725_725/20180730/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-725_725_725-20180730-it-pdf-a.pdf"
 format: "pdf"
 ---
 
-Traduzione1
+Traduzione
 
 0.103.1
 
 Patto internazionale relativo ai diritti economici,
 sociali e culturali
 Concluso a Nuova York il 16 dicembre 1966
-Approvato dall’Assemblea federale il 13 dicembre 19912
+Approvato dall’Assemblea federale il 13 dicembre 19911
 Istrumento d’adesione depositato dalla Svizzera il 18 giugno 1992
 Entrato in vigore per la Svizzera il 18 settembre 1992
 
-(Stato 13 marzo 2015)
+(Stato 30 luglio 2018)
 
 Gli Stati parti del presente Patto,
-considerato che, in conformità ai principi enunciati nello Statuto delle Nazioni Unite3,
+considerato che, in conformità ai principi enunciati nello Statuto delle Nazioni Unite2,
 il riconoscimento della dignità inerente a tutti i membri della famiglia umana e dei
 loro diritti, uguali e inalienabili, costituisce il fondamento della libertà, della giustizia
 e della pace nel mondo;
@@ -46,16 +46,13 @@ decidono liberamente del loro statuto politico e perseguono liberamente il loro
 sviluppo economico, sociale e culturale.
 2. Per raggiungere i loro fini, tutti i popoli possono disporre liberamente delle proprie
 ricchezze e delle proprie risorse naturali, senza pregiudizio degli obblighi derivanti
-dalla cooperazione economica internazionale, fondata sul principio del mutuo inte-
-
+dalla cooperazione economica internazionale, fondata sul principio del mutuo interesse, e dal diritto internazionale. In nessun caso un popolo può essere privato dei
+propri mezzi di sussistenza.
 RU 1993 725; FF 1991 I 925
-Dal testo originale francese.
-RU 1993 724
-RS 0.120
-
 1
+RU 1993 724
 2
-3
+RS 0.120
 
 1
 
@@ -63,8 +60,6 @@ RS 0.120
 
 Diritti dell’uomo e libertà fondamentali
 
-resse, e dal diritto internazionale. In nessun caso un popolo può essere privato dei
-propri mezzi di sussistenza.
 3. Gli Stati parti dei presente Patto, ivi compresi quelli che sono responsabili
 dell’amministrazione di territori non autonomi e di territori in amministrazione
 fiduciaria, debbono promuovere l’attuazione del diritto di autodeterminazione dei
@@ -98,14 +93,14 @@ Art. 5
 1. Nessuna disposizione del presente Patto può essere interpretata nel senso di
 implicare un diritto di qualsiasi Stato, gruppo o individuo di intraprendere attività o di
 compiere atti miranti a sopprimere uno dei diritti o delle libertà riconosciuti nel
+presente Patto ovvero a limitarlo in misura maggiore di quanto è previsto nel Patto
+stesso.
 2
 
 Diritti economici, sociali e culturale. Patto internazionale
 
 0.103.1
 
-presente Patto ovvero a limitarlo in misura maggiore di quanto è previsto nel Patto
-stesso.
 2. Nessuna restrizione o deroga a diritti fondamentali dell’uomo, riconosciuti o
 vigenti in qualsiasi Paese in virtù di leggi, convenzioni, regolamenti o consuetudini,
 può essere ammessa con il pretesto che il presente Patto non li riconosce o li riconosce
@@ -150,14 +145,15 @@ d)
 il riposo, gli svaghi, una ragionevole limitazione delle ore di lavoro, e le ferie
 periodiche retribuite, nonché la remunerazione per i giorni festivi.
 
+Art. 8
+1. Gli Stati parti del presente Patto si impegnano a garantire:
+
 3
 
 0.103.1
 
 Diritti dell’uomo e libertà fondamentali
 
-Art. 8
-1. Gli Stati parti del presente Patto si impegnano a garantire:
 a)
 
 il diritto di ogni individuo di costituire con altri dei sindacati e di aderire al
@@ -186,7 +182,7 @@ ciascun Paese.
 
 2. Il presente articolo non impedisce di imporre restrizioni legali all’esercizio di
 questi diritti da parte dei membri delle forze armate, della polizia o dell’amministrazione pubblica.
-3. Nessuna disposizione del presente articolo autorizza gli Stati parti della Convenzione del 19484 dell’Organizzazione Internazionale del Lavoro, concernente la libertà
+3. Nessuna disposizione del presente articolo autorizza gli Stati parti della Convenzione del 19483 dell’Organizzazione Internazionale del Lavoro, concernente la libertà
 sindacale e la protezione del diritto sindacale, ad adottare misure legislative che
 portino pregiudizio alle garanzie previste dalla menzionata Convenzione, o ad
 applicare le loro leggi in modo da causare tale pregiudizio.
@@ -195,23 +191,18 @@ Gli Stati parti del presente Patto riconoscono il diritto di ogni individuo alla
 sociale, ivi comprese le assicurazioni sociali.
 Art. 10
 Gli Stati parti del presente Patto riconoscono che:
+
+3
+
+4
+
 1.
-
-4
-
-4
 
 La protezione e l’assistenza più ampia che sia possibile devono essere
 accordate alla famiglia, che è il nucleo naturale e fondamentale della società,
 in particolare per la sua costituzione e fin quando essa abbia la responsabilità
 dei mantenimento e dell’educazione di figli a suo carico. Il matrimonio deve
 essere celebrato con il libero consenso dei futuri coniugi.
-
-RS 0.822.719.7
-
-Diritti economici, sociali e culturale. Patto internazionale
-
-0.103.1
 
 2.
 
@@ -220,7 +211,13 @@ tempo ragionevole prima e dopo il parto. Le lavoratrici madri dovranno
 beneficiare, durante tale periodo, di un congedo retribuito o di un congedo
 accompagnato da adeguate prestazioni di sicurezza sociale.
 
+RS 0.822.719.7
+
+Diritti economici, sociali e culturale. Patto internazionale
+
 3.
+
+0.103.1
 
 Speciali misure di protezione e di assistenza devono essere prese in favore di
 tutti i fanciulli e gli adolescenti senza discriminazione alcuna per ragione di
@@ -266,12 +263,6 @@ b)
 
 il miglioramento di tutti gli aspetti dell’igiene ambientale e industriale;
 
-5
-
-0.103.1
-
-Diritti dell’uomo e libertà fondamentali
-
 c)
 
 la profilassi, la cura e il controllo delle malattie epidemiche, endemiche, professionali e d’altro genere;
@@ -280,6 +271,12 @@ d)
 
 la creazione di condizioni che assicurino a tutti servizi medici e assistenza
 medica in caso di malattia.
+
+5
+
+0.103.1
+
+Diritti dell’uomo e libertà fondamentali
 
 Art. 13
 1. Gli Stati parti del presente Patto riconoscono il diritto di ogni individuo
@@ -328,6 +325,10 @@ pregiudizio alla libertà degli individui e degli enti di fondare e dirigere ist
 istruzione, purché i principi enunciati nel I° paragrafo di questo articolo vengano
 rispettati e l’istruzione impartita in tali istituti sia conforme ai requisiti fondamentali
 che possono essere prescritti dallo Stato.
+Art. 14
+Ogni Stato parte del presente Patto che, al momento di diventarne parte, non sia stato
+ancora in grado di assicurare nel territorio metropolitano o negli altri territori soggetti
+alla sua giurisdizione, l’obbligatorietà e la gratuità dell’istruzione primaria, si impegna a elaborare ed approvare, entro due anni, un piano particolareggiato di misure al
 
 6
 
@@ -335,10 +336,6 @@ Diritti economici, sociali e culturale. Patto internazionale
 
 0.103.1
 
-Art. 14
-Ogni Stato parte del presente Patto che, al momento di diventarne parte, non sia stato
-ancora in grado di assicurare nel territorio metropolitano o negli altri territori soggetti
-alla sua giurisdizione, l’obbligatorietà e la gratuità dell’istruzione primaria, si impegna a elaborare ed approvare, entro due anni, un piano particolareggiato di misure al
 fine di applicare progressivamente, in un ragionevole numero di anni fissato dal piano
 stesso, il principio dell’istruzione primaria obbligatoria e gratuita per tutti.
 Art. 15
@@ -382,17 +379,18 @@ parti del presente Patto che siano anche membri di detti istituti specializzati,
 quanto tali rapporti, o parti di rapporti, riguardino questioni rientranti nella
 competenza di quegli istituti ai sensi dei rispettivi statuti.
 
+Art. 17
+1. Gli Stati parti del presente Patto debbono presentare i loro rapporti a intervalli di
+tempo, secondo un programma che verrà stabilito dal Consiglio economico e sociale
+entro un anno dall’entrata in vigore del presente Patto, dopo aver consultato gli Stati
+parti e gli istituti specializzati interessati.
+
 7
 
 0.103.1
 
 Diritti dell’uomo e libertà fondamentali
 
-Art. 17
-1. Gli Stati parti del presente Patto debbono presentare i loro rapporti a intervalli di
-tempo, secondo un programma che verrà stabilito dal Consiglio economico e sociale
-entro un anno dall’entrata in vigore del presente Patto, dopo aver consultato gli Stati
-parti e gli istituti specializzati interessati.
 2. I rapporti possono indicare i fattori e le difficoltà che influiscono sul grado di
 adempimento degli obblighi previsti nel presente Patto.
 3. Qualora informazioni pertinenti siano già state fornite alle Nazioni Unite o ad un
@@ -420,6 +418,11 @@ Il Consiglio economico e sociale può presentare di quando in quando all’Assem
 generale rapporti contenenti raccomandazioni di carattere generale e un riassunto
 delle informazioni ricevute dagli Stati parti del presente Patto e dagli istituti specializzati sulle misure prese e sui progressi compiuti nel conseguire il rispetto generale
 dei diritti riconosciuti nel presente Patto.
+Art. 22
+Il Consiglio economico e sociale può sottoporre all’attenzione di altri organi delle
+Nazioni Unite, dei loro organi sussidiari e degli istituti specializzati competenti a
+prestare assistenza tecnica, qualsiasi questione risultante dai rapporti menzionati in
+questa parte del presente Patto, che possa essere utile a tali organismi per decidere,
 
 8
 
@@ -427,11 +430,6 @@ Diritti economici, sociali e culturale. Patto internazionale
 
 0.103.1
 
-Art. 22
-Il Consiglio economico e sociale può sottoporre all’attenzione di altri organi delle
-Nazioni Unite, dei loro organi sussidiari e degli istituti specializzati competenti a
-prestare assistenza tecnica, qualsiasi questione risultante dai rapporti menzionati in
-questa parte del presente Patto, che possa essere utile a tali organismi per decidere,
 ciascuno nel proprio ambito di competenza, sull’opportunità di misure internazionali
 idonee a contribuire all’efficace progressiva attuazione del presente Patto.
 Art. 23
@@ -453,7 +451,7 @@ Parte quinta
 Art. 26
 1. Il presente Patto è aperto alla firma di ogni Stato membro delle Nazioni Unite o
 membro di uno qualsiasi dei loro istituti specializzati, di ogni Stato parte dello Statuto
-della Corte internazionale di giustizia5, nonché di qualsiasi altro Stato che sia invitato
+della Corte internazionale di giustizia4, nonché di qualsiasi altro Stato che sia invitato
 dall’Assemblea generale delle Nazioni Unite a divenire parte del presente Patto.
 2. Il presente Patto è soggetto a ratifica. Gli strumenti di ratifica saranno depositati
 presso il Segretario generale delle Nazioni Unite.
@@ -461,7 +459,11 @@ presso il Segretario generale delle Nazioni Unite.
 paragrafo 1 del presente articolo.
 4. L’adesione sarà effettuata mediante deposito di uno strumento di adesione presso il
 Segretario generale delle Nazioni Unite.
-5
+5. Il Segretario generale delle Nazioni Unite informerà tutti gli Stati che abbiano
+firmato il presente Patto, o che vi abbiano aderito, del deposito di ogni strumento di
+ratifica o di adesione.
+
+4
 
 RS 0.193.501
 
@@ -471,9 +473,6 @@ RS 0.193.501
 
 Diritti dell’uomo e libertà fondamentali
 
-5. Il Segretario generale delle Nazioni Unite informerà tutti gli Stati che abbiano
-firmato il presente Patto, o che vi abbiano aderito, del deposito di ogni strumento di
-ratifica o di adesione.
 Art. 27
 1. Il presente Patto entrerà in vigore tre mesi dopo la data del deposito presso il
 Segretario generale delle Nazioni Unite del trentacinquesimo strumento di ratifica o di
@@ -501,21 +500,22 @@ Art. 30
 Indipendentemente dalle notifiche effettuate ai sensi del paragrafo 5 dell’articolo 26,
 il Segretario generale delle Nazioni Unite informerà tutti gli Stati indicati al paragrafo
 1 di detto articolo:
-a)
 
 10
+
+a)
 
 delle firme apposte al presente Patto e degli strumenti di ratifica e di adesione
 depositati in conformità all’articolo 26;
 
-Diritti economici, sociali e culturale. Patto internazionale
-
 b)
-
-0.103.1
 
 della data in cui il presente Patto entrerà in vigore, in conformità all’articolo 27, e della data in cui entreranno in vigore gli emendamenti ai sensi
 dell’articolo 29.
+
+Diritti economici, sociali e culturale. Patto internazionale
+
+0.103.1
 
 Art. 31
 1. Il presente Patto, di cui i testi cinese, francese, inglese, russo e spagnolo fanno
@@ -529,7 +529,7 @@ egualmente fede, sarà depositato negli archivi delle Nazioni Unite.
 
 Diritti dell’uomo e libertà fondamentali
 
-Campo d’applicazione il 13 marzo 20156
+Campo d’applicazione il 30 luglio 20185
 Stati partecipanti
 
 Ratifica
@@ -679,7 +679,7 @@ Congo (Kinshasa)
 5 gennaio
 1° febbraio
 
-6
+5
 
 12
 
@@ -721,8 +721,8 @@ Congo (Kinshasa)
 1984
 1977
 
-RU 1993 725 3101, 1996 716, 2004 3875, 2006 591, 2007 413, 2009 587, 2012 3147 e
-2015 989.
+RU 1993 725 3101, 1996 716, 2004 3875, 2006 591, 2007 4132009 587, 2012 3147, 2015
+989 e 2018 2997.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del DFAE
 (www.dfae.admin.ch/trattati).
 
@@ -969,6 +969,8 @@ Entrata in vigore
 
 Diritti dell’uomo e libertà fondamentali
 
+Entrata in vigore
+
 Stati partecipanti
 
 Ratifica
@@ -995,6 +997,7 @@ Maldive
 Mali
 Malta*
 Marocco
+Marshall, Isole
 Mauritania
 Maurizio
 Messico*
@@ -1002,6 +1005,7 @@ Moldova
 Monaco*
 Mongolia*
 Montenegro
+Myanmar*
 Namibia
 Nepal
 Nicaragua
@@ -1009,7 +1013,7 @@ Niger
 Nigeria
 Norvegia* **
 Nuova Zelanda*
-Paesi Bassi* **
+Paesi Bassi**
 Aruba
 Curaçao
 Parte caraibica (Bonaire,
@@ -1018,8 +1022,6 @@ Sint Maarten
 Pakistan* **
 Palestina
 Panama
-Papua Nuova Guinea
-Paraguay
 
 1° maggio
 7 ottobre
@@ -1040,6 +1042,7 @@ Paraguay
 16 luglio
 13 settembre
 3 maggio
+12 marzo
 17 novembre
 12 dicembre
 23 marzo
@@ -1047,6 +1050,7 @@ Paraguay
 28 agosto
 18 novembre
 23 ottobre
+6 ottobre
 28 novembre
 14 maggio
 12 marzo
@@ -1054,6 +1058,9 @@ Paraguay
 29 luglio
 13 settembre
 28 dicembre
+11 dicembre
+11 dicembre
+11 dicembre
 
 1972 A
 1994 A
@@ -1074,6 +1081,7 @@ Paraguay
 1974 A
 1990
 1979
+2018 A
 2004 A
 1973 A
 1981 A
@@ -1081,12 +1089,16 @@ Paraguay
 1997
 1974
 2006 S
+2017
 1994 A
 1991 A
 1980 A
 1986 A
 1993 A
 1972
+1978
+1978
+1978
 1978
 
 3 gennaio
@@ -1108,6 +1120,7 @@ Paraguay
 3 gennaio
 13 dicembre
 3 agosto
+12 giugno
 17 febbraio
 3 gennaio
 23 giugno
@@ -1115,6 +1128,7 @@ Paraguay
 28 novembre
 3 gennaio
 3 giugno
+6 gennaio
 28 febbraio
 14 agosto
 12 giugno
@@ -1122,6 +1136,9 @@ Paraguay
 29 ottobre
 3 gennaio
 28 marzo
+11 marzo
+11 marzo
+11 marzo
 
 1976
 1995
@@ -1142,6 +1159,7 @@ Paraguay
 1976
 1990
 1979
+2018
 2005
 1976
 1981
@@ -1149,6 +1167,7 @@ Paraguay
 1997
 1976
 2006
+2018
 1995
 1991
 1980
@@ -1156,16 +1175,7 @@ Paraguay
 1993
 1976
 1979
-
-11 dicembre
-11 dicembre
-
-1978
-1978
-
-11 marzo
-11 marzo
-
+1979
 1979
 1979
 
@@ -1174,40 +1184,32 @@ Paraguay
 17 aprile
 2 aprile
 8 marzo
-21 luglio
-10 giugno
 
 1978
 1978
 2008
 2014 A
 1977
-2008 A
-1992 A
 
 11 marzo
 11 marzo
 17 luglio
 2 luglio
 8 giugno
-21 ottobre
-10 settembre
 
 1979
 1979
 2008
 2014
 1977
-2008
-1992
 
 14
-
-Entrata in vigore
 
 0.103.1
 
 Diritti economici, sociali e culturale. Patto internazionale
+
+Entrata in vigore
 
 Stati partecipanti
 
@@ -1216,11 +1218,12 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
-Entrata in vigore
-
+Papua Nuova Guinea
+Paraguay
 Perù
 Polonia
 Portogallo**
+Qatar*
 Regno Unito* **
 Bermuda
 britanniche, Isole Vergini
@@ -1243,6 +1246,7 @@ Russia
 Saint Vincent e Grenadine
 Salomone, Isole
 San Marino
+São Tomé e Príncipe
 Seicelle
 Senegal
 Serbia
@@ -1258,14 +1262,13 @@ Sudan
 Suriname
 Svezia* **
 Svizzera
-Swaziland
-Tagikistan
-Tanzania
-Thailandia*
 
+21 luglio
+10 giugno
 28 aprile
 18 marzo
 31 luglio
+21 maggio
 20 maggio
 20 maggio
 20 maggio
@@ -1273,9 +1276,12 @@ Thailandia*
 20 maggio
 20 maggio
 
+2008 A
+1992 A
 1978
 1977
 1978
+2018 A
 1976
 1976
 1976
@@ -1283,9 +1289,12 @@ Thailandia*
 1976
 1976
 
+21 ottobre
+10 settembre
 28 luglio
 18 giugno
 31 ottobre
+21 agosto
 20 agosto
 20 agosto
 20 agosto
@@ -1293,9 +1302,12 @@ Thailandia*
 20 agosto
 20 agosto
 
+2008
+1992
 1978
 1977
 1978
+2018
 1976
 1976
 1976
@@ -1336,6 +1348,7 @@ Thailandia*
 9 novembre
 17 marzo
 18 ottobre
+10 gennaio
 5 maggio
 13 febbraio
 12 marzo
@@ -1351,10 +1364,6 @@ Thailandia*
 28 dicembre
 6 dicembre
 18 giugno
-26 marzo
-4 gennaio
-11 giugno
-5 settembre
 
 1976
 1976
@@ -1365,6 +1374,7 @@ Thailandia*
 1981 A
 1982 S
 1985 A
+2017
 1992 A
 1978
 2001 S
@@ -1380,10 +1390,6 @@ Thailandia*
 1976 A
 1971
 1992 A
-2004 A
-1999 A
-1976 A
-1999 A
 
 20 agosto
 20 agosto
@@ -1394,6 +1400,7 @@ Thailandia*
 9 febbraio
 7 luglio
 18 gennaio
+10 aprile
 5 agosto
 13 maggio
 27 aprile
@@ -1409,10 +1416,6 @@ Thailandia*
 28 marzo
 3 gennaio
 18 settembre
-26 giugno
-4 aprile
-11 settembre
-5 dicembre
 
 1976
 1976
@@ -1423,6 +1426,7 @@ Thailandia*
 1982
 1978
 1986
+2017
 1992
 1978
 1992
@@ -1438,10 +1442,6 @@ Thailandia*
 1977
 1976
 1992
-2004
-1999
-1976
-1999
 15
 
 0.103.1
@@ -1455,6 +1455,10 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Swaziland
+Tagikistan
+Tanzania
+Thailandia*
 Timor-Leste
 Togo
 Trinidad e Tobago*
@@ -1472,6 +1476,10 @@ Yemen*
 Zambia**
 Zimbabwe
 
+26 marzo
+4 gennaio
+11 giugno
+5 settembre
 16 aprile
 24 maggio
 8 dicembre
@@ -1491,6 +1499,10 @@ Zimbabwe
 
 Entrata in vigore
 
+2004 A
+1999 A
+1976 A
+1999 A
 2003 A
 1984 A
 1978 A
@@ -1508,6 +1520,10 @@ Entrata in vigore
 1984 A
 1991 A
 
+26 giugno
+4 aprile
+11 settembre
+5 dicembre
 16 luglio
 24 agosto
 8 marzo
@@ -1525,6 +1541,10 @@ Entrata in vigore
 10 luglio
 13 agosto
 
+2004
+1999
+1976
+1999
 2003
 1984
 1979
@@ -1544,8 +1564,8 @@ Entrata in vigore
 
 * Riserve e dichiarazioni.
 ** Obiezioni.
-Le riserve, dichiarazioni e obiezioni non sono pubblicate nella RU. Il testo, in francese e
-inglese, può essere consultare sul sito Internet dell’Organizzazione delle Nazionip Unite:
+Le riserve, le dichiarazioni e le obiezioni non sono pubblicate nella RU. Il testo, in francese e
+inglese, può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite:
 http://treaties.un.org/ oppure ottenuto presso la Direzione del diritto internazionale pubblico
 (DDIP), Sezione Trattati internazionali, 3003 Berna.
 
