@@ -4,8 +4,8 @@ sr: "916.443.102.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/660"
 title: "Verordnung des BLV vom 21. November 2016 über Massnahmen zur Verhinderung der Einschleppung der Aviären Influenza aus bestimmten Mitgliedstaaten der Europäischen Union"
 lang: "de"
-version: "2018-06-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/660/20180628/de/pdf-a/fedlex-data-admin-ch-eli-cc-2016-660-20180628-de-pdf-a.pdf"
+version: "2018-07-31"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/660/20180731/de/pdf-a/fedlex-data-admin-ch-eli-cc-2016-660-20180731-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung des BLV
 über Massnahmen zur Verhinderung der Einschleppung
 der Aviären Influenza aus bestimmten Mitgliedstaaten
 der Europäischen Union
-vom 21. November 2016 (Stand am 28. Juni 2018)
+vom 21. November 2016 (Stand am 31. Juli 2018)
 
 Das Bundesamt für Lebensmittelsicherheit und Veterinärwesen (BLV),
 gestützt auf Artikel 24 Absatz 3 Buchstabe a des Tierseuchengesetzes
@@ -311,15 +311,15 @@ Die betroffenen Mitgliedstaaten der EU sowie die dort festgelegten Schutzzonen,
 Überwachungszonen und weiteren Restriktionsgebiete sind im folgenden Durchführungsbeschluss festgelegt:
 EU-Grunderlass
 
-Titel und Publikationsdatum des Grunderlasses sowie Änderungserlasse mit
-Publikationsdaten
+Titel und Publikationsdatum des Grunderlasses sowie Änderungserlasse
+mit Publikationsdaten
 
 Durchführungsbeschluss Durchführungsbeschluss (EU) 2017/247 der Kommission vom
 (EU) 2017/247
 9. Februar 2017 betreffend Massnahmen zum Schutz vor Ausbrüchen der hochpathogenen Aviären Influenza in bestimmten
 Mitgliedstaaten, ABl. L 36 vom 11.2.2017, S. 62; zuletzt geändert
-durch Durchführungsbeschluss (EU) 2018/894, ABl. L 159 vom
-22.6.2018, S. 37.
+durch Durchführungsbeschluss (EU) 2018/1044, ABl. L 188
+vom 25.7.2018, S. 12.
 
 Der Durchführungsbeschluss (EU) 2017/247 listet im Anhang die Schutzzonen,
 Überwachungszonen und weiteren Restriktionsgebiete folgendermassen auf:
@@ -339,8 +339,8 @@ Zurzeit gibt es keine Mitgliedstaaten mit weiteren Restriktionsgebieten.
 
 18
 
-Fassung gemäss Ziff. I der V des BLV vom 26. Juni 2018, in Kraft seit 28. Juni 2018
-(AS 2018 2537).
+Fassung gemäss Ziff. I der V des BLV vom 27. Juli 2018, in Kraft seit 31. Juli 2018
+(AS 2018 2799).
 
 5
 
