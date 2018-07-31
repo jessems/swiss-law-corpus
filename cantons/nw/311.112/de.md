@@ -3,146 +3,127 @@ jurisdiction: "NW"
 number: "311.112"
 title: "Vereinbarung über die Entlöhnung der Lehrpersonen der Gemeindeschulen"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/66689/de"
+version: "2018-08-01"
+source: "https://gesetze.nw.ch/api/de/texts_of_law/311.112/versions/911/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12967"
-format: "pdf"
+format: "lexwork"
 ---
 
 311.112
-Vereinbarung
-über die Entlöhnung der Lehrpersonen der
-Gemeindeschulen
+
+Vereinbarung<br>über die Entlöhnung der Lehrpersonen der Gemeindeschulen
+
 (Entlöhnungsvereinbarung)
-vom 28. Mai 20091
 
-Di e S ch ul ge me in de n vo n Ni d wa ld en,
-gestützt auf Art. 23 des Gesetzes vom 17. April 2002 über das Bildungswesen (Bildungsgesetz)2,
+vom 28.05.2009 (Stand 01.08.2018)
+
+Die Schulgemeinden von Nidwalden,
+
+gestützt auf Art. 23 des Gesetzes vom 17. April 2002 über das Bildungswesen (Bildungsgesetz)[^1],
+
 vereinbaren:
-Art. 1
 
-Geltungsbereich
+###### Art. 1 Geltungsbereich
 
-Diese Vereinbarung regelt die Entlöhnung des Lehrpersonals der Gemeindeschulen.
-Art. 2
+<sup>1</sup> Diese Vereinbarung regelt die Entlöhnung des Lehrpersonals der Gemeindeschulen.
 
-Lehrpersonalkommission
+###### Art. 2 Lehrpersonalkommission
 
-Die Lehrpersonalkommission berät die Schulpräsidentenkonferenz in
-Entlöhnungs- und Personalfragen. Sie tagt in der Regel mindestens
-einmal jährlich.
-1
+<sup>1</sup> Die Lehrpersonalkommission berät die Schulpräsidentenkonferenz in Entlöhnungs- und Personalfragen. Sie tagt in der Regel mindestens einmal jährlich.
 
-Sie besteht aus drei Delegierten der Schulgemeinden und drei Delegierten der Lehrerschaft; die Vorsteherin oder der Vorsteher der Bildungsdirektion gehört der Kommission von Amtes wegen als Präsidentin oder Präsident an. Das Personalamt der kantonalen Verwaltung ist
-an den Sitzungen mit beratender Stimme vertreten.
-2
+<sup>2</sup> Sie besteht aus drei Delegierten der Schulgemeinden und drei Delegierten der Lehrerschaft; die Vorsteherin oder der Vorsteher der Bildungsdirektion gehört der Kommission von Amtes wegen als Präsidentin oder Präsident an. Das Personalamt der kantonalen Verwaltung ist an den Sitzungen mit beratender Stimme vertreten.
 
-Das Sekretariat wird von einer Mitarbeiterin oder einem Mitarbeiter
-der Bildungsdirektion geführt.
-3
+<sup>3</sup> Das Sekretariat wird von einer Mitarbeiterin oder einem Mitarbeiter der Bildungsdirektion geführt.
 
-Art. 3
+###### Art. 3 Lohnsystem
 
-Lohnsystem
+<sup>1</sup> Die Entlöhnung des Lehrpersonals erfolgt gemäss den Bestimmungen der kantonalen Personalgesetzgebung[^2] einschliesslich der Vollzugsverordnung betreffend die Lehrpersonen (Lehrpersonalverordnung)[^3].
 
-Die Entlöhnung des Lehrpersonals erfolgt gemäss den Bestimmungen der kantonalen Personalgesetzgebung3 einschliesslich der Vollzugsverordnung betreffend die Lehrpersonen (Lehrpersonalverordnung)4.
-1
+<sup>2</sup> Die Einreihung der Lehrpersonen in die Lohnbänder wird im Anhang festgelegt.
 
-Stand: 1. Januar 2016
+###### Art. 4 \* …
 
-1
+###### Art. 5 Lohnfestsetzung
 
-311.112
+<sup>1</sup> Das Personalamt der kantonalen Verwaltung berechnet die individuellen Lohnvorschläge aufgrund der ihm mitgeteilten Angaben.
 
-Entlöhnungsvereinbarung
+<sup>2</sup> Die Lohnvorschläge werden den Arbeitgebern schriftlich mitgeteilt. Der Arbeitgeber setzt gestützt auf die Lohnvorschläge den individuellen Lohn fest. Er kann dabei ausnahmsweise die Lohnvorschläge verändern, ist jedoch an die zur Verfügung stehende Lohnsumme gebunden.
 
-Die Einreihung der Lehrpersonen in die Lohnbänder wird im Anhang
-festgelegt.
-2
+<sup>3</sup> Der individuell festgesetzte Lohn ist der Lehrperson schriftlich mitzuteilen.
 
-Art. 4
+###### Art. 6 Aufhebung bisherigen Rechts
 
-…6
+<sup>1</sup> Die Vereinbarung vom 18. Oktober 2000[^4] wird aufgehoben.
 
-Art. 5
+###### Art. 7 Inkrafttreten
 
-Lohnfestsetzung
+<sup>1</sup> Diese Vereinbarung tritt nach erfolgter Annahme durch die Mehrheit der Schulgemeinden, vertreten durch die Schulräte, sowie nach erfolgter Verbindlicherklärung durch den Regierungsrat am 1. August 2009 in Kraft. Sie ist in die Gesetzessammlung aufzunehmen.
 
-Das Personalamt der kantonalen Verwaltung berechnet die individuellen Lohnvorschläge aufgrund der ihm mitgeteilten Angaben.
-1
+<sup>2</sup> Die Schulräte der Schulgemeinden haben der Entlöhnungsvereinbarung wie folgt zugestimmt:
 
-Die Lohnvorschläge werden den Arbeitgebern schriftlich mitgeteilt.
-Der Arbeitgeber setzt gestützt auf die Lohnvorschläge den individuellen
-Lohn fest. Er kann dabei ausnahmsweise die Lohnvorschläge verändern, ist jedoch an die zur Verfügung stehende Lohnsumme gebunden.
-2
+| Schulgemeinde | Beschluss |
+|---|---|
+| Schulrat Stansstad | Beschluss vom 08. Juni 2009 |
+| Schulrat Ennetbürgen | Beschluss vom 09. Juni 2009 |
+| Schulrat Wolfenschiessen | Beschluss vom 09. Juni 2009 |
+| Schulrat Ennetmoos | Beschluss vom 17. Juni 2009 |
+| Schulrat Buochs | Beschluss vom 23. Juni 2009 |
+| Schulrat Beckenried | Beschluss vom 30. Juni 2009 |
+| Schulrat Dallenwil | Beschluss vom 30. Juni 2009 |
+| Schulrat Hergiswil | Beschluss vom 30. Juni 2009 |
+| Schulrat Oberdorf | Beschluss vom 30. Juni 2009 |
+| Schulrat Stans | Beschluss vom 30. Juni 2009 |
+| Emmetten | Beschluss vom 19. August 2009 |
 
-Der individuell festgesetzte Lohn ist der Lehrperson schriftlich mitzuteilen.
-3
+<sup>3</sup> Vom Regierungsrat Nidwalden an der Sitzung vom 27. August 2009 mit Beschluss Nr. 559 genehmigt und für alle Schulgemeinden mit Wirkung ab 1. August 2009 verbindlich erklärt.
 
-Art. 6
+# A1 Anhang: Einreihung
 
-Aufhebung bisherigen Rechts
+###### Art. A1-1 \*
 
-Die Vereinbarung vom 18. Oktober 20005 wird aufgehoben.
-Art. 7
+<sup>1</sup> Einreihung:
 
-Inkrafttreten
-
-Diese Vereinbarung tritt nach erfolgter Annahme durch die Mehrheit der
-Schulgemeinden, vertreten durch die Schulräte, sowie nach erfolgter
-Verbindlicherklärung durch den Regierungsrat am 1. August 2009 in
-Kraft. Sie ist in die Gesetzessammlung aufzunehmen.
-
-2
-
-Entlöhnungsvereinbarung
-
-311.112
-
-Die Schulräte der Schulgemeinden haben der Entlöhnungsvereinbarung
-wie folgt zugestimmt:
-Schulrat Stansstad
-Schulrat Ennetbürgen
-Schulrat Wolfenschiessen
-Schulrat Ennetmoos
-Schulrat Buochs
-Schulrat Beckenried
-Schulrat Dallenwil
-Schulrat Hergiswil
-Schulrat Oberdorf
-Schulrat Stans
-Schulrat Emmetten
-
-Beschluss vom 08. Juni 2009
-Beschluss vom 09. Juni 2009
-Beschluss vom 09. Juni 2009
-Beschluss vom 17. Juni 2009
-Beschluss vom 23. Juni 2009
-Beschluss vom 30. Juni 2009
-Beschluss vom 30. Juni 2009
-Beschluss vom 30. Juni 2009
-Beschluss vom 30. Juni 2009
-Beschluss vom 30. Juni 2009
-Beschluss vom 19. August 2009
-
-Vom Regierungsrat Nidwalden an der Sitzung vom 27. August 2009 mit
-Beschluss Nr. 559 genehmigt und für alle Schulgemeinden mit Wirkung
-ab 1. August 2009 verbindlich erklärt.
-___________________
-1
+- 1. Lehrperson für den Kindergarten:
+  -  mit Kindergartendiplom: Lohnband L9
+  -  mit Lehrperson Kindergarten / Unterstufe: Lohnband L10
+- 2. Lehrperson Deutsch für fremdsprachige Kinder: Lohnband L9
+- 3. Fachlehrperson für die Primarschule: Lohnband L10
+- 4. Klassenlehrperson an der 1. bis 4. Klasse der Primarschule: Lohnband L10
+- 5. Klassenlehrperson an der 1. bis 4. Kleinklasse der Primarschule: Lohnband L12
+- 6. Klassenlehrperson an der 5. und 6. Klasse der Primarschule: Lohnband L10
+- 7. Klassenlehrperson an der 5. und 6. Kleinklasse der Primarschule: Lohnband L12
+- 8. Schulische Heilpädagogin und Schulischer Heilpädagoge: Lohnband L12
+- 9. Fachlehrperson II für die Sekundarstufe I: Lohnband L11
+- 10. Fachlehrperson I für die Sekundarstufe I: Lohnband L12
+- 11. Fächergruppen-Lehrperson für die Sekundarstufe I ohne Klassenlehrerfunktion: Lohnband L13
+- 12. Fächergruppen-Lehrperson für die Sekundarstufe I mit Klassenlehrerfunktion: Lohnband L13
+- 13. Lehrpersonen für Instrumentalunterricht und Sologesang:
+  -  Lehrperson I: Lohnband L12
+  -  Lehrperson II: Lohnband L11
+  -  Lehrperson III: Lohnband L10
+  -  Lehrperson IV: Lohnband L9
+  -  Lehrperson V: Lohnband L6
+  -  Lehrperson VI: Lohnband L5, L3
 
 A 2009, 1567
-NG 311.1
-3
-NG 165
-4
-NG 165.117
-5
-A 2000, 1679
-6
-Fassung gemäss Beschluss der Schulgemeinden beziehungsweise politischen Gemeinden von Nidwalden vom 22. September 2015, vom Regierungsrat Nidwalden genehmigt am 11. November 2015, A 2015, 1834; in Kraft seit 1. Januar 2016
-2
 
-Stand: 1. Januar 2016
+# Änderungstabelle - Nach Beschluss
 
-3
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 28.05.2009 | 01.08.2009 | Erlass | Erstfassung | A 2009, 1567 |
+| 22.09.2015 | 01.01.2016 | Art. 4 | aufgehoben | A 2015, 1834 |
+| 27.02.2018 | 01.08.2018 | Art. A1-1 | totalrevidiert | - |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 28.05.2009 | 01.08.2009 | Erstfassung | A 2009, 1567 |
+| Art. 4 | 22.09.2015 | 01.01.2016 | aufgehoben | A 2015, 1834 |
+| Art. A1-1 | 27.02.2018 | 01.08.2018 | totalrevidiert | - |
+
+[^1]: NG 311.1
+[^2]: NG 165
+[^3]: NG 165.117
+[^4]: A 2000, 1679
