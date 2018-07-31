@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "415.11"
 title: "Universitätsgesetz"
 lang: "de"
-version: "2017-01-01"
-source: "https://zh.odat.ch/cc/415.11-095.html"
+version: "2018-08-01"
+source: "https://zh.odat.ch/cc/415.11-101.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22064"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -58,11 +58,14 @@ Die Universität bietet die Aus- und Weiterbildung für die Lehrkräfte der Mitt
 
 <sup>1</sup> Die Universität schliesst mit dem Kanton und den vom Regierungsrat bezeichneten Trägerschaften Verträge ab über die Forschungs- und Lehrleistungen, welche im Gesundheitsbereich erbracht werden.
 
-<sup>2</sup> Der Regierungsrat regelt in einer Verordnung Gegenstand und Verfahren der Vertragsschliessung.
+<sup>2</sup> Der Regierungsrat regelt in einer Verordnung[^4]
+
+- 1. Gegenstand und Verfahren der Vertragsschliessung,
+- 2. Zuständigkeiten und Aufgaben der Direktorin oder des Direktors Universitäre Medizin.
 
 <sup>3</sup> Kommt zwischen den Vertragspartnern keine Einigung zu Stande, entscheidet der Regierungsrat.
 
-###### § 6a[^4] Beteiligung
+###### § 6a[^5] Beteiligung
 
 <sup>1</sup> Die Universität kann sich an juristischen Personen des öffentlichen und privaten Rechts und an Gesellschaften beteiligen.
 
@@ -82,7 +85,7 @@ Die Universität bietet die Aus- und Weiterbildung für die Lehrkräfte der Mitt
 
 <sup>2</sup> Die Universität kann zugunsten der Öffentlichkeit besondere wissenschaftliche und kulturelle Leistungen erbringen.
 
-###### § 7a[^5] Bearbeitung von Personendaten
+###### § 7a[^6] Bearbeitung von Personendaten
 
 <sup>1</sup> Die Universität bearbeitet für die Erfüllung ihrer Aufgaben nach diesem Gesetz Daten, einschliesslich Personendaten und besonderer Personendaten von
 
@@ -102,15 +105,15 @@ Die Universität bietet die Aus- und Weiterbildung für die Lehrkräfte der Mitt
 
 <sup>4</sup> Der Universitätsrat regelt die Einzelheiten.
 
-###### § 7b[^5] Personendaten aus Berufungsverfahren
+###### § 7b[^6] Personendaten aus Berufungsverfahren
 
 <sup>1</sup> Die Hochschulen bewahren Unterlagen aus Berufungsverfahren nach deren Abschluss längstens 30 Jahre auf.
 
 <sup>2</sup> Nichtberücksichtigte Bewerberinnen oder Bewerber können verlangen, dass von ihnen eingereichte Unterlagen zurückgegeben oder vernichtet werden.
 
-###### § 7c[^5] Aufbewahrungsfristen
+###### § 7c[^6] Aufbewahrungsfristen
 
-Der Universitätsrat kann von § 5 Abs. 2 des Gesetzes über die Information und den Datenschutz vom 12. Februar 2007[^6] abweichende Aufbewahrungsfristen festlegen für Personendaten und besondere Personendaten in
+Der Universitätsrat kann von § 5 Abs. 2 des Gesetzes über die Information und den Datenschutz vom 12. Februar 2007[^7] abweichende Aufbewahrungsfristen festlegen für Personendaten und besondere Personendaten in
 
 - a. Aus- und Weiterbildungsarbeiten,
 - b. Abschlussarbeiten.
@@ -147,7 +150,7 @@ Das administrative und technische Personal setzt sich aus den Personen zusammen,
 
 <sup>2</sup> Der Universitätsrat erlässt eine Personalverordnung mit besonderen Bestimmungen, welche den universitären Verhältnissen Rechnung tragen. Sie können von den für das Staatspersonal geltenden Bestimmungen abweichen. Die Personalverordnung kann in besonderen Fällen privatrechtliche Anstellungen vorsehen.
 
-###### § 11a[^7] Offenlegung von Interessenbindungen
+###### § 11a[^8] Offenlegung von Interessenbindungen
 
 <sup>1</sup> Jede Professorin und jeder Professor unterrichtet die Universitätsleitung schriftlich über:
 
@@ -165,11 +168,11 @@ Das administrative und technische Personal setzt sich aus den Personen zusammen,
 
 <sup>2</sup> Er regelt die Abgaben für die Inanspruchnahme von Einrichtungen und Personal der Universität.
 
-<sup>3</sup> ...[^8]
+<sup>3</sup> ...[^9]
 
-<sup>4</sup> ...[^8]
+<sup>4</sup> ...[^9]
 
-###### § 12a[^9] Erfindungen und urheberrechtlich geschützte Werke
+###### § 12a[^10] Erfindungen und urheberrechtlich geschützte Werke
 
 <sup>1</sup> Erfindungen, welche das Universitätspersonal in Ausübung seiner dienstlichen Tätigkeit macht, stehen im Eigentum der Universität. Vorbehalten bleiben die in Forschungsaufträgen getroffenen Vereinbarungen. Die Erfinderin oder der Erfinder ist angemessen am Gewinn zu beteiligen.
 
@@ -193,13 +196,13 @@ Das administrative und technische Personal setzt sich aus den Personen zusammen,
 
 <sup>4</sup> Der Universitätsrat regelt das Verfahren der Immatrikulation.
 
-###### § 14[^10] Zulassungsbeschränkungen
+###### § 14[^11] Zulassungsbeschränkungen
 
 <sup>1</sup> Der Regierungsrat kann auf Antrag des Universitätsrates für einzelne Lehrgebiete Zulassungsbeschränkungen anordnen, soweit dies mit Rücksicht auf die Gewährleistung eines ordnungsgemässen Studienbetriebs erforderlich ist.
 
-<sup>2</sup> Die Anordnung von Zulassungsbeschränkungen setzt voraus, dass die Universität geeignete Massnahmen zur Vermeidung der Be
+<sup>2</sup> Die Anordnung von Zulassungsbeschränkungen setzt voraus, dass
 
-- 1. schränkungen ergriffen hat,
+- 1. die Universität geeignete Massnahmen zur Vermeidung der Beschränkungen ergriffen hat,
 - 2. die finanziellen Mittel des Kantons eine Verbesserung der Aufnahmefähigkeit der Universität nicht zulassen,
 - 3. die Koordination mit anderen Hochschulträgern gewährleistet ist.
 
@@ -207,11 +210,11 @@ Das administrative und technische Personal setzt sich aus den Personen zusammen,
 
 <sup>4</sup> Bei Zulassungsbeschränkungen entscheidet die Eignung der Studienanwärterinnen und -anwärter. Die Eignungsabklärung erfolgt vor Aufnahme des Studiums durch Eignungsverfahren und nach Studienbeginn durch Vorprüfungen.
 
-<sup>5</sup> Studienanwärterinnen und -anwärter können einer anderen Universität zur Immatrikulation zugewiesen werden.[^9]
+<sup>5</sup> Studienanwärterinnen und -anwärter können einer anderen Universität zur Immatrikulation zugewiesen werden.[^10]
 
 <sup>6</sup> Ausserkantonale Studierende sind unter Vorbehalt von § 42 unter den gleichen Bedingungen zuzulassen wie zürcherische Studierende.
 
-<sup>7</sup> Der Regierungsrat kann die Zahl der ausländischen Studierenden, die zum Zeitpunkt der Erlangung des Hochschulzulassungsausweises ihren gesetzlichen Wohnsitz im Ausland hatten, beschränken.[^11]
+<sup>7</sup> Der Regierungsrat kann die Zahl der ausländischen Studierenden, die zum Zeitpunkt der Erlangung des Hochschulzulassungsausweises ihren gesetzlichen Wohnsitz im Ausland hatten, beschränken.[^12]
 
 ###### § 15 Studiendauer
 
@@ -225,7 +228,7 @@ Das administrative und technische Personal setzt sich aus den Personen zusammen,
 
 <sup>2</sup> Wer schwer oder wiederholt gegen die Disziplinarordnung verstösst, kann von der Universität ausgeschlossen werden.
 
-###### § 17[^12] Organisation der Studierenden
+###### § 17[^13] Organisation der Studierenden
 
 <sup>1</sup> Die immatrikulierten Studierenden der Universität bilden eine öffentlich-rechtliche Körperschaft des kantonalen Rechts. Bei der Einschreibung kann jede Studierende und jeder Studierende gegenüber der Körperschaft den Austritt erklären. Von der Mitgliedschaft in der Körperschaft unberührt ist der Bestand der privatrechtlichen Organisationen der Studierenden.
 
@@ -257,7 +260,7 @@ Der Universitätsrat regelt die Rechte und Pflichten der Studierenden sowie der 
 
 <sup>2</sup> Die Universität strebt eine ausgewogene Vertretung beider Geschlechter in allen Funktionen und Gremien an.
 
-###### § 21[^13] Soziale, kulturelle und sportliche Einrichtungen
+###### § 21[^14] Soziale, kulturelle und sportliche Einrichtungen
 
 Die Universität kann für ihre Angehörigen soziale und kulturelle Einrichtungen sowie Einrichtungen des Hochschulsports führen oder unterstützen.
 
@@ -294,7 +297,7 @@ Die Universität kann für ihre Angehörigen soziale und kulturelle Einrichtunge
 <sup>2</sup> Ihm obliegen:
 
 - 1. Beschluss über das Globalbudget sowie Bewilligung der weiteren Staatsleistungen,
-- 2. [^13] Genehmigung des Rechenschaftsberichts,
+- 2. [^14] Genehmigung des Rechenschaftsberichts,
 - 3. Genehmigung der Vereinbarungen über Hochschulbeiträge und weiterer Konkordate.
 
 ###### § 26 Regierungsrat
@@ -304,7 +307,7 @@ Die Universität kann für ihre Angehörigen soziale und kulturelle Einrichtunge
 <sup>2</sup> Er hat zuhanden des Kantonsrates folgende Aufgaben:
 
 - 1. Verabschiedung des Globalbudgets sowie Antragstellung zu den weiteren Staatsleistungen,
-- 2. [^13] Verabschiedung des Rechenschaftsberichts,
+- 2. [^14] Verabschiedung des Rechenschaftsberichts,
 - 3. Abschluss der Vereinbarungen über Hochschulbeiträge und weiterer Konkordate.
 
 <sup>3</sup> Er ist in eigener Kompetenz zuständig für:[^1]
@@ -314,7 +317,7 @@ Die Universität kann für ihre Angehörigen soziale und kulturelle Einrichtunge
 - 3. Wahl des Universitätsrates,
 - 4. Anordnung von Zulassungsbeschränkungen.
 
-###### § 27[^14]
+###### § 27[^15]
 
 # 5. Teil: Die Organe der Universität
 
@@ -322,8 +325,9 @@ Die Universität kann für ihre Angehörigen soziale und kulturelle Einrichtunge
 
 ###### § 28 Zusammensetzung und Wahl
 
-<sup>1</sup> Dem Universitätsrat gehören sieben bis neun Mitglieder an: 1.[^15] von Amtes wegen: das für das Bildungswesen zuständige Mitglied des Regierungsrates;
+<sup>1</sup> Dem Universitätsrat gehören sieben bis neun Mitglieder an:
 
+- 1. [^16] von Amtes wegen: das für das Bildungswesen zuständige Mitglied des Regierungsrates;
 - 2. durch den Regierungsrat gewählt: Persönlichkeiten aus Wissenschaft, Kultur, Wirtschaft und Politik.
 
 <sup>2</sup> Der Regierungsrat kann im Rahmen von Vereinbarungen den Universitätsrat durch Vertreterinnen oder Vertreter anderer Kantone erweitern.
@@ -332,9 +336,9 @@ Die Universität kann für ihre Angehörigen soziale und kulturelle Einrichtunge
 
 <sup>4</sup> Die Amtsdauer der gewählten Mitglieder beträgt vier Jahre. Wiederwahl ist höchstens zweimal möglich.
 
-<sup>5</sup> An den Sitzungen des Universitätsrates nehmen eine Vertreterin oder ein Vertreter der für das Gesundheitswesen zuständigen Direktion und ein Mitglied des Spitalrates des Universitätsspitals Zürich sowie die Universitätsleitung mit beratender Stimme teil und haben das Antragsrecht. Die Universitätsleitung regelt den Beizug weiterer Vertreterinnen oder Vertreter der Professorenschaft und der Stände mit beratender Stimme.[^16]
+<sup>5</sup> An den Sitzungen des Universitätsrates nehmen eine Vertreterin oder ein Vertreter der für das Gesundheitswesen zuständigen Direktion und ein Mitglied des Spitalrates des Universitätsspitals Zürich sowie die Universitätsleitung mit beratender Stimme teil und haben das Antragsrecht. Die Universitätsleitung regelt den Beizug weiterer Vertreterinnen oder Vertreter der Professorenschaft und der Stände mit beratender Stimme.[^17]
 
-###### § 29[^13] Funktion und Aufgaben
+###### § 29[^14] Funktion und Aufgaben
 
 <sup>1</sup> Der Universitätsrat ist das oberste Organ der Universität.
 
@@ -349,7 +353,7 @@ Die Universität kann für ihre Angehörigen soziale und kulturelle Einrichtunge
 
 <sup>4</sup> Der Universitätsrat übt die unmittelbare Aufsicht über die Universität aus.
 
-<sup>5</sup> Er ist in eigener Kompetenz zuständig für:[^1]
+<sup>5</sup> Er ist in eigener Kompetenz zuständig für:[^4]
 
 - 1. Erlass der Universitätsordnung und weiterer Verordnungen im gesamtuniversitären Bereich,
 - 2. Genehmigung des Leitbilds der Universität,
@@ -357,7 +361,7 @@ Die Universität kann für ihre Angehörigen soziale und kulturelle Einrichtunge
 - 4. Verabschiedung der Evaluationsplanung der Universität,
 - 5. Erlass der Prüfungs-, Promotions- und Habilitationsordnungen der Fakultäten,
 - 6. Genehmigung der Institutsordnungen,
-- 7. Wahl und Entlassung der Rektorin oder des Rektors sowie der Prorektorinnen und Prorektoren,
+- 7. Wahl und Entlassung der Rektorin oder des Rektors, der Prorektorinnen und Prorektoren sowie der Direktorin oder des Direktors Universitäre Medizin,
 - 8. Genehmigung der Anstellung der Verwaltungsdirektorin oder des Verwaltungsdirektors,
 - 9. Ernennung, Beförderung und Entlassung der Professorinnen und Professoren sowie der Leiterin oder des Leiters der Evaluationsstelle,
 - 10. Schaffung, Umwandlung und Aufhebung von Fakultäten, Instituten und weiteren Organisationseinheiten der Universität,
@@ -374,7 +378,7 @@ Die Universität kann für ihre Angehörigen soziale und kulturelle Einrichtunge
 
 <sup>1</sup> Der Senat setzt sich zusammen aus den Professorinnen und Professoren, den Delegierten der Stände sowie − mit beratender Stimme − den emeritierten Professorinnen und Professoren.
 
-<sup>2</sup> Er stellt zuhanden des Universitätsrates Antrag auf Wahl und Entlassung der Rektorin oder des Rektors sowie der Prorektorinnen und Prorektoren.
+<sup>2</sup> Er stellt zuhanden des Universitätsrates Antrag auf Wahl und Entlassung der Rektorin oder des Rektors, der Prorektorinnen und Prorektoren sowie der Direktorin oder des Direktors Universitäre Medizin.[^4]
 
 <sup>3</sup> Er kann zu Fragen von gesamtuniversitärer Bedeutung Stellung nehmen.
 
@@ -383,7 +387,7 @@ Die Universität kann für ihre Angehörigen soziale und kulturelle Einrichtunge
 <sup>1</sup> Die Universitätsleitung setzt sich zusammen aus:
 
 - 1. der Rektorin oder dem Rektor,
-- 2. den Prorektorinnen und Prorektoren,
+- 2. [^4] den Prorektorinnen und Prorektoren sowie der Direktorin oder dem Direktor Universitäre Medizin,
 - 3. der Verwaltungsdirektorin oder dem Verwaltungsdirektor.
 
 <sup>2</sup> Die Universitätsleitung ist das operative Leitungsorgan der Universität für den gesamtuniversitären Bereich.
@@ -395,13 +399,13 @@ Die Universität kann für ihre Angehörigen soziale und kulturelle Einrichtunge
 - 3. Führung des Finanzhaushalts,
 - 4. Erlass der Institutsordnungen unter Vorbehalt der Genehmigung durch den Universitätsrat,
 - 5. Führung der Berufungsverhandlungen und Antragstellung auf Ernennung und Beförderung von Professorinnen und Professoren zuhanden des Universitätsrates,
-- 6. [^13] Erstellung des Rechenschaftsberichts zuhanden des Universitätsrates.
+- 6. [^14] Erstellung des Rechenschaftsberichts zuhanden des Universitätsrates.
 
 <sup>4</sup> Sie ist für alle universitären Angelegenheiten zuständig, die keinem anderen Organ übertragen sind.
 
 <sup>5</sup> Die Rektorin oder der Rektor führt den Vorsitz in der Universitätsleitung und in der Erweiterten Universitätsleitung. Sie oder er vertritt die Universität gegen aussen.
 
-###### § 32[^13] Erweiterte Universitätsleitung
+###### § 32[^14] Erweiterte Universitätsleitung
 
 <sup>1</sup> Die Erweiterte Universitätsleitung setzt sich zusammen aus:
 
@@ -431,7 +435,7 @@ Die Universität kann für ihre Angehörigen soziale und kulturelle Einrichtunge
 
 <sup>2</sup> Die Fakultäten können einen Fakultätsausschuss einsetzen.
 
-###### § 34[^17] Fakultätsversammlung
+###### § 34[^18] Fakultätsversammlung
 
 <sup>1</sup> Die Fakultätsversammlung setzt sich aus den Professorinnen und Professoren sowie den Delegierten der Stände zusammen. Für einzelne Geschäfte können weitere Personen beigezogen werden.
 
@@ -449,7 +453,7 @@ Die Universität kann für ihre Angehörigen soziale und kulturelle Einrichtunge
 
 <sup>5</sup> Das Organisationsreglement regelt die Organisation der Fakultät und die Vertretung der Stände und des administrativen und technischen Personals.
 
-###### § 34a[^18] Fakultätskommission
+###### § 34a[^19] Fakultätskommission
 
 Die Antragstellung auf Berufung und Beförderung von Professorinnen und Professoren zuhanden der Universitätsleitung erfolgt durch eine Kommission der Fakultät. Bei Berufungen gehören ihr mindestens zwei externe Expertinnen und Experten an.
 
@@ -473,7 +477,7 @@ Institutsorgane sind die Institutsversammlung sowie die Vorsteherin oder der Vor
 
 ## A. Planung
 
-###### § 38[^11] Entwicklungs- und Finanzplan
+###### § 38[^12] Entwicklungs- und Finanzplan
 
 Die Universität erstellt einen Entwicklungs- und Finanzplan mit den Zielen und Schwerpunkten von Forschung, Lehre und Dienstleistungen. Sie ist dabei an die Vorgaben des Konsolidierten Entwicklungs- und Finanzplans (KEF) des Regierungsrates gebunden.
 
@@ -515,11 +519,11 @@ Die Universität erstellt einen Entwicklungs- und Finanzplan mit den Zielen und 
 
 <sup>4</sup> In Bezug auf Studierende mit massgebendem Wohnsitz im Ausland kann berücksichtigt werden, wie der Zugang von Schweizer Studierenden an Universitäten des betreffenden Staates geregelt ist.
 
-###### § 42a[^9] Gebühren für Weiterbildungsveranstaltungen
+###### § 42a[^10] Gebühren für Weiterbildungsveranstaltungen
 
 Nachdiplomstudien und berufsbegleitende Weiterbildungsveranstaltungen sind kostendeckend in Rechnung zu stellen. Der Universitätsrat regelt die Ausnahmen.
 
-###### § 42b[^9] Gebühren für soziale, kulturelle und sportliche Einrichtungen
+###### § 42b[^10] Gebühren für soziale, kulturelle und sportliche Einrichtungen
 
 <sup>1</sup> Für Dienstleistungen sozialer und kultureller Einrichtungen sowie von Einrichtungen des Hochschulsports, welche die Universität oder in ihrem Auftrag Dritte für Universitätsangehörige erbringen, kann die Universitätsleitung angemessene Gebühren festsetzen.
 
@@ -533,7 +537,7 @@ Nachdiplomstudien und berufsbegleitende Weiterbildungsveranstaltungen sind koste
 
 ## C. Finanzhaushalt und Rechnungsführung
 
-###### § 44[^11] Finanzhaushalt und Rechnungsführung
+###### § 44[^12] Finanzhaushalt und Rechnungsführung
 
 <sup>1</sup> Die Universität ist dem Gesetz über Controlling und Rechnungslegung vom 9. Januar 2006 und den Ausführungserlassen des Regierungsrates zu diesem Gesetz unterstellt.
 
@@ -547,7 +551,7 @@ Die Universität führt eine Kostenrechnung.
 
 ###### § 46 Rechtspflege
 
-<sup>1</sup> Anordnungen des Universitätsrates können gemäss Verwaltungsrechtspflegegesetz vom 24. Mai 1959[^19] mit Beschwerde beim Verwaltungsgericht angefochten werden.[^1]
+<sup>1</sup> Anordnungen des Universitätsrates können gemäss Verwaltungsrechtspflegegesetz vom 24. Mai 1959[^20] mit Beschwerde beim Verwaltungsgericht angefochten werden.[^1]
 
 <sup>2</sup> Anordnungen der übrigen Organe der Universität können mit Rekurs bei der Rekurskommission der Zürcher Hochschulen angefochten werden. Vorbehalten bleiben die Bestimmungen der eidgenössischen Medizinalgesetzgebung.[^1]
 
@@ -555,7 +559,7 @@ Die Universität führt eine Kostenrechnung.
 
 <sup>4</sup> Angefochtene Verfügungen über das Ergebnis von Prüfungen und Promotionen werden auf Rechtsverletzungen und Verletzungen von Verfahrensvorschriften überprüft. Die Rüge der Unangemessenheit ist ausgeschlossen.
 
-<sup>5</sup> Die Entscheide der Rekurskommission sind nach Massgabe des Verwaltungsrechtspflegegesetzes[^19] an das Verwaltungsgericht weiterziehbar.
+<sup>5</sup> Die Entscheide der Rekurskommission sind nach Massgabe des Verwaltungsrechtspflegegesetzes[^20] an das Verwaltungsgericht weiterziehbar.
 
 ###### § 47 Titelschutz
 
@@ -581,15 +585,15 @@ Die von der Universität in der Stadt Zürich belegten Gebäude und Liegenschaft
 
 ###### § 51 Aufhebung bisherigen Rechts
 
-Mit dem Inkrafttreten dieses Gesetzes werden die §§ 124 bis 164 des Unterrichtsgesetzes vom 23. Dezember 1859[^20] aufgehoben.
+Mit dem Inkrafttreten dieses Gesetzes werden die §§ 124 bis 164 des Unterrichtsgesetzes vom 23. Dezember 1859[^21] aufgehoben.
 
 ###### § 52 Änderung bisherigen Rechts
 
-Die nachfolgenden Gesetze werden wie folgt geändert: . . .[^21]
+Die nachfolgenden Gesetze werden wie folgt geändert: . . .[^22]
 
 ###### § 53
 
-Dieses Gesetz untersteht der Volksabstimmung. Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens[^22].
+Dieses Gesetz untersteht der Volksabstimmung. Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens[^23].
 
 # Übergangsbestimmung zur Änderung vom 2. April 2007
 
@@ -600,24 +604,25 @@ Bis zum Inkrafttreten des Gesetzes über Controlling und Rechnungslegung vom 9. 
 [^1]: Fassung gemäss G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli 2010.
 [^2]: OS 54, 502.
 [^3]: Eingefügt durch G vom 22. September 2014 (OS 70, 148; ABl 2014-04-25). In Kraft seit 1. Juli 2015.
-[^4]: Eingefügt durch Fachhochschulgesetz vom 2. April 2007 (OS 62, 189; ABl 2006, 268). In Kraft seit 1. August 2007 (OS 62, 271).
-[^5]: Eingefügt durch G über die Anpassung der Gesetzgebung im Bereich der Bildungsdirektion an das Gesetz über die Information und den Datenschutz vom 24. August 2015 (OS 71, 9; ABl 2014-11-14). In Kraft seit 1. Januar 2017 (OS 71, 463; ABl 2016-10-14).
-[^6]: LS 170.4.
-[^7]: Eingefügt durch G vom 16. November 2015 (OS 71, 441; ABl 2015-02-13). In Kraft seit 1. Januar 2017.
-[^8]: Aufgehoben durch G vom 24. März 2003 (OS 58, 161; ABl 2002, 1100). In Kraft seit 1. September 2003 (OS 58, 192).
-[^9]: Eingefügt durch G vom 24. März 2003 (OS 58, 161; ABl 2002, 1100). In Kraft seit 1. September 2003 (OS 58, 192).
-[^10]: Teilinkraftsetzung vom 6. Mai 1998 auf den 8. Mai 1998 (OS 54, 555).
-[^11]: Fassung gemäss Fachhochschulgesetz vom 2. April 2007 (OS 62, 189; ABl 2006, 268). In Kraft seit 1. August 2007 (OS 62, 271).
-[^12]: Fassung gemäss G vom 29. August 2011 (OS 67, 478; ABl 2011, 1418). In Kraft seit 1. Oktober 2012.
-[^13]: Fassung gemäss G vom 24. März 2003 (OS 58, 161; ABl 2002, 1100). In Kraft seit 1. September 2003 (OS 58, 192).
-[^14]: Aufgehoben durch Bildungsgesetz vom 1. Juli 2002 (OS 58, 3; ABl 2001, 885). In Kraft seit 1. Juli 2003 (OS 58, 153).
-[^15]: Fassung gemäss G vom 24. März 2003 (OS 58, 161; ABl 2002, 1100). In Kraft seit 1. Juli 2003 (OS 58, 166).
-[^16]: Fassung gemäss G über das Universitätsspital Zürich (USZG) vom 19. September 2005 (OS 61, 426; ABl 2003, 126). In Kraft seit 1. Januar 2007.
-[^17]: Fassung gemäss G vom 24. März 2003 (OS 58, 161; ABl 2002, 1100). In Kraft seit 1. Januar 2006 (OS 60, 447).
-[^18]: Eingefügt durch G vom 24. März 2003 (OS 58, 161; ABl 2002, 1100). In Kraft seit 1. Januar 2006 (OS 60, 447).
-[^19]: LS 175.2.
-[^20]: LS 410.1.
-[^21]: Text siehe OS 54, 502.
-[^22]: In Kraft seit 1. Oktober 1998 (OS 54, 672).
-[^23]: Fassung gemäss Bildungsgesetz vom 1. Juli 2002 (OS 58, 3; ABl 2001, 885). In Kraft seit 1. Juli 2003 (OS 58, 153).
-[^24]: Fassung gemäss Bildungsgesetz vom 1. Juli 2002 (OS 58, 3; ABl 2001, 885). In Kraft seit 1. Januar 2004 (OS 58, 271).
+[^4]: Fassung gemäss G vom 16. November 2015 (OS 73, 131; ABl 2015-04-17). In Kraft seit 1. August 2018.
+[^5]: Eingefügt durch Fachhochschulgesetz vom 2. April 2007 (OS 62, 189; ABl 2006, 268). In Kraft seit 1. August 2007 (OS 62, 271).
+[^6]: Eingefügt durch G über die Anpassung der Gesetzgebung im Bereich der Bildungsdirektion an das Gesetz über die Information und den Datenschutz vom 24. August 2015 (OS 71, 9; ABl 2014-11-14). In Kraft seit 1. Januar 2017 (OS 71, 463; ABl 2016-10-14).
+[^7]: LS 170.4.
+[^8]: Eingefügt durch G vom 16. November 2015 (OS 71, 441; ABl 2015-02-13). In Kraft seit 1. Januar 2017.
+[^9]: Aufgehoben durch G vom 24. März 2003 (OS 58, 161; ABl 2002, 1100). In Kraft seit 1. September 2003 (OS 58, 192).
+[^10]: Eingefügt durch G vom 24. März 2003 (OS 58, 161; ABl 2002, 1100). In Kraft seit 1. September 2003 (OS 58, 192).
+[^11]: Teilinkraftsetzung vom 6. Mai 1998 auf den 8. Mai 1998 (OS 54, 555).
+[^12]: Fassung gemäss Fachhochschulgesetz vom 2. April 2007 (OS 62, 189; ABl 2006, 268). In Kraft seit 1. August 2007 (OS 62, 271).
+[^13]: Fassung gemäss G vom 29. August 2011 (OS 67, 478; ABl 2011, 1418). In Kraft seit 1. Oktober 2012.
+[^14]: Fassung gemäss G vom 24. März 2003 (OS 58, 161; ABl 2002, 1100). In Kraft seit 1. September 2003 (OS 58, 192).
+[^15]: Aufgehoben durch Bildungsgesetz vom 1. Juli 2002 (OS 58, 3; ABl 2001, 885). In Kraft seit 1. Juli 2003 (OS 58, 153).
+[^16]: Fassung gemäss G vom 24. März 2003 (OS 58, 161; ABl 2002, 1100). In Kraft seit 1. Juli 2003 (OS 58, 166).
+[^17]: Fassung gemäss G über das Universitätsspital Zürich (USZG) vom 19. September 2005 (OS 61, 426; ABl 2003, 126). In Kraft seit 1. Januar 2007.
+[^18]: Fassung gemäss G vom 24. März 2003 (OS 58, 161; ABl 2002, 1100). In Kraft seit 1. Januar 2006 (OS 60, 447).
+[^19]: Eingefügt durch G vom 24. März 2003 (OS 58, 161; ABl 2002, 1100). In Kraft seit 1. Januar 2006 (OS 60, 447).
+[^20]: LS 175.2.
+[^21]: LS 410.1.
+[^22]: Text siehe OS 54, 502.
+[^23]: In Kraft seit 1. Oktober 1998 (OS 54, 672).
+[^24]: Fassung gemäss Bildungsgesetz vom 1. Juli 2002 (OS 58, 3; ABl 2001, 885). In Kraft seit 1. Juli 2003 (OS 58, 153).
+[^25]: Fassung gemäss Bildungsgesetz vom 1. Juli 2002 (OS 58, 3; ABl 2001, 885). In Kraft seit 1. Januar 2004 (OS 58, 271).
