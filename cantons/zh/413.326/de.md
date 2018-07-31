@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "413.326"
 title: "Berufsmaturitätsreglement"
 lang: "de"
-version: "2015-01-01"
-source: "https://zh.odat.ch/cc/413.326-087.html"
+version: "2018-08-01"
+source: "https://zh.odat.ch/cc/413.326-101.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22975"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -142,7 +142,7 @@ Zugelassen wird, wer den Abschluss einer beruflichen Grundbildung mit EFZ nachwe
 
 ###### § 15 Aufnahmeprüfung
 
-<sup>1</sup> Soweit nachfolgend nichts Abweichendes geregelt wird, richtet sich die Aufnahmeprüfung nach §§ 5ff.
+<sup>1</sup> Soweit nachfolgend nichts Abweichendes geregelt wird, richtet sich die Aufnahmeprüfung nach §§ 5 ff.
 
 <sup>2</sup> Für den Bildungsgang mit der Ausrichtung Wirtschaft und Dienstleistungen, Typ Wirtschaft, stützen sich die Prüfungsaufgaben in den Fächern Deutsch, Französisch und Englisch auf das Niveau der Abschlussprüfung Kauffrau/Kaufmann EFZ, Profil erweiterte Grundbildung (E-Profil).
 
@@ -222,12 +222,14 @@ Die kantonale Berufsmaturitätskommission entscheidet über Dispensationsgesuche
 
 <sup>3</sup> Stört eine Kandidatin oder ein Kandidat trotz Ermahnung durch die mit der Prüfungsaufsicht betraute Person andere Teilnehmende, kann sie oder er von der Prüfung ausgeschlossen werden. Die bis zum Ausschluss erstellte Arbeit wird bewertet.
 
-###### § 28 c. Unregelmässigkeiten bei der interdisziplinären Projektarbeit
+###### § 28[^6] c. Unregelmässigkeiten und Plagiat bei der interdisziplinären Projektarbeit
 
-Wird die interdisziplinäre Projektarbeit nicht fristgemäss abgegeben oder nicht selbstständig und entsprechend den Rahmenbedingungen verfasst oder erfolgt die Präsentation nicht termingemäss, entscheidet nach Anhörung der Kandidatin oder des Kandidaten
+<sup>1</sup> Wird die interdisziplinäre Projektarbeit nicht fristgemäss abgegeben oder nicht selbstständig und entsprechend den Rahmenbedingungen verfasst oder erfolgt die Präsentation nicht termingemäss, entscheidet nach Anhörung der Kandidatin oder des Kandidaten
 
-- a. die zuständige Lehrperson über einen angemessenen Notenabzug oder über die Nachbesserung der Arbeit unter angemessenem Notenabzug,
+- a. die zuständige Lehrperson über einen angemessenen Notenabzug,
 - b. die Schulleitung über das Nichtbestehen der Berufsmaturitätsprüfung.
+
+<sup>2</sup> Plagiate führen zum Nichtbestehen der Berufsmaturitätsprüfung gemäss Abs. 1 lit. b.
 
 ###### § 29 d. Andere Unregelmässigkeiten
 
@@ -267,3 +269,4 @@ Der Einsprache unterstehen
 [^3]: LS 413.31.
 [^4]: LS 413.325.
 [^5]: SR 412.103.1.
+[^6]: Fassung gemäss Beschluss des Bildungsrates vom 12. März 2018 (OS 73, 172; ABl 2018-03-23). In Kraft seit 1. August 2018.
