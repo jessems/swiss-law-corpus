@@ -1,675 +1,555 @@
 ---
 jurisdiction: "SH"
 number: "411.102"
-title: "Verordnung des Erziehungsrates über Zeugnisse und Beförderung der Schülerinnen und Schüler an den Primar- und den Orientierungsschulen"
+title: "Verordnung des Erziehungsrates über Zeugnisse und Beförderung der Schülerinnen und Schüler an der Primar- und Sekundarstufe I"
 lang: "de"
-version: "2017-08-01"
-source: "https://www.lexfind.ch/tolv/73100/de"
+version: "2018-08-01"
+source: "https://rechtsbuch.sh.ch/api/de/texts_of_law/411.102/versions/1681/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14458"
-format: "pdf"
+format: "lexwork"
 ---
 
 411.102
 
-Verordnung des Erziehungsrates
-über Zeugnisse und Beförderung
-der Schülerinnen und Schüler an den Primarund den Orientierungsschulen
-vom 7. Mai 2003
+Verordnung des Erziehungsrates über Zeugnisse und Beförderung der Schülerinnen und Schüler an der Primar- und Sekundarstufe I \*
+
+Vom 07.05.2003 (Stand 01.08.2018)
 
 Der Erziehungsrat des Kantons Schaffhausen,
-gestützt auf Art. 70 Abs. 1 des Schulgesetzes vom 27. April 1981
-und auf § 3 Abs. 2 und § 54 Abs. 1 lit. a des Schuldekretes vom 27.
-April 1981 und in Anwendung von § 8 und §§ 12-15 des genannten
-Dekretes,
-verordnet:
-
-I.
-
-Allgemeines und Beginn der Schulpflicht
-
-§ 1
-Diese Verordnung gilt für die Primar- und die Orientierungsschulen Geltungsbereich
-(Sekundar- und Realschulen).
-§ 2 13)
-Der Primarschuleintritt erfolgt in der Regel nach dem Besuch von Primarschuleintritt
-zwei Kindergartenjahren.
-2 Kindern, die ein Jahr einen öffentlichen Kindergarten besucht haben, kann die Schulbehörde bzw. Schulleitung auf Gesuch der Erziehungsberechtigten den vorzeitigen Eintritt in die Primarschule gestatten, wenn die Schulreife des Kindes durch die Abteilung Schulische Abklärung und Beratung, durch die Kindergärtnerin bzw. den
-Kindergärtner und eine Ärztin bzw. einen Arzt vor dem Unterrichtsbeginn der 1. Primarklasse festgestellt worden ist. Halten die Erziehungsberechtigten trotz fehlender Zustimmung der Kindergärtnerin
-bzw. des Kindergärtners oder der Ärztin bzw. des Arztes an ihrem
-Gesuch fest, darf ein vorzeitiger Schuleintritt nur bewilligt werden,
-wenn die Schulreife durch die Abteilung Schulische Abklärung und
-Beratung festgestellt worden ist. 14)
-1
-
-Amtsblatt 2003, S. 745.
-Schaffhauser Rechtsbuch 1997
-
-1/2018
-
-1
-
-411.102
 
-Promotionsordnung Primar- und Orientierungsschule
+gestützt auf Art. 70 Abs. 1 des Schulgesetzes vom 27. April 1981 und auf § 3 Abs. 2 und § 54 Abs. 1 lit. a des Schuldekretes vom 27. April 1981 und in Anwendung von § 8 und §§ 12–15 des genannten Dekretes,
 
-2bis Der vorzeitige Schuleintritt erfolgt in jedem Fall provisorisch. Die
-Probezeit beträgt 12 Wochen. Erfüllt das Kind danach analog von §
-13 die Bedingungen nicht oder erweist es sich als sozial oder in anderer Beziehung noch nicht schulreif, wird es in den Kindergarten
-versetzt.
-3 Die Schulbehörde bzw. Schulleitung kann, auf begründetes Gesuch der Erziehungsberechtigten, den Eintritt in die Primarschule um
-ein Jahr aufschieben. Nach Eintritt in die Primarschule ist, auf begründeten Antrag der Lehrperson oder der Erziehungsberechtigten,
-bis zum Ende des ersten Schulquartals ein Aufschub möglich. 14)
+beschliesst:
 
-II.
+# 1 Allgemeines und Beginn der Schulpflicht
 
-Beurteilungen und Zeugnisse
+###### § 1 \* Geltungsbereich
 
-§ 3 3)
-Zweck und
-Inhalt des
-Zeugnisses
+<sup>1</sup> Diese Verordnung gilt für die Primar- und die Sekundarstufe I (Sekundar- und Realschulen).
 
-1 Das Zeugnis informiert die Erziehungsberechtigten sowie die Lehrpersonen der weiterführenden Klassen und Schulen.
-2 Das Zeugnis des ersten und zweiten Semesters eines Schuljahres
-gibt Auskunft über die Sachkompetenz mit Differenzierung sowie die
-Selbst- und Sozialkompetenz der Schülerinnen und Schüler. 9)
-3
-… 10)
-4 Die Erziehungsberechtigten bestätigen durch ihre Unterschrift die
-Kenntnisnahme.
+###### § 2 \* Primarschuleintritt
 
-§ 4 3)
-Zeugnisformulare
-
-Das Zeugnis besteht aus den vom Erziehungsrat bestimmten Formularen:
-a) Beurteilungsbogen Sachkompetenz;
-b) Beobachtungsbogen Selbst- und Sozialkompetenz.
-
-Beurteilung der
-Sachkompetenz
-
-In der 1. und 2. Primarklasse erfolgt die Beurteilung der Sachkompetenz ohne Noten.
-2 Ab der 3. Primarklasse erfolgt die Beurteilung der Sachkompetenz
-mit ganzen und halben Noten von 6 bis 1. Dabei gilt die Note 6 als
-höchste Beurteilung. Die Note 4 bedeutet, dass die Leistungen des
-Kindes genügend sind. 9)
-3 Die Beurteilung der Sachkompetenz bemisst sich an den im Lehrplan vorgegebenen Lernzielen.
-
-§ 5
-
-2
-
-1
-
-Schaffhauser Rechtsbuch 1997
-
-Promotionsordnung Primar- und Orientierungsschule
-
-411.102
-
-§ 6
-1
-Der Klassenlehrer bzw. die Klassenlehrerin führt einmal pro Schul- Beurteilungsjahr ein Beurteilungsgespräch mit den Erziehungsberechtigten gespräch
-durch.
-2
-Dieses Gespräch basiert in der Regel auf dem Zeugnis des ersten
-Semesters und muss bis spätestens 15. März erfolgt sein. Der Schüler bzw. die Schülerin nimmt in der Regel daran teil. Dabei sind zusätzlich folgende Formulare zu verwenden:
-a) Beobachtungsbogen Selbst- und Sozialkompetenz für Erziehungsberechtigte;
-b) Selbstbeobachtungsbogen für Schülerinnen und Schüler.
-3 … 10)
-4 In begründeten Ausnahmefällen kann das Beurteilungsgespräch
-auch zu einem anderen Zeitpunkt erfolgen.
+<sup>1</sup> Der Primarschuleintritt erfolgt in der Regel nach dem Besuch von zwei Kindergartenjahren.
 
-§ 7
-1 Die Erziehungsberechtigten können ihre Beobachtungen zur BeobachtungsSelbst- und Sozialkompetenz ihres Kindes auf dem Beobachtungs- bogen
-bogen festhalten und diesen zum Gespräch mitbringen.
-2
-Schüler und Schülerinnen ab der 3. Primarklasse füllen den Selbstbeobachtungsbogen aus.
+<sup>2</sup> Kindern, die ein Jahr einen öffentlichen Kindergarten besucht haben, kann die Schulbehörde bzw. Schulleitung auf Gesuch der Erziehungsberechtigten den vorzeitigen Eintritt in die Primarschule gestatten, wenn die Schulreife des Kindes durch die Abteilung Schulische Abklärung und Beratung, durch die Kindergärtnerin bzw. den Kindergärtner und eine Ärztin bzw. einen Arzt vor dem Unterrichtsbeginn der 1. Primarklasse festgestellt worden ist. Halten die Erziehungsberechtigten trotz fehlender Zustimmung der Kindergärtnerin bzw. des Kindergärtners oder der Ärztin bzw. des Arztes an ihrem Gesuch fest, darf ein vorzeitiger Schuleintritt nur bewilligt werden, wenn die Schulreife durch die Abteilung Schulische Abklärung und Beratung festgestellt worden ist. \*
 
-§ 8 3)
-Die Zeugnisse sind bei einem Lehrerwechsel der neuen Lehrperson Umgang mit
-zu übergeben. Beim Austritt des Kindes aus der Volksschule sind sie dem Zeugnis
-den Erziehungsberechtigten auszuhändigen.
-§ 9 14)
-Bei Wohnortswechsel ist das Zeugnis von der Schulbehörde bzw. WohnortsSchulleitung mit den übrigen Schulakten an die zuständige Behörde wechsel
-der neuen Wohngemeinde zu senden.
-§ 10 3)
-Alle Zeugnisdaten sind zu archivieren.
-
-Archivierung
-
-Schaffhauser Rechtsbuch 1997
-
-1/2018
-
-3
-
-411.102
-
-Promotionsordnung Primar- und Orientierungsschule
-
-III.
-
-Promotion
-
-A.
-
-Primarschule
-
-§ 11
-Übertritt in die
-höhere Klasse
-
-1 Der Klassenlehrer bzw. die Klassenlehrerin stellt aufgrund der Beurteilung der Sachkompetenz des zweiten Semesters fest, ob ein
-Schüler bzw. eine Schülerin die Voraussetzungen für den Übertritt in
-die höhere Klasse erfüllt hat.
-2 Ist die Beförderung eines Schülers oder einer Schülerin in Frage
-gestellt, so hat der Klassenlehrer bzw. die Klassenlehrerin die Erziehungsberechtigten spätestens zwei Monate vor der Zeugnisabgabe
-schriftlich zu benachrichtigen und zu einem Gespräch einzuladen.
-
-§ 12
-Massgebende
-Fachbereiche
-
-Massgebend für die Beförderung sind die Leistungen folgender
-Fachbereiche:
-a) Deutsche Sprache;
-b) Fremdsprache (n) (Durchschnitt); 11)
-c) Mathematik;
-d) Mensch und Mitwelt;
-e) Bildnerisches Gestalten, handwerkliches Gestalten, Musik, Sport
-(Durchschnitt).
-§ 13
-
-Beförderung
-und Repetition
-in der 1. und 2.
-Primarklasse
-
-Schüler und Schülerinnen der 1. und 2. Primarklasse, die am Ende
-des Schuljahres mehrheitlich die Lernziele der massgebenden
-Fachbereiche erreichen, werden befördert. Andernfalls werden sie
-in die vorangehende Klasse zurückversetzt. Eine Repetition kann
-auf Wunsch der Erziehungsberechtigten auch in einer entsprechenden Sonderklasse (Kleinklasse) erfolgen.
-
-Beförderung
-und Repetition
-in der 3. bis 6.
-Primarklasse
-
-Schüler und Schülerinnen der 3. bis 6. Primarklasse, die am Ende
-des Schuljahres in den massgebenden Fachbereichen einen Notendurchschnitt von 4 oder mehr erreichen, werden definitiv befördert.
-2 Wer in den massgebenden Fachbereichen den Notendurchschnitt
-von 4 nicht erreicht, wird nicht befördert. Eine Repetition kann auf
-Wunsch der Erziehungsberechtigten auch in einer entsprechenden
-Sonderklasse (Kleinklasse) erfolgen.
-
-§ 14
-
-4
-
-1
-
-Schaffhauser Rechtsbuch 1997
-
-Promotionsordnung Primar- und Orientierungsschule
-
-411.102
-
-§ 15 9)
-In Zweifelsfällen gemäss § 13 oder § 14 Abs. 2 oder in Sonderfällen, Zweifels- und
-welche zu begründen sind, kann eine Beförderung auch bei Nichter- Sonderfälle
-reichen des erforderlichen Notendurchschnittes vorgenommen werden.
-§ 16
-Das Überspringen einer Klasse kann in Ausnahmefällen bewilligt Überspringen
-werden. Entsprechende Gesuche sind von den Erziehungsberech- einer Klasse
-tigten mit den erforderlichen Berichten bei der Schulbehörde einzureichen. 13)
-2 Die Schulbehörde bzw. Schulleitung entscheidet aufgrund des Gesuches der Erziehungsberechtigten sowie gestützt auf einen Bericht
-des Klassenlehrers bzw. der Klassenlehrerin, eines Arztes oder einer Ärztin und eines Psychologen oder einer Psychologin. 14)
-Stammt der Bericht des Psychologen bzw. der Psychologin nicht von
-der Abteilung Schulische Abklärung und Beratung, so ist von dieser
-eine Stellungnahme einzuholen. 13)
-3
-Das Überspringen einer Klasse erfolgt in jedem Fall provisorisch.
-Die Probezeit beträgt 12 Wochen. Erfüllt der Schüler bzw. die Schülerin danach analog von § 13 oder § 14 Abs. 2 die Bedingungen nicht
-oder erweist er bzw. sie sich als sozial oder in anderer Beziehung
-den Anforderungen der neuen Klasse nicht gewachsen, so wird er
-bzw. sie in die vorangehende Klasse zurückversetzt. 5)
-1
-
-§ 17
-Über eine freiwillige Repetition einer Klasse auf Wunsch der Erzie- Freiwillige
-hungsberechtigten entscheidet die Schulbehörde bzw. Schulleitung Repetition
-gestützt auf einen Bericht des Klassenlehrers bzw. der Klassenlehrerin. 14) Die freiwillige Wiederholung einer Klasse der Beobachtungsstufe (5. und 6. Primarklasse) ist nur in besonderen Fällen
-möglich.
-§ 18
-Repetition einer
-Eine Klasse kann höchstens einmal wiederholt werden.
-Klasse
-Droht einem Kind eine zweite Repetition, so hat es der Klassenlehrer bzw. die Klassenlehrerin in der Regel 5 Monate vor Schuljahresende zur Abklärung der Gründe des Schulversagens beim kantonalen schulpsychologischen Dienst anzumelden. Spätere Anmeldungen sind zu begründen.
-3 Abklärungen des kantonalen schulpsychologischen Dienstes dürfen im Zeugnis nicht erwähnt werden.
-1
-2
-
-Schaffhauser Rechtsbuch 1997
-
-1/2018
-
-5
-
-411.102
-
-Promotionsordnung Primar- und Orientierungsschule
-
-B.
-
-Orientierungsschule
-
-§ 19
-Promotionsfächer
-
-1
-Massgebend für die Promotion sind die Noten folgender Fachbereiche:
-a) Deutsche Sprache;
-b) Fremdsprache(n) (Durchschnitt);
-c) Mathematik: Arithmetik/Algebra und Geometrie (Durchschnitt);
-d) Mensch und Mitwelt: Diese Note entspricht dem Durchschnitt folgender Bereiche: 9)
-1. Geografie und Geschichte (Durchschnitt);
-2. Biologie, Chemie oder Physik;
-3. Ernährung und Hauswirtschaft;
-e) Bildnerisches Gestalten, handwerkliches Gestalten, Musik, Sport
-(Durchschnitt).
-2 Wahlfächer zählen nicht für die Promotion.
-
-§ 20
-Definitive
-Promotion
-
-Schüler oder Schülerinnen, die in den massgebenden Fachbereichen am Ende des Semesters einen Notendurchschnitt von 4 oder
-mehr erreichen, werden definitiv befördert.
-§ 21
-
-Provisorische
-Promotion
-
-Schüler oder Schülerinnen, die in den massgebenden Fachbereichen am Ende des Semesters einen Notendurchschnitt von 4 nicht
-erreichen, werden provisorisch befördert.
-§ 22
-
-Repetition einer
-Klasse
-
-Schüler oder Schülerinnen, die in zwei aufeinanderfolgenden Semestern im Provisorium stehen, werden am Ende des Schuljahres
-nicht befördert bzw. nach dem ersten Semester eines Schuljahres in
-die vorangehende Klasse zurückversetzt.
-2 Nach dreimaligem ununterbrochenem Nichterreichen der geforderten Notensumme in der Sekundarschule erfolgt eine Versetzung in
-die Realschule. 7)
-1
-
-§ 23
-Sonderfälle
-
-6
-
-In besonderen Fällen, welche im Schulbericht zu begründen sind,
-kann ein Schüler oder eine Schülerin, auch wenn er bzw. sie in zwei
-
-Schaffhauser Rechtsbuch 1997
-
-Promotionsordnung Primar- und Orientierungsschule
-
-411.102
-
-aufeinanderfolgenden Semestern einen Notendurchschnitt von 4
-nicht erreicht, befördert bzw. in der Klasse belassen werden.
-§ 24
-Die freiwillige Repetition einer Klasse ist nur in besonderen Fällen Freiwillige
-möglich. Die Schulbehörde bzw. Schulleitung entscheidet über ein Repetition
-entsprechendes Gesuch der Erziehungsberechtigten aufgrund einer
-Empfehlung des Klassenlehrers bzw. der Klassenlehrerin (§ 15
-Schuldekret). 14)
-
-IV.
-
-Ordentlicher Übertritt in die Orientierungsschule 7)
-
-A.
-
-Allgemeine Bestimmungen
-
-§ 25
-1
-Ziel des Übertrittsverfahrens ist es, die Schüler und Schülerinnen Grundsatz
-am Ende der 6. Primarklasse entsprechend ihren Fähigkeiten und
-ihrer voraussichtlichen Entwicklung demjenigen Schultypus der Orientierungsschule zuzuweisen, in dem sie am besten gefördert werden können.
-2 Zentrales Element des Verfahrens ist der Zuweisungsvorschlag
-durch die Klassenlehrer oder -lehrerinnen, basierend auf einer umfassenden Beurteilung der Schüler und Schülerinnen.
-3 Der Klassenlehrer bzw. die Klassenlehrerin erläutert den Erziehungsberechtigten in einem Gespräch seinen bzw. ihren Zuweisungsvorschlag.
-4 Es besteht zusätzlich die Möglichkeit, nach der 1. Realklasse in die
-Sekundarschule überzutreten. Es gilt unter Vorbehalt von § 31 Abs.
-1 sinngemäss das Übertrittsverfahren für Schüler und Schülerinnen
-aus der 6. Primarklasse. 6)
-
-§ 26
-Die Beurteilung richtet sich nach den Leistungen und der voraus- Entscheidungsgrundlagen
-sichtlichen Entwicklung des Kindes.
-2
-Für den Zuweisungsentscheid sind die Leistungsfähigkeit des Kindes in den Fachbereichen Deutsch, Französisch, Mathematik,
-Mensch und Mitwelt sowie das Arbeitsverhalten des Kindes in allen
-Fachbereichen massgebend.
-1
-
-Schaffhauser Rechtsbuch 1997
-
-1/2018
-
-7
-
-411.102
-
-Promotionsordnung Primar- und Orientierungsschule
-
-3 Für den Zuweisungsvorschlag sind die Beobachtungen der übrigen
-an der Klasse unterrichtenden Lehrpersonen zu berücksichtigen.
-
-Übertrittskommission
-
-§ 27
-1
-Der Erziehungsrat wählt eine Übertrittskommission.
-2 Die Übertrittskommission hat im Wesentlichen folgende Aufgaben:
-a) sie leitet und überwacht das Übertrittsverfahren;
-b) sie überprüft Zuteilungsentscheide der Kreisschulbehörde bzw.
-Schulleitung auf Rekurs der Erziehungsberechtigten hin. 14) Als
-Grundlage dienen dabei die Vorakten und eigene Abklärungen.
-Die Abklärungen können in Form von Eignungstests stattfinden.
-3 Die Kommission setzt sich zusammen aus je einem Vertreter oder
-einer Vertreterin folgender Institutionen bzw. Gruppen:
-a) Inspektorat der Orientierungsschule; 11)
-b) Inspektorat der Primarschule;
-c)
-Primarschule;
-d) Realschule;
-e) Sekundarschule;
-f)
-Berufsschulen;
-g) Erziehungsberechtigte.
-4
-Der Vorsitz wird von einem Mitglied des Inspektorates wahrgenommen. 12)
-§ 28
-
-Spezialfälle
-
-8
-
-1 Ergebnisse von Zuweisungsverfahren aus öffentlichen Schulen anderer Kantone werden für alle Klassen der Orientierungsschule anerkannt.
-2 Zuweisungsempfehlungen für die Sekundarschule betreffend
-Schüler oder Schülerinnen aus Privatschulen oder aus dem Ausland
-werden durch die Übertrittskommission geprüft. In jedem Fall ist eine
-Probezeit von 12 Wochen zu bestehen. 5)
-3
-Bei der Beurteilung von Schülern oder Schülerinnen, die im Verlaufe der 5. und 6. Primarklasse einen Klassen- oder Schulwechsel
-vollzogen haben, sind beim Zuweisungsentscheid nach Möglichkeit
-die ehemaligen Klassenlehrer bzw. -lehrerinnen anzuhören.
-
-Schaffhauser Rechtsbuch 1997
-
-Promotionsordnung Primar- und Orientierungsschule
-
-B.
-
-411.102
-
-Verfahren
-
-§ 29
-1
-Spätestens bis zu den Herbstferien stellt der Klassenlehrer bzw. Orientierung der
-die Klassenlehrerin der 5. Primarklasse den Schülern und Schülerin- Erziehungsberechtigten
-nen sowie ihren Erziehungsberechtigten anlässlich einer Zusam- und der Schüler
-menkunft das Übertrittsverfahren vor.
-2 Spätestens bis zu den Herbstferien orientiert der Klassenlehrer
-bzw. die Klassenlehrerin der 6. Primarklasse die Erziehungsberechtigten anlässlich einer Zusammenkunft über die Anforderungen und
-Möglichkeiten der Schularten der Orientierungsschule. Dabei nimmt
-je ein Vertreter oder eine Vertreterin der Real- und der Sekundarschule teil.
-
-§ 30 14)
-Die Schulleiter und -leiterinnen bzw. Vorsteher und Vorsteherinnen Meldung an die
-der Primar- und Realschulen melden den zuständigen Kreisschulbe- Kreisschulbehörden
-hörden bzw. Schulleitung bis Ende Januar die voraussichtliche zahlenmässige Verteilung der Schüler und Schülerinnen auf die Schultypen der Orientierungsschule.
-§ 31
-Der Klassenlehrer bzw. die Klassenlehrerin der 6. Primarklasse Übertrittsgeführt bis spätestens 15. März, der Klassenlehrer bzw. die Klassen- spräch
-lehrerin der 1. Realklasse bis spätestens 31. März ein Übertrittsgespräch mit den Erziehungsberechtigten und unterbreitet einen Zuweisungsvorschlag. 6)
-2 Ziel des Übertrittsgespräches ist es, zu einem gemeinsamen Zuweisungsentscheid zu gelangen.
-3 In der Regel nimmt der Schüler bzw. die Schülerin am Übertrittsgespräch teil.
-1
-
-§ 32
-1 Kann beim Übertrittsgespräch kein gemeinsamer Zuweisungsent- Einigungsgespräch
-scheid getroffen werden, findet ein Einigungsgespräch statt.
-2 An diesem Gespräch nimmt eine Vertretung der lokalen Schulbehörde bzw. ein Mitglied der lokalen Schulleitung in beratendem
-Sinne teil. 14)
-
-Schaffhauser Rechtsbuch 1997
-
-1/2018
-
-9
-
-411.102
-
-Promotionsordnung Primar- und Orientierungsschule
-
-§ 33
-Zuweisungsentscheid bei
-Nichteinigung
-
-Führt auch das Einigungsgespräch nicht zu einer Einigung mit den
-Erziehungsberechtigten, fällt die Kreisschulbehörde bzw. Schulleitung einen rekursfähigen Zuweisungsentscheid. Zu diesem Zweck
-sind der Kreisschulbehörde bzw. Schulleitung folgende Unterlagen
-zuzustellen: 14)
-a) Zeugniskopien der 5. und 6. Primarklasse;
-b) Zeugniskopie der 1. Realklasse für Schüler und Schülerinnen
-aus der Realschule;
-c) einige relevante Schülerarbeiten;
-d) kurze schriftliche Begründung des Klassenlehrers bzw. der Klassenlehrerin, weshalb keine Einigung erzielt werden konnte;
-e) allfällige schriftliche Eingaben der Erziehungsberechtigten.
-§ 34 6)
-
-Meldung der
-Zuweisungsentscheide
-
-1 Alle Zuweisungsentscheide müssen nach Abschluss der Übertrittsund Einigungsgespräche bis spätestens 20. April vorliegen.
-2 Die Schulleiter und -leiterinnen bzw. Vorsteher und Vorsteherinnen
-melden dem Erziehungsdepartement bis 20. April die zahlenmässige Verteilung der Schüler und Schülerinnen auf die Schularten der
-Orientierungsschule und informieren die Übertrittskommission über
-allfällig noch strittige Entscheide.
-
-§ 35
-Rückmeldegespräche
-
-1 Im Verlaufe der Probezeit – in der Woche vor oder nach den Herbstferien – treffen sich die Lehrpersonen der 1. Real- bzw. Sekundarklassen und die im vorangegangenen Schuljahr unterrichtenden Klassenlehrer und -lehrerinnen zu einer Rückmeldesitzung.
-2 Ziel des Treffens ist das gemeinsame Reflektieren der jüngsten Zuweisungsentscheide. Dadurch soll eine Steigerung der Objektivität
-bei künftigen Zuweisungsverfahren erzielt werden.
-
-C.
-
-Eintritt in die Realschule
-
-§ 36
-Definitive
-Zuweisung in
-die Realschule
-
-10
-
-Die Zuweisung in die Realschule erfolgt definitiv.
-Erreicht ein Schüler oder eine Schülerin in der Realschule nach
-dem ersten Semester keinen genügenden Notendurchschnitt (Note
-4), so kann er bzw. sie dem kantonalen schulpsychologischen Dienst
-zur Abklärung zugewiesen werden. Es sind in jedem Fall geeignete
-Massnahmen zu ergreifen.
-3 Eine Rückweisung in die Primarschule ist nicht möglich.
-1
-2
-
-Schaffhauser Rechtsbuch 1997
-
-Promotionsordnung Primar- und Orientierungsschule
-
-D.
-
-411.102
-
-Eintritt in die Sekundarschule
-
-§ 37
-1 Die Zuweisung in die Sekundarschule erfolgt provisorisch.
-Probezeit
-2 Die definitive Zuweisung in die Sekundarschule erfolgt nach 12
-Schulwochen durch die Lehrpersonen der Orientierungsschule.
-Während der Probezeit ist den Erziehungsberechtigten ein Zwischenbericht zuzustellen. 4)
-3 Die Probezeit gilt als bestanden, wenn in folgenden Fachbereichen
-eine Notensumme von mindestens 16 Punkten erreicht wird: 4)
-a) deutsche Sprache;
-b) Französisch;
-c) Mathematik: Arithmetik/Algebra und Geometrie (Durchschnitt);
-d) Mensch und Mitwelt: Diese Note entspricht dem Durchschnitt folgender Bereiche: 9)
-1. Geografie und Geschichte (Durchschnitt);
-2. Biologie oder Chemie.
-4 Vor einer Versetzung in die Realschule ist der ehemalige Klassenlehrer bzw. die ehemalige Klassenlehrerin des Kindes anzuhören.
-5 Eine Rückweisung in die Primarschule ist nicht möglich.
-
-V.
-
-Ausserordentlicher Übertritt innerhalb der
-Orientierungsschule 8)
-
-§ 37a 8)
-Ein Übertritt von der Realschule in die Sekundarschule ist nur mög- Grundsatz
-lich, wenn die Voraussetzungen zum erfolgreichen Besuch der anspruchsvolleren Klasse gegeben sind. Massgebend ist eine gesamtheitliche prognostische Beurteilung des Klassenlehrers bzw. der
-Klassenlehrerin.
-2
-Der Übertritt erfolgt jeweils auf Beginn eines Schuljahres, und zwar
-entweder nach Abschluss der 2. Klasse der Realschule in die 2.
-Klasse der Sekundarschule oder nach Abschluss der 3. Klasse der
-Realschule in die 3. Klasse der Sekundarschule.
-1
-
-§ 37b 8)
-Schüler und Schülerinnen der 2. und 3. Klasse der Realschule kön- Verfahren
-nen auf Antrag des Klassenlehrers bzw. der Klassenlehrerin in die
-Sekundarschule versetzt werden. Der Antrag ist bis spätestens
-31. März an die Kreisschulbehörde bzw. Schulleitung zu richten. 14)
-1
-
-Schaffhauser Rechtsbuch 1997
-
-1/2018
-
-11
-
-411.102
-
-Promotionsordnung Primar- und Orientierungsschule
-
-2 Vor und nach dem Übertritt in die Sekundarschule werden die
-Schüler bzw. Schülerinnen mit Fördermassnahmen unterstützt.
-
-§ 37c 8)
-Probezeit
-
-Nach dem Übertritt gilt eine Probezeit von einem Semester.
-Wird am Ende des Semesters in den gemäss § 19 Abs. 1 dieser
-Verordnung massgebenden Fachbereichen der erforderliche Notendurchschnitt von 4 nicht erreicht, erfolgt eine Rückversetzung in die
-Realschule.
-1
-2
-
-VI.
-
-Beschwerde- und Rekurswesen 7)
-
-§ 38
-Instanzen,
-Fristen,
-Verfahren
-
-1 Gegen die Promotionsentscheide der Lehrperson kann bei der
-Schulbehörde bzw. Schulleitung Rekurs erhoben werden. 14)
-2
-Gegen Entscheide der Schulbehörde bzw. Schulleitung kann vorbehältlich von Abs. 3 beim Erziehungsrat Rekurs erhoben werden. 14)
-3
-Gegen Entscheide der Kreisschulbehörde betreffend die Zuweisung in die Orientierungsschule und den ausserordentlichen Übertritt innerhalb der Orientierungsschule kann bei der Übertrittskommission Rekurs erhoben werden. 7)
-4
-Gegen Rekursentscheide der Übertrittskommission kann beim Erziehungsrat Rekurs erhoben werden.
-5 Die Rekursfrist beträgt 20 Tage, sofern nicht in besonders dringlichen Fällen die anordnende Behörde die Frist abkürzt.
-6
-Das Verfahren richtet sich nach den Vorschriften des Gesetzes
-über den Rechtsschutz in Verwaltungssachen.
-
-§ 39
-Eröffnung und
-Rechtsmittelbelehrung
-
-12
-
-Sämtliche Entscheide über das Nichtbestehen der Probezeit, die
-Nichtbeförderung, die provisorische Beförderung, die Versetzung ins
-Provisorium sowie strittige Zuweisungsentscheide in die Orientierungsschule sind den Erziehungsberechtigten unter Bekanntgabe
-der Noten mit einer Rechtsmittelbelehrung zuzustellen.
-
-Schaffhauser Rechtsbuch 1997
-
-Promotionsordnung Primar- und Orientierungsschule
-
-VII.
-
-411.102
-
-Übergangs- und Schlussbestimmungen 7)
-
-§ 40
-1 Diese Verordnung tritt am 1. August 2003 in Kraft.
-In-Kraft-Treten
-2 Sie ersetzt die entsprechende Verordnung des Erziehungsrates
-über Zeugnisse, Prüfung und Beförderung der Schüler an den Primar- und den Orientierungsschulen vom 28. Januar 1982.
-3 Sie ist im Amtsblatt zu veröffentlichen 1) und in die kantonale Gesetzessammlung aufzunehmen.
-§ 41
-Für Schülerinnen und Schüler, welche im Sommer des Jahres 2003 Übergangseine 2. oder höhere Klasse der Orientierungsschule beginnen, gilt bestimmung
-weiterhin die Verordnung des Erziehungsrates über Zeugnisse, Prüfung und Beförderung der Schüler an den Primar- und den Orientierungsschulen vom 28. Januar 1982 bis zu deren Abschluss der Orientierungsschule.
-
-Fussnoten:
-1) Amtsblatt 2003, S. 745.
-3) Fassung gemäss ERB vom 8. September 2004, in Kraft getreten am
-1. Oktober 2004 (Amtsblatt 2004, S. 1387).
-4) Fassung gemäss ERB vom 31. Mai 2006, in Kraft getreten am 1. August 2006 (Amtsblatt 2006, S. 751).
-5) Fassung gemäss ERB vom 25. Oktober 2006, in Kraft getreten am 1.
-November 2006 (Amtsblatt 2006, S. 1489).
-6) Fassung gemäss ERB vom 7. März 2007, in Kraft getreten am 8. März
-2007 (Amtsblatt 2007, S. 397).
-7) Fassung gemäss ERB vom 23. Januar 2008, in Kraft getreten am 1.
-Februar 2008 (Amtsblatt 2008, S. 159).
-8) Eingefügt durch ERB vom 23. Januar 2008, in Kraft getreten am 1.
-Februar 2008 (Amtsblatt 2008, S. 159).
-9) Fassung gemäss ERB vom 26. Juli 2007, in Kraft getreten am 1. August 2008 (Amtsblatt 2007, S. 1181).
-10) Aufgehoben durch ERB vom 26. Juli 2007, in Kraft getreten am 1. August 2008 (Amtsblatt 2007, S. 1181).
-11) Fassung gemäss ERB vom 11. Juni 2008, in Kraft getreten am 1. August 2008 (Amtsblatt 2008, S. 880).
-12) Eingefügt durch ERB vom 11. Juni 2008, in Kraft getreten am 1. August 2008 (Amtsblatt 2008, S. 880).
-
-Schaffhauser Rechtsbuch 1997
-
-1/2018
-
-13
-
-411.102
-
-Promotionsordnung Primar- und Orientierungsschule
-
-13) Fassung gemäss ERB vom 25. Juni 2014, in Kraft getreten am 1. August 2014 (Amtsblatt 2014, S. 969).
-14) Fassung gemäss ERB vom 24. Mai 2017, in Kraft getreten am 1. August 2017 (Amtsblatt 2017, S. 1009).
-
-14
-
-Schaffhauser Rechtsbuch 1997
+<sup>2<sup>bis</sup></sup> Der vorzeitige Schuleintritt erfolgt in jedem Fall provisorisch. Nach einer Frist von 12 Wochen erfolgt eine Standortbestimmung aufgrund einer prognostischen Gesamtbeurteilung. Erfüllt das Kind danach die Bedingungen nicht oder erweist es sich als sozial oder in anderer Beziehung noch nicht schulreif, wird es in den Kindergarten versetzt. \*
+
+<sup>2<sup>ter</sup></sup> Die Gesamtbeurteilung setzt sich aus der Sach-, Selbst- und Sozialkompetenz zusammen. Zuständig für die Gesamtbeurteilung sind die Klassenlehrperson und die das Kind unterrichtenden Lehrpersonen. \*
+
+<sup>3</sup> Die Schulbehörde bzw. Schulleitung kann, auf begründetes Gesuch der Erziehungsberechtigten, den Eintritt in die Primarschule um ein Jahr aufschieben. Nach Eintritt in die Primarschule ist, auf begründeten Antrag der Lehrperson oder der Erziehungsberechtigten, bis zum Ende des ersten Schulquartals ein Aufschub möglich. \*
+
+# 2 Beurteilungen und Zeugnisse
+
+###### § 3 \* Zweck und Inhalt des Zeugnisses
+
+<sup>1</sup> Das Zeugnis informiert die Erziehungsberechtigten sowie die Lehrpersonen der weiterführenden Klassen und Schulen.
+
+<sup>2</sup> Das Zeugnis gibt Auskunft über die Sachkompetenz mit Differenzierung sowie die Selbst- und Sozialkompetenz der Schülerinnen und Schüler. \*
+
+<sup>3</sup> … \*
+
+<sup>4</sup> Die Erziehungsberechtigten bestätigen durch ihre Unterschrift die Kenntnisnahme.
+
+###### § 4 \* Zeugnisformulare
+
+<sup>1</sup> Das Zeugnis besteht aus den vom Erziehungsrat bestimmten Formularen:
+
+- a) \* Beurteilungsbogen Sachkompetenz mit Differenzierung
+- b) Beobachtungsbogen Selbst- und Sozialkompetenz
+
+###### § 5 Beurteilung der Sachkompetenz
+
+<sup>1</sup> In der 1. und 2. Primarklasse erfolgt die Beurteilung der Sachkompetenz ohne Noten.
+
+<sup>2</sup> Ab der 3. Primarklasse erfolgt die Beurteilung der Sachkompetenz mit ganzen und halben Noten von 6 bis 1. Dabei gilt die Note 6 als höchste Beurteilung. Die Note 4 bedeutet, dass die Leistungen des Kindes genügend sind. \*
+
+<sup>3</sup> Die Beurteilung der Sachkompetenz bemisst sich nach den Vorgaben des Lehrplans. \*
+
+###### § 6 Beurteilungsgespräch
+
+<sup>1</sup> Der Klassenlehrer bzw. die Klassenlehrerin führt einmal pro Schuljahr ein Beurteilungsgespräch mit den Erziehungsberechtigten durch.
+
+<sup>2</sup> Dieses Gespräch basiert auf der Gesamtbeurteilung des ersten Semesters und muss bis spätestens 15. März erfolgt sein. Der Schüler bzw. die Schülerin nimmt in der Regel daran teil. Dabei sind zusätzlich folgende Formulare zu verwenden: \*
+
+- a) Beobachtungsbogen Selbst- und Sozialkompetenz für Erziehungsberechtigte
+- b) Selbstbeobachtungsbogen für Schülerinnen und Schüler
+
+<sup>3</sup> … \*
+
+<sup>4</sup> In begründeten Ausnahmefällen kann das Beurteilungsgespräch auch zu einem anderen Zeitpunkt erfolgen.
+
+###### § 7 Beobachtungsbogen
+
+<sup>1</sup> Die Erziehungsberechtigten können ihre Beobachtungen zur Selbst- und Sozialkompetenz ihres Kindes auf dem Beobachtungsbogen festhalten und diesen zum Gespräch mitbringen.
+
+<sup>2</sup> Schüler und Schülerinnen ab der 3. Primarklasse füllen den Selbstbeobachtungsbogen aus.
+
+###### § 8 \* Umgang mit dem Zeugnis
+
+<sup>1</sup> Die Zeugnisse sind bei einem Lehrerwechsel der neuen Lehrperson zu übergeben. Beim Austritt des Kindes aus der Volksschule sind sie den Erziehungsberechtigten auszuhändigen.
+
+###### § 9 \* Wohnortswechsel
+
+<sup>1</sup> Bei Wohnortswechsel ist das Zeugnis von der Schulbehörde bzw. Schulleitung mit den übrigen Schulakten an die zuständige Behörde der neuen Wohngemeinde zu senden.
+
+###### § 10 \* Archivierung
+
+<sup>1</sup> Alle Zeugnisdaten sind zu archivieren.
+
+# 3 Promotion
+
+## 3.1 Primarschule
+
+###### § 11 Beförderung \*
+
+<sup>1</sup> Der Klassenlehrer bzw. die Klassenlehrerin stellt aufgrund der Gesamtbeurteilung fest, ob ein Schüler bzw. eine Schülerin die Voraussetzungen für den Übertritt in die höhere Klasse erfüllt hat. \*
+
+<sup>2</sup> Ist die Beförderung eines Schülers oder einer Schülerin in Frage gestellt, so hat der Klassenlehrer bzw. die Klassenlehrerin die Erziehungsberechtigten spätestens zwei Monate vor der Zeugnisabgabe schriftlich zu benachrichtigen und zu einem Gespräch einzuladen.
+
+<sup>3</sup> Massgebend für die Beförderung ist die Gesamtbeurteilung. \*
+
+###### § 12–13 \* …
+
+###### § 14 Beförderung und Repetition in der 1. Bis 6. Primarklasse \*
+
+<sup>1</sup> Schüler und Schülerinnen der 1. bis 6. Primarklasse, die am Ende des Schuljahres die Anforderungen in der Gesamtbeurteilung erreichen, werden definitiv befördert. \*
+
+<sup>2</sup> Wer die Anforderungen in der Gesamtbeurteilung nicht erreicht, wird nicht befördert. Eine Repetition kann auf Wunsch der Erziehungsberechtigten auch in einer entsprechenden Sonderklasse (Kleinklasse) erfolgen. \*
+
+<sup>3</sup> Ein Merkblatt betreffend das Beurteilungswesen regelt die konkrete Umsetzung. \*
+
+###### § 15 \* …
+
+###### § 16 Überspringen einer Klasse
+
+<sup>1</sup> Das Überspringen einer Klasse kann in Ausnahmefällen bewilligt werden. Entsprechende Gesuche sind von den Erziehungsberechtigten mit den erforderlichen Berichten bei der Schulbehörde bzw. Schulleitung einzureichen. \*
+
+<sup>2</sup> Die Schulbehörde bzw. Schulleitung entscheidet aufgrund des Gesuches der Erziehungsberechtigten sowie gestützt auf einen Bericht des Klassenlehrers bzw. der Klassenlehrerin, eines Arztes oder einer Ärztin und eines Psychologen oder einer Psychologin. Stammt der Bericht des Psychologen bzw. der Psychologin nicht von der Abteilung Schulische Abklärung und Beratung, so ist von dieser eine Stellungnahme einzuholen. \*
+
+<sup>3</sup> Das Überspringen einer Klasse erfolgt in jedem Fall provisorisch. Nach 12 Wochen erfolgt eine Standortbestimmung aufgrund einer prognostischen Gesamtbeurteilung. Erfüllt der Schüler bzw. die Schülerin danach analog von § 11 oder § 14 Abs. 2 die Anforderungen der Gesamtbeurteilung nicht, so wird er bzw. sie in die vorangehende Klasse zurückversetzt. \*
+
+###### § 17 Freiwillige Repetition
+
+<sup>1</sup> Über eine freiwillige Repetition einer Klasse auf Wunsch der Erziehungsberechtigten entscheidet die Schulbehörde bzw. Schulleitung gestützt auf einen Bericht des Klassenlehrers bzw. der Klassenlehrerin. Die freiwillige Wiederholung einer Klasse der Beobachtungsstufe (5. und 6. Primarklasse) ist nur in besonderen Fällen möglich. \*
+
+###### § 18 Repetition einer Klasse
+
+<sup>1</sup> Eine Klasse kann höchstens einmal wiederholt werden.
+
+<sup>2</sup> Droht einem Kind eine zweite Repetition, so hat es der Klassenlehrer bzw. die Klassenlehrerin in der Regel 5 Monate vor Schuljahresende zur Abklärung der Gründe des Schulversagens bei der Abteilung Schulische Abklärung und Beratung anzumelden. Spätere Anmeldungen sind zu begründen. \*
+
+<sup>3</sup> Abklärungen der Abteilung Schulische Abklärung und Beratung dürfen im Zeugnis nicht erwähnt werden.
+
+## 3.2 Sekundarstufe I \*
+
+### 3.2.1 Gesamtbeurteilung und Beförderung \*
+
+###### § 19 \* …
+
+###### § 20 \* Promotion
+
+<sup>1</sup> Schüler oder Schülerinnen, welche die Anforderungen in der Gesamtbeurteilung erreichen, werden befördert.
+
+<sup>2</sup> Massgebend für die Beförderung ist die Gesamtbeurteilung.
+
+###### § 21 \* Gefährdete Promotion
+
+<sup>1</sup> Schüler oder Schülerinnen, die über längere Zeit keine genügende Gesamtbeurteilung erreichen, repetieren die Klasse oder werden in das tiefere Anforderungsniveau zurückgestuft. Dies erfolgt in der zweiteiligen Sekundarstufe jeweils auf Ende des Semesters oder des Schuljahres.
+
+<sup>2</sup> Über längere Zeit bedeutet in der Regel mindestens ein Semester.
+
+###### § 22–23 \* …
+
+###### § 24 Freiwillige Repetition
+
+<sup>1</sup> Die freiwillige Repetition einer Klasse ist nur in besonderen Fällen möglich. Die Schulbehörde bzw. Schulleitung entscheidet über ein entsprechendes Gesuch der Erziehungsberechtigten aufgrund einer Empfehlung des Klassenlehrers bzw. der Klassenlehrerin (§ 15 Schuldekret). \*
+
+### 3.2.2 Umstufungsverfahren und Repetitionen \*
+
+###### § 24a \* Termine
+
+<sup>1</sup> Umstufungen können auf Semester- oder Schuljahresende erfolgen. Das Antragsrecht für eine Umstufung liegt bei den Erziehungsberechtigten gemeinsam mit den Schülerinnen und Schülern oder bei den unterrichtenden Lehrpersonen.
+
+<sup>2</sup> Beantragte Umstufungen werden grundsätzlich an der Umstufungskonferenz behandelt.
+
+<sup>3</sup> An der Umstufungskonferenz nehmen insbesondere folgende Personen teil: Alle Lehrpersonen, die Schülerinnen und Schüler, die von einer Umstufung betroffen sind, betreuen, sowie ein Mitglied der Kreisschulbehörde bzw. Schulleitung.
+
+###### § 24b \* Umstufung von der Sekundarschule in die Realschule
+
+<sup>1</sup> Allfällige Umstufungen müssen den Erziehungsberechtigten und den Schülerinnen und Schülern nach vorgängiger Anhörung spätestens sechs Schulwochen vor der Umstufungskonferenz durch die Klassenlehrerin bzw. den Klassenlehrer mitgeteilt werden.
+
+###### § 24c \* Umstufung von der Realschule in die Sekundarschule
+
+<sup>1</sup> Allfällige Umstufungen werden durch die Klassenlehrerin bzw. den Klassenlehrer mit den Erziehungsberechtigten und den Schülerinnen und Schülern vor der Umstufungskonferenz besprochen.
+
+<sup>2</sup> Schülerinnen und Schüler, die in die Sekundarschule umgestuft werden, wiederholen in der Regel das Schuljahr.
+
+<sup>3</sup> Ausnahmsweise kann nach dem 1. Semester im ersten Schuljahr an der Realschule eine horizontale Umstufung in die Sekundarschule erfolgen.
+
+###### § 24d \* Repetitionen
+
+<sup>1</sup> Allfällige Repetitionen müssen den Erziehungsberechtigten und den Schülerinnen und Schülern nach vorgängiger Anhörung spätestens sechs Schulwochen vor der Umstufungskonferenz durch die Klassenlehrerin bzw. den Klassenlehrer mitgeteilt werden.
+
+# 4 Übertritt in die Sekundarstufe I \*
+
+## 4.1 Allgemeine Bestimmungen
+
+###### § 25 Grundsatz
+
+<sup>1</sup> Ziel des Übertrittsverfahrens ist es, die Schüler und Schülerinnen am Ende der 6. Primarklasse entsprechend ihren Fähigkeiten und ihrer voraussichtlichen Entwicklung demjenigen Schultypus der Sekundarstufe I zuzuweisen, in dem sie am besten gefördert werden können. \*
+
+<sup>2</sup> Zentrales Element des Verfahrens ist der Zuweisungsvorschlag durch die Klassenlehrer oder ‑lehrerinnen, basierend auf der Gesamtbeurteilung der Schüler und Schülerinnen. \*
+
+<sup>3</sup> Der Klassenlehrer bzw. die Klassenlehrerin erläutert den Erziehungsberechtigten in einem Gespräch den Zuweisungsvorschlag. \*
+
+<sup>4</sup> … \*
+
+###### § 26 \* Entscheidungsgrundlagen
+
+<sup>1</sup> Die Gesamtbeurteilung richtet sich nach den Leistungen und der voraussichtlichen Entwicklung des Kindes.
+
+<sup>2</sup> Für den Zuweisungsentscheid ist die Gesamtbeurteilung massgebend.
+
+<sup>3</sup> Für den Zuweisungsvorschlag müssen die Beurteilungen der übrigen an der Klasse unterrichtenden Lehrpersonen einfliessen.
+
+###### § 27 Übertrittskommission
+
+<sup>1</sup> Der Erziehungsrat wählt eine Übertrittskommission.
+
+<sup>2</sup> Die Übertrittskommission hat im Wesentlichen folgende Aufgaben:
+
+- a) sie leitet und überwacht das Übertrittsverfahren
+- b) \* sie überprüft Zuteilungsentscheide der Kreisschulbehörde bzw. Schulleitung auf Rekurs der Erziehungsberechtigten hin. Als Grundlage dienen dabei die Vorakten und eigene Abklärungen. Die Abklärungen können in Form von Eignungstests stattfinden
+
+<sup>3</sup> Die Kommission setzt sich zusammen aus je einem Vertreter oder einer Vertreterin folgender Institutionen bzw. Gruppen:
+
+- a) \* Inspektorat der Sekundarstufe I
+- b) Inspektorat der Primarschule
+- c) Primarschule
+- d) Realschule
+- e) Sekundarschule
+- f) Berufsschulen
+- g) Erziehungsberechtigte
+
+<sup>4</sup> Der Vorsitz wird von einem Mitglied des Inspektorates wahrgenommen. \*
+
+###### § 28 Spezialfälle
+
+<sup>1</sup> Ergebnisse von Zuweisungsverfahren aus öffentlichen Schulen anderer Kantone werden für alle Klassen der Sekundarstufe I anerkannt. \*
+
+<sup>2</sup> Zuweisungsempfehlungen für die Sekundarschule betreffend Schüler oder Schülerinnen aus Privatschulen oder aus dem Ausland werden durch die Übertrittskommission geprüft. Nach 12 Wochen erfolgt eine Standortbestimmung aufgrund einer prognostischen Gesamtbeurteilung. \*
+
+<sup>3</sup> Bei der Gesamtbeurteilung von Schülern oder Schülerinnen, die im Verlaufe der 5. und 6. Primarklasse einen Klassen- oder Schulwechsel vollzogen haben, sind beim Zuweisungsentscheid nach Möglichkeit die ehemaligen Klassenlehrer bzw. ‑lehrerinnen anzuhören. \*
+
+## 4.2 Verfahren
+
+###### § 29 Orientierung der Erziehungsberechtigten und der Schüler
+
+<sup>1</sup> Spätestens bis zu den Herbstferien stellt der Klassenlehrer bzw. die Klassenlehrerin der 5. Primarklasse den Schülern und Schülerinnen sowie ihren Erziehungsberechtigten anlässlich einer Zusammenkunft das Übertrittsverfahren vor.
+
+<sup>2</sup> Spätestens bis zu den Herbstferien orientiert der Klassenlehrer bzw. die Klassenlehrerin der 6. Primarklasse die Erziehungsberechtigten anlässlich einer Zusammenkunft über die Anforderungen und Möglichkeiten der Schularten der Sekundarstufe I. Dabei nimmt je ein Vertreter oder eine Vertreterin der Real- und der Sekundarschule teil. \*
+
+###### § 30 \* Meldung an die Kreisschulbehörden
+
+<sup>1</sup> Die Schulleiter und ‑leiterinnen bzw. Vorsteher und Vorsteherinnen der Primar- und Realschulen melden den zuständigen Kreisschulbehörden bzw. Schulleitung bis Ende Januar die voraussichtliche zahlenmässige Verteilung der Schüler und Schülerinnen auf die Schultypen der Sekundarstufe I.
+
+###### § 31 Übertrittsgespräch
+
+<sup>1</sup> Der Klassenlehrer bzw. die Klassenlehrerin der 6. Primarklasse führt bis spätestens 15. März ein Übertrittsgespräch mit den Erziehungsberechtigten und unterbreitet einen Zuweisungsvorschlag. \*
+
+<sup>2</sup> Ziel des Übertrittsgespräches ist es, zu einem gemeinsamen Zuweisungsentscheid zu gelangen.
+
+<sup>3</sup> In der Regel nimmt der Schüler bzw. die Schülerin am Übertrittsgespräch teil.
+
+###### § 32 Einigungsgespräch
+
+<sup>1</sup> Kann beim Übertrittsgespräch kein gemeinsamer Zuweisungsentscheid getroffen werden, findet ein Einigungsgespräch statt.
+
+<sup>2</sup> An diesem Gespräch nimmt eine Vertretung der lokalen Schulbehörde bzw. ein Mitglied der lokalen Schulleitung in beratendem Sinne teil. \*
+
+###### § 33 Zuweisungsentscheid bei Nichteinigung
+
+<sup>1</sup> Führt auch das Einigungsgespräch nicht zu einer Einigung mit den Erziehungsberechtigten, fällt die Kreisschulbehörde bzw. Schulleitung einen rekursfähigen Zuweisungsentscheid. Zu diesem Zweck sind der Kreisschulbehörde bzw. Schulleitung folgende Unterlagen zuzustellen: \*
+
+- a) Zeugniskopien der 5. und 6. Primarklasse
+- b) \* …
+- c) einige relevante Schülerarbeiten
+- d) kurze schriftliche Begründung des Klassenlehrers bzw. der Klassenlehrerin, weshalb keine Einigung erzielt werden konnte
+- e) allfällige schriftliche Eingaben der Erziehungsberechtigten
+
+###### § 34 \* Meldung der Zuweisungsentscheide
+
+<sup>1</sup> Alle Zuweisungsentscheide müssen nach Abschluss der Übertritts- und Einigungsgespräche bis spätestens 20. April vorliegen.
+
+<sup>2</sup> Die Schulleiter und ‑leiterinnen bzw. Vorsteher und Vorsteherinnen melden dem Erziehungsdepartement bis 20. April die zahlenmässige Verteilung der Schüler und Schülerinnen auf die Schularten der Sekundarstufe I und informieren die Übertrittskommission über allfällig noch strittige Entscheide. \*
+
+###### § 35 Rückmeldegespräche
+
+<sup>1</sup> In der Woche vor oder nach den Herbstferien treffen sich die Lehrpersonen der 1. Real- bzw. Sekundarklassen und die im vorangegangenen Schuljahr unterrichtenden Klassenlehrer und ‑lehrerinnen zu einer Rückmeldesitzung. \*
+
+<sup>2</sup> Ziel des Treffens ist das gemeinsame Reflektieren der jüngsten Zuweisungsentscheide. Dadurch soll eine Steigerung der Objektivität bei künftigen Zuweisungsverfahren erzielt werden.
+
+## 4.3 Eintritt in die Realschule
+
+###### § 36 Zuweisung \*
+
+<sup>1</sup> Die Zuweisung in die Realschule erfolgt definitiv. Vorbehalten ist eine Umstufung gemäss § 24c. \*
+
+<sup>2</sup> Erreicht ein Schüler oder eine Schülerin in der Realschule nach dem ersten Semester keine genügende Gesamtbeurteilung, so kann er bzw. sie der Abteilung Schulische Abklärung und Beratung zur Abklärung zugewiesen werden. Es sind in jedem Fall geeignete Massnahmen zu ergreifen. \*
+
+<sup>3</sup> Eine Rückweisung in die Primarschule ist nicht möglich.
+
+## 4.4 Eintritt in die Sekundarschule
+
+###### § 37 Zuweisung \*
+
+<sup>1</sup> Die Zuweisung in die Sekundarschule erfolgt definitiv. Vorbehalten ist eine Umstufung gemäss § 24b. \*
+
+<sup>2–4</sup> … \*
+
+<sup>5</sup> Eine Rückweisung in die Primarschule ist nicht möglich.
+
+# 5 … \*
+
+###### § 37a–37c \* …
+
+# 6 Beschwerde- und Rekurswesen \*
+
+###### § 38 Instanzen, Fristen, Verfahren
+
+<sup>1</sup> Gegen die Promotionsentscheide der Lehrperson kann bei der Schulbehörde bzw. Schulleitung Rekurs erhoben werden. \*
+
+<sup>2</sup> Gegen Entscheide der Schulbehörde bzw. Schulleitung kann vorbehältlich von Abs. 3 beim Erziehungsrat Rekurs erhoben werden. \*
+
+<sup>3</sup> Gegen den Zuweisungsentscheid in die Sekundarstufe I sowie gegen den auf Antrag der Umstufungskonferenz erlassenen Umstufungs- bzw. Repetitionsentscheid der Kreisschulbehörde bzw. Schulleitung kann innerhalb von fünf Tagen bei der Übertrittskommission Rekurs erhoben werden. \*
+
+<sup>4</sup> Gegen den Entscheid der Übertrittskommission kann innerhalb von fünf Tagen beim Erziehungsrat Rekurs erhoben werden. \*
+
+<sup>5</sup> Im Übrigen beträgt die Rekursfrist 20 Tage, sofern nicht in besonders dringlichen Fällen die anordnende Behörde die Frist abkürzt. \*
+
+<sup>6</sup> Das Verfahren richtet sich nach den Vorschriften des Gesetzes über den Rechtsschutz in Verwaltungssachen.
+
+###### § 39 \* Eröffnung und Rechtsmittelbelehrung
+
+<sup>1</sup> Sämtliche Entscheide über die Nichtbeförderung, Repetitionen bzw. Umstufungen, sowie strittige Zuweisungsentscheide in die Sekundarstufe I sind den Erziehungsberechtigten mit einer Begründung und mit einer Rechtsmittelbelehrung zuzustellen.
+
+# 7 Übergangs- und Schlussbestimmungen \*
+
+###### § 40 In-Kraft-Treten
+
+<sup>1</sup> Diese Verordnung tritt am 1. August 2003 in Kraft.
+
+<sup>2</sup> Sie ersetzt die entsprechende Verordnung des Erziehungsrates über Zeugnisse, Prüfung und Beförderung der Schüler an den Primar- und den Orientierungsschulen vom 28. Januar 1982.
+
+<sup>3</sup> Sie ist im Amtsblatt zu veröffentlichen[^1] und in die kantonale Gesetzessammlung aufzunehmen.
+
+###### § 41 Übergangsbestimmung
+
+<sup>1</sup> Für Schülerinnen und Schüler, welche im Sommer des Jahres 2003 eine 2. oder höhere Klasse der Orientierungsschule beginnen, gilt weiterhin die Verordnung des Erziehungsrates über Zeugnisse, Prüfung und Beförderung der Schüler an den Primar- und den Orientierungsschulen vom 28. Januar 1982 bis zu deren Abschluss der Orientierungsschule.
+
+Abl. 2003, S. 745
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 07.05.2003 | 01.08.2003 | Erlass | Erstfassung | Abl. 2003, S. 745 |
+| 08.09.2004 | 01.10.2004 | § 3 | totalrevidiert | Abl. 2004, S. 1387 |
+| 08.09.2004 | 01.10.2004 | § 4 | totalrevidiert | Abl. 2004, S. 1387 |
+| 08.09.2004 | 01.10.2004 | § 8 | totalrevidiert | Abl. 2004, S. 1387 |
+| 08.09.2004 | 01.10.2004 | § 10 | totalrevidiert | Abl. 2004, S. 1387 |
+| 07.03.2007 | 08.03.2007 | § 34 | totalrevidiert | Abl. 2007, S. 397 |
+| 26.07.2007 | 01.08.2008 | § 3 Abs. 3 | aufgehoben | Abl. 2007, S. 1181 |
+| 26.07.2007 | 01.08.2008 | § 5 Abs. 2 | geändert | Abl. 2007, S. 1181 |
+| 26.07.2007 | 01.08.2008 | § 6 Abs. 3 | aufgehoben | Abl. 2007, S. 1181 |
+| 23.01.2008 | 01.02.2008 | Titel 5 | geändert | Abl. 2008, S. 159 |
+| 23.01.2008 | 01.02.2008 | § 37a | eingefügt | Abl. 2008, S. 159 |
+| 23.01.2008 | 01.02.2008 | § 37b | eingefügt | Abl. 2008, S. 159 |
+| 23.01.2008 | 01.02.2008 | § 37c | eingefügt | Abl. 2008, S. 159 |
+| 23.01.2008 | 01.02.2008 | Titel 6 | geändert | Abl. 2008, S. 159 |
+| 23.01.2008 | 01.02.2008 | Titel 7 | geändert | Abl. 2008, S. 159 |
+| 11.06.2008 | 01.08.2008 | § 27 Abs. 4 | eingefügt | Abl. 2008, S. 880 |
+| 25.06.2014 | 01.08.2014 | § 2 | totalrevidiert | Abl. 2014, S. 969 |
+| 25.06.2014 | 01.08.2014 | § 2 Abs. 2<sup>bis</sup> | eingefügt | Abl. 2014, S. 969 |
+| 25.06.2014 | 01.08.2014 | § 16 Abs. 2 | geändert | Abl. 2014, S. 969 |
+| 24.05.2017 | 01.08.2017 | § 2 Abs. 2 | geändert | Abl. 2017, S. 1009 |
+| 24.05.2017 | 01.08.2017 | § 2 Abs. 3 | geändert | Abl. 2017, S. 1009 |
+| 24.05.2017 | 01.08.2017 | § 9 | totalrevidiert | Abl. 2017, S. 1009 |
+| 24.05.2017 | 01.08.2017 | § 16 Abs. 2 | geändert | Abl. 2017, S. 1009 |
+| 24.05.2017 | 01.08.2017 | § 17 Abs. 1 | geändert | Abl. 2017, S. 1009 |
+| 24.05.2017 | 01.08.2017 | § 24 Abs. 1 | geändert | Abl. 2017, S. 1009 |
+| 24.05.2017 | 01.08.2017 | § 27 Abs. 2, b) | geändert | Abl. 2017, S. 1009 |
+| 24.05.2017 | 01.08.2017 | § 32 Abs. 2 | geändert | Abl. 2017, S. 1009 |
+| 24.05.2017 | 01.08.2017 | § 33 Abs. 1 | geändert | Abl. 2017, S. 1009 |
+| 24.05.2017 | 01.08.2017 | § 38 Abs. 1 | geändert | Abl. 2017, S. 1009 |
+| 24.05.2017 | 01.08.2017 | § 38 Abs. 2 | geändert | Abl. 2017, S. 1009 |
+| 23.08.2017 | 01.08.2018 | Erlasstitel | geändert | Abl. 2017, S. 1481 |
+| 23.08.2017 | 01.08.2018 | § 1 | totalrevidiert | Abl. 2017, S. 1481 |
+| 23.08.2017 | 01.08.2018 | § 2 Abs. 2<sup>bis</sup> | geändert | Abl. 2017, S. 1481 |
+| 23.08.2017 | 01.08.2018 | § 2 Abs. 2<sup>ter</sup> | eingefügt | Abl. 2017, S. 1481 |
+| 23.08.2017 | 01.08.2018 | § 5 Abs. 3 | geändert | Abl. 2017, S. 1481 |
+| 23.08.2017 | 01.08.2018 | § 6 Abs. 2 | geändert | Abl. 2017, S. 1481 |
+| 23.08.2017 | 01.08.2018 | § 11 | Titel geändert | Abl. 2017, S. 1481 |
+| 23.08.2017 | 01.08.2018 | § 11 Abs. 1 | geändert | Abl. 2017, S. 1481 |
+| 23.08.2017 | 01.08.2018 | § 11 Abs. 3 | eingefügt | Abl. 2017, S. 1481 |
+| 23.08.2017 | 01.08.2018 | § 12 | aufgehoben | Abl. 2017, S. 1481 |
+| 23.08.2017 | 01.08.2018 | § 13 | aufgehoben | Abl. 2017, S. 1481 |
+| 23.08.2017 | 01.08.2018 | § 14 | Titel geändert | Abl. 2017, S. 1481 |
+| 23.08.2017 | 01.08.2018 | § 14 Abs. 1 | geändert | Abl. 2017, S. 1481 |
+| 23.08.2017 | 01.08.2018 | § 14 Abs. 2 | geändert | Abl. 2017, S. 1481 |
+| 23.08.2017 | 01.08.2018 | § 14 Abs. 3 | eingefügt | Abl. 2017, S. 1481 |
+| 23.08.2017 | 01.08.2018 | § 15 | aufgehoben | Abl. 2017, S. 1481 |
+| 23.08.2017 | 01.08.2018 | § 16 Abs. 1 | geändert | Abl. 2017, S. 1481 |
+| 23.08.2017 | 01.08.2018 | § 16 Abs. 3 | geändert | Abl. 2017, S. 1481 |
+| 23.08.2017 | 01.08.2018 | § 16 Abs. 3 | geändert | Abl. 2017, S. 1481 |
+| 23.08.2017 | 01.08.2018 | § 18 Abs. 2 | geändert | Abl. 2017, S. 1481 |
+| 23.08.2017 | 01.08.2018 | Titel 3.2 | geändert | Abl. 2017, S. 1481 |
+| 23.08.2017 | 01.08.2018 | Titel 3.2.1 | eingefügt | Abl. 2017, S. 1481 |
+| 23.08.2017 | 01.08.2018 | § 19 | aufgehoben | Abl. 2017, S. 1481 |
+| 23.08.2017 | 01.08.2018 | § 20 | totalrevidiert | Abl. 2017, S. 1481 |
+| 23.08.2017 | 01.08.2018 | § 21 | totalrevidiert | Abl. 2017, S. 1481 |
+| 23.08.2017 | 01.08.2018 | § 22 | aufgehoben | Abl. 2017, S. 1481 |
+| 23.08.2017 | 01.08.2018 | § 23 | aufgehoben | Abl. 2017, S. 1481 |
+| 23.08.2017 | 01.08.2018 | Titel 3.2.2 | eingefügt | Abl. 2017, S. 1481 |
+| 23.08.2017 | 01.08.2018 | § 24a | eingefügt | Abl. 2017, S. 1481 |
+| 23.08.2017 | 01.08.2018 | § 24b | eingefügt | Abl. 2017, S. 1481 |
+| 23.08.2017 | 01.08.2018 | § 24c | eingefügt | Abl. 2017, S. 1481 |
+| 23.08.2017 | 01.08.2018 | § 24d | eingefügt | Abl. 2017, S. 1481 |
+| 23.08.2017 | 01.08.2018 | Titel 4 | geändert | Abl. 2017, S. 1481 |
+| 23.08.2017 | 01.08.2018 | § 25 Abs. 1 | geändert | Abl. 2017, S. 1481 |
+| 23.08.2017 | 01.08.2018 | § 25 Abs. 2 | geändert | Abl. 2017, S. 1481 |
+| 23.08.2017 | 01.08.2018 | § 25 Abs. 3 | geändert | Abl. 2017, S. 1481 |
+| 23.08.2017 | 01.08.2018 | § 25 Abs. 4 | aufgehoben | Abl. 2017, S. 1481 |
+| 23.08.2017 | 01.08.2018 | § 26 | eingefügt | Abl. 2017, S. 1481 |
+| 23.08.2017 | 01.08.2018 | § 27 Abs. 3, a) | geändert | Abl. 2017, S. 1481 |
+| 23.08.2017 | 01.08.2018 | § 28 Abs. 1 | geändert | Abl. 2017, S. 1481 |
+| 23.08.2017 | 01.08.2018 | § 28 Abs. 2 | geändert | Abl. 2017, S. 1481 |
+| 23.08.2017 | 01.08.2018 | § 28 Abs. 3 | geändert | Abl. 2017, S. 1481 |
+| 23.08.2017 | 01.08.2018 | § 29 Abs. 2 | geändert | Abl. 2017, S. 1481 |
+| 23.08.2017 | 01.08.2018 | § 30 | totalrevidiert | Abl. 2017, S. 1481 |
+| 23.08.2017 | 01.08.2018 | § 31 Abs. 1 | geändert | Abl. 2017, S. 1481 |
+| 23.08.2017 | 01.08.2018 | § 33 Abs. 1, b) | aufgehoben | Abl. 2017, S. 1481 |
+| 23.08.2017 | 01.08.2018 | § 34 Abs. 2 | geändert | Abl. 2017, S. 1481 |
+| 23.08.2017 | 01.08.2018 | § 35 Abs. 1 | geändert | Abl. 2017, S. 1481 |
+| 23.08.2017 | 01.08.2018 | § 36 | Titel geändert | Abl. 2017, S. 1481 |
+| 23.08.2017 | 01.08.2018 | § 36 Abs. 1 | geändert | Abl. 2017, S. 1481 |
+| 23.08.2017 | 01.08.2018 | § 36 Abs. 2 | geändert | Abl. 2017, S. 1481 |
+| 23.08.2017 | 01.08.2018 | § 37 | Titel geändert | Abl. 2017, S. 1481 |
+| 23.08.2017 | 01.08.2018 | § 37 Abs. 1 | geändert | Abl. 2017, S. 1481 |
+| 23.08.2017 | 01.08.2018 | § 37 Abs. 2 | aufgehoben | Abl. 2017, S. 1481 |
+| 23.08.2017 | 01.08.2018 | § 37 Abs. 3 | aufgehoben | Abl. 2017, S. 1481 |
+| 23.08.2017 | 01.08.2018 | § 37 Abs. 4 | aufgehoben | Abl. 2017, S. 1481 |
+| 23.08.2017 | 01.08.2018 | Titel 5 | aufgehoben | Abl. 2017, S. 1481 |
+| 23.08.2017 | 01.08.2018 | § 37a | aufgehoben | Abl. 2017, S. 1481 |
+| 23.08.2017 | 01.08.2018 | § 37b | aufgehoben | Abl. 2017, S. 1481 |
+| 23.08.2017 | 01.08.2018 | § 37c | aufgehoben | Abl. 2017, S. 1481 |
+| 23.08.2017 | 01.08.2018 | § 38 Abs. 3 | geändert | Abl. 2017, S. 1481 |
+| 23.08.2017 | 01.08.2018 | § 38 Abs. 4 | geändert | Abl. 2017, S. 1481 |
+| 23.08.2017 | 01.08.2018 | § 38 Abs. 5 | geändert | Abl. 2017, S. 1481 |
+| 23.08.2017 | 01.08.2018 | § 39 | totalrevidiert | Abl. 2017, S. 1481 |
+| 27.06.2018 | 01.08.2018 | § 3 Abs. 2 | geändert | Abl. 2018, S. 1153 |
+| 27.06.2018 | 01.08.2018 | § 4 Abs. 1, a) | geändert | Abl. 2018, S. 1153 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 07.05.2003 | 01.08.2003 | Erstfassung | Abl. 2003, S. 745 |
+| Erlasstitel | 23.08.2017 | 01.08.2018 | geändert | Abl. 2017, S. 1481 |
+| § 1 | 23.08.2017 | 01.08.2018 | totalrevidiert | Abl. 2017, S. 1481 |
+| § 2 | 25.06.2014 | 01.08.2014 | totalrevidiert | Abl. 2014, S. 969 |
+| § 2 Abs. 2 | 24.05.2017 | 01.08.2017 | geändert | Abl. 2017, S. 1009 |
+| § 2 Abs. 2<sup>bis</sup> | 25.06.2014 | 01.08.2014 | eingefügt | Abl. 2014, S. 969 |
+| § 2 Abs. 2<sup>bis</sup> | 23.08.2017 | 01.08.2018 | geändert | Abl. 2017, S. 1481 |
+| § 2 Abs. 2<sup>ter</sup> | 23.08.2017 | 01.08.2018 | eingefügt | Abl. 2017, S. 1481 |
+| § 2 Abs. 3 | 24.05.2017 | 01.08.2017 | geändert | Abl. 2017, S. 1009 |
+| § 3 | 08.09.2004 | 01.10.2004 | totalrevidiert | Abl. 2004, S. 1387 |
+| § 3 Abs. 2 | 27.06.2018 | 01.08.2018 | geändert | Abl. 2018, S. 1153 |
+| § 3 Abs. 3 | 26.07.2007 | 01.08.2008 | aufgehoben | Abl. 2007, S. 1181 |
+| § 4 | 08.09.2004 | 01.10.2004 | totalrevidiert | Abl. 2004, S. 1387 |
+| § 4 Abs. 1, a) | 27.06.2018 | 01.08.2018 | geändert | Abl. 2018, S. 1153 |
+| § 5 Abs. 2 | 26.07.2007 | 01.08.2008 | geändert | Abl. 2007, S. 1181 |
+| § 5 Abs. 3 | 23.08.2017 | 01.08.2018 | geändert | Abl. 2017, S. 1481 |
+| § 6 Abs. 2 | 23.08.2017 | 01.08.2018 | geändert | Abl. 2017, S. 1481 |
+| § 6 Abs. 3 | 26.07.2007 | 01.08.2008 | aufgehoben | Abl. 2007, S. 1181 |
+| § 8 | 08.09.2004 | 01.10.2004 | totalrevidiert | Abl. 2004, S. 1387 |
+| § 9 | 24.05.2017 | 01.08.2017 | totalrevidiert | Abl. 2017, S. 1009 |
+| § 10 | 08.09.2004 | 01.10.2004 | totalrevidiert | Abl. 2004, S. 1387 |
+| § 11 | 23.08.2017 | 01.08.2018 | Titel geändert | Abl. 2017, S. 1481 |
+| § 11 Abs. 1 | 23.08.2017 | 01.08.2018 | geändert | Abl. 2017, S. 1481 |
+| § 11 Abs. 3 | 23.08.2017 | 01.08.2018 | eingefügt | Abl. 2017, S. 1481 |
+| § 12 | 23.08.2017 | 01.08.2018 | aufgehoben | Abl. 2017, S. 1481 |
+| § 13 | 23.08.2017 | 01.08.2018 | aufgehoben | Abl. 2017, S. 1481 |
+| § 14 | 23.08.2017 | 01.08.2018 | Titel geändert | Abl. 2017, S. 1481 |
+| § 14 Abs. 1 | 23.08.2017 | 01.08.2018 | geändert | Abl. 2017, S. 1481 |
+| § 14 Abs. 2 | 23.08.2017 | 01.08.2018 | geändert | Abl. 2017, S. 1481 |
+| § 14 Abs. 3 | 23.08.2017 | 01.08.2018 | eingefügt | Abl. 2017, S. 1481 |
+| § 15 | 23.08.2017 | 01.08.2018 | aufgehoben | Abl. 2017, S. 1481 |
+| § 16 Abs. 1 | 23.08.2017 | 01.08.2018 | geändert | Abl. 2017, S. 1481 |
+| § 16 Abs. 2 | 25.06.2014 | 01.08.2014 | geändert | Abl. 2014, S. 969 |
+| § 16 Abs. 2 | 24.05.2017 | 01.08.2017 | geändert | Abl. 2017, S. 1009 |
+| § 16 Abs. 3 | 23.08.2017 | 01.08.2018 | geändert | Abl. 2017, S. 1481 |
+| § 16 Abs. 3 | 23.08.2017 | 01.08.2018 | geändert | Abl. 2017, S. 1481 |
+| § 17 Abs. 1 | 24.05.2017 | 01.08.2017 | geändert | Abl. 2017, S. 1009 |
+| § 18 Abs. 2 | 23.08.2017 | 01.08.2018 | geändert | Abl. 2017, S. 1481 |
+| Titel 3.2 | 23.08.2017 | 01.08.2018 | geändert | Abl. 2017, S. 1481 |
+| Titel 3.2.1 | 23.08.2017 | 01.08.2018 | eingefügt | Abl. 2017, S. 1481 |
+| § 19 | 23.08.2017 | 01.08.2018 | aufgehoben | Abl. 2017, S. 1481 |
+| § 20 | 23.08.2017 | 01.08.2018 | totalrevidiert | Abl. 2017, S. 1481 |
+| § 21 | 23.08.2017 | 01.08.2018 | totalrevidiert | Abl. 2017, S. 1481 |
+| § 22 | 23.08.2017 | 01.08.2018 | aufgehoben | Abl. 2017, S. 1481 |
+| § 23 | 23.08.2017 | 01.08.2018 | aufgehoben | Abl. 2017, S. 1481 |
+| § 24 Abs. 1 | 24.05.2017 | 01.08.2017 | geändert | Abl. 2017, S. 1009 |
+| Titel 3.2.2 | 23.08.2017 | 01.08.2018 | eingefügt | Abl. 2017, S. 1481 |
+| § 24a | 23.08.2017 | 01.08.2018 | eingefügt | Abl. 2017, S. 1481 |
+| § 24b | 23.08.2017 | 01.08.2018 | eingefügt | Abl. 2017, S. 1481 |
+| § 24c | 23.08.2017 | 01.08.2018 | eingefügt | Abl. 2017, S. 1481 |
+| § 24d | 23.08.2017 | 01.08.2018 | eingefügt | Abl. 2017, S. 1481 |
+| Titel 4 | 23.08.2017 | 01.08.2018 | geändert | Abl. 2017, S. 1481 |
+| § 25 Abs. 1 | 23.08.2017 | 01.08.2018 | geändert | Abl. 2017, S. 1481 |
+| § 25 Abs. 2 | 23.08.2017 | 01.08.2018 | geändert | Abl. 2017, S. 1481 |
+| § 25 Abs. 3 | 23.08.2017 | 01.08.2018 | geändert | Abl. 2017, S. 1481 |
+| § 25 Abs. 4 | 23.08.2017 | 01.08.2018 | aufgehoben | Abl. 2017, S. 1481 |
+| § 26 | 23.08.2017 | 01.08.2018 | eingefügt | Abl. 2017, S. 1481 |
+| § 27 Abs. 2, b) | 24.05.2017 | 01.08.2017 | geändert | Abl. 2017, S. 1009 |
+| § 27 Abs. 3, a) | 23.08.2017 | 01.08.2018 | geändert | Abl. 2017, S. 1481 |
+| § 27 Abs. 4 | 11.06.2008 | 01.08.2008 | eingefügt | Abl. 2008, S. 880 |
+| § 28 Abs. 1 | 23.08.2017 | 01.08.2018 | geändert | Abl. 2017, S. 1481 |
+| § 28 Abs. 2 | 23.08.2017 | 01.08.2018 | geändert | Abl. 2017, S. 1481 |
+| § 28 Abs. 3 | 23.08.2017 | 01.08.2018 | geändert | Abl. 2017, S. 1481 |
+| § 29 Abs. 2 | 23.08.2017 | 01.08.2018 | geändert | Abl. 2017, S. 1481 |
+| § 30 | 23.08.2017 | 01.08.2018 | totalrevidiert | Abl. 2017, S. 1481 |
+| § 31 Abs. 1 | 23.08.2017 | 01.08.2018 | geändert | Abl. 2017, S. 1481 |
+| § 32 Abs. 2 | 24.05.2017 | 01.08.2017 | geändert | Abl. 2017, S. 1009 |
+| § 33 Abs. 1 | 24.05.2017 | 01.08.2017 | geändert | Abl. 2017, S. 1009 |
+| § 33 Abs. 1, b) | 23.08.2017 | 01.08.2018 | aufgehoben | Abl. 2017, S. 1481 |
+| § 34 | 07.03.2007 | 08.03.2007 | totalrevidiert | Abl. 2007, S. 397 |
+| § 34 Abs. 2 | 23.08.2017 | 01.08.2018 | geändert | Abl. 2017, S. 1481 |
+| § 35 Abs. 1 | 23.08.2017 | 01.08.2018 | geändert | Abl. 2017, S. 1481 |
+| § 36 | 23.08.2017 | 01.08.2018 | Titel geändert | Abl. 2017, S. 1481 |
+| § 36 Abs. 1 | 23.08.2017 | 01.08.2018 | geändert | Abl. 2017, S. 1481 |
+| § 36 Abs. 2 | 23.08.2017 | 01.08.2018 | geändert | Abl. 2017, S. 1481 |
+| § 37 | 23.08.2017 | 01.08.2018 | Titel geändert | Abl. 2017, S. 1481 |
+| § 37 Abs. 1 | 23.08.2017 | 01.08.2018 | geändert | Abl. 2017, S. 1481 |
+| § 37 Abs. 2 | 23.08.2017 | 01.08.2018 | aufgehoben | Abl. 2017, S. 1481 |
+| § 37 Abs. 3 | 23.08.2017 | 01.08.2018 | aufgehoben | Abl. 2017, S. 1481 |
+| § 37 Abs. 4 | 23.08.2017 | 01.08.2018 | aufgehoben | Abl. 2017, S. 1481 |
+| Titel 5 | 23.01.2008 | 01.02.2008 | geändert | Abl. 2008, S. 159 |
+| Titel 5 | 23.08.2017 | 01.08.2018 | aufgehoben | Abl. 2017, S. 1481 |
+| § 37a | 23.01.2008 | 01.02.2008 | eingefügt | Abl. 2008, S. 159 |
+| § 37a | 23.08.2017 | 01.08.2018 | aufgehoben | Abl. 2017, S. 1481 |
+| § 37b | 23.01.2008 | 01.02.2008 | eingefügt | Abl. 2008, S. 159 |
+| § 37b | 23.08.2017 | 01.08.2018 | aufgehoben | Abl. 2017, S. 1481 |
+| § 37c | 23.01.2008 | 01.02.2008 | eingefügt | Abl. 2008, S. 159 |
+| § 37c | 23.08.2017 | 01.08.2018 | aufgehoben | Abl. 2017, S. 1481 |
+| Titel 6 | 23.01.2008 | 01.02.2008 | geändert | Abl. 2008, S. 159 |
+| § 38 Abs. 1 | 24.05.2017 | 01.08.2017 | geändert | Abl. 2017, S. 1009 |
+| § 38 Abs. 2 | 24.05.2017 | 01.08.2017 | geändert | Abl. 2017, S. 1009 |
+| § 38 Abs. 3 | 23.08.2017 | 01.08.2018 | geändert | Abl. 2017, S. 1481 |
+| § 38 Abs. 4 | 23.08.2017 | 01.08.2018 | geändert | Abl. 2017, S. 1481 |
+| § 38 Abs. 5 | 23.08.2017 | 01.08.2018 | geändert | Abl. 2017, S. 1481 |
+| § 39 | 23.08.2017 | 01.08.2018 | totalrevidiert | Abl. 2017, S. 1481 |
+| Titel 7 | 23.01.2008 | 01.02.2008 | geändert | Abl. 2008, S. 159 |
+
+[^1]: Amtsblatt 2003, S. 745.
