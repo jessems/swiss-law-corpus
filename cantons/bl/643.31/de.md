@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "643.31"
 title: "Verordnung über die Abschlussprüfungen der Fachmittelschule an den Gymnasien"
 lang: "de"
-version: "2017-08-01"
-source: "https://www.lexfind.ch/tolv/7270/de"
+version: "2018-08-01"
+source: "https://www.lexfind.ch/tolv/207636/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2010"
 format: "pdf"
 ---
@@ -16,18 +16,19 @@ format: "pdf"
 Verordnung
 über die Abschlussprüfungen der Fachmittelschule an
 den Gymnasien *
-Vom 18. Dezember 2007 (Stand 1. August 2017)
+Vom 18. Dezember 2007 (Stand 1. August 2018)
+
 Der Regierungsrat,
-gestützt auf § 74 Absatz 2 der Verfassung des Kantons Basel-Landschaft vom
-17. Mai 19841) und § 88 Absatz 1 Buchstabe f des Bildungsgesetzes vom
-6. Juni 20022),
+gestützt auf § 74 Abs. 2 der Verfassung des Kantons Basel-Landschaft vom
+17. Mai 19841) und § 88 Abs. 1 Bst. f des Bildungsgesetzes vom 6. Juni 20022),
 beschliesst:
 
 1 Fachmittelschul-Ausweis
 § 1
 Zweck der Prüfungen
 1
-Durch die Prüfungen weisen sich die Schüler und Schülerinnen über die Erfüllung der im Lehrplan aufgeführten Lernziele sowie über die Reife, die der Besuch einer Höheren Fachschule erfordert, aus.
+Durch die Prüfungen weisen sich die Schüler und Schülerinnen über die Erfüllung der im Lehrplan aufgeführten Lernziele sowie über die Reife, die der
+Besuch einer Höheren Fachschule erfordert, aus.
 § 2
 Zeitpunkt der Prüfungen
 1
@@ -47,8 +48,8 @@ zu belegen. Die Schulleitung legt die Termine der Nachholprüfungen fest.
 3
 Sind im letzten Schuljahr vor den Abschlussprüfungen nicht alle verlangten
 Prüfungen und Leistungen erbracht worden, kann die Schulleitung die Zulassung zu den Abschlussprüfungen verweigern. *
-1) GS 29.276, SGS 100
-2) GS 34.637, SGS 640
+1) SGS 100
+2) SGS 640
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -74,7 +75,7 @@ Française DELF, First Certificate etc.) zu ermöglichen.
 3
 Die SLK stellt sicher, dass:
 a.
-an den einzelnen Gymnasien für die Prüfungen gemäss Absatz 2 gleichwertige Bedingungen herrschen;
+an den einzelnen Gymnasien für die Prüfungen gemäss Abs. 2 gleichwertige Bedingungen herrschen;
 *
 b.
 der Prüfungsinhalt den Lehrplänen der vorangegangenen Ausbildung an
@@ -104,7 +105,9 @@ Prüfungsleitung, Examinatorinnen und Examinatoren, Expertinnen und Experten
 1
 Die Prüfungsleitung obliegt der Schulleitung.
 1bis
-Die Prüfungsleitung erteilt den Auftrag für die Erstellung der schriftlichen Abschlussprüfungen im Sinne der Harmonisierten Abschlussprüfungen an die beteiligten Fachschaften und entscheidet in Konfliktfällen. *
+Die Prüfungsleitung erteilt den Auftrag für die Erstellung der schriftlichen
+Abschlussprüfungen im Sinne der Harmonisierten Abschlussprüfungen an die
+beteiligten Fachschaften und entscheidet in Konfliktfällen. *
 * Änderungstabellen am Schluss des Erlasses
 
 GS 36.0457
@@ -113,14 +116,12 @@ GS 36.0457
 
 643.31
 
+2
+
 Die Examinatoren und Examinatorinnen der Prüfungen sind die Lehrer und
 Lehrerinnen, die den abschliessenden Unterricht erteilt haben.
 3
-Die Prüfungsleitung bestimmt für jede mündliche oder praktische Fachprüfung
-eine aussenstehende Fachperson mit Hochschulabschluss im betreffenden
-Fach als Experten oder Expertin. *
-2
-
+Die Prüfungsleitung bestimmt für jede mündliche oder praktische Fachprüfung eine aussenstehende Fachperson mit Hochschulabschluss im betreffenden Fach als Experten oder Expertin. *
 § 7
 Obligatorische Fächer und Noten
 1
@@ -187,6 +188,8 @@ GS 36.0457
 
 643.31
 
+4
+
 Für die 4. Prüfung wird das Stammfach von dem Kandidaten oder der Kandidatin gewählt. Dabei sind folgende Kombinationen ausgeschlossen: *
 a.
 Biologie im Berufsfeld Gesundheit;
@@ -229,7 +232,9 @@ Berufsfeld Soziales:
 Wirtschaft und Recht
 3 Std. schriftlich;
 2.
-Pädagogik /Psychologie oder Soziale Fragestellungen15 Min. mündlich.
+Pädagogik /Psychologie oder Soziale Fragestellungen
+15 Min.
+mündlich.
 6
 Die Kandidaten und Kandidatinnen werden in 2 Fächern ihres Berufsfeldes
 geprüft. Dabei haben sie folgende Wahlmöglichkeiten: *
@@ -238,19 +243,13 @@ in den Berufsfeldern Gesundheit und Soziales das mündliche Prüfungsfach;
 b. * …
 7
 Über die Integration des Instruments in die Prüfung gemäss Absatz 5 Buchstabe a Ziffer 2 entscheidet der Kandidat oder die Kandidatin. *
-4
-
 § 9
 Prüfungsinhalte
 1
 Bei den Prüfungen wird der Lerninhalt der Ausbildungszeit an der Fachmittelschule geprüft. *
 2
-In der Prüfung ist auf die Selbständigkeit im Denken ebenso Gewicht zu legen
-wie auf den Umfang der erworbenen Kenntnisse und Fähigkeiten.
-§ 9a *
-Harmonisierung der Prüfungen
-1
-Die schriftlichen Prüfungen in den Stammfächern und in den Berufsfeldfächern sind für die einzelnen Fachmittelschulen identisch.
+In der Prüfung ist auf die Selbständigkeit im Denken ebenso Gewicht zu legen wie auf den Umfang der erworbenen Kenntnisse und Fähigkeiten.
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 36.0457
@@ -258,10 +257,13 @@ GS 36.0457
 643.31
 
 5
+
+§ 9a *
+Harmonisierung der Prüfungen
+1
+Die schriftlichen Prüfungen in den Stammfächern und in den Berufsfeldfächern sind für die einzelnen Fachmittelschulen identisch.
 2
-
 Die SLK kann Ausnahmen bewilligen.
-
 § 10 *
 
 …
@@ -302,12 +304,6 @@ Fachschaften die Hilfsmittel fest, welche von den Kandidaten und Kandidatinnen b
 Die Benutzung unerlaubter Hilfsmittel sowie jede andere Unredlichkeit führen
 zum sofortigen Ausschluss von der ganzen Prüfung und zur Verweigerung des
 Abschlusszeugnisses.
-3
-Allfällig für nötig erachtete ergänzende Erklärungen zu den schriftlich formulierten Aufgabenstellungen sind den Kandidaten und Kandidatinnen vor Beginn
-der Prüfungen mitzuteilen. *
-4
-Die Kandidaten und Kandidatinnen sind unmittelbar vor der 1. Prüfung auf die
-vorstehenden Bestimmungen aufmerksam zu machen.
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -317,6 +313,13 @@ GS 36.0457
 
 643.31
 
+3
+
+Allfällig für nötig erachtete ergänzende Erklärungen zu den schriftlich formulierten Aufgabenstellungen sind den Kandidaten und Kandidatinnen vor Beginn
+der Prüfungen mitzuteilen. *
+4
+Die Kandidaten und Kandidatinnen sind unmittelbar vor der 1. Prüfung auf die
+vorstehenden Bestimmungen aufmerksam zu machen.
 § 13
 Aufsicht und Korrektur der schriftlichen Prüfungen
 1
@@ -336,8 +339,7 @@ Mündliche Prüfungen
 Die mündlichen Prüfungen finden in Gruppen von höchstens 4 Kandidaten
 und Kandidatinnen oder einzeln statt.
 2
-Die Wahl der Prüfungsinhalte ist dem Examinator oder der Examinatorin unter
-Beachtung von § 10 freigestellt.
+Die Wahl der Prüfungsinhalte ist dem Examinator oder der Examinatorin unter Beachtung von § 10 freigestellt.
 3
 Der Experte oder die Expertin führt ein Protokoll.
 4
@@ -361,13 +363,6 @@ Berechnung der Abschlussnoten
 In jedem der in § 8 erwähnten Fächer wird ein arithmetischer Mittelwert berechnet. Dabei werden folgende Noten berücksichtigt:
 a. * …
 b. * in Fächern mit nur 1 Prüfung die Note im letzten Zeugnis sowie die Prüfungsnote;
-c. * in Fächern mit 2 Prüfungen die doppelt gewichtete Note im letzten Zeugnis sowie die beiden Prüfungsnoten;
-d. * ...
-1bis
-In nicht geprüften Fächern zählt die Note des letzten Zeugnisses. *
-2
-Jeder Mittelwert ist anschliessend auf die nächstgelegene ganze oder halbe
-Note auf- oder abzurunden.
 * Änderungstabellen am Schluss des Erlasses
 
 GS 36.0457
@@ -375,20 +370,27 @@ GS 36.0457
 643.31
 
 7
+c. *
 
-Liegt der Mittelwert genau in der Mitte zwischen einer ganzen und einer halb en Note, ist er aufzurunden.
+in Fächern mit 2 Prüfungen die doppelt gewichtete Note im letzten Zeugnis sowie die beiden Prüfungsnoten;
+d. * ...
+1bis
+In nicht geprüften Fächern zählt die Note des letzten Zeugnisses. *
+2
+Jeder Mittelwert ist anschliessend auf die nächstgelegene ganze oder halbe
+Note auf- oder abzurunden.
 3
-
+Liegt der Mittelwert genau in der Mitte zwischen einer ganzen und einer halben Note, ist er aufzurunden.
 § 17
 Kontrolle der Noten
 1
-Nach Abschluss der mündlichen Prüfungen kontrolliert die Prüfungsleitung die
-Berechnung aller Prüfungsnoten zur Feststellung und Erwahrung der Prüfungsergebnisse. *
+Nach Abschluss der mündlichen Prüfungen kontrolliert die Prüfungsleitung
+die Berechnung aller Prüfungsnoten zur Feststellung und Erwahrung der Prüfungsergebnisse. *
 2
 Die Summe aller Abweichungen der Fachmittelschul-Ausweisnoten von der
-Note 4 nach oben und nach unten sowie die Anzahl ungenügender Noten wer den festgestellt. *
+Note 4 nach oben und nach unten sowie die Anzahl ungenügender Noten werden festgestellt. *
 3
-Es wird in jedem einzelnen Fall festgestellt, ob gemäss § 20 der Fachmittel schul-Ausweis erteilt werden darf oder ob er verweigert werden muss. *
+Es wird in jedem einzelnen Fall festgestellt, ob gemäss § 20 der Fachmittelschul-Ausweis erteilt werden darf oder ob er verweigert werden muss. *
 § 18
 Schweigepflicht
 1
@@ -416,14 +418,7 @@ in den 12 Abschlussnoten nicht mehr als 3 Noten unter 4 erteilt wurden.
 Nichtbestehen der Abschlussprüfungen
 1
 Die Prüfungsleitung teilt den Kandidaten und Kandidatinnen, welche die Abschlussprüfung nicht bestanden haben, das Ergebnis mittels Verfügung mit. *
-§ 22
-Wiederholung der Abschlussprüfung
-1
-Wer die Abschlussprüfung nicht bestanden hat oder ausgeschlossen worden
-ist, kann sie einmal wiederholen.
-2
-In diesem Fall ist das letzte Schuljahr zu wiederholen, unabhängig davon, ob
-an der Fachmittelschule schon einmal ein Schuljahr wiederholt worden ist. *
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 36.0457
@@ -432,6 +427,14 @@ GS 36.0457
 
 643.31
 
+§ 22
+Wiederholung der Abschlussprüfung
+1
+Wer die Abschlussprüfung nicht bestanden hat oder ausgeschlossen worden
+ist, kann sie einmal wiederholen.
+2
+In diesem Fall ist das letzte Schuljahr zu wiederholen, unabhängig davon, ob
+an der Fachmittelschule schon einmal ein Schuljahr wiederholt worden ist. *
 § 23
 Nicht massgebliche Fächer
 1
@@ -449,9 +452,10 @@ b.
 die Bezeichnung der Schule, die ihn ausstellt;
 c.
 den Namen, Vornamen, Bürgerort (für Ausländer und Ausländerinnen:
-Staatsangehörigkeit und Geburtsort) und das Geburtsdatum der Inhaberin
-oder des Inhabers;
-d. * die Angabe der Zeit, während welcher die Fachmittelschule regelmässig
+Staatsangehörigkeit und Geburtsort) und das Geburtsdatum der Inhaberin oder des Inhabers;
+*
+d.
+die Angabe der Zeit, während welcher die Fachmittelschule regelmässig
 besucht wurde, mit Datum des Ein- und Austritts;
 e.
 die Bestätigung und Bewertung der Fächer der Allgemeinbildung;
@@ -464,6 +468,14 @@ die Unterschrift der Schulleitung und der Vorsteherin oder des Vorstehers
 der Bildungs-, Kultur- und Sportdirektion sowie
 i. * den Ort der Fachmittelschule und das Datum.
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 36.0457
+
+9
+
+643.31
+
 2 Fachmaturitätszeugnis
 
 2.1 Allgemeine Bestimmungen
@@ -473,21 +485,11 @@ Zweck
 Durch die nach dem Erwerb des Fachmittelschul-Ausweises zusätzlich erbrachten Leistungen weisen sich die Schülerinnen und Schüler der Berufsfelder Gesundheit, Soziales und Kunst über die Reife aus, die der Besuch einer
 dem Berufsfeld entsprechenden Fachhochschule erfordert. Die Schülerinnen
 und Schüler des Berufsfelds Pädagogik erbringen mit dem erfolgreichen Abschluss des Fachmaturitätskurses Pädagogik den Nachweis über die geforderte Reife und weisen sich über die zusätzlich zum Fachmittelschul-Ausweis geforderte erweiterte Allgemeinbildung aus.
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 36.0457
-
-9
-
-643.31
-
 § 26
 Zeitpunkt der Prüfungen
 1
 Die zusätzlichen praktischen Leistungen für die Fachmaturitäten in den
-Berufsfeldern Gesundheit, Kunst und Soziales sowie die zusätzliche Allgemeinbildung für Pädagogik sowie das Verfassen der Fachmaturitätsarbeit werden in
-der Regel nach dem Erwerb des Fachmittelschul-Ausweises erbracht.
+Berufsfeldern Gesundheit, Kunst und Soziales sowie die zusätzliche Allgemeinbildung für Pädagogik sowie das Verfassen der Fachmaturitätsarbeit werden in der Regel nach dem Erwerb des Fachmittelschul-Ausweises erbracht.
 2
 ... *
 3
@@ -503,8 +505,7 @@ b.
 die Bezeichnung der Schule, die ihn ausstellt;
 c.
 den Namen, Vornamen, Bürgerort (für Ausländerinnen und Ausländer:
-Staatsangehörigkeit und Geburtsort) und das Geburtsdatum der Inhaberin
-oder des Inhabers;
+Staatsangehörigkeit und Geburtsort) und das Geburtsdatum der Inhaberin oder des Inhabers;
 d.
 die Bestätigung und Bewertung der Fächer der Allgemeinbildung;
 e.
@@ -515,10 +516,21 @@ g.
 die Bestätigung und Beurteilung der praktischen Leistungen oder der ergänzten Allgemeinbildung für den Zugang zu den Pädagogischen Hochschulen;
 h.
 das Thema und die Beurteilung der Fachmaturitätsarbeit;
+* Änderungstabellen am Schluss des Erlasses
+
+GS 36.0457
+
+10
+
+643.31
+
 i.
+
 die Unterschrift der Schulleitung und der Vorsteherin oder des Vorstehers
 der Bildungs-, Kultur- und Sportdirektion sowie
-k. * den Ort der Fachmittelschule und das Datum.
+den Ort der Fachmittelschule und das Datum.
+
+k. *
 
 2.2 Fachmaturität für die Berufsfelder Gesundheit, Kunst und Soziales
 § 28
@@ -531,15 +543,7 @@ b.
 für das Berufsfeld Soziales: eine qualifizierte Arbeitspraxis;
 c.
 für das Berufsfeld Kunst: gestalterischer Vorkurs, gestalterische Arbeitspraxis oder Instrumental-, Gesangs- und Theaterunterricht.
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 36.0457
-
-10
-
-643.31
-
+2
 Über die Anerkennung der praktischen Leistungen entscheidet die SLK auf
 der Grundlage der Vorgaben der Schweizerischen Erziehungsdirektoren Konferenz (EDK) für die Fachmaturität.
 3
@@ -548,8 +552,6 @@ eingehen.
 4
 Die Leiterkonferenz der Fachmittelschule überwacht in Zusammenarbeit mit
 Praktikums- und Ausbildungsinstitutionen die praktischen Leistungen der Schülerinnen und Schüler. *
-2
-
 § 29
 Fachmaturitätsarbeit
 1
@@ -557,44 +559,38 @@ Jede Schülerin und jeder Schüler erstellt allein unter Betreuung einer Lehreri
 oder eines Lehrers und einer Fachperson der Praktikums- oder Ausbildungsinstitution eine eigenständige, schriftliche Fachmaturitätsarbeit und präsentiert
 diese mündlich.
 2
-Ziel der Fachmaturitätsarbeit ist, dass sich die Schülerinnen und Schüler darüber ausweisen, die für ein Studium an einer Fachhochschule geforderte Methodenkompetenz zu besitzen, um eine Arbeit zu einem studien- oder ausbil dungsbezogenen Thema zu verfassen und zu präsentieren.
+Ziel der Fachmaturitätsarbeit ist, dass sich die Schülerinnen und Schüler darüber ausweisen, die für ein Studium an einer Fachhochschule geforderte Methodenkompetenz zu besitzen, um eine Arbeit zu einem studien- oder ausbildungsbezogenen Thema zu verfassen und zu präsentieren.
 3
 Die Fachmaturitätsarbeit und ihre Präsentation werden mit ganzen oder halben Noten bewertet.
 4
 Der Entscheid über die Zulassung zur Präsentation obliegt der betreuenden
 Lehrperson. Die Zulassung setzt eine genügende schriftliche oder praktische
 Arbeit mit Begleittext voraus. *
-5
-Falls der schriftliche Teil der Arbeit oder die praktische Arbeit mit Begleittext
-ungenügend sind, gilt: *
-a. * Schüler und Schülerinnen mit einer Note von 3.5 oder höher verbessern
-die Fachmaturitätsarbeit in einer von der SLK festgelegten Frist. In diesem Fall kann nach einer neuen Beurteilung durch die betreuende Lehrperson die verbesserte Arbeit höchstens mit der Note 4.0 bewertet werden;
-b. * Schüler und Schülerinnen mit einer Note unter 3.5 werden nicht zur Nachbesserung der Fachmaturitätsarbeit zugelassen. Sie wiederholen die
-Fachmaturitätsarbeit und besuchen die Fachmaturitätsprüfungen im folgenden Schuljahr.
-6
-Die mündliche Präsentation zählt zu 1/3 für die Gesamtnote.
-7
-Die SLK erlässt die Ausführungsbestimmungen zu den Fachmaturitätsarbeiten.
-§ 30
-Fachmaturitätskonferenz
-1
-Die Fachmaturitätskonferenz setzt sich aus den Mitgliedern des Schulrates
-zusammen.
-2
-…*
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 36.0457
 
-11
-
 643.31
 
-An der Fachmaturitätskonferenz nehmen die Betreuerinnen und Betreuer der
-Fachmaturitätsarbeiten mit beratender Stimme teil.
-4
-Es wird in jedem einzelnen Fall festgestellt, ob das Fachmaturitätszeugnis erteilt werden darf oder ob es verweigert werden muss.
-3
+11
+5
+
+Falls der schriftliche Teil der Arbeit oder die praktische Arbeit mit Begleittext
+ungenügend sind, gilt: *
+a. * Schüler und Schülerinnen mit einer Note von 3.5 oder höher verbessern
+die Fachmaturitätsarbeit in einer von der SLK festgelegten Frist. In diesem Fall kann nach einer neuen Beurteilung durch die betreuende Lehrperson die verbesserte Arbeit höchstens mit der Note 4.0 bewertet werden;
+b. * Schüler und Schülerinnen mit einer Note unter 3.5 werden nicht zur
+Nachbesserung der Fachmaturitätsarbeit zugelassen. Sie wiederholen
+die Fachmaturitätsarbeit und besuchen die Fachmaturitätsprüfungen im
+folgenden Schuljahr.
+6
+Die mündliche Präsentation zählt zu 1/3 für die Gesamtnote.
+7
+Die SLK erlässt die Ausführungsbestimmungen zu den Fachmaturitätsarbeiten.
+§ 30 *
+
+…
 
 § 30a * Kontrolle der Noten
 1
@@ -616,6 +612,14 @@ Nichterteilung des Fachmaturitätszeugnisses
 1
 Die Prüfungsleitung teilt den Schülerinnen und Schülern, welche die Fachmaturität nicht bestanden haben, das Ergebnis mittels Verfügung mit. *
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 36.0457
+
+12
+
+643.31
+
 2.3 Fachmaturität für das Berufsfeld Pädagogik
 § 33
 Praktische Leistungen
@@ -627,16 +631,8 @@ Fachmaturitätsarbeit
 Jede Schülerin und jeder Schüler erstellt allein unter Betreuung einer Lehrerin
 oder eines Lehrers eine eigenständige, schriftliche Fachmaturitätsarbeit und
 präsentiert diese mündlich.
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 36.0457
-
-12
-
-643.31
-
-Ziel der Fachmaturitätsarbeit ist, dass sich die Schülerinnen und Schüler darüber ausweisen, die für ein Studium an einer Fachhochschule geforderte Methodenkompetenz zu besitzen, um eine Arbeit zu einem studien- oder ausbil dungsbezogenen Thema zu verfassen und zu präsentieren.
+2
+Ziel der Fachmaturitätsarbeit ist, dass sich die Schülerinnen und Schüler darüber ausweisen, die für ein Studium an einer Fachhochschule geforderte Methodenkompetenz zu besitzen, um eine Arbeit zu einem studien- oder ausbildungsbezogenen Thema zu verfassen und zu präsentieren.
 3
 Die Fachmaturitätsarbeit und ihre Präsentation werden mit ganzen oder halben Noten bewertet.
 4
@@ -648,15 +644,13 @@ Falls der schriftliche Teil der Arbeit oder die praktische Arbeit mit Begleittex
 ungenügend sind, gilt: *
 a. * Schüler und Schülerinnen mit einer Note von 3.5 oder höher verbessern
 die Fachmaturitätsarbeit in einer von der SLK festgelegten Frist. In diesem Fall kann nach einer neuen Beurteilung durch die betreuende Lehrperson die verbesserte Arbeit höchstens mit der Note 4.0 bewertet werden;
-b. * Schüler und Schülerinnen mit einer Note unter 3.5 werden nicht zur Nachbesserung der Fachmaturitätsarbeit zugelassen. Sie wiederholen die
-Fachmaturitätsarbeit, besuchen den Fachmaturitätskurs und absolvieren
-die Fachmaturitätsprüfungen im folgenden Schuljahr.
+b. * Schüler und Schülerinnen mit einer Note unter 3.5 werden nicht zur
+Nachbesserung der Fachmaturitätsarbeit zugelassen. Sie wiederholen
+die Fachmaturitätsarbeit, besuchen den Fachmaturitätskurs und absolvieren die Fachmaturitätsprüfungen im folgenden Schuljahr.
 6
 Die mündliche Präsentation zählt zu 1/3 für die Gesamtnote.
 7
 Die SLK erlässt die Ausführungsbestimmungen zu den Fachmaturitätsarbeiten.
-2
-
 § 35
 Prüfungsleitung und -aufsicht
 1
@@ -666,7 +660,17 @@ Die Examinatorinnen und Examinatoren der Prüfungen sind die Lehrerinnen
 und Lehrer, welche den abschliessenden Unterricht erteilt haben.
 3
 Die Prüfungsleitung bestimmt für alle Prüfungsfächer Expertinnen und Experten.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 36.0457
+
+13
+
+643.31
+
 4
+
 Der Schulrat der jeweiligen Schule, die einen Fachmaturitätskurs führt, beaufsichtigt die Prüfungen.
 § 36
 Zulassung zur Prüfung
@@ -678,21 +682,11 @@ b.
 alle verlangten Arbeiten erfüllt hat und
 c.
 die Fachmaturitätsarbeit mit einer genügenden Note abgeschlossen hat.
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 36.0457
-
-13
-
-643.31
-
+2
 Schülerinnen und Schüler, die aus gesundheitlichen Gründen nicht zu allen
 Prüfungen des Fachmaturitätskurses Pädagogik erscheinen können, haben
 dies umgehend mit einem Arztzeugnis zu belegen. Die Schulleitung legt die
 Termine der Nachholprüfungen fest.
-2
-
 § 37
 Fächer des Fachmaturitätskurses
 1
@@ -733,48 +727,45 @@ Geistes- und Sozialwissenschaften, bestehend aus den Fächern Geschichte und Geo
 3
 Schülerinnen und Schüler, welche in Französisch ein internationales Sprachzertifikat auf der Stufe B2 nach GER (Gemeinsamer Europäischer Referenzrahmen) erworben haben, können sich dieses anrechnen lassen. Die Umrechnung basiert auf dem Schlüssel des Staatssekretariats für Bildung, Forschung
 und Innovation (SBFI) für die Berufsmatur. *
+* Änderungstabellen am Schluss des Erlasses
+
+GS 36.0457
+
+14
+
+643.31
+
 § 39
 Art und Dauer der Prüfungen
 1
 Die Prüfungen finden wie folgt statt:
 a.
 Deutsch
-180 Minuten schriftlich,15 Minuten mündlich;
-b. * Französisch
-120 Minuten schriftlich, 15 Minuten mündlich;
+180 Min. schriftlich,15 Min. mündlich;
+*
+b.
+Französisch
+120 Min. schriftlich, 15 Min. mündlich;
 c. * Mathematik
-120 Minuten schriftlich, 15 Minuten mündlich;
-d. * Naturwissenschaften
-45 Minuten mündlich;
+120 Min. schriftlich, 15 Min. mündlich;
+d. * Naturwissenschaften 45 Min. mündlich:
 1.
 Biologie
-15 Minuten mündlich;
-* Änderungstabellen am Schluss des Erlasses
-
-GS 36.0457
-
-643.31
-
-14
-
-e.
-
+15 Min. mündlich;
 2.
 Chemie
+15 Min. mündlich;
 3.
 Physik
-Geistes- und Sozialwissenschaften
+15 Min. mündlich;
+e.
+Geistes- und Sozialwissenschaften 30 Min. mündlich:
 1.
 Geschichte
+15 Min. mündlich;
 2.
 Geographie
-
-15 Minuten mündlich;
-15 Minuten mündlich
-30 Minuten mündlich;
-15 Minuten mündlich;
-15 Minuten mündlich.
-
+15 Min. mündlich.
 § 40 *
 Prüfungsinhalt
 1
@@ -806,7 +797,16 @@ Aufsicht und Korrektur der schriftlichen Prüfungen
 1
 Die Prüfungen werden unter ständiger Aufsicht von Lehrerinnen und Lehrern
 durchgeführt.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 36.0457
+
+643.31
+
+15
 2
+
 Die von der Examinatorin oder dem Examinatoren korrigierten und beurteilten
 Arbeiten werden mit einem Notenvorschlag der Expertin oder dem Experten
 zur Überprüfung zugestellt.
@@ -817,20 +817,12 @@ Die mündlichen Prüfungen finden in Gruppen von höchstens 4 Schülerinnen
 und Schülern oder einzeln statt.
 2
 Die Expertin oder der Experte protokolliert den Prüfungsverlauf.
-* Änderungstabellen am Schluss des Erlasses
-
-GS 36.0457
-
-643.31
-
-15
-
 § 45
 Prüfungsnoten
 1
 Die Leistungen in den schriftlichen und mündlichen Prüfungen werden in ganzen und halben Noten ausgedrückt.
 2
-Liegt der Mittelwert genau in der Mitte zwischen einer ganzen und einer halb en Note, ist er aufzurunden.
+Liegt der Mittelwert genau in der Mitte zwischen einer ganzen und einer halben Note, ist er aufzurunden.
 § 46 *
 Kontrolle der Noten
 1
@@ -855,22 +847,14 @@ Es wird in jedem einzelnen Fall festgestellt, ob gemäss § 48 das Fachmaturitä
 § 48
 Erteilung des Fachmaturitätszeugnisses
 1
-Das Fachmaturitätszeugnis wird erteilt, wenn die nachfolgenden Bedingungen
-kumulativ erfüllt sind:
+Das Fachmaturitätszeugnis wird erteilt, wenn die nachfolgenden Bedingungen kumulativ erfüllt sind:
 a.
-der Durchschnitt aller 5 Prüfungsnoten und der Fachmaturitätsarbeit min destens 4.0 beträgt;
+der Durchschnitt aller 5 Prüfungsnoten und der Fachmaturitätsarbeit mindestens 4.0 beträgt;
 b.
 höchstens 2 Abschlussnoten ungenügend sind;
 c.
 die Summe der Notenabweichung von 4.0 nach unten nicht mehr als 1.0
 Punkte beträgt.
-2
-Für Schüler und Schülerinnen mit einer Behinderung kann die SLK in Absprache mit der Anerkennungskommission der EDK besondere Regelungen erlassen.
-§ 49
-Wiederholung der Prüfung
-1
-Schüler und Schülerinnen, welche die Prüfung nicht bestanden haben oder
-ausgeschlossen worden sind, können diese einmal wiederholen. Der Fachmaturitätskurs ist dabei vorgängig zu wiederholen.
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -879,14 +863,20 @@ GS 36.0457
 643.31
 
 16
+2
 
+Für Schüler und Schülerinnen mit einer Behinderung kann die SLK in Absprache mit der Anerkennungskommission der EDK besondere Regelungen erlassen.
+§ 49
+Wiederholung der Prüfung
+1
+Schüler und Schülerinnen, welche die Prüfung nicht bestanden haben oder
+ausgeschlossen worden sind, können diese einmal wiederholen. Der Fachmaturitätskurs ist dabei vorgängig zu wiederholen.
+2
 Auf Antrag der Schülerin oder des Schülers werden Fächer mit Note 5 oder
 höher bei der Wiederholung angerechnet. Der Unterricht in diesen abgeschlossenen Fächern entfällt. Die SLK erlässt die entsprechenden Weisungen.
 3
 Auf die Wiederholung der Fachmaturitätsarbeit kann auf Antrag der Schülerin
 oder des Schülers verzichtet werden.
-2
-
 § 50 *
 Nichterteilung des Fachmaturitätszeugnisses
 1
@@ -900,7 +890,7 @@ Die Verordnung vom 11. Mai 20041) über die Abschlussprüfungen der Fachmaturit�
 § 51a * Übergangsbestimmung zur Änderung vom 17. Mai 2011
 1
 Für die Abschlussprüfungen des Schuljahres 2011/2012 gelten die
-§§ 7, 8, 10, 16, 20 und 24 in der Fassung vom 18. Dezember 20072).
+§§ 7, 8, 10, 16, 20 und 24 in der Fassung vom 18. Dezember 2007 2).
 2
 Für Schülerinnen und Schüler, welche die Abschlussprüfung am Ende des
 Schuljahres 2011/2012 nicht bestehen, gelten die Bestimmungen dieser Verordnung gemäss der Änderung vom 17. Mai 20113).
@@ -909,7 +899,7 @@ Inkrafttreten
 1
 Diese Verordnung tritt rückwirkend auf den 1. August 2007 in Kraft.
 
-1) GS 35.137, SGS 643.31
+1) GS 35.137
 2) GS 36.457
 3) GS 37.533
 
@@ -1709,6 +1699,16 @@ eingefügt
 
 GS 2017.018
 
+15.05.2018
+
+01.08.2018
+
+§ 30
+
+aufgehoben
+
+GS 2018.033
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 36.0457
@@ -2344,6 +2344,16 @@ GS 2017.018
 eingefügt
 
 GS 2017.018
+
+§ 30
+
+15.05.2018
+
+01.08.2018
+
+aufgehoben
+
+GS 2018.033
 
 § 30 Abs. 2
 
