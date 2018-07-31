@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "412.105"
 title: "Finanzverordnung zum Volksschulgesetz"
 lang: "de"
-version: "2012-08-01"
-source: "https://www.lexfind.ch/tolv/132055/de"
+version: "2018-08-01"
+source: "https://www.lexfind.ch/tolv/132059/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23511"
 format: "pdf"
 ---
@@ -43,7 +43,7 @@ angestellte
 personen Stellen gemäss Stellenplan besetzen.
 Lehrpersonen
 
-1. 10. 12 - 78
+1. 7. 18 - 101
 
 1
 
@@ -66,16 +66,7 @@ soweit er den Grundlohn der Lehrpersonen auf der Sekundarstufe
 nicht übersteigt,
 b. die zusätzlichen Ausgaben für Fachunterricht, soweit sie pro Jahresstunde 1/28 der Stufe I des Grundlohnes der Lehrpersonen auf
 der Sekundarstufe nicht übersteigen.
-
-Kostenanteil
-für das Fach
-Religion und
-Kultur
-
-§ 14 a.5 1 Der Kanton richtet den Kostenanteil für das Fach Religion und Kultur jeweils am Ende des Kalenderjahres aus.
-2 Bei der Berechnung des Kostenanteils werden die Klassenzahl
-des laufenden Schuljahres zu 3/8 und die Klassenzahl des vorangehenden Schuljahres zu 5/8 berücksichtigt. Stichtag für die Bestimmung der
-Klassenzahlen ist der 15. September.
+§ 14 a.10
 
 Zusätzliche
 Angebote
@@ -101,15 +92,16 @@ Vorsorge und die Versicherung von Lehrpersonen, die vom Volkschulamt bewilligte 
 Durchgangszentren für Asylsuchende unterrichten.9
 2 Der Kanton leistet überdies jährlich pauschale Kostenanteile von
 Fr. 360 pro Schülerin oder Schüler.
+3 Besuchen Schülerinnen oder Schüler aus Durchgangszentren die
+Volksschule, leistet der Kanton jährlich pauschale Kostenanteile von
+Fr. 3300 auf der Kindergartenstufe und Fr. 5700 auf den übrigen Stufen.
+
 2
 
 Finanzverordnung zum Volksschulgesetz
 
 412.105
 
-3 Besuchen Schülerinnen oder Schüler aus Durchgangszentren die
-Volksschule, leistet der Kanton jährlich pauschale Kostenanteile von
-Fr. 3300 auf der Kindergartenstufe und Fr. 5700 auf den übrigen Stufen.
 4 Treten Schülerinnen oder Schüler während eines Schuljahres ein
 oder aus, leistet der Kanton die Kostenanteile anteilmässig.
 
@@ -143,7 +135,11 @@ unzulässig.
 Gemeinde oder von mehr als Fr. 100 000 sind der Bildungsdirektion zu
 melden. In Teilbeträgen ausgerichtete Zuwendungen sind zusammenzuzählen. Die Bildungsdirektion kann Auflagen machen oder die Annahme der Zuwendung untersagen.
 
-1. 10. 12 - 78
+F. Verfahren
+§ 20. 1 Beitragsgesuche sind jeweils bis zum 31. Mai beim Volks- Beitragsgesuche
+schulamt einzureichen.9
+
+1. 7. 18 - 101
 
 3
 
@@ -151,10 +147,6 @@ melden. In Teilbeträgen ausgerichtete Zuwendungen sind zusammenzuzählen. Die B
 
 Finanzverordnung zum Volksschulgesetz
 
-F. Verfahren
-Beitragsgesuche
-
-§ 20. 1 Beitragsgesuche sind jeweils bis zum 31. Mai beim Volksschulamt einzureichen.9
 2 Staatsbeiträge werden gekürzt oder verweigert, wenn das Beitragsgesuch nicht rechtzeitig eingegangen ist.
 3 Die Berechnung der Staatsbeiträge richtet sich nach dem im Zeitpunkt der Zusicherung geltenden Recht.
 
@@ -191,6 +183,8 @@ Kraft seit 1. Januar 2012.
 In Kraft seit 1. Januar 2012.
 9 Fassung gemäss RRB vom 9. Mai 2012 (OS 67, 214; ABl 2012, 1053). In Kraft
 seit 1. August 2012.
+10 Aufgehoben durch RRB vom 22. November 2017 (OS 73, 70; ABl 2017-12-01).
+In Kraft seit 1. August 2018.
 2
 
 4
