@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "333.111"
 title: "Verordnung über die Rechte und Pflichten der Patientinnen und Patienten"
 lang: "de"
-version: "2014-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/333.111/versions/1921/show_as_json"
+version: "2018-08-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/333.111/versions/2632/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1448"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über die Rechte und Pflichten der Patientinnen und Patienten
 
 (Patientenverordnung, PatV)
 
-Vom 11.11.2009 (Stand 01.01.2014)
+Vom 11.11.2009 (Stand 01.08.2018)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -198,7 +198,7 @@ beschliesst:
 
 ###### § 25 Rechtsschutz
 
-<sup>1</sup> Das Daten bearbeitende Spital oder die Daten bearbeitende stationäre Pflegeeinrichtung entscheidet nach allfälligem Schlichtungsverfahren gemäss § 36ff. des Gesetzes über die Information der Öffentlichkeit, den Datenschutz und das Archivwesen (IDAG) vom 24. Oktober 2006[^5] über die Akteneinsicht.
+<sup>1</sup> Das Daten bearbeitende Spital oder die Daten bearbeitende stationäre Pflegeeinrichtung entscheidet über die Akteneinsicht. \*
 
 <sup>2</sup> Gegen die Verfügung gemäss § 38 IDAG kann beim Departement Gesundheit und Soziales Beschwerde erhoben werden.
 
@@ -210,7 +210,7 @@ beschliesst:
 
 ###### § 26 Übergangsbestimmung
 
-<sup>1</sup> Die bei Inkrafttreten dieser Verordnung hängigen Verfahren gemäss den §§ 27 und 28 des Dekrets über die Rechte und Pflichten der Krankenhauspatienten (Patientendekret, PD) vom 21. August 1990[^6] werden nach bisherigem Recht zu Ende geführt.
+<sup>1</sup> Die bei Inkrafttreten dieser Verordnung hängigen Verfahren gemäss den §§ 27 und 28 des Dekrets über die Rechte und Pflichten der Krankenhauspatienten (Patientendekret, PD) vom 21. August 1990[^5] werden nach bisherigem Recht zu Ende geführt.
 
 ###### § 27 Publikation und Inkrafttreten
 
@@ -249,6 +249,7 @@ Dr. Grünenfelder
 | 30.05.2012 | 01.01.2013 | § 21 Abs. 2 | geändert | 2012/6-07 |
 | 30.05.2012 | 01.01.2013 | § 23 Abs. 2 | geändert | 2012/6-07 |
 | 06.11.2013 | 01.01.2014 | § 15 | aufgehoben | 2013/7-25 |
+| 23.05.2018 | 01.08.2018 | § 25 Abs. 1 | geändert | 2018/4-22 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -269,10 +270,10 @@ Dr. Grünenfelder
 | § 19 Abs. 2 | 30.05.2012 | 01.01.2013 | geändert | 2012/6-07 |
 | § 21 Abs. 2 | 30.05.2012 | 01.01.2013 | geändert | 2012/6-07 |
 | § 23 Abs. 2 | 30.05.2012 | 01.01.2013 | geändert | 2012/6-07 |
+| § 25 Abs. 1 | 23.05.2018 | 01.08.2018 | geändert | 2018/4-22 |
 
 [^1]: SAR 271.200
 [^2]: SAR 301.100
 [^3]: SR 210
 [^4]: SR 210
-[^5]: SAR 150.700
-[^6]: AGS Bd. 13 S. 283; aufgehoben (AGS 2009 S. 217)
+[^5]: AGS Bd. 13 S. 283; aufgehoben (AGS 2009 S. 217)
