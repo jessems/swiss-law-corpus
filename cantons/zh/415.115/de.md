@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "415.115"
 title: "Evaluationsreglement der Universität Zürich"
 lang: "de"
-version: "2000-06-01"
-source: "https://zh.odat.ch/cc/415.115-030.html"
+version: "2018-08-01"
+source: "https://zh.odat.ch/cc/415.115-102.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22594"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -12,355 +12,151 @@ license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
 
 Evaluationsreglement der Universität Zürich
 
-(vom 5. Mai 2000)[^1]
+(vom 15. Mai 2018)[^1][^2]
 
-# 1. Teil: Auftrag und Organisation
+Der Universitätsrat beschliesst:
 
-###### § 1 Auftrag
+# A. Allgemeine Bestimmungen
 
-Die Evaluationsstelle hat den Auftrag, die Evaluationen für alle Bereiche der Universität auf allen Ebenen zu organisieren und zu überwachen.
+###### § 1 Evaluationskonzept
 
-Vorbehalten bleibt für die Medizinische Fakultät die Regelung gemäss § 6 Universitätsgesetz[^2].
+<sup>1</sup> Das Evaluationsverfahren bildet zusammen mit den Bereichen Akademische Führung und Lehrevaluation ein integriertes Evaluationskonzept. Dieses ist Teil des Systems zur Strategie- und Qualitätsentwicklung der Universität.
 
-###### § 2 Zweck
+<sup>2</sup> Die Universitätsleitung ist für die Bereiche Akademische Führung und Lehrevaluation zuständig und gewährleistet die Koordination mit dem Evaluationsverfahren.
+
+<sup>3</sup> Der Universitätsrat ist für die Evaluation der Universitätsleitung zuständig.
+
+###### § 2 Zweck der Evaluation
 
 Die Zwecke der Evaluation sind:
 
-- 1. Die Qualität der wissenschaftlichen Arbeit in Forschung, Lehre und Dienstleistung sowie die Qualität der Arbeit in der Leitung und der Verwaltung zu erheben, zu sichern und zu verbessern,
-- 2. Entscheidungshilfen bei der mittel- und langfristigen Planung zu erarbeiten,
-- 3. Rechenschaft abzulegen gegenüber der Öffentlichkeit. Die Evaluation unterstützt und fördert die wissenschaftliche Kreativität und Innovationsbereitschaft.
+- 1. Entscheidungshilfen für die mittel- und langfristige Planung zu erarbeiten,
+- 2. die Qualität der wissenschaftlichen Arbeit in Forschung, Lehre und Dienstleistung sowie die Qualität der Arbeit in der Leitung und der Verwaltung zu erheben und weiter zu entwickeln,
+- 3. Rechenschaft abzulegen gegenüber der Öffentlichkeit.
 
-###### § 3 Leitung
+# B. Organisation
 
-Die Leitung der Evaluationsstelle obliegt einer wissenschaftlich hoch qualifizierten Person.
+###### § 3 Evaluationsstelle
 
-Ernennung und Entlassung sind Sache des Universitätsrats.
+<sup>1</sup> Die Evaluationsstelle organisiert und begleitet die Evaluationen. Sie kann zuhanden der zuständigen Stellen Empfehlungen gemäss § 16 abgeben. Für die Belange der Medizinischen Fakultät bleibt § 6 des Universitätsgesetzes[^3] vorbehalten.
 
-###### § 4 Stellung und Kompetenzen
+<sup>2</sup> Die Evaluationsstelle ist als fachlich unabhängige Organisationseinheit der Universitätsleitung unterstellt. Der Leitung steht ein Stab von Fachleuten sowie administratives Personal zur Verfügung.
 
-Die fachliche Unabhängigkeit der Evaluationsstelle ist gewährleistet.
+<sup>3</sup> Der Universitätsrat ernennt und entlässt die Leiterin oder den Leiter der Evaluationsstelle.
 
-Die Evaluationsstelle ist dem Universitätsrat unterstellt und der Universitätsleitung administrativ zugeordnet. Die Evaluationsstelle erlässt ein Organisationsreglement. Die Universitätsleitung erstellt in Zusammenarbeit mit der Evaluationsstelle einen jährlichen Evaluationsplan.
+<sup>4</sup> Das Organisationsreglement regelt die Einzelheiten.
 
-Organisationsreglement und Evaluationsplan sind dem Universitätsrat zur Genehmigung vorzulegen.
+###### § 4 Evaluationsplanung
 
-Ein Antragsrecht auf Evaluation haben alle universitären Evaluationseinheiten und die Evaluationsstelle.
+<sup>1</sup> Die Universitätsleitung erstellt in Zusammenarbeit mit der Evaluationsstelle und den Fakultätsleitungen einen Rahmenplan sowie eine jährliche Evaluationsplanung. Diese werden dem Universitätsrat jährlich zur Genehmigung vorgelegt.
 
-Auftraggeber für Evaluationen ist der Universitätsrat.
+<sup>2</sup> Der Rahmenplan erstreckt sich über den gesamten Evaluationszyklus und umfasst alle Einheiten der Universität. Die Detailplanung erfolgt rollend und berücksichtigt namentlich die Ergebnisse aus den Bereichen Akademische Führung und Lehrevaluation.
 
-Die Evaluationsstelle gibt Empfehlungen zuhanden der zuständigen Stellen gemäss § 16 ab. Sie trifft keine Entscheidungen.
+<sup>3</sup> Die Einheiten gemäss § 6 können bei der Evaluationsstelle Evaluationen beantragen.
 
-###### § 5 Mittel
+# C. Verfahren
 
-Der Leitung der Evaluationsstelle steht ein Stab von Fachleuten und administratives Personal zur Verfügung.
+###### § 5 Verfahrensstandards
 
-Sie beantragt der Universitätsleitung die für die Erfüllung ihres Auftrags erforderlichen Mittel.
+<sup>1</sup> Das Evaluationsverfahren basiert auf Verständigung zwischen den Beteiligten. Die Stände werden in das Verfahren einbezogen.
 
-# 2. Teil:Verfahrensvorschriften
+<sup>2</sup> Das Verfahren richtet sich nach nationalen und internationalen Evaluationsstandards. Es wird von der Evaluationsstelle laufend weiterentwickelt und regelmässig einer externen Prüfung unterzogen.
 
-###### § 6 Evaluationsverfahren
+###### § 6 Evaluationsgegenstände
 
-Ein Evaluationsverfahren umfasst grundsätzlich eine Selbstevaluation und eine Fremdevaluation, in der Regel durch externe Expertinnen oder Experten.
+<sup>1</sup> Evaluationen beurteilen Einheiten und Tätigkeitsbereiche sowie die betreffenden Strukturen, Prozesse und Ergebnisse. Sie können unter strategischer Perspektive mehrere Einheiten und Tätigkeitsbereiche umfassen.
 
-###### § 7 Verfahrensstandards
+<sup>2</sup> Einheiten sind insbesondere Institute, Seminare, Kliniken, Fakultäten, Dekanate, Universitätsverwaltung und Universitätsleitung sowie Studiengänge, Professuren und Forschungsschwerpunkte.
 
-Das Evaluationsverfahren basiert auf Verständigung zwischen den Beteiligten.
+<sup>3</sup> Tätigkeitsbereiche sind insbesondere Forschung, Lehre und Dienstleistung, Nachwuchsförderung sowie Leitungs- und Verwaltungstätigkeiten.
 
-Die Evaluationsstelle gewährleistet die Einhaltung der Evaluationsstandards der Schweizerischen Evaluationsgesellschaft SEVAL (Meta-Evaluation).
+<sup>4</sup> Die Universitätsleitung oder die Fakultätsleitungen können im Rahmen der Evaluationsplanung weitere Evaluationsgegenstände festlegen.
 
-###### § 8 Evaluationsgegenstände
+###### § 7 Evaluationskriterien
 
-Evaluation beurteilt Strukturen, Prozesse und Ergebnisse der jeweiligen evaluierten Einheiten und Tätigkeiten.
+<sup>1</sup> Oberstes Kriterium aller Evaluationen ist die Qualität.
 
-Mögliche Einheiten, die evaluiert werden, sind insbesondere: Fächer, Studiengänge, Institute, Kliniken, Fakultäten, Universitätsverwaltung und Universitätsleitung.
+<sup>2</sup> Die Universitätsleitung oder die Fakultätsleitungen legen die Evaluationskriterien in Zusammenarbeit mit der Evaluationsstelle und der evaluierten Einheit fest. Die Festlegungen orientieren sich an den strategischen Zielen der Universität und der Fakultäten.
 
-Mögliche Tätigkeitsbereiche, die evaluiert werden, sind insbesondere: Forschung, Lehre und Dienstleistungen, Nachwuchsförderung, Leitungs- und Verwaltungstätigkeiten.
+<sup>3</sup> Die Evaluationen erfolgen aufgrund von qualitativen und quantitativen Indikatoren. Sie sind in ihren Zielsetzungen und Methoden einheits- und tätigkeitsspezifisch.
 
-Die Evaluationsstelle bestimmt sinnvolle Evaluationseinheiten und Tätigkeitsbereiche in Zusammenarbeit mit den betreffenden Fakultäten und Einheiten.
+###### § 8 Evaluationsvereinbarung
 
-###### § 9 Evaluationskriterien
+Die Festlegungen gemäss §§ 6 und 7 werden unter Mitwirkung der Evaluationsstelle in einer Evaluationsvereinbarung festgehalten.
 
-Oberstes Kriterium aller Beurteilung von Einheiten und Tätigkeitsbereichen ist die Qualität.
+###### § 9 Evaluationsrhythmus und -umfang
 
-Die Evaluationsstelle legt die Evaluationskriterien in Zusammenarbeit mit der evaluierten Einheit fest. Grundlage ist der Kriterienkatalog im Anhang zu diesem Reglement.
+<sup>1</sup> Evaluationen werden in regelmässigen Abständen in je zu bestimmenden Einheiten sowie auf Antrag hin durchgeführt.
 
-Die Evaluation erfolgt auf Grund von qualitativen und quantitativen Kriterien.
+<sup>2</sup> Evaluationen umfassen in der Regel alle Tätigkeitsbereiche einer evaluierten Einheit. Es können thematische Schwerpunkte definiert werden.
 
-Evaluation ist in ihren Zielsetzungen und Methoden einheits- und tätigkeitsspezifisch.
+<sup>3</sup> Ergebnisse aus externen Evaluationen und Akkreditierungen, die den Standards gemäss § 5 genügen und die Evaluationsgegenstände gemäss § 6 angemessen prüfen, werden berücksichtigt.
 
-Die Evaluation untersucht auch soziale und kulturelle Aspekte der evaluierten Einheiten und Tätigkeitsbereiche sowie die Situation bezüglich Gleichstellung der Geschlechter.
+###### § 10 Transparenz
 
-###### § 10 Evaluationsrhythmus und -umfang
+<sup>1</sup> Die Evaluationsstelle trifft Vorkehrungen für die Transparenz der Evaluationsvorgänge und ihrer Verarbeitung in Zusammenarbeit mit allen Beteiligten.
 
-Evaluationen werden in regelmässigen Abständen in je zu bestimmenden Einheiten sowie auf Antrag hin durchgeführt.
+<sup>2</sup> Sie informiert alle Beteiligten rechtzeitig über Arbeitsschritte und Ergebnisse.
 
-Evaluationen umfassen in der Regel alle, in jedem Fall aber mehrere Tätigkeitsbereiche einer evaluierten Einheit.
+###### § 11 Information
 
-###### § 11 Verfahrensoptimierung
+Die Universitätsleitung informiert bei Bedarf die Öffentlichkeit in geeigneter Form über die Evaluationsergebnisse.
 
-Die Evaluationsstelle entwickelt und optimiert laufend das Verfahren, das eine sachgemässe, wissenschaftlich verantwortete Evaluation erlaubt.
+# D. Evaluation
 
-###### § 12 Externe Expertinnen und Experten
+###### § 12 Grundsatz
 
-Die evaluierte Einheit schlägt der Evaluationsstelle eine Liste möglicher externer Expertinnen und Experten vor.
+Das Evaluationsverfahren umfasst in der Regel eine Selbstevaluation und eine Evaluation durch externe Expertinnen und Experten.
 
-Die Evaluationsstelle bestimmt die Expertinnen und Experten in Zusammenarbeit mit dem Dekanat oder den Dekanaten, zu denen die evaluierte Einheit gehört, bzw. in Zusammenarbeit mit der Universitätsleitung.
+###### § 13 Selbstevaluation
 
-Hat die Evaluationsstelle begründete Zweifel an der Eignung der vorgeschlagenen Personen, kann sie weitere Nennungen verlangen oder andere Personen berufen.
+<sup>1</sup> Die zu evaluierende Einheit erstellt ein Evaluationsdossier nach standardisierten Kriterien. Sie stützt sich dabei weitgehend auf bestehende Informationen, namentlich den Akademischen Bericht, die Lehrberichte sowie weitere Daten und Informationen der Zentralen Dienste.
 
-###### § 13 Transparenz des Verfahrens
+<sup>2</sup> Die Evaluationsstelle unterstützt die Einheit bei der Erstellung des Dossiers. Sie kann eigene Erhebungen und Analysen durchführen.
 
-Die Evaluationsstelle trifft Vorkehren für die Transparenz der Evaluationsvorgänge und ihrer Verarbeitung in Zusammenarbeit mit allen Beteiligten.
+###### § 14 Evaluation
 
-Sie informiert alle Beteiligten rechtzeitig über Arbeitsschritte und Ergebnisse.
+<sup>1</sup> Die externen Expertinnen und Experten werden auf Antrag der zu evaluierenden Einheit von der Fakultäts- oder Universitätsleitung und im Einvernehmen mit der Evaluationsstelle bestimmt.
 
-###### § 14 Berichte
+<sup>2</sup> Die Expertinnen und Experten verfassen einen Expertenbericht. Sie erhalten für ihre Beurteilung das Evaluationsdossier der Einheit sowie die Berichte zu Erhebungen und Analysen der Evaluationsstelle zur Kenntnis.
 
-Die evaluierte Einheit verfasst einen Bericht über die Ergebnisse der Selbstevaluation. Dieser Bericht steht den externen Expertinnen und Experten bei ihrer Beurteilung zur Verfügung.
+<sup>3</sup> Die Evaluierten können zum Expertenbericht Stellung nehmen.
 
-Die externen Expertinnen und Experten verfassen einen Expertenbericht.
+###### § 15 Auswertung und Empfehlungen
 
-Die Evaluationsstelle wertet beide Berichte aus und erstellt einen Evaluationsbericht mit Befunden und Empfehlungen. Die Evaluierten haben Einsicht in den Expertenbericht und in den Evaluationsbericht und können zu deren Inhalt Stellung nehmen.
+<sup>1</sup> Die Evaluationsstelle wertet die Dokumente aus und erstellt eine Liste mit Empfehlungen.
 
-Die Evaluationsstelle übermittelt den Evaluationsbericht zusammen mit der Stellungnahme der Evaluierten an die zuständigen Stellen gemäss § 16.
+<sup>2</sup> Die Evaluationsstelle übermittelt die Dokumente zusammen mit der Stellungnahme der Evaluierten und der Liste der Empfehlungen an die zuständigen Stellen gemäss § 16.
 
-###### § 15 Information
-
-Der Universitätsrat entscheidet über die Information der Öffentlichkeit.
-
-# 3. Teil: Konsequenzen der Evaluation
+# E. Konsequenzen der Evaluation
 
 ###### § 16 Massnahmen
 
-Die für Massnahmen zuständigen Stellen sind der Universitätsrat, die Universitätsleitung, die Fakultäten und die Institute.
+<sup>1</sup> Der Universitätsrat, die Universitätsleitung, die Fakultäten und die evaluierten Einheiten legen im Rahmen ihrer Zuständigkeit die Massnahmen fest.
 
-Die zur Sicherung und Verbesserung der Qualität zweckmässigen Massnahmen werden auf Grund des Gesamtberichts unter Einbezug der Betroffenen getroffen.
+<sup>2</sup> Die Massnahmen orientieren sich an den Evaluationsberichten sowie der Liste der Empfehlungen und erfolgen unter Einbezug der Betroffenen.
 
-# 4. Teil: Rechtsschutz
+###### § 17 Festlegung und Umsetzung
 
-###### § 17 Anordnungen der Evaluationsstelle
+<sup>1</sup> Die Festlegung der Massnahmen und die Begleitung ihrer Umsetzung erfolgt im Rahmen der Strategie- und Entwicklungsgespräche des Bereichs Akademische Führung.
 
-Die Anordnungen der Evaluationsstelle unterliegen nach Massgabe der Verordnung über Organisation und Verfahren der Rekurskommission der Universität[^3] dem Rekurs an die Rekurskommission der Universität.
+<sup>2</sup> Die Universitätsleitung informiert den Universitätsrat periodisch über die Evaluationsergebnisse, die vereinbarten Massnahmen und deren Umsetzung.
 
-# 5. Teil: Schlussbestimmung
+# F. Rechtsschutz
 
-###### § 18 Inkrafttreten
+###### § 18 Datenschutz
 
-Dieses Reglement tritt auf den 1. Juni 2000 in Kraft.
+<sup>1</sup> Die Evaluationsstelle ist berechtigt, die für die Aufgabenerfüllung gemäss Evaluationsvereinbarung geeigneten und erforderlichen Informationen aus den Datensammlungen der Universität zu bearbeiten, Auskünfte zu verlangen und Befragungen durchzuführen. Die zu evaluierenden Einheiten sind zur Mitwirkung verpflichtet.
 
-# Anhang
+<sup>2</sup> Für die Bearbeitung der Daten gilt das Gesetz über die Information und den Datenschutz vom 12. Februar 2007[^4] sowie die weiterführenden datenschutzrechtlichen Bestimmungen der Universität.
 
-## Kriterienkatalog
+<sup>3</sup> Die Evaluationsstelle regelt in Absprache mit der oder dem Datenschutzdelegierten besondere datenschutzrechtliche Aspekte in einer allgemeinen Dokumentation zum Evaluationsverfahren und veröffentlicht diese auf ihrer Website.
 
-Leitfaden zur Abfassung des Selbstevaluationsberichts einer zu evaluierenden universitären Einheit (mit Schwerpunkt auf den wissenschaftlichen Institutionen)
+###### § 19 Rekurs
 
-## Überblick Allgemeines
+Die Anordnungen der Evaluationsstelle unterliegen dem Rekurs an die Rekurskommission der Zürcher Hochschulen gemäss § 46 des Universitätsgesetzes[^3].
 
-Der Berichtszeitraum umfasst die Zeit X–Y. Die Publikationslisten der Lehrstuhlinhaberinnen und Lehrstuhlinhaber und der Privatdozierenden sollen gesondert als Anhang zum Textteil aufgeführt werden. Ebenfalls in den Anhang zum Bericht aufgenommen werden können einschlägige Reglemente, Strategiepapiere, Verordnungen, kommentierte Vorlesungsverzeichnisse usw.
-
-Der Leitfaden soll ein Hilfsmittel beim Erstellen des Selbstevaluationsberichts sein. Sachlich begründete Abweichungen in Inhalt (Kürzungen, Erweiterungen) und Struktur (Umstellungen) sind möglich.
-
-### 1. Institutsbezogene Aussagen
-
-- Institutsstruktur
-- Allgemeine Statistik
-- Forschung
-- Lehre
-- Nachwuchsförderung
-- Dienstleistung
-- Leitung und Verwaltung
-
-### 2. Kurzporträts der Lehrstühle
-
-- Forschung
-- Lehre
-- Nachwuchsförderung
-- Dienstleistungen/Ämter/Funktionen
-- (Leitung und Verwaltung)
-
-### 3. Kurzporträts der Privatdozierenden
-
-- Forschung
-- Lehre
-- Nachwuchsförderung
-- Dienstleistungen/Ämter/Funktionen
-
-### Hauptteil
-
-### 1. Institutsbezogene Aussagen
-
-  - 1.1 Institutsstruktur
-- Einbettung in übergreifende Einheiten (historisch, organisatorisch)
-- interne Struktur
-  - 1.2 Institutsstatistik
-- Personelle und materielle Ressourcen:
-- nicht akademisches Personal
-- akademisches Personal (Professorinnen und Professoren/ Mittelbau/Lehrbeauftragte/Lektorinnen und Lektoren/ wissenschaftliche Mitarbeitende)
-- Betreuungsverhältnisse (Professorinnen und Professoren/Studierende, Assistierende/Studierende)
-- räumliche Infrastruktur
-- Anzahl und Ausstattung von Laborplätzen
-- Bibliothek: Verfügbarkeit/Zugänglichkeit der einschlägigen wissenschaftlichen Literatur
-- Informationstechnologie: Verfügbarkeit von Rechnern, Zugang zum Internet
-- Studierendenzahlen (HF/NF; Lizenziat)
-- Budget
-- Organigramm
-  - 1.3 Forschung (siehe auch unter 1.5 Nachwuchsförderung)
-- Forschungsziele/mission (Selbstverständnis) des Instituts
-- Blick in die Zukunft: Vision/strategische Pläne
-  - 1.4 Lehre
-  - 1.4.1 Curriculum
-- Aufbau Curriculum
-- explizite Formulierung von Lehrzielen (Ausbildungs- und Qualifikationsziele) für die Studiengänge (HF/NF); Konsens im Lehrkörper über das zu vermittelnde Basiswissen
-- faktische Zielerreichung
-- wissenschaftliche Qualität des Curriculums (Anforderungen für die akademischen Grade gemessen an internationalen Standards für vergleichbare Grade)
-- Stellenwert der Lehre; Verhältnis Lehre/Forschung
-- didaktische Qualität: Ist der Studiengang im Hinblick auf den Stoff didaktisch geeignet aufgebaut?
-- methodische Qualität: Werden mit den gewählten Unterrichtsformen die wissenschaftlichen und didaktischen Ziele erreicht?
-- Wird die nationale und internationale Mobilität der Studierenden durch das Curriculum gefördert oder behindert?
-- Studiendauer
-- Lehr- und Prüfungsbelastung der Dozierenden
-- Prozedere bei der Festlegung des konkreten Lehrangebots: Interne Absprache/Koordination; Integration der Privatdozierenden in die Planung der Lehre
-- Ausmass der Kongruenz der selbst gesetzten Lehrziele und des faktischen Curriculums
-- Organisation des Lehrangebots: Beteiligte Lehrkräfte
-- (Aktualität und Zugänglichkeit der) Studienordnung; hier vielleicht auch Hinweis auf Studienberatungsangebote (Verweis auf Titel 1.8 Interne Qualitätssicherungsmassnahmen)
-- Aussagen zur (regelmässigen/fallweisen) intra- und extrauniversitären Zusammenarbeit im Bereich der Lehre
-- Darstellung der Spezialität/des Profils des Lehrgangs, wie er am Institut existiert, gegenüber den Lehrgängen gleicher Studienrichtung anderer Universitäten (der CH)
-- (Befragung von Neuabsolventinnen und -absolventen sowie Ehemaligen mit Fragebogen zum Curriculum insgesamt)
-  - 1.4.2 Prüfungen
-- Angemessenheit des Inhalts im Hinblick auf den mit der Prüfung verbundenen akademischen Grad oder Status
-- didaktisch-methodische Qualität (Aufbau, Zeitverhältnisse, Prüfungsform)
-- Durchfallquoten (momentan, Trend, im nationalen und internationalen Vergleich)
-- Kongruenz von Lehr- und Prüfungsstoff
-- formelle Information über die Prüfungsanforderungen
-- Möglichkeit von Mobilität/Anrechnung externer Prüfungsleistungen
-  - 1.4.3 Personalmanagement
-- Konzept/Konsens für den Einsatz des wissenschaftlichen Personals in Lehre und Forschung (wer macht warum was)
-- Gewichtung der didaktischen Qualität bei Berufungen
-- Betreuung von Studierenden/Administration von Studien-/ Lehrprozessen
-- Frauenförderung: Konkrete Bemühungen und Resultate (auch Bemühungen, die nicht zum gewünschten Erfolg führten)
-- Personalentwicklungsmassnahmen (ganzes Institut)
-  - 1.4.4 Blick in die Zukunft
-- Anstehende grössere strategische Entscheide/Veränderungen (Rücktritte/Berufungen; Neuausrichtung Lehrstühle; neue Schwerpunkte; mögliche Einführung neuer Studienabschlüsse usw.)
-  - 1.5 Nachwuchsförderung
-- Statistik (z. B. Anzahl Abschlüsse, Durchfall- und Abbrecherquoten, Dauer der Qualifikation)
-- Infrastruktur/Ressourcen, die dem Nachwuchs zur Verfügung stehen
-- Pflichtenhefte/Unterscheidung von Verwaltungsfunktionen und akademischen Funktionen
-- Gibt es eine eigentliche Nachwuchsförderungspolitik (Konzept; Konsens)?
-- Selektionsmechanismen
-- Beschreibung der Situation des Nachwuchses zwischen Lizenziat und Habilitation: Möglichkeit zu strukturiertem Karriereverlauf
-- Möglichkeiten zu Lehrtätigkeit (Lehraufträge):
-- Kriterien/Konzept der Verteilung von Lehraufträgen
-- Statistik der letzten Jahre
-- Einbindung in die Forschung
-- Mobilität während Qualifikation
-- spezifische Förderbemühungen für Frauen/Personen mit Familienpflichten
-- Post-graduate-/Post-doc-Angebot/Forschungskolloquien (gesamtschweizerische Initiativen)
-- weitere Karriere der Habilitierten
-- (Befragung des Mittelbaus/der Personen auf Qualifikationsstellen: nicht Bestandteil des Selbstevaluationsberichts)
-  - 1.6 Dienstleistungen Dienstleistungen umfassen interne und externe Dienstleistungen. Tätigkeiten, die als Dienstleistungen angeboten werden, sind für jeden Bereich durch den Leistungserbringer einzeln zu definieren. Sie umfassen auch nicht gewinnorientierte Leistungen im Bereich des kulturellen Lebens und der Öffentlichkeitsarbeit. Die Evaluation der Dienstleistungen erfolgt je nach Gegebenheiten projektbezogen, d. h. auftragsbezogen (z. B. Spitalbetrieb) oder institutsbezogen (Institut, Labor, Klinik).
-- Ressourcen, die für Dienstleistungen zur Verfügung stehen (Personal, Räume, Infrastruktur)
-- Organisation und Abläufe
-- wissenschaftliche Qualität und Leistungsangebot
-- Wirtschaftlichkeit (Deckungsbeitrag bezogen auf Leistung, Kostenstruktur)
-- Bezug zu Lehre und Forschung (Ausbildungseffekt)
-- (Zufriedenheit der Nachfrager [Kundenbefragung])
-  - 1.7 Leitung und Verwaltung Universitätsleitung und Universitätsverwaltung können nicht strikt getrennt und müssen doch klar unterschieden werden.
-- 1.7.1 Universitätsleitung Im Bereich der Leitung sind nicht die gefällten Entscheide, sondern die Führungsprozesse zu evaluieren. Leitung wird – wie die Verwaltung – bis auf die Ebene Institut evaluiert. Die nachfolgenden Kriterien sind stufengerecht anzuwenden.
-- Sicherstellung der Rechtmässigkeit von Abläufen und Verfahren im Universitätsbetrieb
-- Erlass, Umsetzung und Durchsetzung von Richtlinien
-- Durchsetzen gesellschaftlicher/staatlicher Rahmenbedingungen und Eckwerte
-- zielgerichtete Bewirtschaftung der Ressourcen zu Gunsten einer dynamischen akademischen Entwicklung
-- Planung und finanzielle Führung der Universität
-- Förderung von Schwerpunkten durch gezielten Mitteleinsatz
-- Führen von Berufungsverhandlungen
-- Respektierung der Eigenverantwortung der Universitätsangehörigen, insbesondere der Lehrstuhlinhaberinnen und -inhaber
-- Ermöglichung und Förderung von Initiative und Kreativität auf allen Stufen
-- Entwickeln von Verfahren und Durchsetzung systematischer Leistungsbeurteilungen und -kontrollen
-- Bereitstellung zweckmässiger Instrumente zur Wahrnehmung der Führungsfunktionen; sinnvoller Einsatz dieser Instrumente (administrative Organisation/Entscheidungsfindungs- und Führungsprozesse; Kompetenzverteilung; Informationsflüsse intern (alle Mitarbeitenden) und nach aussen; administrative Belastung des Lehrkörpers)
-- Effizienz und Effektivität der Strukturen und Verfahren, um einerseits den Leistungsauftrag der Universität im Rahmen des Globalbudgets zu erfüllen und die gemeinsame Behandlung inhaltlich-wissenschaftlicher Fragen und Ressourcenprobleme sicherzustellen und um anderseits universitäre Belange wirkungsvoll in die politische Entscheidungsfindung einzubringen
-- Vermittlung zwischen universitären wissenschaftspolitischen und gesellschaftlichen/staatlichen Belangen
-- Vertreten der Belange von Bildung und Wissenschaft gegenüber den politischen Verantwortungsträgern
-  - 1.7.2 Universitätsverwaltung Der Begriff «Verwaltung» meint nicht nur die zentrale Universitätsverwaltung, sondern auch die subsidiären, dezentralen Einheiten auf Fakultäts- und Institutsebene, welche Verwaltungsaufgaben wahrnehmen. Verwaltungsevaluation soll grundsätzlich überall stattfinden, wo verwaltet wird. Die Verwaltung schafft auf allen Stufen die Voraussetzungen dafür, dass die akademischen Tätigkeiten in Forschung, Lehre und Dienstleistungen zweckentsprechend durchgeführt werden können.
-- Bereitstellung und Betrieb der materiellen und finanziellen Ressourcen (Räume, Bibliotheken, technische Hilfsmittel, EDV, Drittmittelverwaltung u. a.)
-- Personalwesen
-- administrative Aufgaben im Zusammenhang mit Vorlesungen und Prüfungen
-- gegenseitige Unterstützung der verschiedenen Verwaltungsbereiche und -stufen
-- Sicherstellen verwaltungsrechtlich und betriebswirtschaftlich korrekter Abläufe
-- Richtlinien zur Sicherstellung der Rechtskonformität und Rechtsgleichheit in den Verfahren, administrative Hilfestellungen
-- Bereitstellung von Dienstleistungen und Beratung: Rechtsdienst, Informatik, Öffentlichkeitsarbeit, Euro-Beratung, Sozialdienste u. a.
-- Eigenverantwortlichkeit und Eigeninitiative der Verwaltung
-- Erfolgt die Verwaltungstätigkeit «unbürokratisch», d. h. reibungslos, ohne unnötigen Aufwand zu verursachen und ohne sich selbst zum Ziel zu machen?
-- Transparenz der Verfahren: Verbindliche und allgemein zugängliche Richtlinien
-- Sind diese Richtlinien geeignet, Effizienz, Effektivität und Flexibilität zu fördern (oder führen sie zu Schwerfälligkeiten oder unerwünschten Zementierungen)?
-- Engagement/«Kultur» der Verwaltung, die akademische Entwicklung in der Verantwortung gegenüber Staat und Gesellschaft zu unterstützen
-- kontinuierliche, institutionalisierte Beurteilung der Verwaltungstätigkeit durch Oberbehörde, Fakultäten, Institute und Studierende
-  - 1.8 Interne (institutionalisierte) Qualitätssicherungsmassnahmen (zum Teil als Bündelung verstreut vorliegender Informationen im Selbstevaluationsbericht)
-- Berufungskriterien/-prozedere
-- Selektion des Nachwuchses
-- Studienberatung
-- Studierendenbegleitung/-betreuung
-- Weiterbildung (alle Mitarbeitenden)
-- regelmässige Mitarbeiterbeurteilungen auf allen Stufen
-- kontinuierliche Bemühungen um Verbesserungen in den Bereichen Forschung, Lehre, Nachwuchsförderung, Dienstleistung, Verwaltung/Führung
-  - 1.9 Résumé: Stärken-Schwächen-Profil des Instituts; spezielle Aufträge an die externen Expertinnen und Experten
-
-### 2. Kurzporträts der Lehrstühle
-
-  - 2.1 Forschung
-  - 2.1.1 Qualitativ
-- Forschungsschwerpunkte des Lehrstuhls: Zentrale Fragestellungen und Ziele
-- nationale/internationale, disziplinäre/inter- und transdisziplinäre, universitäre/ausseruniversitäre Zusammenarbeit/ Projekte (Wissenstransfer)
-- langfristige Grundlagenforschung, Sammlungs- und Arbeitsbereiche
-- Verhältnis F/L
-- Charakterisierung von Leistungen/Ergebnissen der letzten Jahre
-- Einschätzung der Entwicklungsziele und -möglichkeiten (Innovation)
-- Publikationen (u. U. 10 key publications), Kongressvorträge, Herausgeberschaften
-- (inter)nationale Anerkennung durch Ehrungen, Preise, Mitgliedschaften, Einladungen, Rufe, Gutachtertätigkeit und Beratungstätigkeiten
-- Kommunikation mit Wirtschaft und Gesellschaft
-  - 2.1.2 Quantitativ
-- Ressourcen/Ausstattung
-- spezifisches Forschungspersonal
-- spezifische Geräteausstattung
-- Drittmittelzuflüsse (Stellen, Sachmittel, Geräte), deren Quellen (Nationalfonds, Private, Stiftungen, Industrie u. a.) und Formen (Sonderforschungsbereiche)
-- Forschungsstipendien
-- betreute Lizenziats- und Diplomarbeiten
-- Publikationen, einschliesslich selbst erstellter Lehrbücher (Anhang)
-- (Zitationsindex: Bibliometrische Daten müssen in jedem Fall differenziert gewichtet und qualitativ beurteilt werden [beispielsweise: Grund des Zitierens; Zitations-Litaneien; ausführliche Auseinandersetzung; negatives Zitieren; Zitations-Kartelle])
-- (akquirierte Drittmittel: Bei den Drittmitteln darf dem Einzelfall nicht zu viel Gewicht beigemessen werden [Neigungen und Gewohnheiten nationaler und internationaler Forschungsinstitutionen, einzelne Bereiche gegenüber andern zu begünstigen]. Die Aussagekraft wächst mit der Diversifikation akquirierter Mittel.)
-  - 2.2 Lehre
-  - 2.2.1 Allgemein
-- Liste der Veranstaltungen der letzten Jahre geordnet nach Veranstaltungstypen
-- horizontale und vertikale Integration des Lehrangebots ins Seminarcurriculum
-- Gastprofessuren
-  - 2.2.2 Einzelne Lehrveranstaltung
-- (Studierendenbefragung mit Fragebogen [solche Befragungen finden auch ausserhalb der regulären Evaluationen auf freiwilliger Basis statt])
-- inhaltliche und zeitliche Abstimmung mit anderen Lehrveranstaltungen des Curriculums
-- Didaktik (Aufbau und Veranstaltungsplanung)
-- Methodik der Lehr- und Lernformen
-- Vorbereitung der Dozentin/des Dozenten
-- Interaktion mit den Studierenden
-- wissenschaftliche, didaktisch-methodische Qualität der verwendeten Unterrichtsmaterialien
-- Menge und wissenschaftlich-didaktische Qualität der selbst erstellten Unterrichtsmaterialien
-- Betreuung bei schriftlichen Arbeiten oder Referaten)
-- (Möglichkeit zu Feedback/Gespräch über die Befragungsresultate zwischen Lehrperson und Studierenden)
-- Die Resultate der Befragungen werden aggregiert und in die Dokumentation zuhanden der externen Expertinnen und Experten aufgenommen.
-  - 2.3 Nachwuchsförderung
-- Lehrstuhlspezifische Statistik (Promovierende/Promotionen; Habilitierende/Habilitationen)
-- Belastung des Nachwuchses mit Administration
-- Möglichkeit zu eigenem Forschen/Einbindung in die Forschung
-- Möglichkeit zu eigener Lehrtätigkeit
-  - 2.4 Dienstleistungen/Ämter/Funktionen
-
-### 3. Kurzporträts der Privatdozierenden (Lehrbeauftragte und wissenschaftliche Mitarbeitende erscheinen unter 1)
-
-  - 3.1 Stellung der Privatdozierenden am Institut
-  - 3.2 Forschung
-  - 3.2.1 Qualitativ analog 2.1.1
-- 3.2.2 Quantitativ analog 2.1.2
-- 3.3 Lehre analog 2.2
-- 3.4 Nachwuchsförderung analog 2.3
-- 3.5 Dienstleistungen/Ämter/Funktionen
-
-[^1]: OS 56, 218.
-[^2]: 415.11.
-[^3]: 415.111.7.
+[^1]: OS 73, 299; Begründung siehe ABl 2018-06-08.
+[^2]: Inkrafttreten: 1. August 2018.
+[^3]: LS 415.11.
+[^4]: LS 170.4.
