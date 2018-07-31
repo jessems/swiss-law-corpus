@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "150.700"
 title: "Gesetz über die Information der Öffentlichkeit, den Datenschutz und das Archivwesen"
 lang: "de"
-version: "2015-07-01"
-source: "https://www.lexfind.ch/tolv/5055/de"
+version: "2018-08-01"
+source: "https://www.lexfind.ch/tolv/5056/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1371"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Gesetz
 über die Information der Öffentlichkeit, den Datenschutz
 und das Archivwesen (IDAG)
-Vom 24. Oktober 2006 (Stand 1. Juli 2015)
+Vom 24. Oktober 2006 (Stand 1. August 2018)
 
 Der Grosse Rat des Kantons Aargau,
 gestützt auf die §§ 72 Abs. 3 und 78 Abs. 1 der Kantonsverfassung,
@@ -37,10 +37,11 @@ Geltungsbereich
 1
 Dieses Gesetz gilt für alle öffentlichen Organe.
 2
-Für die richterlichen Behörden gilt dieses Gesetz nur, soweit sie Verwaltungsaufgaben erfüllen. Die Justizleitung regelt in einem Reglement die Einsicht in Gerichtsakten abgeschlossener Verfahren bis zur Archivierung. *
+Richterliche Behörden fallen nicht in den Bereich der Aufgaben, Befugnisse und
+Pflichten der beauftragten Person für Öffentlichkeit und Datenschutz gemäss
+den §§ 17b, 17c sowie 31–33. *
 2bis
-Dieses Gesetz findet keine Anwendung auf hängige Verfahren der Zivil-, Strafund Verwaltungsrechtspflege mit Ausnahme von erstinstanzlichen Verfahren vor
-Verwaltungsbehörden. Die Information der Öffentlichkeit zu Verwaltungsbeschwerdeverfahren erfolgt nach den Vorschriften dieses Gesetzes. *
+Die Rechte und Ansprüche der betroffenen Personen während hängigen Verfahren der Zivil-, Straf- und Verwaltungsrechtspflege richten sich nach dem anwendbaren Verfahrensrecht. *
 
 * Änderungstabellen am Schluss des Erlasses
 AGS 2008 S. 47
@@ -50,16 +51,16 @@ AGS 2008 S. 47
 150.700
 3
 
-Dieses Gesetz gilt nicht für öffentliche Organe, soweit sie am wirtschaftlichen
-Wettbewerb teilnehmen und dabei nicht in Erfüllung öffentlicher Aufgaben handeln.
-Die Bestimmungen des Bundesgesetzes über den Datenschutz (DSG) vom 19. Juni
-1992 1) gelten sinngemäss.
+Soweit ein öffentliches Organ am wirtschaftlichen Wettbewerb teilnimmt und dabei privatrechtlich sowie nicht in Erfüllung einer öffentlichen Aufgabe handelt, sind
+auf seine Datenbearbeitungen die Bestimmungen des Bundesgesetzes über den Datenschutz (DSG) vom 19. Juni 1992 1) anwendbar. Die Aufsicht richtet sich
+nach diesem Gesetz. Die Bestimmungen über das Öffentlichkeitsprinzip finden keine Anwendung. *
 4
 Im medizinischen Bereich finden die Bestimmungen zum Öffentlichkeitsprinzip
 subsidiär Anwendung, soweit dies mit der Natur der betroffenen Rechtsverhältnisse
 vereinbar ist.
 § 3
 Begriffe
+1
 Die folgenden Ausdrücke bedeuten
 a)
 Amtliche Dokumente: Ein amtliches Dokument liegt vor, wenn kumulativ
@@ -85,30 +86,15 @@ natürliche und juristische Personen sowie Personengesellschaften des
 Handelsrechts, die öffentliche Aufgaben erfüllen,
 3.
 öffentlich-rechtlich anerkannte kirchliche Körperschaften;
-d)
-Personendaten: Daten, die sich auf eine bestimmte oder bestimmbare Person
-beziehen,
-e)
-Betroffene Person: Natürliche oder juristische Person, über die Personendaten
-bearbeitet werden,
-f)
-Persönlichkeitsprofil: Eine Zusammenstellung von Personendaten, die eine
-Beurteilung wesentlicher Aspekte der Persönlichkeit einer natürlichen Person
-erlaubt,
+d) * Personendaten: Daten, die sich auf eine bestimmte oder bestimmbare natürliche Person beziehen,
+e) * Betroffene Person: Natürliche Person, über die Personendaten bearbeitet werden,
+f) * Profiling: jede Auswertung von Daten, um wesentliche persönliche Merkmale
+zu analysieren oder Entwicklungen vorherzusagen, insbesondere bezüglich
+Arbeitsleistung, wirtschaftliche Lage, Gesundheit, Intimsphäre oder Mobilität.
 g)
 Bearbeiten: Jeder Umgang mit Personendaten, insbesondere das Beschaffen,
 Aufbewahren, Verwenden, Umarbeiten, Bekanntgeben oder Vernichten von
 Personendaten,
-h)
-Bekanntgeben: Das Zugänglichmachen von Personendaten, wie das Einsichtgewähren, Weitergeben oder Veröffentlichen,
-i)
-Datensammlung: Jeder Bestand von Personendaten, der so aufgebaut ist, dass
-die Daten nach der betroffenen Person erschliessbar sind,
-k)
-Besonders schützenswerte Personendaten: Daten, bei denen aufgrund ihrer
-Bedeutung, des Zusammenhangs, Zwecks oder der Art der Bearbeitung, der
-Datenkategorie oder anderer Umstände eine besondere Gefahr einer Persönlichkeitsverletzung besteht,
-1
 
 1)
 
@@ -117,8 +103,17 @@ Datenkategorie oder anderer Umstände eine besondere Gefahr einer Persönlichkei
 SR 235.1
 
 150.700
+h)
+i) *
+k)
+
 l)
 
+Bekanntgeben: Das Zugänglichmachen von Personendaten, wie das Einsichtgewähren, Weitergeben oder Veröffentlichen,
+…
+Besonders schützenswerte Personendaten: Daten, bei denen aufgrund ihrer
+Bedeutung, des Zusammenhangs, Zwecks oder der Art der Bearbeitung, der
+Datenkategorie oder anderer Umstände eine besondere Gefahr einer Persönlichkeitsverletzung besteht,
 Überwiegende Interessen:
 1.
 Als überwiegendes öffentliches Interesse gilt insbesondere die Gewährleistung der freien Meinungs- und Willensbildung der Behörden,
@@ -155,22 +150,24 @@ b)
 überwiegende öffentliche oder private Interessen entgegenstehen.
 § 6
 Amtliche Dokumente mit Personendaten Dritter
+1
 Enthält das amtliche Dokument Personendaten Dritter, sind diese auszusondern
 oder zu anonymisieren.
-2
-Ist dies nicht oder nur mit unverhältnismässigem Aufwand möglich, wird der Zugang zu Personendaten nach den Bestimmungen des § 15 über die Bekanntgabe von
-Personendaten und anderer Erlasse gewährt.
-3
-Die Absätze 1 und 2 gelangen nicht zur Anwendung bei Personendaten, die von
-den Betroffenen selbst öffentlich zugänglich gemacht wurden oder bei denen der
-öffentliche Zugang offensichtlich im Interesse der Betroffenen liegt.
-1
 
 3
 
 150.700
+2
+
+Ist dies nicht oder nur mit unverhältnismässigem Aufwand möglich, wird der Zugang gewährt, soweit ein überwiegendes Interesse an der Bekanntgabe des Dokuments besteht. *
+3
+Die Absätze 1 und 2 gelangen nicht zur Anwendung, wenn *
+a) * die Betroffenen die Personendaten selbst öffentlich zugänglich machen,
+b) * der öffentliche Zugang offensichtlich im Interesse der Betroffenen liegt, oder
+c) * ein überwiegendes Interesse an der Bekanntgabe der Personendaten besteht.
 § 7
 Ausschluss des Zugangs
+1
 Der Zugang zu
 a)
 Protokollen von nicht öffentlichen Sitzungen und
@@ -178,7 +175,6 @@ b)
 amtlichen Dokumenten hängiger Geschäfte, Verfahren oder über Positionen in
 laufenden Vertragsverhandlungen
 ist unabhängig von einer Interessenabwägung ausgeschlossen.
-1
 
 3. Datenschutz
 3.1. Allgemeine Voraussetzungen für die Datenbearbeitung
@@ -196,19 +192,21 @@ d)
 die Einwilligung der betroffenen Person nicht oder nur mit unverhältnismässigem Aufwand erhältlich gemacht werden kann und die Einwilligung aufgrund
 der Umstände vorausgesetzt werden kann.
 2
-Die Bearbeitung von besonders schützenswerten Personendaten ist nur zulässig,
-wenn
+Die Bearbeitung von besonders schützenswerten Personendaten und das Profiling
+sind nur zulässig, wenn *
 a)
 dafür eine gesetzliche Grundlage besteht, oder
-b)
-dies im Einzelfall zur Erfüllung einer klar umschriebenen gesetzlichen Aufgabe erforderlich ist, oder
+b) * dies für die Erfüllung einer klar umschriebenen gesetzlichen Aufgabe erforderlich ist, oder
 c)
 die betroffene Person eingewilligt hat, oder
 d)
 die Einwilligung der betroffenen Person nicht oder nur mit unverhältnismässigem Aufwand erhältlich gemacht werden kann und die Datenbearbeitung ausschliesslich im Interesse der betroffenen Person liegt.
 3
-Birgt die Bearbeitung von Personendaten besondere Risiken für die Persönlichkeitsrechte Betroffener, ist sie vorab der beauftragten Person für Öffentlichkeit und
-Datenschutz zu unterbreiten. § 32 Abs. 3 und 4 gelten sinngemäss.
+…*
+
+4
+
+150.700
 § 9
 Verhältnismässigkeit
 Grundsätzlich ist das Prinzip der Datenvermeidung und Datensparsamkeit zu beachten, insbesondere beim Einsatz von Informatiksystemen.
@@ -219,16 +217,11 @@ Grundsätzlich ist das Prinzip der Datenvermeidung und Datensparsamkeit zu beach
 Korrektheit der Daten
 Personendaten müssen richtig und, soweit es der Zweck des Bearbeitens verlangt,
 vollständig sein.
-
-1
-
-4
-
-150.700
 2
-
 Die Beweislast für die Richtigkeit der Daten trägt das verantwortliche öffentliche
 Organ.
+1
+
 § 11
 Zweckbindung
 1
@@ -244,35 +237,47 @@ Datensicherheit
 1
 Personendaten müssen durch angemessene organisatorische und technische Massnahmen gegen unbefugtes Bearbeiten geschützt werden.
 2
-Der Regierungsrat regelt den Datenschutz bei elektronischer Bearbeitung von Personendaten durch öffentliche Organe mittels Verordnung.
+Das verantwortliche öffentliche Organ ist verpflichtet, den Nachweis zu erbringen,
+dass es die Datenschutzbestimmungen einhält. Der Regierungsrat regelt die Einzelheiten durch Verordnung. *
 
 3.2. Beschaffung und Weitergabe der Daten
 § 13
 Informationspflicht
 1
-Das öffentliche Organ beschafft die Personendaten nach Möglichkeit bei der betroffenen Person selbst. Es weist auf den Zweck der Datenbearbeitung, auf allfällige
-Empfängerinnen oder Empfänger der Personendaten, auf bestehende Auskunftspflichten und die Folgen ihrer Verweigerung hin.
-2
-Werden besonders schützenswerte Personendaten nicht bei der betroffenen Person
-erhoben, ist diese über den Zweck der Datenbearbeitung zu informieren. Ist die Information der betroffenen Person unmöglich, erfordert sie unverhältnismässigen
-Aufwand oder ist die Datenbearbeitung durch ein Gesetz ausdrücklich vorgesehen,
-kann davon abgesehen werden.
-§ 14
-Bekanntgabe an öffentliche Organe
-1
-Personendaten werden unter Vorbehalt besonderer Geheimhaltungsbestimmungen
-inner- und ausserkantonalen öffentlichen Organen im Einzelfall bekannt gegeben,
-wenn die Voraussetzungen der §§ 8 und 9 erfüllt sind.
-2
-Besonders schützenswerte Personendaten dürfen jedoch nur bekannt gegeben werden, wenn ein Gesetz dies ausdrücklich vorsieht.
-3
-Personendaten dürfen ins Ausland bekannt gegeben werden, wenn ein angemessener Schutz der Persönlichkeit betroffener Personen, namentlich durch eine genügende Gesetzgebung, gewährleistet ist.
+Das öffentliche Organ beschafft die Personendaten nach Möglichkeit bei der betroffenen Person selbst. Es informiert diese über jede Beschaffung von Daten. Die
+Informationspflicht gilt auch, wenn die Daten bei Dritten beschafft werden. Die
+Information umfasst insbesondere Angaben über *
+a) * das verantwortliche öffentliche Organ samt Kontaktdaten,
+b) * die bearbeiteten Daten oder die Kategorien der bearbeiteten Daten,
+c) * die Rechtsgrundlage und den Zweck des Bearbeitens,
+d) * die Empfängerinnen oder Empfänger der Daten oder deren Kategorien, falls
+die Daten Dritten bekannt gegeben werden und
+e) * die Rechte der betroffenen Person.
 
 5
 
 150.700
-4
+2
 
+Die Informationspflicht entfällt, wenn *
+a) * die betroffene Person bereits über die Angaben gemäss Absatz 1 verfügt,
+b) * das Bearbeiten der Personendaten gesetzlich ausdrücklich vorgesehen ist oder
+c) * die Information nicht oder nur mit unverhältnismässigem Aufwand möglich
+ist.
+3
+Die Übermittlung der Informationen kann unter denselben Voraussetzungen eingeschränkt werden wie die Auskunft über die eigenen Personendaten (§ 25). *
+§ 14
+Bekanntgabe an öffentliche Organe
+1
+Personendaten können unter Vorbehalt besonderer Geheimhaltungsbestimmungen
+inner- und ausserkantonalen öffentlichen Organen bekannt gegeben werden, wenn *
+a) * die Voraussetzungen gemäss den §§ 8 und 9 erfüllt sind oder
+b) * dies zur Erfüllung einer klar umschriebenen gesetzlichen Aufgabe des datenempfangenden Organs erforderlich ist. Vorbehalten bleiben besondere Geheimhaltungsbestimmungen.
+2
+…*
+3
+Personendaten dürfen ins Ausland bekannt gegeben werden, wenn ein angemessener Schutz der Persönlichkeit betroffener Personen, namentlich durch eine genügende Gesetzgebung, gewährleistet ist.
+4
 Fehlt eine Gesetzgebung, die einen angemessenen Schutz gewährleistet, können
 Personendaten ins Ausland nur bekannt gegeben werden, wenn die Bekanntgabe im
 Einzelfall entweder für die Wahrung eines überwiegenden öffentlichen oder privaten
@@ -301,88 +306,86 @@ Datenbekanntgabe durch die Einwohnerkontrolle; Datensperre
 1
 Die Einwohnerkontrolle kann privaten Dritten im Einzelfall auf Gesuch hin Namen, Vornamen, Alter, Bürgerort und Adresse einer Person weitergeben, wenn diese
 berechtigte Interessen glaubhaft machen.
+6
+
+150.700
 2
+
 Werden diese Personendaten ausschliesslich für ideelle Zwecke verwendet und von
 privaten Dritten nicht weitergegeben, können sie nach bestimmten Kriterien geordnet bekannt gegeben werden.
 3
 Jede Person kann verlangen, dass die sie betreffenden Personendaten nicht an private Dritte weitergegeben werden.
 4
 Die Einwohnerkontrolle stellt das einfache Ausüben dieses Sperrrechts durch geeignete Vorkehren sicher.
-§ 17
-Abrufverfahren
-Personendaten dürfen öffentlichen Organen und Privaten durch ein Abrufverfahren
-zugänglich gemacht werden, wenn dafür eine Rechtsgrundlage besteht.
-2
-Besonders schützenswerte Personendaten dürfen nur durch ein Abrufverfahren
-zugänglich gemacht werden, wenn dies in einem Gesetz ausdrücklich vorgesehen
-ist.
-1
+§ 17 *
 
-6
+…
+
+§ 17a * Datenschutz-Folgenabschätzung
+1
+Führt die vorgesehene Datenbearbeitung voraussichtlich zu einem erhöhten Risiko
+für die Persönlichkeit und die Grundrechte der betroffenen Person, muss das öffentliche Organ vorgängig eine Datenschutz-Folgenabschätzung durchführen.
+2
+Die Datenschutz-Folgenabschätzung umschreibt die geplante Bearbeitung, die
+Risiken für die Persönlichkeit und die Grundrechte der betroffenen Person sowie die
+Massnahmen, die vorgesehen sind, um das Risiko einer Verletzung der Persönlichkeit und der Grundrechte der betroffenen Person zu verringern.
+§ 17b * Vorab-Konsultation
+1
+Das öffentliche Organ gibt der beauftragten Person für Öffentlichkeit und Datenschutz Kenntnis, wenn
+a)
+aus der Datenschutz-Folgenabschätzung hervorgeht, dass die Bearbeitung ein
+erhöhtes Risiko für die Persönlichkeit und die Grundrechte der betroffenen
+Person zur Folge hätte, oder
+b)
+die Form der Bearbeitung insbesondere bei Verwendung neuer Technologien,
+Mechanismen oder Verfahren ein erhöhtes Risiko für die Persönlichkeit und
+die Grundrechte der betroffenen Person zur Folge hätte.
+2
+Die beauftragte Person für Öffentlichkeit und Datenschutz gibt innert zwei Monaten nach Erhalt aller erforderlichen Informationen eine Empfehlung gemäss § 32
+Abs. 3 ab, wenn die geplante Bearbeitung Vorschriften über den Datenschutz verletzen würde. Sie kann die Frist um einen Monat verlängern.
+3
+Die beauftragte Person für Öffentlichkeit und Datenschutz kann auf Antrag des
+verantwortlichen öffentlichen Organs oder von Amtes wegen die versuchsweise
+Durchführung der Datenbearbeitung empfehlen, wenn die praktische Umsetzung
+eine Testphase zwingend erforderlich macht, weil die Erfüllung der Aufgabe
+a)
+technische Neuerungen erfordert, deren Auswirkungen zunächst evaluiert
+werden müssen, oder
+b)
+bedeutende organisatorische oder technische Massnahmen erfordert, deren
+Wirksamkeit zunächst geprüft werden muss, insbesondere die Zusammenarbeit zwischen öffentlichen Organen.
+
+7
 
 150.700
+4
+
+Das verantwortliche öffentliche Organ hat die vorgesehene Datenbearbeitung spätestens zwei Jahre nach der Empfehlung gemäss Absatz 3 erneut zur VorabKonsultation vorzulegen.
+
+§ 17c * Meldungen von Verletzungen der Datensicherheit
+Das öffentliche Organ meldet der beauftragten Person für Öffentlichkeit und Datenschutz unverzüglich eine unbefugte Datenbearbeitung oder den Verlust von Daten, es sei denn, die Verletzung der Datensicherheit führt voraussichtlich nicht zu
+einem Risiko für die Persönlichkeit und die Grundrechte der betroffenen Person.
+2
+Das öffentliche Organ informiert ausserdem die betroffene Person, wenn es zu
+deren Schutz erforderlich ist oder die beauftragte Person für Öffentlichkeit und Datenschutz es verlangt. Die Information kann eingeschränkt oder aufgeschoben werden, wenn überwiegende öffentliche Interessen dies erfordern.
+3
+Die Auftragsbearbeitenden informieren das verantwortliche öffentliche Organ
+unverzüglich über eine unbefugte Datenbearbeitung.
+1
+
 3.3. Besondere Zwecke der Datenbearbeitung
 § 18
 Datenbearbeitung im Auftrag
 Lässt ein öffentliches Organ Personendaten durch Dritte bearbeiten, stellt es den
-Datenschutz durch Vereinbarungen, Auflagen oder in anderer Weise sicher.
+Datenschutz durch Vereinbarungen, Auflagen oder in anderer Weise sicher. Insbesondere dürfen Auftragsdatenbearbeitende Bearbeitungen von Personendaten ohne
+vorgängige schriftliche Zustimmung des öffentlichen Organs keinen weiteren Auftragnehmenden übertragen. *
 2
 Das öffentliche Organ bleibt für die Einhaltung des Datenschutzes verantwortlich.
 Die Rechte der Betroffenen sind ihm gegenüber geltend zu machen.
 1
 
-§ 18a * Automatisierte Bearbeitung von Personendaten im Rahmen von Pilotprojekten
-1
-Der Regierungsrat kann vor Inkrafttreten einer gesetzlichen Grundlage die automatisierte Bearbeitung von besonders schützenswerten Personendaten oder Persönlichkeitsprofilen bewilligen, wenn
-a)
-die Aufgaben, die diese Bearbeitung erforderlich machen, in einem Gesetz
-geregelt sind,
-b)
-die nötigen Massnahmen zur Verhinderung von Persönlichkeitsverletzungen
-getroffen werden,
-c)
-die praktische Umsetzung einer Datenbearbeitung eine Testphase vor dem
-Inkrafttreten des Gesetzes zwingend erfordert, indem die Erfüllung der Aufgabe
-1.
-technische Neuerungen erfordert, deren Auswirkungen zunächst evaluiert werden müssen,
-2.
-bedeutende organisatorische oder technische Massnahmen erfordert, deren Wirksamkeit zunächst geprüft werden muss, insbesondere bei der
-Zusammenarbeit zwischen öffentlichen Organen, oder
-3.
-die Übermittlung von besonders schützenswerten Personendaten oder
-Persönlichkeitsprofilen durch Abrufverfahren erfordert.
-2
-Vor Bewilligungserteilung ist die beabsichtigte automatisierte Bearbeitung von
-Personendaten der beauftragten Person für Öffentlichkeit und Datenschutz zu unterbreiten. § 32 Abs. 3 und 4 gelten sinngemäss.
-3
-Der Regierungsrat informiert vor Bewilligungserteilung die zuständige Kommission des Grossen Rats über die beabsichtigte automatisierte Bearbeitung von besonders schützenswerten Personendaten und setzt sie von der Beurteilung der beauftragten Person für Öffentlichkeit und Datenschutz in Kenntnis.
-4
-Der Regierungsrat regelt insbesondere folgende Modalitäten der automatisierten
-Bearbeitung von Personendaten durch Verordnung:
-a)
-Datenkatalog,
-b)
-Empfängerinnen und Empfänger,
-c)
-Zuständigkeiten und Verantwortlichkeiten,
-d)
-Vorgaben zur Datensicherheit.
-
-7
-
-150.700
-§ 18b * Evaluation
-Das zuständige öffentliche Organ legt dem Regierungsrat und der beauftragten
-Person für Öffentlichkeit und Datenschutz sowie anschliessend der zuständigen
-Kommission des Grossen Rats spätestens zwei Jahre nach Beginn der automatisierten Datenbearbeitung den Evaluationsbericht vor. Es schlägt darin die Fortsetzung
-oder die Einstellung der Datenbearbeitung vor.
-2
-Das Pilotprojekt ist einzustellen, wenn innert fünf Jahren nach dessen Beginn keine
-gesetzliche Grundlage gemäss § 8 Abs. 2 lit. a in Kraft getreten ist. Die beauftragte
-Person für Öffentlichkeit und Datenschutz sowie die zuständige Kommission des
-Grossen Rats sind über die definitive Einstellung zu informieren.
-1
-
+§ 18a * …
+§ 18b * …
 § 19
 Datenbearbeitung für nicht personenbezogene Zwecke
 1
@@ -396,7 +399,11 @@ Empfängerin oder der Empfänger die Personendaten nur mit Zustimmung des
 öffentlichen Organs weitergibt und
 c)
 Ergebnisse so veröffentlicht werden, dass die betroffenen Personen nicht erkennbar sind.
+8
+
+150.700
 2
+
 Nicht erfüllt sein müssen die
 a)
 allgemeinen Voraussetzungen gemäss den §§ 8 und 11,
@@ -413,50 +420,23 @@ Der Umstand der Beobachtung, der Aufzeichnung und die verantwortliche Behörde s
 Werden durch Überwachung erhobene Personendaten einer bestimmten Person
 zugeordnet, ist diese über eine Bearbeitung zu informieren. Vorbehalten bleiben
 abweichende Bestimmungen in anderen Erlassen, namentlich des Straf- und Strafprozessrechts.
-
-8
-
-150.700
 § 21
 Vernichtung; Archivierung
+1
 Werden Personendaten zur Erfüllung der gesetzlichen Aufgabe sowie zu Sicherungs- und Beweiszwecken nicht mehr benötigt, sind sie von der verantwortlichen
 Behörde zu vernichten.
 2
 Vorbehalten bleiben die Bestimmungen über das Archivwesen.
-1
-
-3.4. Register der Datensammlungen
-§ 22
-Registrierpflicht; Registerinhalt
-1
-Jedes öffentliche Organ führt ein Register der von ihm angelegten Personendatensammlungen.
-2
-Das Register enthält für jede Personendatensammlung Angaben über die
-a)
-Rechtsgrundlagen,
-b)
-verantwortlichen Behörden,
-c)
-zugriffsberechtigten Behörden,
-d)
-Art und Zweck der Bearbeitung,
-e)
-Behörden, welche regelmässig die Personendaten liefern,
-f)
-Behörden, welche regelmässig die Personendaten empfangen.
 3
-Nicht in das Register aufgenommen werden Personendatensammlungen, die
-a)
-nicht regelmässig und nicht auf Dauer geführt werden,
-b)
-regelmässig veröffentlicht werden,
-c)
-nur Kopien oder Bearbeitungsmittel sind,
-d)
-ausschliesslich verwaltungsinternen Zwecken dienen und keine Wirkung nach
-aussen entfalten.
+Der Regierungsrat regelt durch Verordnung die Löschfristen und die Massnahmen
+zur regelmässigen Überprüfung, ob die Personendaten noch benötigt werden. *
 4
-Die beauftragte Person für Öffentlichkeit und Datenschutz führt ein zentrales abgekürztes Register der nach Absatz 1 registrierten Personendatensammlungen.
+Die Justizleitung regelt in einem Reglement die Archivierung von Akten der Gerichte und der Schlichtungsbehörden sowie die Aufbewahrungsdauer, die Ablieferung an das Staatsarchiv und deren Vernichtung. *
+
+3.4. … *
+§ 22 *
+
+…
 
 3.5. Auskunfts- und Einsichtsrechte der Betroffenen
 § 23
@@ -466,27 +446,29 @@ Jede Person kann von der verantwortlichen Behörde Auskunft darüber verlangen,
 welche Personendaten über sie in deren Personendatensammlung bearbeitet werden.
 Sie hat die Art der personenbezogenen Personendaten, über die Auskunft erteilt
 werden soll, näher zu bezeichnen.
-2
-Niemand kann zum Voraus auf das Auskunftsrecht verzichten.
-3
-Die betroffene Person erhält auf Verlangen oder anstelle der Auskunft Einsicht in
-ihre Personendaten.
-
 9
 
 150.700
+2
+
+Niemand kann zum Voraus auf das Auskunftsrecht verzichten.
+Die betroffene Person erhält auf Verlangen oder anstelle der Auskunft Einsicht in
+ihre Personendaten.
+3
+
 § 24
 Vorgehen
+1
 Die verantwortliche Behörde muss der betroffenen Person in allgemein verständlicher Form, in der Regel schriftlich, mitteilen:
 a)
 alle über sie in der Personendatensammlung vorhandenen Personendaten,
-b)
-den Zweck und gegebenenfalls die Rechtsgrundlagen des Bearbeitens sowie
-die Kategorien der bearbeiteten Personendaten, die an der Personendatensammlung Beteiligten, die Herkunft der Personendaten und die Empfängerinnen oder Empfänger der Personendaten.
+b) * den Zweck und gegebenenfalls die Rechtsgrundlagen des Bearbeitens, die
+Kategorien der bearbeiteten Personendaten, die Aufbewahrungsdauer der Personendaten oder, falls dies nicht möglich ist, die Kriterien für die Festlegung
+dieser Dauer, die Herkunft der Personendaten und die Empfängerinnen oder
+Empfänger der Personendaten,
+c) * die Rechte der betroffenen Person.
 2
 Für die Auskunfts- und Einsichtsgewährung gilt § 15 Abs. 2 sinngemäss.
-1
-
 § 25
 Einschränkungen
 Auskunft und Einsicht dürfen aufgeschoben, eingeschränkt oder verweigert werden, soweit ein Gesetz oder überwiegende öffentliche oder private Interessen dies
@@ -500,11 +482,11 @@ kein Berufsgeheimnis entgegensteht.
 
 § 26
 Einsicht in Daten Verstorbener
+1
 Auf Verlangen ist Auskunft über die Personendaten Verstorbener zu erteilen, wenn
 die gesuchstellende Person ein Interesse an der Auskunft nachweist und keine überwiegenden öffentlichen oder privaten Interessen, namentlich der Angehörigen der
 verstorbenen Person oder von Dritten, entgegenstehen. Nahe Verwandtschaft, Ehe,
 eheähnliche Lebensgemeinschaft sowie registrierte Partnerschaft mit der verstorbenen Person begründen ein Interesse.
-1
 
 3.6. Weitere Bestimmungen
 § 27
@@ -513,28 +495,27 @@ Die betroffene Person kann vom öffentlichen Organ verlangen, dass es unrichtige
 Personendaten berichtigt, ergänzt oder vernichtet. Wenn sie ein schützenswertes
 Interesse daran hat, kann sie überdies verlangen, dass das öffentliche Organ den
 Entscheid Dritten mitteilt oder veröffentlicht.
-2
-Kann die Behörde die Richtigkeit nicht beweisen, muss sie die Personendaten vernichten. Besteht ein überwiegendes Interesse am Erhalt der Daten, kann die Behörde
-ausnahmsweise einen entsprechenden Vermerk anbringen. Der Regierungsrat regelt
-die Voraussetzungen durch Verordnung
 1
 
 10
 
 150.700
+2
+
+Kann die Behörde die Richtigkeit nicht beweisen, muss sie die Personendaten vernichten. Besteht ein überwiegendes Interesse am Erhalt der Daten, kann die Behörde
+ausnahmsweise einen entsprechenden Vermerk anbringen. Der Regierungsrat regelt
+die Voraussetzungen durch Verordnung
 § 28
 Ansprüche
+1
 Die betroffene Person kann vom öffentlichen Organ verlangen, dass es
-a)
-das widerrechtliche Bearbeiten unterlässt,
+a) * das widerrechtliche Bearbeiten unterlässt, insbesondere dass die widerrechtlich bearbeiteten Personendaten gelöscht werden,
 b)
 die Folgen eines widerrechtlichen Bearbeitens beseitigt,
 c)
 die Widerrechtlichkeit des Bearbeitens feststellt,
 d)
 den Entscheid Dritten mitteilt oder veröffentlicht, wenn sie ein schützenswertes Interesse hat.
-1
-
 § 29
 Verantwortlichkeit
 1
@@ -550,14 +531,17 @@ Datenschutz
 4.1. Beauftragte Person für Öffentlichkeit und Datenschutz
 § 30
 Organisation
-Der Regierungsrat wählt auf die Dauer von 8 Jahren eine Person als Beauftragte
-für Öffentlichkeit und Datenschutz sowie deren Stellvertretung. Die Wiederwahl ist
-zulässig. Die §§ 33–36 des Gesetzes über die Grundzüge des Personalrechts (Personalgesetz, PersG) vom 16. Mai 2000 1) gelten sinngemäss.
-2
-Die beauftragte Person für Öffentlichkeit und Datenschutz erfüllt ihre Aufgaben
-unabhängig. Der Regierungsrat regelt die administrative Zuordnung durch Verordnung.
-3
-Die beauftragte Person für Öffentlichkeit und Datenschutz verfügt über ein Sekretariat und ein eigenes Budget.
+Der Regierungsrat wählt auf die Dauer von 8 Jahren eine in Datenschutzfragen
+ausgewiesene Fachperson als Beauftragte für Öffentlichkeit und Datenschutz sowie
+deren Stellvertretung. Die Wiederwahl ist zulässig. Die §§ 33–36 des Gesetzes über
+die Grundzüge des Personalrechts (Personalgesetz, PersG) vom 16. Mai 2000 1)
+gelten sinngemäss. *
+1bis
+Der Regierungsrat kann die beauftragte Person für Öffentlichkeit und Datenschutz ihres Amtes entheben, wenn sie *
+a)
+vorsätzlich oder grobfahrlässig Amtspflichten schwer verletzt hat, oder
+b)
+die Fähigkeit, das Amt auszuüben, auf Dauer verloren hat.
 1
 
 1)
@@ -567,9 +551,21 @@ SAR 165.100
 11
 
 150.700
+2
 
+Die beauftragte Person für Öffentlichkeit und Datenschutz erfüllt ihre Aufgaben
+unabhängig. Der Regierungsrat regelt die administrative Zuordnung durch Verordnung.
+3
+Die beauftragte Person für Öffentlichkeit und Datenschutz verfügt über ein Sekretariat und ein eigenes Budget.
+4
+Die beauftragte Person für Öffentlichkeit und Datenschutz darf kein anderes öffentliches Amt, keine leitende Funktion in einer politischen Partei und keine andere
+Erwerbstätigkeit ausüben. Der Regierungsrat kann Ausnahmen bewilligen. Versieht
+die beauftragte Person für Öffentlichkeit und Datenschutz ein Teilpensum, darf die
+Bewilligung einer anderen Erwerbstätigkeit nicht verweigert werden, wenn durch
+diese Erwerbstätigkeit die Ausübung der Funktion sowie Unabhängigkeit und Ansehen dieser Stelle nicht beeinträchtigt werden. *
 § 31
 Aufgaben
+1
 Die beauftragte Person für Öffentlichkeit und Datenschutz
 a)
 überwacht die Anwendung der Vorschriften über das Öffentlichkeitsprinzip
@@ -580,16 +576,15 @@ Rechte,
 c)
 nimmt Stellung zu Entwürfen von rechtsetzenden Erlassen und Massnahmen,
 die für das Öffentlichkeitsprinzip und den Datenschutz erheblich sind,
-d)
-vermittelt zwischen Behörden und Privaten und führt gegebenenfalls das
-Schlichtungsverfahren durch.
+d) * vermittelt zwischen Behörden und Privaten,
+e) * sensibilisiert die Bevölkerung, insbesondere schutzbedürftige Personen, in
+Bezug auf den Datenschutz,
+f) * verfolgt die massgeblichen Entwicklungen in den Bereichen Datenschutz und
+Öffentlichkeitsprinzip.
 2
 Die beauftragte Person für Öffentlichkeit und Datenschutz ist kantonales Kontrollorgan im Sinne von Art. 37 Abs. 2 des Bundesgesetzes über den Datenschutz.
-1
-
 § 32
 Befugnisse
-1
 Die beauftragte Person für Öffentlichkeit und Datenschutz wird von Amtes wegen
 oder auf Anzeige hin tätig. Dem verantwortlichen öffentlichen Organ ist von einer
 Anzeige Kenntnis und Gelegenheit zur Stellungnahme zu geben.
@@ -600,25 +595,34 @@ von Personendaten, ungeachtet einer allfälligen Geheimhaltungspflicht, Auskünf
 einzuholen, Akten und Dokumente herauszuverlangen und sich Datenbearbeitungen
 vorführen zu lassen. Die verantwortlichen öffentlichen Organe und Dritte sind zur
 Mitwirkung verpflichtet.
-3
-Stellt die beauftragte Person für Öffentlichkeit und Datenschutz fest, dass Vorschriften über das Öffentlichkeitsprinzip oder über den Datenschutz verletzt werden,
-gibt sie den verantwortlichen öffentlichen Organen eine Empfehlung ab. Die anzeigende Person ist über das Ergebnis der Untersuchung und über den Inhalt einer allfälligen Empfehlung zu informieren.
-4
-Wird die Empfehlung nicht befolgt, kann die beauftragte Person für Öffentlichkeit
-und Datenschutz innert 30 Tagen die Angelegenheit der nächsthöheren Behörde zum
-Entscheid vorlegen. Der Entscheid wird der beauftragten Person und den Betroffenen in einer kostenlosen anfechtbaren Verfügung mitgeteilt.
-5
-Die beauftragte Person für Öffentlichkeit und Datenschutz ist berechtigt, gegen die
-Verfügung nach Absatz 4 sowie gegen einen allfälligen Entscheid der Beschwerdebehörde Beschwerde zu führen.
+1
 
 12
 
 150.700
+3
+
+Stellt die beauftragte Person für Öffentlichkeit und Datenschutz fest, dass Vorschriften über das Öffentlichkeitsprinzip oder über den Datenschutz verletzt werden,
+kann sie den verantwortlichen öffentlichen Organen eine Empfehlung abgeben. Das
+öffentliche Organ hat zu erklären, ob es der Empfehlung folgen wird. *
+3bis
+Wird die Privatsphäre betroffener Personen offensichtlich gefährdet oder verletzt, kann die beauftragte Person vorsorglich verfügen, dass die Datenbearbeitung
+eingeschränkt oder eingestellt wird. Die Beschwerde gegen die vorsorgliche Verfügung hat keine aufschiebende Wirkung. *
+4
+Lehnt das öffentliche Organ die Befolgung der Empfehlung ab oder entspricht es
+dieser nicht, kann die beauftragte Person für Öffentlichkeit und Datenschutz die
+Empfehlung ganz oder teilweise als Verfügung erlassen. *
+5
+Das öffentliche Organ, an welches die Verfügung gerichtet ist, kann sie mit Verwaltungsbeschwerde anfechten. Die beauftragte Person für Öffentlichkeit und Datenschutz ist berechtigt, gegen einen allfälligen Entscheid der Beschwerdebehörde
+Beschwerde beim Verwaltungsgericht zu führen. Der weitere Rechtsweg richtet sich
+nach dem einschlägigen Bundesrecht. *
 § 33
 Pflichten
+1
 Die beauftragte Person für Öffentlichkeit und Datenschutz
-a)
-behandelt Anzeigen und Eingaben von betroffenen Personen und nimmt Beschwerden entgegen,
+a) * behandelt Anzeigen von betroffenen Personen und informiert sie innerhalb
+von höchstens drei Monaten über das Ergebnis der Untersuchung oder den
+Stand der Abklärungen.
 b)
 arbeitet zur Erfüllung der Kontrollaufgaben mit den Datenschutzbehörden der
 anderen Kantone, des Bundes und des Auslandes zusammen,
@@ -629,8 +633,6 @@ Rechenschaft über ihre Tätigkeit ab und berichtet über wichtige Feststellunge
 Die beauftragte Person für Öffentlichkeit und Datenschutz sowie allfällige von ihr
 zur Aufgabenerfüllung beigezogene Dritte unterliegen für Tatsachen, von denen sie
 anlässlich ihrer Tätigkeit Kenntnis erhalten, dem Amtsgeheimnis.
-1
-
 § 34 *
 
 …
@@ -638,35 +640,32 @@ anlässlich ihrer Tätigkeit Kenntnis erhalten, dem Amtsgeheimnis.
 4.2. Verfahren
 § 35
 Gesuch
-Ansprüche nach diesem Gesetz können mündlich oder schriftlich bei der verantwortlichen Behörde geltend gemacht werden. Der Gegenstand des Anspruchs ist
-näher zu bezeichnen.
-1
-
-§ 36
-Rechtliches Gehör
-1
-Zieht die Behörde die teilweise oder vollständige Abweisung des Gesuchs in Betracht, hat sie der gesuchstellenden Person vorgängig Mitteilung zu machen. Diese
-ist berechtigt, innert 20 Tagen die beauftragte Person für Öffentlichkeit und Datenschutz um Schlichtung anzurufen.
-2
-Sind schutzwürdige Interessen Dritter betroffen, ist diesen vor Erlass der Verfügung das rechtliche Gehör zu gewähren.
-§ 37
-Schlichtungsverfahren
-Während der Dauer des Schlichtungsverfahrens steht das Verfahren vor der verantwortlichen Behörde still. Die Akten sind der beauftragten Person für Öffentlichkeit und Datenschutz zur Verfügung zu stellen.
-2
-Kommt eine Schlichtung zustande, gilt das Verfahren als erledigt. Wird keine
-Schlichtung erzielt, gibt die beauftragte Person für Öffentlichkeit und Datenschutz
-eine schriftliche Empfehlung ab.
+Ansprüche gemäss den §§ 5, 23 und 28 können mündlich oder schriftlich bei der
+verantwortlichen Behörde geltend gemacht werden. Der Gegenstand des Anspruchs
+ist näher zu bezeichnen. *
 1
 
 13
 
 150.700
+§ 36
+Rechtliches Gehör
+1
+Zieht die Behörde die teilweise oder vollständige Abweisung des Gesuchs in Betracht, hat sie der gesuchstellenden Person vorgängig Mitteilung zu machen. *
+2
+Sind schutzwürdige Interessen Dritter betroffen, ist diesen vor Erlass der Verfügung das rechtliche Gehör zu gewähren. Zieht das öffentliche Organ in Betracht,
+dem Zugangsgesuch entgegen der eingeholten Stellungnahme zu entsprechen, hat es
+den Drittpersonen vorgängig Mitteilung zu machen. *
+§ 37 *
+
+…
+
 § 38
 Verfügung
-Entspricht die Behörde dem Gesuch nicht vollumfänglich, verlangt es die Gesuchstellerin oder der Gesuchsteller oder werden Dritte mit schutzwürdigen Interessen
-beschwert, erlässt sie eine begründete Verfügung mit Rechtsmittelbelehrung.
 1
-
+Innert 30 Tagen nach Eingang der Mitteilung gemäss § 36 Abs. 1 und 2 können die
+gesuchstellende Person oder die Drittperson beim öffentlichen Organ den Erlass
+einer anfechtbaren Verfügung verlangen. *
 § 39
 Verfahrensgrundsatz; Rechtsschutz
 1
@@ -694,26 +693,22 @@ Die Höhe der Gebühr richtet sich nach dem Dekret über die durch den Staat zu
 beziehenden Gebühren vom 23. November 1977 2); der Regierungsrat regelt die
 Einzelheiten durch Verordnung. Die Gemeinden regeln Gebührenpflicht und -höhe
 selbst.
-4
-Im Schlichtungsverfahren vor der beauftragten Person für Öffentlichkeit und Datenschutz werden keine Verfahrenskosten erhoben und keine Parteikosten ersetzt.
-5
-Im Übrigen gelten die Kostenbestimmungen des Gesetzes über die Verwaltungsrechtspflege (Verwaltungsrechtspflegegesetz, VRPG) vom 9. Juli
-1968 3). *
-
 1)
-
 2)
-3)
 
 14
 
 Heute: Gesetz über die Verwaltungsrechtspflege (Verwaltungsrechtspflegegesetz, VRPG)
 vom 4. Dezember 2007, SAR 271.200
 SAR 661.110
-Heute: Gesetz über die Verwaltungsrechtspflege (Verwaltungsrechtspflegegesetz, VRPG)
-vom 4. Dezember 2007, SAR 271.200
 
 150.700
+4
+
+…*
+Im Übrigen gelten die Kostenbestimmungen des Gesetzes über die Verwaltungsrechtspflege (Verwaltungsrechtspflegegesetz, VRPG) vom 9. Juli 1968 1). *
+5
+
 4.3. Strafbestimmungen
 § 41
 Verwaltungsstrafe
@@ -727,7 +722,7 @@ Höchstbetrag nicht gebunden.
 Strafbar ist die vorsätzliche oder fahrlässige Widerhandlung.
 4
 Im Übrigen gelten die Bestimmungen des Schweizerischen Strafgesetzbuches vom
-21. Dezember 1937 1).
+21. Dezember 1937 2).
 1
 
 § 42
@@ -749,17 +744,21 @@ Staatsarchiv
 Das Staatsarchiv ist als unselbstständige öffentlich-rechtliche Anstalt das zentrale
 Archiv des Kantons und seiner Rechtsvorgänger. Es bewahrt das kulturelle Erbe und
 stellt die dauerhafte Dokumentation für die Bedürfnisse des Kantons, der Öffentlichkeit und der Wissenschaft sicher.
-2
-Das Staatsarchiv sorgt für die fachgerechte Aufbewahrung, Erschliessung und
-Vermittlung der Dokumente. Es berät die öffentlichen Organe in Archivfragen. Kantonale Archive stehen unter Aufsicht des Staatsarchivs.
 
 1)
+2)
 
+Heute: Gesetz über die Verwaltungsrechtspflege (Verwaltungsrechtspflegegesetz, VRPG)
+vom 4. Dezember 2007, SAR 271.200
 SR 311.0
 
 15
 
 150.700
+2
+
+Das Staatsarchiv sorgt für die fachgerechte Aufbewahrung, Erschliessung und
+Vermittlung der Dokumente. Es berät die öffentlichen Organe in Archivfragen. Kantonale Archive stehen unter Aufsicht des Staatsarchivs.
 § 45
 
 Anbietepflicht
@@ -789,9 +788,8 @@ Die im Staatsarchiv aufbewahrten Dokumente sind nach Ablauf einer Schutzfrist
 von 30 Jahren seit ihrer Erstellung der Öffentlichkeit zugänglich zu machen, soweit
 sie nicht bereits vor ihrer Archivierung öffentlich zugänglich waren.
 2
-Dokumente, die besonders schützenswerte Personendaten oder Persönlichkeitsprofile enthalten, dürfen erst 10 Jahre nach dem Tod der Betroffenen öffentlich zugänglich gemacht werden. Ist das Todesdatum nicht bekannt, endet die
-Schutzfrist 100 Jahre nach der Geburt; ist auch dieses Datum nicht bekannt, 80 Jahre
-nach Abschluss der Unterlagen.
+Dokumente, die besonders schützenswerte Personendaten oder Persönlichkeitsprofile enthalten, dürfen erst 10 Jahre nach dem Tod der Betroffenen öffentlich zugänglich gemacht werden. Ist das Todesdatum nicht bekannt, endet die Schutzfrist
+100 Jahre nach der Geburt; ist auch dieses Datum nicht bekannt, 80 Jahre nach Abschluss der Unterlagen.
 3
 Den abliefernden Behörden und Verwaltungsstellen steht generell das Einsichtsrecht am Archivgut zu, wenn sie dieses zur Erfüllung ihrer Aufgaben benötigen oder
 es im Interesse der Betroffenen liegt. Das Archivgut darf dabei nicht mehr verändert
@@ -801,6 +799,10 @@ Einschränkungen
 1
 Das Staatsarchiv kann die Einsichtnahme einschränken, aufschieben oder verweigern, wenn ein besonders schutzwürdiges Interesse vorliegt oder der Schutz der
 Archivalien es erfordert. Für das Verfahren gelten die §§ 35 ff.
+
+16
+
+150.700
 § 48
 Einsichtnahme während der Schutzfrist
 1
@@ -808,11 +810,7 @@ Das Staatsarchiv kann, auf begründetes Gesuch hin, vor Ablauf der Schutzfristen
 die Einsichtnahme in Dokumente bewilligen, wenn überwiegende öffentliche oder
 private Interessen vorliegen. Das öffentliche Organ, das die Unterlage abgeliefert
 hatte, ist vorher anzuhören.
-16
-
-150.700
 2
-
 In Fällen gemäss § 46 Abs. 2 sind die Bestimmungen über den Datenschutz gemäss den §§ 8 ff. zu beachten.
 3
 Zu Forschungs- und statistischen Zwecken kann das Staatsarchiv die Einsichtnahme unter Beachtung von § 19 vor Ablauf der Schutzfristen bewilligen.
@@ -845,15 +843,18 @@ EGGER
 Protokollführer
 SCHMID
 
+17
+
+150.700
 Datum der Veröffentlichung: 27. November 2006
 Ablauf der Referendumsfrist: 26. Februar 2007
 Inkrafttreten: 1. Juli 2008 1)
 
 1)
 
-RRB vom 26. September 2007
+18
 
-17
+RRB vom 26. September 2007
 
 150.700
 
@@ -869,8 +870,58 @@ Beschluss
 05.06.2012
 04.11.2014
 04.11.2014
-
-18
+09.01.2018
+09.01.2018
+09.01.2018
+09.01.2018
+09.01.2018
+09.01.2018
+09.01.2018
+09.01.2018
+09.01.2018
+09.01.2018
+09.01.2018
+09.01.2018
+09.01.2018
+09.01.2018
+09.01.2018
+09.01.2018
+09.01.2018
+09.01.2018
+09.01.2018
+09.01.2018
+09.01.2018
+09.01.2018
+09.01.2018
+09.01.2018
+09.01.2018
+09.01.2018
+09.01.2018
+09.01.2018
+09.01.2018
+09.01.2018
+09.01.2018
+09.01.2018
+09.01.2018
+09.01.2018
+09.01.2018
+09.01.2018
+09.01.2018
+09.01.2018
+09.01.2018
+09.01.2018
+09.01.2018
+09.01.2018
+09.01.2018
+09.01.2018
+09.01.2018
+09.01.2018
+09.01.2018
+09.01.2018
+09.01.2018
+09.01.2018
+09.01.2018
+09.01.2018
 
 Inkrafttreten
 01.01.2011
@@ -883,6 +934,58 @@ Inkrafttreten
 01.08.2013
 01.07.2015
 01.07.2015
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
 
 Element
 § 40 Abs. 5
@@ -895,6 +998,58 @@ Element
 § 34
 § 18a
 § 18b
+§ 2 Abs. 2
+§ 2 Abs. 2bis
+§ 2 Abs. 3
+§ 3 Abs. 1, lit. d)
+§ 3 Abs. 1, lit. e)
+§ 3 Abs. 1, lit. f)
+§ 3 Abs. 1, lit. i)
+§ 6 Abs. 2
+§ 6 Abs. 3
+§ 6 Abs. 3, lit. a)
+§ 6 Abs. 3, lit. b)
+§ 6 Abs. 3, lit. c)
+§ 8 Abs. 2
+§ 8 Abs. 2, lit. b)
+§ 8 Abs. 3
+§ 12 Abs. 2
+§ 13 Abs. 1
+§ 13 Abs. 1, lit. a)
+§ 13 Abs. 1, lit. b)
+§ 13 Abs. 1, lit. c)
+§ 13 Abs. 1, lit. d)
+§ 13 Abs. 1, lit. e)
+§ 13 Abs. 2
+§ 13 Abs. 2, lit. a)
+§ 13 Abs. 2, lit. b)
+§ 13 Abs. 2, lit. c)
+§ 13 Abs. 3
+§ 14 Abs. 1
+§ 14 Abs. 1, lit. a)
+§ 14 Abs. 1, lit. b)
+§ 14 Abs. 2
+§ 17
+§ 17a
+§ 17b
+§ 17c
+§ 18 Abs. 1
+§ 18a
+§ 18b
+§ 21 Abs. 3
+§ 21 Abs. 4
+Titel 3.4.
+§ 22
+§ 24 Abs. 1, lit. b)
+§ 24 Abs. 1, lit. c)
+§ 28 Abs. 1, lit. a)
+§ 30 Abs. 1
+§ 30 Abs. 1bis
+§ 30 Abs. 4
+§ 31 Abs. 1, lit. d)
+§ 31 Abs. 1, lit. e)
+§ 31 Abs. 1, lit. f)
+§ 32 Abs. 3
 
 Änderung
 geändert
@@ -907,6 +1062,58 @@ geändert
 aufgehoben
 eingefügt
 eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+eingefügt
+eingefügt
+aufgehoben
+aufgehoben
+eingefügt
+eingefügt
+eingefügt
+geändert
+aufgehoben
+aufgehoben
+eingefügt
+eingefügt
+aufgehoben
+aufgehoben
+geändert
+eingefügt
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+eingefügt
+eingefügt
+geändert
 
 AGS Fundstelle
 AGS 2010/5-3
@@ -919,41 +1126,483 @@ AGS 2012/5-2
 AGS 2013/1-9
 AGS 2015/3-4
 AGS 2015/3-4
+AGS 2018/4-8
+AGS 2018/4-8
+AGS 2018/4-8
+AGS 2018/4-8
+AGS 2018/4-8
+AGS 2018/4-8
+AGS 2018/4-8
+AGS 2018/4-8
+AGS 2018/4-8
+AGS 2018/4-8
+AGS 2018/4-8
+AGS 2018/4-8
+AGS 2018/4-8
+AGS 2018/4-8
+AGS 2018/4-8
+AGS 2018/4-8
+AGS 2018/4-8
+AGS 2018/4-8
+AGS 2018/4-8
+AGS 2018/4-8
+AGS 2018/4-8
+AGS 2018/4-8
+AGS 2018/4-8
+AGS 2018/4-8
+AGS 2018/4-8
+AGS 2018/4-8
+AGS 2018/4-8
+AGS 2018/4-8
+AGS 2018/4-8
+AGS 2018/4-8
+AGS 2018/4-8
+AGS 2018/4-8
+AGS 2018/4-8
+AGS 2018/4-8
+AGS 2018/4-8
+AGS 2018/4-8
+AGS 2018/4-8
+AGS 2018/4-8
+AGS 2018/4-8
+AGS 2018/4-8
+AGS 2018/4-8
+AGS 2018/4-8
+AGS 2018/4-8
+AGS 2018/4-8
+AGS 2018/4-8
+AGS 2018/4-8
+AGS 2018/4-8
+AGS 2018/4-8
+AGS 2018/4-8
+AGS 2018/4-8
+AGS 2018/4-8
+AGS 2018/4-8
+
+19
+
+150.700
+Beschluss
+09.01.2018
+09.01.2018
+09.01.2018
+09.01.2018
+09.01.2018
+09.01.2018
+09.01.2018
+09.01.2018
+09.01.2018
+09.01.2018
+
+20
+
+Inkrafttreten
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+
+Element
+§ 32 Abs. 3bis
+§ 32 Abs. 4
+§ 32 Abs. 5
+§ 33 Abs. 1, lit. a)
+§ 35 Abs. 1
+§ 36 Abs. 1
+§ 36 Abs. 2
+§ 37
+§ 38 Abs. 1
+§ 40 Abs. 4
+
+Änderung
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+aufgehoben
+
+AGS Fundstelle
+AGS 2018/4-8
+AGS 2018/4-8
+AGS 2018/4-8
+AGS 2018/4-8
+AGS 2018/4-8
+AGS 2018/4-8
+AGS 2018/4-8
+AGS 2018/4-8
+AGS 2018/4-8
+AGS 2018/4-8
 
 150.700
 
 Änderungstabelle - Nach Paragraph
 Element
 § 2 Abs. 2
+§ 2 Abs. 2
 § 2 Abs. 2bis
+§ 2 Abs. 2bis
+§ 2 Abs. 3
+§ 3 Abs. 1, lit. d)
+§ 3 Abs. 1, lit. e)
+§ 3 Abs. 1, lit. f)
+§ 3 Abs. 1, lit. i)
+§ 6 Abs. 2
+§ 6 Abs. 3
+§ 6 Abs. 3, lit. a)
+§ 6 Abs. 3, lit. b)
+§ 6 Abs. 3, lit. c)
+§ 8 Abs. 2
+§ 8 Abs. 2, lit. b)
+§ 8 Abs. 3
+§ 12 Abs. 2
+§ 13 Abs. 1
+§ 13 Abs. 1, lit. a)
+§ 13 Abs. 1, lit. b)
+§ 13 Abs. 1, lit. c)
+§ 13 Abs. 1, lit. d)
+§ 13 Abs. 1, lit. e)
+§ 13 Abs. 2
+§ 13 Abs. 2, lit. a)
+§ 13 Abs. 2, lit. b)
+§ 13 Abs. 2, lit. c)
+§ 13 Abs. 3
+§ 14 Abs. 1
+§ 14 Abs. 1, lit. a)
+§ 14 Abs. 1, lit. b)
+§ 14 Abs. 2
+§ 17
+§ 17a
+§ 17b
+§ 17c
+§ 18 Abs. 1
+§ 18a
 § 18a
 § 18b
+§ 18b
+§ 21 Abs. 3
+§ 21 Abs. 4
+Titel 3.4.
+§ 22
+§ 24 Abs. 1, lit. b)
+§ 24 Abs. 1, lit. c)
+§ 28 Abs. 1, lit. a)
+§ 30 Abs. 1
+§ 30 Abs. 1bis
+§ 30 Abs. 4
+§ 31 Abs. 1, lit. d)
+§ 31 Abs. 1, lit. e)
+§ 31 Abs. 1, lit. f)
+§ 32 Abs. 3
+§ 32 Abs. 3bis
+§ 32 Abs. 4
+§ 32 Abs. 5
+§ 33 Abs. 1, lit. a)
 § 34
+§ 35 Abs. 1
+
+Beschluss
+06.12.2011
+09.01.2018
+06.12.2011
+09.01.2018
+09.01.2018
+09.01.2018
+09.01.2018
+09.01.2018
+09.01.2018
+09.01.2018
+09.01.2018
+09.01.2018
+09.01.2018
+09.01.2018
+09.01.2018
+09.01.2018
+09.01.2018
+09.01.2018
+09.01.2018
+09.01.2018
+09.01.2018
+09.01.2018
+09.01.2018
+09.01.2018
+09.01.2018
+09.01.2018
+09.01.2018
+09.01.2018
+09.01.2018
+09.01.2018
+09.01.2018
+09.01.2018
+09.01.2018
+09.01.2018
+09.01.2018
+09.01.2018
+09.01.2018
+09.01.2018
+04.11.2014
+09.01.2018
+04.11.2014
+09.01.2018
+09.01.2018
+09.01.2018
+09.01.2018
+09.01.2018
+09.01.2018
+09.01.2018
+09.01.2018
+09.01.2018
+09.01.2018
+09.01.2018
+09.01.2018
+09.01.2018
+09.01.2018
+09.01.2018
+09.01.2018
+09.01.2018
+09.01.2018
+09.01.2018
+05.06.2012
+09.01.2018
+
+Inkrafttreten
+01.01.2013
+01.08.2018
+01.01.2013
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.07.2015
+01.08.2018
+01.07.2015
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2013
+01.08.2018
+
+Änderung
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+eingefügt
+eingefügt
+aufgehoben
+aufgehoben
+eingefügt
+eingefügt
+eingefügt
+geändert
+eingefügt
+aufgehoben
+eingefügt
+aufgehoben
+eingefügt
+eingefügt
+aufgehoben
+aufgehoben
+geändert
+eingefügt
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+eingefügt
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+
+AGS Fundstelle
+AGS 2012/5-2
+AGS 2018/4-8
+AGS 2012/5-2
+AGS 2018/4-8
+AGS 2018/4-8
+AGS 2018/4-8
+AGS 2018/4-8
+AGS 2018/4-8
+AGS 2018/4-8
+AGS 2018/4-8
+AGS 2018/4-8
+AGS 2018/4-8
+AGS 2018/4-8
+AGS 2018/4-8
+AGS 2018/4-8
+AGS 2018/4-8
+AGS 2018/4-8
+AGS 2018/4-8
+AGS 2018/4-8
+AGS 2018/4-8
+AGS 2018/4-8
+AGS 2018/4-8
+AGS 2018/4-8
+AGS 2018/4-8
+AGS 2018/4-8
+AGS 2018/4-8
+AGS 2018/4-8
+AGS 2018/4-8
+AGS 2018/4-8
+AGS 2018/4-8
+AGS 2018/4-8
+AGS 2018/4-8
+AGS 2018/4-8
+AGS 2018/4-8
+AGS 2018/4-8
+AGS 2018/4-8
+AGS 2018/4-8
+AGS 2018/4-8
+AGS 2015/3-4
+AGS 2018/4-8
+AGS 2015/3-4
+AGS 2018/4-8
+AGS 2018/4-8
+AGS 2018/4-8
+AGS 2018/4-8
+AGS 2018/4-8
+AGS 2018/4-8
+AGS 2018/4-8
+AGS 2018/4-8
+AGS 2018/4-8
+AGS 2018/4-8
+AGS 2018/4-8
+AGS 2018/4-8
+AGS 2018/4-8
+AGS 2018/4-8
+AGS 2018/4-8
+AGS 2018/4-8
+AGS 2018/4-8
+AGS 2018/4-8
+AGS 2018/4-8
+AGS 2013/1-9
+AGS 2018/4-8
+
+21
+
+150.700
+Element
+§ 36 Abs. 1
+§ 36 Abs. 2
+§ 37
+§ 38 Abs. 1
 § 39 Abs. 3
+§ 40 Abs. 4
 § 40 Abs. 5
 § 42 Abs. 1
 § 45 Abs. 1
 § 45 Abs. 1, lit. c)
 
+22
+
 Beschluss
+09.01.2018
+09.01.2018
+09.01.2018
+09.01.2018
 06.12.2011
-06.12.2011
-04.11.2014
-04.11.2014
-05.06.2012
-06.12.2011
+09.01.2018
 16.03.2010
 16.03.2010
 16.03.2010
 16.03.2010
 
 Inkrafttreten
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
 01.01.2013
-01.01.2013
-01.07.2015
-01.07.2015
-01.08.2013
-01.01.2013
+01.08.2018
 01.01.2011
 01.01.2011
 01.01.2011
@@ -961,26 +1610,24 @@ Inkrafttreten
 
 Änderung
 geändert
-eingefügt
-eingefügt
-eingefügt
+geändert
 aufgehoben
 geändert
+geändert
+aufgehoben
 geändert
 geändert
 geändert
 geändert
 
 AGS Fundstelle
+AGS 2018/4-8
+AGS 2018/4-8
+AGS 2018/4-8
+AGS 2018/4-8
 AGS 2012/5-2
-AGS 2012/5-2
-AGS 2015/3-4
-AGS 2015/3-4
-AGS 2013/1-9
-AGS 2012/5-2
+AGS 2018/4-8
 AGS 2010/5-3
 AGS 2010/5-3
 AGS 2010/5-3
 AGS 2010/5-3
-
-19
