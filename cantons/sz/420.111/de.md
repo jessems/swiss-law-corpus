@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "420.111"
 title: "Energieverordnung"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/84884/de"
+version: "2018-08-01"
+source: "https://www.lexfind.ch/tolv/84890/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17204"
 format: "pdf-layout"
 ---
@@ -272,9 +272,7 @@ Grossverbraucher, die Zielvereinbarungen gemäss § 9 des Gesetzes abschliessen 
 
 ###### § 32[^5] Beitragsberechtigung – a) Gebäudehülle und erneuerbare Energien
 
-<sup>1</sup> Beitragsberechtigt sind Sanierungen mit Einzelmassnahmen (HFM 2015, M-01 bis M-08) sowie umfassende Gesamtsanierungen ohne Etappierung (HFM 2015, M-12) gemäss Anhang 11.
-
-<sup>2</sup> Für Sanierungen mit Einzelmassnahmen (HFM 2015, M-02 bis M-08) stehen höchstens 15% der jährlichen Mittel zur Verfügung.
+Beitragsberechtigt sind Sanierungen mit Einzelmassnahmen (HFM 2015, M-01 bis M-08) sowie umfassende Gesamtsanierungen ohne Etappierung (HFM 2015, M-12) gemäss Anhang 11.
 
 ###### § 33[^6] b) Energieberatung
 
@@ -321,8 +319,7 @@ Als massgebenden Stand der Technik gelten:
 | SIA-Norm 380/1 | Thermische Energie im Hochbau | Ausgabe 2009 |
 | SIA-Norm 382/1 | Lüftungs- und Klimaanlagen – Allgemeine Grundlagen und Anforderungen | Ausgabe 2007 |
 | SIA-Norm 384/1 | Heizungsanlagen in Gebäuden – Grundlagen und Anforderungen | Ausgabe 2009 |
-| SIA-Norm 384.201 | Heizungsanlagen in Gebäuden – | Ausgabe 2003 |
-|  | Verfahren zur Berechnung der Norm-Heizlast |  |
+| SIA-Norm 384.201 | Heizungsanlagen in Gebäuden – Verfahren zur Berechnung der Norm-Heizlast | Ausgabe 2003 |
 | SIA-Merkblatt 2024 | Standard-Nutzungsbedingungen für Energie- und Gebäudetechnik | Ausgabe 2007 |
 | SIA-Merkblatt 2028 | Klimadaten für Bauphysik, Energie- und Gebäudetechnik | Ausgabe 2009 |
 
@@ -511,9 +508,7 @@ UR-Werte für erdverlegte Leitungen gemäss § 19 Abs. 2
 |---|---|
 | 3/4’’ | 1’’ 5/4’’ 1,5’’ 2’’ 2,5’’ 3’’ 4’’ 5’’ 6’’ 7’’ 8’’ |
 
-Für starre Rohre [W/mK] 0,14 0,17 0,18 0,21 0,22 0,25 0,27 0,28 0,31 0,34 0,36 0,37
-
-Für flexible Rohre sowie Doppelrohre [W/mK] 0,16 0,18 0,18 0,24 0,27 0,27 0,28 0,31 0,34 0,36 0,38 0,40
+Für starre Rohre [W/mK] 0,14 0,17 0,18 0,21 0,22 0,25 0,27 0,28 0,31 0,34 0,36 0,37 Für flexible Rohre sowie Doppelrohre [W/mK] 0,16 0,18 0,18 0,24 0,27 0,27 0,28 0,31 0,34 0,36 0,38 0,40
 
 # Anhang 10
 
@@ -557,14 +552,14 @@ Beitrag an die Energieberatung mit Bericht und Begehung vor Ort
 |---|---|
 | für alle anderen Gebäudekategorien | Fr. 1100.-- |
 
-[^1]: GS 22-94 mit Änderung vom 7. Dezember 2010 (GS 22-128), vom 20. Dezember 2016 (GS 24-94) und vom 12. Dezember 2017 (GS 25-14).
+[^1]: GS 22-94 mit Änderung vom 7. Dezember 2010 (GS 22-128), vom 20. Dezember 2016 (GS 24-94), vom 12. Dezember 2017 (GS 25-14) und vom 3. Juli 2018 (GS 25-27).
 [^2]: SRSZ 420.100.
 [^3]: Abs. 2, 3 und 4 in der Fassung vom und Abs. 5 aufgehoben am 20. Dezember 2016.
 [^4]: Überschrift, Abs. 2 in der Fassung vom und Abs. 3 neu eingefügt am 20. Dezember 2016, bisheriger Abs. 3 wird zu Abs. 4.
-[^5]: Überschrift, Abs. 1 und 2 in der Fassung vom 12. Dezember 2017.
+[^5]: Überschrift und Abs. 1 in der Fassung vom 12. Dezember 2017; Abs. 2 aufgehoben am 3. Juli 2018.
 [^6]: Fassung vom 20. Dezember 2016.
 [^7]: Abs. 1 und 3 in der Fassung vom 20. Dezember 2016; Abs. 2 in der Fassung vom 12. Dezember 2017.
 [^8]: SRSZ 420.111.
-[^9]: Abl 2010 443; Änderungen vom 7. Dezember 2010 am 1. Januar 2011 (Abl 2010 2720), vom 20. Dezember 2016 am 1. Januar 2017 (Abl 2016 3011) und vom 12. Dezember 2017 am 1. Januar 2018 (Abl 2017 2852) in Kraft getreten.
+[^9]: Abl 2010 443; Änderungen vom 7. Dezember 2010 am 1. Januar 2011 (Abl 2010 2720), vom 20. Dezember 2016 am 1. Januar 2017 (Abl 2016 3011), vom 12. Dezember 2017 am 1. Januar 2018 (Abl 2017 2852) und vom 3. Juli 2018 am 1. August 2018 (Abl 2018 1619) in Kraft getreten.
 [^10]: Fassung vom 12. Dezember 2017.
 [^11]: Fassung vom 12. Dezember 2017.
