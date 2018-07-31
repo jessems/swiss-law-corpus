@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "516c"
 title: "Studienreglement über die Ausbildung der Pädagogischen Hochschule Luzern im Bereich der Berufsbildung"
 lang: "de"
-version: "2014-08-01"
-source: "https://www.lexfind.ch/tolv/62708/de"
+version: "2018-08-01"
+source: "https://www.lexfind.ch/tolv/184876/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11875"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Studienreglement
 über die Ausbildung der Pädagogischen Hochschule
 Luzern im Bereich der Berufsbildung
 (PH-Berufsbildungsreglement)
-vom 14. Februar 2014 (Stand 1. August 2014)
+vom 14. Februar 2014 (Stand 1. August 2018)
 
 Der Rektor der Pädagogischen Hochschule Luzern,
 gestützt auf Artikel 9 Absatz 2h des Statuts der Pädagogischen Hochschule Luzern (PHStatut) vom 20. September 20131,
@@ -39,6 +39,12 @@ die Aufgaben der für den Studiengang zuständigen Organe,
 c.
 das Disziplinarwesen.
 
+Art. 2
+
+Studiengänge
+Die PH Luzern bietet Diplom- und Zertifikatsstudiengänge an. Die Studiengänge richten sich nach den massgebenden Bundeserlassen2 und den massgebenden Rahmenlehrplänen3, sofern diese im Folgenden nicht ergänzt werden.
+1
+
 1
 
 *
@@ -49,17 +55,9 @@ Siehe Tabellen mit Änderungsinformationen am Schluss des Erlasses.
 G 2014 168
 
 2
-
-Nr. 516c
-
-Art. 2
-
-Studiengänge
-Die PH Luzern bietet Diplom- und Zertifikatsstudiengänge an. Die Studiengänge richten sich nach den massgebenden Bundeserlassen2 und den massgebenden Rahmenlehrplänen3, sofern diese im Folgenden nicht ergänzt werden.
-1
-
 2
 
+Nr. 516c
 Die Studiengänge sind in Module gegliedert.
 
 3
@@ -95,6 +93,14 @@ Grundsätze
 Die Aufnahme in einen Studiengang der PH Luzern richtet sich nach den massgebenden Bundeserlassen, sofern diese in den Ausführungsbestimmungen nicht ergänzt werden.
 1
 
+Art. 4a *
+
+Persönliche Voraussetzungen für die Aufnahme
+Bewerberinnen und Bewerber müssen für die Aufnahme in einen Studiengang der PH
+Luzern die persönlichen Voraussetzungen, die für die Ausübung des Lehrberufs relevant
+sind, erfüllen.
+1
+
 2
 
 3
@@ -108,6 +114,15 @@ Rahmenlehrpläne für Berufsbildungsverantwortliche des Bundesamtes für Berufsb
 Nr. 516c
 
 3
+
+2
+
+Für die Abklärung der persönlichen Voraussetzungen der Bewerberinnen und Bewerber
+kann ein aktueller Auszug aus dem Strafregister verlangt werden. Bei Wohnsitz im Ausland ist eine gleichwertige Urkunde vorzulegen. Die Rektorin oder der Rektor kann von
+den Bewerberinnen und Bewerbern zusätzliche Auskünfte und Unterlagen verlangen.
+3
+
+Die Aufnahme in einen Studiengang der PH Luzern wird verweigert, wenn die persönlichen Voraussetzungen fehlen.
 
 Art. 5
 
@@ -168,6 +183,10 @@ der Präsenzpflicht bewilligen, wenn wichtige Gründe vorliegen.
 
 Das Nähere wird in den Ausführungsbestimmungen festgelegt.
 
+4
+
+Nr. 516c
+
 Art. 9
 
 Wiederholung
@@ -180,10 +199,6 @@ das ganze Modul wiederholen.
 
 Ein Modul kann einmal wiederholt werden. Studierende, welche ein Modul auch im
 Rahmen der Wiederholung nicht bestehen, können das Studium nicht weiterführen.
-
-4
-
-Nr. 516c
 
 3 Abschluss des Studiums
 Art. 10
@@ -227,6 +242,11 @@ der PH Luzern und die damit verbundene Lehrbefähigung.
 Die Diplom- oder Zertifikatsurkunde wird von der Rektorin oder vom Rektor unterzeichnet. Sind andere anerkannte Hochschulen oder Bildungsinstitutionen an der Organisation und Durchführung eines Studiengangs beteiligt, kann ein gemeinsames Diplom
 oder Zertifikat ausgestellt werden. Es wird von der Rektorin oder vom Rektor der PH
 Luzern sowie von den zuständigen Organen der beteiligten Hochschulen oder Bildungsinstitutionen unterzeichnet.
+
+Nr. 516c
+
+5
+
 3
 
 Der mit dem Diplom oder Zertifikat verliehene Titel richtet sich nach den massgebenden Vorgaben des Bundes.4
@@ -238,13 +258,6 @@ ein Diplom- oder Zertifikatszusatz, welcher den absolvierten Studiengang und die
 Ausbildungsziele näher beschreibt, sowie
 b.
 ein Diplom- oder Zertifikatszusatz, welcher die Lern- und Leistungsdokumentation enthält.
-4
-
-Merkblatt Diplome von anerkannten Bildungsgängen des Bundesamtes für Berufsbildung und Technologie (BBT)
-
-Nr. 516c
-
-5
 
 4 Organe
 Art. 14
@@ -290,6 +303,14 @@ Dozentinnen und Dozenten sowie Fachexpertinnen und Fachexperten
 Die Dozentinnen oder Dozenten beurteilen die von den Studierenden erbrachten Leistungsnachweise.
 1
 
+4
+
+Merkblatt Diplome von anerkannten Bildungsgängen des Bundesamtes für Berufsbildung und Technologie (BBT)
+
+6
+
+Nr. 516c
+
 2
 
 In den Ausführungsbestimmungen wird festgelegt, ob die Studiengangsleiterin oder der
@@ -306,10 +327,6 @@ Art. 19
 
 Disziplinartatbestände
 Die Studierenden haben sich an die Hausordnung zu halten.
-
-6
-
-Nr. 516c
 
 2
 
@@ -350,6 +367,10 @@ das rechtliche Gehör zu gewähren.
 Art und Dauer der Disziplinarmassnahme richtet sich nach der Bedeutung der beeinträchtigten oder gefährdeten Interessen der PH Luzern sowie nach dem Verschulden, den
 Beweggründen und dem bisherigen Verhalten der oder des Studierenden.
 
+Nr. 516c
+
+7
+
 Art. 21
 
 Disziplinarkompetenz
@@ -370,10 +391,6 @@ kann oder wer einen Leistungsnachweis aus wichtigen Gründen nicht antreten oder
 vollenden kann, hat das zuständige Organ umgehend zu informieren und gegebenenfalls
 ein Arztzeugnis beizubringen.
 1
-
-Nr. 516c
-
-7
 
 2
 
@@ -407,6 +424,14 @@ Die Beschwerdefrist beträgt 20 Tage.
 Die Rechtsmittelbefugnis gegen Entscheide über das Bestehen von Modulen, welche
 die PH Luzern für andere Bildungsinstitutionen zuhanden der Gesamtausbildung durchführt, richtet sich nach den massgebenden Bestimmungen der jeweiligen Bildungsinstitution.
 
+5
+
+SRL Nr. 40
+
+8
+
+Nr. 516c
+
 Art. 25
 
 Übergangsbestimmung
@@ -430,50 +455,58 @@ Das Berufsbildungsreglement tritt am 1. August 2014 in Kraft. Es ist durch das B
 
 2
 
-5
 6
 
 Das Berufsbildungsreglement ist zu veröffentlichen.
 
-SRL Nr. 40
 Vom Bildungs- und Kulturdepartement des Kantons Luzern genehmigt am 21. Februar 2014.
-
-8
-
-Nr. 516c
-
-Änderungstabelle - nach Paragraf
-Element
-Erlass
-
-Beschlussdatum
-14.02.2014
-
-Inkrafttreten
-01.08.2014
-
-Änderung
-Erstfassung
-
-Fundstelle G
-G 2014 168
 
 Nr. 516c
 
 9
 
-Änderungstabelle - nach Beschlussdatum
+Änderungstabelle - nach Paragraf
+Element
+Erlass
+Art. 4a
+
 Beschlussdatum
 14.02.2014
+30.05.2018
 
 Inkrafttreten
 01.08.2014
-
-Element
-Erlass
+01.08.2018
 
 Änderung
 Erstfassung
+eingefügt
 
 Fundstelle G
 G 2014 168
+G 2018-041
+
+10
+
+Nr. 516c
+
+Änderungstabelle - nach Beschlussdatum
+Beschlussdatum
+14.02.2014
+30.05.2018
+
+Inkrafttreten
+01.08.2014
+01.08.2018
+
+Element
+Erlass
+Art. 4a
+
+Änderung
+Erstfassung
+eingefügt
+
+Fundstelle G
+G 2014 168
+G 2018-041
