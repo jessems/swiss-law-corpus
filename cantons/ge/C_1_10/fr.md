@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 1 10"
 title: "Loi sur l’instruction publique"
 lang: "fr"
-version: "2018-05-19"
-source: "https://www.lexfind.ch/tolv/174477/fr"
+version: "2018-08-01"
+source: "https://www.lexfind.ch/tolv/174478/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31331"
 format: "pdf"
 ---
@@ -100,7 +100,7 @@ Art. 8 Compétences des communes concernant le degré primaire
 2 Les communes fournissent les bâtiments, les terrains accessoires et le mobilier nécessaires à l’enseignement régulier et spécialisé, y compris celui de l’éducation physique et du
 sport, pour tous les élèves du degré primaire. Sur demande du département, et après concertation, les communes ou groupements de communes mettent également à disposition des
 
-locaux pour le service dentaire scolaire.(5)
+locaux pour le service dentaire scolaire.(6)
 3 L’emplacement, les plans et le mobilier doivent être approuvés par le département.
 4 Une allocation peut être accordée aux communes pour l’achat des terrains et pour la construction des bâtiments.
 5 Les frais d’entretien de l’immeuble et du mobilier, la conciergerie, les travaux de nettoyage, le chauffage et l’éclairage des écoles sont à la charge des communes où se trouvent les
@@ -274,7 +274,7 @@ c) la prise en charge en structure de jour ou à caractère résidentiel dans un
 moyens entre leur domicile et l’établissement scolaire et/ou le lieu de thérapie.
 3 Le catalogue des mesures de pédagogie spécialisée est fixé par règlement. Ce catalogue est soumis annuellement à la commission consultative compétente.
 
-4 Le Conseil d’Etat fixe les conditions d’accréditation des logopédistes et des thérapeutes en psychomotricité exerçant à titre indépendant en tant que prestataires. (5)
+4 Le Conseil d’Etat fixe les conditions d’accréditation des logopédistes et des thérapeutes en psychomotricité exerçant à titre indépendant en tant que prestataires. (6)
 Art. 34 Signalement précoce et information
 Afin de garantir les meilleures chances d’autonomie à la majorité :
 a) toutes les personnes responsables de la prise en charge d’un enfant ou d’un jeune, quel que soit son âge, sont tenues d’informer les parents du handicap qu’elles observent
@@ -546,7 +546,11 @@ qualifiés dont l’action est coordonnée par la direction générale en collab
 Art. 79 Orientation scolaire et professionnelle
 1 L’office pour l’orientation, la formation professionnelle et continue assure, par la mise à disposition de conseillers en orientation en nombre suffisant, des permanences à destination
 des élèves pour toutes les questions relatives à leur projet d’études ou de formation.
-2 Il sollicite également la collaboration et la participation des associations professionnelles, notamment pour la présentation aux élèves des professions et des débouchés.
+2 Il participe à la délivrance des prestations de préparation au choix scolaire et professionnel, telles que définies à l’article 11 de la loi sur l’information et l’orientation scolaires et
+professionnelles, du 15 juin 2007, en collaboration avec le maître d’information et orientation scolaires et professionnelles (IOSP).(4)
+3 Il sollicite également la collaboration et la participation des associations professionnelles, notamment pour la présentation aux élèves des professions et des débouchés. (4)
+4 Le bureau du conseil interprofessionnel pour la formation garantit la mise en œuvre de cette prestation. Il rend un rapport annuel sur l’atteinte des objectifs à la commission de
+l’enseignement, de l’éducation, de la culture et du sport du Grand Conseil.(4)
 
 Section 4 Promotion et redoublement
 Art. 80 Conditions
@@ -605,12 +609,12 @@ b) du centre de la transition professionnelle et du service de l’accueil du de
 c) des centres de formation professionnelles;
 d) des passerelles conduisant aux filières supérieures ou tertiaires.
 2 Les établissements scolaires du collège de Genève et de l’école de culture générale et les centres de formation professionnelle dispensent à tous les jeunes gens soumis à
+
 l’obligation de formation, conformément à l’article 37, l’enseignement leur permettant d’acquérir une première certification reconnue de formation professionnelle ou d’enseignement
 général.
 3 Le collège pour adultes et l’école de culture générale pour adultes dispensent l’enseignement permettant aux personnes ayant interrompu leurs études de les reprendre et d’acquérir
 une certification reconnue, ou de compléter leur formation initiale en vue d’accéder à une formation tertiaire.
 4 Le centre de la transition professionnelle et le service de l’accueil du degré secondaire II dispensent les compléments d’enseignement nécessaires à l’admission des jeunes gens
-
 soumis à l’obligation d’instruction et de formation, selon l’article 37, dans une filière ou une voie de formation menant à une première certification reconnue. Ces compléments
 d’enseignement peuvent également être dispensés dans des centres de formation professionnelle et des établissements scolaires de l’enseignement général.
 5 Les centres de formation professionnelle, les établissements scolaires, le service de l’accueil du degré secondaire II et le centre de la transition professionnelle peuvent accueillir les
@@ -689,12 +693,12 @@ suit : un tiers est versé dans les recettes de l’Etat et le solde est versé 
 Art. 97 Commissions de formation professionnelle
 Une commission de formation professionnelle est instituée par centre conformément à l’article 78 de la loi sur la formation professionnelle, du 15 juin 2007.
 Art. 98 Internat du centre de formation professionnelle nature et environnement
+
 1 Dans les limites des places disponibles, les personnes en formation du centre de formation professionnelle nature et environnement ont la possibilité de prendre leurs repas au centre
 et d’être logées à l’internat de ce dernier.
 2 Les critères d’admission à l’internat, les prix de la nourriture et du logement sont fixés par voie réglementaire.
 
 Section 3 Classes d’accueil et centres de transition scolaire et professionnelle
-
 Art. 99 Principe
 Les classes d’accueil et les centres de transition scolaire et professionnelle sont destinés aux jeunes gens de 15 à 20 ans qui poursuivent leur formation. Elles dépendent de la direction
 générale du degré secondaire II.
@@ -774,13 +778,13 @@ c) la direction en la personne d’un directeur général ou d’une directrice 
 Art. 112 Dispositions relatives au statut du personnel
 1 Le groupement constitue l’employeur unique du personnel parascolaire qui est régi par un statut qui lui est propre.
 2 L’organe exécutif du groupement est notamment compétent pour prendre les décisions suivantes :
+
 a) suspension de l’augmentation annuelle en cas de prestations insuffisantes;
 b) suspension provisoire;
 c) licenciement pour justes motifs et pour prestations insuffisantes;
 d) résiliation des rapports de service pour suppression d’emploi et pour invalidité.
 3 Conformément au statut de la fonction d’animateur parascolaire, toutes ces mesures sont précédées d’une enquête dont les résultats sont communiqués à l’intéressé; celui-ci a le
 droit d’être entendu avant toute décision.
-
 4 En cas de recours contre une résiliation des rapports de service, le statut du personnel peut prévoir une réglementation analogue à celle de l’article 31 de la loi générale relative au
 personnel de l’administration cantonale, du pouvoir judiciaire et des établissements publics médicaux, du 4 décembre 1997.(3)
 Art. 113 (2) Financement
@@ -862,12 +866,12 @@ représentants du corps enseignant, des parents et des élèves majeurs intervie
 département.
 7 Le conseil de discipline est saisi par le secrétaire général du département ou son représentant.
 8 La procédure fait pour le surplus l’objet d’un règlement interne au conseil de discipline.
+
 Art. 120 Eloignement momentané de l’école – Enseignement obligatoire
 En cas d’urgence et lorsque, indépendamment de toute violation d’une disposition légale ou réglementaire, la sécurité ou la santé d’un ou plusieurs élèves ou l’intérêt prépondérant de
 l’école l’exige, la direction de l’établissement ou l’autorité habilitée par le règlement, en étroite coordination avec la direction générale, peut en tout temps éloigner un élève de l’école,
 momentanément et avec effet immédiat. L’éloignement ne doit pas dépasser 2 semaines scolaires.
 Art. 121 Recours hiérarchique
-
 1 Le Conseil d’Etat peut prévoir un recours hiérarchique contre les décisions affectant les élèves de l’enseignement public.
 2 La même compétence appartient à l’organe supérieur des établissements visés par l’article 106 en ce qui concerne les décisions affectant les élèves de ces établissements.
 
@@ -957,12 +961,12 @@ Art. 130 Missions complémentaires
 période dont la durée maximale est déterminée, le cas échéant renouvelable. Une période d’essai peut être prévue.
 2 La mission complémentaire de maître de classe ou de groupe dans l’enseignement secondaire I et II peut être imposée en fonction des besoins des établissements.
 3 Les missions complémentaires sont décrites dans un cahier des charges spécifique.
+
 4 Elles peuvent donner lieu au versement d’une indemnité fixée par règlement.
 5 L’une ou l’autre des parties peut mettre fin à la mission complémentaire durant le temps d’essai moyennant le respect d’un délai de 7 jours, et au-delà moyennant le respect d’un
 délai de 3 mois pour la fin d’un mois.
 6 Le directeur général ou le directeur d’établissement du degré d’enseignement auquel est rattaché le membre du corps enseignant est compétent pour décider de mettre un terme
 avant son échéance à la mission complémentaire confiée à l’enseignant s’il y a motif fondé. Tel est le cas lorsque la continuation de l’exercice de la mission n’est plus compatible avec
-
 le bon fonctionnement de l’institution, soit notamment en raison de :
 a) l’insuffisance des prestations;
 b) l’inaptitude à remplir les exigences de la mission;
@@ -972,7 +976,7 @@ d) la disparition durable d’un motif de la mission.
 Art. 131 Engagement
 1 Le Conseil d’Etat engage les membres du corps enseignant et fixe leur rétribution compte tenu des normes énoncées dans la loi concernant le traitement et les diverses prestations
 alloués aux membres du personnel de l’Etat, du pouvoir judiciaire et des établissements hospitaliers, du 21 décembre 1973, et le règlement fixant le statut des membres du corps
-enseignant primaire, secondaire et tertiaire B (4), du 12 juin 2002. Il peut déléguer cette compétence aux directions générales.
+enseignant primaire, secondaire et tertiaire B (5), du 12 juin 2002. Il peut déléguer cette compétence aux directions générales.
 2 Le Conseil d’Etat fixe les conditions d’engagement.
 Art. 132 Stages dans l’enseignement primaire et dans l’enseignement spécialisé
 1 Le nombre de places de stage et leur attribution sont déterminés par le département.
@@ -1043,13 +1047,13 @@ suivantes dans l’ordre croissant de gravité :
 a) prononcé par le supérieur ou la supérieure hiérarchique, en accord avec sa hiérarchie :
 1° le blâme;
 b) prononcées par le conseiller d’Etat chargé du département :
+
 1° la suspension d’augmentation de traitement pendant une durée déterminée,
 2° la réduction du traitement à l’intérieur de la classe de fonction;
 c) prononcés par le Conseil d’Etat à l’encontre d’un membre du personnel enseignant nommé :
 1° le transfert dans un autre emploi avec le traitement afférent à la nouvelle fonction, pour autant que le membre du personnel dispose des qualifications professionnelles et
 personnelles requises pour occuper le nouveau poste,
 2° la révocation, notamment en cas de violations incompatibles avec la mission éducative.
-
 2 Lorsqu’il prononce la révocation, le Conseil d’Etat peut stipuler que celle-ci déploie un effet immédiat si l’intérêt public le commande, en dérogation au délai de résiliation ordinaire de
 3 mois pour la fin d’un mois.
 Art. 143 Procédure pour sanctions disciplinaires
@@ -1121,12 +1125,14 @@ Entrée en vigueur
 16.10.2015
 18.03.2016
 03.06.2016
+24.02.2017
 15.11.2017
 01.03.2018
 
 19.12.2015
 01.01.2017
 01.01.2018
+01.08.2018
 15.11.2017
 19.05.2018
 
@@ -1134,5 +1140,6 @@ Modifications :
 1. n.t. : 147
 2. n. : 111/4; n.t. : 111/1, 113
 3. n.t. : 112/4
-4. n.t. : rectification selon 7C/1, B 2 05 (131/1)
-5. n. : 33/4; n.t. : 8/2
+4. n. : (d. : 79/2 >> 79/3) 79/2, 79/4
+5. n.t. : rectification selon 7C/1, B 2 05 (131/1)
+6. n. : 33/4; n.t. : 8/2
