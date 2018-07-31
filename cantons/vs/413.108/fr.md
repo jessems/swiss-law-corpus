@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "413.108"
 title: "Reglement über die Fachmittelschulen"
 lang: "fr"
-version: "2008-09-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/413.108/versions/1741/show_as_json"
+version: "2018-08-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/413.108/versions/2413/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18700"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Règlement<br>de l'école de culture générale
 
-du 03.06.2008 (état 01.09.2008)
+du 03.06.2008 (état 01.08.2018)
 
 Le Conseil d'Etat du canton du Valais
 
@@ -43,13 +43,14 @@ arrête:
 - b) favorisent le développement de la personnalité en renforçant les compétences sociales et personnelles;
 - c) offrent des disciplines en relation avec divers domaines professionnels;
 - d) accompagnent la démarche du choix d'une profession;
-- e) préparent aux filières d'études des écoles spécialisées (ES), des Hautes écoles spécialisées (HES) et des Hautes écoles pédagogiques (HEP).
+- e) \* préparent aux filières d'études des écoles spécialisées (ES), des Hautes écoles spécialisées (HES) et des Hautes écoles pédagogiques (HEP);
+- f) \* permettent l’accès à la passerelle Dubs.
 
-###### Art. 3 Filières
+###### Art. 3 Domaines \*
 
-<sup>1</sup> Les écoles de culture générale proposent les filières suivantes: santé, social et pédagogie.
+<sup>1</sup> Les écoles de culture générale proposent les domaines suivants: santé, travail social et pédagogie. \*
 
-<sup>2</sup> Les écoles peuvent regrouper des filières qui aboutissent à une certification dans deux domaines professionnels au maximum.
+<sup>2</sup> Les écoles peuvent regrouper des filières qui aboutissent à une certification dans deux domaines professionnels au maximum, notamment les deux options suivantes: "Travail social et Pédagogie" ainsi que "Santé et Pédagogie". \*
 
 <sup>3</sup> Le Conseil d'Etat peut autoriser la mise sur pied des autres filières d'études autorisées par le règlement de la CDIP concernant la reconnaissance des certificats délivrés par les écoles de culture générale du 12 juin 2003.
 
@@ -57,15 +58,15 @@ arrête:
 
 <sup>1</sup> Les ECG délivrent un certificat de culture générale et un certificat de maturité spécialisée reconnus par le canton du Valais et par la CDIP.
 
-<sup>2</sup> Le certificat de maturité spécialisée peut être obtenu après la réussite du certificat de culture générale en répondant aux exigences spécifiques du domaine choisi.
+<sup>2</sup> Le certificat de maturité spécialisée peut être obtenu après la réussite du certificat de culture générale en répondant aux exigences spécifiques du domaine choisi. Le département peut fixer des conditions supplémentaires d’admission à la maturité spécialisée. \*
 
-<sup>3</sup> La maturité spécialisée fait l'objet d'un règlement spécifique.
+<sup>3</sup> La maturité spécialisée fait l’objet de directives spécifiques du département. \*
 
 ###### Art. 5 Etablissements reconnus
 
 <sup>1</sup> L'Etat du Valais et la CDIP reconnaissent le certificat délivré par:
 
-- a) la Handels- und Fachmittelschule Sankt Ursula (HFMS) de Brig-Glis;
+- a) \* la Oberwalliser Mittelschule St. Ursula (OMS) de Brig-Glis;
 - b) l'Ecole de commerce et de culture générale (ECCG) de Sierre;
 - c) l'Ecole de commerce et de culture générale (ECCG) de Sion;
 - d) l'Ecole de commerce et de culture générale (ECCG) de Martigny;
@@ -91,7 +92,7 @@ arrête:
 
 <sup>1</sup> Le plan d'études pour l'obtention du certificat de culture générale se fonde sur le plan d'études cadre (PEC) de la CDIP et comprend les disciplines de la formation générale et celles des domaines professionnels.
 
-<sup>2</sup> La formation est régie par un plan d'études approuvé par le Conseil d'Etat.
+<sup>2</sup> La formation est régie par un plan d'études édicté par le Service de l’enseignement (ci-après: le service) et qui tient compte du plan d’études cadre des écoles de culture générale édicté par la Conférence suisse des directeurs cantonaux de l’instruction publique (CDIP). \*
 
 ###### Art. 9 Formation générale
 
@@ -115,13 +116,13 @@ arrête:
 
 <sup>3</sup> Le travail personnel fait l'objet d'une note figurant en tant que discipline sur le certificat.
 
-<sup>4</sup> L'accomplissement et l'évaluation du travail personnel font l'objet de directives du département.
+<sup>4</sup> L'accomplissement et l'évaluation du travail personnel font l'objet de directives du service. \*
 
 # 3 Admissions et transferts
 
 ###### Art. 13 Admission
 
-<sup>1</sup> Au terme de la troisième année du cycle d'orientation, l'élève peut accéder à l'ECG aux conditions fixées à l'article 22 de la loi concernant le cycle d'orientation du 13 mai 1987.
+<sup>1</sup> Au terme de la troisième année du cycle d'orientation (11CO), l'élève peut accéder à l'ECG aux conditions fixées à l'article 67 de la loi concernant le cycle d'orientation du 10 septembre 2009. \*
 
 <sup>2</sup> Au terme de la première année d'études dans un établissement officiel préparant à la maturité gymnasiale, l'élève promu peut entrer en première année de l'ECG.
 
@@ -169,10 +170,10 @@ arrête:
 
 ###### Art. 20 Inscription à l'examen
 
-<sup>1</sup> Les candidats doivent déposer auprès de la direction de leur école, conformément aux directives du département:
+<sup>1</sup> Pour être admis aux examens finaux, les candidats doivent s’acquitter de la finance d’inscription conformément aux directives du département. \*
 
-- a) une demande écrite d'admission à l'examen selon formulaire d'inscription officielle;
-- b) une attestation de paiement de la finance d'inscription.
+- a) \* …
+- b) \* …
 
 ###### Art. 21 Supervision des examens
 
@@ -198,9 +199,10 @@ arrête:
 - b) la langue II;
 - c) l'anglais;
 - d) les mathématiques;
-- e) l'option:
-  -  la psychologie pour l'option "social et pédagogie",
-  -  la chimie pour l'option "santé et pédagogie".
+- e) \* la branche:
+  -  projet social pour le domaine travail social,
+  -  chimie pour le domaine santé,
+  -  psychologie et pédagogie pour le domaine pédagogie.
 
 <sup>2</sup> Il est accordé au candidat:
 
@@ -214,15 +216,16 @@ arrête:
 - a) la langue I;
 - b) la langue II;
 - c) l'anglais;
-- d) l'option:
-  -  l'économie/droit et la sociologie pour l'option "social et pédagogie",
-  -  la biologie et la sociologie pour l'option "santé et pédagogie".
+- d) \* la branche:
+  -  économie et société pour le domaine travail social,
+  -  biologie pour le domaine santé,
+  -  sociologie pour le domaine pédagogie.
 
-<sup>2</sup> Chaque candidat dispose de dix à 15 minutes pour chaque branche, durant lesquelles le candidat suivant se prépare.
+<sup>2</sup> Pour chaque branche, le candidat dispose de 10 à 15 minutes de préparation et 10 à 15 minutes d’examen. \*
 
 ###### Art. 25 Moyens auxiliaires
 
-<sup>1</sup> Les moyens auxiliaires autorisés aux examens sont fixés par le département.
+<sup>1</sup> Les moyens auxiliaires autorisés aux examens sont fixés par le service. \*
 
 ###### Art. 26 Abandon en cours d'examen
 
@@ -286,23 +289,21 @@ arrête:
 
 ###### Art. 33 Disciplines figurant sur le certificat
 
-<sup>1</sup> Formation générale: Une note est attribuée à chacune des branches suivantes:
+<sup>1</sup> Formation générale: une note est attribuée à chacune des branches suivantes: \*
 
 - a) domaine langues et communication: langue I, langue II, anglais;
-- b) domaine des mathématiques et des sciences naturelles: mathématiques, biologie ou sciences naturelles;
-- c) domaine des sciences humaines: psychologie, sociologie, histoire;
-- d) domaine des activités artistiques et du sport: éducation physique, éducation artistique;
+- b) \* domaine des mathématiques et des sciences expérimentales: mathématiques;
+- c) \* domaine des sciences humaines: histoire;
+- d) \* domaine des activités artistiques et du sport: éducation physique;
 - e) travail personnel;
 - f) branche à option d'école.
 
 <sup>2</sup> Formation en lien avec les domaines professionnels: une note est attribuée à chacune des branches suivantes:
 
-- a) option "social et pédagogie": économie et droit, projet social;
-- b) option "santé et pédagogie": chimie, physique.
+- a) \* option travail social et pédagogie: économie et société, projet social, sciences de la vie, éducation artistique, psychologie et pédagogie, sociologie;
+- b) \* option santé et pédagogie: chimie, physique, biologie, psychologie et pédagogie, sociologie.
 
-###### Art. 34 Procès-verbal accompagnant le certificat
-
-<sup>1</sup> Le procès-verbal qui accompagne le certificat contient le nom de l'élève et la signature du directeur de l'école. Il fait état des notes annuelles et de celles des examens finaux obtenues selon l'article 33.
+###### Art. 34 \* …
 
 # 6 Procédure de recours
 
@@ -329,6 +330,12 @@ arrête:
 
 <sup>3</sup> Des directives du département régleront les cas de non-promotion et d'échec aux examens finaux pour les élèves soumis au règlement du 30 janvier 2002.
 
+# T1 Disposition transitoire de la modification du 28.02.2018 \*
+
+###### Art. T1-1 \*
+
+<sup>1</sup> Les élèves ayant commencé leurs études avant l'entrée en vigueur de la présente modification restent soumis jusqu’à la fin de leur cursus aux dispositions du règlement de l’école de culture générale du 3 juin 2008 dans sa teneur au 31 juillet 2018.
+
 RCV BO/Abl. 24/2008
 
 # Tableau des modifications par date de décision
@@ -336,9 +343,75 @@ RCV BO/Abl. 24/2008
 | Adoption | Entrée en vigueur | Elément | Modification | Source publication |
 |---|---|---|---|---|
 | 03.06.2008 | 01.09.2008 | Acte législatif | première version | BO/Abl. 24/2008 |
+| 28.02.2018 | 01.08.2018 | Art. 2 al. 1, e) | modifié | BO/Abl. 10/2018 |
+| 28.02.2018 | 01.08.2018 | Art. 2 al. 1, f) | introduit | BO/Abl. 10/2018 |
+| 28.02.2018 | 01.08.2018 | Art. 3 | titre modifié | BO/Abl. 10/2018 |
+| 28.02.2018 | 01.08.2018 | Art. 3 al. 1 | modifié | BO/Abl. 10/2018 |
+| 28.02.2018 | 01.08.2018 | Art. 3 al. 2 | modifié | BO/Abl. 10/2018 |
+| 28.02.2018 | 01.08.2018 | Art. 4 al. 2 | modifié | BO/Abl. 10/2018 |
+| 28.02.2018 | 01.08.2018 | Art. 4 al. 3 | modifié | BO/Abl. 10/2018 |
+| 28.02.2018 | 01.08.2018 | Art. 5 al. 1, a) | modifié | BO/Abl. 10/2018 |
+| 28.02.2018 | 01.08.2018 | Art. 8 al. 2 | modifié | BO/Abl. 10/2018 |
+| 28.02.2018 | 01.08.2018 | Art. 12 al. 4 | modifié | BO/Abl. 10/2018 |
+| 28.02.2018 | 01.08.2018 | Art. 13 al. 1 | modifié | BO/Abl. 10/2018 |
+| 28.02.2018 | 01.08.2018 | Art. 20 al. 1 | modifié | BO/Abl. 10/2018 |
+| 28.02.2018 | 01.08.2018 | Art. 20 al. 1, a) | abrogé | BO/Abl. 10/2018 |
+| 28.02.2018 | 01.08.2018 | Art. 20 al. 1, b) | abrogé | BO/Abl. 10/2018 |
+| 28.02.2018 | 01.08.2018 | Art. 23 al. 1, e) | modifié | BO/Abl. 10/2018 |
+| 28.02.2018 | 01.08.2018 | Art. 23 al. 1, e), 1. | modifié | BO/Abl. 10/2018 |
+| 28.02.2018 | 01.08.2018 | Art. 23 al. 1, e), 2. | modifié | BO/Abl. 10/2018 |
+| 28.02.2018 | 01.08.2018 | Art. 23 al. 1, e), 3. | introduit | BO/Abl. 10/2018 |
+| 28.02.2018 | 01.08.2018 | Art. 24 al. 1, d) | modifié | BO/Abl. 10/2018 |
+| 28.02.2018 | 01.08.2018 | Art. 24 al. 1, d), 1. | modifié | BO/Abl. 10/2018 |
+| 28.02.2018 | 01.08.2018 | Art. 24 al. 1, d), 2. | modifié | BO/Abl. 10/2018 |
+| 28.02.2018 | 01.08.2018 | Art. 24 al. 1, d), 3. | introduit | BO/Abl. 10/2018 |
+| 28.02.2018 | 01.08.2018 | Art. 24 al. 2 | modifié | BO/Abl. 10/2018 |
+| 28.02.2018 | 01.08.2018 | Art. 25 al. 1 | modifié | BO/Abl. 10/2018 |
+| 28.02.2018 | 01.08.2018 | Art. 33 al. 1 | modifié | BO/Abl. 10/2018 |
+| 28.02.2018 | 01.08.2018 | Art. 33 al. 1, b) | modifié | BO/Abl. 10/2018 |
+| 28.02.2018 | 01.08.2018 | Art. 33 al. 1, c) | modifié | BO/Abl. 10/2018 |
+| 28.02.2018 | 01.08.2018 | Art. 33 al. 1, d) | modifié | BO/Abl. 10/2018 |
+| 28.02.2018 | 01.08.2018 | Art. 33 al. 2, a) | modifié | BO/Abl. 10/2018 |
+| 28.02.2018 | 01.08.2018 | Art. 33 al. 2, b) | modifié | BO/Abl. 10/2018 |
+| 28.02.2018 | 01.08.2018 | Art. 34 | abrogé | BO/Abl. 10/2018 |
+| 28.02.2018 | 01.08.2018 | Titre T1 | introduit | BO/Abl. 10/2018 |
+| 28.02.2018 | 01.08.2018 | Art. T1-1 | introduit | BO/Abl. 10/2018 |
 
 # Tableau des modifications par disposition
 
 | Elément | Adoption | Entrée en vigueur | Modification | Source publication |
 |---|---|---|---|---|
 | Acte législatif | 03.06.2008 | 01.09.2008 | première version | BO/Abl. 24/2008 |
+| Art. 2 al. 1, e) | 28.02.2018 | 01.08.2018 | modifié | BO/Abl. 10/2018 |
+| Art. 2 al. 1, f) | 28.02.2018 | 01.08.2018 | introduit | BO/Abl. 10/2018 |
+| Art. 3 | 28.02.2018 | 01.08.2018 | titre modifié | BO/Abl. 10/2018 |
+| Art. 3 al. 1 | 28.02.2018 | 01.08.2018 | modifié | BO/Abl. 10/2018 |
+| Art. 3 al. 2 | 28.02.2018 | 01.08.2018 | modifié | BO/Abl. 10/2018 |
+| Art. 4 al. 2 | 28.02.2018 | 01.08.2018 | modifié | BO/Abl. 10/2018 |
+| Art. 4 al. 3 | 28.02.2018 | 01.08.2018 | modifié | BO/Abl. 10/2018 |
+| Art. 5 al. 1, a) | 28.02.2018 | 01.08.2018 | modifié | BO/Abl. 10/2018 |
+| Art. 8 al. 2 | 28.02.2018 | 01.08.2018 | modifié | BO/Abl. 10/2018 |
+| Art. 12 al. 4 | 28.02.2018 | 01.08.2018 | modifié | BO/Abl. 10/2018 |
+| Art. 13 al. 1 | 28.02.2018 | 01.08.2018 | modifié | BO/Abl. 10/2018 |
+| Art. 20 al. 1 | 28.02.2018 | 01.08.2018 | modifié | BO/Abl. 10/2018 |
+| Art. 20 al. 1, a) | 28.02.2018 | 01.08.2018 | abrogé | BO/Abl. 10/2018 |
+| Art. 20 al. 1, b) | 28.02.2018 | 01.08.2018 | abrogé | BO/Abl. 10/2018 |
+| Art. 23 al. 1, e) | 28.02.2018 | 01.08.2018 | modifié | BO/Abl. 10/2018 |
+| Art. 23 al. 1, e), 1. | 28.02.2018 | 01.08.2018 | modifié | BO/Abl. 10/2018 |
+| Art. 23 al. 1, e), 2. | 28.02.2018 | 01.08.2018 | modifié | BO/Abl. 10/2018 |
+| Art. 23 al. 1, e), 3. | 28.02.2018 | 01.08.2018 | introduit | BO/Abl. 10/2018 |
+| Art. 24 al. 1, d) | 28.02.2018 | 01.08.2018 | modifié | BO/Abl. 10/2018 |
+| Art. 24 al. 1, d), 1. | 28.02.2018 | 01.08.2018 | modifié | BO/Abl. 10/2018 |
+| Art. 24 al. 1, d), 2. | 28.02.2018 | 01.08.2018 | modifié | BO/Abl. 10/2018 |
+| Art. 24 al. 1, d), 3. | 28.02.2018 | 01.08.2018 | introduit | BO/Abl. 10/2018 |
+| Art. 24 al. 2 | 28.02.2018 | 01.08.2018 | modifié | BO/Abl. 10/2018 |
+| Art. 25 al. 1 | 28.02.2018 | 01.08.2018 | modifié | BO/Abl. 10/2018 |
+| Art. 33 al. 1 | 28.02.2018 | 01.08.2018 | modifié | BO/Abl. 10/2018 |
+| Art. 33 al. 1, b) | 28.02.2018 | 01.08.2018 | modifié | BO/Abl. 10/2018 |
+| Art. 33 al. 1, c) | 28.02.2018 | 01.08.2018 | modifié | BO/Abl. 10/2018 |
+| Art. 33 al. 1, d) | 28.02.2018 | 01.08.2018 | modifié | BO/Abl. 10/2018 |
+| Art. 33 al. 2, a) | 28.02.2018 | 01.08.2018 | modifié | BO/Abl. 10/2018 |
+| Art. 33 al. 2, b) | 28.02.2018 | 01.08.2018 | modifié | BO/Abl. 10/2018 |
+| Art. 34 | 28.02.2018 | 01.08.2018 | abrogé | BO/Abl. 10/2018 |
+| Titre T1 | 28.02.2018 | 01.08.2018 | introduit | BO/Abl. 10/2018 |
+| Art. T1-1 | 28.02.2018 | 01.08.2018 | introduit | BO/Abl. 10/2018 |
