@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "415.111"
 title: "Universitätsordnung der Universität Zürich"
 lang: "de"
-version: "2017-08-01"
-source: "https://www.lexfind.ch/tolv/121236/de"
+version: "2018-08-01"
+source: "https://www.lexfind.ch/tolv/121242/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21925"
 format: "pdf"
 ---
@@ -41,7 +41,7 @@ Lernfreiheit. Sie ist sowohl gegenüber der Trägerschaft und den Orga- von Fors
 und Lehre
 nen der Universität als auch gegenüber Dritten gewährleistet.
 
-1. 7. 17 - 97
+1. 7. 18 - 101
 
 1
 
@@ -123,7 +123,7 @@ eine Berufungskommission ein, der mindestens zwei externe Expertinnen oder Exper
 die Fakultätsversammlung die Aufgaben der Berufungskommission
 wahrnehmen.15
 
-1. 7. 17 - 97
+1. 7. 18 - 101
 
 3
 
@@ -198,7 +198,7 @@ den zentralen Diensten sowie in den Fakultäten sicher und unterstützt
 damit Forschung und Lehre.
 3 Die Anstellung ist in der Regel unbefristet. Die Anstellungsbedingungen richten sich nach der Personalverordnung der Universität6.
 
-1. 7. 17 - 97
+1. 7. 18 - 101
 
 5
 
@@ -280,7 +280,7 @@ keit nicht bereits im Rahmen oder zusätzlich zu einer anderen Anstellung an der
 2 Sie werden in der Regel mit einem Arbeitsvertrag nach Obligationenrecht9 angestellt, wenn nichts anderes vereinbart wird. Näheres
 regelt die Personalverordnung der Universität6.
 
-1. 7. 17 - 97
+1. 7. 18 - 101
 
 7
 
@@ -362,7 +362,7 @@ Personals richten sich nach der Personalverordnung.
 § 27. 1 Für die Gründung, Organisation und Auflösung von Ver- Vereinswesen
 einen im universitären Bereich gelten die Bestimmungen des Schweizerischen Zivilgesetzbuches.
 
-1. 7. 17 - 97
+1. 7. 18 - 101
 
 9
 
@@ -407,16 +407,19 @@ Akademischer
 Sportverband
 
 § 30. 1 Die Universität ist Mitglied des Akademischen Sportverbandes Zürich (ASVZ). Sie unterstützt die Aktivitäten des ASVZ.
+2 Die Angehörigen der Universität sind berechtigt, das Angebot
+des ASVZ gegen Entrichtung einer Gebühr zu nutzen.
 
 10
 
 Universitätsordnung der Universität Zürich
+3
 
 415.111
 
-2 Die Angehörigen der Universität sind berechtigt, das Angebot
-des ASVZ gegen Entrichtung einer Gebühr zu nutzen.
-3 Der Beitrag der Studierenden wird mit der Semestergebühr erhoben.
+Der Beitrag der Studierenden wird mit der Semestergebühr erho-
+
+ben.
 
 3. Teil: Forschung
 § 31. 1 Die Institute erhalten mit ihren Betriebsmitteln eine Grund- Allgemeine
@@ -447,16 +450,14 @@ werden.
 3 Die Angehörigen der Universität sind verpflichtet, von jedem
 selbstständigen wissenschaftlichen Werk, das sie während ihrer Tätigkeit an der Universität veröffentlichen, der Zentralbibliothek und der
 Instituts- oder zuständigen Fachbibliothek ein Exemplar abzugeben.
-
-1. 7. 17 - 97
+4 Die Fakultäten bestimmen die Anzahl und die Form von Pflichtexemplaren, die von Dissertationen und Habilitationsschriften abzugeben sind.
+1. 7. 18 - 101
 
 11
 
 415.111
 
 Universitätsordnung der Universität Zürich
-
-4 Die Fakultäten bestimmen die Anzahl und die Form von Pflichtexemplaren, die von Dissertationen und Habilitationsschriften abzugeben sind.
 
 4. Teil: Lehre
 1. Abschnitt: Studienprogramme20
@@ -483,10 +484,11 @@ Staatsexamen oder einer gleichwertigen Prüfung abgeschlossen. Das
 erfolgreiche Absolvieren des Masterstudiums führt zur Verleihung
 eines Mastertitels durch die Fakultät.
 
-Nachdiplomstudium
+Lehrdiplom
+für Maturitätsschulen
 
-§ 37. Das Nachdiplomstudium dient der Weiterbildung in einem
-oder mehreren Fächern.
+§ 37.20 Der Studiengang Lehrdiplom für Maturitätsschulen vermittelt eine pädagogisch-didaktische Ausbildung für eine Lehrtätigkeit an
+Maturitätsschulen als Zusatz zu einem universitären fachwissenschaftlichen Masterabschluss oder einem äquivalenten Abschluss.
 
 Doktoratsstudium
 
@@ -530,7 +532,7 @@ Lehrkräfte der Maturitätsschulen an.
 
 für Maturitätsschulen
 
-1. 7. 17 - 97
+1. 7. 18 - 101
 
 13
 
@@ -620,10 +622,12 @@ behandelt werden, wenn sie von mindestens vier Fünfteln der anwesenden Stimmber
 Protokoll.20
 
 C. Die Universitätsleitung
-§ 53. 1 Die Universitätsleitung setzt sich zusammen aus der Rek- Zusammentorin oder dem Rektor, den Prorektorinnen und Prorektoren sowie setzung
-der Verwaltungsdirektorin oder dem Verwaltungsdirektor.
+§ 53. 1 Die Universitätsleitung setzt sich zusammen aus:23
+1. der Rektorin oder dem Rektor,
+2. den Prorektorinnen und Prorektoren,
+1. 7. 18 - 101
 
-1. 7. 17 - 97
+Zusammensetzung
 
 15
 
@@ -631,44 +635,57 @@ der Verwaltungsdirektorin oder dem Verwaltungsdirektor.
 
 Universitätsordnung der Universität Zürich
 
+3. der Direktorin oder dem Direktor Universitäre Medizin,
+4. der Verwaltungsdirektorin oder dem Verwaltungsdirektor.
 2 Die Generalsekretärin oder der Generalsekretär führt das Aktuariat und nimmt mit beratender Stimme an den Sitzungen der Universitätsleitung teil.
 3 Gewählte Nachfolgerinnen und Nachfolger von Mitgliedern der
 Universitätsleitung nehmen mit beratender Stimme an den Sitzungen
 teil.
-
 Wahl der
 Rektorin oder
-des Rektors
-sowie der Prorektorinnen und
-Prorektoren
+des Rektors,
+der Prorektorinnen und Prorektoren sowie der
+Direktorin oder
+des Direktors
+Universitäre
+Medizin
 
-§ 54.16 1 Der Universitätsrat leitet das Wahlverfahren. Er setzt die
+§ 54.23 1 Der Universitätsrat leitet das Verfahren zur Wahl der
+Rektorin oder des Rektors, der Prorektorinnen und Prorektoren sowie
+der Direktorin oder des Direktors Universitäre Medizin. Er setzt die
 Findungskommission ein.
-2 Der Universitätsrat legt die Anzahl der Mitglieder der Findungskommission fest und bestimmt maximal die Hälfte ihrer Mitglieder,
-darunter mindestens ein Mitglied des Universitätsrats sowie mindestens eine externe Persönlichkeit. Die übrigen Mitglieder werden von
-der Erweiterten Universitätsleitung bestimmt. Die Findungskommission wird von einem Mitglied des Universitätsrats präsidiert.
-3 Der Universitätsrat kann auf die Einsetzung einer Findungskommission verzichten, wenn sich die Rektorin oder der Rektor bzw. eine
-Prorektorin oder ein Prorektor für eine Wiederwahl zur Verfügung
-stellt. Er holt dazu die Stellungnahme der Erweiterten Universitätsleitung ein.
-4 Die Findungskommission erarbeitet eine Nominationsliste mit in
-der Regel mindestens zwei Kandidierenden. Die Nominationsliste wird
-nach Genehmigung durch den Universitätsrat an den Senat weitergeleitet.
-5 Der Senat stellt auf der Grundlage der Nominationsliste und der
-persönlichen Vorstellung der Kandidierenden bei Fakultäten und Ständen zuhanden des Universitätsrats Antrag auf Wahl der Rektorin oder
-des Rektors sowie der Prorektorinnen und Prorektoren. Er kann weitere Persönlichkeiten zur Wahl beantragen.
-6 Die Amtsdauer der Rektorin oder des Rektors beträgt vier Jahre,
-diejenige der Prorektorinnen und Prorektoren zwei Jahre. Wiederwahl
-ist zulässig.
-7 Im Fall des Rücktritts oder der Entlassung vor Ablauf der Amtszeit und im Fall der dauernden Verhinderung eines Mitglieds der Universitätsleitung an der Amtsführung erfolgt für den Rest der Amtsdauer eine Ersatzwahl.
-8 Erfolgt der Rücktritt oder die Entlassung der Rektorin oder des
-Rektors im Verlaufe des letzten Jahres der Amtsdauer, kann der Universitätsrat die bereits gewählte Nachfolgerin oder den bereits gewählten Nachfolger oder eine Prorektorin oder einen Prorektor mit der
-interimistischen Geschäftsführung betrauen.
+2 Der Universitätsrat legt die Anzahl der Mitglieder der Findungskommission fest und bestimmt höchstens die Hälfte ihrer Mitglieder.
+2bis Die Findungskommission setzt sich aus mindestens einem Mitglied des Universitätsrates (Vorsitz) sowie mindestens einer externen
+Persönlichkeit zusammen, die vom Universitätsrat ernannt werden.
+2ter Die übrigen Mitglieder der Findungskommission werden von der
+Erweiterten Universitätsleitung bestimmt. In die Findungskommissionen für die Direktorin oder den Direktor Universitäre Medizin ist eine
+Vertretung der Vertragsspitäler des Netzwerks Universitäre Medizin
+Zürich (UMZH) zu wählen.
+3 Der Universitätsrat kann auf die Einsetzung einer Findungskommission verzichten, wenn sich die bisherige Amtsinhaberin oder der
+bisherige Amtsinhaber für eine Wiederwahl zur Verfügung stellt. Er
+holt dazu die Stellungnahme der Erweiterten Universitätsleitung ein.
+Bei der Wiederwahl der Direktorin oder des Direktors Universitäre
+Medizin ist zusätzlich eine Stellungnahme der Vertragsspitäler UMZH
+einzuholen.
+4 Die Findungskommission erarbeitet eine Liste mit einer Kandidatin oder einem Kandidaten oder mehreren Kandidierenden. Diese
+Nominationsliste wird nach Genehmigung durch den Universitätsrat
+an den Senat weitergeleitet. Bei mehreren Kandidierenden können die
+Findungskommission und der Universitätsrat eine Rangierung vornehmen.
+5 Die Kandidierenden stellen sich persönlich bei Fakultäten und
+Ständen vor. Der Senat stellt auf der Grundlage der Nominationsliste
+des Universitätsrates und der persönlichen Vorstellung der Kandidierenden zuhanden des Universitätsrates Antrag auf Wahl. Er kann weitere Persönlichkeiten zur Wahl beantragen.
 
 16
 
 Universitätsordnung der Universität Zürich
 
 415.111
+
+6 Die Amtsdauer der Rektorin oder des Rektors, der Prorektorinnen und Prorektoren und der Direktorin oder des Direktors Universitäre Medizin beträgt vier Jahre. Wiederwahl ist zulässig.
+7 Im Fall des Rücktritts oder der Entlassung vor Ablauf der Amtszeit und im Fall der dauernden Verhinderung eines Mitglieds der Universitätsleitung an der Amtsführung erfolgt für den Rest der Amtsdauer eine Ersatzwahl.
+8 Erfolgt der Rücktritt oder die Entlassung der Rektorin oder des
+Rektors im Verlaufe des letzten Jahres der Amtsdauer, kann der Universitätsrat die bereits gewählte Nachfolgerin oder den bereits gewählten Nachfolger oder eine Prorektorin oder einen Prorektor mit der
+interimistischen Geschäftsführung betrauen.
 
 § 54 a.19 1 Der Universitätsrat leitet das Verfahren zur Ernennung Ernennung der
 der Verwaltungsdirektorin oder des Verwaltungsdirektors. Er setzt die Verwaltungsdirektorin oder
@@ -690,6 +707,15 @@ tragstellung an den Universitätsrat insbesondere in folgenden Bereichen:
 4. Schaffung, Umwandlung und Aufhebung von Lehrstühlen,
 5. Ernennung, Beförderung und Entlassung von Professorinnen und
 Professoren,
+
+1. 7. 18 - 101
+
+17
+
+415.111
+
+Universitätsordnung der Universität Zürich
+
 6. Festlegung der Studiengebühren im Einvernehmen mit der Erweiterten Universitätsleitung.
 2 Der Universitätsleitung obliegt die Vorbereitung und Antragstellung betreffend Entwicklungs- und Finanzplan zuhanden der Erweiterten Universitätsleitung.
 3 Der Universitätsleitung obliegen in abschliessender Kompetenz
@@ -698,26 +724,11 @@ insbesondere die folgenden Aufgaben:
 2. Beschlussfassung über die Organisation, soweit die Universitätsgesetzgebung keine anderen Zuständigkeiten vorsieht,
 3. Aufsicht über die Fakultäten,
 4. Aufsicht über die Universitätsverwaltung,
-
-1. 7. 17 - 97
-
-17
-
-415.111
-
-Universitätsordnung der Universität Zürich
-
-5.
-6.
-7.
-8.
-9.
-
-Zuweisung von Ressourcen aus gesamtuniversitären Pools,
-Durchführung von Berufungsverhandlungen,
-Genehmigung der Umbenennung von Instituten,
-Verabschiedung des Vorlesungsverzeichnisses,
-Durchführung von Verhandlungen im Namen der Gesamtuniversität,
+5. Zuweisung von Ressourcen aus gesamtuniversitären Pools,
+6. Durchführung von Berufungsverhandlungen,
+7. Genehmigung der Umbenennung von Instituten,
+8. Verabschiedung des Vorlesungsverzeichnisses,
+9. Durchführung von Verhandlungen im Namen der Gesamtuniversität,
 10. Genehmigung von Verträgen von Angehörigen und unterstellten
 Organen der Universität mit Dritten,
 11. Berichterstattung an den Universitätsrat.
@@ -738,9 +749,14 @@ Fakultäten sowie aus je zwei Delegierten der Stände.
 den Sitzungen mit beratender Stimme teil. Die Erweiterte Universitätsleitung kann weitere Personen als ständige Gäste mit beratender
 Stimme zu ihren Sitzungen einladen.20
 
-Aufgaben
+18
 
-§ 59. 1 Der Erweiterten Universitätsleitung obliegt die Vorbereitung und Antragstellung an den Universitätsrat insbesondere in folgenden Bereichen:
+Universitätsordnung der Universität Zürich
+
+415.111
+
+§ 59. 1 Der Erweiterten Universitätsleitung obliegt die Vorberei- Aufgaben
+tung und Antragstellung an den Universitätsrat insbesondere in folgenden Bereichen:
 1. Verabschiedung des Entwicklungs- und Finanzplans,
 2.20 Verabschiedung der Rahmenverordnungen für das Studium und
 für die Habilitation sowie der Promotionsverordnungen der Fakultäten.
@@ -751,13 +767,6 @@ Kompetenz insbesondere die folgenden Aufgaben:
 die Organe der Universität,
 3. Genehmigung der Organisationsreglemente der Fakultäten,
 4. Genehmigung der Geschäftsordnung des Studierendenrates,
-
-18
-
-Universitätsordnung der Universität Zürich
-
-415.111
-
 5.20 Erteilung und Entzug der Venia Legendi sowie Verleihung, Verlängerung und Entzug der Titularprofessur und weiterer vom Universitätsrat bezeichneter akademischer Titel,
 6. Bewilligung zur Weiterführung sowie Entzug des Professorentitels bei vorzeitigem Rücktritt,
 7. Wahl der ständigen Kommissionen der Universität sowie von
@@ -777,16 +786,7 @@ E. Der Universitätsanwalt
 § 62. Die Aufgaben des Universitätsanwalts richten sich nach der Aufgaben
 Disziplinarordnung.
 
-F. Kommissionen20
-§ 62 a.19 1 Die Universitätsleitung und die Erweiterte Universitäts- Zusammenleitung verfügen je über ständige Kommissionen. Die Kommissionen setzung und
-sind gegenüber dem jeweiligen Gremium rechenschaftspflichtig. Das Rechenschaftspflicht der KomGeneralsekretariat publiziert die ständigen Kommissionen der Uni- missionen
-versitätsleitung und der Erweiterten Universitätsleitung.
-2 In den Kommissionen sind im Grundsatz alle Fakultäten und
-Stände vertreten.
-3 Vertreter der Stände sind gegenüber ihrem Stand rechenschaftspflichtig. Vertreter der Fakultäten sind gegenüber ihrer Dekanin oder
-ihrem Dekan berichterstattungspflichtig.
-
-1. 7. 17 - 97
+1. 7. 18 - 101
 
 19
 
@@ -794,6 +794,17 @@ ihrem Dekan berichterstattungspflichtig.
 
 Universitätsordnung der Universität Zürich
 
+F. Kommissionen20
+Zusammensetzung und
+Rechenschaftspflicht der Kommissionen
+
+§ 62 a.19 1 Die Universitätsleitung und die Erweiterte Universitätsleitung verfügen je über ständige Kommissionen. Die Kommissionen
+sind gegenüber dem jeweiligen Gremium rechenschaftspflichtig. Das
+Generalsekretariat publiziert die ständigen Kommissionen der Universitätsleitung und der Erweiterten Universitätsleitung.
+2 In den Kommissionen sind im Grundsatz alle Fakultäten und
+Stände vertreten.
+3 Vertreter der Stände sind gegenüber ihrem Stand rechenschaftspflichtig. Vertreter der Fakultäten sind gegenüber ihrer Dekanin oder
+ihrem Dekan berichterstattungspflichtig.
 4 Die Kommissionsmitglieder werden, sofern keine abweichende
 Regelung besteht, auf eine Amtsdauer von vier Jahren gewählt. Wiederwahl ist zulässig.
 
@@ -821,17 +832,6 @@ die notwendigen Informationen.
 3 Sie stellt zuhanden der Universitätsleitung Antrag auf Anstellung
 und Entlassung der Gleichstellungsbeauftragten oder des Gleichstellungsbeauftragten.
 4 Die Gleichstellungskommission wird aus Vertreterinnen und Vertretern der Fakultäten und der Stände zusammengesetzt.
-5 Die Mitglieder der Gleichstellungskommission werden auf Vorschlag der Fakultäten sowie der Stände durch die Erweiterte Universitätsleitung auf eine Amtsdauer von vier Jahren gewählt. Wiederwahl
-ist zulässig.20
-
-Kommission
-Studium und
-Behinderung
-
-§ 65 a.19 1 Die Kommission Studium und Behinderung unterstützt
-die Tätigkeit der Beratungsstelle Studium und Behinderung in ihren
-Bestrebungen zur Realisierung der Gleichstellung der Universitätsangehörigen mit Behinderung.
-2 Sie arbeitet zu diesem Zweck mit den für ihren Auftrag relevanten Organisationen zusammen und erhält dazu die notwendigen Informationen.
 
 20
 
@@ -839,10 +839,17 @@ Universitätsordnung der Universität Zürich
 
 415.111
 
+5 Die Mitglieder der Gleichstellungskommission werden auf Vorschlag der Fakultäten sowie der Stände durch die Erweiterte Universitätsleitung auf eine Amtsdauer von vier Jahren gewählt. Wiederwahl
+ist zulässig.20
+
+§ 65 a.19 1 Die Kommission Studium und Behinderung unterstützt Kommission
+die Tätigkeit der Beratungsstelle Studium und Behinderung in ihren Studium und
+Bestrebungen zur Realisierung der Gleichstellung der Universitätsange- Behinderung
+hörigen mit Behinderung.
+2 Sie arbeitet zu diesem Zweck mit den für ihren Auftrag relevanten Organisationen zusammen und erhält dazu die notwendigen Informationen.
 3 Die Kommission Studium und Behinderung setzt sich zusammen
 aus sechs Vertreterinnen und Vertretern der Universität sowie höchstens drei externen Mitgliedern.
 4 Die Mitglieder der Kommission Studium und Behinderung werden von der Universitätsleitung gewählt.
-
 § 66. 1 Die Ethikkommission unterstützt die Angehörigen der Uni- Ethikversität bei der Wahrnehmung ethischer Verantwortung in Forschung, kommission
 Lehre und Dienstleistung.
 2 Sie wird aus Vertreterinnen und Vertretern der Fakultäten und
@@ -860,15 +867,8 @@ auf eine Amtsdauer von zwei Jahren gewählt. Wiederwahl ist höchstens zweimal m
 Entwicklung neuer Technologien für die Lehre. Sie befasst sich mit
 Fragen der Hochschuldidaktik und unterstützt die Universitätsleitung
 in der Mittelzuteilung für die Lehre.
-2 Sie besteht aus höchstens fünfzehn Mitgliedern. Jede Fakultät und
-jeder Stand ist durch mindestens ein Mitglied vertreten. Ihre Mitglieder werden auf Vorschlag der Fakultäten sowie der Stände durch die
-Erweiterte Universitätsleitung gewählt. Ein Mitglied der Universitätsleitung führt den Vorsitz.
-§ 69.17 1 Die Nachwuchsförderungskommission erarbeitet zuhan- Nachwuchsden der Erweiterten Universitätsleitung Grundsätze zur Nachwuchs- förderungsförderung. Sie beurteilt Gesuche von Nachwuchskräften an Institutio- kommission
-nen der Forschungsförderung.
-2 In der Nachwuchsförderungskommission sind jede Fakultät und
-jeder Stand durch mindestens ein Mitglied vertreten. Die Universitätsleitung regelt den Vorsitz.
 
-1. 7. 17 - 97
+1. 7. 18 - 101
 
 21
 
@@ -876,6 +876,15 @@ jeder Stand durch mindestens ein Mitglied vertreten. Die Universitätsleitung re
 
 Universitätsordnung der Universität Zürich
 
+2 Sie besteht aus höchstens fünfzehn Mitgliedern. Jede Fakultät und
+jeder Stand ist durch mindestens ein Mitglied vertreten. Ihre Mitglieder werden auf Vorschlag der Fakultäten sowie der Stände durch die
+Erweiterte Universitätsleitung gewählt. Ein Mitglied der Universitätsleitung führt den Vorsitz.
+
+Nachwuchsförderungskommission
+
+§ 69.17 1 Die Nachwuchsförderungskommission erarbeitet zuhanden der Erweiterten Universitätsleitung Grundsätze zur Nachwuchsförderung. Sie beurteilt Gesuche von Nachwuchskräften an Institutionen der Forschungsförderung.
+2 In der Nachwuchsförderungskommission sind jede Fakultät und
+jeder Stand durch mindestens ein Mitglied vertreten. Die Universitätsleitung regelt den Vorsitz.
 3 Die Mitglieder der Nachwuchsförderungskommission werden auf
 Vorschlag der Fakultäten und der Stände durch die Erweiterte Universitätsleitung auf eine Amtsdauer von zwei Jahren gewählt. Wiederwahl
 ist höchstens zweimal möglich.
@@ -897,32 +906,26 @@ sowie für die Fakultäten und Institute.
 Rechnungswesen, das Personalwesen, die Informatik, die Entwicklungs- und Finanzplanung sowie die Bewirtschaftung der räumlichen
 Infrastruktur.
 
-3. Abschnitt: Organisation und Aufgaben der Fakultäten und Institute
-A. Fakultäten
-Fakultätsversammlung
-
-§ 74. 1 Die Fakultätsversammlung setzt sich zusammen aus der
-Gesamtheit der Professorenschaft.20
-2 Dazu kommt eine Anzahl von Delegierten jedes Standes, die 5%
-der Anzahl der Professorinnen und Professoren entspricht, mindestens aber je zwei Delegierte.
-3 Im Zusammenhang mit ihrer Prüfungstätigkeit steht den Privatdozentinnen und -dozenten sowie den Titularprofessorinnen und -professoren in der Fakultätsversammlung das Stimmrecht zu.
-
-Dekanin
-oder Dekan
-
-§ 75. 1 Die Dekanin oder der Dekan wird durch die Fakultätsversammlung auf eine Amtsdauer von zwei oder vier Jahren gewählt.
-Wiederwahl ist zulässig.
 22
 
 Universitätsordnung der Universität Zürich
 
 415.111
 
+3. Abschnitt: Organisation und Aufgaben der Fakultäten und Institute
+A. Fakultäten
+§ 74. 1 Die Fakultätsversammlung setzt sich zusammen aus der Fakultätsversammlung
+Gesamtheit der Professorenschaft.20
+2 Dazu kommt eine Anzahl von Delegierten jedes Standes, die 5%
+der Anzahl der Professorinnen und Professoren entspricht, mindestens aber je zwei Delegierte.
+3 Im Zusammenhang mit ihrer Prüfungstätigkeit steht den Privatdozentinnen und -dozenten sowie den Titularprofessorinnen und -professoren in der Fakultätsversammlung das Stimmrecht zu.
+§ 75. 1 Die Dekanin oder der Dekan wird durch die Fakultäts- Dekanin
+versammlung auf eine Amtsdauer von zwei oder vier Jahren gewählt. oder Dekan
+Wiederwahl ist zulässig.
 2 Der Dekanin oder dem Dekan obliegen die Leitung der Fakultät
 und die Aufsicht über die Institute. Sie oder er verfügt über ein entsprechendes Weisungsrecht.
 3 Die Dekanin oder der Dekan leitet die Fakultätsversammlung
 und den allfälligen Fakultätsausschuss.
-
 § 76. 1 Die Fakultäten können einen Fakultätsvorstand und einen Weitere
 Fakultätsausschuss einrichten und ihnen einzelne Befugnisse über- Fakultätsorgane
 tragen.
@@ -939,18 +942,8 @@ einheiten
 gebildet werden.
 3 Für die weiteren Organisationseinheiten können analoge Organe
 wie für die Fakultäten geschaffen werden.
-§ 79. 1 Die Fakultäten erlassen ein Organisationsreglement, das Organisationsder Genehmigung durch die Erweiterte Universitätsleitung unterliegt. reglement
-2 Das Organisationsreglement bestimmt, welche Aufgaben der
-Fakultätsversammlung, allfälligen weiteren Organisationseinheiten,
-dem Fakultätsausschuss, der Dekanin oder dem Dekan und allfälligen
-Kommissionen obliegen.
-3 Im Organisationsreglement sind die Geschäfte zu bezeichnen,
-welche der Schweigepflicht unterstehen.
-§ 80. 1 Die Fakultäten sind für Forschung, Lehre und Dienst- Aufgaben
-leistungen zuständig. Sie sorgen insbesondere für die erforderliche Koordination.
-2 Sie sind zuständig für die Lehrstuhlplanung, für die Berufungsund Habilitationsverfahren sowie für die Nachwuchsförderung.
-3 Sie verleihen den Doktortitel aufgrund eines entsprechenden Leistungsnachweises oder ehrenhalber sowie den Bachelor- und den Mastertitel. Sie können weitere Titel verleihen oder besondere Prüfungsausweise ausstellen sowie diese Titel entziehen.20
-1. 7. 17 - 97
+
+1. 7. 18 - 101
 
 23
 
@@ -958,6 +951,22 @@ leistungen zuständig. Sie sorgen insbesondere für die erforderliche Koordinati
 
 Universitätsordnung der Universität Zürich
 
+Organisationsreglement
+
+§ 79. 1 Die Fakultäten erlassen ein Organisationsreglement, das
+der Genehmigung durch die Erweiterte Universitätsleitung unterliegt.
+2 Das Organisationsreglement bestimmt, welche Aufgaben der
+Fakultätsversammlung, allfälligen weiteren Organisationseinheiten,
+dem Fakultätsausschuss, der Dekanin oder dem Dekan und allfälligen
+Kommissionen obliegen.
+3 Im Organisationsreglement sind die Geschäfte zu bezeichnen,
+welche der Schweigepflicht unterstehen.
+
+Aufgaben
+
+§ 80. 1 Die Fakultäten sind für Forschung, Lehre und Dienstleistungen zuständig. Sie sorgen insbesondere für die erforderliche Koordination.
+2 Sie sind zuständig für die Lehrstuhlplanung, für die Berufungsund Habilitationsverfahren sowie für die Nachwuchsförderung.
+3 Sie verleihen den Doktortitel aufgrund eines entsprechenden Leistungsnachweises oder ehrenhalber sowie den Bachelor- und den Mastertitel. Sie können weitere Titel verleihen oder besondere Prüfungsausweise ausstellen sowie diese Titel entziehen.20
 4 Den Fakultäten obliegt die Vorbereitung und Antragstellung zuhanden der Universitätsleitung insbesondere in folgenden Bereichen:
 1. Fakultätsbudget, konsolidiert aus den Budgets der Institute und
 weiterer Organisationseinheiten,
@@ -973,6 +982,13 @@ Privatdozenten sowie Erteilung der Venia Legendi,
 3.20 Ernennung zur Titularprofessorin oder zum Titularprofessor, zur
 Klinischen Dozentin oder zum Klinischen Dozenten, Verlängerung der Titularprofessur sowie Entzug des Titels der Titularprofessorin oder des Titularprofessors,
 4.20 Bewilligung zur Weiterführung sowie Entzug des Titels einer Titularprofessorin oder eines Titularprofessors bei vorzeitigem Rücktritt.
+
+24
+
+Universitätsordnung der Universität Zürich
+
+415.111
+
 6 Den Fakultäten obliegt unter Vorbehalt der Genehmigung durch
 die Universitätsleitung die Umbenennung von Instituten.
 7 Den Fakultäten obliegt in abschliessender Kompetenz
@@ -986,19 +1002,95 @@ Institute und weiteren Organisationseinheiten,
 3. die Vorbereitung des Vorlesungsverzeichnisses für ihren Bereich,
 4. die Information nach innen und aussen über die Arbeit und Entwicklung in der Fakultät.
 
-Berufungs- und
-Beförderungskommissionen
+§ 80 a.14 Die Berufungs- und Beförderungskommissionen der Berufungs- und
+Fakultäten stellen zuhanden der Universitätsleitung Antrag auf Beru- Beförderungskommissionen
+fung und Beförderung von Professorinnen und Professoren.
 
-§ 80 a.14 Die Berufungs- und Beförderungskommissionen der
-Fakultäten stellen zuhanden der Universitätsleitung Antrag auf Berufung und Beförderung von Professorinnen und Professoren.
+B. Sonderregelungen für die Medizinische Fakultät22
+§ 80 b.22 Für die Medizinische Fakultät gelten die §§ 74–80 a, vor- Grundsatz
+behältlich abweichender Regelungen in der Verordnung über die Forschung und Lehre der Universität im Gesundheitsbereich vom 16. April 20035 sowie in den nachfolgenden Bestimmungen.
+§ 80 c.22 1 Die Leitung der Medizinischen Fakultät obliegt dem Direktorium
+Direktorium.
+2 Dieses setzt sich zusammen aus der Direktorin oder dem Direktor
+Universitäre Medizin sowie der Dekanin oder dem Dekan der Medizinischen Fakultät und deren bzw. dessen Stellvertreterin oder Stellvertreter.
+3 Ein Mitglied des Direktoriums vertritt die klinischen, ein anderes
+die nichtklinischen Bereiche.
+4 Die Direktorin oder der Direktor Universitäre Medizin steht dem
+Direktorium vor. Das Direktorium entscheidet im Konsens. Kann keine
+Einigkeit erzielt werden, entscheidet die Direktorin oder der Direktor
+Universitäre Medizin.
 
-24
+1. 7. 18 - 101
+
+25
+
+415.111
+
+Universitätsordnung der Universität Zürich
+
+5
+
+Das Direktorium ist zuständig für die
+1. Umsetzung der Dachstrategie Universitäre Medizin,
+2. Budgetplanung der Fakultät sowie die Zuweisung der Ressourcen
+an die Institute,
+3. Wahrnehmung der fakultären Aufgaben, Kompetenzen und Verantwortlichkeiten im Rahmen des universitären Immobilienmanagements.
+6 Im Übrigen obliegt ihm die Vorbereitung und Umsetzung von
+Geschäften im Zuständigkeitsbereich der Direktorin oder des Direktors Universitäre Medizin bzw. der Dekanin oder des Dekans.
+Direktorin
+oder Direktor
+Universitäre
+Medizin
+
+§ 80 d.22 1 Der Direktorin oder dem Direktor Universitäre Medizin obliegt die Koordination und operative Leitung des Netzwerks
+Universitäre Medizin Zürich nach Massgabe der Verordnung über die
+Forschung und Lehre der Universität im Gesundheitsbereich5.
+2 Sie oder er ist weiter zuständig insbesondere für die
+1. Anträge zur Zusammensetzung der Berufungskommissionen sowie
+auf Ernennung, Beförderung und Entlassung von Professorinnen
+und Professoren,
+2. Anträge zur Entwicklungs- und Finanzplanung,
+3. Forschungsplanung,
+4. akademische Berichterstattung und Kommunikation,
+5. Qualitätssicherung und Evaluation,
+6. Vertretung der Medizinischen Fakultät sowie der die Medizinische
+Fakultät betreffenden Geschäfte der Universitätsleitung nach aussen,
+7. Koordination der Forschung und Lehre unter Berücksichtigung
+der Gesundheitsversorgung mit den Partnerinstitutionen.
+3 Sie oder er kann bestimmte Aufgaben an die Dekanin oder den
+Dekan und deren bzw. dessen Stellvertreterin oder Stellvertreter übertragen.
+
+Dekanin oder
+Dekan
+
+§ 80 e.22 1 Die Dekanin oder der Dekan und deren bzw. dessen
+Stellvertreterin oder Stellvertreter leiten die Fakultät, soweit dafür
+nicht die Direktorin oder der Direktor Universitäre Medizin zuständig
+ist.
+2 Sie sind zuständig für die
+1. Leitung der Fakultätsversammlung und der weiteren Fakultätsorgane,
+2. Führung des Dekanats,
+
+26
 
 Universitätsordnung der Universität Zürich
 
 415.111
 
-B. Institute
+3. Anträge auf Ernennung, Beförderung und Entlassung von Privatdozentinnen und -dozenten, Titularprofessorinnen und -professoren sowie weitere Personalgeschäfte,
+4. Anträge auf Erlass der Institutsordnungen,
+5. Planung und Organisation der Ausbildung in Humanmedizin,
+Zahnmedizin und Chiropraktik,
+6. Verwaltung der finanziellen Mittel,
+7. Zuteilung von Aufgaben und Zuständigkeiten an die Prodekaninnen oder Prodekane,
+8. Förderung von Lehre und Forschung,
+9. Förderung des akademischen Nachwuchses und der Chancengleichheit.
+3 Sie wirken mit an der Vorbereitung und Umsetzung der Geschäfte
+im Zuständigkeitsbereich der Direktorin oder des Direktors Universitäre Medizin.
+§ 80 f.22 Das Organisationsreglement der Medizinischen Fakultät8 Organisationsreglement
+regelt die Einzelheiten.
+
+C.23 Institute
 § 81. 1 Der Institutsvorsteherin oder dem Institutsvorsteher ob- Institutsorgane
 liegt die Institutsleitung. Sie oder er verfügt über ein entsprechendes
 Weisungsrecht.
@@ -1016,28 +1108,34 @@ lung zuhanden der Fakultät insbesondere in folgenden Bereichen:
 7. . . .21
 2 Den Instituten obliegt die Mitwirkung bei der Lehrstuhlplanung
 und bei der Vorbereitung von Berufungsverhandlungen.
-3 Den Instituten obliegt überdies
+
+1. 7. 18 - 101
+
+27
+
+415.111
+
+Universitätsordnung der Universität Zürich
+
+3
+
+Den Instituten obliegt überdies
 1. die Auswahl und die Führung des Personals für ihren Bereich,
 2. die Verteilung der zugewiesenen Ressourcen innerhalb des Instituts,
 3. die Berichterstattung für ihren Bereich.
 
 6. Teil: Schluss- und Übergangsbestimmungen13
-§ 83. 1 Die Universitätsordnung tritt auf den 1. Januar 1999 in Kraft. Inkrafttreten
+Inkrafttreten
+
+§ 83. 1 Die Universitätsordnung tritt auf den 1. Januar 1999 in Kraft.
 2 Auf den Zeitpunkt des Inkrafttretens wird die Universitätsordnung vom 11. März 1920 aufgehoben.
 § 84.21
 
-1. 7. 17 - 97
-
-25
-
-415.111
 Bisherige Privatdozentinnen und
 Privatdozenten
 sowie bisherige
 Titularprofessorinnen und
 -professoren
-
-Universitätsordnung der Universität Zürich
 
 § 84 a.19 1 Privatdozierende, denen die Venia Legendi vor dem Inkrafttreten dieser Bestimmungen erteilt worden ist, haben bis höchstens
 drei Jahre nach Inkrafttreten dieser Bestimmungen das Recht auf den
@@ -1064,7 +1162,17 @@ Vom Universitätsrat erlassen.
 7 LS 415.31.
 8 LS 415.431.
 9 SR 220.
-10 Eingefügt durch URB vom 30. Oktober 2000 (OS 56, 369). In Kraft seit
+2
+
+28
+
+Universitätsordnung der Universität Zürich
+
+415.111
+
+10
+
+Eingefügt durch URB vom 30. Oktober 2000 (OS 56, 369). In Kraft seit
 1. Januar 2001.
 11 Fassung gemäss URB vom 30. Oktober 2000 (OS 56, 369). In Kraft seit 1. Januar 2001.
 12 Eingefügt durch URB vom 7. Juli 2003 (OS 58, 187). In Kraft seit 1. September
@@ -1075,17 +1183,7 @@ Vom Universitätsrat erlassen.
 2006.
 15 Fassung gemäss URB vom 27. Juni 2005 (OS 60, 448). In Kraft seit 1. Januar
 2006.
-2
-
-26
-
-Universitätsordnung der Universität Zürich
-
-415.111
-
-16
-
-Fassung gemäss URB vom 14. Dezember 2009 (OS 65, 39). In Kraft seit 1. Februar 2010.
+16 Fassung gemäss URB vom 14. Dezember 2009 (OS 65, 39). In Kraft seit 1. Februar 2010.
 17 Fassung gemäss URB vom 29. Juni 2015 (OS 70, 307; ABl 2015-07-24). In
 Kraft seit 1. Oktober 2015.
 18 Fassung gemäss URB vom 29. August 2016 (OS 72, 1; ABl 2016-09-16). In
@@ -1096,6 +1194,10 @@ Kraft seit 1. August 2017.
 Kraft seit 1. August 2017.
 21 Aufgehoben durch URB vom 30. Januar 2017 (OS 72, 339; ABl 2017-03-03).
 In Kraft seit 1. August 2017.
-1. 7. 17 - 97
+22 Eingefügt durch URB vom 30. Januar 2017 (OS 72, 339; ABl 2017-03-03). In
+Kraft seit 1. August 2018.
+23 Fassung gemäss URB vom 30. Januar 2017 (OS 72, 339; ABl 2017-03-03). In
+Kraft seit 1. August 2018.
+1. 7. 18 - 101
 
-27
+29
