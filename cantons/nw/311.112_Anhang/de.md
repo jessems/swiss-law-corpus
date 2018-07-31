@@ -1,10 +1,10 @@
 ---
 jurisdiction: "NW"
 number: "311.112_Anhang"
-title: "Vereinbarung über die Entlöhnung der Lehrpersonen der Gemeindeschulen (Anhang)"
+title: "Vereinbarung über die Entlöhnung der Lehrpersonen der Gemeindeschulen (Anhang: Einreihung)"
 lang: "de"
-version: "2009-08-01"
-source: "https://www.lexfind.ch/tolv/68953/de"
+version: "2018-08-01"
+source: "https://www.lexfind.ch/tolv/68955/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13472"
 format: "pdf"
 ---
@@ -13,21 +13,22 @@ Entlöhnungsvereinbarung
 
 Anhang 311.112
 
-ANHANG
+ANHANG1
 Einreihung
 Lehrperson für den Kindergarten
+mit Kindergartendiplom
 
 Lohnband L9
+
+mit Lehrperson Kindergarten/Unterstufe
+
+Lohnband L10
 
 Lehrperson Deutsch für fremdsprachige Kinder
 
 Lohnband L9
 
 Fachlehrperson für die Primarschule
-
-Lohnband L10
-
-Klassenlehrperson für die Grund-/Basisstufe
 
 Lohnband L10
 
@@ -82,12 +83,39 @@ Lohnband L12
 
 Lehrperson II
 
-Lohnband L9
+Lohnband L11
 
 Lehrperson III
 
-Lohnband L6, L3, L1
+Lohnband L10
 
-Stand: 1. Januar 2016
+Stand: 1. August 2018
 
 5
+
+311.112 Anhang
+
+Entlöhnungsvereinbarung
+
+Lehrperson IV
+
+Lohnband L9
+
+Lehrperson V
+
+Lohnband L6
+
+Lehrperson VI
+
+Lohnband L5, L3
+
+_______________________
+1
+
+6
+
+Fassung gemäss Beschlüssen der Schulgemeinden Emmetten, Oberdorf und Stansstad
+beziehungsweise der politischen Gemeinden Buochs, Ennetbürgen, Dallenwil, Hergiswil
+und Stans, vom Regierungsrat Nidwalden am 27. Februar 2018 genehmigt und für alle
+Schulgemeinden beziehungsweise politischen Gemeinden verbindlich erklärt; in Kraft
+seit 1. August 2018
