@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 2 10"
 title: "Loi sur l'information et l'orientation scolaires et professionnelles"
 lang: "fr"
-version: "2011-09-27"
-source: "https://www.lexfind.ch/tolv/179149/fr"
+version: "2018-08-01"
+source: "https://www.lexfind.ch/tolv/179150/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31772"
 format: "pdf"
 ---
@@ -70,9 +70,7 @@ Art. 6 Organisation de l’information et de l’orientation
 2 L’office :
 a) coordonne les activités en matière d’information et d’orientation offertes dans le canton;
 b) garantit l’accès des prestations d’information et d’orientation à tous les publics et s’assure de l’adéquation de son offre;
-c) peut proposer des prestations adaptées à des publics cibles et, notamment, à ceux qui sont en difficulté scolaire ou professionnelle;
-d) est associé à la conception et à l'évaluation des prestations d'information scolaire et professionnelle délivrées par les maîtres et maîtresses d'information scolaire et
-professionnelle (ISP) ainsi que les maîtres et maîtresses d'information sur les études et professions (IEP).
+c) peut proposer des prestations adaptées à des publics cibles et, notamment, à ceux qui sont en difficulté scolaire ou professionnelle.
 Art. 7 Qualifications du personnel chargé de l’information et de l’orientation
 1 Toutes les prestations sont fournies par des professionnels ayant suivi avec succès une formation spécialisée reconnue par la Confédération.
 2 Les conseillers et conseillères en orientation utilisent des méthodes reconnues officiellement et suivent une formation continue afin de répondre aux exigences de leur pratique.
@@ -96,8 +94,8 @@ a) la réalisation et la mise à disposition de documentation sur les métiers, 
 b) l’aide à la recherche d’informations dans les centres de documentation;
 c) l’organisation de manifestations et d’expositions temporaires ou permanentes sur les formations et les métiers;
 d) les présentations par les milieux professionnels;
-
 e) l’organisation de rencontres d'information professionnelle, de stages et de visites d’entreprises.
+
 Art. 10 Conseil en orientation
 1 Le conseil en orientation s'exerce par le biais d'entretiens individuels ou de prestations collectives.
 2 Il aide la personne à :
@@ -152,10 +150,13 @@ Entrée en vigueur
 
 18.05.2010
 27.05.2011
+24.02.2017
 
 18.05.2010
 27.09.2011
+01.08.2018
 
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (4/1)
 2. n.t. : 8/5
+3. a. : 6/2d
