@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "542.120"
 title: "Verordnung zum Gesetz über die Krankenversicherung und die Prämienverbilligung"
 lang: "rm"
-version: "2016-07-01"
-source: "https://www.lexfind.ch/tolv/44897/rm"
+version: "2018-08-01"
+source: "https://www.lexfind.ch/tolv/44899/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8347"
 format: "pdf"
 ---
@@ -13,10 +13,9 @@ format: "pdf"
 
 Ordinaziun tar la lescha davart l'assicuranza da malsauns e
 la reducziun da las premias (OEtLARP)
-dals 22-11-2011 (versiun dals 01-07-2016)
+dals 22-11-2011 (versiun dals 01-08-2018)
 
-sa basond sin l'art. 20 da la lescha davart l'assicuranza da malsauns e la reducziun da
-las premias1)
+sa basond sin l'art. 45 al. 1 da la constituziun chantunala1) *
 relaschada da la regenza ils 22 da november 2011
 
 1. Obligaziun da s'assicurar
@@ -50,9 +49,10 @@ vegnian infurmads a temp davart l'obligaziun da s'assicurar.
 Las vischnancas ston trametter las datas da las persunas ch'èn liberadas da
 l'obligaziun da s'assicurar mintgamai per ils 30 da zercladur e per ils 31 da december
 sin via electronica a l'uffizi da sanadad (uffizi).
+
 1)
 
-DG 542.100
+DG 110.100
 
 * tabellas da las modificaziuns a la fin dal relasch
 
@@ -169,59 +169,18 @@ da l'onn suandant.
 Communicaziuns da las assicuranzas che na correspundan betg a las prescripziuns
 da la confederaziun u dal IAS vegnan refusadas. La communicaziun vegn puspè
 elavurada, sch'ella è vegnida cumplettada confurm a las directivas dal IAS.
-Art. 7
+Art. 7 *
 
-5. glista da las persunas negligentas
-a) inscripziun
-1
-Il chantun maina ina glista da las persunas assicuradas che n'adempleschan betg lur
-obligaziun da pajar las premias da l'assicuranza obligatorica per la tgira da persunas
-malsaunas malgrà ina scussiun e per las qualas duai valair ina suspensiun da las
-prestaziuns en il senn da l'artitgel 64a alinea 7 LAMal1). *
-2
-En la glista vegnan inscrittas persunas assicuradas che valan sco stumadas en il
-senn da l'artitgel 3 alinea 2 da questa ordinaziun. *
-3
-En la glista na vegnan betg inscrittas persunas:
-a) * …
-b) * che survegnan agid da sustegn, prestaziuns supplementaras u contribuziuns da
-maternitad.
-c) * …
-4
-Il IAS vegn incumbensà da manar la glista.
-Art. 8
-b) extincziun
-1
-L'inscripziun vegn extinguida da la glista entaifer 10 dis da lavur, sche:
-a) * l'assicuranza annunzia che tut las pretensiuns sajan vegnidas pajadas.
-b) * …
-2
-La persuna ch'è obligada da s'assicurar po pretender in'extincziun, sch'ella
-cumprova che las pretensiuns èn pajadas cumplainamain. *
-3
-Sche las premissas da l'alinea 1 èn ademplidas, po il chantun far extincziuns da sai
-anora.
-Art. 9
-c) access e custs
-1
-Las furnituras ed ils furniturs da prestaziuns ch'èn admess a quint da l'assicuranza
-obligatorica per la tgira da persunas malsaunas han access a la glista.
-2
-L'access succeda en moda simpla e pratica en furma da dumondas singulas sin basa
-dal numer da la AVS.
-3
-Ils custs per installar e per manar la glista vegnan surpigliads dal chantun.
-4
-Per elavurar dumondas po il IAS incassar ina taxa d'utilisaziun da las furnituras e
-dals furniturs da prestaziuns che han il dretg d'access a la glista. *
+…
 
-1)
+Art. 8 *
 
-4
+…
 
-CS 832.10
+Art. 9 *
 
-542.120
+…
+
 Art. 10
 6. post da revisiun
 1
@@ -246,6 +205,18 @@ l'assicuranza da malsauns 3) han il dretg d'ina reducziun da las premias per la 
 da lur dimora en il chantun, premess che la confederaziun na restitueschia betg al
 chantun la premia da l'assicuranza obligatorica per la tgira da malsauns da questas
 persunas.
+
+1)
+2)
+3)
+
+4
+
+CS 832.10
+CS 832.10
+CS 832.102
+
+542.120
 Art. 13
 Pretensiun da persunas en scolaziun
 1
@@ -261,18 +232,6 @@ chaussa.
 3
 Persunas giuvnas creschidas en scolaziun che han in dretg independent che las
 premias vegnian reducidas, ston inoltrar la cumprova da scolaziun.
-
-1)
-2)
-3)
-
-CS 832.10
-CS 832.10
-CS 832.102
-
-5
-
-542.120
 Art. 14
 
 Annunzia dal dretg
@@ -313,7 +272,12 @@ Per persunas che la cassa da cumpensaziun da la AVS aveva notà ils 31 da
 december da l'onn precedent sco persunas che han il dretg d'ina reducziun da las
 premias calculescha ella d'uffizi il pajament anticipà e las trametta la
 communicaziun davart il pajament anticipà fin la fin da mars da l'onn current.
+
+5
+
+542.120
 3
+
 Sche las relaziuns persunalas, famigliaras ed economicas n'èn betg sa midadas
 envers l'onn precedent importa il pajament anticipà almain 60 pertschient da la
 reducziun da las premias u dal pajament anticipà da l'onn precedent.
@@ -329,12 +293,7 @@ premias medias mensilas per l'assicuranza obligatorica per la tgira da persunas
 malsaunas, ch'èn vegnidas fixadas da la confederaziun per categoria da persunas e
 per regiun, reducidas per 10 pertschient. Quellas ston vegnir arrundadas sin il
 proxim franc. *
-
-6
-
-542.120
 2
-
 Tar l'eruida dal dretg cumplain resulta la premia decisiva sco summa da las
 singulas premias decisivas.
 Art. 18
@@ -369,7 +328,15 @@ La premia da persunas che retiran prestaziuns supplementaras vegn reducida
 cumplettamain fin a la fin da l'onn chalendar, e quai a partir da l'emprim di dal mais
 che suonda il di ch'il dretg da survegnir prestaziuns supplementaras è vegnì constatà
 dal post executiv.
+1)
+
+6
+
+DG 720.000
+
+542.120
 2
+
 Sch'il post executiv annunzia ch'il basegn da prestaziuns supplementaras che
 vegnan pajadas existia vinavant, vegn la premia mintgamai reducida cumplettamain
 per in ulteriur onn.
@@ -385,13 +352,6 @@ Mument da la calculaziun
 Cur ch'ils documents cumplets e las datas fiscalas definitivas da l'onn precedent èn
 entrads, ha la cassa da cumpensaziun da la AVS da relaschar entaifer 3 mais la
 disposiziun davart la reducziun da las premias.
-1)
-
-DG 720.000
-
-7
-
-542.120
 Art. 22 *
 Modalitads dal pajament
 1
@@ -424,6 +384,10 @@ Sche la cassa da cumpensaziun da la AVS ha enconuschientscha da midadas da las
 relaziuns famigliaras u economicas, po ella far d'uffizi ina nova calculaziun. *
 4
 …*
+
+7
+
+542.120
 Art. 24
 Restituziun
 1
@@ -441,15 +405,6 @@ n'existivan betg u existivan mo per part il mument da la calculaziun. *
 3
 …*
 
-1)
-2)
-
-8
-
-CS 831.10
-CS 830.1
-
-542.120
 4.2. ORGANISAZIUN E PROCEDURA
 Art. 25
 Cumpetenza
@@ -476,6 +431,16 @@ l'ordinaziun davart las contribuziuns federalas per reducir las premias en
 l'assicuranza da malsauns.
 
 5. Disposiziuns finalas
+
+1)
+2)
+
+8
+
+CS 831.10
+CS 830.1
+
+542.120
 Art. 28
 Aboliziun da relaschs
 1
@@ -535,6 +500,10 @@ Conclus
 13-06-2016
 13-06-2016
 13-06-2016
+19-06-2018
+19-06-2018
+19-06-2018
+19-06-2018
 
 10
 
@@ -567,6 +536,10 @@ Entrada en vigur
 01-07-2016
 01-07-2016
 01-07-2016
+01-08-2018
+01-08-2018
+01-08-2018
+01-08-2018
 
 Element
 relasch
@@ -597,6 +570,10 @@ Art. 7 al. 3, c)
 Art. 8 al. 1, a)
 Art. 8 al. 1, b)
 Art. 8 al. 2
+ingress
+Art. 7
+Art. 8
+Art. 9
 
 Modificaziun
 emprima versiun
@@ -627,6 +604,10 @@ aboliziun
 midada
 aboliziun
 midada
+midada
+aboliziun
+aboliziun
+aboliziun
 
 Publicaziun en la CUL
 2016-013
@@ -635,23 +616,31 @@ Publicaziun en la CUL
 2016-013
 2016-013
 2016-013
+2018-009
+2018-009
+2018-009
+2018-009
 
 542.120
 
 Tabella da las modificaziuns - tenor element
 Element
 relasch
+ingress
 Art. 4
 Art. 5 al. 3
 Art. 6
+Art. 7
 Art. 7 al. 1
 Art. 7 al. 2
 Art. 7 al. 3, a)
 Art. 7 al. 3, b)
 Art. 7 al. 3, c)
+Art. 8
 Art. 8 al. 1, a)
 Art. 8 al. 1, b)
 Art. 8 al. 2
+Art. 9
 Art. 9 al. 4
 Art. 14 al. 2
 Art. 16
@@ -671,17 +660,21 @@ Art. 24 al. 3
 
 Conclus
 22-11-2011
+19-06-2018
 17-12-2013
 17-12-2013
 17-12-2013
+19-06-2018
 17-12-2013
 17-12-2013
 13-06-2016
 13-06-2016
 13-06-2016
+19-06-2018
 13-06-2016
 13-06-2016
 13-06-2016
+19-06-2018
 17-12-2013
 17-12-2013
 17-12-2013
@@ -701,17 +694,21 @@ Conclus
 
 Entrada en vigur
 01-01-2012
+01-08-2018
 01-01-2014
 01-01-2014
 01-01-2014
+01-08-2018
 01-01-2014
 01-01-2014
 01-07-2016
 01-07-2016
 01-07-2016
+01-08-2018
 01-07-2016
 01-07-2016
 01-07-2016
+01-08-2018
 01-01-2014
 01-01-2014
 01-01-2014
@@ -731,17 +728,21 @@ Entrada en vigur
 
 Modificaziun
 emprima versiun
-revisiun totala
 midada
 revisiun totala
 midada
+revisiun totala
+aboliziun
 midada
+midada
+aboliziun
+midada
+aboliziun
 aboliziun
 midada
 aboliziun
 midada
 aboliziun
-midada
 midada
 midada
 revisiun totala
@@ -760,12 +761,16 @@ midada
 aboliziun
 
 Publicaziun en la CUL
+2018-009
+2018-009
 2016-013
 2016-013
 2016-013
+2018-009
 2016-013
 2016-013
 2016-013
+2018-009
 -
 
 11
