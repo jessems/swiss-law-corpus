@@ -1,504 +1,453 @@
 ---
 jurisdiction: "TI"
 number: "406.150"
-title: "Regolamento concernente l'onere d'insegnamento dei docenti"
+title: "Regolamento sull'onere d'insegnamento dei docenti"
 lang: "it"
-version: "2012-08-01"
-source: "https://www.lexfind.ch/tolv/101352/it"
+version: "2018-08-01"
+source: "https://www.lexfind.ch/tolv/101355/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19753"
 format: "pdf"
 ---
 
 406.150
 Regolamento
-concernente l'onere d'insegnamento dei docenti
-(del 20 agosto 1997)
+sull'onere d'insegnamento dei docenti
+(del 23 maggio 2018)
 IL CONSIGLIO DI STATO
 DELLA REPUBBLICA E CANTONE TICINO
-richiamata la legge sull'Ordinamento degli impiegati dello Stato e dei docenti del 15 marzo 1995 e
-in particolare gli art. 78, 79 e 80,
+vista la legge sull’ordinamento degli impiegati dello Stato e dei docenti del 15 marzo 1995;
 decreta:
 Oggetto
-1Il presente regolamento definisce l’onere settimanale d’insegnamento dei docenti
-Art. 11
-nominati e incaricati a tempo pieno.
-2L’onere per categoria di docenti è così definito:
-a) docenti delle scuole dell’infanzia:
-- con refezione: 32 ore;
-- senza refezione: 25 ore e 15 minuti.
-b) docenti delle scuole elementari:
-1. docenti titolari: 26 ore e 10 minuti (compresa la ricreazione) ripartite in 32 lezioni;
-2. docenti di materie speciali: 26 ore e 10 minuti (compresa la ricreazione) ripartite in 32
-lezioni;
-3. l’onere settimanale d’insegnamento dei docenti di sostegno pedagogico corrisponde a
-quello dei docenti titolari di scuola elementare. I colloqui e i contatti con altre istanze, la
-redazione di rapporti e le attività amministrative sono da programmare al di fuori dell’orario
-settimanale d’insegnamento.2
-c) docenti delle scuole speciali:
-- docenti di classe: 26 ore e 10 minuti (compresa la ricreazione) ripartite in 32 lezioni;
-- docenti di materie speciali: 26 ore e 10 minuti (compresa la ricreazione) ripartite in 32
-lezioni.
-d) …3
-e) docenti di scuola media:
-1. 25 ore lezione in generale;
-2. 28 ore lezione per i docenti di
-– educazione alimentare,
-– educazione fisica,
-– educazione musicale,
-– educazione visiva,
-– attività commerciali,
-– educazione alle arti plastiche.
-3. L’onere settimanale d’insegnamento dei docenti di sostegno pedagogico è di 25 ore lezione. A
-queste ore si aggiungono le attività, indicate all’art. 56, cpv. 2 e 3, del regolamento della
-scuola media del 18 settembre 1996, che comportano almeno 6 ore settimanali di presenza.
-Questo tempo non include la partecipazione obbligatoria agli organi d’istituto.4
-f) docenti di liceo e della scuola cantonale di commercio:
-1. 24 ore lezione in generale, opzioni complementari comprese;5
-2. 27 ore lezione per i docenti di educazione fisica e sportiva, arti visive, musica strumentale.
-g) …6
-h) docenti delle scuole professionali secondarie:
-SAM, SAA, LA ,SMP, SPAI, SA, SMC, SPC, SSPSS, SMT, SOS:
-1. 25 ore lezione in generale;
-2. 28 ore lezione docenti di educazione fisica, materie speciali, progettazione;
-
-Art. modificato dal R 15.6.2004; in vigore dal 1.9.2004 - BU 2004, 262.
-Lett. modificata dal R 26.6.2012; in vigore dal 1.8.2012 - BU 2012, 292.
-3 Lett. abrogata dal R 11.11.2003; in vigore dal 25.11.2003 - BU 2003, 378.
-4 Lett. modificata dal R 26.6.2012; in vigore dal 1.8.2012 - BU 2012, 292.
-5 Cifra modificata dal R 21.8.2007; in vigore dal 1.9.2007 - BU 2007, 589.
-6 Lett. abrogata dal R 11.11.2003; in vigore dal 25.11.2003 - BU 2003, 378.
-1
-2
+Art. 1
+Il presente regolamento definisce l’onere settimanale d’insegnamento (di seguito
+onere) dei docenti nominati, incaricati e supplenti a tempo pieno e gli oneri aggiuntivi. L’onere per i
+docenti a tempo parziale è adeguato di conseguenza.
+Docenti delle scuole comunali
+1L’onere dei docenti di scuola dell’infanzia è di 32 ore nelle sezioni con refezione e di
+Art. 2
+25 ore e 15 minuti nelle sezioni senza refezione.
+2L’onere dei docenti di scuola elementare è di 32 unità didattiche per 26 ore e 10 minuti, sia per i
+docenti titolari che per quelli di materie speciali.
+3Al di fuori di questo onere tutti i docenti comunali:
+a) devono essere presenti nella sede almeno un quarto d’ora prima dell’inizio dell’attività
+scolastica o dell’ingresso per la scuola dell’infanzia;
+b) sono tenuti a partecipare alle riunioni di istituto ed a quelle organizzate dall’ispettorato.
+4I docenti titolari inoltre, sempre al di fuori di questo onere:
+a) sono tenuti a partecipare ai colloqui con i genitori organizzati dalla direzione di istituto e/o
+richiesti dai genitori;
+b) sono tenuti a partecipare ai colloqui inerenti alla loro valutazione;
+c) sono tenuti alla sorveglianza degli allievi della loro sezione;
+d) sono tenuti, di regola per non più di mezz’ora al giorno, a partecipare alla sorveglianza degli
+allievi che per motivi di forza maggiore giungono a scuola prima dell’orario d’ingresso o non
+possono rientrare a domicilio subito dopo la fine dell’attività scolastica secondo un piano
+organizzato dalla direzione di istituto;
+e) sono tenuti a sorvegliare gli allievi alla partenza dei mezzi di trasporto per il rientro a casa a
+mezzogiorno e alla sera secondo le indicazioni della direzione di istituto;
+f) nei comuni nei quali sono istituiti periodi di scuola fuori sede, sono tenuti a parteciparvi con la
+propria sezione, secondo il calendario allestito dalla direzione di istituto. I docenti a metà
+tempo presenti per l’intero soggiorno devono essere compensati per il tempo eccedente il loro
+onere di insegnamento calcolato in base a quanto disposto dai cpv. 1 e 2.
+5I docenti titolari sono tenuti alla vigilanza durante le lezioni impartite da docenti speciali giusta
+l’art. 56 del regolamento delle scuole comunali del 3 luglio 1996.
+6I docenti contitolari di una sezione sono tenuti a due ore di compresenza in sede indicate
+nell’orario settimanale allo scopo di coordinare l’attività educativa. Per i contitolari di scuola
+elementare la prima settimana dell’anno scolastico è svolta di regola interamente in compresenza.
+Per i contitolari di scuola dell’infanzia la prima settimana dell’anno scolastico, o alternativamente le
+prime due settimane dell’anno scolastico al mattino oltre ad almeno quattro giorni di refezione,
+sono svolte di regola interamente in compresenza; la scelta deve essere comunicata
+tempestivamente alla direzione di istituto.
+Docenti delle scuole speciali
+1L’onere dei docenti di scuola speciale è di 32 unità didattiche per 26 ore e 10 minuti,
+Art. 3
+sia per i docenti titolari che per quelli di materie speciali.
+2Al di fuori di questo onere tutti i docenti di scuola speciale:
+a) devono essere presenti nella sede almeno un quarto d’ora prima dell’inizio dell’attività
+scolastica;
+b) sono tenuti a partecipare alle riunioni di istituto ed a quelle organizzate dalla direzione di
+istituto;
+c) sono tenuti a partecipare ai colloqui inerenti alla loro valutazione.
+3I docenti titolari inoltre, sempre al di fuori di questo onere:
 
 1
 
 406.150
-3. 32 ore lezione (+8 di preparazione in sede) docenti di lavoro, di laboratorio e di
-esercitazioni pratiche;
-4. 42 ore lezione capo laboratorio, capo ufficio tecnico.
-i)
-docenti delle scuole professionali superiori:
-SSST, SSIG, SSAT, SSFS, SSCI, SSMT, SSSAA:
-1. 25 ore lezione in generale;
-2. 28 ore lezione docenti di materie speciali e di progettazioni;
-3. 32 ore lezione (+8 di preparazione in sede) docenti di lavoro e laboratorio;
-4. 40 ore lezione docente assistente dei lavori di diploma;
-5. 42 ore lezione capo laboratorio;
-6. 42 ore docenti sistemisti con compiti che interessano più istituti. L’onere lavorativo di questi
-docenti segue il calendario civile, in particolare le vacanze sono disciplinate dall’art. 41
-Lord.7
-8
-l)
-…
-m) …9
-n) docenti di religione:
-fanno stato le disposizioni della Convenzione sull’organizzazione dell’insegnamento religioso e
-sullo statuto dell’insegnante di religione del 10 febbraio 1993.
-3Per esigenze organizzative dell’orario scolastico, l’orario dei docenti nominati può variare, di
-regola, per un massimo di due ore in sorpasso o in difetto del rapporto di nomina; le differenze
-(saldo orario) sono da compensare - rispettivamente recuperare - nel biennio successivo.10
-4Al momento del pensionamento totale il saldo orario del docente è, di regola, nullo. Nel caso in cui
-il saldo fosse positivo il docente ha diritto al relativo pagamento; nel caso in cui il saldo fosse
-negativo il docente deve compensarlo tramite le gratifiche per anzianità di servizio ancora valide,
-ma non utilizzate, il rimborso finanziario allo Stato o altre modalità da concordare con la Sezione
-amministrativa del DECS.11
-Docenti dell’Alta scuola pedagogica
-Art. 1a12 1Le ore annue di servizio dei docenti a tempo pieno di didattica disciplinare, di scienze
-dell’educazione e di altre materie dell’Alta scuola pedagogica (ASP) sono stabilite in 1968 ore, già
-dedotte le 4 settimane di vacanza.
-2Per i docenti che beneficiano di 5 o 6 settimane di vacanza in base alle disposizioni della LORD,
-le ore annue di servizio sono ridotte a 1927, rispettivamente 1886 ore.
-3La distribuzione delle ore nel corso dell’anno e delle settimane è di competenza della direzione
-dell’ASP che tiene conto dei giorni festivi infrasettimanali e di altri giorni riconosciuti dall’art. 73
-LORD.
-Denominatori per le attività di
-non insegnamento o attività particolari
-Art. 1b13 1Nel contesto del rapporto di nomina o di incarico le ore attribuite per attività di non
-insegnamento o per attività particolari, ai fini del saldo orario e del salario, hanno il seguente
-denominatore riferito all’onere settimanale d’insegnamento a tempo pieno e definito dal rapporto di
-nomina o di incarico:14
-Genere di attività di
-non insegnamento o
-attività particolari
+a)
+b)
 
-Attività di Denominatore di riferimento (Nomina o incarico = fa
-regola
-stato il denominatore definito dal rapporto di nomina
-presente o di incarico)
-nei gradi e Scuole medie Scuole
-Scuole Scuole
-negli ordini (SM)
-medie
-speciali professionali
-scolastici
-superiori
-(Ssp)
-(SP)
-(SMS)
+c)
 
-Lett. modificata dal R 18.1.2011; in vigore dal 1.1.2011 - BU 2011, 44; precedente modifica: BU 2009,
-286.
-8 Lett. abrogata dal R 11.11.2003; in vigore dal 25.11.2003 - BU 2003, 378.
-9 Lett. abrogata dal R 23.6.2009; in vigore dal 1.9.2009 - BU 2009, 286.
-10 Cpv. modifcato dal R 27.6.2006; in vigore dal 30.6.2006 - BU 2006, 199; precedenti modifiche: BU
-1998, 444; BU 2003, 425.
-11 Cpv. modificato dal R 17.8.2010; in vigore dal 30.8.2010 - BU 2010, 306; precedente modifica: BU
-2006, 199.
-12 Art. modificato dal R 15.6.2004; in vigore dal 1.9.2004 - BU 2004, 262; introdotto dal R 2.7.2002 - BU
-2002, 187.
-13 Art. introdotto dal R 5.9.2006; in vigore dal 1.9.2006 - BU 2006, 323.
-14 Cpv. modificato dal R 26.6.2012; in vigore dal 1.8.2012 - BU 2012, 292; precedenti modifiche: BU
-2007, 589; BU 2011, 44 e 520.
-7
+sono tenuti a partecipare alla sorveglianza delle ricreazioni secondo un piano organizzato
+dalla direzione di istituto;
+sono tenuti, di regola per non più di mezz’ora al giorno, a partecipare alla sorveglianza degli
+allievi che per motivi di forza maggiore giungono a scuola prima dell’orario d’ingresso o non
+possono rientrare a domicilio subito dopo la fine dell’attività scolastica secondo un piano
+organizzato dalla direzione di istituto;
+sono tenuti a sorvegliare gli allievi alla partenza dei mezzi di trasporto per il rientro a casa a
+mezzogiorno e alla sera.
+
+Docenti di scuola media
+1L’onere dei docenti di scuola media è di 25 ore-lezione in generale e di 28 ore-lezione
+Art. 4
+per i docenti di educazione alimentare, di educazione fisica, di educazione musicale, di
+educazione visiva, di arti plastiche, nonché di amministrazione e tecnica dell’informazione e della
+comunicazione.
+2Al di fuori di questo onere tutti i docenti di scuola media:
+a) sono tenuti a partecipare alle riunioni dei collegi dei docenti, dei consigli di classe e dei gruppi
+disciplinari;
+b) sono tenuti a partecipare agli incontri obbligatori con gli esperti di materia;
+c) sono tenuti a partecipare ai colloqui inerenti alla loro valutazione;
+d) sono tenuti a partecipare ai colloqui con i genitori organizzati dai docenti di classe e/o richiesti
+dagli interessati;
+e) sono tenuti alla sorveglianza alla partenza dei mezzi di trasporto per il rientro a casa degli
+allievi secondo un piano organizzato dalla direzione di istituto;
+f) a titolo facoltativo sono disponibili alla sorveglianza nel ristorante scolastico.
+3I docenti di classe inoltre, sempre al di fuori di questo onere, tengono tutti i contatti necessari allo
+svolgimento di questa funzione.
+Docenti di scuola media superiore
+1L’onere dei docenti di scuola media superiore è di 24 ore-lezione in generale e di 27
+Art. 5
+ore-lezione per i docenti di educazione fisica, di arti visive e di musica strumentale.
+2Al di fuori di questo onere tutti i docenti di scuola media superiore:
+a) sono tenuti a partecipare alle riunioni dei collegi dei docenti, dei consigli di classe e dei gruppi
+disciplinari;
+b) sono tenuti a partecipare agli incontri obbligatori con gli esperti di materia;
+c) sono tenuti a partecipare ai colloqui inerenti alla loro valutazione;
+d) sono tenuti a preparare, svolgere e assistere agli esami;
+e) sono tenuti a partecipare ai colloqui con i genitori o con gli allievi maggiorenni organizzati
+dalla direzione di istituto e/o richiesti dagli interessati.
+3I docenti di classe inoltre, sempre al di fuori di questo onere, tengono tutti i contatti necessari allo
+svolgimento di questa funzione.
+Docenti delle scuole professionali del secondario II
+1L’onere dei docenti delle scuole professionali del secondario II è di 25 ore-lezione.
+Art. 6
+Fanno eccezione:
+a) i docenti di educazione fisica, delle materie speciali, della progettazione e delle parti pratiche
+integrate per i quali l’onere è di 28 ore-lezione;
+b) i docenti di lavoro, di laboratorio e di esercitazioni pratiche, per i quali l’onere è di 32 orelezione, oltre ad 8 di preparazione in sede;
+c) i capi laboratorio, per i quali l’onere è di 42 ore-lezione.
+2Al di fuori di questo onere tutti i docenti delle scuole professionali del secondario II:
+a) sono tenuti a partecipare alle riunioni dei collegi dei docenti, dei consigli di classe e dei gruppi
+disciplinari;
+b) sono tenuti a partecipare agli incontri obbligatori con gli esperti di materia;
+c) sono tenuti a partecipare ai colloqui inerenti alla loro valutazione;
+d) collaborano alla preparazione, allo svolgimento e alla correzione delle procedure di
+qualificazione delle persone in formazione di cui sono responsabili;
+e) sono tenuti a partecipare ai colloqui con i genitori o con le persone in formazione maggiorenni
+organizzati dalla direzione di istituto e/o richiesti dagli interessati.
+3I docenti di classe inoltre, sempre al di fuori di questo onere, tengono tutti i contatti necessari allo
+svolgimento di questa funzione.
 
 2
 
 406.150
-Genere di attività di
-non insegnamento o
-attività particolari
-
-accompagnamento
-individuale
-alfabetizzazione
-informatica
-altre attività: da
-specificare
-
-Attività di Denominatore di riferimento (Nomina o incarico = fa
-regola
-stato il denominatore definito dal rapporto di nomina
-presente o di incarico)
-nei gradi e Scuole medie Scuole
-Scuole Scuole
-negli ordini (SM)
-medie
-speciali professionali
-scolastici
-superiori
-(Ssp)
-(SP)
-(SMS)
-SM; SMS; 25
-24
-nomina 25
-Ssp; SP
-o
-incarico
-SM
-25
-SM; SMS; nomina o
-Ssp; SP
-incarico
-
-nomina o
-incarico
-
-assistenza lavoro di
-SP
-diploma
-attività a favore di terzi SM; SMS; nomina o
-Ssp; SP
-incarico
-
-nomina nomina o
-o
-incarico
-incarico
-40
-
-nomina o
-incarico
-
-nomina nomina o
-o
-incarico
-incarico
-
-attività corali e di
-musica d’insieme
-attività
-parascolastiche
-capo laboratorio
-
-SMS
-
-capo ufficio tecnico
-
-SP
-
-collaboratore/trice di
-direzione
-
-SM; SMS; 25
-Ssp; SP
-
-24
-
-collaborazione uffici
-dipartimentali
-
-SM; SMS; nomina o
-Ssp; SP
-incarico
-
-nomina o
-incarico
-
-SM
-
-24
-25
-
-SP
-
-commissione o gruppi SM; SMS; 25
-di lavoro interni alla
-Ssp; SP
-sede
-consulenza per
-SP
-l’alimentazione
-coordinamento stages SP
-
-24
-
+Docenti delle scuole specializzate superiori
+1L’onere dei docenti delle scuole specializzate superiori è di 25 ore-lezione. Fanno
+Art. 7
+eccezione:
+a) i docenti di materie speciali e di progettazione, per i quali l’onere è di 28 ore-lezione;
+b) i docenti di lavoro e di laboratorio, per i quali l’onere è di 32 ore-lezione, oltre ad 8 di
+preparazione in sede;
+c) i capi laboratorio, per i quali l’onere è di 42 ore-lezione.
+2Al di fuori di questo onere tutti i docenti delle scuole specializzate superiori:
+a) sono tenuti a partecipare alle riunioni dei collegi dei docenti, dei consigli di classe e dei gruppi
+disciplinari;
+b) sono tenuti a partecipare agli incontri obbligatori con gli esperti di materia;
+c) sono tenuti a partecipare ai colloqui inerenti alla loro valutazione;
+d) collaborano alla preparazione, allo svolgimento e alla correzione delle procedure di
+qualificazione delle persone in formazione di cui sono responsabili;
+e) sono tenuti a partecipare ai colloqui con le persone in formazione organizzati dalla direzione
+di istituto e/o richiesti dagli interessati.
+Docenti di istruzione religiosa
+Art. 8
+Per i docenti di istruzione religiosa fanno stato le disposizioni della convenzione
+sull’organizzazione dell’insegnamento religioso e sullo statuto dell’insegnante di religione del 20
+aprile 2017. Denominatori per le attività di non insegnamento o le attività particolari
+Denominatori per le attività di non insegnamento o le attività particolari
+Art. 9
+Ai fini del saldo orario e del salario, nel contesto del rapporto di nomina o di incarico, le
+ore attribuite per attività di non insegnamento o per attività particolari hanno il seguente
+denominatore unico riferito all’onere a tempo pieno:
+Genere di attività di non insegnamento
+o attività particolari
+abilitazione scuole professionali
+accompagnamento individuale
+alfabetizzazione informatica
+assistente scuole comunali
+assistenza lavoro di diploma
+attività a favore di terzi
+attività corali, teatrali e musica
+d’insieme
+attività parascolastiche
+collaborazione unità dipartimentali*
+commissione o gruppi di lavoro interni
+alla sede*
+consulenza per l’alimentazione
+coordinamento stages
 direttore/trice
-
-nomina o
-incarico
-25
-
-nomina o
-incarico
-24
-
-25
-
-24
-
-esperto scuola media SM; SMS; 24
-SP
-formazione a distanza SP
-
-24
-
 docente di classe
-docente di pratica
-professionale DFA
+docente di laboratorio di didattica
+disciplinare SUPSI/DFA
+docente di pratica professionale
+SUPSI/DFA
 docente mediatore
-
-SM; SMS;
-SP
-SM; SMS;
-SP
-SM; SMS
-SP
-
-nomina o
-incarico
-25
-
-24
-nomina o
-incarico
-25
-
-SP
-
-ispettorato
-
-SP
-
-lavoro di maturità
-
-SMS; SP
-
-24
-
-monte ore
-
-SM; SMS; 25
-Ssp; SP
-
-24
-
-ora di classe
-
-SM
-
-progetto
-SP
-interdisciplinare
-responsabile
-SM
-audiovisivi
-responsabile di
-SP
-area/formazione/sezio
-ne
-responsabile
-SM; SP
-laboratorio di
-
-nomina
-o
-incarico
-nomina nomina o
-o
-incarico
-incarico
-nomina 25
-o
-incarico
-nomina o
-incarico
-25
-
-25
-
-formazione e
-aggiornamento in
-proprio (abilitazione)
+docente mentore SUPSI/DFA
+esperto di materia scuola media
+formazione a distanza
 gestione casi difficili
+Ispettorato
+lavoro di maturità
+membro CDD eletto dai docenti
+monte ore*
+ora di classe
+preparazione corsi*
+progetto interdisciplinare
+responsabile audiovisivi
+responsabile di
+area/formazione/sezione
+responsabile laboratorio materie
+scientifiche
+responsabile informatica
+studio assistito
 
-SM; Ssp;
-SP
+Scuole
+comunali
 
-nomina o
-incarico
-nomina o
-incarico
-25
+Scuole
+medie
 
-25
-
-nomina 25
-o
-incarico
-nomina o
-incarico
-25
-nomina 25
-o
-incarico
+RL
 
 25
 25
+RL
+
+RL
+
+Denominatore di riferimento
+Scuole Scuole
+Scuole
+Scuole
+speciali medie professionali specializzate
+superiori
+sec. II
+superiori
+25
+25
+32
+24
+25
+25
+RL
+
+RL
+
+RL
+40
+RL
+
+RL
+40
+RL
+
+RL
+
+RL
+
+RL
+24
+
+25
+RL
+25
+
+RL
+32
+
+RL
+24
+
+RL
+25
+
+RL
+25
+
+RL
+
+RL
+
+RL
+
+RL
+32
+
+RL
+24
+24
+
+RL
+25
+RL
+25
+
+RL
+25
+RL
+25
+
+RL
+25
+24
+25
+
+24
+
+24
+25
+
 25
 25
 25
 
+24
+24
+24
+RL
+
+25
+
+25
+
+24
+RL
+
+24
+RL
+
+RL
+25
+25
+25
+
+RL
+
+24
+24
+24
+
+25
+25
+
+25
+25
+
+25
+
+25
+
+32
+
+32
+32
+
+24
+
+25
+25
+
+25
+25
+
+24
+
+25
+
+25
+
+25
+
+24
+
+25
+25
+
+25
 25
 
 3
 
 406.150
-Genere di attività di
-non insegnamento o
-attività particolari
-
-Attività di Denominatore di riferimento (Nomina o incarico = fa
-regola
-stato il denominatore definito dal rapporto di nomina
-presente o di incarico)
-nei gradi e Scuole medie Scuole
-Scuole Scuole
-negli ordini (SM)
-medie
-speciali professionali
-scolastici
-superiori
-(Ssp)
-(SP)
-(SMS)
-
-informatica
-responsabile
-laboratorio materie
-scientifiche
-responsabile rete
-informatica
-studio assistito
-
-SM; SMS; 25
-SP
-
-24
-
-25
-
-SMS; SP
-
-24
-
-25
-
 tutore talenti sportivi
-
-SMS
-
-24
-
 vicedirettore/trice
-
-SM; SMS; 25
-SP
-SP
-
-24
-
 vigilanza didattica
 
-SP
+RL
+*
+
+25
+
+32
+
+24
+24
 
 25
 25
 24
 
-2Se non specificato nel capoverso 1, per i docenti nominati e/o incaricati in più gradi od ordini
+25
+25
+24
 
-scolastici con denominatori differenti, per l’attività di non insegnamento o per le attività particolari fa
-stato il denominatore di nomina o di incarico valido per il grado e l’ordine scolastico dove si presta
-l’attività non d’insegnamento o l’attività particolare. Se l’attività non è prestata per un grado od
-ordine scolastico, ma ha carattere amministrativo, fa stato il denominatore più basso.
-3Ritenuto il capoverso precedente, per i docenti nominati e/o incaricati in materie con
-denominatore diverso, fa stato il denominatore più basso.
-Art. 1c15 1Il rimborso delle spese, previsto dall’art. 22 della legge sulle scuole professionali del 2
-ottobre 1996, richiesto ai docenti che hanno beneficiato di una riduzione dell’onere di
-insegnamento durante lo svolgimento dell’abilitazione presso l’Istituto universitario federale per la
-formazione professionale, corrisponde al numero di moduli svolti.
-2Se il docente cessa l’attività di insegnamento, per continuare la propria attività professionale
-presso un altro datore di lavoro o in proprio, nei primi 6 anni dopo avere conseguito l’abilitazione è
-richiesto un rimborso delle spese proporzionale agli anni di insegnamento:
+denominatore in base al rapporto di lavoro
+dettagli da specificare nella banca dati sotto materie e attività
+
+Variazioni dell’orario per i docenti nominati
+1Per esigenze organizzative dell’orario scolastico, l’orario dei docenti nominati può
+Art. 10
+variare, di regola, per un massimo di due ore in sorpasso o in difetto del rapporto di nomina.
+2Le differenze (saldo orario) sono da compensare rispettivamente da recuperare nel biennio
+successivo e ad eccezione di quanto previsto all’art. 11 cpv. 2 non sono pagate.
+Saldo orario alla fine del rapporto di impiego
+1Alla fine del rapporto d’impiego il saldo orario del docente è di regola nullo.
+Art. 11
+2Nel caso in cui il saldo fosse positivo il docente ha diritto al relativo pagamento.
+3Nel caso in cui il saldo fosse negativo il docente deve compensarlo tramite le gratifiche per
+anzianità di servizio ancora valide ma non utilizzate, il rimborso finanziario allo Stato o altre
+modalità da concordare con l’istanza designata dal Dipartimento.
+Rimborso spese per abilitazione scuole professionali
+1Il rimborso delle spese richiesto ai docenti che hanno beneficiato di una riduzione
+Art. 12
+dell’onere di insegnamento durante lo svolgimento dell’abilitazione presso l’Istituto universitario
+federale per la formazione professionale, previsto dall’art. 22 della legge sulle scuole professionali
+del 2 ottobre 1996, corrisponde al numero di moduli svolti.
+2Il docente che cessa l’attività di insegnamento per continuare la propria attività professionale
+presso un altro datore di lavoro o in proprio nei primi 6 anni dopo avere conseguito l’abilitazione è
+tenuto al rimborso delle spese sostenute dallo Stato per l’abilitazione e per il salario di cui ha
+beneficiato per svolgere l’abilitazione in ragione:
 –
-dopo il primo anno di insegnamento un rimborso del 90% delle spese sostenute dallo Stato
-per abilitare il docente e del salario di cui ha beneficiato per svolgere l’abilitazione;
+del 90% dopo il primo anno di insegnamento;
 –
-dopo il secondo anno di insegnamento un rimborso del 70% delle spese sostenute dallo Stato
-per abilitare il docente e del salario di cui ha beneficiato per svolgere l’abilitazione;
+del 70% dopo il secondo anno di insegnamento;
 –
-dopo il terzo anno di insegnamento un rimborso del 50% delle spese sostenute dallo Stato per
-abilitare il docente e del salario di cui ha beneficiato per svolgere l’abilitazione;
+del 50% dopo il terzo anno di insegnamento;
 –
-dopo il quarto anno di insegnamento un rimborso del 40% delle spese sostenute dallo Stato
-per abilitare il docente e del salario di cui ha beneficiato per svolgere l’abilitazione;
+del 40% dopo il quarto anno di insegnamento;
 –
-dopo il quinto anno di insegnamento un rimborso del 30% delle spese sostenute dallo Stato
-per abilitare il docente e del salario di cui ha beneficiato per svolgere l’abilitazione;
+del 30% dopo il quinto anno di insegnamento;
 –
-dopo il sesto anno di insegnamento un rimborso del 20% delle spese sostenute dallo Stato
-per abilitare il docente e del salario di cui ha beneficiato per svolgere l’abilitazione.
-3Se il docente, per sua colpa, non termina l’abilitazione, è richiesto il rimborso integrale delle spese
+del 20% dopo il sesto anno di insegnamento.
+3Se il docente per sua colpa non termina l’abilitazione è tenuto al rimborso integrale delle spese
 sostenute dallo Stato come pure del salario di cui ha beneficiato durante il percorso abilitativo.
+Abrogazione
+Art. 13
+Il regolamento concernente l’onere d’insegnamento dei docenti del 20 agosto 1997 è
+abrogato.
 Entrata in vigore
-Art. 2
-Il presente regolamento è pubblicato nel Bollettino ufficiale delle leggi e degli atti
-esecutivi del Cantone Ticino ed entra in vigore retroattivamente il 1° agosto 1997.
-Pubblicato nel BU 1997, 435.
+Art. 14
+Il presente regolamento è pubblicato nel Bollettino ufficiale delle leggi ed entra in vigore
+il 1° agosto 2018.
 
-15
+Pubblicato nel BU 2018, 183.
 
 4
-
-Art. introdotto dal R 9.11.2011; in vigore dal 1.9.2011 - BU 2011, 520.
