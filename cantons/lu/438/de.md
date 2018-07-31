@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "438"
 title: "Reglement über die Aufnahme, die Promotion und die Abschlussprüfungen an den Fachmittelschulen des Kantons Luzern"
 lang: "de"
-version: "2017-08-01"
-source: "https://www.lexfind.ch/tolv/53649/de"
+version: "2018-08-01"
+source: "https://www.lexfind.ch/tolv/53650/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10092"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Reglement
 über die Aufnahme, die Promotion und die
 Abschlussprüfungen an den Fachmittelschulen
 des Kantons Luzern
-vom 14. Dezember 2004 (Stand 1. August 2017)
+vom 14. Dezember 2004 (Stand 1. August 2018)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf die §§ 8 und 36 Unterabsatz a des Gesetzes über die Berufsbildung und die
@@ -35,8 +35,8 @@ c.
 auf Studiengänge im nichtuniversitären Tertiärbereich vorbereiten.
 2
 Im Kanton Luzern werden Studiengänge für die Berufsfelder Pädagogik, Musik und
-Soziales angeboten. Sie werden mit dem Fachmittelschulausweis sowie zusätzlich mit
-der Fachmaturität (Studiengänge Pädagogik und Musik) abgeschlossen. *
+Soziale Arbeit angeboten. Sie werden mit dem Fachmittelschulausweis sowie zusätzlich
+mit der Fachmaturität (Studiengänge Pädagogik und Musik) abgeschlossen. *
 1
 
 3
@@ -103,8 +103,10 @@ dem EDK-Reglement richten.
 
 Allgemeinbildende und berufsfeldbezogene Fächer, Instrumentalunterricht und Freifächer
 1
-Allgemeinbildende Fächer sind Deutsch, Französisch, Italienisch, Englisch, Mathematik, Biologie, Physik, Chemie, Geschichte, Geografie, Wirtschaft und Recht, Informatik,
-Religionskunde und Ethik, Sport sowie weitere im Rahmen der Wochenstundentafel genehmigte Fächer.
+Allgemeinbildende Fächer sind Deutsch, Französisch, Englisch, Mathematik, Biologie,
+Physik, Chemie, Geschichte, Geografie, Wirtschaft und Recht, Informatik,
+Religion/Ethik, Sport sowie weitere im Rahmen der Wochenstundentafel genehmigte
+Fächer. *
 2
 
 Die berufsfeldbezogenen Fächer richten sich nach dem Lehrplan in dem gewählten
@@ -127,11 +129,14 @@ Lernende, die in den Semesterzeugnissen einen Durchschnitt von mindestens 4,5 er
 
 § 7
 1
-2
 
 Klassenbestände
 Die Klassenbestände betragen mindestens 14 und höchstens 24 Lernende.
-Die Dienststelle Berufs- und Weiterbildung3 kann Ausnahmen bewilligen.
+
+2
+
+Die Dienststelle Gymnasialbildung kann in Absprache mit der Dienststelle Berufs- und
+Weiterbildung Ausnahmen bewilligen. *
 
 § 8
 
@@ -165,8 +170,6 @@ Das Arbeitsverhalten und das Verhalten in der Gemeinschaft werden mit folgenden
 ganzen Noten beurteilt:
 1
 
-3
-
 Note
 
 Bedeutung
@@ -179,65 +182,58 @@ gut
 mangelhaft
 ungenügend
 
-Gemäss Beschluss über die Änderung von Reglementen im Zusammenhang mit der Strukturreform
-BKD vom 15. Januar 2008, in Kraft seit dem 20. Januar 2008 (G 2008 18), wurde in den §§ 7, 16a,
-29 und 32 die Bezeichnung «Bildungs- und Kulturdepartement» durch «Dienststelle Berufs- und Weiterbildung» ersetzt.
+3 Organe
+§ 10 *
+
+Zuständige Dienststellen *
+Die Dienststelle Gymnasialbildung organisiert und koordiniert die pädagogischen und
+fachlichen Belange der kantonalen Fachmittelschulen. *
+1
 
 4
 
 Nr. 438
 
-3 Organe
-§ 10 *
-
-Dienststelle Berufs- und Weiterbildung
-Die Dienststelle Berufs- und Weiterbildung organisiert und koordiniert die kantonalen
-Fachmittelschulen.
-1
-
 2
 
-Sie trifft alle Entscheide im Fachmittelschulbereich, die nicht einer anderen Behörde
-oder Stelle zugeordnet sind. Sie kann ihre Befugnisse delegieren.
+Sie trifft alle diesbezüglichen Entscheide im Fachmittelschulbereich, die nicht einer
+anderen Behörde oder Stelle zugeordnet sind. Sie kann ihre Befugnisse delegieren. *
 3
 
 Sie hat namentlich folgende Aufgaben: Sie
-a.
-ist verantwortlich für die Vorbereitung, Durchführung und Überwachung der Abschlussprüfungen an Fachmittelschulen,
+a. * ist verantwortlich für die Vorbereitung, Durchführung und Überwachung der Aufnahme- und Abschlussprüfungen an Fachmittelschulen,
 b.
 wählt auf Antrag der Schulleitung die Prüfungsexpertinnen und -experten und
 c.
 erlässt Weisungen über das Verfassen der selbständigen Abschlussarbeit und der
 Fachmaturitätsarbeit.
+4
+In personellen und betrieblichen Belangen ist für die Schulstandorte Baldegg und Sursee die Dienststelle Gymnasialbildung und für den Schulstandort Luzern die Dienststelle
+Berufs- und Weiterbildung zuständig. *
 
 § 10a *
+1
 
 Koordinationsgruppe Aufnahmeprüfungen
-Die Dienststelle Berufs- und Weiterbildung setzt für die Vorbereitung, Durchführung
-und Überwachung der Aufnahmeprüfungen an die Fachmittelschulen sowie für weitere
-ihr übertragene Aufgaben eine Koordinationsgruppe von fünf bis sieben Mitgliedern ein.
-1
+
+…*
 
 § 11
 
 Schulleitung
-Die Schulleitung ist zuständig für die pädagogische, personelle, organisatorische und
+Die Schulleitung ist zuständig für die pädagogische, personelle, betriebliche und
 administrative Führung der Fachmittelschule sowie für die Schulentwicklung vor Ort.
-Sie kann Befugnisse und Aufgaben delegieren.
+Sie kann Befugnisse und Aufgaben delegieren. *
 1
 
 2
 
-Die Schulleitung
+Die Schulleitung entscheidet nach den Vorgaben der zuständigen Dienststelle *
 a. * …
-b.
-entscheidet über die Aufnahme der Lernenden,
-c.
-entscheidet über die Zulassung der Lernenden zu den Abschlussprüfungen und
-über die Dispensationsgesuche in einzelnen Fächern,
-d.
-entscheidet über alle übrigen Fragen des Angebots, der Organisation und des
-Betriebs , soweit dieses Reglement keine anderen Zuständigkeiten vorsieht.
+b. * über die Aufnahme der Lernenden,
+c. * über die Zulassung der Lernenden zu den Abschlussprüfungen und über die Dispensationsgesuche in einzelnen Fächern,
+d. * über alle übrigen Fragen des Angebots, der Organisation und des Betriebs, soweit
+dieses Reglement keine anderen Zuständigkeiten vorsieht.
 
 § 12
 
@@ -247,16 +243,13 @@ der Klassenlehrperson geleitet.
 1
 
 2
-3
 
 Sie entscheidet über die Promotion der Lernenden.
 
+3
+
 In der Regel nimmt die Schulleitung mit beratender Stimme an den Sitzungen der
 Klassenkonferenz teil.
-
-Nr. 438
-
-5
 
 § 13
 
@@ -267,6 +260,10 @@ Die Fachlehrpersonen nehmen als Examinierende die Aufnahme- und die Abschlusspr�
 2
 
 Sie beantragen den Expertinnen und Experten die Noten der Abschlussprüfungen.
+
+Nr. 438
+
+5
 
 § 14
 
@@ -317,10 +314,6 @@ kann nicht wiederholt werden.
 
 Die Schulleitung entscheidet über die Aufnahme.
 
-6
-
-Nr. 438
-
 § 16a *
 
 Beschränkte Platzzahl
@@ -332,6 +325,10 @@ Rangierung in der Aufnahmeprüfung.
 2
 …*
 1
+
+6
+
+Nr. 438
 
 § 16b *
 
@@ -383,8 +380,6 @@ promoviert.
 
 Wer provisorisch promoviert wird, muss im folgenden Semester die Bedingungen für
 die definitive Promotion erfüllen. Andernfalls müssen die beiden vorausgegangenen Semester wiederholt werden, wobei das erste Semester nach der Rückversetzung als Probezeit gilt. § 20 bleibt vorbehalten. *
-
-Nr. 438
 3
 
 Aus wichtigen Gründen kann die Klassenkonferenz das Provisorium um längstens ein
@@ -396,7 +391,18 @@ Semester verlängern.
 
 Wiederholung
 Lernende dürfen nur einmal ein Schuljahr wiederholen.
-Die Wiederholung des ersten Schuljahres ist in der Regel nicht möglich.
+
+Die Wiederholung des ersten Schuljahres ist in der Regel nicht möglich. Über Ausnahmen entscheidet die Schulleitung. *
+
+Nr. 438
+
+§ 20a *
+
+Übertritt in die Fachmaturitätsausbildung im Studiengang Musik
+Im Studiengang Musik muss für den Übertritt in die Fachmaturitätsausbildung der
+Fachmittelschulausweis erfolgreich erworben und dabei im Fach Musik mindestens die
+Note 4,5 erreicht werden.
+1
 
 5 Abschlussprüfungen
 5.1 Allgemeines
@@ -417,8 +423,7 @@ der Fachmaturität. *
 2
 
 Höchstens drei Prüfungsfächer können vorher, frühestens Ende des vierten Semesters
-abgeschlossen werden. Die Dienststelle Berufs- und Weiterbildung legt die vorgängig
-abzuschliessenden Prüfungsfächer fest. *
+abgeschlossen werden. Die Dienststelle Gymnasialbildung legt die vorgängig abzuschliessenden Prüfungsfächer fest. *
 3
 
 In den Prüfungen wird im Wesentlichen der Unterrichtsstoff der beiden letzten Jahre
@@ -451,11 +456,24 @@ In den prüfungsfreien Fächern ist die Erfahrungsnote zugleich die Abschlussnot
 
 Nr. 438
 
+§ 23a *
+
+Verhinderung
+Wer eine Abschlussprüfung aus wichtigen Gründen nicht antreten oder zu Ende führen
+kann, hat die Schulleitung umgehend zu informieren und gegebenenfalls ein Arztzeugnis
+einzureichen. Die Schulleitung kann bei begründeter Absenz besondere Nachprüfungen
+anordnen.
+1
+
+2
+
+Bleibt jemand einer Prüfung unentschuldigt fern, gilt die gesamte Abschlussprüfung als
+abgelegt und nicht bestanden.
+
 § 24
 
 Wiederholung der Abschlussprüfung
-Wer die Abschlussprüfung nicht besteht, kann sich frühestens nach einem Jahr erneut
-dazu anmelden.
+Wer die Abschlussprüfung für den Fachmittelschulausweis nicht besteht, kann sich frühestens nach einem Jahr erneut dazu anmelden. *
 1
 
 2
@@ -471,7 +489,8 @@ werden.
 
 2
 
-Die Schulleitung entscheidet auf Antrag der Notenkonferenz, ob die Prüfung wiederholt werden kann.
+Die Schulleitung entscheidet, ob die Prüfung wiederholt werden kann. *
+
 3
 
 Über jeden Vorfall ist ein Protokoll zuhanden der Schulleitung aufzunehmen.
@@ -480,24 +499,29 @@ Die Schulleitung entscheidet auf Antrag der Notenkonferenz, ob die Prüfung wied
 § 26
 
 Abschluss mit Fachmittelschulausweis
-Der Abschluss mit Fachmittelschulausweis umfasst neun Noten, nämlich in
+Der Abschluss mit Fachmittelschulausweis umfasst neun Fachnoten, nämlich in *
 a.
 Deutsch,
-b.
-Französisch oder Italienisch,
+b. * Französisch,
 c.
 Englisch,
 d.
 Mathematik,
 e. * den drei Lernbereichen Naturwissenschaften (Durchschnitt der Einzelnoten in
-Biologie, Chemie und Physik), Sozialwissenschaften (Durchschnitt der Einzelnoten in Geschichte, Geografie und Wirtschaft) sowie Musische Aktivitäten und
-Sport (Durchschnitt der Einzelnoten in Musik, Bildnerischem Gestalten/Technischem Gestalten und Sport),
-f.
-einem berufsfeldbezogenen Fach gemäss gewähltem Berufsfeld, welches nicht
-identisch ist mit den Fächern gemäss den Unterabsätzen a bis e (z.B. Pädagogische Psychologie, Religionskunde, Ethik, Philosophie, berufsfeldbezogene Sozialwissenschaften oder berufsfeldbezogene Naturwissenschaften),
+Biologie, Chemie und Physik), Sozialwissenschaften (Durchschnitt der Einzelnoten in Geschichte, Geografie sowie Wirtschaft und Recht) sowie Musische Aktivitäten und Sport (Durchschnitt der Einzelnoten in Musik, Bildnerischem
+Gestalten/Technischem Gestalten und Sport),
+f. * einem berufsfeldbezogenen Fach gemäss gewähltem Berufsfeld, welches nicht
+identisch ist mit den Fächern gemäss Absatz 1a–e,
 g.
 einer selbständigen Arbeit.
+1
+
+Nr. 438
+
+9
+
 2
+
 Der Fachmittelschulausweis wird erteilt, wenn gleichzeitig
 a.
 der Durchschnitt aus allen Fachnoten mindestens 4,0 erreicht,
@@ -506,11 +530,6 @@ höchstens drei Fachnoten ungenügend sind und
 c.
 die Summe der Notenabweichungen von 4,0 nach unten nicht mehr als 2,0 Punkte
 beträgt.
-1
-
-Nr. 438
-
-9
 
 § 27
 
@@ -522,8 +541,8 @@ Berufsfeldes selbständig zu lösen und zu präsentieren.
 
 2
 
-Die selbständige Arbeit muss innert einer bestimmten Frist verfasst und präsentiert
-werden. Die Lernenden werden dabei von einer oder mehreren Lehrpersonen begleitet.
+Die selbständige Arbeit muss innert einer von der Schulleitung bestimmten Frist verfasst und präsentiert werden. Die Lernenden werden dabei von einer oder mehreren
+Lehrpersonen begleitet. *
 
 § 28
 
@@ -556,7 +575,8 @@ praktisch durchgeführt.
 § 29
 
 Fachmittelschulausweis
-Der Fachmittelschulausweis wird von der Dienststelle Berufs- und Weiterbildung ausgestellt und von der Schulleitung mitunterzeichnet.
+Der Fachmittelschulausweis wird von der Dienststelle Gymnasialbildung ausgestellt
+und von der Schulleitung mitunterzeichnet. *
 1
 
 2
@@ -571,37 +591,47 @@ die Noten in den allgemeinbildenden und den belegten berufsfeldbezogenen Fächer
 d.
 das Thema und die Bewertung der selbständigen Arbeit.
 
-5.3 Fachmaturität
-§ 30
-
-Abschluss mit Fachmaturität
-Das Fachmaturitätszeugnis umfasst
-a.
-den Fachmittelschulausweis in Allgemeinbildung mit gewähltem Berufsfeld,
-1
-
 10
 
 Nr. 438
 
-b.
+5.3 Fachmaturität
+§ 30
 
-den Ausweis von Praktika im gewählten Berufsfeld von mindestens 12 und höchstens 40 Wochen Dauer oder von praktischen individuellen Leistungen von mindestens 120 Lektionen Dauer oder einer ergänzenden Allgemeinbildung für den
-Zugang zu den pädagogischen Hochschulen und
-c.
-den Nachweis einer Fachmaturitätsarbeit im gewählten Berufsfeld in Form eines
-Praktikumsberichtes mit Evaluation oder in Form einer Arbeit aus dem Bereich
-der praktischen Leistungen, die schriftlich oder praktisch abzulegen und schriftlich oder mündlich zu verteidigen ist.
+Abschluss mit Fachmaturität
+Der Abschluss mit Fachmaturität umfasst *
+a.
+den Fachmittelschulausweis in Allgemeinbildung mit gewähltem Berufsfeld,
+b. * den Nachweis von praktischen Leistungen von mindestens 120 Lektionen Dauer
+(Fachmaturität Musik) oder einer ergänzenden Allgemeinbildung für den Zugang
+zu den pädagogischen Hochschulen (Fachmaturität Pädagogik) und
+c. * den Nachweis einer Fachmaturitätsarbeit im gewählten Berufsfeld in Form einer
+Arbeit aus dem Bereich der praktischen Leistungen beziehungsweise der ergänzenden Allgemeinbildung.
 2
-An Stelle von ausgewiesenen Praktika beziehungsweise praktischen Leistungen zählt
-für das Berufsfeld Pädagogik eine ergänzte Allgemeinbildung.
+…*
+1
+
+2bis
+
+Die praktischen Leistungen beziehungsweise die ergänzende Allgemeinbildung wird
+mit einer Abschlussprüfung abgeschlossen, die sich aus verschiedenen Teilprüfungen zusammensetzt. Für die Zulassung zur Abschlussprüfung muss die Fachmaturitätsarbeit
+mindestens mit genügend bewertet sein. *
 3
 
-Die praktischen Leistungen und die Fachmaturitätsarbeit werden von der Fachmittelschule in Zusammenarbeit mit den Betreuerinnen und Betreuern des Praktikums oder
-der individuellen Leistungen bewertet.
+…*
+
 4
 
-Die Fachmaturität ist bestanden, wenn die Voraussetzungen für die Erteilung des Fachmittelschulausweises gegeben sind und die praktischen Leistungen sowie die Fachmaturitätsarbeit mindestens mit genügend bewertet wurden.
+Die Fachmaturität ist bestanden, wenn die Voraussetzungen für die Erteilung des Fachmittelschulausweises gegeben sind und *
+a. * die Abschlussprüfung sowie die Fachmaturitätsarbeit mindestens mit genügend
+bewertet wurden,
+b. * höchstens zwei Noten der Abschlussprüfung ungenügend sind und
+c. * die Summe der Notenabweichungen von 4,0 nach unten nicht mehr als 1,0 Punkt
+beträgt.
+5
+Wer die Abschlussprüfung gemäss Absatz 2bis nicht besteht, kann die Prüfung einmal
+wiederholen. Die Wiederholung der Fachmaturitätsarbeit richtet sich nach § 31 Absatz
+3. *
 
 § 31
 
@@ -617,13 +647,18 @@ Sie wird von der betreuenden Lehrperson und von einer weiteren, von der Schullei
 bestimmten Fachlehrperson beurteilt und bewertet.
 3
 
-Ist die Fachmaturitätsarbeit ungenügend, kann innerhalb eines Jahres eine neue Arbeit
-vorgelegt werden. Eine weitere Wiederholung ist ausgeschlossen.
+Ist die Fachmaturitätsarbeit ungenügend, kann innerhalb einer von der Schulleitung
+festgelegten Frist eine neue Arbeit vorgelegt werden. Eine weitere Wiederholung ist ausgeschlossen. *
+
+Nr. 438
+
+11
 
 § 32
 
 Fachmaturitätszeugnis
-Das Fachmaturitätszeugnis wird von der Dienststelle Berufs- und Weiterbildung ausgestellt und von der Schulleitung mitunterzeichnet.
+Das Fachmaturitätszeugnis wird von der Dienststelle Gymnasialbildung ausgestellt und
+von der Schulleitung mitunterzeichnet. *
 1
 
 2
@@ -637,14 +672,9 @@ c.
 die Noten in den allgemeinbildenden und den belegten berufsfeldbezogenen Fächern,
 d.
 das Thema und die Bewertung der selbständigen Arbeit,
-e.
-die Beurteilung der praktischen Leistungen beziehungsweise der zusätzlichen Allgemeinbildung für den Zugang zu den pädagogischen Hochschulen,
+e. * die Beurteilung der praktischen Leistungen beziehungsweise der ergänzenden Allgemeinbildung für den Zugang zu den pädagogischen Hochschulen,
 f.
 das Thema und die Bewertung der Fachmaturitätsarbeit.
-
-Nr. 438
-
-11
 
 5.4 … *
 § 33 *
@@ -655,13 +685,13 @@ Nr. 438
 § 34
 
 Kosten
-Das Schulgeld sowie die Prüfungs- und Diplomgebühren richten sich nach der Schulgeldverordnung des Kantons Luzern4.
+Das Schulgeld sowie die Prüfungs- und Diplomgebühren richten sich nach der Schulgeldverordnung des Kantons Luzern3.
 1
 
 § 35
 
 Rechtsmittel
-Gegen Verfügungen und Entscheide nach diesem Reglement kann gemäss § 51 des Gesetzes über die Berufsbildung und die Weiterbildung 5 schriftlich und begründet Beschwerde geführt werden. *
+Gegen Verfügungen und Entscheide nach diesem Reglement kann gemäss § 51 des Gesetzes über die Berufsbildung und die Weiterbildung 4 schriftlich und begründet Beschwerde geführt werden. *
 1
 
 2
@@ -674,8 +704,8 @@ Inkraftsetzung
 Das Reglement tritt rückwirkend auf den 1. August 2004 in Kraft. Es ist zu veröffentlichen.
 1
 
+3
 4
-5
 
 SRL Nr. 544
 SRL Nr. 430
@@ -689,15 +719,29 @@ Element
 Erlass
 Ingress
 § 1 Abs. 2
+§ 1 Abs. 2
 § 1 Abs. 3, b.
 §2
 §3
 § 4 Abs. 2
 § 4 Abs. 3
+§ 6 Abs. 1
 § 6 Abs. 3
+§ 7 Abs. 2
 § 10
+§ 10
+§ 10 Abs. 1
+§ 10 Abs. 2
+§ 10 Abs. 3, a.
+§ 10 Abs. 4
 § 10a
+§ 10a Abs. 1
+§ 11 Abs. 1
+§ 11 Abs. 2
 § 11 Abs. 2, a.
+§ 11 Abs. 2, b.
+§ 11 Abs. 2, c.
+§ 11 Abs. 2, d.
 § 15
 § 15 Abs. 1
 § 15 Abs. 2
@@ -708,28 +752,58 @@ Ingress
 § 16a Abs. 2
 § 16b
 § 19 Abs. 2
+§ 20 Abs. 2
+§ 20a
 § 22 Abs. 1
 § 22 Abs. 2
+§ 22 Abs. 2
+§ 23a
+§ 24 Abs. 1
 § 25
+§ 25 Abs. 2
+§ 26 Abs. 1
+§ 26 Abs. 1, b.
 § 26 Abs. 1, e.
+§ 26 Abs. 1, e.
+§ 26 Abs. 1, f.
+§ 27 Abs. 2
 § 28 Abs. 1, d., 4.
-Titel 5.4
-§ 33
-§ 35 Abs. 1
+§ 29 Abs. 1
+§ 30 Abs. 1
+§ 30 Abs. 1, b.
+§ 30 Abs. 1, c.
+§ 30 Abs. 2
+§ 30 Abs. 2bis
+§ 30 Abs. 3
+§ 30 Abs. 4
 
 Beschlussdatum
 14.12.2004
 03.07.2007
 13.11.2012
+05.06.2018
 13.11.2012
 03.07.2007
 13.11.2012
 07.06.2005
 13.11.2012
+05.06.2018
 07.06.2005
+05.06.2018
 02.07.2013
+05.06.2018
+05.06.2018
+05.06.2018
+05.06.2018
+05.06.2018
 01.07.2008
+05.06.2018
+05.06.2018
+05.06.2018
 01.07.2008
+05.06.2018
+05.06.2018
+05.06.2018
 01.07.2008
 02.07.2013
 13.11.2012
@@ -740,28 +814,58 @@ Beschlussdatum
 27.06.2017
 13.06.2006
 03.07.2007
+05.06.2018
+05.06.2018
 13.11.2012
 02.07.2013
+05.06.2018
+05.06.2018
+05.06.2018
 02.07.2013
+05.06.2018
+05.06.2018
+05.06.2018
 13.06.2006
+05.06.2018
+05.06.2018
+05.06.2018
 13.06.2006
-13.11.2012
-13.11.2012
-03.07.2007
+05.06.2018
+05.06.2018
+05.06.2018
+05.06.2018
+05.06.2018
+05.06.2018
+05.06.2018
+05.06.2018
 
 Inkrafttreten
 01.08.2004
 01.08.2007
 01.08.2010
+01.08.2018
 01.08.2010
 01.08.2007
 01.08.2010
 01.08.2005
 01.08.2010
+01.08.2018
 01.08.2005
+01.08.2018
 01.08.2013
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
 01.08.2008
+01.08.2018
+01.08.2018
+01.08.2018
 01.08.2008
+01.08.2018
+01.08.2018
+01.08.2018
 01.08.2008
 01.08.2013
 01.08.2010
@@ -772,14 +876,30 @@ Inkrafttreten
 01.08.2017
 01.08.2006
 01.08.2007
+01.08.2018
+01.08.2018
 01.08.2010
 01.08.2013
+01.08.2018
+01.08.2018
+01.08.2018
 01.08.2013
+01.08.2018
+01.08.2018
+01.08.2018
 01.08.2006
+01.08.2018
+01.08.2018
+01.08.2018
 01.08.2006
-01.08.2010
-01.08.2010
-01.08.2007
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
 
 Änderung
 Erstfassung
@@ -789,13 +909,27 @@ geändert
 geändert
 geändert
 geändert
+geändert
 aufgehoben
 geändert
 geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+eingefügt
 eingefügt
 aufgehoben
 geändert
 geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -805,11 +939,27 @@ aufgehoben
 eingefügt
 geändert
 geändert
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 geändert
 geändert
 geändert
 geändert
 aufgehoben
+eingefügt
 aufgehoben
 geändert
 
@@ -817,15 +967,29 @@ Fundstelle G
 G 2004 612
 G 2007 221
 G 2012 272
+G 2018-037
 G 2012 272
 G 2007 221
 G 2012 272
 G 2005 129
 G 2012 272
+G 2018-037
 G 2005 129
+G 2018-037
 G 2013 296
+G 2018-037
+G 2018-037
+G 2018-037
+G 2018-037
+G 2018-037
 G 2008 324
+G 2018-037
+G 2018-037
+G 2018-037
 G 2008 324
+G 2018-037
+G 2018-037
+G 2018-037
 G 2008 324
 G 2013 296
 G 2012 272
@@ -836,18 +1000,96 @@ G 2005 129
 G 2017-072
 G 2006 141
 G 2007 221
+G 2018-037
+G 2018-037
 G 2012 272
 G 2013 296
+G 2018-037
+G 2018-037
+G 2018-037
 G 2013 296
+G 2018-037
+G 2018-037
+G 2018-037
 G 2006 141
+G 2018-037
+G 2018-037
+G 2018-037
 G 2006 141
+G 2018-037
+G 2018-037
+G 2018-037
+G 2018-037
+G 2018-037
+G 2018-037
+G 2018-037
+G 2018-037
+
+Nr. 438
+Element
+§ 30 Abs. 4, a.
+§ 30 Abs. 4, b.
+§ 30 Abs. 4, c.
+§ 30 Abs. 5
+§ 31 Abs. 3
+§ 32 Abs. 1
+§ 32 Abs. 2, e.
+Titel 5.4
+§ 33
+§ 35 Abs. 1
+
+13
+Beschlussdatum
+05.06.2018
+05.06.2018
+05.06.2018
+05.06.2018
+05.06.2018
+05.06.2018
+05.06.2018
+13.11.2012
+13.11.2012
+03.07.2007
+
+Inkrafttreten
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2010
+01.08.2010
+01.08.2007
+
+Änderung
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+geändert
+
+Fundstelle G
+G 2018-037
+G 2018-037
+G 2018-037
+G 2018-037
+G 2018-037
+G 2018-037
+G 2018-037
 G 2012 272
 G 2012 272
 G 2007 221
 
-Nr. 438
+14
 
-13
+Nr. 438
 
 Änderungstabelle - nach Beschlussdatum
 Beschlussdatum
@@ -881,6 +1123,36 @@ Beschlussdatum
 02.07.2013
 02.07.2013
 27.06.2017
+05.06.2018
+05.06.2018
+05.06.2018
+05.06.2018
+05.06.2018
+05.06.2018
+05.06.2018
+05.06.2018
+05.06.2018
+05.06.2018
+05.06.2018
+05.06.2018
+05.06.2018
+05.06.2018
+05.06.2018
+05.06.2018
+05.06.2018
+05.06.2018
+05.06.2018
+05.06.2018
+05.06.2018
+05.06.2018
+05.06.2018
+05.06.2018
+05.06.2018
+05.06.2018
+05.06.2018
+05.06.2018
+05.06.2018
+05.06.2018
 
 Inkrafttreten
 01.08.2004
@@ -913,6 +1185,36 @@ Inkrafttreten
 01.08.2013
 01.08.2013
 01.08.2017
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
 
 Element
 Erlass
@@ -945,6 +1247,36 @@ Titel 5.4
 § 22 Abs. 2
 § 25
 § 16a Abs. 2
+§ 1 Abs. 2
+§ 6 Abs. 1
+§ 7 Abs. 2
+§ 10
+§ 10 Abs. 1
+§ 10 Abs. 2
+§ 10 Abs. 3, a.
+§ 10 Abs. 4
+§ 10a Abs. 1
+§ 11 Abs. 1
+§ 11 Abs. 2
+§ 11 Abs. 2, b.
+§ 11 Abs. 2, c.
+§ 11 Abs. 2, d.
+§ 20 Abs. 2
+§ 20a
+§ 22 Abs. 2
+§ 23a
+§ 24 Abs. 1
+§ 25 Abs. 2
+§ 26 Abs. 1
+§ 26 Abs. 1, b.
+§ 26 Abs. 1, e.
+§ 26 Abs. 1, f.
+§ 27 Abs. 2
+§ 29 Abs. 1
+§ 30 Abs. 1
+§ 30 Abs. 1, b.
+§ 30 Abs. 1, c.
+§ 30 Abs. 2
 
 Änderung
 Erstfassung
@@ -971,6 +1303,36 @@ aufgehoben
 geändert
 aufgehoben
 aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+eingefügt
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -1009,3 +1371,95 @@ G 2013 296
 G 2013 296
 G 2013 296
 G 2017-072
+G 2018-037
+G 2018-037
+G 2018-037
+G 2018-037
+G 2018-037
+G 2018-037
+G 2018-037
+G 2018-037
+G 2018-037
+G 2018-037
+G 2018-037
+G 2018-037
+G 2018-037
+G 2018-037
+G 2018-037
+G 2018-037
+G 2018-037
+G 2018-037
+G 2018-037
+G 2018-037
+G 2018-037
+G 2018-037
+G 2018-037
+G 2018-037
+G 2018-037
+G 2018-037
+G 2018-037
+G 2018-037
+G 2018-037
+G 2018-037
+
+Nr. 438
+Beschlussdatum
+05.06.2018
+05.06.2018
+05.06.2018
+05.06.2018
+05.06.2018
+05.06.2018
+05.06.2018
+05.06.2018
+05.06.2018
+05.06.2018
+
+15
+Inkrafttreten
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+
+Element
+§ 30 Abs. 2bis
+§ 30 Abs. 3
+§ 30 Abs. 4
+§ 30 Abs. 4, a.
+§ 30 Abs. 4, b.
+§ 30 Abs. 4, c.
+§ 30 Abs. 5
+§ 31 Abs. 3
+§ 32 Abs. 1
+§ 32 Abs. 2, e.
+
+Änderung
+eingefügt
+aufgehoben
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+
+Fundstelle G
+G 2018-037
+G 2018-037
+G 2018-037
+G 2018-037
+G 2018-037
+G 2018-037
+G 2018-037
+G 2018-037
+G 2018-037
+G 2018-037
