@@ -3,8 +3,8 @@ jurisdiction: "UR"
 number: "40.3121"
 title: "REGLEMENT über die Ausübung der Jagd"
 lang: "de"
-version: "2016-08-01"
-source: "https://www.lexfind.ch/tolv/89805/de"
+version: "2018-08-01"
+source: "https://www.lexfind.ch/tolv/89807/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18111"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 REGLEMENT
 über die Ausübung der Jagd
 (Jagdbetriebsvorschriften)
-(vom 19. Juni 2001 1 ; Stand am 1. August 2016)
+(vom 19. Juni 2001 1 ; Stand am 1. August 2018)
 
 Der Regierungsrat des Kantons Uri,
 gestützt auf Artikel 25 und 36 Absatz 3 der Verordnung vom 14. Dezember
@@ -31,14 +31,13 @@ Einschränkungen der Jagdpatente
 Die Jagdpatente im Sinne von Artikel 7 der Jagdverordnung werden wie
 folgt eingeschränkt:
 a) das Hochwildjagdpatent bezüglich der Jagd auf:
-auf 2 Tie1 4 . Gämsen: auf 2 Tiere
-Pro Patent dürfen höchstens:
-re
-- 1 Gämsbock mit Krickeln von 20 cm und mehr oder
-1 Gämsgeiss mit Krickeln von 18 cm und mehr
-- zusammen mit einem Jahrtier mit Krickeln von 14
-cm und weniger (Jährlingsbock) respektive von 13
-cm und weniger (Jährlingsgeiss)
+auf 1 Tier
+1. 4 Gämsen:
+Pro Patent darf entweder erlegt werden:
+- 1 Gämsbock mit Krickeln von 20 cm und mehr
+- 1 Gämsgeiss mit Krickeln von 18 cm und mehr
+- 1 Jährlingsbock mit Krickeln von 14 cm und weniger
+- 1 Jährlingsgeiss mit Krickeln von 13 cm und weniger
 2.
 Murmeltiere
 auf 2 Tiere
@@ -54,6 +53,7 @@ auf 3 Tiere
 3.
 Schneehasen
 auf 2 Tiere
+
 ___________
 1
 
@@ -62,8 +62,8 @@ RB 40.3111
 3
 RB 60.2111
 4
-Fassung gemäss RRB vom 3. Juni 2014, in Kraft gesetzt auf den 1. Juli 2014
-(AB vom 13. Juni 2014).
+Fassung gemäss RRB vom 5. Juni 2018, in Kraft gesetzt auf den 1. August 2018
+(AB vom 22. Juni 2018).
 2
 
 1
