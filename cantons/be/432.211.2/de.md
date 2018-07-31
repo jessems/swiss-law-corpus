@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "432.211.2"
 title: "Tagesschulverordnung"
 lang: "de"
-version: "2017-08-01"
-source: "https://www.lexfind.ch/tolv/131461/de"
+version: "2018-08-01"
+source: "https://www.lexfind.ch/tolv/131463/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23377"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 432.211.2
 
 Tagesschulverordnung (TSV)
-vom 28.05.2008 (Stand 01.08.2017)
+vom 28.05.2008 (Stand 01.08.2018)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf die Artikel 14d Absatz 5, 14e Absatz 2, 14f Absatz 3, 14h Absatz 3,
@@ -146,8 +146,8 @@ Die Normlohnkosten für die Betreuung je Kind und Stunde betragen
 a*
 b*
 
-10.29 Franken für Tagesschulangebote gemäss Artikel 4 Absatz 1,
-5.15 Franken für Tagesschulangebote mit tiefen pädagogischen Ansprüchen.
+10.39 Franken für Tagesschulangebote gemäss Artikel 4 Absatz 1,
+5.20 Franken für Tagesschulangebote mit tiefen pädagogischen Ansprüchen.
 2
 Die Normlohnkosten für eine Betreuungsstunde von Kindern mit besonderen
 Massnahmen oder besonderen Betreuungsanforderungen können bis zum eineinhalbfachen Ansatz von Absatz 1 Buchstabe a betragen. *
@@ -261,10 +261,10 @@ Art. 14
 Abzüge *
 1
 Vom massgebenden Einkommen abgezogen werden kann pro Familienmitglied ein Pauschalbetrag von *
-a * 3800 Franken bei einer Familiengrösse von drei Personen,
-b * 5960 Franken bei einer Familiengrösse von vier Personen,
-c * 7040 Franken bei einer Familiengrösse von fünf Personen,
-d * 7580 Franken bei einer Familiengrösse von sechs oder mehr Personen.
+a * 3840 Franken bei einer Familiengrösse von drei Personen,
+b * 6020 Franken bei einer Familiengrösse von vier Personen,
+c * 7110 Franken bei einer Familiengrösse von fünf Personen,
+d * 7660 Franken bei einer Familiengrösse von sechs oder mehr Personen.
 2
 Massgebend ist die Anzahl der im gleichen Haushalt lebenden Familienmitglieder (Eltern und Kinder, denen gegenüber sie unterstützungspflichtig sind).
 3
@@ -284,7 +284,7 @@ BSG 661.11
 Art. 15 *
 Gebührenansatz
 1
-Der Minimalansatz beträgt 0.76 Franken je verrechenbare Betreuungsstunde. *
+Der Minimalansatz beträgt 0.77 Franken je verrechenbare Betreuungsstunde. *
 2
 
 Der Maximalansatz beträgt je verrechenbare Betreuungsstunde
@@ -292,10 +292,10 @@ Der Maximalansatz beträgt je verrechenbare Betreuungsstunde
 a*
 b*
 
-12.03 Franken für Tagesschulangebote gemäss Artikel 4 Absatz 1,
-6.01 Franken für Tagesschulangebote mit tiefen pädagogischen Ansprüchen.
+12.15 Franken für Tagesschulangebote gemäss Artikel 4 Absatz 1,
+6.07 Franken für Tagesschulangebote mit tiefen pädagogischen Ansprüchen.
 3
-Bis zu einem massgebenden Einkommen von 42'970 Franken wird der Minimalansatz erhoben; ab einem massgebenden Einkommen von 160'280 Franken wird der Maximalansatz erhoben. *
+Bis zu einem massgebenden Einkommen von 43'400 Franken wird der Minimalansatz erhoben; ab einem massgebenden Einkommen von 161'880 Franken wird der Maximalansatz erhoben. *
 4
 
 Die Gebühr für eine Betreuungsstunde wird linear zwischen dem Minimalund dem Maximalansatz entsprechend dem massgebenden Einkommen unter
@@ -595,6 +595,16 @@ Beschluss
 06.02.2017
 06.02.2017
 06.02.2017
+30.01.2018
+30.01.2018
+30.01.2018
+30.01.2018
+30.01.2018
+30.01.2018
+30.01.2018
+30.01.2018
+30.01.2018
+30.01.2018
 
 432.211.2
 Inkrafttreten
@@ -609,8 +619,28 @@ Inkrafttreten
 01.08.2017
 01.08.2017
 01.08.2017
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
 
 Element
+Art. 15 Abs. 3
+Art. 8 Abs. 1, a
+Art. 8 Abs. 1, b
+Art. 14 Abs. 1, a
+Art. 14 Abs. 1, b
+Art. 14 Abs. 1, c
+Art. 14 Abs. 1, d
+Art. 15 Abs. 1
+Art. 15 Abs. 2, a
+Art. 15 Abs. 2, b
 Art. 15 Abs. 3
 Art. 8 Abs. 1, a
 Art. 8 Abs. 1, b
@@ -635,6 +665,16 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 
 BAG-Fundstelle
 16-015
@@ -648,6 +688,16 @@ BAG-Fundstelle
 17-016
 17-016
 17-016
+18-022
+18-022
+18-022
+18-022
+18-022
+18-022
+18-022
+18-022
+18-022
+18-022
 
 432.211.2
 
@@ -661,6 +711,8 @@ Art. 8 Abs. 1, a
 Art. 8 Abs. 1, a
 Art. 8 Abs. 1, a
 Art. 8 Abs. 1, a
+Art. 8 Abs. 1, a
+Art. 8 Abs. 1, b
 Art. 8 Abs. 1, b
 Art. 8 Abs. 1, b
 Art. 8 Abs. 1, b
@@ -679,6 +731,8 @@ Art. 14 Abs. 1, a
 Art. 14 Abs. 1, a
 Art. 14 Abs. 1, a
 Art. 14 Abs. 1, a
+Art. 14 Abs. 1, a
+Art. 14 Abs. 1, b
 Art. 14 Abs. 1, b
 Art. 14 Abs. 1, b
 Art. 14 Abs. 1, b
@@ -687,16 +741,12 @@ Art. 14 Abs. 1, c
 Art. 14 Abs. 1, c
 Art. 14 Abs. 1, c
 Art. 14 Abs. 1, c
+Art. 14 Abs. 1, c
 Art. 14 Abs. 1, d
 Art. 14 Abs. 1, d
 Art. 14 Abs. 1, d
 Art. 14 Abs. 1, d
-Art. 15
-Art. 15 Abs. 1
-Art. 15 Abs. 1
-Art. 15 Abs. 1
-Art. 15 Abs. 2, a
-Art. 15 Abs. 2, a
+Art. 14 Abs. 1, d
 
 Beschluss
 28.05.2008
@@ -705,11 +755,13 @@ Beschluss
 20.02.2014
 29.01.2016
 06.02.2017
+30.01.2018
 22.04.2009
 18.01.2012
 20.02.2014
 29.01.2016
 06.02.2017
+30.01.2018
 18.01.2012
 18.01.2012
 18.01.2012
@@ -723,24 +775,22 @@ Beschluss
 20.02.2014
 29.01.2016
 06.02.2017
+30.01.2018
 18.01.2012
 20.02.2014
 29.01.2016
 06.02.2017
+30.01.2018
 18.01.2012
 20.02.2014
 29.01.2016
 06.02.2017
+30.01.2018
 18.01.2012
 20.02.2014
 29.01.2016
 06.02.2017
-18.01.2012
-20.02.2014
-29.01.2016
-06.02.2017
-22.04.2009
-20.02.2014
+30.01.2018
 
 Inkrafttreten
 01.08.2008
@@ -749,11 +799,13 @@ Inkrafttreten
 01.08.2014
 01.08.2016
 01.08.2017
+01.08.2018
 01.08.2009
 01.08.2012
 01.08.2014
 01.08.2016
 01.08.2017
+01.08.2018
 01.08.2012
 01.08.2012
 01.08.2012
@@ -767,27 +819,27 @@ Inkrafttreten
 01.08.2014
 01.08.2016
 01.08.2017
+01.08.2018
 01.08.2012
 01.08.2014
 01.08.2016
 01.08.2017
+01.08.2018
 01.08.2012
 01.08.2014
 01.08.2016
 01.08.2017
+01.08.2018
 01.08.2012
 01.08.2014
 01.08.2016
 01.08.2017
-01.08.2012
-01.08.2014
-01.08.2016
-01.08.2017
-01.08.2009
-01.08.2014
+01.08.2018
 
 Änderung
 Erstfassung
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -811,20 +863,18 @@ eingefügt
 geändert
 geändert
 geändert
-eingefügt
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
 geändert
 eingefügt
 geändert
 geändert
 geändert
 geändert
+eingefügt
 geändert
+geändert
+geändert
+geändert
+eingefügt
 geändert
 geändert
 geändert
@@ -837,11 +887,13 @@ BAG-Fundstelle
 14-30
 16-015
 17-016
+18-022
 09-48
 12-20
 14-30
 16-015
 17-016
+18-022
 12-20
 12-20
 12-20
@@ -855,33 +907,41 @@ BAG-Fundstelle
 14-30
 16-015
 17-016
+18-022
 12-20
 14-30
 16-015
 17-016
+18-022
 12-20
 14-30
 16-015
 17-016
+18-022
 12-20
 14-30
 16-015
 17-016
-12-20
-14-30
-16-015
-17-016
-09-48
-14-30
+18-022
 
 11
 Element
+Art. 15
+Art. 15 Abs. 1
+Art. 15 Abs. 1
+Art. 15 Abs. 1
+Art. 15 Abs. 1
 Art. 15 Abs. 2, a
 Art. 15 Abs. 2, a
+Art. 15 Abs. 2, a
+Art. 15 Abs. 2, a
+Art. 15 Abs. 2, a
 Art. 15 Abs. 2, b
 Art. 15 Abs. 2, b
 Art. 15 Abs. 2, b
 Art. 15 Abs. 2, b
+Art. 15 Abs. 2, b
+Art. 15 Abs. 3
 Art. 15 Abs. 3
 Art. 15 Abs. 3
 Art. 15 Abs. 3
@@ -890,28 +950,48 @@ Anhang 1
 
 432.211.2
 Beschluss
+18.01.2012
+20.02.2014
 29.01.2016
 06.02.2017
+30.01.2018
 22.04.2009
 20.02.2014
 29.01.2016
 06.02.2017
+30.01.2018
+22.04.2009
 20.02.2014
 29.01.2016
 06.02.2017
+30.01.2018
+20.02.2014
+29.01.2016
+06.02.2017
+30.01.2018
 18.01.2012
 18.01.2012
 
 Inkrafttreten
+01.08.2012
+01.08.2014
 01.08.2016
 01.08.2017
+01.08.2018
 01.08.2009
 01.08.2014
 01.08.2016
 01.08.2017
+01.08.2018
+01.08.2009
 01.08.2014
 01.08.2016
 01.08.2017
+01.08.2018
+01.08.2014
+01.08.2016
+01.08.2017
+01.08.2018
 01.08.2012
 01.08.2012
 
@@ -926,18 +1006,38 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 Inhalt geändert
 
 BAG-Fundstelle
+12-20
+14-30
 16-015
 17-016
+18-022
 09-48
 14-30
 16-015
 17-016
+18-022
+09-48
 14-30
 16-015
 17-016
+18-022
+14-30
+16-015
+17-016
+18-022
 12-20
 12-20
 
