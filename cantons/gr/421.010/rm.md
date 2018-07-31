@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "421.010"
 title: "Verordnung zum Schulgesetz"
 lang: "rm"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/47719/rm"
+version: "2018-08-01"
+source: "https://www.lexfind.ch/tolv/47720/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8976"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 421.010
 
 Ordinaziun tar la lescha da scola (ordinaziun da scola)
-dals 25-09-2012 (versiun dals 01-01-2016)
+dals 25-09-2012 (versiun dals 01-08-2018)
 
 sa basond sin l'art. 45 al. 1 da la constituziun chantunala 1) e sin l'art. 97 da la lescha
 davart las scolas popularas dal chantun Grischun (lescha da scola) 2)
@@ -324,9 +324,6 @@ responsabla per la scola pon er vegnir permess en furma da lecziuns singulas. La
 quantitad totala na dastga betg surpassar 15 dis da scola u il tripel da la dotaziun da
 lecziuns per emna dal stgalim da scola respectiv.
 
-6
-
-421.010
 3.3. CUNTEGNS DIDACTICS, PLAN D'INSTRUCZIUN E MEDS
 D'INSTRUCZIUN
 Art. 26
@@ -334,53 +331,34 @@ Art. 26
 Roms d'instrucziun
 1. stgalim primar
 1
-Ils roms d'instrucziun obligatorics dal stgalim primar èn: la lingua da scola sco
-emprima lingua, in'ulteriura lingua chantunala sco segunda lingua, englais,
-matematica, instrucziun reala/enconuschientscha da la patria, istorgia, geografia,
-istorgia natirala, religiun, dissegn e furmar, scriver, chant e musica, educaziun
-sportiva, lavurs a maun (lavurs a maun textil e zambregiar).
+La tavla da lecziuns per il stgalim primar cumpiglia roms obligatorics. *
+
+6
+
+421.010
 2
-Tematicas e cumpetenzas interdisciplinaras sco educaziun da sanadad, d'ambient e
-da traffic ston vegnir integradas en ils differents roms d'instrucziun.
+
+Per il rom "religiun" èn responsablas las baselgias chantunalas. El sto vegnir
+integrà en ils uraris sco rom obligatoric. *
 Art. 27
 2. stgalim secundar I
 1
-Ils roms d'instrucziun obligatorics dal stgalim secundar I èn: la lingua da scola sco
-emprima lingua, in'ulteriura lingua chantunala sco segunda lingua, englais,
-matematica (aritmetica, algebra, geometria), uman ed ambient (religiun,
-enconuschientscha da las religiuns ed etica, instrucziun da la natira, geografia,
-istorgia/instrucziun civica ed economica, economia da chasa), furmar creativ, lavurs
-a maun (lavurs a maun textil u zambregiar), chant e musica, educaziun sportiva,
-enconuschientschas da basa da l'informatica.
+La tavla da lecziuns per il stgalim secundar cumpiglia roms obligatorics e roms
+d'elecziun. *
 2
-Sco roms d'elecziun obligatorics e sco roms facultativs pon vegnir instruids tar ina
-participaziun d'almain 5 scolaras e scolars e sche las persunas d'instrucziun
-necessarias èn avant maun: tecnica d'emprender e da lavurar, chor/orchester,
-ulteriuras linguas estras (rumantsch, talian, franzos), dissegn geometric, lavur a
-maun (lavur a maun textil e zambregiar), economia da chasa, scriver cun la tastatura,
-praticum matematic, praticum en scienza natirala ed en enconuschientschas da la
-patria, praticum tecnic, teater/gieu figurativ/saut, educaziun sportiva, instrucziun
-economica.
+Per il rom "religiun" èn responsablas las baselgias chantunalas. El sto vegnir
+integrà en ils uraris sco rom obligatoric. *
 3
-Las linguas naziunalas che n'èn betg menziunadas sco roms obligatorics, ston
-vegnir purschidas sco roms d'elecziun, independentamain dal dumber da
-participantas e da participants. En quest connex pon parts dad ellas er vegnir
-absolvidas sco emnas cumpactas en las regiuns linguisticas.
+…*
 4
-Tematicas e cumpetenzas interdisciplinaras sco educaziun da sanadad, d'ambient,
-da medias e da traffic sco er talas da la preparaziun da la tscherna da professiun ston
-vegnir integradas en differents roms d'instrucziun.
+…*
 5
-Il departament relascha directivas davart las pussaivladads per renunziar a
-l'elecziun dals roms respectivs.
+…*
 Art. 28
 Scolas e classas che vegnan manadas en moda bilingua
 1
 Scolas e classas che vegnan manadas en moda bilingua vegnan permessas da la
 regenza sin basa d'ina dumonda e d'in concept correspundent.
-7
-
-421.010
 Art. 29
 Meds d'instrucziun
 1
@@ -411,6 +389,10 @@ secundara da vallada, sch'il basegn vegn cumprovà.
 2
 La regenza conceda e retira a la scola secundara da vallada la permissiun da manar
 la 3. classa tenor las disposiziuns federalas per scolas da maturitad.
+
+7
+
+421.010
 Art. 32
 3. plan d'instrucziun
 1
@@ -434,21 +416,15 @@ a)
 las persunas d'instrucziun frequentan occurrenzas da furmaziun supplementara
 per persunas d'instrucziun da las scolas medias dal Grischun confurm a las
 premissas per scolas medias privatas;
-
-8
-
-421.010
 b)
-c)
-
 las scolaras ed ils scolars ston vegnir preparads uschia ch'els pon entrar a la
 fin da la 3. classa en ina scola media dal Grischun, per regla senza ch'els
 stoppian repeter in onn da scola;
+c)
 las absolventas ed ils absolvents d'ina 3. classa ston frequentar per regla avant
 che cumenzar cun la 4. classa d'ina scola media dal Grischun in curs intensiv
 da lingua tudestga che sto vegnir definì dal departament. Il chantun surpiglia
 ils custs dal curs.
-
 Art. 34
 Classas da talent
 1
@@ -467,6 +443,10 @@ L'instrucziun da promoziun per scolaras e scolars da lingua estra ha per regla l
 durant il temp d'instrucziun ordinari.
 3
 L'instrucziun sto vegnir dada en unitads entiras u en mesas unitads.
+
+8
+
+421.010
 Art. 36
 Promoziun speziala d'uffants da lingua estra en lur lingua e cultura
 1
@@ -490,9 +470,6 @@ La durada dastga surpassar 3 mais mo en cas excepziunals motivads.
 Sche pussaivel sto vegnir intermediada la materia da la classa regulara. La finamira
 è la reintegraziun en la classa regulara.
 
-9
-
-421.010
 3.5. PROMOZIUN E MIDADA DA STGALIM
 Art. 38
 Promoziun, princips
@@ -521,6 +498,10 @@ d'ina classa po vegnir decretada la nunpromoziun la fin da l'onn da scola.
 La decisiun da la nunpromoziun vegn communitgada da la persuna d'instrucziun da
 classa en scrit a las persunas cun la pussanza dals geniturs ensemen cun l'indicaziun
 dals meds legals il pli tard 20 dis avant la fin da l'onn da scola.
+
+9
+
+421.010
 Art. 41
 Cuntinuaziun da l'onn da scola en la classa pli bassa
 1
@@ -544,9 +525,7 @@ scolaras ed ils scolars vegnan assegnads a la scola reala u a la scola secundara
 lur qualificaziun.
 2
 L'uffizi relascha directivas davart la procedura d'admissiun.
-10
 
-421.010
 3.6. MESIRAS DA LA PEDAGOGIA SPEZIALA
 Art. 44
 Purschidas da la scolaziun e da la promoziun
@@ -573,6 +552,10 @@ da donns da la vesida.
 6
 L'assistenza staziunara d'uffants cun impediments considerabels avant lur entrada
 en scolina cumpiglia las purschidas da structuras dal di, la dimora e la tgira.
+
+10
+
+421.010
 Art. 45
 Furmas da la scolaziun e da la promoziun
 1
@@ -592,10 +575,6 @@ Per garantir las mesiras simplas, en spezial la promoziun da la prevenziun, vegn
 las instituziuns responsablas per la scola animadas d'engaschar ina persuna
 spezialisada per la pedagogia curativa per almain duas unitads d'instrucziun per
 emna per partiziun dal stgalim da scolina e dal stgalim primar.
-
-11
-
-421.010
 Art. 47
 
 Proceduras concernent las mesiras da la pedagogia speziala
@@ -631,7 +610,12 @@ Art. 49
 1
 Las mesiras da la pedagogia speziala en il sectur pretensius vegnan garantidas da
 l'uffizi.
+
+11
+
+421.010
 2
+
 L'ordinaziun da mesiras pretensiusas da la pedagogia speziala premetta ch'il post
 spezialisà da l'uffizi u che terzas persunas incumbensadas da l'uffizi hajan fatg ils
 scleriments necessaris. L'annunzia per laschar far quests scleriments sto vegnir fatga
@@ -652,11 +636,7 @@ er vegnir surdada a terzas persunas.
 2
 Ad uffants che profitan da talas purschidas sto sche necessari vegnir dà il temp
 necessari er durant il temp d'instrucziun usità.
-12
-
-421.010
 3
-
 Da las persunas cun la pussanza dals geniturs po vegnir incassada ina contribuziun
 adequata.
 
@@ -684,6 +664,9 @@ Avant che prender la decisiun sin exclusiun da la scola sto il cussegl da scola 
 pussaivladad a las persunas cun la pussanza dals geniturs da prender posiziun en
 scrit u a bucca. El po desister da quai, sch'igl è necessari d'agir immediatamain.
 
+12
+
+421.010
 5. Las persunas d'instrucziun
 5.1. ENGASCHAMENT ED OBLIGAZIUNS
 Art. 55
@@ -702,9 +685,6 @@ L'uffizi po organisar curs da furmaziun supplementara e dietas da lavur per
 persunas d'instrucziun e declerar la participaziun sco obligatorica. El po er declerar
 sco obligatorica la participaziun a curs ed a dietas da lavur che vegnan arranschads
 d'organisaziuns professiunalas.
-13
-
-421.010
 Art. 57
 Curs da furmaziun supplementara facultativs
 1
@@ -713,10 +693,14 @@ respectivamain da scolina.
 Art. 58
 Congedi da furmaziun supplementara
 1
-Il congedi da furmaziun supplementara premetta che la persuna d'instrucziun haja
-frequentà sin basa facultativa durant sia activitad d'instrucziun vertenta curs da
-furmaziun supplementara che han durà tut en tut almain mez uschè ditg sco il
-congedi dumandà.
+Il congedi da furmaziun supplementara è collià cun las suandantas cundiziuns: *
+a) * la persuna d'instrucziun ha frequentà sin basa facultativa durant sia activitad
+d'instrucziun da fin ussa curs da furmaziun supplementara che han durà tut en
+tut almain mez uschè ditg sco il congedi dumandà;
+b) * il congedi da furmaziun supplementara sto vegnir prendì en in temp coerent ed
+ha lieu da princip durant il temp da scola;
+c) * il cuntegn dal congedi da furmaziun supplementara stat per regla en in stretg
+connex cun il plan d'instrucziun.
 2
 Il manaschi da scola na dastga betg vegnir pregiuditgà tras il congedi.
 Art. 59
@@ -728,7 +712,12 @@ d'instrucziun per emna ed a partir dal 60avel onn da vegliadetgna ina tala da
 3 unitads d'instrucziun per emna. La facilitaziun da vegliadetgna vegn concedida
 davent dal cumenzament da l'onn da scola, en il qual la persuna d'instrucziun
 cumplenescha il 55avel respectivamain il 60avel onn da vegliadetgna.
+
+13
+
+421.010
 2
+
 La facilitaziun da vegliadetgna vala er per persunas d'instrucziun ch'èn
 engaschadas tar pliras instituziuns responsablas per la scola.
 Art. 60
@@ -750,9 +739,6 @@ salari.
 Las instituziuns responsablas per la scola pon er fixar ina regulaziun concernent il
 svilup dal salari analogamain al dretg chantunal da persunal.
 
-14
-
-421.010
 6. Finanziaziun da las scolas
 6.1. PRINCIP
 Art. 62 *
@@ -769,7 +755,12 @@ responsablas per la scola cun almain in pajament a quint e cun in pajament final
 onn da scola. Decisivs èn las scolaras ed ils scolars che vegnan instruids da
 l'instituziun responsabla per la scola il di da referenza da la dumbraziun da las
 scolaras e dals scolars.
+
+14
+
+421.010
 2
+
 La pauschala da la gulivaziun da las grevezzas geografic-topograficas e da scola
 sin basa dal factur "quota da scolaras e scolars" vegn pajada en duas ratas tuttina
 grondas. Sch'ina vischnanca n'ha betg in'atgna scola e sch'ella fa part a medem temp
@@ -797,12 +788,7 @@ Pauschala supplementara per scolas pitschnas
 1
 Il lieu da scola è quel lieu, nua ch'i vegn instruida la gronda part da las lecziuns per
 emna d'ina partiziun.
-
-15
-
-421.010
 2
-
 In lieu da scola vala sco periferic:
 a)
 sch'el sa chatta ordaifer in territori d'abitadi serrà u en ina situaziun
@@ -826,6 +812,10 @@ scola. *
 Il product or dal dumber da scolaras e da scolars multiplitgà cun la tariffa da
 partenza respectiva tenor l'alinea 1 sa reducescha linearmain cun il dumber da
 scolaras e da scolars a 0 francs tar 66 scolaras e scolars.
+
+15
+
+421.010
 Art. 67
 Pauschala supplementara per scolas secundaras da vallada
 1
@@ -849,20 +839,14 @@ congedi da furmaziun supplementara
 1
 Als suandants custs per la furmaziun supplementara obligatorica e per il congedi da
 furmaziun supplementara paja il chantun contribuziuns:
-a)
-custs dal curs;
+a) * custs da curs fin maximalmain 11 000 francs;
 b)
 custs da la substituziun.
 2
 Las contribuziuns als custs da la substituziun correspundan a 28 pertschient da la
 salarisaziun iniziala d'ina persuna d'instrucziun da la categoria da persunas
 d'instrucziun respectiva. *
-
-16
-
-421.010
 3
-
 Las instituziuns responsablas per la scola surpiglian ils suandants custs:
 a)
 la salarisaziun da la persuna d'instrucziun e da sia substituziun;
@@ -886,7 +870,12 @@ Pauschalas per transports da scolaras e scolars *
 1
 Il chantun conceda contribuziuns pauschalas a las instituziuns responsablas per la
 scola per vias da scola da scolaras e scolars da passa 2 kilometers. *
+
+16
+
+421.010
 2
+
 Sco via da scola vala la distanza tranter il lieu da domicil da las scolaras e dals
 scolars ed il lieu da scola. L'uffizi fixescha la distanza tranter ils lieus
 correspundents che po vegnir imputada. Decisiv è il register dals lieus da l'uffizi
@@ -914,10 +903,6 @@ da la furmaziun supplementara e dal management da conflicts.
 L'uffizi relascha directivas davart l'organisaziun, davart las obligaziuns e davart las
 incumbensas e divida il territori chantunal en districts d'inspecturat, resguardond en
 quest connex las regiuns linguisticas.
-
-17
-
-421.010
 Art. 73
 Servetsch psicologic da scola, incumbensas
 1
@@ -937,6 +922,9 @@ L'uffizi relascha directivas davart l'organisaziun, davart las obligaziuns e dav
 incumbensas dal servetsch psicologic da scola e divida il territori chantunal en
 regiuns da cussegliaziun.
 
+17
+
+421.010
 8. Disposiziuns finalas
 Art. 74
 Aboliziun dal dretg vertent
@@ -979,11 +967,7 @@ ordinaziun davart la procedura d'admissiun al stgalim superiur da la scola
 populara (ordinaziun d'admissiun) dals 17 da zercladur 1996;
 m) ordinaziun davart il subvenziunament da stabiliments da scola e da sport da
 scola (ordinaziun davart la construcziun da scolas) dals 29 da zercladur 2010;
-18
-
-421.010
 n)
-
 ordinaziun davart il perfecziunament e la furmaziun supplementara da las
 persunas d'instrucziun da las scolas popularas e scolinas dals 27 d'october
 1998;
@@ -1003,6 +987,10 @@ ordinaziun davart la scolaziun speziala dals 27 da november 2007.
 Sche relaschs vertents renvieschan a disposiziuns che vegnan abolidas tras questa
 ordinaziun, vegnan applitgadas las disposiziuns correspundentas da questa
 ordinaziun.
+
+18
+
+421.010
 Art. 75
 Entrada en vigur
 1
@@ -1024,6 +1012,18 @@ Conclus
 30-06-2015
 30-06-2015
 30-06-2015
+11-06-2018
+11-06-2018
+11-06-2018
+11-06-2018
+11-06-2018
+11-06-2018
+11-06-2018
+11-06-2018
+11-06-2018
+11-06-2018
+11-06-2018
+11-06-2018
 
 20
 
@@ -1038,6 +1038,18 @@ Entrada en vigur
 01-01-2016
 01-01-2016
 01-01-2016
+01-08-2018
+01-08-2018
+01-08-2018
+01-08-2018
+01-08-2018
+01-08-2018
+01-08-2018
+01-08-2018
+01-08-2018
+01-08-2018
+01-08-2018
+01-08-2018
 
 Element
 relasch
@@ -1050,6 +1062,18 @@ Art. 71
 Art. 71 al. 1
 Art. 71 al. 2
 Art. 71 al. 3
+Art. 26 al. 1
+Art. 26 al. 2
+Art. 27 al. 1
+Art. 27 al. 2
+Art. 27 al. 3
+Art. 27 al. 4
+Art. 27 al. 5
+Art. 58 al. 1
+Art. 58 al. 1, a)
+Art. 58 al. 1, b)
+Art. 58 al. 1, c)
+Art. 69 al. 1, a)
 
 Modificaziun
 emprima versiun
@@ -1062,6 +1086,18 @@ midada dal titel
 midada
 integraziun
 integraziun
+midada
+midada
+midada
+midada
+aboliziun
+aboliziun
+aboliziun
+midada
+integraziun
+integraziun
+integraziun
+midada
 
 Publicaziun en la CUL
 2014-037
@@ -1073,16 +1109,40 @@ Publicaziun en la CUL
 2015-021
 2015-021
 2015-021
+2018-007
+2018-007
+2018-007
+2018-007
+2018-007
+2018-007
+2018-007
+2018-007
+2018-007
+2018-007
+2018-007
+2018-007
 
 421.010
 
 Tabella da las modificaziuns - tenor element
 Element
 relasch
+Art. 26 al. 1
+Art. 26 al. 2
+Art. 27 al. 1
+Art. 27 al. 2
+Art. 27 al. 3
+Art. 27 al. 4
+Art. 27 al. 5
 Art. 34 al. 1
+Art. 58 al. 1
+Art. 58 al. 1, a)
+Art. 58 al. 1, b)
+Art. 58 al. 1, c)
 Art. 62
 Art. 63 al. 2
 Art. 66 al. 1
+Art. 69 al. 1, a)
 Art. 69 al. 2
 Art. 71
 Art. 71 al. 1
@@ -1091,10 +1151,22 @@ Art. 71 al. 3
 
 Conclus
 25-09-2012
+11-06-2018
+11-06-2018
+11-06-2018
+11-06-2018
+11-06-2018
+11-06-2018
+11-06-2018
 16-12-2014
+11-06-2018
+11-06-2018
+11-06-2018
+11-06-2018
 30-06-2015
 30-06-2015
 30-06-2015
+11-06-2018
 30-06-2015
 30-06-2015
 30-06-2015
@@ -1103,10 +1175,22 @@ Conclus
 
 Entrada en vigur
 01-08-2013
+01-08-2018
+01-08-2018
+01-08-2018
+01-08-2018
+01-08-2018
+01-08-2018
+01-08-2018
 01-01-2015
+01-08-2018
+01-08-2018
+01-08-2018
+01-08-2018
 01-01-2016
 01-01-2016
 01-01-2016
+01-08-2018
 01-01-2016
 01-01-2016
 01-01-2016
@@ -1116,8 +1200,20 @@ Entrada en vigur
 Modificaziun
 emprima versiun
 midada
+midada
+midada
+midada
+aboliziun
+aboliziun
+aboliziun
+midada
+midada
+integraziun
+integraziun
+integraziun
 aboliziun
 integraziun
+midada
 midada
 midada
 midada dal titel
@@ -1126,10 +1222,22 @@ integraziun
 integraziun
 
 Publicaziun en la CUL
+2018-007
+2018-007
+2018-007
+2018-007
+2018-007
+2018-007
+2018-007
 2014-037
+2018-007
+2018-007
+2018-007
+2018-007
 2015-021
 2015-021
 2015-021
+2018-007
 2015-021
 2015-021
 2015-021
