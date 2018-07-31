@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "410.114"
 title: "Ordonnance concernant les mesures pédago-thérapeutiques"
 lang: "fr"
-version: "2017-08-01"
-source: "https://www.lexfind.ch/tolv/51251/fr"
+version: "2018-08-01"
+source: "https://www.lexfind.ch/tolv/51252/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9718"
 format: "pdf"
 ---
@@ -146,6 +146,19 @@ totale d’heures facturables sur la période concernée.
 2 Le crédit-temps comprend toutes les séances de traitement, de bilan et
 
 de réseau, y compris en l'absence du bénéficiaire.
+3
+
+Lorsqu'une séance de groupe au sens de l'article 17, soumise à la
+supervision d'un médecin, comprend un logopédiste et un psychomotricien
+(pluridisciplinarité), et pour autant que la séance avec les bénéficiaires dure
+au minimum une heure, un temps maximal de préparation de trente
+minutes par thérapeute peut être facturé au tarif horaire. Ce temps de
+préparation n'est pas déduit du crédit-temps.5)
+
+3
+
+410.114
+
 Prolongation de la
 mesure
 
@@ -153,31 +166,36 @@ Art. 10 1 Avant l'échéance de la période concernée, le thérapeute procède
 à une évaluation et examine si les objectifs thérapeutiques sont atteints. A
 défaut, il adresse au Service de l'enseignement une proposition écrite et
 motivée de prolongation de la mesure.
+2
 
+Après avoir obtenu la proposition de la commission d'indication, le
+Service de l'enseignement se prononce sur la demande de prolongation.
+En cas d'octroi, la prolongation est d'une année au maximum. L'octroi de
+prolongations supplémentaires est subordonné à la réalisation d'une
+expertise démontrant les besoins particuliers de l'enfant.6)
+Avant l’échéance de la prolongation,
+conformément à l'alinéa premier.
 3
 
-410.114
-2 Après avoir obtenu la proposition de la commission d'indication, le Service
+le
 
-de l'enseignement se prononce sur la demande de prolongation. En cas
-d'octroi, la première prolongation est de deux ans au maximum et les
-suivantes d’une année au maximum.
-3 Avant l’échéance de la prolongation, le thérapeute procède conformément
+thérapeute
 
-à l'alinéa premier.
-4 En cas de suspension du traitement (pause thérapeutique) n'excédant pas
+procède
 
-six mois, la période concernée est prolongée d'une durée équivalente, le
-crédit-temps restant inchangé. Au-delà de cette durée, les règles ordinaires
-de la prolongation s'appliquent.
+4 En cas de suspension du traitement (pause thérapeutique) n'excédant
+
+pas six mois, la période concernée est prolongée d'une durée équivalente,
+le crédit-temps restant inchangé. Au-delà de cette durée, les règles
+ordinaires de la prolongation s'appliquent.
 Thérapeutes
 accrédités
 
-Art. 11 Les logopédistes et psychomotriciens chargés de la mise en œuvre
-des mesures pédago-thérapeutiques doivent être au bénéfice d'une
+Art. 11 Les logopédistes et psychomotriciens chargés de la mise en
+œuvre des mesures pédago-thérapeutiques doivent être au bénéfice d'une
 autorisation de pratiquer dans le Canton, conformément à l'article 3 de
-l'ordonnance du 2 octobre 2007 concernant l'exercice des professions de la
-santé3), ainsi qu'être accrédités par le Service de l'enseignement.
+l'ordonnance du 2 octobre 2007 concernant l'exercice des professions de
+la santé3), ainsi qu'être accrédités par le Service de l'enseignement.
 
 Caractère
 économique et
@@ -202,15 +220,17 @@ Art. 14 1 L'organisation et la mise en œuvre de mesures pédagothérapeutiques 
 arrêtés par l'Etat.
 2 Un décompte de prestations est établi régulièrement.
 
-SECTION 3 : Rémunération des thérapeutes
-Facturation
-
-Art. 15 1 Seuls les thérapeutes accrédités par le Service de l'enseignement
-sont autorisés à facturer leurs prestations à charge de celui-ci.
-
 4
 
 410.114
+
+SECTION 3 : Rémunération des thérapeutes
+Facturation
+
+1 Seuls les thérapeutes accrédités par le Service de
+Art. 15
+l'enseignement sont autorisés à facturer leurs prestations à charge de
+celui-ci.
 2 Lorsque le bilan du thérapeute (art. 3, al. 3) indique qu'aucune mesure
 
 pédago-thérapeutique n'est nécessaire (bilan sans suite), le Service de
@@ -254,18 +274,19 @@ prestation vient en déduction du crédit-temps octroyé au thérapeute.
 2 Par stagiaire, on entend une personne en formation liée par un contrat
 
 avec une université suisse.
+
+5
+
+410.114
+
 Absence injustifiée
 
 Art. 19 Les frais légalement dus au thérapeute en raison de l'absence
 injustifiée du bénéficiaire de la mesure à une séance sont à la charge de
 celui-ci, respectivement de son représentant légal ou du détenteur de
 l'autorité parentale. Le cas échéant, ils sont facturés par le thérapeute.
-
-5
-
-410.114
-
 SECTION 4 : Dispositions transitoire et finales
+
 Droit transitoire
 
 Art. 20 1 Les décisions rendues avant l’entrée en vigueur de la présente
@@ -293,6 +314,10 @@ Art. 23 L'arrêté du Gouvernement du 15 novembre 2005 fixant les
 modalités d'attribution et de rémunération des prestations de logopédie
 ordonnées par le Service de l'enseignement est abrogé.
 
+6
+
+410.114
+
 Entrée en vigueur
 
 Art. 24 La présente ordonnance entre en vigueur le 1er août 2017.
@@ -306,10 +331,21 @@ Le chancelier : Jean-Christophe Kübler
 2)
 3)
 4)
+5)
+
+6)
 
 RSJU 410.105
 RSJU 410.11
 RSJU 811.213
 RSJU 175.1
+Introduit par le ch. I de l'ordonnance du 3 juillet 2018, en vigueur depuis le 1 er août
+2018
+Nouvelle teneur selon le ch. I de l'ordonnance du 3 juillet 2018, en vigueur depuis le
+1er août 2018
 
-6
+7
+
+410.114
+
+8
