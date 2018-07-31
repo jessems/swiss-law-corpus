@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "430.251.1"
 title: "Direktionsverordnung über die Anstellung der Lehrkräfte"
 lang: "fr"
-version: "2015-08-01"
-source: "https://www.lexfind.ch/tolv/116485/fr"
+version: "2018-08-01"
+source: "https://www.lexfind.ch/tolv/116489/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21249"
 format: "pdf"
 ---
@@ -15,14 +15,12 @@ format: "pdf"
 
 Ordonnance de Direction
 sur le statut du corps enseignant (ODSE)
-du 15.06.2007 (état au 01.08.2015)
+du 15.06.2007 (état au 01.08.2018)
 
 La Direction de l'instruction publique du canton de Berne,
-vu l'article 27, alinéa 3 de la loi du 20 janvier 1993 sur le statut du corps
-enseignant (LSE)1), l'article 11a, l'article 18, alinéa 4, l'article 29, alinéa 5,
-l'article 39, l'article 42, alinéa 3, l'article 43, alinéa 6, l'article 45a, alinéa 3,
-l'article 47, alinéa 2, l'article 48, alinéa 5 et l'article 51, alinéa 3 de l'ordonnance
-du 28 mars 2007 sur le statut du corps enseignant (OSE)2)), *
+vu l'article 27, alinéa 3 de la loi du 20 janvier 1993 sur le statut du corps enseignant (LSE)1), l'article 11a, l'article 18, alinéa 4, l'article 29, alinéa 5, l'article 39,
+l'article 42, alinéa 3, l'article 43, alinéa 6, l'article 45a, alinéa 3, l'article 47, alinéa 2, l'article 48, alinéa 5 et l'article 51, alinéa 3 de l'ordonnance du 28 mars
+2007 sur le statut du corps enseignant (OSE) 2)), *
 arrête:
 
 1 Engagement
@@ -35,19 +33,16 @@ Art. 1 *
 Art. 2
 Principe
 1
-La direction d’école examine si l’absence d’un enseignant ou d’une
-enseignante peut être réglée à l’interne. Elle veille à ce que l’enseignement
-puisse être dispensé.
+La direction d’école examine si l’absence d’un enseignant ou d’une enseignante peut être réglée à l’interne. Elle veille à ce que l’enseignement puisse
+être dispensé.
 Art. 3
 Autorité d'engagement
 1
-L'autorité d'engagement engage les remplaçants ou remplaçantes dont
-l'engagement dépasse un mois. Elle peut déléguer cette compétence à la
-direction d'école, si celle-ci n'est pas l'autorité d'engagement.
+L'autorité d'engagement engage les remplaçants ou remplaçantes dont l'engagement dépasse un mois. Elle peut déléguer cette compétence à la direction
+d'école, si celle-ci n'est pas l'autorité d'engagement.
 2
 
-La direction d'école engage les remplaçants ou remplaçantes dont
-l'engagement ne dépasse pas un mois. *
+La direction d'école engage les remplaçants ou remplaçantes dont l'engagement ne dépasse pas un mois. *
 
 1)
 
@@ -72,22 +67,17 @@ Rétribution et traitement *
 Les remplaçants ou remplaçantes dont l'engagement ne dépasse pas un
 mois sont rétribués au tarif des leçons ponctuelles selon l'annexe 1. Ces tarifs
 comprennent les indemnités de vacances et de jours fériés ainsi que le 13e
-mois de traitement calculés au prorata. Le statut de remplaçant ou de
-remplaçante ne donne pas droit au versement de l'allocation d'entretien ni au
-versement du traitement en cas de maternité, pendant le service militaire, le
-service civil et le service dans la protection civile ainsi qu'en cas de maladie ou
-d'accident. *
+mois de traitement calculés au prorata. Le statut de remplaçant ou de remplaçante ne donne pas droit au versement de l'allocation d'entretien ni au versement du traitement en cas de maternité, pendant le service militaire, le service
+civil et le service dans la protection civile ainsi qu'en cas de maladie ou d'accident. *
 2
 
 Le traitement des remplaçants et remplaçantes qui sont engagés pour plus
-d'un mois correspond à celui des autres membres du corps enseignant qui
-perçoivent un traitement mensuel. *
+d'un mois correspond à celui des autres membres du corps enseignant qui perçoivent un traitement mensuel. *
 3
 
 Si l'engagement des personnes visées à l'alinéa 1 dure, de façon imprévue,
-plus d'un mois, le traitement est ajusté, avec effet rétroactif au début de
-l'engagement, à celui des autres membres du corps enseignant qui perçoivent
-un traitement mensuel. *
+plus d'un mois, le traitement est ajusté, avec effet rétroactif au début de l'engagement, à celui des autres membres du corps enseignant qui perçoivent un
+traitement mensuel. *
 4
 
 …*
@@ -102,13 +92,10 @@ Art. 7 *
 
 Art. 8
 
-Suppléance pour les fonctions de direction d'école et pour les
-personnes qui accomplissent des tâches spéciales dans l'intérêt
-de l'école *
+Suppléance pour les fonctions de direction d'école et pour les personnes qui accomplissent des tâches spéciales dans l'intérêt de
+l'école *
 1
-En cas d'absence de titulaires de fonction de direction d'école, l'autorité
-d'engagement peut mettre en place une suppléance dès le premier jour, si
-l'absence dure plus d'une semaine. *
+En cas d'absence de titulaires de fonction de direction d'école, l'autorité d'engagement peut mettre en place une suppléance dès le premier jour, si l'absence dure plus d'une semaine. *
 2
 
 En cas d'absences de personnes qui accomplissent des tâches spéciales
@@ -140,10 +127,9 @@ deuxième mois, le délai est fixé à un mois pour la fin du mois suivant.
 Art. 9a *
 Définition
 1
-Un intervenant ou une intervenante externe est une personne externe à
-laquelle il est fait appel pour transmettre des connaissances spécifiques
-propres à une matière ou à un domaine d'activité déterminés. Cette personne
-n'assume pas de fonction de remplacement.
+Un intervenant ou une intervenante externe est une personne externe à laquelle il est fait appel pour transmettre des connaissances spécifiques propres
+à une matière ou à un domaine d'activité déterminés. Cette personne n'assume
+pas de fonction de remplacement.
 Art. 9b *
 Autorité d'engagement
 1
@@ -151,19 +137,16 @@ La direction d'école engage les intervenants et intervenantes externes.
 Art. 9c *
 Période probatoire
 1
-Les intervenants et les intervenantes externes ne sont pas soumis à une
-période probatoire.
+Les intervenants et les intervenantes externes ne sont pas soumis à une période probatoire.
 Art. 9d *
 Rétribution et traitement
 1
-Les intervenants et intervenantes externes qui dispensent moins de 320
-leçons par année scolaire sont en règle générale rétribués au tarif des leçons
+Les intervenants et intervenantes externes qui dispensent moins de 320 leçons par année scolaire sont en règle générale rétribués au tarif des leçons
 ponctuelles conformément à l'annexe 1. Ces tarifs comprennent les indemnités
 de vacances et de jours fériés ainsi que le 13e mois de traitement calculés au
 prorata. Le statut d'intervenant ou d'intervenante externe ne donne pas droit au
 versement de l'allocation d'entretien ni au versement du traitement en cas de
-maternité, pendant le service militaire, le service civil et le service dans la
-protection civile ainsi qu'en cas de maladie ou d'accident.
+maternité, pendant le service militaire, le service civil et le service dans la protection civile ainsi qu'en cas de maladie ou d'accident.
 2
 
 Le traitement des intervenants et intervenantes externes qui dispensent plus
@@ -176,11 +159,9 @@ corps enseignant qui perçoivent un traitement mensuel.
 
 3
 
-Si le nombre de leçons ponctuelles dispensées par un intervenant ou une
-intervenante externe engagée conformément à l'alinéa 1 dépasse, de façon
-imprévue, 320 par année scolaire, le traitement est ajusté, avec effet rétroactif
-au début de l'engagement, à celui des autres membres du corps enseignant
-qui perçoivent un traitement mensuel.
+Si le nombre de leçons ponctuelles dispensées par un intervenant ou une in tervenante externe engagée conformément à l'alinéa 1 dépasse, de façon imprévue, 320 par année scolaire, le traitement est ajusté, avec effet rétroactif au
+début de l'engagement, à celui des autres membres du corps enseignant qui
+perçoivent un traitement mensuel.
 4
 
 …*
@@ -188,19 +169,17 @@ qui perçoivent un traitement mensuel.
 Art. 9e *
 Résiliation
 1
-Au cours du premier mois, l'engagement d'intervenants ou d'intervenantes
-externes peut être résilié par l'intervenant ou l'intervenante externe ou la
-direction d'école du jour au lendemain. A partir du deuxième mois, le délai de
-préavis est de sept jours. A partir du sixième mois, l'engagement peut être
-résilié pour la fin d'un mois avec un préavis d'un mois.
+Au cours du premier mois, l'engagement d'intervenants ou d'intervenantes externes peut être résilié par l'intervenant ou l'intervenante externe ou la direction
+d'école du jour au lendemain. A partir du deuxième mois, le délai de préavis est
+de sept jours. A partir du sixième mois, l'engagement peut être résilié pour la fin
+d'un mois avec un préavis d'un mois.
 
 1.2b Engagement d'auxiliaires de classe *
 Art. 9f *
 Définition
 1
 L'auxiliaire de classe assiste l'enseignant ou l'enseignante durant les leçons
-dans les activités quotidiennes non directement liées à l'activité
-d'enseignement.
+dans les activités quotidiennes non directement liées à l'activité d'enseignement.
 Art. 9g *
 Domaines d'intervention et cahier des charges
 1
@@ -215,11 +194,9 @@ Rémunération
 1
 Les auxiliaires de classe sont rémunérés au tarif des leçons ponctuelles fixé
 dans l'annexe 1 ODSE. Ces tarifs comprennent les indemnités de vacances et
-de jours fériés ainsi que le 13e mois de traitement calculés au prorata. Le
-statut d'auxiliaire de classe ne donne pas droit au versement de l'allocation
-d'entretien ni au versement du traitement en cas de maternité, pendant le
-service militaire, le service civil et le service dans la protection civile ainsi qu'en
-cas de maladie ou d'accident.
+de jours fériés ainsi que le 13e mois de traitement calculés au prorata. Le sta tut d'auxiliaire de classe ne donne pas droit au versement de l'allocation d'entretien ni au versement du traitement en cas de maternité, pendant le service
+militaire, le service civil et le service dans la protection civile ainsi qu'en cas de
+maladie ou d'accident.
 
 5
 
@@ -229,31 +206,26 @@ Art. 9k *
 Résiliation de l'engagement
 1
 Au cours du premier mois, l'engagement des auxiliaires de classe peut être
-résilié par l'auxiliaire de classe ou l'autorité d'engagement du jour au
-lendemain. A partir du deuxième mois, le délai de préavis est de sept jours. A
-partir du sixième mois, l'engagement peut être résilié pour la fin d'un mois avec
-un préavis d'un mois.
+résilié par l'auxiliaire de classe ou l'autorité d'engagement du jour au lendemain. A partir du deuxième mois, le délai de préavis est de sept jours. A partir
+du sixième mois, l'engagement peut être résilié pour la fin d'un mois avec un
+préavis d'un mois.
 
 1.2c Part de vacances pour les engagements à durée déterminée *
 Art. 9l *
 1
-Une part de vacances est prise en compte dans le traitement lorsqu'un
-engagement à durée déterminée dépasse un mois mais n'atteint pas un
-semestre.
+Une part de vacances est prise en compte dans le traitement lorsqu'un engagement à durée déterminée dépasse un mois mais n'atteint pas un semestre.
 
 1.3 Formation continue lors de la résiliation de l'engagement pour
 cause de réorganisation
 Art. 10
 1
 Le service de placement peut, d’entente avec l’office compétent, approuver la
-demande de formation continue, si celle-ci garantit l’acquisition de
-compétences requises pour exercer un nouveau mandat professionnel au sein
-de l’école, et non l’ancien, ou requises par le marché du travail.
+demande de formation continue, si celle-ci garantit l’acquisition de compétences requises pour exercer un nouveau mandat professionnel au sein de
+l’école, et non l’ancien, ou requises par le marché du travail.
 2
 
 La demande est évaluée en outre au cas par cas, notamment quant à l’âge
-du requérant ou de la requérante, à ses années de service, à son degré
-d’occupation et à sa situation familiale.
+du requérant ou de la requérante, à ses années de service, à son degré d’occupation et à sa situation familiale.
 3
 
 Nul ne peut prétendre à l’approbation d’une demande de formation continue.
@@ -274,10 +246,8 @@ RSB 153.011.1
 1a Classement spécial *
 Art. 10a *
 1
-Il est possible de renoncer entièrement ou partiellement à réduire le
-traitement de base des membres du corps enseignant du cycle secondaire II et
-des écoles supérieures qui ne justifient pas ou ne justifient qu'en partie de la
-formation pédagogique et didactique visée à l'article 29, alinéas 1 et 2 OSE 1) *
+Il est possible de renoncer entièrement ou partiellement à réduire le traitement de base des membres du corps enseignant du cycle secondaire II et des
+écoles supérieures qui ne justifient pas ou ne justifient qu'en partie de la forma tion pédagogique et didactique visée à l'article 29, alinéas 1 et 2 OSE 1) *
 a
 
 si l'autorité d'engagement prouve qu'elle a des difficultés à recruter des
@@ -286,8 +256,7 @@ b
 si l'enseignant ou l'enseignante concernée a exercé une activité dans le
 domaine professionnel correspondant et
 c
-si la direction d'école a convenu le rattrapage de la formation avec
-l'enseignant ou l'enseignante concernée.
+si la direction d'école a convenu le rattrapage de la formation avec l'enseignant ou l'enseignante concernée.
 2
 L'autorité d'engagement doit présenter au service compétent en matière de
 classement une demande motivée au cas par cas.
@@ -296,8 +265,7 @@ classement une demande motivée au cas par cas.
 Les services compétents en matière de classement rendent les décisions en
 accord avec la Section du personnel de l'Office des services centralisés de la
 Direction de l'instruction publique et la Section des écoles professionnelles de
-l'Office de l'enseignement secondaire du 2 e degré et de la formation
-professionnelle.
+l'Office de l'enseignement secondaire du 2 e degré et de la formation professionnelle.
 4
 
 Le classement spécial est valable jusqu'à un changement de poste, mais au
@@ -306,10 +274,9 @@ une durée maximale de deux ans.
 Art. 10b *
 1
 Les enseignants et enseignantes de l’école obligatoire titulaires d’un diplôme
-d’un degré d’enseignement correspondant à une classe de traitement
-supérieure à celle du degré d’enseignement auquel ils enseignent ne subissent
-pas de réduction du traitement de base au sens de l’article 29, alinéa 2 OSE si
-leur engagement est nécessaire pour assurer l’enseignement.
+d’un degré d’enseignement correspondant à une classe de traitement supérieure à celle du degré d’enseignement auquel ils enseignent ne subissent pas
+de réduction du traitement de base au sens de l’article 29, alinéa 2 OSE si leur
+engagement est nécessaire pour assurer l’enseignement.
 
 1)
 
@@ -329,15 +296,12 @@ d'engagement plus de 20 kilomètres dans la même journée entre différents
 lieux de travail (écoles) a droit à une indemnité de déplacement. *
 2
 
-Une indemnité est versée pour la distance parcourue au-delà des 20
-kilomètres, dans la mesure où les frais s'élèvent au moins à 100 francs par
-semestre.
+Une indemnité est versée pour la distance parcourue au-delà des 20 kilomètres, dans la mesure où les frais s'élèvent au moins à 100 francs par semestre.
 3
 
 Tout déplacement de plus de 20 kilomètres effectué au moyen des transports
-publics donne lieu au remboursement intégral des billets. Les membres des
-directions d'école ont droit au remboursement des billets de première classe,
-les membres du corps enseignant à celui des billets de deuxième classe. *
+publics donne lieu au remboursement intégral des billets. Les membres des directions d'école ont droit au remboursement des billets de première classe, les
+membres du corps enseignant à celui des billets de deuxième classe. *
 4
 
 Les indemnités sont calculées selon les tarifs définis dans les articles 111 et
@@ -347,12 +311,8 @@ Les indemnités sont calculées selon les tarifs définis dans les articles 111 
 Les trajets effectués entre le lieu de domicile et le premier lieu de travail
 (école) et entre le dernier lieu de travail (école) et le lieu de domicile ne sont
 pas indemnisés. La Section du personnel de l'Office des services centralisés
-de la Direction de l'instruction publique peut accorder des dérogations sur
-demande de l’institut compétent de la Haute école pédagogique
-germanophone pour les étudiants et étudiantes qui participent au projet
-«Einsatz von Studierenden im Schuldienst bei Studierenden» mis en place par
-la Direction de l'instruction publique et la Haute école pédagogique
-germanophone. *
+de la Direction de l'instruction publique peut accorder des dérogations sur demande de l’institut compétent de la Haute école pédagogique germanophone
+pour les étudiants et étudiantes qui participent au projet «Einsatz von Studierenden im Schuldienst bei Studierenden» mis en place par la Direction de l'instruction publique et la Haute école pédagogique germanophone. *
 Art. 12
 Corps enseignant spécialisé
 1
@@ -361,13 +321,13 @@ de 20 kilomètres.
 2
 
 Les indemnités de déplacement sont également versées si des membres du
-corps enseignant spécialisé sont embauchés par diverses autorités
-d'engagement.
+corps enseignant spécialisé sont embauchés par diverses autorités d'engagement.
 3
 
 Le bureau où travaille le corps enseignant spécialisé est assimilable à un lieu
 de travail ou à une école s’il se trouve dans le périmètre de l’école ou du lieu
 de travail.
+
 1)
 
 RSB 153.011.1
@@ -379,10 +339,8 @@ RSB 153.011.1
 Art. 13
 Dérogations
 1
-Sur demande des membres du corps enseignant, les inspecteurs et
-inspectrices scolaires et les directions d'école du degré secondaire II et des
-écoles supérieures peuvent accorder des dérogations à l'article 11, alinéas 1 et
-2. *
+Sur demande des membres du corps enseignant, les inspecteurs et inspectrices scolaires et les directions d'école du degré secondaire II et des écoles
+supérieures peuvent accorder des dérogations à l'article 11, alinéas 1 et 2. *
 
 2.2 Autres frais
 Art. 14
@@ -400,11 +358,9 @@ dehors du mandat du corps enseignant et du temps de travail annuel.
 3.1 Degré d'occupation
 Art. 15 *
 
-Augmentation du programme obligatoire en cas de leçons
-particulières ou de leçons en petits groupes *
+Augmentation du programme obligatoire en cas de leçons particulières ou de leçons en petits groupes *
 1
-Le programme obligatoire des enseignants et des enseignantes qui
-dispensent des leçons individuelles est augmenté de
+Le programme obligatoire des enseignants et des enseignantes qui dispensent des leçons individuelles est augmenté de
 a
 b
 
@@ -412,23 +368,19 @@ trois leçons hebdomadaires pour le degré secondaire II,
 114 leçons annuelles pour la formation professionnelle supérieure et la
 formation continue.
 2
-Le programme obligatoire des enseignants et des enseignantes qui
-dispensent des leçons à des groupes de deux à cinq élèves est augmenté de
+Le programme obligatoire des enseignants et des enseignantes qui dispensent des leçons à des groupes de deux à cinq élèves est augmenté de
 a
 b
 
 deux leçons hebdomadaires pour le degré secondaire II,
-76 leçons annuelles pour la formation professionnelle supérieure et la
-formation continue.
+76 leçons annuelles pour la formation professionnelle supérieure et la formation continue.
 
 Art. 16
 Degré d’occupation maximal
 1
-Si le degré d’occupation total communiqué pour tous les engagements
-rétribués par le canton dépasse le degré d’occupation maximal au sens de
-l’article 47 OSE, le traitement n’est versé que jusqu’à concurrence du degré
-d’occupation maximal autorisé. L’éventuelle réduction salariale porte sur
-l’engagement à temps partiel le moins bien rémunéré. *
+Si le degré d’occupation total communiqué pour tous les engagements rétribués par le canton dépasse le degré d’occupation maximal au sens de l’article
+47 OSE, le traitement n’est versé que jusqu’à concurrence du degré d’occupation maximal autorisé. L’éventuelle réduction salariale porte sur l’engagement à
+temps partiel le moins bien rémunéré. *
 
 9
 
@@ -436,26 +388,23 @@ l’engagement à temps partiel le moins bien rémunéré. *
 
 Art. 16a *
 
-Décharge du corps enseignant pour les entretiens avec des
-spécialistes
+Décharge du corps enseignant pour les entretiens avec des spécialistes
 1
-Les membres du corps enseignant de l’école obligatoire et de l’école
-enfantine visés à l’article 45a OSE voient leur charge de travail augmenter
-considérablement en raison d’entretiens avec des spécialistes en cas
+Les membres du corps enseignant de l’école obligatoire et de l’école enfantine visés à l’article 45a OSE voient leur charge de travail augmenter considé rablement en raison d’entretiens avec des spécialistes en cas
 a
 
-d’intégration totale ou partielle d’un ou d’une élève présentant un
-handicap dans une classe régulière ou une classe spéciale,
-b
-de composition difficile des classes.
+d’intégration totale ou partielle d’un ou d’une élève présentant un handicap dans une classe régulière ou une classe spéciale,
+b * de composition difficile des classes,
+c * de coordination, d'organisation, de conduite et d'évaluation des cours intensifs de français ou d'allemand langue seconde mis en place en vertu
+de l'article 7 de l'ordonnance de Direction du 30 août 2008 régissant les
+mesures pédagogiques particulières à l'école enfantine et à l'école obligatoire (ODMPP)1).
 2
 Dans les cas énoncés à l’alinéa 1, les membres du corps enseignant peuvent
 être déchargés d’une leçon hebdomadaire.
 3
 
 Les membres du corps enseignant dont la classe intègre plusieurs élèves
-présentant un handicap en même temps peuvent être déchargés de deux
-leçons hebdomadaires au maximum.
+présentant un handicap en même temps peuvent être déchargés de deux leçons hebdomadaires au maximum.
 4
 
 Dans le cas du partage de postes, les leçons pouvant être déchargées sont
@@ -463,28 +412,24 @@ partagées entre les membres du corps enseignant conformément aux alinéas 2
 et 3.
 5
 
-Les membres du corps enseignant qui dispensent un enseignement
-spécialisé au sens des articles 6 et 7 de l’ordonnance du 19 septembre 2007
-régissant les mesures pédagogiques particulières à l’école enfantine et à
-l’école obligatoire (OMPP)1) sont exclus de la décharge.
+Les membres du corps enseignant qui dispensent un enseignement spécialisé au sens des articles 6 et 7 de l’ordonnance du 19 septembre 2007 régissant
+les mesures pédagogiques particulières à l’école obligatoire (OMPP) 2) sont exclus de la décharge. *
 Art. 16b * Décharge du corps enseignant pour les déplacements
 1
-Les membres du corps enseignant de l’école obligatoire et de l’école
-enfantine visés à l’article 45a OSE dont la charge de travail augmente
-considérablement du fait que leur engagement les oblige à se déplacer d’un
-lieu de travail à un autre sont déchargés à raison
+Les membres du corps enseignant de l’école obligatoire et de l’école enfantine visés à l’article 45a OSE dont la charge de travail augmente considérablement du fait que leur engagement les oblige à se déplacer d’un lieu de travail à
+un autre sont déchargés à raison
 a
 b
 c
 d
-
 1)
+2)
 
 d’une demi-leçon pour 500 à 1500 kilomètres par semestre,
 d’une leçon pour 1501 à 2500 kilomètres par semestre,
 d’une leçon et demie pour 2501 à 3500 kilomètres par semestre et
 de deux leçons à partir de 3501 kilomètres par semestre.
-
+RSB 432.271.11
 RSB 432.271.1
 
 430.251.1
@@ -496,15 +441,13 @@ Art. 17
 Cumul de la décharge horaire
 1
 La décision de cumuler la décharge horaire doit être prise au début de
-chaque année scolaire. Il n’est pas possible de changer en cours d’année
-scolaire.
+chaque année scolaire. Il n’est pas possible de changer en cours d’année scolaire.
 Art. 18
 Gestion
 1
-Le solde des heures d’enseignement du relevé individuel des heures
-d’enseignement et le cumul des décharges horaires de chaque engagement à
-temps partiel font l’objet d’un compte séparé. Le solde général résulte de
-l’addition des soldes des engagements à temps partiel.
+Le solde des heures d’enseignement du relevé individuel des heures d’enseignement et le cumul des décharges horaires de chaque engagement à temps
+partiel font l’objet d’un compte séparé. Le solde général résulte de l’addition
+des soldes des engagements à temps partiel.
 2
 
 Les comptes sont bouclés une fois par an et visés par la direction de l’école
@@ -513,8 +456,7 @@ et l'enseignant ou l’enseignante concernée.
 3.3 Congés non payés
 Art. 19
 1
-Pour les congés non payés de moins d’un semestre, le traitement est
-interrompu et une part équivalente de vacances est supprimée.
+Pour les congés non payés de moins d’un semestre, le traitement est interrompu et une part équivalente de vacances est supprimée.
 2
 
 Pour les congés non payés d’une semaine au plus, aucune part de vacances
@@ -534,13 +476,10 @@ Les actes législatifs suivants sont abrogés:
 2.
 3.
 
-ordonnance de Direction du 1er mars 2000 sur le statut du corps
-enseignant (ODSE; RSB 430.251.1),
-directives du 10 mai 2001 concernant la rétribution des leçons
-ponctuelles,
+ordonnance de Direction du 1er mars 2000 sur le statut du corps enseignant (ODSE; RSB 430.251.1),
+directives du 10 mai 2001 concernant la rétribution des leçons ponctuelles,
 directives du 5 août 1998 concernant l’engagement du corps enseignant
-exerçant un mandat à l’université à titre accessoire (seulement en
-allemand),
+exerçant un mandat à l’université à titre accessoire (seulement en allemand),
 
 11
 
@@ -550,9 +489,7 @@ allemand),
 
 directives du 31 mars 1998 concernant les conditions d’engagement du
 personnel enseignant pour une durée indéterminée,
-directives du 27 juin 1997 concernant le degré d’occupation des
-enseignants et enseignantes de pédagogie spécialisée dans les jardins
-d’enfants ou les écoles de la scolarité obligatoire.
+directives du 27 juin 1997 concernant le degré d’occupation des enseignants et enseignantes de pédagogie spécialisée dans les jardins d’enfants ou les écoles de la scolarité obligatoire.
 
 5.
 
@@ -561,274 +498,18 @@ Entrée en vigueur
 1
 La présente ordonnance de direction entre en vigueur le 1 er août 2007.
 
-A1 Annexe 1: Tarif des leçons ponctuelles (aux articles 5, alinéa 1,
-9d, alinéa 1 et 9i)
+A1 … *
 Art. A1-1 *
 1
-Montants en francs par leçon1)
-
-1)
-
-La Section du personnel de l’Office des services centralisés de la Direction de l’instruction
-publique adapte les tarifs en fonction de la progression générale des traitements octroyée.
-
-430.251.1
-Ecoles
-
-12
-Remplaceme
-nts1) tarif A:
-exigences de
-formation
-entièrement
-satisfaites
-
-Remplaceme Intervenant-e- Intervenant-e- Auxiliaires de
-nts2) tarif B:
-s externes3):
-s externes4):
-classe6)
-exigences de tarif minimal tarif tarif
-formation
-maximal5)
-non
-satisfaites ou
-seulement
-partiellement
-
-Ecole
-65
-enfantine,
-cycle
-élémentaire,
-Basisstufe,
-degré primaire
-
-48
-
-48
-
-105
-
-Degré
-77
-secondaire I,
-classe
-spéciale,
-enseignement
-spécialisé
-(soutien
-pédagogique
-ambulatoire,
-logopédie,
-psychomotricit
-é), école
-spécialisée
-
-57
-
-57
-
-123
-
-1)
-
-2)
-
-3)
-
-4)
-
-5)
-
-6)
-
-30
-
-Les remplaçants et les remplaçantes titulaires d'un diplôme d'enseignement d'un type d'école
-inférieur sont indemnisés selon le tarif A de leur diplôme si ce tarif est supérieur au tarif B du
-type d'école où se déroule le remplacement.
-Les remplaçants et les remplaçantes titulaires d'un diplôme d'enseignement d'un type d'école
-inférieur sont indemnisés selon le tarif A de leur diplôme si ce tarif est supérieur au tarif B du
-type d'école où se déroule le remplacement.
-La direction d’école est autorisée à fixer elle-même les tarifs dans les limites minimale et
-maximale indiquées ici.
-La direction d’école est autorisée à fixer elle-même les tarifs dans les limites minimale et
-maximale indiquées ici.
-La direction d’un établissement du degré secondaire II ou d’une école supérieure peut, dans les
-limites du budget de l’école, relever le tarif maximal si elle ne peut engager d’enseignants ou
-d’enseignantes au tarif prévu.
-Durée d'une leçon = 60 minutes
-
-13
-Ecoles
-
-430.251.1
-Remplaceme
-nts) tarif A:
-exigences de
-formation
-entièrement
-satisfaites
-
-Remplaceme Intervenant-e- Intervenant-e- Auxiliaires de
-nts) tarif B:
-s externes):
-s externes):
-classe)
-exigences de tarif minimal tarif tarif
-formation
-maximal)
-non
-satisfaites ou
-seulement
-partiellement
-
-Année scolaire 80
-de préparation
-professionnell
-e,
-préapprentissa
-ge
-
-59
-
-59
-
-128
-
-Ateliers, école 60
-de métiers
-(enseignement
-pratique)1)
-
-44
-
-44
-
-95
-
-Gymnase,
-enseignement
-de maturité
-professionnell
-e, école de
-culture
-générale
-
-111
-
-82
-
-82
-
-177
-
-Ecole
-92
-professionnell
-e
-(enseignement
-CT 13)
-
-68
-
-68
-
-147
-
-Ecole
-83
-professionnell
-e
-(enseignement
-CT 10)
-
-61
-
-61
-
-132
-
-1)
-
-Durée d’une leçon = 60 minutes
-
-430.251.1
-Ecoles
-
-14
-Remplaceme
-nts) tarif A:
-exigences de
-formation
-entièrement
-satisfaites
-
-Remplaceme Intervenant-e- Intervenant-e- Auxiliaires de
-nts) tarif B:
-s externes):
-s externes):
-classe)
-exigences de tarif minimal tarif tarif
-formation
-maximal)
-non
-satisfaites ou
-seulement
-partiellement
-
-Ecole
-98
-supérieure de
-commerce et
-école
-professionnell
-e
-commerciale:
-EDC, langues,
-sciences
-expérimentale
-s, histoire
-
-72
-
-72
-
-157
-
-Ecole
-supérieure,
-EPG
-
-115
-
-86
-
-86
-
-186
-
-Cours
-préparatoire,
-formation
-continue
-
-98
-
-72
-
-72
-
-157
+…*
 
 Berne, le 15 juin 2007
 
 Le directeur de l'instruction publique: Pulver
 
-15
-
 430.251.1
+
+12
 
 Tableau des modifications par date de décision
 Décision
@@ -874,8 +555,7 @@ Décision
 28.04.2014
 28.04.2014
 
-Entrée en
-vigueur
+Entrée en vigueur
 01.08.2007
 01.08.2008
 01.08.2008
@@ -1050,7 +730,7 @@ introduit
 14-46
 14-46
 
-430.251.1
+13
 Décision
 28.04.2014
 28.04.2014
@@ -1070,10 +750,15 @@ Décision
 28.04.2014
 28.04.2014
 01.04.2015
+02.05.2018
+02.05.2018
+02.05.2018
+02.05.2018
+02.05.2018
+02.05.2018
 
-16
-Entrée en
-vigueur
+430.251.1
+Entrée en vigueur
 01.08.2014
 01.08.2014
 01.08.2014
@@ -1092,6 +777,12 @@ vigueur
 01.08.2014
 01.08.2014
 01.08.2015
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
 
 Elément
 
@@ -1117,6 +808,12 @@ Art. 15
 Art. 15
 Art. A1-1
 Art. 10b
+Art. 16a al. 1, b
+Art. 16a al. 1, c
+Art. 16a al. 5
+Titre A1
+Art. A1-1 al. 1
+Annexe 1
 
 introduit
 introduit
@@ -1135,6 +832,12 @@ introduit
 titre modifié
 modifié
 modifié
+introduit
+modifié
+introduit
+modifié
+abrogé
+abrogé
 introduit
 
 14-46
@@ -1155,10 +858,16 @@ introduit
 14-46
 14-46
 15-32
-
-17
+18-038
+18-038
+18-038
+18-038
+18-038
+18-038
 
 430.251.1
+
+14
 
 Tableau des modifications par disposition
 Elément
@@ -1249,8 +958,7 @@ Art. 11 al. 1
 01.04.2015
 28.04.2014
 
-Entrée en
-vigueur
+Entrée en vigueur
 01.08.2007
 01.08.2008
 01.08.2014
@@ -1381,9 +1089,9 @@ modifié
 15-32
 14-46
 
-430.251.1
+15
 
-18
+430.251.1
 
 Elément
 
@@ -1400,13 +1108,19 @@ Art. 15
 Art. 15
 Art. 16 al. 1
 Art. 16a
+Art. 16a al. 1, b
+Art. 16a al. 1, c
+Art. 16a al. 5
 Art. 16b
 Titre 4
 Art. 20
 Art. 20
+Titre A1
 Art. A1-1
 Art. A1-1
 Art. A1-1
+Art. A1-1 al. 1
+Annexe 1
 
 28.04.2014
 28.04.2014
@@ -1419,16 +1133,21 @@ Art. A1-1
 28.04.2014
 27.06.2008
 27.06.2008
+02.05.2018
+02.05.2018
+02.05.2018
 27.06.2008
 17.06.2010
 27.06.2008
 17.06.2010
+02.05.2018
 27.06.2008
 17.06.2010
 28.04.2014
+02.05.2018
+02.05.2018
 
-Entrée en
-vigueur
+Entrée en vigueur
 01.08.2014
 01.08.2014
 01.08.2010
@@ -1440,13 +1159,19 @@ vigueur
 01.08.2014
 01.08.2008
 01.08.2008
+01.08.2018
+01.08.2018
+01.08.2018
 01.08.2008
 01.08.2010
 01.08.2008
 01.08.2010
+01.08.2018
 01.08.2008
 01.08.2010
 01.08.2014
+01.08.2018
+01.08.2018
 
 Modification
 
@@ -1463,13 +1188,19 @@ titre modifié
 modifié
 modifié
 introduit
+modifié
+introduit
+modifié
 introduit
 abrogé
 modifié
 abrogé
+abrogé
 modifié
 modifié
 modifié
+abrogé
+introduit
 
 14-46
 14-46
@@ -1482,10 +1213,197 @@ modifié
 14-46
 08-72
 08-72
+18-038
+18-038
+18-038
 08-72
 10-52
 08-72
 10-52
+18-038
 08-72
 10-52
 14-46
+18-038
+18-038
+
+64
+
+92
+
+79
+71
+85
+
+79
+
+85
+
+63
+
+115
+
+99
+
+89
+
+105
+
+120
+
+105
+
+Degré secondaire I,
+classe spéciale, enseignement spécialisé (soutien pédagogique ambulatoire,
+logopédie, psychomotricité), école spécialisée
+
+Année scolaire de
+préparation professionnelle, préapprentissage
+
+Ateliers, école de
+métiers (enseigne6)
+ment pratique)
+
+Gymnase, enseignement de maturité
+professionnelle, école
+de culture générale
+
+Ecole professionnelle
+(enseign. CT 13)
+
+Ecole professionnelle
+(enseign. CT 10)
+
+Ecole supérieure de
+commerce, école professionnelle commerciale (EDC, langues,
+sciences expérimentales, histoire)
+
+Ecole supérieure,
+EPG
+
+Cours préparatoire,
+formation continue
+85
+
+96
+
+85
+
+96
+
+85
+
+71
+
+79
+
+92
+
+51
+
+69
+
+64
+
+54
+
+Intervenant-e4)
+s externes :
+tarif minimal
+
+166
+
+189
+
+166
+
+140
+
+156
+
+181
+
+100
+
+135
+
+125
+
+106
+
+Intervenant-e4)
+s externes :
+5)
+tarif maximal
+30
+
+Auxiliaires de
+6)
+classe
+
+Montants en francs par leçon
+
+51
+
+69
+
+54
+
+67
+
+Ecole enfantine, cycle élémentaire, Basisstufe, degré primaire
+
+Remplace3)
+ments: tarif B
+
+Remplace2)
+ments: tarif A
+
+Ecoles
+
+1
+430.251.1-A1
+
+Annexe 1 aux articles 5, alinéa 1, 9d, alinéa 1 et 9i
+
+(état au 01.08.2018)
+
+Tarif des leçons ponctuelles
+1)
+
+2
+
+430.251.1-A1
+
+1)
+
+La Section du personnel de l’Office des services centralisés de la Direction de l’instruction publique adapte les
+tarifs en fonction de la progression générale des traitements octroyée.
+
+2)
+
+Tarif A: Exigences de formation entièrement satisfaites.
+Les remplaçants et les remplaçantes titulaires d'un diplôme d'enseignement d'un type d'école inférieur sont
+indemnisés selon le tarif A de leur diplôme si ce tarif est supérieur au tarif B du type d'école où se déroule le
+remplacement.
+
+3)
+
+Tarif B: Exigences de formation non satisfaites ou seulement partiellement.
+Les remplaçants et les remplaçantes titulaires d'un diplôme d'enseignement d'un type d'école inférieur sont
+indemnisés selon le tarif A de leur diplôme si ce tarif est supérieur au tarif B du type d'école où se déroule le
+remplacement.
+
+4)
+
+La direction d’école est autorisée à fixer elle-même les tarifs dans les limites minimale et maximale indiquées
+ici.
+
+5)
+
+La direction d’un établissement du degré secondaire II ou d’une école supérieure peut, dans les limites du
+budget de l’école, relever le tarif maximal si elle ne peut engager d’enseignants ou d’enseignantes au tarif prévu.
+
+6)
+
+Durée d'une leçon = 60 minutes
