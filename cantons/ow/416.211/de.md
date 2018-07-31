@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "416.211"
 title: "Ausführungsbestimmungen über die Brückenangebote"
 lang: "de"
-version: "2006-08-01"
-source: "https://www.lexfind.ch/tolv/66436/de"
+version: "2018-08-01"
+source: "https://www.lexfind.ch/tolv/66438/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12903"
 format: "pdf"
 ---
@@ -12,18 +12,11 @@ format: "pdf"
 416.211
 Ausführungsbestimmungen
 über die Brückenangebote
-vom 22. August 2006 (Stand 1. August 2006)
+vom 22. August 2006 (Stand 1. August 2018)
 Der Regierungsrat des Kantons Obwalden,
 in Ausführung von Artikel 12 des Bundesgesetzes über die Berufsbildung
-vom 13. Dezember 20021) und Artikel 7 der Verordnung über die
-Berufsbildung vom 19. November 20032),
-gestützt auf Artikel 97 Absatz 2 und
-Bildungsgesetzes vom 16. März 20063),
-
-Artikel 121 Absatz 7
-
-des
-
+vom 13. Dezember 20021) und Artikel 7 der Verordnung über die Berufsbildung vom 19. November 20032),
+gestützt auf Artikel 97 Absatz 2 und Artikel 121 Absatz 7 des Bildungsgesetzes vom 16. März 20063),
 beschliesst:
 1. Allgemeine Bestimmungen
 Art. 1
@@ -32,20 +25,16 @@ Ziel, Inhalte
 
 1
 
-Ziel der Brückenangebote ist es, Lernende mit individuellen
-Bildungsdefiziten, die nach der obligatorischen Schulzeit keinen
-Ausbildungsplatz gefunden haben, auf die Berufsbildung vorzubereiten.
-Gefördert werden Fach-, Methoden-, Selbst- und Sozialkompetenzen.
-Zudem werden die Lernenden bei der Berufswahl begleitet und bei der
-Lehrstellensuche unterstützt.
+Ziel der Brückenangebote ist es, Lernende mit individuellen Bildungsdefiziten, die nach der obligatorischen Schulzeit keinen Ausbildungsplatz gefunden haben, auf die Berufsbildung vorzubereiten. Gefördert werden
+Fach-, Methoden-, Selbst- und Sozialkompetenzen. Zudem werden die
+Lernenden bei der Berufswahl begleitet und bei der Lehrstellensuche unterstützt.
 2
 
 Der Unterricht richtet sich nach dem Zentralschweizer Rahmenlehrplan
 „Brückenangebote“.
 3
 
-Die Stundentafeln der Brückenangebote werden vom Bildungs- und
-Kulturdepartement festgelegt.
+Die Stundentafeln der Brückenangebote werden vom Bildungs- und Kulturdepartement festgelegt.
 Art. 2
 1
 
@@ -54,9 +43,9 @@ Zuordnung
 Die Brückenangebote sind Teil des Leistungsangebots des Berufs- und
 Weiterbildungszentrums.
 
-1
-2
-3
+1)
+2)
+3)
 
 SR 412.10
 SR 412.101
@@ -73,35 +62,24 @@ Brückenangebote
 
 Der Kanton führt folgende Brückenangebote durch:
 a.
-schulisches Brückenangebot mit Vollzeitunterricht (schulische
-Ausrichtung);
+schulisches Brückenangebot mit Vollzeitunterricht (schulische Ausrichtung);
 b.
 kombiniertes Brückenangebot mit Teilzeitunterricht und Praktikum
 (Ausrichtung auf Lehre);
 c.
 Integrationsangebot (in Zusammenarbeit mit dem Kanton Nidwalden
-in Stans) mit Teilzeitunterricht und Begleitung (Ausrichtung auf
-Lehre).
+in Stans) mit Teilzeitunterricht und Begleitung (Ausrichtung auf Lehre).
 2
 
-Die Brückenangebote dauern ein Jahr. Sie können nicht wiederholt
-werden.
+Die Brückenangebote dauern ein Jahr. Sie können nicht wiederholt werden.
 Art. 4
 
 Steuerung
 
 1
 
-Der
-Regierungsrat
-legt
-auf
-Antrag
-des
-Bildungsund
-Kulturdepartements jährlich auf Grund der Lehrstellensituation und
-entsprechend der Nachfrage die Anzahl der Klassen in den einzelnen
-Angeboten fest.
+Der Regierungsrat legt auf Antrag des Bildungs- und Kulturdepartements
+jährlich auf Grund der Lehrstellensituation und entsprechend der Nachfrage die Anzahl der Klassen in den einzelnen Angeboten fest.
 2
 
 Der Kanton kann Angebote Dritter durch Beiträge unterstützen.
@@ -131,13 +109,14 @@ Arbeitsverhalten der Lernenden gemacht werden.
 Art. 7
 1
 
-4
+4)
 
 2
 
 Ausbildungsvereinbarung und Ausschluss
 
 Mit den Lernenden wird eine Ausbildungsvereinbarung abgeschlossen.
+
 GDB 410.1
 
 416.211
@@ -168,8 +147,7 @@ Für ausserkantonale Lernende ist ein Schulgeld zu entrichten, das den
 Ansätzen der interkantonalen Vereinbarungen entspricht.
 4
 
-Die Lernenden tragen die Kosten für Lehrmittel, Schulmaterial,
-Exkursionen sowie die Reisespesen für den Schulbesuch.
+Die Lernenden tragen die Kosten für Lehrmittel, Schulmaterial, Exkursionen sowie die Reisespesen für den Schulbesuch.
 2. Aufnahmekriterien
 Art. 9
 
@@ -183,22 +161,12 @@ wenn:
 a.
 der Nachweis über aktive Berufswahlbemühungen erbracht wird;
 b.
-ersichtlich ist, dass sie die für ein ganzjähriges Brückenangebot
-nötige Lernbereitschaft und Motivation mitbringen;
+ersichtlich ist, dass sie die für ein ganzjähriges Brückenangebot nötige Lernbereitschaft und Motivation mitbringen;
 c.
 die Aufnahmekriterien erfüllt sind.
 2
 
-Es besteht kein Anspruch
-aufgenommen zu werden.
-
-in
-
-ein
-
-schulisches
-
-Brückenangebot
+Es besteht kein Anspruch in ein schulisches Brückenangebot aufgenommen zu werden.
 
 3
 
@@ -210,14 +178,9 @@ a. für das schulische Brückenangebot
 
 1
 
-In das schulische Brückenangebot werden Gesuchstellerinnen und
-Gesuchsteller aufgenommen, die den Nachweis eines mittleren bis guten
-Leistungsniveaus im ersten Semesterzeugnis der dritten Klasse der
-Orientierungsstufe erbringen, d.h. ausgewiesene Leistung in den
-Promotionsbereichen Deutsch, Fremdsprachen (Durchschnitt beider
-Fremdsprachen), Mathematik sowie Mensch und Umwelt. In
-Zweifelsfällen wird die Leistungsentwicklung auf Grund früherer
-Zeugnisse mitberücksichtigt.
+In das schulische Brückenangebot werden Gesuchstellerinnen und Gesuchsteller aufgenommen, die den Nachweis eines mittleren bis guten
+Leistungsniveaus im ersten Semesterzeugnis der dritten Klasse der Orientierungsstufe erbringen, d.h. ausgewiesene Leistung in den Promotionsbereichen Deutsch, Fremdsprachen (Durchschnitt beider Fremdsprachen), Mathematik sowie Mensch und Umwelt. In Zweifelsfällen wird die
+Leistungsentwicklung auf Grund früherer Zeugnisse mitberücksichtigt.
 2
 
 Die einzelnen Promotionsbereiche umfassen:
@@ -231,20 +194,14 @@ d.
 Mensch und Umwelt: Geografie, Geschichte und Naturlehre.
 3
 
-Für die Aufnahme wird in den vier Promotionsbereichen gemäss
-Absatz 2 unabhängig vom Niveau (A oder B) ein Notendurchschnitt von
-mindestens 4,5 vorausgesetzt. In den Promotionsbereichen Deutsch,
-Fremdsprachen und Mathematik werden die erreichten Noten um 0,5
-erhöht, sofern das Fach in der Stammklasse A oder in Niveau A besucht
-worden ist.
+Für die Aufnahme wird in den vier Promotionsbereichen gemäss Absatz 2 unabhängig vom Niveau (A oder B) ein Notendurchschnitt von mindestens 4,5 vorausgesetzt. In den Promotionsbereichen Deutsch, Fremdsprachen und Mathematik werden die erreichten Noten um 0,5 erhöht, sofern das Fach in der Stammklasse A oder in Niveau A besucht worden ist.
 Art. 11
 
 b. für das kombinierte Brückenangebot
 
 1
 
-In das kombinierte Brückenangebot werden Gesuchstellerinnen und
-Gesuchsteller aufgenommen, welche die folgenden Kriterien erfüllen:
+In das kombinierte Brückenangebot werden Gesuchstellerinnen und Gesuchsteller aufgenommen, welche die folgenden Kriterien erfüllen:
 a.
 Abschluss der dritten Klasse der Orientierungsschule;
 b.
@@ -259,35 +216,27 @@ Art. 12
 
 c. für das Integrationsangebot
 
-In das Integrationsangebot werden Gesuchstellerinnen und
-Gesuchsteller aufgenommen, welche die folgenden Kriterien erfüllen:
+In das Integrationsangebot werden Gesuchstellerinnen und Gesuchsteller aufgenommen, welche die folgenden Kriterien erfüllen:
 a.
 schulische Bildung;
 b.
 genügend Deutschkenntnisse, um dem Unterricht folgen zu können;
 c.
 Motivation und Lernbereitschaft;
+d. * Lebensalter in der Regel zwischen 15 und 25 Jahren.
 4
 
 416.211
-d.
-
-Lebensalter in der Regel zwischen 15 bis 17 Jahren.
-
 2
 
 Der Nachweis über die schulische Bildung und über ausreichende
-Deutschkenntnisse ist erfüllt, wenn die Gesuchstellerinnen und
-Gesuchsteller:
+Deutschkenntnisse ist erfüllt, wenn die Gesuchstellerinnen und Gesuchsteller:
 a.
 die obligatorische Schulzeit ausserhalb der Schweiz beendet und
-mindestens ein Jahr die Orientierungsschule mit zusätzlichen
-Förderstunden in der deutschen Sprache besucht haben, oder
+mindestens ein Jahr die Orientierungsschule mit zusätzlichen Förderstunden in der deutschen Sprache besucht haben, oder
 b.
 die obligatorische Schulzeit ausserhalb der Schweiz nicht beendet
-haben, in der Schweiz eingeschult worden sind und die
-Orientierungsschule während zwei bis drei Jahren besucht haben,
-oder
+haben, in der Schweiz eingeschult worden sind und die Orientierungsschule während zwei bis drei Jahren besucht haben, oder
 c.
 eine obligatorische und eine weiterführende Schule ausserhalb der
 Schweiz besucht haben sowie über genügend Deutschkenntnisse
@@ -321,12 +270,7 @@ Lehrstelle vorliegen, oder
 b.
 noch kein definitiver Berufsentscheid getroffen worden ist, aber
 nachweisbare Bemühungen in mindestens zwei Berufen vorliegen
-(Berufswahlpass).
-Die
-Berufswünsche
-müssen
-unter
-Berücksichtigung der Leistungsfähigkeit realistisch sein.
+(Berufswahlpass). Die Berufswünsche müssen unter Berücksichtigung der Leistungsfähigkeit realistisch sein.
 
 5
 
@@ -349,25 +293,16 @@ Gesuch
 
 1
 
-Das Gesuch um Aufnahme in ein Brückenangebot
-Aufnahmekommission mittels Formular einzureichen.
-
-ist
-
-der
-
+Das Gesuch um Aufnahme in ein Brückenangebot ist der Aufnahmekommission mittels Formular einzureichen.
 2
 
-Die Zuweisung zu einem der Brückenangebote erfolgt durch die
-Aufnahmekommission. Die Bewerberinnen und Bewerber haben kein
-Anrecht auf Zuweisung in eines der drei Brückenangebote. Begründete
-Wünsche können im Rahmen der Gesuchstellung geäussert werden.
+Die Zuweisung zu einem der Brückenangebote erfolgt durch die Aufnahmekommission. Die Bewerberinnen und Bewerber haben kein Anrecht auf
+Zuweisung in eines der drei Brückenangebote. Begründete Wünsche können im Rahmen der Gesuchstellung geäussert werden.
 3
 
 Dem Gesuch sind beizulegen:
 a.
-ein Schreiben, in dem das Aufnahmegesuch begründet und die
-persönlichen Ziele dargelegt werden;
+ein Schreiben, in dem das Aufnahmegesuch begründet und die persönlichen Ziele dargelegt werden;
 b.
 der Eignungsbericht der Klassenlehrperson;
 c.
@@ -375,8 +310,7 @@ die Kopien aller Zeugnisse der Orientierungsschule;
 d.
 der Berufswahlpass;
 e.
-Unterlagen zu den Bemühungen um die Berufswahl und
-Lehrstellensuche.
+Unterlagen zu den Bemühungen um die Berufswahl und Lehrstellensuche.
 4
 
 Gesuchstellerinnen und Gesuchsteller für den Integrationskurs haben
@@ -402,8 +336,7 @@ Entscheid
 1
 
 Die Aufnahmekommission entscheidet im Rahmen der Anzahl bewilligter
-Klassen gemäss Art. 4 dieser Ausführungsbestimmungen über die
-Aufnahme in ein Brückenangebot. Dabei sind auch sozialpädagogische
+Klassen gemäss Art. 4 dieser Ausführungsbestimmungen über die Aufnahme in ein Brückenangebot. Dabei sind auch sozialpädagogische
 Aspekte zu berücksichtigen.
 2
 
@@ -411,8 +344,7 @@ Sie kann an den Aufnahmeentscheid Bedingungen und/oder Auflagen
 knüpfen.
 3
 
-Vor einem negativen Entscheid lädt sie die Betroffenen zu einem
-Gespräch ein.
+Vor einem negativen Entscheid lädt sie die Betroffenen zu einem Gespräch ein.
 4. Aufsicht
 Art. 19
 
@@ -420,21 +352,8 @@ Aufsicht
 
 1
 
-Die Brückenangebote
-Berufsbildung.
+Die Brückenangebote unterstehen der Aufsicht des Amts für Berufsbildung.
 Art. 20
-
-unterstehen
-
-der
-
-Aufsicht
-
-des
-
-Amts
-
-für
 
 Ergänzendes Recht
 
@@ -461,19 +380,26 @@ Aufhebung bisherigen Rechts
 
 Die Ausführungsbestimmungen über die Brückenangebote am Berufsund Weiterbildungszentrum vom 19. Oktober 20045) werden aufgehoben.
 
-5
+5)
 
 OGS 2004, 64
 7
 
 416.211
 Art. 23
-1
 
 Inkrafttreten
 
+1
+
 Diese Ausführungsbestimmungen treten rückwirkend auf den 1. August
 2006 in Kraft.
+
+Informationen zum Erlass
+Ursprüngliches Inkrafttreten: 1. August 2018
+Ursprüngliche Fundstelle: OGS 2006, 63
+Geändert durch:
+Nachtrag vom 1. Mai 2018, in Kraft seit 1. August 2018 (OGS 2018, 11)
 
 8
 
@@ -491,14 +417,20 @@ Element
 Fundstelle
 
 22.08.2006
+01.05.2018
 
 01.08.2006
+01.08.2018
 
 Erlass
+Art. 12 Abs. 1,
+d.
 
 Erstfassung
+geändert
 
 OGS 2006, 63
+OGS 2018, 11
 
 9
 
@@ -516,13 +448,19 @@ Inkrafttreten
 Fundstelle
 
 Erlass
+Art. 12 Abs. 1,
+d.
 
 22.08.2006
+01.05.2018
 
 01.08.2006
+01.08.2018
 
 Erstfassung
+geändert
 
 OGS 2006, 63
+OGS 2018, 11
 
 10
