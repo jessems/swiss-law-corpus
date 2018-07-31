@@ -4,764 +4,367 @@ sr: "412.101.221.76"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/849"
 title: "Verordnung des SBFI vom 31. Oktober 2011 über die berufliche Grundbildung Gärtnerin/Gärtner mit eidgenössischem Fähigkeitszeugnis (EFZ)"
 lang: "de"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/849/20180101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-849-20180101-de-pdf-a.pdf"
-format: "pdf"
+version: "2018-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/849/20180801/de/xml/fedlex-data-admin-ch-eli-cc-2011-849-20180801-de-xml-2.xml"
+format: "akn"
 ---
 
 412.101.221.76
-Verordnung des SBFI
-über die berufliche Grundbildung
-Gärtnerin/Gärtner
-mit eidgenössischem Fähigkeitszeugnis (EFZ)
-vom 31. Oktober 2011 (Stand am 1. Januar 2018)
 
-17000
-17012
-17013
-17014
-17015
+Verordnung des SBFI<br>über die berufliche Grundbildung <br>Gärtnerin/Gärtner <br>mit eidgenössischem Fähigkeitszeugnis (EFZ)
 
-Gärtnerin EFZ/Gärtner EFZ
-Horticultrice CFC/Horticulteur CFC
-Giardiniera AFC/Giardiniere AFC
-Garten- und Landschaftsbau
-Baumschule
-Stauden
-Zierpflanzen
+vom 31. Oktober 2011 (Stand am 1. August 2018)
+
+| 17000 | Gärtnerin EFZ/Gärtner EFZ Horticultrice CFC/Horticulteur CFC Giardiniera AFC/Giardiniere AFC |
+|---|---|
+| 17012 17013 17014 17015 | Garten- und Landschaftsbau Baumschule Stauden Zierpflanzen |
 
 Das Staatssekretariat für Bildung, Forschung und Innovation (SBFI),
-gestützt auf Artikel 19 des Berufsbildungsgesetzes vom 13. Dezember 20021,
-auf Artikel 12 der Berufsbildungsverordnung vom 19. November 20032 (BBV)
-und auf Artikel 4 Absatz 4 der Jugendarbeitsschutzverordnung
-vom 28. September 20073 (ArGV 5),
-verordnet:4
 
-1. Abschnitt: Gegenstand, Fachrichtungen und Dauer
-Art. 1
+gestützt auf Artikel 19 des Berufsbildungsgesetzes vom 13. Dezember 2002[^1],<br>auf Artikel 12 der Berufsbildungsverordnung vom 19. November 2003[^2] (BBV) <br>und auf Artikel 4 Absatz 4 der Jugendarbeitsschutzverordnung <br>vom 28. September 2007[^3] (ArGV 5),
 
-Berufsbild und Fachrichtungen
+verordnet:*[^4]*
 
-1 Gärtnerinnen und Gärtner auf Stufe EFZ beherrschen namentlich folgende Tätig-
+# 1. Abschnitt: Gegenstand, Fachrichtungen und Dauer
 
-keiten und zeichnen sich durch folgende Haltungen aus:
-a.
+###### Art. 1 Berufsbild und Fachrichtungen
 
-Sie beschäftigen sich hauptsächlich mit Pflanzen und deren natürlichen und
-gestalteten Lebensräumen.
+<sup>1</sup>
 
-b.
+Gärtnerinnen und Gärtner auf Stufe EFZ beherrschen namentlich folgende Tätigkeiten und zeichnen sich durch folgende Haltungen aus:
 
-Sie produzieren Pflanzen oder gestalten Lebensräume im Innen- und Aussenbereich im Auftrag von Kunden. Die Begeisterung für ihren Beruf äussert
-sich im Wissen um Pflanzen und deren Bedürfnisse, sowie im Wunsch,
-Lebensräume aktiv zu gestalten und zu pflegen.
+- a. Sie beschäftigen sich hauptsächlich mit Pflanzen und deren natürlichen und gestalteten Lebensräumen.
+- b. Sie produzieren Pflanzen oder gestalten Lebensräume im Innen- und Aussenbereich im Auftrag von Kunden. Die Begeisterung für ihren Beruf äussert sich im Wissen um Pflanzen und deren Bedürfnisse, sowie im Wunsch, Lebensräume aktiv zu gestalten und zu pflegen.
+- c. Sie setzen Pflanzen und unterschiedliche Materialien ein und nehmen dabei Rücksicht auf die Umwelt und ihre eigene Gesundheit und leisten einen Beitrag zur Biodiversität und zur nachhaltigen Ressourcennutzung.
+- d. Sie arbeiten in kleineren oder grösseren Teams, nehmen Aufträge entgegen oder leiten selbst Mitarbeitende an. In allen vier Fachrichtungen trägt der selbständig ausgeführte Beitrag aller Mitarbeitenden zum Gelingen des Endergebnisses bei.
 
-AS 2011 6117
-1
-SR 412.10
-2
-SR 412.101
-3
-SR 822.115
-4
-Fassung gemäss Ziff. I 126 der V des SBFI vom 24. Nov. 2017 über die Änderung von
-Bildungsverordnungen betreffend das Verbot gefährlicher Arbeiten, in Kraft seit
-1. Jan. 2018 (AS 2017 7331).
+<sup>2</sup>
 
-1
+Innerhalb des Berufs der Gärtnerin oder des Gärtners auf Stufe EFZ gibt es folgende Fachrichtungen:
 
-412.101.221.76
+- a. Garten- und Landschaftsbau;
+- b. Baumschule;
+- c. Stauden;
+- d. Zierpflanzen.
 
-Berufsbildung
+<sup>3</sup> Die Fachrichtung wird vor Beginn der beruflichen Grundbildung im Lehrvertrag festgehalten.
 
-c.
+###### Art. 2 Dauer und Beginn
 
-Sie setzen Pflanzen und unterschiedliche Materialien ein und nehmen dabei
-Rücksicht auf die Umwelt und ihre eigene Gesundheit und leisten einen Beitrag zur Biodiversität und zur nachhaltigen Ressourcennutzung.
+<sup>1</sup> Die berufliche Grundbildung dauert 3 Jahre.
 
-d.
+<sup>2</sup> Inhaberinnen und Inhabern eines eidgenössischen Berufsattest Gärtnerin/Gärtner auf Stufe EBA kann das erste Jahr der beruflichen Grundbildung angerechnet werden.
 
-Sie arbeiten in kleineren oder grösseren Teams, nehmen Aufträge entgegen
-oder leiten selbst Mitarbeitende an. In allen vier Fachrichtungen trägt der
-selbständig ausgeführte Beitrag aller Mitarbeitenden zum Gelingen des Endergebnisses bei.
+<sup>3</sup> Der Beginn der beruflichen Grundbildung richtet sich nach dem Schuljahr der zuständigen Berufsfachschule.
 
-2 Innerhalb des Berufs der Gärtnerin oder des Gärtners auf Stufe EFZ gibt es folgende Fachrichtungen:
+# 2. Abschnitt: Ziele und Anforderungen
 
-a.
+###### Art. 3 Handlungskompetenzen
 
-Garten- und Landschaftsbau;
+<sup>1</sup> Die Ziele und Anforderungen der beruflichen Grundbildung werden in Form von Handlungskompetenzen nach den Artikeln 4 bis 6 beschrieben.
 
-b.
+<sup>2</sup> Sie gelten für alle Lernorte.
 
-Baumschule;
+###### Art. 4 Fachkompetenz
 
-c.
+<sup>1</sup>
 
-Stauden;
+Die Fachkompetenz umfasst Kenntnisse und Fähigkeiten in folgenden Bereichen:
 
-d.
+- a. Beratung und Verkauf;
+- b. Lieferung und Service;
+- c. betriebliche Unterhaltsarbeiten;
+- d. Pflanz- und Saatarbeiten;
+- e. Pflanzenernährung und -schutz;
+- f. Pflanzenkenntnisse und -verwendung;
+- g. Garten- und Grünflächenpflege;
+- h. Garten- und Landschaftsbau;
+- i. Pflanzenproduktion;
+- j. Pflanzenvermehrung.
 
-Zierpflanzen.
+###### Art. 5 Methodenkompetenz
 
-3 Die Fachrichtung wird vor Beginn der beruflichen Grundbildung im Lehrvertrag
+Die Methodenkompetenz umfasst Kenntnisse und Fähigkeiten in folgenden Bereichen:
 
-festgehalten.
-Art. 2
+- a. Arbeitstechniken und Problemlösen;
+- b. Arbeitssicherheit und Gesundheitsschutz;
+- c. ökologisches Verhalten;
+- d. prozessorientiertes, vernetztes Denken und Handeln;
+- e. betriebswirtschaftliches Denken und Handeln;
+- f. kundenorientiertes Beratungs- und Verkaufsverhalten.
 
-Dauer und Beginn
+###### Art. 6 Sozial- und Selbstkompetenz
 
-1 Die berufliche Grundbildung dauert 3 Jahre.
-2 Inhaberinnen und Inhabern eines eidgenössischen Berufsattest Gärtnerin/Gärtner
-auf Stufe EBA kann das erste Jahr der beruflichen Grundbildung angerechnet werden.
-3 Der Beginn der beruflichen Grundbildung richtet sich nach dem Schuljahr der
+Die Sozial- und Selbstkompetenz umfasst Kenntnisse und Fähigkeiten in folgenden Bereichen:
 
-zuständigen Berufsfachschule.
+- a. eigenverantwortliches Handeln;
+- b. Kommunikationsfähigkeit und Umgangsformen;
+- c. sorgfältiges Handeln;
+- d. lebenslanges Lernen;
+- e. Belastbarkeit und Anpassungsfähigkeit.
 
-2. Abschnitt: Ziele und Anforderungen
-Art. 3
+# 3. Abschnitt: Arbeitssicherheit, Gesundheitsschutz und Umweltschutz
 
-Handlungskompetenzen
+###### Art. 7[^5]
 
-1 Die Ziele und Anforderungen der beruflichen Grundbildung werden in Form von
+<sup>1</sup> Die Anbieter der Bildung geben den Lernenden zu Beginn und während der Bildung Vorschriften und Empfehlungen zur Arbeitssicherheit, zum Gesundheitsschutz und zum Umweltschutz, insbesondere zur Gefahrenkommunikation (Gefahrensymbole, Piktogramme, Gebotszeichen) in diesen drei Bereichen, ab und erklären sie ihnen.
 
-Handlungskompetenzen nach den Artikeln 4 bis 6 beschrieben.
-2 Sie gelten für alle Lernorte.
+<sup>2</sup> Diese Vorschriften und Empfehlungen werden an allen Lernorten vermittelt und in den Qualifikationsverfahren berücksichtigt.
 
-Art. 4
+<sup>3</sup> Den Lernenden wird an allen Lernorten das Wissen über nachhaltige Entwicklung, insbesondere über den Ausgleich zwischen gesellschaftlichen, ökologischen und wirtschaftlichen Interessen, vermittelt.
 
-Fachkompetenz
+<sup>4</sup> In Abweichung von Artikel 4 Absatz 1 ArGV 5 und gemäss den Vorgaben nach Artikel 4 Absatz 4 ArGV 5 können die Lernenden entsprechend ihrem Ausbildungsstand für die im Anhang zum Bildungsplan aufgeführten Arbeiten herangezogen werden.
 
-1 Die Fachkompetenz umfasst Kenntnisse und Fähigkeiten in folgenden Bereichen:
+<sup>5</sup> Voraussetzung für einen Einsatz nach Absatz 4 ist, dass die Lernenden entsprechend den erhöhten Gefährdungen ausgebildet, angeleitet und überwacht werden; diese besonderen Vorkehrungen werden im Anhang zum Bildungsplan als begleitende Massnahmen der Arbeitssicherheit und des Gesundheitsschutzes festgelegt.
 
-2
+# 4. Abschnitt: Anteile der Lernorte und Unterrichtssprache
 
-a.
+###### Art. 8 Anteile der Lernorte
 
-Beratung und Verkauf;
+<sup>1</sup> Die Bildung in beruflicher Praxis erfolgt über die ganze Dauer der beruflichen Grundbildung im Durchschnitt an 4 Tagen pro Woche.
 
-b.
+<sup>2</sup> Die schulische Bildung im obligatorischen Unterricht erfolgt in 1170 Lektionen. Davon entfallen auf den Sportunterricht 120 Lektionen.
 
-Lieferung und Service;
+<sup>3</sup> Die überbetrieblichen Kurse umfassen insgesamt mindestens 15 und höchstens 28 Tage zu 8 Stunden. Im letzten Semester der beruflichen Grundbildung finden keine überbetrieblichen Kurse mehr statt.[^6]
 
-c.
+###### Art. 9 Unterrichtssprache
 
-betriebliche Unterhaltsarbeiten;
+<sup>1</sup> Unterrichtssprache ist in der Regel die Landessprache des Schulortes.
 
-d.
+<sup>2</sup> Zweisprachiger Unterricht in der Landessprache des Schulortes und in einer weiteren Landessprache oder in Englisch ist empfohlen.
 
-Pflanz- und Saatarbeiten;
+<sup>3</sup> Die Kantone können andere Unterrichtssprachen zulassen.
 
-e.
+# 5. Abschnitt: Bildungsplan und Allgemeinbildung
 
-Pflanzenernährung und -schutz;
+###### Art. 10[^7] Bildungsplan
 
-Berufliche Grundbildung Gärtnerin/Gärtner mit EFZ. V des SBFI
+<sup>1</sup> Mit dem Inkrafttreten dieser Verordnung liegt ein Bildungsplan[^8] der zuständigen Organisation der Arbeitswelt vor.
 
-f.
+<sup>2</sup>
 
-Pflanzenkenntnisse und -verwendung;
+Der Bildungsplan hat folgenden Inhalt:
 
-g.
+- a. Er führt die Inhalte der Grundbildung sowie die Bestimmungen zur Arbeits-sicherheit, zum Gesundheitsschutz und zum Umweltschutz aus und bestimmt, an welchen Lernorten welche Handlungskompetenzen vermittelt und gelernt werden.
+- b. Er beinhaltet die Lektionentafel der Berufsfachschule.
+- c. Er bezeichnet die Trägerschaft der überbetrieblichen Kurse und legt deren Organisation und Aufteilung über die Dauer der beruflichen Grundbildung fest.
+- d. Er bezieht die Handlungskompetenzen konsistent auf das Qualifikationsverfahren und beschreibt dessen System.
 
-Garten- und Grünflächenpflege;
+<sup>3</sup> Dem Bildungsplan angefügt ist das Verzeichnis der Instrumente zur Sicherstellung und Umsetzung der beruflichen Grundbildung sowie zur Förderung der Qualität mit Angabe der Bezugsquelle.
 
-h.
+###### Art. 11 Allgemeinbildung
 
-Garten- und Landschaftsbau;
+Für den allgemeinbildenden Unterricht gilt die Verordnung des SBFI vom 27. April 2006[^9] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
 
-i.
+# 6. Abschnitt: Anforderungen an die Anbieter der betrieblich organisierten Grundbildung
 
-Pflanzenproduktion;
+###### Art. 12 Fachliche Anforderungen an Berufsbildnerinnen und Berufsbildner[^10]
 
-j.
+Die fachlichen Anforderungen an eine Berufsbildnerin oder einen Berufsbildner erfüllt, wer über eine der folgenden Qualifikationen verfügt:[^11]
 
-Pflanzenvermehrung.
+- a. einschlägiger Abschluss der höheren Berufsbildung;
+- b. einschlägiger Abschluss einer Fachhochschule mit mindestens 2 Jahren beruflicher Praxis im Lehrgebiet.
 
-Art. 5
+###### Art. 13 Höchstzahl der Lernenden
 
-412.101.221.76
+<sup>1</sup>
 
-Methodenkompetenz
+In einem Betrieb darf eine lernende Person ausgebildet werden, wenn:
 
-Die Methodenkompetenz umfasst Kenntnisse und Fähigkeiten in folgenden
-Bereichen:
-a.
+- a. eine entsprechend qualifizierte Berufsbildnerin oder ein entsprechend qualifizierter Berufsbildner zu 100 Prozent beschäftigt wird; oder
+- b. zwei entsprechend qualifizierte Berufsbildnerinnen oder entsprechend qualifizierte Berufsbildner zu je mindestens 60 Prozent beschäftigt werden.
 
-Arbeitstechniken und Problemlösen;
+<sup>2</sup> Tritt eine lernende Person in das letzte Jahr der beruflichen Grundbildung ein, so kann eine weitere lernende Person ihre Bildung beginnen.
 
-b.
+<sup>3</sup> Mit jeder zusätzlichen Beschäftigung einer Fachkraft zu 100 Prozent oder von 2 Fachkräften zu je mindestens 60 Prozent darf eine weitere lernende Person im Betrieb ausgebildet werden.
 
-Arbeitssicherheit und Gesundheitsschutz;
+<sup>4</sup> Als Fachkraft gilt, wer über ein eidgenössisches Fähigkeitszeugnis im Fachbereich der lernenden Person oder über eine gleichwertige Qualifikation verfügt.
 
-c.
+<sup>5</sup> In besonderen Fällen kann die kantonale Behörde einem Betrieb, der seit mehreren Jahren Lernende mit überdurchschnittlichem Erfolg ausgebildet hat, die Überschreitung der Höchstzahl der Lernenden bewilligen.
 
-ökologisches Verhalten;
+# 7. Abschnitt: Lern- und Leistungsdokumentation
 
-d.
+###### Art. 14 Im Betrieb
 
-prozessorientiertes, vernetztes Denken und Handeln;
+<sup>1</sup> Die lernende Person führt eine Lerndokumentation, in der sie laufend alle wesentlichen Arbeiten, die erworbenen Fähigkeiten und ihre Erfahrungen im Betrieb festhält.
 
-e.
+<sup>2</sup> Die Berufsbildnerin oder der Berufsbildner kontrolliert und unterzeichnet die Lerndokumentation einmal pro Semester. Sie oder er bespricht sie mindestens einmal pro Semester mit der lernenden Person.
 
-betriebswirtschaftliches Denken und Handeln;
+<sup>3</sup> Sie oder er hält am Ende jedes Semesters den Bildungsstand der lernenden Person in einem Bildungsbericht fest.
 
-f.
+###### Art. 15 In der schulischen Bildung und in der schulisch organisierten Grundbildung
 
-kundenorientiertes Beratungs- und Verkaufsverhalten.
+Die Anbieter der schulischen Bildung und die Anbieter schulisch organisierter Grundbildungen dokumentieren die Leistungen der Lernenden in den unterrichteten Bereichen und stellen ihnen am Ende jedes Semesters ein Zeugnis aus.
 
-Art. 6
+###### Art. 16 Im überbetrieblichen Kurs
 
-Sozial- und Selbstkompetenz
+<sup>1</sup> Die Anbieter der überbetrieblichen Kurse dokumentieren die Leistungen der Lernenden in der Form von Kompetenznachweisen nach den Ausführungen des Bildungsplans.
 
-Die Sozial- und Selbstkompetenz umfasst Kenntnisse und Fähigkeiten in folgenden
-Bereichen:
-a.
+<sup>2</sup> Diese Kompetenznachweise werden in Noten ausgedrückt und fliessen ein in die Berechnung der Erfahrungsnote nach Artikel 20 Absatz 3.
 
-eigenverantwortliches Handeln;
+# 8. Abschnitt: Qualifikationsverfahren
 
-b.
+###### Art. 17 Zulassung
 
-Kommunikationsfähigkeit und Umgangsformen;
+Zu den Qualifikationsverfahren wird zugelassen, wer die berufliche Grundbildung erworben hat:
 
-c.
+- a. nach den Bestimmungen dieser Verordnung;
+- b. in einer vom Kanton dafür zugelassenen Bildungsinstitution; oder
+- c.
+  ausserhalb eines geregelten Bildungsganges und:
+  - 1. die nach Artikel 32 BBV erforderliche Erfahrung erworben hat,
+  - 2. von dieser beruflichen Erfahrung mindestens 3 Jahre im Bereich der Gärtnerin EFZ/des Gärtners EFZ erworben hat,
+  - 3. glaubhaft macht, den Anforderungen der Abschlussprüfung (Artikel 19) gewachsen zu sein.
 
-sorgfältiges Handeln;
+###### Art. 18 Gegenstand der Qualifikationsverfahren
 
-d.
+In den Qualifikationsverfahren ist nachzuweisen, dass die Handlungskompetenzen nach den Artikeln 4 bis 6 erworben worden sind.
 
-lebenslanges Lernen;
+###### Art. 19 Umfang und Durchführung des Qualifikationsverfahrens <br>mit Abschlussprüfung
 
-e.
+<sup>1</sup>
 
-Belastbarkeit und Anpassungsfähigkeit.
+Im Qualifikationsverfahren mit Abschlussprüfung werden die nachstehenden Qualifikationsbereiche wie folgt geprüft:
 
-3. Abschnitt: Arbeitssicherheit, Gesundheitsschutz und Umweltschutz
-Art. 75
-1 Die Anbieter der Bildung geben den Lernenden zu Beginn und während der Bil-
+- a. Praktische Arbeit, als vorgegebene praktische Arbeit (VPA) im Umfang von 10 bis 18 Stunden. Dieser Qualifikationsbereich wird gegen Ende der beruflichen Grundbildung geprüft. Die lernende Person muss zeigen, dass sie fähig ist, die geforderten Tätigkeiten fachlich korrekt sowie bedarfs- und situationsgerecht auszuführen. Die Lerndokumentation und die Unterlagen der überbetrieblichen Kurse dürfen als Hilfsmittel verwendet werden.
+- b. Allgemeine Berufskenntnisse, im Umfang von 2 bis 3 Stunden. Dieser Qualifikationsbereich wird gegen Ende der beruflichen Grundbildung geprüft. Die lernende Person wird schriftlich oder sowohl schriftlich wie mündlich befragt. Wird eine mündliche Prüfung durchgeführt, so dauert diese höchstens 30 Minuten.
+- c. Erweiterte Berufskenntnisse, im Umfang von 3 bis 4 Stunden. Dieser Qualifikationsbereich wird gegen Ende der beruflichen Grundbildung geprüft. Die lernende Person wird schriftlich oder sowohl schriftlich wie mündlich befragt. Wird eine mündliche Prüfung durchgeführt, so dauert diese höchstens 30 Minuten.
+- d. Allgemeinbildung. Der Qualifikationsbereich richtet sich nach der Verordnung des SBFI vom 27. April 2006[^12] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
 
-dung Vorschriften und Empfehlungen zur Arbeitssicherheit, zum Gesundheitsschutz
-und zum Umweltschutz, insbesondere zur Gefahrenkommunikation (Gefahrensymbole, Piktogramme, Gebotszeichen) in diesen drei Bereichen, ab und erklären sie
-ihnen.
+<sup>2</sup> In jedem Qualifikationsbereich beurteilen mindestens zwei Prüfungsexpertinnen oder -experten die Leistungen.
 
-5
+###### Art. 20 Bestehen, Notenberechnung, Notengewichtung
 
-Fassung gemäss Ziff. II 126 der V des SBFI vom 24. Nov. 2017 über die Änderung von
-Bildungsverordnungen betreffend das Verbot gefährlicher Arbeiten, in Kraft seit
-1. Jan. 2018 (AS 2017 7331).
+<sup>1</sup>
 
-3
+Das Qualifikationsverfahren mit Abschlussprüfung ist bestanden, wenn:
 
-412.101.221.76
+- a. der Qualifikationsbereich «praktische Arbeit» mit der Note 4 oder höher bewertet wird;
+- b. der Qualifikationsbereich «erweiterte Berufskenntnisse» mit der Note 4 oder höher bewertet wird; und
+- c. die Gesamtnote 4 oder höher erreicht wird.
 
-Berufsbildung
+<sup>2</sup>
 
-2 Diese Vorschriften und Empfehlungen werden an allen Lernorten vermittelt und in
+Die Gesamtnote ist das auf eine Dezimalstelle gerundete Mittel der gewichteten Noten der einzelnen Qualifikationsbereiche der Abschlussprüfung sowie der gewichteten Erfahrungsnote. Dabei gilt folgende Gewichtung:
 
-den Qualifikationsverfahren berücksichtigt.
-3 Den Lernenden wird an allen Lernorten das Wissen über nachhaltige Entwicklung,
+- a. praktische Arbeit: 30 %;
+- b. allgemeine Berufskenntnisse: 15 %;
+- c. erweiterte Berufskenntnisse: 15 %;
+- d. Allgemeinbildung: 20 %
+- e. Erfahrungsnote: 20 %
 
-insbesondere über den Ausgleich zwischen gesellschaftlichen, ökologischen und
-wirtschaftlichen Interessen, vermittelt.
-4 In Abweichung von Artikel 4 Absatz 1 ArGV 5 und gemäss den Vorgaben nach
+<sup>3</sup>
 
-Artikel 4 Absatz 4 ArGV 5 können die Lernenden entsprechend ihrem Ausbildungsstand für die im Anhang zum Bildungsplan aufgeführten Arbeiten herangezogen
-werden.
-5 Voraussetzung für einen Einsatz nach Absatz 4 ist, dass die Lernenden entspre-
+Die Erfahrungsnote ist das auf eine Dezimalstelle gerundete Mittel aus der Summe der Noten für:
 
-chend den erhöhten Gefährdungen ausgebildet, angeleitet und überwacht werden;
-diese besonderen Vorkehrungen werden im Anhang zum Bildungsplan als begleitende Massnahmen der Arbeitssicherheit und des Gesundheitsschutzes festgelegt.
+- a. den berufskundlichen Unterricht (zählt dreifach);
+- b. die überbetrieblichen Kurse (zählt einfach).
 
-4. Abschnitt: Anteile der Lernorte und Unterrichtssprache
-Art. 8
+<sup>4</sup> Die Note für den berufskundlichen Unterricht ist das auf eine ganze oder halbe Note gerundete Mittel aus der Summe aller Semesterzeugnisnoten des berufskundlichen Unterrichts.
 
-Anteile der Lernorte
+<sup>5</sup> Die Note für die überbetrieblichen Kurse ist das auf eine ganze oder halbe Note gerundete Mittel aus der Summe der benoteten Kompetenznachweise.
 
-1 Die Bildung in beruflicher Praxis erfolgt über die ganze Dauer der beruflichen
+###### Art. 21 Wiederholungen
 
-Grundbildung im Durchschnitt an 4 Tagen pro Woche.
-2 Die schulische Bildung im obligatorischen Unterricht erfolgt in 1170 Lektionen.
+<sup>1</sup> Die Wiederholung des Qualifikationsverfahrens richtet sich nach Artikel 33 BBV. Muss ein Qualifikationsbereich wiederholt werden, so ist er in seiner Gesamtheit zu wiederholen.
 
-Davon entfallen auf den Sportunterricht 120 Lektionen.
-3 Die
+<sup>2</sup> Wird die Abschlussprüfung ohne erneuten Besuch der Berufsfachschule wiederholt, so wird die bisherige Erfahrungsnote beibehalten. Wird der berufskundliche Unterricht während mindestens 2 Semestern wiederholt, so zählen für die Berechnung der Erfahrungsnote nur die neuen Noten.
 
-überbetrieblichen Kurse umfassen insgesamt mindestens 15 und höchstens
-25 Tage zu 8 Stunden. Im letzten Semester der beruflichen Grundbildung finden
-keine überbetrieblichen Kurse mehr statt.
-Art. 9
+<sup>3</sup> Wird die Abschlussprüfung ohne erneuten Besuch von überbetrieblichen Kursen wiederholt, so wird die bisherige Note beibehalten. Werden die letzten zwei bewerteten überbetrieblichen Kurse wiederholt, so zählen für die Berechnung der Erfahrungsnote nur die neuen Noten.
 
-Unterrichtssprache
+###### Art. 22 Spezialfall
 
-1 Unterrichtssprache ist in der Regel die Landessprache des Schulortes.
-2 Zweisprachiger Unterricht in der Landessprache des Schulortes und in einer weite-
+<sup>1</sup> Hat eine lernende Person die Vorbildung ausserhalb der geregelten beruflichen Grundbildung erworben und die Abschlussprüfung nach dieser Verordnung absolviert, so entfällt die Erfahrungsnote.
 
-ren Landessprache oder in Englisch ist empfohlen.
-3 Die Kantone können andere Unterrichtssprachen zulassen.
+<sup>2</sup>
 
-5. Abschnitt: Bildungsplan und Allgemeinbildung
-Art. 10
+Für die Berechnung der Gesamtnote werden die einzelnen Noten wie folgt gewichtet:
 
-Bildungsplan
+- a. praktische Arbeit: 50 %;
+- b. allgemeine Berufskenntnisse: 15 %;
+- c. erweiterte Berufskenntnisse: 15 %;
+- d. Allgemeinbildung: 20 %.
 
-1 Mit dem Inkrafttreten dieser Verordnung liegt ein Bildungsplan vor, der von der
+# 9. Abschnitt: Ausweise und Titel
 
-verantwortlichen Organisation der Arbeitswelt erarbeitet und vom SBFI genehmigt
-ist.
-2 Der Bildungsplan führt die Handlungskompetenzen nach den Artikeln 4 bis 6 wie
+###### Art. 23
 
-folgt näher aus:
-4
+<sup>1</sup> Wer ein Qualifikationsverfahren erfolgreich durchlaufen hat, erhält das eidgenössische Fähigkeitszeugnis EFZ.
 
-Berufliche Grundbildung Gärtnerin/Gärtner mit EFZ. V des SBFI
+<sup>2</sup> Das Fähigkeitszeugnis berechtigt, den gesetzlich geschützten Titel «Gärtnerin EFZ» oder «Gärtner EFZ» zu führen.
 
-412.101.221.76
+<sup>3</sup>
 
-a.
+Ist das Fähigkeitszeugnis mittels Qualifikationsverfahren mit Abschlussprüfung erworben worden, so wird im Notenausweis aufgeführt:
 
-Er begründet sie in ihrer Wichtigkeit für die berufliche Grundbildung.
+- a. die Gesamtnote;
+- b. die Noten jedes Qualifikationsbereichs der Abschlussprüfung sowie, unter dem Vorbehalt von Artikel 22 Absatz 1, die Erfahrungsnote;
+- c. die Fachrichtung.
 
-b.
+# 10. Abschnitt: Schweizerische Kommission für Berufsentwicklung und Qualität
 
-Er bestimmt, welches Verhalten in bestimmten Handlungssituationen am
-Arbeitsplatz erwartet wird.
+###### Art. 24
 
-c.
+<sup>1</sup>
 
-Er differenziert sie in konkrete Leistungsziele aus.
+Die Schweizerische Kommission für Berufsentwicklung und Qualität setzt sich zusammen aus:
 
-d.
+- a. 5–10 Vertreterinnen oder Vertretern des JardinSuisse, darunter Vertreterinnen oder Vertreter der vier Fachrichtungen;
+- b. 1–4 Vertreterinnen oder Vertretern der Fachlehrerschaft;
+- c. je mindestens 1 Vertreterin oder 1 Vertreter des Bundes und der Kantone.
 
-Er bezieht sie konsistent auf die Qualifikationsverfahren und beschreibt
-deren System.
+<sup>2</sup> Die Sprachregionen müssen gebührend vertreten sein.
 
-3 Der Bildungsplan legt überdies fest:
+<sup>3</sup> Die Kommission konstituiert sich selbst.
 
-a.
+<sup>4</sup>
 
-die curriculare Gliederung der beruflichen Grundbildung;
+Die Kommission hat folgende Aufgaben:
 
-b.
+- a. Sie passt den Bildungsplan nach Artikel 10 den wirtschaftlichen, technologischen, ökologischen und didaktischen Entwicklungen laufend, mindestens aber alle 5 Jahre an. Dabei trägt sie allfälligen neuen organisatorischen Aspekten der beruflichen Grundbildung Rechnung. Die Anpassungen bedürfen der Zustimmung der Vertreterinnen und Vertreter des Bundes und der Kantone sowie der Genehmigung durch das SBFI.
+- b. Sie beantragt dem SBFI Änderungen dieser Verordnung, sofern die beobachteten Entwicklungen die Regelungen dieser Verordnung, namentlich die Handlungskompetenzen nach den Artikeln 4 bis 6, betreffen.
 
-die Aufteilung der überbetrieblichen Kurse über die Dauer der Grundbildung
-und ihre Organisation;
+# 11. Abschnitt: Schlussbestimmungen
 
-c.
+###### Art. 25 Aufhebung bisherigen Rechts
 
-die Vorschriften und Empfehlungen zur Arbeitssicherheit, zum Gesundheitsschutz und zum Umweltschutz.
+<sup>1</sup>
 
-4 Dem Bildungsplan angefügt ist die Liste der Unterlagen zur Umsetzung der beruf-
+Es werden aufgehoben:
 
-lichen Grundbildung mit Titel, Datum und Bezugsquelle.
-Art. 11
+- a. das Reglement vom 7. März 2000[^13] über die Ausbildung und die Lehrabschlussprüfung des Gärtners/der Gärtnerin;
+- b. der Lehrplan vom 7. März 2000[^14] für den beruflichen Unterricht des Gärtners/der Gärtnerin.
 
-Allgemeinbildung
+<sup>2</sup> Die Genehmigung des Reglements vom 9. März 2000 über die Einführungskurse im Gartenbau wird widerrufen.
 
-Für den allgemeinbildenden Unterricht gilt die Verordnung des SBFI vom 27. April
-20066 über die Mindestvorschriften für die Allgemeinbildung in der beruflichen
-Grundbildung.
+###### Art. 26 Übergangsbestimmungen
 
-6. Abschnitt:
-Anforderungen an die Anbieter der betrieblich organisierten
-Grundbildung
-Art. 12
+<sup>1</sup> Lernende, die ihre Bildung als Gärtnerin oder Gärtner vor dem 1. Januar 2012 begonnen haben, schliessen sie nach bisherigem Recht ab.
 
-Fachliche Mindestanforderungen an Berufsbildnerinnen
-und Berufsbildner
+<sup>2</sup> Wer die Lehrabschlussprüfung als Gärtnerin oder Gärtner bis zum 31. Dezember 2016 wiederholt, kann verlangen, nach bisherigem Recht beurteilt zu werden.
 
-Die fachlichen Mindestanforderungen im Sinne von Artikel 44 Absatz 1 Buchstaben a und b BBV an eine Berufsbildnerin oder einen Berufsbildner erfüllt, wer über
-eine der folgenden Qualifikationen verfügt:
-a.
+###### Art. 26a[^15] Übergangsbestimmung zur Änderung vom 26. Juni 2018
 
-einschlägiger Abschluss der höheren Berufsbildung;
+Lernende, die ihre Bildung als Gärtnerin oder Gärtner EFZ vor dem 1. Januar 2018 begonnen haben, schliessen sie bezüglich der überbetrieblichen Kurse (Art. 8 Abs. 3) nach bisherigem Recht ab.
 
-b.
+###### Art. 27 Inkrafttreten
 
-einschlägiger Abschluss einer Fachhochschule mit mindestens 2 Jahren
-beruflicher Praxis im Lehrgebiet.
+<sup>1</sup> Diese Verordnung tritt am 1. Januar 2012 in Kraft.
 
-Art. 13
+<sup>2</sup> Die Bestimmungen über Qualifikationsverfahren, Ausweise und Titel (Art. 17–23) treten am 1. Januar 2015 in Kraft.
 
-Höchstzahl der Lernenden
-
-1 In einem Betrieb darf eine lernende Person ausgebildet werden, wenn:
-
-a.
-
-6
-
-eine entsprechend qualifizierte Berufsbildnerin oder ein entsprechend qualifizierter Berufsbildner zu 100 Prozent beschäftigt wird; oder
-SR 412.101.241
-
-5
-
-412.101.221.76
-b.
-
-Berufsbildung
-
-zwei entsprechend qualifizierte Berufsbildnerinnen oder entsprechend qualifizierte Berufsbildner zu je mindestens 60 Prozent beschäftigt werden.
-
-2 Tritt eine lernende Person in das letzte Jahr der beruflichen Grundbildung ein, so
-
-kann eine weitere lernende Person ihre Bildung beginnen.
-3 Mit jeder zusätzlichen Beschäftigung einer Fachkraft zu 100 Prozent oder von
-
-2 Fachkräften zu je mindestens 60 Prozent darf eine weitere lernende Person im
-Betrieb ausgebildet werden.
-4 Als Fachkraft gilt, wer über ein eidgenössisches Fähigkeitszeugnis im Fachbereich
-
-der lernenden Person oder über eine gleichwertige Qualifikation verfügt.
-5 In besonderen Fällen kann die kantonale Behörde einem Betrieb, der seit mehreren
-
-Jahren Lernende mit überdurchschnittlichem Erfolg ausgebildet hat, die Überschreitung der Höchstzahl der Lernenden bewilligen.
-
-7. Abschnitt: Lern- und Leistungsdokumentation
-Art. 14
-
-Im Betrieb
-
-1 Die lernende Person führt eine Lerndokumentation, in der sie laufend alle wesent-
-
-lichen Arbeiten, die erworbenen Fähigkeiten und ihre Erfahrungen im Betrieb festhält.
-2 Die
-
-Berufsbildnerin oder der Berufsbildner kontrolliert und unterzeichnet die
-Lerndokumentation einmal pro Semester. Sie oder er bespricht sie mindestens einmal pro Semester mit der lernenden Person.
-
-3 Sie oder er hält am Ende jedes Semesters den Bildungsstand der lernenden Person
-
-in einem Bildungsbericht fest.
-Art. 15
-
-In der schulischen Bildung und in der schulisch organisierten
-Grundbildung
-
-Die Anbieter der schulischen Bildung und die Anbieter schulisch organisierter
-Grundbildungen dokumentieren die Leistungen der Lernenden in den unterrichteten
-Bereichen und stellen ihnen am Ende jedes Semesters ein Zeugnis aus.
-Art. 16
-
-Im überbetrieblichen Kurs
-
-1 Die
-
-Anbieter der überbetrieblichen Kurse dokumentieren die Leistungen der
-Lernenden in der Form von Kompetenznachweisen nach den Ausführungen des
-Bildungsplans.
-
-2 Diese Kompetenznachweise werden in Noten ausgedrückt und fliessen ein in die
-
-Berechnung der Erfahrungsnote nach Artikel 20 Absatz 3.
-
-6
-
-Berufliche Grundbildung Gärtnerin/Gärtner mit EFZ. V des SBFI
-
-412.101.221.76
-
-8. Abschnitt: Qualifikationsverfahren
-Art. 17
-
-Zulassung
-
-Zu den Qualifikationsverfahren wird zugelassen, wer die berufliche Grundbildung
-erworben hat:
-a.
-
-nach den Bestimmungen dieser Verordnung;
-
-b.
-
-in einer vom Kanton dafür zugelassenen Bildungsinstitution; oder
-
-c.
-
-ausserhalb eines geregelten Bildungsganges und:
-1. die nach Artikel 32 BBV erforderliche Erfahrung erworben hat,
-2. von dieser beruflichen Erfahrung mindestens 3 Jahre im Bereich der
-Gärtnerin EFZ/des Gärtners EFZ erworben hat,
-3. glaubhaft macht, den Anforderungen der Abschlussprüfung (Artikel 19)
-gewachsen zu sein.
-
-Art. 18
-
-Gegenstand der Qualifikationsverfahren
-
-In den Qualifikationsverfahren ist nachzuweisen, dass die Handlungskompetenzen
-nach den Artikeln 4 bis 6 erworben worden sind.
-Art. 19
-
-Umfang und Durchführung des Qualifikationsverfahrens
-mit Abschlussprüfung
-
-1 Im
-
-Qualifikationsverfahren mit Abschlussprüfung werden die nachstehenden
-Qualifikationsbereiche wie folgt geprüft:
-a.
-
-Praktische Arbeit, als vorgegebene praktische Arbeit (VPA) im Umfang
-von 10 bis 18 Stunden. Dieser Qualifikationsbereich wird gegen Ende der
-beruflichen Grundbildung geprüft. Die lernende Person muss zeigen, dass
-sie fähig ist, die geforderten Tätigkeiten fachlich korrekt sowie bedarfs- und
-situationsgerecht auszuführen. Die Lerndokumentation und die Unterlagen
-der überbetrieblichen Kurse dürfen als Hilfsmittel verwendet werden.
-
-b.
-
-Allgemeine Berufskenntnisse, im Umfang von 2 bis 3 Stunden. Dieser Qualifikationsbereich wird gegen Ende der beruflichen Grundbildung geprüft.
-Die lernende Person wird schriftlich oder sowohl schriftlich wie mündlich
-befragt. Wird eine mündliche Prüfung durchgeführt, so dauert diese höchstens 30 Minuten.
-
-c.
-
-Erweiterte Berufskenntnisse, im Umfang von 3 bis 4 Stunden. Dieser Qualifikationsbereich wird gegen Ende der beruflichen Grundbildung geprüft. Die
-lernende Person wird schriftlich oder sowohl schriftlich wie mündlich
-befragt. Wird eine mündliche Prüfung durchgeführt, so dauert diese höchstens 30 Minuten.
-
-7
-
-412.101.221.76
-d.
-
-Berufsbildung
-
-Allgemeinbildung. Der Qualifikationsbereich richtet sich nach der Verordnung des SBFI vom 27. April 20067 über die Mindestvorschriften für die
-Allgemeinbildung in der beruflichen Grundbildung.
-
-2 In jedem Qualifikationsbereich beurteilen mindestens zwei Prüfungsexpertinnen
-
-oder -experten die Leistungen.
-Art. 20
-
-Bestehen, Notenberechnung, Notengewichtung
-
-1 Das Qualifikationsverfahren mit Abschlussprüfung ist bestanden, wenn:
-
-a.
-
-der Qualifikationsbereich «praktische Arbeit» mit der Note 4 oder höher
-bewertet wird;
-
-b.
-
-der Qualifikationsbereich «erweiterte Berufskenntnisse» mit der Note 4 oder
-höher bewertet wird; und
-
-c.
-
-die Gesamtnote 4 oder höher erreicht wird.
-
-2 Die Gesamtnote ist das auf eine Dezimalstelle gerundete Mittel der gewichteten
-
-Noten der einzelnen Qualifikationsbereiche der Abschlussprüfung sowie der
-gewichteten Erfahrungsnote. Dabei gilt folgende Gewichtung:
-a.
-
-praktische Arbeit: 30 %;
-
-b.
-
-allgemeine Berufskenntnisse: 15 %;
-
-c.
-
-erweiterte Berufskenntnisse: 15 %;
-
-d.
-
-Allgemeinbildung: 20 %
-
-e.
-
-Erfahrungsnote: 20 %
-
-3 Die Erfahrungsnote ist das auf eine Dezimalstelle gerundete Mittel aus der Summe
-
-der Noten für:
-a.
-
-den berufskundlichen Unterricht (zählt dreifach);
-
-b.
-
-die überbetrieblichen Kurse (zählt einfach).
-
-4 Die Note für den berufskundlichen Unterricht ist das auf eine ganze oder halbe
-
-Note gerundete Mittel aus der Summe aller Semesterzeugnisnoten des berufskundlichen Unterrichts.
-5 Die Note für die überbetrieblichen Kurse ist das auf eine ganze oder halbe Note
-
-gerundete Mittel aus der Summe der benoteten Kompetenznachweise.
-Art. 21
-
-Wiederholungen
-
-1 Die Wiederholung des Qualifikationsverfahrens richtet sich nach Artikel 33 BBV.
-
-Muss ein Qualifikationsbereich wiederholt werden, so ist er in seiner Gesamtheit zu
-wiederholen.
-2 Wird die Abschlussprüfung ohne erneuten Besuch der Berufsfachschule wieder-
-
-holt, so wird die bisherige Erfahrungsnote beibehalten. Wird der berufskundliche
-7
-
-8
-
-SR 412.101.241
-
-Berufliche Grundbildung Gärtnerin/Gärtner mit EFZ. V des SBFI
-
-412.101.221.76
-
-Unterricht während mindestens 2 Semestern wiederholt, so zählen für die Berechnung der Erfahrungsnote nur die neuen Noten.
-3 Wird die Abschlussprüfung ohne erneuten Besuch von überbetrieblichen Kursen
-
-wiederholt, so wird die bisherige Note beibehalten. Werden die letzten zwei bewerteten überbetrieblichen Kurse wiederholt, so zählen für die Berechnung der Erfahrungsnote nur die neuen Noten.
-Art. 22
-
-Spezialfall
-
-1 Hat eine lernende Person die Vorbildung ausserhalb der geregelten beruflichen
-
-Grundbildung erworben und die Abschlussprüfung nach dieser Verordnung absolviert, so entfällt die Erfahrungsnote.
-2 Für
-
-die Berechnung der Gesamtnote werden die einzelnen Noten wie folgt
-gewichtet:
-a.
-
-praktische Arbeit: 50 %;
-
-b.
-
-allgemeine Berufskenntnisse: 15 %;
-
-c.
-
-erweiterte Berufskenntnisse: 15 %;
-
-d.
-
-Allgemeinbildung: 20 %.
-
-9. Abschnitt: Ausweise und Titel
-Art. 23
-1 Wer ein Qualifikationsverfahren erfolgreich durchlaufen hat, erhält das eidgenössische Fähigkeitszeugnis EFZ.
-2 Das
-
-Fähigkeitszeugnis berechtigt, den gesetzlich geschützten Titel «Gärtnerin
-EFZ» oder «Gärtner EFZ» zu führen.
-
-3 Ist das Fähigkeitszeugnis mittels Qualifikationsverfahren mit Abschlussprüfung
-
-erworben worden, so wird im Notenausweis aufgeführt:
-a.
-
-die Gesamtnote;
-
-b.
-
-die Noten jedes Qualifikationsbereichs der Abschlussprüfung sowie, unter
-dem Vorbehalt von Artikel 22 Absatz 1, die Erfahrungsnote;
-
-c.
-
-die Fachrichtung.
-
-10. Abschnitt:
-Schweizerische Kommission für Berufsentwicklung und Qualität
-Art. 24
-1 Die Schweizerische Kommission für Berufsentwicklung und Qualität setzt sich
-
-zusammen aus:
-9
-
-412.101.221.76
-
-Berufsbildung
-
-a.
-
-5–10 Vertreterinnen oder Vertretern des JardinSuisse, darunter Vertreterinnen oder Vertreter der vier Fachrichtungen;
-
-b.
-
-1–4 Vertreterinnen oder Vertretern der Fachlehrerschaft;
-
-c.
-
-je mindestens 1 Vertreterin oder 1 Vertreter des Bundes und der Kantone.
-
-2 Die Sprachregionen müssen gebührend vertreten sein.
-3 Die Kommission konstituiert sich selbst.
-4 Die Kommission hat folgende Aufgaben:
-
-a.
-
-Sie passt den Bildungsplan nach Artikel 10 den wirtschaftlichen, technologischen, ökologischen und didaktischen Entwicklungen laufend, mindestens
-aber alle 5 Jahre an. Dabei trägt sie allfälligen neuen organisatorischen
-Aspekten der beruflichen Grundbildung Rechnung. Die Anpassungen bedürfen der Zustimmung der Vertreterinnen und Vertreter des Bundes und der
-Kantone sowie der Genehmigung durch das SBFI.
-
-b.
-
-Sie beantragt dem SBFI Änderungen dieser Verordnung, sofern die beobachteten Entwicklungen die Regelungen dieser Verordnung, namentlich die
-Handlungskompetenzen nach den Artikeln 4 bis 6, betreffen.
-
-11. Abschnitt: Schlussbestimmungen
-Art. 25
-
-Aufhebung bisherigen Rechts
-
-1 Es werden aufgehoben:
-
-a.
-
-das Reglement vom 7. März 20008 über die Ausbildung und die Lehrabschlussprüfung des Gärtners/der Gärtnerin;
-
-b.
-
-der Lehrplan vom 7. März 20009 für den beruflichen Unterricht des Gärtners/der Gärtnerin.
-
-2 Die Genehmigung des Reglements vom 9. März 2000 über die Einführungskurse
-
-im Gartenbau wird widerrufen.
-Art. 26
-
-Übergangsbestimmungen
-
-1 Lernende, die ihre Bildung als Gärtnerin oder Gärtner vor dem 1. Januar 2012
-
-begonnen haben, schliessen sie nach bisherigem Recht ab.
-2 Wer die Lehrabschlussprüfung als Gärtnerin oder Gärtner bis zum 31. Dezember
-
-2016 wiederholt, kann verlangen, nach bisherigem Recht beurteilt zu werden.
-
-8
-9
-
-10
-
-BBl 2000 3510
-BBl 2000 3510
-
-Berufliche Grundbildung Gärtnerin/Gärtner mit EFZ. V des SBFI
-
-Art. 27
-
-412.101.221.76
-
-Inkrafttreten
-
-1 Diese Verordnung tritt am 1. Januar 2012 in Kraft.
-2 Die Bestimmungen über Qualifikationsverfahren, Ausweise und Titel (Art. 17–23)
-
-treten am 1. Januar 2015 in Kraft.
-
-11
-
-412.101.221.76
-
-12
-
-Berufsbildung
+[^1]: SR 412.10
+[^2]: SR 412.101
+[^3]: SR 822.115
+[^4]: Fassung gemäss Ziff. I 126 der V des SBFI vom 24. Nov. 2017 über die Änderung von Bildungsverordnungen betreffend das Verbot gefährlicher Arbeiten, in Kraft seit 1. Jan. 2018 (AS 2017 7331).
+[^5]: Fassung gemäss Ziff. II 126 der V des SBFI vom 24. Nov. 2017 über die Änderung von Bildungsverordnungen betreffend das Verbot gefährlicher Arbeiten, in Kraft seit 1. Jan. 2018 (AS 2017 7331).
+[^6]: Fassung gemäss Ziff. I der V des SBFI vom 26. Juni 2018, in Kraft seit 1. Aug. 2018 (AS 2018 2759).
+[^7]: Fassung gemäss Ziff. I der V des SBFI vom 26. Juni 2018, in Kraft seit 1. Aug. 2018 (AS 2018 2759).
+[^8]: Der Bildungsplan vom 31. Okt. 2011 ist zu finden auf der Website des SBFI über das Berufsverzeichnis unter www.bvz.admin.ch > Berufe von A–Z.
+[^9]: SR 412.101.241
+[^10]: Fassung gemäss Ziff. I der V des SBFI vom 26. Juni 2018, in Kraft seit 1. Aug. 2018 (AS 2018 2759).
+[^11]: Fassung gemäss Ziff. I der V des SBFI vom 26. Juni 2018, in Kraft seit 1. Aug. 2018 (AS 2018 2759).
+[^12]: SR 412.101.241
+[^13]: BBl 2000 3510
+[^14]: BBl 2000 3510
+[^15]: Eingefügt durch Ziff. I der V des SBFI vom 26. Juni 2018, in Kraft seit 1. Aug. 2018 (AS 2018 2759).
