@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "413.401"
 title: "Verordnung des Erziehungsrates über Aufnahme, Zeugnisse und Promotion der Schülerinnen und Schüler der Fachmittelschule sowie über den Abschluss mit Fachmittelschulausweis oder mit Fachmaturität"
 lang: "de"
-version: "2014-09-01"
-source: "https://www.lexfind.ch/tolv/73537/de"
+version: "2018-08-01"
+source: "https://www.lexfind.ch/tolv/73539/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14552"
 format: "pdf"
 ---
@@ -140,12 +140,10 @@ Anmeldeblatt empfohlen oder mit zureichender Begründung als
 nicht beurteilbar qualifiziert worden ist. Auf dem Anmeldeblatt empfohlen werden sollen nur Schülerinnen und Schüler, welche der
 Klassenlehrer oder die Klassenlehrerin aufgrund ihrer bisherigen
 Leistungen für die Fachmittelschule geeignet hält. Stellt der Klassenlehrer oder die Klassenlehrerin keinen Antrag auf provisorische
-Aufnahme, obwohl die Schülerin oder der Schüler auf dem Anmeldeblatt empfohlen worden ist, so hat er oder sie dies an der Prü2)
-fungskonferenz zu begründen.
+Aufnahme, obwohl die Schülerin oder der Schüler auf dem Anmeldeblatt empfohlen worden ist, so hat er oder sie dies an der Prüfungskonferenz zu begründen. 2)
 3
 Die Aspekte der Mündlichkeit können im Fach Französisch im Antrag des Klassenlehrers oder der Klassenlehrerin erwähnt werden
-3)
-und sind angemessen zu berücksichtigen.
+und sind angemessen zu berücksichtigen. 3)
 
 Schaffhauser Rechtsbuch 1997
 
@@ -164,8 +162,7 @@ Promotionsbestimmungen.
 2
 In Berücksichtigung ausserordentlicher Umstände kann die Promotionskonferenz der Schulleitung empfehlen, die Probezeit für
 einzelne Schülerinnen und Schüler zu verlängern. Die Schulleitung
-6)
-entscheidet und bestimmt die Dauer der Verlängerung.
+entscheidet und bestimmt die Dauer der Verlängerung. 6)
 3 Bei Nichterfüllung der Promotionsbestimmungen nach verlängertem Provisorium kann die 1. Klasse nicht wiederholt werden.
 
 § 12
@@ -279,25 +276,19 @@ FMS-Verordnung
 6 ist die höchste und 1 die tiefste Note. Noten unter 4 stehen für
 ungenügende Leistungen.
 
-§ 22
+§ 22 6)
 Promotionsfächer
-
-6)
 
 Promotionsfächer in der Fachmittelschule sind: Deutsch, Französisch, Englisch, Geschichte, Geographie, Wirtschaft und Recht,
 Staatskunde, Psychologie/Pädagogik, Mathematik, Biologie, Chemie, Physik, Bildnerisches Gestalten, Musik, Sport.
-2 Ab der 2. Klasse findet der Unterricht in den Berufsfeldern Gesundheit/Naturwissenschaften, Soziale Arbeit/Pädagogik und Kom8)
-munikation statt. Weitere Promotionsfächer sind die Wahlfächer
+2 Ab der 2. Klasse findet der Unterricht in den Berufsfeldern Gesundheit/Naturwissenschaften, Soziale Arbeit/Pädagogik und Kommunikation statt. 8) Weitere Promotionsfächer sind die Wahlfächer
 und die berufsfeldbezogenen Fächer Philosophie und Ethik sowie
 Kommunikation und Medien.
 3 Die Bedingungen für die Wahl der verschiedenen Fächer sind in
 den Stundentafeln festgehalten.
 1
 
-§ 23
-
-6)
-
+§ 23 6)
 Promotionsbedingungen
 
 Schülerinnen und Schüler der Fachmittelschule werden definitiv
@@ -313,8 +304,7 @@ Die Promotion erfolgt aufgrund der Zeugnisnoten in den Promotionsfächern durch 
 2
 Die definitive Promotion erfolgt, wenn die Zeugnisnoten den Promotionsbedingungen genügen. Sind die Bedingungen für die definitive Promotion gemäss § 24 nicht erfüllt, wird am Ende der 1. Klasse für die Dauer eines Semesters ein Provisorium verfügt. Genügen die Leistungen auch nach Ablauf dieses Semesters nicht, erfolgt die Remotion.
 3 Am Ende der 2. Klasse kann aufgrund der Promotionsbedingungen nur eine definitive Promotion oder eine Remotion erfolgen.
-4 Das Zeugnis am Ende der 3. Klasse hat keine Promotionswirkung. Die Promotionskonferenz bestätigt die Noten auf dem Zirku5)
-larweg.
+4 Das Zeugnis am Ende der 3. Klasse hat keine Promotionswirkung. Die Promotionskonferenz bestätigt die Noten auf dem Zirkularweg. 5)
 
 § 24
 
@@ -367,8 +357,7 @@ und besonderen Unterrichtsformen
 1 Die Bewertung der im Blockunterricht erbrachten Leistungen Blockunterricht
 fliesst in die Note des jeweiligen Grundlagen- bzw. Pflichtwahlfaches ein. Vorbehalten bleiben Abs. 2 und § 30.
 2 Informatik wird in der 1. Klasse mit einer nicht promotionswirksamen Note und in der 2. Klasse mit dem Vermerk „besucht“ ins
-6)
-Zeugnis eingetragen.
+Zeugnis eingetragen. 6)
 
 Schaffhauser Rechtsbuch 1997
 
@@ -380,10 +369,7 @@ Schaffhauser Rechtsbuch 1997
 
 FMS-Verordnung
 
-§ 30
-
-6)
-
+§ 30 6)
 Projekte
 
 Projekte werden mit dem Vermerk „besucht“ oder einer nicht promotionswirksamen Note ins Zeugnis eingetragen. Die Details regelt
@@ -428,8 +414,7 @@ Prüfungskommission
 
 1
 Die Abschlussprüfungen für den Fachmittelschulausweis und die
-Fachmaturität stehen unter Aufsicht der Prüfungskommission, wel6)
-che vom Erziehungsrat gewählt wird.
+Fachmaturität stehen unter Aufsicht der Prüfungskommission, welche vom Erziehungsrat gewählt wird. 6)
 2 Dieser Kommission gehören an: Ein Mitglied des Erziehungsrates
 als Präsidentin bzw. Präsident, ein Mitglied der Aufsichtskommission, die Schulleiterin bzw. der Schulleiter der Fachmittelschule sowie zwei weitere Mitglieder der Schulleitung der Kantonsschule.
 Der Erziehungsrat bestimmt bei der Wahl auch Ersatzkommissionsmitglieder für allfällige Stellvertretungen gewählter Mitglieder.
@@ -438,12 +423,9 @@ Schaffhauser Rechtsbuch 1997
 
 FMS-Verordnung
 
-§ 36
-
 413.401
 
-6)
-
+§ 36 6)
 1
 Der Abschluss mit Fachmittelschulausweis umfasst die Noten der Fachmittelschulausweis
 selbstständigen Arbeit und folgender Fächer:
@@ -452,22 +434,17 @@ b) zweite Landessprache (Französisch oder Italienisch);
 c) zweite Fremdsprache (Englisch oder Italienisch oder Spanisch);
 d) Mathematik;
 e) je ein Fach aus den Lernbereichen Naturwissenschaften (Biologie, Chemie, Physik), Geistes- und Sozialwissenschaften
-(Geschichte, Geografie, Wirtschaft und Recht), musische Aktivi8)
-täten (Musik, Bildnerisches Gestalten) und Sport;
-f) ein berufsfeldbezogenes Fach, wobei zwischen folgenden Be8)
-rufsfeldern ausgewählt werden kann:
+(Geschichte, Geografie, Wirtschaft und Recht), musische Aktivitäten (Musik, Bildnerisches Gestalten) und Sport; 8)
+f) ein berufsfeldbezogenes Fach, wobei zwischen folgenden Berufsfeldern ausgewählt werden kann: 8)
 1. Berufsfeld Gesundheit/Naturwissenschaften: Biologie oder
 Chemie oder Physik;
 2. Berufsfeld Soziale Arbeit/Pädagogik: Wirtschaft und Recht
-8)
-oder Bildnerisches Gestalten oder Musik;
+oder Bildnerisches Gestalten oder Musik; 8)
 3. Berufsfeld Kommunikation: Kommunikation und Medien.
 2
 Weitere, nicht promotionswirksame Fächer können im Fachmittelschulausweis aufgeführt werden.
 
-6)
-
-§ 37
+§ 37 6)
 Die sechs Prüfungsfächer für die verschiedenen Berufsfelder sind: Prüfungsfächer
 1. im Berufsfeld Gesundheit/Naturwissenschaften:
 a) Deutsch: schriftlich und mündlich;
@@ -501,8 +478,7 @@ c) Mathematik: schriftlich;
 d) Geschichte oder Geographie oder Wirtschaft und Recht:
 schriftlich oder mündlich;
 e) Biologie oder Physik oder Chemie: schriftlich oder mündlich;
-8)
-f) Kommunikation und Medien: schriftlich oder mündlich.
+f) Kommunikation und Medien: schriftlich oder mündlich. 8)
 § 38
 Vorbereitung
 und Durchführung
@@ -585,7 +561,7 @@ Abs. 1;
 
 Schaffhauser Rechtsbuch 1997
 
-1/2015
+1/2019
 
 11
 
@@ -618,86 +594,80 @@ In den ersten beiden Jahren absolvieren die Schülerinnen und
 Schüler ein dreiwöchiges betreutes ausserschulisches Praktikum,
 wobei mindestens eine und höchstens zwei der drei Wochen in die
 Ferien fallen.
-§ 47
+§ 47 6)
 
 Fachmaturität
 
 12
 
-6)
-
 1 Für den Erwerb der Fachmaturität ist in den Berufsfeldern Gesundheit, Naturwissenschaften, Soziale Arbeit und Kommunikation
-8)
-ein ausgewiesenes Praktikum zu absolvieren. Der Erwerb der
+ein ausgewiesenes Praktikum zu absolvieren. 8) Der Erwerb der
 Fachmaturität Pädagogik setzt den Besuch der von der Kantonsschule Schaffhausen angebotenen allgemeinbildenden Kurse voraus.
-2 Die Fachmaturität Gesundheit, Naturwissenschaften, Soziale Arbeit und Kommunikation ist bestanden, wenn das Fachmaturitätspraktikum vom Betrieb mit „bestanden“ beurteilt wird und die
-Note der Fachmaturitätsarbeit, zusammengesetzt aus den Bewertungen des schriftlichen Teils (1/2) und des Arbeitsprozesses (1/6)
-sowie der Präsentation der Arbeit mit anschliessendem Prüfungs8)
-gespräch (1/3) mindestens 4 beträgt.
+2 Die Fachmaturität Gesundheit, Naturwissenschaften, Soziale Arbeit und Kommunikation ist bestanden, wenn das Fachmaturitätspraktikum vom Betrieb mit „bestanden“ beurteilt wird und die Note
+der Fachmaturitätsarbeit, zusammengesetzt aus den Bewertungen
+des schriftlichen Teils (1/2) und des Arbeitsprozesses (1/6) sowie
+der Präsentation der Arbeit mit anschliessendem Prüfungsgespräch (1/3) mindestens 4 beträgt. 8)
 3 Die Fachmaturität Pädagogik ist bestanden, wenn
 a) die Note der Fachmaturitätsarbeit, zusammengesetzt aus den
-Bewertungen des schriftlichen Teils (1/2) und des Arbeitsprozesses (1/6) sowie der Präsentation der Arbeit mit anschlies8)
-sendem Prüfungsgespräch (1/3) mindestens 4 beträgt;
-b) der Durchschnitt der fünf Abschlussnoten Deutsch, Französisch
-oder Englisch, Mathematik, Naturwissenschaften, Geistes- und
-8)
-Sozialwissenschaften mindestens 4 beträgt;
-9)
-c) …
+Bewertungen des schriftlichen Teils (1/2) und des Arbeitsprozesses (1/6) sowie der Präsentation der Arbeit mit anschliessendem Prüfungsgespräch (1/3) mindestens 4 beträgt; 8)
+11) der Durchschnitt folgender fünf Abschlussnoten mindestens 4
+b)
+beträgt:
+1.
+Deutsch;
+2.
+Fremdsprachen (Durchschnitt aus Französisch und Englisch);
 
 Schaffhauser Rechtsbuch 1997
 
 FMS-Verordnung
 
+3.
+4.
+5.
+c)
+d)
+
 413.401
 
-d) die Summe der Notenabweichungen dieser fünf Abschlussno8)
-ten von 4 nach unten nicht mehr als ein Punkt beträgt.
-§ 47a
+Mathematik;
+Naturwissenschaften (Durchschnitt aus Biologie, Chemie und
+Physik);
+Geistes- und Sozialwissenschaften (Durchschnitt aus Geschichte und Geografie)
+… 9)
+die Summe der Notenabweichungen dieser fünf Abschlussnoten von 4 nach unten nicht mehr als ein Punkt beträgt. 8)
 
-6)
-
-1 Das Praktikum in den Berufsfeldern Gesundheit, NaturwissenFachmaturitäts6)
+§ 47a 6)
+Das Praktikum in den Berufsfeldern Gesundheit, Naturwissen- Fachmaturitäts6)
 schaften, Soziale Arbeit und Kommunikation wird mit einer Fach- arbeit
 maturitätsarbeit im gewählten Berufsfeld in Form eines Praktikumberichtes mit Evaluation oder in Form einer spezifischen Arbeit aus
-8)
-dem Bereich der praktischen Leistungen abgeschlossen. Der Bericht ist schriftlich vorzulegen und mündlich zu präsentieren. Im Anschluss an die Präsentation findet ein Prüfungsgespräch statt.
+dem Bereich der praktischen Leistungen abgeschlossen. 8) Der Bericht ist schriftlich vorzulegen und mündlich zu präsentieren. Im Anschluss an die Präsentation findet ein Prüfungsgespräch statt.
 2 Die Fachmaturitätsarbeit Pädagogik wird zu einem Thema aus
 dem Bereich der Allgemeinbildung verfasst. Sie ist schriftlich vorzulegen und mündlich zu präsentieren. Im Anschluss an die Präsentation findet ein Prüfungsgespräch statt.
+1
 
-7)
-
-§ 47b
-1 Als ausgewiesene Praktika zählen
+§ 47b 7)
+Als ausgewiesene Praktika zählen
 Fachmaturitäts7)
 a) für das Berufsfeld Gesundheit: ein berufsspezifisches Praktikum praktikum
 von 40 Wochen, wovon 8 Wochen der Einführung in das Praktikum und seiner Auswertung dienen;
 b) für die Berufsfelder Naturwissenschaften und Kommunikation:
 ein berufsspezifisches Praktikum von 40 Wochen;
 c) für das Berufsfeld Soziale Arbeit: Arbeitspraxis von 40 Wochen,
-davon mindestens 12 Wochen qualifizierte Arbeitspraxis in ei8)
-ner Institution aus dem Bereich Soziale Arbeit.
-2
-Die Schulleitung erlässt in Zusammenarbeit mit Experten aus der
+davon mindestens 12 Wochen qualifizierte Arbeitspraxis in einer Institution aus dem Bereich Soziale Arbeit. 8)
+2 Die Schulleitung erlässt in Zusammenarbeit mit Experten aus der
 Fachwelt die Richtlinien für die Organisation der Berufspraxis sowie
 die Anforderungen an die Fachmaturitätsarbeit.
-§ 47c
-
-7)
-
-Die praktischen Leistungen und die Fachmaturitätsarbeit werden Prüfung 7)
-in Zusammenarbeit mit den Betreuern des Praktikums beurteilt.
-2 Die ergänzende Allgemeinbildung im Berufsfeld Pädagogik wird
-mit einer Prüfung abgeschlossen. Die fünf Prüfungsnoten umfassen:
-a) Deutsch;
-b) Französisch oder Englisch;
-c) Mathematik;
-d) Naturwissenschaften (Biologie, Chemie und Physik);
 1
+
+§ 47c 7)
+1 Die praktischen Leistungen und die Fachmaturitätsarbeit werden
+Prüfung 7)
+in Zusammenarbeit mit den Betreuern des Praktikums beurteilt.
 
 Schaffhauser Rechtsbuch 1997
 
-1/2015
+1/2019
 
 13
 
@@ -705,22 +675,25 @@ Schaffhauser Rechtsbuch 1997
 
 FMS-Verordnung
 
-e) Geistes- und Sozialwissenschaften (Geschichte und Geogra8)
-fie).
+2 Die ergänzende Allgemeinbildung im Berufsfeld Pädagogik wird
+mit einer Prüfung abgeschlossen. Die fünf Abschlussnoten umfassen: 11)
+a) Deutsch;
+b) Fremdsprachen (Französisch und Englisch); 11)
+c) Mathematik;
+d) Naturwissenschaften (Biologie, Chemie und Physik);
+e) Geistes- und Sozialwissenschaften (Geschichte und Geografie). 8)
 3 Die Bedingungen für die Auswahl oder die Zuteilung der Fremdsprachenprüfung richten sich nach den von der Schulleitung hierzu
 erlassenen Bestimmungen.
 4 Für die Zulassung zu den Abschlussprüfungen im Berufsfeld Pädagogik ist der Abschluss der Fachmaturitätsarbeit mit einer Note
-10)
-von mindestens 4 Voraussetzung.
-§ 47d
+von mindestens 4 Voraussetzung. 10)
+
+§ 47d 7)
 Zeitpunkt der
 Repetition 7)
 
 Fachmaturitätszeugnis
 
 14
-
-7)
 
 Zum Erlangen des Fachmaturitätszeugnisses sind zwei Versuche
 zulässig. Zwischen dem Erlangen des Fachmittelschulausweises
@@ -737,22 +710,19 @@ Ausländer: Staatsangehörigkeit) und das Geburtsdatum der
 Inhaberin oder des Inhabers;
 d) die Angabe der Zeit, während der die Inhaberin oder der Inhaber die Schule besucht hat;
 e) die Bewertungen der Fächer der Allgemeinbildung nach § 36
-8)
-Abs. 1 lit. a - e;
+Abs. 1 lit. a - e; 8)
 f) die Bewertung der belegten berufsfeldbezogenen Fächer nach
-8)
-§ 36 Abs. 1 lit. f;
+§ 36 Abs. 1 lit. f; 8)
 g) das Thema und die Bewertung der selbstständigen Arbeit;
-h) die Beurteilung der praktischen Leistungen gemäss § 47c Abs.
-1 bzw. der ergänzenden Allgemeinbildung für die Fachmaturität Pädagogik gemäss § 47c Abs. 2 inkl. der nicht promotions8)
-wirksamen Fächer Bildnerisches Gestalten und Musik;
-i) das Thema und die Beurteilung der Fachmaturitätsarbeit;
-j) das Berufsfeld;
 
 Schaffhauser Rechtsbuch 1997
 
 FMS-Verordnung
 
+h)
+
+i)
+j)
 k)
 
 l)
@@ -761,6 +731,10 @@ VII.
 
 413.401
 
+die Beurteilung der praktischen Leistungen gemäss § 47c Abs.
+1 bzw. der ergänzenden Allgemeinbildung für die Fachmaturität Pädagogik gemäss § 47c Abs. 2 inkl. der nicht promotionswirksamen Fächer Bildnerisches Gestalten und Musik; 8)
+das Thema und die Beurteilung der Fachmaturitätsarbeit;
+das Berufsfeld;
 die Unterschrift der Leiterin oder des Leiters der Fachmittelschule, der Rektorin oder des Rektors der Kantonsschule sowie der Vorsteherin oder des Vorstehers des Erziehungsdepartementes;
 den Ort und das Datum.
 
@@ -774,8 +748,7 @@ Fälle
 
 VIII. Rekurswesen
 § 50
-1
-Gegen Entscheide der Konferenzen oder der Schulleitung kann Instanzen,
+1 Gegen Entscheide der Konferenzen oder der Schulleitung kann Instanzen,
 Fristen,
 bei der Aufsichtskommission Rekurs erhoben werden.
 Verfahren
@@ -783,8 +756,7 @@ Verfahren
 3
 Die Frist für sämtliche Rekurse beträgt 20 Tage, sofern nicht in
 besonders dringlichen Fällen die anordnende Behörde die Frist abkürzt.
-4
-Das Verfahren richtet sich nach den Vorschriften des Gesetzes
+4 Das Verfahren richtet sich nach den Vorschriften des Gesetzes
 über den Rechtsschutz in Verwaltungssachen.
 
 § 51
@@ -795,20 +767,9 @@ von der Abschlussprüfung wegen Unredlichkeit oder das Nichtbestehen der Abschlu
 unter Bekanntgabe der Noten mit einer Rechtsmittelbelehrung
 schriftlich zuzustellen.
 
-IX.
-
-Übergangs- und Schlussbestimmungen
-
-§ 52
-1
-
-Diese Verordnung tritt am 1. März 2007 in Kraft.
-
 Schaffhauser Rechtsbuch 1997
 
-Inkrafttreten
-
-1/2015
+1/2019
 
 15
 
@@ -816,15 +777,21 @@ Inkrafttreten
 
 FMS-Verordnung
 
+IX.
+
+Inkrafttreten
+
+Übergangs- und Schlussbestimmungen
+
+§ 52
+1 Diese Verordnung tritt am 1. März 2007 in Kraft.
 2 Sie ersetzt die Verordnung des Erziehungsrates über Aufnahme,
 Zeugnisse und Promotion sowie die Diplomprüfung der Schüler der
 Diplommittelschule vom 22. Mai 2002.
 3 Sie ist im Amtsblatt zu veröffentlichen 1) und in die kantonale Gesetzessammlung aufzunehmen.
+§ 53 6)
 
-§ 53
 Übergangsbestimmung
-
-6)
 
 1 Für Schülerinnen und Schüler, welche bis Ende Schuljahr
 2013/2014 den Fachmittelschulausweis ablegen, gelten weiterhin
@@ -843,6 +810,7 @@ Fussnoten:
 9) Aufgehoben durch ERB vom 27. August 2014, in Kraft getreten am 1. September 2014 (Amtsblatt 2014, S. 1291).
 10) Eingefügt durch ERB vom 27. August 2014, in Kraft getreten
 am 1. September 2014 (Amtsblatt 2014, S. 1291).
+11) Fassung gemäss ERB vom 13. Dezember 2017, in Kraft getreten am 1. August 2018 (Amtsblatt 2017, S. 2047).
 
 16
 
