@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "613.111"
 title: "Weisungen über die Unterrichtsorganisation an der Volksschule"
 lang: "de"
-version: "2017-08-01"
-source: "https://www.lexfind.ch/tolv/82322/de"
+version: "2018-08-01"
+source: "https://www.lexfind.ch/tolv/82324/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16697"
 format: "pdf-layout"
 ---
@@ -144,80 +144,66 @@ Block A Sprachen mit Deutsch (inkl. Schrift/Tastaturschreiben, Medien), Englisch
 
 # IV. Sekundarstufe I
 
-###### § 14 Organisationsform: Zwei Modelle
+###### § 14[^8] Organisationsform: Zwei Modelle
 
-<sup>1</sup> Für die dreiteilige Sekundarstufe I gilt folgende Gliederung: Sekundarschule mit höheren Ansprüchen, Realschule mit mittleren Ansprüchen und Werkschule mit Grundansprüchen.
+<sup>1</sup> Für die dreiteilige Sekundarstufe I gilt folgende Gliederung: Sekundarschule mit höheren Ansprüchen (erfüllt den Grundanspruch der Kompetenzen des Lehrplans und arbeitet im erweiterten Bereich), Realschule mit mittleren Ansprüchen (erfüllt den Grundanspruch der Kompetenzen) und Werkschule mit Grundansprüchen (orientiert sich am Grundanspruch der Kompetenzen).
 
-<sup>2</sup> Für die kooperative Sekundarstufe I gilt folgende Gliederung: Stammklassen A, B und C sowie Niveauabteilungen A und B in den Fächern Mathematik, Französisch und Englisch. In der Regel arbeiten mehrere Stammklassen als Betriebseinheit zusammen. Bei einer grossen Schülerzahl kann bei den Niveaufächern eine zusätzliche Abteilung geführt werden.
+<sup>2</sup> Für die kooperative Sekundarstufe I gilt folgende Gliederung: Stammklassen A, B und C sowie Niveauabteilungen A und B in den Fächern Mathematik, Französisch und Englisch. Das Niveau A mit höheren Ansprüchen erfüllt den Grundanspruch der Kompetenzen des Lehrplans und arbeitet im erweiterten Bereich, das Niveau B mit mittleren Ansprüchen erfüllt den Grundanspruch der Kompetenzen. In der Regel arbeiten mehrere Stammklassen als Betriebseinheit zusammen. Bei einer grossen Schülerzahl kann bei den Niveaufächern eine zusätzliche Abteilung geführt werden.
 
-| Stammkl. A mit höheren Ansprüchen Mathematik, Französisch, Englisch, Deutsch, Realien und weiteren |  |  |  |  |  | Stammkl. B mit mittleren Ansprüchen Mathematik, Französisch, Englisch, Deutsch, Realien und alle weiteren Fächer | Stammkl. C mit Grundansprüchen |
-|---|---|---|---|---|---|---|---|
-|  |  | Mathematik |  | A |  |  |  |
-|  |  |  | Mathematik |  | B |  |  |
-|  |  | Französisch |  |  |  |  |  |
-|  |  |  |  | A |  |  |  |
-|  |  |  | Französisch |  | B |  |  |
-|  | alle Fächer | Englisch |  | A |  |  |  |
-|  |  |  |  | Englisch | B |  |  |
+<sup>3</sup> Die Werkschule bzw. Stammklasse C orientieren sich am Grundanspruch der Kompetenzen des Lehrplans. Sie sind besondere Klassen im Rahmen des sonderpädagogischen Angebots und werden in den entsprechenden Weisungen geregelt.
 
-Stütz- und Förderkurse
-
-<sup>3</sup> Die Werkschule bzw. Stammklasse C sind besondere Klassen und gehören zum sonderpädagogischen Angebot. Sie werden in den entsprechenden Weisungen geregelt.
-
-###### § 15[^8] Durchlässigkeit
+###### § 15[^9] Durchlässigkeit
 
 <sup>1</sup> Die kooperative Sekundarstufe I ist durchlässig. Schülerinnen und Schüler können bei entsprechenden Leistungen ohne Zeitverlust in die nächst höhere Stammklasse oder in das höhere Niveau aufsteigen oder sie werden bei ungenügenden Leistungen in die nächst tiefere Stammklasse oder in das tiefere Niveau abgestuft. Für Stütz- und Förderkurse kann ausserhalb der Stundentafel maximal eine Lektion pro Klasse zusätzlich eingesetzt werden.
 
 <sup>2</sup> Die dreiteilige Sekundarstufe I gestaltet das erste Jahr durchlässig. Mit einem geregelten Aufstufungsverfahren werden alle Schülerinnen und Schüler überprüft, um den geeigneten eine Aufstufung in den nächst höheren Schultyp ohne Zeitverlust zu ermöglichen. Unterstützend kann dazu im ersten Jahr ein Förderpool eingesetzt werden, der max. 1 Jahreslektion pro 1. Realschulklasse umfasst. In kleineren Schulorten umfasst dieser Pool max. 2 Jahreslektionen.
 
-###### § 16[^9] Unterrichtszeit
+###### § 16[^10] Unterrichtszeit
 
 <sup>1</sup> Die wöchentliche Unterrichtszeit für die einzelnen Klassen setzt sich gemäss nachstehender Lektionentafel zusammen. Eine Lektion entspricht 45 Minuten.
 
-| Klasse Fachbereiche | 1. |  |  |  | 2. |  | 3. |  |  |  |
-|---|---|---|---|---|---|---|---|---|---|---|
-|  | Sek KOS |  | Real |  | Sek KOS | Real | Sek KOS |  | Real |  |
-|  |  |  |  |  |  |  | Obl | WF | Obl | WF |
-| Sprachen |  |  |  |  |  |  |  |  |  |  |
-| - Deutsch | 4-5 |  | 5 |  | 4 | 4-5 | 4-5 |  | 6-7 |  |
-| - Französisch | 3-4\* | 3-4\* | 3-4\* | 2\* | mind. |  | 3 | 3-4 |  | 2-3 |
-| - Englisch | 2-3 |  | 2-3 |  | 2-3 | 2-3 |  | 3-4 |  | 2-3 |
-
-| - Italienisch |  |  |  |  |  |  |  |  |  |  | 3 |  | 3 |
+| Klasse Fachbereiche |  |  |  | 1. |  |  |  | 2. |  | 3. |  |  |  |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+|  |  |  |  | Sek KOS |  | Real |  | Sek KOS | Real | Sek KOS (A) |  | Real KOS (B) |  |
+|  |  |  |  |  |  |  |  |  |  | Obl | WF | Obl | WF |
+| Sprachen |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| - Deutsch |  |  |  | 4 |  | 4-5 |  | 4 | 4-5 | 4-5 |  | 6-7 |  |
+| - Französisch |  |  |  | 3-4\* | 3-4\* | 3-4\* | 2\* |  |  | mind. 3 | 3-4 |  | 2-3 |
+| - Englisch |  |  |  | 2-3 |  | 2-3 |  | 2-3 | 2-3 |  | 3-4 |  | 2-3 |
+| - Italienisch |  |  |  |  |  |  |  |  |  |  | 3 |  | 3 |
 | \*Ersatzprogramm |  |  |  | 3-4\* | 3-4\* | 3-4\* | 2\* |  |  |  |  |  |  |
 |  | Mathematik |  |  |  |  |  |  |  |  |  |  |  |  |
 | - Mathematik |  |  |  | 5-6 |  | 5-6 |  | 5-6 | 5-6 | 6-7 |  | 6-7 |  |
-| - Geom. Zeichnen |  |  |  |  |  |  |  |  |  |  | 2 |  | 2 |
-|  | Mensch | & Umwelt |  |  |  |  |  |  |  |  |  |  |  |
-| - Lebenskunde |  |  |  | 1 |  | 1 |  | 1 | 1 | 1 |  | 1 |  |
-| - KL-Stunde |  |  |  | 1 |  | 1 |  | 1 | 1 |  |  |  |  |
-| - Naturlehre |  |  |  | 2 |  | 2 |  | 2 | 2 | 2 | 2 | 2 | 2 |
-| - Geografie/Gesch. |  |  |  | 3 |  | 3 |  | 3 | 3 | 4 |  | 4 |  |
-| - Tast./Informatik |  |  |  | 1 |  | 1 |  | 0 | 1 |  | 2 | 0 | 2 |
-| Musik, |  | Gest., | Sport |  |  |  |  |  |  |  |  |  |  |
+| - Techn. Zeichnen |  |  |  |  |  |  |  |  |  |  | 1-2 |  | 1-2 |
+| Natur, sellschaft |  | Mensch, | Ge- |  |  |  |  |  |  |  |  |  |  |
+| - Lebenskunde - Berufliche Orientierung - Ethik, Relig., Ge meinsch. |  |  |  | 2 |  | 2 |  | 2 | 2 | 1 |  | 1 |  |
+| - Natur und Technik |  |  |  | 2 |  | 2 |  | 2-3 | 2-3 | 2 | 2 | 2/3\*\* | 2 |
+| - Räume, Zeiten, Gesellsch. |  |  |  | 3 |  | 3 |  | 2 | 2 | 4 |  | 4 |  |
+| - Medien und Informatik |  |  |  | 1 |  | 1 |  | 1 | 1 |  | 1-2 |  | 1-2 |
+| Musik, Sport |  | Gestalten, |  |  |  |  |  |  |  |  |  |  |  |
 | - Musik |  |  |  | 1 |  | 1 |  | 1 | 1 |  | 1-2 |  | 1-2 |
 | - Bildn. Gestalten |  |  |  | 2 |  | 2 |  | 2 | 3 |  | 2 |  | 2 |
-| - Techn. Gestalten |  |  |  | 3 |  | 3 |  |  |  |  | 2-3 |  | 2-3 |
-| - Hauswirtschaft |  |  |  | 0 |  | 0 |  | 4 | 4 |  | 2 |  | 2-4 |
-| - Turnen und Sport |  |  |  | 3 |  | 3 |  | 3 | 3 | 3 |  | 3 |  |
-| Flexible Lektionen |  |  |  | 3 |  | 3 |  | 3 | 3 |  | 3 |  | 3 |
-|  |  |  |  |  |  |  |  |  |  | 23-25 | 8-10 | 22-24 | 9-11 |
-| Verbindliche Lektionenzahl |  |  |  | 34 |  | 35 |  | 34 | 35 | 31–33 |  | 31–33 |  |
+| - Textil. & Techn. Gestalten |  |  |  | 3 |  | 3 |  |  |  |  | 2-3 |  | 2-3 |
+| - Wirtschaft, Arbeit, Haush. |  |  |  |  |  |  |  | 4 | 4 |  | 2-4 |  | 2-4 |
+| - Bewegung und Sport |  |  |  | 3 |  | 3 |  | 3 | 3 | 3 |  | 3 |  |
+| Flexible Lektionen |  |  |  | 3 |  | 3 |  | 3 | 3 | 3 |  | 3 |  |
+|  |  |  |  |  |  |  |  |  |  | 25 | 5-8 | 24/25\*\* | 6-9 |
+
+| Verbindliche Lektionenzahl | 34 | 35 | 35 | 35 | 30-33 | 30-33 / 31-33\*\* |
+|---|---|---|---|---|---|---|
 
 | KOS = Kooperative Sekundarstufe I | WF = Wahlfachangebot |
 |---|---|
-| Obl = Obligatorische Lektionen | KL-Stunde = Klassenlehrerstunde |
 
-Tast. = Tastaturschreiben \* Sekundarschule und Stammklasse A: obligatorisch; Realschule und Stammklasse B: Wahlfach oder Ersatzprogramm (vor allem in Sprachen und Mathematik) kursive Lektionenzahlen: verbindlich für Schulen, die die flexible Lektionentafel nicht nutzen
+Obl = Obligatorische Lektionen \* Sekundarschule und Stammklasse A: Französisch obligatorisch; Realschule und Stammklasse B: Französisch Wahlfach oder Ersatzprogramm (vor allem Sprachen und Mathematik) \*\* tieferer Wert: KOS B / höherer Wert: Realschule
 
-<sup>2</sup> Die flexiblen Lektionen können zur bedarfsgerechten individuellen Förderung der Schülerinnen und Schüler eingesetzt werden. Die Schulleitung und die Abteilung Schulcontrolling genehmigen das Konzept.
+<sup>2</sup> Die flexiblen Lektionen können auf der Grundlage eines vom Kanton bewilligten Konzepts zur bedarfsgerechten individuellen Förderung der Schülerinnen und Schüler eingesetzt werden (z.B. klassenübergreifend). Ohne Konzept sind anstelle der flexiblen Lektionen die kursiv und fett gedruckten Lektionenzahlen verbindlich.
 
 <sup>3</sup> Die Abteilung Schulcontrolling regelt Einzelheiten zur Umsetzung der Lektionentafel und kann zeitlich befristete Ausnahmen von der Lektionentafel bewilligen.
 
 <sup>4</sup> Für den Religionsunterricht stellt die Schule den Landeskirchen innerhalb der Unterrichtszeit eine Lektion zur Verfügung. Der Schulrat kann eine Lösung mit Religionstagen oder -halbtagen anstelle von Einzellektionen bewilligen. Zusätzlich können die Landeskirchen in Absprache mit den Schulen bis zu 15 Lektionen für religiöse Bildung beanspruchen. Der Religionsunterricht und die Zusatzlektionen werden von den Landeskirchen organisiert und finanziert.
 
-###### § 17[^10] Verteilung der Unterrichtszeit
+###### § 17[^11] Verteilung der Unterrichtszeit
 
 Die Unterrichtszeit ist grundsätzlich auf neun Halbtage zu verteilen und um die Wochenmitte durch einen schulfreien Nachmittag zu unterbrechen. Die tägliche Maximalbelastung der Schülerinnen und Schüler wird auf neun Lektionen bzw. mit Hauswirtschaftsunterricht auf zehn Lektionen festgelegt. In begründeten Fällen kann die Abteilung Schulcontrolling Ausnahmen bewilligen.
 
@@ -241,31 +227,32 @@ Die Unterrichtszeit ist grundsätzlich auf neun Halbtage zu verteilen und um die
 
 ###### § 20 Inkrafttreten
 
-<sup>1</sup> Diese Weisungen treten auf das Schuljahr 2006/07 in Kraft.[^11]
+<sup>1</sup> Diese Weisungen treten auf das Schuljahr 2006/07 in Kraft.[^12]
 
 <sup>2</sup> Mit ihrem Inkrafttreten werden folgende Erlasse aufgehoben:
 
-- − Weisungen über die Führung von Kindergärten vom 3. April 1974[^12]
-- − Weisungen über die Einführungsklassen vom 3. Februar 1988[^13]
-- − Weisungen über die Unterrichtsfächer und den Lehrplan an der Primarschule vom 18. März 1993[^14]
-- − Weisungen über die Lehrmittel an der Volksschule vom 18. Dezember 1974[^15]
-- − Weisungen zur Orientierungsschule vom 5. Juni 2002[^16]
+- − Weisungen über die Führung von Kindergärten vom 3. April 1974[^13]
+- − Weisungen über die Einführungsklassen vom 3. Februar 1988[^14]
+- − Weisungen über die Unterrichtsfächer und den Lehrplan an der Primarschule vom 18. März 1993[^15]
+- − Weisungen über die Lehrmittel an der Volksschule vom 18. Dezember 1974[^16]
+- − Weisungen zur Orientierungsschule vom 5. Juni 2002[^17]
 
 <sup>3</sup> Die Weisungen werden im Amtsblatt veröffentlicht und in die Gesetzsammlung aufgenommen.
 
-[^1]: GS 21-73 mit Berichtigung vom 23. November 2006 (Abl 2006 2123), mit Änderungen vom 2. Juli 2008 (GS 22-23c), vom 12. Dezember 2013 (ERB Anpassung an neue Kantonsverfassung, GS 23-98), vom 10. Juni 2014 (ERB Anpassung von Erlassen betreffend Reform der Sekundarstufe I, GS 24-45a), vom 18. September 2014 (ERB Entlastungspaket 2014-2017, GS 24-26a), vom 24. April 2015 (Weisungen für das kantonale Schulcontrolling, GS 24-42c) und vom 3. Dezember 2015 (GS 24-98).
+[^1]: GS 21-73 mit Berichtigung vom 23. November 2006 (Abl 2006 2123), mit Änderungen vom 2. Juli 2008 (GS 22-23c), vom 12. Dezember 2013 (ERB Anpassung an neue Kantonsverfassung, GS 23-98), vom 10. Juni 2014 (ERB Anpassung von Erlassen betreffend Reform der Sekundarstufe I, GS 24-45a), vom 18. September 2014 (ERB Entlastungspaket 2014-2017, GS 24-26a), vom 24. April 2015 (Weisungen für das kantonale Schulcontrolling, GS 24-42c), vom 3. Dezember 2015 (GS 24-98) und vom 23. September 2016 (GS 24-97).
 [^2]: SRSZ 611.210.
 [^3]: Abs. 2 in der Fassung vom 2. Juli 2008.
 [^4]: Abs. 1 in der Fassung vom 12. Dezember 2013; Abs. 2 in der Fassung vom 3. Dezember 2015.
 [^5]: Abs. 1 und 3 in der Fassung vom 3. Dezember 2015.
 [^6]: Abs. 1 in der Fassung vom 12. Dezember 2013; Abs. 3 in der Fassung vom 18. September 2014; Abs. 2 in der Fassung vom 24. April 2015.
 [^7]: Fassung vom 2. Juli 2008.
-[^8]: Abs. 2 in der Fassung vom 10. Juni 2014.
-[^9]: Berichtigte Fassung vom 23. November 2006; Abs. 1 in der Fassung vom 18. September 2014; Abs. 2 neu eingefügt am 10. Juni 2014, bisheriger Abs. 2 wird zu Abs. 3 und bisheriger Abs. 3 wird zu Abs. 4; Abs. 2 in der Fassung vom 24. April 2015.
-[^10]: Fassung vom 24. April 2015.
-[^11]: 1. August 2006 (Abl 2006 1111); Änderungen vom 2. Juli 2008 am 1. Juli 2008 (Abl 2008 1512), vom 12. Dezember 2013 am 1. Januar 2014 (Abl 2014 10), vom 10. Juni 2014 am 1. August 2015 (Abl 2015 1369), vom 18. September 2014 am 1. August 2015 (Abl 2015 228), vom 24. April 2015 am 1. August 2015 (Abl 2015 1190) und vom 3. Dezember 2015 am 1. August 2017 (Abl 2017 538) in Kraft getreten.
-[^12]: GS 16-407.
-[^13]: GS 17-763.
-[^14]: GS 18-333.
-[^15]: GS 16-613.
-[^16]: GS 20-229.
+[^8]: Fassung vom 23. September 2016.
+[^9]: Abs. 2 in der Fassung vom 10. Juni 2014.
+[^10]: Berichtigte Fassung vom 23. November 2006; Abs. 2 neu eingefügt am 10. Juni 2014, bisheriger Abs. 2 wird zu Abs. 3 und bisheriger Abs. 3 wird zu Abs. 4; Abs. 1 und 2 in der Fassung vom 3. Dezember 2015.
+[^11]: Fassung vom 24. April 2015.
+[^12]: 1. August 2006 (Abl 2006 1111); Änderungen vom 2. Juli 2008 am 1. Juli 2008 (Abl 2008 1512), vom 12. Dezember 2013 am 1. Januar 2014 (Abl 2014 10), vom 10. Juni 2014 am 1. August 2015 (Abl 2015 1369), vom 18. September 2014 am 1. August 2015 (Abl 2015 228), vom 24. April 2015 am 1. August 2015 (Abl 2015 1190), vom 3. Dezember 2015 am 1. August 2017 (§§ 6 und 8) bzw. 1. August 2018 (§ 16, Abl 2017 538) und vom 23. September 2016 am 1. August 2018 (Abl 2017 535) in Kraft getreten.
+[^13]: GS 16-407.
+[^14]: GS 17-763.
+[^15]: GS 18-333.
+[^16]: GS 16-613.
+[^17]: GS 20-229.
