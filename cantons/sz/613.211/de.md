@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "613.211"
 title: "Reglement über Schülerinnen- und Schülerbeurteilung, Promotion und Übertritte an der Volksschule"
 lang: "de"
-version: "2017-08-01"
-source: "https://www.lexfind.ch/tolv/82939/de"
+version: "2018-08-01"
+source: "https://www.lexfind.ch/tolv/82946/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16798"
 format: "pdf-layout"
 ---
@@ -129,7 +129,7 @@ Promotionsnote: gewichteter Mittelwert dieser zwei Fachbereiche.
 
 Promotionsnote: gewichteter Mittelwert dieser drei Fachbereiche.
 
-<sup>2</sup> In der dreiteiligen Sekundarstufe I ist die Note 4.0 die Steignorm. Sie wird als Promotionsnote aus den Fächergruppen Sprachen, Mathematik und Mensch & Umwelt wie folgt errechnet:
+<sup>2</sup> In der dreiteiligen Sekundarstufe I ist die Note 4.0 die Steignorm. Sie wird als Promotionsnote aus den Fächergruppen Sprachen, Mathematik und Natur, Mensch, Gesellschaft wie folgt errechnet:
 
 Realschule:
 
@@ -137,17 +137,21 @@ Realschule:
 |---|---|---|
 | - | Fremdsprachen: | 10% Durchschnitt der belegten Fremdsprachen |
 | - | Mathematik: | 40% Notenwert |
-| - | Mensch & Umwelt: | 20%Durchschnitt Naturlehre, Geografie und Geschichte |
 
-Promotionsnote: gewichteter Mittelwert dieser vier Fachbereiche Sekundarschule:
+- - Natur,Mensch,Gesellschaft: 20% Durchschnitt aus Natur und Technik und Räume, Zeiten, Gesellschaften
+
+Promotionsnote: gewichteter Mittelwert dieser vier Fachbereiche.
+
+Sekundarschule:
 
 | - | Deutsch: | 20% Durchschnitt mündliche und schriftliche Note |
 |---|---|---|
 | - | Fremdsprachen: | 20% Durchschnitt der belegten Fremdsprachen |
 | - | Mathematik: | 40% Notenwert |
-| - | Mensch & Umwelt: | 20% Durchschnitt Naturlehre, Geografie und Geschichte |
 
-Promotionsnote: gewichteter Mittelwert dieser vier Fachbereiche
+- - Natur,Mensch,Gesellschaft: 20% Durchschnitt aus Natur und Technik und Räume, Zeiten, Gesellschaften
+
+Promotionsnote: gewichteter Mittelwert dieser vier Fachbereiche.
 
 <sup>3</sup> Die Steignorm resp. Promotionsnote wird nach mathematischer Regel auf eine Kommastelle gerundet.
 
@@ -309,31 +313,31 @@ Für die Übertritte von der Realschule in die Sekundarschule gelten sinngemäss
 
 Das Umstufungsverfahren ersetzt auf der kooperativen Sekundarstufe I die Promotionsregelung. Die Durchlässigkeit zwischen den Stammklassen und den Niveaufächern wird in der Regel zweimal pro Schuljahr gewährleistet.
 
-###### § 36 Zuweisungskriterien für die Stammklassen
+###### § 36[^19] Zuweisungskriterien für die Stammklassen
 
-<sup>1</sup> Schülerinnen und Schüler der Stammklasse A (höhere Ansprüche) erfüllen die Anforderungen des Lehrplans der Sekundarschule und können höchstens in zwei Niveaufächern dem tieferen Niveau B zugeteilt sein.
+<sup>1</sup> Schülerinnen und Schüler der Stammklasse A (höhere Ansprüche) erfüllen den Grundanspruch der Kompetenzen des Lehrplans und arbeiten im erweiterten Bereich (Auftrag der Kompetenzen) und können in höchstens zwei Niveaufächern dem tieferen Niveau B zugeteilt werden.
 
-<sup>2</sup> Schülerinnen und Schüler der Stammklasse B (mittlere Ansprüche) erfüllen die Anforderungen des Lehrplans der Realschule und können höchstens in zwei Niveaufächern dem höheren Niveau A zugeteilt sein.
+<sup>2</sup> Schülerinnen und Schüler der Stammklasse B (mittlere Ansprüche) erfüllen den Grundanspruch der Kompetenzen und können höchstens in zwei Fächern dem höheren Niveau A zugeteilt sein.
 
-<sup>3</sup> Schülerinnen und Schüler der Stammklasse C (Grundansprüche) erfüllen die Anforderungen des Lehrplans der Werkschule.
+<sup>3</sup> Schülerinnen und Schüler der Stammklasse C (Grundansprüche) orientieren sich am Grundanspruch der Kompetenzen.
 
-###### § 37 Stammklassenumstufung
+###### § 37[^20] Stammklassenumstufung
 
-<sup>1</sup> Die Stammklassenumstufung erfolgt unter Berücksichtigung der Fachnoten in den Promotionsfächern Deutsch, Mathematik, Fremdsprachen und Mensch & Umwelt (gemäss § 10 Abs. 2) und einer Gesamtbeurteilung des Lern- und Arbeitsverhaltens.
+<sup>1</sup> Die Stammklassenumstufung erfolgt unter Berücksichtigung der Fachnoten in den Promotionsfächern Deutsch, Mathematik und Natur, Mensch, Gesellschaft (gemäss § 10 Abs. 2) und einer Gesamtbeurteilung des Lern- und Arbeitsverhaltens.
 
-<sup>2</sup> Eine Aufstufung erfolgt, wenn die Lernziele in den Promotionsfächern erreicht worden sind und die Leistungen gut bis sehr gut sind.
+<sup>2</sup> Eine Aufstufung erfolgt, wenn die notwendigen Kompetenzstufen in den Promotionsfächern erworben worden sind und die Leistungen gut bis sehr gut sind.
 
-<sup>3</sup> Eine Abstufung erfolgt, wenn die Lernziele in den Promotionsfächern nicht erreicht worden sind und wenn die Leistungen nicht genügend sind.
+<sup>3</sup> Eine Abstufung erfolgt, wenn die notwendigen Kompetenzstufen in den Promotionsfächern nicht erreicht worden sind und wenn die Leistungen ungenügend sind.
 
-###### § 38[^19] Umstufung in die Stammklasse C (Grundansprüche)
+###### § 38[^21] Umstufung in die Stammklasse C (orientiert sich am Grundanspruch des Lehrplans)
 
 Die Zuweisung in die Stammklasse C ist in der Volksschulverordnung speziell geregelt.
 
-###### § 39 Zuweisungskriterien für die Niveaufächer
+###### § 39[^22] Zuweisungskriterien für die Niveaufächer
 
-<sup>1</sup> Die Einteilung in das höhere Niveau erfolgt, wenn dem Stoff des Lehrplans der Sekundarschule gefolgt werden kann.
+<sup>1</sup> Die Einteilung in das höhere Niveau erfolgt, wenn die notwendigen Kompetenzstufen im Fach erworben sind und wenn die Leistungen gut bis sehr gut sind.
 
-<sup>2</sup> Die Einteilung in das tiefere Niveau erfolgt, wenn dem Stoff des Lehrplans der Sekundarschule nicht gefolgt werden kann.
+<sup>2</sup> Die Einteilung in das tiefere Niveau erfolgt, wenn die notwendigen Kompetenzstufen im Fach nicht erreicht werden und die Leistungen ungenügend sind.
 
 <sup>3</sup> Schülerinnen und Schüler der Stammklasse C können bei entsprechenden Leistungen dem tieferen Niveau B zugeteilt sein.
 
@@ -349,7 +353,7 @@ Die Zuteilung in die Niveaufächer findet analog des Übertrittsverfahrens am En
 
 <sup>3</sup> Bei ungenügenden Fachnoten und nicht erreichten Lernzielen im Lern- und Arbeitsverhalten erfolgt eine Abstufung.
 
-###### § 42[^20] Weitere Umstufungen
+###### § 42[^23] Weitere Umstufungen
 
 Über Sonderfälle entscheidet die Schulleitung nach Rücksprache mit der Abteilung Schulcontrolling. Sie kann allenfalls die Abteilung Schulpsychologie beiziehen.
 
@@ -369,9 +373,9 @@ Die Zuteilung in die Niveaufächer findet analog des Übertrittsverfahrens am En
 
 ###### § 45 Inkrafttreten
 
-<sup>1</sup> Dieses Reglement tritt auf das Schuljahr 2006/2007 in Kraft.[^21]
+<sup>1</sup> Dieses Reglement tritt auf das Schuljahr 2006/2007 in Kraft.[^24]
 
-<sup>2</sup> Mit dem Inkrafttreten des Reglements werden die Weisungen über Schülerbeurteilung, Promotion und Übertritte an der Volksschule vom 3. Februar 1988[^22] aufgehoben.
+<sup>2</sup> Mit dem Inkrafttreten des Reglements werden die Weisungen über Schülerbeurteilung, Promotion und Übertritte an der Volksschule vom 3. Februar 1988[^25] aufgehoben.
 
 <sup>3</sup> Das Reglement wird im Amtsblatt veröffentlicht und in die Gesetzsammlung aufgenommen.
 
@@ -381,7 +385,7 @@ Die Zuteilung in die Niveaufächer findet analog des Übertrittsverfahrens am En
 [^4]: Überschrift und Abs. 2 in der Fassung vom 23. September 2016.
 [^5]: Fassung vom 23. September 2016.
 [^6]: Abs. 2 in der Fassung vom 2. Juli 2008; Abs. 4 in der Fassung vom 24. April 2015.
-[^7]: Abs. 1 in der Fassung vom 23. September 2016.
+[^7]: Abs. 1 und 2 in der Fassung vom 23. September 2016.
 [^8]: Abs. 1 und 2 in der Fassung vom 24. April 2015.
 [^9]: Fassung vom 2. Juli 2008.
 [^10]: Fassung vom 12. Dezember 2013.
@@ -393,7 +397,10 @@ Die Zuteilung in die Niveaufächer findet analog des Übertrittsverfahrens am En
 [^16]: Fassung vom 24. April 2015.
 [^17]: Abs. 2 in der Fassung vom 2. Juli 2008; Abs. 1 in der Fassung vom 24. April 2015.
 [^18]: Abs. 1 in der Fassung vom 10. Juni 2014; Abs. 2 in der Fassung vom 24. April 2015.
-[^19]: Fassung vom 12. Dezember 2013.
-[^20]: Fassung vom 24. April 2015.
-[^21]: 1. August 2006 (Abl 2006 1135); Änderungen vom 2. Juli 2008 am 1. Juli 2008 (Abl 2008 1512), vom 12. Dezember 2013 am 1. Januar 2014 (Abl 2014 10) vom 10. Juni 2014 am 1. August 2015 (Abl 2015 1369), vom 24. April 2015 am 1. August 2015 (Abl 2015 1190) und vom 23. September 2016 am 1. August 2017 (Abl 2017 531) in Kraft getreten.
-[^22]: GS 17-745.
+[^19]: Fassung vom 23. September 2016.
+[^20]: Fassung vom 23. September 2016.
+[^21]: Überschrift und Abs. 1 in der Fassung vom 23. September 2016.
+[^22]: Abs. 1 und 2 in der Fassung vom 23. September 2016.
+[^23]: Fassung vom 24. April 2015.
+[^24]: 1. August 2006 (Abl 2006 1135); Änderungen vom 2. Juli 2008 am 1. Juli 2008 (Abl 2008 1512), vom 12. Dezember 2013 am 1. Januar 2014 (Abl 2014 10) vom 10. Juni 2014 am 1. August 2015 (Abl 2015 1369), vom 24. April 2015 am 1. August 2015 (Abl 2015 1190) und vom 23. September 2016 am 1. August 2017 (§ 2, § 3 Titel und Abs. 2, § 4 Abs. 1 bis 4, § 10 Abs. 1, Abl 2017 531) bzw. 1. August 2018 (§ 10 Abs. 2, § 36 Abs. 1 bis 3, § 37 Abs. 1 bis 3, § 38 Überschrift und Abs. 1 und § 39 Abs. 1 und 2, Abl 2017 531) in Kraft getreten.
+[^25]: GS 17-745.
