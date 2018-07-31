@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "413.110"
 title: "Regolamento della pedagogia speciale"
 lang: "it"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/130760/it"
+version: "2018-08-01"
+source: "https://www.lexfind.ch/tolv/130766/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23238"
 format: "pdf"
 ---
@@ -46,11 +46,11 @@ la pianificazione cantonale.
 Dipartimento della sanità e della socialità, le indicazioni inerenti alla stipulazione dei contratti di
 prestazione.
 Sezione della pedagogia speciale1
-1La Sezione della pedagogia speciale (SPS) è preposto all’applicazione delle direttive
+1La Sezione della pedagogia speciale (SPS) è preposta all’applicazione delle direttive
 Art. 32
 emanate dal Dipartimento o delle decisioni della Divisione della scuola concernenti la pedagogia
 speciale.
-2Esso vigila e sovrintende all’insegnamento e all’organizzazione scolastica sia nel settore pubblico
+2Essa vigila e sovrintende all’insegnamento e all’organizzazione scolastica sia nel settore pubblico
 che in quello privato e all’esecuzione dei provvedimenti di pedagogia speciale; la SPS può
 avvalersi della collaborazione dei direttori di scuola speciale, dei capiservizio dell’educazione
 precoce speciale e degli operatori scolastici di ogni ordine e grado.
@@ -142,10 +142,9 @@ dell’obbligo.
 Art. modificato dal R 13.12.2017; in vigore dal 1.1.2018 - BU 2017, 463.
 
 413.110
-3La
-
-SPS assicura la consulenza ai richiedenti, determina le modalità di presentazione della
+3La SPS assicura la consulenza ai richiedenti, determina le modalità di presentazione della
 richiesta, la tempistica e la documentazione necessaria.
+
 Misure supplementari
 1Per la valutazione delle misure supplementari è istituita la Commissione consultiva.
 Art. 84
@@ -308,6 +307,10 @@ c) il rafforzamento della collaborazione tra le loro sezioni e gli istituti scol
 sono inserite logisticamente;
 d) il sostegno alla partecipazione dei detentori dell’autorità parentale, alla loro collaborazione e
 al loro coinvolgimento.
+Scuola fuori sede
+Art. 22a9 1Gli istituti possono organizzare periodi di scuola fuori sede.
+2La partecipazione finanziaria delle famiglie è analoga a quella prevista per le famiglie degli allievi
+delle scuole comunali e delle scuole medie.
 Direzione degli istituti
 1Alla direzione di istituto sono applicabili gli art. 27 e segg. della legge della scuola del
 Art. 23
@@ -328,28 +331,28 @@ Inserimento nelle sedi di altri istituti scolastici
 1Le sezioni di scuola speciale sono inserite di regola negli istituti scolastici ordinari, in
 Art. 25
 modo da favorire la collaborazione tra i docenti nonché il contatto e la socializzazione tra gli allievi.
+9
+
+Art. introdotto dal R 25.4.2018; in vigore dal 1.8.2018 - BU 2018, 172.
+5
+
+413.110
 2Le sezioni di scuola speciale inserite negli istituti scolastici cantonali usufruiscono gratuitamente
 delle loro strutture logistiche e organizzative.
 3Le autorità scolastiche comunali e le direzioni di istituto cantonali collaborano con la SPS per la
 sistemazione logistica delle sezioni di scuola speciale; in caso di divergenze per gli istituti
-cantonali decide il Dipartimento.9
-9
-
-Cpv. modificato dal R 13.12.2017; in vigore dal 1.1.2018 - BU 2017, 463.
-5
-
-413.110
+cantonali decide il Dipartimento.10
 
 Sezione 3
 Scuole speciali private
 Ammissione e dimissione degli allievi
-Art. 2610 Le ammissioni e le dimissioni degli allievi devono essere preavvisate dalla SPS.
+Art. 2611 Le ammissioni e le dimissioni degli allievi devono essere preavvisate dalla SPS.
 Direttore e docenti
 1Il direttore della scuola speciale privata deve disporre degli stessi requisiti e assumere
 Art. 27
 gli stessi compiti previsti per il direttore dell’istituto della scuola speciale pubblica.
 2I docenti e i prestatari qualificati sono assunti dalla scuola speciale previo esame degli atti di
-concorso da parte della SPS.11
+concorso da parte della SPS.12
 3Ai docenti e ai prestatari qualificati si applicano i requisiti e i compiti previsti per i corrispondenti
 operatori del settore pubblico.
 Capitolo quinto
@@ -380,21 +383,14 @@ nascita fino all’inizio dell’obbligo scolastico.
 eccezionali e nei casi in cui un accompagnamento all’integrazione scolastica fosse necessario,
 esso può estendersi oltre la fine della scuola dell’infanzia.
 3Il Servizio garantisce la consulenza terapeutica necessaria agli allievi di scuola speciale e le
-valutazioni specialistiche su richiesta della SPS.12
+valutazioni specialistiche su richiesta della SPS.13
 Organizzazione del Servizio
 1Il Servizio è costituito da un caposervizio e da operatori scolastici specializzati,
 Art. 31
 qualificati nella presa a carico pedagogica e terapeutica.
-2Nella gestione dell’attività, il caposervizio può essere coadiuvato a tempo parziale dal personale
-in dotazione al Servizio designato dalla SPS. L’onere di lavoro e i compiti sono stabiliti dalla
-SPS.13
-Compiti del caposervizio
-Art. 32
-Il caposervizio assicura il coordinamento e la gestione dell’attività del Servizio e in
-particolare:
-a) l’ammissione e la dimissione dei bambini (osservazione e valutazione);
-Art. modificato dal R 13.12.2017; in vigore dal 1.1.2018 - BU 2017, 463.
+
 Cpv. modificato dal R 13.12.2017; in vigore dal 1.1.2018 - BU 2017, 463.
+Art. modificato dal R 13.12.2017; in vigore dal 1.1.2018 - BU 2017, 463.
 12 Cpv. modificato dal R 13.12.2017; in vigore dal 1.1.2018 - BU 2017, 463.
 13 Cpv. modificato dal R 13.12.2017; in vigore dal 1.1.2018 - BU 2017, 463.
 10
@@ -403,16 +399,19 @@ Cpv. modificato dal R 13.12.2017; in vigore dal 1.1.2018 - BU 2017, 463.
 6
 
 413.110
-b)
-c)
-d)
-e)
+2Nella gestione dell’attività, il caposervizio può essere coadiuvato a tempo parziale dal personale
+in dotazione al Servizio designato dalla SPS. L’onere di lavoro e i compiti sono stabiliti dalla SPS.
+14
 
-l’assegnazione dei bambini ai singoli operatori e la verifica dei piani pedagogici;
-la consulenza, la supervisione e le riunioni di sintesi diagnostiche con gli operatori;
-i contatti con altri servizi cantonali, medici specialisti e cliniche universitarie;
-il sostegno alle famiglie confrontate con la nascita di un figlio disabile.
-
+Compiti del caposervizio
+Art. 32
+Il caposervizio assicura il coordinamento e la gestione dell’attività del Servizio e in
+particolare:
+a) l’ammissione e la dimissione dei bambini (osservazione e valutazione);
+b) l’assegnazione dei bambini ai singoli operatori e la verifica dei piani pedagogici;
+c) la consulenza, la supervisione e le riunioni di sintesi diagnostiche con gli operatori;
+d) i contatti con altri servizi cantonali, medici specialisti e cliniche universitarie;
+e) il sostegno alle famiglie confrontate con la nascita di un figlio disabile.
 Compiti degli operatori scolastici specializzati
 del Servizio
 Art. 33
@@ -455,30 +454,31 @@ devono disporre delle qualifiche professionali e degli standard di qualità prev
 dei direttori cantonali della pubblica educazione.
 2Il riconoscimento avviene a seguito della stipulazione di una convenzione individuale o di
 categoria nella quale sono indicate le tariffe e la durata delle unità d’intervento.
-3L’elenco dei prestatari privati riconosciuti è reso pubblico dalla SPS.14
+3L’elenco dei prestatari privati riconosciuti è reso pubblico dalla SPS.15
 Commissioni e vigilanza sulle convenzioni
 1È istituita la Commissione di vigilanza sulle convenzioni (di seguito Commissione).
 Art. 37
+14
+15
+
+Cpv. modificato dal R 13.12.2017; in vigore dal 1.1.2018 - BU 2017, 463.
+Cpv. modificato dal R 13.12.2017; in vigore dal 1.1.2018 - BU 2017, 463.
+7
+
+413.110
 2La Commissione si compone di rappresentanti del Dipartimento e dei prestatari.
 3I compiti della Commissione, la designazione dei membri e la durata del mandato sono definiti dal
+
 Dipartimento.
 Disdetta della convenzione
 1Se un singolo membro o un’associazione di categoria non rispettano le disposizioni
 Art. 38
 della convenzione sottoscritta, il Dipartimento può imporre un periodo di tempo per il necessario
 adeguamento.
-14
-
-Cpv. modificato dal R 13.12.2017; in vigore dal 1.1.2018 - BU 2017, 463.
-7
-
-413.110
-2In
-
-casi gravi di mancato adempimento e in tutti i casi in cui, malgrado diffida, il mancato
+2In casi gravi di mancato adempimento e in tutti i casi in cui, malgrado diffida, il mancato
 adempimento persista, il Dipartimento può disdire la convenzione.
 Finanziamento delle misure
-Art. 3915 Il finanziamento delle misure di base o supplementari è a carico del Cantone ed è
+Art. 3916 Il finanziamento delle misure di base o supplementari è a carico del Cantone ed è
 regolamentato tramite la concessione di una garanzia rilasciata preventivamente dalla SPS.
 Finanziamento delle spese d’esercizio, l’acquisto
 di arredamento, attrezzature e simili delle
@@ -512,7 +512,7 @@ il 1° agosto 2017.
 
 Pubblicato nel BU 2017, 166.
 
-15
+16
 
 8
 
