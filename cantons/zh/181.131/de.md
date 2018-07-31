@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "181.131"
 title: "Vollzugsverordnung zur Finanzverordnung"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/133447/de"
+version: "2018-08-01"
+source: "https://www.lexfind.ch/tolv/133449/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23786"
 format: "pdf"
 ---
@@ -40,7 +40,7 @@ a. für die Kirchgemeinden unter Vorbehalt abweichender Bestimmungen der Finanzv
 b.10 für die Zentralkasse der Landeskirche der Standard Swiss GAAP
 FER.
 
-1. 1. 18 - 99
+1. 7. 18 - 101
 
 1
 
@@ -137,7 +137,7 @@ Finanzen mit der Überprüfung der Prozentsätze gemäss § 27 Abs. 2 Zweckbindu
 und 3 FiVO, sobald er eine wesentliche Veränderung der Berechnungs- (§
 FiVO)
 grundlagen feststellt.
-1. 1. 18 - 99
+1. 7. 18 - 101
 
 3
 
@@ -230,7 +230,7 @@ rates über den Finanzhaushalt und das Rechnungswesen der Kirch- (§§ 36–38 F
 gemeinden richtet sich nach der Verordnung über die Aufsicht und
 Visitation in den Kirchgemeinden.
 
-1. 1. 18 - 99
+1. 7. 18 - 101
 
 5
 
@@ -329,7 +329,7 @@ anwendbar.
 (§ 52 FiVO)
 stelle zulässig.
 
-1. 1. 18 - 99
+1. 7. 18 - 101
 
 7
 
@@ -419,7 +419,7 @@ einmalige Ausgabe behandelt.
 2 Die Wirtschaftlichkeit der Ausgaben für Leasing ist im Einzelfall
 auszuweisen.
 
-1. 1. 18 - 99
+1. 7. 18 - 101
 
 9
 
@@ -508,7 +508,7 @@ richten sich nach den für die Kirchgemeinden massgebenden Bestimmungen.
 des Finanzvermögens der Landeskirche.
 §§ 55–58.14
 
-1. 1. 18 - 99
+1. 7. 18 - 101
 
 11
 
@@ -606,7 +606,7 @@ Rahmen von § 86 a Abs. 1 und 2 FiVO auf Gesuch hin nach Massgabe (§ 86 a Abs. 
 FiVO)
 der bewilligten Kredite ausgerichtet.13
 
-1. 1. 18 - 99
+1. 7. 18 - 101
 
 13
 
@@ -694,7 +694,7 @@ c. für den Integrationsbeitrag drei Jahre nach Eintritt der Rechtskraft
 des zustimmenden Beschlusses der Kirchensynode über den Zusammenschluss.
 5 Im Übrigen regelt der Kirchenrat das Verfahren.
 
-1. 1. 18 - 99
+1. 7. 18 - 101
 
 15
 
@@ -785,7 +785,7 @@ FiVO)
 Dienste, so beachten sie bei der Verrechnung des Aufwands, dass ihre
 Erträge aus den Leistungen zugunsten der Kirchgemeinden ihre jährlichen Kosten nicht übersteigen.
 
-1. 1. 18 - 99
+1. 7. 18 - 101
 
 17
 
@@ -875,7 +875,7 @@ a. das Finanzvermögen nach Verkehrswerten,
 b. die Rückstellungen und die Rechnungsabgrenzungen nach den Nominalwerten.
 IV. Das Verwaltungsvermögen wird nicht neu bewertet.
 
-1. 1. 18 - 99
+1. 7. 18 - 101
 
 19
 
@@ -894,6 +894,9 @@ VII. Auf zugesicherte oder ausbezahlte Baubeiträge bleibt § 82 der
 Vollzugsverordnung zur Finanzverordnung in der Fassung vom 19. Januar 2010 anwendbar.
 VIII. Beiträge an Projektkosten, die vor dem Inkrafttreten der Teilrevision der Vollzugsverordnung zur Finanzverordnung vom 4. Oktober 2017 ausgerichtet wurden, gelten als Anschubfinanzierung gemäss
 § 79 Abs. 2.
+IX.15 Die Kirchgemeinden können die gemäss § 18 zurückzustellenden Beiträge an die Zentralkasse und Leistungen an den Finanzausgleich in den Rechnungsjahren 2019 und 2020 als nicht erfolgswirksame
+Buchungen in der Bilanz erfassen (Eigenkapital an Rückstellungen).
+Die Kirchenpflege beschliesst darüber für beide Jahre einheitlich, spätestens zusammen mit dem Entscheid über das Budget 2019.
 
 1
 
@@ -905,7 +908,17 @@ ABl 2010, 2204 und 2226.
 6 LS 181.10.
 7 LS 181.13.
 8 LS 181.402.
-9 Eingefügt durch B des Kirchenrates vom 9. November 2011 (OS 66, 965; ABl
+2
+
+20
+
+Vollzugsverordnung zur Finanzverordnung
+
+181.131
+
+9
+
+Eingefügt durch B des Kirchenrates vom 9. November 2011 (OS 66, 965; ABl
 2011, 3423). In Kraft seit 1. Januar 2012.
 10 Fassung gemäss B des Kirchenrates vom 10. Juli 2013 (OS 68, 340; ABl 201307-26). In Kraft seit 1. November 2013.
 11 Fassung gemäss B des Kirchenrates vom 30. Januar 2013 (OS 68, 339; ABl 201302-15). In Kraft seit 1. Januar 2014.
@@ -915,6 +928,7 @@ ABl 2010, 2204 und 2226.
 2017-10-13). In Kraft seit 1. Januar 2018.
 14 Aufgehoben durch B des Kirchenrates vom 4. Oktober 2017 (OS 72, 592; ABl
 2017-10-13). In Kraft seit 1. Januar 2018.
-2
+15 Eingefügt durch B des Kirchenrates vom 18. April 2018 (OS 73, 196; ABl 201804-27). In Kraft seit 1. August 2018.
+1. 7. 18 - 101
 
-20
+21
