@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "251.200"
 title: "Einführungsgesetz zur Schweizerischen Strafprozessordnung"
 lang: "de"
-version: "2017-12-31"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/251.200/versions/2478/show_as_json"
+version: "2018-08-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/251.200/versions/2608/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1522"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Einführungsgesetz zur Schweizerischen Strafprozessordnung
 
 (EG StPO)
 
-Vom 16.03.2010 (Stand 31.12.2017)
+Vom 16.03.2010 (Stand 01.08.2018)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -464,7 +464,10 @@ beschliesst:
 
 ###### § 49 Information am Vollzug mitwirkender Dritter und anderer Behörden
 
-<sup>1</sup> Die Vollzugsbehörde und die Bewährungshilfe informieren Personen, Institutionen und Amtsstellen, die mit der Behandlung, Betreuung oder Kontrolle von Personen im Straf- oder Massnahmenvollzug oder mit dem Schutz der Öffentlichkeit vor Straftätern betraut sind, soweit diese für die korrekte Aufgabenerfüllung darauf angewiesen sind.
+<sup>1</sup> Die mit der Behandlung, Betreuung oder Kontrolle von Personen im Straf- oder Massnahmenvollzug oder mit dem Schutz der Öffentlichkeit vor Straftätern und -täterinnen betrauten Personen, Institutionen und Amtsstellen \*
+
+- a) \* erhalten von der Vollzugsbehörde und der Bewährungshilfe Informationen über diese Personengruppen, soweit sie für die korrekte Aufgabenerfüllung darauf angewiesen sind. In diesem Rahmen sind ihnen die erforderlichen Akten zur Verfügung zu stellen,
+- b) \* sind verpflichtet, die Vollzugsbehörde und die Bewährungshilfe umgehend über wichtige Erkenntnisse und Ereignisse im Zusammenhang mit den Personen im Straf- oder Massnahmenvollzug zu informieren.
 
 <sup>2</sup> Der Regierungsrat bezeichnet durch Verordnung diejenige vorgesetzte Person, die für die schriftliche Ermächtigung zur Information zuständig ist.
 
@@ -513,6 +516,22 @@ beschliesst:
 
 <sup>1</sup> Der Regierungsrat regelt durch Verordnung die Zusammenarbeit der kantonalen Behörden, die gemäss Art. 367 Abs. 1 StGB im Strafregister Personendaten über Verurteilungen bearbeiten, und die Aufgaben der Koordinationsstelle.
 
+# 12.<sup>bis</sup> Bearbeitung von Personendaten \*
+
+###### § 55b \* Register über Datenbearbeitungstätigkeiten
+
+<sup>1</sup> Die Strafverfolgungs- und die Gerichtsbehörden führen ein Register über die Datenbearbeitungstätigkeiten in ihrem Zuständigkeitsbereich.
+
+###### § 55c \* Datenschutzberatung
+
+<sup>1</sup> Die Strafverfolgungsbehörden benennen innerhalb ihrer Organisationseinheit eine für den Datenschutz zuständige Person.
+
+<sup>2</sup> Die für den Datenschutz zuständige Person hat folgende Aufgaben:
+
+- a) sie berät und unterstützt die Mitarbeitenden der Organisationseinheit bei der Bearbeitung von Personendaten hinsichtlich der Einhaltung der Datenschutzvorschriften und der Datensicherheit,
+- b) sie nimmt Datenschutz-Folgenabschätzungen gemäss § 17a des Gesetzes über die Information der Öffentlichkeit, den Datenschutz und das Archivwesen (IDAG) vom 24. Oktober 2006[^7] vor,
+- c) sie ist Ansprechperson der beauftragten Person für Öffentlichkeit und Datenschutz.
+
 # 13. Übergangs- und Schlussbestimmungen
 
 ###### § 56 Organisation
@@ -555,7 +574,7 @@ Datum der Veröffentlichung: 26. April 2010
 
 Ablauf der Referendumsfrist: 26. Juli 2010
 
-Inkrafttreten: 1. Januar 2011[^7]
+Inkrafttreten: 1. Januar 2011[^8]
 
 2010/5-03
 
@@ -576,6 +595,12 @@ Inkrafttreten: 1. Januar 2011[^7]
 | 06.12.2011 | 01.01.2013 | § 17 Abs. 2 | eingefügt | 2012/5-02 |
 | 06.12.2011 | 01.01.2013 | § 57a | eingefügt | 2012/5-02 |
 | 01.03.2016 | 31.12.2017 | § 45 Abs. 1 | geändert | 2017/9-02 |
+| 09.01.2018 | 01.08.2018 | § 49 Abs. 1 | geändert | 2018/4-09 |
+| 09.01.2018 | 01.08.2018 | § 49 Abs. 1, lit. a) | eingefügt | 2018/4-09 |
+| 09.01.2018 | 01.08.2018 | § 49 Abs. 1, lit. b) | eingefügt | 2018/4-09 |
+| 09.01.2018 | 01.08.2018 | Titel 12.<sup>bis</sup> | eingefügt | 2018/4-09 |
+| 09.01.2018 | 01.08.2018 | § 55b | eingefügt | 2018/4-09 |
+| 09.01.2018 | 01.08.2018 | § 55c | eingefügt | 2018/4-09 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -593,6 +618,12 @@ Inkrafttreten: 1. Januar 2011[^7]
 | § 13 Abs. 2 | 06.12.2011 | 01.01.2013 | aufgehoben | 2012/5-02 |
 | § 17 Abs. 2 | 06.12.2011 | 01.01.2013 | eingefügt | 2012/5-02 |
 | § 45 Abs. 1 | 01.03.2016 | 31.12.2017 | geändert | 2017/9-02 |
+| § 49 Abs. 1 | 09.01.2018 | 01.08.2018 | geändert | 2018/4-09 |
+| § 49 Abs. 1, lit. a) | 09.01.2018 | 01.08.2018 | eingefügt | 2018/4-09 |
+| § 49 Abs. 1, lit. b) | 09.01.2018 | 01.08.2018 | eingefügt | 2018/4-09 |
+| Titel 12.<sup>bis</sup> | 09.01.2018 | 01.08.2018 | eingefügt | 2018/4-09 |
+| § 55b | 09.01.2018 | 01.08.2018 | eingefügt | 2018/4-09 |
+| § 55c | 09.01.2018 | 01.08.2018 | eingefügt | 2018/4-09 |
 | § 57a | 06.12.2011 | 01.01.2013 | eingefügt | 2012/5-02 |
 
 [^1]: SR 312.0
@@ -601,4 +632,5 @@ Inkrafttreten: 1. Januar 2011[^7]
 [^4]: SAR 531.200
 [^5]: SR 312.4
 [^6]: SR 312.5
-[^7]: RRB vom 23. Juni 2010
+[^7]: SAR 150.700
+[^8]: RRB vom 23. Juni 2010
