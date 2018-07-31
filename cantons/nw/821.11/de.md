@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "821.11"
 title: "Vollzugsverordnung zum Landwirtschaftsgesetz"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/180889/de"
+version: "2018-08-01"
+source: "https://www.lexfind.ch/tolv/180891/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32106"
 format: "pdf"
 ---
@@ -15,12 +15,11 @@ zum Landwirtschaftsgesetz
 (Kantonale Landwirtschaftsverordnung, kLwV)
 vom 22. September 20151
 
-Der R e g ier u ngs r a t v on N i d wa ld e n ,
+De r Reg ieru ngsr a t von N idw alden ,
 gestützt auf Art. 64 der Kantonsverfassung, in Ausführung von Art. 3, 3a,
 5, 11, 13, 17, 18 und 30 des Einführungsgesetzes vom 24. Oktober 2001
 zum Bundesgesetz über die Landwirtschaft (Kantonales Landwirtschaftsgesetz, kLwG)2,
-bes c h l ies s t:
-
+beschliess t:
 I.
 
 PRODUKTION, QUALITÄT UND ABSATZ
@@ -37,7 +36,7 @@ Hochstammbäume
 
 Grundsatz
 
-1 Der Kanton entrichtet für die Ersatzpflanzung eines Hochstammbaumes einen Beitrag von Fr. 100.–, sofern mindestens drei Hochstammbäume im Zeitraum eines Beitragsjahres gepflanzt werden.
+1 Der Kanton entrichtet für die Ersatzpflanzung eines Hochstammbaumes einen Beitrag von Fr. 200.–, sofern mindestens drei Hochstammbäume im Zeitraum eines Beitragsjahres gepflanzt werden.15
 2 Je Beitragsjahr und Gesuchstellerin oder Gesuchsteller werden Ersatzpflanzungen von höchstens 15 Hochstammbäumen unterstützt.
 3 Beiträge werden nur ausgerichtet, wenn die gesuchstellende Person
 nach Bundesrecht direktzahlungsberechtigt ist.
@@ -50,7 +49,7 @@ Beitragsberechtigte Bäume
 Nussbäumen. Die Pflanzung von Kernobstbäumen ist beitragsberechtigt,
 wenn diese durch die Forschungsanstalt Agroscope in Bezug auf Feuerbrand als robuste Sorten eingestuft sind. Massgebend ist die im jeweiligen Gesuchsjahr gültige Sortenliste.
 
-Stand: 1. Februar 2018
+Stand: 1. August 2018
 
 1
 
@@ -77,8 +76,10 @@ Pflanzungen in Obstanlagen gemäss der Landwirtschaftlichen Begriffsverordnung (
 
 Auflagen
 
-1 Es dürfen keine Herbizide eingesetzt werden, um den Stamm frei zu
+Es dürfen keine Herbizide eingesetzt werden, um den Stamm frei zu
 halten, ausgenommen in den ersten fünf Jahren nach der Pflanzung.
+1
+
 2 Die Bäume sind fachgerecht zu schneiden. Absterbende Bäume sind
 zu ersetzen.
 3 Die Bäume müssen während mindestens sechs Jahren bestehen bleiben.
@@ -154,9 +155,9 @@ Die Gewährung der Beiträge richtet sich nach der DZV4.
 
 §9
 
-Beitrag
+Beitrag15
 
-Der Beitrag beträgt Fr. 20.– je Hektare Grünfläche des Betriebs und Jahr.
+Der Beitrag beträgt Fr. 30.– je Hektare Grünfläche des Betriebs und Jahr.
 4.
 
 Biodiversität
@@ -166,7 +167,7 @@ Biodiversität
 
 Grundsatz
 
-Die Gewährung der Biodiversitätsbeiträge richtet sich nach der DZV 4.
+Die Gewährung der Biodiversitätsbeiträge richtet sich nach der DZV4.
 
 2 Für die Beurteilung der biologischen und landschaftsästhetischen Aspekte ist im Rahmen des Vollzugs der DZV die Fachstelle für Natur- und
 Landschaftsschutz zuständig.
@@ -177,7 +178,7 @@ Bewertungsgrundlagen für den Qualitätsbeitrag
 
 Die für den Natur- und Landschaftsschutz zuständige Direktion kann unter Vorbehalt von Art. 59 Abs. 3 DZV4 andere Grundlagen für die Bewertung der botanischen Qualitätsstufe II und der für die Biodiversität förderlichen Strukturen festlegen.
 
-Stand: 1. Februar 2018
+Stand: 1. August 2018
 
 3
 
@@ -274,7 +275,7 @@ die Wettbewerbsfähigkeit der Landwirtschaft erhält oder fördert;
 regionalwirtschaftlichen Interessen nicht zuwiderläuft;
 die Erhaltung der Marktanteile oder eine positive Wirkung auf die regionale Wertschöpfung bezweckt; und
 
-Stand: 1. Februar 2018
+Stand: 1. August 2018
 
 5
 
@@ -342,7 +343,6 @@ MiPV.
 Primärproduktion
 Die Kantonstierärztin oder der Kantonstierarzt ist zuständig für die Kontrollen in der Primärproduktion gemäss Art. 7 und 8 der Verordnung über
 die Primärproduktion (VPrP)7.
-
 II.
 
 SOZIALE BEGLEITMASSNAHMEN
@@ -362,8 +362,10 @@ Betriebsaufgaben.
 
 2. Voraussetzungen, Rechenschaftspflicht
 
-1 Die Betriebsleitung hat im schriftlichen Gesuch insbesondere ihre Erwartungen an die Entwicklungspfade und ihre Bereitschaft, sich aktiv an
+Die Betriebsleitung hat im schriftlichen Gesuch insbesondere ihre Erwartungen an die Entwicklungspfade und ihre Bereitschaft, sich aktiv an
 der Erarbeitung der Entscheidungsgrundlage zu beteiligen, darzulegen.
+1
+
 2 Über den Umsetzungsplan des erarbeiteten Entwicklungspfades beziehungsweise Betriebskonzeptes haben die Beteiligten schriftlich Rechenschaft abzulegen.
 
 § 29
@@ -372,7 +374,7 @@ der Erarbeitung der Entscheidungsgrundlage zu beteiligen, darzulegen.
 
 1 Anrechenbar sind nur jene Kosten, die einen unmittelbaren Zusammenhang mit der Massnahme haben.
 
-Stand: 1. Februar 2018
+Stand: 1. August 2018
 
 7
 
@@ -391,7 +393,6 @@ höchstens Fr. 5‘000.– ausbezahlt.
 4. Gesuche
 
 Beitragsgesuche können jederzeit eingereicht werden.
-
 III.
 § 31
 
@@ -459,12 +460,14 @@ Betriebszentrum entfernt liegen, werden bei der Beurteilung von Investitionshilf
 
 4. Auflagen
 
-1 Bei der Gewährung von Investitionshilfen für einzelbetriebliche Massnahmen ist spätestens ab dem der Gewährung folgenden Kalenderjahr
+Bei der Gewährung von Investitionshilfen für einzelbetriebliche Massnahmen ist spätestens ab dem der Gewährung folgenden Kalenderjahr
 eine Buchhaltung nach betriebswirtschaftlichen Grundsätzen zu führen.
+1
+
 2 Die Verschuldung der mit Investitionshilfen unterstützten Betriebe ist
 langfristig zu senken. Spätestens bei einer erneuten Unterstützung von
 
-Stand: 1. Februar 2018
+Stand: 1. August 2018
 
 9
 
@@ -481,13 +484,13 @@ oder bei der Gewährung von Investitionskrediten für die Dauer der Rückzahlung
 
 5. Betrieb der Milchwirtschaft
 
-Betriebe mit mehr als 15‘000 kg vermarkteter Kuhmilch gelten als Betriebe der Milchwirtschaft im Sinne von Art. 15 Abs. 2 kLwG 2.
+Betriebe mit mehr als 15‘000 kg vermarkteter Kuhmilch gelten als Betriebe der Milchwirtschaft im Sinne von Art. 15 Abs. 2 kLwG2.
 § 38
 
 Veröffentlichung der Projekte
 
 Das Amt stellt die Publikation gemäss Art. 97 des Bundesgesetzes über
-die Landwirtschaft (Landwirtschaftsgesetz, LwG) 11 sicher. Diese erfolgt in
+die Landwirtschaft (Landwirtschaftsgesetz, LwG)11 sicher. Diese erfolgt in
 der Regel im Rahmen des Baubewilligungsverfahrens.
 § 39
 
@@ -568,7 +571,7 @@ Rückerstattung und Verrechnung von Beiträgen
 Sind Beiträge gestützt auf Art. 23 kLwG2 zurückzuerstatten, können diese
 mit allfälligen Guthaben von Direktzahlungen verrechnet werden.
 
-Stand: 1. Februar 2018
+Stand: 1. August 2018
 
 11
 
@@ -618,6 +621,9 @@ NG 152.11
 14
 Fassung gemäss Regierungsratsbeschluss vom 12. Dezember 2017, A 2018, 14; in
 Kraft seit 1. Januar 2018
+15
+Fassung gemäss Regierungsratsbeschluss vom 26. Juni 2018, A 2018, 1216; in Kraft
+seit 1. August 2018
 2
 
 12
