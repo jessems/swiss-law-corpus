@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "423.152"
 title: "Verordnung über die Promotion und die Maturität an den Mittelschulen"
 lang: "de"
-version: "2017-08-01"
-source: "https://www.lexfind.ch/tolv/3434/de"
+version: "2018-08-01"
+source: "https://www.lexfind.ch/tolv/3437/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1036"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 über die Promotion und die Maturität an den Mittelschulen
 (Maturitätsverordnung)
-Vom 23. Juni 1999 (Stand 1. August 2017)
+Vom 23. Juni 1999 (Stand 1. August 2018)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf die §§ 12 und 50 des Dekrets über die Mittelschulen (Mittelschuldekret)
@@ -189,23 +189,24 @@ Prüfungstermin, Zulassung
 1
 Die Maturitätsprüfung findet am Ende des Lehrgangs statt. *
 2
-Die Zulassung zur Prüfung setzt den Besuch des letzten Schuljahres in der Regel
-an derjenigen Lehranstalt voraus, an welcher die Prüfung abgelegt wird.
+Die Zulassung zur Prüfung setzt den Besuch des letzten Schuljahrs in der Regel an
+derjenigen Mittelschule, an welcher die Prüfung abgelegt wird, sowie die fristge rechte Abgabe der Maturaarbeit und deren Präsentation voraus. *
 § 13
 Prüfungsziel, Inhalte und Anforderungen
 1
 Die Schülerinnen und Schüler haben sich durch die Maturitätsprüfung über die von
 der Schule vermittelten Kenntnisse, über allgemeine Bildung und Hochschulreife
 auszuweisen. *
-2
-Es sind die Fachkenntnisse und die Selbstständigkeit im Denken zu prüfen.
 4
 
 423.152
-3
+2
 
+Es sind die Fachkenntnisse und die Selbstständigkeit im Denken zu prüfen.
 Inhalte und Anforderungen in den einzelnen Prüfungsfächern entsprechen den
 Lehrplanzielen.
+3
+
 § 14 * Prüfungsfächer
 1
 Prüfungsfächer sind:
@@ -242,19 +243,20 @@ Note. Noten unter 4 stehen für ungenügende Leistungen.
 2
 Werden schriftliche und mündliche bzw. praktische Noten gesetzt, entspricht die
 Prüfungsnote dem arithmetischen Mittel der beiden Noten. *
-§ 17
-Verstösse gegen die Prüfungsordnung
-1
-Bei nachgewiesenen unredlichen Handlungen wird die ganze Maturitätsprüfung
-durch das Departement Bildung, Kultur und Sport für ungültig erklärt. Die Kandidatinnen und Kandidaten sind vor Beginn der Prüfung von der Schulleitung darauf aufmerksam zu machen. *
 
 5
 
 423.152
+§ 17
+Verstösse gegen die Prüfungsordnung
+1
+Das Departement Bildung, Kultur und Sport erklärt die ganze Maturitätsprüfung
+für ungültig, wenn unredliche Handlungen begangen, insbesondere wenn unerlaubte
+Hilfsmittel mitgeführt werden, sowie bei unentschuldigtem Nichterscheinen zu einer
+der Prüfungen. Die Kandidatinnen und Kandidaten sind vor Beginn der Maturitätsprüfung von der Schulleitung darauf aufmerksam zu machen. *
 2
-
 Die Prüfung kann am nächsten Prüfungstermin wiederholt werden, sofern es sich
-bei der ungültig erklärten Prüfung um den ersten Versuch gehandelt hat.
+bei der für ungültig erklärten Prüfung um den ersten Versuch gehandelt hat. *
 3
 Auf Gesuch kann das letzte Schuljahr wiederholt werden. In diesem Fall zählen die
 Zeugnisnoten des Wiederholungsjahres für die Maturität.
@@ -301,6 +303,10 @@ Schulen,
 c)
 Berichterstattung über den Verlauf der Prüfungen an den einzelnen Schulen
 zuhanden der Maturitätsprüfungskommission.
+
+6
+
+423.152
 § 19 * Fachschaften der Schulen
 1
 Die Fachschaften der Schulen
@@ -308,11 +314,7 @@ a)
 erarbeiten die Aufgaben für die schriftlichen Prüfungen,
 b)
 haben ein Vorschlagsrecht bei der Ernennung ihrer oder ihres Fachschaftsverantwortlichen.
-6
-
-423.152
 2
-
 Die Fachschaftsverantwortlichen der Schulen unterstützen die Ressortleiterinnen
 und Ressortleiter bei der Sicherstellung eines einheitlichen Prüfungsniveaus und
 Prüfungsverfahrens.
@@ -351,16 +353,15 @@ Die erbrachten schriftlichen und mündlichen Leistungen werden mit einer Note be
 § 22 * Maturitätsfächer
 1
 Maturitätsfächer sind die zehn Grundlagenfächer, das Schwerpunktfach, das Ergänzungsfach und die Maturaarbeit.
-§ 23
-Maturitätsnoten
-1
-In den Prüfungsfächern wird die Maturitätsnote aus dem Mittel von Vorschlagsund Prüfungsnote gebildet. Die Vorschlagsnote ist die Zeugnisnote der letzten Klasse, in der das betreffende Fach unterrichtet wird. *
 
 7
 
 423.152
+§ 23
+Maturitätsnoten
+1
+In den Prüfungsfächern wird die Maturitätsnote aus dem Mittel von Vorschlagsund Prüfungsnote gebildet. Die Vorschlagsnote ist die Zeugnisnote der letzten Klasse, in der das betreffende Fach unterrichtet wird. *
 2
-
 In den prüfungsfreien Fächern entspricht die Maturitätsnote der Zeugnisnote in der
 letzten Klasse, in der das betreffende Fach unterrichtet wird. *
 3
@@ -399,12 +400,13 @@ mindestens die Note 5 erzielt haben. Diese Noten zählen auch beim zweiten Versu
 2bis
 Die Studierenden müssen keine neue Maturaarbeit erstellen, wenn beim ersten
 Versuch die Arbeit mindestens mit der Note 5 bewertet worden ist. *
-3
-Eine dritte Maturitätsprüfung ist nicht gestattet.
-
 8
 
 423.152
+3
+
+Eine dritte Maturitätsprüfung ist nicht gestattet.
+
 § 28
 Maturitätsausweis
 1
@@ -445,21 +447,21 @@ Aufhebung bisherigen Rechts
 1
 Die Verordnung über die Maturitätsprüfungen an den Aargauischen Mittelschulen
 vom 27. Oktober 1975 1) ist aufgehoben.
-2
-Die Verordnung über den Erwerb eines eidgenössisch anerkannten Maturitätszeugnisses am Pädagogisch-sozialen Gymnasium vom 15. Mai 1996 2) wird aufgehoben. *
+
 1)
-2)
 
 AGS Bd. 9 S. 185, 422, 593; Bd. 11 S. 429, 448; Bd. 13 S. 79; Bd. 14 S. 41; 1995 S. 1
-AGS 1996 S. 116
 
 9
 
 423.152
+2
+
+Die Verordnung über den Erwerb eines eidgenössisch anerkannten Maturitätszeugnisses am Pädagogisch-sozialen Gymnasium vom 15. Mai 1996 1) wird aufgehoben. *
 § 30
 Änderung bisherigen Rechts
 1
-Die Verordnung über die Promotion an den Mittelschulen vom 18. März 1974 1)
+Die Verordnung über die Promotion an den Mittelschulen vom 18. März 1974 2)
 wird wie folgt geändert:
 Text im betreffenden Erlass eingefügt.
 § 31
@@ -500,9 +502,11 @@ Staatsschreiber
 PFIRTER
 
 1)
+2)
 
 10
 
+AGS 1996 S. 116
 AGS Bd. 8 S. 689; aufgehoben (AGS 2000 S. 101)
 
 423.152
@@ -843,6 +847,9 @@ Beschluss
 03.05.2017
 03.05.2017
 03.05.2017
+09.05.2018
+09.05.2018
+09.05.2018
 
 12
 
@@ -863,6 +870,9 @@ Inkrafttreten
 01.08.2017
 01.08.2017
 01.08.2017
+01.08.2018
+01.08.2018
+01.08.2018
 
 Element
 § 15 Abs. 4
@@ -881,6 +891,9 @@ Element
 § 5 Abs. 1, lit. a)
 § 5 Abs. 2, lit. a)
 § 5 Abs. 4
+§ 12 Abs. 2
+§ 17 Abs. 1
+§ 17 Abs. 2
 
 Änderung
 geändert
@@ -899,6 +912,9 @@ eingefügt
 geändert
 geändert
 eingefügt
+geändert
+geändert
+geändert
 
 AGS Fundstelle
 AGS 2011/3-14
@@ -917,6 +933,9 @@ AGS 2016/3-3
 AGS 2017/5-21
 AGS 2017/5-21
 AGS 2017/5-21
+AGS 2018/4-18
+AGS 2018/4-18
+AGS 2018/4-18
 
 423.152
 
@@ -944,6 +963,7 @@ Ingress
 § 10 Abs. 3
 § 11
 § 12 Abs. 1
+§ 12 Abs. 2
 § 13 Abs. 1
 § 14
 § 15
@@ -957,6 +977,8 @@ Ingress
 § 15 Abs. 5
 § 16 Abs. 2
 § 17 Abs. 1
+§ 17 Abs. 1
+§ 17 Abs. 2
 § 18
 § 19
 § 20
@@ -980,9 +1002,6 @@ Ingress
 § 27 Abs. 2bis
 § 28 Abs. 1
 § 28 Abs. 2, lit. f)
-§ 28 Abs. 2, lit. g)
-§ 28 Abs. 2, lit. h)
-§ 28 Abs. 2, lit. i)
 
 Beschluss
 19.05.2010
@@ -1007,6 +1026,7 @@ Beschluss
 19.05.2010
 19.05.2010
 19.05.2010
+09.05.2018
 19.05.2010
 22.05.2002
 22.05.2002
@@ -1020,6 +1040,8 @@ Beschluss
 20.10.2010
 22.05.2002
 02.05.2007
+09.05.2018
+09.05.2018
 02.05.2007
 02.05.2007
 02.05.2007
@@ -1043,9 +1065,6 @@ Beschluss
 14.05.2008
 14.05.2008
 14.05.2008
-14.05.2008
-02.05.2007
-02.05.2007
 
 Inkrafttreten
 01.08.2010
@@ -1070,6 +1089,7 @@ Inkrafttreten
 01.08.2010
 01.08.2010
 01.08.2010
+01.08.2018
 01.08.2010
 01.08.2002
 01.08.2002
@@ -1083,6 +1103,8 @@ Inkrafttreten
 01.08.2011
 01.08.2002
 01.08.2007
+01.08.2018
+01.08.2018
 01.08.2007
 01.08.2007
 01.08.2007
@@ -1106,9 +1128,6 @@ Inkrafttreten
 01.08.2008
 01.08.2008
 01.08.2008
-01.08.2008
-01.08.2007
-01.08.2007
 
 Änderung
 geändert
@@ -1134,6 +1153,7 @@ geändert
 totalrevidiert
 geändert
 geändert
+geändert
 totalrevidiert
 totalrevidiert
 geändert
@@ -1144,6 +1164,8 @@ geändert
 geändert
 eingefügt
 aufgehoben
+geändert
+geändert
 geändert
 geändert
 totalrevidiert
@@ -1164,9 +1186,6 @@ totalrevidiert
 aufgehoben
 totalrevidiert
 totalrevidiert
-geändert
-geändert
-geändert
 geändert
 geändert
 geändert
@@ -1196,6 +1215,7 @@ AGS 2008 S. 101
 AGS 2010 S. 152
 AGS 2010 S. 152
 AGS 2010 S. 152
+AGS 2018/4-18
 AGS 2010 S. 152
 AGS 2002 S. 173
 AGS 2002 S. 173
@@ -1209,6 +1229,8 @@ AGS 2007 S. 67
 AGS 2011/3-14
 AGS 2002 S. 173
 AGS 2007 S. 67
+AGS 2018/4-18
+AGS 2018/4-18
 AGS 2007 S. 67
 AGS 2007 S. 67
 AGS 2007 S. 67
@@ -1232,14 +1254,14 @@ AGS 2003 S. 129
 AGS 2008 S. 158
 AGS 2008 S. 158
 AGS 2008 S. 158
-AGS 2008 S. 158
-AGS 2007 S. 67
-AGS 2007 S. 67
 
 13
 
 423.152
 Element
+§ 28 Abs. 2, lit. g)
+§ 28 Abs. 2, lit. h)
+§ 28 Abs. 2, lit. i)
 § 28 Abs. 3
 § 28 Abs. 3, lit. a)
 § 28 Abs. 3, lit. b)
@@ -1260,6 +1282,9 @@ Element
 14
 
 Beschluss
+14.05.2008
+02.05.2007
+02.05.2007
 16.04.2003
 14.05.2008
 19.05.2010
@@ -1278,6 +1303,9 @@ Beschluss
 28.10.2015
 
 Inkrafttreten
+01.08.2008
+01.08.2007
+01.08.2007
 01.07.2003
 01.08.2008
 01.08.2010
@@ -1296,6 +1324,9 @@ Inkrafttreten
 01.08.2016
 
 Änderung
+geändert
+geändert
+geändert
 eingefügt
 aufgehoben
 geändert
@@ -1314,6 +1345,9 @@ eingefügt
 eingefügt
 
 AGS Fundstelle
+AGS 2008 S. 158
+AGS 2007 S. 67
+AGS 2007 S. 67
 AGS 2003 S. 129
 AGS 2008 S. 158
 AGS 2010 S. 152
