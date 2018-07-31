@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "416.110"
 title: "Regolamento della formazione professionale e continua"
 lang: "it"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/108646/it"
+version: "2018-08-01"
+source: "https://www.lexfind.ch/tolv/108649/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20451"
 format: "pdf"
 ---
@@ -136,7 +136,6 @@ consultazione.
 
 416.110
 2Il
-
 formatore in azienda segue regolarmente l’allestimento della documentazione
 dell’apprendimento da parte della persona in formazione, concedendogli il tempo necessario per la
 stesura, controlla e firma la documentazione nei termini stabiliti dalla Divisione.
@@ -145,6 +144,7 @@ formatore in azienda lo mette a disposizione gratuitamente, concede il tempo nec
 stesura e lo controlla regolarmente.
 4La Divisione tiene la raccolta dei regolamenti, rispettivamente delle ordinanze sulla formazione e
 dei piani di formazione.
+
 Rapporto di formazione
 1Nelle professioni dove non è previsto uno specifico rapporto di formazione, la
 Art. 13
@@ -464,6 +464,7 @@ Cpv. modificato dal R 13.12.2017; in vigore dal 1.1.2018 - BU 2017, 464.
 
 dello Stato del 2 luglio 2014.9
 3Durante i giorni di frequenza scolastica il formatore attivo nei corsi interaziendali con un grado
+
 d’occupazione pari o superiore al 50% svolge attività di preparazione o di verifica dei corsi.
 4Quando i corsi si svolgono in un centro di formazione di un’OML, ogni formatore attivo nei corsi
 interaziendali con un impiego pari o superiore al 50% prepara il materiale per gli esami pratici
@@ -653,8 +654,8 @@ Art. modificato dal R 1.7.2015; in vigore dal 1.8.2015 - BU 2015, 395.
 
 416.110
 3Duplicati sono rilasciati dal Dipartimento previa istanza scritta dietro pagamento di una tassa di fr.
-
 50.-.
+
 Spese per le procedure di qualificazione
 Art. 64
 Le spese per le procedure di qualificazione e il materiale d’esame sono assunte dal
@@ -894,8 +895,7 @@ di giovani a rischio nella formazione.
 regolarmente le unità dipartimentali competenti delle attività del servizio stesso.34
 3Il servizio ha l’obiettivo di far ottenere ai giovani seguiti un titolo professionale di base nel
 secondario II.
-Capitolo terzo
-Provvedimenti per regioni e gruppi sfavoriti
+Onere di lavoro dei case manager
 
 Cpv. modificato dal R 13.12.2017; in vigore dal 1.1.2018 - BU 2017, 464.
 Cpv. modificato dal R 13.12.2017; in vigore dal 1.1.2018 - BU 2017, 464.
@@ -906,18 +906,22 @@ Cpv. modificato dal R 13.12.2017; in vigore dal 1.1.2018 - BU 2017, 464.
 14
 
 416.110
+Art. 85a35 Ai case manager si applica lo statuto lavorativo previsto dall’art. 79b della legge
+sull’ordinamento degli impiegati dello Stato e dei docenti del 15 marzo 1995.
+Capitolo terzo
+Provvedimenti per regioni e gruppi sfavoriti
 Tipologia
 1I provvedimenti a favore di regioni sfavorite sono in particolare:
 Art. 86
 a) i corsi di formazione continua in loco;
 b) la facilitazione dell’accesso all’insegnamento a distanza.
 2Fra i provvedimenti a favore di gruppi sfavoriti sono compresi, in particolare:
-a) corsi di recupero per l’illetteratismo e la promozione delle competenze di base;35
+a) corsi di recupero per l’illetteratismo e la promozione delle competenze di base;36
 b) corsi e attività di reinserimento professionale per adulti.
 Capitolo quarto
-Procedure di qualificazione degli adulti36
+Procedure di qualificazione degli adulti37
 Istituzione e compiti
-Art. 8737 1È istituito il Servizio per le procedure di qualificazione degli adulti, che si occupa della
+Art. 8738 1È istituito il Servizio per le procedure di qualificazione degli adulti, che si occupa della
 consulenza per la raccolta, il bilancio e la certificazione delle competenze agli adulti che intendano
 conseguire una qualificazione di base attraverso l’ammissione diretta all'esame finale, la
 validazione degli apprendimenti acquisiti o l’accesso alla formazione professionale di base
@@ -931,8 +935,8 @@ esami o alla validazione delle competenze.
 a) le regole di ammissione, svolgimento e conclusione della procedura, nonché le tariffe ad esse
 applicabili;
 b) i casi in cui la consulenza e l’effettuazione del bilancio delle competenze sono affidate a terzi.
-Riconoscimento degli apprendimenti38
-Art. 8839 1Il Cantone vigila affinché gli apprendimenti acquisiti nell’ambito di percorsi formativi
+Riconoscimento degli apprendimenti39
+Art. 8840 1Il Cantone vigila affinché gli apprendimenti acquisiti nell’ambito di percorsi formativi
 non formali siano riconosciuti ai fini della formazione formale, assicurando a tal fine
 l’implementazione di procedure trasparenti, secondo quanto disposto dall’art. 7 cpv. 1 della legge
 federale sulla formazione continua del 20 giugno 2014.
@@ -951,22 +955,24 @@ dell’autofinanziamento e con l’obiettivo di prezzi alla portata delle person
 aziende formatrici.
 3Esso è autorizzato a prelevare nelle scuole professionali contributi fissi per allievo per coprire i
 costi delle prestazioni del servizio.
-4La traduzione o l’elaborazione di sussidi didattici può essere affidata a docenti delle scuole
-professionali.
-Capitolo sesto
-Servizio Lingue e stage all’estero
-Istituzione e compiti
+Art. introdotto dal R 23.5.2018; in vigore dal 1.8.2018 - BU 2018, 188.
 Lett. modificata dal R 18.10.2016; in vigore dal 21.10.2016 - BU 2016, 423.
-Capitolo modificato dal R 18.10.2016; in vigore dal 21.10.2016 - BU 2016, 423.
-37 Art. modificato dal R 18.10.2016; in vigore dal 21.10.2016 - BU 2016, 423.
-38 Nota marginale modificata dal R 18.10.2016; in vigore dal 21.10.2016 - BU 2016, 423.
-39 Art. modificato dal R 18.10.2016; in vigore dal 21.10.2016 - BU 2016, 423.
+37 Capitolo modificato dal R 18.10.2016; in vigore dal 21.10.2016 - BU 2016, 423.
+38 Art. modificato dal R 18.10.2016; in vigore dal 21.10.2016 - BU 2016, 423.
+39 Nota marginale modificata dal R 18.10.2016; in vigore dal 21.10.2016 - BU 2016, 423.
+40 Art. modificato dal R 18.10.2016; in vigore dal 21.10.2016 - BU 2016, 423.
 35
 36
 
 15
 
 416.110
+4La traduzione o l’elaborazione di sussidi didattici può essere affidata a docenti delle scuole
+professionali.
+
+Capitolo sesto
+Servizio Lingue e stage all’estero
+Istituzione e compiti
 Art. 90
 È istituito il Servizio lingue e stage all’estero, che promuove lo scambio di persone in
 formazione e studenti fra le regioni linguistiche, nonché gli studi linguistici e i periodi di pratica fuori
@@ -987,7 +993,7 @@ Certificazioni
 Capitolo primo
 Titoli cantonali
 Attestati di partecipazione
-Art. 9240 La Divisione, in comune con l’ente organizzatore, rilascia su richiesta attestati di
+Art. 9241 La Divisione, in comune con l’ente organizzatore, rilascia su richiesta attestati di
 partecipazione ad attività di formazione al beneficio di contributi cantonali. Essa definisce altresì gli
 standard necessari a favorire il riconoscimento degli apprendimenti acquisiti ai fini della loro
 spendibilità nei cicli di formazione formali e vigila sulla loro applicazione.
@@ -1016,26 +1022,25 @@ Art. 94
 studio e abilitazioni per professioni o per interi settori professionali sono esercitate dal
 Dipartimento tramite la Divisione.
 2La Commissione cantonale per la formazione professionale è istanza obbligatoria di preavviso.
-3Istanze di singole persone sono decise direttamente dalla Divisione, avuto riguardo di non
-pregiudicare le decisioni di carattere generale di competenza del Dipartimento e riservate le
-funzioni di riconoscimento di competenza federale e intercantonale.
-Equivalenze
-1Per il riconoscimento di titoli di studio o di abilitazioni l’Autorità cantonale verifica
-Art. 95
-anzitutto le possibilità di equivalenza con titoli di studio o abilitazioni riconosciuti dal diritto federale
-o dagli accordi intercantonali.
-40
+
+41
 
 16
 
 Art. modificato dal R 18.10.2016; in vigore dal 21.10.2016 - BU 2016, 423.
 
 416.110
-2La
+3Istanze di singole persone sono decise direttamente dalla Divisione, avuto riguardo di non
+pregiudicare le decisioni di carattere generale di competenza del Dipartimento e riservate le
+funzioni di riconoscimento di competenza federale e intercantonale.
 
-Divisione promuove la domanda di equivalenza presso le competenti istanze federali o
+Equivalenze
+1Per il riconoscimento di titoli di studio o di abilitazioni l’Autorità cantonale verifica
+Art. 95
+anzitutto le possibilità di equivalenza con titoli di studio o abilitazioni riconosciuti dal diritto federale
+o dagli accordi intercantonali.
+2La Divisione promuove la domanda di equivalenza presso le competenti istanze federali o
 intercantonali.
-
 Principio della protezione degli utenti
 Art. 96
 Per il conseguimento di un’abilitazione, i requisiti richiesti ai candidati devono rispettare
@@ -1086,16 +1091,17 @@ d’insegnamento.
 intervenire per:
 a) chiedere la rettifica delle denominazioni;
 b) informare gli utenti in merito.
-TITOLO VI
-Formazione dei responsabili della formazione professionale
-Corsi per formatori in azienda
-Art. 100 1La Divisione organizza, tramite un istituto specifico, se del caso in collaborazione con
-le OML, i corsi di formazione di base e continua per i formatori in azienda.
 17
 
 416.110
-2Su domanda, l’organizzazione può essere delegata eccezionalmente dalla Divisione, sotto la sua
 
+TITOLO VI
+Formazione dei responsabili della formazione professionale
+
+Corsi per formatori in azienda
+Art. 100 1La Divisione organizza, tramite un istituto specifico, se del caso in collaborazione con
+le OML, i corsi di formazione di base e continua per i formatori in azienda.
+2Su domanda, l’organizzazione può essere delegata eccezionalmente dalla Divisione, sotto la sua
 vigilanza, a OML o ad altri enti.
 3La durata dei corsi di formazione è, di regola, di quaranta ore-lezione d’aula.
 4L’attestato di frequenza o di esonero dalla stessa, quest’ultimo da richiedere per iscritto, è
@@ -1143,6 +1149,9 @@ Art. 104 1Allo scopo di evitare oneri d’interesse, l’autorità competente pu
 versamento di anticipi sui contributi presumibilmente riconosciuti in sede di consuntivo.
 2Tali anticipi non possono eccedere i 4/5 dell’importo massimo presumibilmente riconosciuto.
 Rendiconto
+18
+
+416.110
 Art. 105 1Entro due mesi dalla conclusione dell’attività, l’ente richiedente deve inoltrare alla
 Divisione il rendiconto delle spese e dei ricavi, rispettivamente delle uscite e delle entrate per
 investimenti, corredato dei giustificativi.
@@ -1151,9 +1160,6 @@ competente a decidere.
 Autorità competenti a decidere
 Art. 106 1Per decidere sui i contributi alla gestione corrente, compreso il riversamento dei
 sussidi federali, è competente:
-18
-
-416.110
 a) fino a fr. 20’000.– l’Ufficio amministrativo, delle finanze e del controllo;
 b) fino a fr. 60’000.– la Divisione;
 c) fino a fr. 200’000.– il Dipartimento;
@@ -1169,7 +1175,7 @@ Spese e uscite computabili
 Art. 107 Per i contributi cantonali, obbligatori o facoltativi, sono computabili le spese e le uscite
 per:
 a) le retribuzioni, di regola senza gli oneri sociali, comprese quelle di direzione e del personale
-amministrativo, per ogni attività contemplata dalla Lorform;41
+amministrativo, per ogni attività contemplata dalla Lorform;42
 b) le retribuzioni di eventuali supplenti dei formatori;
 c) la promozione, la progettazione, l’allestimento e la diffusione di sussidi didattici o di materiale
 informativo;
@@ -1197,29 +1203,32 @@ continua, il costo è assunto totalmente.
 2Esso partecipa nella misura massima del 50% alle singole altre spese di gestione o alle uscite
 per investimenti per le altre attività previste dall’art. 32 cpv. 1 Lorform.
 Entità dei contributi facoltativi
-Art. 10942 Riservata la possibilità di cui all’art. 32 cpv. 3 lett. d Lorform, l’aliquota dei contributi
+Art. 10943 Riservata la possibilità di cui all’art. 32 cpv. 3 lett. d Lorform, l’aliquota dei contributi
 facoltativi è:
 a) al massimo del 50% sulle singole spese di gestione corrente e sulle uscite per investimenti
 computabili delle OML o degli altri enti pubblici e privati d’interesse pubblico per le attività di
 cui all’art. 32 cpv. 2 lett. a) Lorform;
-b) del 50% sulle spese di gestione corrente e sulle uscite per investimenti computabili delle reti
-di aziende;
-c) del 30% delle spese computabili delle singole aziende per le attività di cui all’art. 32 cpv. 2
-lett. b) Lorform.
-Costi residui dei corsi interaziendali
-Art. 110 1La quota giornaliera per persona in formazione e per professione delle spese residue
-non coperte da contributi cantonali e federali o da mezzi di terzi dei corsi interaziendali va a carico
-del Fondo cantonale per la formazione professionale.
-41
 42
+43
 
 Lett. modificata dal R 18.10.2016; in vigore dal 21.10.2016 - BU 2016, 423.
 Art. modificato dal R 18.10.2016; in vigore dal 21.10.2016 - BU 2016, 423.
 19
 
 416.110
-2Se l’ente organizzatore dei corsi ottiene l’esenzione dalla partecipazione al Fondo cantonale per
+b)
+c)
 
+del 50% sulle spese di gestione corrente e sulle uscite per investimenti computabili delle reti
+di aziende;
+del 30% delle spese computabili delle singole aziende per le attività di cui all’art. 32 cpv. 2
+lett. b) Lorform.
+
+Costi residui dei corsi interaziendali
+Art. 110 1La quota giornaliera per persona in formazione e per professione delle spese residue
+non coperte da contributi cantonali e federali o da mezzi di terzi dei corsi interaziendali va a carico
+del Fondo cantonale per la formazione professionale.
+2Se l’ente organizzatore dei corsi ottiene l’esenzione dalla partecipazione al Fondo cantonale per
 la formazione professionale, esso deve provvedere al finanziamento della quota non finanziata dai
 contributi cantonali con mezzi propri. Non è ammesso il ricorso a risorse dei dipendenti.
 3Nella quota delle spese residue è calcolato anche l’ammortamento della quota non finanziata dal
@@ -1262,6 +1271,9 @@ Art. 117 Richieste da parte di enti terzi non cantonali di contributi federali p
 della formazione professionale e della qualità e per prestazioni particolari di interesse pubblico
 sono inoltrati alla Segreteria di Stato per la formazione, la ricerca e l’innovazione per il tramite
 della Divisione, che può esprimere un parere non vincolante.
+20
+
+416.110
 TITOLO VIII
 Commissione cantonale per la formazione professionale
 Composizione
@@ -1272,9 +1284,6 @@ dell’industria, dell’artigianato e del commercio;
 b) 3 rappresentanti dei datori di lavoro o di categoria del settore sanitario e sociale;
 c) 4 rappresentanti dello Stato, fra cui il presidente;
 d) 6 rappresentanti dei sindacati;
-20
-
-416.110
 e) 3 rappresentanti delle persone in formazione.
 2Per l’esame di temi specifici la commissione può costituire sottocommissioni permanenti allargate
 alla partecipazione di membri esterni, segnatamente nel campo:
@@ -1292,11 +1301,11 @@ Rimedi giuridici e norme penali
 Reclami e ricorsi
 Art. 119 1Il reclamo verso l’istanza decisionale è ammesso nel termine di 15 giorni. Contro
 l’esito dell’esame finale di tirocinio il reclamo è possibile per il candidato e per l’azienda
-formatrice.43
+formatrice.44
 2Contro le decisioni su reclamo delle sezioni della formazione e della Divisione è dato ricorso al
-Consiglio di Stato nel termine di 15 giorni.44
+Consiglio di Stato nel termine di 15 giorni.45
 Norme penali
-Art. 12045 Le infrazioni alla legge federale sulla formazione professionale del 13 dicembre 2002 e
+Art. 12046 Le infrazioni alla legge federale sulla formazione professionale del 13 dicembre 2002 e
 alle relative disposizioni esecutive sono perseguite in applicazione della legge di procedura per le
 contravvenzioni del 20 aprile 2010; l’avvertimento o la multa sono pronunciati dalla Divisione.
 TITOLO X
@@ -1317,11 +1326,14 @@ Art. 122 Il presente regolamento è pubblicato nel Bollettino ufficiale delle le
 esecutivi del Cantone Ticino ed entra in vigore il 1° agosto 2014.
 
 Pubblicato nel BU 2014, 344.
-
 Cpv. modificato dal R 18.10.2016; in vigore dal 21.10.2016 - BU 2016, 423.
 Cpv. modificato dal R 13.12.2017; in vigore dal 1.1.2018 - BU 2017, 464.
-45 Art. modificato dal R 18.10.2016; in vigore dal 21.10.2016 - BU 2016, 423.
-43
+46 Art. modificato dal R 18.10.2016; in vigore dal 21.10.2016 - BU 2016, 423.
 44
+45
 
 21
+
+416.110
+
+22
