@@ -1,128 +1,140 @@
 ---
 jurisdiction: "SO"
 number: "414.151.2"
-title: "Verordnung über die Erhebung von Schulgeldern und Einschreibegebühren an den Kantonsschulen"
+title: "Verordnung über Schulgelder, Gebühren und Kostenbeiträge an den Mittelschulen"
 lang: "de"
-version: "2016-08-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/414.151.2/versions/4509/show_as_json"
+version: "2018-08-01"
+source: "https://www.lexfind.ch/tolv/75238/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14959"
-format: "lexwork"
+format: "pdf"
 ---
 
 414.151.2
-
-Verordnung über die Erhebung von Schulgeldern und Einschreibegebühren an den Kantonsschulen
-
-Vom 20.06.1994 (Stand 01.08.2016)
+Verordnung über Schulgelder, Gebühren
+und Kostenbeiträge an den
+Mittelschulen
+Vom 30. April 2018 (Stand 1. August 2018)
 
 Der Regierungsrat des Kantons Solothurn
-
-gestützt auf § 13 des Gesetzes über die Kantonsschule Solothurn vom 29. August 1909[^1]
-
+gestützt auf § 22 Absatz 5 des Mittelschulgesetzes vom 29. Juni 20051)
 beschliesst:
+§ 1
+Gegenstand und Geltungsbereich
+Diese Verordnung regelt die Schulgelder, Gebühren und Kostenbeiträge
+für den Besuch der Ausbildungsgänge an den Mittelschulen.
+2
+Vorbehalten bleiben die besonderen Kostenbestimmungen der Gesetzgebung über die Fachmittelschule.
+1
 
-###### § 1 Zweck
+§ 2
+Schulgelder
+Schulgelder werden ausschliesslich von ausserkantonalen Schülerinnen
+und Schülern erhoben.
+2
+Die Schulgelder richten sich nach dem Regionalen Schulabkommen über
+die gegenseitige Aufnahme von Auszubildenden und Ausrichtung von
+Beiträgen (RSA 2009) vom 23. November 20072).
+3
+Schüler und Schülerinnen, deren Wohnsitzkanton das Schulgeld nicht
+übernimmt, haben zusammen mit der Anmeldung für eine Abteilung der
+Mittelschule eine schriftliche Erklärung ihrer Eltern einzureichen, dass diese bereit sind, das Schulgeld für den gesamten Lehrgang zu bezahlen.
+1
 
-<sup>1</sup> Diese Verordnung regelt die Erhebung von Schulgeldern und Einschreibegebühren von Schülerinnen und Schülern an den Kantonsschulen.\*
+§ 3
+Gebühren für administrative Arbeiten (Einschreibegebühr)
+Für allgemeine administrative Arbeiten erheben die Mittelschulen eine
+jährliche Gebühr von 30 Franken (Einschreibegebühr).
+2
+Schüler und Schülerinnen der Sekundarschule P sind von der Bezahlung
+der Einschreibegebühr befreit.
+1
 
-###### § 2 Schulgelder
+§ 4
+Gebühren für Tätigkeiten der Schule
+1
+Für Tätigkeiten der Schule für Schüler und Schülerinnen können die
+Schulleitungen in ihren Hausordnungen angemessene Gebühren bis 200
+Franken festlegen für:
+a)
+Duplikate von Zeugnissen und Ausweisen;
+b)
+den Ersatz eines Absenzenbüchleins;
+c)
+die Benützung von besonderen Einrichtungen (z.B. Kraftraum);
+d)
+die Aufbewahrung und Auslösung von liegen gelassenen Gegenständen (z.B. Kleider, Schuhe, Schlüssel);
+1)
+2)
 
-<sup>1</sup> Schulgelder werden ausschliesslich von ausserkantonalen Schülern und Schülerinnen erhoben.
+BGS 414.11.
+BGS 411.241.
 
-<sup>2</sup> Die Schulgelder richten sich nach dem jeweiligen Regionalen Schulabkommen zwischen den Kantonen Bern, Luzern, Freiburg, Solothurn, Basel-Stadt, Basel-Landschaft und Aargau über die gegenseitige Aufnahme von Schülern und Lehrlingen aus den Partnerkantonen[^2].
+GS 2018, 9
 
-<sup>3</sup> Schüler und Schülerinnen, deren Wohnsitzkanton das Schulgeld nicht übernimmt, haben zusammen mit der Anmeldung für eine Abteilung der Kantonsschule eine schriftliche Erklärung ihrer Eltern einzureichen, dass diese bereit sind, das Schulgeld zu bezahlen.
+1
 
-###### § 3 Einschreibegebühren
+414.151.2
+e)
 
-<sup>1</sup> Es werden folgende Einschreibegebühren erhoben:
+das Nichteinhalten von Ausleihfristen.
 
-- a)\* Allgemeine jährliche Einschreibegebühr: 30 Franken;
-- b)\* Einschreibegebühr für den Besuch des Instrumentalunterrichts pro Semester: 275 Franken für alle Instrumente.
-  -  …
-  -  …
+§ 5
+Kostenbeitrag an den Instrumentalunterricht
+An den Besuch des Instrumentalunterrichts bezahlen die Schüler und
+Schülerinnen pro Semester 275 Franken.
+2
+Von der Bezahlung des Kostenbeitrages für den Instrumentalunterricht
+für das Erstinstrument sind Schüler und Schülerinnen im Gymnasium befreit, wenn sie:
+a)
+Musik als Schwerpunktfach wählen;
+b)
+weder Bildnerisches Gestalten noch Musik als Schwerpunktfach gewählt haben, aber Musik als Wahlpflichtfach wählen: bis zum Abschluss der dritten Klasse;
+c)
+Bildnerisches Gestalten als Schwerpunktfach gewählt haben und am
+Maturitätsvorspiel teilnehmen: bis zum Abschluss der dritten Klasse.
+3
+Von der Bezahlung des Kostenbeitrages für den Instrumentalunterricht
+für das Erstinstrument sind Schüler und Schülerinnen der Fachmittelschule
+im Berufsfeld Pädagogik ab dem zweiten Ausbildungsjahr befreit.
+4
+Die Schüler und Schülerinnen beschaffen und bezahlen ihre Instrumente
+selbst.
+1
 
-###### § 4 Befreiung von der Einschreibegebühr\*
+§ 6
+Kosten für die Lehrmittel
+Schüler und Schülerinnen tragen die Kosten für die Lehrmittel. Darunter
+fällt auch das Schulmaterial, das zum Gebrauch der Lehrmittel erforderlich
+ist.
+2
+Zu den Lehrmitteln gehören insbesondere:
+a)
+gedruckte und digitale Lehrmittel;
+b)
+Schreibwaren, Hefte, Blöcke;
+c)
+elektronische Arbeitsinstrumente mit der betriebs- und schulnotwendigen Software.
+3
+Während der obligatorischen Schulzeit werden die Lehrmittel kostenlos
+zur Verfügung gestellt oder abgegeben.
 
-<sup>1</sup> Schüler und Schülerinnen, welche Musik als Maturitätsfach belegen, sind von der Einschreibegebühr für den Instrumentalunterricht des Erstinstrumentes befreit.\*
+1
 
-<sup>2</sup> Schüler und Schülerinnen der Sekundarschule P sind von der allgemeinen jährlichen Einschreibegebühr befreit.\*
+§ 7
+Kostenbeitrag an Veranstaltungen und Aktivitäten
+Für besondere schulische Veranstaltungen und für ausserschulische Aktivitäten kann von den Schülerinnen und Schülern ein angemessener Kostenbeitrag verlangt werden.
 
-###### § 5\* Härtefälle
+1
 
-<sup>1</sup> In Härtefällen kann die Schulleitung die Einschreibegebühren ganz oder teilweise erlassen.
+§ 8
+Erlass
+In Härtefällen kann die Schulleitung auf Gesuch hin die Kostenbeiträge
+und Gebühren ganz oder teilweise erlassen.
+1
 
-###### § 6 Zeitpunkt der Erhebung
+RRB Nr. 2018/676 vom 30. April 2018.
+Die Einspruchsfrist ist am 29. Juni 2018 unbenutzt abgelaufen.
+Inkrafttreten am 1. August 2018.
+Publiziert im Amtsblatt vom 6. Juli 2018.
 
-<sup>1</sup> Schulgelder und Einschreibegebühren aufgrund dieser Verordnung sind jeweils zu Beginn des Schuljahres beziehungsweise des Semesters zu erheben.
-
-###### § 7\* Einzug und Abrechnung
-
-<sup>1</sup> Die Schulleitung ist für den Gebühren- und Schulgeldereinzug und die Abrechnung mit der Staatskasse besorgt.
-
-###### § 8 Beiträge für schulische Veranstaltungen
-
-<sup>1</sup> Für schulische Veranstaltungen kann das Rektorat von Schülern und Schülerinnen Beiträge erheben.
-
-###### § 9 Aufhebung bisherigen Rechts
-
-<sup>1</sup> Folgende Erlasse werden aufgehoben:
-
-- a) Verordnung über Schulgelder und Gebühren nach § 13 des Kantonsschulgesetzes vom 5. März 1968[^3];
-- b) Verordnung über Gebühren für den Besuch des Instrumentalunterrichts an den Kantonsschulen vom 28. August 1984[^4].
-
-###### § 10 Inkrafttreten
-
-<sup>1</sup> Diese Verordnung tritt mit Ausnahme von § 3 Buchstabe b auf den 1. August 1994 in Kraft.
-
-<sup>2</sup> § 3 Buchstabe b tritt auf den 1. August 1995 in Kraft.
-
-<sup>3</sup> Vorbehalten bleibt das Einspruchsrecht des Kantonsrates.
-
-###### § 11 Übergangsbestimmungen
-
-<sup>1</sup> Bis zum Inkrafttreten von § 3 Buchstabe b beträgt die Einschreibegebühr für den Besuch des Instrumentalunterrichts pro Semester:
-
-- a) 150 Franken für Klavier und Orgel;
-- b) 125 Franken für alle übrigen Instrumente.
-
-GS 93, 161
-
-# \* Änderungstabelle - Nach Beschluss
-
-| Beschluss | Inkrafttreten | Element | Änderung | GS Fundstelle |
-|---|---|---|---|---|
-| 20.06.1994 | 01.08.1994 | Erlass | Erstfassung | GS 93, 161 |
-| 10.12.2001 | 01.08.2002 | § 5 | totalrevidiert | - |
-| 10.12.2001 | 01.08.2002 | § 7 | totalrevidiert | - |
-| 31.10.2005 | 01.08.2006 | § 3 Abs. 1, b) | geändert | - |
-| 28.02.2012 | 01.08.2012 | § 1 Abs. 1 | geändert | GS 2012, 12 |
-| 28.02.2012 | 01.08.2012 | § 3 Abs. 1, a) | geändert | GS 2012, 12 |
-| 28.02.2012 | 01.08.2012 | § 4 | Sachüberschrift geändert | GS 2012, 12 |
-| 28.02.2012 | 01.08.2012 | § 4 Abs. 1 | geändert | GS 2012, 12 |
-| 28.02.2012 | 01.08.2012 | § 4 Abs. 2 | eingefügt | GS 2012, 12 |
-| 15.09.2015 | 01.08.2016 | § 3 Abs. 1, b) | geändert | GS 2015, 46 |
-| 15.09.2015 | 01.08.2016 | § 3 Abs. 1, b), 1. | aufgehoben | GS 2015, 46 |
-| 15.09.2015 | 01.08.2016 | § 3 Abs. 1, b), 2. | aufgehoben | GS 2015, 46 |
-
-# \* Änderungstabelle - Nach Artikel
-
-| Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
-|---|---|---|---|---|
-| Erlass | 20.06.1994 | 01.08.1994 | Erstfassung | GS 93, 161 |
-| § 1 Abs. 1 | 28.02.2012 | 01.08.2012 | geändert | GS 2012, 12 |
-| § 3 Abs. 1, a) | 28.02.2012 | 01.08.2012 | geändert | GS 2012, 12 |
-| § 3 Abs. 1, b) | 31.10.2005 | 01.08.2006 | geändert | - |
-| § 3 Abs. 1, b) | 15.09.2015 | 01.08.2016 | geändert | GS 2015, 46 |
-| § 3 Abs. 1, b), 1. | 15.09.2015 | 01.08.2016 | aufgehoben | GS 2015, 46 |
-| § 3 Abs. 1, b), 2. | 15.09.2015 | 01.08.2016 | aufgehoben | GS 2015, 46 |
-| § 4 | 28.02.2012 | 01.08.2012 | Sachüberschrift geändert | GS 2012, 12 |
-| § 4 Abs. 1 | 28.02.2012 | 01.08.2012 | geändert | GS 2012, 12 |
-| § 4 Abs. 2 | 28.02.2012 | 01.08.2012 | eingefügt | GS 2012, 12 |
-| § 5 | 10.12.2001 | 01.08.2002 | totalrevidiert | - |
-| § 7 | 10.12.2001 | 01.08.2002 | totalrevidiert | - |
-
-[^1]: BGS 414.111.
-[^2]: BGS 414.241.
-[^3]: GS nicht publiziert; (BGS 414.151.2).
-[^4]: GS 89, 513 (BGS 414.151.3).
+2
