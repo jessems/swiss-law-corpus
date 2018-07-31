@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "421.010"
 title: "Verordnung zum Schulgesetz"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/47719/de"
+version: "2018-08-01"
+source: "https://www.lexfind.ch/tolv/47720/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8976"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 421.010
 
 Verordnung zum Schulgesetz (Schulverordnung)
-Vom 25. September 2012 (Stand 1. Januar 2016)
+Vom 25. September 2012 (Stand 1. August 2018)
 
 Gestützt auf Art. 45 Abs. 1 der Kantonsverfassung1) und Art. 97 des Gesetzes für die
 Volksschulen des Kantons Graubünden (Schulgesetz) 2)
@@ -218,8 +218,7 @@ a)
 b)
 16 Schülerinnen und Schüler bei einer zwei- oder dreiklassigen Abteilung.
 5
-Eine Handarbeits- und Hauswirtschaftsabteilung darf in der Regel nicht mehr
-zählen als:
+Eine Handarbeits- und Hauswirtschaftsabteilung darf in der Regel nicht mehr zählen als:
 a)
 14 Schülerinnen und Schüler bei einer einklassigen Abteilung;
 b)
@@ -278,41 +277,33 @@ Die von der Schulträgerschaft gewährten Urlaubstage für Schülerinnen und Sch
 können auch in Form von Einzellektionen bewilligt werden. Der Gesamtumfang
 darf 15 Schultage oder das Dreifache der wöchentlichen Lektionendotation der entsprechenden Schulstufe nicht überschreiten.
 
-6
-
-421.010
 3.3. LERNINHALTE, LEHRPLAN UND LEHRMITTEL
 Art. 26
 
 Unterrichtsfächer
 1. Primarstufe
 1
-Pflichtfächer in der Primarstufe sind: die Schulsprache als Erstsprache, eine zusätzliche Kantonssprache als Zweitsprache, Englisch, Mathematik, Sachunterricht/Heimatkunde, Geschichte, Geographie, Naturkunde, Religion, Zeichnen und Gestalten,
-Schreiben, Singen und Musik, Sporterziehung, Handarbeit (Handarbeit textil und
-Werken).
+Die Lektionentafel für die Primarstufe umfasst Pflichtfächer. *
 2
-Fächerübergreifende Anliegen und Kompetenzen wie Gesundheits-, Umwelt- und
-Verkehrserziehung sind in die verschiedenen Unterrichtsfächer einzubeziehen.
+Das Fach Religion wird von den Landeskirchen verantwortet und ist als Pflichtfach
+in den Stundenplänen aufzuführen. *
+
+6
+
+421.010
 Art. 27
 2. Sekundarstufe I
 1
-Pflichtfächer in der Sekundarstufe I sind: die Schulsprache als Erstsprache, eine
-zusätzliche Kantonssprache als Zweitsprache, Englisch, Mathematik (Arithmetik,
-Algebra, Geometrie), Mensch und Umwelt (Religion, Religionskunde und Ethik,
-Naturlehre, Geographie, Geschichte/ Staats- und Wirtschaftskunde, Hauswirtschaft),
-Bildnerisches Gestalten, Handarbeit (Handarbeit textil und Werken), Singen und
-Musik, Sporterziehung, Grundlagen der Informatik.
+Die Lektionentafel für die Sekundarstufe umfasst Pflicht- und Wahlfächer. *
 2
-Als Wahlpflichtfächer und Wahlfächer können bei einer Beteiligung von mindestens fünf Schülerinnen und Schülern und bei Verfügbarkeit der erforderlichen Lehr personen erteilt werden: Lern- und Arbeitstechnik, Chor/Orchester, weitere Fremdsprachen (Italienisch, Romanisch, Französisch), Geometrisches Zeichnen, Handarbeit (Handarbeit textil und Werken), Hauswirtschaft, Tastaturschreiben, Mathematisches Praktikum, Natur- und Heimatkundliches Praktikum, Technisches Praktikum,
-Theater/Darstellendes Spiel/Tanz, Sporterziehung, Wirtschaftskunde.
+Das Fach Religion wird von den Landeskirchen verantwortet und ist als Pflichtfach
+in den Stundenplänen aufzuführen. *
 3
-Landessprachen, welche nicht als Pflichtfächer aufgeführt sind, müssen unabhängig von der Anzahl Teilnehmenden als Wahlfächer angeboten werden, wobei Teile
-davon auch als Kompaktwochen in den Sprachregionen absolviert werden können.
+…*
 4
-Fächerübergreifende Anliegen und Kompetenzen wie Gesundheits-, Umwelt-, Medien- und Verkehrserziehung sowie solche der Berufswahlvorbereitung sind in die
-verschiedenen Unterrichtsfächer einzubeziehen.
+…*
 5
-Das Departement erlässt Richtlinien über Abwahlmöglichkeiten.
+…*
 Art. 28
 Zweisprachig geführte Schulen und Klassen
 1
@@ -322,12 +313,7 @@ Art. 29
 Lehrmittel
 1
 Über die Herausgabe oder Neubearbeitung eines Lehrmittels beschliesst die Regierung.
-
-7
-
-421.010
 2
-
 Für Lehrmittel, welche voraussichtlich von weniger als 500 Schülerinnen und
 Schülern benutzt werden, können kostengünstigere Lösungen realisiert werden.
 3
@@ -354,7 +340,11 @@ Art. 32
 1
 Grundsätzlich gelten Lehrplan und Lektionentafel der Sekundarschule. Abweichungen, welche durch den Unterricht in den besonderen Fächern bedingt sind, sind
 in einem Konzept darzustellen und bedürfen der Genehmigung des Departements.
+7
+
+421.010
 2
+
 Das Amt kann Schülerinnen und Schüler, welche besondere Fächer belegen, vom
 Besuch einzelner Fächer des ordentlichen Sekundarschullehrplans dispensieren.
 3
@@ -369,16 +359,10 @@ b)
 Die Schülerinnen und Schüler sind so vorzubereiten, dass sie am Ende der
 3. Klasse in der Regel ohne Wiederholung eines Schuljahres in eine Bündner
 Mittelschule eintreten können;
-
-8
-
-421.010
 c)
-
 Die Absolventinnen und Absolventen einer 3. Klasse haben in der Regel vor
 ihrem Eintritt in die 4. Klasse einer Bündner Mittelschule einen vom Departement zu bestimmenden Intensivsprachkurs Deutsch zu besuchen. Der Kanton
 übernimmt die Kurskosten.
-
 Art. 34
 Talentklassen
 1
@@ -405,6 +389,10 @@ Kosten in der Sprache, Geschichte und Kultur ihres Landes unterrichtet werden, i
 nach Möglichkeit die notwendige Zeit auch während des üblichen Unterrichts einzuräumen.
 2
 Die Schulträgerschaften stellen dazu Unterrichtslokalitäten unentgeltlich zur Verfügung.
+
+8
+
+421.010
 Art. 37
 Time-out-Angebote
 1
@@ -421,11 +409,7 @@ Art. 38
 Promotion, Grundsätze
 1
 Promotionsentscheide sind primär auf die Lernförderung ausgerichtet.
-9
-
-421.010
 2
-
 In einer ganzheitlichen Beurteilung von Schülerinnen und Schülern sind im Hinblick auf eine Promotion auch Faktoren wie Fremdsprachigkeit sowie körperlicher
 und geistiger Entwicklungsstand angemessen zu berücksichtigen.
 3
@@ -447,6 +431,10 @@ Art. 41
 Fortsetzung des Schuljahres in unterer Klasse
 1
 Bei Überforderung einer Schülerin oder eines Schülers kann der Schulrat im Einverständnis mit den Erziehungsberechtigten und der Klassenlehrperson ausnahmsweise während des ersten Semesters eine Versetzung in die untere Klasse beschliessen.
+
+9
+
+421.010
 Art. 42
 Überspringen einer Klasse
 1
@@ -459,9 +447,6 @@ Das Übertrittsverfahren soll grundsätzlich ohne Prüfung erfolgen und eine eig
 2
 Das Amt erlässt Richtlinien zum Übertrittsverfahren.
 
-10
-
-421.010
 3.6. SONDERPÄDAGOGISCHE MASSNAHMEN
 Art. 44
 Schulungs- und Förderangebote
@@ -492,9 +477,14 @@ Als teilintegrativ gilt jene Schulungs- und Förderform, bei der einzelne Einhei
 des Unterrichts in Form von Gruppen- oder Einzelunterricht ausserhalb der Regelklasse stattfinden.
 3
 Als separativ gilt jene Schulungs- und Förderform, bei der der Hauptteil des Unterrichts ausserhalb der Regelklasse stattfindet.
+
+10
+
+421.010
 Art. 46
 
-Gewährleistung des niederschwelligen sonderpädagogischen Angebots
+Gewährleistung des niederschwelligen sonderpädagogischen
+Angebots
 1
 Zur Gewährleistung der niederschwelligen Massnahmen, insbesondere der Förderung der Prävention, sind die Schulträgerschaften gehalten, auf Kindergarten- und
 Primarstufe pro Abteilung während mindestens zwei Unterrichtseinheiten pro Woche
@@ -507,16 +497,11 @@ Verfahren sonderpädagogische Massnahmen
 Der Entscheid über die Durchführung von sonderpädagogischen Massnahmen hat
 unter Beachtung des Wohles und der Entwicklungsmöglichkeiten der Schülerin oder
 des Schülers sowie unter Berücksichtigung des schulischen Umfeldes und der Schulorganisation zu erfolgen.
-11
-
-421.010
 2
-
 Die Zweckmässigkeit der angeordneten Massnahmen ist periodisch zu überprüfen
 und diese sind gegebenenfalls zu ändern oder zu beenden.
 3
-Die Erziehungsberechtigten sind in das Entscheidungsverfahren betreffend die
-sonderpädagogischen Massnahmen einzubeziehen.
+Die Erziehungsberechtigten sind in das Entscheidungsverfahren betreffend die sonderpädagogischen Massnahmen einzubeziehen.
 Art. 48
 2. Im niederschwelligen Bereich
 1
@@ -545,6 +530,10 @@ Leistungsaufträge
 Leistungsaufträge an Institutionen der Sonderschulung erstrecken sich in der Regel
 über vier Jahre. Sie regeln insbesondere die Art, die Qualität und die Quantität des
 Angebotes, die Qualifikationen des Personals, die Überprüfung der in Rechnung gestellten Leistungen und die Grundsätze der Leistungsabgeltung.
+
+11
+
+421.010
 Art. 51
 Schülerinnen und Schüler mit besonderen Begabungen
 1
@@ -555,9 +544,6 @@ Kindern, welche derartige Angebote besuchen, ist nach Möglichkeit die notwendig
 3
 Von den Erziehungsberechtigten können angemessene Beiträge erhoben werden.
 
-12
-
-421.010
 3.7. VERSICHERUNG
 Art. 52
 Unfallversicherung
@@ -590,16 +576,16 @@ Als Lehrperson ist wählbar, wer einen Fähigkeitsausweis besitzt, welcher dem e
 2
 Bei ausländischen Fähigkeitsausweisen ist dem Amt die Äquivalenzprüfung der
 EDK einzureichen.
+
+12
+
+421.010
 Art. 56
 Obligatorische Weiterbildungskurse
 1
 Das Amt kann Weiterbildungskurse und Arbeitstagungen für Lehrpersonen durchführen und die Teilnahme obligatorisch erklären. Es kann auch die Teilnahme an
 Kursen und Arbeitstagungen obligatorisch erklären, die von Fachorganisationen
 durchgeführt werden.
-
-13
-
-421.010
 Art. 57
 Freiwillige Weiterbildungskurse
 1
@@ -607,8 +593,13 @@ Freiwillige Weiterbildungskurse finden in der schul- beziehungsweise kindergarte
 Art. 58
 Weiterbildungsurlaub
 1
-Der Weiterbildungsurlaub ist an die Bedingung geknüpft, dass die Lehrperson
-während ihrer bisherigen Tätigkeit auf freiwilliger Basis Weiterbildungskurse besuchte, die insgesamt mindestens halb so lange wie der beantragte Urlaub dauerten.
+Der Weiterbildungsurlaub ist an folgende Bedingungen geknüpft: *
+a) * die Lehrperson besuchte während ihrer bisherigen Tätigkeit auf freiwilliger
+Basis Weiterbildungskurse, die insgesamt mindestens halb so lange wie der
+beantragte Urlaub dauerten;
+b) * der Weiterbildungsurlaub findet in zeitlich zusammenhängender Form und
+grundsätzlich während der Schulzeit statt;
+c) * der Inhalt des Weiterbildungsurlaubs steht in der Regel in engem Zusammenhang mit dem Lehrplan.
 2
 Der Schulbetrieb darf durch den Urlaub nicht beeinträchtigt werden.
 Art. 59
@@ -630,7 +621,11 @@ Mindestlohnstufenanstieg
 1
 Nach dem Einstiegslohn folgen 21 jährliche Lohnstufen. Die ersten drei Lohnstufen betragen je 4, die nächsten neun je 3, die nächsten sechs je 2 und die letzten drei
 je 1 Prozent der ersten Lohnstufe.
+13
+
+421.010
 2
+
 Die Schulträgerschaften können auch eine Regelung betreffend Lohnentwicklung
 analog dem kantonalen Personalrecht festlegen.
 
@@ -638,11 +633,8 @@ analog dem kantonalen Personalrecht festlegen.
 6.1. GRUNDSATZ
 Art. 62 *
 
-14
-
 …
 
-421.010
 6.2. BEITRÄGE DES KANTONS UND DER
 SCHULTRÄGERSCHAFTEN
 Art. 63
@@ -672,7 +664,12 @@ Zusatzpauschale für Kleinschulen
 1
 Der Standort ist der Ort, an dem die Mehrheit der wöchentlichen Lektionen einer
 Abteilung unterrichtet wird.
+
+14
+
+421.010
 2
+
 Ein Standort gilt als abgelegen, wenn:
 a)
 er sich ausserhalb eines geschlossenen Siedlungsgebietes oder in peripherer
@@ -684,18 +681,13 @@ und Schüler einen langen Schulweg hat.
 3
 Das Departement erstellt jährlich eine Liste der Schulträgerschaften mit abgelege nen Standorten. Für die Erstellung der Liste gilt die Situation Stand Oktober des
 Vorjahres.
-
-15
-
-421.010
 Art. 66
 2. Berechnung
 1
 Die Ausgangssätze der Zusatzpauschalen für Kleinschulen betragen maximal für
 die Primarstufe 4000 Franken und für die Sekundarstufe I 1000 Franken. Massgebend ist die Gesamtschülerzahl pro Standort. *
 2
-Das Produkt aus der Schülerzahl multipliziert mit dem jeweiligen Ausgangssatz
-gemäss Absatz 1 reduziert sich linear mit der Schülerzahl auf null Franken bei 66
+Das Produkt aus der Schülerzahl multipliziert mit dem jeweiligen Ausgangssatz gemäss Absatz 1 reduziert sich linear mit der Schülerzahl auf null Franken bei 66
 Schülerinnen und Schülern.
 Art. 67
 Zusatzpauschale für Talschaftssekundarschulen
@@ -712,8 +704,7 @@ Beiträge bei obligatorischer Weiterbildung und Weiterbildungsurlaub
 1. Grundsatz
 1
 An folgende Aufwendungen für die obligatorische Weiterbildung und den Weiterbildungsurlaub leistet der Kanton Beiträge:
-a)
-Kurskosten;
+a) * Kurskosten bis maximal 11 000 Franken;
 b)
 Kosten für die Stellvertretung.
 2
@@ -724,9 +715,12 @@ Die Schulträgerschaften kommen für folgende Kosten auf:
 a)
 Entlöhnung der Lehrperson und der Stellvertretung;
 b)
-Reisekosten sowie Kosten für die auswärtige Unterkunft und Verpflegung
-gemäss einem vom Departement festzulegenden Ansatz.
+Reisekosten sowie Kosten für die auswärtige Unterkunft und Verpflegung gemäss einem vom Departement festzulegenden Ansatz.
+15
+
+421.010
 4
+
 Bei der obligatorischen Weiterbildung übernimmt der Kanton zusätzlich die Kosten
 für Kursunterlagen.
 5
@@ -737,10 +731,6 @@ Art. 70
 2. Voraussetzungen für Beitragsausrichtung
 1
 Das Amt kann die Ausrichtung der Beiträge vom erfolgreichen Abschluss der Weiterbildung abhängig machen.
-
-16
-
-421.010
 Art. 71
 Pauschalen für Schülertransporte *
 1
@@ -776,7 +766,12 @@ Schulpsychologischer Dienst, Aufgaben
 1
 Der Schulpsychologische Dienst berät und unterstützt Kinder und Jugendliche, Eltern, Lehrpersonen, Schulleitungen, kommunale Schulbehörden und Institutionen
 der Kinder- und Jugendhilfe bei der Bewältigung von Schul-, Entwicklungs- und Erziehungsproblemen.
+
+16
+
+421.010
 2
+
 Der Schulpsychologische Dienst führt Abklärungen und Beratungen durch bei
 Lern-, Leistungs-, Verhaltens- und Entwicklungsschwierigkeiten sowie bei Fragen
 der Bildungslaufbahn von Kindern und Jugendlichen.
@@ -788,9 +783,6 @@ Das Amt erlässt Richtlinien über die Organisation, Pflichten und Aufgaben des
 Schulpsychologischen Dienstes und teilt das Kantonsgebiet in Beratungsregionen
 ein.
 
-17
-
-421.010
 8. Schlussbestimmungen
 Art. 74
 Aufhebung bisherigen Rechts
@@ -833,7 +825,12 @@ Verordnung über die Fort- und Weiterbildung von Lehrpersonen der Volksschule un
 o)
 Verordnung über die Schulaufsicht im Kanton Graubünden vom 27. Oktober
 1998;
+
+17
+
+421.010
 p)
+
 Verordnung über die Versicherungsleistungen für die Schülerinnen und Schüler und für die Lehrpersonen vom 20. Mai 1975;
 q)
 Verordnung über die sprachliche Förderung fremdsprachiger Kinder in den
@@ -864,6 +861,18 @@ Beschluss
 30.06.2015
 30.06.2015
 30.06.2015
+11.06.2018
+11.06.2018
+11.06.2018
+11.06.2018
+11.06.2018
+11.06.2018
+11.06.2018
+11.06.2018
+11.06.2018
+11.06.2018
+11.06.2018
+11.06.2018
 
 Inkrafttreten
 01.08.2013
@@ -876,6 +885,18 @@ Inkrafttreten
 01.01.2016
 01.01.2016
 01.01.2016
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
 
 Element
 Erlass
@@ -888,6 +909,18 @@ Art. 71
 Art. 71 Abs. 1
 Art. 71 Abs. 2
 Art. 71 Abs. 3
+Art. 26 Abs. 1
+Art. 26 Abs. 2
+Art. 27 Abs. 1
+Art. 27 Abs. 2
+Art. 27 Abs. 3
+Art. 27 Abs. 4
+Art. 27 Abs. 5
+Art. 58 Abs. 1
+Art. 58 Abs. 1, a)
+Art. 58 Abs. 1, b)
+Art. 58 Abs. 1, c)
+Art. 69 Abs. 1, a)
 
 Änderung
 Erstfassung
@@ -900,6 +933,18 @@ Titel geändert
 geändert
 eingefügt
 eingefügt
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
 
 AGS Fundstelle
 2014-037
@@ -911,6 +956,18 @@ AGS Fundstelle
 2015-021
 2015-021
 2015-021
+2018-007
+2018-007
+2018-007
+2018-007
+2018-007
+2018-007
+2018-007
+2018-007
+2018-007
+2018-007
+2018-007
+2018-007
 
 19
 
@@ -919,10 +976,22 @@ AGS Fundstelle
 Änderungstabelle - Nach Artikel
 Element
 Erlass
+Art. 26 Abs. 1
+Art. 26 Abs. 2
+Art. 27 Abs. 1
+Art. 27 Abs. 2
+Art. 27 Abs. 3
+Art. 27 Abs. 4
+Art. 27 Abs. 5
 Art. 34 Abs. 1
+Art. 58 Abs. 1
+Art. 58 Abs. 1, a)
+Art. 58 Abs. 1, b)
+Art. 58 Abs. 1, c)
 Art. 62
 Art. 63 Abs. 2
 Art. 66 Abs. 1
+Art. 69 Abs. 1, a)
 Art. 69 Abs. 2
 Art. 71
 Art. 71 Abs. 1
@@ -933,10 +1002,22 @@ Art. 71 Abs. 3
 
 Beschluss
 25.09.2012
+11.06.2018
+11.06.2018
+11.06.2018
+11.06.2018
+11.06.2018
+11.06.2018
+11.06.2018
 16.12.2014
+11.06.2018
+11.06.2018
+11.06.2018
+11.06.2018
 30.06.2015
 30.06.2015
 30.06.2015
+11.06.2018
 30.06.2015
 30.06.2015
 30.06.2015
@@ -945,10 +1026,22 @@ Beschluss
 
 Inkrafttreten
 01.08.2013
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
 01.01.2015
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
 01.01.2016
 01.01.2016
 01.01.2016
+01.08.2018
 01.01.2016
 01.01.2016
 01.01.2016
@@ -958,8 +1051,20 @@ Inkrafttreten
 Änderung
 Erstfassung
 geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
 aufgehoben
 eingefügt
+geändert
 geändert
 geändert
 Titel geändert
@@ -968,10 +1073,22 @@ eingefügt
 eingefügt
 
 AGS Fundstelle
+2018-007
+2018-007
+2018-007
+2018-007
+2018-007
+2018-007
+2018-007
 2014-037
+2018-007
+2018-007
+2018-007
+2018-007
 2015-021
 2015-021
 2015-021
+2018-007
 2015-021
 2015-021
 2015-021
