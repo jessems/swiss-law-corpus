@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "IV B/4/8"
 title: "Verordnung über die Promotion an der Fachmittelschule"
 lang: "de"
-version: "2014-09-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/IV%20B/4/8/versions/1697/show_as_json"
+version: "2018-08-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/IV%20B/4/8/versions/1952/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6965"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ IV B/4/8
 
 Verordnung über die Promotion an der Fachmittelschule \*
 
-Vom 07.05.2002 (Stand 01.09.2014)
+Vom 07.05.2002 (Stand 01.08.2018)
 
 Der Regierungsrat,
 
@@ -51,7 +51,7 @@ verordnet:
 
 <sup>1</sup> Für die Promotion sind die folgenden Fächer massgebend: 1. Klasse: alle Grundlagenfächer; 2. Klasse: alle Grundlagenfächer und die obligatorischen berufsfeldbezogenen Fächer des gewählten Berufsfeldes.
 
-<sup>2</sup> Im Lernbereich «Sprachen/Kommunikation» muss entweder Italienisch oder Französisch als zweites promotionswirksames Fach neben Englisch gewählt werden.
+<sup>2</sup> … \*
 
 <sup>3</sup> Im Berufsfeld Erziehung werden die Noten des Instrumentalunterrichts in der Note der Musik mitberücksichtigt.
 
@@ -127,6 +127,7 @@ SBE VIII/5 265
 | 03.07.2014 | 01.09.2014 | Art. 13 | aufgehoben | SBE 2014 55 |
 | 03.07.2014 | 01.09.2014 | Art. 14 | aufgehoben | SBE 2014 55 |
 | 03.07.2014 | 01.09.2014 | Art. 15 Abs. 1 | geändert | SBE 2014 55 |
+| 29.08.2017 | 01.08.2018 | Art. 5 Abs. 2 | aufgehoben | SBE 2017 17 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -138,6 +139,7 @@ SBE VIII/5 265
 | Ingress | 03.07.2014 | 01.09.2014 | geändert | SBE 2014 55 |
 | Art. 1 | 22.06.2004 | 01.08.2004 | totalrevidiert | SBE IX/2 134 |
 | Art. 4 | 22.06.2004 | 01.08.2004 | totalrevidiert | SBE IX/2 134 |
+| Art. 5 Abs. 2 | 29.08.2017 | 01.08.2018 | aufgehoben | SBE 2017 17 |
 | Art. 7 Abs. 3 | 22.06.2004 | 01.08.2004 | geändert | SBE IX/2 134 |
 | Art. 11 | 22.06.2004 | 01.08.2004 | totalrevidiert | SBE IX/2 134 |
 | Art. 13 | 03.07.2014 | 01.09.2014 | aufgehoben | SBE 2014 55 |
