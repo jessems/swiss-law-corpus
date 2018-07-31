@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "320.112"
 title: "Verordnung über den Vollzug der eidgenössischen Epidemiengesetzgebung"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/6432/de"
+version: "2018-08-01"
+source: "https://www.lexfind.ch/tolv/193678/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1719"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 über den Vollzug der eidgenössischen
 Epidemiengesetzgebung (VV EpiG)
-Vom 28. Oktober 2015 (Stand 1. Januar 2017)
+Vom 28. Oktober 2015 (Stand 1. August 2018)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf Art. 75 des Bundesgesetzes über die Bekämpfung übertragbarer Krankheiten des Menschen (Epidemiengesetz, EpG) vom 28. September 2012 1), Art. 102
@@ -36,8 +36,8 @@ b)
 die Kantonsapothekerin oder den Kantonsapotheker,
 c)
 die Kantonstierärztin oder den Kantonstierarzt,
-d)
-die Kantonschemikerin oder den Kantonschemiker.
+d) * die Kantonschemikerin oder den Kantonschemiker,
+e) * die Schulärztinnen und -ärzte.
 3
 Die Gemeinden übernehmen die ihnen durch diese Verordnung zugewiesenen Aufgaben.
 
@@ -48,7 +48,7 @@ SR 818.101
 SR 818.101.1
 
 * Änderungstabellen am Schluss des Erlasses
-AGS 2015/6-20
+2015/6-20
 
 1
 
@@ -127,37 +127,57 @@ Grünenfelder
 Änderungstabelle - Nach Beschluss
 Beschluss
 02.11.2016
+03.05.2017
+03.05.2017
 
 4
 
 Inkrafttreten
 01.01.2017
+01.08.2018
+01.08.2018
 
 Element
 § 2 Abs. 2, lit. a)
+§ 2 Abs. 2, lit. d)
+§ 2 Abs. 2, lit. e)
 
 Änderung
 geändert
+geändert
+eingefügt
 
 AGS Fundstelle
-AGS 2016/7-37
+2016/7-37
+2017/8-03
+2017/8-03
 
 320.112
 
 Änderungstabelle - Nach Paragraph
 Element
 § 2 Abs. 2, lit. a)
+§ 2 Abs. 2, lit. d)
+§ 2 Abs. 2, lit. e)
 
 Beschluss
 02.11.2016
+03.05.2017
+03.05.2017
 
 Inkrafttreten
 01.01.2017
+01.08.2018
+01.08.2018
 
 Änderung
 geändert
+geändert
+eingefügt
 
 AGS Fundstelle
-AGS 2016/7-37
+2016/7-37
+2017/8-03
+2017/8-03
 
 5
