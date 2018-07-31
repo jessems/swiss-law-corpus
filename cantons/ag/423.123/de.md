@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "423.123"
 title: "Verordnung über die Mittelschule"
 lang: "de"
-version: "2017-08-01"
-source: "https://www.lexfind.ch/tolv/6490/de"
+version: "2018-08-01"
+source: "https://www.lexfind.ch/tolv/6502/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1738"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Verordnung
 über die Mittelschule (Mittelschulverordnung)
-Vom 3. Juni 2015 (Stand 1. August 2017)
+Vom 3. Juni 2015 (Stand 1. August 2018)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf § 24 Abs. 2 des Gesetzes über die Berufs- und Weiterbildung (GBW)
@@ -65,9 +65,9 @@ die Handels- und die Informatikmittelschule an der Alten Kantonsschule Aarau und
 c)
 die Fachmittelschule mit den Berufsfeldern Erziehung und Gestaltung, Gesundheit, Soziale Arbeit und Kommunikation sowie mit den Fachmaturitätslehrgängen Pädagogik, Gesundheit, Soziale Arbeit, Kommunikation und Gestaltung an der Neuen Kantonsschule Aarau und an der Kantonsschule Wettingen. An der Fachmittelschule Wohlen werden die vorerwähnten Berufsfelder und Fachmaturitätslehrgänge mit Ausnahme des Berufsfelds und des
 Fachmaturitätslehrgangs Kommunikation geführt.
+
 § 2
 Anhänge und Ressourcenzuteilung
-1
 Die Anhänge regeln die Stundentafeln sowie die dazugehörigen Bestimmungen
 zum betrieblichen Praxisaufenthalt (Langzeitpraktikum) und die Lehrpläne.
 2
@@ -75,6 +75,7 @@ Das Departement Bildung, Kultur und Sport (BKS) teilt den Schulen die verfügbar
 3
 Die Kantonsschulen können im Rahmen der bewilligten Kredite zweisprachige
 Maturitätslehrgänge mit International Baccalaureate (IB) Diploma Programme anbieten.
+1
 
 2. Schülerinnen und Schüler der Mittelschulen
 § 3
@@ -90,17 +91,47 @@ Die Schülerinnen und Schüler sind verpflichtet, den Unterricht in den obligato
 2
 Die Schulleitung kann die Teilnahme an Veranstaltungen im Zusammenhang mit
 dem Unterricht für obligatorisch erklären.
-§ 5
-Dispensation vom Unterricht
-Die Schulleitung entscheidet über Gesuche betreffend Dispensation vom Besuch
-einzelner Fächer.
-2
-Soll eine Dispensation aus gesundheitlichen Gründen erfolgen, kann die Schulärztin beziehungsweise der Schularzt beigezogen werden.
-1
 
 2
 
 423.123
+
+§ 4a * Angebote zur Begabtenförderung
+Die Mittelschulen bieten Schülerinnen und Schülern im Rahmen der Begabtenförderung die Möglichkeit, sich selbständig oder in kleinen Gruppen intensiv mit einem
+Fachgebiet auseinander zu setzen. Es handelt sich namentlich um folgende Angebote:
+a)
+Teilnahme an Workshops und Wettbewerbsvorbereitungen,
+b)
+Teilnahme an anspruchsvollen, individuellen Projekten,
+c)
+Teilnahme an Veranstaltungen der universitären Hochschulen.
+2
+Leistungsfähigen und -willigen Schülerinnen und Schülern kann das Überspringen
+einer Klasse gestattet werden.
+1
+
+§ 4b * Teilnahmevoraussetzungen und Entscheid
+1
+An den Angeboten der Begabtenförderung können Schülerinnen und Schüler teilnehmen,
+a)
+deren kognitive Leistungsfähigkeit dokumentiert ist,
+b)
+die über Leistungswillen verfügen,
+c)
+welche die von der Schule festgelegten Anforderungskriterien zum Besuch
+des gewünschten Angebots erfüllen und
+d)
+die über eine Empfehlung einer ihrer Lehrpersonen verfügen.
+2
+Die Schulleitung entscheidet über die Teilnahme an einem Angebot oder über das
+Überspringen einer Klasse und eröffnet den Entscheid.
+§ 5
+Dispensation vom Unterricht
+1
+Die Schulleitung entscheidet über Gesuche betreffend Dispensation vom Besuch
+einzelner Fächer.
+2
+Soll eine Dispensation aus gesundheitlichen Gründen erfolgen, kann die Schulärztin beziehungsweise der Schularzt beigezogen werden.
 § 6
 Absenzen und Urlaub
 Das Absenzen- und Urlaubswesen ist in der von der Schulleitung zu erlassenden
@@ -109,10 +140,18 @@ Schulordnung geregelt.
 
 § 7
 Schulfreie Tage
-1
 In Bezug auf die schulfreien Tage ist § 9 Abs. 1 der Verordnung über die Volksschule vom 27. Juni 2012 1) anwendbar.
 2
 Die Schulleitung entscheidet über allfällige zusätzliche schulfreie Tage.
+1
+
+1)
+
+SAR 421.313
+
+3
+
+423.123
 § 8
 Einhaltung der Schulordnung
 Die Schülerinnen und Schüler haben die Schulordnung zu befolgen.
@@ -148,13 +187,6 @@ Schulleitung wenden.
 2
 Die einzelnen Abteilungen haben das Recht, die Einberufung einer Abteilungskonferenz zu beantragen und vor dieser ihr Anliegen zu vertreten.
 
-1)
-
-SAR 421.313
-
-3
-
-423.123
 3. Aufnahme
 3.1. Allgemeines
 § 12
@@ -163,6 +195,9 @@ Altersgrenze
 Schülerinnen und Schüler werden bis zum vollendeten 18. Altersjahr in eine
 1. Klasse einer Mittelschule aufgenommen.
 
+4
+
+423.123
 3.2. Prüfungsfreie Aufnahme in die 1. Klasse aller Schultypen
 § 13
 Anmeldung
@@ -183,30 +218,29 @@ Notendurchschnitt am Ende der Abschlussklasse der Bezirksschule nicht erreicht,
 wird provisorisch in die 1. Klasse des Gymnasiums aufgenommen.
 § 15
 
-Aufnahme in die 1. Klasse der Handels-, Informatik- oder Fachmittelschule
+Aufnahme in die 1. Klasse der Handels-, Informatik- oder
+Fachmittelschule
 1
 Wer am Ende der Abschlussklasse der Bezirks- beziehungsweise Sekundarschule
 in den Fächern und nach Berechnung gemäss Anhang 23 beziehungsweise 25 einen
 arithmetisch auf eine Dezimalstelle gerundeten Notendurchschnitt von mindestens
 4,4 beziehungsweise 5,3 erzielt hat, wird definitiv in die 1. Klasse der Handels-,
 Informatik- oder Fachmittelschule aufgenommen.
-
-4
-
-423.123
 2
-
 Wer am Ende des 1. Semesters der Abschlussklasse der Bezirks- beziehungsweise
 Sekundarschule in den Fächern und nach Berechnung gemäss Anhang 24 beziehungsweise 26 einen arithmetisch auf eine Dezimalstelle gerundeten Notendurchschnitt von mindestens 4,4 beziehungsweise 5,3 erzielt hat und diesen Notendurchschnitt am Ende der Abschlussklasse der Bezirks- beziehungsweise Sekundarschule
 nicht erreicht, wird provisorisch in die 1. Klasse der Handels-, Informatik- oder
 Fachmittelschule aufgenommen.
 § 16
 Gültigkeit
-1
 Die Notendurchschnitte gemäss den §§ 14 und 15 berechtigen zum einmaligen
 Übertritt an eine entsprechende Mittelschule auf Beginn eines der beiden Schuljahre,
 die im Anschluss an die Abschlussklasse der Bezirks- oder Sekundarschule folgen.
+1
 
+5
+
+423.123
 3.3. Aufnahme in die 1. Klasse aller Schultypen mittels
 Aufnahmeprüfung
 § 17
@@ -235,12 +269,9 @@ Prüfungstermine und -orte
 1
 Das BKS legt die Prüfungstermine und -orte auf Vorschlag der Rektorenkonferenz
 fest und schreibt diese öffentlich aus.
-
-5
-
-423.123
 § 20
 Anforderungsprofil der jeweiligen Aufnahmeprüfung und Wegleitung
+1
 Die jeweilige Aufnahmeprüfung orientiert sich am Anforderungsprofil des aufnehmenden Schultyps.
 2
 Die Gymnasien verfassen eine einheitliche Prüfungswegleitung hinsichtlich des
@@ -248,17 +279,17 @@ Erstellungs-, Validierungs- sowie Auswertungsverfahrens und unterbreiten diese
 dem BKS zur Genehmigung.
 3
 Die Handels-, Informatik- und Fachmittelschulen verfassen eine einheitliche Prüfungswegleitung hinsichtlich des Erstellungs-, Validierungs- sowie Auswertungsverfahrens und unterbreiten diese dem BKS zur Genehmigung.
-1
-
 § 21
 Prüfungsfächer
+1
 An den Aufnahmeprüfungen werden die Fächer Deutsch, Französisch, Englisch
 und Mathematik schriftlich geprüft.
-1
 
+6
+
+423.123
 § 22
 Bestehensnorm
-1
 Der Durchschnitt der Prüfungsnoten in Englisch und Französisch ergibt die Fachnote Fremdsprachen.
 2
 Die jeweilige Aufnahmeprüfung ist bestanden, wenn
@@ -269,6 +300,8 @@ von den drei Fachnoten nicht mehr als eine Note unter 4 erzielt wurde.
 3
 Die Noten in sämtlichen Prüfungsfächern und die Fachnote Fremdsprachen werden
 auf halbe Noten gerundet. Der Durchschnitt der drei Fachnoten wird auf eine Dezimalstelle gerundet.
+1
+
 § 23
 Aufnahme und Wiederholung der Aufnahmeprüfung
 1
@@ -282,14 +315,13 @@ Gültigkeit
 1
 Eine bestandene Aufnahmeprüfung berechtigt zum einmaligen Eintritt in den entsprechenden Schultyp auf Beginn eines der beiden auf die Prüfung folgenden Schuljahre.
 § 25
-Unredliche Handlungen
+Verstösse gegen die Prüfungsordnung *
 1
-Die Schulleitung erklärt die ganze Aufnahmeprüfung für ungültig und nicht bestanden, wenn unredliche Handlungen begangen werden, insbesondere wenn unerlaubte Hilfsmittel verwendet werden.
-6
-
-423.123
+Die Schulleitung erklärt die ganze Aufnahmeprüfung für ungültig, wenn unredliche Handlungen begangen, insbesondere wenn unerlaubte Hilfsmittel mitgeführt
+werden, sowie bei unentschuldigtem Nichterscheinen zu einer der Prüfungen. Die
+Kandidatinnen und Kandidaten sind vor Beginn der Abschlussprüfung von der
+Schulleitung darauf aufmerksam zu machen. *
 2
-
 Die Aufnahmeprüfung kann am nächsten Prüfungstermin wiederholt werden, sofern es sich bei der für ungültig erklärten Prüfung um den ersten Versuch gehandelt
 hat.
 
@@ -300,7 +332,12 @@ Aufnahme in die 1. Klasse aller Schultypen
 Wer die Abschlussklasse der Bezirks- oder Sekundarschule besucht hat, jedoch aus
 wichtigem Grund den für die Aufnahme an eine Mittelschule erforderlichen Notendurchschnitt gemäss den §§ 14 und 15 nicht erzielt hat, kann auf Gesuch hin in eine
 1. Klasse einer Mittelschule aufgenommen werden.
+
+7
+
+423.123
 2
+
 Das Gesuch muss bei der Schulleitung derjenigen Mittelschule eingereicht werden,
 an der die Aufnahme erfolgen soll. Dem Gesuch sind beizulegen:
 a)
@@ -317,6 +354,7 @@ Bei Schülerinnen und Schülern, die sich an einer ausserkantonalen Mittelschule
 anmelden möchten, entscheidet das BKS, ob sie die Voraussetzungen für eine provisorische Aufnahme in eine Mittelschule gemäss den Absätzen 1 und 2 erfüllen.
 § 27
 Vorzeitige Aufnahme in die 1. Klasse des Gymnasiums
+1
 Sehr leistungsfähige Schülerinnen und Schüler der Bezirksschule können auf Gesuch der Eltern vorzeitig in die 1. Klasse des Gymnasiums aufgenommen werden.
 2
 Über die provisorische Aufnahme der Gesuchstellerin oder des Gesuchstellers
@@ -324,7 +362,6 @@ entscheidet die Schulleitung und eröffnet den Entscheid.
 3
 Bei Schülerinnen und Schüler, die sich an einer ausserkantonalen Mittelschule
 anmelden möchten, entscheidet das BKS, ob sie die Voraussetzungen für eine provisorische Aufnahme in ein Gymnasium gemäss Absatz 1 erfüllen.
-1
 
 3.5. Aufnahme in Speziallehrgänge am Gymnasium
 § 28
@@ -333,12 +370,7 @@ Aufnahme in zweisprachige Lehrgänge
 Schülerinnen und Schüler, die in die 1. Klasse des Gymnasiums eintreten, können
 im Rahmen der verfügbaren Plätze in einen zweisprachigen Lehrgang aufgenommen
 werden.
-
-7
-
-423.123
 2
-
 Übersteigen an einer Schule die Anmeldungen die Anzahl Plätze, entscheidet die
 Schulleitung über die Aufnahme nach Massgabe der Leistungen im Zeugnis der
 Abschlussklasse der Bezirksschule oder in der Aufnahmeprüfung und aufgrund
@@ -351,7 +383,12 @@ Aufnahme in das zweisprachige IB Diploma Programme
 1
 Schülerinnen und Schüler, die bereits einen zweisprachigen Lehrgang besuchen,
 können im Rahmen der verfügbaren Plätze zu Beginn der 3. Klasse in das IB Diploma Programme aufgenommen werden.
+
+8
+
+423.123
 2
+
 Über die Aufnahme entscheidet die Schulleitung nach Massgabe der Leistungen in
 den Promotionsfächern im Zeugnis der 1. Klasse und aufgrund eines Motivationsgesprächs.
 3
@@ -361,9 +398,10 @@ Wer am Ende der 3. Klasse die erforderlichen Leistungen für den weiteren Besuch
 des IB Diploma Programmes nicht erfüllt, wird einer anderen Abteilung zugeteilt.
 § 30
 Aufnahme in den Lehrgang für Spitzensportlerinnen und -sportler
-Schülerinnen und Schüler, die in die 1. Klasse des Gymnasiums eintreten, können
-im Rahmen der verfügbaren Plätze den Lehrgang für Spitzensportlerinnen und sportler absolvieren, sofern sie die Eignungsabklärung erfolgreich durchlaufen.
 1
+Schülerinnen und Schüler, die in die 1. Klasse des Gymnasiums eintreten, können
+im Rahmen der verfügbaren Plätze den Lehrgang für Spitzensportlerinnen und
+-sportler absolvieren, sofern sie die Eignungsabklärung erfolgreich durchlaufen.
 
 3.6. Aufnahme ins Hospitium und Übertritt ins Definitivum
 § 31
@@ -378,9 +416,6 @@ Hospitantinnen und Hospitanten können nach Ablauf ihres Hospitiums als Schüler
 3
 Die Schulleitung entscheidet über die jeweilige Aufnahme und eröffnet den Entscheid.
 
-8
-
-423.123
 3.7. Aufnahme und Übertritt im Laufe des Lehrgangs
 § 32
 Aufnahme von Schülerinnen und Schülern im Laufe des Lehrgangs
@@ -391,20 +426,33 @@ Schülerinnen und Schüler, die gestützt auf § 4 Abs. 3 des Mittelschuldekrets
 
 § 33
 
-Übertritt vom Gymnasium in die Handels-, Informatik- oder Fachmittelschule
+Übertritt vom Gymnasium in die Handels-, Informatik- oder
+Fachmittelschule
 1
 Schülerinnen und Schüler, die ins Gymnasium aufgenommen wurden und im Laufe des ersten Schuljahrs austreten, sind berechtigt, in die Handels-, Informatik- oder
 Fachmittelschule überzutreten.
+
+9
+
+423.123
 2
+
 Die austretenden Schülerinnen und Schüler werden definitiv in die Handels-, Informatik- oder Fachmittelschule aufgenommen.
 
 3.8. Aufnahme in Fachmaturitätslehrgänge
 § 34
 Aufnahme in den Fachmaturitätslehrgang Pädagogik
-In den Fachmaturitätslehrgang Pädagogik wird aufgenommen, wer den Fachmittelschulausweis im Berufsfeld Erziehung beziehungsweise Pädagogik und Gestaltung
-oder wer den Fachmittelschulausweis in einem anderen Berufsfeld erworben hat und
+Wer den Fachmittelschulausweis im Berufsfeld Erziehung und Gestaltung erworben hat, wird in den Fachmaturitätslehrgang Pädagogik aufgenommen. *
+2
+Wer den Fachmittelschulausweis in einem anderen Berufsfeld erworben hat, muss
 während zwei Jahren Psychologie/Pädagogik als berufsfeldbezogenes Fach oder
-Freifach und mindestens ein Jahr Instrumentalunterricht als Freifach besucht hat.
+Freifach belegt haben sowie entweder *
+a)
+Musik als Grundlagenfach und mindestens ein Jahr Bildnerisches Gestalten
+als Freifach oder
+b)
+Bildnerisches Gestalten als Grundlagenfach und mindestens ein Jahr Instrumentalunterricht oder Musik als Freifach
+besucht haben, um in den Fachmaturitätslehrgang Pädagogik aufgenommen zu werden.
 1
 
 § 35
@@ -416,19 +464,19 @@ einem anderen Berufsfeld erworben hat und während zwei Jahren Psychologie/Päda
 Schülerinnen und Schüler, die das Praktikum, das Einführungs- und das Vertiefungsmodul des Fachmaturitätslehrgangs im Rahmen des Bildungsgangs Pflegefachfrau/Pflegefachmann HF oder Fachfrau/Fachmann Operationstechnik HF an der
 Höheren Fachschule Gesundheit und Soziales Aarau absolvieren, müssen einen
 Fachmittelschulausweis besitzen und das Zulassungsverfahren zu einem der vorerwähnten Bildungsgänge erfolgreich durchlaufen haben, um in den Fachmaturitätslehrgang aufgenommen zu werden.
-
-9
-
-423.123
 § 36
 Aufnahme in den Fachmaturitätslehrgang Soziale Arbeit
+1
 In den Fachmaturitätslehrgang Soziale Arbeit wird aufgenommen, wer den Fachmittelschulausweis im Berufsfeld Soziale Arbeit oder wer den Fachmittelschulausweis in einem anderen Berufsfeld erworben hat und während zwei Jahren Psychologie/Pädagogik als berufsfeldbezogenes Fach oder Freifach besucht und die selbständige Arbeit im Bereich Sozialwissenschaften absolviert hat.
+
+10
+
+423.123
 2
+
 Schülerinnen und Schüler, die das Praktikum, das Einführungs- und das Vertiefungsmodul des Fachmaturitätslehrgangs im Rahmen des Bildungsgangs Sozialpädagogin/Sozialpädagoge HF an der Höheren Fachschule Gesundheit und Soziales
 Aarau absolvieren, müssen einen Fachmittelschulausweis besitzen und das Zulassungsverfahren zum vorerwähnten Bildungsgang erfolgreich durchlaufen haben, um
 in den Fachmaturitätslehrgang aufgenommen zu werden.
-1
-
 § 37
 Aufnahme in den Fachmaturitätslehrgang Kommunikation
 1
@@ -452,14 +500,14 @@ Abteilung und der Schülerinnen und Schüler, den Kontakt zu den Eltern und dere
 Beratung sowie organisatorische und administrative Arbeiten.
 § 40
 Weitere Mitarbeitende
-1
 Für die Verwaltung und den Betrieb verfügt die Schule über administrative und
 technische Mitarbeitende. Sie sind der Rektorin beziehungsweise dem Rektor unterstellt.
 2
 Die Rektorin beziehungsweise der Rektor erlässt Pflichtenhefte für die Aufgaben
 und Pflichten dieser Mitarbeitenden.
+1
 
-10
+11
 
 423.123
 5. Lehrpersonenkonferenz
@@ -503,7 +551,7 @@ Die Abteilungskonferenz hat den Unterricht der Abteilung in den verschiedenen
 Fächern abzustimmen und erzieherische Fragen zu behandeln.
 3
 Sie behandelt im Übrigen die ihr von der Schulleitung vorgelegten Geschäfte.
-11
+12
 
 423.123
 5.4. Promotionskonferenz
@@ -548,7 +596,7 @@ Konferenztermine
 Alle Konferenzen mit Ausnahme der Promotionskonferenz finden ausserhalb der
 Unterrichtszeit statt.
 
-12
+13
 
 423.123
 6. Organe der einzelnen Schule
@@ -594,7 +642,7 @@ Planungen, Ergebnisse, Problemstellungen und Massnahmen informiert.
 Sie kann dem BKS in allen mit der Schule zusammenhängenden Fragen Anträge
 zur Prüfung unterbreiten.
 
-13
+14
 
 423.123
 7. Schulübergreifende Organe
@@ -612,7 +660,6 @@ Eine Vertreterin beziehungsweise ein Vertreter des BKS hat Einsitz in der Rektor
 
 § 53
 Aufgaben und Befugnisse
-1
 Neben den der Rektorenkonferenz in § 46 des Mittelschuldekrets übertragenen
 Aufgaben und Befugnissen ist sie insbesondere zuständig für die
 a)
@@ -626,6 +673,7 @@ Mitarbeit an den Schwerpunkten der Qualitätsentwicklung für alle Schulen.
 2
 Die Rektorenkonferenz nimmt Stellung zu wichtigen bildungspolitischen Fragen
 der Sekundarstufe II.
+1
 
 7.2. Kantonale Mittelschulkommission
 § 54
@@ -635,7 +683,7 @@ ihrem Präsidenten zu einer Sitzung einberufen, wenn es die Geschäfte erfordern
 auf Begehren aus dem Kreis ihrer Mitglieder.
 1
 
-14
+15
 
 423.123
 
@@ -659,7 +707,8 @@ die Behandlung der ihr vom BKS zugewiesenen Geschäfte.
 2
 …*
 3
-Für Schülerinnen und Schüler, die den Lehrgang für Spitzensportlerinnen und sportler besuchen und ihre Maturitätsprüfung bis und mit dem Jahr 2017 ablegen,
+Für Schülerinnen und Schüler, die den Lehrgang für Spitzensportlerinnen und
+-sportler besuchen und ihre Maturitätsprüfung bis und mit dem Jahr 2017 ablegen,
 gilt die Stundentafel gemäss Anhang 3.
 4
 Für Schülerinnen und Schüler, die den Lehrgang an der Handelsmittelschule vor
@@ -679,17 +728,29 @@ Spitzensportler vor dem Schuljahr 2016/17 begonnen haben und ihre Maturitätspr�
 9
 Für Repetentinnen und Repetenten, die nur den Grundkurs Informatik besuchen
 mussten, ist der Besuch des Fachs Informatik in der 2. Klasse freiwillig. *
+10
+Für Schülerinnen und Schüler, die den Lehrgang an der Fachmittelschule im Bereich Erziehung und Gestaltung im Schuljahr 2017/18 begonnen haben, gelten die
+Stundentafel gemäss Anhang 15 und hinsichtlich der Aufnahme in den Fachmaturitätslehrgang Pädagogik die Bestimmung des bisherigen Rechts, sofern sie dies wünschen. *
+10bis
+Für Schülerinnen und Schüler, die den Lehrgang an der Fachmittelschule vor
+dem Schuljahr 2018/19 begonnen haben, gelten die Stundentafel gemäss Anhang 15
+und hinsichtlich der Aufnahme in den Fachmaturitätslehrgang Pädagogik die Bestimmung des bisherigen Rechts. *
 1
 
-15
+16
 
 423.123
+11
 
+Für Schülerinnen und Schüler, die den Lehrgang an der Handelsmittelschule im
+Schuljahr 2015/16 begonnen haben, gilt der Lehrplan gemäss Anhang 12a. *
+12
+Für Schülerinnen und Schüler, die den Lehrgang an der Informatikmittelschule im
+Schuljahr 2015/16 begonnen haben, gilt der Lehrplan gemäss Anhang 14a. *
 § 57
 Inkrafttreten
-Diese Verordnung tritt am 1. Juli 2016 in Kraft.
-
 1
+Diese Verordnung tritt am 1. Juli 2016 in Kraft.
 
 Aarau, 3. Juni 2015
 
@@ -699,7 +760,7 @@ HOFMANN
 Staatsschreiber
 GRÜNENFELDER
 
-16
+17
 
 423.123
 
@@ -739,6 +800,24 @@ Beschluss
 03.05.2017
 03.05.2017
 03.05.2017
+28.02.2018
+28.02.2018
+09.05.2018
+09.05.2018
+09.05.2018
+09.05.2018
+09.05.2018
+09.05.2018
+09.05.2018
+09.05.2018
+09.05.2018
+09.05.2018
+09.05.2018
+09.05.2018
+09.05.2018
+09.05.2018
+
+18
 
 Inkrafttreten
 01.08.2016
@@ -775,6 +854,22 @@ Inkrafttreten
 01.08.2017
 01.08.2017
 01.08.2017
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
 
 Element
 § 56 Abs. 6
@@ -811,6 +906,22 @@ Anhang 23
 Anhang 24
 Anhang 25
 Anhang 26
+§ 4a
+§ 4b
+§ 25
+§ 25 Abs. 1
+§ 34 Abs. 1
+§ 34 Abs. 2
+§ 56 Abs. 10
+§ 56 Abs. 10bis
+§ 56 Abs. 11
+§ 56 Abs. 12
+Anhang 12a
+Anhang 12b
+Anhang 14a
+Anhang 14b
+Anhang 15
+Anhang 15a
 
 Änderung
 eingefügt
@@ -847,6 +958,22 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
+eingefügt
+eingefügt
+Titel geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+Inhalt geändert
+eingefügt
+Inhalt geändert
+eingefügt
+Inhalt geändert
+eingefügt
 
 AGS Fundstelle
 AGS 2016/3-3
@@ -883,19 +1010,43 @@ AGS 2017/5-21
 AGS 2017/5-21
 AGS 2017/5-21
 AGS 2017/5-21
-
-17
+AGS 2018/4-13
+AGS 2018/4-13
+AGS 2018/4-18
+AGS 2018/4-18
+AGS 2018/4-19
+AGS 2018/4-19
+AGS 2018/4-19
+AGS 2018/4-19
+AGS 2018/4-18
+AGS 2018/4-18
+AGS 2018/4-18
+AGS 2018/4-18
+AGS 2018/4-18
+AGS 2018/4-18
+AGS 2018/4-19
+AGS 2018/4-19
 
 423.123
 
 Änderungstabelle - Nach Paragraph
 Element
+§ 4a
+§ 4b
+§ 25
+§ 25 Abs. 1
+§ 34 Abs. 1
+§ 34 Abs. 2
 § 56 Abs. 1
 § 56 Abs. 2
 § 56 Abs. 6
 § 56 Abs. 7
 § 56 Abs. 8
 § 56 Abs. 9
+§ 56 Abs. 10
+§ 56 Abs. 10bis
+§ 56 Abs. 11
+§ 56 Abs. 12
 Anhang 01
 Anhang 01a
 Anhang 01a
@@ -915,25 +1066,39 @@ Anhang 10
 Anhang 11
 Anhang 11a
 Anhang 12a
+Anhang 12a
+Anhang 12b
 Anhang 13
 Anhang 13a
 Anhang 14a
+Anhang 14a
+Anhang 14b
 Anhang 15
+Anhang 15
+Anhang 15a
 Anhang 17
 Anhang 23
 Anhang 24
 Anhang 25
 Anhang 26
 
-18
-
 Beschluss
+28.02.2018
+28.02.2018
+09.05.2018
+09.05.2018
+09.05.2018
+09.05.2018
 03.05.2017
 03.05.2017
 28.10.2015
 28.10.2015
 28.10.2015
 28.10.2015
+09.05.2018
+09.05.2018
+09.05.2018
+09.05.2018
 03.05.2017
 28.10.2015
 03.05.2017
@@ -953,10 +1118,16 @@ Beschluss
 09.12.2015
 09.12.2015
 28.10.2015
+09.05.2018
+09.05.2018
 09.12.2015
 09.12.2015
 28.10.2015
+09.05.2018
+09.05.2018
 03.05.2017
+09.05.2018
+09.05.2018
 03.05.2017
 03.05.2017
 03.05.2017
@@ -964,12 +1135,22 @@ Beschluss
 03.05.2017
 
 Inkrafttreten
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
 01.08.2017
 01.08.2017
 01.08.2016
 01.08.2016
 01.08.2016
 01.08.2016
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
 01.08.2017
 01.08.2016
 01.08.2017
@@ -989,10 +1170,16 @@ Inkrafttreten
 01.08.2016
 01.08.2016
 01.08.2016
+01.08.2018
+01.08.2018
 01.08.2016
 01.08.2016
 01.08.2016
+01.08.2018
+01.08.2018
 01.08.2017
+01.08.2018
+01.08.2018
 01.08.2017
 01.08.2017
 01.08.2017
@@ -1000,12 +1187,22 @@ Inkrafttreten
 01.08.2017
 
 Änderung
+eingefügt
+eingefügt
+Titel geändert
+geändert
+geändert
+eingefügt
 aufgehoben
 aufgehoben
 eingefügt
 eingefügt
 eingefügt
 eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
 aufgehoben
 Inhalt geändert
 Inhalt geändert
@@ -1026,9 +1223,15 @@ Inhalt geändert
 Inhalt geändert
 eingefügt
 Inhalt geändert
+eingefügt
+Inhalt geändert
 Inhalt geändert
 eingefügt
 Inhalt geändert
+eingefügt
+Inhalt geändert
+Inhalt geändert
+eingefügt
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -1036,12 +1239,22 @@ Inhalt geändert
 Inhalt geändert
 
 AGS Fundstelle
+AGS 2018/4-13
+AGS 2018/4-13
+AGS 2018/4-18
+AGS 2018/4-18
+AGS 2018/4-19
+AGS 2018/4-19
 AGS 2017/5-21
 AGS 2017/5-21
 AGS 2016/3-3
 AGS 2016/3-3
 AGS 2016/3-3
 AGS 2016/3-3
+AGS 2018/4-19
+AGS 2018/4-19
+AGS 2018/4-18
+AGS 2018/4-18
 AGS 2017/5-21
 AGS 2016/3-3
 AGS 2017/5-21
@@ -1061,15 +1274,23 @@ AGS 2016/3-3
 AGS 2016/3-12
 AGS 2016/3-12
 AGS 2016/3-3
+AGS 2018/4-18
+AGS 2018/4-18
 AGS 2016/3-12
 AGS 2016/3-12
 AGS 2016/3-3
+AGS 2018/4-18
+AGS 2018/4-18
+AGS 2017/5-21
+AGS 2018/4-19
+AGS 2018/4-19
 AGS 2017/5-21
 AGS 2017/5-21
 AGS 2017/5-21
 AGS 2017/5-21
 AGS 2017/5-21
-AGS 2017/5-21
+
+19
 
 423.123
 
@@ -158753,10 +158974,9 @@ Anhang 12a
 LEHRPLAN
 WIRTSCHAFTSMITTELSCHULE
 (HANDELSMITTELSCHULE)
-Lehrgang ab Eintritt Schuljahr 2015/16
-(Stand 1. August 2016)
 
 Anhang 12a zur Verordnung über die Mittelschule (Mittelschulverordnung) vom 3. Juni 2015 (SAR 423.123)
+Dieser Anhang gilt für diejenigen Schülerinnen und Schüler, die den Lehrgang im Schuljahr 2015/16 begonnen haben.
 
 423.123
 
@@ -190232,6 +190452,31839 @@ halbe oder ganze Note gerundet.
 
 Seite 291
 
+Anhang 12b
+
+423.123
+
+LEHRPLAN
+WIRTSCHAFTSMITTELSCHULE
+(HANDELSMITTELSCHULE)
+
+Aarau und Baden
+Version Dez. 2017
+
+Anhang 12b zur Verordnung über die Mittelschule (Mittelschulverordnung) vom 3. Juni 2015 (SAR 423.123)
+
+Inhaltsverzeichnis
+Grundsätzliches zur Wirtschaftsmittelschule ...................................................................... 3
+
+Grundlagenfächer
+Deutsch ........................................................................................................................... 12
+Französisch ..................................................................................................................... 24
+Englisch .......................................................................................................................... 55
+Mathematik...................................................................................................................... 85
+
+Schwerpunktfächer
+Wirtschaft und Recht ....................................................................................................... 96
+Finanz- und Rechnungswesen ...................................................................................... 114
+
+Ergänzungsfächer
+Geschichte und Politik ................................................................................................... 132
+Technik und Umwelt ...................................................................................................... 144
+
+EFZ-Fächer
+Information / Kommunikation / Administration ................................................................ 150
+Projekte Vertiefen & Vernetzen ..................................................................................... 167
+Integrierte Praxisteile ..................................................................................................... 176
+
+Übrige Fächer
+Italienisch ...................................................................................................................... 189
+Spanisch ....................................................................................................................... 218
+Wirtschaftsgeografie ...................................................................................................... 228
+Naturwissenschaften ..................................................................................................... 234
+Wirtschaftspsychologie .................................................................................................. 244
+Physik ........................................................................................................................... 251
+Sport Aarau ................................................................................................................... 255
+Sport Baden .................................................................................................................. 267
+Überfachliche Kompetenzen ÜfK ................................................................................... 279
+IDAF / IDPA................................................................................................................... 292
+
+Seite 2
+
+Grundsätzliches zur Wirtschaftsmittelschule
+(Handelsmittelschule)
+1. Allgemeines
+Kaufmännische Handlungskompetenzen gepaart mit einem hohen Anteil an Allgemeinbildung sind eine wichtige Grundlage für den Einstieg in eine erfolgreiche Berufstätigkeit. Die
+Wirtschaftsmittelschule WMS bietet anerkannte Bildungsgänge auf der Sekundarstufe II an,
+die zu einem eidgenössischen Fähigkeitszeugnis als Kauffrau/Kaufmann und zu einer Berufsmaturität mit Ausrichtung Wirtschaft, Typ Wirtschaft führen.
+In den offiziellen Erlassen des Bundes und in der kantonalen Verordnung über die Handelsmittelschule wird der Schultyp als Handelsmittelschule (HMS) bezeichnet. Da sich im im
+Kanton Aargau die Bezeichnung Wirtschaftsmittelschule (WMS) durchgesetzt hat, wird diese
+im Folgenden als solche bezeichnet. Die Wirtschaftsmittelschule wird nebst den privat organisierten Handelsschulen im rechtlichen Bereich des Fähigkeitszeugnisses als Teil der schulisch organisierten Grundbildung (SOG) geführt, im Unterschied zur beruflich organisierten
+Grundbildung (BOG) des dualen Systems der kaufmännischen Lehre.
+Die Bildung in beruflicher Praxis ist in den Schulunterricht integriert und wird in ergänzenden
+betrieblichen Praxisaufenthalten vertieft. Eine vertiefte Allgemeinbildung verbunden mit einem direkten Bezug zur Arbeitswelt und zu Arbeitssituationen ist das Markenzeichen der
+Wirtschaftsmittelschule. Innerhalb des schweizerischen Bildungssystems nimmt die Wirtschaftsmittelschule damit die Aufgaben einer Berufsfachschule, einer Institution für die Bildung in beruflicher Praxis und einer Berufsmaturitätsschule gleichzeitig wahr.
+Absolventinnen und Absolventen der Wirtschaftsmittelschule verfügen über einen eidgenössischen Berufsabschluss. Der Berufsmaturitätsausweis erlaubt ihnen den prüfungsfreien Zugang zu den Fachhochschulen. Je nach gewählter Richtung sind allenfalls zusätzliche Bedingungen zu erfüllen. Über eine Weiterbildung mit Ergänzungsprüfung steht den Absolventinnen und Absolventen der Wirtschaftsmittelschule auch die Passerelle Berufsmaturität universitäre Hochschulen offen.
+Die Wirtschaftsmittelschule schliesst an die obligatorische Schulzeit an und dauert im Kanton
+Aargau bis zum Erwerb des eidgenössischen Fähigkeitszeugnisses (EFZ) Kauffrau/Kaufmann und der Berufsmaturität (BM) vier Jahre (drei Jahre Vollzeitschule und anschliessend ein betrieblicher Praxisaufenthalt von einem Jahr). Der Bildungsgang zeichnet
+sich durch einen hohen Schulanteil und eine breite Allgemeinbildung aus.
+Die Verknüpfung von Kompetenzen aus einzelnen Fachgebieten ist ein wichtiger Bestandteil
+der kaufmännischen Grundbildung an einer Wirtschaftsmittelschule. Interdisziplinäre Denkund Arbeitsweisen werden innerhalb der einzelnen Fächer und in Kombination verschiedener
+Fächer eingeübt. Der Erwerb sozialer Kompetenzen, die Persönlichkeitsentwicklung und die
+Förderung der Teamfähigkeit sind weitere wichtige Bestandteile des Bildungsgangs.
+
+Seite 3
+
+2. Stellung der Wirtschaftsmittelschule im Bildungssystem
+Die Wirtschaftsmittelschulen sind vom Bund anerkannte EFZ- und Berufsmaturitätsschulen,
+die die Schülerinnen und Schüler auf eine berufliche Tätigkeit in einer kaufmännischen Unternehmung, einer Verwaltung, einer Bank, Versicherung oder einem anderen Dienstleistungsbetrieb vorbereiten. Sie führen ausserdem mit der Berufsmaturität zur Fachhochschulreife.
+Somit erfüllen sie neben den allgemeinbildenden Mittelschulen (Gymnasium und Fachmittelschule, in der Grafik nicht abgebildet), der Informatikmittelschule und der dualen Berufsbildung eine wesentliche Aufgabe auf der Sekundarstufe II.
+
+Seite 4
+
+3. Profil der Wirtschaftsmittelschule
+Die Wirtschaftsmittelschule ist eine Vollzeitschule der Sekundarstufe II, die den Schülerinnen
+und Schülern das kaufmännische Basiswissen und – nach einem betrieblichen Praxisaufenthalt von einem Jahr – die Fachhochschulreife vermittelt.
+Mit dem EFZ Kauffrau/Kaufmann mit dem Profil "Erweiterte Grundbildung" (E-Profil) und mit
+der Berufsmatura verfügen die Absolventinnen und Absolventen der Wirtschaftsmittelschule
+über die Voraussetzungen, um
+
+
+die Welt der Arbeit mit ihren komplexen Prozessen zu verstehen, sich darin zu integrieren, darin anspruchsvolle berufliche, fachspezifische Tätigkeiten zu übernehmen und sich
+beruflich weiterzuentwickeln (Fachkompetenz) sowie
+
+
+
+ein Studium an einer Fachhochschule erfolgversprechend zu beginnen.
+
+Allgemein ermöglicht die Wirtschaftsmittelschule den Schülerinnen und Schülern
+
+
+sich als Individuen mit persönlichen Bedürfnissen und als Subjekte selbstständig im Leben entfalten zu können (Selbstkompetenz),
+
+
+
+über eine Bildung zu verfügen, die zur persönlichen Entfaltung und zur Fähigkeit beiträgt,
+im sozialen und kulturellen Umfeld aktiv zu bestehen, sich als aktive Mitglieder in eine
+demokratische, kulturell und sprachlich pluralistische Gemeinschaft zu integrieren und
+verantwortungsvoll zu handeln (Sozialkompetenz),
+
+
+
+über Denk- und Lernfähigkeiten zu verfügen, die einen auf Problemlösungen ausgerichteten, zugleich intuitiven und analytisch-vernetzten Zugang zur Wirklichkeit ermöglichen
+und die Bereitschaft zu lebenslangem Lernen fördern (Methodenkompetenz).
+
+Diese Kompetenzen veranschaulicht der Kompetenzwürfel des Bildungsplans, der die für die
+Erlangung des Fähigkeitszeugnisses EFZ Kauffrau/Kaufmann zu erreichenden Ziele im
+Rahmen der schulisch organisierten Grundbildung (SOG) darstellt.
+
+Seite 5
+
+4. Bildungsauftrag der Wirtschaftsmittelschule
+Aufgrund der obigen Ausführungen ergibt sich folgender Bildungsauftrag für die Wirtschaftsmittelschule im Kanton Aargau:
+Vermittlung einer fachspezifischen Ausbildung
+An der Wirtschaftsmittelschule werden wesentliche Fachkenntnisse im kaufmännischen Bereich erworben. Es werden Fertigkeiten vermittelt und Haltungen gefördert, die für den beruflichen Erfolg und eine erfolgreiche Weiterbildung, das lebenslange Lernen, unabdingbar
+sind.
+Vermittlung einer vertieften Allgemeinbildung
+Die Wirtschaftsmittelschule legt grossen Wert auf die Vermittlung einer breiten, vertieften,
+praxisbezogenen Allgemeinbildung. Das Verständnis für fachspezifische Zusammenhänge
+soll geweckt werden und in vielfältiger Weise auch in anderen Fächern und Lernbereichen
+angewendet werden können. Es wird ein fächerübergreifendes Verständnis von Fragestellungen angestrebt, das der Komplexität unserer Zeit und ihrer Probleme gerecht wird.
+Weiter werden die Schülerinnen und Schüler angeleitet, sich Wissen selber anzueignen,
+damit sie im Hinblick auf ihre weitere Entwicklung über die notwendigen Vorgehensweisen
+verfügen.
+Förderung der Persönlichkeitsentwicklung
+Die Persönlichkeit der Schülerinnen und Schüler wird so gefördert, dass diese selbst entscheiden und verantwortlich handeln können. Zur Erreichung dieses Ziels ist die Vermittlung
+von ethischen Grundwerten wie z.B. der Toleranz ebenso wichtig wie das Verständnis der
+multikulturellen Aspekte unserer Gesellschaft, welche in der Zeit der Globalisierung eine besondere Bedeutung erhalten haben.
+Die Schülerinnen und Schüler sollen sich mit ihren Kenntnissen und Neigungen aktiv in die
+Lernprozesse einbringen und diese selber mitgestalten können, in Gruppen- und Projektarbeiten Verantwortung übernehmen lernen und Teamfähigkeit erwerben.
+Die Schülerinnen und Schüler erkennen die Bedeutung einer angemessenen Kommunikation
+und erwerben die Fähigkeit, sich, zum Beispiel in Präsentationen, situationsgerecht auszudrücken.
+Die Wirtschaftsmittelschule bezieht die unterschiedlichen Lebenszusammenhänge und Biographien von jungen Frauen und Männern mit ein. Unterrichtsinhalte und Didaktik berücksichtigen das Verhältnis der Geschlechter und ihre unterschiedlichen Vorerfahrungen in angemessener Weise.
+Die Wirtschaftsmittelschule pflegt Unterrichtsformen, welche die Selbstständigkeit der Schülerinnen und Schüler entwickeln und diese so befähigen, sich lebenslang weiterzubilden.
+
+Seite 6
+
+5. Rechtliche Grundlagen
+Die für die Wirtschaftsmittelschule WMS massgebenden Regelungen des Bundes im Bereich
+der beruflichen Grundbildung sind insbesondere:
+-
+
+die "Verordnung des SBFI über die berufliche Grundbildung Kauffrau/Kaufmann mit
+eidgenössischem Fähigkeitszeugnis (EFZ)" vom 26. September 2011 (kurz: BiVo Kauffrau/Kaufmann)
+
+-
+
+der "Bildungsplan Kauffrau/Kaufmann EFZ vom 21. November 2014 für die schulisch
+organisierte Grundbildung" (kurz: BiPla Kauffrau/Kaufmann SOG)
+
+Die BiVo Kauffrau/Kaufmann vom 26. September 2011 wurde auf den 1. Januar 2015 revidiert, und der totalrevidierte BiPla Kauffrau/Kaufmann SOG wurde auf den 1. Januar 2015 in
+Kraft gesetzt. Diese Grundlagen werden erstmals für Wirtschaftsmittelschülerinnen und schüler Gültigkeit haben, die auf Schuljahr 2015/16 mit ihrer Ausbildung beginnen.
+Im Bereich der Berufsmaturität ist insbesondere die "Verordnung über die eidgenössische
+Berufsmaturität" (BMV) vom 24. Juni 2009 massgebend. Eine weitere wichtige Grundlage
+bildet der "Rahmenlehrplan für die Berufsmaturität" vom 18. Dezember 2012, der durch das
+Staatssekretariat für Bildung, Forschung und Innovation (SBFI), gestützt auf Art. 12 Abs. 1
+der BMV, erlassen wurde. Dieser gibt u.a. vor, in welcher Ausrichtung der BM welche Mindestlektionenzahl zu unterrichten ist.
+Subsidiär zum Bundesrecht werden in der "Verordnung über die Handelsmittelschule"
+(V HMS) kantonale Vorgaben zum Lehrgang im Kanton Aargau gemacht, zum Beispiel im
+Bereich der Promotion. Die vorliegenden Lehrpläne bilden gleichermassen nebst den Grundlagen des Rahmenlehrplans BM (RLP-BM) und des Bildungsplans (BiPla) angemessene
+Ergänzungen und Erweiterungen der zu erreichenden Kompetenzen ab.
+
+6. Lehrplan der Wirtschaftsmittelschule
+Die Lehrplangruppen, welche ab Februar 2015 die Fachlehrpläne erstellten, wurden von den
+Fachschaften der Alten Kantonsschule Aarau und der Kantonsschule Baden gemeinsam
+gebildet. Die Lehrpläne der zuführenden Schulen der Sekundarstufe I sowie die Anforderungen der Fachhochschule für Wirtschaft der FHNW wurden angemessen berücksichtigt.
+Der Lehrplan wird einlaufend eingeführt und gilt erstmals für jene Abteilungen, die im Schuljahr 2015/16 eine erste Klasse besuchen.
+Die Fachlehrpläne werden wie folgt gegliedert:
+
+
+Allgemeine Bildungsziele
+Die Bildungsziele sind auf die ganze Dauer der WMS angelegt und haben grundsätzlichen Charakter. Es sind Lernziele, welche die zentralen Anliegen und die Bedeutung des
+Faches festhalten.
+
+
+
+Überfachliche Kompetenzen
+Bei den überfachlichen Kompetenzen handelt es sich um allgemeine Fähigkeiten und
+persönliche Ressourcen der Lernenden, die ein erfolgreiches Lernen ermöglichen und
+die in einem fachspezifischen oder interdisziplinären Lernkontext wirksam werden.
+
+Seite 7
+
+Die wichtigsten Kategorien überfachlicher Kompetenzen im Berufsmaturitätsunterricht
+sind:
+- reflexive Fähigkeiten
+- Sozialkompetenz
+- Sprachkompetenz
+- Arbeits- und Lernverhalten
+- Interessen
+- IKT-Kompetenzen (Umgang mit den Informations- und Kommunikationstechnologien)
+- praktische Fähigkeiten.
+Für die Detailpläne wurde das folgende Raster vorgegeben:
+Semester
+
+Lekt
+
+Lerngebiete und
+Teilgebiete
+
+Fachliche
+Kompetenzen
+
+Unterrichtsinhalte /
+Konkretisierungen
+
+IDAF / POU /
+Hinweise /
+Empfehlungen
+
+Semester:
+
+Aufteilung der Kompetenzen und Inhalte auf die einzelnen Semester
+
+Lektionen:
+
+Angabe der ungefähr pro Lerngebiet oder fachlichen Kompetenzen einzusetzenden Anzahl Lektionen
+
+Fachl. Kompet.:
+
+Konkrete zu erwerbende Kompetenzen
+
+Inhalte/Konkret.:
+
+Konkretisierung der Kompetenzen mit klar definierten Inhalten
+
+IDAF/POU
+
+Angaben didaktisch-methodischer Natur und Bemerkungen zum Interdis-
+
+Hinweise:
+
+ziplinären und Problemorientierten Unterricht
+
+Die Detailpläne geben den allgemeinen Bildungszielen konkrete Form. Die Lerngebiete und
+fachlichen Kompetenzen wurden vom Rahmenlehrplan der Berufsmaturität übernommen.
+Sie wurden aber durch die Lehrplangruppen weiter angereichert, um den Anforderungen der
+Wirtschaftsmittelschule mit ihrem spezifischen Profil als Vollzeitschule gerecht zu werden.
+Die fachlichen Kompetenzen halten verbindlich fest, welche Kompetenzen vermittelt werden
+und stellen sicher, dass individueller Spielraum für die Lehrpersonen und Freiraum für
+selbstverantwortliches Lernen der Schülerinnen und Schüler besteht. Die Methodenfreiheit
+soll weiterhin gewährleistet bleiben.
+Die Angabe der Lektionen ist als blosse Rahmenempfehlung der einzusetzenden Anzahl
+Lektionen pro Lerngebiet zu verstehen. Ausgegangen wurde von netto (d.h. nach Abzug der
+Ferien, Spezialschulwochen, Praktika und Sprachaufenthalte) 37 Schulwochen in der ersten
+Klasse, 33 in der zweiten und 29 Schulwochen in der dritten Klasse. Inbegriffen sind also
+auch Ausfälle und Prüfungen sowie deren Besprechung.
+Eine Besonderheit ist im Fach Sport festzustellen: Dort ergibt sich durch die unterschiedlichen räumlichen Voraussetzungen eine nach Schulort differenzierte Ausgestaltung des
+Lehrplanes.
+Ergänzt wird der Lehrplan schliesslich durch die schulinternen Fachrichtlinien, die ganz in
+der Verantwortung der einzelnen Fachschaften liegen. Diese dienen unter anderem der Orientierung neuer Lehrkräfte und können laufend erweitert und verändert werden. Sie enthalten Angaben zu Lehrwerken und genauere Angaben zum Stoff. Die Fachrichtlinien werden
+von den Schulleitungen validiert und liegen in den Schulen zur Einsicht auf. Sie sind nicht
+Bestandteil des Lehrplans.
+Seite 8
+
+Stundentafel Wirtschaftsmittelschule
+Ab Eintritt August 2015
+1. Klasse
+
+2. Klasse
+
+3. Klasse
+
+Deutsch
+
+4
+
+4
+
+4
+
+Französisch bzw. Italienisch 1)
+
+4
+
+3
+
+3
+
+Englisch
+
+4
+
+3
+
+3
+
+Mathematik
+
+3
+
+2
+
+3
+
+Wirtschaft und Recht
+
+3
+
+4
+
+4
+
+Finanz- und Rechnungswesen
+
+3
+
+3
+
+3
+
+Geschichte und Politik
+
+2
+
+2
+
+2
+
+Technik und Umwelt
+
+4
+
+3
+
+3
+
+Grundlagenfächer
+
+Schwerpunktfächer
+
+Ergänzungsfächer
+
+EFZ-Fächer
+Information / Kommunikation / Administration
+
+4
+
+Projekte Vertiefen & Vernetzen
+
+2
+
+Integrierte Praxisteile
+
+4 2)
+
+Übrige Fächer
+SOG+ - Fach 3)
+Sport
+
+2
+
+2/3
+
+2/3
+
+2
+
+2
+
+IDPA
+Total obligatorische Lektionen
+
+1
+33
+
+34/35
+
+30/31
+
+3
+
+3
+
+3
+
+Freifächer
+FF Italienisch oder FF Spanisch
+Weitere Fächer nach Schulangebot
+1)
+
+Italienisch nur für Schülerinnen und Schüler ohne Vorkenntnisse in Französisch (z.B. anderssprachige Zugezogene).
+
+2)
+
+IPT 2. Klasse mit kaufm. Praktikum (effektiv 1 Lektion weniger während der Schulzeit)
+
+3)
+
+SOG+-Fächer: Von den Wahlpflichtfächern der schulisch organisierten Grundbildung
+SOG können in der zweiten Klasse Italienisch, Spanisch, Naturwissenschaften und/oder
+Wirtschaftsgeografie gewählt werden, in der dritten Klasse zudem noch Wirtschaftspsychologie oder Physik. Italienisch und Spanisch sind als SOG+-Fach wählbar, wenn sie in
+der ersten Klasse als Freifach belegt wurden.
+Seite 9
+
+7. Jahresablauf an der Wirtschaftsmittelschule Aarau und Baden
+Wirtschaftsmittelschule Aarau
+
+Wirtschaftsmittelschule Baden
+
+Lehrplan
+Wirtschaftsmittelschule 2015
+
+Fach Deutsch
+1. Allgemeines
+
+Grundlagen
+
+- Verordnung über die eidgenössische Berufsmaturität (Berufsmaturitätsverordnung BMV) 2009
+- Rahmenlehrplan für die Berufsmaturität 2012
+- Verordnung SBFI, Kauffrau/Kaufmann vom September 2011
+- Bildungsplan Kauffrau/Kaufmann EFZ vom 21. November 2014 für die schulisch organisierte Grundbildung
+1. Sem.
+
+Lektionenverteilung
+
+Schlussprüfung
+
+4
+
+2. Sem.
+
+4
+
+Schriftliche Prüfung: 150 Minuten
+Mündliche Prüfung: 15 Minuten
+
+3. Sem.
+
+4
+
+4. Sem.
+
+4
+
+Einbezug in Abschlusszertifikate:
+
+5. Sem.
+
+6. Sem.
+
+4
+
+4
+
+BM und EFZ
+
+2. Allgemeine Bildungsziele
+Der Unterricht in der ersten Landessprache verhilft den Lernenden zu einer sicheren Beherrschung der Sprache, damit sie sich beruflich und ausserberuflich
+sowie in der wissenschaftlichen Welt zurechtfinden. Der überlegte und versierte Gebrauch der Sprache einerseits und die intensive Auseinandersetzung mit ihren
+Normen und Möglichkeiten, ihrer Wirkungsweise, ihren medialen Erscheinungen und künstlerischen Ausdrucksformen andererseits fördern
+Verantwortungsbewusstsein, kritisches Denken sowie selbstständiges Handeln und unterstützen generell die Entfaltung der Persönlichkeit.
+Diese übergeordneten Ziele werden in den drei Lerngebieten «Mündliche Kommunikation», «Schriftliche Kommunikation» und «Literatur und Medien» umgesetzt.
+Die Lerngebiete durchdringen sich im Unterricht und bilden einen Kontext, in dem sich unsere Gesellschaft spiegelt.
+
+Insbesondere werden die Fähigkeiten gefördert, sich korrekt und angemessen auszudrücken und andere zu verstehen (kommunikative
+Kompetenz), mit sprachlichen Mitteln die Welt zu erschliessen sowie sprachgebundenes Denken zu entwickeln und zu systematisieren
+(sprachbezogene Denkkompetenz) und schliesslich eine sprachlich-kulturelle Identität weiterzuentwickeln (kulturelle Kompetenz).
+3. Überfachliche Kompetenzen
+Die Lernenden werden in den folgenden überfachlichen Kompetenzen besonders gefördert:
+
+
+
+
+
+Reflexive Fähigkeiten: kritisch und differenziert denken; eigene Gedanken präzis und strukturiert formulieren; das Wesentliche einer Botschaft erfassen;
+Handlungsmotive in einem grösseren Zusammenhang verstehen; eigene Urteilsfähigkeit entwickeln; eine kritische Haltung zu einem Text und zu anderen
+medialen Erzeugnissen gewinnen
+Sozialkompetenz: eigene Ansichten formulieren; anderen zuhören; sich in den Standpunkt des anderen versetzen; respektvoll kommunizieren;
+ergebnisorientiert zusammenarbeiten
+Arbeits- und Lernverhalten: Bewusstsein für die vertiefte Auseinandersetzung mit Fragestellungen (z.B. wissenschaftlichen, politischen, persönlichen etc.)
+entwickeln; schriftliche Dokumente als wissenschaftliche Quelle für die Recherche einsetzen; mit Quellen und Quellennachweisen korrekt umgehen;
+Bibliotheken als Quelle für die Recherche nutzen; individuelle Arbeiten und Gruppenarbeiten planen und ausführen
+Interessen: Interesse an Zeitfragen, an Kunst und Kultur sowie kulturelle Offenheit entwickeln
+Seite 12
+
+Lehrplan
+Wirtschaftsmittelschule 2015
+
+
+Umgang mit Informations- und Kommunikationstechnologien (IKT-Kompetenzen): elektronische Hilfsmittel bei der Recherche, Dokumentation und
+Präsentation von Fachinhalten einsetzen
+
+4. Lerngebiete und fachliche Kompetenzen
+
+Sem.
+
+Richtwerte
+Lektionen
+
+Lerngebiete und
+Teilgebiete
+
+1.
+
+25
+
+1. Mündliche
+Kommunikation
+
+Die Lernenden können
+
+1.1 Sprechen und
+Hören
+
+
+
+10
+
+Fachliche Kompetenzen
+
+
+
+
+1.
+
+Unterrichtsinhalte /
+Konkretisierungen
+
+Wirksames Präsentieren
+(V&V, IDPA)
+Kommunikationskompetenz
+Schulung der Wahrnehmung
+
+sich flüssig und angemessen in
+Standarddeutsch ausdrücken
+Redebeiträge differenziert verstehen und das
+Wesentliche erfassen
+aufmerksam, wohlwollend und kritisch zuhören
+
+10
+
+1.2 Vorträge,
+Gesprächsbeiträge und
+weitere strukturierte
+Kommunikationssituatio
+nen
+
+
+
+verschiedene Formen der Präsentation
+anwenden
+
+
+
+z.B. informierender
+Kurzvortrag,
+argumentierender
+Thesenvortrag,
+visualisierende Präsentation
+
+5
+
+1.3
+Kommunikationstheorie
+
+
+
+ich-, sach- und adressatenbezogene Ebenen
+des Sprechens und Schreibens unterscheiden
+
+
+
+ein
+kommunikationstheoretisches
+Modell, z.B. Bühlersches
+Organonmodell
+
+2. Schriftliche
+Kommunikation
+
+Die Lernenden können
+
+2.1 Lesen und
+Schreiben
+
+
+
+
+30
+25
+
+
+
+
+IDAF / POU / Hinweise /
+Empfehlungen
+
+Präsentationswerkzeuge
+(IKA)
+Auftritts- und
+Präsentationskompetenz
+
+Lesetechniken und -strategien gezielt einsetzen
+grundlegende Regeln in Rechtschreibung und
+Grammatik korrekt anwenden und auf ein
+Repertoire an grammatikalischen Begriffen
+zurückgreifen
+Schreiben als strukturierten Prozess gestalten
+für das Schreiben relevante Schreibtechniken
+einsetzen
+
+Seite 13
+
+Lehrplan
+Wirtschaftsmittelschule 2015
+5
+
+1.
+
+25
+16
+
+2.2 Textanalyse und
+Textproduktion
+
+
+
+3. Literatur und
+Medien
+
+Die Lernenden können
+
+3.1 Verständnis von
+literarischen Werken
+
+
+
+
+
+
+
+
+Gebrauchstexte / Sachtexte verstehen und von
+literarischen Texten unterscheiden
+sich in einer Auswahl von schriftlichen
+Textsorten angemessen und korrekt
+ausdrücken
+
+eigene Eindrücke, Reaktionen und
+Beobachtungen zu einer Lektüre ausarbeiten
+und wiedergeben
+literarische Werke im Klassenverband
+erschliessen
+literarische Gattungen unterscheiden sowie
+grundlegende literarische Fachbegriffe für die
+Analyse von epischen Texten verwenden
+
+3
+
+3.2 Methoden der
+Analyse und
+Interpretation
+
+
+
+grundlegende Interpretationsverfahren
+unterscheiden und anwenden
+
+3
+
+3.3 Kultur- und
+Literaturgeschichte
+
+
+
+unterschiedliche (z.B. historische oder soziale)
+Dimensionen von Texten erkennen
+
+3
+
+3.4 Medien
+
+
+
+eigene Eindrücke, Reaktionen und
+Beobachtungen zu verschiedenen
+Medienprodukten formulieren
+
+
+
+z. B. Mitschrift, Protokoll,
+Zusammenfassung,
+Inhaltsangabe, Stellungnahme
+
+
+
+z.B. Erzählperspektive
+
+
+
+z.B. textimmanente und
+textübergreifende Verfahren
+Porträts von Autoren /
+Epochen / Orten (z.B. mit
+Fach Geschichte /
+Geografie)
+
+Seite 14
+
+Lehrplan
+Wirtschaftsmittelschule 2015
+
+Sem.
+
+Richtwerte
+Lektionen
+
+Lerngebiete und
+Teilgebiete
+
+2.
+
+20
+
+1. Mündliche
+Kommunikation
+
+Die Lernenden können
+
+1.1 Sprechen und
+Hören
+
+
+
+
+7
+
+Fachliche Kompetenzen
+
+
+
+
+
+Diskussionen moderieren
+Informationen themenbezogen beschaffen und
+verarbeiten sowie die Quellen wissenschaftlich
+korrekt verwenden
+
+1.3
+Kommunikationstheorie
+
+
+
+mündliche Kommunikation in einem
+linguistischen, rhetorischen oder
+sozialwissenschaftlichen Modell beschreiben
+
+2. Schriftliche
+Kommunikation
+
+Die Lernenden können
+
+4
+
+2.1 Lesen und
+Schreiben
+
+
+
+Wörterbücher, Lexika, Informationskanäle und
+verschiedene Schreibmedien nutzen
+
+20
+
+2.2 Textanalyse und
+Textproduktion
+
+
+
+grundlegende Regeln in den Bereichen Syntax
+und Zeichensetzung korrekt anwenden
+zu altersgerechten Themen Pro- und KontraArgumente entwickeln und gewichten
+Kriterien für fiktionales Schreiben anwenden
+
+5
+
+2.
+
+24
+
+
+
+
+2.
+
+24
+
+3. Literatur und
+Medien
+
+IDAF / POU / Hinweise /
+Empfehlungen
+
+Wirksames Präsentieren
+(V&V, SA)
+
+in ausgewählten Situationen frei sprechen
+verbale und nonverbale Kommunikation
+bewusst einsetzen
+Diskussionen problemorientiert führen und das
+Gespräch weiterbringen
+
+1.2 Vorträge,
+Gesprächsbeiträge und
+weitere strukturierte
+Kommunikationssituationen
+
+8
+
+Unterrichtsinhalte /
+Konkretisierungen
+
+Recherche (V&V, SA, IDPA)
+
+
+
+z.B. von Friedemann Schulz v.
+Thun oder Paul Watzlawick
+
+Recherche (SA), Handbuch
+Projekte S. 8ff.)
+
+
+
+z.B. Figuren entwickeln,
+Spannung aufbauen,
+Erzählperspektiven bewusst
+wählen
+
+Die Lernenden können
+
+Seite 15
+
+Lehrplan
+Wirtschaftsmittelschule 2015
+12
+
+3.1 Verständnis von
+literarischen Werken
+
+
+
+literarische Gattungen anhand ausgewählter
+literarischer Werke charakterisieren sowie
+grundlegende literarische Fachbegriffe für die
+Analyse von lyrischen und dramatischen
+Texten verwenden
+
+3
+
+3.2 Methoden der
+Analyse und
+Interpretation
+
+
+
+Interpretationsverfahren an komplexeren
+Texten anwenden
+
+3
+
+3.3 Kultur- und
+Literaturgeschichte
+
+
+
+Texte als Dokumente verstehen, die in einem
+kulturellen, gesellschaftlichen und politischen
+Kontext stehen
+
+6
+
+3.4 Medien
+
+
+
+sich in der Medienlandschaft orientieren
+
+
+
+Produktionsbedingungen,
+Sprache, politische Tendenz
+gewisser journalistischer
+Textsorten erkennen
+
+Seite 16
+
+Lehrplan
+Wirtschaftsmittelschule 2015
+
+Sem.
+
+Richtwerte
+Lektionen
+
+Lerngebiete und
+Teilgebiete
+
+3.
+
+25
+
+1. Mündliche
+Kommunikation
+
+Die Lernenden können
+
+1.1 Sprechen und
+Hören
+
+
+
+12
+
+Fachliche Kompetenzen
+
+
+
+3.
+
+z.B. Debatten
+
+Wirksames Präsentieren
+(V&V, IDPA, Handbuch
+Projekte)
+Interdisziplinäre Debatte
+
+rhetorische Mittel der Rede beschreiben und
+einsetzen
+gehaltvolle Feedbacks zu Vortragsleistungen
+geben
+
+
+
+Einführung in die Rhetorik,
+z.B. mit (Kurz-)Vorträgen
+
+Historische Reden
+(Geschichte und Politik)
+
+2. Schriftliche
+Kommunikation
+
+Die Lernenden können
+
+2.1 Lesen und
+Schreiben
+
+
+
+2.2 Textanalyse und
+Textproduktion
+
+
+
+
+3. Literatur und
+Medien
+
+Die Lernenden können
+
+12
+
+3.1 Verständnis von
+literarischen Werken
+
+
+
+literarische Werke als Ausgangspunkt für die
+Auseinandersetzung mit dem Ich und der
+Gesellschaft verstehen
+
+3
+
+3.2 Methoden der
+Analyse und
+Interpretation
+
+
+
+wesentliche Inhalte, thematische Schwerpunkte
+und Absichten erkennen und in Bezug auf das
+Textganze erschliessen und interpretieren
+
+25
+10
+
+15
+
+3.
+
+
+
+
+
+30
+
+
+
+
+
+IDAF / POU / Hinweise /
+Empfehlungen
+
+eigene Standpunkte, Ansichten und Ideen
+verständlich und adressatengerecht formulieren
+und begründen
+Äusserungen von anderen in ihrer Wirkung
+beschreiben und beurteilen
+
+1.2 Vorträge,
+Gesprächsbeiträge und
+weitere strukturierte
+Kommunikationssituationen
+
+13
+
+Unterrichtsinhalte /
+Konkretisierungen
+
+Handbuch Projekte
+(Informationen beurteilen
+und strukturieren)
+
+schriftliche Texte differenziert verstehen und
+das Wesentliche erfassen
+stilistische Varianten in ihrer Wirkung
+unterscheiden
+textsortenorientiert schreiben
+eigene und fremde Texte kriteriengeleitet
+überarbeiten
+
+
+
+z.B. Erörterung, Interview,
+Porträt, Leserbrief, kreative
+Texte
+
+Themenreihe (z.B. soziale
+Gerechtigkeit, Migration,
+Gender, Arbeit,
+Industrialisierung etc.)
+
+Seite 17
+
+Lehrplan
+Wirtschaftsmittelschule 2015
+12
+
+3.3 Kultur- und
+Literaturgeschichte
+
+
+
+mindestens eine literarische Epoche in ihrer
+literaturgeschichtlichen Dimension erfassen
+
+3
+
+3.4 Medien
+
+
+
+traditionelle und neue Medien in ihren
+Besonderheiten unterscheiden und deren
+Wirkung und Gebrauch reflektieren
+
+Porträts von Autoren /
+Epochen / Orten (z.B. mit
+Fach Geschichte /
+Geografie)
+
+Seite 18
+
+Lehrplan
+Wirtschaftsmittelschule 2015
+
+Sem.
+
+Richtwerte
+Lektionen
+
+Lerngebiete und
+Teilgebiete
+
+4.
+
+10
+
+1. Mündliche
+Kommunikation
+
+Die Lernenden können
+
+2
+
+1.1 Sprechen und
+Hören
+
+
+
+eigene Standpunkte, Ansichten und Ideen auf
+das Wesentliche fokussiert und wirkungsvoll
+formulieren und begründen
+
+8
+
+1.2 Vorträge, Gesprächsbeiträge und
+weitere strukturierte
+Kommunikationssituationen
+
+
+
+verschiedene strukturierte
+Kommunikationssituationen gezielt planen und
+umsetzen
+
+2. Schriftliche
+Kommunikation
+
+Die Lernenden können
+
+2.1 Lesen und
+Schreiben
+
+
+
+11
+
+2.2 Textanalyse und
+Textproduktion
+
+
+
+eigene Standpunkte, Ansichten und Ideen klar
+und adressatengerecht formulieren und
+begründen
+
+3
+
+2.3
+Kommunikationstheorie
+
+
+
+Kommunikationsstrategien und
+Kommunikationsverhalten verstehen
+
+3. Literatur und
+Medien
+
+Die Lernenden können
+
+3.1 Verständnis von
+literarischen Werken
+
+
+
+3.2 Methoden der
+Analyse und
+Interpretation
+
+
+
+4.
+
+25
+11
+
+4.
+
+25
+10
+
+3
+
+Fachliche Kompetenzen
+
+
+
+
+
+verschiedene Texte verstehen und
+textsortengerecht verfassen
+sprachliche, stilistische und rhetorische Mittel
+erfassen und gezielt einsetzen
+
+Unterrichtsinhalte /
+Konkretisierungen
+
+IDAF / POU / Hinweise /
+Empfehlungen
+
+Wirksames Präsentieren
+(V&V, SA)
+
+
+z.B. Gruppenarbeit, Interview,
+Vorstellungsgespräch,
+Gesprächsführung
+
+
+
+z.B. journalistische Texte,
+Erörterung, Satire
+
+
+
+z.B. Manipulation in Werbung
+oder Politik, Informieren und
+Kommentieren in der
+Mediensprache
+
+
+
+z.B. erzähltheoretischer,
+persönlicher, psychologischer,
+historischer oder
+gesellschaftlicher Zugang
+
+Reportage
+Zeitungsprojekt
+
+Literatur als Konstrukt mit bestimmter Wirkung
+erfahren
+ein begründetes Werturteil über einen
+literarischen Text abgeben
+verschiedene Methoden der Analyse und
+Interpretation verstehen und anwenden
+
+Seite 19
+
+Lehrplan
+Wirtschaftsmittelschule 2015
+10
+
+3.3 Kultur- und
+Literaturgeschichte
+
+
+
+weitere literarische Epochen exemplarisch in
+ihrer literaturgeschichtlichen Dimension
+erfassen
+
+2
+
+3.4 Medien
+
+
+
+eigene und gesellschaftliche
+Mediengewohnheiten erkennen und reflektieren
+
+z.B. Analyse wirtschaftlicher
+/ gesellschaftlicher /
+ökologischer Aspekte und
+Auswirkungen der
+veränderten
+Mediengewohnheiten
+(„liken“, Datenschutz,
+„alternative Fakten“, …)
+
+Seite 20
+
+Lehrplan
+Wirtschaftsmittelschule 2015
+
+Sem.
+
+Richtwerte
+Lektionen
+
+Lerngebiete und
+Teilgebiete
+
+5.
+
+6
+
+1. Mündliche
+Kommunikation
+
+Die Lernenden können
+
+4
+
+1.1 Sprechen und
+Hören
+
+
+
+sich grammatikalisch korrekt, situationsgerecht
+und mit differenziertem Wortschatz in der
+Standardsprache ausdrücken
+
+2
+
+1.2 Vorträge, Gesprächsbeiträge und
+weitere strukturierte
+Kommunikationssituationen
+
+
+
+eigene und fremde Vorträge kriteriengeleitet
+und begründet beurteilen.
+
+2. Schriftliche
+Kommunikation
+
+Die Lernenden können
+
+9
+
+2.1 Lesen und
+Schreiben
+
+
+
+komplexe Sachtexte verstehen,
+zusammenfassen und kommentieren
+
+
+
+z.B. Hintergrundberichterstattung, historische oder
+sozialwissenschaftliche
+Fachtexte
+
+20
+
+2.2 Textanalyse und
+Textproduktion
+
+
+
+Fertigkeiten im erörternden Schreiben gezielt
+vertiefen
+weitere Formen des fiktionalen Schreibens
+themenbezogen und wirkungsvoll einsetzen
+komplexere Texte planen, umsetzen und
+überarbeiten
+
+
+
+z. B. textgebundene
+Erörterung, innerer Monolog,
+Figurenrede, Dialog
+
+5.
+
+32
+
+Fachliche Kompetenzen
+
+
+
+
+3
+
+5.
+
+34
+13
+
+2.3
+Kommunikationstheorie
+
+
+
+3. Literatur und
+Medien
+
+Die Lernenden können
+
+3.1 Verständnis von
+literarischen Werken
+
+
+
+Unterrichtsinhalte /
+Konkretisierungen
+
+IDAF / POU / Hinweise /
+Empfehlungen
+
+Interdisziplinäre
+Vortragsreihe
+
+Verfassen von SA V&V,
+IDPA)
+
+Texte im gesellschaftlichen Umfeld verorten,
+beschreiben und verstehen
+
+literarische Werke selbstständig oder in
+Gruppen erschliessen sowie im literarischen,
+gesellschaftlichen und kulturgeschichtlichen
+Umfeld einbetten und ihre Relevanz erkennen
+
+Seite 21
+
+Lehrplan
+Wirtschaftsmittelschule 2015
+4
+
+3.2 Methoden der
+Analyse und
+Interpretation
+
+
+
+mit literarischen Fachbegriffen umgehen
+
+
+
+z.B. Epik, Drama, Lyrik, Motiv,
+Metapher, innerer Monolog,
+Dialog, Vers und Reim, Akt
+und Szene, Erzählperspektive,
+Sprachebene, Ironie
+
+13
+
+3.3 Kultur- und
+Literaturgeschichte
+
+
+
+ausgewählte Texte exemplarisch in ihrem
+kulturellen, gesellschaftlichen und politischen
+Hintergrund verstehen und einordnen
+
+
+
+z. B. Mythen der Antike;
+Heldenepen des Mittelalters;
+philosophische Texte der
+Aufklärung; Balladen der
+Klassik; Beispiele zur
+Vorkriegs-, Nachkriegs- und
+neuesten Literatur
+
+4
+
+3.4 Medien
+
+
+
+Nutzung und Wirkung analoger und digitaler
+Medien kritisch hinterfragen
+
+Bezüge zu Malerei, Musik,
+Architektur, …
+
+z.B. Analyse wirtschaftlicher
+/ gesellschaftlicher /
+ökologischer Aspekte und
+Auswirkungen der
+veränderten
+Mediengewohnheiten
+(„liken“, Datenschutz,
+„alternative Fakten“, …)
+
+Seite 22
+
+Lehrplan
+Wirtschaftsmittelschule 2015
+
+Sem.
+
+Richtwerte
+Lektionen
+
+Lerngebiete und
+Teilgebiete
+
+6.
+
+10
+
+1. Mündliche
+Kommunikation
+
+Die Lernenden können
+
+2
+
+1.1 Sprechen und
+Hören
+
+
+
+eigenes und fremdes Sprechverhalten
+reflektieren
+
+8
+
+1.2 Vorträge, Gesprächsbeiträge und
+weitere strukturierte
+Komm. situationen
+
+
+
+ein (Prüfungs)gespräch kompetent und
+fachsprachlich adäquat gestalten
+
+2. Schriftliche
+Kommunikation
+
+Die Lernenden können
+
+5
+
+2.1 Lesen und
+Schreiben
+
+
+
+eigene Lese- und Schreibprozesse bewusst
+planen, gestalten, reflektieren und verbessern
+
+5
+
+2.2 Textanalyse und
+Textproduktion
+
+
+
+freiere Erörterungsformen umsetzen
+
+3. Literatur und
+Medien
+
+Die Lernenden können
+
+3.1 Verständnis von
+literarischen Werken
+
+
+
+3
+
+3.2 Methoden der
+Analyse und
+Interpretation
+
+
+
+formale und inhaltliche Aspekte in Bezug auf
+das Textganze erschliessen und interpretieren
+
+9
+
+3.3 Kultur- und
+Literaturgeschichte
+
+
+
+relevante literaturgeschichtliche Epochen von
+der Aufklärung bis zur Gegenwart überblicken
+und charakterisieren
+
+3
+
+3.4 Medien
+
+
+
+Medienprodukte unter Beachtung manipulativer
+und ideologischer Tendenzen kritisch einordnen
+
+6.
+
+6.
+
+10
+
+24
+9
+
+Fachliche Kompetenzen
+
+
+
+Unterrichtsinhalte /
+Konkretisierungen
+
+
+
+IDAF / POU / Hinweise /
+Empfehlungen
+
+z. B. Kolumne, Leitartikel,
+Kommentar
+
+Architektur, Malerei, Musik,
+Kunst, Kultur, Literatur der
+Fremdsprachen (Englisch,
+Französisch), Philosophie
+
+intertextuelle und interdisziplinäre Bezüge
+herstellen
+ausgehend von der Begegnung mit literarischen
+Texten eigene Positionen und Werte entwickeln
+und diese im persönlichen und
+gesellschaftlichen Umfeld einbringen
+
+
+z. B. Gattungen, Motive,
+sprachlich-stilistische
+Eigenheiten oder thematische
+Schwerpunkte
+Architektur, Malerei, Musik
+(Schwerpunktfach
+Gestaltung, Kunst, Kultur),
+Literatur der Fremdsprachen
+(Englisch, Französisch)
+
+Seite 23
+
+Lehrplan
+Wirtschaftsmittelschule 2015
+
+Fach Französisch
+1. Allgemeines
+
+Grundlagen
+
+Lektionenverteilung
+
+Schlussprüfung
+
+-
+
+Verordnung über die eidgenössische Berufsmaturität (Berufsmaturitätsverordnung BMV) 2009
+Rahmenlehrplan für die Berufsmaturität 2012
+Verordnung SBFI, Kauffrau/Kaufmann vom September 2011
+Bildungsplan Kauffrau/Kaufmann EFZ vom 21. November 2014 für die schulisch organisierte Grundbildung
+1. Sem.
+4
+
+2. Sem.
+4
+
+ENTWEDER DELF B2 (extern)
+ODER Interne Schlussprüfung auf
+Niveau B2, die alle vier
+Sprachkompetenzen (Hörverstehen,
+Leseverstehen, Sprechen,
+Schreiben) umfasst
+(vgl. Änderungen Artikel 23 BMV
+gültig ab 1. August 2016)
+
+3. Sem.
+3
+
+4. Sem.
+3
+
+Einbezug in Abschlusszertifikate
+
+5. Sem.
+3
+
+6. Sem.
+3
+
+BM und EFZ
+
+2. Allgemeine Bildungsziele
+Fremdsprachen sind in der mehrsprachigen Schweiz und in einer globalisierten Welt eine unerlässliche Voraussetzung für die Pflege zwischenmenschlicher
+Beziehungen und für eine erfolgreiche berufliche Tätigkeit im In- und Ausland. Sie sichern die Studierfähigkeit, motivieren zum selbstverantwortlichen und
+lebenslangen Lernen und bilden die Persönlichkeit, indem andere Kulturen erschlossen sowie Gemeinsamkeiten und Unterschiede zur eigenen kulturellen
+Herkunft entdeckt werden. Der Unterricht in der zweiten Landessprache leistet überdies einen wichtigen Beitrag zur Stärkung der nationalen Kohäsion.
+Die Lerngebiete und fachlichen Kompetenzen werden hauptsächlich durch interaktives Sprachhandeln vermittelt und gefestigt. Die Lernenden erweitern das
+sprachliche Repertoire und entwickeln Kommunikationsstrategien in unterschiedlichen Lernsituationen sowie in Verbindung mit anderen Fächern. Der
+Kompetenzaufbau wird auf Schulebene weiter unterstützt durch zweisprachigen Unterricht, Immersionsprojekte, Aufenthalte in anderen Sprachgebieten und
+Austausch von Lernenden.
+Im Fremdsprachenunterricht gilt der Grundsatz der integrierten Kompetenzen. Die Unterrichtseinheiten zeichnen sich dadurch aus, dass sich die Lerngebiete
+gegenseitig durchdringen und dass mehrere Kompetenzen ineinander greifen (z.B. ein Thema wird im Unterrichtsgespräch oder mittels eines Hörtexts eingeführt,
+anschliessend wird dazu ein Text gelesen und sein kultureller Hintergrund erschlossen; zum Abschluss beantworten die Lernenden schriftlich vorgegebene
+Verständnisfragen). Im gesamten Kompetenzerwerb wie auch in der Auseinandersetzung mit kulturellen Themen werden sprachliche Lernstrategien eingeübt.
+Eines der Lerngebiete ist der interkulturellen Verständigung und der Kultur gewidmet, wobei neben Literatur und anderen Künsten auch Wissenschaft, Technik,
+Wirtschaft und Politik in ihren kulturell bedeutsamen Aspekten betrachtet werden. Im Typ Wirtschaft des mit dem Beruf (EFZ) verwandten FH-Fachbereichs
+Wirtschaft und Dienstleistungen nimmt die Beschäftigung mit literarischen und anderen künstlerischen Ausdrucksformen entsprechend der höheren
+Lektionenzahl einen breiteren Raum ein.
+
+Seite 24
+
+Lehrplan
+Wirtschaftsmittelschule 2015
+Als Bezugsrahmen für den Unterricht im Bereich der vier Grundfertigkeiten (Hörverstehen, Lesen, Sprechen, Schreiben) dient der Gemeinsame Europäische
+Referenzrahmen für Sprachen (GER). Das jeweils zu erreichende Niveau nach GER wird im Teil «Lerngebiete und fachliche Kompetenzen» in
+zusammengefasster Form angegeben. Dies erleichtert es den Lehrkräften, sich beim Erarbeiten der Fachlehrpläne ebenfalls auf die Deskriptoren des GER und
+des Europäischen Sprachenportfolios (ESP) abzustützen. Am Ende des Berufsmaturitätsunterrichts verfügen die Lernenden über Mindestkompetenzen im
+Bereich des Niveaus B2 (Lerngebiete und fachliche Kompetenzen, Gruppe 2). Die Deskriptoren vom ersten bis vierten Semester entsprechen dem Niveau B1
+nach GER, diejenigen vom fünften und sechsten Semester dem Niveau B2.
+
+3. Überfachliche Kompetenzen
+Die Lernenden werden in den folgenden überfachlichen Kompetenzen besonders gefördert:
+
+
+
+
+
+
+
+Reflexive Fähigkeiten: die eigenen Sprachkenntnisse einschätzen, dazu Bilanz ziehen und Lernschritte planen
+Sozialkompetenz: mit Meinungen anderer sowie mit Widerständen und Konflikten konstruktiv umgehen
+Sprachkompetenz: Interpretations-, Kommunikations- und Präsentationsstrategien einsetzen; Sprache als grundlegendes Medium von Kommunikation,
+Welterschliessung und Identitätsbildung verstehen
+Interkulturelle Kompetenz: den eigenen kulturellen Hintergrund kennen, Offenheit gegenüber anderen Kulturen entwickeln und sich im Dialog der
+Kulturen einbringen; gesellschaftliche Entwicklungen in Gegenwart und Geschichte wahrnehmen und vergleichen
+Arbeits- und Lernverhalten: effiziente Lern- und Arbeitsstrategien entwickeln sowie diese selbstständig und kooperativ anwenden und auswerten
+Umgang mit Informations- und Kommunikationstechnologien (IKT-Kompetenzen): IKT zur Informationsgewinnung und -vermittlung selbstständig und
+bewusst einsetzen (Recherchen, Textverarbeitung, Präsentationen); Onlinehilfen wie Wörterbücher und Lernprogramme für selbstständiges Lernen
+nutzen; webbasierte Plattformen zur Kommunikation und Publikation im persönlichen und fachlichen Bereich verwenden
+
+Seite 25
+
+Lehrplan
+Wirtschaftsmittelschule 2015
+
+4. Lerngebiete und fachliche Kompetenzen
+
+Sem.
+
+Richtwerte
+Lektionen
+
+1.
+
+Lerngebiete und
+Teilgebiete
+
+Fachliche Kompetenzen
+
+15
+
+1. Rezeption
+
+Die Lernenden können
+
+8
+
+1.1. Hörverstehen und
+Seh-/ Hörverstehen
+
+
+
+
+7
+
+1.2. Leseverstehen
+
+
+
+
+1.
+
+in überblickbaren Sachinformationen über alltagsoder berufsbezogene Themen die Hauptaussagen
+und Einzelinformationen erkennen
+Reden oder Gespräche vorwiegend aus dem
+eigenen Fachgebiet verstehen, wenn deutlich und
+in der Standardsprache gesprochen wird
+
+Niveau A2/B1
+ Hör- und Sehtexte aus
+Schulbüchern, einfache
+Radio- und
+Fernsehnachrichten, Lieder,
+Gebrauchsanweisungen,
+Durchsagen, Wetterberichte,
+Telefonate, etc.
+ Repetition der Zahlen
+ Hörstrategien
+
+vertraute Texte nach gewünschten Informationen
+durchsuchen, um eine bestimmte Aufgabe zu lösen
+ein zweisprachiges Wörterbuch (auch online) zu Hilfe
+nehmen
+
+Niveau A2/B1
+ Schulbuchtexte zu
+verschiedenen Lebens- und
+Berufsbereichen
+ private Korrespondenz: Datum
+/ Ereignisse, Gefühle und
+Wünsche / Grussformeln
+ Statistiken: Zahlen, Brüche,
+Prozentsätze
+ vereinfachte literarische Texte
+ Bilder lesen: Bildbeschreibung
+
+20
+
+2. Mündliche Produktion
+und Interaktion
+
+Die Lernenden können
+
+10
+
+2.1. Mündliche Produktion
+
+
+
+
+
+Unterrichtsinhalte /
+Konkretisierungen
+
+eine gut verständliche Aussprache pflegen und die
+wichtigsten phonetischen Regeln richtig anwenden
+mit dem zur Verfügung stehenden Wortschatz in
+Alltagssituationen leicht zögernd oder mithilfe von
+Umschreibungen zurechtkommen
+Themen aus ihren Interessen- bzw. beruflichen
+Spezialgebieten zusammenhängend präsentieren
+und Nachfragen beantworten
+
+IDAF / POU / Hinweise /
+Empfehlungen
+
+Niveau A2/B1
+
+Berichte über Erfahrungen
+und Ereignisse
+
+kürzere Vorträge zu
+persönlichen
+Erfahrungsbereichen (z.B.
+Selbstporträts)
+
+Seite 26
+
+Lehrplan
+Wirtschaftsmittelschule 2015
+7
+
+2.2. Mündliche Interaktion
+
+
+
+
+
+
+
+
+
+
+1.
+
+ein breites Spektrum einfacher sprachlicher Mittel
+(Wortschatz, Redewendungen,
+Grammatikstrukturen) so flexibel und korrekt
+einsetzen, dass sich die Lernenden ohne allzu
+störende Pausen der Situation und dem Gegenüber
+angepasst ausdrücken
+an Gesprächen und beruflichen Besprechungen über
+vertraute Themen teilnehmen, persönliche
+Meinungen ausdrücken und Informationen
+austauschen
+zielorientiert kooperieren, an
+Dienstleistungsgesprächen (Begriff gemäss GER)
+teilnehmen und dabei die eigene Meinung und
+Reaktion begründen und erklären
+Interviews führen, indem sie detailliertere
+Informationen einholen und Aussagen
+zusammenfassen
+auch weniger routinemässige Situationen mündlich
+bewältigen (z.B. erklären, wenn etwas problematisch
+ist, oder sich beschweren)
+
+Niveau A2/B1
+
+Simulation von
+Telefongesprächen,
+Rollenspiele, Interviews
+
+einfache Ausdrücke der
+Meinungsäusserung
+
+wichtige Aussagen zu Themen von persönlichem
+oder aktuellem Interesse (z.B. den Wetterbericht
+oder technische Anweisungen) anderen Personen, je
+nach Situation, in der eigenen oder der Zielsprache
+mit einfachen Formulierungen oder mithilfe von
+Umschreibungen, erklärend weitergeben
+
+
+
+3
+
+2.3. Sprachmittlung/
+Mediation (Begriff gemäss
+GER): mündlich aus der
+eigenen oder der
+Zielsprache
+
+
+
+15
+
+3. Schriftliche Produktion
+und Interaktion
+
+Die Lernenden können
+
+8
+
+3.1. Schriftliche Produktion
+
+
+
+
+
+4
+
+3.2. Schriftliche Interaktion
+
+
+
+
+die Regeln der Rechtschreibung, der Grammatik und
+der Textgestaltung so anwenden, dass die Texte
+verständlich sind
+zu vertrauten Themen einfache,
+zusammenhängende Texte verfassen
+kurze Berichte in einem üblichen Standardformat
+schreiben, um Sachinformationen weiterzugeben
+und Handlungen zu begründen
+in Briefen und Mitteilungen einfache Informationen
+von unmittelbarer Bedeutung austauschen
+Notizen mit einfachen Informationen schreiben
+
+Übersetzungen,
+Zusammenfassungen und
+Vereinfachungen von
+Informationen
+
+Niveau A2/B1
+Zusammenfassungen,
+Erlebnisberichte, persönliche
+Korrespondenz; siehe auch
+1.2.
+
+
+
+
+
+
+Nachfragen per Mail
+Briefwechsel
+
+Seite 27
+
+Lehrplan
+Wirtschaftsmittelschule 2015
+
+1.
+
+3
+
+3.3. Sprachmittlung/
+Mediation (Begriff gemäss
+GER): schriftlich aus der
+eigenen oder der
+Zielsprache
+
+
+
+8
+
+4. Sprachreflexion und
+Strategien
+
+Die Lernenden können
+
+2
+
+4.1. Selbstevaluation
+
+
+
+
+
+2
+
+4.2. Rezeptionsstrategien
+
+
+
+
+
+2
+
+4.3. Produktionsstrategien
+
+
+
+
+die wichtigsten Inhalte vertrauter mündlicher und
+schriftlicher Texte, je nach Situation, in der
+gemeinsamen oder in der eigenen Sprache mit
+einfachen Formulierungen oder mithilfe eines
+Wörterbuches für andere Personen notieren
+
+Sprachenlernen mittels Checklisten (und allenfalls
+Einträgen im Dossier in ihrem Sprachenportfolio
+evaluieren)
+eventuell mit Hilfe eines Sprachenportfolios und mit
+Unterstützung der Lehrperson Ziele zu ihren
+sprachlichen Kompetenzen formulieren und
+Lernschritte planen
+über das Erlernen von verschiedenen Sprachen
+nachdenken
+
+
+
+Telefonnotizen, etc.
+
+
+
+Selbstevaluation in
+Schulbüchern
+Wichtigkeit des Erlernens von
+verschiedenen Sprachen
+Erkennung und Verbesserung
+von Fehlern
+
+
+
+
+eine Vielfalt von Verstehensstrategien einsetzen
+(z.B. beim Hören und Lesen Schlüsselwörter
+erkennen oder Wörter aus dem Kontext
+erschliessen)
+Lesestrategien wie überfliegendes Lesen, selektives
+Lesen, Querlesen, Vermutungen über den weiteren
+Textverlauf oder intelligentes Raten gezielt einsetzen
+Wörterbücher und elektronische Medien als
+Lernhilfen adäquat anwenden
+mit dem vorhandenen Sprachmaterial kreativ
+umgehen, um neue Ausdrucksweisen zu
+erschliessen
+den Schreibprozess planen (d.h. mit
+Textproduktionsstrategien wie Brainstorming,
+Gliederung der Ideen, Entwerfen und Überarbeiten
+umgehen)
+
+
+
+
+
+
+
+2
+
+4.4. Interaktionsstrategien
+
+
+
+
+
+
+einfache Gespräche über vertraute oder persönlich
+interessierende Themen führen
+Teile von Gesagtem wiederholen
+andere bitten, das Gesagte zu erklären
+paralinguistische Strategien wie Mimik, Gestik und
+Körpersprache bewusst anwenden
+
+
+
+
+Synonymie, Antonymie,
+Definition von Wörtern,
+Paraphrasen
+Strategien zum Lernen von
+Vokabeln
+Erstellen von Mind-Maps für
+kleinere persönliche Texte
+oder mündliche Beiträge
+Gedichte
+Sprachspiele
+Rollenspiele über Hobbies,
+Ferien, zu Lektüren
+Rollenspiele zu geschäftlichen
+Situationen 
+Telefongespräche, etc.
+
+Seite 28
+
+Lehrplan
+Wirtschaftsmittelschule 2015
+1.
+
+5
+
+5. Soziokulturelle
+Merkmale
+
+Die Lernenden können
+
+5
+
+5.1. Soziokulturelle
+Unterschiede und
+Höflichkeitskonventionen
+
+
+
+
+
+1.
+
+die wichtigsten soziokulturellen Unterschiede (Sitten,
+Denkweisen, Verhalten) zwischen der fremden und
+der eigenen Sprachgemeinschaft erkennen und
+angemessen handeln
+die wichtigsten Höflichkeitskonventionen anwenden
+
+
+
+
+
+z.B. Jugendsprache
+Gesprächspartner in der
+korrekten Form ansprechen
+formale Anredeformen und
+Grussformeln in Mails und
+Briefen, korrekte
+Dankesformeln
+
+17
+
+6. Kultur und
+interkulturelle
+Verständigung
+
+Die Lernenden können
+
+3
+
+6.1. Persönliches und
+berufliches Umfeld
+
+
+
+Erfahrungen aus ihrem gewohnten Umfeld mit
+Berichten über ähnliche Ereignisse oder Situationen
+aus fremden Kulturen vergleichen
+
+
+
+bei Lese- und Hörtexten
+Herstellen von Bezügen zur
+eigenen Lebenswelt und
+Kultur
+
+4
+
+6.2. Zeitgeschehen und
+Medien
+
+
+
+Merkmale der Berichterstattung über Fragen des
+Zeitgeschehens in den Medien der Zielsprache
+erfassen und mit der Wahrnehmung der
+Sachverhalte in der eigenen Kultur vergleichen
+Untersuchen der Medienlandschaft
+
+
+
+Presse und elektronische
+Medien
+Bedeutung, Wichtigkeit und
+Aktualität der französischen
+Sprache schweiz- und
+weltweit
+Suisse romande,
+Francophonie
+internationale Unternehmen in
+der Schweiz
+
+
+
+
+
+
+
+2
+
+6.3. Wirtschaft und
+Gesellschaft
+
+
+
+
+
+aus dem eigenen Erfahrungsbereich vertraute
+Organisationsformen in Wirtschaft und Gesellschaft
+ansatzweise mit entsprechenden Erscheinungen im
+Bereich der Zielsprache vergleichen
+Aspekte der Schweiz als vielsprachiges Land mit
+unterschiedlichen kulturellen und wirtschaftlichen
+Eigenheiten in Grundzügen Aussenstehenden
+vorstellen
+
+
+
+
+z.B. Gesundheitswesen,
+Dienstleistungsbetriebe
+Vergleich welsche und
+italienische Schweiz
+
+Seite 29
+
+Lehrplan
+Wirtschaftsmittelschule 2015
+8
+
+6.6. Literatur und andere
+Künste
+
+
+
+
+kürzere literarische Texte, Comics und Lieder lesen
+und beschreiben sowie persönliche Reaktionen
+darauf formulieren
+Beispiele aus bildender Kunst und Film nach
+Anleitung beschreiben sowie Beobachtungen und
+Eindrücke dazu formulieren
+
+
+
+
+
+
+
+
+
+In einfacher Sprache
+geschriebene Erzählungen,
+Kurzgeschichten, Krimis,
+Drehbücher, Comics aus dem
+20./21. Jahrhundert
+Beschreibung und Erklärung
+von Figuren, Handlungen,
+Beziehungen, Themen
+narratologisches Vokabular
+(narrateur/narratrice, auteur,
+personnage, protagoniste,
+etc.)
+Zusammenfassungen
+themenbezogene Lieder
+
+Seite 30
+
+Lehrplan
+Wirtschaftsmittelschule 2015
+2.
+
+10
+
+1. Rezeption
+
+Die Lernenden können
+
+5
+
+1.1. Hörverstehen und
+Seh-/ Hörverstehen
+
+
+
+
+5
+
+1.2. Leseverstehen
+
+
+
+
+in überblickbaren Sachinformationen über alltagsoder berufsbezogene Themen die Hauptaussagen
+und Einzelinformationen erkennen
+Reden oder Gespräche vorwiegend aus dem
+eigenen Fachgebiet verstehen, wenn deutlich und
+in der Standardsprache gesprochen wird
+
+Niveau B1
+ Hör- und Sehtexte aus
+Schulbüchern, einfache
+Radio- und
+Fernsehnachrichten, Lieder,
+Gebrauchsanweisungen,
+Durchsagen, Wetterberichte,
+Telefonate, etc.
+ Repetition der Zahlen
+ Hörstrategien
+
+vertraute Texte nach gewünschten Informationen
+durchsuchen, um eine bestimmte Aufgabe zu lösen
+ein zweisprachiges Wörterbuch (auch online) zu Hilfe
+nehmen
+
+Niveau B1
+ Schulbuchtexte zu
+verschiedenen Lebens- und
+Berufsbereichen
+ private Korrespondenz: Datum
+/ Ereignisse, Gefühle und
+Wünsche / Grussformeln
+ Statistiken: Zahlen, Brüche,
+Prozentsätze
+ vereinfachte literarische Texte
+ Bilder lesen: Bildbeschreibung
+
+Seite 31
+
+Lehrplan
+Wirtschaftsmittelschule 2015
+2.
+
+15
+
+2. Mündliche Produktion
+und Interaktion
+
+Die Lernenden können
+
+6
+
+2.1. Mündliche Produktion
+
+
+
+
+
+6
+
+2.2. Mündliche Interaktion
+
+
+
+
+
+
+
+
+
+
+eine gut verständliche Aussprache pflegen und die
+wichtigsten phonetischen Regeln richtig anwenden
+mit dem zur Verfügung stehenden Wortschatz in
+Alltagssituationen leicht zögernd oder mithilfe von
+Umschreibungen zurechtkommen
+Themen aus ihren Interessen- bzw. beruflichen
+Spezialgebieten zusammenhängend präsentieren
+und Nachfragen beantworten
+
+Niveau B1
+
+Berichte über Erfahrungen
+und Ereignisse
+
+kürzere Vorträge zu
+persönlichen
+Erfahrungsbereichen (z.B.
+Familienstammbaum)
+
+ein breites Spektrum einfacher sprachlicher Mittel
+(Wortschatz, Redewendungen,
+Grammatikstrukturen) so flexibel und korrekt
+einsetzen, dass sich die Lernenden ohne allzu
+störende Pausen der Situation und dem Gegenüber
+angepasst ausdrücken
+an Gesprächen und beruflichen Besprechungen über
+vertraute Themen teilnehmen, persönliche
+Meinungen ausdrücken und Informationen
+austauschen
+zielorientiert kooperieren, an
+Dienstleistungsgesprächen (Begriff gemäss GER)
+teilnehmen und dabei die eigene Meinung und
+Reaktion begründen und erklären
+Interviews führen, indem sie detailliertere
+Informationen einholen und Aussagen
+zusammenfassen
+auch weniger routinemässige Situationen mündlich
+bewältigen (z.B. erklären, wenn etwas problematisch
+ist, oder sich beschweren)
+
+Niveau B1
+
+Simulation von
+Telefongesprächen,
+Rollenspielen, Interviews,
+Vorstellungsgesprächen
+(auch im Hinblick auf ev.
+Praktika in der
+Welschschweiz)
+
+einfache Ausdrücke der
+Meinungsäusserung
+
+Deutsch / andere
+Fächer: Sinnvoller
+Aufbau und
+wirkungsvoller
+Hilfsmitteleinsatz bei
+Präsentationen
+
+Geschichte:
+Sozial- und
+Alltagsgeschichte, Rolle der
+Ehe und moderne Formen
+des Zusammenlebens, von
+der Agrar- zur
+Dienstleistungsgesell-schaft
+
+Geographie / Wirtschaft:
+Porträts von welschen
+Kantonen, ev. mit Exkursion
+verbunden,
+siehe auch 3.1. und 6.2.
+
+
+
+
+
+
+Vorstellen von
+Lieblingsfilmszenen /
+diese im szenischen
+Spiel auf Französisch
+nachspielen
+Poetryslamprojekt
+
+Seite 32
+
+Lehrplan
+Wirtschaftsmittelschule 2015
+3
+
+2.3. Sprachmittlung/
+Mediation (Begriff gemäss
+GER): mündlich aus der
+eigenen oder der
+Zielsprache
+
+
+
+wichtige Aussagen zu Themen von persönlichem
+oder aktuellem Interesse (z.B. den Wetterbericht
+oder technische Anweisungen) anderen Personen, je
+nach Situation, in der eigenen oder der Zielsprache
+mit einfachen Formulierungen oder mithilfe von
+Umschreibungen, erklärend weitergeben
+
+
+
+
+Übersetzungen,
+Zusammenfassungen und
+Vereinfachungen von
+Informationen
+
+Seite 33
+
+Lehrplan
+Wirtschaftsmittelschule 2015
+2.
+
+13
+
+3. Schriftliche Produktion
+und Interaktion
+
+Die Lernenden können
+
+5
+
+3.1. Schriftliche Produktion
+
+
+
+
+
+5
+
+3.2. Schriftliche Interaktion
+
+
+
+
+2.
+
+die Regeln der Rechtschreibung, der Grammatik und
+der Textgestaltung so anwenden, dass die Texte
+verständlich sind
+zu vertrauten Themen einfache,
+zusammenhängende Texte verfassen
+kurze Berichte in einem üblichen Standardformat
+schreiben, um Sachinformationen weiterzugeben
+und Handlungen zu begründen
+in Briefen und Mitteilungen einfache Informationen
+von unmittelbarer Bedeutung austauschen
+Notizen mit einfachen Informationen schreiben
+
+3
+
+3.3. Sprachmittlung/
+Mediation (Begriff gemäss
+GER): schriftlich aus der
+eigenen oder der
+Zielsprache
+
+
+
+8
+
+4. Sprachreflexion und
+Strategien
+
+Die Lernenden können
+
+2
+
+4.1. Selbstevaluation
+
+
+
+
+
+
+die wichtigsten Inhalte vertrauter mündlicher und
+schriftlicher Texte, je nach Situation, in der
+gemeinsamen oder in der eigenen Sprache mit
+einfachen Formulierungen oder mithilfe eines
+Wörterbuches für andere Personen notieren
+
+Sprachenlernen mittels Checklisten (und allenfalls
+Einträgen im Dossier in ihrem Sprachenportfolio
+evaluieren)
+eventuell mit Hilfe eines Sprachenportfolios und mit
+Unterstützung der Lehrperson Ziele zu ihren
+sprachlichen Kompetenzen formulieren und
+Lernschritte planen
+über das Erlernen von verschiedenen Sprachen
+nachdenken
+
+Niveau B1
+Zusammenfassungen,
+Erlebnisberichte, persönliche
+Korrespondenz; siehe auch
+1.2.
+
+
+
+
+
+
+Lebensläufe und
+Bewerbungsschreiben im
+Hinblick auf Praktika oder
+Sommerjobs, formale
+Anpassung an aktuelle
+Anforderungen
+Nachfragen per Mail
+Briefwechsel
+
+
+
+Telefonnotizen, etc.
+
+
+
+Selbstevaluation in
+Schulbüchern
+Wichtigkeit des Erlernens von
+verschiedenen Sprachen
+Erkennung und Verbesserung
+von Fehlern
+
+
+
+
+
+
+
+
+siehe auch 2.1.
+
+ Informatik:
+Bewerbung auf Französisch
+verfassen
+
+Seite 34
+
+Lehrplan
+Wirtschaftsmittelschule 2015
+2
+
+4.2. Rezeptionsstrategien
+
+
+
+
+
+2
+
+4.3. Produktionsstrategien
+
+
+
+
+eine Vielfalt von Verstehensstrategien einsetzen
+(z.B. beim Hören und Lesen Schlüsselwörter
+erkennen oder Wörter aus dem Kontext
+erschliessen)
+Lesestrategien wie überfliegendes Lesen, selektives
+Lesen, Querlesen, Vermutungen über den weiteren
+Textverlauf oder intelligentes Raten gezielt einsetzen
+Wörterbücher und elektronische Medien als
+Lernhilfen adäquat anwenden
+mit dem vorhandenen Sprachmaterial kreativ
+umgehen, um neue Ausdrucksweisen zu
+erschliessen
+den Schreibprozess planen (d.h. mit
+Textproduktionsstrategien wie Brainstorming,
+Gliederung der Ideen, Entwerfen und Überarbeiten
+umgehen)
+
+
+
+
+
+
+
+2
+
+4.4. Interaktionsstrategien
+
+
+
+
+
+
+2.
+
+einfache Gespräche über vertraute oder persönlich
+interessierende Themen führen
+Teile von Gesagtem wiederholen
+andere bitten, das Gesagte zu erklären
+paralinguistische Strategien wie Mimik, Gestik und
+Körpersprache bewusst anwenden
+
+5
+
+5. Soziokulturelle
+Merkmale
+
+Die Lernenden können
+
+5
+
+5.1. Soziokulturelle
+Unterschiede und
+Höflichkeitskonventionen
+
+
+
+
+
+
+
+
+Synonymie, Antonymie,
+Definition von Wörtern,
+Paraphrasen
+Strategien zum Lernen von
+Vokabeln
+Erstellen von Mind-Maps für
+kleinere persönliche Texte
+oder mündliche Beiträge
+Gedichte
+Sprachspiele
+Rollenspiele zu Szenen aus
+den literarischen Textes
+Rollenspiele zu geschäftlichen
+Situationen 
+Telefongespräche, etc.
+
+die wichtigsten soziokulturellen Unterschiede (Sitten,
+Denkweisen, Verhalten) zwischen der fremden und
+der eigenen Sprachgemeinschaft erkennen und
+angemessen handeln
+die wichtigsten Höflichkeitskonventionen anwenden
+(z.B. die formalen Anredeformen, korrekte Dankesund Grussformeln)
+
+Seite 35
+
+Lehrplan
+Wirtschaftsmittelschule 2015
+2.
+
+17
+
+6. Kultur und
+interkulturelle
+Verständigung
+
+Die Lernenden können
+
+3
+
+6.1. Persönliches und
+berufliches Umfeld
+
+
+
+Erfahrungen aus ihrem gewohnten Umfeld mit
+Berichten über ähnliche Ereignisse oder Situationen
+aus fremden Kulturen vergleichen
+
+4
+
+6.2. Zeitgeschehen und
+Medien
+
+
+
+Merkmale der Berichterstattung über Fragen des
+Zeitgeschehens in den Medien der Zielsprache
+erfassen und mit der Wahrnehmung der
+Sachverhalte in der eigenen Kultur vergleichen
+die Medienlandschaft in der Zielsprache in ihren
+Grundzügen verstehen
+
+
+
+
+
+
+
+
+
+2
+
+6.3. Wirtschaft und
+Gesellschaft
+
+
+
+
+
+8
+
+6.6. Literatur und andere
+Künste
+
+
+
+
+aus dem eigenen Erfahrungsbereich vertraute
+Organisationsformen in Wirtschaft und Gesellschaft
+ansatzweise mit entsprechenden Erscheinungen im
+Bereich der Zielsprache vergleichen
+Aspekte der Schweiz als vielsprachiges Land mit
+unterschiedlichen kulturellen und wirtschaftlichen
+Eigenheiten in Grundzügen Aussenstehenden
+vorstellen
+
+
+
+Aufbau eines Unternehmens
+behandeln (Organigramm)
+
+kürzere literarische Texte, Comics und Lieder lesen
+und beschreiben sowie persönliche Reaktionen
+darauf formulieren
+Beispiele aus bildender Kunst und Film nach
+Anleitung beschreiben sowie Beobachtungen und
+Eindrücke dazu formulieren
+
+
+
+in einfacher Sprache
+geschriebene Erzählungen,
+Kurzgeschichten, Krimis,
+Drehbücher, Comics aus dem
+20./21. Jahrhundert / Niveau
+B1
+Beschreibung und Erklärung
+von Figuren, Handlungen,
+Beziehungen, Themen
+narratologisches Vokabular
+(narrateur/narratrice, auteur,
+personnage, protagoniste,
+etc.)
+Zusammenfassungen
+themenbezogene Lieder
+
+
+
+
+
+
+
+3.
+
+10
+
+1. Rezeption
+
+Presse und elektronische
+Medien
+Bedeutung, Wichtigkeit und
+Aktualität der französischen
+Sprache schweiz- und
+weltweit
+Suisse romande,
+Francophonie
+internationale Unternehmen in
+der Schweiz
+
+
+siehe 1. Semester, 2.1.
+
+Die Lernenden können
+
+Seite 36
+
+Lehrplan
+Wirtschaftsmittelschule 2015
+5
+
+1.1. Hörverstehen und
+Seh-/ Hörverstehen
+
+
+
+
+5
+
+1.2. Leseverstehen
+
+
+
+
+3.
+
+in überblickbaren Sachinformationen über alltagsoder berufsbezogene Themen die Hauptaussagen
+und Einzelinformationen erkennen
+Reden oder Gespräche vorwiegend aus dem
+eigenen Fachgebiet verstehen, wenn deutlich und
+in der Standardsprache gesprochen wird
+
+Niveau B1
+ einfache Originaldokumente:
+Radio- und
+Fernsehnachrichten, Filme,
+Internetsendungen, Hörspiele
+ zusätzlich DELF-Hörtexte
+
+vertraute Texte nach gewünschten Informationen
+durchsuchen, um eine bestimmte Aufgabe zu lösen
+ein zweisprachiges Wörterbuch (auch online) zu Hilfe
+nehmen
+
+Niveau B1
+ Schulbuchtexte, leichtere
+literarische Texte sowie
+Sachtexte
+ DELF-Textverständnis
+
+15
+
+2. Mündliche Produktion
+und Interaktion
+
+Die Lernenden können
+
+5
+
+2.1. Mündliche Produktion
+
+
+
+
+
+eine gut verständliche Aussprache pflegen und die
+wichtigsten phonetischen Regeln richtig anwenden
+mit dem zur Verfügung stehenden Wortschatz in
+Alltagssituationen leicht zögernd oder mithilfe von
+Umschreibungen zurechtkommen
+Themen aus ihren Interessen- bzw. beruflichen
+Spezialgebieten zusammenhängend präsentieren
+und Nachfragen beantworten
+
+Niveau B1
+ Erklärung und Begründung
+von Vorlieben und
+Zukunftsplänen, Vergleichen
+ Mitteilen von Träumen,
+Hoffnungen und Zielen
+ Wiedergabe einer Handlung
+(Buch/Film) und Beschreibung
+von Reaktionen
+ Präsentationen zu
+verschiedenen Bereichen des
+Berufslebens und der
+Gesellschaft und Wirtschaft
+
+ Englisch:
+Probleme der Grossstadt
+anhand von Liedtexten
+
+
+
+siehe auch 1.1.
+
+
+
+Techniken der
+Visualisierung vertiefen
+siehe auch 1.1.
+Präsentation von
+französischen „objets
+cultes“ (von der Idee
+zum wirtschaftlichen
+Erfolgsprodukt)
+
+
+
+
+Seite 37
+
+Lehrplan
+Wirtschaftsmittelschule 2015
+5
+
+2.2. Mündliche Interaktion
+
+
+
+
+
+
+
+
+
+
+3.
+
+ein breites Spektrum einfacher sprachlicher Mittel
+(Wortschatz, Redewendungen,
+Grammatikstrukturen) so flexibel und korrekt
+einsetzen, dass sich die Lernenden ohne allzu
+störende Pausen der Situation und dem Gegenüber
+angepasst ausdrücken
+an Gesprächen und beruflichen Besprechungen über
+vertraute Themen teilnehmen, persönliche
+Meinungen ausdrücken und Informationen
+austauschen
+zielorientiert kooperieren, an
+Dienstleistungsgesprächen (Begriff gemäss GER)
+teilnehmen und dabei die eigene Meinung und
+Reaktion begründen und erklären
+Interviews führen, indem sie detailliertere
+Informationen einholen und Aussagen
+zusammenfassen
+auch weniger routinemässige Situationen mündlich
+bewältigen (z.B. erklären, wenn etwas problematisch
+ist, oder sich beschweren)
+
+Niveau B1
+ Konversationsübungen in
+verschiedenen Bereichen des
+beruflichen Alltags, der
+Gesellschaft, der Wirtschaft
+und Politik
+ Grundwortschatz der
+Argumentation
+ Aufbau und Stichhaltigkeit der
+Argumentation
+ Feedbackkultur (z.B.
+Schülerfeedbacks nach
+Präsentationen)
+
+wichtige Aussagen zu Themen von persönlichem
+oder aktuellem Interesse (z.B. den Wetterbericht
+oder technische Anweisungen) anderen Personen, je
+nach Situation, in der eigenen oder der Zielsprache
+mit einfachen Formulierungen oder mithilfe von
+Umschreibungen, erklärend weitergeben
+
+
+
+5
+
+2.3. Sprachmittlung/
+Mediation (Begriff gemäss
+GER): mündlich aus der
+eigenen oder der
+Zielsprache
+
+
+
+13
+
+3. Schriftliche Produktion
+und Interaktion
+
+Die Lernenden können
+
+5
+
+3.1. Schriftliche Produktion
+
+
+
+
+
+5
+
+3.2. Schriftliche Interaktion
+
+
+
+
+
+
+auf Interviews
+basierende Porträts von
+französischsprachigen
+Personen, die in der
+Schweiz leben (allenfalls
+im Zusammenhang mit
+Francophonie, siehe
+auch 6.2.)
+
+
+
+siehe auch 2.1. und 2.2.
+
+Übersetzungen,
+Zusammenfassungen und
+Vereinfachungen von
+Informationen
+
+die Regeln der Rechtschreibung, der Grammatik und
+der Textgestaltung so anwenden, dass die Texte
+verständlich sind
+zu vertrauten Themen einfache,
+zusammenhängende Texte verfassen
+kurze Berichte in einem üblichen Standardformat
+schreiben, um Sachinformationen weiterzugeben
+und Handlungen zu begründen
+
+Niveau B1
+ beschreibende Texte zu
+verschiedenen Themen der
+Gesellschaft und Umwelt,
+etc., siehe auch 4.3.
+ Optimierung von
+Internetrecherchen
+
+in Briefen und Mitteilungen einfache Informationen
+von unmittelbarer Bedeutung austauschen
+Notizen mit einfachen Informationen schreiben
+
+
+
+
+
+
+Nachfragen per Mail
+Briefwechsel
+SMS-Sprache
+Teilnahme in Internetforen
+
+Seite 38
+
+Lehrplan
+Wirtschaftsmittelschule 2015
+
+3.
+
+3
+
+3.3. Sprachmittlung/
+Mediation (Begriff gemäss
+GER): schriftlich aus der
+eigenen oder der
+Zielsprache
+
+
+
+8
+
+4. Sprachreflexion und
+Strategien
+
+Die Lernenden können
+
+2
+
+4.1. Selbstevaluation
+
+
+
+
+
+
+2
+
+4.2. Rezeptionsstrategien
+
+
+
+
+
+2
+
+4.3. Produktionsstrategien
+
+
+
+
+2
+
+4.4. Interaktionsstrategien
+
+
+
+
+
+
+die wichtigsten Inhalte vertrauter mündlicher und
+schriftlicher Texte, je nach Situation, in der
+gemeinsamen oder in der eigenen Sprache mit
+einfachen Formulierungen oder mithilfe eines
+Wörterbuches für andere Personen notieren
+
+Sprachenlernen mittels Checklisten (und allenfalls
+Einträgen im Dossier in ihrem Sprachenportfolio
+evaluieren)
+eventuell mit Hilfe eines Sprachenportfolios und mit
+Unterstützung der Lehrperson Ziele zu ihren
+sprachlichen Kompetenzen formulieren und
+Lernschritte planen
+über das Erlernen von verschiedenen Sprachen
+nachdenken
+
+
+
+
+Telefonnotizen, etc.
+eigene Zusammenfassungen
+
+
+
+Selbstevaluation in
+Schulbüchern
+Wichtigkeit des Erlernens von
+verschiedenen Sprachen
+Erkennung und Verbesserung
+von Fehlern
+Parallelen zwischen
+Französisch und Englisch
+(Italienisch...) erkennen und
+im eigenen Lernprozess
+gewinnbringend einsetzen
+
+
+
+
+
+eine Vielfalt von Verstehensstrategien einsetzen
+(z.B. beim Hören und Lesen Schlüsselwörter
+erkennen oder Wörter aus dem Kontext
+erschliessen)
+Lesestrategien wie überfliegendes Lesen, selektives
+Lesen, Querlesen, Vermutungen über den weiteren
+Textverlauf oder intelligentes Raten gezielt einsetzen
+Wörterbücher und elektronische Medien als
+Lernhilfen adäquat anwenden
+mit dem vorhandenen Sprachmaterial kreativ
+umgehen, um neue Ausdrucksweisen zu
+erschliessen
+den Schreibprozess planen (d.h. mit
+Textproduktionsstrategien wie Brainstorming,
+Gliederung der Ideen, Entwerfen und Überarbeiten
+umgehen)
+
+
+
+einfache Gespräche über vertraute oder persönlich
+interessierende Themen führen
+Teile von Gesagtem wiederholen
+andere bitten, das Gesagte zu erklären
+paralinguistische Strategien wie Mimik, Gestik und
+Körpersprache bewusst anwenden
+
+
+
+
+
+
+
+
+
+Synonymie, Antonymie,
+Definition von Wörtern,
+Paraphrasen
+Erstellen von Mind-Maps für
+kleinere persönliche Texte
+oder mündliche Beiträge
+Gedichte
+Sprachspiele
+Rollenspiele zu Szenen aus
+den literarischen Textes
+Rollenspiele zu geschäftlichen
+Situationen 
+Telefongespräche, etc.
+
+Seite 39
+
+Lehrplan
+Wirtschaftsmittelschule 2015
+3.
+
+3
+
+5. Soziokulturelle
+Merkmale
+
+Die Lernenden können
+
+3
+
+5.1. Soziokulturelle
+Unterschiede und
+Höflichkeitskonventionen
+
+
+
+
+
+3.
+
+die wichtigsten soziokulturellen Unterschiede (Sitten,
+Denkweisen, Verhalten) zwischen der fremden und
+der eigenen Sprachgemeinschaft erkennen und
+angemessen handeln
+die wichtigsten Höflichkeitskonventionen anwenden
+(z.B. die formalen Anredeformen, korrekte Dankesund Grussformeln)
+
+11
+
+6. Kultur und
+interkulturelle
+Verständigung
+
+Die Lernenden können
+
+1
+
+6.2. Zeitgeschehen und
+Medien
+
+
+
+
+
+Merkmale der Berichterstattung über Fragen des
+Zeitgeschehens in den Medien der Zielsprache
+erfassen und mit der Wahrnehmung der
+Sachverhalte in der eigenen Kultur vergleichen
+die Medienlandschaft in der Zielsprache in ihren
+Grundzügen verstehen
+
+
+
+
+
+
+
+
+1
+
+6.3. Wirtschaft und
+Gesellschaft
+
+
+
+
+
+Presse und elektronische
+Medien
+Bedeutung, Wichtigkeit und
+Aktualität der französischen
+Sprache schweiz- und
+weltweit
+Suisse romande,
+Francophonie
+internationale Unternehmen in
+der Schweiz
+Aufbau eines Zeitungsartikels
+
+aus dem eigenen Erfahrungsbereich vertraute
+Organisationsformen in Wirtschaft und Gesellschaft
+ansatzweise mit entsprechenden Erscheinungen im
+Bereich der Zielsprache vergleichen
+Aspekte der Schweiz als vielsprachiges Land mit
+unterschiedlichen kulturellen und wirtschaftlichen
+Eigenheiten in Grundzügen Aussenstehenden
+vorstellen
+
+
+
+Aufbau eines Unternehmens
+behandeln (Organigramm)
+
+
+
+Organisation des
+Rechtsstaats Frankreich und
+seine Parteien
+
+2
+
+6.4. Staat und Recht
+
+
+
+die Grundzüge der staatlichen Organisation und des
+Rechtswesens der Schweiz mit ähnlichen
+Erscheinungen in Ländern der Zielsprache
+vergleichen
+
+1
+
+6.5. Wissenschaft, Umwelt
+und Kultur
+
+
+
+Analogien und Unterschiede in der
+Medienberichterstattung zu Fragen von
+Wissenschaft, Umwelt und Kultur erkennen
+
+
+
+Diskussion von aktuellen
+politischen Themen in
+Frankreich
+
+Seite 40
+
+Lehrplan
+Wirtschaftsmittelschule 2015
+5
+
+6.6. Literatur und andere
+Künste
+
+
+
+
+
+literarische Texte lesen und beschreiben sowie
+persönliche Reaktionen darauf formulieren
+Beispiele aus bildender Kunst und Film nach
+Anleitung beschreiben sowie Beobachtungen und
+Eindrücke dazu formulieren
+Werke im gesellschaftlichen und geschichtlichen
+Umfeld einordnen
+
+
+
+
+
+
+
+
+
+1
+
+6.7. Dokumentation
+interkultureller Erfahrungen
+
+
+
+Erzählungen,
+Kurzgeschichten, Krimis,
+Drehbücher, kürzere und
+einfachere Romane,
+Theaterstücke / Niveau B1
+Beschreibung und Erklärung
+von Figuren, Handlungen,
+Beziehungen, Themen,
+Struktur
+narratologisches Vokabular
+(narrateur/narratrice, auteur,
+personnage, protagoniste,
+etc.)
+gesellschaftliche Aspekte
+Buch-/Filmkritik
+
+z.B. mithilfe des Europäischen Sprachenportfolios
+(ESP) interkulturelle Erfahrungen persönlicher oder
+beruflicher Natur dokumentieren
+
+Seite 41
+
+Lehrplan
+Wirtschaftsmittelschule 2015
+4.
+
+7
+
+1. Rezeption
+
+Die Lernenden können
+
+4
+
+1.1. Hörverstehen und
+Seh-/ Hörverstehen
+
+
+
+
+3
+
+1.2. Leseverstehen
+
+
+
+
+4.
+
+in überblickbaren Sachinformationen über alltagsoder berufsbezogene Themen die Hauptaussagen
+und Einzelinformationen erkennen
+Reden oder Gespräche vorwiegend aus dem
+eigenen Fachgebiet verstehen, wenn deutlich und
+in der Standardsprache gesprochen wird
+
+Niveau B1/B2
+ einfache Originaldokumente:
+Radio- und
+Fernsehnachrichten, Filme,
+Internetsendungen, Hörspiele
+ zusätzlich DELF-Hörtexte
+
+vertraute Texte nach gewünschten Informationen
+durchsuchen, um eine bestimmte Aufgabe zu lösen
+ein zweisprachiges Wörterbuch (auch online) zu Hilfe
+nehmen
+
+Niveau B1/B2
+ leichtere literarische
+Originaltexte sowie Sachtexte
+ DELF-Textverständnis
+
+11
+
+2. Mündliche Produktion
+und Interaktion
+
+Die Lernenden können
+
+4
+
+2.1. Mündliche Produktion
+
+
+
+
+
+eine gut verständliche Aussprache pflegen und die
+wichtigsten phonetischen Regeln richtig anwenden
+mit dem zur Verfügung stehenden Wortschatz in
+Alltagssituationen leicht zögernd oder mithilfe von
+Umschreibungen zurechtkommen
+Themen aus ihren Interessen- bzw. beruflichen
+Spezialgebieten zusammenhängend präsentieren
+und Nachfragen beantworten
+
+Niveau B1/B2
+ Erklärung und Begründung
+von Vorlieben und
+Zukunftsplänen, Vergleichen
+ Mitteilen von Träumen,
+Hoffnungen und Zielen
+ Wiedergabe einer Handlung
+(Buch/Film) und Beschreibung
+von Reaktionen
+ Präsentationen zu
+verschiedenen Bereichen der
+Gesellschaft, Wirtschaft und
+Politik
+
+
+
+
+
+Techniken der
+Visualisierung vertiefen
+Wirtschaft: Länder der
+Francophonie; siehe
+auch 3.1.
+Vorstellen der
+Praktikumsfirma mit
+Erfahrungsbericht
+
+Seite 42
+
+Lehrplan
+Wirtschaftsmittelschule 2015
+4
+
+2.2. Mündliche Interaktion
+
+
+
+
+
+
+
+
+
+
+4.
+
+ein breites Spektrum einfacher sprachlicher Mittel
+(Wortschatz, Redewendungen,
+Grammatikstrukturen) so flexibel und korrekt
+einsetzen, dass sich die Lernenden ohne allzu
+störende Pausen der Situation und dem Gegenüber
+angepasst ausdrücken
+an Gesprächen und beruflichen Besprechungen über
+vertraute Themen teilnehmen, persönliche
+Meinungen ausdrücken und Informationen
+austauschen
+zielorientiert kooperieren, an
+Dienstleistungsgesprächen (Begriff gemäss GER)
+teilnehmen und dabei die eigene Meinung und
+Reaktion begründen und erklären
+Interviews führen, indem sie detailliertere
+Informationen einholen und Aussagen
+zusammenfassen
+auch weniger routinemässige Situationen mündlich
+bewältigen (z.B. erklären, wenn etwas problematisch
+ist oder sich beschweren)
+
+Niveau B1/B2
+ Konversationsübungen in
+verschiedenen Bereichen des
+beruflichen Alltags, der
+Gesellschaft, der Wirtschaft
+und Politik
+ Grundwortschatz der
+Argumentation
+ Aufbau und Stichhaltigkeit der
+Argumentation
+ Feedbackkultur (z.B.
+Schülerfeedbacks nach
+Präsentationen)
+
+wichtige Aussagen zu Themen von persönlichem
+oder aktuellem Interesse (z.B. den Wetterbericht
+oder technische Anweisungen) anderen Personen, je
+nach Situation, in der eigenen oder der Zielsprache
+mit einfachen Formulierungen oder mithilfe von
+Umschreibungen, erklärend weitergeben
+
+
+
+3
+
+2.3. Sprachmittlung/
+Mediation (Begriff gemäss
+GER): mündlich aus der
+eigenen oder der
+Zielsprache
+
+
+
+10
+
+3. Schriftliche Produktion
+und Interaktion
+
+Die Lernenden können
+
+4
+
+3.1. Schriftliche Produktion
+
+
+
+
+
+4
+
+3.2. Schriftliche Interaktion
+
+
+
+
+
+
+siehe 3. Semester, 2.2.
+
+
+
+siehe auch 2.1. und 6.6.
+
+Übersetzungen,
+Zusammenfassungen und
+Vereinfachungen von
+Informationen
+
+die Regeln der Rechtschreibung, der Grammatik und
+der Textgestaltung so anwenden, dass die Texte
+verständlich sind
+zu vertrauten Themen einfache,
+zusammenhängende Texte verfassen
+kurze Berichte in einem üblichen Standardformat
+schreiben, um Sachinformationen weiterzugeben
+und Handlungen zu begründen
+
+Niveau B1/B2
+ beschreibende Texte zu
+verschiedenen Themen der
+Politik, Gesellschaft, Umwelt,
+Wirtschaft etc., siehe auch
+4.3.
+ Film- und Literaturkritiken
+ Optimierung von
+Internetrecherchen
+
+in Briefen und Mitteilungen einfache Informationen
+von unmittelbarer Bedeutung austauschen
+Notizen mit einfachen Informationen schreiben
+
+
+
+
+
+
+Nachfragen per Mail
+Briefwechsel
+SMS-Sprache
+Teilnahme in Internetforen
+
+Seite 43
+
+Lehrplan
+Wirtschaftsmittelschule 2015
+
+4.
+
+2
+
+3.3. Sprachmittlung/
+Mediation (Begriff gemäss
+GER): schriftlich aus der
+eigenen oder der
+Zielsprache
+
+
+
+4
+
+4. Sprachreflexion und
+Strategien
+
+Die Lernenden können
+
+1
+
+4.1. Selbstevaluation
+
+
+
+
+
+1
+
+4.2. Rezeptionsstrategien
+
+
+
+
+
+1
+
+4.3. Produktionsstrategien
+
+
+
+
+1
+
+4.4. Interaktionsstrategien
+
+
+
+
+
+
+4.
+
+2
+
+5. Soziokulturelle
+Merkmale
+
+die wichtigsten Inhalte vertrauter mündlicher und
+schriftlicher Texte, je nach Situation, in der
+gemeinsamen oder in der eigenen Sprache mit
+einfachen Formulierungen oder mithilfe eines
+Wörterbuches für andere Personen notieren
+
+Sprachenlernen mittels Checklisten (und allenfalls
+Einträgen im Dossier in ihrem Sprachenportfolio
+evaluieren)
+eventuell mit Hilfe eines Sprachenportfolios und mit
+Unterstützung der Lehrperson Ziele zu ihren
+sprachlichen Kompetenzen formulieren und
+Lernschritte planen
+über das Erlernen von verschiedenen Sprachen
+nachdenken
+
+
+
+
+Telefonnotizen, etc.
+eigene Zusammenfassungen
+
+
+
+Selbstevaluation in
+Schulbüchern
+Wichtigkeit des Erlernens von
+verschiedenen Sprachen
+Erkennung und Verbesserung
+von Fehlern
+
+
+
+
+eine Vielfalt von Verstehensstrategien einsetzen
+(z.B. beim Hören und Lesen Schlüsselwörter
+erkennen oder Wörter aus dem Kontext
+erschliessen)
+Lesestrategien wie überfliegendes Lesen, selektives
+Lesen, Querlesen, Vermutungen über den weiteren
+Textverlauf oder intelligentes Raten gezielt einsetzen
+Wörterbücher und elektronische Medien als
+Lernhilfen adäquat anwenden
+mit dem vorhandenen Sprachmaterial kreativ
+umgehen, um neue Ausdrucksweisen zu
+erschliessen
+den Schreibprozess planen (d.h. mit
+Textproduktionsstrategien wie Brainstorming,
+Gliederung der Ideen, Entwerfen und Überarbeiten
+umgehen)
+
+
+
+einfache Gespräche über vertraute oder persönlich
+interessierende Themen führen
+Teile von Gesagtem wiederholen
+andere bitten, das Gesagte zu erklären
+paralinguistische Strategien wie Mimik, Gestik und
+Körpersprache bewusst anwenden
+
+
+
+
+
+
+
+
+
+Synonymie, Antonymie,
+Definition von Wörtern,
+Paraphrasen
+Erstellen von Mind-Maps für
+kleinere persönliche Texte
+oder mündliche Beiträge
+Gedichte
+Sprachspiele
+Rollenspiele zu Szenen aus
+den literarischen Textes
+Rollenspiele zu geschäftlichen
+Situationen 
+Telefongespräche, etc.
+
+Die Lernenden können
+
+Seite 44
+
+Lehrplan
+Wirtschaftsmittelschule 2015
+2
+
+5.1. Soziokulturelle
+Unterschiede und
+Höflichkeitskonventionen
+
+
+
+
+
+4.
+
+die wichtigsten soziokulturellen Unterschiede (Sitten,
+Denkweisen, Verhalten) zwischen der fremden und
+der eigenen Sprachgemeinschaft erkennen und
+angemessen handeln
+die wichtigsten Höflichkeitskonventionen anwenden
+(z.B. die formalen Anredeformen, korrekte Dankesund Grussformeln)
+
+11
+
+6. Kultur und
+interkulturelle
+Verständigung
+
+Die Lernenden können
+
+1
+
+6.2. Zeitgeschehen und
+Medien
+
+
+
+
+
+1
+
+6.3. Wirtschaft und
+Gesellschaft
+
+
+
+
+
+Merkmale der Berichterstattung über Fragen des
+Zeitgeschehens in den Medien der Zielsprache
+erfassen und mit der Wahrnehmung der
+Sachverhalte in der eigenen Kultur vergleichen
+die Medienlandschaft in der Zielsprache in ihren
+Grundzügen verstehen
+
+
+
+
+
+
+Presse und elektronische
+Medien
+internationale Unternehmen in
+der Schweiz
+Aufbau eines Zeitungsartikels
+eigene Meinung zum aktuellen
+Zeitgeschehen ausdrücken
+
+aus dem eigenen Erfahrungsbereich vertraute
+Organisationsformen in Wirtschaft und Gesellschaft
+ansatzweise mit entsprechenden Erscheinungen im
+Bereich der Zielsprache vergleichen
+Aspekte der Schweiz als vielsprachiges Land mit
+unterschiedlichen kulturellen und wirtschaftlichen
+Eigenheiten in Grundzügen Aussenstehenden
+vorstellen
+
+1
+
+6.4. Staat und Recht
+
+
+
+die Grundzüge der staatlichen Organisation und des
+Rechtswesens der Schweiz mit ähnlichen
+Erscheinungen in Ländern der Zielsprache
+vergleichen
+
+2
+
+6.5. Wissenschaft, Umwelt
+und Kultur
+
+
+
+Analogien und Unterschiede in der
+Medienberichterstattung zu Fragen von
+Wissenschaft, Umwelt und Kultur erkennen
+
+
+
+Organisation des
+Rechtsstaats Frankreich und
+seine Parteien
+
+
+
+Aktuelle politische
+Themen in Frankreich
+diskutieren
+
+Seite 45
+
+Lehrplan
+Wirtschaftsmittelschule 2015
+5
+
+6.6. Literatur und andere
+Künste
+
+
+
+
+
+literarische Texte lesen und beschreiben sowie
+persönliche Reaktionen darauf formulieren
+Beispiele aus bildender Kunst und Film nach
+Anleitung beschreiben sowie Beobachtungen und
+Eindrücke dazu formulieren
+Werke im gesellschaftlichen und geschichtlichen
+Umfeld einordnen
+
+
+
+
+
+
+
+
+
+
+1
+
+6.7. Dokumentation
+interkultureller Erfahrungen
+
+
+
+Erzählungen,
+Kurzgeschichten, Krimis,
+Drehbücher, kürzere und
+einfachere Romane,
+Theaterstücke / Niveau B1/B2
+Beschreibung und Erklärung
+von Figuren, Handlungen,
+Beziehungen, Themen,
+Struktur
+narratologisches Vokabular
+(narrateur/narratrice, auteur,
+personnage, protagoniste,
+etc.)
+gesellschaftliche Aspekte
+Buch-/Filmkritik
+Literaturverfilmungen
+
+
+
+Nach Lektüre von
+Kurzgeschichten eigene
+kurze Geschichten
+verfassen / gelesene
+oder selbst verfasste
+Kurzgeschichten in
+einem One Minute Film
+darstellen; ev. Teilnahme
+am One Minute Festival
+in Aarau (Mai)
+
+
+
+Filme im Zeitraffer als
+One Minute Film
+darstellen
+
+z.B. mithilfe des Europäischen Sprachenportfolios
+(ESP) interkulturelle Erfahrungen persönlicher oder
+beruflicher Natur dokumentieren
+
+Seite 46
+
+Lehrplan
+Wirtschaftsmittelschule 2015
+5.
+
+10
+
+1. Rezeption
+
+Die Lernenden können
+
+5
+
+1.1. Hörverstehen und
+Seh-/ Hörverstehen
+
+
+
+
+5
+
+1.2. Leseverstehen
+
+
+
+
+
+5.
+
+in überblickbaren Sachinformationen über alltagsoder berufsbezogene Themen die Hauptaussagen
+und Einzelinformationen erkennen
+längere Redebeiträge und Vorträge verstehen und
+auch komplexerer Argumentation folgen, wenn das
+Thema einigermassen vertraut ist
+
+Niveau B2
+ Nachrichtensendungen,
+aktuelle Reportagen,
+Diskussionen, Spielfilme mit
+klarer Diktion in
+Standardsprache.
+ DELF-Hörtexte
+
+Texte nach gewünschten Informationen
+durchsuchen, um eine bestimmte Aufgabe zu lösen
+ein einsprachiges Wörterbuch zu Hilfe nehmen
+Artikel und Berichte über Probleme der Gegenwart
+lesen und verstehen, in denen die Schreibenden
+eine bestimmte Haltung oder einen bestimmten
+Standpunkt vertreten
+
+Niveau B2
+ auch anspruchsvollere
+Originaltexte (Literatur- und
+Sachtexte)
+ DELF-Textverständnis
+
+13
+
+2. Mündliche Produktion
+und Interaktion
+
+Die Lernenden können
+
+5
+
+2.1. Mündliche Produktion
+
+
+
+
+
+
+
+eine korrekte Aussprache pflegen
+mit einem erweiterten Wortschatz spontan und recht
+fliessend zurechtkommen
+Themen aus ihren Interessen- bzw. beruflichen
+Spezialgebieten zusammenhängend und detailliert
+präsentieren, dabei recht frei sprechen (Stichworte)
+und den Kontakt mit dem Publikum herstellen,
+Nachfragen beantworten
+Standpunkte zu aktuellen Fragen erläutern, Vor- und
+Nachteil verschiedener Möglichkeiten angeben
+
+Niveau B2
+
+Präsentationen, auch von
+Lektüren
+
+Erwerb der wichtigsten
+Verknüpfungsmittel zur
+logischen Präsentation von
+Inhalten
+
+Vorbereitung mündlicher
+Produktionen analog DELFPrüfung : Freier Bericht über
+längere Zeit anhand von
+Mind-Maps
+
+
+
+
+siehe auch 6.6.
+Geographie /
+Geschichte / Wirtschaft:
+Globalisierung: Vom
+Rohstoff zum
+Endprodukt
+
+Seite 47
+
+Lehrplan
+Wirtschaftsmittelschule 2015
+5
+
+2.2. Mündliche Interaktion
+
+
+
+
+
+
+
+
+
+
+5.
+
+ein breites Spektrum sprachlicher Mittel (Wortschatz,
+Redewendungen, Grammatikstrukturen) flexibel und
+korrekt einsetzen, um sich der Situation und dem
+Gegenüber angepasst auszudrücken
+an Gesprächen und beruflichen Besprechungen über
+verschiedene Themen teilnehmen, persönliche
+Meinungen ausdrücken und Informationen
+austauschen
+zielorientiert kooperieren, an
+Dienstleistungsgesprächen (Begriff gemäss GER)
+teilnehmen und dabei die eigene Meinung und
+Reaktion begründen und erklären
+Interviews führen, indem sie detailliertere
+Informationen einholen und Aussagen
+zusammenfassen
+auch weniger routinemässige Situationen mündlich
+bewältigen (z.B. erklären, wenn etwas problematisch
+ist, oder sich beschweren)
+
+Niveau B2
+ Konversationsübungen in
+verschiedenen Bereichen der
+Gesellschaft, der Wirtschaft
+und Politik, z.B.
+Gruppendiskussionen / TVDebatten
+ Grundwortschatz der
+Argumentation
+ Aufbau und Stichhaltigkeit der
+Argumentation
+ Feedbackkultur (z.B.
+Schülerfeedbacks nach
+Präsentationen)
+
+wichtige Aussagen zu Themen von persönlichem
+oder aktuellem Interesse (z.B. den Wetterbericht
+oder technische Anweisungen) anderen Personen, je
+nach Situation, in der eigenen oder der Zielsprache
+mit einfachen Formulierungen oder mithilfe von
+Umschreibungen, erklärend weitergeben
+
+
+
+3
+
+2.3. Sprachmittlung/
+Mediation (Begriff gemäss
+GER): mündlich aus der
+eigenen oder der
+Zielsprache
+
+
+
+11
+
+3. Schriftliche Produktion
+und Interaktion
+
+Die Lernenden können
+
+4
+
+3.1. Schriftliche Produktion
+
+
+
+
+
+die Regeln der Rechtschreibung, der Grammatik und
+der Textgestaltung so anwenden, dass die Texte
+verständlich sind
+In einem Text Argumente für und/oder gegen einen
+Standpunkt darlegen
+Verschiedene Textformen beherrschen
+
+Übersetzungen,
+Zusammenfassungen und
+Vereinfachungen von
+Informationen
+
+Niveau B2
+ Vertiefung des Wortschatzes
+zur Argumentation
+ Kennenlernen der wichtigsten
+Verknüpfungsmittel
+ Vorbereitung schriftlicher
+Produktionen analog DELFPrüfung, z.B. Leserbriefe oder
+offizielle Briefe, in denen
+Anliegen vertreten werden,
+kurze Artikel
+
+Seite 48
+
+Lehrplan
+Wirtschaftsmittelschule 2015
+4
+
+3.2. Schriftliche Interaktion
+
+
+
+
+Briefe und Mitteilungen der Geschäftskorrespondenz
+adäquat auf Kundenanliegen eingehen
+
+
+
+
+
+5.
+
+3
+
+3.3. Sprachmittlung/
+Mediation (Begriff gemäss
+GER): schriftlich aus der
+eigenen oder der
+Zielsprache
+
+
+
+4
+
+4. Sprachreflexion und
+Strategien
+
+Die Lernenden können
+
+1
+
+4.1. Selbstevaluation
+
+
+
+
+
+1
+
+4.2. Rezeptionsstrategien
+
+
+
+
+
+1
+
+4.3. Produktionsstrategien
+
+
+
+
+Allgemeiner Brief,
+Reservationen, Anfragen,
+Offerten, Bestellungen,
+Reklamationen nach gängigen
+Normen
+Verwendung von
+Textbausteinen und
+Geschäftssprache
+
+die wichtigsten Inhalte vertrauter mündlicher und
+schriftlicher Texte, je nach Situation, in der
+gemeinsamen oder in der eigenen Sprache mit
+einfachen Formulierungen oder mithilfe eines
+Wörterbuches für andere Personen notieren
+
+Sprachenlernen mittels Checklisten (und allenfalls
+Einträgen im Dossier in ihrem Sprachenportfolio
+evaluieren)
+eventuell mit Hilfe eines Sprachenportfolios und mit
+Unterstützung der Lehrperson Ziele zu ihren
+sprachlichen Kompetenzen formulieren und
+Lernschritte planen
+über das Erlernen von verschiedenen Sprachen
+nachdenken
+
+
+
+
+
+Selbstevaluation in
+Schulbüchern
+Wichtigkeit des Erlernens von
+verschiedenen Sprachen
+Erkennung und Verbesserung
+von Fehlern
+
+eine Vielfalt von Verstehensstrategien einsetzen
+(z.B. beim Hören und Lesen Schlüsselwörter
+erkennen oder Wörter aus dem Kontext
+erschliessen)
+Lesestrategien wie überfliegendes Lesen, selektives
+Lesen, Querlesen, Vermutungen über den weiteren
+Textverlauf oder intelligentes Raten gezielt einsetzen
+Wörterbücher und elektronische Medien als
+Lernhilfen adäquat anwenden
+mit dem vorhandenen Sprachmaterial kreativ
+umgehen, um neue Ausdrucksweisen zu
+erschliessen
+den Schreibprozess planen (d.h. mit
+Textproduktionsstrategien wie Brainstorming,
+Gliederung der Ideen, Entwerfen und Überarbeiten
+umgehen)
+
+
+
+
+
+
+Synonymie, Antonymie,
+Definition von Wörtern,
+Paraphrasen
+Erstellung von Mind-Maps für
+kleinere persönliche Texte
+oder mündliche Beiträge
+Gedichte
+Sprachspiele
+
+Seite 49
+
+Lehrplan
+Wirtschaftsmittelschule 2015
+1
+
+4.4. Interaktionsstrategien
+
+
+
+
+
+
+5.
+
+2
+
+5. Soziokulturelle
+Merkmale
+
+Die Lernenden können
+
+2
+
+5.1. Soziokulturelle
+Unterschiede und
+Höflichkeitskonventionen
+
+
+
+
+
+5.
+
+einfache Gespräche über vertraute oder persönlich
+interessierende Themen führen
+Teile von Gesagtem wiederholen
+andere bitten, das Gesagte zu erklären
+paralinguistische Strategien wie Mimik, Gestik und
+Körpersprache bewusst anwenden
+
+6. Kultur und
+interkulturelle
+Verständigung
+
+Die Lernenden können
+
+1
+
+6.1. Persönliches und
+berufliches Umfeld
+
+
+
+Erfahrungen aus ihrem gewohnten Umfeld mit
+Berichten über ähnliche Ereignisse oder Situationen
+aus fremden Kulturen vergleichen
+
+1
+
+6.2. Zeitgeschehen und
+Medien
+
+
+
+Merkmale der Berichterstattung über Fragen des
+Zeitgeschehens in den Medien der Zielsprache
+erfassen und mit der Wahrnehmung der
+Sachverhalte in der eigenen Kultur vergleichen
+die Medienlandschaft in der Zielsprache in ihren
+Grundzügen verstehen
+
+2
+
+6.3. Wirtschaft und
+Gesellschaft
+
+
+
+
+
+1
+
+6.4. Staat und Recht
+
+
+
+
+
+Rollenspiele zu Szenen aus
+den literarischen Textes
+Rollenspiele zu geschäftlichen
+Situationen 
+Telefongespräche, etc.
+
+die wichtigsten soziokulturellen Unterschiede (Sitten,
+Denkweisen, Verhalten) zwischen der fremden und
+der eigenen Sprachgemeinschaft erkennen und
+angemessen handeln
+die wichtigsten Höflichkeitskonventionen anwenden
+(z.B. die formalen Anredeformen, korrekte Dankesund Grussformeln)
+
+14
+
+
+
+
+
+aus dem eigenen Erfahrungsbereich vertraute
+Organisationsformen in Wirtschaft und Gesellschaft
+ansatzweise mit entsprechenden Erscheinungen im
+Bereich der Zielsprache vergleichen
+Aspekte der Schweiz als vielsprachiges Land mit
+unterschiedlichen kulturellen und wirtschaftlichen
+Eigenheiten in Grundzügen Aussenstehenden
+vorstellen
+
+
+
+
+
+
+Presse und elektronische
+Medien
+internationale Unternehmen in
+der Schweiz
+Aufbau eines Zeitungsartikels
+Ausdruck der eigenen
+Meinung zum aktuellen
+Zeitgeschehen
+
+
+
+Migration mit Thementag
+
+die Grundzüge der staatlichen Organisation und des
+Rechtswesens der Schweiz mit ähnlichen
+Erscheinungen in Ländern der Zielsprache
+vergleichen
+
+Seite 50
+
+Lehrplan
+Wirtschaftsmittelschule 2015
+2
+
+6.5. Wissenschaft, Umwelt
+und Kultur
+
+
+
+Analogien und Unterschiede in der
+Medienberichterstattung zu Fragen von
+Wissenschaft, Umwelt und Kultur erkennen
+
+
+
+
+
+6
+
+6.6. Literatur und andere
+Künste
+
+
+
+
+
+
+
+
+1
+
+6.7. Dokumentation
+interkultureller Erfahrungen
+
+
+
+literarische Texte (Kurzgeschichten, Gedichte,
+Theaterstücke, Textausschnitte aus längeren
+Werken) von unterschiedlicher Komplexität,
+vorzugsweise aus der zeitgenössischen Literatur,
+verstehen, einordnen und diskutieren
+bis zum Ende des 6. Semesters 3 ganze literarische
+Werke inhaltlich beschreiben und in ihrem
+gesellschaftlichen, geschichtlichen und kulturellen
+Umfeld situieren
+repräsentative Werke aus bildender Kunst, Film und
+anderen Künsten beschreiben, einordnen und
+diskutieren
+eigene Beobachtungen zu kulturellen Werken und
+Phänomenen vorlegen und Interpretationsansätze
+entwickeln
+
+
+
+
+
+
+
+
+
+
+
+Erzählungen,
+Kurzgeschichten, Krimis,
+Drehbücher, Romane,
+Theaterstücke / Niveau B2
+Beschreibung und Erklärung
+von Figuren, Handlungen,
+Beziehungen, Themen,
+Struktur
+narratologisches Vokabular
+(narrateur/narratrice, auteur,
+personnage, protagoniste,
+etc.)
+gesellschaftliche Aspekte
+Buch-/Filmkritik
+Literaturverfilmungen
+
+Vergleich der West- und
+Deutschschweizer
+Berichterstattung zu
+einem aktuellen Anlass
+Werbung in den Medien
+und Produktion von
+Werbefilmen
+
+ Salon littéraire
+(kritische Gruppendiskussion
+über ein literarisches Werk
+mit Publikum)
+
+
+
+Exkursion mit Vor- und
+Nachbehandlung
+(Theater, Film,
+Ausstellungen)
+
+
+
+Geschichte: z.B. Shoa in
+Literatur und Geschichte
+
+z.B. mithilfe des Europäischen Sprachenportfolios
+(ESP) interkulturelle Erfahrungen persönlicher oder
+beruflicher Natur dokumentieren
+
+Seite 51
+
+Lehrplan
+Wirtschaftsmittelschule 2015
+6.
+
+8
+
+1. Rezeption
+
+Die Lernenden können
+
+4
+
+1.1. Hörverstehen und
+Seh-/ Hörverstehen
+
+
+
+
+4
+
+1.2. Leseverstehen
+
+
+
+
+
+6.
+
+in überblickbaren Sachinformationen über alltagsoder berufsbezogene Themen die Hauptaussagen
+und Einzelinformationen erkennen
+längere Redebeiträge und Vorträge verstehen und
+auch komplexerer Argumentation folgen, wenn das
+Thema einigermassen vertraut ist
+
+Niveau B2
+ Nachrichtensendungen,
+aktuelle Reportagen,
+Diskussionen, Spielfilme mit
+klarer Diktion in
+Standardsprache.
+ DELF-Hörtexte
+
+Texte nach gewünschten Informationen
+durchsuchen, um eine bestimmte Aufgabe zu lösen
+ein einsprachiges Wörterbuch zu Hilfe nehmen
+Artikel und Berichte über Probleme der Gegenwart
+lesen und verstehen, in denen die Schreibenden
+eine bestimmte Haltung oder einen bestimmten
+Standpunkt vertreten
+
+Niveau B2
+ auch anspruchsvollere
+Originaltexte (Literatur- und
+Sachtexte)
+ DELF-Textverständnis
+
+10
+
+2. Mündliche Produktion
+und Interaktion
+
+Die Lernenden können
+
+5
+
+2.1. Mündliche Produktion
+
+
+
+
+
+
+
+eine korrekte Aussprache pflegen
+mit einem erweiterten Wortschatz spontan und recht
+fliessend zurechtkommen
+Themen aus ihren Interessen- bzw. beruflichen
+Spezialgebieten zusammenhängend und detailliert
+präsentieren, dabei recht frei sprechen (Stichworte)
+und den Kontakt mit dem Publikum herstellen,
+Nachfragen beantworten
+Standpunkte zu aktuellen Fragen erläutern, Vor- und
+Nachteil verschiedener Möglichkeiten angeben
+
+Niveau B2
+
+Präsentationen, auch von
+Lektüren
+
+Erwerb der wichtigsten
+Verknüpfungsmittel zur
+logischen Präsentation von
+Inhalten
+
+Vorbereitung mündlicher
+Produktionen analog DELFPrüfung: Freier Bericht über
+längere Zeit anhand von
+Mind-Maps
+
+
+
+siehe auch 6.6.
+
+Seite 52
+
+Lehrplan
+Wirtschaftsmittelschule 2015
+5
+
+2.2. Mündliche Interaktion
+
+
+
+
+
+
+
+
+
+
+6.
+
+ein breites Spektrum sprachlicher Mittel (Wortschatz,
+Redewendungen, Grammatikstrukturen) flexibel und
+korrekt einsetzen, um sich der Situation und dem
+Gegenüber angepasst auszudrücken
+an Gesprächen und beruflichen Besprechungen über
+verschiedene Themen teilnehmen, persönliche
+Meinungen ausdrücken und Informationen
+austauschen
+zielorientiert kooperieren, an
+Dienstleistungsgesprächen (Begriff gemäss GER)
+teilnehmen und dabei die eigene Meinung und
+Reaktion begründen und erklären
+Interviews führen, indem sie detailliertere
+Informationen einholen und Aussagen
+zusammenfassen
+auch weniger routinemässige Situationen mündlich
+bewältigen (z.B. erklären, wenn etwas problematisch
+ist oder sich beschweren)
+
+6
+
+3. Schriftliche Produktion
+und Interaktion
+
+Die Lernenden können
+
+3
+
+3.1. Schriftliche Produktion
+
+
+
+
+
+die Regeln der Rechtschreibung, der Grammatik und
+der Textgestaltung so anwenden, dass die Texte
+verständlich sind
+In einem Text Argumente für und/oder gegen einen
+Standpunkt darlegen
+Verschiedene Textformen beherrschen
+
+Niveau B2
+ Vertiefung des Wortschatzes
+zur Argumentation
+ Kennenlernen der wichtigsten
+Verknüpfungsmittel
+ Vorbereitung schriftlicher
+Produktionen analog DELFPrüfung, z.B. Leserbriefe oder
+offizielle Briefe, in denen
+Anliegen vertreten werden,
+kurze Artikel
+
+
+
+
+Briefe und Mitteilungen der Geschäftskorrespondenz
+adäquat auf Kundenanliegen eingehen
+
+
+
+
+
+3
+
+3.2. Schriftliche Interaktion
+
+Niveau B2
+ Konversationsübungen in
+verschiedenen Bereichen der
+Gesellschaft, der Wirtschaft
+und Politik, z.B.
+Gruppendiskussionen / TVDebatten
+ Grundwortschatz der
+Argumentation
+ Aufbau und Stichhaltigkeit der
+Argumentation
+ Feedbackkultur (z.B.
+Schülerfeedbacks nach
+Präsentationen)
+
+
+
+6.
+
+9
+
+6. Kultur und
+interkulturelle
+Verständigung
+
+Allgemeiner Brief,
+Reservationen, Anfragen,
+Offerten, Bestellungen,
+Reklamationen nach gängigen
+Normen
+Verwendung von
+Textbausteinen und
+Geschäftssprache
+
+Die Lernenden können
+
+Seite 53
+
+Lehrplan
+Wirtschaftsmittelschule 2015
+1
+
+6.1. Persönliches und
+berufliches Umfeld
+
+
+
+Erfahrungen aus ihrem gewohnten Umfeld mit
+Berichten über ähnliche Ereignisse oder Situationen
+aus fremden Kulturen vergleichen
+
+2
+
+6.2. Zeitgeschehen und
+Medien
+
+
+
+Merkmale der Berichterstattung über Fragen des
+Zeitgeschehens in den Medien der Zielsprache
+erfassen und mit der Wahrnehmung der
+Sachverhalte in der eigenen Kultur vergleichen
+die Medienlandschaft in der Zielsprache in ihren
+Grundzügen verstehen
+
+
+
+2
+
+6.3. Wirtschaft und
+Gesellschaft
+
+
+
+
+
+6.4. Staat und Recht
+
+
+
+die Grundzüge der staatlichen Organisation und des
+Rechtswesens der Schweiz mit ähnlichen
+Erscheinungen in Ländern der Zielsprache
+vergleichen
+
+1
+
+6.5. Wissenschaft, Umwelt
+und Kultur
+
+
+
+Analogien und Unterschiede in der
+Medienberichterstattung zu Fragen von
+Wissenschaft, Umwelt und Kultur erkennen
+
+2
+
+6.6. Literatur und andere
+Künste
+
+
+
+literarische Originaltexte (Kurzgeschichten, Gedichte,
+Theaterstücke, Textausschnitte aus längeren
+Werken) sowie Comics und Lieder von
+unterschiedlicher Komplexität, vorzugsweise aus der
+zeitgenössischen Literatur, verstehen, einordnen und
+diskutieren
+bis zum Ende des 6. Semesters 3 ganze literarische
+Werke inhaltlich beschreiben und in ihrem
+gesellschaftlichen, geschichtlichen und kulturellen
+Umfeld situieren
+repräsentative Werke aus bildender Kunst, Film und
+anderen Künsten beschreiben, einordnen und
+diskutieren
+eigene Beobachtungen zu kulturellen Werken und
+Phänomenen vorlegen und Interpretationsansätze
+entwickeln
+
+
+
+
+
+
+
+
+Presse und elektronische
+Medien
+internationale Unternehmen in
+der Schweiz
+Aufbau eines Zeitungsartikels
+Ausdruck der eigenen
+Meinung zum aktuellen
+Zeitgeschehen
+
+aus dem eigenen Erfahrungsbereich vertraute
+Organisationsformen in Wirtschaft und Gesellschaft
+ansatzweise mit entsprechenden Erscheinungen im
+Bereich der Zielsprache vergleichen
+Aspekte der Schweiz als vielsprachiges Land mit
+unter-schiedlichen kulturellen und wirtschaftlichen
+Eigenheiten in Grundzügen Aussenstehenden
+vorstellen
+
+1
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Erzählungen,
+Kurzgeschichten, Krimis,
+Drehbücher, Romane,
+Theaterstücke / Niveau B2
+Beschreibung und Erklärung
+von Figuren, Handlungen,
+Beziehungen, Themen,
+Struktur
+narratologisches Vokabular
+(narrateur/narratrice, auteur,
+personnage, protagoniste,
+etc.)
+gesellschaftliche Aspekte
+Buch-/Filmkritik
+Literaturverfilmungen
+
+
+
+
+Tandem- oder
+Gruppenlektüre
+siehe auch 4. und 5.
+Semester 6.6.
+
+Seite 54
+
+Lehrplan
+Wirtschaftsmittelschule 2015
+
+Fach Englisch
+1. Allgemeines
+
+Grundlagen
+
+- Verordnung über die eidgenössische Berufsmaturität (Berufsmaturitätsverordnung BMV) 2009
+- Rahmenlehrplan für die Berufsmaturität 2012
+- Verordnung SBFI, Kauffrau/Kaufmann vom September 2011
+- Bildungsplan Kauffrau/Kaufmann EFZ vom 21. November 2014 für die schulisch organisierte Grundbildung
+sowie Teilrevision der Verordnung über die eidgenössische Berufsmaturität, erläuternder Bericht, Juni 2016
+1. Sem.
+
+Lektionenverteilung
+
+Schlussprüfung
+
+4
+
+2. Sem.
+
+4
+
+3. Sem.
+
+3
+
+4. Sem.
+
+3
+
+ENTWEDER Cambridge First (oder
+Advanced oder Proficiency)
+Certificate in English (extern) ODER
+Interne Schlussprüfung auf Niveau
+B2, die alle vier Sprachkompetenzen Einbezug in Abschlusszertifikate
+(Hörverstehen, Leseverstehen,
+Sprechen, Schreiben) umfasst
+(vgl. Änderungen Artikel 23 BMV
+gültig ab 1. August 2016)
+
+5. Sem.
+
+6. Sem.
+
+KSBA: 3
+KSBA: 3
+AKSA: 4 (3 ab SJ AKSA: 2 (3 ab SJ
+18/19)
+18/19)
+
+BM und EFZ
+
+2. Allgemeine Bildungsziele
+2. Allgemeine Bildungsziele
+Fremdsprachen sind in der mehrsprachigen Schweiz und in einer globalisierten Welt eine unerlässliche Voraussetzung für die Pflege zwischenmenschlicher
+Beziehungen und für eine erfolgreiche berufliche Tätigkeit im In- und Ausland. Sie sichern die Studierfähigkeit, motivieren zum selbstverantwortlichen und
+lebenslangen Lernen und bilden die Persönlichkeit, indem andere Kulturen erschlossen sowie Gemeinsamkeiten und Unterschiede zur eigenen kulturellen
+Herkunft entdeckt werden.
+Die Lerngebiete und fachlichen Kompetenzen werden hauptsächlich durch interaktives Sprachhandeln vermittelt und gefestigt. Die Lernenden erweitern das
+sprachliche Repertoire und entwickeln Kommunikationsstrategien in unterschiedlichen Lernsituationen sowie in Verbindung mit anderen Fächern. Der
+Kompetenzaufbau wird auf Schulebene weiter unterstützt durch Immersionsprojekte und Aufenthalte in anderen Sprachgebieten.
+Seite 55
+
+Lehrplan
+Wirtschaftsmittelschule 2015
+
+Im Fremdsprachenunterricht gilt der Grundsatz der integrierten Kompetenzen. Die Unterrichtseinheiten zeichnen sich dadurch aus, dass sich die Lerngebiete
+gegenseitig durchdringen und dass mehrere Kompetenzen ineinander greifen (z.B. ein Thema wird im Unterrichtsgespräch oder mittels eines Hörbeispiels
+eingeführt, anschliessend wird dazu ein Text gelesen und sein kultureller Hintergrund erschlossen; zum Abschluss beantworten die Lernenden schriftlich
+vorgegebene Verständnisfragen). Im gesamten Kompetenzerwerb wie auch in der Auseinandersetzung mit kulturellen Themen werden sprachliche
+Lernstrategien eingeübt.
+Eines der Lerngebiete ist der interkulturellen Verständigung und der Kultur gewidmet, wobei neben Literatur und anderen Künsten auch Wissenschaft, Technik,
+Wirtschaft und Politik in ihren kulturell bedeutsamen Aspekten betrachtet werden.
+Als Bezugsrahmen für den Unterricht im Bereich der vier Grundfertigkeiten (Hörverstehen, Lesen, Sprechen, Schreiben) dient der Gemeinsame Europäische
+Referenzrahmen für Sprachen (GER). Am Ende des Berufsmaturitätsunterrichts verfügen die Lernenden über Mindestkompetenzen im Bereich des Niveaus B2,
+was durch erfolgreiches Bestehen des Cambridge First Certificate in English oder einer vergleichbaren schulinternen Schlussprüfung bestätigt wird.
+Konkret bedeutet dies, dass der Studierende / die Studierende „[…] die Hauptinhalte komplexer Texte zu konkreten und abstrakten Themen verstehen [kann]; [er oder sie]
+versteht im eigenen Spezialgebiet auch Fachdiskussionen. Kann sich so spontan und fliessend verständigen, dass ein normales Gespräch mit Muttersprachlern ohne grössere
+Anstrengung auf beiden Seiten gut möglich ist. Kann sich zu einem breiten Themenspektrum klar und detailliert ausdrücken, einen Standpunkt zu einer aktuellen Frage
+erläutern und die Vor- und Nachteile verschiedener Möglichkeiten angeben.“ (vgl. http://www.europaeischer-referenzrahmen.de/. Zugriff: 03.05.2015).
+
+3. Überfachliche Kompetenzen
+Die Lernenden werden in den folgenden überfachlichen Kompetenzen besonders gefördert:
+
+
+
+
+
+
+
+Reflexive Fähigkeiten: die eigenen Sprachkenntnisse einschätzen, dazu Bilanz ziehen und Lernschritte planen
+Sozialkompetenz: mit Meinungen anderer sowie mit Widerständen und Konflikten konstruktiv umgehen
+Sprachkompetenz: Interpretations-, Kommunikations- und Präsentationsstrategien einsetzen; Sprache als grundlegendes Medium von Kommunikation,
+Welterschliessung und Identitätsbildung verstehen
+Interkulturelle Kompetenz: den eigenen kulturellen Hintergrund kennen, Offenheit gegenüber anderen Kulturen entwickeln und sich in den Dialog der Kulturen
+einbringen; gesellschaftliche Entwicklungen in Gegenwart und Geschichte wahrnehmen und vergleichen
+Arbeits- und Lernverhalten: effiziente Lern- und Arbeitsstrategien entwickeln sowie diese selbstständig und kooperativ anwenden und auswerten
+Umgang mit Informations- und Kommunikationstechnologien (IKT-Kompetenzen): IKT zur Informationsgewinnung und -vermittlung selbstständig und bewusst
+einsetzen (Recherchen, Textverarbeitung, Präsentationen); Onlinehilfen wie Wörterbücher und Lernprogramme für selbstständiges Lernen nutzen; webbasierte
+Plattformen zur Kommunikation und Publikation im persönlichen und fachlichen Bereich verwenden
+
+zusätzlich:
+
+Fremdsprachenaufenthalte: Sprachaufenthalte können einen echten Kontakt mit anderen Kulturen ermöglichen und die Sozialkompetenz fördern. Die
+Lernenden tauchen in die Sprache ein, sind umgeben davon und profitieren somit von einem «bain linguistique». Ausserdem befassen sie sich über einen
+Zeitraum von drei bis vier Wochen intensiver mit der Fremdsprache, als sie das während der regulären Schulzeit können, wodurch ein hoher Lernfortschritt
+gegeben ist. Die Sprachaufenthalte finden vor den Zertifikatsprüfungen statt und ermöglichen dadurch eine optimale Vorbereitung darauf.
+Seite 56
+
+Lehrplan
+Wirtschaftsmittelschule 2015
+
+4. Lerngebiete und fachliche Kompetenzen
+Sem.
+
+Richtwerte
+Lektionen
+
+1
+
+18
+
+1
+
+13
+
+Lerngebiete und Teilgebiete
+
+1. Rezeption
+1.1. Hörverstehen und Seh-/
+Hörverstehen
+
+
+
+in überblickbaren Sachinformationen über Alltagsthemen
+die Hauptaussagen und Einzelinformationen erkennen
+Reden oder Gespräche verstehen, wenn deutlich und in
+der Standardsprache gesprochen wird
+
+
+
+Kurze Mitteilungen (private und
+öffentliche Durchsagen)
+verstehen
+
+Interpretationsstrategien,
+reflexive Fähigkeiten,
+Konzentrationsfähigkeit
+(Bezug zu allen anderen
+Fächern)
+
+einfache und kurze Texte nach gewünschten
+Informationen durchsuchen, um eine bestimmte Aufgabe
+zu lösen
+
+
+
+Lesen von Texten zu vertrauten
+Themen; einfache
+Zeitungsmeldungen, Berichte
+
+Lesetechniken, Methoden des
+scanning / skimming
+(Bezug Deutsch, Französisch)
+
+eine gut verständliche Aussprache pflegen und die
+wichtigsten phonetischen Regeln richtig anwenden
+mit dem zur Verfügung stehenden Wortschatz in
+Alltagssituationen leicht zögernd oder mithilfe von
+Umschreibungen zurechtkommen
+
+
+
+Aussprache anhand von
+Lernplattformen ansehen,
+lernen, üben
+
+Wege zur Selbstkontrolle der
+Aussprache
+Selbstvertrauen beim
+Anwenden und Sprechen einer
+Fremdsprache
+
+ein breites Spektrum einfacher sprachlicher Mittel
+(Wortschatz, Strukturen) so flexibel und korrekt
+einsetzen, dass sich die Lernenden ohne allzu störende
+Pausen der Situation und dem Gegenüber angepasst
+ausdrücken
+an Gesprächen über vertraute Themen teilnehmen,
+persönliche Meinungen ausdrücken und Informationen
+austauschen
+
+
+
+In Partnerarbeit Informationen
+erfragen
+Automatisieren von typischen
+Wendungen in Alltagssituationen
+(z.B. Smalltalk)
+
+Vertreten der eigenen Meinung
+und der eigenen Interessen
+Problemlösungsstrategien und
+Reaktionen auf Veränderungen
+Gesprächsführung und
+adäquate Reaktion auf das
+Gegenüber
+(Bezug zu Fächern, in denen
+das Vertreten der eigenen
+Meinung ausdrücklich
+erwünscht ist)
+
+wichtige Aussagen zu Themen von persönlichem oder
+aktuellem Interesse (z.B. den Wetterbericht oder
+technische Anweisungen) mit einfachen Formulierungen
+oder mithilfe von Umschreibungen weitergeben
+
+
+
+Mediation von einer Sprache zur
+anderen Sprache, Informationen
+aus Diskussionsrunden
+weitergeben
+
+(Bezug zu Deutsch, Französisch)
+
+5
+
+1.2. Leseverstehen
+
+
+
+20
+
+2. Mündliche Produktion
+und Interaktion
+
+Die Lernenden können:
+
+6
+
+2.1. Mündliche Produktion
+
+
+
+1
+
+
+
+1
+
+10
+
+2.2. Mündliche Interaktion
+
+
+
+
+
+1
+
+4
+
+2.3. Sprachmittlung/
+Mediation (Begriff
+gemäss GER): mündlich
+aus der eigenen oder
+der Zielsprache
+
+
+
+20
+
+3. Schriftliche Produktion
+und Interaktion
+
+Die Lernenden können:
+
+1
+
+1
+
+IDAF / POU / Hinweise /
+Empfehlungen
+
+Die Lernenden können:
+
+
+
+1
+
+Unterrichtsinhalte /
+Konkretisierungen
+
+Fachliche Kompetenzen
+
+
+
+Seite 57
+
+Lehrplan
+Wirtschaftsmittelschule 2015
+8
+
+3.1. Schriftliche Produktion
+
+
+
+
+
+1
+
+7
+
+3.2. Schriftliche Interaktion
+
+1
+
+
+
+in Briefen und Mitteilungen einfache Informationen
+austauschen
+Notizen mit einfachen Informationen schreiben
+
+
+
+die wichtigsten Inhalte vertrauter mündlicher und
+schriftlicher Texte mit einfachen Formulierungen oder
+mithilfe eines Wörterbuches für andere Personen
+notieren
+
+Elektronische und konventionelle
+Wörterbücher anwenden
+können, um Rechtschreibung
+selbständig zu überprüfen
+Anhand von Textbeispielen
+Kriterien zur Gestaltung und
+Gliederung erarbeiten
+Tagebucheinträge, Blogs,
+Zusammenfassungen, freies
+Schreiben, adressatengerechtes
+Schreiben (effect on target
+reader) üben
+
+Textgestaltungskompetenz
+Bewusstsein für
+unterschiedliche Sprachebenen
+(Bezug zu Deutsch, Französisch)
+
+Checklisten mit Textbausteinen
+erstellen
+Stichwortartige Bemerkungen in
+adäquaten Text umformulieren
+
+Fähigkeit zur schriftlichen
+Verständigung
+(Bezug zu Deutsch, Französisch)
+
+
+
+Mediation von einer Sprache zur
+anderen Sprache, Informationen
+aus Texten weitergeben
+
+Anwendung von
+Mediationsstrategien,
+Erkennen und Wiedergabe von
+Kernpunkten eines Textes
+(Bezug zu Deutsch, Französisch)
+
+Sprachenlernen mittels Checklisten und Einträgen im
+Dossier in ihrem Sprachenportfolio evaluieren
+mit Hilfe des Sprachenportfolios und mit Unterstützung
+der Lehrperson Ziele zu ihren sprachlichen Kompetenzen
+formulieren und Lernschritte planen
+über das Erlernen von verschiedenen Sprachen
+nachdenken
+
+
+
+Geeignete Testformate (z.B. in
+Form eines Placement Tests)
+anbieten
+Elektronische Möglichkeiten des
+Vokabellernens anhand von
+geeigneten Apps und geeigneten
+Webseiten
+
+Reflexion über eigene
+Lernfortschritte
+Verbesserungsmassnahmen
+formulieren
+(Bezug zu allen anderen
+Fächern)
+
+einfache Verstehensstrategien einsetzen (z.B. beim Hören
+und Lesen Schlüsselwörter erkennen oder Wörter aus
+dem Kontext erschliessen)
+erste Lesestrategien wie überfliegendes Lesen, selektives
+Lesen, Querlesen gezielt einsetzen
+Wörterbücher und elektronische Medien als Lernhilfen
+adäquat anwenden
+
+
+
+Verständigungsprobleme
+erkennen; Verwendung von
+zweisprachigen und von Online
+Wörterbüchern
+Lesetechniken, Methoden des
+scanning / skimming
+
+Verständnis von Kernpunkten
+eines Textes
+Kritisch-forschendes Denken
+Umgang mit Komplexität
+(Bezug zu Deutsch, Französisch)
+
+3.3. Sprachmittlung/
+Mediation (Begriff
+gemäss GER):
+schriftlich aus der
+eigenen oder der
+Zielsprache
+
+
+
+7
+
+4. Sprachreflexion und
+Strategien
+
+Die Lernenden können:
+
+1
+
+4.1. Selbstevaluation
+
+
+
+
+1
+
+2
+
+1
+
+
+
+5
+1
+
+1
+
+
+
+die Regeln der Rechtschreibung und Textgestaltung so
+anwenden, dass die Texte verständlich sind
+zu vertrauten Themen einfache, zusammenhängende,
+kurze Texte verfassen
+kurze Berichte in einem üblichen Standardformat
+schreiben, um Sachinformationen weiterzugeben und
+Handlungen zu begründen
+
+4.2. Rezeptionsstrategien
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Seite 58
+
+Lehrplan
+Wirtschaftsmittelschule 2015
+2
+
+4.3. Produktionsstrategien
+
+
+
+1
+
+2
+
+4.4. Interaktionsstrategien
+
+
+
+Textsortenmerkmale erkennen
+und variabel anwenden
+
+Bewusstsein für verschiedene
+schriftliche Sprachebenen
+(register)
+(Bezug zu Deutsch, Französisch)
+
+einfache Gespräche über vertraute oder interessierende
+Themen führen
+Teile von Gesagtem wiederholen
+andere bitten, das Gesagte zu erklären
+
+
+
+
+
+einfache Rollenspiele
+Diskussionen in kleinen Gruppen
+Mündliche Berichterstattung von
+einem Geschehen
+
+Bedeutung der nonverbalen
+Elemente der Kommunikation
+wie auch der passenden
+Sprachebene verstehen und
+korrekt einsetzen
+(Bezug zu Deutsch, Französisch)
+
+
+
+Rollenspiele
+
+Kommunikationsfähigkeit,
+Sozialkompetenzen,
+Umgangsformen
+(Bezug zu allen anderen
+Fächern)
+
+5. Soziokulturelle Merkmale
+
+Die Lernenden können:
+
+3
+
+5.1. Soziokulturelle
+Unterschiede und
+Höflichkeitskonvention
+en
+
+
+
+12
+
+6. Kultur und interkulturelle
+Verständigung
+
+Die Lernenden können:
+
+3
+
+6.1. Persönliches und
+berufliches Umfeld
+
+
+
+Erfahrungen aus ihrem gewohnten Umfeld mit Berichten
+über ähnliche Ereignisse oder Situationen aus fremden
+Kulturen vergleichen
+
+
+
+Bildgeschichten, Rollenspiele,
+Alltagssituationen einsetzen
+
+Selbstbewusstsein,
+Selbstmotivation,
+Lernstrategien,
+Umgangsformen
+
+1
+
+6.2. Zeitgeschehen und
+Medien
+
+
+
+die Medienlandschaft in der Zielsprache in ihren
+Grundzügen verstehen
+
+
+
+Nachrichtensendungen aus
+verschiedenen Medien
+vergleichen
+
+Medienbildung
+Informations- und
+Kommunikationstechnologien
+(IKT- Kompetenzen)
+
+1
+
+6.3. Wirtschaft und
+Gesellschaft
+
+
+
+Aspekte der Schweiz als vielsprachiges Land mit
+unterschiedlichen kulturellen und wirtschaftlichen
+Eigenheiten in Grundzügen Aussenstehenden vorstellen
+
+
+
+Unternehmen, Produkt oder
+Dienstleistungen präsentieren
+
+Kommunikationsfähigkeit
+(Bezug zu allen anderen
+Fächern)
+
+1
+
+6.4. Staat und Recht
+
+
+
+die Grundzüge der staatlichen Organisation und des
+Rechtswesens der Schweiz mit anderen Ländern der
+Zielsprache vergleichen
+
+
+
+Verschiedene Staatsformen und
+Rechtswesen vergleichen
+
+Staatsformen USA, England,
+englischsprachiger Länder
+sowie deren Bildungssysteme
+und Rechtsformen
+kennenlernen
+
+3
+
+6.5. Wissenschaft, Umwelt
+und Kultur
+
+
+
+offensichtliche Analogien und Unterschiede in der
+Medienberichterstattung zu Fragen von Wissenschaft,
+Umwelt und Kultur erkennen
+
+
+
+Kulturelle Anlässe verschiedener
+Länder vergleichen
+
+Bewusstsein für kulturelle
+Unterschiede
+
+1
+
+1
+
+1
+
+1
+
+1
+
+mit dem vorhandenen Sprachmaterial umgehen, um
+neue Ausdrucksweisen zu erschliessen
+den Schreibprozess planen (d.h. mit
+Textproduktionsstrategien wie Brainstorming, Gliederung
+der Ideen, Entwerfen und Überarbeiten umgehen)
+
+3
+
+1
+
+1
+
+
+
+
+
+1
+
+1
+
+
+
+die wichtigsten Höflichkeitskonventionen anwenden (z.B.
+die formalen Anredeformen, korrekte Dankes- und
+Grussformeln)
+
+Seite 59
+
+Lehrplan
+Wirtschaftsmittelschule 2015
+2
+
+6.6. Literatur und andere
+Künste
+
+
+
+
+1
+
+
+1
+1
+
+6.7 Dokumentation
+interkultureller
+Erfahrung
+
+
+
+kürzere literarische Texte, Comics und Lieder lesen und
+beschreiben sowie persönliche Reaktionen darauf
+formulieren
+Beispiele aus bildender Kunst und Film nach Anleitung
+beschreiben sowie Beobachtungen und Eindrücke dazu
+formulieren
+Werke im gesellschaftlichen und geschichtlichen Umfeld
+einordnen
+
+
+
+In einfacher Sprache
+geschriebene Erzählungen und
+Kurzgeschichten
+
+Methodenkompetenzen,
+Lesetechnik, Kreativität
+Neugierde, Selbstmotivation
+(Bezug zu Deutsch, Französisch)
+
+Z.B. mithilfe von Lesetagebüchern interkulturelle
+Erfahrungen aus der Auseinandersetzung mit Medien
+anderer Kulturen (englische Zeitungen) festhalten
+
+
+
+Lektüre von englischsprachigen
+kurzen, einfachen Artikeln zum
+aktuellen Zeitgeschehen sowie
+schriftliches Festhalten der
+Erfahrungen
+
+Bezug zu den Fächern Deutsch,
+Französisch sowie zu weiteren
+geisteswissenschaftlichen
+Fächer
+
+Seite 60
+
+Lehrplan
+Wirtschaftsmittelschule 2015
+
+Sem.
+
+Richtwerte
+Lektionen
+
+2
+
+17
+
+2
+
+12
+
+Lerngebiete und Teilgebiete
+
+1. Rezeption
+1.1. Hörverstehen und Seh-/
+Hörverstehen
+
+
+
+in überblickbaren Sachinformationen über Alltagsthemen
+die Hauptaussagen und Einzelinformationen erkennen
+Reden oder Gespräche verstehen, wenn deutlich und in
+der Standardsprache gesprochen wird
+
+
+
+Kurze Mitteilungen (private und
+öffentliche Durchsagen)
+verstehen
+
+Interpretationsstrategien,
+reflexive Fähigkeiten,
+Konzentrationsfähigkeit
+(Bezug zu allen anderen
+Fächern)
+
+einfache und kurze Texte nach gewünschten
+Informationen durchsuchen, um eine bestimmte Aufgabe
+zu lösen
+
+
+
+Lesen von Texten zu vertrauten
+Themen; einfache
+Zeitungsmeldungen, Berichte
+
+Lesetechniken, Methoden des
+scanning / skimming
+(Bezug zu Deutsch, Französisch)
+
+eine gut verständliche Aussprache pflegen und die
+wichtigsten phonetischen Regeln richtig anwenden
+mit dem zur Verfügung stehenden Wortschatz in
+Alltagssituationen leicht zögernd oder mithilfe von
+Umschreibungen zurechtkommen
+
+
+
+Aussprache anhand von
+Lernplattformen ansehen,
+lernen, üben
+
+Wege zur Selbstkontrolle der
+Aussprache
+Selbstvertrauen beim
+Anwenden und Sprechen einer
+Fremdsprache
+
+ein breites Spektrum einfacher sprachlicher Mittel
+(Wortschatz, Strukturen) so flexibel und korrekt
+einsetzen, dass sich die Lernenden ohne allzu störende
+Pausen der Situation und dem Gegenüber angepasst
+ausdrücken
+an Gesprächen über vertraute Themen teilnehmen,
+persönliche Meinungen ausdrücken und Informationen
+austauschen
+auch weniger routinemässige Situationen mündlich
+bewältigen (z.B. erklären, wenn etwas problematisch ist,
+oder sich beschweren)
+
+
+
+In Partnerarbeit Informationen
+erfragen
+Automatisieren von typischen
+Wendungen in Alltagssituationen
+(z.B. Smalltalk)
+Rollenspiele üben: z.B. Termine
+vereinbaren, verschieben, sich
+entschuldigen, Gründe für
+Terminwechsel angeben
+
+Vertreten der eigenen Meinung
+und der eigenen Interessen
+Problemlösungsstrategien und
+Reaktionen auf Veränderungen
+Gesprächsführung und
+adäquate Reaktion auf das
+Gegenüber
+(Bezug zu Fächern, in denen
+das Vertreten der eigenen
+Meinung ausdrücklich
+erwünscht ist)
+
+wichtige Aussagen zu Themen von persönlichem oder
+aktuellem Interesse (z.B. den Wetterbericht oder
+technische Anweisungen) mit einfachen Formulierungen
+oder mithilfe von Umschreibungen weitergeben
+
+
+
+Mediation von einer Sprache zur
+anderen Sprache, Informationen
+aus Diskussionsrunden
+weitergeben
+
+(Bezug zu Deutsch, Französisch)
+
+5
+
+1.2. Leseverstehen
+
+
+
+20
+
+2. Mündliche Produktion
+und Interaktion
+
+Die Lernenden können:
+
+6
+
+2.1. Mündliche Produktion
+
+
+
+2
+
+
+
+2
+
+10
+
+2.2. Mündliche Interaktion
+
+
+
+
+
+2
+
+
+
+4
+2
+
+IDAF / POU / Hinweise /
+Empfehlungen
+
+Die Lernenden können:
+
+
+
+2
+
+Unterrichtsinhalte /
+Konkretisierungen
+
+Fachliche Kompetenzen
+
+
+
+2.3.
+Sprachmittlung/Mediat
+ion (Begriff gemäss
+GER): mündlich aus der
+eigenen oder der
+Zielsprache
+
+
+
+
+Seite 61
+
+Lehrplan
+Wirtschaftsmittelschule 2015
+2
+
+20
+
+3. Schriftliche Produktion
+und Interaktion
+
+Die Lernenden können:
+
+7
+
+3.1. Schriftliche Produktion
+
+
+
+
+
+2
+
+8
+
+3.2. Schriftliche Interaktion
+
+2
+
+
+5
+
+
+
+3.3.
+Sprachmittlung/Mediat
+ion (Begriff gemäss
+GER): schriftlich aus
+der eigenen oder der
+Zielsprache
+
+2
+
+2
+
+
+
+
+
+in Briefen und Mitteilungen einfache Informationen
+austauschen
+Notizen mit einfachen Informationen schreiben
+
+
+
+die wichtigsten Inhalte vertrauter mündlicher und
+schriftlicher Texte mit einfachen Formulierungen oder
+mithilfe eines Wörterbuches für andere Personen
+notieren
+
+Elektronische und konventionelle
+Wörterbücher anwenden
+können, um Rechtschreibung
+selbständig zu überprüfen
+Anhand von Textbeispielen
+Kriterien zur Gestaltung und
+Gliederung erarbeiten
+Tagebucheinträge, Blogs,
+Telefon-Notizen,
+Zusammenfassungen, freies
+Schreiben, adressatengerechtes
+Schreiben (effect on target
+reader) üben
+
+Textgestaltungskompetenz
+Bewusstsein für
+unterschiedliche Sprachebenen
+(Bezug zu Deutsch, Französisch)
+
+Checklisten mit Textbausteinen
+erstellen
+Stichwortartige Bemerkungen in
+adäquaten Text umformulieren
+
+Fähigkeit zur schriftlichen
+Verständigung
+(Bezug zu Deutsch, Französisch)
+
+
+
+Mediation von einer Sprache zur
+anderen Sprache, Informationen
+aus Texten weitergeben
+
+Anwendung von
+Mediationsstrategien,
+Erkennen und Wiedergabe von
+Kernpunkten eines Textes
+(Bezug zu Deutsch, Französisch)
+
+einfache Verstehensstrategien einsetzen (z.B. beim Hören
+und Lesen Schlüsselwörter erkennen oder Wörter aus
+dem Kontext erschliessen)
+erste Lesestrategien wie überfliegendes Lesen, selektives
+Lesen, Querlesen gezielt einsetzen
+Wörterbücher und elektronische Medien als Lernhilfen
+adäquat anwenden
+
+
+
+Verständigungsprobleme
+erkennen; Verwendung von
+zweisprachigen und von Online
+Wörterbüchern
+Lesetechniken, Methoden des
+scanning / skimming
+
+Verständnis von Kernpunkten
+eines Textes
+Kritisch-forschendes Denken
+Umgang mit Komplexität
+(Bezug zu Deutsch, Französisch)
+
+mit dem vorhandenen Sprachmaterial umgehen, um
+neue Ausdrucksweisen zu erschliessen
+den Schreibprozess planen (d.h. mit
+Textproduktionsstrategien wie Brainstorming, Gliederung
+der Ideen, Entwerfen und Überarbeiten umgehen)
+
+
+
+Textsortenmerkmale erkennen
+und variabel anwenden
+
+Bewusstsein für verschiedene
+schriftliche Sprachebenen
+(register)
+(Bezug zu Deutsch, Französisch)
+
+8
+
+4. Sprachreflexion und
+Strategien
+
+Die Lernenden können:
+
+3
+
+4.2. Rezeptionsstrategien
+
+
+
+
+2
+
+
+3
+2
+
+die Regeln der Rechtschreibung und Textgestaltung so
+anwenden, dass die Texte verständlich sind
+zu vertrauten Themen einfache, zusammenhängende,
+kurze Texte verfassen
+kurze Berichte in einem üblichen Standardformat
+schreiben, um Sachinformationen weiterzugeben und
+Handlungen zu begründen
+
+4.3. Produktionsstrategien
+
+
+
+
+
+
+
+
+
+
+
+Seite 62
+
+Lehrplan
+Wirtschaftsmittelschule 2015
+2
+
+4.4. Interaktionsstrategien
+
+
+
+
+2
+
+2
+
+
+
+
+
+einfache Rollenspiele
+Diskussionen in kleinen Gruppen
+Mündliche Berichterstattung von
+einem Geschehen
+
+Bedeutung der nonverbalen
+Elemente der Kommunikation
+wie auch der passenden
+Sprachebene verstehen und
+korrekt einsetzen
+(Bezug zu Deutsch, Französisch)
+
+
+
+Rollenspiele
+
+Kommunikationsfähigkeit,
+Sozialkompetenzen,
+Umgangsformen
+(Bezug zu allen anderen
+Fächern)
+
+5. Soziokulturelle Merkmale
+
+Die Lernenden können:
+
+2
+
+5.1. Soziokulturelle
+Unterschiede und
+Höflichkeitskonvention
+en
+
+
+
+13
+
+6. Kultur und interkulturelle
+Verständigung
+
+Die Lernenden können:
+
+2
+
+6.1. Persönliches und
+berufliches Umfeld
+
+
+
+Erfahrungen aus ihrem gewohnten Umfeld mit Berichten
+über ähnliche Ereignisse oder Situationen aus fremden
+Kulturen vergleichen
+
+
+
+Bildgeschichten, Rollenspiele,
+Alltagssituationen einsetzen
+
+Selbstbewusstsein,
+Selbstmotivation,
+Lernstrategien,
+Umgangsformen
+
+1
+
+6.2. Zeitgeschehen und
+Medien
+
+
+
+die Medienlandschaft in der Zielsprache in ihren
+Grundzügen verstehen
+
+
+
+Nachrichtensendungen aus
+verschiedenen Medien
+vergleichen
+
+Medienbildung
+Informations- und
+Kommunikationstechnologien
+(IKT- Kompetenzen)
+
+1
+
+6.3. Wirtschaft und
+Gesellschaft
+
+
+
+Aspekte der Schweiz als vielsprachiges Land mit
+unterschiedlichen kulturellen und wirtschaftlichen
+Eigenheiten in Grundzügen Aussenstehenden vorstellen
+
+
+
+Unternehmen, Produkt oder
+Dienstleistungen präsentieren
+
+Kommunikationsfähigkeit
+(Bezug zu allen anderen
+Fächern)
+
+1
+
+6.4. Staat und Recht
+
+
+
+die Grundzüge der staatlichen Organisation und des
+Rechtswesens der Schweiz mit anderen Ländern der
+Zielsprache vergleichen
+
+
+
+Verschiedene Staatsformen und
+Rechtswesen vergleichen
+
+Staatsformen USA, England,
+englischsprachiger Länder
+sowie deren Bildungssysteme
+und Rechtsformen
+kennenlernen
+
+3
+
+6.5. Wissenschaft, Umwelt
+und Kultur
+
+
+
+offensichtliche Analogien und Unterschiede in der
+Medienberichterstattung zu Fragen von Wissenschaft,
+Umwelt und Kultur erkennen
+
+
+
+Kulturelle Anlässe verschiedener
+Ländervergleichen
+
+Bewusstsein für kulturelle
+Unterschiede
+
+2
+
+2
+
+2
+
+2
+
+2
+
+einfache Gespräche über vertraute oder interessierende
+Themen führen
+Teile von Gesagtem wiederholen
+andere bitten, das Gesagte zu erklären
+
+2
+
+2
+
+2
+
+
+
+Höflichkeitskonventionen anwenden (z.B. die formalen
+Anredeformen, korrekte Dankes- und Grussformeln)
+
+Seite 63
+
+Lehrplan
+Wirtschaftsmittelschule 2015
+4
+
+6.6. Literatur und andere
+Künste
+
+
+
+
+2
+
+
+1
+2
+
+6.7 Dokumentation
+interkultureller
+Erfahrung
+
+
+
+kürzere literarische Texte, Comics und Lieder lesen und
+beschreiben sowie persönliche Reaktionen darauf
+formulieren
+Beispiele aus bildender Kunst und Film nach Anleitung
+beschreiben sowie Beobachtungen und Eindrücke dazu
+formulieren
+Werke im gesellschaftlichen und geschichtlichen Umfeld
+einordnen
+
+
+
+In einfacher Sprache
+geschriebene Erzählungen und
+Kurzgeschichten, Novellen und
+kürzere Romane
+
+Methodenkompetenzen,
+Lesetechnik, Kreativität
+Neugierde, Selbstmotivation
+(Bezug zu Deutsch und
+Französisch)
+
+offensichtliche Analogien und Unterschiede in der
+Medienberichterstattung zu Fragen von Wissenschaft,
+Umwelt und Kultur erkennen, festhalten und reflektieren
+
+
+
+Mündliche oder schriftliche
+Präsentationen zum Unterschied
+verschiedener kultureller Anlässe
+(vgl. 6.5)
+
+Bezug zu den Fächern Deutsch,
+Französisch sowie zu weiteren
+geisteswissenschaftlichen
+Fächer
+
+Seite 64
+
+Lehrplan
+Wirtschaftsmittelschule 2015
+
+Sem.
+
+Richtwerte
+Lektionen
+
+Lerngebiete und Teilgebiete
+
+Fachliche Kompetenzen
+
+3
+
+14
+
+1. Rezeption
+
+Die Lernenden können:
+
+3
+
+8
+
+1.1. Hörverstehen und Seh-/
+Hörverstehen
+
+
+
+
+6
+
+1.2. Leseverstehen
+
+
+
+Unterrichtsinhalte /
+Konkretisierungen
+
+IDAF / POU / Hinweise /
+Empfehlungen
+
+in überblickbaren Sachinformationen über alltags- oder
+berufsbezogene Themen die Hauptaussagen und
+Einzelinformationen erkennen
+Reden oder Gespräche vorwiegend aus dem eigenen
+Fachgebiet verstehen, wenn deutlich und in der
+Standardsprache gesprochen wird
+
+
+
+Verschiedenste Formen der
+Kommunikation anhand von
+Interviews, Gesprächen,
+Nachrichtenausschnitten, TVProgrammen etc. vorstellen und
+diskutieren
+
+Interpretationsstrategien,
+reflexive Fähigkeiten,
+Konzentrationsfähigkeit
+(Bezug zu allen anderen
+Fächern)
+
+vertraute Texte nach gewünschten Informationen
+durchsuchen, um eine bestimmte Aufgabe zu lösen
+
+
+
+Lesen von Zeitschriften (z.B.
+Spotlight, Spot On),
+Zeitungsartikel, Reiseführer etc.
+Gruppenpuzzle erstellen
+
+Lesetechniken, Methoden des
+scanning / skimming
+Globalverständnis von Texten –
+nützlich nicht nur für
+Sprachfächer
+
+Aussprache anhand von
+Lernplattformen lernen und
+üben
+Kurzvorträge
+
+Wege zur Selbstkontrolle der
+Aussprache
+Selbstvertrauen beim
+Anwenden und Sprechen einer
+Fremdsprache
+Argumentationsfähigkeit
+
+3
+
+
+3
+
+17
+
+2. Mündliche Produktion
+und Interaktion
+
+Die Lernenden können:
+
+5
+
+2.1. Mündliche Produktion
+
+
+
+
+3
+
+
+eine gut verständliche Aussprache pflegen und die
+wichtigsten phonetischen Regeln richtig anwenden
+mit dem zur Verfügung stehenden Wortschatz in
+Alltagssituationen mithilfe von Umschreibungen
+zurechtkommen
+Themen aus ihren Interessen- bzw. beruflichen
+Spezialgebieten zusammenhängend präsentieren und
+Nachfragen beantworten
+
+
+
+
+Seite 65
+
+Lehrplan
+Wirtschaftsmittelschule 2015
+9
+
+2.2. Mündliche Interaktion
+
+
+
+
+
+
+3
+
+
+
+
+3
+
+Sprachmittlung/Mediat
+ion (Begriff gemäss
+GER): mündlich aus der
+eigenen oder der
+Zielsprache
+
+3
+
+3
+
+
+
+2.3.
+
+
+
+wichtige Aussagen zu Themen von persönlichem oder
+aktuellem Interesse (z.B. den Wetterbericht oder
+technische Anweisungen) mit einfachen Formulierungen
+oder mithilfe von Umschreibungen weitergeben
+
+17
+
+3. Schriftliche Produktion
+und Interaktion
+
+Die Lernenden können:
+
+7
+
+3.1. Schriftliche Produktion
+
+
+
+
+
+3
+
+ein breites Spektrum einfacher sprachlicher Mittel
+(Wortschatz, Redewendungen, Strukturen) so einsetzen,
+dass sich die Lernenden ohne allzu störende Pausen der
+Situation und dem Gegenüber angepasst ausdrücken
+an Gesprächen und beruflichen Besprechungen über
+vertraute Themen teilnehmen, persönliche Meinungen
+ausdrücken und Informationen austauschen
+zielorientiert kooperieren, an Dienstleistungsgesprächen
+teilnehmen und dabei die eigene Meinung und Reaktion
+begründen und erklären
+Interviews führen, detailliertere Informationen einholen
+und Aussagen zusammenfassen
+auch weniger routinemässige Situationen mündlich
+bewältigen (z.B. erklären, wenn etwas problematisch ist,
+oder sich beschweren)
+
+die Regeln der Rechtschreibung und Textgestaltung so
+anwenden, dass die Texte verständlich sind
+einfache, zusammenhängende Texte verfassen
+kurze Berichte in einem üblichen Standardformat
+schreiben, um Sachinformationen weiterzugeben und
+Handlungen zu begründen
+
+In Partnerarbeit Informationen
+erfragen
+Konversationsstrategien
+erkennen und üben
+Interviews führen, Resultate
+zusammenfassen und vorstellen
+Rollenspiele
+
+Vertreten der eigenen Meinung
+und der eigenen Interessen
+Problemlösungsstrategien und
+Reaktionen auf Veränderungen
+Gesprächsführung und
+adäquate Reaktion auf das
+Gegenüber
+(Bezug zu Fächern, in denen
+das Vertreten der eigenen
+Meinung ausdrücklich
+erwünscht ist)
+
+
+
+Mediation von einer Sprache zur
+anderen Sprache, Informationen
+aus Diskussionsrunden
+weitergeben
+
+Selbstvertrauen in Bezug auf
+die eigene Kreativität und den
+Umgang mit Fragestellungen
+Anteilnahme am
+Tagesgeschehen
+(Bezug zu allen
+geisteswissenschaftlichen
+Fächern)
+
+
+
+Textbausteine erkennen und
+verwenden (linking devices,
+collocations)
+Textstrukturen üben
+Tagebucheinträge, Blogs,
+Zusammenfassungen, freies
+Schreiben, adressatengerechtes
+Schreiben (effect on target
+reader) üben
+Bewerbungsschreiben und CV
+verfassen
+
+Textgestaltungskompetenz
+Bewusstsein für
+unterschiedliche Sprachebenen
+Selbständigkeit und
+Eigenverantwortung
+(Bezug zu Deutsch, Französisch)
+
+
+
+
+
+
+
+
+
+
+Seite 66
+
+Lehrplan
+Wirtschaftsmittelschule 2015
+6
+
+3.2. Schriftliche Interaktion
+
+
+
+
+
+
+Anhand von Musterbriefen
+Grundlagen der Korrespondenz
+(geschäftlich und privat)
+erarbeiten und wirksam
+anwenden
+Verständlichkeit im Austausch in
+Gruppen überprüfen
+
+Kommunikations- und
+Argumentationsfähigkeit
+Umgangsformen (register)
+Sozialkompetenz
+Eigenverantwortung
+
+
+
+Mediation von einer Sprache zur
+anderen Sprache, Informationen
+aus Texten weitergeben
+
+Anwendung von
+Mediationsstrategien,
+Erkennen und Wiedergabe von
+Kernpunkten eines Textes
+(Bezug zu Deutsch, Französisch)
+
+eine Vielfalt von Verstehensstrategien einsetzen (z.B.
+beim Hören und Lesen Schlüsselwörter erkennen oder
+Wörter aus dem Kontext erschliessen)
+Lesestrategien wie überfliegendes Lesen, selektives
+Lesen, Querlesen, Vermutungen über den weiteren
+Textverlauf oder intelligentes Raten gezielt einsetzen
+Wörterbücher und elektronische Medien als Lernhilfen
+adäquat anwenden
+
+
+
+Lesestrategien anwenden,
+Querverweise visualisieren
+Sensibilität für die verschiedenen
+Leseziele mit Hilfe von
+Alltagstexten und –situationen
+fördern
+Gebrauch von Wörterbüchern
+und elektronischen Medien
+fördern und fordern
+
+Verständnis von Kernpunkten
+eines Textes
+Kritisch-forschendes Denken
+Umgang mit Komplexität
+(Bezug zu Deutsch, Französisch)
+
+mit dem vorhandenen Sprachmaterial kreativ umgehen,
+um neue Ausdrucksweisen zu erschliessen
+den Schreibprozess planen (d.h. mit
+Textproduktionsstrategien wie Brainstorming, Gliederung
+der Ideen, Entwerfen und Überarbeiten umgehen)
+
+
+
+Textsortenmerkmale erkennen
+und variabel anwenden
+
+Bewusstsein für verschiedene
+schriftliche Sprachebenen
+Kulturelle Unterschiede in der
+schriftlichen Kommunikation
+(Bezug zu Deutsch, Französisch)
+
+einfache Gespräche über vertraute oder interessierende
+Themen führen
+andere bitten, das Gesagte zu erklären
+paralinguistische Strategien wie Mimik, Gestik und
+Körpersprache bewusst anwenden
+
+
+
+
+
+einfache Rollenspiele
+Diskussionen in kleinen Gruppen
+Mündliche Berichterstattung von
+einem Geschehen
+Hinweise auf nonverbale und
+paraverbale Kommunikation
+geben
+
+Bedeutung der nonverbalen
+Elemente der Kommunikation
+wie auch der passenden
+Sprachebene verstehen und
+korrekt einsetzen
+Fähigkeit zum
+Perspektivenwechsel
+(Bezug zu Deutsch, Französisch)
+
+in Briefen und Mitteilungen Informationen austauschen
+Notizen schreiben
+
+3
+
+4
+
+Sprachmittlung/Mediat
+ion (Begriff gemäss
+GER): schriftlich aus
+der eigenen oder der
+Zielsprache
+
+3
+
+3
+
+
+
+3.3.
+
+3
+
+4. Sprachreflexion und
+Strategien
+
+Die Lernenden können:
+
+1
+
+4.2. Rezeptionsstrategien
+
+
+
+
+3
+
+
+1
+
+4.3. Produktionsstrategien
+
+
+
+
+3
+
+1
+
+4.4. Interaktionsstrategien
+
+
+
+
+
+3
+
+3
+
+die wichtigsten Inhalte vertrauter mündlicher und
+schriftlicher Texte, je nach Situation, in der gemeinsamen
+oder in der eigenen Sprache mit einfachen
+Formulierungen oder mithilfe eines Wörterbuches für
+andere Personen notieren
+
+1
+
+5. Soziokulturelle Merkmale
+
+
+
+
+
+
+
+Die Lernenden können:
+
+Seite 67
+
+Lehrplan
+Wirtschaftsmittelschule 2015
+1
+
+3
+
+3
+
+5.1. Soziokulturelle
+Unterschiede und
+Höflichkeitskonvention
+en
+
+
+
+
+
+
+
+
+
+Anhand von Originaltexten,
+Filmen, Nachrichten kulturelle
+Unterschiede verdeutlichen und
+diskutieren
+Rollenspiele
+
+Kommunikationsfähigkeit,
+Sozialkompetenzen,
+Umgangsformen
+Aufgeschlossenheit und
+Neugier gegenüber einer
+anderen Kultur
+(Bezug zu allen anderen
+Fächern)
+
+8
+
+6. Kultur und interkulturelle
+Verständigung
+
+Die Lernenden können:
+
+1
+
+6.1. Persönliches und
+berufliches Umfeld
+
+
+
+Erfahrungen aus ihrem gewohnten Umfeld mit Berichten
+über ähnliche Ereignisse oder Situationen aus fremden
+Kulturen vergleichen
+
+
+
+Medien, Bildgeschichten,
+Rollenspiele einsetzen
+
+Selbstbewusstsein,
+Selbstmotivation,
+Lernstrategien,
+Umgangsformen
+
+1
+
+6.2. Zeitgeschehen und
+Medien
+
+
+
+Merkmale der Berichterstattung über Fragen des
+Zeitgeschehens in den Medien der Zielsprache erfassen
+und mit der Wahrnehmung der Sachverhalte in der
+eigenen Kultur vergleichen
+die Medienlandschaft in der Zielsprache in ihren
+Grundzügen verstehen
+
+
+
+Nachrichtensendungen aus
+verschiedenen Medien
+vergleichen, diskutieren
+Reden analysieren und
+diskutieren
+
+Medienbildung
+Informations- und
+Kommunikationstechnologien
+(IKT- Kompetenzen)
+
+aus dem eigenen Erfahrungsbereich vertraute
+Organisationsformen in Wirtschaft und Gesellschaft
+ansatzweise mit entsprechenden Erscheinungen im
+Bereich der Zielsprache vergleichen
+Aspekte der Schweiz als vielsprachiges Land mit
+unterschiedlichen kulturellen und wirtschaftlichen
+Eigenheiten in Grundzügen Aussenstehenden vorstellen
+
+
+
+Unternehmen, Produkt oder
+Dienstleistungen präsentieren
+
+Kommunikationsfähigkeit
+Arbeiten mit Statistiken
+(Bezug zu allen anderen
+Fächern)
+
+3
+
+3
+
+1
+
+6.3. Wirtschaft und
+Gesellschaft
+
+
+
+3
+
+
+
+
+1
+
+6.4. Staat und Recht
+
+
+
+die Grundzüge der staatlichen Organisation und des
+Rechtswesens der Schweiz mit anderen Ländern der
+Zielsprache vergleichen
+
+
+
+Verschiedene Staatsformen und
+Rechtswesen vergleichen
+
+Staatsformen USA, England,
+englischsprachiger Länder
+sowie deren Bildungssysteme
+und Rechtsformen kennen
+
+1
+
+6.5. Wissenschaft, Umwelt
+und Kultur
+
+
+
+Analogien und Unterschiede in der
+Medienberichterstattung zu Fragen von Wissenschaft,
+Umwelt und Kultur erkennen
+
+
+
+Kulturelle Anlässe verschiedener
+Länder vergleichen
+Ausstellungen und Kulturanlässe
+einbeziehen
+
+Bewusstsein für kulturelle
+Unterschiede
+(Bezug zu anderen
+geisteswissenschaftlichen
+Fächern)
+
+3
+
+3
+
+die wichtigsten soziokulturellen Unterschiede (Sitten,
+Denkweisen, Verhalten) zwischen der fremden und der
+eigenen Sprachgemeinschaft erkennen und angemessen
+handeln
+Höflichkeitskonventionen anwenden (z.B. die formalen
+Anredeformen, korrekte Dankes- und Grussformeln)
+
+
+
+Seite 68
+
+Lehrplan
+Wirtschaftsmittelschule 2015
+2
+
+6.6. Literatur und andere
+Künste
+
+
+
+
+3
+
+1
+
+3
+
+6.7 Dokumentation
+interkultureller
+Erfahrung
+
+
+
+literarische Texte, Comics und besprechen sowie
+persönliche Reaktionen darauf formulieren
+Beispiele aus bildender Kunst und Film nach Anleitung
+beschreiben sowie Beobachtungen und Eindrücke dazu
+formulieren
+Werke im gesellschaftlichen und geschichtlichen Umfeld
+einordnen
+
+
+
+Erfahrungen aus ihrem gewohnten Umfeld mit Berichten
+über ähnliche Ereignisse oder Situationen aus fremden
+Kulturen vergleichen und die Unterschiede bzw.
+Gemeinsamkeiten erkennen und kritisch hinterfragen
+(vgl. 6.1)
+
+
+
+
+
+
+
+Lesewettbewerbe, Quizzes,
+Lesetagebuch, Texte
+weiterschreiben
+Analyse von Genre, Themen,
+Figuren, Aufbau, Handlungsort,
+Sprache
+
+Methodenkompetenzen,
+Lesetechnik, Kreativität
+Neugierde, Selbstmotivation
+
+Medien, Bildgeschichten,
+Rollenspiele einsetzen
+Feedback und Debatten im
+Plenum im Anschluss an
+Rollenspiele oder
+Auseinandersetzung mit
+Bildgeschichten
+
+Kritische Auseinandersetzung
+mit kulturellen Unterschieden
+sowie Wertschätzung der
+entdeckten Unterschiede
+und/oder Gemeinsamkeiten
+Bezug zu allen Fächern
+
+Präsentation
+Textinterpretation
+(Bezug zu Deutsch, Französisch)
+
+Seite 69
+
+Lehrplan
+Wirtschaftsmittelschule 2015
+
+Sem.
+
+Richtwerte
+Lektionen
+
+4
+
+13
+
+4
+
+6
+
+Lerngebiete und
+Teilgebiete
+1. Rezeption
+1.1. Hörverstehen und Seh-/
+Hörverstehen
+
+IDAF / POU / Hinweise /
+Empfehlungen
+
+in überblickbaren Sachinformationen über alltags- oder
+berufsbezogene Themen die Hauptaussagen und
+Einzelinformationen erkennen
+Reden oder Gespräche vorwiegend aus dem eigenen
+Fachgebiet verstehen, wenn deutlich und in der
+Standardsprache gesprochen wird
+
+
+
+Verschiedenste Formen der
+beruflichen und privaten
+Kommunikation anhand von
+Gesprächen und Interviews in
+Bezug auf Hör- und
+Sehverständnis einüben. Zum
+Beispiel: Vereinbarungen treffen
+und bestätigen oder Termine
+abmachen und verschieben und
+dabei die Intention des
+Gegenübers verstehen
+
+Interpretationsstrategien,
+reflexive Fähigkeiten
+Konzentrationsfähigkeit
+(Bezug zu allen anderen
+Fächern)
+
+vertraute Texte nach gewünschten Informationen
+durchsuchen, um eine bestimmte Aufgabe zu lösen
+
+
+
+Lesen von gut verständlichen
+Zeitungs- oder Magazinartikeln
+
+Lesetechniken, Methoden des
+scanning /skimming
+Globalverständnis von Texten
+(Bezug zu Deutsch, Französisch)
+
+
+
+Aussprache anhand von
+Lernplattformen lernen und
+üben, sich gegenseitig
+korrigieren
+Kurzvorträge
+
+Wege zur Selbstkontrolle der
+Aussprache
+Selbstvertrauen beim
+Anwenden und Sprechen einer
+Fremdsprache
+Argumentationsfähigkeit
+
+Die Lernenden können:
+
+
+
+7
+
+1.2. Leseverstehen
+
+
+
+17
+
+2. Mündliche Produktion
+und Interaktion
+
+Die Lernenden können:
+
+5
+
+2.1. Mündliche Produktion
+
+
+
+4
+
+4
+
+Unterrichtsinhalte /
+Konkretisierungen
+
+Fachliche Kompetenzen
+
+
+4
+
+
+eine gut verständliche Aussprache pflegen und die
+wichtigsten phonetischen Regeln richtig anwenden
+mit dem zur Verfügung stehenden Wortschatz in
+Alltagssituationen mithilfe von Umschreibungen
+zurechtkommen
+Themen aus ihren Interessen- bzw. beruflichen
+Spezialgebieten zusammenhängend präsentieren und
+Nachfragen beantworten
+
+
+
+Seite 70
+
+Lehrplan
+Wirtschaftsmittelschule 2015
+9
+
+2.2. Mündliche Interaktion
+
+
+
+
+
+
+4
+
+
+
+
+3
+
+Sprachmittlung/Mediat
+ion (Begriff gemäss
+GER): mündlich aus der
+eigenen oder der
+Zielsprache
+
+4
+
+4
+
+
+
+2.3.
+
+
+
+wichtige Aussagen zu Themen von persönlichem oder
+aktuellem Interesse (z.B. den Wetterbericht oder
+technische Anweisungen) mit einfachen Formulierungen
+oder mithilfe von Umschreibungen weitergeben
+
+In Partnerarbeit Informationen
+erfragen
+Konversationsstrategien
+erkennen und üben
+Interviews führen, Resultate
+zusammenfassen und vorstellen
+Rollenspiele
+
+Vertreten der eigenen Meinung
+und der eigenen Interessen
+Problemlösungsstrategien und
+Reaktionen auf Veränderungen
+Gesprächsführung und
+adäquate Reaktion auf das
+Gegenüber
+(Bezug zu Fächern, in denen
+das Vertreten der eigenen
+Meinung ausdrücklich
+erwünscht ist)
+
+
+
+Mediation von einer Sprache zur
+anderen Sprache, Informationen
+aus Diskussionsrunden
+weitergeben
+
+Selbstvertrauen in Bezug auf
+die eigene Kreativität und den
+Umgang mit Fragestellungen
+Anteilnahme am
+Tagesgeschehen
+(Bezug zu Deutsch, Französisch)
+
+die Regeln der Rechtschreibung und Textgestaltung so
+anwenden, dass die Texte verständlich sind
+zusammenhängende Texte verfassen
+Berichte und andere Textsorten in einem üblichen
+Standardformat schreiben, um Sachinformationen
+weiterzugeben und Handlungen zu begründen
+
+
+
+Textbausteine erkennen und
+verwenden (linking devices,
+collocations)
+Bewerbungsschreiben und CV
+verfassen
+Textstrukturen üben
+verschiedene Textsorten (z.B.
+article, email/letter, essay,
+report, review) üben
+
+Textgestaltungskompetenz
+Bewusstsein für
+unterschiedliche Sprachebenen
+Selbständigkeit und
+Eigenverantwortung
+(Bezug zu Deutsch, Französisch)
+
+in Briefen und Mitteilungen Informationen von
+unmittelbarer Bedeutung austauschen
+Notizen schreiben
+Verarbeitung von vorgegeben Informationen /
+Anforderungen in schriftlicher Form
+
+
+
+Anhand von Musterbriefen
+Grundlagen der Korrespondenz
+(geschäftlich und privat)
+erarbeiten und wirksam
+anwenden
+Verständlichkeit im Austausch in
+Gruppen überprüfen
+
+Kommunikations- und
+Argumentationsfähigkeit
+Umgangsformen (register)
+Sozialkompetenz
+Eigenverantwortung
+(Bezug zu Deutsch, Französisch)
+
+17
+
+3. Schriftliche Produktion
+und Interaktion
+
+Die Lernenden können:
+
+7
+
+3.1. Schriftliche Produktion
+
+
+
+
+
+4
+
+6
+
+4
+
+ein breites Spektrum einfacher sprachlicher Mittel
+(Wortschatz, Redewendungen, Strukturen) so einsetzen,
+dass sich die Lernenden ohne allzu störende Pausen der
+Situation und dem Gegenüber angepasst ausdrücken
+an Gesprächen und beruflichen Besprechungen über
+vertraute Themen teilnehmen, persönliche Meinungen
+ausdrücken und Informationen austauschen
+zielorientiert kooperieren, an Dienstleistungsgesprächen
+teilnehmen und dabei die eigene Meinung und Reaktion
+begründen und erklären
+Interviews führen, detailliertere Informationen einholen
+und Aussagen zusammenfassen
+auch weniger routinemässige Situationen mündlich
+bewältigen (z.B. erklären, wenn etwas problematisch ist,
+oder sich beschweren)
+
+3.2. Schriftliche Interaktion
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Seite 71
+
+Lehrplan
+Wirtschaftsmittelschule 2015
+4
+
+Sprachmittlung/Mediat
+ion (Begriff gemäss
+GER): schriftlich aus
+der eigenen oder der
+Zielsprache
+
+4
+
+4
+
+
+
+3.3.
+
+Anwendung von
+Mediationsstrategien,
+Erkennen und Wiedergabe von
+Kernpunkten eines Textes
+(Bezug zu Deutsch, Französisch)
+
+eine Vielfalt von Verstehensstrategien einsetzen (z.B.
+beim Hören und Lesen Schlüsselwörter erkennen oder
+Wörter aus dem Kontext erschliessen)
+Lesestrategien wie überfliegendes Lesen, selektives
+Lesen, Querlesen, Vermutungen über den weiteren
+Textverlauf oder intelligentes Raten gezielt einsetzen
+Wörterbücher und elektronische Medien als Lernhilfen
+adäquat anwenden
+
+
+
+Lesestrategien anwenden,
+Querverweise visualisieren
+Sensibilität für die verschiedenen
+Leseziele mit Hilfe von
+Alltagstexten und -situationen
+fördern
+Gebrauch von Wörterbüchern
+und elektronischen Medien
+fördern und fordern
+
+Verständnis von Kernpunkten
+eines Textes
+Kritisch-forschendes Denken
+Umgang mit Komplexität
+(Bezug zu Deutsch, Französisch)
+
+mit dem vorhandenen Sprachmaterial kreativ umgehen,
+um neue Ausdrucksweisen zu erschliessen
+den Schreibprozess planen (d.h. mit
+Textproduktionsstrategien wie Brainstorming, Gliederung
+der Ideen, Entwerfen und Überarbeiten umgehen)
+
+
+
+Textsortenmerkmale erkennen
+und variabel anwenden
+
+Bewusstsein für verschiedene
+schriftliche Sprachebenen
+Kulturelle Unterschiede in der
+schriftlichen Kommunikation
+(Bezug zu Deutsch, Französisch)
+
+Gespräche über vertraute oder interessierende Themen
+führen
+andere bitten, das Gesagte zu erklären
+paralinguistische Strategien wie Mimik, Gestik und
+Körpersprache bewusst anwenden
+
+
+
+
+
+Rollenspiele
+Diskussionen in kleinen Gruppen
+Mündliche Berichterstattung von
+einem Geschehen
+Hinweise auf nonverbale und
+paraverbale Kommunikation
+geben
+
+Bedeutung der nonverbalen
+Elemente der Kommunikation
+wie auch der passenden
+Sprachebene verstehen und
+korrekt einsetzen
+Fähigkeit zum
+Perspektivenwechsel
+(Bezug zu Deutsch, Französisch)
+
+Anhand von Originaltexten,
+Filmen, Nachrichten kulturelle
+Unterschiede verdeutlichen und
+diskutieren
+Rollenspiele
+
+Kommunikationsfähigkeit,
+Sozialkompetenzen,
+Umgangsformen
+Aufgeschlossenheit und
+Neugier gegenüber einer
+anderen Kultur
+(Bezug zu allen anderen
+Fächern)
+
+4. Sprachreflexion und
+Strategien
+
+Die Lernenden können:
+
+1
+
+4.2. Rezeptionsstrategien
+
+
+
+4
+
+
+1
+
+4.3. Produktionsstrategien
+
+
+
+
+4
+
+1
+
+4.4. Interaktionsstrategien
+
+
+
+
+
+4
+
+4
+
+Mediation von einer Sprache zur
+anderen Sprache, Informationen
+aus Texten weitergeben
+
+3
+
+
+
+4
+
+
+
+die wichtigsten Inhalte vertrauter mündlicher und
+schriftlicher Texte, je nach Situation, in der gemeinsamen
+oder in der eigenen Sprache mit einfachen
+Formulierungen oder mithilfe eines Wörterbuches für
+andere Personen notieren
+
+1
+
+5. Soziokulturelle Merkmale
+
+Die Lernenden können:
+
+1
+
+5.1. Soziokulturelle
+Unterschiede und
+Höflichkeitskonvention
+en
+
+
+
+
+
+die wichtigsten soziokulturellen Unterschiede (Sitten,
+Denkweisen, Verhalten) zwischen der fremden und der
+eigenen Sprachgemeinschaft erkennen und angemessen
+handeln
+Höflichkeitskonventionen anwenden (z.B. die formalen
+Anredeformen, korrekte Dankes- und Grussformeln)
+
+
+
+
+
+
+
+
+
+
+
+Seite 72
+
+Lehrplan
+Wirtschaftsmittelschule 2015
+4
+
+9
+
+6. Kultur und interkulturelle
+Verständigung
+
+Die Lernenden können:
+
+1
+
+6.1. Persönliches und
+berufliches Umfeld
+
+
+
+Erfahrungen aus ihrem gewohnten Umfeld mit Berichten
+über ähnliche Ereignisse oder Situationen aus fremden
+Kulturen vergleichen
+
+
+
+Medien, Bildgeschichten,
+Rollenspiele einsetzen
+
+Selbstbewusstsein,
+Selbstmotivation,
+Lernstrategien,
+Umgangsformen
+
+1
+
+6.2. Zeitgeschehen und
+Medien
+
+
+
+Merkmale der Berichterstattung über Fragen des
+Zeitgeschehens in den Medien der Zielsprache erfassen
+und mit der Wahrnehmung der Sachverhalte in der
+eigenen Kultur vergleichen
+die Medienlandschaft in der Zielsprache in ihren
+Grundzügen verstehen
+
+
+
+Nachrichtensendungen aus
+verschiedenen Medien
+vergleichen, diskutieren
+Reden analysieren und
+diskutieren
+
+Medienbildung
+Informations- und
+Kommunikationstechnologien
+(IKT- Kompetenzen)
+
+aus dem eigenen Erfahrungsbereich vertraute
+Organisationsformen in Wirtschaft und Gesellschaft
+ansatzweise mit entsprechenden Erscheinungen im
+Bereich der Zielsprache vergleichen
+Aspekte der Schweiz als vielsprachiges Land mit
+unterschiedlichen kulturellen und wirtschaftlichen
+Eigenheiten in Grundzügen Aussenstehenden vorstellen
+
+
+
+Unternehmen, Produkt oder
+Dienstleistungen präsentieren
+
+Kommunikationsfähigkeit
+Arbeiten mit Statistiken
+
+4
+
+4
+
+1
+
+6.3. Wirtschaft und
+Gesellschaft
+
+
+
+4
+
+
+1
+
+6.4. Staat und Recht
+
+
+
+die Grundzüge der staatlichen Organisation und des
+Rechtswesens der Schweiz mit anderen Ländern der
+Zielsprache vergleichen
+
+
+
+Verschiedene Staatsformen und
+Rechtswesen vergleichen
+
+Staatsformen USA, England,
+englischsprachiger Länder
+sowie deren Bildungssysteme
+und Rechtsformen kennen
+
+1
+
+6.5. Wissenschaft, Umwelt
+und Kultur
+
+
+
+Analogien und Unterschiede in der
+Medienberichterstattung zu Fragen von Wissenschaft,
+Umwelt und Kultur erkennen
+
+
+
+Kulturelle Anlässe verschiedener
+Länder vergleichen
+Ausstellungen und Kulturanlässe
+einbeziehen
+
+Bewusstsein für kulturelle
+Unterschiede
+
+anspruchsvollere
+Klassenlektüre
+gemeinsam
+erarbeiten
+
+Methodenkompetenzen,
+Lesetechnik, Kreativität
+Neugierde, Selbstmotivation
+
+4
+
+4
+
+2
+
+4
+
+
+
+6.6. Literatur und andere
+Künste
+
+
+
+
+
+
+literarische Texte (Kurzgeschichten, Gedichte,
+Theaterstücke, Romane) von unterschiedlicher
+Komplexität, vorzugsweise aus der Literatur des
+zwanzigsten und einundzwanzigsten Jahrhunderts,
+verstehen, einordnen und diskutieren
+Werke aus bildender Kunst, Film und anderen Künsten
+beschreiben, einordnen und diskutieren
+eigene Beobachtungen zu kulturellen Werken und
+Phänomenen vorlegen und Interpretationsansätze
+entwickeln
+
+
+
+
+
+Analyse von Genre, Themen,
+Figuren, Aufbau, Handlungsort,
+Sprache
+
+Präsentation
+Textinterpretation
+(Bezug zu Deutsch, Französisch)
+
+Seite 73
+
+Lehrplan
+Wirtschaftsmittelschule 2015
+2
+4
+
+6.7 Dokumentation
+interkultureller
+Erfahrung
+
+
+
+Z.B. mithilfe des Europäischen Sprachenportfolios
+interkulturelle Erfahrungen persönlicher und beruflicher
+Natur dokumentieren
+
+
+
+Begleitend zum Berufspraktikum
+konkrete Fragen zur
+Zusammenarbeit in einem
+interkulturellen Arbeitsumfeld
+schriftlich beantworten
+
+Strategien zur Zusammenarbeit
+in einem interkulturellen
+Arbeitsumfeld entwickeln
+Bezug zu allen Fächern
+
+eglAnschluss an Rolhhhh
+
+Seite 74
+
+Lehrplan
+Wirtschaftsmittelschule 2015
+
+Sem.
+
+Richtwerte
+Lektionen
+AKSA/
+KSBA
+
+5
+
+20/12
+
+5
+
+12/5
+
+Lerngebiete und
+Teilgebiete
+
+1. Rezeption
+1.1. Hörverstehen und Seh-/
+Hörverstehen
+
+
+
+in Sachinformationen über alltags- oder berufsbezogene
+Themen die Hauptaussagen und Einzelinformationen
+erkennen
+Reden oder Gespräche verstehen
+
+
+
+Gesprächspartnern oder anderen
+Sendern von Informationen (TV,
+Radio, Hörbeispiel) zuhören,
+verstehen, was gesagt wird und
+gegebenenfalls situationsgemäss
+reagieren (z.B. durch Ausführen
+eines Auftrages, Nachfragen
+oder aktives Weiterführen des
+Gesprächs)
+
+Interpretationsstrategien,
+reflexive Fähigkeiten
+Konzentrationsfähigkeit
+(Bezug zu Deutsch, Französisch)
+
+Texte nach gewünschten Informationen durchsuchen, um
+eine bestimmte Aufgabe zu lösen
+
+
+
+Lesen von anspruchsvolleren
+Zeitungs- und Magazinartikeln
+
+Lesetechniken, Methoden des
+scanning /skimming
+Globalverständnis von Texten
+(Bezug zu Deutsch, Französisch)
+
+
+
+
+über sich selbst Auskunft geben
+über ein vorgegebenes Thema
+oder einen Gegenstand
+selbständig und verständlich
+sprechen, argumentieren (z.B.
+Bildbeschreibung)
+
+Argumentationsfähigkeit
+(Bezug zu allen Fächern)
+
+8/7
+
+1.2. Leseverstehen
+
+
+
+24/18
+
+2. Mündliche Produktion
+und Interaktion
+
+Die Lernenden können:
+
+8/6
+
+2.1. Mündliche Produktion
+
+
+
+
+5
+
+5
+
+IDAF / POU / Hinweise /
+Empfehlungen
+
+Die Lernenden können:
+
+
+
+5
+
+Unterrichtsinhalte /
+Konkretisierungen
+
+Fachliche Kompetenzen
+
+eine gut verständliche Aussprache pflegen
+Themen aus ihren Interessen- bzw. beruflichen
+Spezialgebieten zusammenhängend präsentieren und
+Nachfragen beantworten
+
+Seite 75
+
+Lehrplan
+Wirtschaftsmittelschule 2015
+12/10
+
+2.2. Mündliche Interaktion
+
+
+
+
+
+Mediation von einer Sprache zur
+anderen Sprache, Informationen
+aus Diskussionsrunden
+weitergeben
+
+Selbstvertrauen in Bezug auf
+die eigene Kreativität und den
+Umgang mit Fragestellungen
+Anteilnahme am
+Tagesgeschehen
+(Bezug zu Deutsch, Französisch)
+
+
+
+
+
+die Regeln der Rechtschreibung und Textgestaltung
+anwenden
+Berichte und andere Textsorten in einem üblichen
+Standardformat schreiben, um Sachinformationen
+weiterzugeben und Handlungen zu begründen
+
+Textbausteine erkennen und
+verwenden (linking devices,
+collocations)
+Verschiedene Textsorten (z.B.
+article, email/letter, essay,
+report, review) üben
+
+Textgestaltungskompetenz
+Bewusstsein für
+unterschiedliche Sprachebenen
+Selbständigkeit und
+Eigenverantwortung
+(Bezug zu Deutsch, Französisch)
+
+
+
+
+in Briefen und Mitteilungen Informationen austauschen
+Notizen schreiben
+
+
+
+Anhand von Musterbriefen
+Grundlagen der Korrespondenz
+(geschäftlich und privat)
+erarbeiten und wirksam
+anwenden
+Verständlichkeit im Austausch in
+Gruppen überprüfen
+
+Kommunikations- und
+Argumentationsfähigkeit
+Umgangsformen (register)
+Sozialkompetenz
+Eigenverantwortung
+(Bezug zu Deutsch, Französisch)
+
+5
+
+
+
+5
+
+
+Sprachmittlung/Mediat
+ion (Begriff gemäss
+GER): mündlich aus der
+eigenen oder der
+Zielsprache
+
+5
+
+wichtige Aussagen zu Themen von persönlichem oder
+aktuellem Interesse (z.B. den Wetterbericht oder
+technische Anweisungen) anderen Personen erklärend
+weitergeben
+
+Vertreten der eigenen Meinung
+und der eigenen Interessen
+Problemlösungsstrategien und
+Reaktionen auf Veränderungen
+Gesprächsführung und
+adäquate Reaktion auf das
+Gegenüber
+Treffen gemeinsamer
+Entscheidungen
+Teamfähigkeit
+Mitverantwortung für die
+anderen
+(Bezug zu Fächern, in denen
+das Vertreten der eigenen
+Meinung ausdrücklich
+erwünscht ist)
+
+
+
+2.3.
+
+
+
+In Partnerarbeit Informationen
+erfragen
+Konversationsstrategien
+erkennen und üben
+Interviews führen, Resultate
+zusammenfassen und vorstellen
+Mit einem Gesprächspartner
+über ein vorgegebenes Thema
+diskutieren und verhandeln,
+gemeinsam Lösungen oder einen
+Konsens finden
+
+
+
+4/2
+
+ein breites Spektrum sprachlicher Mittel (Wortschatz,
+Redewendungen, Strukturen) der Situation und dem
+Gegenüber angepasst einsetzen
+an Gesprächen und beruflichen Besprechungen
+teilnehmen, persönliche Meinungen ausdrücken und
+Informationen austauschen
+zielorientiert kooperieren, an Dienstleistungsgesprächen
+teilnehmen und dabei die eigene Meinung und Reaktion
+begründen und erklären
+Interviews führen, detailliertere Informationen einholen
+und Aussagen zusammenfassen
+auch weniger routinemässige Situationen mündlich
+bewältigen
+
+24/18
+
+3. Schriftliche Produktion
+und Interaktion
+
+Die Lernenden können:
+
+12/9
+
+3.1. Schriftliche Produktion
+
+
+
+5
+
+12/9
+
+3.2. Schriftliche Interaktion
+
+
+
+
+
+
+
+5
+
+
+5
+
+3
+
+4. Sprachreflexion und
+Strategien
+
+Die Lernenden können:
+
+Seite 76
+
+Lehrplan
+Wirtschaftsmittelschule 2015
+1
+
+4.2. Rezeptionsstrategien
+
+
+
+
+5
+
+
+1
+
+4.3. Produktionsstrategien
+
+
+
+
+5
+
+1
+
+4.4. Interaktionsstrategien
+
+
+
+
+5
+
+5
+
+5
+
+
+
+mit dem vorhandenen Sprachmaterial kreativ umgehen,
+um neue Ausdrucksweisen zu erschliessen
+den Schreibprozess planen (d.h. mit
+Textproduktionsstrategien wie Brainstorming, Gliederung
+der Ideen, Entwerfen und Überarbeiten umgehen)
+Gespräche über vertraute oder persönlich
+interessierende Themen führen
+paralinguistische Strategien wie Mimik, Gestik und
+Körpersprache bewusst anwenden
+
+Lesestrategien anwenden,
+Querverweise visualisieren
+Sensibilität für die verschiedenen
+Leseziele mithilfe von
+Alltagstexten und –situationen
+fördern
+
+Verständnis von Kernpunkten
+eines Textes
+Kritisch-forschendes Denken
+Umgang mit Komplexität
+(Bezug zu Deutsch, Französisch)
+
+
+
+Textsortenmerkmale erkennen
+und variabel anwenden
+
+Bewusstsein für verschiedene
+schriftliche Sprachebenen
+Kulturelle Unterschiede in der
+schriftlichen Kommunikation
+(Bezug zu Deutsch, Französisch)
+
+
+
+
+
+Rollenspiele
+Diskussionen in kleinen Gruppen
+mündliche Berichterstattung von
+einem Geschehen
+Hinweise auf nonverbale und
+paraverbale Kommunikation
+geben
+
+Bedeutung der nonverbalen
+Elemente der Kommunikation
+wie auch der passenden
+Sprachebene verstehen und
+korrekt einsetzen
+Fähigkeit zum
+Perspektivenwechsel
+(Bezug zu Deutsch, Französisch)
+
+
+
+Anhand von Originaltexten,
+Filmen, Nachrichten kulturelle
+Unterschiede verdeutlichen und
+diskutieren
+
+Kommunikationsfähigkeit,
+Sozialkompetenzen,
+Umgangsformen
+Aufgeschlossenheit und
+Neugier gegenüber einer
+anderen Kultur
+(Bezug zu allen anderen
+Fächern)
+
+
+
+Medien, Bildgeschichten,
+Rollenspiele einsetzen
+
+Selbstbewusstsein,
+Selbstmotivation,
+Lernstrategien,
+Umgangsformen
+
+
+
+
+
+1
+
+5. Soziokulturelle Merkmale
+
+Die Lernenden können:
+
+1
+
+5.1. Soziokulturelle
+Unterschiede und
+Höflichkeitskonvention
+en
+
+
+
+8
+
+6. Kultur und interkulturelle
+Verständigung
+
+Die Lernenden können:
+
+1
+
+6.1. Persönliches und
+berufliches Umfeld
+
+
+
+5
+
+5
+
+eine Vielfalt von Verstehensstrategien einsetzen (z.B.
+beim Hören und Lesen Schlüsselwörter erkennen oder
+Wörter aus dem Kontext erschliessen)
+Lesestrategien wie überfliegendes Lesen, selektives
+Lesen, Querlesen, Vermutungen über den weiteren
+Textverlauf oder intelligentes Raten gezielt einsetzen
+Wörterbücher und elektronische Medien adäquat
+anwenden
+
+die wichtigsten soziokulturellen Unterschiede (Sitten,
+Denkweisen, Verhalten) zwischen der fremden und der
+eigenen Sprachgemeinschaft erkennen und angemessen
+handeln
+
+Erfahrungen aus ihrem gewohnten Umfeld mit Berichten
+über ähnliche Ereignisse oder Situationen aus fremden
+Kulturen vergleichen
+
+Seite 77
+
+Lehrplan
+Wirtschaftsmittelschule 2015
+1
+
+6.2. Zeitgeschehen und
+Medien
+
+
+
+5
+
+1
+
+6.3. Wirtschaft und
+Gesellschaft
+
+
+
+5
+
+
+Merkmale der Berichterstattung über Fragen des
+Zeitgeschehens in den Medien der Zielsprache erfassen
+und mit der Wahrnehmung der Sachverhalte in der
+eigenen Kultur vergleichen
+die Medienlandschaft in der Zielsprache in ihren
+Grundzügen verstehen
+
+
+
+aus dem eigenen Erfahrungsbereich vertraute
+Organisationsformen in Wirtschaft und Gesellschaft mit
+entsprechenden Erscheinungen im Bereich der
+Zielsprache vergleichen
+Aspekte der Schweiz als vielsprachiges Land mit
+unterschiedlichen kulturellen und wirtschaftlichen
+Eigenheiten in Grundzügen Aussenstehenden vorstellen
+
+
+
+
+
+
+
+Nachrichtensendungen aus
+verschiedenen Medien
+vergleichen, diskutieren
+Reden analysieren und
+diskutieren
+
+Medienbildung
+Informations- und
+Kommunikationstechnologien
+(IKT- Kompetenzen)
+
+Firmenpräsentationen,
+Interviews, Geschäftsporträts,
+Leitbilder einbringen
+Unternehmen, Produkt oder
+Dienstleistungen präsentieren
+
+Kommunikationsfähigkeit
+Arbeiten mit Statistiken
+(Bezug zu allen anderen
+Fächern)
+
+1
+
+6.4. Staat und Recht
+
+
+
+die Grundzüge der staatlichen Organisation und des
+Rechtswesens der Schweiz mit anderen Ländern der
+Zielsprache vergleichen
+
+
+
+Verschiedene Staatsformen und
+Rechtswesen vergleichen
+
+Staatsformen USA, England,
+englischsprachiger Länder
+sowie deren Bildungssysteme
+und Rechtsformen diskutieren
+
+1
+
+6.5. Wissenschaft, Umwelt
+und Kultur
+
+
+
+Analogien und Unterschiede in der
+Medienberichterstattung zu Fragen von Wissenschaft,
+Umwelt und Kultur erkennen
+
+
+
+Kulturelle Anlässe verschiedener
+Länder vergleichen
+Ausstellungen und Kulturanlässe
+einbeziehen
+
+Bewusstsein für kulturelle
+Unterschiede
+
+literarische Texte (Kurzgeschichten, Gedichte,
+Theaterstücke, Romane) von unterschiedlicher
+Komplexität, vorzugsweise aus der Literatur des
+zwanzigsten und einundzwanzigsten Jahrhunderts,
+verstehen, einordnen und diskutieren
+ca. 3 - 4 ganze literarische Werke (bzw. Textausschnitte
+aus solchen) inhaltlich beschreiben und in ihrem
+gesellschaftlichen, geschichtlichen und kulturellen
+Umfeld situieren
+Werke aus bildender Kunst, Film und anderen Künsten
+beschreiben, einordnen und diskutieren
+eigene Beobachtungen zu kulturellen Werken und
+Phänomenen vorlegen und Interpretationsansätze
+entwickeln
+
+
+
+Individuelle Lektüre (alleine oder
+in Gruppen) und eigenständige
+Auseinandersetzung mit den
+Texten und ihrem
+gesellschaftlichen,
+geschichtlichen und kulturellen
+Umfeld
+Analyse von Genre, Themen,
+Figuren, Aufbau, Handlungsort,
+Sprache
+
+Methodenkompetenzen,
+Lesetechnik, Kreativität
+Neugierde, Selbstmotivation
+
+5
+
+5
+
+2
+
+6.6. Literatur und andere
+Künste
+
+
+
+
+5
+
+
+
+
+
+
+
+Präsentation
+Textinterpretation
+Bezug zu Deutsch, Französisch)
+
+Seite 78
+
+Lehrplan
+Wirtschaftsmittelschule 2015
+1
+
+5
+
+6.7 Dokumentation
+interkultureller
+Erfahrung
+
+
+
+die Grundzüge der staatlichen Organisation und des
+Rechtswesens der Schweiz mit anderen Ländern der
+Zielsprache vergleichen und auffällige Unterschiede
+festhalten (vgl. 6.4)
+
+
+
+Verschiedene Staatsformen und
+Rechtswesen miteinander
+vergleichen und deren
+Ursprünge ergründen
+Wenn möglich praktische Beispiele
+beiziehen:
+
+anstehende
+Präsidentschaftswahlen in
+den USA oder Wahlen in
+Grossbritannien
+
+politische Entwicklungen in
+Afrika, Asien und anderen
+mit englischsprachigen
+Ländern assoziierte Gebiete
+(Stichwort ‘Partition’,
+‘Apartheid’ etc.)
+
+Staatsformen USA, England,
+englischsprachiger Länder
+sowie deren Bildungssysteme
+und Rechtsformen diskutieren
+Bezug zu vielen
+geisteswissenschaftlichen
+Fächern
+
+Seite 79
+
+Lehrplan
+Wirtschaftsmittelschule 2015
+
+Sem.
+
+Richtwerte
+Lektionen
+AKSA/
+KSBA
+
+6
+
+9/11
+5/6
+
+Lerngebiete und
+Teilgebiete
+
+1. Rezeption
+1.1. Hörverstehen und Seh-/
+Hörverstehen
+
+Unterrichtsinhalte /
+Konkretisierungen
+
+IDAF / POU / Hinweise /
+Empfehlungen
+
+
+
+
+
+in Sachinformationen über alltags- oder berufsbezogene
+Themen die Hauptaussagen und Einzelinformationen
+erkennen
+Reden oder Gespräche verstehen
+
+Gesprächspartnern oder anderen
+Sendern von Informationen (TV,
+Radio, Hörbeispiel) zuhören,
+verstehen, was gesagt wird und
+gegebenenfalls situationsgemäss
+reagieren (z.B. durch Ausführen
+eines Auftrages, Nachfragen
+oder aktives Weiterführen des
+Gesprächs)
+
+Interpretationsstrategien,
+reflexive Fähigkeiten
+Konzentrationsfähigkeit
+(Bezug zu allen anderen
+Fächern)
+
+Texte nach gewünschten Informationen durchsuchen
+
+
+
+Neben der Lektüre von
+anspruchsvolleren Zeitungs- und
+Magazinartikeln (z. B. aus The
+Guardian, The Economist) auch
+Lektüre von fiktionalen Texten
+
+Lesetechniken, Methoden des
+scanning /skimming
+Globalverständnis von Texten
+(Bezug Deutsch, Französisch)
+
+
+
+Literarische Texte oder
+Textausschnitte inhaltlich
+beschreiben und Auskunft
+geben über ihren Bezug zu
+anderen Texten / literarischen
+Werken sowie über deren
+gesellschaftliche, geschichtliche
+und kulturelle Bedeutung
+
+Wege zur Selbstkontrolle der
+Aussprache
+Selbstvertrauen beim
+Anwenden und Sprechen einer
+Fremdsprache
+Argumentationsfähigkeit
+Einordnen von spezifischen
+Aspekten ins grosse Ganze
+
+Fachliche Kompetenzen
+
+Die Lernenden können:
+
+
+4/5
+
+1.2. Leseverstehen
+
+
+
+12/17
+
+2. Mündliche Produktion
+und Interaktion
+
+Die Lernenden können:
+
+4/6
+
+2.1. Mündliche Produktion
+
+
+
+
+6
+
+6
+
+6
+
+eine gut verständliche Aussprache pflegen
+Themen aus ihren Interessen- bzw. beruflichen
+Spezialgebieten zusammenhängend präsentieren und
+Nachfragen beantworten
+
+Seite 80
+
+Lehrplan
+Wirtschaftsmittelschule 2015
+6/8
+
+2.2. Mündliche Interaktion
+
+
+
+
+
+Mediation von einer Sprache zur
+anderen Sprache, Informationen
+aus Diskussionsrunden
+weitergeben
+
+Selbstvertrauen in Bezug auf
+die eigene Kreativität und den
+Umgang mit Fragestellungen
+Anteilnahme am
+Tagesgeschehen
+
+
+
+
+
+die Regeln der Rechtschreibung und Textgestaltung
+anwenden
+Berichte und andere Textsorten in einem üblichen
+Standardformat schreiben, um Sachinformationen
+weiterzugeben und Handlungen zu begründen
+
+Textbausteine erkennen und
+verwenden (linking devices,
+collocations)
+
+Textgestaltungskompetenz
+Bewusstsein für
+unterschiedliche Sprachebenen
+Selbständigkeit und
+Eigenverantwortung
+(Bezug zu Deutsch und
+Französisch)
+
+
+
+
+in Briefen und Mitteilungen Informationen austauschen
+Notizen schreiben
+
+
+
+Zusammenfassungen und
+Reviews von literarischen
+Werken
+Verständlichkeit im Austausch in
+Gruppen überprüfen
+
+Kommunikations- und
+Argumentationsfähigkeit
+Umgangsformen (register)
+Sozialkompetenz
+Eigenverantwortung
+(Bezug zu Deutsch und
+Französisch)
+
+6
+
+
+
+6
+
+
+Sprachmittlung/Mediat
+ion (Begriff gemäss
+GER): mündlich aus der
+eigenen oder der
+Zielsprache
+
+6
+
+wichtige Aussagen zu Themen von persönlichem oder
+aktuellem Interesse (z.B. den Wetterbericht oder
+technische Anweisungen) anderen Personen erklärend
+weitergeben
+
+Vertreten der eigenen Meinung
+und der eigenen Interessen
+Problemlösungsstrategien und
+Reaktionen auf Veränderungen
+Gesprächsführung und
+adäquate Reaktion auf das
+Gegenüber
+Treffen gemeinsamer
+Entscheidungen
+Teamfähigkeit
+Mitverantwortung für die
+anderen
+(Bezug zu Fächern, in denen
+das Vertreten der eigenen
+Meinung ausdrücklich
+erwünscht ist)
+
+
+
+2.3.
+
+
+
+In Partnerarbeit Informationen
+erfragen
+Interviews führen, Resultate
+zusammenfassen und vorstellen
+In einem Prüfungsgespräch über
+ein vorgegebenes Thema (z.B.
+literarischer Text) diskutieren
+und verhandeln
+
+
+
+2/3
+
+ein breites Spektrum sprachlicher Mittel (Wortschatz,
+Redewendungen, Strukturen) der Situation und dem
+Gegenüber angepasst einsetzen
+an Gesprächen und beruflichen Besprechungen
+teilnehmen, persönliche Meinungen ausdrücken und
+Informationen austauschen
+zielorientiert kooperieren, an Dienstleistungsgesprächen
+teilnehmen und dabei die eigene Meinung und Reaktion
+begründen und erklären
+Interviews führen, detailliertere Informationen einholen
+und Aussagen zusammenfassen
+auch weniger routinemässige Situationen mündlich
+bewältigen
+
+6/16
+
+3. Schriftliche Produktion
+und Interaktion
+
+Die Lernenden können:
+
+3/8
+
+3.1. Schriftliche Produktion
+
+
+
+6
+
+3/8
+
+3.2. Schriftliche Interaktion
+
+
+
+
+
+6
+
+6
+
+
+
+3
+
+4. Sprachreflexion und
+Strategien
+
+Die Lernenden können:
+
+Seite 81
+
+Lehrplan
+Wirtschaftsmittelschule 2015
+1
+
+4.2. Rezeptionsstrategien
+
+
+
+
+6
+
+
+1
+
+4.3. Produktionsstrategien
+
+
+
+
+6
+
+1
+
+4.4. Interaktionsstrategien
+
+
+
+
+6
+
+6
+
+6
+
+
+
+mit dem vorhandenen Sprachmaterial kreativ umgehen,
+um neue Ausdrucksweisen zu erschliessen
+den Schreibprozess planen (d.h. mit
+Textproduktionsstrategien wie Brainstorming, Gliederung
+der Ideen, Entwerfen und Überarbeiten umgehen)
+Gespräche über vertraute oder persönlich
+interessierende Themen führen
+paralinguistische Strategien wie Mimik, Gestik und
+Körpersprache bewusst anwenden
+
+Lesestrategien anwenden,
+Querverweise visualisieren
+Sensibilität für die verschiedenen
+Leseziele mithilfe von
+Alltagstexten und –situationen
+fördern
+
+Verständnis von Kernpunkten
+eines Textes
+Kritisch-forschendes Denken
+Umgang mit Komplexität
+(Bezug Deutsch, Französisch)
+
+
+
+Textsortenmerkmale erkennen
+und variabel anwenden
+
+Bewusstsein für verschiedene
+schriftliche Sprachebenen
+Kulturelle Unterschiede in der
+schriftlichen Kommunikation
+(Bezug Deutsch, Französisch)
+
+
+
+
+
+Rollenspiele
+Diskussionen in kleinen Gruppen
+Berichterstattung von einem
+Geschehen
+Hinweise auf nonverbale und
+paraverbale Kommunikation
+geben
+
+Bedeutung der nonverbalen
+Elemente der Kommunikation
+wie auch der passenden
+Sprachebene verstehen und
+korrekt einsetzen
+Fähigkeit zum
+Perspektivenwechsel
+(Bezug Deutsch, Französisch)
+
+
+
+Anhand von Originaltexten,
+Filmen, Nachrichten kulturelle
+Unterschiede verdeutlichen und
+diskutieren
+
+Kommunikationsfähigkeit,
+Sozialkompetenzen,
+Umgangsformen
+Aufgeschlossenheit und
+Neugier gegenüber einer
+anderen Kultur
+Bezug zu allen anderen
+Fächern)
+
+
+
+Medien, Bildgeschichten,
+Rollenspiele einsetzen
+
+Selbstbewusstsein,
+Selbstmotivation,
+Lernstrategien,
+Umgangsformen
+
+
+
+
+
+1
+
+5. Soziokulturelle Merkmale
+
+Die Lernenden können:
+
+1
+
+5.1. Soziokulturelle
+Unterschiede und
+Höflichkeitskonvention
+en
+
+
+
+12
+
+6. Kultur und interkulturelle
+Verständigung
+
+Die Lernenden können:
+
+1
+
+6.1. Persönliches und
+berufliches Umfeld
+
+
+
+6
+
+6
+
+eine Vielfalt von Verstehensstrategien einsetzen (z.B.
+beim Hören und Lesen Schlüsselwörter erkennen oder
+Wörter aus dem Kontext erschliessen)
+Lesestrategien wie überfliegendes Lesen, selektives
+Lesen, Querlesen, Vermutungen über den weiteren
+Textverlauf oder intelligentes Raten gezielt einsetzen
+Wörterbücher und elektronische Medien adäquat
+anwenden
+
+die wichtigsten soziokulturellen Unterschiede (Sitten,
+Denkweisen, Verhalten) zwischen der fremden und der
+eigenen Sprachgemeinschaft erkennen und angemessen
+handeln
+
+Erfahrungen aus ihrem gewohnten Umfeld mit Berichten
+über ähnliche Ereignisse oder Situationen aus fremden
+Kulturen vergleichen
+
+Seite 82
+
+Lehrplan
+Wirtschaftsmittelschule 2015
+1
+
+6.2. Zeitgeschehen und
+Medien
+
+
+
+6
+
+1
+
+6.3. Wirtschaft und
+Gesellschaft
+
+
+
+6
+
+
+Merkmale der Berichterstattung über Fragen des
+Zeitgeschehens in den Medien der Zielsprache erfassen
+und mit der Wahrnehmung der Sachverhalte in der
+eigenen Kultur vergleichen
+die Medienlandschaft in der Zielsprache in ihren
+Grundzügen verstehen
+
+
+
+aus dem eigenen Erfahrungsbereich vertraute
+Organisationsformen in Wirtschaft und Gesellschaft mit
+entsprechenden Erscheinungen im Bereich der
+Zielsprache vergleichen
+Aspekte der Schweiz als vielsprachiges Land mit
+unterschiedlichen kulturellen und wirtschaftlichen
+Eigenheiten in Grundzügen Aussenstehenden vorstellen
+
+Nachrichtensendungen aus
+verschiedenen Medien
+vergleichen, diskutieren
+Reden analysieren und
+diskutieren
+
+Medienbildung
+Informations- und
+Kommunikationstechnologien
+(IKT- Kompetenzen)
+
+
+
+Unternehmen, Produkt oder
+Dienstleistungen präsentieren
+
+Kommunikationsfähigkeit
+Arbeiten mit Statistiken
+Bezug zu vbr
+
+
+
+1
+
+6.4. Staat und Recht
+
+
+
+die Grundzüge der staatlichen Organisation und des
+Rechtswesens der Schweiz mit anderen Ländern der
+Zielsprache vergleichen
+
+
+
+Verschiedene Staatsformen und
+Rechtswesen vergleichen
+
+Staatsformen USA, England,
+englischsprachiger Länder
+sowie deren Bildungssysteme
+und Rechtsformen diskutieren
+
+1
+
+6.5. Wissenschaft, Umwelt
+und Kultur
+
+
+
+Analogien und Unterschiede in der
+Medienberichterstattung zu Fragen von Wissenschaft,
+Umwelt und Kultur erkennen
+
+
+
+Kulturelle Anlässe verschiedener
+Länder vergleichen
+Ausstellungen und Kulturanlässe
+einbeziehen
+
+Bewusstsein für kulturelle
+Unterschiede
+
+literarische Texte (Kurzgeschichten, Gedichte,
+Theaterstücke, Romane) von unterschiedlicher
+Komplexität, vorzugsweise aus der Literatur des
+zwanzigsten und einundzwanzigsten Jahrhunderts,
+verstehen, einordnen und diskutieren
+ca. 3 - 4 ganze literarische Werke (bzw. Textausschnitte
+aus solchen) inhaltlich beschreiben und in ihrem
+gesellschaftlichen, geschichtlichen und kulturellen
+Umfeld situieren
+Werke aus bildender Kunst, Film und anderen Künsten
+beschreiben, einordnen und diskutieren
+eigene Beobachtungen zu kulturellen Werken und
+Phänomenen vorlegen und Interpretationsansätze
+entwickeln
+
+
+
+Individuelle Lektüre (alleine oder
+in Gruppen) und eigenständige
+Auseinandersetzung mit den
+Texten und ihrem
+gesellschaftlichen,
+geschichtlichen und kulturellen
+Umfeld
+Analyse von Genre, Themen,
+Figuren, Aufbau, Handlungsort,
+Sprache
+
+Methodenkompetenzen,
+Lesetechnik, Kreativität
+Neugierde, Selbstmotivation
+
+6
+
+6
+
+5
+
+6.6. Literatur und andere
+Künste
+
+
+
+
+6
+
+
+
+
+
+
+
+Präsentation
+Textinterpretation
+(Bezug Deutsch, Französisch)
+
+Seite 83
+
+Lehrplan
+Wirtschaftsmittelschule 2015
+2
+
+6
+
+6.7 Dokumentation
+interkultureller
+Erfahrung
+
+
+
+Kritische Auseinandersetzung mit literarischem Kanon
+sowie zeitgenössischer Literatur aus allen mit den
+englischsprachigen Sprachräumen assoziierten Ländern
+(vgl. 6.6)
+
+
+
+Lektüre und Dokumentation der
+kritischen Auseinandersetzung
+(mündliche Präsentationen oder
+Erstellung von Dossiers) von
+Texten aus Afrika, Indien,
+Hongkong, Jamaica und vielen
+weiteren englischsprachigen
+Ländern mit kolonialem
+Hintergrund oder andersartig mit
+den englischen Sprachräumen
+verbundenen Ländern
+
+Auseinandersetzung mit und
+Analyse von (bei uns) wenig
+bekannter Literatur
+Bezug zum Fach Französisch
+aufgrund vergleichbarer
+kolonialer Erfahrungen
+
+Seite 84
+
+Lehrplan
+Wirtschaftsmittelschule 2015
+
+Fach Mathematik
+1. Allgemeines
+
+Grundlagen
+
+- Verordnung über die eidgenössische Berufsmaturität (Berufsmaturitätsverordnung BMV) 2009
+- Rahmenlehrplan für die Berufsmaturität 2012
+- Verordnung SBFI, Kauffrau/Kaufmann vom September 2011
+- Bildungsplan Kauffrau/Kaufmann EFZ vom 21. November 2014 für die schulisch organisierte Grundbildung
+1. Sem.
+
+Lektionenverteilung
+
+Schlussprüfung
+
+3
+
+2. Sem.
+
+3
+
+Schriftliche Prüfung, 120 Minuten
+
+3. Sem.
+
+2
+
+4. Sem.
+
+5. Sem.
+
+2
+
+Einbezug in Abschlusszertifikate
+
+3
+
+6. Sem.
+
+3
+
+BM
+
+2. Allgemeine Bildungsziele
+Mathematik im Grundlagenbereich vermittelt fachspezifische und fachübergreifende Kenntnisse, Fähigkeiten und Fertigkeiten. Das Fach leitet die
+Lernenden an, Problemstellungen zu analysieren, zu bearbeiten und zu lösen. Dadurch werdenexaktes und folgerichtiges Denken, kritisches
+Urteilen sowie präziser Sprachgebrauch ebenso wie geistige Beweglichkeit, Konzentrationsfähigkeit und Ausdauer geübt. Durch die Förderung des
+mathematisch-logischen Denkens leistet die Mathematik einen wesentlichen Beitrag zu Bildung und Kultur.
+Der Unterricht macht die Lernenden mit den spezifischen Methoden der Mathematik vertraut. Die heutigen technischen Hilfsmittel
+(Taschenrechner, Computer) erlauben die Visualisierung der Mathematik und unterstützen die Erforschung von mathematischen Sachverhalten.
+Es werden Fertigkeiten erlernt, die auf andere Situationen übertragen und in anderen Wissenschaftsbereichen angewendet werden können.
+Mathematik im Grundlagenbereich fördert insbesondere auch Kompetenzen wie Abstrahieren, Argumentieren und experimentelles Problemlösen
+und schafft damit bei den Lernenden das für ein Fachhochschulstudium erforderliche mathematische Verständnis.
+3. Überfachliche Kompetenzen
+Die Lernenden werden in den folgenden überfachlichen Kompetenzen besonders gefördert:
+
+
+Reflexive Fähigkeiten: differenzierend und kritisch denken und urteilen; logisch argumentieren;mathematische Modelle (Formeln, Gleichungen,
+Funktionen, geometrische Skizzen, strukturierte Darstellungen, Ablaufpläne) in überfachlichen Anwendungen darstellen und kritisch reflektieren
+
+
+
+Sprachkompetenz: über die Mathematik als formale Sprache die allgemeine Sprachkompetenz in Wort und Schrift weiterentwickeln; umgangssprachliche
+Aussagen in die mathematische Fachsprache übersetzen und umgekehrt; sich in der interdisziplinären Auseinandersetzung mit Fachleuten und Laien
+sprachlich gewandt und verständlich ausdrücken
+
+
+
+Arbeits-und Lernverhalten: Beharrlichkeit, Sorgfalt, Konzentrationsfähigkeit, Exaktheit und Problemlöseverhalten durch mathematische Strenge
+weiterentwickeln und sich neues Wissen mit Neugier und Leistungsbereitschaft aneignen
+Seite 85
+
+Lehrplan
+Wirtschaftsmittelschule 2015
+
+4. Lerngebiete und fachliche Kompetenzen
+
+Sem.
+
+Richtwerte
+Lektionen
+
+1.
+
+20
+
+1. Grundlagen Algebra
+und Arithmetik
+
+Die Lernenden können
+
+4
+
+1.1. Grundlagen
+
+
+
+den Aufbau der Zahlen verstehen und Zahlen nach
+Zahlenarten klassieren
+
+
+
+Zahlenmengen, insbesondere Intervalle, notieren und
+mit Hilfe der Zahlengeraden visualisieren
+
+16
+
+Lerngebiete und
+Teilgebiete
+
+1.2. Potenzen
+
+Fachliche Kompetenzen
+
+Unterrichtsinhalte /
+Konkretisierungen
+
+IDAF / POU / Hinweise /
+Empfehlungen
+
+Kurze Repetition der
+Grundlagen aus der
+Bezirksschule
+
+
+
+Aufbau der Zahlen:
+Vorzeichen, Betrag, Rundung,
+Ordnungsrelationen und
+Zahlenarten (N, Z, Q, R)
+
+
+
+Darstellung von Mengen
+(beschreibende und
+aufzählende Form, Intervalle)
+
+
+
+Grundoperationen und
+Rechenregeln
+(Vorzeichenregeln, Hierarchie
+der Operationen)
+
+
+
+Algebraische
+Termumformungen:
+Terme zusammenfassen,
+kürzen, erweitern,
+ausmultiplizieren,
+ausklammern, vereinfachen,
+…
+
+
+
+Zerlegung von einfachen
+Polynomen 2. Grades in
+Linearfaktoren (Faktorisieren,
+ohne Polynomdivision)
+
+ die Potenzgesetze mit ganzzahligen Exponenten
+verstehen und auf einfache Beispiele anwenden
+
+
+
+Potenzen mit ganzzahligen
+Exponenten
+
+üben der rechnerischen
+Grundfertigkeiten
+
+ die Hierarchie der Operationen erkennen und
+anwenden
+
+
+
+Potenzgesetze
+
+
+
+Quadratwurzeln
+
+Grundlage für Differential-,
+Zinseszins- und
+Rentenrechnung
+
+
+
+Potenzen von Summen,
+Pascal‘sches Dreieck
+
+Stellenwertsysteme
+(Dezimal-, Dualsystem)
+
+
+
+Grundoperationen in verschiedenen Zahlenmengen
+unter Einhaltung der Regeln durchführen
+
+
+
+algebraische Terme unter Einhaltung der Regeln für
+die Grundoperationen umformen
+
+
+
+einfache Polynome 2. Grades in Linearfaktoren
+zerlegen
+
+Zwingende Grundlagen für
+die Mathematik an der WMS
+
+Seite 86
+
+Lehrplan
+Wirtschaftsmittelschule 2015
+1.
+
+20
+
+2. Gleichungen
+
+Die Lernenden können
+
+5
+
+2.1. Grundlagen
+
+
+
+gegebene Sachverhalte im wirtschaftlichen Kontext
+als Gleichung formulieren
+
+
+
+algebraische Äquivalenz erklären und anwenden
+
+
+
+lineare und einfache nicht-lineare Gleichungen
+erkennen und lösen
+
+
+
+15
+
+2.2. Quadratische
+Gleichungen
+
+nicht-lineare Gleichungen mit
+einem Solver lösen
+
+
+
+lineare und einfache nichtlineare Gleichungen sowohl
+abstrakt als auch in
+wirtschaftlichem Kontext
+
+
+
+Lösungs- und Umformungsmethoden zielführend
+einsetzen und Lösungen überprüfen
+
+Einfache nicht-lineare
+Gleichungen, die auf lineare
+Gleichungen führen
+
+
+
+Äquivalenz-, Gewinn- und
+Verlustumformungen
+
+
+
+quadratische Gleichungen lösen
+
+
+
+quadratische Gleichungen
+
+Satz von Vieta
+
+
+
+beliebige Polynome 2. Grades in Linearfaktoren
+zerlegen
+
+
+
+quadratisches Ergänzen
+
+
+
+die Lösbarkeit anhand der Diskriminante diskutieren
+
+
+
+Zerlegung von Polynomen
+2. Grades in Linearfaktoren
+
+Anwendungsaufgaben
+(Optik: Linsengleichung,
+Goldener Schnitt, …)
+
+
+
+Herleitung der Lösungsformel
+
+
+
+Diskussion der Lösbarkeit
+(Diskriminante)
+
+Einfache quadratische
+Gleichungen mit
+Formvariablen
+
+Seite 87
+
+Lehrplan
+Wirtschaftsmittelschule 2015
+1.
+
+20
+
+3. Funktionen
+
+Die Lernenden können
+
+10
+
+3.1. Grundlagen
+
+
+
+reelle Funktionen als Zuordnung/Abbildung zwischen
+dem reellen Definitionsbereich und dem reellen
+Wertebereich verstehen und erläutern
+
+
+
+Funktionsbegriff sowohl
+abstrakt als auch anhand
+praktischer Beispiele
+
+Einsatz geeigneter
+Computersoftware (z.B.
+Geogebra)
+
+
+
+mit Funktionen beschreiben, wie sich Änderungen
+einer Grösse auf eine abhängige Grösse auswirken
+und damit auch den Zusammenhang als Ganzes
+erfassen
+
+
+
+Praktische
+Anschauungsbeispiele aus
+verschiedenen Bereichen
+(Wirtschaft, Biologie,
+Chemie, …)
+
+
+
+reelle Funktionen verbal, tabellarisch, grafisch und
+(stückweise) analytisch mit beliebigen Symbolen für
+Argumente und Werte lesen und interpretieren
+
+verschiedene Notationen:
+Zuordnungsvorschrift
+x ↦ y = f(x)
+Funktionsgleichung
+mit 𝑦 = 𝑓(𝑥)
+Funktionsterm f(x)
+
+
+
+Graphen von Funktionen im
+kartesischen
+Koordinatensystem
+
+
+
+lineare Funktion sowohl
+abstrakt als auch anhand
+praktischer Beispiele
+
+Grundlagen für lineare
+Optimierung / Fixkosten,
+Erlös-und Kostenfunktion
+
+
+
+Gerade als Graph einer
+linearen Funktion
+
+Preis-Absatz-Funktion
+
+
+
+Steigung (Differenzenquotient)
+und Achsenabschnitte
+
+
+
+Bestimmung der
+Geradengleichung bzw. der
+Funktionsgleichung einer
+linearen Funktion
+
+
+
+Schnittprobleme
+
+10
+
+3.2. Lineare Funktionen
+
+
+
+Funktionsgleichung, Wertetabelle und Graph
+kontextspezifisch anwenden
+
+
+
+anhand der Gleichung einer elementaren Funktion
+deren Graphen skizzieren und umgekehrt anhand
+des Graphen die Funktionsgleichung bestimmen
+
+
+
+reelle Funktionen(
+) in verschiedenen
+Notationenlesen und schreiben
+
+
+
+den Graphen einer linearen Funktion als Gerade in
+der kartesischen Ebene darstellen
+
+
+
+die Koeffizienten der Funktionsgleichung geometrisch
+interpretieren (Steigung, Achsenabschnitt)
+
+
+
+die Funktionsgleichung einer Geraden aufstellen
+
+
+
+Schnittpunkte von Funktionsgraphen grafisch
+bestimmen und berechnen
+
+
+
+lineare Funktionen aus wirtschaftlichem
+Kontext herleiten
+
+
+
+Probleme der vollkommenen Konkurrenz mit linearen
+Funktionen für Angebot und Nachfrage modellieren
+und algebraisch lösen
+
+Normale einer Gerade
+
+Seite 88
+
+Lehrplan
+Wirtschaftsmittelschule 2015
+2.
+
+9
+
+4. Wurzeln
+
+Die Lernenden können
+
+9
+
+4.1. Wurzeln und
+Potenzen mit rationalen
+Exponenten
+
+ Wurzeln als Potenzen mit rationalen Exponenten
+schreiben
+
+
+
+Potenzen mit rationalen
+Exponenten
+
+üben der rechnerischen
+Grundfertigkeiten
+
+ die Potenzgesetze mit rationalen Exponenten
+verstehen und auf einfache Beispiele anwenden
+
+
+
+Wurzeln
+
+Potenzen mit reellen
+Exponenten
+
+
+
+Potenzgesetze für Potenzen
+mit rationalen Exponenten
+
+
+
+Lösen von elementaren
+Potenzgleichungen mit
+rationalen Exponenten
+
+ elementare Potenzgleichungen mit rationalen
+Exponenten lösen
+
+2.
+
+21
+
+5. Gleichungssysteme
+
+Die Lernenden können
+
+21
+
+5.1. Lineare
+Gleichungssysteme
+
+
+
+gegebene Sachverhalte im wirtschaftlichen Kontext
+als Gleichungssystem formulieren
+
+
+
+Lösungs- und Umformungsmethoden zielführend
+einsetzen und Lösungen überprüfen
+
+
+
+ein lineares Gleichungssystem lösen
+
+
+
+die Lösungsmenge eines linearen
+Gleichungssystems mit zwei Variablen grafisch
+veranschaulichen und interpretieren
+
+Auflösen der
+Zinseszinsformel nach dem
+Zinssatz
+Bestimmung der
+prozentualen Zu-/Abnahme
+pro Einheit bei
+exponentiellem Wachstum
+
+
+
+lineare Gleichungssysteme
+sowohl abstrakt als auch in
+wirtschaftlichem Kontext
+
+Einsatz geeigneter
+Computersoftware (z.B.
+Geogebra)
+
+
+
+verschiedene
+Lösungsmethoden:
+- Einsetzmethode
+- Additionsmethode
+
+Gaussalgorithmus
+
+
+
+Diskussion der Lösbarkeit bei
+linearen Gleichungssystemen
+mit zwei Variablen
+
+Determinantenmethode
+einfache nicht-lineare
+Gleichungssysteme
+über- und unterbestimmte
+lineare Gleichungssysteme
+
+Seite 89
+
+Lehrplan
+Wirtschaftsmittelschule 2015
+2.
+
+21
+15
+
+6
+
+6. Quadratische
+Funktionen
+
+Die Lernenden können
+
+6.1. Quadratische
+Funktionen
+
+
+
+den Graphen einer quadratischen Funktion als
+Parabel 2. Ordnung visualisieren
+
+
+
+die verschiedenen Darstellungsformen der Funktion
+geometrisch interpretieren
+
+
+
+Schnittpunkte von Funktionsgraphen grafisch und
+rechnerisch bestimmen
+
+6.2. Optimierungsprobleme
+
+
+
+einfache quadratische Extremalprobleme lösen
+
+
+
+quadratische Funktion
+
+
+
+Nullstellen- und
+Scheitelpunktsform mit
+Diskussion der Parameter
+(Parabelöffnung, Nullstellen,
+Scheitelpunkt,
+Achsenabschnitte,…)
+
+
+
+Verschiebungen im
+Koordinatensystem
+
+
+
+Schnittpunkte von Geraden
+und Parabeln
+
+
+
+Schnittpunkte von zwei
+Parabeln
+
+
+
+Lösung quadratischer
+Extremalprobleme mittels
+Bestimmung des
+Scheitelpunkts
+
+Einsatz geeigneter
+Computersoftware (z.B.
+Geogebra)
+Spiegelung von Parabeln
+Praktische
+Anschauungsbeispiele aus
+verschiedenen Bereichen
+(Wirtschaft, Physik, …)
+Z.B. Wurfparabel,
+Preisabsatzfunktion,…
+
+Optimierung
+Preisabsatzfunktion
+Statistik: Lineare Regression
+(Abstandsminimierung)
+
+Seite 90
+
+Lehrplan
+Wirtschaftsmittelschule 2015
+3.
+
+18
+
+7. Datenanalyse
+
+Die Lernenden können
+
+3
+
+7.1. Grundlagen
+
+
+
+Grundbegriffe der Datenanalyse erklären
+
+
+
+Datengewinnung und -qualität diskutieren
+
+6
+
+9
+
+7.2. Diagramme
+
+7.3. Masszahlen
+
+
+
+Grundbegriffe:
+Grundgesamtheit, Urliste,
+Stichprobe,
+Stichprobenumfang, Rang
+
+
+
+Datengewinnung und -qualität
+(z.B.: Relevanz, Genauigkeit,
+Aktualität, Kohärenz, …)
+
+
+
+univariate Daten charakterisieren, ordnen, klassieren
+und visualisieren
+
+
+
+univariate Daten (kategorial,
+diskret, stetig)
+
+
+
+Diagramme charakterisieren und interpretieren
+
+
+
+Rangliste, Klasseneinteilung
+
+
+
+bivariate Daten charakterisieren, visualisieren und
+interpretieren
+
+
+
+
+
+entscheiden, wann welches Diagramm angemessen
+ist
+
+Visualisierungen:
+Balkendiagramm,
+Kuchendiagramm,
+Histogramm, Boxplot
+
+
+
+Diagramme charakterisieren:
+symmetrisch, schief,
+unimodal/multimodal
+
+
+
+bivariate Daten:
+lineare Regression
+
+Darstellung von Daten mit
+Hilfe geeigneter Software
+Kritischer Aktualitätsbezug
+(veröffentlichte Statistiken
+aus Zeitungen oder vom
+BFS)
+IDAF, POU
+Üben an aktuellen Beispielen
+
+
+
+Lagemasse und Streumasse berechnen,
+interpretieren sowie auf ihre Plausibilität hin prüfen
+
+
+
+Lagemasse:
+Mittelwert, Median, Modus
+
+Auswertung von Daten mit
+Hilfe geeigneter Software
+
+
+
+entscheiden, wann welche Masszahl relevant ist
+
+
+
+Streumasse:
+Varianz,
+Standardabweichung,
+Quartilsdifferenz
+
+Üben an aktuellen Beispielen
+
+
+
+Korrelation/Regression:
+Kovarianz, pearsonscher
+Korrelationskoeffizient
+
+Seite 91
+
+Lehrplan
+Wirtschaftsmittelschule 2015
+3.
+
+3.
+
+6
+
+8. Potenz- und
+Wurzelfunktion
+
+Die Lernenden können
+
+6
+
+8.1. Grundlagen
+
+
+
+die Wurzelfunktion als Umkehrfunktion einer
+Potenzfunktion mit natürlichen Exponenten
+berechnen, interpretieren und grafisch darstellen
+
+
+
+Potenzfunktion mit rationalen Exponenten erkennen
+
+16
+
+9. Exponentialfunktion
+
+Die Lernenden können
+
+12
+
+9.1. Exponentialfunktion
+
+
+
+Exponentialfunktionen in Anwendungsbeispielen
+erkennen und zur Problemlösung beiziehen
+
+
+
+die Koeffizienten in der Funktionsgleichung einer
+Exponentialfunktion interpretieren
+
+
+
+Wachstums- , Zerfalls- und Sättigungsprozesse mit
+Hilfe der natürlichen Exponentialfunktion beschreiben
+
+4
+
+9.2. Zinsrechnung
+
+
+
+die Grundformel der Zinseszinsrechnung anwenden
+
+
+
+Potenzfunktionen mit ganzen
+und rationalen Exponenten
+
+
+
+Umkehrfunktion
+
+
+
+graphischer Zusammenhang
+zwischen Funktion und
+Umkehrfunktion
+
+
+
+Wurzelfunktion
+
+
+
+die Koeffizienten a, b und c
+der Exponentialfunktion
+f: x ↦ y = b ⋅ ax + c
+interpretieren
+
+
+
+in konkreten Problemen die
+Funktionsgleichung aufstellen
+und auswerten
+
+
+
+Wachstums-, Zerfalls- und
+Sättigungsprozesse
+
+
+
+die eulersche Zahl als Basis
+einer Exponentialfunktion
+
+
+
+jährliche Verzinsung
+
+Vorbereitung für
+Differentialrechnung und
+Wirtschaftsmathematik
+
+Populationsmodelle
+Aktualitätsbezug (z.B.
+Weltbevölkerung, globale
+Erwärmung,…)
+Grundlagen für
+Finanzmathematik
+(Zinseszins,
+Rentenrechnung)
+Stetiges Wachstum
+
+unterjährige Verzinsung
+Grenzübergang: Stetige
+Verzinsung
+Rechnungswesen
+
+Seite 92
+
+Lehrplan
+Wirtschaftsmittelschule 2015
+4.
+
+4.
+
+18
+
+10. Logarithmusfunktion
+
+Die Lernenden können
+
+9
+
+10.1. Logarithmus
+
+
+
+eine Exponentialgleichung in die entsprechende
+Logarithmusgleichung umschreiben und umgekehrt
+
+
+
+die Logarithmengesetze bei Berechnungen
+anwenden
+
+
+
+mit Logarithmen in verschiedenen Basen numerisch
+rechnen
+
+
+
+Logarithmus als Lösung einer
+Exponentialgleichung:
+𝑎 𝑥 = 𝑏 ⇔ 𝑥 = 𝑙𝑜𝑔𝑎 (𝑏),
+𝑎, 𝑏 ∈ ℝ+ , 𝑎 ≠ 1
+
+
+
+Logarithmusfunktion als
+Umkehrfunktion einer
+Exponentialfunktion
+
+
+
+Logarithmengesetze
+
+
+
+Logarithmen in verschiedenen
+Basen und Basiswechsel
+
+Laufzeiten von
+Kapitalanlagen
+logarithmische Skalen
+
+6
+
+10.2. Exponential- und
+Logarithmusgleichungen
+
+
+
+Exponential- und Logarithmusgleichungen lösen
+
+
+
+Exponential- und
+Logarithmusgleichungen
+
+3
+
+10.3. Zinsrechnung
+
+
+
+die Grundformel der Zinseszinsrechnung nach allen
+Variablen auflösen
+
+
+
+Rechnungswesen
+
+
+
+die Grundformel der Zinseszinsrechnung auf
+Schulden und andere wirtschaftliche Bereiche
+anwenden
+
+Zinseszinsformel
+insbesondere nach der
+Laufzeit auflösen
+
+
+
+lineare Ungleichungen und
+Systeme linearer
+Ungleichungen algebraisch
+und graphisch lösen
+
+Grundlagen für lineare
+Optimierung
+
+12
+12
+
+11. Ungleichungen und
+Systeme von
+Ungleichungen
+
+Die Lernenden können
+
+11.1. Lineare
+Ungleichungen und
+Systeme linearer
+Ungleichungen
+
+
+
+lineare Ungleichungen mit einer Variablen lösen
+
+
+
+gegebene Sachverhalte im wirtschaftlichen Kontext
+als Ungleichung oder Ungleichungssystem
+formulieren
+
+
+
+die Lösungsmenge eines linearen
+Ungleichungssystems mit zwei Variablen grafisch
+veranschaulichen und interpretieren
+
+
+
+Anwendung in
+wirtschaftlichem Kontext
+
+Äquivalenzumformungen bei
+Ungleichungen
+
+Seite 93
+
+Lehrplan
+Wirtschaftsmittelschule 2015
+5.
+
+5.
+
+15
+
+12. Differentialrechnung
+
+Die Lernenden können
+
+15
+
+12.1. Grundlagen
+
+
+
+Tangenten an Funktionsgraphen (Parabeln n.
+Ordnung) bestimmen
+
+
+
+Polynomfunktionen ableiten
+
+
+
+Extremalprobleme für einfache Polynomfunktionen
+lösen
+
+
+
+Tangentenproblem
+
+
+
+Differentialquotient
+
+
+
+Ableitung von Potenz- und
+Polynomfunktionen
+
+
+
+Extremalprobleme
+
+
+
+Anwendung in
+wirtschaftlichem Kontext
+
+die Grundformel zur Berechnung des äquivalenten
+Zinssatzes einsetzen und nach allen Variablen
+auflösen
+
+
+
+Äquivalenter Zinssatz
+
+
+
+Grundformel für Annuität
+
+
+
+die Grundformel der Annuität im wirtschaftlichen
+Kontext anwenden und dabei nach allen Variablen
+(ausser dem Zins) auflösen
+
+
+
+Spar- und
+Abzahlungsvorgänge
+
+
+
+die Grundformel der Annuität auf Darlehen und
+Renten anwenden
+
+
+
+Endwert- und Barwert
+
+
+
+lineare Optimierungsprobleme mit zwei Variablen
+grafisch veranschaulichen und lösen
+
+
+
+Lineare Optimierung:
+
+21
+
+13. Finanz- und
+Wirtschaftsmathematik
+
+Die Lernenden können
+
+9
+
+13.1. Finanzmathematik
+
+
+
+12
+
+13.2.
+Wirtschaftsmathematik:
+Lineare Optimierung
+
+Grundlagen für
+Wirtschaftsmathematik
+(Preisbildung)
+
+Endwert- und
+Barwertmodelle
+Renditeberechnungen für
+Finanzanlagen
+
+Logistik-Probleme
+
+- Formulierung und
+Darstellung der
+Nebenbedingungen als
+Ungleichungen
+(Planungspolygon)
+- Formulierung und
+Darstellung der Zielfunktion
+- Optimierung algebraisch
+(Geradenschnittpunkte in
+die Zielfunktion einsetzen)
+und graphisch
+(Parallelverschiebung der
+Zielfunktion)
+- Anwendung in
+wirtschaftlichem Kontext
+
+Seite 94
+
+Lehrplan
+Wirtschaftsmittelschule 2015
+5.-6.
+
+0-29
+
+14. WahrscheinlichkeitsRechnung
+
+Die Lernenden können
+
+0-11
+
+14.1. Grundlagen
+
+
+
+die Grundregeln der Wahrscheinlichkeitsrechnung
+erklären
+
+
+
+das Zufallsexperiment und seine Elemente als Modell
+von zufälligen Vorgängen in der realen Welt erklären
+
+
+
+die Grundbegriffe aus der Theorie der diskreten
+Zufallsexperimente erklären
+
+
+
+Verteilungen der Ergebnisse von einstufigen
+Zufallsexperimenten beschreiben und visualisieren
+sowie für Wahrscheinlichkeitsberechnungen nutzen
+
+14.2. Mehrstufige
+Zufallsexperimente
+
+
+
+Verteilungen der Ergebnisse von mehrstufigen,
+diskreten Zufallsexperimenten durch
+Baumdiagramme visualisieren sowie für
+Wahrscheinlichkeitsberechnungen nutzen
+
+13. Finanz- und
+Wirtschaftsmathematik
+
+Die Lernenden können
+
+13.3.
+Wirtschaftsmathematik:
+Preisbildung bei
+Monopolen
+
+
+
+0-18
+
+6.
+
+22
+22
+
+die Preisbildung bei Monopolen erklären sowie mit
+einfachen Modellen den optimalen Preis und die
+Gewinnzone ermitteln
+
+
+
+Laplace-Wahrscheinlichkeit
+
+
+
+Grundbegriffe
+(Zufallsexperiment, Ergebnis,
+Ereignis,
+Wahrscheinlichkeitsverteilung)
+
+
+
+Einstufige, diskrete
+Zufallsexperimente
+
+
+
+Pfadregeln (Baumdiagramm)
+
+
+
+Preisbildungsprobleme:
+Kosten-, Erlös- und
+Gewinnfunktion, Gewinnzone,
+Grenzkostenfunktionen,
+Optimierung (mittels
+Differentialrechnung)
+
+Lebensversicherung,
+Sterbetafel,
+Lebenserwartung
+(Glücks-) Spiele
+Bezug zur Statistik
+Gesetz der grossen Zahlen
+
+Synergie zum Fach
+Wirtschaft (BWL)
+
+Seite 95
+
+Lehrplan
+Wirtschaftsmittelschule 2015
+
+Fach Wirtschaft und Recht
+1. Allgemeines
+
+Grundlagen
+
+Lektionenverteilung
+Schlussprüfung
+
+-
+
+Verordnung über die eidgenössische Berufsmaturität (Berufsmaturitätsverordnung BMV) 2009
+Rahmenlehrplan für die Berufsmaturität 2012
+Verordnung SBFI, Kauffrau/Kaufmann vom September 2011
+Bildungsplan Kauffrau/Kaufmann EFZ vom 21. November 2014 für die schulisch organisierte Grundbildung
+1. Sem.
+3
+
+2. Sem.
+3
+
+Schriftliche Prüfung, 120 Minuten
+
+3. Sem.
+4
+
+4. Sem.
+4
+
+Einbezug in Abschlusszertifikate
+
+5. Sem.
+4
+
+6. Sem.
+4
+
+BM und EFZ
+
+2. Allgemeine Bildungsziele
+Wirtschaft und Recht im Schwerpunktbereich hilft den Lernenden, sich in der bestehenden, wandelbaren Wirtschafts- und Rechtsordnung als Mitarbeitende in
+Unternehmungen und Organisationen, als Familienmitglieder, Konsumentinnen/Konsumenten und Staatsbürgerinnen/Staatsbürger zurechtzufinden sowie einen
+Beitrag zur weiteren nachhaltigen Entwicklung dieser Ordnung zu leisten. Dieses Ziel wird erreicht, wenn die Lernenden zu einer eigenen, sachlich fundierten und
+normativ begründeten Meinung bei konkreten betriebs- und volkswirtschaftlichen sowie rechtlichen Problemstellungen gelangen (mündige Wirtschafts- und
+Rechtsbürgerinnen/Rechtsbürger), eigene Lösungsideen einbringen und von Expertinnen/Experten vorgeschlagene Lösungen einschätzen können.
+Voraussetzung dazu ist, dass die Lernenden wesentliche betriebswirtschaftliche, volkswirtschaftliche und rechtliche Strukturen und Prozesse verstehen sowie
+normative Grundlagen von Entscheidungen durchschauen. Dazu eignen sie sich ein ökonomisches und rechtliches Grundlagenwissen an, welches sie auf
+konkrete Fälle anwenden.
+Im Bereich Betriebswirtschaftslehre beschäftigen sich die Lernenden mit unternehmerischen Aspekten des Profit- und Non-Profit-Bereichs. Unternehmungen
+stellen aufgrund einer Nachfrage Güter her oder erbringen Dienstleistungen, weil es nachfragende Personen gibt, die zu einer monetären Gegenleistung bereit
+sind. Die Lernenden erwerben Kenntnisse wichtiger Aufbau- und Prozessstrukturen der Unternehmung und ihrer Umwelt sowie ein Verständnis für
+Entscheidungsprozesse, Wahlfreiheiten, Sachzwänge und Zielkonflikte im Management.
+Im Bereich Volkswirtschaftslehre befassen sich die Lernenden mit gesamtwirtschaftlichen Aspekten: Die Volkswirtschaftslehre untersucht, wie knappe
+Ressourcen zur Befriedigung der menschlichen Bedürfnisse verwendet werden. Diese sowie die arbeitsteilige Bereitschaft von Unternehmungen, die Bedürfnisse
+entgeltlich zu befriedigen, stellen den Motor der Wirtschaft dar. Die Lernenden erwerben Wissen über die wirtschaftlichen Grundvorgänge, d.h. Produktion,
+Verteilung und Konsum von Gütern, über die regulierenden monetären und nichtmonetären Rahmenbedingungen und deren Wirkung, über die damit
+verbundenen Tätigkeiten und Institutionen sowie über die Wirtschaftspolitik. Damit erhalten sie Einsicht in wichtige mikro- und makroökonomische
+Zusammenhänge und sind in der Lage, entsprechende Problemstellungen unter Einbezug gesellschaftlicher, ökologischer und technischer Entwicklungen zu
+erkennen und zu beurteilen.
+Im Bereich Recht erwerben die Lernenden ein Grundwissen über unser Rechtssystem sowie über dessen normative Grundlagen als Rahmen unserer
+Gesellschaftsordnung. Damit verbunden erlangen sie eine juristische Mithörkompetenz (juristisches Grundlagenwissen, juristische Arbeitstechniken, Beurteilung
+von Fällen) sowie die Fähigkeit, bei rechtlichen Wertkonflikten sowohl gegenüber dem Rechtsstaat als auch gegenüber anderen Rechtssubjekten
+Seite 96
+
+Lehrplan
+Wirtschaftsmittelschule 2015
+Entscheidungen treffen zu können. Die Lernenden gelangen zur Einsicht, dass die – evolutiv veränderbaren – Gesetze die Beziehungen zwischen den
+Mitgliedern einer Gesellschaft strukturieren und organisieren, zur Konfliktlösung beitragen und dass eine Gesellschaft ohne Gesetze nicht funktionsfähig ist.
+
+3. Überfachliche Kompetenzen
+Die Lernenden werden in den folgenden überfachlichen Kompetenzen besonders gefördert:
+ Reflexive Fähigkeiten: das Tagesgeschehen in Bezug auf einen verantwortungsvollen Umgang mit beschränkten Ressourcen und auf die Einhaltung
+anerkannter ethischer Normen reflektieren; Zusammenhänge zwischen wirtschaftlichen, sozialen und rechtlichen Gegebenheiten und deren
+Veränderungen beurteilen
+ Nachhaltigkeitsorientiertes Denken: sich mit Fragen der nachhaltigen Entwicklung auseinander-setzen und dabei gemeinsam Zukunftsentwürfe
+skizzieren, welche helfen, sich, seinen Mitmenschen und der Umwelt Sorge zu tragen
+ Interessen: das wirtschaftliche, rechtliche, ökologische und politische Geschehen mit Aufmerksamkeit verfolgen
+ Umgang mit Informations- und Kommunikationstechnologien (IKT-Kompetenzen): wirtschaftliche und rechtliche Problemstellungen mit Hilfe von Medien
+allein und im Team analysieren; Lösungsvarianten entwickeln, bewerten und einer Entscheidung zuführen
+
+Seite 97
+
+Lehrplan
+Wirtschaftsmittelschule 2015
+
+4. Lerngebiete und fachliche Kompetenzen
+
+Sem.
+
+Richtwerte
+Lektionen
+
+1.
+
+36
+
+1. Unternehmerische
+Aspekte
+
+Die Lernenden können
+
+7
+
+1.1 Einführung
+
+
+
+
+
+Lerngebiete und
+Teilgebiete
+
+Fachliche Kompetenzen
+
+
+10
+
+1.2 Unternehmungsmodell
+
+
+
+
+
+
+7
+
+1.3 Einführung
+Unternehmungskonzept
+
+
+
+
+
+12
+
+1.4 Bereich Leistung:
+Organisation
+
+
+
+
+
+
+Unterrichtsinhalte /
+Konkretisierungen
+
+den Ursprung wirtschaftlichen Handelns erklären
+die Aufgaben einer Unternehmung benennen
+den Leistungsprozess mit den betroffenen
+Güterarten beschreiben
+Betriebe anhand von Unterscheidungskriterien
+einordnen
+
+
+
+
+
+die einzelnen Umweltsphären unterscheiden und
+jeweilige Entwicklungen zuordnen
+Änderungen in den Umweltsphären erkennen und
+mögliche Reaktionen der
+Wirtschaftsteilnehmerinnen/Wirtschaftsteilnehmer
+beurteilen
+Anspruchsgruppen erkennen sowie mögliche
+Zielkonflikte daraus ableiten und erklären
+ein nachhaltiges Unternehmungs-Umwelt-Modell
+anhand eines Fallbeispiels erklären
+
+
+
+Zusammenhang zwischen Grundstrategie, Leitbild
+und Unternehmenskonzept aufzeigen
+die verschiedenen Bereiche des
+Unternehmungskonzepts abgrenzen
+anhand eines einfachen Beispiels Ziele, Mittel und
+Verfahren für einzelne Bereiche herleiten
+
+
+
+
+Ablauf- und Aufbauorganisation unterscheiden
+verschiedene Organisationsformen und deren Vorund Nachteile nennen
+anhand einfacher Fallbeispiele Organigramme
+zeichnen
+Tätigkeiten mit Hilfe eines Flussdiagrammes
+aufzeigen
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Bedürfnispyramide Maslow
+Wertschöpfungskette
+Wirtschaftlichkeit und
+Produktivität
+Güterarten
+Wirtschaftssektoren
+
+IDAF / POU / Hinweise /
+Empfehlungen
+
+Unternehmensportrait aus
+verschiedenen Branchen
+erstellen
+
+Einfaches
+Unternehmungsmodell
+Stakeholder-Value Ansatz
+Gegenseitige Erwartungen
+zwischen Anspruchsgruppen
+und Unternehmung
+Zielbeziehungen
+
+Mit Hilfe des
+Unternehmensmodells
+aktuelle Ereignisse und
+Entwicklungen analysieren
+
+Inhalte einer Grundstrategie
+Leistungswirtschaftlicher,
+finanzwirtschaftlicher und
+sozialer Bereich
+Ziele, Ressourcen und
+Massnahmen
+
+Unternehmenskonzept aus
+Schülersicht erstellen;
+Ziele, Mittel und Verfahren
+während der Ausbildung
+
+Flussdiagramm
+Stellenbeschreib
+Funktionsorientierte,
+produktorientierte und
+marktorientierte Organisation
+Ein- und Mehrdimensionale
+Organisationsformen
+Kontrollspanne
+Informationswege
+
+Abläufe aus dem
+Rechnungswesen als
+Flussdiagramm darstellen
+
+Rollenspiel mit
+verschiedenen
+Anspruchsgruppen
+
+Geeignete Techniken:
+Mindmap, Netzplan
+
+Organisation eines
+Schulanlasses
+Vernetzung IPT:
+Bewerbung Praktikum,
+Einführung Prozesseinheit
+
+Seite 98
+
+Lehrplan
+Wirtschaftsmittelschule 2015
+1
+
+24
+
+2. Rechtliche Aspekte
+
+Die Lernenden können
+
+12
+
+2.1 Rechtsordnung und
+Grundbegriffe
+
+
+
+2.2 ZGB: Personenrecht
+
+Einführung anhand konkreter
+Fälle:
+Quellen z.B. Beobachter,
+Kassensturz, Zeitungsartikel
+
+
+
+ZGB 11 - 19, ZGB 301, ZGB
+333
+
+Einführung anhand konkreter
+Fälle:
+
+
+
+ZGB 27 und ZGB 28
+
+Quellen z.B. Beobachter,
+Kassensturz, Zeitungsartikel
+Evtl. stark vereinfachte
+Bundesgerichtsentscheide
+
+
+
+
+
+gezielt und systematisch Fälle anhand praktischer
+und aktueller Rechtsfragen lösen
+
+
+
+
+
+allgemeine Rechtsgrundsätze auf einfache
+Rechtsfälle anwenden
+
+
+
+
+
+Rechts-, Urteils-, Handlungs- und Deliktfähigkeit von
+natürlichen und juristischen Personen beschreiben
+und rechtliche Konsequenzen ableiten
+die rechtlichen Folgen des Schutzes der
+Persönlichkeit erkennen und einfache Fälle dazu
+lösen
+
+
+
+
+10
+
+Recht / Sitte / Moral,
+Rechtsquellen
+Unterschied öffentliches privates Recht
+Staats-, Verwaltungs-, Straf-,
+Zivil-, Obligationenrecht,
+Prozessrecht
+Sachverhalt, Tatbestand,
+Tatbestandsmerkmale,
+Rechtsfolge,
+Rechtsanwendung
+Einleitungsartikel ZGB 1 - 10
+
+die Rechtsordnung als wesentlichen
+Bestimmungsgrund sozialen Verhaltens erkennen
+den Aufbau und die Aufgaben des schweizerischen
+Rechtssystems beschreiben
+grosse Rechtsgebiete charakterisieren
+
+
+
+
+
+
+Besuch eines Gerichtsfalls
+am jeweiligen Bezirksgericht
+Geeignete Techniken:
+Zielharmonie, -neutralität
+und -konflikt mit
+Problemlösungsstrategie,
+Umgang mit Rechtsbüchern
+(Zitiertechnik)
+
+Hinweis auf Obligationenund Strafrecht bei
+Persönlichkeitsverletzungen
+2
+
+2.3 ZGB: Sachenrecht
+
+
+
+den Unterschied zwischen Besitz und Eigentum und
+die Regeln zum Übergang von Eigentum erklären
+
+
+
+ZGB 641, ZGB 655ff, ZGB
+713ff, ZGB 933ff
+
+Seite 99
+
+Lehrplan
+Wirtschaftsmittelschule 2015
+
+Sem.
+
+Richtwerte
+Lektionen
+
+Lerngebiete und
+Teilgebiete
+
+Fachliche Kompetenzen
+
+2.
+
+19
+
+1. Unternehmerische
+Aspekte
+
+Die Lernenden können
+
+19
+
+1.5 Bereich Leistung:
+Marketing
+
+
+
+
+
+
+
+
+verschiedene Formen der Markuntersuchung
+unterscheiden und deren Zweckmässigkeit
+beurteilen
+eine Marktsegmentierung nach verschiedenen
+Kriterien vornehmen
+für einen vorgegebenen Fall typische Produkt- bzw.
+Markziele ableiten
+wesentliche Konflikte innerhalb dieser Ziele und
+gegenüber den Anspruchsgruppen sowie der Umwelt
+beschreiben und Lösungsansätze entwickeln
+Auswirkungen von Leistungszielen auf die anderen
+Unternehmungsbereiche beurteilen
+Marketinginstrumente beschreiben und für eine
+vorgegebene Zielgruppe einen Marketing-Mix
+erstellen
+
+Unterrichtsinhalte /
+Konkretisierungen
+
+
+
+
+
+
+
+
+
+Methoden der Marktumfrage
+Marktsegmentierungskriterien
+Unterschiedliche
+Marktgrössen
+Produktpolitik
+Preispolitik
+Distributionspolitik
+Kommunikationspolitik
+
+IDAF / POU / Hinweise /
+Empfehlungen
+
+Beiträge zum Marketing
+(Texte, Werbespots) in
+Englisch
+Diskussionen zur
+Beeinflussbarkeit des
+Konsumverhaltens
+Aktuelle Marketingkampagne
+analysieren (z.B. Rivella,
+Nespresso)
+Geeignete Techniken:
+Brainstorming,
+Morphologischer Kasten,
+Mindmap, Nutzwertanalyse
+Vernetzung IPT:
+Einführung des YESProjekts, anschliessend
+Produkt-, evtl. Preisdefinition
+und Marktabklärung für
+Miniunternehmen
+
+Seite 100
+
+Lehrplan
+Wirtschaftsmittelschule 2015
+2.
+
+32
+
+2. Rechtliche Aspekte
+
+Die Lernenden können
+
+18
+
+2.4 OR: Allg.
+Bestimmungen
+
+
+
+die Entstehung einer Obligation aus Vertrag,
+unerlaubter Handlung und ungerechtfertigter
+Bereicherung unterscheiden und anhand eigener
+Beispiele erklären
+
+
+
+Willensübereinstimmung
+OR 1ff, unerlaubte Handlung
+OR 41 ff, ungerechtfertigte
+Bereicherung OR 62ff
+
+
+
+Verträge beurteilen bezüglich ihrer Entstehung
+
+
+
+
+
+Verträge beurteilen bezüglich ihrer Erfüllung
+
+
+
+Nichtigkeit und deren Folgen;
+Anfechtbarkeit und deren
+Folgen
+Erfüllung bezüglich Person,
+Ort (bei Spezies-,
+Gattungsware und Geld), Zeit
+(Gläubigerverzug,
+Schuldnerverzug mit Mahn-,
+Fixgeschäft) und Gegenstand
+(Nicht-, Schlechterfüllung)
+Verjährung
+
+
+
+
+einfache Problemstellungen bei Haftungsfragen
+beurteilen
+
+
+
+Einführung anhand konkreter
+Fälle:
+Quellen z.B. Beobachter,
+Kassensturz, Zeitungsartikel
+Evtl. stark vereinfachte
+Bundesgerichtsentscheide
+Verbindung
+zum Rechnungswesen
+(Debitorenverluste) und
+zum öffentlichen Recht
+(SchKG) bei verspäteter
+Lieferung und Verjährung,
+(Strafrecht) bei
+Haftpflichtfällen
+
+Schaden, Rechtswidrigkeit,
+Verschulden,
+Vorsatz/Fahrlässigkeit bei
+Verschuldenshaftung,
+Kausalhaftung
+(Geschäftsherren-,
+Werkeigentümer-,
+Tierhalterhaftung und Haftung
+des Familienoberhauptes,
+Gefährdungshaftung), Folgen
+der Haftung
+
+Seite 101
+
+Lehrplan
+Wirtschaftsmittelschule 2015
+14
+
+2.5 OR: Kaufvertrag
+
+
+
+
+
+
+
+die rechtlichen Regeln bezüglich Übergang von
+Nutzen und Gefahr sowie Eigentum bei Gattungsund Speziesware auf einfache Fälle anwenden
+die rechtlichen Folgen einer verspäteten Lieferung im
+kaufmännischen und nicht-kaufmännischen Verkehr
+unterscheiden
+die speziellen Regeln des Kreditkaufs erklären
+
+die Regeln bei Mängeln der Kaufsache erklären und
+auf einfache Rechtssituationen anwenden
+
+
+
+OR 74, OR 184f und ZGB 714
+
+
+
+OR 102ff (nichtkaufmännischer Verkehr), OR
+190 (kaufmännischer Verkehr)
+Konsumkreditgesetz beim
+Kreditkauf und beim Leasing
+(Geltungsbereich,
+Rechtsfolgen)
+Rechtsgewährleistung OR 193
+und ZGB 933ff
+Sachgewährleistung
+(Schlechtlieferung mit offenen
+OR 197ff und verdeckten OR
+210 Mängeln sowie
+Falschlieferung)
+
+
+
+
+
+Einführung anhand konkreter
+Fälle:
+Quellen z.B. Beobachter,
+Kassensturz, Zeitungsartikel
+Evtl. stark vereinfachte
+Bundesgerichtsentscheide
+
+Konsumentenschutzorganisa
+tionen: Vertreter einladen
+Iconomix-Lehrmaterial:
+Leasing
+
+Seite 102
+
+Lehrplan
+Wirtschaftsmittelschule 2015
+
+Sem.
+
+Richtwerte
+Lektionen
+
+3.
+
+28
+
+1. Unternehmerische
+Aspekte
+
+Die Lernenden können
+
+5
+
+1.5 Business Plan
+
+
+
+
+Lerngebiete und
+Teilgebiete
+
+Fachliche Kompetenzen
+
+Sinn und Zweck eines Business Planes erläutern
+unternehmerische und betriebliche Massnahmen in
+einer Unternehmensstrategie, dem
+Unternehmungskonzept und in einem Businessplan
+verorten sowie Wechselwirkungen zwischen den
+Bereichen Leistung, Finanzen und Soziales zeigen
+
+Unterrichtsinhalte /
+Konkretisierungen
+
+
+
+Inhalt und Aufbau Business
+Plan
+
+IDAF / POU / Hinweise /
+Empfehlungen
+
+Evtl. Einführung mit
+Business Canvas
+Präsentation von
+Businessplänen
+Geeignete Techniken:
+Mindmap, Nutzwertanalyse
+Vernetzung IPT:
+Businessplan der
+Miniunternehmen
+
+9
+
+1.6 Bereich Soziales:
+Personalpolitik
+
+
+
+
+
+Formen der Personalhonorierung sowie die Vor- und
+Nachteile verschiedener Lohnarten erläutern
+Bedeutung der Personalentwicklung für die
+Arbeitsproduktivität aufzeigen
+Mitwirkungsalternativen und –modelle erklären und
+beurteilen
+
+
+
+
+
+
+Zeitlohn, Akkordlohn,
+Prämienlohn
+Formen der Motivation
+Methoden der
+Personalentwicklung
+Führungsformen
+
+Diskussionen zur
+Lohngerechtigkeit
+Lohnunterschiede
+Mann/Frau
+Hinweis auf VWL und Recht:
+- Lohn in der Mikroökonomie
+- Arbeitslosigkeit
+- Arbeitsvertrag, Kündigung
+Iconomix-Lehrmaterial
+(Lohnunterschiede;
+Spitzenverdiener)
+
+14
+
+1.7 Bereich Finanzen
+
+
+
+
+
+
+finanzwirtschaftliche Ziele unter Verwendung der
+Kennzahlen formulieren
+verschiedene Finanzierungsformen erläutern und
+vergleichen: Fremd- und Beteiligungsfinanzierung
+sowie Selbstfinanzierung und Finanzierung aus
+Vermögensumschichtung
+für eine konkrete Situation einen Lösungsvorschlag
+zur Kapitalbeschaffung unterbreiten
+
+
+
+
+
+
+Liquidität, Sicherheit,
+Rentabilität
+Goldene Finanzierungsregel
+Gedeckte und ungedeckte
+Kredite
+Obligationen, Namenaktien,
+Inhaberaktien,
+Partizipationsscheine
+
+Bilanz und ER von
+Unternehmen mit finanziellen
+Schwierigkeiten erstellen
+und vergleichen
+Geschäftsbericht
+ausgewählter Unternehmen
+studieren und Kennzahlen
+berechnen
+Iconomix-Lehrmaterial:
+Aktien und Obligationen,
+Anlagefonds
+Verbindung FRW und IPT
+
+Seite 103
+
+Lehrplan
+Wirtschaftsmittelschule 2015
+3.
+
+25
+
+2. Rechtliche Aspekte
+
+Die Lernenden können
+
+11
+
+2.6 Gesellschaftsrecht und
+Handelsregister
+
+
+
+6
+
+2.8 ZGB: Erbrecht
+
+Finanziell und rechtlich
+
+
+
+gegenseitiger Beistand,
+Beiträge an die Gemeinschaft,
+Vertretung nach Aussen
+Errungenschaftsbeteiligung,
+Gütergemeinschaft,
+Gütertrennung
+Finanziell
+(Vermögensaufteilung,
+Vorsorgegelder,
+Unterhaltszahlungen)
+
+Formen des
+Zusammenlebens aufzeigen
+(Verbindung zur Soziologie)
+Lösen konkreter Fälle:
+Quellen z.B. Beobachter,
+Kassensturz, Zeitungsartikel
+Evtl. stark vereinfachte
+Bundesgerichtsentscheide
+Mögliche Anlaufstellen bei
+Konflikten zeigen (Mediator,
+Friedensrichter), Vertreter
+einladen
+
+
+
+die Vor- und Nachteile des Konkubinats und
+wesentlichen Inhaltspunkte eines möglichen
+Konkubinatsvertrags benennen
+
+
+
+wesentliche Wirkungen der Ehe erklären
+
+
+
+die verschiedenen Güterstände charakterisieren und
+deren Eignung in konkreten Situationen abschätzen
+
+
+
+Folgen einer Ehescheidung benennen
+
+
+
+das Testament und den Erbvertrag in Entstehung
+und Wirkung unterscheiden
+verwandtschaftliche Verhältnisse in Form eines
+Stammbaums darstellen und daraus die gesetzlichen
+Erb- und die Pflichtteile ablesen
+
+
+
+2.7 ZGB: Familienrecht
+
+
+
+
+
+
+
+8
+
+Portraitieren von
+Unternehmen mit
+unterschiedlichen
+Gesellschaftsformen,
+Unternehmensstruktur in der
+eigenen Wohngemeinde
+aufzeigen
+
+
+
+Kriterien: Haftung, Kapital,
+Kapitalbeschaffung, Anzahl
+Gründer, Fortbestand,
+Selbständigkeit, Steuern
+Eintragungspflicht,
+Auswirkung auf Entstehung,
+Buchführung, SchKG,
+Firmenrecht
+Konzern
+
+anhand der wichtigsten Kriterien
+Einzelunternehmung, Personen- und
+Kapitalgesellschaften unterscheiden
+anhand einfacher Beispiele mit Hilfe des
+Obligationenrechtes einen Vorschlag für eine
+geeignete Rechtsform machen. Sie begründen ihre
+Wahl
+den Sinn des Handelsregisters, die Voraussetzungen
+und wesentliche Folgen des Handelsregistereintrags
+benennen
+
+
+
+
+
+
+
+
+
+
+Entstehung und Wirkung
+
+
+
+Erbrechtliche Regeln
+bezüglich Nachkommen,
+elterlichem und
+grosselterlichem Stamm und
+dem überlebenden Ehegatten
+
+Geeignete Technik:
+Mindmap, Nutzwertanalyse
+Iconomix-Lehrmaterial:
+Aktien und Obligationen, die
+AG in Aktion
+Verbindung
+zur BWL (Finanzierung)
+zum FRW
+(Gesellschaftsbuchungen)
+Vernetzung IPT:
+Gründung einer AG
+
+Lösen konkreter Fälle:
+Quellen z.B. Beobachter,
+Kassensturz, Zeitungsartikel
+Evtl. stark vereinfachte
+Bundesgerichtsentscheide
+Erbschaftssteuer
+Besuch bei einem Notar oder
+beim Erbschaftsamt
+
+Seite 104
+
+Lehrplan
+Wirtschaftsmittelschule 2015
+
+3.
+
+27
+
+3. Volkswirtschaftliche
+Aspekte
+
+Die Lernenden können
+
+12
+
+3.1 Mikroökonomie:
+Marktmechanismus
+
+
+
+
+
+anhand eines Beispiels erklären, wie
+Wirtschaftssubjekte Entscheidungen zur
+Bedürfnisbefriedigung treffen
+die Funktionsweise des Marktes (Preismechanismus)
+beschreiben
+Folgen der Veränderung des Marktgleichgewichts im
+Preis-Mengen-Diagramm einzeichnen und erläutern
+
+
+
+
+
+
+
+
+
+15
+
+3.2 Marktversagen und
+wirtschaftspolitische
+Markteingriffe
+
+
+
+
+
+
+
+die verschiedenen Gründe für Marktversagen
+erklären
+die Folgen von wirtschaftspolitischen Eingriffen in
+Märkte anhand des Angebots- und
+Nachfragemodells ermitteln
+die Auswirkungen von Markteingriffen auf den
+Wohlstand beurteilen
+die Bedeutung von Lenkungsinstrumente für ein
+nachhaltiges Wirtschaften beschreiben
+eine eigene Meinung zur Wünschbarkeit der Eingriffe
+bilden und vertreten
+
+
+
+
+
+
+
+
+
+Arten von Bedürfnissen
+Prinzipien zur
+Bedürfnisbefriedigung
+Homo oeconomicus
+Gleichgewichtspreis und menge
+Angebots- und
+Nachfrageüberhang
+Gründe für die Verschiebung
+der Angebots- und
+Nachfragekurve
+Elastizitäten
+
+Die Auswirkungen aktueller
+Ereignisse auf Angebot und
+Nachfrage im Preis-MengenDiagramm analysieren
+
+Externe Effekte
+Monopole
+öffentliche Güter
+Folgen von Preiskontrolle und
+Steuern
+Wohlfahrtseffekte
+Umweltpolitik
+CO2-Abgabe und
+Emissionszertifikate
+
+Fallstudien (z.B. Alcopops)
+
+Iconomix-Lehrmaterial
+
+Diskussion zur
+Trittbrettfahrer Problematik
+Beiträge zur Globalisierung
+und Nachhaltigkeit
+bearbeiten
+Iconomix-Lehrmaterial
+
+Seite 105
+
+Lehrplan
+Wirtschaftsmittelschule 2015
+
+Sem.
+
+Richtwerte
+Lektionen
+
+Lerngebiete und
+Teilgebiete
+
+Fachliche Kompetenzen
+
+4.
+
+14
+
+1. Unternehmerische
+Aspekte
+
+Die Lernenden können
+
+14
+
+1.8 Spezielle BWL: Banken
+und Börse
+
+
+
+
+
+
+
+
+die Funktionsweise und die Bedeutung der Banken
+in den Grundzügen beschreiben
+einzelne Bankengruppen voneinander unterscheiden
+Merkmale verschiedener Geschäftsfelder aufzeigen.
+die Grundstruktur einer Bankbilanz erklären und die
+Bedeutung der Höhe der Eigenkapitalbasis in Bezug
+auf das Risiko einschätzen
+die Funktionsweise der Börse in den Grundzügen
+beschreiben und die an ihr gehandelten Effekten
+erläutern
+anhand vorgegebener Merkmale die gängigsten
+Anlagestrategien vorschlagen
+
+Unterrichtsinhalte /
+Konkretisierungen
+
+
+
+
+
+
+
+
+
+
+Grössen-, Risiko-,
+Fristentransformation
+Grossbanken,
+Kantonalbanken,
+Raiffeisenbanken,
+Privatbanken
+Kreditvergabeprozess
+Zinsdifferenzgeschäft
+Kommissionsgeschäft
+Aktien, Obligationen, Fonds,
+Lebensversicherung
+Magisches Dreieck der
+Kapitalanlage
+
+IDAF / POU / Hinweise /
+Empfehlungen
+
+Rollenspiel: Unternehmung
+(Kapitalbeschaffung) und
+Bank
+Erstellung Flussdiagramm
+Kreditvergabe
+Anlagestrategie für einen
+Schüler erstellen
+Banking Today
+Börsenspiel
+Iconomix-Lehrmaterial:
+Was ist eine Bank?
+Besuch eines
+Anlageberaters
+Verbindung
+zum Recht (KKG)
+zum FRW
+(Bankbelege/Kontenauszüge
+)
+Vernetzung IPT:
+Bankkonto Miniunternehmen
+
+Seite 106
+
+Lehrplan
+Wirtschaftsmittelschule 2015
+
+4.
+
+10
+
+2. Rechtliche Aspekte
+
+Die Lernenden können
+
+10
+
+2.9 OR: Mietvertrag
+
+
+
+die Regeln zur Entstehung und Auflösung von
+Mietsverhältnissen erklären
+
+
+
+OR 253ff, OR 266 - 266o, OR
+267, OR 268, OR 271ff
+
+
+
+Regeln bei Mängel an der Mietsache benennen
+
+
+
+OR 256, OR 257g - 259h
+
+
+
+grundsätzliche Bestimmungen zu missbräuchlichen
+Mietzinsen nennen
+
+
+
+OR 269, OR 269a, OR 269d,
+OR 270f
+
+Lösen konkreter Fälle:
+Quellen z.B. Beobachter,
+Kassensturz, Zeitungsartikel
+Evtl. stark vereinfachte
+Bundesgerichtsentscheide
+Mietvertrag gemeinsam
+anschauen, was ist zu
+beachten bei der ersten
+eigenen Wohnung?
+Besuch eines Vertreters der
+Mieterschlichtungsstelle
+Iconomix-Lehrmaterial:
+Immobilienmarkt
+Verbindung
+zur VWL (Wohnungs-,
+Mietmarkt)
+
+Seite 107
+
+Lehrplan
+Wirtschaftsmittelschule 2015
+
+4.
+
+36
+
+3. Volkswirtschaftliche
+Aspekte
+
+Die Lernenden können
+
+6
+
+3.3 Einführung
+Makroökonomie:
+gesamtwirtschaftliche
+Daten
+
+
+
+
+
+14
+
+3.4 Geld, Preisstabilität
+und Geldpolitik
+
+
+
+
+
+
+
+16
+
+3.5 Konjunkturpolitik
+
+
+
+
+
+
+das Verhalten und Zusammenwirken der
+Wirtschaftsakteure im erweiterten
+Wirtschaftskreislauf analysieren
+die drei Arten zur Berechnung des
+Bruttoinlandprodukts erklären
+neue Indikatoren für das nachhaltige Wirtschaften als
+Ergänzung zum BIP beschreiben
+
+
+
+die Bedeutung von Geld für die Entwicklung einer
+Volkswirtschaft anhand derer Eigenschaften
+darlegen
+das in der Schweiz angewandte Konzept zur
+Messung des Preisniveaus beschreiben
+den Zusammenhang zwischen Geldmenge und
+Inflation im Modell analysieren
+die Ursachen und Folgen der Inflation und Deflation
+erklären
+die Instrumente der Nationalbank zur
+Geldmengensteuerung erklären und deren
+Wirksamkeit einschätzen
+
+
+
+
+
+
+die Phasen eines Konjunkturzyklus beschreiben
+die Ursachen für den Auf- und Abschwung erläutern
+die Instrumente einer expansiven und restriktiven
+Konjunkturpolitik erklären und deren Wirkungen
+einschätzen
+die Interdependenzen zwischen Preisstabilität,
+Arbeitslosigkeit und Konjunkturverlauf einschätzen
+
+
+
+
+
+
+
+
+Geldflüsse im erweiterten
+Wirtschaftskreislauf
+Funktionen BIP
+
+Vergleich und Interpretation
+der Daten verschiedener
+Volkswirtschaften
+Bruttonationalglück am
+Beispiel Bhutan
+
+
+
+Funktionen von Geld
+Geldmengen
+LIK
+Instrumente zur
+Geldmengensteuerung
+Geldpolitisches Konzept der
+SNB
+
+Beiträge zur aktuellen
+Geldpolitik
+Auswirkungen der
+Aufhebung des EuroMindestkurses von 2015
+Auswirkungen der
+Negativzinsen
+Iconomix-Lehrmaterial
+
+Konjunkturzyklus
+Konjunkturindikatoren
+Geld- und Fiskalpolitik
+Probleme der antizyklischen
+Konjunkturpolitik
+
+Analyse aktueller
+Konjunkturdaten, eigene
+Prognosen erstellen
+Iconomix-Lehrmaterial
+
+Seite 108
+
+Lehrplan
+Wirtschaftsmittelschule 2015
+
+Sem.
+
+Richtwerte
+Lektionen
+
+Lerngebiete und
+Teilgebiete
+
+Fachliche Kompetenzen
+
+5.
+
+22
+
+1. Unternehmerische
+Aspekte
+
+Die Lernenden können
+
+14
+
+1.9 Spezielle BWL:
+Versicherungen
+
+
+
+
+
+
+
+8
+
+1.10 Bereich Soziales:
+Sozialverantwortliches
+Handeln und
+Nachhaltigkeit
+
+
+
+
+Unterrichtsinhalte /
+Konkretisierungen
+
+das Grundprinzip des Versicherungswesens
+beschreiben und deren Probleme aufzeigen
+typische Risiken für Privatpersonen und für
+Unternehmungen beschreiben sowie Möglichkeiten
+des finanziellen Schutzes durch Versicherungen
+nennen
+Versicherungsvorschläge für konkrete Situationen
+entwickeln
+Merkmale und Funktionsweise staatlicher und
+privater Vorsorge nennen
+
+
+
+
+
+
+
+die Bedeutung von Corporate Social Responsibility
+erkennen und erklären
+Instrumente für die Umsetzung der CSR anhand von
+ausgewählten Beispielen aus der
+Unternehmungswelt beschreiben
+
+
+
+
+Risikoanalyse
+Moral Hazard
+Privatversicherung
+Sozialversicherungen
+Drei Säulen System
+
+IDAF / POU / Hinweise /
+Empfehlungen
+
+Erstellen eines Risikoprofils
+mit entsprechenden
+Lösungsvorschlägen
+Iconomix-Lehrmaterial:
+Altersvorsorge, Was ist eine
+Versicherung?
+Verbindung
+zum FRW (Sozialabzüge
+berechnen und verbuchen)
+zum Recht
+(Haftungsverhältnisse)
+
+Menschenrechte
+Umweltgesetze
+
+Beiträge von NGO‘s
+(Greenpeace, Erklärung von
+Bern, Amnesty International
+usw.) bearbeiten
+Verbindung
+zur VWL (externe Effekte)
+
+Seite 109
+
+Lehrplan
+Wirtschaftsmittelschule 2015
+
+5.
+
+24
+
+2. Rechtliche Aspekte
+
+Die Lernenden können
+
+13
+
+2.10 OR: Arbeitsvertrag
+
+
+
+wesentliche Charakteristikas des Arbeitsvertrag,
+nennen
+die Regeln zur Entstehung und Inhalt von
+Arbeitsverträgen erklären
+
+
+
+Sorgfaltspflicht
+
+
+
+
+
+Pflichten von Arbeitgeber und Arbeitnehmer
+benennen
+
+
+
+
+
+Regeln zur Beendigung des Arbeitsverhältnisses auf
+einfache Fälle anwenden
+
+
+
+OR 319f mit Erklärung zu
+dispositiven, relativ und
+absolut zwingenden Regeln.
+Lohn, Freizeit /Ferien,
+Arbeitszeugnis; Arbeits-,
+Sorgfalts-, Treue,
+Herausgabepflicht,
+Überstunden
+ordentliche, fristlose und
+missbräuchliche Kündigung,
+Kündigung zur Unzeit
+
+
+
+Einzel- und Gesamtvollstreckung unterscheiden
+
+
+
+
+
+Abläufe und Fristen mit Hilfe des Gesetzes herleiten
+
+
+
+
+
+11
+
+2.11 Schuldbetreibungsund Konkursgesetz
+
+
+
+einen einfachen Kollokationsplan mit Hilfe des
+Gesetzes erstellen
+
+
+
+Pfändung/Pfandverwertung,
+Betreibung auf Konkurs und
+Wechselbetreibung
+Betreibungs-, Fortsetzungs-,
+Verwertungsbegehren;
+Verlustschein aus Pfändung
+und aus Konkurs,
+Pfandausfallschein
+Schuldner in Klasse einteilen
+
+Bewerbungsschreiben für
+das Jahrespraktikum
+optimieren
+Muster Arbeitsvertrag oder
+Lehrlingsvertrag ausfüllen
+Kündigungsschreiben
+analysieren
+Besuch beim Arbeitsgericht,
+Besuch eines
+Gewerkschaftsvertreters z.B.
+der unentgeltlichen
+Rechtsauskunft
+Einführung mit IconomixLehrmaterial:
+Budget-Spiel
+Zeitungsartikel zum Thema
+Verschuldung Jugendlicher
+Besuch eines Betreibungs-,
+Konkursamtes
+Besuch eines Vertreters der
+Schuldenberatung
+Aargau/Solothurn
+
+Seite 110
+
+Lehrplan
+Wirtschaftsmittelschule 2015
+
+5.
+
+26
+
+3. Volkswirtschaftliche
+Aspekte
+
+Die Lernenden können
+
+12
+
+3.6 Wachstum
+
+
+
+Wachstum als langfristiges Phänomen erkennen
+
+
+
+
+
+Faktoren des Wachstums beschreiben
+
+
+
+
+
+nachhaltiges Wachstum erklären
+
+
+
+
+
+Aussagekraft des BIP als Massstab für Wohlfahrt
+beurteilen
+
+
+
+
+
+den Arbeitsmarkt grafisch und verbal beschreiben
+
+
+
+
+
+Formen der Arbeitslosigkeit beschreiben
+
+
+
+
+
+Kenngrössen zur Messung der Arbeitsmarktsituation
+beschreiben
+
+
+
+14
+
+3.7 Arbeitsmarkt
+
+Unterschied zwischen
+Konjunktur und Wachstum
+Beschäftigung und
+Arbeitsproduktivität, politische
+Stabilität, Rechtssystem
+Unterschied qualitatives und
+quantitatives Wachstum
+Wohlstand vs. Wohlfahrt,
+Wertschöpfung und
+NPO's/unbezahlte Arbeit, BIP
+und Verteilung (Lorenzkurve),
+BIP und
+Lebenshaltungskosten
+
+Iconomix-Lehrmaterial:
+Wachstum und Entwicklung
+
+Arbeitsangebot und Nachfrage im Preis-MengenDiagramm zeichnen
+Sockelarbeitslosigkeit
+(friktionell und strukturell) und
+konjunkturelle Arbeitslosigkeit
+Arbeitslosenquote,
+Erwerbsquote,
+Erwerbstätigenquote
+
+Einführung Bundesamt für
+Statistik Arbeitsmarkt
+Zeitungsartikel
+
+Verbindung
+zur BWL (Soziales:
+Sozialverantwortliches
+Handeln und Nachhaltigkeit)
+
+Iconomix:
+Lohnunterschiede
+Verbindung
+zur BWL (Personalpolitik)
+zum Recht (Arbeitsvertrag)
+
+Seite 111
+
+Lehrplan
+Wirtschaftsmittelschule 2015
+
+Sem.
+
+Richtwerte
+Lektionen
+
+Lerngebiete und
+Teilgebiete
+
+Fachliche Kompetenzen
+
+6.
+
+Unterrichtsinhalte /
+Konkretisierungen
+
+12
+
+2. Rechtliche Aspekte
+
+Die Lernenden können
+
+12
+
+2.12 Steuerrecht
+
+
+
+Grundprinzipien des Steuerrechts und mindestens
+drei Steuern auf Bundes- und Kantonsebene nennen
+
+
+
+
+
+Steuersatz, Steuerfuss und Steuertarif
+unterscheiden, erklären und anwenden
+
+
+
+indirekte Steuer und direkte
+Steuern, Ausfüllen einer
+einfachen Steuererklärung
+Aufgrund des steuerbaren
+Einkommens die
+Einkommenssteuer berechnen
+
+IDAF / POU / Hinweise /
+Empfehlungen
+
+Leitfaden Beobachter:
+Steuern leicht gemacht
+Leitfaden Bund: Leitfaden für
+zukünftige Steuerpflichtige
+Besuch auf einem Steueramt
+Ausfüllen Steuererklärung in
+Papierform und/oder easy
+tax
+Verbindung
+zur VWL (Staatsfinanzen)
+zum FRW (Mehrwerts-,
+Verrechnungssteuer)
+
+Seite 112
+
+Lehrplan
+Wirtschaftsmittelschule 2015
+
+6.
+
+32
+
+3. Volkswirtschaftliche
+Aspekte
+
+Die Lernenden können
+
+16
+
+3.8 Staatsfinanzen
+
+
+
+verschiedene Staatsausgaben beschreiben
+
+
+
+
+
+Ursachen für die wachsende Staatsquote nennen
+
+
+
+
+
+Staatseinnahmen und deren Zweck beschreiben
+
+
+
+
+
+Vor- und Nachteile von Staatsdefiziten erklären
+
+
+
+
+
+Regeln der nachhaltigen Staatsverschuldung nennen
+
+
+
+
+16
+
+3.9 Aussenwirtschaft
+
+
+
+komparative Kostenvorteile beschreiben
+
+
+
+
+
+Zahlungsbilanz und ihre Bestandteile nennen
+
+
+
+
+
+verschiedene Formen des Protektionismus und der
+Handelsliberalisierung beschreiben
+
+
+
+
+
+
+flexible und fixe Wechselkurssysteme beschreiben
+Europäische Währungsunion und deren Auswirkung
+innerhalb der EU und bezüglich Schweiz EU
+beschreiben
+wirtschaftliche, ökologische und energiepolitische
+Aspekte der globalen wirtschaftlichen Verflechtung
+beurteilen
+
+
+
+
+
+Unterschied Bundes-,
+Kantonsausgaben, wichtigste
+Ausgabenposten
+Neue Staatsaufgaben,
+Einkommenselastizität,
+Arbeitsproduktivität
+direkte und indirekte Steuern,
+Fiskal-, Lenkungs-,
+Umverteilungszweck
+Nachteile: Verdrängung,
+Zinskosten, Monetisierung,
+Demokratie
+Vorteile: Investitionen,
+Steuerglättung,
+makroökonomischer
+Stabilisator
+Goldene Finanzierungsregel,
+konstante Schuldenquote,
+Ausgaben- =
+Wirtschaftswachstum
+Schuldenbremse
+
+Einstieg: Schuldenuhr
+
+Theorie von David Riccardo;
+Vor- und Nachteile des
+internationalen Handels
+Zahlungsbilanz, Leistungs-,
+Kapitalverkehrsbilanz
+Zölle und nichttarifäre
+Handelshemmnisse
+Multilaterale, bilaterale und
+regionale Abkommen
+Wechselkurssysteme
+
+Einstieg: ECO-Kompakt
+David Ricardo
+
+Bundesamt für Statistik:
+Staatsausgaben /
+Staatseinnahmen
+Iconomix-Lehrmaterial:
+Staatsverschuldung
+Verbindung
+zur VWL (Mikro: Eingriffe in
+den Markt: Steuern)
+zum Recht (Steuerrecht)
+
+Bundesamt für Statistik:
+Zahlungsbilanz
+Iconomix-Lehrmaterial:
+Arbeitsteilung und Handel,
+Parallelimporte, Europäische
+Währungsunion
+
+Seite 113
+
+Lehrplan
+Wirtschaftsmittelschule 2015
+
+Fach Finanz- und Rechnungswesen
+1. Allgemeines
+
+Grundlagen
+
+Lektionenverteilung
+Schlussprüfung
+
+-
+
+Verordnung über die eidgenössische Berufsmaturität (Berufsmaturitätsverordnung BMV) 2009
+Rahmenlehrplan für die Berufsmaturität 2012
+Verordnung SBFI, Kauffrau/Kaufmann vom September 2011
+Bildungsplan Kauffrau/Kaufmann EFZ vom 21. November 2014 für die schulisch organisierte Grundbildung
+1. Sem.
+3
+
+2. Sem.
+3
+
+Schriftliche Prüfung, 180 Minuten
+
+3. Sem.
+3
+
+4. Sem.
+3
+
+Einbezug in Abschlusszertifikate
+
+5. Sem.
+3
+
+6. Sem.
+3
+
+BM und EFZ
+
+2. Allgemeine Bildungsziele
+Die Lernenden erfahren das Finanz- und Rechnungswesen und die Daten, die es liefert, als wichtige Grundlagen und Instrumente unternehmenspolitischer
+Entscheidungen.
+Im Mittelpunkt steht die Informationsfunktion für interne und externe Zwecke, wobei ein besonderes Augenmerk der Rolle des Rechnungswesens bei der
+Ermittlung des Unternehmenserfolges gilt. Deshalb bildet auch die Kosten- und Leistungsrechnung mit ihrer Bedeutung für die Steuerung des Unter-nehmens
+ein zentrales Lerngebiet. Im Besonderen sind die Lernenden fähig, eine Finanzbuchhaltung (FIBU), welche den gesetzlichen Bestimmungen und
+Gepflogenheiten der Wirtschaftspraxis entspricht, zu führen und auszuwerten, die grundlegenden Zusammenhänge der Betriebsabrechnung zu verstehen, die
+notwendigen Berechnungen im kaufmännischen Bereich anzustellen und finanzwirtschaftliche Analysen durchzuführen. Überdies kennen die Lernenden das
+Buchführungs- und Rechnungslegungsrecht und setzen sich mit seinen Vorschriften auseinander. Dadurch festigt sich das Verständnis für den Stellenwert des
+Finanz- und Rechnungswesens in einer Unternehmung, für unternehmerische und betriebliche Strukturen sowie Prozesse und für die Ansprüche, die von
+verschiedenen Interessengruppen an die Unternehmung gestellt werden.
+Zudem zeigt der Unterricht die fächerübergreifenden Zusammenhänge zur Volkswirtschaftslehre, zur Betriebswirtschaftslehre, zum Wirtschaftsrecht und zu
+quantitativen Methoden. (Quelle: Rahmenlehrplan, 2012)
+
+Seite 114
+
+Lehrplan
+Wirtschaftsmittelschule 2015
+
+3. Überfachliche Kompetenzen
+Die Lernenden werden in den folgenden überfachlichen Kompetenzen besonders gefördert:
+ Reflexive Fähigkeiten: Finanzdienstleistungen und die Interessen ihrer Akteure auf einen verantwortungsvollen Umgang mit beschränkten Ressourcen und
+auf die Einhaltung anerkannter ethischer Normen beurteilen; Unternehmen mithilfe finanzieller und betrieblicher Wertgrössen positionieren
+ Arbeits- und Lernverhalten: die bei der Arbeit mit Zahlen gebotene Sorgfalt, Ausdauer und Konzentration beweisen und das Selbstvertrauen in die eigenen
+numerischen Fähigkeiten stärken
+ Interessen: das wirtschaftliche Geschehen verfolgen und Berichte über das Finanz- und Rechnungswesen in den Medien beachten
+ Umgang mit Informations- und Kommunikationstechnologien (IKT-Kompetenzen): Daten mithilfe von Tabellenkalkulation und Grafik erfassen und
+aufbereiten sowie Umgang mit Software üben (Quelle: Rahmenlehrplan 2012)
+
+Seite 115
+
+Lehrplan
+Wirtschaftsmittelschule 2015
+
+4. Lerngebiete und fachliche Kompetenzen
+
+Sem.
+
+Richtwerte
+Lektionen
+
+1.
+
+60
+
+1
+
+20
+
+Lerngebiete und
+Teilgebiete
+
+Fachliche Kompetenzen
+
+1.
+
+Die Lernenden können
+
+Grundlagen der
+Finanzbuchhaltung
+
+1.1. Doppelte Buchhaltung
+
+
+
+
+
+1
+
+15
+
+1.2. Geschäftsfälle
+
+Bilanzen von kleinen und mittleren Unternehmen
+korrekt mithilfe der Gruppen Umlaufvermögen,
+Anlagevermögen, Fremdkapital und Eigenkapital
+gliedern sowie die Gliederungsprinzipien erklären
+Kapitalbeschaffung, Kapitalrückzahlung,
+Vermögensbeschaffung und Vermögensabbau
+beschreiben und deren Auswirkungen auf die Bilanz
+zeigen
+
+Unterrichtsinhalte /
+Konkretisierungen
+
+
+
+
+
+
+
+
+
+den Aufbau der Erfolgsrechnung erläutern
+
+
+
+Aufbau und Konten einer Buchhaltung anhand der
+Klassen, Hauptgruppen und Einzelkonti 1 bis 9 nach
+«Kontenrahmen KMU» (Walter Sterchi) erklären und
+Konten richtig zuordnen
+
+
+
+einfache, miteinander zusammenhängende
+Geschäftsabläufe verschiedenartiger Betriebe
+verbuchen und Abschlüsse mit geeigneten
+Hilfsmitteln erstellen
+
+
+
+
+die Auswirkungen von erfolgs- und nicht
+erfolgswirksamen sowie liquiditäts- und nicht
+liquiditätswirksamen Geschäftsfällen auf die Bilanz
+und die Erfolgsrechnung erklären
+
+
+
+
+
+Aufbau Bilanz und
+Erfolgsrechnung
+Einführung in die
+Notwendigkeit einer doppelten
+Buchhaltung im Gegensatz zu
+einer einfachen Buchhaltung.
+Einstufige Erfolgsrechnung
+Systematik des
+Kontenrahmens KMU
+verstehen
+
+IDAF / POU / Hinweise /
+Empfehlungen
+
+POU:
+
+Einstieg mit Fallstudie
+aus dem
+Erfahrungsbereich der
+Lernenden
+WIR:
+
+Bilanzgliederung: 3
+Wirtschaftssektoren
+ Verknüpfung mit
+Rechtsformen
+POU:
+
+Kontenplan für
+Unternehmen
+verschiedener Branchen
+analysieren
+
+
+
+POU / IPT
+Aktiv- und Passivtausch
+
+Praxisbelege verbuchen
+Buchungssätze für
+Dienstleistungsunternehmen
+
+Belegwesen und Schritte
+zur Registrierung von
+Aktiv-, Passiv-, Aufwands- und
+Buchungsbelegen
+Ertragskonto
+(Kontierungsstempel)
+Journal und Hauptbuch
+
+Einsatz einfache
+Buchhaltungssoftware
+(Semester 1).
+Praktisches Fallbeispiel
+mit geeignetem
+Buchhaltungsprogramm
+(Semester 4).
+
+Seite 116
+
+Lehrplan
+Wirtschaftsmittelschule 2015
+1
+1
+
+2.
+10
+
+Warenverkehr und
+Kalkulation
+
+2.1. Konten des
+Warenhandels (exkl.
+Verluste aus
+Forderungen)
+
+Die Lernenden können:
+
+
+
+
+3.
+
+1
+1
+
+5
+
+1
+1
+
+10
+
+Geld- und
+Kreditverkehr
+
+Einkaufs- und Verkaufsgeschäftsfälle (inkl.
+Aufwands- und Ertragsminderungen, exkl. endgültige
+Debitorenverluste) über die Konten für den
+Warenhandel verbuchen und die Konten abschliessen
+
+WIR:
+
+Beschaffungsprozesse
+und Lagerprogramme
+
+Transportkosten gemäss
+Art. 189 Abs. 1 OR
+
+Lagerhaltungskosten
+
+Die Lernenden können
+
+
+2.
+
+Die Lernenden können:
+
+2.2. Mehrwertsteuer
+(MWST)
+
+
+
+
+
+Warenbestand nur als
+ruhendes Konto führen
+Bestandskorrektur
+Bezugskosten
+Zweistufige Erfolgsrechnung
+
+zentrale Grössen wie Einstand der eingekauften und
+verkauften Waren, Bruttoerlös, Nettoerlös und
+Bruttogewinn ermitteln
+
+3.1. Skonto, Rabatt
+Warenverkehr und
+Kalkulation
+
+
+
+Skonto, Rabatt berechnen
+
+
+
+Grundzüge und Zweck der MWST-Systematik
+erläutern
+
+
+
+MWST-Geschäftsfälle verbuchen und abrechnen
+(inkl. Zahlung)
+
+
+
+Netto- und Saldosteuersatzmethode anwenden
+
+
+
+eine MWST-Abrechnung erstellen
+
+
+
+Verbuchen, sowie Storno
+vornehmen können
+
+
+
+Besteuerung des Mehrwerts
+bei Unternehmen
+Abrechnung der
+Mehrwertsteuer nach
+vereinbartem Entgelt
+Vorsteuer und Umsatzsteuer
+berechnen
+Unterscheidung der Vorsteuer
+in Konto 1170 und 1171
+
+
+
+
+
+WIR:
+
+Staatseinnahmen,
+direkte/indirekte Steuern,
+Wertschöpfungskette
+
+Steuerrecht
+
+Hinweis auf Abrechnung
+nach vereinnahmtem
+Entgelt
+
+Seite 117
+
+Lehrplan
+Wirtschaftsmittelschule 2015
+
+Sem.
+
+Richtwerte
+Lektionen
+
+2
+2
+
+2
+
+2
+
+Lerngebiete und
+Teilgebiete
+
+Fachliche Kompetenzen
+
+51
+
+2.
+
+Die Lernenden können:
+
+4
+
+2.3. Mehrstufige
+Erfolgsrechnungen
+
+15
+
+6
+
+Warenverkehr und
+Kalkulation
+
+2.4. Gesamt- und
+Einzelkalkulation,
+Kalkulationsgrössen
+
+2.5 Verluste aus
+Forderungen
+
+Unterrichtsinhalte /
+Konkretisierungen
+
+
+
+die gesetzlichen Mindestgliederungsvorschriften für
+die Erfolgsrechnung anwenden
+
+
+
+mehrstufige Erfolgsrechnungen mit Ausweis von
+Bruttogewinn, Betriebs- und Unternehmungsergebnis
+sowie EBIT und EBITDA erstellen und interpretieren
+
+
+
+das Gesamtkalkulationsschema erstellen und die
+Kalkulationsgrössen aus den Erfolgszahlen
+errechnen
+
+
+
+
+
+vom Einstandspreis zum Nettoerlös und umgekehrt
+mittels Bruttogewinnmarge und -zuschlag sowie
+Gemeinkosten- und Reingewinnzuschlag rechnen
+
+
+
+
+
+das Einzelkalkulationsschema eines Handelbetriebs
+inkl. MWST (Vorsteuer und Umsatzsteuer)
+anwenden
+
+
+
+Endgültige Debitorenverluste verbuchen und die
+Konten abschliessen
+
+
+
+
+
+
+
+
+
+
+IDAF / POU / Hinweise /
+Empfehlungen
+
+3-stufige Erfolgsrechnung
+erstellen (Bruttogewinn,
+Betriebserfolg,
+Unternehmenserfolg)
+EBITDA und EBIT
+interpretieren
+
+POU:
+
+Erfolgsrechnung aus
+Geschäftsbericht
+analysieren
+
+Bruttogewinnzuschlag und –
+quote
+Reingewinnzuschlag und –
+quote
+Handelsmarge
+
+POU / IPT:
+
+Excel für Kalkulationen
+einsetzen
+
+direkte Abschreibung von
+endgültigen
+Debitorenverlusten
+Korrektur der Mehrwertsteuer
+(Umsatzsteuer)
+
+WIR:
+
+Beschaffungsprozesse
+und Lagerprogramme
+
+SchKG
+
+Betreibungsverfahren
+
+Verlustschein
+
+WIR:
+
+Produkt- und Marktziele
+
+POU:
+
+Mahnbrief
+
+Seite 118
+
+Lehrplan
+Wirtschaftsmittelschule 2015
+2
+
+2
+
+4.
+
+6
+
+2
+2
+
+10
+
+2
+
+2
+
+Die Lernenden können:
+
+4.1. Delkredere
+
+
+
+3.
+
+Die Lernenden können
+
+Geld- und
+Kreditverkehr
+
+3.2. Geschäftsfälle mit
+Fremdwährungen
+
+4.
+
+10
+
+Abschlussarbeiten
+und besondere
+Geschäftsfälle
+
+Abschlussarbeiten
+und besondere
+Geschäftsfälle
+
+4.2. Abschreibungen
+
+die mutmasslichen Debitorenverluste festlegen und
+auf die richtigen Konten verbuchen
+
+
+
+Fremdwährungen unter Anwendung von Kursen
+(Noten-/ Devisenkurse, Geld-/Briefkurse) umrechnen
+
+
+
+Geschäftsfälle in fremder Währung inkl. Ausgleich
+der Kursdifferenz bei Zahlung und bei Bilanzierung
+(Tages-, Buch- und Bilanzkurs) erfassen und
+verbuchen
+
+
+
+Indirekte Abschreibung von
+mutmasslichen
+Debitorenverlusten
+
+
+
+Kursgewinne bzw. –verluste
+verbuchen.
+Kurstabellen der Banken
+verstehen
+
+WIR:
+
+Einfluss von
+Wechselkursen auf
+Exporte und Importe
+
+Wirtschafts- und
+Währungsraum
+
+Betriebswirtschaftlich
+angemessene
+Abschreibungen vom
+Anlagevermögen berechnen
+nach der direkten oder
+indirekten Methode verbuchen
+Steuerungsmöglichkeiten des
+ausgewiesenen Gewinnes
+aufzeigen
+Gewinn oder Verlust aus
+Verkauf einer alten Anlage
+verbuchen.
+
+WIR:
+ Höchstabschreibungssät
+ze (Bundessteuer):
+Tabelle vom Eidg.
+Finanzdepartement
+
+
+
+Die Lernenden können:
+
+
+
+den Zweck der Abschreibungen erklären und
+Abschreibungsbeträge linear und geometrisch
+degressiv berechnen
+
+
+
+
+
+den Abschreibungsbetrag gemäss direkter und
+indirekter Abschreibungsmethode mithilfe der
+richtigen Konten verbuchen
+
+
+
+
+
+einen Wechsel der Abschreibungsmethode (inkl.
+Berechnungen) buchhalterisch durchführen
+
+
+
+
+Seite 119
+
+Lehrplan
+Wirtschaftsmittelschule 2015
+
+Sem.
+
+3
+
+Richtwerte
+Lektionen
+60
+
+Lerngebiete und
+Teilgebiete
+5.
+
+Kosten- und
+Leistungsrechnung
+
+Fachliche Kompetenzen
+
+Unterrichtsinhalte /
+Konkretisierungen
+
+Die Lernenden können:
+
+.
+
+
+3
+
+20
+
+3.
+
+3
+
+3
+
+5.1. Deckungsbeitrag und
+Break-Even
+
+4
+
+Geld- und
+Kreditverkehr
+
+3.3. Zinsen
+
+
+
+die zwei Systeme Vollkosten- und
+Teilkostenrechnung unterscheiden
+
+
+
+Nutzschwellen berechnen und grafisch darstellen
+
+
+
+IDAF / POU / Hinweise /
+Empfehlungen
+
+Aufteilung der Selbstkosten in
+variable und fixe Kosten
+Berechnung von
+Deckungsbeitrag und
+Nutzschwelle (Break-EvenPoint) mengen- und
+wertmässig.
+
+POU:
+
+Mathematik: Lineare
+Gleichungssysteme
+(graphisch und
+analytisch)
+
+Praktisches Beispiel:
+Organisation einer
+Klassenzusammenkunft
+(Programmierung von
+Excel-Formel)
+
+Berechnen von Bank- und
+Darlehenszinsen sowie
+Marchzinsen
+
+WIR:
+
+Original Kontoauszüge
+verwenden,
+Zinsberechnungen der
+Bank nachvollziehen und
+selbst erstellen (Excel)
+IPT:
+
+Nutzschwelle mit
+verschiedenen
+Szenarien berechnen
+
+Die Lernenden können
+
+
+
+die allgemeine Zinsformel nach Deutscher Usanz
+(360/30) inkl. Umformungen anwenden
+
+
+
+Seite 120
+
+Lehrplan
+Wirtschaftsmittelschule 2015
+4.
+3
+
+Abschlussarbeiten
+und besondere
+Geschäftsfälle
+
+Die Lernenden können:
+
+
+3
+
+15
+
+3
+
+4.3. Rechnungsabgrenzungen und
+Rückstellungen
+
+6.
+
+Personal/ Gehalt
+
+
+
+den Periodenerfolg mithilfe der entsprechenden
+Konten korrekt abgrenzen und überspringende
+Posten bereinigen
+
+
+
+Rückstellungen verschiedener Art bilden, auflösen
+und von den passiven Rechnungsabgrenzungen
+unterscheiden
+
+
+
+
+
+3
+
+11
+
+WIR:
+
+Fallstudie: Verlust trotz
+gutem Geschäftsgang
+Hinweis: Lernkartei zu
+Begrifflichkeiten:
+leistungsguthaben,
+Leistungsschuld,
+Geldguthaben, Geldschuld
+
+Die Lernenden können:
+
+
+6.1. Lohnabrechnungen
+und
+Arbeitgeberbeiträge
+
+Notwendigkeit von
+Rechnungsabgrenzungen
+erkennen, abzugrenzende
+Aufwände und Erträge
+berechnen und verbuchen
+Berechnung der
+Korrekturwerte
+Vorbereiten des
+Jahresabschlusses
+Steuerungsmöglichkeiten des
+ausgewiesenen Gewinnes
+
+
+
+Lohnabrechnungen erstellen und verbuchen
+
+
+
+Arbeitgeberbeiträge berechnen und auf die richtigen
+Konten verbuchen
+
+
+
+Lohnabrechnungen erstellen
+und verbuchen
+Bruttolohn und Nettolohn
+unterscheiden,
+Personalaufwand als Summe
+von Bruttolohn und
+Sozialleistungen verstehen
+
+WIR:
+
+Einzelarbeitsvertrag
+(Lohnfortzahlung,
+Überstunden, Überzeit)
+
+Sozialversicherungen (3
+Säulen-Prinzip, Sinn und
+Zweck für die
+Arbeitnehmer)
+
+Personalwesen
+
+Originalbelege lesen
+
+Auswirkungen von
+sozialpolitischen
+Entscheiden auf
+Liquidität, Sicherheit und
+Rentabilität von
+Unternehmen beurteilen
+IPT:
+
+Lohnabrechnung für
+Mitarbeiter
+
+Seite 121
+
+Lehrplan
+Wirtschaftsmittelschule 2015
+4.
+3
+
+3
+
+10
+
+Abschlussarbeiten
+und besondere
+Geschäftsfälle
+
+4.4. Besondere
+Geschäftsfälle und
+Abschluss bei Einzelunternehmungen
+
+Die Lernenden können:
+
+
+
+Eigenlohn, Eigenzins, Privatbezüge,
+Kapitalveränderungen und Geschäftserfolg auf die
+richtigen Konten verbuchen und diese korrekt
+abschliessen
+
+
+
+die Grösse Unternehmereinkommen (Eigenlohn,
+Eigenzins, Geschäftserfolg) berechnen
+
+
+
+
+
+Konto Privat
+Warenentnahmen durch den
+Eigentümer
+Familie arbeitet im
+Unternehmen mit
+
+WIR:
+
+Gesellschaftsrecht
+
+Direkte Steuern und
+MWST
+
+Konsequenzen: kein
+Eigenlohn
+Hinweis: Verbuchen und
+Abschluss
+Kollektivgesellschaft gemäss
+Fachschaftsrichtlinie
+
+Seite 122
+
+Lehrplan
+Wirtschaftsmittelschule 2015
+
+Sem.
+
+Richtwerte
+Lektionen
+
+Lerngebiete und
+Teilgebiete
+4.
+
+4
+
+4
+
+45
+
+12
+
+Abschlussarbeiten
+und besondere
+Geschäftsfälle
+
+4.5. Besondere
+Geschäftsfälle und
+Abschluss bei
+Aktiengesellschaften
+(inkl.
+Gewinnverteilung)
+
+Fachliche Kompetenzen
+
+Unterrichtsinhalte /
+Konkretisierungen
+
+IDAF / POU / Hinweise /
+Empfehlungen
+
+Die Lernenden können:
+
+
+
+die besonderen Konten der Aktiengesellschaft führen
+(inkl. Abschlusskonten)
+
+
+
+einen Gewinnverteilungsplan unter Berücksichtigung
+von nicht einbezahltem Aktienkapital aufstellen und
+die Gewinnverteilung verbuchen (inkl.
+Auszahlungen)
+
+
+
+eine Kapitalerhöhung (Agio, Zeichnung und
+Liberierung) buchhalterisch korrekt durchführen
+
+
+
+Bilanzgewinn, Bilanzverlust, Unterbilanz und
+Überschuldung erklären sowie einen Verlust korrekt
+erfassen und verbuchen (in Abstimmung mit dem
+Schwerpunktfach Wirtschaft und Recht)
+
+
+
+
+
+
+
+Konto: Aktien-,
+Partizipationskapital,
+Reserven, Dividenden,
+Verlust- und Gewinnvortrag
+Gewinnverteilungsplan unter
+Berücksichtigung der
+gesetzlichen
+Reservevorschriften erstellen
+und verbuchen
+Entsprechende OR-Artikel
+anwenden
+
+WIR:
+
+Gesellschaftsrecht:
+Eignung und Gefahren
+verschiedener
+Rechtsformen
+
+Börsen- und
+Fusionsgesetz
+
+Finanzierungsformen
+
+Möglichkeiten der
+finanziellen Sanierung
+eines Unternehmens,
+ausgehend von Art. 725
+f. OR, beurteilen
+POU / IPT / IDAF:
+
+Geschäftsbericht
+analysieren
+
+Gewinnverteilungsantrag
+
+Vergleich mit
+internationalen
+Bestimmungen und
+Vorschriften
+
+Nachtragungsbuchungen
+und Gewinnverteilung
+mit dem Computer
+
+Seite 123
+
+Lehrplan
+Wirtschaftsmittelschule 2015
+7.
+
+4
+
+Bilanz- und
+Erfolgsanalyse
+
+Die Lernenden können:
+
+
+
+4
+
+12
+
+
+
+eine Jahresrechnung formell und materiell bereinigen
+
+
+
+Kennzahlen aus den Bereichen Finanzierung,
+Sicherheit, Liquidität und Rentabilität anhand von
+vorgegebenen Formeln berechnen und beurteilen
+
+
+
+geeignete Massnahmen zur Verbesserung
+vorschlagen, falls die Beurteilung mittels Kennzahlen
+ungenügend ausfällt
+
+7.1. Bilanz- und
+Erfolgsanalyse
+
+
+
+
+
+
+
+
+Bilanz- Erfolgs- und
+Aktivitätskennzahlen
+berechnen und beurteilen,
+Verbesserungsvorschläge
+machen
+Branchenvergleiche
+Kaufleute nutzen die
+Informationen aus der
+Buchhaltung ihres
+Unternehmens als
+Führungsinstrument
+Original Jahresrechnungen
+von einfachen Unternehmen
+verwenden (z.B:
+Kleinbrauerei)
+Kennzahlen werden an der
+Prüfung vorgegeben, die
+optimalen Werte kennen
+
+WIR:
+
+Finanzierung
+(finanzwirtschaftliche
+Ziele, Leverage-Effekt)
+
+Goldene Bilanzregel
+
+Controlling
+
+Auswirkungen einer
+renditeorientierten
+Unternehmensführung
+und Alternativen
+erkennen und beurteilen
+POU:
+
+Abschlussrechnungen in
+Geschäftsberichten
+analysieren
+
+Rollenspiel: Gespräch
+bei einer Bank zwecks
+Erhöhung der
+Kreditlimite,
+Besprechung einer
+Jahresrechnung
+zwischen Treuhänder
+und Unternehmer
+IDAF:
+
+Analyse von
+Geschäftsberichten
+
+1.
+
+4
+4
+
+4
+
+2
+
+Grundlagen der
+Finanzbuchhaltung
+
+1.3. Rechtliche
+Rahmenbedingungen
+
+4.
+
+Abschlussarbeiten
+und besondere
+Geschäftsfälle
+
+Die Lernenden können
+
+
+die obligationenrechtlichen Vorschriften für die
+kaufmännische Buchführung und für die
+Rechnungslegung erfassen
+
+
+
+die gesetzlichen Mindestgliederungsvorschriften für
+die Jahresrechnung anwenden
+
+
+
+Art. 959a-c OR
+
+Kontenplan ist vorgegeben
+
+Die Lernenden können:
+
+Seite 124
+
+Lehrplan
+Wirtschaftsmittelschule 2015
+4
+
+4
+
+4
+
+2
+
+5
+
+12
+
+4.6. Konzernrechnung und
+internationale
+Rechnungslegung
+
+4.7. Bewertungen
+
+4.8. Stille Reserven
+
+
+
+
+
+WIR:
+
+Rechtliche Vorschriften
+anhand eines
+Geschäftsberichtes
+prüfen, wichtige Teile
+interpretieren
+
+Geschäftsberichte
+vergleichen
+
+nationale und internationale Regelwerke für
+Konzerne und börsenkotierte Unternehmen (SwissGAAP-FER, IFRS, US- GAAP) überblicken und
+unterscheiden
+
+die gesetzlichen Bewertungs- und
+Rechnungslegungsvorschriften anwenden
+
+
+
+den Begriff der stillen Reserven erläutern
+
+
+
+stille Reserven bilden und auflösen (inkl.
+Verbuchung)
+
+
+
+eine materielle Bilanzbereinigung (Überleitung der
+externen Jahresrechnung in die interne) durchführen
+
+
+
+
+
+
+
+
+Art. 960ff. OR (neue
+Rechnungslegungsordnung
+seit 01.01.2013)
+Verweis auf Punkt 5.7
+
+WIR:
+
+Bewertungsgrundsätze
+gemäss OR
+
+Gesetzliche Folgen einer
+Missachtung der
+Bewertungsvorschriften
+erläutern
+
+Gläubigerschutz (OR)
+Auswirkungen auf den
+Jahresabschluss
+Echte und ‚frisierte’ Bilanzen
+Problematik des Vertrauens in
+Unternehmungen bei
+schwankenden Gewinnen
+diskutieren
+
+WIR:
+
+Maximale
+Abschreibungssätze
+(Steuerrecht)
+
+Seite 125
+
+Lehrplan
+Wirtschaftsmittelschule 2015
+
+Sem.
+
+5
+
+Richtwerte
+Lektionen
+54
+
+Lerngebiete und
+Teilgebiete
+3.
+
+Geld- und
+Kreditverkehr
+
+Fachliche Kompetenzen
+
+Unterrichtsinhalte /
+Konkretisierungen
+
+Die Lernenden können
+
+
+5
+
+2
+
+3.4. Konten des Geld- und
+Kreditverkehrs
+
+
+
+die Konten des Geld- und Kreditverkehrs inkl.
+Ausweis erklären und führen
+
+
+
+
+
+Geschäftsfälle nach dem System der
+Offenpostenbuchhaltung verbuchen und
+abschliessen
+
+
+
+
+
+5
+
+6
+
+3.5. Bank-Kontokorrent
+(inkl.
+Verrechnungssteuer)
+
+IDAF / POU / Hinweise /
+Empfehlungen
+
+
+
+ein vorgegebenes Kontokorrentkonto interpretieren
+und kontrollieren
+
+
+
+Geschäftsfälle des Kontokorrentkontos der
+Unternehmung (inkl. Verrechnungssteuer) verbuchen
+
+
+
+gesetzliche Grundlage, Systematik und Zweck der
+Verrechnungssteuer erklären (in Abstimmung mit
+dem Schwerpunktfach Wirtschaft und Recht)
+
+
+
+Einzelkonten Debitoren und
+Kreditoren und Übertrag in
+Sammelkonten
+Geschäftsfälle im
+Zusammenhang mit dem
+Bank- und Postkonto buchen
+Offenpostenbuchhaltung:
+Verbuchen, abschliessen und
+Rückbuchung der offenen
+Rechnung nach der
+Wiedereröffnung
+Verknüpfung zum Thema
+MWST-Abrechnung herstellen
+
+Brutto- und Nettoverbuchung,
+Debitor Verrechnungssteuer
+
+POU:
+ Originalbank- und
+Postbeleg verbuchen
+
+WIR:
+ Steuerrecht
+ Finanzierung
+
+Seite 126
+
+Lehrplan
+Wirtschaftsmittelschule 2015
+8.
+5
+
+5
+
+12
+
+Wertschriften,
+Immobilien und
+mobile Sachanlagen
+
+8.1. Konten im
+Zusammenhang mit
+Wertschriften,
+Immobilien und
+mobilen Sachanlagen
+
+Die Lernenden können:
+
+
+
+Wertschriftenkäufe und -verkäufe, Rückzahlungen
+von Obligationen, Anpassung von Buchwerten,
+Dividenden- und Zinserträge (inkl.
+Verrechnungssteuer), Bankspesen und Kursverluste
+mithilfe der entsprechenden Konten buchhalterisch
+korrekt erfassen
+
+
+
+Nominalwert, Kurswert, Marchzinsen, Schlusswert
+und Spesen korrekt ermitteln und verwenden
+
+
+
+Immobilienkäufe und -verkäufe, Veränderung von
+Hypotheken, Hypothekarzinsen, Abschreibungen,
+Unterhalt, wertvermehrende Investitionen,
+Mietzinsen sowie Eigen- und Fremdmieten mithilfe
+der entsprechenden Konten buchhalterisch korrekt
+erfassen
+
+
+
+Anlagenkäufe und -verkäufe (inkl. Anlageneintausch
+sowie Verbuchung von Gewinnen und Verlusten aus
+Anlagenverkäufen) mithilfe der entsprechenden
+Konten buchhalterisch korrekt erfassen
+
+Wertschriften:
+
+Kauf- und Verkauf von
+Wertschriften simulieren
+
+Obligationsanleihen und
+Aktien, Marchzins, Dividende,
+Kurs, Rendite von Aktien und
+Obligationen berechnen und
+interpretieren
+ Wertschriftenbestand,
+Wertschriftenaufwand und –
+ertrag, Verbuchung von
+Wertschriftentransaktionen
+und Kursgewinnen bzw. –
+verlusten
+ Die Wertschriftenverbuchung
+erfolgt nach der
+Bruttomethode (Kauf- und
+Verkaufsabrechnung inkl.
+Spesen)
+Immobilien
+ Immobilien, Hypotheken,
+Immobilienaufwand und –
+ertrag, Käufe, Verkäufe
+ Verschiedene Nutzungen von
+Liegenschaften erkennen
+ Nebenkostenabrechnungen
+erstellen und verbuchen
+ Liegenschaftsbewertung
+(Ertragswert)
+
+WIR:
+ Bankwesen, Verkaufsund Kaufsabrechnungen
+von
+Wertschriftentransaktion
+en
+ Steuern auf
+Wertschriftentransaktion
+en
+ Börse
+ Finanzierung und Cash
+Management
+ Wertpapiere
+ Mietvertrag
+ Kaufvertrag
+POU:
+ Kursblatt aus Zeitungen
+lesen und interpretieren
+ Vor- und Nachteile von
+Immobilieneigentum
+ Auswirkung von
+Hypothekarzinsänderung
+en besprechen
+
+Anlagenkäufe und -verkäufe
+ Verkaufsgewinne von
+Anlagevermögen OR-konform
+verbuchen
+
+Seite 127
+
+Lehrplan
+Wirtschaftsmittelschule 2015
+
+
+5
+
+5
+
+5
+
+die Renditen bei Aktien- und Obligationenanlagen
+anhand der allgemeinen Renditeformel berechnen
+und interpretieren
+
+8.2. Renditen bei
+Wertschriften und
+Immobilien
+
+
+
+5.
+
+Die Lernenden können:
+
+Kosten- und
+Leistungsrechnung
+
+WIR:
+ Magisches Dreieck der
+Anlagegrundsätze
+ Steuern
+ Gesellschaftsrecht
+
+
+die Brutto- und Nettorendite bei Immobilien
+berechnen und interpretieren
+
+5
+
+5
+
+5.2. Konten im
+Produktionsunternehmen
+
+
+
+Geschäftsfälle in Produktionsunternehmen
+verbuchen (inkl. Konten Eigenleistungen,
+Bestandesänderungen, Halb- und Fertigfabrikate)
+und Produktionserfolgsrechnung
+
+5
+
+5
+
+5.3. Mehrstufige
+Erfolgsrechnungen
+
+
+
+mehrstufige Erfolgsrechnung mit Ausweis von
+Betriebsergebnis, Unternehmungsergebnis, EBIT
+und EBITDA (inkl. Ertrag aus Eigenleistungen und
+Bestandesveränderungen der Halb- und
+Fertigfabrikate) erstellen und interpretieren
+
+Die Definition der Kennzahlen
+wird an der Prüfung nicht
+vorgegeben
+
+POU:
+ Anhand von Original
+Kaufs- bzw. Verkaufsund Dividenden- oder
+Zinsabrechnungen die
+Rendite berechnen
+ Vergleich von Renditen
+mit anderen
+Anlageformen
+
+.
+
+
+Unterscheidung zum
+Handelsbetrieb und
+Dienstleistungsunternehmen
+kennen
+
+POU:
+ Bilanzen aus
+verschiedenen
+Geschäftsberichten
+interpretieren
+POU:
+ Bilanzen und
+Erfolgsrechnungen mit
+französischer und
+englischer Terminologie
+verstehen
+
+Seite 128
+
+Lehrplan
+Wirtschaftsmittelschule 2015
+5
+
+15
+
+5.4. Betriebsabrechnung
+mit Ausweis von
+Kostenarten,
+Kostenstellen und
+Kostenträgern
+
+
+
+eine Kostenartenrechnung aufgrund der FIBUAufwandzahlen unter Berücksichtigung der
+sachlichen Abgrenzungen (inkl. kalkulatorischen
+Kosten) und der Differenzierung nach Einzel- und
+Gemeinkosten erstellen
+
+
+
+eine Kostenstellenrechnung durch
+verursachergerechte Zuweisung der, bei der
+Kostenartenrechnung identifizierten, Gemeinkosten
+an die definierten Kostenstellen (inkl. Abrechnung
+der Vorkostenstellen) erstellen
+
+
+
+eine Kostenträgerrechnung bei den einzelnen
+Produkten durch verursachergerechte Belastung der
+Einzelkosten (gemäss Kostenartenrechnung) und
+der Gemeinkosten (gemäss Kostenstellenrechnung)
+erstellen
+
+
+
+im Rahmen der Kostenträgerrechnung
+Zuschlagssätze, Herstellkosten Produktion,
+Herstellkosten Verkauf, Selbstkosten, Nettoerlös und
+Erfolg je Produkt ermitteln
+
+
+
+den Unterschied zwischen FIBU- und BEBU-Erfolg
+ermitteln
+
+Kostenartenrechnung
+ Unterscheidung zwischen
+effektiven und
+kalkulatorischen
+Abschreibungen, keine
+Berechnungen.
+ Berechnung des
+betriebsnotwendigen Kapitals
+und der kalkulatorischen
+Zinsen.
+ Ausserordentliche und
+Betriebsfremde Aufwände.
+Kostenstellenrechnung
+ Umlage von Vor- und
+Hauptkostenstellen ohne
+innerbetriebliche Leistungen.
+ Direkte (Verhältniszahlen
+gegeben) und indirekte (via
+einfachem Schlüssel)
+Zurechnung der Kostenarten
+auf die Kostenstellen.
+ Berechnung der
+Zuschlagssätze.
+ Umlage der Kostenstellen auf
+die Kostenträger mittels der
+Zuschlagssätze.
+
+POU:
+ Kritischen Zeitungsartikel
+über die fehlende
+Berücksichtigung von
+Eigenlohn und –zins im
+BAB einsetzen.
+WIR:
+ Produktionsprozesse,
+Wertschöpfungskette in
+Industrieunternehmen
+ Notwendigkeit der
+Kostenoptimierung (Restrukturierung) und
+deren gesellschaftliche
+Folgen thematisieren
+Informatik:
+ Excel Instrument zur
+Erstellung von einfachen
+BAB
+
+Kostenträgerrechnung
+ Umlage der Kostenstellen auf
+die Kostenträger mittels
+einfachem Schlüssel.
+ Berechnung der
+Zuschlagssätze.
+ Einzelkalkulation mit
+Zuschlagssätzen inkl.
+Gewinnzuschlag, Rabatt,
+Skonto, MWST.
+ Bestandesänderung im
+Fertigfabrikatelager (ohne
+Buchungen) berücksichtigen.
+ Begriffsspalte im BAB
+auswendig kennen.
+ Keine aktivierte
+Eigenleistungen
+
+Seite 129
+
+Lehrplan
+Wirtschaftsmittelschule 2015
+5
+
+4
+
+5.5. Gesamt- und
+Einzelkalkulation
+sowie
+Kalkulationsgrössen
+im Produktionsbetrieb
+
+
+
+aufgrund des Betriebsabrechnungsbogens die
+Gesamtkalkulationsgrössen errechnen
+
+
+
+von den Herstellkosten zum Nettoerlös und
+umgekehrt rechnen
+
+
+
+das Einzelkalkulationsschema eines
+Produktionsbetriebs inkl. MWST (Umsatzsteuer) auf
+einzelne Produkte oder Aufträge anwenden
+vgl. 3.4 Die Mehrwertsteuer in der Kalkulation
+
+POU:
+ Unterschied zur
+Kalkulation in
+Handelsbetrieben
+aufzeigen und
+diskutieren
+WIR:
+Bezug zur Preiskalkulation
+herstellen
+Informatik:
+ Excel für Kalkulationen
+einsetzen
+
+Seite 130
+
+Lehrplan
+Wirtschaftsmittelschule 2015
+
+Sem.
+
+Richtwerte
+Lektionen
+
+6
+
+33
+
+6
+
+33
+
+Lerngebiete und
+Teilgebiete
+5.
+
+Kosten- und
+Leistungsrechnung
+
+5.6. Geldflussrechnung
+
+Fachliche Kompetenzen
+
+Unterrichtsinhalte /
+Konkretisierungen
+
+Die Lernenden können:
+
+.
+
+
+
+die Bedeutung der Geldflussrechnung als dritte
+Abschlussrechnung einschätzen
+
+
+
+eine vollständige Geldflussrechnung in Berichtsform
+aufgrund von Eröffnungs- und Schlussbilanz,
+Erfolgsrechnung und ergänzenden
+Finanzinformationen erstellen
+
+
+
+den Cashflow des Betriebsbereichs (bzw. Cashdrain) nach direkter und indirekter
+Berechnungsmethode ermitteln
+
+
+
+den Free Cashflow berechnen und interpretieren
+
+
+
+eine Geldflussrechnung auswerten und interpretieren
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Zweck und Nutzen erkennen
+Liquidität versus Rentabilität
+Fonds Geld ohne
+Wertschriften (d.h. Wertschriftenkauf = Investition)
+Liquiditätswirksame und unwirksame Geschäftsfälle.
+Mittelfluss aus
+Geschäftstätigkeit,
+Investitions- und
+Finanzierungstätigkeit.
+Arten der Darstellung:
+Berichts- und Kontenform
+Berechnung des Cash Flow
+(direkt (alle Faktoren) und
+indirekt (nur Gewinn,
+Abschreibungen,
+Rückstellungen)).
+Geldflussrechnung mittels
+Interpretation von Anfangsund Schlussbilanz und
+Erfolgsrechnung (die
+entsprechenden Konten
+müssen geführt werden).
+Bestandesänderungen von
+FLL, VLL, Warenbestand
+berechnen.
+Interpretation des Mittelflusses
+aus Geschäftstätigkeit,
+Finanzierungstätigkeit,
+Investitionstätigkeit.
+Massnahmen zur
+Liquiditätsverbesserung
+erarbeiten
+
+IDAF / POU / Hinweise /
+Empfehlungen
+
+WIR:
+ Kap. Finanzierung
+ Unternehmungskonzept
+ Liquiditätsbudget eines
+privaten Haushaltes
+analysieren und
+Massnahmen ableiten
+ OR 961 b
+Rechnungslegung für
+grössere Unternehmen
+POU:
+ Praxisbeispiele aus
+Geschäftsberichten
+verwenden zur Analyse
+(wie z.B. ob Cash Flow
+direkt oder indirekt
+berechnet wurde)
+ Bedeutung als
+Planungsrechnung
+besprechen
+
+Seite 131
+
+Lehrplan
+Wirtschaftsmittelschule 2015
+
+Fach Geschichte und Politik
+1. Allgemeines
+
+Grundlagen
+
+Lektionenverteilung
+Schlussprüfung
+
+-
+
+Verordnung über die eidgenössische Berufsmaturität (Berufsmaturitätsverordnung BMV) 2009
+Rahmenlehrplan für die Berufsmaturität 2012
+Verordnung SBFI, Kauffrau/Kaufmann vom September 2011
+Bildungsplan Kauffrau/Kaufmann EFZ vom 21. November 2014 für die schulisch organisierte Grundbildung
+1. Sem.
+
+2. Sem.
+
+2
+
+2
+keine
+
+3. Sem.
+2
+
+4. Sem.
+2
+
+Einbezug in Abschlusszertifikate
+
+5. Sem.
+
+6. Sem.
+
+2
+
+2
+BM
+
+2. Allgemeine Bildungsziele
+Geschichte und Politik bietet den Lernenden eine historische Orientierung und hilft ihnen, sich im laufenden Prozess der gesellschaftlichen und kulturellen
+Entwicklung zu situieren. Einsichtig gemacht werden wichtige politische, wirtschaftliche und soziale Entwicklungen, die für unser Land und unsere Kultur in den
+letzten zwei bis drei Jahrhunderten bedeutsam waren und es heute noch sind. Der Unterricht beleuchtet zentrale geschichtliche Ereignisse, Personen und
+Prozesse in einer exemplarischen Auswahl und fördert so ein Grundverständnis für die Herausforderungen der Moderne und für die Probleme der Gegenwart.
+Geschichtliche Abläufe wiederholen sich nie gleich. Wer aber über Grundkenntnisse in Geschichte verfügt, kann leichter abschätzen, wie sich unsere
+Gesellschaft entwickelt und welche Kräfte wirksam sind.
+Vermittelt wird weiter das Grundwissen, um politische Prozesse zu verstehen. Die Lernenden werden über die wesentlichen Strukturen und Funktionsweisen des
+Staates sowie über ihre staatspolitischen Rechte und Pflichten informiert. Sie erkennen überdies, dass Politik und Medien in Wechselbeziehungen zueinander
+stehen und durch Interessenvertretungen beeinflusst werden. Auf dieser Basis bilden sich die jungen Menschen in politischen Fragen eine fundierte Meinung und
+tragen später als aufgeklärte Persönlichkeiten eine demokratische Kultur und pluralistische Gesellschaft mit.
+Des Weiteren lernen sie mit Quellen kritisch umzugehen, Zeugnisse aus der Vergangenheit zu befragen, sie im jeweiligen Kontext einzuordnen und ihre
+Bedeutung für die Gegenwart zu verstehen. Auf diese Weise werden die Lernenden darin unterstützt, das spezialisierte moderne Wissen in einer integrativen
+Sicht wieder zusammenzufügen.
+Durch die Auseinandersetzung mit historischen Ereignissen, Personen, Prozessen und Strukturen gewinnen die Schülerinnen und Schüler Einsichten in die
+Komplexität geschichtlicher Prozesse. Sie erkennen Faktoren und Wirkungszusammenhänge, die zum Verständnis und zur Erklärung von
+Gegenwartsphänomenen erforderlich sind und erfassen so die gegenwärtige Welt besser. Der Geschichtsunterricht lässt Gegenwartsphänomene als Folge von
+historischen Ereignissen, Prozessen und Strukturen verstehen. Das Fach Geschichte schafft ausserdem Einsichten in Daseinsformen und Denkvorstellungen
+früherer Epochen oder anderer Kulturen.
+Die reflektierte Auseinandersetzung mit dem Anderssein bewirkt eine kritische Distanz zur eigenen Gegenwart und somit die Einsicht in die historische
+Gebundenheit des eigenen Standortes. Die Schülerinnen und Schüler können sich in einer komplexen Welt orientieren, indem sie auf ihre historischen
+Kenntnisse in Politik, Gesellschaft, Wirtschaft und Kultur zurückgreifen. Sie sind fähig, differenziert persönliche und kollektive Haltungen gegenüber Fragen im
+politischen und gesellschaftlichen Leben nachzuvollziehen und zu beurteilen. Sie erlernen einen reflektierten Umgang mit Informationen aus der und über die
+Vergangenheit, weil sie erkennen, dass alle Informationen ihre eigene Entstehungsgeschichte haben und von dieser beeinflusst sind.
+
+Seite 132
+
+Lehrplan
+Wirtschaftsmittelschule 2015
+Diese historische Orientierungskompetenz kann dazu beitragen, die eigene Lebenswelt und aktuelle wie zukünftige Probleme und Entwicklungen besser zu
+verstehen. Damit verbunden ist die Fähigkeit und Bereitschaft, die im Umgang mit Geschichte erworbenen Erkenntnisse und Einsichten auf die eigene Person
+und Lebenspraxis zu beziehen. Das bedeutet auch, die Fähigkeit und die Bereitschaft auszubilden, erworbenes Wissen, eigene Vorstellungen und Haltungen zu
+überprüfen, zu erweitern und gegebenenfalls zu revidieren. Und nicht zuletzt erkennen die Schülerinnen und Schüler durch den Unterricht in Geschichte und
+Politik, dass Friede, Demokratie, Rechtsstaatlichkeit, Menschenrechte und Wohlstand nicht selbstverständlich sind und von jeder Generation neu aufgebaut,
+gefestigt und erhalten werden müssen.
+
+3. Überfachliche Kompetenzen
+Die Lernenden werden in den folgenden überfachlichen Kompetenzen besonders gefördert:
+
+
+
+
+
+
+
+
+Reflexive Fähigkeiten: sich ein kritisch-forschendes Denken aneignen; grundlegendes Orientierungs-, Kultur- und Weltwissen aufbauen; verstehen, dass
+die Darstellung gesellschaftlicher Zusammenhänge nicht einfach als Sammlung von Fakten anzusehen ist, sondern Fragen folgt, die vom Standpunkt und
+von den jeweiligen Interessen abhängig sind; geisteswissenschaftliche Problemstellungen verstehen und sich mit ihnen auseinandersetzen;
+Fragestellungen entwickeln und differenziert Antworten dazu entwickeln.
+Sozialkompetenz: Empathie für Menschen verschiedener sozialer und geografischer Herkunft sowie Mitverantwortung für die Durchsetzung der
+Menschenrechte entwickeln; fähig und bereit sein, im Team zu arbeiten, seine eigene Werte verstehen und angemessen dafür einzustehen.
+Interessen: Interesse an Politik, Kultur und kultureller Vielfalt entwickeln; eine eigene politische Meinung bilden und diese auch einzubringen wissen; sich
+mit Fragen der nachhaltigen Entwicklung im globalen Rahmen auseinandersetzen; mit der Ungewissheit offener Situationen umgehen; Entwicklung von
+gemeinsamen Vorstellungen über die Gestaltung der Zukunft; zu sich selbst, zu den Mitmenschen und zur Umwelt Sorge tragen; die Möglichkeiten und
+Grenzen eigener Lebenschancen zu erkennen.
+Wissenstransfer: Bezüge zu anderen Fächern herstellen; eine soziale, technische und wirtschaftliche Optik entwickeln; fähig sein und bereit sein, Wissen
+und Kompetenzen auch in anderen Bereichen anzuwenden.
+Umgang mit Informations- und Kommunikationstechnologien (IKT-Kompetenzen): einen kritischen und selbstbestimmten Umgang mit den Informationsund Kommunikationstechnologien erlernen; Recherchen durchführen; Informationsquellen beurteilen; mit Quellen korrekt umgehen; historische
+Sachverhalte problemorientiert und adressatengerecht multimedial zu präsentieren; ein grundlegendes konzeptionelle Verständnis haben über die
+Funktionsweise des Internets / Computer / Datenbanken; Chancen und Risiken der neuen Technologien kennen; eigenverantwortliches Handeln im Netz.
+
+Seite 133
+
+Lehrplan
+Wirtschaftsmittelschule 2015
+
+4. Lerngebiete und fachliche Kompetenzen
+
+Sem.
+
+1
+
+Richtwerte
+Lektionen
+
+20
+
+Lerngebiete und
+Teilgebiete
+
+Fachliche Kompetenzen
+
+Unterrichtsinhalte /
+Konkretisierungen
+
+IDAF / POU / Hinweise /
+Empfehlungen
+
+1. Grundlagen der
+Moderne (18. bis 20.
+Jahrhundert)
+
+Die Lernenden können
+
+1.1. Demografische,
+wirtschaftliche und soziale
+Veränderungen
+
+
+
+politische, wirtschaftliche, soziale und kulturelle
+Wesenszüge des Ancien Régimes erschliessen
+
+
+
+Wesenszüge des Ancien
+Régime
+
+
+
+die Bedingungen für die Entstehung neuer Ideen und
+für ihre Weiterentwicklung erfassen
+
+
+
+zentrale Strukturen des
+Absolutismus
+
+
+
+die zentralen Errungenschaften der Aufklärung
+darstellen und deren Chancen und Gefahren
+diskutieren
+
+
+
+Hauptforderungen der
+Aufklärung
+
+
+
+ein Verständnis für die Funktion und die Rolle des
+Staates entwickeln
+
+
+
+die Aufklärung als wesentliches Merkmal der
+westlichen Kultur erkennen
+
+Rolle der Bildung sowie der
+Meinungs- und
+Gedankenfreiheit für
+Gesellschaften
+thematisieren
+
+
+
+Veränderbarkeit und Beharrungsvermögen sozialer
+und politischer Strukturen über längere Zeiträume an
+geeigneten Beispielen erkennen
+
+Strategien der
+Machtlegitimation
+untersuchen
+
+
+
+wirtschaftliche und soziale Zusammenhänge mit
+historischen Sonden erforschen
+
+Die Problematik von
+demographischen
+Entwicklungen (youth bulge)
+erkennen
+Die Wirkung aufklärerischer
+Ideen auf den einzelnen
+Menschen und die
+Gesellschaft darlegen
+
+Seite 134
+
+Lehrplan
+Wirtschaftsmittelschule 2015
+
+Sem.
+
+Richtwerte
+Lektionen
+
+1
+
+20
+
+Lerngebiete und
+Teilgebiete
+
+1.2. Politische Umbrüche
+und Revolutionen
+
+Fachliche Kompetenzen
+
+
+
+historische Quellen und Darstellungen kritisch
+analysieren, im Kontext verstehen und die Bedeutung
+für die Gegenwart erkennen
+
+
+
+politische Strukturen und Zusammenhänge
+analysieren
+
+
+
+die historischen Hintergründe der bürgerlichen
+Revolutionen sowie deren Ablauf und Auswirkungen
+analysieren
+
+
+
+Verständnis entwickeln für die Ursachen von
+politischen Umbrüchen und Revolutionen
+
+
+
+die wichtigsten Ideologien verstehen und die Vor- und
+Nachteile beschreiben können
+
+
+
+innerhalb komplexer Abläufe und Ereignisse
+wesentliche Faktoren identifizieren und beschreiben
+können
+
+
+
+Zusammenhänge erkennen zwischen den
+bürgerlichen Revolutionen und der heutigen Situation
+
+Unterrichtsinhalte /
+Konkretisierungen
+
+
+
+Bürgerliche Revolutionen
+
+
+
+Europa nach dem Wiener
+Kongress
+
+
+
+Liberalismus, Nationalismus
+und Konservativismus als
+prägende Ideen des 19.
+Jahrhunderts
+
+IDAF / POU / Hinweise /
+Empfehlungen
+
+Grenzen der Meinungs- und
+Pressefreiheit thematisieren
+Modelle für Revolutionen
+entwickeln
+Länder mit ähnlichen
+strukturellen Problemen in
+der Gegenwart analysieren
+Rolle der technologischen
+und wirtschaftlichen
+Entwicklung für politische
+Umbrüche erörtern
+
+Seite 135
+
+Lehrplan
+Wirtschaftsmittelschule 2015
+
+2
+
+4
+
+2. Werden und
+Entwicklung der
+Modernen Schweiz
+(Schweizergeschichte)
+
+Die Lernenden können
+
+2.1. Werden des modernen
+Bundesstaates
+
+
+
+politische und wirtschaftliche Kräfte und ihre Beiträge
+zur Entwicklung der modernen Schweiz identifizieren
+und einordnen
+
+
+
+Mythen als geschichtswirksame Kräfte wahrnehmen,
+sie von der historischen Realität unterscheiden und
+ihre Instrumentalisierung in Politik und Wirtschaft
+erkennen
+
+
+
+Schweiz im 18. und 19.
+Jahrhundert: Strukturen,
+Prozesse, Konflikte
+
+Beitrag der Literatur und
+Kunst zur Mythenbildung
+der Schweiz untersuchen
+Parteien in Bezug auf ihre
+Darstellung der nationalen
+Identität untersuchen
+Föderalismus als Lösung für
+innerstaatliche Konflikte
+erkennen
+Erklärungsansätze für den
+Erfolg der Schweiz
+erarbeiten
+
+2
+
+4
+
+2.2 Politische und
+wirtschaftliche
+Herausforderungen eines
+Kleinstaates (mit
+Schweizergeschichte)
+
+
+
+Chancen und Grenzen der Neutralität für die moderne
+Schweiz einschätzen
+
+
+
+den Wechsel zwischen Isolation und Öffnung als
+Konstante der Schweizer Geschichte erkennen
+
+
+
+Schweiz im 20. Jahrhundert:
+Herausforderungen und
+Bewältigungsstrategien
+
+Die Schweiz in fünfzig
+Jahren – Szenarien
+entwerfen
+Strategien der Parteien zur
+Zukunft der Schweiz
+untersuchen
+Stärken und Schwächen
+des politischen Systems der
+Schweiz analysieren
+
+Seite 136
+
+Lehrplan
+Wirtschaftsmittelschule 2015
+2
+
+4
+
+2.3 Migration, nationale
+Identität und
+soziokultureller Wandel (mit
+Schwerpunkt
+Zeitgeschichte)
+
+
+
+Modernisierungsprozesse und ihre Folgen an
+geeigneten Beispielen analysieren
+
+
+
+die Spannung zwischen der eigenen Kultur und
+anderen Kulturen als bedeutsam erleben
+
+
+
+kulturelle Faktoren wie Religion, Kunst, Wissenschaft
+und Technik als Bestandteil menschlichen Lebens
+erkennen.
+
+
+
+Schweiz in der Gegenwart:
+Brennpunkte, Debatten,
+Zukunftsaussichten
+
+Reportage über eine
+Schweizer Firma schreiben
+Reportage über Flüchtlinge
+in der Schweiz verfassen
+Das Bild der Schweiz im
+Ausland untersuchen
+Geschichte des Tourismus
+in der Schweiz
+dokumentieren
+Die Schweiz als
+Einwanderungs- und
+Auswanderungsland
+thematisieren
+
+Seite 137
+
+Lehrplan
+Wirtschaftsmittelschule 2015
+
+2
+
+2
+
+15
+
+7
+
+3. Politik und Demokratie
+(Staatskunde)
+
+Die Lernenden können
+
+3.1. Zivilgesellschaft,
+politische Willensbildung
+und moderne
+schweizerische
+Institutionen
+
+
+
+Funktionen und Wirkungen von politischen Prozessen
+und die Bedeutung der Medien in Grundzügen
+erkennen
+
+
+
+die Sprache der Politik in geeigneten Situationen
+anwenden, sich an einer Debatte beteiligen und eine
+konstruktive Streitkultur entwickeln
+
+
+
+die staatspolitischen Rechte und Pflichten,
+insbesondere im Hinblick auf Menschenrechte und
+Demokratie, erkennen
+
+
+
+Machtverhältnisse und Interessenvertretung kritische
+hinterfragen
+
+
+
+das politische Modell des schweizerischen
+Bundesstaates und der halbdirekten Demokratie
+besser verstehen
+
+
+
+die sich daraus ergebenen Möglichkeiten für die
+Bürgerin und den Bürger zur Wahrnehmung der
+Interessen erkennen
+
+
+
+3.2 internationale
+Organisationen und
+Globalisierungstendenzen
+
+Kommunikative Situationen
+in der Politik modellhaft
+beschreiben
+
+
+
+Stimmrecht, Wahlrecht,
+Initiativrecht,
+Referendumsrecht,
+Petitionsrecht
+
+
+
+Staatliche Institutionen der
+Schweiz
+
+
+
+Parteien, Verbände,
+Interessengruppen
+
+
+
+Verhältnis Staat-Bürger
+
+Machtverhältnisse und
+Interessenvertretung kritisch
+hinterfragen
+
+
+
+Rolle der Medien als vierte
+Gewalt im Staat
+
+Aktuelle Abstimmungen und
+Debatten analysieren
+
+
+
+Zielkonflikte zwischen
+Freiheit und Sicherheit
+
+Einfluss der neue Medien
+auf die Politik
+
+die Schweiz als Teil der Völkergemeinschaft begreifen
+und die wichtigsten internationalen Institutionen,
+welche der politischen, wirtschaftlichen und soziale
+Zusammenarbeit dienen, in ihren Grundzügen
+verstehen
+
+
+
+Internationale Organisationen
+im Überblick
+
+
+
+Meilensteine der
+Europäischen Integration
+
+Englische und/oder
+französische OriginalQuellentexte oder Reden
+lesen und verarbeiten
+
+
+
+die Auswirkungen der Globalisierung erkennen
+
+
+
+
+
+die Rolle und Funktion des Nationalstaates im
+Zeitalter der Globalisierung analysieren
+
+Stärken und Schwächen der
+EU
+
+
+
+Die Schweiz und die EU
+
+
+
+Chancen und Gefahren der
+Globalisierung
+
+Politisches Modell der
+Schweiz mit politischen
+Modellen anderer Staaten
+vergleichen
+
+Globalisierung früher und
+heute vergleichen
+Globalisierungsprozesse
+aus wirtschaftlicher und
+nationalstaatlicher Sicht
+darstellen
+Lösungsansätze für globale
+Probleme entwerfen
+
+Seite 138
+
+Lehrplan
+Wirtschaftsmittelschule 2015
+
+3
+
+15
+
+4. Gesellschaftliche
+Bewegungen, nationale
+Ambitionen und
+politische Systeme
+
+Die Lernenden können
+
+4.1 Wirtschaftliche
+Systeme und ihre
+Auswirkungen
+
+
+
+verschiedene Wirtschaftssystem und die jeweilige
+Rolle des Staates vergleichen
+
+
+
+Die Ursachen und die Folgen der Industriellen
+Revolution darlegen
+
+
+
+Die Digitalisierung als nächste industrielle Revolution
+diskutieren
+
+
+
+Industrialisierung und
+Wirtschaftsentwicklung von
+1750 bis heute: Triebkräfte,
+Ablauf, Phasen,
+Auswirkungen
+
+Die industrielle Revolution
+mit der Situation in
+Schwellenländern heute
+vergleichen
+Das Wirtschaftsmodell von
+Adam Smith erläutern
+Die Auswirkungen der
+digitalen Revolution auf die
+Arbeits- und Lebenswelt der
+Menschen untersuchen
+Werbestrategien im Zeitalter
+der Massenproduktion
+analysieren
+Die ökologischen
+Folgeprobleme der
+industriellen Revolution
+untersuchen
+
+3
+
+10
+
+4.2 Imperialistische
+Expansion und Konflikte
+
+
+
+Beispiele globaler oder regionaler Konflikte auf
+Ursachen untersuchen, den Ablauf festhalten und ihre
+Auswirkungen beschreiben
+
+
+
+die Brutalität von Kriegen aus Sicht der Betroffenen
+verstehen
+
+
+
+das Konzept des Selbstbestimmungsrechtes der
+Völker an aktuellen Fällen verstehen
+
+
+
+die Wirkung von Propaganda, Feindbildern und
+Massenpsychologie erkennen
+
+
+
+Motive der imperialen Politik kennen
+
+
+
+Folgen der imperialen Politik differenziert beschreiben
+können
+
+
+
+Dekolonisierungsvorgänge beschreiben und beurteilen
+
+
+
+Zeitalter des Imperialismus:
+Triebkräfte,
+Erscheinungsformen,
+Auswirkungen
+
+Statistische Vergleiche
+zwischen Kolonialmächten
+und eroberten Gebieten
+vornehmen
+
+
+
+Dekolonisierung
+
+Wirtschaftliche Folgen des
+Imperialismus für die
+einzelnen Länder
+abschätzen
+Gründe für die damalige
+Überlegenheit Europas
+auflisten und gewichten
+Wahrnehmung anderer
+Kulturen anhand von Bildern
+oder Werbung analysieren
+
+Seite 139
+
+Lehrplan
+Wirtschaftsmittelschule 2015
+3
+
+15
+
+4.3 Nationale Forderungen
+und Probleme der
+Identitätsfindung
+
+
+
+einige wesentliche Bedingungen für die Entstehung
+und Verbreitung von Nationalismen erkennen
+
+
+
+den Nationalismus als wichtige Ursache für
+Spannungen und Kriege begreifen
+
+
+
+Ursachen für die zunehmende Identitätsproblematik
+kennen
+
+
+
+Vor- und Nachteile des Nationalismus kennen
+
+
+
+
+
+Nationalismus und
+Nationalstaatenbildung als
+Hintergrund des Ersten
+Weltkriegs
+Erster Weltkrieg: Ursachen,
+Ablauf, Wesenszüge und
+Folgen.
+
+Möglichkeiten und Grenzen
+des Nationalstaates kennen
+Das Spannungsfeld
+zwischen Nationalstaaten
+und internationalem Handel
+ausloten
+Nationalistische
+Strömungen und Symbole in
+der Politik analysieren
+
+Seite 140
+
+Lehrplan
+Wirtschaftsmittelschule 2015
+4
+
+30
+
+4.4 Aufkommen von
+totalitären Systemen
+
+
+
+Bedingungen für das Aufkommen totalitärer System
+analysieren
+
+
+
+Herrschaftsinstrumente und -techniken in totalitären
+Systemen erklären
+
+
+
+verschiedene totalitäre Ideologien vergleichen und
+ihre Folgen beurteilen
+
+
+
+Zwischenkriegszeit
+
+
+
+Wurzeln und Wesen des
+Totalitarismus
+
+
+
+Nationalsozialismus
+
+
+
+Zweiter Weltkrieg
+
+
+
+Holocaust
+
+Totalitäre Systeme in der
+Literatur und im Film
+analysieren
+Sozialpsychologische
+Experimente thematisieren
+Politische Propaganda einst
+und jetzt vergleichen
+Rassismus früher und heute
+vergleichen
+Konformitätsdruck in
+Gesellschaften diskutieren
+
+Seite 141
+
+Lehrplan
+Wirtschaftsmittelschule 2015
+5
+
+36
+
+4.5 Neue soziale
+Bewegungen
+
+
+
+Kalter Krieg als historischer Hintergrund der
+Jugendbewegungen einordnen können
+
+
+
+Ursprung, Ausdrucksformen und Folgen von
+Jugendbewegungen aufzeigen
+
+
+
+Kalter Krieg
+
+
+
+Vietnamkrieg
+
+
+
+Jugendbewegungen
+
+
+
+Die Welt nach dem Kalten
+Krieg
+
+Planwirtschaft und
+Marktwirtschaft vergleichen
+Das „Wirtschaftswunder“:
+Ursachen und Folgen
+untersuchen
+
+
+
+Den Einfluss von Mentalitäten, Lebensformen und
+Geschlechterrollen an geeigneten Themen
+untersuchen
+
+
+
+Die Auswirkungen des Kalten Krieges auf die heutige
+Situation darlegen
+
+Der Kalte Krieg in Musik, im
+Film und im Sport
+
+
+
+Die unterschiedlichen politischen, wirtschaftlichen und
+kulturellen Phänomene des Kalten Krieges kennen
+
+Situation der Dritten Welt
+nach dem Kalten Krieg
+analysieren
+
+
+
+Die Konflikte nach dem Zweiten Weltkrieg im Rahmen
+des Kalten Krieges einordnen
+
+
+
+Die Situation nach dem Ende des Kalten Krieges
+verstehen, einordnen und beurteilen können
+
+Alternative gesellschaftliche
+Modelle diskutieren
+
+Seite 142
+
+Lehrplan
+Wirtschaftsmittelschule 2015
+
+6
+
+6
+
+15
+
+7
+
+5. Aktuelle
+Herausforderungen
+
+Die Lernenden können
+
+5.1 Politische,
+wirtschaftliche und soziale
+Aktualität
+
+
+
+sich sachgerecht informieren, sich in der Vielfalt der
+Information zurechtfinden sowie eine fundierte
+Meinung bilden und begründen
+
+
+
+den historischen und politischen Hintergrund in
+Themen anderer Fächer einbeziehen
+
+
+
+fundierte gesellschaftliche und individuelle
+Schlussfolgerungen aus aktuellen Problemen und
+Erscheinungen ziehen und begründen
+
+
+
+sich als verantwortungsbewusstes Mitglied unserer
+Gesellschaft einsetzen, insbesondere auch im
+Bereich des Globalen Lernens und der nachhaltigen
+Entwicklung
+
+5.2 Rezeption von
+Geschichte
+
+
+
+den Wandel als konstitutives Element der Geschichte
+verstehen
+
+
+
+einige Gegenwartsprobleme mit historischen Mitteln
+erforschen und auf diese Weise die geschichtlichen
+Wurzeln der Gegenwart begreifen
+
+
+
+Methodische Zugänge der Geschichtswissenschaft
+reflektieren
+
+
+
+
+
+Aktuelle Konflikte und
+Herausforderungen (z.B.
+Nahostkonflikt, Nord-SüdKonflikt, Arabischer Frühling,
+Digitale Revolution)
+analysieren
+
+Fallstudien zum arabischen
+Frühling erstellen
+
+Schwellenländer im
+Längsschnitt vergleichen
+
+Die digitale Revolution und
+ihre Folgen für die Bildung
+untersuchen
+
+Die Digitalisierung als
+zweite industrielle
+Revolution thematisieren
+
+Das „Ende der Freiheit“ als
+Folge der digitalen Welt?
+Ein Blick in die Zukunft
+werfen: Szenarien bilden
+
+
+
+
+
+Besonderheiten der
+Verfassungsgeschichte, der
+Kultur-, Wirtschafts-, Sozial- ,
+Geschlechter- und
+Umweltgeschichte
+Wirkungsweisen von
+Vergangenheitsdeutung in
+Politik und Kultur
+
+Darstellung von Geschichte
+im Film untersuchen
+Interviews durchführen mit
+Personen aus der Politik,
+Wirtschaft, Kultur
+Vergleich der Darstellung
+geschichtlicher und
+politischer Inhalte in
+modernen Medien (bspw.
+YouTube, Wikipedia,
+Facebook, Twitter)
+
+Seite 143
+
+Lehrplan
+Wirtschaftsmittelschule 2015
+
+Fach Technik und Umwelt
+1. Allgemeines
+
+Grundlagen
+
+-
+
+Verordnung über die eidgenössische Berufsmaturität (Berufsmaturitätsverordnung BMV) 2009
+Rahmenlehrplan für die Berufsmaturität 2012
+Verordnung SBFI, Kauffrau/Kaufmann vom September 2011
+Bildungsplan Kauffrau/Kaufmann EFZ vom 21. November 2014 für die schulisch organisierte Grundbildung
+1. Sem.
+
+Lektionenverteilung
+Schlussprüfung
+
+4
+keine
+
+2. Sem.
+4
+
+3. Sem.
+0
+
+4. Sem.
+
+5. Sem.
+
+0
+
+Einbezug in Abschlusszertifikate
+
+0
+
+6. Sem.
+0
+
+BM
+
+2. Allgemeine Bildungsziele
+Der Unterricht in Technik und Umwelt hat zum Ziel, bedeutsame allgemeinbildende Themen auf der Basis der naturwissenschaftlichen, sozialwissenschaftlichen
+und technischen Grundkenntnisse der Lernenden und im Kontext zur Umwelt zu bearbeiten. Bei der Auswahl der Themen hat der Aktualitätsbezug hohe Priorität.
+Unter dem Leitbegriff Technik werden alle von Menschen gemachten Produkte und die besonderen Fähigkeiten verstanden, die direkt oder indirekt der Erhaltung
+und Entfaltung des menschlichen Lebens dienen.
+Unter dem Leitbegriff Umwelt werden primär die natürlichen Ressourcen der Lebenswelt Erde und sekundär die von den Menschen bestimmte sozio-kulturelle
+Umwelt (Technologie, Ökonomie, Kultur, Politik und Recht) verstanden.
+Die ganzheitliche Sichtweise im Spannungsfeld zwischen Technik und Umwelt fördert das vernetzte und selbstständige Erarbeiten einer persönlichen Meinung
+und verantwortungsvolles Handeln. Dadurch werden Grundlagen für den persönlichen und gesellschaftlichen Beitrag zu einer nachhaltigen Entwicklung gelegt.
+
+3. Überfachliche Kompetenzen
+Die Lernenden werden in den folgenden überfachlichen Kompetenzen besonders gefördert:
+
+
+
+
+
+
+Reflexive Fähigkeiten: selbstorganisiert lernen (das eigene Lernen planen und auswerten); sich in neue Themengebiete einarbeiten; Kritik anbringen und
+annehmen, begründet beurteilen; Informationen und Meinungen kritisch hinterfragen; nichtlinear, vernetzt und systemisch denken
+Sozialkompetenz: im Team ergebnisorientiert arbeiten; Verantwortung wahrnehmen; die eigene Meinung hinterfragen
+Sprachkompetenz: sich schriftlich und mündlich gewandt ausdrücken; Sachtexte verstehen und zusammenfassen; Arbeitsergebnisse präsentieren
+Arbeits- und Lernverhalten: zielgerichtet recherchieren; Quellen korrekt zitieren; Initiative und Selbstvertrauen entwickeln
+Interessen: für Neues offen sein; andere Sichtweisen und Kulturen verstehen
+
+Seite 144
+
+Lehrplan
+Wirtschaftsmittelschule 2015
+
+4. Lerngebiete und fachliche Kompetenzen
+
+Sem.
+
+Richtwerte
+Lektionen
+
+Lerngebiete und
+Teilgebiete
+
+1.
+
+80
+
+1. Die Welt: ein
+vernetztes System
+
+Die Lernenden können
+
+1.
+
+40
+
+1.1. Das Ökosystem und
+die Umweltbereiche
+(Atmosphäre, Boden,
+Wasser, Biosphäre)
+
+
+
+Fachliche Kompetenzen
+
+
+
+
+wichtige chemische Elemente, Verbindungen und
+Reaktionen sowie biologische Prozesse nennen und
+ihre Bedeutung an Beispielen erklären
+die vier Umweltbereiche beschreiben und ihre
+Funktion im Ökosystem erklären
+wichtige Kreisläufe und Stoffflüsse wie Kohlenstoffund Wasserkreislauf oder Energiefluss beschreiben
+
+Unterrichtsinhalte /
+Konkretisierungen
+
+
+
+
+
+
+
+
+
+
+
+
+Grundlagen der Chemie:
+Stoffeinteilung,
+Teilchenmodell, Atomaufbau,
+Überblick über chemische
+Bindung
+Ökologie
+Stoffwechsel, Photosynthese
+Biotische und abiotische
+Umweltfaktoren
+Artensterben, Biodiversität
+Verwitterung, Bodenbildung
+Meteorologie, Klimatologie
+Kreislauf der Gesteine
+Eutrophierung, Dünger
+
+IDAF / POU / Hinweise /
+Empfehlungen
+
+Arbeit mit Modellen,
+Datenreihen, Feldarbeit
+
+Seite 145
+
+Lehrplan
+Wirtschaftsmittelschule 2015
+1.
+
+40
+
+1.2. Vernetzte Systeme
+
+
+
+
+
+
+
+Elemente und Beziehungen in Systemen an
+Beispielen verstehen und darstellen
+Folgen von Eingriffen in vernetzte Systeme
+abschätzen (Luftschadstoffe, CO2 und Klima,
+Rodung des Regenwalds)
+Probleme und Zusammenhänge mit geeigneten
+Verfahren, wie Messung oder Dokumentenanalyse,
+selbstständig erarbeiten
+die erforderlichen naturwissenschaftlichen und
+technischen Grundkenntnisse nutzen bzw. erarbeiten
+Wechselbeziehungen und Rückkoppelungen in ein
+bis zwei Systemen erkennen
+
+
+
+
+
+
+
+
+
+
+
+Luft: Zusammensetzung,
+Luftschadstoffe: Entstehung,
+Verbreitung und Folgen,
+Verbrennung,
+Reaktionsgleichungen
+Bevölkerungsentwicklung,
+Ressourcen (Ernährung,
+Energieversorgung) und ihre
+Endlichkeit, globale
+Netzwerke des
+Güteraustausches und der
+Information
+Nahrungsnetze
+Natürlicher und anthropogener
+Klimawandel, Ursachen und
+Folgen, Klimapolitik
+Populationsdynamik,
+natürliche,
+Ressourcennutzung,
+Biodiversität
+Qualitative und quantitative
+Analyseverfahren an
+Beispielen üben: Arbeit mit
+Modellen und Simulationen,
+Messung,, Interviews,
+Fragebogen, Kartierung,
+systematische Beobachtung,
+Szenariobildung
+
+Statt Luft könnte auch
+Wasser als Medium gewählt
+werden
+Besuch einer
+Kehrichtsverbrennungsanlag
+e (oder
+Gewässerrevitalisierung)
+Regionale Fallstudien
+
+Seite 146
+
+Lehrplan
+Wirtschaftsmittelschule 2015
+2.
+
+55
+
+2.
+
+15
+
+2. Der Mensch in seiner
+Beziehung zur Umwelt
+
+Die Lernenden können
+
+2.1. Leben in einem
+vernetzten System
+
+
+
+
+
+
+2.
+
+15
+
+2.2. Material- und
+Stoffflüsse
+
+
+
+
+
+
+
+2.
+
+15
+
+2.3. Energie und
+Energieflüsse
+
+
+
+
+
+
+
+
+den Aufbau einer Zelle und die Funktion der
+wichtigsten Organellen verstehen
+die Bedeutung der Zellteilung und die Entstehung
+von Tumoren nachvollziehen
+die Eigenschaften des Lebens (Erbgut, Stoffwechsel,
+usw.) erklären
+mikroskopieren (Analysemethoden)
+
+
+
+erneuerbare und nichterneuerbare Ressourcen
+unterscheiden und Beispiele erläutern
+den Unterschied zwischen Recycling und
+Downcycling erklären
+den Weg vom Rohstoff bis zur Entsorgung
+(Produktlebezyklus) an Beispielen, insbesondere des
+Welthandels, erfassen und hinsichtlich seiner
+ökologischen und sozialen Folgen analysieren.
+die ökologischen und sozialen Auswirkungen der
+Rohstoffgewinnung und -nutzung (Anbau und
+Gewinnung, Transport, Verarbeitung, Entsorgung) an
+Beispielen beurteilen
+
+
+
+chemische, thermische, kinetische und elektrische
+Energieformen nennen
+unterschiedliche Formen der Energiegewinnung
+beschreiben
+den Energieerhaltungssatz erklären
+Grundbegriffe und Einheiten verstehen und richtig
+anwenden
+die historische Entwicklung des Energieverbrauchs
+und der Energieabhängigkeit sowie deren
+Auswirkungen auf die Umwelt beschreiben
+Vor- und Nachteile der unterschiedlichen
+Energieformen abwägen
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Prinzipieller Aufbau einer
+Zelle
+Kernaufbau und Zellteilung
+Mitose
+Krebs
+Eigenschaften des Lebens
+Mikroskopier-Kenntnisse
+
+Das Ziel Mikroskopieren
+kann auch im SOG+ erfolgen
+
+Fossile Energieträger,
+Solarenergie / Bioenergie,
+Windenergie, Wassernutzung,
+Geothermie usw. hinsichtlich
+Abbau, Handel, Emissionen,
+Welthandel,
+Gerechtigkeitsaspekte,
+Geopolitik usw. diskutieren
+Erdöl: vom Rohstoff über
+Kunststoff bis zur Entsorgung
+Vergleich natürlicher und
+anthropogener Stoffkreisläufe
+hinsichtlich Quellen und
+Senken. Stoffkreisläufe und
+Gerechtigkeit am Beispiel von
+Agrarrohstoffen,
+mineralischen Stoffen und
+organischen Stoffen
+
+Exkursionen (Kraftwerke,
+Deponien, Recyclinghöfe,
+Kehrichtverbrennungsanlage
+n), Analyse von Geodaten im
+AGIS
+
+Technische Prozesse der
+Energiegewinnung bei
+erneuerbaren und
+nichterneuerbaren
+Ressourcen
+Technikfolgenabschätzung für
+verschiedene Prozesse
+beispielshaft durchspielen
+Energie und Stoffnutzung aus
+historischer Perspektive: von
+der Industriellen Revolution
+bis zur postfossilen
+Gesellschaft
+
+Energieformen und
+Energieträger können
+exemplarisch vertieft werden
+Berücksichtigung von
+Gerechtigkeitsaspekten
+(„Zukunftstauglichkeit“)
+
+Seite 147
+
+Lehrplan
+Wirtschaftsmittelschule 2015
+2.
+
+10
+
+2.4. Umwelteinwirkungen
+
+
+
+
+
+wichtige globale und lokale Umwelteinwirkungen
+nennen
+die naturwissenschaftlichen Grundlagen von
+Umwelteinwirkungen und deren Folgen erklären
+Umweltdaten auswerten, interpretieren und Schlüsse
+ziehen
+
+
+
+
+
+
+
+
+
+
+
+2.
+
+25
+
+2.
+
+10
+
+3. Lösungsansätze zu
+einer nachhaltigen
+Entwicklung
+
+Die Lernenden können
+
+3.1. Konzepte der
+nachhaltigen
+Entwicklung
+
+
+
+
+
+
+
+Verschiedene Konzepte der nachhaltigen
+Entwicklung erklären
+ökologische, soziale und ökonomische Kriterien einer
+nachhaltigen Entwicklung nennen
+anhand von Nachhaltigkeitskriterien Fallbeispiele
+beurteilen (Biosphärenreservate, lokale Agendas 21,
+Agrotreibstoffe, Tourismusprojekte, Holzwirtschaft,
+Car-Sharing, Entwicklungsprojekte, Verkehrspolitik
+usw.)
+Umwelteinwirkungen mit geeigneten Methoden wie
+ökologischer Fussabdruck, Ökobilanz (LCA) oder
+Ökosozialprodukt beurteilen
+
+
+
+
+
+
+
+Wirkung von Schadstoffen auf
+Lebewesen und Ökosysteme
+Massnahmen zur
+Schadensvermeidung
+Einfluss von Agrar- und
+Forstwirtschaft auf die
+globalen Ökosysteme
+Kolonialismus,
+Neokolonialismus und
+Umwandlung der Ökosysteme
+auf globaler Ebene
+Abholzung der Tropenwälder
+Stoffeinträge (Emission,
+Transmission, Immission),in
+Boden, Wasser und Luft
+(Deponien, Altlasten)
+Umweltmonitoring und Arbeit
+mit Umweltstatistiken
+
+Ausgewählte historische
+und/oder aktuelle
+Fallbeispiele
+
+Grundlagen des
+Nachhaltigkeitsverständnis
+des Bundes, sowie
+Unterschiede zur
+forstwirtschaftlichen
+Nachhaltigkeit
+Vergleichende Diskussion der
+historischen Entwicklung von
+Nachhaltigkeitskonzeptionen:
+Grenzen des Wachstums,
+Umweltkonferenz in Rio de
+Janeiro, Agenda 21 und local
+Agenda 21, usw.
+Überblick über das
+Nachhaltigkeitsmonitoring und
+die Nachhaltigkeitsstatistiken
+des Bundes
+
+Ausgewählte historische
+und/oder aktuelle
+Fallbeispiele
+
+Seite 148
+
+Lehrplan
+Wirtschaftsmittelschule 2015
+2.
+
+15
+
+3.2. Lösungsansätze
+
+
+
+
+
+
+
+
+
+
+nationale und globale Instrumente des
+Umweltschutzes wie Klima- und
+Artenschutzabkommen, Umweltrecht und
+Kostenwahrheit darlegen
+die Begriffe Effizienz und Suffizienz unterscheiden
+und erklären
+das Cradle-to-Cradle-Prinzip an Beispielen erklären
+technische Produkte und Verfahren einer
+nachhaltigen Entwicklung (alternative Energien,
+Cleantech) verstehen und beurteilen; wirtschaftliche
+und politische Massnahmen wie Subventionen,
+Ökolabels, Handelsbegrenzungen, Verkehrspolitik
+oder Energiepolitik auf ihren Beitrag zu einer
+nachhaltigen Entwicklung beurteilen
+Nano-, Gen-, Kommunikations- und weitere aktuelle
+Technologien erklären und bezüglich ihres Beitrags
+zu einer nachhaltigen Entwicklung beurteilen
+persönliche Möglichkeiten einer nachhaltigen
+Entwicklung und zukunftsfähigen Lebensführung
+entwerfen
+
+
+
+
+
+
+
+
+
+Ausgewählte Abkommen oder
+Verträge in Bezug zu den
+behandelten Aspekten (z.B.
+Medien, Stoffkreisläufe)
+Grundkonzepte
+umweltpolitischer
+Lösungsansätze anhand
+konkreter Fälle untersuchen
+und beurteilen: Effizienz,
+Suffizienz, Substitution,
+Kreisläufe schliessen usw.
+Diesbezüglich die eigene
+Betroffenheit und die eigenen
+Handlungsmöglichkeiten
+reflektieren
+Grundlagen der
+Gentechnologie verstehen:
+Anwendungen, Chancen,
+Gefahren und Risiken
+analysieren und beurteilen
+Grundlagen der
+Nanotechnologie verstehen:
+Anwendungen, Chancen,
+Gefahren und Risiken
+analysieren und beurteilen
+
+Seite 149
+
+Lehrplan
+Wirtschaftsmittelschule 2015
+
+Fach IKA
+1. Allgemeines
+
+Grundlagen
+
+Lektionenverteilung
+
+Schlussprüfung
+
+Bisheriger Lehrplan Fach IKA für die WMS
+Bildungsplan Kauffrau / Kaufmann EFZ für die schulisch organisierte Grundbildung
+vom 21.11.2014 (BiPla Kauffrau / Kaufmann SOG)
+Ausführungsbestimmungen SKKAB
+Bildungsplan IKA
+1. Sem.
+
+2. Sem.
+
+3. Sem.
+
+4
+
+4
+
+3
+
+Schriftliche Prüfung, 120
+Minuten
+
+4. Sem. 5. Sem. 6. Sem.
+3
+
+Einbezug in
+Abschlusszertifikate
+
+3
+
+3
+
+EFZ
+
+2. Allgemeine Bildungsziele
+Informations- und Technologiemanagement spielen in der Wirtschaft eine zentrale Rolle und sind vornehmlich im internationalen Wettbewerb ein
+wichtiger Erfolgsfaktor. Dies bedeutet für Kaufleute im Fach IKA, dass sie über ein gut strukturiertes Wissen in Bezug auf die Anwendung der
+Informationstechniken verfügen und Informationsprozesse verstehen.
+Der IKA-Unterricht befähigt die Lernenden, wichtige Zusammenhänge technischer, wirtschaftlicher und sozialer Themen zu verstehen.
+Die drei Fachbereiche Information, Kommunikation und Administration sollen interdisziplinären Charakter aufweisen.
+Das Fach IKA beleuchtet die Beziehungen des Einzelnen zur Gemeinschaft und seiner Umwelt unter dem Aspekt des Datenschutzes und der
+Datensicherheit
+IKA wendet eine moderne Wirtschaftssprache an als Grundlage für Kommunikation.
+
+Seite 150
+
+Lehrplan
+Wirtschaftsmittelschule 2015
+
+3. Überfachliche Kompetenzen
+
+Die Lernenden werden in den folgenden überfachlichen Kompetenzen besonders gefördert:
+Wirksames Präsentieren:
+Sie zeichnen sich aus durch wirksames Präsentieren ihrer Arbeiten, indem sie
+• Präsentationen planen und vorbereiten;
+• Präsentationen überzeugend durchführen;
+• Rhetorik und Körpersprache angemessen einsetzen;
+• Präsentationshilfsmittel adressaten- und situationsgerecht einsetzen.
+Leistungsbereitschaft:
+Sie gehen ihre Arbeiten motiviert und überlegt an;
+• erfüllen die Anforderungen und Anliegen ihrer Auftraggeberinnen und Auftraggeber sowie Geschäftspartnerinnen und -partner;• halten sich an
+Termine und Qualitätsvorgaben;
+• sind belastbar, erkennen schwierige Situationen und holen sich bei Bedarf Unterstützung;
+• übernehmen Verantwortung für ihre Arbeiten und ihr Verhalten.
+
+Lernfähigkeit:
+Die Lernenden sind sich des stetigen Wandels in der Arbeitswelt und in der Gesellschaft bewusst und sind bereit, sich immer wieder neue
+Kompetenzen anzueignen.
+• sind offen für Neues und reagieren flexibel auf Veränderungen;
+• wenden geeignete Lern- und Kreativitätstechniken an und übertragen Gelerntes in die Praxis;
+• reflektieren ihren Lernprozess und dokumentieren die Fortschritte in geeigneter Form;
+• sind sich bewusst, dass durch ein lebenslanges Lernen ihre Arbeitsmarktfähigkeit und ihre Persönlichkeit gestärkt werden.
+
+Ökologisches Bewusstsein
+Die Lernenden verhalten sich umweltbewusst und befolgen entsprechende Vorschriften und Verhaltensregeln. Insbesondere:
+• verwenden sie Energie, Güter, Arbeits- und Verbrauchsmaterial sparsam;
+• gehen sie mit Einrichtungen sorgfältig um;
+• entsorgen sie Abfälle umweltgerecht.
+
+Seite 151
+
+Lehrplan
+Wirtschaftsmittelschule 2015
+
+4. Lerngebiete und fachliche Kompetenzen
+
+Lerngebiete und
+Teilgebiete
+
+1
+
+12
+
+Fachliche Kompetenzen
+
+Unterrichtsinhalte / Konkretisierung
+
+1.4.7. Betriebssystem und
+Dateimanagement
+
+1
+
+1.4.7.1 Betriebssystem/Desktop
+
+Desktopeinstellungen
+
+Desktopeinstellungen vornehmen (Bsp. Bildschirmdarstellung/-auflösung,
+Tastatursprache, Screenshots
+Druckmanager (Standarddrucker, neue Drucker installieren)
+
+1
+
+1
+
+1.4.7.1 Betriebssystem/Desktop
+
+Desktop einrichten
+
+Desktop einrichten (Taskleiste, Schnellstartleiste, Startmenü, Verknüpfungssymbole auf
+Desktop)
+
+1
+
+1
+
+1.4.7.1 Betriebssystem/Desktop
+
+Fenstertechnik
+
+Umgang mit Fenstern (Maximieren, Minimieren, verschieben, anordnen, skalieren)
+Bezeichnungen der Fenster (Titelleiste, Menüleiste, Multifunktionsleiste, Statusleiste,
+Bildlaufleiste)
+
+1
+
+2
+
+1.4.7.2 Dateimanagement
+
+Kaufleute können ihre Dateien und Ordner effizient organisieren. Sie
+erstellen Verknüpfungen von Ordnern und Dateien und passen die
+Dateieigenschaften und Ordnereinstellungen situationsgerecht an. Sie
+komprimieren und extrahieren Dateien und Ordner.
+
+1
+
+1
+
+1.4.7.2 Dateimanagement
+
+Datenstrukturen
+
+Daten verschieben, kopieren, Verknüpfungen erstellen
+Dateieigenschaften (Name, Grösse, Speicherort, Dateiendungen, Dateiattribute)
+
+1
+
+2
+
+1.4.7.2 Dateimanagement
+
+Dateispeicherung
+
+Organisation der Speicherung mittel verschiedener Speichermöglichkeiten (Festplatte,
+Netzwerk, CD/DVD, USB-Stick, Synchronisation der Daten, Backup)
+Dateien extrahieren und komprimieren
+Dateien verschlüsseln
+Umgang mit grossen Dateien
+
+1
+
+1
+
+1.4.7.2 Dateimanagement
+
+Datensuche
+
+Daten nach verschiedenen Kriterien suchen (Name, Grösse, Datum, Dateityp) und aus
+Papierkorb wiederherstellen
+Suchlisten erstellen
+
+1
+
+1
+
+1.4.9.3 Suchen und Ersetzen
+
+Suchfunktionen in Excel und PowerPoint
+
+In Excel in Zeilen und Spalten suchen
+
+1
+
+1
+
+1.4.9.3 Suchen und Ersetzen
+
+Sie verwenden verschiedene Möglichkeiten von Suchbefehlen (inkl.
+erweiterte Suchfunktion).
+
+1
+
+1
+
+2 Prüfungen
+
+1
+
+3
+
+1
+
+1
+
+1.4.2.4 Hilfesysteme
+
+Kaufleute nutzen Hilfesysteme für die eingesetzte Software.
+
+Hilfefunktion im Office nutzen (off- und online), Foren, Webrecherche
+
+2
+
+1.4.2.5 Datenverwaltung
+
+Sie sind fähig, aufgrund von Vorgaben zu einem bestimmten Thema auf
+dem Computer selbstständig eine geeignete Dateistruktur zu erstellen.
+Sie begründen deren Aufbau anhand selbst gewählter Kriterien.
+
+Ordner erstellen, löschen, verschieben, kopieren und umbenennen
+Dateien löschen, verschieben, kopieren und umbenennen
+Grundsätze zur Bildung von Datei- und Ordnernamen
+
+1
+
+1
+
+IDAF / POU / Hinweise / Empfehlungen
+
+1.4.2 Grundlagen der
+Informatik
+
+Seite 152
+
+Lehrplan
+Wirtschaftsmittelschule 2015
+
+Lerngebiete und
+Teilgebiete
+
+Fachliche Kompetenzen
+
+Unterrichtsinhalte / Konkretisierung
+
+IDAF / POU / Hinweise / Empfehlungen
+
+16
+
+1.4.6 Textgestaltung
+
+Kaufleute setzen die Textverarbeitung als Arbeitsmittel routiniert ein.
+Sie verwenden Formatbefehle (Zeichen-, Absatz-, Seitenformate,
+Tabellen, Tabulatoren, Spalten), um Texte verschiedener Art zu
+erstellen.
+
+1
+
+1.4.6.1 Formatierung
+
+Zeichenformatierung
+
+Schriftart, Schriftgrad, Schriftfarbe, Auszeichnungen (fett, kursiv, …), Zeichenabstand,
+Hoch- und Tiefstellen, Proportional-/Serifenschriften, Kapitälchen, Hervorheben,
+Strichsetzung (Divis, Halbgeviert-/Geviertstrich), geschütztes Leerzeichen, Ziffern,
+Masseinheiten, Anführungszeichen (Guillemets)
+
+1.2.5.4 Verfassen von Arbeiten
+
+1
+
+1.4.6.1 Formatierung
+
+Absatzformatierung
+
+typografisch korrekte Ausrichtung und Einzüge, Absatz-/Zeilenabstände, Rahmenlinien,
+Paginierung (Absatzkontrolle), Zeilennummern, typografisch korrekte Aufzählung und
+Nummerierung
+
+1.2.5.4 Verfassen von Arbeiten
+
+1
+
+1.4.6.1 Formatierung
+
+Seitenformatierung
+
+Seitenränder, Umbrüche, Seitennummerierung, einfache Kopf-/Fusszeilen inkl. Einfügen
+von Feldern, Seitenhintergrund, Silbentrennung (halb-/automatisch, manuell)
+
+1.2.5.4 Verfassen von Arbeiten
+
+2
+
+1.4.6.1 Formatierung
+
+Tabellen
+
+Tabellen einfügen, Spaltenbreite, Zeilenhöhe, Rahmen-/Schattierungsoptionen,
+1.2.5.4 Verfassen von Arbeiten
+Zeilen/Spalten einfügen/löschen, Tabelle teilen, Zellen teilen/verbinden, Textrichtung,
+Zellenbegrenzung, Text in Tabelle – Tabelle in Text konvertieren, Zeilen/Spalten verteilen,
+Überschriften wiederholen
+
+2
+1
+4
+
+1.4.6.1 Formatierung
+1.4.6.1 Formatierung
+1.4.6.3 Projektarbeiten
+
+Tabulatoren
+Spalten
+Sie setzen die Textverarbeitung ein, um mehrseitige Dokumente zu
+erstellen. Sie können Kopf-/Fusszeilen, Seitenumbrüche und
+Abschnittswechsel einfügen sowie Formatvorlagen verwenden bzw.
+erstellen. Sie können Inhalts- und Abbildungsverzeichnisse einfügen.
+Sie sind in der Lage, Textteile zu suchen und zu ersetzen.
+
+Position, Ausrichtung, Füllzeichen
+Mehrspaltensatz, Spaltenbreite, Abstand, Zwischenlinie
+
+1.2.5.4 Verfassen von Arbeiten
+1.2.5.4 Verfassen von Arbeiten
+2.1 Effizientes und systematisches Arbeiten
+2.2 Vernetztes Denken und Handeln
+3.5 Lernfähigkeit
+
+1
+
+2
+
+1.4.6.3 Projektarbeiten
+
+Formatvorlagen
+
+Zeichen-/Absatz- und verknüpfte Formatvorlagen erstellen, ändern, verwalten und
+ersetzen, Schnellformatvorlagenkatalog nutzen, Überschriften nummerieren
+
+1.2.5.4 Verfassen von Arbeiten
+
+1
+
+1
+1
+
+1.4.6.3 Projektarbeiten
+2 Prüfungen
+
+Suchen und Ersetzen
+
+einfaches Suchen/Ersetzen, Suchen/Ersetzen mit Platzhaltern
+
+1.2.5.4 Verfassen von Arbeiten
+
+14
+
+1.4.4 Präsentation
+
+Kaufleute erstellen mit Hilfe eines Präsentationsprogramms
+fachgerecht Folien. Sie fügen in die Folien Text, Bilder, Diagramme,
+Tabellen und Objekte ein und arbeiten mit dem Master und Folienlayouts.
+
+5
+
+1.4.4.1 Folien gestalten
+
+Präsentation ab Vorlage
+
+PowerPoint-Bildschirm, Dateiformate
+Präsentation aus Vorlage erstellen (Designs und Vorlagen)
+Ansichten ändern (Foliensortierung, Notizen, Zoom)
+Seiteneinrichtung bearbeiten
+
+1.5.2.4 Aufbauorganisation
+
+2
+
+1.4.4.1 Folien gestalten
+
+Neue Präsentation
+
+Präsentation neu erstellen
+Folienlayout wechseln
+Folien einfügen, löschen, kopieren, Reihenfolge wechseln
+Hintergrundformate bestimmen
+
+1.5.2.4 Aufbauorganisation
+
+2
+
+1.4.4.1 Folien gestalten
+
+Text, Textformatierungen
+
+Zeichen- und Absatzformate ändern
+horizontale und vertikale Ausrichtung, Aufzählungen (inkl. Aufzählungszeichen ändern),
+Nummerierung
+Textrichtung, Zeichenabstand und Absatzabstand ändern
+Textfelder einfügen und bearbeiten (Grösse, Füllung, Linienformate)
+
+1.5.2.4 Aufbauorganisation
+
+1
+
+1
+
+1
+1
+
+1
+1
+1
+
+1
+
+1
+
+1
+
+1
+
+1
+
+2.3 Erfolgreiches Beraten und Verhandeln
+2.4 Wirksames Präsentieren
+3.2 Kommunikationsfähigkeit
+3.5 Lernfähigkeit
+
+Seite 153
+
+Lehrplan
+Wirtschaftsmittelschule 2015
+
+Lerngebiete und
+Teilgebiete
+
+Fachliche Kompetenzen
+
+1.4.4.1 Folien gestalten
+
+Formen
+
+Formen einfügen, bearbeiten, drehen, kippen, gruppieren, anordnen (Vorder/Hintergrund) 1.5.2.4 Aufbauorganisation
+und ausrichten
+Formentypen und Grösse verändern, Position ändern, Füllfarben, Form mit Text versehen
+
+1
+
+1.4.4.1 Folien gestalten
+
+Tabellen
+
+Tabellen einfügen, bearbeiten und formatieren
+Tabulatoren setzen, Zeilen und Spalten einfügen, Zellen teilen bzw. verbinden Füllfarbe,
+Linienformate bestimmen
+
+1.5.2.4 Aufbauorganisation
+
+2
+
+1.4.4.1 Folien gestalten
+
+Bilder/Graphiken/Cliparts
+
+1.5.2.4 Aufbauorganisation
+
+1
+
+Bilder, Grafiken und Cliparts einfügen und bearbeiten (Grösse ändern, zuschneiden,
+Position ändern, Helligkeit und Kontrast anpassen, komprimieren, transparente Farbe
+
+Prüfung
+
+16
+
+1.4.5 Tabellenkalkulation
+
+Kaufleute erstellen in einem Tabellenkalkulationsprogramm Tabellen,
+gebe Daten richtig ein und gestalten Tabellen mit geeigneten Zellenund Tabellenformatierungen übersichtlich.
+
+1
+
+1.4.5.1 Tabellen erstellen
+
+Zeilen, Spalten und Rahmen
+
+1
+
+1
+
+2.1 Effizientes und systematisches Arbeiten
+3.5 Lernfähigkeit
+Zeilenhöhe und Spaltenbreite einstellen und optimieren, Zeilen und Spalten hinzufügen
+oder löschen, Gitternetzlinien ein- und ausblenden, Rahmen und Linien zeichnen und
+löschen (wie Zelle), Format übertragen
+
+1.2.2.2 Textzusammenfassung
+1.2.2.4 Erfassen von Bildinhalten
+
+automatisches Ausfüllen
+
+1.2.2.2 Textzusammenfassung
+1.2.2.4 Erfassen von Bildinhalten
+
+1
+
+1
+
+1.4.5.1 Tabellen erstellen
+
+Automatisches Ausfüllen
+
+1.5.1.2 Buchhaltung des Warenhandelsbetriebs
+1.5.1.4 Fremdwährungen
+1.5.1.5 Mehrwertsteuer
+1.5.1.7 Lohnabrechnung
+
+1.5.1.2 Buchhaltung des Warenhandelsbetriebs
+1.5.1.4 Fremdwährungen
+1.5.1.5 Mehrwertsteuer
+1.5.1.7 Lohnabrechnung
+
+1
+
+3
+
+1.4.5.1 Tabellen erstellen
+
+Zellen formatieren
+
+6
+
+1.4.5.2 Grundoperationen
+
+Sie könen addieren, subtrahieren, multiplizieren und dividieren
+verschiedene Zellen.
+Ich bin in der Lage, in Berechnungen das Dreisatz- und Prozentrechnen
+anzuwenden und Berechnungen mit Zeitangaben durchzuführen. Bei den
+Berechnungen arbeite ich mit Klammern, Verknüpfungen und Bezügen.
+
+1
+
+1
+
+IDAF / POU / Hinweise / Empfehlungen
+
+1
+1
+
+1
+
+Unterrichtsinhalte / Konkretisierung
+
+Schrift, Ausrichtung, Rahmen, Muster, Schutz, (gesperrt und ausgeblendet), Zahlen
+1.2.2.2 Textzusammenfassung
+(Kommastellen, 1000er-Trennzeichen, Standard, Währung, Buchhaltung, Prozent, Uhrzeit, 1.2.2.4 Erfassen von Bildinhalten
+Text, benutzerdefiniert, z. B. 0.0 "kg", TTTT, T.MMMM JJJJ), Zellen verbinden und
+Zellverbund aufheben, Text über mehrere Spalten zentrieren, manueller
+1.5.1.2 Buchhaltung des Warenhandelsbetriebs
+Zeilenumbruch mit <ALT><ENTER>, Symbol (Sonderzeichen)
+1.5.1.4 Fremdwährungen
+1.5.1.5 Mehrwertsteuer
+1.5.1.7 Lohnabrechnung
+2.1 Effizientes und systematisches Arbeiten
+3.5 Lernfähigkeit
+
+Seite 154
+
+Lehrplan
+Wirtschaftsmittelschule 2015
+
+Lerngebiete und
+Teilgebiete
+
+4
+
+1.4.5.2 Grundoperationen
+
+1
+
+Prüfung
+
+19
+
+1.4.1
+
+Fachliche Kompetenzen
+
+Unterrichtsinhalte / Konkretisierung
+
+Grundoperationen
+
+Grundtypen von Daten, Formeln (Elemente, Konstante), Grundoperationen (+−/*),
+Klammern
+
+1.5.1.2 Buchhaltung des Warenhandelsbetriebs
+1.5.1.4 Fremdwährungen
+1.5.1.5 Mehrwertsteuer
+1.5.1.7 Lohnabrechnung
+1.5.1.9 Rückstellungen / zeitliche Abgrenzung
+1.5.1.10 Verrechnungssteuer
+
+1
+
+1
+
+2
+
+Informationsmanagement und
+Administration
+1
+
+1.4.1.1 Kommunikationsmittel
+
+Kaufleute sind fähig, für eine vorgegebene Situation zu entscheiden,
+welches der gebräuchlichsten Kommunikationsmittel (Fax, Gespräch,
+Internet, E-Mail, Postversand, Telefon, Fax) geeignet ist.
+
+Vor- und Nachteile der Kommunikationsmittel (Brief, Fax, Gespräch, E-Mail,
+Handy/SMS, Internet/Intranet, Telefon)
+zu praxisnahen Situationen geeignetes Kommunikationsmittel zuordnen
+
+2.1 Effizientes und systematisches Arbeiten
+2.2 Vernetztes Denken und Handeln
+3.1 Leistungsbereitschaft
+3.5 Lernfähigkeit
+3.6 Ökologisches Bewusstsein
+
+1
+
+1.4.1.2 Bürogeräte
+
+Sie beschreiben die beim ressourcenschonenden Einsatz und der
+Kriterien wie Energieverbrauch, Anwendungsfreundlichkeit, Qualitätsaspekte,
+Entsorgung von Bürogeräten und Büromaterialien wichtigen technischen, PreisNutzenverhältnis
+Begriff und Bedeutung Recycling
+ökologischen und wirtschaftlichen Kriterien.
+
+2.1 Effizientes und systematisches Arbeiten
+2.2 Vernetztes Denken und Handeln
+3.1 Leistungsbereitschaft
+3.5 Lernfähigkeit
+3.6 Ökologisches Bewusstsein
+
+1
+
+1.4.1.3 Ergonomie
+
+Sie zählen ergonomische Grundsätze zur Raumausstattung und
+Einrichtung auf und schlagen Verbesserungen bei ergonomisch
+ungünstig eingerichteten Arbeitsplätzen vor.
+
+ergonomische Kriterien für Mobiliar (Tisch, Stuhl), Geräte (Bildschirm,
+Drucker/Kopierer) und Raumgestaltung (Licht, Anordnung Mobiliar und Geräte)
+
+2.1 Effizientes und systematisches Arbeiten
+2.2 Vernetztes Denken und Handeln
+3.1 Leistungsbereitschaft
+3.5 Lernfähigkeit
+3.6 Ökologisches Bewusstsein
+
+1
+
+1.4.1.4 Ordnungssysteme
+
+Sie beschreiben verschiedene Ordnungssysteme (z. B. alphabetisch,
+numerisch) und zeige deren Vor- und Nachteile auf.
+
+alphabetische, numerische, alphanumerische, geografische, sachlogische und
+chronologische Ordnungssysteme analoge und digitale Archivierungsmethoden
+
+2.1 Effizientes und systematisches Arbeiten
+2.2 Vernetztes Denken und Handeln
+3.1 Leistungsbereitschaft
+3.5 Lernfähigkeit
+3.6 Ökologisches Bewusstsein
+
+1
+
+1.4.1.5 Organisation
+
+Sie planen einen Anlass oder Arbeitsauftrag mit geeigneten
+Informationstechnologien. Sie nutzen dazu organisatorische (z. B.
+Checkliste) und elektronische Hilfsmittel.
+
+z. B. Organisation Mitarbeiterinformation, Weiterbildungsanlass mit Checklisten und
+Formularen
+
+2.1 Effizientes und systematisches Arbeiten
+2.2 Vernetztes Denken und Handeln
+3.1 Leistungsbereitschaft
+3.5 Lernfähigkeit
+3.6 Ökologisches Bewusstsein
+
+3
+
+1.4.10.1 Groupware
+
+Sie nutzen die Möglichkeiten einer modernen Groupware (z. B. Outlook)
+und dessen vielfältige Funktionen (z. B. Kalender, Kontakte, Aufgaben)
+für ihre administrativen Aufgaben und im Kundenkontakt.
+
+2.1 Effizientes und systematisches Arbeiten
+2.2 Vernetztes Denken und Handeln
+3.2 Kommunikationsfähigkeit
+3.5 Lernfähigkeit
+
+1
+
+1.4.10.2 Elektronische
+Nachrichten
+
+Sie erstellen, senden, beantworten und organisieren E-Mails. Dabei
+nutzen sie verschiedene Funktionen (z. B. Attachements einfügen,
+Prioritäten festlegen, die Lesebestätigung aktivieren, E-Mails
+weiterleiten).
+
+2.1 Effizientes und systematisches Arbeiten
+2.2 Vernetztes Denken und Handeln
+3.2 Kommunikationsfähigkeit
+3.5 Lernfähigkeit
+
+2
+
+2
+
+2
+
+2
+
+2
+
+2
+
+2
+
+IDAF / POU / Hinweise / Empfehlungen
+
+Seite 155
+
+Lehrplan
+Wirtschaftsmittelschule 2015
+
+Lerngebiete und
+Teilgebiete
+
+Fachliche Kompetenzen
+
+Unterrichtsinhalte / Konkretisierung
+
+IDAF / POU / Hinweise / Empfehlungen
+
+1
+
+1.4.10.4
+Informationstechnologien
+
+Sie nutzen die Möglichkeiten des Internets (z. B. Suchmaschinen, Wikis,
+Blogs, Foren) zielorientiert zur Informationsbeschaffung. Sie beschreiben
+die Funktionsweise von Suchsystemen und setzen geeignete
+Suchmethoden ein.
+
+2.1 Effizientes und systematisches Arbeiten
+2.2 Vernetztes Denken und Handeln
+3.2 Kommunikationsfähigkeit
+3.5 Lernfähigkeit
+
+2
+
+1.4.10.7 Entwicklungen im
+Informatikbereich
+
+Sie beschreiben aktuelle Trends aus dem Informatikbereich, welche die Aktuelle Themen
+Tätigkeit von Kaufleuten beeinflussen können. Sie beurteilen neue
+elektronische Technologien (z. B. Internettelefonie, E-Commerce,
+Podcast) und Formen (z. B. Web2.0, virtuelle Gemeinschaften) auf deren
+Nutzen und Grenzen für die berufliche Arbeit und das persönliche
+Lernen.
+
+2.1 Effizientes und systematisches Arbeiten
+2.2 Vernetztes Denken und Handeln
+3.2 Kommunikationsfähigkeit
+3.5 Lernfähigkeit
+
+1
+
+1.4.10.3 E-Mail-Konto
+
+Sie erstellen in einem E-Mail-Programm ein E-Mail-Konto und stellen den Umgang mit einem oder mehreren E-Mail-Konten
+Zugang zu einem Internet-Provider her.
+
+2.1 Effizientes und systematisches Arbeiten
+2.2 Vernetztes Denken und Handeln
+3.2 Kommunikationsfähigkeit
+3.5 Lernfähigkeit
+
+2
+
+2
+
+2
+
+Lernziel muss in 4. Semester wegen Profilwechsel ->
+Semesterangabe 4
+1
+
+1.4.10.5 Webbrowser
+
+2
+
+Sie erklären den Aufbau eines Webbrowsers und passen die wichtigsten
+Einstellungen (insbesondere die Sicherheitseinstellungen) den
+Bedürfnissen des Benutzers an.
+
+Lerngebiete und
+Teilgebiete
+
+Fachliche Kompetenzen
+
+2.1 Effizientes und systematisches Arbeiten
+2.2 Vernetztes Denken und Handeln
+3.2 Kommunikationsfähigkeit
+3.5 Lernfähigkeit
+
+Unterrichtsinhalte / Konkretisierung
+
+1
+
+1.4.10.6 Virenschutz
+
+Sie nennen Erscheinungsformen von Malware. Sie erklären den
+Malware (z. B. Viren), Phishing, SPAM
+Unterschied zwischen einem Virenprogramm und einer Firewall. Sie
+Unterscheidung Virenprogramm und Firewall
+können Dateien und E-Mails auf Viren überprüfen und diese beseitigen. Überprüfung Dateien/E-Mails auf Viren
+
+1
+
+1.4.10.5 Webbrowser
+
+Aufbau Webbrowser
+
+Arten von Browser (Chrome, Google, Firefox, Safari) Add-ons,
+Register/Fenster/Tabs
+
+2
+
+1
+
+1.4.10.5 Webbrowser
+
+Benutzereinstellungen
+
+Lesezeichen, Favoriten erstellen und verwalten (z. B. bei mehreren Geräten) Webseiten
+drucken und speichern
+
+2
+
+1
+
+1.4.10.5 Webbrowser
+
+Sicherheitseinstellungen
+
+In-Private-Browser, Cookies, Temporäre Dateien Vorsichtsmassnahmen
+beim Surfen
+
+2
+
+1
+
+Prüfung
+
+2
+
+2
+
+IDAF / POU / Hinweise / Empfehlungen
+
+2.1 Effizientes und systematisches Arbeiten
+2.2 Vernetztes Denken und Handeln
+3.2 Kommunikationsfähigkeit
+3.5 Lernfähigkeit
+
+Seite 156
+
+Lehrplan
+Wirtschaftsmittelschule 2015
+
+Lerngebiete und
+Teilgebiete
+
+2
+
+11
+
+Fachliche Kompetenzen
+
+Unterrichtsinhalte / Konkretisierung
+
+IDAF / POU / Hinweise / Empfehlungen
+
+1.4.2 Grundlagen der
+Informatik
+
+2
+
+1.4.2.1 Hardware
+
+Kaufleute erklären die Aufgaben wichtiger PC-Komponenten (Eingabe,
+Verarbeitungs- und Aus-gabegeräte) und zeigen die Besonderheiten und
+Unterschiede von Speichermedien auf.
+
+2.1 Effizientes und systematisches Arbeiten
+3.5 Lernfähigkeit
+
+2
+
+1.4.2.1 Hardware
+
+Computerarten, Ein-/Ausgabegeräte
+
+EVA-Prinzip (wichtige Ein-, Ausgabegeräte)
+Einteilung Computerarten und deren Einsatzgebiete
+
+1
+
+1.4.2.1 Hardware
+
+Verarbeitungsgeräte und Speichermedien
+
+analoge und digitale Daten
+Verarbeitungsgeräte/Zentraleinheit (Prozessor, interne Speicher)
+Messgrössen für Geräte (Speicher, Prozessor, Bildschirm, Drucker,
+Internetverbindungen)
+externe Speichermedien (Festplatten, CD/DVD/BD, USB-Stick, Memory Cards)
+
+1
+
+1.4.2.2 Softwarearten
+
+Sie beschreiben die Aufgaben und Funktion verschiedener Softwarearten Unterscheidung bzw. Aufgaben von Systemsoftware (Betriebssysteme) und
+(System- und Anwendersoftware).
+Anwendersoftware (Standardsoftware, Branchensoftware, Individualsoftware), aktuelle
+Beispiele nennen
+
+2.1 Effizientes und systematisches Arbeiten
+3.5 Lernfähigkeit
+
+1
+
+1.4.2.3 Systemtechnik
+
+Sie erklären die Vor- und Nachteile einer lokalen PC-Arbeitsstation und
+eines Netzwerkes.
+
+Netzwerke (z. B. LAN, WAN, WLAN), Begriff und Einsatzbereiche Server, Arbeitsstation
+
+2.1 Effizientes und systematisches Arbeiten
+3.5 Lernfähigkeit
+
+2
+
+1.4.2.7
+Datensicherheit/Datenschutz
+
+Sie nennen Ursachen für Datenverlust und -missbrauch. Zu jeder
+Ursache kennen Sie eine Handlungsmassnahme.
+Ich zeige die Bedeutung von Datensicherheit und Datenschutz auf.
+
+Datenschutz (Personenschutz, Datenschutzgesetz, Urheberrecht, geistiges Eigentum,
+Lizenzen), Malware (z. B. Viren), Phishing, SPAM
+Datensicherheit (Risiken und Massnahmen), Begriffe Sicherheitssoftware und Firewall,
+Grundsätze für sichere Passworte
+
+2.1 Effizientes und systematisches Arbeiten
+3.5 Lernfähigkeit
+
+1
+
+1.4.2.8 Internet
+
+Sie erklären den Aufbau des Internets. Sie nennen wichtige
+Internetdienste und beschreiben deren Nutzen, Chancen und Gefahren.
+
+Aufbau und Funktionsweise des Internets
+Beurteilung von Internetdiensten wie WWW, E-Mail, FTP, VoIP, Chat, Diskussionsforen
+
+2.1 Effizientes und systematisches Arbeiten
+3.5 Lernfähigkeit
+
+2
+
+1
+
+Prüfung
+
+2
+
+30
+
+1.4.3 Schriftliche
+
+2
+
+2
+
+2
+
+2
+2
+
+2
+
+2
+
+Kommunikation
+
+7
+
+1.4.3.1 Regelkonforme
+Dokumentendarstellung
+
+Sie stellen Schriftstücke übersichtlich, attraktiv und typographisch
+regelkonform dar, damit die Kernaussagen für die Adressaten rasch
+erfassbar sind. Dabei halten Sie sich an vorgegebene Normen.
+
+2
+
+1.4.3.1 Regelkonforme
+Dokumentendarstellung
+
+Schreibregeln
+
+2
+2
+
+2.2 Vernetztes Denken und Handeln
+2.3 Erfolgreiches Beraten und Verhandeln
+3.2 Kommunikationsfähigkeit
+3.5 Lernfähigkeit
+Schreibregeln korrekt anwenden (v. a. Divis-, Halbgeviert-, Geviertstriche, Abkürzungen,
+Zahlen und Einheiten)
+
+1.2.5.4 Verfassen von Arbeiten
+
+Seite 157
+
+Lehrplan
+Wirtschaftsmittelschule 2015
+
+Lerngebiete und
+Teilgebiete
+
+Fachliche Kompetenzen
+
+Unterrichtsinhalte / Konkretisierung
+
+IDAF / POU / Hinweise / Empfehlungen
+
+2
+
+2
+
+1.4.3.1 Regelkonforme
+Dokumentendarstellung
+
+Briefaufbau
+
+Aufbau und Darstellung von privaten und geschäftlichen Briefen
+
+2
+
+3
+
+1.4.3.1 Regelkonforme
+Dokumentendarstellung
+
+Briefregeln
+
+Geschäftsbriefe übersichtlich darstellen (Aufzählungen, Hervorhebungen, Zahlenkolonnen, 1.2.5.4 Verfassen von Arbeiten
+Abstände zwischen Briefelementen)
+
+8
+
+1.4.3.4 Bewerbungsschreiben
+
+Sie bewerben sich Erfolg versprechend um eine ausgeschriebene Stelle.
+Sie sind in der Lage, eine vollständige, übersichtliche und attraktive
+Bewerbungsmappe (u. a. mit Bewerbungsbrief und Personalienblatt) zu
+erstellen.
+Ich zeige auf, worauf ich bei einer elektronischen Bewerbung achten
+muss.
+
+2
+
+1.4.3.4 Bewerbungsschreiben
+
+Bewerbungsmappe
+
+2
+
+2.2 Vernetztes Denken und Handeln
+2.3 Erfolgreiches Beraten und Verhandeln
+3.2 Kommunikationsfähigkeit
+3.5 Lernfähigkeit
+
+Bewerbungsmappe (Inhalt, Aufbau Personalienblatt, Grundsätze)
+
+2
+
+1.4.3.4 Bewerbungsschreiben
+
+Bewerbungsbrief
+
+Stellenbewerbungsbrief
+
+2
+
+1.4.3.4 Bewerbungsschreiben
+
+Elektronische Bewerbung
+
+Elektronische Bewerbung (Vor/Nachteile, Grundsätze)
+
+2
+
+23
+
+1.4.4 Präsentation
+
+4
+
+1.4.4.1 Folien gestalten
+
+Master
+
+in der Masteransicht arbeiten (Folien-, Handzettel-, Notizenmaster)
+Kopf-/Fusszeilen einfügen (inkl. und ohne Titelfolien), Foliennummer, Datum und Uhrzeit,
+Platzhalter positionieren und formatieren
+
+1.5.2.4 Aufbauorganisation
+
+2
+
+1.4.4.1 Folien gestalten
+
+SmartArt
+
+SmartArts einfügen und bearbeiten (Typ bestimmen, Texte eintragen, Elemente einfügen
+oder löschen, Zeichen-, Absatz und Formformate)
+
+1.5.2.4 Aufbauorganisation
+
+3
+
+1.4.4.1 Folien gestalten
+
+Diagramme
+
+Diagramm einfügen und bearbeiten (Typ bestimmen, Wertebereich eingeben und ändern, 1.5.2.4 Aufbauorganisation
+Legende und Achsenbeschriftungen formatieren, Achse skalieren, Zeichen-, Absatz-,
+Formformate, Gitternetzlinien variabel anzeigen)
+
+0
+
+1.4.4.2 Präsentation erstellen und Kaufleute erstellen für ein geschäftliches Thema eine vollständige
+einrichten
+Präsentation. Sie achten auf eine übersichtliche, optisch ansprechende
+und auf die Zielgruppe abgestimmte Darstellung und wenden geeignete
+Animationstechniken an.
+
+3
+
+1.4.4.2 Präsentation erstellen und Gestaltungsregeln
+einrichten
+
+Regeln für die Präsentationsgestaltung kennen (Schriftarten- und -grössen,
+Ilustrationen, Platzierung, Textmenge, Titelfolie, Inhaltsfolie, Fusszeile, Animation)
+
+1.2.5.5 Präsentation
+
+4
+
+1.4.4.2 Präsentation erstellen und Animationen
+einrichten
+
+Folien und Objekte animieren (Folienübergang, Benutzerdefinierte Animation von
+Texten, Objekten, Diagrammen und Smartcards mit Eingangs-, Hervorhebungs- und
+Ausgangseffekten sowie weitere Effekten wie Interaktionspfade und Trigger)
+
+1.2.5.5 Präsentation
+
+3
+
+3
+
+3
+
+1.5.2.5 Personalwesen
+1.5.3.6 Verträge auf Arbeitsleistung
+1.3.3.4 Texte verfassen
+LI: Bewerbungsschreiben und CV
+
+3
+
+3
+
+1.5.2.5 Personalwesen
+1.5.3.6 Verträge auf Arbeitsleistung
+1.3.3.4 Texte verfassen
+LI: Bewerbungsschreiben und CV
+
+3
+
+3
+
+1.5.2.5 Personalwesen
+1.5.3.6 Verträge auf Arbeitsleistung
+1.3.3.4 Texte verfassen
+LI: Bewerbungsschreiben und CV
+
+3
+
+3
+
+1.2.5.4 Verfassen von Arbeiten
+
+2.3 Erfolgreiches Beraten und Verhandeln
+2.4 Wirksames Präsentieren
+3.2 Kommunikationsfähigkeit
+3.5 Lernfähigkeit
+
+Seite 158
+
+Lehrplan
+Wirtschaftsmittelschule 2015
+
+Lerngebiete und
+Teilgebiete
+
+4
+
+1.4.4.2 Präsentation erstellen und Präsentation durchführen
+einrichten
+
+3
+
+2 Prüfungen
+
+16
+
+1.4.6 Textgestaltung
+
+Kaufleute setzen die Textverarbeitung ein, um Geschäftsdokumente
+(Dokumentvorlagen für Briefe, Bestellungen, Protokolle, Aktennotizen),
+Seriendokumente (z. B. Briefe, Etiketten) und Formulare effizient und
+korrekt zu erstellen.
+Dabei entsprechen die Ergebnisse den typographischen und grafischen
+Grundsätzen.
+
+2
+
+1.4.6.2 Dokumente
+
+Dokumentvorlagen
+
+3
+3
+
+3
+
+3
+
+Fachliche Kompetenzen
+
+Lerngebiete und
+Teilgebiete
+
+3
+
+Unterrichtsinhalte / Konkretisierung
+
+IDAF / POU / Hinweise / Empfehlungen
+
+Präsentation vorführen (Automatisch wiederholen, Folien ausblenden,
+Zielgruppenorientierte Präsentation)
+Präsentation drucken (Folienauswahl, Handzettel)
+
+1.2.5.5 Präsentation
+
+2.1 Effizientes und systematisches Arbeiten
+2.2 Vernetztes Denken und Handeln
+3.5 Lernfähigkeit
+
+Dokumentvorlagen erstellen, ändern und verwalten
+
+Fachliche Kompetenzen
+
+1.2.4.2 Struktur von Texten
+
+Unterrichtsinhalte / Konkretisierung
+
+IDAF / POU / Hinweise / Empfehlungen
+
+1
+3
+
+1.4.6.2 Dokumente
+1.4.6.2 Dokumente
+
+Aktennotizen und Protokolle
+Seriendruck
+
+Protokollarten, Aktennotizen und Protokolle inhaltlich vollständig korrekt darstellen
+Seriendrucktyp wählen (z. B. Briefe, Etiketten, Verzeichnis), Seriendruckdokument in
+normales Word-Dokument umwandeln, vorhandene Empfängerliste (Datenquelle)
+zuordnen, neue Liste eingeben (mit Standardfeldern und individualisierten Feldern),
+Seriendruckfelder einfügen, Grusszeile (variable Anrede) einfügen, Regeln definieren (z.
+B. Wenn… Dann… Sonst…), Ausgabe in neues Dokument («Einzelne Dokumente
+bearbeiten…»)
+
+3
+
+4
+
+1.4.6.2 Dokumente
+
+Formulare
+
+Steuerelemente
+für
+Formulare
+Bearbeitungseinschränkungen definieren
+
+3
+
+3
+
+1.4.6.3 Projektarbeiten
+
+Abschnittsformatierung mit variablen Kopf-/Fusszeilen
+
+Kopf-/Fusszeilen und Seitenzahlen bei Dokumenten mit mehreren Abschnitten 1.2.5.4 Verfassen von Arbeiten
+(Verknüpfungen), erste Seite anders, unterschiedliche gerade ungeraden Seiten
+
+3
+
+1.4.6.3 Projektarbeiten
+
+Verzeichnisse
+
+Inhaltsverzeichnis einfügen und formatieren, Optionen definieren (Anzahl Ebenen,
+1.2.5.4 Verfassen von Arbeiten
+Füllzeichen), Beschriftungen und Abbildungsverzeichnis einfügen, Indexeinträge festlegen
+und Index einfügen
+
+10
+
+1.4.6.4 Vernetzte Anwendung
+
+Sie lösen mit ihren Kenntnissen der Korrespondenz, der
+Bürokommunikation und Standardprogrammen vernetzte kaufmännische
+Aufgaben (z. B. Organisation eines Anlasses).
+Sie sind in der Lage, Textelemente, Bilder, Tabellen und Diagramme in
+Schriftstücken oder Präsentationen sinnvoll zu kombinieren und
+Informationen (Text, Bild) aus dem Internet zu integrieren.
+Dabei beachten sie bei der Lösung die Aspekte inhaltliche Vollständigkeit
+und Richtigkeit sowie das Einhalten der Gestaltungsgrundsätze und
+Zeitvorgaben.
+
+3
+
+3
+
+3
+
+einfügen,
+
+Formatierungs-
+
+1.2.4.2 Struktur von Texten
+1.2.4.2 Struktur von Texten
+
+oder 1.2.4.2 Struktur von Texten
+
+2.1 Effizientes und systematisches Arbeiten
+2.2 Vernetztes Denken und Handeln
+3.5 Lernfähigkeit
+
+Seite 159
+
+Lehrplan
+Wirtschaftsmittelschule 2015
+3
+
+2
+
+1.4.6.4 Vernetzte Anwendung
+
+Illustrationen
+
+Illustrationen (grafische Elemente, Zeichnungsobjekte) und Textfelder einfügen und
+formatieren, Position und Zeilenumbruch, Ausrichten, Drehen, Zuschneiden
+
+Weitere Vernetzung erfolgt in den V&V-Modulen
+
+3
+3
+
+1
+1
+
+1.4.6.4 Vernetzte Anwendung
+1.4.6.4 Vernetzte Anwendung
+
+Elemente mehrseitiger Schriftstücke
+Objekte einfügen
+
+z. B. Fuss-/Endnoten, Textmarken, Hyperlinks und Querverweise
+Objekte aus anderen (Office-) Anwendungen verknüpft (dynamisch) oder eingebettet
+(statisch) einfügen
+
+Weitere Vernetzung erfolgt in den V&V-Modulen
+Weitere Vernetzung erfolgt in den V&V-Modulen
+
+3
+3
+
+1
+1
+
+1.4.6.4 Vernetzte Anwendung
+1.4.6.4 Vernetzte Anwendung
+
+Gestaltungsregeln
+Dokumente vorbereiten und drucken
+
+Gestaltungsregeln für Flugblätter und längere Dokumente (auch für SA und IDPA)
+Dokument als abgeschlossen kennzeichnen, Dokumenteigenschaften eintragen,
+Dokument als PDF speichern, Dokument drucken
+
+Weitere Vernetzung erfolgt in den V&V-Modulen
+Weitere Vernetzung erfolgt in den V&V-Modulen
+
+3
+
+1
+
+1.4.6.4 Vernetzte Anwendung
+
+Dokument überprüfen
+
+Rechtschreibprüfung, Thesaurus, Wörter zählen, Kommentar einfügen, Änderungen
+nachverfolgen
+
+Weitere Vernetzung erfolgt in den V&V-Modulen
+
+3
+
+3
+
+2 Prüfungen
+
+33
+
+1.4.5 Tabellenkalkulation
+
+4
+
+Kaufleute erledigen anspruchsvolle Berechnungen, indem sie
+Funktionen mit und ohne Formelassistenten anwende (mindestens die
+Funktionen Anzahl, Anzahl2, Min, Max, Mittelwert, Rang, Runden,
+Summe, Summewenn, SVerweis, Teilergebnis, WennDann,
+Zählenwenn).
+
+Lerngebiete und
+Teilgebiete
+
+1
+
+1.4.5.1 Tabellen erstellen
+
+Fachliche Kompetenzen
+
+Seitenlayout
+
+2.1 Effizientes und systematisches Arbeiten
+3.5 Lernfähigkeit
+
+Unterrichtsinhalte / Konkretisierung
+
+Papierformat wählen, Seitenränder festlegen, Gitternetzlinien für Ausdruck ein- oder
+ausblenden, Skalierung des auszudruckenden Bereichs, Druckbereich definieren
+
+1.2.2.2 Textzusammenfassung
+1.2.2.4 Erfassen von Bildinhalten
+1.5.1.2 Buchhaltung des Warenhandelsbetriebs
+1.5.1.4 Fremdwährungen
+1.5.1.5 Mehrwertsteuer
+1.5.1.7 Lohnabrechnung
+
+4
+
+1
+
+1.4.5.1 Tabellen erstellen
+
+Kopf- und Fusszeilen
+
+benutzerdefinierte Kopf- und Fusszeilen einfügen. löschen und formatieren, Felder
+einfügen: Datum, Dateiname etc., Bilddatei, einfügen und formatieren
+
+1.2.2.2 Textzusammenfassung
+1.2.2.4 Erfassen von Bildinhalten
+1.5.1.2 Buchhaltung des Warenhandelsbetriebs
+1.5.1.4 Fremdwährungen
+1.5.1.5 Mehrwertsteuer
+1.5.1.7 Lohnabrechnung
+
+4
+
+1
+
+4
+
+IDAF / POU / Hinweise / Empfehlungen
+
+1.4.5.1 Tabellen erstellen
+
+Seitenumbruch, Widerholungszeilen
+
+manuelle Seitenumbrüche einfügen und löschen, Seitenumbrüche in
+Seitenumbruchvorschau anpassen, Wiederholungszeilen und -spalten definieren
+
+1.2.2.2 Textzusammenfassung
+1.2.2.4 Erfassen von Bildinhalten
+1.5.1.2 Buchhaltung des Warenhandelsbetriebs
+1.5.1.4 Fremdwährungen
+1.5.1.5 Mehrwertsteuer
+1.5.1.7 Lohnabrechnung
+
+Seite 160
+
+Lehrplan
+Wirtschaftsmittelschule 2015
+1
+
+1.4.5.2 Grundoperationen
+
+Dreisatz
+
+kaufmännische Dreisatzberechnungen
+
+1.5.1.2 Buchhaltung des Warenhandelsbetriebs
+1.5.1.4 Fremdwährungen
+1.5.1.5 Mehrwertsteuer
+1.5.1.7 Lohnabrechnung
+1.5.1.9 Rückstellungen / zeitliche Abgrenzung
+1.5.1.10 Verrechnungssteuer
+
+1
+
+1.4.5.2 Grundoperationen
+
+Prozentrechnen
+
+Prozentrechnen, Varianten und Anwendungsmöglichkeiten
+
+1.5.1.2 Buchhaltung des Warenhandelsbetriebs
+1.5.1.4 Fremdwährungen
+1.5.1.5 Mehrwertsteuer
+1.5.1.7 Lohnabrechnung
+1.5.1.9 Rückstellungen / zeitliche Abgrenzung
+1.5.1.10 Verrechnungssteuer
+
+2
+
+1.4.5.2 Grundoperationen
+
+Verknüpfungen, Bezüge
+
+Verknüpfungen, Rechnen mit Zellbezügen (relative, gemischte und absolute Bezüge)
+
+1.5.1.2 Buchhaltung des Warenhandelsbetriebs
+1.5.1.4 Fremdwährungen
+1.5.1.5 Mehrwertsteuer
+1.5.1.7 Lohnabrechnung
+1.5.1.9 Rückstellungen / zeitliche Abgrenzung
+1.5.1.10 Verrechnungssteuer
+
+4
+
+4
+
+4
+
+Lerngebiete und
+Teilgebiete
+
+Fachliche Kompetenzen
+
+1.4.5.2 Grundoperationen
+
+Zeitberechnungen
+
+Datums- und Zeitfunktionen (Heute, Jetzt, Datedif, Brteiljahre), einfache Berechnungen
+mit Zeitangaben ("Datum" + Tage, "Zeit" + Stunden, Zeitspanne zwischen zwei Daten
+oder Uhrzeiten)
+
+1.5.1.2 Buchhaltung des Warenhandelsbetriebs
+1.5.1.4 Fremdwährungen
+1.5.1.5 Mehrwertsteuer
+1.5.1.7 Lohnabrechnung
+1.5.1.9 Rückstellungen / zeitliche Abgrenzung
+1.5.1.10 Verrechnungssteuer
+
+2
+
+1.4.5.3 Berechnungen
+
+Formelassistenten, Vergleichsoperatoren
+
+Formelassistenten, Vergleichsoperatoren (=,>,<,>=;<>)
+
+1.5.1.14 Analyse der Bilanz und Erfolgsrechnung
+1.5.1.15 Break-Even-Analyse / Deckungsbeiträge
+
+6
+
+1.4.5.3 Berechnungen
+
+Funktionen
+
+mindestens die Funktionen (Anzahl, Anzahl2, Min, Max, Mittelwert, Rang, Runden
+(Fünferrundung etc.), Summe, Summewenn, Sverweis, Teilergebnis, WennDann,
+Zählenwenn), inkl. einfache Verschachtelungen
+
+1.5.1.14 Analyse der Bilanz und Erfolgsrechnung
+1.5.1.15 Break-Even-Analyse / Deckungsbeiträge
+
+3
+
+1.4.5.3 Berechnungen
+
+Verschachtelungen
+
+Einfache Verschachtelungen (z. B. Runden-Wenn, Wenn-Wenn, Wenn-Und)
+
+1.5.1.14 Analyse der Bilanz und Erfolgsrechnung
+1.5.1.15 Break-Even-Analyse / Deckungsbeiträge
+
+0
+
+1.4.5.4 Daten auswerten
+
+Sie werten Daten mit geeigneten Methoden aus (Sortieren, Filtern,
+Gruppieren) und stellen die Ergebnisse in Diagrammen grafisch
+übersichtlich dar.
+
+3
+
+1.4.5.4 Daten auswerten
+
+Datenbank, Datenlisten
+
+4
+4
+
+4
+
+2.1 Effizientes und systematisches Arbeiten
+3.5 Lernfähigkeit
+Datenlisten sortieren, filtern mit Autofilter (mehrere Autofilter gleichzeitig,
+benutzerdefinierte Autofilter, Autofilter löschen)
+
+4
+
+1.5.1.14 Analyse der Bilanz und Erfolgsrechnung
+1.5.1.15 Break-Even-Analyse / Deckungsbeiträge
+1.2.2.2 Textzusammenfassung
+1.2.2.4 Erfassen von Bildinhalten
+
+3
+4
+
+IDAF / POU / Hinweise / Empfehlungen
+
+3
+4
+
+4
+
+Unterrichtsinhalte / Konkretisierung
+
+1.4.5.4 Daten auswerten
+
+Diagramm
+
+Diagramm erstellen (Säulendiagramm, Liniendiagramm, Kreis/Kuchendiagramm,
+Balkendiagramm, Punktdiagramm), Diagramm formatieren, Diagrammfläche,
+Zeichnungsfläche, Legende, Grössen- und Rubrikenachse, Gitternetzlinien)
+
+1.5.1.14 Analyse der Bilanz und Erfolgsrechnung
+1.5.1.15 Break-Even-Analyse / Deckungsbeiträge
+1.2.2.2 Textzusammenfassung
+1.2.2.4 Erfassen von Bildinhalten
+
+Seite 161
+
+Lehrplan
+Wirtschaftsmittelschule 2015
+1
+
+1.4.5.4 Daten auswerten
+
+Bedingte Formatierung
+
+bedingte Formatierung mit Regeln, Datenbalken, Farbskalen und Symbolsätzen
+
+4
+
+4
+
+1.2.2.2 Textzusammenfassung
+1.2.2.4 Erfassen von Bildinhalten
+5
+
+3 Prüfungen
+
+14
+
+1.4.3 Schriftliche
+Kommunikation
+
+5
+
+Kaufleute verfassen folgende Schriftstücke anschaulich, kunden- und
+zielorientiert und in einer modernen Geschäftssprache:
+• Anfragen
+• Waren- oder Dienstleistungsangebot
+• Gegenangebot
+• Einladung
+• Fax-Mitteilung, E-Mail-Mitteilung
+• Gesprächsnotiz, Telefonnotiz, Aktennotiz
+
+Lerngebiete und
+Teilgebiete
+
+1
+
+5
+
+1.5.1.14 Analyse der Bilanz und Erfolgsrechnung
+1.5.1.15 Break-Even-Analyse / Deckungsbeiträge
+
+1.4.3.2 Gängiger
+Geschäftsverkehr
+
+Fachliche Kompetenzen
+
+Einführung
+
+2.2 Vernetztes Denken und Handeln
+2.3 Erfolgreiches Beraten und Verhandeln
+3.2 Kommunikationsfähigkeit
+3.5 Lernfähigkeit
+
+Unterrichtsinhalte / Konkretisierung
+
+Einführung in die Korrespondenz (Darstellung, Aufbau eines Geschäftbriefs/Inhalt:
+Kontakt- bzw. Anknüpfungsbotschaft, Kernbotschaft, Fortsetzungs- bzw.
+Schlussbotschaft)
+
+IDAF / POU / Hinweise / Empfehlungen
+
+1.2.1.1 Wortarten
+1.2.1.2 Rechtschreibung
+1.2.1.3 Satzlehre
+1.2.1.4 Zeichensetzung
+1.2.1.5 Einsatz geeigneter Hilfsmittel
+1.2.1.6 Sprachlicher Ausdruck
+1.2.1.7 Stilschichten
+1.2.2.3 Wiedergabe mündlicher Aussagen
+1.2.4.3 Textredaktion
+1.5.3.3 Entstehung Obligation
+1.5.3.4 Allgemeine Vertragslehre
+1.5.3.5 Kaufvertrag
+1.5.3.6 Verträge auf Arbeitsleistung
+1.5.3.7 Mietvertrag
+1.5.3.8 Zwangsvollstreckung
+
+Seite 162
+
+Lehrplan
+Wirtschaftsmittelschule 2015
+
+Lerngebiete und
+Teilgebiete
+
+1
+
+1.4.3.2 Gängiger
+Geschäftsverkehr
+
+Fachliche Kompetenzen
+
+Stilregeln
+
+Unterrichtsinhalte / Konkretisierung
+
+Regeln für einen zeitgemässen Korrespondenzstil (Bedeutung des Briefes, Elemente
+eines guten Briefes: moderne Briefsprache, kaufmännische Korrrespondenz, Sprache-,
+Ton- und Stilregeln: Sach- und Wirkungsstil)
+
+5
+
+IDAF / POU / Hinweise / Empfehlungen
+
+1.2.1.1 Wortarten
+1.2.1.2 Rechtschreibung
+1.2.1.3 Satzlehre
+1.2.1.4 Zeichensetzung
+1.2.1.5 Einsatz geeigneter Hilfsmittel
+1.2.1.6 Sprachlicher Ausdruck
+1.2.1.7 Stilschichten
+1.2.2.3 Wiedergabe mündlicher Aussagen
+1.2.4.3 Textredaktion
+1.5.3.3 Entstehung Obligation
+1.5.3.4 Allgemeine Vertragslehre
+1.5.3.5 Kaufvertrag
+1.5.3.6 Verträge auf Arbeitsleistung
+1.5.3.7 Mietvertrag
+1.5.3.8 Zwangsvollstreckung
+
+1
+
+1.4.3.2 Gängiger
+Geschäftsverkehr
+
+Anfrage
+
+bestimmte und unbestimmte Anfrage
+
+5
+
+1.2.1.1 Wortarten
+1.2.1.2 Rechtschreibung
+1.2.1.3 Satzlehre
+1.2.1.4 Zeichensetzung
+1.2.1.5 Einsatz geeigneter Hilfsmittel
+1.2.1.6 Sprachlicher Ausdruck
+1.2.1.7 Stilschichten
+1.2.2.3 Wiedergabe mündlicher Aussagen
+1.2.4.3 Textredaktion
+1.5.3.3 Entstehung Obligation
+1.5.3.4 Allgemeine Vertragslehre
+1.5.3.5 Kaufvertrag
+1.5.3.6 Verträge auf Arbeitsleistung
+1.5.3.7 Mietvertrag
+1.5.3.8 Zwangsvollstreckung
+
+1
+
+5
+
+1.4.3.2 Gängiger
+Geschäftsverkehr
+
+Angebot
+
+verbindliches- und unverbindliches Angebot, Gegenangebot
+
+1.2.1.1 Wortarten
+1.2.1.2 Rechtschreibung
+1.2.1.3 Satzlehre
+1.2.1.4 Zeichensetzung
+1.2.1.5 Einsatz geeigneter Hilfsmittel
+1.2.1.6 Sprachlicher Ausdruck
+1.2.1.7 Stilschichten
+1.2.2.3 Wiedergabe mündlicher Aussagen
+1.2.4.3 Textredaktion
+1.5.3.3 Entstehung Obligation
+1.5.3.4 Allgemeine Vertragslehre
+1.5.3.5 Kaufvertrag
+1.5.3.6 Verträge auf Arbeitsleistung
+1.5.3.7 Mietvertrag
+1.5.3.8 Zwangsvollstreckung
+
+Seite 163
+
+Lehrplan
+Wirtschaftsmittelschule 2015
+
+Lerngebiete und
+Teilgebiete
+
+1
+
+1.4.3.2 Gängiger
+Geschäftsverkehr
+
+Fachliche Kompetenzen
+
+Einladungen
+
+Unterrichtsinhalte / Konkretisierung
+
+Einladungen (privat, geschäftlich, intern, extern)
+
+5
+
+IDAF / POU / Hinweise / Empfehlungen
+
+1.2.1.1 Wortarten
+1.2.1.2 Rechtschreibung
+1.2.1.3 Satzlehre
+1.2.1.4 Zeichensetzung
+1.2.1.5 Einsatz geeigneter Hilfsmittel
+1.2.1.6 Sprachlicher Ausdruck
+1.2.1.7 Stilschichten
+1.2.2.3 Wiedergabe mündlicher Aussagen
+1.2.4.3 Textredaktion
+1.5.3.3 Entstehung Obligation
+1.5.3.4 Allgemeine Vertragslehre
+1.5.3.5 Kaufvertrag
+1.5.3.6 Verträge auf Arbeitsleistung
+1.5.3.7 Mietvertrag
+1.5.3.8 Zwangsvollstreckung
+
+2
+
+1.4.3.2 Gängiger
+Geschäftsverkehr
+
+Fax/E-Mail
+
+Fax- und E-Mail (Aufbau, Netiquette)
+
+5
+
+1.2.1.1 Wortarten
+1.2.1.2 Rechtschreibung
+1.2.1.3 Satzlehre
+1.2.1.4 Zeichensetzung
+1.2.1.5 Einsatz geeigneter Hilfsmittel
+1.2.1.6 Sprachlicher Ausdruck
+1.2.1.7 Stilschichten
+1.2.2.3 Wiedergabe mündlicher Aussagen
+1.2.4.3 Textredaktion
+1.5.3.3 Entstehung Obligation
+1.5.3.4 Allgemeine Vertragslehre
+1.5.3.5 Kaufvertrag
+1.5.3.6 Verträge auf Arbeitsleistung
+1.5.3.7 Mietvertrag
+1.5.3.8 Zwangsvollstreckung
+
+1
+
+5
+
+1.4.3.2 Gängiger
+Geschäftsverkehr
+
+Notizen
+
+Gesprächs-, Telefon-, Aktennotizen
+
+1.2.1.1 Wortarten
+1.2.1.2 Rechtschreibung
+1.2.1.3 Satzlehre
+1.2.1.4 Zeichensetzung
+1.2.1.5 Einsatz geeigneter Hilfsmittel
+1.2.1.6 Sprachlicher Ausdruck
+1.2.1.7 Stilschichten
+1.2.2.3 Wiedergabe mündlicher Aussagen
+1.2.4.3 Textredaktion
+1.5.3.3 Entstehung Obligation
+1.5.3.4 Allgemeine Vertragslehre
+1.5.3.5 Kaufvertrag
+1.5.3.6 Verträge auf Arbeitsleistung
+1.5.3.7 Mietvertrag
+1.5.3.8 Zwangsvollstreckung
+
+Seite 164
+
+Lehrplan
+Wirtschaftsmittelschule 2015
+
+Lerngebiete und
+Teilgebiete
+
+Fachliche Kompetenzen
+
+Unterrichtsinhalte / Konkretisierung
+
+0
+
+1.4.3.3 Beanstandungen
+
+Kaufleute verfassen und beantworte Liefer- und Zahlungsmahnungen,
+Beanstandungen, Mängelrügen, Beschwerden sowie Einsprachen.
+Dabei achten sie auf einen kundengerechten Stil sowie auf inhaltliche
+Vollständigkeit und formelle Richtigkeit. Sie berücksichtigen dabei die
+rechtlichen Anforderungen.
+
+1
+
+1.4.3.3 Beanstandungen
+
+Liefermahnung
+
+Liefermahnungen (Fix- und Mahngeschäft) inkl. Antwort
+
+1.5.3.3 Entstehung Obligation
+1.5.3.4 Allgemeine Vertragslehre
+1.5.3.5 Kaufvertrag
+1.5.3.6 Verträge auf Arbeitsleistung
+1.5.3.7 Mietvertrag
+1.5.3.8 Zwangsvollstreckung
+
+1
+
+1.4.3.3 Beanstandungen
+
+Mängelrüge
+
+Mängelrügen inkl. Antwort
+
+1.5.3.3 Entstehung Obligation
+1.5.3.4 Allgemeine Vertragslehre
+1.5.3.5 Kaufvertrag
+1.5.3.6 Verträge auf Arbeitsleistung
+1.5.3.7 Mietvertrag
+1.5.3.8 Zwangsvollstreckung
+
+1
+
+1.4.3.3 Beanstandungen
+
+Zahlungsmahnung
+
+Zahlungsmahnungen
+
+1.5.3.3 Entstehung Obligation
+1.5.3.4 Allgemeine Vertragslehre
+1.5.3.5 Kaufvertrag
+1.5.3.6 Verträge auf Arbeitsleistung
+1.5.3.7 Mietvertrag
+1.5.3.8 Zwangsvollstreckung
+
+1
+
+1.4.3.3 Beanstandungen
+
+Rekurse und Einsprachen
+
+Rekurse und Einsprachen
+
+1.5.3.3 Entstehung Obligation
+1.5.3.4 Allgemeine Vertragslehre
+1.5.3.5 Kaufvertrag
+1.5.3.6 Verträge auf Arbeitsleistung
+1.5.3.7 Mietvertrag
+1.5.3.8 Zwangsvollstreckung
+
+2
+
+2 Prüfungen
+
+27
+
+1.4.9
+
+5
+
+2.2 Vernetztes Denken und Handeln
+2.3 Erfolgreiches Beraten und Verhandeln
+3.2 Kommunikationsfähigkeit
+3.5 Lernfähigkeit
+
+5
+
+5
+
+5
+
+5
+
+5
+
+IDAF / POU / Hinweise / Empfehlungen
+
+5
+
+Automatisierungsmöglichkeiten
+im Bürobereich
+
+5
+
+4
+
+1.4.9.4 Verknüpfung von Daten Kaufleute verknüpfen Daten innerhalb von Dokumenten (z. B.
+Querverweise, Textmarken
+und Dateien
+Querverweis) und Dateien untereinander (z. B. OLE-Prinzip, Hyperlinks).
+
+5
+
+2
+
+1.4.9.4 Verknüpfung von Daten Datenverknüpfungen in Dokumenten
+und Dateien
+
+5
+
+2
+
+1.4.9.4 Verknüpfung von Daten Datenverknüpfungen zwischen Dateien
+und Dateien
+
+5
+
+5
+
+1.4.9.5 Teamfunktionen
+
+Sie wenden geeignete Instrumente an, um Dokumente im Team zu
+erstellen und zu überarbeiten (z. B. Überarbeitungsmodus,
+Kommentarfunktion, Dokumentvergleich).
+
+2.1 Effizientes und systematisches Arbeiten
+2.2 Vernetztes Denken und Handeln
+3.5 Lernfähigkeit
+
+Hyperlinks, Einfügeoptionen in den Officeprogrammen, Daten einbetten und aktualisieren
+
+2.1 Effizientes und systematisches Arbeiten
+2.2 Vernetztes Denken und Handeln
+3.5 Lernfähigkeit
+
+Seite 165
+
+Lehrplan
+Wirtschaftsmittelschule 2015
+
+Lerngebiete und
+Teilgebiete
+
+Fachliche Kompetenzen
+
+Unterrichtsinhalte / Konkretisierung
+
+5
+
+2
+
+1.4.9.5 Teamfunktionen
+
+Überarbeitungsmodus und Kommentarfunktion
+
+Änderungen nachverfolgen, annehmen, ablehnen
+Optionen zum Nachverfolgen von Fenstern
+Überarbeitungsbereich einstellen
+
+5
+
+1
+
+1.4.9.5 Teamfunktionen
+
+Dokumente miteinander vergleichen
+
+Vergleichen und Kombinieren von Dokumenten
+
+5
+
+2
+
+1.4.9.5 Teamfunktionen
+
+Dokumente gemeinsam bearbeiten
+
+Gemeinsame Bearbeitung von Dokumenten in Office-Produkten
+Funktionsweise von Tools wie z. B. Dropbox, Windows Live Skydrive oder Sharepoint
+
+5
+
+3
+
+1.4.9.3 Suchen und Ersetzen
+
+Sie verwenden verschiedene Möglichkeiten von Suchbefehlen (inkl.
+erweiterte Suchfunktion).
+
+5
+
+2
+
+1.4.9.3 Suchen und Ersetzen
+
+Erweiterte Suchfunktionen in Word
+
+Suchfunktionen mit Formaten und Sonderformaten
+
+5
+
+1
+
+1.4.9.3 Suchen und Ersetzen
+
+Suchfunktionen in Excel und PowerPoint
+
+In Excel in Zeilen und Spalten suchen
+
+5
+
+3
+
+2 Prüfungen
+
+6
+
+16
+
+1.4.8 Gestaltung von Bildern
+
+4
+
+1.4.8.1
+Bildbearbeitungsprogramm
+
+Kaufleute kennen die wichtigsten Grundlagen der Bildgestaltung. In
+einem gängigen Bildbearbeitungsprogramm kennen sie die
+grundlegenden Funktionen (z. B. Werkzeuge, Dateiformate, Steuerung
+der Bildqualität). Sie unterscheiden Dateitypen der Grafiken und nennen
+deren Vor- und Nachteile.
+
+6
+
+1
+
+1.4.8.1
+Bildbearbeitungsprogramm
+
+Dateitypen bei Grafiken (Unterscheidung, Anwendungsmöglichkeit)
+
+Dateiformate (.jpg, .png, .bmp, .raw, .tif, . wmf)
+
+6
+
+1
+
+1.4.8.1
+Bildbearbeitungsprogramm
+
+Funktion von Bildbearbeitungs- und Bildverwaltungsprogrammen
+
+Bildbearbeitung (Bsp. Photoshop, Gimp, Artweaver)
+
+6
+
+5
+
+1.4.8.2 Gestaltung von Bildern
+
+Sie erzeugen, speichern und gestalten Bilder und verwenden diese in
+verschiedenen Programmen.
+
+6
+
+4
+
+1.4.8.2 Gestaltung von Bildern
+
+Bilder gestalten
+
+6
+
+1
+
+1.4.8.3 Nutzungsrechte
+
+Sie kennen die wichtigsten Regeln zu den Nutzungsrechten von Bildern
+(Urheberrecht).
+
+6
+
+12
+
+Prfüungsvorbereitung
+
+6
+
+1
+
+Prüfung
+
+6
+
+IDAF / POU / Hinweise / Empfehlungen
+
+2.1 Effizientes und systematisches Arbeiten
+2.2 Vernetztes Denken und Handeln
+3.5 Lernfähigkeit
+
+2.1 Effizientes und systematisches Arbeiten
+3.5 Lernfähigkeit
+
+2.1 Effizientes und systematisches Arbeiten
+3.5 Lernfähigkeit
+Ebenenprinzip, Auswahlfunktionen, Filter, Korrekturfunktionen
+
+1.2.2.4 Erfassen von Bildinhalten
+2.1 Effizientes und systematisches Arbeiten
+3.5 Lernfähigkeit
+
+Seite 166
+
+Lehrplan
+Wirtschaftsmittelschule 2015
+
+Fach Projekte Vertiefen & Vernetzen
+1. Allgemein
+
+Grundlagen
+
+- Bildungsplan Kauffrau / Kaufmann EFZ für die schulisch organisierte Grundbildung vom 21.11.2014 (BiPla Kauffrau /
+Kaufmann SOG)
+- Ausführungsbestimmungen SKKAB
+1.
+
+Lektionenverteilung
+Verantwortung
+
+Sem.
+
+2.
+
+Sem.
+
+3.
+
+Sem.
+
+4.
+
+Sem.
+
+2
+
+2
+
+Deutsch
+
+IKA
+
+5.
+
+Sem.
+
+6.
+
+Sem.
+
+2. Allgemeine Bildungsziele
+Die Arbeitswelt verlangt ein verstärktes prozessorientiertes und bereichsübergreifendes Denken und Handeln. Deshalb sollen Methoden-, Sozial- und
+Selbstkompetenzen (wie effizientes und systematisches Arbeiten, vernetztes Denken und Handeln, wirksames Präsentieren, Lernfähigkeit etc.) während der
+Grundbildung gefördert werden. Dazu eignet sich insbesondere das Lerngefäss Vertiefen und Vernetzen (V&V).
+Der interdisziplinär angelegte und projektorientierte Unterricht befähigt die Lernenden, möglichst selbständig auf ein definiertes Projektziel hinzuarbeiten,
+methodisch und zielorientiert vorzugehen sowie die gewonnenen Ergebnisse in geeigneter Form zu präsentieren. Die verschiedenen Arbeiten und Aufträge zu
+problemorientierten Themen aus den Fachbereichen fördern die Fähigkeiten, Problemsituationen zu analysieren, eine Auswahl aus einem grösseren
+Themengebiet zu treffen, den Arbeitsprozess zu planen, vorhandene Ressourcen (z.B. Material und Infrastruktur) sinnvoll zu nutzen, verschiedene
+Arbeitsmethoden und Lösungsstrategien anzuwenden, den eigenen Arbeitsprozess zu reflektieren, die Ergebnisse kritisch zu überprüfen und adäquat zu
+präsentieren. Dabei soll sowohl auf die Selbständigkeit als auch auf die Zusammenarbeit besonders geachtet werden.
+
+3. Überfachliche Kompetenzen
+Die Lernenden werden in den folgenden überfachlichen Kompetenzen besonders gefördert:
+
+
+Effizientes und systematisches Arbeiten: Informationsquellen aufgabenbezogen auswählen und bewerten; Informationen zielgerichtet beschaffen; Arbeiten und Projekte
+planen; vorhandene Ressourcen nutzen; geeignete methodische Vorgehensweisen anwenden; Prioritäten setzen und situationsgerechte Entscheidungen treffen; Arbeiten
+zielorientiert ausführen; Arbeitsprozess kontrollieren und dokumentieren; Arbeitsprozess reflektieren, um Leistungen und Verhalten zu optimieren
+
+
+
+Vernetztes Denken und Handeln: Tätigkeiten in Zusammenhang mit anderen schulischen und ausserschulischen Aktivitäten setzen; Abhängigkeiten und Schnittstellen
+erkennen; interdisziplinäres Wissen und Können projektorientiert anwenden und zur Problemlösung nutzen; Verantwortung für Aufgaben sowie Ziele tragen und
+Konsequenzen des eigenen Handelns erkennen
+
+
+
+Wirksames Präsentieren: Präsentationen planen und vorbereiten; Präsentationen überzeugend durchführen; Rhetorik und Körpersprache angemessen einsetzen;
+Präsentationshilfsmittel adressaten- und situationsgerecht einsetzen
+
+Seite 167
+
+Lehrplan
+Wirtschaftsmittelschule 2015
+
+
+Leistungsbereitschaft: Arbeiten und Projekte motiviert und überlegt angehen; Anforderungen und Anliegen des Projektes sowie des Teams erfüllen; Termine einhalten;
+Belastbarkeit und Ausdauer; schwierige Situationen erkennen und bei Bedarf Unterstützung holen
+
+
+
+Kommunikationsfähigkeit: mündliche und schriftliche Aussagen differenziert wahrnehmen und offen gegenüber Ideen und Meinungen anderer sein; sich mündlich und
+schriftlich sach- und adressatengerecht ausdrücken und Standpunkte sowie Vorschläge klar und begründet mitteilen; herausfordernde Situationen bewältigen, indem
+Missverständnisse und Standpunkte geklärt und Lösungen angestrebt werden
+
+
+
+Teamfähigkeit: eigene Beiträge einbringen; getroffene Entscheidungen akzeptieren und umsetzen; Verantwortung für das Ergebnis einer Teamarbeit übernehmen und
+Lösung nach aussen vertreten; anderen mit Anstand und Respekt begegnen
+
+
+
+Lernfähigkeit: offen für Neues sein und flexibel auf Veränderungen reagieren; geeignete Lerntechniken sowie Arbeitsmethoden anwenden und in andere Bereiche
+übertragen; Lernprozess reflektieren und Fortschritte in geeigneter Form dokumentieren; Bewusstsein entwickeln, dass durch lebenslanges Lernen Arbeitsmarktfähigkeit
+und Persönlichkeit gestärkt wird
+
+4. Lerngebiete und fachliche Kompetenzen
+
+Sem.
+
+3.
+
+Richtwerte
+Lektionen
+
+Lerngebiete und
+Teilgebiete
+
+Fachliche Kompetenzen
+
+8
+
+Informationsbeschaffung
+
+Die Lernenden können
+
+3
+
+Recherche
+
+gelerntes Vorgehen einsetzen, um zu vorhandenen
+Informationen zu gelangen
+
+Listen mit Quellenangaben zu einem bestimmten
+Thema erstellen
+Quellen beurteilen
+5
+
+Interview
+
+ein Interview durchführen und die dazu nötigen
+Methoden und Fragetechniken anwenden
+
+die Ergebnisse analysieren und beurteilen
+
+Unterrichtsinhalte /
+Konkretisierungen
+
+Recherchieren in der Mediothek
+und im Internet sowie in
+externen Bibliotheken
+Titel der recherchierten Medien
+in einer Liste festhalten
+
+IDAF / POU / Hinweise /
+Empfehlungen
+
+Nutzung des
+Mediothekangebots
+
+Internetsuche (IKA)
+
+Hinweise auf Qualitätskriterien
+von Quellen
+Kriterien für die Durchführung
+eines Interviews
+
+Auswahl adäquater
+Kommunikationsmittel
+
+Übersicht über Fragetechniken
+(offene und geschlossene
+Fragen)
+
+Gesprächsanalyse
+
+Interviewaussagen verstehen
+und auswerten
+
+zielgerichtete Anwendung
+von Regeln der deutschen
+Sprache und
+Rechtschreibung
+
+Seite 168
+
+Lehrplan
+Wirtschaftsmittelschule 2015
+3.
+
+6
+
+Dokumentation
+
+2
+
+Zitieren
+
+Die Lernenden können
+wörtlich und sinngemäss zitieren
+Zitate im inhaltlichen Zusammenhang richtig in einen
+Text integrieren
+
+2
+
+Bibliografieren
+
+ein Quellenverzeichnis und Kurzbelege zu Zitaten und
+Abbildungen anhand der gelernten Regeln
+erstellen
+
+1
+
+Abbildungen beschriften
+
+Grafiken, Tabellen, Bilder beschriften und
+bibliografieren
+
+direkte und indirekte Zitate
+(Zitieren und
+Paraphrasieren)
+
+Fusszeilen in Word anlegen
+(IKA)
+
+Unterschied Kurzbeleg und
+Quellenverzeichnis mit
+entsprechenden Übungen
+
+Erstellen diverser
+Verzeichnisse in Word (IKA)
+Abbildungsverzeichnis in
+Word erstellen (IKA)
+
+ein elektronisches Abbildungsverzeichnis erstellen
+1
+
+Dossier erstellen
+
+mündliche und schriftliche Informationen sammeln, um
+diese später zu verarbeiten
+
+Anlegen einer Sammlung von
+Dokumenten zu einem
+Thema
+
+Seite 169
+
+Lehrplan
+Wirtschaftsmittelschule 2015
+3.
+
+18
+
+Informationsverarbeitung
+
+2
+
+Thema eingrenzen
+
+Die Lernenden können
+das Thema erfassen und verstehen
+eine angemessene These und Fragestellung zum
+Thema entwickeln
+
+3.
+
+Thema anhand einer geeigneten
+Fragestellung eingrenzen
+
+2
+
+Disposition
+
+das Thema strukturieren und gliedern
+
+eingegrenztes Thema in
+Unterthemen einteilen
+(inhaltliche Gliederung)
+
+14
+
+Realisation der
+Projektarbeit
+
+selbständig eine schriftliche Arbeit erstellen
+
+Schreiben der Arbeit
+(z.B. Reportage, Porträt,
+Biographie, kleinere
+wissenschaftliche Arbeit)
+
+Verfassen selbständiger
+Arbeiten (z.B. IDPA)
+
+Schulung der Auftrittskompetenz
+
+Präsentieren (z.B. IDPA)
+
+8
+
+Präsentation
+
+8
+
+Ergebnisse vorstellen
+
+die Dokumentationskriterien anwenden und die
+mündlichen sowie schriftlichen Informationen
+verarbeiten
+
+korrekte Anwendung von
+Regeln der deutschen
+Sprache und
+Rechtschreibung
+
+Die Lernenden können
+eine Präsentation selbständig planen, vorbereiten und
+überzeugend durchführen
+Rhetorik und Körpersprache adressatengerecht
+einsetzen
+
+Rhetorik und Körpersprache
+(verbale und nonverbale
+Kommunikation)
+PP-Präsentationstechniken
+(IKA)
+
+Seite 170
+
+Lehrplan
+Wirtschaftsmittelschule 2015
+4.
+
+4
+
+Informationsbeschaffung
+Recherche
+
+Die Lernenden können
+gelerntes Vorgehen einsetzen, um zu vorhandenen
+Informationen zu gelangen
+
+Listen mit Quellenangaben zu einem bestimmten
+Thema erstellen
+Quellen beurteilen
+
+Recherchieren in der Mediathek
+und im Internet sowie in
+externen Bibliotheken
+
+Nutzung des
+Digithekangebots (digitale
+Ergänzung der Bibliothek)
+
+Titel der recherchierten Medien
+in einer Liste festhalten
+
+sich Informationen
+beschaffen
+
+Hinweise auf Qualitätskriterien
+von Quellen
+
+mit Informationen umgehen
+Recherchieren kann auch in
+einer anderen
+Unterrichtssprache
+(F, E, I, Sp) geübt werden
+Internetsuche (IKA)
+Kenntnisse aus diversen
+Fachgebieten
+
+4.
+
+8
+
+Dokumentation
+Plakat erstellen
+
+Die Lernenden können
+elektronisch Plakate erstellen
+
+Plakat gestalten
+
+Plakate gezielt und situationsgerecht einsetzen
+
+4.
+
+2
+
+Informationsverarbeitung
+Thema strukturieren
+
+Anwendung diverser
+SW-Programme (IKA)
+Bildnerisches Gestalten
+
+Die Lernenden können
+komplexe Situationen verstehen und benennen
+komplexe Situationen übersichtlich strukturieren
+
+Mindmap, Clustering,
+Organigramm elektronisch
+erstellen
+
+Anwendung diverser
+Programme (IKA)
+Bildnerisches Gestalten
+
+Seite 171
+
+Lehrplan
+Wirtschaftsmittelschule 2015
+4.
+
+6
+
+Präsentation
+Ergebnisse visualisieren
+
+Die Lernenden können
+eine anregende Präsentation unter Einsatz
+verschiedener Hilfsmittel halten
+Inhalte dem Medium entsprechend zielgerichtet
+grafisch darstellen (Texte und Grafiken abstimmen,
+Animation bewusst einsetzen)
+
+Präsentieren von Ergebnissen
+anhand geeigneter Mittel
+wie
+PP-Präsentationstechniken
+Strukturierung und Eingabe der
+Inhalte
+Visualisierung: einheitliches
+Design / Layout
+Bilder und Animationen gezielt
+einsetzen
+Wiedergabe der Präsentation je
+nach Zielpublikum
+anpassen
+
+PowerPoint-Präsentationen
+erstellen (IKA)
+Unternehmensdokumentation bzw. Kurzpräsentation
+zusammenstellen
+sich klar und adressatengerecht ausdrücken
+Anlässe organisieren
+Die Ergebnisse können auch
+in einer anderen
+Unterrichtssprache
+(F, E, I, Sp) präsentiert
+werden
+
+Seite 172
+
+Lehrplan
+Wirtschaftsmittelschule 2015
+
+Lerngefässe V&V (Vertiefen & Vernetzen), SA (Selbständige Arbeit) und IDAF (Interdisziplinäre Arbeiten in den Fächern)
+V&V1
+V&V bietet ein Lern-, Arbeits- und Beurteilungsgefäss, das die ganzheitliche, problem- und handlungsorientierte Arbeitsweise der Lernenden fördert. Im Verlauf
+der schulischen Ausbildung sind insgesamt drei V&V-Module durchzuführen. Ein V&V-Modul soll den folgenden Kriterien gerecht werden: Die leitende
+Problemstellung ist komplex; die Leistungsziele der Standardsprache sowie der Fächer W&G / IKA werden vertieft und fächerübergreifend vernetzt;
+betriebswirtschaftliche Prozesse werden abgebildet; der Aufbau von MSSK wird unterstützt; ein Modul hat exemplarischen Charakter und ist nicht auf die primäre
+Anwendbarkeit im Betrieb ausgerichtet.
+Die Verantwortung für die drei V&V-Module wird den Unterrichtsfächern Deutsch, IKA und W&G übertragen. Die Note aus den gleichgewichteten V&V-Modulen
+wird im Semesterzeugnis separat ausgewiesen. Sie finden keinen Eingang in die Zeugnisnoten der Fächer Deutsch, IKA und W&G.
+
+SA / IDPA
+Die Selbständige Arbeit (SA) entspricht der Interdisziplinare Projektarbeit (IDPA). Sie wird von den Lernenden eigenverantwortlich durchgeführt. Ergebnis der
+Selbständigen Arbeit ist ein bewertbares Produkt. Der Arbeitsprozess wird mitbenotet.
+Die Selbständige Arbeit wird in der zweiten Hälfte der Ausbildung durchgeführt. Die Note der Selbständigen Arbeit wird im Semesterzeugnis separat
+ausgewiesen.
+
+IDAF2
+
+Von zentraler Bedeutung sind die überfachlichen Kompetenzen (z.B. Planung und Durchführung von Projekten; Kommunikation und Präsentation) im
+Interdisziplinären Arbeiten. Sie werden in den Fächern aller Unterrichtsbereiche (IDAF) erworben und in der Interdisziplinären Projektarbeit (IDPA) eingesetzt. Die
+überfachlichen Kompetenzen können insofern bewertet werden, als dass sie beobachtbar und anhand bestimmter Kriterien überprüfbar sind. Weiterführende
+Informationen hierzu sind in den Richtlinien zum interdisziplinären Arbeiten zu finden.
+
+1
+
+Quelle1: Schweizerische Kommission für Berufsentwicklung und Qualität Kauffrau/Kaufmann EFZ Ausführungsbestimmungen: Vertiefen und
+Vernetzen (V&V) / Selbständige Arbeit (SA)
+2
+
+Quelle4: BM Berufsmaturität / RLP 2012 (Rahmenlehrplan)
+
+Seite 173
+
+Lehrplan
+Wirtschaftsmittelschule 2015
+
+Integration der Lerngefässe Stundentafel Wirtschaftsmittelschule KSB / AKA
+Fächer
+
+3. Sem.
+
+4. Sem.
+
+Projekte Vertiefen und Vernetzen
+
+2
+
+2
+
+Verantwortung
+
+Deutsch
+
+IKA
+
+Noten
+
+1 Note V&V
+2 Noten IDAF
+
+1 Note V&V
+2 Noten IDAF
+
+Integrierte Praxisteile
+
+1
+
+Verantwortung
+
+W&G
+
+Noten
+
+1 Note V&V
+2 Noten IDAF
+
+3
+
+5. / 6. Sem.
+
+IDPA
+
+1
+
+Verantwortung
+
+W&G
+1 Note SA
+
+3
+
+Quelle3: Stundentafel Wirtschaftsmittelschule KSBA AKSA, Stand 22.1.2015
+
+Seite 174
+
+Lehrplan
+Wirtschaftsmittelschule 2015
+
+Berechnung der Fachnoten für EFZ und BM
+EFZ Note Projektarbeiten
+4
+
+Projektarbeiten
+
+Aus dem 2. Jahr:
+50% Durchschnittsnote aus den V&V-Modulen Deutsch / IKA /
+W&G
+Aus dem 3. Jahr
+50% Selbständige Arbeit (IDPA)
+
+BM IDAF Note
+5
+
+IDPA
+
+Aus dem 2. Jahr
+50% Durchschnittsnote aus den IDAF-Noten (6 Noten insgesamt)
+Deutsch / IKA / W&G
+Aus dem 3. Jahr
+50% Selbständige Arbeit (IDPA)
+
+4
+5
+
+Quelle2: Bildungsplan Kauffrau / Kaufmann EFZ vom 21. November 2014 für die schulisch organisierte Grundbildung
+Quelle4: BM
+
+Berufsmaturität / RLP 2012 (Rahmenlehrplan)
+
+Seite 175
+
+Lehrplan
+Wirtschaftsmittelschule 2015
+
+Fach Integrierte Praxisteile
+1. Allgemeines
+
+Grundlagen
+
+-
+
+Verordnung über die eidgenössische Berufsmaturität (Berufsmaturitätsverordnung BMV) 2009
+Rahmenlehrplan für die Berufsmaturität 2012
+Verordnung SBFI, Kauffrau/Kaufmann vom September 2011
+Bildungsplan Kauffrau/Kaufmann EFZ vom 21. November 2014 für die schulisch organisierte Grundbildung
+1. Sem.
+
+Lektionenverteilung
+Schlussprüfung
+
+0
+nein
+
+2. Sem.
+0
+
+3. Sem.
+4
+
+4. Sem.
+
+5. Sem.
+
+4
+
+Einbezug in Abschlusszertifikate
+
+0
+
+6. Sem.
+0
+
+nein
+
+2. Allgemeine Bildungsziele
+Das Fach IPT enthält vier Lerngebiete, die sich gegenseitig stark ergänzen. Dies sind „Überfachliche Kompetenzen“, „Praktische kaufmännische
+Erfahrung Schule“, „Praktische kaufmännische Erfahrung Betrieb“ und „Buchhaltungssoftware / Vorbereitung IDPA resp. SA“.
+Im Unterricht werden die theoretischen Grundlagen der im Lehrplan „IPT“ aufgeführten überfachlichen Kompetenzen erarbeitet und parallel oder
+unmittelbar danach in den Lerngebieten „Praktische kaufmännische Erfahrung Schule und Betrieb“ angewandt.
+Die Lernenden steigern ihre Arbeitsmarktfähigkeit durch praktische kaufmännische Erfahrungen. Das theoretische Wissen und die in der Schule
+erworbenen Fähigkeiten werden praktisch angewandt und erweitert. Sie tragen Selbstverantwortung und lernen Sozialkompetenz im Umgang mit
+Kunden, Mitarbeitern sowie Vorgesetzten. Diese praktischen kaufmännischen Erfahrungen werden einerseits durch das externe fünfwöchige
+kaufmännische Praktikum erworben. Andererseits wird im Lerngebiet „Praktische kaufmännische Erfahrung Schule“ in Kleinprojekten (reale
+Kundenaufträge) – Variante 1 (V1) oder in Juniorfirmen (reale Produkte und Geldströme, reale Aussenkontakte) – Variante 2 (V2) aktiv
+verarbeitendes und praxisorientiertes Wissen erworben. Die Studierenden dokumentieren und reflektieren ihre Lernprozesse. Dabei haben diese in
+der Prozesseinheit exemplarischen Charakter. Die Lernenden beschäftigen sich mit ganzen Arbeitsabläufen sowie vernetzten Teilschritten.
+Im Lerngebiet „Buchhaltungssoftware / Vorbereitung IDPA resp. SA“ werden die Lernenden an der Alten Kantonsschule Aarau praxisbezogen in
+die Grundlagen der Finanzbuchhaltung am PC mit ABACUS eingeführt. Nach erfolgreicher Schlussprüfung erhalten sie das Zertifikat "Anwender/in
+ABACUS Finanzbuchhaltung". An der Kantonsschule Baden lernen die Lernenden ebenfalls eine etablierte Buchhaltungssoftware kennen oder sie
+werden systematisch auf das Schreiben der IDPA resp. SA vorbereitet.
+In den Lerngebieten „Überfachliche Kompetenzen“ und „Praktische kaufmännische Erfahrung Schule“ werden zwei IDAF-Arbeiten im Umfang von
+je acht Lektionen und eine Arbeit Vertiefen & Vernetzen im Umfang von 30 Lektionen geschrieben.
+
+Seite 176
+
+Lehrplan
+Wirtschaftsmittelschule 2015
+
+3. Überfachliche Kompetenzen
+Die Lernenden werden in den folgenden überfachlichen Kompetenzen besonders gefördert:
+ Reflexive Fähigkeiten: selbstorganisiertes Lernen (Planung, Kontrolle und Auswertung des eigenen Lernens), Selbstständigkeit und Selbstverantwortung,
+Kritik- und Reflexionsfähigkeit, auch in Bezug auf die eigenen Werte und Haltungen, kritisch-forschendes Denken, vernetztes Denken (z.B. beim
+interdisziplinären Arbeiten), kreatives und vorausschauendes Denken, Umgang mit der Ungewissheit offener Situationen, Umgang mit Komplexität, Fähigkeit
+zum Perspektivenwechsel
+ Sozialkompetenz: Pflege des sozialen Netzes, Teamfähigkeit, Mitverantwortung für die anderen, Vertreten der eigenen Meinung und der eigenen Interessen,
+Treffen und Umsetzen gemeinsamer Entscheidungen, Entwicklung von gemeinsamen Vorstellungen über die Gestaltung der Zukunft, Empathie für
+Mitmenschen und Umwelt, Umgang mit Konflikten und Ärger
+ Sprachkompetenz: schriftliche Ausdrucksfähigkeit, Textgestaltungs-Kompetenz, Argumentationsfähigkeit, Fähigkeit zur mündlichen Verständigung
+Arbeits- und Lernverhalten: Motivation, Selbstvertrauen, Zielorientierung, Zuverlässigkeit, Sorgfalt, Belastbarkeit, Ausdauer, Konzentrationsfähigkeit
+ Interessen: Interesse an ökonomischen Zusammenhängen und Abhängigkeiten, Interesse an Fragen der nachhaltigen Ressourcennutzung
+ Umgang mit Informations- und Kommunikationstechnologien (IKT-Kompetenzen): Durchführen von Recherchen und Erkennen der relevanten Informationen,
+Beurteilen und kritisches Hinterfragen von Informationsquellen, korrekter Umgang mit Quellen und Vermeiden von Plagiaten, Gestaltung von Texten mithilfe
+des Computers, Beherrschung einfacher Tabellenkalkulationen
+
+ Praktische Fähigkeiten: organisatorische Fähigkeiten (Quelle: Rahmenlehrplan, 2012)
+
+Anmerkungen:
+ Das Lerngefäss „Überfachliche Kompetenzen“ entspricht dem dritten Modul „Vertiefen und Vernetzen“ (vgl. Ausführungsbestimmungen
+SKKAB).
+ Weitere überfachliche Kompetenzen stehen im Fach „Projekte, Vertiefen & Vernetzen“ im Mittelpunkt (vgl. Lehrplan „Projekte, Vertiefen &
+Vernetzen.)
+ Die Umsetzungsvorschläge für den Problemorientierten Unterricht (POU) werden nach Variante 1 (V1) und Variante 2 (V2) unterschieden.
+ Die Lerngebiete „Überfachliche Kompetenzen“ und „Praktische kaufmännische Erfahrung Schule“ werden im dritten und im vierten Semester
+mit unterschiedlichen Lernbereichen unterrichtet.
+ Die IDPA und die SA sind identisch. Sie zählen zu je 50% zum EFZ und zur BM.
+
+Seite 177
+
+Lehrplan
+Wirtschaftsmittelschule 2015
+
+4. Lerngebiete und fachliche Kompetenzen
+
+Sem.
+
+Richtwerte
+Lektio6
+nen
+
+3
+
+7
+
+3
+
+3
+
+3
+
+6
+7
+
+7
+
+1
+
+Lerngebiete und
+Teilgebiete
+
+Fachliche Kompetenzen
+
+1.
+
+Die Lernenden können
+
+Überfachliche
+Kompetenzen
+
+1.1 Umfrage
+(Marktuntersuchung)
+
+ eine Umfrage durchführen.
+
+1.2 Grafische Darstellung
+von Umfragen
+
+
+
+ die Fragetechnik an einem Beispiel anwenden.
+ die Resultate analysieren und beurteilen.
+
+Informationen grafisch darstellen.
+
+Unterrichtsinhalte /
+Konkretisierungen
+
+Zusätzlich eine Arbeit
+„Vertiefen und Vernetzen“ im
+Umfang von 30 Lektionen
+ Stichprobentheorie,
+Gütekriterien (Validität,
+Objektivität, Repräsentativität
+und Reliabilität)
+ Übersicht über die diversen
+Fragetechniken; offene und
+geschlossene Fragen
+ Statistische Auswertungen
+
+
+
+
+
+Diagrammarten und deren
+Einsatz.
+Erstellen von Diagrammen.
+
+3
+
+½
+
+1.3. Problemanalyse
+
+ eine neue, komplexe Situation betriebs-, und
+volkswirtschaftlicher oder rechtlicher Art analysieren.
+
+Problemanalyse
+
+3
+
+½
+
+1.4. Lösungsstrategien
+
+ mindestens eine Problemlösungsmethode (z.B.
+Nutzwertanalyse) anwenden.
+ Sie sind fähig, zu einem Problem sinnvolle Lösungen
+zu entwickeln und entsprechende Massnahmen zu
+planen.
+ Massnahmen kennen und anwenden lernen.
+
+ Nutzwertanalyse, Vor-/
+Nachteile – Tabelle.
+
+3
+
+½
+
+1.5. Entscheide fällen
+
+ anhand ihrer Problemanalyse und der daraus
+gewonnenen Erkenntnisse sinnvolle Entscheide
+fällen.
+
+ Im Gespräch mit der
+Lehrperson und im Team
+eigene Entscheide fällen.
+
+Vgl. Fussnote 1 auf der letzten Seite.
+Vgl. Fussnote 2 auf der letzten Seite.
+
+IDAF / POU / Hinweise /
+Empfehlungen
+
+ Gliederung der Kunden
+resp. Anspruchsgruppen.
+ Das adäquate
+Kommunikationsmittel
+auswählen.
+ Kundenbedürfnisse
+erfragen.
+ Umgangsformen
+anwenden.
+ Anwenden der deutsche
+Sprache und
+Rechtsschreibung.
+
+
+IKA: Auswertung von
+Daten und Excel sowie
+grafische Darstellungen.
+
+ Arbeitsabläufe
+analysieren
+
+Seite 178
+
+Lehrplan
+Wirtschaftsmittelschule 2015
+3
+
+½
+
+1.6. Zeitplan erstellen
+
+ einen Zeitplan erstellen.
+
+ Verschiedene
+Darstellungsformen von
+Zeitplänen.
+
+3
+
+½
+
+1.7. Pendenzenliste
+
+ Pendenzenlisten erstellen und anwenden.
+
+Inhalt und Darstellung einer
+Pendenzenliste.
+
+3
+
+½
+
+1.8. Zielsetzung
+
+ Ziele im Rahmen ihrer individuellen Aufträge
+formulieren.
+ Lernende wissen, nach welchen Kriterien Ziele zu
+formulieren sind.
+
+ "Smarte“ Ziele.
+ Zielformulierung, Reflexion der
+Erkenntnisse.
+
+2
+
+Die Lernenden können
+
+3.
+
+15
+
+3
+
+2
+
+2
+
+Praktische
+kaufmännische
+Erfahrung Schule
+
+2.1 Unternehmensführung
+
+ selbständig Kunden- und andere Anspruchsgruppen
+erkennen und so mit eigenen Worten
+charakterisieren, dass eine branchenkundige Person
+die Unterschiede nachvollziehen kann.
+
+ Arbeitsabläufe
+beschreiben.
+ Agenda führen.
+ Zeitplan elektronisch
+darstellen.
+
+ Ziele erreichen.
+
+Zusätzlich eine IDAF im
+Umfang von 8 Lektionen
+(z.B. Marktuntersuchung)
+ Eingrenzen einer
+Kundengruppe.
+ Kunden nach Kriterien einer
+bestimmten Kundengruppe mit
+einer geeigneten Methode
+zuordnen.
+ Allgemeine Grundsätze der
+Kundenbetreuung und
+optimales Kundenmanagement
+anwenden.
+
+Im WIR werden die
+theoretischen Grundlagen
+erarbeitet.
+POU:
+V1: Für eine reale
+Unternehmung aufzeigen,
+kommentieren und
+präsentieren. Z.B.
+Datenerhebung mittels Interview.
+V2: Anspruchsgruppen mit
+deren strategischen
+Bedeutung für die
+Juniorfirma fundiert
+präsentieren können.
+Kundenanalyse und Art der
+Betreuung
+(Betreuungsstrategie) für
+Juniorfirma erstellen und
+präsentieren.
+
+Seite 179
+
+Lehrplan
+Wirtschaftsmittelschule 2015
+3
+
+3
+
+2.2 Sales Management
+
+3
+
+½
+
+2.3 Sales Management
+
+3
+
+½
+
+2.4 Sales Management
+
+Kundenbedürfnisse erfragen. Lernende
+erfragen die Bedürfnisse der Kunden mit
+offenen und geschlossenen Fragen und fassen
+diese am Schluss für den Kunden und die
+Nachbearbeitung richtig zusammen. Bei
+Kundengesprächen sprechen Lernende
+ungezwungen, adressatengerecht und hören
+dem Gesprächspartner/der Gesprächspartnerin zu.
+
+ Die verschiedenen Fragetechniken unterscheiden und
+situativ anwenden können.
+ Für Verkaufs- oder Beratungsgespräch geeignete Fragen
+formulieren können.
+ Die Bedeutung der Fragetechniken zur Ermittlung der
+Kundenwünsche verstehen
+ Die Auswirkungen schlecht
+gestellter Fragen beurteilen
+können.
+ Negativ formulierte Fragen in
+positive umwandeln können.
+ Die Arten von Verkaufsgesprächen und Argumenten
+unterscheiden und anwenden
+können.
+
+WIR:
+Bedürfnis und Bedarf
+unterscheiden können
+Arten von Bedürfnissen
+unterscheiden können.
+POU:
+V1: Marktumfrage unter
+Berücksichtigung von
+- Offenen Fragen
+- Geschlossenen Fragen
+- Alternativfragen
+- Suggestivfragen und
+- rhetorische Fragen
+durchführen.
+V2: Markforschung zur
+Produktevaluation für die
+Juniorfirma.
+IDAF:
+z.B. Marktuntersuchung
+
+
+
+selbständig eine Auswahl der wichtigsten
+Dienstleistungen ihres Betriebes auflisten. Die Liste
+enthält:
+ die Serviceleistungen
+ die genaue Beschreibung des Kundennutzens
+ eventuell mögliche weitere Dienstleistungen.
+
+Fachinformationen inkl.
+Serviceleistungen, die genaue
+Beschreibung des
+Kundennutzens, eventuell
+mögliche weitere Dienstleistungen
+unter Einbezug von
+verkaufsunterstützenden
+Materialien auflisten.
+
+POU:
+V1: USPs von realen
+Produkten analysieren und in
+geeigneter Form
+dokumentieren.
+V2: USPs der potentiellen
+Produktideen der Juniorfirma
+mit der Nutzwertanalyse
+bewerten und kommentieren.
+
+
+
+
+Produkte und Dienstleistungen vorstellen.
+selbständig Produkte und/oder Dienstleistungen
+eines frei gewählten Betriebes oder
+Geschäftsbereiches korrekt und kundengerecht
+vorstellen.
+
+Produkt-/ Dienstleistungsinformationen in Verkaufsargumente umwandeln.
+
+WIR / POU:
+V1: Präsentation eines
+selbst gewählten Produktes,
+wobei die Informationen in
+Verkaufsargumente
+umgewandelt werden.
+V2: Präsentation des
+ausgewählten Produktes,
+wobei die Informationen in
+Verkaufsargumente
+umgewandelt werden.
+
+
+
+Seite 180
+
+Lehrplan
+Wirtschaftsmittelschule 2015
+3
+
+½
+
+2.5 Ablauforganisation
+
+
+
+
+3
+
+3
+
+1
+
+½
+
+2.6 Kommunikation /
+Wirtschaftssprache
+
+2.7 Betriebliche
+Kommunikation
+
+
+
+
+
+die verschiedenen Schritte einer
+Geschäftsabwicklung nennen.
+die verschiedenen zeitlichen Phasen einer
+Geschäftsabwicklung unterscheiden und umsetzen
+(von der Anfrage bis zur Reklamation).
+
+Die verschiedenen Stufen vom
+Antrag über den Vertragsabschluss bis zur Reklamation
+klar trennen und die notwendigen
+Tätigkeiten und Verantwortlichkeiten in den einzelnen Phasen
+unter Einbezug der rechtlichen
+Bestimmungen dokumentieren
+können.
+
+sich Notizen machen und ein einfaches Protokoll
+eines Gespräches, einer Sitzung oder einer
+Verhandlung redigieren. Das Protokoll muss den
+folgenden Anforderungen genügen:
+ die Form ist vorgeschrieben (Beschlussprotokoll,
+Detailprotokoll)
+ die Formulierungen sind einfach
+ der Aufbau ist klar; die Darstellung erleichtert das
+Verständnis.
+
+
+
+ein Telefongespräch führen. In einer gegebenen
+Situation sind Lernende fähig, ein Telefongespräch
+zu führen (Inserat, Anfrage-Antwort, Mitteilungen).
+Sie können Informationen zur Kenntnis nehmen und
+schriftlich festhalten. Die Ausdrucksweise ist
+zielgerichtet und dem Gesprächspartner/der
+Gesprächspartnerin angepasst.
+
+
+
+
+
+
+
+
+
+
+
+
+WIR:
+Kaufvertrag/
+Allgemeine Vertragslehre,
+Ablauforganisation.
+IKA:
+Geschäftsbriefe schreiben
+POU:
+V1: Flow-Chart für
+ausgewählte Phasen der
+Geschäftsabwicklung für ein
+reales Produkt erstellen.
+V2: Flow-Chart für die
+Geschäftsabläufe in der
+Juniorfirma zur
+Qualitätssicherung in
+Anlehnung an die ISONormen erstellen und
+kommentieren.
+
+Notiztechnik: was soll wie und
+wo notiert werden?
+Protokolltechnik: Vorbereitung,
+Protokollaufnahme,
+Niederschrift
+Protokollarten
+Protokollsprache
+Protokollvorlagen erstellen
+oder einsetzen
+
+IKA/POU:
+V1: Protokolle für reale
+Situationen erstellen.
+
+Die Arten und strategische
+Bedeutung von telefonischer
+Kundenbetreuung wie z.B.
+Call-Center, CustomerInteraction-Center und
+Customer Care Center
+unterscheiden können.
+Die Grundformeln der
+Begrüssung im
+Telefongespräch einsetzen
+können.
+Führen von Gesprächsnotizen,
+Standardsituationen im CallCenter.
+
+IKA:
+Verkaufsgespräche am
+Telefon sind genauso
+aufgebaut wie persönliche
+Verkaufsgespräche.
+POU:
+V1: Rollenspiel – CallCenter-Simulation.
+Simulieren von
+Telefongesprächen unter
+Einsatz der
+Artikeldatenbank.
+V2: Telefonieren mit ihren
+potenziellen Lieferanten,
+Kunden und Beratern.
+
+V2: Laufende
+Sitzungsprotokollführung mit
+einer To-do-Liste in der
+Juniorfirma
+
+Seite 181
+
+Lehrplan
+Wirtschaftsmittelschule 2015
+3
+
+2
+
+2.8 Führungsaufgabe
+
+
+
+Ziele festlegen. Lernende können im konkreten Fall
+für ein Team genaue Ziele selbständig schriftlich
+festlegen, um eine vorgegebene Teamleistung in
+gewünschter Qualität und in angemessener Zeit zu
+erreichen. Dabei achten sie besonders auf eine
+kollegiale Zusammenarbeit.
+
+
+
+
+
+
+3
+
+2
+
+2.9 Businessplan
+
+
+
+3
+
+3
+
+2.10 Personalwesen
+
+ sich überzeugend um eine ausgeschriebene Stelle,
+
+Businessplan verstehen. Lernende können Inhalt
+und Zweck eines Businessplans erklären. Sie
+können anhand eines konkreten, selbst gewählten
+Beispiels zeigen, wie der Businessplan in der Praxis
+eingesetzt wird.
+
+die sie interessiert, bewerben. Die Gestaltung und
+Formulierung des Lebenslaufes und des
+Bewerbungsbriefes entsprechen den aktuell
+geltenden Gesichtspunkten.
+
+Ziele können SMART
+formuliert, festgelegt und
+evaluiert werden.
+Aufgaben des Managements
+sollen beschrieben werden
+können.
+Die „Management by ….. „
+sollen praktisch angewendet
+werden.
+Es werden die Regeln des
+Feedbackgesprächs
+vorgestellt.
+
+Lernende können Inhalt und
+Zweck eines Businessplans
+erklären. Sie können anhand eines
+konkreten, selbst gewählten
+Beispiels zeigen, wie der
+Businessplan in der Praxis
+eingesetzt wird.
+
+
+
+Praktisch Bewerbung und
+Simulation des
+Bewerbungsgesprächs und
+Evaluation mit einem
+Personalverantwortlichen.
+
+POU:
+V1/V2: Projektziele
+vereinbaren und
+Feedbackgespräche
+gegenseitig durchführen.
+
+WIR:
+Businessplan
+POU:
+V1: Interpretation eines
+vorhandenen Businessplans.
+V2: Sie erstellen für ihre
+Juniorfirma einen
+Businessplan. Es wird
+mindestens einmal ein SollIst-Vergleich angestellt und
+geeignete Massnahmen
+vorgeschlagen.
+V&V-Arbeit:
+z.B. Businessplan für die
+Juniorfirma erstellen
+POU:
+V1: Rollenspiel
+V2: Reale Bewerbung für
+Stelle bei Juniorfirma.
+IDAF:
+z.B. Marktuntersuchung
+
+Seite 182
+
+Lehrplan
+Wirtschaftsmittelschule 2015
+4
+
+3
+
+8
+
+3
+
+4
+
+2
+
+3.1 Kunden-Beobachtung
+
+4
+
+1/2
+
+Überfachliche
+Kompetenzen
+
+3.2 Lernjournal erstellen
+
+Die Lernenden können
+
+
+
+
+
+
+4
+
+1/2
+
+4
+
+29
+
+4
+
+4
+
+3
+
+erstellen regelmässig im Rahmen von selbständigen
+Arbeiten ein Lernjournal.
+Sie sind in der Lage, ihr Verhalten zu reflektieren
+und Schlüsse für ihr weiteres Vorgehen zu ziehen.
+
+3.3 Zielkontrolle
+
+ das Erreichen ihrer Ziele beurteilen und diese
+
+4
+
+Die Lernenden können
+
+Praktische
+kaufmännische
+Erfahrung: Schule
+
+4.1 Führungsaufgabe
+
+qualifizieren.
+
+
+
+
+
+8
+
+eine Beobachtung durchführen.
+
+ die Resultate analysieren und beurteilen.
+
+Vgl. Fussnote 3 auf der letzten Seite.
+
+Ziele durch optimale Planung und effizientes
+Projektmanagement erreichen. Lernende wissen,
+wie umfangreiche Aufgaben zielgerecht erledigt
+werden können.
+Dabei benutzen sie Planungsmodelle wie die
+„Sechs-Stufenmethode“: 1. Information, 2. Planung,
+3. Entscheidung, 4. Realisation, 5. Kontrolle und 6.
+Auswertung
+
+
+
+
+
+
+
+
+
+Statistische Kriterien für die
+Durchführung.
+Stichprobentheorie,
+Gütekriterien (Validität,
+Objektivität, Repräsentativität
+und Reliabilität)
+Ziel und Zweck sowie Aufbau
+und Inhalt eines Lernjournals
+Lernjournale erstellen
+Aufbau einer Projektarbeit
+
+Protokolle redigieren
+Anwenden der deutschen
+Sprache und
+Rechtsschreibung
+Lernjournal elektronisch
+führen
+
+Führen eines Lernjournals.
+Zusätzlich eine IDAF im
+Umfang von 8 Lektionen
+
+
+
+Durchführung von
+Kleinprojekten IPERKA.
+Den Einsatz von
+Planungstools, wie z.B.
+OpenProj (Netzplan,
+Balkendiagramm, Pendenzenlisten) Google Calender etc.
+kennen und anwenden können.
+
+POU:
+V1: Kleinprojekte, wie z.B.
+Weihnachtskartenversand
+etc. nach IPERKA abwickeln
+und den Einsatz
+verschiedener Planungstools
+testen  evaluieren 
+durchführen.
+V2: Verkaufsanlässe der
+Juniorfirma nach IPERKA
+abwickeln und den Einsatz
+verschiedener Planungstools
+testen  evaluieren 
+durchführen.
+
+Seite 183
+
+Lehrplan
+Wirtschaftsmittelschule 2015
+4
+
+2
+
+4.2 Ablauforganisation
+
+4
+
+3
+
+4.3 Sales Management
+
+bedeutende Arbeitsabläufe eines Betriebes
+beschreiben. Sie sind in der Lage, selbst erstellte
+Abläufe nach verschiedenen Gesichtspunkten zu
+analysieren und Schwachstellen zu beseitigen.
+
+
+
+
+
+anhand einer aktuellen Situation den Wert
+unterschiedlicher Informationen über Kunden
+für die Servicequalität ihres Betriebes
+begründen. Sie erfassen diese Informationen
+korrekt und erklären einer branchenkundigen
+Fachperson, wie sie richtig aufbewahrt und
+verfügbar gemacht werden (Kundendatei
+erklären und führen).
+
+POU:
+V1: Vorhandene
+Geschäftsabläufe
+analysieren und
+Optimierungsvorschläge
+ausarbeiten.
+V2: Vorhandene Geschäftsabläufe analysieren,
+optimieren und die beste
+Variante umsetzen.
+
+
+
+
+
+
+4
+
+14
+
+4.4 Mündliche und
+schriftliche Informationsverarbeitung
+
+
+
+wirtschaftliche Informationen analysieren und
+vernetzen und in einer anderen Situation anwenden.
+
+4
+
+3
+
+4.5 Sales Management
+
+
+
+ein einfaches Kundengespräch nach einem selbst
+erstellten Plan systematisch vorbereiten. Der Plan
+berücksichtigt alle notwendigen Schritte und
+Unterlagen eines Verkaufs- oder
+Beratungsgesprächs.
+
+Lernende können verkaufsunterstützende Materialien
+(Printmaterial, Warentests,
+Informationen aus dem
+Internet, etc.) für das
+Beratungs- und
+Verkaufsgespräch einsetzen.
+Informationsquellen für ihre
+Verkaufsgespräche nutzen und
+für ihre Verkaufsgespräche
+einsetzen.
+Datenbanken als Hilfsmittel für
+Verkaufsgespräche führen und
+einsetzen können.
+
+IKA:
+Arten und Erstellen von
+Datenbanken
+POU:
+V1: Führen einer sinnvollen
+realen Datenbank, wie z.B.
+ehemaligen Verein der
+Schule, der Kursgruppe oder
+Weihnachtskartenversand
+für einen Verein.
+V2: Kundendatenbank für
+Juniorfirma anlegen.
+Idealerweise haben alle
+Real-time-Zugriff auf die
+Datenbank.
+IDAF:
+z.B. Analyse eines realen
+Geschäftsberichts
+POU:
+V2: Sie erstellen für ihre
+Juniorfirma einen
+Geschäftsbericht.
+
+
+
+
+
+Die gemeinsame Struktur (den
+Aufbau) von Verkaufsgesprächen analysieren.
+Verkaufsformeln aus der
+Wirtschaftspraxis anwenden
+und deren Phasen kennen.
+Die Eignung der Verkaufsformeln (AIDA, BEZAHLE,
+VERKAUFSPLAN) für
+bestimmte Verkaufssituationen
+zu beurteilen.
+
+POU:
+V1 und V2
+ Vorbereiten von
+Kundengesprächen unter
+Einbezug von
+Verkaufsformeln, wie z.B.
+AIDA (A =
+Aufmerksamkeit, etc.)
+ BEZAHLE (B =
+Begrüssen, etc.)
+ VERKAUFSPLAN (V =
+Vorplanung, etc.).
+
+Seite 184
+
+Lehrplan
+Wirtschaftsmittelschule 2015
+4
+
+1
+
+4.6 Sales Management
+
+
+
+
+Kundengespräche führen und Kunden überzeugen.
+Ein Kundengespräch besteht aus offenen und
+geschlossenen Fragen. Um die Bedürfnisse eines
+Kunden genau zu erfassen, verwenden Lernende in
+einem Kundengespräch offene Fragen. Sie können
+Produkte und / oder Dienstleistungen mit
+zutreffenden und auf die Kundenwünsche
+ausgerichteten Argumente erläutern. Am Schluss
+des Gesprächs fassen sie die vorgebrachten
+Bedürfnisse richtig zusammen.
+
+Arten von Verkaufsgesprächen
+unterscheiden können.
+Verkaufsgespräche mit
+bestimmter Aufgabenstellung
+führen können:
+- Kontaktaufnahme und
+Eröffnung
+- Fragetechniken zur
+Ermittlung der
+Kundenwünsche
+- Grundregeln der Waren und
+Dienstleistungspräsentation
+Das Gelernte in einfachen
+Verkaufsgesprächen einsetzen.
+
+POU:
+V1: Rollenspiel:
+Kundengespräche unter
+Einbezug von
+Verkaufsformeln, wie z.B.
+AIDA
+BEZAHLE
+VERKAUFSPLAN
+V2: Jede erdenkliche
+Situation zu einem
+Kundengespräch nutzen.
+(Entrepreneurship üben).
+
+Die Arten der Argumentation
+unterscheiden können.
+Produktbezogene,
+nutzenbezogene und
+kundenbezogene Argumente
+bilden können.
+Methoden der
+Preisargumentation gezielt
+einsetzen können.
+
+POU:
+V1: In Läden
+Verkaufsgespräche
+beobachten, dokumentieren
+und bezüglich Kaufmotive
+auswerten und reflektieren
+und daraus produktbezogen
+und kundenbezogene
+Argumente formulieren.
+V2: Jede erdenkliche
+Situation nutzen, um
+Kaufmotive zu erfragen und
+diese in ein
+Verkaufsargumentarium für
+das eigene Produkt
+ausarbeiten.
+
+Wissen, welche Kleidung und
+welches Erscheinungsbild in den
+verschiedenen Situationen
+passend sind und sich den
+Erfordernissen anpassen können.
+
+POU:
+V1: Diskutieren über die
+richtige Kleidung in
+verschiedenen Situationen,
+wie. Z.B. Bankfiliale,
+Juwelier, Buchhandlung,
+Immobilienbüro, Werbebüro,
+etc.
+V2: Legen ihren, dem
+Unternehmensgegenstand
+und dem Corporate Designe
+angepassten Auftritt fest.
+
+
+
+
+
+4
+
+1
+
+4.7 Sales Management
+
+
+
+
+Argumente und Vorschläge bringen
+Lernende können mit passenden Argumenten und
+Vorschlägen auf die Kaufmotive der Kunden
+eingehen.
+
+
+
+
+
+
+4
+
+1
+
+4.8 Betriebliche
+Kommunikation
+
+
+
+Umgangsformen anwenden. Lernende sind in der
+Lage, ihre Umgangsformen den verschiedenen
+Situationen im beruflichen Alltag anzupassen.
+
+Seite 185
+
+Lehrplan
+Wirtschaftsmittelschule 2015
+5
+4
+
+40
+
+Praktische
+kaufmännische
+Erfahrung Betrieb
+
+Die Lernenden können
+
+5.1 Praktische
+kaufmännische Kenntnisse
+
+ das theoretische Wissen und die in der Schule
+erworbenen Fähigkeiten im 5-wöchigen
+kaufmännischen Praktikum anwenden und
+erweitern.
+ die Arbeitsweise in der kaufmännischen Praxis
+dokumentieren und Entscheidungsgrundlagen für
+ihre spätere Berufs- und Arbeitsplatzwahl gewinnen.
+ ihre Selbstverantwortung und Sozialkompetenz im
+Umgang mit Kunden, Mitarbeiterinnen und
+Mitarbeitern sowie Vorgesetzten erweitern und
+können diese schriftlich reflektieren.
+
+Individuell nach Ausbildungsplan
+des Praktikumsunternehmens
+
+Praktikumsbericht/LLD mit
+diesem Inhalt:
+1. Stellensuche
+2. Unternehmen – Kurzportrait
+3. Praktikumsstelle
+4. Subjektiver Teil
+5. Quellenverzeichnis
+Aufgabenstellung und
+Bewertung erfolgt durch die
+Lehrperson WIR (Vorgaben
+LLD beachten)
+
+5.2 Prozesseinheit
+
+ eine handlungs- und problemorientierte
+Prozesseinheit ausarbeiten.
+ alle Ebenen des Kompetenzwürfels (Fach-,
+Methoden, Selbst- und Sozialkompetenz) anwenden.
+ lernübergreifende Fragestellungen bearbeiten und
+Zusammenhänge erkennen, darstellen und hinter
+fragen. Problemstellungen aus den Lebensbereichen
+Wirtschaft, Recht, Gesellschaft oder Politik als
+lernübergreifende Fragestellung bearbeiten und
+Zusammenhänge erkennen, darstellen und
+hinterfragen.
+ exemplarisch Sachthemen und Problemstellungen
+bearbeiten.
+ sich insbesondere mit ganzen Arbeitsabläufen sowie
+vernetzten Teilschritten auseinander setzen. Sie
+beschäftigen sich somit weniger mit Einzeltätigkeiten.
+ betriebliche Abläufe erkennen, verstehen und
+grafisch festhalten. Die Lernenden sind vertraut mit
+Selbständigkeit, analytischem Vorgehen,
+Präsentationstechnik und vernetztem Denken.
+
+ Den Unternehmungsaufbau mit
+(rechtlichem und
+wirtschaftlichem) Organigramm
+und Leistungsangebot
+(Produkte/Dienstleistungen/
+Kunden) beschreiben.
+ Die Praktikumsstelle
+beschreiben (Erläuterung
+Einsatzplan und Arbeiten).
+ Eine eigene
+Prozessdokumentation mit
+Flussdiagramm mit einer
+geeigneten Software erstellen.
+ Eine Prozessdokumentation mit
+Kurzbericht zum Prozess mit
+Erfahrungsbericht und
+Schlussfolgerung erstellen.
+ Einzelne Schritte anhand
+detailliertem Prozessablaufplan
+aufzeigen (inkl. Schwierigkeiten
+und Schnittstellen, welche
+kritisch zu betrachten sind).
+
+Vgl. Hinweis zu
+Praktikumsbericht/LLD unter
+5.1.Zusätzlich jedoch
+Prozessdokumentation mit
+Flussdiagramm.
+
+Seite 186
+
+Lehrplan
+Wirtschaftsmittelschule 2015
+
+3
+
+4
+
+20
+
+4
+
+20
+
+6
+
+Die Lernenden können
+
+Buchhaltungssoftware / Vorbereitung
+IDPA
+
+6.1 An der Alte
+Kantonsschule Aarau:
+Anwender ABACUS
+Finanzbuchhaltung
+
+ mit dem ABACUS-Explorer und mit Saldovorträgen
+
+und Vorjahreszahlen umgehen.
+ verschiedene Geschäftsfälle anhand von Belegen
+buchen. Sie kennen verschiedene Reportings-Tools.
+ den Umfang und die Reihenfolge des
+Jahresabschlusses erklären.
+
+
+
+
+
+
+
+
+
+4
+
+20
+
+6.2 An der Kantonsschule
+Baden:
+Buchhaltungssoftware
+oder Vorbereitung IDPA
+
+ Schuleigene Zitierregeln anwenden
+ Verschiedene Methoden (z.B. Interviewtechnik) zur
+Verfassung einer schriftlichen Arbeit anwenden
+ Arbeitsprozess schriftlich dokumentieren
+
+
+
+
+
+
+1
+
+ABACUS Explorer
+Saldovorträge, Vorjahreszahlen
+Buchen von Geschäftsfällen
+anhand von Belegen
+Reporting (Journale,
+Kontoauszug,
+Bilanz/Erfolgsrechnung)
+Buchungsarten
+Jahresabschluss
+
+ Nach erfolgreicher
+Schlussprüfung wird
+Zertifikat "Anwender/in
+ABACUS
+Finanzbuchhaltung"
+erlangt.
+
+Themenfindung mit
+Formulierung einer relevanten
+interdisziplinären Fragestellung
+Analyse von fachlichen
+Informationen und deren
+Vernetzung zu einer
+schriftlichen Arbeit
+Verfassung von Projektjournal
+zur Dokumentation, Reflexion
+und Planung des Arbeitsprozesses
+
+ Vgl. 4.4. schriftliche
+Informationsverarbeitung
+
+Übersicht über die Verteilung der Lektionen (3. Semester: 4 x 20 Lektionen und 4. Semester: 4 x 20):
+
+Lerngebiet
+Modul „Vertiefen & Vernetzen“:
+Überfachliche Kompetenzen
+Arbeit Vertiefen & Vernetzen
+Praktische kaufmännische Erfahrung
+Schule:
+Theorie
+2 IDAF
+ABACUS oder Vorbereitung IDPA
+Praktische kaufmännische Erfahrung
+Betrieb (1 Jahreslektion im 4. Sem.)
+Total
+
+3. Semester
+
+2
+
+4. Semester
+
+3
+
+Total
+
+7
+30
+
+3
+
+15
+8
+
+29
+8
+20
+
+80
+
+40
+100
+
+40
+160
+
+60
+
+40
+
+Seite 187
+
+Lehrplan
+Wirtschaftsmittelschule 2015
+2
+
+Der Richtwerte von 7 und 15 Lektionen im 3. Semester beziehen sich auf das Erarbeiten der Theorie. Zusätzlich zu berücksichtigen sind für das dritte Semester
+die Arbeit „Vertiefen und Vernetzen“ im Umfang von 30 und die IDAF im Umfang von 8 Lektionen.
+3
+
+Der Richtwerte von 3, 29 und 20 Lektionen im 4. Semester beziehen sich auf das Erarbeiten und Vertiefen der Theorie in den Lerngebieten „Überfachliche
+Kompetenzen“ und „Praktische kaufmännische Erfahrung Schule“ sowie auf das Lerngebiet „Buchhaltungssoftware / Vorbereitung IDPA“. Zusätzlich wird im 4.
+Semester eine IDAF im Umfang von 8 Lektionen geschrieben.
+
+Seite 188
+
+Lehrplan
+Wirtschaftsmittelschule 2015
+
+Fach Italienisch
+1. Allgemeines
+
+Grundlagen
+
+Lektionenverteilung
+Schlussprüfung
+
+-
+
+Verordnung über die eidgenössische Berufsmaturität (Berufsmaturitätsverordnung BMV) 2009
+Rahmenlehrplan für die Berufsmaturität 2012
+Verordnung SBFI, Kauffrau/Kaufmann vom September 2011
+Bildungsplan Kauffrau/Kaufmann EFZ vom 21. November 2014 für die schulisch organisierte Grundbildung
+1. Sem.
+3
+
+2. Sem.
+3
+
+3. Sem.
+3
+
+4. Sem.
+3
+
+Einbezug in Abschlusszertifikate
+
+5. Sem.
+3
+
+6. Sem.
+3
+
+BM und EFZ
+
+2. Allgemeine Bildungsziele
+Fremdsprachen sind in der mehrsprachigen Schweiz und in einer globalisierten Welt eine unerlässliche Voraussetzung für die Pflege zwischenmenschlicher Beziehungen und für eine erfolgreiche
+berufliche Tätigkeit im In- und Ausland. Sie sichern die Studierfähigkeit, motivieren zum selbstverantwortlichen und lebenslangen Lernen und bilden die Persönlichkeit, indem andere Kulturen
+erschlossen sowie Gemeinsamkeiten und Unterschiede zur eigenen kulturellen Herkunft entdeckt werden. Der Unterricht in der dritten Landessprache leistet überdies einen wichtigen Beitrag zur
+Stärkung der nationalen Kohäsion.
+Die Lerngebiete und fachlichen Kompetenzen werden hauptsächlich durch interaktives Sprachhandeln vermittelt und gefestigt. Die Lernenden erweitern das sprachliche Repertoire und entwickeln
+Kommunikationsstrategien in unterschiedlichen Lernsituationen sowie in Verbindung mit anderen Fächern. Der Kompetenzaufbau wird auf Schulebene weiter unterstützt durch zweisprachigen
+Unterricht, Immersionsprojekte, Aufenthalte in anderen Sprachgebieten und Austausch von Lernenden.
+Im Fremdsprachenunterricht gilt der Grundsatz der integrierten Kompetenzen. Die Unterrichtseinheiten zeichnen sich dadurch aus, dass sich die Lerngebiete gegenseitig durchdringen und dass
+mehrere Kompetenzen ineinander greifen (z.B. ein Thema wird im Unterrichtsgespräch oder mittels eines Hörtexts eingeführt, anschliessend wird dazu ein Text gelesen und sein kultureller
+Hintergrund erschlossen; zum Abschluss beantworten die Lernenden schriftlich vorgegebene Verständnisfragen). Im gesamten Kompetenzerwerb wie auch in der Auseinandersetzung mit
+kulturellen Themen werden sprachliche Lernstrategien eingeübt.
+Eines der Lerngebiete ist der interkulturellen Verständigung und der Kultur gewidmet, wobei neben Literatur und anderen Künsten auch Wissenschaft, Technik, Wirtschaft und Politik in ihren
+kulturell bedeutsamen Aspekten betrachtet werden. Im Typ Wirtschaft des mit dem Beruf (EFZ) verwandten FH-Fachbereichs Wirtschaft und Dienstleistungen nimmt die Beschäftigung mit
+literarischen und anderen künstlerischen Ausdrucksformen entsprechend der höheren Lektionenzahl einen breiteren Raum ein.
+Als Bezugsrahmen für den Unterricht im Bereich der vier Grundfertigkeiten (Hörverstehen, Lesen, Sprechen, Schreiben) dient der Gemeinsame Europäische Referenzrahmen für Sprachen (GER).
+Das jeweils zu erreichende Niveau nach GER wird im Teil «Lerngebiete und fachliche Kompetenzen» in zusammengefasster Form angegeben. Dies erleichtert es den Lehrkräften, sich beim
+Erarbeiten der Fachlehrpläne ebenfalls auf die Deskriptoren des GER und des Europäischen Sprachenportfolios (ESP) abzustützen. Am Ende des Berufsmaturitätsunterrichts verfügen die
+Lernenden über Mindestkompetenzen im Bereich des Niveaus B1 (Lerngebiete und fachliche Kompetenzen).
+
+Seite 189
+
+Lehrplan
+Wirtschaftsmittelschule 2015
+3. Überfachliche Kompetenzen
+Die Lernenden werden in den folgenden überfachlichen Kompetenzen besonders gefördert:
+
+
+
+
+
+
+
+Reflexive Fähigkeiten: die eigenen Sprachkenntnisse einschätzen, dazu Bilanz ziehen und Lernschritte planen
+Sozialkompetenz: mit Meinungen anderer sowie mit Widerständen und Konflikten konstruktiv umgehen
+Sprachkompetenz: Interpretations-, Kommunikations- und Präsentationsstrategien einsetzen; Sprache als grundlegendes Medium von Kommunikation, Welterschliessung und
+Identitätsbildung verstehen
+Interkulturelle Kompetenz: den eigenen kulturellen Hintergrund kennen, Offenheit gegenüber anderen Kulturen entwickeln und sich im Dialog der Kulturen einbringen; gesellschaftliche
+Entwicklungen in Gegenwart und Geschichte wahrnehmen und vergleichen
+Arbeits- und Lernverhalten: effiziente Lern- und Arbeitsstrategien entwickeln sowie diese selbstständig und kooperativ anwenden und auswerten
+Umgang mit Informations- und Kommunikationstechnologien (IKT-Kompetenzen): IKT zur Informationsgewinnung und -vermittlung selbstständig und bewusst einsetzen (Recherchen,
+Textverarbeitung, Präsentationen); Onlinehilfen wie Wörterbücher und Lernprogramme für selbstständiges Lernen nutzen; webbasierte Plattformen zur Kommunikation und Publikation
+im persönlichen und fachlichen Bereich verwenden
+
+Seite 190
+
+Lehrplan
+Wirtschaftsmittelschule 2015
+
+4. Lerngebiete und fachliche Kompetenzen
+
+Sem.
+
+Richtwerte
+Lektionen
+
+Lerngebiete und
+Teilgebiete
+
+Fachliche Kompetenzen
+
+Sem.
+1
+
+Richtwe
+rte
+Lektion
+en
+
+Lerngebiete und Teilgebiete
+
+Fachliche Kompetenzen
+
+1
+
+25
+
+1. Rezeption
+
+Die Lernenden können:
+
+1
+
+11
+
+1.1. Hörverstehen und Seh-/
+Hörverstehen
+
+
+
+
+
+in überblickbaren Sachinformationen über alltags- oder
+berufsbezogene Themen die Hauptaussagen und
+Einzelinformationen erkennen (z.B. technische
+Anleitungen zur Bedienung von Geräten verstehen oder
+die Hauptpunkte von Radionachrichten erfassen)
+Reden oder Gespräche vorwiegend aus dem eigenen
+Fachgebiet verstehen, wenn deutlich und in der
+Standardsprache gesprochen wird
+
+Unterrichtsinhalte /
+Konkretisierungen
+
+IDAF / Hinweise /
+Empfehlungen
+
+
+
+
+Anweisungen der Lehrperson
+Dialoge im Lehrbuch, kurze und
+einfache Audiodateien
+verstehen (z.B. Dialog zur
+Begrüssung, sich vorstellen, den
+Tagesablauf einer Person,
+Zahlen, Bestellung im
+Restaurant), Freizeitaktivitäten
+und Interessen, Lieder als
+Hörverstehen
+Ausfüllen eines einfachen
+Formulars aufgrund auditiv
+erfasster Informationen auf
+einfachem Niveau (Namen,
+Alter, Wohnort etc); Vorstellen
+einer Familie anhand eines
+Stammbaums
+
+
+
+
+Konzentrationsfähigkeit
+Strategien erarbeiten für
+das Hörverstehen
+
+Lehrbuchtexte, Texte aus dem
+Alltag (z.B. eine E-mail,
+Bestätigung oder Absage einer
+Einladung, Tagesablauf,
+Reiseberichte. Speisekarten,
+Fahrpläne, Mitteilungen und
+Wetterbericht)
+Alltagssituationen, Lieder,
+filastrocche, poesie di festività
+
+
+
+Lesetechniken (diagonales
+Lesen, aus dem Kontext
+den Inhalt eines Textes
+erkennen)
+Schlüsselbegriffe finden
+
+
+
+14
+
+1
+
+1.2. Leseverstehen
+
+
+
+vertraute Texte nach gewünschten Informationen
+durchsuchen, um eine bestimmte Aufgabe zu lösen
+
+
+
+
+
+Seite 191
+
+Lehrplan
+Wirtschaftsmittelschule 2015
+1
+
+15
+
+2. Mündliche Produktion
+und Interaktion
+
+Die Lernenden können:
+
+7
+
+2.1. Mündliche Produktion
+
+
+
+
+1
+
+
+6
+
+2.2. Mündliche Interaktion
+
+
+
+
+1
+
+
+
+
+
+
+2
+1
+
+2.3.Sprachmittlung/Mediatio
+n (Begriff gemäss GER):
+mündlich aus der
+eigenen oder der
+Zielsprache
+
+
+
+eine gut verständliche Aussprache pflegen und die
+wichtigsten phonetischen Regeln richtig anwenden
+mit dem zur Verfügung stehenden Wortschatz in
+Alltagssituationen leicht zögernd oder mithilfe von
+Umschreibungen zurechtkommen
+Themen aus ihren Interessen- bzw. beruflichen
+Spezialgebieten zusammenhängend präsentieren und
+Nachfragen beantworten
+
+
+
+ein breites Spektrum einfacher sprachlicher Mittel
+(Wortschatz, Redewendungen, Strukturen) so flexibel und
+korrekt einsetzen, dass sich die Lernenden ohne allzu
+störende Pausen der Situation und dem Gegenüber
+angepasst ausdrücken
+an Gesprächen und beruflichen Besprechungen über
+vertraute Themen teilnehmen, persönliche Meinungen
+ausdrücken und Informationen austauschen
+zielorientiert kooperieren, an Dienstleistungsgesprächen
+(Begriff gemäss GER) teilnehmen und dabei die eigene
+Meinung und Reaktion begründen und erklären
+Interviews führen, indem sie detailliertere Informationen
+einholen und Aussagen zusammenfassen
+auch weniger routinemässige Situationen mündlich
+bewältigen (z.B. erklären, wenn etwas problematisch ist,
+oder sich beschweren)
+
+
+
+
+wichtige Aussagen zu Themen von persönlichem oder
+aktuellem Interesse (z.B. den Wetterbericht oder
+technische Anweisungen) anderen Personen, je nach
+Situation, in der eigenen oder der Zielsprache mit
+einfachen Formulierungen oder mithilfe von
+Umschreibungen, erklärend weitergeben
+
+
+
+
+
+
+
+
+
+Schulbuchtexte aus dem Alltag
+in Dialog umsetzen
+Sie übernehmen eine bestimmte
+Rolle für einen kurzen Dialog, z.
+B. sich vorstellen, Reservation,
+Bestellung, nach dem Weg oder
+Fahrplan fragen
+Lieder und Texte zur Pflege der
+Aussprache
+
+
+
+Lehrbuchtexte
+vereinfachte Texte aus dem
+Alltag in kurze Dialoge umsetzen
+Rollenspiele, Simulationen von
+Alltagssituationen
+
+
+
+
+
+
+
+Aussprache anhand von
+online Videos bzw.
+Plattformen üben und auf
+autonome Weise
+verbessern
+Lieder zusammen singen
+und Gedichte lernen, um
+die Aussprache sowie die
+Satzmelodie zu üben
+einfache Satzstrukturen
+für den Small-Talk
+einführen (z.B. anhand von
+Videos)
+in kleinen Gruppen (oder
+Partnerarbeit) kleine
+Rollenspiele erstellen und
+präsentieren
+
+Einfache Audio- oder Textdatei
+hören/lesen und den Inhalt
+weitergeben
+
+Seite 192
+
+Lehrplan
+Wirtschaftsmittelschule 2015
+1
+
+10
+
+3. Schriftliche Produktion
+und Interaktion
+
+Die Lernenden können:
+
+7
+
+3.1. Schriftliche Produktion
+
+
+
+
+
+1
+
+
+
+
+
+einfache Karten (Ferien) und Emails
+kurze Beschreibungen
+(Bildergeschichten)
+kurze Texte in der Gegenwart
+und in der Vergangenheit
+schreiben (z.B.
+Kindheitserinnerungen, Ferien)
+Konjugationsübungen der
+einfachen Verben
+Basis-Übungen zur Grammatik
+
+in Briefen und Mitteilungen einfache Informationen von
+unmittelbarer Bedeutung austauschen
+Notizen mit einfachen Informationen schreiben
+
+
+
+Kurzbriefwechsel (E-Mail, SMS)
+
+
+
+Online Blogs recherchieren
+und kurze Texte schreiben
+
+die wichtigsten Inhalte vertrauter mündlicher und
+schriftlicher Texte, je nach Situation, in der gemeinsamen
+oder in der eigenen Sprache mit einfachen
+Formulierungen oder mithilfe eines Wörterbuches für
+andere Personen notieren
+
+
+
+
+
+
+Lehrbuchwortschatz. Begriffe
+aus der Unterrichtssprache
+vereinfachte Texte aus dem
+Alltag
+vielfältige Übungen zum BasisWortschatz
+Wortfeldübungen
+Synonyme und Antonyme
+
+
+
+
+Fehleranalyse bei Korrekturen
+Selbstevaluation in Lehrmitteln
+
+
+
+Vergleich mit anderen
+Sprachen (Französisch,
+Spanisch)
+online Übungen für den
+Spracherwerb mit
+Korrekturmöglichkeiten,
+z.B.(Vokabellernen,
+Konjugationsdrill usw.)
+
+die Regeln der Rechtschreibung, Grammatik und
+Textgestaltung so anwenden, dass die Texte verständlich
+sind
+zu vertrauten Themen einfache, zusammenhängende
+Texte verfassen
+kurze Berichte in einem üblichen Standardformat
+schreiben, um Sachinformationen weiterzugeben und
+Handlungen zu begründen
+
+
+
+
+
+
+
+1
+
+3.2. Schriftliche Interaktion
+
+
+
+1
+
+2
+
+Sprachmittlung/Mediat
+ion (Begriff gemäss
+GER): schriftlich aus
+der eigenen oder der
+Zielsprache
+
+1
+
+1
+
+
+
+3.3.
+
+3
+
+4. Sprachreflexion und
+Strategien
+
+Die Lernenden können:
+
+1
+
+4.1. Selbstevaluation
+
+
+
+
+1
+
+
+Sprachenlernen mittels Checklisten und Einträgen im
+Dossier in ihrem Sprachenportfolio evaluieren
+mit Hilfe des Sprachenportfolios und mit Unterstützung
+der Lehrperson Ziele zu ihren sprachlichen Kompetenzen
+formulieren und Lernschritte planen
+über das Erlernen von verschiedenen Sprachen
+nachdenken
+
+
+
+
+
+
+
+
+
+Verschiedene
+Sprachebenen erkennen
+(formell, informell)
+Textgestaltungskompetenz
+sprachlich einfaches
+Interview-Video studieren
+und eines selber schriftlich
+erstellen
+
+Seite 193
+
+Lehrplan
+Wirtschaftsmittelschule 2015
+1
+
+4.2. Rezeptionsstrategien
+
+
+
+
+1
+
+
+1
+
+4.3. Produktionsstrategien
+
+
+
+
+1
+
+eine Vielfalt von Verstehensstrategien einsetzen (z.B.
+beim Hören und Lesen Schlüsselwörter erkennen oder
+Wörter aus dem Kontext erschliessen)
+Lesestrategien wie überfliegendes Lesen, selektives
+Lesen, Querlesen, Vermutungen über den weiteren
+Textverlauf oder intelligentes Raten gezielt einsetzen
+Wörterbücher und elektronische Medien als Lernhilfen
+adäquat anwenden
+
+
+
+mit dem vorhandenen Sprachmaterial kreativ umgehen,
+um neue Ausdrucksweisen zu erschliessen
+den Schreibprozess planen (d.h. mit
+Textproduktionsstrategien wie Brainstorming, Gliederung
+der Ideen, Entwerfen und Überarbeiten umgehen)
+
+
+
+
+
+
+
+2
+
+1
+
+1
+
+5. Soziokulturelle Merkmale
+
+Die Lernenden können:
+
+5.1. Soziokulturelle
+Unterschiede und
+Höflichkeitskonvention
+en
+
+
+
+
+
+die wichtigsten soziokulturellen Unterschiede (Sitten,
+Denkweisen, Verhalten) zwischen der fremden und der
+eigenen Sprachgemeinschaft erkennen und angemessen
+handeln
+die wichtigsten Höflichkeitskonventionen anwenden (z.B.
+die formalen Anredeformen, korrekte Dankes- und
+Grussformeln)
+
+
+
+
+
+
+1
+
+Bei Audiodateien auf
+Schlüsselbegriffe achten
+Lesestrategien anwenden
+Umgang mit dem Wörterbuch
+
+
+
+
+
+
+Die ECHO-Strategie
+anwenden anhand der
+Hörverständnisse
+Textinhalt aus dem Kontext
+herauslesen
+einen Text anhand der
+Hilfsmittel (Wörterbuh
+online/Papierformat)
+verstehen
+
+Ableiten von Wörtern (Wortfeld)
+Brainstorming zu einem Thema
+erstellen für eine einfache kleine
+Berichterstattung zum Thema
+(Diskussionen in kleinen
+Gruppen)
+Strukturieren eines Textes
+
+
+
+Bedeutung der nonverbalen Elemente der
+Kommunikation verstehen
+und umsetzen
+
+Didaktisch aufbereite kurze
+News
+Kurze Videosequenzen
+Sprichwörter
+Begrüssung im italienischsprechendem Raum; Mimik und
+Gestik
+
+
+
+
+Umgangsformen
+Aufgeschlossenheit und
+Neugier gegenüber einer
+anderen Kultur
+
+5
+
+6. Kultur und interkulturelle
+Verständigung
+
+Die Lernenden können:
+
+1
+
+6.1. Persönliches und
+berufliches Umfeld
+
+
+
+Erfahrungen aus ihrem gewohnten Umfeld mit Berichten
+über ähnliche Ereignisse oder Situationen aus fremden
+Kulturen vergleichen
+
+
+
+
+
+einfache Texte
+Dialoge
+Alltagssituationen szenisch
+darstellen
+
+
+
+
+Dankes-und Grussformel
+Rollenspiele: die
+kulinarische Tradition
+Italiens/des Tessins
+
+2
+
+6.2. Zeitgeschehen und
+Medien
+
+
+
+Merkmale der Berichterstattung über Fragen des
+Zeitgeschehens in den Medien der Zielsprache erfassen
+und mit der Wahrnehmung der Sachverhalte in der
+eigenen Kultur vergleichen
+die Medienlandschaft in der Zielsprache in ihren
+Grundzügen verstehen
+
+
+
+
+
+
+einfache Zeitungsausschnitte
+Lieder
+Fumetti
+Veranstaltungskalender
+verstehen und kommentieren
+
+
+
+Informations- und
+Kommunikationstechnolog
+ien
+Videosequenzen
+(Werbespots verstehen
+und analysieren)
+
+1
+
+1
+
+
+
+
+Seite 194
+
+Lehrplan
+Wirtschaftsmittelschule 2015
+1
+
+6.5. Wissenschaft, Umwelt
+und Kultur
+
+
+
+Analogien und Unterschiede in der
+Medienberichterstattung zu Fragen von Wissenschaft,
+Umwelt und Kultur erkennen
+
+
+
+
+
+Zeitungsartikel
+Dokumentationen
+Feste und Bräuche kennenlernen
+und vergleichen
+
+
+
+Tagesschau (Podcast)
+
+1
+
+6.6. Literatur und andere
+Künste
+
+
+
+kürzere literarische Texte, Comics und Lieder lesen und
+beschreiben sowie persönliche Reaktionen darauf
+formulieren
+Beispiele aus bildender Kunst und Film nach Anleitung
+beschreiben sowie Beobachtungen und Eindrücke dazu
+formulieren
+Werke im gesellschaftlichen und geschichtlichen Umfeld
+einordnen
+
+
+
+
+
+
+Comics
+Vignetten
+Lieder
+literarische Zitate
+
+
+
+Wichtigkeit der Ironie in
+der italienischsprachigen
+Kulturtradition
+kurze Videosequenzen mit
+einfachem sprachlichem
+Inhalt (Werbung,
+Trickfilme)
+
+1
+
+1
+
+
+
+
+
+
+Seite 195
+
+Lehrplan
+Wirtschaftsmittelschule 2015
+
+Sem.
+
+Richtwerte
+Lektionen
+
+Lerngebiete und
+Teilgebiete
+
+Fachliche Kompetenzen
+
+Sem.
+2
+
+Richtwe
+rte
+Lektion
+en
+
+Lerngebiete und Teilgebiete
+
+Fachliche Kompetenzen
+
+2
+
+15
+
+1. Rezeption
+
+Die Lernenden können:
+
+2
+
+8
+
+1.1. Hörverstehen und Seh-/
+Hörverstehen
+
+
+
+
+
+7
+
+1.2. Leseverstehen
+
+in überblickbaren Sachinformationen über alltags- oder
+berufsbezogene Themen die Hauptaussagen und
+Einzelinformationen erkennen (z.B. technische
+Anleitungen zur Bedienung von Geräten verstehen oder
+die Hauptpunkte von Radionachrichten erfassen)
+Reden oder Gespräche vorwiegend aus dem eigenen
+Fachgebiet verstehen, wenn deutlich und in der
+Standardsprache gesprochen wird
+
+vertraute Texte nach gewünschten Informationen
+durchsuchen, um eine bestimmte Aufgabe zu lösen
+
+Unterrichtsinhalte /
+Konkretisierungen
+
+IDAF / Hinweise /
+Empfehlungen
+
+
+
+
+Anweisungen der Lehrperson,
+Dialoge im Lehrbuch, einfache
+Audiodateien verstehen (z.B.
+Dialog verstehen, Beschreibung
+einer Person, den Tages- und
+Wochenplan, die Uhrzeit
+verstehen, eine
+Reiseinformation: Namen,
+Reiseziel, Preis des Billets,
+Unterkunft)
+
+
+
+Lieder als
+Hörverstehensübung
+
+
+
+Lehrbuchtexte, Texte aus dem
+Alltag (z.B. eine E-mail,
+Wochenplan, Ferien, die eigene
+Lebensgeschichte, die
+Arbeitswelt), Alltagssituationen
+
+
+
+
+Lesestrategien entwickeln
+längere Texte lesen und
+verstehen; z.B.
+vereinfachter
+Zeitungsartikel mit Fragen
+und Übungen zum
+Vokabular
+Liedertexte verstehen
+(wörtlich) und erste
+Interpretationsstrategie
+entwickeln
+
+2
+
+
+2
+
+12
+
+2. Mündliche Produktion
+und Interaktion
+
+Die Lernenden können:
+
+Seite 196
+
+Lehrplan
+Wirtschaftsmittelschule 2015
+7
+
+2.1. Mündliche Produktion
+
+
+
+
+
+2
+
+eine gut verständliche Aussprache pflegen und die
+wichtigsten phonetischen Regeln richtig anwenden
+mit dem zur Verfügung stehenden Wortschatz in
+Alltagssituationen leicht zögernd oder mithilfe von
+Umschreibungen zurechtkommen
+Themen aus ihren Interessen- bzw. beruflichen
+Spezialgebieten zusammenhängend präsentieren und
+Nachfragen beantworten
+
+
+
+
+Schulbuchtexte aus dem Alltag
+in Dialog umsetzen
+Sie übernehmen eine bestimmte
+Rolle für einen kurzen Dialog, z.
+B. sich vorstellen, Reservation,
+Bestellung, nach dem Weg oder
+Fahrplan fragen
+
+
+
+
+4
+
+2.2. Mündliche Interaktion
+
+
+
+
+2
+
+
+
+
+
+1
+
+Sprachmittlung/Mediat
+ion (Begriff gemäss
+GER): mündlich aus der
+eigenen oder der
+Zielsprache
+
+2
+
+2
+
+
+
+2.3.
+
+12
+
+3. Schriftliche Produktion
+und Interaktion
+
+ein breites Spektrum einfacher sprachlicher Mittel
+(Wortschatz, Redewendungen, Strukturen) so flexibel und
+korrekt einsetzen, dass sich die Lernenden ohne allzu
+störende Pausen der Situation und dem Gegenüber
+angepasst ausdrücken
+an Gesprächen und beruflichen Besprechungen über
+vertraute Themen teilnehmen, persönliche Meinungen
+ausdrücken und Informationen austauschen
+zielorientiert kooperieren, an Dienstleistungsgesprächen
+(Begriff gemäss GER) teilnehmen und dabei die eigene
+Meinung und Reaktion begründen und erklären
+Interviews führen, indem sie detailliertere Informationen
+einholen und Aussagen zusammenfassen
+auch weniger routinemässige Situationen mündlich
+bewältigen (z.B. erklären, wenn etwas problematisch ist,
+oder sich beschweren)
+
+
+
+
+wichtige Aussagen zu Themen von persönlichem oder
+aktuellem Interesse (z.B. den Wetterbericht oder
+technische Anweisungen) anderen Personen, je nach
+Situation, in der eigenen oder der Zielsprache mit
+einfachen Formulierungen oder mithilfe von
+Umschreibungen, erklärend weitergeben
+
+
+
+
+
+Lehrbuchtexte
+Texte aus dem Alltag in Dialog
+umsetzen
+Rollenspiele, Simulationen von
+Alltagssituationen
+
+
+
+
+
+
+Einfache Audio- oder Textdatei
+hören/lesen und den Inhalt
+weitergeben
+
+
+
+
+Sie übernehmen eine
+bestimmte Rolle für einen
+einfachen Dialog, z. B. sich
+und die Familie vorstellen,
+über sich und die Kindheit
+sprechen, Reservation,
+Bestellung, nach dem Weg
+oder Fahrplan fragen, über
+die Ferien sprechen
+Lieder und Texte zur
+Pflege der Aussprache
+einfache Satzstrukturen
+für den Small-Talk
+einführen (z.B. anhand von
+Videos)
+in Partnerarbeit
+komplexere Rollenspiele
+erstellen und präsentieren
+einfache vorgegebene
+Satzstrukturen aneignen,
+um die eigene Meinung zu
+äussern
+
+Informationen mündlich
+weitergeben
+zu einer Aussage Stellung
+nehmen
+
+Die Lernenden können:
+
+Seite 197
+
+Lehrplan
+Wirtschaftsmittelschule 2015
+7
+
+3.1. Schriftliche Produktion
+
+
+
+
+2
+
+
+
+die Regeln der Rechtschreibung, Grammatik und
+Textgestaltung so anwenden, dass die Texte verständlich
+sind
+zu vertrauten Themen einfache, zusammenhängende
+Texte verfassen
+kurze Berichte in einem üblichen Standardformat
+schreiben, um Sachinformationen weiterzugeben und
+Handlungen zu begründen
+
+
+
+
+
+
+
+3
+
+3.2. Schriftliche Interaktion
+
+
+
+2
+
+
+2
+
+
+
+Chatkorrespondenz,
+Emailwechsel
+
+die wichtigsten Inhalte vertrauter mündlicher und
+schriftlicher Texte, je nach Situation, in der gemeinsamen
+oder in der eigenen Sprache mit einfachen
+Formulierungen oder mithilfe eines Wörterbuches für
+andere Personen notieren
+
+
+
+Lehrbuchwortschatz. Begriffe
+aus der Unterrichtssprache
+Texte aus dem Alltag
+
+
+
+vielfältige Übungen zum
+Wortschatz: Lückentexte,
+Wortfeldübungen,
+Synonyme und Antonyme
+kleine Übersetzungen
+
+4. Sprachreflexion und
+Strategien
+
+Die Lernenden können:
+
+1
+
+4.1. Selbstevaluation
+
+
+
+2
+
+
+1
+
+2
+
+erste Briefe schreiben
+
+3
+
+
+
+4.2. Rezeptionsstrategien
+
+
+
+
+
+
+
+
+Zusammenfassungen zu
+einfachen Texten
+schreiben
+kurze Beschreibungen
+(Bildergeschichten)
+
+
+
+
+
+
+2
+
+
+
+in Briefen und Mitteilungen einfache Informationen von
+unmittelbarer Bedeutung austauschen
+Notizen mit einfachen Informationen schreiben
+
+3.3.Sprachmittlung/Mediatio
+n (Begriff gemäss GER):
+schriftlich aus der
+eigenen oder der
+Zielsprache
+
+2
+
+Kurzbriefe
+kurze Texte in der Gegenwart
+und in der Vergangenheit
+schreiben
+(Wochenendaktivitäten,
+Hobbys)
+Konjugationsübungen der
+einfachen und irregulären
+Verbgruppen
+Übungen zur Basis-Grammatik
+
+
+
+
+
+Sprachenlernen mittels Checklisten und Einträgen im
+Dossier in ihrem Sprachenportfolio evaluieren
+mit Hilfe des Sprachenportfolios und mit Unterstützung
+der Lehrperson Ziele zu ihren sprachlichen Kompetenzen
+formulieren und Lernschritte planen
+über das Erlernen von verschiedenen Sprachen
+nachdenken
+
+
+
+
+eine Vielfalt von Verstehensstrategien einsetzen (z.B.
+beim Hören und Lesen Schlüsselwörter erkennen oder
+Wörter aus dem Kontext erschliessen)
+Lesestrategien wie überfliegendes Lesen, selektives
+Lesen, Querlesen, Vermutungen über den weiteren
+Textverlauf oder intelligentes Raten gezielt einsetzen
+Wörterbücher und elektronische Medien als Lernhilfen
+adäquat anwenden
+
+
+
+Fehleranalyse bei Korrekturen
+Selbstevaluation in Lehrmitteln
+
+
+
+
+
+
+
+Bei Audiodateien auf
+Schlüsselbegriffe achten
+Lesestrategien anwenden
+Umgang mit dem Wörterbuch
+
+
+
+
+Vergleich mit anderen
+Sprachen (Französisch,
+Spanisch)
+online-Übungen für den
+Spracherwerb mit
+Korrekturmöglichkeiten,
+z.B.(Vokabellernen,
+Konjugationsdrill usw.)
+Die ECHO-Strategie
+anwenden anhand der
+Hörverständnisse
+Textinhalt aus dem Kontext
+herauslesen
+
+Seite 198
+
+Lehrplan
+Wirtschaftsmittelschule 2015
+1
+
+4.3. Produktionsstrategien
+
+
+
+2
+
+2
+
+
+
+1
+
+5. Soziokulturelle Merkmale
+
+Die Lernenden können:
+
+1
+
+5.1. Soziokulturelle
+Unterschiede und
+Höflichkeitskonvention
+en
+
+
+
+2
+
+
+
+2
+
+die wichtigsten soziokulturellen Unterschiede (Sitten,
+Denkweisen, Verhalten) zwischen der fremden und der
+eigenen Sprachgemeinschaft erkennen und angemessen
+handeln
+die wichtigsten Höflichkeitskonventionen anwenden (z.B.
+die formalen Anredeformen, korrekte Dankes- und
+Grussformeln)
+
+8
+
+6. Kultur und interkulturelle
+Verständigung
+
+Die Lernenden können:
+
+1
+
+6.2. Zeitgeschehen und
+Medien
+
+
+
+
+2
+
+
+
+
+
+Ableiten von Wörtern (Wortfeld)
+Brainstorming
+Strukturieren eines Textes
+
+
+
+Bedeutung der nonverbalen Elemente der
+Kommunikation verstehen
+und umsetzen
+
+
+
+Didaktisch aufbereite kurze
+News und Sachtexte
+Kurze Videosequenzen
+
+
+
+Jugendsprache, SMSSprache: Bedeutung und
+Gebrauch verstehen und
+reflektieren
+Sozialkompetenzen
+reflektieren
+
+
+
+
+
+Merkmale der Berichterstattung über Fragen des
+Zeitgeschehens in den Medien der Zielsprache erfassen
+und mit der Wahrnehmung der Sachverhalte in der
+eigenen Kultur vergleichen
+die Medienlandschaft in der Zielsprache in ihren
+Grundzügen verstehen
+
+
+
+
+
+
+
+einfache Zeitungsausschnitte
+Lieder
+Videosequenzen/Kurzdokus
+Fumetti
+Das italienische Schulsystem in
+Grundzügen
+
+
+
+
+
+1
+
+6.5. Wissenschaft, Umwelt
+und Kultur
+
+
+
+Analogien und Unterschiede in der
+Medienberichterstattung zu Fragen von Wissenschaft,
+Umwelt und Kultur erkennen
+
+
+
+
+
+Zeitungsartikel
+Tagesschau
+Dokumentationen
+
+6
+
+6.6. Literatur und andere
+Künste
+
+
+
+kürzere literarische Texte, Comics und Lieder lesen und
+beschreiben sowie persönliche Reaktionen darauf
+formulieren
+Beispiele aus bildender Kunst und Film nach Anleitung
+beschreiben sowie Beobachtungen und Eindrücke dazu
+formulieren
+Werke im gesellschaftlichen und geschichtlichen Umfeld
+einordnen
+
+
+
+Erste literarische Texte (z.B.
+Mafia, amore e polizia, ALMA
+Ed.), mit Einführung des entspr.
+Basisvokabulars
+Didaktisch aufbereitete
+Belletristik
+
+2
+
+2
+
+mit dem vorhandenen Sprachmaterial kreativ umgehen,
+um neue Ausdrucksweisen zu erschliessen
+den Schreibprozess planen (d.h. mit
+Textproduktionsstrategien wie Brainstorming, Gliederung
+der Ideen, Entwerfen und Überarbeiten umgehen)
+
+
+
+
+
+
+
+
+Informations- und
+Kommunikationstechnolog
+ien
+Videosequenzen einfacher
+Dokumente zu versch.
+Themen (z.B: Mafia (zur
+Literatur), wichtige
+aktuelle Ereignisse
+vereinfacht vermitteln
+anhand von
+Zeitungsartikeln oder
+Videosequenzen)
+Kulturelle Unterschiede
+erkennen und sich darüber
+äussern anhand von
+Podcasts, Texte oder
+Bilder
+
+Seite 199
+
+Lehrplan
+Wirtschaftsmittelschule 2015
+
+Sem.
+
+Richtwerte
+Lektionen
+
+Unterrichtsinhalte /
+Konkretisierungen
+
+IDAF / Hinweise /
+Empfehlungen
+
+in überblickbaren Sachinformationen über alltags- oder
+berufsbezogene Themen die Hauptaussagen und
+Einzelinformationen erkennen (z.B. technische
+Anleitungen zur Bedienung von Geräten verstehen oder
+die Hauptpunkte von Radionachrichten erfassen)
+Reden oder Gespräche vorwiegend aus dem eigenen
+Fachgebiet verstehen, wenn deutlich und in der
+Standardsprache gesprochen wird
+
+
+
+Komplexere Unterrichtssprache,
+Tondokumente, Video
+verschiedenen
+Schwierigkeitsgrades mit Fragen
+zum Hörverständnis
+Liedtexte mit Analyse
+
+
+
+vertraute Texte nach gewünschten Informationen
+durchsuchen, um eine bestimmte Aufgabe zu lösen
+
+
+
+Vereinfachte Literatur oder
+didaktisch bearbeitete
+Zeitungen und Zeitschriften,
+Gedichte, Lieder
+
+
+
+
+szenische Darstellungen
+Dialoge nach Rollenvorgaben
+gestalten z. B: Reise buchen,
+Verkauf und Einkaufssituationen,
+eigene Mini-Autobiographie
+darstellen
+
+
+
+Lerngebiete und
+Teilgebiete
+
+Fachliche Kompetenzen
+
+Sem.
+
+Richtwe
+rte
+Lektion
+en
+
+Lerngebiete und Teilgebiete
+
+Fachliche Kompetenzen
+
+3
+
+16
+
+1. Rezeption
+
+Die Lernenden können:
+
+3
+
+8
+
+1.1. Hörverstehen und Seh-/
+Hörverstehen
+
+
+
+
+
+8
+
+1.2. Leseverstehen
+
+
+
+
+
+3
+
+3
+
+15
+
+2. Mündliche Produktion
+und Interaktion
+
+Die Lernenden können:
+
+8
+
+2.1. Mündliche Produktion
+
+
+
+
+3
+
+
+eine gut verständliche Aussprache pflegen und die
+wichtigsten phonetischen Regeln richtig anwenden
+mit dem zur Verfügung stehenden Wortschatz in
+Alltagssituationen leicht zögernd oder mithilfe von
+Umschreibungen zurechtkommen
+Themen aus ihren Interessen- bzw. beruflichen
+Spezialgebieten zusammenhängend präsentieren und
+Nachfragen beantworten
+
+
+
+
+
+
+
+
+
+
+Lieder als
+Hörverstehensübung
+Bewusstsein für
+verschiedene Textsorten
+und verschiedener Typen
+von Hörverständnis
+entwickeln
+Lesestrategien entwickeln
+längere Texte lesen und
+verstehen
+Liedertexte verstehen und
+Interpretationsstrategie
+vertiefen
+
+Kurzvorträge zu
+verschiedenen Themen mit
+Internetrecherche (z.B.
+versch. Regionen)
+Diskussionen zu aktuellen
+Themen
+
+Seite 200
+
+Lehrplan
+Wirtschaftsmittelschule 2015
+5
+
+2.2. Mündliche Interaktion
+
+
+
+
+3
+
+
+
+
+
+
+2
+
+Sprachmittlung/Mediat
+ion (Begriff gemäss
+GER): mündlich aus der
+eigenen oder der
+Zielsprache
+
+3
+
+3
+
+
+
+2.3.
+
+ein breites Spektrum einfacher sprachlicher Mittel
+(Wortschatz, Redewendungen, Strukturen) so flexibel und
+korrekt einsetzen, dass sich die Lernenden ohne allzu
+störende Pausen der Situation und dem Gegenüber
+angepasst ausdrücken
+an Gesprächen und beruflichen Besprechungen über
+vertraute Themen teilnehmen, persönliche Meinungen
+ausdrücken und Informationen austauschen
+zielorientiert kooperieren, an Dienstleistungsgesprächen
+(Begriff gemäss GER) teilnehmen und dabei die eigene
+Meinung und Reaktion begründen und erklären
+Interviews führen, indem sie detailliertere Informationen
+einholen und Aussagen zusammenfassen
+auch weniger routinemässige Situationen mündlich
+bewältigen (z.B. erklären, wenn etwas problematisch ist,
+oder sich beschweren)
+
+
+
+Diskussionen zu aktuellen
+Themen
+Dialoge nach Rollenvorgaben
+gestalten z. B: Reise buchen,
+Verkauf und
+Einkaufssituationen, eigene
+Mini-Autobiographie darstellen
+Präsentation mit
+anschliessendem Peerfeedback
+
+
+
+wichtige Aussagen zu Themen von persönlichem oder
+aktuellem Interesse (z.B. den Wetterbericht oder
+technische Anweisungen) anderen Personen, je nach
+Situation, in der eigenen oder der Zielsprache mit
+einfachen Formulierungen oder mithilfe von
+Umschreibungen, erklärend weitergeben
+
+
+
+
+Kurzzusammenfassungen
+einfache Übersetzungen
+
+Selbstvertrauen in Bezug auf
+die eigene Kreativität und den
+Umgang mit Fragestellungen
+
+die Regeln der Rechtschreibung, Grammatik und
+Textgestaltung so anwenden, dass die Texte verständlich
+sind
+zu vertrauten Themen einfache, zusammenhängende
+Texte verfassen
+kurze Berichte in einem üblichen Standardformat
+schreiben, um Sachinformationen weiterzugeben und
+Handlungen zu begründen
+
+
+
+
+Zusammenfassungen
+längere Berichte und
+Beschreibungen erfassen
+Verschiedene komplexere
+Grammatikübungen
+
+
+
+in Briefen und Mitteilungen einfache Informationen von
+unmittelbarer Bedeutung austauschen
+Notizen mit einfachen Informationen schreiben
+
+
+
+11
+
+3. Schriftliche Produktion
+und Interaktion
+
+Die Lernenden können:
+
+6
+
+3.1. Schriftliche Produktion
+
+
+
+
+3
+
+
+
+4
+
+3.2. Schriftliche Interaktion
+
+
+
+3
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Vertreten der eigenen
+Meinung
+Teamfähigkeit
+Theaterstücke/Drehbüche
+r auszugsweise szenisch
+umsetzen
+
+Texte im Zusammenhang
+mit der Lektüre schreiben
+Die Ausdrucksformen für
+einen argumentativen
+Text entwickeln
+kurze Texte schreiben
+(Meinung zu einem
+Thema, fiktionaler Text
+usw.)
+
+Bewerbungsbriefe mit Zu/Absage
+
+Seite 201
+
+Lehrplan
+Wirtschaftsmittelschule 2015
+1
+
+Sprachmittlung/Mediat
+ion (Begriff gemäss
+GER): schriftlich aus
+der eigenen oder der
+Zielsprache
+
+3
+
+3
+
+
+
+3.3.
+
+3
+
+4. Sprachreflexion und
+Strategien
+
+Die Lernenden können:
+
+1
+
+4.2. Rezeptionsstrategien
+
+
+
+
+3
+
+
+1
+
+4.3. Produktionsstrategien
+
+1
+
+4.4. Interaktionsstrategien
+
+
+
+
+
+
+3
+
+3
+
+
+
+
+3
+
+3
+
+die wichtigsten Inhalte vertrauter mündlicher und
+schriftlicher Texte, je nach Situation, in der gemeinsamen
+oder in der eigenen Sprache mit einfachen
+Formulierungen oder mithilfe eines Wörterbuches für
+andere Personen notieren
+
+
+
+
+
+
+Bei Audiodateien auf
+Schlüsselbegriffe achten
+Lesestrategien anwenden
+Umgang mit dem Wörterbuch
+
+
+
+
+
+Texte aus dem Alltag in
+Zeitschriften/Zeitungen/Bl
+ogs recherchieren
+Erweiterung des
+Vokabulars anhand
+verschiedener Textsorten
+und Vokabularübungen
+
+eine Vielfalt von Verstehensstrategien einsetzen (z.B.
+beim Hören und Lesen Schlüsselwörter erkennen oder
+Wörter aus dem Kontext erschliessen)
+Lesestrategien wie überfliegendes Lesen, selektives
+Lesen, Querlesen, Vermutungen über den weiteren
+Textverlauf oder intelligentes Raten gezielt einsetzen
+Wörterbücher und elektronische Medien als Lernhilfen
+adäquat anwenden
+
+
+
+mit dem vorhandenen Sprachmaterial kreativ umgehen,
+um neue Ausdrucksweisen zu erschliessen
+den Schreibprozess planen (d.h. mit
+Textproduktionsstrategien wie Brainstorming, Gliederung
+der Ideen, Entwerfen und Überarbeiten umgehen)
+
+
+
+
+
+Ableiten von Wörtern (Wortfeld)
+Brainstorming
+Strukturieren eines Textes
+
+
+
+Vergleich mit anderen
+Sprachen (Französisch,
+Spanisch)
+
+einfache Gespräche über vertraute oder persönlich
+interessierende Themen führen
+Teile von Gesagtem wiederholen
+andere bitten, das Gesagte zu erklären
+paralinguistische Strategien wie Mimik, Gestik und
+Körpersprache bewusst anwenden
+
+
+
+Diskussionen in kleinen Gruppen
+
+
+
+Bedeutung der nonverbalen Elemente der
+Kommunikation verstehen
+und umsetzen
+Fähigkeit zum
+Perspektivenwechsel
+
+
+
+
+
+
+5. Soziokulturelle Merkmale
+
+Die Lernenden können:
+
+
+
+3
+
+5.1. Soziokulturelle
+Unterschiede und
+Höflichkeitskonvention
+en
+
+
+
+
+
+
+
+die wichtigsten soziokulturellen Unterschiede (Sitten,
+Denkweisen, Verhalten) zwischen der fremden und der
+eigenen Sprachgemeinschaft erkennen und angemessen
+handeln
+die wichtigsten Höflichkeitskonventionen anwenden (z.B.
+die formalen Anredeformen, korrekte Dankes- und
+Grussformeln)
+
+
+
+
+3
+
+
+
+Lehrbuchwortschatz. Begriffe
+aus der Unterrichtssprache
+vielfältige Übungen zum
+Wortschatz
+
+Versch. komplexere Artikel
+Videosequenzen
+Gedichte
+
+
+
+
+
+Die ECHO-Strategie
+anwenden anhand der
+Hörverständnisse
+Textinhalt aus dem
+Kontext herauslesen
+Selbstevaluation anhand
+der Online-Prüfungen
+PLIDA/CELI ecc.
+
+Lebensweise in
+Italien/Tessin;
+Lebensphilosophie (z.B. ein
+Tag am Strand/See,
+Feiertage, usw.)
+Unterschiede sprachlich
+und kulturell festlegen
+anhand von Sprichwörter
+
+Seite 202
+
+Lehrplan
+Wirtschaftsmittelschule 2015
+3
+
+12
+
+6. Kultur und interkulturelle
+Verständigung
+
+Die Lernenden können:
+
+3
+
+6.2. Zeitgeschehen und
+Medien
+
+
+
+3
+
+
+
+1
+
+6.3. Wirtschaft und
+Gesellschaft
+
+
+
+3
+
+
+Merkmale der Berichterstattung über Fragen des
+Zeitgeschehens in den Medien der Zielsprache erfassen
+und mit der Wahrnehmung der Sachverhalte in der
+eigenen Kultur vergleichen
+die Medienlandschaft in der Zielsprache in ihren
+Grundzügen verstehen
+
+
+
+
+
+Zeitungsausschnitte
+Lieder
+Videosequenzen
+
+
+
+
+aus dem eigenen Erfahrungsbereich vertraute
+Organisationsformen in Wirtschaft und Gesellschaft
+ansatzweise mit entsprechenden Erscheinungen im
+Bereich der Zielsprache vergleichen
+Aspekte der Schweiz als vielsprachiges Land mit
+unterschiedlichen kulturellen und wirtschaftlichen
+Eigenheiten in Grundzügen Aussenstehenden vorstellen
+
+
+
+Verschiedene wichtige
+Unternehmen Italiens/des
+Tessins kennenlernen
+
+
+
+
+
+Kommunikationsfähigkeit
+Arbeiten mit Statistiken
+kurze Stellenanzeigen
+lesen und verstehen
+
+
+
+Methodenkompetenzen,
+Lesetechnik, Kreativität
+Selbstmotivation
+kurze und einfache
+Filmsequenzen anhand
+von didaktisch
+aufbereitetemTextausschn
+itt verstehen, analysieren
+und interpretieren
+
+1
+
+6.4. Staat und Recht
+
+
+
+die Grundzüge der staatlichen Organisation und des
+Rechtswesens der Schweiz mit ähnlichen Erscheinungen
+in Ländern der Zielsprache vergleichen
+
+
+
+Italiens Bildungssystem und
+Staatsform kennen
+
+2
+
+6.5. Wissenschaft, Umwelt
+und Kultur
+
+
+
+Analogien und Unterschiede in der
+Medienberichterstattung zu Fragen von Wissenschaft,
+Umwelt und Kultur erkennen
+
+
+
+
+
+Zeitungsartikel
+Tagesschau
+Dokumentarfilme
+
+5
+
+6.6. Literatur und andere
+Künste
+
+
+
+kürzere literarische Texte, Comics und Lieder lesen und
+beschreiben sowie persönliche Reaktionen darauf
+formulieren
+Beispiele aus bildender Kunst und Film nach Anleitung
+beschreiben sowie Beobachtungen und Eindrücke dazu
+formulieren
+Werke im gesellschaftlichen und geschichtlichen Umfeld
+einordnen
+
+
+
+Didaktisch aufbereite Lektüre
+von Kurzprosa, ersten Romanen
+etc. begleitet von Filmanalyse
+Einführung in die italienische
+Filmkunst und Entwicklung des
+italienischen Films
+Die italienische Musik:
+Geschichte, Bedeutung,
+Aktualität
+
+3
+
+3
+
+
+3
+
+
+
+
+
+
+
+
+
+
+Geschichte (Faschismus)
+Geographie (Inselleben,
+Vulkanismus)
+Medienbildung, IKT
+Recherche von
+Medienbeiträgen zu
+aktuellen Themen
+
+Seite 203
+
+Lehrplan
+Wirtschaftsmittelschule 2015
+
+Sem.
+
+Richtwerte
+Lektionen
+
+Unterrichtsinhalte /
+Konkretisierungen
+
+IDAF / Hinweise /
+Empfehlungen
+
+in überblickbaren Sachinformationen über alltags- oder
+berufsbezogene Themen die Hauptaussagen und
+Einzelinformationen erkennen (z.B. technische
+Anleitungen zur Bedienung von Geräten verstehen oder
+die Hauptpunkte von Radionachrichten erfassen)
+Reden oder Gespräche vorwiegend aus dem eigenen
+Fachgebiet verstehen, wenn deutlich und in der
+Standardsprache gesprochen wird
+
+
+
+
+
+vertraute Texte nach gewünschten Informationen
+durchsuchen, um eine bestimmte Aufgabe zu lösen
+
+
+
+Didaktisch aufbereitete
+Zeitungs- und
+Zeitschriftenbeiträge,
+Kurzgedichte, Liedtexte
+
+
+
+Fragen/Antworten,
+Konjugationsdrill,
+Erzählübungen,
+Satztransformationen
+Kurzpräsentationen, Vorträge
+Vorstellung von Liedern und
+italienischen Spezialitäten
+
+Lerngebiete und
+Teilgebiete
+
+Fachliche Kompetenzen
+
+Sem.
+4
+
+Richtwe
+rte
+Lektion
+en
+
+Lerngebiete und Teilgebiete
+
+Fachliche Kompetenzen
+
+4
+
+12
+
+1. Rezeption
+
+Die Lernenden können:
+
+4
+
+5
+
+1.1. Hörverstehen und Seh-/
+Hörverstehen
+
+
+
+
+
+7
+
+1.2. Leseverstehen
+
+
+
+8
+
+2. Mündliche Produktion und
+Interaktion
+
+Die Lernenden können:
+
+2.1. Mündliche Produktion
+
+
+
+4
+
+4
+
+
+4
+
+
+eine gut verständliche Aussprache pflegen und die
+wichtigsten phonetischen Regeln richtig anwenden
+mit dem zur Verfügung stehenden Wortschatz in
+Alltagssituationen leicht zögernd oder mithilfe von
+Umschreibungen zurechtkommen
+Themen aus ihren Interessen- bzw. beruflichen
+Spezialgebieten zusammenhängend präsentieren und
+Nachfragen beantworten
+
+
+
+
+
+
+Komplexere Dokumente im
+Lehrmittel
+Originaldokumente wie
+Kurzfilme, Radio-und
+Fernsehclips
+
+Radio-und Fernsehclips
+online recherchieren,
+
+Seite 204
+
+Lehrplan
+Wirtschaftsmittelschule 2015
+2.2. Mündliche Interaktion
+
+
+
+
+4
+
+
+
+
+
+
+
+
+2.3.
+Sprachmittlung/Mediat
+ion (Begriff gemäss
+GER): mündlich aus der
+eigenen oder der
+Zielsprache
+
+4
+
+4
+
+8
+
+3. Schriftliche Produktion
+und Interaktion
+
+ein breites Spektrum einfacher sprachlicher Mittel
+(Wortschatz, Redewendungen, Strukturen) so flexibel und
+korrekt einsetzen, dass sich die Lernenden ohne allzu
+störende Pausen der Situation und dem Gegenüber
+angepasst ausdrücken
+an Gesprächen und beruflichen Besprechungen über
+vertraute Themen teilnehmen, persönliche Meinungen
+ausdrücken und Informationen austauschen
+zielorientiert kooperieren, an Dienstleistungsgesprächen
+(Begriff gemäss GER) teilnehmen und dabei die eigene
+Meinung und Reaktion begründen und erklären
+Interviews führen, indem sie detailliertere Informationen
+einholen und Aussagen zusammenfassen
+auch weniger routinemässige Situationen mündlich
+bewältigen (z.B. erklären, wenn etwas problematisch ist,
+oder sich beschweren)
+
+
+
+wichtige Aussagen zu Themen von persönlichem oder
+aktuellem Interesse (z.B. den Wetterbericht oder
+technische Anweisungen) anderen Personen, je nach
+Situation, in der eigenen oder der Zielsprache mit
+einfachen Formulierungen oder mithilfe von
+Umschreibungen, erklärend weitergeben
+
+
+
+
+
+
+
+
+
+Diskussionen zu aktuellen
+Themen
+Dialoge und Rollenspiele in
+Gruppen (Termine besprechen,
+geschäftliche Verabredungen)
+Simulation Bewerbungsgespräch
+Vermutungen über die
+persönliche und berufliche
+Zukunft anstellen (Horoskope,
+Pläne, Wünsche, etc.)
+
+
+
+IKA: Podcasts von
+Bewerbungsgesprächen /
+Peer-Feedback als Podcast
+auf Schulserver
+
+praxis- und
+grammatikorientierte
+Übersetzungen
+Zusammenfassungen und
+Vereinfachungen von
+Informationen
+
+
+
+Vergleich mit
+Muttersprache
+
+Die Lernenden können:
+
+Seite 205
+
+Lehrplan
+Wirtschaftsmittelschule 2015
+3.1. Schriftliche Produktion
+
+
+
+
+
+die Regeln der Rechtschreibung, Grammatik und
+Textgestaltung so anwenden, dass die Texte verständlich
+sind
+zu vertrauten Themen einfache, zusammenhängende
+Texte verfassen
+kurze Berichte in einem üblichen Standardformat
+schreiben, um Sachinformationen weiterzugeben und
+Handlungen zu begründen
+
+
+
+
+4
+
+
+
+
+
+3.2. Schriftliche Interaktion
+
+
+
+4
+
+4
+
+Briefe nach Inhaltsvorgaben
+Schriftliche Anliegen äussern
+und beantworten
+
+Sprachenlernen mittels Checklisten und Einträgen im
+Dossier in ihrem Sprachenportfolio evaluieren
+mit Hilfe des Sprachenportfolios und mit Unterstützung
+der Lehrperson Ziele zu ihren sprachlichen Kompetenzen
+formulieren und Lernschritte planen
+über das Erlernen von verschiedenen Sprachen
+nachdenken
+
+
+
+Selbstevaluation mit Checklisten
+in Lehrmitteln
+Bewusstwerdung der Bedeutung
+des Spracherwerbs
+Erkennen und Verbesserung von
+Fehlern
+
+mit dem vorhandenen Sprachmaterial kreativ umgehen,
+um neue Ausdrucksweisen zu erschliessen
+den Schreibprozess planen (d.h. mit
+Textproduktionsstrategien wie Brainstorming, Gliederung
+der Ideen, Entwerfen und Überarbeiten umgehen)
+
+
+
+4. Sprachreflexion und
+Strategien
+
+Die Lernenden können:
+
+1
+
+4.1. Selbstevaluation
+
+
+
+
+
+1
+
+4.3. Produktionsstrategien
+
+
+
+
+4
+
+
+
+
+in Briefen und Mitteilungen einfache Informationen von
+unmittelbarer Bedeutung austauschen
+Notizen mit einfachen Informationen schreiben
+
+3
+
+4
+
+fortgeschrittener
+Konjugationsdrill,
+Satztransformationen
+Repetierendes Vertiefen der
+wichtigsten Grammatikthemen
+(Komplexe nominale und
+verbale Strukturen, Futur I und
+II, Plusquamperfekt, Konditional,
+Imperativ, Gerundium,
+Präpositionen,
+Doppelpronomina)
+Kurze Texte wie
+Zusammenfassungen,
+Stellungsnahmen; Einstieg in
+Diskussionen
+Kurzprotokolle von Gesprächen
+Erzählübungen
+Bewerbungsdossiers
+
+
+
+
+
+
+
+Synonyme, Antonyme,
+Wortdefinitionen, Paraphrasen,
+Wortfelderschliessungen
+Stab- und Merkreime,
+filastrocche, Gedichte, einfache
+Sprachspiele
+Erstellen von Checklisten/MindMaps als Vorbereitung von
+schriftlichen oder mündlichen
+Beiträgen
+
+Seite 206
+
+Lehrplan
+Wirtschaftsmittelschule 2015
+1
+
+4.4. Interaktionsstrategien
+
+
+
+
+
+4
+
+4
+
+
+
+2
+
+4
+
+5. Soziokulturelle Merkmale
+
+Die Lernenden können:
+
+5.1. Soziokulturelle
+Unterschiede und
+Höflichkeitskonvention
+en
+
+
+
+
+
+4
+
+die wichtigsten soziokulturellen Unterschiede (Sitten,
+Denkweisen, Verhalten) zwischen der fremden und der
+eigenen Sprachgemeinschaft erkennen und angemessen
+handeln
+die wichtigsten Höflichkeitskonventionen anwenden (z.B.
+die formalen Anredeformen, korrekte Dankes- und
+Grussformeln)
+
+
+
+
+
+Gebrauch und Bedeutung
+des kritischen Denkens
+
+
+
+Rollenspiele basierend auf
+Dialogen / Kurzdramen oder
+Erzähltexten
+Rollenspiele Geschäftsleben:
+Telefongespräche, EmailBerichte
+Notizen am Telefon
+
+
+
+
+
+
+Versch. Artikel
+Videosequenzen
+Sprichwörter
+Gedichte
+
+
+
+Sinn und Zweck der
+italienische Alltagsgesten
+
+
+
+Erstellen einer
+Linksammlung auf
+Schulserver
+
+
+
+Recherche im Internet
+
+
+
+12
+
+6. Kultur und interkulturelle
+Verständigung
+
+Die Lernenden können:
+
+1
+
+6.1. Persönliches und
+berufliches Umfeld
+
+
+
+Erfahrungen aus ihrem gewohnten Umfeld mit Berichten
+über ähnliche Ereignisse oder Situationen aus fremden
+Kulturen vergleichen
+
+
+
+Erfahrungsbericht nach
+Sprachaufenthalt
+
+1
+
+6.2. Zeitgeschehen und
+Medien
+
+
+
+Merkmale der Berichterstattung über Fragen des
+Zeitgeschehens in den Medien der Zielsprache erfassen
+und mit der Wahrnehmung der Sachverhalte in der
+eigenen Kultur vergleichen
+die Medienlandschaft in der Zielsprache in ihren
+Grundzügen verstehen
+
+
+
+
+
+Presse und elektronische Medien
+Die Presselandschaft der
+italienischen Schweiz und Italiens
+im Vergleich
+Aufbau eines Zeitungsartikels
+
+aus dem eigenen Erfahrungsbereich vertraute
+Organisationsformen in Wirtschaft und Gesellschaft
+ansatzweise mit entsprechenden Erscheinungen im
+Bereich der Zielsprache vergleichen
+Aspekte der Schweiz als vielsprachiges Land mit
+unterschiedlichen kulturellen und wirtschaftlichen
+Eigenheiten in Grundzügen Aussenstehenden vorstellen
+
+
+
+
+
+Werbespots
+Traditionen und Feste
+Stadt/Land-Gesellschaft
+
+Analogien und Unterschiede in der
+Medienberichterstattung zu Fragen von Wissenschaft,
+Umwelt und Kultur erkennen
+
+
+
+
+Kurze Dokumentarfilme
+Lektüre von Zeitungen
+
+4
+
+4
+
+1
+
+6.3. Wirtschaft und
+Gesellschaft
+
+
+
+4
+
+
+1
+4
+
+einfache Gespräche über vertraute oder persönlich
+interessierende Themen führen
+Teile von Gesagtem wiederholen
+andere bitten, das Gesagte zu erklären
+paralinguistische Strategien wie Mimik, Gestik und
+Körpersprache bewusst anwenden
+
+6.5. Wissenschaft, Umwelt
+und Kultur
+
+
+
+Seite 207
+
+Lehrplan
+Wirtschaftsmittelschule 2015
+8
+
+6.6. Literatur und andere
+Künste
+
+
+
+
+4
+
+
+
+kürzere literarische Texte, Comics und Lieder lesen und
+beschreiben sowie persönliche Reaktionen darauf
+formulieren
+Beispiele aus bildender Kunst und Film nach Anleitung
+beschreiben sowie Beobachtungen und Eindrücke dazu
+formulieren
+Werke im gesellschaftlichen und geschichtlichen Umfeld
+einordnen
+
+
+
+
+
+
+
+
+Schwierigere vereinfachte
+Belletristik
+Kurzgeschichten/Erzählungen
+(z.B. Baricco, Ammaniti), Krimis,
+Kurzromane, Theaterstücke,
+Hörspiele
+Literaturverfilmungen, Film als
+Spiegel sozialer Realitäten
+(Neorealismo in Auszügen:
+Rossellini, De Sica, Visconti,
+Fellini)
+Musica leggera (Festival di
+Sanremo)
+
+Seite 208
+
+Lehrplan
+Wirtschaftsmittelschule 2015
+
+Sem.
+
+Richtwerte
+Lektionen
+
+Lerngebiete und
+Teilgebiete
+
+Fachliche Kompetenzen
+
+Sem.
+5
+
+Richtwe
+rte
+Lektion
+en
+
+Lerngebiete und Teilgebiete
+
+Fachliche Kompetenzen
+
+5
+
+23
+
+1. Rezeption
+
+Die Lernenden können:
+
+5
+
+9
+
+1.1. Hörverstehen und Seh-/
+Hörverstehen
+
+
+
+
+
+Unterrichtsinhalte /
+Konkretisierungen
+
+in überblickbaren Sachinformationen über alltags- oder
+berufsbezogene Themen die Hauptaussagen und
+Einzelinformationen erkennen (z.B. technische
+Anleitungen zur Bedienung von Geräten verstehen oder
+die Hauptpunkte von Radionachrichten erfassen)
+Reden oder Gespräche vorwiegend aus dem eigenen
+Fachgebiet verstehen, wenn deutlich und in der
+Standardsprache gesprochen wird
+
+
+
+Authentische Dokumente (z.B.
+Filme, Kurzhörspiele, Sketches
+Radio-und Fernsehreportagen)
+
+vertraute Texte nach gewünschten Informationen
+durchsuchen, um eine bestimmte Aufgabe zu lösen
+
+
+
+
+Lesetexte in Lehrmittel
+Mittlere bis längere
+Originaltexte aus der Praxis
+(Zeitungsnachrichten, Werbung,
+Wirtschaft)
+
+
+
+Selbstständige Recherche
+im Internet; Auswahl von
+geeigneten Texten
+
+
+
+Konjugationsdrill,
+Satztransformationen
+Kurzpräsentationen, Vorträge
+Vorstellung von Liedern, Filmen,
+Zeitungsartikeln; Einführung in
+die besonderen Merkmal eder
+Regionen Italiens und der
+Südschweiz (Monumente,
+Persönlichkeiten, Kulinarik)
+
+
+
+Erstellen von kurzen
+Audiobeiträgen/Podcasts
+
+14
+
+1.2. Leseverstehen
+
+
+
+8
+
+2. Mündliche Produktion und
+Interaktion
+
+Die Lernenden können:
+
+2.1. Mündliche Produktion
+
+
+
+5
+
+5
+
+
+5
+
+
+IDAF / Hinweise /
+Empfehlungen
+
+eine gut verständliche Aussprache pflegen und die
+wichtigsten phonetischen Regeln richtig anwenden
+mit dem zur Verfügung stehenden Wortschatz in
+Alltagssituationen leicht zögernd oder mithilfe von
+Umschreibungen zurechtkommen
+Themen aus ihren Interessen- bzw. beruflichen
+Spezialgebieten zusammenhängend präsentieren und
+Nachfragen beantworten
+
+
+
+Seite 209
+
+Lehrplan
+Wirtschaftsmittelschule 2015
+2.2. Mündliche Interaktion
+
+
+
+
+5
+
+
+
+
+
+
+
+
+2.3.
+Sprachmittlung/Mediat
+ion (Begriff gemäss
+GER): mündlich aus der
+eigenen oder der
+Zielsprache
+
+5
+
+5
+
+10
+
+ein breites Spektrum einfacher sprachlicher Mittel
+(Wortschatz, Redewendungen, Strukturen) so flexibel und
+korrekt einsetzen, dass sich die Lernenden ohne allzu
+störende Pausen der Situation und dem Gegenüber
+angepasst ausdrücken
+an Gesprächen und beruflichen Besprechungen über
+vertraute Themen teilnehmen, persönliche Meinungen
+ausdrücken und Informationen austauschen
+zielorientiert kooperieren, an Dienstleistungsgesprächen
+(Begriff gemäss GER) teilnehmen und dabei die eigene
+Meinung und Reaktion begründen und erklären
+Interviews führen, indem sie detailliertere Informationen
+einholen und Aussagen zusammenfassen
+auch weniger routinemässige Situationen mündlich
+bewältigen (z.B. erklären, wenn etwas problematisch ist,
+oder sich beschweren)
+
+
+
+wichtige Aussagen zu Themen von persönlichem oder
+aktuellem Interesse (z.B. den Wetterbericht oder
+technische Anweisungen) anderen Personen, je nach
+Situation, in der eigenen oder der Zielsprache mit
+einfachen Formulierungen oder mithilfe von
+Umschreibungen, erklärend weitergeben
+
+
+
+3. Schriftliche Produktion
+und Interaktion
+
+Die Lernenden können:
+
+3.1. Schriftliche Produktion
+
+
+
+
+5
+
+
+
+die Regeln der Rechtschreibung, Grammatik und
+Textgestaltung so anwenden, dass die Texte verständlich
+sind
+zu vertrauten Themen einfache, zusammenhängende
+Texte verfassen
+kurze Berichte in einem üblichen Standardformat
+schreiben, um Sachinformationen weiterzugeben und
+Handlungen zu begründen
+
+
+
+
+
+
+
+
+
+
+
+
+3.2. Schriftliche Interaktion
+5
+
+
+
+
+in Briefen und Mitteilungen einfache Informationen von
+unmittelbarer Bedeutung austauschen
+Notizen mit einfachen Informationen schreiben
+
+
+
+
+Diskussionen zu aktuellen
+Themen
+Dialoge und Rollenspiele in
+Gruppen
+
+s. 2.1.
+
+praxis- und
+grammatikorientierte
+Übersetzungen
+Zusammenfassungen und
+Vereinfachungen von
+Informationen
+
+s. 2.1.
+
+Konjugationsdrill als Repetition,
+Satztransformationen
+Kurze Texte wie
+Zusammenfassungen,
+Stellungsnahmen; Einstieg in
+Diskussionen
+Kurzprotokolle von Diskussionen
+oder Gesprächen
+Erzählübungen
+Verschiedene Textsorten
+Handelskorrespondenz:
+Anfragen und Buchungen im
+Tourismusbereich
+Erstellen eines Reiseprogramms
+mit Buchung/Absage, Fragen,
+u.ä.
+
+Seite 210
+
+Lehrplan
+Wirtschaftsmittelschule 2015
+5
+
+1
+
+4. Sprachreflexion und
+Strategien
+
+Die Lernenden können:
+
+4.1. Selbstevaluation
+
+
+
+
+5
+
+4.2. Rezeptionsstrategien
+
+
+
+
+5
+
+
+4.3. Produktionsstrategien
+
+
+
+
+5
+
+Sprachenlernen mittels Checklisten und Einträgen im
+Dossier in ihrem Sprachenportfolio evaluieren
+mit Hilfe des Sprachenportfolios und mit Unterstützung
+der Lehrperson Ziele zu ihren sprachlichen Kompetenzen
+formulieren und Lernschritte planen
+über das Erlernen von verschiedenen Sprachen
+nachdenken
+
+
+
+
+
+
+
+eine Vielfalt von Verstehensstrategien einsetzen (z.B.
+beim Hören und Lesen Schlüsselwörter erkennen oder
+Wörter aus dem Kontext erschliessen)
+Lesestrategien wie überfliegendes Lesen, selektives
+Lesen, Querlesen, Vermutungen über den weiteren
+Textverlauf oder intelligentes Raten gezielt einsetzen
+Wörterbücher und elektronische Medien als Lernhilfen
+adäquat anwenden
+mit dem vorhandenen Sprachmaterial kreativ umgehen,
+um neue Ausdrucksweisen zu erschliessen
+den Schreibprozess planen (d.h. mit
+Textproduktionsstrategien wie Brainstorming, Gliederung
+der Ideen, Entwerfen und Überarbeiten umgehen)
+
+
+
+
+
+
+
+4.4. Interaktionsstrategien
+
+
+
+
+
+5
+
+5
+
+
+
+6
+
+5. Soziokulturelle Merkmale
+
+Selbstevaluation mit Checklisten
+in Lehrmitteln
+Bewusstwerdung der Bedeutung
+des Spracherwerbs
+Erkennen und Verbesserung von
+Fehlern
+
+einfache Gespräche über vertraute oder persönlich
+interessierende Themen führen
+Teile von Gesagtem wiederholen
+andere bitten, das Gesagte zu erklären
+paralinguistische Strategien wie Mimik, Gestik und
+Körpersprache bewusst anwenden
+
+
+
+
+In Anlehnung an
+Verstehens- und
+Lesestrategien in der
+Erstsprache (Deutsch)
+Linksammlung
+elektronischer Lernhilfen
+auf Schul-Server
+
+Synonyme, Antonyme,
+Wortdefinitionen, Paraphrasen,
+Wortfelderschliessungen
+Stab- und Merkreime,
+filastrocche, Gedichte,
+Sprachspiele generell
+Erstellen von Mind-Maps als
+Vorbereitung von schriftlichen
+oder mündlichen Beiträgen
+
+
+
+
+Querverweise auf andere
+romanische Sprachen
+(Französisch, Spanisch)
+Deutsch / IDPA
+
+Rollenspiele basierend auf
+Dialogen / Kurzdramen oder
+Erzähltexten
+Rollenspiele Geschäftsleben:
+Telefongespräch/-konferenz,
+Notizen am Telefon, Szenen im
+Grossraumbüro
+
+
+
+s. 4.2.
+
+Die Lernenden können:
+
+Seite 211
+
+Lehrplan
+Wirtschaftsmittelschule 2015
+5.1. Soziokulturelle
+Unterschiede und
+Höflichkeitskonvention
+en
+
+5
+
+
+
+
+
+5
+
+5
+
+6
+
+die wichtigsten soziokulturellen Unterschiede (Sitten,
+Denkweisen, Verhalten) zwischen der fremden und der
+eigenen Sprachgemeinschaft erkennen und angemessen
+handeln
+die wichtigsten Höflichkeitskonventionen anwenden (z.B.
+die formalen Anredeformen, korrekte Dankes- und
+Grussformeln)
+
+
+
+
+
+
+Evt. Videoaufnahmen von
+Rollenspielen zwecks
+Visionierung/ Besprechung
+
+6. Kultur und interkulturelle
+Verständigung
+
+Die Lernenden können:
+
+6.1. Persönliches und
+berufliches Umfeld
+
+
+
+Erfahrungen aus ihrem gewohnten Umfeld mit Berichten
+über ähnliche Ereignisse oder Situationen aus fremden
+Kulturen vergleichen
+
+
+
+Erfahrungsbericht nach
+Sprachaufenthalt
+
+6.2. Zeitgeschehen und
+Medien
+
+
+
+Merkmale der Berichterstattung über Fragen des
+Zeitgeschehens in den Medien der Zielsprache erfassen
+und mit der Wahrnehmung der Sachverhalte in der
+eigenen Kultur vergleichen
+die Medienlandschaft in der Zielsprache in ihren
+Grundzügen verstehen
+
+
+
+
+Presse und elektronische Medien
+Die Presselandschaft der
+italienischen Schweiz und Italiens
+im Vergleich
+Aufbau eines Zeitungsartikels
+
+
+
+Umgang mit div.
+Elektronischen Medien
+
+aus dem eigenen Erfahrungsbereich vertraute
+Organisationsformen in Wirtschaft und Gesellschaft
+ansatzweise mit entsprechenden Erscheinungen im
+Bereich der Zielsprache vergleichen
+Aspekte der Schweiz als vielsprachiges Land mit
+unterschiedlichen kulturellen und wirtschaftlichen
+Eigenheiten in Grundzügen Aussenstehenden vorstellen
+
+
+
+Wirtschaft, organisierte
+Kriminalität & Korruption
+Die moderne italienische
+Gesellschaft
+(Gleichstellungsfragen; die
+Familie im Wandel; Tradition und
+Gegenwart)
+Sachbücher/Reportagen in
+Auszügen (z.B. Arbeitswelt:
+Nove, Mi chiamo Roberta…)
+La questione meridionale (NordSüd-Gefälle)
+Problematik des Meridione
+(Jugend, Arbeit, u.ä.)
+
+
+
+Vergleiche mit Wirtschaftsund Arbeitswelt in der
+Deutschschweiz bzw. der
+italienischsprachigen
+Schweiz
+
+
+
+Parallelen zu
+Geschichte/Staatkundeunt
+erricht
+
+5
+
+6.3. Wirtschaft und
+Gesellschaft
+
+
+
+
+5
+
+
+
+
+
+
+
+
+6.4. Staat und Recht
+
+
+
+die Grundzüge der staatlichen Organisation und des
+Rechtswesens der Schweiz mit ähnlichen Erscheinungen
+in Ländern der Zielsprache vergleichen
+
+
+
+Verständnis für die historische
+Bedingtheit der Prima bzw.
+Seconda Repubblica
+
+6.5. Wissenschaft, Umwelt
+und Kultur
+
+
+
+Analogien und Unterschiede in der
+Medienberichterstattung zu Fragen von Wissenschaft,
+Umwelt und Kultur erkennen
+
+
+
+Kurze Dokumentarfilme, Lektüre
+von Zeitungen
+Sachbücher in Auszügen
+
+5
+
+5
+
+Simulation Restaurant /
+Geschäftsessen: Bezahlung am
+Ende, Verhaltenskodex u.ä.
+Aberglaube, regionale
+Unterschiede
+
+
+
+Seite 212
+
+Lehrplan
+Wirtschaftsmittelschule 2015
+6.6. Literatur und andere
+Künste
+5
+
+
+
+
+
+kürzere literarische Texte, Comics und Lieder lesen und
+beschreiben sowie persönliche Reaktionen darauf
+formulieren
+Beispiele aus bildender Kunst und Film nach Anleitung
+beschreiben sowie Beobachtungen und Eindrücke dazu
+formulieren
+Werke im gesellschaftlichen und geschichtlichen Umfeld
+einordnen
+
+
+
+
+Kurzgeschichten/Erzählungen,
+und Novellen, Krimis, Romane,
+Theaterstücke, Hörspiele
+Literaturverfilmungen, Film als
+Kunstform und Spiegel sozialer
+Realitäten (Benigni, Tornatore,
+Giordana, Özpetek, Sorrentino)
+
+
+
+Basale Element der
+Filmanalyse
+
+Seite 213
+
+Lehrplan
+Wirtschaftsmittelschule 2015
+
+Sem.
+
+Richtwerte
+Lektionen
+
+Lerngebiete und
+Teilgebiete
+
+Fachliche Kompetenzen
+
+Sem.
+6
+
+Richtwe
+rte
+Lektion
+en
+
+Lerngebiete und Teilgebiete
+
+Fachliche Kompetenzen
+
+6
+
+10
+
+1. Rezeption
+
+Die Lernenden können:
+
+4
+
+1.1. Hörverstehen und Seh-/
+Hörverstehen
+
+
+
+
+
+Unterrichtsinhalte /
+Konkretisierungen
+
+in überblickbaren Sachinformationen über alltags- oder
+berufsbezogene Themen die Hauptaussagen und
+Einzelinformationen erkennen (z.B. technische
+Anleitungen zur Bedienung von Geräten verstehen oder
+die Hauptpunkte von Radionachrichten erfassen)
+Reden oder Gespräche vorwiegend aus dem eigenen
+Fachgebiet verstehen, wenn deutlich und in der
+Standardsprache gesprochen wird
+
+
+
+Authentische Dokumente (z.B.
+Filme, Kurzhörspiele, Sketches
+Radio-und Fernsehreportagen)
+
+vertraute Texte nach gewünschten Informationen
+durchsuchen, um eine bestimmte Aufgabe zu lösen
+
+
+
+
+Lesetexte in Lehrmittel
+Mittlere bis längere
+Originaltexte aus der Praxis
+(Zeitungsnachrichten, Werbung,
+Wirtschaft, literarische Texte)
+
+
+
+Repetierendes Vertiefen der
+wichtigsten Grammatikthemen
+Satztransformationen
+Kurzpräsentationen, Vorträge
+Vorstellung von Zeitungsartikeln
+
+6
+
+1.2. Leseverstehen
+
+
+
+6
+
+2. Mündliche Produktion und
+Interaktion
+
+Die Lernenden können:
+
+3
+
+2.1. Mündliche Produktion
+
+
+
+6
+
+6
+
+
+6
+
+
+eine gut verständliche Aussprache pflegen und die
+wichtigsten phonetischen Regeln richtig anwenden
+mit dem zur Verfügung stehenden Wortschatz in
+Alltagssituationen leicht zögernd oder mithilfe von
+Umschreibungen zurechtkommen
+Themen aus ihren Interessen- bzw. beruflichen
+Spezialgebieten zusammenhängend präsentieren und
+Nachfragen beantworten
+
+
+
+
+
+IDAF / Hinweise /
+Empfehlungen
+
+
+
+Selbstständige Recherche
+im Internet; Auswahl von
+geeigneten Texten
+
+Seite 214
+
+Lehrplan
+Wirtschaftsmittelschule 2015
+2
+
+2.2. Mündliche Interaktion
+
+
+
+
+6
+
+
+
+
+
+
+1
+
+Sprachmittlung/Mediat
+ion (Begriff gemäss
+GER): mündlich aus der
+eigenen oder der
+Zielsprache
+
+6
+
+6
+
+
+
+2.3.
+
+ein breites Spektrum einfacher sprachlicher Mittel
+(Wortschatz, Redewendungen, Strukturen) so flexibel und
+korrekt einsetzen, dass sich die Lernenden ohne allzu
+störende Pausen der Situation und dem Gegenüber
+angepasst ausdrücken
+an Gesprächen und beruflichen Besprechungen über
+vertraute Themen teilnehmen, persönliche Meinungen
+ausdrücken und Informationen austauschen
+zielorientiert kooperieren, an Dienstleistungsgesprächen
+(Begriff gemäss GER) teilnehmen und dabei die eigene
+Meinung und Reaktion begründen und erklären
+Interviews führen, indem sie detailliertere Informationen
+einholen und Aussagen zusammenfassen
+auch weniger routinemässige Situationen mündlich
+bewältigen (z.B. erklären, wenn etwas problematisch ist,
+oder sich beschweren)
+
+
+
+wichtige Aussagen zu Themen von persönlichem oder
+aktuellem Interesse (z.B. den Wetterbericht oder
+technische Anweisungen) anderen Personen, je nach
+Situation, in der eigenen oder der Zielsprache mit
+einfachen Formulierungen oder mithilfe von
+Umschreibungen, erklärend weitergeben
+
+
+
+6
+
+3. Schriftliche Produktion
+und Interaktion
+
+Die Lernenden können:
+
+4
+
+3.1. Schriftliche Produktion
+
+
+
+
+
+6
+
+die Regeln der Rechtschreibung und Textgestaltung so
+anwenden, dass die Texte verständlich sind
+zu vertrauten Themen einfache, zusammenhängende
+Texte verfassen
+kurze Berichte in einem üblichen Standardformat
+schreiben, um Sachinformationen weiterzugeben und
+Handlungen zu begründen
+
+
+
+
+
+
+
+
+
+
+
+Diskussionsforen
+
+
+
+
+2
+
+3.2. Schriftliche Interaktion
+
+
+
+
+in Briefen und Mitteilungen einfache Informationen von
+unmittelbarer Bedeutung austauschen
+Notizen mit einfachen Informationen schreiben
+
+
+
+Podcastmitschnitt von
+Diskussionen
+
+
+
+IKA
+
+praxis- und
+grammatikorientierte
+Übersetzungen
+Zusammenfassungen und
+Vereinfachungen von
+Informationen
+
+Satztransformationen auf
+fortgeschrittenem Niveau
+Repetierendes Vertiefen der
+wichtigsten Grammatikthemen
+Kurze Texte wie
+Zusammenfassungen,
+Stellungsnahmen; Einstieg in
+Diskussionen
+Kurzprotokolle von Diskussionen
+oder Gesprächen
+Erzählübungen
+Verschiedene Textsorten
+
+
+
+6
+
+Diskussionen zu aktuellen
+Themen
+Dialoge und Rollenspiele in
+Gruppen
+
+Seite 215
+
+Lehrplan
+Wirtschaftsmittelschule 2015
+6
+
+4
+
+4. Sprachreflexion und
+Strategien
+
+Die Lernenden können:
+
+1
+
+4.1. Selbstevaluation
+
+
+
+
+6
+
+4.2. Rezeptionsstrategien
+
+
+
+
+6
+
+
+1
+
+4.3. Produktionsstrategien
+
+
+
+
+6
+
+Sprachenlernen mittels Checklisten und Einträgen im
+Dossier in ihrem Sprachenportfolio evaluieren
+mit Hilfe des Sprachenportfolios und mit Unterstützung
+der Lehrperson Ziele zu ihren sprachlichen Kompetenzen
+formulieren und Lernschritte planen
+über das Erlernen von verschiedenen Sprachen
+nachdenken
+
+
+
+
+
+eine Vielfalt von Verstehensstrategien einsetzen (z.B.
+beim Hören und Lesen Schlüsselwörter erkennen oder
+Wörter aus dem Kontext erschliessen)
+Lesestrategien wie überfliegendes Lesen, selektives
+Lesen, Querlesen, Vermutungen über den weiteren
+Textverlauf oder intelligentes Raten gezielt einsetzen
+Wörterbücher und elektronische Medien als Lernhilfen
+adäquat anwenden
+mit dem vorhandenen Sprachmaterial kreativ umgehen,
+um neue Ausdrucksweisen zu erschliessen
+den Schreibprozess planen (d.h. mit
+Textproduktionsstrategien wie Brainstorming, Gliederung
+der Ideen, Entwerfen und Überarbeiten umgehen)
+
+
+
+
+
+2
+
+4.4. Interaktionsstrategien
+
+
+
+
+
+6
+
+6
+6
+
+6
+
+
+
+Selbstevaluation mit Checklisten
+in Lehrmitteln
+Erkennen und Verbesserung von
+Fehlern
+Selbsteinschätzung anhand von
+CELI/PLIDA
+
+einfache Gespräche über vertraute oder persönlich
+interessierende Themen führen
+Teile von Gesagtem wiederholen
+andere bitten, das Gesagte zu erklären
+paralinguistische Strategien wie Mimik, Gestik und
+Körpersprache bewusst anwenden
+
+5. Soziokulturelle Merkmale
+
+Die Lernenden können:
+
+7
+
+6. Kultur und interkulturelle
+Verständigung
+
+Die Lernenden können:
+
+2
+
+6.5. Wissenschaft, Umwelt
+und Kultur
+
+
+
+Analogien und Unterschiede in der
+Medienberichterstattung zu Fragen von Wissenschaft,
+Umwelt und Kultur erkennen
+
+
+
+
+
+
+
+Synonyme, Antonyme,
+Wortdefinitionen, Paraphrasen,
+Wortfelderschliessungen
+Stab- und Merkreime,
+filastrocche, Gedichte,
+Sprachspiele generell
+Erstellen von Mind-Maps als
+Vorbereitung von schriftlichen
+oder mündlichen Beiträgen
+
+
+
+In Anlehnung an
+Verstehens- und
+Lesestrategien in der
+Erstsprache (Deutsch)
+
+
+
+Querverweise auf andere
+romanische Sprachen
+(Französisch, Spanisch)
+
+Rollenspiele basierend auf
+Dialogen / Kurzdramen oder
+Erzähltexten
+Rollenspiele Geschäftsleben:
+Telefongespräch/-konferenz,
+
+Kurze Dokumentarfilme, Lektüre
+von Zeitungen
+Sachbücher in Auszügen
+
+Seite 216
+
+Lehrplan
+Wirtschaftsmittelschule 2015
+5
+
+6.6. Literatur und andere
+Künste
+
+
+
+
+6
+
+
+
+kürzere literarische Texte, Comics und Lieder lesen und
+beschreiben sowie persönliche Reaktionen darauf
+formulieren
+Beispiele aus bildender Kunst und Film nach Anleitung
+beschreiben sowie Beobachtungen und Eindrücke dazu
+formulieren
+Werke im gesellschaftlichen und geschichtlichen Umfeld
+einordnen
+
+
+
+
+
+
+Kurzgeschichten/Erzählungen
+und Novellen, Krimis, Romane,
+Theaterstücke: Gruppenlektüre/diskussion
+Literaturverfilmungen, Film als
+Kunstform
+Musica
+
+5. Sprachzertifikat (freiwillig)
+Die Kaufleute haben die Möglichkeit, ihre Italienischkenntnisse in speziellen Diplomvorbereitungskursen zu vertiefen und ein international anerkanntes Sprachdiplom auf Niveau B1/B2
+(letzteres vor allem für Kaufleute mit muttersprachlichem Hintergrund) zu erwerben (PLIDA/CELI).
+
+Seite 217
+
+Lehrplan
+Wirtschaftsmittelschule 2015
+
+Fach Spanisch
+1. Allgemeines
+
+Grundlagen
+
+- Verordnung über die eidgenössische Berufsmaturität (Berufsmaturitätsverordnung BMV) 2009
+- Rahmenlehrplan für die Berufsmaturität 2012
+- Verordnung SBFI, Kauffrau/Kaufmann vom September 2011
+- Bildungsplan Kauffrau/Kaufmann EFZ vom 21. November 2014 für die schulisch organisierte Grundbildung
+1. Sem.
+
+Lektionenverteilung
+
+Schlussprüfung
+
+3
+keine
+
+2. Sem.
+
+3
+
+3. Sem.
+
+3
+
+4. Sem.
+
+5. Sem.
+
+3
+
+Einbezug in Abschlusszertifikate
+
+3
+
+6. Sem.
+
+3
+
+nein
+
+2. Allgemeine Bildungsziele
+Der Spanischunterricht befähigt die Lernenden sich in der Zielsprache auszudrücken und andere zu verstehen, um sich in der spanischsprachigen
+Welt zurechtzufinden.
+Dem Einblick in verschiedene Kulturen wird im Spanischunterricht auf sehr vielseitige Art Rechnung getragen, zumal die spanischen
+Sprachgebiete zahlreiche, sehr unterschiedliche Kulturen umfassen.
+Das Beherrschen der spanischen Sprache mit dem entsprechenden Fachwortschatz eröffnet vielfältige Möglichkeiten in Bezug auf weitere
+Ausbildung, Praktikum und Beruf und im Hinblick auf ein weiterführendes Studium.
+Der Spanischunterricht erleichtert den Absolventinnen und Absolventen der HMS den Erwerb internationaler Sprachdiplome. Die Lernenden
+verfügen über die sprachlichen Instrumente, welche das Erreichen von Niveau B1 des Europäischen Sprachenportfolios ermöglichen. Besonders
+leistungsfähige Studierende können das Niveau B2 erreichen.
+3. Überfachliche Kompetenzen
+Die Lernenden werden in den folgenden überfachlichen Kompetenzen besonders gefördert:
+
+
+
+Strategien: Wirksame Techniken des Spracherwerbs und der Kommunikation entwickeln
+Interessen: Tagesaktualitäten und ihre kulturellen, wirtschaftlichen, ökologischen und politischen Zusammenhänge mit Aufmerksamkeit
+verfolgen und reflektieren
+
+Seite 218
+
+Lehrplan
+Wirtschaftsmittelschule 2015
+
+4. Lerngebiete und fachliche Kompetenzen
+
+Sem.
+
+Richtwerte
+Lektionen
+
+Lerngebiete und
+Teilgebiete
+
+Fachliche Kompetenzen
+
+1.
+
+60
+
+1. Hören / Verstehen
+
+Die Lernenden können
+
+
+2. Sprechen
+
+einfache spanisch gesprochene Anweisungen und
+Erklärungen verstehen.
+
+Unterrichtsinhalte /
+Konkretisierungen
+
+
+
+
+Anweisungen der Lehrkraft
+Hörverständnis aus dem
+Lehrbuch
+
+
+
+Ausspracheübungen
+(Zungenbrecher, Lieder,
+Reime)
+Auf einfache Fragen
+antworten
+Sich oder andere vorstellen
+Lehrbuchtexte, einfache
+Dialoge
+
+Die Lernenden können
+
+
+
+spanische Wörter korrekt aussprechen.
+einfache Aussagen über sich selbst und andere
+machen.
+
+
+
+
+
+3. Lesen
+
+Die Lernenden können
+
+
+4. Schreiben
+
+einfache Sätze verstehen und korrekt lesen.
+
+
+
+Lehrbuchtexte, Dialoge
+
+
+
+E-Mails, SMS
+
+
+
+Nominale und verbale
+Strukturen, Adjektive, einige
+Pronomen
+
+Die Lernenden können
+
+
+5. Grammatik
+
+IDAF / POU / Hinweise /
+Empfehlungen
+
+kurze informelle Mitteilungen und Dialoge verfassen.
+
+Die Lernenden können
+
+
+einfachste grammatikalische Strukturen erkennen
+und anwenden.
+
+Seite 219
+
+Lehrplan
+Wirtschaftsmittelschule 2015
+6. Wortschatz
+
+Die Lernenden können
+
+
+7. Kultur
+
+ca. 300 Wörter verstehen und anwenden.
+
+
+
+Wortschatzübungen
+
+Lernstrategien
+Vergleich und Erschliessung
+über andere Fremdsprachen
+(Französisch, Englisch,
+Italienisch)
+Umgang mit dem
+Wörterbuch
+
+
+
+Speisekarte, Öffnungszeiten
+
+Vergleiche mit anderen
+Kulturen
+
+Die Lernenden können
+
+
+ausgewählte Aspekte der spanischsprachigen Welt
+mit anderen Kulturen vergleichen.
+
+Seite 220
+
+Lehrplan
+Wirtschaftsmittelschule 2015
+
+Sem.
+
+Richtwerte
+Lektionen
+
+2.
+
+51
+
+Lerngebiete und
+Teilgebiete
+
+Fachliche Kompetenzen
+
+1. Hören / Verstehen
+
+Die Lernenden können
+
+
+
+2. Sprechen
+
+Richtwerte
+Lektionen
+
+Lerngebiete und
+Teilgebiete
+
+einfache Texte verstehen und korrekt lesen
+
+
+
+Lehrbuchtexte, Dialoge,
+einfache Texte aus dem Alltag
+
+kurze Texte verfassen
+
+
+
+
+Tagebucheintrag
+einfache Beschreibungen
+
+einfache grammatikalische Strukturen erkennen und
+anwenden.
+
+
+
+
+
+erste Vergangenheitszeit
+weitere Pronomen
+Verlaufsform
+
+ca. 600 Wörter verstehen und anwenden.
+
+
+
+Lehrbuchvokabular erarbeiten,
+anwenden und erweitern
+
+
+
+Videosequenzen, einfache
+Artikel, Werbung, Flyer
+
+Die Lernenden können
+
+
+Sem.
+
+einfache Dialoge, Monologe,
+Tandemübungen, Rollenspiele
+(z.B. Telefongespräche)
+
+Die Lernenden können
+
+
+7. Kultur
+
+
+
+Die Lernenden können
+
+
+6. Wortschatz
+
+einfache Alltagsgespräche mit korrekter Aussprache
+führen.
+
+Die Lernenden können
+
+
+5. Grammatik
+
+Hörverstehensübungen
+
+Die Lernenden können
+
+
+4. Schreiben
+
+
+
+IDAF / POU / Hinweise /
+Empfehlungen
+
+Die Lernenden können
+
+
+3. Lesen
+
+einfachen Alltagsgesprächen folgen.
+auditiv erhaltene Informationen zur Lösung einer
+weiterführenden Aufgabe verarbeiten.
+
+Unterrichtsinhalte /
+Konkretisierungen
+
+sich mit Dokumenten aus der spanischsprachigen
+Kultur auseinandersetzen.
+Fachliche Kompetenzen
+
+Unterrichtsinhalte /
+Konkretisierungen
+
+IDAF / POU / Hinweise /
+Empfehlungen
+
+Seite 221
+
+Lehrplan
+Wirtschaftsmittelschule 2015
+3
+
+60
+
+1. Hören
+
+Die Lernenden können
+
+
+
+2. Sprechen
+
+anspruchsvollere Dialoge und
+Tandemübungen
+
+einfache Texte über Kultur, Wirtschaft und
+Geschichte verstehen.
+
+
+
+Lehrbuchtexte, adaptiertes
+Material, Lecturas fáciles
+
+komplexere Texte verfassen.
+
+
+
+
+
+Zusammenfassungen
+Beschreibungen
+kurze Berichte
+
+anspruchsvollere Strukturen anwenden.
+
+
+
+
+Vergangenheitszeiten
+doppelte Pronomen
+
+
+
+
+
+Wortschatzübungen
+Lehrbuch
+Lektüre
+
+
+
+
+
+
+Filmmaterial
+Interviews
+Zeitungsartikel
+Sachtexte
+
+Die Lernenden können
+
+
+7. Kultur
+
+
+
+Die Lernenden können
+
+
+6. Wortschatz
+
+zunehmend komplexere Gedankengänge
+formulieren.
+
+Die Lernenden können
+
+
+5. Grammatik
+
+einfache Hörverstehensaufgaben mit authentischem
+Material
+
+Die Lernenden können
+
+
+4. Schreiben
+
+
+
+Die Lernenden können
+
+
+3. Lesen
+
+Alltagsgesprächen folgen.
+auditiv erhaltene Informationen zur Lösung einer
+weiterführenden Aufgabe angemessen verarbeiten.
+
+ca. 1000 Wörter korrekt anwenden.
+
+Die Lernenden können
+
+
+sich zu typischen kulturellen und landeskundlichen
+Gegebenheiten äussern.
+
+Landeskunde (Regionen,
+Länder, Städte, soziale
+Realitäten)
+
+Seite 222
+
+Lehrplan
+Wirtschaftsmittelschule 2015
+Sem.
+
+Richtwerte
+Lektionen
+
+4
+
+45
+
+Lerngebiete und
+Teilgebiete
+
+Fachliche Kompetenzen
+
+1. Hören
+
+Die Lernenden können
+
+
+2. Sprechen
+
+szenische Spiele
+Diskussionen
+
+längere adaptierte und einfache authentische Texte
+verstehen.
+
+
+
+
+
+
+ECOS
+didaktisch bearbeitete
+Zeitungsartikel
+Gedichte
+Lieder
+
+Texte nach Inhaltsvorgaben verfassen.
+
+
+
+
+
+Kurze Aufsätze
+Berichte
+Beschreibungen
+
+anspruchsvollere Strukturen korrekt anwenden.
+
+
+
+
+
+
+Präpositionen
+Futur
+Verbalperiphrasen
+Komparativ
+
+
+
+Wortschatz systematisch
+verfestigen und erweitern
+
+
+
+
+
+
+Kurzfilme
+Podcasts
+Artikel
+Musik- und Tanzvideos
+
+Die Lernenden können
+
+
+7. Kultur
+
+
+
+
+Die Lernenden können
+
+
+6. Wortschatz
+
+eigene Ausdrucksformen entwickeln.
+
+Die Lernenden können
+
+
+5. Grammatik
+
+anspruchsvollere
+Hörverstehensübungen mit
+authentischem Material
+
+Die Lernenden können
+
+
+4. Schreiben
+
+
+
+IDAF / POU / Hinweise /
+Empfehlungen
+
+Die Lernenden können
+
+
+3. Lesen
+
+komplexere Tondokumente im Wesentlichen
+verstehen.
+
+Unterrichtsinhalte /
+Konkretisierungen
+
+ca. 1500 Wörter aktiv verstehen und anwenden.
+
+Die Lernenden können
+
+
+sich kontrastiv zu kulturellen Themen äussern.
+
+Verschiedene Musik- und
+Tanzstile erkennen und
+vergleichen
+
+Seite 223
+
+Lehrplan
+Wirtschaftsmittelschule 2015
+Sem.
+
+Richtwerte
+Lektionen
+
+5
+
+54
+
+Lerngebiete und
+Teilgebiete
+
+Fachliche Kompetenzen
+
+1. Hören
+
+Die Lernenden können
+
+
+2. Sprechen
+
+
+
+
+Lektürebesprechungen
+Kurzpräsentationen
+
+
+
+
+
+
+Kurzgeschichten
+Novelas gráficas
+Theaterstücke
+Zeitungs- und Internetartikel
+
+
+
+
+
+Kurzaufsätze
+Leserbriefe
+Stellungnahmen
+
+
+
+
+
+
+Konjunktiv Präsens
+Nebensätze
+Futur
+Plusquamperfekt
+
+Aktuelle Themen,
+Tagesgeschehen aus Politik
+und Wirtschaft
+
+an Gesprächen und Diskussionen aktiv teilnehmen.
+
+ausgewählte literarische und nicht literarische
+Originaltexte verstehen.
+
+Selbständige
+Internetrecherchen
+
+Die Lernenden können
+
+
+5. Grammatik
+
+authentische Beiträge aus
+Radio, Fernsehen und Internet
+
+Die Lernenden können
+
+
+4. Schreiben
+
+
+
+IDAF / POU / Hinweise /
+Empfehlungen
+
+Die Lernenden können
+
+
+3. Lesen
+
+Originalbeiträge im Wesentlichen verstehen.
+
+Unterrichtsinhalte /
+Konkretisierungen
+
+Meinungsäusserungen zu verschiedenen Themen
+angemessen formulieren.
+
+Die Lernenden können
+
+
+anspruchsvollere Strukturen korrekt anwenden.
+
+Vergleiche Französisch,
+Englisch
+
+Seite 224
+
+Lehrplan
+Wirtschaftsmittelschule 2015
+6. Wortschatz
+
+Die Lernenden können
+
+
+7. Kultur
+
+ca. 2000 Wörter aktiv anwenden.
+
+
+
+Wortschatzübungen
+(Wortfelder, Wortfamilien,
+Synonyme, Antonyme
+
+
+
+
+
+
+Dokumentarfilme
+Literatur
+Balladen
+Gedichte
+
+Die Lernenden können
+
+
+sich zu verschiedenen kulturellen Themen auf
+differenzierterem Niveau äussern.
+
+Seite 225
+
+Lehrplan
+Wirtschaftsmittelschule 2015
+Sem.
+
+Richtwerte
+Lektionen
+
+6
+
+33
+
+Lerngebiete und
+Teilgebiete
+
+Fachliche Kompetenzen
+
+1. Hören
+
+Die Lernenden können
+
+
+2. Sprechen
+
+Nachrichten
+Reportagen
+Kurzfilme
+Spots
+Ausschnitte aus Telenovelas
+
+
+
+
+
+
+Debatten
+Vorträge
+Präsentationen
+Literaturbesprechungen
+
+
+
+
+
+
+
+Romane
+Kurzgeschichten
+Drehbücher
+Kolumnen
+Kurzbiographien
+
+
+
+
+
+
+Handelskorrespondenz
+kreative Texte
+Filmanalyse
+Buchkritiken
+
+Analysieren
+unterschiedlicher
+Sprachregister (z.B.
+Jugendsprache, Dialekte)
+
+spontan oder vorbereitet in verschiedenen
+Gesprächssituationen Stellung nehmen.
+
+Die Lernenden können
+
+
+4. Schreiben
+
+
+
+
+
+
+
+IDAF / POU / Hinweise /
+Empfehlungen
+
+Die Lernenden können
+
+
+3. Lesen
+
+im Detail Originalbeiträge verstehen.
+
+Unterrichtsinhalte /
+Konkretisierungen
+
+literarische und nicht literarische Originaltexte
+verstehen.
+
+Persönlichkeiten aus Sport,
+Kultur, Wirtschaft, Politik
+
+Die Lernenden können
+
+
+sich sprachlich korrekt ausdrücken und verschiedene
+Textsorten produzieren.
+
+Vergleiche Französisch,
+Deutsch
+
+Seite 226
+
+Lehrplan
+Wirtschaftsmittelschule 2015
+5. Grammatik
+
+Die Lernenden können
+
+
+6. Wortschatz
+
+
+
+
+
+Konditional
+Imperativ
+Vertiefen der bereits
+bekannten Themata
+
+
+
+Übungen zur Verfestigung und
+Erweiterung
+
+
+
+Vielfältiges aus Film, Kunst,
+Literatur, Geschichte, Politik,
+Musik, Presse
+
+Die Lernenden können
+
+
+7. Kultur
+
+komplexe und idiomatisch korrekte Satzstrukturen
+anwenden.
+
+2500 - 3000 Wörter anwenden.
+
+Die Lernenden können
+
+
+sich zu verschiedenen kulturspezifischen Themen
+differenziert äussern.
+
+Parallelen zu Geschichte,
+Bildnerisches Gestalten,
+politische Bildung, Wirtschaft
+
+Seite 227
+
+Lehrplan
+Wirtschaftsmittelschule 2015
+
+Fach Wirtschaftsgeografie
+1. Allgemeines
+
+Grundlagen
+
+-
+
+Verordnung über die eidgenössische Berufsmaturität (Berufsmaturitätsverordnung BMV) 2009
+Rahmenlehrplan für die Berufsmaturität 2012
+Verordnung SBFI, Kauffrau/Kaufmann vom September 2011
+Bildungsplan Kauffrau/Kaufmann EFZ vom 21. November 2014 für die schulisch organisierte Grundbildung
+1. Sem.
+
+Lektionenverteilung
+Schlussprüfung
+
+0
+keine
+
+2. Sem.
+0
+
+3. Sem.
+2
+
+4. Sem.
+
+5. Sem.
+
+2
+
+Einbezug in Abschlusszertifikate
+
+2
+
+6. Sem.
+2
+
+nein
+
+2. Allgemeine Bildungsziele
+Die Wirtschaftsgeographie untersucht die vielfältigen Zusammenhänge zwischen wirtschaftlichen Aktivitäten und ihrem grösseren gesellschaftlichen und
+naturräumlichen Kontext.
+Der Unterricht vermittelt Kenntnisse über Naturgegebenheiten, gesellschaftliche Verhältnisse und wichtige Institutionen auf globaler Ebene, mit besonderer
+Berücksichtigung der Schweiz. Er baut auf Grundlagen des Faches „Technik und Umwelt“ auf, und führt in analytischer wie in anschaulicher Weise in
+wirtschaftliche, soziale und ökologische Denkweisen ein. Damit befähigt er die Lernenden, sich in der modernen Welt zu orientieren, ihre Veränderungen zu
+analysieren, zu beurteilen und zu beeinflussen. Er trägt dazu bei, Verantwortung für die natürliche Umwelt zu entwickeln und anderen Kulturen mit Offenheit und
+Respekt zu begegnen.
+
+3. Überfachliche Kompetenzen
+Die Lernenden werden in den folgenden überfachlichen Kompetenzen besonders gefördert:
+
+
+
+
+
+Analytische Fähigkeiten: sich gezielt über aktuelle Vorgänge in der modernen Weltgesellschaft informieren können. Die verfügbaren Informationen,
+insbesondere statistische Daten, Karten, Aussagen von Betroffenen und Experten, zueinander in Beziehung setzen, um sich daraus ein tieferes
+Verständnis und Grundlagen für eine Beurteilung erarbeiten zu können.
+Reflexive Fähigkeiten: sich der unterschiedlichen kulturellen Hintergründe und Handlungsmöglichkeiten von anderen Akteuren und seiner selbst bewusst
+werden und dies im eigenen Urteilen und Handeln berücksichtigen. Dabei erkennen die Lernenden insbesondere auch die Chancen und Risiken der
+globalen wirtschaftlichen Entwicklung und ihre eigenen Handlungsmöglichkeiten.
+Nachhaltigkeitsorientiertes Denken: sich mit Fragen der Gerechtigkeit im Umgang mit Ressourcen und Entwicklungschancen auseinandersetzen und
+daraus Einsichten zugunsten einer verallgemeinerbaren Entwicklung gewinnen.
+Aspekte der Sozial- und Medienkompetenz: überlegter Umgang mit Informationsquellen und verschiedensten Darstellungsformen; höflich-taktvoller
+Umgang mit Gesprächspartnern und gewinnend-souveränes Auftreten vor einem Publikum.
+
+Seite 228
+
+Lehrplan
+Wirtschaftsmittelschule 2015
+
+4. Lerngebiete und fachliche Kompetenzen
+
+Sem.
+
+Richtwerte
+Lektionen
+
+3.
+
+20
+
+Lerngebiete und
+Teilgebiete
+
+Fachliche Kompetenzen
+
+Unterrichtsinhalte /
+Konkretisierungen
+
+IDAF / POU / Hinweise /
+Empfehlungen
+
+Die Lernenden können
+
+0
+(option
+al)
+
+A. Visualisierung
+räumlicher Vorstellungen,
+Arbeit mit geographischen
+Daten und Modellen
+
+ mit thematischen und topografischen Karten arbeiten.
+ Luft- und Satellitenbilder interpretieren.
+ Einfache GIS-Anwendungen nutzen (AGIS, Google
+Earth)
+ Daten aus Karten lesen und Daten in Karten darstellen
+ Modelle erstellen, bearbeiten und beurteilen.
+
+Interpretation von thematischen
+und topographischen Karten.
+GPS, Fernerkundung, GIS
+Räumliche Daten und Statistiken
+
+Dieses Lernziel wird situativ
+während des ganzen SOG+
+umgesetzt.
+Spezifische Übungen (evtl.
+im Gelände) in den
+verschiedenen Lerngebieten.
+
+0
+(option
+al)
+
+B. Kulturgeographische
+oder länderkundliche
+Grundlagen
+
+
+
+Eine Ethnie, einen Staat oder eine Grossregion
+hinsichtlich klimatischer, naturräumlicher,
+demographischer, gesellschaftlicher, kultureller,
+wirtschaftlicher und politischer Aspekte analysieren.
+die im besprochenen Gebiet auftretenden Prozesse
+hinsichtlich ihrer Nachhaltigkeit beurteilen.
+
+Vernetzung des erworbenen
+Wissens im Rahmen eines
+konkreten kulturellen oder
+länderkundlichen Kontextes
+Anwendung der Prinzipien der
+Nachhaltigkeit an einem Beispiel
+
+Dieses Lernziel kann als
+eigener Block (integrative
+Fallstudie) oder situativ
+während des ganzen SOG+
+(kulturgeografische oder
+länderkundliche Aspekte
+mitberücksichtigen)
+umgesetzt werden.
+
+
+
+Gruppenarbeit, Poster,
+Vorträge, Fachartikel
+problematische
+naturalistische oder
+geodeterministische
+Deutungen sollen sichtbar
+gemacht werden.
+3.
+
+10
+
+1. Klimazonen,
+Landschaften, Vegetation
+Wirtschaftsweisen und
+Lebensraum
+
+
+
+
+
+das lokale Klima anhand der globalen Meteorologie
+erklären.
+aus Klimadaten auf die anzutreffende Vegetation
+schliessen.
+sich exemplarisch mit den zentralen Typen von
+Wirtschaftsweisen und den damit einhergehenden
+Formen der Wahrnehmung, Nutzung und
+Veränderung des Lebensraumes auseinandersetzen.
+
+Klima und Vegetation nach
+Breitengraden, nach Höhenlage,
+Kontinentalität.
+Wahrnehmung, Nutzung und
+Veränderung des Lebensraumes
+im Laufe der kulturellen
+Entwicklung der Menschheit
+Klare Abgrenzung zum
+geodeterministischen Ansatz
+
+Zusammenspiel von
+Abstraktion und Anschauung
+In Frage stellen von
+Stereotypen und Vorurteilen;
+Filme.
+
+Seite 229
+
+Lehrplan
+Wirtschaftsmittelschule 2015
+3.
+
+10
+
+2. Globale und lokale
+Perspektiven der
+wirtschaftlichen Nutzung
+von Rohstoffen und
+Energie
+
+
+
+
+
+
+sich exemplarisch mit einer Auswahl wichtiger
+Grundgüter des Welthandels auseinandersetzen.
+die Konsequenzen der weltweiten Nutzung von
+Rohstoffen und Energie aufzeigen und ihre
+Bedeutung für die Wirtschaft der Schweiz
+abschätzen.
+Perspektiven und Szenarien zukünftiger Rohstoffund Energienutzungen erklären und beurteilen.
+
+Z.B. Produktion, Handel, Konsum
+diverser Grundgüter (Erdöl,
+Baumwolle, Reis, Fisch, Eisen
+usw.), sowie daraus erwachsende
+ökologische und soziale Folgen.
+Perspektiven und Szenarien
+zukünftiger Ressourcennutzung
+(z.B. ökologischer Fussabdruck,
+2000W-Gesellschaft, Peak Oil
+usw.).
+
+Recherche, Präsentation,
+Diskussion
+Exkursionen, Arbeit mit
+Modellen.
+
+Seite 230
+
+Lehrplan
+Wirtschaftsmittelschule 2015
+4.
+
+20
+
+4.
+
+12
+
+Die Lernenden können
+3. Grundkonzepte der
+Wirtschaftsgeographie,
+wirtschaftlicher
+Strukturwandel
+
+
+
+
+
+
+4.
+
+8
+
+4. wirtschaftliche
+Verflechtungen, global und
+mit der EU
+
+
+
+Fachbegriffe und theoretische Konzepte zur Analyse
+wirtschaftsgeographischer Sachverhalte nutzen.
+sich exemplarisch in den Strukturwandel auf globaler
+und nationaler Ebene vertiefen, seine Ursachen,
+Zusammenhänge und seine Konsequenzen
+analysieren.
+die Raumwirksamkeit von Steuern, Subventionen und
+Lenkungsabgaben erkennen.
+
+Grundkonzepte der
+Wirtschaftsgeographie (Bsp:
+Ressourcen, Produktion,
+Distribution, Sektoren,
+Standortfaktoren und
+Standortwahl, Standorttheorien,
+Standortförderung,
+Transportkosten, Lagerente,
+Zentralität; Wertschöpfungsketten,
+Konzentrationsprozesse, Handel
+und komparative Vorteile)
+Strukturwandel in verschiedenen
+Sektoren und Branchen (Bsp:
+Wirtschaftsstruktur der Schweiz;
+Industrialisierung und
+Desindustrialisierung,
+Tertiärisierung; Krisen,
+internationale Märkte und
+Verlagerung der Arbeitsplätze),
+Verkehrsinfrastruktur, Entstehung
+von Verkehrsnetzen, Neat, LSVA,
+usw.)
+Zusammenhang von lokalen und
+globalen Prozessen, sowie von
+verschiedenen lokalen Prozessen
+untereinander, durch
+wirtschaftliche und politische
+Beziehungen
+
+Geographische Aspekte von
+grundlegenden
+wirtschaftlichen Aktivitäten
+sowie von Grundbegriffen
+und Grundkonzepten der
+Ökonomie aufzeigen
+Arbeit mit Modellen,
+Abstraktionsleistungen
+Regionaler Bezug,
+Recherche, Präsentation,
+schriftliche Arbeit,
+Exkursionen,
+Interviewpartner.
+
+die aus den weltweiten wechselseitigen
+Abhängigkeiten entstehenden Probleme und
+Chancen, sowie das Handeln der daran beteiligten
+Akteure erkennen und analysieren.
+
+Aspekte des Welthandels und
+Auswirkungen der Globalisierung,
+(z.B.: komparative Vorteile, Terms
+of Trade, Abhängigkeiten,
+Regulation des Welthandels,
+Funktion von WTO, Weltbank und
+IMF, Arbeitsbedingungen, Fair
+Trade- und Ökolabels,
+Mikrofinanzdienstleistungen).
+Institutionelle Strukturen der
+Europäischen Union,
+Handelsstatistiken, bilaterale
+Verträge
+
+Fallstudien, Filmanalyse,
+Internetrecherche.
+
+Seite 231
+
+Lehrplan
+Wirtschaftsmittelschule 2015
+5.
+
+Die Lernenden können
+
+20
+10
+
+5. Migration und
+Bevölkerungspolitik
+
+
+
+
+
+
+10
+
+6. Entwicklungszusammenarbeit und nachhaltige
+Entwicklung
+
+
+
+
+die unterschiedlichen Handlungsweisen der an der
+Migration beteiligten Akteure (Migranten, Behörden,
+NGOs, lokale Bevölkerung, Schlepper usw.) sowie ihr
+Zusammenspiel verstehen und kritisch beurteilen.
+bevölkerungspolitische Massnahmen exemplarisch
+erklären, beurteilen und deren Konsequenzen an
+einem Fallbeispiel aufzeigen.
+migrationspolitische Diskurse hinsichtlich Fakten und
+Vorurteilen, Emotionen und Ideologien analysieren
+und kritisch beurteilen.
+
+Migration: globale und lokale
+Aspekte (Bsp.: Push- und
+Pullfaktoren; Geschichte der
+Emigration und Immigration in der
+Schweiz; Asylwesen,
+Binnenmigration; globale
+Migrationsströme; kulturelle und
+soziale Integration, Konflikte;
+ethnische Minoritäten).
+Demographische Daten,
+Zeitreihen, historische Debatten
+und Ereignisse (z.B. Initiativen,
+internationale Abkommen)
+Perspektiven und Konsequenzen
+der demographischen
+Entwicklung,
+bevölkerungspolitische
+Massnahmen.
+
+Statistiken, Diagramme,
+Graphiken
+Filme, Gespräche mit
+Akteuren, Rollenspiele,
+Diskussionen, Migration in
+den Medien
+
+die wichtigsten wirtschaftlichen und gesellschaftlichen
+Probleme der Entwicklungsländer beurteilen.
+die unterschiedlichen Handlungsmöglichkeiten der
+Entwicklungszusammenarbeit erkennen.
+
+Probleme der Bevölkerung und
+der Behörden in Entwicklungsund Schwellenländern,
+Erklärungsmodelle und Theorien
+der Unterentwicklung, aktuelle
+Lösungsansätze und
+Entwicklungsperspektiven,
+Entwicklungszusammenarbeit.
+Macht- und Genderaspekte
+Eigene Sichtweisen und
+Handlungsmöglichkeiten
+reflektieren
+
+Filme, Interviews,
+Diskussionen, Rollenspiele.
+
+Seite 232
+
+Lehrplan
+Wirtschaftsmittelschule 2015
+6.
+
+Die Lernenden können
+
+20
+10
+
+7. Landschaftswandel,
+Siedlungsentwicklung und
+Raumplanung
+
+
+
+
+
+10
+
+8. Umgang mit Naturrisiken
+und Klimawandel
+
+
+
+
+
+
+die Entwicklung der Raumnutzung in der Schweiz
+analysieren, in Fallstudien raumordnungspolitische
+Prozesse verfolgen und sich ein Urteil bilden.
+den Prozess der Urbanisierung aus historischer und
+aktueller Perspektive verstehen.
+sich exemplarisch mit Raumnutzungsproblemen in
+anderen Ländern, insbesondere der Entwicklungsund Schwellenländer auseinandersetzen.
+
+Wandel der Flächennutzung in der
+Schweiz; Ursachen und Folgen.
+Auftrag und Instrumente der
+Raumplanung auf Ebene
+Gemeinde, Kanton und Bund.
+Aktuelle Probleme der
+Raumnutzung in der Schweiz und
+international (z.B.: Zersiedelung,
+Verlust des Kulturlandes,
+Tourismus und Brachflächen im
+Alpenraum, Slums, Megacities,
+Infrastrukturprojekte,
+Waldrodungen usw.)
+
+Recherche, Präsentation,
+schriftliche Arbeit
+Analysen von Karten,
+Zeitreihen und statistischen
+Daten
+Rollenspiel, Exkursionen
+
+sich in Fallstudien zu verschiedenen Naturgefahren
+und den Handlungsoptionen, Massnahmen und
+Kostenfolgen auseinandersetzen.
+den Einfluss des Klimawandels auf die
+verschiedenen Naturgefahren aufzeigen sowie die
+Argumentationsweisen von wissenschaftlichen
+Berichten und Massenmedien analysieren.
+sich kritisch mit dem Wissensstand über den
+anthropogenen Einfluss auf das Klima
+auseinandersetzen und Prognosen von Szenarien
+unterscheiden
+
+Ausgewählte Naturgefahren
+hinsichtlich Ursachen, Wirkungen
+und Folgen,
+Aspekte des Umgangs mit
+Naturrisiken (z.B.:
+Risikomanagement,
+Raumplanung, Vorsorge,
+Katastrophenhilfe,
+Versicherungen, Restrisiko,
+Umweltforschung, Politischer
+Umgang mit wissenschaftlichen
+Erkenntnissen, Wahrnehmung in
+den Massenmedien)
+
+Recherchen, Präsentationen,
+schriftliche Arbeiten.
+Analyse von Berichten und
+Artikeln, Rollenspiel,
+Argumentationsweisen.
+
+Seite 233
+
+Lehrplan
+Wirtschaftsmittelschule 2015
+
+Fach Naturwissenschaften
+1. Allgemeines
+
+Grundlagen
+
+-
+
+Verordnung über die eidgenössische Berufsmaturität (Berufsmaturitätsverordnung BMV) 2009
+Rahmenlehrplan für die Berufsmaturität 2012
+Verordnung SBFI, Kauffrau/Kaufmann vom September 2011
+Bildungsplan Kauffrau/Kaufmann EFZ vom 21. November 2014 für die schulisch organisierte Grundbildung
+1. Sem.
+
+Lektionenverteilung
+Schlussprüfung
+
+0
+keine
+
+2. Sem.
+0
+
+3. Sem.
+2
+
+4. Sem.
+
+5. Sem.
+
+2
+
+Einbezug in Abschlusszertifikate
+
+2
+
+6. Sem.
+2
+
+nein
+
+2. Allgemeine Bildungsziele
+Der naturwissenschaftliche Unterricht beinhaltet Biologie sowie Chemie und hat zum Ziel, die Neugier für alltägliche Phänomene zu wecken. Er schärft das
+Beobachten, Analysieren, Abstrahieren, Interpretieren und das logische Denken und befähigt die Lernenden zu deduktiven Gedankengängen.
+Der Unterricht orientiert sich an den drei Hauptbereichen Natur, Wissenschaft und Mensch:
+
+
+Natur: Die Lernenden werden mit den natürlichen Prozessen vertraut. Sie verfeinern ihre ganzheitliche Sicht dieser Prozesse und werden zu einem
+umweltbewussten Verhalten ermutigt.
+
+
+
+Wissenschaft: Die Lernenden werden an die stringente und exakte Denkweise der Wissenschaft sowie an die Methoden wissenschaftlichen Arbeitens
+herangeführt, wobei Experiment, Modellierung und Anwendung miteinander verbunden werden. Sie eignen sich das nötige Grundwissen an, um eigene
+Überlegungen zum Thema Technologie und Umwelt anzustellen, mit Sicht auf eine nachhaltige Entwicklung.
+
+
+
+Mensch: Die Lernenden erkennen sich im Umgang mit den Naturwissenschaften selbst und erhalten Anhaltspunkte für die Gesunderhaltung des
+Menschen und seiner Umwelt.
+
+Der Biologieunterricht beleuchtet aus wissenschaftlicher Sicht das Phänomen Leben. Die Prinzipien zur Funktionsweise von Lebewesen und die der
+Beziehungen des Menschen zu anderen Lebewesen und zu seiner Umwelt, werden von den Lernenden einbezogen.
+Der Chemieunterricht vermittelt grundlegende Einsichten in den Aufbau, die Eigenschaften und die Umwandlung von Stoffen und erweitert so die
+naturwissenschaftlichen Kenntnisse und das Weltbild der Lernenden. Besonders in der Beschäftigung mit dem Atom- und Molekülmodell lassen sich alltägliche
+Erscheinungen auf exemplarische Weise verstehen, darstellen und erklären.
+Gesamthaft vermittelt der Unterricht in diesen Fächern den Lernenden die Grundlagen der Wissenschaftskultur und lässt das Verständnis für die Wichtigkeit und
+für die Bedeutung der Naturwissenschaften in ihren Beziehungen zu Gesellschaft, Technik, Umwelt, Wirtschaft und Politik reifen. Die Lernenden erwerben die
+notwendigen konzeptionellen Werkzeuge, um sich mit Ihresgleichen über Themen mit Wissenschaftsbezug auszutauschen und werden dadurch in
+gesellschaftlich bedeutsame Debatten eingeführt.
+Generell stehen die Naturwissenschaften im Zentrum technologischer Entwicklungen und ihrer Realisierung (Produktion, Nutzung, Entsorgung). Sie bieten eine
+vorzügliche Gelegenheit, auf interdisziplinäre Weise an Fragen der nachhaltigen Entwicklung heranzutreten.
+Seite 234
+
+Lehrplan
+Wirtschaftsmittelschule 2015
+
+3. Überfachliche Kompetenzen
+Die Lernenden werden in den folgenden überfachlichen Kompetenzen besonders gefördert:
+
+
+Reflexive Fähigkeiten: Phänomene untersuchen, verknüpfen und ganzheitlich betrachten; sich eine Meinung zu einem aktuellen Thema bilden; ethische
+Fragen zum Verhältnis von Experimentalwissenschaften, Mensch und Umwelt diskutieren; kritische Auseinandersetzung mit den in den Medien
+verbreiteten Informationen
+
+
+
+Sozialkompetenz: Aufgaben im Team erarbeiten, Treffen und Umsetzen gemeinsamer Entscheidungen, Empathie für Mitmenschen und Umwelt
+
+
+
+Nachhaltigkeitsorientiertes Denken: Auswirkungen des eigenen Verhaltens auf Mitmenschen und Umwelt abschätzen
+
+
+
+Sprachkompetenz: Naturwissenschaftliche Fachbegriffe klar verstehen und präzise verwenden; einfache wissenschaftliche Texte verstehen und
+zusammenfassen; sich in verschiedenen Fachsprachen ausdrücken und diskutieren
+
+
+
+Interessen: Interesse und Neugier gegenüber wissenschaftlichen Fragen entwickeln; für Fragen zur Umwelt, Technologie, nachhaltigen Entwicklung und
+Gesundheit zugänglich sein
+
+
+
+Umgang mit Informations- und Kommunikationstechnologien (IKT-Kompetenzen): Informationen zu wissenschaftlichen und insbesondere
+naturwissenschaftlichen Themen gezielt recherchieren
+
+4. Lerngebiete und fachliche Kompetenzen
+Die fachlichen Grundkompetenzen entsprechen den minimalen Anforderungen an die Lernenden am Ende ihres Lehrganges zur Berufsmaturität. Im Fach
+Naturwissenschaften werden folgende fachlichen Grundkompetenzen vertieft und entwickelt:
+
+
+Grössenordnung von Ergebnissen voraussehen und deren Relevanz abschätzen.
+
+
+
+Natürliche Phänomene mit Hilfe wissenschaftlicher Konzepte beschreiben.
+
+
+
+In grafischen Darstellungen enthaltenen Informationen qualitativ interpretieren.
+
+
+
+Wissenschaftliche Modelle innerhalb ihres Anwendungsbereichs anwenden.
+
+
+
+Naturwissenschaftliche Beobachtung selbstständig beschreiben.
+
+
+
+Experimente selbstständig durchführen, auswerten und in einem Bericht darstellen.
+
+
+
+Technische Geräte mit Bezug zu den Unterrichtsfächern benutzen.
+
+Seite 235
+
+Lehrplan
+Wirtschaftsmittelschule 2015
+
+Sem.
+
+Richtwerte
+Lektionen
+
+3.
+
+10
+1
+
+3
+
+Lerngebiete und
+Teilgebiete
+
+Fachliche Kompetenzen
+
+1.
+
+Die Lernenden können
+
+Mikrobiologie
+(Biologie)
+
+1.1 Systematik
+
+1.2 Bakterien
+
+
+
+
+den Begriff „Mikroorganismen“ beschreiben
+die Bedeutung der Mikroorganismen für den
+Menschen verdeutlichen
+
+
+
+
+
+Vorkommen, Bedeutung und
+Wachstumsbedingungen nennen
+bakterielle Infektionskrankheiten nennen und über
+ihre Behandlungsmöglichkeiten Auskunft geben
+(Antibiotika)
+
+
+
+Eigenschaften und Bedeutung der Viren beschreiben
+spezielle Bedeutung der Viren zwischen belebter und
+unbelebter Natur erläutern
+virale Infektionskrankheiten nennen
+allgemeine Merkmale, Vorkommen, Lebensweisen
+und Bedeutung beschreiben
+
+
+
+3
+
+1.3 Viren
+
+
+
+
+
+3
+
+10
+6
+
+1.4 Pilze
+
+2.
+
+Genetik
+(Biologie)
+
+2.1 Klassische Genetik
+
+
+
+2.2 Molekulargenetik
+
+
+
+IDAF / POU / Hinweise /
+Empfehlungen
+
+Mikroorganismen als
+Destruenten
+Eukaryoten vs. Prokaryoten
+Aufbau und Vermehrung von
+Bakterien
+Bedeutung von Infektionskrankheiten in IL/EL
+Resistenzbildung
+
+
+
+
+Mikroskopieren
+Antibiotika in Landwirtschaft und Medizin
+
+
+
+Lebenszyklen von Bakteriophagen und Retroviren
+erklären (z.B. anhand HIV)
+
+
+
+globale Verbreitung und
+politische Lösungsansätze
+
+
+
+Pilze als Destruenten,
+Symbionten und Parasiten
+Vertreter der niederen und
+höheren Pilze
+
+
+
+
+Mikroskopieren
+wirtschaftliche
+Bedeutung
+
+
+
+
+ethische Aspekte
+Vaterschaftstest
+
+
+
+
+
+
+Die Lernenden können
+
+
+
+4
+
+Unterrichtsinhalte /
+Konkretisierungen
+
+
+
+
+
+verschiedene Arten, wie ein Merkmal vererbt wird,
+erklären
+die Darstellung eines Erbgangs interpretieren
+
+
+
+
+
+
+Vererbungslehre nach Mendel
+Genotyp / Phänotyp
+Erbkrankheiten
+Blutgruppenerbgänge
+
+den Aufbau der DNA und die Verschlüsselung des
+genetischen Codes erklären
+erläutern, wie die genetische Information in ein
+Merkmal umgesetzt wird
+die Gründe und mögliche Folgen von Mutationen in
+der DNA benennen
+
+
+
+
+
+
+Bau der DNA
+Genexpression
+Replikation
+Mutationen
+
+Seite 236
+
+Lehrplan
+Wirtschaftsmittelschule 2015
+
+Sem.
+
+Richtwerte
+Lektionen
+
+3.
+
+20
+
+Lerngebiete und
+Teilgebiete
+
+Fachliche Kompetenzen
+
+1.
+
+Die Lernenden können
+
+Aufbau von Stoffen
+(Chemie)
+
+Unterrichtsinhalte /
+Konkretisierungen
+
+IDAF / POU / Hinweise /
+Empfehlungen
+
+10
+
+1.1 Elektronenpaarbindung
+
+
+
+
+
+
+
+die Elektronenpaarbindung erläutern
+die Molekülgeometrie beschreiben
+die Polaritäten von Bindungen erklären
+die zwischenmolekularen Kräfte beschreiben
+die Eigenschaften von molekularen Stoffen und von
+solchen mit Atomgittern erläutern
+
+
+
+die Bedeutung der zwischen
+molekularen Kräfte im Alltag
+z.B. Siedepunkte,
+Mischbarkeiten
+
+
+
+Duftstoffe
+
+10
+
+1.2 Ionenbindung
+
+
+
+
+die Ionenbindung erläutern
+die Ionenbildung erklären und die dazugehörigen
+Reaktionsgleichungen schreiben
+geladene Atomverbände (mehratomige Ionen)
+beschreiben
+Ionengitter beschreiben und den Unterschied zu
+Molekülen erklären
+Salzformeln herleiten
+das Lösen von Salzen beschreiben
+Reaktionsgleichung der Lösereaktion schreiben
+die Eigenschaften von Salzen anhand der
+Ionenbindung erläutern
+
+
+
+die Bedeutung der Eigenschaften von Salzen im Alltag
+
+
+
+Salze im menschlichen
+Körper, in der Landwirtschaft
+
+
+
+
+
+
+
+
+Seite 237
+
+Lehrplan
+Wirtschaftsmittelschule 2015
+
+Sem.
+
+Richtwerte
+Lektionen
+
+4.
+
+4
+4
+
+Lerngebiete und
+Teilgebiete
+
+Fachliche Kompetenzen
+
+3.
+
+Evolution
+(Biologie)
+
+Die Lernenden können
+
+3.
+
+Evolution
+
+
+
+
+
+4.
+11
+4
+
+Biologie des
+Menschen
+(Biologie)
+
+4.1 Systeme und Struktur
+des Menschen
+
+4.2 Herz- und Kreislaufsystem
+
+
+
+
+
+IDAF / POU / Hinweise /
+Empfehlungen
+
+Evolutionstheorien
+Mutation, Selektion und
+Rekombination
+sexuelle vs. asexuelle
+Selektion
+
+
+
+
+Züchtungen (z.B.
+Obstsorten,
+Hunderassen
+Religion (Schöpfungslehre)
+
+Die Lernenden können
+
+
+
+
+7
+
+die Entstehung der Vielfalt von Lebewesen erklären
+die Evolutionstheorie nach Darwin nachvollziehen
+die Bedeutung und praktische Anwendung der
+Lebensvielfalt in unserer heutigen Welt erkennen
+
+Unterrichtsinhalte /
+Konkretisierungen
+
+
+
+
+
+
+den verschiedenen Systemen des menschlichen
+Organismus ihrer Hauptfunktion zuweisen und mit
+ausgewählten tierischen Organismen vergleichen
+hierarchische Ebenen im System „Mensch“ erkennen
+und zuordnen
+
+
+
+Zellen, Gewebetypen,
+Organe
+
+
+
+
+Mikroskopieren
+Fischsektion
+
+die wichtigsten Bestandteile des Blutes und ihre
+Funktionen nennen
+den Weg des Blutes durch das Kreislaufsystem und
+das Herz beschreiben
+die wichtigsten anatomischen Unterschiede zwischen
+Venen, Arterien und Kapillargefässen erfassen
+den Zusammenhang zwischen Herzminutenvolumen,
+Blutdruck, Gasaustausch und Muskelarbeit
+analysieren
+
+
+
+
+Blutwerte
+Wirbeltierkreisläufe und deren
+Entwicklung im Vergleich zum
+Menschen
+Blutdruck (Systole und
+Diastole), Puls
+Anatomie und Funktion des
+Herzens
+
+
+
+
+Herzinfarkt
+Blutausstrich und
+Blutuntersuchung
+Blutdruckmessung
+Herzsektion
+
+
+
+
+
+
+
+Seite 238
+
+Lehrplan
+Wirtschaftsmittelschule 2015
+
+Sem.
+
+Richtwerte
+Lektionen
+
+4.
+
+2
+2
+
+Lerngebiete und
+Teilgebiete
+
+Fachliche Kompetenzen
+
+1.
+
+Die Lernenden können
+
+Aufbau von Stoffen
+(Chemie)
+
+1.3 Metallbindung
+
+
+
+
+2.
+
+Die Lernenden können
+
+13
+
+Chemische
+Reaktionen
+(Chemie)
+
+5
+
+2.1 Grundlagen
+
+
+
+
+
+8
+
+2.2 Säure-BaseReaktionen
+
+
+
+
+die Metallbindung erläutern
+die Eigenschaften von Metallen anhand der
+Metallbindung erklären
+
+Unterrichtsinhalte /
+Konkretisierungen
+
+
+
+die Bedeutung der
+Eigenschaften von Metallen
+im Alltag:
+Verwendungszwecke (Leiter
+im Vergleich zu Isolatoren),
+technische Verarbeitung,
+Recycling,
+
+das allgemeine Prinzip chemischer Reaktionen
+beschreiben
+einfache chemische Gleichungen aufstellen
+einfache stöchiometrische Berechnungen
+durchführen
+die Gleichung der Dissoziation von Säuren und
+Basen in wässriger Lösung aufstellen
+das allgemeine Prinzip der Neutralisationsreaktionen
+erklären und die entsprechende chemische
+Gleichung aufstellen
+
+IDAF / POU / Hinweise /
+Empfehlungen
+
+
+
+
+
+
+
+
+
+
+Säure-Base-Reihe
+Säuren und Basen in Haushalt
+und Technik
+pH Wert in Nahrung, Umwelt
+und Kosmetik
+Säuren als
+Konservierungsmittel
+Entkalken
+
+
+
+
+
+
+
+
+sinnvoller Umgang mit
+Ressourcen
+Medikamentendotation
+
+pH Wert der Blutes
+Magensäure
+Hyperventilieren
+Zähne, Zahnbelag,
+Zahnpasta
+Brausetablette (Funktion
+der Bestandteile)
+Feuerlöscher
+
+Seite 239
+
+Lehrplan
+Wirtschaftsmittelschule 2015
+
+Sem.
+
+Richtwerte
+Lektionen
+
+5.
+
+18
+8
+
+Lerngebiete und
+Teilgebiete
+
+Fachliche Kompetenzen
+
+4.
+
+Die Lernenden können
+
+Biologie des
+Menschen
+(Biologie)
+
+4.3 Ernährung, Verdauung und Ausscheidung
+
+
+
+
+
+7
+
+4.4 Fortpflanzung
+
+
+
+
+
+
+
+3
+
+4.5 Entwicklungsbiologie
+
+
+
+
+
+Unterrichtsinhalte /
+Konkretisierungen
+
+IDAF / POU / Hinweise /
+Empfehlungen
+
+die Bedeutung von Kohlenhydraten, Fetten,
+Proteinen, Mineralstoffen und Vitaminen in der
+Ernährung verstehen
+Bau und Funktion des Verdauungsapparates
+erklären sowie die dabei beteiligten Organe
+Stoffwechselstörungen und -Krankheiten verstehen
+
+
+
+
+
+
+ausgewogene Ernährung
+Kopfdarm und Rumpfdarm
+Darmflora
+ausgesuchte Krankheiten
+(z.B. Diabetes)
+
+
+
+
+Ernährungstrends
+Ernährungsstörungen
+(z.B. Magersucht)
+
+männlichen und weiblichen Geschlechtsorgane
+benennen und ihre Funktion erklären
+die Bildung der Spermien und der Ei-Follikel
+beschreiben
+den Ei- und Gebärmutterzyklus erklären
+die hormonellen Regulation bei der männlichen und
+weiblichen Gametenbildung beschreiben
+die Übertragung von Geschlechtskrankheiten und
+den Schutz davor erläutern
+
+
+
+
+
+Meiose
+weiblicher Zyklus
+Verhütung
+
+
+
+Verhütungsmittel und
+deren Wirkung
+pränatale Diagnostik
+
+die zentralen Mechanismen und Stadien der
+menschlichen Embryonalentwicklung aufzeigen
+den Einfluss der Lebensweise auf die Entwicklung
+erkennen
+die Geburt und den Geburtsvorgang beschreiben
+
+
+
+
+Schwangerschaftsstadien
+Frühgeburten
+
+
+
+
+
+Abtreibung (gesetzliche
+Regelung)
+
+Seite 240
+
+Lehrplan
+Wirtschaftsmittelschule 2015
+
+Sem.
+
+Richtwerte
+Lektionen
+
+5.
+
+18
+4
+
+Lerngebiete und
+Teilgebiete
+
+Fachliche Kompetenzen
+
+2.
+
+Die Lernenden können
+
+Chemische
+Reaktionen
+(Chemie)
+
+2.3 Säure-BaseReaktionen
+(Fortsetzung)
+
+
+
+
+
+die pH-Wert-Skala erklären
+die wichtigsten Säuren und Basen aus dem Alltag
+nennen
+die Reaktion der Indikatoren erklären
+
+Unterrichtsinhalte /
+Konkretisierungen
+
+
+
+
+
+
+14
+
+2.4 Redoxreaktionen
+
+
+
+
+
+
+
+das allgemeine Prinzip der Redoxreaktion erklären
+Redoxreaktionen (Elektronenbilanz, Spontaneität,
+Potentialdifferenz) analysieren und die
+entsprechende chemische Gleichung aufstellen
+das Prinzip der Korrosion und die Wirkungsweise
+von Batterien und Akkumulatoren erklären
+die Wirkungsweise von Opferanode und der
+Brennstoffzelle erklären
+das Prinzip der Elektrolyse erklären
+
+
+
+
+
+
+
+
+IDAF / POU / Hinweise /
+Empfehlungen
+
+Säuren und Basen in Haushalt
+und Technik
+pH Wert in Nahrung, Umwelt
+und Kosmetik
+Säuren als Konservierungsmittel (E-Nummern)
+Entkalken
+
+
+
+
+
+
+Redox-Reihe
+Metallgewinnung
+Korrosion in Haushalt und
+Technik
+Aufbau von Batterie und
+Akkumulatoren
+Brennstoffzelle
+Elektrolytische Abscheidung
+von Metallen
+
+
+
+
+
+
+
+
+
+pH Wert der Blutes
+Magensäure
+Hyperventilieren
+Zähne, Zahnbelag,
+Zahnpasta
+Brausetablette (Funktion
+der Bestandteile)
+Feuerlöscher
+ökonomische
+Konsequenzen der
+Korrosion
+Überblick über
+verschiedene
+Batterieformen
+alternative
+Energieformen zu
+Batterien
+
+Seite 241
+
+Lehrplan
+Wirtschaftsmittelschule 2015
+
+Sem.
+
+Richtwerte
+Lektionen
+
+6.
+
+11
+
+Biologie des
+Menschen
+(Biologie)
+
+5-6
+
+4.6 Bewegungsapparat
+
+Lerngebiete und
+Teilgebiete
+
+Fachliche Kompetenzen
+
+4.
+
+Die Lernenden können
+
+
+
+
+
+
+5-6
+
+4.7 Atmungssystem
+
+
+
+
+
+5-6
+
+4.8 Immunsystem
+
+
+
+
+
+5-6
+
+4.9 Sinnesorgane und
+Neurobiologie
+
+
+
+
+
+
+5-6
+
+4.10 Ein Körperorgan
+nach Wahl
+
+
+
+
+
+Unterrichtsinhalte /
+Konkretisierungen
+
+IDAF / POU / Hinweise /
+Empfehlungen
+Aus den Teilgebieten 4.6 –
+4.10 können im 6. Semester
+zwei frei gewählt werden.
+
+die wichtigsten Teile des Skeletts benennen
+Aufbau und Funktion der Skelettmuskulatur
+beschreiben
+die Funktionen der Gelenke beschreiben
+die Reaktion des Muskels auf Trainingsbelastung
+beschreiben
+
+
+
+Atmungsorgane und Atemmechanik beschreiben
+sowie die Ursachen und Folgen wichtiger
+Erkrankungen erläutern
+Blutkreislauforgane und Herzpumpenmechanik
+beschreiben
+die Verknüpfung zwischen Atmung, Blutkreislauf und
+Muskelfunktion erläutern
+
+
+
+
+
+
+Gasaustausch
+Atemvolumina
+Säure-Base-Haushalt
+Erkrankungen der
+Atemorgane (z.B. Asthma)
+
+
+
+Rauchen
+
+die Bedeutung des Immunsystems erläutern
+die Organe des Immunsystems nennen sowie deren
+Funktion beschreiben
+die Bedeutung von Impfung und Immunisierung
+erklären
+
+
+
+humorale und zelluläre
+Abwehr
+aktive und passive
+Schutzimpfung
+ausgesuchte Krankheiten
+(z.B. HIV, Grippe)
+
+
+
+
+
+Allergien
+Autoimmunerkrankungen
+Impfpolitik
+
+die Funktion eines Sinnesorganes erklären
+den Aufbau und die Funktionsweise unseres
+Nervensystems erklären
+die Signalübertragung vom Reiz bis zur Handlung
+nachvollziehen
+neurologische Phänomene experimentell erforschen
+
+
+
+Seh-, Gehör-, Geruchs-, Tastoder Geschmacksinn
+vegetatives vs. somatisches
+Nervensystem
+Bau von Nervenzellen
+
+
+
+
+Drogen
+Psychopharmaka
+
+die wesentlichen Aufgaben, die das Organ vollbringt,
+erklären und die erworbenen physiologischen und
+anatomischen Kenntnisse über die im System
+vorhandenen Organe einsetzen
+zwei Interaktionen zwischen dem gewählten Organ
+und anderen Systemen des Organismus analysieren
+
+
+
+
+
+
+
+
+
+
+
+
+
+schnelles vs. langsames
+Muskelgewebe
+Muskelkater
+Erkrankung der
+Skelettmuskulatur
+Fehlhaltungen
+
+mögliche Beispiele der
+Organe sind:
+o Leber
+o Niere
+o Gehirn
+
+Seite 242
+
+Lehrplan
+Wirtschaftsmittelschule 2015
+
+Sem.
+
+Richtwerte
+Lektionen
+
+6.
+
+7
+7-11
+
+Lerngebiete und
+Teilgebiete
+
+Fachliche Kompetenzen
+
+3.
+
+Organische Chemie
+(Chemie)
+
+Die Lernenden können
+
+3.
+
+Grundlagen
+
+
+
+
+
+Energetische und
+kinetische Aspekte
+von Reaktionen
+(Chemie)
+
+die Stoffgruppen der organischen Chemie
+beschreiben und die dazugehörigen funktionellen
+Gruppen zeichnen
+die Konstitutionsformel von einfachen organischen
+Verbindungen interpretieren und die dazugehörige
+Valenzstrichformel zeichnen
+die Verbrennungsgleichung von Kohlenwasserstoffen
+und Alkoholen aufstellen
+
+Unterrichtsinhalte /
+Konkretisierungen
+
+IDAF / POU / Hinweise /
+Empfehlungen
+Aus den Teilgebieten 3 – 4.3
+können im 6. Semester zwei
+frei gewählt werden.
+
+
+
+
+Stoffgruppen aus dem Alltag
+kennenlernen
+Kohlenwasserstoffe als
+Energieformen
+
+
+
+
+
+Alkoholproblematik für
+die Gesellschaft
+Zucker und
+Zuckerersatzstoffe,
+Süsskraft, Übergewicht
+ökologische
+Konsequenzen der
+Erdölverarbeitung
+
+Die Lernenden können
+
+4
+
+4.
+
+2-3
+
+4.1 Energieumsatz von
+Reaktionen
+
+
+
+2
+
+4.2 Geschwindigkeit von
+Reaktionen
+
+2-3
+
+4.3 Katalyse
+
+endotherm und exotherm verlaufende Reaktionen
+erkennen
+die Energieerhaltung in chemischen Reaktionen
+erklären
+
+
+
+Bedeutung 2. Hauptsatz der
+Thermodynamik
+
+
+
+den Einfluss verschiedener Parameter auf die
+Reaktionsgeschwindigkeit erläutern
+
+
+
+Parameter kennenlernen, z.B.
+Konzentration, Temperatur,
+Zerteilungsgrad, Katalysator
+
+
+
+Bedeutung für die
+chemische Industrie
+
+
+
+den Einfluss von Katalysatoren auf die chemische
+Reaktion erklären
+
+
+
+Haber-Bosch-Verfahren
+
+
+
+Bedeutung Ammoniakgewinnung auf die
+Düngergewinnung
+Enzyme
+
+
+
+
+
+Seite 243
+
+Lehrplan
+Wirtschaftsmittelschule 2015
+
+Fach Wirtschaftspsychologie
+1. Allgemeines
+
+Grundlagen
+
+- Verordnung über die eidgenössische Berufsmaturität (Berufsmaturitätsverordnung BMV) 2009
+- Rahmenlehrplan für die Berufsmaturität 2012
+- Verordnung SBFI, Kauffrau/Kaufmann vom September 2011
+- Bildungsplan Kauffrau/Kaufmann EFZ vom 21. November 2014 für die schulisch organisierte Grundbildung
+1. Sem.
+
+Lektionenverteilung
+
+Schlussprüfung
+
+0
+keine
+
+2. Sem.
+
+0
+
+3. Sem.
+
+0
+
+4. Sem.
+
+5. Sem.
+
+0
+
+Einbezug in Abschlusszertifikate
+
+2
+
+6. Sem.
+
+2
+
+nein
+
+2. Allgemeine Bildungsziele
+Der Unterricht im Fach Psychologie vermittelt ein Orientierungswissen, das den Lernenden ermöglicht, exemplarisch anhand von einzelnen
+Themen ihr bereits vorhandenes psychologisches Vorwissen zu ergänzen, zu vertiefen, aber auch kritisch zu hinterfragen. Sie setzen sich mit dem
+Erleben und Verhalten des Menschen auseinander, d.h. mit individuellen und psychosozialen Prozessen im Alltag, in der Schule und im
+Berufsleben. Sie sollen verschiedene Wirkfaktoren kennen lernen, die einerseits das Erleben und Verhalten des Menschen beeinflussen oder
+sogar manipulieren. Diese neu erworbenen Kenntnisse sollen die Lernenden dazu befähigen, sich ein Stück weit von diesen Einflüssen
+emanzipieren zu können. Andererseits ist beabsichtigt, dass sie ein erstes Verständnis dafür gewinnen, dass und wie solche Techniken in einem
+für die Lebensgestaltung förderlichen Sinn von Nutzen sind. Zudem besteht ein Ziel darin, in Ansätzen die Einsicht in die Störanfälligkeit des
+Menschen in seinem Alltags- und Berufsleben zu vermitteln. Der Unterricht soll dazu beitragen, dass die Lernenden dabei die Fähigkeit entwickeln,
+menschliches Erleben und Verhalten im weitesten Sinn nicht eindimensional zu verstehen und zu beurteilen, sondern dazu, verschiedene
+Erklärungsansätze zuzulassen. Dazu gehört ebenso die Sensibilisierung für eine respektvolle Haltung gegenüber jedem Menschen mit seinen
+jeweils eigenen Kompetenzen und Entwicklungsmöglichkeiten.
+3. Überfachliche Kompetenzen
+Die Lernenden werden in den folgenden überfachlichen Kompetenzen besonders gefördert:
+
+
+
+
+Reflexive Fähigkeiten: sich in komplexen psychologischen Zusammenhängen mit Hilfe von erworbenen Begriffen, Modellen und Fragestellungen
+zurechtfinden und die äussere Realität in Ansätzen mit dem Menschen als handelndes und erlebendes Subjekt verknüpfen
+Nachhaltigkeitsorientiertes Denken: sich mit Fragen des menschlichen Entwicklungspotentials auseinandersetzen, sowohl in Bezug allgemein auf den
+Menschen mit seinen begrenzten Ressourcen (z.B. in der Arbeitswelt) als auch auf die eigene Person; im Hinblick auf die weitere Karriere Wertschätzung
+für den Menschen als grundlegende Ressource entwickeln
+Interessen: sich für die Vielfalt an möglichen menschlichen Lebens- und Erlebensweisen interessieren und diese mit mehrdimensionalen
+Erklärungsansätzen hinterfragen
+Seite 244
+
+Lehrplan
+Wirtschaftsmittelschule 2015
+
+
+
+Umgang mit Informations- und Kommunikationstechnologien (IKT-Kompetenzen): verantwortungsvoll und kritisch mit Informations- und KommunikationsTechnologien umgehen
+
+Seite 245
+
+Lehrplan
+Wirtschaftsmittelschule 2015
+
+4. Lerngebiete und fachliche Kompetenzen
+
+Sem.
+
+Richtwerte
+Lektionen
+
+5.
+
+12
+8
+
+4
+
+Lerngebiete und
+Teilgebiete
+
+Fachliche Kompetenzen
+
+Unterrichtsinhalte /
+Konkretisierungen
+
+IDAF / POU / Hinweise /
+Empfehlungen
+
+1. Einführung in die
+Psychologie
+
+Die Lernenden können
+
+1.1. Gegenstand der
+Psychologie
+
+
+
+die Wichtigkeit von psychologischen Alltagstheorien
+in ihren Funktionen erkennen
+
+
+
+Erwerb und Sicherung von
+Orientierungswissen in der
+individuellen und sozialen
+Lebensführung
+
+Beispiele aus konkreten
+Lebenserfahrungen
+beiziehen
+
+
+
+erläutern, womit sich das Fachgebiet Psychologie
+beschäftigt: Wahrnehmung, Denken, Emotion /
+Motivation und Verhalten im Kontext von Person
+und Umwelt / Situation
+
+
+
+Integratives Modell von
+Nolting und Paulus
+
+Mit praktischen Beispielen
+aus verschiedenen
+Lebensbereichen
+verdeutlichen
+
+
+
+psychische Vorgänge im Alltag auf dem
+Hintergrund eines multikausalen
+Bedingungsgefüges beschreiben
+
+
+
+Gemäss dem erlernten
+Modell mit Fallbeispielen die
+mehrdimensionale
+Betrachtungsweise erarbeiten
+
+subjektives Erleben und Verhalten von Menschen im
+ökonomischen Umfeld und in sozialen
+Zusammenhängen in groben Zügen beschreiben und
+erläutern
+
+
+
+Bisher erarbeitete Inhalte auf
+Beispiele im Alltags- und
+Arbeitsleben anwenden, z.B.
+in der Werbung, beim Kaufen
+und Verkaufen, bei
+Personalfragen, am
+Arbeitsplatz und im
+Zusammenhang mit der
+Arbeitstätigkeit
+
+1.2. Wirtschaftspsychologie
+
+
+
+Eigene Erfahrungen oder
+solche aus dem näheren
+sozialen Umfeld einbeziehen
+
+Seite 246
+
+Lehrplan
+Wirtschaftsmittelschule 2015
+5.
+
+28
+
+2. Ich und die anderen
+
+Die Lernenden können
+
+10
+
+2.1. Beeinflussung der
+Wahrnehmung und des
+Denkens
+
+
+
+Vorteile und Gefahren von Schemata und
+Stereotypen benennen und anhand von Beispielen
+aus dem Alltag erläutern
+
+
+
+Z.B. selbsterfüllende
+Prophezeiung,
+Geschlechtsstereotypen
+
+
+
+verschiedene Heuristiken nennen und an konkreten
+Beispielen erläutern
+
+
+
+Z.B. Reziprozitätsheuristik,
+„Teuer gleich gut“-Heuristik
+Einfache Szenarien werden
+entwickelt, wie Heuristiken in
+Werbung und Verkauf
+eingesetzt werden können.
+
+
+
+Strategien nennen, um sich vor der Beeinflussung
+von Heuristiken zu schützen
+
+
+
+Z.B. Reziprozitätsheuristik
+(Geschenke als Tricks
+umdefinieren)
+
+
+
+erläutern, was man unter kognitiver Dissonanz
+versteht und wie sie das alltägliche Erleben und
+Verhalten beeinflusst
+
+
+
+Z.B. Lowballing-Technik,
+Strafen mit unzureichender
+Rechtfertigung, BenjaminFranklin-Effekt
+
+
+
+erläutern, was man unter Einstellungen versteht und
+wie sie entstehen
+
+
+
+Z.B. Aufbau durch klassische
+Konditionierung
+
+
+
+an konkreten Beispielen erläutern, wie Menschen
+dazu gebracht werden können, ihre Einstellungen zu
+ändern und welche Abwehrstrategien sie zur
+Verfügung haben
+
+
+
+Z.B. Yale-Ansatz zur
+Einstellungsänderung,
+ElaborationsWahrscheinlichkeits-Modell,
+furchterregende Botschaft
+Z.B. Einstellungsimpfung, „auf
+der Hut sein“
+
+Die betrachteten
+Einflussarten kritisch in
+Bezug setzen zu
+persönlichen Erfahrungen
+der Lernenden,
+insbesondere zu
+Erfahrungen aus Schule,
+Praktikum, Werbung und
+Verkauf
+Die Effekte mit eigenen
+Experimenten und
+Versuchen erfahrbar machen
+
+Seite 247
+
+Lehrplan
+Wirtschaftsmittelschule 2015
+10
+
+8
+
+2.2. Verhalten in Gruppen
+
+2.3. Verhalten gegenüber
+anderen
+
+
+
+Vorteile und Gefahren von Gruppenbildung nennen
+und an konkreten Beispielen aus dem Alltag
+erläutern
+
+
+
+Verschiedene Vorteile sowie
+Gefahren von Gruppenbildung
+werden besprochen:
+z.B. Mobbing, »basking in
+reflected glory«, soziale
+Erleichterung, soziales
+Faulenzen, Gruppendenken,
+Deindividualisierung
+
+
+
+Techniken gegen ungünstige Effekte von
+Gruppenbildung aufzeigen
+
+
+
+Z.B. Kontakthypothese und
+deren Weiterentwicklung
+
+
+
+ausgewählte Führungsmodelle skizzieren und sie in
+Bezug zu eigenen Erfahrungen setzen
+
+
+
+Z.B. Great-Man-Theorie,
+Führungsstile nach Kurt
+Lewin, transaktionale und
+transformationale Führung
+
+Befragung von
+Führungsverantwortlichen
+über deren eigene
+Erfahrungen
+
+
+
+verschiedene Arten der Beeinflussung, die
+Konformitätsdruck erzeugen, nennen und deren
+Wirkungsweise anhand einfacher Beispiele aus dem
+persönlichen Alltag und der Wirtschaft erläutern
+sowie mögliche Chancen und Gefahren benennen
+
+
+
+Z.B. normativer sozialer
+Einfluss (Experiment von
+Asch), informationaler sozialer
+Einfluss (Experiment von
+Sherif), Gehorsam gegenüber
+Autoritäten (Experiment von
+Milgram)
+
+Die Effekte durch Film oder
+Textdokumente (die Welle,
+Experiment von Milgram,
+Judenverfolgung usw.)
+verdeutlichen
+
+
+
+erläutern, was man unter prosozialem Verhalten
+versteht und welche Faktoren diesem Verhalten
+entgegen wirken
+
+
+
+Z.B. Bystander-Effekt,
+pluralistische Ignoranz und
+Verantwortungsdiffusion,
+Geschlechtsunterschiede,
+Stadt vs. Land
+
+Kleine Experimente und
+Beobachtungsstudien
+durchführen
+
+
+
+anhand konkreter Beispiele aufzeigen, wie sich eine
+Person verhalten sollte, damit die Bereitschaft zu
+helfen erhöht wird
+
+
+
+die zentralen Merkmale von Vorurteilen nennen und
+Vorurteile im Alltag erkennen
+
+
+
+verschiedene Ansätze nennen, welche die
+Entstehung von Vorurteilen erklären, und Vorschläge
+entwickeln, wie diesen entgegen gewirkt werden
+kann
+
+
+
+Z.B. Personen konkret
+ansprechen, Zivilcourage
+
+
+
+Z.B. soziale Ungleichheit,
+Eigengruppe vs.
+Fremdgruppe, Erinnerungen
+an beeindruckende Fälle
+
+Mögliche
+Verhaltensstrategien
+entwickeln, um das Gelernte
+sinnvoll im Alltag (bspw.
+Schule, Praktikum, Beruf)
+einzusetzen
+
+Seite 248
+
+Lehrplan
+Wirtschaftsmittelschule 2015
+6.
+
+18
+
+3. Psychische Störungen
+und Gesundheit
+
+Die Lernenden können
+
+8
+
+3.1. Psychische Störungen
+
+
+
+Kriterien für eine psychische Störung nennen und in
+groben Zügen abwägen
+
+
+
+sich mit der Problematik der Norm, Etikettierung und
+Krankenrolle auseinandersetzen
+
+
+
+einige psychische Störungen, die im Berufsalltag
+auftreten können, erkennen und benennen
+
+
+
+Z.B. anhaltende
+Stresssymptome
+(Aufmerksamkeit,
+Konzentration, emotionale
+Labilität und Suchtverhalten)
+und Burnout-Syndrom
+
+
+
+Symptome und Ursachen psychischer Störungen
+beschreiben
+
+
+
+Z.B. Depression,
+Schizophrenie,
+Angststörungen auf dem
+Hintergrund des bio-psychosozialen Entstehungsmodells
+
+
+
+einige Beispiele bestehender Behandlungsansätze
+nennen
+
+
+
+Neben psychologischen
+Therapiemethoden auch
+medikamentöse
+Behandlungsformen und
+präventive Massnahmen
+
+
+
+verschiedene Faktoren, welche die körperliche und
+psychische Gesundheit beeinflussen, erläutern
+
+
+
+Z.B. SOC-Modell nach
+Antonovsky, in Verbindung mit
+Zufriedenheit am Arbeitsplatz
+
+
+
+grundlegende stresspsychologische Erkenntnisse
+erläutern
+
+
+
+In ausgewählten Beispielen
+aus dem Alltag und der
+Arbeitswelt typische
+Wahrnehmungs- und
+Denkmuster sowie
+emotionales Missbefinden
+identifizieren und diese mit
+einzelnen Stressoren
+verbinden
+
+10
+
+3.2. Gesundheit
+
+
+
+Fallbeispiele mit besonderer
+Berücksichtigung von
+psychisch bedingten
+Einschränkungen im Alltagsund Arbeitsleben, sowie
+Leidensdruck und
+Gefährdung, erarbeiten
+Mit versicherungs- und
+arbeitsrechtlichen
+Fragestellungen verbinden
+Gesundheitsökonomische
+Daten für die Erhellung der
+gesellschaftspolitischen
+Relevanz einbeziehen
+
+Mit vielfältigem
+Behandlungsangebot in der
+Region bekannt machen
+
+Eigene Lebenserfahrungen
+einbeziehen
+
+Seite 249
+
+Lehrplan
+Wirtschaftsmittelschule 2015
+
+6.
+
+
+
+das Phänomen Stress mit Fragen nach der
+Entstehung von Mobbing und Suchtverhalten in
+Beziehung setzen
+
+
+
+verschiedene Umgangsformen mit Stress darstellen
+und diese in ausgewählten Beispielen anwenden
+
+
+
+Verschiedene CopingStrategien mit den
+entsprechenden Ressourcen
+(z.B. Work-Life-Balance,
+Achtsamkeit)
+
+12
+
+4. Der Mensch als
+Ressource
+
+Die Lernenden können
+
+2
+
+4.1. Menschenbilder
+
+
+
+verschiedene psychologische Menschenbilder
+benennen und deren Konsequenzen für Schule,
+Beruf und Politik aufzeigen
+
+
+
+Z.B. Erbtheorie, Milieutheorie,
+Wechselwirkungsmodell,
+verschiedene psychologische
+Schulen
+
+10
+
+4.2. Personalauswahl
+
+
+
+verschiedene Arten von Personalauswahlverfahren
+nennen und anhand konkreter Beispiele deren
+Aufbau und Leitgedanken erläutern
+
+
+
+Biographieorientierte
+Verfahren (z.B. biografisches
+Interview,
+Bewerbungsunterlagen);
+eigenschaftsorientierte
+Verfahren (z.B.
+Intelligenztests,
+Persönlichkeitstests);
+simulationsorientierte
+Verfahren (z.B. Arbeitsproben,
+Praktika und Probezeit,
+Assessment Center)
+
+
+
+
+
+für ihr Berufsleben relevante Kompetenzen
+benennen
+
+verschiedene Techniken der Selbstdarstellung
+nennen, verstehen und anwenden
+
+
+
+Die Lernenden erarbeiten sich
+im Unterricht einen für ihr
+zukünftiges Berufsfeld
+relevanten
+Kompetenzenkatalog
+
+
+
+Z.B. „was sagt die Kleidung
+über uns aus“, „Stellenwert
+des ersten Eindrucks“,
+„adäquate Redensart“
+
+Exkurse in Bereichen wie
+bspw.: Persönlichkeit,
+Intelligenz,
+Biographie/Entwicklung
+Befragen von
+Personalverantwortlichen,
+Durchführung von Tests
+
+Seite 250
+
+Lehrplan
+Wirtschaftsmittelschule 2015
+
+Fach Physik
+1. Allgemeines
+
+Grundlagen
+
+-
+
+Verordnung über die eidgenössische Berufsmaturität (Berufsmaturitätsverordnung BMV) 2009
+Rahmenlehrplan für die Berufsmaturität 2012
+Verordnung SBFI, Kauffrau/Kaufmann vom September 2011
+Bildungsplan Kauffrau/Kaufmann EFZ vom 21. November 2014 für die schulisch organisierte Grundbildung
+1. Sem.
+
+Lektionenverteilung
+Schlussprüfung
+
+0
+keine
+
+2. Sem.
+0
+
+3. Sem.
+0
+
+4. Sem.
+
+5. Sem.
+
+0
+
+Einbezug in Abschlusszertifikate
+
+2
+
+6. Sem.
+2
+
+nein
+
+2. Allgemeine Bildungsziele
+Der Unterricht im Grundlagenfach Physik vermittelt einen Überblick über die experimentellen und theoretischen Methoden zur Erforschung der Natur. Er
+ermöglicht Einblicke in die technischen Anwendungen der Physik.
+Die Schülerinnen und Schüler werden befähigt, Naturphänomene und Prozesse der Technik mathematisch und sprachlich zu beschreiben. Sie lernen mit
+Modellvorstellungen umzugehen, in kausalen Zusammenhängen zu denken und Experimente zur Erkenntnisgewinnung einzusetzen.
+Der Unterricht vermittelt allgemeinbildende Aspekte und zeigt die Bedeutung von Physik und Technik für die moderne Gesellschaft auf. Schliesslich gibt der
+Unterricht auch Einblick in die historische Entwicklung des physikalischen Denkens.
+
+3. Überfachliche Kompetenzen
+Die Lernenden werden in den folgenden überfachlichen Kompetenzen besonders gefördert:
+
+
+
+Reflexive Fähigkeiten: Sachverhalte auf das Wesentliche reduzieren und mathematisch formalisieren; Grössenordnungen richtig abschätzen und
+Resultate auf Plausibilität prüfen
+Sprachkompetenz: Sachverhalte verständlich formulieren und erklären; Gesetze und Diagramme als Kommunikationsmittel sinnvoll einsetzen; sich
+präzise in der Fachsprache ausdrücken
+
+Seite 251
+
+Lehrplan
+Wirtschaftsmittelschule 2015
+
+4. Lerngebiete und fachliche Kompetenzen
+
+Sem.
+
+Richtwerte
+Lektionen
+
+Lerngebiete und
+Teilgebiete
+
+Fachliche Kompetenzen
+
+5.
+
+2
+
+1. Grundlagen
+
+Die Lernenden können
+
+1.1. Physikalische Grössen
+und Einheiten
+
+
+
+
+2. Kräfte und Bewegung
+
+Die Lernenden können
+
+2.1. Unbeschleunigte und
+beschleunigte Bewegung
+
+
+
+18
+
+zwischen Grösse und Einheit unterscheiden.
+formale Lösungen erstellen, die nur von gegebenen
+Grössen abhängen.
+Bewegungen mathematisch beschreiben.
+
+Unterrichtsinhalte /
+Konkretisierungen
+
+IDAF / POU / Hinweise /
+Empfehlungen
+
+
+
+
+
+
+
+2.2. s-t-, v-t- und a-tDiagramme
+
+
+
+Diagramme erstellen und interpretieren.
+
+
+
+2.3. Kräfte, Masse und
+Beschleunigung
+
+
+
+
+Kräfte als Vektoren graphisch darstellen.
+für ein bestimmtes System Kräfte einzeichnen.
+
+
+
+
+gleichförmige Bewegung
+gleichmässig beschleunigte
+Bewegung
+freier Fall
+
+Systeme im Gleichgewicht
+beschleunigte Systeme
+
+Seite 252
+
+Lehrplan
+Wirtschaftsmittelschule 2015
+5.
+
+18
+
+3. Arbeit, Energie und
+Leistung
+
+Die Lernenden können
+
+3.1. Arbeit
+
+
+
+verschiedene Arbeitsformen benennen und
+berechnen.
+
+
+
+
+Hubarbeit
+Beschleunigungsarbeit
+
+3.2. Energie
+
+
+
+Energieformen den entsprechenden Arbeitsformen
+zuordnen.
+
+
+
+
+potentielle Energie
+kinetische Energie
+
+3.3. Leistung
+
+
+
+die Leistung als Energiefluss erkennen.
+
+
+
+3.4. Energieerhaltung
+
+
+
+die Energieerhaltung in konkreten Situationen
+formulieren.
+
+
+
+3.5. Wirkungsgrad
+
+
+
+den Wirkungsgrad einer Maschine ermitteln.
+
+
+
+Seite 253
+
+Lehrplan
+Wirtschaftsmittelschule 2015
+6.
+
+6.
+
+8
+
+12*
+
+4. Elektrizität
+
+Die Lernenden können
+
+4.1. Ladung
+
+
+
+die wichtigsten Begriffe definieren und
+Zusammenhänge zwischen diesen Grössen
+formulieren.
+
+
+
+4.2. Ein Auswahl aus:
+Strom, Spannung, el.
+Energie, el. Leistung,
+Ohm’scher Widerstand,
+Serien- und
+Parallelschaltung
+
+
+
+einige dieser Begriffe definieren und die
+Zusammenhänge zwischen diesen Grössen
+qualitativ oder auch quantitativ erklären
+Schaltungen aufbauen und ausmessen
+
+
+
+5.* Wärmelehre
+
+Die Lernenden können
+
+5.1. Temperatur
+
+
+
+die Temp. als mittlere kin. Energie erkennen.
+
+
+
+5.2. Wärme und Energie
+
+
+
+Unterschiede/Gemeinsamkeiten dieser beiden
+Begriffe aufzeigen.
+
+
+
+5.3. Aggregatszustände
+
+
+
+die Zustände aufzählen und beschreiben.
+
+
+
+5.4. Umwandlungswärme
+
+
+
+Phasenübergänge mathematisch beschreiben und
+damit klimarelevante Aussagen machen.
+die physikalischen Grundlagen für einen verantwortungsbewussten Umgang mit Ressourcen erläutern.
+
+
+
+
+
+
+6.
+
+6.
+
+12*
+
+12*
+
+
+
+
+
+6.* Technik, Physik im
+Alltag
+
+Die Lernenden können
+
+6.1. Theoretische
+Grundlagen
+
+
+
+ausgewählte Phänomene (z.B. der Kernphysik,
+Solarzellen, Windenergieanlagen, Akustik oder
+Optik) erklären.
+
+
+
+6.2. Anwendungen
+
+
+
+ausgewählte Zusammenhänge mathematisch
+formulieren.
+
+
+
+7.* Neuere Physik
+
+Die Lernenden können
+
+7.1. Theoretische
+Grundlagen
+
+
+
+ausgewählte Zusammenhänge (z.B. der speziellen
+Relativitätstheorie, Quanten-, Astro- oder
+Teilchenphysik) erklären.
+
+
+
+7.2. Anwendungen
+
+
+
+ausgewählte Zusammenhänge mathematisch
+formulieren.
+
+
+
+
+
+
+
+Bei den Themengebieten 5*, 6.* und 7.* soll eine Wahl getroffen werden
+
+Seite 254
+
+Lehrplan
+Wirtschaftsmittelschule 2015
+
+Fach Sport Aarau
+1. Allgemeines
+
+Grundlagen
+
+-
+
+1. Sem.
+
+Lektionenverteilung
+Schlussprüfung
+
+Bisheriger Lehrplan Fach Sport für die WMS
+Rahmenlehrplan für die Berufsmaturität vom 18. Dezember 2012
+Lehrpläne von anderen Schulen
+
+2
+
+2. Sem.
+2
+
+keine
+
+3. Sem.
+2
+
+4. Sem.
+
+5. Sem.
+
+2
+
+Einbezug in Abschlusszertifikate
+
+2
+
+6. Sem.
+2
+
+nein
+
+2. Allgemeine Bildungsziele
+Der Sportunterricht leistet einen wesentlichen Beitrag zur ganzheitlichen Bildung und fördert die Lernenden in ihrer Körperwahrnehmung,
+Persönlichkeitsentwicklung und in ihrem sozialen Verhalten.
+Er dient durch vielseitige Beanspruchung der Erhaltung und Förderung der Gesundheit und verbessert das physische, psychische und soziale Wohlbefinden.
+Der Sportunterricht fördert die Beziehungs-, die Kommunikations-, Team-, Konflikt- und Leistungsfähigkeit – Eigenschaften, die im Berufsleben gefragt sind.
+Er erweitert die Bewegungserfahrung, das Bewegungslernen, stärkt die Leistungs- und Ausdrucksfähigkeit und ermöglicht intensives emotionales Erleben.
+Durch eine gezielte Auswahl von Sportarten lernen die Studierenden Möglichkeiten kennen, wie sie sich lebenslang sportlich betätigen können und erfahren
+dadurch einen verantwortungsvollen Umgang mit sich selbst.
+Der Sportunterricht prägt mit umfassenden Anlässen die Schulkultur mit.
+
+3. Überfachliche Kompetenzen
+Die Lernenden werden in den folgenden überfachlichen Kompetenzen besonders gefördert:
+
+
+Sozialkompetenz: Sich in ein Team integrieren und eine unterstützende oder tragende Rolle übernehmen. Sich gegenüber anderen fair verhalten.
+Kommunikation und Kooperation in der Gruppe, rivalisierende Auseinandersetzung im Wettkampf, Konflikte lösen können. Entwicklung von
+Selbstvertrauen, Selbständigkeit und Eigenverantwortung. Leistungsgrenzen erfahren, akzeptieren und steigern.
+ Reflexive Fähigkeiten: Die sportliche Leistungsfähigkeit als Teil der Gesundheit und des Wohlbefindens erkennen und verinnerlichen.
+Den eigenen Körper in Bewegungssituationen einschätzen. Erkennen eigener Wirksamkeit, aber auch der Grenzen der eigenen Kompetenzen/des eigenen
+Verhaltens.
+ Nachhaltigkeitsorientiertes Denken: Verantwortungsvolles sportliches Handeln entwickeln, der Umwelt, den Mitmenschen und sich selbst Sorge tragen.
+Den Wert der Natur als Ort für sportliche Betätigung erkennen und sich rücksichtsvoll verhalten.
+Seite 255
+
+Lehrplan
+Wirtschaftsmittelschule 2015
+
+
+
+
+Interessen: Gesunde Lebenshaltung erlernen, erfahren und erleben (nicht nur wissen/kennen) und dadurch physisch und psychisch gesund bleiben, um
+dem Druck und den Belastungen des (Berufs-)Alltags standhalten zu können. Sich selbst als ganzheitliches Wesen (Körper, Seele, Geist) bewusst sein
+und eine positive Einstellung zum eigenen Körper haben. Bewegung, Sport und Spiel als Teil des gesellschaftlichen und kulturellen Lebens wahrnehmen.
+Veränderungen, Tendenzen und Neuerungen verfolgen.
+Umgang mit Informations- und Kommunikationstechnologien (IKT-Kompetenzen): Den korrekten Umgang mit technischen Hilfsmitteln
+beherrschenDigitale Medien zur Bewegungsanalyse einsetzen können.
+
+4. Lerngebiete und fachliche Kompetenzen
+
+Der Sportunterricht besteht aus folgenden neun Lerngebieten:
+- Spielen
+- Ergänzende Spielsportarten
+- Leichtathletik
+- Geräteturnen
+- Fitness
+- Rhythmisieren und Tanzen
+- Schwimmen
+- Ergänzende Schwimmsportarten
+- Outdoorsport
+Jeweils im ersten Semester pro Schuljahr werden daraus mindestens vier Lerngebiete behandelt, im darauffolgenden Semester mindestens vier weitere.
+Reduktion der Lerngebiete ab dem 4. Semester aufgrund der Dotationen.
+
+Seite 256
+
+Lehrplan
+Wirtschaftsmittelschule 2015
+
+Sem.
+
+Richtwerte
+Lektionen
+
+1.
+
+1.
+
+1.
+
+1.
+
+1.
+
+1.
+
+Lerngebiete und
+Teilgebiete
+
+Fachliche Kompetenzen
+
+12
+
+1. Spielen
+
+Die Lernenden können
+
+12
+
+1.1. Spielsportarten
+
+
+
+3
+
+2. Ergänzende
+Spielsportarten
+
+Die Lernenden können
+
+3
+
+2.1 Trendsportarten
+
+
+
+10
+
+3. Leichtathletik
+
+Die Lernenden können
+
+10
+
+3.1 Laufen, Werfen,
+Springen
+
+
+
+9
+
+4. Geräteturnen
+
+Die Lernenden können
+
+9
+
+4.1 Balancieren, Drehen,
+Schwingen
+
+
+
+10
+
+5. Fitness
+
+Die Lernenden können
+
+6
+
+5.1 Ausdauer
+
+
+
+Unterrichtsinhalte /
+Konkretisierungen
+
+IDAF / POU / Hinweise /
+Empfehlungen
+
+
+
+Mögliche Spielsportarten:
+Basket-, Volley-, Hand-,
+Fussball, Unihockey,
+Badminton
+
+Technik- und/ oder
+Spielprüfung
+
+
+
+Mögliche Trendsportarten:
+Baseball, Ultimate,
+Intercrosse, Tchoukball,
+Smolball, Touchrugby, usw.
+
+Ganzheitliche Lernmethode
+
+
+
+Mögliche Bereiche: Laufen,
+Werfen, Springen
+
+Technik- und/ oder
+Leistungsprüfung
+
+
+
+Mögliche Bereiche:
+Balancieren, Drehen,
+Schwingen
+
+Technikprüfung
+
+ihre Ausdauer mittels angepassten Übungs- und
+Trainingsformen fördern und ihr eigenes
+Leistungsvermögen erfahren.
+
+
+
+Dauerlauf
+
+
+
+Grundsätze der Trainingslehre in diesem Bereich
+verstehen.
+
+
+
+Vermittlung der
+Trainingsgrundsätze
+
+Kraft und Beweglichkeit mittels angepassten
+Übungs- und Trainingsformen fördern.
+
+
+
+Gesundheitsorientiertes
+Basisprogramm im Bereich
+von Kraft und Beweglichkeit
+
+die technischen und taktischen Grundlagen sowie
+die Spielregeln in mindestens einer von sechs
+vorgegebenen Spielsportarten anwenden.
+
+die technischen Grundlagen sowie die Spielregeln im
+Spiel anwenden.
+
+aus einem vorgegebenen Bereich mindestens in
+einer Disziplin die Fertigkeiten praktisch anwenden.
+aus mindestens einem vorgegebenen Bereich eine
+Bewegungsabfolge vorzeigen.
+
+4
+
+5.2 Kraft und Beweglichkeit
+
+
+
+5
+
+6. Rhythmisieren und
+Tanzen
+
+Die Lernenden können
+
+Literatur: HEGNER, Jost,
+2006, Training fundiert
+erklärt: Handbuch der
+Trainingslehre
+
+Seite 257
+
+Lehrplan
+Wirtschaftsmittelschule 2015
+5
+
+6.1 Rhythmische
+Bewegungsabfolge
+
+
+
+Rhythmus erkennen, diesen übernehmen und halten.
+
+
+
+
+
+1.
+
+1.
+
+1.
+
+Musikbögen hören
+Bewegungsmuster
+reproduzieren (mit/ohne
+Hilfsmittel)
+Ropeskipping, Aerobic,
+Gymnastik oder Tanz
+
+AVU-Methode (Aufnehmen –
+Verarbeiten – Umsetzen)
+
+Technik- und/ oder
+Leistungsprüfung
+
+10
+
+7. Schwimmen
+
+Die Lernenden können
+
+6
+
+7.1 Schwimmtechniken
+
+
+
+eine der vier vorgegebenen Schwimmtechniken
+demonstrieren.
+
+
+
+Crawl, Brustgleichschlag,
+Rückencrawl oder Delphin
+
+4
+
+7.2 Distanzschwimmen
+
+
+
+ihr eigenes Leistungsvermögen erfahren.
+
+
+
+Distanzschwimmen
+
+8
+
+8. Ergänzende
+Schwimmsportarten
+
+Die Lernenden können
+
+6
+
+8.1 Wasserspringen
+
+
+
+Sprünge mit Eintauchen fusswärts und kopfwärts
+demonstrieren.
+
+
+
+Mögliche Sprünge: Vorformen,
+100a, 101c, 400a, 401c
+(Herren), 102c (Damen)
+
+Technikprüfung
+
+2
+
+8.2 Schwimmsportart
+
+
+
+ihr Bewegungsrepertoire und Know How im Wasser
+erweitern.
+
+
+
+Mögliche Bereiche: Tauchen,
+Synchronschwimmen,
+Wasserball,
+Wassergymnastik,
+Rettungsschwimmen
+
+Ganzheitliche Lernmethode
+
+2
+
+9. Outdoorsport
+
+Die Lernenden können
+
+2
+
+9.1 Sport im Freien
+
+
+
+
+
+OL, Klettern, Eislaufen,
+Eishockey, usw.
+
+Ganzheitliche Lernmethode
+
+sich in der jeweiligen Umgebung orientieren und der
+Sportart angepasst verhalten.
+
+Seite 258
+
+Lehrplan
+Wirtschaftsmittelschule 2015
+
+Sem.
+
+Richtwerte
+Lektionen
+
+2.
+
+2.
+
+2.
+
+2.
+
+2.
+
+2.
+
+Lerngebiete und
+Teilgebiete
+
+Fachliche Kompetenzen
+
+10
+
+1. Spielen
+
+Die Lernenden können
+
+10
+
+1.1. Spielsportarten
+
+
+
+2
+
+2. Ergänzende
+Spielsportarten
+
+Die Lernenden können
+
+2
+
+2.1 Trendsportarten
+
+
+
+8
+
+3. Leichtathletik
+
+Die Lernenden können
+
+8
+
+3.1 Laufen, Werfen,
+Springen
+
+
+
+8
+
+4. Geräteturnen
+
+Die Lernenden können
+
+8
+
+4.1 Balancieren, Drehen,
+Schwingen
+
+
+
+8
+
+5. Fitness
+
+Die Lernenden können
+
+4
+
+5.1 Ausdauer
+
+
+
+Unterrichtsinhalte /
+Konkretisierungen
+
+IDAF / POU / Hinweise /
+Empfehlungen
+
+
+
+Mögliche Spielsportarten:
+Basket-, Volley-, Hand-,
+Fussball, Unihockey,
+Badminton
+
+Technik- und/ oder
+Spielprüfung
+
+
+
+Mögliche Trendsportarten:
+Baseball, Ultimate,
+Intercrosse, Tchoukball,
+Smolball, Touchrugby, usw.
+
+Ganzheitliche Lernmethode
+
+
+
+Mögliche Bereiche: Laufen,
+Werfen, Springen
+
+Technik- und/ oder
+Leistungsprüfung
+
+
+
+Mögliche Bereiche:
+Balancieren, Drehen,
+Schwingen
+
+Technikprüfung
+
+ihre Ausdauer mittels angepassten Übungs- und
+Trainingsformen weiterentwickeln und ihr eigenes
+Leistungsvermögen erfahren.
+
+
+
+Dauerlauf
+
+
+
+Grundsätze der Trainingslehre in diesem Bereich
+verstehen und praktisch anwenden.
+
+
+
+Vermittlung der
+Trainingsgrundsätze
+
+Kraft und Beweglichkeit mittels angepassten
+Übungs- und Trainingsformen weiterentwickeln.
+
+
+
+Gesundheitsorientiertes
+Basisprogramm im Bereich
+von Kraft und Beweglichkeit
+
+die technischen und taktischen Grundlagen sowie
+die Spielregeln in mindestens einer zweiten von
+sechs vorgegebenen Spielsportarten anwenden.
+
+die technischen Grundlagen sowie die Spielregeln in
+einer weiteren Trendsportart anwenden.
+
+aus einem vorgegebenen Bereich mindestens in
+einer zweiten Disziplin die Fertigkeiten praktisch
+anwenden.
+aus mindestens einem weiteren vorgegebenen
+Bereich eine Bewegungsabfolge vorzeigen.
+
+4
+
+5.2 Kraft und Beweglichkeit
+
+
+
+4
+
+6. Rhythmisieren und
+Tanzen
+
+Die Lernenden können
+
+Literatur: HEGNER, Jost,
+2006, Training fundiert
+erklärt: Handbuch der
+Trainingslehre
+
+Seite 259
+
+Lehrplan
+Wirtschaftsmittelschule 2015
+
+2.
+
+2.
+
+2.
+
+4
+
+6.1 Rhythmische
+Bewegungsabfolge
+
+
+
+
+
+Einfache Tanzschritte
+und/oder Bewegungsformen
+(Ropeskipping, Aerobic,
+Gymnastik oder Tanz)
+
+AVU-Methode (Aufnehmen –
+Verarbeiten – Umsetzen)
+
+8
+
+7. Schwimmen
+
+Die Lernenden können
+
+5
+
+7.1 Schwimmtechniken
+
+
+
+eine zweite der vier vorgegebenen
+Schwimmtechniken demonstrieren.
+
+
+
+Crawl, Brustgleichschlag,
+Rückencrawl oder Delphin
+
+Technik- und/ oder
+Leistungsprüfung
+
+3
+
+7.2 Distanzschwimmen
+
+
+
+ihr eigenes Leistungsvermögen erfahren.
+
+
+
+Distanzschwimmen
+
+7
+
+8. Ergänzende
+Schwimmsportarten
+
+Die Lernenden können
+
+5
+
+8.1 Wasserspringen
+
+
+
+weitere Sprünge mit Eintauchen fusswärts und
+kopfwärts demonstrieren.
+
+
+
+Mögliche Sprünge: Vorformen,
+100a, 101c, 400a, 401c
+(Herren), 102c (Damen)
+
+Technikprüfung
+
+2
+
+8.2 Schwimmsportart
+
+
+
+ihr Bewegungsrepertoire und Know How im Wasser
+erweitern.
+
+
+
+Mögliche Bereiche: Tauchen,
+Synchronschwimmen,
+Wasserball,
+Wassergymnastik,
+Rettungsschwimmen
+
+Ganzheitliche Lernmethode
+
+2
+
+9. Outdoorsport
+
+Die Lernenden können
+
+2
+
+9.1 Sport im Freien
+
+
+
+
+
+OL, Klettern, Eislaufen,
+Eishockey, usw.
+
+Ganzheitliche Lernmethode
+
+Rhythmus erkennen, diesen übernehmen und halten.
+
+sich in der jeweiligen Umgebung orientieren und der
+Sportart entsprechend verhalten.
+
+Seite 260
+
+Lehrplan
+Wirtschaftsmittelschule 2015
+
+Sem.
+
+Richtwerte
+Lektionen
+
+3.
+
+3.
+
+3.
+
+3.
+
+3.
+
+3.
+
+3.
+
+Lerngebiete und
+Teilgebiete
+
+Fachliche Kompetenzen
+
+12
+
+1. Spielen
+
+Die Lernenden können
+
+12
+
+1.1. Spielsportarten
+
+
+
+3
+
+2. Ergänzende
+Spielsportarten
+
+Die Lernenden können
+
+3
+
+2.1 Trendsportarten
+
+
+
+10
+
+3. Leichtathletik
+
+Die Lernenden können
+
+10
+
+3.1 Laufen, Werfen,
+Springen
+
+
+
+9
+
+4. Geräteturnen
+
+Die Lernenden können
+
+9
+
+4.1 Balancieren, Drehen,
+Schwingen
+
+
+
+10
+
+5. Fitness
+
+Die Lernenden können
+
+6
+
+5.1 Ausdauer
+
+
+
+4
+
+5.2 Kraft und Beweglichkeit
+
+
+
+5
+
+6. Rhythmisieren und
+Tanzen
+
+Die Lernenden können
+
+5
+
+6.1 Rhythmische
+Bewegungsabfolge
+
+
+
+10
+
+7. Schwimmen
+
+Die Lernenden können
+
+Unterrichtsinhalte /
+Konkretisierungen
+
+IDAF / POU / Hinweise /
+Empfehlungen
+
+
+
+Mögliche Spielsportarten:
+Basket-, Volley-, Hand-,
+Fussball, Unihockey,
+Badminton
+
+Technik- und/ oder
+Spielprüfung
+
+
+
+Mögliche Trendsportarten:
+Baseball, Ultimate,
+Intercrosse, Tchoukball,
+Smolball, Touchrugby, usw.
+
+Ganzheitliche Lernmethode
+
+
+
+Mögliche Bereiche: Laufen,
+Werfen, Springen
+
+Technik- und/ oder
+Leistungsprüfung
+
+
+
+Mögliche Bereiche:
+Balancieren, Drehen,
+Schwingen
+
+Technikprüfung
+
+ihre Kenntnisse und ihr Hintergrundwissen im
+Ausdauerbereich anwenden.
+
+
+
+pulsanalysierendes Training
+
+ihre Kenntnisse im Bereich Kraft und Beweglichkeit
+im Hinblick auf ein gesundheitsorientiertes
+Basisprogramm anwenden.
+
+
+
+selbständiges Kraft- und
+Beweglichkeitstraining
+
+Literatur: HEGNER, Jost,
+2006, Training fundiert
+erklärt: Handbuch der
+Trainingslehre
+
+
+
+Rhythmische Bewegungsfolge
+gestalten
+
+AVU-Methode (Aufnehmen –
+Verarbeiten – Umsetzen)
+
+die technischen und taktischen Grundlagen sowie
+die Spielregeln in mindestens einer dritten von
+sechs vorgegebenen Spielsportarten anwenden.
+
+in einer ausgewählten Trendsportart die
+anzuwendende Technik / Taktik verstehen und
+anwenden.
+
+aus einem vorgegebenen Bereich mindestens in
+einer dritten Disziplin die Fertigkeiten praktisch
+anwenden.
+aus einem vorgegebenen Bereich eine dritte
+Bewegungsabfolge vorzeigen.
+
+ihr Bewegungsrepertoire zu Musik vertiefen.
+
+Seite 261
+
+Lehrplan
+Wirtschaftsmittelschule 2015
+
+3.
+
+3.
+
+6
+
+7.1 Schwimmtechniken
+
+
+
+eine dritte der vier vorgegebenen Schwimmtechniken
+demonstrieren.
+
+
+
+Crawl, Brustgleichschlag,
+Rückencrawl oder Delphin
+
+4
+
+7.2 Distanzschwimmen
+
+
+
+ihr eigenes Leistungsvermögen verbessern.
+
+
+
+Distanzschwimmen
+
+8
+
+8. Ergänzende
+Schwimmsportarten
+
+Die Lernenden können
+
+8
+
+8.1 Wasserspringen
+
+
+
+
+
+Mögliche Sprünge: Vorformen,
+100a, 101c, 400a, 401c
+(Herren), 102c (Damen)
+
+Technikprüfung
+
+2
+
+9. Outdoorsport
+
+Die Lernenden können
+
+2
+
+9.1 Sport im Freien
+
+
+
+
+
+OL, Klettern, Eislaufen,
+Eishockey, usw.
+
+Ganzheitliche Lernmethode
+
+weitere Sprünge mit Eintauchen fusswärts und
+kopfwärts demonstrieren.
+
+sich in der jeweiligen Umgebung orientieren und der
+Sportart entsprechend verhalten.
+
+Technik- und/ oder
+Leistungsprüfung
+
+Seite 262
+
+Lehrplan
+Wirtschaftsmittelschule 2015
+
+Sem.
+
+Richtwerte
+Lektionen
+
+4.
+
+4.
+
+4.
+
+4.
+
+4.
+
+4.
+
+4.
+
+Lerngebiete und
+Teilgebiete
+
+Fachliche Kompetenzen
+
+5
+
+1. Spielen
+
+Die Lernenden können
+
+5
+
+1.1. Spielsportarten
+
+
+
+5
+
+2. Leichtathletik
+
+Die Lernenden können
+
+5
+
+2.1 Laufen, Werfen,
+Springen
+
+
+
+5
+
+3. Geräteturnen
+
+Die Lernenden können
+
+5
+
+3.1 Balancieren, Drehen,
+Schwingen
+
+
+
+5
+
+4. Fitness
+
+Die Lernenden können
+
+3
+
+4.1 Ausdauer
+
+
+
+2
+
+4.2 Kraft und Beweglichkeit
+
+
+
+4
+
+5. Rhythmisieren und
+Tanzen
+
+Die Lernenden können
+
+4
+
+5.1 Rhythmische
+Bewegungsabfolge
+
+
+
+3
+
+6. Schwimmen
+
+Die Lernenden können
+
+3
+
+6.1 Schwimmtechniken
+
+
+
+3
+
+7. Ergänzende
+Schwimmsportarten
+
+Die Lernenden können
+
+Unterrichtsinhalte /
+Konkretisierungen
+
+IDAF / POU / Hinweise /
+Empfehlungen
+
+
+
+Mögliche Spielsportarten:
+Basket-, Volley-, Hand-,
+Fussball, Unihockey,
+Badminton
+
+Technik- und/ oder
+Spielprüfung
+
+
+
+Mögliche Bereiche: Laufen,
+Werfen, Springen
+
+Technik- und/ oder
+Leistungsprüfung
+
+
+
+Mögliche Bereiche:
+Balancieren, Drehen,
+Schwingen
+
+Technikprüfung
+
+ihre vertieften Kenntnisse und ihr Hintergrundwissen
+im Ausdauerbereich anwenden.
+
+
+
+pulsanalysierendes Training
+
+ihre vertieften Kenntnisse im Bereich Kraft und
+Beweglichkeit im Hinblick auf ein
+gesundheitsorientiertes Basisprogramm anwenden.
+
+
+
+selbständiges Kraft- und
+Beweglichkeitstraining
+
+Literatur: HEGNER, Jost,
+2006, Training fundiert
+erklärt: Handbuch der
+Trainingslehre
+
+
+
+Rhythmische Bewegungsfolge
+gestalten
+Choreographie in
+Kleingruppen erarbeiten
+
+AVU-Methode (Aufnehmen –
+Verarbeiten – Umsetzen)
+
+Crawl, Brustgleichschlag,
+Rückencrawl oder Delphin
+
+Technik- und/ oder
+Leistungsprüfung
+
+die technischen und taktischen Grundlagen sowie
+die Spielregeln in mindestens einer vierten von
+sechs vorgegebenen Spielsportarten anwenden.
+
+aus einem vorgegebenen Bereich mindestens in
+einer vierten Disziplin die Fertigkeiten praktisch
+anwenden.
+aus einem vorgegebenen Bereich eine vierte
+Bewegungsabfolge vorzeigen.
+
+ihr Bewegungsrepertoire zu Musik erweitern und
+verbessern.
+
+nach Möglichkeit eine vierte der vorgegebenen
+Schwimmtechniken demonstrieren.
+
+
+
+
+
+Seite 263
+
+Lehrplan
+Wirtschaftsmittelschule 2015
+3
+
+7.1 Wasserspringen
+
+
+
+nach Möglichkeit weitere Sprünge mit Eintauchen
+fusswärts und kopfwärts demonstrieren.
+
+Mögliche Sprünge: Vorformen,
+100a, 101c, 400a, 401c (Herren),
+102c (Damen)
+
+Technikprüfung
+
+Seite 264
+
+Lehrplan
+Wirtschaftsmittelschule 2015
+Der Sportunterricht im 5. und 6. Semester findet als Wahlsport statt:
+ Der Unterricht ist koedukativ und abteilungsübergreifend.
+ Der Unterricht wird insgesamt in 4 Kurse (Unterrichtseinheiten) aufgeteilt.
+ Pro Kurs werden parallel mehrere Themen angeboten.
+ Die Lernenden wählen aus vorgegebenen Inhalten nach ihren Interessen bestimmte Sportarten aus.
+
+Sem.
+
+Richtwerte
+Lektionen
+
+5./6.
+
+5./6.
+
+5./6.
+
+5./6.
+
+Lerngebiete und
+Teilgebiete
+
+Fachliche Kompetenzen
+
+8
+
+1. Spielen
+
+Die Lernenden können
+
+8
+
+1.1. Nach Möglichkeit
+Spielsportarten
+
+
+
+2. Ergänzende
+Spielsportarten
+
+Die Lernenden können
+
+8
+
+2.1 Nach Möglichkeit
+Trendsportarten
+
+
+
+8
+
+3. Leichtathletik
+
+Die Lernenden können
+
+8
+
+3.1 Nach Möglichkeit
+Laufen, Werfen, Springen
+
+
+
+8
+
+4. Geräteturnen und
+Klettern
+
+Die Lernenden können
+
+4
+
+4.1 Nach Möglichkeit
+Balancieren, Drehen,
+Schwingen
+
+
+
+4.2 Nach Möglichkeit
+Klettern
+
+
+
+8
+
+4
+
+
+
+
+
+Unterrichtsinhalte /
+Konkretisierungen
+
+IDAF / POU / Hinweise /
+Empfehlungen
+
+
+
+Schwerpunkte aus folgenden
+Spielsportarten: Basketball,
+Handball, Futsal / Fussball,
+Volleyball, Unihockey,
+Badminton
+
+Technik- und/ oder
+Spielprüfung
+
+
+
+ein Spiel aus den bereits
+erworbenen vertiefen:
+Baseball, Ultimate,
+Intercrosse, Tchoukball,
+Smolball, Touchrugby, usw.
+
+Ganzheitliche Lernmethode
+
+
+
+Mehrkampf aus folgenden
+Bereichen: Laufen, Werfen,
+Springen
+
+Leistungsprüfung
+
+einzelne Elemente zu einer Verbindung
+zusammenstellen.
+Bewegungsaufgaben situationsangepasst lösen.
+
+
+
+folgende Bereiche:
+Geräteturnen, Parkour
+
+Technikprüfung
+
+sich gegenseitig korrekt sichern und die
+Grundtechniken des Sportkletterns anwenden.
+
+
+
+Einführung Sportklettern
+(indoor)
+
+im ausgewählten Sportspiel ihre spielspezifischen
+Fertigkeiten verbessern.
+in spezifischen Spielsituationen individuell- und
+kollektivtaktisch angemessen handeln.
+
+anhand ihrer Fähigkeiten die verlangten technischen
+und taktischen Kompetenzen anwenden und zu
+einem gelungenen Spielerlebnis beitragen.
+
+die disziplinspezifischen Fertigkeiten unter
+Wettkampfbedingungen differenziert anwenden.
+
+Seite 265
+
+Lehrplan
+Wirtschaftsmittelschule 2015
+5./6.
+
+8
+
+5. Fitness
+
+Die Lernenden können
+
+4
+
+5.1 Nach Möglichkeit
+Ausdauer
+
+
+
+Grundlagenausdauer mittels angepassten Übungsund Trainingsformen trainieren und erhalten.
+
+
+
+Schwerpunkte in den
+Bereichen Ausdauer, Kraft
+und Beweglichkeit setzen
+
+4
+
+5.2 Nach Möglichkeit Kraft
+und Beweglichkeit
+
+
+
+Kräftigungsübungen mit dem eigenen Körpergewicht
+und an Krafttrainingsgeräten korrekt ausführen.
+das Beweglichkeitstraining selbständig und korrekt
+anwenden.
+
+
+
+Kräftigungsübungen im
+Kraftraum
+Beweglichkeitstraining
+allgemein und
+sportartenspezifisch
+
+
+
+5./6.
+
+8
+
+6. Rhythmisieren und
+Tanzen
+
+Die Lernenden können
+
+4
+
+6.1 Nach Möglichkeit
+weiterführende,
+fortgeschrittenen
+Tanzschritte und/oder
+Bewegungsformen
+
+
+
+in verschiedenen Raum- und Bewegungsebenen
+(Spiegelungen, zeitlich versetzt) gestaltend arbeiten.
+
+4
+
+6.2 Nach Möglichkeit
+vorgegebene,
+weiterführende
+Bewegungsfolgen mit oder
+ohne Requisiten
+
+
+
+ein vorgegebenes Bewegungsmuster mit oder ohne
+Requisiten in Kraft, Raum und Zeit variierend
+gestalten.
+
+
+
+
+
+Tanz, Aerobic, Ropeskipping,
+oder Gymnastik
+
+Technik- und/ oder
+Leistungsprüfung
+
+Technikprüfung
+
+Seite 266
+
+Lehrplan
+Wirtschaftsmittelschule 2015
+
+Fach Sport Baden
+1. Allgemeines
+
+Grundlagen
+
+-
+
+1. Sem.
+
+Lektionenverteilung
+Schlussprüfung
+
+Bisheriger Lehrplan Fach Sport für die IMS
+Rahmenlehrplan für die Berufsmaturität vom 18. Dezember 2012
+Lehrpläne von anderen Schulen
+
+2
+
+2. Sem.
+2
+
+keine
+
+3. Sem.
+2
+
+4. Sem.
+
+5. Sem.
+
+2
+
+Einbezug in Abschlusszertifikate
+
+2
+
+6. Sem.
+2
+
+Nein
+
+2. Allgemeine Bildungsziele
+Der Sportunterricht leistet einen wesentlichen Beitrag zur ganzheitlichen Bildung und fördert die Lernenden in ihrer Körperwahrnehmung,
+Persönlichkeitsentwicklung und in ihrem sozialen Verhalten.
+Er dient durch vielseitige Beanspruchung der Erhaltung und Förderung der Gesundheit und verbessert das physische, psychische und soziale Wohlbefinden.
+Der Sportunterricht fördert die Beziehungs-, die Kommunikations-, Team-, Konflikt- und Leistungsfähigkeit – Eigenschaften, die im Berufsleben gefragt sind.
+Er erweitert die Bewegungserfahrung, das Bewegungslernen, stärkt die Leistungs- und Ausdrucksfähigkeit und ermöglicht intensives emotionales Erleben.
+Durch eine gezielte Auswahl von Sportarten lernen die Studierenden Möglichkeiten kennen, wie sie sich lebenslang sportlich betätigen können und erfahren
+dadurch einen verantwortungsvollen Umgang mit sich selbst.
+Der Sportunterricht prägt mit umfassenden Anlässen die Schulkultur mit.
+
+3. Überfachliche Kompetenzen
+Die Lernenden werden in den folgenden überfachlichen Kompetenzen besonders gefördert:
+
+
+Sozialkompetenz: Sich in ein Team integrieren und eine unterstützende oder tragende Rolle übernehmen. Sich gegenüber anderen fair verhalten.
+Kommunikation und Kooperation in der Gruppe, rivalisierende Auseinandersetzung im Wettkampf, Konflikte lösen können. Entwicklung von
+Selbstvertrauen, Selbständigkeit und Eigenverantwortung. Leistungsgrenzen erfahren, akzeptieren und steigern.
+ Reflexive Fähigkeiten: Die sportliche Leistungsfähigkeit als Teil der Gesundheit und des Wohlbefindens erkennen und verinnerlichen.
+Den eigenen Körper in Bewegungssituationen einschätzen. Erkennen eigener Wirksamkeit, aber auch der Grenzen der eigenen Kompetenzen/des eigenen
+Verhaltens.
+ Nachhaltigkeitsorientiertes Denken: Verantwortungsvolles sportliches Handeln entwickeln, der Umwelt, den Mitmenschen und sich selbst Sorge tragen.
+Den Wert der Natur als Ort für sportliche Betätigung erkennen und sich rücksichtsvoll verhalten.
+Seite 267
+
+Lehrplan
+Wirtschaftsmittelschule 2015
+
+
+
+
+Interessen: Gesunde Lebenshaltung erlernen, erfahren und erleben (nicht nur wissen/kennen) und dadurch physisch und psychisch gesund bleiben, um
+dem Druck und den Belastungen des (Berufs-)Alltags standhalten zu können. Sich selbst als ganzheitliches Wesen (Körper, Seele, Geist) bewusst sein
+und eine positive Einstellung zum eigenen Körper haben. Bewegung, Sport und Spiel als Teil des gesellschaftlichen und kulturellen Lebens wahrnehmen.
+Veränderungen, Tendenzen und Neuerungen verfolgen.
+Umgang mit Informations- und Kommunikationstechnologien (IKT-Kompetenzen): Den korrekten Umgang mit technischen Hilfsmitteln
+beherrschenDigitale Medien zur Bewegungsanalyse einsetzen können.
+
+4. Lerngebiete und fachliche Kompetenzen
+
+Der Sportunterricht besteht aus folgenden neun Lerngebieten:
+- Spielen
+- Ergänzende Spielsportarten
+- Leichtathletik
+- Geräteturnen
+- Fitness
+- Rhythmisieren und Tanzen
+- Schwimmen
+- Ergänzende Schwimmsportarten
+- Outdoorsport
+Jeweils im ersten Semester pro Schuljahr werden daraus mindestens vier Lerngebiete behandelt, im darauffolgenden Semester mindestens vier weitere.
+
+Seite 268
+
+Lehrplan
+Wirtschaftsmittelschule 2015
+
+Sem.
+
+Richtwerte
+Lektionen
+
+1.
+
+1.
+
+1.
+
+1.
+
+1.
+
+Lerngebiete und
+Teilgebiete
+
+Fachliche Kompetenzen
+
+9
+
+1. Spielen
+
+Die Lernenden können
+
+9
+
+1.1. Spielsportarten
+
+
+
+3
+
+2. Ergänzende
+Spielsportarten
+
+Die Lernenden können
+
+3
+
+2.1 Trendsportarten
+
+
+
+6
+
+3. Leichtathletik
+
+Die Lernenden können
+
+6
+
+3.1 Laufen, Werfen,
+Springen
+
+
+
+6
+
+4. Geräteturnen
+
+Die Lernenden können
+
+6
+
+4.1 Balancieren, Drehen,
+Schwingen
+
+
+
+6
+
+5. Fitness
+
+Die Lernenden können
+
+3
+
+5.1 Ausdauer
+
+
+
+3
+
+5.2 Kraft und Beweglichkeit
+
+Unterrichtsinhalte /
+Konkretisierungen
+
+IDAF / POU / Hinweise /
+Empfehlungen
+
+
+
+Mögliche Spielsportarten:
+Basket-, Volley-, Hand-,
+Fussball, Unihockey,
+Badminton
+
+Technik- und/ oder
+Spielprüfung
+
+
+
+Mögliche Trendsportarten:
+Baseball, Ultimate,
+Intercrosse, Tchoukball,
+Smolball, Touchrugby, usw.
+
+Ganzheitliche Lernmethode
+
+
+
+Mögliche Bereiche: Laufen,
+Werfen, Springen
+
+Technik- und/ oder
+Leistungsprüfung
+
+
+
+Mögliche Bereiche:
+Balancieren, Drehen,
+Schwingen
+
+Technikprüfung
+
+ihre Ausdauer mittels angepassten Übungs- und
+Trainingsformen fördern und ihr eigenes
+Leistungsvermögen erfahren.
+
+
+
+Dauerlauf
+
+
+
+Grundsätze der Trainingslehre in diesem Bereich
+verstehen.
+
+
+
+Vermittlung der
+Trainingsgrundsätze
+
+
+
+Kraft und Beweglichkeit mittels angepassten
+Übungs- und Trainingsformen fördern.
+
+
+
+Gesundheitsorientiertes
+Basisprogramm im Bereich
+von Kraft und Beweglichkeit
+
+die technischen und taktischen Grundlagen sowie
+die Spielregeln in mindestens einer von sechs
+vorgegebenen Spielsportarten anwenden.
+
+die technischen Grundlagen sowie die Spielregeln im
+Spiel anwenden.
+
+aus einem vorgegebenen Bereich mindestens in
+einer Disziplin die Fertigkeiten praktisch anwenden.
+aus mindestens einem vorgegebenen Bereich eine
+Bewegungsabfolge vorzeigen.
+
+Literatur: HEGNER, Jost,
+2006, Training fundiert
+erklärt: Handbuch der
+Trainingslehre
+
+Seite 269
+
+Lehrplan
+Wirtschaftsmittelschule 2015
+1.
+
+6
+
+6. Rhythmisieren und
+Tanzen
+
+Die Lernenden können
+
+6
+
+6.1 Rhythmische
+Bewegungsabfolge
+
+
+
+Rhythmus erkennen, diesen übernehmen und halten.
+
+
+
+
+
+1.
+
+1.
+
+1.
+
+Musikbögen hören
+Bewegungsmuster
+reproduzieren (mit/ohne
+Hilfsmittel)
+Ropeskipping, Aerobic,
+Gymnastik oder Tanz
+
+AVU-Methode (Aufnehmen –
+Verarbeiten – Umsetzen)
+
+Technik- und/ oder
+Leistungsprüfung
+
+14
+
+7. Schwimmen
+
+Die Lernenden können
+
+10
+
+7.1 Schwimmtechniken
+
+
+
+eine der vier vorgegebenen Schwimmtechniken
+demonstrieren.
+
+
+
+Crawl, Brustgleichschlag,
+Rückencrawl oder Delphin
+
+4
+
+7.2 Distanzschwimmen
+
+
+
+ihr eigenes Leistungsvermögen erfahren.
+
+
+
+Distanzschwimmen
+
+6
+
+8. Ergänzende
+Schwimmsportarten
+
+Die Lernenden können
+
+2
+
+8.1 Wasserspringen
+
+
+
+Sprünge mit Eintauchen fusswärts und kopfwärts
+demonstrieren.
+
+
+
+Mögliche Sprünge: Vorformen,
+100a, 101c, 400a, 401c
+(Herren), 102c (Damen)
+
+Technikprüfung
+
+4
+
+8.2 Schwimmsportart
+
+
+
+ihr Bewegungsrepertoire und Know How im Wasser
+erweitern.
+
+
+
+Mögliche Bereiche: Tauchen,
+Synchronschwimmen,
+Wasserball,
+Wassergymnastik,
+Rettungsschwimmen
+
+Ganzheitliche Lernmethode
+
+4
+
+9. Outdoorsport
+
+Die Lernenden können
+
+4
+
+9.1 Sport im Freien
+
+
+
+
+
+OL, Klettern, Eislaufen,
+Eishockey, usw.
+
+Ganzheitliche Lernmethode
+
+sich in der jeweiligen Umgebung orientieren und der
+Sportart angepasst verhalten.
+
+Seite 270
+
+Lehrplan
+Wirtschaftsmittelschule 2015
+
+Sem.
+
+Richtwerte
+Lektionen
+
+2.
+
+2.
+
+2.
+
+2.
+
+2.
+
+Lerngebiete und
+Teilgebiete
+
+Fachliche Kompetenzen
+
+12
+
+1. Spielen
+
+Die Lernenden können
+
+12
+
+1.1. Spielsportarten
+
+
+
+5
+
+2. Ergänzende
+Spielsportarten
+
+Die Lernenden können
+
+5
+
+2.1 Trendsportarten
+
+
+
+8
+
+3. Leichtathletik
+
+Die Lernenden können
+
+8
+
+3.1 Laufen, Werfen,
+Springen
+
+
+
+8
+
+4. Geräteturnen
+
+Die Lernenden können
+
+8
+
+4.1 Balancieren, Drehen,
+Schwingen
+
+
+
+8
+
+5. Fitness
+
+Die Lernenden können
+
+4
+
+5.1 Ausdauer
+
+
+
+4
+
+5.2 Kraft und Beweglichkeit
+
+Unterrichtsinhalte /
+Konkretisierungen
+
+IDAF / POU / Hinweise /
+Empfehlungen
+
+
+
+Mögliche Spielsportarten:
+Basket-, Volley-, Hand-,
+Fussball, Unihockey,
+Badminton
+
+Technik- und/ oder
+Spielprüfung
+
+
+
+Mögliche Trendsportarten:
+Baseball, Ultimate,
+Intercrosse, Tchoukball,
+Smolball, Touchrugby, usw.
+
+Ganzheitliche Lernmethode
+
+
+
+Mögliche Bereiche: Laufen,
+Werfen, Springen
+
+Technik- und/ oder
+Leistungsprüfung
+
+
+
+Mögliche Bereiche:
+Balancieren, Drehen,
+Schwingen
+
+Technikprüfung
+
+ihre Ausdauer mittels angepassten Übungs- und
+Trainingsformen weiterentwickeln und ihr eigenes
+Leistungsvermögen erfahren.
+
+
+
+Dauerlauf
+
+
+
+Grundsätze der Trainingslehre in diesem Bereich
+verstehen und praktisch anwenden.
+
+
+
+Vermittlung der
+Trainingsgrundsätze
+
+
+
+Kraft und Beweglichkeit mittels angepassten
+Übungs- und Trainingsformen weiterentwickeln.
+
+
+
+Gesundheitsorientiertes
+Basisprogramm im Bereich
+von Kraft und Beweglichkeit
+
+die technischen und taktischen Grundlagen sowie
+die Spielregeln in mindestens einer zweiten von
+sechs vorgegebenen Spielsportarten anwenden.
+
+die technischen Grundlagen sowie die Spielregeln in
+einer weiteren Trendsportart anwenden.
+
+aus einem vorgegebenen Bereich mindestens in
+einer zweiten Disziplin die Fertigkeiten praktisch
+anwenden.
+aus mindestens einem weiteren vorgegebenen
+Bereich eine Bewegungsabfolge vorzeigen.
+
+Literatur: HEGNER, Jost,
+2006, Training fundiert
+erklärt: Handbuch der
+Trainingslehre
+
+Seite 271
+
+Lehrplan
+Wirtschaftsmittelschule 2015
+2.
+
+2.
+
+2.
+
+2.
+
+6
+
+6. Rhythmisieren und
+Tanzen
+
+Die Lernenden können
+
+4
+
+6.1 Rhythmische
+Bewegungsabfolge
+
+
+
+()
+
+7. Schwimmen
+
+Die Lernenden können
+
+()
+
+7.1 Schwimmtechniken
+
+
+
+()
+
+7.2 Distanzschwimmen
+
+
+
+()
+
+8. Ergänzende
+Schwimmsportarten
+
+Die Lernenden können
+
+()
+
+8.1 Wasserspringen
+
+
+
+()
+
+8.2 Schwimmsportart
+
+
+
+4
+
+9. Outdoorsport
+
+Die Lernenden können
+
+4
+
+9.1 Sport im Freien
+
+
+
+
+
+Einfache Tanzschritte
+und/oder Bewegungsformen
+(Ropeskipping, Aerobic,
+Gymnastik oder Tanz)
+
+AVU-Methode (Aufnehmen –
+Verarbeiten – Umsetzen)
+
+eine zweite der vier vorgegebenen
+Schwimmtechniken demonstrieren.
+
+
+
+Crawl, Brustgleichschlag,
+Rückencrawl oder Delphin
+
+Technik- und/ oder
+Leistungsprüfung
+
+ihr eigenes Leistungsvermögen erfahren.
+
+
+
+Distanzschwimmen
+
+weitere Sprünge mit Eintauchen fusswärts und
+kopfwärts demonstrieren.
+
+
+
+Mögliche Sprünge: Vorformen,
+100a, 101c, 400a, 401c
+(Herren), 102c (Damen)
+
+Technikprüfung
+
+ihr Bewegungsrepertoire und Know How im Wasser
+erweitern.
+
+
+
+Mögliche Bereiche: Tauchen,
+Synchronschwimmen,
+Wasserball,
+Wassergymnastik,
+Rettungsschwimmen
+
+Ganzheitliche Lernmethode
+
+
+
+OL, Klettern, Eislaufen,
+Eishockey, usw.
+
+Ganzheitliche Lernmethode
+
+Rhythmus erkennen, diesen übernehmen und halten.
+
+sich in der jeweiligen Umgebung orientieren und der
+Sportart entsprechend verhalten.
+
+Seite 272
+
+Lehrplan
+Wirtschaftsmittelschule 2015
+
+Sem.
+
+Richtwerte
+Lektionen
+
+3.
+
+3.
+
+3.
+
+3.
+
+3.
+
+3.
+
+3.
+
+Lerngebiete und
+Teilgebiete
+
+Fachliche Kompetenzen
+
+9
+
+1. Spielen
+
+Die Lernenden können
+
+9
+
+1.1. Spielsportarten
+
+
+
+3
+
+2. Ergänzende
+Spielsportarten
+
+Die Lernenden können
+
+3
+
+2.1 Trendsportarten
+
+
+
+6
+
+3. Leichtathletik
+
+Die Lernenden können
+
+6
+
+3.1 Laufen, Werfen,
+Springen
+
+
+
+6
+
+4. Geräteturnen
+
+Die Lernenden können
+
+6
+
+4.1 Balancieren, Drehen,
+Schwingen
+
+
+
+6
+
+5. Fitness
+
+Die Lernenden können
+
+3
+
+5.1 Ausdauer
+
+
+
+3
+
+5.2 Kraft und Beweglichkeit
+
+
+
+6
+
+6. Rhythmisieren und
+Tanzen
+
+Die Lernenden können
+
+6
+
+6.1 Rhythmische
+Bewegungsabfolge
+
+
+
+14
+
+7. Schwimmen
+
+Die Lernenden können
+
+Unterrichtsinhalte /
+Konkretisierungen
+
+IDAF / POU / Hinweise /
+Empfehlungen
+
+
+
+Mögliche Spielsportarten:
+Basket-, Volley-, Hand-,
+Fussball, Unihockey,
+Badminton
+
+Technik- und/ oder
+Spielprüfung
+
+
+
+Mögliche Trendsportarten:
+Baseball, Ultimate,
+Intercrosse, Tchoukball,
+Smolball, Touchrugby, usw.
+
+Ganzheitliche Lernmethode
+
+
+
+Mögliche Bereiche: Laufen,
+Werfen, Springen
+
+Technik- und/ oder
+Leistungsprüfung
+
+
+
+Mögliche Bereiche:
+Balancieren, Drehen,
+Schwingen
+
+Technikprüfung
+
+ihre Kenntnisse und ihr Hintergrundwissen im
+Ausdauerbereich anwenden.
+
+
+
+pulsanalysierendes Training
+
+ihre Kenntnisse im Bereich Kraft und Beweglichkeit
+im Hinblick auf ein gesundheitsorientiertes
+Basisprogramm anwenden.
+
+
+
+selbständiges Kraft- und
+Beweglichkeitstraining
+
+Literatur: HEGNER, Jost,
+2006, Training fundiert
+erklärt: Handbuch der
+Trainingslehre
+
+
+
+Rhythmische Bewegungsfolge
+gestalten
+
+AVU-Methode (Aufnehmen –
+Verarbeiten – Umsetzen)
+
+die technischen und taktischen Grundlagen sowie
+die Spielregeln in mindestens einer dritten von
+sechs vorgegebenen Spielsportarten anwenden.
+
+in einer ausgewählten Trendsportart die
+anzuwendende Technik / Taktik verstehen und
+anwenden.
+
+aus einem vorgegebenen Bereich mindestens in
+einer dritten Disziplin die Fertigkeiten praktisch
+anwenden.
+aus einem vorgegebenen Bereich eine dritte
+Bewegungsabfolge vorzeigen.
+
+ihr Bewegungsrepertoire zu Musik vertiefen.
+
+Seite 273
+
+Lehrplan
+Wirtschaftsmittelschule 2015
+
+3.
+
+3.
+
+10
+
+7.1 Schwimmtechniken
+
+
+
+eine dritte der vier vorgegebenen Schwimmtechniken
+demonstrieren.
+
+
+
+Crawl, Brustgleichschlag,
+Rückencrawl oder Delphin
+
+4
+
+7.2 Distanzschwimmen
+
+
+
+ihr eigenes Leistungsvermögen verbessern.
+
+
+
+Distanzschwimmen
+
+6
+
+8. Ergänzende
+Schwimmsportarten
+
+Die Lernenden können
+
+2
+
+8.1 Wasserspringen
+
+
+
+Sprünge mit Eintauchen fusswärts und kopfwärts
+demonstrieren.
+
+
+
+Mögliche Sprünge: Vorformen,
+100a, 101c, 400a, 401c
+(Herren), 102c (Damen)
+
+Technikprüfung
+
+4
+
+8.2 Schwimmsportart
+
+
+
+ihr Bewegungsrepertoire und Know How im Wasser
+erweitern.
+
+
+
+Mögliche Bereiche: Tauchen,
+Synchronschwimmen,
+Wasserball,
+Wassergymnastik,
+Rettungsschwimmen
+
+Ganzheitliche Lernmethode
+
+4
+
+9. Outdoorsport
+
+Die Lernenden können
+
+4
+
+9.1 Sport im Freien
+
+
+
+
+
+OL, Klettern, Eislaufen,
+Eishockey, usw.
+
+Ganzheitliche Lernmethode
+
+sich in der jeweiligen Umgebung orientieren und der
+Sportart entsprechend verhalten.
+
+Technik- und/ oder
+Leistungsprüfung
+
+Seite 274
+
+Lehrplan
+Wirtschaftsmittelschule 2015
+
+Sem.
+
+Richtwerte
+Lektionen
+
+4.
+
+3.
+
+4.
+
+4.
+
+4.
+
+4.
+
+4.
+
+Lerngebiete und
+Teilgebiete
+
+Fachliche Kompetenzen
+
+8
+
+1. Spielen
+
+Die Lernenden können
+
+8
+
+1.1. Spielsportarten
+
+
+
+4
+
+2. Ergänzende
+Spielsportarten
+
+Die Lernenden können
+
+4
+
+2.1 Trendsportarten
+
+
+
+8
+
+3. Leichtathletik
+
+Die Lernenden können
+
+8
+
+2.1 Laufen, Werfen,
+Springen
+
+
+
+8
+
+4. Geräteturnen
+
+Die Lernenden können
+
+8
+
+3.1 Balancieren, Drehen,
+Schwingen
+
+
+
+8
+
+5. Fitness
+
+Die Lernenden können
+
+4
+
+4.1 Ausdauer
+
+
+
+4
+
+4.2 Kraft und Beweglichkeit
+
+
+
+6
+
+6. Rhythmisieren und
+Tanzen
+
+Die Lernenden können
+
+6
+
+5.1 Rhythmische
+Bewegungsabfolge
+
+
+
+. Schwimmen
+
+Die Lernenden können
+
+()
+
+Unterrichtsinhalte /
+Konkretisierungen
+
+IDAF / POU / Hinweise /
+Empfehlungen
+
+
+
+Mögliche Spielsportarten:
+Basket-, Volley-, Hand-,
+Fussball, Unihockey,
+Badminton
+
+Technik- und/ oder
+Spielprüfung
+
+
+
+Mögliche Trendsportarten:
+Baseball, Ultimate,
+Intercrosse, Tchoukball,
+Smolball, Touchrugby, usw.
+
+Ganzheitliche Lernmethode
+
+
+
+Mögliche Bereiche: Laufen,
+Werfen, Springen
+
+Technik- und/ oder
+Leistungsprüfung
+
+
+
+Mögliche Bereiche:
+Balancieren, Drehen,
+Schwingen
+
+Technikprüfung
+
+ihre vertieften Kenntnisse und ihr Hintergrundwissen
+im Ausdauerbereich anwenden.
+
+
+
+pulsanalysierendes Training
+
+ihre vertieften Kenntnisse im Bereich Kraft und
+Beweglichkeit im Hinblick auf ein
+gesundheitsorientiertes Basisprogramm anwenden.
+
+
+
+selbständiges Kraft- und
+Beweglichkeitstraining
+
+Literatur: HEGNER, Jost,
+2006, Training fundiert
+erklärt: Handbuch der
+Trainingslehre
+
+
+
+Rhythmische Bewegungsfolge
+gestalten
+Choreographie in
+Kleingruppen erarbeiten
+
+AVU-Methode (Aufnehmen –
+Verarbeiten – Umsetzen)
+
+die technischen und taktischen Grundlagen sowie
+die Spielregeln in mindestens einer vierten von
+sechs vorgegebenen Spielsportarten anwenden.
+
+in einer ausgewählten Trendsportart die
+anzuwendende Technik / Taktik verstehen und
+anwenden.
+
+aus einem vorgegebenen Bereich mindestens in
+einer vierten Disziplin die Fertigkeiten praktisch
+anwenden.
+aus einem vorgegebenen Bereich eine vierte
+Bewegungsabfolge vorzeigen.
+
+ihr Bewegungsrepertoire zu Musik erweitern und
+verbessern.
+
+
+
+Seite 275
+
+Lehrplan
+Wirtschaftsmittelschule 2015
+
+4.
+
+3.
+
+()
+
+6.1 Schwimmtechniken
+
+
+
+()
+
+. Ergänzende
+Schwimmsportarten
+
+Die Lernenden können
+
+()
+
+7.1 Wasserspringen
+
+
+
+3
+
+9. Outdoorsport
+
+Die Lernenden können
+
+3
+
+9.1 Sport im Freien
+
+
+
+nach Möglichkeit eine vierte der vorgegebenen
+Schwimmtechniken demonstrieren.
+
+nach Möglichkeit weitere Sprünge mit Eintauchen
+fusswärts und kopfwärts demonstrieren.
+
+sich in der jeweiligen Umgebung orientieren und der
+Sportart entsprechend verhalten.
+
+
+
+Crawl, Brustgleichschlag,
+Rückencrawl oder Delphin
+
+Mögliche Sprünge: Vorformen,
+100a, 101c, 400a, 401c (Herren),
+102c (Damen)
+
+
+OL, Klettern, Eislaufen,
+Eishockey, usw.
+
+Technik- und/ oder
+Leistungsprüfung
+
+Technikprüfung
+
+Ganzheitliche Lernmethode
+
+Seite 276
+
+Lehrplan
+Wirtschaftsmittelschule 2015
+
+Der Sportunterricht im 5. und 6. Semester findet als Wahlsport statt:
+ Der Unterricht ist koedukativ und abteilungsübergreifend.
+ Der Unterricht wird insgesamt in 4 Kurse (Unterrichtseinheiten) aufgeteilt.
+ Pro Kurs werden parallel mehrere Themen angeboten.
+ Die Lernenden wählen aus vorgegebenen Inhalten nach ihren Interessen bestimmte Sportarten aus.
+
+Sem.
+
+Richtwerte
+Lektionen
+
+5./6.
+
+5./6.
+
+5./6.
+
+5./6.
+
+5./6.
+
+Lerngebiete und
+Teilgebiete
+
+Fachliche Kompetenzen
+
+8
+
+1. Spielen
+
+Die Lernenden können
+
+8
+
+1.1. Nach Möglichkeit
+Spielsportarten
+
+
+
+2. Ergänzende
+Spielsportarten
+
+Die Lernenden können
+
+8
+
+2.1 Nach Möglichkeit
+Trendsportarten
+
+
+
+8
+
+3. Leichtathletik
+
+Die Lernenden können
+
+8
+
+3.1 Nach Möglichkeit
+Laufen, Werfen, Springen
+
+
+
+8
+
+4. Geräteturnen und
+Klettern
+
+Die Lernenden können
+
+4
+
+4.1 Nach Möglichkeit
+Balancieren, Drehen,
+Schwingen
+
+
+
+4
+
+4.2 Nach Möglichkeit
+Klettern
+
+
+
+8
+
+5. Fitness
+
+Die Lernenden können
+
+8
+
+
+
+
+
+Unterrichtsinhalte /
+Konkretisierungen
+
+IDAF / POU / Hinweise /
+Empfehlungen
+
+
+
+Schwerpunkte aus folgenden
+Spielsportarten: Basketball,
+Handball, Futsal / Fussball,
+Volleyball, Unihockey,
+Badminton
+
+Technik- und/ oder
+Spielprüfung
+
+
+
+ein Spiel aus den bereits
+erworbenen vertiefen:
+Baseball, Ultimate,
+Intercrosse, Tchoukball,
+Smolball, Touchrugby, usw.
+
+Ganzheitliche Lernmethode
+
+
+
+Mehrkampf aus folgenden
+Bereichen: Laufen, Werfen,
+Springen
+
+Leistungsprüfung
+
+einzelne Elemente zu einer Verbindung
+zusammenstellen.
+Bewegungsaufgaben situationsangepasst lösen.
+
+
+
+folgende Bereiche:
+Geräteturnen, Parkour
+
+Technikprüfung
+
+sich gegenseitig korrekt sichern und die
+Grundtechniken des Sportkletterns anwenden.
+
+
+
+Einführung Sportklettern
+(indoor)
+
+im ausgewählten Sportspiel ihre spielspezifischen
+Fertigkeiten verbessern.
+in spezifischen Spielsituationen individuell- und
+kollektivtaktisch angemessen handeln.
+
+anhand ihrer Fähigkeiten die verlangten technischen
+und taktischen Kompetenzen anwenden und zu
+einem gelungenen Spielerlebnis beitragen.
+
+die disziplinspezifischen Fertigkeiten unter
+Wettkampfbedingungen differenziert anwenden.
+
+Seite 277
+
+Lehrplan
+Wirtschaftsmittelschule 2015
+4
+
+5.1 Nach Möglichkeit
+Ausdauer
+
+
+
+Grundlagenausdauer mittels angepassten Übungsund Trainingsformen trainieren und erhalten.
+
+
+
+Schwerpunkte in den
+Bereichen Ausdauer, Kraft
+und Beweglichkeit setzen
+
+4
+
+5.2 Nach Möglichkeit Kraft
+und Beweglichkeit
+
+
+
+Kräftigungsübungen mit dem eigenen Körpergewicht
+und an Krafttrainingsgeräten korrekt ausführen.
+das Beweglichkeitstraining selbständig und korrekt
+anwenden.
+
+
+
+Kräftigungsübungen im
+Kraftraum
+Beweglichkeitstraining
+allgemein und
+sportartenspezifisch
+
+
+
+5./6.
+
+8
+
+6. Rhythmisieren und
+Tanzen
+
+Die Lernenden können
+
+4
+
+6.1 Nach Möglichkeit
+weiterführende,
+fortgeschrittenen
+Tanzschritte und/oder
+Bewegungsformen
+
+
+
+in verschiedenen Raum- und Bewegungsebenen
+(Spiegelungen, zeitlich versetzt) gestaltend arbeiten.
+
+4
+
+6.2 Nach Möglichkeit
+vorgegebene,
+weiterführende
+Bewegungsfolgen mit oder
+ohne Requisiten
+
+
+
+ein vorgegebenes Bewegungsmuster mit oder ohne
+Requisiten in Kraft, Raum und Zeit variierend
+gestalten.
+
+
+
+
+
+Tanz, Aerobic, Ropeskipping,
+oder Gymnastik
+
+Technik- und/ oder
+Leistungsprüfung
+
+Technikprüfung
+
+Seite 278
+
+Lehrplan
+Wirtschaftsmittelschule 2015
+
+Fach Überfachliche Kompetenzen
+1. Allgemeines
+
+Grundlagen
+
+-
+
+1. Sem.
+
+Lektionenverteilung
+Schlussprüfung
+
+Verordnung über die eidgenössische Berufsmaturität (Berufsmaturitätsverordnung BMV) 2009
+Rahmenlehrplan für die Berufsmaturität 2012
+Verordnung SBFI, Kauffrau/Kaufmann vom September 2011
+Bildungsplan Kauffrau/Kaufmann EFZ vom 21. November 2014 für die schulisch organisierte Grundbildung
+2. Sem.
+
+3. Sem.
+
+4. Sem.
+
+5. Sem.
+
+6. Sem.
+
+1
+Keine
+
+Einbezug in Abschlusszertifikate
+
+Nein
+
+2. Allgemeine Bildungsziele
+Vorgaben aus dem Bildungsplan 2015
+An den Schulen besteht ein Lerngefäss „Überfachliche Kompetenzen“ im Umfang von 40 Lektionen. Methoden-, Sozial- und Selbstkompetenzen MSSK werden
+kontinuierlich von Anbeginn der Ausbildung gefördert, sei dies in den fachlichen Unterrichtsbereichen (W&G; IKA; Sprachen, Sport) oder in den Lerngefässen
+IPT, „überfachliche Kompetenzen“ und „Vertiefen & Vernetzen und Selbstständige Arbeit.
+Einzelheiten zum Lerngefäss ÜfK werden in einer Ausführungsbestimmung der SKBQ geregelt (vgl. Anhang 1). Im Anhang 2 zu diesem Fachlehrplan befindet
+sich die detaillierte Auflistung aller MSSK (gemäss Bildungsplan: Teil A, 2. und 3.).
+Hinweise aus dem Rahmenlehrplan 2012
+Die Lernenden werden im Rahmen des interdisziplinären Arbeitens in den Fächern aller Unterrichtsbereiche IDAF und im Rahmen der interdisziplinären
+Projektarbeit IDPA in den folgenden überfachlichen Kompetenzen gefördert:
+
+
+
+
+
+
+
+Methodisches Vorgehen: sich in ein Thema einarbeiten; eine Fragestellung, Hypothese oder Gestaltungsidee formulieren; disziplinäres Wissen und
+Können zur Problemlösung nutzen; geeignete methodische Vorgehensweisen für die Untersuchung und Gestaltung anwenden oder entwickeln
+Planung und Durchführung von Projekten: konzeptionell denken; ein Projekt in Grundzügen skizzieren; die Arbeit nach einem Zeitplan strukturieren;
+selbstständig und beharrlich auf ein Ziel hin arbeiten; den Erarbeitungsprozess und insbesondere die verwendeten Methoden kritisch reflektieren
+Sozialkompetenz: im Falle von Teamarbeit die Verantwortlichkeiten im Team festlegen, sachorientiert zusammenarbeiten, eigene Stärken einbringen
+sowie mit Widerständen und Konflikten umgehen; mit den Betreuungspersonen konstruktiv zusammenarbeiten, Vereinbarungen mit ihnen einhalten und
+Unterstützung bei ihnen holen, wenn sie nötig ist
+Informationssuche: verschiedenartige Informationsquellen nutzen und bewerten; Gewährspersonen befragen; das Ergebnis von Recherchen im
+geeigneten Medium festhalten; korrekt zitieren
+Nachhaltigkeitsorientiertes Denken: die eigenen und fremden Werte und Haltungen kritisch reflektieren; mit der Ungewissheit offener Situationen
+umgehen; sich an einem konkreten Fall mit gesellschaftlichen und ökologischen Fragen auseinandersetzen; gemeinsame Vorstellungen über die
+Gestaltung der Zukunft entwickeln
+Kreative Betätigung: handwerkliches Geschick, Kreativität und künstlerisches Talent an den Tag legen
+Seite 279
+
+Lehrplan
+Wirtschaftsmittelschule 2015
+Kommunikation und Präsentation: die Ergebnisse strukturieren und in geeigneter Form festhalten; die Ergebnisse und ihre Erarbeitung vor Publikum
+präsentieren und kommentieren
+Diese überfachlichen Kompetenzen werden im interdisziplinären Arbeiten in den Fächern aller Unterrichtsbereiche (IDAF) erworben und in der interdisziplinären
+Projektarbeit (IDPA) eingesetzt. Sie ergänzen die fachlichen Kompetenzen, die in den verschiedenen Beiträgen der Lernenden zum IDAF sowie in der IDPA zum
+Zuge kommen und die hier nicht weiter ausgeführt werden.
+
+
+Die überfachlichen Kompetenzen werden soweit überprüft, als sie beobachtbar und mit Kriterien bewertbar sind.
+Die konkreten üfK gemäss RLP finden sich in den jeweiligen Fachlehrplänen.
+Im Anhang 3 zu diesem Fachlehrplan befindet sich die detaillierte Auflistung aller üfK gemäss RLP Berufsmaturität: Anhang 2
+
+3. Umsetzung des Lerngefässes überfachliche Kompetenzen an der Wirtschaftsmittelschule
+Die Umsetzung erfolgt dual, d.h. einerseits werden im Rahmen einer Einführungswoche im ersten Quartal ausgewählte ÜfK gefördert und andererseits werden
+laufend in allen Fächern ÜfK eingebaut.
+Hinweise zur Einführungswoche:
+Spezielle Beachtung finden die folgenden Methoden-, Sozial- und Selbstkompetenzen gemäss Bildungsplan
+Methodenkompetenzen
+
+Sozial- und Selbstkompetenzen
+
+-
+
+Effizientes und systematisches Arbeiten
+Vernetztes Denken und Handeln
+Wirksames Präsentieren
+Leistungsbereitschaft
+Kommunikationsfähigkeit
+Teamfähigkeit
+Umgangsformen
+Ökologisches Bewusstsein.
+
+Seite 280
+
+Lehrplan
+Wirtschaftsmittelschule 2015
+
+Anhang 1 zum Fachlehrplan überfachliche Kompetenzen
+Schweizerische Kommission für Berufsentwicklung und Qualität Kauffrau/Kaufmann EFZ; SKBQ
+
+Ausführungsbestimmungen: Überfachliche Kompetenzen (ÜfK)
+Basis-Grundbildung (B-Profil) und Erweiterte Grundbildung (E-Profil)
+
+Grundlagen
+Auszüge aus dem Bildungsplan - Teil B: Lektionentafel
+Kap.2 Umsetzung der Lektionentafel in den Berufsfachschulen
+Kap. 2.3 Lerngefäss „Überfachliche Kompetenzen“ (ÜfK)
+An der Berufsfachschule besteht ein Lerngefäss „Überfachliche Kompetenzen“ im Umfang von 40 Lektionen im ersten Ausbildungsjahr.
+Methoden-, Sozial- und Selbstkompetenzen werden kontinuierlich von Anbeginn der Ausbildung gefördert, sei dies in den fachlichen Unterrichtsbereichen
+(W&G; IKA; Sprachen, Sport) oder in den Lerngefässen „überfachliche Kompetenzen“ und „Vertiefen & Vernetzen und Selbständige Arbeit“.
+Die Ausbildungs- und Prüfungsbranchen haben den Bedarf, dass die Berufsfachschulen in bestimmte überfachliche Kompetenzen gezielt einführen. Dies ist
+wichtig, um die Lernortkooperation zu verbessern indem schulseitig klar offengelegt wird, welche Themen zu welchem Zeitpunkt in welcher Form behandelt
+werden.
+
+Seite 281
+
+Lehrplan
+Wirtschaftsmittelschule 2015
+
+Ausführungsbestimmungen
+1. Ausgangslage
+In der Ausbildung zum Kaufmann und zur Kauffrau EFZ mit den B- und E-Profilen werden die folgenden überfachlichen Kompetenzen als Ausbildungsziele
+gefördert:
+Methodenkompetenzen (siehe Bildungsplan - Teil A: Kap. 2.1 – 2.4)
+2.1
+2.2
+2.3
+2.4
+
+Effizientes und systematisches Arbeiten
+Vernetztes Denken und Handeln
+Erfolgreiches Beraten und Verhandeln
+Wirksames Präsentieren
+
+Sozial- und Selbstkompetenzen (siehe Bildungsplan - Teil A: Kap. 3.1 – 3.6)
+3.1
+3.2
+3.3
+3.4
+3.5
+3.6
+
+Leistungsbereitschaft
+Kommunikationsfähigkeit
+Teamfähigkeit
+Umgangsformen
+Lernfähigkeit
+Ökologisches Bewusstsein
+
+2. Methoden-, Sozial- und Selbstkompetenzen: Einführung durch die Berufsfachschulen
+Nachfolgende Tabelle (Seiten 4-7) stellt die verbindlichen Inhalte welche im 1. und im 2. Semester vermittelt werden müssen, dar. Es werden jene
+Methoden-, Sozial- und Selbstkompetenzen aufgelistet, in welche die Berufsfachschulen im Lerngefäss „Über- fachliche Kompetenzen“ im ersten
+Ausbildungsjahr einführen sollen. Diese werden nach- folgend an den Lernorten Betrieb und überbetriebliche Kurse vertieft und geübt.
+Angegeben sind in dieser Tabelle auch die Unterrichtsbereiche und Leistungsziele im Zusammenhang mit den einzuführenden Inhalten. Auch am Lernort Schule
+werden Vertiefungen und praktische Anwendungen zu den Methoden- Sozial- und Selbstkompetenzen im Laufe der gesamten schulischen Ausbildung
+stattfinden. Diese werden in folgenden Lerngefässen und Unterrichtsbereichen vertieft und erweitert:
+Vertiefen und Vernetzen im 2. Lehrjahr
+Selbständige Arbeit im 2. und 3. Lehrjahr
+Schulunterricht
+
+Seite 282
+
+Lehrplan
+Wirtschaftsmittelschule 2015
+
+3. Organisationsform:
+Auf der Basis der untenstehenden Tabelle bestimmen die Berufsfachschulen die Lernorganisation für die Ausbildung dieser überfachlichen Kompetenzen
+selbst. Das Lerngefäss ÜfK kann zum Beispiel folgende Organisationsformen aufweisen:
+-
+
+Kompetenzstunden (z.B. Wochenstunde, Klassenstunde)
+Integration in bestehende Unterrichtsbereiche wie W&G, IKA, LS, Sport usw.
+Projekttage/-woche
+
+Die Berufsfachschulen stellen über alle Unterrichtsbereiche die Einführung in die aufgeführten überfachlichen Kompetenzen im ersten Lehrjahr verbindlich und
+transparent sicher.
+4. Inkrafttreten
+Diese Ausführungsbestimmungen treten mit sofortiger Wirkung in Kraft.
+Bern, 7. Mai 2012
+Schweizerische Kommission für Berufsentwicklung und Qualität Kauffrau/Kaufmann EFZ
+
+Seite 283
+
+Lehrplan
+Wirtschaftsmittelschule 2015
+
+Anhang 2 zum Fachlehrplan überfachliche Kompetenzen
+Übersicht zu den Methoden-, Sozial- und Selbstkompetenzen gemäss Bildungsplan
+(Die Nummerierung ist aus dem Bildungsplan (Teil A, 2. und 3.) übernommen.)
+
+2.
+
+Methodenkompetenzen
+
+2.1
+
+Effizientes und systematisches Arbeiten
+
+Ich führe meine Arbeiten effizient und systematisch aus. Ich
+•
+
+wähle Informationsquellen aufgabenbezogen aus und beschaffe mir zielgerichtet die erforderlichen Informationen;
+
+•
+
+plane meine Arbeiten und Projekte, setze Prioritäten und entscheide situationsgerecht;
+
+•
+•
+
+führe meine Arbeiten kostenbewusst und zielorientiert aus;
+kontrolliere und dokumentiere meine ausgeführten Arbeiten;
+
+•
+
+reflektiere meine Arbeiten und mein Handeln, um meine Leistungen und mein Verhalten zu optimieren.
+
+Dazu setze ich passende Methoden und Hilfsmittel ein. 10
+
+2.2
+
+Vernetztes Denken und Handeln
+
+Ich stelle meine Tätigkeit in den Zusammenhang mit anderen Aktivitäten meiner Unternehmung oder Organisation für die ich arbe ite. Ich
+•
+
+stelle betriebswirtschaftliche Prozesse, Organisationsformen und gesamtwirtschaftliche Zusammenhänge verständlich dar;
+
+•
+
+erkenne Abhängigkeiten und Schnittstellen;
+
+•
+
+trage in meinem Arbeitsbereich und -umfeld dazu bei, Arbeitsabläufe zu optimieren. Dazu setze ich passende Methoden und Hilfsmittel ein 11.
+
+Seite 284
+
+Lehrplan
+Wirtschaftsmittelschule 2015
+
+2.3
+
+Erfolgreiches Beraten und Verhandeln
+
+Ich setze wirksame Methoden für Beratungen und Verhandlungen mit externen und internen Partnerinnen und Partnern ein. Ich
+•
+
+kläre Bedürfnisse und Standpunkte;
+
+•
+
+erkenne und verstehe verbale und nonverbale Botschaften der Gesprächspartnerinnen und Gesprächspartner;
+
+•
+
+erarbeite angemessene Lösungsvorschläge;
+
+•
+
+erziele für die Beteiligten gute und erfolgreiche Ergebnisse.
+
+2.4
+
+Wirksames Präsentieren
+
+Ich zeichne mich aus durch wirksames Präsentieren meiner Arbeiten, indem ich:
+•
+
+Präsentationen plane und vorbereite;
+
+•
+
+Präsentationen überzeugend durchführe;
+
+•
+
+Rhetorik und Körpersprache angemessen einsetze;
+
+•
+
+Präsentationshilfsmittel adressaten- und situationsgerecht einsetze.
+
+3.
+
+Sozial- und Selbstkompetenzen
+
+3.1
+
+Leistungsbereitschaft
+
+Ich bin leistungsbereit. Ich
+•
+
+gehe meine Arbeiten motiviert und überlegt an;
+
+•
+
+erfülle die Anforderungen und Anliegen meiner Auftraggeberinnen und Auftraggeber sowie Geschäftspartnerinnen und -partner;
+
+•
+
+halte mich an Termine und Qualitätsvorgaben;
+
+•
+
+bin belastbar, erkenne schwierige Situationen und hole mir bei Bedarf Unterstützung;
+
+•
+
+übernehme Verantwortung für meine Arbeiten und mein Verhalten.
+
+Seite 285
+
+Lehrplan
+Wirtschaftsmittelschule 2015
+
+3.2
+
+Kommunikationsfähigkeit
+
+Ich bin kommunikationsfähig und zeige ein ausgeprägtes kundenorientiertes Verhalten. Ich
+•
+
+nehme mündliche und schriftliche Aussagen differenziert wahr und bin offen gegenüber Ideen und Meinungen meiner Gesprächspartnerinnen und -
+
+partner;
+•
+drücke mich mündlich und schriftlich sach- und adressatengerecht aus und teile meine Stand- punkte und Vorschläge klar und begründet mit;
+•
+•
+
+bewältige herausfordernde Situationen, indem ich Missverständnisse und Standpunkte kläre und Lösungen anstrebe;
+übe Diskretion, damit die Interessen meiner Gesprächspartnerinnen und -partner und gegen- über der eigenen Unternehmung oder Organisation gewahrt
+
+bleiben.
+
+3.3
+
+Teamfähigkeit
+
+Ich arbeite selbstständig und auch im Team. Im Team
+•
+
+bringe ich eigene Beiträge ein, akzeptiere getroffene Entscheide und setze diese um;
+
+•
+
+übe ich konstruktive Kritik und bin auch fähig, Kritik entgegenzunehmen und zu akzeptieren;
+
+•
+
+übernehme ich Verantwortung für das Resultat einer Teamarbeit und vertrete die Lösung nach aussen.
+
+3.4
+
+Umgangsformen
+
+Ich lege im persönlichen Verhalten Wert auf gute Umgangsformen. Ich
+•
+
+bin pünktlich und zuverlässig, halte Ordnung und handle gewissenhaft;
+
+•
+•
+
+passe meine Erscheinung den Gepflogenheiten der Unternehmung oder Organisation an und trete situationsgerecht auf;
+halte in der mündlichen und schriftlichen Kommunikation sowie im Verhalten die Höflichkeits- regeln ein;
+
+•
+
+begegne den Menschen mit Anstand und Respekt.
+
+Seite 286
+
+Lehrplan
+Wirtschaftsmittelschule 2015
+
+3.5
+
+Lernfähigkeit
+
+Ich bin mir des stetigen Wandels in der Arbeitswelt und in der Gesellschaft bewusst und bin bereit, mir immer wieder neue Kompetenzen anzueignen. Ich
+•
+
+bin offen für Neues und reagiere flexibel auf Veränderungen;
+
+•
+•
+
+wende geeignete Lern- und Kreativitätstechniken an und übertrage Gelerntes in die Praxis;
+reflektiere meinen Lernprozess und dokumentiere meine Fortschritte in geeigneter Form;
+
+•
+bin mir bewusst, dass durch ein lebenslanges Lernen meine Arbeitsmarktfähigkeit und meine
+Persönlichkeit gestärkt wird;
+Dazu setze ich passende Methoden und Hilfsmittel ein 12.
+
+3.6
+
+Ökologisches Bewusstsein
+
+Ich verhalte mich umweltbewusst und befolge entsprechende Vorschriften und Verhaltensregeln. Insbesondere
+•
+•
+
+verwende ich Energie, Güter, Arbeits- und Verbrauchsmaterial sparsam;
+gehe ich mit Einrichtungen sorgfältig um;
+
+•
+
+entsorge ich Abfälle umweltgerecht.
+
+10
+
+Aus schulischer Sicht können hier etwa eingesetzt werden (nicht abschliessend):
+
+-
+
+Suchstrategien im Netz
+
+-
+
+Handlungsorientierte Strategien (wie etwa IPERKA)
+
+-
+
+Entscheidungstechniken (Nutzwertanalyse, Entscheidungsbaum, Pro-/Contra-Liste etc.)
+
+-
+
+Hilfsmittel für Projektarbeiten (wie etwa ein Projekttagebuch)
+Aus schulischer Sicht können hier etwa eingesetzt werden (nicht abschliessend):
+
+-
+
+Vernetztes Denken (etwa Netzwerke, Feedbackdiagramme)
+
+-
+
+Prozessablaufdiagramme
+Aus schulischer Sicht können hier etwa eingesetzt werden (nicht abschliessend):
+
+11
+
+12
+
+-
+
+Lernstrategien (Lesen, Strukturieren, Notizen nehmen, Prüfungsstrategien etc.)
+
+-
+
+Kreativitätstechniken (Brainstorming, Morphologischer Kasten, 6-3-5-Methode etc.)
+
+Seite 287
+
+Lehrplan
+Wirtschaftsmittelschule 2015
+
+Anhang 3 zum Fachlehrplan überfachliche Kompetenzen
+Liste überfachlicher Kompetenzen gemäss RLP Berufsmaturität (Anhang 2)
+Nachstehend werden die wichtigsten Kategorien überfachlicher Kompetenzen aufgelistet, die für den Berufsmaturitätsunterricht bedeutsam sind. Die Liste ist
+nicht abschliessend, aus der Erkenntnis, dass in den fachspezifischen Rahmenlehrplänen bei Bedarf weitere überfachliche Kompe tenzbereiche möglich sein
+sollen.
+In die Liste sind Ergebnisse der Studien von Lersch 1966, Grob & Maag Merki 2001, HSGYM/SLK, 2009 und Kyburz et al. 2009 sowie verschiedene Ziele der
+Bildung für eine nachhaltige Entwicklung eingeflossen.
+
+Reflexive Fähigkeiten
+Reflexive Fähigkeiten werden auch als metakognitive Fähigkeiten bezeichnet.
+
+
+selbstorganisiertes Lernen (Planung, Kontrolle und Auswertung des eigenen Lernens)
+
+
+
+Selbstständigkeit und Selbstverantwortung
+
+
+
+Kritik- und Reflexionsfähigkeit, auch in Bezug auf die eigenen Werte und Haltungen
+
+
+
+kritisch-forschendes Denken
+
+
+
+vernetztes Denken (z.B. beim interdisziplinären Arbeiten)
+
+
+
+kreatives und vorausschauendes Denken
+
+
+
+Umgang mit der Ungewissheit offener Situationen
+
+
+
+Umgang mit Komplexität
+
+
+
+Fähigkeit zum Perspektivenwechsel
+
+
+
+…
+
+Seite 288
+
+Lehrplan
+Wirtschaftsmittelschule 2015
+
+Sozialkompetenz
+
+
+Pflege des sozialen Netzes
+
+
+
+Teamfähigkeit
+
+
+
+Mitverantwortung für die anderen
+
+
+
+Vertreten der eigenen Meinung und der eigenen Interessen
+
+
+
+Treffen und Umsetzen gemeinsamer Entscheidungen
+
+
+
+Entwicklung von gemeinsamen Vorstellungen über die Gestaltung der Zukunft
+
+
+
+Empathie für Mitmenschen und Umwelt
+
+
+
+Umgang mit Konflikten und Ärger
+
+
+
+…
+
+Sprachkompetenz
+Es geht um die zu fördernde sprachliche Kompetenz in allen Fächern des Berufsmaturitätsunterrichts und im interdisziplinären Arbeiten.
+
+
+schriftliche Ausdrucksfähigkeit
+
+
+
+Textgestaltungs-Kompetenz
+
+
+
+Argumentationsfähigkeit
+
+
+
+Fähigkeit zur mündlichen Verständigung
+
+
+
+…
+
+Seite 289
+
+Lehrplan
+Wirtschaftsmittelschule 2015
+
+Arbeits- und Lernverhalten
+Teilweise verwandte Begriffe in anderen Konzepten sind Arbeitstugenden oder Haltungen.
+
+
+Motivation
+
+
+
+Selbstvertrauen
+
+
+
+Zielorientierung
+
+
+
+Zuverlässigkeit
+
+
+
+Sorgfalt
+
+
+
+Belastbarkeit
+
+
+
+Ausdauer
+
+
+
+Konzentrationsfähigkeit
+
+
+
+…
+
+Interessen
+Aufmerksamkeit und Vorliebe für bestimmte Fächer, Lerngebiete und Fragen
+
+
+Anteilnahme am Tagesgeschehen und an politischen Problemen
+
+
+
+Interesse an Kunst aus der Vergangenheit und in der Gegenwart sowie an kreativer Betätigung
+
+
+
+Aufgeschlossenheit und Neugier gegenüber naturwissenschaftlichen Fragen
+
+
+
+Interesse an geschichtlichen Entwicklungen und Zusammenhängen
+
+
+
+Interesse an sozialen Verhältnissen und Entwicklungen lokal und global
+
+
+
+Interesse an Menschenrechtsfragen und sozialer Gerechtigkeit
+
+
+
+Interesse an ökonomischen Zusammenhängen und Abhängigkeiten
+
+
+
+Interesse an Fragen der nachhaltigen Ressourcennutzung
+
+
+
+…
+
+Seite 290
+
+Lehrplan
+Wirtschaftsmittelschule 2015
+
+Umgang mit Informations- und Kommunikationstechnologien (IKT-Kompetenzen)
+
+
+Durchführen von Recherchen und Erkennen der relevanten Informationen
+
+
+
+Beurteilen und kritisches Hinterfragen von Informationsquellen
+
+
+
+korrekter Umgang mit Quellen und Vermeiden von Plagiaten
+
+
+
+Gestaltung von Texten mithilfe des Computers
+
+
+
+Beherrschung einfacher Tabellenkalkulationen
+
+
+
+Handhabung einer Videokamera
+
+
+
+…
+
+Praktische Fähigkeiten
+
+
+manuelles Geschick
+
+
+
+technische Kreativität
+
+
+
+organisatorische Fähigkeiten
+
+
+
+…
+
+Weitere überfachliche Kompetenzen werden in den fachspezifischen Rahmenlehrplänen nach Bedarf erwähnt.
+
+Seite 291
+
+Lehrplan
+Wirtschaftsmittelschule 2015
+
+Fach IDAF / IDPA
+1. Allgemeines
+- Verordnung über die eidgenössische Berufsmaturität (Berufsmaturitätsverordnung BMV) 2009
+- Rahmenlehrplan für die Berufsmaturität 2012
+Grundlagen
+
+10% des Berufsmaturitätsunterrichts und der Lernstunden sind dem interdisziplinären Arbeiten gewidmet. Es umfasst das interdisziplinäre Arbeiten in den
+Fächern aller Unterrichtsbereiche (IDAF) und die interdisziplinäre Projektarbeit (IDPA). Die entsprechenden Lektionen und Lernstunden verteilen sich wie
+folgt auf die Ausrichtungen der Berufsmaturität:
+
+1. Sem.
+Lektionenverteilung
+
+Schlussprüfung
+
+2. Sem.
+
+3. Sem.
+2 IDAF Deutsch /+?
+1 IDAF VBR/FRW
+
+keine
+
+4. Sem.
+
+5. Sem.
+
+2 IDAF IKA / + ?
+1 IDAF VBR/FRW
+
+Einbezug in Abschlusszertifikate
+
+6. Sem.
+1 L. IDPA
+
+BM
+
+2. Allgemeine Bildungsziele
+Die Lernenden sind in der Lage, ein Thema selbstständig zu untersuchen oder zu gestalten sowie die Ergebnisse in geeigneter Form zu präsentieren. Sie
+erweitern und relativieren ihr disziplinäres Wissen und Können und wenden es in einem neuen Kontext an. Sie lernen weiter, in Zusammenhängen und Systemen
+zu denken, wissenschaftlich zu recherchieren und zu dokumentieren sowie im Team oder allein zu arbeiten. Begleitend zu ihrem Erarbeitungsprozess üben sich
+die Lernenden in der kritischen Reflexion und Diskussion. Ausschlaggebend für den Gesamterfolg von interdisziplinärem Arbeiten (IDAF und IDPA) ist, ob
+Erkenntnisse, Denkweisen und Methoden aus zwei oder mehreren Fächern so integriert werden, dass der Kompetenz- und Erkenntnisgewinn die Möglichkeiten
+eines Einzelfaches übersteigt.
+Eine sachkundige und unterstützende Betreuung durch die Lehrpersonen ist für den Kompetenzzuwachs der Lernenden sowie für die Qualität von IDAF und
+IDPA unabdingbar. IDAF und IDPA bereiten die Lernenden auf die Bewältigung komplexer Aufgaben und selbstständiger Arbeiten auf Fachhochschulstufe vor.
+
+3. Überfachliche Kompetenzen
+Die Lernenden werden im Rahmen von IDAF und IDPA in den folgenden überfachlichen Kompetenzen gefördert:
+ Methodisches Vorgehen: sich in ein Thema einarbeiten; eine Fragestellung, Hypothese oder Gestaltungsidee formulieren; disziplinäres Wissen und
+Können zur Problemlösung nutzen; geeignete methodische Vorgehensweisen für die Untersuchung und Gestaltung anwenden oder entwickeln
+ Planung und Durchführung von Projekten: konzeptionell denken; ein Projekt in Grundzügen skizzieren; die Arbeit nach einem Zeitplan strukturieren;
+selbstständig und beharrlich auf ein Ziel hin arbeiten; den Erarbeitungsprozess und insbesondere die verwendeten Methoden kritisch reflektieren
+ Sozialkompetenz: im Falle von Teamarbeit die Verantwortlichkeiten im Team festlegen, sachorientiert zusammenarbeiten, eigene Stärken einbringen
+sowie mit Widerständen und Konflikten umgehen; mit den Betreuungspersonen konstruktiv zusammenarbeiten, Vereinbarungen mit ihnen einhalten und
+Unterstützung bei ihnen holen, wenn sie nötig ist
+ Informationssuche: verschiedenartige Informationsquellen nutzen und bewerten; Gewährspersonen befragen; das Ergebnis von Recherchen im
+geeigneten Medium festhalten; korrekt zitieren
+Seite 292
+
+Lehrplan
+Wirtschaftsmittelschule 2015
+
+
+
+
+Nachhaltigkeitsorientiertes Denken: die eigenen und fremden Werte und Haltungen kritisch reflektieren; mit der Ungewissheit offener Situationen
+umgehen; sich an einem konkreten Fall mit gesellschaftlichen und ökologischen Fragen auseinandersetzen; gemeinsame Vorstellungen über die
+Gestaltung der Zukunft entwickeln
+Kreative Betätigung: handwerkliches Geschick, Kreativität und künstlerisches Talent an den Tag legen
+Kommunikation und Präsentation: die Ergebnisse strukturieren und in geeigneter Form festhalten; die Ergebnisse und ihre Erarbeitung vor Publikum
+präsentieren und kommentieren
+
+Diese überfachlichen Kompetenzen werden im interdisziplinären Arbeiten in den Fächern aller Unterrichtsbereiche (IDAF) erworben und in der interdisziplinären
+Projektarbeit (IDPA) eingesetzt. Sie ergänzen die fachlichen Kompetenzen, die in den verschiedenen Beiträgen der Lernenden zum IDAF sowie in der IDPA zum
+Zuge kommen und die hier nicht weiter ausgeführt werden.
+Die überfachlichen Kompetenzen werden soweit überprüft, als sie beobachtbar und mit Kriterien bewertbar sind.
+
+4. IDAF-Elemente
+IDAF Modul 1
+IDAF Modul 2
+IDAF Modul 3
+IDAF Modul 4
+IDAF Modul 5
+IDAF Modul 6
+
+Deutsch und zusätzliches BM-Fach (Fach Projekte Vernetzen & Vertiefen)
+Deutsch und zusätzliches BM-Fach (Fach Projekte Vernetzen & Vertiefen)
+IKA und zusätzliches BM-Fach (Fach Projekte Vernetzen & Vertiefen)
+IKA und zusätzliches BM-Fach (Fach Projekte Vernetzen & Vertiefen)
+VBR und FRW (Fach IPT)
+VBR und FRW (Fach IPT)
+
+Die Details sind im Papier „Reglement IDAF“ geregelt.
+
+5. Beispiele von IDAF-Themen
+Sem.
+
+Richtwerte
+Lektionen
+
+Fachbereiche
+
+Thema
+
+Mögliche Form der Bewertung
+
+3
+
+6
+
+Deutsch - Geschichte
+
+Urheberrechte im Laufe der Zeit untersuchen
+
+Schriftliche Arbeit
+
+6
+
+Deutsch - Geschichte
+
+Vorschriftliche Quellen und schriftliche Quellen vergleichen
+
+Präsentation
+
+4
+
+Deutsch - Englisch
+
+Mediation
+
+Mündlich
+
+8
+
+Deutsch - Wirtschaft und
+Recht
+
+Werbung in den Medien
+
+Präsentation
+
+8
+
+Wirtschaft und Recht - FRW
+
+Erstellung eines Werbekonzepts mit Kalkulation
+
+Schriftliche Arbeit
+
+7
+
+Geschichte – Deutsch –
+Wirtschaft und Recht
+
+Alltag früher und heute vergleichen
+
+Dokumentation
+
+3
+
+6. IDPA
+Die Einzelheiten zur IDPA werden in einem besonderen Reglement „Reglement interdisziplinäre Projektarbeit WMS“ festgelegt.
+Seite 293
+
+Lehrplan
+Wirtschaftsmittelschule 2015
+
+7. Note „Interdisziplinäres Arbeiten“ in der BM
+Die Note für das interdisziplinäre Arbeiten ergibt sich je zur Hälfte aus der Note für die Interdisziplinäre Projektarbeit und der Erfahrungsnote IDAF. (BMV Art. 24,
+Abs. 5). Die Erfahrungsnote IDAF wird aus dem Durschnitt der 6 Arbeiten auf eine halbe oder ganze Note gerundet. Die Note der IDPA wird ebenfalls auf eine
+halbe oder ganze Note gerundet.
+
+Seite 294
+
 423.123
 Anhang 13 * (Stand 1. August 2016)
 
@@ -210670,10 +242723,8 @@ Anhang 14a
 LEHRPLAN
 INFORMATIKMITTELSCHULE
 
-Lehrgang ab Eintritt Schuljahr 2015/16
-(Stand 1. August 2016)
-
 Anhang 14a zur Verordnung über die Mittelschule (Mittelschulverordnung) vom 3. Juni 2015 (SAR 423.123)
+Dieser Anhang gilt für diejenigen Schülerinnen und Schüler, die den Lehrgang im Schuljahr 2015/16 begonnen haben.
 
 423.123
 
@@ -233940,9 +265991,23326 @@ IDPA wird ebenfalls auf eine halbe oder ganze Note gerundet.
 
 Seite 210
 
+Anhang 14b
+
 423.123
 
-Anhang 15 * (Stand 1. August 2017)
+LEHRPLAN
+INFORMATIKMITTELSCHULE
+
+Aarau und Baden
+Version Dez. 2017
+
+Anhang 14b zur Verordnung über die Mittelschule (Mittelschulverordnung) vom 3. Juni 2015 (SAR 423.123)
+
+Inhaltsverzeichnis
+Grundsätzliches zur Informatikmittelschule........................................................................ 3
+
+Grundlagenfächer
+Deutsch ........................................................................................................................... 12
+Französisch ..................................................................................................................... 24
+Englisch .......................................................................................................................... 54
+Mathematik...................................................................................................................... 81
+
+Schwerpunktfächer
+Wirtschaft und Recht ....................................................................................................... 91
+Finanz- und Rechnungswesen ...................................................................................... 109
+
+Ergänzungsfächer
+Geschichte und Politik ................................................................................................... 127
+Technik und Umwelt ...................................................................................................... 137
+
+EFZ-Fach
+Informatik ist der Website der BBB IT-School Baden zu entnehmen.
+
+Übrige Fächer
+Spanisch ....................................................................................................................... 142
+Italienisch ...................................................................................................................... 152
+Sport Aarau ................................................................................................................... 183
+Sport Baden .................................................................................................................. 195
+IDAF / IDPA................................................................................................................... 207
+
+Seite 2
+
+Grundsätzliches zur Informatikmittelschule
+1. Allgemeines
+Vertiefte Kenntnisse in der Applikationsentwickung und kaufmännische
+Handlungskompetenzen gepaart mit einem hohen Anteil an Allgemeinbildung sind eine
+wichtige Grundlage für den Einstieg in eine erfolgreiche Berufstätigkeit. Die
+Informatikmittelschule bietet anerkannte Bildungsgänge auf der Sekundarstufe II an, die zu
+einem eidgenössischen Fähigkeitszeugnis als Informatiker Richtung Applikationsentwicklung
+und zu einer kaufmännischen Berufsmaturität führen.
+Die Bildung in beruflicher Praxis ist in den Schulunterricht an den Kantonsschulen und der
+Berufsfachschule BBB-IT-School Baden integriert und wird in ergänzenden betrieblichen
+Praxisaufenthalten vertieft. Ein möglichst direkter Bezug zur Arbeitswelt und zu
+Arbeitssituationen ist das Markenzeichen einer Informatikmittelschule. Innerhalb des
+schweizerischen Bildungssystems nimmt die Informatikmittelschule damit die Aufgaben einer
+Berufsfachschule, einer Institution für die Bildung in beruflicher Praxis und einer
+Berufsmaturitätsschule gleichzeitig wahr.
+Absolventinnen und Absolventen der Informatikmittelschule verfügen über einen eidgenössischen Berufsabschluss. Der zusätzlich mögliche Berufsmaturitätsausweis erlaubt ihnen
+den prüfungsfreien Zugang zu den Fachhochschulen. Je nach gewählter Richtung sind allenfalls zusätzliche Bedingungen zu erfüllen. Zudem stehen den Absolventinnen und Absolventen über den Weg der Passerelle Berufsmaturität auch universitäre Hochschulen
+offen.
+Die Informatikmittelschule schliesst an die obligatorische Schulzeit an und dauert im Kanton
+Aargau bis zum Erwerb des eidgenössischen Fähigkeitszeugnisses Informatiker/in Richtung
+Applikationsentwicklung und der Berufsmaturität vier Jahre (drei Jahre Vollzeitschule und
+anschliessend ein betrieblicher Praxisaufenthalt von einem Jahr). Dieser Bildungsgang
+zeichnet sich durch einen hohen Schulanteil und eine breite Allgemeinbildung aus.
+Die Verknüpfung von Kompetenzen aus einzelnen Fachgebieten ist ein wichtiger Bestandteil
+der Grundbildung an einer Informatikmittelschule. Interdisziplinäre Denk- und Arbeitsweisen
+werden innerhalb der einzelnen Fächer und in Kombination verschiedener Fächer eingeübt.
+Der Erwerb sozialer Kompetenzen, die Persönlichkeitsentwicklung und die Förderung der
+Teamfähigkeit sind weitere wichtige Bestandteile der Informatikmittelschule-Bildungsgänge.
+
+Seite 3
+
+2. Stellung der Informatikmittelschule im Bildungssystem
+Die Informatikmittelschulen sind vom Bund anerkannte EFZ- und Berufsmaturitätsschulen,
+die die Schülerinnen und Schüler auf eine berufliche Tätigkeit in einem IT-Unternehmen oder
+einer IT-Abteilung in der Verwaltung, Bank, Versicherung oder einem anderen Dienstleistungsbetrieb vorbereiten. Sie führen ausserdem mit der Berufsmaturität zur
+Fachhochschul¬reife.
+Neben dem Gymnasium, der Fachmittelschule, der Wirtschaftsmittelschule und der dualen
+Berufsbildung erfüllt die Informatikmittelschule eine wesentliche Aufgabe auf der
+Sekundarstufe II.
+
+Seite 4
+
+3. Profil der Informatikmittelschule
+Die Informatikmittelschule ist eine Vollzeitschule der Sekundarstufe II, die den Schülerinnen
+und Schülern das Basiswissen sowohl als Informatiker als auch als Kaufmann und – nach
+einem betrieblichen Praxisaufenthalt – die Fachhochschulreife vermittelt.
+Mit dem Eidg. Fähigkeitszeugnis Informatiker/in beziehungsweise mit der Berufsmatura
+verfügen die Absolventinnen und Absolventen der Informatikmittelschule über die
+Voraussetzungen, um
+
+
+
+die Welt der Arbeit mit ihren komplexen Prozessen zu erkennen, sich darin zu
+integrieren, darin anspruchsvolle berufliche, fachspezifische Tätigkeiten zu übernehmen
+und sich beruflich weiterzuentwickeln (Fachkompetenz) sowie
+ein Studium an einer Fachhochschule erfolgversprechend zu beginnen.
+
+Allgemein ermöglicht die Informatikmittelschule den Schülerinnen und Schülern
+
+
+sich als Individuen mit persönlichen Bedürfnissen und als Subjekte selbstständig im Leben entfalten zu können (Selbstkompetenz),
+
+
+
+über eine Bildung zu verfügen, die zur persönlichen Entfaltung und zur Fähigkeit beiträgt,
+im sozialen und kulturellen Umfeld aktiv zu bestehen, sich als aktive Mitglieder in eine
+demokratische, kulturell und sprachlich pluralistische Gemeinschaft zu integrieren und
+verantwortungsvoll zu handeln (Sozialkompetenz),
+
+
+
+über Denk- und Lernfähigkeiten zu verfügen, die einen auf Problemlösungen ausgerichteten, zugleich intuitiven und analytisch-vernetzten Zugang zur Wirklichkeit ermöglichen
+und die Bereitschaft zu lebenslangem Lernen fördern (Methodenkompetenz).
+
+4. Bildungsauftrag der Informatikmittelschule
+Aufgrund der obigen Ausführungen ergibt sich folgender Bildungsauftrag für die
+Informatikmittelschule im Aargau:
+Vermittlung einer fachspezifischen Ausbildung als Informatiker/in
+An der Informatikmittelschule werden fachliche Grundlagen und wesentliche Fachkenntnisse
+im Bereich der Informatik Richtung Applikationsentwicklung erworben. Es werden fachliche
+Fertigkeiten vermittelt und Haltungen gefördert, die für den beruflichen Erfolg und eine
+erfolgreiche Weiterbildung unabdingbar sind.
+Vermittlung einer vertieften
+kaufmännischen Bereich
+
+Allgemeinbildung,
+
+mit
+
+einem
+
+Fokus
+
+auf
+
+dem
+
+An der Informatikmittelschule wird grosser Wert auf die Vermittlung einer breiten, vertieften,
+praxisbezogenen Allgemeinbildung gelegt. Das Verständnis für fachspezifische
+Zusammenhänge soll geweckt werden und in vielfältiger Weise auch in anderen Fächern
+und Lernbereichen angewendet werden können. Es wird ein fächerübergreifendes
+Verständnis von Fragestellungen angestrebt, das der Komplexität unserer Zeit und ihrer
+Probleme gerecht wird.
+Weiter werden die Schülerinnen und Schüler angeleitet, sich Wissen selber anzueignen,
+damit sie im Hinblick auf ihre weitere Entwicklung über die notwendigen Vorgehensweisen
+verfügen.
+
+Seite 5
+
+Förderung der Persönlichkeitsentwicklung
+Die Persönlichkeit der Absolventinnen und Absolventen der Informatikmittelschule wird so
+gefördert, dass diese selbst entscheiden und verantwortlich handeln können. Zur Erreichung
+dieses Ziels ist die Vermittlung von ethischen Grundwerten wie z.B. der Toleranz ebenso
+wichtig wie das Verständnis der multikulturellen Aspekte unserer Gesellschaft, welche in der
+Zeit der Globalisierung eine besondere Bedeutung erhalten haben.
+Die Schülerinnen und Schüler sollen sich mit ihren Kenntnissen und Neigungen aktiv in die
+Lernprozesse einbringen und diese selber mitgestalten können, in Gruppen- und Projektarbeiten Verantwortung übernehmen lernen und Teamfähigkeit erwerben.
+Die Studierenden erkennen die Bedeutung einer angemessenen Kommunikation und erwerben die Fähigkeit, sich, zum Beispiel in Präsentationen, situationsgerecht auszudrücken.
+Die Informatikmittelschule bezieht die unterschiedlichen Lebenszusammenhänge und Biographien von jungen Frauen und Männern mit ein. Unterrichtsinhalte und Didaktik berücksichtigen das Verhältnis der Geschlechter und ihre unterschiedlichen Vorerfahrungen in angemessener Weise.
+Die Informatikmittelschule pflegt Unterrichtsformen, welche die Selbstständigkeit der
+Schülerinnen und Schüler entwickeln und diese so befähigen, sich lebenslang
+weiterzubilden.
+
+5. Rechtliche Grundlagen
+Die für die Informatikmittelschule IMS massgebenden Regelungen des Bundes im Bereich
+der beruflichen Grundbildung sind insbesondere:
+-
+
+die "Verordnung des SBFI über die berufliche Grundbildung Informatikerin/Informatiker
+mit eidgenössischem Fähigkeitszeugnis (EFZ)" vom 1. November 2013 (kurz: BiVo
+Informatikerin/Informatiker)
+
+-
+
+der "Bildungsplan zur Verordnung des SBFI über die berufliche Grundbildung für
+Informatikerin, Informatiker mit eidgenössischem Fähigkeitszeugnis (EFZ)
+Fachrichtung Applikationsentwicklung" vom 1. November 2013 (kurz: BiPla
+Applikationsentwicklung)
+
+Die totalrevidierte BiVo Informatikerin/Informatiker vom 1. November 2013 wurde auf den 1.
+Januar 2014 in Kraft gesetzt, dasselbe gilt für den BiPla Applikationsentwicklung. Die beiden
+Grundlagen hatten somit erstmals Gültigkeit für Informatikmittelschülerinnen und -schüler,
+die auf Schuljahr 2014/15 mit der Ausbildung begonnen haben.
+Im Bereich der Berufsmaturität ist insbesondere die "Verordnung über die eidgenössische
+Berufsmaturität" (BMV) vom 24. Juni 2009 massgebend. Eine weitere wichtige Grundlage
+bildet der "Rahmenlehrplan für die Berufsmaturität" vom 18. Dezember 2012, der durch das
+Staatssekretariat für Bildung, Forschung und Innovation (SBFI), gestützt auf Art. 12 Abs. 1
+der BMV, erlassen wurde. Dieser wurde gestützt auf Art. 12 Abs. 1 der BMV erlassen und
+gibt u.a. vor, in welcher Ausrichtung der BM welche Mindestlektionenzahl zu unterrichten ist.
+Subsidiär zum Bundesrecht werden in der Verordnung zur Informatikmittelschule (V IMS)
+kantonale Vorgaben zum Lehrgang im Kanton Aargau gemacht, zum Beispiel im Bereich der
+Promotion. Die vorliegenden Lehrpläne bilden gleichermassen nebst den Grundlagen des
+Seite 6
+
+Rahmenlehrplans BM (RLP) und des Bildungsplans (BiPla) angemessene Ergänzungen und
+Erweiterungen der zu erreichenden Kompetenzen ab.
+
+6. Lehrplan der Informatikmittelschule
+Die Lehrplangruppen, welche ab Februar 2015 die Fachlehrpläne erstellten, wurden von den
+Fachschaften der Alten Kantonsschule Aarau und der Kantonsschule Baden gemeinsam
+gebildet. Die Lehrpläne der zuführenden Schulen der Sekundarstufe I sowie die Anforderungen der Fachhochschule für Wirtschaft der FHNW wurden angemessen berücksichtigt.
+Der Lehrplan wird einlaufend eingeführt und gilt erstmals für jene Abteilungen, die im Schuljahr 2015/16 eine erste Klasse besuchen.
+Die Fachlehrpläne werden wie folgt gegliedert:
+
+
+Allgemeine Bildungsziele
+Die Bildungsziele sind auf die ganze Dauer der IMS angelegt und haben grundsätzlichen
+Charakter. Es sind Lernziele, welche die zentralen Anliegen und die Bedeutung des
+Faches festhalten.
+
+
+
+Überfachliche Kompetenzen
+Bei den überfachlichen Kompetenzen handelt es sich um allgemeine Fähigkeiten und
+persönliche Ressourcen der Lernenden, die ein erfolgreiches Lernen ermöglichen und
+die in einem fachspezifischen oder interdisziplinären Lernkontext wirksam werden.
+Die wichtigsten Kategorien überfachlicher Kompetenzen im Berufsmaturitätsunterricht
+sind:
+- reflexive Fähigkeiten
+- Sozialkompetenz
+- Sprachkompetenz
+- Arbeits- und Lernverhalten
+- Interessen
+- IKT-Kompetenzen (Umgang mit den Informations- und Kommunikationstechnologien)
+- praktische Fähigkeiten.
+
+Seite 7
+
+Für die Detailpläne wurde das folgende Raster vorgegeben:
+Semester
+
+Lekt
+
+Lerngebiete und
+Teilgebiete
+
+Fachliche
+Kompetenzen
+
+Unterrichtsinhalte /
+Konkretisierungen
+
+IDAF / POU /
+Hinweise /
+Empfehlungen
+
+Semester:
+
+Aufteilung der Kompetenzen und Inhalte auf die einzelnen Semester
+
+Lektionen:
+
+Angabe der ungefähr pro Lerngebiet oder fachlichen Kompetenzen einzusetzenden Anzahl Lektionen
+
+Fachl. Kompet.:
+
+Konkrete zu erwerbende Kompetenzen
+
+Inhalte/Konkret.:
+
+Konkretisierung der Kompetenzen mit klar definierten Inhalten
+
+IDAF/POU
+
+Angaben didaktisch-methodischer Natur und Bemerkungen zum Interdis-
+
+Hinweise:
+
+ziplinären und Problemorientierten Unterricht
+
+Die Detailpläne geben den allgemeinen Bildungszielen konkrete Form. Die Lerngebiete und
+fachlichen Kompetenzen wurden vom Rahmenlehrplan der Berufsmaturität übernommen.
+Sie wurden aber durch die Lehrplangruppen weiter angereichert, um den Anforderungen der
+Informatikmittelschule mit ihrem spezifischen Profil als Vollzeitschule gerecht zu werden. Die
+fachlichen Kompetenzen halten verbindlich fest, welche Kompetenzen vermittelt werden und
+stellen sicher, dass individueller Spielraum für die Lehrpersonen und Freiraum für
+selbstverantwortliches Lernen der Schülerinnen und Schüler besteht. Die Methodenfreiheit
+soll weiterhin gewährleistet bleiben.
+Die Angabe der Lektionen ist als blosse Rahmenempfehlung der einzusetzenden Anzahl
+Lektionen pro Lerngebiet zu verstehen. Ausgegangen wurde von netto (d.h. nach Abzug der
+Ferien, Spezialschulwochen, Praktika und Sprachaufenthalte) 37 Schulwochen in der ersten
+Klasse, 33 in der zweiten und 29 Schulwochen in der dritten Klasse. Inbegriffen sind also
+auch Ausfälle und Prüfungen sowie deren Besprechung.
+Eine Besonderheit ist im Fach Sport festzustellen: Dort ergibt sich durch die unterschiedlichen räumlichen Voraussetzungen eine nach Schulort differenzierte Ausgestaltung des
+Lehrplanes.
+Ergänzt wird der Lehrplan schliesslich durch die schulinternen Fachrichtlinien, die ganz in
+der Verantwortung der einzelnen Fachschaften liegen. Diese dienen unter anderem der Orientierung neuer Lehrkräfte und können laufend erweitert und verändert werden. Sie enthalten Angaben zu Lehrwerken und genauere Angaben zum Stoff. Die Fachrichtlinien werden
+von den Schulleitungen validiert und liegen in den Schulen zur Einsicht auf. Sie sind nicht
+Bestandteil des Lehrplans.
+Lehrplan Informatik Fachrichtung Applikationsentwicklung
+Für das EFZ-Fach Informatik Fachrichtung Applikationsentwicklung wurde der Lehrplan mit
+den entsprechenden Modulen gemäss dem Bildungsplan zur Verordnung des SBFI über die
+berufliche Grundbildung für Informatikerin, Informatiker mit eidgenössischem
+Fähigkeitszeugnis (EFZ) Fachrichtung Applikationsentwicklung im Jahr 2014 angepasst.
+Dieser Lehrplan war nicht Teil der Lehrplanarbeit im Rahmen der Reform 2015.
+Der Lehrplan des Fachs Informatik kann der Website der BBB IT School Baden entnommen
+werden.
+
+Seite 8
+
+7. Stundentafel Informatikmittelschule
+Ab Eintritt August 2015
+1. Klasse
+
+2. Klasse
+
+3. Klasse
+
+4
+
+3
+
+3
+
+3
+
+3
+
+3
+
+Englisch
+
+3
+
+3
+
+3
+
+Mathematik
+
+3
+
+2
+
+2
+
+Wirtschaft und Recht
+
+3
+
+3
+
+5
+
+Finanz- und Rechnungswesen
+
+3
+
+3
+
+3
+
+Geschichte und Politik
+
+2
+
+2
+
+Technik und Umwelt
+
+3
+
+Grundlagenfächer
+Deutsch
+Französisch bzw. Italienisch
+
+1)
+
+Schwerpunktfächer
+
+Ergänzungsfächer
+
+EFZ-Fach
+Informatik (Applikationsentwicklung)
+
+10
+
+15
+
+10
+
+2
+
+2
+
+2
+
+Übrige Fächer
+Sport
+IDPA
+Total obligatorische Lektionen
+
+1
+36
+
+36
+
+32
+
+3
+
+3
+
+3
+
+Freifächer
+FF Italienisch oder FF Spanisch
+Weitere Fächer nach Schulangebot
+1)
+
+Italienisch nur für Schülerinnen und Schüler ohne Vorkenntnisse in Französisch (z.B. anderssprachige Zugezogene).
+
+.
+
+Seite 9
+
+8. Jahresablauf an der Informatikmittelschule Aarau und Baden
+Informatikmittelschule Aarau
+
+Informatikmittelschule Baden
+
+Lehrplan
+Informatikmittelschule 2015
+
+Fach Deutsch
+1. Allgemeines
+
+Grundlagen
+
+- Verordnung über die eidgenössische Berufsmaturität (Berufsmaturitätsverordnung BMV) 2009
+- Rahmenlehrplan für die Berufsmaturität 2012
+- Verordnung SBFI, Informatikerin/Informatiker vom November 2013
+- Bildungsplan Informatikerin/Informatiker EFZ Fachrichtung Applikationsentwicklung vom November 2013
+1. Sem.
+
+Lektionenverteilung
+
+Schlussprüfung
+
+4
+
+2. Sem.
+
+4
+
+Schriftliche Prüfung: 150 Minuten
+Mündliche Prüfung: 15 Minuten
+
+3. Sem.
+
+3
+
+4. Sem.
+
+3
+
+Einbezug in Abschlusszertifikate
+
+5. Sem.
+
+6. Sem.
+
+3
+
+3
+
+BM und EFZ
+
+2. Allgemeine Bildungsziele
+Der Unterricht in der ersten Landessprache verhilft den Lernenden zu einer sicheren Beherrschung der Sprache, damit sie sich beruflich und ausserberuflich
+sowie in der wissenschaftlichen Welt zurechtfinden. Der überlegte und versierte Gebrauch der Sprache einerseits und die intensive Auseinandersetzung mit ihren
+Normen und Möglichkeiten, ihrer Wirkungsweise, ihren medialen Erscheinungen und künstlerischen Ausdrucksformen andererseits fördern
+Verantwortungsbewusstsein, kritisches Denken sowie selbstständiges Handeln und unterstützen generell die Entfaltung der Persönlichkeit.
+Diese übergeordneten Ziele werden in den drei Lerngebieten «Mündliche Kommunikation», «Schriftliche Kommunikation» und «Literatur und Medien» umgesetzt.
+Die Lerngebiete durchdringen sich im Unterricht und bilden einen Kontext, in dem sich unsere Gesellschaft spiegelt.
+
+Insbesondere werden die Fähigkeiten gefördert, sich korrekt und angemessen auszudrücken und andere zu verstehen (kommunikative
+Kompetenz), mit sprachlichen Mitteln die Welt zu erschliessen sowie sprachgebundenes Denken zu entwickeln und zu systematisieren
+(sprachbezogene Denkkompetenz) und schliesslich eine sprachlich-kulturelle Identität weiterzuentwickeln (kulturelle Kompetenz).
+3. Überfachliche Kompetenzen
+Die Lernenden werden in den folgenden überfachlichen Kompetenzen besonders gefördert:
+
+
+
+
+
+Reflexive Fähigkeiten: kritisch und differenziert denken; eigene Gedanken präzis und strukturiert formulieren; das Wesentliche einer Botschaft erfassen;
+Handlungsmotive in einem grösseren Zusammenhang verstehen; eigene Urteilsfähigkeit entwickeln; eine kritische Haltung zu einem Text und zu anderen
+medialen Erzeugnissen gewinnen
+Sozialkompetenz: eigene Ansichten formulieren; anderen zuhören; sich in den Standpunkt des anderen versetzen; respektvoll kommunizieren;
+ergebnisorientiert zusammenarbeiten
+Arbeits- und Lernverhalten: Bewusstsein für die vertiefte Auseinandersetzung mit Fragestellungen (z.B. wissenschaftlichen, politischen, persönlichen etc.)
+entwickeln; schriftliche Dokumente als wissenschaftliche Quelle für die Recherche einsetzen; mit Quellen und Quellennachweisen korrekt umgehen;
+Bibliotheken als Quelle für die Recherche nutzen; individuelle Arbeiten und Gruppenarbeiten planen und ausführen
+Interessen: Interesse an Zeitfragen, an Kunst und Kultur sowie kulturelle Offenheit entwickeln
+Seite 12
+
+Lehrplan
+Informatikmittelschule 2015
+
+
+Umgang mit Informations- und Kommunikationstechnologien (IKT-Kompetenzen): elektronische Hilfsmittel bei der Recherche, Dokumentation und
+Präsentation von Fachinhalten einsetzen
+
+4. Lerngebiete und fachliche Kompetenzen
+
+Sem.
+
+Richtwerte
+Lektionen
+
+Lerngebiete und
+Teilgebiete
+
+1.
+
+25
+
+1. Mündliche
+Kommunikation
+
+Die Lernenden können
+
+1.1 Sprechen und
+Hören
+
+
+
+10
+
+Fachliche Kompetenzen
+
+
+
+
+1.
+
+Unterrichtsinhalte /
+Konkretisierungen
+
+Wirksames Präsentieren
+(IDPA)
+Kommunikationskompetenz
+Schulung der Wahrnehmung
+
+sich flüssig und angemessen in
+Standarddeutsch ausdrücken
+Redebeiträge differenziert verstehen und das
+Wesentliche erfassen
+aufmerksam, wohlwollend und kritisch zuhören
+
+10
+
+1.2 Vorträge, Gesprächsbeiträge und
+weitere strukturierte
+Kommunikationssituationen
+
+
+
+verschiedene Formen der Präsentation
+anwenden
+
+
+
+z.B. informierender
+Kurzvortrag,
+argumentierender
+Thesenvortrag,
+visualisierende Präsentation
+
+5
+
+1.3
+Kommunikationstheorie
+
+
+
+ich-, sach- und adressatenbezogene Ebenen
+des Sprechens und Schreibens unterscheiden
+
+
+
+ein kommunikationstheoretisches Modell, z.B.
+Bühlersches Organonmodell
+
+2. Schriftliche
+Kommunikation
+
+Die Lernenden können
+
+2.1 Lesen und
+Schreiben
+
+
+
+
+30
+25
+
+
+
+
+IDAF / POU / Hinweise /
+Empfehlungen
+
+Präsentationswerkzeuge
+Auftritts- und
+Präsentationskompetenz
+
+Lesetechniken und -strategien gezielt einsetzen
+grundlegende Regeln der Rechtschreibung und
+Grammatik korrekt anwenden sowie auf ein
+Repertoire an grammatikalischen Begriffen
+zurückgreifen
+Schreiben als strukturierten Prozess gestalten
+für das Schreiben relevante Schreibtechniken
+einsetzen
+
+Seite 13
+
+Lehrplan
+Informatikmittelschule 2015
+5
+
+1.
+
+25
+16
+
+2.2 Textanalyse und
+Textproduktion
+
+
+
+3. Literatur und
+Medien
+
+Die Lernenden können
+
+3.1 Verständnis von
+literarischen Werken
+
+
+
+
+
+
+
+
+Gebrauchstexte / Sachtexte verstehen und von
+literarischen Texten unterscheiden
+sich in einer Auswahl von schriftlichen
+Textsorten angemessen und korrekt
+ausdrücken
+
+eigene Eindrücke, Reaktionen und
+Beobachtungen zu einer Lektüre ausarbeiten
+und wiedergeben
+literarische Werke im Klassenverband
+erschliessen
+literarische Gattungen unterscheiden sowie
+eine Auswahl an grundlegenden literarischen
+Fachbegriffen für die Analyse von epischen
+Texten verwenden
+
+3
+
+3.2 Methoden der
+Analyse und
+Interpretation
+
+
+
+grundlegende Interpretationsverfahren
+unterscheiden und anwenden
+
+3
+
+3.3 Kultur- und
+Literaturgeschichte
+
+
+
+unterschiedliche (z.B. historische oder soziale)
+Dimensionen von Texten erkennen
+
+3
+
+3.4 Medien
+
+
+
+eigene Eindrücke, Reaktionen und
+Beobachtungen zu verschiedenen
+Medienprodukten formulieren
+
+
+
+z. B. Mitschrift, Protokoll,
+Zusammenfassung,
+Inhaltsangabe, Stellungnahme
+
+
+
+z.B. Erzählperspektive
+
+
+
+z.B. textimmanente und
+textübergreifende Verfahren
+Porträts von Autoren /
+Epochen / Orten (z.B. mit
+Fach Geschichte /
+Geografie)
+
+Seite 14
+
+Lehrplan
+Informatikmittelschule 2015
+
+Sem.
+
+Richtwerte
+Lektionen
+
+Lerngebiete und
+Teilgebiete
+
+2.
+
+20
+
+1. Mündliche
+Kommunikation
+
+Die Lernenden können
+
+1.1 Sprechen und
+Hören
+
+
+
+
+7
+
+Fachliche Kompetenzen
+
+
+
+
+
+Diskussionen moderieren
+Informationen themenbezogen beschaffen und
+verarbeiten sowie die Quellen wissenschaftlich
+korrekt verwenden
+
+1.3
+Kommunikationstheorie
+
+
+
+mündliche Kommunikation in einem Modell
+beschreiben
+
+2. Schriftliche
+Kommunikation
+
+Die Lernenden können
+
+4
+
+2.1 Lesen und
+Schreiben
+
+
+
+Wörterbücher, Lexika, Informationskanäle und
+verschiedene Schreibmedien nutzen
+
+20
+
+2.2 Textanalyse und
+Textproduktion
+
+
+
+grundlegende Regeln in den Bereichen Syntax
+und Zeichensetzung korrekt anwenden
+zu altersgerechten Themen Pro- und KontraArgumente entwickeln und gewichten
+Kriterien für fiktionales Schreiben anwenden
+
+5
+
+2.
+
+24
+
+
+
+
+2.
+
+24
+12
+
+3. Literatur und
+Medien
+
+Die Lernenden können
+
+3.1 Verständnis von
+literarischen Werken
+
+
+
+IDAF / POU / Hinweise /
+Empfehlungen
+
+Wirksames Präsentieren
+(V&V, SA)
+
+in ausgewählten Situationen frei sprechen
+verbale und nonverbale Kommunikation
+bewusst einsetzen
+Diskussionen problemorientiert führen und das
+Gespräch weiterbringen
+
+1.2 Vorträge,
+Gesprächsbeiträge und
+weitere strukturierte
+Kommunikationssituationen
+
+8
+
+Unterrichtsinhalte /
+Konkretisierungen
+
+Recherche (V&V, SA, IDPA)
+
+
+
+z.B. von Friedemann Schulz v.
+Thun oder Paul Watzlawick
+
+Recherche (SA), Handbuch
+Projekte S. 8ff.)
+
+
+
+z.B. Figuren entwickeln,
+Spannung aufbauen,
+Erzählperspektiven bewusst
+wählen
+
+literarische Gattungen anhand ausgewählter
+literarischer Werke charakterisieren sowie
+grundlegende literarische Fachbegriffe für die
+Analyse von lyrischen und dramatischen
+Texten verwenden
+Seite 15
+
+Lehrplan
+Informatikmittelschule 2015
+3
+
+3.2 Methoden der
+Analyse und
+Interpretation
+
+
+
+Interpretationsverfahren an komplexeren
+Texten anwenden
+
+3
+
+3.3 Kultur- und
+Literaturgeschichte
+
+
+
+Texte als Dokumente verstehen, die in einem
+kulturellen, gesellschaftlichen und politischen
+Kontext stehen
+
+6
+
+3.4 Medien
+
+
+
+sich in der Medienlandschaft orientieren
+
+
+
+Produktionsbedingungen,
+Sprache, politische Tendenz
+gewisser journalistischer
+Textsorten erkennen
+
+Seite 16
+
+Lehrplan
+Informatikmittelschule 2015
+
+Sem.
+
+Richtwerte
+Lektionen
+
+Lerngebiete und
+Teilgebiete
+
+3.
+
+20
+
+1. Mündliche
+Kommunikation
+
+Die Lernenden können
+
+1.1 Sprechen und
+Hören
+
+
+
+10
+
+Fachliche Kompetenzen
+
+
+
+3.
+
+z.B. Debatten
+
+Wirksames Präsentieren
+(IDPA, Handbuch Projekte)
+Interdisziplinäre Debatte
+
+rhetorische Mittel der Rede beschreiben und
+einsetzen
+gehaltvolle Feedbacks zu Vortragsleistungen
+geben
+
+
+
+Einführung in die Rhetorik,
+z.B. mit (Kurz-)Vorträgen
+
+Historische Reden
+(Geschichte und Politik)
+
+2. Schriftliche
+Kommunikation
+
+Die Lernenden können
+
+2.1 Lesen und
+Schreiben
+
+
+
+2.2 Textanalyse und
+Textproduktion
+
+
+
+
+3. Literatur und
+Medien
+
+Die Lernenden können
+
+8
+
+3.1 Verständnis von
+literarischen Werken
+
+
+
+literarische Werke als Ausgangspunkt für die
+Auseinandersetzung mit dem Ich und der
+Gesellschaft verstehen
+
+2
+
+3.2 Methoden der
+Analyse und
+Interpretation
+
+
+
+wesentliche Inhalte, thematische Schwerpunkte
+und Absichten erkennen und in Bezug auf das
+Textganze erschliessen und interpretieren
+
+20
+8
+
+12
+
+3.
+
+
+
+
+
+20
+
+
+
+
+
+IDAF / POU / Hinweise /
+Empfehlungen
+
+eigene Standpunkte, Ansichten und Ideen
+verständlich und adressatengerecht formulieren
+und begründen
+Äusserungen von anderen in ihrer Wirkung
+beschreiben und beurteilen
+
+1.2 Vorträge,
+Gesprächsbeiträge und
+weitere strukturierte
+Kommunikationssituationen
+
+10
+
+Unterrichtsinhalte /
+Konkretisierungen
+
+Handbuch Projekte
+(Informationen beurteilen
+und strukturieren)
+
+schriftliche Texte differenziert verstehen und
+das Wesentliche erfassen
+stilistische Varianten in ihrer Wirkung
+unterscheiden
+textsortenorientiert schreiben
+eigene und fremde Texte kriteriengeleitet
+überarbeiten
+
+
+
+z.B. Erörterung, Interview,
+Porträt, Leserbrief, kreative
+Texte
+
+Themenreihe (z.B. soziale
+Gerechtigkeit, Migration,
+Gender, Arbeit,
+Industrialisierung etc.)
+
+Seite 17
+
+Lehrplan
+Informatikmittelschule 2015
+8
+
+3.3 Kultur- und
+Literaturgeschichte
+
+
+
+mindestens eine literarische Epoche in ihrer
+literaturgeschichtlichen Dimension erfassen
+
+2
+
+3.4 Medien
+
+
+
+die wichtigsten traditionellen und neuen Medien
+in ihren Besonderheiten unterscheiden und
+Wirkung und Gebrauch einer kleinen Auswahl
+reflektieren
+
+Porträts von Autoren /
+Epochen / Orten (z.B. mit
+Fach Geschichte /
+Geografie)
+
+Seite 18
+
+Lehrplan
+Informatikmittelschule 2015
+
+Sem.
+
+Richtwerte
+Lektionen
+
+Lerngebiete und
+Teilgebiete
+
+4.
+
+5
+
+1. Mündliche
+Kommunikation
+
+Die Lernenden können
+
+1
+
+1.1 Sprechen und
+Hören
+
+
+
+eigene Standpunkte, Ansichten und Ideen auf
+das Wesentliche fokussiert und wirkungsvoll
+formulieren und begründen
+
+4
+
+1.2 Vorträge, Gesprächsbeiträge und
+weitere strukturierte
+Kommunikationssituationen
+
+
+
+eine strukturierte Kommunikationssituation
+gezielt planen und umsetzen
+
+2. Schriftliche
+Kommunikation
+
+Die Lernenden können
+
+2.1 Lesen und
+Schreiben
+
+
+
+9
+
+2.2 Textanalyse und
+Textproduktion
+
+
+
+eigene Standpunkte, Ansichten und Ideen klar
+und adressatengerecht formulieren und
+begründen
+
+2
+
+2.3
+Kommunikationstheorie
+
+
+
+Kommunikationsstrategien und
+Kommunikationsverhalten verstehen
+
+3. Literatur und
+Medien
+
+Die Lernenden können
+
+3.1 Verständnis von
+literarischen Werken
+
+
+
+4.
+
+20
+9
+
+4.
+
+20
+8
+
+Fachliche Kompetenzen
+
+
+
+
+
+eine Auswahl unterschiedlicher Texte
+verstehen und textsortengerecht verfassen
+die geläufigsten sprachlichen, stilistischen und
+rhetorischen Mittel erfassen und gezielt
+einsetzen
+
+Unterrichtsinhalte /
+Konkretisierungen
+
+IDAF / POU / Hinweise /
+Empfehlungen
+
+Wirksames Präsentieren
+(V&V, SA)
+
+
+z.B. Gruppenarbeit, Interview,
+Vorstellungsgespräch,
+Gesprächsführung
+
+
+
+z.B. journalistische Texte,
+Erörterung, Satire
+
+
+
+z.B. Manipulation in Werbung
+oder Politik, Informieren und
+Kommentieren in der
+Mediensprache
+
+Reportage
+Zeitungsprojekte
+
+Literatur als Konstrukt mit bestimmter Wirkung
+erfahren
+ein begründetes Werturteil über einen
+literarischen Text abgeben
+
+Seite 19
+
+Lehrplan
+Informatikmittelschule 2015
+2
+
+3.2 Methoden der
+Analyse und
+Interpretation
+
+
+
+eine Auswahl an Methoden der Analyse und
+Interpretation verstehen und anwenden
+
+8
+
+3.3 Kultur- und
+Literaturgeschichte
+
+
+
+mindestens eine weitere literarische Epochen
+exemplarisch in ihrer literaturgeschichtlichen
+Dimension erfassen
+
+2
+
+3.4 Medien
+
+
+
+eigene und gesellschaftliche
+Mediengewohnheiten erkennen und reflektieren
+
+
+
+z.B. erzähltheoretischer,
+persönlicher, psychologischer,
+historischer oder
+gesellschaftlicher Zugang
+
+z.B. Analyse wirtschaftlicher
+/ gesellschaftlicher /
+ökologischer Aspekte und
+Auswirkungen der
+veränderten
+Mediengewohnheiten
+(„liken“, Datenschutz,
+„alternative Fakten“, …)
+
+Seite 20
+
+Lehrplan
+Informatikmittelschule 2015
+
+Sem.
+
+Richtwerte
+Lektionen
+
+Lerngebiete und
+Teilgebiete
+
+5.
+
+3
+
+1. Mündliche
+Kommunikation
+
+Die Lernenden können
+
+2
+
+1.1 Sprechen und
+Hören
+
+
+
+sich grammatikalisch korrekt, situationsgerecht
+und mit differenziertem Wortschatz in der
+Standardsprache ausdrücken
+
+1
+
+1.2 Vorträge,
+Gesprächsbeiträge und
+weitere strukturierte
+Kommunikationssituationen
+
+
+
+eigene und fremde Vorträge kriteriengeleitet
+und begründet beurteilen
+
+2. Schriftliche
+Kommunikation
+
+Die Lernenden können
+
+6
+
+2.1 Lesen und
+Schreiben
+
+
+
+komplexe Sachtexte verstehen,
+zusammenfassen und kommentieren
+
+
+
+z.B. Hintergrundberichterstattung, historische oder
+sozialwissenschaftliche
+Fachtexte
+
+12
+
+2.2 Textanalyse und
+Textproduktion
+
+
+
+Fertigkeiten im erörternden Schreiben gezielt
+vertiefen
+Formen des fiktionalen Schreibens
+themenbezogen und wirkungsvoll einsetzen
+komplexere Texte planen, umsetzen und
+überarbeiten
+
+
+
+z. B. textgebundene
+Erörterung, innerer Monolog,
+Figurenrede, Dialog
+
+5.
+
+20
+
+Fachliche Kompetenzen
+
+
+
+
+2
+
+5.
+
+25
+11
+
+2.3
+Kommunikationstheorie
+
+
+
+3. Literatur und
+Medien
+
+Die Lernenden können
+
+3.1 Verständnis von
+literarischen Werken
+
+
+
+Unterrichtsinhalte /
+Konkretisierungen
+
+IDAF / POU / Hinweise /
+Empfehlungen
+
+Interdisziplinäre
+Vortragsreihe
+
+Verfassen von SA V&V,
+IDPA)
+
+Texte im gesellschaftlichen Umfeld verorten,
+beschreiben und verstehen
+
+literarische Werke selbstständig oder in
+Gruppen erschliessen sowie im literarischen,
+gesellschaftlichen und kulturgeschichtlichen
+Umfeld einbetten und ihre Relevanz erkennen
+
+Seite 21
+
+Lehrplan
+Informatikmittelschule 2015
+3
+
+3.2 Methoden der
+Analyse und
+Interpretation
+
+
+
+mit zentralen literarischen Fachbegriffen
+umgehen
+
+
+
+z.B. Epik, Drama, Lyrik, Motiv,
+Metapher, innerer Monolog,
+Dialog, Vers und Reim, Akt
+und Szene, Erzählperspektive,
+Sprachebene, Ironie
+
+11
+
+3.3 Kultur- und
+Literaturgeschichte
+
+
+
+ausgewählte Texte exemplarisch in ihrem
+kulturellen, gesellschaftlichen und politischen
+Hintergrund verstehen und einordnen
+
+
+
+z. B. Mythen der Antike;
+Heldenepen des Mittelalters;
+philosophische Texte der
+Aufklärung; Balladen der
+Klassik; Beispiele zur
+Vorkriegs-, Nachkriegs- und
+neuesten Literatur
+
+Bezüge zu Malerei, Musik,
+Architektur, …
+
+Seite 22
+
+Lehrplan
+Informatikmittelschule 2015
+
+Sem.
+
+Richtwerte
+Lektionen
+
+Lerngebiete und
+Teilgebiete
+
+6.
+
+5
+
+1. Mündliche
+Kommunikation
+
+Die Lernenden können
+
+1
+
+1.1 Sprechen und
+Hören
+
+
+
+eigenes und fremdes Sprechverhalten
+reflektieren
+
+4
+
+1.2 Vorträge,
+Gesprächsbeiträge und
+weitere strukturierte
+Komm.situationen
+
+
+
+ein (Prüfungs)gespräch kompetent und
+fachsprachlich adäquat gestalten
+
+2. Schriftliche
+Kommunikation
+
+Die Lernenden können
+
+4
+
+2.1 Lesen und
+Schreiben
+
+
+
+eigene Lese- und Schreibprozesse bewusst
+planen, gestalten, reflektieren und verbessern
+
+4
+
+2.2 Textanalyse und
+Textproduktion
+
+
+
+freiere Erörterungsformen umsetzen
+
+3. Literatur und
+Medien
+
+Die Lernenden können
+
+3.1 Verständnis von
+literarischen Werken
+
+
+
+2
+
+3.2 Methoden der
+Analyse und
+Interpretation
+
+
+
+formale und inhaltliche Aspekte in Bezug auf
+das Textganze erschliessen und interpretieren
+
+8
+
+3.3 Kultur- und
+Literaturgeschichte
+
+
+
+eine begrenzte Auswahl relevanter
+literaturgeschichtlicher Epochen von der
+Aufklärung bis zur Gegenwart überblicken und
+charakterisieren
+
+2
+
+3.4 Medien
+
+
+
+Medienprodukte unter Beachtung manipulativer
+und ideologischer Tendenzen kritisch einordnen
+
+6.
+
+6.
+
+8
+
+20
+8
+
+Fachliche Kompetenzen
+
+
+
+Unterrichtsinhalte /
+Konkretisierungen
+
+
+
+IDAF / POU / Hinweise /
+Empfehlungen
+
+z. B. Kolumne, Leitartikel,
+Kommentar
+
+Architektur, Malerei, Musik,
+Kunst, Kultur, Literatur der
+Fremdsprachen (Englisch,
+Französisch), Philosophie
+
+intertextuelle und interdisziplinäre Bezüge
+herstellen
+ausgehend von der Begegnung mit literarischen
+Texten eigene Positionen und Werte entwickeln
+und diese im persönlichen und
+gesellschaftlichen Umfeld einbringen
+
+
+z. B. Gattungen, Motive,
+sprachlich-stilistische
+Eigenheiten oder thematische
+Schwerpunkte
+Architektur, Malerei, Musik
+(Schwerpunktfach
+Gestaltung, Kunst, Kultur),
+Literatur der Fremdsprachen
+(Englisch, Französisch)
+
+Seite 23
+
+Lehrplan
+Informatikmittelschule 2015
+
+Fach Französisch
+1. Allgemeines
+
+Grundlagen
+
+Lektionenverteilung
+
+Schlussprüfung
+
+-
+
+Verordnung über die eidgenössische Berufsmaturität (Berufsmaturitätsverordnung BMV) 2009
+Rahmenlehrplan für die Berufsmaturität 2012
+Verordnung SBFI über die berufliche Grundbildung Informatikerin/Informatiker vom 1. November 2013
+Bildungsplan Informatikerin, Informatiker mit eidgenössischem Fähigkeitszeugnis (EFZ) Fachrichtung Applikationsentwicklung
+vom 1. 11 2013 (BiPla Applikationsentwicklung)
+1. Sem.
+3
+
+2. Sem.
+3
+
+3. Sem.
+3
+
+4. Sem.
+3
+
+ENTWEDER DELF B2 ODER
+Interne Schlussprüfung auf Niveau
+B2, die alle vier Sprachkompetenzen
+Einbezug in Abschlusszertifikate
+(Hörverstehen, Leseverstehen,
+Sprechen, Schreiben) umfasst
+(vgl. Änderungen Artikel 23 BMV
+gültig ab 1. August 2016)
+
+5. Sem.
+3
+
+6. Sem.
+3
+
+BM und EFZ
+
+2. Allgemeine Bildungsziele
+Fremdsprachen sind in der mehrsprachigen Schweiz und in einer globalisierten Welt eine unerlässliche Voraussetzung für die Pflege zwischenmenschlicher
+Beziehungen und für eine erfolgreiche berufliche Tätigkeit im In- und Ausland. Sie sichern die Studierfähigkeit, motivieren zum selbstverantwortlichen und
+lebenslangen Lernen und bilden die Persönlichkeit, indem andere Kulturen erschlossen sowie Gemeinsamkeiten und Unterschiede zur eigenen kulturellen
+Herkunft entdeckt werden. Der Unterricht in der zweiten Landessprache leistet überdies einen wichtigen Beitrag zur Stärkung der nationalen Kohäsion.
+Die Lerngebiete und fachlichen Kompetenzen werden hauptsächlich durch interaktives Sprachhandeln vermittelt und gefestigt. Die Lernenden erweitern das
+sprachliche Repertoire und entwickeln Kommunikationsstrategien in unterschiedlichen Lernsituationen sowie in Verbindung mit anderen Fächern. Der
+Kompetenzaufbau wird auf Schulebene weiter unterstützt durch zweisprachigen Unterricht, Immersionsprojekte, Aufenthalte in anderen Sprachgebieten und
+Austausch von Lernenden.
+Im Fremdsprachenunterricht gilt der Grundsatz der integrierten Kompetenzen. Die Unterrichtseinheiten zeichnen sich dadurch aus, dass sich die Lerngebiete
+gegenseitig durchdringen und dass mehrere Kompetenzen ineinander greifen (z.B. ein Thema wird im Unterrichtsgespräch oder mittels eines Hörtexts eingeführt,
+anschliessend wird dazu ein Text gelesen und sein kultureller Hintergrund erschlossen; zum Abschluss beantworten die Lernenden schriftlich vorgegebene
+Verständnisfragen). Im gesamten Kompetenzerwerb wie auch in der Auseinandersetzung mit kulturellen Themen werden sprachliche Lernstrategien eingeübt.
+Eines der Lerngebiete ist der interkulturellen Verständigung und der Kultur gewidmet, wobei neben Literatur und anderen Künsten auch Wissenschaft, Technik,
+Wirtschaft und Politik in ihren kulturell bedeutsamen Aspekten betrachtet werden.
+
+Seite 24
+
+Lehrplan
+Informatikmittelschule 2015
+Als Bezugsrahmen für den Unterricht im Bereich der vier Grundfertigkeiten (Hörverstehen, Lesen, Sprechen, Schreiben) dient der Gemeinsame Europäische
+Referenzrahmen für Sprachen (GER). Das jeweils zu erreichende Niveau nach GER wird im Teil «Lerngebiete und fachliche Kompetenzen» in
+zusammengefasster Form angegeben. Dies erleichtert es den Lehrkräften, sich beim Erarbeiten der Fachlehrpläne ebenfalls auf die Deskriptoren des GER und
+des Europäischen Sprachenportfolios (ESP) abzustützen. Am Ende des Berufsmaturitätsunterrichts verfügen die Lernenden über Mindestkompetenzen im
+Bereich des Niveaus B2 (Lerngebiete und fachliche Kompetenzen, Gruppe 2). Die Deskriptoren vom ersten bis vierten Semester entsprechen dem Niveau B1
+nach GER, diejenigen vom fünften und sechsten Semester dem Niveau B2.
+
+3. Überfachliche Kompetenzen
+Die Lernenden werden in den folgenden überfachlichen Kompetenzen besonders gefördert:
+
+
+
+
+
+
+
+Reflexive Fähigkeiten: die eigenen Sprachkenntnisse einschätzen, dazu Bilanz ziehen und Lernschritte planen
+Sozialkompetenz: mit Meinungen anderer sowie mit Widerständen und Konflikten konstruktiv umgehen
+Sprachkompetenz: Interpretations-, Kommunikations- und Präsentationsstrategien einsetzen; Sprache als grundlegendes Medium von Kommunikation,
+Welterschliessung und Identitätsbildung verstehen
+Interkulturelle Kompetenz: den eigenen kulturellen Hintergrund kennen, Offenheit gegenüber anderen Kulturen entwickeln und sich im Dialog der
+Kulturen einbringen; gesellschaftliche Entwicklungen in Gegenwart und Geschichte wahrnehmen und vergleichen
+Arbeits- und Lernverhalten: effiziente Lern- und Arbeitsstrategien entwickeln sowie diese selbstständig und kooperativ anwenden und auswerten
+Umgang mit Informations- und Kommunikationstechnologien (IKT-Kompetenzen): IKT zur Informationsgewinnung und -vermittlung selbstständig und
+bewusst einsetzen (Recherchen, Textverarbeitung, Präsentationen); Onlinehilfen wie Wörterbücher und Lernprogramme für selbstständiges Lernen
+nutzen; webbasierte Plattformen zur Kommunikation und Publikation im persönlichen und fachlichen Bereich verwenden
+
+Seite 25
+
+Lehrplan
+Informatikmittelschule 2015
+
+4. Lerngebiete und fachliche Kompetenzen
+
+Sem.
+
+Richtwerte
+Lektionen
+
+1.
+
+Lerngebiete und
+Teilgebiete
+
+Fachliche Kompetenzen
+
+13
+
+1. Rezeption
+
+Die Lernenden können
+
+7
+
+1.1. Hörverstehen und
+Seh-/ Hörverstehen
+
+
+
+
+6
+
+1.2. Leseverstehen
+
+
+
+
+1.
+
+in überblickbaren Sachinformationen über alltagsoder berufsbezogene Themen die Hauptaussagen
+und Einzelinformationen erkennen
+Reden oder Gespräche vorwiegend aus dem
+eigenen Fachgebiet verstehen, wenn deutlich und
+in der Standardsprache gesprochen wird
+
+Niveau A2/B1
+ Hör- und Sehtexte aus
+Schulbüchern, einfache
+Radio- und
+Fernsehnachrichten, Lieder,
+Gebrauchsanweisungen,
+Durchsagen, Wetterbericht,
+Telefonate, etc.
+ Repetition der Zahlen
+ Hörstrategien
+
+vertraute Texte nach gewünschten Informationen
+durchsuchen, um eine bestimmte Aufgabe zu lösen
+ein zweisprachiges Wörterbuch (auch online) zu Hilfe
+nehmen
+
+Niveau A2/B1
+ Schulbuchtexte zu
+verschiedenen Lebens- und
+Berufsbereichen
+ private Korrespondenz: Datum
+/ Ereignisse, Gefühle und
+Wünsche / Grussformeln
+ Statistiken: Zahlen, Brüche,
+Prozentsätze
+ vereinfachte literarische Texte
+ Bilder lesen: Bildbeschreibung
+
+17
+
+2. Mündliche Produktion
+und Interaktion
+
+Die Lernenden können
+
+7
+
+2.1. Mündliche Produktion
+
+
+
+
+
+Unterrichtsinhalte /
+Konkretisierungen
+
+eine gut verständliche Aussprache pflegen und die
+wichtigsten phonetischen Regeln richtig anwenden
+mit dem zur Verfügung stehenden Wortschatz in
+Alltagssituationen leicht zögernd oder mithilfe von
+Umschreibungen zurechtkommen
+Themen aus ihren Interessen- bzw. beruflichen
+Spezialgebieten zusammenhängend präsentieren
+und Nachfragen beantworten
+
+IDAF / POU / Hinweise /
+Empfehlungen
+
+Niveau A2/B1
+
+Berichte über Erfahrungen
+und Ereignisse
+
+kürzere Vorträge zu
+persönlichen
+Erfahrungsbereichen (z.B.
+Selbstporträts)
+
+Seite 26
+
+Lehrplan
+Informatikmittelschule 2015
+7
+
+2.2. Mündliche Interaktion
+
+
+
+
+
+
+
+
+
+
+1.
+
+ein breites Spektrum einfacher sprachlicher Mittel
+(Wortschatz, Redewendungen,
+Grammatikstrukturen) so flexibel und korrekt
+einsetzen, dass sich die Lernenden ohne allzu
+störende Pausen der Situation und dem Gegenüber
+angepasst ausdrücken
+an Gesprächen und beruflichen Besprechungen über
+vertraute Themen teilnehmen, persönliche
+Meinungen ausdrücken und Informationen
+austauschen
+zielorientiert kooperieren, an
+Dienstleistungsgesprächen (Begriff gemäss GER)
+teilnehmen und dabei die eigene Meinung und
+Reaktion begründen und erklären
+Interviews führen, indem sie detailliertere
+Informationen einholen und Aussagen
+zusammenfassen
+auch weniger routinemässige Situationen mündlich
+bewältigen (z.B. erklären, wenn etwas problematisch
+ist, oder sich beschweren)
+
+Niveau A2/B1
+
+Simulation von
+Telefongesprächen,
+Rollenspiele, Interviews
+
+einfache Ausdrücke der
+Meinungsäusserung
+
+wichtige Aussagen zu Themen von persönlichem
+oder aktuellem Interesse (z.B. den Wetterbericht
+oder technische Anweisungen) anderen Personen, je
+nach Situation, in der eigenen oder der Zielsprache
+mit einfachen Formulierungen oder mithilfe von
+Umschreibungen, erklärend weitergeben
+
+
+
+3
+
+2.3. Sprachmittlung/
+Mediation (Begriff gemäss
+GER): mündlich aus der
+eigenen oder der
+Zielsprache
+
+
+
+13
+
+3. Schriftliche Produktion
+und Interaktion
+
+Die Lernenden können
+
+7
+
+3.1. Schriftliche Produktion
+
+
+
+
+
+4
+
+3.2. Schriftliche Interaktion
+
+
+
+
+die Regeln der Rechtschreibung, der Grammatik und
+der Textgestaltung so anwenden, dass die Texte
+verständlich sind
+zu vertrauten Themen einfache,
+zusammenhängende Texte verfassen
+kurze Berichte in einem üblichen Standardformat
+schreiben, um Sachinformationen weiterzugeben
+und Handlungen zu begründen
+in Briefen und Mitteilungen einfache Informationen
+von unmittelbarer Bedeutung austauschen
+Notizen mit einfachen Informationen schreiben
+
+Übersetzungen,
+Zusammenfassungen und
+Vereinfachungen von
+Informationen
+
+Niveau A2/B1
+Zusammenfassungen,
+Erlebnisberichte, persönliche
+Korrespondenz; siehe auch
+1.2.
+
+
+
+
+
+
+Nachfragen per Mail
+Briefwechsel
+
+Seite 27
+
+Lehrplan
+Informatikmittelschule 2015
+
+1.
+
+2
+
+3.3. Sprachmittlung/
+Mediation (Begriff gemäss
+GER): schriftlich aus der
+eigenen oder der
+Zielsprache
+
+
+
+4
+
+4. Sprachreflexion und
+Strategien
+
+Die Lernenden können
+
+1
+
+4.1. Selbstevaluation
+
+
+
+
+
+1
+
+4.2. Rezeptionsstrategien
+
+
+
+
+
+1
+
+4.3. Produktionsstrategien
+
+
+
+
+die wichtigsten Inhalte vertrauter mündlicher und
+schriftlicher Texte, je nach Situation, in der
+gemeinsamen oder in der eigenen Sprache mit
+einfachen Formulierungen oder mithilfe eines
+Wörterbuches für andere Personen notieren
+
+Sprachenlernen mittels Checklisten (und allenfalls
+Einträgen im Dossier in ihrem Sprachenportfolio
+evaluieren)
+eventuell mit Hilfe eines Sprachenportfolios und mit
+Unterstützung der Lehrperson Ziele zu ihren
+sprachlichen Kompetenzen formulieren und
+Lernschritte planen
+über das Erlernen von verschiedenen Sprachen
+nachdenken
+
+
+
+Telefonnotizen, etc.
+
+
+
+Selbstevaluation in
+Schulbüchern
+Wichtigkeit des Erlernens von
+verschiedenen Sprachen
+Erkennung und Verbesserung
+von Fehlern
+
+
+
+
+eine Vielfalt von Verstehensstrategien einsetzen
+(z.B. beim Hören und Lesen Schlüsselwörter
+erkennen oder Wörter aus dem Kontext
+erschliessen)
+Lesestrategien wie überfliegendes Lesen, selektives
+Lesen, Querlesen, Vermutungen über den weiteren
+Textverlauf oder intelligentes Raten gezielt einsetzen
+Wörterbücher und elektronische Medien als
+Lernhilfen adäquat anwenden
+mit dem vorhandenen Sprachmaterial kreativ
+umgehen, um neue Ausdrucksweisen zu
+erschliessen
+den Schreibprozess planen (d.h. mit
+Textproduktionsstrategien wie Brainstorming,
+Gliederung der Ideen, Entwerfen und Überarbeiten
+umgehen)
+
+
+
+
+
+
+1
+
+4.4. Interaktionsstrategien
+
+
+
+
+
+
+einfache Gespräche über vertraute oder persönlich
+interessierende Themen führen
+Teile von Gesagtem wiederholen
+andere bitten, das Gesagte zu erklären
+paralinguistische Strategien wie Mimik, Gestik und
+Körpersprache bewusst anwenden
+
+
+
+
+Synonymie, Antonymie,
+Definition von Wörtern,
+Paraphrasen
+Strategien zum Lernen von
+Vokabeln
+Erstellen von Mind-Maps für
+kleinere persönliche Texte
+oder mündliche Beiträge
+Sprachspiele
+Rollenspiele über Hobbies,
+Ferien, zu Lektüren
+Rollenspiele zu geschäftlichen
+Situationen 
+Telefongespräche, etc.
+
+Seite 28
+
+Lehrplan
+Informatikmittelschule 2015
+1.
+
+3
+
+5. Soziokulturelle
+Merkmale
+
+Die Lernenden können
+
+3
+
+5.1. Soziokulturelle
+Unterschiede und
+Höflichkeitskonventionen
+
+
+
+
+
+1.
+
+die wichtigsten soziokulturellen Unterschiede (Sitten,
+Denkweisen, Verhalten) zwischen der fremden und
+der eigenen Sprachgemeinschaft erkennen und
+angemessen handeln
+die wichtigsten Höflichkeitskonventionen anwenden
+
+
+
+
+
+z.B. Jugendsprache
+Gesprächspartner in der
+korrekten Form ansprechen
+formale Anredeformen und
+Grussformeln in Mails und
+Briefen, korrekte
+Dankesformeln
+
+10
+
+6. Kultur und
+interkulturelle
+Verständigung
+
+Die Lernenden können
+
+1
+
+6.1. Persönliches und
+berufliches Umfeld
+
+
+
+Erfahrungen aus ihrem gewohnten Umfeld mit
+Berichten über ähnliche Ereignisse oder Situationen
+aus fremden Kulturen vergleichen
+
+
+
+bei Lese- und Hörtexten
+Herstellen von Bezügen zur
+eigenen Lebenswelt und
+Kultur
+
+2
+
+6.2. Zeitgeschehen und
+Medien
+
+
+
+Merkmale der Berichterstattung über Fragen des
+Zeitgeschehens in den Medien der Zielsprache
+erfassen und mit der Wahrnehmung der
+Sachverhalte in der eigenen Kultur vergleichen
+Untersuchen der Medienlandschaft
+
+
+
+Presse und elektronische
+Medien
+Bedeutung, Wichtigkeit und
+Aktualität der französischen
+Sprache schweiz- und
+weltweit
+Suisse romande,
+Francophonie
+internationale Unternehmen in
+der Schweiz
+
+
+
+
+
+
+
+2
+
+6.3. Wirtschaft und
+Gesellschaft
+
+
+
+
+
+aus dem eigenen Erfahrungsbereich vertraute
+Organisationsformen in Wirtschaft und Gesellschaft
+ansatzweise mit entsprechenden Erscheinungen im
+Bereich der Zielsprache vergleichen
+Aspekte der Schweiz als vielsprachiges Land mit
+unterschiedlichen kulturellen und wirtschaftlichen
+Eigenheiten in Grundzügen Aussenstehenden
+vorstellen
+
+
+
+
+z.B. Gesundheitswesen,
+Dienstleistungsbetriebe
+Vergleich welsche und
+italienische Schweiz
+
+Seite 29
+
+Lehrplan
+Informatikmittelschule 2015
+5
+
+6.6. Literatur und andere
+Künste
+
+
+
+
+kürzere literarische Texte, Comics und Lieder lesen
+und beschreiben sowie persönliche Reaktionen
+darauf formulieren
+Beispiele aus bildender Kunst und Film nach
+Anleitung beschreiben sowie Beobachtungen und
+Eindrücke dazu formulieren
+
+
+
+
+
+
+
+
+
+In einfacher Sprache
+geschriebene Erzählungen,
+Kurzgeschichten, Krimis,
+Drehbücher, Comics aus dem
+20./21. Jahrhundert
+Beschreibung und Erklärung
+von Figuren, Handlungen,
+Beziehungen, Themen
+narratologisches Vokabular
+(narrateur/narratrice, auteur,
+personnage, protagoniste,
+etc.)
+Zusammenfassungen
+themenbezogene Lieder
+
+Seite 30
+
+Lehrplan
+Informatikmittelschule 2015
+2.
+
+10
+
+1. Rezeption
+
+Die Lernenden können
+
+5
+
+1.1. Hörverstehen und
+Seh-/ Hörverstehen
+
+
+
+
+5
+
+1.2. Leseverstehen
+
+
+
+
+2.
+
+15
+
+2. Mündliche Produktion
+und Interaktion
+
+in überblickbaren Sachinformationen über alltagsoder berufsbezogene Themen die Hauptaussagen
+und Einzelinformationen erkennen
+Reden oder Gespräche vorwiegend aus dem
+eigenen Fachgebiet verstehen, wenn deutlich und
+in der Standardsprache gesprochen wird
+
+Niveau B1
+ Hör- und Sehtexte aus
+Schulbüchern, einfache
+Radio- und
+Fernsehnachrichten, Lieder,
+Gebrauchsanweisungen,
+Durchsagen, Wetterberichte,
+Telefonate, etc.
+ Repetition der Zahlen
+ Hörstrategien
+
+vertraute Texte nach gewünschten Informationen
+durchsuchen, um eine bestimmte Aufgabe zu lösen
+ein zweisprachiges Wörterbuch (auch online) zu Hilfe
+nehmen
+
+Niveau B1
+ Schulbuchtexte zu
+verschiedenen Lebens- und
+Berufsbereichen
+ private Korrespondenz: Datum
+/ Ereignisse, Gefühle und
+Wünsche / Grussformeln
+ Statistiken: Zahlen, Brüche,
+Prozentsätze
+ vereinfachte literarische Texte
+(z.B. Christian Grenier,
+"L'OrdinaTueur")
+ Bilder lesen: Bildbeschreibung
+
+Die Lernenden können
+
+Seite 31
+
+Lehrplan
+Informatikmittelschule 2015
+6
+
+2.1. Mündliche Produktion
+
+
+
+
+
+eine gut verständliche Aussprache pflegen und die
+wichtigsten phonetischen Regeln richtig anwenden
+mit dem zur Verfügung stehenden Wortschatz in
+Alltagssituationen leicht zögernd oder mithilfe von
+Umschreibungen zurechtkommen
+Themen aus ihren Interessen- bzw. beruflichen
+Spezialgebieten zusammenhängend präsentieren
+und Nachfragen beantworten
+
+Niveau B1
+
+Berichte über Erfahrungen
+und Ereignisse
+
+kürzere Vorträge zu
+persönlichen
+Erfahrungsbereichen (z.B.
+Familienstammbaum)
+
+
+
+
+
+
+
+6
+
+2.2. Mündliche Interaktion
+
+
+
+
+
+
+
+
+
+
+ein breites Spektrum einfacher sprachlicher Mittel
+(Wortschatz, Redewendungen,
+Grammatikstrukturen) so flexibel und korrekt
+einsetzen, dass sich die Lernenden ohne allzu
+störende Pausen der Situation und dem Gegenüber
+angepasst ausdrücken
+an Gesprächen und beruflichen Besprechungen über
+vertraute Themen teilnehmen, persönliche
+Meinungen ausdrücken und Informationen
+austauschen
+zielorientiert kooperieren, an
+Dienstleistungsgesprächen (Begriff gemäss GER)
+teilnehmen und dabei die eigene Meinung und
+Reaktion begründen und erklären
+Interviews führen, indem sie detailliertere
+Informationen einholen und Aussagen
+zusammenfassen
+auch weniger routinemässige Situationen mündlich
+bewältigen (z.B. erklären, wenn etwas problematisch
+ist, oder sich beschweren)
+
+Niveau B1
+
+Simulation von
+Telefongesprächen,
+Rollenspielen, Interviews,
+Vorstellungsgesprächen
+
+einfache Ausdrücke der
+Meinungsäusserung
+
+
+
+
+
+Deutsch / andere
+Fächer: Sinnvoller
+Aufbau und
+wirkungsvoller
+Hilfsmitteleinsatz bei
+Präsentationen
+Geschichte:
+Sozial- und
+Alltagsgeschichte, Rolle
+der Ehe und moderne
+Formen des
+Zusammenlebens, von
+der Agrar- zur
+Dienstleistungsgesellschaft
+Geographie / Wirtschaft:
+Porträts von welschen
+Kantonen, ev. mit
+Exkursion verbunden,
+siehe auch 3.1. und 6.2.
+Vorstellen von
+Lieblingsfilmszenen /
+diese im szenischen
+Spiel auf Französisch
+nachspielen
+Poetryslamprojekt
+
+Seite 32
+
+Lehrplan
+Informatikmittelschule 2015
+3
+
+2.
+
+2.3. Sprachmittlung/
+Mediation (Begriff gemäss
+GER): mündlich aus der
+eigenen oder der
+Zielsprache
+
+
+
+10
+
+3. Schriftliche Produktion
+und Interaktion
+
+Die Lernenden können
+
+4
+
+3.1. Schriftliche Produktion
+
+
+
+
+
+4
+
+3.2. Schriftliche Interaktion
+
+
+
+
+2.
+
+wichtige Aussagen zu Themen von persönlichem
+oder aktuellem Interesse (z.B. den Wetterbericht
+oder technische Anweisungen) anderen Personen, je
+nach Situation, in der eigenen oder der Zielsprache
+mit einfachen Formulierungen oder mithilfe von
+Umschreibungen, erklärend weitergeben
+
+die Regeln der Rechtschreibung, der Grammatik und
+der Textgestaltung so anwenden, dass die Texte
+verständlich sind
+zu vertrauten Themen einfache,
+zusammenhängende Texte verfassen
+kurze Berichte in einem üblichen Standardformat
+schreiben, um Sachinformationen weiterzugeben
+und Handlungen zu begründen
+in Briefen und Mitteilungen einfache Informationen
+von unmittelbarer Bedeutung austauschen
+Notizen mit einfachen Informationen schreiben
+
+2
+
+3.3. Sprachmittlung/
+Mediation (Begriff gemäss
+GER): schriftlich aus der
+eigenen oder der
+Zielsprache
+
+
+
+4
+
+4. Sprachreflexion und
+Strategien
+
+Die Lernenden können
+
+1
+
+4.1. Selbstevaluation
+
+
+
+
+
+
+die wichtigsten Inhalte vertrauter mündlicher und
+schriftlicher Texte, je nach Situation, in der
+gemeinsamen oder in der eigenen Sprache mit
+einfachen Formulierungen oder mithilfe eines
+Wörterbuches für andere Personen notieren
+
+Sprachenlernen mittels Checklisten (und allenfalls
+Einträgen im Dossier in ihrem Sprachenportfolio
+evaluieren)
+eventuell mit Hilfe eines Sprachenportfolios und mit
+Unterstützung der Lehrperson Ziele zu ihren
+sprachlichen Kompetenzen formulieren und
+Lernschritte planen
+über das Erlernen von verschiedenen Sprachen
+nachdenken
+
+
+
+
+Übersetzungen,
+Zusammenfassungen und
+Vereinfachungen von
+Informationen
+
+Niveau B1
+Zusammenfassungen,
+Erlebnisberichte, persönliche
+Korrespondenz; siehe auch
+1.2.
+
+
+
+
+
+
+Lebensläufe und
+Bewerbungsschreiben im
+Hinblick auf Praktika oder
+Sommerjobs, formale
+Anpassung an aktuelle
+Anforderungen
+Nachfragen per Mail
+Briefwechsel
+
+
+
+Telefonnotizen, etc.
+
+
+
+Selbstevaluation in
+Schulbüchern
+Wichtigkeit des Erlernens von
+verschiedenen Sprachen
+Erkennung und Verbesserung
+von Fehlern
+
+
+
+
+
+
+
+
+siehe auch 2.1.
+
+
+
+Informatik:
+Bewerbung auf
+Französisch verfassen
+
+Seite 33
+
+Lehrplan
+Informatikmittelschule 2015
+1
+
+4.2. Rezeptionsstrategien
+
+
+
+
+
+1
+
+4.3. Produktionsstrategien
+
+
+
+
+eine Vielfalt von Verstehensstrategien einsetzen
+(z.B. beim Hören und Lesen Schlüsselwörter
+erkennen oder Wörter aus dem Kontext
+erschliessen)
+Lesestrategien wie überfliegendes Lesen, selektives
+Lesen, Querlesen, Vermutungen über den weiteren
+Textverlauf oder intelligentes Raten gezielt einsetzen
+Wörterbücher und elektronische Medien als
+Lernhilfen adäquat anwenden
+mit dem vorhandenen Sprachmaterial kreativ
+umgehen, um neue Ausdrucksweisen zu
+erschliessen
+den Schreibprozess planen (d.h. mit
+Textproduktionsstrategien wie Brainstorming,
+Gliederung der Ideen, Entwerfen und Überarbeiten
+umgehen)
+
+
+
+
+
+
+
+1
+
+4.4. Interaktionsstrategien
+
+
+
+
+
+
+2.
+
+2
+
+5. Soziokulturelle
+Merkmale
+
+Die Lernenden können
+
+2
+
+5.1. Soziokulturelle
+Unterschiede und
+Höflichkeitskonventionen
+
+
+
+
+
+2.
+
+einfache Gespräche über vertraute oder persönlich
+interessierende Themen führen
+Teile von Gesagtem wiederholen
+andere bitten, das Gesagte zu erklären
+paralinguistische Strategien wie Mimik, Gestik und
+Körpersprache bewusst anwenden
+
+
+
+
+Synonymie, Antonymie,
+Definition von Wörtern,
+Paraphrasen
+Strategien zum Lernen von
+Vokabeln
+Erstellunen von Mind-Maps für
+kleinere persönliche Texte
+oder mündliche Beiträge
+Gedichte
+Sprachspiele
+Rollenspiele zu Szenen aus
+den literarischen Textes
+Rollenspiele zu geschäftlichen
+Situationen 
+Telefongespräche, etc.
+
+die wichtigsten soziokulturellen Unterschiede (Sitten,
+Denkweisen, Verhalten) zwischen der fremden und
+der eigenen Sprachgemeinschaft erkennen und
+angemessen handeln
+die wichtigsten Höflichkeitskonventionen anwenden
+(z.B. die formalen Anredeformen, korrekte Dankesund Grussformeln)
+
+10
+
+6. Kultur und
+interkulturelle
+Verständigung
+
+Die Lernenden können
+
+1
+
+6.1. Persönliches und
+berufliches Umfeld
+
+
+
+Erfahrungen aus ihrem gewohnten Umfeld mit
+Berichten über ähnliche Ereignisse oder Situationen
+aus fremden Kulturen vergleichen
+
+Seite 34
+
+Lehrplan
+Informatikmittelschule 2015
+2
+
+6.2. Zeitgeschehen und
+Medien
+
+
+
+
+
+Merkmale der Berichterstattung über Fragen des
+Zeitgeschehens in den Medien der Zielsprache
+erfassen und mit der Wahrnehmung der
+Sachverhalte in der eigenen Kultur vergleichen
+die Medienlandschaft in der Zielsprache in ihren
+Grundzügen verstehen
+
+
+
+
+
+
+
+2
+
+6.3. Wirtschaft und
+Gesellschaft
+
+
+
+
+
+5
+
+6.6. Literatur und andere
+Künste
+
+
+
+
+Presse und elektronische
+Medien
+Bedeutung, Wichtigkeit und
+Aktualität der französischen
+Sprache schweiz- und
+weltweit
+Suisse romande,
+Francophonie
+internationale Unternehmen in
+der Schweiz
+
+aus dem eigenen Erfahrungsbereich vertraute
+Organisationsformen in Wirtschaft und Gesellschaft
+ansatzweise mit entsprechenden Erscheinungen im
+Bereich der Zielsprache vergleichen
+Aspekte der Schweiz als vielsprachiges Land mit
+unterschiedlichen kulturellen und wirtschaftlichen
+Eigenheiten in Grundzügen Aussenstehenden
+vorstellen
+
+
+
+Aufbau eines Unternehmens
+behandeln (Organigramm)
+
+kürzere literarische Texte, Comics und Lieder lesen
+und beschreiben sowie persönliche Reaktionen
+darauf formulieren
+Beispiele aus bildender Kunst und Film nach
+Anleitung beschreiben sowie Beobachtungen und
+Eindrücke dazu formulieren
+
+
+
+in einfacher Sprache
+geschriebene Erzählungen,
+Kurzgeschichten, Krimis,
+Drehbücher, Comics aus dem
+20./21. Jahrhundert / Niveau
+B1
+Beschreibung und Erklärung
+von Figuren, Handlungen,
+Beziehungen, Themen
+narratologisches Vokabular
+(narrateur/narratrice, auteur,
+personnage, protagoniste,
+etc.)
+Zusammenfassungen
+themenbezogene Lieder
+
+
+
+
+
+
+
+
+
+siehe 1. Semester, 2.1.
+
+Seite 35
+
+Lehrplan
+Informatikmittelschule 2015
+3.
+
+10
+
+1. Rezeption
+
+Die Lernenden können
+
+5
+
+1.1. Hörverstehen und
+Seh-/ Hörverstehen
+
+
+
+
+5
+
+1.2. Leseverstehen
+
+
+
+
+3.
+
+in überblickbaren Sachinformationen über alltagsoder berufsbezogene Themen die Hauptaussagen
+und Einzelinformationen erkennen
+Reden oder Gespräche vorwiegend aus dem
+eigenen Fachgebiet verstehen, wenn deutlich und
+in der Standardsprache gesprochen wird
+
+Niveau B1
+ einfache Originaldokumente:
+Radio- und
+Fernsehnachrichten, Filme,
+Internetsendungen, Hörspiele
+ zusätzlich DELF-Hörtexte
+
+vertraute Texte nach gewünschten Informationen
+durchsuchen, um eine bestimmte Aufgabe zu lösen
+ein zweisprachiges Wörterbuch (auch online) zu Hilfe
+nehmen
+
+Niveau B1
+ Schulbuchtexte, leichtere
+literarische Texte sowie
+Sachtexte (auch über
+Informatik)
+ DELF-Textverständnis
+
+15
+
+2. Mündliche Produktion
+und Interaktion
+
+Die Lernenden können
+
+5
+
+2.1. Mündliche Produktion
+
+
+
+
+
+eine gut verständliche Aussprache pflegen und die
+wichtigsten phonetischen Regeln richtig anwenden
+mit dem zur Verfügung stehenden Wortschatz in
+Alltagssituationen leicht zögernd oder mithilfe von
+Umschreibungen zurechtkommen
+Themen aus ihren Interessen- bzw. beruflichen
+Spezialgebieten zusammenhängend präsentieren
+und Nachfragen beantworten
+
+Niveau B1
+ Erklärung und Begründung
+von Vorlieben und
+Zukunftsplänen, Vergleichen
+ Beschreibung der
+Bestandteile eines Computers
+und dessen Funktionen
+ Mitteilen von Träumen,
+Hoffnungen und Zielen
+ Wiedergabe einer Handlung
+(Buch/Film) und Beschreibung
+von Reaktionen
+ Präsentationen zu
+verschiedenen Bereichen des
+Berufslebens und der
+Gesellschaft und Wirtschaft
+
+
+
+Englisch:
+Probleme der Grossstadt
+anhand von Liedtexten
+
+
+
+siehe auch 1.1.
+
+
+
+Techniken der
+Visualisierung vertiefen
+siehe auch 1.1.
+Präsentation von
+französischen „objets
+cultes“ (von der Idee
+zum wirtschaftlichen
+Erfolgsprodukt)
+
+
+
+
+Seite 36
+
+Lehrplan
+Informatikmittelschule 2015
+5
+
+2.2. Mündliche Interaktion
+
+
+
+
+
+
+
+
+
+
+3.
+
+ein breites Spektrum einfacher sprachlicher Mittel
+(Wortschatz, Redewendungen,
+Grammatikstrukturen) so flexibel und korrekt
+einsetzen, dass sich die Lernenden ohne allzu
+störende Pausen der Situation und dem Gegenüber
+angepasst ausdrücken
+an Gesprächen und beruflichen Besprechungen über
+vertraute Themen teilnehmen, persönliche
+Meinungen ausdrücken und Informationen
+austauschen
+zielorientiert kooperieren, an
+Dienstleistungsgesprächen (Begriff gemäss GER)
+teilnehmen und dabei die eigene Meinung und
+Reaktion begründen und erklären
+Interviews führen, indem sie detailliertere
+Informationen einholen und Aussagen
+zusammenfassen
+auch weniger routinemässige Situationen mündlich
+bewältigen (z.B. erklären, wenn etwas problematisch
+ist, oder sich beschweren)
+
+Niveau B1
+ Konversationsübungen in
+verschiedenen Bereichen des
+beruflichen Alltags, der
+Gesellschaft, der Wirtschaft
+und Politik
+ Grundwortschatz der
+Argumentation
+ Aufbau und Stichhaltigkeit der
+Argumentation
+ Feedbackkultur (z.B.
+Schülerfeedbacks nach
+Präsentationen)
+
+wichtige Aussagen zu Themen von persönlichem
+oder aktuellem Interesse (z.B. den Wetterbericht
+oder technische Anweisungen) anderen Personen, je
+nach Situation, in der eigenen oder der Zielsprache
+mit einfachen Formulierungen oder mithilfe von
+Umschreibungen, erklärend weitergeben
+
+
+
+5
+
+2.3. Sprachmittlung/
+Mediation (Begriff gemäss
+GER): mündlich aus der
+eigenen oder der
+Zielsprache
+
+
+
+13
+
+3. Schriftliche Produktion
+und Interaktion
+
+Die Lernenden können
+
+5
+
+3.1. Schriftliche Produktion
+
+
+
+
+
+5
+
+3.2. Schriftliche Interaktion
+
+
+
+
+
+
+auf Interviews
+basierende Porträts von
+französischsprachigen
+Personen, die in der
+Schweiz leben (allenfalls
+im Zusammenhang mit
+Francophonie, siehe
+auch 6.2.)
+
+
+
+siehe auch 2.1. und 2.2.
+
+Übersetzungen,
+Zusammenfassungen und
+Vereinfachungen von
+Informationen
+
+die Regeln der Rechtschreibung, der Grammatik und
+der Textgestaltung so anwenden, dass die Texte
+verständlich sind
+zu vertrauten Themen einfache,
+zusammenhängende Texte verfassen
+kurze Berichte in einem üblichen Standardformat
+schreiben, um Sachinformationen weiterzugeben
+und Handlungen zu begründen
+
+Niveau B1
+ beschreibende Texte zu
+verschiedenen Themen der
+Gesellschaft und Umwelt, etc.,
+siehe auch 4.3.
+ Optimierung von
+Internetrecherchen
+
+in Briefen und Mitteilungen einfache Informationen
+von unmittelbarer Bedeutung austauschen
+Notizen mit einfachen Informationen schreiben
+
+
+
+
+
+
+Nachfragen per Mail
+Briefwechsel
+SMS-Sprache
+Teilnahme in Internetforen,
+soziale Medien
+
+Seite 37
+
+Lehrplan
+Informatikmittelschule 2015
+
+3.
+
+3
+
+3.3. Sprachmittlung/
+Mediation (Begriff gemäss
+GER): schriftlich aus der
+eigenen oder der
+Zielsprache
+
+
+
+8
+
+4. Sprachreflexion und
+Strategien
+
+Die Lernenden können
+
+2
+
+4.1. Selbstevaluation
+
+
+
+
+
+
+2
+
+4.2. Rezeptionsstrategien
+
+
+
+
+
+2
+
+4.3. Produktionsstrategien
+
+
+
+
+2
+
+4.4. Interaktionsstrategien
+
+
+
+
+
+
+die wichtigsten Inhalte vertrauter mündlicher und
+schriftlicher Texte, je nach Situation, in der
+gemeinsamen oder in der eigenen Sprache mit
+einfachen Formulierungen oder mithilfe eines
+Wörterbuches für andere Personen notieren
+
+Sprachenlernen mittels Checklisten (und allenfalls
+Einträgen im Dossier in ihrem Sprachenportfolio
+evaluieren)
+eventuell mit Hilfe eines Sprachenportfolios und mit
+Unterstützung der Lehrperson Ziele zu ihren
+sprachlichen Kompetenzen formulieren und
+Lernschritte planen
+über das Erlernen von verschiedenen Sprachen
+nachdenken
+
+
+
+
+Telefonnotizen, etc.
+eigene Zusammenfassungen
+
+
+
+Selbstevaluation in
+Schulbüchern
+Wichtigkeit des Erlernens von
+verschiedenen Sprachen
+Erkennung und Verbesserung
+von Fehlern
+Parallelen zwischen
+Französisch und Englisch
+(Italienisch...) erkennen und
+im eigenen Lernprozess
+gewinnbringend einsetzen
+
+
+
+
+
+eine Vielfalt von Verstehensstrategien einsetzen
+(z.B. beim Hören und Lesen Schlüsselwörter
+erkennen oder Wörter aus dem Kontext
+erschliessen)
+Lesestrategien wie überfliegendes Lesen, selektives
+Lesen, Querlesen, Vermutungen über den weiteren
+Textverlauf oder intelligentes Raten gezielt einsetzen
+Wörterbücher und elektronische Medien als
+Lernhilfen adäquat anwenden
+mit dem vorhandenen Sprachmaterial kreativ
+umgehen, um neue Ausdrucksweisen zu
+erschliessen
+den Schreibprozess planen (d.h. mit
+Textproduktionsstrategien wie Brainstorming,
+Gliederung der Ideen, Entwerfen und Überarbeiten
+umgehen)
+
+
+
+einfache Gespräche über vertraute oder persönlich
+interessierende Themen führen
+Teile von Gesagtem wiederholen
+andere bitten, das Gesagte zu erklären
+paralinguistische Strategien wie Mimik, Gestik und
+Körpersprache bewusst anwenden
+
+
+
+
+
+
+
+
+
+Synonymie, Antonymie,
+Definition von Wörtern,
+Paraphrasen
+Erstellen von Mind-Maps für
+kleinere persönliche Texte
+oder mündliche Beiträge
+Gedichte
+Sprachspiele
+Rollenspiele zu Szenen aus
+den literarischen Textes
+Rollenspiele zu geschäftlichen
+Situationen 
+Telefongespräche, etc.
+
+Seite 38
+
+Lehrplan
+Informatikmittelschule 2015
+3.
+
+3
+
+5. Soziokulturelle
+Merkmale
+
+Die Lernenden können
+
+3
+
+5.1. Soziokulturelle
+Unterschiede und
+Höflichkeitskonventionen
+
+
+
+
+
+3.
+
+die wichtigsten soziokulturellen Unterschiede (Sitten,
+Denkweisen, Verhalten) zwischen der fremden und
+der eigenen Sprachgemeinschaft erkennen und
+angemessen handeln
+die wichtigsten Höflichkeitskonventionen anwenden
+(z.B. die formalen Anredeformen, korrekte Dankesund Grussformeln)
+
+11
+
+6. Kultur und
+interkulturelle
+Verständigung
+
+Die Lernenden können
+
+1
+
+6.2. Zeitgeschehen und
+Medien
+
+
+
+
+
+Merkmale der Berichterstattung über Fragen des
+Zeitgeschehens in den Medien der Zielsprache
+erfassen und mit der Wahrnehmung der
+Sachverhalte in der eigenen Kultur vergleichen
+die Medienlandschaft in der Zielsprache in ihren
+Grundzügen verstehen
+
+
+
+
+
+
+
+
+1
+
+6.3. Wirtschaft und
+Gesellschaft
+
+
+
+
+
+Presse und elektronische
+Medien
+Bedeutung, Wichtigkeit und
+Aktualität der französischen
+Sprache schweiz- und
+weltweit
+Suisse romande,
+Francophonie
+internationale Unternehmen in
+der Schweiz
+Aufbau eines Zeitungsartikels
+
+aus dem eigenen Erfahrungsbereich vertraute
+Organisationsformen in Wirtschaft und Gesellschaft
+ansatzweise mit entsprechenden Erscheinungen im
+Bereich der Zielsprache vergleichen
+Aspekte der Schweiz als vielsprachiges Land mit
+unterschiedlichen kulturellen und wirtschaftlichen
+Eigenheiten in Grundzügen Aussenstehenden
+vorstellen
+
+
+
+Aufbau eines Unternehmens
+behandeln (Organigramm)
+
+
+
+Organisation des
+Rechtsstaats Frankreich und
+seine Parteien
+
+2
+
+6.4. Staat und Recht
+
+
+
+die Grundzüge der staatlichen Organisation und des
+Rechtswesens der Schweiz mit ähnlichen
+Erscheinungen in Ländern der Zielsprache
+vergleichen
+
+1
+
+6.5. Wissenschaft, Umwelt
+und Kultur
+
+
+
+Analogien und Unterschiede in der
+Medienberichterstattung zu Fragen von
+Wissenschaft, Umwelt und Kultur erkennen
+
+
+
+Diskussion von aktuellen
+politischen Themen in
+Frankreich
+
+Seite 39
+
+Lehrplan
+Informatikmittelschule 2015
+5
+
+6.6. Literatur und andere
+Künste
+
+
+
+
+
+literarische Texte lesen und beschreiben sowie
+persönliche Reaktionen darauf formulieren
+Beispiele aus bildender Kunst und Film nach
+Anleitung beschreiben sowie Beobachtungen und
+Eindrücke dazu formulieren
+Werke im gesellschaftlichen und geschichtlichen
+Umfeld einordnen
+
+
+
+
+
+
+
+
+
+1
+
+6.7. Dokumentation
+interkultureller Erfahrungen
+
+
+
+Erzählungen,
+Kurzgeschichten, Krimis,
+Drehbücher, kürzere und
+einfachere Romane,
+Theaterstücke / Niveau B1
+Beschreibung und Erklärung
+von Figuren, Handlungen,
+Beziehungen, Themen,
+Struktur
+narratologisches Vokabular
+(narrateur/narratrice, auteur,
+personnage, protagoniste,
+etc.)
+gesellschaftliche Aspekte
+Buch-/Filmkritik
+
+z.B. mithilfe des Europäischen Sprachenportfolios
+(ESP) interkulturelle Erfahrungen persönlicher oder
+beruflicher Natur dokumentieren
+
+Seite 40
+
+Lehrplan
+Informatikmittelschule 2015
+4.
+
+7
+
+1. Rezeption
+
+Die Lernenden können
+
+4
+
+1.1. Hörverstehen und
+Seh-/ Hörverstehen
+
+
+
+
+3
+
+1.2. Leseverstehen
+
+
+
+
+4.
+
+in überblickbaren Sachinformationen über alltagsoder berufsbezogene Themen die Hauptaussagen
+und Einzelinformationen erkennen
+Reden oder Gespräche vorwiegend aus dem
+eigenen Fachgebiet verstehen, wenn deutlich und
+in der Standardsprache gesprochen wird
+
+Niveau B1/B2
+ einfache Originaldokumente:
+Radio- und
+Fernsehnachrichten, Filme,
+Internetsendungen, Hörspiele
+ zusätzlich DELF-Hörtexte
+
+vertraute Texte nach gewünschten Informationen
+durchsuchen, um eine bestimmte Aufgabe zu lösen
+ein zweisprachiges Wörterbuch (auch online) zu Hilfe
+nehmen
+
+Niveau B1/B2
+ leichtere literarische
+Originaltexte sowie Sachtexte
+ DELF-Textverständnis
+
+11
+
+2. Mündliche Produktion
+und Interaktion
+
+Die Lernenden können
+
+4
+
+2.1. Mündliche Produktion
+
+
+
+
+
+eine gut verständliche Aussprache pflegen und die
+wichtigsten phonetischen Regeln richtig anwenden
+mit dem zur Verfügung stehenden Wortschatz in
+Alltagssituationen leicht zögernd oder mithilfe von
+Umschreibungen zurechtkommen
+Themen aus ihren Interessen- bzw. beruflichen
+Spezialgebieten zusammenhängend präsentieren
+und Nachfragen beantworten
+
+Niveau B1/B2
+ Erklärung und Begründung
+von Vorlieben und
+Zukunftsplänen, Vergleichen
+ Mitteilen von Träumen,
+Hoffnungen und Zielen
+ Wiedergabe einer Handlung
+(Buch/Film) und Beschreibung
+von Reaktionen
+Präsentationen zu
+verschiedenen Bereichen der
+Gesellschaft, Wirtschaft und
+Politik
+
+
+
+
+
+Techniken der
+Visualisierung vertiefen
+Geographie: Länder der
+Francophonie, siehe
+auch 3.1.
+Vorstellen der
+Praktikumsfirma mit
+Erfahrungsbericht
+
+Seite 41
+
+Lehrplan
+Informatikmittelschule 2015
+4
+
+2.2. Mündliche Interaktion
+
+
+
+
+
+
+
+
+
+
+4.
+
+ein breites Spektrum einfacher sprachlicher Mittel
+(Wortschatz, Redewendungen,
+Grammatikstrukturen) so flexibel und korrekt
+einsetzen, dass sich die Lernenden ohne allzu
+störende Pausen der Situation und dem Gegenüber
+angepasst ausdrücken
+an Gesprächen und beruflichen Besprechungen über
+vertraute Themen teilnehmen, persönliche
+Meinungen ausdrücken und Informationen
+austauschen
+zielorientiert kooperieren, an
+Dienstleistungsgesprächen (Begriff gemäss GER)
+teilnehmen und dabei die eigene Meinung und
+Reaktion begründen und erklären
+Interviews führen, indem sie detailliertere
+Informationen einholen und Aussagen
+zusammenfassen
+auch weniger routinemässige Situationen mündlich
+bewältigen (z.B. erklären, wenn etwas problematisch
+ist oder sich beschweren)
+
+Niveau B1/B2
+ Konversationsübungen in
+verschiedenen Bereichen des
+beruflichen Alltags, der
+Gesellschaft, der Wirtschaft
+und Politik
+ Grundwortschatz der
+Argumentation
+ Aufbau und Stichhaltigkeit der
+Argumentation
+ Feedbackkultur (z.B.
+Schülerfeedbacks nach
+Präsentationen)
+
+wichtige Aussagen zu Themen von persönlichem
+oder aktuellem Interesse (z.B. den Wetterbericht
+oder technische Anweisungen) anderen Personen, je
+nach Situation, in der eigenen oder der Zielsprache
+mit einfachen Formulierungen oder mithilfe von
+Umschreibungen, erklärend weitergeben
+
+
+
+3
+
+2.3. Sprachmittlung/
+Mediation (Begriff gemäss
+GER): mündlich aus der
+eigenen oder der
+Zielsprache
+
+
+
+10
+
+3. Schriftliche Produktion
+und Interaktion
+
+Die Lernenden können
+
+4
+
+3.1. Schriftliche Produktion
+
+
+
+
+
+4
+
+3.2. Schriftliche Interaktion
+
+
+
+
+
+
+siehe 3. Semester, 2.2.
+
+
+
+siehe auch 2.1. und 6.6.
+
+Übersetzungen,
+Zusammenfassungen und
+Vereinfachungen von
+Informationen
+
+die Regeln der Rechtschreibung, der Grammatik und
+der Textgestaltung so anwenden, dass die Texte
+verständlich sind
+zu vertrauten Themen einfache,
+zusammenhängende Texte verfassen
+kurze Berichte in einem üblichen Standardformat
+schreiben, um Sachinformationen weiterzugeben
+und Handlungen zu begründen
+
+Niveau B1/B2
+ beschreibende Texte zu
+verschiedenen Themen der
+Politik, Gesellschaft, Umwelt,
+Wirtschaft etc., siehe auch
+4.3.
+ Film- und Literaturkritiken
+ Optimierung von
+Internetrecherchen
+
+in Briefen und Mitteilungen einfache Informationen
+von unmittelbarer Bedeutung austauschen
+Notizen mit einfachen Informationen schreiben
+
+
+
+
+
+
+Nachfragen per Mail
+Briefwechsel
+SMS-Sprache
+Teilnahme in Internetforen,
+soziale Medien
+
+Seite 42
+
+Lehrplan
+Informatikmittelschule 2015
+
+4.
+
+2
+
+3.3. Sprachmittlung/
+Mediation (Begriff gemäss
+GER): schriftlich aus der
+eigenen oder der
+Zielsprache
+
+
+
+4
+
+4. Sprachreflexion und
+Strategien
+
+Die Lernenden können
+
+1
+
+4.1. Selbstevaluation
+
+
+
+
+
+1
+
+4.2. Rezeptionsstrategien
+
+
+
+
+
+1
+
+4.3. Produktionsstrategien
+
+
+
+
+1
+
+4.4. Interaktionsstrategien
+
+
+
+
+
+
+4.
+
+2
+
+5. Soziokulturelle
+Merkmale
+
+die wichtigsten Inhalte vertrauter mündlicher und
+schriftlicher Texte, je nach Situation, in der
+gemeinsamen oder in der eigenen Sprache mit
+einfachen Formulierungen oder mithilfe eines
+Wörterbuches für andere Personen notieren
+
+Sprachenlernen mittels Checklisten (und allenfalls
+Einträgen im Dossier in ihrem Sprachenportfolio
+evaluieren)
+eventuell mit Hilfe eines Sprachenportfolios und mit
+Unterstützung der Lehrperson Ziele zu ihren
+sprachlichen Kompetenzen formulieren und
+Lernschritte planen
+über das Erlernen von verschiedenen Sprachen
+nachdenken
+
+
+
+
+Telefonnotizen, etc.
+eigene Zusammenfassungen
+
+
+
+Selbstevaluation in
+Schulbüchern
+Wichtigkeit des Erlernens von
+verschiedenen Sprachen
+Erkennung und Verbesserung
+von Fehlern
+
+
+
+
+eine Vielfalt von Verstehensstrategien einsetzen
+(z.B. beim Hören und Lesen Schlüsselwörter
+erkennen oder Wörter aus dem Kontext
+erschliessen)
+Lesestrategien wie überfliegendes Lesen, selektives
+Lesen, Querlesen, Vermutungen über den weiteren
+Textverlauf oder intelligentes Raten gezielt einsetzen
+Wörterbücher und elektronische Medien als
+Lernhilfen adäquat anwenden
+mit dem vorhandenen Sprachmaterial kreativ
+umgehen, um neue Ausdrucksweisen zu
+erschliessen
+den Schreibprozess planen (d.h. mit
+Textproduktionsstrategien wie Brainstorming,
+Gliederung der Ideen, Entwerfen und Überarbeiten
+umgehen)
+
+
+
+einfache Gespräche über vertraute oder persönlich
+interessierende Themen führen
+Teile von Gesagtem wiederholen
+andere bitten, das Gesagte zu erklären
+paralinguistische Strategien wie Mimik, Gestik und
+Körpersprache bewusst anwenden
+
+
+
+
+
+
+
+
+
+Synonymie, Antonymie,
+Definition von Wörtern,
+Paraphrasen
+Erstellen von Mind-Maps für
+kleinere persönliche Texte
+oder mündliche Beiträge
+Gedichte
+Sprachspiele
+Rollenspiele zu Szenen aus
+den literarischen Textes
+Rollenspiele zu geschäftlichen
+Situationen 
+Telefongespräche, etc.
+
+Die Lernenden können
+
+Seite 43
+
+Lehrplan
+Informatikmittelschule 2015
+2
+
+5.1. Soziokulturelle
+Unterschiede und
+Höflichkeitskonventionen
+
+
+
+
+
+4.
+
+die wichtigsten soziokulturellen Unterschiede (Sitten,
+Denkweisen, Verhalten) zwischen der fremden und
+der eigenen Sprachgemeinschaft erkennen und
+angemessen handeln
+die wichtigsten Höflichkeitskonventionen anwenden
+(z.B. die formalen Anredeformen, korrekte Dankesund Grussformeln)
+
+11
+
+6. Kultur und
+interkulturelle
+Verständigung
+
+Die Lernenden können
+
+1
+
+6.2. Zeitgeschehen und
+Medien
+
+
+
+
+
+1
+
+6.3. Wirtschaft und
+Gesellschaft
+
+
+
+
+
+Merkmale der Berichterstattung über Fragen des
+Zeitgeschehens in den Medien der Zielsprache
+erfassen und mit der Wahrnehmung der
+Sachverhalte in der eigenen Kultur vergleichen
+die Medienlandschaft in der Zielsprache in ihren
+Grundzügen verstehen
+
+
+
+
+
+
+Presse und elektronische
+Medien
+internationale Unternehmen in
+der Schweiz
+Aufbau eines Zeitungsartikels
+eigene Meinung zum aktuellen
+Zeitgeschehen ausdrücken
+
+
+
+Diskussion über
+Informations- und
+Kommunikationstechnologien
+
+Organisation des
+Rechtsstaats Frankreich und
+seine Parteien
+
+
+
+Diskussion von aktuellen
+politischen Themen in
+Frankreich
+
+aus dem eigenen Erfahrungsbereich vertraute
+Organisationsformen in Wirtschaft und Gesellschaft
+ansatzweise mit entsprechenden Erscheinungen im
+Bereich der Zielsprache vergleichen
+Aspekte der Schweiz als vielsprachiges Land mit
+unterschiedlichen kulturellen und wirtschaftlichen
+Eigenheiten in Grundzügen Aussenstehenden
+vorstellen
+
+1
+
+6.4. Staat und Recht
+
+
+
+die Grundzüge der staatlichen Organisation und des
+Rechtswesens der Schweiz mit ähnlichen
+Erscheinungen in Ländern der Zielsprache
+vergleichen
+
+2
+
+6.5. Wissenschaft, Umwelt
+und Kultur
+
+
+
+Analogien und Unterschiede in der
+Medienberichterstattung zu Fragen von
+Wissenschaft, Umwelt und Kultur erkennen
+
+
+
+Seite 44
+
+Lehrplan
+Informatikmittelschule 2015
+5
+
+6.6. Literatur und andere
+Künste
+
+
+
+
+
+literarische Texte lesen und beschreiben sowie
+persönliche Reaktionen darauf formulieren
+Beispiele aus bildender Kunst und Film nach
+Anleitung beschreiben sowie Beobachtungen und
+Eindrücke dazu formulieren
+Werke im gesellschaftlichen und geschichtlichen
+Umfeld einordnen
+
+
+
+
+
+
+
+
+
+
+1
+
+6.7. Dokumentation
+interkultureller Erfahrungen
+
+
+
+Erzählungen,
+Kurzgeschichten, Krimis,
+Drehbücher, kürzere und
+einfachere Romane,
+Theaterstücke / Niveau B1/B2
+Beschreibung und Erklärung
+von Figuren, Handlungen,
+Beziehungen, Themen,
+Struktur
+narratologisches Vokabular
+(narrateur/narratrice, auteur,
+personnage, protagoniste,
+etc.)
+gesellschaftliche Aspekte
+Buch-/Filmkritik
+Literaturverfilmungen
+
+
+
+Nach Lektüre von
+Kurzgeschichten eigene
+kurze Geschichten
+verfassen / gelesene
+oder selbst verfasste
+Kurzgeschichten in
+einem One Minute Film
+darstellen; ev. Teilnahme
+am One Minute Festival
+in Aarau (Mai)
+
+
+
+Filme im Zeitraffer als
+One Minute Film
+darstellen
+
+z.B. mithilfe des Europäischen Sprachenportfolios
+(ESP) interkulturelle Erfahrungen persönlicher oder
+beruflicher Natur dokumentieren
+
+Seite 45
+
+Lehrplan
+Informatikmittelschule 2015
+5.
+
+10
+
+1. Rezeption
+
+Die Lernenden können
+
+5
+
+1.1. Hörverstehen und
+Seh-/ Hörverstehen
+
+
+
+
+5
+
+1.2. Leseverstehen
+
+
+
+
+
+5.
+
+in überblickbaren Sachinformationen über alltagsoder berufsbezogene Themen die Hauptaussagen
+und Einzelinformationen erkennen
+längere Redebeiträge und Vorträge verstehen und
+auch komplexerer Argumentation folgen, wenn das
+Thema einigermassen vertraut ist
+
+Niveau B2
+ Nachrichtensendungen,
+aktuelle Reportagen,
+Diskussionen, Spielfilme mit
+klarer Diktion in
+Standardsprache.
+ DELF-Hörtexte
+
+Texte nach gewünschten Informationen
+durchsuchen, um eine bestimmte Aufgabe zu lösen
+ein einsprachiges Wörterbuch zu Hilfe nehmen
+Artikel und Berichte über Probleme der Gegenwart
+lesen und verstehen, in denen die Schreibenden
+eine bestimmte Haltung oder einen bestimmten
+Standpunkt vertreten
+
+Niveau B2
+ auch anspruchsvollere
+Originaltexte (Literatur- und
+Sachtexte)
+ DELF-Textverständnis
+
+13
+
+2. Mündliche Produktion
+und Interaktion
+
+Die Lernenden können
+
+5
+
+2.1. Mündliche Produktion
+
+
+
+
+
+
+
+eine korrekte Aussprache pflegen
+mit einem erweiterten Wortschatz spontan und recht
+fliessend zurechtkommen
+Themen aus ihren Interessen- bzw. beruflichen
+Spezialgebieten zusammenhängend und detailliert
+präsentieren, dabei recht frei sprechen (Stichworte)
+und den Kontakt mit dem Publikum herstellen,
+Nachfragen beantworten
+Standpunkte zu aktuellen Fragen erläutern, Vor- und
+Nachteil verschiedener Möglichkeiten angeben
+
+Niveau B2
+
+Präsentationen, auch von
+Lektüren
+
+Erwerb der wichtigsten
+Verknüpfungsmittel zur
+logischen Präsentation von
+Inhalten
+
+Vorbereitung mündlicher
+Produktionen analog DELFPrüfung: Freier Bericht über
+längere Zeit anhand von
+Mind-Maps
+
+
+
+
+siehe auch 6.6.
+Geographie /
+Geschichte / Wirtschaft:
+Globalisierung: Vom
+Rohstoff zum
+Endprodukt
+
+Seite 46
+
+Lehrplan
+Informatikmittelschule 2015
+5
+
+2.2. Mündliche Interaktion
+
+
+
+
+
+
+
+
+
+
+5.
+
+ein breites Spektrum sprachlicher Mittel (Wortschatz,
+Redewendungen, Grammatikstrukturen) flexibel und
+korrekt einsetzen, um sich der Situation und dem
+Gegenüber angepasst auszudrücken
+an Gesprächen und beruflichen Besprechungen über
+verschiedene Themen teilnehmen, persönliche
+Meinungen ausdrücken und Informationen
+austauschen
+zielorientiert kooperieren, an
+Dienstleistungsgesprächen (Begriff gemäss GER)
+teilnehmen und dabei die eigene Meinung und
+Reaktion begründen und erklären
+Interviews führen, indem sie detailliertere
+Informationen einholen und Aussagen
+zusammenfassen
+auch weniger routinemässige Situationen mündlich
+bewältigen (z.B. erklären, wenn etwas problematisch
+ist, oder sich beschweren)
+
+Niveau B2
+ Konversationsübungen in
+verschiedenen Bereichen der
+Gesellschaft, der Wirtschaft
+und Politik, z.B.
+Gruppendiskussionen / TVDebatten
+ Grundwortschatz der
+Argumentation
+ Aufbau und Stichhaltigkeit der
+Argumentation
+ Feedbackkultur (z.B.
+Schülerfeedbacks nach
+Präsentationen)
+
+wichtige Aussagen zu Themen von persönlichem
+oder aktuellem Interesse (z.B. den Wetterbericht
+oder technische Anweisungen) anderen Personen, je
+nach Situation, in der eigenen oder der Zielsprache
+mit einfachen Formulierungen oder mithilfe von
+Umschreibungen, erklärend weitergeben
+
+
+
+3
+
+2.3. Sprachmittlung/
+Mediation (Begriff gemäss
+GER): mündlich aus der
+eigenen oder der
+Zielsprache
+
+
+
+11
+
+3. Schriftliche Produktion
+und Interaktion
+
+Die Lernenden können
+
+4
+
+3.1. Schriftliche Produktion
+
+
+
+
+
+die Regeln der Rechtschreibung, der Grammatik und
+der Textgestaltung so anwenden, dass die Texte
+verständlich sind
+In einem Text Argumente für und/oder gegen einen
+Standpunkt darlegen
+Verschiedene Textformen beherrschen
+
+Übersetzungen,
+Zusammenfassungen und
+Vereinfachungen von
+Informationen
+
+Niveau B2
+ Vertiefung des Wortschatzes
+zur Argumentation
+ Kennenlernen der wichtigsten
+Verknüpfungsmittel
+ Vorbereitung schriftlicher
+Produktionen analog DELFPrüfung, z.B. Leserbriefe oder
+offizielle Briefe, in denen
+Anliegen vertreten werden,
+kurze Artikel
+
+
+
+Mathematik: Kreation
+von literarischen Texten
+mit Methoden nach
+OuLiPo
+
+Seite 47
+
+Lehrplan
+Informatikmittelschule 2015
+4
+
+3.2. Schriftliche Interaktion
+
+
+
+adäquat auf Kundenanliegen eingehen
+
+
+
+
+
+5.
+
+3
+
+3.3. Sprachmittlung/
+Mediation (Begriff gemäss
+GER): schriftlich aus der
+eigenen oder der
+Zielsprache
+
+
+
+4
+
+4. Sprachreflexion und
+Strategien
+
+Die Lernenden können
+
+1
+
+4.1. Selbstevaluation
+
+
+
+
+
+1
+
+4.2. Rezeptionsstrategien
+
+
+
+
+
+1
+
+4.3. Produktionsstrategien
+
+
+
+
+Allgemeiner Brief,
+Reservationen, Anfragen,
+Offerten, Bestellungen,
+Reklamationen nach gängigen
+Normen
+Verwendung von
+Textbausteinen und
+Geschäftssprache
+
+die wichtigsten Inhalte vertrauter mündlicher und
+schriftlicher Texte, je nach Situation, in der
+gemeinsamen oder in der eigenen Sprache mit
+einfachen Formulierungen oder mithilfe eines
+Wörterbuches für andere Personen notieren
+
+Sprachenlernen mittels Checklisten (und allenfalls
+Einträgen im Dossier in ihrem Sprachenportfolio
+evaluieren)
+eventuell mit Hilfe eines Sprachenportfolios und mit
+Unterstützung der Lehrperson Ziele zu ihren
+sprachlichen Kompetenzen formulieren und
+Lernschritte planen
+über das Erlernen von verschiedenen Sprachen
+nachdenken
+
+
+
+
+
+Selbstevaluation in
+Schulbüchern
+Wichtigkeit des Erlernens von
+verschiedenen Sprachen
+Erkennung und Verbesserung
+von Fehlern
+
+eine Vielfalt von Verstehensstrategien einsetzen
+(z.B. beim Hören und Lesen Schlüsselwörter
+erkennen oder Wörter aus dem Kontext
+erschliessen)
+Lesestrategien wie überfliegendes Lesen, selektives
+Lesen, Querlesen, Vermutungen über den weiteren
+Textverlauf oder intelligentes Raten gezielt einsetzen
+Wörterbücher und elektronische Medien als
+Lernhilfen adäquat anwenden
+mit dem vorhandenen Sprachmaterial kreativ
+umgehen, um neue Ausdrucksweisen zu
+erschliessen
+den Schreibprozess planen (d.h. mit
+Textproduktionsstrategien wie Brainstorming,
+Gliederung der Ideen, Entwerfen und Überarbeiten
+umgehen)
+
+
+
+
+
+
+Synonymie, Antonymie,
+Definition von Wörtern,
+Paraphrasen
+Erstellen von Mind-Maps für
+kleinere persönliche Texte
+oder mündliche Beiträge
+Gedichte
+Sprachspiele
+
+Seite 48
+
+Lehrplan
+Informatikmittelschule 2015
+1
+
+4.4. Interaktionsstrategien
+
+
+
+
+
+
+5.
+
+2
+
+5. Soziokulturelle
+Merkmale
+
+Die Lernenden können
+
+2
+
+5.1. Soziokulturelle
+Unterschiede und
+Höflichkeitskonventionen
+
+
+
+
+
+5.
+
+einfache Gespräche über vertraute oder persönlich
+interessierende Themen führen
+Teile von Gesagtem wiederholen
+andere bitten, das Gesagte zu erklären
+paralinguistische Strategien wie Mimik, Gestik und
+Körpersprache bewusst anwenden
+
+6. Kultur und
+interkulturelle
+Verständigung
+
+Die Lernenden können
+
+1
+
+6.1. Persönliches und
+berufliches Umfeld
+
+
+
+Erfahrungen aus ihrem gewohnten Umfeld mit
+Berichten über ähnliche Ereignisse oder Situationen
+aus fremden Kulturen vergleichen
+
+1
+
+6.2. Zeitgeschehen und
+Medien
+
+
+
+Merkmale der Berichterstattung über Fragen des
+Zeitgeschehens in den Medien der Zielsprache
+erfassen und mit der Wahrnehmung der
+Sachverhalte in der eigenen Kultur vergleichen
+die Medienlandschaft in der Zielsprache in ihren
+Grundzügen verstehen
+
+2
+
+6.3. Wirtschaft und
+Gesellschaft
+
+
+
+
+
+1
+
+6.4. Staat und Recht
+
+
+
+
+
+Rollenspiele zu Szenen aus
+den literarischen Textes
+Rollenspiele zu geschäftlichen
+Situationen 
+Telefongespräche, etc.
+
+die wichtigsten soziokulturellen Unterschiede (Sitten,
+Denkweisen, Verhalten) zwischen der fremden und
+der eigenen Sprachgemeinschaft erkennen und
+angemessen handeln
+die wichtigsten Höflichkeitskonventionen anwenden
+(z.B. die formalen Anredeformen, korrekte Dankesund Grussformeln)
+
+14
+
+
+
+
+
+aus dem eigenen Erfahrungsbereich vertraute
+Organisationsformen in Wirtschaft und Gesellschaft
+ansatzweise mit entsprechenden Erscheinungen im
+Bereich der Zielsprache vergleichen
+Aspekte der Schweiz als vielsprachiges Land mit
+unterschiedlichen kulturellen und wirtschaftlichen
+Eigenheiten in Grundzügen Aussenstehenden
+vorstellen
+
+
+
+
+
+
+Presse und elektronische
+Medien
+internationale Unternehmen in
+der Schweiz
+Aufbau eines Zeitungsartikels
+Ausdruck der eigenen
+Meinung zum aktuellen
+Zeitgeschehen
+
+
+
+Migration mit Thementag
+
+die Grundzüge der staatlichen Organisation und des
+Rechtswesens der Schweiz mit ähnlichen
+Erscheinungen in Ländern der Zielsprache
+vergleichen
+
+Seite 49
+
+Lehrplan
+Informatikmittelschule 2015
+2
+
+6.5. Wissenschaft, Umwelt
+und Kultur
+
+
+
+Analogien und Unterschiede in der
+Medienberichterstattung zu Fragen von
+Wissenschaft, Umwelt und Kultur erkennen
+
+
+
+
+
+6
+
+6.6. Literatur und andere
+Künste
+
+
+
+
+
+
+
+
+1
+
+6.7. Dokumentation
+interkultureller Erfahrungen
+
+
+
+literarische Texte (Kurzgeschichten, Gedichte,
+Theaterstücke, Textausschnitte aus längeren
+Werken) von unterschiedlicher Komplexität,
+vorzugsweise aus der zeitgenössischen Literatur,
+verstehen, einordnen und diskutieren
+bis zum Ende des 6. Semesters 3 ganze literarische
+Werke inhaltlich beschreiben und in ihrem
+gesellschaftlichen, geschichtlichen und kulturellen
+Umfeld situieren
+repräsentative Werke aus bildender Kunst, Film und
+anderen Künsten beschreiben, einordnen und
+diskutieren
+eigene Beobachtungen zu kulturellen Werken und
+Phänomenen vorlegen und Interpretationsansätze
+entwickeln
+
+
+
+
+
+
+
+
+
+
+
+Erzählungen,
+Kurzgeschichten, Krimis,
+Drehbücher, Romane,
+Theaterstücke / Niveau B2
+Beschreibung und Erklärung
+von Figuren, Handlungen,
+Beziehungen, Themen,
+Struktur
+narratologisches Vokabular
+(narrateur/narratrice, auteur,
+personnage, protagoniste,
+etc.)
+gesellschaftliche Aspekte
+Buch-/Filmkritik
+Literaturverfilmungen
+
+Vergleich der West- und
+Deutschschweizer
+Berichterstattung zu
+einem aktuellen Anlass
+Werbung in den Medien
+und Produktion von
+Werbefilmen
+
+
+
+Salon littéraire
+(kritische
+Gruppendiskussion über
+ein literarisches Werk mit
+Publikum)
+
+
+
+Exkursion mit Vor- und
+Nachbehandlung
+(Theater, Film,
+Ausstellungen)
+
+
+
+Geschichte: z.B. Shoa in
+Literatur und Geschichte
+
+z.B. mithilfe des Europäischen Sprachenportfolios
+(ESP) interkulturelle Erfahrungen persönlicher oder
+beruflicher Natur dokumentieren
+
+Seite 50
+
+Lehrplan
+Informatikmittelschule 2015
+6.
+
+8
+
+1. Rezeption
+
+Die Lernenden können
+
+4
+
+1.1. Hörverstehen und
+Seh-/ Hörverstehen
+
+
+
+
+4
+
+1.2. Leseverstehen
+
+
+
+
+
+6.
+
+in überblickbaren Sachinformationen über alltagsoder berufsbezogene Themen die Hauptaussagen
+und Einzelinformationen erkennen
+längere Redebeiträge und Vorträge verstehen und
+auch komplexerer Argumentation folgen, wenn das
+Thema einigermassen vertraut ist
+
+Niveau B2
+ Nachrichtensendungen,
+aktuelle Reportagen,
+Diskussionen, Spielfilme mit
+klarer Diktion in
+Standardsprache.
+ DELF-Hörtexte
+
+Texte nach gewünschten Informationen
+durchsuchen, um eine bestimmte Aufgabe zu lösen
+ein einsprachiges Wörterbuch zu Hilfe nehmen
+Artikel und Berichte über Probleme der Gegenwart
+lesen und verstehen, in denen die Schreibenden
+eine bestimmte Haltung oder einen bestimmten
+Standpunkt vertreten
+
+Niveau B2
+ auch anspruchsvollere
+Originaltexte (Literatur- und
+Sachtexte)
+ DELF-Textverständnis
+
+10
+
+2. Mündliche Produktion
+und Interaktion
+
+Die Lernenden können
+
+5
+
+2.1. Mündliche Produktion
+
+
+
+
+
+
+
+eine korrekte Aussprache pflegen
+mit einem erweiterten Wortschatz spontan und recht
+fliessend zurechtkommen
+Themen aus ihren Interessen- bzw. beruflichen
+Spezialgebieten zusammenhängend und detailliert
+präsentieren, dabei recht frei sprechen (Stichworte)
+und den Kontakt mit dem Publikum herstellen,
+Nachfragen beantworten
+Standpunkte zu aktuellen Fragen erläutern, Vor- und
+Nachteil verschiedener Möglichkeiten angeben
+
+Niveau B2
+
+Präsentationen, auch von
+Lektüren
+
+Erwerb der wichtigsten
+Verknüpfungsmittel zur
+logischen Präsentation von
+Inhalten
+
+Vorbereitung mündlicher
+Produktionen analog DELFPrüfung: Freier Bericht über
+längere Zeit anhand von
+Mind-Maps
+
+
+
+siehe auch 6.6.
+
+Seite 51
+
+Lehrplan
+Informatikmittelschule 2015
+5
+
+2.2. Mündliche Interaktion
+
+
+
+
+
+
+
+
+
+
+6.
+
+ein breites Spektrum sprachlicher Mittel (Wortschatz,
+Redewendungen, Grammatikstrukturen) flexibel und
+korrekt einsetzen, um sich der Situation und dem
+Gegenüber angepasst auszudrücken
+an Gesprächen und beruflichen Besprechungen über
+verschiedene Themen teilnehmen, persönliche
+Meinungen ausdrücken und Informationen
+austauschen
+zielorientiert kooperieren, an
+Dienstleistungsgesprächen (Begriff gemäss GER)
+teilnehmen und dabei die eigene Meinung und
+Reaktion begründen und erklären
+Interviews führen, indem sie detailliertere
+Informationen einholen und Aussagen
+zusammenfassen
+auch weniger routinemässige Situationen mündlich
+bewältigen (z.B. erklären, wenn etwas problematisch
+ist oder sich beschweren)
+
+6
+
+3. Schriftliche Produktion
+und Interaktion
+
+Die Lernenden können
+
+3
+
+3.1. Schriftliche Produktion
+
+
+
+
+
+die Regeln der Rechtschreibung, der Grammatik und
+der Textgestaltung so anwenden, dass die Texte
+verständlich sind
+In einem Text Argumente für und/oder gegen einen
+Standpunkt darlegen
+Verschiedene Textformen beherrschen
+
+Niveau B2
+ Vertiefung des Wortschatzes
+zur Argumentation
+ Kennenlernen der wichtigsten
+Verknüpfungsmittel
+ Vorbereitung schriftlicher
+Produktionen analog DELFPrüfung, z.B. Leserbriefe oder
+offizielle Briefe, in denen
+Anliegen vertreten werden,
+kurze Artikel
+
+
+
+adäquat auf Kundenanliegen eingehen
+
+
+
+
+
+3
+
+3.2. Schriftliche Interaktion
+
+Niveau B2
+ Konversationsübungen in
+verschiedenen Bereichen der
+Gesellschaft, der Wirtschaft
+und Politik, z.B.
+Gruppendiskussionen / TVDebatten
+ Grundwortschatz der
+Argumentation
+ Aufbau und Stichhaltigkeit der
+Argumentation
+ Feedbackkultur (z.B.
+Schülerfeedbacks nach
+Präsentationen)
+
+
+
+6.
+
+9
+
+6. Kultur und
+interkulturelle
+Verständigung
+
+Allgemeiner Brief,
+Reservationen, Anfragen,
+Offerten, Bestellungen,
+Reklamationen nach gängigen
+Normen
+Verwendung von
+Textbausteinen und
+Geschäftssprache
+
+Die Lernenden können
+
+Seite 52
+
+Lehrplan
+Informatikmittelschule 2015
+1
+
+6.1. Persönliches und
+berufliches Umfeld
+
+
+
+Erfahrungen aus ihrem gewohnten Umfeld mit
+Berichten über ähnliche Ereignisse oder Situationen
+aus fremden Kulturen vergleichen
+
+2
+
+6.2. Zeitgeschehen und
+Medien
+
+
+
+Merkmale der Berichterstattung über Fragen des
+Zeitgeschehens in den Medien der Zielsprache
+erfassen und mit der Wahrnehmung der
+Sachverhalte in der eigenen Kultur vergleichen
+die Medienlandschaft in der Zielsprache in ihren
+Grundzügen verstehen
+
+
+
+2
+
+6.3. Wirtschaft und
+Gesellschaft
+
+
+
+
+
+6.4. Staat und Recht
+
+
+
+die Grundzüge der staatlichen Organisation und des
+Rechtswesens der Schweiz mit ähnlichen
+Erscheinungen in Ländern der Zielsprache
+vergleichen
+
+1
+
+6.5. Wissenschaft, Umwelt
+und Kultur
+
+
+
+Analogien und Unterschiede in der
+Medienberichterstattung zu Fragen von
+Wissenschaft, Umwelt und Kultur erkennen
+
+2
+
+6.6. Literatur und andere
+Künste
+
+
+
+literarische Originaltexte (Kurzgeschichten, Gedichte,
+Theaterstücke, Textausschnitte aus längeren
+Werken) sowie Comics und Lieder von
+unterschiedlicher Komplexität, vorzugsweise aus der
+zeitgenössischen Literatur, verstehen, einordnen und
+diskutieren
+bis zum Ende des 6. Semesters 3 ganze literarische
+Werke inhaltlich beschreiben und in ihrem
+gesellschaftlichen, geschichtlichen und kulturellen
+Umfeld situieren
+repräsentative Werke aus bildender Kunst, Film und
+anderen Künsten beschreiben, einordnen und
+diskutieren
+eigene Beobachtungen zu kulturellen Werken und
+Phänomenen vorlegen und Interpretationsansätze
+entwickeln
+
+
+
+
+
+
+
+
+Presse und elektronische
+Medien
+internationale Unternehmen in
+der Schweiz
+Aufbau eines Zeitungsartikels
+Ausdruck der eigenen
+Meinung zum aktuellen
+Zeitgeschehen
+
+aus dem eigenen Erfahrungsbereich vertraute
+Organisationsformen in Wirtschaft und Gesellschaft
+ansatzweise mit entsprechenden Erscheinungen im
+Bereich der Zielsprache vergleichen
+Aspekte der Schweiz als vielsprachiges Land mit
+unter-schiedlichen kulturellen und wirtschaftlichen
+Eigenheiten in Grundzügen Aussenstehenden
+vorstellen
+
+1
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Erzählungen,
+Kurzgeschichten, Krimis,
+Drehbücher, Romane,
+Theaterstücke / Niveau B2
+Beschreibung und Erklärung
+von Figuren, Handlungen,
+Beziehungen, Themen,
+Struktur
+narratologisches Vokabular
+(narrateur/narratrice, auteur,
+personnage, protagoniste,
+etc.)
+gesellschaftliche Aspekte
+Buch-/Filmkritik
+Literaturverfilmungen
+
+
+
+
+Tandem- oder
+Gruppenlektüre
+siehe auch 4. und 5.
+Semester 6.6.
+
+Seite 53
+
+Lehrplan
+Informatikmittelschule 2015
+
+Fach Englisch
+1. Allgemeines
+
+Grundlagen
+
+- Verordnung über die eidgenössische Berufsmaturität (Berufsmaturitätsverordnung BMV) 2009
+- Rahmenlehrplan für die Berufsmaturität 2012
+- Verordnung SBFI, Informatikerin/Informatiker vom November 2013
+- Bildungsplan Informatikerin/Informatiker EFZ Fachrichtung Applikationsentwicklung vom November 2013
+1. Sem.
+
+Lektionenverteilung
+
+Schlussprüfung
+
+4
+
+2. Sem.
+4
+
+3. Sem.
+3
+
+4. Sem.
+3
+
+ENTWEDER Cambridge First (oder
+Advanced oder Proficiency)
+Certificate in English (extern) ODER
+Interne Schlussprüfung auf Niveau
+B2, die alle vier Sprachkompetenzen Einbezug in Abschlusszertifikate
+(Hörverstehen, Leseverstehen,
+Sprechen, Schreiben) umfasst
+(vgl. Änderungen Artikel 23 BMV
+gültig ab 1. August 2016)
+
+5. Sem.
+
+6. Sem.
+
+KSBA: 3
+KSBA: 3
+AKSA: 4 (3 ab SJ AKSA: 2 (3 ab SJ
+18/19)
+18/19)
+
+BM und EFZ
+
+2. Allgemeine Bildungsziele
+2. Allgemeine Bildungsziele
+Fremdsprachen sind in der mehrsprachigen Schweiz und in einer globalisierten Welt eine unerlässliche Voraussetzung für die Pflege zwischenmenschlicher
+Beziehungen und für eine erfolgreiche berufliche Tätigkeit im In- und Ausland. Sie sichern die Studierfähigkeit, motivieren zum selbstverantwortlichen und
+lebenslangen Lernen und bilden die Persönlichkeit, indem andere Kulturen erschlossen sowie Gemeinsamkeiten und Unterschiede zur eigenen kulturellen
+Herkunft entdeckt werden.
+Die Lerngebiete und fachlichen Kompetenzen werden hauptsächlich durch interaktives Sprachhandeln vermittelt und gefestigt. Die Lernenden erweitern das
+sprachliche Repertoire und entwickeln Kommunikationsstrategien in unterschiedlichen Lernsituationen sowie in Verbindung mit anderen Fächern. Der
+Kompetenzaufbau wird auf Schulebene weiter unterstützt durch Immersionsprojekte und Aufenthalte in anderen Sprachgebieten.
+Im Fremdsprachenunterricht gilt der Grundsatz der integrierten Kompetenzen. Die Unterrichtseinheiten zeichnen sich dadurch aus, dass sich die Lerngebiete
+gegenseitig durchdringen und dass mehrere Kompetenzen ineinander greifen (z.B. ein Thema wird im Unterrichtsgespräch oder mittels eines Hörbeispiels
+Seite 54
+
+Lehrplan
+Informatikmittelschule 2015
+
+eingeführt, anschliessend wird dazu ein Text gelesen und sein kultureller Hintergrund erschlossen; zum Abschluss beantworten die Lernenden schriftlich
+vorgegebene Verständnisfragen). Im gesamten Kompetenzerwerb wie auch in der Auseinandersetzung mit kulturellen Themen werden sprachliche
+Lernstrategien eingeübt.
+Eines der Lerngebiete ist der interkulturellen Verständigung und der Kultur gewidmet, wobei neben Literatur und anderen Künsten auch Wissenschaft, Technik,
+Wirtschaft und Politik in ihren kulturell bedeutsamen Aspekten betrachtet werden.
+Als Bezugsrahmen für den Unterricht im Bereich der vier Grundfertigkeiten (Hörverstehen, Lesen, Sprechen, Schreiben) dient der Gemeinsame Europäische
+Referenzrahmen für Sprachen (GER). Am Ende des Berufsmaturitätsunterrichts verfügen die Lernenden über Mindestkompetenzen im Bereich des Niveaus B2,
+was durch erfolgreiches Bestehen des Cambridge First Certificate in English bestätigt wird.
+Konkret bedeutet dies, dass der Studierende / die Studierende „[…] die Hauptinhalte komplexer Texte zu konkreten und abstrakten Themen verstehen [kann]; [er oder sie]
+versteht im eigenen Spezialgebiet auch Fachdiskussionen. Kann sich so spontan und fliessend verständigen, dass ein normales Gespräch mit Muttersprachlern ohne grössere
+Anstrengung auf beiden Seiten gut möglich ist. Kann sich zu einem breiten Themenspektrum klar und detailliert ausdrücken, einen Standpunkt zu einer aktuellen Frage
+erläutern und die Vor- und Nachteile verschiedener Möglichkeiten angeben.“ (vgl. http://www.europaeischer-referenzrahmen.de/. Zugriff: 03.05.2015).
+
+3. Überfachliche Kompetenzen
+Die Lernenden werden in den folgenden überfachlichen Kompetenzen besonders gefördert:
+
+
+
+
+
+
+
+Reflexive Fähigkeiten: die eigenen Sprachkenntnisse einschätzen, dazu Bilanz ziehen und Lernschritte planen
+Sozialkompetenz: mit Meinungen anderer sowie mit Widerständen und Konflikten konstruktiv umgehen
+Sprachkompetenz: Interpretations-, Kommunikations- und Präsentationsstrategien einsetzen; Sprache als grundlegendes Medium von Kommunikation,
+Welterschliessung und Identitätsbildung verstehen
+Interkulturelle Kompetenz: den eigenen kulturellen Hintergrund kennen, Offenheit gegenüber anderen Kulturen entwickeln und sich in den Dialog der Kulturen
+einbringen; gesellschaftliche Entwicklungen in Gegenwart und Geschichte wahrnehmen und vergleichen
+Arbeits- und Lernverhalten: effiziente Lern- und Arbeitsstrategien entwickeln sowie diese selbstständig und kooperativ anwenden und auswerten
+Umgang mit Informations- und Kommunikationstechnologien (IKT-Kompetenzen): IKT zur Informationsgewinnung und -vermittlung selbstständig und bewusst
+einsetzen (Recherchen, Textverarbeitung, Präsentationen); Onlinehilfen wie Wörterbücher und Lernprogramme für selbstständiges Lernen nutzen; webbasierte
+Plattformen zur Kommunikation und Publikation im persönlichen und fachlichen Bereich verwenden
+
+zusätzlich:
+
+Fremdsprachenaufenthalte: Sprachaufenthalte können einen echten Kontakt mit anderen Kulturen ermöglichen und die Sozialkompetenz fördern. Die
+Lernenden tauchen in die Sprache ein, sind umgeben davon und profitieren somit von einem «bain linguistique». Ausserdem befassen sie sich über einen
+Zeitraum von drei bis vier Wochen intensiver mit der Fremdsprache, als sie das während der regulären Schulzeit können, wodurch ein hoher Lernfortschritt
+gegeben ist. Die Sprachaufenthalte finden vor den Zertifikatsprüfungen statt und ermöglichen dadurch eine optimale Vorbereitung darauf.
+
+Seite 55
+
+Lehrplan
+Informatikmittelschule 2015
+
+4. Lerngebiete und fachliche Kompetenzen
+Sem.
+
+Richtwerte
+Lektionen
+
+1
+
+15
+
+1
+
+10
+
+Lerngebiete und Teilgebiete
+
+1. Rezeption
+1.1. Hörverstehen und Seh-/
+Hörverstehen
+
+
+
+in überblickbaren Sachinformationen über Alltagsthemen
+die Hauptaussagen und Einzelinformationen erkennen
+Reden oder Gespräche verstehen, wenn deutlich und in
+der Standardsprache gesprochen wird
+
+
+
+Kurze Mitteilungen (private und
+öffentliche Durchsagen)
+verstehen
+
+Interpretationsstrategien,
+reflexive Fähigkeiten,
+Konzentrationsfähigkeit
+
+einfache und kurze Texte nach gewünschten
+Informationen durchsuchen, um eine bestimmte Aufgabe
+zu lösen
+
+
+
+Lesen von Texten zu vertrauten
+Themen; einfache
+Zeitungsmeldungen, Berichte
+
+Lesetechniken, Methoden des
+scanning / skimming
+
+eine gut verständliche Aussprache pflegen und die
+wichtigsten phonetischen Regeln richtig anwenden
+mit dem zur Verfügung stehenden Wortschatz in
+Alltagssituationen leicht zögernd oder mithilfe von
+Umschreibungen zurechtkommen
+
+
+
+Aussprache anhand von
+Lernplattformen ansehen,
+lernen, üben
+
+Wege zur Selbstkontrolle der
+Aussprache
+Selbstvertrauen beim
+Anwenden und Sprechen einer
+Fremdsprache
+
+ein breites Spektrum einfacher sprachlicher Mittel
+(Wortschatz, Strukturen) so flexibel und korrekt
+einsetzen, dass sich die Lernenden ohne allzu störende
+Pausen der Situation und dem Gegenüber angepasst
+ausdrücken
+an Gesprächen über vertraute Themen teilnehmen,
+persönliche Meinungen ausdrücken und Informationen
+austauschen
+
+
+
+In Partnerarbeit Informationen
+erfragen
+Automatisieren von typischen
+Wendungen in Alltagssituationen
+(z.B. Smalltalk)
+
+Vertreten der eigenen Meinung
+und der eigenen Interessen
+Problemlösungsstrategien und
+Reaktionen auf Veränderungen
+Gesprächsführung und
+adäquate Reaktion auf das
+Gegenüber
+
+wichtige Aussagen zu Themen von persönlichem oder
+aktuellem Interesse (z.B. den Wetterbericht oder
+technische Anweisungen) mit einfachen Formulierungen
+oder mithilfe von Umschreibungen weitergeben
+
+
+
+5
+
+1.2. Leseverstehen
+
+
+
+15
+
+2. Mündliche Produktion
+und Interaktion
+
+Die Lernenden können:
+
+5
+
+2.1. Mündliche Produktion
+
+
+
+1
+
+
+
+1
+
+8
+
+2.2. Mündliche Interaktion
+
+
+
+1
+
+
+2
+
+2.3. Sprachmittlung/
+Mediation (Begriff
+gemäss GER): mündlich
+aus der eigenen oder
+der Zielsprache
+
+
+
+15
+
+3. Schriftliche Produktion
+und Interaktion
+
+Die Lernenden können:
+
+1
+
+1
+
+IDAF / POU / Hinweise /
+Empfehlungen
+
+Die Lernenden können:
+
+
+
+1
+
+Unterrichtsinhalte /
+Konkretisierungen
+
+Fachliche Kompetenzen
+
+
+
+Mediation von einer Sprache zur
+anderen Sprache, Informationen
+aus Diskussionsrunden
+weitergeben
+
+Seite 56
+
+Lehrplan
+Informatikmittelschule 2015
+6
+
+3.1. Schriftliche Produktion
+
+
+
+
+
+1
+
+7
+
+3.2. Schriftliche Interaktion
+
+1
+
+
+
+in Briefen und Mitteilungen einfache Informationen
+austauschen
+Notizen mit einfachen Informationen schreiben
+
+
+
+die wichtigsten Inhalte vertrauter mündlicher und
+schriftlicher Texte mit einfachen Formulierungen oder
+mithilfe eines Wörterbuches für andere Personen
+notieren
+
+Elektronische und konventionelle
+Wörterbücher anwenden
+können, um Rechtschreibung
+selbständig zu überprüfen
+Anhand von Textbeispielen
+Kriterien zur Gestaltung und
+Gliederung erarbeiten
+Tagebucheinträge, Blogs,
+Zusammenfassungen, freies
+Schreiben, adressatengerechtes
+Schreiben (effect on target
+reader) üben
+
+Textgestaltungskompetenz
+Bewusstsein für
+unterschiedliche Sprachebenen
+
+Checklisten mit Textbausteinen
+erstellen
+Stichwortartige Bemerkungen in
+adäquaten Text umformulieren
+
+Fähigkeit zur schriftlichen
+Verständigung
+
+
+
+Mediation von einer Sprache zur
+anderen Sprache, Informationen
+aus Texten weitergeben
+
+Anwendung von
+Mediationsstrategien,
+Erkennen und Wiedergabe von
+Kernpunkten eines Textes
+
+Sprachenlernen mittels Checklisten und Einträgen im
+Dossier in ihrem Sprachenportfolio evaluieren
+mit Hilfe des Sprachenportfolios und mit Unterstützung
+der Lehrperson Ziele zu ihren sprachlichen Kompetenzen
+formulieren und Lernschritte planen
+über das Erlernen von verschiedenen Sprachen
+nachdenken
+
+
+
+Geeignete Testformate (z.B. in
+Form eines Placement Tests)
+anbieten
+Elektronische Möglichkeiten des
+Vokabellernens anhand von
+geeigneten Apps und geeigneten
+Webseiten
+
+Reflexion über eigene
+Lernfortschritte
+Verbesserungsmassnahmen
+formulieren
+
+einfache Verstehensstrategien einsetzen (z.B. beim Hören
+und Lesen Schlüsselwörter erkennen oder Wörter aus
+dem Kontext erschliessen)
+erste Lesestrategien wie überfliegendes Lesen, selektives
+Lesen, Querlesen gezielt einsetzen
+Wörterbücher und elektronische Medien als Lernhilfen
+adäquat anwenden
+
+
+
+Verständigungsprobleme
+erkennen; Verwendung von
+zweisprachigen und von Online
+Wörterbüchern
+Lesetechniken, Methoden des
+scanning / skimming
+
+Verständnis von Kernpunkten
+eines Textes
+Kritisch-forschendes Denken
+Umgang mit Komplexität
+
+3.3. Sprachmittlung/
+Mediation (Begriff
+gemäss GER):
+schriftlich aus der
+eigenen oder der
+Zielsprache
+
+
+
+6
+
+4. Sprachreflexion und
+Strategien
+
+Die Lernenden können:
+
+1
+
+4.1. Selbstevaluation
+
+
+
+
+1
+
+2
+
+1
+
+
+
+2
+1
+
+1
+
+
+
+die Regeln der Rechtschreibung und Textgestaltung so
+anwenden, dass die Texte verständlich sind
+zu vertrauten Themen einfache, zusammenhängende,
+kurze Texte verfassen
+kurze Berichte in einem üblichen Standardformat
+schreiben, um Sachinformationen weiterzugeben und
+Handlungen zu begründen
+
+4.2. Rezeptionsstrategien
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Seite 57
+
+Lehrplan
+Informatikmittelschule 2015
+2
+
+4.3. Produktionsstrategien
+
+
+
+1
+
+1
+
+4.4. Interaktionsstrategien
+
+
+
+Textsortenmerkmale erkennen
+und variabel anwenden
+
+Bewusstsein für verschiedene
+schriftliche Sprachebenen
+(register)
+
+einfache Gespräche über vertraute oder interessierende
+Themen führen
+Teile von Gesagtem wiederholen
+andere bitten, das Gesagte zu erklären
+
+
+
+
+
+einfache Rollenspiele
+Diskussionen in kleinen Gruppen
+Mündliche Berichterstattung von
+einem Geschehen
+
+Bedeutung der nonverbalen
+Elemente der Kommunikation
+wie auch der passenden
+Sprachebene verstehen und
+korrekt einsetzen
+
+
+
+Rollenspiele
+
+Kommunikationsfähigkeit,
+Sozialkompetenzen,
+Umgangsformen
+
+5. Soziokulturelle Merkmale
+
+Die Lernenden können:
+
+3
+
+5.1. Soziokulturelle
+Unterschiede und
+Höflichkeitskonvention
+en
+
+
+
+6
+
+6. Kultur und interkulturelle
+Verständigung
+
+Die Lernenden können:
+
+1
+
+6.1. Persönliches und
+berufliches Umfeld
+
+
+
+Erfahrungen aus ihrem gewohnten Umfeld mit Berichten
+über ähnliche Ereignisse oder Situationen aus fremden
+Kulturen vergleichen
+
+
+
+Bildgeschichten, Rollenspiele,
+Alltagssituationen einsetzen
+
+Selbstbewusstsein,
+Selbstmotivation,
+Lernstrategien,
+Umgangsformen
+
+1
+
+6.2. Zeitgeschehen und
+Medien
+
+
+
+die Medienlandschaft in der Zielsprache in ihren
+Grundzügen verstehen
+
+
+
+Nachrichtensendungen aus
+verschiedenen Medien
+vergleichen
+
+Medienbildung
+Informations- und
+Kommunikationstechnologien
+(IKT- Kompetenzen)
+
+1
+
+6.3. Wirtschaft und
+Gesellschaft
+
+
+
+Aspekte der Schweiz als vielsprachiges Land mit
+unterschiedlichen kulturellen und wirtschaftlichen
+Eigenheiten in Grundzügen Aussenstehenden vorstellen
+
+
+
+Unternehmen, Produkt oder
+Dienstleistungen präsentieren
+
+Kommunikationsfähigkeit
+
+1
+
+6.4. Staat und Recht
+
+
+
+die Grundzüge der staatlichen Organisation und des
+Rechtswesens der Schweiz mit anderen Ländern der
+Zielsprache vergleichen
+
+
+
+Verschiedene Staatsformen und
+Rechtswesen vergleichen
+
+Staatsformen USA, England,
+englischsprachiger Länder
+sowie deren Bildungssysteme
+und Rechtsformen
+kennenlernen
+
+1
+
+6.5. Wissenschaft, Umwelt
+und Kultur
+
+
+
+offensichtliche Analogien und Unterschiede in der
+Medienberichterstattung zu Fragen von Wissenschaft,
+Umwelt und Kultur erkennen
+
+
+
+Kulturelle Anlässe verschiedener
+Länder vergleichen
+
+Bewusstsein für kulturelle
+Unterschiede
+
+1
+
+1
+
+1
+
+1
+
+1
+
+mit dem vorhandenen Sprachmaterial umgehen, um
+neue Ausdrucksweisen zu erschliessen
+den Schreibprozess planen (d.h. mit
+Textproduktionsstrategien wie Brainstorming, Gliederung
+der Ideen, Entwerfen und Überarbeiten umgehen)
+
+3
+
+1
+
+1
+
+
+
+
+
+1
+
+1
+
+
+
+die wichtigsten Höflichkeitskonventionen anwenden (z.B.
+die formalen Anredeformen, korrekte Dankes- und
+Grussformeln)
+
+Seite 58
+
+Lehrplan
+Informatikmittelschule 2015
+1
+
+1
+
+6.6. Literatur und andere
+Künste
+
+
+
+
+
+kürzere literarische Texte, Comics und Lieder lesen und
+beschreiben sowie persönliche Reaktionen darauf
+formulieren
+Beispiele aus bildender Kunst und Film nach Anleitung
+beschreiben sowie Beobachtungen und Eindrücke dazu
+formulieren
+Werke im gesellschaftlichen und geschichtlichen Umfeld
+einordnen
+
+
+
+In einfacher Sprache
+geschriebene Erzählungen und
+Kurzgeschichten
+
+Methodenkompetenzen,
+Lesetechnik, Kreativität
+Neugierde, Selbstmotivation
+
+Seite 59
+
+Lehrplan
+Informatikmittelschule 2015
+
+Sem.
+
+Richtwerte
+Lektionen
+
+2
+
+15
+
+2
+
+10
+
+Lerngebiete und Teilgebiete
+
+1. Rezeption
+1.1. Hörverstehen und Seh-/
+Hörverstehen
+
+
+
+in überblickbaren Sachinformationen über Alltagsthemen
+die Hauptaussagen und Einzelinformationen erkennen
+Reden oder Gespräche verstehen, wenn deutlich und in
+der Standardsprache gesprochen wird
+
+
+
+Kurze Mitteilungen (private und
+öffentliche Durchsagen)
+verstehen
+
+Interpretationsstrategien,
+reflexive Fähigkeiten,
+Konzentrationsfähigkeit
+
+einfache und kurze Texte nach gewünschten
+Informationen durchsuchen, um eine bestimmte Aufgabe
+zu lösen
+
+
+
+Lesen von Texten zu vertrauten
+Themen; einfache
+Zeitungsmeldungen, Berichte
+
+Lesetechniken, Methoden des
+scanning / skimming
+
+eine gut verständliche Aussprache pflegen und die
+wichtigsten phonetischen Regeln richtig anwenden
+mit dem zur Verfügung stehenden Wortschatz in
+Alltagssituationen leicht zögernd oder mithilfe von
+Umschreibungen zurechtkommen
+
+
+
+Aussprache anhand von
+Lernplattformen ansehen,
+lernen, üben
+
+Wege zur Selbstkontrolle der
+Aussprache
+Selbstvertrauen beim
+Anwenden und Sprechen einer
+Fremdsprache
+
+ein breites Spektrum einfacher sprachlicher Mittel
+(Wortschatz, Strukturen) so flexibel und korrekt
+einsetzen, dass sich die Lernenden ohne allzu störende
+Pausen der Situation und dem Gegenüber angepasst
+ausdrücken
+an Gesprächen über vertraute Themen teilnehmen,
+persönliche Meinungen ausdrücken und Informationen
+austauschen
+auch weniger routinemässige Situationen mündlich
+bewältigen (z.B. erklären, wenn etwas problematisch ist,
+oder sich beschweren)
+
+
+
+In Partnerarbeit Informationen
+erfragen
+Automatisieren von typischen
+Wendungen in Alltagssituationen
+(z.B. Smalltalk)
+Rollenspiele üben: z.B. Termine
+vereinbaren, verschieben, sich
+entschuldigen, Gründe für
+Terminwechsel angeben
+
+Vertreten der eigenen Meinung
+und der eigenen Interessen
+Problemlösungsstrategien und
+Reaktionen auf Veränderungen
+Gesprächsführung und
+adäquate Reaktion auf das
+Gegenüber
+
+wichtige Aussagen zu Themen von persönlichem oder
+aktuellem Interesse (z.B. den Wetterbericht oder
+technische Anweisungen) mit einfachen Formulierungen
+oder mithilfe von Umschreibungen weitergeben
+
+
+
+5
+
+1.2. Leseverstehen
+
+
+
+15
+
+2. Mündliche Produktion
+und Interaktion
+
+Die Lernenden können:
+
+5
+
+2.1. Mündliche Produktion
+
+
+
+2
+
+
+
+2
+
+8
+
+2.2. Mündliche Interaktion
+
+
+
+
+
+2
+
+
+
+2
+2
+
+IDAF / POU / Hinweise /
+Empfehlungen
+
+Die Lernenden können:
+
+
+
+2
+
+Unterrichtsinhalte /
+Konkretisierungen
+
+Fachliche Kompetenzen
+
+
+
+2.3.
+Sprachmittlung/Mediat
+ion (Begriff gemäss
+GER): mündlich aus der
+eigenen oder der
+Zielsprache
+
+
+
+
+Mediation von einer Sprache zur
+anderen Sprache, Informationen
+aus Diskussionsrunden
+weitergeben
+
+Seite 60
+
+Lehrplan
+Informatikmittelschule 2015
+2
+
+15
+
+3. Schriftliche Produktion
+und Interaktion
+
+Die Lernenden können:
+
+6
+
+3.1. Schriftliche Produktion
+
+
+
+
+
+2
+
+7
+
+3.2. Schriftliche Interaktion
+
+2
+
+
+2
+
+
+
+3.3.
+Sprachmittlung/Mediat
+ion (Begriff gemäss
+GER): schriftlich aus
+der eigenen oder der
+Zielsprache
+
+2
+
+2
+
+
+
+
+
+in Briefen und Mitteilungen einfache Informationen
+austauschen
+Notizen mit einfachen Informationen schreiben
+
+
+
+die wichtigsten Inhalte vertrauter mündlicher und
+schriftlicher Texte mit einfachen Formulierungen oder
+mithilfe eines Wörterbuches für andere Personen
+notieren
+
+Elektronische und konventionelle
+Wörterbücher anwenden
+können, um Rechtschreibung
+selbständig zu überprüfen
+Anhand von Textbeispielen
+Kriterien zur Gestaltung und
+Gliederung erarbeiten
+Tagebucheinträge, Blogs,
+Telefon-Notizen,
+Zusammenfassungen, freies
+Schreiben, adressatengerechtes
+Schreiben (effect on target
+reader) üben
+
+Textgestaltungskompetenz
+Bewusstsein für
+unterschiedliche Sprachebenen
+
+Checklisten mit Textbausteinen
+erstellen
+Stichwortartige Bemerkungen in
+adäquaten Text umformulieren
+
+Fähigkeit zur schriftlichen
+Verständigung
+
+
+
+Mediation von einer Sprache zur
+anderen Sprache, Informationen
+aus Texten weitergeben
+
+Anwendung von
+Mediationsstrategien,
+Erkennen und Wiedergabe von
+Kernpunkten eines Textes
+
+einfache Verstehensstrategien einsetzen (z.B. beim Hören
+und Lesen Schlüsselwörter erkennen oder Wörter aus
+dem Kontext erschliessen)
+erste Lesestrategien wie überfliegendes Lesen, selektives
+Lesen, Querlesen gezielt einsetzen
+Wörterbücher und elektronische Medien als Lernhilfen
+adäquat anwenden
+
+
+
+Verständigungsprobleme
+erkennen; Verwendung von
+zweisprachigen und von Online
+Wörterbüchern
+Lesetechniken, Methoden des
+scanning / skimming
+
+Verständnis von Kernpunkten
+eines Textes
+Kritisch-forschendes Denken
+Umgang mit Komplexität
+
+mit dem vorhandenen Sprachmaterial umgehen, um
+neue Ausdrucksweisen zu erschliessen
+den Schreibprozess planen (d.h. mit
+Textproduktionsstrategien wie Brainstorming, Gliederung
+der Ideen, Entwerfen und Überarbeiten umgehen)
+
+
+
+Textsortenmerkmale erkennen
+und variabel anwenden
+
+Bewusstsein für verschiedene
+schriftliche Sprachebenen
+(register)
+
+4
+
+4. Sprachreflexion und
+Strategien
+
+Die Lernenden können:
+
+1
+
+4.2. Rezeptionsstrategien
+
+
+
+
+2
+
+
+1
+2
+
+die Regeln der Rechtschreibung und Textgestaltung so
+anwenden, dass die Texte verständlich sind
+zu vertrauten Themen einfache, zusammenhängende,
+kurze Texte verfassen
+kurze Berichte in einem üblichen Standardformat
+schreiben, um Sachinformationen weiterzugeben und
+Handlungen zu begründen
+
+4.3. Produktionsstrategien
+
+
+
+
+
+
+
+
+
+
+
+Seite 61
+
+Lehrplan
+Informatikmittelschule 2015
+2
+
+4.4. Interaktionsstrategien
+
+
+
+
+2
+
+2
+
+einfache Gespräche über vertraute oder interessierende
+Themen führen
+Teile von Gesagtem wiederholen
+andere bitten, das Gesagte zu erklären
+
+einfache Rollenspiele
+Diskussionen in kleinen Gruppen
+Mündliche Berichterstattung von
+einem Geschehen
+
+Bedeutung der nonverbalen
+Elemente der Kommunikation
+wie auch der passenden
+Sprachebene verstehen und
+korrekt einsetzen
+
+
+
+Rollenspiele
+
+Kommunikationsfähigkeit,
+Sozialkompetenzen,
+Umgangsformen
+
+5. Soziokulturelle Merkmale
+
+Die Lernenden können:
+
+2
+
+5.1. Soziokulturelle
+Unterschiede und
+Höflichkeitskonvention
+en
+
+
+
+9
+
+6. Kultur und interkulturelle
+Verständigung
+
+Die Lernenden können:
+
+1
+
+6.1. Persönliches und
+berufliches Umfeld
+
+
+
+Erfahrungen aus ihrem gewohnten Umfeld mit Berichten
+über ähnliche Ereignisse oder Situationen aus fremden
+Kulturen vergleichen
+
+
+
+Bildgeschichten, Rollenspiele,
+Alltagssituationen einsetzen
+
+Selbstbewusstsein,
+Selbstmotivation,
+Lernstrategien,
+Umgangsformen
+
+1
+
+6.2. Zeitgeschehen und
+Medien
+
+
+
+die Medienlandschaft in der Zielsprache in ihren
+Grundzügen verstehen
+
+
+
+Nachrichtensendungen aus
+verschiedenen Medien
+vergleichen
+einfache Podcasts und
+Onlineberichterstattungen
+einsetzen
+
+Medienbildung
+Informations- und
+Kommunikationstechnologien
+(IKT- Kompetenzen)
+
+2
+
+Höflichkeitskonventionen anwenden (z.B. die formalen
+Anredeformen, korrekte Dankes- und Grussformeln)
+
+
+
+2
+
+1
+
+6.3. Wirtschaft und
+Gesellschaft
+
+
+
+Aspekte der Schweiz als vielsprachiges Land mit
+unterschiedlichen kulturellen und wirtschaftlichen
+Eigenheiten in Grundzügen Aussenstehenden vorstellen
+
+
+
+Unternehmen, Produkt oder
+Dienstleistungen präsentieren
+
+Kommunikationsfähigkeit
+
+1
+
+6.4. Staat und Recht
+
+
+
+die Grundzüge der staatlichen Organisation und des
+Rechtswesens der Schweiz mit anderen Ländern der
+Zielsprache vergleichen
+
+
+
+Verschiedene Staatsformen und
+Rechtswesen vergleichen
+
+Staatsformen USA, England,
+englischsprachiger Länder
+sowie deren Bildungssysteme
+und Rechtsformen
+kennenlernen
+
+1
+
+6.5. Wissenschaft, Umwelt
+und Kultur
+
+
+
+offensichtliche Analogien und Unterschiede in der
+Medienberichterstattung zu Fragen von Wissenschaft,
+Umwelt und Kultur erkennen
+
+
+
+Kulturelle Anlässe verschiedener
+Ländervergleichen
+
+Bewusstsein für kulturelle
+Unterschiede
+
+2
+
+2
+
+2
+
+
+
+
+
+2
+
+2
+
+2
+
+
+
+Seite 62
+
+Lehrplan
+Informatikmittelschule 2015
+4
+
+2
+
+6.6. Literatur und andere
+Künste
+
+
+
+
+
+kürzere literarische Texte, Comics und Lieder lesen und
+beschreiben sowie persönliche Reaktionen darauf
+formulieren
+Beispiele aus bildender Kunst und Film nach Anleitung
+beschreiben sowie Beobachtungen und Eindrücke dazu
+formulieren
+Werke im gesellschaftlichen und geschichtlichen Umfeld
+einordnen
+
+
+
+In einfacher Sprache
+geschriebene Erzählungen und
+Kurzgeschichten, Novellen und
+kürzere Romane
+
+Methodenkompetenzen,
+Lesetechnik, Kreativität
+Neugierde, Selbstmotivation
+
+Seite 63
+
+Lehrplan
+Informatikmittelschule 2015
+
+Sem.
+
+Richtwerte
+Lektionen
+
+Lerngebiete und Teilgebiete
+
+Fachliche Kompetenzen
+
+3
+
+14
+
+1. Rezeption
+
+Die Lernenden können:
+
+3
+
+8
+
+1.1. Hörverstehen und Seh-/
+Hörverstehen
+
+
+
+
+6
+
+1.2. Leseverstehen
+
+
+
+3
+
+Unterrichtsinhalte /
+Konkretisierungen
+
+IDAF / POU / Hinweise /
+Empfehlungen
+
+in überblickbaren Sachinformationen über alltags- oder
+berufsbezogene Themen die Hauptaussagen und
+Einzelinformationen erkennen
+Reden oder Gespräche vorwiegend aus dem eigenen
+Fachgebiet verstehen, wenn deutlich und in der
+Standardsprache gesprochen wird
+
+
+
+Verschiedenste Formen der
+Kommunikation anhand von
+Interviews, Gesprächen,
+Nachrichtenausschnitten, TVProgrammen etc. vorstellen und
+diskutieren
+
+Interpretationsstrategien,
+reflexive Fähigkeiten,
+Konzentrationsfähigkeit
+
+vertraute Texte nach gewünschten Informationen
+durchsuchen, um eine bestimmte Aufgabe zu lösen
+
+
+
+Lesen von Zeitschriften (z.B.
+Spotlight, Spot On),
+Zeitungsartikel, Reiseführer etc.
+Gruppenpuzzle erstellen
+
+Lesetechniken, Methoden des
+scanning / skimming
+Globalverständnis von Texten
+
+Aussprache anhand von
+Lernplattformen lernen und
+üben
+Kurzvorträge
+
+Wege zur Selbstkontrolle der
+Aussprache
+Selbstvertrauen beim
+Anwenden und Sprechen einer
+Fremdsprache
+Argumentationsfähigkeit
+
+
+3
+
+17
+
+2. Mündliche Produktion
+und Interaktion
+
+Die Lernenden können:
+
+5
+
+2.1. Mündliche Produktion
+
+
+
+
+3
+
+
+eine gut verständliche Aussprache pflegen und die
+wichtigsten phonetischen Regeln richtig anwenden
+mit dem zur Verfügung stehenden Wortschatz in
+Alltagssituationen mithilfe von Umschreibungen
+zurechtkommen
+Themen aus ihren Interessen- bzw. beruflichen
+Spezialgebieten zusammenhängend präsentieren und
+Nachfragen beantworten
+
+
+
+
+
+Seite 64
+
+Lehrplan
+Informatikmittelschule 2015
+9
+
+2.2. Mündliche Interaktion
+
+
+
+
+
+
+3
+
+
+
+
+3
+
+Sprachmittlung/Mediat
+ion (Begriff gemäss
+GER): mündlich aus der
+eigenen oder der
+Zielsprache
+
+3
+
+3
+
+
+
+2.3.
+
+ein breites Spektrum einfacher sprachlicher Mittel
+(Wortschatz, Redewendungen, Strukturen) so einsetzen,
+dass sich die Lernenden ohne allzu störende Pausen der
+Situation und dem Gegenüber angepasst ausdrücken
+an Gesprächen und beruflichen Besprechungen über
+vertraute Themen teilnehmen, persönliche Meinungen
+ausdrücken und Informationen austauschen
+zielorientiert kooperieren, an Dienstleistungsgesprächen
+teilnehmen und dabei die eigene Meinung und Reaktion
+begründen und erklären
+Interviews führen, detailliertere Informationen einholen
+und Aussagen zusammenfassen
+auch weniger routinemässige Situationen mündlich
+bewältigen (z.B. erklären, wenn etwas problematisch ist,
+oder sich beschweren)
+
+
+
+wichtige Aussagen zu Themen von persönlichem oder
+aktuellem Interesse (z.B. den Wetterbericht oder
+technische Anweisungen) mit einfachen Formulierungen
+oder mithilfe von Umschreibungen weitergeben
+
+17
+
+3. Schriftliche Produktion
+und Interaktion
+
+Die Lernenden können:
+
+7
+
+3.1. Schriftliche Produktion
+
+
+
+
+
+3
+
+die Regeln der Rechtschreibung und Textgestaltung so
+anwenden, dass die Texte verständlich sind
+einfache, zusammenhängende Texte verfassen
+kurze Berichte in einem üblichen Standardformat
+schreiben, um Sachinformationen weiterzugeben und
+Handlungen zu begründen
+
+In Partnerarbeit Informationen
+erfragen
+Konversationsstrategien
+erkennen und üben
+Interviews führen, Resultate
+zusammenfassen und vorstellen
+Rollenspiele
+
+Vertreten der eigenen Meinung
+und der eigenen Interessen
+Problemlösungsstrategien und
+Reaktionen auf Veränderungen
+Gesprächsführung und
+adäquate Reaktion auf das
+Gegenüber
+
+
+
+Mediation von einer Sprache zur
+anderen Sprache, Informationen
+aus Diskussionsrunden
+weitergeben
+
+Selbstvertrauen in Bezug auf
+die eigene Kreativität und den
+Umgang mit Fragestellungen
+Anteilnahme am
+Tagesgeschehen
+
+
+
+Textbausteine erkennen und
+verwenden (linking devices,
+collocations)
+Textstrukturen üben
+Tagebucheinträge, Blogs,
+Zusammenfassungen, freies
+Schreiben, adressatengerechtes
+Schreiben (effect on target
+reader) üben
+Bewerbungsschreiben und CV
+verfassen
+
+Textgestaltungskompetenz
+Bewusstsein für
+unterschiedliche Sprachebenen
+Selbständigkeit und
+Eigenverantwortung
+
+Anhand von Musterbriefen
+Grundlagen der Korrespondenz
+(geschäftlich und privat)
+erarbeiten und wirksam
+anwenden
+Verständlichkeit im Austausch in
+Gruppen überprüfen
+
+Kommunikations- und
+Argumentationsfähigkeit
+Umgangsformen (register)
+Sozialkompetenz
+Eigenverantwortung
+
+
+
+
+
+
+
+
+
+6
+
+3.2. Schriftliche Interaktion
+
+
+
+
+in Briefen und Mitteilungen Informationen austauschen
+Notizen schreiben
+
+
+
+3
+
+
+Seite 65
+
+Lehrplan
+Informatikmittelschule 2015
+4
+
+Sprachmittlung/Mediat
+ion (Begriff gemäss
+GER): schriftlich aus
+der eigenen oder der
+Zielsprache
+
+3
+
+3
+
+
+
+3.3.
+
+Anwendung von
+Mediationsstrategien,
+Erkennen und Wiedergabe von
+Kernpunkten eines Textes
+
+eine Vielfalt von Verstehensstrategien einsetzen (z.B.
+beim Hören und Lesen Schlüsselwörter erkennen oder
+Wörter aus dem Kontext erschliessen)
+Lesestrategien wie überfliegendes Lesen, selektives
+Lesen, Querlesen, Vermutungen über den weiteren
+Textverlauf oder intelligentes Raten gezielt einsetzen
+Wörterbücher und elektronische Medien als Lernhilfen
+adäquat anwenden
+
+
+
+Lesestrategien anwenden,
+Querverweise visualisieren
+Sensibilität für die verschiedenen
+Leseziele mit Hilfe von
+Alltagstexten und –situationen
+fördern
+Gebrauch von Wörterbüchern
+und elektronischen Medien
+fördern und fordern
+
+Verständnis von Kernpunkten
+eines Textes
+Kritisch-forschendes Denken
+Umgang mit Komplexität
+
+mit dem vorhandenen Sprachmaterial kreativ umgehen,
+um neue Ausdrucksweisen zu erschliessen
+den Schreibprozess planen (d.h. mit
+Textproduktionsstrategien wie Brainstorming, Gliederung
+der Ideen, Entwerfen und Überarbeiten umgehen)
+
+
+
+Textsortenmerkmale erkennen
+und variabel anwenden
+
+Bewusstsein für verschiedene
+schriftliche Sprachebenen
+Kulturelle Unterschiede in der
+schriftlichen Kommunikation
+
+einfache Gespräche über vertraute oder interessierende
+Themen führen
+andere bitten, das Gesagte zu erklären
+paralinguistische Strategien wie Mimik, Gestik und
+Körpersprache bewusst anwenden
+
+
+
+
+
+einfache Rollenspiele
+Diskussionen in kleinen Gruppen
+Mündliche Berichterstattung von
+einem Geschehen
+Hinweise auf nonverbale und
+paraverbale Kommunikation
+geben
+
+Bedeutung der nonverbalen
+Elemente der Kommunikation
+wie auch der passenden
+Sprachebene verstehen und
+korrekt einsetzen
+Fähigkeit zum
+Perspektivenwechsel
+
+Anhand von Originaltexten,
+Filmen, Nachrichten kulturelle
+Unterschiede verdeutlichen und
+diskutieren
+Rollenspiele
+
+Kommunikationsfähigkeit,
+Sozialkompetenzen,
+Umgangsformen
+Aufgeschlossenheit und
+Neugier gegenüber einer
+anderen Kultur
+
+4. Sprachreflexion und
+Strategien
+
+Die Lernenden können:
+
+1
+
+4.2. Rezeptionsstrategien
+
+
+
+3
+
+
+1
+
+4.3. Produktionsstrategien
+
+
+
+
+3
+
+1
+
+4.4. Interaktionsstrategien
+
+
+
+
+
+3
+
+1
+
+5. Soziokulturelle Merkmale
+
+Die Lernenden können:
+
+1
+
+5.1. Soziokulturelle
+Unterschiede und
+Höflichkeitskonvention
+en
+
+
+
+3
+
+
+
+3
+
+Mediation von einer Sprache zur
+anderen Sprache, Informationen
+aus Texten weitergeben
+
+3
+
+
+
+3
+
+
+
+die wichtigsten Inhalte vertrauter mündlicher und
+schriftlicher Texte, je nach Situation, in der gemeinsamen
+oder in der eigenen Sprache mit einfachen
+Formulierungen oder mithilfe eines Wörterbuches für
+andere Personen notieren
+
+8
+
+6. Kultur und interkulturelle
+Verständigung
+
+die wichtigsten soziokulturellen Unterschiede (Sitten,
+Denkweisen, Verhalten) zwischen der fremden und der
+eigenen Sprachgemeinschaft erkennen und angemessen
+handeln
+Höflichkeitskonventionen anwenden (z.B. die formalen
+Anredeformen, korrekte Dankes- und Grussformeln)
+
+
+
+
+
+
+
+
+
+
+
+Die Lernenden können:
+
+Seite 66
+
+Lehrplan
+Informatikmittelschule 2015
+1
+
+6.1. Persönliches und
+berufliches Umfeld
+
+
+
+Erfahrungen aus ihrem gewohnten Umfeld mit Berichten
+über ähnliche Ereignisse oder Situationen aus fremden
+Kulturen vergleichen
+
+
+
+Medien, Bildgeschichten,
+Rollenspiele einsetzen
+
+Selbstbewusstsein,
+Selbstmotivation,
+Lernstrategien,
+Umgangsformen
+
+1
+
+6.2. Zeitgeschehen und
+Medien
+
+
+
+Merkmale der Berichterstattung über Fragen des
+Zeitgeschehens in den Medien der Zielsprache erfassen
+und mit der Wahrnehmung der Sachverhalte in der
+eigenen Kultur vergleichen
+die Medienlandschaft in der Zielsprache in ihren
+Grundzügen verstehen
+
+
+
+Nachrichtensendungen aus
+verschiedenen Medien
+vergleichen, diskutieren
+Reden analysieren und
+diskutieren
+Podcasts und
+Onlineberichterstattungen
+einsetzen
+
+Medienbildung
+Informations- und
+Kommunikationstechnologien
+(IKT- Kompetenzen)
+
+aus dem eigenen Erfahrungsbereich vertraute
+Organisationsformen in Wirtschaft und Gesellschaft
+ansatzweise mit entsprechenden Erscheinungen im
+Bereich der Zielsprache vergleichen
+Aspekte der Schweiz als vielsprachiges Land mit
+unterschiedlichen kulturellen und wirtschaftlichen
+Eigenheiten in Grundzügen Aussenstehenden vorstellen
+
+
+
+Unternehmen, Produkt oder
+Dienstleistungen präsentieren
+
+Kommunikationsfähigkeit
+Arbeiten mit Statistiken
+
+3
+
+
+
+3
+
+1
+
+6.3. Wirtschaft und
+Gesellschaft
+
+
+
+3
+
+
+
+
+
+1
+
+6.4. Staat und Recht
+
+
+
+die Grundzüge der staatlichen Organisation und des
+Rechtswesens der Schweiz mit anderen Ländern der
+Zielsprache vergleichen
+
+
+
+Verschiedene Staatsformen und
+Rechtswesen vergleichen
+
+Staatsformen USA, England,
+englischsprachiger Länder
+sowie deren Bildungssysteme
+und Rechtsformen kennen
+
+1
+
+6.5. Wissenschaft, Umwelt
+und Kultur
+
+
+
+Analogien und Unterschiede in der
+Medienberichterstattung zu Fragen von Wissenschaft,
+Umwelt und Kultur erkennen
+
+
+
+Kulturelle Anlässe verschiedener
+Länder vergleichen
+Ausstellungen und Kulturanlässe
+einbeziehen
+
+Bewusstsein für kulturelle
+Unterschiede
+
+literarische Texte, Comics und besprechen sowie
+persönliche Reaktionen darauf formulieren
+Beispiele aus bildender Kunst und Film nach Anleitung
+beschreiben sowie Beobachtungen und Eindrücke dazu
+formulieren
+Werke im gesellschaftlichen und geschichtlichen Umfeld
+einordnen
+
+
+
+Lesewettbewerbe, Quizzes,
+Lesetagebuch, Texte
+weiterschreiben
+Analyse von Genre, Themen,
+Figuren, Aufbau, Handlungsort,
+Sprache
+
+Methodenkompetenzen,
+Lesetechnik, Kreativität
+Neugierde, Selbstmotivation
+
+3
+
+3
+
+3
+
+6.6. Literatur und andere
+Künste
+
+
+
+
+3
+
+
+
+
+
+
+Präsentation
+Textinterpretation
+
+Seite 67
+
+Lehrplan
+Informatikmittelschule 2015
+
+Sem.
+
+Richtwerte
+Lektionen
+
+4
+
+13
+
+4
+
+6
+
+Lerngebiete und
+Teilgebiete
+1. Rezeption
+1.1. Hörverstehen und Seh-/
+Hörverstehen
+
+IDAF / POU / Hinweise /
+Empfehlungen
+
+in überblickbaren Sachinformationen über alltags- oder
+berufsbezogene Themen die Hauptaussagen und
+Einzelinformationen erkennen
+Reden oder Gespräche vorwiegend aus dem eigenen
+Fachgebiet verstehen, wenn deutlich und in der
+Standardsprache gesprochen wird
+
+
+
+Verschiedenste Formen der
+beruflichen und privaten
+Kommunikation anhand von
+Gesprächen und Interviews in
+Bezug auf Hör- und
+Sehverständnis einüben. Zum
+Beispiel: Vereinbarungen treffen
+und bestätigen oder Termine
+abmachen und verschieben und
+dabei die Intention des
+Gegenübers verstehen
+
+Interpretationsstrategien,
+reflexive Fähigkeiten
+Konzentrationsfähigkeit
+
+vertraute Texte nach gewünschten Informationen
+durchsuchen, um eine bestimmte Aufgabe zu lösen
+
+
+
+Lesen von gut verständlichen
+Zeitungs- oder Magazinartikeln
+
+Lesetechniken, Methoden des
+scanning /skimming
+Globalverständnis von Texten
+
+
+
+Aussprache anhand von
+Lernplattformen lernen und
+üben, sich gegenseitig
+korrigieren
+Kurzvorträge
+
+Wege zur Selbstkontrolle der
+Aussprache
+Selbstvertrauen beim
+Anwenden und Sprechen einer
+Fremdsprache
+Argumentationsfähigkeit
+
+Die Lernenden können:
+
+
+
+7
+
+1.2. Leseverstehen
+
+
+
+17
+
+2. Mündliche Produktion
+und Interaktion
+
+Die Lernenden können:
+
+5
+
+2.1. Mündliche Produktion
+
+
+
+4
+
+4
+
+Unterrichtsinhalte /
+Konkretisierungen
+
+Fachliche Kompetenzen
+
+
+4
+
+
+eine gut verständliche Aussprache pflegen und die
+wichtigsten phonetischen Regeln richtig anwenden
+mit dem zur Verfügung stehenden Wortschatz in
+Alltagssituationen mithilfe von Umschreibungen
+zurechtkommen
+Themen aus ihren Interessen- bzw. beruflichen
+Spezialgebieten zusammenhängend präsentieren und
+Nachfragen beantworten
+
+
+
+Seite 68
+
+Lehrplan
+Informatikmittelschule 2015
+9
+
+2.2. Mündliche Interaktion
+
+
+
+
+
+
+4
+
+
+
+
+3
+
+Sprachmittlung/Mediat
+ion (Begriff gemäss
+GER): mündlich aus der
+eigenen oder der
+Zielsprache
+
+4
+
+4
+
+
+
+2.3.
+
+
+
+wichtige Aussagen zu Themen von persönlichem oder
+aktuellem Interesse (z.B. den Wetterbericht oder
+technische Anweisungen) mit einfachen Formulierungen
+oder mithilfe von Umschreibungen weitergeben
+
+In Partnerarbeit Informationen
+erfragen
+Konversationsstrategien
+erkennen und üben
+Interviews führen, Resultate
+zusammenfassen und vorstellen
+Rollenspiele
+
+Vertreten der eigenen Meinung
+und der eigenen Interessen
+Problemlösungsstrategien und
+Reaktionen auf Veränderungen
+Gesprächsführung und
+adäquate Reaktion auf das
+Gegenüber
+
+
+
+Mediation von einer Sprache zur
+anderen Sprache, Informationen
+aus Diskussionsrunden
+weitergeben
+
+Selbstvertrauen in Bezug auf
+die eigene Kreativität und den
+Umgang mit Fragestellungen
+Anteilnahme am
+Tagesgeschehen
+
+die Regeln der Rechtschreibung und Textgestaltung so
+anwenden, dass die Texte verständlich sind
+zusammenhängende Texte verfassen
+Berichte und andere Textsorten in einem üblichen
+Standardformat schreiben, um Sachinformationen
+weiterzugeben und Handlungen zu begründen
+
+
+
+Textbausteine erkennen und
+verwenden (linking devices,
+collocations)
+Bewerbungsschreiben und CV
+verfassen
+Textstrukturen üben
+verschiedene Textsorten (z.B.
+article, email/letter, essay,
+report, review) üben
+
+Textgestaltungskompetenz
+Bewusstsein für
+unterschiedliche Sprachebenen
+Selbständigkeit und
+Eigenverantwortung
+
+in Briefen und Mitteilungen Informationen von
+unmittelbarer Bedeutung austauschen
+Notizen schreiben
+Verarbeitung von vorgegeben Informationen /
+Anforderungen in schriftlicher Form
+
+
+
+Anhand von Musterbriefen
+Grundlagen der Korrespondenz
+(geschäftlich und privat)
+erarbeiten und wirksam
+anwenden
+Verständlichkeit im Austausch in
+Gruppen überprüfen
+
+Kommunikations- und
+Argumentationsfähigkeit
+Umgangsformen (register)
+Sozialkompetenz
+Eigenverantwortung
+
+17
+
+3. Schriftliche Produktion
+und Interaktion
+
+Die Lernenden können:
+
+7
+
+3.1. Schriftliche Produktion
+
+
+
+
+
+4
+
+6
+
+4
+
+ein breites Spektrum einfacher sprachlicher Mittel
+(Wortschatz, Redewendungen, Strukturen) so einsetzen,
+dass sich die Lernenden ohne allzu störende Pausen der
+Situation und dem Gegenüber angepasst ausdrücken
+an Gesprächen und beruflichen Besprechungen über
+vertraute Themen teilnehmen, persönliche Meinungen
+ausdrücken und Informationen austauschen
+zielorientiert kooperieren, an Dienstleistungsgesprächen
+teilnehmen und dabei die eigene Meinung und Reaktion
+begründen und erklären
+Interviews führen, detailliertere Informationen einholen
+und Aussagen zusammenfassen
+auch weniger routinemässige Situationen mündlich
+bewältigen (z.B. erklären, wenn etwas problematisch ist,
+oder sich beschweren)
+
+3.2. Schriftliche Interaktion
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Seite 69
+
+Lehrplan
+Informatikmittelschule 2015
+4
+
+Sprachmittlung/Mediat
+ion (Begriff gemäss
+GER): schriftlich aus
+der eigenen oder der
+Zielsprache
+
+4
+
+4
+
+
+
+3.3.
+
+Anwendung von
+Mediationsstrategien,
+Erkennen und Wiedergabe von
+Kernpunkten eines Textes
+
+eine Vielfalt von Verstehensstrategien einsetzen (z.B.
+beim Hören und Lesen Schlüsselwörter erkennen oder
+Wörter aus dem Kontext erschliessen)
+Lesestrategien wie überfliegendes Lesen, selektives
+Lesen, Querlesen, Vermutungen über den weiteren
+Textverlauf oder intelligentes Raten gezielt einsetzen
+Wörterbücher und elektronische Medien als Lernhilfen
+adäquat anwenden
+
+
+
+Lesestrategien anwenden,
+Querverweise visualisieren
+Sensibilität für die verschiedenen
+Leseziele mit Hilfe von
+Alltagstexten und -situationen
+fördern
+Gebrauch von Wörterbüchern
+und elektronischen Medien
+fördern und fordern
+
+Verständnis von Kernpunkten
+eines Textes
+Kritisch-forschendes Denken
+Umgang mit Komplexität
+
+mit dem vorhandenen Sprachmaterial kreativ umgehen,
+um neue Ausdrucksweisen zu erschliessen
+den Schreibprozess planen (d.h. mit
+Textproduktionsstrategien wie Brainstorming, Gliederung
+der Ideen, Entwerfen und Überarbeiten umgehen)
+
+
+
+Textsortenmerkmale erkennen
+und variabel anwenden
+
+Bewusstsein für verschiedene
+schriftliche Sprachebenen
+Kulturelle Unterschiede in der
+schriftlichen Kommunikation
+
+Gespräche über vertraute oder interessierende Themen
+führen
+andere bitten, das Gesagte zu erklären
+paralinguistische Strategien wie Mimik, Gestik und
+Körpersprache bewusst anwenden
+
+
+
+
+
+Rollenspiele
+Diskussionen in kleinen Gruppen
+Mündliche Berichterstattung von
+einem Geschehen
+Hinweise auf nonverbale und
+paraverbale Kommunikation
+geben
+
+Bedeutung der nonverbalen
+Elemente der Kommunikation
+wie auch der passenden
+Sprachebene verstehen und
+korrekt einsetzen
+Fähigkeit zum
+Perspektivenwechsel
+
+Anhand von Originaltexten,
+Filmen, Nachrichten kulturelle
+Unterschiede verdeutlichen und
+diskutieren
+Rollenspiele
+
+Kommunikationsfähigkeit,
+Sozialkompetenzen,
+Umgangsformen
+Aufgeschlossenheit und
+Neugier gegenüber einer
+anderen Kultur
+
+4. Sprachreflexion und
+Strategien
+
+Die Lernenden können:
+
+1
+
+4.2. Rezeptionsstrategien
+
+
+
+4
+
+
+1
+
+4.3. Produktionsstrategien
+
+
+
+
+4
+
+1
+
+4.4. Interaktionsstrategien
+
+
+
+
+
+4
+
+1
+
+5. Soziokulturelle Merkmale
+
+Die Lernenden können:
+
+1
+
+5.1. Soziokulturelle
+Unterschiede und
+Höflichkeitskonvention
+en
+
+
+
+4
+
+
+
+4
+
+Mediation von einer Sprache zur
+anderen Sprache, Informationen
+aus Texten weitergeben
+
+3
+
+
+
+4
+
+
+
+die wichtigsten Inhalte vertrauter mündlicher und
+schriftlicher Texte, je nach Situation, in der gemeinsamen
+oder in der eigenen Sprache mit einfachen
+Formulierungen oder mithilfe eines Wörterbuches für
+andere Personen notieren
+
+9
+
+6. Kultur und interkulturelle
+Verständigung
+
+die wichtigsten soziokulturellen Unterschiede (Sitten,
+Denkweisen, Verhalten) zwischen der fremden und der
+eigenen Sprachgemeinschaft erkennen und angemessen
+handeln
+Höflichkeitskonventionen anwenden (z.B. die formalen
+Anredeformen, korrekte Dankes- und Grussformeln)
+
+
+
+
+
+
+
+
+
+
+
+Die Lernenden können:
+
+Seite 70
+
+Lehrplan
+Informatikmittelschule 2015
+1
+
+6.1. Persönliches und
+berufliches Umfeld
+
+
+
+Erfahrungen aus ihrem gewohnten Umfeld mit Berichten
+über ähnliche Ereignisse oder Situationen aus fremden
+Kulturen vergleichen
+
+
+
+Medien, Bildgeschichten,
+Rollenspiele einsetzen
+
+Selbstbewusstsein,
+Selbstmotivation,
+Lernstrategien,
+Umgangsformen
+
+1
+
+6.2. Zeitgeschehen und
+Medien
+
+
+
+Merkmale der Berichterstattung über Fragen des
+Zeitgeschehens in den Medien der Zielsprache erfassen
+und mit der Wahrnehmung der Sachverhalte in der
+eigenen Kultur vergleichen
+die Medienlandschaft in der Zielsprache in ihren
+Grundzügen verstehen
+
+
+
+Nachrichtensendungen aus
+verschiedenen Medien
+vergleichen, diskutieren
+Reden analysieren und
+diskutieren
+Podcasts und
+Onlineberichterstattungen
+vergleichen und präsentieren
+
+Medienbildung
+Informations- und
+Kommunikationstechnologien
+(IKT- Kompetenzen)
+Interpretationsstrategien für
+verschiedene Medien
+
+aus dem eigenen Erfahrungsbereich vertraute
+Organisationsformen in Wirtschaft und Gesellschaft
+ansatzweise mit entsprechenden Erscheinungen im
+Bereich der Zielsprache vergleichen
+Aspekte der Schweiz als vielsprachiges Land mit
+unterschiedlichen kulturellen und wirtschaftlichen
+Eigenheiten in Grundzügen Aussenstehenden vorstellen
+
+
+
+Unternehmen, Produkt oder
+Dienstleistungen präsentieren
+
+Kommunikationsfähigkeit
+Arbeiten mit Statistiken
+
+4
+
+
+
+4
+
+1
+
+6.3. Wirtschaft und
+Gesellschaft
+
+
+
+4
+
+
+
+
+1
+
+6.4. Staat und Recht
+
+
+
+die Grundzüge der staatlichen Organisation und des
+Rechtswesens der Schweiz mit anderen Ländern der
+Zielsprache vergleichen
+
+
+
+Verschiedene Staatsformen und
+Rechtswesen vergleichen
+
+Staatsformen USA, England,
+englischsprachiger Länder
+sowie deren Bildungssysteme
+und Rechtsformen kennen
+
+1
+
+6.5. Wissenschaft, Umwelt
+und Kultur
+
+
+
+Analogien und Unterschiede in der
+Medienberichterstattung zu Fragen von Wissenschaft,
+Umwelt und Kultur erkennen
+
+
+
+Kulturelle Anlässe verschiedener
+Länder vergleichen
+Ausstellungen und Kulturanlässe
+einbeziehen
+
+Bewusstsein für kulturelle
+Unterschiede
+
+anspruchsvollere
+Klassenlektüre
+gemeinsam
+erarbeiten
+
+Methodenkompetenzen,
+Lesetechnik, Kreativität
+Neugierde, Selbstmotivation
+
+4
+
+4
+
+4
+
+4
+
+
+
+6.6. Literatur und andere
+Künste
+
+
+
+
+
+
+literarische Texte (Kurzgeschichten, Gedichte,
+Theaterstücke, Romane) von unterschiedlicher
+Komplexität, vorzugsweise aus der Literatur des
+zwanzigsten und einundzwanzigsten Jahrhunderts,
+verstehen, einordnen und diskutieren
+Werke aus bildender Kunst, Film und anderen Künsten
+beschreiben, einordnen und diskutieren
+eigene Beobachtungen zu kulturellen Werken und
+Phänomenen vorlegen und Interpretationsansätze
+entwickeln
+
+
+
+
+
+Analyse von Genre, Themen,
+Figuren, Aufbau, Handlungsort,
+Sprache
+
+Präsentation
+Textinterpretation
+
+Seite 71
+
+Lehrplan
+Informatikmittelschule 2015
+
+Seite 72
+
+Lehrplan
+Informatikmittelschule 2015
+
+Sem.
+
+Richtwerte
+Lektionen
+AKSA/
+KSBA
+
+5
+
+20/12
+
+5
+
+12/5
+
+Lerngebiete und
+Teilgebiete
+
+1. Rezeption
+1.1. Hörverstehen und Seh-/
+Hörverstehen
+
+
+
+in Sachinformationen über alltags- oder berufsbezogene
+Themen die Hauptaussagen und Einzelinformationen
+erkennen
+Reden oder Gespräche verstehen
+
+
+
+Gesprächspartnern oder anderen
+Sendern von Informationen (TV,
+Radio, Hörbeispiel) zuhören,
+verstehen, was gesagt wird und
+gegebenenfalls situationsgemäss
+reagieren (z.B. durch Ausführen
+eines Auftrages, Nachfragen
+oder aktives Weiterführen des
+Gesprächs)
+
+Interpretationsstrategien,
+reflexive Fähigkeiten
+Konzentrationsfähigkeit
+
+Texte nach gewünschten Informationen durchsuchen, um
+eine bestimmte Aufgabe zu lösen
+
+
+
+Lesen von anspruchsvolleren
+Zeitungs- und Magazinartikeln
+
+Lesetechniken, Methoden des
+scanning /skimming
+Globalverständnis von Texten
+
+
+
+
+über sich selbst Auskunft geben
+über ein vorgegebenes Thema
+oder einen Gegenstand
+selbständig und verständlich
+sprechen, argumentieren (z.B.
+Bildbeschreibung)
+
+Argumentationsfähigkeit
+
+8/7
+
+1.2. Leseverstehen
+
+
+
+24/18
+
+2. Mündliche Produktion
+und Interaktion
+
+Die Lernenden können:
+
+8/6
+
+2.1. Mündliche Produktion
+
+
+
+
+5
+
+5
+
+IDAF / POU / Hinweise /
+Empfehlungen
+
+Die Lernenden können:
+
+
+
+5
+
+Unterrichtsinhalte /
+Konkretisierungen
+
+Fachliche Kompetenzen
+
+eine gut verständliche Aussprache pflegen
+Themen aus ihren Interessen- bzw. beruflichen
+Spezialgebieten zusammenhängend präsentieren und
+Nachfragen beantworten
+
+Seite 73
+
+Lehrplan
+Informatikmittelschule 2015
+12/10
+
+2.2. Mündliche Interaktion
+
+
+
+
+
+5
+
+
+
+4/2
+
+Sprachmittlung/Mediat
+ion (Begriff gemäss
+GER): mündlich aus der
+eigenen oder der
+Zielsprache
+
+5
+
+5
+
+
+
+2.3.
+
+ein breites Spektrum sprachlicher Mittel (Wortschatz,
+Redewendungen, Strukturen) der Situation und dem
+Gegenüber angepasst einsetzen
+an Gesprächen und beruflichen Besprechungen
+teilnehmen, persönliche Meinungen ausdrücken und
+Informationen austauschen
+zielorientiert kooperieren, an Dienstleistungsgesprächen
+teilnehmen und dabei die eigene Meinung und Reaktion
+begründen und erklären
+Interviews führen, detailliertere Informationen einholen
+und Aussagen zusammenfassen
+auch weniger routinemässige Situationen mündlich
+bewältigen
+
+
+
+wichtige Aussagen zu Themen von persönlichem oder
+aktuellem Interesse (z.B. den Wetterbericht oder
+technische Anweisungen) anderen Personen erklärend
+weitergeben
+
+In Partnerarbeit Informationen
+erfragen
+Konversationsstrategien
+erkennen und üben
+Interviews führen, Resultate
+zusammenfassen und vorstellen
+Mit einem Gesprächspartner
+über ein vorgegebenes Thema
+diskutieren und verhandeln,
+gemeinsam Lösungen oder einen
+Konsens finden
+
+Vertreten der eigenen Meinung
+und der eigenen Interessen
+Problemlösungsstrategien und
+Reaktionen auf Veränderungen
+Gesprächsführung und
+adäquate Reaktion auf das
+Gegenüber
+Treffen gemeinsamer
+Entscheidungen
+Teamfähigkeit
+Mitverantwortung für die
+anderen
+
+
+
+Mediation von einer Sprache zur
+anderen Sprache, Informationen
+aus Diskussionsrunden
+weitergeben
+
+Selbstvertrauen in Bezug auf
+die eigene Kreativität und den
+Umgang mit Fragestellungen
+Anteilnahme am
+Tagesgeschehen
+
+die Regeln der Rechtschreibung und Textgestaltung
+anwenden
+Berichte und andere Textsorten in einem üblichen
+Standardformat schreiben, um Sachinformationen
+weiterzugeben und Handlungen zu begründen
+
+
+
+Textbausteine erkennen und
+verwenden (linking devices,
+collocations)
+Verschiedene Textsorten (z.B.
+article, email/letter, essay,
+report, review) üben
+
+Textgestaltungskompetenz
+Bewusstsein für
+unterschiedliche Sprachebenen
+Selbständigkeit und
+Eigenverantwortung
+
+in Briefen und Mitteilungen Informationen austauschen
+Notizen schreiben
+
+
+
+Anhand von Musterbriefen
+Grundlagen der Korrespondenz
+(geschäftlich und privat)
+erarbeiten und wirksam
+anwenden
+Verständlichkeit im Austausch in
+Gruppen überprüfen
+
+Kommunikations- und
+Argumentationsfähigkeit
+Umgangsformen (register)
+Sozialkompetenz
+Eigenverantwortung
+
+24/18
+
+3. Schriftliche Produktion
+und Interaktion
+
+Die Lernenden können:
+
+12/9
+
+3.1. Schriftliche Produktion
+
+
+
+
+5
+
+12/9
+
+3.2. Schriftliche Interaktion
+
+
+
+
+
+
+
+
+
+
+5
+
+
+5
+
+3
+
+4. Sprachreflexion und
+Strategien
+
+Die Lernenden können:
+
+Seite 74
+
+Lehrplan
+Informatikmittelschule 2015
+1
+
+4.2. Rezeptionsstrategien
+
+
+
+
+5
+
+
+1
+
+4.3. Produktionsstrategien
+
+
+
+
+5
+
+1
+
+4.4. Interaktionsstrategien
+
+
+
+
+5
+
+eine Vielfalt von Verstehensstrategien einsetzen (z.B.
+beim Hören und Lesen Schlüsselwörter erkennen oder
+Wörter aus dem Kontext erschliessen)
+Lesestrategien wie überfliegendes Lesen, selektives
+Lesen, Querlesen, Vermutungen über den weiteren
+Textverlauf oder intelligentes Raten gezielt einsetzen
+Wörterbücher und elektronische Medien adäquat
+anwenden
+
+
+
+mit dem vorhandenen Sprachmaterial kreativ umgehen,
+um neue Ausdrucksweisen zu erschliessen
+den Schreibprozess planen (d.h. mit
+Textproduktionsstrategien wie Brainstorming, Gliederung
+der Ideen, Entwerfen und Überarbeiten umgehen)
+Gespräche über vertraute oder persönlich
+interessierende Themen führen
+paralinguistische Strategien wie Mimik, Gestik und
+Körpersprache bewusst anwenden
+
+Lesestrategien anwenden,
+Querverweise visualisieren
+Sensibilität für die verschiedenen
+Leseziele mithilfe von
+Alltagstexten und –situationen
+fördern
+
+Verständnis von Kernpunkten
+eines Textes
+Kritisch-forschendes Denken
+Umgang mit Komplexität
+
+
+
+Textsortenmerkmale erkennen
+und variabel anwenden
+
+Bewusstsein für verschiedene
+schriftliche Sprachebenen
+Kulturelle Unterschiede in der
+schriftlichen Kommunikation
+
+
+
+
+
+Rollenspiele
+Diskussionen in kleinen Gruppen
+mündliche Berichterstattung von
+einem Geschehen
+Hinweise auf nonverbale und
+paraverbale Kommunikation
+geben
+
+Bedeutung der nonverbalen
+Elemente der Kommunikation
+wie auch der passenden
+Sprachebene verstehen und
+korrekt einsetzen
+Fähigkeit zum
+Perspektivenwechsel
+
+
+
+Anhand von Originaltexten,
+Filmen, Nachrichten kulturelle
+Unterschiede verdeutlichen und
+diskutieren
+
+Kommunikationsfähigkeit,
+Sozialkompetenzen,
+Umgangsformen
+Aufgeschlossenheit und
+Neugier gegenüber einer
+anderen Kultur
+
+
+
+
+
+5
+
+1
+
+5. Soziokulturelle Merkmale
+
+Die Lernenden können:
+
+1
+
+5.1. Soziokulturelle
+Unterschiede und
+Höflichkeitskonvention
+en
+
+
+
+8
+
+6. Kultur und interkulturelle
+Verständigung
+
+Die Lernenden können:
+
+1
+
+6.1. Persönliches und
+berufliches Umfeld
+
+
+
+Erfahrungen aus ihrem gewohnten Umfeld mit Berichten
+über ähnliche Ereignisse oder Situationen aus fremden
+Kulturen vergleichen
+
+
+
+Medien, Bildgeschichten,
+Rollenspiele einsetzen
+
+Selbstbewusstsein,
+Selbstmotivation,
+Lernstrategien,
+Umgangsformen
+
+1
+
+6.2. Zeitgeschehen und
+Medien
+
+
+
+Merkmale der Berichterstattung über Fragen des
+Zeitgeschehens in den Medien der Zielsprache erfassen
+und mit der Wahrnehmung der Sachverhalte in der
+eigenen Kultur vergleichen
+die Medienlandschaft in der Zielsprache in ihren
+Grundzügen verstehen
+
+
+
+Nachrichtensendungen aus
+verschiedenen Medien
+vergleichen, diskutieren
+Reden analysieren und
+diskutieren
+
+Medienbildung
+Informations- und
+Kommunikationstechnologien
+(IKT- Kompetenzen)
+
+5
+
+5
+
+5
+
+5
+
+
+die wichtigsten soziokulturellen Unterschiede (Sitten,
+Denkweisen, Verhalten) zwischen der fremden und der
+eigenen Sprachgemeinschaft erkennen und angemessen
+handeln
+
+
+
+Seite 75
+
+Lehrplan
+Informatikmittelschule 2015
+1
+
+6.3. Wirtschaft und
+Gesellschaft
+
+
+
+5
+
+
+aus dem eigenen Erfahrungsbereich vertraute
+Organisationsformen in Wirtschaft und Gesellschaft mit
+entsprechenden Erscheinungen im Bereich der
+Zielsprache vergleichen
+Aspekte der Schweiz als vielsprachiges Land mit
+unterschiedlichen kulturellen und wirtschaftlichen
+Eigenheiten in Grundzügen Aussenstehenden vorstellen
+
+
+
+
+Firmenpräsentationen,
+Interviews, Geschäftsporträts,
+Leitbilder einbringen
+Informatikprodukte oder
+Dienstleistungen präsentieren
+
+Kommunikationsfähigkeit
+Arbeiten mit Statistiken
+Bewusstsein über das Wesen
+der Informatik
+
+1
+
+6.4. Staat und Recht
+
+
+
+die Grundzüge der staatlichen Organisation und des
+Rechtswesens der Schweiz mit anderen Ländern der
+Zielsprache vergleichen
+
+
+
+Verschiedene Staatsformen und
+Rechtswesen vergleichen
+
+Staatsformen USA, England,
+englischsprachiger Länder
+sowie deren Bildungssysteme
+und Rechtsformen diskutieren
+
+1
+
+6.5. Wissenschaft, Umwelt
+und Kultur
+
+
+
+Analogien und Unterschiede in der
+Medienberichterstattung zu Fragen von Wissenschaft,
+Umwelt und Kultur erkennen
+
+
+
+Kulturelle Anlässe verschiedener
+Länder vergleichen
+Ausstellungen und Kulturanlässe
+einbeziehen
+
+Bewusstsein für kulturelle
+Unterschiede
+
+literarische Texte (Kurzgeschichten, Gedichte,
+Theaterstücke, Romane) von unterschiedlicher
+Komplexität, vorzugsweise aus der Literatur des
+zwanzigsten und einundzwanzigsten Jahrhunderts,
+verstehen, einordnen und diskutieren
+ca. 3 - 4 ganze literarische Werke (bzw. Textausschnitte
+aus solchen) inhaltlich beschreiben und in ihrem
+gesellschaftlichen, geschichtlichen und kulturellen
+Umfeld situieren
+Werke aus bildender Kunst, Film und anderen Künsten
+beschreiben, einordnen und diskutieren
+eigene Beobachtungen zu kulturellen Werken und
+Phänomenen vorlegen und Interpretationsansätze
+entwickeln
+
+
+
+Individuelle Lektüre (alleine oder
+in Gruppen) und eigenständige
+Auseinandersetzung mit den
+Texten und ihrem
+gesellschaftlichen,
+geschichtlichen und kulturellen
+Umfeld
+Analyse von Genre, Themen,
+Figuren, Aufbau, Handlungsort,
+Sprache
+
+Methodenkompetenzen,
+Lesetechnik, Kreativität
+Neugierde, Selbstmotivation
+
+5
+
+5
+
+3
+
+6.6. Literatur und andere
+Künste
+
+
+
+
+5
+
+
+
+
+
+
+
+Präsentation
+Textinterpretation
+
+Seite 76
+
+Lehrplan
+Informatikmittelschule 2015
+
+Sem.
+
+Richtwerte
+Lektionen
+AKSA/
+KSBA
+
+6
+
+9/11
+5/6
+
+Lerngebiete und
+Teilgebiete
+
+1. Rezeption
+1.1. Hörverstehen und Seh-/
+Hörverstehen
+
+Unterrichtsinhalte /
+Konkretisierungen
+
+IDAF / POU / Hinweise /
+Empfehlungen
+
+
+
+Gesprächspartnern oder anderen
+Sendern von Informationen (TV,
+Radio, Hörbeispiel) zuhören,
+verstehen, was gesagt wird und
+gegebenenfalls situationsgemäss
+reagieren (z.B. durch Ausführen
+eines Auftrages, Nachfragen
+oder aktives Weiterführen des
+Gesprächs)
+
+Interpretationsstrategien,
+reflexive Fähigkeiten
+Konzentrationsfähigkeit
+
+
+
+in Sachinformationen über alltags- oder berufsbezogene
+Themen die Hauptaussagen und Einzelinformationen
+erkennen
+Reden oder Gespräche verstehen
+
+Texte nach gewünschten Informationen durchsuchen
+
+
+
+Neben der Lektüre von
+anspruchsvolleren Zeitungs- und
+Magazinartikeln (z. B. aus The
+Guardian, The Economist) auch
+Lektüre von fiktionalen Texten
+
+Lesetechniken, Methoden des
+scanning /skimming
+Globalverständnis von Texten
+
+
+
+Literarische Texte oder
+Textausschnitte inhaltlich
+beschreiben und Auskunft
+geben über ihren Bezug zu
+anderen Texten / literarischen
+Werken sowie über deren
+gesellschaftliche, geschichtliche
+und kulturelle Bedeutung
+
+Wege zur Selbstkontrolle der
+Aussprache
+Selbstvertrauen beim
+Anwenden und Sprechen einer
+Fremdsprache
+Argumentationsfähigkeit
+Einordnen von spezifischen
+Aspekten ins grosse Ganze
+
+Fachliche Kompetenzen
+
+Die Lernenden können:
+
+
+4/5
+
+1.2. Leseverstehen
+
+
+
+12/17
+
+2. Mündliche Produktion
+und Interaktion
+
+Die Lernenden können:
+
+4/6
+
+2.1. Mündliche Produktion
+
+
+
+
+6
+
+6
+
+6
+
+eine gut verständliche Aussprache pflegen
+Themen aus ihren Interessen- bzw. beruflichen
+Spezialgebieten zusammenhängend präsentieren und
+Nachfragen beantworten
+
+Seite 77
+
+Lehrplan
+Informatikmittelschule 2015
+6/8
+
+2.2. Mündliche Interaktion
+
+
+
+
+
+Mediation von einer Sprache zur
+anderen Sprache, Informationen
+aus Diskussionsrunden
+weitergeben
+
+Selbstvertrauen in Bezug auf
+die eigene Kreativität und den
+Umgang mit Fragestellungen
+Anteilnahme am
+Tagesgeschehen
+
+
+
+
+
+die Regeln der Rechtschreibung und Textgestaltung
+anwenden
+Berichte und andere Textsorten in einem üblichen
+Standardformat schreiben, um Sachinformationen
+weiterzugeben und Handlungen zu begründen
+
+Textbausteine erkennen und
+verwenden (linking devices,
+collocations)
+
+Textgestaltungskompetenz
+Bewusstsein für
+unterschiedliche Sprachebenen
+Selbständigkeit und
+Eigenverantwortung
+
+
+
+
+in Briefen und Mitteilungen Informationen austauschen
+Notizen schreiben
+
+
+
+Zusammenfassungen und
+Reviews von literarischen
+Werken
+Verständlichkeit im Austausch in
+Gruppen überprüfen
+
+Kommunikations- und
+Argumentationsfähigkeit
+Umgangsformen (register)
+Sozialkompetenz
+Eigenverantwortung
+
+
+
+
+Sprachmittlung/Mediat
+ion (Begriff gemäss
+GER): mündlich aus der
+eigenen oder der
+Zielsprache
+
+6
+
+6
+
+
+
+2.3.
+
+wichtige Aussagen zu Themen von persönlichem oder
+aktuellem Interesse (z.B. den Wetterbericht oder
+technische Anweisungen) anderen Personen erklärend
+weitergeben
+
+Vertreten der eigenen Meinung
+und der eigenen Interessen
+Problemlösungsstrategien und
+Reaktionen auf Veränderungen
+Gesprächsführung und
+adäquate Reaktion auf das
+Gegenüber
+Treffen gemeinsamer
+Entscheidungen
+Teamfähigkeit
+Mitverantwortung für die
+anderen
+
+
+
+2/3
+
+
+
+In Partnerarbeit Informationen
+erfragen
+Interviews führen, Resultate
+zusammenfassen und vorstellen
+In einem Prüfungsgespräch über
+ein vorgegebenes Thema (z.B.
+literarischer Text) diskutieren
+und verhandeln
+
+
+
+6
+
+ein breites Spektrum sprachlicher Mittel (Wortschatz,
+Redewendungen, Strukturen) der Situation und dem
+Gegenüber angepasst einsetzen
+an Gesprächen und beruflichen Besprechungen
+teilnehmen, persönliche Meinungen ausdrücken und
+Informationen austauschen
+zielorientiert kooperieren, an Dienstleistungsgesprächen
+teilnehmen und dabei die eigene Meinung und Reaktion
+begründen und erklären
+Interviews führen, detailliertere Informationen einholen
+und Aussagen zusammenfassen
+auch weniger routinemässige Situationen mündlich
+bewältigen
+
+6/16
+
+3. Schriftliche Produktion
+und Interaktion
+
+Die Lernenden können:
+
+3/8
+
+3.1. Schriftliche Produktion
+
+
+
+6
+
+3/8
+
+3.2. Schriftliche Interaktion
+
+
+
+
+6
+
+
+6
+
+3
+
+4. Sprachreflexion und
+Strategien
+
+Die Lernenden können:
+
+Seite 78
+
+Lehrplan
+Informatikmittelschule 2015
+1
+
+4.2. Rezeptionsstrategien
+
+
+
+
+6
+
+
+1
+
+4.3. Produktionsstrategien
+
+
+
+
+6
+
+1
+
+4.4. Interaktionsstrategien
+
+
+
+
+6
+
+eine Vielfalt von Verstehensstrategien einsetzen (z.B.
+beim Hören und Lesen Schlüsselwörter erkennen oder
+Wörter aus dem Kontext erschliessen)
+Lesestrategien wie überfliegendes Lesen, selektives
+Lesen, Querlesen, Vermutungen über den weiteren
+Textverlauf oder intelligentes Raten gezielt einsetzen
+Wörterbücher und elektronische Medien adäquat
+anwenden
+
+
+
+mit dem vorhandenen Sprachmaterial kreativ umgehen,
+um neue Ausdrucksweisen zu erschliessen
+den Schreibprozess planen (d.h. mit
+Textproduktionsstrategien wie Brainstorming, Gliederung
+der Ideen, Entwerfen und Überarbeiten umgehen)
+Gespräche über vertraute oder persönlich
+interessierende Themen führen
+paralinguistische Strategien wie Mimik, Gestik und
+Körpersprache bewusst anwenden
+
+Lesestrategien anwenden,
+Querverweise visualisieren
+Sensibilität für die verschiedenen
+Leseziele mithilfe von
+Alltagstexten und –situationen
+fördern
+
+Verständnis von Kernpunkten
+eines Textes
+Kritisch-forschendes Denken
+Umgang mit Komplexität
+
+
+
+Textsortenmerkmale erkennen
+und variabel anwenden
+
+Bewusstsein für verschiedene
+schriftliche Sprachebenen
+Kulturelle Unterschiede in der
+schriftlichen Kommunikation
+
+
+
+
+
+Rollenspiele
+Diskussionen in kleinen Gruppen
+Berichterstattung von einem
+Geschehen
+Hinweise auf nonverbale und
+paraverbale Kommunikation
+geben
+
+Bedeutung der nonverbalen
+Elemente der Kommunikation
+wie auch der passenden
+Sprachebene verstehen und
+korrekt einsetzen
+Fähigkeit zum
+Perspektivenwechsel
+
+
+
+Anhand von Originaltexten,
+Filmen, Nachrichten kulturelle
+Unterschiede verdeutlichen und
+diskutieren
+
+Kommunikationsfähigkeit,
+Sozialkompetenzen,
+Umgangsformen
+Aufgeschlossenheit und
+Neugier gegenüber einer
+anderen Kultur
+
+
+
+Medien, Bildgeschichten,
+Rollenspiele einsetzen
+
+Selbstbewusstsein,
+Selbstmotivation,
+Lernstrategien,
+Umgangsformen
+
+
+
+
+
+6
+
+1
+
+5. Soziokulturelle Merkmale
+
+Die Lernenden können:
+
+1
+
+5.1. Soziokulturelle
+Unterschiede und
+Höflichkeitskonvention
+en
+
+
+
+12
+
+6. Kultur und interkulturelle
+Verständigung
+
+Die Lernenden können:
+
+1
+
+6.1. Persönliches und
+berufliches Umfeld
+
+
+
+6
+
+6
+
+6
+
+die wichtigsten soziokulturellen Unterschiede (Sitten,
+Denkweisen, Verhalten) zwischen der fremden und der
+eigenen Sprachgemeinschaft erkennen und angemessen
+handeln
+
+Erfahrungen aus ihrem gewohnten Umfeld mit Berichten
+über ähnliche Ereignisse oder Situationen aus fremden
+Kulturen vergleichen
+
+Seite 79
+
+Lehrplan
+Informatikmittelschule 2015
+1
+
+6.2. Zeitgeschehen und
+Medien
+
+6
+
+
+
+
+
+1
+
+6.3. Wirtschaft und
+Gesellschaft
+
+
+
+6
+
+
+Merkmale der Berichterstattung über Fragen des
+Zeitgeschehens in den Medien der Zielsprache erfassen
+und mit der Wahrnehmung der Sachverhalte in der
+eigenen Kultur vergleichen
+die Medienlandschaft in der Zielsprache in ihren
+Grundzügen verstehen
+
+
+
+aus dem eigenen Erfahrungsbereich vertraute
+Organisationsformen in Wirtschaft und Gesellschaft mit
+entsprechenden Erscheinungen im Bereich der
+Zielsprache vergleichen
+Aspekte der Schweiz als vielsprachiges Land mit
+unterschiedlichen kulturellen und wirtschaftlichen
+Eigenheiten in Grundzügen Aussenstehenden vorstellen
+
+
+
+
+
+
+
+
+Nachrichtensendungen aus
+verschiedenen Medien
+vergleichen, diskutieren
+Reden analysieren und
+diskutieren
+Computerspiele vorstellen,
+vergleichen und analysieren
+
+Medienbildung
+Informations- und
+Kommunikationstechnologien
+(IKT- Kompetenzen)
+Reflexion über
+Computerlinguistik
+
+Unternehmen, Produkt oder
+Dienstleistungen präsentieren
+Informatikprodukte oder
+Dienstleistungen präsentieren
+
+Kommunikationsfähigkeit
+Arbeiten mit Statistiken
+Bewusstsein für das Wesen der
+Informatik
+
+1
+
+6.4. Staat und Recht
+
+
+
+die Grundzüge der staatlichen Organisation und des
+Rechtswesens der Schweiz mit anderen Ländern der
+Zielsprache vergleichen
+
+
+
+Verschiedene Staatsformen und
+Rechtswesen vergleichen
+
+Staatsformen USA, England,
+englischsprachiger Länder
+sowie deren Bildungssysteme
+und Rechtsformen diskutieren
+
+1
+
+6.5. Wissenschaft, Umwelt
+und Kultur
+
+
+
+Analogien und Unterschiede in der
+Medienberichterstattung zu Fragen von Wissenschaft,
+Umwelt und Kultur erkennen
+
+
+
+Kulturelle Anlässe verschiedener
+Länder vergleichen
+Ausstellungen und Kulturanlässe
+einbeziehen
+
+Bewusstsein für kulturelle
+Unterschiede
+
+literarische Texte (Kurzgeschichten, Gedichte,
+Theaterstücke, Romane) von unterschiedlicher
+Komplexität, vorzugsweise aus der Literatur des
+zwanzigsten und einundzwanzigsten Jahrhunderts,
+verstehen, einordnen und diskutieren
+ca. 3 - 4 ganze literarische Werke (bzw. Textausschnitte
+aus solchen) inhaltlich beschreiben und in ihrem
+gesellschaftlichen, geschichtlichen und kulturellen
+Umfeld situieren
+Werke aus bildender Kunst, Film und anderen Künsten
+beschreiben, einordnen und diskutieren
+eigene Beobachtungen zu kulturellen Werken und
+Phänomenen vorlegen und Interpretationsansätze
+entwickeln
+
+
+
+Individuelle Lektüre (alleine oder
+in Gruppen) und eigenständige
+Auseinandersetzung mit den
+Texten und ihrem
+gesellschaftlichen,
+geschichtlichen und kulturellen
+Umfeld
+Analyse von Genre, Themen,
+Figuren, Aufbau, Handlungsort,
+Sprache
+
+Methodenkompetenzen,
+Lesetechnik, Kreativität
+Neugierde, Selbstmotivation
+
+6
+
+6
+
+7
+
+6.6. Literatur und andere
+Künste
+
+
+
+
+6
+
+
+
+
+
+
+
+Präsentation
+Textinterpretation
+
+Seite 80
+
+Lehrplan
+Informatikmittelschule 2015
+
+Fach Mathematik
+1. Allgemeines
+
+Grundlagen
+
+- Verordnung über die eidgenössische Berufsmaturität (Berufsmaturitätsverordnung BMV) 2009
+- Rahmenlehrplan für die Berufsmaturität 2012
+- Verordnung SBFI, Informatikerin/Informatiker vom November 2013
+- Bildungsplan Informatikerin/Informatiker EFZ Fachrichtung Applikationsentwicklung vom November 2013
+1. Sem.
+
+Lektionenverteilung
+
+Schlussprüfung
+
+3
+
+2. Sem.
+
+3
+
+Schriftliche Prüfung, 120 Minuten
+
+3. Sem.
+
+2
+
+4. Sem.
+
+5. Sem.
+
+2
+
+Einbezug in Abschlusszertifikate
+
+2
+
+6. Sem.
+
+2
+
+BM
+
+2. Allgemeine Bildungsziele
+Mathematik im Grundlagenbereich vermittelt fachspezifische und fachübergreifende Kenntnisse, Fähigkeiten und Fertigkeiten. Das Fach leitet die
+Lernenden an, Problemstellungen zu analysieren, zu bearbeiten und zu lösen. Dadurch werdenexaktes und folgerichtiges Denken, kritisches
+Urteilen sowie präziser Sprachgebrauch ebenso wie geistige Beweglichkeit, Konzentrationsfähigkeit und Ausdauer geübt. Durch die Förderung des
+mathematisch-logischen Denkens leistet die Mathematik einen wesentlichen Beitrag zu Bildung und Kultur.
+Der Unterricht macht die Lernenden mit den spezifischen Methoden der Mathematik vertraut. Die heutigen technischen Hilfsmittel
+(Taschenrechner, Computer) erlauben die Visualisierung der Mathematik und unterstützen die Erforschung von mathematischen Sachverhalten.
+Es werden Fertigkeiten erlernt, die auf andere Situationen übertragen und in anderen Wissenschaftsbereichen angewendet werden können.
+Mathematik im Grundlagenbereich fördert insbesondere auch Kompetenzen wie Abstrahieren, Argumentieren und experimentelles Problemlösen
+und schafft damit bei den Lernenden das für ein Fachhochschulstudium erforderliche mathematische Verständnis.
+3. Überfachliche Kompetenzen
+Die Lernenden werden in den folgenden überfachlichen Kompetenzen besonders gefördert:
+
+
+Reflexive Fähigkeiten: differenzierend und kritisch denken und urteilen; logisch argumentieren;mathematische Modelle (Formeln, Gleichungen,
+Funktionen, geometrische Skizzen, strukturierte Darstellungen, Ablaufpläne) in überfachlichen Anwendungen darstellen und kritisch reflektieren
+
+
+
+Sprachkompetenz: über die Mathematik als formale Sprache die allgemeine Sprachkompetenz in Wort und Schrift weiterentwickeln; umgangssprachliche
+Aussagen in die mathematische Fachsprache übersetzen und umgekehrt; sich in der interdisziplinären Auseinandersetzung mit Fachleuten und Laien
+sprachlich gewandt und verständlich ausdrücken
+
+
+
+Arbeits-und Lernverhalten: Beharrlichkeit, Sorgfalt, Konzentrationsfähigkeit, Exaktheit und Problemlöseverhalten durch mathematische Strenge
+weiterentwickeln und sich neues Wissen mit Neugier und Leistungsbereitschaft aneignen
+Seite 81
+
+Lehrplan
+Informatikmittelschule 2015
+
+4. Lerngebiete und fachliche Kompetenzen
+
+Sem.
+
+Richtwerte
+Lektionen
+
+1.
+
+20
+
+1. Grundlagen Algebra
+und Arithmetik
+
+Die Lernenden können
+
+4
+
+1.1. Grundlagen
+
+
+
+den Aufbau der Zahlen verstehen und Zahlen nach
+Zahlenarten klassieren
+
+
+
+Zahlenmengen, insbesondere Intervalle, notieren und
+mit Hilfe der Zahlengeraden visualisieren
+
+Lerngebiete und
+Teilgebiete
+
+Fachliche Kompetenzen
+
+
+
+Grundoperationen in verschiedenen Zahlenmengen
+unter Einhaltung der Regeln durchführen
+
+
+
+algebraische Terme unter Einhaltung der Regeln für
+die Grundoperationen umformen
+
+
+
+einfache Polynome 2. Grades in Linearfaktoren
+zerlegen
+
+Unterrichtsinhalte /
+Konkretisierungen
+
+
+
+Aufbau der Zahlen:
+Vorzeichen, Betrag, Rundung,
+Ordnungsrelationen und
+Zahlenarten (N, Z, Q, R)
+
+
+
+Darstellung von Mengen
+(beschreibende und
+aufzählende Form, Intervalle)
+
+
+
+Grundoperationen und
+Rechenregeln
+(Vorzeichenregeln, Hierarchie
+der Operationen)
+
+
+
+Algebraische
+Termumformungen:
+Terme zusammenfassen,
+kürzen, erweitern,
+ausmultiplizieren,
+ausklammern, vereinfachen,
+…
+
+
+
+Zerlegung von einfachen
+Polynomen 2. Grades in
+Linearfaktoren (Faktorisieren,
+ohne Polynomdivision)
+
+IDAF / POU / Hinweise /
+Empfehlungen
+
+Kurze Repetition der
+Grundlagen aus der
+Bezirksschule
+Zwingende Grundlagen für
+die Mathematik an der IMS
+
+Seite 82
+
+Lehrplan
+Informatikmittelschule 2015
+16
+
+1.2. Potenzen
+
+ die Potenzgesetze mit ganzzahligen Exponenten
+verstehen und auf einfache Beispiele anwenden
+
+
+
+Potenzen mit ganzzahligen
+Exponenten
+
+üben der rechnerischen
+Grundfertigkeiten
+
+ die Hierarchie der Operationen erkennen und
+anwenden
+
+
+
+Potenzgesetze
+
+
+
+Quadratwurzeln
+
+Grundlage für Differential-,
+Zinseszins- und
+Rentenrechnung
+
+
+
+Potenzen von Summen,
+Pascal‘sches Dreieck
+
+Stellenwertsysteme
+(Dezimal-, Dualsystem)
+Hexadezimal-System
+(Informatik)
+
+1.
+
+20
+
+2. Gleichungen
+
+Die Lernenden können
+
+5
+
+2.1. Grundlagen
+
+
+
+gegebene Sachverhalte im wirtschaftlichen Kontext
+als Gleichung formulieren
+
+
+
+algebraische Äquivalenz erklären und anwenden
+
+
+
+lineare und einfache nicht-lineare Gleichungen
+erkennen und lösen
+
+
+
+15
+
+1.
+
+20
+
+2.2. Quadratische
+Gleichungen
+
+3. Funktionen
+
+nicht-lineare Gleichungen mit
+einem Solver lösen
+
+
+
+lineare und einfache nichtlineare Gleichungen sowohl
+abstrakt als auch in
+wirtschaftlichem Kontext
+
+
+
+Lösungs- und Umformungsmethoden zielführend
+einsetzen und Lösungen überprüfen
+
+Einfache nicht-lineare
+Gleichungen, die auf lineare
+Gleichungen führen
+
+
+
+Äquivalenz-, Gewinn- und
+Verlustumformungen
+
+
+
+quadratische Gleichungen lösen
+
+
+
+quadratische Gleichungen
+
+Satz von Vieta
+
+
+
+beliebige Polynome 2. Grades in Linearfaktoren
+zerlegen
+
+
+
+quadratisches Ergänzen
+
+
+
+die Lösbarkeit anhand der Diskriminante diskutieren
+
+
+
+Zerlegung von Polynomen
+2. Grades in Linearfaktoren
+
+Anwendungsaufgaben
+(Optik: Linsengleichung,
+Goldener Schnitt, …)
+
+
+
+Herleitung der Lösungsformel
+
+
+
+Diskussion der Lösbarkeit
+(Diskriminante)
+
+Einfache quadratische
+Gleichungen mit
+Formvariablen
+
+Die Lernenden können
+
+Seite 83
+
+Lehrplan
+Informatikmittelschule 2015
+10
+
+10
+
+2.
+
+9
+
+3.1. Grundlagen
+
+3.2. Lineare Funktionen
+
+4. Wurzeln
+
+
+
+reelle Funktionen als Zuordnung/Abbildung zwischen
+dem reellen Definitionsbereich und dem reellen
+Wertebereich verstehen und erläutern
+
+
+
+Funktionsbegriff sowohl
+abstrakt als auch anhand
+praktischer Beispiele
+
+Einsatz geeigneter
+Computersoftware (z.B.
+Geogebra)
+
+
+
+mit Funktionen beschreiben, wie sich Änderungen
+einer Grösse auf eine abhängige Grösse auswirken
+und damit auch den Zusammenhang als Ganzes
+erfassen
+
+
+
+Parallele:
+Computerprogramm,
+Input/Output
+
+
+
+reelle Funktionen verbal, tabellarisch, grafisch und
+(stückweise) analytisch mit beliebigen Symbolen für
+Argumente und Werte lesen und interpretieren
+
+verschiedene Notationen:
+Zuordnungsvorschrift
+x ↦ y = f(x)
+Funktionsgleichung
+D → W mit 𝑦 = 𝑓(𝑥)
+Funktionsterm f(x)
+
+
+
+Funktionsgleichung, Wertetabelle und Graph
+kontextspezifisch anwenden
+
+
+
+anhand der Gleichung einer elementaren Funktion
+deren Graphen skizzieren und umgekehrt anhand
+des Graphen die Funktionsgleichung bestimmen
+
+
+
+reelle Funktionen(
+) in verschiedenen
+Notationenlesen und schreiben
+
+
+
+den Graphen einer linearen Funktion als Gerade in
+der kartesischen Ebene darstellen
+
+
+
+die Koeffizienten der Funktionsgleichung geometrisch
+interpretieren (Steigung, Achsenabschnitt)
+
+
+
+die Funktionsgleichung einer Geraden aufstellen
+
+
+
+Schnittpunkte von Funktionsgraphen grafisch
+bestimmen und berechnen
+
+
+
+lineare Funktionen aus wirtschaftlichem
+Kontext herleiten
+
+
+
+Probleme der vollkommenen Konkurrenz mit linearen
+Funktionen für Angebot und Nachfrage modellieren
+und algebraisch lösen
+
+Praktische
+Anschauungsbeispiele aus
+verschiedenen Bereichen
+(Wirtschaft, Biologie,
+Chemie, …)
+
+
+
+Graphen von Funktionen im
+kartesischen
+Koordinatensystem
+
+
+
+lineare Funktion sowohl
+abstrakt als auch anhand
+praktischer Beispiele
+
+Grundlagen für lineare
+Optimierung / Fixkosten,
+Erlös-und Kostenfunktion
+
+
+
+Gerade als Graph einer
+linearen Funktion
+
+Preis-Absatz-Funktion
+
+
+
+Steigung (Differenzenquotient)
+und Achsenabschnitte
+
+
+
+Bestimmung der
+Geradengleichung bzw. der
+Funktionsgleichung einer
+linearen Funktion
+
+
+
+Schnittprobleme
+
+Normale einer Gerade
+
+Die Lernenden können
+
+Seite 84
+
+Lehrplan
+Informatikmittelschule 2015
+9
+
+4.1. Wurzeln und
+Potenzen mit rationalen
+Exponenten
+
+ Wurzeln als Potenzen mit rationalen Exponenten
+schreiben
+
+
+
+Potenzen mit rationalen
+Exponenten
+
+üben der rechnerischen
+Grundfertigkeiten
+
+ die Potenzgesetze mit rationalen Exponenten
+verstehen und auf einfache Beispiele anwenden
+
+
+
+Wurzeln
+
+Potenzen mit reellen
+Exponenten
+
+
+
+Potenzgesetze für Potenzen
+mit rationalen Exponenten
+
+
+
+Lösen von elementaren
+Potenzgleichungen mit
+rationalen Exponenten
+
+ elementare Potenzgleichungen mit rationalen
+Exponenten lösen
+
+2.
+
+2.
+
+21
+
+5. Gleichungssysteme
+
+Die Lernenden können
+
+21
+
+5.1. Lineare
+Gleichungssysteme
+
+
+
+gegebene Sachverhalte im wirtschaftlichen Kontext
+als Gleichungssystem formulieren
+
+
+
+Lösungs- und Umformungsmethoden zielführend
+einsetzen und Lösungen überprüfen
+
+
+
+ein lineares Gleichungssystem lösen
+
+
+
+die Lösungsmenge eines linearen
+Gleichungssystems mit zwei Variablen grafisch
+veranschaulichen und interpretieren
+
+21
+
+6. Quadratische
+Funktionen
+
+Auflösen der
+Zinseszinsformel nach dem
+Zinssatz
+Bestimmung der
+prozentualen Zu-/Abnahme
+pro Einheit bei
+exponentiellem Wachstum
+
+
+
+lineare Gleichungssysteme
+sowohl abstrakt als auch in
+wirtschaftlichem Kontext
+
+Einsatz geeigneter
+Computersoftware (z.B.
+Geogebra)
+
+
+
+verschiedene
+Lösungsmethoden:
+- Einsetzmethode
+- Additionsmethode
+
+Gaussalgorithmus
+
+
+
+Diskussion der Lösbarkeit bei
+linearen Gleichungssystemen
+mit zwei Variablen
+
+Determinantenmethode
+einfache nicht-lineare
+Gleichungssysteme
+über- und unterbestimmte
+lineare Gleichungssysteme
+
+Die Lernenden können
+
+Seite 85
+
+Lehrplan
+Informatikmittelschule 2015
+15
+
+6
+
+3.
+
+6.1. Quadratische
+Funktionen
+
+6.2. Optimierungsprobleme
+
+
+
+den Graphen einer quadratischen Funktion als
+Parabel 2. Ordnung visualisieren
+
+
+
+die verschiedenen Darstellungsformen der Funktion
+geometrisch interpretieren
+
+
+
+Schnittpunkte von Funktionsgraphen grafisch und
+rechnerisch bestimmen
+
+
+
+einfache quadratische Extremalprobleme lösen
+
+18
+
+7. Datenanalyse
+
+Die Lernenden können
+
+3
+
+7.1. Grundlagen
+
+
+
+Grundbegriffe der Datenanalyse erklären
+
+
+
+Datengewinnung und -qualität diskutieren
+
+
+
+quadratische Funktion
+
+
+
+Nullstellen- und
+Scheitelpunktsform mit
+Diskussion der Parameter
+(Parabelöffnung, Nullstellen,
+Scheitelpunkt,
+Achsenabschnitte,…)
+
+Einsatz geeigneter
+Computersoftware (z.B.
+Geogebra)
+Spiegelung von Parabeln
+Praktische
+Anschauungsbeispiele aus
+verschiedenen Bereichen
+(Wirtschaft, Physik, …)
+Z.B. Wurfparabel, PreisAbsatz-Funktion,…
+
+
+
+Verschiebungen im
+Koordinatensystem
+
+
+
+Schnittpunkte von Geraden
+und Parabeln
+
+
+
+Schnittpunkte von zwei
+Parabeln
+
+
+
+Lösung quadratischer
+Extremalprobleme mittels
+Bestimmung des
+Scheitelpunkts
+
+Optimierung
+Preisabsatzfunktion
+
+Grundbegriffe:
+Grundgesamtheit, Urliste,
+Stichprobe,
+Stichprobenumfang, Rang
+
+Darstellung von Daten mit
+Hilfe geeigneter Software
+
+
+
+
+
+Datengewinnung und -qualität
+(z.B.: Relevanz, Genauigkeit,
+Aktualität, Kohärenz, …)
+
+Statistik: Lineare Regression
+(Abstandsminimierung)
+
+Kritischer Aktualitätsbezug
+(veröffentlichte Statistiken
+aus Zeitungen oder vom
+BFS)
+
+Seite 86
+
+Lehrplan
+Informatikmittelschule 2015
+6
+
+9
+
+3.
+
+3.
+
+7.2. Diagramme
+
+7.3. Masszahlen
+
+
+
+univariate Daten charakterisieren, ordnen, klassieren
+und visualisieren
+
+
+
+univariate Daten (kategorial,
+diskret, stetig)
+
+
+
+Diagramme charakterisieren und interpretieren
+
+
+
+Rangliste, Klasseneinteilung
+
+
+
+bivariate Daten charakterisieren, visualisieren und
+interpretieren
+
+
+
+
+
+entscheiden, wann welches Diagramm angemessen
+ist
+
+Visualisierungen:
+Balkendiagramm,
+Kuchendiagramm,
+Histogramm, Boxplot
+
+
+
+Diagramme charakterisieren:
+symmetrisch, schief,
+unimodal/multimodal
+
+
+
+bivariate Daten:
+lineare Regression
+
+Lagemasse und Streumasse berechnen,
+interpretieren sowie auf ihre Plausibilität hin prüfen
+
+
+
+Lagemasse:
+Mittelwert, Median, Modus
+
+Auswertung von Daten mit
+Hilfe geeigneter Software
+
+
+
+entscheiden, wann welche Masszahl relevant ist
+
+
+
+Streumasse:
+Varianz,
+Standardabweichung,
+Quartilsdifferenz
+
+Üben an aktuellen Beispielen
+
+
+
+Korrelation/Regression:
+Kovarianz, pearsonscher
+Korrelationskoeffizient
+
+
+
+Potenzfunktionen mit ganzen
+und rationalen Exponenten
+
+
+
+Umkehrfunktion
+
+
+
+graphischer Zusammenhang
+zwischen Funktion und
+Umkehrfunktion
+
+
+
+Wurzelfunktion
+
+8. Potenz- und
+Wurzelfunktion
+
+Die Lernenden können
+
+6
+
+8.1. Grundlagen
+
+
+
+die Wurzelfunktion als Umkehrfunktion einer
+Potenzfunktion mit natürlichen Exponenten
+berechnen, interpretieren und grafisch darstellen
+
+
+
+Potenzfunktion mit rationalen Exponenten erkennen
+
+9. Exponentialfunktion
+
+Üben an aktuellen Beispielen
+
+
+
+6
+
+16
+
+IDAF, POU
+
+Vorbereitung für
+Differentialrechnung und
+Wirtschaftsmathematik
+
+Die Lernenden können
+
+Seite 87
+
+Lehrplan
+Informatikmittelschule 2015
+12
+
+4
+
+9.1. Exponentialfunktion
+
+9.2. Zinsrechnung
+
+
+
+Exponentialfunktionen in Anwendungsbeispielen
+erkennen und zur Problemlösung beiziehen
+
+
+
+die Koeffizienten in der Funktionsgleichung einer
+Exponentialfunktion interpretieren
+
+
+
+Wachstums- , Zerfalls- und Sättigungsprozesse mit
+Hilfe der natürlichen Exponentialfunktion beschreiben
+
+
+
+die Grundformel der Zinseszinsrechnung anwenden
+
+
+
+die Koeffizienten a, b und c
+der Exponentialfunktion
+f: x ↦ y = b ⋅ ax + c
+interpretieren
+
+
+
+in konkreten Problemen die
+Funktionsgleichung aufstellen
+und auswerten
+
+
+
+Wachstums-, Zerfalls- und
+Sättigungsprozesse
+
+
+
+die eulersche Zahl als Basis
+einer Exponentialfunktion
+
+
+
+jährliche Verzinsung
+
+Populationsmodelle
+Aktualitätsbezug (z.B.
+Weltbevölkerung, globale
+Erwärmung,…)
+Grundlagen für
+Finanzmathematik
+(Zinseszins,
+Rentenrechnung)
+Stetiges Wachstum
+
+unterjährige Verzinsung
+Grenzübergang: Stetige
+Verzinsung
+Rechnungswesen
+
+4.
+
+18
+
+10. Logarithmusfunktion
+
+Die Lernenden können
+
+9
+
+10.1. Logarithmus
+
+
+
+eine Exponentialgleichung in die entsprechende
+Logarithmusgleichung umschreiben und umgekehrt
+
+
+
+die Logarithmengesetze bei Berechnungen
+anwenden
+
+
+
+mit Logarithmen in verschiedenen Basen numerisch
+rechnen
+
+Logarithmus als Lösung einer
+Exponentialgleichung:
+𝑎 𝑥 = 𝑏 ⇔ 𝑥 = 𝑙𝑜𝑔𝑎 (𝑏),
+𝑎, 𝑏 ∈ ℝ+ , 𝑎 ≠ 1
+
+Laufzeiten von
+Kapitalanlagen
+
+
+
+Logarithmusfunktion als
+Umkehrfunktion einer
+Exponentialfunktion
+
+Informatik (Entropie,
+Laufzeiten, z.B. binäre
+Suche,…)
+
+
+
+Logarithmengesetze
+
+
+
+Logarithmen in verschiedenen
+Basen und Basiswechsel
+
+
+
+6
+
+10.2. Exponential- und
+Logarithmusgleichungen
+
+
+
+Exponential- und Logarithmusgleichungen lösen
+
+
+
+Exponential- und
+Logarithmusgleichungen
+
+3
+
+10.3. Zinsrechnung
+
+
+
+die Grundformel der Zinseszinsrechnung nach allen
+Variablen auflösen
+
+
+
+
+
+die Grundformel der Zinseszinsrechnung auf
+Schulden und andere wirtschaftliche Bereiche
+anwenden
+
+Zinseszinsformel
+insbesondere nach der
+Laufzeit auflösen
+
+logarithmische Skalen
+
+Rechnungswesen
+
+Seite 88
+
+Lehrplan
+Informatikmittelschule 2015
+
+4.
+
+12
+12
+
+5.
+
+5.
+
+11. Ungleichungen und
+Systeme von
+Ungleichungen
+
+Die Lernenden können
+
+11.1. Lineare
+Ungleichungen und
+Systeme linearer
+Ungleichungen
+
+
+
+lineare Ungleichungen mit einer Variablen lösen
+
+
+
+gegebene Sachverhalte im wirtschaftlichen Kontext
+als Ungleichung oder Ungleichungssystem
+formulieren
+
+
+
+die Lösungsmenge eines linearen
+Ungleichungssystems mit zwei Variablen grafisch
+veranschaulichen und interpretieren
+
+
+
+lineare Ungleichungen und
+Systeme linearer
+Ungleichungen algebraisch
+und graphisch lösen
+
+
+
+Anwendung in
+wirtschaftlichem Kontext
+
+
+
+Tangentenproblem
+
+
+
+Differentialquotient
+
+
+
+Ableitung von Potenz- und
+Polynomfunktionen
+
+
+
+Extremalprobleme
+
+
+
+Anwendung in
+wirtschaftlichem Kontext
+
+die Grundformel zur Berechnung des äquivalenten
+Zinssatzes einsetzen und nach allen Variablen
+auflösen
+
+
+
+Äquivalenter Zinssatz
+
+
+
+Grundformel für Annuität
+
+
+
+die Grundformel der Annuität im wirtschaftlichen
+Kontext anwenden und dabei nach allen Variablen
+(ausser dem Zins) auflösen
+
+
+
+Spar- und
+Abzahlungsvorgänge
+
+
+
+die Grundformel der Annuität auf Darlehen und
+Renten anwenden
+
+
+
+Endwert- und Barwert
+
+15
+
+12. Differentialrechnung
+
+Die Lernenden können
+
+15
+
+12.1. Grundlagen
+
+
+
+Tangenten an Funktionsgraphen (Parabeln n.
+Ordnung) bestimmen
+
+
+
+Polynomfunktionen ableiten
+
+
+
+Extremalprobleme für einfache Polynomfunktionen
+lösen
+
+21
+
+13. Finanz- und
+Wirtschaftsmathematik
+
+Die Lernenden können
+
+9
+
+13.1. Finanzmathematik
+
+
+
+Grundlagen für lineare
+Optimierung
+Äquivalenzumformungen bei
+Ungleichungen
+
+Grundlagen für
+Wirtschaftsmathematik
+(Preisbildung)
+
+Endwert- und
+Barwertmodelle
+Renditeberechnungen für
+Finanzanlagen
+
+Seite 89
+
+Lehrplan
+Informatikmittelschule 2015
+12
+
+13.2.
+Wirtschaftsmathematik:
+Lineare Optimierung
+
+
+
+lineare Optimierungsprobleme mit zwei Variablen
+grafisch veranschaulichen und lösen
+
+
+
+Lineare Optimierung:
+
+Logistik-Probleme
+
+- Formulierung und
+Darstellung der
+Nebenbedingungen als
+Ungleichungen
+(Planungspolygon)
+- Formulierung und
+Darstellung der Zielfunktion
+- Optimierung algebraisch
+(Geradenschnittpunkte in die
+Zielfunktion einsetzen) und
+graphisch
+(Parallelverschiebung der
+Zielfunktion)
+- Anwendung in
+wirtschaftlichem Kontext
+
+6.
+
+22
+22
+
+13. Finanz- und
+Wirtschaftsmathematik
+
+Die Lernenden können
+
+13.3.
+Wirtschaftsmathematik:
+Preisbildung bei
+Monopolen
+
+
+
+die Preisbildung bei Monopolen erklären sowie mit
+einfachen Modellen den optimalen Preis und die
+Gewinnzone ermitteln
+
+
+
+Preisbildungsprobleme:
+Kosten-, Erlös- und
+Gewinnfunktion, Gewinnzone,
+Grenzkostenfunktionen,
+Optimierung (mittels
+Differentialrechnung)
+
+Synergie zum Fach
+Wirtschaft (BWL)
+
+Seite 90
+
+Lehrplan
+Informatikmittelschule 2015
+
+Fach Wirtschaft und Recht
+1. Allgemeines
+
+Grundlagen
+
+Lektionenverteilung
+Schlussprüfung
+
+-
+
+Verordnung über die eidgenössische Berufsmaturität (Berufsmaturitätsverordnung BMV) 2009
+Rahmenlehrplan für die Berufsmaturität 2012
+Verordnung SBFI über die berufliche Grundbildung Informatikerin/Informatiker vom 1. November 2013
+Bildungsplan Informatikerin, Informatiker mit eidgenössischem Fähigkeitszeugnis (EFZ) Fachrichtung Applikationsentwicklung
+vom 1. 11 2013 (BiPla Applikationsentwicklung)
+1. Sem.
+3
+
+2. Sem.
+3
+
+Schriftliche Prüfung, 120 Minuten
+
+3. Sem.
+3
+
+4. Sem.
+3
+
+Einbezug in Abschlusszertifikate
+
+5. Sem.
+5
+
+6. Sem.
+5
+
+BM und EFZ
+
+2. Allgemeine Bildungsziele
+Wirtschaft und Recht im Schwerpunktbereich hilft den Lernenden, sich in der bestehenden, wandelbaren Wirtschafts- und Rechtsordnung als Mitarbeitende in
+Unternehmungen und Organisationen, als Familienmitglieder, Konsumentinnen/Konsumenten und Staatsbürgerinnen/Staatsbürger zurechtzufinden sowie einen
+Beitrag zur weiteren nachhaltigen Entwicklung dieser Ordnung zu leisten. Dieses Ziel wird erreicht, wenn die Lernenden zu einer eigenen, sachlich fundierten und
+normativ begründeten Meinung bei konkreten betriebs- und volkswirtschaftlichen sowie rechtlichen Problemstellungen gelangen (mündige Wirtschafts- und
+Rechtsbürgerinnen/Rechtsbürger), eigene Lösungsideen einbringen und von Expertinnen/Experten vorgeschlagene Lösungen einschätzen können.
+Voraussetzung dazu ist, dass die Lernenden wesentliche betriebswirtschaftliche, volkswirtschaftliche und rechtliche Strukturen und Prozesse verstehen sowie
+normative Grundlagen von Entscheidungen durchschauen. Dazu eignen sie sich ein ökonomisches und rechtliches Grundlagenwissen an, welches sie auf
+konkrete Fälle anwenden.
+Im Bereich Betriebswirtschaftslehre beschäftigen sich die Lernenden mit unternehmerischen Aspekten des Profit- und Non-Profit-Bereichs. Unternehmungen
+stellen aufgrund einer Nachfrage Güter her oder erbringen Dienstleistungen, weil es nachfragende Personen gibt, die zu einer monetären Gegenleistung bereit
+sind. Die Lernenden erwerben Kenntnisse wichtiger Aufbau- und Prozessstrukturen der Unternehmung und ihrer Umwelt sowie ein Verständnis für
+Entscheidungsprozesse, Wahlfreiheiten, Sachzwänge und Zielkonflikte im Management.
+Im Bereich Volkswirtschaftslehre befassen sich die Lernenden mit gesamtwirtschaftlichen Aspekten: Die Volkswirtschaftslehre untersucht, wie knappe
+Ressourcen zur Befriedigung der menschlichen Bedürfnisse verwendet werden. Diese sowie die arbeitsteilige Bereitschaft von Unternehmungen, die Bedürfnisse
+entgeltlich zu befriedigen, stellen den Motor der Wirtschaft dar. Die Lernenden erwerben Wissen über die wirtschaftlichen Grundvorgänge, d.h. Produktion,
+Verteilung und Konsum von Gütern, über die regulierenden monetären und nichtmonetären Rahmenbedingungen und deren Wirkung, über die damit
+verbundenen Tätigkeiten und Institutionen sowie über die Wirtschaftspolitik. Damit erhalten sie Einsicht in wichtige mikro- und makroökonomische
+Zusammenhänge und sind in der Lage, entsprechende Problemstellungen unter Einbezug gesellschaftlicher, ökologischer und technischer Entwicklungen zu
+erkennen und zu beurteilen.
+Im Bereich Recht erwerben die Lernenden ein Grundwissen über unser Rechtssystem sowie über dessen normative Grundlagen als Rahmen unserer
+Gesellschaftsordnung. Damit verbunden erlangen sie eine juristische Mithörkompetenz (juristisches Grundlagenwissen, juristische Arbeitstechniken, Beurteilung
+von Fällen) sowie die Fähigkeit, bei rechtlichen Wertkonflikten sowohl gegenüber dem Rechtsstaat als auch gegenüber anderen Rechtssubjekten
+Seite 91
+
+Lehrplan
+Informatikmittelschule 2015
+Entscheidungen treffen zu können. Die Lernenden gelangen zur Einsicht, dass die – evolutiv veränderbaren – Gesetze die Beziehungen zwischen den
+Mitgliedern einer Gesellschaft strukturieren und organisieren, zur Konfliktlösung beitragen und dass eine Gesellschaft ohne Gesetze nicht funktionsfähig ist.
+
+3. Überfachliche Kompetenzen
+Die Lernenden werden in den folgenden überfachlichen Kompetenzen besonders gefördert:
+ Reflexive Fähigkeiten: das Tagesgeschehen in Bezug auf einen verantwortungsvollen Umgang mit beschränkten Ressourcen und auf die Einhaltung
+anerkannter ethischer Normen reflektieren; Zusammenhänge zwischen wirtschaftlichen, sozialen und rechtlichen Gegebenheiten und deren
+Veränderungen beurteilen
+ Nachhaltigkeitsorientiertes Denken: sich mit Fragen der nachhaltigen Entwicklung auseinander-setzen und dabei gemeinsam Zukunftsentwürfe
+skizzieren, welche helfen, sich, seinen Mitmenschen und der Umwelt Sorge zu tragen
+ Interessen: das wirtschaftliche, rechtliche, ökologische und politische Geschehen mit Aufmerksamkeit verfolgen
+ Umgang mit Informations- und Kommunikationstechnologien (IKT-Kompetenzen): wirtschaftliche und rechtliche Problemstellungen mit Hilfe von Medien
+allein und im Team analysieren; Lösungsvarianten entwickeln, bewerten und einer Entscheidung zuführen
+
+Seite 92
+
+Lehrplan
+Informatikmittelschule 2015
+
+4. Lerngebiete und fachliche Kompetenzen
+
+Sem.
+
+Richtwerte
+Lektionen
+
+1.
+
+36
+
+1. Unternehmerische
+Aspekte
+
+Die Lernenden können
+
+7
+
+1.1 Einführung
+
+
+
+
+
+Lerngebiete und
+Teilgebiete
+
+Fachliche Kompetenzen
+
+
+10
+
+1.2 Unternehmungsmodell
+
+
+
+
+
+
+7
+
+1.3 Einführung
+Unternehmungskonzept
+
+
+
+
+
+12
+
+1.4 Bereich Leistung:
+Organisation
+
+
+
+
+
+
+1
+
+24
+
+2. Rechtliche Aspekte
+
+Unterrichtsinhalte /
+Konkretisierungen
+
+den Ursprung wirtschaftlichen Handelns erklären
+die Aufgaben einer Unternehmung benennen
+den Leistungsprozess mit den betroffenen
+Güterarten beschreiben
+Betriebe anhand von Unterscheidungskriterien
+einordnen
+
+
+
+
+
+die einzelnen Umweltsphären unterscheiden und
+jeweilige Entwicklungen zuordnen
+Änderungen in den Umweltsphären erkennen und
+mögliche Reaktionen der
+Wirtschaftsteilnehmerinnen/Wirtschaftsteilnehmer
+beurteilen
+Anspruchsgruppen erkennen sowie mögliche
+Zielkonflikte daraus ableiten und erklären
+ein nachhaltiges Unternehmungs-Umwelt-Modell
+anhand eines Fallbeispiels erklären
+
+
+
+Zusammenhang zwischen Grundstrategie, Leitbild
+und Unternehmenskonzept aufzeigen
+die verschiedenen Bereiche des
+Unternehmungskonzepts abgrenzen
+anhand eines einfachen Beispiels Ziele, Mittel und
+Verfahren für einzelne Bereiche herleiten
+
+
+
+
+Ablauf- und Aufbauorganisation unterscheiden
+verschiedene Organisationsformen und deren Vorund Nachteile nennen
+anhand einfacher Fallbeispiele Organigramme
+zeichnen
+Tätigkeiten mit Hilfe eines Flussdiagrammes
+aufzeigen
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Bedürfnispyramide Maslow
+Wertschöpfungskette
+Wirtschaftlichkeit und
+Produktivität
+Güterarten
+Wirtschaftssektoren
+
+IDAF / POU / Hinweise /
+Empfehlungen
+
+Unternehmensportrait aus
+verschiedenen Branchen
+erstellen
+
+Einfaches
+Unternehmungsmodell
+Stakeholder-Value Ansatz
+Gegenseitige Erwartungen
+zwischen Anspruchsgruppen
+und Unternehmung
+Zielbeziehungen
+
+Mit Hilfe des
+Unternehmensmodells
+aktuelle Ereignisse und
+Entwicklungen analysieren
+
+Inhalte einer Grundstrategie
+Leistungswirtschaftlicher,
+finanzwirtschaftlicher und
+sozialer Bereich
+Ziele, Ressourcen und
+Massnahmen
+
+Unternehmenskonzept aus
+Schülersicht erstellen;
+Ziele, Mittel und Verfahren
+während der Ausbildung
+
+Flussdiagramm
+Stellenbeschreib
+Funktionsorientierte,
+produktorientierte und
+marktorientierte Organisation
+Ein- und Mehrdimensionale
+Organisationsformen
+Kontrollspanne
+Informationswege
+
+Abläufe aus dem
+Rechnungswesen als
+Flussdiagramm darstellen
+
+Rollenspiel mit
+verschiedenen
+Anspruchsgruppen
+
+Geeignete Techniken:
+Mindmap, Netzplan
+
+Organisation eines
+Schulanlasses
+Vernetzung IPT:
+Bewerbung Praktikum,
+Einführung Prozesseinheit
+
+Die Lernenden können
+
+Seite 93
+
+Lehrplan
+Informatikmittelschule 2015
+12
+
+2.1 Rechtsordnung und
+Grundbegriffe
+
+2.2 ZGB: Personenrecht
+
+Einführung anhand konkreter
+Fälle:
+Quellen z.B. Beobachter,
+Kassensturz, Zeitungsartikel
+
+
+
+ZGB 11 - 19, ZGB 301, ZGB
+333
+
+Einführung anhand konkreter
+Fälle:
+
+
+
+ZGB 27 und ZGB 28
+
+Quellen z.B. Beobachter,
+Kassensturz, Zeitungsartikel
+Evtl. stark vereinfachte
+Bundesgerichtsentscheide
+
+
+
+
+
+gezielt und systematisch Fälle anhand praktischer
+und aktueller Rechtsfragen lösen
+
+
+
+
+
+allgemeine Rechtsgrundsätze auf einfache
+Rechtsfälle anwenden
+
+
+
+
+
+Rechts-, Urteils-, Handlungs- und Deliktfähigkeit von
+natürlichen und juristischen Personen beschreiben
+und rechtliche Konsequenzen ableiten
+die rechtlichen Folgen des Schutzes der
+Persönlichkeit erkennen und einfache Fälle dazu
+lösen
+
+
+
+
+10
+
+Recht / Sitte / Moral,
+Rechtsquellen
+Unterschied öffentliches privates Recht
+Staats-, Verwaltungs-, Straf-,
+Zivil-, Obligationenrecht,
+Prozessrecht
+Sachverhalt, Tatbestand,
+Tatbestandsmerkmale,
+Rechtsfolge,
+Rechtsanwendung
+Einleitungsartikel ZGB 1 - 10
+
+die Rechtsordnung als wesentlichen
+Bestimmungsgrund sozialen Verhaltens erkennen
+den Aufbau und die Aufgaben des schweizerischen
+Rechtssystems beschreiben
+grosse Rechtsgebiete charakterisieren
+
+
+
+
+
+
+
+
+Besuch eines Gerichtsfalls
+am jeweiligen Bezirksgericht
+Geeignete Techniken:
+Zielharmonie, -neutralität
+und -konflikt mit
+Problemlösungsstrategie,
+Umgang mit Rechtsbüchern
+(Zitiertechnik)
+
+Hinweis auf Obligationenund Strafrecht bei
+Persönlichkeitsverletzungen
+2
+
+2.3 ZGB: Sachenrecht
+
+
+
+den Unterschied zwischen Besitz und Eigentum und
+die Regeln zum Übergang von Eigentum erklären
+
+
+
+ZGB 641, ZGB 655ff, ZGB
+713ff, ZGB 933ff
+
+Seite 94
+
+Lehrplan
+Informatikmittelschule 2015
+
+Sem.
+
+Richtwerte
+Lektionen
+
+Lerngebiete und
+Teilgebiete
+
+Fachliche Kompetenzen
+
+2.
+
+19
+
+1. Unternehmerische
+Aspekte
+
+Die Lernenden können
+
+19
+
+1.5 Bereich Leistung:
+Marketing
+
+
+
+
+
+
+
+
+verschiedene Formen der Markuntersuchung
+unterscheiden und deren Zweckmässigkeit
+beurteilen
+eine Marktsegmentierung nach verschiedenen
+Kriterien vornehmen
+für einen vorgegebenen Fall typische Produkt- bzw.
+Markziele ableiten
+wesentliche Konflikte innerhalb dieser Ziele und
+gegenüber den Anspruchsgruppen sowie der Umwelt
+beschreiben und Lösungsansätze entwickeln
+Auswirkungen von Leistungszielen auf die anderen
+Unternehmungsbereiche beurteilen
+Marketinginstrumente beschreiben und für eine
+vorgegebene Zielgruppe einen Marketing-Mix
+erstellen
+
+Unterrichtsinhalte /
+Konkretisierungen
+
+
+
+
+
+
+
+
+
+Methoden der Marktumfrage
+Marktsegmentierungskriterien
+Unterschiedliche
+Marktgrössen
+Produktpolitik
+Preispolitik
+Distributionspolitik
+Kommunikationspolitik
+
+IDAF / POU / Hinweise /
+Empfehlungen
+
+Beiträge zum Marketing
+(Texte, Werbespots) in
+Englisch
+Diskussionen zur
+Beeinflussbarkeit des
+Konsumverhaltens
+Aktuelle Marketingkampagne
+analysieren (z.B. Rivella,
+Nespresso)
+Geeignete Techniken:
+Brainstorming,
+Morphologischer Kasten,
+Mindmap, Nutzwertanalyse
+Vernetzung IPT:
+Einführung des YESProjekts, anschliessend
+Produkt-, evtl. Preisdefinition
+und Marktabklärung für
+Miniunternehmen
+
+2.
+
+32
+
+2. Rechtliche Aspekte
+
+Die Lernenden können
+
+Seite 95
+
+Lehrplan
+Informatikmittelschule 2015
+18
+
+2.4 OR: Allg.
+Bestimmungen
+
+
+
+die Entstehung einer Obligation aus Vertrag,
+unerlaubter Handlung und ungerechtfertigter
+Bereicherung unterscheiden und anhand eigener
+Beispiele erklären
+
+
+
+Willensübereinstimmung
+OR 1ff, unerlaubte Handlung
+OR 41 ff, ungerechtfertigte
+Bereicherung OR 62ff
+
+
+
+Verträge beurteilen bezüglich ihrer Entstehung
+
+
+
+
+
+Verträge beurteilen bezüglich ihrer Erfüllung
+
+
+
+Nichtigkeit und deren Folgen;
+Anfechtbarkeit und deren
+Folgen
+Erfüllung bezüglich Person,
+Ort (bei Spezies-,
+Gattungsware und Geld), Zeit
+(Gläubigerverzug,
+Schuldnerverzug mit Mahn-,
+Fixgeschäft) und Gegenstand
+(Nicht-, Schlechterfüllung)
+Verjährung
+
+
+
+
+einfache Problemstellungen bei Haftungsfragen
+beurteilen
+
+
+
+Einführung anhand konkreter
+Fälle:
+Quellen z.B. Beobachter,
+Kassensturz, Zeitungsartikel
+Evtl. stark vereinfachte
+Bundesgerichtsentscheide
+Verbindung
+zum Rechnungswesen
+(Debitorenverluste) und
+zum öffentlichen Recht
+(SchKG) bei verspäteter
+Lieferung und Verjährung,
+(Strafrecht) bei
+Haftpflichtfällen
+
+Schaden, Rechtswidrigkeit,
+Verschulden,
+Vorsatz/Fahrlässigkeit bei
+Verschuldenshaftung,
+Kausalhaftung
+(Geschäftsherren-,
+Werkeigentümer-,
+Tierhalterhaftung und Haftung
+des Familienoberhauptes,
+Gefährdungshaftung), Folgen
+der Haftung
+
+Seite 96
+
+Lehrplan
+Informatikmittelschule 2015
+14
+
+2.5 OR: Kaufvertrag
+
+
+
+
+
+
+
+die rechtlichen Regeln bezüglich Übergang von
+Nutzen und Gefahr sowie Eigentum bei Gattungsund Speziesware auf einfache Fälle anwenden
+die rechtlichen Folgen einer verspäteten Lieferung im
+kaufmännischen und nicht-kaufmännischen Verkehr
+unterscheiden
+die speziellen Regeln des Kreditkaufs erklären
+
+die Regeln bei Mängeln der Kaufsache erklären und
+auf einfache Rechtssituationen anwenden
+
+
+
+OR 74, OR 184f und ZGB 714
+
+
+
+OR 102ff (nichtkaufmännischer Verkehr), OR
+190 (kaufmännischer Verkehr)
+Konsumkreditgesetz beim
+Kreditkauf und beim Leasing
+(Geltungsbereich,
+Rechtsfolgen)
+Rechtsgewährleistung OR 193
+und ZGB 933ff
+Sachgewährleistung
+(Schlechtlieferung mit offenen
+OR 197ff und verdeckten OR
+210 Mängeln sowie
+Falschlieferung)
+
+
+
+
+
+Einführung anhand konkreter
+Fälle:
+Quellen z.B. Beobachter,
+Kassensturz, Zeitungsartikel
+Evtl. stark vereinfachte
+Bundesgerichtsentscheide
+
+Konsumentenschutzorganisa
+tionen: Vertreter einladen
+Iconomix-Lehrmaterial:
+Leasing
+
+Seite 97
+
+Lehrplan
+Informatikmittelschule 2015
+
+Sem.
+
+Richtwerte
+Lektionen
+
+3.
+
+19
+
+1. Unternehmerische
+Aspekte
+
+Die Lernenden können
+
+5
+
+1.6 Business Plan
+
+
+
+
+Lerngebiete und
+Teilgebiete
+
+Fachliche Kompetenzen
+
+Sinn und Zweck eines Business Planes erläutern
+unternehmerische und betriebliche Massnahmen in
+einer Unternehmensstrategie, dem
+Unternehmungskonzept und in einem Businessplan
+verorten sowie Wechselwirkungen zwischen den
+Bereichen Leistung, Finanzen und Soziales zeigen
+
+Unterrichtsinhalte /
+Konkretisierungen
+
+
+
+Inhalt und Aufbau Business
+Plan
+
+IDAF / POU / Hinweise /
+Empfehlungen
+
+Evtl. Einführung mit
+Business Canvas
+Präsentation von
+Businessplänen
+Geeignete Techniken:
+Mindmap, Nutzwertanalyse
+Vernetzung IPT:
+Businessplan der
+Miniunternehmen
+
+14
+
+1.7 Bereich Finanzen
+
+
+
+
+
+
+finanzwirtschaftliche Ziele unter Verwendung der
+Kennzahlen formulieren
+verschiedene Finanzierungsformen erläutern und
+vergleichen: Fremd- und Beteiligungsfinanzierung
+sowie Selbstfinanzierung und Finanzierung aus
+Vermögensumschichtung
+für eine konkrete Situation einen Lösungsvorschlag
+zur Kapitalbeschaffung unterbreiten
+
+
+
+
+
+
+Liquidität, Sicherheit,
+Rentabilität
+Goldene Finanzierungsregel
+Gedeckte und ungedeckte
+Kredite
+Obligationen, Namenaktien,
+Inhaberaktien,
+Partizipationsscheine
+
+Bilanz und ER von
+Unternehmen mit finanziellen
+Schwierigkeiten erstellen
+und vergleichen
+Geschäftsbericht
+ausgewählter Unternehmen
+studieren und Kennzahlen
+berechnen
+Iconomix-Lehrmaterial:
+Aktien und Obligationen,
+Anlagefonds
+Verbindung FRW und IPT
+
+3.
+
+14
+
+2. Rechtliche Aspekte
+
+Die Lernenden können
+
+Seite 98
+
+Lehrplan
+Informatikmittelschule 2015
+8
+
+6
+
+2.6 ZGB: Familienrecht
+
+2.7 ZGB: Erbrecht
+
+
+
+die Vor- und Nachteile des Konkubinats und
+wesentlichen Inhaltspunkte eines möglichen
+Konkubinatsvertrags benennen
+
+
+
+wesentliche Wirkungen der Ehe erklären
+
+
+
+die verschiedenen Güterstände charakterisieren und
+deren Eignung in konkreten Situationen abschätzen
+
+
+
+Folgen einer Ehescheidung benennen
+
+
+
+das Testament und den Erbvertrag in Entstehung
+und Wirkung unterscheiden
+verwandtschaftliche Verhältnisse in Form eines
+Stammbaums darstellen und daraus die gesetzlichen
+Erb- und die Pflichtteile ablesen
+
+
+
+
+
+Finanziell und rechtlich
+
+
+
+gegenseitiger Beistand,
+Beiträge an die Gemeinschaft,
+Vertretung nach Aussen
+Errungenschaftsbeteiligung,
+Gütergemeinschaft,
+Gütertrennung
+Finanziell
+(Vermögensaufteilung,
+Vorsorgegelder,
+Unterhaltszahlungen)
+
+
+
+
+
+
+Entstehung und Wirkung
+
+
+
+Erbrechtliche Regeln
+bezüglich Nachkommen,
+elterlichem und
+grosselterlichem Stamm und
+dem überlebenden Ehegatten
+
+Formen des
+Zusammenlebens aufzeigen
+(Verbindung zur Soziologie)
+Lösen konkreter Fälle:
+Quellen z.B. Beobachter,
+Kassensturz, Zeitungsartikel
+Evtl. stark vereinfachte
+Bundesgerichtsentscheide
+Mögliche Anlaufstellen bei
+Konflikten zeigen (Mediator,
+Friedensrichter), Vertreter
+einladen
+Lösen konkreter Fälle:
+Quellen z.B. Beobachter,
+Kassensturz, Zeitungsartikel
+Evtl. stark vereinfachte
+Bundesgerichtsentscheide
+Erbschaftssteuer
+Besuch bei einem Notar oder
+beim Erbschaftsamt
+
+Seite 99
+
+Lehrplan
+Informatikmittelschule 2015
+
+3.
+
+27
+
+3. Volkswirtschaftliche
+Aspekte
+
+Die Lernenden können
+
+12
+
+3.1 Mikroökonomie:
+Marktmechanismus
+
+
+
+
+
+anhand eines Beispiels erklären, wie
+Wirtschaftssubjekte Entscheidungen zur
+Bedürfnisbefriedigung treffen
+die Funktionsweise des Marktes (Preismechanismus)
+beschreiben
+Folgen der Veränderung des Marktgleichgewichts im
+Preis-Mengen-Diagramm einzeichnen und erläutern
+
+
+
+
+
+
+
+
+
+15
+
+3.2 Marktversagen und
+wirtschaftspolitische
+Markteingriffe
+
+
+
+
+
+
+
+die verschiedenen Gründe für Marktversagen
+erklären
+die Folgen von wirtschaftspolitischen Eingriffen in
+Märkte anhand des Angebots- und
+Nachfragemodells ermitteln
+die Auswirkungen von Markteingriffen auf den
+Wohlstand beurteilen
+die Bedeutung von Lenkungsinstrumente für ein
+nachhaltiges Wirtschaften beschreiben
+eine eigene Meinung zur Wünschbarkeit der Eingriffe
+bilden und vertreten
+
+
+
+
+
+
+
+
+
+Arten von Bedürfnissen
+Prinzipien zur
+Bedürfnisbefriedigung
+Homo oeconomicus
+Gleichgewichtspreis und menge
+Angebots- und
+Nachfrageüberhang
+Gründe für die Verschiebung
+der Angebots- und
+Nachfragekurve
+Elastizitäten
+
+Die Auswirkungen aktueller
+Ereignisse auf Angebot und
+Nachfrage im Preis-MengenDiagramm analysieren
+
+Externe Effekte
+Monopole
+öffentliche Güter
+Folgen von Preiskontrolle und
+Steuern
+Wohlfahrtseffekte
+Umweltpolitik
+CO2-Abgabe und
+Emissionszertifikate
+
+Fallstudien (z.B. Alcopops)
+
+Iconomix-Lehrmaterial
+
+Diskussion zur
+Trittbrettfahrer Problematik
+Beiträge zur Globalisierung
+und Nachhaltigkeit
+bearbeiten
+Iconomix-Lehrmaterial
+
+Seite 100
+
+Lehrplan
+Informatikmittelschule 2015
+
+Sem.
+
+Richtwerte
+Lektionen
+
+Lerngebiete und
+Teilgebiete
+
+Fachliche Kompetenzen
+
+4.
+
+14
+
+1. Unternehmerische
+Aspekte
+
+Die Lernenden können
+
+14
+
+1.8 Spezielle BWL: Banken
+und Börse
+
+
+
+
+
+
+
+
+die Funktionsweise und die Bedeutung der Banken
+in den Grundzügen beschreiben
+einzelne Bankengruppen voneinander unterscheiden
+Merkmale verschiedener Geschäftsfelder aufzeigen.
+die Grundstruktur einer Bankbilanz erklären und die
+Bedeutung der Höhe der Eigenkapitalbasis in Bezug
+auf das Risiko einschätzen
+die Funktionsweise der Börse in den Grundzügen
+beschreiben und die an ihr gehandelten Effekten
+erläutern
+anhand vorgegebener Merkmale die gängigsten
+Anlagestrategien vorschlagen
+
+Unterrichtsinhalte /
+Konkretisierungen
+
+
+
+
+
+
+
+
+
+
+Grössen-, Risiko-,
+Fristentransformation
+Grossbanken,
+Kantonalbanken,
+Raiffeisenbanken,
+Privatbanken
+Kreditvergabeprozess
+Zinsdifferenzgeschäft
+Kommissionsgeschäft
+Aktien, Obligationen, Fonds,
+Lebensversicherung
+Magisches Dreieck der
+Kapitalanlage
+
+IDAF / POU / Hinweise /
+Empfehlungen
+
+Rollenspiel: Unternehmung
+(Kapitalbeschaffung) und
+Bank
+Erstellung Flussdiagramm
+Kreditvergabe
+Anlagestrategie für einen
+Schüler erstellen
+Banking Today
+Börsenspiel
+Iconomix-Lehrmaterial:
+Was ist eine Bank?
+Besuch eines
+Anlageberaters
+Verbindung
+zum Recht (KKG)
+zum FRW
+(Bankbelege/Kontenauszüge
+)
+Vernetzung IPT:
+Bankkonto Miniunternehmen
+
+Seite 101
+
+Lehrplan
+Informatikmittelschule 2015
+
+4.
+
+10
+
+2. Rechtliche Aspekte
+
+Die Lernenden können
+
+10
+
+2.8 OR: Mietvertrag
+
+
+
+die Regeln zur Entstehung und Auflösung von
+Mietsverhältnissen erklären
+
+
+
+OR 253ff, OR 266 - 266o, OR
+267, OR 268, OR 271ff
+
+
+
+Regeln bei Mängel an der Mietsache benennen
+
+
+
+OR 256, OR 257g - 259h
+
+
+
+grundsätzliche Bestimmungen zu missbräuchlichen
+Mietzinsen nennen
+
+
+
+OR 269, OR 269a, OR 269d,
+OR 270f
+
+Lösen konkreter Fälle:
+Quellen z.B. Beobachter,
+Kassensturz, Zeitungsartikel
+Evtl. stark vereinfachte
+Bundesgerichtsentscheide
+Mietvertrag gemeinsam
+anschauen, was ist zu
+beachten bei der ersten
+eigenen Wohnung?
+Besuch eines Vertreters der
+Mieterschlichtungsstelle
+Iconomix-Lehrmaterial:
+Immobilienmarkt
+Verbindung
+zur VWL (Wohnungs-,
+Mietmarkt)
+
+Seite 102
+
+Lehrplan
+Informatikmittelschule 2015
+
+4.
+
+36
+
+3. Volkswirtschaftliche
+Aspekte
+
+Die Lernenden können
+
+6
+
+3.3 Einführung
+Makroökonomie:
+gesamtwirtschaftliche
+Daten
+
+
+
+
+
+17
+
+3.4 Geld, Preisstabilität
+und Geldpolitik
+
+
+
+
+
+
+
+das Verhalten und Zusammenwirken der
+Wirtschaftsakteure im erweiterten
+Wirtschaftskreislauf analysieren
+die drei Arten zur Berechnung des
+Bruttoinlandprodukts erklären
+neue Indikatoren für das nachhaltige Wirtschaften als
+Ergänzung zum BIP beschreiben
+
+
+
+die Bedeutung von Geld für die Entwicklung einer
+Volkswirtschaft anhand derer Eigenschaften
+darlegen
+das in der Schweiz angewandte Konzept zur
+Messung des Preisniveaus beschreiben
+den Zusammenhang zwischen Geldmenge und
+Inflation im Modell analysieren
+die Ursachen und Folgen der Inflation und Deflation
+erklären
+die Instrumente der Nationalbank zur
+Geldmengensteuerung erklären und deren
+Wirksamkeit einschätzen
+
+
+
+
+
+
+
+
+Geldflüsse im erweiterten
+Wirtschaftskreislauf
+Funktionen BIP
+
+Vergleich und Interpretation
+der Daten verschiedener
+Volkswirtschaften
+Bruttonationalglück am
+Beispiel Bhutan
+
+
+
+Funktionen von Geld
+Geldmengen
+LIK
+Instrumente zur
+Geldmengensteuerung
+Geldpolitisches Konzept der
+SNB
+
+Beiträge zur aktuellen
+Geldpolitik
+Auswirkungen der
+Aufhebung des EuroMindestkurses von 2015
+Auswirkungen der
+Negativzinsen
+Iconomix-Lehrmaterial
+
+Seite 103
+
+Lehrplan
+Informatikmittelschule 2015
+
+Sem.
+
+Richtwerte
+Lektionen
+
+Lerngebiete und
+Teilgebiete
+
+Fachliche Kompetenzen
+
+5.
+
+30
+
+1. Unternehmerische
+Aspekte
+
+Die Lernenden können
+
+14
+
+1.9 Spezielle BWL:
+Versicherungen
+
+
+
+
+
+
+
+8
+
+1.10 Bereich Soziales:
+Personalpolitik
+
+
+
+
+
+Unterrichtsinhalte /
+Konkretisierungen
+
+das Grundprinzip des Versicherungswesens
+beschreiben und deren Probleme aufzeigen
+typische Risiken für Privatpersonen und für
+Unternehmungen beschreiben sowie Möglichkeiten
+des finanziellen Schutzes durch Versicherungen
+nennen
+Versicherungsvorschläge für konkrete Situationen
+entwickeln
+Merkmale und Funktionsweise staatlicher und
+privater Vorsorge nennen
+
+
+
+
+
+
+
+Formen der Personalhonorierung sowie die Vor- und
+Nachteile verschiedener Lohnarten erläutern
+Bedeutung der Personalentwicklung für die
+Arbeitsproduktivität aufzeigen
+Mitwirkungsalternativen und –modelle erklären und
+beurteilen
+
+
+
+Risikoanalyse
+Moral Hazard
+Privatversicherung
+Sozialversicherungen
+Drei Säulen System
+
+IDAF / POU / Hinweise /
+Empfehlungen
+
+Erstellen eines Risikoprofils
+mit entsprechenden
+Lösungsvorschlägen
+Iconomix-Lehrmaterial:
+Altersvorsorge, Was ist eine
+Versicherung?
+Verbindung
+zum FRW (Sozialabzüge
+berechnen und verbuchen)
+zum Recht
+(Haftungsverhältnisse)
+
+
+
+
+
+Zeitlohn, Akkordlohn,
+Prämienlohn
+Formen der Motivation
+Methoden der
+Personalentwicklung
+Führungsformen
+
+Diskussionen zur
+Lohngerechtigkeit
+Lohnunterschiede
+Mann/Frau
+Hinweis auf VWL und Recht:
+- Lohn in der Mikroökonomie
+- Arbeitslosigkeit
+- Arbeitsvertrag, Kündigung
+Iconomix-Lehrmaterial
+(Lohnunterschiede;
+Spitzenverdiener)
+
+8
+
+1.11 Bereich Soziales:
+Sozialverantwortliches
+Handeln und
+Nachhaltigkeit
+
+
+
+
+die Bedeutung von Corporate Social Responsibility
+erkennen und erklären
+Instrumente für die Umsetzung der CSR anhand von
+ausgewählten Beispielen aus der
+Unternehmungswelt beschreiben
+
+
+
+
+Menschenrechte
+Umweltgesetze
+
+Beiträge von NGO‘s
+(Greenpeace, Erklärung von
+Bern, Amnesty International
+usw.) bearbeiten
+Verbindung
+zur VWL (externe Effekte)
+
+Seite 104
+
+Lehrplan
+Informatikmittelschule 2015
+5.
+
+34
+
+2. Rechtliche Aspekte
+
+Die Lernenden können
+
+13
+
+2.9 OR: Arbeitsvertrag
+
+
+
+wesentliche Charakteristikas des Arbeitsvertrag,
+nennen
+die Regeln zur Entstehung und Inhalt von
+Arbeitsverträgen erklären
+
+
+
+Sorgfaltspflicht
+
+
+
+
+
+Pflichten von Arbeitgeber und Arbeitnehmer
+benennen
+
+
+
+
+
+Regeln zur Beendigung des Arbeitsverhältnisses auf
+einfache Fälle anwenden
+
+
+
+OR 319f mit Erklärung zu
+dispositiven, relativ und
+absolut zwingenden Regeln.
+Lohn, Freizeit /Ferien,
+Arbeitszeugnis; Arbeits-,
+Sorgfalts-, Treue,
+Herausgabepflicht,
+Überstunden
+ordentliche, fristlose und
+missbräuchliche Kündigung,
+Kündigung zur Unzeit
+
+
+
+anhand der wichtigsten Kriterien
+Einzelunternehmung, Personen- und
+Kapitalgesellschaften unterscheiden
+anhand einfacher Beispiele mit Hilfe des
+Obligationenrechtes einen Vorschlag für eine
+geeignete Rechtsform machen. Sie begründen ihre
+Wahl
+den Sinn des Handelsregisters, die Voraussetzungen
+und wesentliche Folgen des Handelsregistereintrags
+benennen
+
+
+
+
+
+Einzel- und Gesamtvollstreckung unterscheiden
+
+
+
+
+
+Abläufe und Fristen mit Hilfe des Gesetzes herleiten
+
+
+
+
+
+10
+
+2.10 Gesellschaftsrecht
+und Handelsregister
+
+
+
+
+
+11
+
+2.11 Schuldbetreibungsund Konkursgesetz
+
+
+
+einen einfachen Kollokationsplan mit Hilfe des
+Gesetzes erstellen
+
+
+
+
+
+
+
+Bewerbungsschreiben für
+das Jahrespraktikum
+optimieren
+Muster Arbeitsvertrag oder
+Lehrlingsvertrag ausfüllen
+Kündigungsschreiben
+analysieren
+Besuch beim Arbeitsgericht,
+Besuch eines
+Gewerkschaftsvertreters z.B.
+der unentgeltlichen
+Rechtsauskunft
+
+Kriterien: Haftung, Kapital,
+Kapitalbeschaffung, Anzahl
+Gründer, Fortbestand,
+Selbständigkeit, Steuern
+Eintragungspflicht,
+Auswirkung auf Entstehung,
+Buchführung, SchKG,
+Firmenrecht
+Konzern
+
+Portraitieren von
+Unternehmen mit
+unterschiedlichen
+Gesellschaftsformen,
+Unternehmensstruktur in der
+eigenen Wohngemeinde
+aufzeigen
+
+Pfändung/Pfandverwertung,
+Betreibung auf Konkurs und
+Wechselbetreibung
+Betreibungs-, Fortsetzungs-,
+Verwertungsbegehren;
+Verlustschein aus Pfändung
+und aus Konkurs,
+Pfandausfallschein
+Schuldner in Klasse einteilen
+
+Einführung mit IconomixLehrmaterial:
+Budget-Spiel
+Zeitungsartikel zum Thema
+Verschuldung Jugendlicher
+
+Geeignete Technik:
+Mindmap, Nutzwertanalyse
+Iconomix-Lehrmaterial:
+Aktien und Obligationen, die
+AG in Aktion
+Verbindung
+zur BWL (Finanzierung)
+zum FRW
+(Gesellschaftsbuchungen)
+Vernetzung IPT:
+Gründung einer AG
+
+Besuch eines Betreibungs-,
+Konkursamtes
+Besuch eines Vertreters der
+Schuldenberatung
+Aargau/Solothurn
+
+Seite 105
+
+Lehrplan
+Informatikmittelschule 2015
+
+5.
+
+26
+
+3. Volkswirtschaftliche
+Aspekte
+
+Die Lernenden können
+
+12
+
+3.7 Wachstum
+
+
+
+Wachstum als langfristiges Phänomen erkennen
+
+
+
+
+
+Faktoren des Wachstums beschreiben
+
+
+
+
+
+nachhaltiges Wachstum erklären
+
+
+
+
+
+Aussagekraft des BIP als Massstab für Wohlfahrt
+beurteilen
+
+
+
+
+
+den Arbeitsmarkt grafisch und verbal beschreiben
+
+
+
+
+
+Formen der Arbeitslosigkeit beschreiben
+
+
+
+
+
+Kenngrössen zur Messung der Arbeitsmarktsituation
+beschreiben
+
+
+
+14
+
+3.8 Arbeitsmarkt
+
+Unterschied zwischen
+Konjunktur und Wachstum
+Beschäftigung und
+Arbeitsproduktivität, politische
+Stabilität, Rechtssystem
+Unterschied qualitatives und
+quantitatives Wachstum
+Wohlstand vs. Wohlfahrt,
+Wertschöpfung und
+NPO's/unbezahlte Arbeit, BIP
+und Verteilung (Lorenzkurve),
+BIP und
+Lebenshaltungskosten
+
+Iconomix-Lehrmaterial:
+Wachstum und Entwicklung
+
+Arbeitsangebot und Nachfrage im Preis-MengenDiagramm zeichnen
+Sockelarbeitslosigkeit
+(friktionell und strukturell) und
+konjunkturelle Arbeitslosigkeit
+Arbeitslosenquote,
+Erwerbsquote,
+Erwerbstätigenquote
+
+Einführung Bundesamt für
+Statistik Arbeitsmarkt
+Zeitungsartikel
+
+Verbindung
+zur BWL (Soziales:
+Sozialverantwortliches
+Handeln und Nachhaltigkeit)
+
+Iconomix:
+Lohnunterschiede
+Verbindung
+zur BWL (Personalpolitik)
+zum Recht (Arbeitsvertrag)
+
+Seite 106
+
+Lehrplan
+Informatikmittelschule 2015
+
+Sem.
+
+Richtwerte
+Lektionen
+
+Lerngebiete und
+Teilgebiete
+
+Fachliche Kompetenzen
+
+6.
+
+Unterrichtsinhalte /
+Konkretisierungen
+
+11
+
+2. Rechtliche Aspekte
+
+Die Lernenden können
+
+11
+
+2.12 Steuerrecht
+
+
+
+Grundprinzipien des Steuerrechts und mindestens
+drei Steuern auf Bundes- und Kantonsebene nennen
+
+
+
+
+
+Steuersatz, Steuerfuss und Steuertarif
+unterscheiden, erklären und anwenden
+
+
+
+indirekte Steuer und direkte
+Steuern, Ausfüllen einer
+einfachen Steuererklärung
+Aufgrund des steuerbaren
+Einkommens die
+Einkommenssteuer berechnen
+
+IDAF / POU / Hinweise /
+Empfehlungen
+
+Leitfaden Beobachter:
+Steuern leicht gemacht
+Leitfaden Bund: Leitfaden für
+zukünftige Steuerpflichtige
+Besuch auf einem Steueramt
+Ausfüllen Steuererklärung in
+Papierform und/oder easy
+tax
+Verbindung
+zur VWL (Staatsfinanzen)
+zum FRW (Mehrwerts-,
+Verrechnungssteuer)
+
+6.
+
+44
+
+3. Volkswirtschaftliche
+Aspekte
+
+Die Lernenden können
+
+15
+
+3.9 Konjunkturpolitik
+
+
+
+
+
+
+die Phasen eines Konjunkturzyklus beschreiben
+die Ursachen für den Auf- und Abschwung erläutern
+die Instrumente einer expansiven und restriktiven
+Konjunkturpolitik erklären und deren Wirkungen
+einschätzen
+die Interdependenzen zwischen Preisstabilität,
+Arbeitslosigkeit und Konjunkturverlauf einschätzen
+
+
+
+
+
+
+Konjunkturzyklus
+Konjunkturindikatoren
+Geld- und Fiskalpolitik
+Probleme der antizyklischen
+Konjunkturpolitik
+
+Analyse aktueller
+Konjunkturdaten, eigene
+Prognosen erstellen
+Iconomix-Lehrmaterial
+
+Seite 107
+
+Lehrplan
+Informatikmittelschule 2015
+15
+
+3.10 Staatsfinanzen
+
+
+
+verschiedene Staatsausgaben beschreiben
+
+
+
+
+
+Ursachen für die wachsende Staatsquote nennen
+
+
+
+
+
+Staatseinnahmen und deren Zweck beschreiben
+
+
+
+
+
+Vor- und Nachteile von Staatsdefiziten erklären
+
+
+
+
+
+Regeln der nachhaltigen Staatsverschuldung nennen
+
+
+
+
+14
+
+3.11 Aussenwirtschaft
+
+
+
+komparative Kostenvorteile beschreiben
+
+
+
+
+
+Zahlungsbilanz und ihre Bestandteile nennen
+
+
+
+
+
+verschiedene Formen des Protektionismus und der
+Handelsliberalisierung beschreiben
+
+
+
+
+
+
+flexible und fixe Wechselkurssysteme beschreiben
+Europäische Währungsunion und deren Auswirkung
+innerhalb der EU und bezüglich Schweiz EU
+beschreiben
+wirtschaftliche, ökologische und energiepolitische
+Aspekte der globalen wirtschaftlichen Verflechtung
+beurteilen
+
+
+
+
+
+Unterschied Bundes-,
+Kantonsausgaben, wichtigste
+Ausgabenposten
+Neue Staatsaufgaben,
+Einkommenselastizität,
+Arbeitsproduktivität
+direkte und indirekte Steuern,
+Fiskal-, Lenkungs-,
+Umverteilungszweck
+Nachteile: Verdrängung,
+Zinskosten, Monetisierung,
+Demokratie
+Vorteile: Investitionen,
+Steuerglättung,
+makroökonomischer
+Stabilisator
+Goldene Finanzierungsregel,
+konstante Schuldenquote,
+Ausgaben- =
+Wirtschaftswachstum
+Schuldenbremse
+
+Einstieg: Schuldenuhr
+
+Theorie von David Riccardo;
+Vor- und Nachteile des
+internationalen Handels
+Zahlungsbilanz, Leistungs-,
+Kapitalverkehrsbilanz
+Zölle und nichttarifäre
+Handelshemmnisse
+Multilaterale, bilaterale und
+regionale Abkommen
+Wechselkurssysteme
+
+Einstieg: ECO-Kompakt
+David Ricardo
+
+Bundesamt für Statistik:
+Staatsausgaben /
+Staatseinnahmen
+Iconomix-Lehrmaterial:
+Staatsverschuldung
+Verbindung
+zur VWL (Mikro: Eingriffe in
+den Markt: Steuern)
+zum Recht (Steuerrecht)
+
+Bundesamt für Statistik:
+Zahlungsbilanz
+Iconomix-Lehrmaterial:
+Arbeitsteilung und Handel,
+Parallelimporte, Europäische
+Währungsunion
+
+Seite 108
+
+Lehrplan
+Informatikmittelschule 2015
+
+Fach Finanz- und Rechnungswesen
+1. Allgemeines
+
+Grundlagen
+
+Lektionenverteilung
+Schlussprüfung
+
+-
+
+Verordnung über die eidgenössische Berufsmaturität (Berufsmaturitätsverordnung BMV) 2009
+Rahmenlehrplan für die Berufsmaturität 2012
+Verordnung SBFI über die berufliche Grundbildung Informatikerin/Informatiker vom 1. November 2013
+Bildungsplan Informatikerin, Informatiker mit eidgenössischem Fähigkeitszeugnis (EFZ) Fachrichtung Applikationsentwicklung
+vom 1. 11 2013 (BiPla Applikationsentwicklung)
+1. Sem.
+3
+
+2. Sem.
+3
+
+Schriftliche Prüfung, 180 Minuten
+
+3. Sem.
+3
+
+4. Sem.
+3
+
+Einbezug in Abschlusszertifikate
+
+5. Sem.
+3
+
+6. Sem.
+3
+
+BM und EFZ
+
+2. Allgemeine Bildungsziele
+Die Lernenden erfahren das Finanz- und Rechnungswesen und die Daten, die es liefert, als wichtige Grundlagen und Instrumente unternehmenspolitischer
+Entscheidungen.
+Im Mittelpunkt steht die Informationsfunktion für interne und externe Zwecke, wobei ein besonderes Augenmerk der Rolle des Rechnungswesens bei der
+Ermittlung des Unternehmenserfolges gilt. Deshalb bildet auch die Kosten- und Leistungsrechnung mit ihrer Bedeutung für die Steuerung des Unter-nehmens
+ein zentrales Lerngebiet. Im Besonderen sind die Lernenden fähig, eine Finanzbuchhaltung (FIBU), welche den gesetzlichen Bestimmungen und
+Gepflogenheiten der Wirtschaftspraxis entspricht, zu führen und auszuwerten, die grundlegenden Zusammenhänge der Betriebsabrechnung zu verstehen, die
+notwendigen Berechnungen im kaufmännischen Bereich anzustellen und finanzwirtschaftliche Analysen durchzuführen. Überdies kennen die Lernenden das
+Buchführungs- und Rechnungslegungsrecht und setzen sich mit seinen Vorschriften auseinander. Dadurch festigt sich das Verständnis für den Stellenwert des
+Finanz- und Rechnungswesens in einer Unternehmung, für unternehmerische und betriebliche Strukturen sowie Prozesse und für die Ansprüche, die von
+verschiedenen Interessengruppen an die Unternehmung gestellt werden.
+Zudem zeigt der Unterricht die fächerübergreifenden Zusammenhänge zur Volkswirtschaftslehre, zur Betriebswirtschaftslehre, zum Wirtschaftsrecht und zu
+quantitativen Methoden. (Quelle: Rahmenlehrplan, 2012)
+
+Seite 109
+
+Lehrplan
+Informatikmittelschule 2015
+
+3. Überfachliche Kompetenzen
+Die Lernenden werden in den folgenden überfachlichen Kompetenzen besonders gefördert:
+ Reflexive Fähigkeiten: Finanzdienstleistungen und die Interessen ihrer Akteure auf einen verantwortungsvollen Umgang mit beschränkten Ressourcen und
+auf die Einhaltung anerkannter ethischer Normen beurteilen; Unternehmen mithilfe finanzieller und betrieblicher Wertgrössen positionieren
+ Arbeits- und Lernverhalten: die bei der Arbeit mit Zahlen gebotene Sorgfalt, Ausdauer und Konzentration beweisen und das Selbstvertrauen in die eigenen
+numerischen Fähigkeiten stärken
+ Interessen: das wirtschaftliche Geschehen verfolgen und Berichte über das Finanz- und Rechnungswesen in den Medien beachten
+ Umgang mit Informations- und Kommunikationstechnologien (IKT-Kompetenzen): Daten mithilfe von Tabellenkalkulation und Grafik erfassen und
+aufbereiten sowie Software (Quelle: Rahmenlehrplan 2012)
+
+Seite 110
+
+Lehrplan
+Informatikmittelschule 2015
+
+4. Lerngebiete und fachliche Kompetenzen
+
+Sem.
+
+Richtwerte
+Lektionen
+
+1.
+
+60
+
+1
+
+20
+
+Lerngebiete und
+Teilgebiete
+
+Fachliche Kompetenzen
+
+1.
+
+Die Lernenden können
+
+Grundlagen der
+Finanzbuchhaltung
+
+1.1. Doppelte Buchhaltung
+
+
+
+
+
+1
+
+15
+
+1.2. Geschäftsfälle
+
+Bilanzen von kleinen und mittleren Unternehmen
+korrekt mithilfe der Gruppen Umlaufvermögen,
+Anlagevermögen, Fremdkapital und Eigenkapital
+gliedern sowie die Gliederungsprinzipien erklären
+Kapitalbeschaffung, Kapitalrückzahlung,
+Vermögensbeschaffung und Vermögensabbau
+beschreiben und deren Auswirkungen auf die Bilanz
+zeigen
+
+Unterrichtsinhalte /
+Konkretisierungen
+
+
+
+
+
+
+
+
+
+den Aufbau der Erfolgsrechnung erläutern
+
+
+
+Aufbau und Konten einer Buchhaltung anhand der
+Klassen, Hauptgruppen und Einzelkonti 1 bis 9 nach
+«Kontenrahmen KMU» (Walter Sterchi) erklären und
+Konten richtig zuordnen
+
+
+
+einfache, miteinander zusammenhängende
+Geschäftsabläufe verschiedenartiger Betriebe
+verbuchen und Abschlüsse mit geeigneten
+Hilfsmitteln erstellen
+
+
+
+
+die Auswirkungen von erfolgs- und nicht
+erfolgswirksamen sowie liquiditäts- und nicht
+liquiditätswirksamen Geschäftsfällen auf die Bilanz
+und die Erfolgsrechnung erklären
+
+
+
+
+
+Aufbau Bilanz und
+Erfolgsrechnung
+Einführung in die
+Notwendigkeit einer doppelten
+Buchhaltung im Gegensatz zu
+einer einfachen Buchhaltung.
+Einstufige Erfolgsrechnung
+Systematik des
+Kontenrahmens KMU
+verstehen
+
+IDAF / POU / Hinweise /
+Empfehlungen
+
+POU:
+
+Einstieg mit Fallstudie
+aus dem
+Erfahrungsbereich der
+Lernenden
+WIR:
+
+Bilanzgliederung: 3
+Wirtschaftssektoren
+ Verknüpfung mit
+Rechtsformen
+POU:
+
+Kontenplan für
+Unternehmen
+verschiedener Branchen
+analysieren
+
+
+
+POU / IPT
+Aktiv- und Passivtausch
+
+Praxisbelege verbuchen
+Buchungssätze für
+Dienstleistungsunternehmen
+
+Belegwesen und Schritte
+zur Registrierung von
+Aktiv-, Passiv-, Aufwands- und
+Buchungsbelegen
+Ertragskonto
+(Kontierungsstempel)
+Journal und Hauptbuch
+
+Einsatz einfache
+Buchhaltungssoftware
+(Semester 1).
+Praktisches Fallbeispiel
+mit geeignetem
+Buchhaltungsprogramm
+(Semester 4).
+
+Seite 111
+
+Lehrplan
+Informatikmittelschule 2015
+1
+1
+
+2.
+10
+
+Warenverkehr und
+Kalkulation
+
+2.1. Konten des
+Warenhandels (exkl.
+Verluste aus
+Forderungen)
+
+Die Lernenden können:
+
+
+
+
+3.
+
+1
+1
+
+5
+
+1
+1
+
+10
+
+Geld- und
+Kreditverkehr
+
+Einkaufs- und Verkaufsgeschäftsfälle (inkl.
+Aufwands- und Ertragsminderungen, exkl. endgültige
+Debitorenverluste) über die Konten für den
+Warenhandel verbuchen und die Konten abschliessen
+
+WIR:
+
+Beschaffungsprozesse
+und Lagerprogramme
+
+Transportkosten gemäss
+Art. 189 Abs. 1 OR
+
+Lagerhaltungskosten
+
+Die Lernenden können
+
+
+2.
+
+Die Lernenden können:
+
+2.2. Mehrwertsteuer
+(MWST)
+
+
+
+
+
+Warenbestand nur als
+ruhendes Konto führen
+Bestandskorrektur
+Bezugskosten
+Zweistufige Erfolgsrechnung
+
+zentrale Grössen wie Einstand der eingekauften und
+verkauften Waren, Bruttoerlös, Nettoerlös und
+Bruttogewinn ermitteln
+
+3.1. Skonto, Rabatt
+Warenverkehr und
+Kalkulation
+
+
+
+Skonto, Rabatt berechnen
+
+
+
+Grundzüge und Zweck der MWST-Systematik
+erläutern
+
+
+
+MWST-Geschäftsfälle verbuchen und abrechnen
+(inkl. Zahlung)
+
+
+
+Netto- und Saldosteuersatzmethode anwenden
+
+
+
+eine MWST-Abrechnung erstellen
+
+
+
+Verbuchen, sowie Storno
+vornehmen können
+
+
+
+Besteuerung des Mehrwerts
+bei Unternehmen
+Abrechnung der
+Mehrwertsteuer nach
+vereinbartem Entgelt
+Vorsteuer und Umsatzsteuer
+berechnen
+Unterscheidung der Vorsteuer
+in Konto 1170 und 1171
+
+
+
+
+
+WIR:
+
+Staatseinnahmen,
+direkte/indirekte Steuern,
+Wertschöpfungskette
+
+Steuerrecht
+
+Hinweis auf Abrechnung
+nach vereinnahmtem
+Entgelt
+
+Seite 112
+
+Lehrplan
+Informatikmittelschule 2015
+
+Sem.
+
+Richtwerte
+Lektionen
+
+2
+2
+
+2
+
+2
+
+Lerngebiete und
+Teilgebiete
+
+Fachliche Kompetenzen
+
+51
+
+2.
+
+Die Lernenden können:
+
+4
+
+2.3. Mehrstufige
+Erfolgsrechnungen
+
+15
+
+6
+
+Warenverkehr und
+Kalkulation
+
+2.4. Gesamt- und
+Einzelkalkulation,
+Kalkulationsgrössen
+
+2.5 Verluste aus
+Forderungen
+
+Unterrichtsinhalte /
+Konkretisierungen
+
+
+
+die gesetzlichen Mindestgliederungsvorschriften für
+die Erfolgsrechnung anwenden
+
+
+
+mehrstufige Erfolgsrechnungen mit Ausweis von
+Bruttogewinn, Betriebs- und Unternehmungsergebnis
+sowie EBIT und EBITDA erstellen und interpretieren
+
+
+
+das Gesamtkalkulationsschema erstellen und die
+Kalkulationsgrössen aus den Erfolgszahlen
+errechnen
+
+
+
+
+
+vom Einstandspreis zum Nettoerlös und umgekehrt
+mittels Bruttogewinnmarge und -zuschlag sowie
+Gemeinkosten- und Reingewinnzuschlag rechnen
+
+
+
+
+
+das Einzelkalkulationsschema eines Handelbetriebs
+inkl. MWST (Vorsteuer und Umsatzsteuer)
+anwenden
+
+
+
+Endgültige Debitorenverluste verbuchen und die
+Konten abschliessen
+
+
+
+
+
+
+
+
+
+
+IDAF / POU / Hinweise /
+Empfehlungen
+
+3-stufige Erfolgsrechnung
+erstellen (Bruttogewinn,
+Betriebserfolg,
+Unternehmenserfolg)
+EBITDA und EBIT
+interpretieren
+
+POU:
+
+Erfolgsrechnung aus
+Geschäftsbericht
+analysieren
+
+Bruttogewinnzuschlag und –
+quote
+Reingewinnzuschlag und –
+quote
+Handelsmarge
+
+POU / IPT:
+
+Excel für Kalkulationen
+einsetzen
+
+direkte Abschreibung von
+endgültigen
+Debitorenverlusten
+Korrektur der Mehrwertsteuer
+(Umsatzsteuer)
+
+WIR:
+
+Beschaffungsprozesse
+und Lagerprogramme
+
+SchKG
+
+Betreibungsverfahren
+
+Verlustschein
+
+WIR:
+
+Produkt- und Marktziele
+
+POU:
+
+Mahnbrief
+
+Seite 113
+
+Lehrplan
+Informatikmittelschule 2015
+2
+
+2
+
+4.
+
+6
+
+2
+2
+
+10
+
+2
+
+2
+
+Die Lernenden können:
+
+4.1. Delkredere
+
+
+
+3.
+
+Die Lernenden können
+
+Geld- und
+Kreditverkehr
+
+3.2. Geschäftsfälle mit
+Fremdwährungen
+
+4.
+
+10
+
+Abschlussarbeiten
+und besondere
+Geschäftsfälle
+
+Abschlussarbeiten
+und besondere
+Geschäftsfälle
+
+4.2. Abschreibungen
+
+die mutmasslichen Debitorenverluste festlegen und
+auf die richtigen Konten verbuchen
+
+
+
+Fremdwährungen unter Anwendung von Kursen
+(Noten-/ Devisenkurse, Geld-/Briefkurse) umrechnen
+
+
+
+Geschäftsfälle in fremder Währung inkl. Ausgleich
+der Kursdifferenz bei Zahlung und bei Bilanzierung
+(Tages-, Buch- und Bilanzkurs) erfassen und
+verbuchen
+
+
+
+Indirekte Abschreibung von
+mutmasslichen
+Debitorenverlusten
+
+
+
+Kursgewinne bzw. –verluste
+verbuchen.
+Kurstabellen der Banken
+verstehen
+
+WIR:
+
+Einfluss von
+Wechselkursen auf
+Exporte und Importe
+
+Wirtschafts- und
+Währungsraum
+
+Betriebswirtschaftlich
+angemessene
+Abschreibungen vom
+Anlagevermögen berechnen
+nach der direkten oder
+indirekten Methode verbuchen
+Steuerungsmöglichkeiten des
+ausgewiesenen Gewinnes
+aufzeigen
+Gewinn oder Verlust aus
+Verkauf einer alten Anlage
+verbuchen.
+
+WIR:
+ Höchstabschreibungssät
+ze (Bundessteuer):
+Tabelle vom Eidg.
+Finanzdepartement
+
+
+
+Die Lernenden können:
+
+
+
+den Zweck der Abschreibungen erklären und
+Abschreibungsbeträge linear und geometrisch
+degressiv berechnen
+
+
+
+
+
+den Abschreibungsbetrag gemäss direkter und
+indirekter Abschreibungsmethode mithilfe der
+richtigen Konten verbuchen
+
+
+
+
+
+einen Wechsel der Abschreibungsmethode (inkl.
+Berechnungen) buchhalterisch durchführen
+
+
+
+
+Seite 114
+
+Lehrplan
+Informatikmittelschule 2015
+
+Sem.
+
+3
+
+Richtwerte
+Lektionen
+60
+
+Lerngebiete und
+Teilgebiete
+5.
+
+Kosten- und
+Leistungsrechnung
+
+Fachliche Kompetenzen
+
+Unterrichtsinhalte /
+Konkretisierungen
+
+Die Lernenden können:
+
+.
+
+
+3
+
+20
+
+3.
+
+3
+
+3
+
+5.1. Deckungsbeitrag und
+Break-Even
+
+4
+
+Geld- und
+Kreditverkehr
+
+3.3. Zinsen
+
+
+
+die zwei Systeme Vollkosten- und
+Teilkostenrechnung unterscheiden
+
+
+
+Nutzschwellen berechnen und grafisch darstellen
+
+
+
+IDAF / POU / Hinweise /
+Empfehlungen
+
+Aufteilung der Selbstkosten in
+variable und fixe Kosten
+Berechnung von
+Deckungsbeitrag und
+Nutzschwelle (Break-EvenPoint) mengen- und
+wertmässig.
+
+POU:
+
+Mathematik: Lineare
+Gleichungssysteme
+(graphisch und
+analytisch)
+
+Praktisches Beispiel:
+Organisation einer
+Klassenzusammenkunft
+(Programmierung von
+Excel-Formel)
+
+Berechnen von Bank- und
+Darlehenszinsen sowie
+Marchzinsen
+
+WIR:
+
+Original Kontoauszüge
+verwenden,
+Zinsberechnungen der
+Bank nachvollziehen und
+selbst erstellen (Excel)
+IPT:
+
+Nutzschwelle mit
+verschiedenen
+Szenarien berechnen
+
+Die Lernenden können
+
+
+
+die allgemeine Zinsformel nach Deutscher Usanz
+(360/30) inkl. Umformungen anwenden
+
+
+
+Seite 115
+
+Lehrplan
+Informatikmittelschule 2015
+4.
+3
+
+Abschlussarbeiten
+und besondere
+Geschäftsfälle
+
+Die Lernenden können:
+
+
+3
+
+15
+
+3
+
+4.3. Rechnungsabgrenzungen und
+Rückstellungen
+
+6.
+
+Personal/ Gehalt
+
+
+
+den Periodenerfolg mithilfe der entsprechenden
+Konten korrekt abgrenzen und überspringende
+Posten bereinigen
+
+
+
+Rückstellungen verschiedener Art bilden, auflösen
+und von den passiven Rechnungsabgrenzungen
+unterscheiden
+
+
+
+
+
+3
+
+11
+
+WIR:
+
+Fallstudie: Verlust trotz
+gutem Geschäftsgang
+Hinweis: Lernkartei zu
+Begrifflichkeiten:
+leistungsguthaben,
+Leistungsschuld,
+Geldguthaben, Geldschuld
+
+Die Lernenden können:
+
+
+6.1. Lohnabrechnungen
+und
+Arbeitgeberbeiträge
+
+Notwendigkeit von
+Rechnungsabgrenzungen
+erkennen, abzugrenzende
+Aufwände und Erträge
+berechnen und verbuchen
+Berechnung der
+Korrekturwerte
+Vorbereiten des
+Jahresabschlusses
+Steuerungsmöglichkeiten des
+ausgewiesenen Gewinnes
+
+
+
+Lohnabrechnungen erstellen und verbuchen
+
+
+
+Arbeitgeberbeiträge berechnen und auf die richtigen
+Konten verbuchen
+
+
+
+Lohnabrechnungen erstellen
+und verbuchen
+Bruttolohn und Nettolohn
+unterscheiden,
+Personalaufwand als Summe
+von Bruttolohn und
+Sozialleistungen verstehen
+
+WIR:
+
+Einzelarbeitsvertrag
+(Lohnfortzahlung,
+Überstunden, Überzeit)
+
+Sozialversicherungen (3
+Säulen-Prinzip, Sinn und
+Zweck für die
+Arbeitnehmer)
+
+Personalwesen
+
+Originalbelege lesen
+
+Auswirkungen von
+sozialpolitischen
+Entscheiden auf
+Liquidität, Sicherheit und
+Rentabilität von
+Unternehmen beurteilen
+IPT:
+
+Lohnabrechnung für
+Mitarbeiter
+
+Seite 116
+
+Lehrplan
+Informatikmittelschule 2015
+4.
+3
+
+3
+
+10
+
+Abschlussarbeiten
+und besondere
+Geschäftsfälle
+
+4.4. Besondere
+Geschäftsfälle und
+Abschluss bei Einzelunternehmungen
+
+Die Lernenden können:
+
+
+
+Eigenlohn, Eigenzins, Privatbezüge,
+Kapitalveränderungen und Geschäftserfolg auf die
+richtigen Konten verbuchen und diese korrekt
+abschliessen
+
+
+
+die Grösse Unternehmereinkommen (Eigenlohn,
+Eigenzins, Geschäftserfolg) berechnen
+
+
+
+
+
+Konto Privat
+Warenentnahmen durch den
+Eigentümer
+Familie arbeitet im
+Unternehmen mit
+
+WIR:
+
+Gesellschaftsrecht
+
+Direkte Steuern und
+MWST
+
+Konsequenzen: kein
+Eigenlohn
+Hinweis: Verbuchen und
+Abschluss
+Kollektivgesellschaft gemäss
+Fachschaftsrichtlinie
+
+Seite 117
+
+Lehrplan
+Informatikmittelschule 2015
+
+Sem.
+
+Richtwerte
+Lektionen
+
+Lerngebiete und
+Teilgebiete
+4.
+
+4
+
+4
+
+45
+
+12
+
+Abschlussarbeiten
+und besondere
+Geschäftsfälle
+
+4.5. Besondere
+Geschäftsfälle und
+Abschluss bei
+Aktiengesellschaften
+(inkl.
+Gewinnverteilung)
+
+Fachliche Kompetenzen
+
+Unterrichtsinhalte /
+Konkretisierungen
+
+IDAF / POU / Hinweise /
+Empfehlungen
+
+Die Lernenden können:
+
+
+
+die besonderen Konten der Aktiengesellschaft führen
+(inkl. Abschlusskonten)
+
+
+
+einen Gewinnverteilungsplan unter Berücksichtigung
+von nicht einbezahltem Aktienkapital aufstellen und
+die Gewinnverteilung verbuchen (inkl.
+Auszahlungen)
+
+
+
+eine Kapitalerhöhung (Agio, Zeichnung und
+Liberierung) buchhalterisch korrekt durchführen
+
+
+
+Bilanzgewinn, Bilanzverlust, Unterbilanz und
+Überschuldung erklären sowie einen Verlust korrekt
+erfassen und verbuchen (in Abstimmung mit dem
+Schwerpunktfach Wirtschaft und Recht)
+
+
+
+
+
+
+
+Konto: Aktien-,
+Partizipationskapital,
+Reserven, Dividenden,
+Verlust- und Gewinnvortrag
+Gewinnverteilungsplan unter
+Berücksichtigung der
+gesetzlichen
+Reservevorschriften erstellen
+und verbuchen
+Entsprechende OR-Artikel
+anwenden
+
+WIR:
+
+Gesellschaftsrecht:
+Eignung und Gefahren
+verschiedener
+Rechtsformen
+
+Börsen- und
+Fusionsgesetz
+
+Finanzierungsformen
+
+Möglichkeiten der
+finanziellen Sanierung
+eines Unternehmens,
+ausgehend von Art. 725
+f. OR, beurteilen
+POU / IPT / IDAF:
+
+Geschäftsbericht
+analysieren
+
+Gewinnverteilungsantrag
+
+Vergleich mit
+internationalen
+Bestimmungen und
+Vorschriften
+
+Nachtragungsbuchungen
+und Gewinnverteilung
+mit dem Computer
+
+Seite 118
+
+Lehrplan
+Informatikmittelschule 2015
+7.
+
+4
+
+Bilanz- und
+Erfolgsanalyse
+
+Die Lernenden können:
+
+
+
+4
+
+12
+
+
+
+eine Jahresrechnung formell und materiell bereinigen
+
+
+
+Kennzahlen aus den Bereichen Finanzierung,
+Sicherheit, Liquidität und Rentabilität anhand von
+vorgegebenen Formeln berechnen und beurteilen
+
+
+
+geeignete Massnahmen zur Verbesserung
+vorschlagen, falls die Beurteilung mittels Kennzahlen
+ungenügend ausfällt
+
+7.1. Bilanz- und
+Erfolgsanalyse
+
+
+
+
+
+
+
+
+Bilanz- Erfolgs- und
+Aktivitätskennzahlen
+berechnen und beurteilen,
+Verbesserungsvorschläge
+machen
+Branchenvergleiche
+Kaufleute nutzen die
+Informationen aus der
+Buchhaltung ihres
+Unternehmens als
+Führungsinstrument
+Original Jahresrechnungen
+von einfachen Unternehmen
+verwenden (z.B:
+Kleinbrauerei)
+Kennzahlen werden an der
+Prüfung vorgegeben, die
+optimalen Werte kennen
+
+WIR:
+
+Finanzierung
+(finanzwirtschaftliche
+Ziele, Leverage-Effekt)
+
+Goldene Bilanzregel
+
+Controlling
+
+Auswirkungen einer
+renditeorientierten
+Unternehmensführung
+und Alternativen
+erkennen und beurteilen
+POU:
+
+Abschlussrechnungen in
+Geschäftsberichten
+analysieren
+
+Rollenspiel: Gespräch
+bei einer Bank zwecks
+Erhöhung der
+Kreditlimite,
+Besprechung einer
+Jahresrechnung
+zwischen Treuhänder
+und Unternehmer
+IDAF:
+
+Analyse von
+Geschäftsberichten
+
+1.
+
+4
+4
+
+2
+
+Grundlagen der
+Finanzbuchhaltung
+
+1.3. Rechtliche
+Rahmenbedingungen
+
+Die Lernenden können
+
+
+die obligationenrechtlichen Vorschriften für die
+kaufmännische Buchführung und für die
+Rechnungslegung erfassen
+
+
+
+die gesetzlichen Mindestgliederungsvorschriften für
+die Jahresrechnung anwenden
+
+
+
+Art. 959a-c OR
+
+Kontenplan ist vorgegeben
+
+Seite 119
+
+Lehrplan
+Informatikmittelschule 2015
+4
+
+4
+
+4
+
+4
+
+4.
+
+2
+
+5
+
+12
+
+Abschlussarbeiten
+und besondere
+Geschäftsfälle
+
+4.6. Konzernrechnung und
+internationale
+Rechnungslegung
+
+4.7. Bewertungen
+
+4.8. Stille Reserven
+
+Die Lernenden können:
+
+
+
+
+
+WIR:
+
+Rechtliche Vorschriften
+anhand eines
+Geschäftsberichtes
+prüfen, wichtige Teile
+interpretieren
+
+Geschäftsberichte
+vergleichen
+
+nationale und internationale Regelwerke für
+Konzerne und börsenkotierte Unternehmen (SwissGAAP-FER, IFRS, US- GAAP) überblicken und
+unterscheiden
+
+die gesetzlichen Bewertungs- und
+Rechnungslegungsvorschriften anwenden
+
+
+
+den Begriff der stillen Reserven erläutern
+
+
+
+stille Reserven bilden und auflösen (inkl.
+Verbuchung)
+
+
+
+eine materielle Bilanzbereinigung (Überleitung der
+externen Jahresrechnung in die interne) durchführen
+
+
+
+
+
+
+
+
+Art. 960ff. OR (neue
+Rechnungslegungsordnung
+seit 01.01.2013)
+Verweis auf Punkt 5.7
+
+WIR:
+
+Bewertungsgrundsätze
+gemäss OR
+
+Gesetzliche Folgen einer
+Missachtung der
+Bewertungsvorschriften
+erläutern
+
+Gläubigerschutz (OR)
+Auswirkungen auf den
+Jahresabschluss
+Echte und ‚frisierte’ Bilanzen
+Problematik des Vertrauens in
+Unternehmungen bei
+schwankenden Gewinnen
+diskutieren
+
+WIR:
+
+Maximale
+Abschreibungssätze
+(Steuerrecht)
+
+Seite 120
+
+Lehrplan
+Informatikmittelschule 2015
+
+Sem.
+
+5
+
+Richtwerte
+Lektionen
+54
+
+Lerngebiete und
+Teilgebiete
+3.
+
+Geld- und
+Kreditverkehr
+
+Fachliche Kompetenzen
+
+Unterrichtsinhalte /
+Konkretisierungen
+
+Die Lernenden können
+
+
+5
+
+2
+
+3.4. Konten des Geld- und
+Kreditverkehrs
+
+
+
+die Konten des Geld- und Kreditverkehrs inkl.
+Ausweis erklären und führen
+
+
+
+
+
+Geschäftsfälle nach dem System der
+Offenpostenbuchhaltung verbuchen und
+abschliessen
+
+
+
+
+
+5
+
+6
+
+3.5. Bank-Kontokorrent
+(inkl.
+Verrechnungssteuer)
+
+IDAF / POU / Hinweise /
+Empfehlungen
+
+
+
+ein vorgegebenes Kontokorrentkonto interpretieren
+und kontrollieren
+
+
+
+Geschäftsfälle des Kontokorrentkontos der
+Unternehmung (inkl. Verrechnungssteuer) verbuchen
+
+
+
+gesetzliche Grundlage, Systematik und Zweck der
+Verrechnungssteuer erklären (in Abstimmung mit
+dem Schwerpunktfach Wirtschaft und Recht)
+
+
+
+Einzelkonten Debitoren und
+Kreditoren und Übertrag in
+Sammelkonten
+Geschäftsfälle im
+Zusammenhang mit dem
+Bank- und Postkonto buchen
+Offenpostenbuchhaltung:
+Verbuchen, abschliessen und
+Rückbuchung der offenen
+Rechnung nach der
+Wiedereröffnung
+Verknüpfung zum Thema
+MWST-Abrechnung herstellen
+
+Brutto- und Nettoverbuchung,
+Debitor Verrechnungssteuer
+
+POU:
+ Originalbank- und
+Postbeleg verbuchen
+
+WIR:
+ Steuerrecht
+ Finanzierung
+
+Seite 121
+
+Lehrplan
+Informatikmittelschule 2015
+8.
+5
+
+5
+
+12
+
+Wertschriften,
+Immobilien und
+mobile Sachanlagen
+
+8.1. Konten im
+Zusammenhang mit
+Wertschriften,
+Immobilien und
+mobilen Sachanlagen
+
+Die Lernenden können:
+
+
+
+Wertschriftenkäufe und -verkäufe, Rückzahlungen
+von Obligationen, Anpassung von Buchwerten,
+Dividenden- und Zinserträge (inkl.
+Verrechnungssteuer), Bankspesen und Kursverluste
+mithilfe der entsprechenden Konten buchhalterisch
+korrekt erfassen
+
+
+
+Nominalwert, Kurswert, Marchzinsen, Schlusswert
+und Spesen korrekt ermitteln und verwenden
+
+
+
+Immobilienkäufe und -verkäufe, Veränderung von
+Hypotheken, Hypothekarzinsen, Abschreibungen,
+Unterhalt, wertvermehrende Investitionen,
+Mietzinsen sowie Eigen- und Fremdmieten mithilfe
+der entsprechenden Konten buchhalterisch korrekt
+erfassen
+
+
+
+Anlagenkäufe und -verkäufe (inkl. Anlageneintausch
+sowie Verbuchung von Gewinnen und Verlusten aus
+Anlagenverkäufen) mithilfe der entsprechenden
+Konten buchhalterisch korrekt erfassen
+
+Wertschriften:
+
+Kauf- und Verkauf von
+Wertschriften simulieren
+
+Obligationsanleihen und
+Aktien, Marchzins, Dividende,
+Kurs, Rendite von Aktien und
+Obligationen berechnen und
+interpretieren
+ Wertschriftenbestand,
+Wertschriftenaufwand und –
+ertrag, Verbuchung von
+Wertschriftentransaktionen
+und Kursgewinnen bzw. –
+verlusten
+ Die Wertschriftenverbuchung
+erfolgt nach der
+Bruttomethode (Kauf- und
+Verkaufsabrechnung inkl.
+Spesen)
+Immobilien
+ Immobilien, Hypotheken,
+Immobilienaufwand und –
+ertrag, Käufe, Verkäufe
+ Verschiedene Nutzungen von
+Liegenschaften erkennen
+ Nebenkostenabrechnungen
+erstellen und verbuchen
+ Liegenschaftsbewertung
+(Ertragswert)
+
+WIR:
+ Bankwesen, Verkaufsund Kaufsabrechnungen
+von
+Wertschriftentransaktion
+en
+ Steuern auf
+Wertschriftentransaktion
+en
+ Börse
+ Finanzierung und Cash
+Management
+ Wertpapiere
+ Mietvertrag
+ Kaufvertrag
+POU:
+ Kursblatt aus Zeitungen
+lesen und interpretieren
+ Vor- und Nachteile von
+Immobilieneigentum
+ Auswirkung von
+Hypothekarzinsänderung
+en besprechen
+
+Anlagenkäufe und -verkäufe
+ Verkaufsgewinne von
+Anlagevermögen OR-konform
+verbuchen
+
+Seite 122
+
+Lehrplan
+Informatikmittelschule 2015
+
+
+5
+
+5
+
+5
+
+die Renditen bei Aktien- und Obligationenanlagen
+anhand der allgemeinen Renditeformel berechnen
+und interpretieren
+
+8.2. Renditen bei
+Wertschriften und
+Immobilien
+
+
+
+5.
+
+Die Lernenden können:
+
+Kosten- und
+Leistungsrechnung
+
+WIR:
+ Magisches Dreieck der
+Anlagegrundsätze
+ Steuern
+ Gesellschaftsrecht
+
+
+die Brutto- und Nettorendite bei Immobilien
+berechnen und interpretieren
+
+5
+
+5
+
+5.2. Konten im
+Produktionsunternehmen
+
+
+
+Geschäftsfälle in Produktionsunternehmen
+verbuchen (inkl. Konten Eigenleistungen,
+Bestandesänderungen, Halb- und Fertigfabrikate)
+und Produktionserfolgsrechnung
+
+5
+
+5
+
+5.3. Mehrstufige
+Erfolgsrechnungen
+
+
+
+mehrstufige Erfolgsrechnung mit Ausweis von
+Betriebsergebnis, Unternehmungsergebnis, EBIT
+und EBITDA (inkl. Ertrag aus Eigenleistungen und
+Bestandesveränderungen der Halb- und
+Fertigfabrikate) erstellen und interpretieren
+
+Die Definition der Kennzahlen
+wird an der Prüfung nicht
+vorgegeben
+
+POU:
+ Anhand von Original
+Kaufs- bzw. Verkaufsund Dividenden- oder
+Zinsabrechnungen die
+Rendite berechnen
+ Vergleich von Renditen
+mit anderen
+Anlageformen
+
+.
+
+
+Unterscheidung zum
+Handelsbetrieb und
+Dienstleistungsunternehmen
+kennen
+
+POU:
+ Bilanzen aus
+verschiedenen
+Geschäftsberichten
+interpretieren
+POU:
+ Bilanzen und
+Erfolgsrechnungen mit
+französischer und
+englischer Terminologie
+verstehen
+
+Seite 123
+
+Lehrplan
+Informatikmittelschule 2015
+5
+
+15
+
+5.4. Betriebsabrechnung
+mit Ausweis von
+Kostenarten,
+Kostenstellen und
+Kostenträgern
+
+
+
+eine Kostenartenrechnung aufgrund der FIBUAufwandzahlen unter Berücksichtigung der
+sachlichen Abgrenzungen (inkl. kalkulatorischen
+Kosten) und der Differenzierung nach Einzel- und
+Gemeinkosten erstellen
+
+
+
+eine Kostenstellenrechnung durch
+verursachergerechte Zuweisung der, bei der
+Kostenartenrechnung identifizierten, Gemeinkosten
+an die definierten Kostenstellen (inkl. Abrechnung
+der Vorkostenstellen) erstellen
+
+
+
+eine Kostenträgerrechnung bei den einzelnen
+Produkten durch verursachergerechte Belastung der
+Einzelkosten (gemäss Kostenartenrechnung) und
+der Gemeinkosten (gemäss Kostenstellenrechnung)
+erstellen
+
+
+
+im Rahmen der Kostenträgerrechnung
+Zuschlagssätze, Herstellkosten Produktion,
+Herstellkosten Verkauf, Selbstkosten, Nettoerlös und
+Erfolg je Produkt ermitteln
+
+
+
+den Unterschied zwischen FIBU- und BEBU-Erfolg
+ermitteln
+
+Kostenartenrechnung
+ Unterscheidung zwischen
+effektiven und
+kalkulatorischen
+Abschreibungen, keine
+Berechnungen.
+ Berechnung des
+betriebsnotwendigen Kapitals
+und der kalkulatorischen
+Zinsen.
+ Ausserordentliche und
+Betriebsfremde Aufwände.
+Kostenstellenrechnung
+ Umlage von Vor- und
+Hauptkostenstellen ohne
+innerbetriebliche Leistungen.
+ Direkte (Verhältniszahlen
+gegeben) und indirekte (via
+einfachem Schlüssel)
+Zurechnung der Kostenarten
+auf die Kostenstellen.
+ Berechnung der
+Zuschlagssätze.
+ Umlage der Kostenstellen auf
+die Kostenträger mittels der
+Zuschlagssätze.
+Kostenträgerrechnung
+ Umlage der Kostenstellen auf
+die Kostenträger mittels
+einfachem Schlüssel.
+ Berechnung der
+Zuschlagssätze.
+ Einzelkalkulation mit
+Zuschlagssätzen inkl.
+Gewinnzuschlag, Rabatt,
+Skonto, MWST.
+ Bestandesänderung im
+Fertigfabrikatelager (ohne
+Buchungen) berücksichtigen.
+ Begriffsspalte im BAB
+auswendig kennen.
+ Keine aktivierte
+Eigenleistungen
+ Ausfüllen eines kompletten
+BAB’s.
+
+POU:
+ Kritischen Zeitungsartikel
+über die fehlende
+Berücksichtigung von
+Eigenlohn und –zins im
+BAB einsetzen.
+WIR:
+ Produktionsprozesse,
+Wertschöpfungskette in
+Industrieunternehmen
+ Notwendigkeit der
+Kostenoptimierung (Restrukturierung) und
+deren gesellschaftliche
+Folgen thematisieren
+Informatik:
+ Excel Instrument zur
+Erstellung von einfachen
+BAB
+
+Seite 124
+
+Lehrplan
+Informatikmittelschule 2015
+5
+
+4
+
+5.5. Gesamt- und
+Einzelkalkulation
+sowie
+Kalkulationsgrössen
+im Produktionsbetrieb
+
+
+
+aufgrund des Betriebsabrechnungsbogens die
+Gesamtkalkulationsgrössen errechnen
+
+
+
+von den Herstellkosten zum Nettoerlös und
+umgekehrt rechnen
+
+
+
+das Einzelkalkulationsschema eines
+Produktionsbetriebs inkl. MWST (Umsatzsteuer) auf
+einzelne Produkte oder Aufträge anwenden
+vgl. 3.4 Die Mehrwertsteuer in der Kalkulation
+
+POU:
+ Unterschied zur
+Kalkulation in
+Handelsbetrieben
+aufzeigen und
+diskutieren
+WIR:
+Bezug zur Preiskalkulation
+herstellen
+Informatik:
+ Excel für Kalkulationen
+einsetzen
+
+Seite 125
+
+Lehrplan
+Informatikmittelschule 2015
+
+Sem.
+
+Richtwerte
+Lektionen
+
+6
+
+33
+
+6
+
+33
+
+Lerngebiete und
+Teilgebiete
+5.
+
+Kosten- und
+Leistungsrechnung
+
+5.6. Geldflussrechnung
+
+Fachliche Kompetenzen
+
+Unterrichtsinhalte /
+Konkretisierungen
+
+Die Lernenden können:
+
+.
+
+
+
+die Bedeutung der Geldflussrechnung als dritte
+Abschlussrechnung einschätzen
+
+
+
+eine vollständige Geldflussrechnung in Berichtsform
+aufgrund von Eröffnungs- und Schlussbilanz,
+Erfolgsrechnung und ergänzenden
+Finanzinformationen erstellen
+
+
+
+den Cashflow des Betriebsbereichs (bzw. Cashdrain) nach direkter und indirekter
+Berechnungsmethode ermitteln
+
+
+
+den Free Cashflow berechnen und interpretieren
+
+
+
+eine Geldflussrechnung auswerten und interpretieren
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Zweck und Nutzen erkennen
+Liquidität versus Rentabilität
+Fonds Geld ohne
+Wertschriften (d.h. Wertschriftenkauf = Investition)
+Liquiditätswirksame und unwirksame Geschäftsfälle.
+Mittelfluss aus
+Geschäftstätigkeit,
+Investitions- und
+Finanzierungstätigkeit.
+Arten der Darstellung:
+Berichts- und Kontenform
+Berechnung des Cash Flow
+(direkt (alle Faktoren) und
+indirekt (nur Gewinn,
+Abschreibungen,
+Rückstellungen)).
+Geldflussrechnung mittels
+Interpretation von Anfangsund Schlussbilanz und
+Erfolgsrechnung (die
+entsprechenden Konten
+müssen geführt werden).
+Bestandesänderungen von
+FLL, VLL, Warenbestand
+berechnen.
+Interpretation des Mittelflusses
+aus Geschäftstätigkeit,
+Finanzierungstätigkeit,
+Investitionstätigkeit.
+Massnahmen zur
+Liquiditätsverbesserung
+erarbeiten
+
+IDAF / POU / Hinweise /
+Empfehlungen
+
+WIR:
+ Kap. Finanzierung
+ Unternehmungskonzept
+ Liquiditätsbudget eines
+privaten Haushaltes
+analysieren und
+Massnahmen ableiten
+ OR 961 b
+Rechnungslegung für
+grössere Unternehmen
+POU:
+ Praxisbeispiele aus
+Geschäftsberichten
+verwenden zur Analyse
+(wie z.B. ob Cash Flow
+direkt oder indirekt
+berechnet wurde)
+ Bedeutung als
+Planungsrechnung
+besprechen
+
+Seite 126
+
+Lehrplan
+Informatikmittelschule 2015
+
+Fach Geschichte und Politik
+1. Allgemeines
+
+Grundlagen
+
+Lektionenverteilung
+Schlussprüfung
+
+-
+
+Verordnung über die eidgenössische Berufsmaturität (Berufsmaturitätsverordnung BMV) 2009
+Rahmenlehrplan für die Berufsmaturität 2012
+Verordnung SBFI über die berufliche Grundbildung Informatikerin/Informatiker vom 1. November 2013
+Bildungsplan Informatikerin, Informatiker mit eidgenössischem Fähigkeitszeugnis (EFZ) Fachrichtung Applikationsentwicklung
+vom 1. 11 2013 (BiPla Applikationsentwicklung)
+1. Sem.
+
+2. Sem.
+
+2
+
+2
+keine
+
+3. Sem.
+2
+
+4. Sem.
+2
+
+Einbezug in Abschlusszertifikate
+
+5. Sem.
+
+6. Sem.
+
+0
+
+0
+BM
+
+2. Allgemeine Bildungsziele
+Geschichte und Politik bietet den Lernenden eine historische Orientierung und hilft ihnen, sich im laufenden Prozess der gesellschaftlichen und kulturellen
+Entwicklung zu situieren. Einsichtig gemacht werden wichtige politische, wirtschaftliche und soziale Entwicklungen, die für unser Land und unsere Kultur in den
+letzten zwei bis drei Jahrhunderten bedeutsam waren und es heute noch sind. Der Unterricht beleuchtet zentrale geschichtliche Ereignisse, Personen und
+Prozesse in einer exemplarischen Auswahl und fördert so ein Grundverständnis für die Herausforderungen der Moderne und für die Probleme der Gegenwart.
+Geschichtliche Abläufe wiederholen sich nie gleich. Wer aber über Grundkenntnisse in Geschichte verfügt, kann leichter abschätzen, wie sich unsere
+Gesellschaft entwickelt und welche Kräfte wirksam sind.
+Vermittelt wird weiter das Grundwissen, um politische Prozesse zu verstehen. Die Lernenden werden über die wesentlichen Strukturen und Funktionsweisen des
+Staates sowie über ihre staatspolitischen Rechte und Pflichten informiert. Sie erkennen überdies, dass Politik und Medien in Wechselbeziehungen zueinander
+stehen und durch Interessenvertretungen beeinflusst werden. Auf dieser Basis bilden sich die jungen Menschen in politischen Fragen eine fundierte Meinung und
+tragen später als aufgeklärte Persönlichkeiten eine demokratische Kultur und pluralistische Gesellschaft mit.
+Des Weiteren lernen sie mit Quellen kritisch umzugehen, Zeugnisse aus der Vergangenheit zu befragen, sie im jeweiligen Kontext einzuordnen und ihre
+Bedeutung für die Gegenwart zu verstehen. Auf diese Weise werden die Lernenden darin unterstützt, das spezialisierte moderne Wissen in einer integrativen
+Sicht wieder zusammenzufügen.
+Durch die Auseinandersetzung mit historischen Ereignissen, Personen, Prozessen und Strukturen gewinnen die Schülerinnen und Schüler Einsichten in die
+Komplexität geschichtlicher Prozesse. Sie erkennen Faktoren und Wirkungszusammenhänge, die zum Verständnis und zur Erklärung von
+Gegenwartsphänomenen erforderlich sind und erfassen so die gegenwärtige Welt besser. Diese historische Orientierungskompetenz kann dazu beitragen, die
+eigene Lebenswelt und aktuelle wie zukünftige Probleme und Entwicklungen besser zu verstehen. Damit verbunden ist die Fähigkeit und Bereitschaft, die im
+Umgang mit Geschichte erworbenen Erkenntnisse und Einsichten auf die eigene Person und Lebenspraxis zu beziehen. Das bedeutet auch, die Fähigkeit und
+die Bereitschaft auszubilden, erworbenes Wissen, eigene Vorstellungen und Haltungen zu überprüfen, zu erweitern und gegebenenfalls zu revidieren. Und nicht
+zuletzt erkennen die Schülerinnen und Schüler durch den Unterricht in Geschichte und Politik, dass Friede, Demokratie, Rechtsstaatlichkeit, Menschenrechte und
+Wohlstand nicht selbstverständlich sind und von jeder Generation neu aufgebaut, gefestigt und erhalten werden müssen.
+Seite 127
+
+Lehrplan
+Informatikmittelschule 2015
+
+3. Überfachliche Kompetenzen
+Die Lernenden werden in den folgenden überfachlichen Kompetenzen besonders gefördert:
+
+
+
+
+
+
+
+Reflexive Fähigkeiten: sich ein kritisch-forschendes Denken aneignen; grundlegendes Orientierungs-, Kultur- und Weltwissen aufbauen; verstehen, dass
+die Darstellung gesellschaftlicher Zusammenhänge nicht einfach als Sammlung von Fakten anzusehen ist, sondern Fragen folgt, die vom Standpunkt und
+von den jeweiligen Interessen abhängig sind; Fragestellungen entwickeln und differenziert Antworten dazu geben.
+Sozialkompetenz: Empathie für Menschen verschiedener sozialer und geografischer Herkunft sowie Mitverantwortung für die Durchsetzung der
+Menschenrechte entwickeln; fähig und bereit sein, im Team zu arbeiten, seine eigene Werte verstehen und angemessen dafür einzustehen.
+Interessen: Interesse an Politik, Kultur und kultureller Vielfalt entwickeln; eine eigene politische Meinung bilden und diese auch einzubringen wissen; sich
+mit Fragen der nachhaltigen Entwicklung im globalen Rahmen auseinandersetzen; mit der Ungewissheit offener Situationen umgehen; Entwicklung von
+gemeinsamen Vorstellungen über die Gestaltung der Zukunft; zu sich selbst, zu den Mitmenschen und zur Umwelt Sorge tragen; die Möglichkeiten und
+Grenzen eigener Lebenschancen zu erkennen.
+Wissenstransfer: Bezüge zu anderen Fächern herstellen; eine soziale, technische und wirtschaftliche Optik entwickeln; fähig sein und bereit sein, Wissen
+und Kompetenzen auch in anderen Bereichen anzuwenden.
+Umgang mit Informations- und Kommunikationstechnologien (IKT-Kompetenzen): einen kritischen und selbstbestimmten Umgang mit den Informationsund Kommunikationstechnologien erlernen; Recherchen durchführen; Informationsquellen beurteilen; mit Quellen korrekt umgehen; historische
+Sachverhalte problemorientiert und adressatengerecht multimedial zu präsentieren; ein grundlegendes konzeptionelle Verständnis haben über die
+Funktionsweise des Internets / Computer / Datenbanken; Chancen und Risiken der neuen Technologien kennen; eigenverantwortliches Handeln im Netz.
+
+Seite 128
+
+Lehrplan
+Informatikmittelschule 2015
+
+4. Lerngebiete und fachliche Kompetenzen
+
+Sem.
+
+1
+
+1
+
+Richtwerte
+Lektionen
+
+2
+
+2
+
+Lerngebiete und
+Teilgebiete
+
+Fachliche Kompetenzen
+
+1. Grundlagen der
+Moderne (18. bis 20.
+Jahrhundert)
+
+Die Lernenden können
+
+1.1. Demografische,
+wirtschaftliche und soziale
+Veränderungen
+
+
+
+die Bedingungen für die Entstehung neuer Ideen und
+für ihre Weiterentwicklung erfassen
+
+
+
+Veränderbarkeit und Beharrungsvermögen sozialer
+und politischer Strukturen über längere Zeiträume an
+geeigneten Beispielen erkennen
+
+1.2. Politische Umbrüche
+und Revolutionen
+
+
+
+wirtschaftliche und soziale Zusammenhänge mit
+historischen Sonden erforschen
+
+
+
+historische Quellen und Darstellungen kritisch
+analysieren, im Kontext verstehen und die Bedeutung
+für die Gegenwart erkennen
+
+
+
+politische Strukturen und Zusammenhänge
+analysieren
+
+Unterrichtsinhalte /
+Konkretisierungen
+
+
+
+
+
+IDAF / POU / Hinweise /
+Empfehlungen
+
+Der Vorspann zum langen
+19. Jahrhundert (1789 –
+1914) in Europa:
+Hauptforderungen der
+Aufklärung
+
+Die Wirkung aufklärerischer
+Ideen auf den einzelnen
+Menschen und die
+Gesellschaft darlegen
+
+Die politische Geschichte
+Europas im langen 19.
+Jahrhundert (1789 – 1914) im
+Überblick
+
+Modelle für Revolutionen
+entwickeln
+
+Rolle der Bildung sowie der
+Meinungs- und
+Gedankenfreiheit für
+Gesellschaften
+thematisieren
+
+Rolle der technologischen
+und wirtschaftlichen
+Entwicklung für politische
+Umbrüche erörtern
+
+Seite 129
+
+Lehrplan
+Informatikmittelschule 2015
+
+1
+
+2
+
+2. Gesellschaftliche
+Bewegungen, nationale
+Ambitionen und
+politische Systeme
+(Teil 1)
+
+Die Lernenden können
+
+2.1 Wirtschaftliche
+Systeme und ihre
+Auswirkungen
+
+
+
+verschiedene Wirtschaftssystem und die jeweilige
+Rolle des Staates vergleichen
+
+
+
+Europäische Wirtschafts- und
+Sozialgeschichte im langen
+19. Jahrhundert (1789 –
+1914) im Überblick
+
+Die industrielle Revolution
+vergleichen mit der Situation
+in Schwellenländern heute
+Die Auswirkungen der
+digitalen Revolution auf die
+Arbeits- und Lebenswelt der
+Menschen untersuchen
+Die ökologischen
+Folgeprobleme der
+industriellen Revolution
+untersuchen
+
+1
+
+1
+
+2
+
+8
+
+2.2 Imperialistische
+Expansion und Konflikte
+
+2.3 Nationale Forderungen
+und Probleme der
+Identitätsfindung
+
+
+
+Beispiele globaler oder regionaler Konflikte auf
+Ursachen untersuchen, den Ablauf festhalten und ihre
+Auswirkungen beschreiben
+
+
+
+die Brutalität von Kriegen aus Sicht der Betroffenen
+verstehen
+
+
+
+das Konzept des Selbstbestimmungsrechtes der
+Völker an aktuellen Fällen verstehen
+
+
+
+die Wirkung von Propaganda, Feindbildern und
+Massenpsychologie erkennen
+
+
+
+einige wesentliche Bedingungen für die Entstehung
+und Verbreitung von Nationalismen erkennen
+
+
+
+den Nationalismus als wichtige Ursache für
+Spannungen und Kriege begreifen
+
+
+
+Vor- und Nachteile des Nationalismus kennen
+
+
+
+Europa als Weltmacht:
+Triebkräfte,
+Erscheinungsformen und
+Auswirkungen des
+europäischen Imperialismus
+
+Wirtschaftliche Folgen des
+Imperialismus für die
+einzelnen Länder
+abschätzen
+Gründe für die damalige
+Überlegenheit Europas
+auflisten und gewichten
+Wahrnehmung anderer
+Kulturen anhand von Bildern
+oder Werbung analysieren
+
+
+
+
+
+Nationalismus und
+Nationalstaatenbildung als
+Hintergrund des Ersten
+Weltkriegs kennen
+Erster Weltkrieg: Ursachen,
+Ablauf, Wesenszüge und
+Folgen
+
+Möglichkeiten und Grenzen
+des Nationalstaates kennen
+Das Spannungsfeld
+zwischen Nationalstaaten
+und internationalem Handel
+ausloten
+Nationalistische
+Strömungen und Symbole in
+der Politik analysieren
+
+Seite 130
+
+Lehrplan
+Informatikmittelschule 2015
+1
+
+24
+
+2.4 Aufkommen von
+totalitären Systemen
+
+
+
+Bedingungen für das Aufkommen totalitärer System
+analysieren
+
+
+
+Herrschaftsinstrumente- und techniken in totalitären
+Systemen erklären
+
+
+
+verschiedene totalitäre Ideologien vergleichen und
+ihre Folgen beurteilen
+
+
+
+Zwischenkriegszeit
+
+
+
+Wurzeln und Wesen des
+Totalitarismus
+
+
+
+Nationalsozialismus
+
+
+
+Zweiter Weltkrieg
+
+Totalitäre Systeme in der
+Literatur und im Film
+analysieren
+Politische Propaganda einst
+und jetzt vergleichen
+Rassismus früher und heute
+vergleichen
+
+Seite 131
+
+Lehrplan
+Informatikmittelschule 2015
+
+2
+
+34
+
+2. Gesellschaftliche
+Bewegungen, nationale
+Ambitionen und
+politische Systeme
+(Teil 2)
+
+Die Lernenden können
+
+2.1 Neue soziale
+Bewegungen
+
+
+
+Holocaust und Kalter Krieg als historischer
+Hintergrund der Jugendbewegungen einordnen
+können
+
+
+
+Holocaust
+
+
+
+Kalter Krieg
+
+
+
+Ursprung, Ausdrucksformen und Folgen von
+Jugendbewegungen aufzeigen
+
+
+
+Vietnamkrieg
+
+
+
+Den Einfluss von Mentalitäten, Lebensformen und
+Geschlechterrollen an geeigneten Themen
+untersuchen
+
+
+
+Jugendbewegungen
+
+
+
+Die Auswirkungen des Kalten Krieges auf die heutige
+Situation darlegen
+
+
+
+Die unterschiedlichen politischen, wirtschaftlichen und
+kulturellen Phänomene des Kalten Krieges kennen
+
+
+
+Die Konflikte nach dem Zweiten Weltkrieg im Rahmen
+des Kalten Krieges einordnen
+
+Sozialpsychologische
+Experimente thematisieren
+Konformitätsdruck in
+Gesellschaften diskutieren
+Planwirtschaft und
+Marktwirtschaft vergleichen
+Der Kalte Krieg in Musik, im
+Film und im Sport
+
+Seite 132
+
+Lehrplan
+Informatikmittelschule 2015
+
+3
+
+3
+
+3
+
+4
+
+4
+
+4
+
+3. Werden und
+Entwicklung der
+Modernen Schweiz
+(Schweizergeschichte)
+
+Die Lernenden können
+
+3.1. Werden des modernen
+Bundesstaates
+
+
+
+politische und wirtschaftliche Kräfte und ihre Beiträge
+zur Entwicklung der modernen Schweiz identifizieren
+und einordnen
+
+
+
+Mythen als geschichtswirksame Kräfte wahrnehmen,
+sie von der historischen Realität unterscheiden und
+ihre Instrumentalisierung in Politik und Wirtschaft
+erkennen
+
+3.2 Politische und
+wirtschaftliche
+Herausforderungen eines
+Kleinstaates (mit
+Schweizergeschichte)
+
+
+
+Chancen und Grenzen der Neutralität für die moderne
+Schweiz einschätzen
+
+
+
+den Wechsel zwischen Isolation und Öffnung als
+Konstante der Schweizer Geschichte erkennen
+
+3.3 Migration, nationale
+Identität und
+soziokultureller Wandel (mit
+Schwerpunkt
+Zeitgeschichte)
+
+
+
+Modernisierungsprozesse und ihre Folgen an
+geeigneten Beispielen analysieren
+
+
+
+die Spannung zwischen der eigenen Kultur und
+anderen Kulturen als bedeutsam erleben
+
+
+
+kulturelle Faktoren wie Religion, Kunst, Wissenschaft
+und Technik als Bestandteil menschlichen Lebens
+erkennen.
+
+
+
+Schweiz im 18. und 19.
+Jahrhundert: Strukturen,
+Prozesse, Konflikte
+
+Beitrag der Literatur und
+Kunst zur Mythenbildung
+der Schweiz untersuchen
+Erklärungsansätze für den
+Erfolg der Schweiz
+erarbeiten
+
+
+
+Schweiz im 20. Jahrhundert:
+Herausforderungen und
+Bewältigungsstrategien
+
+Stärken und Schwächen
+des politischen Systems der
+Schweiz analysieren
+
+
+
+Schweiz in der Gegenwart:
+Brennpunkte und Debatten,
+Zukunftsaussichten
+
+Reportage über eine
+Schweizer Firma schreiben
+Reportage über Flüchtlinge
+in der Schweiz verfassen
+Das Bild der Schweiz im
+Ausland untersuchen
+Die Schweiz als
+Einwanderungs- und
+Auswanderungsland
+thematisieren
+
+Seite 133
+
+Lehrplan
+Informatikmittelschule 2015
+
+3
+
+3
+
+12
+
+12
+
+4. Politik und Demokratie
+(Staatskunde)
+
+Die Lernenden können
+
+4.1. Zivilgesellschaft,
+politische Willensbildung
+und moderne
+schweizerische
+Institutionen
+
+
+
+Funktionen und Wirkungen von politischen Prozessen
+und die Bedeutung der Medien in Grundzügen
+erkennen
+
+
+
+die Sprache der Politik in geeigneten Situationen
+anwenden, sich an einer Debatte beteiligen und eine
+konstruktive Streitkultur entwickeln
+
+
+
+die staatspolitischen Rechte und Pflichten,
+insbesondere im Hinblick auf Menschenrechte und
+Demokratie, erkennen
+
+4.2 Internationale
+Organisationen und
+Globalisierungstendenzen
+
+
+
+Machtverhältnisse und Interessenvertretung kritische
+hinterfragen
+
+
+
+das politische Modell des schweizerischen
+Bundesstaates und der halbdirekten Demokratie
+besser verstehen
+
+
+
+die sich daraus ergebenen Möglichkeiten für die
+Bürgerin und den Bürger zur Wahrnehmung der
+Interessen erkennen
+
+
+
+die Schweiz als Teil der Völkergemeinschaft begreifen
+und die wichtigsten internationalen Institutionen,
+welche der politischen, wirtschaftlichen und soziale
+Zusammenarbeit dienen, in ihren Grundzügen
+verstehen
+
+Kommunikative Situationen
+in der Politik modellhaft
+beschreiben
+
+
+
+Stimmrecht, Wahlrecht,
+Initiativrecht,
+Referendumsrecht,
+Petitionsrecht
+
+
+
+Staatliche Institutionen der
+Schweiz
+
+Machtverhältnisse und
+Interessenvertretung kritisch
+hinterfragen
+
+
+
+Parteien, Verbände,
+Interessengruppen
+
+Aktuelle Abstimmungen und
+Debatten analysieren
+
+
+
+Verhältnis Staat-Bürger
+
+Einfluss der neue Medien
+auf die Politik
+
+
+
+Rolle der Medien als vierte
+Gewalt im Staat
+
+
+
+Internationale Organisationen
+im Überblick
+
+
+
+Meilensteine der
+Europäischen Integration
+
+
+
+Die Schweiz und die EU
+
+Englische und/oder
+französische OriginalQuellentexte oder Reden
+lesen und verarbeiten
+Globalisierungsprozesse
+aus wirtschaftlicher und
+nationalstaatlicher Sicht
+darstellen
+
+Seite 134
+
+Lehrplan
+Informatikmittelschule 2015
+
+3
+
+4
+
+5. Aktuelle
+Herausforderungen (1.
+Teil)
+
+Die Lernenden können
+
+5.1
+Rezeption von Geschichte
+
+
+
+den Wandel als konstitutives Element der Geschichte
+verstehen
+
+
+
+einige Gegenwartsprobleme mit historischen Mitteln
+erforschen und auf diese Weise die geschichtlichen
+Wurzeln der Gegenwart begreifen
+
+
+
+Wirkungsweisen von
+Vergangenheitsdeutung in
+Politik und Kultur
+
+Darstellung von Geschichte
+im Film untersuchen
+Vergleich der Darstellung
+geschichtlicher und
+politischer Inhalte in
+modernen Medien (bspw.
+YouTube, Wikipedia,
+Facebook, Twitter)
+
+Seite 135
+
+Lehrplan
+Informatikmittelschule 2015
+
+4
+
+30
+
+5. Aktuelle
+Herausforderungen (2.
+Teil)
+
+Die Lernenden können
+
+5.2 Politische,
+wirtschaftliche und soziale
+Aktualität
+
+
+
+sich sachgerecht informieren, sich in der Vielfalt der
+Information zurechtfinden sowie eine fundierte
+Meinung bilden und begründen
+
+
+
+den historischen und politischen Hintergrund in
+Themen anderer Fächer einbeziehen
+
+
+
+fundierte gesellschaftliche und individuelle
+Schlussfolgerungen aus aktuellen Problemen und
+Erscheinungen ziehen und begründen
+
+
+
+sich als verantwortungsbewusstes Mitglied unserer
+Gesellschaft einsetzen, insbesondere auch im
+Bereich des Globalen Lernens und der nachhaltigen
+Entwicklung
+
+
+
+Die Situation nach dem Ende des Kalten Krieges
+verstehen, einordnen und beurteilen können
+
+
+
+Die Welt nach dem Kalten
+Krieg
+
+Fallstudien zum arabischen
+Frühling erstellen
+
+
+
+Aktuelle Konflikte und
+Herausforderungen (z.B.
+Nahostkonflikt, Nord-SüdKonflikt, Arabischer Frühling,
+Digitale Revolution)
+analysieren
+
+Die Digitalisierung als
+zweite industrielle
+Revolution thematisieren
+
+Schwellenländer im
+Längsschnitt vergleichen
+
+Ein Blick in die Zukunft
+werfen: Szenarien bilden
+
+
+
+Das „Ende der Freiheit“ als
+Folge der digitalen Welt?
+
+Seite 136
+
+Lehrplan
+Informatikmittelschule 2015
+
+Fach Technik und Umwelt
+1. Allgemeines
+
+Grundlagen
+
+-
+
+Verordnung über die eidgenössische Berufsmaturität (Berufsmaturitätsverordnung BMV) 2009
+Rahmenlehrplan für die Berufsmaturität 2012
+Verordnung SBFI über die berufliche Grundbildung Informatikerin/Informatiker vom 1. November 2013
+Bildungsplan Informatikerin, Informatiker mit eidgenössischem Fähigkeitszeugnis (EFZ) Fachrichtung Applikationsentwicklung
+vom 1. 11 2013 (BiPla Applikationsentwicklung)
+1. Sem.
+
+Lektionenverteilung
+Schlussprüfung
+
+3
+keine
+
+2. Sem.
+3
+
+3. Sem.
+0
+
+4. Sem.
+
+5. Sem.
+
+0
+
+Einbezug in Abschlusszertifikate
+
+0
+
+6. Sem.
+0
+
+BM
+
+2. Allgemeine Bildungsziele
+Der Unterricht in Technik und Umwelt hat zum Ziel, bedeutsame allgemeinbildende Themen auf der Basis der naturwissenschaftlichen, sozialwissenschaftlichen
+und technischen Grundkenntnisse der Lernenden und im Kontext zur Umwelt zu bearbeiten. Bei der Auswahl der Themen hat der Aktualitätsbezug hohe Priorität.
+Unter dem Leitbegriff Technik werden alle von Menschen gemachten Produkte und die besonderen Fähigkeiten verstanden, die direkt oder indirekt der Erhaltung
+und Entfaltung des menschlichen Lebens dienen.
+Unter dem Leitbegriff Umwelt werden primär die natürlichen Ressourcen der Lebenswelt Erde und sekundär die von den Menschen bestimmte sozio-kulturelle
+Umwelt (Technologie, Ökonomie, Kultur, Politik und Recht) verstanden.
+Die ganzheitliche Sichtweise im Spannungsfeld zwischen Technik und Umwelt fördert das vernetzte und selbstständige Erarbeiten einer persönlichen Meinung
+und verantwortungsvolles Handeln. Dadurch werden Grundlagen für den persönlichen und gesellschaftlichen Beitrag zu einer nachhaltigen Entwicklung gelegt.
+
+3. Überfachliche Kompetenzen
+Die Lernenden werden in den folgenden überfachlichen Kompetenzen besonders gefördert:
+
+
+
+
+
+
+Reflexive Fähigkeiten: selbstorganisiert lernen (das eigene Lernen planen und auswerten); sich in neue Themengebiete einarbeiten; Kritik anbringen und
+annehmen, begründet beurteilen; Informationen und Meinungen kritisch hinterfragen; nichtlinear, vernetzt und systemisch denken
+Sozialkompetenz: im Team ergebnisorientiert arbeiten; Verantwortung wahrnehmen; die eigene Meinung hinterfragen
+Sprachkompetenz: sich schriftlich und mündlich gewandt ausdrücken; Sachtexte verstehen und zusammenfassen; Arbeitsergebnisse präsentieren
+Arbeits- und Lernverhalten: zielgerichtet recherchieren; Quellen korrekt zitieren; Initiative und Selbstvertrauen entwickeln
+Interessen: für Neues offen sein; andere Sichtweisen und Kulturen verstehen
+
+Seite 137
+
+Lehrplan
+Informatikmittelschule 2015
+
+4. Lerngebiete und fachliche Kompetenzen
+
+Sem.
+
+Richtwerte
+Lektionen
+
+Lerngebiete und
+Teilgebiete
+
+1.
+
+60
+
+1. Die Welt: ein
+vernetztes System
+
+Die Lernenden können
+
+1.
+
+30
+
+1.1. Das Ökosystem und
+die Umweltbereiche
+(Atmosphäre, Boden,
+Wasser, Biosphäre)
+
+
+
+Fachliche Kompetenzen
+
+
+
+
+wichtige chemische Elemente, Verbindungen und
+Reaktionen sowie biologische Prozesse nennen und
+ihre Bedeutung an Beispielen erklären
+die vier Umweltbereiche beschreiben und ihre
+Funktion im Ökosystem erklären
+wichtige Kreisläufe und Stoffflüsse wie Kohlenstoffund Wasserkreislauf oder Energiefluss beschreiben
+
+Unterrichtsinhalte /
+Konkretisierungen
+
+
+
+
+
+
+
+
+
+1.
+
+30
+
+1.2. Vernetzte Systeme
+
+
+
+
+
+
+
+Elemente und Beziehungen in Systemen an
+Beispielen verstehen und darstellen
+Folgen von Eingriffen in vernetzte Systeme
+abschätzen (Luftschadstoffe, CO2 und Klima,
+Rodung des Regenwalds)
+Probleme und Zusammenhänge mit geeigneten
+Verfahren wie Messung oder Dokumentenanalyse
+selbstständig erarbeiten
+die erforderlichen naturwissenschaftlichen und
+technischen Grundkenntnisse nutzen bzw. erarbeiten
+Wechselbeziehungen und Rückkoppelungen in ein
+bis zwei Systemen erkennen
+
+
+
+
+
+
+
+
+
+IDAF / POU / Hinweise /
+Empfehlungen
+
+Grundlagen der Chemie:
+Stoffeinteilung,
+Teilchenmodell, Atomaufbau,
+Überblick über chemische
+Bindung
+Ökologie
+Stoffwechsel, Photosynthese
+Biotische und abiotische
+Umweltfaktoren
+Populationsdynamik,
+Artensterben, Biodiversität
+Grundlagen von Meteorologie
+und Geologie in Hinblick auf
+Stoffkreisläufe (z.B. Wasser,
+Mineralien, Kohlenstoff und
+ähnliches)
+
+Arbeit mit Modellen,
+Datenreihen, Feldarbeit
+
+Luft: Zusammensetzung,
+Luftschadstoffe: Entstehung,
+Verbreitung und Folgen,
+Verbrennung,
+Reaktionsgleichungen
+Bevölkerungsentwicklung,
+Ressourcen (z.B. Ernährung
+und Energieversorgung) und
+ihre Endlichkeit, globale
+Netzwerke des
+Güteraustausches und der
+Information
+Nahrungsnetze
+Natürlicher und anthropogener
+Klimawandel, Ursachen und
+Folgen, Klimapolitik
+Exemplarische Arbeit mit
+Umweltdaten
+
+Statt Luft könnte auch
+Wasser als Medium gewählt
+werden
+Besuch einer
+Kehrichtsverbrennungsanlag
+e (oder
+Gewässerrevitalisierung)
+Regionale Fallstudien
+
+Seite 138
+
+Lehrplan
+Informatikmittelschule 2015
+2.
+
+42
+
+2.
+
+15
+
+2. Der Mensch in seiner
+Beziehung zur Umwelt
+
+Die Lernenden können
+
+2.1. Leben in einem
+vernetzten System
+
+
+
+
+
+
+2.
+
+10
+
+2.2. Material- und
+Stoffflüsse
+
+
+
+
+
+
+
+2.
+
+9
+
+2.3. Energie und
+Energieflüsse
+
+
+
+
+
+
+
+
+den Aufbau einer Zelle und die Funktion der
+wichtigsten Organellen verstehen
+die Bedeutung der Zellteilung und die Entstehung
+von Tumoren nachvollziehen
+die Eigenschaften des Lebens (Erbgut, Stoffwechsel,
+usw.) erklären
+mikroskopieren (Analysemethoden)
+
+
+
+erneuerbare und nichterneuerbare Ressourcen
+unterscheiden und Beispiele erläutern
+den Unterschied zwischen Recycling und
+Downcycling erklären
+den Weg vom Rohstoff bis zur Entsorgung
+(Produktlebezyklus) an Beispielen , insbesondere
+des Welthandels, erfassen und hinsichtlich seiner
+ökologischen und sozialen Folgen analysieren
+die ökologischen und sozialen Auswirkungen der
+Rohstoffgewinnung und -nutzung (Anbau und
+Gewinnung, Transport, Verarbeitung, Entsorgung) an
+Beispielen beurteilen
+
+
+
+chemische, thermische, kinetische und elektrische
+Energieformen nennen
+unterschiedliche Formen der Energiegewinnung
+beschreiben
+den Energieerhaltungssatz erklären
+Grundbegriffe und Einheiten verstehen und richtig
+anwenden
+die historische Entwicklung des Energieverbrauchs
+und der Energieabhängigkeit sowie deren
+Auswirkungen auf die Umwelt beschreiben
+Vor- und Nachteile der unterschiedlichen
+Energieformen abwägen
+
+
+
+
+
+
+
+
+
+
+
+
+
+Prinzipieller Aufbau einer
+Zelle
+Kernaufbau und Zellteilung
+Mitose
+Krebs
+Eigenschaften des Lebens
+Mikroskopier-Kenntnisse
+Erneuerbare und nicht
+erneuerbare Rohstoffe (z.B.
+Öl, Erze, Nahrungsmittel)
+hinsichtlich Abbau, Handel,
+Emissionen, Geopolitik
+analysieren
+Erdöl: vom Rohstoff über
+Kunststoff bis zur Entsorgung
+
+Exkursionen (Deponien,
+Recyclinghöfe, Kehrichtverbrennungsanlagen),
+Analyse von Geodaten im
+AGIS
+
+Technische Prozesse der
+Nutzung erneuerbarer und
+nichterneuerbarer Ressourcen
+erläutern
+Technikfolgenabschätzung für
+verschiedene Prozesse an
+aktuellen und historischen
+Beispielen durchspielen und
+beurteilen
+
+Energieformen und
+Energieträger können
+exemplarisch vertieft werden
+Berücksichtigung von
+Gerechtigkeitsaspekten und
+„Zukunftstauglichkeit“
+
+Seite 139
+
+Lehrplan
+Informatikmittelschule 2015
+2.
+
+8
+
+2.4. Umwelteinwirkungen
+
+
+
+
+
+wichtige globale und lokale Umwelteinwirkungen
+nennen
+die naturwissenschaftlichen Grundlagen von
+Umwelteinwirkungen und deren Folgen erklären
+Umweltdaten auswerten, interpretieren und Schlüsse
+ziehen
+
+
+
+
+
+
+
+2.
+
+18
+
+2.
+
+8
+
+3. Lösungsansätze zu
+einer nachhaltigen
+Entwicklung
+
+Die Lernenden können
+
+3.1. Konzepte der
+nachhaltigen
+Entwicklung
+
+
+
+
+
+
+
+Verschiedene Konzepte der nachhaltigen
+Entwicklung erklären
+ökologische, soziale und ökonomische Kriterien einer
+nachhaltigen Entwicklung nennen
+anhand von Nachhaltigkeitskriterien Fallbeispiele
+beurteilen (Biosphärenreservate, lokale Agendas 21,
+Agrotreibstoffe, Tourismusprojekte, Holzwirtschaft,
+Car-Sharing, Entwicklungsprojekte, Verkehrspolitik
+usw.)
+Umwelteinwirkungen mit geeigneten Methoden wie
+ökologischer Fussabdruck, Ökobilanz (LCA) oder
+Ökosozialprodukt beurteilen
+
+
+
+
+
+
+
+Wirkung von Schadstoffen auf
+Lebewesen und Ökosysteme
+Umwandlung der Ökosysteme
+auf globaler Ebene anhand
+aktueller und historischer
+Beispiele (z.B. Entwaldung,
+Monokulturen,
+Verschmutzung, Bergbau)
+Massnahmen zur
+Schadensvermeidung
+Umweltmonitoring und Arbeit
+mit Umweltstatistiken
+
+Ausgewählte historische
+und/oder aktuelle
+Fallbeispiele
+
+Vergleichende Diskussion von
+Nachhaltigkeitsverständnissen
+(Konzepte des Bundes, der
+UNO, der ökologischen
+Ökonomie)
+Ausgewählte Fallbeispiele der
+Nachhaltigkeitspolitik (Bio-,
+Umwelt- und Soziallabels,
+regionale
+Entwicklungskonzepte)
+Arbeit mit
+Nachhaltigkeitsindikatoren
+(z.B. den eigenen
+Fussabdruck beurteilen)
+
+Ausgewählte historische
+und/oder aktuelle
+Fallbeispiele
+
+Seite 140
+
+Lehrplan
+Informatikmittelschule 2015
+2.
+
+10
+
+3.2. Lösungsansätze
+
+
+
+
+
+
+
+
+
+
+nationale und globale Instrumente des
+Umweltschutzes wie Klima- und
+Artenschutzabkommen, Umweltrecht und
+Kostenwahrheit darlegen
+die Begriffe Effizienz und Suffizienz unterscheiden
+und erklären
+das Cradle-to-Cradle-Prinzip an Beispielen erklären
+technische Produkte und Verfahren einer
+nachhaltigen Entwicklung (alternative Energien,
+Cleantech) verstehen und beurteilen wirtschaftliche
+und politische Massnahmen: z.B. Subventionen,
+Ökolabels, Handelsbegrenzungen, Verkehrspolitik
+oder Energiepolitik auf ihren Beitrag zu einer
+nachhaltigen Entwicklung beurteilen
+Nano-, Gen-, Kommunikations- und weitere aktuelle
+Technologien erklären und bezüglich ihres Beitrags
+zu einer nachhaltigen Entwicklung beurteilen
+persönliche Möglichkeiten einer nachhaltigen
+Entwicklung und zukunftsfähigen Lebensführung
+entwerfen
+
+
+
+
+
+
+
+Grundkonzepte
+umweltpolitischer
+Lösungsansätze anhand
+konkreter Fälle untersuchen
+und beurteilen: Effizienz,
+Suffizienz, Substitution,
+Kreisläufe schliessen usw.
+Grundlagen der
+Gentechnologie verstehen:
+Anwendungen, Chancen,
+Gefahren und Risiken
+analysieren und beurteilen
+Grundlagen der
+Nanotechnologie verstehen:
+Anwendungen, Chancen,
+Gefahren und Risiken
+analysieren und beurteilen
+
+Seite 141
+
+Lehrplan
+Informatikmittelschule 2015
+
+Fach Spanisch
+1. Allgemeines
+
+Grundlagen
+
+- Verordnung über die eidgenössische Berufsmaturität (Berufsmaturitätsverordnung BMV) 2009
+- Rahmenlehrplan für die Berufsmaturität 2012
+- Verordnung SBFI über die berufliche Grundbildung Informatikerin/Informatiker vom 1. November 2013
+- Bildungsplan Informatikerin, Informatiker mit eidgenössischem Fähigkeitszeugnis (EFZ) Fachrichtung Applikationsentwicklung vom 1. 11 2013 (BiPla Applikationsentwicklung)
+1. Sem.
+
+Lektionenverteilung
+
+Schlussprüfung
+
+3
+keine
+
+2. Sem.
+
+3
+
+3. Sem.
+
+3
+
+4. Sem.
+
+5. Sem.
+
+3
+
+Einbezug in Abschlusszertifikate
+
+3
+
+6. Sem.
+
+3
+
+nein
+
+2. Allgemeine Bildungsziele
+Der Spanischunterricht befähigt die Lernenden sich in der Zielsprache auszudrücken und andere zu verstehen, um sich in der spanischsprachigen
+Welt zurechtzufinden.
+Dem Einblick in verschiedene Kulturen wird im Spanischunterricht auf sehr vielseitige Art Rechnung getragen, zumal die spanischen
+Sprachgebiete zahlreiche, sehr unterschiedliche Kulturen umfassen.
+Das Beherrschen der spanischen Sprache mit dem entsprechenden Fachwortschatz eröffnet vielfältige Möglichkeiten in Bezug auf weitere
+Ausbildung, Praktikum und Beruf und im Hinblick auf ein weiterführendes Studium.
+Der Spanischunterricht erleichtert den Absolventinnen und Absolventen der HMS den Erwerb internationaler Sprachdiplome. Die Lernenden
+verfügen über die sprachlichen Instrumente, welche das Erreichen von Niveau B1 des Europäischen Sprachenportfolios ermöglichen. Besonders
+leistungsfähige Studierende können das Niveau B2 erreichen.
+3. Überfachliche Kompetenzen
+Die Lernenden werden in den folgenden überfachlichen Kompetenzen besonders gefördert:
+
+
+
+Strategien: Wirksame Techniken des Spracherwerbs und der Kommunikation entwickeln
+Interessen: Tagesaktualitäten und ihre kulturellen, wirtschaftlichen, ökologischen und politischen Zusammenhänge mit Aufmerksamkeit
+verfolgen und reflektieren
+
+Seite 142
+
+Lehrplan
+Informatikmittelschule 2015
+
+4. Lerngebiete und fachliche Kompetenzen
+
+Sem.
+
+Richtwerte
+Lektionen
+
+Lerngebiete und
+Teilgebiete
+
+Fachliche Kompetenzen
+
+1.
+
+60
+
+1. Hören / Verstehen
+
+Die Lernenden können
+
+
+2. Sprechen
+
+einfache spanisch gesprochene Anweisungen und
+Erklärungen verstehen.
+
+Unterrichtsinhalte /
+Konkretisierungen
+
+
+
+
+Anweisungen der Lehrkraft
+Hörverständnis aus dem
+Lehrbuch
+
+
+
+Ausspracheübungen
+(Zungenbrecher, Lieder,
+Reime)
+Auf einfache Fragen
+antworten
+Sich oder andere vorstellen
+Lehrbuchtexte, einfache
+Dialoge
+
+Die Lernenden können
+
+
+
+spanische Wörter korrekt aussprechen.
+einfache Aussagen über sich selbst und andere
+machen.
+
+
+
+
+
+3. Lesen
+
+Die Lernenden können
+
+
+4. Schreiben
+
+
+
+Lehrbuchtexte, Dialoge
+
+kurze informelle Mitteilungen und Dialoge verfassen.
+
+
+
+E-Mails, SMS
+
+
+
+Nominale und verbale
+Strukturen, Adjektive, einige
+Pronomen
+
+
+
+Wortschatzübungen
+
+Die Lernenden können
+
+
+6. Wortschatz
+
+einfache Sätze verstehen und korrekt lesen.
+
+Die Lernenden können
+
+
+5. Grammatik
+
+IDAF / POU / Hinweise /
+Empfehlungen
+
+einfachste grammatikalische Strukturen erkennen
+und anwenden.
+
+Die Lernenden können
+
+
+ca. 300 Wörter verstehen und anwenden.
+
+Lernstrategien
+Vergleich und Erschliessung
+über andere Fremdsprachen
+(Französisch, Englisch,
+Italienisch)
+Umgang mit dem
+Wörterbuch
+
+Seite 143
+
+Lehrplan
+Informatikmittelschule 2015
+7. Kultur
+
+Die Lernenden können
+
+
+ausgewählte Aspekte der spanischsprachigen Welt
+mit anderen Kulturen vergleichen.
+
+
+
+Speisekarte, Öffnungszeiten
+
+Vergleiche mit anderen
+Kulturen
+
+Seite 144
+
+Lehrplan
+Informatikmittelschule 2015
+
+Sem.
+
+Richtwerte
+Lektionen
+
+2.
+
+51
+
+Lerngebiete und
+Teilgebiete
+
+Fachliche Kompetenzen
+
+1. Hören / Verstehen
+
+Die Lernenden können
+
+
+
+2. Sprechen
+
+einfache Dialoge, Monologe,
+Tandemübungen, Rollenspiele
+(z.B. Telefongespräche)
+
+einfache Texte verstehen und korrekt lesen
+
+
+
+Lehrbuchtexte, Dialoge,
+einfache Texte aus dem Alltag
+
+kurze Texte verfassen
+
+
+
+
+Tagebucheintrag
+einfache Beschreibungen
+
+einfache grammatikalische Strukturen erkennen und
+anwenden.
+
+
+
+
+
+erste Vergangenheitszeit
+weitere Pronomen
+Verlaufsform
+
+
+
+Lehrbuchvokabular erarbeiten,
+anwenden und erweitern
+
+
+
+Videosequenzen, einfache
+Artikel, Werbung, Flyer
+
+Die Lernenden können
+
+
+7. Kultur
+
+
+
+Die Lernenden können
+
+
+6. Wortschatz
+
+einfache Alltagsgespräche mit korrekter Aussprache
+führen.
+
+Die Lernenden können
+
+
+5. Grammatik
+
+Hörverstehensübungen
+
+Die Lernenden können
+
+
+4. Schreiben
+
+
+
+IDAF / POU / Hinweise /
+Empfehlungen
+
+Die Lernenden können
+
+
+3. Lesen
+
+einfachen Alltagsgesprächen folgen.
+auditiv erhaltene Informationen zur Lösung einer
+weiterführenden Aufgabe verarbeiten.
+
+Unterrichtsinhalte /
+Konkretisierungen
+
+ca. 600 Wörter verstehen und anwenden.
+
+Die Lernenden können
+
+
+sich mit Dokumenten aus der spanischsprachigen
+Kultur auseinandersetzen.
+
+Seite 145
+
+Lehrplan
+Informatikmittelschule 2015
+Sem.
+
+Richtwerte
+Lektionen
+
+3
+
+60
+
+Lerngebiete und
+Teilgebiete
+
+1. Hören
+
+Fachliche Kompetenzen
+
+
+
+anspruchsvollere Dialoge und
+Tandemübungen
+
+einfache Texte über Kultur, Wirtschaft und
+Geschichte verstehen.
+
+
+
+Lehrbuchtexte, adaptiertes
+Material, Lecturas fáciles
+
+komplexere Texte verfassen.
+
+
+
+
+
+Zusammenfassungen
+Beschreibungen
+kurze Berichte
+
+anspruchsvollere Strukturen anwenden.
+
+
+
+
+Vergangenheitszeiten
+doppelte Pronomen
+
+
+
+
+
+Wortschatzübungen
+Lehrbuch
+Lektüre
+
+
+
+
+
+
+Filmmaterial
+Interviews
+Zeitungsartikel
+Sachtexte
+
+Die Lernenden können
+
+
+7. Kultur
+
+zunehmend komplexere Gedankengänge
+formulieren.
+
+Die Lernenden können
+
+
+6. Wortschatz
+
+einfache Hörverstehensaufgaben mit authentischem
+Material
+
+Die Lernenden können
+
+
+5. Grammatik
+
+
+
+Die Lernenden können
+
+
+4. Schreiben
+
+Alltagsgesprächen folgen.
+auditiv erhaltene Informationen zur Lösung einer
+weiterführenden Aufgabe angemessen verarbeiten.
+
+Die Lernenden können
+
+
+3. Lesen
+
+IDAF / POU / Hinweise /
+Empfehlungen
+
+Die Lernenden können
+
+
+
+2. Sprechen
+
+Unterrichtsinhalte /
+Konkretisierungen
+
+ca. 1000 Wörter korrekt anwenden.
+
+Die Lernenden können
+
+
+sich zu typischen kulturellen und landeskundlichen
+Gegebenheiten äussern.
+
+Landeskunde (Regionen,
+Länder, Städte, soziale
+Realitäten)
+
+Seite 146
+
+Lehrplan
+Informatikmittelschule 2015
+Sem.
+
+Richtwerte
+Lektionen
+
+4
+
+45
+
+Lerngebiete und
+Teilgebiete
+
+Fachliche Kompetenzen
+
+1. Hören
+
+Die Lernenden können
+
+
+2. Sprechen
+
+szenische Spiele
+Diskussionen
+
+längere adaptierte und einfache authentische Texte
+verstehen.
+
+
+
+
+
+
+ECOS
+didaktisch bearbeitete
+Zeitungsartikel
+Gedichte
+Lieder
+
+Texte nach Inhaltsvorgaben verfassen.
+
+
+
+
+
+Kurze Aufsätze
+Berichte
+Beschreibungen
+
+anspruchsvollere Strukturen korrekt anwenden.
+
+
+
+
+
+
+Präpositionen
+Futur
+Verbalperiphrasen
+Komparativ
+
+
+
+Wortschatz systematisch
+verfestigen und erweitern
+
+
+
+
+
+
+Kurzfilme
+Podcasts
+Artikel
+Musik- und Tanzvideos
+
+Die Lernenden können
+
+
+7. Kultur
+
+
+
+
+Die Lernenden können
+
+
+6. Wortschatz
+
+eigene Ausdrucksformen entwickeln.
+
+Die Lernenden können
+
+
+5. Grammatik
+
+anspruchsvollere
+Hörverstehensübungen mit
+authentischem Material
+
+Die Lernenden können
+
+
+4. Schreiben
+
+
+
+IDAF / POU / Hinweise /
+Empfehlungen
+
+Die Lernenden können
+
+
+3. Lesen
+
+komplexere Tondokumente im Wesentlichen
+verstehen.
+
+Unterrichtsinhalte /
+Konkretisierungen
+
+ca. 1500 Wörter aktiv verstehen und anwenden.
+
+Die Lernenden können
+
+
+sich kontrastiv zu kulturellen Themen äussern.
+
+Verschiedene Musik- und
+Tanzstile erkennen und
+vergleichen
+
+Seite 147
+
+Lehrplan
+Informatikmittelschule 2015
+Sem.
+
+Richtwerte
+Lektionen
+
+5
+
+54
+
+Lerngebiete und
+Teilgebiete
+
+Fachliche Kompetenzen
+
+1. Hören
+
+Die Lernenden können
+
+
+2. Sprechen
+
+
+
+
+Lektürebesprechungen
+Kurzpräsentationen
+
+
+
+
+
+
+Kurzgeschichten
+Novelas gráficas
+Theaterstücke
+Zeitungs- und Internetartikel
+
+
+
+
+
+Kurzaufsätze
+Leserbriefe
+Stellungnahmen
+
+
+
+
+
+
+Konjunktiv Präsens
+Nebensätze
+Futur
+Plusquamperfekt
+
+Aktuelle Themen,
+Tagesgeschehen aus Politik
+und Wirtschaft
+
+an Gesprächen und Diskussionen aktiv teilnehmen.
+
+ausgewählte literarische und nicht literarische
+Originaltexte verstehen.
+
+Selbständige
+Internetrecherchen
+
+Die Lernenden können
+
+
+5. Grammatik
+
+authentische Beiträge aus
+Radio, Fernsehen und Internet
+
+Die Lernenden können
+
+
+4. Schreiben
+
+
+
+IDAF / POU / Hinweise /
+Empfehlungen
+
+Die Lernenden können
+
+
+3. Lesen
+
+Originalbeiträge im Wesentlichen verstehen.
+
+Unterrichtsinhalte /
+Konkretisierungen
+
+Meinungsäusserungen zu verschiedenen Themen
+angemessen formulieren.
+
+Die Lernenden können
+
+
+anspruchsvollere Strukturen korrekt anwenden.
+
+Vergleiche Französisch,
+Englisch
+
+Seite 148
+
+Lehrplan
+Informatikmittelschule 2015
+6. Wortschatz
+
+Die Lernenden können
+
+
+7. Kultur
+
+ca. 2000 Wörter aktiv anwenden.
+
+
+
+Wortschatzübungen
+(Wortfelder, Wortfamilien,
+Synonyme, Antonyme
+
+
+
+
+
+
+Dokumentarfilme
+Literatur
+Balladen
+Gedichte
+
+Die Lernenden können
+
+
+sich zu verschiedenen kulturellen Themen auf
+differenzierterem Niveau äussern.
+
+Seite 149
+
+Lehrplan
+Informatikmittelschule 2015
+Sem.
+
+Richtwerte
+Lektionen
+
+6
+
+33
+
+Lerngebiete und
+Teilgebiete
+
+Fachliche Kompetenzen
+
+1. Hören
+
+Die Lernenden können
+
+
+2. Sprechen
+
+Nachrichten
+Reportagen
+Kurzfilme
+Spots
+Ausschnitte aus Telenovelas
+
+
+
+
+
+
+Debatten
+Vorträge
+Präsentationen
+Literaturbesprechungen
+
+
+
+
+
+
+
+Romane
+Kurzgeschichten
+Drehbücher
+Kolumnen
+Kurzbiographien
+
+
+
+
+
+
+Handelskorrespondenz
+kreative Texte
+Filmanalyse
+Buchkritiken
+
+Analysieren
+unterschiedlicher
+Sprachregister (z.B.
+Jugendsprache, Dialekte)
+
+spontan oder vorbereitet in verschiedenen
+Gesprächssituationen Stellung nehmen.
+
+Die Lernenden können
+
+
+4. Schreiben
+
+
+
+
+
+
+
+IDAF / POU / Hinweise /
+Empfehlungen
+
+Die Lernenden können
+
+
+3. Lesen
+
+im Detail Originalbeiträge verstehen.
+
+Unterrichtsinhalte /
+Konkretisierungen
+
+literarische und nicht literarische Originaltexte
+verstehen.
+
+Persönlichkeiten aus Sport,
+Kultur, Wirtschaft, Politik
+
+Die Lernenden können
+
+
+sich sprachlich korrekt ausdrücken und verschiedene
+Textsorten produzieren.
+
+Vergleiche Französisch,
+Deutsch
+
+Seite 150
+
+Lehrplan
+Informatikmittelschule 2015
+5. Grammatik
+
+Die Lernenden können
+
+
+6. Wortschatz
+
+
+
+
+
+Konditional
+Imperativ
+Vertiefen der bereits
+bekannten Themata
+
+
+
+Übungen zur Verfestigung und
+Erweiterung
+
+
+
+Vielfältiges aus Film, Kunst,
+Literatur, Geschichte, Politik,
+Musik, Presse
+
+Die Lernenden können
+
+
+7. Kultur
+
+komplexe und idiomatisch korrekte Satzstrukturen
+anwenden.
+
+2500 - 3000 Wörter anwenden.
+
+Die Lernenden können
+
+
+sich zu verschiedenen kulturspezifischen Themen
+differenziert äussern.
+
+Parallelen zu Geschichte,
+Bildnerisches Gestalten,
+politische Bildung, Wirtschaft
+
+Seite 151
+
+Lehrplan
+Informatikmittelschule 2015
+
+Fach Italienisch
+1. Allgemeines
+
+Grundlagen
+
+-
+
+Verordnung über die eidgenössische Berufsmaturität (Berufsmaturitätsverordnung BMV) 2009
+Rahmenlehrplan für die Berufsmaturität 2012
+Verordnung SBFI über die berufliche Grundbildung Informatikerin/Informatiker vom 1. November 2013
+Bildungsplan Informatikerin, Informatiker mit eidgenössischem Fähigkeitszeugnis (EFZ) Fachrichtung Applikationsentwicklung
+vom 1. 11 2013 (BiPla Applikationsentwicklung)
+1. Sem.
+
+Lektionenverteilung
+Schlussprüfung
+
+3
+keine
+
+2. Sem.
+3
+
+3. Sem.
+3
+
+4. Sem.
+
+5. Sem.
+
+3
+
+Einbezug in Abschlusszertifikate
+
+3
+
+6. Sem.
+3
+
+nein
+
+2. Allgemeine Bildungsziele
+2. Allgemeine Bildungsziele
+Fremdsprachen sind in der mehrsprachigen Schweiz und in einer globalisierten Welt eine unerlässliche Voraussetzung für die Pflege zwischenmenschlicher Beziehungen und für eine erfolgreiche
+berufliche Tätigkeit im In- und Ausland. Sie sichern die Studierfähigkeit, motivieren zum selbstverantwortlichen und lebenslangen Lernen und bilden die Persönlichkeit, indem andere Kulturen
+erschlossen sowie Gemeinsamkeiten und Unterschiede zur eigenen kulturellen Herkunft entdeckt werden. Der Unterricht in der dritten Landessprache leistet überdies einen wichtigen Beitrag zur
+Stärkung der nationalen Kohäsion.
+Die Lerngebiete und fachlichen Kompetenzen werden hauptsächlich durch interaktives Sprachhandeln vermittelt und gefestigt. Die Lernenden erweitern das sprachliche Repertoire und entwickeln
+Kommunikationsstrategien in unterschiedlichen Lernsituationen sowie in Verbindung mit anderen Fächern. Der Kompetenzaufbau wird auf Schulebene weiter unterstützt durch zweisprachigen
+Unterricht, Immersionsprojekte, Aufenthalte in anderen Sprachgebieten und Austausch von Lernenden.
+Im Fremdsprachenunterricht gilt der Grundsatz der integrierten Kompetenzen. Die Unterrichtseinheiten zeichnen sich dadurch aus, dass sich die Lerngebiete gegenseitig durchdringen und dass
+mehrere Kompetenzen ineinander greifen (z.B. ein Thema wird im Unterrichtsgespräch oder mittels eines Hörtexts eingeführt, anschliessend wird dazu ein Text gelesen und sein kultureller
+Hintergrund erschlossen; zum Abschluss beantworten die Lernenden schriftlich vorgegebene Verständnisfragen). Im gesamten Kompetenzerwerb wie auch in der Auseinandersetzung mit
+kulturellen Themen werden sprachliche Lernstrategien eingeübt.
+Eines der Lerngebiete ist der interkulturellen Verständigung und der Kultur gewidmet, wobei neben Literatur und anderen Künsten auch Wissenschaft, Technik, Wirtschaft und Politik in ihren
+kulturell bedeutsamen Aspekten betrachtet werden. Im Typ Wirtschaft des mit dem Beruf (EFZ) verwandten FH-Fachbereichs Wirtschaft und Dienstleistungen nimmt die Beschäftigung mit
+literarischen und anderen künstlerischen Ausdrucksformen entsprechend der höheren Lektionenzahl einen breiteren Raum ein.
+Als Bezugsrahmen für den Unterricht im Bereich der vier Grundfertigkeiten (Hörverstehen, Lesen, Sprechen, Schreiben) dient der Gemeinsame Europäische Referenzrahmen für Sprachen (GER).
+Das jeweils zu erreichende Niveau nach GER wird im Teil «Lerngebiete und fachliche Kompetenzen» in zusammengefasster Form angegeben. Dies erleichtert es den Lehrkräften, sich beim
+Erarbeiten der Fachlehrpläne ebenfalls auf die Deskriptoren des GER und des Europäischen Sprachenportfolios (ESP) abzustützen. Am Ende des Berufsmaturitätsunterrichts verfügen die
+Lernenden über Mindestkompetenzen im Bereich des Niveaus B1 (Lerngebiete und fachliche Kompetenzen).
+
+Seite 152
+
+Lehrplan
+Informatikmittelschule 2015
+3. Überfachliche Kompetenzen
+Die Lernenden werden in den folgenden überfachlichen Kompetenzen besonders gefördert:
+
+
+
+
+
+
+
+Reflexive Fähigkeiten: die eigenen Sprachkenntnisse einschätzen, dazu Bilanz ziehen und Lernschritte planen
+Sozialkompetenz: mit Meinungen anderer sowie mit Widerständen und Konflikten konstruktiv umgehen
+Sprachkompetenz: Interpretations-, Kommunikations- und Präsentationsstrategien einsetzen; Sprache als grundlegendes Medium von Kommunikation, Welterschliessung und
+Identitätsbildung verstehen
+Interkulturelle Kompetenz: den eigenen kulturellen Hintergrund kennen, Offenheit gegenüber anderen Kulturen entwickeln und sich im Dialog der Kulturen einbringen; gesellschaftliche
+Entwicklungen in Gegenwart und Geschichte wahrnehmen und vergleichen
+Arbeits- und Lernverhalten: effiziente Lern- und Arbeitsstrategien entwickeln sowie diese selbstständig und kooperativ anwenden und auswerten
+Umgang mit Informations- und Kommunikationstechnologien (IKT-Kompetenzen): IKT zur Informationsgewinnung und -vermittlung selbstständig und bewusst einsetzen (Recherchen,
+Textverarbeitung, Präsentationen); Onlinehilfen wie Wörterbücher und Lernprogramme für selbstständiges Lernen nutzen; webbasierte Plattformen zur Kommunikation und Publikation
+im persönlichen und fachlichen Bereich verwenden
+
+Seite 153
+
+Lehrplan
+Informatikmittelschule 2015
+
+4. Lerngebiete und fachliche Kompetenzen
+
+Sem.
+
+Richtwerte
+Lektionen
+
+Lerngebiete und
+Teilgebiete
+
+Fachliche Kompetenzen
+
+1
+
+25
+
+1. Rezeption
+
+Die Lernenden können:
+
+1
+
+11
+
+1.1. Hörverstehen und Seh-/
+Hörverstehen
+
+
+
+
+
+in überblickbaren Sachinformationen über alltags- oder
+berufsbezogene Themen die Hauptaussagen und
+Einzelinformationen erkennen (z.B. technische
+Anleitungen zur Bedienung von Geräten verstehen
+oder die Hauptpunkte von Radionachrichten erfassen)
+Reden oder Gespräche vorwiegend aus dem eigenen
+Fachgebiet verstehen, wenn deutlich und in der
+Standardsprache gesprochen wird
+
+Unterrichtsinhalte /
+Konkretisierungen
+
+IDAF / Hinweise /
+Empfehlungen
+
+
+
+
+Anweisungen der Lehrperson
+Dialoge im Lehrbuch, kurze und
+einfache Audiodateien
+verstehen (z.B. Dialog zur
+Begrüssung, sich vorstellen, den
+Tagesablauf einer Person,
+Zahlen, Bestellung im
+Restaurant), Freizeitaktivitäten
+und Interessen, Lieder als
+Hörverstehen
+Ausfüllen eines einfachen
+Formulars aufgrund auditiv
+erfasster Informationen auf
+einfachem Niveau (Namen,
+Alter, Wohnort etc); Vorstellen
+einer Familie anhand eines
+Stammbaums
+
+
+
+
+Konzentrationsfähigkeit
+Strategien erarbeiten für
+das Hörverstehen
+
+Lehrbuchtexte, Texte aus dem
+Alltag (z.B. eine E-mail,
+Bestätigung oder Absage einer
+Einladung, Tagesablauf,
+Reiseberichte. Speisekarten,
+Fahrpläne, Mitteilungen und
+Wetterbericht)
+Alltagssituationen, Lieder,
+filastrocche, poesie di festività
+
+
+
+Lesetechniken (diagonales
+Lesen, aus dem Kontext
+den Inhalt eines Textes
+erkennen)
+Schlüsselbegriffe finden
+
+
+
+14
+
+1
+
+1.2. Leseverstehen
+
+
+
+vertraute Texte nach gewünschten Informationen
+durchsuchen, um eine bestimmte Aufgabe zu lösen
+
+
+
+
+
+Seite 154
+
+Lehrplan
+Informatikmittelschule 2015
+1
+
+15
+
+2. Mündliche Produktion und
+Interaktion
+
+Die Lernenden können:
+
+7
+
+2.1. Mündliche Produktion
+
+
+
+
+1
+
+
+
+6
+
+2.2. Mündliche Interaktion
+
+
+
+
+
+
+1
+
+
+
+
+2
+1
+
+2.3.Sprachmittlung/Mediation
+(Begriff gemäss GER):
+mündlich aus der
+eigenen oder der
+Zielsprache
+
+
+
+eine gut verständliche Aussprache pflegen und die
+wichtigsten phonetischen Regeln richtig anwenden
+mit dem zur Verfügung stehenden Wortschatz in
+Alltagssituationen leicht zögernd oder mithilfe von
+Umschreibungen zurechtkommen
+Themen aus ihren Interessen- bzw. beruflichen
+Spezialgebieten zusammenhängend präsentieren und
+Nachfragen beantworten
+
+
+
+ein breites Spektrum einfacher sprachlicher Mittel
+(Wortschatz, Redewendungen, Strukturen) so flexibel
+und korrekt einsetzen, dass sich die Lernenden ohne
+allzu störende Pausen der Situation und dem
+Gegenüber angepasst ausdrücken
+an Gesprächen und beruflichen Besprechungen über
+vertraute Themen teilnehmen, persönliche Meinungen
+ausdrücken und Informationen austauschen
+zielorientiert kooperieren, an
+Dienstleistungsgesprächen (Begriff gemäss GER)
+teilnehmen und dabei die eigene Meinung und
+Reaktion begründen und erklären
+Interviews führen, indem sie detailliertere
+Informationen einholen und Aussagen
+zusammenfassen
+auch weniger routinemässige Situationen mündlich
+bewältigen (z.B. erklären, wenn etwas problematisch
+ist, oder sich beschweren)
+
+
+
+
+wichtige Aussagen zu Themen von persönlichem oder
+aktuellem Interesse (z.B. den Wetterbericht oder
+technische Anweisungen) anderen Personen, je nach
+Situation, in der eigenen oder der Zielsprache mit
+einfachen Formulierungen oder mithilfe von
+Umschreibungen, erklärend weitergeben
+
+
+
+
+
+
+
+
+
+Schulbuchtexte aus dem Alltag
+in Dialog umsetzen
+Sie übernehmen eine
+bestimmte Rolle für einen
+kurzen Dialog, z. B. sich
+vorstellen, Reservation,
+Bestellung, nach dem Weg oder
+Fahrplan fragen
+Lieder und Texte zur Pflege der
+Aussprache
+
+
+
+Lehrbuchtexte
+vereinfachte Texte aus dem
+Alltag in kurze Dialoge
+umsetzen
+Rollenspiele, Simulationen von
+Alltagssituationen
+
+
+
+
+
+
+
+Aussprache anhand von
+online Videos bzw.
+Plattformen üben und auf
+autonome Weise
+verbessern
+Lieder zusammen singen
+und Gedichte lernen, um
+die Aussprache sowie die
+Satzmelodie zu üben
+einfache Satzstrukturen
+für den Small-Talk
+einführen (z.B. anhand von
+Videos)
+in kleinen Gruppen (oder
+Partnerarbeit) kleine
+Rollenspiele erstellen und
+präsentieren
+
+Einfache Audio- oder Textdatei
+hören/lesen und den Inhalt
+weitergeben
+
+Seite 155
+
+Lehrplan
+Informatikmittelschule 2015
+1
+
+10
+
+3. Schriftliche Produktion
+und Interaktion
+
+Die Lernenden können:
+
+7
+
+3.1. Schriftliche Produktion
+
+
+
+
+
+1
+
+
+
+
+
+einfache Karten (Ferien) und Emails
+kurze Beschreibungen
+(Bildergeschichten)
+kurze Texte in der Gegenwart
+und in der Vergangenheit
+schreiben (z.B.
+Kindheitserinnerungen, Ferien)
+Konjugationsübungen der
+einfachen Verben
+Basis-Übungen zur Grammatik
+
+in Briefen und Mitteilungen einfache Informationen
+von unmittelbarer Bedeutung austauschen
+Notizen mit einfachen Informationen schreiben
+
+
+
+Kurzbriefwechsel (E-Mail, SMS)
+
+
+
+Online Blogs recherchieren
+und kurze Texte schreiben
+
+die wichtigsten Inhalte vertrauter mündlicher und
+schriftlicher Texte, je nach Situation, in der
+gemeinsamen oder in der eigenen Sprache mit
+einfachen Formulierungen oder mithilfe eines
+Wörterbuches für andere Personen notieren
+
+
+
+
+
+
+Lehrbuchwortschatz. Begriffe
+aus der Unterrichtssprache
+vereinfachte Texte aus dem
+Alltag
+vielfältige Übungen zum BasisWortschatz
+Wortfeldübungen
+Synonyme und Antonyme
+
+
+
+
+Fehleranalyse bei Korrekturen
+Selbstevaluation in Lehrmitteln
+
+
+
+Vergleich mit anderen
+Sprachen (Französisch,
+Spanisch)
+online Übungen für den
+Spracherwerb mit
+Korrekturmöglichkeiten,
+z.B.(Vokabellernen,
+Konjugationsdrill usw.)
+
+die Regeln der Rechtschreibung, Grammatik und
+Textgestaltung so anwenden, dass die Texte
+verständlich sind
+zu vertrauten Themen einfache, zusammenhängende
+Texte verfassen
+kurze Berichte in einem üblichen Standardformat
+schreiben, um Sachinformationen weiterzugeben und
+Handlungen zu begründen
+
+
+
+
+
+
+
+1
+
+3.2. Schriftliche Interaktion
+
+
+
+1
+
+2
+
+Sprachmittlung/Mediati
+on (Begriff gemäss
+GER): schriftlich aus der
+eigenen oder der
+Zielsprache
+
+1
+
+1
+
+
+
+3.3.
+
+3
+
+4. Sprachreflexion und
+Strategien
+
+Die Lernenden können:
+
+1
+
+4.1. Selbstevaluation
+
+
+
+
+1
+
+
+Sprachenlernen mittels Checklisten und Einträgen im
+Dossier in ihrem Sprachenportfolio evaluieren
+mit Hilfe des Sprachenportfolios und mit
+Unterstützung der Lehrperson Ziele zu ihren
+sprachlichen Kompetenzen formulieren und
+Lernschritte planen
+über das Erlernen von verschiedenen Sprachen
+nachdenken
+
+
+
+
+
+
+
+
+
+Verschiedene
+Sprachebenen erkennen
+(formell, informell)
+Textgestaltungskompetenz
+sprachlich einfaches
+Interview-Video studieren
+und eines selber schriftlich
+erstellen
+
+Seite 156
+
+Lehrplan
+Informatikmittelschule 2015
+1
+
+4.2. Rezeptionsstrategien
+
+
+
+
+1
+
+
+1
+
+4.3. Produktionsstrategien
+
+
+
+
+1
+
+eine Vielfalt von Verstehensstrategien einsetzen (z.B.
+beim Hören und Lesen Schlüsselwörter erkennen oder
+Wörter aus dem Kontext erschliessen)
+Lesestrategien wie überfliegendes Lesen, selektives
+Lesen, Querlesen, Vermutungen über den weiteren
+Textverlauf oder intelligentes Raten gezielt einsetzen
+Wörterbücher und elektronische Medien als Lernhilfen
+adäquat anwenden
+
+
+
+mit dem vorhandenen Sprachmaterial kreativ
+umgehen, um neue Ausdrucksweisen zu erschliessen
+den Schreibprozess planen (d.h. mit
+Textproduktionsstrategien wie Brainstorming,
+Gliederung der Ideen, Entwerfen und Überarbeiten
+umgehen)
+
+
+
+
+
+
+2
+
+1
+
+1
+
+5. Soziokulturelle Merkmale
+
+Die Lernenden können:
+
+5.1. Soziokulturelle
+Unterschiede und
+Höflichkeitskonventione
+n
+
+
+
+
+
+die wichtigsten soziokulturellen Unterschiede (Sitten,
+Denkweisen, Verhalten) zwischen der fremden und der
+eigenen Sprachgemeinschaft erkennen und
+angemessen handeln
+die wichtigsten Höflichkeitskonventionen anwenden
+(z.B. die formalen Anredeformen, korrekte Dankesund Grussformeln)
+
+
+
+
+
+
+
+
+1
+
+Bei Audiodateien auf
+Schlüsselbegriffe achten
+Lesestrategien anwenden
+Umgang mit dem Wörterbuch
+
+
+
+
+
+
+Die ECHO-Strategie
+anwenden anhand der
+Hörverständnisse
+Textinhalt aus dem Kontext
+herauslesen
+einen Text anhand der
+Hilfsmittel (Wörterbuh
+online/Papierformat)
+verstehen
+
+Ableiten von Wörtern
+(Wortfeld)
+Brainstorming zu einem Thema
+erstellen für eine einfache
+kleine Berichterstattung zum
+Thema (Diskussionen in kleinen
+Gruppen)
+Strukturieren eines Textes
+
+
+
+Bedeutung der nonverbalen Elemente der
+Kommunikation verstehen
+und umsetzen
+
+Didaktisch aufbereite kurze
+News
+Kurze Videosequenzen
+Sprichwörter
+Begrüssung im italienischsprechendem Raum; Mimik und
+Gestik
+
+
+
+
+Umgangsformen
+Aufgeschlossenheit und
+Neugier gegenüber einer
+anderen Kultur
+
+5
+
+6. Kultur und interkulturelle
+Verständigung
+
+Die Lernenden können:
+
+1
+
+6.1. Persönliches und
+berufliches Umfeld
+
+
+
+Erfahrungen aus ihrem gewohnten Umfeld mit
+Berichten über ähnliche Ereignisse oder Situationen
+aus fremden Kulturen vergleichen
+
+
+
+
+
+einfache Texte
+Dialoge
+Alltagssituationen szenisch
+darstellen
+
+
+
+
+Dankes-und Grussformel
+Rollenspiele: die
+kulinarische Tradition
+Italiens/des Tessins
+
+2
+
+6.2. Zeitgeschehen und
+Medien
+
+
+
+Merkmale der Berichterstattung über Fragen des
+Zeitgeschehens in den Medien der Zielsprache erfassen
+und mit der Wahrnehmung der Sachverhalte in der
+eigenen Kultur vergleichen
+die Medienlandschaft in der Zielsprache in ihren
+Grundzügen verstehen
+
+
+
+
+
+
+einfache Zeitungsausschnitte
+Lieder
+Fumetti
+Veranstaltungskalender
+verstehen und kommentieren
+
+
+
+Informations- und
+Kommunikationstechnolog
+ien
+Videosequenzen
+(Werbespots verstehen
+und analysieren)
+
+1
+
+1
+
+
+
+
+Seite 157
+
+Lehrplan
+Informatikmittelschule 2015
+1
+
+6.5. Wissenschaft, Umwelt
+und Kultur
+
+
+
+Analogien und Unterschiede in der
+Medienberichterstattung zu Fragen von Wissenschaft,
+Umwelt und Kultur erkennen
+
+
+
+
+
+Zeitungsartikel
+Dokumentationen
+Feste und Bräuche
+kennenlernen und vergleichen
+
+
+
+Tagesschau (Podcast)
+
+1
+
+6.6. Literatur und andere
+Künste
+
+
+
+kürzere literarische Texte, Comics und Lieder lesen und
+beschreiben sowie persönliche Reaktionen darauf
+formulieren
+Beispiele aus bildender Kunst und Film nach Anleitung
+beschreiben sowie Beobachtungen und Eindrücke dazu
+formulieren
+Werke im gesellschaftlichen und geschichtlichen
+Umfeld einordnen
+
+
+
+
+
+
+Comics
+Vignetten
+Lieder
+literarische Zitate
+
+
+
+Wichtigkeit der Ironie in
+der italienischsprachigen
+Kulturtradition
+kurze Videosequenzen mit
+einfachem sprachlichem
+Inhalt (Werbung,
+Trickfilme)
+
+1
+
+1
+
+
+
+
+
+
+
+Seite 158
+
+Lehrplan
+Informatikmittelschule 2015
+
+Sem.
+
+Richtwerte
+Lektionen
+
+Lerngebiete und
+Teilgebiete
+
+Fachliche Kompetenzen
+
+2
+
+15
+
+1. Rezeption
+
+Die Lernenden können:
+
+2
+
+8
+
+1.1. Hörverstehen und Seh-/
+Hörverstehen
+
+
+
+
+
+7
+
+1.2. Leseverstehen
+
+in überblickbaren Sachinformationen über alltagsoder berufsbezogene Themen die Hauptaussagen und
+Einzelinformationen erkennen (z.B. technische
+Anleitungen zur Bedienung von Geräten verstehen
+oder die Hauptpunkte von Radionachrichten erfassen)
+Reden oder Gespräche vorwiegend aus dem eigenen
+Fachgebiet verstehen, wenn deutlich und in der
+Standardsprache gesprochen wird
+
+vertraute Texte nach gewünschten Informationen
+durchsuchen, um eine bestimmte Aufgabe zu lösen
+
+Unterrichtsinhalte /
+Konkretisierungen
+
+IDAF / Hinweise /
+Empfehlungen
+
+
+
+
+Anweisungen der Lehrperson,
+Dialoge im Lehrbuch, einfache
+Audiodateien verstehen (z.B.
+Dialog verstehen, Beschreibung
+einer Person, den Tages- und
+Wochenplan, die Uhrzeit
+verstehen, eine
+Reiseinformation: Namen,
+Reiseziel, Preis des Billets,
+Unterkunft)
+
+
+
+Lieder als
+Hörverstehensübung
+
+
+
+Lehrbuchtexte, Texte aus dem
+Alltag (z.B. eine E-mail,
+Wochenplan, Ferien, die eigene
+Lebensgeschichte, die
+Arbeitswelt), Alltagssituationen
+
+
+
+
+Lesestrategien entwickeln
+längere Texte lesen und
+verstehen; z.B.
+vereinfachter
+Zeitungsartikel mit Fragen
+und Übungen zum
+Vokabular
+Liedertexte verstehen
+(wörtlich) und erste
+Interpretationsstrategie
+entwickeln
+
+2
+
+
+Seite 159
+
+Lehrplan
+Informatikmittelschule 2015
+2
+
+12
+
+2. Mündliche Produktion und
+Interaktion
+
+Die Lernenden können:
+
+7
+
+2.1. Mündliche Produktion
+
+
+
+
+
+2
+
+eine gut verständliche Aussprache pflegen und die
+wichtigsten phonetischen Regeln richtig anwenden
+mit dem zur Verfügung stehenden Wortschatz in
+Alltagssituationen leicht zögernd oder mithilfe von
+Umschreibungen zurechtkommen
+Themen aus ihren Interessen- bzw. beruflichen
+Spezialgebieten zusammenhängend präsentieren und
+Nachfragen beantworten
+
+
+
+
+Schulbuchtexte aus dem Alltag
+in Dialog umsetzen
+Sie übernehmen eine
+bestimmte Rolle für einen
+kurzen Dialog, z. B. sich
+vorstellen, Reservation,
+Bestellung, nach dem Weg oder
+Fahrplan fragen
+
+
+
+
+4
+
+2.2. Mündliche Interaktion
+
+
+
+
+
+
+2
+
+
+
+
+1
+
+Sprachmittlung/Mediati
+on (Begriff gemäss
+GER): mündlich aus der
+eigenen oder der
+Zielsprache
+
+2
+
+2
+
+
+
+2.3.
+
+12
+
+3. Schriftliche Produktion
+und Interaktion
+
+ein breites Spektrum einfacher sprachlicher Mittel
+(Wortschatz, Redewendungen, Strukturen) so flexibel
+und korrekt einsetzen, dass sich die Lernenden ohne
+allzu störende Pausen der Situation und dem
+Gegenüber angepasst ausdrücken
+an Gesprächen und beruflichen Besprechungen über
+vertraute Themen teilnehmen, persönliche Meinungen
+ausdrücken und Informationen austauschen
+zielorientiert kooperieren, an
+Dienstleistungsgesprächen (Begriff gemäss GER)
+teilnehmen und dabei die eigene Meinung und
+Reaktion begründen und erklären
+Interviews führen, indem sie detailliertere
+Informationen einholen und Aussagen
+zusammenfassen
+auch weniger routinemässige Situationen mündlich
+bewältigen (z.B. erklären, wenn etwas problematisch
+ist, oder sich beschweren)
+
+
+
+
+wichtige Aussagen zu Themen von persönlichem oder
+aktuellem Interesse (z.B. den Wetterbericht oder
+technische Anweisungen) anderen Personen, je nach
+Situation, in der eigenen oder der Zielsprache mit
+einfachen Formulierungen oder mithilfe von
+Umschreibungen, erklärend weitergeben
+
+
+
+
+
+Lehrbuchtexte
+Texte aus dem Alltag in Dialog
+umsetzen
+Rollenspiele, Simulationen von
+Alltagssituationen
+
+
+
+
+
+
+Einfache Audio- oder Textdatei
+hören/lesen und den Inhalt
+weitergeben
+
+
+
+
+Sie übernehmen eine
+bestimmte Rolle für einen
+einfachen Dialog, z. B. sich
+und die Familie vorstellen,
+über sich und die Kindheit
+sprechen, Reservation,
+Bestellung, nach dem Weg
+oder Fahrplan fragen,
+über die Ferien sprechen
+Lieder und Texte zur
+Pflege der Aussprache
+einfache Satzstrukturen
+für den Small-Talk
+einführen (z.B. anhand
+von Videos)
+in Partnerarbeit
+komplexere Rollenspiele
+erstellen und präsentieren
+einfache vorgegebene
+Satzstrukturen aneignen,
+um die eigene Meinung zu
+äussern
+
+Informationen mündlich
+weitergeben
+zu einer Aussage Stellung
+nehmen
+
+Die Lernenden können:
+
+Seite 160
+
+Lehrplan
+Informatikmittelschule 2015
+7
+
+3.1. Schriftliche Produktion
+
+
+
+
+2
+
+
+
+die Regeln der Rechtschreibung, Grammatik und
+Textgestaltung so anwenden, dass die Texte
+verständlich sind
+zu vertrauten Themen einfache, zusammenhängende
+Texte verfassen
+kurze Berichte in einem üblichen Standardformat
+schreiben, um Sachinformationen weiterzugeben und
+Handlungen zu begründen
+
+
+
+
+
+
+
+3
+
+3.2. Schriftliche Interaktion
+
+
+
+2
+
+
+2
+
+
+
+Chatkorrespondenz,
+Emailwechsel
+
+die wichtigsten Inhalte vertrauter mündlicher und
+schriftlicher Texte, je nach Situation, in der
+gemeinsamen oder in der eigenen Sprache mit
+einfachen Formulierungen oder mithilfe eines
+Wörterbuches für andere Personen notieren
+
+
+
+Lehrbuchwortschatz. Begriffe
+aus der Unterrichtssprache
+Texte aus dem Alltag
+
+
+
+vielfältige Übungen zum
+Wortschatz: Lückentexte,
+Wortfeldübungen,
+Synonyme und Antonyme
+kleine Übersetzungen
+
+4. Sprachreflexion und
+Strategien
+
+Die Lernenden können:
+
+1
+
+4.1. Selbstevaluation
+
+
+
+2
+
+1
+
+2
+
+erste Briefe schreiben
+
+3
+
+
+
+4.2. Rezeptionsstrategien
+
+
+
+
+
+
+
+
+Zusammenfassungen zu
+einfachen Texten
+schreiben
+kurze Beschreibungen
+(Bildergeschichten)
+
+
+
+
+
+
+2
+
+
+
+in Briefen und Mitteilungen einfache Informationen
+von unmittelbarer Bedeutung austauschen
+Notizen mit einfachen Informationen schreiben
+
+3.3.Sprachmittlung/Mediation
+(Begriff gemäss GER):
+schriftlich aus der
+eigenen oder der
+Zielsprache
+
+2
+
+Kurzbriefe
+kurze Texte in der Gegenwart
+und in der Vergangenheit
+schreiben
+(Wochenendaktivitäten,
+Hobbys)
+Konjugationsübungen der
+einfachen und irregulären
+Verbgruppen
+Übungen zur Basis-Grammatik
+
+
+
+
+
+Sprachenlernen mittels Checklisten und Einträgen im
+Dossier in ihrem Sprachenportfolio evaluieren
+mit Hilfe des Sprachenportfolios und mit
+Unterstützung der Lehrperson Ziele zu ihren
+sprachlichen Kompetenzen formulieren und
+Lernschritte planen
+über das Erlernen von verschiedenen Sprachen
+nachdenken
+
+
+
+
+eine Vielfalt von Verstehensstrategien einsetzen (z.B.
+beim Hören und Lesen Schlüsselwörter erkennen oder
+Wörter aus dem Kontext erschliessen)
+Lesestrategien wie überfliegendes Lesen, selektives
+Lesen, Querlesen, Vermutungen über den weiteren
+Textverlauf oder intelligentes Raten gezielt einsetzen
+Wörterbücher und elektronische Medien als Lernhilfen
+adäquat anwenden
+
+
+
+Fehleranalyse bei Korrekturen
+Selbstevaluation in Lehrmitteln
+
+
+
+
+
+
+
+Bei Audiodateien auf
+Schlüsselbegriffe achten
+Lesestrategien anwenden
+Umgang mit dem Wörterbuch
+
+
+
+
+
+Vergleich mit anderen
+Sprachen (Französisch,
+Spanisch)
+online-Übungen für den
+Spracherwerb mit
+Korrekturmöglichkeiten,
+z.B.(Vokabellernen,
+Konjugationsdrill usw.)
+Die ECHO-Strategie
+anwenden anhand der
+Hörverständnisse
+Textinhalt aus dem Kontext
+herauslesen
+
+Seite 161
+
+Lehrplan
+Informatikmittelschule 2015
+1
+
+4.3. Produktionsstrategien
+
+
+
+2
+
+2
+
+
+
+1
+
+5. Soziokulturelle Merkmale
+
+Die Lernenden können:
+
+1
+
+5.1. Soziokulturelle
+Unterschiede und
+Höflichkeitskonventione
+n
+
+
+
+2
+
+
+
+2
+
+die wichtigsten soziokulturellen Unterschiede (Sitten,
+Denkweisen, Verhalten) zwischen der fremden und der
+eigenen Sprachgemeinschaft erkennen und
+angemessen handeln
+die wichtigsten Höflichkeitskonventionen anwenden
+(z.B. die formalen Anredeformen, korrekte Dankesund Grussformeln)
+
+8
+
+6. Kultur und interkulturelle
+Verständigung
+
+Die Lernenden können:
+
+1
+
+6.2. Zeitgeschehen und
+Medien
+
+
+
+
+2
+
+1
+2
+
+mit dem vorhandenen Sprachmaterial kreativ
+umgehen, um neue Ausdrucksweisen zu erschliessen
+den Schreibprozess planen (d.h. mit
+Textproduktionsstrategien wie Brainstorming,
+Gliederung der Ideen, Entwerfen und Überarbeiten
+umgehen)
+
+6.5. Wissenschaft, Umwelt
+und Kultur
+
+
+
+
+
+
+
+Ableiten von Wörtern (Wortfeld)
+Brainstorming
+Strukturieren eines Textes
+
+
+
+Bedeutung der nonverbalen Elemente der
+Kommunikation verstehen
+und umsetzen
+
+
+
+Didaktisch aufbereite kurze
+News und Sachtexte
+Kurze Videosequenzen
+
+
+
+Jugendsprache, SMSSprache: Bedeutung und
+Gebrauch verstehen und
+reflektieren
+Sozialkompetenzen
+reflektieren
+
+
+
+
+
+Merkmale der Berichterstattung über Fragen des
+Zeitgeschehens in den Medien der Zielsprache
+erfassen und mit der Wahrnehmung der Sachverhalte
+in der eigenen Kultur vergleichen
+die Medienlandschaft in der Zielsprache in ihren
+Grundzügen verstehen
+
+
+
+
+
+
+
+einfache Zeitungsausschnitte
+Lieder
+Videosequenzen/Kurzdokus
+Fumetti
+Das italienische Schulsystem in
+Grundzügen
+
+
+
+Analogien und Unterschiede in der
+Medienberichterstattung zu Fragen von Wissenschaft,
+Umwelt und Kultur erkennen
+
+
+
+
+
+Zeitungsartikel
+Tagesschau
+Dokumentationen
+
+
+
+
+
+Informations- und
+Kommunikationstechnolo
+gien
+Videosequenzen einfacher
+Dokumente zu versch.
+Themen (z.B: Mafia (zur
+Literatur), wichtige
+aktuelle Ereignisse
+vereinfacht vermitteln
+anhand von
+Zeitungsartikeln oder
+Videosequenzen)
+Kulturelle Unterschiede
+erkennen und sich
+darüber äussern anhand
+von Podcasts, Texte oder
+Bilder
+
+Seite 162
+
+Lehrplan
+Informatikmittelschule 2015
+6
+
+2
+
+6.6. Literatur und andere
+Künste
+
+
+
+
+
+kürzere literarische Texte, Comics und Lieder lesen und
+beschreiben sowie persönliche Reaktionen darauf
+formulieren
+Beispiele aus bildender Kunst und Film nach Anleitung
+beschreiben sowie Beobachtungen und Eindrücke dazu
+formulieren
+Werke im gesellschaftlichen und geschichtlichen
+Umfeld einordnen
+
+
+
+
+
+Erste literarische Texte (z.B.
+Mafia, amore e polizia, ALMA
+Ed.), mit Einführung des entspr.
+Basisvokabulars
+Didaktisch aufbereitete
+Belletristik
+
+Seite 163
+
+Lehrplan
+Informatikmittelschule 2015
+
+Sem.
+
+Richtwerte
+Lektionen
+
+Lerngebiete und
+Teilgebiete
+
+Fachliche Kompetenzen
+
+3
+
+16
+
+1. Rezeption
+
+Die Lernenden können:
+
+3
+
+8
+
+1.1. Hörverstehen und Seh-/
+Hörverstehen
+
+
+
+
+
+8
+
+1.2. Leseverstehen
+
+
+
+Unterrichtsinhalte /
+Konkretisierungen
+
+IDAF / Hinweise /
+Empfehlungen
+
+in überblickbaren Sachinformationen über alltags- oder
+berufsbezogene Themen die Hauptaussagen und
+Einzelinformationen erkennen (z.B. technische
+Anleitungen zur Bedienung von Geräten verstehen oder
+die Hauptpunkte von Radionachrichten erfassen)
+Reden oder Gespräche vorwiegend aus dem eigenen
+Fachgebiet verstehen, wenn deutlich und in der
+Standardsprache gesprochen wird
+
+
+
+Komplexere Unterrichtssprache,
+Tondokumente, Video
+verschiedenen
+Schwierigkeitsgrades mit Fragen
+zum Hörverständnis
+Liedtexte mit Analyse
+
+
+
+vertraute Texte nach gewünschten Informationen
+durchsuchen, um eine bestimmte Aufgabe zu lösen
+
+
+
+Vereinfachte Literatur oder
+didaktisch bearbeitete
+Zeitungen und Zeitschriften,
+Gedichte, Lieder
+
+
+
+
+szenische Darstellungen
+Dialoge nach Rollenvorgaben
+gestalten z. B: Reise buchen,
+Verkauf und
+Einkaufssituationen, eigene
+Mini-Autobiographie darstellen
+
+
+
+
+
+3
+
+3
+
+15
+
+2. Mündliche Produktion
+und Interaktion
+
+Die Lernenden können:
+
+8
+
+2.1. Mündliche Produktion
+
+
+
+
+3
+
+
+eine gut verständliche Aussprache pflegen und die
+wichtigsten phonetischen Regeln richtig anwenden
+mit dem zur Verfügung stehenden Wortschatz in
+Alltagssituationen leicht zögernd oder mithilfe von
+Umschreibungen zurechtkommen
+Themen aus ihren Interessen- bzw. beruflichen
+Spezialgebieten zusammenhängend präsentieren und
+Nachfragen beantworten
+
+
+
+
+
+
+
+
+
+
+Lieder als
+Hörverstehensübung
+Bewusstsein für
+verschiedene Textsorten
+und verschiedener Typen
+von Hörverständnis
+entwickeln
+Lesestrategien entwickeln
+längere Texte lesen und
+verstehen
+Liedertexte verstehen und
+Interpretationsstrategie
+vertiefen
+
+Kurzvorträge zu
+verschiedenen Themen mit
+Internetrecherche (z.B.
+versch. Regionen)
+Diskussionen zu aktuellen
+Themen
+
+Seite 164
+
+Lehrplan
+Informatikmittelschule 2015
+5
+
+2.2. Mündliche Interaktion
+
+
+
+
+
+
+3
+
+
+
+
+2
+
+Sprachmittlung/Mediat
+ion (Begriff gemäss
+GER): mündlich aus der
+eigenen oder der
+Zielsprache
+
+3
+
+3
+
+
+
+2.3.
+
+ein breites Spektrum einfacher sprachlicher Mittel
+(Wortschatz, Redewendungen, Strukturen) so flexibel
+und korrekt einsetzen, dass sich die Lernenden ohne
+allzu störende Pausen der Situation und dem
+Gegenüber angepasst ausdrücken
+an Gesprächen und beruflichen Besprechungen über
+vertraute Themen teilnehmen, persönliche Meinungen
+ausdrücken und Informationen austauschen
+zielorientiert kooperieren, an
+Dienstleistungsgesprächen (Begriff gemäss GER)
+teilnehmen und dabei die eigene Meinung und
+Reaktion begründen und erklären
+Interviews führen, indem sie detailliertere
+Informationen einholen und Aussagen
+zusammenfassen
+auch weniger routinemässige Situationen mündlich
+bewältigen (z.B. erklären, wenn etwas problematisch
+ist, oder sich beschweren)
+
+
+
+Diskussionen zu aktuellen
+Themen
+Dialoge nach Rollenvorgaben
+gestalten z. B: Reise buchen,
+Verkauf und
+Einkaufssituationen, eigene
+Mini-Autobiographie darstellen
+Präsentation mit
+anschliessendem Peerfeedback
+
+
+
+wichtige Aussagen zu Themen von persönlichem oder
+aktuellem Interesse (z.B. den Wetterbericht oder
+technische Anweisungen) anderen Personen, je nach
+Situation, in der eigenen oder der Zielsprache mit
+einfachen Formulierungen oder mithilfe von
+Umschreibungen, erklärend weitergeben
+
+
+
+
+Kurzzusammenfassungen
+einfache Übersetzungen
+
+Selbstvertrauen in Bezug auf
+die eigene Kreativität und den
+Umgang mit Fragestellungen
+
+die Regeln der Rechtschreibung, Grammatik und
+Textgestaltung so anwenden, dass die Texte
+verständlich sind
+zu vertrauten Themen einfache, zusammenhängende
+Texte verfassen
+kurze Berichte in einem üblichen Standardformat
+schreiben, um Sachinformationen weiterzugeben und
+Handlungen zu begründen
+
+
+
+
+Zusammenfassungen
+längere Berichte und
+Beschreibungen erfassen
+Verschiedene komplexere
+Grammatikübungen
+
+
+
+in Briefen und Mitteilungen einfache Informationen
+von unmittelbarer Bedeutung austauschen
+Notizen mit einfachen Informationen schreiben
+
+
+
+11
+
+3. Schriftliche Produktion
+und Interaktion
+
+Die Lernenden können:
+
+6
+
+3.1. Schriftliche Produktion
+
+
+
+
+3
+
+
+
+4
+
+3.2. Schriftliche Interaktion
+
+
+
+3
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Vertreten der eigenen
+Meinung
+Teamfähigkeit
+Theaterstücke/Drehbücher
+auszugsweise szenisch
+umsetzen
+
+Texte im Zusammenhang
+mit der Lektüre schreiben
+Die Ausdrucksformen für
+einen argumentativen Text
+entwickeln
+kurze Texte schreiben
+(Meinung zu einem
+Thema, fiktionaler Text
+usw.)
+
+Bewerbungsbriefe mit Zu/Absage
+
+Seite 165
+
+Lehrplan
+Informatikmittelschule 2015
+1
+
+Sprachmittlung/Mediat
+ion (Begriff gemäss
+GER): schriftlich aus
+der eigenen oder der
+Zielsprache
+
+3
+
+3
+
+
+
+3.3.
+
+3
+
+4. Sprachreflexion und
+Strategien
+
+Die Lernenden können:
+
+1
+
+4.2. Rezeptionsstrategien
+
+
+
+
+3
+
+
+1
+
+4.3. Produktionsstrategien
+
+
+
+
+3
+
+1
+3
+
+die wichtigsten Inhalte vertrauter mündlicher und
+schriftlicher Texte, je nach Situation, in der
+gemeinsamen oder in der eigenen Sprache mit
+einfachen Formulierungen oder mithilfe eines
+Wörterbuches für andere Personen notieren
+
+4.4. Interaktionsstrategien
+
+
+
+
+
+
+
+
+
+Lehrbuchwortschatz. Begriffe
+aus der Unterrichtssprache
+vielfältige Übungen zum
+Wortschatz
+
+
+
+Bei Audiodateien auf
+Schlüsselbegriffe achten
+Lesestrategien anwenden
+Umgang mit dem Wörterbuch
+
+
+
+
+
+Texte aus dem Alltag in
+Zeitschriften/Zeitungen/Bl
+ogs recherchieren
+Erweiterung des
+Vokabulars anhand
+verschiedener Textsorten
+und Vokabularübungen
+
+eine Vielfalt von Verstehensstrategien einsetzen (z.B.
+beim Hören und Lesen Schlüsselwörter erkennen oder
+Wörter aus dem Kontext erschliessen)
+Lesestrategien wie überfliegendes Lesen, selektives
+Lesen, Querlesen, Vermutungen über den weiteren
+Textverlauf oder intelligentes Raten gezielt einsetzen
+Wörterbücher und elektronische Medien als Lernhilfen
+adäquat anwenden
+
+
+
+mit dem vorhandenen Sprachmaterial kreativ
+umgehen, um neue Ausdrucksweisen zu erschliessen
+den Schreibprozess planen (d.h. mit
+Textproduktionsstrategien wie Brainstorming,
+Gliederung der Ideen, Entwerfen und Überarbeiten
+umgehen)
+
+
+
+
+
+Ableiten von Wörtern (Wortfeld)
+Brainstorming
+Strukturieren eines Textes
+
+
+
+Vergleich mit anderen
+Sprachen (Französisch,
+Spanisch)
+
+einfache Gespräche über vertraute oder persönlich
+interessierende Themen führen
+Teile von Gesagtem wiederholen
+andere bitten, das Gesagte zu erklären
+paralinguistische Strategien wie Mimik, Gestik und
+Körpersprache bewusst anwenden
+
+
+
+Diskussionen in kleinen Gruppen
+
+
+
+Bedeutung der nonverbalen Elemente der
+Kommunikation verstehen
+und umsetzen
+Fähigkeit zum
+Perspektivenwechsel
+
+
+
+
+
+
+
+
+
+Die ECHO-Strategie
+anwenden anhand der
+Hörverständnisse
+Textinhalt aus dem
+Kontext herauslesen
+Selbstevaluation anhand
+der Online-Prüfungen
+PLIDA/CELI ecc.
+
+Seite 166
+
+Lehrplan
+Informatikmittelschule 2015
+3
+
+3
+
+5. Soziokulturelle Merkmale
+
+Die Lernenden können:
+
+
+
+3
+
+5.1. Soziokulturelle
+Unterschiede und
+Höflichkeitskonvention
+en
+
+
+
+
+
+
+
+3
+
+3
+
+
+
+12
+
+6. Kultur und interkulturelle
+Verständigung
+
+Die Lernenden können:
+
+3
+
+6.2. Zeitgeschehen und
+Medien
+
+
+
+3
+
+
+
+1
+
+6.3. Wirtschaft und
+Gesellschaft
+
+
+
+3
+
+
+Versch. komplexere Artikel
+Videosequenzen
+Gedichte
+
+
+
+
+
+Merkmale der Berichterstattung über Fragen des
+Zeitgeschehens in den Medien der Zielsprache erfassen
+und mit der Wahrnehmung der Sachverhalte in der
+eigenen Kultur vergleichen
+die Medienlandschaft in der Zielsprache in ihren
+Grundzügen verstehen
+
+
+
+
+
+Zeitungsausschnitte
+Lieder
+Videosequenzen
+
+
+
+
+aus dem eigenen Erfahrungsbereich vertraute
+Organisationsformen in Wirtschaft und Gesellschaft
+ansatzweise mit entsprechenden Erscheinungen im
+Bereich der Zielsprache vergleichen
+Aspekte der Schweiz als vielsprachiges Land mit
+unterschiedlichen kulturellen und wirtschaftlichen
+Eigenheiten in Grundzügen Aussenstehenden vorstellen
+
+
+
+Verschiedene wichtige
+Unternehmen Italiens/des
+Tessins kennenlernen
+
+
+
+
+
+1
+
+6.4. Staat und Recht
+
+
+
+die Grundzüge der staatlichen Organisation und des
+Rechtswesens der Schweiz mit ähnlichen
+Erscheinungen in Ländern der Zielsprache vergleichen
+
+
+
+Italiens Bildungssystem und
+Staatsform kennen
+
+2
+
+6.5. Wissenschaft, Umwelt
+und Kultur
+
+
+
+Analogien und Unterschiede in der
+Medienberichterstattung zu Fragen von Wissenschaft,
+Umwelt und Kultur erkennen
+
+
+
+
+
+Zeitungsartikel
+Tagesschau
+Dokumentarfilme
+
+3
+
+3
+
+die wichtigsten soziokulturellen Unterschiede (Sitten,
+Denkweisen, Verhalten) zwischen der fremden und der
+eigenen Sprachgemeinschaft erkennen und
+angemessen handeln
+die wichtigsten Höflichkeitskonventionen anwenden
+(z.B. die formalen Anredeformen, korrekte Dankes- und
+Grussformeln)
+
+
+
+
+Lebensweise in
+Italien/Tessin;
+Lebensphilosophie (z.B. ein
+Tag am Strand/See,
+Feiertage, usw.)
+Unterschiede sprachlich
+und kulturell festlegen
+anhand von Sprichwörter
+
+Geschichte (Faschismus)
+Geographie (Inselleben,
+Vulkanismus)
+Medienbildung, IKT
+Recherche von
+Medienbeiträgen zu
+aktuellen Themen
+Kommunikationsfähigkeit
+Arbeiten mit Statistiken
+kurze Stellenanzeigen
+lesen und verstehen
+
+Seite 167
+
+Lehrplan
+Informatikmittelschule 2015
+5
+
+6.6. Literatur und andere
+Künste
+
+
+
+
+3
+
+
+kürzere literarische Texte, Comics und Lieder lesen und
+beschreiben sowie persönliche Reaktionen darauf
+formulieren
+Beispiele aus bildender Kunst und Film nach Anleitung
+beschreiben sowie Beobachtungen und Eindrücke dazu
+formulieren
+Werke im gesellschaftlichen und geschichtlichen
+Umfeld einordnen
+
+
+
+
+
+Didaktisch aufbereite Lektüre
+von Kurzprosa, ersten Romanen
+etc. begleitet von Filmanalyse
+Einführung in die italienische
+Filmkunst und Entwicklung des
+italienischen Films
+Die italienische Musik:
+Geschichte, Bedeutung,
+Aktualität
+
+
+
+
+Methodenkompetenzen,
+Lesetechnik, Kreativität
+Selbstmotivation
+kurze und einfache
+Filmsequenzen anhand
+von didaktisch
+aufbereitetemTextausschn
+itt verstehen, analysieren
+und interpretieren
+
+Seite 168
+
+Lehrplan
+Informatikmittelschule 2015
+
+Sem.
+
+Richtwerte
+Lektionen
+
+Lerngebiete und
+Teilgebiete
+
+Fachliche Kompetenzen
+
+4
+
+12
+
+1. Rezeption
+
+Die Lernenden können:
+
+4
+
+5
+
+1.1. Hörverstehen und Seh-/
+Hörverstehen
+
+
+
+
+
+IDAF / Hinweise /
+Empfehlungen
+
+in überblickbaren Sachinformationen über alltags- oder
+berufsbezogene Themen die Hauptaussagen und
+Einzelinformationen erkennen (z.B. technische
+Anleitungen zur Bedienung von Geräten verstehen oder
+die Hauptpunkte von Radionachrichten erfassen)
+Reden oder Gespräche vorwiegend aus dem eigenen
+Fachgebiet verstehen, wenn deutlich und in der
+Standardsprache gesprochen wird
+
+
+
+
+
+vertraute Texte nach gewünschten Informationen
+durchsuchen, um eine bestimmte Aufgabe zu lösen
+
+
+
+Didaktisch aufbereitete
+Zeitungs- und
+Zeitschriftenbeiträge,
+Kurzgedichte, Liedtexte
+
+
+
+Fragen/Antworten,
+Konjugationsdrill,
+Erzählübungen,
+Satztransformationen
+Kurzpräsentationen, Vorträge
+Vorstellung von Liedern und
+italienischen Spezialitäten
+
+7
+
+1.2. Leseverstehen
+
+
+
+8
+
+2. Mündliche Produktion und
+Interaktion
+
+Die Lernenden können:
+
+2.1. Mündliche Produktion
+
+
+
+4
+
+4
+
+Unterrichtsinhalte /
+Konkretisierungen
+
+
+4
+
+
+eine gut verständliche Aussprache pflegen und die
+wichtigsten phonetischen Regeln richtig anwenden
+mit dem zur Verfügung stehenden Wortschatz in
+Alltagssituationen leicht zögernd oder mithilfe von
+Umschreibungen zurechtkommen
+Themen aus ihren Interessen- bzw. beruflichen
+Spezialgebieten zusammenhängend präsentieren und
+Nachfragen beantworten
+
+
+
+
+
+
+Komplexere Dokumente im
+Lehrmittel
+Originaldokumente wie
+Kurzfilme, Radio-und
+Fernsehclips
+
+Radio-und Fernsehclips
+online recherchieren,
+
+Seite 169
+
+Lehrplan
+Informatikmittelschule 2015
+2.2. Mündliche Interaktion
+
+
+
+
+
+
+4
+
+
+
+
+
+
+2.3.
+4
+
+Sprachmittlung/Mediat
+ion (Begriff gemäss
+GER): mündlich aus der
+eigenen oder der
+Zielsprache
+
+ein breites Spektrum einfacher sprachlicher Mittel
+(Wortschatz, Redewendungen, Strukturen) so flexibel
+und korrekt einsetzen, dass sich die Lernenden ohne
+allzu störende Pausen der Situation und dem
+Gegenüber angepasst ausdrücken
+an Gesprächen und beruflichen Besprechungen über
+vertraute Themen teilnehmen, persönliche Meinungen
+ausdrücken und Informationen austauschen
+zielorientiert kooperieren, an
+Dienstleistungsgesprächen (Begriff gemäss GER)
+teilnehmen und dabei die eigene Meinung und Reaktion
+begründen und erklären
+Interviews führen, indem sie detailliertere
+Informationen einholen und Aussagen zusammenfassen
+auch weniger routinemässige Situationen mündlich
+bewältigen (z.B. erklären, wenn etwas problematisch
+ist, oder sich beschweren)
+
+
+
+wichtige Aussagen zu Themen von persönlichem oder
+aktuellem Interesse (z.B. den Wetterbericht oder
+technische Anweisungen) anderen Personen, je nach
+Situation, in der eigenen oder der Zielsprache mit
+einfachen Formulierungen oder mithilfe von
+Umschreibungen, erklärend weitergeben
+
+
+
+
+
+
+
+
+
+Diskussionen zu aktuellen
+Themen
+Dialoge und Rollenspiele in
+Gruppen (Termine besprechen,
+geschäftliche Verabredungen)
+Simulation
+Bewerbungsgespräch
+Vermutungen über die
+persönliche und berufliche
+Zukunft anstellen (Horoskope,
+Pläne, Wünsche, etc.)
+
+
+
+IKA: Podcasts von
+Bewerbungsgesprächen /
+Peer-Feedback als Podcast
+auf Schulserver
+
+praxis- und
+grammatikorientierte
+Übersetzungen
+Zusammenfassungen und
+Vereinfachungen von
+Informationen
+
+
+
+Vergleich mit
+Muttersprache
+
+Seite 170
+
+Lehrplan
+Informatikmittelschule 2015
+4
+
+8
+
+3. Schriftliche Produktion
+und Interaktion
+
+Die Lernenden können:
+
+3.1. Schriftliche Produktion
+
+
+
+
+
+die Regeln der Rechtschreibung, Grammatik und
+Textgestaltung so anwenden, dass die Texte
+verständlich sind
+zu vertrauten Themen einfache, zusammenhängende
+Texte verfassen
+kurze Berichte in einem üblichen Standardformat
+schreiben, um Sachinformationen weiterzugeben und
+Handlungen zu begründen
+
+
+
+
+4
+
+
+
+
+
+3.2. Schriftliche Interaktion
+
+
+
+4
+
+4
+
+in Briefen und Mitteilungen einfache Informationen von
+unmittelbarer Bedeutung austauschen
+Notizen mit einfachen Informationen schreiben
+
+3
+
+4. Sprachreflexion und
+Strategien
+
+Die Lernenden können:
+
+1
+
+4.1. Selbstevaluation
+
+
+
+
+4
+
+
+Sprachenlernen mittels Checklisten und Einträgen im
+Dossier in ihrem Sprachenportfolio evaluieren
+mit Hilfe des Sprachenportfolios und mit Unterstützung
+der Lehrperson Ziele zu ihren sprachlichen
+Kompetenzen formulieren und Lernschritte planen
+über das Erlernen von verschiedenen Sprachen
+nachdenken
+
+fortgeschrittener
+Konjugationsdrill,
+Satztransformationen
+Repetierendes Vertiefen der
+wichtigsten Grammatikthemen
+(Komplexe nominale und
+verbale Strukturen, Futur I und
+II, Plusquamperfekt,
+Konditional, Imperativ,
+Gerundium, Präpositionen,
+Doppelpronomina)
+Kurze Texte wie
+Zusammenfassungen,
+Stellungsnahmen; Einstieg in
+Diskussionen
+Kurzprotokolle von Gesprächen
+Erzählübungen
+Bewerbungsdossiers
+
+
+
+
+Briefe nach Inhaltsvorgaben
+Schriftliche Anliegen äussern
+und beantworten
+
+
+
+Selbstevaluation mit Checklisten
+in Lehrmitteln
+Bewusstwerdung der Bedeutung
+des Spracherwerbs
+Erkennen und Verbesserung von
+Fehlern
+
+
+
+
+Seite 171
+
+Lehrplan
+Informatikmittelschule 2015
+1
+
+4.3. Produktionsstrategien
+
+
+
+
+4
+
+mit dem vorhandenen Sprachmaterial kreativ umgehen,
+um neue Ausdrucksweisen zu erschliessen
+den Schreibprozess planen (d.h. mit
+Textproduktionsstrategien wie Brainstorming,
+Gliederung der Ideen, Entwerfen und Überarbeiten
+umgehen)
+
+
+
+
+
+1
+
+4.4. Interaktionsstrategien
+
+
+
+
+
+4
+
+4
+
+
+
+2
+
+4
+
+5. Soziokulturelle Merkmale
+
+Die Lernenden können:
+
+5.1. Soziokulturelle
+Unterschiede und
+Höflichkeitskonvention
+en
+
+
+
+
+
+4
+
+einfache Gespräche über vertraute oder persönlich
+interessierende Themen führen
+Teile von Gesagtem wiederholen
+andere bitten, das Gesagte zu erklären
+paralinguistische Strategien wie Mimik, Gestik und
+Körpersprache bewusst anwenden
+
+die wichtigsten soziokulturellen Unterschiede (Sitten,
+Denkweisen, Verhalten) zwischen der fremden und der
+eigenen Sprachgemeinschaft erkennen und
+angemessen handeln
+die wichtigsten Höflichkeitskonventionen anwenden
+(z.B. die formalen Anredeformen, korrekte Dankes- und
+Grussformeln)
+
+
+
+Synonyme, Antonyme,
+Wortdefinitionen, Paraphrasen,
+Wortfelderschliessungen
+Stab- und Merkreime,
+filastrocche, Gedichte, einfache
+Sprachspiele
+Erstellen von Checklisten/MindMaps als Vorbereitung von
+schriftlichen oder mündlichen
+Beiträgen
+
+
+Gebrauch und Bedeutung
+des kritischen Denkens
+
+
+
+Rollenspiele basierend auf
+Dialogen / Kurzdramen oder
+Erzähltexten
+Rollenspiele Geschäftsleben:
+Telefongespräche, EmailBerichte
+Notizen am Telefon
+
+
+
+
+
+
+Versch. Artikel
+Videosequenzen
+Sprichwörter
+Gedichte
+
+
+
+Sinn und Zweck der
+italienische Alltagsgesten
+
+
+
+Erstellen einer
+Linksammlung auf
+Schulserver
+
+
+
+12
+
+6. Kultur und interkulturelle
+Verständigung
+
+Die Lernenden können:
+
+1
+
+6.1. Persönliches und
+berufliches Umfeld
+
+
+
+Erfahrungen aus ihrem gewohnten Umfeld mit
+Berichten über ähnliche Ereignisse oder Situationen aus
+fremden Kulturen vergleichen
+
+
+
+Erfahrungsbericht nach
+Sprachaufenthalt
+
+1
+
+6.2. Zeitgeschehen und
+Medien
+
+
+
+Merkmale der Berichterstattung über Fragen des
+Zeitgeschehens in den Medien der Zielsprache erfassen
+und mit der Wahrnehmung der Sachverhalte in der
+eigenen Kultur vergleichen
+die Medienlandschaft in der Zielsprache in ihren
+Grundzügen verstehen
+
+
+
+Presse und elektronische
+Medien
+Die Presselandschaft der
+italienischen Schweiz und
+Italiens im Vergleich
+Aufbau eines Zeitungsartikels
+
+4
+
+4
+
+
+
+
+
+Seite 172
+
+Lehrplan
+Informatikmittelschule 2015
+1
+
+6.3. Wirtschaft und
+Gesellschaft
+
+
+
+4
+
+
+
+
+
+
+Werbespots
+Traditionen und Feste
+Stadt/Land-Gesellschaft
+
+1
+
+6.5. Wissenschaft, Umwelt
+und Kultur
+
+
+
+Analogien und Unterschiede in der
+Medienberichterstattung zu Fragen von Wissenschaft,
+Umwelt und Kultur erkennen
+
+
+
+
+Kurze Dokumentarfilme
+Lektüre von Zeitungen
+
+8
+
+6.6. Literatur und andere
+Künste
+
+
+
+kürzere literarische Texte, Comics und Lieder lesen und
+beschreiben sowie persönliche Reaktionen darauf
+formulieren
+Beispiele aus bildender Kunst und Film nach Anleitung
+beschreiben sowie Beobachtungen und Eindrücke dazu
+formulieren
+Werke im gesellschaftlichen und geschichtlichen
+Umfeld einordnen
+
+
+
+Schwierigere vereinfachte
+Belletristik
+Kurzgeschichten/Erzählungen
+(z.B. Baricco, Ammaniti), Krimis,
+Kurzromane, Theaterstücke,
+Hörspiele
+Literaturverfilmungen, Film als
+Spiegel sozialer Realitäten
+(Neorealismo in Auszügen:
+Rossellini, De Sica, Visconti,
+Fellini)
+Musica leggera (Festival di
+Sanremo)
+
+4
+
+
+
+4
+
+aus dem eigenen Erfahrungsbereich vertraute
+Organisationsformen in Wirtschaft und Gesellschaft
+ansatzweise mit entsprechenden Erscheinungen im
+Bereich der Zielsprache vergleichen
+Aspekte der Schweiz als vielsprachiges Land mit
+unterschiedlichen kulturellen und wirtschaftlichen
+Eigenheiten in Grundzügen Aussenstehenden vorstellen
+
+
+
+
+
+
+
+
+
+
+
+Recherche im Internet
+
+Seite 173
+
+Lehrplan
+Informatikmittelschule 2015
+
+Sem.
+
+Richtwerte
+Lektionen
+
+Lerngebiete und
+Teilgebiete
+
+Fachliche Kompetenzen
+
+5
+
+23
+
+1. Rezeption
+
+Die Lernenden können:
+
+5
+
+9
+
+1.1. Hörverstehen und Seh-/
+Hörverstehen
+
+
+
+
+
+Unterrichtsinhalte /
+Konkretisierungen
+
+in überblickbaren Sachinformationen über alltagsoder berufsbezogene Themen die Hauptaussagen und
+Einzelinformationen erkennen (z.B. technische
+Anleitungen zur Bedienung von Geräten verstehen
+oder die Hauptpunkte von Radionachrichten erfassen)
+Reden oder Gespräche vorwiegend aus dem eigenen
+Fachgebiet verstehen, wenn deutlich und in der
+Standardsprache gesprochen wird
+
+
+
+Authentische Dokumente (z.B.
+Filme, Kurzhörspiele, Sketches
+Radio-und Fernsehreportagen)
+
+vertraute Texte nach gewünschten Informationen
+durchsuchen, um eine bestimmte Aufgabe zu lösen
+
+
+
+
+Lesetexte in Lehrmittel
+Mittlere bis längere
+Originaltexte aus der Praxis
+(Zeitungsnachrichten, Werbung,
+Wirtschaft)
+
+
+
+Selbstständige Recherche
+im Internet; Auswahl von
+geeigneten Texten
+
+
+
+Konjugationsdrill,
+Satztransformationen
+Kurzpräsentationen, Vorträge
+Vorstellung von Liedern, Filmen,
+Zeitungsartikeln; Einführung in
+die besonderen Merkmal eder
+Regionen Italiens und der
+Südschweiz (Monumente,
+Persönlichkeiten, Kulinarik)
+
+
+
+Erstellen von kurzen
+Audiobeiträgen/Podcasts
+
+14
+
+1.2. Leseverstehen
+
+
+
+8
+
+2. Mündliche Produktion und
+Interaktion
+
+Die Lernenden können:
+
+2.1. Mündliche Produktion
+
+
+
+5
+
+5
+
+
+5
+
+
+IDAF / Hinweise /
+Empfehlungen
+
+eine gut verständliche Aussprache pflegen und die
+wichtigsten phonetischen Regeln richtig anwenden
+mit dem zur Verfügung stehenden Wortschatz in
+Alltagssituationen leicht zögernd oder mithilfe von
+Umschreibungen zurechtkommen
+Themen aus ihren Interessen- bzw. beruflichen
+Spezialgebieten zusammenhängend präsentieren und
+Nachfragen beantworten
+
+
+
+Seite 174
+
+Lehrplan
+Informatikmittelschule 2015
+2.2. Mündliche Interaktion
+
+
+
+
+
+
+
+5
+
+
+
+
+
+
+2.3.
+Sprachmittlung/Mediat
+ion (Begriff gemäss
+GER): mündlich aus der
+eigenen oder der
+Zielsprache
+
+5
+
+5
+
+10
+
+
+
+wichtige Aussagen zu Themen von persönlichem oder
+aktuellem Interesse (z.B. den Wetterbericht oder
+technische Anweisungen) anderen Personen, je nach
+Situation, in der eigenen oder der Zielsprache mit
+einfachen Formulierungen oder mithilfe von
+Umschreibungen, erklärend weitergeben
+
+
+
+3. Schriftliche Produktion
+und Interaktion
+
+Die Lernenden können:
+
+3.1. Schriftliche Produktion
+
+
+
+
+5
+
+ein breites Spektrum einfacher sprachlicher Mittel
+(Wortschatz, Redewendungen, Strukturen) so flexibel
+und korrekt einsetzen, dass sich die Lernenden ohne
+allzu störende Pausen der Situation und dem
+Gegenüber angepasst ausdrücken
+an Gesprächen und beruflichen Besprechungen über
+vertraute Themen teilnehmen, persönliche
+Meinungen ausdrücken und Informationen
+austauschen
+zielorientiert kooperieren, an
+Dienstleistungsgesprächen (Begriff gemäss GER)
+teilnehmen und dabei die eigene Meinung und
+Reaktion begründen und erklären
+Interviews führen, indem sie detailliertere
+Informationen einholen und Aussagen
+zusammenfassen
+auch weniger routinemässige Situationen mündlich
+bewältigen (z.B. erklären, wenn etwas problematisch
+ist, oder sich beschweren)
+
+
+
+die Regeln der Rechtschreibung, Grammatik und
+Textgestaltung so anwenden, dass die Texte
+verständlich sind
+zu vertrauten Themen einfache, zusammenhängende
+Texte verfassen
+kurze Berichte in einem üblichen Standardformat
+schreiben, um Sachinformationen weiterzugeben und
+Handlungen zu begründen
+
+
+
+
+
+
+
+
+
+
+
+
+Diskussionen zu aktuellen
+Themen
+Dialoge und Rollenspiele in
+Gruppen
+
+s. 2.1.
+
+praxis- und
+grammatikorientierte
+Übersetzungen
+Zusammenfassungen und
+Vereinfachungen von
+Informationen
+
+s. 2.1.
+
+Konjugationsdrill als Repetition,
+Satztransformationen
+Kurze Texte wie
+Zusammenfassungen,
+Stellungsnahmen; Einstieg in
+Diskussionen
+Kurzprotokolle von
+Diskussionen oder Gesprächen
+Erzählübungen
+Verschiedene Textsorten
+
+Seite 175
+
+Lehrplan
+Informatikmittelschule 2015
+3.2. Schriftliche Interaktion
+
+
+
+5
+
+5
+
+
+
+1
+
+in Briefen und Mitteilungen einfache Informationen
+von unmittelbarer Bedeutung austauschen
+Notizen mit einfachen Informationen schreiben
+
+4. Sprachreflexion und
+Strategien
+
+Die Lernenden können:
+
+4.1. Selbstevaluation
+
+
+
+
+5
+
+4.2. Rezeptionsstrategien
+
+
+
+
+5
+
+
+4.3. Produktionsstrategien
+
+
+
+
+5
+
+Sprachenlernen mittels Checklisten und Einträgen im
+Dossier in ihrem Sprachenportfolio evaluieren
+mit Hilfe des Sprachenportfolios und mit
+Unterstützung der Lehrperson Ziele zu ihren
+sprachlichen Kompetenzen formulieren und
+Lernschritte planen
+über das Erlernen von verschiedenen Sprachen
+nachdenken
+
+
+
+
+
+
+
+
+5
+
+
+
+
+
+
+Selbstevaluation mit Checklisten
+in Lehrmitteln
+Bewusstwerdung der Bedeutung
+des Spracherwerbs
+Erkennen und Verbesserung von
+Fehlern
+
+
+
+eine Vielfalt von Verstehensstrategien einsetzen (z.B.
+beim Hören und Lesen Schlüsselwörter erkennen oder
+Wörter aus dem Kontext erschliessen)
+Lesestrategien wie überfliegendes Lesen, selektives
+Lesen, Querlesen, Vermutungen über den weiteren
+Textverlauf oder intelligentes Raten gezielt einsetzen
+Wörterbücher und elektronische Medien als
+Lernhilfen adäquat anwenden
+mit dem vorhandenen Sprachmaterial kreativ
+umgehen, um neue Ausdrucksweisen zu erschliessen
+den Schreibprozess planen (d.h. mit
+Textproduktionsstrategien wie Brainstorming,
+Gliederung der Ideen, Entwerfen und Überarbeiten
+umgehen)
+
+
+
+
+
+
+
+4.4. Interaktionsstrategien
+
+Handelskorrespondenz:
+Anfragen und Buchungen im
+Tourismusbereich
+Erstellen eines Reiseprogramms
+mit Buchung/Absage, Fragen,
+u.ä.
+
+einfache Gespräche über vertraute oder persönlich
+interessierende Themen führen
+Teile von Gesagtem wiederholen
+andere bitten, das Gesagte zu erklären
+paralinguistische Strategien wie Mimik, Gestik und
+Körpersprache bewusst anwenden
+
+
+
+
+In Anlehnung an Verstehensund Lesestrategien in der
+Erstsprache (Deutsch)
+Linksammlung
+elektronischer Lernhilfen auf
+Schul-Server
+
+Synonyme, Antonyme,
+Wortdefinitionen, Paraphrasen,
+Wortfelderschliessungen
+Stab- und Merkreime,
+filastrocche, Gedichte,
+Sprachspiele generell
+Erstellen von Mind-Maps als
+Vorbereitung von schriftlichen
+oder mündlichen Beiträgen
+
+
+
+
+Querverweise auf andere
+romanische Sprachen
+(Französisch, Spanisch)
+Deutsch / IDPA
+
+Rollenspiele basierend auf
+Dialogen / Kurzdramen oder
+Erzähltexten
+Rollenspiele Geschäftsleben:
+Telefongespräch/-konferenz,
+Notizen am Telefon, Szenen im
+Grossraumbüro
+
+
+
+s. 4.2.
+
+Seite 176
+
+Lehrplan
+Informatikmittelschule 2015
+5
+
+6
+
+5
+
+5. Soziokulturelle Merkmale
+
+Die Lernenden können:
+
+5.1. Soziokulturelle
+Unterschiede und
+Höflichkeitskonvention
+en
+
+
+
+
+
+5
+
+5
+
+6
+
+die wichtigsten soziokulturellen Unterschiede (Sitten,
+Denkweisen, Verhalten) zwischen der fremden und
+der eigenen Sprachgemeinschaft erkennen und
+angemessen handeln
+die wichtigsten Höflichkeitskonventionen anwenden
+(z.B. die formalen Anredeformen, korrekte Dankesund Grussformeln)
+
+
+
+
+
+
+Evt. Videoaufnahmen von
+Rollenspielen zwecks
+Visionierung/ Besprechung
+
+6. Kultur und interkulturelle
+Verständigung
+
+Die Lernenden können:
+
+6.1. Persönliches und
+berufliches Umfeld
+
+
+
+Erfahrungen aus ihrem gewohnten Umfeld mit
+Berichten über ähnliche Ereignisse oder Situationen
+aus fremden Kulturen vergleichen
+
+
+
+Erfahrungsbericht nach
+Sprachaufenthalt
+
+6.2. Zeitgeschehen und
+Medien
+
+
+
+Merkmale der Berichterstattung über Fragen des
+Zeitgeschehens in den Medien der Zielsprache
+erfassen und mit der Wahrnehmung der Sachverhalte
+in der eigenen Kultur vergleichen
+die Medienlandschaft in der Zielsprache in ihren
+Grundzügen verstehen
+
+
+
+Presse und elektronische
+Medien
+Die Presselandschaft der
+italienischen Schweiz und
+Italiens im Vergleich
+Aufbau eines Zeitungsartikels
+
+
+
+Umgang mit div.
+Elektronischen Medien
+
+aus dem eigenen Erfahrungsbereich vertraute
+Organisationsformen in Wirtschaft und Gesellschaft
+ansatzweise mit entsprechenden Erscheinungen im
+Bereich der Zielsprache vergleichen
+Aspekte der Schweiz als vielsprachiges Land mit
+unterschiedlichen kulturellen und wirtschaftlichen
+Eigenheiten in Grundzügen Aussenstehenden
+vorstellen
+
+
+
+Wirtschaft, organisierte
+Kriminalität & Korruption
+Die moderne italienische
+Gesellschaft
+(Gleichstellungsfragen; die
+Familie im Wandel; Tradition
+und Gegenwart)
+Sachbücher/Reportagen in
+Auszügen (z.B. Arbeitswelt:
+Nove, Mi chiamo Roberta…)
+La questione meridionale (NordSüd-Gefälle)
+Problematik des Meridione
+(Jugend, Arbeit, u.ä.)
+
+
+
+Vergleiche mit Wirtschaftsund Arbeitswelt in der
+Deutschschweiz bzw. der
+italienischsprachigen
+Schweiz
+
+
+
+Parallelen zu
+Geschichte/Staatkundeunter
+richt
+
+5
+
+6.3. Wirtschaft und
+Gesellschaft
+
+
+
+
+5
+
+
+
+
+
+
+
+
+
+
+6.4. Staat und Recht
+
+
+
+die Grundzüge der staatlichen Organisation und des
+Rechtswesens der Schweiz mit ähnlichen
+Erscheinungen in Ländern der Zielsprache vergleichen
+
+
+
+Verständnis für die historische
+Bedingtheit der Prima bzw.
+Seconda Repubblica
+
+6.5. Wissenschaft, Umwelt
+und Kultur
+
+
+
+Analogien und Unterschiede in der
+Medienberichterstattung zu Fragen von Wissenschaft,
+Umwelt und Kultur erkennen
+
+
+
+Kurze Dokumentarfilme, Lektüre
+von Zeitungen
+Sachbücher in Auszügen
+
+5
+
+5
+
+Simulation Restaurant /
+Geschäftsessen: Bezahlung am
+Ende, Verhaltenskodex u.ä.
+Aberglaube, regionale
+Unterschiede
+
+
+
+Seite 177
+
+Lehrplan
+Informatikmittelschule 2015
+6.6. Literatur und andere
+Künste
+5
+
+
+
+
+
+kürzere literarische Texte, Comics und Lieder lesen
+und beschreiben sowie persönliche Reaktionen darauf
+formulieren
+Beispiele aus bildender Kunst und Film nach Anleitung
+beschreiben sowie Beobachtungen und Eindrücke
+dazu formulieren
+Werke im gesellschaftlichen und geschichtlichen
+Umfeld einordnen
+
+
+
+
+Kurzgeschichten/Erzählungen,
+und Novellen, Krimis, Romane,
+Theaterstücke, Hörspiele
+Literaturverfilmungen, Film als
+Kunstform und Spiegel sozialer
+Realitäten (Benigni, Tornatore,
+Giordana, Özpetek, Sorrentino)
+
+
+
+Basale Element der
+Filmanalyse
+
+Seite 178
+
+Lehrplan
+Informatikmittelschule 2015
+
+Sem.
+
+Richtwerte
+Lektionen
+
+Lerngebiete und
+Teilgebiete
+
+Fachliche Kompetenzen
+
+6
+
+10
+
+1. Rezeption
+
+Die Lernenden können:
+
+4
+
+1.1. Hörverstehen und Seh-/
+Hörverstehen
+
+
+
+
+
+Unterrichtsinhalte /
+Konkretisierungen
+
+in überblickbaren Sachinformationen über alltags- oder
+berufsbezogene Themen die Hauptaussagen und
+Einzelinformationen erkennen (z.B. technische
+Anleitungen zur Bedienung von Geräten verstehen oder
+die Hauptpunkte von Radionachrichten erfassen)
+Reden oder Gespräche vorwiegend aus dem eigenen
+Fachgebiet verstehen, wenn deutlich und in der
+Standardsprache gesprochen wird
+
+
+
+Authentische Dokumente (z.B.
+Filme, Kurzhörspiele, Sketches
+Radio-und Fernsehreportagen)
+
+vertraute Texte nach gewünschten Informationen
+durchsuchen, um eine bestimmte Aufgabe zu lösen
+
+
+
+
+Lesetexte in Lehrmittel
+Mittlere bis längere
+Originaltexte aus der Praxis
+(Zeitungsnachrichten, Werbung,
+Wirtschaft, literarische Texte)
+
+
+
+Repetierendes Vertiefen der
+wichtigsten Grammatikthemen
+Satztransformationen
+Kurzpräsentationen, Vorträge
+Vorstellung von Zeitungsartikeln
+
+6
+
+1.2. Leseverstehen
+
+
+
+6
+
+2. Mündliche Produktion und
+Interaktion
+
+Die Lernenden können:
+
+3
+
+2.1. Mündliche Produktion
+
+
+
+6
+
+6
+
+
+6
+
+
+eine gut verständliche Aussprache pflegen und die
+wichtigsten phonetischen Regeln richtig anwenden
+mit dem zur Verfügung stehenden Wortschatz in
+Alltagssituationen leicht zögernd oder mithilfe von
+Umschreibungen zurechtkommen
+Themen aus ihren Interessen- bzw. beruflichen
+Spezialgebieten zusammenhängend präsentieren und
+Nachfragen beantworten
+
+
+
+
+
+IDAF / Hinweise /
+Empfehlungen
+
+
+
+Selbstständige Recherche
+im Internet; Auswahl von
+geeigneten Texten
+
+Seite 179
+
+Lehrplan
+Informatikmittelschule 2015
+2
+
+2.2. Mündliche Interaktion
+
+
+
+
+
+
+6
+
+
+
+
+1
+
+Sprachmittlung/Mediat
+ion (Begriff gemäss
+GER): mündlich aus der
+eigenen oder der
+Zielsprache
+
+6
+
+6
+
+
+
+2.3.
+
+ein breites Spektrum einfacher sprachlicher Mittel
+(Wortschatz, Redewendungen, Strukturen) so flexibel
+und korrekt einsetzen, dass sich die Lernenden ohne
+allzu störende Pausen der Situation und dem
+Gegenüber angepasst ausdrücken
+an Gesprächen und beruflichen Besprechungen über
+vertraute Themen teilnehmen, persönliche Meinungen
+ausdrücken und Informationen austauschen
+zielorientiert kooperieren, an
+Dienstleistungsgesprächen (Begriff gemäss GER)
+teilnehmen und dabei die eigene Meinung und Reaktion
+begründen und erklären
+Interviews führen, indem sie detailliertere
+Informationen einholen und Aussagen zusammenfassen
+auch weniger routinemässige Situationen mündlich
+bewältigen (z.B. erklären, wenn etwas problematisch
+ist, oder sich beschweren)
+
+
+
+wichtige Aussagen zu Themen von persönlichem oder
+aktuellem Interesse (z.B. den Wetterbericht oder
+technische Anweisungen) anderen Personen, je nach
+Situation, in der eigenen oder der Zielsprache mit
+einfachen Formulierungen oder mithilfe von
+Umschreibungen, erklärend weitergeben
+
+
+
+6
+
+3. Schriftliche Produktion
+und Interaktion
+
+Die Lernenden können:
+
+4
+
+3.1. Schriftliche Produktion
+
+
+
+
+
+6
+
+die Regeln der Rechtschreibung und Textgestaltung so
+anwenden, dass die Texte verständlich sind
+zu vertrauten Themen einfache, zusammenhängende
+Texte verfassen
+kurze Berichte in einem üblichen Standardformat
+schreiben, um Sachinformationen weiterzugeben und
+Handlungen zu begründen
+
+
+
+
+
+
+
+
+
+
+
+Diskussionsforen
+
+
+
+
+2
+
+3.2. Schriftliche Interaktion
+
+
+
+
+in Briefen und Mitteilungen einfache Informationen von
+unmittelbarer Bedeutung austauschen
+Notizen mit einfachen Informationen schreiben
+
+
+
+Podcastmitschnitt von
+Diskussionen
+
+
+
+IKA
+
+praxis- und
+grammatikorientierte
+Übersetzungen
+Zusammenfassungen und
+Vereinfachungen von
+Informationen
+
+Satztransformationen auf
+fortgeschrittenem Niveau
+Repetierendes Vertiefen der
+wichtigsten Grammatikthemen
+Kurze Texte wie
+Zusammenfassungen,
+Stellungsnahmen; Einstieg in
+Diskussionen
+Kurzprotokolle von Diskussionen
+oder Gesprächen
+Erzählübungen
+Verschiedene Textsorten
+
+
+
+6
+
+Diskussionen zu aktuellen
+Themen
+Dialoge und Rollenspiele in
+Gruppen
+
+Seite 180
+
+Lehrplan
+Informatikmittelschule 2015
+6
+
+4
+
+4. Sprachreflexion und
+Strategien
+
+Die Lernenden können:
+
+1
+
+4.1. Selbstevaluation
+
+
+
+
+6
+
+4.2. Rezeptionsstrategien
+
+
+
+
+6
+
+
+1
+
+4.3. Produktionsstrategien
+
+
+
+
+6
+
+Sprachenlernen mittels Checklisten und Einträgen im
+Dossier in ihrem Sprachenportfolio evaluieren
+mit Hilfe des Sprachenportfolios und mit Unterstützung
+der Lehrperson Ziele zu ihren sprachlichen
+Kompetenzen formulieren und Lernschritte planen
+über das Erlernen von verschiedenen Sprachen
+nachdenken
+
+
+
+
+
+eine Vielfalt von Verstehensstrategien einsetzen (z.B.
+beim Hören und Lesen Schlüsselwörter erkennen oder
+Wörter aus dem Kontext erschliessen)
+Lesestrategien wie überfliegendes Lesen, selektives
+Lesen, Querlesen, Vermutungen über den weiteren
+Textverlauf oder intelligentes Raten gezielt einsetzen
+Wörterbücher und elektronische Medien als Lernhilfen
+adäquat anwenden
+mit dem vorhandenen Sprachmaterial kreativ umgehen,
+um neue Ausdrucksweisen zu erschliessen
+den Schreibprozess planen (d.h. mit
+Textproduktionsstrategien wie Brainstorming,
+Gliederung der Ideen, Entwerfen und Überarbeiten
+umgehen)
+
+
+
+
+
+
+2
+
+4.4. Interaktionsstrategien
+
+
+
+
+
+6
+
+6
+6
+
+6
+
+
+
+Selbstevaluation mit Checklisten
+in Lehrmitteln
+Erkennen und Verbesserung von
+Fehlern
+Selbsteinschätzung anhand von
+CELI/PLIDA
+
+einfache Gespräche über vertraute oder persönlich
+interessierende Themen führen
+Teile von Gesagtem wiederholen
+andere bitten, das Gesagte zu erklären
+paralinguistische Strategien wie Mimik, Gestik und
+Körpersprache bewusst anwenden
+
+5. Soziokulturelle Merkmale
+
+Die Lernenden können:
+
+7
+
+6. Kultur und interkulturelle
+Verständigung
+
+Die Lernenden können:
+
+2
+
+6.5. Wissenschaft, Umwelt
+und Kultur
+
+
+
+Analogien und Unterschiede in der
+Medienberichterstattung zu Fragen von Wissenschaft,
+Umwelt und Kultur erkennen
+
+
+
+
+
+
+
+Synonyme, Antonyme,
+Wortdefinitionen, Paraphrasen,
+Wortfelderschliessungen
+Stab- und Merkreime,
+filastrocche, Gedichte,
+Sprachspiele generell
+Erstellen von Mind-Maps als
+Vorbereitung von schriftlichen
+oder mündlichen Beiträgen
+
+
+
+In Anlehnung an
+Verstehens- und
+Lesestrategien in der
+Erstsprache (Deutsch)
+
+
+
+Querverweise auf andere
+romanische Sprachen
+(Französisch, Spanisch)
+
+Rollenspiele basierend auf
+Dialogen / Kurzdramen oder
+Erzähltexten
+Rollenspiele Geschäftsleben:
+Telefongespräch/-konferenz,
+
+Kurze Dokumentarfilme, Lektüre
+von Zeitungen
+Sachbücher in Auszügen
+
+Seite 181
+
+Lehrplan
+Informatikmittelschule 2015
+5
+
+6.6. Literatur und andere
+Künste
+
+
+
+
+6
+
+
+
+kürzere literarische Texte, Comics und Lieder lesen und
+beschreiben sowie persönliche Reaktionen darauf
+formulieren
+Beispiele aus bildender Kunst und Film nach Anleitung
+beschreiben sowie Beobachtungen und Eindrücke dazu
+formulieren
+Werke im gesellschaftlichen und geschichtlichen
+Umfeld einordnen
+
+
+
+
+
+
+Kurzgeschichten/Erzählungen
+und Novellen, Krimis, Romane,
+Theaterstücke: Gruppenlektüre/diskussion
+Literaturverfilmungen, Film als
+Kunstform
+Musica
+
+5. Sprachzertifikat (freiwillig)
+Die Kaufleute haben die Möglichkeit, ihre Italienischkenntnisse in speziellen Diplomvorbereitungskursen zu vertiefen und ein international anerkanntes Sprachdiplom auf Niveau B1/B2
+(letzteres vor allem für Kaufleute mit muttersprachlichem Hintergrund) zu erwerben (PLIDA/CELI).
+
+Seite 182
+
+Lehrplan
+Informatikmittelschule 2015
+
+Fach Sport Aarau
+1. Allgemeines
+
+Grundlagen
+
+-
+
+1. Sem.
+
+Lektionenverteilung
+Schlussprüfung
+
+Bisheriger Lehrplan Fach Sport für die IMS
+Rahmenlehrplan für die Berufsmaturität vom 18. Dezember 2012
+Lehrpläne von anderen Schulen
+
+2
+
+2. Sem.
+2
+
+keine
+
+3. Sem.
+2
+
+4. Sem.
+
+5. Sem.
+
+2
+
+Einbezug in Abschlusszertifikate
+
+2
+
+6. Sem.
+2
+
+nein
+
+2. Allgemeine Bildungsziele
+Der Sportunterricht leistet einen wesentlichen Beitrag zur ganzheitlichen Bildung und fördert die Lernenden in ihrer Körperwahrnehmung,
+Persönlichkeitsentwicklung und in ihrem sozialen Verhalten.
+Er dient durch vielseitige Beanspruchung der Erhaltung und Förderung der Gesundheit und verbessert das physische, psychische und soziale Wohlbefinden.
+Der Sportunterricht fördert die Beziehungs-, die Kommunikations-, Team-, Konflikt- und Leistungsfähigkeit – Eigenschaften, die im Berufsleben gefragt sind.
+Er erweitert die Bewegungserfahrung, das Bewegungslernen, stärkt die Leistungs- und Ausdrucksfähigkeit und ermöglicht intensives emotionales Erleben.
+Durch eine gezielte Auswahl von Sportarten lernen die Studierenden Möglichkeiten kennen, wie sie sich lebenslang sportlich betätigen können und erfahren
+dadurch einen verantwortungsvollen Umgang mit sich selbst.
+Der Sportunterricht prägt mit umfassenden Anlässen die Schulkultur mit.
+
+3. Überfachliche Kompetenzen
+Die Lernenden werden in den folgenden überfachlichen Kompetenzen besonders gefördert:
+
+
+Sozialkompetenz: Sich in ein Team integrieren und eine unterstützende oder tragende Rolle übernehmen. Sich gegenüber anderen fair verhalten.
+Kommunikation und Kooperation in der Gruppe, rivalisierende Auseinandersetzung im Wettkampf, Konflikte lösen können. Entwicklung von
+Selbstvertrauen, Selbständigkeit und Eigenverantwortung. Leistungsgrenzen erfahren, akzeptieren und steigern.
+ Reflexive Fähigkeiten: Die sportliche Leistungsfähigkeit als Teil der Gesundheit und des Wohlbefindens erkennen und verinnerlichen.
+Den eigenen Körper in Bewegungssituationen einschätzen. Erkennen eigener Wirksamkeit, aber auch der Grenzen der eigenen Kompetenzen/des eigenen
+Verhaltens.
+ Nachhaltigkeitsorientiertes Denken: Verantwortungsvolles sportliches Handeln entwickeln, der Umwelt, den Mitmenschen und sich selbst Sorge tragen.
+Den Wert der Natur als Ort für sportliche Betätigung erkennen und sich rücksichtsvoll verhalten.
+Seite 183
+
+Lehrplan
+Informatikmittelschule 2015
+
+
+
+
+Interessen: Gesunde Lebenshaltung erlernen, erfahren und erleben (nicht nur wissen/kennen) und dadurch physisch und psychisch gesund bleiben, um
+dem Druck und den Belastungen des (Berufs-)Alltags standhalten zu können. Sich selbst als ganzheitliches Wesen (Körper, Seele, Geist) bewusst sein
+und eine positive Einstellung zum eigenen Körper haben. Bewegung, Sport und Spiel als Teil des gesellschaftlichen und kulturellen Lebens wahrnehmen.
+Veränderungen, Tendenzen und Neuerungen verfolgen.
+Umgang mit Informations- und Kommunikationstechnologien (IKT-Kompetenzen): Den korrekten Umgang mit technischen Hilfsmitteln
+beherrschenDigitale Medien zur Bewegungsanalyse einsetzen können.
+
+4. Lerngebiete und fachliche Kompetenzen
+
+Der Sportunterricht besteht aus folgenden neun Lerngebieten:
+- Spielen
+- Ergänzende Spielsportarten
+- Leichtathletik
+- Geräteturnen
+- Fitness
+- Rhythmisieren und Tanzen
+- Schwimmen
+- Ergänzende Schwimmsportarten
+- Outdoorsport
+Jeweils im ersten Semester pro Schuljahr werden daraus mindestens vier Lerngebiete behandelt, im darauffolgenden Semester mindestens vier weitere.
+Reduktion der Lerngebiete ab dem 4. Semester aufgrund der Dotationen.
+
+Seite 184
+
+Lehrplan
+Informatikmittelschule 2015
+
+Sem.
+
+Richtwerte
+Lektionen
+
+1.
+
+1.
+
+1.
+
+1.
+
+1.
+
+Lerngebiete und
+Teilgebiete
+
+Fachliche Kompetenzen
+
+12
+
+1. Spielen
+
+Die Lernenden können
+
+12
+
+1.1. Spielsportarten
+
+
+
+3
+
+2. Ergänzende
+Spielsportarten
+
+Die Lernenden können
+
+3
+
+2.1 Trendsportarten
+
+
+
+10
+
+3. Leichtathletik
+
+Die Lernenden können
+
+10
+
+3.1 Laufen, Werfen,
+Springen
+
+
+
+9
+
+4. Geräteturnen
+
+Die Lernenden können
+
+9
+
+4.1 Balancieren, Drehen,
+Schwingen
+
+
+
+10
+
+5. Fitness
+
+Die Lernenden können
+
+6
+
+5.1 Ausdauer
+
+
+
+4
+
+5.2 Kraft und Beweglichkeit
+
+Unterrichtsinhalte /
+Konkretisierungen
+
+IDAF / POU / Hinweise /
+Empfehlungen
+
+
+
+Mögliche Spielsportarten:
+Basket-, Volley-, Hand-,
+Fussball, Unihockey,
+Badminton
+
+Technik- und/ oder
+Spielprüfung
+
+
+
+Mögliche Trendsportarten:
+Baseball, Ultimate,
+Intercrosse, Tchoukball,
+Smolball, Touchrugby, usw.
+
+Ganzheitliche Lernmethode
+
+
+
+Mögliche Bereiche: Laufen,
+Werfen, Springen
+
+Technik- und/ oder
+Leistungsprüfung
+
+
+
+Mögliche Bereiche:
+Balancieren, Drehen,
+Schwingen
+
+Technikprüfung
+
+ihre Ausdauer mittels angepassten Übungs- und
+Trainingsformen fördern und ihr eigenes
+Leistungsvermögen erfahren.
+
+
+
+Dauerlauf
+
+
+
+Grundsätze der Trainingslehre in diesem Bereich
+verstehen.
+
+
+
+Vermittlung der
+Trainingsgrundsätze
+
+
+
+Kraft und Beweglichkeit mittels angepassten
+Übungs- und Trainingsformen fördern.
+
+
+
+Gesundheitsorientiertes
+Basisprogramm im Bereich
+von Kraft und Beweglichkeit
+
+die technischen und taktischen Grundlagen sowie
+die Spielregeln in mindestens einer von sechs
+vorgegebenen Spielsportarten anwenden.
+
+die technischen Grundlagen sowie die Spielregeln im
+Spiel anwenden.
+
+aus einem vorgegebenen Bereich mindestens in
+einer Disziplin die Fertigkeiten praktisch anwenden.
+aus mindestens einem vorgegebenen Bereich eine
+Bewegungsabfolge vorzeigen.
+
+Literatur: HEGNER, Jost,
+2006, Training fundiert
+erklärt: Handbuch der
+Trainingslehre
+
+Seite 185
+
+Lehrplan
+Informatikmittelschule 2015
+1.
+
+5
+
+6. Rhythmisieren und
+Tanzen
+
+Die Lernenden können
+
+5
+
+6.1 Rhythmische
+Bewegungsabfolge
+
+
+
+Rhythmus erkennen, diesen übernehmen und halten.
+
+
+
+
+
+1.
+
+1.
+
+1.
+
+Sem.
+
+Musikbögen hören
+Bewegungsmuster
+reproduzieren (mit/ohne
+Hilfsmittel)
+Ropeskipping, Aerobic,
+Gymnastik oder Tanz
+
+AVU-Methode (Aufnehmen –
+Verarbeiten – Umsetzen)
+
+Technik- und/ oder
+Leistungsprüfung
+
+10
+
+7. Schwimmen
+
+Die Lernenden können
+
+6
+
+7.1 Schwimmtechniken
+
+
+
+eine der vier vorgegebenen Schwimmtechniken
+demonstrieren.
+
+
+
+Crawl, Brustgleichschlag,
+Rückencrawl oder Delphin
+
+4
+
+7.2 Distanzschwimmen
+
+
+
+ihr eigenes Leistungsvermögen erfahren.
+
+
+
+Distanzschwimmen
+
+8
+
+8. Ergänzende
+Schwimmsportarten
+
+Die Lernenden können
+
+6
+
+8.1 Wasserspringen
+
+
+
+Sprünge mit Eintauchen fusswärts und kopfwärts
+demonstrieren.
+
+
+
+Mögliche Sprünge: Vorformen,
+100a, 101c, 400a, 401c
+(Herren), 102c (Damen)
+
+Technikprüfung
+
+2
+
+8.2 Schwimmsportart
+
+
+
+ihr Bewegungsrepertoire und Know How im Wasser
+erweitern.
+
+
+
+Mögliche Bereiche: Tauchen,
+Synchronschwimmen,
+Wasserball,
+Wassergymnastik,
+Rettungsschwimmen
+
+Ganzheitliche Lernmethode
+
+2
+
+9. Outdoorsport
+
+Die Lernenden können
+
+2
+
+9.1 Sport im Freien
+
+
+
+
+
+OL, Klettern, Eislaufen,
+Eishockey, usw.
+
+Ganzheitliche Lernmethode
+
+Richtwerte
+Lektionen
+
+Lerngebiete und
+Teilgebiete
+
+Fachliche Kompetenzen
+
+sich in der jeweiligen Umgebung orientieren und der
+Sportart angepasst verhalten.
+
+Unterrichtsinhalte /
+Konkretisierungen
+
+IDAF / POU / Hinweise /
+Empfehlungen
+
+Seite 186
+
+Lehrplan
+Informatikmittelschule 2015
+2.
+
+2.
+
+2.
+
+2.
+
+2.
+
+2.
+
+2.
+
+10
+
+1. Spielen
+
+Die Lernenden können
+
+10
+
+1.1. Spielsportarten
+
+
+
+2
+
+2. Ergänzende
+Spielsportarten
+
+Die Lernenden können
+
+2
+
+2.1 Trendsportarten
+
+
+
+8
+
+3. Leichtathletik
+
+Die Lernenden können
+
+8
+
+3.1 Laufen, Werfen,
+Springen
+
+
+
+8
+
+4. Geräteturnen
+
+Die Lernenden können
+
+8
+
+4.1 Balancieren, Drehen,
+Schwingen
+
+
+
+8
+
+5. Fitness
+
+Die Lernenden können
+
+4
+
+5.1 Ausdauer
+
+
+
+
+
+Mögliche Spielsportarten:
+Basket-, Volley-, Hand-,
+Fussball, Unihockey,
+Badminton
+
+Technik- und/ oder
+Spielprüfung
+
+
+
+Mögliche Trendsportarten:
+Baseball, Ultimate,
+Intercrosse, Tchoukball,
+Smolball, Touchrugby, usw.
+
+Ganzheitliche Lernmethode
+
+
+
+Mögliche Bereiche: Laufen,
+Werfen, Springen
+
+Technik- und/ oder
+Leistungsprüfung
+
+
+
+Mögliche Bereiche:
+Balancieren, Drehen,
+Schwingen
+
+Technikprüfung
+
+ihre Ausdauer mittels angepassten Übungs- und
+Trainingsformen weiterentwickeln und ihr eigenes
+Leistungsvermögen erfahren.
+
+
+
+Dauerlauf
+
+
+
+Grundsätze der Trainingslehre in diesem Bereich
+verstehen und praktisch anwenden.
+
+
+
+Vermittlung der
+Trainingsgrundsätze
+
+Kraft und Beweglichkeit mittels angepassten
+Übungs- und Trainingsformen weiterentwickeln.
+
+
+
+Gesundheitsorientiertes
+Basisprogramm im Bereich
+von Kraft und Beweglichkeit
+
+
+
+Einfache Tanzschritte
+und/oder Bewegungsformen
+(Ropeskipping, Aerobic,
+Gymnastik oder Tanz)
+
+die technischen und taktischen Grundlagen sowie
+die Spielregeln in mindestens einer zweiten von
+sechs vorgegebenen Spielsportarten anwenden.
+
+die technischen Grundlagen sowie die Spielregeln in
+einer weiteren Trendsportart anwenden.
+
+aus einem vorgegebenen Bereich mindestens in
+einer zweiten Disziplin die Fertigkeiten praktisch
+anwenden.
+aus mindestens einem weiteren vorgegebenen
+Bereich eine Bewegungsabfolge vorzeigen.
+
+4
+
+5.2 Kraft und Beweglichkeit
+
+
+
+4
+
+6. Rhythmisieren und
+Tanzen
+
+Die Lernenden können
+
+4
+
+6.1 Rhythmische
+Bewegungsabfolge
+
+
+
+8
+
+7. Schwimmen
+
+Die Lernenden können
+
+Rhythmus erkennen, diesen übernehmen und halten.
+
+Literatur: HEGNER, Jost,
+2006, Training fundiert
+erklärt: Handbuch der
+Trainingslehre
+
+AVU-Methode (Aufnehmen –
+Verarbeiten – Umsetzen)
+
+Seite 187
+
+Lehrplan
+Informatikmittelschule 2015
+
+2.
+
+2.
+
+5
+
+7.1 Schwimmtechniken
+
+
+
+eine zweite der vier vorgegebenen
+Schwimmtechniken demonstrieren.
+
+
+
+Crawl, Brustgleichschlag,
+Rückencrawl oder Delphin
+
+3
+
+7.2 Distanzschwimmen
+
+
+
+ihr eigenes Leistungsvermögen erfahren.
+
+
+
+Distanzschwimmen
+
+7
+
+8. Ergänzende
+Schwimmsportarten
+
+Die Lernenden können
+
+5
+
+8.1 Wasserspringen
+
+
+
+weitere Sprünge mit Eintauchen fusswärts und
+kopfwärts demonstrieren.
+
+
+
+Mögliche Sprünge: Vorformen,
+100a, 101c, 400a, 401c
+(Herren), 102c (Damen)
+
+Technikprüfung
+
+2
+
+8.2 Schwimmsportart
+
+
+
+ihr Bewegungsrepertoire und Know How im Wasser
+erweitern.
+
+
+
+Mögliche Bereiche: Tauchen,
+Synchronschwimmen,
+Wasserball,
+Wassergymnastik,
+Rettungsschwimmen
+
+Ganzheitliche Lernmethode
+
+2
+
+9. Outdoorsport
+
+Die Lernenden können
+
+2
+
+9.1 Sport im Freien
+
+
+
+
+
+OL, Klettern, Eislaufen,
+Eishockey, usw.
+
+Ganzheitliche Lernmethode
+
+sich in der jeweiligen Umgebung orientieren und der
+Sportart entsprechend verhalten.
+
+Technik- und/ oder
+Leistungsprüfung
+
+Seite 188
+
+Lehrplan
+Informatikmittelschule 2015
+
+Sem.
+
+Richtwerte
+Lektionen
+
+3.
+
+3.
+
+3.
+
+3.
+
+3.
+
+3.
+
+3.
+
+Lerngebiete und
+Teilgebiete
+
+Fachliche Kompetenzen
+
+12
+
+1. Spielen
+
+Die Lernenden können
+
+12
+
+1.1. Spielsportarten
+
+
+
+3
+
+2. Ergänzende
+Spielsportarten
+
+Die Lernenden können
+
+3
+
+2.1 Trendsportarten
+
+
+
+10
+
+3. Leichtathletik
+
+Die Lernenden können
+
+10
+
+3.1 Laufen, Werfen,
+Springen
+
+
+
+9
+
+4. Geräteturnen
+
+Die Lernenden können
+
+9
+
+4.1 Balancieren, Drehen,
+Schwingen
+
+
+
+10
+
+5. Fitness
+
+Die Lernenden können
+
+6
+
+5.1 Ausdauer
+
+
+
+4
+
+5.2 Kraft und Beweglichkeit
+
+
+
+5
+
+6. Rhythmisieren und
+Tanzen
+
+Die Lernenden können
+
+5
+
+6.1 Rhythmische
+Bewegungsabfolge
+
+
+
+10
+
+7. Schwimmen
+
+Die Lernenden können
+
+Unterrichtsinhalte /
+Konkretisierungen
+
+IDAF / POU / Hinweise /
+Empfehlungen
+
+
+
+Mögliche Spielsportarten:
+Basket-, Volley-, Hand-,
+Fussball, Unihockey,
+Badminton
+
+Technik- und/ oder
+Spielprüfung
+
+
+
+Mögliche Trendsportarten:
+Baseball, Ultimate,
+Intercrosse, Tchoukball,
+Smolball, Touchrugby, usw.
+
+Ganzheitliche Lernmethode
+
+
+
+Mögliche Bereiche: Laufen,
+Werfen, Springen
+
+Technik- und/ oder
+Leistungsprüfung
+
+
+
+Mögliche Bereiche:
+Balancieren, Drehen,
+Schwingen
+
+Technikprüfung
+
+ihre Kenntnisse und ihr Hintergrundwissen im
+Ausdauerbereich anwenden.
+
+
+
+pulsanalysierendes Training
+
+ihre Kenntnisse im Bereich Kraft und Beweglichkeit
+im Hinblick auf ein gesundheitsorientiertes
+Basisprogramm anwenden.
+
+
+
+selbständiges Kraft- und
+Beweglichkeitstraining
+
+Literatur: HEGNER, Jost,
+2006, Training fundiert
+erklärt: Handbuch der
+Trainingslehre
+
+
+
+Rhythmische Bewegungsfolge
+gestalten
+
+AVU-Methode (Aufnehmen –
+Verarbeiten – Umsetzen)
+
+die technischen und taktischen Grundlagen sowie
+die Spielregeln in mindestens einer dritten von
+sechs vorgegebenen Spielsportarten anwenden.
+
+in einer ausgewählten Trendsportart die
+anzuwendende Technik / Taktik verstehen und
+anwenden.
+
+aus einem vorgegebenen Bereich mindestens in
+einer dritten Disziplin die Fertigkeiten praktisch
+anwenden.
+aus einem vorgegebenen Bereich eine dritte
+Bewegungsabfolge vorzeigen.
+
+ihr Bewegungsrepertoire zu Musik vertiefen.
+
+Seite 189
+
+Lehrplan
+Informatikmittelschule 2015
+
+3.
+
+3.
+
+6
+
+7.1 Schwimmtechniken
+
+
+
+eine dritte der vier vorgegebenen Schwimmtechniken
+demonstrieren.
+
+
+
+Crawl, Brustgleichschlag,
+Rückencrawl oder Delphin
+
+4
+
+7.2 Distanzschwimmen
+
+
+
+ihr eigenes Leistungsvermögen verbessern.
+
+
+
+Distanzschwimmen
+
+8
+
+8. Ergänzende
+Schwimmsportarten
+
+Die Lernenden können
+
+8
+
+8.1 Wasserspringen
+
+
+
+
+
+Mögliche Sprünge: Vorformen,
+100a, 101c, 400a, 401c
+(Herren), 102c (Damen)
+
+Technikprüfung
+
+2
+
+9. Outdoorsport
+
+Die Lernenden können
+
+2
+
+9.1 Sport im Freien
+
+
+
+
+
+OL, Klettern, Eislaufen,
+Eishockey, usw.
+
+Ganzheitliche Lernmethode
+
+weitere Sprünge mit Eintauchen fusswärts und
+kopfwärts demonstrieren.
+
+sich in der jeweiligen Umgebung orientieren und der
+Sportart entsprechend verhalten.
+
+Technik- und/ oder
+Leistungsprüfung
+
+Seite 190
+
+Lehrplan
+Informatikmittelschule 2015
+
+Sem.
+
+Richtwerte
+Lektionen
+
+4.
+
+4.
+
+4.
+
+4.
+
+4.
+
+4.
+
+4.
+
+Lerngebiete und
+Teilgebiete
+
+Fachliche Kompetenzen
+
+5
+
+1. Spielen
+
+Die Lernenden können
+
+5
+
+1.1. Spielsportarten
+
+
+
+5
+
+2. Leichtathletik
+
+Die Lernenden können
+
+5
+
+2.1 Laufen, Werfen,
+Springen
+
+
+
+5
+
+3. Geräteturnen
+
+Die Lernenden können
+
+5
+
+3.1 Balancieren, Drehen,
+Schwingen
+
+
+
+5
+
+4. Fitness
+
+Die Lernenden können
+
+3
+
+4.1 Ausdauer
+
+
+
+2
+
+4.2 Kraft und Beweglichkeit
+
+
+
+4
+
+5. Rhythmisieren und
+Tanzen
+
+Die Lernenden können
+
+4
+
+5.1 Rhythmische
+Bewegungsabfolge
+
+
+
+3
+
+6. Schwimmen
+
+Die Lernenden können
+
+3
+
+6.1 Schwimmtechniken
+
+
+
+3
+
+7. Ergänzende
+Schwimmsportarten
+
+Die Lernenden können
+
+Unterrichtsinhalte /
+Konkretisierungen
+
+IDAF / POU / Hinweise /
+Empfehlungen
+
+
+
+Mögliche Spielsportarten:
+Basket-, Volley-, Hand-,
+Fussball, Unihockey,
+Badminton
+
+Technik- und/ oder
+Spielprüfung
+
+
+
+Mögliche Bereiche: Laufen,
+Werfen, Springen
+
+Technik- und/ oder
+Leistungsprüfung
+
+
+
+Mögliche Bereiche:
+Balancieren, Drehen,
+Schwingen
+
+Technikprüfung
+
+ihre vertieften Kenntnisse und ihr Hintergrundwissen
+im Ausdauerbereich anwenden.
+
+
+
+pulsanalysierendes Training
+
+ihre vertieften Kenntnisse im Bereich Kraft und
+Beweglichkeit im Hinblick auf ein
+gesundheitsorientiertes Basisprogramm anwenden.
+
+
+
+selbständiges Kraft- und
+Beweglichkeitstraining
+
+Literatur: HEGNER, Jost,
+2006, Training fundiert
+erklärt: Handbuch der
+Trainingslehre
+
+
+
+Rhythmische Bewegungsfolge
+gestalten
+Choreographie in
+Kleingruppen erarbeiten
+
+AVU-Methode (Aufnehmen –
+Verarbeiten – Umsetzen)
+
+Crawl, Brustgleichschlag,
+Rückencrawl oder Delphin
+
+Technik- und/ oder
+Leistungsprüfung
+
+die technischen und taktischen Grundlagen sowie
+die Spielregeln in mindestens einer vierten von
+sechs vorgegebenen Spielsportarten anwenden.
+
+aus einem vorgegebenen Bereich mindestens in
+einer vierten Disziplin die Fertigkeiten praktisch
+anwenden.
+aus einem vorgegebenen Bereich eine vierte
+Bewegungsabfolge vorzeigen.
+
+ihr Bewegungsrepertoire zu Musik erweitern und
+verbessern.
+
+nach Möglichkeit eine vierte der vorgegebenen
+Schwimmtechniken demonstrieren.
+
+
+
+
+
+Seite 191
+
+Lehrplan
+Informatikmittelschule 2015
+3
+
+7.1 Wasserspringen
+
+
+
+nach Möglichkeit weitere Sprünge mit Eintauchen
+fusswärts und kopfwärts demonstrieren.
+
+Mögliche Sprünge: Vorformen,
+100a, 101c, 400a, 401c (Herren),
+102c (Damen)
+
+Technikprüfung
+
+Der Sportunterricht im 5. und 6. Semester findet als Wahlsport statt:
+ Der Unterricht ist koedukativ und abteilungsübergreifend.
+ Der Unterricht wird insgesamt in 4 Kurse (Unterrichtseinheiten) aufgeteilt.
+ Pro Kurs werden parallel mehrere Themen angeboten.
+ Die Lernenden wählen aus vorgegebenen Inhalten nach ihren Interessen bestimmte Sportarten aus.
+
+Seite 192
+
+Lehrplan
+Informatikmittelschule 2015
+
+Sem.
+
+Richtwerte
+Lektionen
+
+5./6.
+
+5./6.
+
+5./6.
+
+5./6.
+
+5./6.
+
+Lerngebiete und
+Teilgebiete
+
+Fachliche Kompetenzen
+
+8
+
+1. Spielen
+
+Die Lernenden können
+
+8
+
+1.1. Nach Möglichkeit
+Spielsportarten
+
+
+
+2. Ergänzende
+Spielsportarten
+
+Die Lernenden können
+
+8
+
+2.1 Nach Möglichkeit
+Trendsportarten
+
+
+
+8
+
+3. Leichtathletik
+
+Die Lernenden können
+
+8
+
+3.1 Nach Möglichkeit
+Laufen, Werfen, Springen
+
+
+
+8
+
+4. Geräteturnen und
+Klettern
+
+Die Lernenden können
+
+4
+
+4.1 Nach Möglichkeit
+Balancieren, Drehen,
+Schwingen
+
+
+
+4
+
+4.2 Nach Möglichkeit
+Klettern
+
+
+
+8
+
+5. Fitness
+
+Die Lernenden können
+
+4
+
+5.1 Nach Möglichkeit
+Ausdauer
+
+
+
+4
+
+5.2 Nach Möglichkeit Kraft
+und Beweglichkeit
+
+
+
+8
+
+
+
+
+
+
+
+Unterrichtsinhalte /
+Konkretisierungen
+
+IDAF / POU / Hinweise /
+Empfehlungen
+
+
+
+Schwerpunkte aus folgenden
+Spielsportarten: Basketball,
+Handball, Futsal / Fussball,
+Volleyball, Unihockey,
+Badminton
+
+Technik- und/ oder
+Spielprüfung
+
+
+
+ein Spiel aus den bereits
+erworbenen vertiefen:
+Baseball, Ultimate,
+Intercrosse, Tchoukball,
+Smolball, Touchrugby, usw.
+
+Ganzheitliche Lernmethode
+
+
+
+Mehrkampf aus folgenden
+Bereichen: Laufen, Werfen,
+Springen
+
+Leistungsprüfung
+
+einzelne Elemente zu einer Verbindung
+zusammenstellen.
+Bewegungsaufgaben situationsangepasst lösen.
+
+
+
+folgende Bereiche:
+Geräteturnen, Parkour
+
+Technikprüfung
+
+sich gegenseitig korrekt sichern und die
+Grundtechniken des Sportkletterns anwenden.
+
+
+
+Einführung Sportklettern
+(indoor)
+
+Grundlagenausdauer mittels angepassten Übungsund Trainingsformen trainieren und erhalten.
+
+
+
+Schwerpunkte in den
+Bereichen Ausdauer, Kraft
+und Beweglichkeit setzen
+
+Kräftigungsübungen mit dem eigenen Körpergewicht
+und an Krafttrainingsgeräten korrekt ausführen.
+das Beweglichkeitstraining selbständig und korrekt
+anwenden.
+
+
+
+Kräftigungsübungen im
+Kraftraum
+Beweglichkeitstraining
+allgemein und
+sportartenspezifisch
+
+im ausgewählten Sportspiel ihre spielspezifischen
+Fertigkeiten verbessern.
+in spezifischen Spielsituationen individuell- und
+kollektivtaktisch angemessen handeln.
+
+anhand ihrer Fähigkeiten die verlangten technischen
+und taktischen Kompetenzen anwenden und zu
+einem gelungenen Spielerlebnis beitragen.
+
+die disziplinspezifischen Fertigkeiten unter
+Wettkampfbedingungen differenziert anwenden.
+
+
+
+Technik- und/ oder
+Leistungsprüfung
+
+Seite 193
+
+Lehrplan
+Informatikmittelschule 2015
+5./6.
+
+8
+
+6. Rhythmisieren und
+Tanzen
+
+Die Lernenden können
+
+4
+
+6.1 Nach Möglichkeit
+weiterführende,
+fortgeschrittenen
+Tanzschritte und/oder
+Bewegungsformen
+
+
+
+in verschiedenen Raum- und Bewegungsebenen
+(Spiegelungen, zeitlich versetzt) gestaltend arbeiten.
+
+4
+
+6.2 Nach Möglichkeit
+vorgegebene,
+weiterführende
+Bewegungsfolgen mit oder
+ohne Requisiten
+
+
+
+ein vorgegebenes Bewegungsmuster mit oder ohne
+Requisiten in Kraft, Raum und Zeit variierend
+gestalten.
+
+
+
+Tanz, Aerobic, Ropeskipping,
+oder Gymnastik
+
+Technikprüfung
+
+Seite 194
+
+Lehrplan
+Informatikmittelschule 2015
+
+Fach Sport Baden
+1. Allgemeines
+
+Grundlagen
+
+-
+
+1. Sem.
+
+Lektionenverteilung
+Schlussprüfung
+
+Bisheriger Lehrplan Fach Sport für die IMS
+Rahmenlehrplan für die Berufsmaturität vom 18. Dezember 2012
+Lehrpläne von anderen Schulen
+
+2
+
+2. Sem.
+2
+
+keine
+
+3. Sem.
+2
+
+4. Sem.
+
+5. Sem.
+
+2
+
+Einbezug in Abschlusszertifikate
+
+2
+
+6. Sem.
+2
+
+nein
+
+2. Allgemeine Bildungsziele
+Der Sportunterricht leistet einen wesentlichen Beitrag zur ganzheitlichen Bildung und fördert die Lernenden in ihrer Körperwahrnehmung,
+Persönlichkeitsentwicklung und in ihrem sozialen Verhalten.
+Er dient durch vielseitige Beanspruchung der Erhaltung und Förderung der Gesundheit und verbessert das physische, psychische und soziale Wohlbefinden.
+Der Sportunterricht fördert die Beziehungs-, die Kommunikations-, Team-, Konflikt- und Leistungsfähigkeit – Eigenschaften, die im Berufsleben gefragt sind.
+Er erweitert die Bewegungserfahrung, das Bewegungslernen, stärkt die Leistungs- und Ausdrucksfähigkeit und ermöglicht intensives emotionales Erleben.
+Durch eine gezielte Auswahl von Sportarten lernen die Studierenden Möglichkeiten kennen, wie sie sich lebenslang sportlich betätigen können und erfahren
+dadurch einen verantwortungsvollen Umgang mit sich selbst.
+Der Sportunterricht prägt mit umfassenden Anlässen die Schulkultur mit.
+
+3. Überfachliche Kompetenzen
+Die Lernenden werden in den folgenden überfachlichen Kompetenzen besonders gefördert:
+
+
+Sozialkompetenz: Sich in ein Team integrieren und eine unterstützende oder tragende Rolle übernehmen. Sich gegenüber anderen fair verhalten.
+Kommunikation und Kooperation in der Gruppe, rivalisierende Auseinandersetzung im Wettkampf, Konflikte lösen können. Entwicklung von
+Selbstvertrauen, Selbständigkeit und Eigenverantwortung. Leistungsgrenzen erfahren, akzeptieren und steigern.
+ Reflexive Fähigkeiten: Die sportliche Leistungsfähigkeit als Teil der Gesundheit und des Wohlbefindens erkennen und verinnerlichen.
+Den eigenen Körper in Bewegungssituationen einschätzen. Erkennen eigener Wirksamkeit, aber auch der Grenzen der eigenen Kompetenzen/des eigenen
+Verhaltens.
+ Nachhaltigkeitsorientiertes Denken: Verantwortungsvolles sportliches Handeln entwickeln, der Umwelt, den Mitmenschen und sich selbst Sorge tragen.
+Den Wert der Natur als Ort für sportliche Betätigung erkennen und sich rücksichtsvoll verhalten.
+Seite 195
+
+Lehrplan
+Informatikmittelschule 2015
+
+
+
+
+Interessen: Gesunde Lebenshaltung erlernen, erfahren und erleben (nicht nur wissen/kennen) und dadurch physisch und psychisch gesund bleiben, um
+dem Druck und den Belastungen des (Berufs-)Alltags standhalten zu können. Sich selbst als ganzheitliches Wesen (Körper, Seele, Geist) bewusst sein
+und eine positive Einstellung zum eigenen Körper haben. Bewegung, Sport und Spiel als Teil des gesellschaftlichen und kulturellen Lebens wahrnehmen.
+Veränderungen, Tendenzen und Neuerungen verfolgen.
+Umgang mit Informations- und Kommunikationstechnologien (IKT-Kompetenzen): Den korrekten Umgang mit technischen Hilfsmitteln
+beherrschenDigitale Medien zur Bewegungsanalyse einsetzen können.
+
+4. Lerngebiete und fachliche Kompetenzen
+
+Der Sportunterricht besteht aus folgenden neun Lerngebieten:
+- Spielen
+- Ergänzende Spielsportarten
+- Leichtathletik
+- Geräteturnen
+- Fitness
+- Rhythmisieren und Tanzen
+- Schwimmen
+- Ergänzende Schwimmsportarten
+- Outdoorsport
+Jeweils im ersten Semester pro Schuljahr werden daraus mindestens vier Lerngebiete behandelt, im darauffolgenden Semester mindestens vier weitere.
+
+Seite 196
+
+Lehrplan
+Informatikmittelschule 2015
+
+Sem.
+
+Richtwerte
+Lektionen
+
+1.
+
+1.
+
+1.
+
+1.
+
+1.
+
+1.
+
+Lerngebiete und
+Teilgebiete
+
+Fachliche Kompetenzen
+
+9
+
+1. Spielen
+
+Die Lernenden können
+
+9
+
+1.1. Spielsportarten
+
+
+
+3
+
+2. Ergänzende
+Spielsportarten
+
+Die Lernenden können
+
+3
+
+2.1 Trendsportarten
+
+
+
+6
+
+3. Leichtathletik
+
+Die Lernenden können
+
+6
+
+3.1 Laufen, Werfen,
+Springen
+
+
+
+6
+
+4. Geräteturnen
+
+Die Lernenden können
+
+6
+
+4.1 Balancieren, Drehen,
+Schwingen
+
+
+
+6
+
+5. Fitness
+
+Die Lernenden können
+
+3
+
+5.1 Ausdauer
+
+
+
+Unterrichtsinhalte /
+Konkretisierungen
+
+IDAF / POU / Hinweise /
+Empfehlungen
+
+
+
+Mögliche Spielsportarten:
+Basket-, Volley-, Hand-,
+Fussball, Unihockey,
+Badminton
+
+Technik- und/ oder
+Spielprüfung
+
+
+
+Mögliche Trendsportarten:
+Baseball, Ultimate,
+Intercrosse, Tchoukball,
+Smolball, Touchrugby, usw.
+
+Ganzheitliche Lernmethode
+
+
+
+Mögliche Bereiche: Laufen,
+Werfen, Springen
+
+Technik- und/ oder
+Leistungsprüfung
+
+
+
+Mögliche Bereiche:
+Balancieren, Drehen,
+Schwingen
+
+Technikprüfung
+
+ihre Ausdauer mittels angepassten Übungs- und
+Trainingsformen fördern und ihr eigenes
+Leistungsvermögen erfahren.
+
+
+
+Dauerlauf
+
+
+
+Grundsätze der Trainingslehre in diesem Bereich
+verstehen.
+
+
+
+Vermittlung der
+Trainingsgrundsätze
+
+Kraft und Beweglichkeit mittels angepassten
+Übungs- und Trainingsformen fördern.
+
+
+
+Gesundheitsorientiertes
+Basisprogramm im Bereich
+von Kraft und Beweglichkeit
+
+die technischen und taktischen Grundlagen sowie
+die Spielregeln in mindestens einer von sechs
+vorgegebenen Spielsportarten anwenden.
+
+die technischen Grundlagen sowie die Spielregeln im
+Spiel anwenden.
+
+aus einem vorgegebenen Bereich mindestens in
+einer Disziplin die Fertigkeiten praktisch anwenden.
+aus mindestens einem vorgegebenen Bereich eine
+Bewegungsabfolge vorzeigen.
+
+3
+
+5.2 Kraft und Beweglichkeit
+
+
+
+6
+
+6. Rhythmisieren und
+Tanzen
+
+Die Lernenden können
+
+Literatur: HEGNER, Jost,
+2006, Training fundiert
+erklärt: Handbuch der
+Trainingslehre
+
+Seite 197
+
+Lehrplan
+Informatikmittelschule 2015
+6
+
+6.1 Rhythmische
+Bewegungsabfolge
+
+
+
+Rhythmus erkennen, diesen übernehmen und halten.
+
+
+
+
+
+1.
+
+1.
+
+1.
+
+Musikbögen hören
+Bewegungsmuster
+reproduzieren (mit/ohne
+Hilfsmittel)
+Ropeskipping, Aerobic,
+Gymnastik oder Tanz
+
+AVU-Methode (Aufnehmen –
+Verarbeiten – Umsetzen)
+
+Technik- und/ oder
+Leistungsprüfung
+
+14
+
+7. Schwimmen
+
+Die Lernenden können
+
+10
+
+7.1 Schwimmtechniken
+
+
+
+eine der vier vorgegebenen Schwimmtechniken
+demonstrieren.
+
+
+
+Crawl, Brustgleichschlag,
+Rückencrawl oder Delphin
+
+4
+
+7.2 Distanzschwimmen
+
+
+
+ihr eigenes Leistungsvermögen erfahren.
+
+
+
+Distanzschwimmen
+
+6
+
+8. Ergänzende
+Schwimmsportarten
+
+Die Lernenden können
+
+2
+
+8.1 Wasserspringen
+
+
+
+Sprünge mit Eintauchen fusswärts und kopfwärts
+demonstrieren.
+
+
+
+Mögliche Sprünge: Vorformen,
+100a, 101c, 400a, 401c
+(Herren), 102c (Damen)
+
+Technikprüfung
+
+4
+
+8.2 Schwimmsportart
+
+
+
+ihr Bewegungsrepertoire und Know How im Wasser
+erweitern.
+
+
+
+Mögliche Bereiche: Tauchen,
+Synchronschwimmen,
+Wasserball,
+Wassergymnastik,
+Rettungsschwimmen
+
+Ganzheitliche Lernmethode
+
+4
+
+9. Outdoorsport
+
+Die Lernenden können
+
+4
+
+9.1 Sport im Freien
+
+
+
+
+
+OL, Klettern, Eislaufen,
+Eishockey, usw.
+
+Ganzheitliche Lernmethode
+
+sich in der jeweiligen Umgebung orientieren und der
+Sportart angepasst verhalten.
+
+Seite 198
+
+Lehrplan
+Informatikmittelschule 2015
+
+Sem.
+
+Richtwerte
+Lektionen
+
+2.
+
+2.
+
+2.
+
+2.
+
+2.
+
+2.
+
+Lerngebiete und
+Teilgebiete
+
+Fachliche Kompetenzen
+
+12
+
+1. Spielen
+
+Die Lernenden können
+
+12
+
+1.1. Spielsportarten
+
+
+
+5
+
+2. Ergänzende
+Spielsportarten
+
+Die Lernenden können
+
+5
+
+2.1 Trendsportarten
+
+
+
+8
+
+3. Leichtathletik
+
+Die Lernenden können
+
+8
+
+3.1 Laufen, Werfen,
+Springen
+
+
+
+8
+
+4. Geräteturnen
+
+Die Lernenden können
+
+8
+
+4.1 Balancieren, Drehen,
+Schwingen
+
+
+
+8
+
+5. Fitness
+
+Die Lernenden können
+
+4
+
+5.1 Ausdauer
+
+
+
+Unterrichtsinhalte /
+Konkretisierungen
+
+IDAF / POU / Hinweise /
+Empfehlungen
+
+
+
+Mögliche Spielsportarten:
+Basket-, Volley-, Hand-,
+Fussball, Unihockey,
+Badminton
+
+Technik- und/ oder
+Spielprüfung
+
+
+
+Mögliche Trendsportarten:
+Baseball, Ultimate,
+Intercrosse, Tchoukball,
+Smolball, Touchrugby, usw.
+
+Ganzheitliche Lernmethode
+
+
+
+Mögliche Bereiche: Laufen,
+Werfen, Springen
+
+Technik- und/ oder
+Leistungsprüfung
+
+
+
+Mögliche Bereiche:
+Balancieren, Drehen,
+Schwingen
+
+Technikprüfung
+
+ihre Ausdauer mittels angepassten Übungs- und
+Trainingsformen weiterentwickeln und ihr eigenes
+Leistungsvermögen erfahren.
+
+
+
+Dauerlauf
+
+
+
+Grundsätze der Trainingslehre in diesem Bereich
+verstehen und praktisch anwenden.
+
+
+
+Vermittlung der
+Trainingsgrundsätze
+
+Kraft und Beweglichkeit mittels angepassten
+Übungs- und Trainingsformen weiterentwickeln.
+
+
+
+Gesundheitsorientiertes
+Basisprogramm im Bereich
+von Kraft und Beweglichkeit
+
+die technischen und taktischen Grundlagen sowie
+die Spielregeln in mindestens einer zweiten von
+sechs vorgegebenen Spielsportarten anwenden.
+
+die technischen Grundlagen sowie die Spielregeln in
+einer weiteren Trendsportart anwenden.
+
+aus einem vorgegebenen Bereich mindestens in
+einer zweiten Disziplin die Fertigkeiten praktisch
+anwenden.
+aus mindestens einem weiteren vorgegebenen
+Bereich eine Bewegungsabfolge vorzeigen.
+
+4
+
+5.2 Kraft und Beweglichkeit
+
+
+
+6
+
+6. Rhythmisieren und
+Tanzen
+
+Die Lernenden können
+
+Literatur: HEGNER, Jost,
+2006, Training fundiert
+erklärt: Handbuch der
+Trainingslehre
+
+Seite 199
+
+Lehrplan
+Informatikmittelschule 2015
+
+2.
+
+2.
+
+2.
+
+4
+
+6.1 Rhythmische
+Bewegungsabfolge
+
+
+
+
+
+Einfache Tanzschritte
+und/oder Bewegungsformen
+(Ropeskipping, Aerobic,
+Gymnastik oder Tanz)
+
+AVU-Methode (Aufnehmen –
+Verarbeiten – Umsetzen)
+
+()
+
+7. Schwimmen
+
+Die Lernenden können
+
+()
+
+7.1 Schwimmtechniken
+
+
+
+eine zweite der vier vorgegebenen
+Schwimmtechniken demonstrieren.
+
+
+
+Crawl, Brustgleichschlag,
+Rückencrawl oder Delphin
+
+Technik- und/ oder
+Leistungsprüfung
+
+()
+
+7.2 Distanzschwimmen
+
+
+
+ihr eigenes Leistungsvermögen erfahren.
+
+
+
+Distanzschwimmen
+
+()
+
+8. Ergänzende
+Schwimmsportarten
+
+Die Lernenden können
+
+()
+
+8.1 Wasserspringen
+
+
+
+weitere Sprünge mit Eintauchen fusswärts und
+kopfwärts demonstrieren.
+
+
+
+Mögliche Sprünge: Vorformen,
+100a, 101c, 400a, 401c
+(Herren), 102c (Damen)
+
+Technikprüfung
+
+()
+
+8.2 Schwimmsportart
+
+
+
+ihr Bewegungsrepertoire und Know How im Wasser
+erweitern.
+
+
+
+Mögliche Bereiche: Tauchen,
+Synchronschwimmen,
+Wasserball,
+Wassergymnastik,
+Rettungsschwimmen
+
+Ganzheitliche Lernmethode
+
+4
+
+9. Outdoorsport
+
+Die Lernenden können
+
+4
+
+9.1 Sport im Freien
+
+
+
+
+
+OL, Klettern, Eislaufen,
+Eishockey, usw.
+
+Ganzheitliche Lernmethode
+
+Rhythmus erkennen, diesen übernehmen und halten.
+
+sich in der jeweiligen Umgebung orientieren und der
+Sportart entsprechend verhalten.
+
+Seite 200
+
+Lehrplan
+Informatikmittelschule 2015
+
+Sem.
+
+Richtwerte
+Lektionen
+
+3.
+
+3.
+
+3.
+
+3.
+
+3.
+
+3.
+
+3.
+
+Lerngebiete und
+Teilgebiete
+
+Fachliche Kompetenzen
+
+9
+
+1. Spielen
+
+Die Lernenden können
+
+9
+
+1.1. Spielsportarten
+
+
+
+3
+
+2. Ergänzende
+Spielsportarten
+
+Die Lernenden können
+
+3
+
+2.1 Trendsportarten
+
+
+
+6
+
+3. Leichtathletik
+
+Die Lernenden können
+
+6
+
+3.1 Laufen, Werfen,
+Springen
+
+
+
+6
+
+4. Geräteturnen
+
+Die Lernenden können
+
+6
+
+4.1 Balancieren, Drehen,
+Schwingen
+
+
+
+6
+
+5. Fitness
+
+Die Lernenden können
+
+3
+
+5.1 Ausdauer
+
+
+
+3
+
+5.2 Kraft und Beweglichkeit
+
+
+
+6
+
+6. Rhythmisieren und
+Tanzen
+
+Die Lernenden können
+
+6
+
+6.1 Rhythmische
+Bewegungsabfolge
+
+
+
+14
+
+7. Schwimmen
+
+Die Lernenden können
+
+Unterrichtsinhalte /
+Konkretisierungen
+
+IDAF / POU / Hinweise /
+Empfehlungen
+
+
+
+Mögliche Spielsportarten:
+Basket-, Volley-, Hand-,
+Fussball, Unihockey,
+Badminton
+
+Technik- und/ oder
+Spielprüfung
+
+
+
+Mögliche Trendsportarten:
+Baseball, Ultimate,
+Intercrosse, Tchoukball,
+Smolball, Touchrugby, usw.
+
+Ganzheitliche Lernmethode
+
+
+
+Mögliche Bereiche: Laufen,
+Werfen, Springen
+
+Technik- und/ oder
+Leistungsprüfung
+
+
+
+Mögliche Bereiche:
+Balancieren, Drehen,
+Schwingen
+
+Technikprüfung
+
+ihre Kenntnisse und ihr Hintergrundwissen im
+Ausdauerbereich anwenden.
+
+
+
+pulsanalysierendes Training
+
+ihre Kenntnisse im Bereich Kraft und Beweglichkeit
+im Hinblick auf ein gesundheitsorientiertes
+Basisprogramm anwenden.
+
+
+
+selbständiges Kraft- und
+Beweglichkeitstraining
+
+Literatur: HEGNER, Jost,
+2006, Training fundiert
+erklärt: Handbuch der
+Trainingslehre
+
+
+
+Rhythmische Bewegungsfolge
+gestalten
+
+AVU-Methode (Aufnehmen –
+Verarbeiten – Umsetzen)
+
+die technischen und taktischen Grundlagen sowie
+die Spielregeln in mindestens einer dritten von
+sechs vorgegebenen Spielsportarten anwenden.
+
+in einer ausgewählten Trendsportart die
+anzuwendende Technik / Taktik verstehen und
+anwenden.
+
+aus einem vorgegebenen Bereich mindestens in
+einer dritten Disziplin die Fertigkeiten praktisch
+anwenden.
+aus einem vorgegebenen Bereich eine dritte
+Bewegungsabfolge vorzeigen.
+
+ihr Bewegungsrepertoire zu Musik vertiefen.
+
+Seite 201
+
+Lehrplan
+Informatikmittelschule 2015
+
+3.
+
+3.
+
+10
+
+7.1 Schwimmtechniken
+
+
+
+eine dritte der vier vorgegebenen Schwimmtechniken
+demonstrieren.
+
+
+
+Crawl, Brustgleichschlag,
+Rückencrawl oder Delphin
+
+4
+
+7.2 Distanzschwimmen
+
+
+
+ihr eigenes Leistungsvermögen verbessern.
+
+
+
+Distanzschwimmen
+
+6
+
+8. Ergänzende
+Schwimmsportarten
+
+Die Lernenden können
+
+2
+
+8.1 Wasserspringen
+
+
+
+Sprünge mit Eintauchen fusswärts und kopfwärts
+demonstrieren.
+
+
+
+Mögliche Sprünge: Vorformen,
+100a, 101c, 400a, 401c
+(Herren), 102c (Damen)
+
+Technikprüfung
+
+4
+
+8.2 Schwimmsportart
+
+
+
+ihr Bewegungsrepertoire und Know How im Wasser
+erweitern.
+
+
+
+Mögliche Bereiche: Tauchen,
+Synchronschwimmen,
+Wasserball,
+Wassergymnastik,
+Rettungsschwimmen
+
+Ganzheitliche Lernmethode
+
+4
+
+9. Outdoorsport
+
+Die Lernenden können
+
+4
+
+9.1 Sport im Freien
+
+
+
+
+
+OL, Klettern, Eislaufen,
+Eishockey, usw.
+
+Ganzheitliche Lernmethode
+
+sich in der jeweiligen Umgebung orientieren und der
+Sportart entsprechend verhalten.
+
+Technik- und/ oder
+Leistungsprüfung
+
+Seite 202
+
+Lehrplan
+Informatikmittelschule 2015
+
+Sem.
+
+Richtwerte
+Lektionen
+
+4.
+
+3.
+
+4.
+
+4.
+
+4.
+
+4.
+
+4.
+
+Lerngebiete und
+Teilgebiete
+
+Fachliche Kompetenzen
+
+8
+
+1. Spielen
+
+Die Lernenden können
+
+8
+
+1.1. Spielsportarten
+
+
+
+4
+
+2. Ergänzende
+Spielsportarten
+
+Die Lernenden können
+
+4
+
+2.1 Trendsportarten
+
+
+
+8
+
+3. Leichtathletik
+
+Die Lernenden können
+
+8
+
+2.1 Laufen, Werfen,
+Springen
+
+
+
+8
+
+4. Geräteturnen
+
+Die Lernenden können
+
+8
+
+3.1 Balancieren, Drehen,
+Schwingen
+
+
+
+8
+
+5. Fitness
+
+Die Lernenden können
+
+4
+
+4.1 Ausdauer
+
+
+
+4
+
+4.2 Kraft und Beweglichkeit
+
+
+
+6
+
+6. Rhythmisieren und
+Tanzen
+
+Die Lernenden können
+
+6
+
+5.1 Rhythmische
+Bewegungsabfolge
+
+
+
+. Schwimmen
+
+Die Lernenden können
+
+()
+
+Unterrichtsinhalte /
+Konkretisierungen
+
+IDAF / POU / Hinweise /
+Empfehlungen
+
+
+
+Mögliche Spielsportarten:
+Basket-, Volley-, Hand-,
+Fussball, Unihockey,
+Badminton
+
+Technik- und/ oder
+Spielprüfung
+
+
+
+Mögliche Trendsportarten:
+Baseball, Ultimate,
+Intercrosse, Tchoukball,
+Smolball, Touchrugby, usw.
+
+Ganzheitliche Lernmethode
+
+
+
+Mögliche Bereiche: Laufen,
+Werfen, Springen
+
+Technik- und/ oder
+Leistungsprüfung
+
+
+
+Mögliche Bereiche:
+Balancieren, Drehen,
+Schwingen
+
+Technikprüfung
+
+ihre vertieften Kenntnisse und ihr Hintergrundwissen
+im Ausdauerbereich anwenden.
+
+
+
+pulsanalysierendes Training
+
+ihre vertieften Kenntnisse im Bereich Kraft und
+Beweglichkeit im Hinblick auf ein
+gesundheitsorientiertes Basisprogramm anwenden.
+
+
+
+selbständiges Kraft- und
+Beweglichkeitstraining
+
+Literatur: HEGNER, Jost,
+2006, Training fundiert
+erklärt: Handbuch der
+Trainingslehre
+
+
+
+Rhythmische Bewegungsfolge
+gestalten
+Choreographie in
+Kleingruppen erarbeiten
+
+AVU-Methode (Aufnehmen –
+Verarbeiten – Umsetzen)
+
+die technischen und taktischen Grundlagen sowie
+die Spielregeln in mindestens einer vierten von
+sechs vorgegebenen Spielsportarten anwenden.
+
+in einer ausgewählten Trendsportart die
+anzuwendende Technik / Taktik verstehen und
+anwenden.
+
+aus einem vorgegebenen Bereich mindestens in
+einer vierten Disziplin die Fertigkeiten praktisch
+anwenden.
+aus einem vorgegebenen Bereich eine vierte
+Bewegungsabfolge vorzeigen.
+
+ihr Bewegungsrepertoire zu Musik erweitern und
+verbessern.
+
+
+
+Seite 203
+
+Lehrplan
+Informatikmittelschule 2015
+
+4.
+
+3.
+
+()
+
+6.1 Schwimmtechniken
+
+
+
+()
+
+. Ergänzende
+Schwimmsportarten
+
+Die Lernenden können
+
+()
+
+7.1 Wasserspringen
+
+
+
+3
+
+9. Outdoorsport
+
+Die Lernenden können
+
+3
+
+9.1 Sport im Freien
+
+
+
+nach Möglichkeit eine vierte der vorgegebenen
+Schwimmtechniken demonstrieren.
+
+nach Möglichkeit weitere Sprünge mit Eintauchen
+fusswärts und kopfwärts demonstrieren.
+
+sich in der jeweiligen Umgebung orientieren und der
+Sportart entsprechend verhalten.
+
+
+
+Crawl, Brustgleichschlag,
+Rückencrawl oder Delphin
+
+Mögliche Sprünge: Vorformen,
+100a, 101c, 400a, 401c (Herren),
+102c (Damen)
+
+
+OL, Klettern, Eislaufen,
+Eishockey, usw.
+
+Technik- und/ oder
+Leistungsprüfung
+
+Technikprüfung
+
+Ganzheitliche Lernmethode
+
+Seite 204
+
+Lehrplan
+Informatikmittelschule 2015
+
+Der Sportunterricht im 5. und 6. Semester findet als Wahlsport statt:
+ Der Unterricht ist koedukativ und abteilungsübergreifend.
+ Der Unterricht wird insgesamt in 4 Kurse (Unterrichtseinheiten) aufgeteilt.
+ Pro Kurs werden parallel mehrere Themen angeboten.
+ Die Lernenden wählen aus vorgegebenen Inhalten nach ihren Interessen bestimmte Sportarten aus.
+
+Sem.
+
+Richtwerte
+Lektionen
+
+5./6.
+
+5./6.
+
+5./6.
+
+5./6.
+
+5./6.
+
+Lerngebiete und
+Teilgebiete
+
+Fachliche Kompetenzen
+
+8
+
+1. Spielen
+
+Die Lernenden können
+
+8
+
+1.1. Nach Möglichkeit
+Spielsportarten
+
+
+
+2. Ergänzende
+Spielsportarten
+
+Die Lernenden können
+
+8
+
+2.1 Nach Möglichkeit
+Trendsportarten
+
+
+
+8
+
+3. Leichtathletik
+
+Die Lernenden können
+
+8
+
+3.1 Nach Möglichkeit
+Laufen, Werfen, Springen
+
+
+
+8
+
+4. Geräteturnen und
+Klettern
+
+Die Lernenden können
+
+4
+
+4.1 Nach Möglichkeit
+Balancieren, Drehen,
+Schwingen
+
+
+
+4
+
+4.2 Nach Möglichkeit
+Klettern
+
+
+
+8
+
+5. Fitness
+
+Die Lernenden können
+
+8
+
+
+
+
+
+Unterrichtsinhalte /
+Konkretisierungen
+
+IDAF / POU / Hinweise /
+Empfehlungen
+
+
+
+Schwerpunkte aus folgenden
+Spielsportarten: Basketball,
+Handball, Futsal / Fussball,
+Volleyball, Unihockey,
+Badminton
+
+Technik- und/ oder
+Spielprüfung
+
+
+
+ein Spiel aus den bereits
+erworbenen vertiefen:
+Baseball, Ultimate,
+Intercrosse, Tchoukball,
+Smolball, Touchrugby, usw.
+
+Ganzheitliche Lernmethode
+
+
+
+Mehrkampf aus folgenden
+Bereichen: Laufen, Werfen,
+Springen
+
+Leistungsprüfung
+
+einzelne Elemente zu einer Verbindung
+zusammenstellen.
+Bewegungsaufgaben situationsangepasst lösen.
+
+
+
+folgende Bereiche:
+Geräteturnen, Parkour
+
+Technikprüfung
+
+sich gegenseitig korrekt sichern und die
+Grundtechniken des Sportkletterns anwenden.
+
+
+
+Einführung Sportklettern
+(indoor)
+
+im ausgewählten Sportspiel ihre spielspezifischen
+Fertigkeiten verbessern.
+in spezifischen Spielsituationen individuell- und
+kollektivtaktisch angemessen handeln.
+
+anhand ihrer Fähigkeiten die verlangten technischen
+und taktischen Kompetenzen anwenden und zu
+einem gelungenen Spielerlebnis beitragen.
+
+die disziplinspezifischen Fertigkeiten unter
+Wettkampfbedingungen differenziert anwenden.
+
+Seite 205
+
+Lehrplan
+Informatikmittelschule 2015
+4
+
+5.1 Nach Möglichkeit
+Ausdauer
+
+
+
+Grundlagenausdauer mittels angepassten Übungsund Trainingsformen trainieren und erhalten.
+
+
+
+Schwerpunkte in den
+Bereichen Ausdauer, Kraft
+und Beweglichkeit setzen
+
+4
+
+5.2 Nach Möglichkeit Kraft
+und Beweglichkeit
+
+
+
+Kräftigungsübungen mit dem eigenen Körpergewicht
+und an Krafttrainingsgeräten korrekt ausführen.
+das Beweglichkeitstraining selbständig und korrekt
+anwenden.
+
+
+
+Kräftigungsübungen im
+Kraftraum
+Beweglichkeitstraining
+allgemein und
+sportartenspezifisch
+
+
+
+5./6.
+
+8
+
+6. Rhythmisieren und
+Tanzen
+
+Die Lernenden können
+
+4
+
+6.1 Nach Möglichkeit
+weiterführende,
+fortgeschrittenen
+Tanzschritte und/oder
+Bewegungsformen
+
+
+
+in verschiedenen Raum- und Bewegungsebenen
+(Spiegelungen, zeitlich versetzt) gestaltend arbeiten.
+
+4
+
+6.2 Nach Möglichkeit
+vorgegebene,
+weiterführende
+Bewegungsfolgen mit oder
+ohne Requisiten
+
+
+
+ein vorgegebenes Bewegungsmuster mit oder ohne
+Requisiten in Kraft, Raum und Zeit variierend
+gestalten.
+
+
+
+
+
+Tanz, Aerobic, Ropeskipping,
+oder Gymnastik
+
+Technik- und/ oder
+Leistungsprüfung
+
+Technikprüfung
+
+Seite 206
+
+Lehrplan
+Informatikmittelschule 2015
+
+Fach IDAF / IDPA
+1. Allgemeines
+- Verordnung über die eidgenössische Berufsmaturität (Berufsmaturitätsverordnung BMV) 2009
+- Rahmenlehrplan für die Berufsmaturität 2012
+Grundlagen
+
+10% des Berufsmaturitätsunterrichts und der Lernstunden sind dem interdisziplinären Arbeiten gewidmet. Es umfasst das interdisziplinäre Arbeiten in den
+Fächern aller Unterrichtsbereiche (IDAF) und die interdisziplinäre Projektarbeit (IDPA). Die entsprechenden Lektionen und Lernstunden verteilen sich wie
+folgt auf die Ausrichtungen der Berufsmaturität:
+
+1. Sem.
+Lektionenverteilung
+
+Schlussprüfung
+
+keine
+
+2. Sem.
+
+3. Sem.
+
+4. Sem.
+
+5. Sem.
+
+IDAF 1
+IDAF 2
+
+IDAF 3
+IDAF 4
+
+Einbezug in Abschlusszertifikate
+
+6. Sem.
+
+1 L. IDPA
+
+BM
+
+2. Allgemeine Bildungsziele
+Die Lernenden sind in der Lage, ein Thema selbstständig zu untersuchen oder zu gestalten sowie die Ergebnisse in geeigneter Form zu
+präsentieren. Sie erweitern und relativieren ihr disziplinäres Wissen und Können und wenden es in einem neuen Kontext an. Sie lernen weiter, in
+Zusammenhängen und Systemen zu denken, wissenschaftlich zu recherchieren und zu dokumentieren sowie im Team oder allein zu arbeiten.
+Begleitend zu ihrem Erarbeitungsprozess üben sich die Lernenden in der kritischen Reflexion und Diskussion. Ausschlaggebend für den
+Gesamterfolg von interdisziplinärem Arbeiten (IDAF und IDPA) ist, ob Erkenntnisse, Denkweisen und Methoden aus zwei oder mehreren Fächern
+so integriert werden, dass der Kompetenz- und Erkenntnisgewinn die Möglichkeiten eines Einzelfaches übersteigt.
+Eine sachkundige und unterstützende Betreuung durch die Lehrpersonen ist für den Kompetenzzuwachs der Lernenden sowie für die Qualität von
+IDAF und IDPA unabdingbar. IDAF und IDPA bereiten die Lernenden auf die Bewältigung komplexer Aufgaben und selbstständiger Arbeiten auf
+Fachhochschulstufe vor.
+3. Überfachliche Kompetenzen
+Die Lernenden werden im Rahmen von IDAF und IDPA in den folgenden überfachlichen Kompetenzen gefördert:
+
+
+
+
+Methodisches Vorgehen: sich in ein Thema einarbeiten; eine Fragestellung, Hypothese oder Gestaltungsidee formulieren; disziplinäres Wissen und
+Können zur Problemlösung nutzen; geeignete methodische Vorgehensweisen für die Untersuchung und Gestaltung anwenden oder entwickeln
+Planung und Durchführung von Projekten: konzeptionell denken; ein Projekt in Grundzügen skizzieren; die Arbeit nach einem Zeitplan strukturieren;
+selbstständig und beharrlich auf ein Ziel hin arbeiten; den Erarbeitungsprozess und insbesondere die verwendeten Methoden kritisch reflektieren
+Sozialkompetenz: im Falle von Teamarbeit die Verantwortlichkeiten im Team festlegen, sachorientiert zusammenarbeiten, eigene Stärken einbringen
+sowie mit Widerständen und Konflikten umgehen; mit den Betreuungspersonen konstruktiv zusammenarbeiten, Vereinbarungen mit ihnen einhalten und
+Unterstützung bei ihnen holen, wenn sie nötig ist
+Seite 207
+
+Lehrplan
+Informatikmittelschule 2015
+
+
+
+
+
+Informationssuche: verschiedenartige Informationsquellen nutzen und bewerten; Gewährspersonen befragen; das Ergebnis von Recherchen im
+geeigneten Medium festhalten; korrekt zitieren
+Nachhaltigkeitsorientiertes Denken: die eigenen und fremden Werte und Haltungen kritisch reflektieren; mit der Ungewissheit offener Situationen
+umgehen; sich an einem konkreten Fall mit gesellschaftlichen und ökologischen Fragen auseinandersetzen; gemeinsame Vorstellungen über die
+Gestaltung der Zukunft entwickeln
+Kreative Betätigung: handwerkliches Geschick, Kreativität und künstlerisches Talent an den Tag legen
+Kommunikation und Präsentation: die Ergebnisse strukturieren und in geeigneter Form festhalten; die Ergebnisse und ihre Erarbeitung vor Publikum
+präsentieren und kommentieren
+
+Diese überfachlichen Kompetenzen werden im interdisziplinären Arbeiten in den Fächern aller Unterrichtsbereiche (IDAF) erworben und in der
+interdisziplinären Projektarbeit (IDPA) eingesetzt. Sie ergänzen die fachlichen Kompetenzen, die in den verschiedenen Beiträgen der Lernenden
+zum IDAF sowie in der IDPA zum Zuge kommen und die hier nicht weiter ausgeführt werden.
+Die überfachlichen Kompetenzen werden soweit überprüft, als sie beobachtbar und mit Kriterien bewertbar sind.
+4. IDAF-Elemente
+IDAF Modul 1
+IDAF Modul 2
+IDAF Modul 3
+IDAF Modul 4
+
+Wirtschaft & Recht und Deutsch (Praktikumsbericht kaufm. Praktikum)
+Zwei BM-Fächer gemäss Vorgabe Schulleitung
+Deutsch und Fremdsprache Sprachaufenthalt (Bericht Sprachaufenthalt)
+Zwei BM-Fächer gemäss Vorgabe Schulleitung
+
+Die Details sind im Papier „Reglement IDAF“ geregelt.
+5. Beispiele von IDAF-Themen
+Sem.
+
+Richtwerte
+Lektionen
+
+Fachbereiche
+
+Thema
+
+Mögliche Form der Bewertung
+
+3
+
+6
+
+Deutsch - Geschichte
+
+Urheberrechte im Laufe der Zeit untersuchen
+
+Schriftliche Arbeit
+
+6
+
+Deutsch - Geschichte
+
+Vorschriftliche Quellen und schriftliche Quellen vergleichen
+
+Präsentation
+
+4
+
+Deutsch - Englisch
+
+Mediation
+
+Mündlich
+
+8
+
+Deutsch - Wirtschaft und
+Recht
+
+Werbung in den Medien
+
+Präsentation
+
+8
+
+Wirtschaft und Recht - FRW
+
+Erstellung eines Werbekonzepts mit Kalkulation
+
+Schriftliche Arbeit
+
+7
+
+Geschichte – Deutsch –
+Wirtschaft und Recht
+
+Alltag früher und heute vergleichen
+
+Dokumentation
+
+3
+
+Seite 208
+
+Lehrplan
+Informatikmittelschule 2015
+
+6. IDPA
+Die Einzelheiten zur IDPA werden in einem besonderen Reglement „Reglement interdisziplinäre Projektarbeit IMS“ festgelegt.
+7. Note „Interdisziplinäres Arbeiten“ in der BM
+Die Note für das interdisziplinäre Arbeiten ergibt sich je zur Hälfte aus der Note für die Interdisziplinäre Projektarbeit und der Erfahrungsnote IDAF.
+(BMV Art. 24, Abs. 5). Die Erfahrungsnote IDAF wird aus dem Durschnitt der 6 Arbeiten auf eine halbe oder ganze Note gerundet. Die Note der
+IDPA wird ebenfalls auf eine halbe oder ganze Note gerundet.
+
+Seite 209
+
+423.123
+
+Anhang 15 * (Stand 1. August 2018)
 
 1. Stundentafel Fachmittelschule
 A. Obligatorische Fächer
@@ -234031,7 +289399,10 @@ Sport
 *
 
 Anhang 15 zur Verordnung über die Mittelschulen (Mittelschulverordnung) vom 3. Juni
-2015 (SAR 423.123)
+2015 (SAR 423.123). Dieser Anhang gilt für Schülerinnen und Schüler, die den Lehrgang
+vor dem Schuljahr 2018/19 begonnen haben. Dieser Anhang gilt je nach Wunsch auch für
+Schülerinnen und Schüler des Bereichs Erziehung und Gestaltung, die den Lehrgang im
+Schuljahr 2017/18 begonnen haben.
 
 1
 
@@ -234060,11 +289431,6 @@ absolvieren
 
 34
 
-4.2 Bereich Gesundheit
-Naturwissenschaften mit Praktikum
-Psychologie/Pädagogik
-Total Wochenlektionen 2)
-
 3
 2
 32 bzw.
@@ -234075,13 +289441,30 @@ Total Wochenlektionen 2)
 30 bzw.
 30,5
 
+4.2 Bereich Gesundheit
+Naturwissenschaften mit Praktikum
+Psychologie/Pädagogik
+Total Wochenlektionen 2)
+
 34
+
+3
+2
+32 bzw.
+32,5
+
+3
+2
+30 bzw.
+30,5
 
 4.3 Bereich Soziale Arbeit
 Individuum und Gesellschaft
 Psychologie/Pädagogik
 Total Wochenlektionen 2)
 
+34
+
 3
 2
 32 bzw.
@@ -234091,8 +289474,6 @@ Total Wochenlektionen 2)
 2
 30 bzw.
 30,5
-
-34
 
 4.4 Bereich Erziehung und
 Gestaltung
@@ -234100,16 +289481,6 @@ Psychologie/Pädagogik
 Gestalten
 Instrument
 Total Wochenlektionen 2)
-
-3
-2
-32 bzw.
-32,5
-
-3
-2
-30 bzw.
-30,5
 
 1
 35
@@ -234131,7 +289502,8 @@ Total Wochenlektionen 2)
 Für den Bereich Erziehung und Gestaltung ist Musik obligatorisch.
 Durchschnitt beider Semester
 **
-Die Aufteilung der Jahreslektion auf das 3. und 4. Semester kann unterschiedlich erfolgen. Die Schulleitung setzt die Aufteilung fest.
+Die Aufteilung der Jahreslektion auf das 3. und 4. Semester kann unterschiedlich
+erfolgen. Die Schulleitung setzt die Aufteilung fest.
 2)
 
 ***
@@ -234140,6 +289512,252 @@ Die Aufteilung der Jahreslektion auf das 3. und 4. Semester kann unterschiedlich
 
 Die Aufteilung der 2,5 Jahreslektionen auf das 4. und 5. Semester kann unterschiedlich
 erfolgen (2/3 oder 3/2). Die Schulleitung setzt die Aufteilung fest.
+
+423.123
+B. Freifächer
+Französisch
+Italienisch
+Bildnerisches Gestalten und Musik
+Informatik
+Psychologie/Pädagogik
+Gestalterisches Werken
+
+1.
+3
+3
+2
+
+Klasse
+2.
+3
+3
+2
+2
+2
+2
+
+3.
+3
+3
+2
+2
+2
+2
+
+2. Ausschreibung von weiteren Freifächern und Freikursen
+Die Schulen bestimmen im Rahmen des ihnen zur Verfügung stehenden Stundenkontingents, was für weitere Freifächer und Freikurse sie ausschreiben wollen.
+
+3. Durchführung der Freifächer und Freikurse
+Über die Durchführung sämtlicher Freifächer und Freikurse entscheidet die
+Schulleitung gemäss den Vorgaben des Regierungsrats.
+
+3
+
+423.123
+
+Anhang 15a * (Stand 1. August 2018)
+
+1. Stundentafel Fachmittelschule
+A. Obligatorische Fächer
+1.
+
+Klasse
+2.
+
+3.
+
+4
+3
+3
+2
+
+4
+3
+3
+-
+
+4
+3
+3
+-
+
+3
+2
+2
+-
+
+3
+1 1)
+1 1)
+3
+
+3
+3
+-
+
+2
+2
+2
+2
+
+3
+-
+
+3
+-
+
+2
+3
+
+2
+3
+
+2
+3
+
+1. Grundlagenfächer
+a) Sprachen und Kommunikation
+Deutsch
+Französisch oder Italienisch
+Englisch
+Informatik
+b) Mathematik und
+Naturwissenschaften
+Mathematik
+Naturwissenschaften
+Biologie
+Chemie
+Physik
+c) Sozialwissenschaften
+Gesellschaftswissenschaften
+Geschichte
+Geografie
+Wirtschaft und Recht
+Psychologie/Pädagogik
+d) Musische Fächer und Sport
+Bildnerisches Gestalten oder Musik 2)
+Sport
+
+*
+
+Anhang 15a zur Verordnung über die Mittelschulen (Mittelschulverordnung) vom 3. Juni
+2015 (SAR 423.123)
+
+1
+
+423.123
+A. Obligatorische Fächer
+2. Berufspraktikum
+
+3. Projektunterricht und selbst- ständige
+Arbeit
+4. Berufsfeldbezogene Fächer
+4.1 Bereich Kommunikation
+Medienkunde
+Informatik
+Total Wochenlektionen 4)
+
+Klasse
+1.
+2.
+In der 1. oder 2. Klasse
+haben die Schülerinnen
+und Schüler ein Berufspraktikum von in der
+Regel drei Wochen zu
+absolvieren
+2,5 3)
+
+3.
+-
+
+32
+
+3
+2
+32 bzw.
+32,5
+
+3
+2
+30 bzw.
+30,5
+
+4.2 Bereich Gesundheit
+Naturwissenschaften mit Praktikum
+Psychologie/Pädagogik
+Total Wochenlektionen 4)
+
+32
+
+3
+2
+32 bzw.
+32,5
+
+3
+2
+30 bzw.
+30,5
+
+4.3 Bereich Soziale Arbeit
+Individuum und Gesellschaft
+Psychologie/Pädagogik
+Total Wochenlektionen 4)
+
+32
+
+3
+2
+32 bzw.
+32,5
+
+3
+2
+30 bzw.
+30,5
+
+-
+
+2
+2
+2
+33 bzw.
+33,5
+
+2
+2
+2
+31 bzw.
+31,5
+
+4.4 Bereich Erziehung und
+Gestaltung
+Psychologie/Pädagogik
+Gestalterisches Werken
+Bildnerisches Gestalten oder Musik 5)
+Total Wochenlektionen 4)
+
+1)
+
+32
+
+Die Aufteilung der Jahreslektion auf das 3. und 4. Semester kann unterschiedlich erfolgen.
+Die Schulleitung setzt die Aufteilung fest.
+2)
+Eine Lektion Instrumentalunterricht zusätzlich zu den zwei Lektionen im Grundlagenfach
+Musik.
+3)
+Die Aufteilung der 2,5 Jahreslektionen auf das 4. und 5. Semester kann unterschiedlich
+erfolgen (2/3 oder 3/2). Die Schulleitung setzt die Aufteilung fest.
+4)
+Durchschnitt beider Semester
+5)
+Wahlpflicht: Wird als Grundlagenfach Bildnerisches Gestalten gewählt, muss das
+berufsfeldbezogene Fach Musik (ohne Instrumentalunterricht) belegt werden. Wird als
+Grundlagenfach Musik (mit Instrumentalunterricht) gewählt, muss das berufsfeldbezogene
+Fach Bildnerisches Gestalten belegt werden.
+
+2
 
 423.123
 B. Freifächer
