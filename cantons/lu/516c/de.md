@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "516c"
 title: "Studienreglement über die Ausbildung der Pädagogischen Hochschule Luzern im Bereich der Berufsbildung"
 lang: "de"
-version: "2014-08-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/516c/versions/2529/show_as_json"
+version: "2018-08-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/516c/versions/3285/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11875"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Studienreglement<br>über die Ausbildung der Pädagogischen Hochschule Luzern im
 
 (PH-Berufsbildungsreglement)
 
-vom 14.02.2014 (Stand 01.08.2014)
+vom 14.02.2014 (Stand 01.08.2018)
 
 Der Rektor der Pädagogischen Hochschule Luzern,
 
@@ -59,6 +59,14 @@ beschliesst:
 ###### Art. 4 Grundsätze
 
 <sup>1</sup> Die Aufnahme in einen Studiengang der PH Luzern richtet sich nach den massgebenden Bundeserlassen, sofern diese in den Ausführungsbestimmungen nicht ergänzt werden.
+
+###### Art. 4a \* Persönliche Voraussetzungen für die Aufnahme
+
+<sup>1</sup> Bewerberinnen und Bewerber müssen für die Aufnahme in einen Studiengang der PH Luzern die persönlichen Voraussetzungen, die für die Ausübung des Lehrberufs relevant sind, erfüllen.
+
+<sup>2</sup> Für die Abklärung der persönlichen Voraussetzungen der Bewerberinnen und Bewerber kann ein aktueller Auszug aus dem Strafregister verlangt werden. Bei Wohnsitz im Ausland ist eine gleichwertige Urkunde vorzulegen. Die Rektorin oder der Rektor kann von den Bewerberinnen und Bewerbern zusätzliche Auskünfte und Unterlagen verlangen.
+
+<sup>3</sup> Die Aufnahme in einen Studiengang der PH Luzern wird verweigert, wenn die persönlichen Voraussetzungen fehlen.
 
 ###### Art. 5 Anerkennung von Vorleistungen
 
@@ -240,12 +248,14 @@ G 2014 168
 | Element | Beschlussdatum | Inkrafttreten | Änderung | Fundstelle G |
 |---|---|---|---|---|
 | Erlass | 14.02.2014 | 01.08.2014 | Erstfassung | G 2014 168 |
+| Art. 4a | 30.05.2018 | 01.08.2018 | eingefügt | G 2018-041 |
 
 # Änderungstabelle - nach Beschlussdatum
 
 | Beschlussdatum | Inkrafttreten | Element | Änderung | Fundstelle G |
 |---|---|---|---|---|
 | 14.02.2014 | 01.08.2014 | Erlass | Erstfassung | G 2014 168 |
+| 30.05.2018 | 01.08.2018 | Art. 4a | eingefügt | G 2018-041 |
 
 [^1]: SRL Nr. 516
 [^2]: Bundesgesetz über die Berufsbildung (Berufsbildungsgesetz, BBG) vom 13. Dezember 2002 (SR 412.10); Verordnung über die Berufsbildung (Berufsbildungsverordnung, BBV) vom 19. November 2003 (SR 412.101); Verordnung des WBF über Mindestvorschriften für die Anerkennung von Bildungsgängen und Nachdiplomstudien der höheren Fachschulen (MiVo-HF) vom 11. März 2005 (SR 412.101.61); Verordnung über die eidgenössische Berufsmaturität (Berufsmaturitätsverordnung, BMV) vom 24. Juni 2009 (SR 412.103.1). Auf diese Erlasse wird im Folgenden nicht mehr hingewiesen.
