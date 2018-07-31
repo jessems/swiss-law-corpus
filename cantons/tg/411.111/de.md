@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "411.111"
 title: "Verordnung des Regierungsrates über die Volksschule"
 lang: "de"
-version: "2018-01-20"
-source: "https://www.lexfind.ch/tolv/90926/de"
+version: "2018-08-01"
+source: "https://www.lexfind.ch/tolv/90928/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18316"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 411.111
 
 Verordnung des Regierungsrates über die Volksschule
-vom 11. Dezember 2007 (Stand 20. Januar 2018)
+vom 11. Dezember 2007 (Stand 1. August 2018)
 
 1. Aufsicht und kantonale Leistungen
 1.1. … *
@@ -317,8 +317,7 @@ und mit den Erziehungsberechtigten zu besprechen. *
 2 Für die Zuteilung in einen Typ, ein Niveau oder einen Leistungszug mit Anforderungen, die im Vergleich zum Antrag oder zur vorgesehenen Zuteilung höher liegen,
 kann eine Prüfung abgelegt werden.
 3 Die für die Sekundarschule verantwortliche Gemeinde nimmt die Zuteilung vor. *
-4 Das Departement erlässt ergänzende Bestimmungen, insbesondere zur Zuteilung in
-Fächern mit Niveauführung, mit denen erst in der Sekundarschule begonnen wird.
+4 Das Departement erlässt ergänzende Bestimmungen. *
 § 25
 Niveauunterricht in der Sekundarschule
 1 Die Niveaugruppen sind typenübergreifend, das heisst unter Einbezug des ganzen
@@ -426,9 +425,11 @@ RRV Volksschule (RRV VG)
 3 Sie werden im Zeugnis vermerkt.
 § 35b * Dispensationen
 1 Ist ein Schüler oder eine Schülerin nicht in der Lage, individuelle minimale Lernziele zu erreichen, und ist er oder sie einer besonders hohen schulischen Belastung
-ausgesetzt, kann mit dem Einverständnis der Erziehungsberechtigten eine Dispensation von einem Fach erfolgen. Die Dispensation ist der Schulaufsicht vorgängig zur
-Kenntnis zu bringen.
-2 Nicht besuchte Lektionen sind durch geeignete fördernde Massnahmen zu kompensieren.
+ausgesetzt, kann eine Dispensation von einem Fach erfolgen. *
+1bis In den Fremdsprachen entscheidet die Schulleitung auf Antrag der Erziehungsberechtigten oder auf Antrag der Lehrperson nach Rücksprache mit den Erziehungsberechtigten über eine Dispensation. *
+1ter In den übrigen Fällen entscheidet die Schulbehörde oder die Schulleitung mit
+dem Einverständnis der Erziehungsberechtigten. Die Dispensation ist der Schulaufsicht vorgängig zur Kenntnis zu bringen. *
+2 Dispensierte Schüler und Schülerinnen sind durch geeignete Massnahmen zu fördern. *
 3 § 35a Absätze 2 und 3 gelten sinngemäss.
 § 36
 Arbeitseinsätze
@@ -443,16 +444,18 @@ Förderung von Kindern mit besonderen Begabungen *
 1 Der Förderung besonders begabter Kinder ist durch eine individuelle Betreuung
 und durch die Einrichtung spezifischer Programme und Organisationsformen Rechnung zu tragen.
 2 Die Förderung geschieht in der Regel integriert in den Regelklassenunterricht.
-3 Die Schulgemeinde kann Abweichungen im Stundenplan und Absenzen bewilligen,
-die für die Teilnahme an spezifischen Förderprogrammen unabhängig der Fachrichtung erforderlich sind. Sie hat hierzu die Zustimmung der Schulaufsicht einzuholen,
-soweit in einem Semester durchschnittlich mehr als zwei Wochenlektionen betroffen
-sind. *
 
 11
 
 411.111
 
 RRV Volksschule (RRV VG)
+
+Die Schulgemeinde kann Abweichungen im Stundenplan und Absenzen bewilligen,
+die für die Teilnahme an spezifischen Förderprogrammen unabhängig der Fachrichtung erforderlich sind. Sie hat hierzu die Zustimmung der Schulaufsicht einzuholen,
+soweit in einem Semester durchschnittlich mehr als zwei Wochenlektionen betroffen
+sind. *
+3
 
 § 38
 Begabtenförderung in Sport und Musik
@@ -489,9 +492,6 @@ Kind für den Kindergarten als angemeldet gilt, sofern sie nicht schriftlich bis
 wird die Information mit dem Hinweis, dass auch bei einer Verschiebung der Kin dergarten zwei Jahre dauert.
 3 Trifft die Erklärung zur Verschiebung des Kindergarteneintritts nach dem 1. März
 bei der Schulgemeinde ein, kann sie unter Vorbehalt von § 42 Absatz 2 nur berücksichtigt werden, sofern dies schulorganisatorisch möglich ist.
-§ 42 *
-Vorverlegen und Hinausschieben von Ein- und Übertritt
-1 Ein Vorverlegen des Eintritts in den Kindergarten oder des Übertritts in die Primarschule erfolgt nach den Regelungen des Überspringens einer Klasse. *
 
 12
 
@@ -499,9 +499,11 @@ RRV Volksschule (RRV VG)
 
 411.111
 
-Ein Hinausschieben des Eintritts in den Kindergarten oder des Übertritts in die Primarschule ist möglich, wenn mit dem vorgesehenen Eintritt oder Übertritt die schulische oder persönliche Entwicklung gefährdet wäre.
+§ 42 *
+Vorverlegen und Hinausschieben von Ein- und Übertritt
+1 Ein Vorverlegen des Eintritts in den Kindergarten oder des Übertritts in die Primarschule erfolgt nach den Regelungen des Überspringens einer Klasse. *
+2 Ein Hinausschieben des Eintritts in den Kindergarten oder des Übertritts in die Primarschule ist möglich, wenn mit dem vorgesehenen Eintritt oder Übertritt die schulische oder persönliche Entwicklung gefährdet wäre.
 3 Ein Ein- oder Übertritt kann in Ausnahmefällen rückgängig gemacht werden. *
-2
 
 6. Religionsunterricht
 § 43 *
@@ -619,9 +621,9 @@ Titel 1.3.
 § 23b
 § 24 Abs. 1
 § 24 Abs. 3
+§ 24 Abs. 4
 § 26 Abs. 2
 § 28 Abs. 2
-§ 28 Abs. 2, 1.
 
 Beschluss
 11.12.2007
@@ -664,8 +666,8 @@ Beschluss
 28.05.2013
 03.05.2016
 03.05.2016
+06.03.2018
 03.05.2016
-28.09.2010
 28.09.2010
 
 Inkrafttreten
@@ -709,8 +711,8 @@ Inkrafttreten
 01.01.2014
 01.08.2016
 01.08.2016
+01.08.2018
 01.08.2016
-01.01.2011
 01.01.2011
 
 Änderung
@@ -756,7 +758,7 @@ geändert
 geändert
 geändert
 geändert
-eingefügt
+geändert
 
 Amtsblatt
 ABl. 50/2007
@@ -799,14 +801,15 @@ ABl. 50/2007
 22/2013
 19/2016
 19/2016
+10/2018
 19/2016
-39/2010
 39/2010
 
 15
 
 411.111
 Element
+§ 28 Abs. 2, 1.
 § 28 Abs. 2, 1.
 § 28 Abs. 2, 1.
 § 28 Abs. 2, 2.
@@ -827,6 +830,10 @@ Element
 § 35
 § 35a
 § 35b
+§ 35b Abs. 1
+§ 35b Abs. 1bis
+§ 35b Abs. 1ter
+§ 35b Abs. 2
 § 36 Abs. 4
 § 37
 § 37 Abs. 3
@@ -850,6 +857,7 @@ Element
 RRV Volksschule (RRV VG)
 
 Beschluss
+28.09.2010
 28.05.2013
 03.05.2016
 28.09.2010
@@ -870,6 +878,10 @@ Beschluss
 03.05.2016
 03.05.2016
 03.05.2016
+06.03.2018
+06.03.2018
+06.03.2018
+06.03.2018
 28.09.2010
 28.05.2013
 03.05.2016
@@ -889,6 +901,7 @@ Beschluss
 28.09.2010
 
 Inkrafttreten
+01.01.2011
 01.01.2014
 01.08.2016
 01.01.2011
@@ -909,6 +922,10 @@ Inkrafttreten
 01.08.2016
 01.08.2016
 01.08.2016
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
 01.01.2011
 01.01.2014
 01.08.2016
@@ -928,6 +945,7 @@ Inkrafttreten
 01.01.2011
 
 Änderung
+eingefügt
 geändert
 geändert
 eingefügt
@@ -948,6 +966,10 @@ aufgehoben
 aufgehoben
 eingefügt
 eingefügt
+geändert
+eingefügt
+eingefügt
+geändert
 aufgehoben
 Titel geändert
 eingefügt
@@ -967,6 +989,7 @@ eingefügt
 geändert
 
 Amtsblatt
+39/2010
 22/2013
 19/2016
 39/2010
@@ -987,6 +1010,10 @@ Amtsblatt
 19/2016
 19/2016
 19/2016
+10/2018
+10/2018
+10/2018
+10/2018
 39/2010
 22/2013
 19/2016
