@@ -4,855 +4,413 @@ sr: "412.101.222.24"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/630"
 title: "Verordnung des SBFI vom 25. Oktober 2016 über die berufliche Grundbildung Geigenbauerin/Geigenbauer mit eidgenössischem Fähigkeitszeugnis (EFZ)"
 lang: "de"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/630/20180101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2016-630-20180101-de-pdf-a.pdf"
-format: "pdf"
+version: "2018-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/630/20180801/de/xml/fedlex-data-admin-ch-eli-cc-2016-630-20180801-de-xml-2.xml"
+format: "akn"
 ---
 
-Verordnung des SBFI
-über die berufliche Grundbildung
-
 412.101.222.24
 
-Geigenbauerin/Geigenbauer
-mit eidgenössischem Fähigkeitszeugnis (EFZ)
-vom 25. Oktober 2016 (Stand am 1. Januar 2018)
+Verordnung des SBFI<br>über die berufliche Grundbildung<br>Geigenbauerin/Geigenbauer <br>mit eidgenössischem Fähigkeitszeugnis (EFZ)
 
-54213
+vom 25. Oktober 2016 (Stand am 1. August 2018)
 
-Geigenbauerin EFZ/Geigenbauer EFZ
-Luthière CFC/Luthier CFC
-Liutaia AFC/Liutaio AFC
+| 54213 | Geigenbauerin EFZ/Geigenbauer EFZ Luthière CFC/Luthier CFC Liutaia AFC/Liutaio AFC |
+|---|---|
 
 Das Staatssekretariat für Bildung, Forschung und Innovation (SBFI),
-gestützt auf Artikel 19 des Berufsbildungsgesetzes vom 13. Dezember 20021,
-auf Artikel 12 der Berufsbildungsverordnung vom 19. November 20032 (BBV)
-und auf Artikel 4 Absatz 4 der Jugendarbeitsschutzverordnung
-vom 28. September 20073 (ArGV 5),
-verordnet:4
 
-1. Abschnitt: Gegenstand und Dauer
-Art. 1
+gestützt auf Artikel 19 des Berufsbildungsgesetzes vom 13. Dezember 2002[^1], <br>auf Artikel 12 der Berufsbildungsverordnung vom 19. November 2003[^2] (BBV) <br>und auf Artikel 4 Absatz 4 der Jugendarbeitsschutzverordnung <br>vom 28. September 2007[^3] (ArGV 5),
 
-Berufsbild
+verordnet:*[^4]*
 
-Geigenbauerinnen und Geigenbauer auf Stufe EFZ beherrschen namentlich die
-folgenden Tätigkeiten und zeichnen sich durch folgende Kenntnisse, Fähigkeiten
-und Haltungen aus:
-a.
+# 1. Abschnitt: Gegenstand und Dauer
 
-Sie befassen sich vorwiegend mit Instrumenten der Geigenfamilie, das heisst
-mit Geigen, Bratschen und Celli und je nach Ausrichtung des Ateliers auch
-mit Kontrabässen und anderen Streichinstrumenten, im Wissen um ihre kulturgeschichtliche Bedeutung.
+###### Art. 1 Berufsbild
 
-b.
+Geigenbauerinnen und Geigenbauer auf Stufe EFZ beherrschen namentlich die folgenden Tätigkeiten und zeichnen sich durch folgende Kenntnisse, Fähigkeiten und Haltungen aus:
 
-Sie stellen in Handarbeit und mit maschineller Hilfe ein Streichinstrument
-als Ganzes oder Bestandteile davon her.
+- a. Sie befassen sich vorwiegend mit Instrumenten der Geigenfamilie, das heisst mit Geigen, Bratschen und Celli und je nach Ausrichtung des Ateliers auch mit Kontrabässen und anderen Streichinstrumenten, im Wissen um ihre kulturgeschichtliche Bedeutung.
+- b. Sie stellen in Handarbeit und mit maschineller Hilfe ein Streichinstrument als Ganzes oder Bestandteile davon her.
+- c. Sie führen an Streichinstrumenten Service- und Reparaturarbeiten aus.
+- d. Sie setzen die im Geigenbau üblichen Werkzeuge zur Bearbeitung von Holz und anderen im Geigenbau verwendeten Materialien zielgerichtet ein.
+- e. Sie beraten Kundinnen und Kunden im Bereich Service- und Reparaturarbeiten sowie beim Kauf oder bei der Miete von Streichinstrumenten und deren Zubehör.
+- f. Sie beherrschen das Spielen eines Streichinstruments so, dass sie dessen klanglichen und spieltechnischen Qualitäten beurteilen können.
 
-c.
+###### Art. 2 Dauer und Beginn
 
-Sie führen an Streichinstrumenten Service- und Reparaturarbeiten aus.
+<sup>1</sup> Die berufliche Grundbildung dauert vier Jahre.
 
-d.
+<sup>2</sup> Der Beginn der beruflichen Grundbildung richtet sich nach dem Schuljahr der zuständigen Berufsfachschule.
 
-Sie setzen die im Geigenbau üblichen Werkzeuge zur Bearbeitung von Holz
-und anderen im Geigenbau verwendeten Materialien zielgerichtet ein.
+# 2. Abschnitt: Ziele und Anforderungen
 
-AS 2016 3751
-1
-SR 412.10
-2
-SR 412.101
-3
-SR 822.115
-4
-Fassung gemäss Ziff. I 167 der V des SBFI vom 24. Nov. 2017 über die Änderung von
-Bildungsverordnungen betreffend das Verbot gefährlicher Arbeiten, in Kraft seit
-1. Jan. 2018 (AS 2017 7331).
+###### Art. 3 Grundsätze
 
-1
+<sup>1</sup> Die Ziele und die Anforderungen der beruflichen Grundbildung werden in Form von Handlungskompetenzen, gruppiert nach Handlungskompetenzbereichen, festgelegt.
 
-412.101.222.24
+<sup>2</sup> Die Handlungskompetenzen umfassen Fach-, Methoden-, Sozial- und Selbstkompetenzen.
 
-Berufsbildung
+<sup>3</sup> Beim Aufbau der Handlungskompetenzen arbeiten alle Lernorte zusammen. Sie koordinieren die Inhalte der Ausbildung und der Qualifikationsverfahren.
 
-e.
-
-Sie beraten Kundinnen und Kunden im Bereich Service- und Reparaturarbeiten sowie beim Kauf oder bei der Miete von Streichinstrumenten und deren
-Zubehör.
-
-f.
-
-Sie beherrschen das Spielen eines Streichinstruments so, dass sie dessen
-klanglichen und spieltechnischen Qualitäten beurteilen können.
-
-Art. 2
-
-Dauer und Beginn
-
-1 Die berufliche Grundbildung dauert vier Jahre.
-2 Der Beginn der beruflichen Grundbildung richtet sich nach dem Schuljahr der
-
-zuständigen Berufsfachschule.
-
-2. Abschnitt: Ziele und Anforderungen
-Art. 3
-
-Grundsätze
-
-1 Die Ziele und die Anforderungen der beruflichen Grundbildung werden in Form
-
-von Handlungskompetenzen, gruppiert nach Handlungskompetenzbereichen, festgelegt.
-2 Die Handlungskompetenzen umfassen Fach-, Methoden-, Sozial- und Selbstkom-
-
-petenzen.
-3 Beim Aufbau der Handlungskompetenzen arbeiten alle Lernorte zusammen. Sie
-
-koordinieren die Inhalte der Ausbildung und der Qualifikationsverfahren.
-Art. 4
-
-Handlungskompetenzen
+###### Art. 4 Handlungskompetenzen
 
 Die Ausbildung umfasst in den folgenden Handlungskompetenzbereichen die nachstehenden Handlungskompetenzen:
 
-2
+- a.
+  Vorbereiten und Planen von Arbeiten:
+  - 1. Arbeitsplatz einrichten,
+  - 2. Neubau, Reparatur und Restaurierung planen,
+  - 3. Instrumente und Bögen dokumentieren,
+  - 4. Material auswählen und besorgen,
+  - 5. Spezialwerkzeuge und Hilfsmittel herstellen,
+  - 6. Kundinnen und Kunden fachbezogen beraten,
+  - 7. Arbeitssicherheits- und Umweltschutzvorgaben umsetzen;
+- b.
+  Bauen von Streichinstrumenten:
+  - 1. Holz zurichten,
+  - 2. Zargenkranz anfertigen,
+  - 3. Boden und Decke herstellen,
+  - 4. Hals, Schnecke, Griffbrett und Obersattel herstellen,
+  - 5. Instrument zusammenbauen,
+  - 6. Oberflächen behandeln,
+  - 7. Instrument spielfertig machen,
+  - 8. Instrument spielen und reglieren;
+- c.
+  Durchführen von Servicearbeiten und Reparaturen an Streichinstrumenten:
+  - 1. Servicearbeiten ausführen,
+  - 2. Verleimungen lösen,
+  - 3. schadhafte Teile sichern,
+  - 4. schadhafte Teile ergänzen,
+  - 5. schadhafte Teile ersetzen,
+  - 6. Oberflächenbehandlungen reinigen und retuschieren;
+- d.
+  Arbeiten an Bögen:
+  - 1. Servicearbeiten ausführen,
+  - 2. einfache Reparaturarbeiten ausführen.
 
-a.
+# 3. Abschnitt: Arbeitssicherheit, Gesundheitsschutz und Umweltschutz
 
-Vorbereiten und Planen von Arbeiten:
-1. Arbeitsplatz einrichten,
-2. Neubau, Reparatur und Restaurierung planen,
-3. Instrumente und Bögen dokumentieren,
-4. Material auswählen und besorgen,
-5. Spezialwerkzeuge und Hilfsmittel herstellen,
-6. Kundinnen und Kunden fachbezogen beraten,
-7. Arbeitssicherheits- und Umweltschutzvorgaben umsetzen;
+###### Art. 5[^5]
 
-b.
+<sup>1</sup> Die Anbieter der Bildung geben den Lernenden zu Beginn und während der Bildung Vorschriften und Empfehlungen zur Arbeitssicherheit, zum Gesundheitsschutz und zum Umweltschutz, insbesondere zur Gefahrenkommunikation (Gefahrensymbole, Piktogramme, Gebotszeichen) in diesen drei Bereichen, ab und erklären sie ihnen.
 
-Bauen von Streichinstrumenten:
-1. Holz zurichten,
-2. Zargenkranz anfertigen,
-3. Boden und Decke herstellen,
-4. Hals, Schnecke, Griffbrett und Obersattel herstellen,
-5. Instrument zusammenbauen,
+<sup>2</sup> Diese Vorschriften und Empfehlungen werden an allen Lernorten vermittelt und in den Qualifikationsverfahren berücksichtigt.
 
-Berufliche Grundbildung Geigenbauerin/Geigenbauer mit EFZ.
-V des SBFI
+<sup>3</sup> Den Lernenden wird an allen Lernorten das Wissen über nachhaltige Entwicklung, insbesondere über den Ausgleich zwischen gesellschaftlichen, ökologischen und wirtschaftlichen Interessen, vermittelt.
 
-6.
-7.
-8.
+<sup>4</sup> In Abweichung von Artikel 4 Absatz 1 ArGV 5 und gemäss den Vorgaben nach Artikel 4 Absatz 4 ArGV 5 können die Lernenden entsprechend ihrem Ausbildungsstand für die im Anhang zum Bildungsplan aufgeführten Arbeiten herangezogen werden.
 
-412.101.222.24
+<sup>5</sup> Voraussetzung für einen Einsatz nach Absatz 4 ist, dass die Lernenden entsprechend den erhöhten Gefährdungen ausgebildet, angeleitet und überwacht werden; diese besonderen Vorkehrungen werden im Anhang zum Bildungsplan als begleitende Massnahmen der Arbeitssicherheit und des Gesundheitsschutzes festgelegt.
 
-Oberflächen behandeln,
-Instrument spielfertig machen,
-Instrument spielen und reglieren;
+# 4. Abschnitt: Umfang der Bildung an den einzelnen Lernorten und Unterrichtssprache
 
-c.
+###### Art. 6 Bildung in beruflicher Praxis im Betrieb und an vergleichbaren Lernorten
 
-Durchführen von Servicearbeiten und Reparaturen an Streichinstrumenten:
-1. Servicearbeiten ausführen,
-2. Verleimungen lösen,
-3. schadhafte Teile sichern,
-4. schadhafte Teile ergänzen,
-5. schadhafte Teile ersetzen,
-6. Oberflächenbehandlungen reinigen und retuschieren;
+Die Bildung in beruflicher Praxis im Betrieb umfasst über die ganze Dauer der beruflichen Grundbildung im Durchschnitt 3¾ Tage pro Woche.
 
-d.
+###### Art. 7 Berufsfachschule
 
-Arbeiten an Bögen:
-1. Servicearbeiten ausführen,
-2. einfache Reparaturarbeiten ausführen.
+<sup>1</sup> Der obligatorische Unterricht an der Berufsfachschule umfasst 1840 Lektionen. Diese teilen sich gemäss nachfolgender Tabelle auf:
 
-3. Abschnitt: Arbeitssicherheit, Gesundheitsschutz und Umweltschutz
-Art. 55
-1 Die Anbieter der Bildung geben den Lernenden zu Beginn und während der Bil-
+| Unterricht | 1. Lehrjahr | 2. Lehrjahr | 3. Lehrjahr | 4. Lehrjahr | Total |
+|---|---|---|---|---|---|
+| a. Berufskenntnisse |  |  |  |  |  |
+| – Vorbereiten und Planen von Arbeiten | 140 | 140 | 150 | 140 | 570 |
+| – Bauen von StreichinstrumentenDurchführen von Servicearbeiten und Reparaturen an StreichinstrumentenArbeiten an Bögen | 150 | 150 | 180 | 150 | 630 |
+| Total Berufskenntnisse | 290 | 290 | 330 | 290 | 1200 |
+| b. Allgemeinbildung | 120 | 120 | 120 | 120 | 480 |
+| c. Sport | 40 | 40 | 40 | 40 | 160 |
+| Total Lektionen | 450 | 450 | 490 | 450 | 1840 |
 
-dung Vorschriften und Empfehlungen zur Arbeitssicherheit, zum Gesundheitsschutz
-und zum Umweltschutz, insbesondere zur Gefahrenkommunikation (Gefahrensymbole, Piktogramme, Gebotszeichen) in diesen drei Bereichen, ab und erklären sie
-ihnen.
-2 Diese Vorschriften und Empfehlungen werden an allen Lernorten vermittelt und in
+<sup>2</sup> Geringfügige Abweichungen von der vorgegebenen Anzahl Lektionen pro Lehrjahr innerhalb eines Handlungskompetenzbereichs sind in Absprache mit den zuständigen kantonalen Behörden und den zuständigen Organisationen der Arbeitswelt möglich. Das Erreichen der vorgegebenen Bildungsziele muss in jedem Fall gewährleistet sein.
 
-den Qualifikationsverfahren berücksichtigt.
-3 Den Lernenden wird an allen Lernorten das Wissen über nachhaltige Entwicklung,
+<sup>3</sup> Für den allgemeinbildenden Unterricht gilt die Verordnung des SBFI vom 27. April 2006[^6] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
 
-insbesondere über den Ausgleich zwischen gesellschaftlichen, ökologischen und
-wirtschaftlichen Interessen, vermittelt.
-4 In Abweichung von Artikel 4 Absatz 1 ArGV 5 und gemäss den Vorgaben nach
+<sup>4</sup> Unterrichtssprache ist in der Regel die Landessprache des Schulortes. Die Kantone können neben der Landessprache des Schulortes andere Unterrichtssprachen zulassen.
 
-Artikel 4 Absatz 4 ArGV 5 können die Lernenden entsprechend ihrem Ausbildungsstand für die im Anhang zum Bildungsplan aufgeführten Arbeiten herangezogen
-werden.
-5 Voraussetzung für einen Einsatz nach Absatz 4 ist, dass die Lernenden entspre-
+<sup>5</sup> Zweisprachiger Unterricht in der Landessprache des Schulortes und in einer weiteren Landessprache oder in Englisch ist empfohlen.
 
-chend den erhöhten Gefährdungen ausgebildet, angeleitet und überwacht werden;
-diese besonderen Vorkehrungen werden im Anhang zum Bildungsplan als begleitende Massnahmen der Arbeitssicherheit und des Gesundheitsschutzes festgelegt.
+###### Art. 8 Überbetriebliche Kurse
 
-5
+<sup>1</sup> Die überbetrieblichen Kurse umfassen 41 Tage zu 8 Stunden.
 
-Fassung gemäss Ziff. II 167 der V des SBFI vom 24. Nov. 2017 über die Änderung von
-Bildungsverordnungen betreffend das Verbot gefährlicher Arbeiten, in Kraft seit
-1. Jan. 2018 (AS 2017 7331).
+<sup>2</sup> Die Tage und die Inhalte sind wie folgt auf 5 Kurse aufgeteilt:
 
-3
+| Lehrjahr | Kurse | Handlungskompetenzbereiche/Handlungskompetenzen | Dauer |
+|---|---|---|---|
+| 1 | Kurs 1 | Werkzeuge – Arbeitsplatz einrichten– Spezialwerkzeuge und Hilfsmittel herstellen– Arbeitssicherheits- und Umweltschutzvorgaben umsetzen | [tab] 2 Tage |
+| 1 | Kurs 2 | Maschinen – Arbeitsplatz einrichten– Holz zurichten– Arbeitssicherheits- und Umweltschutzvorgaben umsetzen | [tab] 4 Tage |
+| 2−4 | Kurs 3 | Dokumentation – Neubau, Reparatur oder Restaurierung planen– Instrumente und Bögen dokumentieren | [tab] 5 Tage |
+| 2+3 | Kurs 4 | Bogenreparaturen – Servicearbeiten ausführen– einfache Reparaturarbeiten ausführen– Arbeitssicherheits- und Umweltschutzvorgaben umsetzen | [tab] 5 Tage |
+| 3+4 | Kurs 5 | Reparieren/Restaurieren – Vorbereiten und Planen von Arbeiten– Durchführen von Servicearbeiten und Reparaturen an Streichinstrumenten– Arbeitssicherheits- und Umweltschutzvorgaben umsetzen | [tab]25 Tage |
 
-412.101.222.24
+<sup>3</sup> Im letzten Semester der beruflichen Grundbildung dürfen keine überbetrieblichen Kurse mehr stattfinden.
 
-Berufsbildung
+<sup>4</sup> Der genaue Zeitpunkt der Kurse und deren Aufteilung wird vom Schweizer Verband der Geigenbauer und Bogenmacher (SVGB) bestimmt.
 
-4. Abschnitt:
-Umfang der Bildung an den einzelnen Lernorten und
-Unterrichtssprache
-Art. 6
+# 5. Abschnitt: Bildungsplan
 
-Bildung in beruflicher Praxis im Betrieb und an vergleichbaren
-Lernorten
+###### Art. 9
 
-Die Bildung in beruflicher Praxis im Betrieb umfasst über die ganze Dauer der
-beruflichen Grundbildung im Durchschnitt 3¾ Tage pro Woche.
-Art. 7
+<sup>1</sup> Mit dem Inkrafttreten dieser Verordnung liegt ein Bildungsplan[^7] der zuständigen Organisation der Arbeitswelt vor.[^8]
 
-Berufsfachschule
+<sup>2</sup>
 
-1 Der obligatorische Unterricht an der Berufsfachschule umfasst 1840 Lektionen.
+Der Bildungsplan hat folgenden Inhalt:
 
-Diese teilen sich gemäss nachfolgender Tabelle auf:
-Unterricht
+- a.
+  Er enthält das Qualifikationsprofil; dieses besteht aus:
+  - 1. dem Berufsbild;
+  - 2. der Übersicht über die Handlungskompetenzbereiche und die Handlungskompetenzen;
+  - 3. dem Anforderungsniveau des Berufes.
+- b. Er führt die Inhalte der Grundbildung sowie die Bestimmungen zur Arbeitssicherheit, zum Gesundheitsschutz und zum Umweltschutz aus und bestimmt, an welchen Lernorten welche Handlungskompetenzen vermittelt und gelernt werden.
+- c.[^9] …
 
-1. Lehrjahr 2. Lehrjahr 3. Lehrjahr 4. Lehrjahr
+<sup>3</sup> Dem Bildungsplan angefügt ist das Verzeichnis der Instrumente zur Sicherstellung und Umsetzung der beruflichen Grundbildung sowie zur Förderung der Qualität mit Angabe der Bezugsquelle.[^10]
 
-a. Berufskenntnisse
-– Vorbereiten und Planen von Arbeiten
-– Bauen von Streichinstrumenten
-Durchführen von Servicearbeiten und
-Reparaturen an Streichinstrumenten
-Arbeiten an Bögen
+# 6. Abschnitt: Anforderungen an die Berufsbildnerinnen und Berufsbildner und Höchstzahl der Lernenden im Betrieb
 
-Total
+###### Art. 10 Fachliche Anforderungen an Berufsbildnerinnen und Berufsbildner
 
-140
-150
+Die fachlichen Anforderungen an eine Berufsbildnerin oder einen Berufsbildner erfüllt, wer über eine der folgenden Qualifikationen verfügt:
 
-140
-150
+- a. Geigenbauerin EFZ oder Geigenbauer EFZ mit mindestens fünf Jahren beruflicher Praxis im Lehrgebiet;
+- b. gelernte Geigenbauerin oder gelernter Geigenbauer mit mindestens fünf Jahren beruflicher Praxis im Lehrgebiet;
+- c. einschlägiger Abschluss der höheren Berufsbildung;
+- d. einschlägiger Hochschulabschluss mit mindestens fünf Jahren beruflicher Praxis im Lehrgebiet.
 
-150
-180
+###### Art. 11 Höchstzahl der Lernenden
 
-140
-150
+<sup>1</sup> Betriebe, die eine Berufsbildnerin oder einen Berufsbildner zu 100 Prozent oder zwei Berufsbildnerinnen oder Berufsbildner zu je mindestens 60 Prozent beschäftigen, dürfen eine lernende Person ausbilden.
 
-570
-630
+<sup>2</sup> Mit jeder zusätzlichen Beschäftigung einer Fachkraft zu 100 Prozent oder von zwei Fachkräften zu je mindestens 60 Prozent darf eine weitere lernende Person im Betrieb ausgebildet werden.
 
-Total Berufskenntnisse
+<sup>3</sup> Als Fachkraft gilt, wer im Fachbereich der lernenden Person über ein eidgenössisches Fähigkeitszeugnis oder über eine gleichwertige Qualifikation verfügt.
 
-290
+<sup>4</sup> In Betrieben, die nur eine lernende Person ausbilden dürfen, kann eine zweite lernende Person ihre Bildung beginnen, wenn die erste in das letzte Jahr der beruflichen Grundbildung eintritt.
 
-290
+<sup>5</sup> In besonderen Fällen kann die kantonale Behörde einem Betrieb, der seit mehreren Jahren Lernende mit überdurchschnittlichem Erfolg ausgebildet hat, die Überschreitung der Höchstzahl der Lernenden bewilligen.
 
-330
+# 7. Abschnitt: Lerndokumentation, Bildungsbericht und Leistungsdokumentationen
 
-290
+###### Art. 12 Lerndokumentation
 
-1200
+<sup>1</sup> Die lernende Person führt während der Bildung in beruflicher Praxis eine Lerndokumentation, in der sie laufend alle wesentlichen Arbeiten im Zusammenhang mit den zu erwerbenden Handlungskompetenzen festhält.
 
-b. Allgemeinbildung
-c. Sport
+<sup>2</sup> Die Berufsbildnerin oder der Berufsbildner kontrolliert und unterzeichnet die Lerndokumentation mindestens einmal pro Semester. Sie oder er bespricht sie mindestens einmal pro Semester mit der lernenden Person.
 
-120
-40
+###### Art. 13 Bildungsbericht
 
-120
-40
+<sup>1</sup> Die Berufsbildnerin oder der Berufsbildner hält am Ende jedes Semesters den Bildungsstand der lernenden Person in einem Bildungsbericht fest. Sie oder er stützt sich dabei auf die Leistungen in der beruflichen Praxis und auf Rückmeldungen über die Leistungen in der Berufsfachschule und in den überbetrieblichen Kursen. Sie oder er bespricht den Bildungsbericht mit der lernenden Person.
 
-120
-40
+<sup>2</sup> Die Berufsbildnerin oder der Berufsbildner und die lernende Person vereinbaren wenn nötig Massnahmen zum Erreichen der Bildungsziele und setzen dafür Fristen. Sie halten die getroffenen Entscheide und vereinbarten Massnahmen schriftlich fest.[^11]
 
-120
-40
+<sup>3</sup> Die Berufsbildnerin oder der Berufsbildner überprüft die Wirkung der vereinbarten Massnahmen nach der gesetzten Frist und hält den Befund im nächsten Bildungsbericht fest.
 
-480
-160
+<sup>4</sup> Werden trotz der vereinbarten Massnahmen die Ziele nicht erreicht oder ist der Ausbildungserfolg gefährdet, so teilt die Berufsbildnerin oder der Berufsbildner dies den Vertragsparteien und der kantonalen Behörde schriftlich mit.
 
-Total Lektionen
+###### Art. 14 Leistungsdokumentation in der Berufsfachschule
 
-450
+Die Berufsfachschulen dokumentieren die Leistungen der Lernenden in den unterrichteten Handlungskompetenzbereichen und in der Allgemeinbildung und stellen ihnen am Ende jedes Semesters ein Zeugnis aus.
 
-450
+###### Art. 15 Leistungsdokumentation in den überbetrieblichen Kursen
 
-490
+<sup>1</sup> Die Anbieter der überbetrieblichen Kurse dokumentieren die Leistungen der Lernenden in Form je eines Kompetenznachweises der Kurse 2, 3 und 5.[^12]
 
-450
+<sup>2</sup> Die Kompetenznachweise werden in Noten ausgedrückt. Diese fliessen ein in die Berechnung der Erfahrungsnote.
 
-1840
+# 8. Abschnitt: Qualifikationsverfahren
 
-2 Geringfügige Abweichungen von der vorgegebenen Anzahl Lektionen pro Lehr-
+###### Art. 16 Zulassung
 
-jahr innerhalb eines Handlungskompetenzbereichs sind in Absprache mit den zuständigen kantonalen Behörden und den zuständigen Organisationen der Arbeitswelt
-möglich. Das Erreichen der vorgegebenen Bildungsziele muss in jedem Fall gewährleistet sein.
-3 Für
+Zu den Qualifikationsverfahren wird zugelassen, wer die berufliche Grundbildung absolviert hat:
 
-den allgemeinbildenden Unterricht gilt die Verordnung des SBFI vom
-27. April 20066 über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
+- a. nach den Bestimmungen dieser Verordnung;
+- b. in einer vom Kanton dafür anerkannten Bildungsinstitution; oder
+- c.
+  ausserhalb eines geregelten Bildungsganges und:
+  - 1. die nach Artikel 32 BBV erforderliche Erfahrung erworben hat,
+  - 2. von dieser beruflichen Erfahrung mindestens fünf Jahre im Bereich der Geigenbauerin EFZ oder des Geigenbauers EFZ erworben hat, und
+  - 3. glaubhaft macht, den Anforderungen der jeweiligen Qualifikationsverfahren gewachsen zu sein.
 
-4 Unterrichtssprache ist in der Regel die Landessprache des Schulortes. Die Kantone
+###### Art. 17 Gegenstand
 
-können neben der Landessprache des Schulortes andere Unterrichtssprachen zulassen.
-5 Zweisprachiger Unterricht in der Landessprache des Schulortes und in einer weite-
+In den Qualifikationsverfahren ist nachzuweisen, dass die Handlungskompetenzen nach Artikel 4 erworben worden sind.
 
-ren Landessprache oder in Englisch ist empfohlen.
-Art. 8
+###### Art. 18 Umfang und Durchführung des Qualifikationsverfahrens mit Abschlussprüfung
 
-Überbetriebliche Kurse
+<sup>1</sup>
 
-1 Die überbetrieblichen Kurse umfassen 41 Tage zu 8 Stunden.
+Im Qualifikationsverfahren mit Abschlussprüfung werden die Handlungskompetenzen in den nachstehenden Qualifikationsbereichen wie folgt geprüft:
 
-6
+- a.
+  Praktische Arbeit, als vorgegebene praktische Arbeit (VPA) im Umfang von 20 Stunden. Dafür gilt Folgendes:
+  - 1. Dieser Qualifikationsbereich wird gegen Ende der beruflichen Grundbildung geprüft.
+  - 2. Die lernende Person muss zeigen, dass sie fähig ist, die geforderten Tätigkeiten fachlich korrekt sowie bedarfs- und situationsgerecht auszuführen.
+  - 3. Die Lerndokumentation und die Unterlagen der überbetrieblichen Kurse dürfen als Hilfsmittel verwendet werden.
+  - 4. Der Qualifikationsbereich umfasst die folgenden Handlungskompetenzbereiche mit den nachstehenden Gewichtungen:
 
-4
+| Position | Handlungskompetenzbereiche | Gewichtung |
+|---|---|---|
+| 1 | Vorbereiten und Planen von Arbeiten | 10 % |
+| 2 | Bauen von Streichinstrumenten | 40 % |
+| 3 | Durchführen von Servicearbeiten und Reparaturen von Streichinstrumenten Arbeiten an Bögen | 40 % |
+| 4 | Fachgespräch | 10 % |
 
-SR 412.101.241
+- b. Allgemeinbildung. Der Qualifikationsbereich richtet sich nach der Verordnung des SBFI vom 27. April 2006[^13] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
 
-Berufliche Grundbildung Geigenbauerin/Geigenbauer mit EFZ.
-V des SBFI
+<sup>2</sup> In jedem Qualifikationsbereich beurteilen mindestens zwei Prüfungsexpertinnen oder -experten die Leistungen.
 
-412.101.222.24
+###### Art. 19 Bestehen, Notenberechnung, Notengewichtung
 
-2 Die Tage und die Inhalte sind wie folgt auf 5 Kurse aufgeteilt:
-Lehrjahr Kurse
+<sup>1</sup>
 
-Handlungskompetenzbereiche/Handlungskompetenzen
+Das Qualifikationsverfahren mit Abschlussprüfung ist bestanden, wenn:
 
-Dauer
+- a. der Qualifikationsbereich «praktische Arbeit» mindestens mit der Note 4 bewertet wird; und
+- b. die Gesamtnote mindestens 4 beträgt.
 
-1
+<sup>2</sup> Die Gesamtnote ist das auf eine Dezimalstelle gerundete Mittel aus der Summe der gewichteten Noten der einzelnen Qualifikationsbereiche der Abschlussprüfung und der gewichteten Erfahrungsnote.
 
-Werkzeuge
-– Arbeitsplatz einrichten
-– Spezialwerkzeuge und Hilfsmittel herstellen
-– Arbeitssicherheits- und Umweltschutzvorgaben umsetzen
+<sup>3</sup>
 
-2 Tage
+Die Erfahrungsnote ist das auf eine Dezimalstelle gerundete Mittel aus der Summe der folgenden Noten mit nachstehender Gewichtung:
 
-Maschinen
-– Arbeitsplatz einrichten
-– Holz zurichten
-– Arbeitssicherheits- und Umweltschutzvorgaben umsetzen
+- a. Note für den Unterricht in den Berufskenntnissen: 50 %;
+- b. Note für die überbetrieblichen Kurse: 50 %.
 
-4 Tage
+<sup>4</sup> Die Note für den Unterricht in den Berufskenntnissen ist das auf eine ganze oder halbe Note gerundete Mittel aus der Summe der acht Semesterzeugnisnoten.
 
-Kurs 1
+<sup>5</sup>
 
-1
+Die Note für die überbetrieblichen Kurse ist das auf eine ganze oder halbe Note gerundete Mittel aus der Summe der drei benoteten Kompetenznachweise; dabei werden die einzelnen Kompetenznachweise wie folgt gewichtet:
 
-Kurs 2
+- a. Kurs 2 (Maschinen): 25 %;
+- b. Kurs 3 (Dokumentation): 25 %;
+- c. Kurs 5 (Reparieren/Restaurieren): 50 %.[^14]
 
-24
+<sup>6</sup>
 
-Kurs 3
+Für die Berechnung der Gesamtnote werden die einzelnen Noten wie folgt gewichtet:
 
-Dokumentation
-– Neubau, Reparatur oder Restaurierung planen
-– Instrumente und Bögen dokumentieren
+- a. praktische Arbeit: 40 %;
+- b. Allgemeinbildung: 20 %;
+- c. Erfahrungsnote: 40 %.
 
-5 Tage
+###### Art. 20 Wiederholungen
 
-2+3
+<sup>1</sup> Die Wiederholung des Qualifikationsverfahrens richtet sich nach Artikel 33 BBV.
 
-Kurs 4
+<sup>2</sup> Muss ein Qualifikationsbereich wiederholt werden, so ist er in seiner Gesamtheit zu wiederholen.
 
-Bogenreparaturen
-– Servicearbeiten ausführen
-– einfache Reparaturarbeiten ausführen
-– Arbeitssicherheits- und Umweltschutzvorgaben umsetzen
+<sup>3</sup> Wird die Abschlussprüfung ohne erneuten Besuch des Unterrichts in den Berufskenntnissen wiederholt, so wird die bisherige Erfahrungsnote beibehalten. Wird der Unterricht in den Berufskenntnissen während mindestens zwei Semestern wiederholt, so zählen für die Berechnung der Erfahrungsnote nur die neuen Noten.
 
-5 Tage
+<sup>4</sup> Wird die Abschlussprüfung ohne erneuten Besuch von überbetrieblichen Kursen wiederholt, so wird die bisherige Note beibehalten. Werden die Kurse 2 und 3 wiederholt, so zählen für die Berechnung der Erfahrungsnote nur die neuen Noten.[^15]
 
-Reparieren/Restaurieren
-– Vorbereiten und Planen von Arbeiten
-– Durchführen von Servicearbeiten und Reparaturen
-an Streichinstrumenten
-– Arbeitssicherheits- und Umweltschutzvorgaben umsetzen
+###### Art. 21 Qualifikationen ausserhalb eines geregelten Bildungsgangs (Spezialfall)
 
-25 Tage
+<sup>1</sup> Hat eine kandidierende Person die erforderlichen Handlungskompetenzen ausserhalb der geregelten beruflichen Grundbildung erworben und die Abschlussprüfung nach dieser Verordnung absolviert, so entfällt die Erfahrungsnote.
 
-3+4
+<sup>2</sup>
 
-Kurs 5
+Für die Berechnung der Gesamtnote werden in diesem Fall die einzelnen Noten wie folgt gewichtet:
 
-3 Im letzten Semester der beruflichen Grundbildung dürfen keine überbetrieblichen
+- a. praktische Arbeit: 80 %;
+- b. Allgemeinbildung: 20 %.
 
-Kurse mehr stattfinden.
-4 Der genaue Zeitpunkt der Kurse und deren Aufteilung wird vom Schweizer Ver-
+# 9. Abschnitt: Ausweise und Titel
 
-band der Geigenbauer und Bogenmacher (SVGB) bestimmt.
+###### Art. 22
 
-5. Abschnitt: Bildungsplan
-Art. 9
-1 Mit dem Inkrafttreten dieser Verordnung liegt ein Bildungsplan vor, der von der
+<sup>1</sup> Wer ein Qualifikationsverfahren erfolgreich durchlaufen hat, erhält das eidgenössische Fähigkeitszeugnis (EFZ).
 
-zuständigen Organisation der Arbeitswelt erlassen und vom SBFI genehmigt ist.
-2 Der Bildungsplan hat folgenden Inhalt:
+<sup>2</sup> Das Fähigkeitszeugnis berechtigt, den gesetzlich geschützten Titel «Geigenbauerin EFZ» oder «Geigenbauer EFZ» zu führen.
 
-a.
+<sup>3</sup>
 
-Er enthält das Qualifikationsprofil; dieses besteht aus:
-1. dem Berufsbild;
-2. der Übersicht über die Handlungskompetenzbereiche und die Handlungskompetenzen;
-3. dem Anforderungsniveau des Berufes.
+Ist das Fähigkeitszeugnis mittels Qualifikationsverfahren mit Abschlussprüfung erworben worden, so werden im Notenausweis aufgeführt:
 
-b.
+- a. die Gesamtnote;
+- b. die Noten jedes Qualifikationsbereichs der Abschlussprüfung sowie, unter dem Vorbehalt von Artikel 21 Absatz 1, die Erfahrungsnote.
 
-Er führt die Inhalte der Grundbildung sowie die Bestimmungen zur Arbeitssicherheit, zum Gesundheitsschutz und zum Umweltschutz aus und bestimmt, an welchen Lernorten welche Handlungskompetenzen vermittelt
-und gelernt werden.
-5
+# 10. Abschnitt: Qualitätsentwicklung und Organisation
 
-412.101.222.24
+###### Art. 23 SchweizerischeKommission für Berufsentwicklung und Qualität für Geigenbauerin EFZ und Geigenbauer EFZ
 
-Berufsbildung
+<sup>1</sup>
 
-c.7 …
-3 Dem Bildungsplan angefügt ist das Verzeichnis der Instrumente zur Förderung der
+Die Schweizerische Kommission für Berufsentwicklung und Qualität fürGeigenbauerin EFZ und Geigenbauer EFZ setzt sich zusammen aus:
 
-Qualität der beruflichen Grundbildung mit Angabe der Bezugsquelle.
+- a. drei bis fünf Vertreterinnen oder Vertretern des Schweizer Verbands der Geigenbauer und Bogenmacher (SVGB);
+- b. zwei Vertreterinnen oder Vertretern der Fachlehrerschaft;
+- c. je mindestens einer Vertreterin oder einem Vertreter des Bundes und der Kantone.
 
-6. Abschnitt:
-Anforderungen an die Berufsbildnerinnen und Berufsbildner und
-Höchstzahl der Lernenden im Betrieb
-Art. 10
+<sup>2</sup>
 
-Fachliche Anforderungen an Berufsbildnerinnen und Berufsbildner
+Für die Zusammensetzung gilt überdies:
 
-Die fachlichen Anforderungen an eine Berufsbildnerin oder einen Berufsbildner
-erfüllt, wer über eine der folgenden Qualifikationen verfügt:
-a.
+- a. Eine paritätische Vertretung beider Geschlechter ist anzustreben.
+- b. Die Sprachregionen müssen gebührend vertreten sein.[^16]
 
-Geigenbauerin EFZ oder Geigenbauer EFZ mit mindestens fünf Jahren beruflicher Praxis im Lehrgebiet;
+<sup>3</sup> Die Kommission konstituiert sich selbst.
 
-b.
+<sup>4</sup>
 
-gelernte Geigenbauerin oder gelernter Geigenbauer mit mindestens fünf Jahren beruflicher Praxis im Lehrgebiet;
+Sie hat insbesondere folgende Aufgaben:
 
-c.
+- a. Sie überprüft diese Verordnung und den Bildungsplan mindestens alle fünf Jahre auf wirtschaftliche, technologische, ökologische und didaktische Entwicklungen; dabei berücksichtigt sie allfällige neue organisatorische Aspekte der beruflichen Grundbildung.
+- b. Beobachtet sie Entwicklungen, die eine Änderung dieser Verordnung erfordern, so ersucht sie die zuständige Organisation der Arbeitswelt, dem SBFI die entsprechende Änderung zu beantragen.
+- c. Beobachtet sie Entwicklungen, die eine Anpassung des Bildungsplans erfordern, so stellt sie der zuständigen Organisation der Arbeitswelt Antrag auf Anpassung des Bildungsplans.
+- d. Sie nimmt Stellung zu den Instrumenten zur Sicherstellung und Umsetzung der beruflichen Grundbildung sowie zur Förderung der Qualität, insbesondere zu den Ausführungsbestimmungen zum Qualifikationsverfahren mit Abschlussprüfung.[^17]
 
-einschlägiger Abschluss der höheren Berufsbildung;
+###### Art. 24 Trägerschaft und Organisation der überbetrieblichen Kurse
 
-d.
+<sup>1</sup> Träger für die überbetrieblichen Kurse ist der Schweizer Verband der Geigenbauer und Bogenmacher (SVGB).
 
-einschlägiger Hochschulabschluss mit mindestens fünf Jahren beruflicher
-Praxis im Lehrgebiet.
+<sup>2</sup> Die Kantone können die Durchführung der überbetrieblichen Kurse unter Mitwirkung der zuständigen Organisationen der Arbeitswelt einer anderen Trägerschaft übertragen, namentlich wenn die Qualität oder die Durchführung der überbetrieblichen Kurse nicht mehr gewährleistet ist.
 
-Art. 11
+<sup>3</sup> Die Kantone regeln mit der Trägerschaft die Organisation und Durchführung der überbetrieblichen Kurse.
 
-Höchstzahl der Lernenden
+<sup>4</sup> Die zuständigen Behörden der Kantone haben jederzeit Zutritt zu den Kursen.
 
-1 Betriebe, die eine Berufsbildnerin oder einen Berufsbildner zu 100 Prozent oder
+# 11. Abschnitt: Schlussbestimmungen
 
-zwei Berufsbildnerinnen oder Berufsbildner zu je mindestens 60 Prozent beschäftigen, dürfen eine lernende Person ausbilden.
-2 Mit jeder zusätzlichen Beschäftigung einer Fachkraft zu 100 Prozent oder von zwei
-
-Fachkräften zu je mindestens 60 Prozent darf eine weitere lernende Person im Betrieb ausgebildet werden.
-3 Als Fachkraft gilt, wer im Fachbereich der lernenden Person über ein eidgenössisches Fähigkeitszeugnis oder über eine gleichwertige Qualifikation verfügt.
-4 In Betrieben, die nur eine lernende Person ausbilden dürfen, kann eine zweite
-
-lernende Person ihre Bildung beginnen, wenn die erste in das letzte Jahr der beruflichen Grundbildung eintritt.
-5 In besonderen Fällen kann die kantonale Behörde einem Betrieb, der seit mehreren
-
-Jahren Lernende mit überdurchschnittlichem Erfolg ausgebildet hat, die Überschreitung der Höchstzahl der Lernenden bewilligen.
-
-7
-
-6
-
-Aufgehoben durch Ziff. V 5 der V des SBFI vom 24. Nov. 2017 über die Änderung von
-Bildungsverordnungen betreffend das Verbot gefährlicher Arbeiten, mit Wirkung seit
-1. Jan. 2018 (AS 2017 7331).
-
-Berufliche Grundbildung Geigenbauerin/Geigenbauer mit EFZ.
-V des SBFI
-
-412.101.222.24
-
-7. Abschnitt:
-Lerndokumentation, Bildungsbericht und Leistungsdokumentationen
-Art. 12
-
-Lerndokumentation
-
-1 Die lernende Person führt während der Bildung in beruflicher Praxis eine Lern-
-
-dokumentation, in der sie laufend alle wesentlichen Arbeiten im Zusammenhang mit
-den zu erwerbenden Handlungskompetenzen festhält.
-2 Die
-
-Berufsbildnerin oder der Berufsbildner kontrolliert und unterzeichnet die
-Lerndokumentation mindestens einmal pro Semester. Sie oder er bespricht sie mindestens einmal pro Semester mit der lernenden Person.
-Art. 13
-
-Bildungsbericht
-
-1 Die Berufsbildnerin oder der Berufsbildner hält am Ende jedes Semesters den
-
-Bildungsstand der lernenden Person in einem Bildungsbericht fest. Sie oder er stützt
-sich dabei auf die Leistungen in der beruflichen Praxis und auf Rückmeldungen über
-die Leistungen in der Berufsfachschule und in den überbetrieblichen Kursen. Sie
-oder er bespricht den Bildungsbericht mit der lernenden Person.
-2 Die Berufsbildnerin oder der Berufsbildner und die lernende Person vereinbaren
-
-wenn nötig Massnahmen zum Erreichen der Bildungsziele und setzen dafür Fristen.
-Sie halten die getroffenen Entscheide und Massnahmen schriftlich fest.
-3 Die Berufsbildnerin oder der Berufsbildner überprüft die Wirkung der vereinbarten
-
-Massnahmen nach der gesetzten Frist und hält den Befund im nächsten Bildungsbericht fest.
-4 Werden trotz der vereinbarten Massnahmen die Ziele nicht erreicht oder ist der
-
-Ausbildungserfolg gefährdet, so teilt die Berufsbildnerin oder der Berufsbildner dies
-den Vertragsparteien und der kantonalen Behörde schriftlich mit.
-Art. 14
-
-Leistungsdokumentation in der Berufsfachschule
-
-Die Berufsfachschulen dokumentieren die Leistungen der Lernenden in den unterrichteten Handlungskompetenzbereichen und in der Allgemeinbildung und stellen
-ihnen am Ende jedes Semesters ein Zeugnis aus.
-Art. 15
-
-Leistungsdokumentation in den überbetrieblichen Kursen
-
-1 Die Anbieter der überbetrieblichen Kurse dokumentieren die Leistungen der Ler-
-
-nenden in Form eines Kompetenznachweises der Kurse 2, 3, 4 und 5.
-2 Die Kompetenznachweise werden in Noten ausgedrückt. Diese fliessen ein in die
-
-Berechnung der Erfahrungsnote.
-
-7
-
-412.101.222.24
-
-Berufsbildung
-
-8. Abschnitt: Qualifikationsverfahren
-Art. 16
-
-Zulassung
-
-Zu den Qualifikationsverfahren wird zugelassen, wer die berufliche Grundbildung
-absolviert hat:
-a.
-
-nach den Bestimmungen dieser Verordnung;
-
-b.
-
-in einer vom Kanton dafür anerkannten Bildungsinstitution; oder
-
-c.
-
-ausserhalb eines geregelten Bildungsganges und:
-1. die nach Artikel 32 BBV erforderliche Erfahrung erworben hat,
-2. von dieser beruflichen Erfahrung mindestens fünf Jahre im Bereich der
-Geigenbauerin EFZ oder des Geigenbauers EFZ erworben hat, und
-3. glaubhaft macht, den Anforderungen der jeweiligen Qualifikationsverfahren gewachsen zu sein.
-
-Art. 17
-
-Gegenstand
-
-In den Qualifikationsverfahren ist nachzuweisen, dass die Handlungskompetenzen
-nach Artikel 4 erworben worden sind.
-Art. 18
-
-Umfang und Durchführung des Qualifikationsverfahrens
-mit Abschlussprüfung
-
-1 Im Qualifikationsverfahren mit Abschlussprüfung werden die Handlungskompe-
-
-tenzen in den nachstehenden Qualifikationsbereichen wie folgt geprüft:
-a.
-
-Praktische Arbeit, als vorgegebene praktische Arbeit (VPA) im Umfang von
-20 Stunden. Dafür gilt Folgendes:
-1. Dieser Qualifikationsbereich wird gegen Ende der beruflichen Grundbildung geprüft.
-2. Die lernende Person muss zeigen, dass sie fähig ist, die geforderten Tätigkeiten fachlich korrekt sowie bedarfs- und situationsgerecht auszuführen.
-3. Die Lerndokumentation und die Unterlagen der überbetrieblichen Kurse dürfen als Hilfsmittel verwendet werden.
-4. Der Qualifikationsbereich umfasst die folgenden Handlungskompetenzbereiche mit den nachstehenden Gewichtungen:
-Position
-
-Handlungskompetenzbereiche
-
-Gewichtung
-
-1
-2
-3
-
-Vorbereiten und Planen von Arbeiten
-Bauen von Streichinstrumenten
-Durchführen von Servicearbeiten und
-Reparaturen von Streichinstrumenten
-Arbeiten an Bögen
-Fachgespräch
-
-10 %
-40 %
-40 %
-
-4
-
-8
-
-10 %
-
-Berufliche Grundbildung Geigenbauerin/Geigenbauer mit EFZ.
-V des SBFI
-
-b.
-
-412.101.222.24
-
-Allgemeinbildung. Der Qualifikationsbereich richtet sich nach der Verordnung des SBFI vom 27. April 20068 über die Mindestvorschriften für die
-Allgemeinbildung in der beruflichen Grundbildung.
-
-2 In jedem Qualifikationsbereich beurteilen mindestens zwei Prüfungsexpertinnen
-
-oder -experten die Leistungen.
-Art. 19
-
-Bestehen, Notenberechnung, Notengewichtung
-
-1 Das Qualifikationsverfahren mit Abschlussprüfung ist bestanden, wenn:
-
-a.
-
-der Qualifikationsbereich «praktische Arbeit» mindestens mit der Note 4
-bewertet wird; und
-
-b.
-
-die Gesamtnote mindestens 4 beträgt.
-
-2 Die Gesamtnote ist das auf eine Dezimalstelle gerundete Mittel aus der Summe der
-
-gewichteten Noten der einzelnen Qualifikationsbereiche der Abschlussprüfung und
-der gewichteten Erfahrungsnote.
-3 Die Erfahrungsnote ist das auf eine Dezimalstelle gerundete Mittel aus der Summe
-
-der folgenden Noten mit nachstehender Gewichtung:
-a.
-
-Note für den Unterricht in den Berufskenntnissen: 50 %;
-
-b.
-
-Note für die überbetrieblichen Kurse: 50 %.
-
-4 Die Note für den Unterricht in den Berufskenntnissen ist das auf eine ganze oder
-
-halbe Note gerundete Mittel aus der Summe der acht Semesterzeugnisnoten.
-5 Die Note für die überbetrieblichen Kurse ist das auf eine ganze oder halbe Note
-
-gerundete Mittel aus der Summe der vier benoteten Kompetenznachweise.
-6 Für die Berechnung der Gesamtnote werden die einzelnen Noten wie folgt gewich-
-
-tet:
-a.
-
-praktische Arbeit: 40 %;
-
-b.
-
-Allgemeinbildung: 20 %;
-
-c.
-
-Erfahrungsnote: 40 %.
-
-Art. 20
-
-Wiederholungen
-
-1 Die Wiederholung des Qualifikationsverfahrens richtet sich nach Artikel 33 BBV.
-2 Muss ein Qualifikationsbereich wiederholt werden, so ist er in seiner Gesamtheit
-
-zu wiederholen.
-3 Wird die Abschlussprüfung ohne erneuten Besuch des Unterrichts in den Berufs-
-
-kenntnissen wiederholt, so wird die bisherige Erfahrungsnote beibehalten. Wird der
-Unterricht in den Berufskenntnissen während mindestens zwei Semestern wiederholt, so zählen für die Berechnung der Erfahrungsnote nur die neuen Noten.
-
-8
-
-SR 412.101.241
-
-9
-
-412.101.222.24
-
-Berufsbildung
-
-4 Wird die Abschlussprüfung ohne erneuten Besuch von überbetrieblichen Kursen
-
-wiederholt, so wird die bisherige Note beibehalten. Werden die Kurse 3 und 4 wiederholt, so zählen für die Berechnung der Erfahrungsnote nur die neuen Noten.
-Art. 21
-
-Qualifikationen ausserhalb eines geregelten Bildungsgangs
-(Spezialfall)
-
-1 Hat
-
-eine kandidierende Person die erforderlichen Handlungskompetenzen ausserhalb der geregelten beruflichen Grundbildung erworben und die Abschlussprüfung nach dieser Verordnung absolviert, so entfällt die Erfahrungsnote.
-
-2 Für die Berechnung der Gesamtnote werden in diesem Fall die einzelnen Noten
-
-wie folgt gewichtet:
-a.
-
-praktische Arbeit: 80 %;
-
-b.
-
-Allgemeinbildung: 20 %.
-
-9. Abschnitt: Ausweise und Titel
-Art. 22
-1 Wer ein Qualifikationsverfahren erfolgreich durchlaufen hat, erhält das eidgenössische Fähigkeitszeugnis (EFZ).
-2 Das Fähigkeitszeugnis berechtigt, den gesetzlich geschützten Titel «Geigenbauerin
-
-EFZ» oder «Geigenbauer EFZ» zu führen.
-3 Ist das Fähigkeitszeugnis mittels Qualifikationsverfahren mit Abschlussprüfung
-
-erworben worden, so werden im Notenausweis aufgeführt:
-a.
-
-die Gesamtnote;
-
-b.
-
-die Noten jedes Qualifikationsbereichs der Abschlussprüfung sowie, unter
-dem Vorbehalt von Artikel 21 Absatz 1, die Erfahrungsnote.
-
-10. Abschnitt: Qualitätsentwicklung und Organisation
-Art. 23
-
-Schweizerische Kommission für Berufsentwicklung und Qualität
-für Geigenbauerin EFZ und Geigenbauer EFZ
-
-1 Die Schweizerische Kommission für Berufsentwicklung und Qualität für Geigenbauerin EFZ und Geigenbauer EFZ setzt sich zusammen aus:
-
-10
-
-a.
-
-drei bis fünf Vertreterinnen oder Vertretern des Schweizer Verbands der
-Geigenbauer und Bogenmacher (SVGB);
-
-b.
-
-zwei Vertreterinnen oder Vertretern der Fachlehrerschaft;
-
-c.
-
-je mindestens einer Vertreterin oder einem Vertreter des Bundes und der
-Kantone.
-
-Berufliche Grundbildung Geigenbauerin/Geigenbauer mit EFZ.
-V des SBFI
-
-412.101.222.24
-
-2 Die Sprachregionen müssen gebührend vertreten sein.
-3 Die Kommission konstituiert sich selbst.
-4 Sie hat insbesondere folgende Aufgaben:
-
-a.
-
-Sie überprüft die Bildungsverordnung und den Bildungsplan mindestens alle
-fünf Jahre auf wirtschaftliche, technologische, ökologische und didaktische
-Entwicklungen; dabei berücksichtigt sie allfällige neue organisatorische Aspekte der beruflichen Grundbildung.
-
-b.
-
-Sie ersucht die zuständige Organisation der Arbeitswelt, dem SBFI Änderungen der Verordnung zu beantragen, sofern die beobachteten Entwicklungen eine Änderung der Verordnung erfordern.
-
-c.
-
-Sie stellt der zuständigen Organisation der Arbeitswelt Antrag auf Anpassung des Bildungsplans, sofern die beobachteten Entwicklungen eine Anpassung des Bildungsplans erfordern.
-
-d.
-
-Sie nimmt Stellung zu den Instrumenten für die Validierung von Bildungsleistungen.
-
-e.
-
-Sie nimmt Stellung zu Instrumenten zur Förderung der Qualität der beruflichen Grundbildung, insbesondere zu den Ausführungsbestimmungen über
-die Qualifikationsverfahren.
-
-Art. 24
-
-Trägerschaft und Organisation der überbetrieblichen Kurse
-
-1 Träger für die überbetrieblichen Kurse ist der Schweizer Verband der Geigenbauer
-
-und Bogenmacher (SVGB).
-2 Die Kantone können die Durchführung der überbetrieblichen Kurse unter Mitwir-
-
-kung der zuständigen Organisationen der Arbeitswelt einer anderen Trägerschaft
-übertragen, namentlich wenn die Qualität oder die Durchführung der überbetrieblichen Kurse nicht mehr gewährleistet ist.
-3 Die Kantone regeln mit der Trägerschaft die Organisation und Durchführung der
-
-überbetrieblichen Kurse.
-4 Die zuständigen Behörden der Kantone haben jederzeit Zutritt zu den Kursen.
-
-11. Abschnitt: Schlussbestimmungen
-Art. 25
-
-Aufhebung anderer Erlasse
+###### Art. 25 Aufhebung anderer Erlasse
 
 Es werden aufgehoben:
-a.
 
-9
+- a. das Reglement vom 21. Dezember 1993[^18] über die Ausbildung und die Lehrabschlussprüfung der Geigenbauerin oder des Geigenbauers;
+- b. der Lehrplan vom 21. Dezember 1993[^19] für den beruflichen Unterricht der Geigenbauerin oder des Geigenbauers.
 
-das Reglement vom 21. Dezember 19939 über die Ausbildung und die Lehrabschlussprüfung der Geigenbauerin oder des Geigenbauers;
+###### Art. 26 Übergangsbestimmungen
 
-BBl 2003 7078
+<sup>1</sup> Lernende, die ihre Bildung als Geigenbauerin oder Geigenbauer vor dem Inkrafttreten dieser Verordnung begonnen haben, schliessen sie nach bisherigem Recht ab, längstens jedoch bis zum 31. Dezember 2022.
 
-11
+<sup>2</sup> Kandidierende, die das Qualifikationsverfahren mit Abschlussprüfung für Geigenbauerin oder Geigenbauer bis zum 31. Dezember 2022 wiederholen, werden nach bisherigem Recht beurteilt. Auf ihren schriftlichen Antrag hin werden sie nach neuem Recht beurteilt.
 
-412.101.222.24
-b.
+<sup>3</sup> Die Bestimmungen über Qualifikationsverfahren, Ausweise und Titel (Art. 16−22) kommen erstmalig ab dem 1. Januar 2021 zur Anwendung.
 
-Art. 26
-
-Berufsbildung
-
-der Lehrplan vom 21. Dezember 199310 für den beruflichen Unterricht der
-Geigenbauerin oder des Geigenbauers.
-Übergangsbestimmungen
-
-1 Lernende, die ihre Bildung als Geigenbauerin oder Geigenbauer vor dem Inkraft-
-
-treten dieser Verordnung begonnen haben, schliessen sie nach bisherigem Recht ab,
-längstens jedoch bis zum 31. Dezember 2022.
-2 Kandidierende, die das Qualifikationsverfahren mit Abschlussprüfung für Geigen-
-
-bauerin oder Geigenbauer bis zum 31. Dezember 2022 wiederholen, werden nach
-bisherigem Recht beurteilt. Auf ihren schriftlichen Antrag hin werden sie nach
-neuem Recht beurteilt.
-3 Die Bestimmungen über Qualifikationsverfahren, Ausweise und Titel (Art. 1622)
-
-kommen erstmalig ab dem 1. Januar 2021 zur Anwendung.
-Art. 27
-
-Inkrafttreten
+###### Art. 27 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2017 in Kraft.
 
-10
-
-12
-
-BBl 2003 7078
+[^1]: SR 412.10
+[^2]: SR 412.101
+[^3]: SR 822.115
+[^4]: Fassung gemäss Ziff. I 167 der V des SBFI vom 24. Nov. 2017 über die Änderung von Bildungsverordnungen betreffend das Verbot gefährlicher Arbeiten, in Kraft seit 1. Jan. 2018 (AS 2017 7331).
+[^5]: Fassung gemäss Ziff. II 167 der V des SBFI vom 24. Nov. 2017 über die Änderung von Bildungsverordnungen betreffend das Verbot gefährlicher Arbeiten, in Kraft seit 1. Jan. 2018 (AS 2017 7331).
+[^6]: SR 412.101.241
+[^7]: Der Bildungsplan vom 25. Okt. 2016 ist zu finden auf der Website des SBFI über das Berufsverzeichnis unter www.bvz.admin.ch > Berufe A–Z.
+[^8]: Fassung gemäss Ziff. I der V des SBFI vom 15. Juni 2018, in Kraft seit 1. Aug. 2018 (AS 2018 2557).
+[^9]: Aufgehoben durch Ziff. V 5 der V des SBFI vom 24. Nov. 2017 über die Änderung von Bildungsverordnungen betreffend das Verbot gefährlicher Arbeiten, mit Wirkung seit 1. Jan. 2018 (AS 2017 7331).
+[^10]: Fassung gemäss Ziff. I der V des SBFI vom 15. Juni 2018, in Kraft seit 1. Aug. 2018 (AS 2018 2557).
+[^11]: Fassung gemäss Ziff. I der V des SBFI vom 15. Juni 2018, in Kraft seit 1. Aug. 2018 (AS 2018 2557).
+[^12]: Fassung gemäss Ziff. I der V des SBFI vom 15. Juni 2018, in Kraft seit 1. Aug. 2018 (AS 2018 2557).
+[^13]: SR 412.101.241
+[^14]: Fassung gemäss Ziff. I der V des SBFI vom 15. Juni 2018, in Kraft seit 1. Aug. 2018 (AS 2018 2557).
+[^15]: Fassung gemäss Ziff. I der V des SBFI vom 15. Juni 2018, in Kraft seit 1. Aug. 2018 (AS 2018 2557).
+[^16]: Fassung gemäss Ziff. I der V des SBFI vom 15. Juni 2018, in Kraft seit 1. Aug. 2018 (AS 2018 2557).
+[^17]: Fassung gemäss Ziff. I der V des SBFI vom 15. Juni 2018, in Kraft seit 1. Aug. 2018 (AS 2018 2557).
+[^18]: BBl 2003 7078
+[^19]: BBl 2003 7078
