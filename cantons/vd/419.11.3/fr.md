@@ -3,370 +3,228 @@ jurisdiction: "VD"
 number: "419.11.3"
 title: "RÈGLEMENT sur les assistants à la Haute école pédagogique"
 lang: "fr"
-version: "2010-08-01"
-source: "https://www.lexfind.ch/tolv/135704/fr"
+version: "2018-08-01"
+source: "https://prestations.vd.ch/pub/blv-publication/actes/consolide/419.11.3?id=29c88575-2e4b-4c6d-ab06-da4462fc79ec"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24242"
-format: "pdf"
+format: "portal-html"
 ---
 
-Adopté le 29.09.2010, entrée en vigueur le 01.08.2010 - Etat au 01.08.2010 (en vigueur)
-
 RÈGLEMENT
-sur les assistants à la Haute école pédagogique
-(RA-HEP)
 
-419.11.3
+sur les assistants à la Haute école pédagogique
+
+(RA-HEP)
 
 du 29 septembre 2010
 
-LE CONSEIL D’ÉTAT DU CANTON DE VAUD
+LE CONSEIL D'ÉTAT DU CANTON DE VAUD
 
-vu les articles 36 alinéa 2, 45 et 48 de la loi du 12 décembre 2007 sur la Haute école pédagogique (LHEP) A
-vu le règlement du 3 juin 2009 d’application de la loi du 12 décembre 2007 sur la Haute école pédagogique (RLHEP) B
+vu les articles 36 alinéa 2, 45 et 48 de la loi du 12 décembre 2007 sur la Haute école pédagogique (LHEP)[^1]
+
+vu le règlement du 3 juin 2009 d'application de la loi du 12 décembre 2007 sur la Haute école pédagogique (RLHEP)[^2]
+
 vu le préavis du Département de la formation, de la jeunesse et de la culture
+
 arrête
 
-Chapitre I
-
-Dispositions générales
-
-Art. 1
-But
-1
-Le présent règlement fixe les principes régissant le statut, les fonctions et les activités des assistants de la Haute école
-pédagogique (ci-après : la HEP). Il règle également leurs conditions d’engagement et précise leurs droits et obligations.
-Art. 2
-Terminologie
-1
-La désignation des fonctions et des titres s’applique indifféremment aux femmes et aux hommes.
-Art. 3
-Financement
-1
-Les postes d’assistant sont financés par le budget de la HEP ou par des fonds externes.
-
-Chapitre II
-
-Fonctions et activités
-
-Art. 4
-Fonctions
-1
-L’assistant est porteur d’un grade d’une haute école donnant accès à l’inscription au doctorat dans une université suisse.
-2
-Il doit être inscrit en thèse au plus tard un an après son premier engagement.
-Art. 5
-Activités
-1
-L'assistant prépare sa thèse de doctorat sous la direction conjointe d'un professeur HEP ordinaire et d'un membre du corps
-enseignant d'une autre haute école habilitée à délivrer des doctorats (ci-après : la haute école partenaire).
-2
-Il consacre au maximum 50% de son taux d’activité à :
-a. l’enseignement ;
-b. la réalisation de travaux de recherche autres que sa thèse ;
-c. l’exécution de tâches administratives ou techniques, dans la mesure où celles-ci ont un rapport avec les activités
-d’enseignement ou de recherche de l’Unité de l’enseignement et de recherche (ci-après : l’UER) à laquelle il est
-rattaché ;
-d. la participation aux travaux des organes et commissions de la HEP.
-Art. 6
-
-Cahier des charges
-a) principes et établissement
-
-1
-
-Les activités de l’assistant sont fixées dans un cahier des charges.
-Le Comité de direction de la HEP (ci-après : le Comité de direction) établit un cahier des charges type tenant compte des
-besoins de la HEP.
-3
-Dans le respect du cahier des charges type, le cahier des charges de l’assistant est établi entre l’assistant et les professeurs
-responsables du suivi de la thèse à la HEP et dans la haute école partenaire.
-4
-Le cahier des charges est signé par ces derniers et par le responsable de l’UER dont dépend l’assistant. Il est soumis, pour
-approbation, au Comité de direction, qui en garantit la coordination.
-5
-Le cahier des charges peut être adapté, d’un commun accord, en cas de besoin.
-2
-
-Art. 7
-1
-
-Cahier des charges
-b) contenu
-
-Le cahier des charges contient au moins les indications suivantes :
-
-419.11.3
-
-R. assistants à la HEP
-
-a. la description du projet de thèse ;
-b. la description des tâches d’enseignement ;
-c. la description des activités de recherche autres que celles liées à la thèse ;
-d. la description des tâches administratives et techniques dont l’assistant est chargé ;
-e. la description des activités de participation aux organes et commissions de la HEP ;
-f. les obligations relatives aux heures de présence, aux corrections de travaux des étudiants, à la surveillance et aux
-expertises d’examens ;
-g. le rappel que l’assistant consacre au moins 50% de son taux d’engagement à la réalisation de sa thèse de doctorat.
-
-Chapitre III
-SECTION I
-
-Rapports de travail
-ENGAGEMENT
-
-Art. 8
-Autorité d’engagement
-1
-Les assistants sont engagés par le Comité de direction.
-Art. 9
-Modalités d’engagement
-1
-Les assistants sont engagés par contrat de droit public.
-2
-Les dispositions du Code des obligations sont applicables à titre de droit cantonal public supplétif aux contrats
-d’engagement des assistants dans la mesure où leur statut n’est pas réglé par le présent règlement.
-Art. 10
-Taux d’engagement
-1
-Dans la règle, l’assistant est engagé à un taux de 100%.
-2
-L’assistant peut demander à diminuer son taux d’engagement d’au maximum 50% en cas d’exercice d’une autre activité
-en relation avec son domaine de recherche ou en raison de charges familiales. Dans ce cas, le taux cumulé des activités ne
-peut dépasser 100%.
-3
-La décision relève du Comité de direction.
-Art. 11
-Postes partiels
-1
-Un assistant peut occuper plusieurs postes à temps partiel au sein de la HEP, pour autant que ces différents postes aient un
-lien avec sa thèse et que son activité totale n’excède pas le maximum prévu à l’article 10.
-2
-Dans la mesure du possible, ces différents postes font l’objet d’un seul contrat.
-Art. 12
-Recherche des candidats
-1
-La recherche des candidats est du ressort de l’UER dont dépend le poste à pourvoir.
-2
-L’annonce des postes vacants et les conditions à remplir sont rendues publiques par voie d’annonce sur le site Internet de
-la HEP.
-3
-Une publicité plus étendue peut être organisée avec l’accord du Comité de direction.
-Art. 13
-Procédure d’engagement
-1
-La proposition d’engagement ou de renouvellement d’un assistant émane des professeurs responsables du suivi de la thèse
-à la HEP et dans la haute école partenaire, elle est cosignée par le responsable de l’UER dont dépend le poste et acheminée
-au Comité de direction, accompagnée du cahier des charges.
-2
-Le contrat d’engagement est communiqué à l’intéressé, autant que possible un mois avant le début de l’activité.
-Art. 14
-Durée de l’engagement
-1
-Le premier engagement d’un assistant est conclu pour un an. Les trois premiers mois de travail sont considérés
-comme temps d’essai.
-2
-Le contrat peut être reconduit pour une période de deux ans, renouvelable une fois pour la même période. Dans ce cas, il
-n’y a pas de temps d’essai.
-3
-Les contrats sont conclus de manière consécutive.
-Art. 15
-Prolongation exceptionnelle
-1
-En cas de congé de maternité, de congé d’adoption, d’absence prolongée pour maladie, accident, service militaire, service
-civil ou en cas de force majeure, la durée maximale de l’engagement peut être prolongée d’une année.
-
-SECTION II
-
-DROITS ET DEVOIRS
-
-Art. 16
-Temps de travail
-1
-Le temps de travail est celui défini par la loi du 12 novembre 2001 sur le personnel de l’Etat de Vaud (ci-après : LPers) A.
-
-419.11.3
-Art. 17
-Salaire
-1
-Sont applicables les dispositions relatives aux assistants diplômés figurant dans le règlement fixant la rémunération des
-assistants à l'Université de Lausanne.
-Art. 18
-Adaptation au coût de la vie
-1
-Le salaire est adapté au coût de la vie, conformément à la LPers A.
-Art. 19
-Allocations pour enfants
-1
-Les assistants reçoivent les mêmes allocations pour enfants que le personnel de l’Etat de Vaud.
-Art. 20
-Salaire en cas de maladie et d’accident
-1
-En cas de maladie ou d’accident, les assistants ont droit à leur salaire conformément aux dispositions applicables au
-personnel de l’Etat de Vaud.
-Art. 21
-Salaire en cas de service militaire ou de service civil
-1
-En cas d’absence pour cause de service militaire ou de service civil, les règles valables pour le personnel de l’Etat de
-Vaud sont applicables par analogie. Il n’est pas exigé de temps de redevance suite au dernier service accompli.
-2
-Les assistants font parvenir leur carte de compensation à l’unité RH de la HEP.
-Art. 22
-Vacances
-1
-Les assistants ont droit à cinq semaines de vacances payées par an, prorata temporis.
-2
-En cas d’absence due au service militaire, au service civil, à une maladie ou à un accident, les vacances payées sont
-réduites à hauteur de 1/12ème par mois complet d’absence dès et y compris le deuxième mois d’absence.
-Art. 23
-Congés
-1
-Les assistants bénéficient, selon la LPers A :
-a. d’un congé de maternité ;
-b. d’un congé d’allaitement ;
-c. d’un congé de paternité ;
-d. d’un congé pour enfants malades ;
-e. d’un congé d’adoption ;
-f. d’un congé parental.
-2
-Les assistants bénéficient également des congés de courte durée, conformément aux dispositions de la LPers.
-Art. 24
-Dispense de taxes d’inscription à des enseignements
-1
-Les assistants sont dispensés des taxes d’inscription aux cours et travaux pratiques, pour autant que ces enseignements :
-a. soient suivis de manière isolée, sans l’intention d’obtenir le grade rattaché à ce cursus, et
-b. s’inscrivent dans le cadre de la réalisation de leurs activités à la HEP.
-2
-Les cours relevant de la formation continue ne sont pas concernés par ces dispositions.
-3
-Le Comité de direction règle par voie de convention avec les hautes écoles partenaires les modalités de dispense de taxes
-d’inscription pour les assistants qui y suivent des enseignements dans le cadre de la réalisation de la thèse.
-4
-Les assistants s’acquittent par ailleurs des taxes prévues par la haute école partenaire au titre d’immatriculation au
-doctorat.
-
-SECTION III
-
-FIN DES RAPPORTS DE TRAVAIL
-
-Art. 25
-Préavis
-1
-Si l’autorité d’engagement ou l’assistant ne veut pas renouveler l’engagement, elle ou il en informe l’autre partie, par
-écrit, deux mois au moins avant l’échéance du contrat ; à défaut, le mandat est reconduit pour une période de deux ans, au
-sens de l’article 48 LHEP A, dans les limites de la durée d’engagement prévue aux articles 14 et 15 du présent règlement.
-2
-Lorsque le contrat prend fin pendant le congé de maternité, il est prolongé jusqu’au terme du congé.
-Art. 26
-Résiliation anticipée
-1
-Si un assistant entend cesser exceptionnellement son activité avant le terme de son engagement, il adresse sa démission,
-en respectant un préavis de deux mois pour la fin d’un mois, aux professeurs responsables du suivi de la thèse à la HEP et
-dans la haute école partenaire, qui la transmettent au Comité de direction. Il en informe le ou les professeurs avec lesquels
-il collabore.
-Art. 27
-Certificat de travail
-1
-Les assistants ont droit en tout temps à un certificat de travail élaboré sur la base de leurs activités.
-
-419.11.3
-Chapitre IV
-
-R. assistants à la HEP
-
-Dispositions transitoires et finales
-
-Art. 28
-Entrée en vigueur
-1
-Le Département de la formation, de la jeunesse et de la culture est chargé de l’exécution du présent règlement qui entre en
-vigueur le 1er août 2010.
-
-en vigueur
-Etat au 01.08.2010
-
-Tableau des modifications ( RA-HEP )
-
-419.11.3
-
-Règlement sur les assistants à la Haute école pédagogique (RAHEP)
-
-419.11.3-01
-
-du 29.09.2010
-
-(RA/FAO 19.10.2010)
-
-ev le 01.08.2010
-
-(RA/FAO 19.10.2010)
-
-modif. en
-bloc le 04.07.2018
-
-(RA/FAO 20.07.2018)
-
-ev le 01.08.2018
-
-(RA/FAO 20.07.2018)
-Actes liés
-
-Art.
-5
-
-Alinéa(s)
-1
-
-17
-
-1
-
-En vigueur le
-
-Etat
-Modification
-
-historique
-
-Modification
-
-historique
-
-419.11.3
-
-Tableau des commentaires (RA-HEP)
-
-en vigueur
-
-lien vers acte en vigueur
-
-Règlement sur les assistants à la Haute école pédagogique (RA-HEP)
-du 29.09.2010
-
-Préambule
-Comm. A : Loi du 12.12.2007 sur la Haute école pédagogique ( RSV 419.11)
-Comm. B : Règlement du 03.06.2009 d'application de la loi du 12.12.2007 sur la Haute école pédagogique
-( RSV 419.11.1)
-
-Art. 16
-
-lien vers article
-
-Comm. A : Loi du 12.11.2001 sur le personnel de l’Etat de Vaud (RSV 172.31)
-
-Art. 18
-
-lien vers article
-
-Comm. A : Loi du 12.11.2001 sur le personnel de l’Etat de Vaud (RSV 172.31)
-
-Art. 23
-
-lien vers article
-
-Comm. A : Loi du 12.11.2001 sur le personnel de l’Etat de Vaud (RSV 172.31)
-
-Art. 25
-
-lien vers article
-
-Comm. A : Loi du 12.12.2007 sur la Haute école pédagogique ( RSV 419.11)
+# Chapitre I Dispositions générales
+
+###### Art. 1 But
+
+<sup>1</sup> Le présent règlement fixe les principes régissant le statut, les fonctions et les activités des assistants de la Haute école pédagogique (ci-après : la HEP). Il règle également leurs conditions d'engagement et précise leurs droits et obligations.
+
+###### Art. 2 Terminologie
+
+<sup>1</sup> La désignation des fonctions et des titres s'applique indifféremment aux femmes et aux hommes.
+
+###### Art. 3 Financement
+
+<sup>1</sup> Les postes d'assistant sont financés par le budget de la HEP ou par des fonds externes.
+
+# Chapitre II Fonctions et activités
+
+###### Art. 4 Fonctions
+
+<sup>1</sup> L'assistant est porteur d'un grade d'une haute école donnant accès à l'inscription au doctorat dans une université suisse.
+
+<sup>2</sup> Il doit être inscrit en thèse au plus tard un an après son premier engagement.
+
+###### Art. 5 Activités[^3]
+
+<sup>1</sup> L'assistant prépare sa thèse de doctorat sous la direction conjointe d'un professeur HEP ordinaire et d'un membre du corps enseignant d'une autre haute école habilitée à délivrer des doctorats (ci-après : la haute école partenaire).
+
+<sup>2</sup> Il consacre au maximum 50% de son taux d'activité à :
+
+- a. l'enseignement ;
+- b. la réalisation de travaux de recherche autres que sa thèse ;
+- c. l'exécution de tâches administratives ou techniques, dans la mesure où celles-ci ont un rapport avec les activités d'enseignement ou de recherche de l'Unité de l'enseignement et de recherche (ci-après : l'UER) à laquelle il est rattaché ;
+- d. la participation aux travaux des organes et commissions de la HEP.
+
+###### Art. 6 Cahier des charges – a) principes et établissement
+
+<sup>1</sup> Les activités de l'assistant sont fixées dans un cahier des charges.
+
+<sup>2</sup> Le Comité de direction de la HEP (ci-après : le Comité de direction) établit un cahier des charges type tenant compte des besoins de la HEP.
+
+<sup>3</sup> Dans le respect du cahier des charges type, le cahier des charges de l'assistant est établi entre l'assistant et les professeurs responsables du suivi de la thèse à la HEP et dans la haute école partenaire.
+
+<sup>4</sup> Le cahier des charges est signé par ces derniers et par le responsable de l'UER dont dépend l'assistant. Il est soumis, pour approbation, au Comité de direction, qui en garantit la coordination.
+
+<sup>5</sup> Le cahier des charges peut être adapté, d'un commun accord, en cas de besoin.
+
+###### Art. 7 Cahier des charges – b) contenu
+
+<sup>1</sup> Le cahier des charges contient au moins les indications suivantes :
+
+- a. la description du projet de thèse ;
+- b. la description des tâches d'enseignement ;
+- c. la description des activités de recherche autres que celles liées à la thèse ;
+- d. la description des tâches administratives et techniques dont l'assistant est chargé ;
+- e. la description des activités de participation aux organes et commissions de la HEP ;
+- f. les obligations relatives aux heures de présence, aux corrections de travaux des étudiants, à la surveillance et aux expertises d'examens ;
+- g. le rappel que l'assistant consacre au moins 50% de son taux d'engagement à la réalisation de sa thèse de doctorat.
+
+# Chapitre III Rapports de travail
+
+## Section I Engagement
+
+###### Art. 8 Autorité d'engagement
+
+<sup>1</sup> Les assistants sont engagés par le Comité de direction.
+
+###### Art. 9 Modalités d'engagement
+
+<sup>1</sup> Les assistants sont engagés par contrat de droit public.
+
+<sup>2</sup> Les dispositions du Code des obligations[^4] sont applicables à titre de droit cantonal public supplétif aux contrats d'engagement des assistants dans la mesure où leur statut n'est pas réglé par le présent règlement.
+
+###### Art. 10 Taux d'engagement
+
+<sup>1</sup> Dans la règle, l'assistant est engagé à un taux de 100%.
+
+<sup>2</sup> L'assistant peut demander à diminuer son taux d'engagement d'au maximum 50% en cas d'exercice d'une autre activité en relation avec son domaine de recherche ou en raison de charges familiales. Dans ce cas, le taux cumulé des activités ne peut dépasser 100%.
+
+<sup>3</sup> La décision relève du Comité de direction.
+
+###### Art. 11 Postes partiels
+
+<sup>1</sup> Un assistant peut occuper plusieurs postes à temps partiel au sein de la HEP, pour autant que ces différents postes aient un lien avec sa thèse et que son activité totale n'excède pas le maximum prévu à l'article 10.
+
+<sup>2</sup> Dans la mesure du possible, ces différents postes font l'objet d'un seul contrat.
+
+###### Art. 12 Recherche des candidats
+
+<sup>1</sup> La recherche des candidats est du ressort de l'UER dont dépend le poste à pourvoir.
+
+<sup>2</sup> L'annonce des postes vacants et les conditions à remplir sont rendues publiques par voie d'annonce sur le site Internet de la HEP.
+
+<sup>3</sup> Une publicité plus étendue peut être organisée avec l'accord du Comité de direction.
+
+###### Art. 13 Procédure d'engagement
+
+<sup>1</sup> La proposition d'engagement ou de renouvellement d'un assistant émane des professeurs responsables du suivi de la thèse à la HEP et dans la haute école partenaire, elle est cosignée par le responsable de l'UER dont dépend le poste et acheminée au Comité de direction, accompagnée du cahier des charges.
+
+<sup>2</sup> Le contrat d'engagement est communiqué à l'intéressé, autant que possible un mois avant le début de l'activité.
+
+###### Art. 14 Durée de l'engagement
+
+<sup>1</sup> Le premier engagement d'un assistant est conclu pour un an. Les trois premiers mois de travail sont considérés comme temps d'essai.
+
+<sup>2</sup> Le contrat peut être reconduit pour une période de deux ans, renouvelable une fois pour la même période. Dans ce cas, il n'y a pas de temps d'essai.
+
+<sup>3</sup> Les contrats sont conclus de manière consécutive.
+
+###### Art. 15 Prolongation exceptionnelle
+
+<sup>1</sup> En cas de congé de maternité, de congé d'adoption, d'absence prolongée pour maladie, accident, service militaire, service civil ou en cas de force majeure, la durée maximale de l'engagement peut être prolongée d'une année.
+
+## Section II Droits et devoirs
+
+###### Art. 16 Temps de travail
+
+<sup>1</sup> Le temps de travail est celui défini par la loi du 12 novembre 2001 sur le personnel de l'Etat de Vaud (ci-après : LPers)[^5] .
+
+###### Art. 17 Salaire[^6]
+
+<sup>1</sup> Sont applicables les dispositions relatives aux assistants diplômés figurant dans le règlement fixant la rémunération des assistants à l'Université de Lausanne[^7] .
+
+###### Art. 18 Adaptation au coût de la vie
+
+<sup>1</sup> Le salaire est adapté au coût de la vie, conformément à la LPers[^5] .
+
+###### Art. 19 Allocations pour enfants
+
+<sup>1</sup> Les assistants reçoivent les mêmes allocations pour enfants que le personnel de l'Etat de Vaud.
+
+###### Art. 20 Salaire en cas de maladie et d'accident
+
+<sup>1</sup> En cas de maladie ou d'accident, les assistants ont droit à leur salaire conformément aux dispositions applicables au personnel de l'Etat de Vaud.
+
+###### Art. 21 Salaire en cas de service militaire ou de service civil
+
+<sup>1</sup> En cas d'absence pour cause de service militaire ou de service civil, les règles valables pour le personnel de l'Etat de Vaud sont applicables par analogie. Il n'est pas exigé de temps de redevance suite au dernier service accompli.
+
+<sup>2</sup> Les assistants font parvenir leur carte de compensation à l'unité RH de la HEP.
+
+###### Art. 22 Vacances
+
+<sup>1</sup> Les assistants ont droit à cinq semaines de vacances payées par an, prorata temporis.
+
+<sup>2</sup> En cas d'absence due au service militaire, au service civil, à une maladie ou à un accident, les vacances payées sont réduites à hauteur de 1/12ème par mois complet d'absence dès et y compris le deuxième mois d'absence.
+
+###### Art. 23 Congés
+
+<sup>1</sup> Les assistants bénéficient, selon la LPers[^5] :
+
+- a. d'un congé de maternité ;
+- b. d'un congé d'allaitement ;
+- c. d'un congé de paternité ;
+- d. d'un congé pour enfants malades ;
+- e. d'un congé d'adoption ;
+- f. d'un congé parental.
+
+<sup>2</sup> Les assistants bénéficient également des congés de courte durée, conformément aux dispositions de la LPers.
+
+###### Art. 24 Dispense de taxes d'inscription à des enseignements
+
+<sup>1</sup> Les assistants sont dispensés des taxes d'inscription aux cours et travaux pratiques, pour autant que ces enseignements :
+
+- a. soient suivis de manière isolée, sans l'intention d'obtenir le grade rattaché à ce cursus, et
+- b. s'inscrivent dans le cadre de la réalisation de leurs activités à la HEP.
+
+<sup>2</sup> Les cours relevant de la formation continue ne sont pas concernés par ces dispositions.
+
+<sup>3</sup> Le Comité de direction règle par voie de convention avec les hautes écoles partenaires les modalités de dispense de taxes d'inscription pour les assistants qui y suivent des enseignements dans le cadre de la réalisation de la thèse.
+
+<sup>4</sup> Les assistants s'acquittent par ailleurs des taxes prévues par la haute école partenaire au titre d'immatriculation au doctorat.
+
+## Section III Fin des rapports de travail
+
+###### Art. 25 Préavis
+
+<sup>1</sup> Si l'autorité d'engagement ou l'assistant ne veut pas renouveler l'engagement, elle ou il en informe l'autre partie, par écrit, deux mois au moins avant l'échéance du contrat ; à défaut, le mandat est reconduit pour une période de deux ans, au sens de l'article 48 LHEP[^1] , dans les limites de la durée d'engagement prévue aux articles 14 et 15 du présent règlement.
+
+<sup>2</sup> Lorsque le contrat prend fin pendant le congé de maternité, il est prolongé jusqu'au terme du congé.
+
+###### Art. 26 Résiliation anticipée
+
+<sup>1</sup> Si un assistant entend cesser exceptionnellement son activité avant le terme de son engagement, il adresse sa démission, en respectant un préavis de deux mois pour la fin d'un mois, aux professeurs responsables du suivi de la thèse à la HEP et dans la haute école partenaire, qui la transmettent au Comité de direction. Il en informe le ou les professeurs avec lesquels il collabore.
+
+###### Art. 27 Certificat de travail
+
+<sup>1</sup> Les assistants ont droit en tout temps à un certificat de travail élaboré sur la base de leurs activités.
+
+# Chapitre IV Dispositions transitoires et finales
+
+###### Art. 28 Entrée en vigueur
+
+<sup>1</sup> Le Département de la formation, de la jeunesse et de la culture est chargé de l'exécution du présent règlement qui entre en vigueur le 1er août 2010.
+
+[^1]: Loi du 12.12.2007 sur la Haute école pédagogique ( BLV 419.11)
+[^2]: Règlement du 03.06.2009 d'application de la loi du 12.12.2007 sur la Haute école pédagogique ( BLV 419.11.1)
+[^3]: Historique: Modif. 1 du 04.07.2018 (Modification Al. 1; entrée en vigueur au 01.08.2018)
+[^4]: Code des obligations du 30 mars 1911, RS 220
+[^5]: Loi du 12.11.2001 sur le personnel de l'Etat de Vaud (BLV 172.31)
+[^6]: Historique: Modif. 1 du 04.07.2018 (Modification Al. 1; entrée en vigueur au 01.08.2018)
+[^7]: Règlement du 04.02.2015 fixant la rémunération des assistants à l'Université de Lausanne (BLV 414.11.1.2)
+[^8]: Loi du 12.11.2001 sur le personnel de l’Etat de Vaud (BLV 172.31)
