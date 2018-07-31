@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "444"
 title: "Reglement über die Berufsmaturität"
 lang: "de"
-version: "2017-08-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/444/versions/3103/show_as_json"
+version: "2018-08-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/444/versions/3282/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10089"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Reglement<br>über die Berufsmaturität
 
-vom 02.07.2013 (Stand 01.08.2017)
+vom 02.07.2013 (Stand 01.08.2018)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -51,11 +51,13 @@ beschliesst:
 
 <sup>4</sup> Berufsmaturitätsangebote nach Abschluss der beruflichen Grundbildung vermitteln Inhaberinnen und Inhabern eines eidgenössischen Fähigkeitszeugnisses die erweiterte Allgemeinbildung. Sie sind als Voll- oder Teilzeitangebote ausgestaltet.
 
-###### § 3 Dienststelle Berufs- und Weiterbildung
+###### § 3 Zuständige Dienststellen \*
 
-<sup>1</sup> Die Dienststelle Berufs- und Weiterbildung organisiert und koordiniert die kantonalen Angebote.
+<sup>1</sup> Die Dienststelle Berufs- und Weiterbildung organisiert und koordiniert die pädagogischen und fachlichen Belange der kantonalen Angebote. \*
 
-<sup>2</sup> Sie trifft alle Entscheide im Bereich der Berufsmaturität, die nicht einer anderen Behörde oder Stelle zugeordnet sind. Sie kann ihre Befugnisse delegieren.
+<sup>2</sup> Sie trifft alle diesbezüglichen Entscheide im Bereich der Berufsmaturität, die nicht einer anderen Behörde oder Stelle zugeordnet sind. Sie kann ihre Befugnisse delegieren. \*
+
+<sup>3</sup> In personellen und betrieblichen Belangen ist die Dienststelle Berufs- und Weiterbildung zuständig für sämtliche Angebote mit Ausnahme der Wirtschaftsmittelschule Willisau. Für diese ist die Dienststelle Gymnasialbildung zuständig. \*
 
 ###### § 4 \* …
 
@@ -266,6 +268,10 @@ G 2013 296
 |---|---|---|---|---|
 | Erlass | 02.07.2013 | 01.08.2013 | Erstfassung | G 2013 296 |
 | § 2 Abs. 3 | 14.02.2017 | 01.08.2017 | geändert | G 2017-041 |
+| § 3 | 05.06.2018 | 01.08.2018 | Titel geändert | G 2018-037 |
+| § 3 Abs. 1 | 05.06.2018 | 01.08.2018 | geändert | G 2018-037 |
+| § 3 Abs. 2 | 05.06.2018 | 01.08.2018 | geändert | G 2018-037 |
+| § 3 Abs. 3 | 05.06.2018 | 01.08.2018 | eingefügt | G 2018-037 |
 | § 4 | 10.11.2015 | 01.01.2016 | aufgehoben | G 2015 315 |
 | § 5 | 14.02.2017 | 01.08.2017 | aufgehoben | G 2017-041 |
 | § 7 Abs. 1 | 14.02.2017 | 01.08.2017 | geändert | G 2017-041 |
@@ -331,6 +337,10 @@ G 2013 296
 | 14.02.2017 | 01.08.2017 | § 20 Abs. 4 | aufgehoben | G 2017-041 |
 | 14.02.2017 | 01.08.2017 | § 21 | aufgehoben | G 2017-041 |
 | 27.06.2017 | 01.08.2017 | § 13a Abs. 2 | aufgehoben | G 2017-072 |
+| 05.06.2018 | 01.08.2018 | § 3 | Titel geändert | G 2018-037 |
+| 05.06.2018 | 01.08.2018 | § 3 Abs. 1 | geändert | G 2018-037 |
+| 05.06.2018 | 01.08.2018 | § 3 Abs. 2 | geändert | G 2018-037 |
+| 05.06.2018 | 01.08.2018 | § 3 Abs. 3 | eingefügt | G 2018-037 |
 
 [^1]: SRL Nr. 430
 [^2]: SR 412.103.1
