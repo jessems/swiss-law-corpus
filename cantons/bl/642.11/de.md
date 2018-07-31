@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "642.11"
 title: "Verordnung für die Sekundarschule"
 lang: "de"
-version: "2017-03-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/642.11/versions/1792/show_as_json"
+version: "2018-08-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/642.11/versions/2332/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2043"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>für die Sekundarschule
 
-Vom 13.05.2003 (Stand 01.03.2017)
+Vom 13.05.2003 (Stand 01.08.2018)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
@@ -123,18 +123,16 @@ beschliesst:
 
 <sup>3</sup> Aus besonderen Gründen kann die Schulleitung in Absprache mit dem Amt für Volksschulen Ausnahmen bewilligen.
 
-###### § 11a \* Lektionen für das Ergänzende Angebot und die Projektarbeit \*
+###### § 11a \* … \*
 
-<sup>1</sup> Jeder Klasse stehen von der 1. bis 3. Sekundarschule insgesamt 6 Jahreslektionen für das Ergänzende Angebot zur Verfügung. Die Verwendung wird im Schulprogramm ausgewiesen. \*
+###### § 11b \* Lektionendeputat
 
-<sup>2</sup> In der Regel wird für die Projektarbeit pro 3. Klasse 1 Jahreslektion aus dem Ergänzenden Angebot eingesetzt. \*
+<sup>1</sup> Der Schule steht pro Klasse ein Deputat an Lehrpersonenlektionen für den Unterricht einschliesslich des Wahlpflichtfachunterrichtes, des Ergänzenden Angebotes sowie der Spezialfunktion für Klassenlehrpersonen zur Verfügung:
 
-- a. \* …
-- b. \* …
-- c. \* …
-- d. \* …
-- e. \* …
-- f. \* …
+- a. 1. bis 3. Klasse
+- b. 1. bis 3. Kleinklasse oder Mehrjahrgangskleinklasse
+
+<sup>2</sup> Das Amt für Volksschulen kann auf Antrag der Schulleitung für jeden Leistungszug A, E und P eines Jahrgangs ohne Parallelklasse 2 bis 4 Zusatzlektionen bewilligen.
 
 ###### § 12 Kleinklassen im Anforderungsniveau A, Integrationsklassen
 
@@ -432,12 +430,9 @@ beschliesst:
 
 ###### § 39a \* Kostenbeiträge der Erziehungsberechtigten
 
-<sup>1</sup> Die Erziehungsberechtigten entrichten der Schule im Rahmen der entsprechenden Vorgaben des Schulprogramms einen Beitrag an die Kosten von Schulveranstaltungen ausserhalb des Unterrichts von mindestens CHF 15 pro Tag bzw. die effektiven Kosten, sofern diese unter CHF 15 liegen.
+<sup>1</sup> Die Erziehungsberechtigten entrichten der Schule im Rahmen der entsprechenden Vorgaben des Schulprogramms als Beitrag an die Kosten von Schulveranstaltungen ausserhalb des Unterrichts sowie von Lagern die effektiven Kosten, jedoch maximal CHF 16 pro Tag. \*
 
-<sup>2</sup> Der Kostenbeitrag für Lager beträgt:
-
-- a. für ein Sommerlager höchstens CHF 30 pro Tag;
-- b. für ein Winterlager höchstens CHF 40 pro Tag.
+<sup>2</sup> … \*
 
 <sup>3</sup> Für obligatorische 1-tägige Exkursionen werden keine Kostenbeiträge erhoben.
 
@@ -519,7 +514,8 @@ beschliesst:
 - o. sie sorgt in Absprache mit dem Lehrerinnen- und Lehrerkonvent für eine einheitliche Disziplinarpraxis gegenüber Schülerinnen und Schülern;
 - p. sie erstellt zuhanden der vorgesetzten Instanzen das Budget und die Abrechnung der Schule und führt die Budgetkontrolle;
 - q. sie leitet das Sekretariat der Schule;
-- r. sie beantragt dem Schulrat die Ermahnung oder das Aussprechen einer Busse gegenüber den Erziehungsberechtigten.
+- r. \* sie beantragt dem Schulrat die Ermahnung oder das Aussprechen einer Busse gegenüber den Erziehungsberechtigten;
+- s. \* sie sorgt für die Integration der Schulsozialarbeit am Schulstandort.
 
 <sup>2</sup> Der Aufgabenkatalog kann nach den Bedürfnissen und Schulen ergänzt werden.
 
@@ -657,15 +653,11 @@ beschliesst:
 
 <sup>2</sup> Bis zur Einführung des 2-jährigen Werkjahres werden die Schülerinnen und Schüler im Niveau A vom 6. bis zum 8. Schuljahr in Kleinklassen oder an ihrer Stelle mit Integrativer Schulung in Regelklassen gefördert.[^3]
 
-###### § 54a \* Übergangsbestimmung zur Änderung vom 18. Februar 2014
+###### § 54a \* …
 
-<sup>1</sup> Für Schülerinnen und Schüler, die nach bisheriger Zählweise im Schuljahr 2016/17 die 3. und 4. Klasse, und im Schuljahr 2017/18 die 4. Klasse der Sekundarschule besuchen, gelten die §§ 5a und 11a Absatz 1 in der Fassung vom 9. November 2004[^4] sowie § 11 der Fassung vom 29. März 2011[^5].
+###### § 54b \* Übergangsbestimmung zur Änderung vom 23. Mai 2017
 
-<sup>2</sup> Für die Bereitstellung des Ergänzenden Angebotes stehen in den Schuljahren 2016/17 und 2017/18 der Schulleitung maximal 2 Jahreslektionen pro Klasse zur Verfügung.
-
-<sup>3</sup> Für die Förderung von Schülerinnen und Schülern in den Fremdsprachen stehen jeder Sekundarschule in den Schuljahren 2016/17 und 2017/18 maximal je 2 Jahreslektionen zur Verfügung.
-
-<sup>4</sup> Für den ICT Grundkurs steht in den Schuljahren 2016/17, 2017/18 und 2018/19 pro 1. Sekundarschulklasse zusätzlich maximal 1 Jahreslektion zur Verfügung.
+<sup>1</sup> Im Schuljahr 2018/19 steht den Schulen pro Klasse gemäss § 11b Absatz 1 Buchstabe a ein Lektionendeputat von 41 Lektionen zur Verfügung.
 
 # 9 Schlussbestimmungen
 
@@ -673,9 +665,9 @@ beschliesst:
 
 <sup>1</sup> Mit dieser Verordnung werden aufgehoben:
 
-- a. Regierungsratsverordnung vom 16. April 1963[^6] über die Aufsicht und das Besuchsrecht der Rektoren der Gymnasien in den Sekundarschulen;
-- b. Regierungsratsverordnung vom 4. Dezember 1984[^7] über den Hauswirtschaftsunterricht und die hauswirtschaftlichen Fortbildungskurse;
-- c. Verordnung vom 28. August 2001[^8] über das Werkjahr.
+- a. Regierungsratsverordnung vom 16. April 1963[^4] über die Aufsicht und das Besuchsrecht der Rektoren der Gymnasien in den Sekundarschulen;
+- b. Regierungsratsverordnung vom 4. Dezember 1984[^5] über den Hauswirtschaftsunterricht und die hauswirtschaftlichen Fortbildungskurse;
+- c. Verordnung vom 28. August 2001[^6] über das Werkjahr.
 
 ###### § 56 Inkrafttreten
 
@@ -748,6 +740,14 @@ GS 34.0968
 | 21.03.2017 | 01.03.2017 | § 13 Abs. 4 | geändert | GS 2017.019 |
 | 21.03.2017 | 01.03.2017 | § 13 Abs. 5 | eingefügt | GS 2017.019 |
 | 21.03.2017 | 01.03.2017 | § 13a | eingefügt | GS 2017.019 |
+| 23.05.2017 | 01.08.2018 | § 11a | aufgehoben | GS 2017.029 |
+| 23.05.2017 | 01.08.2018 | § 11b | eingefügt | GS 2017.029 |
+| 23.05.2017 | 01.08.2018 | § 54a | aufgehoben | GS 2017.029 |
+| 23.05.2017 | 01.08.2018 | § 54b | eingefügt | GS 2017.029 |
+| 08.05.2018 | 01.08.2018 | § 45 Abs. 1, Bst. r. | geändert | GS 2018.032 |
+| 08.05.2018 | 01.08.2018 | § 45 Abs. 1, Bst. s. | eingefügt | GS 2018.032 |
+| 16.10.2018 | 01.08.2018 | § 39a Abs. 1 | geändert | GS 2018.065 |
+| 16.10.2018 | 01.08.2018 | § 39a Abs. 2 | aufgehoben | GS 2018.065 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -771,6 +771,7 @@ GS 34.0968
 | § 11 Abs. 2 | 18.02.2014 | 01.08.2016 | aufgehoben | GS 2014.017 |
 | § 11a | 09.11.2004 | 01.08.2005 | eingefügt | GS 35.292 |
 | § 11a | 18.02.2014 | 01.08.2016 | Titel geändert | GS 2014.017 |
+| § 11a | 23.05.2017 | 01.08.2018 | aufgehoben | GS 2017.029 |
 | § 11a Abs. 1 | 18.02.2014 | 01.08.2016 | geändert | GS 2014.017 |
 | § 11a Abs. 2 | 29.03.2011 | 01.01.2011 | geändert | GS 37.476 |
 | § 11a Abs. 2 | 18.02.2014 | 01.08.2016 | geändert | GS 2014.017 |
@@ -780,6 +781,7 @@ GS 34.0968
 | § 11a Abs. 2, Bst. d. | 18.02.2014 | 01.08.2016 | aufgehoben | GS 2014.017 |
 | § 11a Abs. 2, Bst. e. | 18.02.2014 | 01.08.2016 | aufgehoben | GS 2014.017 |
 | § 11a Abs. 2, Bst. f. | 18.02.2014 | 01.08.2016 | aufgehoben | GS 2014.017 |
+| § 11b | 23.05.2017 | 01.08.2018 | eingefügt | GS 2017.029 |
 | § 12a | 01.03.2011 | 01.01.2011 | eingefügt | GS 37.414 |
 | § 13 | 01.03.2011 | 01.01.2011 | Titel geändert | GS 37.414 |
 | § 13 Abs. 2 | 21.03.2017 | 01.03.2017 | geändert | GS 2017.019 |
@@ -798,7 +800,11 @@ GS 34.0968
 | § 28 Abs. 2, Bst. k. | 22.12.2015 | 01.01.2016 | geändert | GS 2015.097 |
 | § 28 Abs. 2, Bst. l. | 22.12.2015 | 01.01.2016 | eingefügt | GS 2015.097 |
 | § 39a | 10.09.2013 | 01.08.2013 | totalrevidiert | GS 38.255 |
+| § 39a Abs. 1 | 16.10.2018 | 01.08.2018 | geändert | GS 2018.065 |
+| § 39a Abs. 2 | 16.10.2018 | 01.08.2018 | aufgehoben | GS 2018.065 |
 | § 44 Abs. 3 | 23.08.2016 | 01.08.2016 | aufgehoben | GS 2016.036 |
+| § 45 Abs. 1, Bst. r. | 08.05.2018 | 01.08.2018 | geändert | GS 2018.032 |
+| § 45 Abs. 1, Bst. s. | 08.05.2018 | 01.08.2018 | eingefügt | GS 2018.032 |
 | § 45a | 10.01.2006 | 01.08.2006 | eingefügt | GS 35.863 |
 | § 46 | 08.07.2014 | 01.08.2014 | totalrevidiert | wg. GS 2014.073 |
 | § 51 Abs. 1 | 08.07.2014 | 01.08.2014 | geändert | wg. GS 2014.073 |
@@ -814,12 +820,12 @@ GS 34.0968
 | § 53b | 16.09.2008 | 01.11.2008 | eingefügt | GS 36.763 |
 | § 53c | 16.09.2008 | 01.11.2008 | eingefügt | GS 36.763 |
 | § 54a | 18.02.2014 | 01.08.2016 | eingefügt | GS 2014.017 |
+| § 54a | 23.05.2017 | 01.08.2018 | aufgehoben | GS 2017.029 |
+| § 54b | 23.05.2017 | 01.08.2018 | eingefügt | GS 2017.029 |
 
 [^1]: GS 29.276, SGS 100
 [^2]: GS 35.0233, SGS 640.51
 [^3]: Fassung vom 10. Januar 2006 (GS 35.863), in Kraft seit 1. August 2006.
-[^4]: GS 35.292
-[^5]: GS 37.476
-[^6]: GS 22.426, SGS 647.22
-[^7]: GS 28.773, SGS 642.13
-[^8]: GS 34.250, SGS 642.53
+[^4]: GS 22.426, SGS 647.22
+[^5]: GS 28.773, SGS 642.13
+[^6]: GS 34.250, SGS 642.53
