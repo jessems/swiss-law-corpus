@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "412.311"
 title: "Lehrpersonalverordnung"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/127544/de"
+version: "2018-08-01"
+source: "https://www.lexfind.ch/tolv/127550/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22767"
 format: "pdf"
 ---
@@ -34,7 +34,7 @@ die eine Gemeinde am 15. September des Vorjahres aufweist.
 3 Der Basiswert beträgt:20
 43
 a. auf der Kindergartenstufe 22,97
-b.30 auf der Primarstufe 18,40
+b.46 auf der Primarstufe 18,10
 c. auf der Sekundarstufe 17,27.
 4 Der Korrekturfaktor verhindert, dass sich die Gesamtzahl der
 zugeteilten Vollzeiteinheiten durch eine Änderung des durchschnittlichen Sozialindexes von 112,6 erhöht oder vermindert. Das Volksschulamt legt ihn jährlich fest.31
@@ -45,7 +45,7 @@ tung der Gemeinde. Er liegt zwischen den Werten 100 für die tiefste
 soziale Belastung und 120 für die höchste soziale Belastung und wird
 auf eine Stelle nach dem Komma berechnet.
 
-1. 4. 18 - 100
+1. 7. 18 - 101
 
 1
 
@@ -89,16 +89,17 @@ dazu,43
 a. den Beschäftigungsumfang der Lehrpersonen für die Erfüllung von
 Aufgaben gemäss §§ 10 a und 10 b zu erhöhen,
 b. die Anzahl Vollzeiteinheiten der Schulleitungen zu erhöhen,
-c. die Anzahl Vollzeiteinheiten für den Unterricht zu erhöhen oder
-vorübergehend zusätzliche Lektionen an einer Klasse oder in der
-Integrativen Förderung einzurichten,
-d. Stellvertretungen für Lehrpersonen, die für die Erfüllung von Aufgaben gemäss §§ 10 a und 10 b beurlaubt werden, einzusetzen.
+
 2
 
 Lehrpersonalverordnung (LPVO)
 
 412.311
 
+c. die Anzahl Vollzeiteinheiten für den Unterricht zu erhöhen oder
+vorübergehend zusätzliche Lektionen an einer Klasse oder in der
+Integrativen Förderung einzurichten,
+d. Stellvertretungen für Lehrpersonen, die für die Erfüllung von Aufgaben gemäss §§ 10 a und 10 b beurlaubt werden, einzusetzen.
 5 Die Schulpflege regelt auf Antrag der Schulleitung Verwendung
 und Aufteilung.
 6 Die Bildungsdirektion kann zusätzliche Vollzeiteinheiten zuteilen, insbesondere:13
@@ -106,13 +107,12 @@ a. für kleine Gemeinden,
 b. für Gemeinden mit besonderer Siedlungsstruktur,
 c. für Gemeinden mit einem überdurchschnittlichen Anteil von Schülerinnen und Schülern in der Aufnahmeklasse,
 d. bei unvorhergesehenen Veränderungen.
-
 § 2 d.43 Die Schulpflegen setzen pro Vollzeiteinheit gemäss § 2 Einsatz der
 28 Wochenlektionen Unterricht sowie zusätzlich pro Regelklasse der VollzeitKindergartenstufe 0,02 Vollzeiteinheiten für Tätigkeiten gemäss §§ 10 a, einheiten
 10 b, 10 c und 10 f ein.
 § 2 e.42 1 Die Gemeinden setzen für jede ihnen auf der Sekundar- Gemeindestufe zugeteilte Vollzeiteinheit 0,011 Vollzeiteinheiten auf eigene Kos- eigene Vollzeitten für Koordinationsaufgaben ein. Der Beschäftigungsumfang der einheiten
 Lehrpersonen oder der Schulleitungen wird entsprechend erhöht.
-2 Die Gemeinden dürfen auf eigene Kosten zusätzliche Vollzeiteinheiten ausschliesslich einsetzen für:
+2 Die Gemeinden dürfen auf eigene Kosten zusätzliche Vollzeiteinheiten ausschliesslich einsetzen für:46
 a. Wahlfächer und Wahlpflichtfächer, ohne Wahlpflichtfächer im
 Sprachbereich, sowie Projektunterricht der 3. Klassen der Sekundarstufe,
 b. Freifächer,
@@ -122,12 +122,10 @@ e. Kompensation von nicht verwendeten Vollzeiteinheiten für Therapien gemäss �
 Massnahmen vom 11. Juli 20076,
 f. die Schulleitung, wenn dieser zusätzliche Aufgaben übertragen
 werden und das Volksschulamt die Erhöhung des Anstellungspensums bewilligt hat,
-g. das Fach Religion und Kultur an 4. bis 6. Primarklassen sowie an
-mehrklassigen Klassen, die zumindest teilweise aus solchen Klassen gebildet werden,
-h. den zusätzlichen Mittelbedarf aufgrund des erhöhten Ferienanspruchs für Lehrpersonen vom Beginn des Schuljahres an, in
+g. den zusätzlichen Mittelbedarf aufgrund des erhöhten Ferienanspruchs für Lehrpersonen vom Beginn des Schuljahres an, in
 dem sie das 50. Altersjahr vollenden.
 
-1. 4. 18 - 100
+1. 7. 18 - 101
 
 3
 
@@ -210,7 +208,7 @@ Schulleiter können nicht zur Erhöhung ihres Pensums verpflichtet werden.
 personen
 2 Der Beschäftigungsgrad einer Lehrperson bestimmt die zu leistende Arbeitszeit.
 
-1. 4. 18 - 100
+1. 7. 18 - 101
 
 5
 
@@ -314,7 +312,7 @@ auf das nächste
 b. die Lehrperson in Bezug auf die Tätigkeitsbereiche gemäss §§ 10 a Schuljahr
 und 10 b ausserordentliche, nicht vorgesehene Leistungen erbringen muss und darüber die Schulleitung innert zweier Wochen informiert hat.
 
-1. 4. 18 - 100
+1. 7. 18 - 101
 
 7
 
@@ -402,7 +400,7 @@ ab dem vollendeten 22. (Kindergartenstufe), dem vollendeten 23. (Primarstufe) od
 schriftlichen Nachweis wie folgt angerechnet24
 a. zu 100%: Unterrichtstätigkeiten in Klassen und als Förderlehrpersonen sowie Schulleitungstätigkeit an der Volksschule, an Privatschulen gemäss § 68 VSG4, an Sonderschulen oder in Sonderschulheimen,
 
-1. 4. 18 - 100
+1. 7. 18 - 101
 
 9
 
@@ -482,7 +480,7 @@ teilweise vergüten.31
 3 Es bestimmt die Ansätze; es kann Spesen pauschal abgelten.31
 4 Bei freiwilligen Weiterbildungsveranstaltungen kann die Schulpflege13 die Spesen vergüten.
 
-1. 4. 18 - 100
+1. 7. 18 - 101
 
 11
 
@@ -572,7 +570,7 @@ die Schulpflege von der Stellvertretung absehen, insbesondere bei
 Aussenwachtschulen oder nicht in eine Schulanlage integrierten Kindergärten.
 4 Die Gemeinde sorgt unverzüglich für einen Ersatz.
 
-1. 4. 18 - 100
+1. 7. 18 - 101
 
 13
 
@@ -659,7 +657,7 @@ Urlaub
 2 Für die Bewilligung von unbezahltem Urlaub ist die Schulpflege
 zuständig.
 
-1. 4. 18 - 100
+1. 7. 18 - 101
 
 15
 
@@ -742,7 +740,7 @@ der bisherigen Altersentlastung. Bei Änderung des Beschäftigungsgrads entfäll
 treten am 1. Januar 2001 in Kraft.
 4 Die Lehrerbesoldungsverordnung vom 5. März 1986 wird mit Ausnahme von § 33, der bis 15. August 2009 in Kraft bleibt, aufgehoben.17
 
-1. 4. 18 - 100
+1. 7. 18 - 101
 
 17
 
@@ -813,7 +811,7 @@ Lohneinstufung übernommen. Die weitere Lohnentwicklung wird ausgesetzt, bis die
 3 Hat die Gemeinde eine Lehrperson gegenüber den kantonalen
 Vorgaben betragsmässig tiefer eingestuft, wird die Lehrperson gemäss
 den kantonalen Vorgaben eingestuft.
-1. 4. 18 - 100
+1. 7. 18 - 101
 
 19
 
@@ -859,6 +857,7 @@ Lehrpersonalverordnung (LPVO)
 (OS 71, 79)
 Bei einer Anstellung an Regelklassen der Kindergartenstufe vor
 Inkraftsetzung der Änderung vom 18. März 2015 der Lehrpersonalverordnung wird der Beschäftigungsgrad für das erste nach deren Inkraftsetzung fällige Dienstaltersgeschenk zu 87% berücksichtigt.
+
 1
 
 OS 56, 309.
@@ -889,7 +888,18 @@ seit 1. Mai 2008.
 seit 16. August 2008.
 19 Eingefügt gemäss RRB vom 13. August 2008 (OS 63, 479; ABl 2008, 1417). In
 Kraft seit 16. August 2008.
-20 Fassung gemäss RRB vom 20. August 2008 (OS 63, 485; ABl 2008, 1441). In
+2
+
+1. 7. 18 - 101
+
+21
+
+412.311
+20
+
+Lehrpersonalverordnung (LPVO)
+
+Fassung gemäss RRB vom 20. August 2008 (OS 63, 485; ABl 2008, 1441). In
 Kraft seit 16. August 2009.
 21 Fassung gemäss RRB vom 5. Mai 2010 (OS 65, 879; ABl 2010, 985). In Kraft
 seit 1. Januar 2011.
@@ -897,18 +907,7 @@ seit 1. Januar 2011.
 seit 1. Januar 2011.
 23 Eingefügt durch RRB vom 16. Februar 2011 (OS 66, 291; ABl 2011, 731). In
 Kraft seit 1. Mai 2011.
-2
-
-1. 4. 18 - 100
-
-21
-
-412.311
-24
-
-Lehrpersonalverordnung (LPVO)
-
-Fassung gemäss RRB vom 16. Februar 2011 (OS 66, 291; ABl 2011, 731). In
+24 Fassung gemäss RRB vom 16. Februar 2011 (OS 66, 291; ABl 2011, 731). In
 Kraft seit 1. Mai 2011.
 25 Eingefügt durch RRB vom 16. Februar 2011 (OS 66, 291; ABl 2011, 731). In
 Kraft seit 1. August 2011.
@@ -943,7 +942,16 @@ seit 1. Juli 2016.
 Kraft seit 1. Dezember 2016.
 41 Fassung gemäss RRB vom 26. Oktober 2016 (OS 71, 478; ABl 2016-11-04). In
 Kraft seit 1. Januar 2017.
-42 Eingefügt durch RRB vom 18. März 2015 (OS 71, 79; ABl 2015-03-27). In Kraft
+
+22
+
+Lehrpersonalverordnung (LPVO)
+
+412.311
+
+42
+
+Eingefügt durch RRB vom 18. März 2015 (OS 71, 79; ABl 2015-03-27). In Kraft
 seit 1. August 2017.
 43 Fassung gemäss RRB vom 18. März 2015 (OS 71, 79; ABl 2015-03-27). In Kraft
 seit 1. August 2017.
@@ -951,8 +959,12 @@ seit 1. August 2017.
 Kraft seit 1. August 2017.
 45 Fassung gemäss RRB vom 1. November 2017 (OS 73, 20; ABl 2017-11-10). In
 Kraft seit 1. Januar 2018.
+46 Fassung gemäss RRB vom 22. November 2017 (OS 73, 71; ABl 2017-12-01).
+In Kraft seit 1. August 2018.
 
-22
+1. 7. 18 - 101
+
+23
 
 412.311
 
@@ -967,7 +979,7 @@ A. Lohnskala (§§ 14–29 d)43
 
 Anlaufstufen
 
-1. 4. 18 - 100
+24
 
 Stufe
 
@@ -1123,8 +1135,6 @@ in Franken
 107 283
 103 420
 
-23
-
 412.311
 
 Lehrpersonalverordnung (LPVO)
@@ -1159,7 +1169,7 @@ k. Förderlehrperson und Lehrperson ohne Lehrdiplom in Schulischer Heilpädagogi
 l. Förderlehrperson und Lehrperson an Kleinklassen der Sekundarstufe mit Lehrdiplom
 in Schulischer Heilpädagogik
 
-24
+1. 7. 18 - 101
 
 Lohn pro Unterrichtslektion
 in Franken
@@ -1181,9 +1191,11 @@ in Franken
 
 99.47
 
-Lehrpersonalverordnung (LPVO)
+25
 
 412.311
+
+Lehrpersonalverordnung (LPVO)
 
 2 Vikarinnen und Vikare ohne Lehrdiplom für die Volksschule erhalten den Lektionenansatz gemäss Abs. 126
 a. zu 100% mit Lehrdiplom für die Sekundarstufe II,
@@ -1195,6 +1207,4 @@ c. zu 80% in den übrigen Fällen.
 
 D.27
 
-1. 4. 18 - 100
-
-25
+26
