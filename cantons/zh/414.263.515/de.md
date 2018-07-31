@@ -1,22 +1,22 @@
 ---
 jurisdiction: "ZH"
 number: "414.263.515"
-title: "Besondere Studienordnung für die Masterstudiengänge Musik der Zürcher Hochschule der Künste"
+title: "Besondere Studienordnung für den Master of Arts in Music Performance, den Master of Arts in Specialized Music Performance, den Master of Arts in Music Pedagogy und den Master of Arts in Composition and Theory der Zürcher Hochschule der Künste"
 lang: "de"
-version: "2014-09-15"
-source: "https://zh.odat.ch/cc/414.263.515-086.html"
+version: "2018-08-01"
+source: "https://zh.odat.ch/cc/414.263.515-101.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23675"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
 ---
 
-Besondere Studienordnung für die Masterstudiengänge Musik der Zürcher Hochschule der Künste
+Besondere Studienordnung für den Master of Arts in Music Performance, den Master of Arts in Specialized Music Performance, den Master of Arts in Music Pedagogy und den Master of Arts in Composition and Theory der Zürcher Hochschule der Künste
 
-(vom 1. April 2009)[^1]
+(vom 7. Februar 2018)[^1][^2]
 
 Die Hochschulleitung,
 
-gestützt auf § 2 Abs. 2 der Allgemeinen Studienordnung der Zürcher Hochschule der Künste (ZHdK) vom 18. Dezember 2007 (ASO)[^2],
+gestützt auf § 2 Abs. 2 der Allgemeinen Studienordnung der Zürcher Hochschule der Künste (ZHdK) vom 18. Dezember 2007 (ASO)[^3],
 
 beschliesst:
 
@@ -24,14 +24,14 @@ beschliesst:
 
 ###### § 1 Gegenstand und Geltungsbereich
 
-<sup>1</sup> Die Besondere Studienordnung (BSO) regelt die Grundsätze der Zulassung zum Studium und der Organisation des Studiums in den Studiengängen:
+<sup>1</sup> Die Besondere Studienordnung (BSO) regelt die Zulassung zum Studium und die Organisation des Studiums in den Studiengängen:
 
-- a. [^3] Master of Arts in Music Pedagogy,
-- b. Master of Arts in Music Performance,
-- c. Master of Arts in Specialized Music Performance,
-- d. [^3] Master of Arts in Composition and Theory.
+- a. Master of Arts in Music Performance (mit den Vertiefungen «instrumentale/vokale Performance», «Dirigieren», «Kirchenmusik»),
+- b. Master of Arts in Specialized Music Performance (mit den Vertiefungen «Solist/in», «Kammermusik», «Orchester», «Dirigieren»),
+- c. Master of Arts in Music Pedagogy (mit den Vertiefungen «instrumentale/vokale Musikpädagogik», «Schulmusik», «Musik und Bewegung», «Analyse und Vermittlung»),
+- d. Master of Arts in Composition and Theory (mit den Vertiefungen «Komposition», «Theorie», «Tonmeister», «Sound Design»).
 
-<sup>2</sup> Unter Studiengangsleitung wird in dieser Studienordnung die studiengangspezifische Organisationsform verstanden, zu der auch Profil-, Vertiefungs- und Schwerpunktleitungen gezählt werden.
+<sup>2</sup> Die Masterstudiengänge werden von den Profil-, Vertiefungs- und Schwerpunktleitungen geleitet.
 
 <sup>3</sup> Soweit die BSO keine Regelung enthält, gelten die Bestimmungen der ASO.
 
@@ -39,13 +39,13 @@ beschliesst:
 
 ###### § 2 Ziele des Studiums
 
-<sup>1</sup> Im Master in Music Pedagogy steht neben der Entwicklung des individuellen künstlerischen Profils die Vermittlung von Musik an verschiedene Zielgruppen im Zentrum. Ziele des Studiums sind die vertiefte Auseinandersetzung mit Musik, die Bildung einer eigenständigen künstlerischen Persönlichkeit sowie der Erwerb von pädagogisch-didaktischen Kompetenzen. In der Vertiefung Schulmusik mit dem Schwerpunkt Schulmusik II werden der Masterabschluss und das Lehrdiplom für Maturitätsschulen im Fach Musik aufgrund der integrierten Ausbildung zeitgleich erlangt. Das Studium richtet sich nach den Vorgaben des Reglements über die Anerkennung der Lehrdiplome für Maturitätsschulen der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren (EDK).[^4]
+<sup>1</sup> Der Master in Music Performance vereinigt diejenigen Musikausbildungen, in denen die Performance von Musik als Instrumentalistin oder Instrumentalist, als Sängerin oder Sänger oder als Dirigentin oder Dirigent im Zentrum steht. Die Entwicklung einer umfassenden, eigenständigen Künstlerpersönlichkeit mit der Fähigkeit, mit dem Publikum in Konzert oder Aufführung und im jeweiligen Umfeld kommunikative Prozesse zu gestalten und sich im Kulturbetrieb kompetent zu bewegen, steht im Zentrum des Studiums.
 
-<sup>2</sup> Der Master in Music Performance vereinigt diejenigen Musikausbildungen, in denen die Performance von Musik als Instrumentalistin oder Instrumentalist, als Sängerin oder Sänger oder als Dirigentin oder Dirigent im Zentrum steht. Die Entwicklung einer umfassenden, eigenständigen Künstlerpersönlichkeit mit der Fähigkeit, mit dem Publikum in Konzert oder Aufführung und im jeweiligen Umfeld kommunikative Prozesse zu gestalten und sich im Kulturbetrieb kompetent zu bewegen, steht im Zentrum des Studiums.
+<sup>2</sup> Der Master in Specialized Music Performance ist solistischen Ausbildungen sowie weiteren Spezialisierungen vorbehalten, die sich durch einen ausserordentlich hohen Anspruch an die handwerklichen Anforderungen und an die interpretatorischen Aussagen auszeichnen.
 
-<sup>3</sup> Der Master in Specialized Music Performance ist solistischen Ausbildungen sowie weiteren Spezialisierungen vorbehalten, die sich durch einen ausserordentlich hohen Anspruch an die handwerklichen Anforderungen und an die interpretatorischen Aussagen auszeichnen.
+<sup>3</sup> Im Master in Music Pedagogy steht neben der Entwicklung des individuellen künstlerischen Profils die Vermittlung von Musik an verschiedene Zielgruppen im Zentrum. Ziele des Studiums sind die vertiefte Auseinandersetzung mit Musik, die Bildung einer eigenständigen künstlerischen Persönlichkeit sowie der Erwerb von pädagogisch-didaktischen Kompetenzen. In der Vertiefung Schulmusik mit dem Schwerpunkt Schulmusik II werden der Masterabschluss und das Lehrdiplom für Maturitätsschulen im Fach Musik aufgrund der integrierten Ausbildung zeitgleich erlangt. Das Studium richtet sich nach den Vorgaben des Reglements über die Anerkennung der Lehrdiplome für Maturitätsschulen der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren (EDK)[^4].
 
-<sup>4</sup> Der Master in Composition and Theory vereinigt diejenigen Musikausbildungen, in denen kompositorisch oder musiktheoretisch gearbeitet wird. Der Kompositionsbegriff erstreckt sich dabei vom traditionellen Aufschreiben von Musik auf Papier über Vertonungen von Bildmaterial bis hin zu computergesteuerter Klangsynthese, musikszenischen Inszenierungen und der Tätigkeit als Tonmeister. Die Ausbildung hat zum Ziel, die eigene ästhetische Position und Sprache zu vertiefen und sich konkret auf eine berufliche Zukunft vorzubereiten.[^3]
+<sup>4</sup> Der Master in Composition and Theory vereinigt diejenigen Musikausbildungen, in denen kompositorisch oder musiktheoretisch gearbeitet wird. Der Kompositionsbegriff erstreckt sich dabei vom traditionellen Aufschreiben von Musik auf Papier über Vertonungen von Bildmaterial bis hin zu computergesteuerter Klangsynthese, musikszenischen Inszenierungen und der Tätigkeit als Tonmeister oder Sound Designer. Die Ausbildung hat zum Ziel, die eigene ästhetische Position und Sprache zu vertiefen und sich konkret auf eine berufliche Zukunft vorzubereiten.
 
 ###### § 3 Kooperationen
 
@@ -57,187 +57,204 @@ Die einzelnen Masterstudiengänge und Vertiefungen können Kooperationen mit Mas
 
 <sup>1</sup> Zum Studium wird zugelassen, wer
 
-- a. die Zulassungsvoraussetzungen gemäss den Bestimmungen der Fachhochschulgesetzgebung erfüllt,
-- b. einen positiven Entscheid der Eignungsabklärung vorweist,
-- c. nachweist, dass sie oder er über genügend Deutschkenntnisse und, soweit erforderlich, über genügend Englischkenntnisse verfügt, um dem Unterricht folgen zu können. Bei Kandidierenden für den Master in Specialized Music Performance kann von Deutschkenntnissen abgesehen werden, sofern die Studiumsorganisation davon nicht beeinträchtigt wird.
+- a. die Zulassungsvoraussetzungen gemäss den Bestimmungen der übergeordneten fachhochschulspezifischen Erlasse erfüllt,
+- b. einen positiven Entscheid des Aufnahmeverfahrens über die Zulassung zum Studium vorweist,
+- c. nachweist, dass sie oder er über die für den jeweiligen Studiengang erforderlichen Deutsch- und Englischkenntnisse verfügt, um dem Unterricht folgen zu können. Die erforderlichen Sprachkenntnisse werden durch die Ausbildungskonzepte geregelt.
 
-<sup>2</sup> Es gilt eine Begrenzung der Gesamtstudienzeit an Musikhochschulen von 14 Semestern. Anmeldungen für Masterstudiengänge können nur entgegengenommen werden, wenn die Kandidierenden nicht länger als 11 Semester an einer anderen ausländischen oder schweizerischen Musikhochschule studiert haben.
+<sup>2</sup> Die Zulassung zum Aufnahmeverfahren «sur dossier» ist mit Ausnahme des Schwerpunktes Schulmusik II (Master in Music Pedagogy, Vertiefung Schulmusik) möglich.
 
-<sup>3</sup> Wird bei einem Übergang zu einem Masterstudiengang das Kernfach gewechselt, beginnt die Zählung der Semester neu.
+<sup>3</sup> Die Zahl der Studienplätze ist beschränkt. Die verfügbaren Studienplätze werden im Rahmen des Aufnahmeverfahrens aufgrund einer Bestenliste vergeben.
 
-<sup>4</sup> Aufnahmen sur dossier sind mit Ausnahme des Schwerpunktes Schulmusik II (Master in Music Pedagogy, Vertiefung Schulmusik) möglich.[^4]
+<sup>4</sup> Die Zulassung zum Studium gilt unter der Bedingung, dass der Masterstudiengang zustande kommt.
 
-<sup>5</sup> Die verfügbaren Studienplätze werden im Rahmen des Aufnahmeverfahrens aufgrund einer Bestenliste vergeben.
+<sup>5</sup> Die Zulassung zum Studium gilt für das Studienjahr, für das die fachliche Eignungsabklärung vorgesehen war.
 
-<sup>6</sup> Die Zulassung zum Studium gilt unter der Bedingung, dass der Masterstudiengang zustande kommt.
+###### § 5 Anmeldebedingungen
+
+<sup>1</sup> An Fachhochschulen in der Schweiz abgebrochene Bachelor- und Masterstudiengänge sind bei der Anmeldung zum Zulassungsverfahren zu deklarieren.
+
+<sup>2</sup> Studierende können in der Regel nicht gleichzeitig an mehreren Hochschulen immatrikuliert sein. Ausnahmen bedürfen der Bewilligung der Profilleitung.
+
+<sup>3</sup> Ein Studium des gleichen Studiengangs an mehreren Hochschulen ist in der Regel ausgeschlossen. Ausnahmen bedürfen der Bewilligung der Profilleitung.
 
 # C. Verfahren
 
-###### § 5 Zulassungsverfahren
+###### § 6 Aufnahmeverfahren
 
-Das Zulassungsverfahren besteht aus:
+Das gestufte Aufnahmeverfahren besteht aus:
 
-- a. der Prüfung der Zulassungsvoraussetzungen,
-- b. der Zulassung zur Eignungsabklärung,
-- c. der Eignungsabklärung,
+- a. der Überprüfung der Zulassungsvoraussetzungen,
+- b. der Zulassung zur fachlichen Eignungsabklärung,
+- c. der fachlichen Eignungsabklärung,
 - d. dem Entscheid über die Zulassung zum Studium.
 
-###### § 6 Zulassung zur Eignungsabklärung
+###### § 7 Zulassung zur fachlichen Eignungsabklärung
 
-<sup>1</sup> Für die Zulassung sind einzureichen:
+<sup>1</sup> Für die Zulassung zum Aufnahmeverfahren sind einzureichen:
 
 - a. Anmeldeformular,
 - b. Lebenslauf,
 - c. Bachelordiplom einer Hochschule oder gleichwertiger Hochschulabschluss,
-- d. Referenzen,
-- e. Motivationsschreiben mit Angaben zu Beweggründen und Berufsziel.
+- d. Motivationsschreiben mit Angaben zu Beweggründen und Berufsziel.
 
-<sup>2</sup> Die einzelnen Vertiefungen und Schwerpunkte können zusätzliche Unterlagen einfordern.
+<sup>2</sup> Die Profilleitungen können zusätzliche Unterlagen und Arbeitsproben einfordern.
 
-<sup>3</sup> Die positive Beurteilung der eingereichten Unterlagen ist Voraussetzung für die Einladung zur Eignungsabklärung.
+<sup>3</sup> Die positive Beurteilung der eingereichten Unterlagen ist Voraussetzung für die Einladung zur fachlichen Eignungsabklärung.
 
-###### § 7 Eignungsabklärung
+###### § 8 Fachliche Eignungsabklärung
 
-<sup>1</sup> Die Eignungsabklärung besteht aus den folgenden Teilen:
+<sup>1</sup> Die fachliche Eignungsabklärung besteht aus den folgenden Teilen:
 
 - a. praktische Prüfung wie Vorspiel, Präsentation, mündliche Prüfung, schriftliche Prüfung, Prüfung im Klassenverband,
 - b. Zulassungsgespräch.
 
-<sup>2</sup> Die einzelnen Vertiefungen und Schwerpunkte können zusätzliche Prüfungsteile festlegen.
+<sup>2</sup> Die Profilleitungen können zusätzliche Prüfungsteile festlegen.
 
-<sup>3</sup> Die positive Gesamtbeurteilung der eingereichten Unterlagen, der praktischen Prüfung und des Gesprächs ist Voraussetzung für die Zulassung zum Studium.[^5]
+<sup>3</sup> Die positive Gesamtbeurteilung der eingereichten Unterlagen, der praktischen Prüfung und des Gesprächs ist Voraussetzung für die Zulassung zum Studium.
 
-<sup>4</sup> Eine nicht bestandene fachliche Eignungsabklärung kann einmal pro Studiengang wiederholt werden.[^5]
+<sup>4</sup> Eine nicht bestandene fachliche Eignungsabklärung kann einmal pro Studiengang wiederholt werden.
 
-###### § 8 Zuständigkeit und Termin
+###### § 9 Zuständigkeiten und Termine
 
-<sup>1</sup> Für die Prüfung der Zulassungsvoraussetzungen ist die Studiengangsleitung zuständig.
+<sup>1</sup> Für die Überprüfung der Zulassungsvoraussetzungen ist die Profilleitung zuständig.
 
-<sup>2</sup> Die Eignungsabklärung erfolgt durch eine Prüfungskommission. Diese besteht aus mindestens einer Vertretung der Studiengangsleitung und mindestens zwei Fachpersonen. Zuständig für die Auswahl der Mitglieder der Prüfungskommission ist die Departementsleitung.
+<sup>2</sup> Die fachliche Eignungsabklärung erfolgt durch eine Prüfungskommission. Diese besteht aus mindestens einer Vertretung der Profilleitung und mindestens zwei Fachpersonen. Zuständig für die Auswahl der Mitglieder der Prüfungskommission ist die Profilleitung.
 
-<sup>3</sup> Über die definitive Zulassung entscheidet die Studiengangsleitung auf Antrag der Prüfungskommission.
+<sup>3</sup> Die Profilleitung bestimmt den Termin der fachlichen Eignungsabklärung.
 
-<sup>4</sup> Wer die Voraussetzung erfüllt und sich über die Eintrittskompetenzen eines Masterstudiums ausweist, aber nicht alle curricularen Vorgaben eines Bachelorstudiums an der ZHdK erfüllt, kann als Auflage zu Leistungen im maximalen Umfang von 60 ECTS-Punkten verpflichtet werden.[^4]
+<sup>4</sup> Über die definitive Zulassung entscheidet die Departementsleitung auf Antrag der Profilleitung.
 
-<sup>5</sup> Die Studiengangsleitung bestimmt den Termin zur Eignungsabklärung.
+<sup>5</sup> Wer die Voraussetzung erfüllt und sich über die Eintrittskompetenzen des angestrebten Masterstudiums ausweist, aber nicht alle Vorgaben eines Bachelorstudiums an der ZHdK erfüllt, kann als Auflage zu Studienleistungen im maximalen Umfang von 60 ECTS-Punkten verpflichtet werden.
 
 # D. Struktur des Studiums
 
-###### § 9 Studienangebot
+###### § 10 Studienaufbau und Studienangebot
 
-<sup>1</sup> Ein Studiengang ist modular aufgebaut.
+<sup>1</sup> Das Studienangebot des Departements ist in Profilen organisiert, die nach stilistischen und musikpraktischen Kriterien geordnet sind.
 
-<sup>2</sup> Ein Masterstudiengang ist in Vertiefungen gegliedert. Vertiefungen können in Schwerpunkte gegliedert sein.
-
-<sup>3</sup> Einzelne Unterrichtsgefässe sind den folgenden Profilen zugeordnet:
+<sup>2</sup> Es gibt folgende Profile:
 
 - a. Klassik,
 - b. Jazz und Pop,
-- c. Musik und Bewegung,
+- c. Musik und Bewegung / Schulmusik,
 - d. Kirchenmusik,
-- e. Tonmeister.
+- e. Komposition/Theorie/Tonmeister.
 
-<sup>4</sup> Die Zuordnungen zu den Profilen werden in den Ausbildungskonzepten geregelt.
+<sup>3</sup> Ein Studiengang ist in Vertiefungen gegliedert. Vertiefungen können in Schwerpunkte gegliedert sein.
 
-<sup>5</sup> Bei ungenügender Teilnehmerzahl, infolge höherer Gewalt oder bei längerem Ausfall eines Dozierenden durch Unfall oder Krankheit kann eine angekündigte Lehrveranstaltung abgesagt werden. Es besteht kein Anspruch auf Ersatz.
+<sup>4</sup> Die Vertiefungen und Schwerpunkte sowie das Studienangebot werden in den einzelnen Ausbildungskonzepten geregelt.
 
-###### § 10[^4] Studiendauer und Studienumfang
+<sup>5</sup> Ein Studiengang ist modular aufgebaut. Ein Modul besteht aus einem oder mehreren Kursen. Lehrveranstalten umfassen alle Unterrichtseinheiten im Rahmen des Studiums.
 
-<sup>1</sup> Der Studiengang umfasst Studienleistungen im Umfang von 120 ECTS-Punkten. Das Studium ist in mindestens vier bis höchstens sechs Semestern zu absolvieren. Vorbehalten bleibt § 4 Abs. 2 bei der Berechnung der Gesamtstudienzeit.
+<sup>6</sup> Mit der elektronischen Einschreibung erfolgt die semesterweise erforderliche Bestätigung der Immatrikulation durch die Studierenden und die verbindliche Anmeldung für das Folgesemester.
+
+###### § 11 Studiendauer und Studienumfang
+
+<sup>1</sup> Der Studiengang umfasst Studienleistungen im Umfang von 120 ECTS-Punkten.
 
 <sup>2</sup> Das Studium im Schwerpunkt Schulmusik II (Master in Music Pedagogy, Vertiefung Schulmusik) umfasst 180 ECTS-Punkte einschliesslich der für das Lehrdiplom für Maturitätsschulen erforderlichen beruflichen Ausbildung.
 
-<sup>3</sup> Das Studium ist in mindestens vier bis höchstens sechs Semestern zu absolvieren. Vorbehalten bleibt § 4 Abs. 2 bei der Berechnung der Gesamtstudienzeit.
+<sup>3</sup> Das Studium ist in mindestens vier bis höchstens sechs Semestern zu absolvieren.
 
-<sup>4</sup> Falls der Masterstudiengang im Anschluss an einen bereits erfolgten Masterabschluss belegt wird, beträgt der Studienumfang der zu erbringenden Studienleistungen 90 ECTS-Punkte. Das Studium ist in diesem Fall in mindestens drei bis höchstens fünf Semestern zu absolvieren. Vorbehalten bleiben die Anforderungen gemäss Anerkennungsreglement der EDK hinsichtlich Schulmusik II.
+###### § 12 Semester- und Wochenstrukturen
 
-###### § 11 Semester- und Wochenstrukturen
+<sup>1</sup> Die Semesterstruktur richtet sich nach § 12 ASO. Ausnahmen können sich durch projekt- oder produktionsspezifische Erfordernisse ergeben.
 
-<sup>1</sup> Die Semesterstruktur richtet sich nach § 12 ASO.
+<sup>2</sup> Die Tages- und Wochenstrukturen orientieren sich am Curriculum, wie es im Studienführer ausgewiesen ist. Ausnahmen können sich durch projekt- oder produktionsspezifische Erfordernisse ergeben.
 
-<sup>2</sup> Eine Ferienwoche während des Semesters kann unter Beibehaltung der Semesterwochenzahl von der Departementsleitung festgelegt werden.
+###### § 13 Absage angekündigter Lehrveranstaltungen
+
+Bei weniger als fünf Teilnehmenden infolge höherer Gewalt, Unfall oder Krankheit und bei längerem Ausfall von Dozierenden werden angekündigte Lehrveranstaltung in der Regel abgesagt. Es besteht kein Anspruch auf Ersatz.
 
 # E. Studienleistungen und Bewertungen
 
-###### § 12 Studienleistungen
+###### § 14 Studienleistungen
 
-<sup>1</sup> Studienleistungen aus anderen Modulen oder Campuspunkte:
+<sup>1</sup> Studienleistungen können als Einzel- oder Gruppenarbeit erbracht werden.
+
+<sup>2</sup> Leistungsnachweise werden insbesondere in folgenden Formen erbracht:
+
+- a. musikalisch-künstlerische Performance,
+- b. Projektarbeiten,
+- c. Präsentationen,
+- d. Referate,
+- e. schriftliche und mündliche Prüfungen,
+- f. schriftliche Arbeiten, Übungen und Berichte,
+- g. Absolvierung von Kursen, Modulen und Praxisstunden,
+- h. Praktika,
+- i. Diplomprüfung (Diplomprojekt, Diplomkolloquium).
+
+<sup>3</sup> Mindestens 80% der Lehrveranstaltung müssen nachweisbar besucht werden; ansonsten gilt diese als nicht besucht.
+
+<sup>4</sup> Bei produktionsorientierten Lehrveranstaltungen wird die erforderliche Präsenz durch die Projektleitung festgelegt.
+
+<sup>5</sup> Studienleistungen aus anderen Modulen oder Campuspunkte
 
 - a. können anstelle eines oder mehrerer Pflichtmodule angerechnet werden, wenn sie in Inhalt und Lernzielen vergleichbar sind und wenn ein vertiefendes oder erweiterndes Studieren innerhalb des regulären Programms nicht möglich ist,
 - b. können von den Studierenden anstelle von oder ergänzend zu den regulären Pflichtmodulen verlangt werden, wenn die Studienvoraussetzungen oder das Bildungsziel nur so erreichbar sind.
 
-<sup>2</sup> Studienleistungen können in Einzel- oder in Gruppenarbeit erbracht werden.
+<sup>6</sup> Zuständig für die Leistungsnachweise sind die Dozierenden der Kurse oder der Module. Die Profilleitung ist für die Planung der Leistungsnachweise verantwortlich.
 
-###### § 13 Erlass von Studienleistungen
+<sup>7</sup> Die Bedingungen der Durchführung, insbesondere Zeitpunkt, Form und Umfang der Leistungsnachweise, werden im Studienführer vor Semesterbeginn veröffentlicht.
 
-<sup>1</sup> Beim Nachweis gleichwertiger Studienleistungen, die innerhalb vorangegangener Hochschulausbildungen erbracht wurden, kann ein Erlass von Teilen der Ausbildung erfolgen.
+###### § 15 Bewertungen
 
-<sup>2</sup> Zuständig für den Entscheid ist die Studiengangsleitung auf Antrag der Vertiefungs- oder Schwerpunktsleitung.
+<sup>1</sup> Die Studienleistungen der einzelnen Lehrveranstaltungen werden mit «bestanden» oder «nicht bestanden» oder mit den Noten 6 bis 1 in Viertelschritten bewertet.
 
-###### § 14 Bewertungen und Leistungsnachweise
+<sup>2</sup> Die verbindlichen Bewertungskriterien werden im Studienführer des jeweiligen Studiengangs festgehalten.
 
-<sup>1</sup> Die Studienleistungen der einzelnen Lehrveranstaltungen werden mit «bestanden» oder «nicht bestanden» oder mit den Noten 6 bis 1 bewertet.
+<sup>3</sup> Für die Bewertung sind insbesondere folgende Kriterien massgebend:
 
-<sup>2</sup> Als Leistungsnachweise gelten insbesondere:
-
-- a. Vorspiel/Vorsingen,
-- b. Projektarbeiten,
-- c. schriftliche oder mündliche Prüfungen,
-- d. schriftliche Arbeiten, Übungen und Berichte,
-- e. Referate,
-- f. Absolvierung von Kursen oder Modulen,
-- g. Praktika,
-- h. Standortgespräche,
-- i. Kolloquien,
-- k. Diplomarbeit.
-
-<sup>3</sup> Die Bedingungen der Durchführung, insbesondere Zeitpunkt, Form und Umfang der Leistungsnachweise, werden in den Modulausschreibungen vor Semesterbeginn veröffentlicht.
-
-<sup>4</sup> Zuständig für die Durchführung und Beurteilung der Leistungsnachweise sind die Modulverantwortlichen. In Zweifelsfällen entscheidet die Studiengangsleitung.
-
-###### § 15 Erteilung von ECTS-Punkten
-
-<sup>1</sup> ECTS-Punkte werden in den Kursen und Modulen erteilt, wenn mindestens 80% eines Studienangebotes besucht wurden oder wenn eine Studienleistung mindestens mit der Note 4 oder als «bestanden» bewertet wird.
-
-<sup>2</sup> Die Ausbildungskonzepte regeln die Zuteilung der ECTS-Punkte.
-
-<sup>3</sup> ECTS-Punkte zu einem Modul werden entweder vollständig oder gar nicht vergeben.
+- a. musikalisch-künstlerische Fähigkeiten,
+- b. handwerkliches Können,
+- c. sprachliche Fähigkeiten,
+- d. künstlerisches Potenzial,
+- e. Arbeitsdisziplin,
+- f. Arbeitsverhalten (Engagement, Motivation, Interesse)
+- g. Selbsteinschätzung (Selbstkompetenz, Reflexionsfähigkeit),
+- h. Team- und Kommunikationsfähigkeit (soziale Kompetenz).
 
 <sup>4</sup> Bei Gruppenarbeiten wird das gemeinsam erzielte Arbeitsprodukt allen Gruppenmitgliedern gleichmässig zugerechnet. Einzelleistungen sowie Arbeitsverhalten und Sozialkompetenz werden so weit als möglich getrennt beurteilt.
 
-<sup>5</sup> Wer ungenügende Leistungen erbringt, hat nicht bestanden. Dasselbe gilt bei Fernbleiben oder Abbruch, falls keine Gründe gemäss § 18 Abs. 1 nachgewiesen werden.
+###### § 16 Erteilung von ECTS-Punkten
 
-###### § 16 Anrechnung bereits erworbener ECTS-Punkte
+<sup>1</sup> ECTS-Punkte werden in den Kursen und Modulen erteilt, wenn diese zu mindestens 80% besucht wurden oder der Leistungsnachweis mindestens mit «bestanden» oder der Note 4 bewertet wurde.
 
-<sup>1</sup> Module aus anderen Studiengängen und Hochschulen können als Wahlmodule angerechnet werden, sofern Umfang, Inhalt und Lernziel jenen der Wahlmodule des Studiengangs entsprechen.
+<sup>2</sup> Die Ausbildungskonzepte regeln die Zuteilung der ECTS-Punkte.
+
+<sup>3</sup> ECTS-Punkte zu einem Kurs oder Modul werden entweder vollständig oder gar nicht vergeben.
+
+<sup>4</sup> Wird der Leistungsnachweis nicht erfolgreich erbracht, werden keine ECTS-Punkte vergeben. Dasselbe gilt bei Fernbleiben oder Abbruch, falls keine Gründe gemäss § 19 Abs. 1 nachgewiesen werden.
+
+<sup>5</sup> Wer einen Leistungsnachweis erbracht bzw. nicht erbracht hat, kann sich nicht nachträglich auf bekannte oder erkennbare Probleme, welche die Leistung beeinträchtigten, berufen.
+
+###### § 17 Anrechnung von bereits erworbenen ECTS-Punkte
+
+<sup>1</sup> Module aus anderen Studiengängen und Hochschulen können als äquivalent angerechnet werden, sofern Umfang, Inhalt und Lernziel jenen der Module des Studiengangs entsprechen.
 
 <sup>2</sup> Sind die Module jenen des Studiengangs gleichwertig, erfolgt eine vollständige Anrechnung.
 
-<sup>3</sup> Entsprechen die Module jenen des Studiengangs nur teilweise, erfolgt eine teilweise Anrechnung im Rahmen der Gleichwertigkeit.
+<sup>3</sup> Entsprechen die Module jenen des Studiengangs nur teilweise, erfolgt eine anteilmässige Anrechnung im Rahmen der Gleichwertigkeit.
 
-<sup>4</sup> Über die Anrechnung entscheidet die Studiengangsleitung endgültig.
+<sup>4</sup> Über die Anrechnung entscheidet die Profilleitung auf Antrag der Vertiefungs- oder Schwerpunktleitung endgültig.
 
-<sup>5</sup> Für den Schwerpunkt Schulmusik II (Master in Music Pedagogy, Vertiefung Schulmusik) werden zudem vorgängig erbrachte Studienleistungen nach den Grundsätzen der Richtlinien der EDK\* angerechnet.[^5]
+<sup>5</sup> Für den Schwerpunkt Schulmusik II (Master in Music Pedagogy, Vertiefung Schulmusik) werden zudem vorgängig erbrachte Studienleistungen nach den Grundsätzen der Richtlinien der EDK\* angerechnet.
 
-###### § 17 Unbegründet versäumte Leistungsnachweise
+###### § 18 Unbegründet versäumte Leistungsnachweise
 
 <sup>1</sup> Ein unbegründet versäumter Leistungsnachweis gilt als nicht bestanden.
 
 <sup>2</sup> Ist der Leistungsnachweis zu benoten, wird die Note 1 erteilt. Ist der Leistungsnachweis nicht zu benoten, wird die Wertung «nicht bestanden» erteilt.
 
-###### § 18 Begründet versäumte Leistungsnachweise
+###### § 19 Begründet versäumte Leistungsnachweise
 
 <sup>1</sup> Wer einen Leistungsnachweis begründet versäumt, muss diesen nachholen. Als Gründe gelten insbesondere höhere Gewalt, Krankheit, Militärdienst, Unfall, Todesfall oder Betreuungsnotfall in der Familie.
 
-<sup>2</sup> Der Hinderungsgrund muss der Studiengangsleitung unverzüglich gemeldet und belegt werden. Im Zweifelsfall entscheidet die Studiengangsleitung.
+<sup>2</sup> Der Hinderungsgrund muss der Profilleitung unverzüglich gemeldet und belegt werden. Im Zweifelsfall entscheidet die Profilleitung.
 
-<sup>3</sup> Wer einen Leistungsnachweis erbracht hat, kann sich nicht nachträglich auf bekannte oder erkennbare Probleme, welche die Leistung beeinträchtigten, berufen.
+<sup>3</sup> Die Profilleitung kann für begründet versäumte Leistungsnachweise Ersatzleistungsnachweise festlegen. Sie entscheidet über die Einzelheiten.
 
-###### § 19 Ersatz von begründet versäumten Leistungsnachweisen
-
-<sup>1</sup> Die Studiengangsleitung kann für begründet versäumte Leistungsnachweise Ersatzleistungsnachweise festlegen. Sie entscheidet über die Einzelheiten.
-
-<sup>2</sup> Werden keine Ersatzleistungsnachweise durchgeführt, sind begründet versäumte Leistungsnachweise am nächstmöglichen regulären Termin nachzuholen. \* Richtlinien für die Anrechnung bereits erbrachter Studienleistungen im Rahmen der Anerkennung von Hochschuldiplomen für Lehrkräfte der Vorschul- und Primarstufe, der Sekundarstufe I, für Maturitätsschulen und für Sonderpädagogik vom 28. Januar 2008.
+<sup>4</sup> Werden keine Ersatzleistungsnachweise durchgeführt, sind begründet versäumte Leistungsnachweise am nächstmöglichen regulären Termin nachzuholen.
 
 ###### § 20 Wiederholung, Ersatzleistungen und Nachbesserung
 
@@ -245,19 +262,17 @@ Das Zulassungsverfahren besteht aus:
 
 <sup>2</sup> Nicht bestandene Leistungsnachweise können einmal wiederholt werden.
 
-<sup>3</sup> Nicht bestandene Leistungsnachweise sind in der Regel am nächstmöglichen regulären Termin zu wiederholen.
+<sup>3</sup> Nicht bestandene Leistungsnachweise sind in der Regel am nächstmöglichen regulären Termin zu wiederholen. \* Richtlinien für die Anrechnung bereits erbrachter formaler Bildungsleistungen im Rahmen der Anerkennung von Hochschuldiplomen für die Vorschul- und Primarstufe, für die Sekundarstufe I sowie für Logopädie und Psychomotoriktherapie vom 18. März 2014.
 
-<sup>4</sup> Nicht bestandene Leistungsnachweise, für die keine Prüfungen durchgeführt werden, können durch gleichwertige Module oder durch gleichwertige Leistungsnachweise ersetzt werden. Über die Gleichwertigkeit entscheidet die Studiengangsleitung.
+<sup>4</sup> Nicht bestandene Leistungsnachweise, für die keine Prüfungen durchgeführt werden oder die nur einmalig stattgefunden haben, können durch gleichwertige Module oder durch gleichwertige Leistungsnachweise ersetzt werden. Die Profilleitung entscheidet, ob Ersatzleistungen erbracht werden können und inwiefern diese gleichwertig sind.
 
-<sup>5</sup> Die Modulverantwortlichen legen fest, ob und unter welchen Bedingungen nicht bestandene Leistungsnachweise innerhalb einer festgelegten Frist nachgebessert werden können.
-
-<sup>6</sup> Die Termine und Fristen für Wiederholungs- oder Ersatzprüfungen sowie Ersatzleistungsnachweise werden von der Studiengangsleitung festgelegt.
+<sup>5</sup> Die Profilleitung legt fest, ob und unter welchen Bedingungen nicht bestandene Leistungsnachweise innerhalb einer festgelegten Frist nachgebessert werden können.
 
 # F. Organisation des Studiums
 
 ###### § 21 Praktikum
 
-<sup>1</sup> Die Studiengangsleitung genehmigt Art und Dauer des Praktikums vor Praktikumsbeginn.
+<sup>1</sup> Die Profilleitung genehmigt Art und Dauer des Praktikums vor Praktikumsbeginn.
 
 <sup>2</sup> Der Inhalt und die Anforderungen des Praktikums werden in den Ausbildungskonzepten geregelt.
 
@@ -265,79 +280,89 @@ Das Zulassungsverfahren besteht aus:
 
 <sup>4</sup> Die Studierenden bemühen sich selber um einen Praktikumsplatz.
 
-###### § 22 Wechsel der Vertiefung und des Studiengangs, Wechsel an die ZHdK
+###### § 22 Urlaub, Studienunterbruch
 
-<sup>1</sup> Für Verfahren und Entscheid gelten die Bestimmungen von §§ 6–8 sinngemäss.
+Studienurlaub und -unterbruch müssen rechtzeitig bei der Profilleitung beantragt bzw. kommuniziert werden und richten sich nach §§ 18 und 19 ASO.
 
-<sup>2</sup> Für die Zulassung zur Eignungsabklärung sind folgende Unterlagen einzureichen:
+###### § 23 Gast- und Austauschsemester
+
+<sup>1</sup> Gast- und Austauschsemester können an Hochschulen im In- und Ausland absolviert werden, wenn die Studienangebote den Bildungszielen entsprechen.
+
+<sup>2</sup> Gast- und Austauschsemester an anderen Hochschulen sind in der Regel im Umfang von einem Semester möglich.
+
+<sup>3</sup> Die Profilleitung bewilligt Gast- und Austauschsemester. In einer Lernvereinbarung werden die im Rahmen von Gast- und Austauschsemestern zu besuchenden Studienangebote und deren Anerkennung seitens der ZHdK festgehalten.
+
+###### § 24 Wechsel der Vertiefung und des Studiengangs, Wechsel an die ZHdK
+
+<sup>1</sup> Für Masterstudierende, die innerhalb der ZHdK die Vertiefung, den Studiengang oder von einer anderen Hochschule an die ZHdK wechseln wollen, gelten die Bestimmungen von §§ 6–9 sinngemäss.
+
+<sup>2</sup> Für die Zulassung zur fachlichen Eignungsabklärung sind folgende Unterlagen einzureichen:
 
 - a. Lebenslauf,
 - b. Begründung der Studienabsicht,
 - c. Motivationsschreiben für den Wechsel,
-- d. bisherige Studienleistungen in ECTS-Punkten.
+- d. bisherige Studienleistungen in ECTS-Punkten,
 
-<sup>3</sup> Die positive Beurteilung der Unterlagen ist Voraussetzung für die Zulassung zur Eignungsabklärung. Die Studiengangsleitung kann aufgrund eines Aufnahmegespräches einzelne Prüfungsteile erlassen.
+<sup>3</sup> Die positive Beurteilung der Unterlagen ist Voraussetzung für die Zulassung zur fachlichen Eignungsabklärung. Die Profilleitung kann aufgrund eines Aufnahmegesprächs einzelne Prüfungsteile erlassen.
 
-<sup>4</sup> Allfällige Wechsel erfolgen auf Semesterbeginn. Die Studiengangsleitung bestimmt den Termin zur Eignungsabklärung. In der Regel wird dieser auf das Ende des vorangehenden Semesters angesetzt.
+<sup>4</sup> Allfällige Wechsel erfolgen auf Semesterbeginn. Die Profilleitung bestimmt den Termin zur fachlichen Eignungsabklärung. In der Regel wird dieser auf das Ende des vorangehenden Semesters angesetzt.
 
-###### § 23 Studienberatung
+###### § 25 Studienberatung
 
 <sup>1</sup> Die Studierenden haben neben der allgemeinen Studienberatung der ZHdK Anspruch auf eine Studienberatung im Departement Musik.
 
-<sup>2</sup> Für die Studienberatung sind die Vertiefungsleitungen verantwortlich.
+<sup>2</sup> Für die Studienberatung ist die Profilleitung verantwortlich. Sie können die Beratung an Vertiefungs- und Schwerpunktleitungen delegieren.
 
-###### § 24 Kommunikation und Information
+###### § 26 Kommunikation und Information
 
-<sup>1</sup> Die ZHdK und das Departement liefern die für den Studienbetrieb notwendigen Informationen und stellen die für die Kommunikation geeigneten Mittel bereit.
+<sup>1</sup> Die ZHdK liefert die für den Studienbetrieb notwendigen Informationen.
 
-<sup>2</sup> Die Studierenden bemühen sich aktiv um interne Informationen.
+<sup>2</sup> Die Studierenden bemühen sich aktiv um Informationen, die ihr Studium betreffen. Insbesondere sind sie verpflichtet, an ihre ZHdK-Adresse gesandte E-Mails zu konsultieren. Informationen, die das Studium betreffen, gelten als verbindlich zugestellt, sobald sie von der ZHdK-Adresse abrufbar sind.
 
-###### § 25 Infrastruktur
+<sup>3</sup> Die Studierenden sind verpflichtet, Änderungen ihrer persönlichen Daten umgehend im Intranet der ZHdK zu erfassen.
+
+###### § 27 Infrastruktur
 
 <sup>1</sup> Die Studierenden kommen für ihre persönlichen Arbeitsinstrumente wie Instrumente, Partituren und Computer selber auf.
 
-<sup>2</sup> Die Studierenden haben Anspruch auf Benutzung der Infrastruktur der ZHdK wie Medien- und Informationszentrum, Präsentations- und Mehrzweckräume, Netzwerkintegration und Peripherie, soweit sie mit dem Studium in Zusammenhang steht.
+<sup>2</sup> Die Studierenden haben Anspruch auf Benutzung der Infrastruktur der ZHdK soweit sie mit dem Studium in Zusammenhang und in Einklang mit den internen Regelungen steht.
 
 # G. Diplom
 
-###### § 26[^4] Diplom
+###### § 28 Diplom
 
-<sup>1</sup> Das Masterdiplom wird erteilt, wenn 120 ECTS-Punkte oder 90 ECTS-Punkte gemäss § 10 erreicht wurden.
+<sup>1</sup> Das Masterdiplom wird erteilt, wenn alle erforderlichen Leistungsnachweise und Diplomprüfungen bestanden sind und 120 ECTS-Punkte erreicht wurden.
 
-<sup>2</sup> Das Lehrdiplom für Maturitätsschulen sowie das Masterdiplom im Schwerpunkt Schulmusik II der Vertiefung Schulmusik des Masters in Music Pedagogy werden erteilt, wenn die Diplomarbeit und die Diplomprüfungen bestanden sowie 180 bzw. 150 ECTS-Punkte gemäss § 10 erreicht wurden.
+<sup>2</sup> Das Lehrdiplom für Maturitätsschulen sowie das Masterdiplom im Schwerpunkt Schulmusik II der Vertiefung Schulmusik des Masters in Music Pedagogy werden erteilt, wenn die Diplomarbeit und die Diplomprüfungen bestanden sowie 180 ECTS-Punkte gemäss § 11 Abs. 2 erreicht wurden.
 
 <sup>3</sup> Die Lehrdiplomurkunde richtet sich nach dem Anerkennungsreglement der EDK. Die Diplomurkunde enthält den Vermerk «Lehrdiplom für Maturitätsschulen, Fachrichtung Musik».
 
+<sup>4</sup> Zum Masterdiplom werden ausgestellt: das Diploma Supplement, das Transcript of Records sowie ein Zeugnisblatt mit Diplomnote und Bewertungen der einzelnen Studienleistungen.
+
+<sup>5</sup> Die Diplomurkunde wird nach Ende des Abschlusssemesters erteilt.
+
+<sup>6</sup> Der Masterstudiengang wird je nach gewähltem Master mit folgendem Titel abgeschlossen:
+
+- a. «Master of Arts ZFH in Music Performance mit Vertiefung in [gewählte Vertiefung] ([gewählter Schwerpunkt])»,
+- b. «Master of Arts ZFH in Specialized Music Performance mit Vertiefung in [gewählte Vertiefung] ([gewählter Schwerpunkt])»,
+- c. «Master of Arts ZFH in Music Pedagogy mit Vertiefung in [gewählte Vertiefung] ([gewählter Schwerpunkt])»,
+- d. «Master of Arts ZFH in Composition and Theory mit Vertiefung in [gewählte Vertiefung] ([gewählter Schwerpunkt])».
+
 # H. Schlussbestimmungen
 
-###### § 27[^6]
+###### § 29 Aufhebung bisherigen Rechts
 
-###### § 28 Inkrafttreten
+Diese Studienordnung ersetzt die Besondere Studienordnung für die Masterstudiengänge Musik der Zürcher Hochschule der Künste vom 1. April 2009.
 
-Diese BSO tritt nach der Genehmigung durch den Fachhochschulrat am 1. August 2009 in Kraft.
+###### § 30 Übergangsbestimmung
 
-# I. Übergangsbestimmung zur Änderung vom 6. Juni 2012[^7]
-
-###### § 29[^7] Lehrbefähigung für Schwerpunkt Theorie
-
-Studierende, die ihr Studium mit dem Schwerpunkt Theorie (Master in Composition and Theory [vormals Komposition/Theorie], Vertiefung Komposition und Theorie) vor dem Herbstsemester 2011/12 begonnen haben, schliessen ihre pädagogische Lehrbefähigung bis spätestens Ende Frühlingssemester 2013 nach § 10 Abs. 2 in der Fassung vom 1. April 2009 ab.
-
-# J. Übergangsbestimmung zur Änderung vom 7. Mai 2014[^5]
-
-###### § 30[^5] Lehrdiplom für Schwerpunkt Schulmusik II
-
-<sup>1</sup> Studierende, die ihr Studium im Schwerpunkt Schulmusik II (Master in Music Pedagogy, Vertiefung Schulmusik) vor dem Herbstsemester 2014/15 aufgenommen haben, schliessen dieses nach § 10 Abs. 2 in der Fassung vom 6. Juni 2012 und dem entsprechenden Ausbildungskonzept ab.
+<sup>1</sup> Diese Studienordnung gilt ab dem Zeitpunkt ihres Inkrafttretens für alle Studierenden der Masterstudiengänge Musik.
 
 <sup>2</sup> Bisherige Studienleistungen werden angerechnet.
 
-<sup>3</sup> Studierende, die ihren Masterstudiengang zwischen Frühlingssemester 2011 und Herbstsemester 2012 abgeschlossen haben, erhalten auf Verlangen eine Bescheinigung der nachträglichen Anerkennung des Lehrdiploms durch die EDK, sofern die Voraussetzungen erfüllt sind.
+<sup>3</sup> Studierende, die ihr Studium als Zweit-Masterstudiengang bis und mit Herbstsemester 2017/18 begonnen haben, absolvieren diesen mit einer zu erbringenden Studienleistung im Umfang von 90 ECTS-Punkten gemäss aufgehobener Studienordnung § 10 Abs. 4 in Verbindung mit § 26 Abs. 1 bzw. 2 in der Fassung vom 7. Mai 2014.
 
-<sup>4</sup> Studierende, die ihren Masterstudiengang im Frühlingssemester 2013 abgeschlossen haben, erhalten das Lehrdiplom rückwirkend.
-
-[^1]: OS 64, 464. Vom Fachhochschulrat genehmigt am 30. Juni 2009.
-[^2]: LS 414.262.
-[^3]: Fassung gemäss B vom 6. Juni 2012 (OS 67, 305; ABl 2012-07-13). In Kraft seit 1. September 2012.
-[^4]: Fassung gemäss B vom 7. Mai 2014 (OS 69, 344; ABl 2014-06-13). In Kraft seit 15. September 2014.
-[^5]: Eingefügt durch B vom 7. Mai 2014 (OS 69, 344; ABl 2014-06-13). In Kraft seit 15. September 2014.
-[^6]: Aufgehoben durch B vom 6. Juni 2012 (OS 67, 305; ABl 2012-07-13). In Kraft seit 1. September 2012.
-[^7]: Eingefügt durch B vom 6. Juni 2012 (OS 67, 305; ABl 2012-07-13). In Kraft seit 1. September 2012.
+[^1]: OS 73, 266; Begründung siehe ABl 2018-05-18. Vom Fachhochschulrat genehmigt am 17. April 2018.
+[^2]: Inkrafttreten: 1. August 2018.
+[^3]: LS 414.262.
+[^4]: LS 410.411.
