@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "811.400"
 title: "Einführungsgesetz zum Bundesgesetz über die obligatorische Arbeitslosenversicherung und die Insolvenzentschädigung sowie zum Bundesgesetz über die Arbeitsvermittlung und den Personalverleih"
 lang: "de"
-version: "2013-08-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/811.400/versions/1760/show_as_json"
+version: "2018-08-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/811.400/versions/2610/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/63"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Einführungsgesetz zum Bundesgesetz über die obligatorische Arbeitslosenversich
 
 (EG AVIG/AVG)
 
-Vom 14.09.2004 (Stand 01.08.2013)
+Vom 14.09.2004 (Stand 01.08.2018)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -91,6 +91,16 @@ beschliesst:
 
 <sup>2</sup> Die kantonale Amtsstelle, die RAV, die LAM-Stelle und die öffentliche Arbeitslosenkasse einerseits und die Gemeinden andererseits erteilen einander im Rahmen des bundesrechtlich Zulässigen jene Auskünfte, die sie zur Erfüllung ihrer jeweiligen Aufgaben brauchen.
 
+###### § 9a \* Datenschutz bei der interinstitutionellen Arbeitsmarktintegration
+
+<sup>1</sup> Die im Hinblick auf die Arbeitsmarktintegration zusammenarbeitenden Behörden, namentlich die kantonalen Durchführungsorgane der Arbeitslosenversicherung und der Invalidenversicherung sowie die Sozialdienste der Gemeinden, dürfen im Rahmen des Bundesrechts einander alle, auch besonders schützenswerte Personendaten bekanntgeben, soweit diese benötigt werden, um Stellensuchende in den Arbeitsmarkt zu integrieren.
+
+<sup>2</sup> Sie dürfen alle Personendaten gemäss Absatz 1 auch im kantonalen Einwohnerregister abfragen.
+
+<sup>3</sup> Die zusammenarbeitenden Behörden verwenden beim Datenaustausch systematisch die AHV-Versichertennummer.
+
+<sup>4</sup> Der Regierungsrat legt durch Verordnung die zur Arbeitsmarktintegration erforderlichen Personendaten fest und bezeichnet darin ausserdem die zur Bekanntgabe und zum Bezug der Personendaten legitimierten Behörden.
+
 ###### § 10 \* …
 
 ###### § 11 Private Arbeitsvermittlung und Personalverleih
@@ -135,12 +145,14 @@ Dr. Grünenfelder
 |---|---|---|---|---|
 | 14.09.2004 | 01.05.2005 | Erlass | Erstfassung | 2005 S. 68 |
 | 05.06.2012 | 01.08.2013 | § 10 | aufgehoben | 2013/1-09 |
+| 09.01.2018 | 01.08.2018 | § 9a | eingefügt | 2018/4-11 |
 
 # Änderungstabelle - Nach Paragraph
 
 | Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 14.09.2004 | 01.05.2005 | Erstfassung | 2005 S. 68 |
+| § 9a | 09.01.2018 | 01.08.2018 | eingefügt | 2018/4-11 |
 | § 10 | 05.06.2012 | 01.08.2013 | aufgehoben | 2013/1-09 |
 
 [^1]: SR 837.0
