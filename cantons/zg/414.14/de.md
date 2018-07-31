@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "414.14"
 title: "Reglement über die Maturitätsprüfungen an den kantonalen und an den anerkannten privaten Gymnasien"
 lang: "de"
-version: "2017-01-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/414.14/versions/1646/show_as_json"
+version: "2018-08-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/414.14/versions/1832/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20083"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Reglement<br>über die Maturitätsprüfungen an den kantonalen und an den anerkannten privaten Gymnasien
 
-Vom 2. Mai 2008 (Stand 1. Januar 2017)
+Vom 2. Mai 2008 (Stand 1. August 2018)
 
 Die Direktion für Bildung und Kultur des Kantons Zug,
 
@@ -44,13 +44,14 @@ verfügt:
 <sup>2</sup> Die Maturitätskommission hat insbesondere folgende Aufgaben:
 
 - a) \* Beaufsichtigung der Maturitätsprüfungen;
+- a1) \* Überprüfung der Umsetzung der schulischen Konzepte zum gemeinsamen Prüfen.
 - b) \* Entscheid über Gesuche um einen Nachteilsausgleich;
-- c) \* Bestimmung der Prüfungsexpertinnen und -experten;
+- c) \* Bestimmung der Prüfungsexpertinnen und -experten für eine Amtsdauer von jeweils vier Jahren;
 - d) \* Entscheid über Sanktionen bei Unregelmässigkeiten;
 - e) \* Entscheid über das Bestehen der Prüfungen auf Antrag des zuständigen Schulleitungsmitglieds;
 - f) \* Entscheid über Einsprachen.
 
-<sup>3</sup> In besonderen Fällen bestimmt die Direktion für Bildung und Kultur die Prüfungsexpertinnen und -experten. \*
+<sup>3</sup> Bei Rücktritten während der Amtsdauer oder bei kurzfristigen Ausfällen bestimmt das Amt für Mittelschulen und Pädagogische Hochschule die Prüfungsexpertinnen und -experten. \*
 
 ###### § 4 Maturitätskonferenz
 
@@ -69,6 +70,8 @@ verfügt:
 <sup>1</sup> Die Fachlehrperson nimmt als Examinierende die Prüfungen ab.
 
 <sup>2</sup> Die Prüfungsexpertinnen und -experten sind in der Regel Fachleute des entsprechenden Prüfungsfachs. \*
+
+<sup>2a</sup> Sie überprüfen den Verlauf und die Qualität der Abschlussprüfungen. Ihre Rückmeldungen erfolgen direkt an die Fachlehrpersonen. Im Bedarfsfall ist die Schulleitung beizuziehen. \*
 
 <sup>3</sup> Fachlehrperson und Prüfungsexpertin bzw. -experte setzen gemeinsam sowohl die Prüfungsnoten als auch die Maturanote. \*
 
@@ -96,13 +99,17 @@ verfügt:
 
 <sup>1</sup> Die Dauer einer schriftlichen Prüfung beträgt in der Regel vier Stunden. Die Schulleitung kann für einzelne Fächer eine Dauer von drei Stunden festlegen. \*
 
-<sup>1a</sup> Die Fachlehrpersonen stellen die Aufgaben und übermitteln diese den Prüfungsexpertinnen und -experten. \*
+<sup>1aa</sup> Die Schulleitung genehmigt auf Antrag der Fachvorstände die zulässigen Hilfsmittel. \*
 
-<sup>2</sup> Die Schulleitung genehmigt auf Antrag der Fachvorstände die zulässigen Hilfsmittel. Sie sind den Prüfungsexpertinnen und -experten ebenso zur Kenntnis zu bringen wie notwendige Erklärungen, die vor Beginn der Prüfungsarbeit abgegeben werden müssen. \*
+<sup>1a</sup> Die Fachlehrpersonen stellen die Aufgaben und lassen diese den Prüfungsexpertinnen und -experten zusammen mit einer Information zu den Prüfungsanforderungen (z. B. Stoffumfang) sowie zu zulässigen Hilfsmitteln und weiteren notwendigen Erklärungen mindestens zwei Wochen vor dem Prüfungstermin zur Kenntnisnahme zukommen. \*
+
+<sup>2</sup> … \*
+
+<sup>2a</sup> Die Prüfungsexpertinnen und -experten geben den Fachlehrpersonen in der Regel an resp. nach den Prüfungen eine Rückmeldung zu den Aufgaben und Prüfungsanforderungen. \*
 
 <sup>3</sup> Die Schulleitung bezeichnet diejenigen Personen, welche als Aufsichtspersonen für die korrekte Durchführung der Prüfungen verantwortlich sind. \*
 
-<sup>4</sup> Die Fachlehrperson korrigiert und bewertet die schriftlichen Prüfungen. Sie stellt die korrigierten Prüfungen der Prüfungsexpertin bzw. dem -experten rechtzeitig vor den mündlichen Prüfungen zur Begutachtung zu. \*
+<sup>4</sup> Die Fachlehrperson korrigiert und bewertet die schriftlichen Prüfungen. Sie stellt die korrigierten Prüfungen der Prüfungsexpertin bzw. dem -experten rechtzeitig vor den mündlichen Prüfungen zu. Die Prüfungsexpertin bzw. der Prüfungsexperte begutachtet die Korrekturen und Bewertungen und gibt der Fachlehrperson bis spätestens an den mündlichen Prüfungen eine Rückmeldung. \*
 
 ###### § 8 Mündliche Prüfungen
 
@@ -110,9 +117,15 @@ verfügt:
 
 <sup>2</sup> Die Prüfungen dauern pro Schülerin oder Schüler und Fach in der Regel 15 Minuten. Die Schulleitung kann für einzelne Fächer eine Dauer von 20 Minuten festlegen. \*
 
+<sup>2a</sup> Die Fachlehrpersonen lassen den Prüfungsexpertinnen und -experten die Prüfungsanforderungen (z. B. Vorgaben zur Lektüre im Fach Deutsch) sowie weitere notwendige Erklärungen mindestens zwei Wochen vor dem Prüfungstermin zur Kenntnisnahme zukommen. \*
+
+<sup>2b</sup> Die Prüfungsexpertinnen und -experten geben den Fachlehrpersonen in der Regel an resp. nach den Prüfungen eine Rückmeldung zu den Prüfungsfragen und -anforderungen. \*
+
 <sup>3</sup> Die Schülerinnen und Schüler sind in der Regel in mindestens zwei Teilgebieten zu prüfen. \*
 
-<sup>4</sup> Die Prüfungsexpertinnen und -experten überwachen den ordnungsgemässen Verlauf der mündlichen Prüfungen. Sie halten den Ablauf der Prüfung schriftlich fest. Die Beteiligung an den Prüfungen erfolgt in Absprache mit der Fachlehrperson. \*
+<sup>4</sup> Die Prüfungsexpertinnen und -experten überwachen den ordnungsgemässen Verlauf der mündlichen Prüfungen. Sie halten den Ablauf schriftlich fest und geben den Fachlehrpersonen nach den mündlichen Maturitätsprüfungen eine Rückmeldung zu deren Verlauf und Qualität. \*
+
+<sup>5</sup> Die Beteiligung an den Prüfungen erfolgt in Absprache mit der Fachlehrperson. \*
 
 # 4. Anforderungen
 
@@ -340,6 +353,19 @@ GS 29, 737
 | 01.08.2015 | 01.08.2015 | § 20 | aufgehoben | GS 2015/037 |
 | 21.11.2016 | 01.01.2017 | § 12 Abs. 2, e) | geändert | GS 2017/034 |
 | 21.11.2016 | 01.01.2017 | § 13 Abs. 2, a) | geändert | GS 2017/034 |
+| 11.07.2018 | 01.08.2018 | § 3 Abs. 2, a1) | eingefügt | GS 2018/026 |
+| 11.07.2018 | 01.08.2018 | § 3 Abs. 2, c) | geändert | GS 2018/026 |
+| 11.07.2018 | 01.08.2018 | § 3 Abs. 3 | geändert | GS 2018/026 |
+| 11.07.2018 | 01.08.2018 | § 5 Abs. 2a | eingefügt | GS 2018/026 |
+| 11.07.2018 | 01.08.2018 | § 7 Abs. 1aa | eingefügt | GS 2018/026 |
+| 11.07.2018 | 01.08.2018 | § 7 Abs. 1a | geändert | GS 2018/026 |
+| 11.07.2018 | 01.08.2018 | § 7 Abs. 2 | aufgehoben | GS 2018/026 |
+| 11.07.2018 | 01.08.2018 | § 7 Abs. 2a | eingefügt | GS 2018/026 |
+| 11.07.2018 | 01.08.2018 | § 7 Abs. 4 | geändert | GS 2018/026 |
+| 11.07.2018 | 01.08.2018 | § 8 Abs. 2a | eingefügt | GS 2018/026 |
+| 11.07.2018 | 01.08.2018 | § 8 Abs. 2b | eingefügt | GS 2018/026 |
+| 11.07.2018 | 01.08.2018 | § 8 Abs. 4 | geändert | GS 2018/026 |
+| 11.07.2018 | 01.08.2018 | § 8 Abs. 5 | eingefügt | GS 2018/026 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -351,12 +377,15 @@ GS 29, 737
 | § 3 Abs. 1 | 26.02.2013 | 01.01.2013 | geändert | GS 2013/008 |
 | § 3 Abs. 1 | 01.08.2015 | 01.08.2015 | geändert | GS 2015/037 |
 | § 3 Abs. 2, a) | 01.08.2015 | 01.08.2015 | geändert | GS 2015/037 |
+| § 3 Abs. 2, a1) | 11.07.2018 | 01.08.2018 | eingefügt | GS 2018/026 |
 | § 3 Abs. 2, b) | 01.08.2015 | 01.08.2015 | geändert | GS 2015/037 |
 | § 3 Abs. 2, c) | 01.08.2015 | 01.08.2015 | geändert | GS 2015/037 |
+| § 3 Abs. 2, c) | 11.07.2018 | 01.08.2018 | geändert | GS 2018/026 |
 | § 3 Abs. 2, d) | 01.08.2015 | 01.08.2015 | geändert | GS 2015/037 |
 | § 3 Abs. 2, e) | 01.08.2015 | 01.08.2015 | geändert | GS 2015/037 |
 | § 3 Abs. 2, f) | 01.08.2015 | 01.08.2015 | geändert | GS 2015/037 |
 | § 3 Abs. 3 | 01.08.2015 | 01.08.2015 | geändert | GS 2015/037 |
+| § 3 Abs. 3 | 11.07.2018 | 01.08.2018 | geändert | GS 2018/026 |
 | § 4 Abs. 1 | 01.08.2015 | 01.08.2015 | geändert | GS 2015/037 |
 | § 4 Abs. 1, a) | 01.08.2015 | 01.08.2015 | eingefügt | GS 2015/037 |
 | § 4 Abs. 1, b) | 01.08.2015 | 01.08.2015 | eingefügt | GS 2015/037 |
@@ -365,6 +394,7 @@ GS 29, 737
 | § 4 Abs. 2 | 01.08.2015 | 01.08.2015 | geändert | GS 2015/037 |
 | § 5 | 01.08.2015 | 01.08.2015 | Titel geändert | GS 2015/037 |
 | § 5 Abs. 2 | 01.08.2015 | 01.08.2015 | geändert | GS 2015/037 |
+| § 5 Abs. 2a | 11.07.2018 | 01.08.2018 | eingefügt | GS 2018/026 |
 | § 5 Abs. 3 | 01.08.2015 | 01.08.2015 | geändert | GS 2015/037 |
 | § 5a | 01.08.2015 | 01.08.2015 | eingefügt | GS 2015/037 |
 | § 6 Abs. 1 | 22.10.2010 | 01.08.2011 | geändert | GS 30, 617 |
@@ -373,14 +403,23 @@ GS 29, 737
 | § 6 Abs. 2 | 01.08.2015 | 01.08.2015 | geändert | GS 2015/037 |
 | § 6 Abs. 5 | 01.08.2015 | 01.08.2015 | geändert | GS 2015/037 |
 | § 7 Abs. 1 | 01.08.2015 | 01.08.2015 | geändert | GS 2015/037 |
+| § 7 Abs. 1aa | 11.07.2018 | 01.08.2018 | eingefügt | GS 2018/026 |
 | § 7 Abs. 1a | 01.08.2015 | 01.08.2015 | eingefügt | GS 2015/037 |
+| § 7 Abs. 1a | 11.07.2018 | 01.08.2018 | geändert | GS 2018/026 |
 | § 7 Abs. 2 | 01.08.2015 | 01.08.2015 | geändert | GS 2015/037 |
+| § 7 Abs. 2 | 11.07.2018 | 01.08.2018 | aufgehoben | GS 2018/026 |
+| § 7 Abs. 2a | 11.07.2018 | 01.08.2018 | eingefügt | GS 2018/026 |
 | § 7 Abs. 3 | 01.08.2015 | 01.08.2015 | geändert | GS 2015/037 |
 | § 7 Abs. 4 | 01.08.2015 | 01.08.2015 | geändert | GS 2015/037 |
+| § 7 Abs. 4 | 11.07.2018 | 01.08.2018 | geändert | GS 2018/026 |
 | § 8 Abs. 1 | 01.08.2015 | 01.08.2015 | aufgehoben | GS 2015/037 |
 | § 8 Abs. 2 | 01.08.2015 | 01.08.2015 | geändert | GS 2015/037 |
+| § 8 Abs. 2a | 11.07.2018 | 01.08.2018 | eingefügt | GS 2018/026 |
+| § 8 Abs. 2b | 11.07.2018 | 01.08.2018 | eingefügt | GS 2018/026 |
 | § 8 Abs. 3 | 01.08.2015 | 01.08.2015 | geändert | GS 2015/037 |
 | § 8 Abs. 4 | 01.08.2015 | 01.08.2015 | geändert | GS 2015/037 |
+| § 8 Abs. 4 | 11.07.2018 | 01.08.2018 | geändert | GS 2018/026 |
+| § 8 Abs. 5 | 11.07.2018 | 01.08.2018 | eingefügt | GS 2018/026 |
 | § 9 Abs. 1, 5. | 24.06.2014 | 01.08.2014 | geändert | GS 2014/032 |
 | § 9 Abs. 1, 6. | 24.06.2014 | 01.08.2014 | geändert | GS 2014/032 |
 | § 9 Abs. 1, 7. | 24.06.2014 | 01.08.2014 | geändert | GS 2014/032 |
