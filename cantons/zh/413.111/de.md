@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "413.111"
 title: "Mittelschul- und Berufsschullehrerverordnung"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/130291/de"
+version: "2018-08-01"
+source: "https://www.lexfind.ch/tolv/130296/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23159"
 format: "pdf"
 ---
@@ -45,7 +45,7 @@ aufweist.
 5 Die Anstellung erfolgt befristet, wenn die Lehrperson die Voraussetzungen von Abs. 3 nicht erfüllt oder wenn das Ende des Arbeitsverhältnisses bereits bei der Anstellung feststeht. Sofern die fachliche
 oder pädagogische Ausbildung nicht abgeschlossen ist, darf die Anstellung insgesamt längstens für sechs Jahre erfolgen.
 
-1. 4. 18 - 100
+1. 7. 18 - 101
 
 1
 
@@ -128,7 +128,7 @@ Für Fächer mit einer Verpflichtung von 25 oder 26 Wochenlektionen, 1/1020 des 
 – mit Fachabschluss: Lohnklasse 20, Stufe 3.
 Die Vergütung für Kurzlektionen wird mit dem Faktor 0.91 umgerechnet.
 
-1. 4. 18 - 100
+1. 7. 18 - 101
 
 3
 
@@ -204,7 +204,7 @@ und das Mittelschullehrerreglement vom 13. September 19896 in Kraft.
 Der Regierungsrat erlässt die Überführungsbestimmungen für die Lehrkräfte an den Seminarien und am Technikum Winterthur Ingenieurschule.
 3 Für die Landwirtschaftlichen Schulen bleibt die Berufsschullehrerverordnung vom 1. Oktober 1986 in Kraft.
 
-1. 4. 18 - 100
+1. 7. 18 - 101
 
 5
 
@@ -248,6 +248,8 @@ Kraft seit 1. Januar 2012.
 seit 1. August 2012.
 18 Fassung gemäss RRB vom 1. November 2017 (OS 73, 24; ABl 2017-11-10). In
 Kraft seit 1. Januar 2018.
+19 Fassung gemäss RRB vom 17. Februar 2016 (OS 71, 371; ABl 2016-02-26). In
+Kraft seit 1. August 2018.
 2
 
 6
@@ -278,11 +280,12 @@ der Berufsschulen
 3. Fachlehrerdiplom der Universität Zürich
 Klasse 20 a. an Mittelschulen
 1. mit Hochschulabschluss ohne Diplom für das Höhere Lehramt (DHL)
-2.13 an Hauswirtschaftskursen der kantonalen Mittelschulen mit Lehrerdiplom im zu unterrichtenden
+2.19 an Hauswirtschaftskursen der kantonalen Mittelschulen mit Lehrerdiplom im zu unterrichtenden
 Fach oder mit Fachhochschulabschluss für die
-Oberstufe und Zusatzqualifikation für Sekundarstufe II oder mit gleichwertiger Ausbildung im zu
-unterrichtenden Fach
-1. 4. 18 - 100
+Oberstufe oder mit gleichwertiger Ausbildung im
+zu unterrichtenden Fach
+
+1. 7. 18 - 101
 
 7
 
@@ -357,7 +360,7 @@ und dieses unterrichten
 c. Schulleitungsmitglieder
 III.11
 
-1. 4. 18 - 100
+1. 7. 18 - 101
 
 9
 
