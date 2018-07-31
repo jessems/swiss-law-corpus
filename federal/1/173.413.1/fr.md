@@ -5,354 +5,182 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/892"
 title: "Règlement du 28 septembre 2011 du Tribunal fédéral des brevets (RTFB)"
 short: "RTFB"
 lang: "fr"
-version: "2013-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/892/20130401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-892-20130401-fr-pdf-a.pdf"
-format: "pdf"
+version: "2018-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/892/20180801/fr/xml/fedlex-data-admin-ch-eli-cc-2011-892-20180801-fr-xml-5.xml"
+format: "akn"
 ---
 
-Règlement
-du Tribunal fédéral des brevets
-
 173.413.1
+
+Règlement<br>du Tribunal fédéral des brevets
 
 (RTFB)
-du 28 septembre 2011 (Etat le 1er avril 2013)
+
+du 28 septembre 2011 (État le 1<sup>er</sup> août 2018)
 
 Le Tribunal fédéral des brevets,
-vu l’art. 20, al. 3, let. a, de la loi du 20 mars 2009 sur le Tribunal fédéral des brevets
-(LTFB)1,
+
+vu l’art. 20, al. 3, let. a, de la loi du 20 mars 2009 sur le Tribunal fédéral des brevets (LTFB)[^1],
+
 arrête le règlement suivant:
 
-Section 1
+# Section 1 Organisation du tribunal
 
-Organisation du tribunal
+###### Art. 1 Tâches de la Cour plénière
 
-Art. 1
+<sup>1</sup> La Cour plénière est compétente pour élire le vice-président et au besoin un membre supplémentaire de la Commission administrative[^2] conformément à l’art. 20, al. 2, LTFB.
 
-Tâches de la Cour plénière
+<sup>2</sup> Elle conseille la Commission administrative pour l’élaboration des règlements.
 
-1 La
-
-Cour plénière est compétente pour élire le vice-président et au besoin un
-membre supplémentaire de la direction du tribunal conformément à l’art. 20, al. 2,
-LTFB.
-
-2 Elle conseille la direction du tribunal pour l’élaboration des règlements.
-
-Art. 2
-
-Convocation de la Cour plénière
+###### Art. 2 Convocation de la Cour plénière
 
 La Cour plénière est convoquée par le président du tribunal.
-Art. 3
 
-Présidence
+###### Art. 3 Présidence
 
-1 Le président du tribunal est chargé des tâches suivantes notamment:
+<sup>1</sup>
 
-a.
+Le président du tribunal est chargé des tâches suivantes notamment:
 
-représenter le tribunal à l’extérieur;
+- a. représenter le tribunal à l’extérieur;
+- b. présider la Cour plénière et la Commission administrative;
+- c. convoquer la Cour plénière et la Commission administrative;
+- d. désigner un remplaçant pour la Commission administrative parmi les juges ayant une formation juridique, conformément à l’art. 20, al. 2, LTFB;
+- e. arrêter la composition de la cour appelée à statuer;
+- f. définir la langue de la procédure et autoriser l’usage de la langue anglaise;
+- g. déterminer les lieux d’audience spéciaux.[^3]
 
-b.
+<sup>2</sup> Le vice-président ou le troisième membre ordinaire de la Commission administrative remplace et assiste le président, et exerce avec lui les tâches dévolues à la présidence.
 
-présider la Cour plénière et la direction du tribunal;
+###### Art. 4 Commission administrative
 
-c.
+<sup>1</sup>
 
-convoquer la Cour plénière et la direction du tribunal;
+La Commission administrative est compétente pour:
 
-d.
+- a. édicter des règlements conformément à l’art. 20, al. 3, let. a, LTFB;
+- b. autoriser des conseils en brevets à représenter les parties conformément à l’art. 29, al. 1, LTFB et tenir un registre correspondant;
+- c. prendre les décisions de l’employeur;
+- d. adopter les projets du budget, des comptes et du rapport de gestion à l’attention de l’Assemblée fédérale;
+- e. toutes les tâches que la loi n’attribue pas à un autre organe.
 
-désigner un remplaçant pour la direction du tribunal parmi les juges ayant
-une formation juridique, conformément à l’art. 20, al. 2, LTFB;
+<sup>2</sup> Elle prend ses décisions à la majorité simple. Elle délibère valablement lorsqu’au moins deux membres participent à la délibération ou à la circulation. En cas d’égalité des voix, celle du président est prépondérante.
 
-e.
+<sup>3</sup> La Commission administrative ne peut trancher les demandes de récusation contestées au sens de l’art. 11 que si tous les membres sont présents.
 
-arrêter la composition de la cour appelée à statuer;
+<sup>4</sup> Si un membre est empêché ou concerné par une demande de récusation, il est substitué par le remplaçant selon l’art. 20, al. 2, LTFB. Si le remplaçant ou un autre membre de la Commission administrative est empêché ou concerné par une demande de récusation, il est substitué par le juge de formation juridique doyen de fonction et, à ancienneté égale, par le doyen d’âge.
 
-f.
+###### Art. 5 Premier greffier
 
-définir la langue de la procédure et autoriser l’usage de la langue anglaise;
+<sup>1</sup> Le premier greffier dirige l’administration du tribunal.
 
-g.
+<sup>2</sup>
 
-déterminer les lieux d’audience spéciaux.2
+Il lui incombe:
 
-RO 2011 6411
-1
-RS 173.41
-2
-Nouvelle teneur selon le ch. I du R du TFB du 12 déc. 2012, en vigueur depuis le
-1er avril 2013 (RO 2013 673).
+- a. de préparer et d’exécuter les décisions prises par la Commission administrative;
+- b. de préparer le budget, les comptes et le plan financier;
+- c. de contrôler les finances en collaboration avec le Secrétariat général du Tribunal administratif fédéral;
+- d. de préparer le rapport de gestion;
+- e. de garantir la sécurité;
+- f. d’assurer des services informatiques adéquats.
 
-1
+<sup>3</sup> Le premier greffier participe avec voix consultative aux délibérations de la Cour plénière et de la Commission administrative. Il est responsable de l’établissement des procès-verbaux.
 
-173.413.1
+<sup>4</sup> Il exerce également la fonction de greffier au sens de l’art. 9.
 
-Autorités judiciaires fédérales
+###### Art. 6 Pouvoir de signer
 
-2 Le vice-président ou le troisième membre ordinaire de la direction du tribunal
-remplace et assiste le président, et exerce avec lui les tâches dévolues à la présidence.
+<sup>1</sup> Le président et le premier greffier signent conjointement pour les affaires qui relèvent de la compétence de la Cour plénière ou de la Commission administrative.
 
-Art. 4
+<sup>2</sup> Le président signe seul pour toutes les affaires qui relèvent de sa seule compétence.
 
-Direction du tribunal
+<sup>3</sup> Le premier greffier signe seul pour toutes les affaires administratives. Il peut, pour certains dossiers, déléguer ce pouvoir à des tiers.
 
-1 La direction du tribunal est compétente pour:
+# Section 2 Organisation de la jurisprudence
 
-a.
+###### Art. 7 Cour appelée à statuer
 
-édicter des règlements conformément à l’art. 20, al. 3, let. a, LTFB;
+<sup>1</sup> Le président du tribunal arrête le nombre de membres et la composition de la cour appelée à statuer conformément aux prescriptions de l’art. 21 LTFB.
 
-b.
+<sup>2</sup> Pour les débats d’instruction, le président désigne un juge qui participe avec lui ou avec le juge instructeur aux débats. Le président peut aussi désigner deux personnes.
 
-autoriser des conseils en brevets à représenter les parties conformément à
-l’art. 29, al. 1, LTFB et tenir un registre correspondant;
+<sup>3</sup> Pour les débats principaux, la cour est au besoin complétée après le deuxième échange d’écritures. Si une décision du tribunal est requise auparavant, la cour est complétée à ce stade déjà.
 
-c.
+<sup>4</sup> Les juges sont désignés en fonction de leurs domaines d’expertise. Il convient, dans ce cadre, de veiller à une répartition équilibrée des affaires entre les juges.
 
-prendre les décisions de l’employeur;
+###### Art. 8 Autres activités exercées par les juges
 
-d.
+<sup>1</sup> Un juge ordinaire à temps partiel qui souhaite exercer une activité lucrative en dehors du tribunal au sens de l’art. 11 LTFB doit demander une autorisation auprès de la Commission administrative.
 
-adopter les projets du budget, des comptes et du rapport de gestion à l’attention de l’Assemblée fédérale;
+<sup>2</sup> L’autorisation est accordée si l’activité, compte tenu du temps nécessaire à son exécution, n’empêche pas le juge de se consacrer pleinement à sa fonction. Les règles concernant l’incompatibilité (art. 10 LTFB) doivent dans tous les cas être respectées.
 
-e.
+###### Art. 9 Greffiers
 
-toutes les tâches que la loi n’attribue pas à un autre organe.
+<sup>1</sup> Les greffiers sont compétents pour les tâches prévues à l’art. 24, al. 1 et 2, LTFB.
 
-2 Elle prend ses décisions à la majorité simple. Elle délibère valablement lorsqu’au
+<sup>2</sup>
 
-moins deux membres participent à la délibération ou à la circulation. En cas
-d’égalité des voix, celle du président est prépondérante.
-3 La direction du tribunal ne peut trancher les demandes de récusation contestées au
-sens de l’art. 11 que si tous les membres sont présents.
-4 Si un membre est empêché ou concerné par une demande de récusation, il est
+Ils sont également compétents pour:
 
-substitué par le remplaçant selon l’art. 20, al. 2, LTFB. Si le remplaçant ou un autre
-membre de la direction du tribunal est empêché ou concerné par une demande de
-récusation, il est substitué par le juge de formation juridique doyen de fonction et, à
-ancienneté égale, par le doyen d’âge.
-Art. 5
+- a. la tenue des procès-verbaux lors des débats et des audiences;
+- b. la publication des décisions.
 
-Premier greffier
+<sup>3</sup> Le juge instructeur peut autoriser un greffier à signer en son nom une décision incidente.
 
-1 Le premier greffier dirige l’administration du tribunal.
-2 Il lui incombe:
+# Section 3 Procédure de récusation
 
-a.
+###### Art. 10[^4] Obligation de déclarer
 
-de préparer et d’exécuter les décisions prises par la direction du tribunal;
+<sup>1</sup> Les magistrats et les fonctionnaires judiciaires signalent immédiatement à la Commission administrative l’existence d’un motif de récusation possible au sens de l’art. 47, al. 1, du code de procédure civile[^5], indépendamment du stade de la procédure.
 
-b.
+<sup>2</sup> Le magistrat ou le fonctionnaire judiciaire concerné se récuse s’il considère que le motif est réalisé.
 
-de préparer le budget, les comptes et le plan financier;
+###### Art. 11[^6] Décision sur la récusation
 
-c.
+Si la demande de récusation est contestée, la Commission administrative statue en l’absence du magistrat ou du fonctionnaire judiciaire concerné.
 
-de contrôler les finances en collaboration avec le Secrétariat général du Tribunal administratif fédéral;
+# Section 4 Procédure au fond
 
-d.
+###### Art. 12 Jugement
 
-de préparer le rapport de gestion;
+<sup>1</sup> Le tribunal statue sur une affaire par voie de circulation ou lors d’une délibération non publique.
 
-e.
+<sup>2</sup> La procédure par voie de circulation est dirigée par le président.
 
-de garantir la sécurité;
+<sup>3</sup> Les audiences et délibérations sont dirigées par le président si ce dernier fait partie de la cour appelée à statuer. Dans les autres cas, cette tâche incombe au juge instructeur.
 
-f.
+###### Art. 13 Approbation de la motivation du jugement et opinion divergente[^7]
 
-d’assurer des services informatiques adéquats.
+<sup>1</sup> Lorsqu’une décision est rendue par voie de circulation, la motivation du jugement ne peut être modifiée à l’issue de la circulation qu’avec l’accord de tous les juges concernés, sauf s’il s’agit de corrections de nature rédactionnelle.
 
-3 Le premier greffier participe avec voix consultative aux délibérations de la Cour
-plénière et de la direction du tribunal. Il est responsable de l’établissement des
-procès-verbaux.
-4 Il exerce également la fonction de greffier au sens de l’art. 9.
+<sup>2</sup> Lorsqu’une décision est rendue lors d’une délibération, la motivation écrite du jugement est soumise par voie de circulation aux juges concernés pour approbation; l’al. 1 s’applique par analogie.
 
-2
+<sup>3</sup> Lorsqu’une décision est prise à la majorité, un magistrat ou un fonctionnaire judiciaire peut exprimer son opinion divergente en annexe à la décision. L’annexe est publiée avec la décision.[^8]
 
-Tribunal fédéral des brevets. R
+###### Art. 14 Signature des décisions
 
-Art. 6
+<sup>1</sup> Les jugements sont signés par le juge qui préside la cour et par le greffier. En cas d’empêchement, un autre membre de la cour signe.
 
-173.413.1
+<sup>2</sup> Les décisions rendues par un juge unique (art. 23 LTFB) sont signées par le juge qui a statué et par le greffier. En cas d’empêchement, la décision est signée par un membre du tribunal désigné par le juge qui a statué.
 
-Pouvoir de signer
+# Section 5 Enregistrements audio et vidéo
 
-1 Le président et le premier greffier signent conjointement pour les affaires qui
+###### Art. 15
 
-relèvent de la compétence de la Cour plénière ou de la direction du tribunal.
-2 Le président signe seul pour toutes les affaires qui relèvent de sa seule compétence.
-3 Le premier greffier signe seul pour toutes les affaires administratives. Il peut, pour
+Les prises de son ou de vues sont interdites dans l’enceinte du Tribunal fédéral des brevets.
 
-certains dossiers, déléguer ce pouvoir à des tiers.
+# Section 6 Disposition finale
 
-Section 2
+###### Art. 16
 
-Organisation de la jurisprudence
+Le présent règlement entre en vigueur le 1<sup>er</sup> janvier 2012.
 
-Art. 7
-
-Cour appelée à statuer
-
-1 Le président du tribunal arrête le nombre de membres et la composition de la cour
-
-appelée à statuer conformément aux prescriptions de l’art. 21 LTFB.
-2 Pour les débats d’instruction, le président désigne un juge qui participe avec lui ou
-
-avec le juge instructeur aux débats. Le président peut aussi désigner deux personnes.
-3 Pour les débats principaux, la cour est au besoin complétée après le deuxième
-
-échange d’écritures. Si une décision du tribunal est requise auparavant, la cour est
-complétée à ce stade déjà.
-4 Les juges sont désignés en fonction de leurs domaines d’expertise. Il convient,
-
-dans ce cadre, de veiller à une répartition équilibrée des affaires entre les juges.
-Art. 8
-
-Autres activités exercées par les juges
-
-1 Un juge ordinaire à temps partiel qui souhaite exercer une activité lucrative en
-
-dehors du tribunal au sens de l’art. 11 LTFB doit demander une autorisation auprès
-de la direction du tribunal.
-2 L’autorisation est accordée si l’activité, compte tenu du temps nécessaire à son
-
-exécution, n’empêche pas le juge de se consacrer pleinement à sa fonction. Les
-règles concernant l’incompatibilité (art. 10 LTFB) doivent dans tous les cas être
-respectées.
-Art. 9
-
-Greffiers
-
-1 Les greffiers sont compétents pour les tâches prévues à l’art. 24, al. 1 et 2, LTFB.
-2 Ils sont également compétents pour:
-
-a.
-
-la tenue des procès-verbaux lors des débats et des audiences;
-
-b.
-
-la publication des décisions.
-
-3 Le juge instructeur peut autoriser un greffier à signer en son nom une décision
-
-incidente.
-
-3
-
-173.413.1
-
-Autorités judiciaires fédérales
-
-Section 3
-
-Procédure de récusation
-
-Art. 103
-
-Obligation de déclarer
-
-1 Les magistrats et les fonctionnaires judiciaires signalent immédiatement à la direc-
-
-tion du tribunal l’existence d’un motif de récusation possible au sens de l’art. 47,
-al. 1, du code de procédure civile4, indépendamment du stade de la procédure.
-2 Le magistrat ou le fonctionnaire judiciaire concerné se récuse s’il considère que le
-motif est réalisé.
-
-Art. 115
-
-Décision sur la récusation
-
-Si la demande de récusation est contestée, la direction du tribunal statue en l’absence
-du magistrat ou du fonctionnaire judiciaire concerné.
-
-Section 4
-
-Procédure au fond
-
-Art. 12
-
-Jugement
-
-1 Le tribunal statue sur une affaire par voie de circulation ou lors d’une délibération
-
-non publique.
-2 La procédure par voie de circulation est dirigée par le président.
-3 Les audiences et délibérations sont dirigées par le président si ce dernier fait partie
-
-de la cour appelée à statuer. Dans les autres cas, cette tâche incombe au juge instructeur.
-Art. 13
-
-Approbation de la motivation du jugement et opinion divergente6
-
-1 Lorsqu’une décision est rendue par voie de circulation, la motivation du jugement
-
-ne peut être modifiée à l’issue de la circulation qu’avec l’accord de tous les juges
-concernés, sauf s’il s’agit de corrections de nature rédactionnelle.
-2 Lorsqu’une décision est rendue lors d’une délibération, la motivation écrite du
-
-jugement est soumise par voie de circulation aux juges concernés pour approbation;
-l’al. 1 s’applique par analogie.
-3 Lorsqu’une décision est prise à la majorité, un magistrat ou un fonctionnaire judi-
-
-ciaire peut exprimer son opinion divergente en annexe à la décision. L’annexe est
-publiée avec la décision.7
-3
-4
-5
-6
-7
-
-4
-
-Nouvelle teneur selon le ch. I du R du TFB du 12 déc. 2012, en vigueur depuis le
-1er avril 2013 (RO 2013 673).
-RS 272
-Nouvelle teneur selon le ch. I du TFB du R du 12 déc. 2012, en vigueur depuis le
-1er avril 2013 (RO 2013 673).
-Nouvelle teneur selon le ch. I du TFB du R du 12 déc. 2012, en vigueur depuis le
-1er avril 2013 (RO 2013 673).
-Introduit par le ch. I du TFB du R du 12 déc. 2012, en vigueur depuis le 1er avril 2013
-(RO 2013 673).
-
-Tribunal fédéral des brevets. R
-
-Art. 14
-
-173.413.1
-
-Signature des décisions
-
-1 Les jugements sont signés par le juge qui préside la cour et par le greffier. En cas
-
-d’empêchement, un autre membre de la cour signe.
-2 Les décisions rendues par un juge unique (art. 23 LTFB) sont signées par le juge
-
-qui a statué et par le greffier. En cas d’empêchement, la décision est signée par un
-membre du tribunal désigné par le juge qui a statué.
-
-Section 5
-
-Enregistrements audio et vidéo
-
-Art. 15
-Les prises de son ou de vues sont interdites dans l’enceinte du Tribunal fédéral des
-brevets.
-
-Section 6
-
-Disposition finale
-
-Art. 16
-Le présent règlement entre en vigueur le 1er janvier 2012.
-
-5
-
-173.413.1
-
-6
-
-Autorités judiciaires fédérales
+[^1]: RS 173.41
+[^2]: Nouvelle expression selon le ch. I de l’O du TFB du 24 juin 2018, en vigueur depuis le 1er août 2018 (RO 2019 3327). Il a été tenu compte de cette mod. dans tout le texte.
+[^3]: Nouvelle teneur selon le ch. I de l’O du TFB du 12 déc. 2012, en vigueur depuis le 1er avr. 2013 (RO 2013 673).
+[^4]: Nouvelle teneur selon le ch. I de l’O du TFB du 12 déc. 2012, en vigueur depuis le 1er avr. 2013 (RO 2013 673).
+[^5]: RS 272
+[^6]: Nouvelle teneur selon le ch. I de l’O du TFB du 12 déc. 2012, en vigueur depuis le 1er avr. 2013 (RO 2013 673).
+[^7]: Nouvelle teneur selon le ch. I de l’O du TFB du 12 déc. 2012, en vigueur depuis le 1er avr. 2013 (RO 2013 673).
+[^8]: Introduit par le ch. I de l’O du TFB du 12 déc. 2012, en vigueur depuis le 1er avr. 2013 (RO 2013 673).
