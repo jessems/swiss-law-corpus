@@ -5,744 +5,432 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2010/72"
 title: "Loi du 20 mars 2009 sur le Tribunal fédéral des brevets (LTFB)"
 short: "LTFB"
 lang: "fr"
-version: "2012-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/72/20121201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2010-72-20121201-fr-pdf-a.pdf"
-format: "pdf"
+version: "2018-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/72/20180801/fr/xml/fedlex-data-admin-ch-eli-cc-2010-72-20180801-fr-xml-7.xml"
+format: "akn"
 ---
 
-Loi
-sur le Tribunal fédéral des brevets
-
 173.41
+
+Loi*<br>*sur le Tribunal fédéral des brevets[^1]*
 
 (LTFB)
-du 20 mars 2009 (Etat le 1er décembre 2012)
+
+du 20 mars 2009 (État le 1<sup>er</sup> août 2018)
 
 L’Assemblée fédérale de la Confédération suisse,
-vu l’art.191a, al. 3, de la Constitution1,
-vu le message du Conseil fédéral du 7 décembre 20072,
+
+vu l’art.191*a*, al. 3, de la Constitution[^2], <br>vu le message du Conseil fédéral du 7 décembre 2007[^3],
+
 arrête:
 
-Chapitre 1
+# Chapitre 1 Statut
 
-Statut
+###### Art. 1 Principe
 
-Art. 1
+<sup>1</sup> Le Tribunal fédéral des brevets est le tribunal de première instance de la Confédération en matière de brevets.
 
-Principe
+<sup>2</sup> Il statue comme autorité précédant le Tribunal fédéral.
 
-1 Le Tribunal fédéral des brevets est le tribunal de première instance de la Confédé-
+###### Art. 2 Indépendance
 
-ration en matière de brevets.
-2 Il statue comme autorité précédant le Tribunal fédéral.
+Dans l’exercice de ses attributions judiciaires, le Tribunal fédéral des brevets est indépendant et n’est soumis qu’à la loi.
 
-Art. 2
+###### Art. 3 Surveillance
 
-Indépendance
+<sup>1</sup> Le Tribunal fédéral exerce la surveillance administrative sur la gestion du Tribunal fédéral des brevets.
 
-Dans l’exercice de ses attributions judiciaires, le Tribunal fédéral des brevets est
-indépendant et n’est soumis qu’à la loi.
-Art. 3
+<sup>2</sup> L’Assemblée fédérale exerce la haute surveillance.
 
-Surveillance
+<sup>3</sup> Le Tribunal fédéral des brevets soumet chaque année au Tribunal fédéral son projet de budget, ses comptes et son rapport de gestion à l’intention de l’Assemblée fédérale.
 
-1 Le Tribunal fédéral exerce la surveillance administrative sur la gestion du Tribunal
+###### Art. 4 Financement
 
-fédéral des brevets.
-2 L’Assemblée fédérale exerce la haute surveillance.
-3 Le Tribunal fédéral des brevets soumet chaque année au Tribunal fédéral son
+Le Tribunal fédéral des brevets est financé par les émoluments judiciaires et par des contributions de l’Institut Fédéral de la Propriété Intellectuelle (IPI) prélevées sur les taxes perçues annuellement sur les brevets.
 
-projet de budget, ses comptes et son rapport de gestion à l’intention de l’Assemblée
-fédérale.
-Art. 4
+###### Art. 5 Infrastructure et personnel nécessaires aux tâches administratives
 
-Financement
+<sup>1</sup> Le Tribunal administratif fédéral met son infrastructure à la disposition du Tribunal fédéral des brevets et lui fournit le personnel nécessaire à l’accomplissement de ses tâches administratives; il lui facture ces prestations au prix de revient.
 
-Le Tribunal fédéral des brevets est financé par les émoluments judiciaires et par des
-contributions de l’Institut Fédéral de la Propriété Intellectuelle (IPI) prélevées sur les
-taxes perçues annuellement sur les brevets.
+<sup>2</sup> Le personnel qui accomplit des tâches administratives pour le compte du Tribunal fédéral des brevets est subordonné à la commission administrative[^4] de celui-ci.
 
-RO 2010 513
-
-Les termes désignant des personnes s’appliquent également aux femmes et aux hommes.
-1
-RS 101
-2
-FF 2008 373
+###### Art. 5a[^5] Protection des données lors de l’utilisation de l’infrastructure électronique
 
-1
+<sup>1</sup> Les art. 57*i* à 57*q* de la loi du 21 mars 1997 sur l’organisation du gouvernement et de l’administration[^6] s’appliquent par analogie à l’utilisation de l’infrastructure électronique du Tribunal administratif fédéral par le Tribunal fédéral des brevets dans le cadre de son activité administrative.
 
-173.41
-Art. 5
+<sup>2</sup> Le Tribunal fédéral des brevets édicte les dispositions d’exécution.
 
-Autorités judiciaires fédérales
+###### Art. 6 Lieu d’audience et lieu de service
 
-Infrastructure et personnel nécessaires aux tâches administratives
+Le Tribunal fédéral des brevets tient ses audiences au siège du Tribunal administratif fédéral. Ce dernier est également le lieu de service des juges ordinaires, des greffiers et du personnel chargé des tâches administratives.
 
-1 Le Tribunal administratif fédéral met son infrastructure à la disposition du Tribunal
+###### Art. 7 Lieu d’audience spécial
 
-fédéral des brevets et lui fournit le personnel nécessaire à l’accomplissement de ses
-tâches administratives; il lui facture ces prestations au prix de revient.
-2 Le personnel qui accomplit des tâches administratives pour le compte du Tribunal
-fédéral des brevets est subordonné à la direction de celui-ci.
+Lorsque les circonstances le justifient, le Tribunal fédéral des brevets peut tenir ses audiences dans un autre lieu. Les cantons mettent gratuitement à sa disposition l’infrastructure nécessaire.
 
-Art. 5a3
+# Chapitre 2 Juges
 
-Protection des données lors de l’utilisation
-de l’infrastructure électronique
+###### Art. 8 Composition du tribunal
 
-1 Les art. 57i à 57q de la loi du 21 mars 1997 sur l’organisation du gouvernement et
+<sup>1</sup> Le Tribunal fédéral des brevets se compose de juges ayant une formation juridique et de juges ayant une formation technique. Les juges doivent disposer de connaissances attestées en droit des brevets.
 
-de l’administration4 s’appliquent par analogie à l’utilisation de l’infrastructure
-électronique du Tribunal administratif fédéral par le Tribunal fédéral des brevets
-dans le cadre de son activité administrative.
-2 Le Tribunal fédéral des brevets édicte les dispositions d’exécution.
+<sup>2</sup> Le Tribunal fédéral des brevets se compose de deux juges ordinaires et d’un nombre suffisant de juges suppléants. La majorité des juges suppléants doivent avoir une formation technique.
 
-Art. 6
+###### Art. 9 Election
 
-Lieu d’audience et lieu de service
+<sup>1</sup> L’Assemblée fédérale élit les juges.
 
-Le Tribunal fédéral des brevets tient ses audiences au siège du Tribunal administratif
-fédéral. Ce dernier est également le lieu de service des juges ordinaires, des greffiers
-et du personnel chargé des tâches administratives.
-Art. 7
+<sup>2</sup> Quiconque a le droit de vote en matière fédérale est éligible.
 
-Lieu d’audience spécial
+<sup>3</sup> L’Assemblée fédérale et la Commission judiciaire veillent à une représentation équitable des domaines techniques et des langues officielles.
 
-Lorsque les circonstances le justifient, le Tribunal fédéral des brevets peut tenir ses
-audiences dans un autre lieu. Les cantons mettent gratuitement à sa disposition
-l’infrastructure nécessaire.
+<sup>4</sup> L’IPI, les organisations spécialisées et les milieux intéressés actifs dans le domaine des brevets peuvent être consultés lors de la préparation de l’élection.
 
-Chapitre 2
+###### Art. 10 Incompatibilité à raison de la fonction
 
-Juges
+<sup>1</sup> Les juges ne peuvent être membres de l’Assemblée fédérale ou du Conseil fédéral ou juges à un tribunal fédéral.
 
-Art. 8
+<sup>2</sup> Ils ne peuvent exercer aucune activité susceptible de nuire à l’exercice de leur fonction de juge, à l’indépendance du tribunal ou à sa réputation.
 
-Composition du tribunal
+<sup>3</sup> Ils ne peuvent exercer aucune fonction officielle pour un Etat étranger.
 
-1 Le Tribunal fédéral des brevets se compose de juges ayant une formation juridique
+<sup>4</sup> Les juges ordinaires ne peuvent représenter des tiers à titre professionnel devant les tribunaux.
 
-et de juges ayant une formation technique. Les juges doivent disposer de connaissances attestées en droit des brevets.
-2 Le Tribunal fédéral des brevets se compose de deux juges ordinaires et d’un nom-
+<sup>5</sup> Les juges ordinaires à plein temps ne peuvent exercer aucune fonction au service d’un canton ni exercer aucune autre activité lucrative. Ils ne peuvent pas non plus être membres de la direction, de l’administration, de l’organe de surveillance ou de l’organe de révision d’une entreprise commerciale.
 
-bre suffisant de juges suppléants. La majorité des juges suppléants doivent avoir une
-formation technique.
+###### Art. 11 Autres activités
 
-3
+Les juges ordinaires à temps partiel doivent obtenir l’autorisation de la commission administrative pour exercer une activité lucrative à l’extérieur du tribunal.
 
-4
+###### Art. 12 Incompatibilité à raison de la personne
 
-2
+<sup>1</sup>
 
-Introduit par le ch. II 4 de la LF du 1er oct. 2010 (Protection des données lors de
-l’utilisation de l’infrastructure électronique), en vigueur depuis le 1er avril 2012
-(RO 2012 941; FF 2009 7693).
-RS 172.010
+Ne peuvent être en même temps juges au Tribunal fédéral des brevets:
 
-Tribunal fédéral des brevets
+- a. les conjoints, les partenaires enregistrés et les personnes qui font durablement ménage commun;
+- b. les conjoints et les partenaires enregistrés de frères et sœurs ainsi que les personnes qui font durablement ménage commun avec un frère ou une sœur;
+- c. les parents en ligne directe et, jusqu’au troisième degré inclus, en ligne collatérale;
+- d. les alliés en ligne directe et, jusqu’au troisième degré inclus, en ligne collatérale.
 
-Art. 9
+<sup>2</sup> La réglementation prévue à l’al. 1, let. d, s’applique par analogie aux personnes qui font durablement ménage commun.
 
-173.41
+###### Art. 13 Période de fonction
 
-Election
+<sup>1</sup> La période de fonction des juges est de six ans. Les juges peuvent être réélus.
 
-1 L’Assemblée fédérale élit les juges.
-2 Quiconque a le droit de vote en matière fédérale est éligible.
-3 L’Assemblée fédérale et la Commission judiciaire veillent à une représentation
+<sup>2</sup> Lorsqu’un juge atteint l’âge de 68 ans, sa période de fonction s’achève à la fin de l’année civile.[^7]
 
-équitable des domaines techniques et des langues officielles.
-4 L’IPI, les organisations spécialisées et les milieux intéressés actifs dans le domaine
+<sup>3</sup> Les sièges vacants sont repourvus pour le reste de la période.
 
-des brevets peuvent être consultés lors de la préparation de l’élection.
-Art. 10
-
-Incompatibilité à raison de la fonction
-
-1 Les juges ne peuvent être membres de l’Assemblée fédérale ou du Conseil fédéral
-
-ou juges à un tribunal fédéral.
-2 Ils ne peuvent exercer aucune activité susceptible de nuire à l’exercice de leur
-
-fonction de juge, à l’indépendance du tribunal ou à sa réputation.
-3 Ils ne peuvent exercer aucune fonction officielle pour un Etat étranger.
-4 Les juges ordinaires ne peuvent représenter des tiers à titre professionnel devant les
-
-tribunaux.
-5 Les juges ordinaires à plein temps ne peuvent exercer aucune fonction au service
-
-d’un canton ni exercer aucune autre activité lucrative. Ils ne peuvent pas non plus
-être membres de la direction, de l’administration, de l’organe de surveillance ou de
-l’organe de révision d’une entreprise commerciale.
-Art. 11
-
-Autres activités
-
-Les juges ordinaires à temps partiel doivent obtenir l’autorisation de la direction du
-tribunal pour exercer une activité lucrative à l’extérieur du tribunal.
-Art. 12
-
-Incompatibilité à raison de la personne
-
-1 Ne peuvent être en même temps juges au Tribunal fédéral des brevets:
-
-a.
-
-les conjoints, les partenaires enregistrés et les personnes qui font durablement ménage commun;
-
-b.
-
-les conjoints et les partenaires enregistrés de frères et sœurs ainsi que les
-personnes qui font durablement ménage commun avec un frère ou une sœur;
-
-c.
-
-les parents en ligne directe et, jusqu’au troisième degré inclus, en ligne collatérale;
-
-d.
-
-les alliés en ligne directe et, jusqu’au troisième degré inclus, en ligne collatérale.
-
-2 La réglementation prévue à l’al. 1, let. d, s’applique par analogie aux personnes qui
-
-font durablement ménage commun.
-
-3
-
-173.41
-
-Autorités judiciaires fédérales
-
-Art. 13
-
-Période de fonction
-
-1 La période de fonction des juges est de six ans. Les juges peuvent être réélus.
-2 Lorsqu’un juge atteint l’âge de 68 ans, sa période de fonction s’achève à la fin de
-
-l’année civile.5
-3 Les sièges vacants sont repourvus pour le reste de la période.
-
-Art. 14
-
-Révocation
+###### Art. 14 Révocation
 
 L’autorité qui a élu un juge peut le révoquer avant la fin de sa période de fonction:
-a.
 
-s’il a violé gravement ses devoirs de fonction de manière intentionnelle ou
-par négligence grave;
+- a. s’il a violé gravement ses devoirs de fonction de manière intentionnelle ou par négligence grave;
+- b. s’il a durablement perdu la capacité d’exercer sa fonction.
 
-b.
+###### Art. 15 Serment
 
-s’il a durablement perdu la capacité d’exercer sa fonction.
+<sup>1</sup> Avant leur entrée en fonction, les juges s’engagent à remplir consciencieusement leurs devoirs.
 
-Art. 15
+<sup>2</sup> Ils prêtent serment devant la cour plénière.
 
-Serment
+<sup>3</sup> Le serment peut être remplacé par une promesse solennelle.
 
-1 Avant leur entrée en fonction, les juges s’engagent à remplir consciencieusement
+###### Art. 16[^8]
 
-leurs devoirs.
-2 Ils prêtent serment devant la cour plénière.
-3 Le serment peut être remplacé par une promesse solennelle.
-
-Art. 166
-Art. 17
-
-Rapports de travail et traitement
+###### Art. 17 Rapports de travail et traitement
 
 L’Assemblée fédérale règle par une ordonnance les rapports de travail et le traitement des juges.
 
-Chapitre 3
+# Chapitre 3 Organisation et administration
 
-Organisation et administration
+###### Art. 18 Présidence
 
-Art. 18
+<sup>1</sup> L’Assemblée fédérale élit le président du Tribunal fédéral des brevets parmi les juges ordinaires.
 
-Présidence
+<sup>2</sup> Le président est élu pour une période de fonction entière. Il peut être reconduit dans ses fonctions.
 
-1 L’Assemblée fédérale élit le président du Tribunal fédéral des brevets parmi les
+<sup>3</sup> Il doit avoir une formation juridique.
 
-juges ordinaires.
-2 Le président est élu pour une période de fonction entière. Il peut être reconduit
+<sup>4</sup> Il préside la Cour plénière et représente le tribunal.
 
-dans ses fonctions.
-3 Il doit avoir une formation juridique.
+<sup>5</sup> La suppléance est assurée par le vice-président.
 
-5
+###### Art. 19[^9] Cour plénière
 
-6
+<sup>1</sup>
 
-4
+La Cour plénière élit à la vice-présidence:
 
-Nouvelle teneur selon le ch. I 2 de la LF du 16 mars 2012 (Augmentation de l’âge
-maximal des juges), en vigueur depuis le 1er déc. 2012 (RO 2012 5647; FF 2011 8255
-8273).
-Abrogé par le ch. 5 de l’annexe à la LF du 17 juin 2011 (Examen des requêtes visant à
-lever l’immunité), avec effet au 5 déc. 2011 (RO 2011 4627; FF 2010 6719 6759).
+- a. le second juge ordinaire, ou
+- b. un juge suppléant ayant une formation juridique.
 
-Tribunal fédéral des brevets
+<sup>2</sup> Si elle élit à la vice-présidence le second juge ordinaire, elle élit le troisième membre de la commission administrative parmi les juges suppléants. Un règlement peut prévoir la désignation d’un remplaçant.
 
-173.41
+<sup>3</sup> La Cour plénière ne peut procéder valablement à des élections que si deux tiers au moins des juges participent à la séance ou à la procédure de circulation.
 
-4 Il préside la Cour plénière et représente le tribunal.
-5 La suppléance est assurée par le vice-président.
+###### Art. 20 Commission administrative
 
-Art. 19
+<sup>1</sup> La commission administrative est responsable de l’administration du tribunal.
 
-Cour plénière
+<sup>2</sup>
 
-1 La Cour plénière élit le vice-président parmi les juges ayant une formation juri-
+Elle se compose:
 
-dique et les autres membres de la direction du tribunal parmi les juges qui la composent.
-2 La Cour plénière ne peut siéger ou décider par voie de circulation qu’avec la
+- a. du président du tribunal;
+- b. du vice-président;
+- c. du second juge ordinaire ou, si celui-ci exerce la vice-présidence, d’un juge suppléant.[^10]
 
-participation de deux tiers des juges au moins.
-Art. 20
+<sup>3</sup>
 
-Direction du tribunal
+La commission administrative est chargée:
 
-1 La direction du tribunal est responsable de l’administration du tribunal.
-2 Elle se compose de trois juges, à savoir les juges ordinaires et le vice-président. Si
-la fonction de vice-président est assumée par un juge ordinaire, la Cour plénière élit
-le troisième membre parmi les juges suppléants. Un règlement peut prévoir la désignation d’un remplaçant.
-3 La direction du tribunal est chargée:
+- a. d’édicter les règlements relatifs à l’organisation et à l’administration du tribunal, à la répartition des affaires, à la composition des cours appelées à statuer, à l’information, aux émoluments judiciaires, aux dépens alloués aux parties et aux indemnités allouées aux mandataires d’office, aux experts et aux témoins;
+- b. d’exercer toutes les tâches que la loi n’attribue pas à un autre organe.
 
-a.
+###### Art. 21 Cour appelée à statuer
 
-d’édicter les règlements relatifs à l’organisation et à l’administration du tribunal, à la répartition des affaires, à la composition des cours appelées à statuer, à l’information, aux émoluments judiciaires, aux dépens alloués aux
-parties et aux indemnités allouées aux mandataires d’office, aux experts et
-aux témoins;
+<sup>1</sup> En règle générale, le tribunal statue à trois juges, dont au moins un doit avoir une formation technique et un une formation juridique.
 
-b.
+<sup>2</sup> Le tribunal statue à cinq juges, dont au moins un doit avoir une formation technique et un une formation juridique, si le président l’ordonne dans l’intérêt du développement du droit ou de l’uniformité de la jurisprudence.
 
-d’exercer toutes les tâches que la loi n’attribue pas à un autre organe.
+<sup>3</sup> Le tribunal statue à sept juges au plus, dont un au moins doit avoir une formation juridique, si le président l’ordonne pour apprécier plusieurs domaines techniques dans un litige.
 
-Art. 21
+<sup>4</sup> Les juges ayant une formation technique siègent en fonction des domaines dont relèvent les litiges.
 
-Cour appelée à statuer
+<sup>5</sup> Sauf cas de force majeure, un juge ordinaire au moins doit être membre de la cour appelée à statuer.
 
-1 En règle générale, le tribunal statue à trois juges, dont au moins un doit avoir une
+###### Art. 22 Vote
 
-formation technique et un une formation juridique.
-2 Le tribunal statue à cinq juges, dont au moins un doit avoir une formation techni-
+<sup>1</sup> La Cour plénière et la commission administrative procèdent aux élections à la majorité absolue des voix.[^11]
 
-que et un une formation juridique, si le président l’ordonne dans l’intérêt du développement du droit ou de l’uniformité de la jurisprudence.
-3 Le tribunal statue à sept juges au plus, dont un au moins doit avoir une formation
+<sup>1bis</sup> La commission administrative prend ses décisions à la majorité simple.[^12]
 
-juridique, si le président l’ordonne pour apprécier plusieurs domaines techniques
-dans un litige.
-4 Les juges ayant une formation technique siègent en fonction des domaines dont
+<sup>2</sup> En cas d’égalité des voix, celle du président est prépondérante; s’il s’agit d’une élection ou d’un engagement, le sort en décide.
 
-relèvent les litiges.
-5 Sauf cas de force majeure, un juge ordinaire au moins doit être membre de la cour
+<sup>3</sup> Les juges suppléants et les juges ordinaires à temps partiel disposent d’une voix.
 
-appelée à statuer.
+<sup>4</sup> Les juges qui ont un intérêt personnel dans une affaire se récusent.
 
-5
+###### Art. 23 Juge unique
 
-173.41
+<sup>1</sup>
 
-Autorités judiciaires fédérales
+Le président statue en tant que juge unique:
 
-Art. 22
+- a. sur le refus d’entrer en matière sur des actions manifestement irrecevables;
+- b. sur les demandes de mesures provisionnelles;
+- c. sur les demandes d’assistance judiciaire;
+- d. sur la radiation du rôle des causes devenues sans objet ou closes par un retrait, un acquiescement ou une transaction;
+- e. sur les actions en octroi d’une licence conformément à l’art. 40*d* de la loi du 25 juin 1954 sur les brevets[^13].
 
-Vote
+<sup>2</sup> Il peut déléguer ces tâches en tout ou en partie à d’autres juges ayant une formation juridique ou au second juge ordinaire.[^14]
 
-1 La cour plénière et la direction du tribunal prennent les décisions et procèdent aux
+<sup>3</sup> Si des raisons juridiques ou des situations de fait l’exigent, le juge unique peut statuer avec deux autres juges.[^15] Il doit statuer avec deux autres juges lorsque la compréhension des faits techniques revêt une importance particulière.
 
-élections à la majorité absolue des voix.
-2 En cas d’égalité des voix, celle du président est prépondérante; s’il s’agit d’une
+###### Art. 24 Greffiers
 
-élection ou d’un engagement, le sort en décide.
-3 Les juges suppléants et les juges ordinaires à temps partiel disposent d’une voix.
-4 Les juges qui ont un intérêt personnel dans une affaire se récusent.
+<sup>1</sup> Les greffiers participent à l’instruction et au jugement des affaires. Ils ont voix consultative.
 
-Art. 23
+<sup>2</sup> Ils élaborent des rapports sous la responsabilité d’un juge et rédigent les arrêts du Tribunal fédéral des brevets.
 
-Juge unique
+<sup>3</sup> Ils remplissent les autres tâches que leur attribue le règlement.
 
-1 Le président statue en tant que juge unique:
+<sup>4</sup> Les rapports de travail et le traitement des greffiers sont régis par la loi fédérale du 24 mars 2000 sur le personnel de la Confédération[^16].
 
-a.
-
-sur le refus d’entrer en matière sur des actions manifestement irrecevables;
-
-b.
-
-sur les demandes de mesures provisionnelles;
-
-c.
-
-sur les demandes d’assistance judiciaire;
-
-d.
-
-sur la radiation du rôle des causes devenues sans objet ou closes par un
-retrait, un acquiescement ou une transaction;
-
-e.
-
-sur les actions en octroi d’une licence conformément à l’art. 40d de la loi du
-25 juin 1954 sur les brevets7.
-
-2 Il peut déléguer ces tâches en tout ou en partie à d’autres juges ayant une formation
-
-juridique.
-3 Si des raisons juridiques ou des situations de fait l’exigent, il peut statuer sur les
-
-demandes de mesures provisionnelles avec deux autres juges. Il doit statuer avec
-deux autres juges lorsque la compréhension des faits techniques revêt une importance particulière.
-Art. 24
-
-Greffiers
-
-1 Les greffiers participent à l’instruction et au jugement des affaires. Ils ont voix
-
-consultative.
-2 Ils élaborent des rapports sous la responsabilité d’un juge et rédigent les arrêts du
-
-Tribunal fédéral des brevets.
-3 Ils remplissent les autres tâches que leur attribue le règlement.
-4 Les rapports de travail et le traitement des greffiers sont régis par la loi fédérale du
-
-24 mars 2000 sur le personnel de la Confédération8.
-Art. 25
-
-Information
+###### Art. 25 Information
 
 Le Tribunal fédéral des brevets informe le public sur sa jurisprudence.
 
-7
-8
+# Chapitre 4 Compétences
 
-6
+###### Art. 26
 
-RS 232.14
-RS 172.220.1
+<sup>1</sup>
 
-Tribunal fédéral des brevets
+Le Tribunal fédéral des brevets a la compétence exclusive:
 
-Chapitre 4
+- a. de statuer sur les actions en validité ou en contrefaçon d’un brevet et les actions en octroi d’une licence sur un brevet;
+- b. d’ordonner des mesures provisionnelles avant litispendance d’une action visée à la let. a;
+- c. d’exécuter les décisions qu’il a rendues en vertu de sa compétence exclusive.
 
-173.41
+<sup>2</sup> Il a la compétence de juger d’autres actions civiles qui ont un lien de connexité avec des brevets, en particulier celles qui concernent la titularité ou la cession de brevets. La compétence du Tribunal fédéral des brevets n’exclut pas celle des tribunaux cantonaux.
 
-Compétences
+<sup>3</sup> Si un tribunal cantonal doit statuer sur la question préjudicielle ou sur l’exception de nullité ou de contrefaçon d’un brevet, le juge fixe un délai approprié aux parties pour intenter l’action en nullité ou en contrefaçon devant le Tribunal fédéral des brevets. Le tribunal cantonal suspend la procédure jusqu’à ce que la décision du Tribunal fédéral des brevets soit entrée en force. Si le Tribunal fédéral des brevets n’est pas saisi dans le délai imparti, le tribunal cantonal reprend la procédure, et la question préjudicielle ou l’exception n’est pas prise en compte.
 
-Art. 26
-1 Le Tribunal fédéral des brevets a la compétence exclusive:
+<sup>4</sup> Si le défendeur introduit une demande reconventionnelle en nullité ou en contrefaçon d’un brevet devant le tribunal cantonal, celui-ci transmet les deux demandes au Tribunal fédéral des brevets.
 
-a.
+# Chapitre 5 Procédure
 
-de statuer sur les actions en validité ou en contrefaçon d’un brevet et les
-actions en octroi d’une licence sur un brevet;
+## Section 1 Droit applicable
 
-b.
+###### Art. 27
 
-d’ordonner des mesures provisionnelles avant litispendance d’une action
-visée à la let. a;
+La procédure devant le Tribunal fédéral des brevets est régie par le code de procédure civile du 19 décembre 2008[^17], à moins que la loi du 25 juin 1954 sur les brevets[^18] ou la présente loi n’en dispose autrement.
 
-c.
+## Section 2 Récusation
 
-d’exécuter les décisions qu’il a rendues en vertu de sa compétence exclusive.
+###### Art. 28
 
-2 Il a la compétence de juger d’autres actions civiles qui ont un lien de connexité
+Les juges suppléants se récusent dans les procédures où une partie est représentée par une personne qui travaille dans la même étude d’avocats, dans le même cabinet de conseil en brevets ou pour le même employeur.
 
-avec des brevets, en particulier celles qui concernent la titularité ou la cession de
-brevets. La compétence du Tribunal fédéral des brevets n’exclut pas celle des tribunaux cantonaux.
-3 Si un tribunal cantonal doit statuer sur la question préjudicielle ou sur l’exception
+## Section 3 Représentation des parties
 
-de nullité ou de contrefaçon d’un brevet, le juge fixe un délai approprié aux parties
-pour intenter l’action en nullité ou en contrefaçon devant le Tribunal fédéral des
-brevets. Le tribunal cantonal suspend la procédure jusqu’à ce que la décision du
-Tribunal fédéral des brevets soit entrée en force. Si le Tribunal fédéral des brevets
-n’est pas saisi dans le délai imparti, le tribunal cantonal reprend la procédure, et la
-question préjudicielle ou l’exception n’est pas prise en compte.
-4 Si le défendeur introduit une demande reconventionnelle en nullité ou en contre-
+###### Art. 29
 
-façon d’un brevet devant le tribunal cantonal, celui-ci transmet les deux demandes
-au Tribunal fédéral des brevets.
+<sup>1</sup> Un conseil en brevets au sens de l’art. 2 de la loi du 20 mars 2009 sur les conseils en brevets[^19] peut représenter une partie devant le Tribunal fédéral des brevets dans une procédure concernant la validité d’un brevet à condition qu’il exerce sa profession en toute indépendance.
 
-Chapitre 5
-Section 1
+<sup>2</sup> A la demande du Tribunal fédéral des brevets, il doit apporter la preuve qu’il exerce sa profession en toute indépendance au moyen de documents appropriés.
 
-Procédure
-Droit applicable
+<sup>3</sup> Un conseil en brevets au sens de l’art. 2 de la loi du 20 mars 2009 sur les conseils en brevets peut faire un exposé technique des faits dans tous les débats du Tribunal fédéral des brevets.
 
-Art. 27
-La procédure devant le Tribunal fédéral des brevets est régie par le code de procédure civile du 19 décembre 20089, à moins que la loi du 25 juin 1954 sur les brevets10 ou la présente loi n’en dispose autrement.
+## Section 4 Frais et assistance judiciaire
 
-9
-10
-
-RS 272
-RS 232.14
-
-7
-
-173.41
-
-Autorités judiciaires fédérales
-
-Section 2
-
-Récusation
-
-Art. 28
-Les juges suppléants se récusent dans les procédures où une partie est représentée
-par une personne qui travaille dans la même étude d’avocats, dans le même cabinet
-de conseil en brevets ou pour le même employeur.
-
-Section 3
-
-Représentation des parties
-
-Art. 29
-1 Un conseil en brevets au sens de l’art. 2 de la loi du 20 mars 2009 sur les conseils
-
-en brevets11 peut représenter une partie devant le Tribunal fédéral des brevets dans
-une procédure concernant la validité d’un brevet à condition qu’il exerce sa profession en toute indépendance.
-2 A la demande du Tribunal fédéral des brevets, il doit apporter la preuve qu’il
-
-exerce sa profession en toute indépendance au moyen de documents appropriés.
-3 Un conseil en brevets au sens de l’art. 2 de la loi du 20 mars 2009 sur les conseils
-
-en brevets peut faire un exposé technique des faits dans tous les débats du Tribunal
-fédéral des brevets.
-
-Section 4
-
-Frais et assistance judiciaire
-
-Art. 30
-
-Frais
+###### Art. 30 Frais
 
 Les frais comprennent:
-a.
 
-les frais judiciaires;
+- a. les frais judiciaires;
+- b. les dépens.
 
-b.
+###### Art. 31 Frais judiciaires
 
-les dépens.
+<sup>1</sup>
 
-Art. 31
+Les frais judiciaires comprennent:
 
-Frais judiciaires
+- a. l’émolument judiciaire;
+- b. les débours, notamment les coûts engendrés par la photocopie des mémoires et l’envoi des citations et autres notifications, les frais de traduction, sauf d’une langue officielle à une autre, ainsi que les indemnités allouées aux experts et aux témoins.
 
-1 Les frais judiciaires comprennent:
+<sup>2</sup> L’émolument judiciaire est calculé en fonction de la valeur litigieuse, de l’ampleur et de la difficulté de la cause, de la manière de procéder des parties et de leur situation financière.
 
-a.
+<sup>3</sup> En règle générale, le montant de l’émolument judiciaire se situe entre 1000 et 150 000 francs.
 
-l’émolument judiciaire;
+<sup>4</sup> Le Tribunal fédéral des brevets peut s’écarter de la fourchette prévue à l’al. 3 si des motifs particuliers le justifient.
 
-b.
+<sup>5</sup> Il peut renoncer à recouvrer les frais judiciaires qui n’ont pas été causés par une partie ou par des tiers.
 
-les débours, notamment les coûts engendrés par la photocopie des mémoires
-et l’envoi des citations et autres notifications, les frais de traduction, sauf
-d’une langue officielle à une autre, ainsi que les indemnités allouées aux
-experts et aux témoins.
+###### Art. 32 Dépens
 
-2 L’émolument judiciaire est calculé en fonction de la valeur litigieuse, de l’ampleur
+Le Tribunal fédéral des brevets fixe les dépens selon le tarif visé à l’art. 33. Les parties peuvent produire une note de frais.
 
-et de la difficulté de la cause, de la manière de procéder des parties et de leur situation financière.
-11
-
-8
-
-RS 935.62
-
-Tribunal fédéral des brevets
-
-173.41
-
-3 En règle générale, le montant de l’émolument judiciaire se situe entre 1000 et
-
-150 000 francs.
-4 Le Tribunal fédéral des brevets peut s’écarter de la fourchette prévue à l’al. 3 si des
-
-motifs particuliers le justifient.
-5 Il peut renoncer à recouvrer les frais judiciaires qui n’ont pas été causés par une
-
-partie ou par des tiers.
-Art. 32
-
-Dépens
-
-Le Tribunal fédéral des brevets fixe les dépens selon le tarif visé à l’art. 33. Les
-parties peuvent produire une note de frais.
-Art. 33
-
-Tarif
+###### Art. 33 Tarif
 
 Le Tribunal fédéral des brevets fixe le tarif des frais.
-Art. 34
 
-Règlement des frais en cas d’assistance judiciaire
+###### Art. 34 Règlement des frais en cas d’assistance judiciaire
 
-1 Lorsque la partie au bénéfice de l’assistance judiciaire succombe, les frais sont
+<sup>1</sup>
 
-répartis comme suit:
-a.
+Lorsque la partie au bénéfice de l’assistance judiciaire succombe, les frais sont répartis comme suit:
 
-le Tribunal fédéral des brevets rémunère équitablement le conseil juridique
-commis d’office;
+- a. le Tribunal fédéral des brevets rémunère équitablement le conseil juridique commis d’office;
+- b. les frais judiciaires sont à la charge du Tribunal fédéral des brevets;
+- c. les avances que la partie adverse a effectuées lui sont restituées;
+- d. la partie au bénéfice de l’assistance judiciaire verse les dépens à la partie adverse.
 
-b.
+<sup>2</sup> Lorsque la partie au bénéfice de l’assistance judiciaire obtient gain de cause, le conseil juridique commis d’office est rémunéré équitablement par le tribunal lorsque les dépens ne peuvent pas être obtenus de la partie adverse ou qu’ils ne le seront vraisemblablement pas. La partie au bénéfice de l’assistance judiciaire rembourse le tribunal lorsqu’elle est en mesure de le faire.
 
-les frais judiciaires sont à la charge du Tribunal fédéral des brevets;
+## Section 5 Conduite du procès et actes de procédure
 
-c.
+###### Art. 35 Juge instructeur
 
-les avances que la partie adverse a effectuées lui sont restituées;
+<sup>1</sup>
 
-d.
+Le président conduit la procédure au titre de juge instructeur jusqu’au prononcé de l’arrêt. Il peut confier cette tâche:
 
-la partie au bénéfice de l’assistance judiciaire verse les dépens à la partie
-adverse.
+- a. à un autre juge ayant une formation juridique, ou
+- b. au second juge ordinaire.[^20]
 
-2 Lorsque la partie au bénéfice de l’assistance judiciaire obtient gain de cause, le
+<sup>2</sup> Le juge instructeur peut à tout moment faire appel à un juge ayant une formation technique, lequel a voix consultative.
 
-conseil juridique commis d’office est rémunéré équitablement par le tribunal lorsque
-les dépens ne peuvent pas être obtenus de la partie adverse ou qu’ils ne le seront
-vraisemblablement pas. La partie au bénéfice de l’assistance judiciaire rembourse le
-tribunal lorsqu’elle est en mesure de le faire.
+###### Art. 36 Langue de la procédure
 
-Section 5
+<sup>1</sup> Le tribunal désigne une des langues officielles comme langue de la procédure. Il tient compte de la langue des parties s’il s’agit d’une langue officielle.
 
-Conduite du procès et actes de procédure
+<sup>2</sup> Chaque partie peut utiliser une langue officielle autre que celle de la procédure pour les actes de procédure et lors des débats.
 
-Art. 35
+<sup>3</sup> L’anglais peut être utilisé avec l’accord du tribunal et des parties. Les jugements et les décisions relatives à la procédure sont toujours rédigés dans une langue officielle.
 
-Juge instructeur
+<sup>4</sup> Si une partie produit des pièces qui ne sont rédigées ni dans une langue officielle, ni en anglais dans le cas visé à l’al. 3, le tribunal peut, moyennant l’accord de la partie adverse, ne pas exiger de traduction. Il ordonne une traduction si nécessaire.
 
-1 Le président conduit la procédure au titre de juge instructeur jusqu’au prononcé de
+## Section 6 Expertise
 
-l’arrêt; il peut confier cette tâche à un autre juge ayant une formation juridique.
-2 Le juge instructeur peut à tout moment faire appel à un juge ayant une formation
+###### Art. 37
 
-technique, lequel a voix consultative.
+<sup>1</sup> Toute expertise est rendue par écrit.
 
-9
+<sup>2</sup> Les parties ont l’occasion de se prononcer par écrit sur l’expertise.
 
-173.41
-Art. 36
+<sup>3</sup> Si un juge ayant une formation technique dispose de connaissances spécialisées sur le fond, ses avis sont consignés dans le procès-verbal. Les parties ont l’occasion de se prononcer sur le procès-verbal.
 
-Autorités judiciaires fédérales
+## Section 7 Avis sur l’administration des preuves
 
-Langue de la procédure
+###### Art. 38
 
-1 Le tribunal désigne une des langues officielles comme langue de la procédure. Il
+Au terme de l’administration des preuves, le Tribunal fédéral des brevets donne l’occasion aux parties, sur demande motivée, de se prononcer par écrit sur les résultats de l’administration des preuves.
 
-tient compte de la langue des parties s’il s’agit d’une langue officielle.
-2 Chaque partie peut utiliser une langue officielle autre que celle de la procédure
+## Section 8 Procédure et décision d’octroi d’une licence ou de modification des conditions d’octroi d’une licence au sens de l’art. 40d de la loi sur les brevets
 
-pour les actes de procédure et lors des débats.
-3 L’anglais peut être utilisé avec l’accord du tribunal et des parties. Les jugements et
+###### Art. 39
 
-les décisions relatives à la procédure sont toujours rédigés dans une langue officielle.
-4 Si une partie produit des pièces qui ne sont rédigées ni dans une langue officielle,
+<sup>1</sup> La procédure d’octroi d’une licence ou de modification des conditions d’octroi d’une licence au sens de l’art. 40*d*de la loi du 25 juin 1954 sur les brevets[^21] est ouverte par une action revêtant l’une des formes énoncées à l’art. 130 du code de procédure civile[^22].[^23]
 
-ni en anglais dans le cas visé à l’al. 3, le tribunal peut, moyennant l’accord de la
-partie adverse, ne pas exiger de traduction. Il ordonne une traduction si nécessaire.
+<sup>2</sup> Elle doit être close par décision dans le mois qui suit l’introduction de l’action.
 
-Section 6
+<sup>3</sup> Au surplus, les dispositions relatives à la procédure sommaire du code de procédure civile du 19 décembre 2008 sont applicables.
 
-Expertise
+# Chapitre 6 Dispositions finales
 
-Art. 37
-1 Toute expertise est rendue par écrit.
-2 Les parties ont l’occasion de se prononcer par écrit sur l’expertise.
-3 Si un juge ayant une formation technique dispose de connaissances spécialisées sur
-
-le fond, ses avis sont consignés dans le procès-verbal. Les parties ont l’occasion de
-se prononcer sur le procès-verbal.
-
-Section 7
-
-Avis sur l’administration des preuves
-
-Art. 38
-Au terme de l’administration des preuves, le Tribunal fédéral des brevets donne
-l’occasion aux parties, sur demande motivée, de se prononcer par écrit sur les résultats de l’administration des preuves.
-
-10
-
-Tribunal fédéral des brevets
-
-173.41
-
-Section 8
-Procédure et décision d’octroi d’une licence ou de modification
-des conditions d’octroi d’une licence au sens de l’art. 40d
-de la loi sur les brevets
-Art. 39
-1 La procédure d’octroi d’une licence ou de modification des conditions d’octroi
-
-d’une licence au sens de l’art. 40d de la loi du 25 juin 1954 sur les brevets12 est
-ouverte par une action revêtant l’une des formes énoncées à l’art. 130 du code de
-procédure civile13.14
-2 Elle doit être close par décision dans le mois qui suit l’introduction de l’action.
-3 Au surplus, les dispositions relatives à la procédure sommaire du code de procé-
-
-dure civile du 19 décembre 2008 sont applicables.
-
-Chapitre 6
-
-Dispositions finales
-
-Art. 40
-
-Modification du droit en vigueur
+###### Art. 40 Modification du droit en vigueur
 
 La modification du droit en vigueur est réglée en annexe.
-Art. 41
 
-Disposition transitoire
+###### Art. 41 Disposition transitoire
 
-Le Tribunal fédéral des brevets reprend, dans son domaine de compétence, le traitement des procédures qui, au moment de l’entrée en vigueur de la présente loi, sont
-pendantes devant des tribunaux cantonaux, pour autant que les débats principaux
-n’aient pas eu lieu.
-Art. 42
+Le Tribunal fédéral des brevets reprend, dans son domaine de compétence, le traitement des procédures qui, au moment de l’entrée en vigueur de la présente loi, sont pendantes devant des tribunaux cantonaux, pour autant que les débats principaux n’aient pas eu lieu.
 
-Référendum et entrée en vigueur
+###### Art. 42 Référendum et entrée en vigueur
 
-1 La présente loi est sujette au référendum.
-2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
+<sup>1</sup> La présente loi est sujette au référendum.
 
-Date de l’entrée en vigueur:
-1er mars 201015
-art. 21, 23, 26 à 32 et 34 à 41: 1er janvier 201216
+<sup>2</sup> Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-12
-13
-14
-15
-16
-
-RS 232.14
-RS 272
-RO 2010 6413
-ACF du 16 déc. 2009
-O du 11 mai 2011 (RO 2011 2241)
-
-11
-
-173.41
-
-Autorités judiciaires fédérales
+Date de l’entrée en vigueur: 1<sup>er</sup> mars 2010[^24]<br>art. 21, 23, 26 à 32 et 34 à 41: 1<sup>er</sup> janvier 2012[^25]
 
 Annexe
+
 (art. 40)
 
-Modification du droit en vigueur
-…17
+# Modification du droit en vigueur
 
-17
+…[^26]
 
-12
-
-Les mod. peuvent être consultées au RO 2010 513.
+[^1]: * Les termes désignant des personnes s’appliquent également aux femmes et aux hommes.
+[^2]: RS 101
+[^3]: FF 2008 373
+[^4]: Nouvelle expression selon le ch. I de la LF du 16 mars 2018, en vigueur depuis le 1er août 2018 (RO 2018 2753; FF 2017 7133 7145). Il a été tenu compte de cette mod. dans tout le texte.
+[^5]: Introduit par le ch. II 4 de la LF du 1er oct. 2010 (Protection des données lors de l’utilisation de l’infrastructure électronique), en vigueur depuis le 1er avr. 2012 (RO 2012 941; FF 2009 7693).
+[^6]: RS 172.010
+[^7]: Nouvelle teneur selon le ch. I 2 de la LF du 16 mars 2012 (Augmentation de l’âge maximal des juges), en vigueur depuis le 1er déc. 2012 (RO 2012 5647; FF 2011 8255 8273).
+[^8]: Abrogé par le ch. 5 de l’annexe à la LF du 17 juin 2011 (Examen des requêtes visant à lever l’immunité), avec effet au 5 déc. 2011 (RO 2011 4627; FF 2010 6719 6759).
+[^9]: Nouvelle teneur selon le ch. I de la LF du 16 mars 2018, en vigueur depuis le 1er août 2018 (RO 2018 2753; FF 2017 7133 7145).
+[^10]: Nouvelle teneur selon le ch. I de la LF du 16 mars 2018, en vigueur depuis le 1er août 2018 (RO 2018 2753; FF 2017 7133 7145).
+[^11]: Nouvelle teneur selon le ch. I de la LF du 16 mars 2018, en vigueur depuis le 1er août 2018 (RO 2018 2753; FF 2017 7133 7145).
+[^12]: Introduit par le ch. I de la LF du 16 mars 2018, en vigueur depuis le 1er août 2018 (RO 2018 2753; FF 2017 7133 7145).
+[^13]: RS 232.14
+[^14]: Nouvelle teneur selon le ch. I de la LF du 16 mars 2018, en vigueur depuis le 1er août 2018 (RO 2018 2753; FF 2017 7133 7145).
+[^15]: Nouvelle teneur selon le ch. I de la LF du 16 mars 2018, en vigueur depuis le 1er août 2018 (RO 2018 2753; FF 2017 7133 7145).
+[^16]: RS 172.220.1
+[^17]: RS 272
+[^18]: RS 232.14
+[^19]: RS 935.62
+[^20]: Nouvelle teneur selon le ch. I de la LF du 16 mars 2018, en vigueur depuis le 1er août 2018 (RO 2018 2753; FF 2017 7133 7145).
+[^21]: RS 232.14
+[^22]: RS 272
+[^23]: RO 2010 6413
+[^24]: ACF du 16 déc. 2009
+[^25]: O du 11 mai 2011 (RO 2011 2241)
+[^26]: Les mod. peuvent être consultées au RO 2010 513.
