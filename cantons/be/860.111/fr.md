@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "860.111"
 title: "Verordnung über die öffentliche Sozialhilfe"
 lang: "fr"
-version: "2018-07-01"
-source: "https://www.lexfind.ch/tolv/102371/fr"
+version: "2018-08-01"
+source: "https://www.lexfind.ch/tolv/102381/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19815"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Ordonnance
 sur l'aide sociale (OASoc)
-du 24.10.2001 (état au 01.07.2018)
+du 24.10.2001 (état au 01.08.2018)
 
 Le Conseil-exécutif du canton de Berne,
 vu l’article 13, lettre d, l’article 18, alinéa 2, l’article 20, alinéa 3, l’article 31, alinéa 1, l’article 47, alinéa 3, l’article 48, alinéa 3, l’article 74, alinéa 3, l’article
@@ -444,7 +444,7 @@ jusqu’à la fin de l’année civile à laquelle ils peuvent au plus tôt chan
 caisse-maladie pour l’assurance obligatoire des soins, une somme qui,
 ajoutée à la réduction ordinaire de leurs primes, correspond à la couverture intégrale de leurs primes d’assurance obligatoire des soins;
 b * à l’échéance de ce délai une somme qui, ajoutée à la réduction ordinaire
-de leurs primes, correspond à la couverture intégrale des primes des dix
+de leurs primes, correspond à la couverture intégrale des primes des cinq
 caisses-maladie les moins onéreuses de l’assurance obligatoire des soins
 pour la franchise la plus basse en fonction de leur âge et de la région de
 primes.
@@ -1253,10 +1253,9 @@ compétence cantonale en matière d'aide sociale au sens de l’article 46b, ali
 3 LASoc, à l'exception des éventuels remboursements de tiers. *
 4
 
-Le canton porte à la compensation des charges la différence entre les paiements en bonus et les paiements en malus définis à l’article 80d, alinéa 3 et 4
-LASoc. *
-
 1)
+
+…*
 
 RSB 860.1
 
@@ -1568,65 +1567,25 @@ découlant de la législation spéciale les remboursements au sens de la législ
 de la législation sur l’aide au recouvrement et les avances de contributions
 d’entretien. *
 
-4.2.6 Efficience des services sociaux *
-Art. 41b * Calcul *
-1
-Les facteurs structurels suivants sont déterminants pour calculer le bonus ou
-le malus respectivement octroyé ou infligé aux services sociaux:
-a
-b
-c*
-d*
+4.2.6 … *
+Art. 41b *
 
-la proportion des personnes étrangères au sein de la population résidante,
-la proportion des bénéficiaires de prestations complémentaires au sein de
-la population résidante,
-la proportion des réfugiés et des personnes admises à titre provisoire au
-sein de la population résidante,
-la proportion de logements vacants par rapport au nombre total de logements (taux de logements vacants).
+…*
 
-860.111
-2
+Art. 41c *
 
-30
-
-Le calcul des facteurs structurels repose sur les bases suivantes:
-
-a
-
-les données sur la population résidante permanente de l’Office fédéral de
-la statistique pour le nombre de personnes étrangères,
-b
-les données de la Caisse de compensation du canton de Berne pour le
-nombre de bénéficiaires de prestations complémentaires,
-c * les données de l’Office fédéral des migrations pour le nombre de réfugiés
-et de personnes admises à titre provisoire,
-d * les données de l’Office fédéral de la statistique pour le taux de logements
-vacants.
-3
-La population résidante déterminante pour le calcul est définie conformément
-à l’article 7 LPFC.
-4
-
-Le bonus et le malus sont calculés selon la formule indiquée en annexe 6.
-
-5
-
-Les répercussions du système de bonus-malus sont évaluées à intervalles réguliers et ce dernier est adapté si nécessaire. La formule de calcul est actualisée périodiquement.
-6
-
-Le bonus et le malus sont respectivement crédités ou débités aux communes
-affiliées à un service social régional au prorata de leur population.
-Art. 41c * Renonciation *
-1
-L’OAS renonce à infliger un malus si l’organisme responsable du service social peut prouver que la sanction est objectivement infondée, car le résultat obtenu est imputable à des facteurs sur lesquels la commune ne peut pas influer
-et qui ne sont pas pris en considération dans la formule indiquée à l’annexe 2.
+…*
 
 4.3 Procédure
 Art. 42
 Décompte avec l'Office des affaires sociales *
 1
 Chaque commune procède à un décompte de compensation des charges séparé avec l'OAS. *
+
+860.111
+
+30
+
 2
 
 Les communes ayant un service social conjoint peuvent charger la commune
@@ -1637,11 +1596,6 @@ de la législation spéciale pour toutes les communes affiliées. Si la commune
 siège ou l’organisme responsable du service social est déclaré seul compétent
 pour procéder au décompte de dépenses déterminées, les dépenses concernées sont exclusivement décomptées par la commune siège ou l’organisme
 responsable. *
-
-31
-
-860.111
-
 3
 
 Les communes offrant conjointement des prestations institutionnelles à
@@ -1674,6 +1628,11 @@ L'OAS peut exiger que les communes lui soumettent le budget de leurs dépenses d
 2a
 
 Il peut exiger qu'elles lui soumettent les qualifications et les dépenses effectives de traitement du personnel des services sociaux. *
+
+31
+
+860.111
+
 2b
 
 Il peut exiger qu'elles lui remettent la liste des cas traités de consultation préventive, d'avance de contribution d'entretien et de recouvrement. *
@@ -1683,11 +1642,6 @@ Il met gratuitement à la disposition des communes les questionnaires nécessair
 4
 
 Les dépenses d'aide sociale engagées par les communes qui ne communiquent pas leurs données statistiques en dépit de rappels peuvent être exclues de la compensation des charges.
-
-860.111
-
-32
-
 5
 
 Si la commune a délégué les tâches relevant de l'aide au recouvrement et de
@@ -1723,6 +1677,11 @@ Le décompte des dépenses des communes admises à la compensation des
 charges en 2002 pour les frais de traitement et de perfectionnement du personnel spécialisé employé par les services sociaux en 2001 est établi sur la base
 des forfaits au sens de l'article 34 et des postes de personnel spécialisé fixés
 par l'OAS pour 2001.
+
+860.111
+
+32
+
 2
 
 Les dépenses des communes pour les frais de traitement du personnel spécialisé dans l'animation de jeunesse qui étaient portées à la compensation des
@@ -1730,14 +1689,6 @@ charges en vertu de l'ordonnance du 27 octobre 1999 sur l'admission des frais
 de traitement à la répartition des charges 1) continuent d'y être admises dans la
 même proportion pour un besoin équivalent jusqu'à la mise sur pied des prestations de l'aide sociale institutionnelle relevant de l'animation de jeunesse
 conformément aux dispositions de la LASoc.
-1)
-
-Abrogée par O du 24.10.2001 sur l'aide sociale (OASoc); RSB 860.111
-
-33
-
-860.111
-
 Art. 47
 
 Financement des hautes écoles spécialisées dans les domaines
@@ -1776,18 +1727,19 @@ Art. 50
 Entrée en vigueur
 1
 La présente ordonnance entre en vigueur le 1er janvier 2002.
-2
-
-L'article 47 est applicable jusqu'à l'entrée en vigueur de la modification de l'article 59 de la loi du 6 novembre 1996 sur les hautes écoles spécialisées
-(LCHES)1).
 
 1)
 
-Abrogée par L du 19.6.2003 sur la Haute école spécialisée bernoise (LHESB); RSB 435.411
+Abrogée par O du 24.10.2001 sur l'aide sociale (OASoc); RSB 860.111
+
+33
 
 860.111
 
-34
+2
+
+L'article 47 est applicable jusqu'à l'entrée en vigueur de la modification de l'article 59 de la loi du 6 novembre 1996 sur les hautes écoles spécialisées
+(LCHES)2).
 
 T1 Dispositions transitoires de la modification du 21.09.2005 *
 Art. T1-1 *
@@ -1817,6 +1769,8 @@ a
 b
 c
 
+2)
+
 au 31 décembre 2008 au plus tard pour les personnes entrées en Suisse
 jusqu'au 31 décembre 1997,
 au 31 décembre 2009 au plus tard pour les personnes entrées en Suisse
@@ -1824,15 +1778,17 @@ jusqu'au 31 décembre 2000,
 au 31 décembre 2010 au plus tard pour les personnes entrées en Suisse
 jusqu'au 31 décembre 2003.
 
+Abrogée par L du 19.6.2003 sur la Haute école spécialisée bernoise (LHESB); RSB 435.411
+
+860.111
+
+34
+
 T3 Disposition transitoire de la modification du 02.11.2011 *
 Art. T3-1 *
 1
 En 2012, l'OAS verse aux communes disposant de leur propre service d'inspection sociale un forfait de 128'200 francs pour les frais de traitement par
 poste imputable.
-
-35
-
-860.111
 
 T4 Disposition transitoire de la modification du 23.10.2013 *
 Art. T4-1 *
@@ -1863,9 +1819,9 @@ Au nom du Conseil-exécutif,
 le président: Luginbühl
 le chancelier: Nuspliger
 
-860.111
+35
 
-36
+860.111
 
 Tableau des modifications par date de décision
 Décision
@@ -2004,8 +1960,8 @@ Art. 21
 
 première version
 modifié
-modifié
 titre modifié
+modifié
 introduit
 modifié
 modifié
@@ -2086,7 +2042,7 @@ titre modifié
 05-110
 05-110
 
-37
+860.111
 Décision
 21.09.2005
 21.09.2005
@@ -2133,7 +2089,7 @@ Décision
 27.10.2010
 27.10.2010
 
-860.111
+36
 Entrée en vigueur
 01.01.2006
 01.01.2006
@@ -2321,7 +2277,7 @@ titre modifié
 10-100
 10-100
 
-860.111
+37
 Décision
 27.10.2010
 27.10.2010
@@ -2368,7 +2324,7 @@ Décision
 02.11.2011
 02.11.2011
 
-38
+860.111
 Entrée en vigueur
 01.01.2011
 01.01.2011
@@ -2486,8 +2442,8 @@ introduit
 titre modifié
 modifié
 modifié
-modifié
 titre modifié
+modifié
 titre modifié
 modifié
 introduit
@@ -2556,7 +2512,7 @@ introduit
 11-132
 11-132
 
-39
+860.111
 Décision
 02.11.2011
 02.11.2011
@@ -2603,7 +2559,7 @@ Décision
 19.09.2012
 19.09.2012
 
-860.111
+38
 Entrée en vigueur
 01.01.2012
 01.01.2012
@@ -2725,8 +2681,8 @@ modifié
 titre modifié
 modifié
 introduit
-titre modifié
 modifié
+titre modifié
 modifié
 modifié
 abrogé
@@ -2791,7 +2747,7 @@ modifié
 12-78
 12-78
 
-860.111
+39
 Décision
 19.09.2012
 19.09.2012
@@ -2838,7 +2794,7 @@ Décision
 23.10.2013
 23.10.2013
 
-40
+860.111
 Entrée en vigueur
 01.01.2013
 01.01.2013
@@ -3026,7 +2982,7 @@ modifié
 13-92
 13-92
 
-41
+860.111
 Décision
 23.10.2013
 23.10.2013
@@ -3073,7 +3029,7 @@ Décision
 04.12.2013
 04.12.2013
 
-860.111
+40
 Entrée en vigueur
 01.01.2014
 01.01.2014
@@ -3261,7 +3217,7 @@ modifié
 14-10
 14-10
 
-860.111
+41
 Décision
 04.12.2013
 04.12.2013
@@ -3308,7 +3264,7 @@ Décision
 16.09.2015
 16.09.2015
 
-42
+860.111
 Entrée en vigueur
 01.01.2015
 01.01.2015
@@ -3496,7 +3452,7 @@ modifié
 15-79
 15-79
 
-43
+860.111
 Décision
 16.09.2015
 16.09.2015
@@ -3543,7 +3499,7 @@ Décision
 19.10.2016
 19.10.2016
 
-860.111
+42
 Entrée en vigueur
 01.01.2016
 01.01.2016
@@ -3731,7 +3687,7 @@ modifié
 16-063
 16-063
 
-860.111
+43
 Décision
 19.10.2016
 19.10.2016
@@ -3778,7 +3734,7 @@ Décision
 19.10.2016
 19.10.2016
 
-44
+860.111
 Entrée en vigueur
 01.01.2017
 01.01.2017
@@ -3966,7 +3922,7 @@ titre modifié
 16-063
 16-063
 
-45
+860.111
 Décision
 19.10.2016
 19.10.2016
@@ -4013,7 +3969,7 @@ Décision
 23.05.2018
 23.05.2018
 
-860.111
+44
 Entrée en vigueur
 01.01.2017
 01.01.2017
@@ -4200,6 +4156,56 @@ introduit
 18-016
 18-043
 18-043
+
+45
+Décision
+20.06.2018
+20.06.2018
+20.06.2018
+20.06.2018
+20.06.2018
+20.06.2018
+20.06.2018
+
+860.111
+Entrée en vigueur
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+
+Elément
+
+Modification
+
+Référence ROB
+
+Art. 8h al. 1
+Art. 8h al. 1, b
+Art. 32 al. 4
+Titre 4.2.6
+Art. 41b
+Art. 41c
+Annexe 6
+
+modifié
+modifié
+abrogé
+abrogé
+abrogé
+abrogé
+abrogé
+
+18-050
+18-050
+18-050
+18-050
+18-050
+18-050
+18-050
 
 860.111
 
@@ -4710,11 +4716,11 @@ Art. 8g
 Art. 8h
 Art. 8h
 Art. 8h al. 1
+Art. 8h al. 1
 Art. 8h al. 1, a
 Art. 8h al. 1, a
 Art. 8h al. 1, b
 Art. 8h al. 1, b
-Art. 8h al. 2
 
 17.01.2007
 27.10.2010
@@ -4755,11 +4761,11 @@ Art. 8h al. 2
 17.10.2007
 04.12.2013
 02.11.2011
+20.06.2018
 02.11.2011
 04.12.2013
 02.11.2011
 04.12.2013
-02.11.2011
 
 Entrée en vigueur
 01.04.2007
@@ -4801,11 +4807,11 @@ Entrée en vigueur
 01.01.2008
 01.01.2014
 01.01.2012
+01.08.2018
 01.01.2012
 01.01.2014
 01.01.2012
 01.01.2014
-01.01.2012
 
 Modification
 
@@ -4850,11 +4856,11 @@ introduit
 introduit
 titre modifié
 modifié
-introduit
 modifié
 introduit
 modifié
 introduit
+modifié
 
 07-26
 10-100
@@ -4895,11 +4901,11 @@ introduit
 07-106
 14-10
 11-132
+18-050
 11-132
 14-10
 11-132
 14-10
-11-132
 
 49
 
@@ -4909,6 +4915,8 @@ Elément
 
 Décision
 
+Art. 8h al. 1, b
+Art. 8h al. 2
 Art. 8h al. 3
 Art. 8i
 Art. 8k
@@ -4951,9 +4959,9 @@ Art. 25a al. 1, c
 Art. 25a al. 1, c
 Art. 25a al. 1, c
 Art. 25a al. 1, c
-Art. 25a al. 1, c
-Art. 25a al. 1, d
 
+20.06.2018
+02.11.2011
 02.11.2011
 23.10.2013
 23.10.2013
@@ -4996,10 +5004,10 @@ Art. 25a al. 1, d
 17.09.2014
 16.09.2015
 19.10.2016
-13.12.2017
-29.05.2013
 
 Entrée en vigueur
+01.08.2018
+01.01.2012
 01.01.2012
 01.01.2014
 01.01.2014
@@ -5042,36 +5050,36 @@ Entrée en vigueur
 01.01.2015
 01.01.2016
 01.01.2017
-01.01.2018
-01.01.2013
 
 Modification
 
 Référence ROB
 
+modifié
 introduit
 introduit
 introduit
 introduit
 introduit
 introduit
+introduit
+modifié
+titre modifié
+modifié
+modifié
+modifié
+introduit
+titre modifié
+introduit
+introduit
+introduit
+titre modifié
 modifié
 modifié
 titre modifié
 modifié
 modifié
 introduit
-titre modifié
-introduit
-introduit
-introduit
-titre modifié
-modifié
-modifié
-titre modifié
-modifié
-modifié
-introduit
 modifié
 modifié
 titre modifié
@@ -5086,14 +5094,14 @@ introduit
 introduit
 modifié
 introduit
-modifié
-modifié
 modifié
 modifié
 modifié
 modifié
 modifié
 
+18-050
+11-132
 11-132
 13-92
 13-92
@@ -5136,8 +5144,6 @@ modifié
 14-85
 15-79
 16-065
-17-068
-13-44
 
 860.111
 
@@ -5147,11 +5153,13 @@ Elément
 
 Décision
 
+Art. 25a al. 1, c
 Art. 25a al. 1, d
 Art. 25a al. 1, d
 Art. 25a al. 1, d
 Art. 25a al. 1, d
 Art. 25a al. 1, d
+Art. 25a al. 1, d
 Art. 25a al. 1, e
 Art. 25a al. 1, e
 Art. 25a al. 1, e
@@ -5188,14 +5196,8 @@ Art. 25a al. 1, k
 Art. 25a al. 1, k
 Art. 25a al. 1, k
 Art. 25a al. 1, k
-Art. 25a al. 1, l
-Art. 25a al. 1, l
 Art. 25a al. 1, l
 
-04.12.2013
-17.09.2014
-16.09.2015
-19.10.2016
 13.12.2017
 29.05.2013
 04.12.2013
@@ -5236,12 +5238,12 @@ Art. 25a al. 1, l
 29.05.2013
 04.12.2013
 17.09.2014
+16.09.2015
+19.10.2016
+13.12.2017
+29.05.2013
 
 Entrée en vigueur
-01.01.2014
-01.01.2015
-01.01.2016
-01.01.2017
 01.01.2018
 01.01.2013
 01.01.2014
@@ -5282,6 +5284,10 @@ Entrée en vigueur
 01.01.2013
 01.01.2014
 01.01.2015
+01.01.2016
+01.01.2017
+01.01.2018
+01.01.2013
 
 Modification
 
@@ -5332,10 +5338,6 @@ modifié
 modifié
 modifié
 
-14-10
-14-85
-15-79
-16-065
 17-068
 13-44
 14-10
@@ -5376,6 +5378,10 @@ modifié
 13-44
 14-10
 14-85
+15-79
+16-065
+17-068
+13-44
 
 51
 
@@ -5385,6 +5391,8 @@ Elément
 
 Décision
 
+Art. 25a al. 1, l
+Art. 25a al. 1, l
 Art. 25a al. 1, l
 Art. 25a al. 1, l
 Art. 25a al. 1, l
@@ -5421,15 +5429,15 @@ Art. 31i
 Art. 31i al. 4
 Art. 32 al. 3
 Art. 32 al. 4
+Art. 32 al. 4
 Art. 32a
 Art. 32a al. 1
 Art. 32a al. 2
 Art. 32a al. 3
 Art. 32a al. 4
-Art. 32a al. 5
-Art. 32b
-Art. 32c
 
+04.12.2013
+17.09.2014
 16.09.2015
 19.10.2016
 13.12.2017
@@ -5466,16 +5474,16 @@ Art. 32c
 29.10.2014
 23.10.2013
 02.11.2011
+20.06.2018
 02.11.2011
 19.10.2016
 19.10.2016
 19.10.2016
 19.10.2016
-19.10.2016
-02.11.2011
-02.11.2011
 
 Entrée en vigueur
+01.01.2014
+01.01.2015
 01.01.2016
 01.01.2017
 01.01.2018
@@ -5512,14 +5520,12 @@ Entrée en vigueur
 01.01.2015
 01.01.2014
 01.01.2012
+01.08.2018
 01.01.2012
 01.01.2017
 01.01.2017
 01.01.2017
 01.01.2017
-01.01.2017
-01.01.2012
-01.01.2012
 
 Modification
 
@@ -5534,6 +5540,8 @@ modifié
 modifié
 modifié
 modifié
+modifié
+modifié
 introduit
 introduit
 introduit
@@ -5561,15 +5569,15 @@ introduit
 modifié
 modifié
 introduit
+abrogé
 introduit
 modifié
 abrogé
 abrogé
 modifié
-abrogé
-introduit
-introduit
 
+14-10
+14-85
 15-79
 16-065
 17-068
@@ -5606,14 +5614,12 @@ introduit
 14-107
 13-92
 11-132
+18-050
 11-132
 16-063
 16-063
 16-063
 16-063
-16-063
-11-132
-11-132
 
 860.111
 
@@ -5623,6 +5629,9 @@ Elément
 
 Décision
 
+Art. 32a al. 5
+Art. 32b
+Art. 32c
 Titre 4.2.1
 Art. 33
 Art. 33 al. 2, a
@@ -5664,10 +5673,10 @@ Art. 34 al. 2, a
 Art. 34 al. 2, b
 Art. 34 al. 2, b
 Art. 34 al. 2, b
-Art. 34 al. 2, b
-Art. 34 al. 3
-Art. 34 al. 3
 
+19.10.2016
+02.11.2011
+02.11.2011
 19.10.2016
 19.10.2016
 20.10.2004
@@ -5709,11 +5718,11 @@ Art. 34 al. 3
 02.04.2013
 06.03.2014
 04.05.2015
-25.01.2016
-21.09.2005
-02.11.2011
 
 Entrée en vigueur
+01.01.2017
+01.01.2012
+01.01.2012
 01.01.2017
 01.01.2017
 01.01.2005
@@ -5755,14 +5764,14 @@ Entrée en vigueur
 01.01.2013
 01.01.2014
 01.01.2015
-01.01.2016
-01.01.2006
-01.01.2013
 
 Modification
 
 Référence ROB
 
+abrogé
+introduit
+introduit
 introduit
 titre modifié
 modifié
@@ -5802,12 +5811,12 @@ modifié
 modifié
 modifié
 introduit
-modifié
-modifié
-modifié
 modifié
 modifié
 
+16-063
+11-132
+11-132
 16-063
 16-063
 04-82
@@ -5849,9 +5858,6 @@ modifié
 13-35
 14-34
 15-40
-16-009
-05-110
-11-132
 
 53
 
@@ -5861,6 +5867,9 @@ Elément
 
 Décision
 
+Art. 34 al. 2, b
+Art. 34 al. 3
+Art. 34 al. 3
 Art. 34 al. 3
 Art. 34 al. 3
 Art. 34 al. 3
@@ -5902,10 +5911,10 @@ Art. 36b
 Art. 37
 Art. 37
 Art. 37
-Art. 38
-Art. 38 al. 1
-Art. 38 al. 1
 
+25.01.2016
+21.09.2005
+02.11.2011
 02.04.2013
 04.12.2013
 06.03.2014
@@ -5947,11 +5956,11 @@ Art. 38 al. 1
 02.11.2011
 02.11.2011
 19.10.2016
-19.10.2016
-20.10.2004
-02.11.2011
 
 Entrée en vigueur
+01.01.2016
+01.01.2006
+01.01.2013
 01.01.2013
 01.01.2015
 01.01.2014
@@ -5993,9 +6002,6 @@ Entrée en vigueur
 01.01.2013
 01.01.2013
 01.01.2017
-01.01.2017
-01.01.2005
-01.01.2013
 
 Modification
 
@@ -6009,6 +6015,9 @@ modifié
 modifié
 modifié
 modifié
+modifié
+modifié
+modifié
 introduit
 abrogé
 modifié
@@ -6042,10 +6051,10 @@ introduit
 modifié
 titre modifié
 abrogé
-abrogé
-modifié
-modifié
 
+16-009
+05-110
+11-132
 13-35
 14-10
 14-34
@@ -6087,9 +6096,6 @@ modifié
 11-132
 11-132
 16-063
-16-063
-04-82
-11-132
 
 860.111
 
@@ -6099,6 +6105,9 @@ Elément
 
 Décision
 
+Art. 38
+Art. 38 al. 1
+Art. 38 al. 1
 Art. 38 al. 1
 Art. 38 al. 1
 Art. 38 al. 2
@@ -6140,10 +6149,10 @@ Art. 41a
 Art. 41a al. 1
 Art. 41a al. 1
 Titre 4.2.6
-Art. 41b
-Art. 41b
-Art. 41b
 
+19.10.2016
+20.10.2004
+02.11.2011
 19.09.2012
 04.12.2013
 20.10.2004
@@ -6185,11 +6194,11 @@ Art. 41b
 19.09.2012
 23.10.2013
 19.10.2016
-02.11.2011
-30.10.2013
-19.10.2016
 
 Entrée en vigueur
+01.01.2017
+01.01.2005
+01.01.2013
 01.01.2013
 01.01.2014
 01.01.2005
@@ -6231,14 +6240,14 @@ Entrée en vigueur
 01.01.2013
 01.01.2014
 01.01.2017
-01.01.2012
-01.01.2014
-01.01.2017
 
 Modification
 
 Référence ROB
 
+abrogé
+modifié
+modifié
 modifié
 modifié
 modifié
@@ -6280,10 +6289,10 @@ titre modifié
 modifié
 modifié
 introduit
-introduit
-titre modifié
-titre modifié
 
+16-063
+04-82
+11-132
 12-78
 14-10
 04-82
@@ -6325,9 +6334,6 @@ titre modifié
 12-78
 13-92
 16-063
-11-132
-13-92
-16-063
 
 55
 
@@ -6337,10 +6343,16 @@ Elément
 
 Décision
 
+Titre 4.2.6
+Art. 41b
+Art. 41b
+Art. 41b
+Art. 41b
 Art. 41b al. 1, c
 Art. 41b al. 1, d
 Art. 41b al. 2, c
 Art. 41b al. 2, d
+Art. 41c
 Art. 41c
 Art. 41c
 Art. 42
@@ -6375,19 +6387,19 @@ Annexe 2
 Annexe 2
 Annexe 2
 Annexe 3
-Annexe 3
-Annexe 4
-Annexe 4
-Annexe 5
-Annexe 5
-Annexe 6
 
+20.06.2018
+02.11.2011
+30.10.2013
+19.10.2016
+20.06.2018
 23.10.2013
 23.10.2013
 23.10.2013
 23.10.2013
 23.10.2013
 19.10.2016
+20.06.2018
 20.10.2004
 20.10.2004
 20.10.2004
@@ -6420,20 +6432,20 @@ Annexe 6
 16.09.2015
 09.11.2016
 23.10.2013
-09.11.2016
-23.10.2013
-09.11.2016
-23.10.2013
-09.11.2016
-23.10.2013
 
 Entrée en vigueur
+01.08.2018
+01.01.2012
+01.01.2014
+01.01.2017
+01.08.2018
 01.01.2014
 01.01.2014
 01.01.2014
 01.01.2014
 01.01.2014
 01.01.2017
+01.08.2018
 01.01.2005
 01.01.2005
 01.01.2005
@@ -6466,23 +6478,23 @@ Entrée en vigueur
 01.12.2015
 01.01.2017
 01.01.2014
-01.01.2017
-01.01.2014
-01.01.2017
-01.01.2014
-01.01.2017
-01.01.2014
 
 Modification
 
 Référence ROB
 
+abrogé
+introduit
+titre modifié
+titre modifié
+abrogé
 modifié
 introduit
 modifié
 introduit
 introduit
 titre modifié
+abrogé
 titre modifié
 modifié
 modifié
@@ -6515,19 +6527,19 @@ Contenu modifié
 Contenu modifié
 Contenu modifié
 introduit
-Contenu modifié
-introduit
-Contenu modifié
-introduit
-Contenu modifié
-Contenu modifié
 
+18-050
+11-132
+13-92
+16-063
+18-050
 13-92
 13-92
 13-92
 13-92
 13-92
 16-063
+18-050
 04-82
 04-82
 04-82
@@ -6560,16 +6572,59 @@ Contenu modifié
 15-69
 16-077
 13-91
+
+860.111
+
+56
+
+Elément
+
+Décision
+
+Annexe 3
+Annexe 4
+Annexe 4
+Annexe 5
+Annexe 5
+Annexe 6
+Annexe 6
+
+09.11.2016
+23.10.2013
+09.11.2016
+23.10.2013
+09.11.2016
+23.10.2013
+20.06.2018
+
+Entrée en vigueur
+01.01.2017
+01.01.2014
+01.01.2017
+01.01.2014
+01.01.2017
+01.01.2014
+01.08.2018
+
+Modification
+
+Référence ROB
+
+Contenu modifié
+introduit
+Contenu modifié
+introduit
+Contenu modifié
+Contenu modifié
+abrogé
+
 16-077
 13-92
 16-077
 13-91
 16-077
 13-92
-
-860.111
-
-56
+18-050
 
 1
 
@@ -6738,66 +6793,3 @@ en CHF
 300.00
 0.00
 450.00
-
-1
-
-860.111-A6
-
-Annexe 6 à l'article 41b, alinéa 4
-(au 01.01.2014)
-
-Calcul du bonus et du malus
-Est = 1048 * (Pét) + 6485 * (PPC) + 11243 * (Prp) + 3851 * (Tlv) – 146,
-mais au minimum 180 francs si le calcul effectué pour un service social sur la
-base de cette formule aboutit à un malus.
-Est
-
-Estimation en francs des coûts par habitant dans la région du service
-social considéré (à l'exception des frais de placement et des coûts engendrés par des mesures ambulatoires préventives)
-Pét Proportion des personnes étrangères dans la région du service social
-considéré
-PPC Proportion des bénéficiaires de prestations complémentaires (PC) dans
-la région du service social considéré
-Prp Proportion des réfugiés et des personnes admises à titre provisoire dans
-la région du service social considéré
-Tlv
-Taux de logements vacants dans la région du service social considéré
-
-Si (Eff en moyenne sur trois ans) < (Est en moyenne sur trois ans) * 0,7, le service social se voit octroyer un bonus.
-Si (Eff en moyenne sur trois ans) > (Est en moyenne sur trois ans) * 1,3, le service social se voit infliger un malus.
-
-2
-
-860.111-A6
-
-Calcul et échelonnement des coûts effectifs par habitant (Eff):
-Eff (coûts effectifs par habitant échelonnés dans
-la région du service social, à l'exception des frais
-de placement et des coûts engendrés par des
-mesures ambulatoires préventives pour le service
-social)
-Effnéch (coûts effectifs par habitant non échelonnés dans la région du service social considéré, à
-l'exception des frais de placement et des coûts
-engendrés par des mesures ambulatoires préventives pour le service social)
-Frais de placement supérieurs à la moyenne pour
-le service social considéré, selon le décompte de
-l'aide matérielle par catégorie
-
-Plafond du service social
-
-(Total canton de Berne de tous les Effnéch pour l'année de
-base 2012) / (total canton de Berne de tous les Effnéch pour
-l'année considérée) * Effnéch
-
-((Coûts nets pour les services sociaux considérés selon le
-décompte de l'aide sociale) – (frais de placement supérieurs
-à la moyenne pour le service social considéré selon le
-décompte de l'aide matérielle par catégorie)) / (nombre
-d'habitants dans la région du service social considéré)
-(Coûts par dossier des services sociaux considérés, y
-compris frais de placement et coûts engendrés par des
-mesures ambulatoires préventives dont le montant dépasse
-le plafond fixé pour les services sociaux) – (plafond fixé pour
-les services sociaux)
-Coûts nets moyens de tous les dossiers des services sociaux considérés sans les frais de placement et les coûts
-engendrés par des mesures ambulatoires préventives
