@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "411.101"
 title: "Verordnung des Erziehungsrates betreffend die Schulordnung der Primar- und Orientierungsschulen des Kantons Schaffhausen"
 lang: "de"
-version: "2017-08-01"
-source: "https://www.lexfind.ch/tolv/72053/de"
+version: "2018-08-01"
+source: "https://www.lexfind.ch/tolv/72054/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14261"
 format: "pdf"
 ---
@@ -42,7 +42,7 @@ aus unerlaubter Handlung (Art. 41 ff. OR).
 Amtsblatt 1988, S. 291; Rechtsbuch 1964, Nr. 72.
 Schaffhauser Rechtsbuch 1997
 
-1/2018
+1/2019
 
 1
 
@@ -94,8 +94,8 @@ e) Aussprache mit den Erziehungsberechtigten;
 f) Schriftlicher Verweis zuhanden der Erziehungsberechtigten;
 g) Mitteilung und Antrag an die Schulbehörde bzw. Schulleitung; 18)
 h) 3)
-2 Der Schulbehörde stehen vor allem folgende Massnahmen zur
-Verfügung:
+2 Der Schulbehörde bzw. Schulleitung stehen vor allem folgende
+Massnahmen zur Verfügung: 19)
 a) Aussprache zwischen einer Vertretung der Schulbehörde bzw.
 Schulleitung, den Erziehungsberechtigten, dem Lehrer und gegebenenfalls dem Schüler; 18)
 b) Mündlicher oder schriftlicher Verweis zuhanden der Erziehungsberechtigten;
@@ -147,7 +147,7 @@ Lehrer oder beim Schulvorsteher vorzubringen. Die Klasse hat Anspruch auf eine b
 
 Schaffhauser Rechtsbuch 1997
 
-1/2018
+1/2019
 
 3
 
@@ -259,7 +259,7 @@ nach Abklärung und auf Antrag des Turninspektorates.
 
 Schaffhauser Rechtsbuch 1997
 
-1/2018
+1/2019
 
 5
 
@@ -350,9 +350,10 @@ Fussnoten:
 15) Eingefügt durch ERB vom 25. Juni 2014, in Kraft getreten am 1. August 2014 (Amtsblatt 2014, S. 966).
 17) Fassung gemäss ERB vom 24. Juni 2015, in Kraft getreten am 1. August 2015 (Amtsblatt 2015, S. 905).
 18) Fassung gemäss ERB vom 24. Mai 2017, in Kraft getreten am 1. August 2017 (Amtsblatt 2017, S. 1003).
+19) Fassung gemäss ERB vom 27. Juni 2018, in Kraft getreten am 1. August 2018 (Amtsblatt 2018, S. 1152).
 
 Schaffhauser Rechtsbuch 1997
 
-1/2018
+1/2019
 
 7
