@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "433.121.1"
 title: "Mittelschuldirektionsverordnung"
 lang: "de"
-version: "2017-08-01"
-source: "https://www.lexfind.ch/tolv/131847/de"
+version: "2018-08-01"
+source: "https://www.lexfind.ch/tolv/131852/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23441"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 433.121.1
 
 Mittelschuldirektionsverordnung (MiSDV)
-vom 16.06.2017 (Stand 01.08.2017)
+vom 16.06.2017 (Stand 01.08.2018)
 
 Die Erziehungsdirektion des Kantons Bern,
 gestützt auf Artikel 88 Absatz 1 der Mittelschulverordnung vom 7. November
@@ -618,10 +618,10 @@ Art. 29
 1
 Die Beurteilung und die Schullaufbahnentscheide im zweiten und dritten
 Schuljahr der Sekundarstufe I einer öffentlichen Schule des Kantons Bern sind
-in der Direktionsverordnung vom 14. Mai 2013 über die Beurteilung und
+in der Direktionsverordnung vom 6. März 2018 über die Beurteilung und
 Schullaufbahnentscheide in der Volksschule (DVBS) 1) geregelt und definieren
 für die «sections préparant aux écoles de maturité (section p)» die Aufnahme in
-den gymnasialen Bildungsgang auf den Beginn des dritten Jahrs der Sekundarstufe I.
+den gymnasialen Bildungsgang auf den Beginn des dritten Jahrs der Sekundarstufe I. *
 
 2.1.4 Übertritte aus dem dritten Jahr der Sekundarstufe I von
 öffentlichen Schulen des Kantons Bern in das zweite Jahr des
@@ -1878,7 +1878,8 @@ Die Aufnahme in den Fachmaturitätsbildungsgang Pädagogik erfolgt im
 deutschsprachigen Kantonsteil unter der Voraussetzung, dass
 a
 
-ein Fachmittelschulausweis mit beiden Berufsfeldern Gesundheit und Soziale Arbeit vorliegt,
+ein Fachmittelschulausweis mit beiden Berufsfeldern Gesundheit und
+Soziale Arbeit vorliegt,
 b
 die Summe der Fachmittelschulausweisnoten für die Fächer erste Landessprache, zweite Landessprache, Mathematik und den Lernbereich Naturwissenschaften mindestens 16 Notenpunkte beträgt, wobei keine Einzelnote unter 3,5 liegen darf, und
 c
@@ -2003,7 +2004,8 @@ Art. 105
 
 Bewertung der schriftlichen Fachmaturitätsarbeit für die Berufsfelder Gesundheit oder Soziale Arbeit
 1
-Die schriftliche Fachmaturitätsarbeit für die Berufsfelder Gesundheit oder Soziale Arbeit einreichen kann, wer ein mindestens als genügend bewertetes
+Die schriftliche Fachmaturitätsarbeit für die Berufsfelder Gesundheit oder
+Soziale Arbeit einreichen kann, wer ein mindestens als genügend bewertetes
 Praktikum im Berufsfeld absolviert hat.
 2
 
@@ -2022,7 +2024,10 @@ Arbeit erfolgt unmittelbar nach der Verfügung der Note für die schriftliche Fa
 Art. 107
 Zulassung
 1
-Die Kandidatin oder der Kandidat für eine Fachmaturität Gesundheit oder Soziale Arbeit wird zu den Fachmaturitätsprüfungen zugelassen, wenn das Praktikum und die schriftliche Fachmaturitätsarbeit mindestens als genügend bewertet wurden und die Prüfungsgebühr entrichtet wurde.
+Die Kandidatin oder der Kandidat für eine Fachmaturität Gesundheit oder
+Soziale Arbeit wird zu den Fachmaturitätsprüfungen zugelassen, wenn das
+Praktikum und die schriftliche Fachmaturitätsarbeit mindestens als genügend
+bewertet wurden und die Prüfungsgebühr entrichtet wurde.
 2
 
 Die Kandidatin oder der Kandidat wird im deutschsprachigen Kantonsteil zu
@@ -2055,7 +2060,9 @@ d
 42
 
 das pädagogische Vorpraktikum von vier Wochen für Kandidatinnen und
-Kandidaten mit Fachmittelschulausweis mit Berufsfeld Pädagogik und Soziale Arbeit bzw. sechs Wochen für Kandidatinnen und Kandidaten mit einem Fachmittelschulausweis mit einem anderen Berufsfeld absolviert
+Kandidaten mit Fachmittelschulausweis mit Berufsfeld Pädagogik und
+Soziale Arbeit bzw. sechs Wochen für Kandidatinnen und Kandidaten mit
+einem Fachmittelschulausweis mit einem anderen Berufsfeld absolviert
 wurde,
 die Gesamtnote für die Fachmaturitätsarbeit mindestens genügend ist und
 die Prüfungsgebühr entrichtet wurde.
@@ -2344,7 +2351,8 @@ Erstes Jahr des gymnasialen Bildungsgangs
 Die Absenzen und Dispensationen im ersten Jahr des gymnasialen Bildungsgangs richten sich nach der Volksschulgesetzgebung.
 2
 
-Wird das erste Jahr des gymnasialen Bildungsgangs an einer Volksschule angeboten, richten sich die Zuständigkeiten nach der Volksschulgesetzgebung.
+Wird das erste Jahr des gymnasialen Bildungsgangs an einer Volksschule
+angeboten, richten sich die Zuständigkeiten nach der Volksschulgesetzgebung.
 Art. 130
 Freie Halbtage
 1
@@ -3825,18 +3833,23 @@ Der Erziehungsdirektor: Pulver
 Änderungstabelle - nach Beschluss
 Beschluss
 16.06.2017
+06.03.2018
 
 Inkrafttreten
 01.08.2017
+01.08.2018
 
 Element
 Erlass
+Art. 29 Abs. 1
 
 Änderung
 Erstfassung
+geändert
 
 BAG-Fundstelle
 17-033
+18-033
 
 433.121.1
 
@@ -3845,15 +3858,20 @@ BAG-Fundstelle
 Änderungstabelle - nach Artikel
 Element
 Erlass
+Art. 29 Abs. 1
 
 Beschluss
 16.06.2017
+06.03.2018
 
 Inkrafttreten
 01.08.2017
+01.08.2018
 
 Änderung
 Erstfassung
+geändert
 
 BAG-Fundstelle
 17-033
+18-033
