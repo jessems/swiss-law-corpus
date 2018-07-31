@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.30.11"
 title: "Reglement über die Lebensmittelsicherheit"
 lang: "fr"
-version: "2016-07-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.30.11/versions/5512/show_as_json"
+version: "2018-08-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.30.11/versions/5673/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6555"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Règlement sur la sécurité alimentaire
 
 (RSAl)
 
-du 08.04.2014 (version entrée en vigueur le 01.07.2016)
+du 08.04.2014 (version entrée en vigueur le 01.08.2018)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -187,11 +187,11 @@ Arrête:
 
 ###### Art. 17 Gibier – Principes
 
-<sup>1</sup> La viande et les produits issus de la chasse (ci-après: le gibier) qui ne sont pas destinés à l'usage personnel sont soumis au contrôle des denrées alimentaires.
+<sup>1</sup> La viande et les produits issus de la chasse (ci-après: le gibier) qui ne sont pas destinés à l'usage domestique privé sont soumis au contrôle des denrées alimentaires.
 
-<sup>2</sup> Les personnes qui remettent du gibier à des tiers doivent procéder elles-mêmes à un contrôle initial. Ce contrôle est attesté par un chasseur ou une chasseuse dûment formé-e au sens de l'article 18 al. 1<sup>bis</sup>, par un ou une vétérinaire ou par un ou une garde-faune.
+<sup>2</sup> Les personnes qui remettent du gibier à des tiers doivent procéder elles-mêmes à un contrôle initial. Ce contrôle est attesté par un chasseur ou une chasseuse qualifié‑e au sens de l'article 18 al. 1<sup>bis</sup> et 1<sup>ter</sup>, par un ou une vétérinaire officiel‑le, par un ou une vétérinaire non officiel‑le formé‑e ou par un ou une garde-faune.
 
-<sup>3</sup> La personne qui procède au contrôle initial et qui constate des pathologies généralisées doit immédiatement en avertir soit le ou la garde-faune, soit le ou la vétérinaire de la liste officielle, qui décide si la carcasse peut être consommée ou non.
+<sup>3</sup> En cas de remise du gibier à des tiers, la personne qui procède au contrôle initial et qui constate des anomalies indiquant que la viande pourrait présenter un danger pour la santé humaine doit immédiatement en avertir le ou la vétérinaire officiel‑le ou le ou la vétérinaire non officiel‑le formé‑e, qui décide si la carcasse peut être consommée ou non.
 
 <sup>4</sup> La viande issue d'animaux non consommables ou trouvés morts est éliminée conformément à l'ordonnance fédérale concernant l'élimination des sous-produits animaux.
 
@@ -206,9 +206,11 @@ Arrête:
 - c) altérations pathologiques du gibier résultant de maladies, autres facteurs susceptibles d'affecter la santé humaine après consommation de la viande et déroulement du contrôle;
 - d) règles d'hygiène et techniques adéquates pour la manipulation, l'éviscération, l'entreposage et le transport du gibier après sa mise à mort.
 
+<sup>1<sup>ter</sup></sup> Les chasseurs ou chasseuses ayant terminé leur formation de chasse avant le 31 juillet 2018 sont reconnus comme personnes qualifiées.
+
 <sup>2</sup> Les vétérinaires officiels et non officiels au sens de l'OEpiz suivent également la formation dispensée par le Service.
 
-<sup>3</sup> Le contenu des formations en matière de contrôle du gibier doit être préalablement validé par le ou la vétérinaire cantonal-e, qui délivre des attestations de formation.
+<sup>3</sup> Le contenu des formations en matière de contrôle du gibier doit être préalablement validé par le ou la vétérinaire cantonal-e, qui peut également vérifier l'organisation et la qualité des cours proposés.
 
 <sup>4</sup> La vérification des formations dispensées aux chasseurs et chasseuses et du déroulement des contrôles initiaux incombent en premier lieu au Service.
 
@@ -262,6 +264,11 @@ Arrête:
 | 19.08.2014 | Art. 20 | modifié | 01.09.2014 | 2014_064 |
 | 06.06.2016 | Art. 17 | modifié | 01.07.2016 | 2016_085 |
 | 06.06.2016 | Art. 18 | modifié | 01.07.2016 | 2016_085 |
+| 26.06.2018 | Art. 17 al. 1 | modifié | 01.08.2018 | 2018_049 |
+| 26.06.2018 | Art. 17 al. 2 | modifié | 01.08.2018 | 2018_049 |
+| 26.06.2018 | Art. 17 al. 3 | modifié | 01.08.2018 | 2018_049 |
+| 26.06.2018 | Art. 18 al. 1<sup>ter</sup> | introduit | 01.08.2018 | 2018_049 |
+| 26.06.2018 | Art. 18 al. 3 | modifié | 01.08.2018 | 2018_049 |
 
 # Tableau des modifications – Par article
 
@@ -269,5 +276,10 @@ Arrête:
 |---|---|---|---|---|
 | Acte | acte de base | 08.04.2014 | 01.05.2014 | 2014_038 |
 | Art. 17 | modifié | 06.06.2016 | 01.07.2016 | 2016_085 |
+| Art. 17 al. 1 | modifié | 26.06.2018 | 01.08.2018 | 2018_049 |
+| Art. 17 al. 2 | modifié | 26.06.2018 | 01.08.2018 | 2018_049 |
+| Art. 17 al. 3 | modifié | 26.06.2018 | 01.08.2018 | 2018_049 |
 | Art. 18 | modifié | 06.06.2016 | 01.07.2016 | 2016_085 |
+| Art. 18 al. 1<sup>ter</sup> | introduit | 26.06.2018 | 01.08.2018 | 2018_049 |
+| Art. 18 al. 3 | modifié | 26.06.2018 | 01.08.2018 | 2018_049 |
 | Art. 20 | modifié | 19.08.2014 | 01.09.2014 | 2014_064 |

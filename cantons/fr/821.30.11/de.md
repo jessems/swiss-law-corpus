@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.30.11"
 title: "Reglement über die Lebensmittelsicherheit"
 lang: "de"
-version: "2016-07-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.30.11/versions/5512/show_as_json"
+version: "2018-08-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.30.11/versions/5673/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6555"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Reglement über die Lebensmittelsicherheit
 
 (LMSR)
 
-vom 08.04.2014 (Fassung in Kraft getreten am 01.07.2016)
+vom 08.04.2014 (Fassung in Kraft getreten am 01.08.2018)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -187,11 +187,11 @@ beschliesst:
 
 ###### Art. 17 Wild – Grundsatz
 
-<sup>1</sup> Das Fleisch und die übrigen Produkte der Jagd (das Wild), die nicht zum persönlichen Gebrauch bestimmt sind, unterstehen der Lebensmittelkontrolle.
+<sup>1</sup> Das Fleisch und die übrigen Produkte der Jagd (das Wild), die nicht zum privaten häuslichen Gebrauch bestimmt sind, unterstehen der Lebensmittelkontrolle.
 
-<sup>2</sup> Personen, die das Wild an Dritte abgeben, müssen eine Erstkontrolle vornehmen. Diese Kontrolle wird von einer oder einem im Sinne von Artikel 18 Abs.1<sup>bis</sup> dazu ausgebildeten Jägerin oder Jäger, einer Tierärztin oder einem Tierarzt oder einer Wildhüterin-Fischereiaufseherin oder einem Wildhüter-Fischereiaufseher bescheinigt.
+<sup>2</sup> Personen, die das Wild an Dritte abgeben, müssen eine Erstkontrolle vornehmen. Diese Kontrolle wird von einer fachkundigen Jägerin oder einem fachkundigen Jäger im Sinne von Artikel 18 Abs. 1<sup>bis</sup> und 1<sup>ter</sup>, von einer amtlichen oder nichtamtlichen ausgebildeten Tierärztin oder einem amtlichen oder nichtamtlichen ausgebildeten Tierarzt oder von einer Wildhüterin-Fischereiaufseherin oder einem Wildhüter-Fischereiaufseher bescheinigt.
 
-<sup>3</sup> Stellt die Person, welche die Erstkontrolle durchführt, Krankheiten fest, so hat sie unverzüglich die Wildhüterin-Fischereiaufseherin oder den Wildhüter-Fischereiaufseher, die Tierärztin oder den Tierarzt der amtlichen Liste zu benachrichtigen, die oder der entscheidet, ob der Schlachttierkörper konsumiert werden kann.
+<sup>3</sup> Wird Wild an Dritte abgegeben und stellt die Person, welche die Erstkontrolle durchführt, Merkmale fest, die darauf hinweisen, dass das Fleisch für die menschliche Gesundheit bedenklich sein könnte, so muss sie unverzüglich die amtliche oder nichtamtliche ausgebildete Tierärztin oder den amtlichen oder nichtamtlichen ausgebildeten Tierarzt benachrichtigen, die oder der entscheidet, ob der Schlachttierkörper konsumiert werden kann.
 
 <sup>4</sup> Das Fleisch von ungeniessbaren oder tot aufgefundenen Tieren wird gemäss der eidgenössischen Verordnung über die Entsorgung von tierischen Nebenprodukten entsorgt.
 
@@ -206,9 +206,11 @@ beschliesst:
 - c) pathologische Veränderungen beim Wild infolge von Krankheiten, sonstige Faktoren, welche die menschliche Gesundheit bei Verzehr von dessen Fleisch schädigen können, Ablauf der Kontrolle;
 - d) Hygiene- und Verfahrensvorschriften für den Umgang mit erlegtem Wild, das Ausweiden, das Lagern und das Befördern.
 
+<sup>1<sup>ter</sup></sup> Jägerinnen und Jäger, die ihre Jagdausbildung vor dem 31. Juli 2018 abgeschlossen haben, gelten als fachkundige Personen.
+
 <sup>2</sup> Die amtlichen Tierärztinnen und Tierärzte und die nichtamtlichen Tierärztinnen und Tierärzte im Sinne der TiersV absolvieren ebenfalls die vom Amt erteilte Ausbildung.
 
-<sup>3</sup> Der Inhalt der Ausbildungen im Bereich der Wildkontrolle muss vorgängig von der Kantonstierärztin oder vom Kantonstierarzt genehmigt werden; sie oder er stellt die Ausbildungsbestätigungen aus.
+<sup>3</sup> Der Inhalt der Ausbildungen im Bereich der Wildkontrolle muss vorgängig von der Kantonstierärztin oder vom Kantonstierarzt genehmigt werden; sie oder er kann auch die Organisation und die Qualität der angebotenen Kurse überprüfen.
 
 <sup>4</sup> Die Überprüfung der den Jägerinnen und Jägern angebotenen Ausbildungen und des Ablaufs der Erstkontrolle ist primär die Aufgabe des Amtes.
 
@@ -262,6 +264,11 @@ beschliesst:
 | 19.08.2014 | Art. 20 | geändert | 01.09.2014 | 2014_064 |
 | 06.06.2016 | Art. 17 | geändert | 01.07.2016 | 2016_085 |
 | 06.06.2016 | Art. 18 | geändert | 01.07.2016 | 2016_085 |
+| 26.06.2018 | Art. 17 Abs. 1 | geändert | 01.08.2018 | 2018_049 |
+| 26.06.2018 | Art. 17 Abs. 2 | geändert | 01.08.2018 | 2018_049 |
+| 26.06.2018 | Art. 17 Abs. 3 | geändert | 01.08.2018 | 2018_049 |
+| 26.06.2018 | Art. 18 Abs. 1<sup>ter</sup> | eingefügt | 01.08.2018 | 2018_049 |
+| 26.06.2018 | Art. 18 Abs. 3 | geändert | 01.08.2018 | 2018_049 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -269,5 +276,10 @@ beschliesst:
 |---|---|---|---|---|
 | Erlass | Grunderlass | 08.04.2014 | 01.05.2014 | 2014_038 |
 | Art. 17 | geändert | 06.06.2016 | 01.07.2016 | 2016_085 |
+| Art. 17 Abs. 1 | geändert | 26.06.2018 | 01.08.2018 | 2018_049 |
+| Art. 17 Abs. 2 | geändert | 26.06.2018 | 01.08.2018 | 2018_049 |
+| Art. 17 Abs. 3 | geändert | 26.06.2018 | 01.08.2018 | 2018_049 |
 | Art. 18 | geändert | 06.06.2016 | 01.07.2016 | 2016_085 |
+| Art. 18 Abs. 1<sup>ter</sup> | eingefügt | 26.06.2018 | 01.08.2018 | 2018_049 |
+| Art. 18 Abs. 3 | geändert | 26.06.2018 | 01.08.2018 | 2018_049 |
 | Art. 20 | geändert | 19.08.2014 | 01.09.2014 | 2014_064 |
