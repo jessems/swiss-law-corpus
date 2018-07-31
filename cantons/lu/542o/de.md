@@ -1,19 +1,19 @@
 ---
 jurisdiction: "LU"
 number: "542o"
-title: "Reglement über den Master of Advanced Studies in Philosophie + Medizin an der Fakultät II für Kultur- und Sozialwissenschaften der Universität Luzern"
+title: "Reglement über den Master of Advanced Studies in Philosophie + Medizin an der Kultur- und Sozialwissenschaftlichen Fakultät der Universität Luzern"
 lang: "de"
-version: "2013-02-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/542o/versions/2177/show_as_json"
+version: "2018-08-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/542o/versions/3288/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11835"
 format: "lexwork"
 ---
 
 542o
 
-Reglement<br>über den Master of Advanced Studies in Philosophie + Medizin an der Fakultät II für Kultur- und Sozialwissenschaften der Universität Luzern
+Reglement<br>über den Master of Advanced Studies in Philosophie + Medizin an der Kultur- und Sozialwissenschaftlichen Fakultät der Universität Luzern \*
 
-vom 22.02.2013 (Stand 01.02.2013)
+vom 22.02.2013 (Stand 01.08.2018)
 
 Der Universitätsrat der Universität Luzern,
 
@@ -35,7 +35,7 @@ beschliesst:
 
 ###### § 2 Organisation
 
-<sup>1</sup> Der MAS Philosophie + Medizin wird im Auftrag der Fakultät II für Kultur- und Sozialwissenschaften unter der Verantwortung eines ordentlichen Professors oder einer ordentlichen Professorin der Fakultät (wissenschaftliche Gesamtleitung) sowie eines Co-Leiters oder einer Co-Leiterin (operative Studienleitung) durchgeführt. Diese werden von der Fakultät eingesetzt und bilden gemeinsam die Studienleitung.
+<sup>1</sup> Der MAS Philosophie + Medizin wird im Auftrag der Kultur- und Sozialwissenschaftlichen Fakultät unter der Verantwortung eines ordentlichen Professors oder einer ordentlichen Professorin der Fakultät (wissenschaftliche Gesamtleitung) sowie eines Co-Leiters oder einer Co-Leiterin (operative Studienleitung) durchgeführt. Diese werden von der Fakultät eingesetzt und bilden gemeinsam die Studienleitung. \*
 
 <sup>2</sup> Zur Durchführung kann die Studienleitung Partnerschaften mit anderen Institutionen aus der akademischen Lehre und Forschung oder aus der medizinischen Weiterbildung eingehen.
 
@@ -53,28 +53,28 @@ beschliesst:
 
 ###### § 4 Umfang und Struktur des Studiengangs
 
-<sup>1</sup> Der Studiengang ist ein «Master of Advanced Studies» der Fakultät II für Kultur- und Sozialwissenschaften der Universität Luzern.
+<sup>1</sup> Der Studiengang ist ein «Master of Advanced Studies» der Kultur- und Sozialwissenschaftlichen Fakultät der Universität Luzern. \*
 
 <sup>2</sup> Der Studiengang wird berufsbegleitend durchgeführt.
 
-<sup>3</sup> Der Studiengang wird durch Themenblöcke strukturiert. Jeder Themenblock besteht aus einer oder mehreren Lerneinheiten. Der gesamte Studiengang umfasst 42 Lerneinheiten. Eine Lerneinheit besteht aus Präsenzstunden (jeweils 1 Kurstag) sowie Vor- und Nachbereitungszeit.
+<sup>3</sup> Der Studiengang ist modular aufgebaut. Jedes Modul enthält vier thematische Einheiten (Seminare). Der gesamte Studiengang umfasst 10 Module plus 4 Methodikseminare. Ein Seminar besteht aus Präsenzstunden (jeweils 1 Kurstag) sowie Vor- und Nachbereitungszeit. \*
 
 <sup>4</sup> Zusätzlich zur Absolvierung der Module muss eine kürzere schriftliche Arbeit und eine umfangreichere Masterarbeit erstellt und eine mündliche Prüfung abgelegt werden.
 
-<sup>5</sup> Im Masterstudiengang sind Studienleistungen im Umfang von 64 ECTS-Credits (Cr) wie folgt zu erbringen:
+<sup>5</sup> Im Masterstudiengang sind Studienleistungen im Umfang von 60 ECTS-Punkten wie folgt zu erbringen: \*
 
-- a. 42 Cr durch die erfolgreiche Absolvierung von 42 Lerneinheiten,
-- b. 5 Cr durch die Abfassung einer kürzeren schriftlichen Arbeit,
-- c. 15 Cr durch die Abfassung der Masterarbeit inklusive einer Masterprojektpräsentation,
-- d. 2 Cr durch Absolvierung der mündlichen Prüfung.
+- a. \* 40 ECTS durch die erfolgreiche Absolvierung von 10 Modulen und den jeweils geforderten Leistungsnachweis,
+- b. \* 2 ECTS durch die erfolgreiche Absolvierung von 4 Methodikseminaren, wovon 2 ein Basisseminar sein müssen,
+- c. \* 5 ECTS durch die erfolgreiche Abfassung einer schriftlichen Qualifikationsarbeit,
+- d. \* 13 ECTS durch die erfolgreiche Abfassung der Masterarbeit.
 
-<sup>6</sup> In vergleichbaren Studiengängen absolvierte Cr sind anrechenbar. Über die Anrechnung entscheidet die Studienleitung.
+<sup>6</sup> In vergleichbaren Studiengängen absolvierte ECTS-Punkte sind anrechenbar. Über die Anrechnung entscheidet die Studienleitung. \*
 
-###### § 5 Themenblöcke, schriftliche Arbeiten und Abschlussprüfung
+###### § 5 Module und schriftliche Arbeiten \*
 
-<sup>1</sup> Die Themenblöcke sind erfolgreich absolviert durch ein Referat oder eine schriftliche Arbeit, durch bestätigte Teilnahme am Unterricht oder den Nachweis von im Selbststudium erbrachten Studienleistungen. Zudem müssen 80 Prozent des erforderlichen Präsenzunterrichts besucht werden. Absenzen, die über 20 Prozent der Präsenzzeiten hinausgehen, müssen kompensiert werden.
+<sup>1</sup> Die Module sind erfolgreich absolviert durch bestätigte Teilnahme am Unterricht und den jeweils geforderten Leistungsnachweis. Für die Leistungsnachweise werden die Wertungen «bestanden» oder «nicht bestanden» erteilt. Zudem müssen 80 Prozent des erforderlichen Präsenzunterrichts besucht werden. Absenzen, die über 20 Prozent der Präsenzzeiten hinausgehen, müssen kompensiert werden. \*
 
-<sup>2</sup> Die Studiengangsleitung kann zusätzliche schriftliche Arbeiten vergeben, welche mit Kreditpunkten versehen sind.
+<sup>2</sup> … \*
 
 <sup>3</sup> Die schriftlichen Arbeiten sollen die Befähigung zur Integration des Unterrichtsstoffes in die eigene Berufspraxis anhand eines konkreten Praxisfalls im Sinne von § 1 Absatz 1 nachweisen.
 
@@ -86,13 +86,13 @@ beschliesst:
 
 ###### § 6 Bestehen des Studiengangs
 
-<sup>1</sup> Der Weiterbildungsstudiengang ist bestanden, wenn die erforderlichen Kreditpunkte vorhanden sind, die Masterarbeit bestanden und der Notendurchschnitt nicht weniger als 4.0 beträgt.
+<sup>1</sup> Der Weiterbildungsstudiengang ist bestanden, wenn die erforderlichen ECTS-Punkte vorhanden sind, die Masterarbeit bestanden und der Notendurchschnitt nicht weniger als 4.0 beträgt. \*
 
 # 4 Weitere Regelungen
 
 ###### § 7 Lehrkörper
 
-<sup>1</sup> Der Lehrkörper setzt sich zusammen aus Dozentinnen und Dozenten der Universität Luzern, vornehmlich der Fakultät II für Kultur- und Sozialwissenschaften, sowie aus beigezogenen Dozentinnen und Dozenten, die an anderen Universitäten und Hochschulen oder in der Praxis tätig sind. Die Studienleitung ist für die Auswahl des Lehrkörpers verantwortlich, die nach wissenschaftlichen und didaktischen Kriterien erfolgt.
+<sup>1</sup> Der Lehrkörper setzt sich zusammen aus Dozentinnen und Dozenten der Universität Luzern, vornehmlich der Kultur- und Sozialwissenschaftlichen Fakultät, sowie aus beigezogenen Dozentinnen und Dozenten, die an anderen Universitäten und Hochschulen oder in der Praxis tätig sind. Die Studienleitung ist für die Auswahl des Lehrkörpers verantwortlich, die nach wissenschaftlichen und didaktischen Kriterien erfolgt. \*
 
 <sup>2</sup> Der Lehrkörper wird für seine Tätigkeit separat entschädigt. Der Honoraransatz ist einheitlich und wird von der Studienleitung festgelegt.
 
@@ -112,7 +112,7 @@ beschliesst:
 
 ###### § 10 Master-Diplom
 
-<sup>1</sup> Wer den Studiengang erfolgreich abschliesst, erwirbt den universitären Abschluss «Master of Advanced Studies». Das Dokument wird von der Studienleitung ausgestellt und zusätzlich vom Dekan oder von der Dekanin der Fakultät II für Kultur- und Sozialwissenschaften unterzeichnet.
+<sup>1</sup> Wer den Studiengang erfolgreich abschliesst, erwirbt den universitären Abschluss «Master of Advanced Studies». Das Dokument wird von der Studienleitung ausgestellt und zusätzlich vom Dekan oder von der Dekanin der Kultur- und Sozialwissenschaftlichen Fakultät unterzeichnet. \*
 
 <sup>2</sup> Das Diplom enthält die Bezeichnung «Master of Advanced Studies (MAS) in Philosophie + Medizin der Universität Luzern».
 
@@ -141,12 +141,44 @@ G 2013 47
 | Element | Beschlussdatum | Inkrafttreten | Änderung | Fundstelle G |
 |---|---|---|---|---|
 | Erlass | 22.02.2013 | 01.02.2013 | Erstfassung | G 2013 47 |
+| Erlasstitel | 25.04.2018 | 01.08.2018 | geändert | G 2018-033 |
+| § 2 Abs. 1 | 25.04.2018 | 01.08.2018 | geändert | G 2018-033 |
+| § 4 Abs. 1 | 25.04.2018 | 01.08.2018 | geändert | G 2018-033 |
+| § 4 Abs. 3 | 25.04.2018 | 01.08.2018 | geändert | G 2018-033 |
+| § 4 Abs. 5 | 25.04.2018 | 01.08.2018 | geändert | G 2018-033 |
+| § 4 Abs. 5, a. | 25.04.2018 | 01.08.2018 | geändert | G 2018-033 |
+| § 4 Abs. 5, b. | 25.04.2018 | 01.08.2018 | geändert | G 2018-033 |
+| § 4 Abs. 5, c. | 25.04.2018 | 01.08.2018 | geändert | G 2018-033 |
+| § 4 Abs. 5, d. | 25.04.2018 | 01.08.2018 | geändert | G 2018-033 |
+| § 4 Abs. 6 | 25.04.2018 | 01.08.2018 | geändert | G 2018-033 |
+| § 5 | 25.04.2018 | 01.08.2018 | Titel geändert | G 2018-033 |
+| § 5 Abs. 1 | 25.04.2018 | 01.08.2018 | geändert | G 2018-033 |
+| § 5 Abs. 2 | 25.04.2018 | 01.08.2018 | aufgehoben | G 2018-033 |
+| § 6 Abs. 1 | 25.04.2018 | 01.08.2018 | geändert | G 2018-033 |
+| § 7 Abs. 1 | 25.04.2018 | 01.08.2018 | geändert | G 2018-033 |
+| § 10 Abs. 1 | 25.04.2018 | 01.08.2018 | geändert | G 2018-033 |
 
 # Änderungstabelle - nach Beschlussdatum
 
 | Beschlussdatum | Inkrafttreten | Element | Änderung | Fundstelle G |
 |---|---|---|---|---|
 | 22.02.2013 | 01.02.2013 | Erlass | Erstfassung | G 2013 47 |
+| 25.04.2018 | 01.08.2018 | Erlasstitel | geändert | G 2018-033 |
+| 25.04.2018 | 01.08.2018 | § 2 Abs. 1 | geändert | G 2018-033 |
+| 25.04.2018 | 01.08.2018 | § 4 Abs. 1 | geändert | G 2018-033 |
+| 25.04.2018 | 01.08.2018 | § 4 Abs. 3 | geändert | G 2018-033 |
+| 25.04.2018 | 01.08.2018 | § 4 Abs. 5 | geändert | G 2018-033 |
+| 25.04.2018 | 01.08.2018 | § 4 Abs. 5, a. | geändert | G 2018-033 |
+| 25.04.2018 | 01.08.2018 | § 4 Abs. 5, b. | geändert | G 2018-033 |
+| 25.04.2018 | 01.08.2018 | § 4 Abs. 5, c. | geändert | G 2018-033 |
+| 25.04.2018 | 01.08.2018 | § 4 Abs. 5, d. | geändert | G 2018-033 |
+| 25.04.2018 | 01.08.2018 | § 4 Abs. 6 | geändert | G 2018-033 |
+| 25.04.2018 | 01.08.2018 | § 5 | Titel geändert | G 2018-033 |
+| 25.04.2018 | 01.08.2018 | § 5 Abs. 1 | geändert | G 2018-033 |
+| 25.04.2018 | 01.08.2018 | § 5 Abs. 2 | aufgehoben | G 2018-033 |
+| 25.04.2018 | 01.08.2018 | § 6 Abs. 1 | geändert | G 2018-033 |
+| 25.04.2018 | 01.08.2018 | § 7 Abs. 1 | geändert | G 2018-033 |
+| 25.04.2018 | 01.08.2018 | § 10 Abs. 1 | geändert | G 2018-033 |
 
 [^1]: SRL Nr. 539
 [^2]: SRL Nr. 539i
