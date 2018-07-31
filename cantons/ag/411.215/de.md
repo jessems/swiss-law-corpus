@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "411.215"
 title: "Verordnung über die Weiterbildung der Lehrpersonen"
 lang: "de"
-version: "2017-08-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/411.215/versions/2405/show_as_json"
+version: "2018-08-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/411.215/versions/3713/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1238"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über die Weiterbildung der Lehrpersonen
 
 (Weiterbildungsverordnung Lehrpersonen)
 
-Vom 15.11.2006 (Stand 01.08.2017)
+Vom 15.11.2006 (Stand 01.08.2018)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -35,7 +35,7 @@ beschliesst:
 
 - a) berufsbegleitende Lehrgänge, Seminare, Kurse, Tagungen, Praxisberatung, Supervision und Hospitation,
 - b) Personalaustausch,
-- c) Intensivweiterbildungen, Nachdiplomkurse und -studien.
+- c) \* Nachdiplomkurse und -studien.
 
 ###### § 3 Leistungsvereinbarungen
 
@@ -129,26 +129,9 @@ beschliesst:
 
 <sup>3</sup> Die Schulleitung stellt den Unterricht gemäss Stundenplan sicher. \*
 
-###### § 15 Intensivweiterbildung a) Voraussetzungen \*
+###### § 15 \* … \*
 
-<sup>1</sup> Eine Intensivweiterbildung kann Lehrpersonen gewährt werden, wenn sie \*
-
-- a) \* mindestens 12 Jahre lang Unterricht im Kanton Aargau erteilt haben, wobei die Zeit als Mitglied einer Schulleitung angerechnet wird,
-- b) \* sich schriftlich bereit erklären, nach Abschluss der Intensivweiterbildung während einer gemäss § 5 berechneten Zeitdauer an der Volksschule im Kanton Aargau zu unterrichten,
-- c) das schriftliche Einverständnis ihrer Anstellungsbehörde zur Stellung des Urlaubsgesuchs vorlegen können,
-- d) die von der Anbieterin oder dem Anbieter der Intensivweiterbildung festgelegten Teilnahmevoraussetzungen erfüllen.
-
-<sup>2</sup> Eine erneute Gewährung eines bezahlten Urlaubs zwecks Intensivweiterbildung ist frühestens nach weiteren 12 Jahren im aargauischen Schuldienst und nach zurückgelegtem 45. Altersjahr möglich.
-
-<sup>3</sup> Lehrpersonen, die das 62. Altersjahr zurückgelegt haben, wird in der Regel kein bezahlter Urlaub zwecks Intensivweiterbildung gewährt.
-
-###### § 16 b) Verfahren \*
-
-<sup>1</sup> Das Departement Bildung, Kultur und Sport entscheidet über die Gewährung des Weiterbildungsurlaubs zwecks Intensivweiterbildung im Rahmen der budgetierten Ausbildungsplätze und unter Berücksichtigung der Rückmeldungen der Anstellungsbehörden und der Leistungsanbieterin beziehungsweise des -anbieters. Bei der Zusammensetzung der Kurse ist auf eine gute Durchmischung der verschiedenen Lehrfunktionen zu achten. \*
-
-<sup>2</sup> Kann eine Lehrperson keine Bestätigung der Leistungsanbieterin beziehungsweise des -anbieters über den erfolgreichen Abschluss der Intensivweiterbildung vorweisen, gilt bis zum Beweis des Gegenteils, dass sie die Intensivweiterbildung gemäss § 8 nicht beendet hat. \*
-
-<sup>3</sup> Die Kontrolle obliegt den Anstellungsbehörden. Sie meldet dem Departement Bildung, Kultur und Sport festgestellte Unregelmässigkeiten. \*
+###### § 16 \* … \*
 
 ###### § 17 Kostenübernahme bei Weiterbildungen a) gemäss Leistungsvereinbarungen
 
@@ -193,7 +176,7 @@ beschliesst:
 
 <sup>1</sup> Die Anstellungsbehörde spricht mit den Mitgliedern der Schulleitung deren konkrete Weiterbildungsvorhaben nach Massgabe der institutionellen und individuellen Bedürfnisse ab und schliesst die entsprechenden Vereinbarungen ab.
 
-<sup>2</sup> Hinsichtlich der Gewährung von bezahltem Urlaub zwecks Intensivweiterbildung sind die §§ 15 und 16 analog anwendbar.
+<sup>2</sup> … \*
 
 <sup>3</sup> Das Departement Bildung, Kultur und Sport kann gegenüber den Anstellungsbehörden anordnen, ihre Schulleiterinnen beziehungsweise Schulleiter an vom Departement obligatorisch erklärten Weiterbildungen teilnehmen zu lassen.
 
@@ -234,19 +217,17 @@ beschliesst:
 
 <sup>2</sup> Die Schulleitung stellt den Unterricht gemäss Stundenplan sicher. \*
 
-###### § 27 Intensivweiterbildung
+###### § 27 \* …
 
-<sup>1</sup> Die Schulleitung kann eine Intensivweiterbildung zusammenhängend, in Teilen oder in Form einer Stundenentlastung über längere Zeit gewähren.
+###### § 28 Vereinbarung \*
 
-###### § 28 Vereinbarung über eine Intensivweiterbildung
-
-<sup>1</sup> Eine Vereinbarung über eine Intensivweiterbildung, die eine Verpflichtungszeit gemäss § 5 nach sich zieht, wird zwischen der Lehrperson und der Schulleitung abgeschlossen und hat insbesondere das Ziel der Weiterbildung, die Verpflichtungszeit, die Rückerstattungspflicht, den Auszahlungsmodus und die Pflicht zur Berichterstattung zu enthalten.
+<sup>1</sup> Eine Vereinbarung über eine individuelle Weiterbildung, die eine Verpflichtungszeit gemäss § 5 nach sich zieht, wird zwischen der Lehrperson und der Schulleitung abgeschlossen und hat insbesondere deren Ziel, die Verpflichtungszeit, die Rückerstattungspflicht, den Auszahlungsmodus und die Pflicht zur Berichterstattung zu enthalten. \*
 
 ###### § 29 Berichterstattung
 
-<sup>1</sup> Lehrpersonen, die eine Intensivweiterbildung absolvieren, haben die Pflicht, der Schulleitung über ihre Tätigkeit während der vorerwähnten Weiterbildung in geeigneter Form Bericht zu erstatten.
+<sup>1</sup> Lehrpersonen, die eine individuelle Weiterbildung absolvieren, haben die Pflicht, der Schulleitung über ihre Tätigkeit während der vorerwähnten Weiterbildung in geeigneter Form Bericht zu erstatten. \*
 
-<sup>2</sup> Diese Pflicht besteht unabhängig von Dauer und Umfang der Intensivweiterbildung.
+<sup>2</sup> Diese Pflicht besteht unabhängig von Dauer und Umfang der individuellen Weiterbildung. \*
 
 ###### § 30 Controlling
 
@@ -320,12 +301,22 @@ Dr. Grünenfelder
 | 14.09.2016 | 01.08.2017 | § 26 Abs. 2 | eingefügt | 2017/5-09 |
 | 14.09.2016 | 01.08.2017 | § 31 Abs. 1 | geändert | 2017/5-09 |
 | 14.09.2016 | 01.08.2017 | § 31 Abs. 2 | geändert | 2017/5-09 |
+| 14.02.2018 | 01.08.2018 | § 2 Abs. 1, lit. c) | geändert | 2018/4-12 |
+| 14.02.2018 | 01.08.2018 | § 15 | aufgehoben | 2018/4-12 |
+| 14.02.2018 | 01.08.2018 | § 16 | aufgehoben | 2018/4-12 |
+| 14.02.2018 | 01.08.2018 | § 21 Abs. 2 | aufgehoben | 2018/4-12 |
+| 14.02.2018 | 01.08.2018 | § 27 | aufgehoben | 2018/4-12 |
+| 14.02.2018 | 01.08.2018 | § 28 | Titel geändert | 2018/4-12 |
+| 14.02.2018 | 01.08.2018 | § 28 Abs. 1 | geändert | 2018/4-12 |
+| 14.02.2018 | 01.08.2018 | § 29 Abs. 1 | geändert | 2018/4-12 |
+| 14.02.2018 | 01.08.2018 | § 29 Abs. 2 | geändert | 2018/4-12 |
 
 # Änderungstabelle - Nach Paragraph
 
 | Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 15.11.2006 | 01.01.2007 | Erstfassung | 2006 S. 259 |
+| § 2 Abs. 1, lit. c) | 14.02.2018 | 01.08.2018 | geändert | 2018/4-12 |
 | § 6 Abs. 1 | 27.06.2012 | 01.08.2013 | geändert | 2012/7-12 |
 | § 6 Abs. 2, lit. b) | 27.06.2012 | 01.08.2013 | geändert | 2012/7-12 |
 | Titel 2. | 27.06.2012 | 01.08.2013 | geändert | 2012/7-12 |
@@ -334,10 +325,12 @@ Dr. Grünenfelder
 | § 14 Abs. 2 | 14.09.2016 | 01.08.2017 | geändert | 2017/5-09 |
 | § 14 Abs. 3 | 14.09.2016 | 01.08.2017 | eingefügt | 2017/5-09 |
 | § 15 | 16.12.2015 | 01.08.2016 | Titel geändert | 2016/3-16 |
+| § 15 | 14.02.2018 | 01.08.2018 | aufgehoben | 2018/4-12 |
 | § 15 Abs. 1 | 16.12.2015 | 01.08.2016 | geändert | 2016/3-16 |
 | § 15 Abs. 1, lit. a) | 16.12.2015 | 01.08.2016 | geändert | 2016/3-16 |
 | § 15 Abs. 1, lit. b) | 27.06.2012 | 01.08.2013 | geändert | 2012/7-12 |
 | § 16 | 16.12.2015 | 01.08.2016 | Titel geändert | 2016/3-16 |
+| § 16 | 14.02.2018 | 01.08.2018 | aufgehoben | 2018/4-12 |
 | § 16 Abs. 1 | 16.12.2015 | 01.08.2016 | geändert | 2016/3-16 |
 | § 16 Abs. 2 | 16.12.2015 | 01.08.2016 | geändert | 2016/3-16 |
 | § 16 Abs. 3 | 16.12.2015 | 01.08.2016 | eingefügt | 2016/3-16 |
@@ -347,9 +340,15 @@ Dr. Grünenfelder
 | § 19 Abs. 3 | 14.09.2016 | 01.08.2017 | eingefügt | 2017/5-09 |
 | § 20 Abs. 1 | 14.09.2016 | 01.08.2017 | geändert | 2017/5-09 |
 | § 20 Abs. 2 | 14.09.2016 | 01.08.2017 | eingefügt | 2017/5-09 |
+| § 21 Abs. 2 | 14.02.2018 | 01.08.2018 | aufgehoben | 2018/4-12 |
 | § 24 Abs. 2 | 27.06.2012 | 01.08.2013 | aufgehoben | 2012/7-12 |
 | § 26 Abs. 1 | 14.09.2016 | 01.08.2017 | geändert | 2017/5-09 |
 | § 26 Abs. 2 | 14.09.2016 | 01.08.2017 | eingefügt | 2017/5-09 |
+| § 27 | 14.02.2018 | 01.08.2018 | aufgehoben | 2018/4-12 |
+| § 28 | 14.02.2018 | 01.08.2018 | Titel geändert | 2018/4-12 |
+| § 28 Abs. 1 | 14.02.2018 | 01.08.2018 | geändert | 2018/4-12 |
+| § 29 Abs. 1 | 14.02.2018 | 01.08.2018 | geändert | 2018/4-12 |
+| § 29 Abs. 2 | 14.02.2018 | 01.08.2018 | geändert | 2018/4-12 |
 | § 31 Abs. 1 | 14.09.2016 | 01.08.2017 | geändert | 2017/5-09 |
 | § 31 Abs. 2 | 14.09.2016 | 01.08.2017 | geändert | 2017/5-09 |
 | Titel 5. | 16.12.2015 | 01.08.2016 | eingefügt | 2016/3-16 |
