@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "413.326"
 title: "Berufsmaturitätsreglement"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/128973/de"
+version: "2018-08-01"
+source: "https://www.lexfind.ch/tolv/128976/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22975"
 format: "pdf"
 ---
@@ -36,7 +36,7 @@ maturitätsmaturitätsprüfung gemäss § 30 Abs. 2 von einer Prüfungskommissio
 eröffnet, so ist diese zuständig.
 2 Das Duplikat enthält den Vermerk «Duplikat» und das Ausstelldatum.
 
-1. 1. 15 - 87
+1. 7. 18 - 101
 
 1
 
@@ -200,7 +200,7 @@ net den Entscheid.
 2 Die bestandene Aufnahmeprüfung berechtigt zum Eintritt in den
 Berufsmaturitätsunterricht des laufenden oder des folgenden Kalenderjahres.
 
-1. 1. 15 - 87
+1. 7. 18 - 101
 
 3
 
@@ -288,7 +288,7 @@ erfolgt die Präsentation nicht termingemäss, entscheidet die zuständige Lehrp
 angemessenen Notenabzug oder über die Wiederholung der Arbeit
 unter angemessenem Notenabzug.
 
-1. 1. 15 - 87
+1. 7. 18 - 101
 
 5
 
@@ -359,15 +359,15 @@ die mit der Prüfungsaufsicht betraute Person andere Teilnehmende,
 kann sie oder er von der Prüfung ausgeschlossen werden. Die bis zum
 Ausschluss erstellte Arbeit wird bewertet.
 
-§ 28. Wird die interdisziplinäre Projektarbeit nicht fristgemäss c. Unregelabgegeben oder nicht selbstständig und entsprechend den Rahmen- mässigkeiten
-der interbedingungen verfasst oder erfolgt die Präsentation nicht termingemäss, bei
+§ 28.6 1 Wird die interdisziplinäre Projektarbeit nicht fristgemäss c. Unregelabgegeben oder nicht selbstständig und entsprechend den Rahmen- mässigkeiten
+Plagiat
+bedingungen verfasst oder erfolgt die Präsentation nicht termingemäss, und
+bei der interentscheidet nach Anhörung der Kandidatin oder des Kandidaten
 disziplinären
-entscheidet nach Anhörung der Kandidatin oder des Kandidaten
-Projektarbeit
-a. die zuständige Lehrperson über einen angemessenen Notenabzug
-oder über die Nachbesserung der Arbeit unter angemessenem
-Notenabzug,
+a. die zuständige Lehrperson über einen angemessenen Notenabzug, Projektarbeit
 b. die Schulleitung über das Nichtbestehen der Berufsmaturitätsprüfung.
+2 Plagiate führen zum Nichtbestehen der Berufsmaturitätsprüfung
+gemäss Abs. 1 lit. b.
 § 29. Die Schulleitung erklärt die Berufsmaturitätsprüfung als nicht d. Andere
 bestanden, wenn eine Kandidatin oder ein Kandidat unerlaubte Hilfs- Unregelmässigmittel verwendet oder zu verwenden versucht, während einer Prüfung keiten
 unerlaubterweise mit Dritten kommuniziert oder die Zulassung mit
@@ -391,7 +391,7 @@ F. Rechtsmittel
 § 32. Der Einsprache unterstehen
 a. Entscheide der Schulleitung über Zulassung, Promotion, Ausschluss und Wegweisung,
 
-1. 1. 15 - 87
+1. 7. 18 - 101
 
 7
 
@@ -415,6 +415,8 @@ Inkrafttreten: 1. Januar 2015.
 3 LS 413.31.
 4 LS 413.325.
 5 SR 412.103.1.
+6 Fassung gemäss Beschluss des Bildungsrates vom 12. März 2018 (OS 73, 172;
+ABl 2018-03-23). In Kraft seit 1. August 2018.
 2
 
 8
