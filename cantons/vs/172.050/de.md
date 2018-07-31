@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "172.050"
 title: "Reglement über die Organisation der Kantonsverwaltung"
 lang: "de"
-version: "2014-10-24"
-source: "https://lex.vs.ch/api/fr/texts_of_law/172.050/versions/1603/show_as_json"
+version: "2018-08-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/172.050/versions/2447/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18749"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Reglement<br>über die Organisation der Kantonsverwaltung
 
-vom 15.01.1997 (Stand 24.10.2014)
+vom 15.01.1997 (Stand 01.08.2018)
 
 Der Staatsrat des Kantons Wallis
 
@@ -119,7 +119,7 @@ beschliesst:
 
 ###### Art. 11 Gesetzgeberische Erlasse
 
-<sup>1</sup> Eine Weisung des Staatsrates legt die Modalitäten fest zur Veröffentlichung der kantonalen gesetzgeberischen Erlasse sowie für das Verfahren und die Methode der Gesetzgebung.
+<sup>1</sup> Der Staatsrat erlässt ein Reglement, das die Modalitäten zur Veröffentlichung der kantonalen gesetzgeberischen Erlasse regelt, sowie eine Weisung, welche das Verfahren und die Methode der Gesetzgebung präzisiert. \*
 
 ###### Art. 12 Schlussbestimmungen
 
@@ -139,6 +139,7 @@ CSW RO/AGS 1997 f 241 | d 252
 | 24.11.2010 | 01.03.2011 | Art. 4 | totalrevidiert | BO/Abl. 9/2011 |
 | 24.11.2010 | 01.03.2011 | Art. 5 Abs. 3 | geändert | BO/Abl. 9/2011 |
 | 24.09.2014 | 24.10.2014 | Art. 10 Abs. 1 | geändert | BO/Abl. 43/2014 |
+| 21.06.2017 | 01.08.2018 | Art. 11 Abs. 1 | geändert | BO/Abl. 25/2018 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -150,3 +151,4 @@ CSW RO/AGS 1997 f 241 | d 252
 | Art. 5 Abs. 3 | 24.11.2010 | 01.03.2011 | geändert | BO/Abl. 9/2011 |
 | Art. 9 Abs. 2 | 30.09.2009 | 01.01.2010 | geändert | BO/Abl. 51/2009 |
 | Art. 10 Abs. 1 | 24.09.2014 | 24.10.2014 | geändert | BO/Abl. 43/2014 |
+| Art. 11 Abs. 1 | 21.06.2017 | 01.08.2018 | geändert | BO/Abl. 25/2018 |

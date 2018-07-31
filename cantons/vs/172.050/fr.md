@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "172.050"
 title: "Reglement über die Organisation der Kantonsverwaltung"
 lang: "fr"
-version: "2014-10-24"
-source: "https://lex.vs.ch/api/fr/texts_of_law/172.050/versions/1603/show_as_json"
+version: "2018-08-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/172.050/versions/2447/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18749"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Règlement<br>sur l'organisation de l'Administration cantonale
 
-du 15.01.1997 (état 24.10.2014)
+du 15.01.1997 (état 01.08.2018)
 
 Le Conseil d'Etat du canton du Valais
 
@@ -119,7 +119,7 @@ arrête:
 
 ###### Art. 11 Actes législatifs
 
-<sup>1</sup> Une directive du Conseil d'Etat précise les modalités de publication des actes législatifs cantonaux ainsi que la procédure et la méthode législative.
+<sup>1</sup> Le Conseil d’Etat édicte un règlement qui prévoit les modalités de publication des actes législatifs cantonaux et une directive qui précise la procédure et la méthode législative. \*
 
 ###### Art. 12 Dispositions finales
 
@@ -139,6 +139,7 @@ RCV RO/AGS 1997 f 241 | d 252
 | 24.11.2010 | 01.03.2011 | Art. 4 | révisé totalement | BO/Abl. 9/2011 |
 | 24.11.2010 | 01.03.2011 | Art. 5 al. 3 | modifié | BO/Abl. 9/2011 |
 | 24.09.2014 | 24.10.2014 | Art. 10 al. 1 | modifié | BO/Abl. 43/2014 |
+| 21.06.2017 | 01.08.2018 | Art. 11 al. 1 | modifié | BO/Abl. 25/2018 |
 
 # Tableau des modifications par disposition
 
@@ -150,3 +151,4 @@ RCV RO/AGS 1997 f 241 | d 252
 | Art. 5 al. 3 | 24.11.2010 | 01.03.2011 | modifié | BO/Abl. 9/2011 |
 | Art. 9 al. 2 | 30.09.2009 | 01.01.2010 | modifié | BO/Abl. 51/2009 |
 | Art. 10 al. 1 | 24.09.2014 | 24.10.2014 | modifié | BO/Abl. 43/2014 |
+| Art. 11 al. 1 | 21.06.2017 | 01.08.2018 | modifié | BO/Abl. 25/2018 |
