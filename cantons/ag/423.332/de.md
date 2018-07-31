@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "423.332"
 title: "Verordnung über die Fachmittelschule"
 lang: "de"
-version: "2017-08-01"
-source: "https://www.lexfind.ch/tolv/5688/de"
+version: "2018-08-01"
+source: "https://www.lexfind.ch/tolv/5689/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1496"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Verordnung
 über die Fachmittelschule (V FMS)
-Vom 19. Mai 2010 (Stand 1. August 2017)
+Vom 19. Mai 2010 (Stand 1. August 2018)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf die §§ 12 und 17 des Dekrets über die Mittelschulen (Mittelschuldekret)
@@ -78,23 +78,32 @@ Die Promotionskonferenz setzt die Noten fest und trifft die Promotionsentscheide
 § 4
 Promotionsfächer
 1
-Promotionsfächer in der 1. Klasse sind die Grundlagenfächer gemäss Stundentafel.
+Promotionsfächer in allen Klassen sind die Grundlagenfächer gemäss Stundentafel. *
 2
-Promotionsfächer in der 2. Klasse sind die Grundlagenfächer und die berufsfeldbezogenen Fächer der einzelnen Ausbildungsbereiche gemäss Stundentafel.
+Promotionsfächer in der 2. und 3. Klasse sind neben den Grundlagenfächern die
+berufsfeldbezogenen Fächer der einzelnen Ausbildungsbereiche gemäss Stundentafel. *
 3
 Für die Promotion zählt in der 2. Klasse bei den Grundlagenfächern Biologie und
 Chemie das Mittel der beiden Noten, gebildet aus der Note Chemie des 1. Semesters
 und der Note Biologie des 2. Semesters.
+3bis
+Die Note im Grundlagenfach Musik wird aus der Note des Fachs Musik
+und derjenigen des Fachs Instrument gebildet (Mittel der beiden Noten). *
+3ter
+Die berufsfeldbezogene Note im Fach Gestaltung wird aus der Note des berufsfeldbezogenen Fachs Gestalterisches Werken und derjenigen des berufsfeldbezogenen Fachs Bildnerisches Gestalten gebildet (Mittel der beiden Noten). *
 4
-Im Bereich Erziehung und Gestaltung zählt in der 1., 2. und 3. Klasse von den
-Grundlagenfächern Bildnerisches Gestalten und Musik letzteres für die Promotion,
-zusammen mit dem berufsfeldbezogenen Fach Instrument (Mittel der beiden Noten). *
+…*
+4bis
+Die Note im Grundlagenfach Bildnerisches Gestalten wird in der 2. und 3. Klasse aus der Note des Fachs Bildnerisches Gestalten und derjenigen des berufsfeldbezogenen Fachs Gestalterisches Werken gebildet (Mittel der beiden Noten). *
 5
-Ergibt das Mittel der Noten gemäss Absatz 3 und 4 einen Viertelswert, wird auf die
-nächsthöhere halbe oder ganze Note gerundet.
+Ergibt das Mittel der Noten gemäss Absatz 3, 3bis, 3ter und 4bis einen Viertelswert,
+wird auf die nächsthöhere halbe oder ganze Note gerundet. *
+
+2
+
+423.332
 § 5
 Definitive Aufnahme, Beförderung
-1
 Schülerinnen und Schüler werden nach der allfälligen Probezeit, welche bis zum
 Ende des 1. Semesters dauert, definitiv aufgenommen beziehungsweise am Ende des
 Schuljahrs in die nächsthöhere Klasse befördert, wenn in den Promotionsfächern
@@ -103,15 +112,12 @@ die doppelte Summe aller Notenabweichungen von 4 nach unten nicht grösser
 ist als die Summe aller Notenabweichungen von 4 nach oben, und
 b)
 nicht mehr als vier Noten unter 4 erzielt wurden.
-
 2
-
-423.332
-2
-
 Liegen wichtige Gründe vor, können Schülerinnen und Schüler, welche die Voraussetzungen von Absatz 1 nicht erfüllen, definitiv aufgenommen beziehungsweise
 befördert werden, wenn ihnen für das Erreichen der Lernziele der entsprechenden
 Klasse eine günstige Prognose gestellt werden kann.
+1
+
 § 6
 Nichtbeförderung
 1
@@ -134,7 +140,6 @@ Das Zeugnis enthält die Noten sämtlicher Fächer, an den Promotionsterminen de
 Promotionsentscheid und in den Fällen von § 5 Abs. 2 eine zusätzliche Begründung.
 § 9
 Zwischenbeurteilung
-1
 Die Zwischenbeurteilung ist eine Standortbestimmung. Sie wird jeweils am Ende
 des 1. Semesters vorgenommen.
 2
@@ -142,6 +147,8 @@ Die Promotionskonferenz nimmt die Zwischenbeurteilungen vor.
 3
 In den Promotions- beziehungsweise Abschlussfächern werden den Schülerinnen
 und Schülern die Noten der Beurteilung mitgeteilt.
+1
+
 § 10
 Gespräch
 1
@@ -160,7 +167,7 @@ Prüfungstermine, Zulassung
 Die Abschlussprüfung findet am Ende des Lehrgangs statt.
 2
 Die Zulassung zur Prüfung setzt den Besuch des letzten Schuljahrs in der Regel an
-derjenigen Mittelschule voraus, an welcher die Prüfung abgelegt wird.
+derjenigen Mittelschule, an welcher die Prüfung abgelegt wird sowie die fristgerechte Abgabe der selbstständigen Arbeit und deren Präsentation voraus. *
 § 12
 Prüfungsziel, Inhalte und Anforderungen
 1
@@ -192,11 +199,12 @@ Psychologie/Pädagogik und Naturwissenschaften mit Praktikum im
 Ausbildungsbereich Gesundheit,
 3.
 Psychologie/Pädagogik und Individuum und Gesellschaft im Ausbildungsbereich Soziale Arbeit,
-4.
-Psychologie/Pädagogik, Gestalten und Instrument im Ausbildungsbereich Erziehung und Gestaltung.
+4. * Psychologie/Pädagogik, Gestalterisches Werken, Bildnerisches Gestalten oder Musik im Ausbildungsbereich Erziehung und Gestaltung.
 2
-Die Fächer Musik und Instrument schliessen sich als Prüfungsfächer gegenseitig
-aus.
+…*
+2bis
+Das Grundlagenfach Musik und das berufsfeldbezogene Fach Musik sowie das
+Grundlagenfach Bildnerisches Gestalten und das berufsfeldbezogene Fach Bildnerisches Gestalten schliessen sich als Prüfungsfächer gegenseitig aus. *
 3
 Die Schülerinnen und Schüler teilen der Schulleitung bis spätestens sechs Monate
 vor Prüfungsbeginn die Prüfungsfächer ihrer Wahl gemäss Absatz 1 mit.
@@ -208,13 +216,15 @@ vor Prüfungsbeginn die Prüfungsfächer ihrer Wahl gemäss Absatz 1 mit.
 Art und Dauer der Prüfungen
 Die Prüfungsfächer Deutsch, Französisch, Italienisch sowie Englisch werden
 schriftlich und mündlich, Mathematik schriftlich, Bildnerisches Gestalten, Sport,
-Informatik sowie Gestalten praktisch und Instrument praktisch-mündlich geprüft.
-Die übrigen Prüfungsfächer werden mündlich geprüft.
+Informatik sowie Gestalterisches Werken praktisch und Instrument (im Rahmen des
+Grundlagenfachs Musik) praktisch-mündlich geprüft. Die übrigen Prüfungsfächer
+werden mündlich geprüft. *
 2
 Die schriftlichen sowie die praktischen Prüfungen in den Fächern Bildnerisches
-Gestalten, Informatik und Gestalten dauern drei Stunden. Im Fach Sport wird die
-Prüfungsdauer, soweit erforderlich, von der Prüfungskommission Fachmittelschule
-(Prüfungskommission FMS) festgelegt. Die übrigen Prüfungen dauern 15 Minuten.
+Gestalten, Informatik und Gestalterisches Werken dauern drei Stunden. Im Fach
+Sport wird die Prüfungsdauer, soweit erforderlich, von der Prüfungskommission
+Fachmittelschule (Prüfungskommission FMS) festgelegt. Die übrigen Prüfungen
+dauern 15 Minuten. *
 1
 
 § 15
@@ -227,13 +237,10 @@ Prüfungsnote dem ungerundeten Mittel der schriftlichen und mündlichen Note.
 § 16
 Verstösse gegen die Prüfungsordnung
 1
-Bei nachgewiesenen unredlichen Handlungen wird die ganze Abschlussprüfung
-auf Antrag der Prüfungskommission FMS durch das Departement Bildung, Kultur
-und Sport für ungültig erklärt. Die Kandidatinnen und Kandidaten sind vor Beginn
-der Prüfung von der Schulleitung darauf aufmerksam zu machen.
+Das BKS erklärt die ganze Abschlussprüfung für ungültig, wenn unredliche Handlungen begangen, insbesondere wenn unerlaubte Hilfsmittel mitgeführt werden, sowie bei unentschuldigtem Nichterscheinen zu einer der Prüfungen. Die Kandidatinnen und Kandidaten sind vor Beginn der Abschlussprüfung von der Schulleitung darauf aufmerksam zu machen. *
 2
 Die Prüfung kann am nächsten Prüfungstermin wiederholt werden, sofern es sich
-bei der ungültig erklärten Prüfung um den ersten Versuch gehandelt hat.
+bei der für ungültig erklärten Prüfung um den ersten Versuch gehandelt hat. *
 3
 Auf Gesuch kann das letzte Schuljahr wiederholt werden. In diesem Fall zählen die
 Zeugnisnoten des Wiederholungsjahrs für den Abschluss.
@@ -250,7 +257,6 @@ sechs Vertreterinnen beziehungsweise Vertreter der Höheren Fachschulen und
 von Fachhochschulen,
 c) * je ein Mitglied der Schulleitungen der Neuen Kantonsschule Aarau und der
 Kantonsschulen Wettingen und Wohlen, welches für die administrative Geschäftsführung der Fachmittelschule zuständig ist, mit beratender Stimme.
-
 5
 
 423.332
@@ -289,7 +295,6 @@ Abschlussfächer sind die Grundlagenfächer, die berufsfeldbezogenen Fächer der
 3. Klasse und die selbstständige Arbeit.
 § 20
 Abschlussnoten
-1
 In den geprüften Fächern wird die Abschlussnote aus dem Mittel von Vorschlagsund Prüfungsnote gebildet. Die Vorschlagsnote ist die Zeugnisnote des letzten Ausbildungsjahrs.
 2
 In den prüfungsfreien Fächern wird die Abschlussnote aus der Zeugnisnote des
@@ -299,6 +304,8 @@ Die Bewertung der selbstständigen Arbeit erfolgt aufgrund des Arbeitsprozesses,
 der schriftlichen oder schriftlich kommentierten Arbeit und ihrer Präsentation.
 4
 Die Abschlussnoten werden auf halbe oder ganze Noten gerundet. Bei einem Viertelswert wird auf die nächsthöhere halbe oder ganze Note gerundet.
+1
+
 § 21 *
 
 6
@@ -323,9 +330,8 @@ Das Departement Bildung, Kultur und Sport entscheidet über das Bestehen des
 Abschlusses und stellt den Fachmittelschulausweis aus.
 § 24
 Übertritt ans Gymnasium
-Schülerinnen und Schüler, welche in den Abschlussfächern einen Notendurchschnitt von mindestens 5 erreichen, können in die 3. Klasse des Gymnasiums übertreten. *
 1
-
+Schülerinnen und Schüler, welche in den Abschlussfächern einen Notendurchschnitt von mindestens 5 erreichen, können in die 3. Klasse des Gymnasiums übertreten. *
 § 25
 Wiederholung bei Nichtbestehen, Dispensation
 1
@@ -420,6 +426,7 @@ Anstelle der Prüfungsnoten werden in den Fremdsprachen die Ergebnisse der inter
 
 § 31
 Prüfungsfächer
+1
 Prüfungsfächer sind:
 a)
 Deutsch,
@@ -435,8 +442,6 @@ g) * …
 …*
 3
 …*
-1
-
 § 31a * Art und Dauer der Prüfungen
 1
 Die Fächer Deutsch, Französisch oder Englisch sowie Mathematik werden folgendermassen geprüft:
@@ -466,12 +471,12 @@ Gemeinsamer Europäischer Referenzrahmen
 § 33
 Verstösse gegen die Prüfungsordnung
 1
-Bei nachgewiesenen unredlichen Handlungen wird die ganze Fachmaturitätsprüfung auf Antrag der Prüfungskommission FMS durch das Departement Bildung,
-Kultur und Sport für ungültig erklärt. Die Kandidatinnen und Kandidaten sind vor
-Beginn der Prüfung von der Schulleitung darauf aufmerksam zu machen.
+Das BKS erklärt die ganze Fachmaturitätsprüfung für ungültig, wenn unredliche
+Handlungen begangen, insbesondere wenn unerlaubte Hilfsmittel mitgeführt werden, sowie bei unentschuldigtem Nichterscheinen zu einer der Prüfungen. Die Kandidatinnen und Kandidaten sind vor Beginn der Fachmaturitätsprüfung von der
+Schulleitung darauf aufmerksam zu machen. *
 2
 Die Prüfung kann am nächsten Prüfungstermin wiederholt werden, sofern es sich
-bei der ungültig erklärten Prüfung um den ersten Versuch gehandelt hat.
+bei der für ungültig erklärten Prüfung um den ersten Versuch gehandelt hat. *
 3
 Auf Gesuch kann der Fachmaturitätslehrgang wiederholt werden.
 § 34
@@ -507,7 +512,6 @@ die Summe der Notenabweichung von 4 nach unten nicht mehr als einen
 Punkt beträgt.
 § 37
 Wiederholung bei Nichtbestehen, Dispensation
-1
 Schülerinnen und Schüler, welche die Fachmaturität im ersten Versuch nicht bestehen, können die Prüfungen einmal am nächsten Prüfungstermin wiederholen. *
 2
 Sie können sich vom Unterrichtsbesuch und der Prüfung in denjenigen Fächern
@@ -516,6 +520,7 @@ dispensieren lassen, in welchen sie beim ersten Versuch mindestens die Note 5 er
 Die Note der Fachmaturitätsarbeit des ersten Versuchs wird übernommen.
 4
 Eine dritte Fachmaturitätsprüfung ist nicht gestattet.
+1
 
 10
 
@@ -593,7 +598,6 @@ vorliegt und
 c)
 die berufsspezifischen Zusatzleistungen (Sprachaufenthalt, Einführungs- und
 Vertiefungsmodul), sofern sie absolviert werden müssen, erbracht wurden.
-
 1
 
 5.3. Gemeinsame Bestimmungen
@@ -652,10 +656,17 @@ am Ende des Schuljahrs 2013/14 in den vorerwähnten Fächern jedoch einen Notend
 2
 Schülerinnen und Schüler, welche die Fachmaturität Pädagogik im Schuljahr
 2012/13 nicht bestehen, wiederholen den Fachmaturitätslehrgang und die Fachmaturitätsprüfung nach bisherigem Recht. *
-
+3
+Für Schülerinnen und Schüler des Bereichs Erziehung und Gestaltung, die ihre
+Ausbildung im Schuljahr 2017/18 begonnen haben, gelten die Bestimmungen des
+bisherigen Rechts, sofern sie dies wünschen. *
 13
 
 423.332
+4
+
+Für Schülerinnen und Schüler, die ihre Ausbildung vor dem Schuljahr 2018/19
+begonnen haben, gelten die Bestimmungen des bisherigen Rechts. *
 § 46
 Publikation und Inkrafttreten
 1
@@ -710,6 +721,25 @@ Beschluss
 28.10.2015
 28.10.2015
 03.05.2017
+09.05.2018
+09.05.2018
+09.05.2018
+09.05.2018
+09.05.2018
+09.05.2018
+09.05.2018
+09.05.2018
+09.05.2018
+09.05.2018
+09.05.2018
+09.05.2018
+09.05.2018
+09.05.2018
+09.05.2018
+09.05.2018
+09.05.2018
+09.05.2018
+09.05.2018
 
 Inkrafttreten
 01.05.2011
@@ -747,6 +777,25 @@ Inkrafttreten
 01.08.2016
 01.08.2016
 01.08.2017
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
 
 Element
 Titel 5.2.
@@ -784,6 +833,25 @@ Titel 6.
 § 35
 § 42
 § 4 Abs. 4
+§ 4 Abs. 1
+§ 4 Abs. 2
+§ 4 Abs. 3bis
+§ 4 Abs. 3ter
+§ 4 Abs. 4
+§ 4 Abs. 4bis
+§ 4 Abs. 5
+§ 11 Abs. 2
+§ 13 Abs. 1, lit. c), 4.
+§ 13 Abs. 2
+§ 13 Abs. 2bis
+§ 14 Abs. 1
+§ 14 Abs. 2
+§ 16 Abs. 1
+§ 16 Abs. 2
+§ 33 Abs. 1
+§ 33 Abs. 2
+§ 45a Abs. 3
+§ 45a Abs. 4
 
 Änderung
 geändert
@@ -821,6 +889,25 @@ aufgehoben
 aufgehoben
 aufgehoben
 geändert
+geändert
+geändert
+eingefügt
+eingefügt
+aufgehoben
+eingefügt
+geändert
+geändert
+geändert
+aufgehoben
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
 
 AGS Fundstelle
 AGS 2011/2-3
@@ -858,6 +945,25 @@ AGS 2016/3-3
 AGS 2016/3-3
 AGS 2016/3-3
 AGS 2017/5-21
+AGS 2018/4-19
+AGS 2018/4-19
+AGS 2018/4-19
+AGS 2018/4-19
+AGS 2018/4-19
+AGS 2018/4-19
+AGS 2018/4-19
+AGS 2018/4-18
+AGS 2018/4-19
+AGS 2018/4-19
+AGS 2018/4-19
+AGS 2018/4-19
+AGS 2018/4-19
+AGS 2018/4-18
+AGS 2018/4-18
+AGS 2018/4-18
+AGS 2018/4-18
+AGS 2018/4-19
+AGS 2018/4-19
 
 15
 
@@ -866,7 +972,22 @@ AGS 2017/5-21
 Änderungstabelle - Nach Paragraph
 Element
 § 2a
+§ 4 Abs. 1
+§ 4 Abs. 2
+§ 4 Abs. 3bis
+§ 4 Abs. 3ter
 § 4 Abs. 4
+§ 4 Abs. 4
+§ 4 Abs. 4bis
+§ 4 Abs. 5
+§ 11 Abs. 2
+§ 13 Abs. 1, lit. c), 4.
+§ 13 Abs. 2
+§ 13 Abs. 2bis
+§ 14 Abs. 1
+§ 14 Abs. 2
+§ 16 Abs. 1
+§ 16 Abs. 2
 § 17 Abs. 1, lit. c)
 § 17 Abs. 2, lit. f)
 § 17 Abs. 2, lit. g)
@@ -883,6 +1004,8 @@ Element
 § 31 Abs. 2
 § 31 Abs. 3
 § 31a
+§ 33 Abs. 1
+§ 33 Abs. 2
 § 34 Abs. 1
 § 34 Abs. 2
 § 35
@@ -900,12 +1023,29 @@ Titel 6.
 § 45a
 § 45a
 § 45a Abs. 2
+§ 45a Abs. 3
+§ 45a Abs. 4
 
 16
 
 Beschluss
 25.09.2013
+09.05.2018
+09.05.2018
+09.05.2018
+09.05.2018
 03.05.2017
+09.05.2018
+09.05.2018
+09.05.2018
+09.05.2018
+09.05.2018
+09.05.2018
+09.05.2018
+09.05.2018
+09.05.2018
+09.05.2018
+09.05.2018
 27.03.2013
 28.10.2015
 28.10.2015
@@ -922,6 +1062,8 @@ Beschluss
 27.03.2013
 27.03.2013
 27.03.2013
+09.05.2018
+09.05.2018
 27.03.2013
 27.03.2013
 28.10.2015
@@ -939,10 +1081,27 @@ Beschluss
 02.11.2011
 27.03.2013
 27.03.2013
+09.05.2018
+09.05.2018
 
 Inkrafttreten
 01.01.2014
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
 01.08.2017
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
 01.08.2013
 01.08.2016
 01.08.2016
@@ -959,6 +1118,8 @@ Inkrafttreten
 01.08.2013
 01.08.2013
 01.08.2013
+01.08.2018
+01.08.2018
 01.08.2013
 01.08.2013
 01.08.2016
@@ -976,11 +1137,28 @@ Inkrafttreten
 01.01.2012
 01.08.2013
 01.08.2013
+01.08.2018
+01.08.2018
 
 Änderung
 eingefügt
 geändert
 geändert
+eingefügt
+eingefügt
+geändert
+aufgehoben
+eingefügt
+geändert
+geändert
+geändert
+aufgehoben
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
 geändert
 eingefügt
 aufgehoben
@@ -996,6 +1174,8 @@ aufgehoben
 aufgehoben
 aufgehoben
 eingefügt
+geändert
+geändert
 geändert
 geändert
 aufgehoben
@@ -1013,10 +1193,27 @@ geändert
 eingefügt
 Titel geändert
 eingefügt
+eingefügt
+eingefügt
 
 AGS Fundstelle
 AGS 2013/7-16
+AGS 2018/4-19
+AGS 2018/4-19
+AGS 2018/4-19
+AGS 2018/4-19
 AGS 2017/5-21
+AGS 2018/4-19
+AGS 2018/4-19
+AGS 2018/4-19
+AGS 2018/4-18
+AGS 2018/4-19
+AGS 2018/4-19
+AGS 2018/4-19
+AGS 2018/4-19
+AGS 2018/4-19
+AGS 2018/4-18
+AGS 2018/4-18
 AGS 2013/3-15
 AGS 2016/3-3
 AGS 2016/3-3
@@ -1033,6 +1230,8 @@ AGS 2013/3-15
 AGS 2013/3-15
 AGS 2013/3-15
 AGS 2013/3-15
+AGS 2018/4-18
+AGS 2018/4-18
 AGS 2013/3-15
 AGS 2013/3-15
 AGS 2016/3-3
@@ -1050,3 +1249,5 @@ AGS 2011/6-19
 AGS 2011/6-19
 AGS 2013/3-15
 AGS 2013/3-15
+AGS 2018/4-19
+AGS 2018/4-19
