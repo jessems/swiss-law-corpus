@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "173.411.21"
 title: "Arrêté fixant la classification des fonctions et des tâches particulières du personnel de l’Etat"
 lang: "fr"
-version: "2017-08-01"
-source: "https://www.lexfind.ch/tolv/51220/fr"
+version: "2018-08-01"
+source: "https://www.lexfind.ch/tolv/51221/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9707"
 format: "pdf"
 ---
@@ -203,7 +203,7 @@ Collaborateur-trice scientifique IIb
 
 1.03.03
 
-Collaborateur-trice scientifique III
+Collaborateur-trice scientifique IIIa8)
 
 19
 
@@ -215,7 +215,7 @@ Collaborateur-trice scientifique IV
 
 1.03.05
 
-Membre APEA
+Collaborateur-trice scientifique IIIb8)
 
 20
 
@@ -262,10 +262,12 @@ Directeur-trice de crèche III
 16
 
 2.
-2.01.01
 
 ADMINISTRATION, DOCUMENTATION,
 FINANCES
+
+2.01.01
+
 Collaborateur-trice administratif-ve Ia
 
 1
@@ -303,6 +305,7 @@ Collaborateur-trice administratif-ve IIIa
 4
 
 173.411.21
+
 2.01.55
 
 Collaborateur-trice administratif-ve IIIb
@@ -436,6 +439,7 @@ Planificateur-trice des TIC
 5
 
 173.411.21
+
 3.03.01
 
 Architecte des TIC
@@ -782,6 +786,12 @@ Veilleur-se III
 
 6
 
+4.09.049)
+
+Auxiliaire de vie scolaire
+
+4
+
 4.10.01
 
 Conseiller-ère en santé sexuelle
@@ -826,15 +836,15 @@ Thérapeute III
 
 …7)
 
+8
+
+173.411.21
 4.13.01
 
 Coordinateur-trice de placement I
 
 10
 
-8
-
-173.411.21
 4.13.02
 
 Coordinateur-trice de placement II
@@ -1111,6 +1121,10 @@ Praticien-ne formateur-trice
 
 14
 
+Correspondant-e en matière de santé et sécurité9)
+
+13
+
 La rémunération complémentaire est arrêtée à 100 francs par mois, multipliée
 par la différence de classes entre la fonction du titulaire et l’évaluation de la
 tâche particulière.
@@ -1150,8 +1164,10 @@ humaines à l'adresse suivante : www.jura.ch/srh.
 5) Les descriptions de tâches particulières ne sont pas publiées dans le Recueil systématique
 du droit jurassien, mais peuvent être consultées sur le site internet du Service des
 ressources humaines à l'adresse suivante : www.jura.ch/srh.
-6) Nouvelle teneur selon le ch. I de l'arrêté du 13 juin 2017, en vigueur depuis le 1 er août 2017
+6) Nouvelle teneur selon le ch. I de l'arrêté du 13 juin 2017, en vigueur depuis le 1er août 2017
 7) Abrogé par le ch. I de l'arrêté du 13 juin 2017, en vigueur depuis le 1 er août 2017
+8) Nouvelle teneur selon le ch. I de l'arrêté du 3 juillet 2018, en vigueur depuis le 1 er août 2018
+9) Introduite par le ch. I de l'arrêté du 3 juillet 2018, en vigueur depuis le 1er août 2018
 2)
 
 12
