@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "IV B/4/8"
 title: "Verordnung über die Promotion an der Fachmittelschule"
 lang: "de"
-version: "2014-09-01"
-source: "https://www.lexfind.ch/tolv/34461/de"
+version: "2018-08-01"
+source: "https://www.lexfind.ch/tolv/34463/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6965"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 IV B/4/8
 Verordnung über die Promotion an der
 Fachmittelschule *
-Vom 7. Mai 2002 (Stand 1. September 2014)
+Vom 7. Mai 2002 (Stand 1. August 2018)
 
 Der Regierungsrat,
 gestützt auf Artikel 8 Absatz 2 der Schulordnung der Kantonsschule1), *
@@ -23,42 +23,40 @@ Art. 1 *
 
 Geltungsbereich
 
-1
-
 Die folgenden Bestimmungen gelten für alle in die Fachmittelschule Glarus
 aufgenommenen Lernenden.
+1
+
 Art. 2
 
 Zeugnisse
 
-1
-
 Die Lernenden erhalten auf Ende des ersten Semesters ein Semesterzeugnis und auf Ende des Schuljahres ein Jahreszeugnis.
 2
-Die Leistungen werden in ganzen oder halben Noten mit folgender Bedeutung bewertet: 6 = sehr gut, 5 = gut, 4 = genügend, 3 = ungenügend,
+Die Leistungen werden in ganzen oder halben Noten mit folgender Bedeu tung bewertet: 6 = sehr gut, 5 = gut, 4 = genügend, 3 = ungenügend,
 2 = schwach, 1 = sehr schwach.
 3
 Bei den Freifächern kann an Stelle einer Note im Zeugnis «besucht» eingetragen werden.
+1
+
 Art. 3
 
 Beurteilungsblätter
-
-1
 
 Auf Ende eines Semesters erhalten die Lernenden ein Beurteilungsblatt,
 das über das Arbeits- und Sozialverhalten Auskunft gibt.
 2
 Das Arbeitsverhalten wird in den einzelnen Fächern und das Sozialverhalten gesamthaft mit den Ausdrücken gut, genügend und ungenügend bewertet.
+1
 
 2. Promotionsentscheide
 Art. 4 *
 
 Promotionstermine
 
-1
-
 Die Promotionen fallen für die 1. und 2. Klassen auf das Ende des Schuljahres; für die 3. Klasse gibt es keine Promotionsentscheide, sondern die
 Abschlussprüfung.
+1
 
 1)
 
@@ -73,23 +71,19 @@ Art. 5
 
 Massgebende Fächer
 
-1
-
 Für die Promotion sind die folgenden Fächer massgebend: 1. Klasse: alle
 Grundlagenfächer; 2. Klasse: alle Grundlagenfächer und die obligatorischen
 berufsfeldbezogenen Fächer des gewählten Berufsfeldes.
 2
-Im Lernbereich «Sprachen/Kommunikation» muss entweder Italienisch
-oder Französisch als zweites promotionswirksames Fach neben Englisch
-gewählt werden.
+…… *
 3
 Im Berufsfeld Erziehung werden die Noten des Instrumentalunterrichts in
 der Note der Musik mitberücksichtigt.
+1
+
 Art. 6
 
 Promotionsbedingungen
-
-1
 
 Für eine definitive Promotion müssen folgende Bedingungen erfüllt sein:
 a.
@@ -104,11 +98,11 @@ Das Arbeitsverhalten darf höchstens in drei Fächern ungenügend und
 das Sozialverhalten muss gesamthaft mindestens genügend sein.
 2
 Wenn die Promotionsbedingungen am Ende der 1. und 2. Klasse nicht erfüllt sind, erfolgt direkte Nichtpromotion.
+1
+
 Art. 7
 
 Repetition
-
-1
 
 Nicht promovierte Lernende können die vorhergehende Klasse wiederholen und werden dort definitiv aufgenommen.
 2
@@ -118,24 +112,25 @@ Eine Wiederholung im Anschluss an eine nicht bestandene Abschlussprüfung zählt
 4
 Wird bei einer Repetition das gewählte Berufsfeld nicht angeboten, so
 muss ein neues Berufsfeld gewählt und nachgearbeitet werden.
+1
+
 Art. 8
 
 Entscheidungsinstanz
 
-1
-
 Über die Promotion entscheidet der Klassenkonvent.
+2
 Bei Vorliegen besonderer Umstände kann der Klassenkonvent zu Gunsten
 der Lernenden von den Vorschriften der Artikel 6 und 7 abweichen.
-2
+1
 
 Art. 9
-1
 
 Information
 
 Die Klassenlehrperson bespricht mit den Lernenden das Zeugnis und das
 Beurteilungsblatt.
+1
 
 2
 
@@ -145,19 +140,19 @@ Art. 10
 
 Wechsel des Berufsfeldes
 
-1
-
 Während der 2. Klasse kann ein Wechsel des Berufsfeldes auf ein schriftliches, begründetes Gesuch hin durch die Schulleitung bewilligt werden.
 2
 Nach der 2. Klasse ist ein Wechsel des Berufsfeldes unzulässig, es sei
 denn, er werde durch eine Repetition erzwungen.
+1
+
 Art. 11 *
 
 Abwesenheit
 
+Das dritte Schuljahr muss an der Fachmittelschule Glarus absolviert werden.
 1
 
-Das dritte Schuljahr muss an der Fachmittelschule Glarus absolviert werden.
 Art. 12
 1
 
@@ -178,12 +173,11 @@ Art. 15
 
 Inkrafttreten
 
-1
-
 Diese Verordnungt tritt am 1. August 2002 in Kraft und ersetzt das Promotionsreglement für die Diplommittelschule vom 14. November 1989. *
 2
 Die Klasse 5u (Schuljahr 2002/03) wird noch nach dem früheren Reglement
 promoviert.
+1
 
 3
 
@@ -300,6 +294,16 @@ geändert
 
 SBE 2014 55
 
+29.08.2017
+
+01.08.2018
+
+Art. 5 Abs. 2
+
+aufgehoben
+
+SBE 2017 17
+
 4
 
 IV B/4/8
@@ -364,6 +368,16 @@ Art. 4
 totalrevidiert
 
 SBE IX/2 134
+
+Art. 5 Abs. 2
+
+29.08.2017
+
+01.08.2018
+
+aufgehoben
+
+SBE 2017 17
 
 Art. 7 Abs. 3
 
