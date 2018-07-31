@@ -3,1004 +3,2342 @@ jurisdiction: "AI"
 number: "416.011"
 title: "Standeskommissionsbeschluss über Ausbildungsbeiträge"
 lang: "de"
-version: "2017-05-01"
-source: "https://www.lexfind.ch/tolv/5125/de"
+version: "2018-08-01"
+source: "https://www.lexfind.ch/tolv/189428/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1386"
 format: "pdf"
 ---
 
-Gesetzessammlung Appenzell I. Rh. – Mai 2017
+Kanton Appenzell Innerrhoden
 
 416.011
 
-1
-
-Standeskommissionsbeschluss
-über Ausbildungsbeiträge
-vom 5. Juli 19941
-
+Standeskommissionsbeschluss über
+Ausbildungsbeiträge
+vom 5. Juli 1994 (Stand 1. August 2018)
 Die Standeskommission des Kantons Appenzell I. Rh.,
-gestützt auf Art. 2 der Verordnung über Ausbildungsbeiträge vom 20. Juni 1994,
+gestützt auf Art. 2 der Verordnung über Ausbildungsbeiträge vom 20. Juni
+1994,
 beschliesst:
-Art. 12
-1
+Art. 1
+
+Ausbildungs- und Lebenshaltungskosten
 
 Als anrechenbare Ausbildungs- und Lebenshaltungskosten werden folgende Beträge pro Jahr (zwei Semester) anerkannt (für einsemestrige Ausbildungen reduzieren sich die Beiträge um die Hälfte).
-1.
+1
+
+1. *
+
+2.
+
+Ausbildungskosten:
+Fr.
+a) *
+Schul- oder Studiengelder sowie Einschreibund Prüfungsgebühren
+ausgewiesene Kosten
+b) *
+Lehrmittel, Schulmaterial und Exkursionen:
+ausgewiesene
+Kosten, max. 2'500.-Lebenshaltungskosten:
+a) *
+Unterkunft und Verpflegung zu Hause
+3'600.-b) *
+Unterkunft und Verpflegung zu Hause mit auswärtigem Mittagessen
+5'200.-c) *
+Unterkunft und Verpflegung auswärts
+13'200.-d) *
+Unterkunft und Verpflegung für Verheiratete
+18'000.-e) *
+Reisespesen (günstigste Variante mit öffentlichen Verkehrsmitteln, 2. Kl.) ausgewiesene Kosten, max. GA
+f) *
+Kleidung und Wäsche
+1'000.-g) *
+Versicherungen
+1'000.-h) *
+Taschengeld für Minderjährige
+600.-i) *
+Taschengeld für Volljährige
+1'200.--
+
+1
+* vgl. Änderungstabelle am Schluss des Erlasses
+
+416.011
+
+Kanton Appenzell Innerrhoden
+
+Auswärtige Unterkunft und Verpflegung gemäss Abs. 1 Ziff. 2 lit. c dieses
+Artikels kann nur dann geltend gemacht werden, wenn der Ausbildungsort
+vom Wohnort der Eltern des Bewerbers1) aus nicht innerhalb einer Stunde
+mit öffentlichen Verkehrsmitteln erreicht werden kann. *
+2
+
+Bietet eine Ausbildungsstätte ein Internat an, können nur diese Pensionskosten geltend gemacht werden.
+3
+
+Art. 2 *
+
+Grundlage für die Berechnung von Stipendien und Studiendarlehen
+
+Massgeblich für die zumutbaren jährlichen Leistungen der Eltern, des Bewerbers oder anderer gesetzlich Verpflichteter ist die letzte rechtskräftige
+Steuereinschätzung.
+1
+
+Liegt die letzte definitive Steuereinschätzung mehr als drei Jahre zurück,
+so wird aufgrund derselben provisorisch entschieden. Die Auszahlung, die
+sich auf diesen Entscheid stützt, kann um 20% gekürzt werden.
+2
+
+Der Gesuchsteller ist auf die Konsequenzen des provisorischen Entscheides besonders aufmerksam zu machen.
+3
+
+Das Erziehungsdepartement kommt auf den provisorischen Entscheid zurück und entscheidet definitiv, sobald eine rechtskräftige Steuereinschätzung
+vorliegt, die weniger als drei Jahre zurückliegt.
+4
+
+Art. 2a *
+
+Provisorische Stipendiengutsprache bei Härtefällen
+
+Sind seit der letzten definitiven Steuereinschätzung in den Einkommensund Vermögensverhältnissen der Eltern bzw. des Gesuchstellers besondere
+Verhältnisse im Sinne von Art. 167 Abs. 1 StG eingetreten, so wird eine provisorische Stipendiengutsprache vorgenommen.
+1
+
+Das Erziehungsdepartement kommt auf den provisorischen Entscheid zurück und entscheidet definitiv, sobald eine rechtskräftige Steuereinschätzung
+vorliegt, welche die neuen Verhältnisse berücksichtigt.
+2
+
+1)
+
+2
+
+Die Verwendung der männlichen Bezeichnungen gilt sinngemäss für beide Geschlechter.
+
+Kanton Appenzell Innerrhoden
+Art. 3 *
+
+416.011
+
+Zumutbare Elternbeiträge
+
+Das für die Berechnung der zumutbaren jährlichen Leistungen der Eltern
+des Bewerbers anrechenbare Einkommen entspricht dem steuerpflichtigen
+Einkommen zuzüglich 10% des steuerpflichtigen Vermögens.
+1
+
+Die zumutbaren jährlichen Elternbeiträge sind im Anhang 1 und 2 dieses
+Standeskommissionsbeschlusses festgesetzt.
+2
+
+3
+
+Den Eltern gleichgestellt sind
+
 a)
 b)
-2.
+
+der überlebende Elternteil und, wenn die Erbschaft noch nicht geteilt
+ist, die Erbengemeinschaft.
+Stief- und Pflegeeltern.
+
+Sofern die Eltern geschieden sind, sind die Einkommens- und Vermögensverhältnisse des Inhabers der elterlichen Sorge massgebend, es sei denn,
+der andere Elternteil trägt die Ausbildungskoten ganz oder teilweise.
+4
+
+Ist ein Elternteil eines Bewerbers geschieden und wieder verheiratet oder
+hat er sich nach Auflösung einer eingetragenen Partnerschaft verheiratet
+oder eine neue Partnerschaft eintragen lassen, wird das gemeinsame anrechenbare Einkommen des Ehepaares bzw. der eingetragenen Partner durch
+Zwei geteilt. Von den für die Bewerberin oder den Bewerber zustehenden
+Alimenten werden 2/3 als Eigenleistung angerechnet.
+5
+
+Art. 4
+
+Aufteilung der zumutbaren Elternbeiträge
+
+Stehen weitere Kinder in einer beruflichen Ausbildung, sind die zumutbaren
+Elternbeiträge durch die Anzahl der sich in beruflicher Ausbildung befindenden Kinder zu teilen.
+1
+
+Bei Bewerbern gemäss Art. 8 Abs. 3 des Gesetzes über Ausbildungsbeiträge gilt diese Regelung nicht. *
+2
+
+Art. 5 *
+
+Eigenleistungen des Bewerbers oder der Bewerberin
+
+Zwei Drittel des Nettoeinkommens eines Bewerbers mit vertraglichem Ausbildungslohn wird als Eigenleistung angerechnet.
+1
+
+Bei berufsbegleitender Ausbildung werden 2/3 des steuerpflichtigen Einkommens des Bewerbers als Eigenleistung angerechnet.
+2
+
+Verheirateten oder in eingetragener Partnerschaft lebenden Bewerbern
+werden 1/4 des gemeinsamen steuerpflichtigen Einkommens als Eigenleistung angerechnet.
+3
+
+3
+
+416.011
+
+Kanton Appenzell Innerrhoden
+
+Das steuerbare Vermögen wird als Eigenleistung auf die voraussichtlichen
+Ausbildungsjahre verteilt.
+4
+
+Bewerber, welche erwerbstätig waren, bzw. welchen eine Erwerbstätigkeit
+zugemutet werden durfte, werden ab Mündigkeit
+5
+
+a)
+b)
+
+für die ersten 24 Monate Erwerbstätigkeit je Fr. 100.-für die weiteren Monate Erwerbstätigkeit je Fr. 200.--
+
+Ersparnisse zugemutet, wobei diese als Eigenleistung auf die voraussichtlichen Ausbildungsjahre verteilt werden.
+Art. 6 *
+
+Ausnahmefälle
+
+In Ausnahmefällen entscheidet die Stipendienkommission über die zumutbaren Eigenleistungen des Bewerbers, die zumutbaren Leistungen der Eltern oder anderer gesetzlich Verpflichteter.
+1
+
+Art. 7 *
+
+Studiendarlehen
+
+Studiendarlehen werden in der Regel nur mündigen Bewerbern zugesprochen.
+1
+
+Sie sind innert zehn Jahren nach Abschluss der Ausbildung zurückzuzahlen.
+2
+
+Mit der Rückzahlung ist spätestens ab drittem Jahr nach Abschluss der
+Ausbildung zu beginnen.
+3
+
+Die Rückzahlung hat in jährlichen Raten zu erfolgen. Diese betragen mindestens 1/10 der Darlehensschuld, sofern die Rückzahlung sofort nach Abschluss der Ausbildung, und mindestens 1/7 der Darlehensschuld, sofern ab
+drittem Jahr nach Abschluss der Ausbildung mit der Rückzahlung begonnen
+wird.
+4
+
+Studiendarlehen sind nach Abschluss der Ausbildung zum Satz für 1. Hypotheken der Appenzeller Kantonalbank zu verzinsen.
+5
+
+Art. 8
+1
+
+Die Stipendienkommission kann in besonderen Fällen:
+
+a)
+b)
+
+4
+
+Besondere Fälle
+die Verzinsung ab Bezug eines Studiendarlehens anordnen;
+den fälligen Darlehenszins kapitalisieren lassen.
+
+Kanton Appenzell Innerrhoden
+Art. 9 *
+
+416.011
+
+Verweigerung des Elternbeitrages
+
+Kann ein Bewerber den zugemuteten Elternbeitrag aus familiären Gründen
+nicht erhältlich machen, kann ihm die Stipendienkommission ein Studiendarlehen in gleicher Höhe gewähren.
+1
+
+Art. 10
+
+Höchstbetrag der Ausbildungsbeiträge *
+
+Stipendium und Studiendarlehen zusammen dürfen die anrechenbaren
+Kosten nicht überschreiten.
+1
+
+Art. 11 *
+1
+
+Schulgelder
+
+Schulgeldbeiträge werden ausgerichtet an:
+
+a)
+b)
+c) *
+
+Ausbildungsstätten, mit deren Träger Vereinbarungen bestehen;
+Ausbildungsstätten, welche in interkantonalen Vereinbarungen erfasst sind;
+Internationale Hochschule für Physiotherapie Landquart - THIM.
+
+Auf die Rückzahlung von Schulgeldern wird verzichtet, soweit das Schulgeld den gemäss Anhang 4 festgelegten Selbstbehalt vom massgeblichen
+Gesamteinkommen überschreitet. In Härtefällen kann davon abgewichen
+werden. *
+2
+
+Das Gesamteinkommen umfasst folgende Positionen der letzten definitiven
+Steuerveranlagung: *
+3
+
 a)
 b)
 c)
 d)
 e)
 f)
-g)
-h)
 
-Ausbildungskosten
-Schul- und/oder Studiengelder sowie
-Einschreib- und Prüfungsgebühren
-Lehrmittel und Schulmaterial
+das steuerpflichtige Gesamteinkommen;
+10% des steuerpflichtigen Gesamtvermögens;
+Unterhalts- und Verwaltungskosten für Grundstücke des Privatvermögens, soweit sie den Pauschalabzug von 20% der entsprechenden
+Erträge übersteigen;
+Beiträge an anerkannte Formen der gebundenen Selbstvorsorge
+(Säule 3a);
+Einkaufsbeiträge an Einrichtungen der beruflichen Vorsorge;
+sämtliche Einkommen, die über das Bundesgesetz über Massnahmen zur Bekämpfung der Schwarzarbeit vom 17. Juni 2005 (BGSH)
+abgerechnet werden.
 
-Fr.
-ausgewiesene Kosten
-max. 1000.—
-
-Lebenshaltungskosten
-Fr.
-Unterkunft und Verpflegung zu Hause
-3600.—
-Unterkunft und Verpflegung zu Hause
-mit auswärtigem Mittagessen
-max. 5100.—
-Unterkunft und Verpflegung auswärts
-max. 10000.—
-Unterkunft und Verpflegung für Verheiratete
-max. 16000.—
-Reisespesen (günstigste Variante mit öffentlichen
-Verkehrsmitteln, 2. Kl.)
-ausgewiesene Kosten, max. GA
-Kleidung und Wäsche
-max. 1000.—
-Versicherungen
-max. 1000.—
-Taschengeld für Unmündige
-600.—
-Taschengeld für Mündige
-1200.—
-
-2
-
-Auswärtige Unterkunft und Verpflegung gemäss Abs. 1 Ziff. 2 lit. c dieses Artikels
-kann nur dann geltend gemacht werden, wenn der Ausbildungsort vom Wohnort der
-Eltern des Bewerbers* aus nicht innerhalb einer Stunde mit öffentlichen Verkehrsmitteln erreicht werden kann.
-3
-
-Bietet eine Ausbildungsstätte ein Internat an, können nur diese Pensionskosten
-geltend gemacht werden.
-1 Mit Revisionen vom 18. April 2000, 3. Februar 2004, 27. Juni 2006, 12. September 2006, 20. Februar 2007, 9. Oktober 2007, 11. August 2008 und Mai 2017.
-2 Abgeändert (Abs. 2) durch StKB vom 24. Oktober 2006.
-* Die Verwendung der männlichen Bezeichnungen gilt sinngemäss für beide Geschlechter.
-
-Ausbildungsund Lebenshaltungskosten
-
-Gesetzessammlung Appenzell I. Rh. – November 2012
-
-416.011
-
-2
-
-Art. 21
-Grundlage für
-die Berechnung
-von Stipendien
-und Studiendarlehen
-
-1
-
-Massgeblich für die zumutbaren jährlichen Leistungen der Eltern, des Bewerbers
-oder anderer gesetzlich Verpflichteter ist die letzte rechtskräftige Steuereinschätzung.
-2
-
-Liegt die letzte definitive Steuereinschätzung mehr als drei Jahre zurück, so wird
-aufgrund derselben provisorisch entschieden. Die Auszahlung, die sich auf diesen
-Entscheid stützt, kann um 20 % gekürzt werden.
-3
-
-Der Gesuchsteller ist auf die Konsequenzen des provisorischen Entscheides besonders aufmerksam zu machen.
+Lebt der Antragsteller im Konkubinat, werden die massgebenden Gesamteinkommen beider Konkubinatspartner zusammengezählt. *
 4
 
-Das Erziehungsdepartement kommt auf den provisorischen Entscheid zurück und
-entscheidet definitiv, sobald eine rechtskräftige Steuereinschätzung vorliegt, die
-weniger als drei Jahre zurückliegt.
-Art. 2a2
-Provisorische
-Stipendiengutsprache bei Härtefällen
-
-1
-
-Sind seit der letzten definitiven Steuereinschätzung in den Einkommens- und Vermögensverhältnissen der Eltern bzw. des Gesuchstellers besondere Verhältnisse
-im Sinne von Art. 167 Abs. 1 StG eingetreten, so wird eine provisorische Stipendiengutsprache vorgenommen.
-2
-
-Das Erziehungsdepartement kommt auf den provisorischen Entscheid zurück und
-entscheidet definitiv, sobald eine rechtskräftige Steuereinschätzung vorliegt, welche
-die neuen Verhältnisse berücksichtigt.
-Art. 33
-Zumutbare Elternbeiträge
-
-1
-
-Das für die Berechnung der zumutbaren jährlichen Leistungen der Eltern des Bewerbers anrechenbare Einkommen entspricht dem steuerpflichtigen Einkommen
-zuzüglich 10% des steuerpflichtigen Vermögens.
-2
-
-Die zumutbaren jährlichen Elternbeiträge sind im Anhang l und II dieses Standeskommissionsbeschlusses festgesetzt.
-3
-
-Den Eltern gleichgestellt sind
-a) der überlebende Elternteil und, wenn die Erbschaft noch nicht geteilt ist, die
-Erbengemeinschaft.
-b) Stief- und Pflegeeltern.
-
-1 Abgeändert durch StKB vom 18. April 2000, 27. Juni 2006 und 24. Oktober 2006.
-2 Eingefügt durch StKB vom 9. Oktober 2007.
-3 Eingefügt (Abs. 6) durch StKB vom 18. April 2000. Aufgehoben (bisheriger Abs. 2) durch StKB vom
-3. Februar 2004 (Inkrafttreten: 1. August 2004). Abgeändert (Abs. 4) durch StKB vom 27. Juni 2006.
-Abgeändert (Abs. 5) durch StKB vom 12. September 2006 (Inkrafttreten: 1. Januar 2007). Abgeändert durch StKB vom 24. Oktober 2006.
-
-Gesetzessammlung Appenzell I. Rh. – Mai 2017
-3
-
-416.011
-
-4
-
-Sofern die Eltern geschieden sind, sind die Einkommens- und Vermögensverhältnisse des Inhabers der elterlichen Sorge massgebend, es sei denn, der andere Elternteil trägt die Ausbildungskoten ganz oder teilweise.
-5
-
-Ist ein Elternteil eines Bewerbers geschieden und wieder verheiratet oder hat er
-sich nach Auflösung einer eingetragenen Partnerschaft verheiratet oder eine neue
-Partnerschaft eintragen lassen, wird das gemeinsame anrechenbare Einkommen
-des Ehepaares bzw. der eingetragenen Partner durch Zwei geteilt. Von den für die
-Bewerberin oder den Bewerber zustehenden Alimenten werden 2/3 als Eigenleistung angerechnet.
-Art. 41
-1
-
-Stehen weitere Kinder in einer beruflichen Ausbildung, sind die zumutbaren Elternbeiträge durch die Anzahl der sich in beruflicher Ausbildung befindenden Kinder zu
-teilen.
-
-Aufteilung der
-zumutbaren Elternbeiträge
-
-2
-
-Bei Bewerbern gemäss Art. 8 Abs. 3 des Gesetzes über Ausbildungsbeiträge gilt
-diese Regelung nicht.
-Art. 52
-1
-
-Zwei Drittel des Nettoeinkommens eines Bewerbers mit vertraglichem Ausbildungslohn wird als Eigenleistung angerechnet.
-2
-
-Bei berufsbegleitender Ausbildung werden 2/3 des steuerpflichtigen Einkommens
-des Bewerbers als Eigenleistung angerechnet.
-3
-
-Verheirateten oder in eingetragener Partnerschaft lebenden Bewerbern werden 1/4
-des gemeinsamen steuerpflichtigen Einkommens als Eigenleistung angerechnet.
-4
-
-Das steuerbare Vermögen wird als Eigenleistung auf die voraussichtlichen Ausbildungsjahre verteilt.
-5
-
-Bewerber, welche erwerbstätig waren, bzw. welchen eine Erwerbstätigkeit zugemutet werden durfte, werden ab Mündigkeit
-a) für die ersten 24 Monate Erwerbstätigkeit je Fr. 100.—
-b) für die weiteren Monate Erwerbstätigkeit je Fr. 200.—
-Ersparnisse zugemutet, wobei diese als Eigenleistung auf die voraussichtlichen
-Ausbildungsjahre verteilt werden.
-
-1 Abgeändert (Abs. 2) durch StKB vom 24. Oktober 2006 und 20. November 2012.
-2 Aufgehoben (bisheriger Abs. 5) durch StKB vom 3. Februar 2004 (Inkrafttreten: 1. August 2004).
-Abgeändert (Abs. 3) durch StKB vom 12. September 2006 (Inkrafttreten: 1. Januar 2007). Abgeändert durch StKB vom 24. Oktober 2006.
-
-Eigenleistungen
-des Bewerbers
-oder der Bewerberin
-
-Gesetzessammlung Appenzell I. Rh. – November 2012
-
-416.011
-
-4
-
-Art. 61
-Ausnahmefälle
-
-In Ausnahmefällen entscheidet die Stipendienkommission über die zumutbaren Eigenleistungen des Bewerbers, die zumutbaren Leistungen der Eltern oder anderer
-gesetzlich Verpflichteter.
-Art. 72
-
-Studiendarlehen
-
-1
-
-Studiendarlehen werden in der Regel nur mündigen Bewerbern zugesprochen.
-
-2
-
-Sie sind innert zehn Jahren nach Abschluss der Ausbildung zurückzuzahlen.
-
-3
-
-Mit der Rückzahlung ist spätestens ab drittem Jahr nach Abschluss der Ausbildung
-zu beginnen.
-4
-
-Die Rückzahlung hat in jährlichen Raten zu erfolgen. Diese betragen mindestens
-1/10 der Darlehensschuld, sofern die Rückzahlung sofort nach Abschluss der Ausbildung, und mindestens 1/7 der Darlehensschuld, sofern ab drittem Jahr nach Abschluss der Ausbildung mit der Rückzahlung begonnen wird.
-5
-
-Studiendarlehen sind nach Abschluss der Ausbildung zum Satz für 1. Hypotheken
-der Appenzeller Kantonalbank zu verzinsen.
-Art. 8
-Besondere Fälle
-
-Die Stipendienkommission kann in besonderen Fällen:
-a) die Verzinsung ab Bezug eines Studiendarlehens anordnen;
-b) den fälligen Darlehenszins kapitalisieren lassen.
-Art. 93
-
-Verweigerung
-des Elternbeitrages
-
-Kann ein Bewerber den zugemuteten Elternbeitrag aus familiären Gründen nicht
-erhältlich machen, kann ihm die Stipendienkommission ein Studiendarlehen in gleicher Höhe gewähren.
-Art. 10
-
-Höchstbetrag der
-Ausbildungsbeiträge
-
-Stipendium und Studiendarlehen zusammen dürfen die anrechenbaren Kosten nicht
-überschreiten.
-
-1 Abgeändert durch StKB vom 24. Oktober 2006.
-2 Abgeändert (Abs. 5) durch StKB vom 27. Juni 2006. Abgeändert durch StKB vom 24. Oktober 2006.
-3 Abgeändert durch StKB vom 24. Oktober 2006.
-
-Gesetzessammlung Appenzell I. Rh. – Mai 2017
 5
 
 416.011
 
-Art. 111
-1
+Kanton Appenzell Innerrhoden
 
-Schulgeldbeiträge werden ausgerichtet an:
-a) Ausbildungsstätten, mit deren Träger Vereinbarungen bestehen;
-b) Ausbildungsstätten, welche in interkantonalen Vereinbarungen erfasst sind;
-c) weitere von der Standeskommission gemäss Anhang III anerkannte Ausbildungsstätten.
-2
-Auf die Rückzahlung von Schulgeldern wird verzichtet, soweit das Schulgeld den
-gemäss Anhang IV festgelegten Selbstbehalt vom massgeblichen Gesamteinkommen überschreitet. In Härtefällen kann davon abgewichen werden.
-
-Schulgelder
-
-3
-
-Das Gesamteinkommen umfasst folgende Positionen der letzten definitiven Steuerveranlagung:
-a) das steuerpflichtige Gesamteinkommen;
-b) 10% des steuerpflichtigen Gesamtvermögens;
-c) Unterhalts- und Verwaltungskosten für Grundstücke des Privatvermögens, soweit sie den Pauschalabzug von 20% der entsprechenden Erträge übersteigen;
-d) Beiträge an anerkannte Formen der gebundenen Selbstvorsorge (Säule 3a);
-e) Einkaufsbeiträge an Einrichtungen der beruflichen Vorsorge;
-f) sämtliche Einkommen, die über das Bundesgesetz über Massnahmen zur Bekämpfung der Schwarzarbeit vom 17. Juni 2005 (BGSH) abgerechnet werden.
-4
-
-Lebt der Antragsteller im Konkubinat, werden die massgebenden Gesamteinkommen beider Konkubinatspartner zusammengezählt.
+Liegt noch keine definitive Steuerveranlagung vor oder liegt die letzte mehr
+als drei Jahre zurück, wird der Entscheid aufgeschoben, bis eine neue Steuerveranlagung vorliegt. *
 5
 
-Liegt noch keine definitive Steuerveranlagung vor oder liegt die letzte mehr als drei
-Jahre zurück, wird der Entscheid aufgeschoben, bis eine neue Steuerveranlagung
-vorliegt.
-Art. 122
-Dieser Beschluss tritt nach Annahme durch die Standeskommission am 1. August
-1994 in Kraft.
-
-1 Abgeändert durch StKB vom 27. Juni 2006. Angefügt (Abs. 2 und 3) durch StKB vom 11. August
-2008 (Inkrafttreten: 1. August 2008). Abgeändert (Abs. 2 und 3) und eingefügt (Abs. 4 und 5) durch
-StKB vom 2. Mai 2017 (Inkrafttreten: 1. Mai 2017).
-2 Abgeändert durch StKB vom 24. Oktober 2006.
+Art. 12 *
 
 Inkrafttreten
 
-Gesetzessammlung Appenzell I. Rh. – November 2012
-
-416.011
+Dieser Beschluss tritt nach Annahme durch die Standeskommission am
+1. August 1994 in Kraft.
+1
 
 6
 
-Anhang l1
-Zumutbare Elternbeiträge bei Bewerbern, welche die Voraussetzungen von Art. 8
-Abs. 3 des Gesetzes über die Ausbildungsbeiträge nicht erfüllen.
+416.011
+
+Kanton Appenzell Innerrhoden
+
+Änderungstabelle – Nach Beschluss
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+cGS Publikation
+
+05.07.1994
+
+01.08.1994
+
+Erlass
+
+Erstfassung
+
+-
+
+18.04.2000
+
+18.04.2000
+
+Art. 2
+
+geändert
+
+-
+
+18.04.2000
+
+18.04.2000
+
+Art. 3
+
+geändert
+
+-
+
+03.02.2004
+
+01.08.2004
+
+Art. 3
+
+geändert
+
+-
+
+03.02.2004
+
+01.08.2004
+
+Art. 5
+
+geändert
+
+-
+
+27.06.2006
+
+27.06.2006
+
+Art. 2
+
+geändert
+
+-
+
+27.06.2006
+
+27.06.2006
+
+Art. 3
+
+geändert
+
+-
+
+27.06.2006
+
+27.06.2005
+
+Art. 7
+
+geändert
+
+-
+
+27.06.2006
+
+27.06.2006
+
+Art. 11
+
+geändert
+
+-
+
+27.06.2006
+
+27.06.2006
+
+Anhang 3
+
+Inhalt geändert
+
+-
+
+12.09.2006
+
+01.01.2007
+
+Art. 3
+
+geändert
+
+-
+
+12.09.2006
+
+01.01.2007
+
+Art. 5
+
+geändert
+
+-
+
+24.10.2006
+
+24.10.2006
+
+Art. 1 Abs. 2
+
+geändert
+
+-
+
+24.10.2006
+
+24.10.2006
+
+Art. 2
+
+geändert
+
+-
+
+24.10.2006
+
+24.10.2006
+
+Art. 3
+
+geändert
+
+-
+
+24.10.2006
+
+24.10.2006
+
+Art. 4 Abs. 2
+
+geändert
+
+-
+
+24.10.2006
+
+24.10.2006
+
+Art. 5
+
+geändert
+
+-
+
+24.10.2006
+
+24.10.2006
+
+Art. 6
+
+geändert
+
+-
+
+24.10.2006
+
+24.10.2006
+
+Art. 7
+
+geändert
+
+-
+
+24.10.2006
+
+24.10.2006
+
+Art. 9
+
+geändert
+
+-
+
+24.10.2006
+
+24.10.2006
+
+Art. 12
+
+geändert
+
+-
+
+24.10.2006
+
+24.10.2006
+
+Anhang 1
+
+Inhalt geändert
+
+-
+
+24.10.2006
+
+24.10.2006
+
+Anhang 2
+
+Inhalt geändert
+
+-
+
+20.02.2007
+
+20.02.2007
+
+Anhang 3
+
+Inhalt geändert
+
+-
+
+09.10.2007
+
+09.10.2007
+
+Art. 2a
+
+eingefügt
+
+-
+
+11.08.2008
+
+01.08.2008
+
+Art. 11 Abs. 2
+
+eingefügt
+
+-
+
+11.08.2008
+
+01.08.2008
+
+Art. 11 Abs. 3
+
+eingefügt
+
+-
+
+20.11.2012
+
+20.11.2012
+
+Art. 4 Abs. 2
+
+geändert
+
+-
+
+20.11.2012
+
+20.11.2012
+
+Anhang 1
+
+Inhalt geändert
+
+-
+
+20.11.2012
+
+20.11.2012
+
+Anhang 2
+
+Inhalt geändert
+
+-
+
+02.05.2017
+
+01.05.2017
+
+Art. 11 Abs. 2
+
+geändert
+
+-
+
+7
+
+416.011
+
+Kanton Appenzell Innerrhoden
+
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+cGS Publikation
+
+02.05.2017
+
+01.05.2017
+
+Art. 11 Abs. 3
+
+geändert
+
+-
+
+02.05.2017
+
+01.05.2017
+
+Art. 11 Abs. 4
+
+eingefügt
+
+-
+
+02.05.2017
+
+01.05.2017
+
+Art. 11 Abs. 5
+
+eingefügt
+
+-
+
+03.07.2018
+
+01.08.2018
+
+Art. 1 Abs. 1, 1.
+
+geändert
+
+----
+
+03.07.2018
+
+01.08.2018
+
+Art. 1 Abs. 1, 1., a) geändert
+
+----
+
+03.07.2018
+
+01.08.2018
+
+Art. 1 Abs. 1, 1., b) geändert
+
+----
+
+03.07.2018
+
+01.08.2018
+
+Art. 1 Abs. 1, 2., a) geändert
+
+----
+
+03.07.2018
+
+01.08.2018
+
+Art. 1 Abs. 1, 2., b) geändert
+
+----
+
+03.07.2018
+
+01.08.2018
+
+Art. 1 Abs. 1, 2., c)
+
+geändert
+
+----
+
+03.07.2018
+
+01.08.2018
+
+Art. 1 Abs. 1, 2., d) geändert
+
+----
+
+03.07.2018
+
+01.08.2018
+
+Art. 1 Abs. 1, 2., e) geändert
+
+----
+
+03.07.2018
+
+01.08.2018
+
+Art. 1 Abs. 1, 2., f)
+
+geändert
+
+----
+
+03.07.2018
+
+01.08.2018
+
+Art. 1 Abs. 1, 2., g) geändert
+
+----
+
+03.07.2018
+
+01.08.2018
+
+Art. 1 Abs. 1, 2., h) geändert
+
+----
+
+03.07.2018
+
+01.08.2018
+
+Art. 1 Abs. 1, 2., i)
+
+geändert
+
+----
+
+03.07.2018
+
+01.08.2018
+
+Art. 10
+
+Titel geändert
+
+----
+
+03.07.2018
+
+01.08.2018
+
+Art. 11 Abs. 1, c)
+
+geändert
+
+----
+
+03.07.2018
+
+01.08.2018
+
+Anhang 1
+
+Inhalt geändert
+
+----
+
+03.07.2018
+
+01.08.2018
+
+Anhang 2
+
+Inhalt geändert
+
+----
+
+03.07.2018
+
+01.08.2018
+
+Anhang 3
+
+aufgehoben
+
+----
+
+03.07.2018
+
+01.08.2018
+
+Anhang 4
+
+eingefügt
+
+----
+
+8
+
+416.011
+
+Kanton Appenzell Innerrhoden
+
+Änderungstabelle – Nach Artikel
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+cGS Publikation
+
+Erlass
+
+05.07.1994
+
+01.08.1994
+
+Erstfassung
+
+-
+
+Art. 1 Abs. 1, 1.
+
+03.07.2018
+
+01.08.2018
+
+geändert
+
+----
+
+Art. 1 Abs. 1, 1., a) 03.07.2018
+
+01.08.2018
+
+geändert
+
+----
+
+Art. 1 Abs. 1, 1., b) 03.07.2018
+
+01.08.2018
+
+geändert
+
+----
+
+Art. 1 Abs. 1, 2., a) 03.07.2018
+
+01.08.2018
+
+geändert
+
+----
+
+Art. 1 Abs. 1, 2., b) 03.07.2018
+
+01.08.2018
+
+geändert
+
+----
+
+Art. 1 Abs. 1, 2., c)
+
+03.07.2018
+
+01.08.2018
+
+geändert
+
+----
+
+Art. 1 Abs. 1, 2., d) 03.07.2018
+
+01.08.2018
+
+geändert
+
+----
+
+Art. 1 Abs. 1, 2., e) 03.07.2018
+
+01.08.2018
+
+geändert
+
+----
+
+Art. 1 Abs. 1, 2., f)
+
+03.07.2018
+
+01.08.2018
+
+geändert
+
+----
+
+Art. 1 Abs. 1, 2., g) 03.07.2018
+
+01.08.2018
+
+geändert
+
+----
+
+Art. 1 Abs. 1, 2., h) 03.07.2018
+
+01.08.2018
+
+geändert
+
+----
+
+Art. 1 Abs. 1, 2., i)
+
+03.07.2018
+
+01.08.2018
+
+geändert
+
+----
+
+Art. 1 Abs. 2
+
+24.10.2006
+
+24.10.2006
+
+geändert
+
+-
+
+Art. 2
+
+18.04.2000
+
+18.04.2000
+
+geändert
+
+-
+
+Art. 2
+
+27.06.2006
+
+27.06.2006
+
+geändert
+
+-
+
+Art. 2
+
+24.10.2006
+
+24.10.2006
+
+geändert
+
+-
+
+Art. 2a
+
+09.10.2007
+
+09.10.2007
+
+eingefügt
+
+-
+
+Art. 3
+
+18.04.2000
+
+18.04.2000
+
+geändert
+
+-
+
+Art. 3
+
+03.02.2004
+
+01.08.2004
+
+geändert
+
+-
+
+Art. 3
+
+27.06.2006
+
+27.06.2006
+
+geändert
+
+-
+
+Art. 3
+
+12.09.2006
+
+01.01.2007
+
+geändert
+
+-
+
+Art. 3
+
+24.10.2006
+
+24.10.2006
+
+geändert
+
+-
+
+Art. 4 Abs. 2
+
+24.10.2006
+
+24.10.2006
+
+geändert
+
+-
+
+Art. 4 Abs. 2
+
+20.11.2012
+
+20.11.2012
+
+geändert
+
+-
+
+Art. 5
+
+03.02.2004
+
+01.08.2004
+
+geändert
+
+-
+
+Art. 5
+
+12.09.2006
+
+01.01.2007
+
+geändert
+
+-
+
+Art. 5
+
+24.10.2006
+
+24.10.2006
+
+geändert
+
+-
+
+Art. 6
+
+24.10.2006
+
+24.10.2006
+
+geändert
+
+-
+
+Art. 7
+
+27.06.2006
+
+27.06.2005
+
+geändert
+
+-
+
+Art. 7
+
+24.10.2006
+
+24.10.2006
+
+geändert
+
+-
+
+9
+
+416.011
+
+Kanton Appenzell Innerrhoden
+
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+cGS Publikation
+
+Art. 9
+
+24.10.2006
+
+24.10.2006
+
+geändert
+
+-
+
+Art. 10
+
+03.07.2018
+
+01.08.2018
+
+Titel geändert
+
+----
+
+Art. 11
+
+27.06.2006
+
+27.06.2006
+
+geändert
+
+-
+
+Art. 11 Abs. 1, c)
+
+03.07.2018
+
+01.08.2018
+
+geändert
+
+----
+
+Art. 11 Abs. 2
+
+11.08.2008
+
+01.08.2008
+
+eingefügt
+
+-
+
+Art. 11 Abs. 2
+
+02.05.2017
+
+01.05.2017
+
+geändert
+
+-
+
+Art. 11 Abs. 3
+
+11.08.2008
+
+01.08.2008
+
+eingefügt
+
+-
+
+Art. 11 Abs. 3
+
+02.05.2017
+
+01.05.2017
+
+geändert
+
+-
+
+Art. 11 Abs. 4
+
+02.05.2017
+
+01.05.2017
+
+eingefügt
+
+-
+
+Art. 11 Abs. 5
+
+02.05.2017
+
+01.05.2017
+
+eingefügt
+
+-
+
+Art. 12
+
+24.10.2006
+
+24.10.2006
+
+geändert
+
+-
+
+Anhang 1
+
+24.10.2006
+
+24.10.2006
+
+Inhalt geändert
+
+-
+
+Anhang 1
+
+20.11.2012
+
+20.11.2012
+
+Inhalt geändert
+
+-
+
+Anhang 1
+
+03.07.2018
+
+01.08.2018
+
+Inhalt geändert
+
+----
+
+Anhang 2
+
+24.10.2006
+
+24.10.2006
+
+Inhalt geändert
+
+-
+
+Anhang 2
+
+20.11.2012
+
+20.11.2012
+
+Inhalt geändert
+
+-
+
+Anhang 2
+
+03.07.2018
+
+01.08.2018
+
+Inhalt geändert
+
+----
+
+Anhang 3
+
+27.06.2006
+
+27.06.2006
+
+Inhalt geändert
+
+-
+
+Anhang 3
+
+20.02.2007
+
+20.02.2007
+
+Inhalt geändert
+
+-
+
+Anhang 3
+
+03.07.2018
+
+01.08.2018
+
+aufgehoben
+
+----
+
+Anhang 4
+
+03.07.2018
+
+01.08.2018
+
+eingefügt
+
+----
+
+10
+
+Kanton Appenzell Innerrhoden
+
+416.011-A1
+
+Anhang 1: Zumutbare Elternbeiträge
+(Voraussetzungen nicht erfüllt)
+(Stand 20. November 2012)
+
+Zumutbare Elternbeiträge bei Bewerbern, welche die
+Voraussetzungen von Art. 8 Abs. 3 des Gesetzes über die
+Ausbildungsbeiträge nicht erfüllen.
 Anrechenbares Einkommen
 
 Zumutbarer Elternbeitrag
 
-bis Fr.
-ab Fr.
-Fr.
-Fr.
-Fr.
-Fr.
-Fr.
+bis Fr. 18000.--
 
-18000.—
-18000.—
-19000.—
-20000.—
-21000.—
-22000.—
-23000.—
+Fr. --.--
 
-Fr.
-Fr.
-Fr.
-Fr.
-Fr.
-Fr.
-Fr.
+ab Fr. 18000.--
 
-—.—
-500.—
-600.—
-700.—
-800.—
-900.—
-1000.—
+Fr. 500.--
 
-Fr.
-Fr.
-Fr.
-Fr.
-Fr.
+Fr. 19000.--
 
-24000.—
-25000.—
-26000.—
-27000.—
-28000.—
+Fr. 600.--
 
-Fr.
-Fr.
-Fr.
-Fr.
-Fr.
+Fr. 20000.--
 
-1200.—
-1400.—
-1600.—
-1800.—
-2000.—
+Fr. 700.--
 
-Fr.
-Fr.
-Fr.
-Fr.
-Fr.
+Fr. 21000.--
 
-29000.—
-30000.—
-31000.—
-32000.—
-33000.—
+Fr. 800.--
 
-Fr.
-Fr.
-Fr.
-Fr.
-Fr.
+Fr. 22000.--
 
-2300.—
-2600.—
-2900.—
-3200.—
-3500.—
+Fr. 900.--
 
-Fr.
-Fr.
-Fr.
-Fr.
-Fr.
+Fr. 23000.--
 
-34000.—
-35000.—
-36000.—
-37000.—
-38000.—
+Fr. 1000.--
 
-Fr.
-Fr.
-Fr.
-Fr.
-Fr.
+Fr. 24000.--
 
-3900.—
-4300.—
-4700.—
-5100.—
-5500.—
+Fr. 1200.--
 
-Fr.
-Fr.
-Fr.
-Fr.
-Fr.
+Fr. 25000.--
 
-39000.—
-40000.—
-41000.—
-42000.—
-43000.—
+Fr. 1400.--
 
-Fr.
-Fr.
-Fr.
-Fr.
-Fr.
+Fr. 26000.--
 
-6000.—
-6500.—
-7000.—
-7500.—
-8000.—
+Fr. 1600.--
 
-Je weitere Fr. 1000.— anrechenbares Einkommen erhöht sich der zumutbare Elternbeitrag um Fr. 600.—.
+Fr. 27000.--
 
-1 Abgeändert (Einleitungssatz) durch StKB vom 24. Oktober 2006 und 20. November 2012.
+Fr. 1800.--
 
-Gesetzessammlung Appenzell I. Rh. – Mai 2017
+Fr. 28000.--
 
-416.011
+Fr. 2000.--
 
-7
+Fr. 29000.--
 
-Anhang II1
-Zumutbare Elternbeiträge bei Bewerbern, welche die Voraussetzungen von Art. 8
-Abs. 3 des Gesetzes über die Ausbildungsbeiträge erfüllen.
+Fr. 2300.--
+
+Fr. 30000.--
+
+Fr. 2600.--
+
+Fr. 31000.--
+
+Fr. 2900.--
+
+Fr. 32000.--
+
+Fr. 3200.--
+
+Fr. 33000.--
+
+Fr. 3500.--
+
+Fr. 34000.--
+
+Fr. 3900.--
+
+Fr. 35000.--
+
+Fr. 4300.--
+
+Fr. 36000.--
+
+Fr. 4700.--
+
+Fr. 37000.--
+
+Fr. 5100.--
+
+1
+
+416.011-A1
+
+Kanton Appenzell Innerrhoden
+
+Fr. 38000.--
+
+Fr. 5500.--
+
+Fr. 39000.--
+
+Fr. 6000.--
+
+Fr. 40000.--
+
+Fr. 6500.--
+
+Fr. 41000.--
+
+Fr. 7000.--
+
+Fr. 42000.--
+
+Fr. 7500.--
+
+Fr. 43000.--
+
+Fr. 8000.--
+
+Je weitere Fr. 1000.-- anrechenbares Einkommen erhöht sich der zumutbare
+Elternbeitrag um Fr. 600.--.
+
+2
+
+Kanton Appenzell Innerrhoden
+
+416.011-A2
+
+Anhang 2: Zumutbare Elternbeiträge
+(Voraussetzungen erfüllt)
+(Stand 20. November 2012)
+
+Zumutbare Elternbeiträge bei Bewerbern, welche die
+Voraussetzungen von Art. 8 Abs. 3 des Gesetzes über die
+Ausbildungsbeiträge erfüllen.
 Anrechenbares Einkommen
 
 Zumutbare Elternbeiträge
 
-bis Fr.
+bis Fr. 36000.--
 
-36000.—
+Fr. –.--
 
-Fr.
+ab Fr. 36000.--
 
-–.—
+Fr. 500.--
 
-ab Fr.
-Fr.
-Fr.
-Fr.
-Fr.
-Fr.
+Fr. 38000.--
 
-36000.—
-38000.—
-40000.—
-42000.—
-44000.—
-46000.—
+Fr. 600.--
 
-Fr.
-Fr.
-Fr.
-Fr.
-Fr.
-Fr.
+Fr. 40000.--
 
-500.—
-600.—
-700.—
-800.—
-900.—
-1000.—
+Fr. 700.--
 
-Fr.
-Fr.
-Fr.
-Fr.
-Fr.
+Fr. 42000.--
 
-48000.—
-50000.—
-52000.—
-54000.—
-56000.—
+Fr. 800.--
 
-Fr.
-Fr.
-Fr.
-Fr.
-Fr.
+Fr. 44000.--
 
-1300.—
-1600.—
-1900.—
-2100.—
-2400.—
+Fr. 900.--
 
-Fr.
-Fr.
-Fr.
-Fr.
-Fr.
+Fr. 46000.--
 
-58000.—
-60000.—
-62000.—
-64000.—
-66000.—
+Fr. 1000.--
 
-Fr.
-Fr.
-Fr.
-Fr.
-Fr.
+Fr. 48000.--
 
-2800.—
-3300.—
-3800.—
-4300.—
-4800.—
+Fr. 1300.--
 
-Fr.
-Fr.
-Fr.
-Fr.
-Fr.
+Fr. 50000.--
 
-68000.—
-70000.—
-72000.—
-74000.—
-76000.—
+Fr. 1600.--
 
-Fr.
-Fr.
-Fr.
-Fr.
-Fr.
+Fr. 52000.--
 
-5300.—
-5800.—
-6300.—
-6800.—
-7300.—
+Fr. 1900.--
 
-Fr.
-Fr.
-Fr.
-Fr.
-Fr.
+Fr. 54000.--
 
-78000.—
-80000.—
-82000.—
-84000.—
-86000.—
+Fr. 2100.--
 
-Fr.
-Fr.
-Fr.
-Fr.
-Fr.
+Fr. 56000.--
 
-7800.—
-8300.—
-8800.—
-9300.—
-9800.—
+Fr. 2400.--
 
-Je weitere Fr. 2000.— anrechenbares Einkommen erhöht sich der zumutbare Elternbeitrag um Fr. 600.—.
+Fr. 58000.--
 
-1 Abgeändert (Einleitungssatz) durch StKB vom 24. Oktober 2006 und 20. November 2012.
+Fr. 2800.--
 
-Gesetzessammlung Appenzell I. Rh. – November 2012
+Fr. 60000.--
 
-416.011
+Fr. 3300.--
 
-8
+Fr. 62000.--
 
-Anhang III1
+Fr. 3800.--
+
+Fr. 64000.--
+
+Fr. 4300.--
+
+Fr. 66000.--
+
+Fr. 4800.--
+
+Fr. 68000.--
+
+Fr. 5300.--
+
+Fr. 70000.--
+
+Fr. 5800.--
+
+Fr. 72000.--
+
+Fr. 6300.--
+
+Fr. 74000.--
+
+Fr. 6800.--
+
 1
 
-Weitere für die Ausrichtung von Schulgeldbeiträgen von der Standeskommission
-anerkannte Ausbildungsstätten gemäss Art. 11 des Standeskommissionsbeschlusses sind:
-a)
+416.011-A2
 
-Ausbildungsstätten der Krankenpflege, der medizinischen Hilfsberufe und der
-Vorschulen der Krankenpflege;
+Kanton Appenzell Innerrhoden
 
-b)
+Fr. 76000.--
 
-Ausbildungsstätten der höheren Berufsbildung;
+Fr. 7300.--
 
-c)
+Fr. 78000.--
 
-Gymnasium Marienburg, Rheineck, für Schüler und Schülerinnen aus dem Bezirk Oberegg.
+Fr. 7800.--
+
+Fr. 80000.--
+
+Fr. 8300.--
+
+Fr. 82000.--
+
+Fr. 8800.--
+
+Fr. 84000.--
+
+Fr. 9300.--
+
+Fr. 86000.--
+
+Fr. 9800.--
+
+Je weitere Fr. 2000.-- anrechenbares Einkommen erhöht sich der zumutbare
+Elternbeitrag um Fr. 600.--.
 
 2
 
-Hinsichtlich der in lit. a und b von Abs. 1 dieses Anhanges genannten Ausbildungsstätten gilt zudem:
-a)
+416.011-A4
 
-bezogen auf einen bestimmten Studiengang wird jene Ausbildungsstätte anerkannt, welche Appenzell am nächsten liegt, es sei denn, eine entferntere Schule sei für den Kanton insgesamt die billigere;
+Kanton Appenzell Innerrhoden
 
-b)
-
-im Einzelfall kann die Standeskommission einer Ausbildungsstätte die Anerkennung versagen.
-
-1 Abgeändert durch StKB vom 27. Juni 2006. Angefügt (Absatzzahl 1 und Abs. 2) durch StKB vom 20.
-Februar 2007.
-
-Gesetzessammlung Appenzell I. Rh. – Mai 2017
-
-416.011
-
-9
-
-Anhang IV1
-Selbstbehalt vom massgeblichen Gesamteinkommen
+Anhang 4: Selbstbehalt vom massgeblichen
+Gesamteinkommen
+(Stand 2. Mai 2017)
 Tarif A: für Personen, die nicht dem Tarif B unterstehen
-Tarif B: für Verheiratete, für in eingetragener Partnerschaft Lebende, für Konkubinatspartner und für mit Kindern zusammenlebende Personen, wenn sie für deren
-Unterhalt zur Hauptsache aufkommen
+Tarif B: für Verheiratete, für in eingetragener Partnerschaft Lebende, für
+Konkubinatspartner und für mit Kindern zusammenlebende Personen, wenn
+sie für deren Unterhalt zur Hauptsache aufkommen.
 Massgebendes Gesamteinkommen
-(stets auf 100 Franken gerundet)
-bis 20‘000
-20‘100 - 20‘900
-21‘000 - 21‘900
-22‘000 - 22‘900
-23‘000 - 23‘900
-24‘000 - 24‘900
-25‘000 - 25‘900
-26‘000 - 26‘900
-27‘000 - 27‘900
-28‘000 - 28‘900
-29‘000 - 29‘900
-30‘000 - 30‘900
-31‘000 - 31‘900
-32‘000 - 32‘900
-33‘000 - 33‘900
-34‘000 - 34‘900
-35‘000 - 35‘900
-36‘000 - 36‘900
-37‘000 - 37‘900
-38‘000 - 38‘900
-39‘000 - 39‘900
-40‘000 - 40‘900
-41‘000 - 41‘900
-42‘000 - 42‘900
-43‘000 - 43‘900
-44‘000 - 44‘900
-45‘000 - 45‘900
-46‘000 - 46‘900
-47‘000 - 47‘900
-48‘000 - 48‘900
-49‘000 - 49‘900
-1 Eingefügt durch StKB vom 2. Mai 2017 (Inkrafttreten: 1. Mai 2017).
+(stets auf Fr. 100.-- gerundet)
 
 jährlicher Selbstbehalt
 Tarif A
 Tarif B
+
+bis Fr. 20'000.--
+
 0.00%
+
 0.00%
+
+Fr. 20'100.-- bis Fr. 20'900.--
+
 3.00%
+
 1.50%
+
+Fr. 21'000.-- bis Fr. 21'900.--
+
 3.13%
+
 1.57%
+
+Fr. 22'000.-- bis Fr. 22'900.--
+
 3.25%
+
 1.63%
+
+Fr. 23'000.-- bis Fr. 23'900.--
+
 3.38%
+
 1.69%
+
+Fr. 24'000.-- bis Fr. 24'900.--
+
 3.50%
+
 1.75%
+
+Fr. 25'000.-- bis Fr. 25'900.--
+
 3.63%
+
 1.82%
+
+Fr. 26'000.-- bis Fr. 26'900.--
+
 3.75%
+
 1.88%
+
+Fr. 27'000.-- bis Fr. 27'900.--
+
 3.88%
+
 1.94%
+
+Fr. 28'000.-- bis Fr. 28'900.--
+
 4.00%
+
 2.00%
+
+Fr. 29'000.-- bis Fr. 29'900.--
+
 4.13%
+
 2.07%
+
+Fr. 30'000.-- bis Fr. 30'900.--
+
 4.25%
+
 2.13%
+
+Fr. 31'000.-- bis Fr. 31'900.--
+
 4.38%
+
 2.19%
+
+Fr. 32'000.-- bis Fr. 32'900.--
+
 4.50%
+
 2.25%
+
+Fr. 33'000.-- bis Fr. 33'900.--
+
 4.63%
+
 2.32%
+
+Fr. 34'000.-- bis Fr. 34'900.--
+
 4.75%
+
 2.38%
+
+Fr. 35'000.-- bis Fr. 35'900.--
+
 4.88%
+
 2.44%
+
+Fr. 36'000.-- bis Fr. 36'900.--
+
 5.00%
+
 2.50%
+
+Fr. 37'000.-- bis Fr. 37'900.--
+
 5.13%
+
 2.57%
+
+1
+
+416.011-A4
+
+Kanton Appenzell Innerrhoden
+
+Massgebendes Gesamteinkommen
+(stets auf Fr. 100.-- gerundet)
+
+jährlicher Selbstbehalt
+Tarif A
+Tarif B
+
+Fr. 38'000.-- bis Fr. 38'900.--
+
 5.25%
+
 2.63%
+
+Fr. 39'000.-- bis Fr. 39'900.--
+
 5.38%
+
 2.69%
+
+Fr. 40'000.-- bis Fr. 40'900.--
+
 5.50%
+
 2.75%
+
+Fr. 41'000.-- bis Fr. 41'900.--
+
 5.63%
+
 2.82%
+
+Fr. 42'000.-- bis Fr. 42'900.--
+
 5.75%
+
 2.88%
+
+Fr. 43'000.-- bis Fr. 43'900.--
+
 5.88%
+
 2.94%
+
+Fr. 44'000.-- bis Fr. 44'900.--
+
 6.00%
+
 3.00%
+
+Fr. 45'000.-- bis Fr. 45'900.--
+
 6.13%
+
 3.07%
+
+Fr. 46'000.-- bis Fr. 46'900.--
+
 6.25%
+
 3.13%
+
+Fr. 47'000.-- bis Fr. 47'900.--
+
 6.38%
+
 3.19%
+
+Fr. 48'000.-- bis Fr. 48'900.--
+
 6.50%
+
 3.25%
+
+Fr. 49'000.-- bis Fr. 49'900.--
+
 6.63%
+
 3.32%
 
-Gesetzessammlung Appenzell I. Rh. – November 2012
+Fr. 50'000.-- bis Fr. 50'900.--
 
-416.011
-
-Massgebendes Gesamteinkommen
-(stets auf 100 Franken gerundet)
-50‘000 - 50‘900
-51‘000 - 51‘900
-52‘000 - 52‘900
-53‘000 - 53‘900
-54‘000 - 54‘900
-55‘000 - 55‘900
-56‘000 - 56‘900
-57‘000 - 57‘900
-58‘000 - 58‘900
-59‘000 - 59‘900
-60‘000 - 60‘900
-61‘000 - 61‘900
-62‘000 - 62‘900
-63‘000 - 63‘900
-64‘000 - 64‘900
-65‘000 - 65‘900
-66‘000 - 66‘900
-67‘000 - 67‘900
-68‘000 - 68‘900
-69‘000 - 69‘900
-70‘000 - 70‘900
-71‘000 - 71‘900
-72‘000 - 72‘900
-73‘000 - 73‘900
-74‘000 - 74‘900
-75‘000 - 75‘900
-76‘000 - 76‘900
-77‘000 - 77‘900
-78‘000 - 78‘900
-79‘000 - 79‘900
-80‘000 - 80‘900
-81‘000 - 81‘900
-82‘000 - 82‘900
-83‘000 - 83‘900
-84‘000 - 84‘900
-85‘000 - 85‘900
-86‘000 - 86‘900
-87‘000 - 87‘900
-88‘000 - 88‘900
-89‘000 - 89‘900
-
-10
-
-jährlicher Selbstbehalt
-Tarif A
-Tarif B
 6.75%
+
 3.38%
+
+Fr. 51'000.-- bis Fr. 51'900.--
+
 6.88%
+
 3.44%
+
+Fr. 52'000.-- bis Fr. 52'900.--
+
 7.00%
+
 3.50%
+
+Fr. 53'000.-- bis Fr. 53'900.--
+
 7.13%
+
 3.57%
+
+Fr. 54'000.-- bis Fr. 54'900.--
+
 7.25%
+
 3.63%
+
+Fr. 55'000.-- bis Fr. 55'900.--
+
 7.38%
+
 3.69%
+
+Fr. 56'000.-- bis Fr. 56'900.--
+
 7.50%
+
 3.75%
+
+Fr. 57'000.-- bis Fr. 57'900.--
+
 7.63%
+
 3.82%
+
+Fr. 58'000.-- bis Fr. 58'900.--
+
 7.75%
+
 3.88%
+
+Fr. 59'000.-- bis Fr. 59'900.--
+
 7.88%
+
 3.94%
+
+Fr. 60'000.-- bis Fr. 60'900.--
+
 8.00%
+
 4.00%
+
+Fr. 61'000.-- bis Fr. 61'900.--
+
 8.13%
+
 4.07%
+
+Fr. 62'000.-- bis Fr. 62'900.--
+
 8.25%
+
 4.13%
+
+Fr. 63'000.-- bis Fr. 63'900.--
+
 8.38%
+
 4.19%
+
+Fr. 64'000.-- bis Fr. 64'900.--
+
 8.50%
+
 4.25%
+
+Fr. 65'000.-- bis Fr. 65'900.--
+
 8.63%
+
 4.32%
+
+Fr. 66'000.-- bis Fr. 66'900.--
+
 8.75%
+
 4.38%
-8.88%
-4.44%
-9.00%
-4.50%
-9.13%
-4.57%
-9.25%
-4.63%
-9.38%
-4.69%
-9.50%
-4.75%
-9.63%
-4.82%
-9.75%
-4.88%
-9.88%
-4.94%
-10.00%
-5.00%
-10.13%
-5.07%
-10.25%
-5.13%
-10.38%
-5.19%
-10.50%
-5.25%
-10.63%
-5.32%
-10.75%
-5.38%
-10.88%
-5.44%
-11.00%1
-5.50%
-volle Rückzahlung
-5.57%
-volle Rückzahlung
-5.63%
-volle Rückzahlung
-5.69%
-volle Rückzahlung
-5.75%
-volle Rückzahlung
-5.82%
-
-Gesetzessammlung Appenzell I. Rh. – Mai 2017
-
-416.011
-
-11
-
-Massgebendes Gesamteinkommen
-(stets auf 100 Franken gerundet)
-90‘000 - 90‘900
-91‘000 - 91‘900
-92‘000 - 92‘900
-93‘000 - 93‘900
-94‘000 - 94‘900
-95‘000 - 95‘900
-96‘000 - 96‘900
-97‘000 - 97‘900
-98‘000 - 98‘900
-99‘000 - 99‘900
-100‘000 - 100‘900
-101‘000 - 101‘900
-102‘000 - 102‘900
-103‘000 - 103‘900
-104‘000 - 104‘900
-105‘000 - 105‘900
-106‘000 - 106‘900
-107‘000 - 107‘900
-108‘000 - 108‘900
-109‘000 - 109‘900
-110‘000 - 110‘900
-111‘000 - 111‘900
-112‘000 - 112‘900
-113‘000 - 113‘900
-114‘000 - 114‘900
-115‘000 - 115‘900
-116‘000 - 116‘900
-117‘000 - 117‘900
-118‘000 - 118‘900
-119‘000 - 119‘900
-ab 120‘000
-1
-
-jährlicher Selbstbehalt
-Tarif A
-Tarif B
-volle Rückzahlung
-5.88%
-volle Rückzahlung
-5.94%
-volle Rückzahlung
-6.00%
-volle Rückzahlung
-6.07%
-volle Rückzahlung
-6.13%
-volle Rückzahlung
-6.19%
-volle Rückzahlung
-6.25%
-volle Rückzahlung
-6.32%
-volle Rückzahlung
-6.38%
-volle Rückzahlung
-6.44%
-volle Rückzahlung
-6.50%
-volle Rückzahlung
-6.57%
-volle Rückzahlung
-6.63%
-volle Rückzahlung
-6.69%
-volle Rückzahlung
-6.75%
-volle Rückzahlung
-6.82%
-volle Rückzahlung
-6.88%
-volle Rückzahlung
-6.94%
-volle Rückzahlung
-7.00%
-volle Rückzahlung
-7.07%
-volle Rückzahlung
-7.13%
-volle Rückzahlung
-7.19%
-volle Rückzahlung
-7.25%
-volle Rückzahlung
-7.32%
-volle Rückzahlung
-7.38%
-volle Rückzahlung
-7.44%
-volle Rückzahlung
-7.50%
-volle Rückzahlung
-7.57%
-volle Rückzahlung
-7.63%
-volle Rückzahlung
-7.69%2
-volle Rückzahlung
-volle Rückzahlung
-
-entspricht einem Selbstbehalt von Fr. 9‘339.00
-entspricht einem Selbstbehalt von Fr. 9‘220.30
 
 2
+
+416.011-A4
+
+Kanton Appenzell Innerrhoden
+Massgebendes Gesamteinkommen
+(stets auf Fr. 100.-- gerundet)
+
+jährlicher Selbstbehalt
+Tarif A
+Tarif B
+
+Fr. 67'000.-- bis Fr. 67'900.--
+
+8.88%
+
+4.44%
+
+Fr. 68'000.-- bis Fr. 68'900.--
+
+9.00%
+
+4.50%
+
+Fr. 69'000.-- bis Fr. 69'900.--
+
+9.13%
+
+4.57%
+
+Fr. 70'000.-- bis Fr. 70'900.--
+
+9.25%
+
+4.63%
+
+Fr. 71'000.-- bis Fr. 71'900.--
+
+9.38%
+
+4.69%
+
+Fr. 72'000.-- bis Fr. 72'900.--
+
+9.50%
+
+4.75%
+
+Fr. 73'000.-- bis Fr. 73'900.--
+
+9.63%
+
+4.82%
+
+Fr. 74'000.-- bis Fr. 74'900.--
+
+9.75%
+
+4.88%
+
+Fr. 75'000.-- bis Fr. 75'900.--
+
+9.88%
+
+4.94%
+
+Fr. 76'000.-- bis Fr. 76'900.--
+
+10.00%
+
+5.00%
+
+Fr. 77'000.-- bis Fr. 77'900.--
+
+10.13%
+
+5.07%
+
+Fr. 78'000.-- bis Fr. 78'900.--
+
+10.25%
+
+5.13%
+
+Fr. 79'000.-- bis Fr. 79'900.--
+
+10.38%
+
+5.19%
+
+Fr. 80'000.-- bis Fr. 80'900.--
+
+10.50%
+
+5.25%
+
+Fr. 81'000.-- bis Fr. 81'900.--
+
+10.63%
+
+5.32%
+
+Fr. 82'000.-- bis Fr. 82'900.--
+
+10.75%
+
+5.38%
+
+Fr. 83'000.-- bis Fr. 83'900.--
+
+10.88%
+
+5.44%
+
+Fr. 84'000.-- bis Fr. 84'900.--
+
+11.00%
+
+1
+
+Fr. 85'000.-- bis Fr. 85'900.--
+
+volle Rückzahlung
+
+5.57%
+
+Fr. 86'000.-- bis Fr. 86'900.--
+
+volle Rückzahlung
+
+5.63%
+
+Fr. 87'000.-- bis Fr. 87'900.--
+
+volle Rückzahlung
+
+5.69%
+
+Fr. 88'000.-- bis Fr. 88'900.--
+
+volle Rückzahlung
+
+5.75%
+
+Fr. 89'000.-- bis Fr. 89'900.--
+
+volle Rückzahlung
+
+5.82%
+
+Fr. 90'000.-- bis Fr. 90'900.--
+
+volle Rückzahlung
+
+5.88%
+
+Fr. 91'000.-- bis Fr. 91'900.--
+
+volle Rückzahlung
+
+5.94%
+
+Fr. 92'000.-- bis Fr. 92'900.--
+
+volle Rückzahlung
+
+6.00%
+
+Fr. 93'000.-- bis Fr. 93'900.--
+
+volle Rückzahlung
+
+6.07%
+
+Fr. 94'000.-- bis Fr. 94'900.--
+
+volle Rückzahlung
+
+6.13%
+
+Fr. 95'000.-- bis Fr. 95'900.--
+
+volle Rückzahlung
+
+6.19%
+
+5.50%
+
+3
+
+416.011-A4
+Massgebendes Gesamteinkommen
+(stets auf Fr. 100.-- gerundet)
+
+Kanton Appenzell Innerrhoden
+jährlicher Selbstbehalt
+Tarif A
+Tarif B
+
+Fr. 96'000.-- bis Fr. 96'900.--
+
+volle Rückzahlung
+
+6.25%
+
+Fr. 97'000.-- bis Fr. 97'900.--
+
+volle Rückzahlung
+
+6.32%
+
+Fr. 98'000.-- bis Fr. 98'900.--
+
+volle Rückzahlung
+
+6.38%
+
+Fr. 99'000.-- bis Fr. 99'900.--
+
+volle Rückzahlung
+
+6.44%
+
+Fr. 100'000.-- bis Fr. 100'900.--
+
+volle Rückzahlung
+
+6.50%
+
+Fr. 101'000.-- bis Fr. 101'900.--
+
+volle Rückzahlung
+
+6.57%
+
+Fr. 102'000.-- bis Fr. 102'900.--
+
+volle Rückzahlung
+
+6.63%
+
+Fr. 103'000.-- bis Fr. 103'900.--
+
+volle Rückzahlung
+
+6.69%
+
+Fr. 104'000.-- bis Fr. 104'900.--
+
+volle Rückzahlung
+
+6.75%
+
+Fr. 105'000.-- bis Fr. 105'900.--
+
+volle Rückzahlung
+
+6.82%
+
+Fr. 106'000.-- bis Fr. 106'900.--
+
+volle Rückzahlung
+
+6.88%
+
+Fr. 107'000.-- bis Fr. 107'900.--
+
+volle Rückzahlung
+
+6.94%
+
+Fr. 108'000.-- bis Fr. 108'900.--
+
+volle Rückzahlung
+
+7.00%
+
+Fr. 109'000.-- bis Fr. 109'900.--
+
+volle Rückzahlung
+
+7.07%
+
+Fr. 110'000.-- bis Fr. 110'900.--
+
+volle Rückzahlung
+
+7.13%
+
+Fr. 111'000.-- bis Fr. 111'900.--
+
+volle Rückzahlung
+
+7.19%
+
+Fr. 112'000.-- bis Fr. 112'900.--
+
+volle Rückzahlung
+
+7.25%
+
+Fr. 113'000.-- bis Fr. 113'900.--
+
+volle Rückzahlung
+
+7.32%
+
+Fr. 114'000.-- bis Fr. 114'900.--
+
+volle Rückzahlung
+
+7.38%
+
+Fr. 115'000.-- bis Fr. 115'900.--
+
+volle Rückzahlung
+
+7.44%
+
+Fr. 116'000.-- bis Fr. 116'900.--
+
+volle Rückzahlung
+
+7.50%
+
+Fr. 117'000.-- bis Fr. 117'900.--
+
+volle Rückzahlung
+
+7.57%
+
+Fr. 118'000.-- bis Fr. 118'900.--
+
+volle Rückzahlung
+
+7.63%
+
+Fr. 119'000.-- bis Fr. 119'900.--
+
+volle Rückzahlung
+
+7.69%2
+
+ab Fr. 120'000.--
+
+volle Rückzahlung
+
+volle Rückzahlung
+
+1
+
+entspricht einem Selbstbehalt von Fr. 9'339.00
+
+2
+
+entspricht einem Selbstbehalt von Fr. 9'220.30
+
+4
