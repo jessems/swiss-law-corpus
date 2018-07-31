@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 6 05.01"
 title: "Règlement sur la passation des marchés publics"
 lang: "fr"
-version: "2017-12-20"
-source: "https://www.lexfind.ch/tolv/173402/fr"
+version: "2018-08-01"
+source: "https://www.lexfind.ch/tolv/173403/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31235"
 format: "pdf"
 ---
@@ -502,11 +502,12 @@ b) d'un membre proposé par la Ville de Genève;
 c) d'un membre proposé par l'Association des communes genevoises;
 d) d'un membre proposé par l'Aéroport international de Genève;
 e) d'un membre proposé par les Services industriels de Genève; (14)
-f) de 5 membres proposés par l'Union des associations patronales genevoises; (14)
-g) de 5 membres proposés par la Communauté genevoise d'action syndicale. (14)
-3 La commission consultative est présidée par le conseiller d’Etat chargé du département des finances ou par un haut fonctionnaire désigné par lui.
+f) d'un membre proposé par les Transports publics genevois; (15)
+g) de 5 membres proposés par l'Union des associations patronales genevoises; (15)
+h) de 5 membres proposés par la Communauté genevoise d'action syndicale. (15)
+3 La commission consultative est présidée par le conseiller d’Etat chargé du département des infrastructures ou par un haut fonctionnaire désigné par lui. (15)
 4 La commission fixe ses règles de fonctionnement conformément à la loi sur les commissions officielles, du 18 septembre 2009.
-5 Les membres visés à l’alinéa 2, lettres f et g, sont rémunérés. (14)
+5 Les membres visés à l'alinéa 2, lettres g et h, sont rémunérés. (15)
 Art. 59A(14) Compétences de la commission pour la surveillance des marchés publics
 1 La commission pour la surveillance des marchés publics instituée par l’article 16, alinéa 2, de la loi sur le service de l’emploi et la location de services, du 18 septembre 1992,
 coordonne les actions à entreprendre en cas de violation importante des conditions de travail ou de salaire par des entreprises exécutantes.
@@ -529,12 +530,8 @@ Marchés de
 Autorités adjudicatrices
 
 construction
-(valeur totale de l'ouvrage)
 
-8 700 000 F
-Cantons
-
-(5 000 000 DTS)
+Marchés de
 
 Marchés de
 
@@ -546,12 +543,16 @@ services
 
 350 000 F
 
+(valeur totale de l'ouvrage)
+8 700 000 F
+Cantons
+
+(5 000 000 DTS)
+
 (200 000 DTS) (200 000 DTS)
 
 8 700 000 F
 Autorités et entreprises publiques dans les secteurs de l’eau, de l’énergie, des transports et des télécommunications
-
-Marchés de
 
 700 000 F
 
@@ -587,19 +588,6 @@ services
 
 (240 000 €) (240 000 €)
 
-construction
-
-Autorités adjudicatrices
-
-Communes
-
-Entreprises privées ayant des droits spéciaux ou exclusifs dans les secteurs de l’eau, de l’énergie et du transport
-
-Entreprises publiques ou privées ayant des droits spéciaux ou exclusifs dans le secteur du transport ferroviaire et dans le secteur
-énergétique (approvisionnement en gaz et en chaleur)
-
-Entreprises publiques ou privées ayant des droits spéciaux ou exclusifs dans le secteur des télécommunications 1
-
 8 700 000 F
 
 700 000 F
@@ -608,9 +596,22 @@ Entreprises publiques ou privées ayant des droits spéciaux ou exclusifs dans l
 
 (480 000 €) (480 000 €)
 
+construction
+
+Autorités adjudicatrices
+
+Communes
+
+Entreprises privées ayant des droits spéciaux ou exclusifs dans les secteurs de l’eau, de l’énergie et du transport
+
+700 000 F
+
 8 000 000 F
 
 640 000 F
+
+Entreprises publiques ou privées ayant des droits spéciaux ou exclusifs dans le secteur du transport ferroviaire et dans le secteur
+énergétique (approvisionnement en gaz et en chaleur)
 
 (5 000 000 €)
 
@@ -619,6 +620,8 @@ Entreprises publiques ou privées ayant des droits spéciaux ou exclusifs dans l
 8 000 000 F
 
 960 000 F
+
+Entreprises publiques ou privées ayant des droits spéciaux ou exclusifs dans le secteur des télécommunications 1
 
 (5 000 000 €)
 
@@ -647,6 +650,10 @@ services
 
 et génie civil
 
+Procédure de gré à gré
+
+Procédure sur invitation
+
 jusqu’à
 
 jusqu’à
@@ -674,10 +681,6 @@ jusqu’à
 250 000 F 250 000 F
 
 500 000 F
-
-Procédure de gré à gré
-
-Procédure sur invitation
 
 dès
 Procédure ouverte /
@@ -732,8 +735,6 @@ n° de référence
 
 ANNEXE 4
 Liste des marchés de services soumis aux traités internationaux
-
-700 000 F
 
 640 000 F
 
@@ -923,6 +924,13 @@ a. : 59/2e (d. : 59/2f-h >> 59/2e-g)
 13.12.2017
 
 20.12.2017
+
+15. n. : (d. : 59/2f-g >> 59/2g-h) 59/2f;
+n.t. : 59/3, 59/5
+
+25.07.2018
+
+01.08.2018
 
 RSG
 
