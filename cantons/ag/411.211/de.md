@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "411.211"
 title: "Verordnung über die Anstellung und Löhne der Lehrpersonen"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/4611/de"
+version: "2018-08-01"
+source: "https://www.lexfind.ch/tolv/4612/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1283"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Verordnung
 über die Anstellung und Löhne der Lehrpersonen (VALL)
-Vom 13. Oktober 2004 (Stand 1. Januar 2018)
+Vom 13. Oktober 2004 (Stand 1. August 2018)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf die §§ 3 Abs. 3, 4 Abs. 1, 6, 17 Abs. 2, 24 Abs. 2, 26 Abs. 3, 28 Abs. 2,
@@ -125,7 +125,7 @@ Entscheid über die Nichtgewährung von Dienstaltersgeschenken;
 e)
 Übernahme der Gerichts- und Anwaltskosten gemäss § 21 dieser Verordnung;
 f) * Anordnung einer vertrauensärztlichen Untersuchung oder eines Case Managements,
-g) * Entscheid über die Nichtgewährung des Weiterbildungsurlaubs zwecks Intensivweiterbildung.
+g) * Entscheid über die Nichtgewährung eines Weiterbildungsurlaubs zwecks individueller Weiterbildung.
 1
 
 2. Anstellungsbehörden und Schulleitungen
@@ -201,6 +201,7 @@ ergeben.
 Das Departement Bildung, Kultur und Sport stellt den Anstellungsbehörden Musterverträge und -verfügungen bereit und kann dazu entsprechende Vorgaben machen.
 § 11
 Probezeit
+1
 Der erste Monat des Anstellungsverhältnisses gilt als Probezeit.
 2
 Die Anstellungsbehörde kann mit der Lehrperson vereinbaren, auf eine Probezeit
@@ -208,8 +209,6 @@ zu verzichten oder die Probezeit auf maximal drei Monate zu verlängern.
 3
 Während der Probezeit kann das Anstellungsverhältnis beidseitig jederzeit mit
 einer Frist von 7 Tagen gekündigt werden.
-1
-
 § 12
 Befristung des Vertrags
 1
@@ -366,11 +365,10 @@ Lehrpersonen haben Anspruch auf eine schriftliche Stellungnahme ihres Arbeitgebe
 Gesundheitsschutzes.
 § 25
 Vertrauensärztliche Untersuchung
+1
 Die Anstellungsbehörde kann eine vertrauensärztliche Untersuchung anordnen,
 wenn berechtigte Zweifel an der Arbeitsfähigkeit oder der Arbeitsunfähigkeit der
 Lehrperson bestehen.
-1
-
 § 26 *
 
 …
@@ -662,13 +660,13 @@ nicht kompensiert werden.
 
 § 42
 Unbezahlter und bezahlter Urlaub
-1
 Die Anstellungsbehörden können ihren Lehrpersonen unbezahlten Urlaub gewähren, insbesondere im Zusammenhang mit Personalentwicklungsmassnahmen, externer Aus- und Weiterbildung, Elternschaft, ausserschulischer Jugendarbeit oder freiwilliger Leistungen im öffentlichen Dienst, wenn der Schulbetrieb dies erlaubt. Die
 maximale Dauer beträgt ein Jahr.
 2
 Das Departement Bildung, Kultur und Sport kann bezahlten Urlaub gewähren für
 die berufliche Weiterbildung und Arbeitseinsätze, die im öffentlichen Interesse geboten sind. Die Lehrperson hat sich allfällige durch entsprechende Arbeitseinsätze
 entstandene weitergehende Lohnansprüche auf ihren Lohn anrechnen zu lassen.
+1
 
 13
 
@@ -950,8 +948,8 @@ DR. GRÜNENFELDER
 
 18
 
-AGS Bd. 13 S. 600; Bd. 14 S. 696; 1996 S. 385; 1998 S. 47; 2001 S. 109; 2003 S. 78 (SAR
-453.111)
+AGS Bd. 13 S. 600; Bd. 14 S. 696; 1996 S. 385; 1998 S. 47; 2001 S. 109; 2003 S. 78
+(SAR 453.111)
 
 411.211
 
@@ -1346,6 +1344,7 @@ Anhang I
 26.10.2016
 03.05.2017
 18.10.2017
+14.02.2018
 
 01.08.2013
 01.08.2013
@@ -1375,6 +1374,7 @@ Anhang I
 01.01.2017
 01.08.2017
 01.01.2018
+01.08.2018
 
 § 1 Abs. 2
 § 23 Abs. 1
@@ -1404,6 +1404,7 @@ Anhang I
 § 3 Abs. 1, lit. f)
 Anhang I
 § 13 Abs. 2
+§ 3 Abs. 1, lit. g)
 
 20
 
@@ -1448,6 +1449,7 @@ Inhalt geändert
 geändert
 Inhalt geändert
 geändert
+geändert
 
 AGS Fundstelle
 AGS 2011/3-30
@@ -1489,6 +1491,7 @@ AGS 2017/5-4
 AGS 2016/7-29
 AGS 2017/5-21
 AGS 2017/9-17
+AGS 2018/4-12
 
 411.211
 
@@ -1500,6 +1503,7 @@ Element
 § 1a
 §2
 § 3 Abs. 1, lit. f)
+§ 3 Abs. 1, lit. g)
 § 3 Abs. 1, lit. g)
 §7
 § 9 Abs. 3
@@ -1555,7 +1559,6 @@ Element
 § 37 Abs. 1
 § 37 Abs. 1, lit. a)
 § 37 Abs. 1, lit. b)
-§ 37 Abs. 1, lit. c)
 
 Beschluss
 11.05.2011
@@ -1565,6 +1568,7 @@ Beschluss
 11.05.2011
 26.10.2016
 16.12.2015
+14.02.2018
 11.05.2011
 05.07.2006
 26.03.2008
@@ -1619,7 +1623,6 @@ Beschluss
 11.05.2011
 11.05.2011
 11.05.2011
-11.05.2011
 
 Inkrafttreten
 01.08.2011
@@ -1629,6 +1632,7 @@ Inkrafttreten
 01.08.2011
 01.01.2017
 01.08.2016
+01.08.2018
 01.08.2011
 01.09.2006
 01.08.2008
@@ -1683,7 +1687,6 @@ Inkrafttreten
 01.08.2011
 01.08.2011
 01.08.2011
-01.08.2011
 
 Änderung
 geändert
@@ -1693,6 +1696,7 @@ eingefügt
 aufgehoben
 geändert
 eingefügt
+geändert
 aufgehoben
 geändert
 geändert
@@ -1709,23 +1713,23 @@ aufgehoben
 geändert
 aufgehoben
 Titel geändert
-geändert
-geändert
-geändert
-Titel geändert
-geändert
-eingefügt
-geändert
-eingefügt
-eingefügt
-eingefügt
-geändert
 geändert
 geändert
 geändert
 Titel geändert
 geändert
 eingefügt
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+eingefügt
 eingefügt
 eingefügt
 eingefügt
@@ -1745,7 +1749,6 @@ aufgehoben
 aufgehoben
 Titel geändert
 geändert
-eingefügt
 eingefügt
 eingefügt
 
@@ -1757,6 +1760,7 @@ AGS 2015/6-30
 AGS 2011/3-30
 AGS 2016/7-29
 AGS 2016/3-16
+AGS 2018/4-12
 AGS 2011/3-30
 AGS 2006 S. 50
 AGS 2008 S. 112
@@ -1811,12 +1815,12 @@ AGS 2011/3-30
 AGS 2011/3-30
 AGS 2011/3-30
 AGS 2011/3-30
-AGS 2011/3-30
 
 21
 
 411.211
 Element
+§ 37 Abs. 1, lit. c)
 § 37 Abs. 2
 § 38
 § 38 Abs. 1
@@ -1868,6 +1872,7 @@ Beschluss
 11.05.2011
 11.05.2011
 11.05.2011
+11.05.2011
 16.08.2006
 16.08.2006
 16.08.2006
@@ -1889,6 +1894,7 @@ Beschluss
 11.05.2011
 
 Inkrafttreten
+01.08.2011
 01.08.2011
 01.08.2011
 01.08.2011
@@ -1945,6 +1951,7 @@ Anhang I
 22
 
 Änderung
+eingefügt
 aufgehoben
 Titel geändert
 geändert
@@ -1987,6 +1994,7 @@ Inhalt geändert
 Inhalt geändert
 
 AGS Fundstelle
+AGS 2011/3-30
 AGS 2011/3-30
 AGS 2011/3-30
 AGS 2011/3-30
