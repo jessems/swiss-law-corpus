@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "213.12"
 title: "Verordnung über den Volksschulunterricht"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/213.12/versions/2341/show_as_json"
+version: "2018-08-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/213.12/versions/2422/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15096"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über den Volksschulunterricht
 
 (VVU)
 
-vom 11.06.1996 (Stand 01.01.2018)
+vom 11.06.1996 (Stand 01.08.2018)
 
 Landammann und Regierung des Kantons St.Gallen
 
@@ -91,7 +91,10 @@ als Verordnung:[^2]
   -  die Aufnahme- oder Promotionsbedingungen nach st.gallischem Recht für den Schultyp erfüllt, dem der besuchte Schultyp entspricht;
 - b) die Schule vom Bildungsdepartement im Rahmen der Interkantonalen Vereinbarung für Schulen mit spezifisch-strukturierten Angeboten für Hochbegabte vom 20. Februar 2003[^8] anerkannt ist.
 
-<sup>2</sup> Die Schulgemeinde zahlt den vereinbarungsgemässen Beitrag an das Schulgeld.
+<sup>2</sup> Das Schulgeld je Schüler beträgt jährlich:\*
+
+- a)\* für Talentschulen, deren Talente in Regelklassen integriert sind, Fr. 11'000.–;
+- b)\* für Talentschulen mit reinen Talentklassen Fr. 19'000.–.
 
 ###### Art. 11<sup>ter</sup>\* Kunst
 
@@ -100,11 +103,11 @@ als Verordnung:[^2]
 - a) der Schüler:
   -  die Empfehlung einer vom Bildungsdepartement bezeichneten Fachstelle besitzt;
   -  die Aufnahme- oder Promotionsbedingungen nach st.gallischem Recht für den Schultyp erfüllt, dem der besuchte Schultyp entspricht;
-- b) die Schule vom Bildungsdepartement im Rahmen der Interkantonalen Vereinbarung für Schulen mit spezifisch-strukturierten Angeboten für Hochbegabte vom 20. Februar 2003[^9] Kunst anerkannt ist.
+- b)\* die Schule vom Bildungsdepartement im Rahmen der Interkantonalen Vereinbarung für Schulen mit spezifisch-strukturierten Angeboten für Hochbegabte vom 20. Februar 2003[^9] anerkannt ist.
 
 <sup>2</sup> Das Bildungsdepartement kann ausnahmsweise eine Schule ausserhalb der Vereinbarung anerkennen.
 
-<sup>3</sup> Die Schulgemeinde zahlt den vereinbarungsgemässen oder den vom Bildungsdepartement im besonderen Fall festgesetzten Beitrag an das Schulgeld.
+<sup>3</sup> Das Schulgeld je Schüler beträgt jährlich Fr. 15'000.–.\*
 
 ###### Art. 11<sup>quater</sup>\* Intellektuelle Hochbegabung
 
@@ -282,9 +285,14 @@ nGS 43–88
 | Art. 11<sup>bis</sup> | geändert | 42-101 | 30.10.2007 | *keine Angabe* |
 | Art. 11<sup>bis</sup> | geändert | 47-68 | 13.12.2011 | *keine Angabe* |
 | Art. 11<sup>bis</sup>, Abs. 1, a), 1. | geändert | 2018-004 | 05.12.2017 | 01.01.2018 |
+| Art. 11<sup>bis</sup>, Abs. 2 | geändert | 2018-051 | 19.06.2018 | 01.08.2018 |
+| Art. 11<sup>bis</sup>, Abs. 2, a) | eingefügt | 2018-051 | 19.06.2018 | 01.08.2018 |
+| Art. 11<sup>bis</sup>, Abs. 2, b) | eingefügt | 2018-051 | 19.06.2018 | 01.08.2018 |
 | Art. 11<sup>ter</sup> | eingefügt | 42-7 | 19.12.2006 | *keine Angabe* |
 | Art. 11<sup>ter</sup> | geändert | 42-101 | 30.10.2007 | *keine Angabe* |
 | Art. 11<sup>ter</sup> | geändert | 47-68 | 13.12.2011 | *keine Angabe* |
+| Art. 11<sup>ter</sup>, Abs. 1, b) | geändert | 2018-051 | 19.06.2018 | 01.08.2018 |
+| Art. 11<sup>ter</sup>, Abs. 3 | geändert | 2018-051 | 19.06.2018 | 01.08.2018 |
 | Art. 11<sup>quater</sup> | eingefügt | 42-7 | 19.12.2006 | *keine Angabe* |
 | Art. 11<sup>quater</sup> | geändert | 42-101 | 30.10.2007 | *keine Angabe* |
 | Art. 11<sup>quater</sup> | geändert | 47-68 | 13.12.2011 | *keine Angabe* |
@@ -338,6 +346,11 @@ nGS 43–88
 | 12.09.2017 | 01.08.2017 | Art. 4, Abs. 1, a) | geändert | 2017-057 |
 | 12.09.2017 | 01.08.2017 | Art. 4, Abs. 2 | geändert | 2017-057 |
 | 05.12.2017 | 01.01.2018 | Art. 11<sup>bis</sup>, Abs. 1, a), 1. | geändert | 2018-004 |
+| 19.06.2018 | 01.08.2018 | Art. 11<sup>bis</sup>, Abs. 2 | geändert | 2018-051 |
+| 19.06.2018 | 01.08.2018 | Art. 11<sup>bis</sup>, Abs. 2, a) | eingefügt | 2018-051 |
+| 19.06.2018 | 01.08.2018 | Art. 11<sup>bis</sup>, Abs. 2, b) | eingefügt | 2018-051 |
+| 19.06.2018 | 01.08.2018 | Art. 11<sup>ter</sup>, Abs. 1, b) | geändert | 2018-051 |
+| 19.06.2018 | 01.08.2018 | Art. 11<sup>ter</sup>, Abs. 3 | geändert | 2018-051 |
 
 [^1]: sGS 213.1.
 [^2]: Abgekürzt VVU. nGS 31–73; nGS 40–35; nGS 42–106; nGS 43–88. Im Amtsblatt veröffentlicht am 8. Juli 1996, ABl 1996, 1547; in Vollzug ab 1. August 1996.
