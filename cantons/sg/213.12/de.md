@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "213.12"
 title: "Verordnung über den Volksschulunterricht"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/75740/de"
+version: "2018-08-01"
+source: "https://www.lexfind.ch/tolv/185247/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15096"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Gesetzessammlung des Kantons St.Gallen
 
 Verordnung
 über den Volksschulunterricht
-vom 11. Juni 1996 (Stand 1. Januar 2018)
+vom 11. Juni 1996 (Stand 1. August 2018)
 
 Landammann und Regierung des Kantons St.Gallen
 erlassen
@@ -29,8 +29,7 @@ Art. 1
 
 Grundsätze
 
-Der Schulrat bildet nach Leistungsfähigkeit, sozialer Herkunft und Muttersprache
-ausgeglichene Klassen. Er berücksichtigt Quartiergrenzen und Schulwege.
+Der Schulrat bildet nach Leistungsfähigkeit, sozialer Herkunft und Muttersprache ausgeglichene Klassen. Er berücksichtigt Quartiergrenzen und Schulwege.
 1
 
 Er kann in der Primarschule Jahrgangsklassen oder jahrgangsgemischte Klassen
@@ -45,14 +44,7 @@ Schüler verschiedener Schulgemeinden:
 a) können in der Primarschule zusammengefasst werden, wenn Klassen mit
 mehr als drei Jahrgängen gebildet werden müssten;4
 b) werden auf der Oberstufe zusammengefasst, wenn während mehrerer Jahre
-keine Jahrgangsklassen gebildet werden können.5
-1
-
-Art. 3
-
-Übergangsklassen
-
-Der Schulrat kann fremdsprachige Schüler aus sprachlichen Gründen für beschränkte Zeit Übergangsklassen zuteilen.
+keine Jahrgangsklassen gebildet werden können. 5
 1
 
 1
@@ -62,7 +54,7 @@ Der Schulrat kann fremdsprachige Schüler aus sprachlichen Gründen für beschr�
 5
 
 sGS 213.1.
-Abgekürzt VVU. nGS 31–73; nGS 40–35; nGS 42–106; nGS 43–88. Im Amtsblatt veröffent licht am 8. Juli 1996, ABl 1996, 1547; in Vollzug ab 1. August 1996.
+Abgekürzt VVU. nGS 31–73; nGS 40–35; nGS 42–106; nGS 43–88. Im Amtsblatt veröffentlicht am 8. Juli 1996, ABl 1996, 1547; in Vollzug ab 1. August 1996.
 Art. 28 Abs. 1 VSG, sGS 213.1.
 Art. 28 Abs. 1 VSG, sGS 213.1.
 Art. 29 Abs. 1 VSG, sGS 213.1.
@@ -70,6 +62,13 @@ Art. 29 Abs. 1 VSG, sGS 213.1.
 nGS 43–88
 
 213.12
+Art. 3
+
+Übergangsklassen
+
+Der Schulrat kann fremdsprachige Schüler aus sprachlichen Gründen für beschränkte Zeit Übergangsklassen zuteilen.
+1
+
 Art. 3bis*
 1
 
@@ -120,18 +119,6 @@ Art. 8*
 
 …
 
-Art. 9*
-
-…
-
-Art. 10*
-
-…
-
-Art. 11*
-
-…
-
 6
 7
 
@@ -143,6 +130,17 @@ Art. 30 Abs. 1 Satz 2 VSG, sGS 213.1.
 (3.)
 
 213.12
+Art. 9*
+
+…
+
+Art. 10*
+
+…
+
+Art. 11*
+
+…
 
 IIIbis. Besuch einer Schule für Hochbegabte*
 Art. 11bis*
@@ -157,13 +155,13 @@ a) der Schüler:
 2. an den Schultagen der Schulwoche wenigstens zehn Stunden trainiert;
 3. die Aufnahme- oder Promotionsbedingungen nach st.gallischem Recht
 für den Schultyp erfüllt, dem der besuchte Schultyp entspricht;
-b) die Schule vom Bildungsdepartement im Rahmen der Interkantonalen Vereinbarung für Schulen mit spezifisch-strukturierten Angeboten für Hochbegabte
-vom 20. Februar 20038 anerkannt ist.
+b) die Schule vom Bildungsdepartement im Rahmen der Interkantonalen Vereinbarung für Schulen mit spezifisch-strukturierten Angeboten für Hochbegabte vom 20. Februar 20038 anerkannt ist.
 1
 
+Das Schulgeld je Schüler beträgt jährlich:*
+a)* für Talentschulen, deren Talente in Regelklassen integriert sind, Fr. 11'000.–;
+b)* für Talentschulen mit reinen Talentklassen Fr. 19'000.–.
 2
-
-Die Schulgemeinde zahlt den vereinbarungsgemässen Beitrag an das Schulgeld.
 
 Art. 11ter*
 
@@ -175,16 +173,24 @@ a) der Schüler:
 besitzt;
 2. die Aufnahme- oder Promotionsbedingungen nach st.gallischem Recht
 für den Schultyp erfüllt, dem der besuchte Schultyp entspricht;
-b) die Schule vom Bildungsdepartement im Rahmen der Interkantonalen Vereinbarung für Schulen mit spezifisch-strukturierten Angeboten für Hochbegabte
-vom 20. Februar 20039 Kunst anerkannt ist.
+b)* die Schule vom Bildungsdepartement im Rahmen der Interkantonalen Vereinbarung für Schulen mit spezifisch-strukturierten Angeboten für Hochbegabte vom 20. Februar 20039 anerkannt ist.
 1
 
 Das Bildungsdepartement kann ausnahmsweise eine Schule ausserhalb der Vereinbarung anerkennen.
 2
 
-Die Schulgemeinde zahlt den vereinbarungsgemässen oder den vom Bildungsdepartement im besonderen Fall festgesetzten Beitrag an das Schulgeld.
 3
 
+8
+9
+
+Das Schulgeld je Schüler beträgt jährlich Fr. 15'000.–.*
+sGS 211.83.
+sGS 211.83.
+
+3
+
+213.12
 Art. 11quater* Intellektuelle Hochbegabung
 Das Bildungsdepartement kann im besonderen Fall den Schulrat ermächtigen
 oder verpflichten, einem intellektuell hochbegabten Schüler den Besuch einer
@@ -193,17 +199,7 @@ Schule für Hochbegabte zu gestatten.
 
 2
 
-8
-9
-
 Es bestimmt den Beitrag der Schulgemeinde an das Schulgeld.
-
-sGS 211.83.
-sGS 211.83.
-
-3
-
-213.12
 
 IV. Disziplinarordnung
 Art. 12*
@@ -216,8 +212,8 @@ a) allgemein
 Der Lehrer kann als Disziplinarmassnahmen verfügen:
 a) zusätzliche Hausaufgaben oder Arbeit in der Schule ausserhalb der Unterrichtszeit;
 b) Wegweisen aus der Lektion oder aus der besonderen Veranstaltung;
-c) Ausschluss von einer besonderen Veranstaltung, die nicht länger als einen Tag
-dauert;
+c) Ausschluss von einer besonderen Veranstaltung, die nicht länger als einen
+Tag dauert;
 d) schriftliche Beanstandung an die Eltern mit Kopie an den Schulrat. Die Beanstandung kann mit Zustimmung des Schulrates im Zeugnis angemerkt werden.
 1
 
@@ -247,19 +243,15 @@ c) Androhung des Ausschlusses von der Schule;
 d) Ausschluss von der Schule mit Benachrichtigung der Kindes- und Erwachsenenschutzbehörde und des Bildungsdepartementes.
 1
 
-Anstelle einer Disziplinarmassnahme kann er den Schüler einer Kleinklasse mit
-einer beschränkten Aufenthaltszeit zuweisen. Das Verfahren richtet sich nach den
-Vorschriften des Volksschulgesetzes vom 13. Januar 198310 über die Zuweisung zur
-Kleinklasse.
-2
-
-10
-
 4
 
-sGS 213.1.
-
 213.12
+Anstelle einer Disziplinarmassnahme kann er den Schüler einer Kleinklasse mit
+einer beschränkten Aufenthaltszeit zuweisen. Das Verfahren richtet sich nach den
+Vorschriften des Volksschulgesetzes vom 13. Januar 198310 über die Zuweisung
+zur Kleinklasse.
+2
+
 Art. 13bis*
 
 Verfahren
@@ -268,8 +260,7 @@ a) Grundsatz
 Zusätzliche Hausaufgaben, Arbeit in der Schule ausserhalb der Unterrichtszeit,
 Wegweisen aus der Lektion oder aus der besonderen Veranstaltung, Ausschluss
 von einer besonderen Veranstaltung, die nicht länger als einen Tag dauert, und
-Ausschluss vom Unterricht durch den Klassenlehrer werden mündlich angeordnet.
-Die Eltern werden benachrichtigt.
+Ausschluss vom Unterricht durch den Klassenlehrer werden mündlich angeordnet. Die Eltern werden benachrichtigt.
 1
 
 Eine andere Disziplinarmassnahme wird den Eltern durch Verfügung schriftlich
@@ -281,14 +272,15 @@ Art. 13ter*
 b) Beaufsichtigung und Transport
 
 Wird der Schüler zu Arbeit ausserhalb der Unterrichtszeit verpflichtet, aus der
-Lektion oder aus der besonderen Veranstaltung weggewiesen oder für den laufenden Tag vom Unterricht ausgeschlossen, richten sich Beaufsichtigung und Transport nach Art. 20 des Volksschulgesetzes vom 13. Januar 1983.11
+Lektion oder aus der besonderen Veranstaltung weggewiesen oder für den laufenden Tag vom Unterricht ausgeschlossen, richten sich Beaufsichtigung und Transport nach Art. 20 des Volksschulgesetzes vom 13. Januar 1983. 11
 1
 
 Art. 14*
 
 c) Ausschluss von der Schule
 
-Vor dem Ausschluss von der Schule oder vor dessen Androhung führt ein Beauftragter des Schulrates eine Untersuchung durch. Er erstattet einen schriftlichen Bericht mit Antrag.
+Vor dem Ausschluss von der Schule oder vor dessen Androhung führt ein Beauftragter des Schulrates eine Untersuchung durch. Er erstattet einen schriftlichen
+Bericht mit Antrag.
 1
 
 2
@@ -307,6 +299,16 @@ Unterrichts vorsorgliche Massnahmen verfügen.
 
 Die Eltern werden so rasch als möglich angehört.
 
+10
+11
+
+sGS 213.1.
+sGS 213.1.
+
+5
+
+213.12
+
 V. Abwesenheit
 Art. 16
 
@@ -318,19 +320,9 @@ Voraussehbare Abwesenheit bedarf der vorgängigen Bewilligung. Vorbehalten
 bleibt die Befreiung vom Unterricht nach Art. 96 Abs. 2 des Volksschulgesetzes.12
 1
 
+Nicht voraussehbare Abwesenheit ist durch die Eltern nachträglich zu begründen.
 2
 
-Nicht voraussehbare Abwesenheit ist durch die Eltern nachträglich zu begründen.
-
-11
-12
-
-sGS 213.1.
-sGS 213.1.
-
-5
-
-213.12
 Der Schulrat regelt das Verfahren für:
 a) vorgängige Bewilligung von Abwesenheit;
 b) Befreiung vom Unterricht nach Art. 96 Abs. 2 des Volksschulgesetzes;13
@@ -377,10 +369,19 @@ als drei Tage oder sechs Halbtage für schulfrei erklärt werden.
 Art. 20
 1
 
-Hausaufgaben
-
 Über die Ferien werden keine Hausaufgaben erteilt.
 
+12
+13
+
+6
+
+Hausaufgaben
+
+sGS 213.1.
+sGS 213.1.
+
+213.12
 Art. 21
 
 Besondere Veranstaltungen
@@ -392,14 +393,6 @@ Besondere Veranstaltungen können sich auf öffentliche Ruhetage erstrecken.
 2
 
 Die Teilnahme ist an diesen Tagen freiwillig.
-
-13
-
-6
-
-sGS 213.1.
-
-213.12
 
 VII. Eltern14
 Art. 22
@@ -451,21 +444,13 @@ Art. 27
 
 18
 
-Art. 28
-
-Vollzugsbeginn
-
-1
-
-(8.)
-
-Diese Verordnung wird ab 1. August 1996 angewendet.
-
 14
 15
 16
 17
 18
+
+(8.)
 
 Art. 92 ff. VSG, sGS 213.1.
 Änderungen bisherigen Rechts werden nicht aufgeführt.
@@ -476,6 +461,12 @@ Art. 92 ff. VSG, sGS 213.1.
 7
 
 213.12
+Art. 28
+1
+
+Vollzugsbeginn
+
+Diese Verordnung wird ab 1. August 1996 angewendet.
 
 Übergangsbestimmung des V. Nachtrags vom 30. Oktober 200719
 II.
@@ -521,9 +512,14 @@ Art. 11bis
 Art. 11bis
 Art. 11bis
 Art. 11bis, Abs. 1, a), 1.
+Art. 11bis, Abs. 2
+Art. 11bis, Abs. 2, a)
+Art. 11bis, Abs. 2, b)
 Art. 11ter
 Art. 11ter
 Art. 11ter
+Art. 11ter, Abs. 1, b)
+Art. 11ter, Abs. 3
 Art. 11quater
 Art. 11quater
 Art. 11quater
@@ -558,7 +554,12 @@ eingefügt
 geändert
 geändert
 geändert
+geändert
 eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
 geändert
 geändert
 eingefügt
@@ -595,9 +596,14 @@ nGS-Fundstelle
 42-101
 47-68
 2018-004
+2018-051
+2018-051
+2018-051
 42-7
 42-101
 47-68
+2018-051
+2018-051
 42-7
 42-101
 47-68
@@ -632,9 +638,14 @@ Erlassdatum
 30.10.2007
 13.12.2011
 05.12.2017
+19.06.2018
+19.06.2018
+19.06.2018
 19.12.2006
 30.10.2007
 13.12.2011
+19.06.2018
+19.06.2018
 19.12.2006
 30.10.2007
 13.12.2011
@@ -669,9 +680,14 @@ keine Angabe
 keine Angabe
 keine Angabe
 01.01.2018
+01.08.2018
+01.08.2018
+01.08.2018
 keine Angabe
 keine Angabe
 keine Angabe
+01.08.2018
+01.08.2018
 keine Angabe
 keine Angabe
 keine Angabe
@@ -726,6 +742,11 @@ Erlassdatum
 12.09.2017
 12.09.2017
 05.12.2017
+19.06.2018
+19.06.2018
+19.06.2018
+19.06.2018
+19.06.2018
 
 10
 
@@ -765,6 +786,11 @@ keine Angabe
 01.08.2017
 01.08.2017
 01.01.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
 
 Bestimmung
 Erlass
@@ -802,6 +828,11 @@ Art. 11
 Art. 4, Abs. 1, a)
 Art. 4, Abs. 2
 Art. 11bis, Abs. 1, a), 1.
+Art. 11bis, Abs. 2
+Art. 11bis, Abs. 2, a)
+Art. 11bis, Abs. 2, b)
+Art. 11ter, Abs. 1, b)
+Art. 11ter, Abs. 3
 
 Änderungstyp
 Grunderlass
@@ -837,6 +868,11 @@ aufgehoben
 aufgehoben
 aufgehoben
 geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
 geändert
 geändert
 
@@ -876,3 +912,8 @@ nGS-Fundstelle
 2017-057
 2017-057
 2018-004
+2018-051
+2018-051
+2018-051
+2018-051
+2018-051
