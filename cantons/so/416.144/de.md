@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "416.144"
 title: "Reglement über das Qualifikationsverfahren im Fach Allgemeinbildung in der beruflichen Grundbildung"
 lang: "de"
-version: "2013-08-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/416.144/versions/4170/show_as_json"
+version: "2018-08-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/416.144/versions/4668/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16463"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Reglement über das Qualifikationsverfahren im Fach Allgemeinbildung in der beru
 
 (ABU-Prüfungsreglement)
 
-Vom 17.05.2013 (Stand 01.08.2013)
+Vom 17.05.2013 (Stand 01.08.2018)
 
 Das Departement für Bildung und Kultur
 
@@ -197,11 +197,11 @@ erlässt:
 
 <sup>1</sup> Die Note für den Qualifikationsbereich Allgemeinbildung entspricht dem arithmetischen Mittel der Note für die Vertiefungsarbeit und derjenigen für die Schlussprüfung, gerundet auf eine Dezimalstelle.
 
-###### § 21 Ordentliches Qualifikationsverfahren
+###### § 21\* …
 
-<sup>1</sup> Personen, welche die berufliche Qualifikation ausserhalb der üblichen Bildungsgänge erworben haben, das letzte Jahr der Allgemeinbildung aber an einer Berufsfachschule besuchen, absolvieren das ordentliche Qualifikationsverfahren.
+###### § 22\* Übergangsbestimmung
 
-<sup>2</sup> Die in diesem Jahr erzielten Noten gelten als Erfahrungsnote.
+<sup>1</sup> § 21 in der Fassung vom 17. Mai 2013 gilt noch für alle Personen, die vor dem 1. August 2018 zum Qualifikationsverfahren zugelassen worden sind und das Fach Allgemeinbildung an einer Berufsfachschule besuchen.
 
 Beschluss des Departementes für Bildung und Kultur vom 17. Mai 2013.
 
@@ -216,12 +216,16 @@ GS 2013, 17
 | Beschluss | Inkrafttreten | Element | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | 17.05.2013 | 01.08.2013 | Erlass | Erstfassung | GS 2013, 17 |
+| 01.12.2017 | 01.08.2018 | § 21 | aufgehoben | GS 2017, 52 |
+| 01.12.2017 | 01.08.2018 | § 22 | eingefügt | GS 2017, 52 |
 
 # \* Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 17.05.2013 | 01.08.2013 | Erstfassung | GS 2013, 17 |
+| § 21 | 01.12.2017 | 01.08.2018 | aufgehoben | GS 2017, 52 |
+| § 22 | 01.12.2017 | 01.08.2018 | eingefügt | GS 2017, 52 |
 
 [^1]: BGS 416.111.
 [^2]: SR 412.101.241.
