@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "165.117"
 title: "Vollzugsverordnung betreffend die Lehrpersonen"
 lang: "de"
-version: "2010-12-01"
-source: "https://www.lexfind.ch/tolv/67617/de"
+version: "2018-08-01"
+source: "https://www.lexfind.ch/tolv/67618/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13179"
 format: "pdf"
 ---
@@ -12,14 +12,13 @@ format: "pdf"
 165.117
 Vollzugsverordnung
 betreffend die Lehrpersonen
-(Lehrpersonalverordnung)
+(Lehrpersonalverordnung, LPV13)
 vom 24. Juni 20081
 
-De r Regieru ngsr at von Nidwal den,
+De r Reg ieru ngsr a t von N idw alden ,
 gestützt auf Art. 64 Abs. 1 Ziff. 1 der Kantonsverfassung, in Ausführung von
 Art. 11, 76 und 84 des Gesetzes vom 3. Juni 1998 über das öffentlichrechtliche Arbeitsverhältnis (Personalgesetz)2 sowie von Art. 19-27 des Gesetzes vom 17. April 2002 über das Bildungswesen (Bildungsgesetz)3,
-b e sch li e s st:
-
+beschliess t:
 I.
 
 ALLGEMEINE BESTIMMUNGEN
@@ -28,29 +27,30 @@ ALLGEMEINE BESTIMMUNGEN
 
 Geltungsbereich
 
-Diese Verordnung gilt für alle im öffentlichrechtlichen Arbeitsverhältnis beschäftigten Lehrpersonen mit Ausnahme jener Bestimmungen,
+1 Diese Verordnung gilt für alle im öffentlichrechtlichen Arbeitsverhältnis beschäftigten Lehrpersonen mit Ausnahme jener Bestimmungen,
 welche ausdrücklich auf Lehrpersonen an bestimmten Schulen eingeschränkt werden.
-1
-
-Für die Schulleitungen gilt die Verordnung hinsichtlich des Teils ihres
+2 Für die Schulleitungen gilt die Verordnung hinsichtlich des Teils ihres
 Pensums, in dem sie Unterricht erteilen.11
-2
 
 §2
 
 Ergänzendes Recht
 
-Die Vollzugsverordnungen zum Personalgesetz sind anwendbar, soweit diese Verordnung keine abweichenden Bestimmungen enthält.
-1
-
-Nicht anwendbar sind:
-1. § 6-11 der Personalverordnung4;
-2. die Arbeitszeitverordnung5;
-3. § 8, 9, 21-23 und 25 der Entlöhnungsverordnung6;
-4. § 3-5 der Weiterbildungsverordnung7.
+1 Die Vollzugsverordnungen zum Personalgesetz sind anwendbar, soweit diese Verordnung keine abweichenden Bestimmungen enthält.
 2
 
-Stand: 1. August 2012
+1.
+2.
+3.
+4.
+
+Nicht anwendbar sind:
+§ 6-11 der Personalverordnung4;
+die Arbeitszeitverordnung5;
+§ 8, 9, 21-23 und 25 der Entlöhnungsverordnung6;
+§ 3-5 der Weiterbildungsverordnung7.
+
+Stand: 1. August 2018
 
 1
 
@@ -58,9 +58,8 @@ Stand: 1. August 2012
 
 Lehrpersonalverordnung
 
-Für Lehrpersonen der Schulgemeinden gelten die abweichenden
+3 Für Lehrpersonen der Schulgemeinden gelten die abweichenden
 kommunalen Bestimmungen insbesondere die Entlöhnungsvereinbarung8.
-3
 
 §3
 
@@ -68,7 +67,6 @@ Lehrbewilligung
 
 Die Anerkennung von Ausbildungsabschlüssen, die Erteilung von Lehrfähigkeitsausweisen sowie das Verbot der Lehrtätigkeit richten sich
 nach Art. 21 des Bildungsgesetzes3.
-
 II.
 
 BERUFLICHER AUFTRAG
@@ -86,23 +84,18 @@ Der berufliche Auftrag umfasst, gestützt auf Art. 22 des Bildungsgesetzes3, die
 
 Arbeitsfeld Klasse und Unterricht
 
-Das Arbeitsfeld Klasse und Unterricht umfasst die Bereiche Unterrichten und Erziehen sowie Planen, Vorbereiten, Organisieren und
+1 Das Arbeitsfeld Klasse und Unterricht umfasst die Bereiche Unterrichten und Erziehen sowie Planen, Vorbereiten, Organisieren und
 Auswerten des Unterrichts.
-1
-
-Zum Bereich Unterrichten und Erziehen gehört die direkte Arbeit mit
+2 Zum Bereich Unterrichten und Erziehen gehört die direkte Arbeit mit
 den Lernenden. Diese umfasst:
 1. die Unterrichtstätigkeit im Schulzimmer;
 2. Aktivitäten ausserhalb des Schulzimmers, insbesondere die Durchführung von Exkursionen, Schulreisen und Schulverlegungen.
-2
-
-Der Bereich Planen, Vorbereiten, Organisieren und Auswerten des
+3 Der Bereich Planen, Vorbereiten, Organisieren und Auswerten des
 Unterrichts steht in unmittelbarem Zusammenhang mit dem Unterrichten
 und Erziehen und umfasst insbesondere:
 1. die Unterrichtsplanung, -vorbereitung und -auswertung;
 2. die Korrektur und Bewertung der Arbeit von Lernenden;
 3. organisatorische, administrative und planerische Tätigkeiten.
-3
 
 2
 
@@ -124,11 +117,10 @@ Bildungspartnern;
 
 Arbeitsfeld Schule
 
-Das Arbeitsfeld Schule umfasst Aufgaben, die zum engeren und solche, die zum erweiterten Auftrag jeder Lehrperson gehören.
-1
+1 Das Arbeitsfeld Schule umfasst Aufgaben, die zum engeren und solche, die zum erweiterten Auftrag jeder Lehrperson gehören.
 
 Aufgaben, die zum engeren Auftrag gehören, sind:
-1. die pädagogische Mitgestaltung der Schule, insbesondere durch
+die pädagogische Mitgestaltung der Schule, insbesondere durch
 die Teilnahme an internen Veranstaltungen zur Schul- und Qualitätsentwicklung;
 2. die Zusammenarbeit im Kollegium, mit Behörden und Amtsstellen;
 3. die Vorbereitung und Durchführung von Schulanlässen;
@@ -136,12 +128,16 @@ die Teilnahme an internen Veranstaltungen zur Schul- und Qualitätsentwicklung;
 5. die Wahrnehmung von Aufsichtspflichten.
 2
 
+1.
+
 Aufgaben, die zum erweiterten Auftrag gehören, sind insbesondere:
-1. das Engagement in Arbeitsgruppen zu Schul- und Unterrichtsprojekten;
+das Engagement in Arbeitsgruppen zu Schul- und Unterrichtsprojekten;
 2. die Evaluation und Einführung von neuen Lehrmitteln und Lehrplänen;
 3. die Wahrnehmung von weiteren Aufgaben, welche die Schulleitung
 anordnet.
 3
+
+1.
 
 §8
 
@@ -153,7 +149,7 @@ der Schule;
 2. die Weiterentwicklung der eigenen beruflichen Tätigkeit;
 3. die institutionalisierte, die nicht institutionalisierte und die schulinterne Weiterbildung gemäss § 33-40.
 
-Stand: 1. August 2012
+Stand: 1. August 2018
 
 3
 
@@ -168,36 +164,24 @@ ARBEITSZEIT, FERIEN, URLAUB
 
 Ordentliche Anstellungsdauer
 
-Die Anstellung von Lehrpersonen erfolgt ordentlicherweise auf den
+1 Die Anstellung von Lehrpersonen erfolgt ordentlicherweise auf den
 1. August.
-1
-
-Bei einer Auflösung auf das Ende des Schuljahres dauert das Arbeitsverhältnis bis zum 31. Juli.
-2
+2 Bei einer Auflösung auf das Ende des Schuljahres dauert das Arbeitsverhältnis bis zum 31. Juli.
 
 § 10
 
 Unterrichtsverpflichtung
 
-Die Zahl der wöchentlichen Unterrichtslektionen wird für jede Kategorie von Lehrpersonen in Anhang 1 festgelegt.
-1
-
-Die Anstellungsinstanz setzt das Pensum der Lehrperson vertraglich
+1 Die Zahl der wöchentlichen Unterrichtslektionen wird für jede Kategorie von Lehrpersonen in Anhang 1 festgelegt.
+2 Die Anstellungsinstanz setzt das Pensum der Lehrperson vertraglich
 fest. Dieses kann nicht über der Unterrichtsverpflichtung gemäss Anhang 1 liegen.
-2
-
-Die vertraglich festgelegte Lektionenzahl kann ohne Lohnanpassung
+3 Die vertraglich festgelegte Lektionenzahl kann ohne Lohnanpassung
 jährlich um maximal zwei Lektionen über- beziehungsweise unterschritten werden; die Abweichung darf in der Summe aber nie mehr als drei
 Lektionen betragen.
-3
-
-Beträgt die Abweichung von der vertraglich festgelegten Lektionenzahl in einem Jahr mehr als zwei Lektionen, ist eine entsprechende
+4 Beträgt die Abweichung von der vertraglich festgelegten Lektionenzahl in einem Jahr mehr als zwei Lektionen, ist eine entsprechende
 Vertragsanpassung vorzunehmen.
-4
-
-Bei einem Austritt aus der Schule werden allfällige Differenzen mit
+5 Bei einem Austritt aus der Schule werden allfällige Differenzen mit
 dem Lohn verrechnet.
-5
 
 § 11
 
@@ -208,16 +192,12 @@ vollenden, vermindert sich die wöchentliche Unterrichtsverpflichtung
 gemäss Anhang 1 ab 1. August um eine Lektion.
 1
 
-Für Lehrpersonen, die im laufenden Kalenderjahr das 58. Altersjahr
+2 Für Lehrpersonen, die im laufenden Kalenderjahr das 58. Altersjahr
 vollenden, vermindert sich die wöchentliche Unterrichtsverpflichtung
 gemäss Anhang 1 ab 1. August um insgesamt zwei Lektionen.11
-2
-
-Für Lehrpersonen, die im laufenden Kalenderjahr das 60. Altersjahr
+3 Für Lehrpersonen, die im laufenden Kalenderjahr das 60. Altersjahr
 vollenden, vermindert sich die wöchentliche Unterrichtsverpflichtung
 gemäss Anhang 1 ab 1. August um insgesamt drei Lektionen.11
-3
-
 4
 
 4
@@ -228,10 +208,9 @@ Lehrpersonalverordnung
 
 165.117
 
-Sind Lehrpersonen aufgrund ihres Gesundheitszustandes beschränkt
+5 Sind Lehrpersonen aufgrund ihres Gesundheitszustandes beschränkt
 arbeitsfähig, kann die Anstellungsinstanz die wöchentliche Unterrichtsverpflichtung ohne Lohnreduktion befristet angemessen herabsetzen. In
 diesem Fall sind § 10 Abs. 3-4 nicht anwendbar.11
-5
 
 § 12
 
@@ -241,47 +220,34 @@ Die Arbeitszeit beträgt bei einem Vollpensum 1907 effektive Arbeitsstunden pro 
 Lehrperson.
 1
 
-Die zeitliche Inanspruchnahme der Lehrpersonen bewegt sich in folgenden Grössenordnungen:
+2 Die zeitliche Inanspruchnahme der Lehrpersonen bewegt sich in folgenden Grössenordnungen:
 1. Arbeitsfeld Klasse und Unterricht: 82.5 %;
 2. Arbeitsfeld Lernende und Umfeld: 5 %;
 3. Arbeitsfeld Schule: 7.5 %;
 4. Arbeitsfeld Lehrperson: 5 %.
-2
-
-Die Schulleitung legt die vorgegebenen Arbeitszeiten und Termine
+3 Die Schulleitung legt die vorgegebenen Arbeitszeiten und Termine
 jeweils für ein Semester beziehungsweise für ein Jahr verbindlich fest.
-3
 
 § 13
 
 Arbeitszeit für Teilzeitlehrpersonen an der Volksschule
 
-Für Teilzeitlehrpersonen an der Volksschule mit einer Unterrichtsverpflichtung ab 50 % beträgt die Mitarbeit im Arbeitsfeld Schule 100 %.
-1
-
-Bei der Pensenberechnung ist diese Verpflichtung im Hinblick auf die
+1 Für Teilzeitlehrpersonen an der Volksschule mit einer Unterrichtsverpflichtung ab 50 % beträgt die Mitarbeit im Arbeitsfeld Schule 100 %.
+2 Bei der Pensenberechnung ist diese Verpflichtung im Hinblick auf die
 Entlöhnung zu berücksichtigen.
-2
 
 § 14
 
 Schulbetriebs- und Schulentwicklungspool
 
-Lehrpersonen, die neben ihrer Unterrichtstätigkeit Zusatzaufgaben im
+1 Lehrpersonen, die neben ihrer Unterrichtstätigkeit Zusatzaufgaben im
 Dienste der Schule übernehmen, können hierfür von der Anstellungsinstanz in ihrer wöchentlichen Unterrichtszeit entlastet werden.
-1
-
-Für Schulbetriebs- und Schulentwicklungsaufgaben stellen der Kanton und die Schulgemeinden einen Lektionenpool zur Verfügung.
-2
-
-Zu den Schulbetriebsaufgaben gehören insbesondere: Informatik,
+2 Für Schulbetriebs- und Schulentwicklungsaufgaben stellen der Kanton und die Schulgemeinden einen Lektionenpool zur Verfügung.
+3 Zu den Schulbetriebsaufgaben gehören insbesondere: Informatik,
 Mediothek, Schulbibliothek, Material- und Lehrmittelverwaltung, Stundenplanung, Krisenintervention, Stellvertretungen für Mitarbeit in Kommissionen und Arbeitsgruppen.
-3
+4 Zu den Schulentwicklungsaufgaben gehören insbesondere: Projektleitungen, Steuergruppen, Aufgaben im Zusammenhang mit der Qualitätssicherung und Qualitätsentwicklung, Gesundheitsförderung.
 
-Zu den Schulentwicklungsaufgaben gehören insbesondere: Projektleitungen, Steuergruppen, Aufgaben im Zusammenhang mit der Qualitätssicherung und Qualitätsentwicklung, Gesundheitsförderung.
-4
-
-Stand: 1. August 2012
+Stand: 1. August 2018
 
 5
 
@@ -290,10 +256,12 @@ Stand: 1. August 2012
 Lehrpersonalverordnung
 
 Die Höhe des Lektionenpools wird festgelegt durch:
-1. den Mittelschulrat beziehungsweise die Berufsbildungskommission
+den Mittelschulrat beziehungsweise die Berufsbildungskommission
 oder die Heilpädagogische Kommission für die kantonalen Schulen;
 2. den Schulrat für die Gemeindeschulen.
 5
+
+1.
 
 § 15
 
@@ -307,46 +275,35 @@ das volle Pensum abgedeckt werden kann.
 
 Ausfall des Unterrichts
 
-Für voraussehbaren Ausfall des Unterrichts ist bei der Schulleitung
+1 Für voraussehbaren Ausfall des Unterrichts ist bei der Schulleitung
 eine Bewilligung einzuholen. Die Schulleitung entscheidet über die Berechtigung des Ausfalls sowie über eine Stellvertretung oder ein allfälliges Nachholen der ausgefallenen Unterrichtszeit.
-1
-
-Nicht voraussehbarer Ausfall des Unterrichts ist umgehend der
+2 Nicht voraussehbarer Ausfall des Unterrichts ist umgehend der
 Schulleitung zu melden. Absenzen der Lehrperson infolge Krankheit,
 Unfall oder Schwangerschaft, die mehr als drei Arbeitstage dauern, sind
 durch ein ärztliches Zeugnis zu belegen.
-2
-
-Bei nicht voraussehbaren Absenzen einer Lehrperson ist der Unterricht für die Schülerinnen und Schüler zu gewährleisten und in der
+3 Bei nicht voraussehbaren Absenzen einer Lehrperson ist der Unterricht für die Schülerinnen und Schüler zu gewährleisten und in der
 Volksschule auch während der Blockzeit die Betreuung sicher zu stellen.
-3
 
 § 17
 
 Ferien
 
-Die Lehrpersonen beziehen ihre Ferien während der unterrichtsfreien
+1 Die Lehrpersonen beziehen ihre Ferien während der unterrichtsfreien
 Zeit im Rahmen der Schulferien.
-1
-
-Während der Schulferien kann die Schulleitung Präsenzzeiten zur Erledigung von schulinternen Aufgaben und Weiterbildungen anordnen.
-2
+2 Während der Schulferien kann die Schulleitung Präsenzzeiten zur Erledigung von schulinternen Aufgaben und Weiterbildungen anordnen.
 
 § 18
 
 Unbezahlter Urlaub
 
-Für die Bewilligung von unbezahltem Urlaub sind die Schulleitungen
+1 Für die Bewilligung von unbezahltem Urlaub sind die Schulleitungen
 zuständig.
-1
-
 2
 
 Es besteht kein Anspruch auf unbezahlten Urlaub.
 
-Für einen unbezahlten Urlaub wird der Lohn für die ausfallenden
+3 Für einen unbezahlten Urlaub wird der Lohn für die ausfallenden
 Schulwochen beziehungsweise Lektionen abgezogen.
-3
 
 6
 
@@ -360,11 +317,10 @@ Der Abzug je ganze Schulwoche wird wie folgt berechnet:
 Jahreslohn einschliesslich 13. Monatslohn
 Schulwochen der Schule
 
-Bei angebrochenen Schulwochen wird der Abzug je Lektion wie folgt
+5 Bei angebrochenen Schulwochen wird der Abzug je Lektion wie folgt
 berechnet:
 Jahreslohn einschliesslich 13. Monatslohn
 Schulwochen der Schule x wöchentliche Unterrichtsverpflichtung
-5
 
 § 19
 
@@ -374,8 +330,7 @@ Lehrerinnen haben Anspruch auf Mutterschaftsurlaub gemäss § 15
 der Personalverordnung4.
 1
 
-Mutterschaftsurlaub, welcher in die Schulferien fällt, kann nicht nachbezogen werden.
-2
+2 Mutterschaftsurlaub, welcher in die Schulferien fällt, kann nicht nachbezogen werden.
 
 IV.
 § 20
@@ -384,35 +339,25 @@ ENTLÖHNUNG
 Einreihung
 1. Grundsätze
 
-Jede Lehrperson wird grundsätzlich aufgrund ihrer Funktion sowie
+1 Jede Lehrperson wird grundsätzlich aufgrund ihrer Funktion sowie
 ihrer fachlichen und pädagogischen Qualifikation gemäss Anhang 1
 einem Lohnband zugeordnet.
-1
-
-Der individuelle Lohn wird nach den Lohnbändern gemäss Anhang 2
+2 Der individuelle Lohn wird nach den Lohnbändern gemäss Anhang 2
 festgelegt.
-2
-
-Die Anpassung des individuellen Lohns erfolgt grundsätzlich anhand
+3 Die Anpassung des individuellen Lohns erfolgt grundsätzlich anhand
 der Lohnentwicklungsmatrix gemäss Anhang 3.
-3
 
 § 21
 
 2. Ausnahmen
 
-Lehrpersonen mit nicht stufengerechter fachlicher Ausbildung für die
+1 Lehrpersonen mit nicht stufengerechter fachlicher Ausbildung für die
 zu unterrichtenden Fächer werden mindestens ein Lohnband tiefer eingestuft.
-1
-
-Lehrpersonen mit nicht stufengerechter pädagogischer Ausbildung
+2 Lehrpersonen mit nicht stufengerechter pädagogischer Ausbildung
 werden mindestens ein Lohnband tiefer eingestuft.
-2
+3 Personen ohne pädagogische Ausbildung werden unter Berücksichtigung von Vorbildung und beruflicher Erfahrung mindestens zwei Lohnbänder tiefer eingestuft.
 
-Personen ohne pädagogische Ausbildung werden unter Berücksichtigung von Vorbildung und beruflicher Erfahrung mindestens zwei Lohnbänder tiefer eingestuft.
-3
-
-Stand: 1. August 2012
+Stand: 1. August 2018
 
 7
 
@@ -423,11 +368,9 @@ Lehrpersonalverordnung
 
 Festlegung des Anfangslohns
 
-Der Anfangslohn liegt grundsätzlich innerhalb der Bandposition C des
+1 Der Anfangslohn liegt grundsätzlich innerhalb der Bandposition C des
 massgebenden Lebensalters.
-1
-
-Bei der Festlegung des massgebenden Lebensalters berücksichtigt
+2 Bei der Festlegung des massgebenden Lebensalters berücksichtigt
 die Anstellungsinstanz die bisherige berufliche Erfahrung angemessen.
 Sie orientiert sich dabei an den folgenden Richtlinien:
 1. Jahre im Schuldienst mit einem Pensum von mindestens 70 %
@@ -438,20 +381,16 @@ können voll angerechnet werden, sofern nachweislich die Weiterbildungsverpflich
 sowie die Dauer der Führung eines Familienhaushalts werden zur
 Hälfte angerechnet;
 4. nicht angerechnet wird insbesondere die Ausbildungszeit.
-2
 
 § 23
 
 Lohnentwicklung12
 
-Das Personalamt berechnet die Lohnvorschläge für das folgende
+1 Das Personalamt berechnet die Lohnvorschläge für das folgende
 Jahr aufgrund der aktuellen Löhne der einzelnen Lehrpersonen mittels
 Lohnentwicklungsindex.
-1
-
-Der Lohnentwicklungsindex wird aufgrund der Position im Leistungslohnband gemäss Lohnentwicklungsmatrix im Anhang 3 und einem die
+2 Der Lohnentwicklungsindex wird aufgrund der Position im Leistungslohnband gemäss Lohnentwicklungsmatrix im Anhang 3 und einem die
 Lohnleitlinie berücksichtigenden Berechnungsfaktor berechnet.
-2
 
 § 24
 
@@ -463,9 +402,7 @@ von Überzeit gemäss § 24 der Entlöhnungsverordnung6.
 
 Entlöhnung der Stellvertretung
 
-Stellvertretungen werden anhand ganzer Schulwochen beziehungsweise Lektionen bei angebrochenen Schulwochen entlöhnt.
-1
-
+1 Stellvertretungen werden anhand ganzer Schulwochen beziehungsweise Lektionen bei angebrochenen Schulwochen entlöhnt.
 2
 
 Die Entlöhnung je ganze Schulwoche wird wie folgt berechnet:
@@ -478,25 +415,19 @@ Lehrpersonalverordnung
 
 165.117
 
-Die Entlöhnung bei angebrochenen Schulwochen wird je Lektion wie
+3 Die Entlöhnung bei angebrochenen Schulwochen wird je Lektion wie
 folgt berechnet:
-3
 
 Jahreslohn einschliesslich 13. Monatslohn
 Schulwochen der Schule
 x
 wöchentliche Unterrichtsverpflichtung
-Der Lohn wird im Rahmen des Lohnbandes festgelegt. Er darf die
+4 Der Lohn wird im Rahmen des Lohnbandes festgelegt. Er darf die
 Lohnleitlinie nicht überschreiten.
-4
-
-Für Stellvertretungen von höchstens fünf Schultagen kann sich der
+5 Für Stellvertretungen von höchstens fünf Schultagen kann sich der
 Lohn nach dem Funktionslohn richten.
-5
-
-Mit diesem Lohn sind die Entschädigungen für Ferien und der Anteil
+6 Mit diesem Lohn sind die Entschädigungen für Ferien und der Anteil
 des 13. Monatslohns abgegolten.
-6
 
 V.
 
@@ -510,18 +441,15 @@ Allgemeine Bestimmungen
 
 Mentorat
 
-Das Mentorat bezweckt, Lehrpersonen ohne Unterrichtserfahrung auf
+1 Das Mentorat bezweckt, Lehrpersonen ohne Unterrichtserfahrung auf
 der entsprechenden Schulstufe in den Beruf einzuführen und neue
 Lehrpersonen in den Schulbetrieb zu integrieren.
-1
-
 2
 
 Die Schulleitung bestimmt die Dauer.
 
-Bei der Mittelschule und der Berufsfachschule werden das Verfahren
+3 Bei der Mittelschule und der Berufsfachschule werden das Verfahren
 und die Aufgaben des Mentorats im Qualitätskonzept geregelt.
-3
 
 B.
 § 27
@@ -529,18 +457,15 @@ B.
 Berufseinführung und Beratung in der Volksschule
 Geltungsbereich
 
-Die Bestimmungen dieses Abschnitts gelten für die Volksschule und
+1 Die Bestimmungen dieses Abschnitts gelten für die Volksschule und
 sind anwendbar für die Beratung von:
 1. Lehrpersonen während der Berufseinführung;
 2. Lehrpersonen in Ausbildung während ihrer Tätigkeit im Praktikum;
 3. neu in den Schuldienst einer Gemeinde oder des Kantons eintretenden Lehrpersonen nach Abschluss der Berufseinführung, insbesondere auch für Stellvertreterinnen und Stellvertreter.
-1
-
-Für die Beratung von Lehrpersonen in Ausbildung gelten ergänzend
+2 Für die Beratung von Lehrpersonen in Ausbildung gelten ergänzend
 die Weisungen der betreffenden Ausbildungsstätten.
-2
 
-Stand: 1. August 2012
+Stand: 1. August 2018
 
 9
 
@@ -551,34 +476,23 @@ Lehrpersonalverordnung
 
 Mentorinnen und Mentoren
 
-Als Mentorinnen und Mentoren sind erfahrene Lehrpersonen einzusetzen, die in der Regel über mindestens drei Jahre Schulpraxis und
+1 Als Mentorinnen und Mentoren sind erfahrene Lehrpersonen einzusetzen, die in der Regel über mindestens drei Jahre Schulpraxis und
 beraterische Fähigkeiten verfügen.
-1
-
-Sie besuchen eine ihrer Funktion und den persönlichen Voraussetzungen entsprechende Weiterbildung.
-2
-
-Mentorinnen und Mentoren können ein bis zwei Lehrpersonen
-betreuen. Sie arbeiten in der Regel im gleichen Schulhaus wie die zu
-beratende Lehrperson.
-3
+2 Sie besuchen eine ihrer Funktion und den persönlichen Voraussetzungen entsprechende Weiterbildung.
+3 Mentorinnen und Mentoren können ein bis zwei Lehrpersonen betreuen. Sie arbeiten in der Regel im gleichen Schulhaus wie die zu beratende Lehrperson.
 
 § 29
 
 Berufseinführung
 1. Grundsatz
 
-Lehrpersonen werden in den ersten beiden Schuljahren nach Abschluss ihrer Grundausbildung in den Beruf eingeführt.
-1
-
+1 Lehrpersonen werden in den ersten beiden Schuljahren nach Abschluss ihrer Grundausbildung in den Beruf eingeführt.
 2
 
 Die Berufseinführung umfasst insgesamt 80 bis 100 Stunden.
 
-Der Vollzug obliegt den einzelnen Schulen sowie der Fachstelle für
+3 Der Vollzug obliegt den einzelnen Schulen sowie der Fachstelle für
 Lehrerinnen- und Lehrerweiterbildung.
-3
-
 4
 
 Die Mentorinnen und Mentoren werden von der Schulleitung eingesetzt.
@@ -591,7 +505,7 @@ Die Mentorinnen und Mentoren werden von der Schulleitung eingesetzt.
 Die Einführung bezieht sich auf alle Aufgabenbereiche der Lehrperson.
 
 Sie umfasst:
-1. den Unterricht, insbesondere Unterrichtsorganisation und -planung,
+den Unterricht, insbesondere Unterrichtsorganisation und -planung,
 Methodik und Didaktik, Schülerinnen- und Schülerbeurteilung, Umgang mit Lehrmitteln und Schulmaterial, Arbeit mit technischen
 Hilfsmitteln, Hausaufgaben;
 2. die Erziehung, insbesondere Klassenführung und Unterrichtsklima;
@@ -601,6 +515,8 @@ und die Qualitätsentwicklung;
 5. eine Einführung in die kantonalen Rahmenbedingungen und die
 Bildungsgesetzgebung.
 2
+
+1.
 
 3
 
@@ -622,16 +538,19 @@ Lehrpersonalverordnung
 
 Beratung neu eintretender Lehrpersonen nach Abschluss der Berufseinführung
 
-Für die Einführung neu eintretender Lehrpersonen nach Abschluss
+1 Für die Einführung neu eintretender Lehrpersonen nach Abschluss
 der Berufseinführung, insbesondere auch von Stellvertreterinnen und
 Stellvertretern, ist die Schulleitung zuständig.
-1
+2
+
+1.
+2.
+3.
 
 Die Einführung kann folgende Bereiche beinhalten:
-1. eine Einführung in die Schulverhältnisse der Gemeinde;
-2. eine Einführung in die kantonalen Rahmenbedingungen;
-3. einen oder mehrere Schulbesuche.
-2
+eine Einführung in die Schulverhältnisse der Gemeinde;
+eine Einführung in die kantonalen Rahmenbedingungen;
+einen oder mehrere Schulbesuche.
 
 VI.
 
@@ -645,14 +564,11 @@ Allgemeine Bestimmungen
 
 Zweck
 
-Die Weiterbildung ist sowohl Recht als auch Pflicht der Lehrpersonen
+1 Die Weiterbildung ist sowohl Recht als auch Pflicht der Lehrpersonen
 und bewahrt deren Fähigkeit, den beruflichen Auftrag gemäss Art. 22
 des Bildungsgesetzes3 wahrzunehmen.
-1
-
-Ferner dient die Weiterbildung der Lehrpersonen der Entwicklung der
+2 Ferner dient die Weiterbildung der Lehrpersonen der Entwicklung der
 Schule im Allgemeinen.
-2
 
 § 34
 
@@ -662,9 +578,7 @@ Die Lehrpersonen sorgen in Absprache mit der Schulleitung für eine
 zweckmässige Weiterbildung.
 1
 
-Weiterbildungen gemäss § 36 Ziff. 1, 3, 4 und 5 bedürfen der Bewilligung durch die Schulleitung.
-2
-
+2 Weiterbildungen gemäss § 36 Ziff. 1, 3, 4 und 5 bedürfen der Bewilligung durch die Schulleitung.
 3
 
 Die Gesuche sind mit den entsprechenden Unterlagen einzureichen.
@@ -673,16 +587,13 @@ Die Gesuche sind mit den entsprechenden Unterlagen einzureichen.
 
 Umfang
 
-Die Weiterbildung umfasst zirka fünf Prozent der Arbeitszeit einer
+1 Die Weiterbildung umfasst zirka fünf Prozent der Arbeitszeit einer
 Lehrperson und fällt grundsätzlich in die unterrichtsfreie Zeit. Je nach
 Angebot kann sie auch während der Unterrichtszeit stattfinden.
-1
-
-Die Weiterbildung soll zu etwa gleichen Teilen auf institutionalisierte
+2 Die Weiterbildung soll zu etwa gleichen Teilen auf institutionalisierte
 und nichtinstitutionalisierte Aktivitäten verteilt werden.
-2
 
-Stand: 1. August 2012
+Stand: 1. August 2018
 
 11
 
@@ -690,9 +601,8 @@ Stand: 1. August 2012
 
 Lehrpersonalverordnung
 
-Jede Lehrperson weist sich gegenüber der Schulleitung periodisch
+3 Jede Lehrperson weist sich gegenüber der Schulleitung periodisch
 über die Erfüllung der Weiterbildungspflicht aus.
-3
 
 § 36
 
@@ -724,12 +634,9 @@ Weiterbildung während der Unterrichtszeit
 In begründeten Ausnahmefällen kann die Bildungsdirektion schulinterne Weiterbildungen an höchstens zwei Halbtagen während der Unterrichtszeit bewilligen.
 1
 
-Die Bildungsdirektion kann für die Lehrpersonen der Gemeindeschulen in Absprache mit der Schulpräsidentenkonferenz Weiterbildungen
+2 Die Bildungsdirektion kann für die Lehrpersonen der Gemeindeschulen in Absprache mit der Schulpräsidentenkonferenz Weiterbildungen
 während der Unterrichtszeit anordnen.
-2
-
-Die Schulbehörden können für Hospitationen in den Gemeindeschulen je Schuljahr höchstens zwei Halbtage festlegen, welche in die Unterrichtszeit fallen.
-3
+3 Die Schulbehörden können für Hospitationen in den Gemeindeschulen je Schuljahr höchstens zwei Halbtage festlegen, welche in die Unterrichtszeit fallen.
 
 12
 
@@ -741,14 +648,10 @@ Lehrpersonalverordnung
 
 Vollzeitweiterbildung
 
-Die Schulleitung kann eine länger dauernde Vollzeitweiterbildung
+1 Die Schulleitung kann eine länger dauernde Vollzeitweiterbildung
 bewilligen.
-1
-
-Eine solche kann in der Regel frühestens nach zehn Jahren Unterrichtstätigkeit und spätestens fünf Jahre vor Erreichen des ordentlichen
+2 Eine solche kann in der Regel frühestens nach zehn Jahren Unterrichtstätigkeit und spätestens fünf Jahre vor Erreichen des ordentlichen
 Pensionierungsalters absolviert werden.
-2
-
 3
 
 Es besteht kein Anspruch auf eine Vollzeitweiterbildung.
@@ -774,12 +677,11 @@ Lehrerweiterbildung;
 
 Fachstelle für Lehrerinnen- und Lehrerweiterbildung
 
-Die Fachstelle für Lehrerinnen- und Lehrerweiterbildung plant und
+1 Die Fachstelle für Lehrerinnen- und Lehrerweiterbildung plant und
 organisiert die Weiterbildung der Lehrpersonen.
-1
 
 Sie hat insbesondere folgende Aufgaben:
-1. die Ermittlung der Weiterbildungserfordernisse in Zusammenarbeit
+die Ermittlung der Weiterbildungserfordernisse in Zusammenarbeit
 mit der Pädagogischen Fachkommission, den zuständigen Stellen
 der Bildungsdirektion und den Nachbarkantonen sowie der Pädagogischen Hochschule Zentralschweiz;
 2. die Erarbeitung des Jahresprogramms;
@@ -790,7 +692,9 @@ in Weiterbildungsfragen;
 6. die Zusammenarbeit mit Ausbildungs- und anderen Weiterbildungsinstitutionen.
 2
 
-Stand: 1. August 2012
+1.
+
+Stand: 1. August 2018
 
 13
 
@@ -801,11 +705,8 @@ Lehrpersonalverordnung
 
 Abteilung für Sport
 
-Für die Organisation und Durchführung der Sportkurse ist die kantonale Abteilung für Sport zuständig.
-1
-
-Sie koordiniert ihr Kursangebot mit der Fachstelle für Lehrerinnenund Lehrerweiterbildung.
-2
+1 Für die Organisation und Durchführung der Sportkurse ist die kantonale Abteilung für Sport zuständig.
+2 Sie koordiniert ihr Kursangebot mit der Fachstelle für Lehrerinnenund Lehrerweiterbildung.
 
 § 44
 
@@ -813,8 +714,8 @@ Kostentragung
 1. Kanton und Gemeinden
 
 Der Kanton trägt die Kosten für:
-1. die Fachstelle für Lehrerinnen- und Lehrerweiterbildung;
-2. die von der Fachstelle und von der Abteilung für Sport organisierten Kurse;
+die Fachstelle für Lehrerinnen- und Lehrerweiterbildung;
+die von der Fachstelle und von der Abteilung für Sport organisierten Kurse;
 3. Kurse anderer Kantone, anderer Institutionen und der Pädagogischen Hochschule Zentralschweiz, sofern diese Kurse dem kantonalen Programmangebot gleichgestellt werden;
 4. Veranstaltungen und Kurse für Berufseinsteigerinnen und Berufseinsteiger;
 5. Weiterbildungsveranstaltungen der kantonalen Stufenkonferenzen;
@@ -823,13 +724,19 @@ Der Kanton trägt die Kosten für:
 Tätigkeit im Auftrag des Kantons besucht werden.
 1
 
+1.
+2.
+
 Die Gemeinden tragen die Kosten für:
-1. die schulinterne Weiterbildung;
-2. die Spesen der Kursteilnehmenden nach Massgabe der Honorarund Spesenrichtlinien;
+die schulinterne Weiterbildung;
+die Spesen der Kursteilnehmenden nach Massgabe der Honorarund Spesenrichtlinien;
 3. die der Lehrperson auf Gesuch hin bewilligten Beiträge an den Besuch weiterer Weiterbildungsveranstaltungen;
 4. die Vollzeitweiterbildung gemäss Richtlinien;
 5. die Kaderbildung im Auftrag der Gemeinden.
 2
+
+1.
+2.
 
 § 45
 
@@ -854,18 +761,13 @@ Lehrpersonalverordnung
 
 3. Personen, die keinen Unterricht erteilen
 
-Lehrpersonen, die vorübergehend keinen Unterricht erteilen und
+1 Lehrpersonen, die vorübergehend keinen Unterricht erteilen und
 Schulbehörden können die Angebote der Weiterbildung grundsätzlich
 unentgeltlich nutzen, soweit Plätze vorhanden sind.
-1
-
-Personen, die nicht im öffentlichen Dienst einer Schulgemeinde oder
+2 Personen, die nicht im öffentlichen Dienst einer Schulgemeinde oder
 einer kantonalen Schule stehen, tragen die Kurskosten selber.
-2
-
-Für Kursteilnehmende aus anderen Kantonen werden die Kurskosten
+3 Für Kursteilnehmende aus anderen Kantonen werden die Kurskosten
 über die betreffenden kantonalen Fachstellen erhoben.
-3
 
 § 47
 
@@ -887,7 +789,6 @@ Rückerstattung
 
 Die Rückerstattung der Kostenbeteiligung der Arbeitgeberin oder des
 Arbeitgebers richtet sich nach § 9-13 der Weiterbildungsverordnung7.
-
 VII.
 § 50
 
@@ -902,7 +803,7 @@ Schulinterne Weiterbildung während der Unterrichtszeit
 Die Schulgemeinden regeln die schulinterne Weiterbildung während der
 Unterrichtszeit bis spätestens auf den Beginn des Schuljahres 2009/10
 gemäss § 38 und 39.
-Stand: 1. August 2012
+Stand: 1. August 2018
 
 15
 
@@ -950,6 +851,9 @@ Fassung gemäss Regierungsratsbeschluss vom 3. März 2009, A 2009, 359; in Kraft
 12
 Fassung gemäss Regierungsratsbeschluss vom 19. Oktober 2010, A 2010, 1847; in
 Kraft seit 1. Dezember 2010
+13
+Fassung gemäss Regierungsratsbeschluss vom 22. November 2016, A 2018, 525; in
+Kraft seit 1. August 2018
 2
 
 16
