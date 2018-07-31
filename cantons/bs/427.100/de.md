@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "427.100"
 title: "Verordnung über das Bildungszentrum Gesundheit Basel-Stadt (BZG)"
 lang: "de"
-version: "2017-08-14"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/427.100/versions/4150/show_as_json"
+version: "2018-08-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/427.100/versions/4439/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2856"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über das Bildungszentrum Gesundheit Basel-Stadt
 
 (BZG)
 
-Vom 15. Juni 2010 (Stand 14. August 2017)
+Vom 15. Juni 2010 (Stand 1. August 2018)
 
 Der Regierungsrat des Kantons Basel-Stadt,
 
@@ -43,7 +43,7 @@ beschliesst:
 
 ###### § 3
 
-<sup>1</sup> Die Ausgaben der Schule werden vom Kanton bestritten, soweit sie nicht durch Beiträge des Bundes sowie durch Studiengebühren, Kursgelder und weitere Gebühren gedeckt werden.
+<sup>1</sup> Die Ausgaben der Schule werden vom Kanton bestritten, soweit sie nicht durch Beiträge des Bundes, Studien- und Kursgebühren sowie weitere Gebühren gedeckt sind. \*
 
 # II. Studiengänge
 
@@ -239,19 +239,17 @@ beschliesst:
 
 # V. Gebühren
 
-## 18. Studiengebühren
+## 18. … \*
 
 ###### § 25
 
-<sup>1</sup> In den Studiengängen auf Niveau Höhere Fachschule betragen die Studiengebühren CHF 600 pro Semester.
+<sup>1</sup> Die Gebühren betreffend Bildungsgänge auf Niveau höhere Fachschule sowie Kurse der berufsorientierten Weiterbildung richten sich nach der Verordnung über Studien-, Kurs- und Verwaltungsgebühren in der kantonalen Berufsbildung. \*
 
-<sup>2</sup> Die Studiengebühren für Studiengänge auf Niveau Fachhochschule richten sich nach der Fachhochschulgesetzgebung.
+<sup>2</sup> Die Studiengebühren für Bildungsgänge auf Niveau Fachhochschule richten sich nach der Fachhochschulgesetzgebung. \*
 
-## 19. Entgeltliche Ausbildungsgänge, Nachdiplomstudien und Weiterbildungskurse
+## 19. … \*
 
-###### § 26
-
-<sup>1</sup> Für alle in § 25 nicht erwähnten Ausbildungsgänge sowie für Nachdiplomstudien und Weiterbildungskurse wird von den Studierenden ein Kursgeld erhoben. Die Höhe, der Erlass und die Rückerstattung richten sich nach der Kursgeldverordnung für kantonale Berufsfachschulen vom 5. August 2008.
+###### § 26 \* …
 
 ## 20. Unterrichtsmaterial
 
@@ -259,19 +257,21 @@ beschliesst:
 
 <sup>1</sup> Die Schulleitung setzt fest, was die Studierenden an Unterrichtsmaterial anzuschaffen haben. Die Anschaffung geht zu Lasten der Studierenden.
 
-## 21. Rückerstattung von Studiengebühren und Unterrichtsmaterialbeiträgen
+<sup>2</sup> Unterrichtsmaterialbeiträge werden zurückerstattet, wenn die Abmeldung vor Studienbeginn erfolgt. \*
+
+## 21. … \*
 
 ###### § 28
 
-<sup>1</sup> Die Studiengebühren und die Unterrichtsmaterialbeiträge werden zurückerstattet, wenn die Abmeldung vor Studienbeginn erfolgt.
+<sup>1</sup> … \*
 
-<sup>2</sup> Studiengebühren werden auch dann ganz oder teilweise zurückerstattet, wenn die Ausbildung aus wichtigen Gründen, die nicht von der oder dem Studierenden zu verantworten sind, nicht begonnen oder beendet werden kann.
+<sup>2</sup> … \*
 
 ## 22. Bearbeitungsgebühren
 
 ###### § 29
 
-<sup>1</sup> Die Schulleitung kann für entstandene Umtriebe bei kurzfristigen Abmeldungen von Studiengängen, Weiterbildungskursen und Prüfungen, bei unentschuldigtem Fernbleiben von Prüfungen und für das Herstellen von Duplikaten oder Ausbildungsnachweisen eine Bearbeitungsgebühr erheben, die sich maximal am Bearbeitungsaufwand bemisst.
+<sup>1</sup> … \*
 
 # VI. Rechtsmittel
 
@@ -299,15 +299,37 @@ KB 19.06.2010
 | 28.05.2013 | 12.08.2013 | § 17 Abs. 2 | geändert | - |
 | 28.05.2013 | 12.08.2013 | § 18 Abs. 4 | geändert | - |
 | 09.05.2017 | 14.08.2017 | § 9 Abs. 2, lit. b) | geändert | KB 13.05.2017 |
+| 08.05.2018 | 01.08.2018 | § 3 Abs. 1 | geändert | KB 19.05.2018 |
+| 08.05.2018 | 01.08.2018 | Titel 18. | aufgehoben | KB 19.05.2018 |
+| 08.05.2018 | 01.08.2018 | § 25 Abs. 1 | geändert | KB 19.05.2018 |
+| 08.05.2018 | 01.08.2018 | § 25 Abs. 2 | geändert | KB 19.05.2018 |
+| 08.05.2018 | 01.08.2018 | Titel 19. | aufgehoben | KB 19.05.2018 |
+| 08.05.2018 | 01.08.2018 | § 26 | aufgehoben | KB 19.05.2018 |
+| 08.05.2018 | 01.08.2018 | § 27 Abs. 2 | eingefügt | KB 19.05.2018 |
+| 08.05.2018 | 01.08.2018 | Titel 21. | aufgehoben | KB 19.05.2018 |
+| 08.05.2018 | 01.08.2018 | § 28 Abs. 1 | aufgehoben | KB 19.05.2018 |
+| 08.05.2018 | 01.08.2018 | § 28 Abs. 2 | aufgehoben | KB 19.05.2018 |
+| 08.05.2018 | 01.08.2018 | § 29 Abs. 1 | aufgehoben | KB 19.05.2018 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 15.06.2010 | 09.08.2010 | Erstfassung | KB 19.06.2010 |
+| § 3 Abs. 1 | 08.05.2018 | 01.08.2018 | geändert | KB 19.05.2018 |
 | § 9 Abs. 2, lit. b) | 09.05.2017 | 14.08.2017 | geändert | KB 13.05.2017 |
 | § 17 Abs. 2 | 28.05.2013 | 12.08.2013 | geändert | - |
 | § 18 Abs. 4 | 28.05.2013 | 12.08.2013 | geändert | - |
+| Titel 18. | 08.05.2018 | 01.08.2018 | aufgehoben | KB 19.05.2018 |
+| § 25 Abs. 1 | 08.05.2018 | 01.08.2018 | geändert | KB 19.05.2018 |
+| § 25 Abs. 2 | 08.05.2018 | 01.08.2018 | geändert | KB 19.05.2018 |
+| Titel 19. | 08.05.2018 | 01.08.2018 | aufgehoben | KB 19.05.2018 |
+| § 26 | 08.05.2018 | 01.08.2018 | aufgehoben | KB 19.05.2018 |
+| § 27 Abs. 2 | 08.05.2018 | 01.08.2018 | eingefügt | KB 19.05.2018 |
+| Titel 21. | 08.05.2018 | 01.08.2018 | aufgehoben | KB 19.05.2018 |
+| § 28 Abs. 1 | 08.05.2018 | 01.08.2018 | aufgehoben | KB 19.05.2018 |
+| § 28 Abs. 2 | 08.05.2018 | 01.08.2018 | aufgehoben | KB 19.05.2018 |
+| § 29 Abs. 1 | 08.05.2018 | 01.08.2018 | aufgehoben | KB 19.05.2018 |
 
 [^1]: SG 410.100.
 [^2]: SG 420.200.
