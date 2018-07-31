@@ -1,29 +1,25 @@
 ---
 jurisdiction: "AG"
 number: "400.710"
-title: "Verordnung des Bundesrats/Reglement der EDK über die Anerkennung von gymnasialen Maturitätsausweisen"
+title: "Reglement der EDK über die Anerkennung von gymnasialen Maturitätsausweisen"
 lang: "de"
-version: "2007-08-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/400.710/versions/2589/show_as_json"
+version: "2018-08-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/400.710/versions/2645/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1124"
 format: "lexwork"
 ---
 
 400.710
 
-Verordnung<br>des Bundesrats/Reglement der EDK über die Anerkennung von gymnasialen Maturitätsausweisen (MAR)
+Reglement<br>der EDK über die Anerkennung von gymnasialen Maturitätsausweisen (MAR) \*
 
-Vom 16.01.1995 (Stand 01.08.2007)
+Vom 16.01.1995 (Stand 01.08.2018)
 
-Der Schweizerische Bundesrat,
+Die Schweizerische Konferenz der kantonalen Erziehungsdirektoren (EDK),
 
-gestützt auf Art. 39 Abs. 2 des Bundesgesetzes über die Eidgenössischen Technischen Hochschulen (ETH-Gesetz) vom 4. Oktober 1991[^1] sowie Art. 6 lit. b des Bundesgesetzes betreffend die Freizügigkeit des Medizinalpersonals in der Schweizerischen Eidgenossenschaft vom 19. Dezember 1877[^2],
+gestützt auf Art. 3, 4 und 5 des Konkordats über die Schulkoordination vom 29. Oktober 1970[^1], gestützt auf Art. 3, 4 und 6 der Interkantonalen Vereinbarung über die Anerkennung von Ausbildungsabschlüssen vom 18. Februar 1993[^2],
 
-*die Schweizerische Konferenz der kantonalen Erziehungsdirektoren (EDK),*
-
-gestützt auf Art. 3, 4 und 5 des Konkordats über die Schulkoordination vom 29. Oktober 1970[^3], gestützt auf Art. 3, 4 und 6 der Interkantonalen Vereinbarung über die Anerkennung von Ausbildungsabschlüssen vom 18. Februar 1993[^4],
-
-im Hinblick auf die Verwaltungsvereinbarung vom 16. Januar/15. Februar 1995 zwischen dem Schweizerischen Bundesrat und der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren,[^5]
+im Hinblick auf die Verwaltungsvereinbarung vom 16. Januar/15. Februar 1995 zwischen dem Schweizerischen Bundesrat und der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren, \*
 
 beschliesst:
 
@@ -31,7 +27,7 @@ beschliesst:
 
 ###### Art. 1 Gegenstand
 
-<sup>1</sup> Diese Verordnung/dieses Reglement regelt die schweizerische Anerkennung von kantonalen und kantonal anerkannten gymnasialen Maturitätsausweisen.
+<sup>1</sup> Dieses Reglement regelt die schweizerische Anerkennung von kantonalen und kantonal anerkannten gymnasialen Maturitätsausweisen. \*
 
 ###### Art. 2 Wirkung der Anerkennung
 
@@ -42,14 +38,14 @@ beschliesst:
 <sup>3</sup> Sie berechtigen insbesondere zur:
 
 - a) Zulassung an die Eidgenössischen Technischen Hochschulen nach Art. 16 des ETH-Gesetzes,
-- b) Zulassung zu den eidgenössischen Medizinalprüfungen nach der Allgemeinen Medizinalprüfungsverordnung (AMV) vom 19. November 1980[^6] und zu den eidgenössischen Prüfungen für Lebensmittelchemikerinnen und -chemiker nach dem Bundesgesetz vom 9. Oktober 1992 über Lebensmittel und Gebrauchsgegenstände (Lebensmittelgesetz, LMG)[^7] oder
-- c) Zulassung an die kantonalen Universitäten gemäss den entsprechenden kantonalen und interkantonalen Regelungen[^8].
+- b) Zulassung zu den eidgenössischen Medizinalprüfungen nach der Allgemeinen Medizinalprüfungsverordnung (AMV) vom 19. November 1980[^3] und zu den eidgenössischen Prüfungen für Lebensmittelchemikerinnen und -chemiker nach dem Bundesgesetz vom 9. Oktober 1992 über Lebensmittel und Gebrauchsgegenstände (Lebensmittelgesetz, LMG)[^4] oder
+- c) Zulassung an die kantonalen Universitäten gemäss den entsprechenden kantonalen und interkantonalen Regelungen[^5].
 
 # 2. Anerkennungsbedingungen
 
 ###### Art. 3 Grundsatz
 
-<sup>1</sup> Kantonale sowie von einem Kanton anerkannte Maturitätsausweise werden im Sinne dieser Verordnung/dieses Reglements schweizerisch anerkannt, wenn die Anerkennungsbedingungen dieses Abschnitts erfüllt sind.
+<sup>1</sup> Kantonale sowie von einem Kanton anerkannte Maturitätsausweise werden im Sinne dieses Reglements schweizerisch anerkannt, wenn die Anerkennungsbedingungen dieses Abschnitts erfüllt sind. \*
 
 ###### Art. 4 Maturitätsschulen
 
@@ -85,7 +81,7 @@ beschliesst:
 
 <sup>1</sup> Die Maturitätsschulen unterrichten nach Lehrplänen, die vom Kanton erlassen oder genehmigt sind und sich auf den gesamtschweizerischen Rahmenlehrplan der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren abstützen.
 
-###### Art. 9 Maturitätsfächer
+###### Art. 9 Maturitätsfächer und weitere obligatorische Fächer \*
 
 <sup>1</sup> Die Grundlagenfächer, ein Schwerpunktfach, ein Ergänzungsfach und die Maturaarbeit bilden die Maturitätsfächer. \*
 
@@ -134,7 +130,10 @@ beschliesst:
 
 <sup>5</sup> Eine Sprache, die als Grundlagenfach belegt wird, kann nicht gleichzeitig als Schwerpunktfach gewählt werden. Ebenso ist die gleichzeitige Wahl eines Faches als Schwerpunkt- und Ergänzungsfach ausgeschlossen. Die Wahl von Musik oder Bildnerischem Gestalten als Schwerpunktfach schliesst die Wahl von Musik, Bildnerischem Gestalten oder Sport als Ergänzungsfach aus.
 
-<sup>5<sup>bis</sup></sup> Als weiteres obligatorisches Fach belegen alle Schülerinnen und Schüler eine Einführung in Wirtschaft und Recht. \*
+<sup>5<sup>bis</sup></sup> Als weiteres obligatorisches Fach belegen alle Schülerinnen und Schüler: \*
+
+- a) \* Informatik;
+- b) \* Wirtschaft und Recht.
 
 <sup>6</sup> Für die Ausbildungsangebote der Maturitätsschulen in den Grundlagen-, Schwerpunkt- und Ergänzungsfächern sind die Bestimmungen der Kantone massgebend.
 
@@ -148,10 +147,10 @@ beschliesst:
 
 <sup>1</sup> Die gesamte Unterrichtszeit für die in Art. 9 aufgeführten Fächer muss folgende Anteile umfassen: \*
 
-- a) \* Grundlagenfächer und obligatorische Fächer:
+- a) \* Grundlagenfächer und die weiteren obligatorischen Fächer:
   -  Sprachen (Erstsprache, zweite und dritte Sprache)
-  -  Mathematik und Naturwissenschaften (Biologie, Chemie und Physik)
-  -  Geistes- und Sozialwissenschaften (Geschichte, Geografie, Einführung in Wirtschaft und Recht sowie allenfalls Philosophie)
+  -  Mathematik, Informatik und Naturwissenschaften (Biologie, Chemie und Physik)
+  -  Geistes- und Sozialwissenschaften (Geschichte, Geografie, Wirtschaft und Recht sowie allenfalls Philosophie)
   -  Kunst (Bildnerisches Gestalten und/oder Musik)
 - b) für den Wahlbereich:
   -  Schwerpunkt- und Ergänzungsfach sowie Maturaarbeit
@@ -213,7 +212,7 @@ beschliesst:
 
 ###### Art. 19 Schulversuche \*
 
-<sup>1</sup> Abweichungen von Bestimmungen dieser Verordnung/dieses Reglements für die Durchführung von Schulversuchen und für Schweizerschulen im Ausland können bewilligt werden.
+<sup>1</sup> Abweichungen von Bestimmungen dieses Reglements für die Durchführung von Schulversuchen und für Schweizerschulen im Ausland können bewilligt werden. \*
 
 <sup>2</sup> Abweichungen für Schulversuche sind von der Schweizerischen Maturitätskommission, solche für Schweizerschulen im Ausland vom Eidgenössischen Departement des Innern und vom Vorstand der EDK, zu bewilligen.
 
@@ -255,19 +254,19 @@ Gegen Verfügungen des Eidgenössischen Departementes des Innern kann der gesuch
 <sup>2</sup> Auf interkantonaler Ebene:
 
 - 1. Lehnt der Vorstand ein Anerkennungsgesuch ab, können der gesuchstellende Kanton und der betroffene Träger der Schule innert 60 Tagen den Entscheid bei der Plenarversammlung der EDK anfechten.
-- 2. Gegen Entscheide der Plenarversammlung kann ein Kanton gestützt auf Art. 120 des Bundesgerichtsgesetzes (BGG)[^9] beim Bundesgericht Klage einreichen. Für die betroffenen Schulträger steht die Beschwerde gemäss Art. 82 BGG zur Verfügung.
+- 2. Gegen Entscheide der Plenarversammlung kann ein Kanton gestützt auf Art. 120 des Bundesgerichtsgesetzes (BGG)[^6] beim Bundesgericht Klage einreichen. Für die betroffenen Schulträger steht die Beschwerde gemäss Art. 82 BGG zur Verfügung.
 
 # 6. Schlussbestimmungen
 
 ###### Art. 24 Aufhebung bisherigen Rechts
 
-<sup>1</sup> Die Verordnung des Schweizerischen Bundesrates vom 22. Mai 1968 über die Anerkennung von Maturitätsausweisen[^10] wird aufgehoben.
+<sup>1</sup> Die Verordnung des Schweizerischen Bundesrates vom 22. Mai 1968 über die Anerkennung von Maturitätsausweisen[^7] wird aufgehoben.
 
 ###### Art. 25 Übergangsbestimmungen
 
 <sup>1</sup> Auf Bundesebene:
 
-Nach bisherigem Recht erteilte Anerkennungen sind noch acht Jahre ab Inkrafttreten dieser Verordnung gültig.
+Nach bisherigem Recht erteilte Anerkennungen sind noch acht Jahre ab Inkrafttreten der Verordnung des Bundes[^8] gültig. \*
 
 <sup>2</sup> Auf interkantonaler Ebene:
 
@@ -281,25 +280,27 @@ Der Kanton hat bis spätestens acht Jahre nach Inkrafttreten dieses Reglements d
 
 <sup>3</sup> Ausbildungen, deren Abschlüsse (Maturitätsausweise) gemäss bisherigem Recht anerkannt worden sind, sind innert einem Jahr nach Inkrafttreten der Änderungen vom 14. Juni 2007 an das neue Recht anzupassen. Die vorgenommenen Änderungen sind der Schweizerischen Maturitätskommission zur Überprüfung einzureichen.
 
+###### Art. 25<sup>ter</sup> \* Übergangsbestimmung für die Änderung vom 21. Juni 2018
+
+<sup>1</sup> Informatik muss spätestens am 1. August 2022 als weiteres obligatorisches Fach eingeführt sein.
+
 ###### Art. 26 Inkrafttreten
 
-<sup>1</sup> Diese Verordnung/dieses Reglement tritt am 1. August 1995 in Kraft.
+<sup>1</sup> Dieses Reglement tritt am 1. August 1995 in Kraft. \*
 
-<sup>2</sup> Die Änderungen vom 14. Juni 2007 treten rückwirkend auf den 1. August 2007 in Kraft. \*
+<sup>2</sup> … \*
 
-Bern, 27. Juni 2007
+Bern, 16. Januar 1995
 
-Im Namen des Schweizerischen Bundesrats
+Im Namen der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren
 
-Die Bundespräsidentin
+Der Präsident
 
-Micheline Calmy-Rey
+Schmid
 
-Die Bundeskanzlerin
+Der Generalsekretär
 
-Annemarie Huber-Hotz
-
-*Von der Konferenz der kantonalen Erziehungsdirektion beschlossen: 14. Juni 2007*
+Arnet
 
 2008 S. 170
 
@@ -325,37 +326,67 @@ Annemarie Huber-Hotz
 | 14.06.2007 | 01.08.2007 | Art. 20 Abs. 1, lit. g) | geändert | 2008 S. 170 |
 | 14.06.2007 | 01.08.2007 | Art. 25<sup>bis</sup> | eingefügt | 2008 S. 170 |
 | 14.06.2007 | 01.08.2007 | Art. 26 Abs. 2 | eingefügt | 2008 S. 170 |
+| 21.06.2018 | 01.08.2018 | Erlasstitel | geändert | 2018/6-01 |
+| 21.06.2018 | 01.08.2018 | Ingress | geändert | 2018/6-01 |
+| 21.06.2018 | 01.08.2018 | Art. 1 Abs. 1 | geändert | 2018/6-01 |
+| 21.06.2018 | 01.08.2018 | Art. 3 Abs. 1 | geändert | 2018/6-01 |
+| 21.06.2018 | 01.08.2018 | Art. 9 | Titel geändert | 2018/6-01 |
+| 21.06.2018 | 01.08.2018 | Art. 9 Abs. 5<sup>bis</sup> | geändert | 2018/6-01 |
+| 21.06.2018 | 01.08.2018 | Art. 9 Abs. 5<sup>bis</sup>, lit. a) | eingefügt | 2018/6-01 |
+| 21.06.2018 | 01.08.2018 | Art. 9 Abs. 5<sup>bis</sup>, lit. b) | eingefügt | 2018/6-01 |
+| 21.06.2018 | 01.08.2018 | Art. 11 Abs. 1, lit. a) | geändert | 2018/6-01 |
+| 21.06.2018 | 01.08.2018 | Art. 11 Abs. 1, lit. a), 2. | geändert | 2018/6-01 |
+| 21.06.2018 | 01.08.2018 | Art. 11 Abs. 1, lit. a), 3. | geändert | 2018/6-01 |
+| 21.06.2018 | 01.08.2018 | Art. 19 Abs. 1 | geändert | 2018/6-01 |
+| 21.06.2018 | 01.08.2018 | Art. 25 Abs. 1 | geändert | 2018/6-01 |
+| 21.06.2018 | 01.08.2018 | Art. 25<sup>ter</sup> | eingefügt | 2018/6-01 |
+| 21.06.2018 | 01.08.2018 | Art. 26 Abs. 1 | geändert | 2018/6-01 |
+| 21.06.2018 | 01.08.2018 | Art. 26 Abs. 2 | aufgehoben | 2018/6-01 |
 
 # Änderungstabelle - Nach Paragraph
 
 | Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 16.01.1995 | 01.08.1995 | Erstfassung | 2008 S. 170 |
+| Erlasstitel | 21.06.2018 | 01.08.2018 | geändert | 2018/6-01 |
+| Ingress | 21.06.2018 | 01.08.2018 | geändert | 2018/6-01 |
+| Art. 1 Abs. 1 | 21.06.2018 | 01.08.2018 | geändert | 2018/6-01 |
+| Art. 3 Abs. 1 | 21.06.2018 | 01.08.2018 | geändert | 2018/6-01 |
 | Art. 7 Abs. 1 | 14.06.2007 | 01.08.2007 | geändert | 2008 S. 170 |
+| Art. 9 | 21.06.2018 | 01.08.2018 | Titel geändert | 2018/6-01 |
 | Art. 9 Abs. 1 | 14.06.2007 | 01.08.2007 | geändert | 2008 S. 170 |
 | Art. 9 Abs. 2, lit. k) | 14.06.2007 | 01.08.2007 | geändert | 2008 S. 170 |
 | Art. 9 Abs. 2<sup>bis</sup> | 14.06.2007 | 01.08.2007 | eingefügt | 2008 S. 170 |
 | Art. 9 Abs. 4, lit. d<sup>bis</sup>) | 14.06.2007 | 01.08.2007 | eingefügt | 2008 S. 170 |
 | Art. 9 Abs. 5<sup>bis</sup> | 14.06.2007 | 01.08.2007 | eingefügt | 2008 S. 170 |
+| Art. 9 Abs. 5<sup>bis</sup> | 21.06.2018 | 01.08.2018 | geändert | 2018/6-01 |
+| Art. 9 Abs. 5<sup>bis</sup>, lit. a) | 21.06.2018 | 01.08.2018 | eingefügt | 2018/6-01 |
+| Art. 9 Abs. 5<sup>bis</sup>, lit. b) | 21.06.2018 | 01.08.2018 | eingefügt | 2018/6-01 |
 | Art. 11 Abs. 1 | 14.06.2007 | 01.08.2007 | geändert | 2008 S. 170 |
 | Art. 11 Abs. 1, lit. a) | 14.06.2007 | 01.08.2007 | geändert | 2008 S. 170 |
+| Art. 11 Abs. 1, lit. a) | 21.06.2018 | 01.08.2018 | geändert | 2018/6-01 |
+| Art. 11 Abs. 1, lit. a), 2. | 21.06.2018 | 01.08.2018 | geändert | 2018/6-01 |
+| Art. 11 Abs. 1, lit. a), 3. | 21.06.2018 | 01.08.2018 | geändert | 2018/6-01 |
 | Art. 11<sup>bis</sup> | 14.06.2007 | 01.08.2007 | eingefügt | 2008 S. 170 |
 | Art. 15 Abs. 1, lit. c) | 14.06.2007 | 01.08.2007 | geändert | 2008 S. 170 |
 | Art. 16 Abs. 2 | 14.06.2007 | 01.08.2007 | geändert | 2008 S. 170 |
 | Art. 16 Abs. 2, lit. b) | 14.06.2007 | 01.08.2007 | geändert | 2008 S. 170 |
 | Art. 19 | 14.06.2007 | 01.08.2007 | Titel geändert | 2008 S. 170 |
+| Art. 19 Abs. 1 | 21.06.2018 | 01.08.2018 | geändert | 2018/6-01 |
 | Art. 20 Abs. 1, lit. f) | 14.06.2007 | 01.08.2007 | geändert | 2008 S. 170 |
 | Art. 20 Abs. 1, lit. g) | 14.06.2007 | 01.08.2007 | geändert | 2008 S. 170 |
+| Art. 25 Abs. 1 | 21.06.2018 | 01.08.2018 | geändert | 2018/6-01 |
 | Art. 25<sup>bis</sup> | 14.06.2007 | 01.08.2007 | eingefügt | 2008 S. 170 |
+| Art. 25<sup>ter</sup> | 21.06.2018 | 01.08.2018 | eingefügt | 2018/6-01 |
+| Art. 26 Abs. 1 | 21.06.2018 | 01.08.2018 | geändert | 2018/6-01 |
 | Art. 26 Abs. 2 | 14.06.2007 | 01.08.2007 | eingefügt | 2008 S. 170 |
+| Art. 26 Abs. 2 | 21.06.2018 | 01.08.2018 | aufgehoben | 2018/6-01 |
 
-[^1]: SR 414.110
-[^2]: SR 811.11 Heute: Bundesgesetz über die universitären Medizinalberufe (Medizinalberufegesetz, MedBG) vom 26. Juni 2006
-[^3]: SAR 400.100
-[^4]: SAR 400.700
-[^5]: Bundesrat und EDK haben je separate, aber aufeinander abgestimmte Erlasse für ihren Zuständigkeitsbereich beschlossen. Die vorliegende Ausgabe fasst die beiden Erlasse zusammen (Verwaltungsvereinbarung Bundesrat/EDK Art. 1 Abs. 3)
-[^6]: SR 811.112.1
-[^7]: SR 817.0
-[^8]: Interkantonale Regelungen: Interkantonale Vereinbarung über die Anerkennung von Ausbildungsabschlüssen vom 18. Februar 1993, Interkantonale Universitätsvereinbarung vom 20. Februar 1997
-[^9]: SR 173.110 Bundesgesetz über das Bundesgericht (Bundesgerichtsgesetz, BBG) vom 17. Juni 2005
-[^10]: SR 413.12
+[^1]: SAR 400.100
+[^2]: SAR 400.700
+[^3]: SR 811.112.1
+[^4]: SR 817.0
+[^5]: Interkantonale Regelungen: Interkantonale Vereinbarung über die Anerkennung von Ausbildungsabschlüssen vom 18. Februar 1993, Interkantonale Universitätsvereinbarung vom 20. Februar 1997
+[^6]: SR 173.110 Bundesgesetz über das Bundesgericht (Bundesgerichtsgesetz, BBG) vom 17. Juni 2005
+[^7]: SR 413.12
+[^8]: Verordnung über die Anerkennung von gymnasialen Maturitätsausweisen (Maturitäts-Anerkennungsverordnung, MAV) vom 15. Februar 1995; SR 413.11
