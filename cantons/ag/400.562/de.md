@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "400.562"
 title: "Interkantonale Vereinbarung über die Beiträge an die Ausbildungskosten in der beruflichen Grundbildung"
 lang: "de"
-version: "2017-08-01"
-source: "https://www.lexfind.ch/tolv/5025/de"
+version: "2018-08-01"
+source: "https://www.lexfind.ch/tolv/5026/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1364"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Interkantonale Vereinbarung
 über die Beiträge an die Ausbildungskosten in der
 beruflichen Grundbildung (Berufsfachschulvereinbarung,
 BFSV)
-Vom 22. Juni 2006 (Stand 1. August 2017)
+Vom 22. Juni 2006 (Stand 1. August 2018)
 
 1. Allgemeine Bestimmungen
 Art. 1 Zweck
@@ -207,8 +207,8 @@ Art. 10 Inkrafttreten
 Die Vereinbarung tritt in Kraft, wenn ihr 15 Kantone beigetreten sind, frühestens
 aber auf den Beginn des Schuljahres 2007/08.
 Art. 11 Ausserkraftsetzung der Interkantonalen Vereinbarung über Beiträge der
-Kantone an Schul- und Ausbildungskosten in der Berufsbildung vom 30.
-August 2001
+Kantone an Schul- und Ausbildungskosten in der Berufsbildung vom
+30. August 2001
 1
 Die Konferenz der Vereinbarungskantone der Interkantonalen Vereinbarung über
 Beiträge der Kantone an Schul- und Ausbildungskosten in der Berufsbildung
@@ -262,11 +262,17 @@ Anhang 1
 25.10.2013
 30.10.2014
 30.10.2015
+28.10.2016
+27.10.2017
 
 01.08.2015
 01.08.2016
 01.08.2017
+01.08.2018
+01.08.2018
 
+Anhang 1
+Anhang 1
 Anhang 1
 Anhang 1
 Anhang 1
@@ -276,12 +282,16 @@ Name und Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
+Inhalt geändert
+Inhalt geändert
 
 AGS Fundstelle
 AGS 2014/3-5
 AGS 2015/2-1
 AGS 2016/3-1
 AGS 2017/5-2
+AGS 2018/4-1
+AGS 2018/4-4
 
 7
 
@@ -300,19 +310,27 @@ Inkrafttreten
 Anhang 1
 Anhang 1
 Anhang 1
+Anhang 1
+Anhang 1
 
 25.10.2013
 30.10.2014
 30.10.2015
+28.10.2016
+27.10.2017
 
 01.08.2015
 01.08.2016
 01.08.2017
+01.08.2018
+01.08.2018
 
 8
 
 Änderung
 Name und Inhalt geändert
+Inhalt geändert
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -322,10 +340,12 @@ AGS 2014/3-5
 AGS 2015/2-1
 AGS 2016/3-1
 AGS 2017/5-2
+AGS 2018/4-1
+AGS 2018/4-4
 
 400.562
-Anhang * (Stand 1. August 2017)
-1. Angebote und Tarife (Schuljahr 2017/18)
+Anhang *
+1. Angebote und Tarife (Schuljahr 2018/19)
 Umfang
 
 Brückenangebote
@@ -339,7 +359,7 @@ Woche
 Schulischer Anteil
 3–5 Tage pro Woche
 
-14'700
+14'500
 
 Berufsfachschule 2)
 
@@ -376,11 +396,11 @@ Vollzeit
 Lehrwerkstätten,
 HMS, Basislehrjahr
 
-14'700
+14'500
 
 Vollzeit 1 Jahr 5)
 
-14'700
+14'500
 
 berufsbegleitend,
 2 Jahre 5)
@@ -464,7 +484,7 @@ In Fällen, in denen der berufliche und der allgemeinbildende Unterricht an zwei
 verschiedenen ausserkantonalen Orten stattfindet, ist maximal der ordentliche Tarif fällig.
 Die Aufteilung wird zwischen den beteiligten Kantonen geregelt.
 5)
-Andere Formen: Beitrag je nach Dauer (Gesamtbeitrag über die ganze Dauer Fr. 14'700.–).
+Andere Formen: Beitrag je nach Dauer (Gesamtbeitrag über die ganze Dauer Fr. 14'500.–).
 6)
 Entscheid der Konferenz der Vereinbarungskantone BFSV vom 26. Oktober 2007.
 7)
@@ -475,6 +495,8 @@ Gemäss Empfehlung SBBK-Vorstand vom 15. März 2012 betreffend interkantonale
 Abgeltung von Validierungsverfahren.
 
 2. Stichdatum
-Stichdatum für die Ermittlung der Schülerzahl ist der 15. November.
+Stichdatum für die Ermittlung der Lernendenzahl ist der 15. November.
+Lernende, die nach Auflösung des Lehrvertrags vor dem Stichtag den Berufsfachschulunterricht während einer vom Schulortkanton bestimmten Zeit
+weiterhin besuchen, werden interkantonal nicht verrechnet.
 
 2
