@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "423.922"
 title: "Verordnung über den Instrumentalunterricht an den Mittelschulen"
 lang: "de"
-version: "2017-08-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/423.922/versions/2429/show_as_json"
+version: "2018-08-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/423.922/versions/2628/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1797"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über den Instrumentalunterricht an den Mittelschulen
 
-Vom 03.05.2017 (Stand 01.08.2017)
+Vom 03.05.2017 (Stand 01.08.2018)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -47,7 +47,7 @@ beschliesst:
 
 ###### § 5 Instrumentalunterricht an der Fachmittelschule
 
-<sup>1</sup> Im Berufsfeld Erziehung und Gestaltung gehört zum Grundlagenfach Musik eine ganze Lektion Instrumentalunterricht pro Woche. Diese wird ab der 2. Klasse entweder als Einzel- oder als Gruppenunterricht angeboten.
+<sup>1</sup> An der Fachmittelschule gehört zum Grundlagenfach Musik eine ganze Lektion Instrumentalunterricht pro Woche auf einem einzelnen Instrument. Diese wird ab der 2. Klasse entweder als Einzel- oder als Gruppenunterricht angeboten. \*
 
 ###### § 6 Persönliche Beteiligung der Schülerinnen und Schüler
 
@@ -63,7 +63,7 @@ beschliesst:
   -  für die Schülerinnen und Schüler, die keinen obligatorischen Instrumentalunterricht besuchen,
   -  für die Schülerinnen und Schüler mit Schwerpunktfach Musik auf einem Zweitinstrument,
   -  für die Schülerinnen und Schüler mit Grundlagenfach Musik auf einem Zweitinstrument, wenn die Schulleitung deren Gesuch bewilligt hat,
-- b) an der Fachmittelschule für die Schülerinnen und Schüler, die nicht das Berufsfeld Erziehung und Gestaltung besuchen,
+- b) \* an der Fachmittelschule für die Schülerinnen und Schüler, die keinen obligatorischen Instrumentalunterricht besuchen,
 - c) an der Handels- und an der Informatikmittelschule für alle Schülerinnen und Schüler.
 
 <sup>2</sup> Im 2. Semester der Abschlussklasse des Gymnasiums und der Fachmittelschule, der Abschlussklasse der schulischen Ausbildung der Handels- und der Informatikmittelschule sowie in den Fachmaturitätslehrgängen wird das Freifach Instrumentalunterricht nicht angeboten.
@@ -93,7 +93,13 @@ beschliesst:
 
 <sup>1</sup> Fällt eine Unterrichtslektion wegen eines Schulanlasses oder infolge Krankheit oder Unfall der Schülerin beziehungsweise des Schülers oder der Lehrperson aus, erfolgt keine teilweise Rückerstattung der Kostenbeteiligung.
 
-# 4. Schlussbestimmung
+# 4. Übergangs- und Schlussbestimmungen \*
+
+###### § 11a \* Übergangsbestimmung
+
+<sup>1</sup> Für Schülerinnen und Schüler, die ihre Ausbildung vor dem Schuljahr 2018/19 begonnen haben, gelten die Bestimmungen des bisherigen Rechts.
+
+<sup>2</sup> Für Schülerinnen und Schüler, die ihre Ausbildung an der Fachmittelschule im Bereich Erziehung und Gestaltung im Schuljahr 2017/18 begonnen haben, gelten die Bestimmungen des bisherigen Rechts, sofern sie dies wünschen.
 
 ###### § 12 Inkrafttreten
 
@@ -118,12 +124,20 @@ Trivigno
 | Beschluss | Inkrafttreten | Element | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | 03.05.2017 | 01.08.2017 | Erlass | Erstfassung | 2017/5-21 |
+| 09.05.2018 | 01.08.2018 | § 5 Abs. 1 | geändert | 2018/4-19 |
+| 09.05.2018 | 01.08.2018 | § 7 Abs. 1, lit. b) | geändert | 2018/4-19 |
+| 09.05.2018 | 01.08.2018 | Titel 4. | geändert | 2018/4-19 |
+| 09.05.2018 | 01.08.2018 | § 11a | eingefügt | 2018/4-19 |
 
 # Änderungstabelle - Nach Paragraph
 
 | Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 03.05.2017 | 01.08.2017 | Erstfassung | 2017/5-21 |
+| § 5 Abs. 1 | 09.05.2018 | 01.08.2018 | geändert | 2018/4-19 |
+| § 7 Abs. 1, lit. b) | 09.05.2018 | 01.08.2018 | geändert | 2018/4-19 |
+| Titel 4. | 09.05.2018 | 01.08.2018 | geändert | 2018/4-19 |
+| § 11a | 09.05.2018 | 01.08.2018 | eingefügt | 2018/4-19 |
 
 [^1]: SAR 401.100
 [^2]: SAR 423.120
