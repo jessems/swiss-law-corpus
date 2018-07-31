@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "516a"
 title: "Studienreglement über die Ausbildung der Pädagogischen Hochschule Luzern"
 lang: "de"
-version: "2017-08-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/516a/versions/3214/show_as_json"
+version: "2018-08-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/516a/versions/3582/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11843"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Studienreglement<br>über die Ausbildung der Pädagogischen Hochschule Luzern
 
 (PH-Ausbildungsreglement)
 
-vom 20.09.2013 (Stand 01.08.2017)
+vom 20.09.2013 (Stand 01.08.2018)
 
 Der Rektor der Pädagogischen Hochschule Luzern,
 
@@ -64,6 +64,14 @@ beschliesst:
 
 <sup>2</sup> Für die Aufnahme in die weiteren Studiengänge der PH Luzern sind die Bestimmungen dieses Reglements anwendbar. \*
 
+###### Art. 4a \* Persönliche Voraussetzungen für die Aufnahme
+
+<sup>1</sup> Bewerberinnen und Bewerber müssen für die Aufnahme in einen Studiengang der PH Luzern die persönlichen Voraussetzungen, die für die Ausübung des Lehrberufs erforderlich sind, erfüllen.
+
+<sup>2</sup> Für die Abklärung der persönlichen Voraussetzungen der Bewerberinnen und Bewerber kann ein aktueller Auszug aus dem Strafregister verlangt werden. Bei Wohnsitz im Ausland ist eine gleichwertige Urkunde vorzulegen. Die Rektorin oder der Rektor kann von den Bewerberinnen und Bewerbern zusätzliche Auskünfte und Unterlagen verlangen.
+
+<sup>3</sup> Die Aufnahme in einen Studiengang der PH Luzern wird verweigert, wenn die persönlichen Voraussetzungen fehlen.
+
 ###### Art. 5 Ausländische Vorbildung
 
 <sup>1</sup> Die Anerkennung von ausländischen Vorbildungen für die Aufnahme in einen Studiengang der PH Luzern richtet sich nach den Empfehlungen der Rektorenkonferenz der schweizerischen Hochschulen. \*
@@ -91,7 +99,7 @@ beschliesst:
 <sup>1</sup> Die Zulassung zum Studium im Studiengang Fachdidaktik setzt voraus:
 
 - a. einen universitären Lizentiats-, Master-, oder Bachelorabschluss in der entsprechenden Studienrichtung sowie fachwissenschaftliche und fachdidaktische Studienleistungen im Umfang von mindestens 60 ECTS-Punkten im Fach der entsprechenden Studienrichtung oder
-- b. bei Bewerberinnen und Bewerbern, welche ein EDK-anerkanntes Lehrdiplom, einen Bachelorabschluss Sekundarstufe I einer pädagogischen Hochschule oder einen universitären Bachelorabschluss in Erziehungswissenschaften vorweisen:
+- b. \* bei Bewerberinnen und Bewerbern, welche einen Bachelorabschluss Kindergarten und Unterstufe der Primarschule, Primarstufe oder Sekundarstufe I einer pädagogischen Hochschule oder einen universitären Bachelorabschluss in Erziehungswissenschaften vorweisen:
   -  für die Studienrichtung Geschichtsdidaktik und öffentliche Geschichtsvermittlung fachwissenschaftliche und fachdidaktische Studienleistungen im Umfang von mindestens 36 ECTS-Punkten im Fach der entsprechenden Studienrichtung oder
   -  für die Studienrichtung Natur, Mensch, Gesellschaft und Nachhaltige Entwicklung fachwissenschaftliche und fachdidaktische Studienleistungen im Umfang von mindestens 30 ECTS-Punkten im Fach der entsprechenden Studienrichtung.
 
@@ -99,7 +107,7 @@ beschliesst:
 
 ###### Art. 8 \* Sprachennachweis
 
-<sup>1</sup> Von Bewerberinnen und Bewerbern, deren Erstsprache nicht Deutsch ist und welche die für die Aufnahme anerkannten Vorbildungsausweise nicht an einer Schule mit der Unterrichtssprache Deutsch erworben haben, wird ein Nachweis der Sprachkompetenz in Deutsch mündlich und schriftlich, in der Regel auf dem Niveau C2 des gemeinsamen Europäischen Referenzrahmens für Sprachen, verlangt. \*
+<sup>1</sup> Von Bewerberinnen und Bewerbern eines EDK-anerkannten Studiengangs, deren Erstsprache nicht Deutsch ist, wird ein Nachweis der Sprachkompetenz in Deutsch mündlich und schriftlich, in der Regel auf dem Niveau C2 des gemeinsamen Europäischen Referenzrahmens für Sprachen, verlangt. Bewerberinnen und Bewerber, welche die für die Aufnahme anerkannten Vorbildungsausweise an einer Schule mit der Unterrichtssprache Deutsch erworben haben, können davon ausgenommen werden. \*
 
 ###### Art. 9 Aufnahme mit Karenzfrist
 
@@ -153,7 +161,7 @@ beschliesst:
 - c. \* Prüfungen in drei Fächern aus dem Fachbereich Naturwissenschaften,
 - d. Prüfungen in zwei Fächern aus dem Fachbereich Geistes- und Sozialwissenschaften,
 - e. Prüfungen in zwei Fächern aus dem Fachbereich Gestaltung, Musik, Bewegung und Sport sowie
-- f. im erweiterten Aufnahmeverfahren für die Sekundarstufe I das Verfassen von zwei Vertiefungsarbeiten.
+- f. \* im erweiterten Aufnahmeverfahren für die Sekundarstufe I das Verfassen einer Vertiefungsarbeit.
 
 <sup>3</sup> Die Leiterin oder der Leiter Erweitertes Aufnahmeverfahren kann eine Bewerberin oder einen Bewerber von den Prüfungen gemäss Absatz 2b bis e aufgrund der Vorbildung befreien.
 
@@ -171,7 +179,7 @@ beschliesst:
 - b. \* höchstens zwei Noten der Fachbereiche unter 4,0 liegen,
 - c. \* die Summe der Notenabweichungen aller Fachbereiche von 4,0 nach unten nicht mehr als 1 Punkt beträgt,
 - d. \* die Fachbereiche Deutsch und Französisch oder Englisch je mit mindestens der Note 4,0 bewertet wurden und
-- e. \* die Vertiefungsarbeiten im erweiterten Aufnahmeverfahren für die Sekundarstufe I je mit mindestens der Note 4,0 bewertet wurden.
+- e. \* die Vertiefungsarbeit im erweiterten Aufnahmeverfahren für die Sekundarstufe I mit mindestens der Note 4,0 bewertet wurde.
 
 <sup>1<sup>bis</sup></sup> Die Aufnahmeprüfung «sur dossier» ist bestanden, wenn das Bewerbungsdossier, die Einzelarbeit und die Prüfungsgespräche mit «erfüllt» bewertet wurden. \*
 
@@ -198,9 +206,11 @@ beschliesst:
 
 <sup>2</sup> Die Regelstudiendauer beträgt für die Studiengänge Kindergarten und Unterstufe der Primarschule, Primarstufe sowie für das berufsbegleitende Studium im Studiengang Schulische Heilpädagogik je sechs Semester, für das Vollzeitstudium im Studiengang Schulische Heilpädagogik vier Semester, für den Studiengang Sekundarstufe I neun Semester sowie für den Studiengang Lehrdiplom Sekundarstufe II für Maturitätsschulen zwei Semester. Das Studium muss spätestens ein Jahr nach Ablauf der doppelten Regelstudiendauer beendet sein. Studierende, welche das Studium bis dahin nicht beendet haben, werden von der PH Luzern ausgeschlossen. Aus wichtigen Gründen kann eine Verlängerung des Studiums bewilligt werden. \*
 
+<sup>3</sup> Für den Studiengang Fachdidaktik beträgt die Regelstudiendauer vier Semester. Das Studium muss spätestens nach Ablauf von acht Semestern beendet sein. Studierende, welche das Studium bis dahin nicht beendet haben, werden aus dem Studiengang ausgeschlossen. Aus wichtigen Gründen kann eine Verlängerung des Studiums bewilligt werden. \*
+
 ###### Art. 17 Gliederung der Studiengänge
 
-<sup>1</sup> Die Studiengänge sind in Studienbereiche gegliedert, die aus verschiedenen Fächern bestehen können. Die Fächer bieten Haupt- und Teilmodule an.
+<sup>1</sup> Die Studiengänge sind in Studienbereiche gegliedert, die aus verschiedenen Fächern und Themenbereichen bestehen können. \*
 
 <sup>2</sup> Jedem Studiengang liegt ein Studienplan zugrunde. Dieser ist in Haupt- und Teilmodule gegliedert.
 
@@ -305,7 +315,7 @@ beschliesst:
 
 <sup>6</sup> Die Masterprüfung im Studiengang Sekundarstufe I besteht aus
 
-- a. je einer Prüfungen in den gewählten Fächern des Studienbereichs «Fachwissenschaften und Fachdidaktiken»,
+- a. \* je einer Prüfung in den gewählten Fächern des Studienbereichs «Fachwissenschaften und Fachdidaktiken»,
 - b. einer Prüfung im Studienbereich «Berufsstudien»,
 - c. einer Prüfung im Studienbereich «Bildungs- und Sozialwissenschaften» und
 - d. der Masterarbeit.
@@ -314,7 +324,7 @@ beschliesst:
 
 - a. Prüfungen im Studienbereich «Berufsstudien»,
 - b. Prüfungen im Studienbereich «Fachdidaktiken» und
-- c. einer Prüfung im Studienbereich «Erziehungswissenschaften».
+- c. \* einer Prüfung im Studienbereich «Bildungs- und Sozialwissenschaften».
 
 <sup>8</sup> Die Masterprüfung im Studiengang Schulische Heilpädagogik besteht aus \*
 
@@ -323,10 +333,10 @@ beschliesst:
 - c. einer praktischen Prüfung im Studienbereich «Berufsstudien» und
 - d. der Masterarbeit.
 
-<sup>9</sup> Die Masterprüfung im Studiengang Fachdidaktik besteht aus: \*
+<sup>9</sup> Die Masterprüfung im Studiengang Fachdidaktik beinhaltet: \*
 
-- a. Prüfungen in jedem Studienbereich und
-- b. der Masterarbeit.
+- a. \* in der Studienrichtung Geschichtsdidaktik und öffentliche Geschichtsvermittlung: Prüfungen in jedem Studienbereich und die Masterarbeit,
+- b. \* in der Studienrichtung Natur, Mensch, Gesellschaft und Nachhaltige Entwicklung: die Masterarbeit zusammen mit einer Abschlussprüfung.
 
 ###### Art. 27 Bachelor- oder Masterarbeit
 
@@ -352,7 +362,7 @@ beschliesst:
 
 <sup>1<sup>ter</sup></sup> Die Erteilung des Diploms im Studiengang Schulische Heilpädagogik setzt eine nachgewiesene studienbegleitende Berufstätigkeit in einem heilpädagogischen Tätigkeitsfeld im Umfang von mindestens 600 Stunden voraus. \*
 
-<sup>1<sup>quater</sup></sup> Die Erteilung des Diploms im Studiengang Fachdidaktik setzt bei Studierenden, die gemäss Artikel 7a Absatz 1b zum Studium zugelassen wurden, nachgewiesene fachwissenschaftliche und fachdidaktische Studienleistungen im Fach der entsprechenden Studienrichtung im Umfang von mindestens 60 ECTS-Punkten voraus. \*
+<sup>1<sup>quater</sup></sup> Die Erteilung des Diploms im Studiengang Fachdidaktik setzt nachgewiesene fachwissenschaftliche und fachdidaktische Studienleistungen im Fach der entsprechenden Studienrichtung im Umfang von mindestens 60 ECTS-Punkten voraus. \*
 
 <sup>2</sup> Der Titel, der mit dem Diplom für EDK-anerkannte Studiengänge verliehen wird, richtet sich nach den massgebenden Anerkennungsreglementen und nach den massgebenden Richtlinien sowie nach dem Titelreglement[^6] der EDK. Der Titel, der mit dem Diplom für die übrigen Studiengänge verliehen wird, wird in den Ausführungsbestimmungen festgelegt. \*
 
@@ -507,6 +517,7 @@ G 2013 452
 | Art. 4 | 04.07.2014 | 01.04.2014 | geändert | G 2014 296 |
 | Art. 4 Abs. 1 | 29.05.2017 | 01.08.2017 | geändert | G 2017-074 |
 | Art. 4 Abs. 2 | 29.05.2017 | 01.08.2017 | eingefügt | G 2017-074 |
+| Art. 4a | 30.05.2018 | 01.08.2018 | eingefügt | G 2018-040 |
 | Art. 5 Abs. 1 | 29.05.2017 | 01.08.2017 | geändert | G 2017-074 |
 | Art. 6 | 07.01.2015 | 01.02.2015 | Titel geändert | G 2015 40 |
 | Art. 6 Abs. 1 | 07.01.2015 | 01.02.2015 | geändert | G 2015 40 |
@@ -514,13 +525,16 @@ G 2013 452
 | Art. 6 Abs. 1, c. | 20.11.2015 | 01.02.2016 | geändert | G 2015 353 |
 | Art. 7 Abs. 2 | 20.11.2015 | 01.02.2016 | geändert | G 2015 353 |
 | Art. 7a | 29.05.2017 | 01.08.2017 | eingefügt | G 2017-074 |
+| Art. 7a Abs. 1, b. | 30.05.2018 | 01.08.2018 | geändert | G 2018-040 |
 | Art. 8 | 07.01.2015 | 01.02.2015 | geändert | G 2015 40 |
 | Art. 8 Abs. 1 | 29.05.2017 | 01.08.2017 | geändert | G 2017-074 |
+| Art. 8 Abs. 1 | 30.05.2018 | 01.08.2018 | geändert | G 2018-040 |
 | Art. 11 Abs. 3 | 20.11.2015 | 01.02.2016 | eingefügt | G 2015 353 |
 | Art. 12 | 04.07.2014 | 01.04.2014 | geändert | G 2014 296 |
 | Art. 13 Abs. 1 | 07.01.2015 | 01.02.2015 | geändert | G 2015 40 |
 | Art. 14 Abs. 2 | 04.07.2014 | 01.04.2014 | geändert | G 2014 296 |
 | Art. 14 Abs. 2, c. | 20.11.2015 | 01.02.2016 | geändert | G 2015 353 |
+| Art. 14 Abs. 2, f. | 30.05.2018 | 01.08.2018 | geändert | G 2018-040 |
 | Art. 14 Abs. 4 | 04.07.2014 | 01.04.2014 | eingefügt | G 2014 296 |
 | Art. 15 Abs. 1 | 20.11.2015 | 01.02.2016 | geändert | G 2015 353 |
 | Art. 15 Abs. 1, a. | 20.11.2015 | 01.02.2016 | geändert | G 2015 353 |
@@ -528,6 +542,7 @@ G 2013 452
 | Art. 15 Abs. 1, c. | 20.11.2015 | 01.02.2016 | geändert | G 2015 353 |
 | Art. 15 Abs. 1, d. | 20.11.2015 | 01.02.2016 | geändert | G 2015 353 |
 | Art. 15 Abs. 1, e. | 20.11.2015 | 01.02.2016 | eingefügt | G 2015 353 |
+| Art. 15 Abs. 1, e. | 30.05.2018 | 01.08.2018 | geändert | G 2018-040 |
 | Art. 15 Abs. 1<sup>bis</sup> | 04.07.2014 | 01.04.2014 | eingefügt | G 2014 296 |
 | Art. 15 Abs. 2 | 04.07.2014 | 01.04.2014 | geändert | G 2014 296 |
 | Art. 15 Abs. 2 | 20.11.2015 | 01.02.2016 | geändert | G 2015 353 |
@@ -538,20 +553,28 @@ G 2013 452
 | Art. 16 Abs. 1, e. | 29.05.2017 | 01.08.2017 | geändert | G 2017-074 |
 | Art. 16 Abs. 1, f. | 29.05.2017 | 01.08.2017 | eingefügt | G 2017-074 |
 | Art. 16 Abs. 2 | 07.01.2015 | 01.02.2015 | geändert | G 2015 40 |
+| Art. 16 Abs. 3 | 30.05.2018 | 01.08.2018 | eingefügt | G 2018-040 |
+| Art. 17 Abs. 1 | 30.05.2018 | 01.08.2018 | geändert | G 2018-040 |
 | Art. 17 Abs. 3 | 29.05.2017 | 01.08.2017 | geändert | G 2017-074 |
 | Art. 20 Abs. 2 | 07.01.2015 | 01.02.2015 | geändert | G 2015 40 |
 | Art. 20 Abs. 2 | 29.05.2017 | 01.08.2017 | geändert | G 2017-074 |
 | Art. 23 Abs. 2 | 29.05.2017 | 01.08.2017 | geändert | G 2017-074 |
 | Art. 26 Abs. 5 | 07.01.2015 | 01.02.2015 | aufgehoben | G 2015 40 |
+| Art. 26 Abs. 6, a. | 30.05.2018 | 01.08.2018 | geändert | G 2018-040 |
 | Art. 26 Abs. 7 | 07.01.2015 | 01.02.2015 | geändert | G 2015 40 |
+| Art. 26 Abs. 7, c. | 30.05.2018 | 01.08.2018 | geändert | G 2018-040 |
 | Art. 26 Abs. 8 | 07.01.2015 | 01.02.2015 | geändert | G 2015 40 |
 | Art. 26 Abs. 9 | 29.05.2017 | 01.08.2017 | eingefügt | G 2017-074 |
+| Art. 26 Abs. 9 | 30.05.2018 | 01.08.2018 | geändert | G 2018-040 |
+| Art. 26 Abs. 9, a. | 30.05.2018 | 01.08.2018 | geändert | G 2018-040 |
+| Art. 26 Abs. 9, b. | 30.05.2018 | 01.08.2018 | geändert | G 2018-040 |
 | Art. 29 Abs. 1 | 29.05.2017 | 01.08.2017 | geändert | G 2017-074 |
 | Art. 30 Abs. 1 | 29.05.2017 | 01.08.2017 | geändert | G 2017-074 |
 | Art. 30 Abs. 1<sup>bis</sup> | 07.01.2015 | 01.02.2015 | eingefügt | G 2015 40 |
 | Art. 30 Abs. 1<sup>bis</sup> | 20.11.2015 | 01.02.2016 | geändert | G 2015 353 |
 | Art. 30 Abs. 1<sup>ter</sup> | 07.01.2015 | 01.02.2015 | eingefügt | G 2015 40 |
 | Art. 30 Abs. 1<sup>quater</sup> | 29.05.2017 | 01.08.2017 | eingefügt | G 2017-074 |
+| Art. 30 Abs. 1<sup>quater</sup> | 30.05.2018 | 01.08.2018 | geändert | G 2018-040 |
 | Art. 30 Abs. 2 | 29.05.2017 | 01.08.2017 | geändert | G 2017-074 |
 | Art. 31 Abs. 2, a. | 29.05.2017 | 01.08.2017 | geändert | G 2017-074 |
 | Art. 36 Abs. 1 | 07.01.2015 | 01.02.2015 | geändert | G 2015 40 |
@@ -622,12 +645,25 @@ G 2013 452
 | 29.05.2017 | 01.08.2017 | Art. 36 Abs. 1<sup>bis</sup> | eingefügt | G 2017-074 |
 | 29.05.2017 | 01.08.2017 | Art. 36 Abs. 2 | geändert | G 2017-074 |
 | 29.05.2017 | 01.08.2017 | Art. 36 Abs. 2<sup>bis</sup> | eingefügt | G 2017-074 |
+| 30.05.2018 | 01.08.2018 | Art. 4a | eingefügt | G 2018-040 |
+| 30.05.2018 | 01.08.2018 | Art. 7a Abs. 1, b. | geändert | G 2018-040 |
+| 30.05.2018 | 01.08.2018 | Art. 8 Abs. 1 | geändert | G 2018-040 |
+| 30.05.2018 | 01.08.2018 | Art. 14 Abs. 2, f. | geändert | G 2018-040 |
+| 30.05.2018 | 01.08.2018 | Art. 15 Abs. 1, e. | geändert | G 2018-040 |
+| 30.05.2018 | 01.08.2018 | Art. 16 Abs. 3 | eingefügt | G 2018-040 |
+| 30.05.2018 | 01.08.2018 | Art. 17 Abs. 1 | geändert | G 2018-040 |
+| 30.05.2018 | 01.08.2018 | Art. 26 Abs. 6, a. | geändert | G 2018-040 |
+| 30.05.2018 | 01.08.2018 | Art. 26 Abs. 7, c. | geändert | G 2018-040 |
+| 30.05.2018 | 01.08.2018 | Art. 26 Abs. 9 | geändert | G 2018-040 |
+| 30.05.2018 | 01.08.2018 | Art. 26 Abs. 9, a. | geändert | G 2018-040 |
+| 30.05.2018 | 01.08.2018 | Art. 26 Abs. 9, b. | geändert | G 2018-040 |
+| 30.05.2018 | 01.08.2018 | Art. 30 Abs. 1<sup>quater</sup> | geändert | G 2018-040 |
 
 [^1]: SRL Nr. 515
 [^2]: SRL Nr. 516
 [^3]: Reglement über die Anerkennung der Lehrdiplome für Maturitätsschulen vom 4. Juni 1998 (Ziff. 4.2.2.1. Erlasssammlung der EDK); Reglement über die Anerkennung der Diplome im Bereich der Sonderpädagogik (Vertiefungsrichtung Heilpädagogische Früherziehung und Vertiefungsrichtung Schulische Heilpädagogik) vom 12. Juni 2008 (Ziff. 4.2.2.2. Erlasssammlung der EDK); Richtlinien für den Vollzug des Reglements über die Anerkennung der Diplome im Bereich der Sonderpädagogik (Vertiefungsrichtung Heilpädagogische Früherziehung und Vertiefungsrichtung Schulische Heilpädagogik) vom 11. September 2008 (Ziff. 4.2.2.2.1. Erlasssammlung der EDK); Reglement über die Anerkennung von Hochschuldiplomen für Lehrkräfte der Vorschulstufe und der Primarstufe vom 10. Juni 1999 (Ziff. 4.2.2.3. Erlasssammlung der EDK); Richtlinien für die Anerkennung von Lehrbefähigungen für zusätzliche Fächer und zusätzliche Klassenstufen der Vorschul- und Primarstufe sowie für zusätzliche Fächer der Sekundarstufe I vom 28. Oktober 2010 (Ziff. 4.2.2.3.1. Erlasssammlung der EDK); Reglement über die Anerkennung von Hochschuldiplomen für Lehrkräfte der Sekundarstufe I vom 26. August 1999 (Ziff. 4.2.2.4. Erlasssammlung der EDK); Richtlinien für die Anerkennung einer Ausbildung zur Lehrperson der Sekundarstufe I auf Masterstufe für Lehrpersonen der Vorschul- und Primarstufe sowie der Primarstufe vom 28. Oktober 2010 (Ziff. 4.2.2.4.1. Erlasssammlung der EDK). Auf diese Erlasse wird im Folgenden nicht mehr hingewiesen.
 [^4]: Richtlinien über die zusätzlichen Leistungen für die Fachmaturität im Berufsfeld Pädagogik vom 11. Mai 2012 (Ziff. 4.2.1.2.2. Erlasssammlung der EDK); Reglement über die Ergänzungsprüfung für die Zulassung von Inhaberinnen und Inhabern eines eidgenössischen Berufsmaturitätszeugnisses zu den universitären Hochschulen vom 17. März 2011 (Ziff. 4.2.1.3. Erlasssammlung der EDK).
-[^5]: Richtlinien für die Anrechnung bereits erbrachter formaler Bildungsleistungen im Rahmen der Anerkennung von Hochschuldiplomen für die Vorschul- und Primarstufe, für die Sekundarstufe I sowie für Logopädie und Psychomotoriktherapie vom 18. März 2014; Richtlinien für die Anrechnung bereits erbrachter Studienleistungen im Rahmen der Anerkennung von Lehrdiplomen für Maturitätsschulen sowie von Hochschuldiplomen im Bereich der Sonderpädagogik (Vertiefungsrichtung Heilpädagogische Früherziehung und Vertiefungsrichtung Schulische Heilpädagogik) vom 18. März 2014.
+[^5]: Richtlinien der EDK-Anerkennungskommissionen für die Anrechnung bereits erbrachter formaler Bildungs- und Studienleistungen vom 2. Dezember 2019.
 [^6]: Reglement über die Benennung der Diplome sowie der Weiterbildungsmaster im Bereich der Lehrerinnen- und Lehrerbildung im Rahmen der Bologna-Reform (Titelreglement) vom 28. Oktober 2005 (Erlasssammlung der EDK Ziff. 4.2.2.6.).
 [^7]: SRL Nr. 40
 [^8]: Vom Bildungs- und Kulturdepartement des Kantons Luzern genehmigt am 20. September 2013.
