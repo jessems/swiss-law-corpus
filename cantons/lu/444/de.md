@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "444"
 title: "Reglement über die Berufsmaturität"
 lang: "de"
-version: "2017-08-01"
-source: "https://www.lexfind.ch/tolv/53618/de"
+version: "2018-08-01"
+source: "https://www.lexfind.ch/tolv/53620/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10089"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 Nr. 444
 Reglement
 über die Berufsmaturität
-vom 2. Juli 2013 (Stand 1. August 2017)
+vom 2. Juli 2013 (Stand 1. August 2018)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf § 36 Unterabsatz a des Gesetzes über die Berufsbildung und die Weiterbildung vom 12. September 20051,
@@ -81,14 +81,16 @@ Berufsmaturitätsangebote nach Abschluss der beruflichen Grundbildung vermitteln
 
 § 3
 
-Dienststelle Berufs- und Weiterbildung
-Die Dienststelle Berufs- und Weiterbildung organisiert und koordiniert die kantonalen
-Angebote.
+Zuständige Dienststellen *
+Die Dienststelle Berufs- und Weiterbildung organisiert und koordiniert die pädagogischen und fachlichen Belange der kantonalen Angebote. *
 1
 
 2
 
-Sie trifft alle Entscheide im Bereich der Berufsmaturität, die nicht einer anderen Behörde oder Stelle zugeordnet sind. Sie kann ihre Befugnisse delegieren.
+Sie trifft alle diesbezüglichen Entscheide im Bereich der Berufsmaturität, die nicht einer anderen Behörde oder Stelle zugeordnet sind. Sie kann ihre Befugnisse delegieren. *
+3
+
+In personellen und betrieblichen Belangen ist die Dienststelle Berufs- und Weiterbildung zuständig für sämtliche Angebote mit Ausnahme der Wirtschaftsmittelschule Willisau. Für diese ist die Dienststelle Gymnasialbildung zuständig. *
 
 § 4*
 
@@ -115,16 +117,16 @@ Jedes Berufsmaturitätsangebot wird nach den Vorgaben der Dienststelle Berufs- u
 Weiterbildung durch eine Schulleitung geführt. Die Schulleitung ist für sämtliche Entscheide über ihr Angebot zuständig, soweit diese nicht einer anderen Behörde oder Stelle zugeordnet sind. *
 1
 
+Nr. 444
+
+3
+
 2
 
 Die Schulleitung entscheidet insbesondere über die Aufnahme in ihr Angebot und über
 dessen Abschluss. Die Voraussetzungen für die Aufnahme und die Dispensation von der
 Aufnahmeprüfung sowie für die Durchführung der Abschlussprüfungen richten sich
 nach den Vorgaben der Dienststelle Berufs- und Weiterbildung. *
-
-Nr. 444
-
-3
 
 § 8
 
@@ -190,19 +192,22 @@ Note
 Bedeutung
 
 I
-gut
 II
-mangelhaft
 III
+
+gut
+mangelhaft
 ungenügend
-2
-Nicht beurteilt werden das Arbeitsverhalten und das Verhalten in der Gemeinschaft bei
-Lernenden in Berufsmaturitätsangeboten, welche nach Abschluss der beruflichen
-Grundbildung absolviert werden. *
 
 4
 
 Nr. 444
+
+2
+
+Nicht beurteilt werden das Arbeitsverhalten und das Verhalten in der Gemeinschaft bei
+Lernenden in Berufsmaturitätsangeboten, welche nach Abschluss der beruflichen
+Grundbildung absolviert werden. *
 
 2 Aufnahmevoraussetzungen und -verfahren
 § 12
@@ -249,6 +254,10 @@ Bestehen einer Aufnahmeprüfung in den Fächern Deutsch, Französisch, Englisch 
 Mathematik voraus.
 1
 
+Nr. 444
+
+5
+
 2
 
 Die Aufnahme in ein Angebot mit der Ausrichtung Wirtschaft und Dienstleistungen
@@ -256,11 +265,6 @@ setzt ein bestandenes Aufnahmeverfahren voraus. Ist eine Aufnahmeprüfung zu abs
 3
 
 Die Aufnahme in ein Angebot mit der Ausrichtung Gestaltung und Kunst setzt das Bestehen einer Aufnahmeprüfung in den Fächern Deutsch, Französisch, Englisch und Mathematik sowie einer gestalterischen Eignungsprüfung voraus.
-
-Nr. 444
-
-5
-
 4
 
 Die ausserordentliche Aufnahme ist probeweise möglich. Im Übrigen gelten die Voraussetzungen und das Verfahren für die ordentliche Aufnahme sinngemäss.
@@ -313,6 +317,12 @@ weitere Fächer als Promotionsfächer bestimmen. *
 
 2
 
+SR 412.103.1
+
+6
+2
+
+Nr. 444
 …*
 
 3
@@ -320,15 +330,6 @@ weitere Fächer als Promotionsfächer bestimmen. *
 Wer ein schulisch organisiertes Angebot besucht und die Voraussetzungen für die definitive Promotion nicht erfüllt, kann einmal provisorisch promoviert werden. Wer danach
 die Voraussetzungen für die definitive Promotion nicht erfüllt, kann einmal ein Unterrichtsjahr wiederholen oder wird vom Berufsmaturitätsangebot ausgeschlossen. Über
 den Umfang der Wiederholung entscheidet die Schulleitung. *
-
-2
-
-SR 412.103.1
-
-6
-
-Nr. 444
-
 3bis
 
 Wer ein lehrbegleitendes Angebot besucht und die Voraussetzungen für die definitive
@@ -371,7 +372,15 @@ Fachnoten in den Fächern des Qualifikationsbereiches Informatikkompetenzen mind
 
 2
 
+3
+
 Im Übrigen gilt § 15.
+
+SR 412.103.1
+
+Nr. 444
+
+7
 
 4 Berufsmaturitätsprüfung
 § 18
@@ -380,14 +389,6 @@ Zulassung zur Berufsmaturitätsprüfung
 Zur Berufsmaturitätsprüfung wird zugelassen, wer ein Berufsmaturitätsangebot im
 Kanton Luzern besucht.
 1
-
-3
-
-SR 412.103.1
-
-Nr. 444
-
-7
 
 2
 
@@ -445,6 +446,10 @@ Prüfung verfügen.
 
 …*
 
+8
+
+Nr. 444
+
 5
 
 Liegt der begründete Verdacht eines Prüfungsbetruges vor, stellt die Schulleitung dem
@@ -453,10 +458,6 @@ Kandidaten oder der Kandidatin im betreffenden Fach neue Prüfungsaufgaben.
 § 21 *
 
 …
-
-8
-
-Nr. 444
 
 5 Schlussbestimmungen
 § 22
@@ -524,6 +525,10 @@ Nr. 444
 Element
 Erlass
 § 2 Abs. 3
+§3
+§ 3 Abs. 1
+§ 3 Abs. 2
+§ 3 Abs. 3
 §4
 §5
 § 7 Abs. 1
@@ -557,6 +562,10 @@ Erlass
 Beschlussdatum
 02.07.2013
 14.02.2017
+05.06.2018
+05.06.2018
+05.06.2018
+05.06.2018
 10.11.2015
 14.02.2017
 14.02.2017
@@ -590,6 +599,10 @@ Beschlussdatum
 Inkrafttreten
 01.08.2013
 01.08.2017
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
 01.01.2016
 01.08.2017
 01.08.2017
@@ -623,6 +636,10 @@ Inkrafttreten
 Änderung
 Erstfassung
 geändert
+Titel geändert
+geändert
+geändert
+eingefügt
 aufgehoben
 aufgehoben
 geändert
@@ -656,6 +673,10 @@ aufgehoben
 Fundstelle G
 G 2013 296
 G 2017-041
+G 2018-037
+G 2018-037
+G 2018-037
+G 2018-037
 G 2015 315
 G 2017-041
 G 2017-041
@@ -723,6 +744,10 @@ Beschlussdatum
 14.02.2017
 14.02.2017
 27.06.2017
+05.06.2018
+05.06.2018
+05.06.2018
+05.06.2018
 
 Inkrafttreten
 01.08.2013
@@ -756,6 +781,10 @@ Inkrafttreten
 01.08.2017
 01.08.2017
 01.08.2017
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
 
 Element
 Erlass
@@ -789,6 +818,10 @@ Erlass
 § 20 Abs. 4
 § 21
 § 13a Abs. 2
+§3
+§ 3 Abs. 1
+§ 3 Abs. 2
+§ 3 Abs. 3
 
 Änderung
 Erstfassung
@@ -822,6 +855,10 @@ aufgehoben
 aufgehoben
 aufgehoben
 aufgehoben
+Titel geändert
+geändert
+geändert
+eingefügt
 
 Fundstelle G
 G 2013 296
@@ -855,3 +892,7 @@ G 2017-041
 G 2017-041
 G 2017-041
 G 2017-072
+G 2018-037
+G 2018-037
+G 2018-037
+G 2018-037
