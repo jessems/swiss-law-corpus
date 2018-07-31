@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "414.19"
 title: "Verordnung über die Fachmittelschule"
 lang: "de"
-version: "2015-10-24"
-source: "https://bgs.zg.ch/api/de/texts_of_law/414.19/versions/1484/show_as_json"
+version: "2018-08-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/414.19/versions/2142/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20201"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über die Fachmittelschule
 
-Vom 4. Dezember 2007 (Stand 24. Oktober 2015)
+Vom 4. Dezember 2007 (Stand 1. August 2018)
 
 Der Regierungsrat des Kantons Zug,
 
@@ -90,6 +90,8 @@ beschliesst:
 - g) Kosten für zusätzliche Schulangebote.
 
 <sup>2</sup> Die Schulleitung kann die Beiträge gemäss b–g in Härtefällen reduzieren oder erlassen.
+
+<sup>2a</sup> Die Kosten für eigene, obligatorische Hardware, beispielsweise ein Tablet-Computer oder ein Notebook gehen zu Lasten der Erziehungsberechtigten (Bring Your Own Device). Die Schulleitung kann in Härtefällen auf begründetes Gesuch hin den jeweiligen Schülerinnen und Schülern ein entsprechendes Gerät vergünstigt oder kostenlos zur Verfügung stellen. \*
 
 <sup>3</sup> Die Direktion für Bildung und Kultur legt die Gebühren für die Anmeldung sowie für die Abschlussprüfungen fest.
 
@@ -259,7 +261,7 @@ beschliesst:
 
 ###### § 25 Übergangsbestimmung
 
-<sup>1</sup> Für Lehrpersonen, die vor dem 1. August 2007 angestellt worden sind und die Bedingungen von § 11 Abs. 3 nicht erfüllen, bleibt das bisherige Anstellungsverhältnis bestehen.
+<sup>1</sup> Für Lehrpersonen, die vor dem 1. August 2007 angestellt worden sind und die Bedingungen von § 11 Abs. 1 nicht erfüllen, bleibt das bisherige Anstellungsverhältnis bestehen.
 
 <sup>2</sup> § 11 ist innert drei Jahren seit Inkrafttreten dieser Verordnung umzusetzen.
 
@@ -279,12 +281,14 @@ GS 29, 511
 | 20.10.2015 | 24.10.2015 | § 16 Abs. 1 | geändert | GS 2015/054 |
 | 20.10.2015 | 24.10.2015 | § 16 Abs. 2, a) | geändert | GS 2015/054 |
 | 20.10.2015 | 24.10.2015 | § 16 Abs. 2, c) | aufgehoben | GS 2015/054 |
+| 10.07.2018 | 01.08.2018 | § 10 Abs. 2a | eingefügt | GS 2018/025 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 04.12.2007 | 01.12.2007 | Erstfassung | GS 29, 511 |
+| § 10 Abs. 2a | 10.07.2018 | 01.08.2018 | eingefügt | GS 2018/025 |
 | § 15 Abs. 3 | 26.10.2010 | 30.10.2010 | geändert | GS 30, 615 |
 | § 15 Abs. 4 | 19.08.2009 | 22.08.2009 | geändert | GS 30, 249 |
 | § 16 Abs. 1 | 20.10.2015 | 24.10.2015 | geändert | GS 2015/054 |
