@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "411.250"
 title: "Dekret über die Beteiligung der Gemeinden am Personalaufwand der Volksschulen und Kindergärten"
 lang: "de"
-version: "2017-12-31"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/411.250/versions/2476/show_as_json"
+version: "2018-08-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/411.250/versions/2584/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Dekret<br>über die Beteiligung der Gemeinden am Personalaufwand der Volksschule
 
 (Gemeindebeteiligungsdekret, GbD)
 
-Vom 22.02.2005 (Stand 31.12.2017)
+Vom 22.02.2005 (Stand 01.08.2018)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -30,7 +30,8 @@ beschliesst:
 - a) \* die Bruttolohnsumme der Lehr- und Schulleitungspersonen einschliesslich Stellvertretungen an Kindergärten und an der Volksschule;
 - b) die Weiterbildungskosten;
 - c) \* die Kosten für die Schulaufsicht und das Mentorat;
-- d) \* die Sozialversicherungsbeiträge der Arbeitgeberin beziehungsweise des Arbeitgebers einschliesslich der Teuerungszulagen auf Renten und Leistungen auf Grund vorzeitiger Pensionierungen.
+- d) \* die Sozialversicherungsbeiträge der Arbeitgeberin beziehungsweise des Arbeitgebers einschliesslich der Teuerungszulagen auf Renten und Leistungen auf Grund vorzeitiger Pensionierungen;
+- e) \* die Kosten für die inner- und ausserkantonale Spitalschulung.
 
 <sup>2</sup> Massgebend sind nur diejenigen Löhne, die auf Grund der vom Kanton auf der Basis tatsächlicher Verhältnisse bewilligten Pensen anfallen. Weitergehender Personalaufwand wird den Gemeinden und Gemeindeverbänden vollumfänglich in Rechnung gestellt.
 
@@ -120,6 +121,8 @@ i.V. Meier
 | 01.03.2016 | 31.12.2017 | § 2 Abs. 1, lit. g) | geändert | 2017/9-03 |
 | 01.03.2016 | 31.12.2017 | § 2 Abs. 1, lit. h) | eingefügt | 2017/9-03 |
 | 13.09.2016 | 01.01.2017 | § 1 Abs. 1, lit. c) | geändert | 2016/7-14 |
+| 12.09.2017 | 01.08.2018 | § 1 Abs. 1, lit. d) | geändert | 2018/3-01 |
+| 12.09.2017 | 01.08.2018 | § 1 Abs. 1, lit. e) | eingefügt | 2018/3-01 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -130,6 +133,8 @@ i.V. Meier
 | § 1 Abs. 1, lit. a) | 12.01.2010 | 01.01.2010 | geändert | 2010 S.26 |
 | § 1 Abs. 1, lit. c) | 13.09.2016 | 01.01.2017 | geändert | 2016/7-14 |
 | § 1 Abs. 1, lit. d) | 01.06.2010 | 01.01.2011 | geändert | 2010/5-10 |
+| § 1 Abs. 1, lit. d) | 12.09.2017 | 01.08.2018 | geändert | 2018/3-01 |
+| § 1 Abs. 1, lit. e) | 12.09.2017 | 01.08.2018 | eingefügt | 2018/3-01 |
 | § 2 Abs. 1 | 12.01.2010 | 01.01.2010 | geändert | 2010 S.26 |
 | § 2 Abs. 1 | 03.05.2011 | 01.08.2011 | geändert | 2011/3-24 |
 | § 2 Abs. 1 | 01.03.2016 | 31.12.2017 | geändert | 2017/9-03 |
