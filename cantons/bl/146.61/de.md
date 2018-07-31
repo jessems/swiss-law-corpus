@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "146.61"
 title: "Dienstordnung des Amtes für Kind, Jugend und Behindertenangebote"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/12306/de"
+version: "2018-08-01"
+source: "https://www.lexfind.ch/tolv/12310/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3086"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Dienstordnung
 des Amtes für Kind, Jugend und Behindertenangebote
-Vom 18. Oktober 2011 (Stand 1. Januar 2014)
+Vom 18. Oktober 2011 (Stand 1. August 2018)
 
 Der Regierungsrat des Kantons Basel-Landschaft beschliesst:
 § 1
@@ -58,9 +58,7 @@ Planung und Entwicklung von Angeboten für Kinder und Jugendliche und
 für Erwachsene mit Behinderung;
 c.
 Planung und Beratung im Pflegekinderwesen;
-d.
-Planung und Entwicklung der Schulsozialdienste Sekundarstufe I und II
-und der familienergänzenden Kinderbetreuung;
+d. * Beratung und Entwicklung der familienergänzenden Kinderbetreuung;
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -79,15 +77,19 @@ Koordination und Information im Bereich der Frühförderung und der Jugendförde
 interkantonale Koordination und Planung in den Arbeitsbereichen des
 Amtes;
 Verbindungsstelle zur Interkantonalen Vereinbarung vom 13. Dezember
-20021) für soziale Einrichtungen, zum Bundesamt für Sozialversicherungen und zum Bundesamt für Justiz, Sektion Straf- und Massnahmenvollzug.
-Entgegennahme von Meldungen der Dienstleistungsangebote in der Familienpflege und Aufsicht über diese Angebote.
+20021) für soziale Einrichtungen, zum Bundesamt für Sozialversicherungen und zum Bundesamt für Justiz, Sektion Straf- und Massnahmenvollzug;
+Entgegennahme von Meldungen der Dienstleistungsangebote in der Familienpflege und Aufsicht über diese Angebote;
+Führung des Schulsozialdienstes der Sekundarstufe I;
+Beratung des Schulsozialdienstes der Sekundarstufe II.
 
 f.
 g.
 h.
-i.
+i. *
 
 j. *
+k. *
+l. *
 
 § 5
 Änderung bisherigen Rechts
@@ -96,24 +98,20 @@ Die nachgenannten Verordnungen werden geändert2):
 1.
 Verordnung vom 6. April 19993) über die Zuordnung der Dienststellen;
 2.
-Dienstordnung vom 22. Dezember 1998 4) der Bildungs-, Kultur- und
+Dienstordnung vom 22. Dezember 19984) der Bildungs-, Kultur- und
 Sportdirektion;
 3.
-Verordnung vom 15. Januar 2002 5) über die Kosten des Straf- und Massnahmenvollzugs sowie von Untersuchungsgefangenen;
+Verordnung vom 15. Januar 20025) über die Kosten des Straf- und Massnahmenvollzugs sowie von Untersuchungsgefangenen;
 4.
-Verordnung vom 1. Juli 20086) über den Mittagstisch an der Sekundarschule;
+Verordnung vom 1. Juli 2008 6) über den Mittagstisch an der Sekundarschule;
 5.
-Verordnung vom 25. September 20017) über die Bewilligung und Beaufsichtigung von Heimen (Heimverordnung);
+Verordnung vom 25. September 2001 7) über die Bewilligung und Beaufsichtigung von Heimen (Heimverordnung);
 6.
 Verordnung vom 25. September 20018) über die Behindertenhilfe.
 § 6
 Aufhebung bisherigen Rechts
 1
-Die Dienstordnung vom 3. November 19989) der Fachstelle für Sonderschulung, Jugend- und Behindertenhilfe wird aufgehoben.
-§ 7
-Inkrafttreten
-1
-Diese Dienstordnung tritt am 1. Januar 2012 in Kraft.
+Die Dienstordnung vom 3. November 1998 9) der Fachstelle für Sonderschulung, Jugend- und Behindertenhilfe wird aufgehoben.
 1)
 2)
 3)
@@ -138,9 +136,22 @@ GS 33.392, SGS 146.61
 
 GS 37.0654
 
+3
+
 146.61
 
-3
+§ 7
+Inkrafttreten
+1
+Diese Dienstordnung tritt am 1. Januar 2012 in Kraft.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 37.0654
+
+146.61
+
+4
 
 Änderungstabelle - Nach Beschluss
 Beschluss
@@ -173,13 +184,63 @@ eingefügt
 
 GS 2014.011
 
+08.05.2018
+
+01.08.2018
+
+§ 4 Abs. 1, lit. d.
+
+geändert
+
+GS 2018.032
+
+08.05.2018
+
+01.08.2018
+
+§ 4 Abs. 1, lit. i.
+
+geändert
+
+GS 2018.032
+
+08.05.2018
+
+01.08.2018
+
+§ 4 Abs. 1, lit. j.
+
+geändert
+
+GS 2018.032
+
+08.05.2018
+
+01.08.2018
+
+§ 4 Abs. 1, lit. k.
+
+eingefügt
+
+GS 2018.032
+
+08.05.2018
+
+01.08.2018
+
+§ 4 Abs. 1, lit. l.
+
+eingefügt
+
+GS 2018.032
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 37.0654
 
 146.61
 
-4
+5
 
 Änderungstabelle - Nach Artikel
 Element
@@ -202,6 +263,26 @@ Erstfassung
 
 GS 37.0654
 
+§ 4 Abs. 1, lit. d.
+
+08.05.2018
+
+01.08.2018
+
+geändert
+
+GS 2018.032
+
+§ 4 Abs. 1, lit. i.
+
+08.05.2018
+
+01.08.2018
+
+geändert
+
+GS 2018.032
+
 § 4 Abs. 1, lit. j.
 
 28.01.2014
@@ -211,6 +292,36 @@ GS 37.0654
 eingefügt
 
 GS 2014.011
+
+§ 4 Abs. 1, lit. j.
+
+08.05.2018
+
+01.08.2018
+
+geändert
+
+GS 2018.032
+
+§ 4 Abs. 1, lit. k.
+
+08.05.2018
+
+01.08.2018
+
+eingefügt
+
+GS 2018.032
+
+§ 4 Abs. 1, lit. l.
+
+08.05.2018
+
+01.08.2018
+
+eingefügt
+
+GS 2018.032
 
 * Änderungstabellen am Schluss des Erlasses
 
