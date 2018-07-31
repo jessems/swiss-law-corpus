@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "430.251.0"
 title: "Verordnung über die Anstellung der Lehrkräfte"
 lang: "fr"
-version: "2017-08-01"
-source: "https://www.lexfind.ch/tolv/116804/fr"
+version: "2018-08-01"
+source: "https://www.lexfind.ch/tolv/116809/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21258"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Ordonnance
 sur le statut du corps enseignant (OSE)
-du 28.03.2007 (état au 01.08.2017)
+du 28.03.2007 (état au 01.08.2018)
 
 Le Conseil-exécutif du canton de Berne,
 vu l’article 27 de la loi du 20 janvier 1993 sur le statut du corps enseignant
@@ -3044,6 +3044,8 @@ Décision
 15.02.2017
 15.02.2017
 05.07.2017
+30.05.2018
+30.05.2018
 
 44
 Entrée en vigueur
@@ -3062,6 +3064,8 @@ Entrée en vigueur
 01.08.2017
 01.08.2017
 01.08.2017
+01.08.2018
+01.08.2018
 
 Elément
 
@@ -3084,6 +3088,8 @@ Annexe 1
 Annexe 1A
 Annexe 3A
 Titre 9.2b
+Annexe 1
+Annexe 1A
 
 modifié
 introduit
@@ -3100,6 +3106,8 @@ Contenu modifié
 Contenu modifié
 Contenu modifié
 modifié
+Contenu modifié
+Contenu modifié
 
 16-071
 16-071
@@ -3116,6 +3124,8 @@ modifié
 17-010
 17-010
 17-036
+18-044
+18-044
 
 45
 
@@ -4106,7 +4116,7 @@ Annexe 1
 Annexe 1
 Annexe 1
 Annexe 1
-Annexe 1A
+Annexe 1
 
 26.02.2014
 10.01.2013
@@ -4151,7 +4161,7 @@ Annexe 1A
 26.02.2014
 26.10.2016
 15.02.2017
-26.02.2014
+30.05.2018
 
 Entrée en vigueur
 01.08.2015
@@ -4197,7 +4207,7 @@ Entrée en vigueur
 01.08.2014
 01.08.2017
 01.08.2017
-01.08.2014
+01.08.2018
 
 Modification
 
@@ -4246,7 +4256,7 @@ Contenu modifié
 Contenu modifié
 Contenu modifié
 Contenu modifié
-introduit
+Contenu modifié
 
 14-31
 13-9
@@ -4291,7 +4301,7 @@ introduit
 14-31
 16-071
 17-010
-14-31
+18-044
 
 430.251.0
 
@@ -4301,6 +4311,8 @@ Elément
 
 Décision
 
+Annexe 1A
+Annexe 1A
 Annexe 1A
 Annexe 1A
 Annexe 2
@@ -4317,8 +4329,10 @@ Annexe 4
 Annexe 4
 Annexe 4
 
+26.02.2014
 26.10.2016
 15.02.2017
+30.05.2018
 03.03.2010
 26.02.2014
 26.10.2016
@@ -4334,8 +4348,10 @@ Annexe 4
 26.10.2016
 
 Entrée en vigueur
+01.08.2014
 01.08.2017
 01.08.2017
+01.08.2018
 01.08.2010
 01.08.2014
 01.08.2017
@@ -4354,6 +4370,8 @@ Modification
 
 Référence ROB
 
+introduit
+Contenu modifié
 Contenu modifié
 Contenu modifié
 Contenu modifié
@@ -4370,8 +4388,10 @@ Contenu modifié
 Contenu modifié
 Contenu modifié
 
+14-31
 16-071
 17-010
+18-044
 10-27
 14-31
 16-071
@@ -4391,7 +4411,7 @@ Contenu modifié
 430.251.0-A1
 
 Annexe 1 à l’article 27
-(état au 01.08.2017)
+(état au 01.08.2018)
 
 Classes de traitement
 Type d’école, degré scolaire et domaine d’enseignement
@@ -4403,8 +4423,13 @@ Degré secondaire I (sans la première année de la formation gymnasiale dispens
 Enseignement spécialisé dispensé à l’école obligatoire, école spécialisée (y c. services
 ambulatoires)
 Classe spéciale du degré primaire et du degré secondaire I
+Co-enseignement dispensé à l’école enfantine, à la Basisstufe, au cycle élémentaire, au
+1
+degré primaire
+Co-enseignement dispensé au degré secondaire I
 Ecole moyenne, y compris la première année de la formation gymnasiale
-Ecole professionnelle artisanale et industrielle: enseignement professionnel pratique1
+2
+Ecole professionnelle artisanale et industrielle: enseignement professionnel pratique
 Ecole professionnelle artisanale et industrielle: formation professionnelle initiale
 Maturité professionnelle, école supérieure de commerce
 Ecole professionnelle commerciale; économie, droit, civisme, langues, sciences naturelles,
@@ -4424,6 +4449,8 @@ traitement
 10
 10
 10
+6
+10
 15
 10
 13
@@ -4434,6 +4461,9 @@ traitement
 15
 8
 
+Membres du corps enseignant avec Master of Arts in Special Needs Education / diplôme
+d’enseignement spécialisé (Master of Arts [MA] in Special Needs Education): classe de traitement 10
+2
 Membres du corps enseignant avec diplôme fédéral d’enseignement en école professionnelle:
 classe de traitement 13
 
@@ -4442,20 +4472,23 @@ classe de traitement 13
 430.251.0-A1A
 
 Annexe 1A à l’article 29, alinéa 1
-(état au 01.08.2017)
+(état au 01.08.2018)
 
 Exigences de formation satisfaites
+
+1.
+
 Type d’école, degré
 scolaire ou domaine
 d’enseignement
-1.
-
 Ecole enfantine
+Co-enseignement
 
 2.
 
 Basisstufe Cycle
 élémentaire
+Co-enseignement
 
 3.
 
@@ -4472,19 +4505,19 @@ Basisstufe Cycle
 Ecole enfantine Basisstufe
 Cycle élémentaire Degré
 primaire
+Co-enseignement
 
 Basisstufe Cycle
 élémentaire Degré
 primaire
+Co-enseignement
+Degré primaire
+Co-enseignement
 
 Degré primaire
-
-Degré primaire
+Co-enseignement
 
 Discipline
-
-Diplôme d’enseignement
-
 Toutes les disciplines de
 l’enseignement régulier dispensé
 à l’école enfantine
@@ -4492,10 +4525,6 @@ Toutes les disciplines de
 l’enseignement régulier dispensé
 dans la Basisstufe et le cycle
 élémentaire
-
-Brevet d’enseignement pour l’école
-enfantine obtenu à l’école normale
-
 Toutes les disciplines de
 l’enseignement régulier dispensé
 à l’école enfantine, dans la
@@ -4518,11 +4547,12 @@ Disciplines pour lesquelles
 l’enseignant ou l’enseignante
 dispose du diplôme
 d’enseignement, classes
-re
-e
-régulières de la 1 à la 4
+régulières de la 1re à la 4e
 année du degré primaire
 
+Diplôme d’enseignement
+Brevet d’enseignement pour l’école
+enfantine obtenu à l’école normale
 Brevet d’enseignement pour l’école
 enfantine obtenu à l’école normale
 Brevet d’enseignement primaire obtenu
@@ -4530,9 +4560,7 @@ Brevet d’enseignement primaire obtenu
 Bachelor of Arts in PrePrimary and
 Primary Education
 Diplôme d’enseignement pour l’école
-re
-e
-enfantine et les classes de 1 et 2
+enfantine et les classes de 1re et 2e
 années du degré primaire
 Diplôme d’enseignement au degré
 primaire Bachelor of Arts in Primary
@@ -4551,6 +4579,7 @@ Brevet d’enseignement pour l’économie
 familiale à partir de 1995
 
 Degré primaire
+Co-enseignement
 
 Toutes les disciplines enseignées
 dans les classes régulières des 5e
@@ -4563,6 +4592,7 @@ Brevet d’enseignement pour l’économie
 familiale à partir de 1995
 
 Degré primaire
+Co-enseignement
 
 Disciplines pour lesquelles
 l’enseignant ou l’enseignante
@@ -4592,25 +4622,15 @@ d’enseignement
 
 13.
 
-Degré primaire
-
-Degré primaire
-
-Degré secondaire I
-
-Degré secondaire I
-
-Degré secondaire I
-
 14.
-
-Degré secondaire I
 
 15.
 
-Classe spéciale
-Enseignement spécialisé
-Ecole spécialisée
+Degré primaire
+Co-enseignement
+
+Degré primaire
+Co-enseignement
 
 Discipline
 
@@ -4620,24 +4640,30 @@ Disciplines pour lesquelles
 l’enseignant ou l’enseignante
 dispose du diplôme
 d’enseignement, classes
-régulières des 5eet 6e années
+e
+régulières des 5 et 6e années
 du degré primaire
 Toutes les disciplines enseignées
+dans les classes régulières des 5e
 e
-dans les classes régulières des 5
-et 6e années du degré primaire
-Enseignement de la 1re langue
-e
-e
-étrangère en 3 et 4 années du
+et 6 années du degré primaire
+re
+Enseignement de la 1 langue
+étrangère en 3e et 4e années du
 degré primaire (limité au 31 juillet
 2018)
 
 Brevet de branche (SLA/BES)
 
+Degré secondaire I
+Co-enseignement
+
 Toutes les disciplines enseignées
 dans les classes régulières du
 degré secondaire I
+
+Degré secondaire I
+Co-enseignement
 
 Disciplines pour lesquelles
 l’enseignant ou l’enseignante
@@ -4645,6 +4671,10 @@ dispose du diplôme
 d’enseignement, classes
 régulières du degré
 secondaire I
+
+Degré secondaire I
+Co-enseignement
+
 Disciplines pour lesquelles
 l’enseignant ou l’enseignante
 dispose du diplôme
@@ -4654,6 +4684,14 @@ et toutes les disciplines
 enseignées dans les classes
 générales régulières du degré
 secondaire I
+
+Degré secondaire I
+Co-enseignement
+
+Classe spéciale
+Enseignement spécialisé
+Ecole spécialisée
+
 Discipline pour laquelle
 l’enseignant ou l’enseignante
 dispose du diplôme
@@ -4762,6 +4800,21 @@ l’enseignant ou l’enseignante
 dispose du diplôme
 d’enseignement
 
+Diplôme d’enseignement pour les
+écoles de maturité avec ou sans
+qualification pédagogique intégrée
+Diplôme de spécialisation pour le
+degré secondaire I
+Brevet de branche (SLA/BES)
+Filière «enseignant et enseignante de
+culture générale» (p. ex. IFFP)
+Brevet d’enseignement primaire
+obtenu à l’école normale avec études
+postgrades d’enseignement en école
+générale ou Certificate of Advanced
+Studies (CAS) «Unterrichten in der
+Berufsvorbereitung und Vorlehre»
+
 20.
 
 Année scolaire de
@@ -4778,20 +4831,6 @@ Préapprentissage
 
 Enseignement pratique
 
-Diplôme d’enseignement pour les
-écoles de maturité avec ou sans
-qualification pédagogique intégrée
-Diplôme de spécialisation pour le
-degré secondaire I
-Brevet de branche (SLA/BES)
-Filière «enseignant et enseignante de
-culture générale» (p. ex. IFFP)
-Brevet d’enseignement primaire
-obtenu à l’école normale avec études
-postgrades d’enseignement en école
-générale ou Certificate of Advanced
-Studies (CAS) «Unterrichten in der
-Berufsvorbereitung und Vorlehre»
 Titre sanctionnant la formation de
 formateur ou formatrice à titre principal
 
@@ -4832,6 +4871,8 @@ Diplôme du Höheres Lehramt (HLA)
 Diplôme fédéral II de maître ou
 maîtresse d’éducation physique
 
+25.
+
 Ecole professionnelle
 
 Disciplines pour lesquelles
@@ -4845,12 +4886,9 @@ Diplôme d’enseignant ou
 d’enseignante de sport HES
 Bachelor of Sciences in Sports
 
-25.
+26.
 
-4
-
-430.251.0-A1A
-1
+Ecole professionnelle1
 
 Disciplines pour lesquelles
 l’enseignant ou l’enseignante
@@ -4861,10 +4899,9 @@ Diplôme fédéral d’enseignant ou
 d’enseignante en école
 professionnelle
 
-26.
+4
 
-Ecole professionnelle
-
+430.251.0-A1A
 27.
 
 Ecole professionnelle
