@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "412.11"
 title: "Loi sur l'enseignement et la formation des niveaux secondaire II et tertiaire et sur la formation continue"
 lang: "fr"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/45388/fr"
+version: "2018-08-01"
+source: "https://www.lexfind.ch/tolv/45389/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8461"
 format: "pdf"
 ---
@@ -1128,9 +1128,8 @@ personnes en formation et les prestataires de la formation.
 20
 
 412.11
-2 Un émolument peut être exigé des personnes qui
+2 Un émolument peut être exigé des personnes qui repassent l'examen ou
 
-repassent l'examen ou
 qui, sans motif valable, ne se présentent pas ou se désistent.
 Fraude
 
@@ -1508,7 +1507,8 @@ fédérale sur la formation professionnelle1).
 3 L'Etat peut participer également, sur la base de conventions intercantonales
 
 ou de conventions particulières, aux frais de formation des personnes
-domiciliées dans le Canton à l'extérieur de celui-ci.
+domiciliées dans le Canton à l'extérieur de celui-ci. Des exceptions peuvent
+être prévues par voie de décret.13)
 4 En l'absence de convention applicable, il peut également participer aux frais
 
 de formation analogues à ceux prévus par l'alinéa 3 qui sont facturés aux
@@ -1523,7 +1523,6 @@ continue
 Art. 116 Dans les limites de la législation fédérale, l'Etat participe au
 financement de la formation continue qui vise à satisfaire un intérêt public et
 satisfait aux normes de qualité requises.
-
 27
 
 412.11
@@ -1703,6 +1702,8 @@ l'Etat et des enseignants, en vigueur depuis le 1er janvier 2015
 12) Abrogé(s) par le ch. XXIV de la loi du 1er octobre 2014 portant modification des actes
 législatifs liés au changement de statut des magistrats, fonctionnaires, employés de l'Etat
 et des enseignants, en vigueur depuis le 1er janvier 2015
+13) Nouvelle teneur selon l'article 42, alinéa 1, de la loi du 9 décembre 2015 concernant les
+subsides de formation, en vigueur depuis le 1er août 2018 (RSJU 416.31)
 2)
 
 31
