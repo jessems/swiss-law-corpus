@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "642.11"
 title: "Verordnung für die Sekundarschule"
 lang: "de"
-version: "2017-03-01"
-source: "https://www.lexfind.ch/tolv/7414/de"
+version: "2018-08-01"
+source: "https://www.lexfind.ch/tolv/7422/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2043"
 format: "pdf"
 ---
@@ -15,7 +15,8 @@ format: "pdf"
 
 Verordnung
 für die Sekundarschule
-Vom 13. Mai 2003 (Stand 1. März 2017)
+Vom 13. Mai 2003 (Stand 1. August 2018)
+
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf § 74 Absatz 2 der Verfassung des Kantons Basel-Landschaft vom
 17. Mai 19841),
@@ -29,7 +30,7 @@ Diese Verordnung gilt für die Sekundarschule und deren Spezielle Förderung.
 § 2
 Schultermine
 1
-Die Bildungs-, Kultur- und Sportdirektion legt Beginn und Dauer des Schuljah res sowie die Schulferien fest.
+Die Bildungs-, Kultur- und Sportdirektion legt Beginn und Dauer des Schuljahres sowie die Schulferien fest.
 2
 Die Termine werden mindestens 18 Monate vor Beginn des Schuljahres allen
 Schulbeteiligten mitgeteilt und in den Medien veröffentlicht.
@@ -91,7 +92,7 @@ Der Unterricht beginnt am Vormittag frühestens um 7.15 Uhr und endet am
 Nachmittag spätestens um 17.15 Uhr. Lokale Gegebenheiten können berücksichtigt werden.
 3
 Die tägliche Unterrichtsdauer einschliesslich Freifächer darf für die einzelnen
-Schülerinnen und Schüler nicht mehr als 9 Lektionen betragen. Die Schullei tung entscheidet über Ausnahmen.
+Schülerinnen und Schüler nicht mehr als 9 Lektionen betragen. Die Schulleitung entscheidet über Ausnahmen.
 § 5a *
 Maximale Lektionenzahl *
 1
@@ -130,7 +131,8 @@ angemeldet.
 § 8
 Schul- und Büromaterialverwaltung
 1
-Die Schul- und Büromaterialverwaltung hat in Bezug auf die Volksschulen insbesondere folgende Aufgaben:
+Die Schul- und Büromaterialverwaltung hat in Bezug auf die Volksschulen
+insbesondere folgende Aufgaben:
 a.
 den Einkauf, die Lagerung und die Abgabe von Lehrmitteln, Schulmaterialien und Büroartikeln;
 b.
@@ -162,6 +164,7 @@ Kurs- und Abteilungsgrössen
 Bei der Bildung der Kurse und Abteilungen sind in allen Leistungszügen folgende Kurs- und Abteilungsgrössen einzuhalten: *
 1. * …
 2. * …
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 34.0968
@@ -178,30 +181,36 @@ in der Hauswirtschaft sowie in den Fächern Textiles und Technisches Gestalten m
 in den Wahlpflichtfächern (ausser Textiles und Technisches Gestalten)
 mindestens 10 und höchstens 24 Schülerinnen und Schüler.
 
+2
+
 …*
 Aus besonderen Gründen kann die Schulleitung in Absprache mit dem Amt
 für Volksschulen Ausnahmen bewilligen.
-2
 3
 
-§ 11a * Lektionen für das Ergänzende Angebot und die Projektarbeit *
+§ 11a *
+
+…*
+
+§ 11b * Lektionendeputat
 1
-Jeder Klasse stehen von der 1. bis 3. Sekundarschule insgesamt 6 Jahreslektionen für das Ergänzende Angebot zur Verfügung. Die Verwendung wird im
-Schulprogramm ausgewiesen. *
+Der Schule steht pro Klasse ein Deputat an Lehrpersonenlektionen für den
+Unterricht einschliesslich des Wahlpflichtfachunterrichtes, des Ergänzenden
+Angebotes sowie der Spezialfunktion für Klassenlehrpersonen zur Verfügung:
+a.
+1. bis 3. Klasse
+42 Lektionen;
+b.
+1. bis 3. Kleinklasse oder Mehrjahrgangskleinklasse
+38 Lektionen.
 2
-In der Regel wird für die Projektarbeit pro 3. Klasse 1 Jahreslektion aus dem
-Ergänzenden Angebot eingesetzt. *
-a. * …
-b. * …
-c. * …
-d. * …
-e. * …
-f. * …
+Das Amt für Volksschulen kann auf Antrag der Schulleitung für jeden Leistungszug A, E und P eines Jahrgangs ohne Parallelklasse 2 bis 4 Zusatzlektionen bewilligen.
 § 12
 Kleinklassen im Anforderungsniveau A, Integrationsklassen
 1
-Kleinklassen im Anforderungsniveau A und Integrationsklassen dürfen nur gebildet werden, wenn sie von Anfang an effektiv mindestens 6 Schülerinnen und
-Schüler aufweisen.
+Kleinklassen im Anforderungsniveau A und Integrationsklassen dürfen nur
+gebildet werden, wenn sie von Anfang an effektiv mindestens 6 Schülerinnen
+und Schüler aufweisen.
 2
 Schulstufenübergreifende Modelle zusammen mit der Primarschule sind bei
 der Integrationsklasse möglich.
@@ -220,6 +229,7 @@ b.
 Beschaffenheit des Schulweges;
 c.
 Persönliche Gründe.
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 34.0968
@@ -234,11 +244,10 @@ Verfahren, Zuständigkeiten *
 Die Schulleitungen der Sekundarschulkreise unterbreiten dem Amt für Volksschulen den Klassenbildungsplan des Sekundarschulkreises und die Klassenbildungspläne der einzelnen Schulstandorte zur Bewilligung und setzen ihre
 Schulräte darüber in Kenntnis.
 2
-Das Amt für Volksschulen bewilligt die Klassenbildung der Sekundarschulkreise und entscheidet in diesem Zusammenhang über die Zuweisung der Schüler
-und Schülerinnen zu den Sekundarschulstandorten innerhalb und ausserhalb
-des Sekundarschulkreises ihres Wohnortes (Klassenbildungsprozess). *
+Das Amt für Volksschulen bewilligt die Klassenbildung der Sekundarschulkreise und entscheidet in diesem Zusammenhang über die Zuweisung der
+Schüler und Schülerinnen zu den Sekundarschulstandorten innerhalb und ausserhalb des Sekundarschulkreises ihres Wohnortes (Klassenbildungsprozess). *
 2bis
-Mit der Bewilligung des Amts für Volksschulen ist die Klassenbildung abgeschlossen. *
+Mit der Bewilligung des Amts für Volksschulen ist die Klassenbildung abge schlossen. *
 3
 …*
 4
@@ -313,7 +322,8 @@ Die Kleinklassen im Anforderungsniveau A können als altersgemischte Lerngruppen
 2
 Solange im Niveau E keine Kleinklassen geführt werden, können betroffene
 Schülerinnen und Schüler Kleinklassen an Privatschulen besuchen. Das Amt
-für Volksschulen umschreibt die Voraussetzungen und entscheidet aufgrund einer Abklärung durch den Schulpsychologischen oder den Kinder- und Jugendpsychiatrischen Dienst.
+für Volksschulen umschreibt die Voraussetzungen und entscheidet aufgrund
+einer Abklärung durch den Schulpsychologischen oder den Kinder- und Jugendpsychiatrischen Dienst.
 § 17
 Integrative Schulungsform im Anforderungsniveau A
 1
@@ -471,8 +481,7 @@ Kurse zur Vermittlung heimatlicher Sprache und Kultur
 Die Kurse zur Vermittlung heimatlicher Sprache und Kultur werden durch
 Lehrbeauftragte von Konsulaten oder von Institutionen der Erziehungsberechtigten erteilt und verantwortet.
 2
-Der für die Kurse benötigte Schulraum wird den Kursanbieterinnen und
--anbietern unentgeltlich zur Verfügung gestellt. Das nötige Verbrauchsmaterial
+Der für die Kurse benötigte Schulraum wird den Kursanbieterinnen und anbietern unentgeltlich zur Verfügung gestellt. Das nötige Verbrauchsmaterial
 wird von der Schule gratis abgegeben.
 3
 Lehrbeauftragte, welche Kurse zur Vermittlung heimatlicher Sprache und Kultur erteilen, können an den Lehrerinnen- und Lehrerkonventen mit beratender
@@ -669,15 +678,10 @@ Die Erziehungsberechtigten sind verpflichtet, die Klassenlehrerin oder den
 Klassenlehrer frühzeitig über besondere Umstände zu informieren, die ihre Kinder in ihrer schulischen Leistungsfähigkeit beeinträchtigen können.
 § 39a * Kostenbeiträge der Erziehungsberechtigten
 1
-Die Erziehungsberechtigten entrichten der Schule im Rahmen der entsprechenden Vorgaben des Schulprogramms einen Beitrag an die Kosten von
-Schulveranstaltungen ausserhalb des Unterrichts von mindestens CHF 15 pro
-Tag bzw. die effektiven Kosten, sofern diese unter CHF 15 liegen.
+Die Erziehungsberechtigten entrichten der Schule im Rahmen der entsprechenden Vorgaben des Schulprogramms als Beitrag an die Kosten von Schul veranstaltungen ausserhalb des Unterrichts sowie von Lagern die effektiven
+Kosten, jedoch maximal CHF 16 pro Tag. *
 2
-Der Kostenbeitrag für Lager beträgt:
-a.
-für ein Sommerlager höchstens CHF 30 pro Tag;
-b.
-für ein Winterlager höchstens CHF 40 pro Tag.
+…*
 3
 Für obligatorische 1-tägige Exkursionen werden keine Kostenbeiträge erhoben.
 5.3 Lehrerinnen und Lehrer
@@ -695,23 +699,21 @@ Aufgaben des Lehrerinnen- und Lehrerkonvents
 Der Lehrerinnen- und Lehrerkonvent hat insbesondere folgende Aufgaben:
 a.
 Er nimmt zuhanden des Schulrates Stellung zur Organisation der Schulleitung;
+b.
+er arbeitet unter der Federführung der Schulleitung das Schulprogramm
+und schulinterne Erlasse aus;
 * Änderungstabellen am Schluss des Erlasses
 
 GS 34.0968
 
-14
-
 642.11
 
-b.
-
-er arbeitet unter der Federführung der Schulleitung das Schulprogramm
-und schulinterne Erlasse aus;
-er wählt die Lehrerinnen- und Lehrervertretung im Schulrat;
-er nimmt zu wichtigen Fragen der Schule Stellung.
-
+14
 c.
 d.
+
+er wählt die Lehrerinnen- und Lehrervertretung im Schulrat;
+er nimmt zu wichtigen Fragen der Schule Stellung.
 
 § 42
 Geschäftsordnung des Lehrerinnen- und Lehrerkonvents
@@ -742,7 +744,8 @@ administrativen Belange ihrer Schulen zuständig;
 b.
 sie beteiligen die Lehrerinnen und Lehrer an wichtigen Entscheidungsprozessen ihrer Schulen;
 c.
-sie sorgen für eine altersgemässe Mitwirkung der Schülerinnen und Schüler an wichtigen Entscheidungsprozessen ihrer Schulen;
+sie sorgen für eine altersgemässe Mitwirkung der Schülerinnen und
+Schüler an wichtigen Entscheidungsprozessen ihrer Schulen;
 d.
 sie gewährleisten die Mitwirkung der Erziehungsberechtigten am Entwicklungsprozess ihrer Schulen;
 e.
@@ -754,7 +757,12 @@ nichtunterrichtenden Schulpersonal in personellen, organisatorischen und
 administrativen Fragen weisungsbefugt.
 3
 Sie sind gegenüber ihren übergeordneten Behörden und Stellen in Angelegenheiten ihrer Schulen auskunftspflichtig.
-
+§ 44
+Organisation, Zusammensetzung, Konstituierung
+1
+Die Organisation der Schulleitung wird auf Antrag der Schulleitung durch den
+Schulrat festgelegt. Sie ist vorgängig dem Lehrerinnen- und Lehrerkonvent zur
+Stellungnahme vorzulegen.
 * Änderungstabellen am Schluss des Erlasses
 
 GS 34.0968
@@ -763,13 +771,8 @@ GS 34.0968
 
 642.11
 
-§ 44
-Organisation, Zusammensetzung, Konstituierung
-1
-Die Organisation der Schulleitung wird auf Antrag der Schulleitung durch den
-Schulrat festgelegt. Sie ist vorgängig dem Lehrerinnen- und Lehrerkonvent zur
-Stellungnahme vorzulegen.
 2
+
 Bei einer mehrköpfigen Schulleitung bestimmt der Schulrat deren Vorsitz
 (Rektor/Rektorin). Co-Vorsitzende sind möglich.
 3
@@ -820,6 +823,10 @@ der Schule und spricht diese mit anderen Schulen im Einzugsgebiet ab;
 o.
 sie sorgt in Absprache mit dem Lehrerinnen- und Lehrerkonvent für eine
 einheitliche Disziplinarpraxis gegenüber Schülerinnen und Schülern;
+p.
+sie erstellt zuhanden der vorgesetzten Instanzen das Budget und die Ab rechnung der Schule und führt die Budgetkontrolle;
+q.
+sie leitet das Sekretariat der Schule;
 * Änderungstabellen am Schluss des Erlasses
 
 GS 34.0968
@@ -828,14 +835,11 @@ GS 34.0968
 
 642.11
 
-p.
+r. *
 
-sie erstellt zuhanden der vorgesetzten Instanzen das Budget und die Abrechnung der Schule und führt die Budgetkontrolle;
-q.
-sie leitet das Sekretariat der Schule;
-r.
 sie beantragt dem Schulrat die Ermahnung oder das Aussprechen einer
-Busse gegenüber den Erziehungsberechtigten.
+Busse gegenüber den Erziehungsberechtigten;
+s. * sie sorgt für die Integration der Schulsozialarbeit am Schulstandort.
 2
 Der Aufgabenkatalog kann nach den Bedürfnissen und Schulen ergänzt werden.
 § 45a * Jährliche Finanzkompetenz
@@ -847,8 +851,7 @@ Schulleitungskonferenz
 1
 Die Schulleitungen der Sekundarschulen bilden eine Schulleitungskonferenz.
 2
-Die Schulleitungen der Sonderschulen und Einrichtungen der Sonderschulung
-geniessen ein permanentes Gastrecht.
+Die Schulleitungen der Sonderschulen und Einrichtungen der Sonderschulung geniessen ein permanentes Gastrecht.
 3
 Sie dient der Zusammenarbeit und der Orientierung der Schulleitungen zu geplanten und laufenden Aktivitäten und hat folgende Aufgaben:
 a.
@@ -872,15 +875,6 @@ b.
 er bestimmt ein Präsidium aus maximal 3 seiner Vorstandsmitglieder;
 c.
 er teilt seinen Mitgliedern die ihm zu Verfügung stehende Schulleitungszeit als Entlastungslektionen zu Lasten des Kantons zu.
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.0968
-
-17
-
-642.11
-
 6.2 Schulrat
 § 47
 Aufgaben
@@ -891,8 +885,17 @@ Er verabschiedet das Budget und die Abrechnung der Schule zuhanden
 des Amtes für Volksschulen;
 b.
 er legt auf Antrag der Schulleitung deren Organisation fest;
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0968
+
+642.11
+
+17
 c.
+
 er unterstützt die Lehrkräfte in ihrem Auftrag.
+
 § 48
 Vertretung der Lehrerinnen und Lehrer
 1
@@ -916,7 +919,8 @@ zulasten des Kantons.
 Aufgaben
 1
 Das Amt für Volksschulen ist zuständig für alle Belange der Sekundarstufe I,
-die durch Gesetz und die Verordnung nicht anderen Organen übertragen sind. *
+die durch Gesetz und die Verordnung nicht anderen Organen übertragen
+sind. *
 2
 Es hat insbesondere folgende Aufgaben: *
 a.
@@ -930,6 +934,15 @@ die Bewilligung und Beaufsichtigung der Privatschulen und der privaten
 Schulung auf der Sekundarstufe I;
 e.
 die Beurteilung der Schulleitungen im Unterricht zu Handen des Schulrats;
+f.
+das Führen von jährlichen Betriebsgesprächen mit den Schulleitungen;
+g.
+die inhaltliche Verantwortung und Mitwirkung bei der Aus- und Weiterbildung der Schulleitungen und des nicht unterrichtenden Schulpersonals;
+h.
+die Antragsstellung zu Lehrmitteln und Lehrplänen zu Handen des Bildungsrates;
+i.
+die Koordination der Inhalte der Schulfächer, der fachübergreifenden
+Themen und der überfachlichen Kompetenzen;
 * Änderungstabellen am Schluss des Erlasses
 
 GS 34.0968
@@ -938,16 +951,8 @@ GS 34.0968
 
 642.11
 
-f.
-g.
-
-das Führen von jährlichen Betriebsgesprächen mit den Schulleitungen;
-die inhaltliche Verantwortung und Mitwirkung bei der Aus- und Weiterbildung der Schulleitungen und des nicht unterrichtenden Schulpersonals;
-h.
-die Antragsstellung zu Lehrmitteln und Lehrplänen zu Handen des Bildungsrates;
-i.
-die Koordination der Inhalte der Schulfächer, der fachübergreifenden Themen und der überfachlichen Kompetenzen;
 j.
+
 die Koordination der kantonalen Leistungstests (Checks) und des Abschlusszertifikates am Ende der Volksschule sowie die Durchführung der
 Übertrittsprüfung;
 k.
@@ -987,6 +992,14 @@ c.
 kurze Wegweisung vom Unterricht;
 d.
 Nachsitzen in der schulfreien Zeit bis zu 2 Stunden;
+e.
+Aussprache mit den Erziehungsberechtigten;
+f.
+schriftlicher Verweis zuhanden der Erziehungsberechtigten;
+g. * ...
+h.
+vorübergehendes Einziehen von Gegenständen, welche die körperliche,
+seelische oder geistige Gesundheit der Schülerinnen und Schüler gefährden, den Schulbetrieb stören, gegen die Schul- oder Hausordnung verstossen oder als gefährlich eingestuft werden;
 * Änderungstabellen am Schluss des Erlasses
 
 GS 34.0968
@@ -995,17 +1008,8 @@ GS 34.0968
 
 642.11
 
-e.
-f.
-g. *
-h.
-
-Aussprache mit den Erziehungsberechtigten;
-schriftlicher Verweis zuhanden der Erziehungsberechtigten;
-...
-vorübergehendes Einziehen von Gegenständen, welche die körperliche,
-seelische oder geistige Gesundheit der Schülerinnen und Schüler gefährden, den Schulbetrieb stören, gegen die Schul- oder Hausordnung verstossen oder als gefährlich eingestuft werden;
 i.
+
 Antrag an die Schulleitung auf Versetzung einer Schülerin oder eines
 Schülers.
 2
@@ -1029,30 +1033,32 @@ Schulausschluss bis zu 10 Schultagen, wobei die Schulleitung für die
 Dauer des Ausschlusses angemessene Beschäftigungs- und Betreuungsmassnahmen verfügt;
 d.
 Versetzung in eine andere Klasse;
-e. * Androhung des Antrages an den Schulrat auf Schulausschluss bis zu 8
+*
+e.
+Androhung des Antrages an den Schulrat auf Schulausschluss bis zu 8
 Wochen mit gleichzeitiger Information der Kindes- und Erwachsenenschutzbehörde.
 § 53a * Massnahmen des Schulrates
 1
 Der Schulrat kann auf Antrag der Schulleitung einen befristeten Schulausschluss von bis zu 8 Wochen anordnen. Zur Sicherstellung der angemessenen
-Betreuung und Beschäftigung der Schülerin oder des Schülers mit dem Ziel der
-Wiedereingliederung hört der Schulrat vorgängig die Kindes- und Erwachsenenschutzbehörde an. *
+Betreuung und Beschäftigung der Schülerin oder des Schülers mit dem Ziel
+der Wiedereingliederung hört der Schulrat vorgängig die Kindes- und Erwachsenenschutzbehörde an. *
 2
 Der Schulrat kann auf Antrag der Schulleitung und in Absprache mit der Kindes- und Erwachsenenschutzbehörde fehlbare Schülerinnen und Schüler aus
 der Schule ausschliessen. *
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.0968
-
-20
-
-642.11
-
 § 53b * Verhältnismässigkeit
 1
 Die Disziplinarmassnahmen gegenüber Schülerinnen und Schülern sollen erzieherisch wirken und verhältnismässig sein.
 2
 Art und Dauer der Massnahme werden nach dem Verschulden der Schülerin
 oder des Schülers, nach den Umständen des Falles und nach der Beeinträchtigung des Schulbetriebs festgesetzt.
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0968
+
+642.11
+
+20
+
 § 53c * Rechtliches Gehör
 1
 Jede Schülerin und jeder Schüler, gegen die oder den eine Massnahme gemäss § 52 Absatz 1 Buchstaben d bis h, § 53 und § 53a vorgesehen ist, hat
@@ -1069,23 +1075,37 @@ Bis zur Einführung des 2-jährigen Werkjahres wird das Werkjahr im 9. Schuljahr
 2
 Bis zur Einführung des 2-jährigen Werkjahres werden die Schülerinnen und
 Schüler im Niveau A vom 6. bis zum 8. Schuljahr in Kleinklassen oder an ihrer
-Stelle mit Integrativer Schulung in Regelklassen gefördert.1)
-§ 54a * Übergangsbestimmung zur Änderung vom 18. Februar 2014
-1
-Für Schülerinnen und Schüler, die nach bisheriger Zählweise im Schuljahr
-2016/17 die 3. und 4. Klasse, und im Schuljahr 2017/18 die 4. Klasse der Sekundarschule besuchen, gelten die §§ 5a und 11a Absatz 1 in der Fassung
-vom 9. November 20042) sowie § 11 der Fassung vom 29. März 20113).
-2
-Für die Bereitstellung des Ergänzenden Angebotes stehen in den Schuljahren
-2016/17 und 2017/18 der Schulleitung maximal 2 Jahreslektionen pro Klasse
-zur Verfügung.
-3
-Für die Förderung von Schülerinnen und Schülern in den Fremdsprachen stehen jeder Sekundarschule in den Schuljahren 2016/17 und 2017/18 maximal je
-2 Jahreslektionen zur Verfügung.
+Stelle mit Integrativer Schulung in Regelklassen gefördert. 1)
+§ 54a *
 
-1) Fassung vom 10. Januar 2006 (GS 35.863), in Kraft seit 1. August 2006.
-2) GS 35.292
-3) GS 37.476
+…
+
+§ 54b * Übergangsbestimmung zur Änderung vom 23. Mai 2017
+1
+Im Schuljahr 2018/19 steht den Schulen pro Klasse gemäss § 11b Absatz 1 Buchstabe a ein Lektionendeputat von 41 Lektionen zur Verfügung.
+
+9 Schlussbestimmungen
+§ 55
+Aufhebung bisherigen Rechts
+1
+Mit dieser Verordnung werden aufgehoben:
+a.
+Regierungsratsverordnung vom 16. April 1963 2) über die Aufsicht und das
+Besuchsrecht der Rektoren der Gymnasien in den Sekundarschulen;
+b.
+Regierungsratsverordnung vom 4. Dezember 1984 3) über den Hauswirtschaftsunterricht und die hauswirtschaftlichen Fortbildungskurse;
+c.
+Verordnung vom 28. August 20014) über das Werkjahr.
+
+1)
+2)
+3)
+4)
+
+Fassung vom 10. Januar 2006 (GS 35.863), in Kraft seit 1. August 2006.
+GS 22.426, SGS 647.22
+GS 28.773, SGS 642.13
+GS 34.250, SGS 642.53
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -1095,31 +1115,10 @@ GS 34.0968
 
 642.11
 
-Für den ICT Grundkurs steht in den Schuljahren 2016/17, 2017/18 und
-2018/19 pro 1. Sekundarschulklasse zusätzlich maximal 1 Jahreslektion zur
-Verfügung.
-4
-
-9 Schlussbestimmungen
-§ 55
-Aufhebung bisherigen Rechts
-1
-Mit dieser Verordnung werden aufgehoben:
-a.
-Regierungsratsverordnung vom 16. April 1963 1) über die Aufsicht und das
-Besuchsrecht der Rektoren der Gymnasien in den Sekundarschulen;
-b.
-Regierungsratsverordnung vom 4. Dezember 1984 2) über den Hauswirtschaftsunterricht und die hauswirtschaftlichen Fortbildungskurse;
-c.
-Verordnung vom 28. August 20013) über das Werkjahr.
 § 56
 Inkrafttreten
 1
 Diese Verordnung tritt am 1. August 2003 in Kraft.
-
-1) GS 22.426, SGS 647.22
-2) GS 28.773, SGS 642.13
-3) GS 34.250, SGS 642.53
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -1767,6 +1766,86 @@ eingefügt
 
 GS 2017.019
 
+23.05.2017
+
+01.08.2018
+
+§ 11a
+
+aufgehoben
+
+GS 2017.029
+
+23.05.2017
+
+01.08.2018
+
+§ 11b
+
+eingefügt
+
+GS 2017.029
+
+23.05.2017
+
+01.08.2018
+
+§ 54a
+
+aufgehoben
+
+GS 2017.029
+
+23.05.2017
+
+01.08.2018
+
+§ 54b
+
+eingefügt
+
+GS 2017.029
+
+08.05.2018
+
+01.08.2018
+
+§ 45 Abs. 1, lit. r.
+
+geändert
+
+GS 2018.032
+
+08.05.2018
+
+01.08.2018
+
+§ 45 Abs. 1, lit. s.
+
+eingefügt
+
+GS 2018.032
+
+16.10.2018
+
+01.08.2018
+
+§ 39a Abs. 1
+
+geändert
+
+GS 2018.065
+
+16.10.2018
+
+01.08.2018
+
+§ 39a Abs. 2
+
+aufgehoben
+
+GS 2018.065
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 34.0968
@@ -1966,6 +2045,16 @@ Titel geändert
 
 GS 2014.017
 
+§ 11a
+
+23.05.2017
+
+01.08.2018
+
+aufgehoben
+
+GS 2017.029
+
 § 11a Abs. 1
 
 18.02.2014
@@ -2055,6 +2144,16 @@ GS 2014.017
 aufgehoben
 
 GS 2014.017
+
+§ 11b
+
+23.05.2017
+
+01.08.2018
+
+eingefügt
+
+GS 2017.029
 
 § 12a
 
@@ -2146,6 +2245,23 @@ aufgehoben
 
 GS 35.863
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0968
+
+642.11
+
+25
+Element
+
+Beschluss
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
 § 16
 
 10.01.2006
@@ -2165,23 +2281,6 @@ GS 35.863
 geändert
 
 GS 35.863
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.0968
-
-642.11
-
-25
-Element
-
-Beschluss
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
 
 § 18 Abs. 2
 
@@ -2253,6 +2352,26 @@ totalrevidiert
 
 GS 38.255
 
+§ 39a Abs. 1
+
+16.10.2018
+
+01.08.2018
+
+geändert
+
+GS 2018.065
+
+§ 39a Abs. 2
+
+16.10.2018
+
+01.08.2018
+
+aufgehoben
+
+GS 2018.065
+
 § 44 Abs. 3
 
 23.08.2016
@@ -2262,6 +2381,26 @@ GS 38.255
 aufgehoben
 
 GS 2016.036
+
+§ 45 Abs. 1, lit. r.
+
+08.05.2018
+
+01.08.2018
+
+geändert
+
+GS 2018.032
+
+§ 45 Abs. 1, lit. s.
+
+08.05.2018
+
+01.08.2018
+
+eingefügt
+
+GS 2018.032
 
 § 45a
 
@@ -2412,6 +2551,26 @@ GS 36.763
 eingefügt
 
 GS 2014.017
+
+§ 54a
+
+23.05.2017
+
+01.08.2018
+
+aufgehoben
+
+GS 2017.029
+
+§ 54b
+
+23.05.2017
+
+01.08.2018
+
+eingefügt
+
+GS 2017.029
 
 * Änderungstabellen am Schluss des Erlasses
 
