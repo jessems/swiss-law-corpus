@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "412.105"
 title: "Finanzverordnung zum Volksschulgesetz"
 lang: "de"
-version: "2012-08-01"
-source: "https://zh.odat.ch/cc/412.105-078.html"
+version: "2018-08-01"
+source: "https://zh.odat.ch/cc/412.105-101.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23511"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -44,7 +44,9 @@ Das Volksschulamt stellt den Gemeinden monatlich Rechnung für deren Anteil an d
 
 <sup>1</sup> Kostenanteile an die Löhne von Lehrpersonen, die nach kommunalem Recht angestellt sind, leistet der Kanton nur, soweit diese Lehrpersonen Stellen gemäss Stellenplan besetzen.
 
-<sup>2</sup> Anrechenbar sind die tatsächlichen Lohnkosten, jedoch höchstens bis zu demjenigen Lohn, der ausgerichtet würde, wenn die Lehrperson dem Lehrpersonalgesetz[^6] unterstehen würde.[^7] §§ 7–13.8
+<sup>2</sup> Anrechenbar sind die tatsächlichen Lohnkosten, jedoch höchstens bis zu demjenigen Lohn, der ausgerichtet würde, wenn die Lehrperson dem Lehrpersonalgesetz[^6] unterstehen würde.[^7]
+
+§§ 7–13.[^3]
 
 # D. Weitere Leistungen
 
@@ -55,11 +57,7 @@ Führt eine Gemeinde Jahreskurse gemäss § 8 VSG[^2], leistet der Kanton Kosten
 - a. den Personalaufwand für Lehrpersonen mit einem festen Pensum, soweit er den Grundlohn der Lehrpersonen auf der Sekundarstufe nicht übersteigt,
 - b. die zusätzlichen Ausgaben für Fachunterricht, soweit sie pro Jahresstunde <sup>1</sup>⁄<sub>28</sub> der Stufe I des Grundlohnes der Lehrpersonen auf der Sekundarstufe nicht übersteigen.
 
-###### § 14a[^8] Kostenanteil für das Fach Religion und Kultur
-
-<sup>1</sup> Der Kanton richtet den Kostenanteil für das Fach Religion und Kultur jeweils am Ende des Kalenderjahres aus.
-
-<sup>2</sup> Bei der Berechnung des Kostenanteils werden die Klassenzahl des laufenden Schuljahres zu <sup>3</sup>⁄<sub>8</sub> und die Klassenzahl des vorangehenden Schuljahres zu <sup>5</sup>⁄<sub>8</sub> berücksichtigt. Stichtag für die Bestimmung der Klassenzahlen ist der 15. September.
+###### § 14a[^8]
 
 ###### § 15 Zusätzliche Angebote
 
@@ -140,5 +138,6 @@ Diese Verordnung tritt am 1. Januar 2008 in Kraft.
 [^5]: Fassung gemäss RRB vom 16. Februar 2011 (OS 66, 358; ABl 2011, 731). In Kraft seit 1. August 2011.
 [^6]: LS 412.31.
 [^7]: Fassung gemäss RRB vom 5. Oktober 2011 (OS 66, 896; ABl 2011, 2886). In Kraft seit 1. Januar 2012.
-[^8]: Eingefügt durch RRB vom 13. August 2008 (OS 63, 478; ABl 2008, 1417). In Kraft seit 16. August 2008.
+[^8]: Aufgehoben durch RRB vom 22. November 2017 (OS 73, 70; ABl 2017-12-01). In Kraft seit 1. August 2018.
 [^9]: LS 412.101.
+[^10]: Eingefügt durch RRB vom 13. August 2008 (OS 63, 478; ABl 2008, 1417). In Kraft seit 16. August 2008.
