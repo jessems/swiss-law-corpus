@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "420.111"
 title: "Energieverordnung"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/84884/de"
+version: "2018-08-01"
+source: "https://www.lexfind.ch/tolv/84890/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17204"
 format: "pdf"
 ---
@@ -17,7 +17,7 @@ Energieverordnung
 (Vom 16. Februar 2010)
 
 Der Regierungsrat des Kantons Schwyz,
-gestützt auf § 2 des kantonalen Energiegesetzes vom 16. September 2009, 2
+gestützt auf § 2 des kantonalen Energiegesetzes vom 16. September 2009,2
 
 beschliesst:
 
@@ -64,7 +64,7 @@ Fr. 250 000.-- verursachen, sind vom Nachweis der energetischen Anforderungen be
 (Stand April 2009) angepasst.
 1
 
-SRSZ 1.2.2018
+SRSZ 1.2.2019
 
 1
 
@@ -184,7 +184,7 @@ Aufzucht, Produktion oder Vermarktung von Pflanzen vorgegebene Wachstumsbedingun
 
 1
 
-SRSZ 1.2.2018
+SRSZ 1.2.2019
 
 3
 
@@ -300,7 +300,8 @@ Abwärmenutzung
 
 Im Gebäude anfallende Abwärme, insbesondere jene aus Kälteerzeugung sowie
 aus gewerblichen und industriellen Prozessen, ist zu nutzen, soweit dies technisch, betrieblich und wirtschaftlich tragbar ist.
-SRSZ 1.2.2018
+
+SRSZ 1.2.2019
 
 5
 
@@ -435,7 +436,7 @@ Es werden nur solange Förderbeiträge bezahlt, wie Mittel aus der Teilzweckbind
 1
 2
 
-SRSZ 1.2.2018
+SRSZ 1.2.2019
 
 7
 
@@ -470,20 +471,14 @@ Beitragsberechtigung
 a) Gebäudehülle und erneuerbare Energien
 
 Beitragsberechtigt sind Sanierungen mit Einzelmassnahmen (HFM 2015,
-M-01 bis M-08) sowie umfassende Gesamtsanierungen ohne Etappierung
+M01 bis M-08) sowie umfassende Gesamtsanierungen ohne Etappierung
 (HFM 2015, M-12) gemäss Anhang 11.
-2
-Für Sanierungen mit Einzelmassnahmen (HFM 2015, M-02 bis M-08) stehen
-höchstens 15% der jährlichen Mittel zur Verfügung.
-1
-
 § 33 6
 
 b) Energieberatung
 
 Der Kanton fördert die energetische Gebäudeanalyse (Vor-Ort-Energieberatung)
 mit einem Pauschalbeitrag gemäss Anhang 12.
-
 § 34 7
 
 Beitragsbedingungen
@@ -498,10 +493,6 @@ Vermieter sind zur Weitergabe der durch die Förderbeiträge erzielten Reduktion
 der Liegenschaftskosten infolge Ermässigung der Investitionskosten an die Mieterschaft verpflichtet.
 1
 
-8
-
-420.111
-
 VI. Schlussbestimmungen
 § 35
 
@@ -510,10 +501,16 @@ Private Kontrolle
 Für den Beizug von Privaten zur Kontrolle der baulichen Anforderungen an eine
 sparsame und rationelle Energienutzung gilt die Interkantonale Vereinbarung
 vom 16. Februar 2010 über den Vollzug der privaten Kontrolle im Energiebereich.
-2
+
+1
+
+8
+
+420.111
 Das Baudepartement bestellt die Vertretung des Kantons in der Steuerungskommission und nimmt alle innerkantonalen Aufgaben im Zusammenhang mit
 dieser Vereinbarung wahr.
-1
+
+2
 
 § 36
 
@@ -525,7 +522,7 @@ Der Nachweis über den Wärmeschutz von Gebäuden (§ 7) kann bei Baueingaben, d
 Aufhebung bisherigen Rechts
 
 Die Vollzugsverordnung zur Verordnung über das Energiesparen bei Bauten und
-Anlagen vom 1. April 2003 8 wird aufgehoben.
+Anlagen vom 1. April 20038 wird aufgehoben.
 § 38
 
 Inkrafttreten
@@ -533,7 +530,7 @@ Inkrafttreten
 Diese Verordnung wird mit den Anhängen im Amtsblatt veröffentlicht und in
 die Gesetzsammlung aufgenommen.
 2
-Sie tritt am 1. April 2010 in Kraft. 9
+Sie tritt am 1. April 2010 in Kraft.9
 1
 
 Anhang 1
@@ -545,8 +542,10 @@ SIA-Norm 380/1
 SIA-Norm 382/1
 SIA-Norm 384/1
 SIA-Norm 384.201
+SIA-Merkblatt 2024
+SIA-Merkblatt 2028
 
-SRSZ 1.2.2018
+SRSZ 1.2.2019
 
 Wärme- und Feuchteschutz im
 Hochbau
@@ -555,28 +554,22 @@ Lüftungs- und Klimaanlagen – Allgemeine Grundlagen und Anforderungen
 Heizungsanlagen in Gebäuden –
 Grundlagen und Anforderungen
 Heizungsanlagen in Gebäuden –
+Verfahren zur Berechnung der NormHeizlast
+Standard-Nutzungsbedingungen für
+Energie- und Gebäudetechnik
+Klimadaten für Bauphysik, Energieund Gebäudetechnik
 
 Ausgabe 1999
 Ausgabe 2009
 Ausgabe 2007
 Ausgabe 2009
 Ausgabe 2003
+Ausgabe 2007
+Ausgabe 2009
 
 9
 
 420.111
-
-SIA-Merkblatt 2024
-SIA-Merkblatt 2028
-
-Verfahren zur Berechnung der NormHeizlast
-Standard-Nutzungsbedingungen für
-Energie- und Gebäudetechnik
-Klimadaten für Bauphysik, Energieund Gebäudetechnik
-
-Ausgabe 2007
-Ausgabe 2009
-
 Anhang 2
 
 U-Wert-Grenzwerte bei Neubauten gemäss § 7 Abs. 3
@@ -672,6 +665,15 @@ durch Wände, Böden oder Decken
 
 0,20
 
+Typ 3: Unterbrechung der Wärmedämmschicht an
+horizontalen oder vertikalen Gebäudekanten
+
+0,20
+
+Typ 5: Fensteranschlag
+
+0,10
+
 opake Bauteile
 Dach, Decke,
 Wand, Boden
@@ -685,18 +687,6 @@ Tore (Türen grösser als
 6 m2)
 Storenkasten
 
-10
-
-420.111
-Typ 3: Unterbrechung der Wärmedämmschicht an
-horizontalen oder vertikalen Gebäudekanten
-
-0,20
-
-Typ 5: Fensteranschlag
-
-0,10
-
 Punktbezogener Wärmedurchgangskoeffizient χ
 
 Grenzwerte
@@ -706,6 +696,9 @@ Punktuelle Durchdringung der Wärmedämmung
 
 0,30
 
+10
+
+420.111
 Anhang 3
 
 U-Wert-Grenzwerte bei Umbauten und Umnutzungen gemäss § 7 Abs. 3
@@ -760,33 +753,23 @@ Anhang 4
 Grenzwerte für den Heizwärmebedarf von Neubauten, Umbauten und Umnutzungen gemäss § 7 Abs. 4
 Grenzwerte für
 Neubauten
-Gebäudekategorie
-I
-II
-
-Wohnen MFH
-Wohnen EFH
-
-SRSZ 1.2.2018
-
-Qh,li0
-MJ/m2
-55
-65
-
-∆Qh,li
-MJ/m2
-65
-65
 
 Grenzwerte für Umbauten und
 Umnutzungen
+
+Qh,li0
 Qh,li_Umbauten/Umnutzungen
+∆Qh,li
+MJ/m2 MJ/m2
 MJ/m2
-
-11
-
-420.111
+I
+Wohnen MFH
+55
+65
+II
+Wohnen EFH
+65
+65
 III
 Verwaltung
 65
@@ -828,6 +811,13 @@ Hallenbäder
 70
 90
 Grenzwerte für den Heizwärmebedarf pro Jahr (bei 8,5°C Jahresmitteltemperatur)
+Gebäudekategorie
+
+SRSZ 1.2.2019
+
+11
+
+420.111
 Der Systemnachweis für Umbauten oder Umnutzungen hat alle Räume zu
 umfassen, die Bauteile aufweisen, die vom Umbau oder von der Umnutzung betroffen werden. Die vom Umbau oder der Umnutzung nicht betroffenen Räume
 können ebenfalls in den Systemnachweis einbezogen werden. Der Heizwärmebedarf darf dabei den in früher erteilten Baubewilligungen, direkt oder
@@ -852,12 +842,7 @@ Fenster ≤ 1,0 W/m2K.
 - U-Wert opake Bauteile gegen aussen ≤ 0,15 W/m2K und U-Wert
 Fenster ≤ 1,0 W/m2K;
 - Komfortlüftung mit Zuluft, Abluft und Wärmerückgewinnung.
-12
-
-420.111
-3)
-
-Verbesserte Wärmedämmung der Gebäudehülle, Solaranlage:
+3) Verbesserte Wärmedämmung der Gebäudehülle, Solaranlage:
 - U-Wert opake Bauteile gegen aussen ≤ 0,15 W/m2K und U-Wert
 Fenster ≤ 1,0 W/m2K;
 - Sonnenkollektoren für Wassererwärmung mindestens 2% der EBF;
@@ -868,7 +853,13 @@ selektiv beschichteten Absorbern.
 - Sonnenkollektoren für Wassererwärmung mindestens 2% der EBF;
 als Mass der Sonnenkollektorfläche gilt die Fläche von verglasten,
 selektiv beschichteten Absorbern.
-5) Automatische Holzfeuerung:
+
+12
+
+420.111
+5)
+
+Automatische Holzfeuerung:
 - Automatische Holzfeuerung für Heizung und Wassererwärmung
 ganzjährig (z.B. Pelletheizung).
 6) Wärmepumpe mit Erdsonde oder Wasser:
@@ -896,12 +887,11 @@ aus ARA oder Abwärme aus Industrie; für Heizung und Wassererwärmung ganzjähr
 von mindestens 30% für mindestens 70% des Wärmebedarfs für
 Heizung und Warmwasser.
 
-SRSZ 1.2.2018
+SRSZ 1.2.2019
 
 13
 
 420.111
-
 Anhang 7
 
 Dämmstärken bei Wassererwärmern sowie Warmwasser- und Wärmespeicher
@@ -981,13 +971,15 @@ Durchmesser
 3/4’’
 1’’
 5/4’’ 1,5’’ 2’’
-Für starre Rohre [W/mK]
-
-14
 
 65
 80
 2,5’’ 3’’
+
+Für starre Rohre [W/mK]
+0,14 0,17 0,18 0,21 0,22 0,25 0,27
+
+14
 
 100
 4’’
@@ -1004,11 +996,9 @@ Für starre Rohre [W/mK]
 200
 8’’
 
-420.111
-0,14 0,17 0,18 0,21 0,22 0,25 0,27
-
 0,28 0,31 0,34 0,36 0,37
 
+420.111
 Für flexible Rohre sowie Doppelrohre [W/mK]
 0,16 0,18 0,18 0,24 0,27 0,27 0,28 0,31 0,34 0,36 0,38 0,40
 Anhang 10
@@ -1047,21 +1037,17 @@ Anhang 12 11
 
 Förderbeitrag Energieberatung gemäss § 33
 Beitrag an die Energieberatung mit Bericht und Begehung vor Ort
-SRSZ 1.2.2018
-
-15
-
-420.111
-
 für Gebäudekategorie EFH
 für alle anderen Gebäudekategorien
+SRSZ 1.2.2019
 
+Fr. 800.-Fr. 1100.-15
+
+420.111
 1
 
-Fr. 800.-Fr. 1100.--
-
 GS 22-94 mit Änderung vom 7. Dezember 2010 (GS 22-128), vom 20. Dezember 2016 (GS
-24-94) und vom 12. Dezember 2017 (GS 25-14).
+24-94), vom 12. Dezember 2017 (GS 25-14) und vom 3. Juli 2018 (GS 25-27).
 2
 SRSZ 420.100.
 3
@@ -1070,7 +1056,8 @@ Abs. 2, 3 und 4 in der Fassung vom und Abs. 5 aufgehoben am 20. Dezember 2016.
 Überschrift, Abs. 2 in der Fassung vom und Abs. 3 neu eingefügt am 20. Dezember 2016,
 bisheriger Abs. 3 wird zu Abs. 4.
 5
-Überschrift, Abs. 1 und 2 in der Fassung vom 12. Dezember 2017.
+Überschrift und Abs. 1 in der Fassung vom 12. Dezember 2017; Abs. 2 aufgehoben am 3. Juli
+2018.
 6
 Fassung vom 20. Dezember 2016.
 7
@@ -1079,8 +1066,9 @@ Abs. 1 und 3 in der Fassung vom 20. Dezember 2016; Abs. 2 in der Fassung vom 12.
 SRSZ 420.111.
 9
 Abl 2010 443; Änderungen vom 7. Dezember 2010 am 1. Januar 2011 (Abl 2010 2720), vom
-20. Dezember 2016 am 1. Januar 2017 (Abl 2016 3011) und vom 12. Dezember 2017 am 1.
-Januar 2018 (Abl 2017 2852) in Kraft getreten.
+20. Dezember 2016 am 1. Januar 2017 (Abl 2016 3011), vom 12. Dezember 2017 am 1.
+Januar 2018 (Abl 2017 2852) und vom 3. Juli 2018 am 1. August 2018 (Abl 2018 1619) in
+Kraft getreten.
 10
 Fassung vom 12. Dezember 2017.
 11
