@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "432.271.1"
 title: "Verordnung über die besonderen Massnahmen in der Volksschule"
 lang: "fr"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/115541/fr"
+version: "2018-08-01"
+source: "https://www.lexfind.ch/tolv/115543/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21151"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Ordonnance
 régissant les mesures pédagogiques particulières à l’école obligatoire *
 (OMPP)
-du 19.09.2007 (état au 01.08.2013)
+du 19.09.2007 (état au 01.08.2018)
 
 Le Conseil-exécutif du canton de Berne,
 vu l’article 17, alinéa 3 de la loi du 19 mars 1992 sur l’école obligatoire (LEO) 1),
@@ -32,16 +32,18 @@ La présente ordonnance régit les mesures pédagogiques particulières visant
 et de l’école obligatoire, les procédures d’admission et le financement.
 2
 
-La scolarisation et les offres en école spécialisée ainsi que l’éducation
-précoce spécialisée ne font pas l’objet de la présente ordonnance.
+La scolarisation et les offres en école spécialisée ainsi que l’éducation précoce spécialisée ne font pas l’objet de la présente ordonnance.
 Art. 2
 Mesures pédagogiques particulières
 1
-On entend par mesures pédagogiques particulières les mesures
-compensatoires et les mesures destinées à favoriser le développement
-d’aptitudes, ainsi que l’enseignement spécialisé et les classes spéciales.
-2
+Par mesures pédagogiques particulières il est entendu *
+a*
 
+les mesures compensatoires et les mesures destinées à favoriser le développement d’aptitudes,
+b * l’enseignement spécialisé,
+c * les classes spéciales et
+d * le co-enseignement.
+2
 Elles tiennent compte de la situation scolaire, personnelle et familiale ainsi
 que des possibilités et des spécificités individuelles de l’élève.
 3
@@ -51,14 +53,9 @@ des genres, sont définies dans le temps, sont coordonnées et s’appuient sur
 différentes formes d’enseignement et d’apprentissage.
 4
 
-Elles font partie de l’offre scolaire de base d’une commune.
-
-Art. 3
-Intégration
-1
-En règle générale, les élèves qui nécessitent des mesures pédagogiques
-particulières fréquentent les classes régulières.
 1)
+
+Elles font partie de l’offre scolaire de base d’une commune.
 
 RSB 432.210
 * Tableaux des modifications à la fin du document
@@ -68,6 +65,10 @@ RSB 432.210
 
 2
 
+Art. 3
+Intégration
+1
+En règle générale, les élèves qui nécessitent des mesures pédagogiques particulières fréquentent les classes régulières.
 2
 
 Les élèves qui ne sont pas scolarisés dans une classe régulière fréquentent
@@ -86,46 +87,38 @@ Les communes fixent le modèle et le concept dans un acte législatif.
 développement d’aptitudes
 Art. 5
 1
-Les mesures compensatoires et les mesures destinées à favoriser le
-développement d’aptitudes encouragent la scolarisation individualisée et
-différenciée.
+Les mesures compensatoires et les mesures destinées à favoriser le développement d’aptitudes encouragent la scolarisation individualisée et différenciée.
 2
 
 On entend par mesures compensatoires et mesures destinées à favoriser le
 développement d’aptitudes
 a
 
-le recours, ordonné ou convenu, à des objectifs d’apprentissage
-individuels élevés ou revus à la baisse,
-b * les mesures visant à favoriser l’intégration totale ou partielle à l’école
-obligatoire de l’élève souffrant d’un handicap mental (scolarisation
-spécialisée intégrée au sens des articles 15 ss de l’ordonnance du 8 mai
-2013 sur les mesures de pédagogie spécialisée [ordonnance sur la
-pédagogie spécialisée, OPSpéc]1)),
+le recours, ordonné ou convenu, à des objectifs d’apprentissage individuels élevés ou revus à la baisse,
+b * les mesures visant à favoriser l’intégration totale ou partielle à l’école obligatoire de l’élève souffrant d’un handicap mental (scolarisation spécialisée
+intégrée au sens des articles 15 ss de l’ordonnance du 8 mai 2013 sur les
+mesures de pédagogie spécialisée [ordonnance sur la pédagogie spécialisée, OPSpéc]1)),
 c
-les mesures destinées aux élèves ayant des problèmes d’intégration
-linguistique ou culturelle (intégration des élèves allophones),
+les mesures destinées aux élèves ayant des problèmes d’intégration linguistique ou culturelle (intégration des élèves allophones),
 d
 les programmes d’introduction dans les classes régulières de la scolarité
 obligatoire sur deux ans destinés aux élèves dont le développement est
 retardé (programme d’introduction sur deux ans),
 e
-les mesures de soutien destinées aux élèves ayant des dons
-extraordinaires (soutien aux élèves surdoués),
+les mesures de soutien destinées aux élèves ayant des dons extraordinaires (soutien aux élèves surdoués),
 f
 la rythmique en tant que prestation de groupe facultative.
 3
 La Direction de l’instruction publique règle les détails par voie d’ordonnance.
-4
-
 1)
 
-…*
 RSB 432.281
 
 3
+4
 
 432.271.1
+…*
 
 2.2 Enseignement spécialisé
 Art. 6
@@ -161,8 +154,7 @@ b
 la mise en place de séquences d’enseignement permettant d’observer et
 d’évaluer l’élève en vue de déterminer les formes de soutien ultérieures.
 5
-L’intervention de courte durée est unique et se déroule pendant douze
-semaines au maximum.
+L’intervention de courte durée est unique et se déroule pendant douze semaines au maximum.
 Art. 7
 Mise en œuvre
 1
@@ -210,8 +202,7 @@ Les élèves dont le développement est retardé peuvent être scolarisés dans
 des classes d’introduction.
 2
 
-L’élève ne peut être scolarisé dans une classe d’introduction que si cela
-n’entrave pas son intégration sociale sur le lieu de résidence.
+L’élève ne peut être scolarisé dans une classe d’introduction que si cela n’entrave pas son intégration sociale sur le lieu de résidence.
 3
 
 Dans les classes d’introduction, le programme scolaire de la première année
@@ -219,6 +210,39 @@ est réparti sur deux ans.
 4
 
 …*
+
+2.4 Co-enseignement *
+Art. 10a * Définition et conditions
+1
+Le co-enseignement est une mesure axée sur la classe par laquelle deux
+membres du corps enseignant préparent, dispensent et évaluent conjointement
+l’enseignement.
+2
+
+Il peut être mis sur pied dans des classes particulièrement hétérogènes qui
+comprennent un nombre élevé d’élèves présentant un profil d’apprentissage
+particulier, pour autant que les besoins de soutien et de prise en charge individuels des élèves puissent être satisfaits.
+Art. 10b * But
+1
+Le co-enseignement élargit les possibilités d’enseignement différencié au sein
+de la classe.
+2
+
+Il prend en compte le profil d’apprentissage particulier des élèves et contribue
+ainsi à prévenir l’apparition de troubles ou difficultés d’apprentissage.
+
+5
+
+432.271.1
+
+Art. 10c * Réalisation
+1
+En règle générale, le co-enseignement est dispensé par un membre du corps
+enseignant régulier, en collaboration avec un enseignant ou une enseignante
+formée à l'enseignement spécialisé.
+2
+
+Dans des cas justifiés, il peut être dispensé par deux membres du corps enseignant régulier si les compétences requises en matière d'enseignement spécialisé peuvent être apportées d’une autre manière.
 
 3 Procédure d'admission
 Art. 11
@@ -232,30 +256,20 @@ les objectifs d’apprentissage individuels dans deux disciplines au plus sur
 proposition du maître ou de la maîtresse de classe,
 b
 les objectifs d’apprentissage individuels dans plus de deux disciplines sur
-la base du rapport et d’une proposition du service psychologique pour
-enfants et adolescents ou du service de pédopsychiatrie.
+la base du rapport et d’une proposition du service psychologique pour enfants et adolescents ou du service de pédopsychiatrie.
 2
 Elle statue, sur proposition des membres du corps enseignant, sur *
 a*
-b*
-c*
 
 les mesures favorisant l’intégration des élèves allophones (art. 5, al. 2, lit.
 c),
-la participation aux cours de rythmique (art. 5, al. 2, lit. f),
-l’admission à l’enseignement spécialisé des élèves qui présentent des
+b * la participation aux cours de rythmique (art. 5, al. 2, lit. f),
+c * l’admission à l’enseignement spécialisé des élèves qui présentent des
 troubles légers de l’apprentissage ou du développement pour une durée
 de quatre semestres au maximum (art. 6, al. 3).
-
-5
-
-432.271.1
-
 3
-
-Elle statue, sur proposition du service psychologique pour enfants et
-adolescents ou du service de pédopsychiatrie et sur la base du rapport d’un
-service d’examen compétent, sur
+Elle statue, sur proposition du service psychologique pour enfants et adolescents ou du service de pédopsychiatrie et sur la base du rapport d’un service
+d’examen compétent, sur
 a
 b
 c*
@@ -268,19 +282,21 @@ troubles graves ou complexes de l’apprentissage ou du développement
 d
 l’admission dans des classes spéciales et le retour en classe régulière.
 4
-Les interventions de courte durée (art. 6, al. 4 et 5) ont lieu sans procédure
-d’admission formelle. *
+Les interventions de courte durée (art. 6, al. 4 et 5) et le co-enseignement
+(art. 10a à 10c) ne font l’objet d’aucune procédure d'admission formelle. *
+
+432.271.1
+
+6
+
 5
 
-La Direction de l’instruction publique désigne les services d’examen
-compétents. *
+La Direction de l’instruction publique désigne les services d’examen compétents. *
 6
 
 L’inspection scolaire statue sur la scolarisation spécialisée intégrée visée aux
 articles 15 ss OPSpéc (art. 5, al. 2, lit. b) lorsque
 a
-b
-c
 
 le service psychologique pour enfants et adolescents du canton de Berne,
 le service de pédopsychiatrie ou un autre service approprié a présenté un
@@ -288,48 +304,49 @@ rapport et une proposition en ce sens,
 la direction de l’école a donné son accord et,
 le soutien pédagogique spécialisé est assuré.
 
+b
+c
+
 Art. 12
 Refus de la représentation légale
 1
 En l’absence de l’accord de la représentation légale pour faire évaluer l’élève
-par le service psychologique pour enfants et adolescents, le service de
-pédopsychiatrie, ou un service d’examen compétent, la direction d’école peut
-ordonner des mesures pédagogiques particulières. *
+par le service psychologique pour enfants et adolescents, le service de pédopsychiatrie, ou un service d’examen compétent, la direction d’école peut ordonner des mesures pédagogiques particulières. *
 
 4 Financement
 Art. 13
 Gratuité
 1
 Les mesures pédagogiques particulières sont gratuites pour les élèves.
-
-432.271.1
-
-6
-
 Art. 14
 Pool de leçons
 1
-L’Office de l’enseignement préscolaire et obligatoire, du conseil et de
-l’orientation assigne aux communes responsables de la scolarité obligatoire
-(art. 5, al. 3 LEO1)) un pool de leçons pour financer
+L’Office de l’enseignement préscolaire et obligatoire, du conseil et de l’orientation assigne aux communes responsables de la scolarité obligatoire (art. 5, al.
+3 LEO1)) un pool de leçons pour financer
 a
-b
+b*
 
 le soutien aux élèves surdoués (art. 5, al. 2, lit. e),
-les autres mesures pédagogiques particulières (art. 5, al. 2, lit. a, c à f, art.
-6 et art. 8).
+les autres mesures pédagogiques particulières (art. 5, al. 2, lit. a et c à f,
+art. 6, art. 8 et art. 10a).
 2
-Le pool de leçons (valeur de référence) est calculé conformément aux
-formules A et D indiquées à l’annexe 2. *
+Le pool de leçons (valeur de référence) est calculé conformément aux formules A et D indiquées à l’annexe 2. *
 3
 
-Les tâches définies aux articles 5 à 10, à l’exception de l’article 5, alinéa 2,
-lettre b, sont accomplies au moyen du pool de leçons.
+Les tâches définies aux articles 5 à 10a, à l’exception de l’article 5, alinéa 2,
+lettre b, sont accomplies au moyen du pool de leçons. *
 4
 
-L’Office de l’enseignement préscolaire et obligatoire, du conseil et de
-l’orientation procède à intervalles réguliers au réexamen des ressources
-attribuées ainsi qu’aux ajustements nécessaires. *
+L’Office de l’enseignement préscolaire et obligatoire, du conseil et de l’orientation procède à intervalles réguliers au réexamen des ressources attribuées ainsi qu’aux ajustements nécessaires. *
+
+1)
+
+RSB 432.210
+
+7
+
+432.271.1
+
 Art. 15
 Pool de leçons attribué au soutien des élèves surdoués
 1
@@ -342,15 +359,12 @@ les ressources inscrites au budget,
 le nombre total d’enfants et d’élèves qui fréquentent une école enfantine
 publique ou un établissement public de la scolarité obligatoire.
 2
-Le pool de leçons est calculé conformément à la formule B indiquée à
-l’annexe 2.
+Le pool de leçons est calculé conformément à la formule B indiquée à l’annexe 2.
 Art. 16
 
-Pool de leçons attribué aux autres mesures pédagogiques
-particulières
+Pool de leçons attribué aux autres mesures pédagogiques particulières
 1
-Sont déterminants pour le calcul du pool de leçons attribué aux autres
-mesures pédagogiques particulières (art. 14, al. 1, lit. b)
+Sont déterminants pour le calcul du pool de leçons attribué aux autres mesures pédagogiques particulières (art. 14, al. 1, lit. b)
 a
 b
 
@@ -361,16 +375,7 @@ c * l’indice social scolaire reflétant la structure sociale,
 d
 l’effectif des classes.
 2
-L’indice social scolaire est calculé conformément au modèle à quatre
-indicateurs décrit dans l’annexe 3. *
-1)
-
-RSB 432.210
-
-7
-
-432.271.1
-
+L’indice social scolaire est calculé conformément au modèle à quatre indicateurs décrit dans l’annexe 3. *
 3
 
 L’effectif des classes est calculé conformément à la formule C1 indiquée dans
@@ -381,37 +386,35 @@ Le pool de leçons attribué aux autres mesures pédagogiques particulières est
 calculé conformément à la formule C indiquée dans l’annexe 2.
 5
 
-L’Office de l’enseignement préscolaire et obligatoire, du conseil et de
-l’orientation peut ajuster les ressources attribuées si celles-ci dépassent de
-plus de dix pour cent la valeur de référence ou si celles-ci sont inférieures de
-plus de cinq pour cent à la valeur de référence. *
+L’Office de l’enseignement préscolaire et obligatoire, du conseil et de l’orientation peut ajuster les ressources attribuées si celles-ci dépassent de plus de dix
+pour cent la valeur de référence ou si celles-ci sont inférieures de plus de cinq
+pour cent à la valeur de référence. *
 6
 
-Il peut dans des cas exceptionnels et fondés allouer des leçons
-supplémentaires. *
+Il peut dans des cas exceptionnels et fondés allouer des leçons supplémentaires. *
 Art. 17
 Utilisation des ressources attribuées
 1
 La Direction de l’instruction publique règle par voie d’ordonnance les détails
 relatifs à l’utilisation des leçons attribuées conformément aux articles 14 à 16.
+
+432.271.1
+
+8
+
 Art. 18
 
-Leçons attribuées à l’intégration des élèves présentant un
-handicap
+Leçons attribuées à l’intégration des élèves présentant un handicap
 1
 La répartition des leçons pour la scolarisation spécialisée intégrée visée aux
-articles 15 ss OPSpéc (art. 5, al. 2, lit. b) s’effectue dans les limites des
-ressources inscrites au budget. *
+articles 15 ss OPSpéc (art. 5, al. 2, lit. b) s’effectue dans les limites des ressources inscrites au budget. *
 2
 
-L’Office de l’enseignement préscolaire et obligatoire, du conseil et de
-l’orientation assume la gestion centralisée des leçons.
+L’Office de l’enseignement préscolaire et obligatoire, du conseil et de l’orientation assume la gestion centralisée des leçons.
 Art. 19
 Statistiques
 1
-L’Office de l’enseignement préscolaire et obligatoire, du conseil et de
-l’orientation recueille annuellement les données revêtant une importance pour
-le pilotage des mesures pédagogiques particulières.
+L’Office de l’enseignement préscolaire et obligatoire, du conseil et de l’orientation recueille annuellement les données revêtant une importance pour le pilotage des mesures pédagogiques particulières.
 
 5 Dispositions transitoires et finales
 Art. 20
@@ -422,46 +425,38 @@ communes
 Les communes mettent en œuvre les dispositions de la présente ordonnance
 et proposent les prestations définies aux articles 5, 6 et 8 jusqu’au 1 er août
 2011 au plus tard.
-
-432.271.1
-
-8
-
 Art. 21
 
-Leçons disponibles jusqu’au 31 juillet 2009 pour les autres
-mesures pédagogiques particulières
+Leçons disponibles jusqu’au 31 juillet 2009 pour les autres mesures pédagogiques particulières
 1
 Le nombre maximal de leçons qui est à disposition des communes jusqu’au
 31 juillet 2009 pour les autres mesures pédagogiques particulières (art. 14, al.
 1, lit. b) est calculé selon l’ancien droit. L’alinéa 2 est réservé.
 2
 
-L’Office de l’enseignement préscolaire et obligatoire, du conseil et de
-l’orientation peut, dès l’entrée en vigueur de la présente ordonnance, allouer
-aux communes qui mettent en place des formes de scolarisation à orientation
-intégrative lors de projets de développement scolaires ou pédagogiques une
-augmentation du pool de leçons attribué jusqu’à concurrence de la valeur de
-référence au sens de l’article 23, lettre a.
+L’Office de l’enseignement préscolaire et obligatoire, du conseil et de l’orientation peut, dès l’entrée en vigueur de la présente ordonnance, allouer aux communes qui mettent en place des formes de scolarisation à orientation intégrative lors de projets de développement scolaires ou pédagogiques une augmentation du pool de leçons attribué jusqu’à concurrence de la valeur de référence
+au sens de l’article 23, lettre a.
 Art. 22
 
 Réduction du nombre de leçons disponibles jusqu’ici pour les
 autres mesures pédagogiques particulières
 1
-Les communes dont le pool de leçons attribué aux autres mesures
-pédagogiques particulières (art. 14, al. 1, lit. b) dépasse la valeur de référence
-au sens de l’article 16 doivent réduire celui-ci à 122 pour cent au maximum de
-la valeur de référence au sens de l’article 16 jusqu’au 1er août 2009. *
+Les communes dont le pool de leçons attribué aux autres mesures pédagogiques particulières (art. 14, al. 1, lit. b) dépasse la valeur de référence au sens
+de l’article 16 doivent réduire celui-ci à 122 pour cent au maximum de la valeur
+de référence au sens de l’article 16 jusqu’au 1er août 2009. *
+
+9
+
+432.271.1
+
 Art. 23
 
 Augmentation du nombre de leçons disponibles jusqu’ici pour les
 autres mesures pédagogiques particulières
 1
-Les communes dont le pool de leçons attribué aux autres mesures
-pédagogiques particulières (art. 14, al. 1, lit. b) est inférieur à la valeur de
-référence au sens de l’article 16 peuvent augmenter celui-ci à 92 pour cent au
-maximum de la valeur de référence au sens de l’article 16 jusqu’au 1 er août
-2009. *
+Les communes dont le pool de leçons attribué aux autres mesures pédagogiques particulières (art. 14, al. 1, lit. b) est inférieur à la valeur de référence au
+sens de l’article 16 peuvent augmenter celui-ci à 92 pour cent au maximum de
+la valeur de référence au sens de l’article 16 jusqu’au 1er août 2009. *
 Art. 24
 Elèves des classes spéciales
 1
@@ -472,18 +467,12 @@ l’enseignement d’une classe spéciale au sens du décret du 21 septembre
 1971 régissant les classes spéciales et l'enseignement spécialisé dans
 des classes de la scolarité obligatoire,
 b
-l’enseignement spécialisé dans le domaine «Legasthenie» (partie
-germanophone du canton) au sens de l’ordonnance du 28 mars 1973
-régissant les classes spéciales et l’enseignement spécialisé dans les
-classes de la scolarité obligatoire.
+l’enseignement spécialisé dans le domaine «Legasthenie» (partie germanophone du canton) au sens de l’ordonnance du 28 mars 1973 régissant
+les classes spéciales et l’enseignement spécialisé dans les classes de la
+scolarité obligatoire.
 2
 La commission scolaire statue en temps utile sur la scolarisation de ces
 élèves à partir du 1er août 2009.
-
-9
-
-432.271.1
-
 Art. 25
 Modification d'un acte législatif
 1
@@ -492,9 +481,8 @@ modifiée comme suit:
 Art. 26
 Abrogation d’un acte législatif
 1
-L’ordonnance du 28 mars 1973 régissant les classes spéciales et
-l’enseignement spécialisé dans les classes de la scolarité obligatoire (RSB
-432.271.1) est abrogée.
+L’ordonnance du 28 mars 1973 régissant les classes spéciales et l’enseignement spécialisé dans les classes de la scolarité obligatoire (RSB 432.271.1)
+est abrogée.
 Art. 27
 Entrée en vigueur
 1
@@ -506,19 +494,21 @@ Art. T1-1 *
 Les élèves sont admis à l'enseignement spécialisé selon les dispositions de la
 présente modification la première fois le 1er octobre 2013.
 
-Berne, le 19 septembre 2007
-
 1)
 
 RSB 430.251.0
 
+432.271.1
+Berne, le 19 septembre 2007
+
+10
 Au nom du Conseil-exécutif,
 le président: Gasche
 le chancelier: Nuspliger
 
-432.271.1
+11
 
-10
+432.271.1
 
 Tableau des modifications par date de décision
 Décision
@@ -537,8 +527,7 @@ Décision
 18.01.2012
 10.01.2013
 
-Entrée en
-vigueur
+Entrée en vigueur
 01.01.2008
 01.08.2008
 01.08.2008
@@ -568,6 +557,18 @@ vigueur
 15.05.2013
 15.05.2013
 15.05.2013
+30.05.2018
+30.05.2018
+30.05.2018
+30.05.2018
+30.05.2018
+30.05.2018
+30.05.2018
+30.05.2018
+30.05.2018
+30.05.2018
+30.05.2018
+30.05.2018
 
 01.08.2013
 01.08.2013
@@ -583,6 +584,18 @@ vigueur
 01.08.2013
 01.08.2013
 01.08.2013
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
 
 Elément
 
@@ -603,8 +616,7 @@ Art. 16 al. 5
 Art. 16 al. 6
 Art. 22 al. 1
 Art. 23 al. 1
-Titre de l'acte
-législatif
+Titre de l'acte législatif
 Préambule
 Art. 5 al. 2, b
 Art. 11 al. 5
@@ -619,6 +631,18 @@ Art. 11 al. 3, c
 Art. 11 al. 4
 Titre T1
 Art. T1-1
+Art. 2 al. 1
+Art. 2 al. 1, a
+Art. 2 al. 1, b
+Art. 2 al. 1, c
+Art. 2 al. 1, d
+Titre 2.4
+Art. 10a
+Art. 10b
+Art. 10c
+Art. 11 al. 4
+Art. 14 al. 1, b
+Art. 14 al. 3
 
 première version
 modifié
@@ -664,6 +688,18 @@ modifié
 introduit
 introduit
 introduit
+modifié
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+modifié
+modifié
+modifié
 
 13-9
 13-42
@@ -679,10 +715,22 @@ introduit
 13-43
 13-43
 13-43
-
-11
+18-044
+18-044
+18-044
+18-044
+18-044
+18-044
+18-044
+18-044
+18-044
+18-044
+18-044
+18-044
 
 432.271.1
+
+12
 
 Tableau des modifications par disposition
 Elément
@@ -696,18 +744,25 @@ Référence ROB
 19.09.2007
 10.01.2013
 
-Entrée en
-vigueur
+Entrée en vigueur
 01.01.2008
 01.08.2013
 
 Texte législatif
-Titre de l'acte
-législatif
+Titre de l'acte législatif
 Préambule
+Art. 2 al. 1
+Art. 2 al. 1, a
+Art. 2 al. 1, b
+Art. 2 al. 1, c
+Art. 2 al. 1, d
 Art. 5 al. 2, b
 Art. 5 al. 4
 Art. 10 al. 4
+Titre 2.4
+Art. 10a
+Art. 10b
+Art. 10c
 Art. 11 al. 1
 Art. 11 al. 2
 Art. 11 al. 2, a
@@ -715,9 +770,12 @@ Art. 11 al. 2, b
 Art. 11 al. 2, c
 Art. 11 al. 3, c
 Art. 11 al. 4
+Art. 11 al. 4
 Art. 11 al. 5
 Art. 12 al. 1
+Art. 14 al. 1, b
 Art. 14 al. 2
+Art. 14 al. 3
 Art. 14 al. 4
 Art. 16 al. 1, c
 Art. 16 al. 2
@@ -738,9 +796,18 @@ modifié
 13-9
 
 10.01.2013
+30.05.2018
+30.05.2018
+30.05.2018
+30.05.2018
+30.05.2018
 08.05.2013
 15.05.2013
 15.05.2013
+30.05.2018
+30.05.2018
+30.05.2018
+30.05.2018
 28.05.2008
 15.05.2013
 15.05.2013
@@ -748,9 +815,12 @@ modifié
 15.05.2013
 15.05.2013
 15.05.2013
+30.05.2018
 08.05.2013
 28.05.2008
+30.05.2018
 18.01.2012
+30.05.2018
 18.01.2012
 26.10.2011
 26.10.2011
@@ -765,9 +835,18 @@ modifié
 26.10.2011
 
 01.08.2013
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
 01.08.2013
 01.08.2013
 01.08.2013
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
 01.08.2008
 01.08.2013
 01.08.2013
@@ -775,9 +854,12 @@ modifié
 01.08.2013
 01.08.2013
 01.08.2013
+01.08.2018
 01.08.2013
 01.08.2008
+01.08.2018
 01.04.2012
+01.08.2018
 01.04.2012
 01.08.2012
 01.08.2012
@@ -793,8 +875,17 @@ modifié
 
 modifié
 modifié
+introduit
+introduit
+introduit
+introduit
+modifié
 abrogé
 abrogé
+introduit
+introduit
+introduit
+introduit
 modifié
 modifié
 introduit
@@ -802,7 +893,10 @@ introduit
 introduit
 modifié
 introduit
+modifié
 introduit
+modifié
+modifié
 modifié
 modifié
 modifié
@@ -819,9 +913,18 @@ Contenu modifié
 Contenu modifié
 
 13-9
+18-044
+18-044
+18-044
+18-044
+18-044
 13-42
 13-43
 13-43
+18-044
+18-044
+18-044
+18-044
 08-63
 13-43
 13-43
@@ -829,9 +932,12 @@ Contenu modifié
 13-43
 13-43
 13-43
+18-044
 13-42
 08-63
+18-044
 12-19
+18-044
 12-19
 11-123 | 12-12
 11-123 | 12-12
@@ -844,6 +950,10 @@ Contenu modifié
 13-43
 11-123 | 12-12
 11-123 | 12-12
+
+13
+
+432.271.1
 
 1
 
