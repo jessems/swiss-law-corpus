@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "415.11"
 title: "Universitätsgesetz"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/122282/de"
+version: "2018-08-01"
+source: "https://www.lexfind.ch/tolv/122285/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22064"
 format: "pdf"
 ---
@@ -47,7 +47,7 @@ abschliessen.
 Lehrkräfte der Mittelschulen an. Sie arbeitet dabei mit den von der
 für das Bildungswesen zuständigen Direktion bezeichneten Stellen
 zusammen.
-1. 1. 17 - 95
+1. 7. 18 - 101
 
 1
 
@@ -61,8 +61,10 @@ Gesundheitsbereich
 § 6. 1 Die Universität schliesst mit dem Kanton und den vom
 Regierungsrat bezeichneten Trägerschaften Verträge ab über die Forschungs- und Lehrleistungen, welche im Gesundheitsbereich erbracht
 werden.
-2 Der Regierungsrat regelt in einer Verordnung Gegenstand und
-Verfahren der Vertragsschliessung.
+2 Der Regierungsrat regelt in einer Verordnung25
+1. Gegenstand und Verfahren der Vertragsschliessung,
+2. Zuständigkeiten und Aufgaben der Direktorin oder des Direktors
+Universitäre Medizin.
 3 Kommt zwischen den Vertragspartnern keine Einigung zu Stande,
 entscheidet der Regierungsrat.
 
@@ -98,10 +100,6 @@ b. Teilnehmenden an Weiterbildungsstudiengängen und -programmen,
 c. Auditorinnen und Auditoren,
 d. Studienanwärterinnen und Studienanwärtern,
 e. Habilitierenden und Doktorierenden.
-2 Daten gemäss Abs. 1 sind insbesondere Informationen über
-a. Eignung,
-b. Leistung,
-c. Verhalten.
 
 2
 
@@ -109,9 +107,14 @@ Universitätsgesetz (UniG)
 
 415.11
 
+2
+
+Daten gemäss Abs. 1 sind insbesondere Informationen über
+a. Eignung,
+b. Leistung,
+c. Verhalten.
 3 Sie werden auch bearbeitet, wenn eine Person nicht immatrikuliert ist.
 4 Der Universitätsrat regelt die Einzelheiten.
-
 § 7 b.23 1 Die Hochschulen bewahren Unterlagen aus Berufungs- Personendaten
 aus Berufungsverfahren nach deren Abschluss längstens 30 Jahre auf.
 verfahren
@@ -137,16 +140,17 @@ Oberassistenten, den wissenschaftlichen Mitarbeiterinnen und Mitarbeitern sowie 
 entlöhnt werden.
 2 Der Universitätsrat kann weitere Kategorien von Angehörigen
 des Mittelbaus bilden und bestehende aufheben.
-3 Der Mittelbau wirkt mit bei Forschung, Lehre und Dienstleistungen sowie bei administrativen Aufgaben.
-4 Den Angehörigen des Mittelbaus wird im Rahmen ihrer Anstellung angemessene Gelegenheit gegeben, sich durch eigene wissenschaftliche Tätigkeit zu qualifizieren.
 
-1. 1. 17 - 95
+1. 7. 18 - 101
 
 3
 
 415.11
 
 Universitätsgesetz (UniG)
+
+3 Der Mittelbau wirkt mit bei Forschung, Lehre und Dienstleistungen sowie bei administrativen Aufgaben.
+4 Den Angehörigen des Mittelbaus wird im Rahmen ihrer Anstellung angemessene Gelegenheit gegeben, sich durch eigene wissenschaftliche Tätigkeit zu qualifizieren.
 
 Administratives
 und technisches
@@ -185,22 +189,20 @@ Universitätspersonal.
 3 . . .13
 4 . . .13
 
-Erfindungen
-und urheberrechtlich
-geschützte
-Werke
-
-§ 12 a.11 1 Erfindungen, welche das Universitätspersonal in Ausübung seiner dienstlichen Tätigkeit macht, stehen im Eigentum der
-Universität. Vorbehalten bleiben die in Forschungsaufträgen getroffenen Vereinbarungen. Die Erfinderin oder der Erfinder ist angemessen am Gewinn zu beteiligen.
-2 Bei Computerprogrammen, die vom Universitätspersonal in Ausübung seiner dienstlichen Tätigkeit oder in Zusammenhang damit geschaffen werden, liegen die ausschliesslichen Verwendungsbefugnisse
-bei der Universität. Die Urheberin oder der Urheber ist angemessen
-am Gewinn zu beteiligen.
 4
 
 Universitätsgesetz (UniG)
 
 415.11
 
+§ 12 a.11 1 Erfindungen, welche das Universitätspersonal in Aus- Erfindungen
+übung seiner dienstlichen Tätigkeit macht, stehen im Eigentum der und urheberUniversität. Vorbehalten bleiben die in Forschungsaufträgen getrof- rechtlich
+geschützte
+fenen Vereinbarungen. Die Erfinderin oder der Erfinder ist angemes- Werke
+sen am Gewinn zu beteiligen.
+2 Bei Computerprogrammen, die vom Universitätspersonal in Ausübung seiner dienstlichen Tätigkeit oder in Zusammenhang damit geschaffen werden, liegen die ausschliesslichen Verwendungsbefugnisse
+bei der Universität. Die Urheberin oder der Urheber ist angemessen
+am Gewinn zu beteiligen.
 3 Erzielt das Universitätspersonal aus der Nutzung von urheberrechtlich geschützten Werken, die es in Ausübung seiner dienstlichen
 Tätigkeit geschaffen hat, einen erheblichen Gewinn, kann es verpflichtet werden, die Universität angemessen daran zu beteiligen.
 
@@ -223,13 +225,7 @@ Studienbetriebs erforderlich ist.
 3. die Koordination mit anderen Hochschulträgern gewährleistet ist.
 3 Die Zulassungsbeschränkungen sind für jedes Studienjahr neu
 anzuordnen.
-4 Bei Zulassungsbeschränkungen entscheidet die Eignung der Studienanwärterinnen und -anwärter. Die Eignungsabklärung erfolgt vor
-Aufnahme des Studiums durch Eignungsverfahren und nach Studienbeginn durch Vorprüfungen.
-5 Studienanwärterinnen und -anwärter können einer anderen Universität zur Immatrikulation zugewiesen werden.11
-6 Ausserkantonale Studierende sind unter Vorbehalt von § 42 unter
-den gleichen Bedingungen zuzulassen wie zürcherische Studierende.
-
-1. 1. 17 - 95
+1. 7. 18 - 101
 
 5
 
@@ -237,6 +233,11 @@ den gleichen Bedingungen zuzulassen wie zürcherische Studierende.
 
 Universitätsgesetz (UniG)
 
+4 Bei Zulassungsbeschränkungen entscheidet die Eignung der Studienanwärterinnen und -anwärter. Die Eignungsabklärung erfolgt vor
+Aufnahme des Studiums durch Eignungsverfahren und nach Studienbeginn durch Vorprüfungen.
+5 Studienanwärterinnen und -anwärter können einer anderen Universität zur Immatrikulation zugewiesen werden.11
+6 Ausserkantonale Studierende sind unter Vorbehalt von § 42 unter
+den gleichen Bedingungen zuzulassen wie zürcherische Studierende.
 7 Der Regierungsrat kann die Zahl der ausländischen Studierenden, die zum Zeitpunkt der Erlangung des Hochschulzulassungsausweises ihren gesetzlichen Wohnsitz im Ausland hatten, beschränken.19
 
 Studiendauer
@@ -269,30 +270,22 @@ durch den Universitätsrat.
 4 Zur Erfüllung ihrer Aufgaben kann die Körperschaft in den Statuten Mitgliederbeiträge festlegen. Diese betragen höchstens 2% der
 Semestergebühren. Die Universität erhebt die Mitgliederbeiträge.
 5 Anordnungen der Körperschaft können mit Rekurs bei der Rekurskommission der Zürcher Hochschulen angefochten werden.
-
-Rechtsstellung
-der
-Studierenden
-
-§ 18. Der Universitätsrat regelt die Rechte und Pflichten der
-Studierenden sowie der Auditorinnen und Auditoren.
-
-C. Gemeinsame Bestimmungen
-Mitbestimmung
-
-§ 19. 1 Die Privatdozentinnen und -dozenten, die Angehörigen
-des Mittelbaus sowie die Studierenden bilden die Stände.
 6
 
 Universitätsgesetz (UniG)
-2
-3
 
 415.11
 
-Die Stände haben ein Recht auf Mitbestimmung.
-Die Universitätsordnung regelt die Mitbestimmung.
+§ 18. Der Universitätsrat regelt die Rechte und Pflichten der Rechtsstellung
+der
+Studierenden sowie der Auditorinnen und Auditoren.
+Studierenden
 
+C. Gemeinsame Bestimmungen
+§ 19. 1 Die Privatdozentinnen und -dozenten, die Angehörigen Mitbestimmung
+des Mittelbaus sowie die Studierenden bilden die Stände.
+2 Die Stände haben ein Recht auf Mitbestimmung.
+3 Die Universitätsordnung regelt die Mitbestimmung.
 § 20. 1 Die Universität fördert die tatsächliche Gleichstellung von Gleichstellung
 Frauen und Männern.
 2 Die Universität strebt eine ausgewogene Vertretung beider
@@ -321,35 +314,26 @@ und Institute
 2 Die Fakultäten verleihen den Doktortitel und andere akademische Grade nach Massgabe der Prüfungs- und Promotionsordnungen.
 3 Die Fakultäten erlassen Studienordnungen und regeln die Weiterbildung.
 
-4. Teil: Kantonale Behörden
-§ 25.
-
-1. 1. 17 - 95
-
-1
-
-Der Kantonsrat übt die Oberaufsicht aus.
-
-Kantonsrat
+1. 7. 18 - 101
 
 7
 
 415.11
-2
-
-1.
-2.12
-3.
-Regierungsrat
 
 Universitätsgesetz (UniG)
 
-Ihm obliegen:
-Beschluss über das Globalbudget sowie Bewilligung der weiteren
+4. Teil: Kantonale Behörden
+Kantonsrat
+
+§ 25. 1 Der Kantonsrat übt die Oberaufsicht aus.
+2 Ihm obliegen:
+1. Beschluss über das Globalbudget sowie Bewilligung der weiteren
 Staatsleistungen,
-Genehmigung des Rechenschaftsberichts,
-Genehmigung der Vereinbarungen über Hochschulbeiträge und
+2.12 Genehmigung des Rechenschaftsberichts,
+3. Genehmigung der Vereinbarungen über Hochschulbeiträge und
 weiterer Konkordate.
+
+Regierungsrat
 
 § 26. 1 Dem Regierungsrat obliegt die allgemeine Aufsicht über
 die Universität.
@@ -378,8 +362,6 @@ Persönlichkeiten aus Wissenschaft, Kultur, Wirtschaft und Politik.
 2 Der Regierungsrat kann im Rahmen von Vereinbarungen den
 Universitätsrat durch Vertreterinnen oder Vertreter anderer Kantone
 erweitern.
-3 Der Regierungsrat wählt die Präsidentin oder den Präsidenten
-des Universitätsrates.
 10
 
 8
@@ -388,6 +370,8 @@ Universitätsgesetz (UniG)
 
 415.11
 
+3 Der Regierungsrat wählt die Präsidentin oder den Präsidenten
+des Universitätsrates.
 4 Die Amtsdauer der gewählten Mitglieder beträgt vier Jahre.
 Wiederwahl ist höchstens zweimal möglich.
 5 An den Sitzungen des Universitätsrates nehmen eine Vertreterin
@@ -407,7 +391,7 @@ Finanzreglements,
 4. Verabschiedung des Rechenschaftsberichts.
 3 Für die Antragstellung gilt das Organisationsrecht des Regierungsrates.
 4 Der Universitätsrat übt die unmittelbare Aufsicht über die Universität aus.
-5 Er ist in eigener Kompetenz zuständig für:20
+5 Er ist in eigener Kompetenz zuständig für:25
 1. Erlass der Universitätsordnung und weiterer Verordnungen im
 gesamtuniversitären Bereich,
 2. Genehmigung des Leitbilds der Universität,
@@ -416,14 +400,12 @@ gesamtuniversitären Bereich,
 5. Erlass der Prüfungs-, Promotions- und Habilitationsordnungen der
 Fakultäten,
 6. Genehmigung der Institutsordnungen,
-7. Wahl und Entlassung der Rektorin oder des Rektors sowie der
-Prorektorinnen und Prorektoren,
+7. Wahl und Entlassung der Rektorin oder des Rektors, der Prorektorinnen und Prorektoren sowie der Direktorin oder des Direktors
+Universitäre Medizin,
 8. Genehmigung der Anstellung der Verwaltungsdirektorin oder des
 Verwaltungsdirektors,
-9. Ernennung, Beförderung und Entlassung der Professorinnen und
-Professoren sowie der Leiterin oder des Leiters der Evaluationsstelle,
-10. Schaffung, Umwandlung und Aufhebung von Fakultäten, Instituten und weiteren Organisationseinheiten der Universität,
-1. 1. 17 - 95
+
+1. 7. 18 - 101
 
 9
 
@@ -431,6 +413,9 @@ Professoren sowie der Leiterin oder des Leiters der Evaluationsstelle,
 
 Universitätsgesetz (UniG)
 
+9. Ernennung, Beförderung und Entlassung der Professorinnen und
+Professoren sowie der Leiterin oder des Leiters der Evaluationsstelle,
+10. Schaffung, Umwandlung und Aufhebung von Fakultäten, Instituten und weiteren Organisationseinheiten der Universität,
 11. Genehmigung von Kompetenzzentren,
 12. Schaffung, Umwandlung und Aufhebung von Lehrstühlen,
 13. Wahl der Rekurskommission für die Universität,
@@ -441,20 +426,23 @@ Ziff. 10, 12 und 14 die Regelung gemäss § 6.
 B. Senat, Universitätsleitung, Erweiterte Universitätsleitung
 Senat
 
-Universitätsleitung
-
 § 30. 1 Der Senat setzt sich zusammen aus den Professorinnen
 und Professoren, den Delegierten der Stände sowie − mit beratender
 Stimme − den emeritierten Professorinnen und Professoren.
 2 Er stellt zuhanden des Universitätsrates Antrag auf Wahl und
-Entlassung der Rektorin oder des Rektors sowie der Prorektorinnen
-und Prorektoren.
+Entlassung der Rektorin oder des Rektors, der Prorektorinnen und
+Prorektoren sowie der Direktorin oder des Direktors Universitäre
+Medizin.25
 3 Er kann zu Fragen von gesamtuniversitärer Bedeutung Stellung
 nehmen.
+
+Universitätsleitung
+
 § 31. 1 Die Universitätsleitung setzt sich zusammen aus:
-der Rektorin oder dem Rektor,
-den Prorektorinnen und Prorektoren,
-der Verwaltungsdirektorin oder dem Verwaltungsdirektor.
+1. der Rektorin oder dem Rektor,
+2.25 den Prorektorinnen und Prorektoren sowie der Direktorin oder
+dem Direktor Universitäre Medizin,
+3. der Verwaltungsdirektorin oder dem Verwaltungsdirektor.
 2 Die Universitätsleitung ist das operative Leitungsorgan der Universität für den gesamtuniversitären Bereich.
 3 Sie hat insbesondere die folgenden Aufgaben:
 1. Koordination von Forschung, Lehre und Dienstleistungen,
@@ -462,13 +450,6 @@ der Verwaltungsdirektorin oder dem Verwaltungsdirektor.
 3. Führung des Finanzhaushalts,
 4. Erlass der Institutsordnungen unter Vorbehalt der Genehmigung
 durch den Universitätsrat,
-5. Führung der Berufungsverhandlungen und Antragstellung auf
-Ernennung und Beförderung von Professorinnen und Professoren zuhanden des Universitätsrates,
-6.12 Erstellung des Rechenschaftsberichts zuhanden des Universitätsrates.
-4 Sie ist für alle universitären Angelegenheiten zuständig, die keinem anderen Organ übertragen sind.
-1.
-2.
-3.
 
 10
 
@@ -476,9 +457,14 @@ Universitätsgesetz (UniG)
 
 415.11
 
+5.
+
+Führung der Berufungsverhandlungen und Antragstellung auf
+Ernennung und Beförderung von Professorinnen und Professoren zuhanden des Universitätsrates,
+6.12 Erstellung des Rechenschaftsberichts zuhanden des Universitätsrates.
+4 Sie ist für alle universitären Angelegenheiten zuständig, die keinem anderen Organ übertragen sind.
 5 Die Rektorin oder der Rektor führt den Vorsitz in der Universitätsleitung und in der Erweiterten Universitätsleitung. Sie oder er
 vertritt die Universität gegen aussen.
-
 § 32.12 1 Die Erweiterte Universitätsleitung setzt sich zusammen Erweiterte
 Universitätsaus:
 leitung
@@ -504,14 +490,7 @@ Organe der Universität,
 Titeln,
 7. Wahl der ständigen Kommissionen der Universität.
 
-C. Fakultäts- und Institutsorgane
-§ 33. 1 Fakultätsorgane sind die Fakultätsversammlung sowie die Fakultätsorgane
-Dekanin oder der Dekan.
-2 Die Fakultäten können einen Fakultätsausschuss einsetzen.
-§ 34.16 1 Die Fakultätsversammlung setzt sich aus den Professo- Fakultätsrinnen und Professoren sowie den Delegierten der Stände zusammen. versammlung
-Für einzelne Geschäfte können weitere Personen beigezogen werden.
-
-1. 1. 17 - 95
+1. 7. 18 - 101
 
 11
 
@@ -519,6 +498,17 @@ Für einzelne Geschäfte können weitere Personen beigezogen werden.
 
 Universitätsgesetz (UniG)
 
+C. Fakultäts- und Institutsorgane
+Fakultätsorgane
+
+§ 33. 1 Fakultätsorgane sind die Fakultätsversammlung sowie die
+Dekanin oder der Dekan.
+2 Die Fakultäten können einen Fakultätsausschuss einsetzen.
+
+Fakultätsversammlung
+
+§ 34.16 1 Die Fakultätsversammlung setzt sich aus den Professorinnen und Professoren sowie den Delegierten der Stände zusammen.
+Für einzelne Geschäfte können weitere Personen beigezogen werden.
 2 An den Sitzungen der Fakultätsversammlung nehmen die Delegierten des administrativen und technischen Personals mit beratender
 Stimme teil.
 3 Die Fakultätsversammlung ist das oberste Organ der Fakultät.
@@ -553,9 +543,6 @@ Institutsorgane
 Institutsversammlung
 
 § 37. 1 Die Institutsversammlung stellt Antrag auf Erlass der Institutsordnung zuhanden der Universitätsleitung.
-2 Die Institutsordnung regelt die Organisation des Instituts, die
-Zusammensetzung der Institutsversammlung sowie die Vertretung der
-Stände und des administrativen und technischen Personals.
 
 12
 
@@ -563,11 +550,16 @@ Universitätsgesetz (UniG)
 
 415.11
 
+2 Die Institutsordnung regelt die Organisation des Instituts, die
+Zusammensetzung der Institutsversammlung sowie die Vertretung der
+Stände und des administrativen und technischen Personals.
+
 6. Teil: Planung und Finanzen
 A. Planung
 § 38.19 Die Universität erstellt einen Entwicklungs- und Finanz- Entwicklungsplan mit den Zielen und Schwerpunkten von Forschung, Lehre und und Finanzplan
 Dienstleistungen. Sie ist dabei an die Vorgaben des Konsolidierten
 Entwicklungs- und Finanzplans (KEF) des Regierungsrates gebunden.
+
 B. Mittel der Universität
 § 39. 1 Der Kanton bewilligt mit einem Globalbudget die Kosten- Staatsmittel
 beiträge für den Betrieb der Universität.
@@ -588,19 +580,21 @@ Rechnung zu stellen.
 Universitäten geltenden Ansätze und unter der Wahrung des gleichen
 Zugangs aller Personen mit der nötigen Vorbildung zur Universität zu
 bemessen.
-2 Für Studierende, welche die durch den Universitätsrat festgesetzte Studiendauer ohne wichtigen Grund überschreiten, können
-die Studiengebühren höchstens bis zu den anrechenbaren Nettokosten
-erhöht werden.
-3 Für besondere Kurse und Veranstaltungen können von den Studierenden spezielle Gebühren erhoben werden.
-4 Die Universitätsleitung kann in besonderen Fällen die Gebühren
-ganz oder teilweise erlassen.
-1. 1. 17 - 95
+
+1. 7. 18 - 101
 
 13
 
 415.11
 
 Universitätsgesetz (UniG)
+
+2 Für Studierende, welche die durch den Universitätsrat festgesetzte Studiendauer ohne wichtigen Grund überschreiten, können
+die Studiengebühren höchstens bis zu den anrechenbaren Nettokosten
+erhöht werden.
+3 Für besondere Kurse und Veranstaltungen können von den Studierenden spezielle Gebühren erhoben werden.
+4 Die Universitätsleitung kann in besonderen Fällen die Gebühren
+ganz oder teilweise erlassen.
 
 Gebühren für
 ausserkantonale Studierende
@@ -638,15 +632,6 @@ Benutzungsgebühren
 § 43. 1 Die Universitätsleitung setzt angemessene Gebühren für
 die Benutzung von Einrichtungen und Räumlichkeiten der Universität
 fest.
-2 Die Höhe der Gebühren kann nach dem Benutzungszweck abgestuft werden. Für wissenschaftliche, kulturelle und ähnliche Veranstaltungen ist eine Reduktion oder ein Erlass der Gebühren vorzusehen.
-
-C. Finanzhaushalt und Rechnungsführung
-Finanzhaushalt
-und Rechnungsführung
-
-§ 44.19 1 Die Universität ist dem Gesetz über Controlling und
-Rechnungslegung vom 9. Januar 2006 und den Ausführungserlassen
-des Regierungsrates zu diesem Gesetz unterstellt.
 
 14
 
@@ -654,9 +639,14 @@ Universitätsgesetz (UniG)
 
 415.11
 
+2 Die Höhe der Gebühren kann nach dem Benutzungszweck abgestuft werden. Für wissenschaftliche, kulturelle und ähnliche Veranstaltungen ist eine Reduktion oder ein Erlass der Gebühren vorzusehen.
+
+C. Finanzhaushalt und Rechnungsführung
+§ 44.19 1 Die Universität ist dem Gesetz über Controlling und Finanzhaushalt
+Rechnungslegung vom 9. Januar 2006 und den Ausführungserlassen und Rechnungsführung
+des Regierungsrates zu diesem Gesetz unterstellt.
 2 Der Universitätsrat erlässt ein Finanzreglement. Dieses kann
 Abweichungen davon vorsehen, soweit es die universitären Verhältnisse erfordern.
-
 § 45. Die Universität führt eine Kostenrechnung.
 
 Kostenrechnung
@@ -679,13 +669,7 @@ entzogen, die ihn verliehen hat.
 2 Vorbehalten bleiben die strafrechtlichen Bestimmungen über die
 unbefugte Führung akademischer Titel.
 
-8. Teil: Schluss- und Übergangsbestimmungen
-§ 48. Die Erweiterte Universitätsleitung kann zu den Ausfüh- Ausführungsrungsbestimmungen Anträge stellen. Fakultäten und Stände werden bestimmungen
-vor dem Erlass der Ausführungsbestimmungen angehört.
-§ 49. 1 Bis zum Erlass neuer Regelungen gelten die bisherigen Übergangsbestimmungen
-Verordnungen und Reglemente weiter.
-
-1. 1. 17 - 95
+1. 7. 18 - 101
 
 15
 
@@ -693,6 +677,16 @@ Verordnungen und Reglemente weiter.
 
 Universitätsgesetz (UniG)
 
+8. Teil: Schluss- und Übergangsbestimmungen
+Ausführungsbestimmungen
+
+§ 48. Die Erweiterte Universitätsleitung kann zu den Ausführungsbestimmungen Anträge stellen. Fakultäten und Stände werden
+vor dem Erlass der Ausführungsbestimmungen angehört.
+
+Übergangsbestimmungen
+
+§ 49. 1 Bis zum Erlass neuer Regelungen gelten die bisherigen
+Verordnungen und Reglemente weiter.
 2 Verfahren, welche im Zeitpunkt des Inkrafttretens dieses Gesetzes bei einer nach neuem Recht unzuständigen Behörde hängig sind,
 werden noch von dieser erledigt. Der Rechtsmittelweg richtet sich
 nach neuem Recht.
@@ -724,13 +718,6 @@ OS 54, 502.
 LS 170.4.
 3 LS 175.2.
 4 LS 410.1.
-5 Teilinkraftsetzung vom 6. Mai 1998 auf den 8. Mai 1998 (OS 54, 555).
-6 Text siehe OS 54, 502.
-7 In Kraft seit 1. Oktober 1998 (OS 54, 672).
-8 Fassung gemäss Bildungsgesetz vom 1. Juli 2002 (OS 58, 3; ABl 2001, 885). In
-Kraft seit 1. Juli 2003 (OS 58, 153).
-9 Aufgehoben durch Bildungsgesetz vom 1. Juli 2002 (OS 58, 3; ABl 2001, 885).
-In Kraft seit 1. Juli 2003 (OS 58, 153).
 2
 
 16
@@ -739,9 +726,16 @@ Universitätsgesetz (UniG)
 
 415.11
 
-10
+5
 
-Fassung gemäss G vom 24. März 2003 (OS 58, 161; ABl 2002, 1100). In Kraft
+Teilinkraftsetzung vom 6. Mai 1998 auf den 8. Mai 1998 (OS 54, 555).
+Text siehe OS 54, 502.
+7 In Kraft seit 1. Oktober 1998 (OS 54, 672).
+8 Fassung gemäss Bildungsgesetz vom 1. Juli 2002 (OS 58, 3; ABl 2001, 885). In
+Kraft seit 1. Juli 2003 (OS 58, 153).
+9 Aufgehoben durch Bildungsgesetz vom 1. Juli 2002 (OS 58, 3; ABl 2001, 885).
+In Kraft seit 1. Juli 2003 (OS 58, 153).
+10 Fassung gemäss G vom 24. März 2003 (OS 58, 161; ABl 2002, 1100). In Kraft
 seit 1. Juli 2003 (OS 58, 166).
 11 Eingefügt durch G vom 24. März 2003 (OS 58, 161; ABl 2002, 1100). In Kraft
 seit 1. September 2003 (OS 58, 192).
@@ -771,6 +765,10 @@ Kraft seit 1. Juli 2015.
 71, 463; ABl 2016-10-14).
 24 Eingefügt durch G vom 16. November 2015 (OS 71, 441; ABl 2015-02-13). In
 Kraft seit 1. Januar 2017.
-1. 1. 17 - 95
+25 Fassung gemäss G vom 16. November 2015 (OS 73, 131; ABl 2015-04-17). In
+Kraft seit 1. August 2018.
+6
+
+1. 7. 18 - 101
 
 17
