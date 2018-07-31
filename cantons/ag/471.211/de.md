@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "471.211"
 title: "Verordnung über Ausbildungsbeiträge"
 lang: "de"
-version: "2014-08-01"
-source: "https://www.lexfind.ch/tolv/4710/de"
+version: "2018-08-01"
+source: "https://www.lexfind.ch/tolv/4712/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1301"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Verordnung
 über Ausbildungsbeiträge (Stipendienverordnung, StipV)
-Vom 2. Mai 2007 (Stand 1. August 2014)
+Vom 2. Mai 2007 (Stand 1. August 2018)
 
 Der Regierungsrat des Kanton Aargau,
 gestützt auf die §§ 4 Abs. 2, 6 Abs. 3, 7 Abs. 3, 11 Abs. 5, 12 Abs. 2, 15 Abs. 4, 17
@@ -31,13 +31,11 @@ Das Departement Bildung, Kultur und Sport vollzieht das Stipendienrecht.
 Gesuchsberechtigung
 1
 Für Brückenangebote an der Kantonalen Schule für Berufsbildung sind Ausländerinnen und Ausländer mit Aufenthaltsbewilligung ebenfalls gesuchsberechtigt.
-§ 3
-Stipendienrechtlicher Wohnsitz; Präzisierungen
-1
-Gesuchstellende Personen mit gemeinsam sorgeberechtigten Eltern ohne gemeinsamen zivilrechtlichen Wohnsitz haben stipendienrechtlichen Wohnsitz im Kanton
-Aargau, wenn sich hier der zivilrechtliche Wohnsitz des derzeitig oder zuletzt obhutsberechtigten Elternteils befindet.
+§ 3*
 
 1)
+
+…
 
 SAR 471.200
 
@@ -47,24 +45,16 @@ AGS 2007 S. 81
 1
 
 471.211
-2
 
-Begründen Eltern, die gemeinsam sorgeberechtigt gewesen sind, unterschiedlichen
-zivilrechtlichen Wohnsitz erst nach Volljährigkeit ihres gesuchstellenden Kinds, hat
-dieses stipendienrechtlichen Wohnsitz im Kanton Aargau, wenn sich hier der zivilrechtliche Wohnsitz desjenigen Elternteils befindet, zu dem es einen engeren Bezug
-hat. *
-3
-Volljährige anerkannte Flüchtlinge haben stipendienrechtlichen Wohnsitz im
-Kanton Aargau, wenn sich hier ihr zivilrechtlicher Wohnsitz befindet und sie dem
-Kanton Aargau zur Betreuung zugewiesen sind. *
 § 4
 Beitragsberechtigte Ausbildungen auf Sekundarstufe II
-1
 Beitragsberechtigte Ausbildungen auf Sekundarstufe II sind
 a)
 berufliche Grundbildungen einschliesslich der Berufsmaturität gemäss Berufsbildungsgesetzgebung des Bundes,
 b) * Ausbildungen an Mittelschulen, insbesondere an Gymnasien und Fachmittelschulen,
 c) * obligatorische Vorbereitungskurse, durch welche die notwendigen Voraussetzungen für eine Ausbildung auf Tertiärstufe erworben werden.
+1
+
 § 5
 Beitragsberechtigte Ausbildungen auf Tertiärstufe
 1
@@ -76,8 +66,7 @@ Technische Hochschulen, Fachhochschulen und Pädagogische Hochschulen).
 …*
 3
 Eine dritte Ausbildung auf Tertiärstufe ist ausnahmsweise beitragsberechtigt, wenn
-eine vorangegangene Ausbildung auf Tertiärstufe Zulassungsvoraussetzung für diese
-ist.
+eine vorangegangene Ausbildung auf Tertiärstufe Zulassungsvoraussetzung für diese ist.
 § 6
 Beitragsberechtigte Weiterbildungen
 1
@@ -87,97 +76,90 @@ b) * Doktoratsstudien an Hochschulen.
 § 7
 Umfang und Dauer der Aus- und Weiterbildungen *
 1
-Aus- und Weiterbildungen gemäss den §§ 4–6 sind beitragsberechtigt, wenn sie pro
-Jahr mindestens 600 Jahreslektionen beziehungsweise 30 Kreditpunkte nach European Credit Transfer System (ECTS) umfassen oder bei Vollzeitstudien mindestens
-sechs Monate dauern. *
-
-2
-
-471.211
+Aus- und Weiterbildungen gemäss den §§ 4–6 sind beitragsberechtigt, wenn sie
+pro Jahr mindestens 600 Jahreslektionen beziehungsweise 30 Kreditpunkte nach
+European Credit Transfer System (ECTS) umfassen oder bei Vollzeitstudien mindestens sechs Monate dauern. *
 § 8
 Anerkennung von privaten Ausbildungsstätten und Ausbildungsgängen
 1
-Private Ausbildungsstätte in der Schweiz beziehungsweise deren Ausbildungsgänge werden vom Kanton Aargau stipendienrechtlich anerkannt, wenn sie
-a)
-zu einem vom Bund, von der Schweizerischen Konferenz der kantonalen Erziehungsdirektorinnen und -direktoren (EDK), von der Schweizerischen Konferenz der kantonalen Gesundheitsdirektorinnen und -direktoren (GDK) oder
-vom Kanton Aargau anerkannten Abschluss führen und
-b)
-über ein ausreichendes Qualitätssicherungssystem (eduQua-, ISO 9001- oder
-gleichwertige Zertifizierungen) verfügen.
+Private Ausbildungsstätten in der Schweiz sind stipendienrechtlich anerkannt,
+wenn der Bund, die Schweizerische Konferenz der kantonalen Erziehungsdirektoren
+(EDK) oder der Kanton Aargau ihre Ausbildungsgänge und Abschlüsse anerkennen. *
+a) * …
+b) * …
 2
 Für Master- und Doktoratsstudien von hervorragend qualifizierten Studierenden
 kann das Departement Ausbildungsgänge privater ausländischer Hochschulen im
 Einzelfall als beitragsberechtigt anerkennen.
+2
 
+471.211
 3. Ausbildungsbeiträge
 3.1. Allgemeines
 § 9
 Form der Gewährung bei zweiten Ausbildungen auf Sekundarstufe II
-1
 Für zweite Ausbildungen auf Sekundarstufe II werden vorbehältlich Absatz 2 ausschliesslich Darlehen gewährt.
 2
 Für zweite Ausbildungen auf Sekundarstufe II, die aus wichtigen Gründen absolviert werden oder die für eine erste Ausbildung auf Tertiärstufe Zulassungsvoraussetzung sind, und für eine berufliche Grundbildung nach einer Mittelschulausbildung werden Stipendien gewährt, die mit Darlehen ergänzt werden können. Als
-wichtige Gründe gelten insbesondere eine schwierige Arbeitsmarktsituation und gesundheitliche Probleme im erlernten Beruf. *
+wichtige Gründe gelten insbesondere eine schwierige Arbeitsmarktsituation und
+gesundheitliche Probleme im erlernten Beruf. *
+1
+
 § 10
 Form der Gewährung bei zweiten Ausbildungen auf Tertiärstufe
 1
 Für zweite Ausbildungen auf Tertiärstufe werden vorbehältlich Absatz 2 ausschliesslich Darlehen gewährt.
 2
-Für Bachelor- und Masterstudien an Fachhochschulen, die im Anschluss an eidge nössische Berufsprüfungen oder höhere Fachprüfungen absolviert werden, werden
-Stipendien gewährt. Sie können mit Darlehen ergänzt werden. *
-§ 11
-Form der Gewährung bei Weiterbildungen
-1
-Bei der ersten Weiterbildung, die mit Beiträgen des Kantons unterstützt wird, ist
-beim Festlegen eines allfälligen Stipendienanteils zu berücksichtigen, in welchem
-Umfang die gesuchstellende Person bereits für frühere Ausbildungen Stipendien erhalten hat.
+Für Bachelor- und Masterstudien an Fachhochschulen, die im Anschluss an eidgenössische Berufsprüfungen oder höhere Fachprüfungen absolviert werden, werden
+Ausbildungsbeiträge gewährt. Diese werden zu zwei Drittel in Form von Stipendien
+und zu einem Drittel in Form von Darlehen ausgerichtet und können mit zusätzlichen Darlehen ergänzt werden. *
+§ 11 *
 
-3
+…
 
-471.211
-2
-
-Ab der zweiten Weiterbildung, die mit Beiträgen des Kantons unterstützt wird,
-werden ausschliesslich Darlehen gewährt.
 § 12
 Form der Gewährung bei Wechsel der Ausbildung
 1
-Bestehen bei einem Wechsel der Ausbildung begründete Zweifel an den Erfolgs aussichten für die neu gewählte Ausbildung, können statt Stipendien Darlehen
-gewährt werden. Bei erfolgreichem Abschluss der Ausbildung wandelt das Departement diese Darlehen auf Antrag in Stipendien um.
+Bestehen bei einem Wechsel der Ausbildung begründete Zweifel an den Erfolgsaussichten für die neu gewählte Ausbildung, können statt Stipendien Darlehen gewährt werden. Bei erfolgreichem Abschluss der Ausbildung wandelt das Departement diese Darlehen auf Antrag in Stipendien um.
 § 13
 Darlehensschulden; obere Grenzen
 1
-Für ein zweites Hochschulstudium werden Darlehen nur gewährt, wenn früher bezogene Darlehen zurückbezahlt sind.
+Für ein zweites Hochschulstudium werden Darlehen nur gewährt, wenn früher
+bezogene Darlehen zurückbezahlt sind.
 2
 Die Unterstützung einer Weiterbildung mit einem Darlehen setzt voraus, dass die
 Summe früher bezogener Darlehen zurückbezahlt ist. Dies gilt nicht für Doktoratsstudien an Hochschulen. *
 3
 …*
+
+3
+
+471.211
 § 14
-1
 …*
 
 Mindestansatz
+
+1
 
 § 15
 Dauer der Gewährung; ordentliche Ausbildungsdauer
 1
 Bei mehrjährigen Aus- und Weiterbildungen umfasst die ordentliche Ausbildungsdauer die von der Ausbildungsstätte festgelegte Mindestausbildungsdauer verlängert
-um ein Jahr.
+um ein Jahr. Bei Masterstudien bestimmt sich die Mindestausbildungsdauer nach der
+Summe der reglementarisch vorgeschriebenen Dauer des Bachelor- und des Masterstudiengangs. *
 2
 Bei modularen Ausbildungen ist die Gesamtdauer des Bildungsgangs massgebend.
 3
 Bei einjährigen oder kürzer dauernden Aus- und Weiterbildungen umfasst die ordentliche Ausbildungsdauer die von der Ausbildungsstätte festgelegte Mindestausbildungsdauer.
 4
-Aus wichtigen Gründen können Beiträge bis ein Jahr über die ordentliche Dauer
-hinaus gewährt werden. Als wichtige Gründe gelten insbesondere Prüfungswiederholungen, Krankheit, Betreuung eigener Kinder bis zum vollendeten 12. Altersjahr
-und besondere Ausbildungserfordernisse.
+Bei mehrjährigen Ausbildungen können aus wichtigen Gründen Beiträge bis ein
+Jahr über die ordentliche Dauer hinaus gewährt werden. Als wichtige Gründe gelten
+insbesondere Prüfungswiederholungen, Krankheit, Betreuung eigener Kinder bis
+zum vollendeten 12. Altersjahr und besondere Ausbildungserfordernisse. *
 5
 Für Doktoratsstudien können Beiträge während längstens drei Jahren gewährt werden. *
 
-4
-
-471.211
 3.2. Bemessung
 3.2.1. Grundlagen
 § 16
@@ -194,16 +176,22 @@ Partnerbegriff
 Als Partnerin oder Partner der gesuchstellenden Person gelten die Ehegattin oder
 der Ehegatte, die Partnerin oder der Partner in eingetragener Partnerschaft und die
 Partnerin oder der Partner in stabiler eheähnlicher Beziehung.
+
+4
+
+471.211
 § 18
 Beitragsperiode
-1
-Die Beitragsperiode dauert bei mehrjährigen Ausbildungen vom ersten Tag des Kalendermonats, in welchem die Ausbildung oder ein neues Ausbildungsjahr beginnt,
-bis zum letzten Tag des Kalendermonats, welcher dem neuen Ausbildungsjahr vorangeht.
+Die Beitragsperiode dauert bei mehrjährigen Ausbildungen vom ersten Tag des
+Kalendermonats, in welchem die Ausbildung oder ein neues Ausbildungsjahr beginnt, bis zum letzten Tag des Kalendermonats, welcher dem neuen Ausbildungsjahr
+vorangeht.
 2
 Bei ein- und unterjährigen Ausbildungen sowie im letzten Ausbildungsjahr von
 mehrjährigen Ausbildungen endet die Beitragsperiode am letzten Tag des Kalendermonats, in welchem die letzte Prüfung und bei Ausbildungen ohne Abschlussprüfung der letzte Ausbildungstag stattfindet.
 3
 Bei Abbruch der Ausbildung endet die Beitragsperiode am letzten Tag des betreffenden Kalendermonats.
+1
+
 § 19
 Stichtag der massgeblichen Verhältnisse
 1
@@ -211,28 +199,33 @@ Soweit diese Verordnung keine speziellen Regelungen vorsieht, werden die anerkan
 1bis
 Für die an das Lebensalter anknüpfenden Regelungen ist das Alter zu Beginn der
 Beitragsperiode massgebend. *
+1ter
+Leistungen und Zuwendungen Dritter, namentlich von Privatpersonen, Gemeinden und Stiftungen, die nach Beginn einer Beitragsperiode zugesprochen werden,
+sind unverzüglich zu deklarieren und werden in der laufenden Beitragsperiode berücksichtigt. *
 2
 …*
 
-5
-
-471.211
 3.2.2. Elternbudget
 § 20
 Gegenstand
 1
-Im Elternbudget werden die finanziellen Verhältnisse der Eltern, Stiefeltern und ihrer im gleichen Haushalt wohnenden Kinder erfasst. Wirtschaftlich selbstständige
+Im Elternbudget werden die finanziellen Verhältnisse der Eltern, Stiefeltern und
+ihrer im gleichen Haushalt wohnenden Kinder erfasst. Wirtschaftlich selbstständige
 Kinder werden nicht berücksichtigt. *
 2
 Bei Eltern, die getrennt leben, werden separate Budgets erstellt.
 3
 Bei Eltern, die ihrem gesuchstellenden Kind gerichtlich oder behördlich festgelegte
-Unterhaltsbeiträge zu bezahlen haben, wird kein Budget erstellt. *
+Unterhaltsbeiträge zu bezahlen haben oder ihrem Kind diese Beiträge auch nach
+dessen Volljährigkeit bezahlen, wird kein Budget erstellt. *
 4
 …*
+
+5
+
+471.211
 § 21
 Einkünfte
-1
 Im Elternbudget werden die tatsächlich erzielten und zumutbarerweise erzielbaren
 Einkünfte angerechnet. *
 a) * …
@@ -261,12 +254,10 @@ Beiträge im Haupterwerb Selbstständiger an die Säule 3a gemäss Steuerveranla
 g)
 Eigenmietwert,
 h)
-im Total der Einkünfte enthaltene Unterhaltsbeiträge und Renten für die ge suchstellende Person und ihre Geschwister, wenn sie im Elternbudget nicht
+im Total der Einkünfte enthaltene Unterhaltsbeiträge und Renten für die gesuchstellende Person und ihre Geschwister, wenn sie im Elternbudget nicht
 berücksichtigt sind.
+1
 
-6
-
-471.211
 § 22
 Vermögen
 1
@@ -281,9 +272,13 @@ b) * den Gemeinde-, Kantons- und Bundessteuern,
 c) * den Kosten der medizinischen Grundversorgung gemäss Absatz 1bis,
 d) * den in der Steuerveranlagung anerkannten Berufsauslagen,
 e) * den geschuldeten Unterhaltsbeiträgen.
+
+6
+
+471.211
 1bis
+
 Als Kosten der medizinischen Grundversorgung werden angerechnet: *
-a)
 die vom Bundesamt für Gesundheit jeweils per 1. April erhobenen aargauischen Durchschnittsprämien der obligatorischen Krankenpflegeversicherung;
 diese sind massgebend für die ab August des gleichen und bis Ende Juli des
 folgenden Kalenderjahres beginnenden Beitragsperioden,
@@ -294,6 +289,8 @@ c)
 die in der Steuerveranlagung anerkannten krankheits-, unfall-, invaliditätsund behinderungsbedingten Kosten.
 2
 Weitere unvermeidbare Kosten können anerkannt werden. Diese müssen mit Belegen nachgewiesen sein.
+a)
+
 § 24
 Einkünfteüberschuss
 1
@@ -301,7 +298,7 @@ Ein Einkünfteüberschuss im Elternbudget wird auf die Kinder in Ausbildung nach
 Sekundarstufe I aufgeteilt, wobei der Anteil derjenigen Kinder, die nicht im elterlichen Haushalt wohnen, dreimal so gross festzulegen ist, wie der Anteil der zu Hause
 wohnenden.
 2
-Das Ergebnis der Aufteilung wird im Budget der gesuchstellenden Person als Einkunft angerechnet. In den Fällen gemäss § 15 Abs. 3 StipG werden 35 % des Ergeb nisses angerechnet.
+Das Ergebnis der Aufteilung wird im Budget der gesuchstellenden Person als Einkunft angerechnet. In den Fällen gemäss § 15 Abs. 3 StipG werden 35 % des Ergebnisses angerechnet.
 § 25
 Fehlbetrag
 1
@@ -311,18 +308,19 @@ Das Ergebnis der Teilung wird im Budget der gesuchstellenden Person als anerkann
 wird höchstens ein Betrag angerechnet, der den anerkannten Lebenshaltungskosten
 der gesuchstellenden Person gemäss § 30 entspricht.
 
-7
-
-471.211
 3.2.3. Budget der gesuchstellenden Person
 § 26
 Gegenstand
 1
 Im Budget der gesuchstellenden Person werden ihre Verhältnisse und die Verhältnisse der Partnerin oder des Partners erfasst. Letztere werden nicht berücksichtigt,
 wenn sich die Partnerin oder der Partner ebenfalls in Ausbildung befindet.
+
+7
+
+471.211
+
 § 27
 Einkünfte
-1
 Im Budget der gesuchstellenden Person werden angerechnet: *
 a)
 ein allfälliger Elternbeitrag gemäss § 24 Abs. 2,
@@ -332,17 +330,21 @@ bbis) * Im Vollzeitstudium an Hochschulen bei der gesuchstellenden Person pausch
 Fr. 3'000.– zuzüglich des Fr. 8'000.– übersteigenden Anteils eigener Einkünfte,
 c) * weitere Einkünfte wie Erwerbsersatz, Unterhaltsbeiträge, Renten und Ergänzungsleistungen, wenn ein eigener Haushalt anerkannt wird,
 d)
-Leistungen und Zuwendungen Dritter, namentlich von Privatpersonen,
-Gemeinden und Stiftungen.
+Leistungen und Zuwendungen Dritter, namentlich von Privatpersonen, Gemeinden und Stiftungen.
 2
 Haben sich die finanziellen Verhältnisse von Eltern, die ihrem gesuchstellenden
-Kind Unterhaltsbeiträge zu leisten haben, seit der behördlichen oder gerichtlichen
-Festlegung spürbar verbessert, werden zumutbar höhere Beiträge angerechnet.
+Kind Unterhaltsbeiträge zu leisten haben oder ihrem Kind diese Beiträge auch nach
+dessen Volljährigkeit bezahlen, seit der behördlichen oder gerichtlichen Festlegung
+spürbar verbessert, werden zumutbar höhere Beiträge angerechnet. *
+1
+
 § 28
 Vermögen
 1
 Im Budget der gesuchstellenden Person wird das effektive Vermögen zu Beginn
-der Beitragsperiode abzüglich eines Freibetrags von Fr. 5'000.– angerechnet. Für jedes Kind, für welches sie unterhaltspflichtig ist, werden zusätzlich Fr. 5'000.– abgezogen.
+der Beitragsperiode abzüglich eines Freibetrags von Fr. 5'000.– angerechnet. Für
+jedes Kind, für welches sie unterhaltspflichtig ist, werden zusätzlich Fr. 5'000.–
+abgezogen.
 2
 Das Vermögen der Partnerin oder des Partners wird nach Abzug eines Freibetrags
 von Fr. 25'000.– hinzugerechnet.
@@ -365,9 +367,7 @@ gemäss Anhang angerechnet.
 471.211
 § 30
 Anerkannte Lebenshaltungskosten im eigenen Haushalt
-1
-Bei gesuchstellenden Personen, die das 25. Altersjahr vollendet haben und im eigenen Haushalt wohnen, setzen sich die anerkannten Lebenshaltungskosten zusammen
-aus *
+Bei gesuchstellenden Personen, die das 25. Altersjahr vollendet haben und im eigenen Haushalt wohnen, setzen sich die anerkannten Lebenshaltungskosten zusammen aus *
 a) * dem Grundbedarf für den Lebensunterhalt gemäss Anhang; wohnt die gesuchstellende Person mit einer Partnerin oder einem Partner oder mit mindestens
 einem eigenen Kind zusammen, wird ein Zuschlag von 30 % gewährt,
 b)
@@ -392,14 +392,21 @@ Haltestelle am elterlichen Wohnort und derjenigen am Ausbildungsort von
 b)
 schwerwiegende familiäre Probleme,
 c)
-gesundheitliche Umstände, die ein Pendeln zwischen elterlichem Wohnort und
-Ausbildungsort als unzumutbar erscheinen lassen,
+gesundheitliche Umstände, die ein Pendeln zwischen elterlichem Wohnort
+und Ausbildungsort als unzumutbar erscheinen lassen,
 d) * …
+1
+
 § 31
 Wohnkosten bei Mobilitätssemestern
 1
 Für Mobilitätssemester, die während einer Ausbildung an einer Schweizer Hochschule an einer anerkannten ausländischen Hochschule absolviert werden, werden
 bei den Wohnkosten die notwendig anfallenden Kosten berücksichtigt.
+
+9
+
+471.211
+
 § 32
 Anerkannte Ausbildungskosten
 1
@@ -408,10 +415,6 @@ a)
 Schulgelder, Studien- und Prüfungsgebühren höchstens zu den Ansätzen gemäss Anhang,
 b) * …
 c) * …
-
-9
-
-471.211
 d) * Fahrkosten zwischen Wohn- und Ausbildungsort mit öffentlichen Verkehrsmitteln,
 e) * übrige Auslagen zu den Ansätzen gemäss Anhang.
 § 33
@@ -422,20 +425,10 @@ Budget ausgewiesener Fehlbetrag durch die Anzahl der im Budget berücksichtigten
 Personen geteilt.
 
 3.3. Darlehen
-§ 34
-Verzinsung
-1
-Darlehen sind ab dem ersten Tag des dem Abschluss oder Abbruch der Ausbildung
-folgenden Monats zu 3,1 % pro Jahr zu verzinsen. *
-1bis
-Der bei der Zusprechung des Darlehens massgebliche Zinssatz gilt bis zur vollständigen Rückzahlung des Darlehens. *
-2
-Der Zins wird jeweils am 1. Januar fällig. *
-3
-…*
-4
-Der Zinssatz gemäss Absatz 1 wird alle fünf Jahre überprüft. Als Referenzgrösse
-gilt dabei der in den fünf vorangegangenen Jahren durchschnittliche Refinanzierungszinssatz des Kantons für langfristige Kapitalschulden. *
+§ 34 *
+
+…
+
 § 35
 Rückzahlung
 1
@@ -445,45 +438,53 @@ Raten werden jeweils am 1. Januar der Folgejahre fällig.
 2
 Die jährliche Mindestrate beträgt 10 % des gewährten Darlehens, jedoch mindestens Fr. 1'000.–.
 3
-Gerät die Darlehensnehmerin oder der Darlehensnehmer mit der Rückzahlung einer Rate oder eines gleichzeitig fälligen Zinses in Verzug, wird die gesamte Darlehenssumme zur Rückzahlung fällig. Ab Verzugseintritt ist statt des Darlehenszinses ein Verzugszins von 5 % zu bezahlen. *
+Gerät die Darlehensnehmerin oder der Darlehensnehmer mit der Rückzahlung
+einer Rate in Verzug, wird die gesamte Darlehenssumme zur Rückzahlung fällig.
+Ab Verzugseintritt ist ein Verzugszins von 5 % zu bezahlen. *
 
 3.4. Rückerstattung
 § 36
 Rückerstattung
 1
-Die Rückerstattung der Beiträge gemäss § 18 Abs. 1 und 2 StipG hat innert 30 Tagen seit Rechtskraft der Rückforderungsverfügung zu erfolgen.
-
-10
-
-471.211
+Die Rückerstattung der Beiträge gemäss § 18 Abs. 1 und 2 StipG hat innert
+30 Tagen seit Rechtskraft der Rückforderungsverfügung zu erfolgen.
 2
-
 Die Verzinsung unrechtmässig bezogener Ausbildungsbeiträge gemäss § 18 Abs. 1
 StipG erfolgt ab Auszahlung zum Zinssatz von 5 %.
 3
 Besteht in den folgenden Beitragsperioden ein Anspruch auf Ausbildungsbeiträge,
 werden diese vom Departement mit rückerstattungspflichtigen Beiträgen verrechnet.
+10
+
+471.211
 4
-War die gesuchstellende Person im Zeitpunkt der Auszahlung der Beiträge minderjährig, haftet sie für die rückerstattungspflichtigen Beiträge solidarisch mit ihren Eltern.
+
+War die gesuchstellende Person im Zeitpunkt der Auszahlung der Beiträge minderjährig, haftet sie für die rückerstattungspflichtigen Beiträge solidarisch mit ihren
+Eltern.
 
 4. Verfahren und Rechtsschutz
 § 37
 Gesuchseingabe
-1
-Beitragsgesuche sind dem Departement mit dem offiziellen Formular und den darin
-verlangten Beilagen frühestens zwei Monate vor Beginn der Ausbildung und spätestens am letzten Tag desjenigen Kalendermonats einzureichen (Datum des Poststem pels), welcher dem Kalendermonat des ordentlichen Beginns der Ausbildung beziehungsweise des entsprechenden Ausbildungsjahrs folgt.
+Beitragsgesuche sind dem Departement mit dem offiziellen Formular und den
+darin verlangten Beilagen frühestens zwei Monate vor Beginn der Ausbildung und
+spätestens am letzten Tag desjenigen Kalendermonats einzureichen (Datum des
+Poststempels), welcher dem Kalendermonat des ordentlichen Beginns der Ausbildung beziehungsweise des entsprechenden Ausbildungsjahrs folgt.
 2
 …*
 3
-Für verspätet eingereichte Gesuche werden Beiträge nur für die Zeit von der Einreichung bis zum Ende des Ausbildungsjahres ausgerichtet, wobei der Einreichungsmonat vollständig mitberücksichtigt wird. Die beitragsberechtigte Zeit muss mindestens drei Monate betragen. *
+Für verspätet eingereichte Gesuche werden Beiträge nur für die Zeit von der Einreichung bis zum Ende des Ausbildungsjahres ausgerichtet, wobei der Einreichungsmonat vollständig mitberücksichtigt wird. Die beitragsberechtigte Zeit muss
+mindestens drei Monate betragen. *
 4
 Bei mehrjährigen Ausbildungen ist für jedes Jahr ein neues Gesuch einzureichen.
+Pro Ausbildungsjahr ist nur ein Gesuch zulässig. *
 5
 Ist ein Gesuch unvollständig, setzt das Departement eine einmalige Frist zu dessen
 Vervollständigung. Bei innert dieser Frist vervollständigten Gesuchen können unter
 Vorbehalt von Absatz 3 Beiträge für das ganze Ausbildungsjahr gewährt werden.
 Auf ohne zwingenden Grund nicht fristgerecht vervollständigte Gesuche wird nicht
 eingetreten. *
+1
+
 § 38
 Besondere Melde- und Mitwirkungspflichten
 1
@@ -505,38 +506,43 @@ Fr. 100.– aufgerundet. *
 § 40
 Auszahlung
 1
-Die Auszahlung der zugesprochenen Beiträge setzt eine Bestätigung der Ausbildungsstätte über den Beginn beziehungsweise die Fortsetzung der Ausbildung voraus. Keine Bestätigung über die Fortsetzung der Ausbildung ist nötig bei den aargauischen Mittelschulen, der aargauischen Kantonalen Schule für Berufsbildung sowie bei Berufslernenden mit einem aargauischen Lehrvertrag. Bei Darlehen ist vor
-der Auszahlung zusätzlich die unterzeichnete Schuldanerkennung einzureichen. Vorbehalten ist die Einhaltung von Bedingungen. *
+Die Auszahlung der zugesprochenen Beiträge setzt eine Bestätigung der Ausbildungsstätte über den Beginn beziehungsweise die Fortsetzung der Ausbildung voraus. Keine Bestätigung über die Fortsetzung der Ausbildung ist nötig bei den aargauischen Mittelschulen, der aargauischen Kantonalen Schule für Berufsbildung
+sowie bei Berufslernenden mit einem aargauischen Lehrvertrag. Bei Darlehen ist vor
+der Auszahlung zusätzlich die unterzeichnete Schuldanerkennung einzureichen.
+Vorbehalten ist die Einhaltung von Bedingungen. *
 1bis
 Beiträge bis Fr. 300.– pro Ausbildungsjahr werden in einer Rate ausbezahlt. *
 2
-Zugesprochene Beiträge verfallen, wenn nicht innert der Beitragsperiode unter Beilage der erforderlichen Belege um Auszahlung ersucht wird.
+Zugesprochene Beiträge verfallen, wenn nicht innert der Beitragsperiode unter
+Beilage der erforderlichen Belege um Auszahlung ersucht wird.
 3
 Auszahlungen erfolgen ausschliesslich auf Konten in der Schweiz.
 § 41
 Beizug von Dritten
-1
 Die Beitragsempfängerinnen und Beitragsempfänger sind verpflichtet, bei Dritten,
 die vom Kanton zur Auszahlung der Stipendien und Bewirtschaftung der Darlehen
 beigezogen werden, ein Konto für die Auszahlung ihrer Beiträge zu führen.
 2
 Zugesprochene Beiträge verfallen, wenn nicht innert der Beitragsperiode ein eigenes Konto eröffnet worden ist.
+1
 
 5. Schluss- und Übergangsbestimmungen
 § 42
 Aufhebung bisherigen Rechts
-1
 Die Stipendienverordnung (StipV) vom 3. April 1969 1) ist aufgehoben.
+
+1
+
 § 43
 Übergangsrecht
 1
-Für Beitragsgesuche betreffend Ausbildungsjahre, die vor dem 1. August 2014 begonnen haben, gilt das bis zu diesem Datum geltende Recht. *
+Für Beitragsgesuche betreffend Ausbildungsjahre, die vor dem 1. August 2018
+begonnen haben, gilt das bis zu diesem Datum geltende Recht. *
 2
 …*
-§ 44
-Publikation und Inkrafttreten
-1
-Diese Verordnung ist in der Gesetzessammlung zu publizieren. Sie tritt am 1. August 2007 in Kraft.
+3
+Vor dem 1. August 2018 gewährte Darlehen sind gemäss dem im Zeitpunkt der
+Zusprechung geltenden Recht zu verzinsen. *
 
 1)
 
@@ -546,6 +552,13 @@ AGS Bd. 7 S. 256, 544; Bd. 12 S. 21; Bd. 13 S. 55; 1999 S. 210; 2002 S. 323; 200
 2005 S. 335, 759
 
 471.211
+
+§ 44
+Publikation und Inkrafttreten
+1
+Diese Verordnung ist in der Gesetzessammlung zu publizieren. Sie tritt am
+1. August 2007 in Kraft.
+
 Aarau, 2. Mai 2007
 
 Regierungsrat Aargau
@@ -562,6 +575,7 @@ DR. GRÜNENFELDER
 Beschluss
 30.05.2012
 30.05.2012
+02.04.2014
 02.04.2014
 02.04.2014
 02.04.2014
@@ -686,6 +700,7 @@ Inkrafttreten
 01.08.2014
 01.08.2014
 01.08.2014
+01.08.2014
 
 Element
 § 3 Abs. 2
@@ -749,6 +764,7 @@ Element
 § 34 Abs. 3
 § 34 Abs. 4
 § 35 Abs. 3
+§ 37 Abs. 2
 
 Änderung
 geändert
@@ -812,10 +828,12 @@ geändert
 aufgehoben
 eingefügt
 geändert
+aufgehoben
 
 AGS Fundstelle
 AGS 2012/6-7
 AGS 2012/6-7
+AGS 2014/3-16
 AGS 2014/3-16
 AGS 2014/3-16
 AGS 2014/3-16
@@ -887,7 +905,22 @@ Beschluss
 02.04.2014
 02.04.2014
 02.04.2014
-02.04.2014
+09.05.2018
+09.05.2018
+09.05.2018
+09.05.2018
+09.05.2018
+09.05.2018
+09.05.2018
+09.05.2018
+09.05.2018
+09.05.2018
+09.05.2018
+09.05.2018
+09.05.2018
+09.05.2018
+09.05.2018
+09.05.2018
 
 Inkrafttreten
 01.08.2014
@@ -899,10 +932,24 @@ Inkrafttreten
 01.08.2014
 01.08.2014
 01.08.2014
-01.08.2014
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
 
 Element
-§ 37 Abs. 2
 § 37 Abs. 3
 § 37 Abs. 5
 § 38 Abs. 3
@@ -912,9 +959,24 @@ Element
 § 43 Abs. 1
 § 43 Abs. 2
 Anhang 1
+§3
+§ 8 Abs. 1
+§ 8 Abs. 1, lit. a)
+§ 8 Abs. 1, lit. b)
+§ 10 Abs. 2
+§ 11
+§ 15 Abs. 1
+§ 15 Abs. 4
+§ 19 Abs. 1ter
+§ 20 Abs. 3
+§ 27 Abs. 2
+§ 34
+§ 35 Abs. 3
+§ 37 Abs. 4
+§ 43 Abs. 1
+§ 43 Abs. 3
 
 Änderung
-aufgehoben
 geändert
 geändert
 aufgehoben
@@ -924,6 +986,22 @@ eingefügt
 geändert
 aufgehoben
 Inhalt geändert
+aufgehoben
+geändert
+aufgehoben
+aufgehoben
+geändert
+aufgehoben
+geändert
+geändert
+eingefügt
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+eingefügt
 
 AGS Fundstelle
 AGS 2014/3-16
@@ -935,7 +1013,22 @@ AGS 2014/3-16
 AGS 2014/3-16
 AGS 2014/3-16
 AGS 2014/3-16
-AGS 2014/3-16
+AGS 2018/4-20
+AGS 2018/4-20
+AGS 2018/4-20
+AGS 2018/4-20
+AGS 2018/4-20
+AGS 2018/4-20
+AGS 2018/4-20
+AGS 2018/4-20
+AGS 2018/4-20
+AGS 2018/4-20
+AGS 2018/4-20
+AGS 2018/4-20
+AGS 2018/4-20
+AGS 2018/4-20
+AGS 2018/4-20
+AGS 2018/4-20
 
 15
 
@@ -943,6 +1036,7 @@ AGS 2014/3-16
 
 Änderungstabelle - Nach Paragraph
 Element
+§3
 § 3 Abs. 2
 § 3 Abs. 3
 § 4 Abs. 1, lit. b)
@@ -954,15 +1048,24 @@ Element
 § 6 Abs. 1, lit. b)
 §7
 § 7 Abs. 1
+§ 8 Abs. 1
+§ 8 Abs. 1, lit. a)
+§ 8 Abs. 1, lit. b)
 § 9 Abs. 2
 § 10 Abs. 2
+§ 10 Abs. 2
+§ 11
 § 13 Abs. 2
 § 13 Abs. 3
 § 14 Abs. 1
+§ 15 Abs. 1
+§ 15 Abs. 4
 § 15 Abs. 5
 § 19 Abs. 1bis
+§ 19 Abs. 1ter
 § 19 Abs. 2
 § 20 Abs. 1
+§ 20 Abs. 3
 § 20 Abs. 3
 § 20 Abs. 4
 § 21 Abs. 1
@@ -985,6 +1088,7 @@ Element
 § 27 Abs. 1
 § 27 Abs. 1, lit. bbis)
 § 27 Abs. 1, lit. c)
+§ 27 Abs. 2
 § 30 Abs. 1
 § 30 Abs. 1, lit. a)
 § 30 Abs. 1, lit. d)
@@ -994,20 +1098,11 @@ Element
 § 30 Abs. 3, lit. a)
 § 30 Abs. 3, lit. d)
 § 32 Abs. 1
-§ 32 Abs. 1, lit. b)
-§ 32 Abs. 1, lit. c)
-§ 32 Abs. 1, lit. d)
-§ 32 Abs. 1, lit. e)
-§ 34 Abs. 1
-§ 34 Abs. 1bis
-§ 34 Abs. 2
-§ 34 Abs. 3
-§ 34 Abs. 4
-§ 35 Abs. 3
 
 16
 
 Beschluss
+09.05.2018
 30.05.2012
 30.05.2012
 02.04.2014
@@ -1019,6 +1114,25 @@ Beschluss
 02.04.2014
 02.04.2014
 02.04.2014
+09.05.2018
+09.05.2018
+09.05.2018
+02.04.2014
+02.04.2014
+09.05.2018
+09.05.2018
+02.04.2014
+02.04.2014
+02.04.2014
+09.05.2018
+09.05.2018
+02.04.2014
+02.04.2014
+09.05.2018
+02.04.2014
+02.04.2014
+02.04.2014
+09.05.2018
 02.04.2014
 02.04.2014
 02.04.2014
@@ -1040,26 +1154,7 @@ Beschluss
 02.04.2014
 02.04.2014
 02.04.2014
-02.04.2014
-02.04.2014
-02.04.2014
-02.04.2014
-02.04.2014
-02.04.2014
-02.04.2014
-02.04.2014
-02.04.2014
-02.04.2014
-02.04.2014
-02.04.2014
-02.04.2014
-02.04.2014
-02.04.2014
-02.04.2014
-02.04.2014
-02.04.2014
-02.04.2014
-02.04.2014
+09.05.2018
 02.04.2014
 02.04.2014
 02.04.2014
@@ -1071,6 +1166,7 @@ Beschluss
 02.04.2014
 
 Inkrafttreten
+01.08.2018
 01.01.2013
 01.01.2013
 01.08.2014
@@ -1082,6 +1178,25 @@ Inkrafttreten
 01.08.2014
 01.08.2014
 01.08.2014
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2014
+01.08.2014
+01.08.2018
+01.08.2018
+01.08.2014
+01.08.2014
+01.08.2014
+01.08.2018
+01.08.2018
+01.08.2014
+01.08.2014
+01.08.2018
+01.08.2014
+01.08.2014
+01.08.2014
+01.08.2018
 01.08.2014
 01.08.2014
 01.08.2014
@@ -1103,26 +1218,7 @@ Inkrafttreten
 01.08.2014
 01.08.2014
 01.08.2014
-01.08.2014
-01.08.2014
-01.08.2014
-01.08.2014
-01.08.2014
-01.08.2014
-01.08.2014
-01.08.2014
-01.08.2014
-01.08.2014
-01.08.2014
-01.08.2014
-01.08.2014
-01.08.2014
-01.08.2014
-01.08.2014
-01.08.2014
-01.08.2014
-01.08.2014
-01.08.2014
+01.08.2018
 01.08.2014
 01.08.2014
 01.08.2014
@@ -1134,6 +1230,7 @@ Inkrafttreten
 01.08.2014
 
 Änderung
+aufgehoben
 geändert
 geändert
 geändert
@@ -1146,35 +1243,45 @@ geändert
 Titel geändert
 geändert
 geändert
+aufgehoben
+aufgehoben
 geändert
-geändert
-aufgehoben
-aufgehoben
-eingefügt
-eingefügt
-aufgehoben
 geändert
 geändert
 aufgehoben
 geändert
 aufgehoben
 aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-eingefügt
-geändert
-geändert
 geändert
 geändert
 eingefügt
 eingefügt
 eingefügt
+aufgehoben
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+eingefügt
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
 eingefügt
 geändert
 eingefügt
+geändert
 geändert
 geändert
 geändert
@@ -1184,19 +1291,10 @@ eingefügt
 geändert
 geändert
 aufgehoben
-geändert
-aufgehoben
-aufgehoben
-geändert
-eingefügt
-geändert
-eingefügt
-geändert
-aufgehoben
-eingefügt
 geändert
 
 AGS Fundstelle
+AGS 2018/4-20
 AGS 2012/6-7
 AGS 2012/6-7
 AGS 2014/3-16
@@ -1208,6 +1306,25 @@ AGS 2014/3-16
 AGS 2014/3-16
 AGS 2014/3-16
 AGS 2014/3-16
+AGS 2018/4-20
+AGS 2018/4-20
+AGS 2018/4-20
+AGS 2014/3-16
+AGS 2014/3-16
+AGS 2018/4-20
+AGS 2018/4-20
+AGS 2014/3-16
+AGS 2014/3-16
+AGS 2014/3-16
+AGS 2018/4-20
+AGS 2018/4-20
+AGS 2014/3-16
+AGS 2014/3-16
+AGS 2018/4-20
+AGS 2014/3-16
+AGS 2014/3-16
+AGS 2014/3-16
+AGS 2018/4-20
 AGS 2014/3-16
 AGS 2014/3-16
 AGS 2014/3-16
@@ -1229,26 +1346,7 @@ AGS 2014/3-16
 AGS 2014/3-16
 AGS 2014/3-16
 AGS 2014/3-16
-AGS 2014/3-16
-AGS 2014/3-16
-AGS 2014/3-16
-AGS 2014/3-16
-AGS 2014/3-16
-AGS 2014/3-16
-AGS 2014/3-16
-AGS 2014/3-16
-AGS 2014/3-16
-AGS 2014/3-16
-AGS 2014/3-16
-AGS 2014/3-16
-AGS 2014/3-16
-AGS 2014/3-16
-AGS 2014/3-16
-AGS 2014/3-16
-AGS 2014/3-16
-AGS 2014/3-16
-AGS 2014/3-16
-AGS 2014/3-16
+AGS 2018/4-20
 AGS 2014/3-16
 AGS 2014/3-16
 AGS 2014/3-16
@@ -1261,15 +1359,30 @@ AGS 2014/3-16
 
 471.211
 Element
+§ 32 Abs. 1, lit. b)
+§ 32 Abs. 1, lit. c)
+§ 32 Abs. 1, lit. d)
+§ 32 Abs. 1, lit. e)
+§ 34
+§ 34 Abs. 1
+§ 34 Abs. 1bis
+§ 34 Abs. 2
+§ 34 Abs. 3
+§ 34 Abs. 4
+§ 35 Abs. 3
+§ 35 Abs. 3
 § 37 Abs. 2
 § 37 Abs. 3
+§ 37 Abs. 4
 § 37 Abs. 5
 § 38 Abs. 3
 § 39 Abs. 1
 § 40 Abs. 1
 § 40 Abs. 1bis
 § 43 Abs. 1
+§ 43 Abs. 1
 § 43 Abs. 2
+§ 43 Abs. 3
 Anhang 1
 
 Beschluss
@@ -1277,11 +1390,26 @@ Beschluss
 02.04.2014
 02.04.2014
 02.04.2014
+09.05.2018
 02.04.2014
 02.04.2014
 02.04.2014
 02.04.2014
 02.04.2014
+02.04.2014
+09.05.2018
+02.04.2014
+02.04.2014
+09.05.2018
+02.04.2014
+02.04.2014
+02.04.2014
+02.04.2014
+02.04.2014
+02.04.2014
+09.05.2018
+02.04.2014
+09.05.2018
 02.04.2014
 
 Inkrafttreten
@@ -1289,15 +1417,43 @@ Inkrafttreten
 01.08.2014
 01.08.2014
 01.08.2014
+01.08.2018
 01.08.2014
 01.08.2014
 01.08.2014
 01.08.2014
 01.08.2014
+01.08.2014
+01.08.2018
+01.08.2014
+01.08.2014
+01.08.2018
+01.08.2014
+01.08.2014
+01.08.2014
+01.08.2014
+01.08.2014
+01.08.2014
+01.08.2018
+01.08.2014
+01.08.2018
 01.08.2014
 
 Änderung
 aufgehoben
+aufgehoben
+geändert
+eingefügt
+aufgehoben
+geändert
+eingefügt
+geändert
+aufgehoben
+eingefügt
+geändert
+geändert
+aufgehoben
+geändert
 geändert
 geändert
 aufgehoben
@@ -1305,7 +1461,9 @@ geändert
 geändert
 eingefügt
 geändert
+geändert
 aufgehoben
+eingefügt
 Inhalt geändert
 
 AGS Fundstelle
@@ -1313,11 +1471,26 @@ AGS 2014/3-16
 AGS 2014/3-16
 AGS 2014/3-16
 AGS 2014/3-16
+AGS 2018/4-20
 AGS 2014/3-16
 AGS 2014/3-16
 AGS 2014/3-16
 AGS 2014/3-16
 AGS 2014/3-16
+AGS 2014/3-16
+AGS 2018/4-20
+AGS 2014/3-16
+AGS 2014/3-16
+AGS 2018/4-20
+AGS 2014/3-16
+AGS 2014/3-16
+AGS 2014/3-16
+AGS 2014/3-16
+AGS 2014/3-16
+AGS 2014/3-16
+AGS 2018/4-20
+AGS 2014/3-16
+AGS 2018/4-20
 AGS 2014/3-16
 
 17
