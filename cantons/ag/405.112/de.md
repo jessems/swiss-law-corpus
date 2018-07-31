@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "405.112"
 title: "Verordnung über die Schuldienste"
 lang: "de"
-version: "2018-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/405.112/versions/2456/show_as_json"
+version: "2018-08-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/405.112/versions/2601/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1811"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über die Schuldienste
 
 (V Schuldienste)
 
-Vom 03.05.2017 (Stand 01.01.2018)
+Vom 03.05.2017 (Stand 01.08.2018)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -55,7 +55,7 @@ beschliesst:
 
 <sup>1</sup> Vor folgenden Laufbahnentscheiden findet eine obligatorische Abklärung durch den Schulpsychologischen Dienst statt:
 
-- a) integrative Schulung von Kindern und Jugendlichen mit Behinderungen,
+- a) \* Schulung von Kindern und Jugendlichen mit Behinderungen im Regelkindergarten, in der Regel-, Einschulungs- oder Kleinklasse;
 - b) Zuweisungen in Sonderkindergärten und Sonderschulen.
 
 ###### § 6 Hauptzielgruppen
@@ -362,12 +362,14 @@ Trivigno
 | Beschluss | Inkrafttreten | Element | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | 03.05.2017 | 01.01.2018 | Erlass | Erstfassung | 2017/8-03 |
+| 25.10.2017 | 01.08.2018 | § 5 Abs. 1, lit. a) | geändert | 2018/4-03 |
 
 # Änderungstabelle - Nach Paragraph
 
 | Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 03.05.2017 | 01.01.2018 | Erstfassung | 2017/8-03 |
+| § 5 Abs. 1, lit. a) | 25.10.2017 | 01.08.2018 | geändert | 2018/4-03 |
 
 [^1]: SAR 401.100
 [^2]: SAR 150.700
