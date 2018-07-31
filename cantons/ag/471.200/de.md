@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "471.200"
 title: "Gesetz über Ausbildungsbeiträge"
 lang: "de"
-version: "2013-08-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/471.200/versions/1750/show_as_json"
+version: "2018-08-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/471.200/versions/3734/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1291"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über Ausbildungsbeiträge
 
 (Stipendiengesetz, StipG)
 
-Vom 19.09.2006 (Stand 01.08.2013)
+Vom 19.09.2006 (Stand 01.08.2018)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -40,42 +40,36 @@ beschliesst:
 <sup>1</sup> Anspruch auf Ausbildungsbeiträge hat, wer
 
 - a) gesuchsberechtigt ist,
-- b) stipendienrechtlichen Wohnsitz im Kanton Aargau hat und keine Ausbildungsbeiträge anderer Kantone bezieht,
+- b) \* keine Ausbildungsbeiträge anderer Kantone und Staaten bezieht,
 - c) eine beitragsberechtigte Ausbildung an einer dafür vom Kanton anerkannten Ausbildungsstätte durchläuft,
 - d) die Voraussetzungen für die Ausbildung erfüllt und
 - e) einen Unterstützungsbedarf hat.
 
-<sup>2</sup> In Ausnahmefällen können Ausbildungsbeiträge gewährt werden, wenn die Anspruchsvoraussetzungen nicht in allen Teilen erfüllt sind.
+<sup>2</sup> Ausbildungsbeiträge können gewährt werden, wenn \*
+
+- a) \* die Anspruchsvoraussetzungen nicht in allen Teilen erfüllt sind und ein Härtefall vorliegt,
+- b) \* die zumutbaren Leistungen nahestehender Personen nicht ermittelt werden können oder von diesen nicht geleistet werden.
 
 ###### § 4 Gesuchsberechtigung
 
-<sup>1</sup> Gesuchsberechtigte Personen sind
+<sup>1</sup> Folgende Personen, die ihren stipendienrechtlichen Wohnsitz gemäss den Art. 6 und 7 der Interkantonalen Vereinbarung zur Harmonisierung von Ausbildungsbeiträgen vom 18. Juni 2009[^1] im Kanton Aargau haben, sind gesuchsberechtigt: \*
 
-- a) Schweizer Bürgerinnen und Bürger,
-- b) Ausländerinnen und Ausländer in der Schweiz mit Niederlassungsbewilligung,
-- c) Bürgerinnen und Bürger von Mitgliedstaaten der Europäischen Union und der Europäischen Freihandelsassoziation in der Schweiz, soweit sie gemäss dem Abkommen zwischen der Schweizerischen Eidgenossenschaft einerseits und der Europäischen Gemeinschaft und ihren Mitgliedstaaten andererseits über die Freizügigkeit vom 21. Juni 1999[^1] beziehungsweise dem Übereinkommen zur Errichtung der Europäischen Freihandelsassoziation (EFTA) vom 4. Januar 1960[^2] bezüglich der Ausbildungsbeiträge den Schweizer Bürgerinnen und Bürgern gleichgestellt sind,
+- a) \* Schweizer Bürgerinnen und Bürger, Auslandschweizerinnen und -schweizer jedoch ausschliesslich für Ausbildungen in der Schweiz, wenn sie an ihrem ausländischen Wohnsitz wegen fehlender Zuständigkeit nicht gesuchsberechtigt sind,
+- b) \* Ausländerinnen und Ausländer in der Schweiz, die eine Niederlassungsbewilligung besitzen oder die sich seit fünf Jahren rechtmässig in der Schweiz aufhalten und über eine Aufenthaltsbewilligung verfügen,
+- c) Bürgerinnen und Bürger von Mitgliedstaaten der Europäischen Union und der Europäischen Freihandelsassoziation in der Schweiz, soweit sie gemäss dem Abkommen zwischen der Schweizerischen Eidgenossenschaft einerseits und der Europäischen Gemeinschaft und ihren Mitgliedstaaten andererseits über die Freizügigkeit vom 21. Juni 1999[^2] beziehungsweise dem Übereinkommen zur Errichtung der Europäischen Freihandelsassoziation (EFTA) vom 4. Januar 1960[^3] bezüglich der Ausbildungsbeiträge den Schweizer Bürgerinnen und Bürgern gleichgestellt sind,
 - d) Flüchtlinge und Staatenlose, die in der Schweiz wohnhaft und von ihr anerkannt sind.
 
-<sup>2</sup> Der Regierungsrat kann durch Verordnung Ausländerinnen und Ausländer in der Schweiz ohne Niederlassungsbewilligung für bestimmte Ausbildungen gemäss § 6 Abs. 1 lit. a und b als gesuchsberechtigt anerkennen und die Voraussetzungen dafür regeln.
+<sup>2</sup> Der Regierungsrat kann durch Verordnung Ausländerinnen und Ausländer, die sich weniger als fünf Jahre in der Schweiz aufhalten, für bestimmte Ausbildungen gemäss § 6 Abs. 1 lit. a und b als gesuchsberechtigt anerkennen. \*
 
-###### § 5 Stipendienrechtlicher Wohnsitz
+<sup>3</sup> Personen gemäss Absatz 1 lit. b und c, die sich ausschliesslich zu Ausbildungszwecken in der Schweiz aufhalten, sind nicht gesuchsberechtigt. \*
 
-<sup>1</sup> Gesuchstellende Personen haben stipendienrechtlichen Wohnsitz im Kanton Aargau, wenn sich der zivilrechtliche Wohnsitz der Eltern beziehungsweise des derzeitig oder zuletzt sorgeberechtigten Elternteils hier befindet oder die zuletzt zuständige Kindes- und Erwachsenenschutzbehörde hier ihren Sitz hat. \*
-
-<sup>2</sup> Ausserdem haben stipendienrechtlichen Wohnsitz im Kanton Aargau
-
-- a) Personen mit Aargauer Bürgerrecht, deren derzeitig oder zuletzt sorgeberechtigte Eltern im Ausland Wohnsitz haben oder die elternlos im Ausland wohnen, sofern sie weder in ihrem noch im Wohnsitzstaat ihrer Eltern gesuchsberechtigt sind; Personen mit Bürgerrecht in mehreren Kantonen haben stipendienrechtlichen Wohnsitz im Kanton Aargau, wenn sie das Aargauer Bürgerrecht zuletzt erworben haben,
-- b) \* volljährige, von der Schweiz anerkannte Flüchtlinge und Staatenlose, die elternlos sind oder deren zuletzt sorgeberechtigte Eltern im Ausland Wohnsitz haben, wenn sich hier ihr zivilrechtlicher Wohnsitz befindet.
-
-<sup>3</sup> Volljährige Personen, die nach Abschluss einer zur Berufsausübung befähigenden Ausbildung und vor Beginn einer neuen Ausbildung, für die sie Beiträge beanspruchen, während mindestens zwei Jahren ununterbrochen im Kanton Aargau wohnhaft und gleichzeitig aufgrund eigener Erwerbstätigkeit finanziell unabhängig waren, haben hier stipendienrechtlichen Wohnsitz. Der finanziellen Unabhängigkeit aufgrund eigener Erwerbstätigkeit ist die Führung des eigenen Familienhaushalts gleichgestellt. \*
-
-<sup>4</sup> Ein einmal begründeter stipendienrechtlicher Wohnsitz bleibt bis zum Erwerb eines neuen bestehen.
+###### § 5 \* …
 
 ###### § 6 Beitragsberechtigte Ausbildungen
 
 <sup>1</sup> Beitragsberechtigte Ausbildungen sind
 
-- a) kantonale Brückenangebote im Anschluss an die Sekundarstufe I,
+- a) \* Brückenangebote des Kantons Aargau im Anschluss an die Sekundarstufe I,
 - b) Ausbildungen auf Sekundarstufe II,
 - c) Ausbildungen auf Tertiärstufe,
 - d) Weiterbildungen.
@@ -94,8 +88,8 @@ beschliesst:
 <sup>2</sup> Auf Sekundarstufe II sind Ausbildungsstätten im Ausland nicht anerkannt. Dies gilt nicht
 
 - a) für berufliche Grundbildungen, die einzig im Ausland absolviert werden können,
-- b) für Ausbildungsstätten, die Gegenstand von Vereinbarungen des Kantons über die gegenseitige Aufnahme von Auszubildenden sind,
-- c) bei Auslandschweizerinnen und Auslandschweizern für Ausbildungsstätten in ihren Wohnsitzstaaten.
+- b) \* für Ausbildungsstätten, die Gegenstand von Vereinbarungen des Kantons über die gegenseitige Aufnahme von Auszubildenden sind.
+- c) \* …
 
 <sup>3</sup> Auf Tertiärstufe und für Weiterbildungen an Hochschulen können in Ausnahmefällen Ausbildungsgänge von privaten Ausbildungsstätten im Ausland anerkannt werden. Der Regierungsrat regelt die Einzelheiten.
 
@@ -117,13 +111,13 @@ beschliesst:
 
 <sup>1</sup> Stipendien sind Beiträge ohne Rückzahlungsverpflichtung.
 
-<sup>2</sup> Darlehen sind Beiträge, die zu verzinsen und zurückzuzahlen sind.
+<sup>2</sup> Darlehen sind Beiträge, die zinslos zurückzubezahlen sind. \*
 
 ###### § 11 Form der Gewährung
 
-<sup>1</sup> Für die kantonalen Brückenangebote sowie für je die erste Ausbildung auf Sekundarstufe II und auf Tertiärstufe werden Stipendien gewährt; auf Tertiärstufe können sie durch Darlehen ergänzt werden.
+<sup>1</sup> Für Brückenangebote sowie für die erste Ausbildung auf Sekundarstufe II werden Stipendien gewährt; auf Tertiärstufe werden Ausbildungsbeiträge gewährt, die zu zwei Drittel in Form von Stipendien und zu einem Drittel in Form von Darlehen ausgerichtet werden; auf Tertiärstufe können die Ausbildungsbeiträge durch zusätzliche Darlehen ergänzt werden. \*
 
-<sup>2</sup> Für die zweite Ausbildung auf Sekundarstufe II und für Weiterbildungen werden Stipendien, Darlehen oder Stipendien und Darlehen gewährt. Für Nachdiplomstudien an höheren Fachschulen und Hochschulen werden ausschliesslich Darlehen gewährt.
+<sup>2</sup> Für die zweite Ausbildung auf Sekundarstufe II werden Stipendien, Darlehen oder Stipendien und Darlehen gewährt. Für Weiterbildungen werden ausschliesslich Darlehen gewährt. \*
 
 <sup>3</sup> Für die zweite Ausbildung auf Tertiärstufe werden in der Regel Darlehen gewährt.
 
@@ -147,9 +141,9 @@ beschliesst:
 
 ###### § 14 Wechsel der Ausbildung
 
-<sup>1</sup> Wird die Ausbildung aus wichtigen Gründen gewechselt, werden auch für die neue Ausbildung Beiträge gewährt.
+<sup>1</sup> Wird die Ausbildung einmal gewechselt, werden auch für die neue Ausbildung Beiträge gewährt. \*
 
-<sup>2</sup> Die Dauer der neuen Ausbildung ist für die Beitragsgewährung massgebend. Die Dauer, während der vor dem Wechsel Ausbildungsbeiträge bezogen wurden, wird angemessen angerechnet.
+<sup>2</sup> Die Dauer der neuen Ausbildung ist für die Beitragsgewährung massgebend. Die Dauer, während der vor dem Wechsel Ausbildungsbeiträge bezogen wurden, wird vollständig angerechnet. \*
 
 ## 3.2. Bemessung
 
@@ -163,7 +157,7 @@ beschliesst:
 
 <sup>2</sup> Bei Ausbildung in einem anderen Kanton, im Ausland oder an einer privaten Ausbildungsstätte, die gleichwertig im Kanton Aargau, in der Schweiz oder an einer öffentlichen Ausbildungsstätte erfolgen könnte, sind die anerkannten Kosten der günstigeren Variante massgeblich. Diese Regelung gilt nicht für Ausbildungen auf Tertiärstufe an Ausbildungsstätten, die aufgrund interkantonaler Vereinbarungen Studierende aus dem Kanton Aargau aufnehmen.
 
-<sup>3</sup> Die finanzielle Leistungsfähigkeit der Eltern wird nur teilweise berücksichtigt, wenn die gesuchstellende Person eine zur Berufsausübung befähigende Ausbildung abgeschlossen hat und entweder älter als 25 Jahre ist oder vor Beginn der neuen Ausbildung während mindestens drei Jahren finanziell unabhängig war.
+<sup>3</sup> Die finanzielle Leistungsfähigkeit der Eltern wird nur teilweise berücksichtigt, wenn die gesuchstellende Person das 25. Altersjahr vollendet und eine zur Berufsausübung befähigende Ausbildung abgeschlossen hat sowie vor Beginn der neuen Ausbildung während mindestens zwei Jahren finanziell unabhängig und nicht gleichzeitig in Ausbildung war. \*
 
 <sup>4</sup> Der Regierungsrat regelt die Einzelheiten der Bemessung und legt die Ansätze fest. Er kann pauschale Ansätze festlegen und weitere Ausnahmen vom Grundsatz der kostengünstigeren Variante vorsehen.
 
@@ -171,19 +165,19 @@ beschliesst:
 
 <sup>1</sup> Bei der gesuchstellenden Person, ihrem Ehegatten oder ihrer Ehegattin und ihrem Partner oder ihrer Partnerin gemäss § 15 Abs. 1 lit. b werden die Einkommens- und Vermögensverhältnisse mit aktuellen Belegen ermittelt. Fehlen solche oder sind diese zu wenig aussagekräftig, wird auf ältere Belege, insbesondere auf die letzte definitive Steuerveranlagung, abgestellt.
 
-<sup>2</sup> Bei den Eltern wird in der Regel auf die letzte definitive Steuerveranlagung abgestellt. Fehlt eine solche oder liegt die veranlagte Periode mehr als drei Jahre zurück, sind die Einkommens- und Vermögensverhältnisse von der gesuchstellenden Person anders nachzuweisen; in diesem Fall sind soweit möglich die aktuellen Verhältnisse zu berücksichtigen. Bei erheblichen Veränderungen gegenüber der definitiven Steuerveranlagung kann in Ausnahmefällen ebenfalls auf die aktuellen Verhältnisse abgestellt werden.
+<sup>2</sup> Bei den Eltern wird in der Regel auf die letzte definitive Steuerveranlagung abgestellt. Fehlt eine solche oder liegt die veranlagte Periode mehr als drei Jahre zurück, sind die Einkommens- und Vermögensverhältnisse von der gesuchstellenden Person anders nachzuweisen; in diesem Fall sind soweit möglich die aktuellen Verhältnisse zu berücksichtigen. Bei dauerhaften erheblichen Veränderungen gegenüber der definitiven Steuerveranlagung kann in Ausnahmefällen ebenfalls auf die aktuellen Verhältnisse abgestellt werden. \*
 
 ## 3.3. Darlehen
 
-###### § 17 Verzinsung und Rückzahlung
+###### § 17 Rückzahlung \*
 
-<sup>1</sup> Darlehen sind nach Abschluss oder Abbruch einer Ausbildung zu verzinsen. Der Regierungsrat bestimmt den Zinssatz.
+<sup>1</sup> … \*
 
 <sup>2</sup> Darlehen sind innert zehn Jahren nach Abschluss oder Abbruch einer Ausbildung zurückzubezahlen; die erste Zahlung wird nach zwei Jahren fällig. Der Regierungsrat bestimmt die jährliche Mindestrate.
 
-<sup>3</sup> Wird vor der vollständigen Rückzahlung eines Darlehens eine weitere mit Ausbildungsbeiträgen unterstützte Ausbildung absolviert, verschieben sich Verzinsung und Rückzahlung um die Dauer dieser Ausbildung.
+<sup>3</sup> Wird vor der vollständigen Rückzahlung eines Darlehens eine weitere beitragsberechtigte Ausbildung absolviert, verschiebt sich die Rückzahlung um die Dauer dieser Ausbildung. \*
 
-<sup>4</sup> Verzinsung und Rückzahlung können aus wichtigen Gründen ganz oder teilweise aufgeschoben oder erlassen werden.
+<sup>4</sup> Die Rückzahlung kann aus wichtigen Gründen ganz oder teilweise aufgeschoben oder erlassen werden. \*
 
 ## 3.4. Rückerstattung
 
@@ -191,7 +185,9 @@ beschliesst:
 
 <sup>1</sup> Ausbildungsbeiträge, die durch unwahre Angaben oder Verheimlichung erheblicher Tatsachen erwirkt oder nicht für die im Gesuch genannte Ausbildung verwendet wurden, sind ab Auszahlung zu verzinsen und zurückzuerstatten. Der Regierungsrat bestimmt den Zinssatz.
 
-<sup>2</sup> Bei Abbruch oder vorzeitigem Abschluss der Ausbildung sind die für den nicht absolvierten Ausbildungsabschnitt zugesprochenen und bereits ausbezahlten Beiträge zurückzuerstatten.
+<sup>2</sup> Bei Abbruch oder vorzeitigem Abschluss der Ausbildung sind die für den nicht absolvierten Ausbildungsabschnitt ausbezahlten Beiträge zurückzuerstatten. \*
+
+<sup>2<sup>bis</sup></sup> Erfolgt der Abbruch in den ersten drei Monaten eines Ausbildungsjahres und wird nicht im gleichen Jahr eine andere beitragsberechtigte Ausbildung aufgenommen, sind sämtliche für das entsprechende Ausbildungsjahr ausbezahlten Beiträge zurückzuerstatten. \*
 
 <sup>3</sup> Die Rückerstattung kann aus wichtigen Gründen ganz oder teilweise aufgeschoben oder erlassen werden.
 
@@ -207,7 +203,7 @@ beschliesst:
 
 <sup>1</sup> Die gesuchstellende Person ist verpflichtet, vollständige und wahre Angaben zu ihrer Person, zur Ausbildung sowie zur finanziellen Situation zu machen und die verlangten Belege einzureichen.
 
-<sup>2</sup> Die Beendigung der Ausbildung sowie wesentliche Änderungen der finanziellen Verhältnisse sind unaufgefordert und unverzüglich zu melden.
+<sup>2</sup> Die Beendigung der Ausbildung ist unaufgefordert und unverzüglich zu melden. \*
 
 <sup>3</sup> Verweigert die gesuchstellende Person die notwendige und zumutbare Mitwirkung, muss auf ihr Gesuch nicht eingetreten werden. Sie kann von der weiteren Beitragsberechtigung ausgeschlossen werden, wenn sie ihre Mitwirkungspflichten in grober Weise oder wiederholt verletzt hat.
 
@@ -221,7 +217,7 @@ beschliesst:
 
 <sup>2</sup> Die Auszahlung erfolgt nach Eingang einer Bestätigung über die Aufnahme beziehungsweise die Fortsetzung der Ausbildung. Das zuständige Departement kann überdies Belege zum Ausbildungsstand verlangen.
 
-<sup>3</sup> Der Regierungsrat regelt die Einzelheiten und bestimmt die Ausnahmen von Absatz 1.
+<sup>3</sup> Der Regierungsrat regelt durch Verordnung die Einzelheiten und bestimmt die Ausnahmen. \*
 
 ###### § 23 Vollzug
 
@@ -251,11 +247,11 @@ beschliesst:
 
 ###### § 27 Aufhebung bisherigen Rechts
 
-<sup>1</sup> Das Gesetz über die Förderung der Ausbildung (Stipendiengesetz) vom 16. Oktober 1968[^3] ist aufgehoben.
+<sup>1</sup> Das Gesetz über die Förderung der Ausbildung (Stipendiengesetz) vom 16. Oktober 1968[^4] ist aufgehoben.
 
 ###### § 28 Übergangsrecht
 
-<sup>1</sup> Die beim Inkrafttreten dieses Gesetzes hängigen Gesuche und Verfahren werden nach neuem Recht behandelt.
+<sup>1</sup> … \*
 
 <sup>2</sup> Die Rückzahlung von Darlehen, die nach bisherigem Recht zugesprochen wurden, richtet sich nach diesem.
 
@@ -277,7 +273,7 @@ Schmid
 
 *Ablauf der Referendumsfrist: 12. Februar 2007*
 
-*Inkrafttreten: 1. August 2007*[^4]
+*Inkrafttreten: 1. August 2007*[^5]
 
 2007 S. 43
 
@@ -291,19 +287,78 @@ Schmid
 | 06.12.2011 | 01.01.2013 | § 5 Abs. 3 | geändert | 2012/6-03 |
 | 05.06.2012 | 01.08.2013 | Titel 5. | aufgehoben | 2013/1-09 |
 | 05.06.2012 | 01.08.2013 | § 26 | aufgehoben | 2013/1-09 |
+| 07.11.2017 | 01.08.2018 | § 3 Abs. 1, lit. b) | geändert | 2018/4-05 |
+| 07.11.2017 | 01.08.2018 | § 3 Abs. 2 | geändert | 2018/4-05 |
+| 07.11.2017 | 01.08.2018 | § 3 Abs. 2, lit. a) | eingefügt | 2018/4-05 |
+| 07.11.2017 | 01.08.2018 | § 3 Abs. 2, lit. b) | eingefügt | 2018/4-05 |
+| 07.11.2017 | 01.08.2018 | § 4 Abs. 1 | geändert | 2018/4-05 |
+| 07.11.2017 | 01.08.2018 | § 4 Abs. 1, lit. a) | geändert | 2018/4-05 |
+| 07.11.2017 | 01.08.2018 | § 4 Abs. 1, lit. b) | geändert | 2018/4-05 |
+| 07.11.2017 | 01.08.2018 | § 4 Abs. 2 | geändert | 2018/4-05 |
+| 07.11.2017 | 01.08.2018 | § 4 Abs. 3 | eingefügt | 2018/4-05 |
+| 07.11.2017 | 01.08.2018 | § 5 | aufgehoben | 2018/4-05 |
+| 07.11.2017 | 01.08.2018 | § 6 Abs. 1, lit. a) | geändert | 2018/4-05 |
+| 07.11.2017 | 01.08.2018 | § 7 Abs. 2, lit. b) | geändert | 2018/4-05 |
+| 07.11.2017 | 01.08.2018 | § 7 Abs. 2, lit. c) | aufgehoben | 2018/4-05 |
+| 07.11.2017 | 01.08.2018 | § 10 Abs. 2 | geändert | 2018/4-05 |
+| 07.11.2017 | 01.08.2018 | § 11 Abs. 1 | geändert | 2018/4-05 |
+| 07.11.2017 | 01.08.2018 | § 11 Abs. 2 | geändert | 2018/4-05 |
+| 07.11.2017 | 01.08.2018 | § 14 Abs. 1 | geändert | 2018/4-05 |
+| 07.11.2017 | 01.08.2018 | § 14 Abs. 2 | geändert | 2018/4-05 |
+| 07.11.2017 | 01.08.2018 | § 15 Abs. 3 | geändert | 2018/4-05 |
+| 07.11.2017 | 01.08.2018 | § 16 Abs. 2 | geändert | 2018/4-05 |
+| 07.11.2017 | 01.08.2018 | § 17 | Titel geändert | 2018/4-05 |
+| 07.11.2017 | 01.08.2018 | § 17 Abs. 1 | aufgehoben | 2018/4-05 |
+| 07.11.2017 | 01.08.2018 | § 17 Abs. 3 | geändert | 2018/4-05 |
+| 07.11.2017 | 01.08.2018 | § 17 Abs. 4 | geändert | 2018/4-05 |
+| 07.11.2017 | 01.08.2018 | § 18 Abs. 2 | geändert | 2018/4-05 |
+| 07.11.2017 | 01.08.2018 | § 18 Abs. 2<sup>bis</sup> | eingefügt | 2018/4-05 |
+| 07.11.2017 | 01.08.2018 | § 20 Abs. 2 | geändert | 2018/4-05 |
+| 07.11.2017 | 01.08.2018 | § 22 Abs. 3 | geändert | 2018/4-05 |
+| 07.11.2017 | 01.08.2018 | § 28 Abs. 1 | aufgehoben | 2018/4-05 |
 
 # Änderungstabelle - Nach Paragraph
 
 | Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 19.09.2006 | 01.08.2007 | Erstfassung | 2007 S. 43 |
+| § 3 Abs. 1, lit. b) | 07.11.2017 | 01.08.2018 | geändert | 2018/4-05 |
+| § 3 Abs. 2 | 07.11.2017 | 01.08.2018 | geändert | 2018/4-05 |
+| § 3 Abs. 2, lit. a) | 07.11.2017 | 01.08.2018 | eingefügt | 2018/4-05 |
+| § 3 Abs. 2, lit. b) | 07.11.2017 | 01.08.2018 | eingefügt | 2018/4-05 |
+| § 4 Abs. 1 | 07.11.2017 | 01.08.2018 | geändert | 2018/4-05 |
+| § 4 Abs. 1, lit. a) | 07.11.2017 | 01.08.2018 | geändert | 2018/4-05 |
+| § 4 Abs. 1, lit. b) | 07.11.2017 | 01.08.2018 | geändert | 2018/4-05 |
+| § 4 Abs. 2 | 07.11.2017 | 01.08.2018 | geändert | 2018/4-05 |
+| § 4 Abs. 3 | 07.11.2017 | 01.08.2018 | eingefügt | 2018/4-05 |
+| § 5 | 07.11.2017 | 01.08.2018 | aufgehoben | 2018/4-05 |
 | § 5 Abs. 1 | 06.12.2011 | 01.01.2013 | geändert | 2012/6-03 |
 | § 5 Abs. 2, lit. b) | 06.12.2011 | 01.01.2013 | geändert | 2012/6-03 |
 | § 5 Abs. 3 | 06.12.2011 | 01.01.2013 | geändert | 2012/6-03 |
+| § 6 Abs. 1, lit. a) | 07.11.2017 | 01.08.2018 | geändert | 2018/4-05 |
+| § 7 Abs. 2, lit. b) | 07.11.2017 | 01.08.2018 | geändert | 2018/4-05 |
+| § 7 Abs. 2, lit. c) | 07.11.2017 | 01.08.2018 | aufgehoben | 2018/4-05 |
+| § 10 Abs. 2 | 07.11.2017 | 01.08.2018 | geändert | 2018/4-05 |
+| § 11 Abs. 1 | 07.11.2017 | 01.08.2018 | geändert | 2018/4-05 |
+| § 11 Abs. 2 | 07.11.2017 | 01.08.2018 | geändert | 2018/4-05 |
+| § 14 Abs. 1 | 07.11.2017 | 01.08.2018 | geändert | 2018/4-05 |
+| § 14 Abs. 2 | 07.11.2017 | 01.08.2018 | geändert | 2018/4-05 |
+| § 15 Abs. 3 | 07.11.2017 | 01.08.2018 | geändert | 2018/4-05 |
+| § 16 Abs. 2 | 07.11.2017 | 01.08.2018 | geändert | 2018/4-05 |
+| § 17 | 07.11.2017 | 01.08.2018 | Titel geändert | 2018/4-05 |
+| § 17 Abs. 1 | 07.11.2017 | 01.08.2018 | aufgehoben | 2018/4-05 |
+| § 17 Abs. 3 | 07.11.2017 | 01.08.2018 | geändert | 2018/4-05 |
+| § 17 Abs. 4 | 07.11.2017 | 01.08.2018 | geändert | 2018/4-05 |
+| § 18 Abs. 2 | 07.11.2017 | 01.08.2018 | geändert | 2018/4-05 |
+| § 18 Abs. 2<sup>bis</sup> | 07.11.2017 | 01.08.2018 | eingefügt | 2018/4-05 |
+| § 20 Abs. 2 | 07.11.2017 | 01.08.2018 | geändert | 2018/4-05 |
+| § 22 Abs. 3 | 07.11.2017 | 01.08.2018 | geändert | 2018/4-05 |
 | Titel 5. | 05.06.2012 | 01.08.2013 | aufgehoben | 2013/1-09 |
 | § 26 | 05.06.2012 | 01.08.2013 | aufgehoben | 2013/1-09 |
+| § 28 Abs. 1 | 07.11.2017 | 01.08.2018 | aufgehoben | 2018/4-05 |
 
-[^1]: SR 0.142.112.681
-[^2]: SR 0.632.31
-[^3]: AGS Bd. 7 S. 251; Bd. 8 S. 758; Bd. 12 S. 525; Bd. 13 S. 42
-[^4]: RRB vom 2. Mai 2007
+[^1]: SAR 471.500
+[^2]: SR 0.142.112.681
+[^3]: SR 0.632.31
+[^4]: AGS Bd. 7 S. 251; Bd. 8 S. 758; Bd. 12 S. 525; Bd. 13 S. 42
+[^5]: RRB vom 2. Mai 2007
