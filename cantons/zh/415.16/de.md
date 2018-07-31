@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "415.16"
 title: "Verordnung über die Forschung und Lehre der Universität im Gesundheitsbereich"
 lang: "de"
-version: "2004-01-01"
-source: "https://zh.odat.ch/cc/415.16-043.html"
+version: "2018-08-01"
+source: "https://zh.odat.ch/cc/415.16-101.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22602"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -22,37 +22,113 @@ beschliesst:
 
 # A. Allgemeines
 
-###### § 1 Ziel
+###### § 1[^3] Ziel
 
-Die Universität, die Gesundheitsdirektion und die Vertragsspitäler arbeiten zusammen, um eine hoch stehende medizinische Forschung, Lehre, akademische Nachwuchsförderung sowie medizinische Dienstleistung zu gewährleisten.
+Die Universität und die Vertragsspitäler gemäss § 6 Abs. 2 gewährleisten in enger Zusammenarbeit eine hochstehende medizinische Forschung und Lehre, akademische Nachwuchsförderung sowie Gesundheitsversorgung.
 
-# B. Verträge über die Forschungs- und Lehrleistungen
+###### § 1a[^4] Netzwerk Universitäre Medizin Zürich
+
+<sup>1</sup> Die Universität und die Vertragsspitäler bilden für ihre Zusammenarbeit das Netzwerk Universitäre Medizin Zürich (UMZH).
+
+<sup>2</sup> Die ETH Zürich ist Partnerin des Netzwerkes mit gleichen Rechten und Pflichten und nimmt Einsitz in die Gremien gemäss §§ 1 b und 1 d.
+
+<sup>3</sup> Dem Netzwerk können weitere Institutionen assoziiert werden.
+
+# B. Organisation UMZH[^4]
+
+###### § 1b[^4] Beirat – a. Zusammensetzung
+
+<sup>1</sup> Der Beirat setzt sich aus je einer Vertretung der strategischen Organe der Universität, der Vertragsspitäler und der ETH Zürich (UMZH-Institutionen) zusammen. Die Vertretung der Universität hat den Vorsitz.
+
+<sup>2</sup> Die Direktorin oder der Direktor Universitäre Medizin sowie je eine Vertretung der Bildungsdirektion und der Gesundheitsdirektion nehmen an den Sitzungen des Beirates mit beratender Stimme teil.
+
+###### § 1c[^4] b. Funktion und Aufgaben
+
+<sup>1</sup> Der Beirat ist das oberste Organ der UMZH. Er fördert die Ausrichtung der UMZH-Institutionen auf eine gemeinsame Dachstrategie in Forschung und Lehre, Nachwuchsförderung und Gesundheitsversorgung.
+
+<sup>2</sup> Der Beirat
+
+- 1. legt die UMZH-Dachstrategie fest und empfiehlt den UMZH-Institutionen die Ausrichtung ihrer Strategie darauf,
+- 2. entwickelt die UMZH und ihre Organisation weiter,
+- 3. entscheidet über die Assoziierung weiterer Institutionen an das Netzwerk UMZH.
+
+<sup>3</sup> Der Beirat regelt seine Organisation und die Behandlung seiner Geschäfte.
+
+###### § 1d[^4] Koordinationsgremium – a. Zusammensetzung
+
+<sup>1</sup> Das Koordinationsgremium setzt sich zusammen aus:
+
+- 1. folgenden Vertretungen der Universität:
+  - a. dem Direktorium gemäss § 1 f,
+  - b. einer weiteren Vertretung der Medizinischen Fakultät,
+  - c. einer Vertretung der Mathematisch-naturwissenschaftlichen Fakultät,
+- 2. je einer Vertretung der operativen Leitungsorgane der weiteren UMZH-Institutionen.
+
+<sup>2</sup> Das Universitätsspital Zürich kann eine zusätzliche Vertretung bestimmen.
+
+<sup>3</sup> Die UMZH-Institutionen bezeichnen als Mitglied des Koordinationsgremiums eine Person, die in ihrer Institution für Forschung und Lehre im Gesundheitsbereich verantwortlich ist.
+
+<sup>4</sup> Die Direktorin oder der Direktor Universitäre Medizin hat den Vorsitz des Koordinationsgremiums. Dieses kann zur Behandlung einzelner Geschäfte Fachpersonen beiziehen und Arbeitsgruppen einsetzen.
+
+###### § 1e[^4] b. Funktion und Aufgaben
+
+<sup>1</sup> Das Koordinationsgremium ist das operative Leitungsorgan der UMZH. Es erarbeitet die Grundlagen für die Koordination der von den UMZH-Institutionen erbrachten Leistungen in Forschung und Lehre, Nachwuchsförderung und Gesundheitsversorgung.
+
+<sup>2</sup> Das Koordinationsgremium
+
+- 1. erarbeitet die UMZH-Dachstrategie zuhanden des Beirates,
+- 2. konkretisiert die UMZH-Dachstrategie zuhanden der UMZH-Institutionen,
+- 3. erstellt Entscheidungsgrundlagen über finanzielle, infrastrukturelle und personelle Folgen der UMZH-Dachstrategie unter Einbezug der Lehrstuhlplanung zuhanden der Leitungsorgane der UMZH-Institutionen,
+- 4. koordiniert die Planung der medizinischen Infrastruktur und der Plattformen für klinische Forschung,
+- 5. erarbeitet Kriterien und Qualitätsstandards für die Anerkennung von Institutionen als Vertragsspitäler,
+- 6. unterstützt den Beirat bei der Weiterentwicklung der UMZH und ihrer Organisation,
+- 7. beantragt zuhanden des Beirates die Assoziierung weiterer Institutionen an das Netzwerk UMZH.
+
+<sup>3</sup> Das Koordinationsgremium regelt seine Organisation und die Behandlung seiner Geschäfte.
+
+###### § 1f[^4] Direktorium
+
+<sup>1</sup> Die Direktorin oder der Direktor Universitäre Medizin sowie die Dekanin oder der Dekan der Medizinischen Fakultät und deren oder dessen Stellvertretung bilden das Direktorium.
+
+<sup>2</sup> Die Direktorin oder der Direktor Universitäre Medizin hat den Vorsitz im Direktorium und vertritt die UMZH gegen aussen.
+
+<sup>3</sup> Die Direktorin oder der Direktor Universitäre Medizin
+
+- 1. bereitet die Geschäfte des Koordinationsgremiums vor,
+- 2. erarbeitet die Verträge gemäss § 4,
+- 3. sichert den Prozess zur Erstellung und Umsetzung der UMZH-Dachstrategie,
+- 4. stellt die Einhaltung der akademischen Standards durch die Vertragsspitäler sicher,
+- 5. beantragt die Zuweisung der universitären Mittel zur Abgeltung der Leistungen der UMZH-Institutionen in Forschung und Lehre zuhanden der zuständigen Gremien.
+
+<sup>4</sup> Für die Organisation des Direktoriums gilt das Organisationsreglement der Medizinischen Fakultät[^5].
+
+# C.[^3] Verträge über die Forschungs- und Lehrleistungen
 
 ## I. Grundlagen
 
 ###### § 2 Leistungsauftrag der Universität
 
-Die Universität sorgt für eine hoch stehende Forschung und Lehre, einschliesslich der universitären Weiter- und Fortbildung. Im Bereich der Lehre richten sich die Leistungen nach der eidgenössischen Medizinalgesetzgebung.
+<sup>1</sup> Die Universität sorgt für eine hochstehende[^3] Forschung und Lehre, einschliesslich der universitären Weiter- und Fortbildung. Im Bereich der Lehre richten sich die Leistungen nach der eidgenössischen Medizinalgesetzgebung.
 
-Über diesen Grundauftrag hinaus setzt sich die Universität für den akademischen Nachwuchs ein und fördert besondere Forschungsvorhaben unter Berücksichtigung ihrer Qualität und strategischen Ausrichtung sowie besondere Lehrleistungen.
+<sup>2</sup> Über diesen Grundauftrag hinaus setzt sich die Universität für den akademischen Nachwuchs ein und fördert besondere Forschungsvorhaben unter Berücksichtigung ihrer Qualität und strategischen Ausrichtung sowie besondere Lehrleistungen.
 
-Sie evaluiert regelmässig die Leistungen in Forschung, Lehre sowie universitärer Weiter- und Fortbildung anhand von Qualitätsindikatoren wie namentlich Publikationen in Fachzeitschriften, Zitationen, Erhalt kompetitiver Drittmittel, Auszeichnungen sowie Befragungen. Auf Grund der Evaluationsergebnisse legt sie Art, Menge und Umfang der universitären Leistungen in den Vertragsspitälern fest.
+<sup>3</sup> Sie evaluiert regelmässig die Leistungen in Forschung, Lehre sowie universitärer Weiter- und Fortbildung anhand von Qualitätsindikatoren wie namentlich Publikationen in Fachzeitschriften, Zitationen, Erhalt kompetitiver Drittmittel, Auszeichnungen sowie Befragungen. Aufgrund der Evaluationsergebnisse legt sie Art, Menge und Umfang der universitären Leistungen in den Vertragsspitälern fest.
 
-Sie unterstützt die Gesundheitsdirektion und die Vertragsspitäler bei der Sicherstellung einer hoch stehenden Gesundheits- und Patientenversorgung.
+<sup>4</sup> Sie unterstützt die Gesundheitsdirektion und die Vertragsspitäler bei der Sicherstellung einer hochstehenden[^3] Gesundheits- und Patientenversorgung.
 
 ###### § 3 Leistungsauftrag der Gesundheitsdirektion und der Vertragsspitäler
 
-Die Gesundheitsdirektion und die Vertragsspitäler stellen eine hoch stehende Gesundheits- und Patientenversorgung gemäss Gesundheitsgesetzgebung sicher. Darüber hinaus fördern sie im Rahmen des Bedarfs besondere Dienstleistungen sowie die spezialisierte und hoch spezialisierte Medizin.
+<sup>1</sup> Die Gesundheitsdirektion und die Vertragsspitäler stellen eine hochstehende[^3] Gesundheits- und Patientenversorgung gemäss Gesundheitsgesetzgebung sicher. Darüber hinaus fördern sie im Rahmen des Bedarfs besondere Dienstleistungen sowie die spezialisierte und hoch spezialisierte Medizin.
 
-Sie schaffen ein optimales Umfeld zur Ausübung von universitärer Forschung, Lehre und Dienstleistung und unterstützen die Universität bei der Erbringung dieser Leistungen.
+<sup>2</sup> Sie schaffen ein optimales Umfeld zur Ausübung von universitärer Forschung, Lehre und Dienstleistung und unterstützen die Universität bei der Erbringung dieser Leistungen.
 
 ## II. Abschluss
 
 ###### § 4 Vertragsparteien
 
-Die Verträge werden zwischen der Universität und der Gesundheitsdirektion oder öffentlichen und privaten Spitälern mit Rechtspersönlichkeit abgeschlossen.
+<sup>1</sup> Die Verträge werden zwischen der Universität und der Gesundheitsdirektion oder öffentlichen und privaten Spitälern mit Rechtspersönlichkeit abgeschlossen.
 
-Sie bedürfen der Genehmigung durch den Universitätsrat.
+<sup>2</sup> Sie bedürfen der Genehmigung durch den Universitätsrat.
 
 ## III. Inhalt
 
@@ -60,52 +136,56 @@ Sie bedürfen der Genehmigung durch den Universitätsrat.
 
 Die Verträge legen die zu erbringenden Leistungen fest und regeln die Entschädigung.
 
-###### § 6 Leistungserbringer
+###### § 6[^3] Leistungserbringer
 
-Leistungserbringer der Universität sind:
+<sup>1</sup> Leistungserbringer der Universität sind:
 
 - 1. im klinischen Bereich:
-  - a) Zentrum für Zahn-, Mund- und Kieferheilkunde,
-  - b) in den Spitälern tätige Professorinnen und Professoren;
+  - a. Zentrum für Zahnmedizin,
+  - b. in den Spitälern tätige Professorinnen und Professoren;
 - 2. im nicht klinischen Bereich namentlich folgende Organisationseinheiten:
-  - a) Institut für medizinische Genetik,
-  - b) Institut für medizinische Mikrobiologie,
-  - c) Institut für Rechtsmedizin,
-  - d) Institut für Sozial- und Präventivmedizin,
-  - e) Institut für medizinische Virologie. Leistungserbringer der Gesundheitsdirektion sind:
-- 1. Universitätsspital Zürich,
-- 2. Psychiatrische Universitätsklinik,
-- 3. Zentrum für Kinder- und Jugendpsychiatrie. Private Leistungserbringer sind:
-- 1. Universitäts-Kinderspital Zürich,
-- 2. Universitätsklinik Balgrist (Orthopädische Universitätsklinik Balgrist und Schweizerisches Paraplegikerzentrum).
+  - a. Institut für medizinische Genetik,
+  - b. Institut für medizinische Mikrobiologie,
+  - c. Institut für Rechtsmedizin,
+  - d. Institut für Epidemiologie, Biostatistik und Prävention,
+  - e. Institut für medizinische Virologie.
+
+<sup>2</sup> Als Vertragsspitäler erbringen Leistungen:
+
+- 1. das Universitätsspital Zürich,
+- 2. die Psychiatrische Universitätsklinik,
+- 3. das Universitäts-Kinderspital Zürich,
+- 4. die Universitätsklinik Balgrist (Orthopädische Universitätsklinik Balgrist und Schweizerisches Paraplegikerzentrum).
 
 ###### § 7 Entschädigung der Vertragsspitäler – 1. Grundbetrag
 
-Die Universität erstattet den Spitälern einen Grundbetrag. Dieser deckt vorbehältlich Abs. 2 den Personal- und Sachaufwand, der den Spitälern durch die Unterstützung von universitärer Forschung, Lehre sowie Weiter- und Fortbildung gemäss § 2 Abs. 1 entsteht.
+<sup>1</sup> Die Universität erstattet den Spitälern einen Grundbetrag. Dieser deckt vorbehältlich Abs. 2 den Personal- und Sachaufwand, der den Spitälern durch die Unterstützung von universitärer Forschung, Lehre sowie Weiter- und Fortbildung gemäss § 2 Abs. 1 entsteht.
 
-Die Lehraufträge werden von der Universität ausserhalb des Grundbetrags entschädigt.
+<sup>2</sup> Die Lehraufträge werden von der Universität ausserhalb des Grundbetrags entschädigt.
 
-Der Grundbetrag wird grundsätzlich im Rahmen einer Vollkostenrechnung anhand der in den Spitalrechnungen ausgewiesenen Personal- und Sachkosten ermittelt. Kostenträger sind:
+<sup>3</sup> Der Grundbetrag wird grundsätzlich im Rahmen einer Vollkostenrechnung anhand der in den Spitalrechnungen ausgewiesenen Personal- und Sachkosten ermittelt. Kostenträger sind:
 
 - 1. Forschung,
 - 2. Lehre Vorklinik und Klinik,
-- 3. universitäre Weiter- und Fortbildung. Die Vertragsparteien überprüfen den Grundbetrag in regelmässigen Abständen in Absprache mit der Bildungsdirektion. In begründeten Fällen sind ausserordentliche Anpassungen möglich.
+- 3. universitäre Weiter- und Fortbildung.
+
+<sup>4</sup> Die Vertragsparteien überprüfen den Grundbetrag in regelmässigen Abständen in Absprache mit der Bildungsdirektion. In begründeten Fällen sind ausserordentliche Anpassungen möglich.
 
 ###### § 8 2. Zusatzbetrag
 
-Die Universität stellt den Spitälern projektbezogen einen Zusatzbetrag für jenen Teil der Leistungen bereit, mit denen sie die Universität bei der Erbringung der Leistungen gemäss § 2 Abs. 2 unterstützen.
+<sup>1</sup> Die Universität stellt den Spitälern projektbezogen einen Zusatzbetrag für jenen Teil der Leistungen bereit, mit denen sie die Universität bei der Erbringung der Leistungen gemäss § 2 Abs. 2 unterstützen.
 
-Der Zusatzbetrag wird auf Grund von Projektanträgen der Professorinnen und Professoren zugeteilt. Die Projektdauer beträgt in der Regel drei Jahre. Verlängerungen und Verkürzungen sind möglich.
+<sup>2</sup> Der Zusatzbetrag wird aufgrund von Projektanträgen der Professorinnen und Professoren zugeteilt. Die Projektdauer beträgt in der Regel drei Jahre. Verlängerungen und Verkürzungen sind möglich.
 
-###### § 9 Entschädigung der Universität
+###### § 9[^3] Entschädigung der Universität
 
-Die Gesundheitsdirektion entschädigt die Universität für die vertraglich vereinbarten Leistungen, die das Zentrum für Zahn-, Mund- und Kieferheilkunde und die nicht klinischen Organisationseinheiten im Auftrag der Gesundheitsdirektion im Dienste einer hoch stehenden Gesundheitsversorgung gemäss § 3 Abs. 1 erbringen.
+Die Gesundheitsdirektion entschädigt die Universität für die vertraglich vereinbarten Leistungen, die das Zentrum für Zahnmedizin und die nicht klinischen Organisationseinheiten im Auftrag der Gesundheitsdirektion im Dienste einer hochstehenden Gesundheitsversorgung gemäss § 3 Abs. 1 erbringen.
 
 ###### § 10 Zuordnung von Drittmitteln
 
 Für Forschung und Lehre zur Verfügung gestellte Drittmittel werden der Universität zugeordnet. Bei unklarem Verwendungszweck einigen sich die Universitätsleitung und die Spitalträgerschaft über die Zuordnung.
 
-# C. Personal
+# D.[^3] Personal
 
 ###### § 11 Spitalangestellte
 
@@ -131,67 +211,70 @@ Die Behandlung von Patientinnen und Patienten im Privatpatientenstatus gegen zus
 
 ###### § 15 Erfindungen
 
-Für Erfindungen, die in Vertragsspitälern gemacht werden, gilt die Personalverordnung der Universität[^3].
+Für Erfindungen, die in Vertragsspitälern gemacht werden, gilt die Personalverordnung der Universität[^6].
 
-# D. Lehrstühle
+# E.[^3] Lehrstühle
 
 ###### § 16 Grundsatz
 
-Das Verfahren zur Planung, Besetzung und Ausstattung von Lehrstühlen im Gesundheitsbereich richtet sich vorbehältlich der Bestimmungen dieses Abschnitts nach dem für die Universität anwendbaren Recht.
+<sup>1</sup> Das Verfahren zur Planung, Besetzung und Ausstattung von Lehrstühlen im Gesundheitsbereich richtet sich vorbehältlich der Bestimmungen dieses Abschnitts nach dem für die Universität anwendbaren Recht.
 
-Die Lehrstühle des Zentrums für Zahn-, Mund- und Kieferheilkunde sind denjenigen nicht klinischer Organisationseinheiten gleichgestellt.
+<sup>2</sup> Die Lehrstühle des Zentrums für Zahnmedizin sind denjenigen nicht klinischer Organisationseinheiten gleichgestellt.[^3]
 
 ###### § 17 Lehrstuhlplanung
 
-Die Universitätsleitung einigt sich mit der Spitalträgerschaft im Rahmen der Lehrstuhlplanung über die Ausrichtung der zu besetzenden Lehrstühle klinischer Organisationseinheiten.
+<sup>1</sup> Die Universitätsleitung einigt sich mit der Spitalträgerschaft im Rahmen der Lehrstuhlplanung über die Ausrichtung der zu besetzenden Lehrstühle klinischer Organisationseinheiten. Das Koordinationsgremium UMZH wird in die Planungsarbeiten einbezogen.[^3]
 
-Die Universitätsleitung legt in Zusammenarbeit mit der Spitaldirektion die Ausstattung dieser Lehrstühle fest.
+<sup>2</sup> Die Universitätsleitung legt in Zusammenarbeit mit der Spitaldirektion die Ausstattung dieser Lehrstühle fest.
 
-Die Lehrstuhlplanung bei nicht klinischen Organisationseinheiten, die für die Gesundheitsversorgung von massgeblicher Bedeutung sind, erfolgt nach Anhörung der Gesundheitsdirektion.
+<sup>3</sup> Die Lehrstuhlplanung bei nicht klinischen Organisationseinheiten, die für die Gesundheitsversorgung von massgeblicher Bedeutung sind, erfolgt nach Anhörung der Gesundheitsdirektion.
 
 ###### § 18 Ordentliches Berufungsverfahren
 
-Genehmigt der Universitätsrat die Lehrstuhlplanung, kann das Berufungsverfahren eröffnet werden.
+<sup>1</sup> Genehmigt der Universitätsrat die Lehrstuhlplanung, kann das Berufungsverfahren eröffnet werden.
 
-Die Universitätsleitung setzt auf Antrag der Medizinischen Fakultät eine Berufungskommission ein.
+<sup>2</sup> Die Universitätsleitung setzt auf Antrag der Direktorin oder des Direktors Universitäre Medizin eine Berufungskommission ein.[^3]
 
-Für die Besetzung von Lehrstühlen klinischer Organisationseinheiten setzt sich die Berufungskommission aus Vertreterinnen und Vertretern der Medizinischen Fakultät und der Spitaldirektion, Ständedelegierten sowie in der Regel mindestens einer externen Expertin oder einem externen Experten zusammen.
+<sup>3</sup> Für die Besetzung von Lehrstühlen klinischer Organisationseinheiten setzt sich die Berufungskommission aus Vertreterinnen und Vertretern der Medizinischen Fakultät und der Spitaldirektion, Ständedelegierten sowie aus mindestens zwei externen Expertinnen oder Experten zusammen.[^3]
 
-Die Besetzung von Lehrstühlen nicht klinischer Organisationseinheiten, die für die Gesundheitsversorgung von massgeblicher Bedeutung sind, erfolgt nach Anhörung der Gesundheitsdirektion.
+<sup>4</sup> Die Besetzung von Lehrstühlen nicht klinischer Organisationseinheiten, die für die Gesundheitsversorgung von massgeblicher Bedeutung sind, erfolgt nach Anhörung der Gesundheitsdirektion.
 
-###### § 19 Direktberufungsverfahren
+###### § 19[^3] Direktberufungsverfahren
 
-In dringenden Fällen kann die Medizinische Fakultät im Einvernehmen mit der Universitätsleitung und der Spitalträgerschaft ein Direktberufungsverfahren ohne Evaluation mehrerer Kandidatinnen und Kandidaten einleiten.
+In begründeten Fällen kann die Direktorin oder der Direktor Universitäre Medizin im Einvernehmen mit der Universitätsleitung und der Spitalträgerschaft ein Direktberufungsverfahren ohne Evaluation mehrerer Kandidatinnen und Kandidaten einleiten.
 
 ###### § 20 Berufungsverhandlungen
 
-Die Universitätsleitung führt die Berufungsverhandlungen für Lehrstühle klinischer Organisationseinheiten im Einvernehmen mit der Spitalträgerschaft.
+<sup>1</sup> Die Universitätsleitung führt die Berufungsverhandlungen für Lehrstühle klinischer Organisationseinheiten im Einvernehmen mit der Spitalträgerschaft.
 
-Die Berufungsverhandlungen umfassen auch die Ernennung als Direktorin oder Direktor einer klinischen Organisationseinheit und die Regelung der Behandlung von Patientinnen und Patienten im Privatpatientenstatus.
+<sup>2</sup> Die Berufungsverhandlungen umfassen auch die Ernennung als Direktorin oder Direktor einer klinischen Organisationseinheit und die Regelung der Behandlung von Patientinnen und Patienten im Privatpatientenstatus.
 
-# E. Organisationseinheiten
+# F.[^3] Organisationseinheiten
 
 ###### § 21 Schaffung und Aufhebung
 
 Die Schaffung und Aufhebung von Organisationseinheiten erfolgt im gegenseitigen Einvernehmen
 
 - 1. der Trägerschaft des betreffenden Vertragsspitals und der Universität bei klinischen Organisationseinheiten, namentlich Departementen und Kliniken,
-- 2. der Gesundheitsdirektion und der Universität beim Zentrum für Zahn-, Mund- und Kieferheilkunde sowie bei nicht klinischen Organisationseinheiten, die für die Gesundheitsversorgung von massgeblicher Bedeutung sind, namentlich Instituten.
+- 2. [^3] der Gesundheitsdirektion und der Universität beim Zentrum für Zahnmedizin sowie bei nicht klinischen Organisationseinheiten, die für die Gesundheitsversorgung von massgeblicher Bedeutung sind, namentlich Instituten.
 
 ###### § 22 Direktion
 
-Die Spitalträgerschaft ernennt im Einvernehmen mit der Universitätsleitung die Direktorin oder den Direktor einer klinischen Organisationseinheit, regelt deren oder dessen Rechte und Pflichten und setzt die Direktionszulage fest.
+<sup>1</sup> Die Spitalträgerschaft ernennt im Einvernehmen mit der Universitätsleitung die Direktorin oder den Direktor einer klinischen Organisationseinheit, regelt deren oder dessen Rechte und Pflichten und setzt die Direktionszulage fest.
 
-Direktorin oder Direktor einer Organisationseinheit nach § 21 ist in der Regel eine Lehrstuhlinhaberin oder ein Lehrstuhlinhaber.
+<sup>2</sup> Direktorin oder Direktor einer Organisationseinheit nach § 21 ist in der Regel eine Lehrstuhlinhaberin oder ein Lehrstuhlinhaber.
 
-Kommt im Rahmen des Berufungsverfahrens keine Einigung zu Stande und wird die medizinische Versorgung dadurch gefährdet, kann die Gesundheitsdirektion dem Regierungsrat Antrag auf die vorübergehende Besetzung der Direktion einer klinischen Organisationseinheit stellen.
+<sup>3</sup> Kommt im Rahmen des Berufungsverfahrens keine Einigung zu Stande und wird die medizinische Versorgung dadurch gefährdet, kann die Gesundheitsdirektion dem Regierungsrat Antrag auf die vorübergehende Besetzung der Direktion einer klinischen Organisationseinheit stellen.
 
-# F. Schlussbestimmung
+# G.[^3] Schlussbestimmung
 
 ###### § 23 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2004 in Kraft.
 
 [^1]: OS 58, 82.
-[^2]: 415.11.
-[^3]: 415.21.
+[^2]: LS 415.11.
+[^3]: Fassung gemäss RRB vom 31. Januar 2018 (OS 73, 133; ABl 2018-02-09). In Kraft seit 1. August 2018.
+[^4]: Eingefügt durch RRB vom 31. Januar 2018 (OS 73, 133; ABl 2018-02-09). In Kraft seit 1. August 2018.
+[^5]: LS 415.431.
+[^6]: LS 415.21.
