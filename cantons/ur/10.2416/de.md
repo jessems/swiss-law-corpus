@@ -1,321 +1,180 @@
 ---
 jurisdiction: "UR"
 number: "10.2416"
-title: "REGLEMENT über die Maturaarbeit an der Kantonalen Mittelschule Uri"
+title: "Reglement über die Maturaarbeit an der Kantonalen Mittelschule Uri"
 lang: "de"
-version: "2017-08-01"
-source: "https://www.lexfind.ch/tolv/90600/de"
+version: "2018-08-01"
+source: "https://rechtsbuch.ur.ch/api/de/texts_of_law/10.2416/versions/1079/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18240"
-format: "pdf"
+format: "lexwork"
 ---
 
 10.2416
-REGLEMENT
-über die Maturaarbeit an der Kantonalen Mittelschule Uri
-(vom 22. Juni 2009 1 ; Stand am 1. August 2017)
+
+Reglement<br>über die Maturaarbeit an der Kantonalen Mittelschule Uri
+
+Vom 18.05.2018 (Stand 01.08.2018)
 
 Der Mittelschulrat,
-gestützt auf Artikel 28a des Reglements vom 5. September 2002 über die
-Maturitätsprüfungen an der Kantonalen Mittelschule Uri (MPR) 2 ,
+
+gestützt auf Artikel 27 Buchstabe b der Verordnung vom 5. April 2000 über die Kantonale Mittelschule Uri (Mittelschulverordnung, RB 10.2401),
+
 beschliesst:
-1. Abschnitt:
 
-Ziel
+# 1 Allgemeine Bestimmungen
 
-Artikel 1
+###### Artikel 1 Zweck und Geltungsbereich
 
-Zweck der Arbeit
+<sup>1</sup> Dieses Reglement regelt die Maturaarbeit als Voraussetzung für die Zulassung zu den Maturitätsprüfungen an der Kantonalen Mittelschule Uri.
 
-Die Maturaarbeit soll die Lernenden unterstützen, das Erstellen selbstständiger Arbeiten zu erlernen und sich darin zu verbessern.
-2. Abschnitt:
+###### Artikel 2 Grundsatz
 
-Begriff und Aufgabe
+<sup>1</sup> Die Schülerinnen und Schüler müssen, um zu den Maturitätsprüfungen zugelassen zu werden, allein oder zu zweit eine grössere, eigenständige, schriftliche oder schriftlich kommentierte Maturaarbeit erstellen und mündlich präsentieren.
 
-Artikel 2
+<sup>2</sup> Repetentinnen oder Repetenten des Maturajahres ist es freigestellt, bis zum Abgabetermin im Repetitionsjahr eine neue Maturaarbeit zu verfassen.
 
-Begriff
+###### Artikel 3 Ziel der Maturaarbeit
 
-Die Maturaarbeit besteht aus drei Teilen: der Arbeit, dem Arbeitsprozess
-und der Präsentation.
-Artikel 3 3
+<sup>1</sup> Die Maturaarbeit soll die Schülerinnen und Schüler unterstützen, das Erstellen selbstständiger Arbeiten zu erlernen und sich darin zu verbessern.
 
-Aufgabe
-a) Grundsatz
+###### Artikel 4 Aufbau der Maturaarbeit
 
-1 Schülerinnen und Schüler müssen, um zur Maturitätsprüfung zugelassen
+<sup>1</sup> Die Maturaarbeit besteht aus den folgenden drei Teilen:
 
-zu werden, allein oder zu zweit eine grössere, eigenständige, schriftliche
-oder schriftlich kommentierte Arbeit (im Folgenden: Maturaarbeit) erstellen
-und mündlich präsentieren.
-2 Repetentinnen oder Repetenten des Maturajahres ist es freigestellt, ab
-Ende Juni bis zum Abgabetermin im Repetitionsjahr eine neue Maturaarbeit
-zu verfassen.
+- a) der schriftlichen Arbeit
+- b) dem Arbeitsprozess und
+- c) der mündlichen Präsentation
 
-___________
-1
+###### Artikel 5 Inhalt
 
-AB vom 17. Juli 2009
-RB 10.2414
-3
-Fassung gemäss MSRB vom 20. Januar 2011, in Kraft gesetzt auf den 20. Januar 2011
-(AB vom 8. April 2011).
-2
+<sup>1</sup> Die Schülerinnen und Schüler:
 
-1
+- a) stellen sich eine angemessene Aufgabe, definieren die Ziele der Arbeit und wählen ein sinnvolles methodisches Vorgehen
+- b) arbeiten über einen längeren Zeitraum selbstständig, teilen die zur Verfügung stehende Zeit ein und nutzen sie zielgerecht
+- c) setzen sich mit dem eigenen Vorgehen und der eigenen Arbeit kritisch auseinander
+- d) halten die Ergebnisse der Arbeit schriftlich fest und kommentieren die Arbeitsprozesse
+- e) präsentieren und erläutern die Arbeit sachkundig
 
-10.2416
-Artikel 4
+<sup>2</sup> Die Maturaarbeit ist ohne erhebliche finanzielle Aufwendungen und ohne Beizug zusätzlicher Personen zu erstellen.
 
-b) Inhalt
+###### Artikel 6 Umfang und Form
 
-1 Die Lernenden:
+<sup>1</sup> Die schriftliche Arbeit umfasst zwischen 3'500 und 7'000 Wörter.
 
-a) stellen sich eine angemessene Aufgabe, definieren die Ziele der Arbeit
-und wählen ein sinnvolles methodisches Vorgehen;
-b) arbeiten über einen längeren Zeitraum selbstständig, teilen die zur Verfügung stehende Zeit ein und nutzen sie zielgerichtet;
-c) setzen sich mit dem eigenen Vorgehen und der eigenen Arbeit kritisch
-auseinander;
-d) halten die Ergebnisse der Arbeit schriftlich fest und kommentieren die
-Arbeitsprozesse;
-e) präsentieren und erläutern die Arbeit sachkundig.
-2 Die Maturaarbeit ist grundsätzlich ohne ausserordentliche finanzielle Aufwendungen und ohne Beizug zusätzlicher Personen zu erfüllen.
-Artikel 5
+<sup>2</sup> Die Arbeitsergebnisse und ‑prozesse sind in schriftlicher Form festzuhalten.
 
-c) Umfang und Form
+# 2 Organisation
 
-1 Die Arbeit umfasst grundsätzlich zwischen 3 500 und 6 500 Wörter 4 . Part-
+###### Artikel 7 Schulleitung
 
-nerarbeiten umfassen mindestens 7 000 Wörter.
-2 Die Arbeitsergebnisse und -prozesse sind in schriftlicher Form festzuhalten.
-3 Für Arbeiten mit gestalterischem und musikalischem Schwerpunkt gelten
-fachspezifische Richtlinien.
-3. Abschnitt:
+<sup>1</sup> Die Schulleitung organisiert die Maturaarbeit.
 
-Organisation
+<sup>2</sup> Sie:
 
-Artikel 6
+- a) legt insbesondere den Zeitplan mit den Terminen für die Vorbereitung und Durchführung der Maturaarbeit fest
+- b) genehmigt das Thema der Maturaarbeit
+- c) weist die Begleitperson sowie die Korreferentin bzw. den Korreferenten der Schülerin oder dem Schüler zu
+- d) bewilligt Ausnahmen und
+- e) erlässt die erforderlichen Weisungen
 
-Schulleitung
+###### Artikel 8 Koordinationsgruppe Maturaarbeit
 
-1 Die Schulleitung organisiert die Maturaarbeit.
-2 Sie hat insbesondere den Zeitplan für die Vorbereitung und Durchführung
+<sup>1</sup> Die Schulleitung ernennt für die Qualitätssicherung und Qualitätsentwicklung der Maturaarbeit für jeweils zwei Jahre eine Koordinationsgruppe Maturaarbeit.
 
-der Maturaarbeit festzulegen und Ausnahmen zu bewilligen.
-Artikel 7
+<sup>2</sup> Die Koordinationsgruppe Maturaarbeit besteht aus einem Mitglied der Schulleitung und zwei bis vier Lehrpersonen.
 
-Koordinationsgruppe Maturaarbeit (KOG MATA) 5
+# 3 Ablauf
 
-1 Die Schulleitung ernennt für jeweils zwei Jahre eine «Koordinationsgruppe
+###### Artikel 9 Thema der Maturaarbeit und Begleitperson
 
-Maturaarbeit (KOG MATA)».
-2 Die KOG MATA besteht aus zwei bis vier Vertretungen der Lehrerschaft
+<sup>1</sup> Die Schülerinnen und Schüler wählen das Thema der Maturaarbeit und schlagen dieses der Schulleitung vor. Das Thema der Maturaarbeit muss sich an einem Maturafach orientieren.
 
-und einem Mitglied der Schulleitung. 6
-___________
-4
+<sup>2</sup> Sie können die betreuende Lehrperson beantragen. Es besteht jedoch kein Anspruch auf eine bestimmte Begleitperson.
 
-Dies entspricht ungefähr 10 bis 20 Schreibmaschinenseiten mit Schriftgrösse 12 (exkl.
-Tabellen, Abbildungen und Anhang mit Ergänzungsmaterial).
-5
-Fassung gemäss MSRB vom 20. Januar 2011, in Kraft gesetzt auf den 20. Januar 2011
-(AB vom 8. April 2011).
-6
-Fassung gemäss MSRB vom 20. Januar 2011, in Kraft gesetzt auf den 20. Januar 2011
-(AB vom 8. April 2011).
+###### Artikel 10 Betreuung
 
-2
+<sup>1</sup> Die Schülerinnen und Schüler werden bei der Maturaarbeit von Lehrpersonen begleitet, die an der Kantonalen Mittelschule unterrichten. In der Regel übernimmt eine einzelne Lehrperson die Betreuung.
 
-10.2416
-3 Sie ist verantwortlich für die Qualitätssicherung und die Qualitätsentwick-
+<sup>2</sup> Die Lehrpersonen bewerten die schriftliche Arbeit, den Arbeitsprozess und die Präsentation.
 
-lung im Bereich der Maturaarbeiten. Ihre diesbezüglichen Projekte werden
-mit den Zielsetzungen der Schulleitung und den Anliegen der Lehrpersonen
-abgestimmt.
-4 Darüber hinaus berät die KOG MATA die Schulleitung bei deren Zuständigkeiten um die Maturaarbeit. 7
-4. Abschnitt:
+###### Artikel 11 Bewertungsvertrag
 
-Ablauf
+<sup>1</sup> Die Schülerinnen und Schüler schliessen mit der Begleitperson einen Bewertungsvertrag ab.
 
-Artikel 8 8
+<sup>2</sup> Der Bewertungsvertrag hält die Beurteilungskriterien und die im Rahmen dieses Reglements vereinbarte Gewichtung der schriftlichen Arbeit, des Arbeitsprozesses und der Präsentation fest.
 
-Thema der Maturaarbeit und Begleitperson
+###### Artikel 12 Eigenständigkeitserklärung
 
-1 Die Schülerinnen und Schüler wählen den Themenbereich der gewünsch-
+<sup>1</sup> Die Schülerin oder der Schüler gibt eine schriftliche Bestätigung mit Unterschrift ab, dass die Arbeit selbstständig erstellt wurde und alle Quellen angegeben wurden.
 
-ten Maturaarbeit und schlagen ihn der KOG MATA vor. Gleichzeitig können
-sie die betreuende Lehrperson beantragen; es besteht indessen kein Anspruch auf eine bestimmte Begleitperson.
-2 Die Themen und die zuständigen Lehrpersonen sind vor Ende des ersten
-Semesters der 5. Gymnasialklasse bestimmt. Der Rektor ordnet auf Antrag
-der KOG MATA die Begleitpersonen den Lernenden zu.
-Artikel 9
+<sup>2</sup> Die Eigenständigkeitserklärung ist als eigener Teil am Schluss der Maturaarbeit zu integrieren.
 
-Betreuung
+###### Artikel 13 Abgabetermin
 
-1 Die Lernenden werden von Lehrpersonen betreut, die an der Kantonalen
+<sup>1</sup> Die schriftliche Arbeit ist am zweiten Tag nach den Herbstferien der 6. Gymnasialklasse der Schulleitung abzugeben.
 
-Mittelschule Uri unterrichten. In der Regel übernimmt eine einzelne Lehrperson die Betreuung.
-2 Die Lehrpersonen begleiten und beraten die Lernenden. Sie bewerten die
-Arbeit, den Arbeitsprozess und die Präsentation.
-3 Die Lernenden schliessen mit der betreuenden Lehrperson einen Begleitvertrag ab, der die Beurteilungskriterien und die im Rahmen dieses Reglements vereinbarte Gewichtung der Arbeit, des Arbeitsprozesses und der
-Präsentation festhält.
-Artikel 10
+###### Artikel 14 Präsentation
 
-Abgabe der Arbeit
+<sup>1</sup> Die Präsentation der Maturaarbeit dauert 20 Minuten, bei Partnerarbeiten 30 Minuten.
 
-Die Arbeit ist nach den Herbstferien der 6. Gymnasialklasse der Schulleitung abzugeben.
-Artikel 11
+# 4 Beurteilung
 
-Präsentation
+###### Artikel 15 Benotung
 
-1 Die Schulleitung legt die Termine für die Präsentation der Arbeiten fest.
-2 Die Präsentation dauert in der Regel 20 Minuten, bei Partnerarbeiten in
+<sup>1</sup> Die drei Teile der Maturaarbeit werden je einzeln in Viertelnoten benotet.
 
-der Regel 30 Minuten.
-___________
-7
+<sup>2</sup> Die Gesamtnote ergibt sich aus dem gewichteten Mittelwert der Note der schriftlichen Arbeit, des Arbeitsprozesses und der Präsentation. Die Benotung erfolgt in halben oder in ganzen Noten.
 
-Fassung gemäss MSRB vom 20. Januar 2011, in Kraft gesetzt auf den 20. Januar 2011
-(AB vom 8. April 2011).
-8
-Fassung gemäss MSRB vom 20. Januar 2011, in Kraft gesetzt auf den 20. Januar 2011
-(AB vom 8. April 2011).
+###### Artikel 16 Vorgehen
 
-3
+<sup>1</sup> Die Begleitperson benotet die schriftliche Arbeit, den Arbeitsprozess und die Präsentation. Die schriftliche Arbeit und die Präsentation werden zusätzlich durch eine Korreferentin oder einen Korreferenten beurteilt.
 
-10.2416
-Artikel 12 9
+<sup>2</sup> Die Begleitperson und die Korreferentin bzw. der Korreferent legen die Note fest. Bei Meinungsverschiedenheiten der Benotung der schriftlichen Arbeit oder der Präsentation gilt das arithmetische Mittel.
 
-Abschlussgespräch
+<sup>3</sup> Weicht die Benotung der schriftlichen Arbeit mehr als eine Note ab, holt die Schulleitung eine Drittmeinung ein. Massgebend ist in diesem Fall das arithmetische Mittel der drei Bewertungen.
 
-1 Innerhalb von zwei Wochen nach der Präsentation findet ein Abschluss-
+###### Artikel 17 Gewichtung
 
-gespräch statt.
-2 An diesem Gespräch können nach Bedarf noch Fragen zur Arbeit und zur
+<sup>1</sup> Die Gewichtung der Arbeit, des Arbeitsprozesses und der Präsentation hat sich in folgenden Bandbreiten zu bewegen:
 
-Präsentation gestellt werden. In diesem Fall ist die Anwesenheit der Koreferentin oder des Koreferenten erforderlich.
-3 Im Gespräch gibt die betreuende Lehrperson die Gesamtnote für die Maturaarbeit bekannt und begründet sie.
-5. Abschnitt:
+| Teilleistung | Gewichtung |
+|---|---|
+| Arbeitsprozess | 10–20 Prozent |
+| Schriftliche Arbeit | 60–80 Prozent |
+| Präsentation | 10–20 Prozent |
 
-Beurteilung
+<sup>2</sup> Partnerarbeiten werden grundsätzlich mit einer Note qualifiziert, es sei denn, im Beurteilungsvertrag werde eine individuelle Beurteilung vereinbart. Die Präsentation muss individuell bewertet werden.
 
-Artikel 13
+# 5 Disziplinarische Sanktionen und Rechtsschutz
 
-Grundsatz
+###### Artikel 18
 
-1 Die drei Teile der Maturaarbeit werden je einzeln benotet.
-2 Die Gesamtnote ergibt sich aus dem gewichteten Mittelwert der Note der
+<sup>1</sup> Die disziplinarischen Sanktionen bei Unregelmässigkeiten und der Rechtsschutz richten sich nach den Bestimmungen des Reglements über die Maturitätsprüfungen an der Kantonalen Mittelschule Uri (RB 10.2414).
 
-Arbeit, des Arbeitsprozesses und der Präsentation. Sie wird in halben oder
-in ganzen Noten ausgedrückt. 10
-Artikel 14 11
+# 6 Schlussbestimmungen
 
-Vorgehen
+###### Artikel 19 Aufhebung bisherigen Rechts
 
-1 Die betreuende Lehrperson benotet die Arbeit, den Arbeitsprozess und die
+<sup>1</sup> Das Reglement vom 22. Juni 2009 über die Maturaarbeit an der Kantonalen Mittelschule Uri wird aufgehoben.
 
-Präsentation. Arbeit und Präsentation werden zusätzlich durch eine Koreferentin oder einen Koreferenten beurteilt.
-2 Die betreuende Lehrperson schlägt der Koreferentin oder dem Koreferenten die Note vor. Bei Meinungsverschiedenheiten in der Benotung von Produkt und Präsentation gilt das arithmetische Mittel. Bei Abweichungen von
-mehr als einer Note holt die Schulleitung eine Drittmeinung ein.
-Artikel 15 12
+###### Artikel 20 Übergangsbestimmung
 
-Gewichtung
+<sup>1</sup> Für Schülerinnen und Schüler, die die Maturitätsprüfung vor dem Schuljahr 2019/20 ablegen, gilt das bisherige Recht.
 
-Die Gewichtung der Arbeit, des Arbeitsprozesses und der Präsentation hat
-sich in folgenden Bandbreiten zu bewegen:
-a) für Untersuchungen:
-Teilleistung
+###### Artikel 21 Inkrafttreten
 
-Gewichtung
+<sup>1</sup> Dieses Reglement tritt am 1. August 2018 in Kraft.
 
-Arbeitsprozess
+AB 25.05.2018
 
-10 – 20 %
+# Änderungstabelle - Nach Beschluss
 
-___________
-9
+| Beschluss | Inkrafttreten | Element | Änderung | CRS Fundstelle |
+|---|---|---|---|---|
+| 18.05.2018 | 01.08.2018 | Erlass | Erstfassung | AB 25.05.2018 |
 
-Fassung gemäss MSRB vom 21. September 2012, in Kraft gesetzt auf den 1. August
-2012 (AB vom 12. Oktober 2012).
-10
-Fassung gemäss MSRB vom 20. Januar 2011, in Kraft gesetzt auf den 20. Januar 2011
-(AB vom 8. April 2011).
-11
-Fassung gemäss MSRB vom 21. September 2012, in Kraft gesetzt auf den 1. August
-2012 (AB vom 12. Oktober 2012).
-12
-Fassung gemäss MSRB vom 20. Januar 2011, in Kraft gesetzt auf den 20. Januar 2011
-(AB vom 8. April 2011).
+# Änderungstabelle - Nach Artikel
 
-4
-
-10.2416
-Arbeit
-
-50 – 70 %
-
-Präsentation
-
-20 – 30 %
-
-b) für gestalterische und musikalische Arbeiten:
-Teilleistung
-
-Gewichtung
-
-Arbeitsprozess
-
-10 – 20 %
-
-Produkte (Werk und Portfolio)
-
-50 – 70 %
-
-Präsentation
-
-20 – 30 %
-
-c) für Partnerarbeiten:
-Partnerarbeiten werden grundsätzlich mit einer Note qualifiziert, es sei
-denn, im Beurteilungsvertrag werde eine individuelle Beurteilung vereinbart.
-Die Präsentation und der Prozess müssen individuell bewertet werden.
-Artikel 16 13
-6. Abschnitt:
-
-Schlussbestimmungen
-
-Artikel 17 14
-
-Rechtsmittel
-
-Der Rechtsschutz richtet sich nach den Bestimmungen des MPR.
-Artikel 18
-…
-
-Änderung bisherigen Rechts
-
-15
-
-Artikel 19
-
-Inkrafttreten
-
-1 Dieses Reglement tritt am 1. August 2009 in Kraft. Es gilt für Lernende, die
-
-im Schuljahr 2008/2009 oder in den Folgejahren die dritte Gymnasialklasse
-besuchen.
-2 Für die übrigen Lernenden gilt das bisherige Recht.
-Im Namen des Mittelschulrats
-Der Präsident: Josef Arnold
-Der Sekretär: Dr. Ivo Frey
-___________
-13
-
-Aufgehoben durch MSRB vom 6. Juli 2017, in Kraft gesetzt auf den 1. August 2017 (AB
-vom 14. Juli 2017).
-14
-Fassung gemäss MSRB vom 20. Januar 2011, in Kraft gesetzt auf den 20. Januar 2011
-(AB vom 8. April 2011).
-15
-Die Änderungen wurden in den entsprechenden Erlass eingefügt.
-
-5
+| Element | Beschluss | Inkrafttreten | Änderung | CRS Fundstelle |
+|---|---|---|---|---|
+| Erlass | 18.05.2018 | 01.08.2018 | Erstfassung | AB 25.05.2018 |
