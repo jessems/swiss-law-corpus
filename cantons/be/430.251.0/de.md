@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "430.251.0"
 title: "Verordnung über die Anstellung der Lehrkräfte"
 lang: "de"
-version: "2017-08-01"
-source: "https://www.lexfind.ch/tolv/116804/de"
+version: "2018-08-01"
+source: "https://www.lexfind.ch/tolv/116809/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21258"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 über die Anstellung der Lehrkräfte (LAV)
-vom 28.03.2007 (Stand 01.08.2017)
+vom 28.03.2007 (Stand 01.08.2018)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 27 des Gesetzes vom 20. Januar 1993 über die Anstellung
@@ -533,7 +533,8 @@ b*
 für die Lehrkräfte und Schulleitungen der Sekundarstufe II und der höheren Fachschulen die gemäss Artikel 28 Absatz 1 und 2 für die Einstufung
 zuständige Stelle mit Zustimmung der Abteilung Personaldienstleistungen
 des Amtes für zentrale Dienste der Erziehungsdirektion,
-für die übrigen Lehrkräfte die Abteilung Personaldienstleistungen des Amtes für zentrale Dienste der Erziehungsdirektion nach Anhören des zuständigen Amtes.
+für die übrigen Lehrkräfte die Abteilung Personaldienstleistungen des
+Amtes für zentrale Dienste der Erziehungsdirektion nach Anhören des zuständigen Amtes.
 
 11
 
@@ -2947,6 +2948,8 @@ Beschluss
 15.02.2017
 15.02.2017
 05.07.2017
+30.05.2018
+30.05.2018
 
 42
 Inkrafttreten
@@ -2960,6 +2963,8 @@ Inkrafttreten
 01.08.2017
 01.08.2017
 01.08.2017
+01.08.2018
+01.08.2018
 
 Element
 Anhang 1
@@ -2972,6 +2977,8 @@ Anhang 1
 Anhang 1A
 Anhang 3A
 Titel 9.2b
+Anhang 1
+Anhang 1A
 
 Änderung
 Inhalt geändert
@@ -2984,6 +2991,8 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 geändert
+Inhalt geändert
+Inhalt geändert
 
 BAG-Fundstelle
 16-071
@@ -2996,6 +3005,8 @@ BAG-Fundstelle
 17-010
 17-010
 17-036
+18-044
+18-044
 
 43
 
@@ -3974,11 +3985,11 @@ Anhang 1
 Anhang 1
 Anhang 1
 Anhang 1
+Anhang 1
 Anhang 1A
 Anhang 1A
 Anhang 1A
-Anhang 2
-Anhang 2
+Anhang 1A
 Anhang 2
 
 430.251.0
@@ -4022,12 +4033,12 @@ Beschluss
 26.02.2014
 26.10.2016
 15.02.2017
+30.05.2018
 26.02.2014
 26.10.2016
 15.02.2017
+30.05.2018
 03.03.2010
-26.02.2014
-26.10.2016
 
 Inkrafttreten
 01.08.2015
@@ -4069,12 +4080,12 @@ Inkrafttreten
 01.08.2014
 01.08.2017
 01.08.2017
+01.08.2018
 01.08.2014
 01.08.2017
 01.08.2017
+01.08.2018
 01.08.2010
-01.08.2014
-01.08.2017
 
 Änderung
 geändert
@@ -4116,8 +4127,8 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
-eingefügt
 Inhalt geändert
+eingefügt
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -4163,15 +4174,17 @@ BAG-Fundstelle
 14-31
 16-071
 17-010
+18-044
 14-31
 16-071
 17-010
+18-044
 10-27
-14-31
-16-071
 
 430.251.0
 Element
+Anhang 2
+Anhang 2
 Anhang 3A
 Anhang 3A
 Anhang 3A
@@ -4185,6 +4198,8 @@ Anhang 4
 
 48
 Beschluss
+26.02.2014
+26.10.2016
 03.03.2010
 26.02.2014
 26.10.2016
@@ -4197,6 +4212,8 @@ Beschluss
 26.10.2016
 
 Inkrafttreten
+01.08.2014
+01.08.2017
 01.08.2010
 01.08.2014
 01.08.2017
@@ -4219,8 +4236,12 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
+Inhalt geändert
+Inhalt geändert
 
 BAG-Fundstelle
+14-31
+16-071
 10-27
 14-31
 16-071
@@ -4237,7 +4258,7 @@ BAG-Fundstelle
 430.251.0-A1
 
 Anhang 1 zu Artikel 27
-(Stand 01.08.2017)
+(Stand 01.08.2018)
 
 Gehaltsklassen
 Schultyp, Schulstufe oder Unterrichtsbereich
@@ -4247,10 +4268,12 @@ Primarstufe
 Sekundarstufe I (ohne erstes Jahr des gymnasialen Bildungsgangs unterrichtet an einer
 Mittelschule)
 Spezialunterricht Volksschule, Sonderschule (inkl. deren ambulante Dienste)
+1
+Co-Teaching Kindergarten, Basisstufe, Cycle élémentaire, Primarstufe
+Co-Teaching Sekundarstufe I
 Besondere Klasse Primarstufe, Sekundarstufe I
 Mittelschule inkl. erstes Jahr des gymnasialen Bildungsgangs
-1
-Gewerblich-industrielle Berufsfachschule: berufspraktischer Unterricht
+Gewerblich-industrielle Berufsfachschule: berufspraktischer Unterricht 2
 Gewerblich-industrielle Berufsfachschule: berufliche Grundbildung
 Berufsmatur, Handelsmittelschule
 Kaufmännische Berufsfachschule: Wirtschaft, Recht, Gesellschaft, Sprachen, Naturwissenschaften, Geschichte
@@ -4261,13 +4284,15 @@ Unterrichtsbegleitendes Personal
 
 1
 
-Lehrkräfte mit Diplom für eidg. dipl. Berufsfachschullehrer/-in: Gehaltsklasse 13.
+2
 
 Gehaltsklasse
 6
 6
 6
 10
+10
+6
 10
 10
 15
@@ -4280,61 +4305,34 @@ Gehaltsklasse
 15
 8
 
+Lehrkräfte mit Master of Arts in Special Needs Education, Diplôme d'enseignement spécialisé
+(Master of Arts [MA] in Special Needs Education): Gehaltsklasse 10.
+Lehrkräfte mit Diplom für eidg. dipl. Berufsfachschullehrer/-in: Gehaltsklasse 13.
+
 1
 
 430.251.0-A1A
 
 Anhang 1A zu Artikel 29 Absatz 1
-(Stand 01.08.2017)
+(Stand 01.08.2018)
 
 Erfüllte Ausbildungsanforderungen
-Schultyp, Schulstufe oder
-Unterrichtsbereich
 1.
-
-Kindergarten
-
 2.
-
-Basisstufe
-Cycle élémentaire
 
 3.
 
-Kindergarten
-Basisstufe
-Cycle élémentaire
-Primarstufe
-
 4.
-
-Basisstufe
-Cycle élémentaire
-Primarstufe
 
 5.
 
-Primarstufe
-
-6.
-
-Primarstufe
-
-7.
-
-Primarstufe
-
-8.
-
-Primarstufe
-
-9.
-
-Primarstufe
-
-10.
-
-Primarstufe
+Schultyp, Schulstufe oder
+Unterrichtsbereich
+Kindergarten
+Co-Teaching
+Basisstufe
+Cycle élémentaire
+Co-Teaching
 
 Fach
 alle Fächer im Regelunterricht am
@@ -4343,11 +4341,24 @@ alle Fächer im Regelunterricht an
 der Basisstufe und am Cycle
 élémentaire
 
+Kindergarten
+Basisstufe
+Cycle élémentaire
+Primarstufe
+Co-Teaching
+
 alle Fächer im Regelunterricht am
 Kindergarten, an der Basisstufe
 und am Cycle élémentaire und
 alle Fächer an Regelklassen der
 Primarstufe
+
+Basisstufe
+Cycle élémentaire
+Primarstufe
+Co-Teaching
+Primarstufe
+Co-Teaching
 
 alle Fächer im Regelunterricht an
 der Basisstufe und am Cycle
@@ -4371,6 +4382,31 @@ alle Fächer an Regelklassen des
 1. Fremdsprache an der 3./4.
 Klasse der Primarstufe (befristet
 bis 31. Juli 2018)
+
+6.
+
+Primarstufe
+Co-Teaching
+
+7.
+
+Primarstufe
+Co-Teaching
+
+8.
+
+Primarstufe
+Co-Teaching
+
+9.
+
+Primarstufe
+Co-Teaching
+
+10.
+
+Primarstufe
+Co-Teaching
 
 Lehrdiplom
 seminaristisches Kindergartenpatent
@@ -4405,18 +4441,6 @@ Sekundarlehrerpatent
 Schultyp, Schulstufe oder
 Unterrichtsbereich
 
-11.
-
-Sekundarstufe I
-
-12.
-
-Sekundarstufe I
-
-13.
-
-Sekundarstufe I
-
 Fach
 
 Lehrdiplom
@@ -4436,18 +4460,25 @@ seminaristisches Primarlehrerpatent
 mit Nachdiplomstudium (NDS)
 Unterricht an Realklassen
 
-dem Lehrdiplom entsprechende
-Fächer an Regelklassen der
+11.
+
 Sekundarstufe I
-dem Lehrdiplom entsprechende
-Fächer an Regelklassen der
-Sekundarstufe I und alle Fächer
-an Regelklassen der Realklassen
-der Sekundarstufe I
+Co-Teaching
+
+12.
+
+Sekundarstufe I
+Co-Teaching
+
+13.
+
+Sekundarstufe I
+Co-Teaching
 
 14.
 
 Sekundarstufe I
+Co-Teaching
 
 dem Lehrdiplom entsprechendes
 Fach an Regelklassen der Sekundarstufe I
@@ -4487,6 +4518,15 @@ Schuljahr, Vorlehre
 
 dem Lehrdiplom entsprechende
 Fächer
+
+dem Lehrdiplom entsprechende
+Fächer an Regelklassen der
+Sekundarstufe I
+dem Lehrdiplom entsprechende
+Fächer an Regelklassen der
+Sekundarstufe I und alle Fächer
+an Regelklassen der Realklassen
+der Sekundarstufe I
 
 Arbeitslehrerpatent
 Haushaltungslehrerpatent bis 1994
@@ -4559,7 +4599,7 @@ Fächer
 
 26.
 
-Berufsfachschule1
+Berufsfachschule 1
 
 dem Lehrdiplom entsprechende
 Fächer
