@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "432.271.1"
 title: "Verordnung über die besonderen Massnahmen in der Volksschule"
 lang: "de"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/115541/de"
+version: "2018-08-01"
+source: "https://www.lexfind.ch/tolv/115543/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21151"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 über die besonderen Massnahmen in der Volksschule * (BMV)
-vom 19.09.2007 (Stand 01.08.2013)
+vom 19.09.2007 (Stand 01.08.2018)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 17 Absatz 3 des Volksschulgesetzes vom 19. März 1992 1) ,
@@ -35,10 +35,12 @@ sind nicht Gegenstand dieser Verordnung.
 Art. 2
 Besondere Massnahmen
 1
-Besondere Massnahmen sind Massnahmen zur besonderen Förderung von
-Schülerinnen und Schülern, Spezialunterricht und besondere Klassen.
+Besondere Massnahmen sind *
+a * Massnahmen zur besonderen Förderung von Schülerinnen und Schülern,
+b * Spezialunterricht,
+c * besondere Klassen und
+d * Co-Teaching.
 2
-
 Sie berücksichtigen die schulischen, persönlichen und familiären Verhältnisse
 sowie die individuellen Möglichkeiten und Besonderheiten der Schülerinnen
 und Schüler.
@@ -48,14 +50,9 @@ Sie sind individuell angepasst, gendergerecht, zeitlich definiert, koordiniert
 und in verschiedenen Lehr- und Lernformen einzusetzen.
 4
 
-Sie gehören zum schulischen Grundangebot einer Gemeinde.
-
-Art. 3
-Integration
-1
-Schülerinnen und Schüler, die besonderer Massnahmen bedürfen, besuchen
-in der Regel die Regelklasse.
 1)
+
+Sie gehören zum schulischen Grundangebot einer Gemeinde.
 
 BSG 432.210
 * Änderungstabellen am Schluss des Erlasses
@@ -65,6 +62,11 @@ BSG 432.210
 
 2
 
+Art. 3
+Integration
+1
+Schülerinnen und Schüler, die besonderer Massnahmen bedürfen, besuchen
+in der Regel die Regelklasse.
 2
 
 Schülerinnen und Schüler, die nicht in Regelklassen geschult werden, besuchen ganz oder teilweise eine besondere Klasse.
@@ -110,7 +112,6 @@ Die Erziehungsdirektion regelt das Nähere durch Verordnung.
 1)
 
 …*
-
 BSG 432.281
 
 3
@@ -200,6 +201,34 @@ Jahre verteilt.
 
 …*
 
+2.4 Co-Teaching *
+Art. 10a * Begriff und Voraussetzungen
+1
+Das Co-Teaching ist eine klassenorientierte Massnahme, bei der zwei Lehrkräfte den Unterricht gemeinsam vorbereiten, durchführen und auswerten.
+2
+
+Es kann in Klassen mit ausserordentlich grosser Heterogenität und einer erhöhten Anzahl an Schülerinnen und Schülern mit besonderen Lernvoraussetzungen eingesetzt werden, sofern der individuelle besondere Unterstützungsund Förderbedarf der Schülerinnen und Schüler gedeckt werden kann.
+Art. 10b * Zweck
+1
+Das Co-Teaching erweitert die Möglichkeiten zur inneren Differenzierung des
+Unterrichts.
+2
+
+Es ist auf die besonderen Lernvoraussetzungen der Schülerinnen und Schüler ausgerichtet und beugt dadurch dem Entstehen von Lernauffälligkeiten und
+-störungen vor.
+
+5
+
+432.271.1
+
+Art. 10c * Durchführung
+1
+Das Co-Teaching wird in der Regel von einer Regellehrkraft in Zusammenarbeit mit einer in schulischer Heilpädagogik ausgebildeten Lehrkraft durchgeführt.
+2
+
+Es kann in begründeten Fällen von zwei Regellehrkräften durchgeführt werden, wenn die heilpädagogische Fachlichkeit in anderer Weise sichergestellt
+werden kann.
+
 3 Zuweisung
 Art. 11
 Zuständigkeit
@@ -224,13 +253,7 @@ den Besuch der Rhythmik (Art. 5 Abs. 2 Bst. f),
 die Zuweisung von Schülerinnen und Schülern mit leichten Lern- oder
 Entwicklungsauffälligkeiten zum Spezialunterricht für die Dauer von
 höchstens vier Semestern (Art. 6 Abs. 3).
-
-5
-
-432.271.1
-
 3
-
 Sie verfügt auf Antrag der kantonalen Erziehungsberatung oder des Kinderund Jugendpsychiatrischen Dienstes und auf Bericht einer Abklärungsstelle hin
 a
 b
@@ -243,10 +266,15 @@ Abs. 3),
 d
 die Zuweisung zu besonderen Klassen und die Rückführung in die Regelklassen.
 4
-Kurzinterventionen (Art. 6 Abs. 4 und 5) erfolgen ohne formales Zuweisungsverfahren. *
+Kurzinterventionen (Art. 6 Abs. 4 und 5) und Co-Teaching (Art. 10a bis 10c)
+erfolgen ohne formales Zuweisungsverfahren. *
 5
 
 Die Erziehungsdirektion bezeichnet die Abklärungsstellen. *
+
+432.271.1
+
+6
 
 6
 
@@ -279,23 +307,17 @@ Das Amt für Kindergarten, Volksschule und Beratung teilt den Gemeinden, die
 Träger der Volksschule sind (Art. 5 Abs. 3 VSG), die finanziellen Mittel für die
 besonderen Massnahmen in Form eines Lektionenpools zu
 a
+b*
 
 für die Begabtenförderung (Art. 5 Abs. 2 Bst. e),
-
-432.271.1
-
-6
-
-b
-
 für die übrigen besonderen Massnahmen (Art. 5 Abs. 2 Bst. a sowie c bis
-f, Art. 6 und Art. 8).
+f, Art. 6, Art. 8 und Art. 10a).
 2
 Die Berechnung des Lektionenpools (Sollwert) erfolgt nach den Formeln A
 und D in Anhang 2. *
 3
 
-Mit dem Lektionenpool sind die Aufgaben gemäss Artikel 5 bis 10, ausgenommen Artikel 5 Absatz 2 Buchstabe b, zu erfüllen.
+Mit dem Lektionenpool sind die Aufgaben gemäss Artikel 5 bis 10a, ausgenommen Artikel 5 Absatz 2 Buchstabe b, zu erfüllen. *
 4
 
 Das Amt für Kindergarten, Volksschule und Beratung überprüft die Höhe der
@@ -305,9 +327,15 @@ Lektionenpool für die Begabtenförderung
 1
 Massgebend für die Berechnung des Lektionenpools für die Begabtenförderung (Art. 14 Abs. 1 Bst. a) sind
 a
-b
 
 die im Voranschlag zur Verfügung gestellten Mittel,
+
+7
+
+432.271.1
+
+b
+
 die Anzahl aller Kinder und aller Schülerinnen und Schüler, die den öffentlichen Kindergarten oder die öffentliche Schule besuchen.
 2
 Die Berechnung erfolgt nach der Formel B in Anhang 2.
@@ -340,10 +368,6 @@ um mehr als fünf Prozent unterschritten wird. *
 
 Es kann in begründeten Ausnahmefällen zusätzliche Lektionen bewilligen. *
 
-7
-
-432.271.1
-
 Art. 17
 Verwendung der zugeteilten Mittel
 1
@@ -361,6 +385,11 @@ Verfügung gestellten Mittel. *
 
 Das Amt für Kindergarten, Volksschule und Beratung verwaltet die Lektionen
 zentral.
+
+432.271.1
+
+8
+
 Art. 19
 Statistik
 1
@@ -386,11 +415,6 @@ Das Amt für Kindergarten, Volksschule und Beratung kann Gemeinden, die im
 Rahmen von Schul- oder Unterrichtsentwicklungsprojekten integrativ ausgerichtete Schulformen realisieren, bereits ab Inkrafttreten dieser Verordnung
 eine Erhöhung der zugewiesenen Lektionen bis zum Erreichen des Sollwerts
 gemäss Artikel 23 Buchstabe a bewilligen.
-
-432.271.1
-
-8
-
 Art. 22
 
 Reduktion der bis anhin zur Verfügung stehenden Lektionen für
@@ -406,6 +430,11 @@ die übrigen besonderen Massnahmen
 Die Gemeinden, deren Anzahl Lektionen für die übrigen besonderen Massnahmen (Art. 14 Abs. 1 Bst. b) den Sollwert gemäss Artikel 16 nicht erreicht,
 können ihren Lektionenbedarf bis am 1. August 2009 auf ein Mass erhöhen,
 das höchstens 92 Prozent des Sollwerts gemäss Artikel 16 beträgt. *
+
+9
+
+432.271.1
+
 Art. 24
 Schülerinnen und Schüler in Kleinklassen
 1
@@ -433,10 +462,6 @@ Art. 27
 Inkrafttreten
 1
 Diese Verordnung tritt am 1. Januar 2008 in Kraft.
-
-9
-
-432.271.1
 
 T1 Übergangsbestimmung der Änderung vom 15.05.2013 *
 Art. T1-1 *
@@ -485,6 +510,18 @@ Beschluss
 15.05.2013
 15.05.2013
 15.05.2013
+30.05.2018
+30.05.2018
+30.05.2018
+30.05.2018
+30.05.2018
+30.05.2018
+30.05.2018
+30.05.2018
+30.05.2018
+30.05.2018
+30.05.2018
+30.05.2018
 
 Inkrafttreten
 01.01.2008
@@ -515,6 +552,18 @@ Inkrafttreten
 01.08.2013
 01.08.2013
 01.08.2013
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
 
 Element
 Erlass
@@ -545,6 +594,18 @@ Art. 11 Abs. 3, c
 Art. 11 Abs. 4
 Titel T1
 Art. T1-1
+Art. 2 Abs. 1
+Art. 2 Abs. 1, a
+Art. 2 Abs. 1, b
+Art. 2 Abs. 1, c
+Art. 2 Abs. 1, d
+Titel 2.4
+Art. 10a
+Art. 10b
+Art. 10c
+Art. 11 Abs. 4
+Art. 14 Abs. 1, b
+Art. 14 Abs. 3
 
 Änderung
 Erstfassung
@@ -575,6 +636,18 @@ geändert
 eingefügt
 eingefügt
 eingefügt
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
 
 BAG-Fundstelle
 07-99
@@ -605,6 +678,18 @@ BAG-Fundstelle
 13-43
 13-43
 13-43
+18-044
+18-044
+18-044
+18-044
+18-044
+18-044
+18-044
+18-044
+18-044
+18-044
+18-044
+18-044
 
 11
 
@@ -615,9 +700,18 @@ Element
 Erlass
 Erlasstitel
 Ingress
+Art. 2 Abs. 1
+Art. 2 Abs. 1, a
+Art. 2 Abs. 1, b
+Art. 2 Abs. 1, c
+Art. 2 Abs. 1, d
 Art. 5 Abs. 2, b
 Art. 5 Abs. 4
 Art. 10 Abs. 4
+Titel 2.4
+Art. 10a
+Art. 10b
+Art. 10c
 Art. 11 Abs. 1
 Art. 11 Abs. 2
 Art. 11 Abs. 2, a
@@ -625,9 +719,12 @@ Art. 11 Abs. 2, b
 Art. 11 Abs. 2, c
 Art. 11 Abs. 3, c
 Art. 11 Abs. 4
+Art. 11 Abs. 4
 Art. 11 Abs. 5
 Art. 12 Abs. 1
+Art. 14 Abs. 1, b
 Art. 14 Abs. 2
+Art. 14 Abs. 3
 Art. 14 Abs. 4
 Art. 16 Abs. 1, c
 Art. 16 Abs. 2
@@ -645,9 +742,18 @@ Beschluss
 19.09.2007
 10.01.2013
 10.01.2013
+30.05.2018
+30.05.2018
+30.05.2018
+30.05.2018
+30.05.2018
 08.05.2013
 15.05.2013
 15.05.2013
+30.05.2018
+30.05.2018
+30.05.2018
+30.05.2018
 28.05.2008
 15.05.2013
 15.05.2013
@@ -655,9 +761,12 @@ Beschluss
 15.05.2013
 15.05.2013
 15.05.2013
+30.05.2018
 08.05.2013
 28.05.2008
+30.05.2018
 18.01.2012
+30.05.2018
 18.01.2012
 26.10.2011
 26.10.2011
@@ -675,9 +784,18 @@ Inkrafttreten
 01.01.2008
 01.08.2013
 01.08.2013
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
 01.08.2013
 01.08.2013
 01.08.2013
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
 01.08.2008
 01.08.2013
 01.08.2013
@@ -685,9 +803,12 @@ Inkrafttreten
 01.08.2013
 01.08.2013
 01.08.2013
+01.08.2018
 01.08.2013
 01.08.2008
+01.08.2018
 01.04.2012
+01.08.2018
 01.04.2012
 01.08.2012
 01.08.2012
@@ -706,8 +827,17 @@ Erstfassung
 geändert
 geändert
 geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
 aufgehoben
 aufgehoben
+eingefügt
+eingefügt
+eingefügt
+eingefügt
 geändert
 geändert
 eingefügt
@@ -715,7 +845,10 @@ eingefügt
 eingefügt
 geändert
 eingefügt
+geändert
 eingefügt
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -735,9 +868,18 @@ BAG-Fundstelle
 07-99
 13-9
 13-9
+18-044
+18-044
+18-044
+18-044
+18-044
 13-42
 13-43
 13-43
+18-044
+18-044
+18-044
+18-044
 08-63
 13-43
 13-43
@@ -745,9 +887,12 @@ BAG-Fundstelle
 13-43
 13-43
 13-43
+18-044
 13-42
 08-63
+18-044
 12-19
+18-044
 12-19
 11-123 | 12-12
 11-123 | 12-12
