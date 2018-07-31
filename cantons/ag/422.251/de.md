@@ -1,10 +1,10 @@
 ---
 jurisdiction: "AG"
 number: "422.251"
-title: "Verordnung über die Berufsmaturität an Berufsmittelschulen"
+title: "Verordnung über die Berufsmaturität an Berufsfachschulen"
 lang: "de"
-version: "2017-08-01"
-source: "https://www.lexfind.ch/tolv/4870/de"
+version: "2018-08-01"
+source: "https://www.lexfind.ch/tolv/4872/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1333"
 format: "pdf"
 ---
@@ -12,9 +12,9 @@ format: "pdf"
 422.251
 
 Verordnung
-über die Berufsmaturität an Berufsmittelschulen
-(V Berufsmaturität BMS)
-Vom 7. November 2007 (Stand 1. August 2017)
+über die Berufsmaturität an Berufsfachschulen *
+(V Berufsmaturität BFS)
+Vom 7. November 2007 (Stand 1. August 2018)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf die §§ 18 Abs. 2 und 35 Abs. 1 des Gesetzes über die Berufs- und Weiterbildung (GBW) vom 6. März 2007 1) sowie Art. 8 Abs. 2, 14 Abs. 1, 20 Abs. 1
@@ -24,9 +24,9 @@ beschliesst:
 1. Aufnahme
 1.1. Allgemeine Bestimmungen
 § 1
-Lehrbegleitende Berufsmittelschulen
+Bildungsgänge für Lernende der beruflichen Grundbildung (BM I) *
 1
-In das erste Semester einer lehrbegleitenden Berufsmittelschule wird definitiv aufgenommen, wer *
+In das erste Semester eines Berufsmaturitätsbildungsgangs für Lernende der beruflichen Grundbildung wird definitiv aufgenommen, wer *
 a) * am Ende der Abschlussklasse der Bezirks- beziehungsweise Sekundarschule
 in den Fächern und nach Berechnung gemäss Anhang 1 beziehungsweise 3
 einen arithmetisch auf eine Dezimalstelle gerundeten Notendurchschnitt von
@@ -53,52 +53,38 @@ Aufnahme auf Beginn eines der beiden Schuljahre, die im Anschluss an die Abschlu
 2
 Wer die Voraussetzungen von Absatz 1 nicht erfüllt, hat eine Aufnahmeprüfung
 gemäss §§ 5 ff. zu bestehen.
-§ 1a * Übertritt vom Gymnasium in die Berufsmittelschule
+§ 1a * Übertritt aus dem Gymnasium *
 1
-Schülerinnen und Schüler, die ins Gymnasium aufgenommen wurden und im Laufe des ersten Schuljahrs austreten, sind berechtigt, in die Berufsmittelschule überzutreten.
+Schülerinnen und Schüler, die ins Gymnasium aufgenommen wurden und
+im Laufe des ersten Schuljahrs austreten, sind berechtigt, in einen Berufsmaturitätsbildungsgang an einer Berufsfachschule überzutreten. *
 § 2
-Lehrgänge für gelernte Berufsleute (BM II)
+Bildungsgänge für gelernte Berufsleute (BM II) *
 1
-In das erste Semester eines Lehrgangs für gelernte Berufsleute wird aufgenommen,
-wer eine Aufnahmeprüfung gemäss den §§ 5 ff. bestanden hat und über ein eidgenössisches Fähigkeitszeugnis gemäss Berufsbildungsgesetzgebung des Bunds oder
-einen gleichwertigen Ausbildungsabschluss verfügt.
+In das erste Semester eines Berufsmaturitätsbildungsgangs für gelernte Berufsleute
+wird aufgenommen, wer eine Aufnahmeprüfung gemäss den §§ 5 ff. bestanden hat
+und über ein eidgenössisches Fähigkeitszeugnis gemäss der Berufsbildungsgesetzgebung des Bundes oder einen gleichwertigen Ausbildungsabschluss verfügt. Vorbehalten ist Absatz 3. *
 2
-Personen mit abgeschlossener Ausbildung in den vom Schweizerischen Roten
-Kreuz (SRK) anerkannten Berufen Gesundheits- und Krankenpflege Diplomniveau I
-oder II, Technische Operationsassistentin und Technischer Operationsassistent
-(TOA) sowie Physiotherapeutin und Physiotherapeut, die Wohnsitz im Kanton Aargau haben, können nach bestandener Aufnahmeprüfung an den Berufsfachschulen
-im Rahmen der schulorganisatorischen Möglichkeiten die Berufsmaturitätslehrgänge
-für gelernte Berufsleute absolvieren.
+…*
 3
-In das erste Semester eines Lehrgangs für gelernte Berufsleute in der Ausrichtung
-Wirtschaft und Dienstleistungen Typ Wirtschaft wird prüfungsfrei aufgenommen,
-wer *
-a) * über ein eidgenössisches Fähigkeitszeugnis Kauffrau/Kaufmann erweiterte
-Grundbildung (E-Profil) mit einer schulischen Gesamtnote von mindestens
-4,7 verfügt,
-b) * im Zeugnis für das 5. Semester der Ausbildung Kauffrau/Kaufmann erweiterte
-Grundbildung (E-Profil) einen Notendurchschnitt von mindestens 4,7 aus den
-Fächern Wirtschaft und Gesellschaft (Gewichtung 2/5), Deutsch (Gewichtung
-1/5), Französisch (Gewichtung 1/5) und Englisch (Gewichtung 1/5) erzielt
-hat.
+In das erste Semester des Typs Wirtschaft der Ausrichtung Wirtschaft und Dienstleistungen wird prüfungsfrei aufgenommen, wer über ein eidgenössisches Fähigkeitszeugnis Kauffrau/Kaufmann erweiterte Grundbildung (E-Profil) verfügt und *
+a) * mit einer schulischen Gesamtnote von mindestens 4,7 abgeschlossen hat, oder
+b) * mit den Zeugnisnoten des 5. Semesters in den Fächern Wirtschaft und Gesellschaft (Gewichtung 2/5), Deutsch (Gewichtung 1/5), Französisch (Gewichtung 1/5) und mit der Zeugnisnote des 4. Semesters im Fach Englisch (Gewichtung 1/5) einen Notendurchschnitt von mindestens 4,7 erzielt hat.
 § 3
-Laufende Lehrgänge
+Laufende Bildungsgänge *
 1
-Voraussetzung für die Aufnahme in einen laufenden Berufsmaturitätslehrgang ist
-das Vorliegen einer dem entsprechenden Semester gleichwertigen Vorbildung.
+Voraussetzung für die Aufnahme in einen laufenden Berufsmaturitätsbildungsgang
+ist das Vorliegen einer dem entsprechenden Semester gleichwertigen Vorbildung. *
 2
-Soweit der Nachweis nicht mit Studienleistungen an einer Berufsmaturitätsschule
-gleicher Richtung erbracht wird, kann die Schulleitung eine Aufnahmeprüfung anordnen. Inhalt und Umfang richten sich nach den Besonderheiten des Einzelfalls.
+Soweit der Nachweis nicht mit Studienleistungen in einem Berufsmaturitätsbildungsgang gleicher Ausrichtung erbracht wird, kann die Schulleitung eine Aufnahmeprüfung anordnen. Inhalt und Umfang richten sich nach den Besonderheiten des
+Einzelfalls. *
+§ 4
+Aufnahmeentscheid
+1
+Die Schulleitung entscheidet über die Aufnahme und eröffnet den Entscheid.
 
 2
 
 422.251
-§ 4
-Aufnahmeentscheid
-Die Schulleitung entscheidet über die Aufnahme und eröffnet den Entscheid.
-
-1
-
 1.2. Aufnahmeprüfung
 § 5
 Leitung und Anmeldetermin *
@@ -107,19 +93,20 @@ Die Aufnahmeprüfung steht unter der Leitung der Abteilung Berufsbildung und
 Mittelschule.
 2
 Die Abteilung Berufsbildung und Mittelschule publiziert den Anmeldetermin für
-die Aufnahmeprüfung auf Vorschlag der Schulleitungen der Berufsmittelschulen. *
+die Aufnahmeprüfung auf Vorschlag der Schulleitungen. *
 § 5a * Wegleitung
 1
-Die Berufsmittelschulen erstellen eine einheitliche Prüfungswegleitung und unterbreiten diese der Abteilung Berufsbildung und Mittelschule zur Genehmigung. *
+Die Berufsfachschulen erstellen eine einheitliche Prüfungswegleitung und unterbreiten diese der Abteilung Berufsbildung und Mittelschule zur Genehmigung. *
 § 6
 Ausarbeitung der Aufgaben und Validierung *
 1
-Die Berufsmittelschulen lassen die Prüfungsaufgaben für die von ihnen angebotenen Berufsmaturitätslehrgänge unter Mitwirkung ihrer Lehrpersonen erarbeiten und
+Die Berufsfachschulen lassen die Prüfungsaufgaben für die von ihnen angebotenen
+Berufsmaturitätsbildungsgänge unter Mitwirkung ihrer Lehrpersonen erarbeiten und
 sorgen für eine geeignete Validierung. *
 § 7
-Aufnahmeprüfung für lehrbegleitende Berufsmittelschulen
+Aufnahmeprüfung BM I *
 1
-Die Aufnahmeprüfung basiert auf dem Lehrplan der Abschlussklasse der Sekundarschule. Sie ist an allen Berufsmittelschulen gleich und mit denselben Hilfsmitteln
+Die Aufnahmeprüfung basiert auf dem Lehrplan der Abschlussklasse der Sekundarschule. Sie ist an allen Berufsfachschulen gleich und mit denselben Hilfsmitteln
 zu lösen. Geprüft werden folgende Fächer: *
 a)
 Deutsch: schriftlich, 90 Minuten
@@ -130,30 +117,28 @@ Englisch: schriftlich, 45 Minuten
 d)
 Mathematik: schriftlich, 60 Minuten
 § 8
-
-Aufnahmeprüfung für gelernte Berufsleute
-(BM II)
+Aufnahmeprüfung BM II *
 1
-Die Aufnahmeprüfung für die Ausrichtung Wirtschaft und Dienstleistungen richtet
-sich nach den Basisvoraussetzungen, die durch den jeweils geltenden Rahmenlehrplan des Staatssekretariats für Bildung, Forschung und Innovation (SBFI) vorgegeben sind. Die Aufnahmeprüfung ist für Fächer mit identischer Lektionendotation an
-allen Berufsmittelschulen gleich und mit denselben Hilfsmitteln zu lösen. *
-
-3
-
-422.251
+Beim Typ Wirtschaft der Ausrichtung Wirtschaft und Dienstleistungen richtet sich
+die Aufnahmeprüfung nach den Basisvoraussetzungen, die durch den jeweils geltenden Rahmenlehrplan des Staatssekretariats für Bildung, Forschung und Innovation
+(SBFI) vorgegeben sind. Die Aufnahmeprüfung ist für Fächer mit identischer Lektionendotation an allen Berufsfachschulen gleich und mit denselben Hilfsmitteln zu
+lösen. *
 2
-
-Bei der Ausrichtung Wirtschaft und Dienstleistungen werden folgende Fächer
-geprüft: *
+Beim Typ Wirtschaft werden folgende Fächer geprüft: *
 a)
 Deutsch: schriftlich, 90 Minuten
 b) * Französisch: schriftlich, 60 Minuten
 c) * Englisch: schriftlich, 60 Minuten
 d)
 Finanz- und Rechnungswesen: schriftlich, 120 Minuten
+
 3
-Bei den übrigen Ausrichtungen richtet sich die Aufnahmeprüfung nach den
-§§ 5–7. *
+
+422.251
+3
+
+Beim Typ Dienstleistungen und bei den übrigen Ausrichtungen richtet sich die
+Aufnahmeprüfung nach den §§ 5–7. *
 a) * …
 b) * …
 c) * …
@@ -192,18 +177,16 @@ Dispensationen
 1
 Wer in einem Fach über die erforderlichen Kenntnisse und Fähigkeiten verfügt,
 kann auf Gesuch hin von der Schulleitung vom Unterricht in diesem Fach dispensiert werden. Im Semesterzeugnis wird der Vermerk «dispensiert» eingetragen. *
-4
-
-422.251
 2
-
 …*
-
 § 13
 Promotionsentscheid
 1
 Die Schulleitung entscheidet über die Promotion.
 
+4
+
+422.251
 3. Berufsmaturitätsabschluss
 3.1. Allgemeine Bestimmungen
 § 14
@@ -213,21 +196,19 @@ und Mittelschule.
 2
 Für die Durchführung des Qualifikationsverfahrens ist die Schulleitung beziehungsweise die Prüfungsleitung zuständig. *
 3
-Die Berufsmittelschulen erstellen eine einheitliche Prüfungswegleitung und unterbreiten diese der Abteilung Berufsbildung und Mittelschule zur Genehmigung. *
+Die Berufsfachschulen erstellen eine einheitliche Prüfungswegleitung und unterbreiten diese der Abteilung Berufsbildung und Mittelschule zur Genehmigung. *
 1
 
 § 14a * Prüfungsaufgaben
 1
-Bei der Ausrichtung Wirtschaft und Dienstleistungen sind die schriftlichen Prüfungen an allen Berufsmittelschulen gleich, mit denselben Hilfsmitteln zu lösen und
-finden zum gleichen Zeitpunkt statt. Bei der Ausrichtung Technik, Architektur und
-Life Sciences gilt dasselbe für das Fach Mathematik.
+Bei der Ausrichtung Wirtschaft und Dienstleistungen sind die schriftlichen Prüfungen an allen Berufsfachschulen gleich, mit denselben Hilfsmitteln zu lösen und finden zum gleichen Zeitpunkt statt. Bei der Ausrichtung Technik, Architektur und
+Life Sciences gilt dasselbe für das Fach Mathematik. *
 2
-Die mündlichen Prüfungen werden von den jeweiligen Berufsmittelschulen individuell erarbeitet und organisiert.
+Die mündlichen Prüfungen werden von den jeweiligen Berufsfachschulen individuell erarbeitet und organisiert. *
 § 14b * Validierung
+1
 Die Validierung der Prüfungsaufgaben obliegt der Abteilung Berufsbildung und
 Mittelschule. Sie kann die Validierung Dritten übertragen.
-1
-
 § 15
 Fachexpertinnen und -experten *
 1
@@ -235,10 +216,6 @@ Die Abteilung Berufsbildung und Mittelschule kann zur Qualitätssicherung Fachex
 Prüfungen beauftragen. *
 2
 Fachexpertinnen und -experten können gleichzeitig auch die Funktion der Koexaminatorinnen beziehungsweise -examinatoren übernehmen. *
-
-5
-
-422.251
 § 16
 Information der Berufsmaturandinnen und Berufsmaturanden
 Die Schulleitung gibt den Berufsmaturandinnen beziehungsweise Berufsmaturanden die Prüfungsfächer spätestens ein Semester vor dem jeweiligen Abschluss
@@ -246,16 +223,19 @@ schriftlich bekannt.
 1
 
 § 17
-Notenkonvent
+Notenkonferenz *
 1
-Der Notenkonvent wird durch die Berufsmaturitätsleitung am Ende einer Prüfungsperiode einberufen und setzt sich aus den an Prüfungs- und Erfahrungsnoten
-beteiligten Lehrpersonen zusammen. Für die Ausrichtung Wirtschaft und Dienstleistungen nimmt die von der Abteilung Berufsbildung und Mittelschule eingesetzte
-Fachkommission die Funktion des Notenkonvents wahr. *
+Die Notenkonferenz wird durch die Berufsmaturitätsleitung am Ende einer Prüfungsperiode einberufen und setzt sich aus den an Prüfungs- und Erfahrungsnoten
+beteiligten Lehrpersonen zusammen. *
+5
+
+422.251
 2
+
 Die Expertinnen beziehungsweise Experten sowie die Koexaminatorinnen beziehungsweise Koexaminatoren können mit beratender Stimme teilnehmen.
 3
-Der Notenkonvent beziehungsweise die Fachkommission stellen der Abteilung
-Berufsbildung und Mittelschule Antrag auf Erteilung oder Verweigerung des Berufsmaturitätsausweises. Sie entscheiden mit einfachem Mehr. *
+Die Notenkonferenz stellt der Abteilung Berufsbildung und Mittelschule Antrag
+auf Erteilung oder Verweigerung des Berufsmaturitätsausweises. *
 § 18
 Qualifikationsentscheid
 1
@@ -275,13 +255,6 @@ Subsidiäres Recht
 1
 Soweit diese Verordnung keine besonderen Bestimmungen enthält, ist die Verordnung über die Berufs- und Weiterbildung (VBW) vom 7. November 2007 1) anwendbar.
 
-1)
-
-6
-
-SAR 422.211
-
-422.251
 3.2. Fächer, Form und Dauer
 § 22 *
 
@@ -291,26 +264,32 @@ SAR 422.211
 Wer in einem Fach die erforderlichen Kenntnisse und Fähigkeiten nachweist, kann
 auf Gesuch hin durch die Abteilung Berufsbildung und Mittelschule von der Abschlussprüfung dispensiert werden. Im Berufsmaturitätszeugnis wird der Vermerk
 «erfüllt» eingetragen.
-
 1
 
 § 23
 Fremdsprachen
+1
 Bei Fremdsprachen kann das Ergebnis einer Diplomprüfung eines vom SBFI anerkannten Fremdsprachendiploms die ganze Abschlussprüfung ersetzen. *
+1)
+
+6
+
+SAR 422.211
+
+422.251
 1bis
+
 Die Schulleitung setzt den Zeitpunkt fest, bis zu welchem die Schülerinnen und
 Schüler entscheiden müssen, ob das Ergebnis der Diplomprüfung oder dasjenige der
 Abschlussprüfung als Prüfungsnote angerechnet werden soll. *
 2
 …*
-1
-
 § 24
 Form und Dauer
 1
-Bei der Ausrichtung Wirtschaft und Dienstleistungen werden Französisch und
-Englisch schriftlich geprüft. Bei den übrigen Ausrichtungen bestimmt jede Berufsmittelschule zu Beginn jedes Schuljahrs, ob Französisch oder Englisch schriftlich
-geprüft wird. Im Übrigen gilt der Rahmenlehrplan des SBFI. *
+Bei sämtlichen Ausrichtungen wird das Fach Englisch schriftlich geprüft. Bei der
+Ausrichtung Wirtschaft und Dienstleistungen wird zusätzlich das Fach Französisch
+schriftlich geprüft. Im Übrigen gilt der Rahmenlehrplan des SBFI. *
 a) * …
 b) * …
 2
@@ -332,39 +311,44 @@ letzten Semester statt, in welchem das entsprechende Fach unterrichtet worden is
 Nachprüfung
 1
 Die Schulleitung ordnet für Berufsmaturandinnen beziehungsweise Berufsmaturanden, die aus entschuldbaren Gründen an Fachprüfungen nicht teilnehmen konnten, eine Nachprüfung an, sobald der Hinderungsgrund weggefallen ist.
-
-7
-
-422.251
 2
-
 Dauert die Hinderung länger als drei Monate, ist die Nachprüfung im Rahmen der
 nächsten ordentlichen Prüfungsperiode abzulegen.
 § 28
 Ersatzprüfung für Kaufleute
 1
-Wer den Berufsmaturitätsabschluss (M-Profil) nicht bestanden hat, erhält das eidgenössische Fähigkeitszeugnis Kauffrau/Kaufmann erweiterte Grundbildung
-(E-Profil), sofern die Bedingungen für dessen Erwerb erfüllt sind.
+…*
 2
-Wer auch die Bedingungen für das E-Profil nicht erfüllt, kann dafür eine Ersatzprüfung absolvieren, wobei wahlweise entweder alle Fächer mit ungenügender Berufsmaturitätsfachnote oder alle für das E-Profil relevanten Fächer geprüft werden.
+Wer den Berufsmaturitätsabschluss nicht bestanden hat und auch die Bedingungen
+für die erweiterte Grundbildung (E-Profil) nicht erfüllt, kann eine Ersatzprüfung für
+das E-Profil absolvieren. Dabei können wahlweise entweder nur die ungenügenden
+oder alle für das E-Profil relevanten Fächer geprüft werden. *
 3
-Wer die Bedingungen des M-Profils erfüllt, nicht aber die Bedingungen des EProfils, kann eine Ersatzprüfung für alle ungenügenden Fächer des E-Profils absolvieren.
+Wer den Berufsmaturitätsabschluss bestanden hat, aber die Bedingungen des
+E-Profils nicht erfüllt, kann eine Ersatzprüfung für alle ungenügenden Fächer des
+E-Profils absolvieren. *
 4
 Die Ersatzprüfung kann unmittelbar im Anschluss an die Prüfungsperiode oder im
 Rahmen der nächsten ordentlichen Prüfungsperiode abgelegt werden.
+
+7
+
+422.251
 § 29
 Bewertung der Ersatzprüfung für Kaufleute
-1
 Es zählen lediglich die Noten der Ersatzprüfung ohne Berücksichtigung der Erfahrungsnoten.
 2
 Im Falle einer Ersatzprüfung gemäss § 28 Abs. 3 wird die interdisziplinäre Projektarbeit nach den Anforderungen des E-Profils neu beurteilt. Die Noten der Module
 Vernetzen und Vertiefen werden unverändert übernommen. *
+1
 
 4. Übergangs- und Schlussbestimmungen
 § 30
-Aufnahmeprüfungsfach Englisch
 1
-An der Aufnahmeprüfung im Jahr 2008 wird das Fach Englisch nicht geprüft.
+…*
+
+Aufnahmeprüfungsfach Englisch
+
 § 31
 Publikation und Inkrafttreten
 1
@@ -716,8 +700,41 @@ Beschluss
 03.05.2017
 03.05.2017
 03.05.2017
-
-10
+23.05.2018
+23.05.2018
+23.05.2018
+23.05.2018
+23.05.2018
+23.05.2018
+23.05.2018
+23.05.2018
+23.05.2018
+23.05.2018
+23.05.2018
+23.05.2018
+23.05.2018
+23.05.2018
+23.05.2018
+23.05.2018
+23.05.2018
+23.05.2018
+23.05.2018
+23.05.2018
+23.05.2018
+23.05.2018
+23.05.2018
+23.05.2018
+23.05.2018
+23.05.2018
+23.05.2018
+23.05.2018
+23.05.2018
+23.05.2018
+23.05.2018
+23.05.2018
+23.05.2018
+23.05.2018
+23.05.2018
 
 Inkrafttreten
 01.07.2016
@@ -728,6 +745,41 @@ Inkrafttreten
 01.08.2017
 01.08.2017
 01.08.2017
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
 
 Element
 § 8 Abs. 3, lit. d)
@@ -738,6 +790,61 @@ Anhang 4
 § 23 Abs. 1
 § 23 Abs. 1bis
 § 23 Abs. 2
+Erlasstitel
+§1
+§ 1 Abs. 1
+§ 1a
+§ 1a Abs. 1
+§2
+§ 2 Abs. 1
+§ 2 Abs. 2
+§ 2 Abs. 3
+§ 2 Abs. 3, lit. a)
+§ 2 Abs. 3, lit. b)
+§3
+§ 3 Abs. 1
+§ 3 Abs. 2
+§ 5 Abs. 2
+§ 5a Abs. 1
+§ 6 Abs. 1
+§7
+§ 7 Abs. 1
+§8
+§ 8 Abs. 1
+§ 8 Abs. 2
+§ 8 Abs. 3
+§ 14 Abs. 3
+§ 14a Abs. 1
+§ 14a Abs. 2
+§ 17
+§ 17 Abs. 1
+§ 17 Abs. 3
+§ 24 Abs. 1
+§ 28 Abs. 1
+§ 28 Abs. 2
+§ 28 Abs. 3
+§ 30 Abs. 1
+Anhang 1
+
+23.05.2018
+
+01.08.2018
+
+Anhang 2
+
+23.05.2018
+
+01.08.2018
+
+Anhang 3
+
+23.05.2018
+
+01.08.2018
+
+Anhang 4
+
+10
 
 Änderung
 aufgehoben
@@ -748,6 +855,48 @@ eingefügt
 geändert
 eingefügt
 aufgehoben
+geändert
+Titel geändert
+geändert
+Titel geändert
+geändert
+Titel geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+aufgehoben
+Name und Inhalt
+geändert
+Name und Inhalt
+geändert
+Name und Inhalt
+geändert
+Name und Inhalt
+geändert
 
 AGS Fundstelle
 AGS 2015/6-3
@@ -758,37 +907,98 @@ AGS 2015/6-3
 AGS 2017/5-20
 AGS 2017/5-20
 AGS 2017/5-20
+AGS 2018/4-23
+AGS 2018/4-23
+AGS 2018/4-23
+AGS 2018/4-23
+AGS 2018/4-23
+AGS 2018/4-23
+AGS 2018/4-23
+AGS 2018/4-23
+AGS 2018/4-23
+AGS 2018/4-23
+AGS 2018/4-23
+AGS 2018/4-23
+AGS 2018/4-23
+AGS 2018/4-23
+AGS 2018/4-23
+AGS 2018/4-23
+AGS 2018/4-23
+AGS 2018/4-23
+AGS 2018/4-23
+AGS 2018/4-23
+AGS 2018/4-23
+AGS 2018/4-23
+AGS 2018/4-23
+AGS 2018/4-23
+AGS 2018/4-23
+AGS 2018/4-23
+AGS 2018/4-23
+AGS 2018/4-23
+AGS 2018/4-23
+AGS 2018/4-23
+AGS 2018/4-23
+AGS 2018/4-23
+AGS 2018/4-23
+AGS 2018/4-23
+AGS 2018/4-23
+AGS 2018/4-23
+AGS 2018/4-23
+AGS 2018/4-23
 
 422.251
 
 Änderungstabelle - Nach Paragraph
 Element
+Erlasstitel
 Ingress
 Ingress
+§1
+§ 1 Abs. 1
 § 1 Abs. 1
 § 1 Abs. 1, lit. a)
 § 1 Abs. 1, lit. b)
 § 1 Abs. 1bis
 § 1 Abs. 1bis
 § 1a
+§ 1a
+§ 1a Abs. 1
+§2
+§ 2 Abs. 1
+§ 2 Abs. 2
+§ 2 Abs. 3
 § 2 Abs. 3
 § 2 Abs. 3, lit. a)
+§ 2 Abs. 3, lit. a)
 § 2 Abs. 3, lit. b)
+§ 2 Abs. 3, lit. b)
+§3
+§ 3 Abs. 1
+§ 3 Abs. 2
 §5
+§ 5 Abs. 2
 § 5 Abs. 2
 § 5 Abs. 2
 § 5a
 § 5a Abs. 1
+§ 5a Abs. 1
 §6
 § 6 Abs. 1
 § 6 Abs. 1
+§ 6 Abs. 1
+§7
 § 7 Abs. 1
 § 7 Abs. 1
+§ 7 Abs. 1
+§8
+§ 8 Abs. 1
 § 8 Abs. 1
 § 8 Abs. 1
 § 8 Abs. 2
+§ 8 Abs. 2
 § 8 Abs. 2, lit. b)
 § 8 Abs. 2, lit. c)
+§ 8 Abs. 3
 § 8 Abs. 3
 § 8 Abs. 3
 § 8 Abs. 3, lit. a)
@@ -802,14 +1012,281 @@ Ingress
 § 12 Abs. 1
 § 12 Abs. 2
 § 14 Abs. 2
+
+Beschluss
+23.05.2018
+19.05.2010
+14.05.2014
+23.05.2018
+19.05.2010
+23.05.2018
+03.06.2015
+03.06.2015
+14.05.2014
+03.06.2015
+03.06.2015
+23.05.2018
+23.05.2018
+23.05.2018
+23.05.2018
+23.05.2018
+14.05.2014
+23.05.2018
+14.05.2014
+23.05.2018
+14.05.2014
+23.05.2018
+23.05.2018
+23.05.2018
+23.05.2018
+14.05.2014
+14.05.2014
+03.06.2015
+23.05.2018
+14.05.2014
+03.06.2015
+23.05.2018
+14.05.2014
+14.05.2014
+03.06.2015
+23.05.2018
+23.05.2018
+14.05.2014
+03.06.2015
+23.05.2018
+23.05.2018
+14.05.2014
+03.06.2015
+23.05.2018
+14.05.2014
+23.05.2018
+27.06.2012
+27.06.2012
+14.05.2014
+03.06.2015
+23.05.2018
+03.06.2015
+27.06.2012
+03.06.2015
+27.06.2012
+03.06.2015
+03.06.2015
+19.11.2008
+19.11.2008
+14.05.2014
+14.05.2014
+19.05.2010
+
+Inkrafttreten
+01.08.2018
+01.08.2010
+01.08.2014
+01.08.2018
+01.08.2010
+01.08.2018
+01.07.2016
+01.07.2016
+01.08.2014
+01.07.2016
+01.07.2016
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2014
+01.08.2018
+01.08.2014
+01.08.2018
+01.08.2014
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2014
+01.08.2014
+01.07.2016
+01.08.2018
+01.08.2014
+01.07.2016
+01.08.2018
+01.08.2014
+01.08.2014
+01.07.2016
+01.08.2018
+01.08.2018
+01.08.2014
+01.07.2016
+01.08.2018
+01.08.2018
+01.08.2014
+01.07.2016
+01.08.2018
+01.08.2014
+01.08.2018
+01.01.2013
+01.01.2013
+01.08.2014
+01.07.2016
+01.08.2018
+01.07.2016
+01.01.2013
+01.07.2016
+01.01.2013
+01.07.2016
+01.07.2016
+01.01.2009
+01.01.2009
+01.08.2014
+01.08.2014
+01.08.2010
+
+Änderung
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
+Titel geändert
+geändert
+Titel geändert
+geändert
+aufgehoben
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
+geändert
+Titel geändert
+geändert
+geändert
+Titel geändert
+eingefügt
+geändert
+geändert
+eingefügt
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+aufgehoben
+geändert
+aufgehoben
+aufgehoben
+totalrevidiert
+totalrevidiert
+geändert
+aufgehoben
+geändert
+
+AGS Fundstelle
+AGS 2018/4-23
+AGS 2010 S. 113
+AGS 2014/3-19
+AGS 2018/4-23
+AGS 2010 S. 113
+AGS 2018/4-23
+AGS 2015/6-3
+AGS 2015/6-3
+AGS 2014/3-19
+AGS 2015/6-3
+AGS 2015/6-3
+AGS 2018/4-23
+AGS 2018/4-23
+AGS 2018/4-23
+AGS 2018/4-23
+AGS 2018/4-23
+AGS 2014/3-19
+AGS 2018/4-23
+AGS 2014/3-19
+AGS 2018/4-23
+AGS 2014/3-19
+AGS 2018/4-23
+AGS 2018/4-23
+AGS 2018/4-23
+AGS 2018/4-23
+AGS 2014/3-19
+AGS 2014/3-19
+AGS 2015/6-3
+AGS 2018/4-23
+AGS 2014/3-19
+AGS 2015/6-3
+AGS 2018/4-23
+AGS 2014/3-19
+AGS 2014/3-19
+AGS 2015/6-3
+AGS 2018/4-23
+AGS 2018/4-23
+AGS 2014/3-19
+AGS 2015/6-3
+AGS 2018/4-23
+AGS 2018/4-23
+AGS 2014/3-19
+AGS 2015/6-3
+AGS 2018/4-23
+AGS 2014/3-19
+AGS 2018/4-23
+AGS 2012/6-9
+AGS 2012/6-9
+AGS 2014/3-19
+AGS 2015/6-3
+AGS 2018/4-23
+AGS 2015/6-3
+AGS 2012/6-9
+AGS 2015/6-3
+AGS 2012/6-9
+AGS 2015/6-3
+AGS 2015/6-3
+AGS 2008 S. 549
+AGS 2008 S. 549
+AGS 2014/3-19
+AGS 2014/3-19
+AGS 2010 S. 92
+
+11
+
+422.251
+Element
+§ 14 Abs. 3
 § 14 Abs. 3
 § 14a
+§ 14a Abs. 1
+§ 14a Abs. 2
 § 14b
 § 15
 § 15 Abs. 1
 § 15 Abs. 2
+§ 17
 § 17 Abs. 1
 § 17 Abs. 1
+§ 17 Abs. 1
+§ 17 Abs. 3
 § 17 Abs. 3
 § 22
 § 22a
@@ -819,329 +1296,242 @@ Ingress
 § 23 Abs. 2
 § 23 Abs. 2
 § 24 Abs. 1
+§ 24 Abs. 1
 § 24 Abs. 1, lit. a)
 § 24 Abs. 1, lit. b)
 § 24 Abs. 2
 § 24 Abs. 2
 § 24 Abs. 3
 § 24 Abs. 3
-
-Beschluss
-19.05.2010
-14.05.2014
-19.05.2010
-03.06.2015
-03.06.2015
-14.05.2014
-03.06.2015
-03.06.2015
-14.05.2014
-14.05.2014
-14.05.2014
-14.05.2014
-14.05.2014
-03.06.2015
-14.05.2014
-03.06.2015
-14.05.2014
-14.05.2014
-03.06.2015
-14.05.2014
-03.06.2015
-14.05.2014
-03.06.2015
-14.05.2014
-27.06.2012
-27.06.2012
-14.05.2014
-03.06.2015
-03.06.2015
-27.06.2012
-03.06.2015
-27.06.2012
-03.06.2015
-03.06.2015
-19.11.2008
-19.11.2008
-14.05.2014
-14.05.2014
-19.05.2010
-14.05.2014
-14.05.2014
-14.05.2014
-14.05.2014
-14.05.2014
-14.05.2014
-19.05.2010
-14.05.2014
-19.05.2010
-14.05.2014
-14.05.2014
-14.05.2014
-03.05.2017
-03.05.2017
-14.05.2014
-03.05.2017
-14.05.2014
-14.05.2014
-14.05.2014
-19.11.2008
-14.05.2014
-19.11.2008
-14.05.2014
-
-Inkrafttreten
-01.08.2010
-01.08.2014
-01.08.2010
-01.07.2016
-01.07.2016
-01.08.2014
-01.07.2016
-01.07.2016
-01.08.2014
-01.08.2014
-01.08.2014
-01.08.2014
-01.08.2014
-01.07.2016
-01.08.2014
-01.07.2016
-01.08.2014
-01.08.2014
-01.07.2016
-01.08.2014
-01.07.2016
-01.08.2014
-01.07.2016
-01.08.2014
-01.01.2013
-01.01.2013
-01.08.2014
-01.07.2016
-01.07.2016
-01.01.2013
-01.07.2016
-01.01.2013
-01.07.2016
-01.07.2016
-01.01.2009
-01.01.2009
-01.08.2014
-01.08.2014
-01.08.2010
-01.08.2014
-01.08.2014
-01.08.2014
-01.08.2014
-01.08.2014
-01.08.2014
-01.08.2010
-01.08.2014
-01.08.2010
-01.08.2014
-01.08.2014
-01.08.2014
-01.08.2017
-01.08.2017
-01.08.2014
-01.08.2017
-01.08.2014
-01.08.2014
-01.08.2014
-01.01.2009
-01.08.2014
-01.01.2009
-01.08.2014
-
-Änderung
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-eingefügt
-geändert
-eingefügt
-eingefügt
-Titel geändert
-eingefügt
-geändert
-eingefügt
-geändert
-Titel geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-geändert
-aufgehoben
-geändert
-aufgehoben
-aufgehoben
-totalrevidiert
-totalrevidiert
-geändert
-aufgehoben
-geändert
-eingefügt
-eingefügt
-eingefügt
-Titel geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-eingefügt
-geändert
-geändert
-eingefügt
-eingefügt
-aufgehoben
-geändert
-aufgehoben
-aufgehoben
-geändert
-aufgehoben
-geändert
-aufgehoben
-
-AGS Fundstelle
-AGS 2010 S. 113
-AGS 2014/3-19
-AGS 2010 S. 113
-AGS 2015/6-3
-AGS 2015/6-3
-AGS 2014/3-19
-AGS 2015/6-3
-AGS 2015/6-3
-AGS 2014/3-19
-AGS 2014/3-19
-AGS 2014/3-19
-AGS 2014/3-19
-AGS 2014/3-19
-AGS 2015/6-3
-AGS 2014/3-19
-AGS 2015/6-3
-AGS 2014/3-19
-AGS 2014/3-19
-AGS 2015/6-3
-AGS 2014/3-19
-AGS 2015/6-3
-AGS 2014/3-19
-AGS 2015/6-3
-AGS 2014/3-19
-AGS 2012/6-9
-AGS 2012/6-9
-AGS 2014/3-19
-AGS 2015/6-3
-AGS 2015/6-3
-AGS 2012/6-9
-AGS 2015/6-3
-AGS 2012/6-9
-AGS 2015/6-3
-AGS 2015/6-3
-AGS 2008 S. 549
-AGS 2008 S. 549
-AGS 2014/3-19
-AGS 2014/3-19
-AGS 2010 S. 92
-AGS 2014/3-19
-AGS 2014/3-19
-AGS 2014/3-19
-AGS 2014/3-19
-AGS 2014/3-19
-AGS 2014/3-19
-AGS 2010 S. 92
-AGS 2014/3-19
-AGS 2010 S. 92
-AGS 2014/3-19
-AGS 2014/3-19
-AGS 2014/3-19
-AGS 2017/5-20
-AGS 2017/5-20
-AGS 2014/3-19
-AGS 2017/5-20
-AGS 2014/3-19
-AGS 2014/3-19
-AGS 2014/3-19
-AGS 2008 S. 549
-AGS 2014/3-19
-AGS 2008 S. 549
-AGS 2014/3-19
-
-11
-
-422.251
-Element
 § 24 Abs. 4
 § 24 Abs. 4
 § 25
+§ 28 Abs. 1
+§ 28 Abs. 2
+§ 28 Abs. 3
 § 29 Abs. 2
+§ 30 Abs. 1
 Anhang 1
-Anhang 2
-Anhang 3
-Anhang 4
-
-12
+Anhang 1
 
 Beschluss
+14.05.2014
+23.05.2018
+14.05.2014
+23.05.2018
+23.05.2018
+14.05.2014
+14.05.2014
+14.05.2014
+14.05.2014
+23.05.2018
+19.05.2010
+14.05.2014
+23.05.2018
+19.05.2010
+23.05.2018
+14.05.2014
+14.05.2014
+14.05.2014
+03.05.2017
+03.05.2017
+14.05.2014
+03.05.2017
+14.05.2014
+23.05.2018
+14.05.2014
+14.05.2014
+19.11.2008
+14.05.2014
+19.11.2008
+14.05.2014
 19.11.2008
 14.05.2014
 14.05.2014
+23.05.2018
+23.05.2018
+23.05.2018
 14.05.2014
+23.05.2018
 03.06.2015
-03.06.2015
-03.06.2015
-03.06.2015
+23.05.2018
 
 Inkrafttreten
+01.08.2014
+01.08.2018
+01.08.2014
+01.08.2018
+01.08.2018
+01.08.2014
+01.08.2014
+01.08.2014
+01.08.2014
+01.08.2018
+01.08.2010
+01.08.2014
+01.08.2018
+01.08.2010
+01.08.2018
+01.08.2014
+01.08.2014
+01.08.2014
+01.08.2017
+01.08.2017
+01.08.2014
+01.08.2017
+01.08.2014
+01.08.2018
+01.08.2014
+01.08.2014
+01.01.2009
+01.08.2014
+01.01.2009
+01.08.2014
 01.01.2009
 01.08.2014
 01.08.2014
+01.08.2018
+01.08.2018
+01.08.2018
 01.08.2014
+01.08.2018
 01.07.2016
+01.08.2018
+
+Anhang 2
+Anhang 2
+
+03.06.2015
+23.05.2018
+
 01.07.2016
+01.08.2018
+
+Anhang 3
+Anhang 3
+
+03.06.2015
+23.05.2018
+
 01.07.2016
+01.08.2018
+
+Anhang 4
+Anhang 4
+
+03.06.2015
+23.05.2018
+
 01.07.2016
+01.08.2018
+
+12
 
 Änderung
 eingefügt
+geändert
+eingefügt
+geändert
+geändert
+eingefügt
+Titel geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 aufgehoben
-aufgehoben
+eingefügt
+geändert
 geändert
 eingefügt
 eingefügt
+aufgehoben
+geändert
+geändert
+aufgehoben
+aufgehoben
+geändert
+aufgehoben
+geändert
+aufgehoben
 eingefügt
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+aufgehoben
 eingefügt
+Name und Inhalt
+geändert
+eingefügt
+Name und Inhalt
+geändert
+eingefügt
+Name und Inhalt
+geändert
+eingefügt
+Name und Inhalt
+geändert
 
 AGS Fundstelle
+AGS 2014/3-19
+AGS 2018/4-23
+AGS 2014/3-19
+AGS 2018/4-23
+AGS 2018/4-23
+AGS 2014/3-19
+AGS 2014/3-19
+AGS 2014/3-19
+AGS 2014/3-19
+AGS 2018/4-23
+AGS 2010 S. 92
+AGS 2014/3-19
+AGS 2018/4-23
+AGS 2010 S. 92
+AGS 2018/4-23
+AGS 2014/3-19
+AGS 2014/3-19
+AGS 2014/3-19
+AGS 2017/5-20
+AGS 2017/5-20
+AGS 2014/3-19
+AGS 2017/5-20
+AGS 2014/3-19
+AGS 2018/4-23
+AGS 2014/3-19
+AGS 2014/3-19
+AGS 2008 S. 549
+AGS 2014/3-19
+AGS 2008 S. 549
+AGS 2014/3-19
 AGS 2008 S. 549
 AGS 2014/3-19
 AGS 2014/3-19
+AGS 2018/4-23
+AGS 2018/4-23
+AGS 2018/4-23
 AGS 2014/3-19
+AGS 2018/4-23
 AGS 2015/6-3
+AGS 2018/4-23
 AGS 2015/6-3
+AGS 2018/4-23
 AGS 2015/6-3
+AGS 2018/4-23
 AGS 2015/6-3
+AGS 2018/4-23
 
 422.251
-Anhang 1 * (Stand 1. Juli 2016)
+Anhang 1 * (Stand 1. August 2018)
 
-Definitive Aufnahme in eine 1. Klasse einer Berufsmittelschule
-am Ende der Abschlussklasse der Bezirksschule
+Definitive Aufnahme in eine 1. Klasse eines Berufsmaturitätsbildungsgangs an einer Berufsfachschule am Ende der
+Abschlussklasse der Bezirksschule
 Grundlagen zur Berechnung des Notendurchschnitts:
 Massgebende Note 1)
 
@@ -1233,15 +1623,15 @@ Es muss mindestens die Note 4 erzielt werden.
 
 *
 
-Anhang 1 zur Verordnung über die Berufsmaturität an Berufsmittelschulen (V Berufsmaturität BMS) vom 7. November 2007 (SAR 422.251)
+Anhang 1 zur Verordnung über die Berufsmaturität an Berufsfachschulen (V Berufsmaturität BFS) vom 7. November 2007 (SAR 422.251)
 
 1
 
 422.251
-Anhang 2 * (Stand 1. Juli 2016)
+Anhang 2 * (Stand 1. August 2018)
 
-Definitive Aufnahme in eine 1. Klasse einer Berufsmittelschule
-am Ende des 1. Semesters der Abschlussklasse der Bezirksschule
+Definitive Aufnahme in eine 1. Klasse eines Berufsmaturitätsbildungsgangs an einer Berufsfachschule am Ende des
+1. Semesters der Abschlussklasse der Bezirksschule
 Grundlagen zur Berechnung des Notendurchschnitts:
 Massgebende Note 1)
 
@@ -1333,15 +1723,15 @@ Es muss mindestens die Note 4 erzielt werden.
 
 *
 
-Anhang 2 zur Verordnung über die Berufsmaturität an Berufsmittelschulen (V Berufsmaturität BMS) vom 7. November 2007 (SAR 422.251)
+Anhang 2 zur Verordnung über die Berufsmaturität an Berufsfachschulen (V Berufsmaturität BFS) vom 7. November 2007 (SAR 422.251)
 
 1
 
 422.251
-Anhang 3 * (Stand 1. Juli 2016)
+Anhang 3 * (Stand 1. August 2018)
 
-Definitive Aufnahme in eine 1. Klasse einer Berufsmittelschule
-am Ende der Abschlussklasse der Sekundarschule
+Definitive Aufnahme in eine 1. Klasse eines Berufsmaturitätsbildungsgangs an einer Berufsfachschule am Ende der
+Abschlussklasse der Sekundarschule
 Grundlagen zur Berechnung des Notendurchschnitts:
 Massgebende Note 1)
 
@@ -1433,16 +1823,15 @@ Es muss mindestens die Note 4 erzielt werden.
 
 *
 
-Anhang 3 zur Verordnung über die Berufsmaturität an Berufsmittelschulen (V Berufsmaturität BMS) vom 7. November 2007 (SAR 422.251)
+Anhang 3 zur Verordnung über die Berufsmaturität an Berufsfachschulen (V Berufsmaturität BFS) vom 7. November 2007 (SAR 422.251)
 
 1
 
 422.251
-Anhang 4 * (Stand 1. Juli 2016)
+Anhang 4 * (Stand 1. August 2018)
 
-Definitive Aufnahme in eine 1. Klasse einer Berufsmittelschule
-am Ende des 1. Semesters der Abschlussklasse der
-Sekundarschule
+Definitive Aufnahme in eine 1. Klasse eines Berufsmaturitätsbildungsgangs an einer Berufsfachschule am Ende des
+1. Semesters der Abschlussklasse der Sekundarschule
 Grundlagen zur Berechnung des Notendurchschnitts:
 Massgebende Note 1)
 
@@ -1534,6 +1923,6 @@ Es muss mindestens die Note 4 erzielt werden.
 
 *
 
-Anhang 4 zur Verordnung über die Berufsmaturität an Berufsmittelschulen (V Berufsmaturität BMS) vom 7. November 2007 (SAR 422.251)
+Anhang 4 zur Verordnung über die Berufsmaturität an Berufsfachschulen (V Berufsmaturität BFS) vom 7. November 2007 (SAR 422.251)
 
 1
