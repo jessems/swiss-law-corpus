@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "172.31.1"
 title: "RÈGLEMENT d'application de la loi du 12 novembre 2001 sur le personnel de l'Etat de Vaud"
 lang: "fr"
-version: "2017-01-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/d7fc018a-43bb-48c2-abeb-cfa1566922c9/html"
+version: "2018-08-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/0f7db11d-dfa0-466f-b0f1-67da097e101d/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22180"
 format: "portal-html"
 ---
@@ -501,13 +501,11 @@ arrête
 
 ###### Art. 66 Principe (Lpers, art. 35 litt. a)[^23]
 
-<sup>1</sup> Le Service accorde à la collaboratrice, sur la base d'un certificat médical, un congé de maternité, pendant la période comprise entre 2 semaines avant et 4 mois après l'accouchement.
+<sup>1</sup> Le service accorde à la collaboratrice, sur la base d'un certificat médical, un congé de maternité qui débute le jour de l'accouchement.
 
 <sup>2</sup> Ce congé ne peut être fractionné.
 
-###### Art. 67 Cas spéciaux : absence partielle[^24]
-
-<sup>1</sup> Toute absence, même partielle, pendant la période prévue à l'article 66 à l'exception des maladies et accidents professionnels, est imputée sur le congé de maternité et entraîne, le cas échéant, une modification correspondante des dates de début et de fin de congé.
+###### Art. 67 …[^24]
 
 ###### Art. 68 Ayants droit[^25]
 
@@ -517,11 +515,7 @@ arrête
 
 ###### Art. 69 …[^26]
 
-###### Art. 70 Modification des dates du congé (Lpers, art. 35 litt. a)[^27]
-
-<sup>1</sup> Les dates du congé ne sont pas modifiées en fonction de la date effective de l'accouchement, sauf si celui-ci intervient avant le début du congé accordé ou si une absence intervient dans les deux semaines précédant l'accouchement (art. 67).
-
-<sup>2</sup> Dans ces cas, un congé de maternité de quatre mois est accordé, dès la cessation de l'activité professionnelle, mais au plus tard le jour de l'accouchement.
+###### Art. 70 …[^27]
 
 ###### Art. 71 …[^28]
 
@@ -859,6 +853,48 @@ arrête
 
 <sup>3</sup> Le SPEV met à disposition des services les modèles d'aménagement, qui, le cas échéant, peuvent être adaptés.
 
+## Section IIbis Télétravail
+
+###### Art. 118a Définition[^33]
+
+<sup>1</sup> Le télétravail consiste à accomplir, de façon régulière ou occasionnelle, une partie de ses tâches à partir d'un lieu de travail extérieur à l'Administration, en principe depuis son domicile.
+
+###### Art. 118b Autorisation[^34]
+
+<sup>1</sup> Il n'existe pas de droit au télétravail et le télétravail ne peut pas être imposé.
+
+<sup>2</sup> La délivrance et la révocation de l'autorisation de télétravail sont de la compétence de l'autorité d'engagement, dans le respect des directives du service en charge du personnel.
+
+<sup>3</sup> L'autorisation d'effectuer du télétravail de façon régulière est formalisée dans une convention qui fixe les modalités pratiques du télétravail et rappelle les devoirs du collaborateur, notamment en matière de sécurité et de secret de fonction.
+
+<sup>4</sup> Il peut être mis fin en tout temps au télétravail lorsque les conditions requises sur le plan personnel, professionnel ou organisationnel ne sont plus réunies ou se modifient. Sauf en cas de justes motifs ou d'accord contraire, un délai d'annonce d'un mois est respecté.
+
+###### Art. 118c Organisation du travail[^35]
+
+<sup>1</sup> Sauf accord contraire, le collaborateur est joignable pendant l'horaire ordinaire du service.
+
+<sup>2</sup> Une journée de télétravail est comptabilisée à hauteur de la journée de travail prévue à l'article 115. Le service en charge du personnel précise les modalités.
+
+<sup>3</sup> Sauf accord exprès préalable de l'autorité d'engagement, l'accomplissement d'heures excédentaires n'est pas autorisé.
+
+<sup>4</sup> Des heures supplémentaires ne peuvent pas être ordonnées au collaborateur lorsqu'il effectue du télétravail.
+
+###### Art. 118d Place de télétravail[^36]
+
+<sup>1</sup> Le collaborateur met à disposition l'espace de travail et le matériel nécessaire au télétravail. Il veille à ce que son espace de travail soit conforme aux règles de sécurité et d'ergonomie.
+
+<sup>2</sup> Le télétravail ne donne droit à aucune indemnité et à aucun remboursement de frais.
+
+###### Art. 118e Confidentialité et protection des données[^37]
+
+<sup>1</sup> Le collaborateur accorde une attention particulière au respect du secret de fonction, y compris à l'égard des membres de sa famille et de ses proches.
+
+<sup>2</sup> Le collaborateur est responsable de la sécurité des données au lieu de télétravail. Il s'assure en particulier que les documents et les données soient protégés contre les accès non autorisés.
+
+<sup>3</sup> Les documents confidentiels sont imprimés exclusivement au lieu de travail ordinaire.
+
+<sup>4</sup> La destruction de documents confidentiels et de ceux contenant des données personnelles s'effectue au lieu de travail ordinaire.
+
 ## Section III Heures supplémentaires, heures de nuit et jours fériés
 
 ###### Art. 119 Heures supplémentaires – a) Définition (Lpers, art. 48)
@@ -1037,13 +1073,13 @@ arrête
 
 <sup>3</sup> Le contrat est signé par l'autorité d'engagement. Il est également signé par le collaborateur. Il est réputé accepté par le collaborateur s'il n'est pas signé dans un délai que fixera le SPEV.
 
-###### Art. 147 …[^33]
+###### Art. 147 …[^38]
 
-###### Art. 148 …[^34]
+###### Art. 148 …[^39]
 
-###### Art. 149 …[^35]
+###### Art. 149 …[^40]
 
-###### Art. 150 …[^36]
+###### Art. 150 …[^41]
 
 ###### Art. 151 Décisions prises avant le 1er janvier 2003
 
@@ -1063,13 +1099,13 @@ arrête
 
 <sup>1</sup> La durée de l'activité prévue à l'article 80, lettre c commence à courir depuis l'entrée en fonction du collaborateur à l'Etat.
 
-###### Art. 155 Auxiliaires (Lpers, art. 2)[^37]
+###### Art. 155 Auxiliaires (Lpers, art. 2)[^42]
 
 <sup>1</sup> L'auxiliaire est une personne engagée pour une activité irrégulière, et momentanée sauf accord différent entre les parties. Il n'occupe pas un poste.
 
 <sup>2</sup> Le contrat du personnel auxiliaire est soumis au CO[^2] , sous réserve des dispositions relatives aux vacances, aux allocations familiales, à l'assurance accidents, à la maladie et aux jours fériés, pour lesquelles les dispositions du présent règlement sont applicables. Les auxiliaires bénéficient des prestations applicables aux collaborateurs engagés par contrat de durée déterminée s'agissant de la durée du paiement du salaire en cas d'incapacité de travail (art. 58, al. 1, lit. c). Les collaboratrices bénéficient des allocations de maternité conformément aux dispositions de la loi fédérale sur les allocations pour perte de gains et de maternité[^22] .
 
-<sup>3</sup> Le salaire est fixé par l'autorité d'engagement sur préavis du SPEV. En principe, il ne dépasse pas le minimum de l'article 7 LPP[^38] .
+<sup>3</sup> Le salaire est fixé par l'autorité d'engagement sur préavis du SPEV. En principe, il ne dépasse pas le minimum de l'article 7 LPP[^43] .
 
 <sup>4</sup> Le contrat est passé en la forme écrite lorsque l'engagement est supérieur à trois mois.
 
@@ -1077,7 +1113,7 @@ arrête
 
 ###### Art. 156 Abrogation
 
-<sup>1</sup> A l'exception des articles 34 à 36 l'arrêté du 22 décembre 1950 d'application de la loi de 9 juin 1947 sur le statut général des fonctions publiques cantonales est abrogé[^39] .
+<sup>1</sup> A l'exception des articles 34 à 36 l'arrêté du 22 décembre 1950 d'application de la loi de 9 juin 1947 sur le statut général des fonctions publiques cantonales est abrogé[^44] .
 
 <sup>2</sup> L'arrêté du 24 janvier 2000 relatif aux conflits collectifs et à leurs conséquences est abrogé.
 
@@ -1117,15 +1153,20 @@ arrête
 [^30]: Historique: Modif. 3 du 29.06.2005 (Modification Al. 2; entrée en vigueur au 01.07.2005) / Modif. 14 du 09.12.2020 (Introduction Art. 75, Al. 3-4; entrée en vigueur au 01.02.2021; Abrogation Al. 3; entrée en vigueur au 01.02.2021)
 [^31]: Historique: Modif. 4 du 13.12.2006 (Modification Al. 1 tt 1-2; entrée en vigueur au 01.01.2007)
 [^32]: Loi fédérale du 13.03.1964 sur le travail dans l’industrie, l’artisanat et le commerce (RS 822.11)
-[^33]: Historique: Modif. 1 du 25.09.2003 (Abrogation Art. 147; entrée en vigueur au 01.10.2003)
-[^34]: Historique: Modif. 1 du 25.09.2003 (Abrogation Art. 148; entrée en vigueur au 01.10.2003)
-[^35]: Historique: Modif. 1 du 25.09.2003 (Abrogation Art. 149; entrée en vigueur au 01.10.2003)
-[^36]: Historique: Modif. 1 du 25.09.2003 (Abrogation Art. 150; entrée en vigueur au 01.10.2003)
-[^37]: Historique: Modif. 3 du 29.06.2005 (Modification Al. 2; entrée en vigueur au 01.07.2005)
-[^38]: Loi fédérale du 25.06.1982 sur la prévoyance professionnelle vieillesse, survivants et invalidité (RS 831.40)
-[^39]: Voir arrêté du 28.11.2008 relatif à la mise en œuvre de la nouvelle politique salariale de l’Etat de Vaud (BLV 172.320.1)
-[^40]: Voir l'organigramme de l'Etat de Vaud
-[^41]: Loi du 09.06.2009 sur la formation professionnelle ( BLV 413.01)
-[^42]: Code des obligations du 30 mars 1911, RS 220
-[^43]: Loi fédérale du 13.12.2002 sur la formation professionnelle (RS 412.10)
-[^44]: Loi du 09.06.2009 sur la formation professionnelle (BLV 413.01)
+[^33]: Historique: Modif. 12 du 04.07.2018 (Introduction Art. 118a; entrée en vigueur au 01.08.2018)
+[^34]: Historique: Modif. 12 du 04.07.2018 (Introduction Art. 118b; entrée en vigueur au 01.08.2018) / Modif. 13 du 09.12.2020 (Modification Al. 2-4; entrée en vigueur au 01.01.2021; Introduction Art. 118c, Al. 5-6; entrée en vigueur au 01.01.2021; Introduction Art. 118d, Al. 3; entrée en vigueur au 01.01.2021)
+[^35]: Historique: Modif. 12 du 04.07.2018 (Introduction Art. 118c; entrée en vigueur au 01.08.2018) / Modif. 13 du 09.12.2020 (Modification tArt; entrée en vigueur au 01.01.2021; Modification Al. 1-4; entrée en vigueur au 01.01.2021; Introduction Al. 5-6; entrée en vigueur au 01.01.2021; Introduction Art. 118d, Al. 3; entrée en vigueur au 01.01.2021)
+[^36]: Historique: Modif. 12 du 04.07.2018 (Introduction Art. 118d; entrée en vigueur au 01.08.2018) / Modif. 13 du 09.12.2020 (Introduction Art. 118c, Al. 5-6; entrée en vigueur au 01.01.2021; Modification tArt; entrée en vigueur au 01.01.2021; Modification Al. 1; entrée en vigueur au 01.01.2021; Introduction Al. 3; entrée en vigueur au 01.01.2021)
+[^37]: Historique: Modif. 12 du 04.07.2018 (Introduction Art. 118e; entrée en vigueur au 01.08.2018) / Modif. 13 du 09.12.2020 (Introduction Art. 118c, Al. 5-6; entrée en vigueur au 01.01.2021; Introduction Art. 118d, Al. 3; entrée en vigueur au 01.01.2021; Modification tArt; entrée en vigueur au 01.01.2021; Modification Al. 1-4; entrée en vigueur au 01.01.2021)
+[^38]: Historique: Modif. 1 du 25.09.2003 (Abrogation Art. 147; entrée en vigueur au 01.10.2003)
+[^39]: Historique: Modif. 1 du 25.09.2003 (Abrogation Art. 148; entrée en vigueur au 01.10.2003)
+[^40]: Historique: Modif. 1 du 25.09.2003 (Abrogation Art. 149; entrée en vigueur au 01.10.2003)
+[^41]: Historique: Modif. 1 du 25.09.2003 (Abrogation Art. 150; entrée en vigueur au 01.10.2003)
+[^42]: Historique: Modif. 3 du 29.06.2005 (Modification Al. 2; entrée en vigueur au 01.07.2005)
+[^43]: Loi fédérale du 25.06.1982 sur la prévoyance professionnelle vieillesse, survivants et invalidité (RS 831.40)
+[^44]: Voir arrêté du 28.11.2008 relatif à la mise en œuvre de la nouvelle politique salariale de l’Etat de Vaud (BLV 172.320.1)
+[^45]: Voir l'organigramme de l'Etat de Vaud
+[^46]: Loi du 09.06.2009 sur la formation professionnelle ( BLV 413.01)
+[^47]: Code des obligations du 30 mars 1911, RS 220
+[^48]: Loi fédérale du 13.12.2002 sur la formation professionnelle (RS 412.10)
+[^49]: Loi du 09.06.2009 sur la formation professionnelle (BLV 413.01)
