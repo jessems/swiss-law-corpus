@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "423.155"
 title: "Verordnung über die Handelsmittelschule"
 lang: "de"
-version: "2017-08-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/423.155/versions/2421/show_as_json"
+version: "2018-08-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/423.155/versions/2621/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1490"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über die Handelsmittelschule
 
 (V HMS)
 
-Vom 19.05.2010 (Stand 01.08.2017)
+Vom 19.05.2010 (Stand 01.08.2018)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -171,11 +171,11 @@ beschliesst:
 
 ###### § 19 Verstösse gegen die Prüfungsordnung
 
-<sup>1</sup> Das BKS erklärt die Abschlussprüfung für ungültig, wenn unredliche Handlungen begangen werden, insbesondere wenn unerlaubte Hilfsmittel verwendet werden. Die Kandidatinnen und Kandidaten sind vor Beginn der Abschlussprüfung von der Schulleitung darauf aufmerksam zu machen. \*
+<sup>1</sup> Das BKS erklärt die ganze Abschlussprüfung für ungültig, wenn unredliche Handlungen begangen, insbesondere wenn unerlaubte Hilfsmittel mitgeführt werden, sowie bei unentschuldigtem Nichterscheinen zu einer der Prüfungen. Die Kandidatinnen und Kandidaten sind vor Beginn der Abschlussprüfung von der Schulleitung darauf aufmerksam zu machen. \*
 
-<sup>2</sup> Die Abschlussprüfung kann am nächsten Prüfungstermin wiederholt werden, sofern es sich bei der ungültig erklärten Prüfung um den ersten Versuch gehandelt hat. \*
+<sup>2</sup> Die Abschlussprüfung kann am nächsten Prüfungstermin wiederholt werden, sofern es sich bei der für ungültig erklärten Prüfung um den ersten Versuch gehandelt hat. \*
 
-<sup>3</sup> Auf Gesuch hin kann das letzte Schuljahr wiederholt werden. In diesem Fall zählen die Zeugnisnoten des Wiederholungsjahrs für die Abschlussprüfung. \*
+<sup>3</sup> Das letzte Schuljahr muss wiederholt werden. Erst danach darf ein Eintritt in den betrieblichen Praxisaufenthalt (Langzeitpraktikum) erfolgen. Es zählen die Zeugnisnoten des Wiederholungsjahrs für die Abschlussprüfung. \*
 
 ###### § 20 \* …
 
@@ -333,6 +333,9 @@ Dr. Grünenfelder
 | 03.05.2017 | 01.08.2017 | § 17 Abs. 1 | geändert | 2017/5-20 |
 | 03.05.2017 | 01.08.2017 | § 17 Abs. 2 | eingefügt | 2017/5-20 |
 | 03.05.2017 | 01.08.2017 | § 30 Abs. 6 | eingefügt | 2017/5-20 |
+| 09.05.2018 | 01.08.2018 | § 19 Abs. 1 | geändert | 2018/4-18 |
+| 09.05.2018 | 01.08.2018 | § 19 Abs. 2 | geändert | 2018/4-18 |
+| 09.05.2018 | 01.08.2018 | § 19 Abs. 3 | geändert | 2018/4-18 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -386,8 +389,11 @@ Dr. Grünenfelder
 | § 17 Abs. 2 | 03.05.2017 | 01.08.2017 | eingefügt | 2017/5-20 |
 | § 18 | 20.05.2015 | 01.08.2015 | aufgehoben | 2015/3-15 |
 | § 19 Abs. 1 | 20.05.2015 | 01.08.2015 | geändert | 2015/3-15 |
+| § 19 Abs. 1 | 09.05.2018 | 01.08.2018 | geändert | 2018/4-18 |
 | § 19 Abs. 2 | 20.05.2015 | 01.08.2015 | geändert | 2015/3-15 |
+| § 19 Abs. 2 | 09.05.2018 | 01.08.2018 | geändert | 2018/4-18 |
 | § 19 Abs. 3 | 20.05.2015 | 01.08.2015 | geändert | 2015/3-15 |
+| § 19 Abs. 3 | 09.05.2018 | 01.08.2018 | geändert | 2018/4-18 |
 | § 20 | 20.05.2015 | 01.08.2015 | aufgehoben | 2015/3-15 |
 | Titel 4.2. | 20.05.2015 | 01.08.2015 | geändert | 2015/3-15 |
 | § 21 | 20.05.2015 | 01.08.2015 | aufgehoben | 2015/3-15 |
