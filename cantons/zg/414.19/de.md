@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "414.19"
 title: "Verordnung über die Fachmittelschule"
 lang: "de"
-version: "2015-10-24"
-source: "https://www.lexfind.ch/tolv/106067/de"
+version: "2018-08-01"
+source: "https://www.lexfind.ch/tolv/191394/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20201"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Kanton Zug
 
 Verordnung
 über die Fachmittelschule
-Vom 4. Dezember 2007 (Stand 24. Oktober 2015)
+Vom 4. Dezember 2007 (Stand 1. August 2018)
 
 Der Regierungsrat des Kantons Zug,
 in Vollziehung des Schulgesetzes vom 27. September 1990 1) und des Gesetzes über die kantonalen Schulen vom 27. September 19902),
@@ -123,6 +123,8 @@ g) Kosten für zusätzliche Schulangebote.
 2
 Die Schulleitung kann die Beiträge gemäss b–g in Härtefällen reduzieren
 oder erlassen.
+2a
+Die Kosten für eigene, obligatorische Hardware, beispielsweise ein Tablet-Computer oder ein Notebook gehen zu Lasten der Erziehungsberechtigten (Bring Your Own Device). Die Schulleitung kann in Härtefällen auf begründetes Gesuch hin den jeweiligen Schülerinnen und Schülern ein entsprechendes Gerät vergünstigt oder kostenlos zur Verfügung stellen. *
 3
 Die Direktion für Bildung und Kultur legt die Gebühren für die Anmeldung sowie für die Abschlussprüfungen fest.
 4
@@ -144,7 +146,6 @@ Kündigungsmöglichkeit auszustellen.
 3
 Stellvertreterinnen und Stellvertreter werden zur vorübergehenden Vertretung einer Lehrperson während höchstens eines halben Jahres angestellt.
 Diese Frist kann einmal verlängert werden.
-
 3
 
 414.19
@@ -170,7 +171,8 @@ Arbeitszeit
 Die Gesamtarbeitszeit gemäss § 12 Abs. 1 Bst. a–c teilt sich auf in die Unterrichtszeit, in die von der Schulleitung festgelegte und in die von den
 Lehrpersonen frei gestaltbare Arbeitszeit.
 2
-Die Schulleitung stellt sicher, dass die Lehrpersonen alle drei Teile des Berufsauftrags angemessen erfüllen.
+Die Schulleitung stellt sicher, dass die Lehrpersonen alle drei Teile des
+Berufsauftrags angemessen erfüllen.
 3
 Unterrichtszeit und Freistellungen vom Unterricht sowie besondere Entschädigungen sind in separaten Beschlüssen des Regierungsrats geregelt.
 § 14
@@ -255,7 +257,8 @@ erstattet der Direktion für Bildung und Kultur jährlich Bericht.
 Verfahren für die Auswahl der Schulleitungsmitglieder
 1
 Die Rektorin bzw. der Rektor wird vom Regierungsrat, die Prorektorinnen
-bzw. die Prorektoren werden von der Direktion für Bildung und Kultur angestellt. *
+bzw. die Prorektoren werden von der Direktion für Bildung und Kultur
+angestellt. *
 2
 Das Auswahlverfahren wird wie folgt durchgeführt:
 a) * Die Stellen der Schulleitungsmitglieder werden in der Regel öffentlich
@@ -380,7 +383,7 @@ die Anstellung der Mitglieder Schulleitung.
 Übergangsbestimmung
 1
 Für Lehrpersonen, die vor dem 1. August 2007 angestellt worden sind und
-die Bedingungen von § 11 Abs. 3 nicht erfüllen, bleibt das bisherige Anstellungsverhältnis bestehen.
+die Bedingungen von § 11 Abs. 1 nicht erfüllen, bleibt das bisherige Anstellungsverhältnis bestehen.
 2
 § 11 ist innert drei Jahren seit Inkrafttreten dieser Verordnung umzusetzen.
 § 26
@@ -419,6 +422,10 @@ Inkrafttreten
 
 24.10.2015
 
+10.07.2018
+
+01.08.2018
+
 Element
 Erlass
 § 15 Abs. 4
@@ -428,6 +435,7 @@ Erlass
 a)
 § 16 Abs. 2,
 c)
+§ 10 Abs. 2a
 
 Änderung
 Erstfassung
@@ -447,11 +455,16 @@ aufgehoben
 
 GS 2015/054
 
+eingefügt
+
+GS 2018/025
+
 414.19
 
 Änderungstabelle - Nach Artikel
 Element
 Erlass
+§ 10 Abs. 2a
 § 15 Abs. 3
 § 15 Abs. 4
 § 16 Abs. 1
@@ -460,6 +473,7 @@ Erlass
 
 Beschluss
 04.12.2007
+10.07.2018
 26.10.2010
 19.08.2009
 20.10.2015
@@ -468,6 +482,7 @@ Beschluss
 
 Inkrafttreten
 01.12.2007
+01.08.2018
 30.10.2010
 22.08.2009
 24.10.2015
@@ -476,6 +491,7 @@ Inkrafttreten
 
 Änderung
 Erstfassung
+eingefügt
 geändert
 geändert
 geändert
@@ -484,6 +500,7 @@ aufgehoben
 
 GS Fundstelle
 GS 29, 511
+GS 2018/025
 GS 30, 615
 GS 30, 249
 GS 2015/054
