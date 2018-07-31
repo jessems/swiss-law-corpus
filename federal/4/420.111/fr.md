@@ -5,507 +5,251 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2013/815"
 title: "Ordonnance du DEFR du 9 décembre 2013 relative à l'ordonnance sur l'encouragement de la recherche et de l'innovation (O-LERI-DEFR)"
 short: "O-LERI-DEFR"
 lang: "fr"
-version: "2016-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/815/20161101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2013-815-20161101-fr-pdf-a.pdf"
-format: "pdf"
+version: "2018-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/815/20180801/fr/xml/fedlex-data-admin-ch-eli-cc-2013-815-20180801-fr-xml-1.xml"
+format: "akn"
 ---
 
-Ordonnance du DEFR
-relative à l’ordonnance sur l’encouragement
-de la recherche et de l’innovation
-
 420.111
+
+Ordonnance du DEFR<br>relative à l’ordonnance sur l’encouragement de la recherche et de l’innovation
 
 (O-LERI-DEFR)
-du 9 décembre 2013 (Etat le 1er novembre 2016)
+
+du 9 décembre 2013 (Etat le 1<sup>er</sup> août 2018)
 
 Le Département fédéral de l’économie, de la formation et de la recherche (DEFR),
-vu les art. 9, 19, 20, al. 3, 42, al. 3, et 52, al. 5, de l’ordonnance du
-29 novembre 2013 sur l’encouragement de la recherche et de l’innovation
-(O-LERI)1,
-vu l’art. 8, al. 2, de l’ordonnance du 29 novembre 2013 relative aux mesures
-d’accompagnement pour la participation de la Suisse aux programmes-cadres de
-recherche de l’Union européenne (OMAcPCR)2,
+
+vu les art. 9, 19, 20, al. 3, 42, al. 3, et 52, al. 5, de l’ordonnance <br>du 29 novembre 2013 sur l’encouragement de la recherche et de l’innovation <br>(O-LERI)[^1],<br>vu l’art. 17, al. 2, de l’ordonnance du 12 septembre 2014 relative <br>aux mesures concernant la participation de la Suisse aux programmes-cadres de l’Union européenne pour la recherche et l’innovation[^2],[^3]
+
 arrête:
 
-Chapitre 1
-Section 1
+# Chapitre 1 Programmes d’encouragement
 
-Programmes d’encouragement
-Programmes nationaux de recherche
+## Section 1 Programmes nationaux de recherche
 
-Art. 1
+###### Art. 1 Propositions pour des programmes nationaux de recherche
 
-Propositions pour des programmes nationaux de recherche
+<sup>1</sup> Les propositions pour des programmes nationaux de recherche (PNR) sont adressées au Secrétariat d’Etat à la formation, à la recherche et à l’innovation (SEFRI) sous la forme d’esquisses de programme.
 
-1 Les propositions pour des programmes nationaux de recherche (PNR) sont adres-
+<sup>2</sup> Les esquisses exposent les objets principaux de la proposition thématique et la motivent, notamment en référence aux objectifs des PNR.
 
-sées au Secrétariat d’Etat à la formation, à la recherche et à l’innovation (SEFRI)
-sous la forme d’esquisses de programme.
-2 Les esquisses exposent les objets principaux de la proposition thématique et la
+<sup>3</sup> Le SEFRI publie les autres modalités sur son site Internet[^4] au moment du lancement de l’appel à propositions pour un cycle de sélection.[^5]
 
-motivent, notamment en référence aux objectifs des PNR.
-3 Les autres modalités sont publiées sur le site Internet du SEFRI3 au moment du
+<sup>4</sup> Il informe périodiquement les milieux intéressés sur les cycles de sélection en cours et nouveaux. À cet effet, il publie sur son site Internet les échéances pour la présentation de propositions pour le cycle de sélection en cours.[^6]
 
-lancement de l’appel à propositions pour un cycle de sélection.
-4 Le SEFRI informe périodiquement les milieux intéressés sur les cycles de sélection
+<sup>5</sup> Un nouveau cycle de sélection n’est pas lancé avant que le cycle précédent ne soit arrivé à terme. Un cycle est considéré comme étant arrivé à terme quand le Conseil fédéral a pris une décision de programme.
 
-en cours et nouveaux. Les échéances pour la présentation de propositions pour le
-cycle de sélection en cours sont publiées sur le site Internet du SEFRI.
-5 Un nouveau cycle de sélection n’est pas lancé avant que le cycle précédent ne soit
+###### Art. 2 Sélection des propositions et propositions de programme du SEFRI[^7]
 
-arrivé à terme. Un cycle est considéré comme étant arrivé à terme quand le Conseil
-fédéral a pris une décision de programme.
+<sup>1</sup> Pour chaque cycle de sélection, le SEFRI dresse une liste de priorités thématiques à partir des propositions recueillies. Il rédige sur cette base un nombre indicatif de cinq propositions de programme succinctes.
 
-RO 2013 4619
-1
-RS 420.11
-2
-[RO 2013 4639, 2014 465. RO 2014 2979 art. 18]. Actuellement «vu art. 17 al. 2 de l’O
-du 12 sept. 2014 relative aux mesures concernant la participation de la Suisse aux programmes-cadres de l’Union européenne pour la recherche et l'innovation» (RS 420.126).
-3
-www.sefri.admin.ch
+<sup>2</sup>
 
-1
+Chaque proposition de programme précise:
 
-420.111
-Art. 2
+- a. les questionnements et les problèmes prioritaires auxquels la science est appelée à apporter des réponses applicables dans la pratique (mandat de recherche);
+- b. les principales conditions posées à la réalisation du programme (structure, pondération respective des différents problèmes à étudier, enveloppe budgétaire, cadre temporel).
 
-Encouragement de la recherche et de l’innovation
+###### Art. 3 Etude de faisabilité par le FNS[^8]
 
-Sélection des propositions et propositions de programme du SEFRI
+<sup>1</sup>
 
-1 Pour chaque cycle de sélection, le SEFRI dresse une liste de priorités thématiques
+Dans l’étude de faisabilité, le Fonds national suisse de la recherche scientifique (FNS) examine les propositions de programme sous les angles suivants:
 
-à partir des propositions recueillies. Il rédige sur cette base un nombre indicatif de
-cinq propositions de programme succinctes.
-2 Chaque proposition de programme précise:
+- a. La science peut-elle apporter une contribution pertinente et fournir des résultats utilisables dans la pratique par rapport au problème posé?
+- b. Quelles sont les capacités de recherche disponibles ou à créer en Suisse?
+- c. Le thème est-il déjà étudié sur le plan national ou international (européen en particulier)?
+- d. L’instrument des PNR se prête-t-il à l’étude du problème posé compte tenu du cadre budgétaire et temporel posé?
 
-a.
+<sup>2</sup> …[^9]
 
-les questionnements et les problèmes prioritaires auxquels la science est
-appelée à apporter des réponses applicables dans la pratique (mandat de
-recherche);
+<sup>3</sup> Si l’étude de faisabilité fait apparaître que la proposition de programme ne se prête pas à un PNR, le FNS en informe le SEFRI au moyen d’un rapport succinct sans rédiger de dossier de mise au concours.
 
-b.
+<sup>4</sup> Le SEFRI décide sur la base du rapport succinct s’il y a lieu d’abandonner la proposition de programme ou de la reprendre sous une autre forme.
 
-les principales conditions posées à la réalisation du programme (structure,
-pondération respective des différents problèmes à étudier, enveloppe budgétaire, cadre temporel).
+###### Art. 4[^10] Examen des projets de programme par les services de la Confédération et d’autres milieux
 
-Art. 3
+<sup>1</sup> Lorsqu’ils examinent les projets de programme, les services de la Confédération représentés dans le comité de coordination de la recherche de l’administration fédérale tiennent compte notamment des plans directeurs de la recherche liée aux politiques sectorielles et évaluent la contribution que les programmes proposés peuvent apporter à l’accomplissement des tâches de la Confédération.
 
-Etude de faisabilité par le FNS4
+<sup>2</sup> Le SEFRI peut recueillir les avis des milieux socio-politiques intéressés, notamment des cantons, des organisations non gouvernementales et des associations. La liste des services consultés dépend du projet de programme.
 
-1 Dans l’étude de faisabilité, le Fonds national suisse de la recherche scientifique
+###### Art. 5[^11] Délais
 
-(FNS) examine les propositions de programme sous les angles suivants:
-a.
+<sup>1</sup> Le FNS établit les études de faisabilité dans un délai de trois mois au plus.
 
-La science peut-elle apporter une contribution pertinente et fournir des résultats utilisables dans la pratique par rapport au problème posé?
+<sup>2</sup> Une fois les études de faisabilité disponibles, le FNS élabore les projets de programme dans un délai compris entre six et neuf mois. Le SEFRI fixe à chaque fois le délai précis en accord avec le FNS.
 
-b.
+<sup>3</sup> Une fois la décision prise par le Conseil fédéral, le FNS soumet le dossier d’appel d’offres à l’approbation du SEFRI dans un délai de quatre mois.
 
-Quelles sont les capacités de recherche disponibles ou à créer en Suisse?
+###### Art. 6 Evaluation de l’impact
 
-c.
+<sup>1</sup> L’évaluation de l’impact d’un PNR sert notamment à apprécier, du point de vue de la Confédération en tant que mandante, si les objectifs ont été atteints et les missions accomplies, comment le programme a été coordonné avec d’éventuelles autres actions d’encouragement à orientation similaire et comment les résultats sont concrétisés pour répondre aux attentes de la société et des pouvoirs politiques.
 
-Le thème est-il déjà étudié sur le plan national ou international (européen en
-particulier)?
+<sup>2</sup> Le SEFRI décide au cas par cas des programmes à évaluer et des aspects à considérer dans l’évaluation.
 
-d.
+<sup>3</sup> Il peut confier des mandats d’évaluation au Conseil suisse de la science (CSS)[^12].
 
-L’instrument des PNR se prête-t-il à l’étude du problème posé compte tenu
-du cadre budgétaire et temporel posé?
+## Section 2 Pôles de recherche nationaux
 
-2 …5
-3 Si l’étude de faisabilité fait apparaître que la proposition de programme ne se prête
+###### Art. 7 Mise au concours
 
-pas à un PNR, le FNS en informe le SEFRI au moyen d’un rapport succinct sans
-rédiger de dossier de mise au concours.
-4 Le SEFRI décide sur la base du rapport succinct s’il y a lieu d’abandonner la
+<sup>1</sup>
 
-proposition de programme ou de la reprendre sous une autre forme.
-Art. 46
+Lors de la mise au concours de nouveaux pôles de recherche nationaux (PRN), le FNS renseigne les milieux intéressés sur les points suivants:
 
-Examen des projets de programme par les services de
-la Confédération et d’autres milieux
+- a. les conditions générales et spécifiques fixées par la Confédération;
+- b. l’enveloppe financière globale, la durée et le nombre maximal de propositions qui pourront être retenues dans le cadre de la procédure de sélection considérée;
+- c. le déroulement, les échéances et l’attribution des compétences dans la procédure de sélection et de décision;
+- d. les exigences de forme et de fond posées à la présentation des esquisses et des requêtes concernant des PRN, en particulier l’exigence d’une lettre de soutien officielle des institutions hôtes;
+- e. les critères de sélection.
 
-1 Lorsqu’ils examinent les projets de programme, les services de la Confédération
+<sup>2</sup> Des mises au concours sont lancées périodiquement sur mandat du SEFRI.
 
-représentés dans le comité de coordination de la recherche de l’administration fédérale tiennent compte notamment des plans directeurs de la recherche liée aux poli-
+###### Art. 8 Critères de sélection
 
-4
-5
-6
+<sup>1</sup>
 
-2
+Pour l’examen scientifique et structurel des projets, le FNS applique principalement les critères suivants:
 
-Nouvelle teneur selon le ch. I de l’O du DEFR du 11 oct. 2016, en vigueur depuis le
-1er nov. 2016 (RO 2016 3567).
-Abrogé par le ch. I de l’O du DEFR du 11 oct. 2016, avec effet au 1er nov. 2016
-(RO 2016 3567).
-Nouvelle teneur selon le ch. I de l’O du DEFR du 11 oct. 2016, en vigueur depuis le
-1er nov. 2016 (RO 2016 3567).
+- a. la pertinence stratégique du thème de recherche pour le site de recherche suisse;
+- b. la qualité scientifique de l’ensemble du programme de recherche et des projets particuliers, y compris leur capacité d’encourager l’interdisciplinarité, de nouvelles approches ou méthodes scientifiques à l’intérieur d’une discipline et la collaboration dans des champs scientifiques nouveaux;
+- c. la masse critique et la valeur ajoutée du PRN proposé par rapport à la somme des projets isolés;
+- d. la plausibilité des objectifs et des mesures envisagées en matière de transfert de savoir et de technologie, d’encouragement de la relève et de promotion des femmes;
+- e. la qualification scientifique des principaux participants;
+- f. la qualité des structures de gestion du PRN proposé et la qualification du directeur du PRN;
+- g. l’adéquation de l’enveloppe financière sollicitée et de la dotation en fonds de tiers;
+- h. l’adéquation de l’institution hôte.
 
-O sur l’encouragement de la recherche et de l’innovation. O du DEFR
+<sup>2</sup>
 
-420.111
+Pour l’examen des projets du point de vue de la politique de la recherche et de la politique des hautes écoles, notamment pour l’examen de la durabilité des structures à mettre en place, le SEFRI se fonde principalement sur les critères suivants:
 
-tiques sectorielles et évaluent la contribution que les programmes proposés peuvent
-apporter à l’accomplissement des tâches de la Confédération.
-2 Le SEFRI peut recueillir les avis des milieux socio-politiques intéressés, notam-
+- a. l’insertion du centre de compétences dans les plans stratégiques de l’institution hôte;
+- b. la répartition des tâches et la coordination dans le domaine des hautes écoles;
+- c. l’insertion du PRN dans la répartition régionale et nationale des centres de compétence conformément aux objectifs du programme des pôles de recherche nationaux;
+- d. la cohérence avec les objectifs de la politique de la Confédération en matière de recherche;
+- e. l’insertion dans les coopérations scientifiques internationales et dans les efforts de coopération internationale entrepris par la Suisse sur le plan institutionnel.
 
-ment des cantons, des organisations non gouvernementales et des associations. La
-liste des services consultés dépend du projet de programme.
-Art. 57
+###### Art. 9 Procédure au niveau des esquisses
 
-Délais
+<sup>1</sup> Les esquisses des PRN doivent être présentées au FNS par les directeurs potentiels des PRN conformément aux conditions stipulées dans la mise au concours du programme.
 
-1 Le FNS établit les études de faisabilité dans un délai de trois mois au plus.
-2 Une fois les études de faisabilité disponibles, le FNS élabore les projets de pro-
+<sup>2</sup> Le FNS informe le SEFRI sur les esquisses recueillies aux échéances fixées.
 
-gramme dans un délai compris entre six et neuf mois. Le SEFRI fixe à chaque fois le
-délai précis en accord avec le FNS.
-3 Une fois la décision prise par le Conseil fédéral, le FNS soumet le dossier d’appel
+<sup>3</sup> Il conduit l’évaluation scientifique et structurelle selon les critères définis à l’art. 8 et selon les procédures spécifiques à la mise au concours.
 
-d’offres à l’approbation du SEFRI dans un délai de quatre mois.
-Art. 6
+<sup>4</sup> …[^13]
 
-Evaluation de l’impact
+<sup>5</sup> Il notifie les résultats de l’évaluation aux directeurs potentiels des pôles.
 
-1 L’évaluation de l’impact d’un PNR sert notamment à apprécier, du point de vue de
+###### Art. 10 Procédure au niveau des requêtes
 
-la Confédération en tant que mandante, si les objectifs ont été atteints et les missions
-accomplies, comment le programme a été coordonné avec d’éventuelles autres
-actions d’encouragement à orientation similaire et comment les résultats sont concrétisés pour répondre aux attentes de la société et des pouvoirs politiques.
-2 Le SEFRI décide au cas par cas des programmes à évaluer et des aspects à considé-
+<sup>1</sup> La participation au niveau de la requête présuppose la participation au niveau de l’esquisse.
 
-rer dans l’évaluation.
-3 Il peut confier des mandats d’évaluation au Conseil suisse de la science et de
+<sup>2</sup> Les requêtes sont présentées au FNS par les directeurs potentiels des PRN.
 
-l’innovation (CSSI).
+<sup>3</sup> Le FNS conduit l’évaluation scientifique et structurelle selon les critères définis à l’art. 8 et selon les procédures spécifiques à la mise au concours.
 
-Section 2
+<sup>4</sup> A la suite de l’examen scientifique et structurel, le FNS soumet une proposition motivée au SEFRI comprenant un choix de PRN dont il recommande la réalisation.
 
-Pôles de recherche nationaux
+<sup>5</sup> Le SEFRI soumet au DEFR une proposition motivée concernant les PRN à mettre en œuvre.
 
-Art. 7
+###### Art. 11 Evaluation
 
-Mise au concours
+<sup>1</sup> Si le FNS propose d’abandonner un PRN, le SEFRI peut mandater le CSS pour évaluer le PRN en question afin de guider la décision.
 
-1 Lors de la mise au concours de nouveaux pôles de recherche nationaux (PRN), le
+<sup>2</sup> L’évaluation de PRN arrivant à leur terme ou terminés est conduite dans l’optique du développement du site de recherche et d’enseignement supérieur suisse; elle doit notamment déterminer si le PRN a produit les effets structurants durables recherchés sur le plan national.
 
-FNS renseigne les milieux intéressés sur les points suivants:
+<sup>3</sup> Le SEFRI peut confier au CSS des mandats liés à cette évaluation.
 
-7
+# Chapitre 2 Contributions aux établissements de recherche d’importance nationale
 
-a.
+###### Art. 12 Evaluation des requêtes et décision
 
-les conditions générales et spécifiques fixées par la Confédération;
+<sup>1</sup> Les requêtes d’une contribution doivent être adressées au SEFRI pour le 30 juin de la troisième année d’une période FRI en vue d’un soutien alloué au cours de la période FRI suivante.
 
-b.
+<sup>2</sup> Le SEFRI consulte le CSS dans l’évaluation des requêtes. Celui-ci peut entrer directement en relation avec les requérants et effectuer des visites sur site avant de rendre ses recommandations au SEFRI.[^14]
 
-l’enveloppe financière globale, la durée et le nombre maximal de propositions qui pourront être retenues dans le cadre de la procédure de sélection
-considérée;
+<sup>3</sup> Le SEFRI fait une proposition au DEFR.[^15]
 
-c.
+<sup>4</sup> Il notifie les décisions du DEFR aux requérants.
 
-le déroulement, les échéances et l’attribution des compétences dans la procédure de sélection et de décision;
+###### Art. 13 Modalités du soutien
 
-Nouvelle teneur selon le ch. I de l’O du DEFR du 11 oct. 2016, en vigueur depuis le
-1er nov. 2016 (RO 2016 3567).
+<sup>1</sup> La contribution fédérale est allouée pour une durée maximale équivalant à la période de financement FRI.
 
-3
+<sup>2</sup> L’art. 12, al. 1, s’applique à la prolongation du soutien.
 
-420.111
+<sup>3</sup> Le SEFRI examine chaque année sur la base des rapports visés à l’art. 14 si les conditions d’octroi de la contribution fédérale sont remplies.[^16]
 
-Encouragement de la recherche et de l’innovation
+<sup>4</sup> Si le SEFRI constate pendant la dernière année de la période FRI que la contribution fédérale représente plus de 50 % des charges totales ou du financement de base de l’établissement, il réduit la contribution en conséquence. La réduction est opérée sur le versement de la dernière tranche.
 
-d.
+<sup>5</sup> Si des éléments importants justifiant l’octroi de la contribution deviennent caduques, le DEFR peut surseoir ou mettre fin au soutien sur proposition du SEFRI en cours de période FRI.
 
-les exigences de forme et de fond posées à la présentation des esquisses et
-des requêtes concernant des PRN, en particulier l’exigence d’une lettre de
-soutien officielle des institutions hôtes;
+###### Art. 14[^17] Rapports
 
-e.
+<sup>1</sup> Les établissements de recherche d’importance nationale rendent compte chaque année au SEFRI de leur activité, de leurs charges et de leur financement; les prestations en nature sont exprimées en valeur monétaire. En même temps que leur rapport, les établissements transmettent le rapport de leur organe de révision.
 
-les critères de sélection.
+<sup>2</sup> Le SEFRI vérifie sur la base des rapports d’activité annuels et des rapports annuels de l’organe de révision la participation financière de la Confédération aux charges totales ou au financement de base de l’établissement.
 
-2 Des mises au concours sont lancées périodiquement sur mandat du SEFRI.
+<sup>3</sup> Les centres de compétences technologiques qui fondent des start-up ou participent à la fondation de start-up dans le cadre de leur activité présentent avec leur rapport d’activité une liste de ces start-up et démontrent dans leur rapport que les conditions visées à l’art. 23 O-LERI sont remplies. Le rapport de l’organe de révision doit se prononcer sur le résultat de la vérification de ces indications.
 
-Art. 8
+# Chapitre 3 Coopération internationale
 
-Critères de sélection
+## Section 1 Compétence de conclure des traités et signer des déclarations d’intentions
 
-1 Pour l’examen scientifique et structurel des projets, le FNS applique principale-
+###### Art. 15
 
-ment les critères suivants:
-a.
+<sup>1</sup> Le SEFRI est autorisé à conclure des traités de portée mineure au sens de l’art. 7*a*, al. 2, de la loi sur 21 mars 1997 sur l’organisation du gouvernement et de l’administration[^18] relatifs à la coopération scientifique internationale dans le domaine de la recherche et de l’innovation. Les dispositions de lois spéciales sont réservées.
 
-la pertinence stratégique du thème de recherche pour le site de recherche
-suisse;
+<sup>2</sup> Dans l’exercice de la compétence qui lui est conférée à l’al. 1, le SEFRI est autorisé à signer des déclarations d’intention relatives à l’encouragement de la coopération internationale dans le domaine de la recherche et de l’innovation, notamment dans le cadre de la Coopération européenne en science et technologie (COST).
 
-b.
+## Section 2 Coopération scientifique bilatérale en dehors d’organisations ou de programmes internationaux
 
-la qualité scientifique de l’ensemble du programme de recherche et des projets particuliers, y compris leur capacité d’encourager l’interdisciplinarité, de
-nouvelles approches ou méthodes scientifiques à l’intérieur d’une discipline
-et la collaboration dans des champs scientifiques nouveaux;
+###### Art. 16 Procédure
 
-c.
+<sup>1</sup> Un comité de pilotage national peut être compétent pour plusieurs pays prioritaires ou régions du monde.
 
-la masse critique et la valeur ajoutée du PRN proposé par rapport à la
-somme des projets isolés;
+<sup>2</sup> Le SEFRI détermine la représentation dans les comités de pilotage. Le représentant du SEFRI préside le comité.
 
-d.
+<sup>3</sup> Les modalités de la présentation des requêtes pour des projets conjoints au sens de l’art. 52, al. 3, O‑LERI sont communiquées par le FNS au moment du lancement de l’appel à projets.
 
-la plausibilité des objectifs et des mesures envisagées en matière de transfert
-de savoir et de technologie, d’encouragement de la relève et de promotion
-des femmes;
+<sup>4</sup> Le FNS notifie aux responsables de projet l’acceptation ou le rejet de leur requête. La procédure est régie par les règlements du FNS.
 
-e.
+# Chapitre 4 Dispositions finales
 
-la qualification scientifique des principaux participants;
+###### Art. 17 Abrogation d’autres actes
 
-f.
+<sup>1</sup> L’ordonnance du 4 juillet 2001 régissant l’allocation de subsides à la coopération internationale en matière d’éducation et de science[^19] est abrogée.
 
-la qualité des structures de gestion du PRN proposé et la qualification du directeur du PRN;
+<sup>2</sup>
 
-g.
+Les directives suivantes du DEFR sont abrogées:
 
-l’adéquation de l’enveloppe financière sollicitée et de la dotation en fonds de
-tiers;
+- 1. directives du 28 juin 2000 régissant la procédure de sélection des programmes nationaux de recherche et des pôles de recherche nationaux conformément à l’art. 6, al. 2, de la loi sur la recherche (directives programmes nationaux de recherche et pôles de recherche nationaux);
+- 2. directives du 16 mars 1987 concernant les subventions selon 1’art. 16, al. 3, let. b et c, de la loi sur la recherche (directives art. 16).
 
-h.
+###### Art. 18 Entrée en vigueur
 
-l’adéquation de l’institution hôte.
+La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 2014.
 
-2 Pour l’examen des projets du point de vue de la politique de la recherche et de la
-
-politique des hautes écoles, notamment pour l’examen de la durabilité des structures
-à mettre en place, le SEFRI se fonde principalement sur les critères suivants:
-
-4
-
-a.
-
-l’insertion du centre de compétences dans les plans stratégiques de l’institution hôte;
-
-b.
-
-la répartition des tâches et la coordination dans le domaine des hautes
-écoles;
-
-c.
-
-l’insertion du PRN dans la répartition régionale et nationale des centres de
-compétence conformément aux objectifs du programme des pôles de recherche nationaux;
-
-d.
-
-la cohérence avec les objectifs de la politique de la Confédération en matière
-de recherche;
-
-O sur l’encouragement de la recherche et de l’innovation. O du DEFR
-
-e.
-
-420.111
-
-l’insertion dans les coopérations scientifiques internationales et dans les
-efforts de coopération internationale entrepris par la Suisse sur le plan institutionnel.
-
-Art. 9
-
-Procédure au niveau des esquisses
-
-1 Les esquisses des PRN doivent être présentées au FNS par les directeurs potentiels
-
-des PRN conformément aux conditions stipulées dans la mise au concours du programme.
-2 Le FNS informe le SEFRI sur les esquisses recueillies aux échéances fixées.
-3 Il conduit l’évaluation scientifique et structurelle selon les critères définis à l’art. 8
-
-et selon les procédures spécifiques à la mise au concours.
-4 Il organise une réunion entre le SEFRI, les FNS et l’institution hôte au sujet des
-
-aspects structurels.
-5 Il notifie les résultats de l’évaluation aux directeurs potentiels des pôles.
-
-Art. 10
-
-Procédure au niveau des requêtes
-
-1 La participation au niveau de la requête présuppose la participation au niveau de
-
-l’esquisse.
-2 Les requêtes sont présentées au FNS par les directeurs potentiels des PRN.
-3 Le FNS conduit l’évaluation scientifique et structurelle selon les critères définis à
-l’art. 8 et selon les procédures spécifiques à la mise au concours.
-4 A la suite de l’examen scientifique et structurel, le FNS soumet une proposition
-
-motivée au SEFRI comprenant un choix de PRN dont il recommande la réalisation.
-5 Le SEFRI soumet au DEFR une proposition motivée concernant les PRN à mettre
-
-en œuvre.
-Art. 11
-
-Evaluation
-
-1 Si le FNS propose d’abandonner un PRN, le SEFRI peut mandater le CSSI pour
-
-évaluer le PRN en question afin de guider la décision.
-2 L’évaluation de PRN arrivant à leur terme ou terminés est conduite dans l’optique
-
-du développement du site de recherche et d’enseignement supérieur suisse; elle doit
-notamment déterminer si le PRN a produit les effets structurants durables recherchés
-sur le plan national.
-3 Le SEFRI peut confier au CSSI des mandats liés à cette évaluation.
-
-5
-
-420.111
-
-Encouragement de la recherche et de l’innovation
-
-Chapitre 2
-Contributions aux établissements de recherche d’importance nationale
-Art. 12
-
-Evaluation des requêtes et décision
-
-1 Les requêtes d’une contribution doivent être adressées au SEFRI pour le 30 juin de
-
-la troisième année d’une période FRI en vue d’un soutien alloué au cours de la
-période FRI suivante.
-2 Le SEFRI consulte le CSSI dans l’évaluation des requêtes.
-3 Il fait une proposition au DEFR.
-4 Il notifie les décisions du DEFR aux requérants.
-
-Art. 13
-
-Modalités du soutien
-
-1 La contribution fédérale est allouée pour une durée maximale équivalant à la
-
-période de financement FRI.
-2 L’art. 12, al. 1, s’applique à la prolongation du soutien.
-3 Le SEFRI examine chaque année si les conditions d’octroi de la contribution
-
-fédérale sont remplies.
-4 Si le SEFRI constate pendant la dernière année de la période FRI que la contribu-
-
-tion fédérale représente plus de 50 % des charges totales ou du financement de base
-de l’établissement, il réduit la contribution en conséquence. La réduction est opérée
-sur le versement de la dernière tranche.
-5 Si des éléments importants justifiant l’octroi de la contribution deviennent ca-
-
-duques, le DEFR peut surseoir ou mettre fin au soutien sur proposition du SEFRI en
-cours de période FRI.
-Art. 14
-
-Rapports
-
-1 Le SEFRI surveille sur la base des rapports d’activité annuels et des rapports
-
-annuels de l’organe de révision la participation financière de la Confédération aux
-charges totales ou au financement de base de l’établissement. Les prestations en
-nature sont exprimées en valeur monétaire.
-2 Les centres de compétences technologiques présentent dans un rapport à rendre au
-
-SEFRI:
-
-6
-
-a.
-
-les start-up qu’ils ont fondées ou à la fondation desquelles ils ont participé;
-
-b.
-
-un exposé des motifs des opérations visées à la let. a;
-
-c.
-
-les éventuelles participations qu’ils ont dans les start-up visées à la let. a.
-
-O sur l’encouragement de la recherche et de l’innovation. O du DEFR
-
-420.111
-
-Chapitre 3 Coopération internationale
-Section 1
-Compétence de conclure des traités et signer des
-déclarations d’intentions
-Art. 15
-1 Le SEFRI est autorisé à conclure des traités de portée mineure au sens de l’art. 7a,
-
-al. 2, de la loi sur 21 mars 1997 sur l’organisation du gouvernement et de
-l’administration8 relatifs à la coopération scientifique internationale dans le domaine
-de la recherche et de l’innovation. Les dispositions de lois spéciales sont réservées.
-2 Dans l’exercice de la compétence qui lui est conférée à l’al. 1, le SEFRI est auto-
-
-risé à signer des déclarations d’intention relatives à l’encouragement de la coopération internationale dans le domaine de la recherche et de l’innovation, notamment
-dans le cadre de la Coopération européenne en science et technologie (COST).
-
-Section 2
-Coopération scientifique bilatérale en dehors d’organisations
-ou de programmes internationaux
-Art. 16
-
-Procédure
-
-1 Un comité de pilotage national peut être compétent pour plusieurs pays prioritaires
-
-ou régions du monde.
-2 Le SEFRI détermine la représentation dans les comités de pilotage. Le représentant
-
-du SEFRI préside le comité.
-3 Les modalités de la présentation des requêtes pour des projets conjoints au sens de
-
-l’art. 52, al. 3, O-LERI sont communiquées par le FNS au moment du lancement de
-l’appel à projets.
-4 Le FNS notifie aux responsables de projet l’acceptation ou le rejet de leur requête.
-
-La procédure est régie par les règlements du FNS.
-
-Chapitre 4
-
-Dispositions finales
-
-Art. 17
-
-Abrogation d’autres actes
-
-1 L’ordonnance du 4 juillet 2001 régissant l’allocation de subsides à la coopération
-
-internationale en matière d’éducation et de science9 est abrogée.
-2 Les directives suivantes du DEFR sont abrogées:
-
-8
-9
-
-RS 172.010
-[RO 2001 1818, 2004 4873]
-
-7
-
-420.111
-
-Encouragement de la recherche et de l’innovation
-
-1.
-
-directives du 28 juin 2000 régissant la procédure de sélection des programmes nationaux de recherche et des pôles de recherche nationaux conformément à l’art. 6, al. 2, de la loi sur la recherche (directives programmes
-nationaux de recherche et pôles de recherche nationaux);
-
-2.
-
-directives du 16 mars 1987 concernant les subventions selon 1’art. 16, al. 3,
-let. b et c, de la loi sur la recherche (directives art. 16).
-
-Art. 18
-
-Entrée en vigueur
-
-La présente ordonnance entre en vigueur le 1er janvier 2014.
-
-8
+[^1]: RS 420.11
+[^2]: RS 420.126
+[^3]: Nouvelle teneur selon le ch. I de l’O du DEFR du 19 juin 2018, en vigueur depuis le 1er août 2018 (RO 2018 2561).
+[^4]: www.sbfi.admin.ch
+[^5]: Nouvelle teneur selon le ch. I de l’O du DEFR du 19 juin 2018, en vigueur depuis le 1er août 2018 (RO 2018 2561).
+[^6]: Nouvelle teneur selon le ch. I de l’O du DEFR du 19 juin 2018, en vigueur depuis le 1er août 2018 (RO 2018 2561).
+[^7]: www.sefri.admin.ch
+[^8]: Nouvelle teneur selon le ch. I de l’O du DEFR du 11 oct. 2016, en vigueur depuis le 1er nov. 2016 (RO 2016 3567).
+[^9]: Abrogé par le ch. I de l’O du DEFR du 11 oct. 2016, avec effet au 1er nov. 2016 (RO 2016 3567).
+[^10]: Nouvelle teneur selon le ch. I de l’O du DEFR du 11 oct. 2016, en vigueur depuis le 1er nov. 2016 (RO 2016 3567).
+[^11]: Nouvelle teneur selon le ch. I de l’O du DEFR du 11 oct. 2016, en vigueur depuis le 1er nov. 2016 (RO 2016 3567).
+[^12]: La désignation du conseil a été adaptée au 1er janv. 2018 en application de l’art. 20, al. 2, de l’O du 7 oct. 2015 sur les publications officielles (RS 170.512.1). Il a été tenu compte de cette mod. dans tout le texte.
+[^13]: Abrogé par le ch. I de l’O du DEFR du 19 juin 2019, avec effet au 1er août 2018 (RO 2018 2561).
+[^14]: Nouvelle teneur selon le ch. I de l’O du DEFR du 19 juin 2018, en vigueur depuis le 1er août 2018 (RO 2018 2561).
+[^15]: Nouvelle teneur selon le ch. I de l’O du DEFR du 19 juin 2018, en vigueur depuis le 1er août 2018 (RO 2018 2561).
+[^16]: Nouvelle teneur selon le ch. I de l’O du DEFR du 19 juin 2018, en vigueur depuis le 1er août 2018 (RO 2018 2561).
+[^17]: Nouvelle teneur selon le ch. I de l’O du DEFR du 19 juin 2018, en vigueur depuis le 1er août 2018 (RO 2018 2561).
+[^18]: RS 172.010
+[^19]: [RO 2001 1818, 2004 4873]
