@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "531.200"
 title: "Gesetz über die Gewährleistung der öffentlichen Sicherheit"
 lang: "de"
-version: "2013-07-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/531.200/versions/1939/show_as_json"
+version: "2018-08-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/531.200/versions/2609/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1260"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Gewährleistung der öffentlichen Sicherheit
 
 (Polizeigesetz, PolG)
 
-Vom 06.12.2005 (Stand 01.07.2013)
+Vom 06.12.2005 (Stand 01.08.2018)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -476,7 +476,7 @@ beschliesst:
 
 ###### § 49 Grundsatz
 
-<sup>1</sup> Die Polizei kann zur Erfüllung ihrer Aufgaben Daten beschaffen und bearbeiten.
+<sup>1</sup> Die Polizei kann Personendaten bearbeiten sowie Profiling betreiben, soweit dies zur Erfüllung der gesetzlichen Aufgaben erforderlich ist. \*
 
 <sup>2</sup> Privaten, die polizeiliche Aufgaben wahrnehmen, darf der Zugriff auf besonders schützenswerte Personendaten nicht gewährt werden.
 
@@ -486,13 +486,21 @@ beschliesst:
 
 <sup>1</sup> Die Polizei kann zur Erfüllung ihrer Aufgaben Datenbearbeitungssysteme betreiben.
 
+<sup>1<sup>bis</sup></sup> Die Hauptverantwortung für Datenbearbeitungssysteme, die von der Kantonspolizei und den Polizeikräften der Gemeinden gemeinsam betrieben werden, liegt bei der Kantonspolizei. \*
+
 <sup>2</sup> Die Daten der Kriminalpolizei und des präventiven Staatsschutzes sind getrennt zu halten.
+
+<sup>3</sup> Der Regierungsrat regelt durch Verordnung die in den Datenbanksystemen zu bearbeitenden Datenkategorien und den Bearbeitungszweck. \*
+
+###### § 50a \* Register über Datenbearbeitungstätigkeiten
+
+<sup>1</sup> Die Polizei führt ein Register über ihre Datenbearbeitungstätigkeiten.
 
 ###### § 51 Bekanntgabe von Daten
 
 <sup>1</sup> Zwischen Polizei- und Verwaltungsstellen der Gemeinden, des Kantons, der Kantone und des Bundes können Daten ausgetauscht werden, soweit dies zur Erfüllung der Aufgaben erforderlich ist.
 
-<sup>2</sup> Der Zugriff auf polizeiliche Daten im Abrufverfahren ist der Kantonspolizei sowie den Polizeikräften der Gemeinden vorbehalten und nur zulässig, soweit dies zur Erfüllung der polizeilichen Aufgaben erforderlich ist.
+<sup>2</sup> Der Zugriff auf polizeiliche Daten ist der Kantonspolizei sowie den Polizeikräften der Gemeinden vorbehalten und nur zulässig, soweit dies zur Erfüllung der polizeilichen Aufgaben erforderlich ist. \*
 
 <sup>2<sup>bis</sup></sup> In Fällen häuslicher Gewalt informieren die Polizeistellen die zuständigen Fachstellen von Amtes wegen. \*
 
@@ -515,6 +523,18 @@ beschliesst:
 <sup>1</sup> Daten sind von Amtes wegen zu vernichten, wenn sie zur Erfüllung der gesetzlichen Aufgaben sowie zu Sicherungs- und Beweiszwecken nicht mehr benötigt werden.
 
 <sup>2</sup> Vorbehalten bleiben die Bestimmungen über die Archivierung von Daten.
+
+<sup>3</sup> Der Regierungsrat regelt durch Verordnung die Aufbewahrungsfristen der Daten. \*
+
+###### § 54a \* Datenschutzberatung
+
+<sup>1</sup> Die Polizeiorgane benennen innerhalb ihrer Organisationseinheit eine für den Datenschutz zuständige Person.
+
+<sup>2</sup> Die für den Datenschutz zuständige Person hat folgende Aufgaben:
+
+- a) sie berät und unterstützt die Mitarbeitenden der Organisationseinheit bei der Bearbeitung von Personendaten hinsichtlich der Einhaltung der Datenschutzvorschriften und der Datensicherheit,
+- b) sie nimmt Datenschutz-Folgenabschätzungen gemäss § 17a des Gesetzes über die Information der Öffentlichkeit, den Datenschutz und das Archivwesen (IDAG) vom 24. Oktober 2006[^6] vor,
+- c) sie ist Ansprechperson der beauftragten Person für Öffentlichkeit und Datenschutz.
 
 ## 2.4. Kostenersatz und Verantwortlichkeit
 
@@ -600,19 +620,19 @@ beschliesst:
 
 ###### § 63 Aufhebung bisherigen Rechts
 
-<sup>1</sup> Mit dem Inkrafttreten dieses Gesetzes wird das Gesetz über die Organisation der Kantonspolizei vom 8. März 1955[^6] aufgehoben.
+<sup>1</sup> Mit dem Inkrafttreten dieses Gesetzes wird das Gesetz über die Organisation der Kantonspolizei vom 8. März 1955[^7] aufgehoben.
 
 ###### § 64 Änderung bisherigen Rechts
 
-<sup>1</sup> Das Gesetz über die Einwohnergemeinden (Gemeindegesetz) vom 19. Dezember 1978[^7] wird wie folgt geändert:
+<sup>1</sup> Das Gesetz über die Einwohnergemeinden (Gemeindegesetz) vom 19. Dezember 1978[^8] wird wie folgt geändert:
 
 *Text im betreffenden Erlass eingefügt.*
 
-<sup>2</sup> Das Gesetz über die Strafrechtspflege (Strafprozessordnung, StPO) vom 11. November 1958[^8] wird wie folgt geändert:
+<sup>2</sup> Das Gesetz über die Strafrechtspflege (Strafprozessordnung, StPO) vom 11. November 1958[^9] wird wie folgt geändert:
 
 *Text im betreffenden Erlass eingefügt.*
 
-<sup>3</sup> Das Einführungsgesetz zum Ausländerrecht (EGAR) vom 14. Januar 1997[^9] wird wie folgt geändert:
+<sup>3</sup> Das Einführungsgesetz zum Ausländerrecht (EGAR) vom 14. Januar 1997[^10] wird wie folgt geändert:
 
 *Text im betreffenden Erlass eingefügt.*
 
@@ -638,7 +658,7 @@ Schmid
 
 *Angenommen in der Volksabstimmung vom 21. Mai 2006 zusammen mit der Volksinitiative «Mehr Sicherheit für alle!»*
 
-*Inkrafttreten: 1. Januar 2007*[^10]
+*Inkrafttreten: 1. Januar 2007*[^11]
 
 2006 S. 77
 
@@ -667,6 +687,13 @@ Schmid
 | 05.03.2013 | 01.07.2013 | § 3 Abs. 3 | eingefügt | 2013/3-04 |
 | 05.03.2013 | 01.07.2013 | § 48 Abs. 1<sup>bis</sup> | eingefügt | 2013/3-04 |
 | 05.03.2013 | 01.07.2013 | § 48<sup>bis</sup> Abs. 1 | geändert | 2013/3-04 |
+| 09.01.2018 | 01.08.2018 | § 49 Abs. 1 | geändert | 2018/4-10 |
+| 09.01.2018 | 01.08.2018 | § 50 Abs. 1<sup>bis</sup> | eingefügt | 2018/4-10 |
+| 09.01.2018 | 01.08.2018 | § 50 Abs. 3 | eingefügt | 2018/4-10 |
+| 09.01.2018 | 01.08.2018 | § 50a | eingefügt | 2018/4-10 |
+| 09.01.2018 | 01.08.2018 | § 51 Abs. 2 | geändert | 2018/4-10 |
+| 09.01.2018 | 01.08.2018 | § 54 Abs. 3 | eingefügt | 2018/4-10 |
+| 09.01.2018 | 01.08.2018 | § 54a | eingefügt | 2018/4-10 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -689,7 +716,14 @@ Schmid
 | § 48<sup>bis</sup> | 30.06.2009 | 01.01.2010 | eingefügt | 2009 S. 314 |
 | § 48<sup>bis</sup> Abs. 1 | 06.12.2011 | 01.01.2013 | geändert | 2012/5-02 |
 | § 48<sup>bis</sup> Abs. 1 | 05.03.2013 | 01.07.2013 | geändert | 2013/3-04 |
+| § 49 Abs. 1 | 09.01.2018 | 01.08.2018 | geändert | 2018/4-10 |
+| § 50 Abs. 1<sup>bis</sup> | 09.01.2018 | 01.08.2018 | eingefügt | 2018/4-10 |
+| § 50 Abs. 3 | 09.01.2018 | 01.08.2018 | eingefügt | 2018/4-10 |
+| § 50a | 09.01.2018 | 01.08.2018 | eingefügt | 2018/4-10 |
+| § 51 Abs. 2 | 09.01.2018 | 01.08.2018 | geändert | 2018/4-10 |
 | § 51 Abs. 2<sup>bis</sup> | 08.01.2008 | 01.07.2009 | eingefügt | 2009 S. 100 |
+| § 54 Abs. 3 | 09.01.2018 | 01.08.2018 | eingefügt | 2018/4-10 |
+| § 54a | 09.01.2018 | 01.08.2018 | eingefügt | 2018/4-10 |
 | § 56 Abs. 1 | 24.03.2009 | 01.03.2010 | aufgehoben | 2010 S. 18 |
 | § 56 Abs. 2 | 24.03.2009 | 01.03.2010 | geändert | 2010 S. 18 |
 | § 56 Abs. 3 | 24.03.2009 | 01.03.2010 | geändert | 2010 S. 18 |
@@ -699,8 +733,9 @@ Schmid
 [^3]: SAR 165.100
 [^4]: SAR 271.200
 [^5]: SR 312.0
-[^6]: AGS Bd. 4 S. 260; Bd. 8 S. 196; 2000 S. 242
-[^7]: AGS Bd. 10 S. 169, 214; Bd. 11 S. 216; Bd. 12 S. 685; Bd. 14 S. 189, 508; 1997 S. 349; 2000 S. 245; 2002 S. 344, 379, 384, 400; 2003 S. 300; 2004 S. 128; 2005 S. 690 (SAR 171.100)
-[^8]: AGS. Bd. 4 S. 642; Bd. 9 S. 489; Bd. 10 S. 722; Bd. 12 S. 290, 398; 1996 S. 98; 1997 S. 361; 2002 S. 355, 388; 2005 S. 174, 566 (SAR 251.100)
-[^9]: AGS 1997 S. 150; 2005 S. 175, 226; 2006 S. 19
-[^10]: RRB vom 3. Mai 2006
+[^6]: SAR 150.700
+[^7]: AGS Bd. 4 S. 260; Bd. 8 S. 196; 2000 S. 242
+[^8]: AGS Bd. 10 S. 169, 214; Bd. 11 S. 216; Bd. 12 S. 685; Bd. 14 S. 189, 508; 1997 S. 349; 2000 S. 245; 2002 S. 344, 379, 384, 400; 2003 S. 300; 2004 S. 128; 2005 S. 690 (SAR 171.100)
+[^9]: AGS. Bd. 4 S. 642; Bd. 9 S. 489; Bd. 10 S. 722; Bd. 12 S. 290, 398; 1996 S. 98; 1997 S. 361; 2002 S. 355, 388; 2005 S. 174, 566 (SAR 251.100)
+[^10]: AGS 1997 S. 150; 2005 S. 175, 226; 2006 S. 19
+[^11]: RRB vom 3. Mai 2006
