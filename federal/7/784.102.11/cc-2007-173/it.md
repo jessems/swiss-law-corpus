@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/173"
 title: "Ordinanza dell'UFCOM del 9 marzo 2007 sulla gestione delle frequenze e sulle concessioni di radiocomunicazione (OOGC)"
 short: "OOGC"
 lang: "it"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/173/20180101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-173-20180101-it-pdf-a.pdf"
+version: "2018-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/173/20180801/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-173-20180801-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza dell’UFCOM
 sulla gestione delle frequenze e sulle concessioni di
 radiocommunicazione
 (OOGC)1
-del 9 marzo 2007 (Stato 1° gennaio 2018)
+del 9 marzo 2007 (Stato 1° agosto 2018)
 
 L’Ufficio federale delle comunicazioni (UFCOM),
 visti gli articoli 8 capoverso 2, 10 capoverso 4, 12, 16 capoverso 1, 32 e
@@ -667,9 +667,9 @@ Ultra Wide Band
 
 Nuovo testo giusta il n. I dell’O dell’UFCOM dell’11 ago. 2015 (RU 2015 2775).
 Aggiornato dal n. I delle O dell’UFCOM del 23 nov. 2015 (RU 2015 4979), dai n. II delle
-O dell’UFCOM del 26 mag. 2016 (RU 2016 1685), del 15 mag. 2017 (RU 2017 3203) e
-dal n. I dell’O dell’UFCOM del 21 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017
-7145).
+O dell’UFCOM del 26 mag. 2016 (RU 2016 1685), del 15 mag. 2017 (RU 2017 3203),
+dal n. I dell’O dell’UFCOM del 21 nov. 2017 (RU 2017 7145) e del 3 lug. 2018, in vigore
+dal 1° ago. 2018 (RU 2018 2689).
 
 784.102.11
 
@@ -2715,7 +2715,7 @@ mW ERP
 
 Applicazioni non specifiche a corta portata
 
-1008-38
+1008-42
 
 870,000
 
