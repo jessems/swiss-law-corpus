@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "413.111"
 title: "Mittelschul- und Berufsschullehrerverordnung"
 lang: "de"
-version: "2018-01-01"
-source: "https://zh.odat.ch/cc/413.111-100.html"
+version: "2018-08-01"
+source: "https://zh.odat.ch/cc/413.111-101.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23159"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -182,7 +182,7 @@ Folgende Lohnklassen der Personalverordnung (PVO)[^4] ergeben die Basis für den
 |---|---|
 | Klasse 18 | Lehrpersonen mit Fachabschluss tieferer Stufe als Hochschulabschluss, ohne Lehrdiplom, mit angemessener pädagogischer Ausbildung.<sup>[^1]</sup> |
 | Klasse 19 | a. an Mittelschulen 1. mit Fachabschluss tieferer Stufe als Hochschulabschluss und Ausweis über Lehrbefähigung oder Eidgenössischem Turn- und Sportlehrerdiplom I, Schulmusik I und Zeichnen I 2. mit Lehrdiplom in einem Instrument oder in Sologesang 3.<sup>[^14]</sup> b. an Berufsschulen für Lehrpersonen mit höchstem Fachabschluss und angemessener pädagogischer Ausbildung 1. ohne Diplom des Schweizerischen Instituts für Berufspädagogik (SIBP) oder gleichwertiger Ausbildung 2. ohne Diplom der Universität Zürich für das höhere Lehramt im allgemein bildenden Unterricht der Berufsschulen 3. Fachlehrerdiplom der Universität Zürich |
-| Klasse 20 | a. an Mittelschulen 1. mit Hochschulabschluss ohne Diplom für das Höhere Lehramt (DHL) 2.<sup>[^15]</sup> an Hauswirtschaftskursen der kantonalen Mittelschulen mit Lehrerdiplom im zu unterrichtenden Fach oder mit Fachhochschulabschluss für die Oberstufe und Zusatzqualifikation für Sekundarstufe II oder mit gleichwertiger Ausbildung im zu unterrichtenden Fach |
+| Klasse 20 | a. an Mittelschulen 1. mit Hochschulabschluss ohne Diplom für das Höhere Lehramt (DHL) 2.<sup>[^15]</sup> an Hauswirtschaftskursen der kantonalen Mittelschulen mit Lehrerdiplom im zu unterrichtenden Fach oder mit Fachhochschulabschluss für die Oberstufe oder mit gleichwertiger Ausbildung im zu unterrichtenden Fach |
 
 - b. an Berufsschulen
   - 1. für berufskundlichen und allgemein bildenden Unterricht mit Diplom des Schweizerischen Instituts für Berufspädagogik (SIBP), Hochschulabschluss oder gleichwertiger Ausbildung
@@ -268,7 +268,8 @@ Folgende Lohnklassen der Personalverordnung (PVO)[^4] ergeben die Basis für den
 [^12]: 30. September 2002 (OS 57, 237).
 [^13]: 16. August 2009 (OS 64, 406).
 [^14]: Aufgehoben durch RRB vom 7. Dezember 2010 (OS 66, 268; ABl 2010, 2975). In Kraft seit 1. März 2011.
-[^15]: Eingefügt durch RRB vom 7. Dezember 2010 (OS 66, 268; ABl 2010, 2975). In Kraft seit 1. März 2011.
+[^15]: Fassung gemäss RRB vom 17. Februar 2016 (OS 71, 371; ABl 2016-02-26). In Kraft seit 1. August 2018.
 [^16]: Fassung gemäss RRB vom 1. November 2017 (OS 73, 24; ABl 2017-11-10). In Kraft seit 1. Januar 2018.
 [^17]: Fassung gemäss RRB vom 17. November 2010 (OS 65, 1006; ABl 2010, 2610). In Kraft seit 1. Januar 2011.
-[^18]: Fassung gemäss RRB vom 2. November 2011 (OS 67, 15; ABl 2011, 3236). In Kraft seit 1. Januar 2012.
+[^18]: Eingefügt durch RRB vom 7. Dezember 2010 (OS 66, 268; ABl 2010, 2975). In Kraft seit 1. März 2011.
+[^19]: Fassung gemäss RRB vom 2. November 2011 (OS 67, 15; ABl 2011, 3236). In Kraft seit 1. Januar 2012.
