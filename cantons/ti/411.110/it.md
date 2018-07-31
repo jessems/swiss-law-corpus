@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "411.110"
 title: "Regolamento delle scuole comunali"
 lang: "it"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/113522/it"
+version: "2018-08-01"
+source: "https://www.lexfind.ch/tolv/113523/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20956"
 format: "pdf"
 ---
@@ -269,61 +269,67 @@ Art. 24a
 Capitolo III
 Disposizioni varie
 
+Accoglienza
+Art. 24b35 1I docenti titolari della scuola dell’infanzia e quelli della prima classe di scuola
+elementare organizzano un incontro con i nuovi allievi della sezione loro affidata e i loro genitori
+prima dell’inizio dell’anno scolastico.
+2Tutti i docenti titolari organizzano entro la fine di ottobre un incontro con i genitori degli allievi
+della loro classe, in forma plenaria o per gruppi.
 Escursioni e uscite didattiche
 1Il collegio degli ispettori ha la facoltà di elaborare disposizioni concernenti le escursioni
 Art. 25
-e le uscite didattiche da sottoporre al Dipartimento per l’emanazione.35
+e le uscite didattiche da sottoporre al Dipartimento per l’emanazione.36
 2Le escursioni e le uscite didattiche sono finanziate dai comuni.
 Art. 26
 
-...36
+...37
 
 Sottoscrizioni, vendite, collette
-Art. 2737 È vietato ricorrere agli allievi per sottoscrizioni, vendite e collette, se non nei casi
+Art. 2738 È vietato ricorrere agli allievi per sottoscrizioni, vendite e collette, se non nei casi
 autorizzati dalla direzione di istituto o, in situazioni particolari, dal Dipartimento.
 TITOLO V
 Docenti
 Capitolo I
 Assunzione dei docenti
 Procedura di concorso
-Art. 2838 1La pubblicazione dei concorsi per l’assunzione dei docenti comunali è coordinata dalla
+Art. 2839 1La pubblicazione dei concorsi per l’assunzione dei docenti comunali è coordinata dalla
 Sezione delle scuole comunali.
 2La procedura e i tempi per la trasmissione degli atti di concorso sono stabiliti dalla Sezione delle
 scuole comunali.
 Atto di nomina o di incarico
 1L’atto di nomina o di incarico è trasmesso entro 10 giorni dalla decisione
 Art. 29
-all’interessato con copia all’ispettorato.39
-2Eventuali compiti particolari devono figurare nel corrispondente bando di concorso e riferirsi al
-campo delle attività scolastiche.
-Capitolo II
-Docente di appoggio40
-
+all’interessato con copia all’ispettorato.40
 Art. modificato dal R 3.6.2015; in vigore dal 1.8.2015 - BU 2015, 279.
 Nota marginale modificata dal R 3.6.2015; in vigore dal 1.8.2015 - BU 2015, 279.
 33 Art. modificato dal R 3.6.2015; in vigore dal 1.8.2015 - BU 2015, 279.
 34 Art. abrogato dal R 3.6.2015; in vigore dal 1.8.2015 - BU 2015, 279; precedente modifica: BU 2012,
 277.
-35 Cpv. modificato dal R 3.6.2015; in vigore dal 1.8.2015 - BU 2015, 279.
-36 Art. abrogato dal R 6.11.2001; in vigore dal 1.7.2002 - BU 2001, 367.
-37 Art. modificato dal R 3.6.2015; in vigore dal 1.8.2015 - BU 2015, 279.
-38 Art. modificato dal R 13.12.2017; in vigore dal 1.1.2018 - BU 2017, 463; precedenti modifiche: BU
+35 Art. introdotto dal R 23.5.2018; in vigore dal 1.8.2018 - BU 2018, 189.
+36 Cpv. modificato dal R 3.6.2015; in vigore dal 1.8.2015 - BU 2015, 279.
+37 Art. abrogato dal R 6.11.2001; in vigore dal 1.7.2002 - BU 2001, 367.
+38 Art. modificato dal R 3.6.2015; in vigore dal 1.8.2015 - BU 2015, 279.
+39 Art. modificato dal R 13.12.2017; in vigore dal 1.1.2018 - BU 2017, 463; precedenti modifiche: BU
 2001, 367; BU 2003, 372; BU 2015, 279.
-39 Cpv. modificato dal R 3.6.2015; in vigore dal 1.8.2015 - BU 2015, 279; precedente modifica: BU 2012,
+40 Cpv. modificato dal R 3.6.2015; in vigore dal 1.8.2015 - BU 2015, 279; precedente modifica: BU 2012,
 277.
-40 Titolo modificato dal R 3.6.2015; in vigore dal 1.8.2015 - BU 2015, 279.
 31
 32
 
 5
 
 411.110
+2Eventuali compiti particolari devono figurare nel corrispondente bando di concorso e riferirsi al
+campo delle attività scolastiche.
+
+Capitolo II
 Docente di appoggio41
-Art. 3042 1Il Municipio può assumere un docente di appoggio affinché coadiuvi il docente titolare
+Docente di appoggio42
+Art. 3043 1Il Municipio può assumere un docente di appoggio affinché coadiuvi il docente titolare
 per ogni sezione di scuola dell’infanzia con più di 22 allievi.
 2Il Municipio di regola assume un docente di appoggio affinché coadiuvi il docente titolare per ogni
 sezione di scuola elementare con tre o più classi e ha la facoltà di farlo negli altri casi quando la
-sezione conta più di 22 allievi.43
+sezione conta più di 22 allievi.44
 3In altri casi particolari, il Dipartimento può autorizzare l’assunzione di un docente di appoggio al di
 fuori dei parametri di cui ai cpv. 1 e 2.
 4L’onere del docente di appoggio è compreso tra 10 e 16/32 dell’orario settimanale
@@ -333,7 +339,7 @@ cumulo di altri incarichi d’insegnamento ad eccezione di compiti previsti per 
 di integrazione scolastica.
 6Con l’accordo della Sezione delle scuole comunali, il Municipio può convertire l’assunzione di due
 docenti d’appoggio con un onere di 16/32 dell’orario settimanale d’insegnamento in due classi
-parallele di uno stesso istituto nell’istituzione di una sezione supplementare.44
+parallele di uno stesso istituto nell’istituzione di una sezione supplementare.45
 Requisiti
 Art. 31
 titolare.
@@ -341,7 +347,7 @@ titolare.
 I requisiti per l’assunzione del docente di appoggio sono quelli richiesti al docente
 
 Orario e compiti
-Art. 3245 L’orario e i compiti del docente di appoggio sono comunicati all’ispettorato.
+Art. 3246 L’orario e i compiti del docente di appoggio sono comunicati all’ispettorato.
 Responsabilità
 Art. 33
 I compiti e la distribuzione delle lezioni sono concordati con il docente titolare, cui
@@ -352,123 +358,118 @@ In caso di assenza del titolare, il docente di appoggio assume, se possibile, la
 conduzione della classe quale supplente, riservato quanto stabilito dall’art. 13 della legge.
 TITOLO VI
 Orari scolastici
-Frequenza46
-Art. 3547 Il collegio degli ispettori elabora disposizioni concernenti la frequenza da sottoporre al
+Frequenza47
+Art. 3548 Il collegio degli ispettori elabora disposizioni concernenti la frequenza da sottoporre al
 Dipartimento per l’emanazione.
 Orario del mercoledì nelle scuole dell’infanzia
 Art. 36
 Nelle scuole dell’infanzia l’attività del mercoledì mattina termina, a giudizio dell’autorità
 di nomina, tra le 11.30 e le 12.00.
-Art. 37
-
-…48
-
-Sorveglianza prima e dopo le lezioni
-1L’istituto organizza la sorveglianza degli allievi che, per motivi di forza maggiore,
-Art. 38
-giungono a scuola prima dell’orario d’ingresso o non possono rientrare a domicilio subito dopo la
-fine dell’attività scolastica.
+Titolo modificato dal R 3.6.2015; in vigore dal 1.8.2015 - BU 2015, 279.
 Nota marginale modificata dal R 3.6.2015; in vigore dal 1.8.2015 - BU 2015, 279.
-Art. modificato dal R 3.6.2015; in vigore dal 1.8.2015 - BU 2015, 279.
-43 Cpv. modificato dal R 2.9.2015; in vigore dal 4.9.2015 - BU 2015, 453.
-44 Cpv. modificato dal R 13.12.2017; in vigore dal 1.1.2018 - BU 2017, 463; precedente modifica: BU
+43 Art. modificato dal R 3.6.2015; in vigore dal 1.8.2015 - BU 2015, 279.
+44 Cpv. modificato dal R 2.9.2015; in vigore dal 4.9.2015 - BU 2015, 453.
+45 Cpv. modificato dal R 13.12.2017; in vigore dal 1.1.2018 - BU 2017, 463; precedente modifica: BU
 2015, 355.
-45 Art. modificato dal R 3.6.2015; in vigore dal 1.8.2015 - BU 2015, 279; precedente modifica: BU 2001,
+46 Art. modificato dal R 3.6.2015; in vigore dal 1.8.2015 - BU 2015, 279; precedente modifica: BU 2001,
 367.
-46 Nota marginale modificata dal R 3.6.2015; in vigore dal 1.8.2015 - BU 2015, 279.
-47 Art. modificato dal R 3.6.2015; in vigore dal 1.8.2015 - BU 2015, 279; precedente modifica: BU 2012,
+47 Nota marginale modificata dal R 3.6.2015; in vigore dal 1.8.2015 - BU 2015, 279.
+48 Art. modificato dal R 3.6.2015; in vigore dal 1.8.2015 - BU 2015, 279; precedente modifica: BU 2012,
 277.
-48 Art. abrogato dal R 26.6.2012; in vigore dal 1.8.2012 - BU 2012, 277.
 41
 42
 
 6
 
 411.110
-2Tale compito è assegnato ai docenti e non deve superare, di regola, la mezz’ora al giorno.
 
+Art. 37
+
+…49
+
+Sorveglianza prima e dopo le lezioni
+Art. 3850 La direzione di istituto organizza la sorveglianza degli allievi che, per motivi di forza
+maggiore, giungono a scuola prima dell’orario d’ingresso o non possono rientrare a domicilio
+subito dopo la fine dell’attività scolastica.
 Compiti di sorveglianza
-1Tutti i docenti devono essere presenti nella sede almeno un quarto d’ora prima
+1…51
 Art. 39
-dell’inizio dell’attività scolastica o dell’ingresso per la scuola dell’infanzia; questo tempo non è
-computato nell’onere settimanale d’insegnamento.
-2Oltre a ciò, la direzione di istituto organizza la sorveglianza delle ricreazioni.49
+2La direzione di istituto ha la facoltà di elaborare un piano di sorveglianza delle ricreazioni che
+dovrà permettere la vigilanza su tutto il sedime adibito alla ricreazione per garantire la necessaria
+sicurezza di tutti gli allievi. In assenza di un piano di sorveglianza ogni docente è responsabile
+della sorveglianza della propria sezione durante la ricreazione.52
 3Durante l’orario scolastico il docente non è autorizzato ad affidare la sorveglianza degli allievi ad
 altre persone, se non in casi di urgenza.
 TITOLO VII
 Doppio docente
 Istituzione di sezioni affidate al doppio docente
-Art. 4050 1Il Municipio, sentito il direttore, ha la facoltà di affidare la conduzione di una sezione di
+Art. 4053 1Il Municipio, sentito il direttore, ha la facoltà di affidare la conduzione di una sezione di
 scuola dell’infanzia o di scuola elementare a due docenti contitolari assunti a metà tempo.
 2La decisione avviene, di regola, entro il 15 maggio ed è comunicata all’ispettorato.
 Domanda di passare a un insegnamento
 a metà tempo
 1I docenti già nominati a tempo pieno che intendono passare a un insegnamento a
 Art. 41
-metà tempo inoltrano la domanda al Municipio entro il 15 marzo.51
+metà tempo inoltrano la domanda al Municipio entro il 15 marzo.54
 2Qualora particolari situazioni occupazionali lo giustifichino, il Municipio può concedere una
 deroga al termine sopra indicato.
-3Prima di prendere una decisione, il Municipio consulta l’ispettorato.52
+3Prima di prendere una decisione, il Municipio consulta l’ispettorato.55
 Mantenimento della nomina a tempo pieno
 1L’autorità di nomina può concedere al docente già nominato a tempo pieno un
 Art. 42
 congedo a metà tempo per un periodo massimo di 3 anni, conservando immutato il rapporto
 d’impiego.
 2Entro tale periodo, al termine di ogni anno, è possibile il ritorno all’onere di lavoro a tempo pieno
-sia per decisione del Municipio sia per decisione del docente.53
+sia per decisione del Municipio sia per decisione del docente.56
 3La direzione di istituto ha facoltà di proporre al Municipio l’interruzione del congedo a metà tempo
-qualora la soluzione del doppio docente risulti negativa.54
+qualora la soluzione del doppio docente risulti negativa.57
 Atto di nomina
 Art. 43
 La modifica della nomina da tempo pieno a metà tempo e viceversa è stabilita
 mediante un nuovo atto di nomina.
 Abbinamenti
-Art. 4455 Gli abbinamenti di docenti a metà tempo sono di competenza della direzione di istituto;
+
+Art. abrogato dal R 26.6.2012; in vigore dal 1.8.2012 - BU 2012, 277.
+Art. modificato dal R 23.5.2018; in vigore dal 1.8.2018 - BU 2018, 189.
+51 Cpv. abrogato dal R 23.5.2018; in vigore dal 1.8.2018 - BU 2018, 189.
+52 Cpv. modificato dal R 23.5.2018; in vigore dal 1.8.2018 - BU 2018, 189; precedenti modifiche: BU
+2012, 277; BU 2015, 279.
+53 Art. modificato dal R 7.5.2013; in vigore dal 1.6.2013 - BU 2013, 223; precedente modifica: BU 2001,
+367.
+54 Cpv. modificato dal R 26.6.2012; in vigore dal 1.8.2012 - BU 2012, 277.
+55 Cpv. modificato dal R 3.6.2015; in vigore dal 1.8.2015 - BU 2015, 279.
+56 Cpv. modificato dal R 26.6.2012; in vigore dal 1.8.2012 - BU 2012, 277.
+57 Cpv. modificato dal R 3.6.2015; in vigore dal 1.8.2015 - BU 2015, 279.
+49
+50
+
+7
+
+411.110
+Art. 4458 Gli abbinamenti di docenti a metà tempo sono di competenza della direzione di istituto;
 essi possono essere modificati di anno in anno a seconda degli interessi della scuola.
 Programmazione dell’attività scolastica
 1I due docenti contitolari di una sezione sono tenuti a programmare e a svolgere la loro
 Art. 45
 attività secondo intendimenti pedagogici e metodologici affini.
-2…56
-
-Cpv. modificato dal R 3.6.2015; in vigore dal 1.8.2015 - BU 2015, 279; precedente modifica: BU 2012,
-277.
-50 Art. modificato dal R 7.5.2013; in vigore dal 1.6.2013 - BU 2013, 223; precedente modifica: BU 2001,
-367.
-51 Cpv. modificato dal R 26.6.2012; in vigore dal 1.8.2012 - BU 2012, 277.
-52 Cpv. modificato dal R 3.6.2015; in vigore dal 1.8.2015 - BU 2015, 279.
-53 Cpv. modificato dal R 26.6.2012; in vigore dal 1.8.2012 - BU 2012, 277.
-54 Cpv. modificato dal R 3.6.2015; in vigore dal 1.8.2015 - BU 2015, 279.
-55 Art. modificato dal R 3.6.2015; in vigore dal 1.8.2015 - BU 2015, 279; precedente modifica: BU 2001,
-367.
-56 Cpv. abrogato dal R 26.6.2012; in vigore dal 1.8.2012 - BU 2012, 277.
-49
-
-7
-
-411.110
+2…59
 3Il piano di lavoro annuale, allestito e sottoscritto da entrambi i docenti contitolari, è consegnato
-
-alla direzione di istituto.57
+alla direzione di istituto.60
 Orario settimanale d’insegnamento
 1Le disposizioni sulla ripartizione delle presenze e dell’orario settimanale
 Art. 46
 d’insegnamento nelle sezioni affidate al doppio docente sono emanate dal collegio degli ispettori;
-esse devono garantire un’equa distribuzione degli oneri d’insegnamento.58
-2In casi particolari e motivati l’ispettorato può autorizzare modalità diverse.59
+esse devono garantire un’equa distribuzione degli oneri d’insegnamento.61
+2In casi particolari e motivati l’ispettorato può autorizzare modalità diverse.62
 3L’orario settimanale d’insegnamento è inviato all’ispettorato prima dell’inizio dell’anno e dopo ogni
-eventuale modifica.60
-Coordinamento dell’attività educativa
-1Allo scopo di coordinare l’attività educativa, i docenti contitolari di una sezione sono
+eventuale modifica.63
 Art. 47
-tenuti a 2 ore di compresenza in sede, indicate nell’orario settimanale.61
-2La prima settimana di scuola dell’anno scolastico è svolta di regola interamente in
-compresenza.62
-3…63
-4La compresenza è compresa nella retribuzione per il metà tempo.
-Art. 48
 
 …64
+
+Art. 48
+
+…65
 
 Attività accessorie
 Art. 49
@@ -481,44 +482,45 @@ Le norme sul doppio docente sono applicate anche nei casi di supplenze a metà
 tempo.
 TITOLO VIII
 Promovimento, coordinamento, vigilanza
-Ispettorati65
-Art. 5166 Il Dipartimento stabilisce i circondari degli ispettorati, che sottostanno alla Sezione delle
+Ispettorati66
+Art. 5167 Il Dipartimento stabilisce i circondari degli ispettorati, che sottostanno alla Sezione delle
 scuole comunali.
 Organizzazione degli ispettorati
-Art. 51a67 1Ogni ispettorato, oltre al personale amministrativo, comprende un ispettore, almeno un
+Art. 51a68 1Ogni ispettorato, oltre al personale amministrativo, comprende un ispettore, almeno un
 capogruppo e può far capo a ispettori aggiunti.
-2L’ispettore esercita la direzione pedagogica e organizzativa dell’ispettorato, garantendone il
-coordinamento e assicurando le relazioni con la Sezione delle scuole comunali, gli altri ispettorati,
-altri operatori scolastici, i servizi specialistici e gli organi esterni.
-Cpv. modificato dal R 3.6.2015; in vigore dal 1.8.2015 - BU 2015, 279; precedente modifica: BU 2001,
+Art. modificato dal R 3.6.2015; in vigore dal 1.8.2015 - BU 2015, 279; precedente modifica: BU 2001,
 367.
-58 Cpv. modificato dal R 26.6.2012; in vigore dal 1.8.2012 - BU 2012, 277; precedente modifica: BU
-2003, 372.
-59 Cpv. modificato dal R 3.6.2015; in vigore dal 1.8.2015 - BU 2015, 279.
+59 Cpv. abrogato dal R 26.6.2012; in vigore dal 1.8.2012 - BU 2012, 277.
 60 Cpv. modificato dal R 3.6.2015; in vigore dal 1.8.2015 - BU 2015, 279; precedente modifica: BU 2001,
 367.
-61 Cpv. modificato dal R 26.6.2012; in vigore dal 1.8.2012 - BU 2012, 277.
-62 Cpv. modificato dal R 26.6.2012; in vigore dal 1.8.2012 - BU 2012, 277.
-63 Cpv. abrogato dal R 11.11.2003; in vigore dal 25.11.2003 - BU 2003, 372.
-64 Art. abrogato dal R 26.6.2012; in vigore dal 1.8.2012 - BU 2012, 277.
-65 Nota marginale modificata dal R 3.6.2015; in vigore dal 1.8.2015 - BU 2015, 279.
-66 Art. modificato dal R 13.12.2017; in vigore dal 1.1.2018 - BU 2017, 463; precedente modifica: BU
-2015, 279.
+61 Cpv. modificato dal R 26.6.2012; in vigore dal 1.8.2012 - BU 2012, 277; precedente modifica: BU
+2003, 372.
+62 Cpv. modificato dal R 3.6.2015; in vigore dal 1.8.2015 - BU 2015, 279.
+63 Cpv. modificato dal R 3.6.2015; in vigore dal 1.8.2015 - BU 2015, 279; precedente modifica: BU 2001,
+367.
+64 Art. abrogato dal R 23.5.2018; in vigore dal 1.8.2018 - BU 2018, 189; precedenti modifiche: BU 2003,
+372; BU 2012, 277.
+65 Art. abrogato dal R 26.6.2012; in vigore dal 1.8.2012 - BU 2012, 277.
+66 Nota marginale modificata dal R 3.6.2015; in vigore dal 1.8.2015 - BU 2015, 279.
 67 Art. modificato dal R 13.12.2017; in vigore dal 1.1.2018 - BU 2017, 463; precedente modifica: BU
 2015, 279.
-57
+68 Art. modificato dal R 13.12.2017; in vigore dal 1.1.2018 - BU 2017, 463; precedente modifica: BU
+2015, 279.
+58
 
 8
 
 411.110
-3Gli
-
-ispettorati possono avvalersi della collaborazione di assistenti sul piano disciplinare,
+2L’ispettore esercita la direzione pedagogica e organizzativa dell’ispettorato, garantendone il
+coordinamento e assicurando le relazioni con la Sezione delle scuole comunali, gli altri ispettorati,
+altri operatori scolastici, i servizi specialistici e gli organi esterni.
+3Gli ispettorati possono avvalersi della collaborazione di assistenti sul piano disciplinare,
 collaboratori o consulenti.
+
 Onere di lavoro
-Art. 51b68 Al personale degli ispettorati si applica lo statuto lavorativo degli impiegati dello Stato.
-Compiti degli ispettorati69
-Art. 5270 1Gli ispettorati:
+Art. 51b69 Al personale degli ispettorati si applica lo statuto lavorativo degli impiegati dello Stato.
+Compiti degli ispettorati70
+Art. 5271 1Gli ispettorati:
 a) vigilano a una corretta applicazione delle leggi e delle altre disposizioni cantonali;
 b) accompagnano gli istituti nel processo di professionalizzazione;
 c) assistono le direzioni di istituto nella gestione di situazioni critiche;
@@ -539,7 +541,7 @@ gli ispettorati sentono le parti interessate, impartiscono le necessarie disposi
 informano il Dipartimento e il Municipio.
 3Gli ispettorati hanno la facoltà di riunire i docenti secondo necessità.
 Collegio degli ispettori
-Art. 5371 1Gli ispettori si riuniscono regolarmente in collegio sotto la presidenza del capoufficio
+Art. 5372 1Gli ispettori si riuniscono regolarmente in collegio sotto la presidenza del capoufficio
 della Sezione delle scuole comunali.
 2Nel rispetto delle leggi, dei regolamenti e delle disposizioni dipartimentali, il collegio degli
 ispettori:
@@ -554,35 +556,32 @@ e) mantiene contatti con l’istituto preposto alla formazione dei docenti e ass
 partecipazione di suoi rappresentanti a gruppi di studio o commissioni;
 f) elabora le disposizioni concernenti la valutazione degli allievi e le comunicazioni ai genitori da
 sottoporre al Dipartimento per l’emanazione.
-Conferenza cantonale dei direttori72
-Art. 5473 1I municipi sono tenuti ad accordare ai direttori l’autorizzazione a partecipare alle
+Conferenza cantonale dei direttori73
+Art. 5474 1I municipi sono tenuti ad accordare ai direttori l’autorizzazione a partecipare alle
 sedute della conferenza cantonale dei direttori, alle commissioni e ai gruppi di studio istituiti
 cantonalmente.
 2La conferenza cantonale dei direttori collabora con il collegio degli ispettori nell’attuazione di
 iniziative pedagogiche.
-Art. 55
-
-…74
-
 Art. introdotto dal R 3.6.2015; in vigore dal 1.8.2015 - BU 2015, 279.
 Nota marginale modificata dal R 3.6.2015; in vigore dal 1.8.2015 - BU 2015, 279.
-70 Art. modificato dal R 3.6.2015; in vigore dal 1.8.2015 - BU 2015, 279.
-71 Art. modificato dal R 13.12.2017; in vigore dal 1.1.2018 - BU 2017, 463; precedente modifica: BU
+71 Art. modificato dal R 3.6.2015; in vigore dal 1.8.2015 - BU 2015, 279.
+72 Art. modificato dal R 13.12.2017; in vigore dal 1.1.2018 - BU 2017, 463; precedente modifica: BU
 2015, 279.
-72 Nota marginale modificata dal R 3.6.2015; in vigore dal 1.8.2015 - BU 2015, 279.
-73 Art. modificato dal R 3.6.2015; in vigore dal 1.8.2015 - BU 2015, 279.
-74 Art. abrogato dal R 3.6.2015; in vigore dal 1.8.2015 - BU 2015, 279; precedente modifica: BU 2001,
-367.
-68
+73 Nota marginale modificata dal R 3.6.2015; in vigore dal 1.8.2015 - BU 2015, 279.
+74 Art. modificato dal R 3.6.2015; in vigore dal 1.8.2015 - BU 2015, 279.
 69
+70
 
 9
 
 411.110
+Art. 55
+
+…75
 
 Commissione di circondario
 a) composizione
-Art. 55a75 1È istituita la commissione di circondario. Essa comprende ispettori, capigruppo e
+Art. 55a76 1È istituita la commissione di circondario. Essa comprende ispettori, capigruppo e
 direttori degli istituti comunali.
 b) compiti
 2I compiti della commissione sono in particolare i seguenti:
@@ -593,30 +592,29 @@ ad altre istanze;
 c) definire le modalità di collaborazione per migliorare l’assistenza dei docenti e degli operatori
 del Servizio di sostegno;
 d) proporre, preavvisare all’intenzione della Sezione delle scuole comunali o programmare
-attività specifiche di formazione e di aggiornamento.76
+attività specifiche di formazione e di aggiornamento.77
 c) presidenza e frequenza delle riunioni
 3La commissione, presieduta dall’ispettore, si riunisce di regola una volta ogni due mesi.
 Vigilanza durante le lezioni impartite
 da docenti di materie speciali
 1Il docente titolare è responsabile del buon andamento delle lezioni impartite dai
 Art. 56
-docenti di materie speciali; a tale scopo egli valuta la necessità di assistere o di partecipare
-attivamente a tali lezioni.
+docenti di materie speciali (gestione della classe); a tale scopo egli valuta la necessità di assistere
+o di partecipare attivamente a tali lezioni.78
 2L’assistenza e/o la partecipazione attiva del titolare alle lezioni impartite dai docenti di materie
 speciali può essere richiesta dall’ispettorato, dalla direzione di istituto o dal docente di materie
-speciali interessato; in tal caso il titolare è tenuto a darvi seguito.77
+speciali interessato; in tal caso il titolare è tenuto a darvi seguito.79
 3Il docente titolare che non assiste alle lezioni dei docenti di materie speciali rimane nell’istituto a
 disposizione della direzione, prioritariamente per compiti collegiali, subordinatamente per attività
 inerenti alla conduzione della propria sezione; egli deve essere reperibile dal docente al quale
 sono temporaneamente affidati gli allievi.
-4Le disposizioni di cui ai precedenti capoversi non si applicano alle lezioni di nuoto e di attività
-creative.
+4Le disposizioni di cui ai precedenti capoversi non si applicano alle lezioni di nuoto.80
 TITOLO IX
 Servizi scolastici
 Capitolo I
 Doposcuola e scuola dell’infanzia a orario prolungato
-Piano dei servizi78
-Art. 5779 Il piano dei servizi offerti è inviato annualmente all’ispettorato.
+Piano dei servizi81
+Art. 5782 Il piano dei servizi offerti è inviato annualmente all’ispettorato.
 Assunzione e retribuzione degli animatori
 1Le modalità di assunzione e di retribuzione degli animatori competono al Municipio; è
 Art. 58
@@ -626,25 +624,27 @@ docenti di scuola dell’infanzia, di scuola elementare e gli educatori della pr
 3Nelle scuole elementari, gli animatori del doposcuola devono essere persone idonee a
 intrattenere rapporti educativi con gli allievi e competenti nei campi di attività loro attribuiti.
 Vigilanza
-Art. 5980 La vigilanza sul doposcuola e sulle sezioni di scuola dell’infanzia a orario prolungato
-compete alla direzione di istituto.
-Art. modificato dal R 3.6.2015; in vigore dal 1.8.2015 - BU 2015, 279; precendenti modifiche: BU
+Art. abrogato dal R 3.6.2015; in vigore dal 1.8.2015 - BU 2015, 279; precedente modifica: BU 2001,
+367.
+76 Art. modificato dal R 3.6.2015; in vigore dal 1.8.2015 - BU 2015, 279; precendenti modifiche: BU
 2001, 367; BU 2012, 277.
-76 Lett. modificata dal R 13.12.2017; in vigore dal 1.1.2018 - BU 2017, 463.
-77 Cpv. modificato dal R 3.6.2015; in vigore dal 1.8.2015 - BU 2015, 279.
-78 Nota marginale modificata dal R 26.6.2012; in vigore dal 1.8.2012 - BU 2012, 277.
-79 Art. modificato dal R 3.6.2015; in vigore dal 1.8.2015 - BU 2015, 279.
-80 Art. modificato dal R 3.6.2015; in vigore dal 1.8.2015 - BU 2015, 279.
+77 Lett. modificata dal R 13.12.2017; in vigore dal 1.1.2018 - BU 2017, 463.
+78 Cpv. modificato dal R 23.5.2018; in vigore dal 1.8.2018 - BU 2018, 189.
+79 Cpv. modificato dal R 3.6.2015; in vigore dal 1.8.2015 - BU 2015, 279.
+80 Cpv. modificato dal R 23.5.2018; in vigore dal 1.8.2018 - BU 2018, 189.
+81 Nota marginale modificata dal R 26.6.2012; in vigore dal 1.8.2012 - BU 2012, 277.
+82 Art. modificato dal R 3.6.2015; in vigore dal 1.8.2015 - BU 2015, 279.
 75
 
 10
 
 411.110
-
+Art. 5983 La vigilanza sul doposcuola e sulle sezioni di scuola dell’infanzia a orario prolungato
+compete alla direzione di istituto.
 Capitolo II
 Scuola fuori sede
 Definizione
-Art. 6081 La scuola fuori sede consiste in un soggiorno educativo delle classi di scuola
+Art. 6084 La scuola fuori sede consiste in un soggiorno educativo delle classi di scuola
 elementare in luogo idoneo, di regola nel Cantone, tale da assicurare una corretta vita comunitaria
 e lo sviluppo di competenze scolastiche, personali e sociali.
 Obiettivi
@@ -657,30 +657,49 @@ d) conoscere un ambiente particolare, studiandone le caratteristiche geografiche
 naturalistiche, nonché le realizzazioni dell’uomo;
 e) incrementare nel contempo la pratica sportiva, attingendo alle particolari risorse ambientali.
 Durata
-Art. 6282 1I periodi di scuola fuori sede durano di regola una settimana.
+Art. 6285 1I periodi di scuola fuori sede durano di regola una settimana.
 2Il Municipio, su proposta della direzione di istituto, può adottare soluzioni diverse.
 Art. 63
 
-…83
+…86
 
 Partecipazione dei docenti
-1Nei comuni nei quali sono istituiti periodi di scuola fuori sede, i docenti sono tenuti a
-Art. 64
-parteciparvi con la propria classe, secondo il calendario allestito dalla direzione di istituto.84
-2Eventuali dispense per motivi di forza maggiore possono essere accordate dal Municipio su
-richiesta scritta dell’interessato.
-3Per i docenti a metà tempo, il compito di partecipare ai periodi di scuola fuori sede deve essere
-assolto da entrambi, preferibilmente in compresenza per tutta la durata del soggiorno.85
+Art. 6487 1Su richiesta scritta dell’interessato, il Municipio può dispensare per motivi di forza
+maggiore il docente titolare dalla scuola fuori sede.
+2Per i docenti contitolari il compito di partecipare ai periodi di scuola fuori sede deve essere
+assolto da entrambi, preferibilmente in compresenza per tutta la durata del soggiorno.
 Frequenza degli allievi
 Art. 65
 La partecipazione degli allievi ai periodi di scuola fuori sede è obbligatoria.
 Dispensa degli allievi
-Art. 6686 Dispense dalla frequenza dalla scuola fuori sede possono essere accordate dalla
+Art. 6688 Dispense dalla frequenza dalla scuola fuori sede possono essere accordate dalla
 direzione di istituto: in tal caso, e se possibile, l’allievo dispensato frequenta la scuola nella sede,
 con gli allievi di un’altra sezione, svolgendo le attività stabilite dal docente titolare.
+Partecipazione finanziaria delle famiglie
+Art. 66a89 1Il Municipio può chiedere una partecipazione finanziaria alle famiglie degli allievi per i
+costi di vitto e alloggio che non supera 13 franchi al giorno.
+2Per le prestazioni opzionali inserite nel quadro della scuola fuori sede può essere chiesta una
+partecipazione supplementare non superiore a 10 franchi al giorno.
 Programma
-Art. 6787 1Il programma di attività della scuola fuori sede è inviato dalla direzione all’ispettorato,
+Art. 6790 1Il programma di attività della scuola fuori sede è inviato dalla direzione all’ispettorato,
 corredato delle seguenti informazioni:
+Art. modificato dal R 3.6.2015; in vigore dal 1.8.2015 - BU 2015, 279.
+Art. modificato dal R 26.6.2012; in vigore dal 1.8.2012 - BU 2012, 277.
+85 Art. modificato dal R 3.6.2015; in vigore dal 1.8.2015 - BU 2015, 279.
+86 Art. abrogato dal R 26.6.2012; in vigore dal 1.8.2012 - BU 2012, 277; precedente modifica: BU 2001,
+367.
+87 Art. modificato dal R 23.5.2018; in vigore dal 1.8.2018 - BU 2018, 189; precedente modifica: BU 2012,
+277.
+88 Art. modificato dal R 3.6.2015; in vigore dal 1.8.2015 - BU 2015, 279.
+89 Art. introdotto dal R 25.4.2018; in vigore dal 1.8.2018 - BU 2018, 171.
+90 Art. modificato dal R 3.6.2015; in vigore dal 1.8.2015 - BU 2015, 279; precedente modifica: BU 2012,
+277.
+83
+84
+
+11
+
+411.110
 a) descrizione dello stabile e dei luoghi;
 b) organizzazione giornaliera;
 c) durata del soggiorno e date;
@@ -689,22 +708,7 @@ e) modalità di soccorso e di pronto intervento.
 2Nei casi in cui i periodi di scuola fuori sede si svolgono sempre nello stesso luogo, le informazioni
 a) ed e) sono comunicate una sola volta.
 Preparazione didattica
-Art. modificato dal R 26.6.2012; in vigore dal 1.8.2012 - BU 2012, 277.
-Art. modificato dal R 3.6.2015; in vigore dal 1.8.2015 - BU 2015, 279.
-83 Art. abrogato dal R 26.6.2012; in vigore dal 1.8.2012 - BU 2012, 277; precedente modifica: BU 2001,
-367.
-84 Cpv. modificato dal R 3.6.2015; in vigore dal 1.8.2015 - BU 2015, 279.
-85 Cpv. modificato dal R 26.6.2012; in vigore dal 1.8.2012 - BU 2012, 277.
-86 Art. modificato dal R 3.6.2015; in vigore dal 1.8.2015 - BU 2015, 279.
-87 Art. modificato dal R 3.6.2015; in vigore dal 1.8.2015 - BU 2015, 279; precedente modifica: BU 2012,
-277.
-81
-82
-
-11
-
-411.110
-Art. 6888 1Il docente titolare di una sezione (rispettivamente i docenti contitolari nel caso di
+Art. 6891 1Il docente titolare di una sezione (rispettivamente i docenti contitolari nel caso di
 insegnanti a metà tempo) è responsabile della preparazione didattica e dell’organizzazione di tutte
 le attività previste nella scuola fuori sede.
 2Egli sottopone alla direzione di istituto un programma dettagliato delle attività, comprensivo degli
@@ -722,17 +726,38 @@ disposizione sia ossequiata.
 Capitolo III
 Refezioni scolastiche
 Funzionamento
-Art. 7189 Le refezioni devono soddisfare le norme igienico-sanitarie in vigore e le disposizioni in
+Art. 7192 Le refezioni devono soddisfare le norme igienico-sanitarie in vigore e le disposizioni in
 materia alimentare impartite dal Dipartimento.
 Vigilanza
-Art. 7290 1La vigilanza sulle refezioni compete alla direzione di istituto, riservate le disposizioni
+Art. 7293 1La vigilanza sulle refezioni compete alla direzione di istituto, riservate le disposizioni
 sugli esercizi pubblici.
 2Il Dipartimento può predisporre ulteriori controlli.
 Frequenza degli allievi
-Art. 7391 Gli allievi iscritti alla refezione sono tenuti a parteciparvi regolarmente; eventuali
+Art. 7394 Gli allievi iscritti alla refezione sono tenuti a parteciparvi regolarmente; eventuali
 dispense sono accordate dalla direzione di istituto, su richiesta dei genitori.
+Partecipazione finanziaria delle famiglie
+Art. 73a95 1Il Municipio può chiedere una partecipazione finanziaria alle famiglie degli allievi di
+scuola dell’infanzia con refezione e degli allievi di scuola dell’infanzia senza refezione e
+elementare che risiedono lontano dall’istituto per i quali non è organizzato un servizio di trasporto
+sul mezzogiorno.
+2Per gli allievi di scuola dell’infanzia con refezione tale partecipazione finanziaria non supera 5
+franchi per pasto.
+3Per gli allievi di scuola dell’infanzia senza refezione ed elementare che risiedono lontano
+dall’istituto per i quali non è organizzato un servizio di trasporto sul mezzogiorno tale
+partecipazione finanziaria non supera 5 franchi, rispettivamente 6.50 franchi per pasto.
 Requisiti del personale
-Art. 7492 1Il personale addetto alle refezioni deve soddisfare i seguenti requisiti minimi:
+Art. modificato dal R 3.6.2015; in vigore dal 1.8.2015 - BU 2015, 279; precedenti modifiche: BU 2001,
+367; BU 2012, 277.
+92 Art. modificato dal R 6.11.2001; in vigore dal 1.7.2002 - BU 2001, 367.
+93 Art. modificato dal R 3.6.2015; in vigore dal 1.8.2015 - BU 2015, 279.
+94 Art. modificato dal R 3.6.2015; in vigore dal 1.8.2015 - BU 2015, 279.
+95 Art. introdotto dal R 25.4.2018; in vigore dal 1.8.2018 - BU 2018, 171.
+91
+
+12
+
+411.110
+Art. 7496 1Il personale addetto alle refezioni deve soddisfare i seguenti requisiti minimi:
 a) buone attitudini educative e relazionali;
 b) buone condizioni di salute, accertate periodicamente;
 c) disponibilità a partecipare a corsi di aggiornamento.
@@ -744,21 +769,7 @@ Definizione e funzione
 1Il Servizio di sostegno pedagogico (in seguito Servizio) è un’istituzione interna alla
 Art. 75
 scuola dell’infanzia e alla scuola elementare.
-2L’attività del Servizio si svolge negli ambiti definiti dalla legge della scuola del 1° febbraio 1990.93
-
-Art. modificato dal R 3.6.2015; in vigore dal 1.8.2015 - BU 2015, 279; precedenti modifiche: BU 2001,
-367; BU 2012, 277.
-89 Art. modificato dal R 6.11.2001; in vigore dal 1.7.2002 - BU 2001, 367.
-90 Art. modificato dal R 3.6.2015; in vigore dal 1.8.2015 - BU 2015, 279.
-91 Art. modificato dal R 3.6.2015; in vigore dal 1.8.2015 - BU 2015, 279.
-92 Art. modificato dal R 3.6.2015; in vigore dal 1.8.2015 - BU 2015, 279; precedente modifica: BU 2001,
-367.
-93 Cpv. modificato dal R 26.6.2012; in vigore dal 1.8.2012 - BU 2012, 277.
-88
-
-12
-
-411.110
+2L’attività del Servizio si svolge negli ambiti definiti dalla legge della scuola del 1° febbraio 1990.97
 Scopi
 1Il Servizio si propone di favorire negli allievi con difficoltà di sviluppo e di
 Art. 76
@@ -767,7 +778,7 @@ frequenza scolastica.
 2Gli interventi del Servizio integrano quelli del docente titolare che è il primo responsabile delle
 misure pedagogiche volte al superamento delle difficoltà degli allievi.
 Situazioni particolari
-Art. 76a94 1Per la gestione di situazioni particolarmente difficili o complesse è possibile far capo,
+Art. 76a98 1Per la gestione di situazioni particolarmente difficili o complesse è possibile far capo,
 in aggiunta alle normali dotazioni del Servizio, ad altre figure professionali.
 2Negli istituti per ogni situazione è istituito un gruppo operativo composto dal capogruppo
 responsabile del Servizio di sostegno pedagogico, dal direttore di istituto e, se del caso, da un
@@ -784,43 +795,42 @@ difficoltà del bambino.
 2L’ammissione di un allievo alle attività previste dal sostegno pedagogico è accompagnata da
 un’adeguata informazione dei genitori.
 3In caso di opposizione dei genitori al progetto pedagogico allestito dai docenti e dagli operatori
-interessati, l’ispettorato decide sulle misure da adottare.95
+interessati, l’ispettorato decide sulle misure da adottare.99
 Ripartizione regionale
-Art. 7896 Il Servizio è organizzato in gruppi regionali definiti dal Dipartimento.
-Organizzazione dei gruppi97
-Art. 7998 Ogni gruppo di sostegno pedagogico comprende un capogruppo, logopedisti,
+Art. 78100 Il Servizio è organizzato in gruppi regionali definiti dal Dipartimento.
+Organizzazione dei gruppi101
+Art. 79102 Ogni gruppo di sostegno pedagogico comprende un capogruppo, logopedisti,
 psicomotricisti e docenti di sostegno pedagogico.
 Collegio dei capigruppo
+Art. modificato dal R 3.6.2015; in vigore dal 1.8.2015 - BU 2015, 279; precedente modifica: BU 2001,
+367.
+97 Cpv. modificato dal R 26.6.2012; in vigore dal 1.8.2012 - BU 2012, 277.
+98 Art. modificato dal R 3.6.2015; in vigore dal 1.8.2015 - BU 2015, 279; precedente modifica: BU 2012,
+277.
+99 Cpv. modificato dal R 3.6.2015; in vigore dal 1.8.2015 - BU 2015, 279.
+100 Art. modificato dal R 3.6.2015; in vigore dal 1.8.2015 - BU 2015, 279.
+101 Nota marginale modificata dal R 3.6.2015; in vigore dal 1.8.2015 - BU 2015, 279.
+102 Art. modificato dal R 3.6.2015; in vigore dal 1.8.2015 - BU 2015, 279.
+96
+
+13
+
+411.110
 1I capigruppo si riuniscono in collegio sotto la presidenza del capo della Sezione delle
 Art. 80
-scuole comunali.99
+scuole comunali.103
 2Nel rispetto delle leggi, dei regolamenti e delle disposizioni dipartimentali, il collegio dei
 capigruppo:
 a) elabora le direttive concernenti l’impostazione del Servizio e le sottopone agli organi
 competenti;
 b) stabilisce le modalità comuni di intervento degli operatori;
 c) promuove approfondimenti e verifiche sul funzionamento del Servizio;
-d) promuove l’aggiornamento degli operatori;100
+d) promuove l’aggiornamento degli operatori;104
 e) organizza riunioni di coordinamento con il Collegio dei capigruppo del sostegno pedagogico
-della scuola media.101
+della scuola media.105
+
 Compiti del capogruppo
-
-Art. modificato dal R 3.6.2015; in vigore dal 1.8.2015 - BU 2015, 279; precedente modifica: BU 2012,
-277.
-95 Cpv. modificato dal R 3.6.2015; in vigore dal 1.8.2015 - BU 2015, 279.
-96 Art. modificato dal R 3.6.2015; in vigore dal 1.8.2015 - BU 2015, 279.
-97 Nota marginale modificata dal R 3.6.2015; in vigore dal 1.8.2015 - BU 2015, 279.
-98 Art. modificato dal R 3.6.2015; in vigore dal 1.8.2015 - BU 2015, 279.
-99 Cpv. modificato dal R 13.12.2017; in vigore dal 1.1.2018 - BU 2017, 463; precedente modifica: BU
-2001, 367.
-100 Lett. modificata dal R 6.11.2001; in vigore dal 1.7.2002 - BU 2001, 367.
-101 Lett. introdotta dal R 26.6.2012; in vigore dal 1.8.2012 - BU 2012, 277.
-94
-
-13
-
-411.110
-Art. 81102 1Il capogruppo collabora con l’ispettore di riferimento.
+Art. 81106 1Il capogruppo collabora con l’ispettore di riferimento.
 2Egli esercita la direzione psicopedagogica e organizzativa del gruppo di sostegno pedagogico,
 garantendone il coordinamento e assicurando le relazioni con altri operatori scolastici, servizi
 specialistici e organi esterni.
@@ -852,17 +862,30 @@ assumono l’attuazione;
 c) mantengono regolari contatti con i genitori, i docenti e le altre istanze interessate;
 d) sottopongono al capogruppo proposte sull’assunzione e la dimissione di allievi dal sostegno
 pedagogico, per la parte relativa ai loro interventi;
-e) …;103
+e) …;107
 f) sono responsabili della documentazione riguardante gli allievi seguiti e la conservano fino al
-termine dell’obbligo scolastico;104
+termine dell’obbligo scolastico;108
 g) partecipano alle riunioni di sintesi e alle attività di coordinamento e di aggiornamento indette
 dalle istanze competenti.
 Compiti del docente di sostegno pedagogico
+Cpv. modificato dal R 13.12.2017; in vigore dal 1.1.2018 - BU 2017, 463; precedente modifica: BU
+2001, 367.
+104 Lett. modificata dal R 6.11.2001; in vigore dal 1.7.2002 - BU 2001, 367.
+105 Lett. introdotta dal R 26.6.2012; in vigore dal 1.8.2012 - BU 2012, 277.
+106 Art. modificato dal R 3.6.2015; in vigore dal 1.8.2015 - BU 2015, 279; precedenti modifiche: BU 2001,
+367; BU 2012, 277.
+107 Lett. abrogata dal R 26.6.2012; in vigore dal 1.8.2012 - BU 2012, 277.
+108 Lett. modificata dal R 26.6.2012; in vigore dal 1.8.2012 - BU 2012, 277.
+103
+
+14
+
+411.110
 1Il docente di sostegno pedagogico svolge un’attività di sostegno indiretto agli allievi a
 Art. 83
-livello di istituto e per il tramite del docente titolare.105
+livello di istituto e per il tramite del docente titolare.109
 2Egli esercita inoltre la sua attività diretta con gli allievi della scuola dell’infanzia e della scuola
-elementare.106
+elementare.110
 3In particolare:
 a) collabora con i docenti titolari nell’interpretazione delle cause di disadattamento, nella ricerca
 di soluzioni pedagogiche appropriate, nell’allestimento e nell’attuazione dei progetti
@@ -871,98 +894,91 @@ b) conserva la documentazione degli allievi seguiti dal Servizio, fino a quando 
 ultimato il primo anno di scuola media;
 c) partecipa alle riunioni di sintesi e alle attività di aggiornamento e di coordinamento promosse
 dalle istanze competenti.
+
 Art. 84
 
-…107
-
-Art. modificato dal R 3.6.2015; in vigore dal 1.8.2015 - BU 2015, 279; precedenti modifiche: BU 2001,
-367; BU 2012, 277.
-103 Lett. abrogata dal R 26.6.2012; in vigore dal 1.8.2012 - BU 2012, 277.
-104 Lett. modificata dal R 26.6.2012; in vigore dal 1.8.2012 - BU 2012, 277.
-105 Cpv. modificato dal R 6.11.2001; in vigore dal 1.7.2002 - BU 2001, 367.
-106 Cpv. modificato dal R 6.11.2001; in vigore dal 1.7.2002 - BU 2001, 367.
-107 Art. abrogato dal R 26.6.2012; in vigore dal 1.8.2012 - BU 2012, 277; precedente modifica: BU 2001,
-367.
-102
-
-14
-
-411.110
+…111
 
 Art. 85
 
-…108
+…112
 
 Onere di lavoro dei capigruppo, dei logopedisti
 e degli psicomotricisti
-Art. 85a109 1Ai capigruppo si applica lo statuto lavorativo degli impiegati dello Stato.
+Art. 85a113 1Ai capigruppo si applica lo statuto lavorativo degli impiegati dello Stato.
 2Ai logopedisti e psicomotricisti si applica lo statuto lavorativo previsto dall’art. 79b della legge
 sull’ordinamento degli impiegati dello Stato e dei docenti del 15 marzo 1995.
 Onere di lavoro delle altre figure professionali
-Art. 85b110 Agli operatori che si occupano della gestione dei casi difficili a scuola si applica lo
+Art. 85b114 Agli operatori che si occupano della gestione dei casi difficili a scuola si applica lo
 statuto lavorativo previsto dal regolamento sui corsi di lingua italiana e le attività d’integrazione del
 31 maggio 1994.
 Art. 86
 
-…111
+…115
 
-Fabbisogno e organizzazione112
-Art. 87113 1Il Dipartimento stabilisce il fabbisogno del personale del Servizio secondo i seguenti
+Fabbisogno e organizzazione116
+Art. 87117 1Il Dipartimento stabilisce il fabbisogno del personale del Servizio secondo i seguenti
 criteri:
 a) docenti di sostegno pedagogico: 1 tempo pieno ogni 12 sezioni;
 b) logopedisti: di regola almeno 2 tempi pieni per gruppo regionale;
 c) psicomotricisti: di regola almeno 1 tempo pieno per gruppo regionale.
 2La Sezione delle scuole comunali attribuisce il personale ad ogni gruppo regionale e ne definisce
 la sede di servizio.
-Art. 88-90 …114
+Art. 88-90 …118
 Art. 91
 
-...115
+...119
 Capitolo V
 Trasporti scolastici
+
+Cpv. modificato dal R 6.11.2001; in vigore dal 1.7.2002 - BU 2001, 367.
+Cpv. modificato dal R 6.11.2001; in vigore dal 1.7.2002 - BU 2001, 367.
+111 Art. abrogato dal R 26.6.2012; in vigore dal 1.8.2012 - BU 2012, 277; precedente modifica: BU 2001,
+367.
+112 Art. abrogato dal R 26.6.2012; in vigore dal 1.8.2012 - BU 2012, 277.
+113 Art. modificato dal R 3.6.2015; in vigore dal 1.8.2015 - BU 2015, 279; precedente modifica: BU 2012,
+277.
+114 Art. modificato dal R 3.6.2015; in vigore dal 1.8.2015 - BU 2015, 279; precedente modifica: BU 2012,
+277; BU 2014, 472.
+115 Art. abrogato dal R 26.6.2012; in vigore dal 1.8.2012 - BU 2012, 277.
+116 Nota marginale modificata dal R 26.6.2012; in vigore dal 1.8.2012 - BU 2012, 277.
+117 Art. modificato dal R 13.12.2017; in vigore dal 1.1.2018 - BU 2017, 463; precedente modifica: BU
+2015, 279.
+118 Art. abrogati dal R 26.6.2012; in vigore dal 1.8.2012 - BU 2012, 277.
+119 Art. abrogato dal R 6.11.2001; in vigore dal 1.7.2002 - BU 2001, 367.
+109
+110
+
+15
+
+411.110
 
 Generalità
 Art. 92
 I municipi che organizzano trasporti scolastici provvedono affinché siano salvaguardate
 le necessarie norme di sicurezza, in particolare sull’idoneità del conducente, lo stato del veicolo e
 le condizioni assicurative.
-Responsabilità e vigilanza116
-Art. 93117 1La responsabilità sui trasporti compete al Municipio, mentre la vigilanza compete alla
+Responsabilità e vigilanza120
+Art. 93121 1La responsabilità sui trasporti compete al Municipio, mentre la vigilanza compete alla
 direzione di istituto.
 2Per quanto riguarda le escursioni e le uscite didattiche è obbligatoria la presenza di un
 accompagnatore adulto.
+Partecipazione finanziaria delle famiglie
+Art. 93a122 1Il Municipio può chiedere una partecipazione finanziaria alle famiglie alle quali viene
+consegnato un titolo di trasporto generale che l’allievo userà per recarsi a scuola.
+2Tale partecipazione finanziaria non può superare il 40% del valore dell’abbonamento a carico del
+Comune.
 TITOLO X
 Attestati scolastici
-Art. abrogato dal R 26.6.2012; in vigore dal 1.8.2012 - BU 2012, 277.
-Art. modificato dal R 3.6.2015; in vigore dal 1.8.2015 - BU 2015, 279; precedente modifica: BU 2012,
-277.
-110 Art. modificato dal R 3.6.2015; in vigore dal 1.8.2015 - BU 2015, 279; precedente modifica: BU 2012,
-277; BU 2014, 472.
-111 Art. abrogato dal R 26.6.2012; in vigore dal 1.8.2012 - BU 2012, 277.
-112 Nota marginale modificata dal R 26.6.2012; in vigore dal 1.8.2012 - BU 2012, 277.
-113 Art. modificato dal R 13.12.2017; in vigore dal 1.1.2018 - BU 2017, 463; precedente modifica: BU
-2015, 279.
-114 Art. abrogati dal R 26.6.2012; in vigore dal 1.8.2012 - BU 2012, 277.
-115 Art. abrogato dal R 6.11.2001; in vigore dal 1.7.2002 - BU 2001, 367.
-116 Nota marginale modificata dal R 26.6.2012; in vigore dal 1.8.2012 - BU 2012, 277.
-117 Art. modificato dal R 3.6.2015; in vigore dal 1.8.2015 - BU 2015, 279; precedenti modifiche: BU 2009,
-310; BU 2012, 277.
-108
-109
-
-15
-
-411.110
-
-Documenti scolastici118
-Art. 94119 1Le informazioni sul profitto, la condotta, la frequenza e la promozione degli allievi di
+Documenti scolastici123
+Art. 94124 1Le informazioni sul profitto, la condotta, la frequenza e la promozione degli allievi di
 scuola elementare sono trasmesse ai genitori in forma scritta, mediante:
 a) le comunicazioni ai genitori, trasmesse durante l’anno;
 b) l’assegnazione delle note, trasmessa alla fine dell’anno scolastico.
 2I documenti smarriti o resi inservibili sono sostituiti dall’ispettorato dietro versamento di una tassa
 di 50 franchi.
-Documentazione120
-Art. 95121 1Ogni docente titolare tiene una documentazione con le informazioni necessarie alla
+Documentazione125
+Art. 95126 1Ogni docente titolare tiene una documentazione con le informazioni necessarie alla
 gestione degli allievi (generalità e dati famigliari), osservazioni e materiali relativi all’attività
 pedagogico-didattica, le decisioni relative alla frequenza e alla promozione, il numero delle
 assenze e le valutazioni di fine anno.
@@ -981,44 +997,42 @@ Municipio, alla condizione che non derivino conseguenze negative per l’attivit
 condizioni igieniche.
 2Prima dell’utilizzazione da parte degli allievi, i locali e i servizi devono essere puliti e gli spazi
 esterni ripristinati.
-3La direzione di istituto segnala immediatamente eventuali trasgressioni al Municipio.122
-4Le esigenze scolastiche hanno la priorità sull’utilizzazione degli spazi da parte di terze persone.
-Albo della scuola
-Art. 98123 All’ingresso della scuola è collocato un albo con i nomi dei docenti, l’ubicazione delle
-sezioni e gli orari di direzione.
-Arredamento e materiale didattico
-Art. 99124 1I comuni mettono a disposizione l’arredamento e il materiale didattico necessari,
-secondo le indicazioni stabilite dal collegio degli ispettori, su proposta della direzione di istituto.
-2…
-Conservazione dei materiali
-Art. 100125 1I docenti e le direzioni sono responsabili di fronte al Municipio della buona
-conservazione dei locali, dei materiali didattici e dell’arredamento.
-2Il relativo inventario è tenuto dalla direzione di istituto, che provvede a fine anno al controllo dello
-stato di conservazione e ne dà comunicazione al Municipio.
-
-Nota marginale modificata dal R 3.6.2015; in vigore dal 1.8.2015 - BU 2015, 279.
-Art. modificato dal R 3.6.2015; in vigore dal 1.8.2015 - BU 2015, 279; precedenti modificche: BU
+Nota marginale modificata dal R 26.6.2012; in vigore dal 1.8.2012 - BU 2012, 277.
+Art. modificato dal R 3.6.2015; in vigore dal 1.8.2015 - BU 2015, 279; precedenti modifiche: BU 2009,
+310; BU 2012, 277.
+122 Art. introdotto dal R 25.4.2018; in vigore dal 1.8.2018 - BU 2018, 171.
+123 Nota marginale modificata dal R 3.6.2015; in vigore dal 1.8.2015 - BU 2015, 279.
+124 Art. modificato dal R 3.6.2015; in vigore dal 1.8.2015 - BU 2015, 279; precedenti modificche: BU
 2003, 372; BU 2012, 277.
-120 Nota marginale modificata dal R 26.6.2012; in vigore dal 1.8.2012 - BU 2012, 277.
-121 Art. modificato dal R 3.6.2015; in vigore dal 1.8.2015 - BU 2015, 279; precedente modifica: BU 2012,
+125 Nota marginale modificata dal R 26.6.2012; in vigore dal 1.8.2012 - BU 2012, 277.
+126 Art. modificato dal R 3.6.2015; in vigore dal 1.8.2015 - BU 2015, 279; precedente modifica: BU 2012,
 277.
-122 Cpv. modificato dal R 3.6.2015; in vigore dal 1.8.2015 - BU 2015, 279.
-123 Art. modificato dal R 26.6.2012; in vigore dal 1.8.2012 - BU 2012, 277.
-124 Art. modificato dal R 3.6.2015; in vigore dal 1.8.2015 - BU 2015, 279; precedente modifica: BU 2012,
-277.
-125 Art. modificato dal R 3.6.2015; in vigore dal 1.8.2015 - BU 2015, 279.
-118
-119
+120
+121
 
 16
 
 411.110
+3La direzione di istituto segnala immediatamente eventuali trasgressioni al Municipio.127
+4Le esigenze scolastiche hanno la priorità sull’utilizzazione degli spazi da parte di terze persone.
 
+Albo della scuola
+Art. 98128 All’ingresso della scuola è collocato un albo con i nomi dei docenti, l’ubicazione delle
+sezioni e gli orari di direzione.
+Arredamento e materiale didattico
+Art. 99129 1I comuni mettono a disposizione l’arredamento e il materiale didattico necessari,
+secondo le indicazioni stabilite dal collegio degli ispettori, su proposta della direzione di istituto.
+2…
+Conservazione dei materiali
+Art. 100130 1I docenti e le direzioni sono responsabili di fronte al Municipio della buona
+conservazione dei locali, dei materiali didattici e dell’arredamento.
+2Il relativo inventario è tenuto dalla direzione di istituto, che provvede a fine anno al controllo dello
+stato di conservazione e ne dà comunicazione al Municipio.
 TITOLO XII
 Norme transitorie, abrogative e finali
 Art. 101
 
-…126
+…131
 
 Entrata in vigore
 Art. 102 Il presente regolamento, unitamente al suo allegato, è pubblicato nel Bollettino ufficiale
@@ -1042,7 +1056,13 @@ elementari.
 
 Pubblicato nel BU 1996, 195.
 
-126
+Cpv. modificato dal R 3.6.2015; in vigore dal 1.8.2015 - BU 2015, 279.
+Art. modificato dal R 26.6.2012; in vigore dal 1.8.2012 - BU 2012, 277.
+129 Art. modificato dal R 3.6.2015; in vigore dal 1.8.2015 - BU 2015, 279; precedente modifica: BU 2012,
+277.
+130 Art. modificato dal R 3.6.2015; in vigore dal 1.8.2015 - BU 2015, 279.
+131 Art. abrogato dal R 26.6.2012; in vigore dal 1.8.2012 - BU 2012, 277.
+127
+128
 
-Art. abrogato dal R 26.6.2012; in vigore dal 1.8.2012 - BU 2012, 277.
 17
