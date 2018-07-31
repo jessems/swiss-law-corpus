@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "405.112"
 title: "Verordnung über die Schuldienste"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/6641/de"
+version: "2018-08-01"
+source: "https://www.lexfind.ch/tolv/6643/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1811"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Verordnung
 über die Schuldienste (V Schuldienste)
-Vom 3. Mai 2017 (Stand 1. Januar 2018)
+Vom 3. Mai 2017 (Stand 1. August 2018)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf die §§ 60 Abs. 3, 60a Abs. 4, 5 und 8, 61 Abs. 5 und 6, 61a Abs. 2, 62
@@ -65,8 +65,7 @@ Obligatorische Abklärung
 1
 Vor folgenden Laufbahnentscheiden findet eine obligatorische Abklärung durch
 den Schulpsychologischen Dienst statt:
-a)
-integrative Schulung von Kindern und Jugendlichen mit Behinderungen,
+a) * Schulung von Kindern und Jugendlichen mit Behinderungen im Regelkindergarten, in der Regel-, Einschulungs- oder Kleinklasse;
 b)
 Zuweisungen in Sonderkindergärten und Sonderschulen.
 § 6
@@ -91,15 +90,8 @@ der Beratungen und Abklärungen schriftlich zu dokumentieren.
 2
 Bezüglich Aufbewahrungspflicht, Aufbewahrungsfrist, Vernichtung von Dokumenten sowie Einsichts- und Auskunftsrechte der Betroffenen gelten die Bestimmungen des Gesetzes über die Information der Öffentlichkeit, den Datenschutz und
 das Archivwesen (IDAG) vom 24. Oktober 2006 1) und der Verordnung zum Gesetz
-über
-die
-Information
-der
-Öffentlichkeit,
-den
-Datenschutz
-und
-das Archivwesen (VIDAG) vom 26. September 2007 2).
+über die Information der Öffentlichkeit, den Datenschutz und das Archivwesen
+(VIDAG) vom 26. September 2007 2).
 
 1)
 2)
@@ -135,7 +127,8 @@ Kanton Aargau arbeiten oder zivilrechtlichen Wohnsitz haben.
 § 10
 Unentgeltliches Grundangebot
 1
-Das unentgeltliche Grundangebot der Berufs-, Studien- und Laufbahnberatung umfasst:
+Das unentgeltliche Grundangebot der Berufs-, Studien- und Laufbahnberatung
+umfasst:
 a)
 Bereitstellen von Informationen und Auskunftserteilung zum Bildungs- und
 Berufsangebot,
@@ -244,8 +237,8 @@ Der Rücklagefonds bezweckt, Schwankungen im Betriebsergebnis der Leistungserbri
 Der Rücklagefonds darf 20 % der Leistungsabgeltung des Kantons nicht überschreiten. Ein darüber hinausgehender Betrag ist im folgenden Geschäftsjahr
 der Leistungsabgeltung anzurechnen.
 4
-Bei einem Positivsaldo des Rücklagefonds können diesem pro Geschäftsjahr bis 30
-% des im Vorjahr zugewiesenen Überschusses entnommen und für Vorhaben im
+Bei einem Positivsaldo des Rücklagefonds können diesem pro Geschäftsjahr bis
+30 % des im Vorjahr zugewiesenen Überschusses entnommen und für Vorhaben im
 Rahmen des Vertragszwecks verwendet werden. Für darüber hinausgehende Entnahmen ist die Zustimmung des BKS erforderlich.
 1
 
@@ -294,11 +287,11 @@ an der Schule beschäftigten Personen,
 d)
 arbeitet mit anderen Ärztinnen und Ärzten, den zuständigen Beratungs- und
 Fachstellen sowie den übrigen Schuldiensten zusammen.
+
 1
 
 § 20
 Prävention
-1
 Die Schulärztin oder der Schularzt
 a)
 ist Anlaufstelle für sämtliche Fragen der Schulgesundheit,
@@ -307,6 +300,8 @@ unterstützt die Schulen bei der lehrplanmässigen Gesundheitsförderung,
 c)
 kann von den Schulen bei Veranstaltungen zu aktuellen Gesundheitsthemen
 als Referentin beziehungsweise Referent oder als Auskunftsperson beigezogen werden.
+1
+
 § 21
 Epidemiologische Abklärungen und Massnahmen
 1
@@ -433,7 +428,6 @@ Ist bis Ende des ersten Semesters der dritten Klasse keine Austrittsuntersuchung
 bei einer zugelassenen Ärztin oder einem zugelassenen Arzt erfolgt, führt die Schulärztin oder der Schularzt diese im zweiten Semester durch.
 § 31
 Organisation
-1
 Die Schulen
 a)
 informieren die Schülerinnen und Schüler sowie die Eltern rechtzeitig über die
@@ -448,6 +442,8 @@ a)
 melden ihr Kind rechtzeitig für die Vorsorgeuntersuchungen an und informieren die Schule über die Durchführung,
 b)
 tragen den Selbstbehalt der kassenpflichtigen Einschulungsuntersuchung.
+1
+
 8
 
 405.112
@@ -526,3 +522,43 @@ Staatsschreiber
 TRIVIGNO
 
 10
+
+405.112
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+25.10.2017
+
+Inkrafttreten
+01.08.2018
+
+Element
+§ 5 Abs. 1, lit. a)
+
+Änderung
+geändert
+
+AGS Fundstelle
+AGS 2018/4-3
+
+11
+
+405.112
+
+Änderungstabelle - Nach Paragraph
+Element
+§ 5 Abs. 1, lit. a)
+
+12
+
+Beschluss
+25.10.2017
+
+Inkrafttreten
+01.08.2018
+
+Änderung
+geändert
+
+AGS Fundstelle
+AGS 2018/4-3
