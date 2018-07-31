@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "439.14-1"
 title: "Regionales Schulabkommen über die gegenseitige Aufnahme von Auszubildenden und Ausrichtung von Beiträgen"
 lang: "de"
-version: "2017-08-01"
-source: "https://www.lexfind.ch/tolv/134066/de"
+version: "2018-08-01"
+source: "https://www.lexfind.ch/tolv/134067/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23962"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Regionales Schulabkommen über die gegenseitige Aufnahme von
 Auszubildenden und Ausrichtung von Beiträgen (RSA 2009)
-vom 23.11.2007 (Stand 01.08.2017)
+vom 23.11.2007 (Stand 01.08.2018)
 
 Zwischen den Kantonen Aargau, Basel-Landschaft, Basel-Stadt, Bern, Freiburg, Luzern, Solothurn, Wallis und Zürich, nachfolgend Abkommenskantone
 genannt, wird folgendes Abkommen getroffen:
@@ -342,20 +342,20 @@ Art. A1-2 Beitragsstufe 7.2: Volksschule
 7.2.1 Primarstufe
 Schulstufen, -typen und Ausbildungsgänge
 
-Kantonsbeiträge pro Schujahr in CHF1)
+Kantonsbeiträge pro Schujahr in CHF2)
 
 Regelklassen
 
 10'300
 
 Angebote für besondere Klassen (Zuschlag
-50% zum Regeltarif)2)
+50% zum Regeltarif)3)
 
 15'400
 
 1)
-1)
 2)
+3)
 
 Beiträge auf CHF 100 gerundet
 Beiträge auf CHF 100 gerundet
@@ -370,7 +370,7 @@ Schulstufen, -typen und Ausbildungsgänge
 Kantonsbeiträge pro Schujahr in CHF)
 
 Angebote für besonders Begabte (Zuschlag
-10% zum Regeltarif)3)
+10% zum Regeltarif)4)
 
 11'300
 
@@ -433,7 +433,7 @@ Maturitätsschulen für Erwachsene, Vollzeit (VZ) 19'600
 Maturitätsschulen für Erwachsene, Teilzeit (TZ), 700
 pro JWL
 
-3)
+4)
 4)
 5)
 6)
@@ -481,18 +481,18 @@ Beitragsstufe 7.4: Tertiäre vom Bund nicht anerkannte Bildungsgänge
 
 Schulstufen, -typen und Ausbildungsgänge
 
-Kantonsbeiträge pro Schujahr in CHF3)
+Kantonsbeiträge pro Schujahr in CHF2)
 
-Allgemein bildende Angebote, Vollzeit (VZ)4)
+Allgemein bildende Angebote, Vollzeit (VZ)3)
 
 9'440
 
 Allgemein bildende Angebote, berufsbegleitend
-(bb)5)
+(bb)4)
 
 315
 
-Allgemein bildende Angebote, modular (mod.)6)
+Allgemein bildende Angebote, modular (mod.)5)
 
 9
 
@@ -503,12 +503,12 @@ Der Anhang II zum RSA 2009 wird nur in der Form eines Verweises veröffentlicht.
 Er kann bei folgender Stelle bezogen werden:
 Erziehungsdirektion des Kantons Bern
 1)
+2)
 3)
+
 4)
 
 5)
-
-6)
 
 Zuschlag 10%; entspricht 20% (= 1/5) des Zuschlags für besondere Klassen
 Beiträge auf CHF 100 gerundet
@@ -555,6 +555,17 @@ Sulgeneckstrasse 70
 
 Sie ist auch auf Internet verfügbar unter:
 http://nwedk.d-edk.ch/regionales-schulabkommen-rsa-2009-7
+Art. A2-4 *
+1
+Die Änderung vom 10. April 2018 des Anhangs II des RSA 2009 wird nur in
+Form eines Verweises publiziert.
+Sie kann bei folgender Stelle bezogen werden:
+Erziehungsdirektion des Kantons Bern
+Generalsekretariat
+Sulgeneckstrasse 70
+3005 Bern
+Sie ist auch auf Internet verfügbar unter:
+http://nwedk.d-edk.ch/rsa-listen-sj-1819
 
 Aarau , 23. November 2007
 
@@ -580,6 +591,7 @@ Beschluss
 25.02.2015
 25.02.2016
 07.04.2017
+10.04.2018
 
 Inkrafttreten
 01.06.2010
@@ -591,6 +603,7 @@ Inkrafttreten
 01.08.2015
 01.08.2016
 01.08.2017
+01.08.2018
 
 Element
 Erlass
@@ -602,6 +615,7 @@ Art. A2-1
 Art. A2-1
 Art. A2-2
 Art. A2-3
+Art. A2-4
 
 Änderung
 Erstfassung
@@ -611,6 +625,7 @@ geändert
 geändert
 geändert
 geändert
+eingefügt
 eingefügt
 eingefügt
 
@@ -624,6 +639,7 @@ BAG-Fundstelle
 15-29
 16-034
 17-022
+18-035
 
 13
 
@@ -640,6 +656,7 @@ Art. A2-1
 Art. A2-1
 Art. A2-2
 Art. A2-3
+Art. A2-4
 
 Beschluss
 23.11.2007
@@ -651,6 +668,7 @@ Beschluss
 25.02.2015
 25.02.2016
 07.04.2017
+10.04.2018
 
 Inkrafttreten
 01.06.2010
@@ -662,6 +680,7 @@ Inkrafttreten
 01.08.2015
 01.08.2016
 01.08.2017
+01.08.2018
 
 Änderung
 Erstfassung
@@ -671,6 +690,7 @@ geändert
 geändert
 geändert
 geändert
+eingefügt
 eingefügt
 eingefügt
 
@@ -684,3 +704,4 @@ BAG-Fundstelle
 15-29
 16-034
 17-022
+18-035

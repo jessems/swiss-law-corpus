@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "439.14-1"
 title: "Regionales Schulabkommen über die gegenseitige Aufnahme von Auszubildenden und Ausrichtung von Beiträgen"
 lang: "fr"
-version: "2017-08-01"
-source: "https://www.lexfind.ch/tolv/134066/fr"
+version: "2018-08-01"
+source: "https://www.lexfind.ch/tolv/134067/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23962"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Convention scolaire régionale concernant l'accueil réciproque d'élèves et
 le versement de contributions (CSR 2009)
-du 23.11.2007 (état au 01.08.2017)
+du 23.11.2007 (état au 01.08.2018)
 
 Les cantons d'Argovie, de Bâle-Campagne, de Bâle-Ville, de Berne, de Fribourg, de Lucerne, de Soleure, du Valais et de Zurich, ci-après nommés cantons signataires, concluent la convention suivante:
 
@@ -403,14 +403,14 @@ Degrés scolaires, types d'écoles et filières
 de formation
 
 Contribution cantonale par année scolaire
-CHF3)
+CHF4)
 
 Classes régulières (classes générales, secondaires et spécialisées)
 
 14'100
 
 Classes spéciales (+ supplément de 50% par
-rapport au tarif de base)4)
+rapport au tarif de base)5)
 
 21'100
 
@@ -424,7 +424,7 @@ Formation de rattrapage (lien avec la profession)
 
 Formations pour les élèves particulièrement
 15'500
-doués (+ supplément de 10% par rapport au tarif de base)1)
+doués (+ supplément de 10% par rapport au tarif de base)6)
 Enseignement gymnasial à l'école obligatoire
 
 1)
@@ -432,10 +432,10 @@ Enseignement gymnasial à l'école obligatoire
 
 3)
 
-3)
 4)
+5)
 
-1)
+6)
 
 14'100
 
@@ -532,7 +532,26 @@ Formation générale, en cours d'emploi5)
 
 315
 
-Formation générale, modulaire (mod.)6)
+3)
+4)
+
+5)
+
+Montants arrondis à 100 francs
+Selon le tarif (montants arrondis à CHF 5) de la Convention intercantonale sur les écoles supérieures spécialisées (AESS) de la CDIP (valable pour l'année scolaire 2007/2008)
+Selon le tarif (montants arrondis à CHF 5) de la Convention intercantonale sur les écoles supérieures spécialisées (AESS) de la CDIP (valable pour l'année scolaire 2007/2008)
+
+11
+
+439.14-1
+
+Degrés scolaires, types d'écoles et filières
+de formation
+
+Contribution cantonale par année scolaire
+CHF)
+
+Formation générale, modulaire (mod.)1)
 
 9
 
@@ -553,26 +572,18 @@ La modification du 25 février 2016 de l’annexe II à la CSR 2009 est publiée
 uniquement sous la forme d’un renvoi.
 Elle peut être obtenue à l’adresse suivante:
 Direction de l’instruction publique du canton de Berne
-3)
-4)
-
-5)
-
-6)
-
-Montants arrondis à 100 francs
-Selon le tarif (montants arrondis à CHF 5) de la Convention intercantonale sur les écoles supérieures spécialisées (AESS) de la CDIP (valable pour l'année scolaire 2007/2008)
-Selon le tarif (montants arrondis à CHF 5) de la Convention intercantonale sur les écoles supérieures spécialisées (AESS) de la CDIP (valable pour l'année scolaire 2007/2008)
-Selon le tarif (montants arrondis à CHF 5) de la Convention intercantonale sur les écoles supérieures spécialisées (AESS) de la CDIP (valable pour l'année scolaire 2007/2008)
-
-11
-
-439.14-1
-
 Secrétariat général
 Sulgeneckstrasse 70
 3005 Berne
 Elle est également disponible sur Internet à l’adresse suivante:
+1)
+
+Selon le tarif (montants arrondis à CHF 5) de la Convention intercantonale sur les écoles supérieures spécialisées (AESS) de la CDIP (valable pour l'année scolaire 2007/2008)
+
+439.14-1
+
+12
+
 http://nwedk.d-edk.ch/regionales-schulabkommen-rsa-2009-4
 Art. A2-3 *
 1
@@ -584,9 +595,21 @@ Sulgeneckstrasse 70
 3005 Berne
 Elle est également disponible sur Internet à l’adresse suivante:
 http://nwedk.d-edk.ch/regionales-schulabkommen-rsa-2009-7
+Art. A2-4 *
+1
+La modification du 10 avril 2018 de l’annexe II à la CSR 2009 est publiée uniquement sous la forme d’un renvoi.
+Elle peut être obtenue à l’adresse suivante:
+Direction de l’instruction publique du canton de Berne
+Secrétariat général
+Sulgeneckstrasse 70
+3005 Berne
+Elle est également disponible sur Internet à l’adresse suivante:
+http://nwedk.d-edk.ch/rsa-listen-sj-1819
 
+13
 Aarau, le 23 novembre 2007
 
+439.14-1
 Conférence des directeurs de l'instruction
 publique de la Suisse du Nord-Ouest
 le président: Klaus Fischer
@@ -597,7 +620,7 @@ Le canton de Berne approuve l'adhésion du canton du Jura à la CSR 2009 au
 
 439.14-1
 
-12
+14
 
 Tableau des modifications par date de décision
 Décision
@@ -610,6 +633,7 @@ Décision
 25.02.2015
 25.02.2016
 07.04.2017
+10.04.2018
 
 Entrée en vigueur
 01.06.2010
@@ -621,6 +645,7 @@ Entrée en vigueur
 01.08.2015
 01.08.2016
 01.08.2017
+01.08.2018
 
 Elément
 
@@ -637,6 +662,7 @@ Art. A2-1
 Art. A2-1
 Art. A2-2
 Art. A2-3
+Art. A2-4
 
 première version
 modifié
@@ -645,6 +671,7 @@ modifié
 modifié
 modifié
 modifié
+introduit
 introduit
 introduit
 
@@ -657,8 +684,9 @@ introduit
 15-29
 16-034
 17-022
+18-035
 
-13
+15
 
 439.14-1
 
@@ -676,6 +704,7 @@ Art. A2-1
 Art. A2-1
 Art. A2-2
 Art. A2-3
+Art. A2-4
 
 23.11.2007
 28.04.2010
@@ -686,6 +715,7 @@ Art. A2-3
 25.02.2015
 25.02.2016
 07.04.2017
+10.04.2018
 
 Entrée en vigueur
 01.06.2010
@@ -697,6 +727,7 @@ Entrée en vigueur
 01.08.2015
 01.08.2016
 01.08.2017
+01.08.2018
 
 Modification
 
@@ -711,6 +742,7 @@ modifié
 modifié
 introduit
 introduit
+introduit
 
 09-67
 10-36
@@ -721,3 +753,4 @@ introduit
 15-29
 16-034
 17-022
+18-035
