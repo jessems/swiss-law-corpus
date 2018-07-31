@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "432"
 title: "Verordnung zum Gesetz über die Berufsbildung und die Weiterbildung"
 lang: "de"
-version: "2017-08-01"
-source: "https://www.lexfind.ch/tolv/53703/de"
+version: "2018-08-01"
+source: "https://www.lexfind.ch/tolv/53706/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10095"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ Nr. 432
 Verordnung
 zum Gesetz über die Berufsbildung
 und die Weiterbildung
-vom 6. Juni 2006 (Stand 1. August 2017)
+vom 6. Juni 2006 (Stand 1. August 2018)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf § 36 Unterabsatz a des Gesetzes über die Berufsbildung und die Weiterbildung vom 12. September 20051,
@@ -333,7 +333,8 @@ und entsprechend der Nachfrage die Anzahl der Klassen in den einzelnen Angeboten
 fest.
 3
 
-Der Kanton kann mit Dritten Leistungsvereinbarungen abschliessen und deren Angebote durch Beratung und Beiträge unterstützen. *
+Der Kanton kann mit Dritten Leistungsvereinbarungen abschliessen und deren
+Angebote durch Beratung und Beiträge unterstützen. *
 
 § 17 *
 
@@ -627,6 +628,13 @@ Können sich die Lehrvertragsparteien über den Besuch von Förderangeboten oder
 Berufsmaturitätsangebotes nicht einigen, entscheidet die Dienststelle Berufs- und Weiterbildung. *
 
 2.6.2 Betriebliche Bestimmungen
+§ 32a *
+
+Zweisprachiger Unterricht an den Berufsfachschulen
+Die Schulleitung kann den zweisprachigen Unterricht an der Berufsfachschule in Absprache mit der Dienststelle Berufs- und Weiterbildung und den Organisationen der
+Arbeitswelt für Lernende bestimmter Berufe für obligatorisch erklären, sofern die entsprechende Bildungsverordnung des Bundes den zweisprachigen Unterricht empfiehlt.
+1
+
 § 33
 
 Lehrmittel und Schulmaterial
@@ -650,6 +658,10 @@ Die Lernenden haben die von den Lehrpersonen angeordneten Prüfungen zu absolvie
 
 Gegen Lernende, die gegen Prüfungsregeln oder Anordnungen von Prüfenden verstossen, können Disziplinarmassnahmen verfügt werden.
 
+Nr. 432
+
+13
+
 § 35
 
 Urlaub und Dispensation
@@ -660,10 +672,6 @@ Besuch einzelner Fächer dispensieren.
 2
 
 Die Schulleitung erlässt dazu Richtlinien.
-
-Nr. 432
-
-13
 
 § 36
 
@@ -714,6 +722,14 @@ Lernende mit besonderen Begabungen
 Die Schule sorgt dafür, dass Lernende mit besonderen schulischen Fähigkeiten oder besonders hoher Leistungsbereitschaft entsprechend gefördert werden.
 1
 
+8
+
+SRL Nr. 544
+
+14
+
+Nr. 432
+
 2
 
 Begabungsförderung ist in folgenden Angebotsformen möglich:
@@ -725,13 +741,6 @@ c.
 mittels Verkürzung der Lehrzeit durch Vereinbarung unter den Lehrvertragsparteien, welche der Zustimmung der Dienststelle Berufs- und Weiterbildung bedarf.
 3
 ... *
-8
-
-SRL Nr. 544
-
-14
-
-Nr. 432
 
 § 40
 
@@ -773,6 +782,10 @@ mit der Ausbildung zusammenhängt.
 
 …
 
+Nr. 432
+
+15
+
 2.9 Disziplinarordnung
 § 43
 
@@ -780,10 +793,6 @@ Disziplinartatbestand
 Gegen Lernende können an den Schulen Disziplinarmassnahmen verfügt werden, wenn
 sie den Schulbetrieb stören, mutwillig Sacheigentum der Schule zerstören oder beschädigen, gegen die Schul- oder Hausordnung und ähnliche Bestimmungen oder gegen Anordnungen der zuständigen Organe oder der Lehrpersonen verstossen.
 1
-
-Nr. 432
-
-15
 
 § 44 *
 
@@ -835,6 +844,10 @@ Die Dienststelle Berufs- und Weiterbildung sorgt für ein ausreichendes Angebot 
 Kursen für Berufsbildnerinnen und Berufsbildner.
 1
 
+16
+
+Nr. 432
+
 2
 
 Die Berufsbildnerinnen und Berufsbildner haben die Kurse gemäss den Vorgaben des
@@ -850,10 +863,6 @@ die Dienststelle Berufs- und Weiterbildung.
 Die Dienststelle Berufs- und Weiterbildung kann die Durchführung von Kursen Dritten
 übertragen.
 1
-
-16
-
-Nr. 432
 
 2
 
@@ -959,9 +968,9 @@ Nr. 432
 
 2
 
-Die kantonalen Schulen können berufsorientierte Weiterbildung anbieten. Deren Angebote ergänzen die Angebote der Berufsverbände und privater Anbieterinnen und sind
-grundsätzlich vollkostendeckend zu gestalten. Das Bildungs- und Kulturdepartement
-kann in begründeten Fällen Ausnahmen von der Kostendeckungspflicht bewilligen.
+Die kantonalen Schulen können berufsorientierte Weiterbildung anbieten. Deren
+Angebote ergänzen die Angebote der Berufsverbände und privater Anbieterinnen und
+sind grundsätzlich vollkostendeckend zu gestalten. Das Bildungs- und Kulturdepartement kann in begründeten Fällen Ausnahmen von der Kostendeckungspflicht bewilligen.
 3
 
 Sind berufsorientierte Weiterbildungsangebote Teil einer Berufs- oder höheren Fachprüfung, werden sie nach den gleichen Ansätzen wie diese unterstützt.
@@ -1184,7 +1193,8 @@ Sie prüft die Voraussetzungen, welche die Lernenden mitbringen, und legt die no
 erbringenden Lernleistungen fest.
 3
 
-Für Lernende auf der Sekundarstufe II ist die Nachholbildung kostenlos. *
+Wer in der Nachholbildung eine Berufsfachschule besucht, hat ein Schulgeld zu entrichten. Lernende mit Wohnsitz im Kanton Luzern, die eine ausserkantonale Berufsfachschule besuchen, leisten eine Kostenbeteiligung in der Höhe jenes Schulgeldes, welches
+sie beim Besuch eines entsprechenden Angebotes im Kanton Luzern entrichten würden. *
 
 7 Beratungsangebote *
 7.1 Berufs-, Studien- und Laufbahnberatung *
@@ -1261,8 +1271,8 @@ Abschlüsse privater Anbieterinnen können anerkannt werden, wenn diese die gese
 
 2
 
-Anbieterinnen anerkannter Abschlüsse unterliegen der Aufsicht der Dienststelle
-Berufs- und Weiterbildung. Diese kann die Anerkennung entziehen, wenn der Leistungsauftrag ungenügend erfüllt wird.
+Anbieterinnen anerkannter Abschlüsse unterliegen der Aufsicht der zuständigen
+Dienststelle. Diese kann die Anerkennung entziehen, wenn der Leistungsauftrag ungenügend erfüllt wird. *
 
 § 74a *
 
@@ -1426,7 +1436,8 @@ Betriebsbeiträge an die berufsorientierte Weiterbildung werden ausgerichtet
 a.
 für Angebote zugunsten benachteiligter Zielgruppen oder Regionen,
 b.
-an die Entwicklungs- und Initialisierungskosten von besonders innovativen Angeboten (Anschubfinanzierung),
+an die Entwicklungs- und Initialisierungskosten von besonders innovativen
+Angeboten (Anschubfinanzierung),
 c.
 für Angebote, deren Absolvierung gesetzlich vorgeschrieben ist.
 Die Beiträge decken höchstens 50 Prozent der Kosten.
@@ -1463,8 +1474,8 @@ Nr. 432
 § 85
 
 Beiträge an Projekte
-Die Dienststelle Berufs- und Weiterbildung kann im Rahmen der verfügbaren Mittel
-Pilotprojekte und Lehrstellenförderungsprojekte unterstützen, wenn
+Die zuständige Dienststelle kann im Rahmen der verfügbaren Mittel Pilotprojekte und
+Lehrstellenförderungsprojekte unterstützen, wenn *
 a.
 die Ziele des Projektes mittel- und langfristig der Berufsbildung oder der Weiterbildung dienen,
 b.
@@ -1491,6 +1502,12 @@ Die vom Kanton zu erhebenden Schulgelder und Gebühren richten sich nach der
 Schulgeldverordnung des Kantons Luzern11.
 
 10 Schlussbestimmungen
+§ 87a *
+
+Übergangsbestimmung der Änderung vom 19. September 2017
+Für Lernende, welche die Nachholbildung vor dem 1. August 2018 an einer Berufsfachschule begonnen haben, gilt § 69 Absatz 3 in der Fassung vom 1. August 2017.
+1
+
 § 88
 
 Aufhebung von Erlassen
@@ -1501,33 +1518,36 @@ Vollzugsverordnung zum Bundesgesetz über die Berufsbildung vom 24. Mai
 b.
 Reglement über das Absenzen- und Disziplinarwesen in den Berufsschulen vom
 2. September 198313,
-c.
-Reglement über die Angebote des 10. Schuljahres vom 12. Februar 199814,
-d.
-Verordnung über die Schule für Gestaltung Luzern vom 13. Mai 199415.
 1
 
 11
 12
 13
-14
-15
 
 SRL Nr. 544
 G 1982 125 (SRL Nr. 425)
 G 1983 175 (SRL Nr. 443)
-G 1998 62 (SRL Nr. 411)
-G 1994 69 (SRL Nr. 450)
 
 28
+
+Nr. 432
+Reglement über die Angebote des 10. Schuljahres vom 12. Februar 199814,
+Verordnung über die Schule für Gestaltung Luzern vom 13. Mai 199415.
+
+c.
+d.
 
 § 89
 1
 
+14
+15
+
 Inkrafttreten
 Die Verordnung tritt am 1. August 2006 in Kraft. Sie ist zu veröffentlichen.
 
-Nr. 432
+G 1998 62 (SRL Nr. 411)
+G 1994 69 (SRL Nr. 450)
 
 Nr. 432
 
@@ -1572,6 +1592,7 @@ Titel 2.5.2
 § 29
 § 30 Abs. 3
 § 32 Abs. 3
+§ 32a
 § 37 Abs. 2
 § 37 Abs. 3
 § 38 Abs. 1
@@ -1594,7 +1615,6 @@ Titel 2.8
 § 58 Abs. 2
 § 58 Abs. 2, a.
 § 58 Abs. 2, e.
-§ 58 Abs. 3
 
 Beschlussdatum
 06.06.2006
@@ -1634,6 +1654,7 @@ Beschlussdatum
 13.11.2012
 27.06.2017
 13.11.2012
+27.02.2018
 27.09.2011
 27.09.2011
 05.07.2013
@@ -1656,7 +1677,6 @@ Beschlussdatum
 23.05.2017
 19.06.2009
 19.06.2009
-23.05.2017
 
 Inkrafttreten
 01.08.2006
@@ -1696,6 +1716,7 @@ Inkrafttreten
 01.08.2010
 01.08.2017
 01.08.2010
+01.08.2018
 01.01.2012
 01.01.2012
 01.08.2013
@@ -1718,7 +1739,6 @@ Inkrafttreten
 01.08.2017
 01.08.2009
 01.08.2009
-01.08.2017
 
 Änderung
 Erstfassung
@@ -1758,6 +1778,7 @@ geändert
 geändert
 eingefügt
 geändert
+eingefügt
 aufgehoben
 aufgehoben
 geändert
@@ -1780,7 +1801,6 @@ geändert
 geändert
 geändert
 eingefügt
-geändert
 
 Fundstelle G
 G 2006 116
@@ -1820,6 +1840,7 @@ G 2012 272
 G 2012 272
 G 2017-072
 G 2012 272
+G 2018-017
 G 2011 276
 G 2011 276
 G 2013 305
@@ -1842,10 +1863,10 @@ G 2017-058
 G 2017-058
 G 2009 189
 G 2009 189
-G 2017-058
 
 30
 Element
+§ 58 Abs. 3
 § 59
 § 59 Abs. 1
 § 60
@@ -1861,11 +1882,13 @@ Element
 § 68 Abs. 2, b.
 § 68 Abs. 3
 § 69 Abs. 3
+§ 69 Abs. 3
 Titel 7
 Titel 7.1
 § 71
 Titel 7.2
 § 73a
+§ 74 Abs. 2
 § 74a
 § 76 Abs. 1
 § 76 Abs. 2
@@ -1873,9 +1896,12 @@ Titel 7.2
 § 83 Abs. 1
 § 84
 § 84 Abs. 3
+§ 85 Abs. 1
+§ 87a
 
 Nr. 432
 Beschlussdatum
+23.05.2017
 19.06.2009
 23.05.2017
 19.06.2009
@@ -1891,11 +1917,13 @@ Beschlussdatum
 19.06.2009
 20.12.2016
 19.06.2009
+19.09.2017
 19.06.2009
 19.06.2009
 05.07.2013
 19.06.2009
 19.06.2009
+05.06.2018
 15.01.2008
 27.11.2009
 15.01.2008
@@ -1903,8 +1931,11 @@ Beschlussdatum
 19.06.2009
 17.01.2012
 23.05.2017
+05.06.2018
+19.09.2017
 
 Inkrafttreten
+01.08.2017
 01.08.2009
 01.08.2017
 01.08.2009
@@ -1920,11 +1951,13 @@ Inkrafttreten
 01.08.2009
 01.08.2017
 01.08.2009
+01.08.2018
 01.08.2009
 01.08.2009
 01.01.2014
 01.08.2009
 01.08.2009
+01.08.2018
 20.01.2008
 01.01.2010
 20.01.2008
@@ -1932,26 +1965,16 @@ Inkrafttreten
 01.08.2009
 01.02.2012
 01.08.2017
+01.08.2018
+01.08.2018
 
 Änderung
 geändert
 geändert
 geändert
 geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-geändert
 geändert
 eingefügt
-geändert
-geändert
-eingefügt
-geändert
 eingefügt
 eingefügt
 eingefügt
@@ -1960,9 +1983,27 @@ geändert
 geändert
 geändert
 geändert
+eingefügt
 geändert
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
 
 Fundstelle G
+G 2017-058
 G 2009 189
 G 2017-058
 G 2009 189
@@ -1978,11 +2019,13 @@ G 2017-058
 G 2009 189
 G 2016-70
 G 2009 189
+G 2017-095
 G 2009 189
 G 2009 189
 G 2013 305
 G 2009 189
 G 2009 189
+G 2018-037
 G 2008 10
 G 2009 423
 G 2008 10
@@ -1990,6 +2033,8 @@ G 2009 423
 G 2009 189
 G 2012 6
 G 2017-058
+G 2018-037
+G 2017-095
 
 Nr. 432
 
@@ -2335,6 +2380,11 @@ Beschlussdatum
 23.05.2017
 23.05.2017
 27.06.2017
+19.09.2017
+19.09.2017
+27.02.2018
+05.06.2018
+05.06.2018
 
 Nr. 432
 Inkrafttreten
@@ -2365,6 +2415,11 @@ Inkrafttreten
 01.08.2017
 01.08.2017
 01.08.2017
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
 
 Element
 § 26
@@ -2394,6 +2449,11 @@ Element
 § 67 Abs. 1
 § 84 Abs. 3
 § 30 Abs. 3
+§ 69 Abs. 3
+§ 87a
+§ 32a
+§ 74 Abs. 2
+§ 85 Abs. 1
 
 Änderung
 geändert
@@ -2423,6 +2483,11 @@ geändert
 geändert
 geändert
 eingefügt
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
 
 Fundstelle G
 G 2013 296
@@ -2452,3 +2517,8 @@ G 2017-058
 G 2017-058
 G 2017-058
 G 2017-072
+G 2017-095
+G 2017-095
+G 2018-017
+G 2018-037
+G 2018-037
