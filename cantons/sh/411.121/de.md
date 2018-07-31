@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "411.121"
 title: "Verordnung des Erziehungsrates über die Sonderklassen"
 lang: "de"
-version: "2017-08-01"
-source: "https://www.lexfind.ch/tolv/70620/de"
+version: "2018-08-01"
+source: "https://www.lexfind.ch/tolv/70621/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13989"
 format: "pdf"
 ---
@@ -54,7 +54,7 @@ Eine Sonderklasse setzt sich in der Regel aus zwei Klassenzügen unterschiedlich
 Amtsblatt 1983, S. 805; Rechtsbuch 1964, Nr. 77.
 Schaffhauser Rechtsbuch 1997
 
-1/2018
+1/2019
 
 1
 
@@ -79,16 +79,17 @@ Anmeldetermine
 2
 
 § 3
-Die Schulbehörde beschliesst die Einweisung von Kindern in die
-Sonderklassen (§ 55 Abs. 2 lit. d Schuldekret 2)).
+Die Schulbehörde bzw. Schulleitung beschliesst die Einweisung
+von Kindern in die Sonderklassen (§ 55 Abs. 2 lit. d Schuldekret). 7)
 2 Zuständig für den Zuteilungsbeschluss ist die Schulbehörde bzw.
 Schulleitung oder in deren Auftrag die Sonderklassenkommission
 des künftigen Schulortes des Kindes. 6)
 1
 
 § 4
-Die Schulbehörde des Schulortes wählt eine Sonderklassenkommission und bestimmt deren Aufgabenbereich. Sie besteht aus
-mindestens 3 Mitgliedern.
+Die Schulbehörde bzw. Schulleitung des Schulortes wählt eine
+Sonderklassenkommission und bestimmt deren Aufgabenbereich.
+Sie besteht aus mindestens 3 Mitgliedern. 7)
 2 Die Kommission wird von einem Mitglied der Schulbehörde bzw.
 Schulleitung geleitet; es gehört ihr mindestens ein Vertreter der
 Lehrerschaft an. 6)
@@ -160,7 +161,7 @@ der Primarschule auf zwei Schuljahre verteilt.
 
 Schaffhauser Rechtsbuch 1997
 
-1/2018
+1/2019
 
 3
 
@@ -193,6 +194,8 @@ Zuteilung
 
 Versetzung
 
+4
+
 § 13
 1 Die Förderklassen dienen der Schulung und Erziehung normalbegabter Schüler mit Lern- oder Verhaltensschwierigkeiten, die
 dem Unterricht in Regelklassen nicht oder nur mit grosser Mühe zu
@@ -207,11 +210,6 @@ Ist ein Schüler soweit gefördert, dass er dem Unterricht in der
 Regelklasse zu folgen vermag, erfolgt die entsprechende Versetzung.
 2
 Erweist sich eine Zuteilung in eine Hilfsklasse oder eine Sonderschulung als notwendig, stellt der Klassenlehrer einen begründeten Antrag an den kantonalen jugendpsychologischen Dienst.
-§ 16
-
-Lehrziel
-
-4
 
 Schaffhauser Rechtsbuch 1997
 
@@ -219,7 +217,8 @@ V über die Sonderklassen
 
 411.121
 
-Der Unterricht richtet sich nach den für die Regelklassen geltenden
+§ 16
+Der Unterricht richtet sich nach den für die Regelklassen geltenden Lehrziel
 Lehrplänen, soweit nicht Behinderungen der Schüler Abweichungen bedingen.
 
 IV. Hilfsklassen
@@ -239,13 +238,11 @@ Eine frühzeitige Erfassung dieser Kinder ist anzustreben. Die Zuteilung soll in
 1
 Die Schüler bleiben in der Regel bis zum Ende der Schulpflicht in Versetzung
 der Hilfsklasse bzw. absolvieren das letzte Schuljahr in der Werkklasse.
-2
-Entwickelt sich ein Schüler so günstig, dass er den Anforderungen einer Regel- oder Förderklasse voraussichtlich gewachsen
+2 Entwickelt sich ein Schüler so günstig, dass er den Anforderungen einer Regel- oder Förderklasse voraussichtlich gewachsen
 sein wird, stellt der Klassenlehrer einen entsprechenden Versetzungsantrag an die Sonderklassenkommission.
 3 Schüler, die dem Unterricht der Hilfsklasse nicht zu folgen vermögen, sind einer geeigneten Sonderschule zuzuführen.
 § 20
-1
-Die Schüler werden entsprechend ihren Möglichkeiten und Fä- Unterricht,
+1 Die Schüler werden entsprechend ihren Möglichkeiten und Fä- Unterricht,
 Lehrziel
 higkeiten individuell gefördert bzw. unterrichtet.
 2
@@ -255,7 +252,7 @@ erteilen.
 
 Schaffhauser Rechtsbuch 1997
 
-1/2018
+1/2019
 
 5
 
@@ -311,6 +308,8 @@ Fassung gemäss ERB vom 25. Juni 2014, in Kraft getreten am
 1. August 2014 (Amtsblatt 2013, S. 965).
 6) Fassung gemäss ERB vom 24. Mai 2017, in Kraft getreten am
 1. August 2017 (Amtsblatt 2017, S. 1001).
+7) Fassung gemäss ERB vom 27. Juni 2018, in Kraft getreten am
+1. August 2018 (Amtsblatt 2018, S. 1154).
 
 6
 
