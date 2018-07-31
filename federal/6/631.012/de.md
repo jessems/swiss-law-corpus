@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/252"
 title: "Verordnung des EFD vom 4. April 2007 über Zollerleichterungen für Waren je nach Verwendungszweck (Zollerleichterungsverordnung, ZEV)"
 short: "ZEV"
 lang: "de"
-version: "2018-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20180701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20180701-de-pdf-a.pdf"
+version: "2018-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20180801/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20180801-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -770,9 +770,9 @@ gemäss Ziff. I der V des EFD vom 12. Aug. 2016 (AS 2016 2947), vom 28. Okt. 201
 (AS 2016 4031), vom 28. Okt. 2016 (AS 2016 4033), der OZD vom 11. Nov. 2016
 (AS 2016 4035), vom 21. Juni 2017 (AS 2017 3573), des EFD vom 11. Aug. 2017
 (AS 2017 4889), vom 1. Nov. 2017 (AS 2017 6665), der OZD vom 21. Dez. 2017
-(AS 2017 7659), vom 26. Jan. 2018 (AS 2018 273), vom 18. April 2018 (AS 2018 1673),
-vom 20. Juni 2018 (AS 2018 3027) und vom 30. Juli 2018, in Kraft seit 1. Aug. 2018
-(AS 2018 2967).
+(AS 2017 7659), vom 26. Jan. 2018 (AS 2018 273), vom 24. März 2018 (AS 2018 1229),
+vom 18. April 2018 (AS 2018 1673), vom 23. Mai 2018 (AS 2018 2161) und vom
+30. Juli 2018, in Kraft seit 1. Aug. 2018 (AS 2018 2967).
 
 631.012
 
@@ -1329,7 +1329,9 @@ zur menschlichen Ernährung ohne Futtermittelanfall
 zur menschlichen Ernährung ohne Futtermittelanfall
 zur menschlichen Ernährung ohne Futtermittelanfall
 zur menschlichen Ernährung ohne Futtermittelanfall
-zur menschlichen Ernährung ohne Futtermittelanfall
+zur Herstellung von
+Nahrungsmitteln mit
+Futtermittelanfall
 zur Herstellung von
 Nahrungsmitteln mit
 Futtermittelanfall
@@ -1410,8 +1412,8 @@ brutto
 10.—
 10.—
 10.—
-10.—
 10.20
+8.80
 —.60
 
 10.—
@@ -1420,7 +1422,7 @@ brutto
 40.—
 —.35
 10.—
-11.40
+10.80
 
 15
 
