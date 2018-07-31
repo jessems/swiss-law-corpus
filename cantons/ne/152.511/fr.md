@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "152.511"
 title: "Règlement général d'application de la loi sur le statut de la fonction publique"
 lang: "fr"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/55309/fr"
+version: "2018-08-01"
+source: "https://www.lexfind.ch/tolv/55310/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10413"
 format: "pdf"
 ---
@@ -20,7 +20,7 @@ d'application de la loi sur le statut de la fonction publique
 
 Etat au
 er
-1 janvier 2017
+1 août 2018
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur le statut de la fonction publique, du 28 juin 19951);
@@ -85,10 +85,7 @@ Teneur selon A du 21 décembre 2005 (FO 2005 N° 100)
 1
 
 152.511
-b) enseignement
-
 Art. 44)
-
 Forme de
 l'engagement
 
@@ -353,12 +350,12 @@ CHAPITRE 5
 Prime de fidélité
 Principe
 
-Art. 20 1La prime de fidélité versée aux titulaires de fonctions publiques après
-vingt et trente ans d'activité est égale au treizième du traitement annuel, sans
-les allocations complémentaires et les allocations familiales.
+Art. 2013) 1La prime de fidélité versée aux titulaires de fonctions publiques
+après vingt et trente ans d'activité est égale au treizième du traitement annuel,
+sans les allocations complémentaires et les allocations familiales.
 2
 
-Elle s'élève à 6000 francs au minimum (IPC: novembre 2004) pour un poste
+Elle s'élève à 6.000 francs au minimum (IPC: novembre 2004) pour un poste
 complet. Les décisions prises par le Conseil d'Etat en vertu de l'article 56 LSt
 s'appliquent au montant minimal de la prime de fidélité.
 3
@@ -366,10 +363,18 @@ s'appliquent au montant minimal de la prime de fidélité.
 Lorsque l'ayant droit n'a pas consacré tout son temps à sa fonction, la prime
 de fidélité est fixée proportionnellement au taux d'activité moyen des dix
 dernières années.
+4
+
+Le montant de la prime de fidélité calculée selon les modalités ci-dessus
+s’élève à 80% en 2019, à 60% en 2020, à 40% en 2021.
+5
+
+Dès 2022, le montant maximum de la prime de fidélité s’élève à 2.000 francs.
+
 Modalités
 d'application
 
-Art. 2113) 1Pour le calcul des années donnant droit à la prime de fidélité, il est
+Art. 2114) 1Pour le calcul des années donnant droit à la prime de fidélité, il est
 tenu compte des années complètes d'activité ininterrompues passées au
 service de l'Etat, d'un établissement de l'Etat ou d'un établissement
 d'enseignement public, à partir de la date de l'engagement en une autre qualité
@@ -387,30 +392,34 @@ Le versement de la prime de fidélité est suspendu si l'autorité de nomination
 est saisie d'une procédure de renvoi pour justes motifs ou pour raison grave; à
 l'issue de la procédure, l'autorité qui a nommé fixe le principe, la date et les
 autres conditions du versement de la prime.
-Supplément de
-vacances
-
-Art. 2214) 1Pour autant que la marche du service ne s'y oppose pas, un
-supplément de vacances payées de 20 jours peut être accordé en lieu et place
-de la prime de fidélité aux titulaires qui en font la demande avant l'échéance de
-la prime.
 
 13)
 14)
 
-Teneur selon A du 21 décembre 2005 (FO 2005 N° 100)
+er
+
+Teneur selon A du 4 juillet 2018 (FO 2018 N° 27) avec effet au 1 août 2018
 Teneur selon A du 21 décembre 2005 (FO 2005 N° 100)
 
 5
 
 152.511
+Supplément de
+vacances
+
+Art. 2215) 1Pour autant que la marche du service ne s’y oppose pas, un
+supplément de vacances payées peut être accordé en lieu et place de la prime
+de fidélité aux titulaires qui en font la demande avant l’échéance de la prime.
 2
 
+Le supplément peut être de 20 jours en 2018, 16 jours en 2019, 12 jours en
+2020, 8 jours en 2021 et de 5 jours dès l’année 2022.
+3
+
 Une transformation partielle de la prime de fidélité en jours de vacances peut
-également être accordée. Le cas échéant, le fractionnement doit correspondre
-au quart, à la moitié ou aux trois quarts de la prime. Si la prime dépasse le
-treizième du traitement annuel, la réduction ne s'opère que sur ce dernier
-montant.
+également être accordée. Le cas échéant, le fractionnement, respectivement la
+réduction de la prime doit correspondre au quart, à la moitié ou aux trois quarts
+de la prime.
 
 CHAPITRE 6
 Déplacements
@@ -475,6 +484,15 @@ humaines
 Art. 28 Le service des ressources humaines arrête les dispositions
 particulières par voie de directives.
 
+15)
+
+6
+
+Teneur selon A du 21 décembre 2005 (FO 2005 N° 100) et A du 4 juillet 2018 (FO 2018
+er
+N° 27) avec effet au 1 août 2018
+
+152.511
 CHAPITRE 7
 Congés
 Congés de courte
@@ -483,7 +501,7 @@ a) accordés par le
 ou la chef-fe du
 service
 
-Art. 2915) 1Le ou la chef-fe de service est compétent-e pour accorder des
+Art. 2916) 1Le ou la chef-fe de service est compétent-e pour accorder des
 congés payés ou non payés d'un à cinq jours dans des cas justifiés.
 2
 
@@ -491,15 +509,6 @@ Un congé payé est notamment accordé dans les cas suivants;
 
 a) en cas de mariage d'un titulaire de fonction publique, ou de conclusion par
 lui d'un partenariat enregistré fédéral ou cantonal: 3 jours;
-15)
-
-6
-
-Teneur selon A du 19 décembre 2007 (FO 2007 N° 97) et A du 30 mai 2012 (FO 2012 N°
-er
-22) avec effet au 1 juin 2012
-
-152.511
 b) en cas de décès du conjoint, d'un partenaire enregistré, d'un parent ou allié
 du premier degré: 3 jours;
 c) en cas de décès d'un parent ou allié du deuxième degré: 1 à 3 jours;
@@ -510,7 +519,7 @@ b) accordés par le
 ou la chef-fe du
 département
 
-Art. 3016) Des congés payés ou non payés de six jours à un mois peuvent
+Art. 3017) Des congés payés ou non payés de six jours à un mois peuvent
 exceptionnellement être accordés par le ou la chef-fe de département.
 
 Congés de longue
@@ -522,7 +531,7 @@ payés ou non payés de plus longue durée. Elle en fixe les modalités.
 Congé de
 maternité
 
-Art. 3217) 1Le congé de maternité d'une durée de quatre mois, soit 122 jours,
+Art. 3218) 1Le congé de maternité d'une durée de quatre mois, soit 122 jours,
 qui inclut les jours fériés qui y sont liés, est fixé par le ou la chef-fe de service.
 Celle-ci ou celui-ci prend en considération les propositions de l'intéressée.
 2
@@ -545,41 +554,39 @@ cause de maladie survenant dans les 24 jours précédant l'accouchement sont
 imputées au congé de maternité lorsqu'elles sont dues à la grossesse.
 Congé parental
 
-Art. 32a18) 1Le congé parental est fixé d’entente avec le ou la chef-fe de
+Art. 32a19) 1Le congé parental est fixé d’entente avec le ou la chef-fe de
 service qui en définit les modalités en prenant en considération les
 propositions du ou de la titulaire de fonction publique et en veillant à ce que la
 bonne marche du service soit assurée.
 ²Le congé est ininterrompu et ne peut être échelonné.
+
+16)
+
+Teneur selon A du 19 décembre 2007 (FO 2007 N° 97) et A du 30 mai 2012 (FO 2012 N°
+er
+22) avec effet au 1 juin 2012
+17)
+Teneur selon A du 21 décembre 2005 (FO 2005 N° 100)
+18)
+Teneur selon A du 21 décembre 2005 (FO 2005 N° 100)
+19)
+Introduit par A du 9 avril 2008 (FO 2008 N° 16)
+
+7
+
+152.511
 ³La demande de congé parental doit être présentée au ou à la chef-fe de
 service au plus tard trois mois avant la date à laquelle le ou la titulaire de
 fonction publique souhaite bénéficier du congé.
-
 Congé en cas
 d'hospitalisation
 prolongée du
 nouveau-né
 
-Art. 32b19) 1En cas d'hospitalisation prolongée du nouveau-né, au sens de la
+Art. 32b20) 1En cas d'hospitalisation prolongée du nouveau-né, au sens de la
 loi fédérale sur les allocations pour perte de gain en cas de service et de
 maternité (loi sur les allocations pour perte de gain, LAPG), du 25 septembre
-195220), l'autorité compétente accorde à la mère dès la fin de son congé
-
-16)
-
-Teneur selon A du 21 décembre 2005 (FO 2005 N° 100)
-Teneur selon A du 21 décembre 2005 (FO 2005 N° 100)
-18)
-Introduit par A du 9 avril 2008 (FO 2008 N° 16)
-19)
-er
-Introduit par A du 4 mai 2011 (FO 2011 N° 18) avec effet au 1 juin 2011
-20)
-RS 834.1
-17)
-
-7
-
-152.511
+195221), l'autorité compétente accorde à la mère dès la fin de son congé
 maternité un congé payé d'une durée équivalente à celle de l'hospitalisation,
 mais de 4 mois au maximum.
 2
@@ -589,7 +596,7 @@ partagé avec le père pour autant que la mère y consente et que la part de son
 propre congé soit d'au moins 8 semaines
 Congé d'adoption
 
-Art. 3321) 1Le congé d'adoption, d'une durée de quatre mois et qui inclut les
+Art. 3322) 1Le congé d'adoption, d'une durée de quatre mois et qui inclut les
 jours fériés qui y sont liés, débute dès la prise en charge effective de l'enfant.
 2
 
@@ -605,7 +612,7 @@ Autres dispositions
 Logement de
 fonction
 
-Art. 3522) 1Lorsque l'occupation d'un logement déterminé est imposée à un ou
+Art. 3523) 1Lorsque l'occupation d'un logement déterminé est imposée à un ou
 une titulaire de fonction publique, le montant à payer est fixé dans chaque cas,
 lors de la nomination ou de l'engagement, par le Département de la justice, de
 la sécurité et de la culture.
@@ -627,12 +634,30 @@ Art. 36 Les titulaires de fonctions publiques peuvent obtenir du service des
 ressources humaines tout renseignement sur les dispositions légales ou
 réglementaires applicables à leur statut.
 
+20)
+
+er
+
+Introduit par A du 4 mai 2011 (FO 2011 N° 18) avec effet au 1 juin 2011
+RS 834.1
+22)
+Teneur selon A du 9 avril 2008 (FO 2008 N° 16)
+23)
+La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
+er
+(FO 2013 N° 31), avec effet au 1 août 2013.
+21)
+
+8
+
+152.511
 CHAPITRE 9
 Dispositions finales
 Abrogation
 
 Art. 37 Le règlement général d'application de la loi sur le statut de la fonction
-publique, du 15 janvier 199623), est abrogé.
+publique, du 15 janvier 199624), est abrogé.
 
 Entrée en vigueur
 et publication
@@ -644,15 +669,8 @@ Art. 38 1Le présent règlement entre en vigueur avec effet rétroactif au
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-21)
+24)
 
-Teneur selon A du 9 avril 2008 (FO 2008 N° 16)
-La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
-attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
-er
-(FO 2013 N° 31), avec effet au 1 août 2013.
-23)
 FO 1996 N° 5
-22)
 
-8
+9
