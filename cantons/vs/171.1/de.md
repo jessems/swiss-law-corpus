@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "171.1"
 title: "Gesetz über die Organisation der Räte und die Beziehungen zwischen den Gewalten"
 lang: "de"
-version: "2018-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/171.1/versions/2288/show_as_json"
+version: "2018-08-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/171.1/versions/2443/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18819"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Organisation der Räte und die Beziehungen zwischen den Gewa
 
 (GORBG)
 
-vom 28.03.1996 (Stand 01.01.2018)
+vom 28.03.1996 (Stand 01.08.2018)
 
 Der Grosse Rat des Kantons Wallis
 
@@ -1230,17 +1230,17 @@ verordnet:
 
 <sup>1</sup> Der Staatsrat organisiert die amtlichen Veröffentlichungen durch das Amtsblatt, das wöchentlich in französischer und deutscher Sprache erscheint. Er kann einen Verleger mit dieser Veröffentlichung beauftragen, wobei aber der Staat in jedem Fall Eigentümer der veröffentlichten Texte und der für ihre Veröffentlichung verwendeten Unterlagen bleibt.
 
-<sup>2</sup> Die gesetzgeberischen Erlasse gelten als bekannt und binden die Einzelpersonen nur, wenn sie im Amtsblatt veröffentlicht worden sind. Der Text der Veröffentlichung dieser Erlasse erwähnt die Zahl der für das Referendumsbegehren erforderlichen Unterschriften sowie die Referendumsfrist.
+<sup>2</sup> Die Veröffentlichung der gesetzgeberischen Erlasse erfolgt zentral über eine Online-Plattform, die auf der offiziellen Website des Kantons Wallis öffentlich zugänglich ist (Publikationsplattform). Sie gelten nur dann als bekannt und verbindlich, wenn sie in der amtlichen Gesetzessammlung des Kantons Wallis auf der Publikationsplattform veröffentlicht worden sind. Im Text der Veröffentlichung dieser Erlasse werden die Zahl der für ein Referendumsbegehren erforderlichen Unterschriften sowie die Referendumsfrist erwähnt. \*
 
 <sup>3</sup> Die anderen Beschlüsse des Grossen Rates sowie das Ergebnis der Wahlen und Ernennungen werden entweder im Amtsblatt oder im Memorial des Grossen Rates veröffentlicht. Im Einvernehmen mit dem Staatsrat entscheidet das Präsidium darüber. \*
 
-###### Art. 139 Gesetzessammlung
+###### Art. 139 Kantonale Gesetzessammlungen \*
 
-<sup>1</sup> Der Staat gibt jedes Jahr die Sammlung der kantonalen Gesetzgebung, der wichtigen Erlasse des Grossen Rates sowie die Beschlüsse des Staatsrates, die im vergangenen Jahr veröffentlicht worden sind, heraus.
+<sup>1</sup> Der Staatsrat erlässt die Modalitäten für die Online-Veröffentlichung (Publikationsplattform) der kantonalen Gesetzessammlungen auf dem Reglementsweg. \*
 
-<sup>2</sup> Er gibt auch eine nach Sachgebieten angeordnete Sammlung der in Kraft befindlichen und im Amtsblatt veröffentlichten gesetzgeberischen Erlasse heraus; diese systematische Sammlung wird regelmässig von der Staatskanzlei nachgeführt.
+<sup>2</sup> … \*
 
-<sup>3</sup> Beim Neudruck von Gesetzestexten ist die Staatskanzlei befugt, die zum Zeitpunkt des Drucks geltende neue Bezeichnung der Gesetzesgrundlagen sowie die vom Staatsrat angenommene neue Benennung der Verwaltungs-einheiten in die bestehenden Texte einzufügen. \*
+<sup>3</sup> … \*
 
 ###### Art. 140 Inkraftsetzung der gesetzgeberischen Erlasse
 
@@ -1402,6 +1402,11 @@ CSW RO/AGS 1997 f 7, 266 | d 8, 275
 | 11.09.2014 | 01.05.2017 | Art. 13a | eingefügt | BO/Abl. 40/2014, 22/2017 |
 | 11.09.2014 | 01.05.2017 | Art. 13b | eingefügt | BO/Abl. 40/2014, 22/2017 |
 | 10.11.2016 | 01.01.2018 | Art. 105 Abs. 3 | geändert | BO/Abl. 49/2016, 34/2017 |
+| 16.11.2017 | 01.08.2018 | Art. 138 Abs. 2 | geändert | BO/Abl. 48/2017, 25/2018 |
+| 16.11.2017 | 01.08.2018 | Art. 139 | Titel geändert | BO/Abl. 48/2017, 25/2018 |
+| 16.11.2017 | 01.08.2018 | Art. 139 Abs. 1 | geändert | BO/Abl. 48/2017, 25/2018 |
+| 16.11.2017 | 01.08.2018 | Art. 139 Abs. 2 | aufgehoben | BO/Abl. 48/2017, 25/2018 |
+| 16.11.2017 | 01.08.2018 | Art. 139 Abs. 3 | aufgehoben | BO/Abl. 48/2017, 25/2018 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -1520,5 +1525,10 @@ CSW RO/AGS 1997 f 7, 266 | d 8, 275
 | Art. 133a | 28.06.2001 | 01.05.2002 | eingefügt | BO/Abl. 33/2001 |
 | Art. 133b | 28.06.2001 | 01.05.2002 | eingefügt | BO/Abl. 33/2001 |
 | Art. 136 Abs. 1 | 28.06.2001 | 01.05.2002 | geändert | BO/Abl. 33/2001 |
+| Art. 138 Abs. 2 | 16.11.2017 | 01.08.2018 | geändert | BO/Abl. 48/2017, 25/2018 |
 | Art. 138 Abs. 3 | 28.06.2001 | 01.05.2002 | geändert | BO/Abl. 33/2001 |
+| Art. 139 | 16.11.2017 | 01.08.2018 | Titel geändert | BO/Abl. 48/2017, 25/2018 |
+| Art. 139 Abs. 1 | 16.11.2017 | 01.08.2018 | geändert | BO/Abl. 48/2017, 25/2018 |
+| Art. 139 Abs. 2 | 16.11.2017 | 01.08.2018 | aufgehoben | BO/Abl. 48/2017, 25/2018 |
 | Art. 139 Abs. 3 | 28.06.2001 | 01.05.2002 | geändert | BO/Abl. 33/2001 |
+| Art. 139 Abs. 3 | 16.11.2017 | 01.08.2018 | aufgehoben | BO/Abl. 48/2017, 25/2018 |
