@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "516"
 title: "Statut der Pädagogischen Hochschule Luzern"
 lang: "de"
-version: "2013-08-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/516/versions/2526/show_as_json"
+version: "2018-08-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/516/versions/3283/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10004"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Statut<br>der Pädagogischen Hochschule Luzern
 
 (PH-Statut)
 
-vom 20.09.2013 (Stand 01.08.2013)
+vom 20.09.2013 (Stand 01.08.2018)
 
 Der Rat der Pädagogischen Hochschule Luzern,
 
@@ -121,7 +121,7 @@ beschliesst:
 
 ###### Art. 10 Hochschulleitung
 
-<sup>1</sup> Die Hochschulleitung setzt sich aus der Rektorin oder dem Rektor, der stellvertretenden Rektorin oder dem stellvertretenden Rektor, den Leitenden der Leistungsbereiche und dem Leiter oder der Leiterin Verwaltung zusammen.
+<sup>1</sup> Die Hochschulleitung setzt sich aus der Rektorin oder dem Rektor, den Leitenden der Leistungsbereiche und der Leiterin oder dem Leiter Verwaltung zusammen. \*
 
 <sup>2</sup> Die Bereichsleiterinnen oder Bereichsleiter der Leistungsbereiche Ausbildung, Weiterbildung, Forschung und Entwicklung sowie Dienstleistungen sind Prorektorinnen oder Prorektoren der PH Luzern. Die Bereichsleiterin oder der Bereichsleiter der Verwaltung ist Verwaltungsdirektorin oder Verwaltungsdirektor der PH Luzern.
 
@@ -133,7 +133,7 @@ beschliesst:
 
 <sup>4</sup> Die Rektorin oder der Rektor steht der Hochschulleitung vor.
 
-<sup>5</sup> Die Rektorin oder der Rektor kann der stellvertretenden Rektorin oder dem stellvertretenden Rektor Aufgaben zur selbständigen Erledigung übertragen.
+<sup>5</sup> Die Rektorin oder der Rektor kann seiner Stellvertreterin oder seinem Stellvertreter Aufgaben zur selbständigen Erledigung übertragen. \*
 
 <sup>6</sup> Die Hochschulleitung regelt ihre Organisation und Geschäftstätigkeit.
 
@@ -271,11 +271,15 @@ G 2013 443
 | Element | Beschlussdatum | Inkrafttreten | Änderung | Fundstelle G |
 |---|---|---|---|---|
 | Erlass | 20.09.2013 | 01.08.2013 | Erstfassung | G 2013 443 |
+| Art. 10 Abs. 1 | 11.06.2018 | 01.08.2018 | geändert | G 2018-044 |
+| Art. 10 Abs. 5 | 11.06.2018 | 01.08.2018 | geändert | G 2018-044 |
 
 # Änderungstabelle - nach Beschlussdatum
 
 | Beschlussdatum | Inkrafttreten | Element | Änderung | Fundstelle G |
 |---|---|---|---|---|
 | 20.09.2013 | 01.08.2013 | Erlass | Erstfassung | G 2013 443 |
+| 11.06.2018 | 01.08.2018 | Art. 10 Abs. 1 | geändert | G 2018-044 |
+| 11.06.2018 | 01.08.2018 | Art. 10 Abs. 5 | geändert | G 2018-044 |
 
 [^1]: SRL Nr. 515
