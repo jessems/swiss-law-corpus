@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "414.263.211"
 title: "Besondere Studienordnung für den Studiengang Bachelor of Arts in Design der Zürcher Hochschule der Künste"
 lang: "de"
-version: "2009-08-01"
-source: "https://zh.odat.ch/cc/414.263.211-066.html"
+version: "2018-08-01"
+source: "https://zh.odat.ch/cc/414.263.211-101.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23682"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -24,14 +24,15 @@ beschliesst:
 
 ###### § 1 Gegenstand und Geltungsbereich
 
-<sup>1</sup> Die Besondere Studienordnung (BSO) regelt die Zulassung zum Studium und die Organisation des Studiums im Studiengang Bachelor of Arts in Design im Departement Design. Sie gilt für die Vertiefungen und Schwerpunkte:
+<sup>1</sup> Die Besondere Studienordnung (BSO) regelt die Zulassung zum Studium und die Organisation des Studiums im Studiengang Bachelor of Arts in Design des Departements Design und gilt für die Vertiefungen:[^3]
 
-- a. Industrial Design (VID),
-- b. Visuelle Kommunikation (VVK),
-- c. Style und Design (VSD),
-- d. Scientific Visualization (VSV),
-- e. Interaction Design/Game Design (VIAD),
-- f. Cast (VCA).
+- a. Cast / Audiovisual Media,
+- b. Game Design,
+- c. Industrial Design,
+- d. Interaction Design,
+- e. Scientific Visualization,
+- f. Trends & Identity,
+- g. Visual Communication.
 
 <sup>2</sup> Soweit die BSO keine Regelung enthält, gelten die Bestimmungen der ASO.
 
@@ -45,11 +46,11 @@ Das Studium Bachelor of Arts in Design an der ZHdK dient der gestalterischen, k�
 
 ###### § 3 Voraussetzungen
 
-<sup>1</sup> Zum Studium wird zugelassen, wer:
+<sup>1</sup> Zum Studium wird zugelassen, wer:[^3]
 
-- a. die Zulassungsvoraussetzungen gemäss den Bestimmungen der Fachhochschulgesetzgebung erfüllt,
+- a. die Zulassungsvoraussetzungen gemäss den Bestimmungen der übergeordneten fachhochschulspezifischen Erlasse erfüllt,
 - b. einen positiven Entscheid der Eignungsabklärung vorweist,
-- c. nachweist, dass sie oder er über genügend Deutschkenntnisse verfügt, um dem Unterricht folgen zu können.
+- c. nachweist, dass sie oder er über genügend Deutsch- und Englischkenntnisse verfügt, um dem Unterricht folgen zu können.
 
 <sup>2</sup> Aufnahmen sur dossier sind möglich.
 
@@ -74,7 +75,7 @@ Das Studium Bachelor of Arts in Design an der ZHdK dient der gestalterischen, k�
 
 <sup>3</sup> Die positive Beurteilung der eingereichten Unterlagen ist Voraussetzung für die Einladung zum zweiten Teil der Eignungsabklärung.
 
-<sup>4</sup> Der zweite Teil der Eignungsabklärung besteht aus einer eintägigen Aufnahmeprüfung mit folgenden Elementen:
+<sup>4</sup> Der zweite Teil der Eignungsabklärung besteht aus einer Aufnahmeprüfung mit folgenden Elementen[^3]:
 
 - a. Umsetzung einer vertiefungsspezifischen Aufgabenstellung,
 - b. persönliches Gespräch mit der Prüfungskommission.
@@ -91,7 +92,7 @@ Für die Bewertung sind insbesondere folgende Kriterien massgebend:
 
 ###### § 6 Zuständigkeit und Entscheid
 
-<sup>1</sup> Die Prüfungskommission setzt sich aus mindestens zwei Angehörigen des Studiengangs (Dozierende oder Mittelbau) sowie einer externen Fachexpertin oder einem externen Fachexperten zusammen.
+<sup>1</sup> Die Prüfungskommission setzt sich aus mindestens zwei Personen des Studiengangs (Dozierende oder Mittelbau) zusammen, wovon mindestens eine der Dozierendenschaft angehört.[^3]
 
 <sup>2</sup> Über die definitive Zulassung zum Studium entscheidet die Studiengangsleitung auf Antrag der Vertiefungsleitung. Die Vertiefungsleitung stützt ihre Anträge auf die Ergebnisse der Prüfungskommission.
 
@@ -117,15 +118,11 @@ Für die Bewertung sind insbesondere folgende Kriterien massgebend:
 
 <sup>7</sup> Bei ungenügender Teilnehmerzahl, infolge höherer Gewalt oder bei längerem Ausfall einer oder eines Dozierenden durch Unfall oder Krankheit kann eine ausgeschriebene Lehrveranstaltung abgesagt werden. Es besteht kein Anspruch auf Ersatz.
 
-###### § 8 Wahl und Anrechnung der Z-Modul-Lehrangebote
+###### § 8[^3] Disziplin- und departementsübergreifende Lehrangebote
 
-<sup>1</sup> Die Studierenden müssen im Verlaufe des Studiums 9 ECTS-Punkte in den studiengangsübergreifenden Z-Modulen absolvieren. Die Z-Modul-Lehrveranstaltungen sind inter- und transdisziplinär ausgerichtete Wahlpflichtangebote und finden generell als einwöchige Lehrveranstaltung in der Zwischensemesterzeit statt.
+<sup>1</sup> Die Studierenden müssen einen Teil der Studienleistungen in den disziplin- und departementsübergreifenden Modulen der ZHdK erbringen.
 
-<sup>2</sup> Ein Z-Modul erbringt 3 ECTS-Punkte.
-
-<sup>3</sup> Die Z-Module können ab dem zweiten Semester besucht werden.
-
-<sup>4</sup> Auswahl und Belegungsrhythmus der drei Z-Module werden von der oder dem Studierenden bestimmt, gegebenenfalls in Abstimmung mit der Studiengangsleitung und in Übereinstimmung mit den Vorgaben des Studiengangs.
+<sup>2</sup> Die Hochschulleitung regelt die Einzelheiten dieser Module in einem Reglement.
 
 ###### § 9 Studiendauer und Studienumfang
 
@@ -197,7 +194,7 @@ Für die Bewertung sind insbesondere folgende Kriterien massgebend:
 
 <sup>6</sup> Die Diplomarbeit kann mit Einverständnis der Vertiefungsleitung als Gruppenarbeit erbracht werden. Die Einzelleistungen der beteiligten Studierenden müssen eindeutig erkenn- und bewertbar sein.
 
-<sup>7</sup> Die Vertiefungsleitung bestimmt für die Durchführung und Bewertung des Diploms eine Prüfungskommission, bestehend aus zwei Dozierenden des Studiengangs und zwei Fachexpertinnen oder -experten, die sich über besondere Kenntnisse im Prüfungsfach ausweisen.
+<sup>7</sup> Die Vertiefungsleitung bestimmt für die Durchführung und Bewertung des Diploms eine Prüfungskommission, die nach § 15 Abs. 2 zusammengesetzt ist.[^3]
 
 <sup>8</sup> Die Diplomarbeiten sind zu dokumentieren und der Vertiefungsleitung einzureichen.
 
@@ -210,10 +207,10 @@ Für die Bewertung sind insbesondere folgende Kriterien massgebend:
 - c. Fähigkeit, das Projekt auf inhaltlicher Ebene angemessen zu reflektieren,
 - d. Qualität und Originalität der gestalterisch-praktischen Arbeit sowie ihre mediale Aufbereitung.
 
-<sup>2</sup> Die Bewertung erfolgt durch eine Fachjury, bestehend aus mindestens:
+<sup>2</sup> Die Bewertung erfolgt durch eine Prüfungskommission, bestehend aus mindestens[^3]:
 
 - a. zwei Dozierenden des Studiengangs für den theoretischen Teil der Diplomarbeit,
-- b. zwei Dozierenden des Studiengangs sowie einer externen Expertin oder einem externen Experten für den gestalterischen Teil der Diplomarbeit.
+- b. [^3] zwei Dozierenden des Studiengangs sowie zwei externen Expertinnen oder Experten für den gestalterischen Teil der Diplomarbeit.
 
 <sup>3</sup> Die Vertiefungsleitung bestimmt die Jurorinnen und Juroren.
 
@@ -273,7 +270,7 @@ Ein unbegründet versäumter Leistungsnachweis wird mit dem Buchstaben F bewerte
 
 <sup>1</sup> Ein Wechsel erfolgt auf Semesterbeginn. Die Vertiefungsleitung bestimmt den Termin zur Eignungsabklärung. In der Regel wird dieser auf das Ende des vorangehenden Semesters angesetzt.
 
-<sup>2</sup> Für Verfahren und Entscheid gelten die Bestimmungen von §§ 4–6 sinngemäss.
+<sup>2</sup> Für Verfahren und Entscheid gelten die Bestimmungen von §§ 4– 6 sinngemäss.
 
 <sup>3</sup> Eine Zulassung ist nicht möglich, wenn die maximale Zahl von Studienplätzen erreicht ist.
 
@@ -330,7 +327,9 @@ Ein unbegründet versäumter Leistungsnachweis wird mit dem Buchstaben F bewerte
 
 ###### § 27 Diplom
 
-Der Bachelortitel wird verliehen, wenn 180 ECTS-Punkte nachgewiesen und beide Teile der Diplomarbeit mindestens mit dem Buchstaben E bewertet wurden.
+<sup>1</sup> Der Bachelortitel wird verliehen, wenn 180 ECTS-Punkte nachgewiesen und beide Teile der Diplomarbeit mindestens mit dem Buchstaben E bewertet wurden.
+
+<sup>2</sup> Der Bachelorstudiengang wird mit dem Titel «Bachelor of Arts ZFH in Design mit Vertiefung in [gewählte Vertiefung]» abgeschlossen.[^4]
 
 # H. Schlussbestimmungen
 
@@ -342,3 +341,5 @@ Der Bachelortitel wird verliehen, wenn 180 ECTS-Punkte nachgewiesen und beide Te
 
 [^1]: OS 64, 454. Vom Fachhochschulrat genehmigt am 30. Juni 2009.
 [^2]: LS 414.262.
+[^3]: Fassung gemäss B vom 7. Februar 2018 (OS 73, 253; ABl 2018-05-18). In Kraft seit 1. August 2018.
+[^4]: Eingefügt durch B vom 7. Februar 2018 (OS 73, 253; ABl 2018-05-18). In Kraft seit 1. August 2018.
