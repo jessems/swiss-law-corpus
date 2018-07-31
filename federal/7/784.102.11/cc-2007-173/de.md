@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/173"
 title: "Verordnung des BAKOM vom 9. März 2007 über Frequenzmanagement und Funkkonzessionen (VFKV)"
 short: "VFKV"
 lang: "de"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/173/20180101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-173-20180101-de-pdf-a.pdf"
+version: "2018-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/173/20180801/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-173-20180801-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung des BAKOM
 über Frequenzmanagement und Funkkonzessionen
 (VFKV)1
-vom 9. März 2007 (Stand am 1. Januar 2018)
+vom 9. März 2007 (Stand am 1. August 2018)
 
 Das Bundesamt für Kommunikation (BAKOM),
 gestützt auf die Artikel 8 Absatz 2, 10 Absatz 4, 12, 16 Absatz 1, 32 und 56
@@ -646,8 +646,8 @@ Ultra Wide Band
 Fassung gemäss Ziff. I der V des BAKOM vom 11. Aug. 2015 (AS 2015 2775).
 Bereinigt gemäss Ziff. I der V des BAKOM vom 23. Nov. 2015 (AS 2015 4979) und
 Ziff. II der V des BAKOM vom 26. Mai 2016 (AS 2016 1685), 15. Mai 2017
-(AS 2017 3203) und Ziff. I der V des BAKOM vom 21. Nov. 2017, in Kraft seit
-1. Jan. 2018 (AS 2017 7145).
+(AS 2017 3203), Ziff. I der V des BAKOM vom 21. Nov. 2017 (AS 2017 7145) und vom
+3. Juli 2018, in Kraft seit 1. Aug. 2018 (AS 2018 2689).
 
 7
 
@@ -1482,13 +1482,9 @@ Anwendung
 
 RIR
 
-173,965
+173,965 –
 
-–
-
-223,000
-
-MHz
+223,000 MHz
 
 10
 
@@ -1498,13 +1494,9 @@ Persönliche Hörhilfen
 
 1009-12
 
-174,000
+174,000 –
 
-–
-
-216,000
-
-MHz
+216,000 MHz
 
 1
 
@@ -1514,7 +1506,9 @@ Medizinaltelemetrie
 
 1006-06
 
-174,000 – 223,000 MHz
+174,000 –
+
+223,000 MHz
 
 50
 
@@ -1524,7 +1518,9 @@ Drahtlose Mikrofonanlagen
 
 1009-02
 
-242,950
+242,950 –
+
+243,050 MHz
 
 100
 
@@ -1536,12 +1532,6 @@ Funkanlagen für Notfalldienste
 0504-02
 0601-16
 0601-20
-
-–
-
-243,050
-
-MHz
 
 401,000 –
 
@@ -1639,9 +1629,7 @@ Allgemeiner Kurzstreckenfunk
 
 1008-05
 
-433,2375 –
-
-434,5125* MHz
+433,2375 – 434,5125* MHz
 
 500
 
@@ -1667,9 +1655,7 @@ Anwendung
 
 RIR
 
-433,6375 –
-
-434,2125* MHz
+433,6375 – 434,2125* MHz
 
 2,5 W ERP
 
@@ -1746,9 +1732,7 @@ Drahtlose Mikrofonanlagen
 
 1009-11
 
-477,000
-
-–
+477,000 –
 
 782,000* MHz
 
@@ -1760,9 +1744,7 @@ Drahtlose Audioanlagen
 
 1013-20
 
-791,000
-
-–
+791,000 –
 
 821,000 MHz
 
@@ -1809,7 +1791,7 @@ Drahtlose Mikrofonanlagen
 
 1009-05
 
-863,000
+863,000 –
 
 865,000 MHz
 
@@ -1822,8 +1804,6 @@ Drahtlose Audioanlagen
 1013-01
 
 13
-
-–
 
 2,5 W ERP
 
@@ -1842,9 +1822,7 @@ Anwendung
 
 RIR
 
-863,000
-
-–
+863,000 –
 
 868,000 MHz
 
@@ -1856,9 +1834,7 @@ Suchen, verfolgen und erfassen von Daten
 
 1003-11
 
-863,000
-
-–
+863,000 –
 
 868,000 MHz
 
@@ -1870,9 +1846,7 @@ Suchen, verfolgen und erfassen von Daten
 
 1003-12
 
-863,000
-
-–
+863,000 –
 
 870,000 MHz
 
@@ -1884,9 +1858,7 @@ Allgemeiner Kurzstreckenfunk
 
 1008-20
 
-863,000
-
-–
+863,000 –
 
 870,000 MHz
 
@@ -1895,9 +1867,7 @@ Allgemeiner Kurzstreckenfunk
 Allgemeiner Kurzstreckenfunk (Audio analog und 1008-22
 Video analog ausgeschlossen)
 
-863,000
-
-–
+863,000 –
 
 870,000 MHz
 
@@ -1908,9 +1878,7 @@ mW ERP
 Allgemeiner Kurzstreckenfunk (Audio analog und 1008-29
 Video analog ausgeschlossen)
 
-864,800
-
-–
+864,800 –
 
 865,000 MHz
 
@@ -1922,9 +1890,7 @@ Drahtlose Audioanlagen
 
 1013-17
 
-865,000
-
-–
+865,000 –
 
 868,000* MHz
 
@@ -1936,9 +1902,7 @@ Suchen, verfolgen und erfassen von Daten
 
 1003-09
 
-865,000
-
-–
+865,000 –
 
 868,000* MHz
 
@@ -1950,9 +1914,7 @@ Suchen, verfolgen und erfassen von Daten
 
 1003-10
 
-865,000
-
-–
+865,000 –
 
 868,000 MHz
 
@@ -2264,30 +2226,21 @@ Allgemeiner Kurzstreckenfunk
 
 1008-10
 
-869,700
+869,700 –
 
-–
-
-870,000
-
-MHz
+870,000 MHz
 
 25
 
 mW ERP
 
-Allgemeiner Kurzstreckenfunk
-(Audio analog, ausser Sprache, und Video analog ausgeschlossen)
+Allgemeiner Kurzstreckenfunk (Audio analog, ausser Sprache, und Video analog ausgeschlossen)
 
 1008-27
 
-870,000
+870,000 –
 
-–
-
-873,000
-
-MHz
+873,000 MHz
 
 25
 
@@ -2295,7 +2248,7 @@ mW ERP
 
 Allgemeiner Kurzstreckenfunk
 
-1008-38
+1008-42
 
 870,000 –
 
@@ -2359,15 +2312,9 @@ RFID-Interrogator
 
 1011-08
 
-916,100
+916,100 –
 
-16
-
-–
-
-917,700
-
-MHz
+917,700 MHz
 
 100
 
@@ -2379,9 +2326,7 @@ Allgemeiner Kurzstreckenfunk
 
 916,700 –
 
-918,300
-
-MHz
+918,300 MHz
 
 –10
 –18
@@ -2430,6 +2375,8 @@ GSM-Basisstationen, die an Bord von Schiffen
 0501-14
 betrieben werden, die in internationalen Gewässern
 verkehren
+
+16
 
 784.102.11
 
@@ -2997,11 +2944,7 @@ Allgemeiner Kurzstreckenfunk
 
 1008-12
 
-5795,000
-
-– 5805,000
-
-MHz
+5795,000 – 5805,000 MHz
 
 2
 
@@ -3011,11 +2954,7 @@ Transport- und Verkehrstelematik
 
 1012-01
 
-5805,000
-
-– 5815,000
-
-MHz
+5805,000 – 5815,000 MHz
 
 2
 
@@ -3025,11 +2964,7 @@ Transport- und Verkehrstelematik
 
 1012-06
 
-5815,000
-
-– 5875,000
-
-MHz
+5815,000 – 5875,000 MHz
 
 23
 
@@ -3246,9 +3181,7 @@ Bewegungsmelder
 
 1004-03
 
-10,000
-
-–
+10,000 –
 
 10,040 GHz
 
@@ -3263,9 +3196,7 @@ von der Konzessionspflicht ausgenommen)
 
 1108-04
 
-10,000
-
-–
+10,000 –
 
 10,040 GHz
 
@@ -3280,9 +3211,7 @@ von der Konzessionspflicht ausgenommen)
 
 1108-06
 
-10,000
-
-–
+10,000 –
 
 10,050 GHz
 

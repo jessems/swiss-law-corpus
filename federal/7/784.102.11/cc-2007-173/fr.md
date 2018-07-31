@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/173"
 title: "Ordonnance de l'OFCOM du 9 mars 2007 sur la gestion des fréquences et les concessions de radiocommunication (OOGC)"
 short: "OOGC"
 lang: "fr"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/173/20180101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-173-20180101-fr-pdf-a.pdf"
+version: "2018-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/173/20180801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-173-20180801-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ radiocommunication
 
 784.102.11
 
-du 9 mars 2007 (Etat le 1er janvier 2018)
+du 9 mars 2007 (Etat le 1er août 2018)
 
 L’Office fédéral de la communication,
 vu les art. 8, al. 2, 10, al. 4, 12, 16, al. 1, 32, et 56, al. 2, de l’ordonnance du
@@ -407,13 +407,10 @@ f
 100 W
 100 W
 
-La puissance de crête à la sortie d’un émetteur est la moyenne de la puissance qu’un
-émetteur peut fournir au cours d’un cycle de radiofréquence correspondant à l’amplitude
-maximale de l’enveloppe de modulation (PEP).
+La puissance de crête à la sortie d’un émetteur est la moyenne de la puissance qu’un émetteur peut fournir au cours d’un cycle de radiofréquence correspondant à l’amplitude maximale de l’enveloppe de modulation (PEP).
 Secondaire signifie: bande de fréquences également disponible pour d’autres usagers des
 radiocommunications qui peuvent l’utiliser en priorité.
-Bande de fréquences qui ne peut être utilisée qu’avec l’autorisation de l’autorité
-concédante.
+Bande de fréquences qui ne peut être utilisée qu’avec l’autorisation de l’autorité concédante.
 Uniquement pour les liaisons de la Terre au satellite.
 ERP: Effective Radiated Power.
 EIRP: Effective Isotropically Radiated Power.
@@ -690,8 +687,8 @@ Ultra Wide Band
 Nouvelle teneur selon le ch. I de l’O de l’OFCOM du 11 août 2015 (RO 2015 2775).
 Mise à jour selon le ch. I de l’O de l’OFCOM du 23 nov. 2015 (RO 2015 4979), le
 ch. II des O de l’OFCOM du 26 mai 2016 (RO 2016 1685), du 15 mai 2017
-(RO 2017 3203) et le ch. I de l’O de l’OFCOM du 21 novembre 2017, en vigueur depuis
-le 1er janv. 2018 (RO 2017 7145).
+(RO 2017 3203), le ch. I des O de l’OFCOM du 21 novembre 2017 (RO 2017 7145) et du
+3 juil. 2018, en vigueur depuis le 1er août 2018 (RO 2018 2689).
 
 784.102.11
 
@@ -1045,6 +1042,7 @@ dBµA/m (10m)
 Applications à courte portée non spécifiques
 
 1008-02
+1005-12
 
 13553,000 – 13567,000 kHz
 
@@ -1054,18 +1052,14 @@ dBµA/m (10m)
 
 Applications inductives (RFID et EAS)
 
-1005-12
-
 13553,000 – 13567,000 kHz
 
 100
 
 mW ERP
 
-Télécommande, transmission de données et
-télémétrie
-
-1021-01
+Télécommande, transmission de données et télémé- 1021-01
+trie
 
 26550,000 – 26910,000 kHz
 
@@ -1120,10 +1114,8 @@ W** PEP (SSB)
 
 mW ERP
 
-Télécommande, transmission de données et
-télémétrie
-
-1021-02
+Télécommande, transmission de données et télémé- 1021-02
+trie
 
 26990,000 – 27200,000* kHz
 
@@ -1205,8 +1197,7 @@ Equipements radio pour les services de police
 
 mW ERP
 
-Applications audio sans fil
-(surveillance de bébés)
+Applications audio sans fil (surveillance de bébés)
 
 1013-02
 
@@ -1315,10 +1306,8 @@ MHz
 
 mW ERP
 
-Télécommande, transmission de données et
-télémétrie
-
-1021-03
+Télécommande, transmission de données et télémé- 1021-03
+trie
 
 40,710
 
@@ -1332,8 +1321,7 @@ MHz
 
 mW ERP
 
-Télécommandes de modèles réduits
-(véhicules et bateaux)
+Télécommandes de modèles réduits (véhicules et bateaux)
 
 1007-05
 
@@ -1420,8 +1408,7 @@ Recherche et suivi d’animaux
 
 W ERP
 
-Equipements radio pour le canal E
-(canal d’urgence)
+Equipements radio pour le canal E (canal d’urgence)
 
 0504-01
 
@@ -1538,10 +1525,8 @@ Systèmes d’alarme
 
 W ERP
 
-Télécommande, transmission de données et
-télémétrie
-
-1021-09
+Télécommande, transmission de données et télémé- 1021-09
+trie
 
 173,0875 –
 
@@ -1551,10 +1536,8 @@ télémétrie
 
 mW ERP
 
-Télécommande, transmission de données et
-télémétrie
-
-1021-04
+Télécommande, transmission de données et télémé- 1021-04
+trie
 
 173,965
 
@@ -1753,9 +1736,7 @@ MHz
 
 mW ERP
 
-Applications à courte portée non spécifiques
-(audio et vidéo exclus, voix autorisée sous
-certaines conditions)
+Applications à courte portée non spécifiques (audio et vidéo exclus, voix autorisée sous certaines conditions)
 
 1008-18
 
@@ -1771,9 +1752,7 @@ MHz
 
 mW ERP
 
-Applications à courte portée non spécifiques
-(audio analogique autre que la voix et vidéo
-analogique exclus)
+Applications à courte portée non spécifiques (audio analogique autre que la voix et vidéo analogique exclus)
 
 1008-05
 
@@ -1785,10 +1764,8 @@ analogique exclus)
 
 mW ERP
 
-Télécommande, transmission de données et
-télémétrie (audio et vidéo exclus)
-
-1021-05
+Télécommande, transmission de données et télémé- 1021-05
+trie (audio et vidéo exclus)
 
 433,6375 –
 
@@ -1798,10 +1775,8 @@ télémétrie (audio et vidéo exclus)
 
 W ERP
 
-Télécommande, transmission de données et
-télémétrie (audio et vidéo exclus)
-
-1021-06
+Télécommande, transmission de données et télémé- 1021-06
+trie (audio et vidéo exclus)
 
 434,040
 
@@ -1813,9 +1788,7 @@ MHz
 
 mW ERP
 
-Applications à courte portée non spécifiques
-(audio et vidéo exclus, voix autorisée sous
-certaines conditions)
+Applications à courte portée non spécifiques (audio et vidéo exclus, voix autorisée sous certaines conditions)
 
 1008-19
 
@@ -2064,8 +2037,7 @@ MHz
 
 dBm/100 kHz
 
-Applications à courte portée non spécifiques
-(audio et vidéo analogiques exclus)
+Applications à courte portée non spécifiques (audio et vidéo analogiques exclus)
 
 1008-22
 
@@ -2081,8 +2053,7 @@ MHz
 
 mW ERP
 
-Applications à courte portée non spécifiques
-(audio et vidéo analogiques exclus)
+Applications à courte portée non spécifiques (audio et vidéo analogiques exclus)
 
 1008-29
 
@@ -2159,8 +2130,7 @@ MHz
 
 mW ERP
 
-Applications à courte portée non spécifiques
-(audio et vidéo analogiques exclus)
+Applications à courte portée non spécifiques (audio et vidéo analogiques exclus)
 
 1008-28
 
@@ -2192,8 +2162,7 @@ MHz
 
 dBm/100 kHz
 
-Applications à courte portée non spécifiques
-(audio et vidéo analogiques exclus)
+Applications à courte portée non spécifiques (audio et vidéo analogiques exclus)
 
 1008-25
 
@@ -2209,10 +2178,9 @@ MHz
 
 mW ERP
 
-Applications à courte portée non spécifiques
-1008-30
-(audio et vidéo analogiques exclus, voix autorisée
-sous certaines conditions)
+Applications à courte portée non spécifiques (au- 1008-30
+dio et vidéo analogiques exclus, voix autorisée sous
+certaines conditions)
 
 865,000
 
@@ -2226,8 +2194,7 @@ MHz
 
 dBm/100 kHz
 
-Applications à courte portée non spécifiques
-(audio et vidéo analogiques exclus)
+Applications à courte portée non spécifiques (audio et vidéo analogiques exclus)
 
 1008-24
 
@@ -2392,8 +2359,7 @@ MHz
 
 mW ERP
 
-Applications à courte portée non spécifiques
-(vidéo analogique exclue)
+Applications à courte portée non spécifiques (vidéo analogique exclue)
 
 1008-06
 
@@ -2425,8 +2391,7 @@ MHz
 
 mW ERP
 
-Applications à courte portée non spécifiques
-(vidéo analogique exclue)
+Applications à courte portée non spécifiques (vidéo analogique exclue)
 
 1008-07
 
@@ -2490,8 +2455,7 @@ MHz
 
 mW ERP
 
-Applications à courte portée non spécifiques
-(vidéo analogique exclue)
+Applications à courte portée non spécifiques (vidéo analogique exclue)
 
 1008-09
 
@@ -2523,8 +2487,7 @@ MHz
 
 mW ERP
 
-Applications à courte portée non spécifiques
-(audio et vidéo exclus)
+Applications à courte portée non spécifiques (audio et vidéo exclus)
 
 1008-10
 
@@ -2540,9 +2503,7 @@ MHz
 
 mW ERP
 
-Applications à courte portée non spécifiques
-(audio analogique autre que la voix et vidéo
-analogique exclus)
+Applications à courte portée non spécifiques (audio analogique autre que la voix et vidéo analogique exclus)
 
 1008-27
 
@@ -2560,7 +2521,7 @@ mW ERP
 
 Applications à courte portée non spécifiques
 
-1008-38
+1008-42
 
 17
 
@@ -2727,8 +2688,7 @@ MHz
 
 dBm/200 kHz EIRP
 
-Stations de base GSM exploitées à bord des
-navires naviguant dans les eaux internationales
+Stations de base GSM exploitées à bord des navires naviguant dans les eaux internationales
 
 0501-14
 
@@ -2847,8 +2807,7 @@ MHz
 
 dBm/200 kHz EIRP
 
-Stations de base GSM exploitées à bord des
-navires naviguant dans les eaux internationales
+Stations de base GSM exploitées à bord des navires naviguant dans les eaux internationales
 
 0501-15
 
@@ -3002,8 +2961,7 @@ MHz
 
 mW EIRP
 
-Implants médicaux avec LBT et AFA
-(Duty Cycle max 10 %)
+Implants médicaux avec LBT et AFA (Duty Cycle max 10 %)
 
 1006-09
 
@@ -3015,8 +2973,7 @@ MHz
 
 mW EIRP
 
-Applications MBANS à l’intérieur des
-établissements de santé
+Applications MBANS à l’intérieur des établissements de santé
 
 1006-10
 
@@ -3776,8 +3733,7 @@ dBm peak
 dBm peak EIRP
 
 SRR pour la détection des mouvements de terrain 1108-04
-et les avalanches (exempté du régime de la
-concession uniquement sous certaines conditions)
+et les avalanches (exempté du régime de la concession uniquement sous certaines conditions)
 
 10,000
 
@@ -3794,8 +3750,7 @@ dBm peak
 dBm peak EIRP
 
 MRR pour la détection des mouvements de terrain 1108-06
-et les avalanches (exempté du régime de la
-concession uniquement sous certaines conditions)
+et les avalanches (exempté du régime de la concession uniquement sous certaines conditions)
 
 10,000 –
 
@@ -3810,8 +3765,7 @@ dBm peak
 dBm peak EIRP
 
 LRR pour la détection des mouvements de terrain 1108-03
-et les avalanches (exempté du régime de la
-concession uniquement sous certaines conditions)
+et les avalanches (exempté du régime de la concession uniquement sous certaines conditions)
 
 10,450
 
@@ -4046,10 +4000,8 @@ GHz
 
 Selon RIR 1012-07
 
-Radars anticollision pour véhicules routiers
-(sécurité routière)
-
-1012-07
+Radars anticollision pour véhicules routiers (sécuri- 1012-07
+té routière)
 
 24,495
 
@@ -4146,8 +4098,7 @@ dBm EIRP
 dBm/MHz EIRP
 
 Systèmes de transmissions de données à large
-bande (installations fixes à l’extérieur des
-bâtiments exclues)
+bande (installations fixes à l’extérieur des bâtiments exclues)
 
 1010-07
 
@@ -4367,8 +4318,7 @@ Certificat restreint d’opérateur pour la navigation de plaisance
 Certificat général d’opérateur pour la navigation de plaisance
 (Long Range Certificate)
 Certificat de radiotéléphoniste OUC de la navigation intérieure
-Certificat de capacité pour radioamateur et certificat de
-radioamateur novice
+Certificat de capacité pour radioamateur et certificat de radioamateur novice
 
 1
 
