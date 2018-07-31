@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "432.213.11"
 title: "Direktionsverordnung über die Beurteilung und Schullaufbahnentscheide in der Volksschule"
 lang: "fr"
-version: "2017-08-01"
-source: "https://www.lexfind.ch/tolv/115650/fr"
+version: "2018-08-01"
+source: "https://www.lexfind.ch/tolv/115656/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21164"
 format: "pdf"
 ---
@@ -16,15 +16,15 @@ format: "pdf"
 Ordonnance de Direction
 concernant l’évaluation et les décisions d’orientation à l’école obligatoire
 (ODED)
-du 14.05.2013 (état au 01.08.2017)
+du 06.03.2018 (état au 01.08.2018)
 
-La Direction de l’instruction publique du canton de Berne,
-vu les articles 25, 26 et 74 de la loi du 19 mars 1992 sur l’école obligatoire
-(LEO)1) ainsi que l’article 27, lettres c et d de l’ordonnance du 10 janvier 2013
-sur l’école obligatoire2),
+La Direction de l'instruction publique du canton de Berne,
+vu l'article 27, alinéa 1, lettres c et d de l'ordonnance du 10 janvier 2013 sur
+l'école obligatoire (OEO)1),
 arrête:
 
-1 Généralités
+1. Généralités
+1.1 Ensemble du canton
 Art. 1
 Champ d’application
 1
@@ -33,10 +33,11 @@ d’orientation à l’école enfantine, au degré primaire et au degré seconda
 Art. 2
 Pratique uniforme
 1
-En collaboration avec la Conférence du corps enseignant, la direction d’école
-fixe une pratique uniforme, notamment dans les domaines suivants: autoévaluation, information aux parents, organisation des travaux d’évaluation comparative, attitude face au travail et à l’apprentissage et comportement social.
+En collaboration avec le collège des enseignants et enseignantes, la direction
+d’école fixe une pratique uniforme, en particulier dans les domaines suivants:
+évaluation, autoévaluation et information aux parents.
 Art. 3
-Principes
+Evaluation
 1
 L’évaluation
 a
@@ -44,122 +45,147 @@ b
 c
 d
 
+a une dimension formative;
+est basée sur des objectifs d’apprentissage;
+est globale puisqu’elle tient compte des domaines de compétences et des
+aspects pratiques de manière équilibrée et qu’elle porte aussi sur les
+compétences transversales;
+est transparente et compréhensible.
+
+Art. 4
+Contenu de l’évaluation
+1
+L’évaluation décrit les résultats et le processus d’apprentissage de l’élève.
 1)
 
-a une dimension formative: elle tient compte des progrès et des points
-forts de l’élève et signale ses points faibles et les moyens de les corriger;
-est basée sur des objectifs d’apprentissage;
-est globale: parallèlement aux compétences de l’élève, elle apprécie son
-attitude face au travail et à l’apprentissage et son comportement social;
-est transparente: l’évaluation est la suite logique des différentes appréciations données tout au long de l’année scolaire.
-
-RSB 432.210
 RSB 432.211.1
 * Tableaux des modifications à la fin du document
-13-47
-2)
+18-033
 
 432.213.11
 
 2
 
-Art. 4
-Contenu
-1
-L’évaluation décrit le processus d’apprentissage et les résultats de l’élève.
 2
 
-Elle tient compte
-
-a
-b
-
-des compétences de l’élève et
-de son attitude face au travail et à l’apprentissage ainsi que de son comportement social.
+Elle porte sur les compétences disciplinaires et les compétences transversales.
 3
-Elle sert à encourager l’apprentissage, à informer l’élève et ses parents et elle
-sert de base aux décisions d’orientation.
+
+Elle vise à encourager l’apprentissage, à informer l’élève et ses parents et
+elle sert de base aux décisions d’orientation.
 Art. 5
 Objectifs d’apprentissage
 1
-Les objectifs d’apprentissage se fondent sur les objectifs fixés dans les plans
-d’études de l’école obligatoire.
+Les objectifs d’apprentissage se fondent sur les compétences attendues
+conformément aux plans d’études de l’école obligatoire.
 2
 
 L’enseignant ou l’enseignante définit les objectifs d’apprentissage de son enseignement.
 Art. 6
-
-Attitude face au travail et à l’apprentissage et comportement social
-1
-Durant le semestre, en plus de l’attitude face au travail et à l’apprentissage, le
-comportement social de l’élève est aussi observé.
-2
-
-Le comportement social est évalué dans le domaine «rapport avec autrui».
-
-Art. 7
 Autoévaluation
 1
-Les élèves procèdent régulièrement à une autoévaluation de leurs compétences ainsi que de leur attitude face au travail et à l’apprentissage et de leur
-comportement social.
+Les élèves procèdent régulièrement à une autoévaluation de leurs compétences disciplinaires et de leurs compétences transversales.
 2
 
 Le maître ou la maîtresse de classe veille à ce que les autoévaluations soient
 discutées avec l’élève.
-Art. 8
+Art. 7
 Information
 1
-La direction de l’école informe les parents et les élèves en temps utile sur
-l’évaluation, la procédure de passage, les décisions d’orientation et les voies
-de formation.
-Art. 9
-Entretien avec les parents
+La direction de l’école s'assure que les élèves et les parents sont informés en
+temps utile en particulier sur l’évaluation, la date des entretiens avec les parents, la procédure de passage, les décisions d’orientation et les voies de formation.
+Art. 8
+Dossier d’évaluation
 1
-Une fois par an, le maître ou la maîtresse de classe invite les parents et en
-règle générale l’élève à un entretien.
+Un dossier d’évaluation séparé est constitué pour l’école enfantine et le degré
+primaire ainsi que pour le degré secondaire I.
+2
+
+Le dossier d’évaluation contient tous les documents déterminants pour le parcours scolaire de l’élève.
+3
+
+Les documents mis à disposition par la Direction de l’instruction publique
+doivent être utilisés.
+4
+5
+
+Le maître ou la maîtresse de classe gère le dossier d’évaluation.
+
+Il ou elle transmet le dossier d’évaluation à l’élève à la fin du degré primaire
+puis à la fin du degré secondaire I.
 
 3
 
 432.213.11
 
-2
-
-Il ou elle mène l’entretien avec les parents et invite éventuellement d’autres
-enseignants et enseignantes à y assister.
-3
-
-L’entretien sert à informer les parents des progrès scolaires et de l’attitude de
-l’élève, notamment de son comportement social.
-4
-
-L’entretien repose sur les observations du corps enseignant, sur les travaux
-et les autoévaluations de l’élève ainsi que, le cas échéant, sur le bilan des apprentissages ou le rapport d’évaluation.
-Art. 10
-Date de l’entretien avec les parents
-1
-Dans la partie germanophone du canton, la date de l’entretien avec les parents à l’école enfantine peut être choisie librement par le maître ou la maîtresse de classe.
-2
-
-Dans la partie germanophone du canton, la date de l’entretien avec les parents dans la Basisstufe et au cycle élémentaire peut être librement choisie par
-le maître ou la maîtresse de classe. Dans la dernière année de ces deux mo dèles d’enseignement, l’entretien a lieu pendant la deuxième moitié du premier
-semestre.
-3
-
-Dans la partie francophone du canton, l’entretien avec les parents à l’école
-enfantine, au cycle élémentaire et dans la Basisstufe, a lieu à la fin du premier
-semestre.
-4
-
-De la 1re à la 5e année du degré primaire, l’entretien avec les parents a lieu
-pendant la deuxième moitié du premier semestre.
-5
-
-En 6e année du degré primaire, l’entretien avec les parents se déroule avant
-la mi-février.
 6
 
-Au degré secondaire I, la date de l’entretien avec les parents peut être choisie
-librement par le maître ou la maîtresse de classe.
+La durée de conservation du dossier d’évaluation est régie par l’ordonnance
+de Direction du 20 octobre 2014 sur la gestion et l’archivage des documents
+des collectivités de droit public au sens de la loi sur les communes et de leurs
+établissements (ODArch communes)1).
+
+1.2 Partie germanophone du canton
+Art. 9
+Scolarité
+1
+En règle générale, la scolarité dure onze ans.
+2
+
+Un entretien de bilan a lieu chaque année scolaire.
+
+3
+
+Si aucune décision contraire n’est prise, les élèves passent dans l’année scolaire suivante. Les alinéas 4 et 5 sont réservés.
+4
+
+A la fin de la 2e, de la 4e, de la 5e et de la 6e année du degré primaire et à la
+fin de la 1re, de la 2e et de la 3e année du degré secondaire I, un rapport d’évaluation est remis aux élèves et une décision est prise quant au passage dans
+l’année scolaire suivante.
+5
+
+Au surplus, des décisions d’orientation sont rendues lorsque les compétences
+disciplinaires ou transversales de l'élève, le niveau de développement de
+l'élève ou d’autres circonstances le justifient.
+Art. 10
+Entretien de bilan
+1
+Le maître ou la maîtresse de classe mène chaque année un entretien de bilan avec les parents et en règle générale avec l’élève.
+2
+
+Il ou elle peut inviter d’autres enseignants et enseignantes à y assister.
+
+3
+
+L’entretien de bilan comprend
+
+a
+
+une rétrospective des changements majeurs depuis le dernier entretien
+de bilan,
+b
+des observations quant au stade de développement de l’élève,
+c
+des informations au sujet du processus d’apprentissage et des résultats
+de l’élève en ce qui concerne les compétences disciplinaires et
+d
+des observations quant aux compétences transversales.
+4
+L’entretien repose sur les observations du corps enseignant, sur les travaux
+scolaires, sur les autoévaluations de l’élève et sur les observations des parents.
+
+1)
+
+RSB 170.711
+
+432.213.11
+
+4
+
+5
+
+Les éléments abordés lors de l’entretien de bilan et les éventuels accords
+conclus sont consignés dans un formulaire.
 Art. 11
 Décisions d’orientation
 1
@@ -168,120 +194,222 @@ a
 b
 c
 d
-e
-f
 
-le passage dans l’année scolaire suivante ou le semestre suivant,
+le passage dans l’année scolaire suivante,
 le saut d’une année scolaire,
 la répétition d’une année scolaire,
+l’admission au programme d’introduction sur deux ans dans une classe
+régulière,
+e
 l’orientation vers une classe spéciale,
-le passage de l’école enfantine au degré primaire,
-le passage du cycle élémentaire ou de la Basisstufe en 3 e année du degré
-primaire,
+f
+le retour dans une classe régulière après la fréquentation d’une classe
+spéciale,
+g
+l’orientation vers un type d’école ou un niveau du degré secondaire I,
+h
+le maintien dans un type d’école ou un niveau du degré secondaire I,
+i
+le passage dans un autre type d’école ou un autre niveau du degré secondaire I,
+k
+l’admission aux filières de formation subséquentes conformément à la législation correspondante.
+2
+La direction d’école rend les décisions d’orientation.
+
+1.3 Partie francophone du canton
+Art. 12
+Scolarité
+1
+En règle générale, la scolarité dure onze ans.
+2
+
+Un entretien est réalisé chaque année scolaire avec les parents.
+
+3
+
+A la fin de la 2e année de l’école enfantine (2H), de chaque année du degré
+primaire et de chaque semestre du degré secondaire I, un rapport de bilan ou
+un rapport d’évaluation est remis aux élèves et une décision est prise quant au
+passage dans l’année scolaire suivante ou le semestre suivant.
+4
+
+En cas de fréquentation d’une Basisstufe ou du cycle élémentaire, aucune
+décision n’est prise à la fin de la 1 re année du degré primaire (3H) quant au
+passage dans l’année scolaire suivante.
+5
+
+Au surplus, des décisions d’orientation sont rendues lorsque les compétences
+disciplinaires de l’élève, son attitude face au travail et à l’apprentissage ou
+d’autres circonstances le justifient.
+
+5
 
 432.213.11
 
-4
-
-g
-h
-i
-
-l’orientation vers un type d’école ou un niveau du degré secondaire I,
-le maintien dans un type d’école ou un niveau du degré secondaire I,
-le passage dans un autre type d’école ou un autre niveau du degré secondaire I,
-k
-dans la partie germanophone du canton, la fréquentation de la préparation aux écoles moyennes,
-l * dans la partie germanophone du canton, l’admission à la première année
-de la formation gymnasiale,
-m dans la partie germanophone du canton, l’admission dans les écoles de
-commerce, les écoles de culture générale ou les écoles de maturité professionnelle.
-2
-La direction d’école rend les décisions d’orientation.
-Art. 12
-Saut ou répétition d’années scolaires
-1
-Pendant la durée de sa scolarité obligatoire, un ou une élève peut sauter ou
-répéter une année scolaire au maximum deux fois.
 Art. 13
-Dossier d’évaluation
+Entretien avec les parents
 1
-Un dossier d’évaluation séparé est constitué pour l’école enfantine et le degré
-primaire ainsi que pour le degré secondaire I.
+Une fois par an, le maître ou la maîtresse de classe invite les parents et en
+règle générale l’élève à un entretien.
 2
 
-Le dossier d’évaluation contient les rapports d’évaluation et les dates d’entrée
-à l’école et de changement d’école de l’élève.
+Il ou elle mène l’entretien avec les parents et invite éventuellement d’autres
+enseignants et enseignantes à y assister.
 3
 
-Le maître ou la maîtresse de classe gère le dossier d’évaluation.
-
+L’entretien sert à informer les parents des progrès scolaires et de l’attitude de
+l’élève, en particulier de son comportement social.
 4
 
-Il ou elle transmet le dossier d’évaluation à l’élève à la fin du degré primaire et
-du degré secondaire I.
-5
-
-La direction de la dernière école fréquentée par l’élève à la fin de chaque degré conserve les données pendant 15 ans à compter de son départ.
+L’entretien repose sur les observations du corps enseignant, sur les travaux
+et les autoévaluations de l’élève ainsi que, le cas échéant, sur le rapport de bi lan ou sur le rapport d’évaluation.
 Art. 14
-Documents
+Date de l’entretien avec les parents
 1
-La Direction de l’instruction publique fournit les documents suivants:
+A l’école enfantine et au degré primaire, l’entretien avec les parents a lieu
+pendant la seconde moitié du premier semestre.
+2
+
+Au degré secondaire I, le maître ou la maîtresse de classe peut choisir librement la date de l’entretien avec les parents.
+Art. 15
+Décisions d’orientation
+1
+Les décisions d’orientation concernent en particulier
 a
 b
 c
 d
+
+le passage dans l’année scolaire suivante ou le semestre suivant,
+le saut d’une année scolaire,
+la répétition d’une année scolaire,
+l’admission au programme d’introduction sur deux ans dans une classe
+régulière,
 e
-
-dossier d’évaluation,
-bilans des apprentissages,
-rapports d’évaluation,
-rapport de passage et
-fiche de passage.
+l’orientation vers une classe spéciale,
+f
+le retour dans une classe régulière après la fréquentation d’une classe
+spéciale,
+g
+le passage de l’école enfantine au degré primaire,
+h
+le passage du cycle élémentaire ou de la Basisstufe en 3 e année du degré
+primaire (5H),
+i
+l’orientation vers un type d’école ou un niveau du degré secondaire I,
+k
+le maintien dans un type d’école ou un niveau du degré secondaire I,
+l
+le passage dans un autre type d’école ou un autre niveau du degré secondaire I,
+m l’admission aux filières de formation subséquentes conformément à la législation correspondante.
 2
-L’utilisation de ces documents est obligatoire.
-
-5
+La direction d’école rend les décisions d’orientation.
 
 432.213.11
 
-2 Ecole enfantine, cycle élémentaire, Basisstufe
-Art. 15
-Evaluation
-1
-A l’école enfantine, au cycle élémentaire et dans la Basisstufe, un bilan des
-apprentissages est effectué chaque année.
+6
+
+2 Bilan des apprentissages à l’école enfantine
+2.1 Partie germanophone du canton
 Art. 16
-Passage de l’école enfantine au degré primaire
 1
-En règle générale, les élèves entrent en 1re année du degré primaire après
-avoir effectué deux années d’école enfantine.
-2
+Un entretien est organisé chaque année afin de dresser un bilan des apprentissages.
 
-Un bilan des apprentissages est établi en vue du passage de l’école enfantine
-à la 1re année du degré primaire.
-Passage du cycle élémentaire ou de la Basisstufe en 3 e année du
-degré primaire
-1
-En règle générale, les élèves entrent en 3e année du degré primaire après
-avoir effectué quatre années au cycle élémentaire ou dans la Basisstufe.
+2.2 Partie francophone du canton
 Art. 17
-
-2
-
-Un rapport d’évaluation au sens de l’article 28 est établi en vue du passage
-du cycle élémentaire ou de la Basisstufe à la 3e année du degré primaire.
-
-3 Degré primaire et degré secondaire I
-Art. 18
-Compétences
 1
-L’évaluation des compétences se traduit par des appréciations et, à partir de
-la 3e année du degré primaire, aussi par des notes.
+Un rapport est établi chaque année afin de dresser un bilan des apprentissages. En première année d’école enfantine (1H), le bilan peut être dressé oralement lors de l’entretien avec les parents.
 2
 
-Critères appliqués pour les appréciations dans la partie germanophone du
-canton:
+Ce rapport porte sur les domaines disciplinaires ainsi que sur l’attitude face
+au travail et à l’apprentissage et le comportement social.
+3
+
+Les compétences en matière d’établissement, de consultation et de restitution
+de ce rapport se fondent sur les dispositions relatives au rapport d’évaluation.
+
+3 Evaluation au degré primaire et au degré secondaire I
+3.1 Ensemble du canton
+Art. 18
+Objectif de l’évaluation
+1
+L’évaluation a pour objectif
+a
+b
+c
+
+de donner à l’élève tout au long de sa scolarité des informations qui
+l’aident à faire des progrès (évaluation formative);
+de donner à l’élève des informations qui lui permettent de tirer un bilan et
+de faire le point (évaluation sommative);
+d’évaluer le travail de l’élève dans la perspective de son futur parcours
+scolaire (évaluation pronostique).
+
+Art. 19
+Exceptions concernant l’évaluation
+1
+La direction d’école peut déroger aux prescriptions de l’évaluation lorsque de
+justes motifs l’exigent et que les parents ont donné leur accord.
+
+7
+
+432.213.11
+
+Art. 20
+Objectifs d’apprentissage individuels
+1
+L’autorisation de recourir à des objectifs d’apprentissage individuels est octroyée conformément à l’ordonnance du 19 septembre 2007 régissant les mesures pédagogiques particulières à l’école obligatoire (OMPP)1).
+2
+
+Sont différenciés
+
+a
+
+les objectifs d’apprentissage individuels élevés pour les élèves qui obtiennent en permanence des résultats nettement supérieurs aux objectifs
+d’apprentissage et
+b
+les objectifs d’apprentissage individuels revus à la baisse pour les élèves
+qui sont loin, de façon répétée et prolongée, d’atteindre les objectifs d’apprentissage.
+3
+Il appartient à la direction d’école de reconsidérer périodiquement les mesures prescrites.
+Art. 21
+
+Evaluation des compétences disciplinaires en cas d’objectifs d’apprentissage individuels
+1
+L’évaluation des compétences disciplinaires des élèves qui ont des objectifs
+d’apprentissage individuels se fonde sur les dispositions relatives à l’évaluation
+dans la partie du canton concernée et porte sur la maîtrise des objectifs d’apprentissage individuels dans la ou les disciplines concernées.
+2
+
+Ce type d’évaluation est signalé par un astérisque (*) dans le rapport d’évaluation avec un renvoi à un rapport complémentaire.
+3
+
+Avec l’accord des parents, il peut être renoncé aux notes si des objectifs d’apprentissage individuels revus à la baisse ont été fixés.
+4
+
+Pour les élèves qui suivent un enseignement basé sur des objectifs d’apprentissage individuels revus à la baisse, les objectifs d’apprentissage de l’année
+scolaire suivie sont considérés comme non atteints.
+
+3.2 Partie germanophone du canton
+Art. 22
+Formes d’évaluation
+1
+L’évaluation se traduit par des appréciations ou des commentaires et, à partir
+de la 3e année du degré primaire, aussi par des notes. L’évaluation du français
+se traduit par des appréciations en 3e année du degré primaire et par des notes
+à compter de la 4e année du degré primaire.
+1)
+
+RSB 432.271.1
+
+432.213.11
+
+8
+
+Art. 23
+Critères
+1
+Les appréciations se fondent sur les critères suivants:
 a
 b
 c
@@ -291,8 +419,231 @@ très bien,
 bien,
 suffisant,
 insuffisant.
+2
+Les notes se fondent sur les critères suivants:
+Note
+
+Atteinte des objectifs Résolution d’exerd’apprentissage
+cices
+
+Atteinte des niveaux
+de compétences selon le plan d’études
+
+6 très bien
+
+atteint facilement les
+résout avec succès
+objectifs d’apprentisdes exercices difficiles
+sage exigeants dans la
+plupart des domaines
+de compétences
+
+atteint les niveaux de
+compétences attendus
+pour l’échéance donnée1) et dispose de
+compétences plus développées dans certains domaines
+
+5 bien
+
+atteint les objectifs
+d’apprentissage dans
+tous les domaines de
+compétences, y compris parfois des objectifs d’apprentissage
+exigeants
+
+résout en partie avec
+succès des exercices
+difficiles
+
+atteint les niveaux de
+compétences attendus
+pour l’échéance donnée2) dans tous les domaines de compétences
+
+4 suffisant
+
+atteint les objectifs
+d’apprentissage fondamentaux dans la plupart des domaines de
+compétences
+
+résout de manière satisfaisante des exercices à exigences élémentaires
+
+atteint les niveaux de
+compétences attendus
+pour l’échéance donnée3) dans la plupart
+des domaines de compétences
+
+1)
+
+2)
+
+3)
+
+Les attentes fondamentales valent à la fin de la 2 e et de la 6e année du degré primaire et à la fin
+de la 3e année du degré secondaire I.
+Les attentes fondamentales valent à la fin de la 2 e et de la 6e année du degré primaire et à la fin
+de la 3e année du degré secondaire I.
+Les attentes fondamentales valent à la fin de la 2 e et de la 6e année du degré primaire et à la fin
+de la 3e année du degré secondaire I.
+
+9
+
+432.213.11
+
+Note
+
+Atteinte des objectifs Résolution d’exerd’apprentissage
+cices
+
+Atteinte des niveaux
+de compétences selon le plan d’études
+
+3 insuffisant
+
+n’atteint pas les objectifs d’apprentissage
+fondamentaux dans
+plusieurs domaines de
+compétences
+
+résout de manière insatisfaisante des exercices à exigences élémentaires
+
+n’atteint pas les niveaux de compétences
+attendus pour
+l’échéance donnée1)
+dans plusieurs domaines de compétences
+
+2 faible
+
+n’atteint pas les objectifs d’apprentissage
+fondamentaux dans la
+plupart des domaines
+de compétences
+
+ne résout presqu’aucun exercice à exigences élémentaires
+
+n’atteint pas les niveaux de compétences
+attendus pour
+l’échéance donnée2)
+dans la plupart des domaines de compétences
+
+1 très faible
+
+n’atteint les objectifs
+ne résout aucun exerd’apprentissage fonda- cice à exigences élémentaux dans aucun
+mentaires
+des domaines de compétences
+
+n’atteint les niveaux de
+compétences attendus
+pour l’échéance donnée3) dans aucun des
+domaines de compétences
+
 3
-Critères appliqués pour les appréciations dans la partie francophone du canton:
+
+Les notes sont attribuées par points et demi-points. 6 est la meilleure note et
+1 la moins bonne. Les notes inférieures à 4 indiquent que les résultats sont insuffisants.
+Art. 24
+Rapport d’évaluation
+1
+Le maître ou la maîtresse de classe établit le rapport d’évaluation avec le
+concours des autres enseignants et enseignantes de la classe.
+2
+
+a
+b
+1)
+
+2)
+
+3)
+
+Le rapport d’évaluation contient les informations nécessaires concernant
+le nombre d’années scolaires suivies et le programme de l’année scolaire
+écoulée,
+l’enseignement suivi (type d’école),
+Les attentes fondamentales valent à la fin de la 2 e et de la 6e année du degré primaire et à la fin
+de la 3e année du degré secondaire I.
+Les attentes fondamentales valent à la fin de la 2 e et de la 6e année du degré primaire et à la fin
+de la 3e année du degré secondaire I.
+Les attentes fondamentales valent à la fin de la 2 e et de la 6e année du degré primaire et à la fin
+de la 3e année du degré secondaire I.
+
+432.213.11
+
+10
+
+c
+d
+e
+
+le cas échéant, les cours de langue et de culture d’origine (LCO),
+l’entretien de bilan,
+l’évaluation des compétences dans les disciplines obligatoires durant l’année scolaire écoulée,
+f
+l’enseignement facultatif,
+g
+le cas échéant, le rapport complémentaire,
+h
+la ou les décisions d’orientation,
+i
+les absences et les dispenses énoncées à l’article 11 de l’ordonnance de
+Direction du 16 mars 2007 sur les absences et les dispenses à l’école
+obligatoire (ODAD)1).
+3
+Dans le rapport d’évaluation délivré à la fin de la 2 e année du degré primaire,
+les compétences disciplinaires sont évaluées de sorte à indiquer si l’élève satisfait ou non aux attentes fondamentales fixées dans le plan d’études.
+4
+
+Dans le rapport d’évaluation délivré à la fin de la 4 e, de la 5e et de la 6e année
+du degré primaire ainsi qu’à la fin de la 1 re, de la 2e et de la 3e année du degré
+secondaire I, les compétences disciplinaires sont évaluées au moyen de notes
+dans l’optique d’une évaluation globale (exception faite des domaines «Medien
+und Informatik» et «Ethik, Religionen, Gemeinschaft»).
+5
+
+Un rapport complémentaire est établi, si des informations supplémentaires
+sont nécessaires, pour les élèves qui suivent un enseignement basé sur des
+objectifs d’apprentissage individuels.
+6
+
+La direction d’école valide le rapport d’évaluation sur proposition du maître ou
+de la maîtresse de classe.
+Art. 25
+
+Compétence en matière de rapport d’évaluation en cas de changement d’école
+1
+Lorsqu’un ou une élève change d’école après le 15 avril, le rapport d’évaluation est établi par la direction d’école dont dépendait l’élève.
+Art. 26
+Réception et restitution du rapport d’évaluation
+1
+Les parents, ainsi que l’élève, confirment qu’ils ont bien reçu le rapport d’évaluation et qu’ils en ont pris connaissance en y apposant leur signature.
+2
+
+L’élève rend le rapport d’évaluation au maître ou à la maîtresse de classe au
+début de l’année scolaire suivante.
+
+1)
+
+RSB 432.213.12
+
+11
+
+432.213.11
+
+3.3 Partie francophone du canton
+Art. 27
+Formes d’évaluation
+1
+L’évaluation se traduit par des appréciations assorties de commentaires si nécessaire et, à partir de la 3e année du degré primaire (5H), aussi par des notes.
+L’évaluation de l’allemand se traduit par des appréciations en 3e année du degré primaire (5H) et par des notes à compter de la 4 e année du degré primaire
+(6H).
+2
+
+L’attitude face au travail et à l’apprentissage ainsi que le comportement social
+sont évalués.
+Art. 28
+Critères
+1
+Les appréciations se fondent sur les critères suivants:
 a
 b
 c
@@ -302,527 +653,193 @@ atteint très largement les objectifs,
 atteint largement les objectifs,
 atteint les objectifs,
 n’atteint que partiellement les objectifs.
-
-432.213.11
-
-6
-
-4
-
-Les notes vont de 6 à 1 par demi-points, 6 étant la meilleure et 1 la moins
-bonne. En dessous de 4, elles signifient que les résultats sont insuffisants.
-5
-
-Signification des notes dans la partie germanophone du canton:
-
-Note
-6
-
-Très bien
-
-5
-
-Bien
-
-4
-
-Suffisant
-
-3
-
-Insuffisant
-
 2
-
-Faible
-
-1
-
-Très faible
-
+Les notes se fondent sur les critères suivants:
 6
 
-Objectifs atteints
-
-Objectifs pas atteints
-
-Signification des notes dans la partie francophone du canton:
-
-Note
-6
-
-L'élève atteint très largement les objectifs définis en allant très nettement au-delà des seuils
+L’élève atteint très largement les objectifs définis en allant très nettement
+au-delà des seuils minimaux fixés.
+5
+L’élève atteint largement les objectifs définis en allant au-delà des seuils
 minimaux fixés.
-
-5
-
-L'élève atteint largement les objectifs définis en
-allant au-delà des seuils minimaux fixés.
-
 4
-
-L'élève atteint les objectifs définis en satisfaisant aux seuils minimaux fixés.
-
+L’élève atteint les objectifs définis en satisfaisant aux seuils minimaux
+fixés.
 3
-
-L'élève n'atteint que partiellement les objectifs
-définis en se situant en dessous des seuils minimaux fixés.
-
+L’élève n’atteint que partiellement les objectifs définis en se situant légèrement en dessous des seuils minimaux fixés.
 2
-
-L'élève n'atteint pas la plupart des objectifs définis en se situant nettement en dessous des
-seuils minimaux fixés.
-
+L’élève n’atteint pas la plupart des objectifs définis en se situant nettement
+en dessous des seuils minimaux fixés.
 1
-
-L'élève n'atteint quasiment aucun des objectifs
-définis en se situant très nettement en dessous
-des seuils minimaux fixés.
-
-7
-
-432.213.11
-
-Art. 19
-Evaluation pendant le semestre
-1
-Objectifs de l’évaluation en cours de semestre dans la partie germanophone:
-a
-
-donner à l’élève tout au long de sa scolarité des informations lui permettant d’améliorer ses résultats;
-b
-donner à l’élève, sur la base de contrôles, des informations lui permettant
-de tirer un bilan et de faire le point;
-c
-évaluer le travail de l’élève dans la perspective de décisions d’orientation.
-2
-Objectifs de l’évaluation en cours de semestre dans la partie francophone:
-a
-
-concevoir l’enseignement de sorte à aider l’élève à atteindre les objectifs
-(évaluation formative);
-b
-établir le bilan des connaissances et des compétences acquises en vue
-des décisions de promotion (évaluation sommative);
-c
-évaluer le travail de l’élève dans la perspective de décisions d’orientation
-(évaluation pronostique).
+L’élève n’atteint presqu’aucun des objectifs définis en se situant très nettement en dessous des seuils minimaux fixés.
 3
-Dans la partie germanophone du canton, le bilan tiré de l’évaluation des résultats se traduit par
-des commentaires en 1re et en 2e année,
-des notes à partir de la 3e année, sous réserve de la lettre c,
-dans la discipline «français», des commentaires en 3e année et des notes
-à partir de la 4e année.
-4
-Dans la partie francophone du canton, l’évaluation sommative se traduit par
-a
-b
-c
-
-a
-b
-c
-
-des appréciations, assorties de commentaires si nécessaire, en 1 re et en
-2e année du degré primaire,
-des notes à partir de la 3 e année du degré primaire, sous réserve de la
-lettre c,
-dans la discipline «allemand», des appréciations en 3 e année et des notes
-à partir de la 4e année.
-
-Art. 20
-Disciplines évaluées
-1
-Au degré primaire, toutes les disciplines obligatoires sont évaluées.
-2
-
-Au degré secondaire I de la partie germanophone du canton, toutes les disciplines obligatoires sont évaluées ainsi que les langues étrangères enseignées
-dans le cadre de l’enseignement facultatif.
-3
-
-Au degré secondaire I de la partie francophone du canton, toutes les disciplines obligatoires sont évaluées.
-
-432.213.11
-
-8
-
-Art. 21
-Attitude face au travail et à l’apprentissage
-1
-L’attitude face au travail et à l’apprentissage est évaluée:
-a
-
-dans les domaines «motivation, engagement personnel», «concentration,
-persévérance», «mise en pratique, soin», et «collaboration, autonomie»
-dans la partie germanophone,
-b
-dans les domaines «motivation», «soin» et «collaboration» dans la partie
-francophone.
-2
-L’évaluation porte sur la fréquence de l’attitude adoptée.
-Art. 22
-
-Formes d’évaluation selon les années scolaires dans le rapport
-d’évaluation
-1
-En 1re et en 2e années du degré primaire, l’évaluation revêt la forme suivante:
-a
-
-les compétences sont évaluées par discipline et par domaine du plan
-d’études;
-b
-l’attitude de l’élève face au travail et à l’apprentissage est évaluée de manière globale pour l’ensemble des disciplines.
-2
-De la 3e année du degré primaire à la dernière année du degré secondaire I,
-l’évaluation revêt la forme suivante:
-a
-b
-
-c
-
-d
-
-les compétences sont évaluées par discipline et par domaine du plan
-d’études;
-des notes sont attribuées, qui sont l’expression d’une évaluation globale
-des compétences par discipline et par domaine. Ce n’est pas le cas en 3 e
-année du degré primaire pour la discipline «français » dans la partie germanophone du canton et la discipline «allemand » dans la partie francophone;
-dans la partie germanophone du canton, l’évaluation est interdisciplinaire
-et porte sur l’attitude de l’élève face au travail et à l’apprentissage au
-moins dans les disciplines «allemand», «français», «mathématiques» et
-«Natur-Mensch-Mitwelt». Une remarque est apportée dans le rapport
-d’évaluation si l’attitude de l’élève face au travail et à l’apprentissage est
-nettement différente dans une discipline et dans l’un de ses domaines;
-dans la partie francophone du canton, l’évaluation est interdisciplinaire et
-porte sur l’attitude de l’élève face au travail et à l’apprentissage dans
-toutes les disciplines obligatoires. Une remarque est apportée dans le
-rapport d’évaluation si l’attitude de l’élève face au travail et à l’apprentissage est nettement différente dans une discipline ou dans l’un de ses domaines.
-
-9
-
-432.213.11
-
-Art. 23
-Objectifs d’apprentissage individuels (OAI)
-1
-L’autorisation de recourir à des objectifs d’apprentissage individuels est octroyée conformément à l’ordonnance du 19 septembre 2007 régissant les mesures pédagogiques particulières à l’école obligatoire (OMPP)1).
-2
-
-Sont distingués
-
-a
-
-les objectifs d’apprentissage individuels revus à la baisse (OAIr) pour les
-élèves qui, de façon prolongée, sont loin d’atteindre les objectifs d’apprentissage, et
-b
-les objectifs d’apprentissage individuels élevés (OAIe) pour les élèves qui
-obtiennent en permanence des résultats nettement supérieurs aux objectifs d’apprentissage.
-3
-Il appartient à la direction d’école de reconsidérer périodiquement la mesure
-prescrite.
-Art. 24
-Evaluation des compétences à partir d’OAI
-1
-L’évaluation est effectuée conformément aux articles 18 et 19 et porte sur la
-maîtrise des objectifs d’apprentissage individuels dans la discipline ou le domaine ou dans les disciplines ou les domaines concernés. Ce type d’évaluation
-est signalé par un astérisque dans le rapport d’évaluation avec un renvoi à un
-rapport complémentaire.
-Art. 25
-Objectifs d’apprentissage individuels revus à la baisse
-1
-Avec l’accord des parents, il peut être renoncé aux notes si des objectifs d’apprentissage individuels revus à la baisse ont été fixés.
-2
-
-Pour les élèves qui suivent un enseignement basé sur des objectifs d’apprentissage individuels revus à la baisse, les objectifs d’apprentissage de l’année
-scolaire suivie sont considérés comme non atteints.
-Art. 26
-Rapport complémentaire
-1
-Un rapport complémentaire est établi pour les élèves qui suivent un enseignement basé sur des objectifs d’apprentissage individuels.
-2
-
-Le renvoi au rapport complémentaire figure dans la rubrique «Remarques »
-de l’évaluation des compétences du rapport d’évaluation.
-
-1)
-
-RSB 432.271.1
-
-432.213.11
-
-10
-
-Art. 27
-Exceptions concernant l’évaluation
-1
-La direction d’école peut déroger aux prescriptions de l’évaluation lorsque de
-justes motifs l’exigent et que les parents ont donné leur accord.
-Art. 28
+Les notes sont attribuées par points et demi-points. 6 est la meilleure note et
+1 la moins bonne. Les notes inférieures à 4 indiquent que les résultats sont insuffisants.
+Art. 29
 Rapport d’évaluation
 1
 Le maître ou la maîtresse de classe établit le rapport d’évaluation avec le
 concours des autres enseignants et enseignantes de la classe.
+
+432.213.11
 2
+
+12
 
 Le rapport d’évaluation contient les informations nécessaires concernant
 
 a
-b
-c
-d
-e
 
-l’année scolaire et le programme,
+le nombre d’années scolaires suivies et le programme de l’année scolaire
+écoulée,
+b
 l’enseignement suivi (type d’école),
+c
 le cas échéant, les cours de langue et de culture d’origine (LCO),
+d
 l’entretien avec les parents,
-au degré primaire, l’évaluation des compétences de l’élève ainsi que son
-attitude face au travail et à l’apprentissage durant l’année scolaire écoulée,
+e
+au degré primaire, l’évaluation des compétences dans les disciplines obligatoires ainsi que l’évaluation de l’attitude face au travail et à l’apprentissage durant l’année scolaire écoulée,
 f
-au degré secondaire I, l’évaluation des compétences de l’élève ainsi que
-son attitude face au travail et à l’apprentissage durant le semestre écoulé,
+au degré secondaire I, l’évaluation des compétences dans les disciplines
+obligatoires ainsi que l’évaluation de l’attitude face au travail et à l’apprentissage durant le semestre écoulé,
 g
-la décision ou les décisions d’orientation,
+l’enseignement facultatif,
 h
-les absences et les dispenses énoncées à l’article 11 de l’ordonnance de
-Direction du 16 mars 2007 sur les absences et les dispenses à l’école
-obligatoire (ODAD)1).
+le cas échéant, le rapport complémentaire,
+i
+la ou les décisions d’orientation,
+k
+les absences et les dispenses énoncées à l’article 11 ODAD 1).
 3
-La direction d’école valide le rapport d’évaluation sur proposition du maître ou
-de la maîtresse de classe.
-Art. 29
-Date de remise du rapport d’évaluation et restitution
-1
-Le rapport d’évaluation est remis
-a
-
-à la fin de chaque année scolaire du degré primaire ou pour la première
-fois lors du passage en 3e année du degré primaire si l’élève fréquente le
-cycle élémentaire ou la Basisstufe.
-b
-à la fin de chaque semestre du degré secondaire I.
-2
-Lorsqu’un élève change d’école après le 15 mai ou le 1er décembre, le rapport
-d’évaluation est établi par la direction d’école dont dépendait l’élève.
-3
-
-Les parents, ainsi que l’élève, confirment qu’ils ont bien reçu le rapport d’évaluation et qu’ils en ont pris connaissance en y apposant leur signature.
+Dans le rapport d’évaluation délivré à la fin de la 1 re et de la 2e année du degré primaire (3H et 4H), les compétences disciplinaires sont évaluées au
+moyen d’appréciations assorties de commentaires si nécessaire.
 4
 
-L’élève rend le rapport d’évaluation au maître ou à la maîtresse de classe au
-début du semestre suivant.
+Dans le rapport d’évaluation délivré à la fin des autres années du degré primaire ainsi qu’à la fin de chaque semestre du degré secondaire I, les compé tences disciplinaires sont évaluées au moyen de notes dans l’optique d’une
+évaluation globale. A la fin de la 3e année du degré primaire (5H), la discipline
+«allemand» est évaluée au moyen d’appréciations.
+5
+
+Dans les disciplines obligatoires, l’attitude face au travail et à l’apprentissage
+est évaluée de manière interdisciplinaire dans les domaines «motivation»,
+«soin» et «collaboration» sur la base de la fréquence de l’attitude adoptée. Une
+remarque est apportée dans le rapport d’évaluation si l’attitude de l’élève face
+au travail et à l’apprentissage est nettement différente dans une discipline ou
+dans un domaine disciplinaire.
+6
+
+Un rapport complémentaire est établi pour les élèves qui suivent un enseignement basé sur des objectifs d’apprentissage individuels.
+7
+
+La direction d’école valide le rapport d’évaluation sur proposition du maître ou
+de la maîtresse de classe.
+
 1)
 
 RSB 432.213.12
-
-11
-
-432.213.11
-
-4 Promotions au degré primaire
-Art. 30
-1
-En principe, les élèves passent dans l’année scolaire suivante.
-2
-
-Lorsque l’élève n’obtient pas des résultats suffisants dans la majorité des disciplines obligatoires et qu’une orientation vers une classe spéciale n’est pas indiquée, il ou elle répète l’année scolaire. La direction d’école peut toutefois autoriser le passage dans l’année scolaire suivante si l’attitude face au travail et à
-l’apprentissage le justifie.
-
-5 Passage au degré secondaire I
-5.1 Généralités
-Art. 31
-Objectif
-1
-L’objectif de la procédure de passage est d’orienter les élèves vers le type
-d’école et, le cas échéant, le niveau du degré secondaire I correspondant à
-leurs aptitudes et à leur développement présumé et dans lesquels ils pourront
-le mieux progresser.
-Art. 32
-Dérogation à la procédure de passage
-1
-La direction d’école peut déroger aux prescriptions de la procédure de passage lorsque de justes motifs l’exigent et que les parents ont donné leur accord.
-Art. 33
-Objectivation de l’évaluation
-1
-Les enseignants et les enseignantes de 6e année du degré primaire d’une
-zone de recrutement d’une école du degré secondaire I organisent des travaux
-d’évaluation comparative pendant l’enseignement régulier.
-2
-
-Les travaux d’évaluation comparative leur servent à vérifier leurs critères
-d’évaluation.
-3
-
-Les enseignants et enseignantes des écoles primaires d’où proviennent les
-élèves et des écoles du degré secondaire qui accueillent les élèves collaborent
-à la planification, au développement et à l’analyse des travaux d’évaluation
-comparative.
-Art. 34
-Partage d’expériences
-1
-Les enseignants et les enseignantes de la 5e et de la 6e années du degré primaire partagent régulièrement leurs expériences.
-
-432.213.11
-
-12
-
-2
-
-Au premier semestre, les enseignants et les enseignantes du degré secondaire I informent les enseignants et les enseignantes du degré primaire des résultats des élèves. Cette information est donnée conformément aux critères du
-rapport de passage.
-Art. 35
-Elèves soumis à la procédure
-1
-Tous les élèves de la 6e année du degré primaire doivent être soumis à la procédure de passage.
-Art. 36
-Rapport de passage
-1
-Le maître ou la maîtresse de classe établit le rapport de passage avec le
-concours des autres enseignants et enseignantes de la classe.
-2
-
-a
-b
-c
-d
-e
-f
-g
-h
-
-Le rapport de passage contient
-le nom de l’école,
-les coordonnées de l’élève,
-la classe,
-l’année effective,
-l’évaluation du semestre écoulé,
-le cas échéant le rapport complémentaire,
-la date de son émission et
-la signature du maître ou de la maîtresse de classe.
-
-Art. 37
-Conditions d’orientation
-1
-L’élève est orienté vers un type d’école du degré secondaire I sur la base de
-l’estimation de son développement présumé.
-2
-
-Dans la partie germanophone du canton, l’estimation du développement présumé de l’élève se fonde sur
-a
-
-b
-c
-
-l’évaluation de l’attitude face au travail et à l’apprentissage dans toutes les
-disciplines et l’évaluation des compétences dans les disciplines «allemand», «français» et «mathématiques»; sont en particulier déterminants
-le rapport d’évaluation de la 5 e année du degré primaire et le rapport de
-passage,
-les observations des parents et
-l’autoévaluation de l’élève.
 
 13
 
 432.213.11
 
-3
+Art. 30
 
-Dans la partie francophone du canton, l’estimation du développement présumé de l’élève se fonde sur l’évaluation de l’attitude face au travail et à l’appren tissage dans toutes les disciplines et l’évaluation des compétences dans les
-disciplines «français», «allemand» et «mathématiques»; le rapport de passage
-et le rapport d’évaluation de la 6e année du degré primaire sont en particulier
-déterminants.
-Art. 38
-Rapport et fiche de passage
+Compétence en matière de rapport d’évaluation en cas de changement d’école
 1
-En 6e année du degré primaire, le maître ou la maîtresse de classe transmet
-aux parents, dès la mi-janvier,
+Lorsqu’un ou une élève change d’école après le 15 avril au degré primaire ou
+après le 1er décembre au degré secondaire I, le rapport d’évaluation est établi
+par la direction d’école dont dépendait l’élève.
+Art. 31
+Réception et restitution du rapport d’évaluation
+1
+Les parents, ainsi que l’élève, confirment qu’ils ont bien reçu le rapport d’évaluation et qu’ils en ont pris connaissance en y apposant leur signature.
+2
+
+L’élève rend le rapport d’évaluation au maître ou à la maîtresse de classe au
+début de l’année scolaire suivante ou du semestre suivant.
+
+4 Promotions au degré primaire
+Art. 32
+1
+En principe, les élèves passent dans l’année scolaire suivante.
+2
+
+Lorsque l’élève n’obtient pas des résultats suffisants dans la majorité des disciplines obligatoires et qu’une orientation vers une classe spéciale n’est pas indiquée, il ou elle répète l’année scolaire. La direction d’école peut toutefois autoriser le passage dans l’année scolaire suivante si
 a
 b
 
-le rapport de passage et
-dans la partie germanophone du canton, la fiche de passage, qui comprend l’orientation de l’élève du point de vue de ses enseignants et enseignantes et de son propre point de vue;
-c
-dans la partie francophone du canton, la fiche de passage, qui comprend
-l’orientation provisoire de l’élève du point de vue de ses enseignants et
-enseignantes. Cette orientation provisoire ne peut pas faire l’objet d’un recours.
-2
-Dans la partie germanophone du canton, les parents complètent la fiche de
-passage par leur point de vue sur l’orientation de l’élève.
-3
+dans la partie germanophone du canton: il est fondé de penser que l’élève
+peut satisfaire aux exigences de l’année scolaire suivante;
+dans la partie francophone du canton : l’attitude globale de l’élève face au
+travail et à l’apprentissage le justifie.
 
-Dans la partie francophone du canton, les parents et l’élève complètent la
-fiche de passage par leur point de vue sur l’orientation provisoire de l’élève.
-4
-
-Dans la partie francophone du canton, la fiche de passage est transmise aux
-parents à la fin du deuxième semestre de la 6e année du degré primaire.
-Art. 39
-Entretien de passage
+5 Passage au degré secondaire I
+5.1 Ensemble du canton
+Art. 33
+Objectif de la procédure de passage
 1
-En 6e année du degré primaire, le maître ou la maîtresse de classe organise,
-avant la mi-février, un entretien de passage avec les parents et l’élève et, le
-cas échéant, avec le concours d’autres enseignants et enseignantes.
-2
-
-Dans la partie germanophone du canton, l’entretien de passage a pour objectif d’aboutir à une proposition d’orientation commune.
-3
-
-Dans la partie germanophone du canton, le maître ou la maîtresse de classe
-complète la fiche de passage par la proposition d’orientation commune destinée à la direction d’école.
-4
-
-Dans la partie francophone du canton, l’entretien de passage a pour objectif
-de donner aux parents et à l’élève des informations sur l’orientation provisoire
-et le semestre probatoire.
+L’objectif de la procédure de passage est d’orienter les élèves vers le type
+d’école et, le cas échéant, le niveau du degré secondaire I qui correspondent le
+mieux à leurs aptitudes et à leur développement présumé.
+Art. 34
+Dérogation
+1
+La direction d’école peut déroger aux prescriptions de la procédure de passage lorsque de justes motifs l’exigent et que les parents ont donné leur accord.
 
 432.213.11
 
 14
 
-5
-
-Dans la partie francophone du canton, le semestre probatoire a lieu au
-deuxième semestre de la 6e année du degré primaire et sert à confirmer l’orientation provisoire.
-6
-
-Dans la partie francophone du canton, un deuxième entretien avec les parents a lieu si, à la suite du semestre probatoire, l’élève doit être orienté vers
-un niveau aux exigences plus élevées ou moins élevées.
-Art. 40
-Décision d’orientation
+Art. 35
+Elèves soumis à la procédure
 1
-La direction d’école responsable de la 6e année du degré primaire décide de
-l’orientation de l’élève vers un type d’école et, le cas échéant, un niveau du degré secondaire I sur la base de la fiche de passage.
+Tous les élèves de la 6e année du degré primaire (8H) sont soumis à la procédure de passage.
+Art. 36
+Echange d’expériences
+1
+Au premier semestre, les enseignants et les enseignantes du degré secondaire I informent les enseignants et les enseignantes du degré primaire des résultats des élèves.
+2
+
+Cette information est donnée conformément aux critères du rapport de passage.
 
 5.2 Partie germanophone du canton
-Art. 41
-Examen de contrôle
+Art. 37
+Rapport de passage
 1
-Lorsqu’aucune proposition commune d’orientation ne peut être faite, les parents peuvent inscrire leur enfant à un examen de contrôle auprès de la direction d’école au plus tard le 20 février.
+Le maître ou la maîtresse de classe établit le rapport de passage avec le
+concours des autres enseignants et enseignantes de la classe à la fin du premier semestre de la 6e année du degré primaire.
 2
 
-L’examen de contrôle évalue les compétences de l’élève dans les disciplines
-«allemand», «français» et «mathématiques».
-3
+Le rapport de passage contient les informations nécessaires concernant
 
-Le résultat de l’examen de contrôle est déterminant pour la décision d’orientation.
+a
+
+le nombre d’années scolaires suivies et le programme de l’année scolaire
+écoulée,
+b
+l’évaluation des compétences disciplinaires en allemand, français et mathématiques durant le semestre écoulé,
+c
+l’évaluation des compétences personnelles dans toutes les disciplines durant le semestre écoulé,
+d
+le cas échéant, le rapport complémentaire établi en cas de circonstances
+particulières.
+3
+Les compétences disciplinaires sont évaluées au moyen des appréciations
+«très bien», «bien», «suffisant» et «insuffisant», les critères relatifs aux notes
+(art. 23, al. 2) étant déterminants.
 4
 
-Si les parents n’ont pas retiré l’inscription de leur enfant dans les délais ou si
-l’épreuve est interrompue sans justes motifs, la totalité de l’examen est considérée comme non réussie.
-5
+Les compétences personnelles sont évaluées selon leur caractère manifeste.
 
-S’il existe un juste motif comme un accident ou une maladie, l’élève est invité
-à passer un examen de rattrapage.
-Art. 42
-Décision d’orientation
+Art. 38
+Fiche de passage: appréciation du corps enseignant et de l’élève
 1
-Dans les écoles à enseignements coordonnés, l’orientation vers une école
-générale, une école secondaire ou un niveau spécial de l’école secondaire se
-fait dans les disciplines «allemand», «français» et «mathématiques».
+Sur la base du rapport d’évaluation établi à la fin de la 5e année du degré primaire ainsi que du rapport de passage, le maître ou la maîtresse de classe estime le développement présumé de l’élève et oriente celui-ci ou celle-ci vers un
+type d’école et, le cas échéant, un niveau du degré secondaire I.
 2
 
-Quiconque est orienté vers une école secondaire ou un niveau spécial de
-l’école secondaire dans au moins deux des trois disciplines «allemand», «français» ou «mathématiques» est considéré comme un ou une élève du type
-d’école correspondant.
+L’élève complète cette appréciation par sa propre estimation.
 
 15
 
@@ -830,139 +847,316 @@ d’école correspondant.
 
 3
 
-La décision doit être notifiée aux parents fin mars au plus tard. Si l’élève
-passe l’examen de contrôle, la décision est notifiée aux parents au plus tard à
-mi-avril.
+Le maître ou la maîtresse de classe établit une fiche de passage en conséquence.
+Art. 39
 
-5.3 Partie francophone du canton
-Art. 43
-Décision d’orientation
+Remise des documents aux parents et complément par les parents
 1
-L’orientation vers le niveau C (exigences élémentaires), le niveau B (exigences moyennes) ou le niveau A (exigences élevées) se fait dans les disciplines «français», «allemand» et «mathématiques».
+A la fin du premier semestre de la 6e année du degré primaire, le maître ou la
+maîtresse de classe transmet aux parents
+a
+b
+
+le rapport de passage et
+la fiche de passage, qui comprend l’orientation de l’élève du point de vue
+de ses enseignants et enseignantes et de son propre point de vue.
+2
+Les parents complètent la fiche de passage par leur point de vue sur l’orientation de l’élève.
+Art. 40
+Entretien de passage et critères pour la proposition d’orientation
+1
+En 6e année du degré primaire, le maître ou la maîtresse de classe organise,
+avant la mi-février, un entretien de passage avec les parents et l’élève et, le
+cas échéant, avec le concours d’autres enseignants et enseignantes.
 2
 
-L’orientation vers une section se fait conformément à l’article 55.
-
+L’entretien de passage peut remplacer l’entretien de bilan réalisé en 6 e année
+du degré primaire.
 3
 
-La décision provisoire doit être notifiée aux parents fin février au plus tard.
-
+L’entretien de passage a pour objectif d’aboutir à une proposition commune
+d’orientation vers un type d’école du degré secondaire I.
 4
 
-La décision définitive doit être notifiée aux parents fin juin au plus tard.
+La proposition d’orientation est établie sur la base de l’estimation du développement présumé de l’élève.
+5
 
-6 Degré secondaire I
-6.1 Partie germanophone du canton
-Art. 44
-Semestre probatoire
+a
+b
+c
+
+L’estimation du développement présumé de l’élève se fonde sur
+l’évaluation de l’enseignant ou de l’enseignante (art. 39, al. 1),
+les observations des parents et
+l’autoévaluation de l’élève.
+
+Art. 41
+Proposition commune d’orientation
 1
-Le premier semestre de la 7e année scolaire est considéré comme semestre
-probatoire pour les élèves des classes secondaires et des classes secondaires
-spéciales ainsi que pour les élèves suivant certaines disciplines au niveau de
-l’école secondaire ou de l’école secondaire spéciale.
+Si l’entretien de passage débouche sur une proposition commune d’orientation, le maître ou la maîtresse de classe complète la fiche de passage en
+conséquence.
 2
 
-La direction d’école prend la décision d’orientation sur la base de l’évaluation
-du semestre probatoire. Pour le reste, les conditions régissant les décisions
-d’orientation au degré secondaire I s’appliquent par analogie.
-Art. 45
-Admission après la 7e année scolaire
-1
-Les élèves des écoles générales peuvent répéter leur 7e année scolaire à
-l’école secondaire lorsqu’il est fondé de penser qu’ils peuvent satisfaire aux
-exigences élevées de l’enseignement qui y est dispensé.
-2
-
-Lorsque l’élève est orienté vers l’école secondaire, il suit l’enseignement de
-toutes les disciplines au niveau de l’école secondaire durant le premier semestre de la 7e année scolaire à répéter.
-3
-
-L’article 44 vaut pour les décisions d’orientation à la fin du semestre proba toire.
+Le maître ou la maîtresse de classe transmet la fiche de passage à la direction d’école pour décision au sujet de l’orientation de l’élève.
 
 432.213.11
 
 16
 
+Art. 42
+Absence de proposition commune d’orientation
+1
+Lorsqu’aucune proposition commune d’orientation ne peut être faite, les parents peuvent inscrire leur enfant auprès de la direction d’école au plus tard le
+20 février en vue d’un examen de contrôle.
+2
+
+Si les parents renoncent à l’examen de contrôle, le maître ou la maîtresse de
+classe transmet la fiche de passage à la direction d’école pour décision au sujet de l’orientation de l’élève.
+Art. 43
+Examen de contrôle
+1
+L’examen de contrôle évalue les compétences disciplinaires de l’élève dans
+les disciplines «allemand», «français» et «mathématiques».
+2
+
+Le résultat de l’examen de contrôle est déterminant pour la décision de passage.
+Art. 44
+
+Interruption de l’examen de contrôle, absence et examen de rattrapage
+1
+Si les parents n’ont pas inscrit leur enfant dans les délais ou si l’épreuve est
+interrompue sans juste motif, il est admis que les parents et l’élève ont renoncé
+à l’examen de contrôle.
+2
+
+S’il existe un juste motif comme un accident ou une maladie, l’élève est invité ou invitée à passer un examen de rattrapage.
+Art. 45
+Décision de passage
+1
+L’orientation vers une école générale, une école secondaire ou un niveau
+spécial de l’école secondaire se fait dans les disciplines «allemand», «français» et «mathématiques».
+2
+
+Quiconque est orienté vers une école secondaire ou un niveau spécial de
+l’école secondaire dans au moins deux des trois disciplines «allemand», «français» et «mathématiques» est considéré comme un ou une élève du type
+d’école correspondant.
+3
+
+L’élève est orienté ou orientée vers le type «école générale» ou le type «école
+secondaire».
 4
 
-Lorsque le maintien à l’école secondaire n’est pas possible, en raison de la
-décision d’orientation prise à la fin du semestre probatoire, l’élève retourne
-dans la classe qu’il fréquentait auparavant.
+La direction d’école décide de l’orientation et du passage de l’élève et notifie
+sa décision aux parents
+a
+b
+
+d’ici mi-avril sur la base du résultat de l’examen de contrôle,
+d’ici fin mars dans les autres cas.
+
+17
+
+432.213.11
+
+5.3 Partie francophone du canton
 Art. 46
-Promotion au niveau de l’école secondaire
+Rapport de passage
 1
-Un ou une élève passe au semestre suivant s’il ou si elle obtient des notes insuffisantes dans au plus trois des disciplines ou des domaines définis à l’article
-20, alinéa 2 et s’il n’y a pas plus d’une note insuffisante dans les disciplines
+Le maître ou la maîtresse de classe établit le rapport de passage avec le
+concours des autres enseignants et enseignantes de la classe.
+2
+
+Le rapport de passage contient les informations nécessaires concernant
+
+a
+
+le nombre d’années scolaires suivies et le programme de l’année scolaire
+écoulée,
+b
+l’évaluation des compétences dans les disciplines «français», «allemand»
+et «mathématiques» durant le semestre écoulé,
+c
+l’évaluation de l’attitude face au travail et à l’apprentissage dans toutes les
+disciplines,
+d
+le cas échéant, le rapport complémentaire établi en cas de circonstances
+particulières.
+3
+Les compétences disciplinaires sont évaluées au moyen des appréciations
+«atteint très largement les objectifs», «atteint largement les objectifs», «atteint
+les objectifs» et «n’atteint que partiellement les objectifs», les critères relatifs
+aux notes (art. 28, al. 2) étant déterminants.
+4
+
+L’attitude face au travail et à l’apprentissage est évaluée dans les domaines
+«motivation», «soin» et «collaboration» sur la base de la fréquence de l’attitude
+adoptée.
+Art. 47
+Fiche de passage: appréciation du corps enseignant
+1
+Sur la base de l’évaluation figurant dans le rapport de passage, le maître ou
+la maîtresse de classe estime le développement présumé de l’élève et oriente
+provisoirement celui-ci ou celle-ci vers un type d’école et un niveau du degré
+secondaire I.
+2
+
+Il ou elle établit une fiche de passage en conséquence.
+
+Art. 48
+
+Remise des documents aux parents et complément par les parents et par l’élève
+1
+En 6e année du degré primaire (8H), le maître ou la maîtresse de classe
+transmet aux parents, à partir de la mi-janvier,
+a
+b
+
+le rapport de passage et
+la fiche de passage, qui comprend l’orientation provisoire de l’élève du
+point de vue de ses enseignants et enseignantes.
+
+432.213.11
+
+18
+
+2
+
+Les parents et l’élève complètent la fiche de passage par leur point de vue
+sur l’orientation de l’élève.
+Art. 49
+Entretien de passage et modalités de l’orientation provisoire
+1
+e
+En 6 année du degré primaire (8H), le maître ou la maîtresse de classe organise, avant la mi-février, un entretien de passage avec les parents et l’élève et,
+le cas échéant, avec le concours d’autres enseignants et enseignantes.
+2
+
+L’entretien de passage a pour objectif de donner aux parents et à l’élève des
+informations sur l’orientation provisoire.
+3
+
+L’orientation provisoire est établie sur la base de l’estimation du développement présumé de l’élève.
+4
+
+L’estimation du développement présumé de l’élève se fonde sur l’évaluation
+de l’enseignant ou de l’enseignante (art. 48, al. 1).
+5
+
+L’orientation provisoire doit être notifiée par écrit aux parents fin février au
+plus tard. Elle ne peut pas faire l’objet d’un recours.
+Art. 50
+Semestre probatoire
+1
+Le semestre probatoire a lieu au second semestre de la 6 e année du degré
+primaire (8H). Il sert à confirmer l’orientation provisoire.
+2
+
+Un deuxième entretien avec les parents a lieu si l’élève doit être orienté ou
+orientée vers un niveau aux exigences plus élevées ou moins élevées à la
+suite du semestre probatoire.
+Art. 51
+Décision de passage
+1
+Dans les disciplines «français», «allemand» et «mathématiques», l’orientation
+se fait vers le niveau C (exigences élémentaires), le niveau B (exigences
+moyennes) ou le niveau A (exigences élevées).
+2
+3
+
+L’orientation vers une section se fait conformément à l’article 60.
+
+La direction d’école statue sur l’orientation définitive fin juin au plus tard et notifie sa décision aux parents.
+
+19
+
+432.213.11
+
+6 Promotions au degré secondaire I
+6.1 Partie germanophone du canton
+Répétition d’une année avec changement de type d’école en 1 re
+année du degré secondaire I
+1
+Les élèves qui relèvent du type «école générale» peuvent répéter leur 1 re année du degré secondaire I dans le type «école secondaire» lorsqu’il est fondé
+de penser qu’ils peuvent satisfaire aux exigences élevées de l’enseignement
+qui y est dispensé.
+Art. 52
+
+2
+
+Lorsque l’élève est orienté vers le type «école secondaire», il ou elle suit l’enseignement de toutes les disciplines au niveau de l’école secondaire durant
+l’année à répéter.
+3
+
+Le passage dans l’année scolaire suivante à l’issue de l’année scolaire répétée est régi par les dispositions ordinaires relatives à la promotion dans le type
+«école secondaire».
+4
+
+Si l’élève ne peut pas rester dans le type «école secondaire» à l’issue de l’année scolaire répétée, il ou elle passe en 2e année du degré secondaire I dans
+le type «école générale».
+Art. 53
+Promotions dans le type «école secondaire»
+1
+Un ou une élève du type «école secondaire» ou du type «niveau spécial de
+l’école secondaire» est promue et passe dans l’année scolaire suivante du
+même type lorsque son rapport d’évaluation ne comporte pas plus de trois
+notes insuffisantes. Une seule note insuffisante est tolérée dans les disciplines
 «allemand», «français» et «mathématiques».
 2
 
-Lorsque l’élève ne remplit pas les conditions énoncées à l’alinéa 2 pendant
-deux semestres consécutifs, il ou elle passe dans le type d’école inférieur ou
-répète les deux derniers semestres du même type d’école.
-Art. 47
-Promotion au niveau de l’école générale
+Lorsque l’élève ne remplit pas ces conditions, il ou elle passe dans le type
+d’école inférieur ou répète la dernière année scolaire du même type d’école.
+Art. 54
+Promotions dans le type «école générale»
 1
-Lorsque l’élève n’obtient pas des notes suffisantes pendant deux semestres
-consécutifs dans la majorité des disciplines et domaines définis à l’article 20,
-alinéa 2, il ou elle répète les deux derniers semestres.
-Art. 48
+Un ou une élève du type «école générale» est promue et passe dans l’année
+scolaire suivante du même type lorsque la majorité des notes figurant dans son
+rapport d’évaluation sont suffisantes.
+2
+
+Lorsque l’élève ne remplit pas ces conditions, il ou elle répète la dernière année scolaire du même type d’école.
+
+432.213.11
+
+20
+
+Art. 55
 Passage dans un type d’école supérieur
 1
 Un ou une élève passe dans le type d’école supérieur lorsqu’il est fondé de
-penser qu’il ou elle peut satisfaire aux exigences de l’enseignement qui y est
-dispensé.
-Art. 49
+penser qu’il ou elle peut satisfaire aux exigences plus élevées de l’enseignement qui y est dispensé.
+Art. 56
 
 Changement de niveau et de type d’école dans les écoles ayant
 des enseignements coordonnés
 1
-Lorsque l’élève n’obtient pas de note suffisante pendant deux semestres
-consécutifs dans l’une des disciplines «allemand», «français» ou «mathématiques», il ou elle passe, dans la discipline correspondante,
+Lorsque l’élève n’a pas de note suffisante à la fin de l’année scolaire dans
+l’une des disciplines «allemand», «français» et «mathématiques», il ou elle
+passe, dans la discipline correspondante,
 a
 b
 
 du niveau secondaire spécial au niveau secondaire ou
 du niveau secondaire au niveau général.
 2
-Quiconque est orienté vers le niveau secondaire ou le niveau secondaire spécial dans au moins deux des disciplines «allemand», «français» ou «mathématiques» et remplit les conditions énoncées à l’article 46, alinéa 1 est considéré
+Quiconque est orienté vers le niveau secondaire ou le niveau secondaire spécial dans au moins deux des disciplines «allemand», «français» et «mathématiques» et remplit les conditions énoncées à l’article 53, alinéa 1 est considéré
 comme élève du type d’école correspondant.
 3
 
-Un ou une élève passe, pour une discipline, dans le niveau scolaire supérieur
-lorsqu’il est fondé de penser qu’il ou elle peut satisfaire aux exigences de l’enseignement qui y est dispensé.
-
-17
-
-432.213.11
-
-Art. 50
+Un ou une élève passe dans le niveau scolaire supérieur d’une discipline lorsqu’il est fondé de penser qu’il ou elle peut satisfaire aux exigences plus élevées de l’enseignement qui y est dispensé.
+Art. 57
 Cas particuliers
 1
-La direction d’école peut déroger aux dispositions des articles 46 à 49 pour
+La direction d’école peut déroger aux dispositions des articles 52 à 56 pour
 de justes motifs.
-Art. 51
-Préparation aux écoles moyennes
+Art. 58
+Admission dans les filières de formation subséquentes
 1
-Lorsqu’il est fondé de penser qu’un ou une élève du secondaire atteint les objectifs d’apprentissage de la préparation aux écoles moyennes, la direction
-d’école l’autorise à suivre cette préparation.
-Art. 52
-Première année de la formation gymnasiale *
-1
-L’admission à la première année de la formation gymnasiale ainsi que les promotions et les possibilités de répétition sont régies par les dispositions de la législation sur les écoles moyennes. *
-Art. 53
-
-Ecole de commerce, école de maturité professionnelle et école de
-culture générale
-1
-L’admission dans une école de commerce ou dans une école de maturité professionnelle est régie par les dispositions de la législation sur la formation pro fessionnelle.
-2
-
-L’admission à une formation en école de culture générale est régie par les
-dispositions de la législation sur les écoles moyennes.
+L’admission aux filières de formation subséquentes est régie par la législation
+correspondante.
 
 6.2 Partie francophone du canton
-Art. 54
-Définition des sections
+Art. 59
+Type d’école
 1
 Le degré secondaire I se compose de trois sections:
 a
@@ -973,48 +1167,46 @@ section p = section préparant aux écoles de maturité,
 section m = section moderne,
 section g = section générale.
 
-Art. 55
-Orientation
+21
+
+432.213.11
+
+Art. 60
+Orientation vers les niveaux et les types d’école
 1
-Dans les disciplines «français», «allemand» et «mathématiques » enseignées
+Dans les disciplines «français», «allemand» et «mathématiques», enseignées
 par niveaux, les élèves sont orientés vers les niveaux A, B ou C.
 2
 
 a
 b
+c
 
 Un ou une élève appartient à
 la section p lorsqu’il ou elle suit l’enseignement au niveau A dans au
 moins deux de ces trois disciplines et aucun enseignement au niveau C;
 la section m lorsqu’il ou elle suit l’enseignement au niveau B dans au
 moins deux de ces trois disciplines;
+la section g lorsqu’il ou elle suit l’enseignement au niveau C dans au
+moins deux de ces trois disciplines.
 
-432.213.11
-c
-
-18
-
-la section g lorsqu’il ou elle suit l’enseignement au niveau C dans deux de
-ces trois disciplines.
-
-Art. 56
-Niveau
+Art. 61
+Changement de niveau
 1
-En principe, pour les disciplines enseignées par niveaux, les élèves passent
-au semestre suivant en restant dans le même niveau que celui dans lequel ils
-ont suivi l’enseignement pendant le semestre écoulé.
+En principe, dans les disciplines enseignées par niveaux, les élèves passent
+dans le semestre suivant en restant dans le même niveau que celui dans le quel ils ont suivi l’enseignement.
 2
 
 Un ou une élève accède au niveau supérieur (de C à B ou de B à A), lorsqu’il
-est fondé de penser qu’il ou elle est apte à satisfaire aux exigences de ce niveau.
+est fondé de penser qu’il ou elle est apte à satisfaire aux exigences plus élevées de ce niveau.
 3
 
 Il ou elle passe dans le niveau inférieur s’il ou si elle n’obtient pas de note suffisante à la fin d’un semestre.
-Art. 57
-Section
+Art. 62
+Changement de type d’école
 1
-En principe, les élèves passent au semestre suivant en restant dans la même
-section.
+En principe, les élèves passent dans le semestre suivant en restant dans la
+même section.
 2
 
 Un ou une élève accède à la section supérieure lorsqu’il ou elle satisfait aux
@@ -1030,59 +1222,105 @@ note insuffisante dans les autres disciplines obligatoires,
 b
 section m: au moins deux niveaux B et pas plus de deux notes insuffisantes dans les autres disciplines obligatoires.
 4
-Plutôt que de retourner dans la section inférieure conformément à l’alinéa 3,
-un ou une élève peut répéter les deux derniers semestres au même niveau et
-dans la même section.
+Plutôt que de passer dans la section inférieure conformément à l’alinéa 3,
+l'élève peut répéter les deux derniers semestres au même niveau et dans la
+même section.
+
+432.213.11
+
+22
+
 5
 
 Un ou une élève de la section g répète les deux derniers semestres lorsqu’il
 ou elle n’atteint pas les exigences suivantes pendant deux semestres consécutifs: deux niveaux C avec au moins la note 4 et pas plus de quatre notes insuffisantes dans les autres disciplines obligatoires.
-Art. 58
+Art. 63
 Cas particuliers
 1
-La direction d’école peut déroger aux dispositions des articles 56 et 57 pour
+La direction d’école peut déroger aux dispositions des articles 61 et 62 pour
 de justes motifs.
-
-19
-
-432.213.11
-
-6.3 Archivage
-Art. 59
+Art. 64
+Admission dans les filières de formation subséquentes
 1
-L’école qui accueille les élèves conserve les dossiers de passage jusqu’à leur
-sortie de l’école; ensuite elle détruit ces dossiers.
+L’admission aux filières de formation subséquentes est régie par la législation
+correspondante.
 
 7 Dispositions transitoires et dispositions finales
-Art. 60
-Abrogation d’un acte législatif
+Art. 65
+Disposition transitoire
 1
-L’ordonnance de Direction du 7 mai 2002 concernant l’évaluation et les décisions d’orientation à l’école obligatoire (ODED) (RSB 432.213.11) est abrogée.
-Art. 61
-Entrée en vigueur
+La présente ordonnance de Direction s’applique
+à l’école enfantine, au degré primaire et à la 1 re année du degré secondaire I (9H): à compter du 1er août 2018;
+b
+à la 2e année du degré secondaire I (10H): à compter du 1 er août 2019;
+c
+à la 3e année du degré secondaire I (11H): à compter du 1er août 2020.
+2
+L’ancien droit s’applique
+a
+
+a
+b
+c
+
+à l’école enfantine, au degré primaire et à la 1 re année du degré secondaire I (9H): jusqu’au 31 juillet 2018;
+à la 2e année du degré secondaire I (10H): jusqu’au 31 juillet 2019;
+à la 3e année du degré secondaire I (11H): jusqu’au 31 juillet 2020.
+
+Art. 66
+Modification d’actes législatifs
 1
-La présente ordonnance entre en vigueur le 1er août 2013.
+Les actes législatifs suivants sont modifiés:
+1.
+2.
 
-Berne, le 14 mai 2013
+1)
+2)
 
-Le directeur de l’instruction publique: Pulver
+ordonnance de Direction du 20 octobre 2014 sur la gestion et l'archivage
+des documents des collectivités de droit public au sens de la loi sur les
+communes et de leurs établissements (ODArch communes) 1),
+ordonnance de Direction du 30 août 2008 régissant les mesures pédagogiques particulières à l'école enfantine et à l'école obligatoire (ODMPP) 2),
+
+RSB 170.711
+RSB 432.271.11
+
+23
 
 432.213.11
 
-20
+3.
+
+ordonnance de Direction du 16 juin 2017 sur les écoles moyennes
+(ODEM)3).
+
+Art. 67
+Abrogation d’un acte législatif
+1
+L’ordonnance de Direction du 14 mai 2013 concernant l’évaluation et les décisions d’orientation à l’école obligatoire (ODED; RSB 432.213.11) est abrogée.
+Art. 68
+Entrée en vigueur
+1
+La présente ordonnance de Direction entre en vigueur le 1 er août 2018.
+
+Berne, le 6 mars 2018
+
+3)
+
+RSB 433.121.1
+
+Le directeur de l'instruction publique: Pulver
+
+432.213.11
+
+24
 
 Tableau des modifications par date de décision
 Décision
-14.05.2013
-16.06.2017
-16.06.2017
-16.06.2017
+06.03.2018
 
 Entrée en vigueur
-01.08.2013
-01.08.2017
-01.08.2017
-01.08.2017
+01.08.2018
 
 Elément
 
@@ -1091,21 +1329,12 @@ Modification
 Référence ROB
 
 Texte législatif
-Art. 11 al. 1, l
-Art. 52
-Art. 52 al. 1
 
 première version
-modifié
-titre modifié
-modifié
 
-13-47
-17-033
-17-033
-17-033
+18-033
 
-21
+25
 
 432.213.11
 
@@ -1115,31 +1344,16 @@ Elément
 Décision
 
 Texte législatif
-Art. 11 al. 1, l
-Art. 52
-Art. 52 al. 1
 
-14.05.2013
-16.06.2017
-16.06.2017
-16.06.2017
+06.03.2018
 
 Entrée en vigueur
-01.08.2013
-01.08.2017
-01.08.2017
-01.08.2017
+01.08.2018
 
 Modification
 
 Référence ROB
 
 première version
-modifié
-titre modifié
-modifié
 
-13-47
-17-033
-17-033
-17-033
+18-033
