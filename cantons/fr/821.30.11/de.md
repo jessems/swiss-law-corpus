@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "821.30.11"
 title: "Reglement über die Lebensmittelsicherheit"
 lang: "de"
-version: "2016-07-01"
-source: "https://www.lexfind.ch/tolv/31912/de"
+version: "2018-08-01"
+source: "https://www.lexfind.ch/tolv/31913/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6555"
 format: "pdf"
 ---
 
 821.30.11
 Reglement über die Lebensmittelsicherheit (LMSR)
-vom 08.04.2014 (Fassung in Kraft getreten am 01.07.2016)
+vom 08.04.2014 (Fassung in Kraft getreten am 01.08.2018)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf das Bundesgesetz vom 9. Oktober 1992 über Lebensmittel und
@@ -310,14 +310,15 @@ Art. 17
 Wild – Grundsatz
 1
 Das Fleisch und die übrigen Produkte der Jagd (das Wild), die nicht zum
-persönlichen Gebrauch bestimmt sind, unterstehen der Lebensmittelkontrolle.
+privaten häuslichen Gebrauch bestimmt sind, unterstehen der Lebensmittelkontrolle.
 2
-Personen, die das Wild an Dritte abgeben, müssen eine Erstkontrolle vornehmen. Diese Kontrolle wird von einer oder einem im Sinne von Artikel
-18 Abs.1bis dazu ausgebildeten Jägerin oder Jäger, einer Tierärztin oder einem Tierarzt oder einer Wildhüterin-Fischereiaufseherin oder einem Wildhüter-Fischereiaufseher bescheinigt.
+Personen, die das Wild an Dritte abgeben, müssen eine Erstkontrolle vornehmen. Diese Kontrolle wird von einer fachkundigen Jägerin oder einem
+fachkundigen Jäger im Sinne von Artikel 18 Abs. 1 bis und 1ter, von einer amtlichen oder nichtamtlichen ausgebildeten Tierärztin oder einem amtlichen
+oder nichtamtlichen ausgebildeten Tierarzt oder von einer WildhüterinFischereiaufseherin oder einem Wildhüter-Fischereiaufseher bescheinigt.
 3
-Stellt die Person, welche die Erstkontrolle durchführt, Krankheiten fest, so
-hat sie unverzüglich die Wildhüterin-Fischereiaufseherin oder den Wildhüter-Fischereiaufseher, die Tierärztin oder den Tierarzt der amtlichen Liste zu
-benachrichtigen, die oder der entscheidet, ob der Schlachttierkörper konsumiert werden kann.
+Wird Wild an Dritte abgegeben und stellt die Person, welche die Erstkontrolle durchführt, Merkmale fest, die darauf hinweisen, dass das Fleisch für
+die menschliche Gesundheit bedenklich sein könnte, so muss sie unverzüglich die amtliche oder nichtamtliche ausgebildete Tierärztin oder den amtli chen oder nichtamtlichen ausgebildeten Tierarzt benachrichtigen, die oder
+der entscheidet, ob der Schlachttierkörper konsumiert werden kann.
 4
 Das Fleisch von ungeniessbaren oder tot aufgefundenen Tieren wird gemäss der eidgenössischen Verordnung über die Entsorgung von tierischen
 Nebenprodukten entsorgt.
@@ -329,9 +330,6 @@ Das Amt bildet die Wildhüterinnen-Fischereiaufseherinnen und WildhüterFischere
 Der Freiburger Jagdverband bietet eine zertifizierende Ausbildung in folgenden Bereichen an:
 a) gesetzliche Grundlagen und administrativer Ablauf;
 b) Anatomie und Verhaltensweisen von Wild;
-c) pathologische Veränderungen beim Wild infolge von Krankheiten,
-sonstige Faktoren, welche die menschliche Gesundheit bei Verzehr
-von dessen Fleisch schädigen können, Ablauf der Kontrolle;
 
 8
 
@@ -339,17 +337,23 @@ von dessen Fleisch schädigen können, Ablauf der Kontrolle;
 
 Lebensmittelsicherheit – R
 
-d)
+c)
 
-Hygiene- und Verfahrensvorschriften für den Umgang mit erlegtem
+pathologische Veränderungen beim Wild infolge von Krankheiten,
+sonstige Faktoren, welche die menschliche Gesundheit bei Verzehr
+von dessen Fleisch schädigen können, Ablauf der Kontrolle;
+d) Hygiene- und Verfahrensvorschriften für den Umgang mit erlegtem
 Wild, das Ausweiden, das Lagern und das Befördern.
+1ter
+Jägerinnen und Jäger, die ihre Jagdausbildung vor dem 31. Juli 2018 abgeschlossen haben, gelten als fachkundige Personen.
 2
 Die amtlichen Tierärztinnen und Tierärzte und die nichtamtlichen Tierärz tinnen und Tierärzte im Sinne der TiersV absolvieren ebenfalls die vom Amt
 erteilte Ausbildung.
 3
 Der Inhalt der Ausbildungen im Bereich der Wildkontrolle muss vorgängig
 von der Kantonstierärztin oder vom Kantonstierarzt genehmigt werden; sie
-oder er stellt die Ausbildungsbestätigungen aus.
+oder er kann auch die Organisation und die Qualität der angebotenen Kurse
+überprüfen.
 4
 Die Überprüfung der den Jägerinnen und Jägern angebotenen Ausbildungen und des Ablaufs der Erstkontrolle ist primär die Aufgabe des Amtes.
 Art. 19
@@ -376,6 +380,13 @@ Der Tarif der Kosten des Amts wird in einer besonderen Verordnung gere gelt.
 Sie beinhalten namentlich die Gebühren, die für die tierische Primärpro duktion in Anwendung dieses Reglements erhoben werden.
 3
 …
+
+9
+
+821.30.11
+
+Lebensmittelsicherheit – R
+
 Art. 21
 
 Änderung bisherigen Rechts – Übertragbare Krankheiten und
@@ -386,12 +397,6 @@ Der Beschluss vom 5. Dezember 2000 über die Bekämpfung übertragbarer
 Krankheiten und weitere gesundheitspolizeiliche Massnahmen (SGF
 821.41.11) wird wie folgt geändert:
 ...
-9
-
-821.30.11
-
-Lebensmittelsicherheit – R
-
 Art. 22
 
 Änderung bisherigen Rechts – Hygiene in öffentlichen
@@ -425,48 +430,88 @@ Beschluss
 19.08.2014
 06.06.2016
 06.06.2016
+26.06.2018
+26.06.2018
+26.06.2018
+26.06.2018
+26.06.2018
 
 Berührtes Element
 Erlass
 Art. 20
 Art. 17
 Art. 18
+Art. 17 Abs. 1
+Art. 17 Abs. 2
+Art. 17 Abs. 3
+Art. 18 Abs. 1ter
+Art. 18 Abs. 3
 
 Änderungstyp
 Grunderlass
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
 
 Inkrafttreten
 01.05.2014
 01.09.2014
 01.07.2016
 01.07.2016
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
 
 Quelle (ASF seit 2002)
 2014_038
 2014_064
 2016_085
 2016_085
+2018_049
+2018_049
+2018_049
+2018_049
+2018_049
 
 Inkrafttreten
 01.05.2014
 01.07.2016
+01.08.2018
+01.08.2018
+01.08.2018
 01.07.2016
+01.08.2018
+01.08.2018
 01.09.2014
 
 Quelle (ASF seit 2002)
 2014_038
 2016_085
+2018_049
+2018_049
+2018_049
 2016_085
+2018_049
+2018_049
 2014_064
 
 Änderungstabelle – Nach Artikel
 Berührtes Element
 Erlass
 Art. 17
+Art. 17 Abs. 1
+Art. 17 Abs. 2
+Art. 17 Abs. 3
 Art. 18
+Art. 18 Abs. 1ter
+Art. 18 Abs. 3
 Art. 20
 
 Änderungstyp
@@ -474,11 +519,21 @@ Grunderlass
 geändert
 geändert
 geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
 
 Beschluss
 08.04.2014
 06.06.2016
+26.06.2018
+26.06.2018
+26.06.2018
 06.06.2016
+26.06.2018
+26.06.2018
 19.08.2014
 
 11

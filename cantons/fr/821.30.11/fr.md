@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "821.30.11"
 title: "Reglement über die Lebensmittelsicherheit"
 lang: "fr"
-version: "2016-07-01"
-source: "https://www.lexfind.ch/tolv/31912/fr"
+version: "2018-08-01"
+source: "https://www.lexfind.ch/tolv/31913/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6555"
 format: "pdf"
 ---
 
 821.30.11
 Règlement sur la sécurité alimentaire (RSAl)
-du 08.04.2014 (version entrée en vigueur le 01.07.2016)
+du 08.04.2014 (version entrée en vigueur le 01.08.2018)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu la loi fédérale du 9 octobre 1992 sur les denrées alimentaires et les ob jets usuels (LDAl) et ses ordonnances d'exécution;
@@ -316,15 +316,16 @@ Art. 17
 Gibier – Principes
 1
 La viande et les produits issus de la chasse (ci-après: le gibier) qui ne sont
-pas destinés à l'usage personnel sont soumis au contrôle des denrées alimentaires.
+pas destinés à l'usage domestique privé sont soumis au contrôle des denrées
+alimentaires.
 2
 Les personnes qui remettent du gibier à des tiers doivent procéder ellesmêmes à un contrôle initial. Ce contrôle est attesté par un chasseur ou une
-chasseuse dûment formé-e au sens de l'article 18 al. 1bis, par un ou une vétérinaire ou par un ou une garde-faune.
+chasseuse qualifié-e au sens de l'article 18 al. 1 bis et 1ter, par un ou une vétérinaire officiel-le, par un ou une vétérinaire non officiel-le formé-e ou par
+un ou une garde-faune.
 3
-La personne qui procède au contrôle initial et qui constate des pathologies
-généralisées doit immédiatement en avertir soit le ou la garde-faune, soit le
-ou la vétérinaire de la liste officielle, qui décide si la carcasse peut être
-consommée ou non.
+En cas de remise du gibier à des tiers, la personne qui procède au contrôle
+initial et qui constate des anomalies indiquant que la viande pourrait présen ter un danger pour la santé humaine doit immédiatement en avertir le ou la
+vétérinaire officiel-le ou le ou la vétérinaire non officiel-le formé-e, qui décide si la carcasse peut être consommée ou non.
 4
 La viande issue d'animaux non consommables ou trouvés morts est élimi née conformément à l'ordonnance fédérale concernant l'élimination des
 sous-produits animaux.
@@ -338,18 +339,23 @@ a) bases légales et déroulement administratif;
 b) anatomie et comportement du gibier;
 c) altérations pathologiques du gibier résultant de maladies, autres facteurs susceptibles d'affecter la santé humaine après consommation de
 la viande et déroulement du contrôle;
-d) règles d'hygiène et techniques adéquates pour la manipulation, l'éviscération, l'entreposage et le transport du gibier après sa mise à mort.
 
 8
 
 821.30.11
 
 Sécurité alimentaire – R
-2
 
+d)
+
+règles d'hygiène et techniques adéquates pour la manipulation, l'éviscération, l'entreposage et le transport du gibier après sa mise à mort.
+1ter
+Les chasseurs ou chasseuses ayant terminé leur formation de chasse
+avant le 31 juillet 2018 sont reconnus comme personnes qualifiées.
+2
 Les vétérinaires officiels et non officiels au sens de l'OEpiz suivent égale ment la formation dispensée par le Service.
 3
-Le contenu des formations en matière de contrôle du gibier doit être préa lablement validé par le ou la vétérinaire cantonal-e, qui délivre des attestations de formation.
+Le contenu des formations en matière de contrôle du gibier doit être préa lablement validé par le ou la vétérinaire cantonal-e, qui peut également vé rifier l'organisation et la qualité des cours proposés.
 4
 La vérification des formations dispensées aux chasseurs et chasseuses et
 du déroulement des contrôles initiaux incombent en premier lieu au Service.
@@ -383,6 +389,13 @@ L'arrêté du 5 décembre 2000 sur la lutte contre les maladies transmissibles
 et autres mesures de police sanitaire (RSF 821.41.11) est modifié comme il
 suit:
 ...
+
+9
+
+821.30.11
+
+Sécurité alimentaire – R
+
 Art. 22
 
 Modifications – Hygiène des piscines et des plages de baignade
@@ -391,13 +404,6 @@ publiques
 L'ordonnance du 29 juin 2004 concernant l'hygiène des piscines et des
 plages de baignade publiques (RSF 821.41.24) est modifiée comme il suit:
 ...
-
-9
-
-821.30.11
-
-Sécurité alimentaire – R
-
 Art. 23
 Adaptation terminologique
 1
@@ -425,17 +431,32 @@ Elément touché
 19.08.2014
 06.06.2016
 06.06.2016
+26.06.2018
+26.06.2018
+26.06.2018
+26.06.2018
+26.06.2018
 
 Acte
 Art. 20
 Art. 17
 Art. 18
+Art. 17 al. 1
+Art. 17 al. 2
+Art. 17 al. 3
+Art. 18 al. 1ter
+Art. 18 al. 3
 
 Type de
 modification
 acte de base
 modifié
 modifié
+modifié
+modifié
+modifié
+modifié
+introduit
 modifié
 
 Entrée en
@@ -444,6 +465,11 @@ vigueur
 01.09.2014
 01.07.2016
 01.07.2016
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
 
 Source (ROF depuis 2002)
 
@@ -451,7 +477,12 @@ Entrée en
 vigueur
 01.05.2014
 01.07.2016
+01.08.2018
+01.08.2018
+01.08.2018
 01.07.2016
+01.08.2018
+01.08.2018
 01.09.2014
 
 Source (ROF depuis 2002)
@@ -460,12 +491,22 @@ Source (ROF depuis 2002)
 2014_064
 2016_085
 2016_085
+2018_049
+2018_049
+2018_049
+2018_049
+2018_049
 
 Tableau des modifications – Par article
 Elément touché
 Acte
 Art. 17
+Art. 17 al. 1
+Art. 17 al. 2
+Art. 17 al. 3
 Art. 18
+Art. 18 al. 1ter
+Art. 18 al. 3
 Art. 20
 
 Type de
@@ -474,16 +515,31 @@ acte de base
 modifié
 modifié
 modifié
+modifié
+modifié
+introduit
+modifié
+modifié
 
 Adoption
 08.04.2014
 06.06.2016
+26.06.2018
+26.06.2018
+26.06.2018
 06.06.2016
+26.06.2018
+26.06.2018
 19.08.2014
 
 11
 
 2014_038
 2016_085
+2018_049
+2018_049
+2018_049
 2016_085
+2018_049
+2018_049
 2014_064
