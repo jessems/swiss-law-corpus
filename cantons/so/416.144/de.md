@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "416.144"
 title: "Reglement über das Qualifikationsverfahren im Fach Allgemeinbildung in der beruflichen Grundbildung"
 lang: "de"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/81278/de"
+version: "2018-08-01"
+source: "https://www.lexfind.ch/tolv/81280/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16463"
 format: "pdf"
 ---
@@ -14,19 +14,19 @@ Reglement über das
 Qualifikationsverfahren im Fach
 Allgemeinbildung in der beruflichen
 Grundbildung (ABU-Prüfungsreglement)
-Vom 17. Mai 2013 (Stand 1. August 2013)
+Vom 17. Mai 2013 (Stand 1. August 2018)
 
 Das Departement für Bildung und Kultur
-gestützt auf § 44 Absatz 1 Buchstabe a des Gesetzes über die Berufsbil dung (GBB) vom 3. September 20081)
+gestützt auf § 44 Absatz 1 Buchstabe a des Gesetzes über die Berufsbildung (GBB) vom 3. September 20081)
 erlässt:
 
 1. Allgemeines
 § 1
 Geltungsbereich
-1
 Dieses Reglement gilt für das Qualifikationsverfahren im Fach Allgemeinbildung in der beruflichen Grundbildung, die zum eidgenössischen Fähigkeitszeugnis oder zum eidgenössischen Berufsattest führt.
 2
-Es ergänzt die Verordnung des SBFI vom 27. April 2006 über Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung 2).
+Es ergänzt die Verordnung des SBFI vom 27. April 2006 über Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung2).
+1
 
 2. Organe und Zuständigkeiten
 § 2
@@ -43,13 +43,15 @@ c)
 Abgeben der Noten in Allgemeinbildung an die kantonale Prüfungsleitung des Amtes für Berufsbildung, Mittel- und Hochschulen.
 § 3
 Experten oder Expertinnen
-1
 Jede Berufsfachschule bezeichnet eine das Fach Allgemeinbildung unterrichtende Lehrperson als Experten oder Expertin.
 2
 Die Aufgaben der Experten und Expertinnen sind insbesondere:
 a)
 lokale Prüfungsorganisation nach den Vorgaben des Chefexperten
 oder der Chefexpertin und der Arbeitsgruppe Qualifikationsverfahren Allgemeinbildung;
+
+1
+
 1)
 2)
 
@@ -75,7 +77,6 @@ oder der Chefexpertin.
 
 § 4
 Arbeitsgruppe Qualifikationsverfahren Allgemeinbildung
-1
 Die Arbeitsgruppe Qualifikationsverfahren Allgemeinbildung setzt sich
 zusammen aus dem Chefexperten oder der Chefexpertin und den Experten
 und Expertinnen.
@@ -101,6 +102,8 @@ c)
 den Lernbereich Sprache und Kommunikation.
 4
 Diese Mitglieder werden für die besondere Aufgabe vom Unterricht entlastet. Das Amt setzt die Anzahl der Entlastungslektionen fest.
+1
+
 § 5
 Prüfende Lehrpersonen
 1
@@ -113,14 +116,14 @@ Berufsschullehrpersonen.
 3.1. Noten
 § 6
 Zeugnisnoten
-1
 Für die Lernbereiche Gesellschaft sowie Sprache und Kommunikation
 wird pro Semester je eine Zeugnisnote erteilt.
 2
-Sie entspricht dem auf eine halbe oder ganze Note gerundeten arithmeti schen Mittel von mindestens drei erteilten Noten.
+Sie entspricht dem auf eine halbe oder ganze Note gerundeten arithmetischen Mittel von mindestens drei erteilten Noten.
 3
 Kann auf Grund einer Dispensation keine Zeugnisnote erteilt werden,
 wird im Zeugnis der Vermerk "dispensiert" eingetragen.
+1
 
 2
 
@@ -148,18 +151,17 @@ Jahr der beruflichen Grundbildung, so zählen für die Erfahrungsnote nur
 die in diesem Schuljahr erteilten Noten.
 § 9
 Abschlussnote
-1
 Die Abschlussnote für den Qualifikationsbereich Allgemeinbildung entspricht dem auf eine Dezimale gerundeten arithmetischen Mittel aus den
 Noten für die Teilbereiche Erfahrungsnote, Vertiefungsarbeit und Schlussprüfung.
 2
 Bei der zweijährigen beruflichen Grundbildung entspricht sie dem auf
 eine Dezimale gerundeten arithmetischen Mittel aus den Noten für die
 Teilbereiche Erfahrungsnote und Vertiefungsarbeit.
+1
 
 3.2. Vertiefungsarbeit
 § 10
 Rahmenbedingungen
-1
 Die Vertiefungsarbeit wird in Zweier- oder Dreierteams erarbeitet.
 2
 Der Experte oder die Expertin kann ausnahmsweise auf schriftliches und
@@ -168,9 +170,10 @@ begründetes Gesuch der oder des volljährigen Lernenden oder der Erziehungsbere
 Die kantonale Prüfungsleitung informiert die Lernenden über sämtliche
 Rahmenbedingungen, insbesondere über die Anforderungen an die Ausgestaltung der Arbeit und die Angaben der verwendeten Quellen sowie
 die Fristen und die Folgen, wenn die Vorgaben nicht beachtet werden.
+1
+
 § 11
 Zeit und Dauer
-1
 Die Vertiefungsarbeit wird im letzten Jahr der beruflichen Grundbildung
 verfasst.
 2
@@ -178,13 +181,13 @@ Die Berufsfachschule entscheidet über den genauen Zeitpunkt des Beginns und der
 3
 Die Lernenden arbeiten sowohl ausserhalb als auch während des Unterrichts an ihrer Arbeit. Während des Unterrichts stehen ihnen zusätzlich zur
 Präsentation 24–30 Lektionen zur Verfügung.
+1
 
 3
 
 416.144
 § 12
 Bewertung und Gewichtung
-1
 Die prüfende Lehrperson begleitet die Lernenden und bewertet die Vertiefungsarbeit unter Beizug einer zweiten Lehrperson.
 2
 Bewertet werden die drei Qualifikationsteile:
@@ -196,10 +199,13 @@ c)
 Präsentation.
 3
 Wird die Vertiefungsarbeit in einem Zweier- oder Dreierteam erarbeitet,
-erfolgt die Bewertung des Prozesses und des Produkts grundsätzlich als Gemeinschaftsarbeit, die Präsentation jedoch als Einzelleistung.
+erfolgt die Bewertung des Prozesses und des Produkts grundsätzlich als
+Gemeinschaftsarbeit, die Präsentation jedoch als Einzelleistung.
 4
 Die Arbeitsgruppe Qualifikationsverfahren Allgemeinbildung legt die
 Gewichtung der drei Qualifikationsteile fest.
+1
+
 § 13
 Verpasste Fristen
 1
@@ -214,42 +220,46 @@ Verhinderungsgrund verpasst worden, räumt der Experte oder die Expertin
 gegen Vorweisen genügender Beweismittel (Arztzeugnis usw.) eine angemessene Nachfrist ein und informiert den Chefexperten oder die Chefexpertin über die getroffenen Massnahmen.
 § 14
 Plagiat
-1
 Wird bei der Beurteilung des Produkts der Vertiefungsarbeit festgestellt,
 dass es nachweislich abgeschrieben oder von Dritten verfasst worden ist,
 wird keine Bewertung vorgenommen und die Zulassung zur Schlussprüfung verweigert.
 2
-Sind nur Teile des Produkts nicht selbständig erarbeitet worden, entscheidet der Experte oder die Expertin, ob die Bewertung unter Ausschluss dieser Teile erfolgt oder ob die Vertiefungsarbeit ganz oder teilweise zu wiederholen ist. In beiden Fällen ist ein angemessener Notenabzug zu machen. Der Experte oder die Expertin informiert den Chefexperten oder die
+Sind nur Teile des Produkts nicht selbständig erarbeitet worden, entscheidet der Experte oder die Expertin, ob die Bewertung unter Ausschluss
+dieser Teile erfolgt oder ob die Vertiefungsarbeit ganz oder teilweise zu
+wiederholen ist. In beiden Fällen ist ein angemessener Notenabzug zu machen. Der Experte oder die Expertin informiert den Chefexperten oder die
 Chefexpertin über die getroffenen Massnahmen.
+1
+
 § 15
 Notenbekanntgabe
-1
 Die prüfende Lehrperson gibt den Lernenden die Note für ihre Vertiefungsarbeit mündlich bekannt.
 2
 Der Chefexperte oder die Chefexpertin legt die mündliche Information
 über die Noten für alle Berufsfachschulen einheitlich fest.
 3
 Die formelle Eröffnung der Note erfolgt im Rahmen des gesamten Prüfungsergebnisses.
+1
 
 4
 
-3.3. Schlussprüfung
-
 416.144
-
+3.3. Schlussprüfung
 § 16
 Form
-1
 Die Schlussprüfung findet in schriftlicher Form statt.
+
+1
+
 § 17
 Rahmenbedingungen
-1
 Die Arbeitsgruppe Qualifikationsverfahren Allgemeinbildung legt unter
 der Leitung der das Qualifikationsverfahren Allgemeinbildung koordinierenden Person die Standards der Schlussprüfung bezüglich Dauer, Form,
 Thematik, Aufgabenkriterien, Bewertung, Hilfsmittel usw. fest.
 2
 Sie erstellt die Prüfungsserien für sämtliche Berufsfachschulen. Sie kann
 dafür Lehrpersonen beiziehen.
+
+1
 
 4. Übertritt aus dem Berufsmaturitätsunterricht
 § 18
@@ -263,26 +273,81 @@ Chefexperten oder der Chefexpertin ab.
 besonderen Zulassungsvoraussetzungen
 § 19
 Umfang und Form des Qualifikationsverfahrens
-1
 Das Qualifikationsverfahren für Personen, welche die berufliche Qualifikation ausserhalb der üblichen Bildungsgänge erworben haben, besteht
 aus einer Vertiefungsarbeit und einer Schlussprüfung.
 2
 Die Schlussprüfung kann mündlich erfolgen.
+1
+
 § 20
 Note
-1
 Die Note für den Qualifikationsbereich Allgemeinbildung entspricht dem
 arithmetischen Mittel der Note für die Vertiefungsarbeit und derjenigen
 für die Schlussprüfung, gerundet auf eine Dezimalstelle.
-§ 21
-Ordentliches Qualifikationsverfahren
+
 1
-Personen, welche die berufliche Qualifikation ausserhalb der üblichen Bildungsgänge erworben haben, das letzte Jahr der Allgemeinbildung aber
-an einer Berufsfachschule besuchen, absolvieren das ordentliche Qualifikationsverfahren.
-2
-Die in diesem Jahr erzielten Noten gelten als Erfahrungsnote.
+
+§ 21*
+
+…
+
+§ 22* Übergangsbestimmung
+§ 21 in der Fassung vom 17. Mai 2013 gilt noch für alle Personen, die vor
+dem 1. August 2018 zum Qualifikationsverfahren zugelassen worden sind
+und das Fach Allgemeinbildung an einer Berufsfachschule besuchen.
+
+1
+
 Beschluss des Departementes für Bildung und Kultur vom 17. Mai 2013.
 Inkrafttreten am 1. August 2013.
 Publiziert im Amtsblatt vom 31. Mai 2013.
 
 5
+
+416.144
+* Änderungstabelle - Nach Beschluss
+Beschluss
+01.12.2017
+01.12.2017
+
+6
+
+Inkrafttreten
+01.08.2018
+01.08.2018
+
+Element
+§ 21
+§ 22
+
+Änderung
+aufgehoben
+eingefügt
+
+GS Fundstelle
+GS 2017, 52
+GS 2017, 52
+
+416.144
+* Änderungstabelle - Nach Artikel
+Element
+§ 21
+§ 22
+
+Beschluss
+01.12.2017
+01.12.2017
+
+Inkrafttreten
+01.08.2018
+01.08.2018
+
+Änderung
+aufgehoben
+eingefügt
+
+GS Fundstelle
+GS 2017, 52
+GS 2017, 52
+
+7
