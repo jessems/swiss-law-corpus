@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "516a"
 title: "Studienreglement über die Ausbildung der Pädagogischen Hochschule Luzern"
 lang: "de"
-version: "2017-08-01"
-source: "https://www.lexfind.ch/tolv/62609/de"
+version: "2018-08-01"
+source: "https://www.lexfind.ch/tolv/188537/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11843"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Studienreglement
 über die Ausbildung der Pädagogischen Hochschule
 Luzern
 (PH-Ausbildungsreglement)
-vom 20. September 2013 (Stand 1. August 2017)
+vom 20. September 2013 (Stand 1. August 2018)
 
 Der Rektor der Pädagogischen Hochschule Luzern,
 gestützt auf § 14 Absatz 1j des Gesetzes über die Lehrerinnen- und Lehrerbildung und
@@ -88,6 +88,10 @@ Einvernehmen mit den betroffenen Dozentinnen und Dozenten einzelne Lehrveranstal
 Sie können keine Leistungsnachweise ablegen und keine ECTS-Punkte erwerben. Auf
 Verlangen erhalten sie eine Bestätigung der besuchten Lehrveranstaltungen.
 
+Nr. 516a
+
+3
+
 2 Aufnahme in die Ausbildung
 2.1 Allgemeine Bestimmungen
 Art. 4 *
@@ -96,6 +100,27 @@ Grundsatz
 Die Aufnahme in einen Studiengang der PH Luzern, der von der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren (EDK) anerkannt ist (Grundausbildungen),
 richtet sich nach den massgebenden Anerkennungsreglementen sowie nach den massgebenden Richtlinien der EDK3, sofern diese im Folgenden nicht ergänzt werden. *
 1
+
+2
+
+Für die Aufnahme in die weiteren Studiengänge der PH Luzern sind die Bestimmungen
+dieses Reglements anwendbar. *
+
+Art. 4a *
+
+Persönliche Voraussetzungen für die Aufnahme
+Bewerberinnen und Bewerber müssen für die Aufnahme in einen Studiengang der PH
+Luzern die persönlichen Voraussetzungen, die für die Ausübung des Lehrberufs erforderlich sind, erfüllen.
+1
+
+2
+
+Für die Abklärung der persönlichen Voraussetzungen der Bewerberinnen und Bewerber
+kann ein aktueller Auszug aus dem Strafregister verlangt werden. Bei Wohnsitz im Ausland ist eine gleichwertige Urkunde vorzulegen. Die Rektorin oder der Rektor kann von
+den Bewerberinnen und Bewerbern zusätzliche Auskünfte und Unterlagen verlangen.
+3
+
+Die Aufnahme in einen Studiengang der PH Luzern wird verweigert, wenn die persönlichen Voraussetzungen fehlen.
 
 3
 
@@ -110,15 +135,12 @@ die Anerkennung von Hochschuldiplomen für Lehrkräfte der Vorschulstufe und der
 10. Juni 1999 (Ziff. 4.2.2.3. Erlasssammlung der EDK); Richtlinien für die Anerkennung von Lehrbefähigungen für zusätzliche Fächer und zusätzliche Klassenstufen der Vorschul- und Primarstufe sowie
 für zusätzliche Fächer der Sekundarstufe I vom 28. Oktober 2010 (Ziff. 4.2.2.3.1. Erlasssammlung
 der EDK); Reglement über die Anerkennung von Hochschuldiplomen für Lehrkräfte der Sekundarstufe
+I vom 26. August 1999 (Ziff. 4.2.2.4. Erlasssammlung der EDK); Richtlinien für die Anerkennung einer Ausbildung zur Lehrperson der Sekundarstufe I auf Masterstufe für Lehrpersonen der Vorschulund Primarstufe sowie der Primarstufe vom 28. Oktober 2010 (Ziff. 4.2.2.4.1. Erlasssammlung der
+EDK). Auf diese Erlasse wird im Folgenden nicht mehr hingewiesen.
+
+4
 
 Nr. 516a
-
-3
-
-2
-
-Für die Aufnahme in die weiteren Studiengänge der PH Luzern sind die Bestimmungen
-dieses Reglements anwendbar. *
 
 Art. 5
 
@@ -156,18 +178,15 @@ nachzuweisen.
 Bewerberinnen und Bewerber ohne EDK-anerkanntes Lehrdiplom haben insgesamt
 mindestens zwei Jahre unterrichtspraktische Erfahrung an Regelklassen der Vorschul-,
 Primar- oder Sekundarstufe I oder praktische Erfahrung in einem verwandten Studienbereich im Umfang von jährlich mindestens 50 Prozent Beschäftigungsgrad nachzuweisen. *
-I vom 26. August 1999 (Ziff. 4.2.2.4. Erlasssammlung der EDK); Richtlinien für die Anerkennung einer Ausbildung zur Lehrperson der Sekundarstufe I auf Masterstufe für Lehrpersonen der Vorschulund Primarstufe sowie der Primarstufe vom 28. Oktober 2010 (Ziff. 4.2.2.4.1. Erlasssammlung der
-EDK). Auf diese Erlasse wird im Folgenden nicht mehr hingewiesen.
-
-4
-
-Nr. 516a
-
 3
 
 Die Zulassung zum Teilzeitstudium im Studiengang Schulische Heilpädagogik setzt
 eine Bestätigung über ein bestehendes Anstellungsverhältnis oder eine Absichtserklärung über ein ab Studienbeginn geplantes Anstellungsverhältnis im heilpädagogischen
 Bereich voraus.
+
+Nr. 516a
+
+5
 
 Art. 7a *
 
@@ -175,10 +194,9 @@ Aufnahmevoraussetzung Studiengang Fachdidaktik
 Die Zulassung zum Studium im Studiengang Fachdidaktik setzt voraus:
 a.
 einen universitären Lizentiats-, Master-, oder Bachelorabschluss in der entsprechenden Studienrichtung sowie fachwissenschaftliche und fachdidaktische Studienleistungen im Umfang von mindestens 60 ECTS-Punkten im Fach der entsprechenden Studienrichtung oder
-b.
-bei Bewerberinnen und Bewerbern, welche ein EDK-anerkanntes Lehrdiplom,
-einen Bachelorabschluss Sekundarstufe I einer pädagogischen Hochschule oder
-einen universitären Bachelorabschluss in Erziehungswissenschaften vorweisen:
+b. * bei Bewerberinnen und Bewerbern, welche einen Bachelorabschluss Kindergarten
+und Unterstufe der Primarschule, Primarstufe oder Sekundarstufe I einer
+pädagogischen Hochschule oder einen universitären Bachelorabschluss in Erziehungswissenschaften vorweisen:
 1.
 für die Studienrichtung Geschichtsdidaktik und öffentliche Geschichtsvermittlung fachwissenschaftliche und fachdidaktische Studienleistungen im
 Umfang von mindestens 36 ECTS-Punkten im Fach der entsprechenden
@@ -195,11 +213,10 @@ werden, wenn sie einen gleichwertigen und anerkannten Abschluss vorweisen.
 Art. 8 *
 
 Sprachennachweis
-Von Bewerberinnen und Bewerbern, deren Erstsprache nicht Deutsch ist und welche
-die für die Aufnahme anerkannten Vorbildungsausweise nicht an einer Schule mit der
-Unterrichtssprache Deutsch erworben haben, wird ein Nachweis der Sprachkompetenz
-in Deutsch mündlich und schriftlich, in der Regel auf dem Niveau C2 des gemeinsamen
-Europäischen Referenzrahmens für Sprachen, verlangt. *
+Von Bewerberinnen und Bewerbern eines EDK-anerkannten Studiengangs, deren Erstsprache nicht Deutsch ist, wird ein Nachweis der Sprachkompetenz in Deutsch mündlich
+und schriftlich, in der Regel auf dem Niveau C2 des gemeinsamen Europäischen Referenzrahmens für Sprachen, verlangt. Bewerberinnen und Bewerber, welche die für die
+Aufnahme anerkannten Vorbildungsausweise an einer Schule mit der Unterrichtssprache
+Deutsch erworben haben, können davon ausgenommen werden. *
 1
 
 Art. 9
@@ -210,9 +227,9 @@ Jahre nach einem Ausschluss zum Weiterstudium im gleichen Studiengang an der PH
 Luzern aufgenommen werden.
 1
 
-Nr. 516a
+6
 
-5
+Nr. 516a
 
 2.3 Erweitertes Aufnahmeverfahren
 Art. 10
@@ -265,9 +282,9 @@ Bewerberin oder des Bewerbers abgeklärt und die zu prüfenden Fächer festgeleg
 Bewerberin oder dem Bewerber werden die Möglichkeiten zur Vorbereitung auf die Aufnahmeprüfung aufgezeigt. Diese Bestimmung gilt nicht für Bewerberinnen und Bewerber ohne formalen Zulassungsausweis (Aufnahme «sur dossier»).
 1
 
-6
-
 Nr. 516a
+
+7
 
 Art. 13
 
@@ -301,9 +318,8 @@ Prüfungen in zwei Fächern aus dem Fachbereich Geistes- und Sozialwissenschafte
 e.
 Prüfungen in zwei Fächern aus dem Fachbereich Gestaltung, Musik, Bewegung
 und Sport sowie
-f.
-im erweiterten Aufnahmeverfahren für die Sekundarstufe I das Verfassen von
-zwei Vertiefungsarbeiten.
+f. * im erweiterten Aufnahmeverfahren für die Sekundarstufe I das Verfassen einer
+Vertiefungsarbeit.
 3
 Die Leiterin oder der Leiter Erweitertes Aufnahmeverfahren kann eine Bewerberin
 oder einen Bewerber von den Prüfungen gemäss Absatz 2b bis e aufgrund der Vorbildung befreien.
@@ -324,9 +340,9 @@ Mai 2012 (Ziff. 4.2.1.2.2. Erlasssammlung der EDK); Reglement über die Ergänzu
 Zulassung von Inhaberinnen und Inhabern eines eidgenössischen Berufsmaturitätszeugnisses zu den
 universitären Hochschulen vom 17. März 2011 (Ziff. 4.2.1.3. Erlasssammlung der EDK).
 
-Nr. 516a
+8
 
-7
+Nr. 516a
 
 Art. 15
 
@@ -339,8 +355,8 @@ c. * die Summe der Notenabweichungen aller Fachbereiche von 4,0 nach unten nicht
 mehr als 1 Punkt beträgt,
 d. * die Fachbereiche Deutsch und Französisch oder Englisch je mit mindestens der
 Note 4,0 bewertet wurden und
-e. * die Vertiefungsarbeiten im erweiterten Aufnahmeverfahren für die Sekundarstufe I
-je mit mindestens der Note 4,0 bewertet wurden.
+e. * die Vertiefungsarbeit im erweiterten Aufnahmeverfahren für die Sekundarstufe I
+mit mindestens der Note 4,0 bewertet wurde.
 1bis
 Die Aufnahmeprüfung «sur dossier» ist bestanden, wenn das Bewerbungsdossier, die
 Einzelarbeit und die Prüfungsgespräche mit «erfüllt» bewertet wurden. *
@@ -378,9 +394,9 @@ e. * Masterstudium Schulische Heilpädagogik,
 f. * Masterstudium Fachdidaktik.
 1
 
-8
-
 Nr. 516a
+
+9
 
 2
 
@@ -389,12 +405,17 @@ Primarschule, Primarstufe sowie für das berufsbegleitende Studium im Studiengan
 Schulische Heilpädagogik je sechs Semester, für das Vollzeitstudium im Studiengang
 Schulische Heilpädagogik vier Semester, für den Studiengang Sekundarstufe I neun Semester sowie für den Studiengang Lehrdiplom Sekundarstufe II für Maturitätsschulen
 zwei Semester. Das Studium muss spätestens ein Jahr nach Ablauf der doppelten Regelstudiendauer beendet sein. Studierende, welche das Studium bis dahin nicht beendet haben, werden von der PH Luzern ausgeschlossen. Aus wichtigen Gründen kann eine Verlängerung des Studiums bewilligt werden. *
+3
+
+Für den Studiengang Fachdidaktik beträgt die Regelstudiendauer vier Semester. Das
+Studium muss spätestens nach Ablauf von acht Semestern beendet sein. Studierende,
+welche das Studium bis dahin nicht beendet haben, werden aus dem Studiengang ausgeschlossen. Aus wichtigen Gründen kann eine Verlängerung des Studiums bewilligt werden. *
 
 Art. 17
 
 Gliederung der Studiengänge
 Die Studiengänge sind in Studienbereiche gegliedert, die aus verschiedenen Fächern
-bestehen können. Die Fächer bieten Haupt- und Teilmodule an.
+und Themenbereichen bestehen können. *
 1
 
 2
@@ -427,6 +448,10 @@ Ein Hauptmodul besteht in der Regel aus mehreren Teilmodulen und kann sich über
 mehrere Semester und über mehrere Fächer (Synergiehauptmodul) erstrecken.
 1
 
+10
+
+Nr. 516a
+
 2
 
 Teilmodule sind zeitlich abgeschlossene Lerneinheiten, die sich auf ein Semester beschränken. Im gleichen Semester können mehrere Teilmodule eines Hauptmoduls stattfinden. Teilmodule können Teil unterschiedlicher Hauptmodule sein (Synergieteilmodule).
@@ -434,10 +459,6 @@ Teilmodule sind zeitlich abgeschlossene Lerneinheiten, die sich auf ein Semester
 
 Jedem Teilmodul wird eine bestimmte Anzahl ECTS-Punkte zugeordnet. Ein Teilmodul kann mit oder ohne Leistungsnachweis abgeschlossen werden. Die ECTS-Punkte
 werden erteilt, wenn das Hauptmodul erfolgreich abgeschlossen ist.
-
-Nr. 516a
-
-9
 
 3.2 Studienleistungen
 Art. 20
@@ -486,22 +507,20 @@ F = nicht bestanden (mit erheblichen Mängeln)
 Die Abschlussprüfung sowie die Bachelor- und die Masterarbeit müssen nach der Bewertungsskala bewertet werden.
 1
 
+5
+
+Richtlinien der EDK-Anerkennungskommissionen für die Anrechnung bereits erbrachter formaler Bildungs- und Studienleistungen vom 2. Dezember 2019.
+
+Nr. 516a
+
+11
+
 Art. 23
 
 Bestehen von Haupt- und Teilmodulen
 Jedes Teilmodul innerhalb eines Hauptmoduls muss bestanden werden. Ein Teilmodul
 ist bestanden, wenn die festgelegten Anforderungen erfüllt sind.
 1
-
-5
-
-Richtlinien für die Anrechnung bereits erbrachter formaler Bildungsleistungen im Rahmen der Anerkennung von Hochschuldiplomen für die Vorschul- und Primarstufe, für die Sekundarstufe I sowie für
-Logopädie und Psychomotoriktherapie vom 18. März 2014; Richtlinien für die Anrechnung bereits erbrachter Studienleistungen im Rahmen der Anerkennung von Lehrdiplomen für Maturitätsschulen sowie von Hochschuldiplomen im Bereich der Sonderpädagogik (Vertiefungsrichtung Heilpädagogische
-Früherziehung und Vertiefungsrichtung Schulische Heilpädagogik) vom 18. März 2014.
-
-10
-
-Nr. 516a
 
 2
 
@@ -548,6 +567,10 @@ Die Abschlussprüfung kann aus schriftlichen, mündlichen und praktischen Prüfu
 bestehen. Der bewertete Abschluss eines Hauptmoduls kann als Prüfung für den Studienabschluss gelten.
 1
 
+12
+
+Nr. 516a
+
 2
 
 Die Bachelorprüfung im Studiengang Kindergarten und Unterstufe der Primarschule
@@ -560,13 +583,7 @@ c.
 einer Prüfung im Studienbereich «Bildungs- und Sozialwissenschaften» und
 d.
 der Bachelorarbeit.
-
-Nr. 516a
-
-11
-
 3
-
 Die Bachelorprüfung im Studiengang Primarstufe besteht aus
 a.
 Prüfungen in den gewählten Fächern des Studienbereichs «Fachwissenschaften
@@ -588,8 +605,7 @@ einer Prüfung im Studienbereich «Bildungs- und Sozialwissenschaften».
 6
 
 Die Masterprüfung im Studiengang Sekundarstufe I besteht aus
-a.
-je einer Prüfungen in den gewählten Fächern des Studienbereichs «Fachwissenschaften und Fachdidaktiken»,
+a. * je einer Prüfung in den gewählten Fächern des Studienbereichs «Fachwissenschaften und Fachdidaktiken»,
 b.
 einer Prüfung im Studienbereich «Berufsstudien»,
 c.
@@ -602,8 +618,7 @@ a.
 Prüfungen im Studienbereich «Berufsstudien»,
 b.
 Prüfungen im Studienbereich «Fachdidaktiken» und
-c.
-einer Prüfung im Studienbereich «Erziehungswissenschaften».
+c. * einer Prüfung im Studienbereich «Bildungs- und Sozialwissenschaften».
 8
 Die Masterprüfung im Studiengang Schulische Heilpädagogik besteht aus *
 a.
@@ -616,11 +631,15 @@ einer praktischen Prüfung im Studienbereich «Berufsstudien» und
 d.
 der Masterarbeit.
 9
-Die Masterprüfung im Studiengang Fachdidaktik besteht aus: *
-a.
-Prüfungen in jedem Studienbereich und
-b.
-der Masterarbeit.
+Die Masterprüfung im Studiengang Fachdidaktik beinhaltet: *
+a. * in der Studienrichtung Geschichtsdidaktik und öffentliche Geschichtsvermittlung:
+Prüfungen in jedem Studienbereich und die Masterarbeit,
+b. * in der Studienrichtung Natur, Mensch, Gesellschaft und Nachhaltige Entwicklung:
+die Masterarbeit zusammen mit einer Abschlussprüfung.
+
+Nr. 516a
+
+13
 
 Art. 27
 
@@ -633,10 +652,6 @@ Fragestellung eigenständig und nach wissenschaftlichen Regeln bearbeiten sowie 
 
 Die Bachelor- oder Masterarbeit ist schriftlich und in Einzel- oder Gruppenarbeit zu
 verfassen.
-
-12
-
-Nr. 516a
 
 Art. 28
 
@@ -677,12 +692,12 @@ Die Erteilung des Diploms im Studiengang Schulische Heilpädagogik setzt eine na
 im Umfang von mindestens 600 Stunden voraus. *
 1quater
 
-Die Erteilung des Diploms im Studiengang Fachdidaktik setzt bei Studierenden, die
-gemäss Artikel 7a Absatz 1b zum Studium zugelassen wurden, nachgewiesene fachwissenschaftliche und fachdidaktische Studienleistungen im Fach der entsprechenden Studienrichtung im Umfang von mindestens 60 ECTS-Punkten voraus. *
+Die Erteilung des Diploms im Studiengang Fachdidaktik setzt nachgewiesene fachwissenschaftliche und fachdidaktische Studienleistungen im Fach der entsprechenden
+Studienrichtung im Umfang von mindestens 60 ECTS-Punkten voraus. *
+
+14
 
 Nr. 516a
-
-13
 
 2
 
@@ -734,9 +749,9 @@ Sie oder er erlässt Ausführungsbestimmungen zu diesem Reglement.
 Reglement über die Benennung der Diplome sowie der Weiterbildungsmaster im Bereich der Lehrerinnen- und Lehrerbildung im Rahmen der Bologna-Reform (Titelreglement) vom 28. Oktober 2005
 (Erlasssammlung der EDK Ziff. 4.2.2.6.).
 
-14
-
 Nr. 516a
+
+15
 
 Art. 33
 
@@ -796,9 +811,9 @@ Zirkularweg anordnen. *
 
 Die Prüfungskommission eröffnet den Entscheid über das Nichtbestehen eines Teilmoduls, wenn nur noch eine Möglichkeit zum Bestehen des Teilmoduls gegeben ist.
 
-Nr. 516a
+16
 
-15
+Nr. 516a
 
 Art. 37
 
@@ -861,9 +876,9 @@ d.
 Ausschluss von einzelnen Veranstaltungen oder von einzelnen Prüfungen,
 1
 
-16
-
 Nr. 516a
+
+17
 
 e.
 Androhung des Ausschlusses aus der PH Luzern,
@@ -914,9 +929,9 @@ Prorektorin oder der Prorektor Ausbildung eine erneute Eignungsabklärung anordn
 Die Rektorin oder der Rektor kann Studierende, bei denen sich während der Ausbildung herausstellt, dass die persönliche Eignung für die Berufsausübung fehlt, von der
 Ausbildung ausschliessen.
 
-Nr. 516a
+18
 
-17
+Nr. 516a
 
 Art. 44
 
@@ -970,9 +985,9 @@ Das Ausbildungsreglement ist zu veröffentlichen.
 SRL Nr. 40
 Vom Bildungs- und Kulturdepartement des Kantons Luzern genehmigt am 20. September 2013.
 
-18
-
 Nr. 516a
+
+19
 
 Änderungstabelle - nach Paragraf
 Element
@@ -982,6 +997,7 @@ Art. 1 Abs. 3
 Art. 4
 Art. 4 Abs. 1
 Art. 4 Abs. 2
+Art. 4a
 Art. 5 Abs. 1
 Art. 6
 Art. 6 Abs. 1
@@ -989,19 +1005,23 @@ Art. 6 Abs. 1
 Art. 6 Abs. 1, c.
 Art. 7 Abs. 2
 Art. 7a
+Art. 7a Abs. 1, b.
 Art. 8
+Art. 8 Abs. 1
 Art. 8 Abs. 1
 Art. 11 Abs. 3
 Art. 12
 Art. 13 Abs. 1
 Art. 14 Abs. 2
 Art. 14 Abs. 2, c.
+Art. 14 Abs. 2, f.
 Art. 14 Abs. 4
 Art. 15 Abs. 1
 Art. 15 Abs. 1, a.
 Art. 15 Abs. 1, b.
 Art. 15 Abs. 1, c.
 Art. 15 Abs. 1, d.
+Art. 15 Abs. 1, e.
 Art. 15 Abs. 1, e.
 Art. 15 Abs. 1bis
 Art. 15 Abs. 2
@@ -1013,27 +1033,24 @@ Art. 16 Abs. 1, d.
 Art. 16 Abs. 1, e.
 Art. 16 Abs. 1, f.
 Art. 16 Abs. 2
+Art. 16 Abs. 3
+Art. 17 Abs. 1
 Art. 17 Abs. 3
 Art. 20 Abs. 2
 Art. 20 Abs. 2
 Art. 23 Abs. 2
 Art. 26 Abs. 5
+Art. 26 Abs. 6, a.
 Art. 26 Abs. 7
+Art. 26 Abs. 7, c.
 Art. 26 Abs. 8
 Art. 26 Abs. 9
+Art. 26 Abs. 9
+Art. 26 Abs. 9, a.
+Art. 26 Abs. 9, b.
 Art. 29 Abs. 1
 Art. 30 Abs. 1
 Art. 30 Abs. 1bis
-Art. 30 Abs. 1bis
-Art. 30 Abs. 1ter
-Art. 30 Abs. 1quater
-Art. 30 Abs. 2
-Art. 31 Abs. 2, a.
-Art. 36 Abs. 1
-Art. 36 Abs. 1
-Art. 36 Abs. 1bis
-Art. 36 Abs. 2
-Art. 36 Abs. 2bis
 
 Beschlussdatum
 20.09.2013
@@ -1042,6 +1059,7 @@ Beschlussdatum
 04.07.2014
 29.05.2017
 29.05.2017
+30.05.2018
 29.05.2017
 07.01.2015
 07.01.2015
@@ -1049,51 +1067,52 @@ Beschlussdatum
 20.11.2015
 20.11.2015
 29.05.2017
+30.05.2018
 07.01.2015
 29.05.2017
-20.11.2015
-04.07.2014
-07.01.2015
-04.07.2014
-20.11.2015
-04.07.2014
-20.11.2015
-20.11.2015
-20.11.2015
-20.11.2015
-20.11.2015
-20.11.2015
-04.07.2014
-04.07.2014
-20.11.2015
-04.07.2014
+30.05.2018
 20.11.2015
 04.07.2014
 07.01.2015
-29.05.2017
-29.05.2017
-07.01.2015
-29.05.2017
-07.01.2015
-29.05.2017
-29.05.2017
-07.01.2015
-07.01.2015
-07.01.2015
-29.05.2017
-29.05.2017
-29.05.2017
-07.01.2015
+04.07.2014
 20.11.2015
+30.05.2018
+04.07.2014
+20.11.2015
+20.11.2015
+20.11.2015
+20.11.2015
+20.11.2015
+20.11.2015
+30.05.2018
+04.07.2014
+04.07.2014
+20.11.2015
+04.07.2014
+20.11.2015
+04.07.2014
 07.01.2015
 29.05.2017
 29.05.2017
+07.01.2015
+30.05.2018
+30.05.2018
 29.05.2017
 07.01.2015
 29.05.2017
 29.05.2017
+07.01.2015
+30.05.2018
+07.01.2015
+30.05.2018
+07.01.2015
+29.05.2017
+30.05.2018
+30.05.2018
+30.05.2018
 29.05.2017
 29.05.2017
+07.01.2015
 
 Inkrafttreten
 01.08.2013
@@ -1102,6 +1121,7 @@ Inkrafttreten
 01.04.2014
 01.08.2017
 01.08.2017
+01.08.2018
 01.08.2017
 01.02.2015
 01.02.2015
@@ -1109,51 +1129,52 @@ Inkrafttreten
 01.02.2016
 01.02.2016
 01.08.2017
+01.08.2018
 01.02.2015
 01.08.2017
-01.02.2016
-01.04.2014
-01.02.2015
-01.04.2014
-01.02.2016
-01.04.2014
-01.02.2016
-01.02.2016
-01.02.2016
-01.02.2016
-01.02.2016
-01.02.2016
-01.04.2014
-01.04.2014
-01.02.2016
-01.04.2014
+01.08.2018
 01.02.2016
 01.04.2014
 01.02.2015
-01.08.2017
-01.08.2017
-01.02.2015
-01.08.2017
-01.02.2015
-01.08.2017
-01.08.2017
-01.02.2015
-01.02.2015
-01.02.2015
-01.08.2017
-01.08.2017
-01.08.2017
-01.02.2015
+01.04.2014
 01.02.2016
+01.08.2018
+01.04.2014
+01.02.2016
+01.02.2016
+01.02.2016
+01.02.2016
+01.02.2016
+01.02.2016
+01.08.2018
+01.04.2014
+01.04.2014
+01.02.2016
+01.04.2014
+01.02.2016
+01.04.2014
 01.02.2015
 01.08.2017
 01.08.2017
+01.02.2015
+01.08.2018
+01.08.2018
 01.08.2017
 01.02.2015
 01.08.2017
 01.08.2017
+01.02.2015
+01.08.2018
+01.02.2015
+01.08.2018
+01.02.2015
+01.08.2017
+01.08.2018
+01.08.2018
+01.08.2018
 01.08.2017
 01.08.2017
+01.02.2015
 
 Änderung
 Erstfassung
@@ -1161,6 +1182,7 @@ geändert
 eingefügt
 geändert
 geändert
+eingefügt
 eingefügt
 geändert
 Titel geändert
@@ -1171,9 +1193,6 @@ geändert
 eingefügt
 geändert
 geändert
-eingefügt
-geändert
-geändert
 geändert
 geändert
 eingefügt
@@ -1183,6 +1202,13 @@ geändert
 geändert
 geändert
 eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
 eingefügt
 geändert
 geändert
@@ -1190,6 +1216,8 @@ geändert
 geändert
 geändert
 geändert
+geändert
+eingefügt
 geändert
 eingefügt
 geändert
@@ -1200,18 +1228,13 @@ geändert
 aufgehoben
 geändert
 geändert
-eingefügt
 geändert
 geändert
 eingefügt
 geändert
-eingefügt
-eingefügt
 geändert
 geändert
 geändert
-geändert
-eingefügt
 geändert
 eingefügt
 
@@ -1222,6 +1245,7 @@ G 2017-074
 G 2014 296
 G 2017-074
 G 2017-074
+G 2018-040
 G 2017-074
 G 2015 40
 G 2015 40
@@ -1229,13 +1253,16 @@ G 2015 40
 G 2015 353
 G 2015 353
 G 2017-074
+G 2018-040
 G 2015 40
 G 2017-074
+G 2018-040
 G 2015 353
 G 2014 296
 G 2015 40
 G 2014 296
 G 2015 353
+G 2018-040
 G 2014 296
 G 2015 353
 G 2015 353
@@ -1243,6 +1270,7 @@ G 2015 353
 G 2015 353
 G 2015 353
 G 2015 353
+G 2018-040
 G 2014 296
 G 2014 296
 G 2015 353
@@ -1253,20 +1281,84 @@ G 2015 40
 G 2017-074
 G 2017-074
 G 2015 40
+G 2018-040
+G 2018-040
 G 2017-074
 G 2015 40
 G 2017-074
 G 2017-074
 G 2015 40
+G 2018-040
 G 2015 40
+G 2018-040
 G 2015 40
 G 2017-074
+G 2018-040
+G 2018-040
+G 2018-040
 G 2017-074
 G 2017-074
 G 2015 40
+
+20
+Element
+Art. 30 Abs. 1bis
+Art. 30 Abs. 1ter
+Art. 30 Abs. 1quater
+Art. 30 Abs. 1quater
+Art. 30 Abs. 2
+Art. 31 Abs. 2, a.
+Art. 36 Abs. 1
+Art. 36 Abs. 1
+Art. 36 Abs. 1bis
+Art. 36 Abs. 2
+Art. 36 Abs. 2bis
+
+Nr. 516a
+Beschlussdatum
+20.11.2015
+07.01.2015
+29.05.2017
+30.05.2018
+29.05.2017
+29.05.2017
+07.01.2015
+29.05.2017
+29.05.2017
+29.05.2017
+29.05.2017
+
+Inkrafttreten
+01.02.2016
+01.02.2015
+01.08.2017
+01.08.2018
+01.08.2017
+01.08.2017
+01.02.2015
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+
+Änderung
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
+
+Fundstelle G
 G 2015 353
 G 2015 40
 G 2017-074
+G 2018-040
 G 2017-074
 G 2017-074
 G 2015 40
@@ -1277,7 +1369,7 @@ G 2017-074
 
 Nr. 516a
 
-19
+21
 
 Änderungstabelle - nach Beschlussdatum
 Beschlussdatum
@@ -1339,6 +1431,8 @@ Beschlussdatum
 29.05.2017
 29.05.2017
 29.05.2017
+30.05.2018
+30.05.2018
 
 Inkrafttreten
 01.08.2013
@@ -1399,6 +1493,8 @@ Inkrafttreten
 01.08.2017
 01.08.2017
 01.08.2017
+01.08.2018
+01.08.2018
 
 Element
 Erlass
@@ -1459,6 +1555,8 @@ Art. 36 Abs. 1
 Art. 36 Abs. 1bis
 Art. 36 Abs. 2
 Art. 36 Abs. 2bis
+Art. 4a
+Art. 7a Abs. 1, b.
 
 Änderung
 Erstfassung
@@ -1519,6 +1617,8 @@ geändert
 eingefügt
 geändert
 eingefügt
+eingefügt
+geändert
 
 Fundstelle G
 G 2013 452
@@ -1579,3 +1679,72 @@ G 2017-074
 G 2017-074
 G 2017-074
 G 2017-074
+G 2018-040
+G 2018-040
+
+22
+Beschlussdatum
+30.05.2018
+30.05.2018
+30.05.2018
+30.05.2018
+30.05.2018
+30.05.2018
+30.05.2018
+30.05.2018
+30.05.2018
+30.05.2018
+30.05.2018
+
+Nr. 516a
+Inkrafttreten
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+
+Element
+Art. 8 Abs. 1
+Art. 14 Abs. 2, f.
+Art. 15 Abs. 1, e.
+Art. 16 Abs. 3
+Art. 17 Abs. 1
+Art. 26 Abs. 6, a.
+Art. 26 Abs. 7, c.
+Art. 26 Abs. 9
+Art. 26 Abs. 9, a.
+Art. 26 Abs. 9, b.
+Art. 30 Abs. 1quater
+
+Änderung
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+
+Fundstelle G
+G 2018-040
+G 2018-040
+G 2018-040
+G 2018-040
+G 2018-040
+G 2018-040
+G 2018-040
+G 2018-040
+G 2018-040
+G 2018-040
+G 2018-040
