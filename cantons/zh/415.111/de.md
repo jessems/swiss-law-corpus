@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "415.111"
 title: "Universitätsordnung der Universität Zürich"
 lang: "de"
-version: "2017-08-01"
-source: "https://zh.odat.ch/cc/415.111-097.html"
+version: "2018-08-01"
+source: "https://zh.odat.ch/cc/415.111-101.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21925"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -377,7 +377,7 @@ Die Einrichtungen der Universität stehen den Angehörigen der Universität nach
 
 # 4. Teil: Lehre
 
-## 1. Abschnitt: Studienprogramme[^3]
+## 1. Abschnitt: Studienprogramme20
 
 ###### § 35 Studiengestaltung
 
@@ -399,9 +399,9 @@ Die Einrichtungen der Universität stehen den Angehörigen der Universität nach
 
 <sup>2</sup> Das Masterstudium wird mit einer Anzahl Kreditpunkte, dem Staatsexamen oder einer gleichwertigen Prüfung abgeschlossen. Das erfolgreiche Absolvieren des Masterstudiums führt zur Verleihung eines Mastertitels durch die Fakultät.
 
-###### § 37 Nachdiplomstudium
+###### § 37[^3] Lehrdiplom für Maturitätsschulen
 
-Das Nachdiplomstudium dient der Weiterbildung in einem oder mehreren Fächern.
+Der Studiengang Lehrdiplom für Maturitätsschulen vermittelt eine pädagogisch-didaktische Ausbildung für eine Lehrtätigkeit an Maturitätsschulen als Zusatz zu einem universitären fachwissenschaftlichen Masterabschluss oder einem äquivalenten Abschluss.
 
 ###### § 38 Doktoratsstudium
 
@@ -522,25 +522,34 @@ Der Universitätsrat erlässt ein Organisationsreglement[^16].
 
 ###### § 53 Zusammensetzung
 
-<sup>1</sup> Die Universitätsleitung setzt sich zusammen aus der Rektorin oder dem Rektor, den Prorektorinnen und Prorektoren sowie der Verwaltungsdirektorin oder dem Verwaltungsdirektor.
+<sup>1</sup> Die Universitätsleitung setzt sich zusammen aus:[^17]
+
+- 1. der Rektorin oder dem Rektor,
+- 2. den Prorektorinnen und Prorektoren,
+- 3. der Direktorin oder dem Direktor Universitäre Medizin,
+- 4. der Verwaltungsdirektorin oder dem Verwaltungsdirektor.
 
 <sup>2</sup> Die Generalsekretärin oder der Generalsekretär führt das Aktuariat und nimmt mit beratender Stimme an den Sitzungen der Universitätsleitung teil.
 
 <sup>3</sup> Gewählte Nachfolgerinnen und Nachfolger von Mitgliedern der Universitätsleitung nehmen mit beratender Stimme an den Sitzungen teil.
 
-###### § 54[^17] Wahl der Rektorin oder des Rektors sowie der Prorektorinnen und Prorektoren
+###### § 54[^17] Wahl der Rektorin oder des Rektors, der Prorektorinnen und Prorektoren sowie der Direktorin oder des Direktors Universitäre Medizin
 
-<sup>1</sup> Der Universitätsrat leitet das Wahlverfahren. Er setzt die Findungskommission ein.
+<sup>1</sup> Der Universitätsrat leitet das Verfahren zur Wahl der Rektorin oder des Rektors, der Prorektorinnen und Prorektoren sowie der Direktorin oder des Direktors Universitäre Medizin. Er setzt die Findungskommission ein.
 
-<sup>2</sup> Der Universitätsrat legt die Anzahl der Mitglieder der Findungskommission fest und bestimmt maximal die Hälfte ihrer Mitglieder, darunter mindestens ein Mitglied des Universitätsrats sowie mindestens eine externe Persönlichkeit. Die übrigen Mitglieder werden von der Erweiterten Universitätsleitung bestimmt. Die Findungskommission wird von einem Mitglied des Universitätsrats präsidiert.
+<sup>2</sup> Der Universitätsrat legt die Anzahl der Mitglieder der Findungskommission fest und bestimmt höchstens die Hälfte ihrer Mitglieder.
 
-<sup>3</sup> Der Universitätsrat kann auf die Einsetzung einer Findungskommission verzichten, wenn sich die Rektorin oder der Rektor bzw. eine Prorektorin oder ein Prorektor für eine Wiederwahl zur Verfügung stellt. Er holt dazu die Stellungnahme der Erweiterten Universitätsleitung ein.
+<sup>2bis</sup> Die Findungskommission setzt sich aus mindestens einem Mitglied des Universitätsrates (Vorsitz) sowie mindestens einer externen Persönlichkeit zusammen, die vom Universitätsrat ernannt werden.
 
-<sup>4</sup> Die Findungskommission erarbeitet eine Nominationsliste mit in der Regel mindestens zwei Kandidierenden. Die Nominationsliste wird nach Genehmigung durch den Universitätsrat an den Senat weitergeleitet.
+<sup>2ter</sup> Die übrigen Mitglieder der Findungskommission werden von der Erweiterten Universitätsleitung bestimmt. In die Findungskommissionen für die Direktorin oder den Direktor Universitäre Medizin ist eine Vertretung der Vertragsspitäler des Netzwerks Universitäre Medizin Zürich (UMZH) zu wählen.
 
-<sup>5</sup> Der Senat stellt auf der Grundlage der Nominationsliste und der persönlichen Vorstellung der Kandidierenden bei Fakultäten und Ständen zuhanden des Universitätsrats Antrag auf Wahl der Rektorin oder des Rektors sowie der Prorektorinnen und Prorektoren. Er kann weitere Persönlichkeiten zur Wahl beantragen.
+<sup>3</sup> Der Universitätsrat kann auf die Einsetzung einer Findungskommission verzichten, wenn sich die bisherige Amtsinhaberin oder der bisherige Amtsinhaber für eine Wiederwahl zur Verfügung stellt. Er holt dazu die Stellungnahme der Erweiterten Universitätsleitung ein. Bei der Wiederwahl der Direktorin oder des Direktors Universitäre Medizin ist zusätzlich eine Stellungnahme der Vertragsspitäler UMZH einzuholen.
 
-<sup>6</sup> Die Amtsdauer der Rektorin oder des Rektors beträgt vier Jahre, diejenige der Prorektorinnen und Prorektoren zwei Jahre. Wiederwahl ist zulässig.
+<sup>4</sup> Die Findungskommission erarbeitet eine Liste mit einer Kandidatin oder einem Kandidaten oder mehreren Kandidierenden. Diese Nominationsliste wird nach Genehmigung durch den Universitätsrat an den Senat weitergeleitet. Bei mehreren Kandidierenden können die Findungskommission und der Universitätsrat eine Rangierung vornehmen.
+
+<sup>5</sup> Die Kandidierenden stellen sich persönlich bei Fakultäten und Ständen vor. Der Senat stellt auf der Grundlage der Nominationsliste des Universitätsrates und der persönlichen Vorstellung der Kandidierenden zuhanden des Universitätsrates Antrag auf Wahl. Er kann weitere Persönlichkeiten zur Wahl beantragen.
+
+<sup>6</sup> Die Amtsdauer der Rektorin oder des Rektors, der Prorektorinnen und Prorektoren und der Direktorin oder des Direktors Universitäre Medizin beträgt vier Jahre. Wiederwahl ist zulässig.
 
 <sup>7</sup> Im Fall des Rücktritts oder der Entlassung vor Ablauf der Amtszeit und im Fall der dauernden Verhinderung eines Mitglieds der Universitätsleitung an der Amtsführung erfolgt für den Rest der Amtsdauer eine Ersatzwahl.
 
@@ -827,7 +836,69 @@ Während ihrer Amtsdauer werden die Dekanin oder der Dekan und allenfalls weiter
 
 Die Berufungs- und Beförderungskommissionen der Fakultäten stellen zuhanden der Universitätsleitung Antrag auf Berufung und Beförderung von Professorinnen und Professoren.
 
-### B. Institute
+### B. Sonderregelungen für die Medizinische Fakultät[^20]
+
+###### § 80b[^20] Grundsatz
+
+Für die Medizinische Fakultät gelten die §§ 74–80 a, vorbehältlich abweichender Regelungen in der Verordnung über die Forschung und Lehre der Universität im Gesundheitsbereich vom 16. April 2003[^21] sowie in den nachfolgenden Bestimmungen.
+
+###### § 80c[^20] Direktorium
+
+<sup>1</sup> Die Leitung der Medizinischen Fakultät obliegt dem Direktorium.
+
+<sup>2</sup> Dieses setzt sich zusammen aus der Direktorin oder dem Direktor Universitäre Medizin sowie der Dekanin oder dem Dekan der Medizinischen Fakultät und deren bzw. dessen Stellvertreterin oder Stellvertreter.
+
+<sup>3</sup> Ein Mitglied des Direktoriums vertritt die klinischen, ein anderes die nichtklinischen Bereiche.
+
+<sup>4</sup> Die Direktorin oder der Direktor Universitäre Medizin steht dem Direktorium vor. Das Direktorium entscheidet im Konsens. Kann keine Einigkeit erzielt werden, entscheidet die Direktorin oder der Direktor Universitäre Medizin.
+
+<sup>5</sup> Das Direktorium ist zuständig für die
+
+- 1. Umsetzung der Dachstrategie Universitäre Medizin,
+- 2. Budgetplanung der Fakultät sowie die Zuweisung der Ressourcen an die Institute,
+- 3. Wahrnehmung der fakultären Aufgaben, Kompetenzen und Verantwortlichkeiten im Rahmen des universitären Immobilienmanagements.
+
+<sup>6</sup> Im Übrigen obliegt ihm die Vorbereitung und Umsetzung von Geschäften im Zuständigkeitsbereich der Direktorin oder des Direktors Universitäre Medizin bzw. der Dekanin oder des Dekans.
+
+###### § 80d[^20] Direktorin oder Direktor Universitäre Medizin
+
+<sup>1</sup> Der Direktorin oder dem Direktor Universitäre Medizin obliegt die Koordination und operative Leitung des Netzwerks Universitäre Medizin Zürich nach Massgabe der Verordnung über die Forschung und Lehre der Universität im Gesundheitsbereich[^21].
+
+<sup>2</sup> Sie oder er ist weiter zuständig insbesondere für die
+
+- 1. Anträge zur Zusammensetzung der Berufungskommissionen sowie auf Ernennung, Beförderung und Entlassung von Professorinnen und Professoren,
+- 2. Anträge zur Entwicklungs- und Finanzplanung,
+- 3. Forschungsplanung,
+- 4. akademische Berichterstattung und Kommunikation,
+- 5. Qualitätssicherung und Evaluation,
+- 6. Vertretung der Medizinischen Fakultät sowie der die Medizinische Fakultät betreffenden Geschäfte der Universitätsleitung nach aussen,
+- 7. Koordination der Forschung und Lehre unter Berücksichtigung der Gesundheitsversorgung mit den Partnerinstitutionen.
+
+<sup>3</sup> Sie oder er kann bestimmte Aufgaben an die Dekanin oder den Dekan und deren bzw. dessen Stellvertreterin oder Stellvertreter übertragen.
+
+###### § 80e[^20] Dekanin oder Dekan
+
+<sup>1</sup> Die Dekanin oder der Dekan und deren bzw. dessen Stellvertreterin oder Stellvertreter leiten die Fakultät, soweit dafür nicht die Direktorin oder der Direktor Universitäre Medizin zuständig ist.
+
+<sup>2</sup> Sie sind zuständig für die
+
+- 1. Leitung der Fakultätsversammlung und der weiteren Fakultätsorgane,
+- 2. Führung des Dekanats,
+- 3. Anträge auf Ernennung, Beförderung und Entlassung von Privatdozentinnen und -dozenten, Titularprofessorinnen und -professoren sowie weitere Personalgeschäfte,
+- 4. Anträge auf Erlass der Institutsordnungen,
+- 5. Planung und Organisation der Ausbildung in Humanmedizin, Zahnmedizin und Chiropraktik,
+- 6. Verwaltung der finanziellen Mittel,
+- 7. Zuteilung von Aufgaben und Zuständigkeiten an die Prodekaninnen oder Prodekane,
+- 8. Förderung von Lehre und Forschung,
+- 9. Förderung des akademischen Nachwuchses und der Chancengleichheit.
+
+<sup>3</sup> Sie wirken mit an der Vorbereitung und Umsetzung der Geschäfte im Zuständigkeitsbereich der Direktorin oder des Direktors Universitäre Medizin.
+
+###### § 80f[^20] Organisationsreglement
+
+Das Organisationsreglement der Medizinischen Fakultät[^22] regelt die Einzelheiten.
+
+### C.[^17] Institute
 
 ###### § 81 Institutsorgane
 
@@ -889,8 +960,10 @@ Die Berufungs- und Beförderungskommissionen der Fakultäten stellen zuhanden de
 [^14]: Eingefügt durch URB vom 30. Oktober 2000 (OS 56, 369). In Kraft seit 1. Januar 2001.
 [^15]: LS 415.31.
 [^16]: LS 415.111.1.
-[^17]: Fassung gemäss URB vom 14. Dezember 2009 (OS 65, 39). In Kraft seit 1. Februar 2010.
+[^17]: Fassung gemäss URB vom 30. Januar 2017 (OS 72, 339; ABl 2017-03-03). In Kraft seit 1. August 2018.
 [^18]: LS 415.111.7.
 [^19]: Eingefügt durch URB vom 27. Juni 2005 (OS 60, 448). In Kraft seit 1. Januar 2006.
-[^20]: LS 415.16.
-[^21]: LS 415.431.
+[^20]: Eingefügt durch URB vom 30. Januar 2017 (OS 72, 339; ABl 2017-03-03). In Kraft seit 1. August 2018.
+[^21]: LS 415.16.
+[^22]: LS 415.431.
+[^23]: Fassung gemäss URB vom 14. Dezember 2009 (OS 65, 39). In Kraft seit 1. Februar 2010.
