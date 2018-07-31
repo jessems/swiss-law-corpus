@@ -1,10 +1,10 @@
 ---
 jurisdiction: "NW"
 number: "313.24_Anhang"
-title: "Interkantonale Vereinbarung über die Beiträge an die Ausbildungskosten in der beruflichen Grundbildung (Anhang: Schuljahr 2017/2018)"
+title: "Interkantonale Vereinbarung über die Beiträge an die Ausbildungskosten in der beruflichen Grundbildung (Anhang: Schuljahr 2018/2019)"
 lang: "de"
-version: "2017-08-01"
-source: "https://www.lexfind.ch/tolv/68630/de"
+version: "2018-08-01"
+source: "https://www.lexfind.ch/tolv/68632/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13391"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ Anhang 313.24
 
 Berufsfachschulvereinbarung, BFSV
 
-Anhang zur Berufsfachschulvereinbarung BFSV (Schuljahr 2017/2018)1
+Anhang zur Berufsfachschulvereinbarung BFSV (Schuljahr 2018/2019)1
 1.
 
 Angebote und Tarife
@@ -30,12 +30,12 @@ Woche
 Schulischer Anteil
 3–5 Tage pro Woche
 
-14‘700
+14‘500
 
 Berufsfachschule2
 
-Berufsmaturität
-nach der Lehre
+Berufsmaturität nach
+der Lehre
 
 Hinweise
 
@@ -60,19 +60,24 @@ Vollzeit
 Lehrwerkstätten, HMS,
 Basislehrjahr
 
-14‘700
+14‘500
 
 950 pro
 Jahreslektion
 
 Vollzeit 1 Jahr5
 
-14‘700
+14‘500
 
 berufsbegleitend
 2 Jahre5
 
 7‘700
+Reglement zur Subventionierung von üK vom
+16.09.2010
+
+http://www.sbbk.
+ch/dyn/21108.php
 
 überbetriebliche
 Kurse (üK)
@@ -80,14 +85,7 @@ Kurse (üK)
 Pauschale pro
 üK-Teilnehmertag6
 
-Reglement zur Subventionierung von üK vom
-16.09.2010
-
-http://www.sbbk.
-ch/dyn/21108.php
-
-Interkantonale
-Fachkurse (IFK)
+Interkantonale Fachkurse (IFK)
 
 Tarif festgelegt
 Leistungsvereinbarunaufgrund Vorjahres- gen zwischen Anbieter
@@ -118,8 +116,8 @@ pro Validierungsverfahren
 1
 
 Die Basis für die Beiträge bilden die Ergebnisse der Erhebung des SBFI und des BfS für
-die Jahre 2012 bis 2014. In diesen Beträgen ist ein pauschaler Infrastrukturaufwand in
-der Höhe von 10 % der Nettobetriebskosten enthalten (gemäss Art. 5 Abs. 2 lit. b).
+die Jahre 2012 bis 2014. In diesen Beträgen ist ein pauschaler Infrastrukturaufwand in der
+Höhe von 10 % der Nettobetriebskosten enthalten (gemäss Art. 5 Abs. 2 lit. b).
 2
 Das schulische Grundangebot der beruflichen Grundbildung ist vollumfänglich in den Tarifen enthalten. Dieses umfasst folgende Leistungen, die für die Lernenden unentgeltlich
 zu erbringen sind:
@@ -127,7 +125,7 @@ zu erbringen sind:
 – individuelle Begleitungen (bei EBA-Ausbildungen)
 – üK (bei Vollzeitausbildungen)
 
-Stand: 1. August 2017
+Stand: 1. August 2018
 
 7
 
@@ -160,5 +158,5 @@ __________________
 
 8
 
-Entscheid der Konferenz der Vereinbarungskantone BFSV vom 30. Oktober 2015,
-A 2017, 533; Inkrafttreten per 1. August 2017
+Entscheid der Konferenz der Vereinbarungskantone BFSV vom 28. Oktober 2016,
+A 2018, 57; Inkrafttreten per 1. August 2018
