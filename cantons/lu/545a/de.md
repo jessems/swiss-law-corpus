@@ -3,17 +3,17 @@ jurisdiction: "LU"
 number: "545a"
 title: "Studien- und Prüfungsordnung der Wirtschaftswissenschaftlichen Fakultät der Universität Luzern"
 lang: "de"
-version: "2016-08-01"
-source: "https://www.lexfind.ch/tolv/62755/de"
+version: "2018-08-01"
+source: "https://www.lexfind.ch/tolv/62756/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11891"
 format: "pdf"
 ---
 
 Nr. 545a
 Studien- und Prüfungsordnung
-der Wirtschaftswissenschaftlichen Fakultät
-der Universität Luzern
-vom 29. Juni 2016 (Stand 1. August 2016)
+der Wirtschaftswissenschaftlichen Fakultät der
+Universität Luzern
+vom 24. Januar 2018 (Stand 1. August 2018)
 
 Der Universitätsrat der Universität Luzern,
 gestützt auf § 16 Absatz 1g des Universitätsgesetzes vom 17. Januar 2000 1,
@@ -25,14 +25,15 @@ beschliesst:
 
 Studienangebot, Regelstudiendauer, Studienbeginn
 Das Studienangebot der Wirtschaftswissenschaftlichen Fakultät der Universität Luzern
-(nachfolgend Fakultät) umfasst in einer ersten Phase:
+(nachfolgend Fakultät) umfasst:
 a.
-das Bachelorstudium mit einer Regelstudiendauer von sechs Semestern,
+das Bachelorstudium mit einer Regelstudiendauer von sechs Semestern;
 b.
-Nebenfach- und Wahlschwerpunktstudien.
+das Masterstudium mit einer Regelstudiendauer von drei Semestern;
+c.
+Nebenfach- und Schwerpunktfachangebote.
 2
-Das Doktoratsstudium ist in einem eigenen Reglement geregelt. Die Regelungen für
-das Masterstudium folgen bis 2019.
+Das Doktoratsstudium ist in einem eigenen Reglement geregelt.
 1
 
 3
@@ -42,8 +43,8 @@ Ein Teilzeitstudium ist möglich. Die Studiendauer verlängert sich entsprechend
 § 2
 
 Verliehene Grade
-Absolventinnen und Absolventen des Bachelorstudiums der Wirtschaftswissenschaftlichen Fakultät wird der Grad eines Bachelor of Arts in Wirtschaftswissenschaften (BA in
-Economics and Management) verliehen.
+Absolventinnen und Absolventen des Bachelorstudiums der Fakultät wird der Grad eines Bachelor of Arts in Wirtschaftswissenschaften (BA in Economics and Management)
+verliehen.
 1
 
 1
@@ -53,17 +54,22 @@ Economics and Management) verliehen.
 SRL Nr. 539
 Siehe Tabellen mit Änderungsinformationen am Schluss des Erlasses.
 
-G 2016 150
+G 2018-011
 
 2
 
 Nr. 545a
 
+2
+
+Absolventinnen und Absolventen des Masterstudiums der Fakultät wird der Grad eines
+Master of Arts in Wirtschaftswissenschaften (MA in Economics and Management) verliehen.
+
 § 3
 
 Musterstudienplan, Lehrorganisation und Lehrformen
-Zur Orientierung der Studierenden und zur Erleichterung ihrer Studienplanung erstellt
-die Fakultätsversammlung einen Musterstudienplan. Dieser wird auf die Regelstudiendauer bei Vollzeitstudium ausgerichtet.
+Zur Orientierung der Studierenden und zur Erleichterung ihrer Studienplanung stellt
+die Fakultät Musterstudienpläne zur Verfügung.
 1
 
 2
@@ -76,11 +82,11 @@ Pflichtstoff geht, für das Vollzeitstudium kollisionsfrei angeboten werden.
 Die Fakultät sorgt dafür, dass
 a.
 die Dozentinnen und Dozenten Lehrformen einsetzen, welche dem jeweiligen
-Stand der Hochschuldidaktik entsprechen,
+Stand der Hochschuldidaktik entsprechen;
 b.
 sich die Dozentinnen und Dozenten im Bereich der Hochschuldidaktik und -pädagogik weiterbilden.
 
-2 Organe
+2 Organe und Zuständigkeiten
 § 4
 
 Dekanin oder Dekan
@@ -102,21 +108,17 @@ Die Fakultätsversammlung bestimmt eine hauptamtliche Professorin bzw. einen hau
 die Aufgaben.
 1
 
+Nr. 545a
+
+3
+
 § 7
 
 Studienausschuss
 Die Fakultätsversammlung kann einzelne Aufgaben einem Ausschuss übertragen, der
-mindestens aus der Dekanin bzw. dem Dekan und der Studiendelegierten bzw. dem Studiendelegierten besteht. Den Gruppierungen gemäss § 5 des Fakultätsreglements 2 steht
+mindestens aus der Dekanin bzw. dem Dekan und dem Studiendelegierten bzw. der Studiendelegierten besteht. Den Gruppierungen gemäss § 5 des Fakultätsreglements 2 steht
 jeweils eine Vertretung zu.
 1
-
-2
-
-SRL Nr. 545
-
-Nr. 545a
-
-3
 
 § 8
 
@@ -128,17 +130,44 @@ Dekanatsadministration delegieren.
 3 Zulassungs- und Studienvoraussetzungen
 § 9
 
-Bachelorstudium
-Für die Zulassung zum Bachelorstudium gelten die Bedingungen gemäss Universitätsstatut3 und den darauf gestützten Zulassungsrichtlinien der Universität Luzern.
+Allgemeines
+
+Für die Zulassung zum Studium gelten die Bedingungen gemäss Universitätsstatut 3
+und den darauf gestützten Zulassungsrichtlinien der Universität Luzern.
 1
+
+2
+
+Zu einem Studiengang wird nicht zugelassen, wer in derselben Studienrichtung an einer anderen Fakultät bzw. Universität des In- oder Auslandes wegen ungenügender Leistungen endgültig abgewiesen worden ist.
 
 § 10
 
-Deutschkenntnisse
-Studierende müssen über genügende Kenntnisse der deutschen Sprache in Wort und
-Schrift verfügen. Es gelten die Bestimmungen der Zulassungsrichtlinien der Universität
-Luzern.
+Masterstudium
+Zu einem Masterstudium wird zugelassen, wer mindestens über einen Bachelorabschluss einer universitären Hochschule oder einen äquivalenten Hochschulabschluss verfügt.
 1
+
+2
+
+Inhaberinnen und Inhaber eines Bachelordiploms in den Studienrichtungen «Betriebswirtschaftslehre» und «Volkswirtschaftslehre» haben Anspruch auf Zulassung ohne Bedingungen, wobei sich die Zuordnung zu einer Studienrichtung daran bemisst, dass der
+entsprechende Anteil der Studienleistungen mindestens 60 Credits beträgt.
+3
+
+In allen Fällen kann der Abschluss des Masterstudiums vom Nachweis weiterer Kenntnisse und Fähigkeiten abhängig gemacht werden, die im absolvierten Bachelorstudium
+nicht erworben wurden (Zulassung mit Auflagen).
+4
+
+Die Zulassung erfolgt anhand einer fachwissenschaftlichen Überprüfung des Bewerbungsdossiers (Äquivalenzprüfung) durch die Fakultät, die über die fachliche Eignung
+entscheidet.
+
+2
+3
+
+SRL Nr. 545
+SRL Nr. 539c
+
+4
+
+Nr. 545a
 
 4 Bachelorstudiengang
 § 11
@@ -162,110 +191,118 @@ Die Orientierungsstufe umfasst Lehrveranstaltungen in den Bereichen Volkswirtsch
 2
 
 Das Hauptstudium umfasst Lehrveranstaltungen in Volkswirtschaftslehre, Betriebswirtschaftslehre, Methoden und Rechtswissenschaft sowie einen Wahlpflichtbereich. Hinzu
-kommen ein Wahlbereich mit Studienleistungen aus dem Lehrange- bot aller Fakultäten
-der Universität Luzern sowie eine schriftliche Semesterarbeit.
-
+kommt ein Wahlbereich mit Studienleistungen aus dem Lehrangebot aller Fakultäten der
+Universität Luzern sowie eine schriftliche Semesterarbeit.
 3
 
-SRL Nr. 539c
-
-4
-
-Nr. 545a
-
-3
-
-Das Bachelorstudium der Fakultät bietet zwei Abschlussvarianten. Unter den in § 16
+Das Bachelorstudium der Fakultät bietet zwei Abschlussvarianten. Unter den in § 15
 dieser Ordnung festgelegten Voraussetzungen kann das Studium mit einer Bachelorarbeit abgeschlossen werden. Sind diese Voraussetzungen nicht erfüllt oder verzichten Studierende trotz Erfüllung der Leistungen auf eine Bachelorarbeit, müssen Studienleistungen (insbesondere Lehrveranstaltungen) im entsprechenden Umfang absolviert werden.
 4
 
 Aufbau, Module, Lehrveranstaltungen, Credits sowie spezifische Sprach- und Prüfungsanforderungen sind in Wegleitungen geregelt.
 
+5 Masterstudiengang
 § 13
 
-Zulassung zu Lehrveranstaltungen
-Die Zulassung zu Lehrveranstaltungen kann an den erfolgreichen Abschluss anderer
-Lehrveranstaltungen oder zusätzliche Voraussetzungen gekoppelt sein. Details werden
-mit dem Vorlesungsverzeichnis bekannt gegeben.
+Umfang und Dauer
+Während eines Masterstudiengangs mit der Regelstudienzeit von drei Semestern (bei
+Vollzeitstudium) sind mindestens 90 Credits zu erwerben.
 1
+
+2
+
+Der Masterstudiengang gliedert sich in einen Pflichtteil (Grundlagen) im Gesamtumfang von 24 Credits, eine Vertiefungsrichtung inklusive Masterarbeit (54 Credits) sowie
+einen Wahlbereich im Umfang von 12 Credits.
 
 § 14
 
-Extracurriculare Leistungen
-Im Wahlbereich sind studentische Leistungen, die ausserhalb des Curriculums erbracht
-werden, bis zu einem Gesamtumfang von 6 Credits anrechenbar.
-1
-
-2
-
-Zu diesen Leistungen zählen z.B. Projekte, Tutorate, die Mitarbeit in Forschungsprojekten oder in der studentischen Selbstverwaltung sowie qualifizierte Praktika. Details
-zu den Voraussetzungen und zur Anrechnung sind in einer Wegleitung geregelt.
-
-§ 15
-
-Mobilität
-Während des Bachelorstudiums können Studierende eine Studienphase an einer anderen universitären Hochschule absolvieren.
-1
-
-2
-
-Die Fakultät fördert die Mobilität durch den Abschluss von Vereinbarungen mit Universitäten und Fakultäten des In- und Auslandes.
-
-5 Bachelorarbeit
-§ 16
-
-Voraussetzungen
-Voraussetzung zur Zulassung zu einer Bachelorarbeit ist die erfolgreiche Absolvierung
-der Orientierungsstufe sowie von mindestens 60 positiv evaluierten Credits im Hauptstudium, einer bestandenen Semesterarbeit sowie einem gewichteten Gesamtnotenschnitt von mindestens 5 oder einer Note von mindestens 5,5 bei der Semesterarbeit.
-1
-
-§ 17
-
-Gutachterinnen und Gutachter
-Als Gutachterinnen bzw. Gutachter für Bachelorarbeiten kommen Professorinnen und
-Professoren sowie Dozentinnen und Dozenten der Fakultät mit Promotion in Frage.
+Aufbau
+Der Pflichtteil (Grundlagen) umfasst Lehrveranstaltungen in den Bereichen Volkswirtschaftslehre, Betriebswirtschaftslehre und Methoden.
 1
 
 Nr. 545a
 
 5
 
-§ 18
-1
 2
 
-Bestehen, Nichtbestehen und Wiederholung
-Die Bachelorarbeit ist bestanden, wenn sie mindestens mit der Note 4 bewertet wurde.
-Die Bachelorarbeit kann höchstens einmal wiederholt werden.
+Die Fakultät bietet Vertiefungsrichtungen in den Bereichen «Politische Ökonomie»
+(«Political Economics»), «Unternehmerisches Management» («Entrepreneurial Management») sowie «Gesundheitsökonomie und Gesundheitsmanagement» («Health Economics and Management») an.
+3
 
-§ 19
+Im Wahlbereich können Studienleistungen aus dem Lehrangebot aller Fakultäten der
+Universität Luzern erworben werden.
+4
+
+Aufbau, Module, Lehrveranstaltungen, Credits sowie spezifische Sprach- und Prüfungsanforderungen sind in einer Wegleitung geregelt.
+5
+
+Bis zum Abschluss des Bachelorstudiums können maximal 30 Credits aus dem Masterstudium erworben werden.
+
+6 Bachelorarbeit und Masterarbeit
+§ 15
+
+Voraussetzungen
+Voraussetzung zur Zulassung zu einer Bachelorarbeit ist die erfolgreiche Absolvierung
+der Orientierungsstufe sowie von mindestens 60 Credits im Hauptstudium, einer bestandenen Semesterarbeit sowie einem gewichteten Gesamtnotenschnitt von mindestens 5,0
+oder einer Note von mindestens 5,5 bei der Semesterarbeit.
+1
+
+2
+
+Voraussetzung zur Zulassung zur Masterarbeit ist die erfolgreiche Absolvierung von
+mindestens 30 Credits im Masterstudium.
+
+§ 16
+
+Gutachterinnen und Gutachter
+Als Gutachterinnen bzw. Gutachter für Bachelor- und Masterarbeiten kommen Professorinnen und Professoren sowie Dozentinnen und Dozenten der Fakultät mit Promotion
+in Frage.
+1
+
+§ 17
+
+Bestehen, Nichtbestehen und Wiederholung
+Bachelor- und Masterarbeiten sind bestanden, wenn sie mindestens mit der Note 4 bewertet wurden.
+1
+
+2
+
+Bachelor- und Masterarbeiten können höchstens einmal wiederholt werden.
+
+§ 18
 
 Detailregelungen
 Anmeldeverfahren, Abläufe und die detaillierten Anforderungen sind in einer Wegleitung geregelt.
 1
 
-6 Nebenfach- bzw. Schwerpunktfachangebote
-§ 20
+6
+
+Nr. 545a
+
+7 Nebenfach- bzw. Schwerpunktfachangebote
+§ 19
 
 Allgemeines
-Die Fakultätsversammlung definiert das Studienprogramm von Neben- bzw. Schwerpunktangeboten im Bereich der Wirtschaftswissenschaften im Einvernehmen mit der jeweiligen Fakultät. Die Voraussetzungen für den erfolgreichen Abschluss werden in einer
-Wegleitung umschrieben.
+Die Fakultätsversammlung definiert das Studienprogramm von Nebenfach- bzw.
+Schwerpunktfachangeboten im Bereich der Wirtschaftswissenschaften im Einvernehmen
+mit der jeweiligen Fakultät. Die Voraussetzungen für den erfolgreichen Abschluss werden in einer Wegleitung umschrieben.
 1
 
-7 Studienleistungen, Credits und Prüfungen
-§ 21
+8 Studienleistungen, Credits und Prüfungen
+§ 20
 
 Berechnung der Studienleistungen in Credits
-Die Fakultät berechnet die Studienleistungen in Credits gemäss dem European Credit
-Transfer and Accumulation System.
+Die Fakultät berechnet die Studienleistungen in Credits gemäss «European Credit
+Transfer and Accumulation System».
 1
 
 2
 
-Die Studienprogramme beruhen auf Studienleistungen von 30 Credits für die einzelnen
-Semester (bei Vollzeitstudium).
+Die Studienprogramme beruhen auf Studienleistungen von durchschnittlich 30 Credits
+für die einzelnen Semester (bei Vollzeitstudium).
 
-§ 22
+§ 21
 
 Erwerb von Credits
 Credits werden aufgrund erfolgreich erbrachter Studienleistungen erworben, insbesondere durch:
@@ -280,16 +317,73 @@ Vorlesung (3 Credits),
 b.
 Vorlesung mit Übung (6 Credits),
 c.
-Seminarveranstaltungen (3 Credits).
+Seminarveranstaltungen (3-4 Credits).
 3
-Für die obligatorische schriftliche Semesterarbeit werden 10 Credits vergeben, die Bachelorarbeit umfasst 20 Credits.
+Für die obligatorische schriftliche Semesterarbeit im Bachelorstudium werden 10 Credits vergeben, die Bachelorarbeit umfasst 20 Credits, die Masterarbeit 18 Credits.
 1
 
-6
+§ 22
+
+Extracurriculare Leistungen
+Im Wahlbereich des Bachelor- und des Masterstudiums sind studentische Leistungen,
+die ausserhalb des Curriculums erbracht werden, bis zu einem Gesamtumfang von jeweils 6 Credits anrechenbar.
+1
+
+2
+
+Zu diesen Leistungen zählen z.B. Projekte, Tutorate, die Mitarbeit in Forschungsprojekten oder in der studentischen Selbstverwaltung sowie qualifizierte Praktika. Details
+zu den Voraussetzungen und zur Anrechnung sind in einer Wegleitung geregelt.
 
 Nr. 545a
 
+7
+
 § 23
+
+Zulassung zu Lehrveranstaltungen
+Die Zulassung zu Lehrveranstaltungen kann an den erfolgreichen Abschluss anderer
+Lehrveranstaltungen oder zusätzliche Voraussetzungen gekoppelt sein. Details werden
+mit dem Vorlesungsverzeichnis bekanntgegeben.
+1
+
+§ 24
+
+Bewertungen
+Prüfungen und schriftliche Arbeiten werden mit Noten von 6 bis 1 in ganzen oder halben Noten bewertet. Einzelne Pflichtfächer sowie Wahlfächer können ausnahmsweise
+auch unbenotete, d.h. mit «pass» bzw. «fail» bewertete Studienleistungen umfassen.
+1
+
+2
+
+Eine Note unter 4,0 ist eine ungenügende Note.
+
+3
+
+Den einzelnen Noten entsprechen die folgenden Wertungen:
+a.
+6 hervorragend,
+b.
+5,5 sehr gut,
+c.
+5 gut,
+d.
+4,5 befriedigend,
+e.
+4 genügend,
+f.
+3,5 mangelhaft,
+g.
+3 schlecht,
+h.
+2,5 schlecht bis sehr schlecht,
+i.
+2 sehr schlecht,
+j.
+1,5 sehr schlecht bis unbrauchbar,
+k.
+1 unbrauchbar bzw. unlauteres Prüfungsverhalten.
+
+§ 25
 
 Anrechnung extern erbrachter Leistungen
 Die bzw. der Studiendelegierte entscheidet über die Anrechnung von Studienleistungen
@@ -307,68 +401,39 @@ Die Anrechnung von Studienleistungen im Rahmen von Studierendenmobilität erfolg
 mittels Learning Agreement.
 4
 
-Im Bachelorstudium können insgesamt maximal 90 Credits angerechnet werden.
-
+Im Bachelorstudium können insgesamt maximal 90 Credits angerechnet werden, im
+Masterstudium maximal 45 Credits.
 5
 
 Leistungen, die bereits für einen Studienabschluss angerechnet worden sind, können
 nicht für einen weiteren Studienabschluss angerechnet werden.
 6
 
-Im Falle inhaltlicher Äquivalenz werden auch Fehlversuche bei der Anrechnung berücksichtigt.
+Im Falle inhaltlicher Äquivalenz werden im Pflichtbereich auch Fehlversuche bei der
+Anrechnung berücksichtigt.
 7
 
 Es sind nur Studienleistungen für einen Abschluss anrechenbar, deren Erwerb nicht
 mehr als acht Jahre zurückliegt.
 
-§ 24
-
-Bewertungen
-Prüfungen und schriftliche Arbeiten werden mit Noten von 6 bis 1 in ganzen oder halben Noten bewertet. Wahlfächer können ausnahmsweise auch unbenotete, d.h. mit
-«Nichtbestehen» bzw. «Bestehen» bewertete Studienleistungen umfassen.
-1
-
-2
-3
-
-Eine Note unter 4 ist eine ungenügende Note.
-Den einzelnen Noten entsprechen die folgenden Wertungen:
-Note
-
-Wertung
-
-6
-5,5
-5
-4,5
-4
-3,5
-3
-2,5
-2
-1,5
-1
-
-hervorragend
-sehr gut
-gut
-befriedigend
-genügend
-mangelhaft
-schlecht
-schlecht bis sehr schlecht
-sehr schlecht
-sehr schlecht bis unbrauchbar
-unbrauchbar bzw. unlauteres Prüfungsverhalten
+8
 
 Nr. 545a
 
-7
+§ 26
 
-§ 25
+Mobilität
+Während des Studiums können Studierende eine Studienphase an einer anderen universitären Hochschule absolvieren.
+1
+
+2
+
+Die Fakultät fördert die Mobilität durch den Abschluss von Vereinbarungen mit Universitäten und Fakultäten des In- und Auslandes.
+
+§ 27
 
 Prüfungsmodalitäten
-Prüfungssessionen finden zweimal jährlich, in der Regel nach Abschluss der Lehrveranstaltungen, statt. Die Daten werden durch das Dekanat rechtzeitig bekannt gegeben.
+Prüfungssessionen finden zweimal jährlich, in der Regel nach Abschluss der Lehrveranstaltungen statt. Die Daten werden rechtzeitig veröffentlicht.
 1
 
 2
@@ -382,9 +447,9 @@ Prüfungen können schriftlich und/oder mündlich erfolgen.
 4
 
 Prüfungsart und Prüfungsdauer werden von den Dozierenden festgelegt und jeweils im
-Vorlesungsverzeichnis bekannt gegeben.
+Vorlesungsverzeichnis bekanntgegeben.
 
-§ 26
+§ 28
 1
 
 Seminarleistungen
@@ -392,12 +457,12 @@ Seminarleistungen bedingen eine Form der Leistungskontrolle.
 
 2
 
-Form, Umfang und Fristen von Seminarleistungen werden von den Dozierenden festgelegt und zu Beginn der Lehrveranstaltung bekannt gegeben.
+Form, Umfang und Fristen von Seminarleistungen werden von den Dozierenden festgelegt und zu Beginn der Lehrveranstaltung bekanntgegeben.
 
-§ 27
+§ 29
 
 Prüfungssprache
-Wird vor der Prüfung nichts anderes bekannt gegeben, entspricht die Prüfungssprache
+Wird vor der Prüfung nichts anderes bekanntgegeben, entspricht die Prüfungssprache
 der Sprache der Lehrveranstaltung.
 1
 
@@ -406,39 +471,38 @@ der Sprache der Lehrveranstaltung.
 Auf Antrag kann die Prüferin oder der Prüfer eine andere Prüfungssprache bewilligen.
 Der Antrag muss spätestens vier Wochen vor der Prüfung schriftlich gestellt werden.
 
-§ 28
+§ 30
 
 Bestehen, Nichtbestehen und Wiederholen von Lehrveranstaltungen
 Zum Bestehen einer Prüfung muss mindestens die Note 4 erzielt werden. Bestandene
-Prüfungen können nicht wiederholt werden. Eine nicht bestandene Prüfung gilt als Fehlversuch.
+Prüfungen können nicht wiederholt werden. Eine nichtbestandene Prüfung gilt als Fehlversuch.
 1
 
 2
 
-Bei Nichtbestehen kann eine Prüfung beliebig oft wiederholt werden, sofern die Studienleistung weiterhin Teil des Lehrangebots ist und allfällige Höchstgrenzen für Fehlversuche gemäss § 33 eingehalten werden. Es besteht kein Anspruch auf eine unmittelbare Wiederholung. Im Regelfall findet eine erneute Prüfungsdurchführung frühestens in
+Bei Nichtbestehen kann eine Prüfung beliebig oft wiederholt werden, sofern die Studienleistung weiterhin Teil des Lehrangebots ist und allfällige Höchstgrenzen für Fehlversuche gemäss § 35 eingehalten werden. Es besteht kein Anspruch auf eine unmittelbare Wiederholung. Im Regelfall findet eine erneute Prüfungsdurchführung frühestens in
 der folgenden Prüfungssession statt.
-
-§ 29
-
-Anmeldung zur Prüfung, Rückzug
-Die Prüfungsanmeldung erfolgt durch die verpflichtende elektronische Anmeldung zur
-Lehrveranstaltung. An- oder Abmeldung ist nach der vom Dekanat kommunizierten Frist
-nicht mehr möglich. Detailregelungen werden in einer Wegleitung umschrieben.
-1
-
-8
 
 Nr. 545a
 
-§ 30
+9
+
+§ 31
+
+Anmeldung zu Studienleistungen und Prüfungen, Rückzug
+Die Anmeldung für Prüfungen und andere Studienleistungen erfolgt elektronisch innerhalb einer zuvor kommunizierten Anmeldefrist. Eine An- oder Abmeldung ist nach Ablauf dieser Frist nicht mehr möglich. Detailregelungen können in einer Wegleitung umschrieben werden.
+1
+
+§ 32
 
 Verzicht auf Prüfungsantritt und Prüfungsabbruch
 Tritt die Kandidatin bzw. der Kandidat die Prüfung ohne triftigen Grund nicht an, so
-gilt die Prüfung als nicht bestanden und wird mit der Note 1 bewertet. Triftige Gründe
-sind namentlich eigene, durch Arztzeugnis nachgewiesene Krankheit oder schwere Erkrankung oder Todesfall in der Familie.
+gilt die Prüfung als nicht bestanden und wird mit der Note 1,0 bewertet. Triftige Gründe
+sind namentlich eigene, durch Arztzeugnis nachgewiesene Krankheit oder schwere Erkrankung oder Todesfall in der Familie. Details können in einer Wegleitung geregelt
+werden.
 1
 
-§ 31
+§ 33
 
 Nachteilsausgleich allgemein und Verlängerung der Prüfungsdauer
 Hinsichtlich des Ausgleichs von Nachteilen aufgrund einer körperlichen, geistigen oder
@@ -450,26 +514,27 @@ psychischen Behinderung gelten die Richtlinien der Universität. Zuständig für
 Die bzw. der Studiendelegierte kann bei Vorliegen triftiger Gründe, insbesondere wegen einer anderen Maturitätssprache als Deutsch, die Dauer mündlicher und schriftlicher
 Prüfungen im Einzelfall auf Gesuch hin angemessen verlängern.
 
-§ 32
-
-Prüfungseinsicht
-Den Studierenden steht das Recht auf Einsicht in die Prüfungsunterlagen zu. Näheres
-regelt eine Wegleitung.
+§ 34
 1
 
-§ 33
+Prüfungseinsicht
+Den Studierenden steht das Recht auf Einsicht in die Prüfungsunterlagen zu.
+
+§ 35
 
 Studienausschluss
-Die Credits aller nicht bestandenen Studienleistungen (Fehlversuche) werden summiert, ausgenommen ist ein Fehlversuch bei der Bachelorarbeit. Erreicht die Gesamtsumme aller nicht bestandenen Studienleistungen das Äquivalent von 60 Credits, wird
-die Studentin oder der Student vom Studium und der bzw. den betreffenden Studienrichtungen endgültig ausgeschlossen. Der Ausschluss wird von der Fakultät verfügt.
+Die Credits aller nichtbestandenen Studienleistungen (Fehlversuche) werden summiert,
+ausgenommen ist ein Fehlversuch bei der Bachelor- bzw. Masterarbeit. Erreicht die Gesamtsumme aller nicht bestandenen Studienleistungen das Äquivalent von 60 Credits
+(Bachelorstufe) bzw. 30 Credits (Masterstufe), wird die Studentin oder der Student vom
+Studium und der bzw. den betreffenden Studienrichtungen endgültig ausgeschlossen.
+Der Ausschluss wird von der Fakultät verfügt.
 1
 
 2
 
-Ebenfalls vom weiteren Studium ausgeschlossen wird, wer die Bachelorarbeit auch
-nach einer Wiederholung nicht bestanden hat.
+Ebenfalls vom weiteren Studium ausgeschlossen wird, wer die Bachelor- bzw. Masterarbeit auch im zweiten Versuch nicht bestanden hat.
 
-§ 34
+§ 36
 
 Unkorrektheiten bei Prüfungen
 Es ist unzulässig, während einer Prüfung:
@@ -478,22 +543,22 @@ andere als die zugelassenen Hilfsmittel mitzuführen oder zu verwenden,
 b.
 mit anderen Personen Informationen auszutauschen oder sie bei der Abfassung der
 Prüfung zu unterstützen,
-c.
-die Ruhe im Raum absichtlich zu stören,
-d.
-weiterzuschreiben, nachdem durch die Prüfungsaufsicht das Ende der Prüfungszeit erklärt worden ist. Die Prüfungszeit richtet sich nach den Vorgaben der Wegleitung zur Studien- und Prüfungsordnung.
 1
+
+10
 
 Nr. 545a
 
-9
+c.
+d.
 
+die Ruhe im Raum absichtlich zu stören,
+weiterzuschreiben, nachdem durch die Prüfungsaufsicht das Ende der Prüfungszeit erklärt worden ist.
 2
-
 Unkorrektheiten haben das Nichtbestehen der Prüfung und die Vergabe der Note 1 zur
 Folge. Vorbehalten bleiben Sanktionen der Universität gemäss § 36 des Universitätsstatuts4.
 
-§ 35
+§ 37
 1
 
 Schriftliche Arbeiten
@@ -503,12 +568,12 @@ Zur Annahme einer schriftlichen Arbeit muss mindestens die Note 4 erzielt werden
 
 Eine als ungenügend beurteilte schriftliche Arbeit kann innerhalb von drei Monaten
 nach Notenbekanntgabe überarbeitet und erneut eingereicht werden. Wird die überarbeitete Fassung erneut als ungenügend bewertet, ist die Arbeit endgültig abgelehnt und
-zählt als Fehlversuch. Es ist eine Arbeit mit einem neuen Thema zu verfassen.
+zählt als Fehlversuch. Es ist eine Arbeit mit einem neuen Thema zu verfassen. Abschlussarbeiten unterliegen einer eigenen Regelung.
 
-§ 36
+§ 38
 
 Plagiate und Ghostwriting
-Wird eine Studienleistung nicht in allen Teilen selbständig erbracht, oder werden verwendete kreative Leistungen Dritter nicht oder nicht ausreichend kenntlich gemacht,
+Wird eine Studienleistung nicht in allen Teilen selbstständig erbracht, oder werden verwendete kreative Leistungen Dritter nicht oder nicht ausreichend kenntlich gemacht,
 wird sie als nicht bestanden und mit der Note 1 bewertet.
 1
 
@@ -521,59 +586,57 @@ oder der Kandidat von der betreffenden Studienrichtung oder den betreffenden Stu
 Wird die Täuschung erst nach Beendigung des Studiums bekannt, kann der verliehene
 Grad entzogen werden.
 
-8 Studienabschluss
-§ 37
+9 Studienabschluss
+§ 39
 
-Abschluss des Bachelorstudiums
-Das Bachelorstudium schliesst ab, wer alle Studienleistungen gemäss gültiger Wegleitung bestanden hat.
+Abschluss des Studiums
+Ein Bachelor- oder Masterstudium schliesst ab, wer alle Studienleistungen gemäss gültiger Wegleitung zum Studienaufbau bestanden hat.
 1
 
 2
 
-Wer das Bachelorstudium endgültig nicht besteht, erhält auf Wunsch eine Bestätigung
-über die bestandenen Einzelprüfungen.
+Wer das Studium endgültig nicht besteht, erhält auf Wunsch eine Bestätigung über die
+bestandenen Einzelprüfungen.
 
-§ 38
+4
 
-Zusammensetzung der Gesamtnote des Bachelorabschlusses
-Die Abschlussnote des Bachelorstudiums wird als nach Credits gewichteter Durchschnitt aller benoteten Studienleistungen berechnet. Die Berechnung des Notenschnitts
-erfolgt exakt, das Ergebnis wird auf zwei Nachkommastellen gerundet.
+SRL Nr. 539c
+
+Nr. 545a
+
+11
+
+§ 40
+
+Zusammensetzung der Gesamtnote des Studienabschlusses
+Die Abschlussnote des Bachelor- bzw. Masterstudiums wird als nach Credits gewichteter Durchschnitt aller benoteten Studienleistungen berechnet. Die Berechnung des
+Notenschnitts erfolgt exakt, das Ergebnis wird auf zwei Nachkommastellen gerundet.
 1
 
 2
 
 Sind extern erbrachte Studienleistungen anzurechnen, legt die bzw. der Studiendelegierte die Zusammensetzung der Gesamtnote fest.
-4
 
-SRL Nr. 539c
-
-10
-
-Nr. 545a
-
-§ 39
+§ 41
 
 Prädikate
 Den Noten werden folgende Prädikate zugeordnet:
 a.
-Bei einem Durchschnitt von 5,75–6,00: summa cum laude,
+Bei einem Durchschnitt von 5,75-6,00: summa cum laude,
 b.
-bei einem Durchschnitt von 5,25–5,74: insigni cum laude,
+bei einem Durchschnitt von 5,25-5,74: insigni cum laude,
 c.
-bei einem Durchschnitt von 4,75–5,24: magna cum laude,
+bei einem Durchschnitt von 4,75-5,24: magna cum laude,
 d.
-bei einem Durchschnitt von 4,25–4,74: cum laude,
+bei einem Durchschnitt von 4,25-4,74: cum laude,
 e.
-bei einem Durchschnitt von 4,00–4,24: rite.
-2
-Ein Abschluss mit einer Bachelorarbeit wird gesondert hervorgehoben.
+bei einem Durchschnitt von 4,00-4,24: rite.
 1
 
-§ 40
+§ 42
 
 Diplom und Diplomzusatz
-Das Diplom bestätigt den erfolgreichen Abschluss des Bachelorstudiengangs der Fakultät. Es enthält die genaue Bezeichnung des Studiengangs sowie den erworbenen
-Grad, die Gesamtnote und das entsprechende Prädikat.
+Das Diplom bestätigt den erfolgreichen Abschluss des Bachelor- oder Masterstudiengangs der Fakultät. Es enthält die genaue Bezeichnung des Studiengangs sowie den erworbenen Grad, die Gesamtnote und das entsprechende Prädikat.
 1
 
 2
@@ -584,7 +647,7 @@ Das Diplom wird von der Dekanin oder dem Dekan unterzeichnet. Die Namen der Dipl
 Mit dem Diplom erhält die Absolventin oder der Absolvent einen Diplomzusatz ausgestellt. Dieser enthält detaillierte Angaben zum absolvierten Studium und zu erzielten
 Einzelbewertungen der Studienleistungen.
 
-§ 41
+§ 43
 
 Abschlusszeugnisse und Zeugniszusatz
 Studierende anderer Fakultäten und Universitäten erhalten beim erfolgreichen Abschluss eines Nebenfachs an der Fakultät ein Abschlusszeugnis.
@@ -598,84 +661,87 @@ wird von der Dekanin oder dem Dekan unterzeichnet.
 
 Mit dem Abschlusszeugnis erhält die Absolventin oder der Absolvent einen Zeugniszusatz ausgestellt. Dieser enthält detaillierte Angaben zum absolvierten Studium und zu erzielten Einzelbewertungen der Studienleistungen.
 
-9 Schlussbestimmungen
-§ 42
+12
+
+Nr. 545a
+
+10 Schlussbestimmungen
+§ 44
 1
 
 Wegleitungen
 Die Fakultätsversammlung formuliert Wegleitungen.
 
-§ 43
+§ 45
 
 Prüfungsgebühren
 Die Prüfungsgebühren richten sich nach den Bestimmungen über die Erhebung von
-Gebühren an der Universität Luzern.
+Gebühren an der Universität Luzern5.
 1
 
-Nr. 545a
-
-11
-
-§ 44
+§ 46
 
 Härtefälle
 Zur Vermeidung von Härtefällen kann die Dekanin oder der Dekan auf schriftliches
 Gesuch hin ausnahmsweise von einzelnen Bestimmungen dieser Ordnung abweichen.
 1
 
-§ 45
+§ 47
 
 Rechtsmittel
 Gegen Entscheide in Zusammenhang mit dieser Studien- und Prüfungsordnung kann
-nach den Bestimmungen des Universitätsgesetzes 5 und des Gesetzes über die Verwaltungsrechtspflege6 beim Bildungs- und Kulturdepartement Verwaltungsbeschwerde geführt werden.
+nach den Bestimmungen des Universitätsgesetzes 6 und des Gesetzes über die Verwaltungsrechtspflege beim Bildungs- und Kulturdepartement Verwaltungsbeschwerde 7 geführt werden.
 1
 
 2
 
 Die Beschwerdefrist beträgt 30 Tage.
 
-§ 46
+§ 48
 
-Inkrafttreten
-Die Studien- und Prüfungsordnung tritt am 1. August 2016 in Kraft. Sie ist zu veröffentlichen.
+Übergangsbestimmung
+Vor dem 1. August 2018 begonnene Studien werden unter den Bestimmungen der Studien- und Prüfungsordnung der Wirtschaftswissenschaftlichen Fakultät vom 29. Juni
+2016 weitergeführt und beendet.
 1
 
 5
 6
+7
 
+SRL Nr. 544
 SRL Nr. 539
 SRL Nr. 40
 
-12
-
 Nr. 545a
+
+13
 
 Änderungstabelle - nach Paragraf
 Element
 Erlass
 
 Beschlussdatum
-29.06.2016
+24.01.2018
 
 Inkrafttreten
-01.08.2016
+01.08.2018
 
 Änderung
 Erstfassung
 
 Fundstelle G
-G 2016 150
+G 2018-011
+
+14
 
 Nr. 545a
 
-13
-
 Änderungstabelle - nach Beschlussdatum
 Beschlussdatum
-29.06.2016
+24.01.2018
 
 Inkrafttreten
-01.08.2016
+01.08.2018
 
 Element
 Erlass
@@ -684,4 +750,4 @@ Erlass
 Erstfassung
 
 Fundstelle G
-G 2016 150
+G 2018-011
