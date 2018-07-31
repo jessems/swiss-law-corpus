@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "423.152"
 title: "Verordnung über die Promotion und die Maturität an den Mittelschulen"
 lang: "de"
-version: "2017-08-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/423.152/versions/2425/show_as_json"
+version: "2018-08-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/423.152/versions/2619/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1036"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über die Promotion und die Maturität an den Mittelschulen
 
 (Maturitätsverordnung)
 
-Vom 23.06.1999 (Stand 01.08.2017)
+Vom 23.06.1999 (Stand 01.08.2018)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -139,7 +139,7 @@ beschliesst:
 
 <sup>1</sup> Die Maturitätsprüfung findet am Ende des Lehrgangs statt. \*
 
-<sup>2</sup> Die Zulassung zur Prüfung setzt den Besuch des letzten Schuljahres in der Regel an derjenigen Lehranstalt voraus, an welcher die Prüfung abgelegt wird.
+<sup>2</sup> Die Zulassung zur Prüfung setzt den Besuch des letzten Schuljahrs in der Regel an derjenigen Mittelschule, an welcher die Prüfung abgelegt wird, sowie die fristgerechte Abgabe der Maturaarbeit und deren Präsentation voraus. \*
 
 ###### § 13 Prüfungsziel, Inhalte und Anforderungen
 
@@ -180,9 +180,9 @@ beschliesst:
 
 ###### § 17 Verstösse gegen die Prüfungsordnung
 
-<sup>1</sup> Bei nachgewiesenen unredlichen Handlungen wird die ganze Maturitätsprüfung durch das Departement Bildung, Kultur und Sport für ungültig erklärt. Die Kandidatinnen und Kandidaten sind vor Beginn der Prüfung von der Schulleitung darauf aufmerksam zu machen. \*
+<sup>1</sup> Das Departement Bildung, Kultur und Sport erklärt die ganze Maturitätsprüfung für ungültig, wenn unredliche Handlungen begangen, insbesondere wenn unerlaubte Hilfsmittel mitgeführt werden, sowie bei unentschuldigtem Nichterscheinen zu einer der Prüfungen. Die Kandidatinnen und Kandidaten sind vor Beginn der Maturitätsprüfung von der Schulleitung darauf aufmerksam zu machen. \*
 
-<sup>2</sup> Die Prüfung kann am nächsten Prüfungstermin wiederholt werden, sofern es sich bei der ungültig erklärten Prüfung um den ersten Versuch gehandelt hat.
+<sup>2</sup> Die Prüfung kann am nächsten Prüfungstermin wiederholt werden, sofern es sich bei der für ungültig erklärten Prüfung um den ersten Versuch gehandelt hat. \*
 
 <sup>3</sup> Auf Gesuch kann das letzte Schuljahr wiederholt werden. In diesem Fall zählen die Zeugnisnoten des Wiederholungsjahres für die Maturität.
 
@@ -447,6 +447,9 @@ Pfirter
 | 03.05.2017 | 01.08.2017 | § 5 Abs. 1, lit. a) | geändert | 2017/5-21 |
 | 03.05.2017 | 01.08.2017 | § 5 Abs. 2, lit. a) | geändert | 2017/5-21 |
 | 03.05.2017 | 01.08.2017 | § 5 Abs. 4 | eingefügt | 2017/5-21 |
+| 09.05.2018 | 01.08.2018 | § 12 Abs. 2 | geändert | 2018/4-18 |
+| 09.05.2018 | 01.08.2018 | § 17 Abs. 1 | geändert | 2018/4-18 |
+| 09.05.2018 | 01.08.2018 | § 17 Abs. 2 | geändert | 2018/4-18 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -475,6 +478,7 @@ Pfirter
 | § 10 Abs. 3 | 19.05.2010 | 01.08.2010 | geändert | 2010 S. 152 |
 | § 11 | 19.05.2010 | 01.08.2010 | totalrevidiert | 2010 S. 152 |
 | § 12 Abs. 1 | 19.05.2010 | 01.08.2010 | geändert | 2010 S. 152 |
+| § 12 Abs. 2 | 09.05.2018 | 01.08.2018 | geändert | 2018/4-18 |
 | § 13 Abs. 1 | 19.05.2010 | 01.08.2010 | geändert | 2010 S. 152 |
 | § 14 | 22.05.2002 | 01.08.2002 | totalrevidiert | 2002 S. 173 |
 | § 15 | 22.05.2002 | 01.08.2002 | totalrevidiert | 2002 S. 173 |
@@ -488,6 +492,8 @@ Pfirter
 | § 15 Abs. 5 | 20.10.2010 | 01.08.2011 | aufgehoben | 2011/3-14 |
 | § 16 Abs. 2 | 22.05.2002 | 01.08.2002 | geändert | 2002 S. 173 |
 | § 17 Abs. 1 | 02.05.2007 | 01.08.2007 | geändert | 2007 S. 67 |
+| § 17 Abs. 1 | 09.05.2018 | 01.08.2018 | geändert | 2018/4-18 |
+| § 17 Abs. 2 | 09.05.2018 | 01.08.2018 | geändert | 2018/4-18 |
 | § 18 | 02.05.2007 | 01.08.2007 | totalrevidiert | 2007 S. 67 |
 | § 19 | 02.05.2007 | 01.08.2007 | totalrevidiert | 2007 S. 67 |
 | § 20 | 02.05.2007 | 01.08.2007 | totalrevidiert | 2007 S. 67 |
