@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "613.111"
 title: "Weisungen über die Unterrichtsorganisation an der Volksschule"
 lang: "de"
-version: "2017-08-01"
-source: "https://www.lexfind.ch/tolv/82322/de"
+version: "2018-08-01"
+source: "https://www.lexfind.ch/tolv/82324/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16697"
 format: "pdf"
 ---
@@ -18,9 +18,10 @@ Weisungen über die Unterrichtsorganisation an der Volksschule
 
 Der Erziehungsrat des Kantons Schwyz,
 gestützt auf §§ 11, 12, 13, 16 und 27 des Volksschulgesetzes vom 19. Oktober
-2005, 2
+2005,2
 
 beschliesst:
+
 I. Allgemeines
 §1
 
@@ -68,7 +69,7 @@ Der Schulträger sorgt für die unentgeltliche Abgabe der notwendigen Lehrmittel
 und Verbrauchsmaterialien.
 1
 
-SRSZ 1.2.2018
+SRSZ 1.2.2019
 
 1
 
@@ -78,6 +79,7 @@ II. Kindergarten
 
 Eintritt
 
+1
 Jedes Kind, das am 31. Juli das 5. Altersjahr zurückgelegt hat, besucht im
 nächsten Schuljahr den obligatorischen Kindergarten.
 2
@@ -87,7 +89,6 @@ ein Jahr vorverlegt wird.
 3
 Das erste Jahr des Zweijahreskindergartens ist freiwillig und unentgeltlich.
 Nach der Aufnahme sind die Kinder zum regelmässigen Besuch verpflichtet.
-1
 
 §64
 
@@ -125,20 +126,21 @@ Block B Mathematik (inkl. Informatik)
 Block C Natur, Mensch, Gesellschaft
 Block D Gestalten, Bewegung und Sport, Musik
 Block E* konfessioneller Religionsunterricht
-2
-Die wöchentliche Unterrichtzeit für die einzelnen Klassen setzt sich gemäss
-nachstehender Lektionentafel zusammen. Eine Lektion dauert 45 Minuten.
+
 1
 
 2
 
 613.111
+Die wöchentliche Unterrichtzeit für die einzelnen Klassen setzt sich gemäss
+nachstehender Lektionentafel zusammen. Eine Lektion dauert 45 Minuten.
+3
 Für jede Klasse gilt eine verbindliche Lektionenzahl. Eine bis zwei Lektionen
 stehen zur flexiblen Nutzung zur Verfügung. Diese können
 a) durch die Klassenlehrperson innerhalb der vorgegebenen Zeitspannen den
 einzelnen Blöcken fix zugeordnet werden oder
 b) auf der Grundlage eines vom Kanton bewilligten Konzepts als klassenübergreifendes Zeitgefäss eingesetzt werden.
-3
+2
 
 Block
 
@@ -327,16 +329,17 @@ An Nachmittagen mit Unterricht ist eine Unterrichtszeit von zwei bis drei Lektio
 3
 Der Schulrat entscheidet nach Anhören der Lehrpersonen über das Alternieren
 in der ersten und zweiten Primarklasse. Es können maximal zwei Unterrichtslektionen alterniert werden.
-4
-Bei kurzfristigen Schulausfällen hat der Schulträger für den ersten Tag eine
-Betreuung zu organisieren.
 1
 
-SRSZ 1.2.2018
+SRSZ 1.2.2019
 
 3
 
 613.111
+4
+Bei kurzfristigen Schulausfällen hat der Schulträger für den ersten Tag eine
+Betreuung zu organisieren.
+
 § 10
 
 Einführungsklasse
@@ -361,11 +364,11 @@ keine Einigung über die Zuweisung zustande, ist eine Abklärung durch die Abtei
 
 c) Lehrplan und Unterrichtszeit
 
-1
 Der Unterricht in den Einführungsklassen richtet sich nach dem Lehrplan für
 die erste Primarklasse.
 2
 Für die Unterrichtszeit der Einführungsklassen gelten die gleichen Bestimmungen wie für die erste Klasse der Primarschule.
+1
 
 § 13
 
@@ -380,80 +383,35 @@ bewilligt werden.
 1
 
 IV. Sekundarstufe I
-§ 14
+§ 14 8
 
 Organisationsform: Zwei Modelle
 
 Für die dreiteilige Sekundarstufe I gilt folgende Gliederung: Sekundarschule
-mit höheren Ansprüchen, Realschule mit mittleren Ansprüchen und Werkschule
-mit Grundansprüchen.
+mit höheren Ansprüchen (erfüllt den Grundanspruch der Kompetenzen des
+Lehrplans und arbeitet im erweiterten Bereich), Realschule mit mittleren Ansprüchen (erfüllt den Grundanspruch der Kompetenzen) und Werkschule mit
+Grundansprüchen (orientiert sich am Grundanspruch der Kompetenzen).
 2
 Für die kooperative Sekundarstufe I gilt folgende Gliederung: Stammklassen A,
-B und C sowie Niveauabteilungen A und B in den Fächern Mathematik, Französisch und Englisch. In der Regel arbeiten mehrere Stammklassen als Betriebseinheit zusammen. Bei einer grossen Schülerzahl kann bei den Niveaufächern eine zusätzliche Abteilung geführt werden.
+B und C sowie Niveauabteilungen A und B in den Fächern Mathematik, Französisch und Englisch. Das Niveau A mit höheren Ansprüchen erfüllt den Grundanspruch der Kompetenzen des Lehrplans und arbeitet im erweiterten Bereich, das
 1
 
 4
 
 613.111
-Stammkl. B
+Niveau B mit mittleren Ansprüchen erfüllt den Grundanspruch der Kompetenzen. In der Regel arbeiten mehrere Stammklassen als Betriebseinheit zusammen. Bei einer grossen Schülerzahl kann bei den Niveaufächern eine zusätzliche
+Abteilung geführt werden.
 
-Stammkl. A
-
-Mathematik A
-
-mit höheren
-Ansprüchen
-
-mit mittleren
-Ansprüchen
-
-Stammkl. C
-
-Mathematik B
-Französisch A
-
-Mathematik,
-
-Mathematik,
-
-mit Grundansprüchen
-
-Französisch,
-
-Französisch,
-
-Französisch B
-
-Englisch,
-
-Englisch,
-Deutsch,
-
-Deutsch,
-
-Englisch A
-
-Realien und alle
-weiteren Fächer
-
-Realien und alle
-weiteren Fächer
-
-Englisch B
-
-Stütz- und Förderkurse
-
-Die Werkschule bzw. Stammklasse C sind besondere Klassen und gehören zum
-sonderpädagogischen Angebot. Sie werden in den entsprechenden Weisungen
+Die Werkschule bzw. Stammklasse C orientieren sich am Grundanspruch der
+Kompetenzen des Lehrplans. Sie sind besondere Klassen im Rahmen des sonderpädagogischen Angebots und werden in den entsprechenden Weisungen
 geregelt.
 
 3
 
-§ 15 8
+§ 15 9
 
 Durchlässigkeit
 
-1
 Die kooperative Sekundarstufe I ist durchlässig. Schülerinnen und Schüler
 können bei entsprechenden Leistungen ohne Zeitverlust in die nächst höhere
 Stammklasse oder in das höhere Niveau aufsteigen oder sie werden bei ungenügenden Leistungen in die nächst tiefere Stammklasse oder in das tiefere Niveau
@@ -462,8 +420,9 @@ abgestuft. Für Stütz- und Förderkurse kann ausserhalb der Stundentafel maxima
 Die dreiteilige Sekundarstufe I gestaltet das erste Jahr durchlässig. Mit einem
 geregelten Aufstufungsverfahren werden alle Schülerinnen und Schüler überprüft, um den geeigneten eine Aufstufung in den nächst höheren Schultyp ohne
 Zeitverlust zu ermöglichen. Unterstützend kann dazu im ersten Jahr ein Förderpool eingesetzt werden, der max. 1 Jahreslektion pro 1. Realschulklasse umfasst. In kleineren Schulorten umfasst dieser Pool max. 2 Jahreslektionen.
+1
 
-§ 16 9
+§ 16 10
 
 Unterrichtszeit
 
@@ -472,6 +431,11 @@ nachstehender Lektionentafel zusammen. Eine Lektion entspricht 45 Minuten.
 
 1
 
+SRSZ 1.2.2019
+
+5
+
+613.111
 Klasse
 Fachbereiche
 
@@ -489,18 +453,23 @@ KOS
 Real
 
 Sek
-KOS
-Obl
+KOS (A)
 
 Real
-WF
+KOS (B)
 
 Obl
+
+Obl
+
+WF
 
 WF
 
 Sprachen
 - Deutsch
+
+4
 
 4-5
 
@@ -524,31 +493,7 @@ Sprachen
 
 2-3
 
-SRSZ 1.2.2018
-
-5
 2-3
-
-4-5
-mind.
-3
-
-6-7
-3-4
-
-2-3
-
-3-4
-
-2-3
-5
-
-613.111
-3
-
-- Italienisch
-
-*Ersatzprogramm
 
 3-4* 3-4*
 
@@ -562,6 +507,26 @@ mind.
 
 5-6
 
+- Italienisch
+*Ersatzprogramm
+
+4-5
+
+6-7
+
+mind.
+3
+
+3-4
+
+2-3
+
+3-4
+
+2-3
+
+3
+
 3
 
 Mathematik
@@ -571,39 +536,19 @@ Mathematik
 
 6-7
 
-- Geom. Zeichnen
-
 6-7
-2
 
-2
+- Techn. Zeichnen
 
-Mensch & Umwelt
+1-2
+
+1-2
+
+Natur, Mensch, Gesellschaft
 - Lebenskunde
-
-1
-
-1
-
-1
-
-1
-
-- KL-Stunde
-
-1
-
-1
-
-1
-
-1
-
-1
-
-1
-
-- Naturlehre
+- Berufliche Orientierung
+- Ethik, Relig., Ge
+meinsch.
 
 2
 
@@ -613,44 +558,47 @@ Mensch & Umwelt
 
 2
 
+1
+
+- Natur und Technik
+
 2
 
-- Geografie/Gesch.
+2
+
+2-3
+
+2-3
+
+2
+
+- Räume, Zeiten,
+Gesellsch.
 
 3
 
 3
-
-3
-
-3
-
-4
-
-- Tast./Informatik
-
-1
-
-1
-
-0
-
-1
-
-2
-
-2
 
 2
 
 2
 
 4
-0
 
-2
+- Medien und Informatik
 
-Musik, Gest., Sport
+1
+
+1
+
+1
+
+1
+
+1-2
+
+1-2
+
 - Musik
 
 1
@@ -673,13 +621,10 @@ Musik, Gest., Sport
 
 2
 
-3
-
 2
 
-2
-
-- Techn. Gestalten
+- Textil. & Techn.
+Gestalten
 
 3
 
@@ -688,22 +633,36 @@ Musik, Gest., Sport
 2-3
 
 2-3
-
-- Hauswirtschaft
-
-0
-
-0
-
-4
-
-4
-
-2
 
 2-4
 
-- Turnen und Sport
+2-4
+
+1
+
+2
+
+2/3**
+
+2
+
+4
+
+Musik, Gestalten,
+Sport
+
+- Wirtschaft, Arbeit,
+Haush.
+
+2
+
+3
+
+4
+
+4
+
+- Bewegung und Sport
 
 3
 
@@ -725,12 +684,22 @@ Flexible Lektionen
 
 3
 
+25
+
+6
+
 3
 3
 
 3
+5-8
 
-23-25 8-10 22-24 9-11
+24/
+25**
+
+6-9
+
+613.111
 Verbindliche
 Lektionenzahl
 
@@ -738,28 +707,27 @@ Lektionenzahl
 
 KOS = Kooperative Sekundarstufe I
 Obl = Obligatorische Lektionen
-Tast. = Tastaturschreiben
 
 35
 
-34
+35
 
 35
 
-31–33
+30-33
 
-31–33
+30-33 / 31-33**
 
 WF = Wahlfachangebot
-KL-Stunde = Klassenlehrerstunde
 
-* Sekundarschule und Stammklasse A: obligatorisch; Realschule und Stammklasse B: Wahlfach oder Ersatzprogramm (vor allem in Sprachen und Mathematik)
-kursive Lektionenzahlen: verbindlich für Schulen, die die flexible Lektionentafel
-nicht nutzen
+* Sekundarschule und Stammklasse A: Französisch obligatorisch; Realschule
+und Stammklasse B: Französisch Wahlfach oder Ersatzprogramm (vor allem
+Sprachen und Mathematik)
+** tieferer Wert: KOS B / höherer Wert: Realschule
 2
-Die flexiblen Lektionen können zur bedarfsgerechten individuellen Förderung
-der Schülerinnen und Schüler eingesetzt werden. Die Schulleitung und die
-Abteilung Schulcontrolling genehmigen das Konzept.
+Die flexiblen Lektionen können auf der Grundlage eines vom Kanton bewilligten
+Konzepts zur bedarfsgerechten individuellen Förderung der Schülerinnen und
+Schüler eingesetzt werden (z.B. klassenübergreifend). Ohne Konzept sind anstelle der flexiblen Lektionen die kursiv und fett gedruckten Lektionenzahlen verbindlich.
 3
 Die Abteilung Schulcontrolling regelt Einzelheiten zur Umsetzung der Lektionentafel und kann zeitlich befristete Ausnahmen von der Lektionentafel bewilligen.
 4
@@ -767,10 +735,7 @@ Für den Religionsunterricht stellt die Schule den Landeskirchen innerhalb der
 Unterrichtszeit eine Lektion zur Verfügung. Der Schulrat kann eine Lösung mit
 Religionstagen oder -halbtagen anstelle von Einzellektionen bewilligen. Zusätzlich können die Landeskirchen in Absprache mit den Schulen bis zu 15 Lektionen für religiöse Bildung beanspruchen. Der Religionsunterricht und die Zusatzlektionen werden von den Landeskirchen organisiert und finanziert.
 
-6
-
-613.111
-§ 17 10
+§ 17 11
 
 Verteilung der Unterrichtszeit
 
@@ -783,7 +748,6 @@ Fällen kann die Abteilung Schulcontrolling Ausnahmen bewilligen.
 
 Einführung der kooperativen Sekundarstufe I
 
-1
 Der Schulträger kann einen Wechsel von der dreiteiligen zur kooperativen Sekundarstufe I beschliessen. Er legt die Organisationsform auf Antrag des Schulrates fest. Die Lehrerschaft ist vorgängig anzuhören.
 2
 Die Einführung der kooperativen Sekundarstufe I beginnt mit einem Vorbereitungsjahr und wird von einer Basisgruppe vorbereitet. Diese ist verantwortlich für
@@ -791,6 +755,7 @@ den gestaffelten, jahrgangsweisen Wechsel. Die Leitungsperson und die Mitglieder
 3
 Ist die kooperative Sekundarstufe I eingeführt, gilt sie mindestens für sechs
 Jahre.
+1
 
 § 19
 
@@ -798,6 +763,14 @@ Abschlussjahr
 
 Das Abschlussjahr der obligatorischen Schulzeit ist ein Übergangsjahr zwischen
 der Volksschule und der weiteren beruflichen oder schulischen Laufbahn der
+
+1
+
+SRSZ 1.2.2019
+
+7
+
+613.111
 Jugendlichen. Diese besondere Situation der 3. Klasse der Sekundarstufe I
 erfordert erweiterte Möglichkeiten in der methodisch-didaktischen Gestaltung.
 2
@@ -806,39 +779,33 @@ Die Wahlfächer und die Wahlpflichtfächer können bei beiden Modellen typenübe
 Im Rahmen der geltenden Lektionentafel können bis 15% der Unterrichtszeit
 für den interessenspezifischen Projektunterricht eingesetzt werden. Dieser wird
 in der Regel mit einer Abschlussarbeit beendet.
-1
 
 V. Schlussbestimmungen
 § 20
 
 Inkrafttreten
 
-Diese Weisungen treten auf das Schuljahr 2006/07 in Kraft. 11
+Diese Weisungen treten auf das Schuljahr 2006/07 in Kraft.12
 Mit ihrem Inkrafttreten werden folgende Erlasse aufgehoben:
-− Weisungen über die Führung von Kindergärten vom 3. April 1974 12
-− Weisungen über die Einführungsklassen vom 3. Februar 1988 13
+− Weisungen über die Führung von Kindergärten vom 3. April 197413
+− Weisungen über die Einführungsklassen vom 3. Februar 198814
 − Weisungen über die Unterrichtsfächer und den Lehrplan an der Primarschule
-vom 18. März 1993 14
+vom 18. März 199315
 − Weisungen über die Lehrmittel an der Volksschule vom 18. Dezember
-1974 15
-− Weisungen zur Orientierungsschule vom 5. Juni 2002 16
+197416
+− Weisungen zur Orientierungsschule vom 5. Juni 200217
 3
 Die Weisungen werden im Amtsblatt veröffentlicht und in die Gesetzsammlung
 aufgenommen.
 1
 2
 
-SRSZ 1.2.2018
-
-7
-
-613.111
 1
+
 GS 21-73 mit Berichtigung vom 23. November 2006 (Abl 2006 2123), mit Änderungen vom 2.
 Juli 2008 (GS 22-23c), vom 12. Dezember 2013 (ERB Anpassung an neue Kantonsverfassung,
 GS 23-98), vom 10. Juni 2014 (ERB Anpassung von Erlassen betreffend Reform der Sekundarstufe I, GS 24-45a), vom 18. September 2014 (ERB Entlastungspaket 2014-2017, GS 24-26a),
-vom 24. April 2015 (Weisungen für das kantonale Schulcontrolling, GS 24-42c) und vom 3.
-Dezember 2015 (GS 24-98).
+vom 24. April 2015 (Weisungen für das kantonale Schulcontrolling, GS 24-42c), vom 3. Dezember 2015 (GS 24-98) und vom 23. September 2016 (GS 24-97).
 2
 SRSZ 611.210.
 3
@@ -853,28 +820,35 @@ Abs. 1 in der Fassung vom 12. Dezember 2013; Abs. 3 in der Fassung vom 18. Septe
 7
 Fassung vom 2. Juli 2008.
 8
-Abs. 2 in der Fassung vom 10. Juni 2014.
+Fassung vom 23. September 2016.
 9
-Berichtigte Fassung vom 23. November 2006; Abs. 1 in der Fassung vom 18. September 2014;
-Abs. 2 neu eingefügt am 10. Juni 2014, bisheriger Abs. 2 wird zu Abs. 3 und bisheriger Abs. 3
-wird zu Abs. 4; Abs. 2 in der Fassung vom 24. April 2015.
+Abs. 2 in der Fassung vom 10. Juni 2014.
 10
-Fassung vom 24. April 2015.
+Berichtigte Fassung vom 23. November 2006; Abs. 2 neu eingefügt am 10. Juni 2014, bisheriger Abs. 2 wird zu Abs. 3 und bisheriger Abs. 3 wird zu Abs. 4; Abs. 1 und 2 in der Fassung
+vom 3. Dezember 2015.
 11
+Fassung vom 24. April 2015.
+12
 1. August 2006 (Abl 2006 1111); Änderungen vom 2. Juli 2008 am 1. Juli 2008 (Abl 2008
 1512), vom 12. Dezember 2013 am 1. Januar 2014 (Abl 2014 10), vom 10. Juni 2014 am 1.
 August 2015 (Abl 2015 1369), vom 18. September 2014 am 1. August 2015 (Abl 2015 228),
-vom 24. April 2015 am 1. August 2015 (Abl 2015 1190) und vom 3. Dezember 2015 am 1.
-August 2017 (Abl 2017 538) in Kraft getreten.
-12
-GS 16-407.
+8
+
+613.111
+vom 24. April 2015 am 1. August 2015 (Abl 2015 1190), vom 3. Dezember 2015 am 1. August
+2017 (§§ 6 und 8) bzw. 1. August 2018 (§ 16, Abl 2017 538) und vom 23. September 2016
+am 1. August 2018 (Abl 2017 535) in Kraft getreten.
 13
-GS 17-763.
+GS 16-407.
 14
-GS 18-333.
+GS 17-763.
 15
-GS 16-613.
+GS 18-333.
 16
+GS 16-613.
+17
 GS 20-229.
 
-8
+SRSZ 1.2.2019
+
+9
