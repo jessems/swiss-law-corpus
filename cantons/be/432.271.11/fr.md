@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "432.271.11"
 title: "Direktionsverordnung über die besonderen Massnahmen im Kindergarten und in der Volksschule"
 lang: "fr"
-version: "2009-08-01"
-source: "https://www.lexfind.ch/tolv/132284/fr"
+version: "2018-08-01"
+source: "https://www.lexfind.ch/tolv/132285/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23562"
 format: "pdf"
 ---
@@ -16,12 +16,11 @@ format: "pdf"
 Ordonnance de Direction
 régissant les mesures pédagogiques particulières à l'école enfantine et à
 l'école obligatoire (ODMPP)
-du 30.08.2008 (état au 01.08.2009)
+du 30.08.2008 (état au 01.08.2018)
 
 La Direction de l’instruction publique,
-vu l’article 5, alinéa 3 et l’article 17 de l’ordonnance du 19 septembre 2007
-régissant les mesures pédagogiques particulières à l’école enfantine et à
-l’école obligatoire (OMPP)1),
+vu l’article 5, alinéa 3 et l’article 17 de l’ordonnance du 19 septembre 2007 régissant les mesures pédagogiques particulières à l’école enfantine et à l’école
+obligatoire (OMPP)1),
 arrête:
 
 1 Objet
@@ -46,13 +45,12 @@ l’utilisation des pools de leçons.
 Art. 2
 1
 Les objectifs d’apprentissage individuels prévus par l’ordonnance de Direction
-concernant l'évaluation et les décisions d'orientation à l'école obligatoire
-(ODED)2) sont utilisés dans les classes régulières à titre de mesure
-d’individualisation complémentaire.
+du 6 mars 2018 concernant l'évaluation et les décisions d'orientation à l'école
+obligatoire (ODED)2) sont utilisés dans les classes régulières à titre de mesure
+d’individualisation complémentaire. *
 2
 
-Dans des cas particuliers, le recours à des objectifs d’apprentissage
-individuels peut être complété par une autre mesure pédagogique particulière.
+Dans des cas particuliers, le recours à des objectifs d’apprentissage indivi duels peut être complété par une autre mesure pédagogique particulière.
 
 1)
 
@@ -69,11 +67,9 @@ RSB 432.213.11
 3 Intégration des élèves présentant un handicap
 Art. 3
 1
-Afin de permettre aux élèves présentant un handicap de fréquenter
-intégralement ou partiellement une classe régulière ou une classe spéciale,
-l’Office de l’enseignement préscolaire et obligatoire, du conseil et de
-l’orientation peut autoriser l’octroi de quatre leçons au maximum pour
-l’enseignement par sections de classe ou l’enseignement en tandem.
+Afin de permettre aux élèves présentant un handicap de fréquenter intégralement ou partiellement une classe régulière ou une classe spéciale, l’Office de
+l’enseignement préscolaire et obligatoire, du conseil et de l’orientation peut autoriser l’octroi de quatre leçons au maximum pour l’enseignement par sections
+de classe ou l’enseignement en tandem.
 
 4 Intégration des élèves allophones
 Art. 4
@@ -82,8 +78,7 @@ But
 Des mesures sont proposées aux élèves allophones afin de leur permettre
 d’apprendre rapidement la langue d’enseignement et de suivre l’enseignement
 dans les classes régulières. Ces mesures visent à prévenir ou à surmonter les
-difficultés scolaires d’origine linguistique ou culturelle et à favoriser ainsi
-l’intégration.
+difficultés scolaires d’origine linguistique ou culturelle et à favoriser ainsi l’intégration.
 Art. 5
 Mesures
 1
@@ -111,8 +106,7 @@ dehors de la classe pendant les heures d’enseignement régulières.
 3
 
 Ils peuvent exceptionnellement être dispensés individuellement lorsqu’ils ne
-peuvent avoir lieu dans le cadre de l’enseignement régulier ou qu’il est
-impossible d’intégrer l’élève dans un groupe.
+peuvent avoir lieu dans le cadre de l’enseignement régulier ou qu’il est impossible d’intégrer l’élève dans un groupe.
 
 3
 
@@ -121,9 +115,7 @@ impossible d’intégrer l’élève dans un groupe.
 4
 
 A l’école enfantine, les cours de français ou d’allemand langue seconde sont
-dispensés pendant l’enseignement régulier. Les leçons sont réparties sur
-plusieurs jours. Deux leçons au plus peuvent être dispensées par jour et par
-enfant ou par groupe.
+dispensés pendant l’enseignement régulier. Les leçons sont réparties sur plusieurs jours. Deux leçons au plus peuvent être dispensées par jour et par en fant ou par groupe.
 Art. 7
 Cours intensifs de français ou d’allemand langue seconde
 1
@@ -136,24 +128,12 @@ Un cours intensif comprend au moins 20 leçons hebdomadaires et dure en
 règle générale dix semaines.
 Art. 8
 
-Cours d’approfondissement de français ou d’allemand langue
-seconde
+Cours d’approfondissement de français ou d’allemand langue seconde
 1
-Les communes peuvent se regrouper pour organiser un cours
-d’approfondissement de français ou d’allemand langue seconde pour les
-élèves qui ne disposent pas des compétences linguistiques suffisantes pour
-suivre l’enseignement régulier.
+Les communes peuvent se regrouper pour organiser un cours d’approfondissement de français ou d’allemand langue seconde pour les élèves qui ne disposent pas des compétences linguistiques suffisantes pour suivre l’enseignement régulier.
 2
 
-Un cours d’approfondissement comprend de huit
-hebdomadaires et dure en règle générale dix semaines.
-
-à
-
-douze
-
-leçons
-
+Un cours d’approfondissement comprend de huit à douze leçons hebdomadaires et dure en règle générale dix semaines.
 Art. 9
 Projets de soutien linguistique
 1
@@ -184,16 +164,14 @@ Procédure d’admission
 L’admission se fait sur demande des parents.
 2
 
-La Conférence des chefs des services psychologiques pour enfants et
-adolescents définit une procédure d’examen uniforme. Celle-ci comprend
+La Conférence des chefs des services psychologiques pour enfants et adolescents définit une procédure d’examen uniforme. Celle-ci comprend
 a
 b
 
 la désignation des élèves surdoués par les parents et les membres du
 corps enseignant,
-la sélection des élèves désignés par les services psychologiques pour
-enfants et adolescents cantonaux ou par les services de pédopsychiatrie
-et l’établissement d’une proposition correspondante.
+la sélection des élèves désignés par les services psychologiques pour enfants et adolescents cantonaux ou par les services de pédopsychiatrie et
+l’établissement d’une proposition correspondante.
 
 Art. 13
 Conditions d’admission
@@ -213,18 +191,15 @@ Art. 14
 Réexamen de l’admission
 à une mesure de soutien destinée aux surdoués
 1
-Toute admission à une mesure de soutien destinée aux surdoués est
-réexaminée au moins tous les quatre ans. L’admission est maintenue si l’élève
-continue de remplir les conditions requises.
+Toute admission à une mesure de soutien destinée aux surdoués est réexaminée au moins tous les quatre ans. L’admission est maintenue si l’élève continue de remplir les conditions requises.
 
 5.3 Mesures de soutien destinées aux surdoués
 Art. 15
 Définition
 1
-Par mesure de soutien destinée aux surdoués il est entendu un
-enseignement traitant de contenus à exigences élevées ressortissant aux
-domaines des mathématiques, des langues, des sciences naturelles, des
-sciences sociales ou de la culture.
+Par mesure de soutien destinée aux surdoués il est entendu un enseignement traitant de contenus à exigences élevées ressortissant aux domaines des
+mathématiques, des langues, des sciences naturelles, des sciences sociales
+ou de la culture.
 2
 
 Les contenus d’enseignement se différencient aussi bien de la matière des
@@ -239,8 +214,7 @@ Organisation
 1
 Les mesures de soutien destinées aux surdoués sont organisées dans la
 classe régulière de sorte que les élèves puissent disposer d’un enseignant ou
-d’une enseignante supplémentaire pour au moins une leçon et au plus trois
-leçons par semaine.
+d’une enseignante supplémentaire pour au moins une leçon et au plus trois leçons par semaine.
 2
 
 Les mesures de soutien destinées aux surdoués peuvent être organisées
@@ -272,10 +246,9 @@ Lorsqu’elle est organisée, cette mesure s’adresse aux élèves qui nécessi
 un soutien supplémentaire dans le domaine musico-rythmique.
 4
 
-La rythmique en tant que mesure destinée à favoriser le développement
-d’aptitudes ne constitue pas une discipline facultative de l’école au sens de
-l’article 10, alinéa 2, de l’article 47, alinéa 1, lettre b et de l’article 47, alinéa 2
-de la loi du 19 mars 1992 sur l’école obligatoire (LEO)1).
+La rythmique en tant que mesure destinée à favoriser le développement d’aptitudes ne constitue pas une discipline facultative de l’école au sens de l’article
+10, alinéa 2, de l’article 47, alinéa 1, lettre b et de l’article 47, alinéa 2 de la loi
+du 19 mars 1992 sur l’école obligatoire (LEO)1).
 
 7 Utilisation des pools de leçons
 Art. 19
@@ -295,9 +268,8 @@ RSB 432.210
 Art. 20
 Classes spéciales
 1
-Il y a lieu de veiller à ne pas consacrer plus de la moitié du pool de leçons
-attribué aux autres mesures pédagogiques particulières à la création de
-classes spéciales.
+Il y a lieu de veiller à ne pas consacrer plus de la moitié du pool de leçons attribué aux autres mesures pédagogiques particulières à la création de classes
+spéciales.
 2
 
 Les leçons attribuées au maître ou à la maîtresse de classe pour les classes
@@ -329,8 +301,7 @@ Les actes législatifs suivants sont abrogés au 1er août 2009:
 1.
 2.
 
-Directives et principes du 24 mars 1997 régissant l’enseignement
-spécialisé au jardin d’enfants et à l’école obligatoire.
+Directives et principes du 24 mars 1997 régissant l’enseignement spécialisé au jardin d’enfants et à l’école obligatoire.
 Principes et directives du 5 juillet 1993 pour l'intégration des enfants et
 des jeunes de langue étrangère dans le canton de Berne.
 
@@ -350,10 +321,11 @@ Le directeur de l’instruction publique: Pulver
 Tableau des modifications par date de décision
 Décision
 30.08.2008
+06.03.2018
 
-Entrée en
-vigueur
+Entrée en vigueur
 01.08.2009
+01.08.2018
 
 Elément
 
@@ -362,10 +334,13 @@ Modification
 Référence ROB
 
 Texte législatif
+Art. 2 al. 1
 
 première version
+modifié
 
 09-96
+18-033
 
 432.271.11
 
@@ -377,17 +352,21 @@ Elément
 Décision
 
 Texte législatif
+Art. 2 al. 1
 
 30.08.2008
+06.03.2018
 
-Entrée en
-vigueur
+Entrée en vigueur
 01.08.2009
+01.08.2018
 
 Modification
 
 Référence ROB
 
 première version
+modifié
 
 09-96
+18-033
