@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "414.412.1"
 title: "Weisung zum Aufnahme- und Immatrikulationsverfahren an der Pädagogischen Hochschule Zürich"
 lang: "de"
-version: "2017-10-01"
-source: "https://www.lexfind.ch/tolv/122423/de"
+version: "2018-08-01"
+source: "https://www.lexfind.ch/tolv/122426/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22085"
 format: "pdf"
 ---
@@ -38,7 +38,7 @@ Immatrikulationsverfahren finden sinngemäss Anwendung.
 3 Von Hörerinnen und Hörern erbrachte Studienleistungen werden
 für eine ordentliche Zulassung nicht als Vorleistung angerechnet.
 
-1. 10. 17 - 98
+1. 10. 18 - 102
 
 1
 
@@ -107,7 +107,10 @@ e. Musik sowie Rhythmik und Bewegung,
 f. Gestalten.
 4 Für Kandidatinnen und Kandidaten, die bei der Anmeldung über
 ein Zertifikat auf Niveau B2 gemäss Europäischem Sprachenportfolio
-(DELF B2, First Certificate of Cambridge) verfügen, entfällt die Prüfung der Fremdsprache.
+verfügen, entfällt die Prüfung der Fremdsprache. Akzeptiert werden
+folgende Zertifikate:7
+a. Englisch: FCE und BEC Vantage,
+b. Französisch: DELF B2, DFP SEC B2 und DL.
 5 Die Aufnahmekommission kann im Einzelfall Vorleistungen anerkennen und Prüfungen erlassen.
 § 8. 1 In den Fächern Deutsch, Mathematik und Fremdsprache Prüfungsformen
 besteht die Prüfung mindestens aus einer schriftlichen Prüfung.
@@ -123,8 +126,7 @@ Noten der einzelnen Teilfächer zusammen.
 Als Prüfungsnote gilt das gerundete Mittel der beiden Teilnoten.
 § 10. 1 Die Prüfung ist bestanden, wenn das ungerundete Mittel Bestehen
 der Noten der Prüfungsfächer mindestens 4 und die Summe der Notenabweichungen von 4 nach unten nicht mehr als einen Punkt beträgt.
-
-1. 10. 17 - 98
+1. 10. 18 - 102
 
 3
 
@@ -159,16 +161,18 @@ Wiederholung
 § 13. 1 Die Aufnahmeprüfung kann einmal wiederholt werden.
 Die Wiederholung beschränkt sich auf die nicht bestandenen Fächer
 und hat innerhalb eines Jahres zu erfolgen. Die Frist kann durch die
-Ressortleitung Aufnahmeverfahren aus wichtigen Gründen um höchstens ein Jahr erstreckt werden. Im Übrigen finden die §§ 9 ff. Anwendung.
+Leitung des Bereichs Zulassung und Studieninformation aus wichtigen
+Gründen um höchstens ein Jahr erstreckt werden. Im Übrigen finden
+die §§ 9 ff. Anwendung.7
 2 Wer die Wiederholungsprüfung nicht besteht, wird definitiv nicht
 zum Studium zugelassen.
 
 Gültigkeitsdauer
 
-§ 14. Die Zulassung zum Studium ist während zwei Jahren nach
+§ 14.7 Die Zulassung zum Studium ist während zwei Jahren nach
 der Erwahrung der Prüfungsnoten möglich. Die Frist kann durch die
-Ressortleitung Aufnahmeverfahren aus wichtigen Gründen erstreckt
-werden.
+Leitung des Bereichs Zulassung und Studieninformation aus wichtigen
+Gründen erstreckt werden.
 
 C. Aufnahmeverfahren für Quereinsteigende
 Zulassung zum
@@ -221,7 +225,7 @@ Auswahldeter Verhinderungsgründe dem Auswahlverfahren fernbleibt, zu spät des
 verfahrens
 erscheint oder das Auswahlverfahren abbricht.
 
-1. 10. 17 - 98
+1. 10. 18 - 102
 
 5
 
@@ -259,7 +263,7 @@ definitiv nicht zum Studium für Quereinsteigende zugelassen.
 
 Gültigkeitsdauer
 
-§ 22. Die Zulassung zum Studium für Quereinsteigende ist während zwei Jahren nach dem Zulassungsentscheid der Aufnahmekommission möglich. Die Frist kann durch die Ressortleitung Aufnahmeverfahren aus wichtigen Gründen erstreckt werden.
+§ 22.7 Die Zulassung zum Studium für Quereinsteigende ist während zwei Jahren nach dem Zulassungsentscheid der Aufnahmekommission möglich. Die Frist kann durch die Leitung des Bereichs Zulassung und Studieninformation aus wichtigen Gründen erstreckt werden.
 
 D. Zulassung zum konsekutiven Masterstudiengang Sekundarstufe I4
 Zulassung
@@ -306,7 +310,7 @@ ber der Kanzlei neben dem Anmeldeformular folgende Unterlagen
 einzureichen:
 a. den vollständigen Nachweis des bisherigen Bildungsweges mit entsprechenden Ausweisen,
 
-1. 10. 17 - 98
+1. 10. 18 - 102
 
 7
 
@@ -377,7 +381,7 @@ Austrittserklärung des oder der Studierenden oder einem rechtskräftigen Abweis
 a. der Rektorin oder des Rektors bei schwerwiegenden oder wiederholten Verstössen gegen die Disziplinarordnung,
 b. der Prorektoratsleitung Ausbildung wegen definitiven Ausschlusses infolge ungenügender Leistungen und ungenügender Eignungsbeurteilung während des Studiums,
 
-1. 10. 17 - 98
+1. 10. 18 - 102
 
 9
 
@@ -400,6 +404,8 @@ seit 1. Mai 2017.
 seit 1. Mai 2017.
 6 Eingefügt durch B vom 22. Februar 2017 (OS 72, 178; ABl 2017-03-03). In Kraft
 seit 1. Oktober 2017.
+7 Fassung gemäss B vom 27. Juni 2018 (OS 73, 337; ABl 2018-07-13). In Kraft seit
+1. August 2018.
 2
 
 10
