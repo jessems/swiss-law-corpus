@@ -5,704 +5,431 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2010/72"
 title: "Legge del 20 marzo 2009 sul Tribunale federale dei brevetti (LTFB)"
 short: "LTFB"
 lang: "it"
-version: "2012-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/72/20121201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2010-72-20121201-it-pdf-a.pdf"
-format: "pdf"
+version: "2018-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/72/20180801/it/xml/fedlex-data-admin-ch-eli-cc-2010-72-20180801-it-xml-7.xml"
+format: "akn"
 ---
 
-Legge
-sul Tribunale federale dei brevetti
-
 173.41
+
+Legge<br>sul Tribunale federale dei brevetti
 
 (LTFB)
-del 20 marzo 2009 (Stato 1° dicembre 2012)
+
+del 20 marzo 2009 (Stato 1° agosto 2018)
 
 L’Assemblea federale della Confederazione Svizzera,
-visto l’articolo 191a capoverso 3 della Costituzione federale1;
-visto il messaggio del Consiglio federale del 7 dicembre 20072,
+
+visto l’articolo 191*a* capoverso 3 della Costituzione federale[^1];<br>visto il messaggio del Consiglio federale del 7 dicembre 2007[^2],
+
 decreta:
 
-Capitolo 1: Statuto
-Art. 1
+# Capitolo 1: Statuto
 
-Principio
+###### Art. 1 Principio
 
-1 Il Tribunale federale dei brevetti è il tribunale dei brevetti di primo grado della
+<sup>1</sup> Il Tribunale federale dei brevetti è il tribunale dei brevetti di primo grado della Confederazione.
 
-Confederazione.
-2 Decide in qualità di autorità di grado precedente al Tribunale federale.
+<sup>2</sup> Decide in qualità di autorità di grado precedente al Tribunale federale.
 
-Art. 2
+###### Art. 2 Indipendenza
 
-Indipendenza
+Nella sua attività giurisdizionale, il Tribunale federale dei brevetti è indipendente e sottostà al solo diritto.
 
-Nella sua attività giurisdizionale, il Tribunale federale dei brevetti è indipendente e
-sottostà al solo diritto.
-Art. 3
+###### Art. 3 Vigilanza
 
-Vigilanza
+<sup>1</sup> Il Tribunale federale esercita la vigilanza amministrativa sulla gestione del Tribunale federale dei brevetti.
 
-1 Il Tribunale federale esercita la vigilanza amministrativa sulla gestione del Tribu-
+<sup>2</sup> L’Assemblea federale esercita l’alta vigilanza.
 
-nale federale dei brevetti.
-2 L’Assemblea federale esercita l’alta vigilanza.
-3 Il Tribunale federale dei brevetti sottopone ogni anno al Tribunale federale, a
-destinazione dell’Assemblea federale, il suo progetto di preventivo nonché il suo
-consuntivo e il suo rapporto di gestione.
+<sup>3</sup> Il Tribunale federale dei brevetti sottopone ogni anno al Tribunale federale, a destinazione dell’Assemblea federale, il suo progetto di preventivo nonché il suo consuntivo e il suo rapporto di gestione.
 
-Art. 4
+###### Art. 4 Finanziamento
 
-Finanziamento
+Il Tribunale federale dei brevetti si finanzia con tasse di giustizia e con contributi versati dall’Istituto federale della proprietà intellettuale (IPI) e prelevati dalle tasse sui brevetti riscosse annualmente.
 
-Il Tribunale federale dei brevetti si finanzia con tasse di giustizia e con contributi
-versati dall’Istituto federale della proprietà intellettuale (IPI) e prelevati dalle tasse
-sui brevetti riscosse annualmente.
+###### Art. 5 Infrastruttura e personale amministrativo ausiliario
 
-RU 2010 513
-1
-RS 101
-2
-FF 2008 349
+<sup>1</sup> Il Tribunale amministrativo federale mette la sua infrastruttura a disposizione del Tribunale federale dei brevetti, a prezzo di costo, e fornisce il personale amministrativo ausiliario del Tribunale federale dei brevetti.
 
-1
+<sup>2</sup> Il personale che svolge lavori amministrativi ausiliari per il Tribunale federale dei brevetti è sottoposto alla Commissione amministrativa[^3] dello stesso.
 
-173.41
-Art. 5
+###### Art. 5a[^4] Protezione dei dati derivanti dall’utilizzazione dell’infrastruttura elettronica
 
-Autorità giudiziarie federali
+<sup>1</sup> Per l’utilizzazione dell’infrastruttura elettronica del Tribunale amministrativo federale, nell’ambito dell’attività amministrativa del Tribunale federale dei brevetti si applicano per analogia gli articoli 57*i*–57*q*della legge del 21 marzo 1997[^5] sull’organizzazione del Governo e dell’Amministrazione.
 
-Infrastruttura e personale amministrativo ausiliario
+<sup>2</sup> Il Tribunale federale dei brevetti emana le disposizioni d’esecuzione necessarie.
 
-1 Il Tribunale amministrativo federale mette la sua infrastruttura a disposizione del
+###### Art. 6 Luogo delle sedute e luogo di servizio
 
-Tribunale federale dei brevetti, a prezzo di costo, e fornisce il personale amministrativo ausiliario del Tribunale federale dei brevetti.
-2 Il personale che svolge lavori amministrativi ausiliari per il Tribunale federale dei
-brevetti è sottoposto alla direzione del Tribunale stesso.
+Il Tribunale federale dei brevetti siede presso la sede del Tribunale amministrativo federale. Il luogo delle sedute è al contempo il luogo di servizio dei giudici ordinari, dei cancellieri e del personale amministrativo ausiliario.
 
-Art. 5a3
+###### Art. 7 Luogo delle sedute straordinario
 
-Protezione dei dati derivanti dall’utilizzazione
-dell’infrastruttura elettronica
+Se le circostanze lo giustificano, il Tribunale federale dei brevetti può sedere altrove. I Cantoni mettono a disposizione gratuitamente l’infrastruttura necessaria.
 
-1 Per l’utilizzazione dell’infrastruttura elettronica del Tribunale amministrativo fede-
+# Capitolo 2: Giudici
 
-rale, nell’ambito dell’attività amministrativa del Tribunale federale dei brevetti si
-applicano per analogia gli articoli 57i–57q della legge del 21 marzo 19974 sull’organizzazione del Governo e dell’Amministrazione.
-2 Il Tribunale federale dei brevetti emana le disposizioni d’esecuzione necessarie.
+###### Art. 8 Composizione
 
-Art. 6
+<sup>1</sup> Il Tribunale federale dei brevetti si compone di giudici con formazione giuridica e giudici con formazione tecnica. I giudici devono disporre di conoscenze comprovate in materia di diritto dei brevetti.
 
-Luogo delle sedute e luogo di servizio
+<sup>2</sup> Il Tribunale federale dei brevetti si compone di due giudici ordinari e di un numero sufficiente di giudici non di carriera. La maggioranza dei giudici non di carriera deve disporre di una formazione tecnica.
 
-Il Tribunale federale dei brevetti siede presso la sede del Tribunale amministrativo
-federale. Il luogo delle sedute è al contempo il luogo di servizio dei giudici ordinari,
-dei cancellieri e del personale amministrativo ausiliario.
-Art. 7
+###### Art. 9 Elezione
 
-Luogo delle sedute straordinario
+<sup>1</sup> I giudici sono eletti dall’Assemblea federale.
 
-Se le circostanze lo giustificano, il Tribunale federale dei brevetti può sedere altrove.
-I Cantoni mettono a disposizione gratuitamente l’infrastruttura necessaria.
+<sup>2</sup> È eleggibile chiunque abbia diritto di voto in materia federale.
 
-Capitolo 2: Giudici
-Art. 8
+<sup>3</sup> All’atto dell’elezione dei giudici occorre garantire un’adeguata rappresentanza degli ambiti tecnici e delle lingue ufficiali.
 
-Composizione
+<sup>4</sup> Nell’ambito della preparazione dell’elezione possono essere consultati l’IPI, le organizzazioni specializzate operanti nel settore dei brevetti e le cerchie interessate.
 
-1 Il Tribunale federale dei brevetti si compone di giudici con formazione giuridica e
+###### Art. 10 Incompatibilità professionale
 
-giudici con formazione tecnica. I giudici devono disporre di conoscenze comprovate
-in materia di diritto dei brevetti.
-2 Il Tribunale federale dei brevetti si compone di due giudici ordinari e di un numero
-sufficiente di giudici non di carriera. La maggioranza dei giudici non di carriera
-deve disporre di una formazione tecnica.
+<sup>1</sup> I giudici non possono essere membri dell’Assemblea federale, del Consiglio federale o di uno dei Tribunali della Confederazione.
 
-3
+<sup>2</sup> Non possono esercitare alcuna attività che pregiudichi l’adempimento della loro funzione, l’indipendenza del Tribunale o la sua dignità.
 
-4
+<sup>3</sup> I giudici non possono esercitare alcuna funzione ufficiale per uno Stato estero.
 
-2
+<sup>4</sup> I giudici ordinari non possono esercitare professionalmente la rappresentanza in giudizio.
 
-Introdotto dal n. II 4 della LF del 1° ott. 2010 (Protezione dei dati derivanti
-dall’utilizzazione dell’infrastruttura elettronica), in vigore dal 1° apr. 2012
-(RU 2012 941; FF 2009 7407).
-RS 172.010
+<sup>5</sup> I giudici ordinari a tempo pieno non possono esercitare alcuna funzione al servizio di un Cantone né altre attività lucrative. Non possono neppure essere membri della direzione, dell’amministrazione, dell’ufficio di vigilanza o dell’ufficio di revisione di un’impresa commerciale.
 
-Legge sul Tribunale federale dei brevetti
+###### Art. 11 Altre attività
 
-Art. 9
+I giudici ordinari a tempo parziale possono esercitare attività lucrative al di fuori del Tribunale federale dei brevetti soltanto con l’autorizzazione della Commissione amministrativa.
 
-173.41
+###### Art. 12 Incompatibilità personale
 
-Elezione
+<sup>1</sup>
 
-1 I giudici sono eletti dall’Assemblea federale.
-2 È eleggibile chiunque abbia diritto di voto in materia federale.
-3 All’atto
+Non possono esercitare nel medesimo tempo la funzione di giudice del Tribunale federale dei brevetti:
 
-dell’elezione dei giudici occorre garantire un’adeguata rappresentanza
-degli ambiti tecnici e delle lingue ufficiali.
+- a. i coniugi, i partner registrati e le persone che convivono stabilmente;
+- b. i coniugi o partner registrati di persone che tra loro sono fratelli o sorelle, nonché le persone che convivono stabilmente con persone che tra loro sono fratelli e sorelle;
+- c. i parenti in linea retta e, fino al terzo grado compreso, in linea collaterale;
+- d. gli affini in linea retta e, fino al terzo grado compreso, in linea collaterale.
 
-4 Nell’ambito della preparazione dell’elezione possono essere consultati l’IPI, le
+<sup>2</sup> La regola di cui al capoverso 1 lettera d vale, applicata per analogia, anche riguardo alle persone che convivono stabilmente.
 
-organizzazioni specializzate operanti nel settore dei brevetti e le cerchie interessate.
-Art. 10
+###### Art. 13 Durata della carica
 
-Incompatibilità professionale
+<sup>1</sup> I giudici stanno in carica sei anni. La rielezione è possibile.
 
-1 I giudici non possono essere membri dell’Assemblea federale, del Consiglio fede-
+<sup>2</sup> I giudici che compiono 68 anni lasciano la carica alla fine dell’anno civile.[^6]
 
-rale o di uno dei Tribunali della Confederazione.
-2 Non possono esercitare alcuna attività che pregiudichi l’adempimento della loro
+<sup>3</sup> I seggi divenuti vacanti sono riassegnati per il resto del periodo.
 
-funzione, l’indipendenza del Tribunale o la sua dignità.
-3 I giudici non possono esercitare alcuna funzione ufficiale per uno Stato estero.
-4 I giudici ordinari non possono esercitare professionalmente la rappresentanza in
+###### Art. 14 Destituzione
 
-giudizio.
-5 I giudici ordinari a tempo pieno non possono esercitare alcuna funzione al servizio
+L’autorità di nomina può destituire un giudice prima della scadenza del suo mandato se:
 
-di un Cantone né altre attività lucrative. Non possono neppure essere membri della
-direzione, dell’amministrazione, dell’ufficio di vigilanza o dell’ufficio di revisione
-di un’impresa commerciale.
-Art. 11
+- a. intenzionalmente o per negligenza grave ha violato gravemente i suoi doveri d’ufficio; o
+- b. ha durevolmente perso la capacità di esercitare il suo ufficio.
 
-Altre attività
+###### Art. 15 Giuramento
 
-I giudici ordinari a tempo parziale possono esercitare attività lucrative al di fuori del
-Tribunale federale dei brevetti soltanto con l’autorizzazione della direzione del
-Tribunale.
-Art. 12
+<sup>1</sup> Prima di entrare in carica, i giudici giurano di adempiere coscienziosamente il loro dovere.
 
-Incompatibilità personale
+<sup>2</sup> I giudici prestano giuramento davanti alla Corte plenaria.
 
-1 Non possono esercitare nel medesimo tempo la funzione di giudice del Tribunale
+<sup>3</sup> Il giuramento può essere sostituito dalla promessa solenne.
 
-federale dei brevetti:
-a.
+###### Art. 16[^7]
 
-i coniugi, i partner registrati e le persone che convivono stabilmente;
-
-b.
-
-i coniugi o partner registrati di persone che tra loro sono fratelli o sorelle,
-nonché le persone che convivono stabilmente con persone che tra loro sono
-fratelli e sorelle;
-
-c.
-
-i parenti in linea retta e, fino al terzo grado compreso, in linea collaterale;
-
-d.
-
-gli affini in linea retta e, fino al terzo grado compreso, in linea collaterale.
-
-2 La
-
-regola di cui al capoverso 1 lettera d vale, applicata per analogia, anche
-riguardo alle persone che convivono stabilmente.
-
-3
-
-173.41
-
-Autorità giudiziarie federali
-
-Art. 13
-
-Durata della carica
-
-1 I giudici stanno in carica sei anni. La rielezione è possibile.
-2 I giudici che compiono 68 anni lasciano la carica alla fine dell’anno civile.5
-3 I seggi divenuti vacanti sono riassegnati per il resto del periodo.
-
-Art. 14
-
-Destituzione
-
-L’autorità di nomina può destituire un giudice prima della scadenza del suo mandato
-se:
-a.
-
-intenzionalmente o per negligenza grave ha violato gravemente i suoi doveri
-d’ufficio; o
-
-b.
-
-ha durevolmente perso la capacità di esercitare il suo ufficio.
-
-Art. 15
-
-Giuramento
-
-1 Prima di entrare in carica, i giudici giurano di adempiere coscienziosamente il loro
-
-dovere.
-2 I giudici prestano giuramento davanti alla Corte plenaria.
-3 Il giuramento può essere sostituito dalla promessa solenne.
-
-Art. 166
-Art. 17
-
-Rapporto di lavoro e retribuzione
+###### Art. 17 Rapporto di lavoro e retribuzione
 
 L’Assemblea federale disciplina mediante ordinanza il rapporto di lavoro e la retribuzione dei giudici.
 
-Capitolo 3: Organizzazione e amministrazione
-Art. 18
+# Capitolo 3: Organizzazione e amministrazione
 
-Presidenza
+###### Art. 18 Presidenza
 
-1 L’Assemblea federale elegge un giudice ordinario alla presidenza del Tribunale
+<sup>1</sup> L’Assemblea federale elegge un giudice ordinario alla presidenza del Tribunale federale dei brevetti.
 
-federale dei brevetti.
-2 Il presidente è eletto per un intero mandato. La rielezione è possibile.
-3 Il presidente deve avere una formazione giuridica.
-4 Il presidente presiede la Corte plenaria e rappresenta il Tribunale verso l’esterno.
-5 La supplenza è assicurata dal vicepresidente.
+<sup>2</sup> Il presidente è eletto per un intero mandato. La rielezione è possibile.
 
-5
-6
+<sup>3</sup> Il presidente deve avere una formazione giuridica.
 
-4
+<sup>4</sup> Il presidente presiede la Corte plenaria e rappresenta il Tribunale verso l’esterno.
 
-Nuovo testo giusta il n. I 2 della LF del 16 mar. 2012 (Innalzamento dell’età massima dei
-giudici), in vigore dal 1° dic. 2012 (RU 2012 5647; FF 2011 7975 7993).
-Abrogato dal n. 5 dell’all. alla LF del 17 giu. 2011 (Richieste di soppressione
-dell’immunità), con effetto dal 5 dic. 2011 (RU 2011 4627; FF 2010 6497 6537).
+<sup>5</sup> La supplenza è assicurata dal vicepresidente.
 
-Legge sul Tribunale federale dei brevetti
+###### Art. 19[^8] Corte plenaria
 
-Art. 19
+<sup>1</sup>
 
-173.41
+La Corte plenaria nomina alla vicepresidenza:
 
-Corte plenaria
+- a. il secondo giudice ordinario; o
+- b. un giudice non di carriera con formazione giuridica.
 
-1 La Corte plenaria nomina il vicepresidente scegliendolo tra i giudici con forma-
+<sup>2</sup> Qualora nomini vicepresidente il secondo giudice ordinario, la Corte plenaria nomina il terzo membro della Commissione amministrativa tra i giudici non di carriera. La designazione di un sostituto può essere prevista in un regolamento.
 
-zione giuridica e nomina gli altri membri della direzione del Tribunale scegliendoli
-tra tutti i giudici.
-2 Le decisioni e le nomine della Corte plenaria sono valide soltanto se alla seduta o
+<sup>3</sup> Le nomine della Corte plenaria sono valide soltanto se alla seduta o alla procedura per circolazione degli atti partecipano almeno due terzi dei giudici.
 
-alla procedura per circolazione degli atti partecipano almeno due terzi dei giudici.
-Art. 20
+###### Art. 20 Commissione amministrativa
 
-Direzione del Tribunale
+<sup>1</sup> La Commissione amministrativa è responsabile dell’amministrazione del Tribunale.
 
-1 La direzione del Tribunale è responsabile dell’amministrazione del Tribunale.
-2 La direzione del Tribunale si compone di tre persone, ossia dei due giudici ordinari
+<sup>2</sup>
 
-e del vicepresidente. Se la vicepresidenza è esercitata da un giudice ordinario, la
-Corte plenaria nomina la terza persona scegliendola tra i giudici non di carriera. La
-designazione di un sostituto può essere prevista in un regolamento.
-3 Alla direzione del Tribunale competono:
+La Commissione amministrativa è composta:
 
-a.
+- a. del presidente del Tribunale federale dei brevetti;
+- b. del vicepresidente;
+- c. del secondo giudice ordinario o, se quest’ultimo esercita la vicepresidenza, di un giudice non di carriera.[^9]
 
-l’emanazione dei regolamenti sull’organizzazione e l’amministrazione del
-Tribunale, la ripartizione delle cause, la composizione dei collegi giudicanti,
-l’informazione, le tasse di giustizia, le spese ripetibili accordate alle parti e
-le indennità concesse a patrocinatori d’ufficio, periti e testimoni;
+<sup>3</sup>
 
-b.
+Alla Commissione amministrativa competono:
 
-tutti i compiti che la presente legge non attribuisce a un altro organo.
+- a. l’emanazione dei regolamenti sull’organizzazione e l’amministrazione del Tribunale, la ripartizione delle cause, la composizione dei collegi giudicanti, l’informazione, le tasse di giustizia, le spese ripetibili accordate alle parti e le indennità concesse a patrocinatori d’ufficio, periti e testimoni;
+- b. tutti i compiti che la presente legge non attribuisce a un altro organo.
 
-Art. 21
+###### Art. 21 Collegio giudicante
 
-Collegio giudicante
+<sup>1</sup> Di regola, il Tribunale giudica nella composizione di tre giudici (collegio giudicante), di cui almeno uno deve possedere una formazione tecnica e uno una formazione giuridica.
 
-1 Di regola, il Tribunale giudica nella composizione di tre giudici (collegio giudican-
+<sup>2</sup> Su ordine del presidente, il Tribunale decide nella composizione di cinque giudici, di cui almeno uno deve possedere una formazione tecnica e uno una formazione giuridica, se ciò pare opportuno ai fini dell’elaborazione del diritto giudiziale o per garantire una giurisprudenza uniforme.
 
-te), di cui almeno uno deve possedere una formazione tecnica e uno una formazione
-giuridica.
-2 Su ordine del presidente, il Tribunale decide nella composizione di cinque giudici,
+<sup>3</sup> Se nell’ambito di un litigio deve pronunciarsi in diverse materie specifiche, su ordine del presidente il Tribunale decide in una composizione fino a sette giudici, dei quali almeno uno deve possedere una formazione giuridica.
 
-di cui almeno uno deve possedere una formazione tecnica e uno una formazione
-giuridica, se ciò pare opportuno ai fini dell’elaborazione del diritto giudiziale o per
-garantire una giurisprudenza uniforme.
-3 Se nell’ambito di un litigio deve pronunciarsi in diverse materie specifiche, su
-ordine del presidente il Tribunale decide in una composizione fino a sette giudici,
-dei quali almeno uno deve possedere una formazione giuridica.
-4 La composizione dei giudici che possiedono una formazione tecnica dipende dagli
+<sup>4</sup> La composizione dei giudici che possiedono una formazione tecnica dipende dagli ambiti specifici in cui il Tribunale deve pronunciarsi.
 
-ambiti specifici in cui il Tribunale deve pronunciarsi.
-5 Il collegio giudicante comprende sempre almeno un giudice ordinario; sono eccet-
+<sup>5</sup> Il collegio giudicante comprende sempre almeno un giudice ordinario; sono eccettuati i casi di forza maggiore.
 
-tuati i casi di forza maggiore.
-Art. 22
+###### Art. 22 Votazione
 
-Votazione
+<sup>1</sup> La Corte plenaria e la Commissione amministrativa procedono alle nomine a maggioranza assoluta dei voti.[^10]
 
-1 La Corte plenaria e la direzione del Tribunale prendono le decisioni e procedono
+<sup>1bis</sup> La Commissione amministrativa prende le sue decisioni a maggioranza semplice.[^11]
 
-alle nomine a maggioranza assoluta dei voti.
-2 In caso di parità di voti, quello del presidente decide; se si tratta di nomine o
+<sup>2</sup> In caso di parità di voti, quello del presidente decide; se si tratta di nomine o assunzioni, decide la sorte.
 
-assunzioni, decide la sorte.
-5
+<sup>3</sup> Hanno diritto di voto anche i giudici non di carriera e i giudici ordinari che esercitano la loro funzione a tempo parziale.
 
-173.41
+<sup>4</sup> Se hanno un interesse personale nella causa, i giudici devono ricusarsi.
 
-Autorità giudiziarie federali
+###### Art. 23 Giudice unico
 
-3 Hanno diritto di voto anche i giudici non di carriera e i giudici ordinari che esercitano la loro funzione a tempo parziale.
-4 Se hanno un interesse personale nella causa, i giudici devono ricusarsi.
+<sup>1</sup>
 
-Art. 23
+Il presidente decide quale giudice unico circa:
 
-Giudice unico
+- a. la non entrata nel merito di azioni manifestamente inammissibili;
+- b. le richieste di provvedimenti d’urgenza;
+- c. le richieste di gratuito patrocinio;
+- d. lo stralcio dal ruolo delle cause divenute prive di oggetto, ritirate o risolte tramite acquiescenza o transazione;
+- e. le azioni per il rilascio di una licenza ai sensi dell’articolo 40*d* della legge del 25 giugno 1954[^12] sui brevetti.
 
-1 Il presidente decide quale giudice unico circa:
+<sup>2</sup> Il presidente può affidare tali compiti o alcuni di essi ad altri giudici con formazione giuridica o al secondo giudice ordinario.[^13]
 
-a.
+<sup>3</sup> Se la situazione giuridica o di fatto lo esige, il giudice unico può decidere insieme ad altri due giudici.[^14] Se la comprensione di aspetti tecnici riveste un’importanza particolare per la decisione, il presidente deve decidere insieme ad altri due giudici.
 
-la non entrata nel merito di azioni manifestamente inammissibili;
+###### Art. 24 Cancellieri
 
-b.
+<sup>1</sup> I cancellieri partecipano all’istruzione e al giudizio delle cause. Hanno voto consultivo.
 
-le richieste di provvedimenti d’urgenza;
+<sup>2</sup> Elaborano rapporti sotto la responsabilità di un giudice e redigono le sentenze del Tribunale federale dei brevetti.
 
-c.
+<sup>3</sup> Adempiono gli altri compiti che il regolamento affida loro.
 
-le richieste di gratuito patrocinio;
+<sup>4</sup> Il rapporto di lavoro e la retribuzione dei cancellieri sono retti dalla legge del 24 marzo 2000[^15] sul personale federale.
 
-d.
-
-lo stralcio dal ruolo delle cause divenute prive di oggetto, ritirate o risolte
-tramite acquiescenza o transazione;
-
-e.
-
-le azioni per il rilascio di una licenza ai sensi dell’articolo 40d della legge
-del 25 giugno 19547 sui brevetti.
-
-2 Il presidente può affidare tali compiti o alcuni di essi ad altri giudici con forma-
-
-zione giuridica.
-3 Se la situazione giuridica o di fatto lo esige, il presidente può decidere insieme ad
-
-altri due giudici circa le richieste di provvedimenti d’urgenza. Se la comprensione di
-aspetti tecnici riveste un’importanza particolare per la decisione, il presidente deve
-decidere insieme ad altri due giudici.
-Art. 24
-
-Cancellieri
-
-1 I cancellieri partecipano all’istruzione e al giudizio delle cause. Hanno voto con-
-
-sultivo.
-2 Elaborano rapporti sotto la responsabilità di un giudice e redigono le sentenze del
-
-Tribunale federale dei brevetti.
-3 Adempiono gli altri compiti che il regolamento affida loro.
-4 Il rapporto di lavoro e la retribuzione dei cancellieri sono retti dalla legge del
-24 marzo 20008 sul personale federale.
-
-Art. 25
-
-Informazione
+###### Art. 25 Informazione
 
 Il Tribunale federale dei brevetti informa il pubblico sulla sua giurisprudenza.
 
-7
-8
+# Capitolo 4: Competenze
 
-6
+###### Art. 26
 
-RS 232.14
-RS 172.220.1
+<sup>1</sup>
 
-Legge sul Tribunale federale dei brevetti
+Al Tribunale federale dei brevetti competono esclusivamente:
 
-173.41
+- a. il giudizio delle azioni concernenti la validità di un brevetto, delle azioni per violazione di un brevetto e delle azioni per il rilascio di una licenza brevettuale;
+- b. l’emanazione di provvedimenti d’urgenza prima che subentri la litispendenza in seguito a un’azione di cui alla lettera a;
+- c. l’esecuzione delle decisioni che ha adottato in competenza esclusiva.
 
-Capitolo 4: Competenze
-Art. 26
-1 Al Tribunale federale dei brevetti competono esclusivamente:
+<sup>2</sup> Gli competono anche altre azioni civili in materia brevettuale, in particolare quelle riguardanti il diritto a un brevetto o la cessione di brevetti. La competenza del Tribunale federale dei brevetti non esclude quella dei giudici cantonali.
 
-a.
+<sup>3</sup> Il giudice cantonale che deve giudicare la nullità o la violazione del brevetto in via pregiudiziale o in via d’eccezione assegna alle parti un termine adeguato per promuovere dinanzi al Tribunale federale dei brevetti l’azione per violazione o l’azione concernente la validità del brevetto. Il giudice cantonale sospende la procedura fino a quando la decisione in merito all’azione non è passata in giudicato. Se l’azione dinanzi al Tribunale federale dei brevetti non è proposta entro il termine stabilito, il giudice cantonale riapre il procedimento senza prendere in considerazione la questione pregiudiziale o l’eccezione.
 
-il giudizio delle azioni concernenti la validità di un brevetto, delle azioni per
-violazione di un brevetto e delle azioni per il rilascio di una licenza brevettuale;
+<sup>4</sup> Se il convenuto propone dinanzi al giudice cantonale una domanda riconvenzionale di nullità o di violazione del brevetto, questi deferisce al Tribunale federale dei brevetti sia l’azione sia la domanda riconvenzionale.
 
-b.
+# Capitolo 5: Procedura
 
-l’emanazione di provvedimenti d’urgenza prima che subentri la litispendenza in seguito a un’azione di cui alla lettera a;
+## Sezione 1: Diritto applicabile
 
-c.
+###### Art. 27
 
-l’esecuzione delle decisioni che ha adottato in competenza esclusiva.
+La procedura dinanzi al Tribunale federale dei brevetti è retta dal Codice di procedura civile del 19 dicembre 2008[^16], per quanto la legge del 25 giugno 1954[^17] sui brevetti o la presente legge non dispongano altrimenti.
 
-2 Gli competono anche altre azioni civili in materia brevettuale, in particolare quelle
+## Sezione 2: Ricusazione
 
-riguardanti il diritto a un brevetto o la cessione di brevetti. La competenza del Tribunale federale dei brevetti non esclude quella dei giudici cantonali.
-3 Il giudice cantonale che deve giudicare la nullità o la violazione del brevetto in via
+###### Art. 28
 
-pregiudiziale o in via d’eccezione assegna alle parti un termine adeguato per promuovere dinanzi al Tribunale federale dei brevetti l’azione per violazione o l’azione
-concernente la validità del brevetto. Il giudice cantonale sospende la procedura fino
-a quando la decisione in merito all’azione non è passata in giudicato. Se l’azione
-dinanzi al Tribunale federale dei brevetti non è proposta entro il termine stabilito, il
-giudice cantonale riapre il procedimento senza prendere in considerazione la questione pregiudiziale o l’eccezione.
-4 Se il convenuto propone dinanzi al giudice cantonale una domanda riconvenzio-
+I giudici non di carriera devono ricusarsi nelle procedure in cui una persona che lavora presso il loro stesso studio legale o di consulente in brevetti o presso lo stesso datore di lavoro rappresenta una delle parti.
 
-nale di nullità o di violazione del brevetto, questi deferisce al Tribunale federale dei
-brevetti sia l’azione sia la domanda riconvenzionale.
+## Sezione 3: Rappresentanza delle parti
 
-Capitolo 5: Procedura
-Sezione 1: Diritto applicabile
-Art. 27
-La procedura dinanzi al Tribunale federale dei brevetti è retta dal Codice di procedura civile del 19 dicembre 20089, per quanto la legge del 25 giugno 195410 sui
-brevetti o la presente legge non dispongano altrimenti.
+###### Art. 29
 
-9
-10
+<sup>1</sup> Nei procedimenti volti ad appurare la validità di un brevetto, i consulenti in brevetti ai sensi dell’articolo 2 della legge del 20 marzo 2009[^18] sui consulenti in brevetti possono rappresentare le parti dinanzi al Tribunale federale dei brevetti, purché esercitino la professione di consulente in brevetti a titolo indipendente.
 
-RS 272
-RS 232.14
+<sup>2</sup> Su richiesta del Tribunale federale dei brevetti, il consulente in brevetti deve comprovare l’esercizio indipendente della sua professione mediante la presentazione di documenti idonei.
 
-7
+<sup>3</sup> Durante tutte le udienze dinanzi al Tribunale federale dei brevetti, i consulenti in brevetti ai sensi dell’articolo 2 della legge del 20 marzo 2009 sui consulenti in brevetti possono chiarire gli aspetti tecnici della fattispecie.
 
-173.41
+## Sezione 4: Spese giudiziarie e gratuito patrocinio
 
-Autorità giudiziarie federali
-
-Sezione 2: Ricusazione
-Art. 28
-I giudici non di carriera devono ricusarsi nelle procedure in cui una persona che
-lavora presso il loro stesso studio legale o di consulente in brevetti o presso lo stesso
-datore di lavoro rappresenta una delle parti.
-
-Sezione 3: Rappresentanza delle parti
-Art. 29
-1 Nei procedimenti volti ad appurare la validità di un brevetto, i consulenti in bre-
-
-vetti ai sensi dell’articolo 2 della legge del 20 marzo 200911 sui consulenti in brevetti possono rappresentare le parti dinanzi al Tribunale federale dei brevetti, purché
-esercitino la professione di consulente in brevetti a titolo indipendente.
-2 Su richiesta del Tribunale federale dei brevetti, il consulente in brevetti deve com-
-
-provare l’esercizio indipendente della sua professione mediante la presentazione di
-documenti idonei.
-3 Durante tutte le udienze dinanzi al Tribunale federale dei brevetti, i consulenti in
-
-brevetti ai sensi dell’articolo 2 della legge del 20 marzo 2009 sui consulenti in
-brevetti possono chiarire gli aspetti tecnici della fattispecie.
-
-Sezione 4: Spese giudiziarie e gratuito patrocinio
-Art. 30
-
-Spese giudiziarie
+###### Art. 30 Spese giudiziarie
 
 Sono spese giudiziarie:
-a.
 
-le spese processuali;
+- a. le spese processuali;
+- b. le spese ripetibili.
 
-b.
+###### Art. 31 Spese processuali
 
-le spese ripetibili.
+<sup>1</sup>
 
-Art. 31
+Sono spese processuali:
 
-Spese processuali
+- a. la tassa di giustizia;
+- b. le spese per la copia di atti scritti, per l’invio di citazioni e di altre notificazioni, per traduzioni in o da una lingua non ufficiale e per le indennità versate a periti e testimoni.
 
-1 Sono spese processuali:
+<sup>2</sup> La tassa di giustizia è stabilita in funzione del valore litigioso, dell’ampiezza e della difficoltà della causa, del modo di condotta processuale e della situazione finanziaria delle parti.
 
-a.
+<sup>3</sup> Di regola il suo importo è di 1000–150 000 franchi.
 
-la tassa di giustizia;
+<sup>4</sup> Se motivi particolari lo giustificano, nel fissare la tassa di giustizia il Tribunale federale dei brevetti può derogare ai limiti previsti al capoverso 3.
 
-b.
+<sup>5</sup> Il Tribunale federale dei brevetti può rinunciare a riscuotere le spese processuali che non sono state causate né da una parte né da terzi.
 
-le spese per la copia di atti scritti, per l’invio di citazioni e di altre notificazioni, per traduzioni in o da una lingua non ufficiale e per le indennità versate a periti e testimoni.
+###### Art. 32 Spese ripetibili
 
-2 La tassa di giustizia è stabilita in funzione del valore litigioso, dell’ampiezza e
+Il Tribunale federale dei brevetti accorda le spese ripetibili secondo la tariffa (art. 33). Le parti possono presentare una nota delle spese.
 
-della difficoltà della causa, del modo di condotta processuale e della situazione
-finanziaria delle parti.
-11
-
-8
-
-RS 935.62
-
-Legge sul Tribunale federale dei brevetti
-
-173.41
-
-3 Di regola il suo importo è di 1000–150 000 franchi.
-4 Se motivi particolari lo giustificano, nel fissare la tassa di giustizia il Tribunale
-
-federale dei brevetti può derogare ai limiti previsti al capoverso 3.
-5 Il Tribunale federale dei brevetti può rinunciare a riscuotere le spese processuali
-
-che non sono state causate né da una parte né da terzi.
-Art. 32
-
-Spese ripetibili
-
-Il Tribunale federale dei brevetti accorda le spese ripetibili secondo la tariffa
-(art. 33). Le parti possono presentare una nota delle spese.
-Art. 33
-
-Tariffa
+###### Art. 33 Tariffa
 
 Il Tribunale federale dei brevetti stabilisce la tariffa per le spese giudiziarie.
-Art. 34
 
-Liquidazione delle spese giudiziarie in caso di gratuito patrocinio
+###### Art. 34 Liquidazione delle spese giudiziarie in caso di gratuito patrocinio
 
-1 Se la parte cui è stato concesso il gratuito patrocinio soccombe, le spese giudiziarie
+<sup>1</sup>
 
-sono liquidate come segue:
-a.
+Se la parte cui è stato concesso il gratuito patrocinio soccombe, le spese giudiziarie sono liquidate come segue:
 
-il patrocinatore d’ufficio è indennizzato adeguatamente dal Tribunale federale dei brevetti;
+- a. il patrocinatore d’ufficio è indennizzato adeguatamente dal Tribunale federale dei brevetti;
+- b. le spese processuali sono a carico del Tribunale federale dei brevetti;
+- c. alla controparte sono restituiti gli anticipi da essa versati;
+- d. la parte cui è stato concesso il gratuito patrocinio deve pagare le spese ripetibili alla controparte.
 
-b.
+<sup>2</sup> Se la parte cui è stato concesso il gratuito patrocinio vince e le spese ripetibili non sono riscuotibili presso la controparte o si presume che non lo siano, il patrocinatore d’ufficio è remunerato adeguatamente dalla cassa del Tribunale. La parte cui è stato concesso il gratuito patrocinio deve rifondere la cassa del Tribunale non appena la sua situazione glielo permette.
 
-le spese processuali sono a carico del Tribunale federale dei brevetti;
+## Sezione 5: Direzione del processo e atti processuali
 
-c.
+###### Art. 35 Giudice dell’istruzione
 
-alla controparte sono restituiti gli anticipi da essa versati;
+<sup>1</sup>
 
-d.
+Il presidente dirige il procedimento quale giudice dell’istruzione sino alla pronuncia della sentenza. Può delegare questo compito:
 
-la parte cui è stato concesso il gratuito patrocinio deve pagare le spese ripetibili alla controparte.
+- a. a un altro giudice con formazione giuridica; o
+- b. al secondo giudice ordinario.[^19]
 
-2 Se la parte cui è stato concesso il gratuito patrocinio vince e le spese ripetibili non
+<sup>2</sup> Il giudice dell’istruzione può rivolgersi in ogni momento a un giudice con formazione tecnica; quest’ultimo ha voto consultivo.
 
-sono riscuotibili presso la controparte o si presume che non lo siano, il patrocinatore
-d’ufficio è remunerato adeguatamente dalla cassa del Tribunale. La parte cui è stato
-concesso il gratuito patrocinio deve rifondere la cassa del Tribunale non appena la
-sua situazione glielo permette.
+###### Art. 36 Lingua del procedimento
 
-Sezione 5: Direzione del processo e atti processuali
-Art. 35
+<sup>1</sup> Il Tribunale federale dei brevetti sceglie una delle lingue ufficiali quale lingua del procedimento. È tenuto conto della lingua delle parti, sempreché si tratti di una lingua ufficiale.
 
-Giudice dell’istruzione
+<sup>2</sup> Nelle istanze e nelle memorie nonché nei dibattimenti orali le parti possono servirsi di una lingua ufficiale diversa da quella del procedimento.
 
-1 Il presidente dirige il procedimento quale giudice dell’istruzione sino alla pronun-
+<sup>3</sup> Se il Tribunale e le parti vi acconsentono può essere scelta anche la lingua inglese. La sentenza e le disposizioni procedurali sono redatte in ogni caso in una lingua ufficiale.
 
-cia della sentenza; può delegare questo compito a un altro giudice con formazione
-giuridica.
-2 Il giudice dell’istruzione può rivolgersi in ogni momento a un giudice con forma-
+<sup>4</sup> Se una parte produce documenti redatti in una lingua non ufficiale o diversa dall’inglese qualora si applichi il capoverso 3, il Tribunale federale dei brevetti, previo assenso della controparte, può rinunciare a esigerne la traduzione. Per il rimanente, il Tribunale federale dei brevetti ordina una traduzione qualora sia necessario.
 
-zione tecnica; quest’ultimo ha voto consultivo.
+## Sezione 6: Perizie
 
-9
+###### Art. 37
 
-173.41
-Art. 36
+<sup>1</sup> Il perito presenta una perizia scritta.
 
-Autorità giudiziarie federali
+<sup>2</sup> Le parti hanno la possibilità di presentare osservazioni scritte in merito alla perizia.
 
-Lingua del procedimento
+<sup>3</sup> Se un giudice con formazione tecnica vanta particolari conoscenze specifiche in materia, il suo parere è messo a verbale. Le parti hanno la possibilità di pronunciarsi in merito al verbale.
 
-1 Il Tribunale federale dei brevetti sceglie una delle lingue ufficiali quale lingua del
+## Sezione 7: Osservazioni in merito alle risultanze probatorie
 
-procedimento. È tenuto conto della lingua delle parti, sempreché si tratti di una
-lingua ufficiale.
-2 Nelle istanze e nelle memorie nonché nei dibattimenti orali le parti possono ser-
+###### Art. 38
 
-virsi di una lingua ufficiale diversa da quella del procedimento.
-3 Se il Tribunale e le parti vi acconsentono può essere scelta anche la lingua inglese.
+Chiusa l’assunzione delle prove, il Tribunale federale dei brevetti, previa richiesta motivata, dà alle parti facoltà di esprimersi per scritto in merito alle risultanze probatorie.
 
-La sentenza e le disposizioni procedurali sono redatte in ogni caso in una lingua
-ufficiale.
-4 Se una parte produce documenti redatti in una lingua non ufficiale o diversa
+## Sezione 8: Procedura e decisione per il rilascio di una licenza e per la modifica delle condizioni per il rilascio di una licenza secondo l’articolo 40d della legge sui brevetti
 
-dall’inglese qualora si applichi il capoverso 3, il Tribunale federale dei brevetti,
-previo assenso della controparte, può rinunciare a esigerne la traduzione. Per il
-rimanente, il Tribunale federale dei brevetti ordina una traduzione qualora sia necessario.
+###### Art. 39
 
-Sezione 6: Perizie
-Art. 37
-1 Il perito presenta una perizia scritta.
-2 Le parti hanno la possibilità di presentare osservazioni scritte in merito alla perizia.
-3 Se un giudice con formazione tecnica vanta particolari conoscenze specifiche in
+<sup>1</sup> La procedura di rilascio di una licenza e di modifica delle condizioni per il rilascio di una licenza secondo l’articolo 40*d* della legge del 25 giugno 1954[^20] sui brevetti è avviata con un’azione proposta in una delle forme previste dall’articolo 130 del Codice di procedura civile[^21].[^22]
 
-materia, il suo parere è messo a verbale. Le parti hanno la possibilità di pronunciarsi
-in merito al verbale.
+<sup>2</sup> La procedura deve essere conclusa entro un mese dal promovimento dell’azione.
 
-Sezione 7: Osservazioni in merito alle risultanze probatorie
-Art. 38
-Chiusa l’assunzione delle prove, il Tribunale federale dei brevetti, previa richiesta
-motivata, dà alle parti facoltà di esprimersi per scritto in merito alle risultanze probatorie.
+<sup>3</sup> Per il rimanente si applicano le disposizioni del Codice di procedura civile del 19 dicembre 2008 concernenti la procedura sommaria.
 
-10
+# Capitolo 6: Disposizioni finali
 
-Legge sul Tribunale federale dei brevetti
-
-173.41
-
-Sezione 8:
-Procedura e decisione per il rilascio di una licenza e per la modifica
-delle condizioni per il rilascio di una licenza secondo l’articolo 40d
-della legge sui brevetti
-Art. 39
-1 La procedura di rilascio di una licenza e di modifica delle condizioni per il rilascio
-
-di una licenza secondo l’articolo 40d della legge del 25 giugno 195412 sui brevetti è
-avviata con un’azione proposta in una delle forme previste dall’articolo 130 del
-Codice di procedura civile13.14
-2 La procedura deve essere conclusa entro un mese dal promovimento dell’azione.
-3 Per il rimanente si applicano le disposizioni del Codice di procedura civile del
-
-19 dicembre 2008 concernenti la procedura sommaria.
-
-Capitolo 6: Disposizioni finali
-Art. 40
-
-Modifica del diritto vigente
+###### Art. 40 Modifica del diritto vigente
 
 La modifica del diritto vigente è disciplinata nell’allegato.
-Art. 41
 
-Disposizione transitoria
+###### Art. 41 Disposizione transitoria
 
-Il Tribunale federale dei brevetti giudica, in quanto sia competente, le cause pendenti dinanzi ai giudici cantonali al momento dell’entrata in vigore della presente
-legge, purché il dibattimento non abbia ancora avuto luogo.
-Art. 42
+Il Tribunale federale dei brevetti giudica, in quanto sia competente, le cause pendenti dinanzi ai giudici cantonali al momento dell’entrata in vigore della presente legge, purché il dibattimento non abbia ancora avuto luogo.
 
-Referendum ed entrata in vigore
+###### Art. 42 Referendum ed entrata in vigore
 
-1 La presente legge sottostà a referendum facoltativo.
-2 Il Consiglio federale ne determina l’entrata in vigore.
+<sup>1</sup> La presente legge sottostà a referendum facoltativo.
 
-Data dell’entrata in vigore: 1° marzo 201015
-Art. 21, 23, 26–32 e 34–41: 1° gennaio 201216
+<sup>2</sup> Il Consiglio federale ne determina l’entrata in vigore.
 
-12
-13
-14
-15
-16
-
-RS 232.14
-RS 272
-RU 2010 6413
-DCF del 16 dic. 2009
-O dell’11 mag. 2011 (RU 2011 2241).
-
-11
-
-173.41
-
-Autorità giudiziarie federali
+Data dell’entrata in vigore: 1° marzo 2010[^23] <br>Art. 21, 23, 26–32 e 34–41: 1° gennaio 2012[^24]
 
 Allegato
+
 (art. 40)
 
-Modifica del diritto vigente
-Le leggi qui appresso sono modificate come segue:
-…17
+# Modifica del diritto vigente
 
-17
+…[^25]
 
-12
-
-Le mod. possono essere consultate alla RU 2010 513.
+[^1]: RS 101
+[^2]: FF 2008 349
+[^3]: Nuova espressione giusta il n. I della LF del 16 mar. 2018, in vigore dal 1° ago. 2018 (RU 2018 2753; FF 2017 6475 6487). Di detta mod. è tenuto conto in tutto il presente testo.
+[^4]: Introdotto dal n. II 4 della LF del 1° ott. 2010 (Protezione dei dati derivanti dall’utilizzazione dell’infrastruttura elettronica), in vigore dal 1° apr. 2012 (RU 2012 941; FF 2009 7407).
+[^5]: RS 172.010
+[^6]: Nuovo testo giusta il n. I 2 della LF del 16 mar. 2012 (Innalzamento dell’età massima dei giudici), in vigore dal 1° dic. 2012 (RU 2012 5647; FF 2011 7975 7993).
+[^7]: Abrogato dal n. 5 dell’all. alla LF del 17 giu. 2011 (Richieste di soppressione dell’immunità), con effetto dal 5 dic. 2011 (RU 2011 4627; FF 2010 6497 6537).
+[^8]: Nuovo testo giusta il n. I della LF del 16 mar. 2018, in vigore dal 1° ago. 2018 (RU 2018 2753; FF 2017 6475 6487).
+[^9]: Nuovo testo giusta il n. I della LF del 16 mar. 2018, in vigore dal 1° ago. 2018 (RU 2018 2753; FF 2017 6475 6487).
+[^10]: Nuovo testo giusta il n. I della LF del 16 mar. 2018, in vigore dal 1° ago. 2018 (RU 2018 2753; FF 2017 6475 6487).
+[^11]: Introdotto dal n. I della LF del 16 mar. 2018, in vigore dal 1° ago. 2018 (RU 2018 2753; FF 2017 6475 6487).
+[^12]: RS 232.14
+[^13]: Nuovo testo giusta il n. I della LF del 16 mar. 2018, in vigore dal 1° ago. 2018 (RU 2018 2753; FF 2017 6475 6487).
+[^14]: Nuovo testo giusta il n. I della LF del 16 mar. 2018, in vigore dal 1° ago. 2018 (RU 2018 2753; FF 2017 6475 6487).
+[^15]: RS 172.220.1
+[^16]: RS 272
+[^17]: RS 232.14
+[^18]: RS 935.62
+[^19]: Nuovo testo giusta il n. I della LF del 16 mar. 2018, in vigore dal 1° ago. 2018 (RU 2018 2753; FF 2017 6475 6487).
+[^20]: RS 232.14
+[^21]: RS 272
+[^22]: RU 2010 6413
+[^23]: DCF del 16 dic. 2009
+[^24]: O dell’11 mag. 2011 (RU 2011 2241).
+[^25]: Le mod. possono essere consultate alla RU 2010 513.
