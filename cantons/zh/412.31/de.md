@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "412.31"
 title: "Lehrpersonalgesetz"
 lang: "de"
-version: "2017-08-01"
-source: "https://zh.odat.ch/cc/412.31-097.html"
+version: "2018-08-01"
+source: "https://zh.odat.ch/cc/412.31-101.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23168"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -42,7 +42,7 @@ Enthält dieses Gesetz keine ausdrückliche Regelung, richtet sich das Arbeitsve
 
 ###### § 3 Zuteilung der Vollzeiteinheiten
 
-<sup>1</sup> Die für das Bildungswesen zuständige Direktion teilt den Schulpflegen aufgrund der Schülerzahlen, eines pro Schulstufe festgelegten Basiswerts und des Sozialindexes die Anzahl der Lehrerstellen in Vollzeiteinheiten zu. Die Verteilung ist so vorzunehmen, dass der kantonale Schülerdurchschnitt pro Vollzeiteinheit auf der Kindergartenstufe höchstens 17,5 Schülerinnen und Schüler beträgt, auf der Primarstufe höchstens 15,9 Schülerinnen und Schüler und auf der Sekundarstufe höchstens 14,9 Schülerinnen und Schüler. Änderungen der Strukturen der Volksschule und der Lektionentafel werden bei der Festlegung der Zahl der Vollzeiteinheiten berücksichtigt. Die Direktion kann besondere Verhältnisse einer Schulgemeinde berücksichtigen. Die Verordnung regelt die Zuteilungsberechnung.[^7]
+<sup>1</sup> Die für das Bildungswesen zuständige Direktion teilt den Schulpflegen aufgrund der Schülerzahlen, eines pro Schulstufe festgelegten Basiswerts und des Sozialindexes die Anzahl der Lehrerstellen in Vollzeiteinheiten zu. Die Verteilung ist so vorzunehmen, dass der kantonale Schülerdurchschnitt pro Vollzeiteinheit auf der Kindergartenstufe höchstens 17,5 Schülerinnen und Schüler beträgt, auf der Primarstufe höchstens 15,7 Schülerinnen und Schüler und auf der Sekundarstufe höchstens 14,9 Schülerinnen und Schüler. Änderungen der Strukturen der Volksschule und der Lektionentafel werden bei der Festlegung der Zahl der Vollzeiteinheiten berücksichtigt. Die Direktion kann besondere Verhältnisse einer Schulgemeinde berücksichtigen. Die Verordnung regelt die Zuteilungsberechnung.[^7]
 
 <sup>2</sup> Die Schulpflegen legen in einem Stellenplan die Aufteilung der Vollzeiteinheiten auf die Abteilungen und Klassen fest.
 
@@ -339,7 +339,7 @@ Mit dem Inkrafttreten dieses Gesetzes wird das Lehrerbesoldungsgesetz vom 3. Jul
 [^4]: Eingefügt durch G über die Anpassung des Personalrechts bei Lehrpersonen an der Volksschule vom 6. Februar 2012 (OS 68, 517; ABl 2011, 665). In Kraft seit 1. Januar 2014.
 [^5]: Eingefügt durch G über die Administrativmassnahmen bei Lehrpersonen an der Volksschule und an den Mittel- und Berufsfachschulen vom 16. Mai 2011 (OS 66, 586; ABl 2010, 2980). In Kraft seit 1. Januar 2012.
 [^6]: Eingefügt durch G über die Anpassung der Gesetzgebung im Bereich der Bildungsdirektion an das Gesetz über die Information und den Datenschutz vom 24. August 2015 (OS 71, 9; ABl 2014-11-14). In Kraft seit 1. Januar 2017 (OS 71, 463; ABl 2016-10-14).
-[^7]: Fassung gemäss G vom 30. Juni 2014 (OS 70, 314; ABl 2013-06-07). In Kraft seit 1. Januar 2016.
+[^7]: Fassung gemäss G vom 23. Januar 2017 (OS 73, 68; ABl 2016-07-08). In Kraft seit 1. August 2018.
 [^8]: Eingefügt durch G vom 2. September 2013 (OS 71, 73; ABl 2011, 3764). In Kraft seit 1. August 2017 (ABl 2015-03-27).
 [^9]: LS 412.100.
 [^10]: Fassung gemäss Volksschulgesetz vom 7. Februar 2005 (OS 61, 194; ABl 2005, 412). In Kraft seit 1. Januar 2008 (OS 61, 219).
@@ -362,3 +362,4 @@ Mit dem Inkrafttreten dieses Gesetzes wird das Lehrerbesoldungsgesetz vom 3. Jul
 [^27]: Fassung gemäss G vom 15. Januar 2007 (OS 62, 151; ABl 2006, 1117). In Kraft seit 20. August 2007.
 [^28]: Aufgehoben durch Volksschulgesetz vom 7. Februar 2005 (OS 61, 194; ABl 2005, 412). In Kraft seit 1. Januar 2008 (OS 61, 219).
 [^29]: Fassung gemäss G vom 5. November 2007 (OS 63, 493; ABl 2006, 449). In Kraft seit 16. August 2009.
+[^30]: Fassung gemäss G vom 30. Juni 2014 (OS 70, 314; ABl 2013-06-07). In Kraft seit 1. Januar 2016.
