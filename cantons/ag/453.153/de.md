@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "453.153"
 title: "Verordnung über die Passerelle Berufsmaturität/Fachmaturität – universitäre Hochschulen"
 lang: "de"
-version: "2017-08-01"
-source: "https://www.lexfind.ch/tolv/4633/de"
+version: "2018-08-01"
+source: "https://www.lexfind.ch/tolv/193702/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1289"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 über die Passerelle Berufsmaturität/Fachmaturität –
 universitäre Hochschulen * (Passerellenverordnung)
-Vom 2. Mai 2007 (Stand 1. August 2017)
+Vom 2. Mai 2007 (Stand 1. August 2018)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf § 33a Abs. 3 des Schulgesetzes vom 17. März 1981 1) und die §§ 34 Abs.
@@ -45,7 +45,7 @@ SAR 401.100
 SAR 423.120
 
 * Änderungstabellen am Schluss des Erlasses
-AGS 2007 S. 75
+2007 S. 75
 
 1
 
@@ -62,13 +62,16 @@ Unterrichtsinhalte
 1
 Die Unterrichtsinhalte in den einzelnen Fächern orientieren sich an den Bildungszielen in den jeweils aktuellen Richtlinien zur Passerelle Berufsmaturität/Fachmaturität – universitäre Hochschulen der Schweizerischen Maturitätskommission 1). *
 § 5
-Aufnahme
+Aufnahme und Absolvierung *
 1
 In den Vorbereitungskurs wird aufgenommen, wer im Besitze eines eidgenössischen Berufsmaturitätszeugnisses oder eines gesamtschweizerisch anerkannten
 Fachmaturitätszeugnisses ist und das Aufnahmegespräch mit der Schulleitung geführt hat. *
 2
 Die Schulleitung entscheidet im Rahmen der verfügbaren Plätze in der Reihenfolge
 der Anmeldungen über die Aufnahme in den Vorbereitungskurs.
+3
+Der Vorbereitungskurs gilt als absolviert, wenn pro Fach mindestens 80 % der erteilten Lektionen besucht sowie mindestens zwei Lernkontrollen abgelegt worden
+sind. *
 
 3. Passerellenprüfung
 § 6
@@ -83,24 +86,22 @@ Notengewichtung, Bestehensnormen sowie Wiederholung der Prüfung gelten die
 Bestimmungen des Reglements über die Ergänzungsprüfung für die Zulassung von
 Inhaberinnen und Inhabern eines eidgenössischen Berufsmaturitätszeugnisses oder
 eines gesamtschweizerisch anerkannten Fachmaturitätszeugnisses zu den universitären Hochschulen vom 17. März 2011 der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren (EDK) 2) und die darauf gestützten Richtlinien der Schweizerischen Maturitätskommission. *
-1bis
-Bezüglich Sanktionen, Prüfungsentscheid, Zeugnis sowie Ausnahmeregelung, namentlich zugunsten von Menschen mit Behinderungen, gelten sinngemäss die Bestimmungen der Verordnung über die Promotion und die Maturität an den Mittelschulen (Maturitätsverordnung) vom 23. Juni 1999 3). *
+
 1)
 
 2)
-3)
 
 2
 
 Diese Richtlinien können bei der Abteilung Berufsbildung und Mittelschule des Departements Bildung, Kultur und Sport bezogen werden.
 Rechtssammlung EDK 4.2.1.3.
-SAR 423.152
 
 453.153
+1bis
+
+Bezüglich Sanktionen, Prüfungsentscheid, Zeugnis sowie Ausnahmeregelung, namentlich zugunsten von Menschen mit Behinderungen, gelten sinngemäss die Bestimmungen der Verordnung über die Promotion und die Maturität an den Mittel schulen (Maturitätsverordnung) vom 23. Juni 1999 3). *
 2
-
 Die Prüfung findet am Ende des Kurses als Gesamtprüfung statt.
-
 § 8
 Zuständigkeiten betreffend Durchführung der Prüfungen *
 1
@@ -145,12 +146,17 @@ Die Schülerinnen und Schüler haben pro Semester ein Studiengeld von Fr. 1'000.
 zu bezahlen. *
 2
 …*
-3
-Die Kosten für die Unterrichtsmaterialien tragen die Schülerinnen und Schüler.
+3)
+
+SAR 423.152
 
 3
 
 453.153
+3
+
+Die Kosten für die Unterrichtsmaterialien tragen die Schülerinnen und Schüler.
+
 5. Rechtsschutz
 § 15
 Beschwerdeverfahren
@@ -202,6 +208,8 @@ Beschluss
 03.05.2017
 03.05.2017
 03.05.2017
+09.05.2018
+09.05.2018
 
 Inkrafttreten
 01.08.2010
@@ -223,6 +231,8 @@ Inkrafttreten
 01.08.2017
 01.08.2017
 01.08.2017
+01.08.2018
+01.08.2018
 
 Element
 Ingress
@@ -244,6 +254,8 @@ Ingress
 § 14
 § 14 Abs. 1
 § 14 Abs. 2
+§5
+§ 5 Abs. 3
 
 Änderung
 geändert
@@ -265,27 +277,31 @@ geändert
 Titel geändert
 geändert
 aufgehoben
+Titel geändert
+eingefügt
 
 AGS Fundstelle
-AGS 2010 S. 193
-AGS 2013/7-16
-AGS 2013/7-16
-AGS 2013/7-16
-AGS 2013/7-16
-AGS 2013/7-16
-AGS 2013/7-16
-AGS 2013/7-16
-AGS 2013/7-16
-AGS 2016/3-3
-AGS 2017/5-24
-AGS 2017/5-24
-AGS 2017/5-24
-AGS 2017/5-24
-AGS 2017/5-24
-AGS 2017/5-24
-AGS 2017/5-24
-AGS 2017/5-24
-AGS 2017/5-24
+2010 S. 193
+2013/7-16
+2013/7-16
+2013/7-16
+2013/7-16
+2013/7-16
+2013/7-16
+2013/7-16
+2013/7-16
+2016/3-03
+2017/5-24
+2017/5-24
+2017/5-24
+2017/5-24
+2017/5-24
+2017/5-24
+2017/5-24
+2017/5-24
+2017/5-24
+2018/4-18
+2018/4-18
 
 5
 
@@ -298,7 +314,9 @@ Ingress
 Ingress
 § 2 Abs. 1
 § 4 Abs. 1
+§5
 § 5 Abs. 1
+§ 5 Abs. 3
 § 7 Abs. 1
 § 7 Abs. 1
 § 7 Abs. 1bis
@@ -321,7 +339,9 @@ Beschluss
 03.05.2017
 03.05.2017
 03.05.2017
+09.05.2018
 03.05.2017
+09.05.2018
 25.09.2013
 03.05.2017
 25.09.2013
@@ -342,7 +362,9 @@ Inkrafttreten
 01.08.2017
 01.08.2017
 01.08.2017
+01.08.2018
 01.08.2017
+01.08.2018
 01.01.2014
 01.08.2017
 01.01.2014
@@ -363,7 +385,9 @@ geändert
 geändert
 geändert
 geändert
+Titel geändert
 geändert
+eingefügt
 geändert
 geändert
 eingefügt
@@ -379,25 +403,27 @@ aufgehoben
 geändert
 
 AGS Fundstelle
-AGS 2017/5-24
-AGS 2010 S. 193
-AGS 2017/5-24
-AGS 2017/5-24
-AGS 2017/5-24
-AGS 2017/5-24
-AGS 2013/7-16
-AGS 2017/5-24
-AGS 2013/7-16
-AGS 2013/7-16
-AGS 2013/7-16
-AGS 2013/7-16
-AGS 2016/3-3
-AGS 2013/7-16
-AGS 2013/7-16
-AGS 2017/5-24
-AGS 2017/5-24
-AGS 2017/5-24
-AGS 2013/7-16
+2017/5-24
+2010 S. 193
+2017/5-24
+2017/5-24
+2017/5-24
+2018/4-18
+2017/5-24
+2018/4-18
+2013/7-16
+2017/5-24
+2013/7-16
+2013/7-16
+2013/7-16
+2013/7-16
+2016/3-03
+2013/7-16
+2013/7-16
+2017/5-24
+2017/5-24
+2017/5-24
+2013/7-16
 
 453.153
 
