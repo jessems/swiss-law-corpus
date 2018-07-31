@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "146.61"
 title: "Dienstordnung des Amtes für Kind, Jugend und Behindertenangebote"
 lang: "de"
-version: "2014-01-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/146.61/versions/486/show_as_json"
+version: "2018-08-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/146.61/versions/2211/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3086"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Dienstordnung<br>des Amtes für Kind, Jugend und Behindertenangebote
 
-Vom 18.10.2011 (Stand 01.01.2014)
+Vom 18.10.2011 (Stand 01.08.2018)
 
 Der Regierungsrat des Kantons Basel-Landschaft beschliesst:
 
@@ -46,13 +46,15 @@ Der Regierungsrat des Kantons Basel-Landschaft beschliesst:
 - a. Bewilligung und Aufsicht über die Heime für Minderjährige und Erwachsene mit Behinderung sowie der Kindertagesstätten;
 - b. Planung und Entwicklung von Angeboten für Kinder und Jugendliche und für Erwachsene mit Behinderung;
 - c. Planung und Beratung im Pflegekinderwesen;
-- d. Planung und Entwicklung der Schulsozialdienste Sekundarstufe I und II und der familienergänzenden Kinderbetreuung;
+- d. \* Beratung und Entwicklung der familienergänzenden Kinderbetreuung;
 - e. Abschluss von Leistungsvereinbarungen mit Leistungsanbieterinnen und -anbietern der Kinder-, Jugend- und Behindertenhilfe und der heilpädagogischen Früherziehung;
 - f. Finanzierung von Massnahmen der Kinder-, Jugend- und Behindertenhilfe;
 - g. Koordination und Information im Bereich der Frühförderung und der Jugendförderung:
 - h. interkantonale Koordination und Planung in den Arbeitsbereichen des Amtes;
-- i. Verbindungsstelle zur Interkantonalen Vereinbarung vom 13. Dezember 2002[^1] für soziale Einrichtungen, zum Bundesamt für Sozialversicherungen und zum Bundesamt für Justiz, Sektion Straf- und Massnahmenvollzug.
-- j. \* Entgegennahme von Meldungen der Dienstleistungsangebote in der Familienpflege und Aufsicht über diese Angebote.
+- i. \* Verbindungsstelle zur Interkantonalen Vereinbarung vom 13. Dezember 2002[^1] für soziale Einrichtungen, zum Bundesamt für Sozialversicherungen und zum Bundesamt für Justiz, Sektion Straf- und Massnahmenvollzug;
+- j. \* Entgegennahme von Meldungen der Dienstleistungsangebote in der Familienpflege und Aufsicht über diese Angebote;
+- k. \* Führung des Schulsozialdienstes der Sekundarstufe I;
+- l. \* Beratung des Schulsozialdienstes der Sekundarstufe II.
 
 ###### § 5 Änderung bisherigen Rechts
 
@@ -81,13 +83,23 @@ GS 37.0654
 |---|---|---|---|---|
 | 18.10.2011 | 01.01.2012 | Erlass | Erstfassung | GS 37.0654 |
 | 28.01.2014 | 01.01.2014 | § 4 Abs. 1, Bst. j. | eingefügt | GS 2014.011 |
+| 08.05.2018 | 01.08.2018 | § 4 Abs. 1, Bst. d. | geändert | GS 2018.032 |
+| 08.05.2018 | 01.08.2018 | § 4 Abs. 1, Bst. i. | geändert | GS 2018.032 |
+| 08.05.2018 | 01.08.2018 | § 4 Abs. 1, Bst. j. | geändert | GS 2018.032 |
+| 08.05.2018 | 01.08.2018 | § 4 Abs. 1, Bst. k. | eingefügt | GS 2018.032 |
+| 08.05.2018 | 01.08.2018 | § 4 Abs. 1, Bst. l. | eingefügt | GS 2018.032 |
 
 # Änderungstabelle - Nach Paragraf
 
 | Element | Beschlussdatum | Inkraft seit | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | Erlass | 18.10.2011 | 01.01.2012 | Erstfassung | GS 37.0654 |
+| § 4 Abs. 1, Bst. d. | 08.05.2018 | 01.08.2018 | geändert | GS 2018.032 |
+| § 4 Abs. 1, Bst. i. | 08.05.2018 | 01.08.2018 | geändert | GS 2018.032 |
 | § 4 Abs. 1, Bst. j. | 28.01.2014 | 01.01.2014 | eingefügt | GS 2014.011 |
+| § 4 Abs. 1, Bst. j. | 08.05.2018 | 01.08.2018 | geändert | GS 2018.032 |
+| § 4 Abs. 1, Bst. k. | 08.05.2018 | 01.08.2018 | eingefügt | GS 2018.032 |
+| § 4 Abs. 1, Bst. l. | 08.05.2018 | 01.08.2018 | eingefügt | GS 2018.032 |
 
 [^1]: GS 35.726, SGS 855.2
 [^2]: GS 37.655
