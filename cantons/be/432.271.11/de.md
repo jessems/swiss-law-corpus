@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "432.271.11"
 title: "Direktionsverordnung über die besonderen Massnahmen im Kindergarten und in der Volksschule"
 lang: "de"
-version: "2009-08-01"
-source: "https://www.lexfind.ch/tolv/132284/de"
+version: "2018-08-01"
+source: "https://www.lexfind.ch/tolv/132285/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23562"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Direktionsverordnung
 über die besonderen Massnahmen im Kindergarten und in der
 Volksschule (BMDV)
-vom 30.08.2008 (Stand 01.08.2009)
+vom 30.08.2008 (Stand 01.08.2018)
 
 Die Erziehungsdirektion,
 gestützt auf Artikel 5 Absatz 3 und Artikel 17 der Verordnung über die besonderen Massnahmen im Kindergarten und in der Volksschule vom 19. September
@@ -44,10 +44,10 @@ die Verwendung der Lektionenpools.
 2 Individuelle Lernziele
 Art. 2
 1
-Individuelle Lernziele gemäss der Direktionsverordnung vom 7. Mai 2002
+Individuelle Lernziele gemäss der Direktionsverordnung vom 6. März 2018
 über Beurteilung und Schullaufbahnentscheide in der Volksschule (DVBS) 2)
 werden als zusätzliche Individualisierungsmassnahme in den Regelklassen
-eingesetzt.
+eingesetzt. *
 2
 
 In besonderen Fällen kann der Einsatz individueller Lernziele durch eine weitere besondere Massnahme ergänzt werden.
@@ -55,7 +55,7 @@ In besonderen Fällen kann der Einsatz individueller Lernziele durch eine weiter
 1)
 
 BSG 432.271.1
-Aufgehoben durch DirektionsV vom 14.5.2013 über die Beurteilung und Schullaufbahnentscheide in der Volksschule, BSG 432.213.11
+BSG 432.213.11
 * Änderungstabellen am Schluss des Erlasses
 09-96
 2)
@@ -249,7 +249,8 @@ Unterrichtsangebot im Sinne von Artikel 10 Absatz 2, Artikel 47 Absatz 1 Buchsta
 Art. 19
 Begabtenförderung
 1
-Der Lektionenpool für die Begabtenförderung ist ausschliesslich für die Angebote zur Begabtenförderung zu verwenden.
+Der Lektionenpool für die Begabtenförderung ist ausschliesslich für die
+Angebote zur Begabtenförderung zu verwenden.
 Art. 20
 Besondere Klassen
 1
@@ -314,18 +315,23 @@ Der Erziehungsdirektor: Pulver
 Änderungstabelle - nach Beschluss
 Beschluss
 30.08.2008
+06.03.2018
 
 Inkrafttreten
 01.08.2009
+01.08.2018
 
 Element
 Erlass
+Art. 2 Abs. 1
 
 Änderung
 Erstfassung
+geändert
 
 BAG-Fundstelle
 09-96
+18-033
 
 432.271.11
 
@@ -334,15 +340,20 @@ BAG-Fundstelle
 Änderungstabelle - nach Artikel
 Element
 Erlass
+Art. 2 Abs. 1
 
 Beschluss
 30.08.2008
+06.03.2018
 
 Inkrafttreten
 01.08.2009
+01.08.2018
 
 Änderung
 Erstfassung
+geändert
 
 BAG-Fundstelle
 09-96
+18-033
