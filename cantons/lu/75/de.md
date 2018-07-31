@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "75"
 title: "Besoldungsverordnung für die Lehrpersonen und die Fachpersonen der schulischen Dienste"
 lang: "de"
-version: "2017-10-01"
-source: "https://www.lexfind.ch/tolv/59852/de"
+version: "2018-08-01"
+source: "https://www.lexfind.ch/tolv/59854/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11322"
 format: "pdf"
 ---
@@ -14,10 +14,10 @@ Besoldungsverordnung
 für die Lehrpersonen und die Fachpersonen der
 schulischen Dienste
 (BVOL)
-vom 17. Juni 2005 (Stand 1. Oktober 2017)
+vom 17. Juni 2005 (Stand 1. August 2018)
 
 Der Regierungsrat des Kantons Luzern,
-gestützt auf die §§ 1, 31 Absatz 2, 32, 35 und 81 Absatz 1 des Personalgesetzes vom
+gestützt auf die §§ 1, 31 Absatz 2, 32, 35, 38 und 81 Absatz 1 des Personalgesetzes vom
 26. Juni 20011 und § 4 der Besoldungsordnung für die Lehrpersonen und die Fachpersonen der schulischen Dienste vom 2. Mai 20052,
 auf Antrag des Bildungs- und Kulturdepartementes, *
 beschliesst:
@@ -299,6 +299,21 @@ SRL Nr. 52
 
 Nr. 75
 
+2a Spesenersatz *
+§ 11a *
+
+Entschädigung für private mobile Endgeräte
+Für die Verwendung eines privaten mobilen Endgerätes haben Lehrpersonen Anspruch
+auf eine pauschale Entschädigung von maximal 300 Franken pro Schuljahr, wenn sie das
+Gerät regelmässig für die Erfüllung ihrer Dienstpflicht benützen müssen und ihnen kein
+kantonales Gerät zur Verfügung gestellt wird.
+1
+
+2
+
+Das Bildungs- und Kulturdepartement regelt das Nähere in einer Weisung. Es bestimmt
+insbesondere die Fälle, in denen kein kantonales Gerät zur Verfügung gestellt wird.
+
 3 Übergangs- und Schlussbestimmungen
 § 12
 
@@ -330,7 +345,15 @@ Juli 2012 entspricht.
 
 § 12b *
 
+5
+
 …
+
+SRL Nr. 74. Auf diesen Erlass wird im Folgenden nicht mehr hingewiesen.
+
+Nr. 75
+
+7
 
 § 12c *
 
@@ -354,20 +377,10 @@ im Schuljahr 2007/2008: minus 2,46 Prozent,
 c.
 ab Schuljahr 2008/2009 gelten die Lohnminima gemäss der Besoldungsordnung
 für die Lehrpersonen und die Fachpersonen der schulischen Dienste.
-1
-
-5
-
-SRL Nr. 74. Auf diesen Erlass wird im Folgenden nicht mehr hingewiesen.
-
-Nr. 75
-
-7
-
 2
-
 Diese Lohnminima sind bei der Überführung der Lehrpersonen und der Fachpersonen
 der schulischen Dienste in das neue Besoldungsrecht sowie bei Neueinreihungen zu beachten.
+1
 
 § 14 *
 
@@ -398,6 +411,7 @@ Nr. 75
 Element
 Erlass
 Ingress
+Ingress
 §2
 §3
 §4
@@ -420,6 +434,8 @@ Ingress
 §9
 § 10
 § 11
+Titel 2a
+§ 11a
 § 12a
 § 12b
 § 12b
@@ -434,6 +450,7 @@ Anhang 2
 Beschlussdatum
 17.06.2005
 22.11.2011
+05.06.2018
 31.03.2015
 22.11.2011
 22.11.2011
@@ -456,6 +473,8 @@ Beschlussdatum
 31.03.2015
 03.04.2012
 21.05.2013
+05.06.2018
+05.06.2018
 03.04.2012
 06.01.2015
 14.04.2016
@@ -470,6 +489,7 @@ Beschlussdatum
 Inkrafttreten
 01.08.2006
 01.01.2012
+01.08.2018
 01.07.2015
 01.01.2012
 01.01.2012
@@ -492,6 +512,8 @@ Inkrafttreten
 01.07.2015
 01.08.2012
 01.01.2014
+01.08.2018
+01.08.2018
 01.08.2012
 01.08.2015
 12.06.2016
@@ -508,6 +530,7 @@ Erstfassung
 geändert
 geändert
 geändert
+geändert
 aufgehoben
 geändert
 eingefügt
@@ -528,6 +551,8 @@ geändert
 geändert
 geändert
 geändert
+eingefügt
+eingefügt
 eingefügt
 eingefügt
 aufgehoben
@@ -542,6 +567,7 @@ Inhalt geändert
 Fundstelle G
 G 2005 153
 G 2011 329
+G 2018-036
 G 2015 118
 G 2011 329
 G 2011 329
@@ -564,6 +590,8 @@ G 2015 235
 G 2015 118
 G 2012 91
 G 2013 256
+G 2018-036
+G 2018-036
 G 2012 91
 G 2015 18
 G 2016 113
@@ -615,6 +643,9 @@ Beschlussdatum
 14.04.2016
 14.04.2016
 19.09.2017
+05.06.2018
+05.06.2018
+05.06.2018
 
 Inkrafttreten
 01.08.2006
@@ -651,6 +682,9 @@ Inkrafttreten
 12.06.2016
 12.06.2016
 01.10.2017
+01.08.2018
+01.08.2018
+01.08.2018
 
 Element
 Erlass
@@ -687,6 +721,9 @@ Anhang 1
 § 12b
 Anhang 1
 Anhang 2
+Ingress
+Titel 2a
+§ 11a
 
 Änderung
 Erstfassung
@@ -723,6 +760,9 @@ Inhalt geändert
 aufgehoben
 Inhalt geändert
 Inhalt geändert
+geändert
+eingefügt
+eingefügt
 
 Fundstelle G
 G 2005 153
@@ -759,6 +799,9 @@ G 2016 9
 G 2016 113
 G 2016 113
 G 2017-096
+G 2018-036
+G 2018-036
+G 2018-036
 
 Nr. 75-A1
 
