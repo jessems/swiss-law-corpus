@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "423.155"
 title: "Verordnung über die Handelsmittelschule"
 lang: "de"
-version: "2017-08-01"
-source: "https://www.lexfind.ch/tolv/5649/de"
+version: "2018-08-01"
+source: "https://www.lexfind.ch/tolv/5650/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1490"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Verordnung
 über die Handelsmittelschule (V HMS)
-Vom 19. Mai 2010 (Stand 1. August 2017)
+Vom 19. Mai 2010 (Stand 1. August 2018)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf § 24 Abs. 2 des Gesetzes über die Berufs- und Weiterbildung (GBW)
@@ -240,22 +240,22 @@ Abschlussprüfung als Prüfungsnote angerechnet werden soll. *
 § 19
 Verstösse gegen die Prüfungsordnung
 1
-Das BKS erklärt die Abschlussprüfung für ungültig, wenn unredliche Handlungen
-begangen werden, insbesondere wenn unerlaubte Hilfsmittel verwendet werden. Die
-Kandidatinnen und Kandidaten sind vor Beginn der Abschlussprüfung von der
-Schulleitung darauf aufmerksam zu machen. *
+Das BKS erklärt die ganze Abschlussprüfung für ungültig, wenn unredliche Handlungen begangen, insbesondere wenn unerlaubte Hilfsmittel mitgeführt werden, sowie bei unentschuldigtem Nichterscheinen zu einer der Prüfungen. Die Kandidatinnen und Kandidaten sind vor Beginn der Abschlussprüfung von der Schulleitung
+darauf aufmerksam zu machen. *
 2
-Die Abschlussprüfung kann am nächsten Prüfungstermin wiederholt werden, sofern es sich bei der ungültig erklärten Prüfung um den ersten Versuch gehandelt
+Die Abschlussprüfung kann am nächsten Prüfungstermin wiederholt werden, sofern es sich bei der für ungültig erklärten Prüfung um den ersten Versuch gehandelt
 hat. *
 3
-Auf Gesuch hin kann das letzte Schuljahr wiederholt werden. In diesem Fall zählen
-die Zeugnisnoten des Wiederholungsjahrs für die Abschlussprüfung. *
-§ 20 *
+Das letzte Schuljahr muss wiederholt werden. Erst danach darf ein Eintritt in den
+betrieblichen Praxisaufenthalt (Langzeitpraktikum) erfolgen. Es zählen die Zeugnisnoten des Wiederholungsjahrs für die Abschlussprüfung. *
 
-…
 5
 
 423.155
+§ 20 *
+
+…
+
 4.2. Berufsmaturitätsabschluss *
 § 21 *
 
@@ -297,12 +297,13 @@ nicht aber diejenigen für den Erwerb des eidgenössischen Fähigkeitszeugnisses
 Kauffrau beziehungsweise Kaufmann erweiterte Grundbildung (E-Profil), kann eine
 Ersatzprüfung für alle ungenügenden Fächer des E-Profils absolvieren. Die Ersatzprüfung kann im Anschluss an die Prüfungsperiode oder im Rahmen der nächsten
 ordentlichen Prüfungsperiode abgelegt werden. *
-2
-Es zählen lediglich die Noten der Ersatzprüfung ohne Berücksichtigung der Vorschlagsnoten.
 
 6
 
 423.155
+2
+
+Es zählen lediglich die Noten der Ersatzprüfung ohne Berücksichtigung der Vorschlagsnoten.
 § 28
 Erlangung des Berufsmaturitätszeugnisses
 1
@@ -343,7 +344,6 @@ Landammann
 BEYELER
 Staatsschreiber
 DR. GRÜNENFELDER
-
 7
 
 423.155
@@ -683,6 +683,9 @@ Beschluss
 03.05.2017
 03.05.2017
 03.05.2017
+09.05.2018
+09.05.2018
+09.05.2018
 
 Inkrafttreten
 01.08.2015
@@ -700,6 +703,9 @@ Inkrafttreten
 01.08.2017
 01.08.2017
 01.08.2017
+01.08.2018
+01.08.2018
+01.08.2018
 
 Element
 § 26 Abs. 1
@@ -717,6 +723,9 @@ Element
 § 17 Abs. 1
 § 17 Abs. 2
 § 30 Abs. 6
+§ 19 Abs. 1
+§ 19 Abs. 2
+§ 19 Abs. 3
 
 Änderung
 aufgehoben
@@ -734,6 +743,9 @@ eingefügt
 geändert
 eingefügt
 eingefügt
+geändert
+geändert
+geändert
 
 AGS Fundstelle
 AGS 2015/3-15
@@ -751,6 +763,9 @@ AGS 2015/3-15
 AGS 2017/5-20
 AGS 2017/5-20
 AGS 2017/5-20
+AGS 2018/4-18
+AGS 2018/4-18
+AGS 2018/4-18
 
 9
 
@@ -805,7 +820,10 @@ Titel 4.1.
 § 17 Abs. 2
 § 18
 § 19 Abs. 1
+§ 19 Abs. 1
 § 19 Abs. 2
+§ 19 Abs. 2
+§ 19 Abs. 3
 § 19 Abs. 3
 § 20
 Titel 4.2.
@@ -816,9 +834,6 @@ Titel 4.2.
 § 25
 § 25 Abs. 1
 § 26
-§ 26 Abs. 1
-§ 26 Abs. 2
-§ 26 Abs. 2, lit. a)
 
 10
 
@@ -870,11 +885,11 @@ Beschluss
 03.05.2017
 20.05.2015
 20.05.2015
+09.05.2018
 20.05.2015
+09.05.2018
 20.05.2015
-20.05.2015
-20.05.2015
-20.05.2015
+09.05.2018
 20.05.2015
 20.05.2015
 20.05.2015
@@ -933,11 +948,11 @@ Inkrafttreten
 01.08.2017
 01.08.2015
 01.08.2015
+01.08.2018
 01.08.2015
+01.08.2018
 01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
+01.08.2018
 01.08.2015
 01.08.2015
 01.08.2015
@@ -998,6 +1013,9 @@ aufgehoben
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
 aufgehoben
 geändert
 aufgehoben
@@ -1007,9 +1025,6 @@ aufgehoben
 Titel geändert
 geändert
 Titel geändert
-aufgehoben
-geändert
-eingefügt
 
 AGS Fundstelle
 AGS 2015/3-15
@@ -1059,11 +1074,11 @@ AGS 2017/5-20
 AGS 2017/5-20
 AGS 2015/3-15
 AGS 2015/3-15
+AGS 2018/4-18
 AGS 2015/3-15
+AGS 2018/4-18
 AGS 2015/3-15
-AGS 2015/3-15
-AGS 2015/3-15
-AGS 2015/3-15
+AGS 2018/4-18
 AGS 2015/3-15
 AGS 2015/3-15
 AGS 2015/3-15
@@ -1076,6 +1091,9 @@ AGS 2015/3-15
 
 423.155
 Element
+§ 26 Abs. 1
+§ 26 Abs. 2
+§ 26 Abs. 2, lit. a)
 § 26 Abs. 2, lit. b)
 § 26 Abs. 3
 § 27 Abs. 1
@@ -1097,6 +1115,9 @@ Beschluss
 20.05.2015
 20.05.2015
 20.05.2015
+20.05.2015
+20.05.2015
+20.05.2015
 11.05.2011
 02.11.2011
 20.05.2015
@@ -1114,6 +1135,9 @@ Inkrafttreten
 01.08.2015
 01.08.2015
 01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
 01.08.2011
 01.01.2012
 01.08.2015
@@ -1127,6 +1151,9 @@ Inkrafttreten
 01.08.2017
 
 Änderung
+aufgehoben
+geändert
+eingefügt
 eingefügt
 geändert
 geändert
@@ -1144,6 +1171,9 @@ eingefügt
 eingefügt
 
 AGS Fundstelle
+AGS 2015/3-15
+AGS 2015/3-15
+AGS 2015/3-15
 AGS 2015/3-15
 AGS 2015/3-15
 AGS 2015/3-15
