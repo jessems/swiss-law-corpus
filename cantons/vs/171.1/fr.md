@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "171.1"
 title: "Gesetz über die Organisation der Räte und die Beziehungen zwischen den Gewalten"
 lang: "fr"
-version: "2018-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/171.1/versions/2288/show_as_json"
+version: "2018-08-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/171.1/versions/2443/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18819"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Loi<br>sur l'organisation des Conseils et les rapports entre les pouvoirs
 
 (LOCRP)
 
-du 28.03.1996 (état 01.01.2018)
+du 28.03.1996 (état 01.08.2018)
 
 Le Grand Conseil du canton du Valais
 
@@ -1230,17 +1230,17 @@ ordonne:
 
 <sup>1</sup> Le Conseil d'Etat organise les publications officielles par la voie du Bulletin officiel, qui paraît chaque semaine en français et en allemand. Il peut charger un éditeur de cette publication, l'Etat restant dans tous les cas propriétaire des matières publiées et des supports utilisés pour leur publication.
 
-<sup>2</sup> Les actes législatifs ne sont réputés connus et ne lient les particuliers que s'ils sont publiés au Bulletin officiel. Le texte de la publication de ces actes mentionne le nombre de signatures requises pour une demande de référendum ainsi que le délai référendaire.
+<sup>2</sup> Les actes législatifs sont publiés de manière centralisée sur une plate-forme en ligne accessible au public sur le site officiel du canton du Valais (plate-forme). Ils ne sont réputés connus et ne lient que s'ils sont publiés dans le recueil officiel du canton du Valais sur la plate-forme. Le texte de la publication de ces actes mentionne le nombre de signatures requises pour une demande de référendum ainsi que le délai référendaire. \*
 
 <sup>3</sup> Les autres actes du Grand Conseil ainsi que le résultat des élections et nominations sont publiés soit dans le Bulletin officiel, soit dans le bulletin des séances du Grand Conseil. La présidence d'entente avec le Conseil d'Etat en décide. \*
 
-###### Art. 139 Collections de lois
+###### Art. 139 Recueils cantonaux \*
 
-<sup>1</sup> L'Etat édite chaque année un recueil de la législation cantonale, des actes importants du Grand Conseil ainsi que les arrêtés du Conseil d'Etat qui ont été publiés l'année précédente.
+<sup>1</sup> Par voie réglementaire, le Conseil d'Etat édicte les modalités de la publication en ligne (plate-forme) des recueils cantonaux. \*
 
-<sup>2</sup> Il édite aussi une collection, ordonnée par matière, des actes législatifs en vigueur et publiés au Bulletin officiel; ce recueil systématique est mis à jour régulièrement par la Chancellerie d'Etat.
+<sup>2</sup> … \*
 
-<sup>3</sup> Lors de la réimpression de textes législatifs, la Chancellerie est autorisée à inscrire dans les textes existants la nouvelle désignation des fondements légaux en vigueur au moment du tirage et le nouvel intitulé des unités administratives adopté par le Conseil d'Etat. \*
+<sup>3</sup> … \*
 
 ###### Art. 140 Entrée en vigueur des actes législatifs
 
@@ -1402,6 +1402,11 @@ RCV RO/AGS 1997 f 7, 266 | d 8, 275
 | 11.09.2014 | 01.05.2017 | Art. 13a | introduit | BO/Abl. 40/2014, 22/2017 |
 | 11.09.2014 | 01.05.2017 | Art. 13b | introduit | BO/Abl. 40/2014, 22/2017 |
 | 10.11.2016 | 01.01.2018 | Art. 105 al. 3 | modifié | BO/Abl. 49/2016, 34/2017 |
+| 16.11.2017 | 01.08.2018 | Art. 138 al. 2 | modifié | BO/Abl. 48/2017, 25/2018 |
+| 16.11.2017 | 01.08.2018 | Art. 139 | titre modifié | BO/Abl. 48/2017, 25/2018 |
+| 16.11.2017 | 01.08.2018 | Art. 139 al. 1 | modifié | BO/Abl. 48/2017, 25/2018 |
+| 16.11.2017 | 01.08.2018 | Art. 139 al. 2 | abrogé | BO/Abl. 48/2017, 25/2018 |
+| 16.11.2017 | 01.08.2018 | Art. 139 al. 3 | abrogé | BO/Abl. 48/2017, 25/2018 |
 
 # Tableau des modifications par disposition
 
@@ -1520,5 +1525,10 @@ RCV RO/AGS 1997 f 7, 266 | d 8, 275
 | Art. 133a | 28.06.2001 | 01.05.2002 | introduit | BO/Abl. 33/2001 |
 | Art. 133b | 28.06.2001 | 01.05.2002 | introduit | BO/Abl. 33/2001 |
 | Art. 136 al. 1 | 28.06.2001 | 01.05.2002 | modifié | BO/Abl. 33/2001 |
+| Art. 138 al. 2 | 16.11.2017 | 01.08.2018 | modifié | BO/Abl. 48/2017, 25/2018 |
 | Art. 138 al. 3 | 28.06.2001 | 01.05.2002 | modifié | BO/Abl. 33/2001 |
+| Art. 139 | 16.11.2017 | 01.08.2018 | titre modifié | BO/Abl. 48/2017, 25/2018 |
+| Art. 139 al. 1 | 16.11.2017 | 01.08.2018 | modifié | BO/Abl. 48/2017, 25/2018 |
+| Art. 139 al. 2 | 16.11.2017 | 01.08.2018 | abrogé | BO/Abl. 48/2017, 25/2018 |
 | Art. 139 al. 3 | 28.06.2001 | 01.05.2002 | modifié | BO/Abl. 33/2001 |
+| Art. 139 al. 3 | 16.11.2017 | 01.08.2018 | abrogé | BO/Abl. 48/2017, 25/2018 |
