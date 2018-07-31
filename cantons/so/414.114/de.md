@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "414.114"
 title: "Verordnung über die gymnasialen Maturitätsschulen"
 lang: "de"
-version: "2015-08-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/414.114/versions/4445/show_as_json"
+version: "2018-08-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/414.114/versions/4699/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16098"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über die gymnasialen Maturitätsschulen\*
 
 (Gymnasiumsverordnung; GymV)
 
-Vom 30.06.1997 (Stand 01.08.2015)
+Vom 30.06.1997 (Stand 01.08.2018)
 
 Der Regierungsrat des Kantons Solothurn
 
@@ -74,7 +74,8 @@ beschliesst:
 - f) Biologie und Chemie;
 - g) Wirtschaft und Recht;
 - h) Bildnerisches Gestalten;
-- i) Musik.
+- i)\* Musik;
+- j)\* Englisch.
 
 <sup>2</sup> Das Departement kann aus organisatorischen Gründen das Angebot an Schwerpunktfächern einschränken, insbesondere wenn ein Fach nur von wenigen Schülerinnen oder Schülern gewählt wird.\*
 
@@ -260,6 +261,8 @@ GS 94, 202
 | 02.04.2013 | 01.08.2013 | § 21 | aufgehoben | GS 2013, 10 |
 | 02.04.2013 | 01.08.2013 | § 22 | aufgehoben | GS 2013, 10 |
 | 03.06.2014 | 01.08.2015 | § 15 Abs. 1 | geändert | GS 2014, 25 |
+| 21.11.2017 | 01.08.2018 | § 5 Abs. 1, i) | geändert | GS 2017, 51 |
+| 21.11.2017 | 01.08.2018 | § 5 Abs. 1, j) | eingefügt | GS 2017, 51 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -276,6 +279,8 @@ GS 94, 202
 | § 3 | 06.05.2008 | 01.08.2008 | totalrevidiert | - |
 | § 4 Abs. 1 | 06.05.2008 | 01.08.2008 | geändert | - |
 | § 5 Abs. 1 | 02.04.2013 | 01.08.2013 | geändert | GS 2013, 10 |
+| § 5 Abs. 1, i) | 21.11.2017 | 01.08.2018 | geändert | GS 2017, 51 |
+| § 5 Abs. 1, j) | 21.11.2017 | 01.08.2018 | eingefügt | GS 2017, 51 |
 | § 5 Abs. 2 | 02.04.2013 | 01.08.2013 | eingefügt | GS 2013, 10 |
 | § 6 Abs. 1 | 06.05.2008 | 01.08.2008 | geändert | - |
 | § 6 Abs. 1 | 02.04.2013 | 01.08.2013 | geändert | GS 2013, 10 |
