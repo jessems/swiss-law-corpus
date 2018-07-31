@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "412.31"
 title: "Lehrpersonalgesetz"
 lang: "de"
-version: "2017-08-01"
-source: "https://www.lexfind.ch/tolv/130387/de"
+version: "2018-08-01"
+source: "https://www.lexfind.ch/tolv/130392/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23168"
 format: "pdf"
 ---
@@ -39,9 +39,9 @@ Bestimmungen.
 Schulpflegen aufgrund der Schülerzahlen, eines pro Schulstufe festge- Vollzeit- 29
 legten Basiswerts und des Sozialindexes die Anzahl der Lehrerstellen einheiten
 in Vollzeiteinheiten zu. Die Verteilung ist so vorzunehmen, dass der
-kantonale Schülerdurchschnitt pro Vollzeiteinheit auf der Kindergartenstufe höchstens 17,5 Schülerinnen und Schüler beträgt, auf der Primarstufe höchstens 15,9 Schülerinnen und Schüler und auf der Sekundarstufe höchstens 14,9 Schülerinnen und Schüler. Änderungen der
+kantonale Schülerdurchschnitt pro Vollzeiteinheit auf der Kindergartenstufe höchstens 17,5 Schülerinnen und Schüler beträgt, auf der Primarstufe höchstens 15,7 Schülerinnen und Schüler und auf der Sekundarstufe höchstens 14,9 Schülerinnen und Schüler. Änderungen der
 Strukturen der Volksschule und der Lektionentafel werden bei der
-1. 7. 17 - 97
+1. 7. 18 - 101
 
 1
 
@@ -49,8 +49,7 @@ Strukturen der Volksschule und der Lektionentafel werden bei der
 
 Lehrpersonalgesetz (LPG)
 
-Festlegung der Zahl der Vollzeiteinheiten berücksichtigt. Die Direktion kann besondere Verhältnisse einer Schulgemeinde berücksichtigen.
-Die Verordnung regelt die Zuteilungsberechnung.26
+Festlegung der Zahl der Vollzeiteinheiten berücksichtigt. Die Direktion kann besondere Verhältnisse einer Schulgemeinde berücksichtigen. Die Verordnung regelt die Zuteilungsberechnung.30
 2 Die Schulpflegen legen in einem Stellenplan die Aufteilung der
 Vollzeiteinheiten auf die Abteilungen und Klassen fest.
 3 Bei geänderten Verhältnissen kann die Anzahl der Vollzeiteinheiten während des Jahres auf Antrag oder nach Anhören der Schulpflege
@@ -129,7 +128,7 @@ Einschreiten
 person aufheben. Vorbehalten bleibt § 10 Abs. 1.
 2 Sie ist befugt, an Stelle der Schulpflegen11 zu handeln, wenn diese
 ihre Pflichten beim Vollzug dieses Gesetzes nicht erfüllen.
-1. 7. 17 - 97
+1. 7. 18 - 101
 
 3
 
@@ -220,7 +219,7 @@ auf die Tätigkeitsbereiche gemäss §§ 18–18 c und die Präsenzzeit der Tät
 a. Grundsatz
 19 c.
 
-1. 7. 17 - 97
+1. 7. 18 - 101
 
 5
 
@@ -323,7 +322,7 @@ sexuelle Integrität von Kindern oder Abhängigen.19
 § 24 a.18 1 Die für das Bildungswesen zuständige Direktion kann Beschäftigungsein Beschäftigungsverbot für längstens drei Jahre aussprechen, wenn verbot
 a. eine Lehrperson ihre Berufspflichten wiederholt oder schwer verletzt hat oder
 
-1. 7. 17 - 97
+1. 7. 18 - 101
 
 7
 
@@ -403,7 +402,7 @@ das Volksschulgesetz vom 11. Juni 1899: . . .7
 das Schulleistungsgesetz vom 2. Februar 1919: . . .7
 das Lehrerbildungsgesetz vom 24. September 1978: . . .7
 
-1. 7. 17 - 97
+1. 7. 18 - 101
 
 Änderung bisherigen Rechts
 
@@ -487,6 +486,8 @@ seit 1. Januar 2016.
 Kraft seit 1. August 2017 (ABl 2015-03-27).
 29 Fassung gemäss G vom 2. September 2013 (OS 71, 73; ABl 2011, 3764). In
 Kraft seit 1. August 2017 (ABl 2015-03-27).
-1. 7. 17 - 97
+30 Fassung gemäss G vom 23. Januar 2017 (OS 73, 68; ABl 2016-07-08). In Kraft
+seit 1. August 2018.
+1. 7. 18 - 101
 
 11
