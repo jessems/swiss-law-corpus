@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "419.11.3"
 title: "RÈGLEMENT sur les assistants à la Haute école pédagogique"
 lang: "fr"
-version: "2010-08-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/3c66f305-a969-40d1-80dd-b2ec3a3db190/html"
+version: "2018-08-01"
+source: "https://prestations.vd.ch/pub/blv-publication/actes/consolide/419.11.3?id=29c88575-2e4b-4c6d-ab06-da4462fc79ec"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24242"
 format: "portal-html"
 ---
@@ -51,7 +51,7 @@ arrête
 
 ###### Art. 5 Activités[^3]
 
-<sup>1</sup> L'assistant prépare sa thèse de doctorat sous la direction conjointe d'un professeur HEP et d'un membre du corps enseignant d'une autre haute école habilitée à délivrer des doctorats (ci-après : la haute école partenaire).
+<sup>1</sup> L'assistant prépare sa thèse de doctorat sous la direction conjointe d'un professeur HEP ordinaire et d'un membre du corps enseignant d'une autre haute école habilitée à délivrer des doctorats (ci-après : la haute école partenaire).
 
 <sup>2</sup> Il consacre au maximum 50% de son taux d'activité à :
 
@@ -96,7 +96,7 @@ arrête
 
 <sup>1</sup> Les assistants sont engagés par contrat de droit public.
 
-<sup>2</sup> Les dispositions du Code des obligations sont applicables à titre de droit cantonal public supplétif aux contrats d'engagement des assistants dans la mesure où leur statut n'est pas réglé par le présent règlement.
+<sup>2</sup> Les dispositions du Code des obligations[^4] sont applicables à titre de droit cantonal public supplétif aux contrats d'engagement des assistants dans la mesure où leur statut n'est pas réglé par le présent règlement.
 
 ###### Art. 10 Taux d'engagement
 
@@ -142,15 +142,15 @@ arrête
 
 ###### Art. 16 Temps de travail
 
-<sup>1</sup> Le temps de travail est celui défini par la loi du 12 novembre 2001 sur le personnel de l'Etat de Vaud (ci-après : LPers)[^4] .
+<sup>1</sup> Le temps de travail est celui défini par la loi du 12 novembre 2001 sur le personnel de l'Etat de Vaud (ci-après : LPers)[^5] .
 
-###### Art. 17 Salaire[^5]
+###### Art. 17 Salaire[^6]
 
-<sup>1</sup> Sont applicables les dispositions du règlement fixant la rémunération des assistants à l'Université de Lausanne du 19 janvier 2005 relatives aux assistants diplômés.
+<sup>1</sup> Sont applicables les dispositions relatives aux assistants diplômés figurant dans le règlement fixant la rémunération des assistants à l'Université de Lausanne[^7] .
 
 ###### Art. 18 Adaptation au coût de la vie
 
-<sup>1</sup> Le salaire est adapté au coût de la vie, conformément à la LPers[^4] .
+<sup>1</sup> Le salaire est adapté au coût de la vie, conformément à la LPers[^5] .
 
 ###### Art. 19 Allocations pour enfants
 
@@ -174,7 +174,7 @@ arrête
 
 ###### Art. 23 Congés
 
-<sup>1</sup> Les assistants bénéficient, selon la LPers[^4] :
+<sup>1</sup> Les assistants bénéficient, selon la LPers[^5] :
 
 - a. d'un congé de maternité ;
 - b. d'un congé d'allaitement ;
@@ -223,8 +223,8 @@ arrête
 [^1]: Loi du 12.12.2007 sur la Haute école pédagogique ( BLV 419.11)
 [^2]: Règlement du 03.06.2009 d'application de la loi du 12.12.2007 sur la Haute école pédagogique ( BLV 419.11.1)
 [^3]: Historique: Modif. 1 du 04.07.2018 (Modification Al. 1; entrée en vigueur au 01.08.2018)
-[^4]: Loi du 12.11.2001 sur le personnel de l’Etat de Vaud (BLV 172.31)
-[^5]: Historique: Modif. 1 du 04.07.2018 (Modification Al. 1; entrée en vigueur au 01.08.2018)
-[^6]: Règlement du 04.02.2015 fixant la rémunération des assistants à l'Université de Lausanne (BLV 414.11.1.2)
-[^7]: Code des obligations du 30 mars 1911, RS 220
-[^8]: Loi du 12.11.2001 sur le personnel de l'Etat de Vaud (BLV 172.31)
+[^4]: Code des obligations du 30 mars 1911, RS 220
+[^5]: Loi du 12.11.2001 sur le personnel de l'Etat de Vaud (BLV 172.31)
+[^6]: Historique: Modif. 1 du 04.07.2018 (Modification Al. 1; entrée en vigueur au 01.08.2018)
+[^7]: Règlement du 04.02.2015 fixant la rémunération des assistants à l'Université de Lausanne (BLV 414.11.1.2)
+[^8]: Loi du 12.11.2001 sur le personnel de l’Etat de Vaud (BLV 172.31)
