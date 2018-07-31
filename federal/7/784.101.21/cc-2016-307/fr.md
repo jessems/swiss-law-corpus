@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/307"
 title: "Ordonnance de l'OFCOM du 26 mai 2016 sur les installations de télécommunication (OOIT)"
 short: "OOIT"
 lang: "fr"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/307/20180101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2016-307-20180101-fr-pdf-a.pdf"
+version: "2018-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/307/20180801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2016-307-20180801-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur les installations de télécommunication
 784.101.21
 
 (OOIT)
-du 26 mai 2016 (Etat le 1er janvier 2018)
+du 26 mai 2016 (Etat le 1er août 2018)
 
 L’Office fédéral de la communication (OFCOM),
 vu l’art. 31, al. 5, de la loi du 30 avril 1997 sur les télécommunications (LTC)1,
@@ -317,7 +317,7 @@ Annexe 210
 
 Prescriptions techniques applicables aux interfaces,
 conformément à l’art. 3, al. 1, OIT11
-Nº
+No
 
 Titre du document
 
@@ -350,6 +350,7 @@ RIR1001
 RIR1002
 RIR1003
 RIR1004
+RIR1005
 
 Prescription technique d’interface: document de base
 Communication aéronautique
@@ -380,48 +381,48 @@ Systèmes d’alarme
 Applications ferroviaires
 Recherche, suivi et acquisition de données
 Radiorepérage
+Applications inductives
 
 10
-
 11
 
 6
 
 Edition
 
-8
-6
-6
-5
-2
-1
-11
-17
-8
-22
-14
-6
-7
-7
-16
-4
-7
-7
-8
-5
-5
-4
-11
-12
-2
-10
 9
+7
+7
+6
+3
+2
+12
+18
+9
+23
+15
+7
+9
+8
+17
+5
+8
+8
+9
+6
+6
+5
+12
+13
+3
+11
+10
+14
 13
 12
 
-Mise à jour selon le ch. I de l’O de l’OFCOM du 15 mai 2017 (RO 2017 3201) et
-le ch. II al. 1 de l’O de l’OFCOM du 21 nov. 2017, en vigueur depuis le 1er janv. 2018
-(RO 2017 7137).
+Nouvelle teneur selon le ch. I al. 1 de l’O de l’OFCOM du 3 juil. 2018, en vigueur depuis
+le 1er août 2018 (RO 2018 2685).
 Les prescriptions applicables aux interfaces peuvent être obtenues auprès de l’Office
 fédéral de la communication, 44, rue de l’Avenir, case postale, 2501 Bienne, ou
 consultées sur son site à l’adresse suivante: www.ofcom.ch > L’OFCOM > Bases légales
@@ -432,11 +433,10 @@ Installations de télécommunication. O de l’OFCOM
 
 784.101.21
 
-Nº
+No
 
 Titre du document
 
-RIR1005
 RIR1006
 RIR1007
 RIR1008
@@ -451,7 +451,6 @@ RIR1101
 RIR1102
 RIR1108
 
-Applications inductives
 Applications sans fil dans le domaine de la santé
 Télécommandes de modèles réduits
 Applications à courte portée non spécifiques
@@ -468,20 +467,19 @@ Radiolocalisation (civil)
 
 Edition
 
-11
+15
+8
+17
+22
 14
-7
-16
-21
-13
+10
+12
+14
+11
 9
 11
-13
-10
 8
-10
-7
-7
+8
 
 7
 
@@ -575,6 +573,14 @@ Il doit également aviser l’OFCOM de toute modification technique qu’il
 envisage d’apporter à l’installation au moyen de la formule ad hoc14.
 L’OFCOM décide ensuite dans les plus brefs délais si la modification envisagée nécessite une nouvelle homologation.
 
+4
+
+Durée de l’homologation
+
+4.1
+
+En règle générale, l’homologation est accordée pour une durée indéterminée.
+
 13
 14
 
@@ -588,14 +594,6 @@ l’Avenir, case postale, 2501 Bienne.
 784.101.21
 
 Télécommunications
-
-4
-
-Durée de l’homologation
-
-4.1
-
-En règle générale, l’homologation est accordée pour une durée indéterminée.
 
 4.2
 
@@ -629,19 +627,19 @@ b) iiii: numéro individuel à quatre chiffres.
 Installations de télécommunication. O de l’OFCOM
 
 784.101.21
-Annexe 5
+Annexe 515
 (art. 4, al. 2, et 6)
 
 Prescriptions techniques et administratives diverses
 No
 
-Titre du document15
+Titre du document16
 
 PTA 5.1
 (art. 6)
 
 Prescriptions techniques et administratives concernant les installations de télécommunication filaires utilisant la technologie des
-courants porteurs en ligne (CPL) dans le cadre de services de télécommunication et de réseaux privés s’étendant sur plusieurs bâtiments non contigus
+courants porteurs en ligne (CPL).
 Prescriptions techniques et administratives applicables aux installations de radiocommunication destinées à être exploitées pour assurer
 la sécurité publique par des autorités: installations perturbatrices dans
 les établissements d’exécution des peines.
@@ -661,17 +659,19 @@ PTA 5.4
 (art. 4, al. 2)
 
 15
+16
 
 Edition
 
-3
-
+4
 1
 
 1
 
 1
 
+Mise à jour selon le ch. I al. 2 de l’O de l’OFCOM du 3 juil. 2018, en vigueur depuis le
+1er août 2018 (RO 2018 2685).
 Ces prescriptions techniques et administratives peuvent être obtenues auprès de l’Office
 fédéral de la communication, rue de l’Avenir 44, case postale, 2501 Bienne ou consultées
 sur son site à l’adresse suivante: www.ofcom.ch > L’OFCOM > Bases légales > Pratique
@@ -681,6 +681,89 @@ en matière d’exécution > Appareils et installations > Autres prescriptions.
 
 784.101.21
 
+Télécommunications
+
+Annexe 617
+(art. 2a)
+
+Pictogramme
+1 Le pictogramme se présente sous la forme d’un tableau.
+2 Il contient le symbole suivant:
+
+3 Pour une installation de radiocommunication portant la marque suisse de con-
+
+formité selon l’annexe 1, ch. 1, OIT, il mentionne, en dessous ou à côté du symbole
+figurant à l’al. 2, l’abréviation de la Suisse (CH).
+4 Pour une installation de radiocommunication portant la marque étrangère de con-
+
+formité selon l’annexe 1, ch. 2, OIT, il mentionne, en dessous ou à côté du symbole
+figurant à l’al. 2, les abréviations des pays dans lesquels existent des restrictions
+d’exploitation.
+5 Les
+
+abréviations prévues à l’al. 4 sont établies à l’annexe II du règlement
+d’exécution (UE) 2017/135418, complétée pour les pays suivants:
+a.
+
+Suisse: CH;
+
+b.
+
+Liechtenstein: LI;
+
+c.
+
+Norvège: NO;
+
+d.
+
+Islande: IS.
+
+6 Des variations dans la présentation du pictogramme et de son contenu (par ex.,
+
+couleur, aspect solide ou creux, épaisseur du trait) sont autorisées, à la condition
+qu’ils restent visibles et lisibles.
+
+17
+18
+
 12
+
+Introduite par le ch. II al. 3 de l’O de l’OFCOM du 21 nov. 2017, en vigueur depuis le
+9 août 2018 (RO 2017 7137 7787).
+Règlement d’exécution (UE) 2017/1354 de la Commission du 20 juillet 2017 précisant
+comment présenter les informations prévues à l’art. 10, par. 10, de la directive
+2014/53/UE du Parlement européen et du Conseil, version du JO L 190 du 21.7.2017,
+p. 7.
+
+784.101.21
+
+Installations de télécommunication. O de l’OFCOM
+
+7 Exemple, à caractère informatif:
+
+CH
+
+FR
+
+ES
+
+IT
+
+DK
+
+DE
+
+CH
+
+IT
+
+DE
+
+13
+
+784.101.21
+
+14
 
 Télécommunications
