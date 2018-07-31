@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "170.5"
 title: "Reglement über das Amtsblatt"
 lang: "fr"
-version: "2000-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/170.5/versions/1406/show_as_json"
+version: "2018-08-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/170.5/versions/2445/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19059"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Règlement<br>sur le Bulletin officiel
 
 (RBO)
 
-du 27.10.1999 (état 01.01.2000)
+du 27.10.1999 (état 01.08.2018)
 
 Le Conseil d'Etat du canton du Valais
 
@@ -34,6 +34,8 @@ arrête:
 <sup>2</sup> Ce bulletin paraît au moins une fois par semaine le vendredi et fait en principe l'objet d'une distribution par abonnement.
 
 <sup>3</sup> Dans la mesure du possible les actes publiés sont rendus accessibles aussi sous forme électronique. Seule la version papier fait cependant foi.
+
+<sup>4</sup> Les actes législatifs cantonaux sont publiés de manière centralisée sur une plate-forme en ligne accessible au public sur le site officiel du canton du Valais (plate-forme). Seule la version électronique publiée dans le recueil officiel du canton du Valais sur la plate-forme est réputée connue et lie les particuliers. \*
 
 ###### Art. 2
 
@@ -58,9 +60,11 @@ RCV RO/AGS 1999 f 281 | d 289
 | Adoption | Entrée en vigueur | Elément | Modification | Source publication |
 |---|---|---|---|---|
 | 27.10.1999 | 01.01.2000 | Acte législatif | première version | RO/AGS 1999 f 281 \| d 289 |
+| 21.06.2017 | 01.08.2018 | Art. 1 al. 4 | introduit | BO/Abl. 25/2018 |
 
 # Tableau des modifications par disposition
 
 | Elément | Adoption | Entrée en vigueur | Modification | Source publication |
 |---|---|---|---|---|
 | Acte législatif | 27.10.1999 | 01.01.2000 | première version | RO/AGS 1999 f 281 \| d 289 |
+| Art. 1 al. 4 | 21.06.2017 | 01.08.2018 | introduit | BO/Abl. 25/2018 |

@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "170.5"
 title: "Reglement über das Amtsblatt"
 lang: "de"
-version: "2000-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/170.5/versions/1406/show_as_json"
+version: "2018-08-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/170.5/versions/2445/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19059"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Reglement<br>über das Amtsblatt
 
 (RAbl)
 
-vom 27.10.1999 (Stand 01.01.2000)
+vom 27.10.1999 (Stand 01.08.2018)
 
 Der Staatsrat des Kantons Wallis
 
@@ -34,6 +34,8 @@ beschliesst:
 <sup>2</sup> Das Amtsblatt erscheint mindestens einmal pro Woche am Freitag und wird grundsätzlich mittels Abonnement vertrieben.
 
 <sup>3</sup> Nach Möglichkeit werden die veröffentlichten Erlasse auch in elektronischer Form zugänglich gemacht. Einzig die gedruckte Version ist massgebend.
+
+<sup>4</sup> Die Veröffentlichung der kantonalen gesetzgeberischen Erlasse erfolgt zentral über eine Online-Plattform, die auf der offiziellen Website des Kantons Wallis öffentlich zugänglich ist (Publikationsplattform). Lediglich die in der Amtlichen Gesetzessammlung des Kantons Wallis auf der Publikationsplattform veröffentlichte elektronische Fassung gilt als bekannt und ist für Einzelpersonen bindend. \*
 
 ###### Art. 2
 
@@ -58,9 +60,11 @@ CSW RO/AGS 1999 f 281 | d 289
 | Beschluss | Inkrafttreten | Element | Änderung | Quelle Publikation |
 |---|---|---|---|---|
 | 27.10.1999 | 01.01.2000 | Erlass | Erstfassung | RO/AGS 1999 f 281 \| d 289 |
+| 21.06.2017 | 01.08.2018 | Art. 1 Abs. 4 | eingefügt | BO/Abl. 25/2018 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
 |---|---|---|---|---|
 | Erlass | 27.10.1999 | 01.01.2000 | Erstfassung | RO/AGS 1999 f 281 \| d 289 |
+| Art. 1 Abs. 4 | 21.06.2017 | 01.08.2018 | eingefügt | BO/Abl. 25/2018 |
