@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "439.15-1"
 title: "Vereinbarung zwischen den Kantonen Bern, Jura und Neuenburg über die Beiträge an die Unterrichtskosten"
 lang: "fr"
-version: "2017-08-01"
-source: "https://www.lexfind.ch/tolv/134297/fr"
+version: "2018-08-01"
+source: "https://www.lexfind.ch/tolv/134299/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24042"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Convention entre Berne, Jura et Neuchâtel sur les contributions aux frais
 d'enseignement (Convention BEJUNE)
-du 01.07.2015 (état au 01.08.2017)
+du 01.07.2015 (état au 01.08.2018)
 
 Le Conseil-exécutif du Canton de Berne, Le Gouvernement de la République
 et Canton du Jura, Le Conseil d'Etat de la République et canton de Neuchâtel,
@@ -307,9 +307,24 @@ http://www.erz.be.ch/erz/de/index/mittelschule/mittelschule/ausserkantonalersc
 hulbesuchundschulgeldabkommen/bejunevereinbarung.assetref/dam/documen
 ts/ERZ/MBA/de/AMS/ams_bejune_tarifliste.pdf
 
+Art. A1-3 *
+1
+La modification du 20 avril 2018 de l’annexe à la Convention BEJUNE est uniquement publiée sous la forme d’un renvoi.
+Elle peut être obtenue à l’adresse suivante:
+
 7
 
 439.15-1
+
+Direction de l’instruction publique du canton de Berne
+Secrétariat général
+Sulgeneckstrasse 70
+3005 Berne
+Elle est également disponible sur Internet à l’adresse suivante:
+http://www.erz.be.ch > Formation professionnelle > Ecoles professionnelles >
+Fréquentation d’une école extracantonale > Conventions sur les contributions
+aux frais d'enseignement
+
 Neuchâtel, le 6 juillet 2015
 Au nom du Conseil d’Etat,
 la présidente: Monika Maire-Hefti
@@ -331,10 +346,12 @@ Tableau des modifications par date de décision
 Décision
 01.07.2015
 05.04.2017
+20.04.2018
 
 Entrée en vigueur
 01.08.2015
 01.08.2017
+01.08.2018
 
 Elément
 
@@ -344,12 +361,15 @@ Référence ROB
 
 Texte législatif
 Art. A1-2
+Art. A1-3
 
 première version
+introduit
 introduit
 
 15-51
 17-037
+18-046
 
 9
 
@@ -362,13 +382,16 @@ Décision
 
 Texte législatif
 Art. A1-2
+Art. A1-3
 
 01.07.2015
 05.04.2017
+20.04.2018
 
 Entrée en vigueur
 01.08.2015
 01.08.2017
+01.08.2018
 
 Modification
 
@@ -376,6 +399,8 @@ Référence ROB
 
 première version
 introduit
+introduit
 
 15-51
 17-037
+18-046
