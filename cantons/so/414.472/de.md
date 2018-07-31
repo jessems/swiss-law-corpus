@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "414.472"
 title: "Reglement über die gymnasialen Maturitätsprüfungen"
 lang: "de"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/81271/de"
+version: "2018-08-01"
+source: "https://www.lexfind.ch/tolv/81272/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16459"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 414.472
 Reglement über die gymnasialen
 Maturitätsprüfungen
-Vom 1. Juli 2013 (Stand 1. August 2013)
+Vom 1. Juli 2013 (Stand 1. August 2018)
 
 Das Departement für Bildung und Kultur des Kantons Solothurn
 gestützt auf § 10 des Mittelschulgesetzes vom 29. Juni 2005 1)
@@ -29,8 +29,7 @@ Zeitpunkt
 1
 Die Maturitätsprüfungen finden vor den Sommerferien des letzten Schuljahres statt.
 2
-In Prüfungsfächern, die nicht bis zum Ende der Schulzeit unterrichtet wer den, finden die Maturitätsprüfungen zu Beginn des letzten Schuljahres
-statt.
+…*
 § 3
 Zulassung
 1
@@ -79,33 +78,29 @@ der Maturaarbeit.
 Prüfungsfächer und Prüfungsart
 1
 Die Grundlagenfächer werden wie folgt geprüft:
-a)
-Deutsch: schriftlich und mündlich;
+a)*
+Deutsch (Erstsprache): schriftlich und mündlich;
 b)
 Französisch oder Italienisch (zweite Landessprache): schriftlich;
-c)
-Italienisch oder Französisch oder Englisch oder Latein (dritte Sprache): die Schulleitung bestimmt, ob schriftlich oder mündlich oder
-stattdessen die zweite Landessprache noch mündlich geprüft wird.
+c)*
+zweite Landessprache oder dritte Sprache: mündlich; die Schüler und
+Schülerinnen können das Prüfungsfach wählen;
 d)
 Mathematik: schriftlich und mündlich;
-e)
-Biologie oder Chemie oder Physik: die Schulleitung bestimmt, ob
-schriftlich oder mündlich geprüft wird; die Schüler und Schülerinnen
-können das Prüfungsfach wählen, wobei die Schulleitung jährlich
-festlegt, ob Biologie oder Chemie zur Prüfung angeboten wird;
-f)
-Geschichte oder Geografie: die Schulleitung bestimmt, ob schriftlich
-oder mündlich geprüft wird; die Schüler und Schülerinnen können
-das Prüfungsfach wählen;
-g)
-Bildnerisches Gestalten und Musik: werden nicht geprüft.
+e)*
+Geschichte oder Physik: schriftlich; die Schüler und Schülerinnen
+können das Prüfungsfach wählen.
+f)*
+…
+g)*
+…
 2
 Das Schwerpunktfach wird schriftlich und mündlich geprüft. Die Schwerpunktfächer Bildnerisches Gestalten und Musik werden schriftlich und
 mündlich-praktisch geprüft.
 3
-Das Ergänzungsfach wird nicht geprüft.
+…*
 4
-Mindestens fünf Prüfungen müssen schriftlich sein.
+…*
 § 8
 Prüfungsaufgaben
 1
@@ -119,8 +114,9 @@ Beizug von Fachexperten und Fachexpertinnen durchgeführt.
 § 9
 Schriftliche Prüfungen
 1
-Die schriftlichen Prüfungen dauern im Fach Deutsch vier Stunden, in allen
-übrigen Fächern drei Stunden.
+Die schriftlichen Prüfungen dauern im Grundlagenfach Deutsch vier Stunden, in den Grundlagenfächern Geschichte und Physik sowie im Schwerpunktfach Bildnerisches Gestalten zwei Stunden. In allen übrigen Fächern
+dauern die schriftlichen Prüfungen drei Stunden.
+*
 2
 Die erlaubten Hilfsmittel werden von der Mittelschulkonferenz in den
 kantonalen fachlichen Rahmenvorgaben festgelegt.
@@ -129,23 +125,22 @@ Mündliche Prüfungen
 1
 Die mündliche Prüfung dauert pro Schüler oder Schülerin 15 Minuten.
 2
-
-414.472
 Die erlaubten Hilfsmittel werden von den Fachschaften in Absprache mit
 der Schulleitung festgelegt.
-3
-Der Fachexperte oder die Fachexpertin hält den Verlauf der mündlichen
-Prüfung schriftlich fest.
 2
 
+414.472
+3
+
+Der Fachexperte oder die Fachexpertin hält den Verlauf der mündlichen
+Prüfung schriftlich fest.
 § 11
 Mündlich-praktische Prüfungen
 1
 Im Schwerpunktfach Musik dauert die mündlich-praktische Prüfung 30
 Minuten. Der praktische Teil der Prüfung besteht aus einem Instrumentalvortrag oder Sologesang.
 2
-Im Schwerpunktfach Bildnerisches Gestalten umfasst die mündlich-praktische Prüfung einen praktischen Teil von vier Stunden, eine mündliche Präsentation der Arbeiten von 15 Minuten und eine mündliche Prüfung von
-15 Minuten.
+Im Schwerpunktfach Bildnerisches Gestalten dauert die mündlich-praktische Prüfung sechs Stunden und die mündliche Prüfung 15 Minuten.*
 3
 Der Fachexperte oder die Fachexpertin hält den Verlauf der mündlichen
 Prüfung sowie des Instrumentalvortrags oder Sologesangs beziehungsweise der Präsentation der Arbeiten schriftlich fest.
@@ -184,16 +179,15 @@ Team.
 2
 Die Schulleitung entscheidet im Bedarfsfall über die Zweitkorrektur durch
 Fachexperten oder Fachexpertinnen.
-
-3
-
-414.472
 § 15
 
 Bewerten der mündlichen und der mündlich-praktischen Prüfungsleistungen
 1
 In allen Fällen, bei denen sich Fachlehrperson und Fachexperte oder Fachexpertin über die Bewertung bei den mündlichen und mündlich-praktischen Prüfungen nicht einigen können, entscheidet der Fachexperte oder
 die Fachexpertin.
+3
+
+414.472
 § 16
 Berechnen der Prüfungsnoten
 1
@@ -234,20 +228,23 @@ Entscheid
 1
 Das zuständige Konrektorat verfügt den Entscheid der Maturitätskommission über Bestehen oder Nichtbestehen der Maturitätsprüfung in deren
 Namen.
-
-4
-
-414.472
 § 21
 Maturitätsausweis
 1
 Form und Inhalt des Maturitätsausweises richten sich nach Artikel 20 der
 Verordnung vom 15. Februar 1995 über die Anerkennung von gymnasialen
-Maturitätsausweisen (Maturitäts-Anerkennungsverordnung, MAV)1).
+Maturitätsausweisen (Maturitäts-Anerkennungsverordnung, MAV) 1).
 2
 Zusätzlich im Maturitätsausweis aufgeführt wird das Thema der Maturaarbeit.
 3
 Auf Antrag der Schülerin oder des Schülers werden vollständig absolvierte fakultative Kurse im Maturitätsausweis eingetragen.
+1)
+
+4
+
+SR 413.11.
+
+414.472
 § 22
 Wiederholung
 1
@@ -274,12 +271,165 @@ Nachprüfung und der Erfahrungsnote.
 Eine weitere Maturitätsarbeit kann verfasst werden, sofern die erste ungenügend war.
 5
 Die Schulleitung bestimmt die Prüfungsmodalitäten der Nachprüfungen.
+
+5. Übergangsbestimmungen*
+§ 24* Übergangsbestimmung
+1
+Die §§ 2, 7, 9 und 11 in der Fassung vom 1. Juli 2013 gelten im Schuljahr
+2018/2019 noch für die vierten Klassen des Gymnasiums.
+2
+Die §§ 2, 7, 9 und 11 in der Fassung vom 1. Juli 2013 gelten im Schuljahr
+2019/2020 noch für Schüler und Schülerinnen, die das letzte Schuljahr wiederholen müssen (§ 22), und für Schüler und Schülerinnen, die eine Nachprüfung absolvieren (§ 23).
 Beschlossen vom Departement für Bildung und Kultur am 1. Juli 2013.
 Inkrafttreten am 1. August 2013.
 Publiziert im Amtblatt vom 5. Juli 2013.
 
-1)
-
-SR 413.11.
-
 5
+
+414.472
+* Änderungstabelle - Nach Beschluss
+Beschluss
+27.03.2018
+27.03.2018
+27.03.2018
+27.03.2018
+27.03.2018
+27.03.2018
+27.03.2018
+27.03.2018
+27.03.2018
+27.03.2018
+27.03.2018
+27.03.2018
+
+6
+
+Inkrafttreten
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+
+Element
+§ 2 Abs. 2
+§ 7 Abs. 1, a)
+§ 7 Abs. 1, c)
+§ 7 Abs. 1, e)
+§ 7 Abs. 1, f)
+§ 7 Abs. 1, g)
+§ 7 Abs. 3
+§ 7 Abs. 4
+§ 9 Abs. 1
+§ 11 Abs. 2
+Titel 5.
+§ 24
+
+Änderung
+aufgehoben
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+geändert
+eingefügt
+eingefügt
+
+GS Fundstelle
+GS 2018, 6
+GS 2018, 6
+GS 2018, 6
+GS 2018, 6
+GS 2018, 6
+GS 2018, 6
+GS 2018, 6
+GS 2018, 6
+GS 2018, 6
+GS 2018, 6
+GS 2018, 6
+GS 2018, 6
+
+414.472
+* Änderungstabelle - Nach Artikel
+Element
+§ 2 Abs. 2
+§ 7 Abs. 1, a)
+§ 7 Abs. 1, c)
+§ 7 Abs. 1, e)
+§ 7 Abs. 1, f)
+§ 7 Abs. 1, g)
+§ 7 Abs. 3
+§ 7 Abs. 4
+§ 9 Abs. 1
+§ 11 Abs. 2
+Titel 5.
+§ 24
+
+Beschluss
+27.03.2018
+27.03.2018
+27.03.2018
+27.03.2018
+27.03.2018
+27.03.2018
+27.03.2018
+27.03.2018
+27.03.2018
+27.03.2018
+27.03.2018
+27.03.2018
+
+Inkrafttreten
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+
+Änderung
+aufgehoben
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+geändert
+eingefügt
+eingefügt
+
+GS Fundstelle
+GS 2018, 6
+GS 2018, 6
+GS 2018, 6
+GS 2018, 6
+GS 2018, 6
+GS 2018, 6
+GS 2018, 6
+GS 2018, 6
+GS 2018, 6
+GS 2018, 6
+GS 2018, 6
+GS 2018, 6
+
+7
