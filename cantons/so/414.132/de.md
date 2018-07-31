@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "414.132"
 title: "Verordnung über die Fachmittelschule des Kantons Solothurn"
 lang: "de"
-version: "2009-08-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/414.132/versions/5085/show_as_json"
+version: "2018-08-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/414.132/versions/5447/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16173"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über die Fachmittelschule des Kantons Solothurn
 
 (Fachmittelschulverordnung)
 
-Vom 18.05.2004 (Stand 01.08.2009)
+Vom 18.05.2004 (Stand 01.08.2018)
 
 Der Regierungsrat des Kantons Solothurn
 
@@ -77,7 +77,7 @@ beschliesst:
 
 ###### § 7 Kosten
 
-<sup>1</sup> Für den Besuch der Fachmittelschule wird eine jährliche Einschreibegebühr erhoben. Der Betrag wird in der Verordnung über die Erhebung von Schulgeldern und Einschreibegebühren an den Kantonsschulen vom 20. Juni 1994[^5] festgelegt.
+<sup>1</sup> Für den Besuch der Fachmittelschule wird eine jährliche Einschreibegebühr erhoben. Der Betrag wird in der Verordnung über Schulgelder, Gebühren und Kostenbeiträge an den Mittelschulen vom 30. April 2018[^5] festgelegt.\*
 
 <sup>2</sup> Kosten, die aus besonderen Anlässen, Praktika und Sprachaufenthalten während der Ausbildung in der Fachmittelschule entstehen, sind von den Schülern und Schülerinnen zu übernehmen.
 
@@ -120,6 +120,7 @@ GS 99, 151
 | 12.05.2009 | 01.08.2009 | § 1 Abs. 1, b) | geändert | - |
 | 12.05.2009 | 01.08.2009 | § 1 Abs. 1, c) | geändert | - |
 | 12.05.2009 | 01.08.2009 | § 10 | aufgehoben | - |
+| 30.04.2018 | 01.08.2018 | § 7 Abs. 1 | geändert | GS 2018, 9 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -129,6 +130,7 @@ GS 99, 151
 | § 1 Abs. 1 | 12.05.2009 | 01.08.2009 | geändert | GS 99, 151 |
 | § 1 Abs. 1, b) | 12.05.2009 | 01.08.2009 | geändert | - |
 | § 1 Abs. 1, c) | 12.05.2009 | 01.08.2009 | geändert | - |
+| § 7 Abs. 1 | 30.04.2018 | 01.08.2018 | geändert | GS 2018, 9 |
 | § 10 | 12.05.2009 | 01.08.2009 | aufgehoben | - |
 
 [^1]: BGS 414.131.
