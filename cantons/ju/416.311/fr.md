@@ -1,10 +1,10 @@
 ---
 jurisdiction: "JU"
 number: "416.311"
-title: "Ordonnance sur les bourses et prêts d'études"
+title: "Ordonnance concernant les subsides de formation"
 lang: "fr"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/50568/fr"
+version: "2018-08-01"
+source: "https://www.lexfind.ch/tolv/50571/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9557"
 format: "pdf"
 ---
@@ -12,947 +12,1042 @@ format: "pdf"
 416.311
 
 Ordonnance
-sur les bourses et prêts d'études
-du 4 juillet 1994
+concernant les subsides de formation
+du 4 juillet 2017
 
 Le Gouvernement de la République et Canton du Jura,
-vu l'article 24 de la loi du 25 avril 1985 sur les bourses et prêts d'études
-(dénommée ci-après : "loi")1),
+vu les articles 6, alinéa 2, 13, alinéa 2, 18, 22, alinéa 2, 30, alinéa 2, 32,
+alinéa 4, et 39 de la loi du 9 décembre 2015 concernant les subsides de
+formation1),
 arrête :
 
-SECTION 1 : Formations bénéficiant de subsides
-Reconnaissance
-des formations
-a) Principe
+CHAPITRE PREMIER : Dispositions générales
+Objet
 
-Article premier 1 Seules les formations reconnues bénéficient de
-subsides sous forme de bourses ou prêts d'études.
-2
+Article premier La présente ordonnance a pour objet d'édicter les règles
+d'exécution de la loi concernant les subsides de formation 1) (ci-après : "la loi").
 
-Afin d'être reconnues, les formations doivent répondre aux conditions
-suivantes :
-a)
+Terminologie
 
-elles sont dispensées sous forme de cours réglementés, donnés à
-plein temps pour une durée minimale d'une année;
-26)
-b) elles sont acquises dans un établissement reconnu soit par la
-Confédération, soit par un ou plusieurs cantons;
-c) elles conduisent à l'obtention d'un diplôme considéré comme
-qualification pour l'exercice d'une profession.
-3
+Art. 2 Les termes utilisés dans la présente ordonnance pour désigner des
+personnes s'appliquent indifféremment aux femmes et aux hommes.
 
-Font exception, pour la durée, les cycles préparatoires, les stages
-linguistiques et le perfectionnement.
-3bis Les formations dans des établissements à l'étranger reconnus par l'Etat
+Définitions
 
-étranger peuvent bénéficier de subsides. La personne en formation doit
-toutefois satisfaire aux exigences requises pour entreprendre une
-formation analogue en Suisse.27)
-4
+Art. 3 Au sens de la présente ordonnance, on entend par :
+a) "concubinage" le fait pour deux personnes de vivre ensemble avec au moins
+un enfant commun;
+b) "indépendance financière" un revenu net annuel réalisé par une personne
+et qui correspond au moins à la rente AVS maximale;
+c) "première formation" une formation qui donne accès à un métier sur la base
+d'un diplôme reconnu; les mesures de transition, les formations
+préparatoires, les programmes passerelles ainsi que les formations
+générales du niveau secondaire II notamment ne constituent pas une
+première formation;
+d) "parents" les personnes mentionnées à l’article 2, alinéa 2, de la loi1);
+e) "enfants à charge" les enfants mineurs et les enfants majeurs en formation,
+à l'exception des enfants financièrement indépendants.
 
-Le tableau annexé à la présente ordonnance indique les voies de
-formation reconnues par le Gouvernement.
-5 Le Département de la Formation, de la Culture et des Sports (dénommé
+Information
 
-ci-après : "Département") peut, si la nécessité s'en fait sentir, restreindre la
-reconnaissance de formations déterminées.26)
+Art. 4 1 La Section des bourses et prêts d'études informe régulièrement la
+population sur les possibilités d'obtenir des subsides de formation, en particulier
+au moyen d'un site internet.
 
 1
 
 416.311
+2 En outre, elle met à disposition des établissements jurassiens de formation
 
-b) Reconversion
-professionnelle
-et deuxième
+reconnus, du Centre d’orientation scolaire et professionnelle et des communes
+les informations et instructions à communiquer aux personnes en formation et
+à leurs parents.
+Collaboration
+
+Art. 5 Les directeurs d'écoles, les employeurs, les autorités et les services
+administratifs cantonaux ont l'obligation de communiquer, sur demande de la
+Section des bourses et prêts d'études, tous les renseignements nécessaires à
+l'examen d'une demande de subsides de formation et de lui transmettre les
+documents requis.
+
+Collecte et
+traitement des
+données
+1. Principe
+
+Art. 6 1 La Section des bourses et prêts d'études dispose des données fiscales
+suivantes :
+a) le nom, le prénom et le numéro du contribuable;
+b) la date de dépôt de la déclaration d'impôt et les informations concernant le
+délai de dépôt, notamment la demande, l'échéance et le statut;
+c) la déclaration d’impôt, respectivement les données saisies, à l'exclusion des
+données concernant les frais médicaux;
+d) la personne en charge de la taxation;
+e) les informations concernant le rendement et la valeur des immeubles
+(formule 4), ainsi que les intérêts hypothécaires;
+f) la date prévisible de sortie de la taxation;
+g) la répartition intercantonale;
+h) la décision de taxation;
+i) le statut de la taxation.
+2 Elle est autorisée à traiter ces données exclusivement dans le cadre d’une
+
+demande de subside de formation.
+3
+
+Les données de l'alinéa premier sont également accessibles par
+communication en ligne.
+2. Limites
+d’accès
+
+Art. 7 Seules les personnes traitant une demande de subside de formation ont
+accès aux données fiscales nécessaires au traitement de celle-ci.
+
+Domicile
+déterminant au
+sens de l’article
+11 de la loi
+
+Art. 8 Est pris en considération le domicile déterminant au 1 er août précédant
+le début de l’année de formation.
+
+2
+
+416.311
+
+CHAPITRE II : Formations et établissements
+Formations
+reconnues
+
+Art. 9 Sont reconnues conformément à l’article 13, alinéa 2, de la loi1) :
+a) les mesures de transition offertes par le Centre de formation Berne
+francophone (ceff) et le Centre interrégional de formation des montagnes
+neuchâteloises (CIFOM); sont réservées les mesures de transition
+particulières autorisées par le service cantonal compétent;
+b) les formations du degré tertiaire A qui suivent l'obtention d'un diplôme du
+degré tertiaire B;
+c) les formations offertes par une haute école accréditée et reconnues par la
+Conférence suisse des directeurs cantonaux de l'instruction publique.
+
+Stages de
 formation
 
-1 Afin d'être reconnue comme formation, la reconversion
-Art. 2
-professionnelle doit répondre aux conditions suivantes :
+Art. 10 1 Les frais liés à un stage de formation peuvent être pris en compte
+dans la détermination du droit à un subside de formation si ce dernier est
+obligatoire et intégré dans le plan d'études. La Section des bourses et prêts
+d’études peut remplacer les frais supplémentaires engendrés par des forfaits.
+2 Les stages préalables sont admis uniquement s'ils constituent des prérequis
 
-a) le requérant doit être au chômage ou menacé de l'être;
-b) le marché du travail régional doit connaître des difficultés telles qu'un
-réengagement du requérant dans sa profession initiale soit
-problématique;
-c) la nouvelle formation choisie doit être reconnue et ne pas être
-manifestement elle-même menacée par le chômage.
+obligatoires à la formation envisagée.
+3 Un
+
+stage obligatoire effectué après un bachelor ou un master pour une
+profession dont l'exercice est réglementé est assimilé à un perfectionnement.
+Libre choix
+
+Art. 11 1 Au niveau secondaire II, si la formation s'acquiert hors du canton,
+seuls les frais pour la formation équivalente dans l'établissement public le plus
+proche du domicile de la personne en formation sont pris en considération.
 2
 
-Ces dispositions sont également applicables, en principe, pour les
-deuxièmes formations.
-c) Perfectionnement
+L'alinéa premier ne s'applique pas lorsque la personne bénéficie d'une
+autorisation de suivre la formation hors du canton délivrée par le service
+cantonal compétent.
+Formation à
+l’étranger
 
-Art. 3 Afin d'être reconnu comme formation, le perfectionnement doit
-remplir les conditions suivantes :
-a) répondre aux exigences posées par l'article premier, alinéa 2, lettres b
-et c;
-b) constituer une suite logique ou réglementaire à la formation
-précédente;
-c) consister en une formation à plein temps durant trois mois suivis au
-moins.
-
-d) Stages
-linguistiques
-
-Art. 426) 1 Les stages linguistiques sont reconnus comme formation si le
-requérant fréquente les cours d'une école reconnue spécialisée en la
-matière durant trois mois suivis au moins en résidant dans la région
-linguistique concernée.
-2 Ils doivent être effectués au plus tard dans les deux ans après l'obtention
-
-d'une formation de base (secondaire II). La date figurant sur le certificat de
-formation constitue le point de départ pour le calcul du délai.
-3 La
-
-Section des bourses tient compte d'un délai supérieur à deux ans
-lorsque la formation de base est immédiatement suivie d'une autre
-formation de base.
-4
-
-Une période de service militaire ou de service civil immédiatement
-consécutive à une formation de base ou débutant dans les six mois après
-l'obtention d'une telle formation n'est pas comptée dans le délai de deux
-ans.
-5 Les subsides sont accordés pour une durée maximale de six mois.
-
+Art. 12 1 Les conditions d'admission exigées selon l’article 16, alinéa 1, de la
+loi1) font référence au système éducatif suisse et à la classification de ses
+différents niveaux d'enseignement selon les standards internationaux.
 2
+
+Une formation est équivalente à une formation en Suisse lorsque qu'elle
+permet d'obtenir un titre de même niveau dans le domaine visé, éventuellement
+dans un domaine connexe.
+3 La personne en formation doit contribuer activement à l’établissement des
+
+faits attestant l’équivalence à une formation du système éducatif suisse.
+
+3
 
 416.311
-6 Une attestation du niveau de connaissances linguistiques atteint doit être
 
-présentée dans les trois mois suivant la fin du stage. A défaut, l'article 42
-s'applique par analogie.
-e) Préformation
+Formation à
+distance
 
-Art. 5 1 Les cycles préparatoires doivent durer trois mois au minimum.
-2 à 4…21)
+Art. 13 L’article 12 est applicable par analogie aux formations à distance.
 
-f) Scolarité
+Formation à
+temps partiel
+
+Art. 14 1 Une formation suivie à temps partiel donne droit à un subside de
+formation si elle représente un taux minimal de 20 % de la formation
+équivalente suivie à plein temps. En l’absence d’une telle formation, la
+formation suivie doit représenter au moins le 20 % d’un travail à plein temps
+d’une durée hebdomadaire de 40 heures.
+2 Une formation effectuée en emploi est assimilée à une formation à temps
+
+partiel.
+Reconversion
+professionnelle
+
+Art. 15 1 Un subside de formation peut être octroyé pour une reconversion
+professionnelle imposée par le marché du travail ou par d'autres raisons
+impérieuses dans la mesure où les frais y relatifs ne sont pas couverts par des
+prestations d'assurances sociales.
+2 Une reconversion est notamment imposée par le marché du travail lorsqu'il
+
+est avéré que la profession exercée n'offre plus de débouchés y compris
+moyennant la mise à jour des connaissances.
+3 Elle est notamment imposée par une raison impérieuse lorsque la profession
+
+ne peut plus être exercée pour des raisons médicales.
+Perfectionnement
+professionnel
+
+Art. 16 1 Une formation complétant celle acquise et permettant d’accéder à un
+niveau plus élevé de qualification peut donner droit à un subside de formation.
+2 Sont prises
+
+en considération toutes les formations acquises avant d'avoir
+entamé la formation pour laquelle un subside est demandé, qu'elles aient fait
+ou non l'objet d'une demande.
+Deuxième
+formation
+
+Art. 17 1 Une deuxième formation peut donner droit à un subside de formation
+si les conditions cumulatives suivantes sont remplies :
+a) la première formation n'est pas de niveau tertiaire A ou B;
+b) la personne est au chômage depuis six mois au moins et son indépendance
+financière ne paraît de ce fait pas assurée;
+c) la nouvelle formation n'est pas menacée sur le marché du travail.
+2 En
+
+dérogation à l'alinéa premier, une deuxième formation professionnelle
+initiale (secondaire II) effectuée dans un domaine connexe à la première est
+assimilée à un perfectionnement au sens de l'article 16 et peut donner droit à
+un subside de formation.
+
+4
+
+416.311
+
+Stage
+linguistique
+
+Art. 18 1 Un stage linguistique est reconnu comme formation si la personne en
+formation suit les cours d'un établissement spécialisé en la matière durant trois
+mois consécutifs au moins et réside dans la région linguistique concernée
+pendant toute la durée du stage.
+2 Le nombre de leçons hebdomadaire doit s'élever au minimum à vingt. Une
+
+leçon doit être équivalente au minimum à quarante-cinq minutes.
+3 La durée du droit à un subside de formation pour un stage linguistique est de
+
+six mois au maximum. Même si la durée résiduelle après un premier stage est
+inférieure à trois mois, celui pour lequel le subside de formation est demandé
+doit respecter la durée minimale prévue à l'alinéa premier.
+4 Le
+
+stage linguistique doit débuter au plus tard dans les deux ans après
+l'obtention du premier diplôme d'une formation reconnue du niveau
+secondaire II. La date figurant sur le diplôme constitue le point de départ pour
+le calcul de ce délai.
+5 Le délai de deux ans ne court pas pendant :
+
+a) une période de service militaire ou de service civil immédiatement
+consécutive à une formation du niveau secondaire II ou débutant dans les
+six mois après l'obtention du premier diplôme au sens de l'alinéa 4;
+b) une formation du niveau secondaire II immédiatement consécutive à
+l'obtention du premier diplôme au sens de l'alinéa 4 pour autant qu'elle soit
+achevée ou qu'elle ne soit pas interrompue sans justes motifs.
+6 Les règles concernant les changements d'orientation ne s'appliquent pas aux
+
+stages linguistiques.
+Scolarité
 obligatoire
 
-Art. 6 1 Les subsides alloués aux élèves de la scolarité obligatoire
-fréquentant une école privée couvrent exclusivement les frais de transport,
-éventuellement de repas, occasionnés par l'éloignement.
-2
+Art. 19 1 La fréquentation d'une formation du degré secondaire I dans un
+établissement privé selon l'article premier, alinéa 2, de la loi1) peut donner droit
+à une bourse.
+2 Sont exclusivement pris en considération dans le budget de la personne en
 
-Les frais pris en compte correspondent au coût du déplacement d'un
-élève fréquentant l'école publique du cercle scolaire de domicile de l'élève.
-3
+formation les frais de transport et, le cas échéant, les frais occasionnés par
+l'éloignement du lieu de formation.
+3 Les frais occasionnés par l'éloignement du lieu de formation sont les frais
 
-Aucune bourse n'est allouée aux élèves de scolarité obligatoire
-fréquentant les écoles publiques.
-Changement
-d'orientation
+équivalents à ceux d'un élève d'une école publique du degré secondaire I du
+cercle scolaire de domicile de la personne en formation.
 
-Art. 7 1 Un seul changement d'orientation dans la formation peut être
-accepté.
-2 Si le changement intervient sans raison de force majeure, le temps de la
-
-formation utilisé sera déduit de la durée de la nouvelle formation.
-3 Sont notamment considérés comme raisons de force majeure :
-
-a) la maladie grave ou l'accident;
-b) l'échec définitif aux examens;
-c) toute autre circonstance spéciale
-d'orientation.
-
-imposant
-
-un
-
-changement
-
-4 Les subsides ne sont plus versés à la suite d'un deuxième changement,
-
-sauf si ce dernier est dû à une maladie grave ou à un accident.
-Durée des
-études
-
-Art. 8 1 Les subsides sont alloués pour la durée réglementaire des études.
-Sont considérés comme durées réglementaires, au sens de la législation
-cantonale sur les bourses et prêts d'études :
-a) pour le niveau du secondaire ll, la durée définie par l'établissement de
-formation;
-b) pour le niveau tertiaire, six semestres pour l'obtention du baccalauréat
-("bachelor");
-c) jusqu'à quatre semestres pour l'obtention de la maîtrise ("master");
-3
-
-416.311
-d)22) pour les formations de niveau tertiaire qui ne débouchent pas sur le
-baccalauréat ou sur la maîtrise, la durée définie par l'établissement
-de formation.2)16)
-2 Si des stades de formation doivent être répétés ou si les examens ne
-
-sont pas réussis dans le temps défini à l'alinéa premier, le droit aux
-subsides demeure, selon l'article 9 de la loi, ceux-ci étant alors alloués
-sous forme de prêts pour la durée d'un an au maximum.
-3 Ces prêts sont transformés en bourses lorsque la période de formation
-
-est terminée ou les examens passés avec succès.
-4 Si le bénéficiaire n'a pas terminé sa formation dans les deux années qui
-
-suivent la durée réglementaire des études, le prêt doit être remboursé.
-SECTION 2 : Montants limites
-Principe
-
-Art. 93)22)26) 1 Les limites des montants annuels des bourses d'études sont
-fixés comme suit :
-minimum
-maximum
-(en francs)
-a) pour la scolarité obligatoire
-b) pour les préformations et les formations
-de base :
- si le requérant a moins de 25 ans
- si le requérant a plus de 25 ans
-c) pour les préformations et les formations
-du second degré
-d) pour les requérants mariés
-e) pour les requérants célibataires, divorcés,
-séparés ou veufs avec enfant(s) à charge
-f) supplément par enfant à charge (montant
-uniforme)
-
-400.--
-
-2 000.--
-
-500.-500.--
-
-12 000.-16 000.--
-
-500.-500.--
-
-16 000.-27 000.--
-
-500.--
-
-22 000.-4 000.--
-
-2 Pour les stages linguistiques, la bourse maximale est de 6 000 francs
-
-pour six mois.
-Montant
-maximum
-
-Art. 10 La bourse d'études ne peut pas dépasser le montant du découvert
-reconnu.
-
-4
-
-416.311
-
-SECTION 3 : Procédure
-Présentation des
-demandes
-
-Art. 11 1 Les subsides ne sont octroyés que sur demande.
-2
-
-La demande doit être présentée annuellement sur formule officielle
-durant le premier semestre de l'année de formation.16)
-3 …17)
-4 Si une demande est présentée au cours du second semestre, le subside
-
-n'est en principe dû que pour cette période de formation. 16)
-5 Au surplus, le Département règle, par voie de directives, les modalités de
-
-la demande, en particulier le délai de présentation. Ces directives peuvent
-prévoir des exceptions au présent article en cas de justes motifs.23)26)
-Décision
-
-Art. 12 La Section des bourses24 communique sa décision par écrit au
-requérant ou à son représentant légal.
-
-Paiement,
-prescription
-
-Art. 13 1 En règle générale, les montants accordés sont versés
-semestriellement par la Section des bourses.
-2
-
-La Section des bourses peut faire dépendre ses versements de la
-présentation préalable de pièces justificatives; cette exigence doit figurer
-dans la décision statuant sur la demande de subsides.
-3 Le droit aux prestations se prescrit dans les cinq ans qui suivent l'entrée
-
-en force de la décision accordant les subsides.
-Information
-
-Art. 14 1 La Section des bourses procède chaque année, par le biais du
-Journal officiel, à une information de la population sur les possibilités
-d'obtention de subsides de formation.
-2 Les informations et instructions nécessaires sont en outre transmises aux
-
-autorités, écoles et services administratifs suivants, avec obligation pour
-eux de les transmettre à tous les parents et candidats à la formation :
-a)
-b)
-c)22)
-
-les communes de la République et Canton du Jura;
-les écoles publiques et les écoles privées sises sur le territoire de la
-République et Canton du Jura;
-le Centre jurassien d'enseignement et de formation;
 5
 
 416.311
-d)
 
-le Centre d'orientation scolaire et professionnelle et de psychologie
-scolaire.
+CHAPITRE III : Limitation du droit aux subsides de formation
+Durée minimale
 
-Collaborations
+Art. 20 1 Est considérée comme durée minimale du droit aux subsides de
+formation :
+a) pour le degré secondaire II, le degré tertiaire B et les formations du degré
+tertiaire A qui ne débouchent pas sur un bachelor ou un master, la durée
+définie par l'établissement de formation;
+b) pour le niveau tertiaire A, six semestres pour un bachelor et jusqu'à
+quatre semestres pour un master; il est tenu compte le cas échéant d’une
+durée supérieure si le plan d’études le prévoit.
+2 Il n'est pas entré en matière pour une formation à plein temps dont la durée
 
-Art. 15 Les directeurs d'écoles, les employeurs, les autorités et les
-services administratifs cantonaux ont l'obligation de communiquer, sur
-demande de la Section des bourses, tous les renseignements nécessaires
-à l'examen d'une demande de subsides et de lui transmettre les actes ou
-documents requis.
-
-Conseils
-
-Art. 16 La Section des bourses se tient à disposition des requérants ou de
-leurs représentants légaux.
-SECTION 4 : Bases de calcul
-
-Principes
-
-Art. 1718) 1 Les subsides de formation correspondent, dans les limites
-des minima et maxima définis à l'article 9, aux frais effectifs et reconnus
-engendrés par la formation et l'entretien du requérant, sous déduction
-d'une participation appropriée que l'on est en droit d'attendre de sa part,
-de ses parents, le cas échéant, de son conjoint ou d'autres répondants
-légaux, ainsi que des prestations fournies par des tiers.
-2 La participation que l'on est en droit d'attendre des parents et, le cas
-
-échéant, du conjoint est déterminée sur la base de leurs revenus et de
-leurs fortunes.
+complète est inférieure à une année. En équivalent plein temps, la durée
+minimale d'une formation à temps partiel doit être identique.
 3
 
-La taxation fiscale de l'année précédant le début de la période de
-formation pour laquelle des subsides sont demandés sert de base pour le
-calcul du revenu et de la fortune à prendre en compte.
-4
+L'alinéa 2 est applicable à une reconversion professionnelle, un
+perfectionnement professionnel ainsi qu'à une deuxième formation.
+4 En dérogation à l'alinéa 2, la durée de formation exigée pour les formations
 
-Le total des revenus ainsi obtenu est complété par les éléments
-suivants :
-a) ajout des revenus réalisés à l'étranger;
-b) ajout des prestations complémentaires;
-c) ajout ou retrait des pensions alimentaires fixées dans une décision,
-sauf celles d'aide au recouvrement des pensions alimentaires, des
-rentes d'orphelins ou des rentes complémentaires d'invalidité (tous
-piliers) pour ne tenir compte que de celles qui concernent les enfants
-en formation durant la période concernée. La règle s'applique
-également aux pensions alimentaires dues à l'ex-conjoint.22)
+préparatoires obligatoires et les programmes passerelles peut être inférieure à
+une année. Dans ce cas, l'article 14, alinéa premier, est applicable.
+5 L’article 18 est réservé.
 
+Durée relative
+
+Art. 21 Sont pris en compte dans la durée relative (art. 19 de la loi 1)) tous les
+semestres de formation, qu'ils aient fait ou non l'objet d'une demande de
+subside.
+
+Prolongation
+
+Art. 22 La durée minimale du droit au subside peut être prolongée de deux
+semestres supplémentaires au maximum sous la forme d'un prêt transformable
+en bourse.
+
+Changement de
+formation
+
+Art. 23 1 Il y a changement de formation lorsque la personne en suit une
+nouvelle sans avoir achevé celle entamée.
+2 Sous réserve de justes motifs, le temps de formation déjà utilisé sera déduit
+
+de la durée minimale de la nouvelle formation.
+3 Sont considérés comme de justes motifs :
+
+a) la maladie ou l'accident;
+b) la non-promotion ou l'échec à un examen ou une session d'examens;
+c) exceptionnellement toute autre circonstance particulière non fautive
+empêchant durablement la poursuite de la formation.
 6
 
 416.311
+4 En cas de deuxième changement de formation, il n'est plus entré en matière
 
-5 Si cette taxation n'est pas connue lorsque le subside doit être accordé, il
+sur une demande de subside sauf si le dernier changement est dû à une
+maladie ou à un accident.
+Age limite
 
-l’est sous la forme d'un prêt, ceci pour autant qu'une déclaration fiscale ait
-été déposée, faute de quoi il ne sera pas entré en matière. Le prêt est
-transformé en bourse après taxation, pour autant que les conditions
-d'octroi le permettent.
-6 Lorsque la participation des parents n'a pas d'influence sur le calcul du
+Art. 24 1 En cas de reconversion professionnelle, l'âge limite au début de la
+formation est fixé à quarante ans.
+2 Il est également fixé à quarante ans pour les personnes qui peuvent faire valoir
 
-subside, il est possible d'accorder l'aide sous forme de bourse, même si
-la dernière taxation n'est pas disponible.22)
-7
+la tenue d'un ménage avec des mineurs comme quatre années d'activité
+lucrative au sens de l'article 12 de la loi1).
+CHAPITRE IV : Types de subsides
+Bourse
 
-Il est tenu compte d'un fait nouveau important qui survient durant
-l'année de formation ou durant l'année civile au cours de laquelle la
-période de formation concernée débute. Dans ce cas, l'aide est accordée
-sous la forme d’un prêt transformable en bourse. Le prêt est transformé
-sur la base de la première taxation fiscale qui tient compte du fait
-nouveau.22)
-Un fait nouveau important, au sens de l’alinéa 7, est un événement
-irréversible tel que le décès d'un parent, le divorce ou la séparation
-judiciaire des parents, l'invalidité ou la retraite d'un parent.
-8
+Art. 25 En principe, le subside de formation est alloué sous forme de bourse.
 
-Budgets à
-considérer
+Titre de niveau
+plus élevé
 
-Art. 18 1 Le montant des subsides est déterminé sur la base d'un calcul
-du découvert effectué à partir du budget du requérant et du budget
-familial.
-2 Le budget du requérant fait état de ses recettes et dépenses à prendre
+Art. 26 L'obtention d'un titre de niveau plus élevé (art. 24, al. 2, de la loi1)) est
+examinée en se référant au système éducatif suisse fondé sur les niveaux
+d'enseignement découlant des standards de classification au plan international.
 
-en compte et, le cas échéant, de celles de son conjoint et des personnes
-qui dépendent d'eux financièrement.
-3 Le budget familial fait état des recettes et dépenses des parents, des
+Prêt
+remboursable
+1. En
+complément de
+la bourse
 
-tiers tenus à pourvoir à l'entretien du requérant et, le cas échéant, des
-personnes qui dépendent financièrement des personnes précitées.
-Budget du
-requérant
-a) Requérant
-sans charge
-d'enfant
+Art. 27 1 Lorsque la bourse octroyée ne suffit pas à couvrir les dépenses de la
+personne en formation diminuées des recettes de celle-ci, le solde peut être
+consenti sous forme d'un prêt remboursable.
+2 Le montant cumulé de la bourse et du prêt octroyés ne peut pas dépasser le
 
-Art. 19 1 Les dépenses du requérant sont estimées d'après les frais de
-formation, les frais de transport, les frais de repas et de logement à
-l'extérieur causés par l'éloignement du lieu de formation ainsi que les frais
-généraux.18)22)26)
+montant total des dépenses admises de la personne en formation.
+2. Pour les cas
+limites ne
+donnant pas
+droit à une
+bourse
+
+Art. 28 1 Dans les cas limites qui ne permettent pas l'octroi d'une bourse, un
+prêt remboursable peut être octroyé.
+2 Le montant du prêt ne peut excéder la moitié de celui de la bourse maximale
+
+si le résultat du calcul du subside se situe entre un solde positif de 499 francs
+et un solde négatif de 2 500 francs.
+3 Si le résultat du calcul du subside présente un solde négatif situé entre 2 501
+
+et 3 500 francs, le montant du prêt ne peut excéder 40 % de la bourse
+maximale.
+3. Pour un
+perfectionnement
+de niveau
+tertiaire
+
+Art. 29 La durée du droit à un prêt remboursable pour un perfectionnement de
+niveau tertiaire est limitée à trois ans au maximum. Aucune prolongation n’est
+possible.
 
 7
 
 416.311
 
-1bis Sont considérés comme frais de formation au sens de l'alinéa 1, les
+Montant du prêt
 
-taxes d'écolage, les taxes d'examen, les frais des moyens
-d'enseignement et les frais découlant de la participation aux
-manifestations organisées par l'établissement de formation. Ils sont pris
-en charge de manière forfaitaire. Les taxes d'examen et les frais des
-moyens d'enseignement élevés peuvent être pris en compte de manière
-particulière.26)
-1ter Une révision des dépenses du requérant peut être effectuée en cas de
-
-modification des frais de logement.27)
+Art. 30 1 Le montant du prêt est déterminé selon les modalités applicables au
+calcul d'une bourse.
 2
 
-Les recettes du requérant sans charge d'enfant réalisées pendant
-l'année de formation sont prises en compte de la manière suivante :
-a) tous les revenus que constituent les prestations de l’assurancechômage et de l’assurance invalidité sont pris en compte en plein;
-b) les revenus qui ne sont pas obtenus sur la base d’un contrat
-d’apprentissage ou d’un contrat de travail de stagiaire sont pris en
-compte selon les lettres c, d et e ci-dessous dans la mesure où ils
-dépassent la différence entre les frais reconnus et le subside;
-c) les autres revenus bruts du requérant célibataire âgé de moins de 25
-ans sont pris en compte à 80 %;
-d) les autres revenus nets du requérant célibataire âgé de plus de 25 ans
-sont pris en compte à 50 %;
-e) les autres revenus nets du requérant marié sont pris en compte à
-80 % et sont additionnés aux 80 % des revenus nets de son conjoint
-ou sur la base d'un forfait.11)16)22)
-3 Lorsque le requérant n'a aucun revenu, il est tenu compte d'un revenu
+Pour une personne en formation, le montant maximal du prêt est de
+15 000 francs par année de formation, mais de 45 000 francs au total.
+Contrat
 
-forfaitaire.
-4 Les 20 % de la fortune nette du requérant et/ou de son conjoint, après
+Art. 31 1 Chaque prêt fait l'objet d'un contrat de droit administratif conclu entre
+la personne en formation ou son représentant légal et la Section des bourses
+et prêts d'études.
+2 L'offre de prêt est valable durant six mois dès son envoi.
+3 Le contrat précise les conditions d'intérêts et de remboursement. Au besoin,
 
-déduction d’une franchise de 25 000 francs par personne, sont
-additionnés aux revenus.4)16)
-5 Les revenus provenant d'une activité professionnelle antérieure sont pris
+il peut stipuler des conditions spéciales.
+4 Le contrat de prêt vaut reconnaissance de dette.
+5 La Section des bourses et prêts d'études détermine la date à partir de laquelle
 
-en considération selon un barème particulier.
-6 Le Département détermine, par voie de directives, les conditions des
+le prêt doit être transformé ou remboursé ainsi que les intérêts à verser.
+L'article 70 est réservé.
+CHAPITRE V : Calcul et montant des subsides de formation
+SECTION 1 : Principes
+Taxation fiscale
+déterminante
 
-frais admis, ainsi que les limites ou les forfaits de ceux-ci (al. 1), le revenu
-forfaitaire (al. 3) et le barème particulier (al. 5).26)
+Art. 32 1 La taxation fiscale de l'année précédant le début de la période de
+formation pour laquelle le subside est demandé constitue la base pour les
+revenus et la fortune à prendre en compte dans le calcul du subside.
+2 Cela
+
+concerne tant la taxation des parents que celle de la personne en
+formation.
+Taxation fiscale
+d’office
+
+Art. 33 Si les parents ou la personne en formation sont taxés d'office et
+qu'aucune déclaration fiscale complète n'a été déposée, il n'est pas entré en
+matière sur la demande de subside, sous réserve de situations tout à fait
+exceptionnelles et pour autant qu’aucune faute ne puisse être imputée à la
+personne en formation.
+
+Taxation fiscale
+non connue
+
+Art. 34 1 Si la taxation fiscale déterminante n'est pas connue, le subside de
+formation peut être octroyé sous la forme d'un prêt transformable sur
+présentation de celle-ci.
 
 8
 
 416.311
+2 Lorsque
 
-b) Requérant
-marié sans
-charge d'enfant
+la participation des parents n'a pas d'influence sur le calcul du
+subside de formation, le subside est accordé sur la base de la taxation fiscale
+précédant la taxation déterminante.
+Faits nouveaux
+importants
 
-Art. 19a23) Les dépenses se calculent par analogie selon les articles 19,
-alinéa 1, et 22 à 25.
+Art. 35 1 Lors de l’établissement du calcul du subside de formation, il est tenu
+compte de tout fait nouveau important survenant entre le 1 er août et le
+31 décembre de l'année pour laquelle le subside est demandé.
+2 Constitue un fait nouveau important :
 
-c) Requérant
-ayant charge
-d'enfant
+a) le décès d'un parent;
+b) le mariage, la séparation judiciaire ou le divorce d’au moins un parent;
+c) le dépôt d'une demande de rente d’invalidité pour un parent;
+d) la fin du délai-cadre de l'assurance-chômage d'un parent;
+e) la naissance d'un enfant pour la personne en formation.
+3 En cas de fait nouveau important, le subside peut être accordé de manière
 
-Art. 20 1 Les revenus du requérant ayant charge d’enfant sont calculés
-selon les principes applicables aux requérants mariés.11)16)
-2 La franchise de 25 000 francs sur la fortune est déduite pour chaque
+provisoire sous la forme d'un prêt transformable en bourse. Il est calculé de
+manière approximative sur la base des informations disponibles. Le cas
+échéant, le prêt est transformé en bourse sur présentation de la première
+taxation fiscale prenant en compte le fait nouveau important.
+4 Si la demande de subside pour l'année de formation concernée a été traitée
 
-membre de la famille.16)
-3 Les dépenses se calculent par analogie selon les articles 19, alinéa 1, et
+avant la survenance du fait nouveau, la décision peut être révisée.
+Montants
 
-22 à 25.4)22)
-Budget familial
+Art. 36 1 Les montants maximaux annuels des subsides de formation sont fixés
+comme suit (en francs) :
+a) pour la scolarité obligatoire :
+b) pour les formations du secondaire II :
+ si la personne a moins de 25 ans
+ si la personne a plus de 25 ans
+c) pour les formations du degré tertiaire :
+d) pour une personne ayant charge d'enfant(s), une
+personne mariée, en partenariat enregistré ou en
+concubinage :
 
-Art. 21 1 En principe, les recettes portées au budget familial sont
-déterminées sur la base de la taxation fiscale au sens de l’article 17,
-alinéas 3 et suivants.16)
-2
+2 000
+12 000
+18 000
+18 000
 
-Le revenu fiscal ou le résultat d'un calcul correspondant sert de
-référence.22)
-3 La fortune nette des membres de la famille est prise en compte comme
+22 000
 
-recette de la façon suivante :
-a) une franchise de 130 000 francs, plus 25 000 francs par enfant, est
-déduite de la fortune nette des parents;
-b) après déduction, le solde de la fortune nette est pris en compte à
-raison de 10 % jusqu'au montant équivalent au total de la franchise
-(lettre a);
-c) au-delà de ce montant, ce solde est pris en compte à raison de 25
-%.11)
-4 En cas de remariage du détenteur de l'autorité parentale, les revenus de
+2 Pour les stages linguistiques, le subside maximal est de 6 000 francs pour six
 
-l'époux ou de l'épouse qui n'a pas de lien de filiation avec le requérant
-sont pris en compte à 85 %. Le montant de la fortune nette est pris en
-compte à 85 % avant application de l'alinéa 3.5)25)
-5 …7)
+mois.
+3 Un supplément de 4 000 francs par enfant à charge est ajouté au montant
 
-Déduction du
-revenu
-a) En général
+déterminé à l'alinéa premier.
+4 Aucun subside inférieur à 500 francs n’est octroyé.
 
-Art. 2222) 1 Le revenu brut des parents est diminué :
-a) des cotisations sociales légales;
-b) des cotisations de la prévoyance professionnelle et des rachats
-déductibles fiscalement (2ème pilier);
-c) des impôts cantonaux, communaux et ecclésiastiques;
 9
 
 416.311
-d) du montant de base des frais d'entretien;
-e) des frais d'habitation;
-f) du forfait d'assurance.
-2
 
-Des frais particuliers admis dans la taxation au sens de l'article 17,
-alinéas 3 et suivants, sont également déduits du revenu, à savoir :
-a) les frais d'obtention du revenu pour le montant dépassant le forfait
-fiscal autorisé;
-b) les frais de garde jusqu'à concurrence du forfait fiscal autorisé;
-c) les frais de maladie pour le montant dépassant la franchise fiscale
-admise.
-3 Exceptionnellement, la Section des bourses peut déduire d'autres frais
+Limite
 
-particuliers lorsque la situation le justifie.
-b) Frais
-d'entretien
+Art. 37 Les subsides de formation ne peuvent pas dépasser le montant du
+découvert reconnu.
+SECTION 2 : Budget et participation des parents
 
-Art. 23 1 Les frais d'entretien sont pris en compte conformément au
-minimum vital au sens de l'article 93 de la loi fédérale sur la poursuite
-pour dettes et la faillite8), augmenté de 10 %.
-2
+Principes
 
-Ne seront pris en compte que les frais concernant les enfants
-dépendant financièrement de la famille.
-c) Frais
-d'habitation
+Art. 38 1 Le budget est calculé de manière à tenir compte des charges de la
+personne en formation, ainsi que de celles de ses parents et des autres enfants
+à charge de la famille.
+2 Le partenaire enregistré ou le concubin est assimilé à une personne mariée.
+3 Lorsque les parents sont séparés judiciairement ou divorcés, seul le budget
 
-Art. 24 1 Les frais d'habitation correspondent aux frais effectifs, mais au
-maximum aux loyers moyens du canton du Jura publiés par l'Office
-fédéral de la statistique.22)
-2 Seront pris en compte, pour un ménage de deux personnes (requérant
+du parent qui a le droit de garde exclusif sur la personne en formation est pris
+en considération.
+4 Un budget pour chacun des parents est effectué :
 
-compris), les frais d'un appartement de trois pièces, pour un ménage de
-trois personnes les frais d'un appartement de quatre pièces et, pour les
-familles plus nombreuses, les frais d'un appartement de cinq pièces.
-3 Ne seront pris en compte que les enfants dépendant financièrement de
+a) en cas de garde alternée ou partagée fixée judiciairement ou par décision
+de l’autorité de protection de l’enfant et de l’adulte;
+b) en cas de séparation de fait;
+c) lorsque la séparation judiciaire ou le divorce a lieu après la majorité de la
+personne en formation, sauf si une convention d’entretien en application de
+l’article 277 du Code civil suisse2) a été établie judiciairement.
+Recettes de la
+cellule familiale
 
-la famille.
-d) Forfait
-d'assurance
+Art. 39 Le revenu total ainsi que la fortune nette de la taxation fiscale
+déterminante servent de base pour définir les recettes portées au budget de la
+cellule familiale.
 
-Art. 25 Le forfait d'assurance représente les 15 % du total constitué des
-frais d'habitation, des impôts et des frais d'entretien.
+1. Revenu
+déterminant
 
-Montants retenus
-
-Art. 264) 1 Pour le requérant marié ou ayant charge d'enfant, le 10 % de
-l'excédent du budget de ses parents est inclus comme revenu dans son
-budget.
+Art. 40 Le revenu déterminant correspond au revenu total corrigé de la manière
+suivante :
+a) ajout des revenus réalisés à l'étranger;
+b) ajout des prestations complémentaires;
+c) ajout des pensions alimentaires ou contributions d'entretien fixées
+judiciairement ou par l'autorité de protection de l'enfant et de l'adulte, des
+rentes d'orphelins ou des rentes complémentaires (tous piliers) concernant
+les enfants en formation durant l'année de formation concernée;
+d) ajout des pertes et rendements négatifs résultant de l'activité indépendante
+à l’exception des cotisations personnelles AVS/AI/APG;
+e) ajout des excédents de dépense et des rendements négatifs de la fortune
+immobilière privée;
+f) retrait du rendement net de la fortune immobilière privée (valeur locative),
+sauf pour les agriculteurs habitant dans l'exploitation agricole;
+g) retrait des cotisations AVS pour les non actifs;
 
 10
 
 416.311
+h) ajout des bénéfices sur la fortune immobilière privée ne servant pas à
+l'habitation des parents.
+2. Déductions
+a) Principe
 
-2 Pour le
+Art. 41 1 Le revenu déterminant est diminué :
+a) des impôts cantonaux, communaux, ecclésiastiques;
+b) des frais d'entretien et d'habitation;
+c) d'un forfait pour autres frais.
+2 Des frais particuliers admis dans la taxation fiscale déterminante peuvent
 
-requérant âgé de plus de 25 ans, le 15 % de l'excédent du
-budget de ses parents est inclus comme revenu dans son budget.
-3
+également être déduits, à savoir :
+a) les frais d'obtention du revenu pour le montant dépassant le forfait fiscal
+autorisé;
+b) les frais de garde jusqu'à concurrence du forfait fiscal autorisé;
+c) les frais de maladie pour le montant dépassant la franchise fiscale admise.
+b) Cas particulier
 
-Pour les autres requérants, le 75 % de l'excédent du budget de la
-famille est divisé par le nombre de membres de la famille financièrement
-dépendants qui se trouvent en formation post-scolaire, un enfant unique
-comptant pour 1,25 unités. Le résultat de cette répartition est inclus
-comme revenu dans le budget du requérant.
-SECTION 5 : …28)
-Art. 27 à 2928)
-SECTION 6 : Octroi et remboursement des prêts
-Prêts
-transformables
-en bourses
+Art. 42 Pour une personne dont le revenu est fonction de la vente d’un produit,
+tel qu’un agent d’assurances, et qui bénéficie d’une déduction fiscale spéciale
+pour les frais d’obtention du revenu, le salaire net de la taxation fiscale
+déterminante est diminué de 15 % et les frais d’obtention du revenu sont
+ignorés.
 
-Art. 30 1 Des prêts transformables en bourses sont accordés (art. 12 de
-la loi) :
-a)2)16) lorsqu'une phase de formation doit être répétée;
-b)
-lorsque les examens prévus ne sont pas réussis dans les temps
-prescrits;
-c)
-lorsque le montant de la bourse est calculé provisoirement.
-2 Si le prêt ne peut pas être transformé en bourse, en tout ou en partie, il
+Fortune
 
-devient remboursable aux mêmes conditions que les autres prêts.
-Supplément aux
-bourses
+Art. 43 La fortune nette de la taxation fiscale déterminante est prise en compte
+de la manière suivante :
+a) une franchise de 130 000 francs, plus 25 000 francs par enfant à charge est
+déduite; si un budget pour chacun des parents est effectué, ces montants
+sont divisés par deux;
+b) après cette déduction, le solde de la fortune nette est pris en compte à
+raison de 10 % jusqu'à concurrence de la franchise (lettre a);
+c) au-delà de ce montant, le solde est pris en compte à raison de 25 %.
 
-Art. 31 Lorsque la bourse octroyée ne suffit pas à couvrir les frais de
-formation et d'entretien reconnus d'un requérant dont la situation sociale
-et celle de ses parents sont particulièrement difficiles, un prêt
-remboursable peut être consenti pour couvrir tout ou partie de la
-différence.
+Remariage
 
-Frais particuliers
+Art. 44 En cas de remariage d’un parent, le revenu déterminant du conjoint
+qui n'a pas de lien de filiation avec la personne en formation est pris en compte
+à 85 %. Quant à la fortune nette, elle est également prise en compte à 85 %
+avant application de l'article 43.
 
-Art. 32 1 Des frais de formation particulièrement élevés, tels que les frais
-d'achat d'instruments, de machines ou d'appareils indispensables à la
-formation, peuvent être couverts par des prêts à condition que le
-requérant touche des prestations selon l'article 10 ou 11 de la loi.26)
-2 l'alinéa 1 ne s'applique pas aux ordinateurs personnels et aux appareils
+Dépenses de la
+cellule familiale
+1. Frais
+d’entretien
 
-analogues.26)
+Art. 45 1 Les frais d'entretien sont pris en compte conformément au minimum
+vital au sens de l'article 93 de la loi fédérale sur la poursuite pour dettes et la
+faillite3), augmenté de 10 %.
 
 11
 
 416.311
+2 Seuls les enfants à charge des parents sont pris en compte pour déterminer
 
-3 Ces prêts atteignent au maximum 15 000 francs pour la durée de la
+les frais d'entretien.
+3 En
 
-formation.
-Cas limites
+cas de ménage commun, les frais d’entretien pris en compte sont
+équivalents à ceux pour une personne seule avec enfants à charge.
+2. Frais
+d’habitation
 
-Art. 33 1 Dans les cas limites qui ne permettent pas l'octroi d'une bourse
-et aux conditions déterminées par les directives du Département, il peut
-être octroyé sur demande un prêt remboursable.22)
-2
+Art. 46 1 Les frais d'habitation correspondent au loyer ou aux intérêts
+hypothécaires, mais au maximum aux loyers moyens du canton du Jura publiés
+par l'Office fédéral de la statistique. Les frais d'habitation s'entendent charges
+comprises. En cas de logement à l'extérieur du canton, la Section des bourses
+et prêts d’études applique les normes équivalentes du lieu de domicile.
+2 La
 
-Le montant du prêt n'excède pas les 50 % du montant maximal
-déterminé par l'article 9 de la présente ordonnance. Les directives du
-Département en fixent le détail.
-Stages
+limite maximale des loyers au sens de l’alinéa premier est adaptée
+annuellement au renchérissement.
+3 Les charges d’habitation des propriétaires sont fixées de manière forfaitaire.
+4
 
-Art. 34 1 Des prêts peuvent être alloués pour les requérants qui, après
-leur formation principale, doivent obligatoirement effectuer des stages de
-formation avant de pouvoir pratiquer leur profession.
-2 Ces prêts sont calculés selon le même principe que les bourses.
+Pour les agriculteurs, aucun frais d'habitation n'est pris en compte si la
+taxation fiscale déterminante ne contient aucun rendement net de la fortune
+immobilière privée.
+5 Sont
 
-Doctorats,
-formation
-postgrade
+pris en compte les frais d'habitation pour un appartement comptant
+autant de pièces que le nombre de personnes de la cellule familiale, y compris
+la personne en formation, plus une, mais au maximum cinq pièces.
+6 Seuls les enfants à charge des parents sont pris en compte pour déterminer
 
-Art. 35 1 Des prêts peuvent être alloués, pour une période limitée par les
-directives du Département, aux requérants qui, après avoir terminé leurs
-études universitaires du deuxième cycle, effectuent un doctorat ou une
-formation postgrade.
-2 Ces prêts sont calculés selon le même principe que les bourses.
+les frais d'habitation.
+7 En cas de ménage commun, les frais d’habitation sont divisés par deux.
 
-Contrat
+3. Forfait pour
+autres frais
 
-Art. 36 1 Chaque prêt fait l'objet d'un contrat conclu entre le bénéficiaire,
-ses parents ou son représentant légal s'il est mineur, et la Section des
-bourses.
-2 Le contrat précise les conditions d'intérêt et de remboursement.
-3 Au besoin, le contrat peut stipuler des conditions spéciales pour autant
+Art. 47 Le forfait pour autres frais selon l’article 41, alinéa 1, lettre c, correspond
+à 15 % du total constitué des frais d’entretien, des frais d’habitation et des
+impôts.
 
-qu'elles soient désignées en tant que telles et acceptées par toutes les
-parties.
-Remboursement
+Participation des
+parents
 
-Art. 37 1 Les prêts octroyés conformément aux articles 30 à 35 de la
-présente ordonnance sont remboursables dans les cinq ans qui suivent la
-fin des études. Même si celles-ci n'ont pas pris fin, ils sont remboursables
-au plus tard quinze ans après leur octroi.12)
-2 En principe, la date du diplôme final fait foi.
-
+Art. 48 Une partie de l'excédent du budget des parents est ajoutée comme
+revenu dans le budget de la personne en formation dans les proportions
+suivantes :
+a) 15 % lorsque la personne en formation atteint l’âge de vingt-cinq ans révolus
+durant l’année civile au cours de laquelle débute l’année de formation pour
+laquelle le subside est demandé; ou
+b) 15 % lorsque la personne en formation a terminé une première formation
+permettant l’exercice d’une profession et a été financièrement indépendante
+pendant trois années consécutives; ou
+c) 10 % lorsque la personne en formation est mariée, en partenariat enregistré
+ou en concubinage; ou
 12
 
 416.311
-3 En cas d'abandon des études sans raison de force majeure au sens de
+d) 10 % lorsque la personne en formation a charge d’enfants; ou
+e) 75 % dans les autres cas; l’excédent est toutefois divisé par le nombre
+d’enfants à charge en formation post-obligatoire; un enfant unique compte
+pour 1,25 unité.
+SECTION 3 : Budget de la personne en formation
+Principe
 
-l'article 7, alinéa 3, le délai de remboursement est fixé par la Section des
-bourses, pour autant qu'il ne soit pas convenu par contrat.
-Intérêts
+Art. 49 Le budget de la personne en formation est calculé sur la base de ses
+recettes et de ses dépenses ainsi que, le cas échéant, de celles de son conjoint,
+partenaire enregistré ou concubin et des enfants à charge.
 
-Art. 38 1 Les prêts portent intérêt dès le treizième mois qui suit la fin des
-études. Même si celles-ci n'ont pas pris fin, ils portent intérêt au plus tard
-onze ans après leur octroi à la condition que la durée réglementaire des
-études, exceptionnellement majorée d'un an au maximum (art. 9 de la
-loi), soit échue.6)
-2 L'intérêt facturé correspond à l'intérêt hypothécaire en premier rang de
+Dépenses
+1. Principes
 
-la Banque cantonale du Jura.
-3 Les intérêts sont facturés au début de chaque année, pour l'année civile
+Art. 50 1 Les dépenses de la personne en formation sont calculées en tenant
+compte des frais de formation, des frais de transport, des frais de repas et de
+logement lorsqu'ils sont justifiés par l'éloignement du lieu de formation, ainsi
+que d'un forfait pour d'autres frais.
+2 La
 
-écoulée.
-4 Le délai de paiement des tranches à rembourser et d'éventuels intérêts
+Section des bourses et prêts d’études peut exceptionnellement tenir
+compte des impôts payés par la personne en formation sauf s’ils sont déjà pris
+en compte dans le calcul d’une autre manière, en particulier dans la
+détermination du salaire antérieur.
+3 Une
 
-est de trente jours.
-5 Il n'est pas perçu d'intérêt sur les intérêts échus.
-
-Recouvrement
-
-Art. 39 La Section des bourses prend toutes les mesures légales utiles
-pour obtenir le remboursement des prêts en cas de défaut du débiteur.
-
-Cas de rigueur
-
-Art. 40 1 Dans les cas de rigueur, la Section des bourses peut renoncer,
-partiellement ou totalement, au remboursement du prêt.
-2
-
-Il peut également accorder une prolongation
-remboursement, si la situation personnelle le justifie.
-
-du
-
-délai
-
-de
-
-SECTION 7 : Restitution des subsides
-Fausses
-indications
-
-Art. 41 La Section des bourses décide la restitution, avec intérêts depuis
-le moment où ils ont été versés, de tous les montants qui ont été obtenus
-au moyen de fausses indications ou dissimulation de faits.
-
-Abandon de la
+modification des dépenses de la personne en formation peut être
+effectuée uniquement si elle concerne les frais de logement. L’article 35,
+alinéa 2, lettre e, est réservé.
+2. Frais de
 formation
 
-Art. 42 1 Si le bénéficiaire de subsides interrompt prématurément sa
-formation, sans motif valable, il doit restituer toutes les bourses qui lui ont
-été octroyées depuis le début de la formation abandonnée.
+Art. 51 Les frais de formation comprennent en particulier les taxes d'écolage,
+les taxes d'examen, les moyens d'enseignement et les activités et
+manifestations organisées par l'établissement de formation. Ils sont fixés de
+manière forfaitaire. Les taxes d'examen et les frais liés aux moyens
+d'enseignement élevés peuvent être pris en compte de manière particulière.
+
+3. Frais de
+transport
+
+Art. 52 1 Les frais de transport correspondent au prix de l’abonnement des
+transports publics en 2e classe entre le domicile et le lieu de formation
+conformément aux communautés tarifaires concernées mais au maximum au
+prix de l'abonnement général pour la catégorie de personnes concernée, y
+compris pour les formations à l'étranger.
+2 Si la personne en formation vit à l'extérieur du domicile de ses parents en
+
+raison de l'éloignement du lieu de formation, le prix de l'abonnement général
+des transports publics pour la catégorie de personnes concernée est pris en
+compte.
 
 13
 
 416.311
-2 Si l'interruption de la formation est provoquée par des motifs valables,
 
-mais qu'elle intervient en cours de semestre, le bénéficiaire doit
-rembourser la part proportionnelle des subsides qui lui a été versée à
-l'avance.
-3 Il appartient au bénéficiaire de justifier ses motifs.
+4. Frais de repas
 
-Art. 4328)
-Conditions de
-restitution
+Art. 53 1 Lorsque la personne en formation ne peut pas rentrer à domicile, une
+participation aux frais de repas de midi est prise en compte par jour de
+formation.
+2 Dans des cas exceptionnels justifiés par des impératifs de la formation, une
 
-Art. 44 1 La Section des bourses fixe le délai de restitution.
-2 Celui-ci ne dépasse pas, en règle générale, les six mois.
-3
+participation aux frais de repas du soir est également prise en compte.
+5. Frais en cas
+d’éloignement du
+lieu de formation
 
-En cas de restitution tardive, un intérêt égal à celui de l'intérêt
-hypothécaire en premier rang est facturé.
-Cas de rigueur
+Art. 54 1 Les frais engendrés par l'entretien et le logement sont justifiés par
+l'éloignement du lieu de formation lorsque la personne ne peut raisonnablement
+pas rentrer quotidiennement à son domicile et que le logement se trouve à
+proximité du lieu de formation. Exceptionnellement et pour des motifs
+impérieux, un logement à l’extérieur du domicile familial peut être pris en
+compte même s’il n’est pas justifié par l’éloignement du lieu de formation.
+2 Un forfait pour la pension complète est pris en compte en lieu et place des
 
-Art. 45 1 Dans des cas de rigueur, la Section des bourses peut dispenser
-le bénéficiaire, partiellement ou totalement, de la restitution des subsides
-touchés et des intérêts dus.
-2
+frais de repas.
+3 Les frais de logement, charges comprises, sont pris en considération selon
 
-Il peut également accorder une prolongation
-remboursement, si la situation personnelle le justifie.
+les frais effectifs jusqu'à concurrence du forfait maximal autorisé.
+4 Une modification des frais en cas d’éloignement du lieu de formation peut être
 
-du
+prise en compte même si elle est postérieure à la date de l’état de fait
+déterminant au sens de l’article 66.
+6. Forfait pour
+autres frais
 
-délai
+Art. 55 Un forfait pour d'autres frais, tels que les assurances et les activités
+culturelles et sportives, est pris en compte.
 
-de
+7. Cas
+particuliers
 
-Art. 4613)
-SECTION 8 : Cas de rigueur14)
-Bourses
-spéciales15)
+Art. 56 Sous réserve des articles 50 à 52, l'article 41, alinéas 1, lettre a, et 2,
+ainsi que les articles 45 à 47 sont applicables par analogie pour le calcul des
+dépenses des personnes suivantes :
+a) les personnes en formation mariées, en partenariat enregistré ou en
+concubinage;
+b) les personnes en formation ayant charge d’enfants.
 
-Art. 47 1 La rubrique budgétaire à disposition pour atténuer les cas de
-rigueur (art. 20 de la loi1)) est destinée à octroyer, dans de tels cas, des
-bourses spéciales à des requérants dont la situation et celle de leurs
-parents est difficile.15)22)
-2 Aucun droit légal n'existe quant à l'obtention ou au renouvellement de
+Revenus
+1. Forfait
 
-telles bourses spéciales.15)
-3
+Art. 57 Lorsque la personne en formation ne dispose d’aucun revenu au sens
+des articles 58 à 60, il est tenu compte d'un montant forfaitaire qui peut être
+fonction de l’âge.
 
-La Section des bourses est compétente pour octroyer ces bourses
-spéciales lorsque les dispositions légales ordinaires ne suffisent pas à
-assurer la formation du requérant.
+2. Indemnités
+journalières
+
+Art. 58
+Les montants nets des indemnités journalières de
+l'assurance- chômage, de l’assurance-maladie, de l'assurance-accidents et de
+l'assurance-invalidité sont pris en compte comme revenu.
 
 14
 
 416.311
 
-SECTION 9 : Voies de droit
-Opposition,
-recours
+3. Apprentissage
+et stage
 
-Art. 48 1 Le requérant ou son représentant légal peut former opposition
-auprès de la Section des bourses contre toute décision de refus, d'octroi
-ou de restitution de subsides.
-2
+Art. 59 Les revenus bruts de la personne en formation provenant d'un contrat
+d'apprentissage ou de stage sont pris en compte dans les proportions
+suivantes :
+a) 80 % si elle a moins de 25 ans;
+b) 50 % si elle a plus de 25 ans;
+c) 80 % si elle est mariée, en partenariat enregistré ou en concubinage.
 
-Le délai d'opposition est de 30 jours. L'opposition doit indiquer les
-motifs.
-3 Les décisions sur opposition rendues par la Section des bourses sont
+4. Autres
+revenus
 
-sujettes à recours devant la Cour administrative. Le délai de recours est
-de 30 jours.22)
-4
+Art. 60 1 La part des autres revenus bruts de la personne en formation, en
+particulier le salaire de vacances, qui dépasse la différence entre les frais
+reconnus et le montant du subside selon les articles 51 à 55, est prise en
+compte dans les proportions suivantes :
+a) 80 % si elle a moins de 25 ans;
+b) 50 % si elle a plus de 25 ans;
+c) 80 % si elle est mariée, en partenariat enregistré ou en concubinage.
+2 Si ces revenus sont réalisés durant l’année de formation et qu’ils ne peuvent
 
-En outre, sont applicables les dispositions du Code de procédure
-administrative10).
-Plainte pénale
+pas être fixés de manière suffisamment précise durant celle-ci, ils seront pris
+en compte lors de l’année suivante.
+5. Salaire
+antérieur
 
-Art. 49 La Section des bourses est compétente pour déposer plainte
-pénale et constituer l'Etat partie civile lorsque des subsides ont été
-obtenus par voie délictuelle.
-SECTION 10 : Dispositions transitoire et finales
+Art. 61 Le revenu total de la taxation fiscale précédant le début de l’année de
+formation est pris en compte. S’agissant des déductions, les articles 41 et 42
+sont applicables par analogie. Le solde est pris en compte à raison de 80 % et
+le résultat est réparti sur la durée ordinaire de la formation.
 
-Directives du
-Département
+6. Revenu du
+conjoint, du
+partenaire
+enregistré ou du
+concubin
 
-Art. 50 Le Département édicte les directives nécessaires à l'application
-de la présente ordonnance.
+Art. 62 1 Le revenu total de la taxation fiscale précédant le début de la formation
+est pris en compte à raison de 80 % comme revenu du conjoint, du partenaire
+enregistré ou du concubin et ajouté au revenu de la personne en formation.
+2 En l’absence de revenu au sens de l’alinéa premier, un revenu hypothétique
 
-Affaires en cours
+minimal est pris en compte. En présence d’enfants à charge jusqu’en deuxième
+année primaire, ce revenu n’est pas pris en compte.
+7. Revenu de la
+personne ayant
+charge d’enfants
 
-Art. 5126) 1 Les modifications des articles premier, 4, 9, 11, 19 et 32 de la
-présente ordonnance s'appliquent aux procédures pendantes au moment
-de leur entrée en vigueur.
-2 Toutefois, l'ancien droit est applicable à ces procédures en tant qu'elles
+Art. 63 Les revenus de la personne en formation ayant charge d’enfants se
+calculent par analogie à l’article 62.
 
-concernent des années de formation antérieures au 1 er août 2013.
-3 L'ancien droit est également applicable aux demandes concernant les
+Fortune
 
-années de formation antérieures au 1er août 2013 déposées après cette
-date conformément à la législation applicable à l'année de formation
-concernée.
-Abrogation
-
-Art. 52 L'ordonnance du 3 juillet 1990 sur les bourses et prêts d'études
-est abrogée.
+Art. 64 1 La fortune de la personne en formation, de son conjoint, partenaire
+enregistré ou concubin prise en considération correspond au 20 % de la fortune
+nette selon la taxation déterminante sous déduction d’une franchise de
+25 000 francs par personne.
+2 Une franchise identique est applicable pour chaque enfant à charge.
 
 15
 
 416.311
 
-Entrée en
-vigueur
+CHAPITRE VI : Procédure
+Dépôt de la
+demande de
+subside
 
-Art. 53 La présente ordonnance entre en vigueur le 1er août 1994.
-Delémont, le 4 juillet 1994
+Art. 65 1 La demande, accompagnée des pièces justificatives exigées, doit être
+déposée au plus tard le 31 janvier qui suit le début de l'année de formation pour
+laquelle le subside est demandé. Si la personne débute sa formation au
+deuxième semestre de l'année de formation, le délai est prolongé jusqu'au
+30 avril qui suit le début de l'année de formation pour laquelle le subside est
+demandé.
+2 Pour les stages linguistiques, le délai de dépôt échoit au plus tard le dernier
 
-AU NOM DU GOUVERNEMENT DE LA
-REPUBLIQUE ET CANTON DU JURA
-Le président : Jean-Pierre Beuret
-Le chancelier : Sigismond Jacquod
+jour du stage.
+3 Lorsque la demande est déposée hors délai, le subside est dû uniquement
+
+pour la durée de formation restante jusqu'à la fin de l'année de formation pour
+laquelle le subside est demandé. Seuls les mois entiers restants sont pris en
+compte.
+4 Il n’est pas entré en matière sur les demandes déposées après le 31 mai de
+
+l'année de formation pour laquelle le subside est demandé.
+Etat de fait
+déterminant
+
+Art. 66 1 L’état de fait déterminant pour le traitement de la demande est celui
+existant au 1er août de l’année de formation pour laquelle le subside est
+demandé.
+2 Les faits nouveaux importants au sens de l'article 35 ainsi que la modification
+
+des frais en cas d’éloignement du lieu de formation au sens de l’article 54 sont
+réservés.
+Versement du
+subside
+
+Art. 67 1 En règle générale, le subside est versé semestriellement. Le second
+versement est subordonné à la présentation d'une attestation de formation.
+2 En cas de justes motifs et lorsque l'octroi d'une bourse est vraisemblable, la
+
+Section des bourses et prêts d'études peut verser une partie du subside à
+l'avance. Seule la décision finale peut faire l'objet d'une opposition. Le cas
+échéant, l'avance est remboursable aux mêmes conditions qu'une bourse.
+CHAPITRE VII : Restitution et remboursement
+Principes
+
+Art. 68 1 Si la formation est interrompue ou abandonnée sans justes motifs,
+l'ensemble des subsides octroyés depuis le début de celle-ci doit être restitué.
+L'article 71, alinéa 1, lettre c (cas de rigueur), est réservé.
 
 16
 
 416.311
+2 Si elle est interrompue ou abandonnée pour de justes motifs au sens de
 
-Annexe
-TABLEAU (article premier, alinéa 4)
-VOIES DE FORMATION RECONNUES PAR LA
-REPUBLIQUE ET CANTON DU JURA
-a)
+l’article 23 en cours d’année, la personne en formation doit restituer le subside
+correspondant à la période de formation non suivie.
+3 La Section des bourses et prêts d'études fixe le délai de restitution. Il est de
 
-Pendant la scolarité obligatoire :
-1. les écoles privées dont le niveau est reconnu, sises sur le
-territoire de la République et Canton du Jura.
+six mois au maximum dès la notification de la décision. Il peut être renoncé à
+percevoir des intérêts moratoires.
+4 Si la personne en formation rend vraisemblable qu'elle débutera une nouvelle
 
-b)26) Après la scolarité obligatoire :
-1. les classes de transition, préprofessionnelles ou préparatoires
-reconnues;
-2. les écoles de culture générale qui préparent à un certificat de
-culture générale;
-3. les lycées qui préparent à la maturité fédérale;
-4. les écoles de commerce qui délivrent un certificat fédéral de
-capacité;
-5. les préapprentissages, les attestations de formation
-professionnelle, les certificats fédéraux de capacité en formation
-duale ou en école à plein temps;
-6. les maturités professionnelles et les maturités spécialisées;
-7. les écoles supérieures qui préparent à un diplôme au sens de la
-loi fédérale sur la formation professionnelle;
-8. les universités, les écoles polytechniques fédérales, les hautes
-écoles spécialisées et les hautes écoles pédagogiques;
-9. les formations de troisième cycle débouchant sur un diplôme ou
-un doctorat.
+formation reconnue lors de la prochaine année de formation mais au plus tard
+dans les deux ans suivant l’interruption ou l’abandon, la Section des bourses et
+prêts d’études peut décider de suspendre le remboursement des subsides
+jusqu'au terme ou à l'abandon de la nouvelle formation.
+Prêt
+transformable
 
-1)
-2)
+Art. 69 1 Si un prêt ne peut pas être transformé en tout ou partie en bourse, il
+devient remboursable aux mêmes conditions qu'un prêt ordinaire.
+2 Lorsque la condition pour la transformation en bourse consiste en l'obtention
 
-3)
+d'un diplôme achevant une formation et que celui-ci n'est pas obtenu dans les
+deux ans qui suivent la fin de la durée minimale de la formation, le prêt est
+transformé en prêt remboursable. La date de transformation correspond à la
+date de fin de formation au sens de l'article 70.
+Prêt
+remboursable
 
-4)
+Art. 70 1 Un prêt ordinaire est remboursable dans les cinq ans qui suivent
+l'achèvement de la formation. La date du diplôme final fait foi.
+2 Le
 
-5)
+délai de cinq ans commence également à courir dès l'interruption ou
+l'abandon de la formation. Si la personne en formation rend vraisemblable
+qu'elle débutera une nouvelle formation reconnue lors de la prochaine année
+de formation mais au plus tard dans les deux ans suivant l'interruption ou
+l'abandon, le prêt est suspendu jusqu'au terme ou à l'abandon de la nouvelle
+formation.
+3 Le prêt porte intérêt dès le treizième mois qui suit l'achèvement de la formation
 
-6)
+ou du délai supplémentaire prévu à l'alinéa 2.
+4 L'intérêt dû correspond à l'intérêt hypothécaire en premier rang de la Banque
 
-7)
+cantonale du Jura. Il est facturé au début de chaque année pour l'année civile
+écoulée. Le délai de paiement de l'intérêt est de trente jours.
+5 La Section des bourses et prêt d’études peut renoncer à percevoir des intérêts
 
-RSJU 416.31
-Nouvelle teneur selon le ch. I de l'ordonnance du 5 juillet 1995, en vigueur depuis le
-1er août 1995
-Nouvelle teneur selon le ch. I de l'ordonnance du 9 mai 2000, en vigueur depuis le
-1er août 2000
-Nouvelle teneur selon le ch. I de l'ordonnance du 6 juillet 1999, en vigueur depuis le
-1er août 1999
-Nouvelle teneur selon le ch. I de l'ordonnance du 2 juillet 1997, en vigueur depuis le
-1er août 1997
-Nouvelle teneur selon le ch. I de l'ordonnance du 2 juillet 1997, en vigueur depuis le
-1er août 1997. Nouvelle teneur selon le ch. I de l'ordonnance du 17 août 2004
-Abrogé par le ch. I de l'ordonnance du 6 juillet 1999, en vigueur depuis le 1er août
-1999
+moratoires.
 
 17
 
 416.311
 
-8)
+Cas de rigueur
 
-RS 281.1
-Deuxième phrase introduite par le ch. I de l'ordonnance du 5 juillet 1995, en vigueur
-depuis le 1er août 1995. Nouvelle teneur selon le ch. I de l'ordonnance du 17 août
-2004
-10) RSJU 175.1
-11) Nouvelle teneur selon le ch. I de l'ordonnance du 6 juillet 1999, en vigueur depuis le
-1er août 1999. Nouvelle teneur selon le ch. I de l'ordonnance du 17 août 2004
-12) Nouvelle teneur selon le ch. I de l'ordonnance du 17 août 2004
-13) Abrogé par le ch. l de l'ordonnance du 11 janvier 2005, en vigueur depuis le 1 er mars
-2005
-14) Nouvelle teneur du titre selon le ch. l de l'ordonnance du 11 janvier 2005, en vigueur
-depuis le 1er mars 2005
-15) Nouvelle teneur selon le ch. l de l'ordonnance du 11 janvier 2005, en vigueur depuis
-le 1er mars 2005
-16) Nouvelle teneur selon le ch. l de l'ordonnance du 14 juin 2005, en vigueur depuis le
-1er août 2005
-17) Abrogé par le ch. l de l'ordonnance du 14 juin 2005, en vigueur depuis le 1 er août
-2005
-18) Nouvelle teneur selon le ch. l de l'ordonnance du 2 octobre 2007, en vigueur depuis
-le 1er novembre 2007
-19) Introduit par le ch. l de l'ordonnance du 2 octobre 2007, en vigueur depuis le
-1er novembre 2007
-20) Nouvelle dénomination selon l'article 16, alinéa 1, chiffre 4, du décret d'organisation
-du Gouvernement et de l'administration cantonale, en vigueur depuis le 1er septembre
-2006 (RSJU 172.111)
-21) Abrogés par le ch. l de l'ordonnance du 16 juin 2009, en vigueur depuis le 1 er août
-2009
-22) Nouvelle teneur selon le ch. l de l'ordonnance du 16 juin 2009, en vigueur depuis le
-1er août 2009
-23) Introduit par le ch. l de l'ordonnance du 16 juin 2009, en vigueur depuis le 1 er août
-2009
-24) Nouvelle dénomination selon l'article 72 du décret d'organisation du Gouvernement et
-de l'administration cantonale, en vigueur depuis le 1er septembre 2006 (RSJU
-172.111),
-25) Nouvelle teneur selon le ch. l de l'ordonnance du 11 août 2009, en vigueur depuis le
-1er août 2009
-26) Nouvelle teneur selon le ch. l de l'ordonnance du 5 mars 2013, en vigueur depuis le
-1er août 2013
-27) Introduit par le ch. l de l'ordonnance du 5 mars 2013, en vigueur depuis le 1 er août
-2013
-28) Abrogé(e)(s) par le ch. l de l'ordonnance du 5 mars 2013, en vigueur depuis le
-1er août 2013
-9)
+Art. 71 1 Constituent en particulier un cas de rigueur au sens de l'article 32,
+alinéa 4, de la loi1) les circonstances suivantes :
+a) la personne en formation est atteinte dans sa santé au point d'en subir une
+perte économique importante;
+b) elle doit faire face à une situation qui rend la restitution des subsides
+octroyés très difficile voire impossible ou la fait apparaître comme contraire
+à l'équité;
+c) elle a, malgré une interruption ou un abandon de formation non justifié,
+obtenu une formation reconnue pour laquelle elle n'a pas demandé de
+subsides.
+2 L'alinéa premier, lettre c, n'est pas applicable à un prêt remboursable.
+
+CHAPITRE VIII : Bourses spéciales pour cas de rigueur
+Art. 72 1 Une bourse spéciale pour cas de rigueur peut être octroyée dans les
+cas suivants :
+a) en complément à un subside de formation lorsque la situation financière de
+la famille le justifie;
+b) exceptionnellement lorsque les conditions d'entrée en matière pour l'octroi
+d'un subside de formation ne sont pas remplies et que la situation financière
+de la famille le justifie;
+c) autres cas de rigueur justifiés par les circonstances.
+2 Il n'y a aucun droit à l'obtention ni au renouvellement d'une bourse spéciale.
+
+CHAPITRE IX : Voies de droit et plainte pénale
+Opposition et
+recours
+
+Art. 73 Les décisions rendues en vertu de la présente ordonnance sont sujettes
+à opposition et à recours conformément aux dispositions du Code de procédure
+administrative4).
+
+Plainte pénale et
+conclusions
+civiles
+
+Art. 74 La Section des bourses et prêts d'études est compétente pour déposer
+plainte pénale et faire valoir des conclusions civiles lorsqu'une infraction au
+sens de l'article 37, alinéa 1, de la loi1) a été commise.
 
 18
+
+416.311
+
+CHAPITRE X : Dispositions d’exécution et finales
+Exécution
+
+Art. 75 Le Département auquel est rattachée la Section des bourses et prêts
+d’études adopte la réglementation nécessaire à l'exécution de la présente
+ordonnance. Il fixe en particulier les montants et autres forfaits à prendre en
+compte.
+
+Abrogation
+
+Art. 76 L'ordonnance du 4 juillet 1994 sur les bourses et prêts d'études est
+abrogée.
+
+Entrée en
+vigueur
+
+Art. 77 La présente ordonnance entre en vigueur le 1er août 2018.
+Delémont, le 4 juillet 2017
+
+AU NOM DU GOUVERNEMENT DE LA
+REPUBLIQUE ET CANTON DU JURA
+La présidente : Nathalie Barthoulot
+Le chancelier : Jean-Christophe Kübler
+
+1)
+2)
+3)
+4)
+
+RSJU 416.31
+RS 210
+RS 281.1
+RSJU 175.1
+
+19
+
+416.311
+
+20
