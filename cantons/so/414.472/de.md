@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "414.472"
 title: "Reglement über die gymnasialen Maturitätsprüfungen"
 lang: "de"
-version: "2013-08-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/414.472/versions/4185/show_as_json"
+version: "2018-08-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/414.472/versions/4711/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16459"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Reglement über die gymnasialen Maturitätsprüfungen
 
-Vom 01.07.2013 (Stand 01.08.2013)
+Vom 01.07.2013 (Stand 01.08.2018)
 
 Das Departement für Bildung und Kultur des Kantons Solothurn
 
@@ -31,7 +31,7 @@ erlässt:
 
 <sup>1</sup> Die Maturitätsprüfungen finden vor den Sommerferien des letzten Schuljahres statt.
 
-<sup>2</sup> In Prüfungsfächern, die nicht bis zum Ende der Schulzeit unterrichtet werden, finden die Maturitätsprüfungen zu Beginn des letzten Schuljahres statt.
+<sup>2</sup> …\*
 
 ###### § 3 Zulassung
 
@@ -64,19 +64,19 @@ erlässt:
 
 <sup>1</sup> Die Grundlagenfächer werden wie folgt geprüft:
 
-- a) Deutsch: schriftlich und mündlich;
+- a)\* Deutsch (Erstsprache): schriftlich und mündlich;
 - b) Französisch oder Italienisch (zweite Landessprache): schriftlich;
-- c) Italienisch oder Französisch oder Englisch oder Latein (dritte Sprache): die Schulleitung bestimmt, ob schriftlich oder mündlich oder stattdessen die zweite Landessprache noch mündlich geprüft wird.
+- c)\* zweite Landessprache oder dritte Sprache: mündlich; die Schüler und Schülerinnen können das Prüfungsfach wählen;
 - d) Mathematik: schriftlich und mündlich;
-- e) Biologie oder Chemie oder Physik: die Schulleitung bestimmt, ob schriftlich oder mündlich geprüft wird; die Schüler und Schülerinnen können das Prüfungsfach wählen, wobei die Schulleitung jährlich festlegt, ob Biologie oder Chemie zur Prüfung angeboten wird;
-- f) Geschichte oder Geografie: die Schulleitung bestimmt, ob schriftlich oder mündlich geprüft wird; die Schüler und Schülerinnen können das Prüfungsfach wählen;
-- g) Bildnerisches Gestalten und Musik: werden nicht geprüft.
+- e)\* Geschichte oder Physik: schriftlich; die Schüler und Schülerinnen können das Prüfungsfach wählen.
+- f)\* …
+- g)\* …
 
 <sup>2</sup> Das Schwerpunktfach wird schriftlich und mündlich geprüft. Die Schwerpunktfächer Bildnerisches Gestalten und Musik werden schriftlich und mündlich-praktisch geprüft.
 
-<sup>3</sup> Das Ergänzungsfach wird nicht geprüft.
+<sup>3</sup> …\*
 
-<sup>4</sup> Mindestens fünf Prüfungen müssen schriftlich sein.
+<sup>4</sup> …\*
 
 ###### § 8 Prüfungsaufgaben
 
@@ -86,7 +86,9 @@ erlässt:
 
 ###### § 9 Schriftliche Prüfungen
 
-<sup>1</sup> Die schriftlichen Prüfungen dauern im Fach Deutsch vier Stunden, in allen übrigen Fächern drei Stunden.
+<sup>1</sup> Die schriftlichen Prüfungen dauern im Grundlagenfach Deutsch vier Stunden, in den Grundlagenfächern Geschichte und Physik sowie im Schwerpunktfach Bildnerisches Gestalten zwei Stunden. In allen übrigen Fächern dauern die schriftlichen Prüfungen drei Stunden.
+
+\*
 
 <sup>2</sup> Die erlaubten Hilfsmittel werden von der Mittelschulkonferenz in den kantonalen fachlichen Rahmenvorgaben festgelegt.
 
@@ -102,7 +104,7 @@ erlässt:
 
 <sup>1</sup> Im Schwerpunktfach Musik dauert die mündlich-praktische Prüfung 30 Minuten. Der praktische Teil der Prüfung besteht aus einem Instrumentalvortrag oder Sologesang.
 
-<sup>2</sup> Im Schwerpunktfach Bildnerisches Gestalten umfasst die mündlich-praktische Prüfung einen praktischen Teil von vier Stunden, eine mündliche Präsentation der Arbeiten von 15 Minuten und eine mündliche Prüfung von 15 Minuten.
+<sup>2</sup> Im Schwerpunktfach Bildnerisches Gestalten dauert die mündlich-praktische Prüfung sechs Stunden und die mündliche Prüfung 15 Minuten.\*
 
 <sup>3</sup> Der Fachexperte oder die Fachexpertin hält den Verlauf der mündlichen Prüfung sowie des Instrumentalvortrags oder Sologesangs beziehungsweise der Präsentation der Arbeiten schriftlich fest.
 
@@ -191,6 +193,14 @@ erlässt:
 
 <sup>5</sup> Die Schulleitung bestimmt die Prüfungsmodalitäten der Nachprüfungen.
 
+# 5. Übergangsbestimmungen\*
+
+###### § 24\* Übergangsbestimmung
+
+<sup>1</sup> Die §§ 2, 7, 9 und 11 in der Fassung vom 1. Juli 2013 gelten im Schuljahr 2018/2019 noch für die vierten Klassen des Gymnasiums.
+
+<sup>2</sup> Die §§ 2, 7, 9 und 11 in der Fassung vom 1. Juli 2013 gelten im Schuljahr 2019/2020 noch für Schüler und Schülerinnen, die das letzte Schuljahr wiederholen müssen (§ 22), und für Schüler und Schülerinnen, die eine Nachprüfung absolvieren (§ 23).
+
 Beschlossen vom Departement für Bildung und Kultur am 1. Juli 2013.
 
 Inkrafttreten am 1. August 2013.
@@ -204,12 +214,36 @@ GS 2013, 24
 | Beschluss | Inkrafttreten | Element | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | 01.07.2013 | 01.08.2013 | Erlass | Erstfassung | GS 2013, 24 |
+| 27.03.2018 | 01.08.2018 | § 2 Abs. 2 | aufgehoben | GS 2018, 6 |
+| 27.03.2018 | 01.08.2018 | § 7 Abs. 1, a) | geändert | GS 2018, 6 |
+| 27.03.2018 | 01.08.2018 | § 7 Abs. 1, c) | geändert | GS 2018, 6 |
+| 27.03.2018 | 01.08.2018 | § 7 Abs. 1, e) | geändert | GS 2018, 6 |
+| 27.03.2018 | 01.08.2018 | § 7 Abs. 1, f) | aufgehoben | GS 2018, 6 |
+| 27.03.2018 | 01.08.2018 | § 7 Abs. 1, g) | aufgehoben | GS 2018, 6 |
+| 27.03.2018 | 01.08.2018 | § 7 Abs. 3 | aufgehoben | GS 2018, 6 |
+| 27.03.2018 | 01.08.2018 | § 7 Abs. 4 | aufgehoben | GS 2018, 6 |
+| 27.03.2018 | 01.08.2018 | § 9 Abs. 1 | geändert | GS 2018, 6 |
+| 27.03.2018 | 01.08.2018 | § 11 Abs. 2 | geändert | GS 2018, 6 |
+| 27.03.2018 | 01.08.2018 | Titel 5. | eingefügt | GS 2018, 6 |
+| 27.03.2018 | 01.08.2018 | § 24 | eingefügt | GS 2018, 6 |
 
 # \* Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 01.07.2013 | 01.08.2013 | Erstfassung | GS 2013, 24 |
+| § 2 Abs. 2 | 27.03.2018 | 01.08.2018 | aufgehoben | GS 2018, 6 |
+| § 7 Abs. 1, a) | 27.03.2018 | 01.08.2018 | geändert | GS 2018, 6 |
+| § 7 Abs. 1, c) | 27.03.2018 | 01.08.2018 | geändert | GS 2018, 6 |
+| § 7 Abs. 1, e) | 27.03.2018 | 01.08.2018 | geändert | GS 2018, 6 |
+| § 7 Abs. 1, f) | 27.03.2018 | 01.08.2018 | aufgehoben | GS 2018, 6 |
+| § 7 Abs. 1, g) | 27.03.2018 | 01.08.2018 | aufgehoben | GS 2018, 6 |
+| § 7 Abs. 3 | 27.03.2018 | 01.08.2018 | aufgehoben | GS 2018, 6 |
+| § 7 Abs. 4 | 27.03.2018 | 01.08.2018 | aufgehoben | GS 2018, 6 |
+| § 9 Abs. 1 | 27.03.2018 | 01.08.2018 | geändert | GS 2018, 6 |
+| § 11 Abs. 2 | 27.03.2018 | 01.08.2018 | geändert | GS 2018, 6 |
+| Titel 5. | 27.03.2018 | 01.08.2018 | eingefügt | GS 2018, 6 |
+| § 24 | 27.03.2018 | 01.08.2018 | eingefügt | GS 2018, 6 |
 
 [^1]: BGS 414.11.
 [^2]: SR 413.11.
