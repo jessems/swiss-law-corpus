@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "425.060"
 title: "Verordnung über das Aufnahmeverfahren an den Mittelschulen"
 lang: "rm"
-version: "2017-08-01"
-source: "https://www.lexfind.ch/tolv/47314/rm"
+version: "2018-08-01"
+source: "https://www.lexfind.ch/tolv/47320/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8882"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Ordinaziun davart la procedura d'admissiun a las scolas
 medias (ordinaziun d'admissiun a las scolas medias)
-dals 02-09-2008 (versiun dals 01-08-2017)
+dals 02-09-2008 (versiun dals 01-08-2018)
 
 sa basond sin l'art. 45 da la constituziun chantunala1) sco er sin l'art. 19 da la lescha
 davart las scolas medias2)
@@ -302,9 +302,8 @@ Art. 17
 La nota d'admissiun a la 3. classa gimnasiala respectivamain a la 1. classa da la
 scola media commerziala u da la scola media spezialisada vegn calculada a maun da
 l'emprim attestat da semester da la 2. classa secundara sco media arrundada sin duas
-cifras suenter il punct da las notas dals roms geografia, istorgia/instrucziun civica ed
-economica, instrucziun da la natira, furmar creativ, chant e musica sco er educaziun
-sportiva. *
+cifras suenter il punct da las notas dals roms geografia, istorgia, natira e tecnica sco
+er art figurativ e dals champs chant e musica sco er moviment e sport. *
 
 4. Object dals examens d'admissiun chantunals e valitaziun *
 Art. 18
@@ -319,6 +318,7 @@ vegnida inditgada tar l'annunzia a l'examen, en englais, en aritmetica ed en
 algebra sco er en geometria.
 2
 …*
+
 6
 
 425.060
@@ -788,6 +788,7 @@ Conclus
 27-06-2017
 27-06-2017
 27-06-2017
+19-06-2018
 
 Entrada en vigur
 01-08-2015
@@ -836,6 +837,7 @@ Entrada en vigur
 01-08-2017
 01-08-2017
 01-08-2017
+01-08-2018
 
 Element
 Art. 19 al. 1
@@ -884,6 +886,7 @@ Titel 4.
 Art. 24 al. 2
 Art. 25 al. 1
 Art. 28a
+Art. 17 al. 1
 
 Modificaziun
 midada
@@ -932,6 +935,7 @@ midada
 midada
 midada
 integraziun
+midada
 
 Publicaziun en la CUL
 2015-029
@@ -980,6 +984,7 @@ Publicaziun en la CUL
 2017-027
 2017-027
 2017-027
+2018-008
 
 11
 
@@ -1314,6 +1319,7 @@ Art. 16 al. 1
 Art. 16 al. 1
 Art. 17
 Art. 17 al. 1
+Art. 17 al. 1
 Titel 4.
 Art. 18 al. 1
 Art. 18 al. 1, 1.
@@ -1362,6 +1368,7 @@ Conclus
 09-08-2016
 30-06-2015
 30-06-2015
+19-06-2018
 27-06-2017
 30-06-2015
 12-05-2009
@@ -1410,6 +1417,7 @@ Entrada en vigur
 15-08-2016
 01-08-2015
 01-08-2015
+01-08-2018
 01-08-2017
 01-08-2015
 15-05-2009
@@ -1463,6 +1471,7 @@ midada
 midada
 midada
 midada
+midada
 aboliziun
 midada
 revisiun totala
@@ -1503,6 +1512,7 @@ Publicaziun en la CUL
 2016-017
 2015-029
 2015-029
+2018-008
 2017-027
 2015-029
 2015-029
