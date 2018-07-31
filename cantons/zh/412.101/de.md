@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "412.101"
 title: "Volksschulverordnung"
 lang: "de"
-version: "2017-08-01"
-source: "https://www.lexfind.ch/tolv/131127/de"
+version: "2018-08-01"
+source: "https://www.lexfind.ch/tolv/131130/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23319"
 format: "pdf"
 ---
@@ -45,7 +45,7 @@ bengebäude und die für den Schulunterricht erforderlichen Aussenanlagen.
 Empfehlungen über Mindestanforderungen, Richtraumflächen und weitere Erfordernisse an Schulhausanlagen.
 4 Bei der Subventionierung von besonderen Privatschulen im Sinne
 von § 72 VSG3 sind die Empfehlungen gemäss Abs. 3 verbindlich.
-1. 7. 17 - 97
+1. 7. 18 - 101
 
 1
 
@@ -68,11 +68,11 @@ Primarstufe
 (§ 6 VSG)
 
 § 5. 1 Auf der Primarstufe werden die Schülerinnen und Schüler
-wie folgt in Halbklassen oder im Teamteaching unterrichtet:22
-a. in der 1. und 3. Klasse während je acht Lektionen,
-b. in der 2. Klasse während zehn Lektionen,
-c. in der 4. Klasse während sechs Lektionen,
-d. in der 5. und 6. Klasse während je fünf Lektionen.
+wie folgt in Halbklassen oder im Teamteaching unterrichtet:23
+a. in der 1. und 2. Klasse während je zehn Lektionen,
+b. in der 3. Klasse während acht Lektionen,
+c. in der 4. und 5. Klasse während je fünf Lektionen,
+d. in der 6. Klasse während vier Lektionen.
 2 Weist eine Klasse voraussichtlich während längerer Zeit eine unterdurchschnittliche Schülerzahl auf, kann die Schulpflege den Halbklassenunterricht oder das Teamteaching verringern. Bei weniger als 16 Schülerinnen und Schülern kann darauf verzichtet werden.
 3 Die Klassen können als Jahrgangsklassen oder als mehrklassige
 Klassen gebildet werden.
@@ -145,7 +145,7 @@ a. es für sie oder ihn oder für die Lehrpersonen unzumutbar ist, dass Schulort
 die Schülerin oder der Schüler weiterhin die angestammte Klasse Abs. 3 VSG)
 besucht,
 
-1. 7. 17 - 97
+1. 7. 18 - 101
 
 3
 
@@ -240,7 +240,7 @@ Richtlinien.
 den Schulen sowie den Fachstellen in Fragen der Gesundheitsberatung, Gesundheitserziehung, Gesundheitsförderung und Prävention
 zusammen.
 
-1. 7. 17 - 97
+1. 7. 18 - 101
 
 5
 
@@ -321,7 +321,7 @@ Unterricht zu verwenden.
 3 Können die Lehrmittel nur mit technischer Ausstattung, insbesondere Informatikmitteln oder audiovisuellen Geräten, benützt werden,
 kann die Bildungsdirektion qualitative und quantitative Mindestanforderungen an die Ausstattung festlegen.
 
-1. 7. 17 - 97
+1. 7. 18 - 101
 
 7
 
@@ -380,9 +380,10 @@ Volksschulverordnung (VSV)
 § 23. 1 Für jede Klasse trägt eine Lehrperson die Gesamtverant- Verantwortung
 wortung (Klassenlehrperson). Sie erteilt in ihrer Klasse auf der Kin- für die Klasse
 26 Abs. 1
-dergartenstufe mindestens acht Wochenstunden, an der Primarstufe (§
+dergartenstufe mindestens acht, auf der Primarstufe mindestens zehn (§
 VSG)
-mindestens zehn und an der Sekundarstufe mindestens sechs Wochenlektionen.
+23
+und auf der Sekundarstufe mindestens sechs Wochenlektionen.
 2 Zwei Lehrpersonen können die Gesamtverantwortung gemeinsam übernehmen, wenn beide die Bedingungen nach Abs. 1 erfüllen.
 § 24. 1 Die Verantwortung für die Unterrichtsgestaltung und die Verantwortung
 für den UnterAufsicht liegt bei der Lehrperson, die den Unterricht erteilt.
@@ -413,7 +414,7 @@ Abweichungen für besondere Schulanlässe bleiben vorbehalten.
 über Befragungen oder über die allgemeine Elternmitwirkung.
 VSG)
 
-1. 7. 17 - 97
+1. 7. 18 - 101
 
 9
 
@@ -513,7 +514,7 @@ entscheide.
 den kognitiven Fähigkeiten sowie dem Arbeits-, Lern- und Sozialverhalten auch die persönliche Entwicklung der Schülerinnen und
 Schüler berücksichtigt.
 
-1. 7. 17 - 97
+1. 7. 18 - 101
 
 11
 
@@ -605,7 +606,7 @@ der Eltern sowie der Schülerinnen und Schüler.
 2 Die Städte Zürich und Winterthur können für ihre Schulkreise
 separate Organisationsstatuten festlegen.
 
-1. 7. 17 - 97
+1. 7. 18 - 101
 
 13
 
@@ -704,7 +705,7 @@ b. Beobachtungen des Schullebens,
 c. Einsicht in den Bericht gemäss Abs. 1 sowie weiterer Dokumente
 und Daten der Schule und Klassen,
 
-1. 7. 17 - 97
+1. 7. 18 - 101
 
 15
 
@@ -780,7 +781,7 @@ b. mit einer sinnvollen, möglichst im Zusammenhang mit der Verfehlung stehenden
 c. nach Mitteilung an die Eltern und bei Anwesenheit einer Lehrperson während der unterrichtsfreien Zeit zur Anwesenheit in der
 Schule verpflichten.
 
-1. 7. 17 - 97
+1. 7. 18 - 101
 
 17
 
@@ -871,7 +872,7 @@ ler anvertraut sind, sind dafür verantwortlich, dass diese
 a. den obligatorischen und den fakultativen Unterricht regelmässig
 und ausgeruht besuchen,
 
-1. 7. 17 - 97
+1. 7. 18 - 101
 
 19
 
@@ -964,7 +965,7 @@ b. Aufsicht
 2 Bestehen Anzeichen dafür, dass im Privatunterricht die Lernziele
 nicht erreicht werden oder andere Missstände vorliegen, kann das
 Volksschulamt Auflagen machen oder die Erteilung des Privatunterrichtes untersagen.16
-1. 7. 17 - 97
+1. 7. 18 - 101
 
 21
 
@@ -1046,8 +1047,10 @@ Kraft seit 1. August 2016.
 In Kraft seit 1. August 2016.
 22 Fassung gemäss RRB vom 18. März 2015 (OS 71, 77; ABl 2015-03-27). In Kraft
 seit 1. August 2017.
+23 Fassung gemäss RRB vom 22. November 2017 (OS 73, 72; ABl 2017-12-01).
+In Kraft seit 1. August 2018.
 7
 
-1. 7. 17 - 97
+1. 7. 18 - 101
 
 23
