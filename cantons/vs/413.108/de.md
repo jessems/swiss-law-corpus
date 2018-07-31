@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "413.108"
 title: "Reglement über die Fachmittelschulen"
 lang: "de"
-version: "2008-09-01"
-source: "https://www.lexfind.ch/tolv/94203/de"
+version: "2018-08-01"
+source: "https://www.lexfind.ch/tolv/94205/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18700"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Reglement
 über die Fachmittelschulen
-vom 03.06.2008 (Stand 01.09.2008)
+vom 03.06.2008 (Stand 01.08.2018)
 
 Der Staatsrat des Kantons Wallis
 eingesehen das Gesetz über das öffentliche Unterrichtswesen vom 4. Juli
@@ -57,22 +57,21 @@ die Persönlichkeitsentwicklung durch Stärkung der Sozial- und Selbstkompetenz 
 
 413.108
 c)
-d)
-e)
-
 berufsfeldbezogene Fächer anbietet;
+d)
 die Schritte für die Berufswahl begleitet;
-auf Studiengänge der Höheren Fachschulen (HF), der Fachhochschulen (HES-SO) und der pädagogischen Hochschule (PH) vorbereitet.
-
+e) * auf Studiengänge der Höheren Fachschulen (HF), der Fachhochschulen (HES-SO) und der pädagogischen Hochschule (PH) vorbereitet;
+f) * den Zugang zur Passerelle Dubs ermöglicht.
 Art. 3
 
-Ausbildungsgänge
+Berufsfelder *
 
-Die Fachmittelschulen schlagen folgende Ausbildungsgänge vor: Gesundheit, Soziales und Pädagogik.
+Die Fachmittelschulen schlagen folgende Berufsfelder vor: Gesundheit,
+Soziale Arbeit und Pädagogik. *
 1
 
-Die Schulen können Ausbildungsgänge zusammenschliessen, welche in
-höchstens zwei Berufsbereichen zum gleichen Zertifikat führen.
+Die Schulen können Lehrgänge, die zu einem Abschluss führen, zusammenlegen, wobei maximal zwei Berufsfelder zusammengeführt werden dürfen, so namentlich: "Soziale Arbeit und Pädagogik" sowie "Gesundheit und
+Pädagogik". *
 2
 
 Der Staatsrat kann die Einrichtung von weiteren Ausbildungsgängen zulassen, die durch das Reglement der EDK über die Anerkennung der
@@ -88,14 +87,14 @@ der Fachmaturität aus, die durch den Kanton Wallis und die EDK anerkannt
 sind.
 1
 
-Das Zeugnis der Fachmaturität kann durch Bestehen des Ausweises der
-FMS erlangt werden, und zwar nach Erfüllen von spezifischen Bedingungen
-des gewählten Fachbereiches.
+Das Zeugnis der Fachmaturität kann nach Bestehen des Ausweises der
+FMS erlangt werden und zwar nach Erfüllen von spezifischen Bedingungen
+des gewählten Fachbereiches. Das Departement kann zusätzliche Aufnahmebedingungen für die Fachmaturitätslehrgänge festlegen. *
 2
 
+Die Fachmaturität wird durch spezifische Richtlinien des Departements
+geregelt. *
 3
-
-Die Fachmaturität wird durch ein spezifisches Reglement geregelt.
 
 Art. 5
 
@@ -104,24 +103,25 @@ Anerkannte FMS
 Der Kanton Wallis und die EDK anerkennen die Ausweise folgender Schulen:
 1
 
-a)
+a) *
 b)
 c)
 d)
-e)
 2
 
-2
-
-Handels- und Fachmittelschule Sankt Ursula (HFMS) von Brig-Glis;
+Oberwalliser Mittelschule St. Ursula (OMS) von Brig-Glis;
 Handels- und Fachmittelschule (ECCG) von Siders;
 Handels- und Fachmittelschule (ECCG) von Sitten;
 Handels- und Fachmittelschule (ECCG) von Martigny;
+
+413.108
+e)
+2
+
 Handels- und Fachmittelschule (ECCG) von Monthey.
 
 Diese Liste kann durch den Staatsrat abgeändert werden.
 
-413.108
 Art. 6
 
 Unterrichtssprache
@@ -152,9 +152,11 @@ Der Lehrplan für den Erwerb des Fachmittelschulausweises stützt sich auf
 den Rahmenlehrplan (RLP) der EDK und umfasst die Fächer der Lernbereiche im Rahmen der Allgemeinbildung und die Fächer der Berufsfelder.
 1
 
+Die Ausbildung wird in einem Lehrplan geregelt, den die Dienststelle für
+Unterrichtswesen (nachfolgend: Dienststelle) verfasst und der sich auf den
+von der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren
+(EDK) verfassten Rahmenlehrplan für die Fachmittelschulen stützt. *
 2
-
-Die Ausbildung wird durch den Staatsrat angenommen.
 
 Art. 9
 
@@ -168,6 +170,9 @@ Sport erhalten die Schüler eine vertiefte Allgemeinbildung vermittelt.
 Jedem der Lernbereiche werden bestimmte Grundlagenfächer zugeordnet, die je nach Fach während einem, zwei oder drei Jahren besucht werden.
 2
 
+3
+
+413.108
 Art. 10
 
 Berufsfeldbezogener Unterricht
@@ -176,9 +181,6 @@ Der berufsfeldbezogene Unterricht ermöglicht eine Auseinandersetzung
 mit allgemeinen Gegebenheiten der Berufssituation.
 1
 
-3
-
-413.108
 Art. 11
 
 Praktikum
@@ -205,8 +207,8 @@ Die persönliche Arbeit wird mit einer Note bewertet, die als Fach auf dem
 Ausweis aufgeführt wird.
 3
 
-Das Ausführen und die Bewertung der persönlichen Arbeit wird durch
-Richtlinien des Departements geregelt.
+Die Ausführung und die Bewertung der persönlichen Arbeit werden durch
+Richtlinien der Dienststelle geregelt. *
 4
 
 3 Aufnahme und Übertritte
@@ -214,12 +216,17 @@ Art. 13
 
 Aufnahme
 
-Nach der dritten Orientierungsschule kann der Schüler in die FMS eintreten, gemäss den Bestimmungen des Artikels 22 des Gesetzes über die Orientierungsschule vom 13. Mai 1987.
+Nach der dritten Orientierungsschule (11OS) kann die Schülerin oder der
+Schüler gemäss den Bestimmungen des Artikels 67 des Gesetzes über die
+Orientierungsschule vom 10. September 2009 in die FMS eintreten. *
 1
 
 Hat ein Schüler die erste Klasse eines anerkannten Gymnasiums bestanden, kann er in das erste Jahr der FMS aufgenommen werden.
 2
 
+4
+
+413.108
 Art. 14
 
 Sonderfälle für die Aufnahme
@@ -229,9 +236,6 @@ eine angemessene Ausbildung verfügen, werden unter der Kontrolle des
 Departements aufgrund der Ergebnisse einer Prüfung oder einer Gesamt beurteilung aufgenommen.
 1
 
-4
-
-413.108
 Art. 15
 
 Übertritte
@@ -284,6 +288,9 @@ höchstens drei Fächer unter der Note 4;
 die Summe der Abweichungen der Noten unter vier ist nicht grösser
 als 2 Punkte.
 
+5
+
+413.108
 Die beiden Semester werden je zur Hälfte bei der Berechnung der Jahresnoten berücksichtigt.
 2
 
@@ -291,9 +298,6 @@ Die beiden Semester werden je zur Hälfte bei der Berechnung der Jahresnoten ber
 
 Ein Schüler kann die gleiche Klasse nur einmal wiederholen.
 
-5
-
-413.108
 5 Prüfungen für den Fachmittelschulausweis
 Art. 19
 
@@ -311,15 +315,13 @@ Art. 20
 
 Anmeldung zu den Prüfungen
 
-Die Kandidaten müssen entsprechend den internen Weisungen des Departements bei ihrer Schulleitung hinterlegen:
+Die Kandidatinnen und Kandidaten müssen entsprechend den internen
+Richtlinien des Departements bei ihrer Schulleitung eine Bestätigung der
+bezahlten Einschreibegebühr hinterlegen. *
 1
 
-a)
-b)
-
-ein schriftliches Gesuch um Zulassung zur Prüfung gemäss offiziellem Anmeldeformular;
-eine Bestätigung, dass sie die Einschreibegebühr bezahlt haben.
-
+a) * …
+b) * …
 Art. 21
 
 Überwachung der Prüfungen
@@ -345,13 +347,13 @@ Die Durchführung und die Beaufsichtigung der Prüfungen obliegen der
 entsprechenden Schuldirektion unter der Kontrolle des Departements.
 1
 
+6
+
+413.108
 Die Prüfungen für den Fachmittelschulausweis finden grundsätzlich am
 Ende des Schuljahres statt. Die Daten müssen vom Departement genehmigt werden.
 2
 
-6
-
-413.108
 Falls es die Umstände rechtfertigen, kann das Departement, auf Vorschlag der Schuldirektion, eine aussergewöhnliche Prüfungssession organisieren.
 3
 
@@ -364,7 +366,7 @@ a)
 b)
 c)
 d)
-e)
+e) *
 
 2
 
@@ -372,11 +374,10 @@ Sprache I;
 Sprache II;
 Englisch;
 Mathematik;
-Berufsfel:
-1.
-Psychologie für das Berufsfeld "Soziales und Pädagogik",
-2.
-Chemie für das Berufsfeld "Gesundheit und Pädagogik".
+das Fach:
+1. * Soziales Projekt für das Berufsfeld Soziale Arbeit,
+2. * Chemie für das Berufsfeld Gesundheit,
+3. * Psychologie und Pädagogik für das Berufsfeld Soziale Arbeit.
 
 Dem Kandidaten stehen zur Verfügung:
 
@@ -398,33 +399,30 @@ Die mündlichen Prüfungen erstrecken sich über folgende Fächer:
 a)
 b)
 c)
-d)
+d) *
 
 Sprache I;
 Sprache II;
 Englisch;
-Berufsfeld:
-1.
-Wirtschaft/Recht und Soziologie für das Berufsfeld "Soziales
-und Pädagogik",
-2.
-Biologie und Soziologie für das Berufsfeld "Gesundheit und Pädagogik".
+das Fach:
+1. * Wirtschaft und Gesellschaft für das Berufsfeld Soziale Arbeit,
+2. * Biologie für das Berufsfeld Gesundheit,
+3. * Soziologie für das Berufsfeld Pädagogik.
 
-Jeder Kandidat verfügt über zehn bis 15 Minuten für jedes Fach, während
-derer sich der folgende Kandidat vorbereitet.
+Für jedes Fach verfügen alle Kandidaten über 10 bis 15 Minuten Vorbereitungszeit und 10 bis 15 Minuten Prüfungszeit. *
 2
-
-Art. 25
-
-Hilfsmittel
-
-Die bewilligten Hilfsmittel bei den Prüfungen werden vom Departement
-bestimmt.
-1
 
 7
 
 413.108
+Art. 25
+
+Hilfsmittel
+
+Die bewilligten Hilfsmittel bei den Prüfungen werden von der Dienststelle
+bestimmt. *
+1
+
 Art. 26
 
 Verzicht während den Prüfungen
@@ -477,6 +475,9 @@ Mittelschulkommission weiter. Diese legt die Massnahme fest, die vom Ausschuss v
 gehen kann.
 2
 
+8
+
+413.108
 Während der schriftlichen Prüfungen ist es den Kandidaten verboten, den
 Saal zu verlassen.
 3
@@ -485,9 +486,6 @@ Die Bestimmungen dieses Artikels und die Liste der bewilligten Hilfsmittel
 werden den Kandidaten vor den Prüfungen ausdrücklich mitgeteilt.
 4
 
-8
-
-413.108
 Art. 29
 
 Anwesenheit von Drittpersonen
@@ -543,23 +541,23 @@ folgende Angaben:
 1
 
 a)
+
+die Bezeichnung der Schule und des Standortkantons der Schule;
+9
+
+413.108
 b)
 c)
 d)
 e)
+f)
+g)
 
-die Bezeichnung der Schule und des Standortkantons der Schule;
 den Vermerk des oder der gewählten Berufsfelder;
 die persönlichen Angaben des Absolventen des Ausweises;
 den Vermerk gesamtschweizerisch anerkannter Fachmittelschulausweis;
 die Bewertung der Fächer der Allgemeinbildung und jener unter Artikel
 3 Absatz 1 oder Absatz 3 definierten Berufsfelder;
-9
-
-413.108
-f)
-g)
-
 der Titel und die Evaluation der persönlichen Arbeit;
 die Unterschrift der Schuldirektion und der zuständigen kantonalen
 Behörde sowie Ort und Datum.
@@ -569,40 +567,31 @@ Art. 33
 
 Fächer, die auf dem Ausweis aufgeführt sind
 
-Allgemeinbildung: Es werden in folgenden Fächern Noten gegeben:
+Allgemeinbildung: es werden in folgenden Fächern Noten gegeben: *
 
 a)
-b)
-c)
-d)
+b) *
+c) *
+d) *
 e)
 f)
 
 Sprachen und Kommunikation: Sprache I, Sprache II, Englisch;
-Mathematik und Naturwissenschaften: Mathematik, Biologie oder Naturwissenschaften;
-Sozialwissenschaften: Psychologie, Soziologie, Geschichte;
-Musische Aktivitäten und Sport: Sport, künstlerische Tätigkeit;
+Lernbereich Mathematik und Naturwissenschaften: Mathematik;
+Lernbereich Sozialwissenschaften: Geschichte;
+Lernbereich Musische Aktivitäten und Sport: Sport;
 Persönliche Arbeit;
 Freifach der Schule.
 
 Ausbildung im Zusammenhang mit den Berufsfeldern: es werden in folgenden Fächern Noten gegeben:
 2
 
-a)
-b)
+a) * für die Berufsfelder Soziale Arbeit und Pädagogik: Wirtschaft und Gesellschaft, Soziales Projekt; Biowissenschaften, Kunsterziehung,
+Psychologie und Pädagogik, Soziologie;
+b) * für die Berufsfelder Gesundheit und Pädagogik: Chemie, Physik, Biologie, Psychologie und Pädagogik, Soziologie.
+Art. 34 *
 
-Für das Berufsfeld "Soziales und Pädagogik": Wirtschaft und Recht,
-soziales Projekt;
-Für das Berufsfeld "Gesundheit und Pädagogik": Chemie, Physik.
-
-Art. 34
-
-Protokoll, das dem Ausweis beiliegt
-
-Das Protokoll, das dem Ausweis beiliegt, enthält den Namen des Schülers
-und die Unterschrift des Schuldirektors. Es bestätigt die Jahresnoten und
-jene der Abschlussprüfungen, die gemäss Artikel 33.
-1
+…
 
 6 Rekursverfahren
 Art. 35
@@ -612,18 +601,19 @@ Rekurs
 Die Entscheide über Nichtbeförderung oder Misserfolg fallen in die Zuständigkeit des Departements; dagegen kann innert 30 Tagen beim Staatsrat Beschwerde erhoben werden.
 1
 
+10
+
+413.108
 2
 
 Gegenstand einer Beschwerde können Entscheide sein über:
 
 a)
 b)
-10
 
 die Zulassung zu den Schlussprüfungen;
 die Massnahmen im Falle eines Betruges.
 
-413.108
 7 Übergangs- und Schlussbestimmungen
 Art. 36
 
@@ -650,6 +640,11 @@ Misserfolg bei den Abschlussprüfungen für Schüler, die dem Reglement
 vom 30. Januar 2002 unterliegen.
 3
 
+T1 Übergangsbestimmung der Änderung vom 28.02.2018 *
+Art. T1-1 *
+Schülerinnen und Schüler, welche ihre Studien vor Inkrafttreten des vorliegenden Reglements begonnen haben, bleiben den Bestimmungen des Reglements vom 3. Juni 2008 unterworfen.
+1
+
 11
 
 413.108
@@ -657,37 +652,427 @@ vom 30. Januar 2002 unterliegen.
 Änderungstabelle - Nach Beschluss
 Beschluss
 03.06.2008
-
-12
+28.02.2018
+28.02.2018
+28.02.2018
+28.02.2018
+28.02.2018
+28.02.2018
+28.02.2018
+28.02.2018
+28.02.2018
+28.02.2018
+28.02.2018
+28.02.2018
+28.02.2018
+28.02.2018
+28.02.2018
+28.02.2018
 
 Inkrafttreten
 01.09.2008
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+
+28.02.2018
+
+01.08.2018
+
+28.02.2018
+
+01.08.2018
+
+28.02.2018
+28.02.2018
+
+01.08.2018
+01.08.2018
+
+28.02.2018
+
+01.08.2018
+
+28.02.2018
+
+01.08.2018
+
+28.02.2018
+28.02.2018
+28.02.2018
+28.02.2018
+28.02.2018
+28.02.2018
+28.02.2018
+28.02.2018
+28.02.2018
+28.02.2018
+28.02.2018
+
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+
+12
 
 Element
 Erlass
+Art. 2 Abs. 1, e)
+Art. 2 Abs. 1, f)
+Art. 3
+Art. 3 Abs. 1
+Art. 3 Abs. 2
+Art. 4 Abs. 2
+Art. 4 Abs. 3
+Art. 5 Abs. 1, a)
+Art. 8 Abs. 2
+Art. 12 Abs. 4
+Art. 13 Abs. 1
+Art. 20 Abs. 1
+Art. 20 Abs. 1, a)
+Art. 20 Abs. 1, b)
+Art. 23 Abs. 1, e)
+Art. 23 Abs. 1, e),
+1.
+Art. 23 Abs. 1, e),
+2.
+Art. 23 Abs. 1, e),
+3.
+Art. 24 Abs. 1, d)
+Art. 24 Abs. 1, d),
+1.
+Art. 24 Abs. 1, d),
+2.
+Art. 24 Abs. 1, d),
+3.
+Art. 24 Abs. 2
+Art. 25 Abs. 1
+Art. 33 Abs. 1
+Art. 33 Abs. 1, b)
+Art. 33 Abs. 1, c)
+Art. 33 Abs. 1, d)
+Art. 33 Abs. 2, a)
+Art. 33 Abs. 2, b)
+Art. 34
+Titel T1
+Art. T1-1
 
 Änderung
 Erstfassung
+geändert
+eingefügt
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+geändert
+geändert
 
 Quelle Publikation
 BO/Abl. 24/2008
+BO/Abl. 10/2018
+BO/Abl. 10/2018
+BO/Abl. 10/2018
+BO/Abl. 10/2018
+BO/Abl. 10/2018
+BO/Abl. 10/2018
+BO/Abl. 10/2018
+BO/Abl. 10/2018
+BO/Abl. 10/2018
+BO/Abl. 10/2018
+BO/Abl. 10/2018
+BO/Abl. 10/2018
+BO/Abl. 10/2018
+BO/Abl. 10/2018
+BO/Abl. 10/2018
+BO/Abl. 10/2018
+
+geändert
+
+BO/Abl. 10/2018
+
+eingefügt
+
+BO/Abl. 10/2018
+
+geändert
+geändert
+
+BO/Abl. 10/2018
+BO/Abl. 10/2018
+
+geändert
+
+BO/Abl. 10/2018
+
+eingefügt
+
+BO/Abl. 10/2018
+
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+eingefügt
+eingefügt
+
+BO/Abl. 10/2018
+BO/Abl. 10/2018
+BO/Abl. 10/2018
+BO/Abl. 10/2018
+BO/Abl. 10/2018
+BO/Abl. 10/2018
+BO/Abl. 10/2018
+BO/Abl. 10/2018
+BO/Abl. 10/2018
+BO/Abl. 10/2018
+BO/Abl. 10/2018
 
 413.108
 
 Änderungstabelle - Nach Artikel
 Element
 Erlass
+Art. 2 Abs. 1, e)
+Art. 2 Abs. 1, f)
+Art. 3
+Art. 3 Abs. 1
+Art. 3 Abs. 2
+Art. 4 Abs. 2
+Art. 4 Abs. 3
+Art. 5 Abs. 1, a)
+Art. 8 Abs. 2
+Art. 12 Abs. 4
+Art. 13 Abs. 1
+Art. 20 Abs. 1
+Art. 20 Abs. 1, a)
+Art. 20 Abs. 1, b)
+Art. 23 Abs. 1, e)
+Art. 23 Abs. 1, e),
+1.
+Art. 23 Abs. 1, e),
+2.
+Art. 23 Abs. 1, e),
+3.
+Art. 24 Abs. 1, d)
+Art. 24 Abs. 1, d),
+1.
+Art. 24 Abs. 1, d),
+2.
+Art. 24 Abs. 1, d),
+3.
+Art. 24 Abs. 2
+Art. 25 Abs. 1
+Art. 33 Abs. 1
+Art. 33 Abs. 1, b)
+Art. 33 Abs. 1, c)
+Art. 33 Abs. 1, d)
+Art. 33 Abs. 2, a)
+Art. 33 Abs. 2, b)
+Art. 34
+Titel T1
+Art. T1-1
 
 Beschluss
 03.06.2008
+28.02.2018
+28.02.2018
+28.02.2018
+28.02.2018
+28.02.2018
+28.02.2018
+28.02.2018
+28.02.2018
+28.02.2018
+28.02.2018
+28.02.2018
+28.02.2018
+28.02.2018
+28.02.2018
+28.02.2018
+28.02.2018
 
 Inkrafttreten
 01.09.2008
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
 
 Änderung
 Erstfassung
+geändert
+eingefügt
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+geändert
+geändert
 
 Quelle Publikation
 BO/Abl. 24/2008
+BO/Abl. 10/2018
+BO/Abl. 10/2018
+BO/Abl. 10/2018
+BO/Abl. 10/2018
+BO/Abl. 10/2018
+BO/Abl. 10/2018
+BO/Abl. 10/2018
+BO/Abl. 10/2018
+BO/Abl. 10/2018
+BO/Abl. 10/2018
+BO/Abl. 10/2018
+BO/Abl. 10/2018
+BO/Abl. 10/2018
+BO/Abl. 10/2018
+BO/Abl. 10/2018
+BO/Abl. 10/2018
+
+28.02.2018
+
+01.08.2018
+
+geändert
+
+BO/Abl. 10/2018
+
+28.02.2018
+
+01.08.2018
+
+eingefügt
+
+BO/Abl. 10/2018
+
+28.02.2018
+28.02.2018
+
+01.08.2018
+01.08.2018
+
+geändert
+geändert
+
+BO/Abl. 10/2018
+BO/Abl. 10/2018
+
+28.02.2018
+
+01.08.2018
+
+geändert
+
+BO/Abl. 10/2018
+
+28.02.2018
+
+01.08.2018
+
+eingefügt
+
+BO/Abl. 10/2018
+
+28.02.2018
+28.02.2018
+28.02.2018
+28.02.2018
+28.02.2018
+28.02.2018
+28.02.2018
+28.02.2018
+28.02.2018
+28.02.2018
+28.02.2018
+
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+eingefügt
+eingefügt
+
+BO/Abl. 10/2018
+BO/Abl. 10/2018
+BO/Abl. 10/2018
+BO/Abl. 10/2018
+BO/Abl. 10/2018
+BO/Abl. 10/2018
+BO/Abl. 10/2018
+BO/Abl. 10/2018
+BO/Abl. 10/2018
+BO/Abl. 10/2018
+BO/Abl. 10/2018
 
 13

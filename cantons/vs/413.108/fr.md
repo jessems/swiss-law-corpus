@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "413.108"
 title: "Reglement über die Fachmittelschulen"
 lang: "fr"
-version: "2008-09-01"
-source: "https://www.lexfind.ch/tolv/94203/fr"
+version: "2018-08-01"
+source: "https://www.lexfind.ch/tolv/94205/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18700"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Règlement
 de l'école de culture générale
-du 03.06.2008 (état 01.09.2008)
+du 03.06.2008 (état 01.08.2018)
 
 Le Conseil d'Etat du canton du Valais
 vu la loi sur l'instruction publique du 4 juillet 1962;
@@ -58,22 +58,23 @@ favorisent le développement de la personnalité en renforçant les compétences
 
 413.108
 c)
-d)
-e)
 
 offrent des disciplines en relation avec divers domaines professionnels;
+d)
 accompagnent la démarche du choix d'une profession;
-préparent aux filières d'études des écoles spécialisées (ES), des
-Hautes écoles spécialisées (HES) et des Hautes écoles pédagogiques (HEP).
-
+e) * préparent aux filières d'études des écoles spécialisées (ES), des
+Hautes écoles spécialisées (HES) et des Hautes écoles pédagogiques (HEP);
+f) * permettent l’accès à la passerelle Dubs.
 Art. 3
 
-Filières
+Domaines *
 
-Les écoles de culture générale proposent les filières suivantes: santé, social et pédagogie.
+Les écoles de culture générale proposent les domaines suivants: santé,
+travail social et pédagogie. *
 1
 
-Les écoles peuvent regrouper des filières qui aboutissent à une certification dans deux domaines professionnels au maximum.
+Les écoles peuvent regrouper des filières qui aboutissent à une certification dans deux domaines professionnels au maximum, notamment les deux
+options suivantes: "Travail social et Pédagogie" ainsi que "Santé et Pédagogie". *
 2
 
 Le Conseil d'Etat peut autoriser la mise sur pied des autres filières
@@ -90,38 +91,38 @@ Les ECG délivrent un certificat de culture générale et un certificat de matur
 
 Le certificat de maturité spécialisée peut être obtenu après la réussite du
 certificat de culture générale en répondant aux exigences spécifiques du
-domaine choisi.
+domaine choisi. Le département peut fixer des conditions supplémentaires
+d’admission à la maturité spécialisée. *
 2
 
+La maturité spécialisée fait l’objet de directives spécifiques du département. *
 3
-
-La maturité spécialisée fait l'objet d'un règlement spécifique.
 
 Art. 5
 1
 
+Etablissements reconnus
+
 L'Etat du Valais et la CDIP reconnaissent le certificat délivré par:
 
-a)
+a) * la Oberwalliser Mittelschule St. Ursula (OMS) de Brig-Glis;
 b)
+l'Ecole de commerce et de culture générale (ECCG) de Sierre;
 c)
+l'Ecole de commerce et de culture générale (ECCG) de Sion;
+
+2
+
+413.108
 d)
 e)
 2
 
-2
-
-Etablissements reconnus
-
-la Handels- und Fachmittelschule Sankt Ursula (HFMS) de Brig-Glis;
-l'Ecole de commerce et de culture générale (ECCG) de Sierre;
-l'Ecole de commerce et de culture générale (ECCG) de Sion;
 l'Ecole de commerce et de culture générale (ECCG) de Martigny;
 l'Ecole de commerce et de culture générale (ECCG) de Monthey.
 
 Cette liste peut être modifiée par le Conseil d'Etat.
 
-413.108
 Art. 6
 
 Langue d'enseignement
@@ -157,8 +158,8 @@ sur le plan d'études cadre (PEC) de la CDIP et comprend les disciplines de
 la formation générale et celles des domaines professionnels.
 1
 
-La formation est régie par un plan d'études approuvé par le Conseil
-d'Etat.
+La formation est régie par un plan d'études édicté par le Service de l’enseignement (ci-après: le service) et qui tient compte du plan d’études cadre
+des écoles de culture générale édicté par la Conférence suisse des directeurs cantonaux de l’instruction publique (CDIP). *
 2
 
 Art. 9
@@ -169,14 +170,14 @@ Les élèves bénéficient d'une formation générale approfondie dans les
 quatre domaines d'études suivants: langue et communication, mathématiques et sciences expérimentales, sciences humaines ainsi qu'activités artistiques et sport.
 1
 
+3
+
+413.108
 A chaque domaine d'études correspondent des disciplines fondamentales
 déterminées qui, selon la matière, doivent être suivies pendant un, deux ou
 trois ans.
 2
 
-3
-
-413.108
 Art. 10
 
 Enseignement des disciplines en relation avec des domaines
@@ -213,7 +214,7 @@ Le travail personnel fait l'objet d'une note figurant en tant que discipline
 sur le certificat.
 3
 
-L'accomplissement et l'évaluation du travail personnel font l'objet de directives du département.
+L'accomplissement et l'évaluation du travail personnel font l'objet de directives du service. *
 4
 
 3 Admissions et transferts
@@ -221,18 +222,19 @@ Art. 13
 
 Admission
 
-Au terme de la troisième année du cycle d'orientation, l'élève peut accéder à l'ECG aux conditions fixées à l'article 22 de la loi concernant le cycle
-d'orientation du 13 mai 1987.
+Au terme de la troisième année du cycle d'orientation (11CO), l'élève peut
+accéder à l'ECG aux conditions fixées à l'article 67 de la loi concernant le
+cycle d'orientation du 10 septembre 2009. *
 1
 
+4
+
+413.108
 Au terme de la première année d'études dans un établissement officiel
 préparant à la maturité gymnasiale, l'élève promu peut entrer en première
 année de l'ECG.
 2
 
-4
-
-413.108
 Art. 14
 
 Cas spéciaux d'admission
@@ -286,19 +288,20 @@ conditions cumulatives suivantes:
 
 a)
 b)
-c)
 
 un total de points égal au nombre de branches enseignées fois 4;
 trois branches inférieures à 4.0 au maximum;
+5
+
+413.108
+c)
+
 la somme des écarts des notes inférieures à 4.0 n'est pas supérieure
 à 2 points.
 
 Les deux semestres concourent dans la même proportion à la détermination de la promotion annuelle.
 2
 
-5
-
-413.108
 3
 
 L'élève ne peut répéter qu'une fois la même année de programme.
@@ -321,16 +324,12 @@ Art. 20
 
 Inscription à l'examen
 
-Les candidats doivent déposer auprès de la direction de leur école,
-conformément aux directives du département:
+Pour être admis aux examens finaux, les candidats doivent s’acquitter de
+la finance d’inscription conformément aux directives du département. *
 1
 
-a)
-b)
-
-une demande écrite d'admission à l'examen selon formulaire d'inscription officielle;
-une attestation de paiement de la finance d'inscription.
-
+a) * …
+b) * …
 Art. 21
 
 Supervision des examens
@@ -355,12 +354,12 @@ L'organisation et la surveillance des examens incombent à la direction de
 chaque école sous le contrôle du département.
 1
 
-La session d'examens de certificat a lieu en règle générale à la fin de l'année scolaire. Les dates doivent être soumises à l'approbation du département.
-2
-
 6
 
 413.108
+La session d'examens de certificat a lieu en règle générale à la fin de l'année scolaire. Les dates doivent être soumises à l'approbation du département.
+2
+
 Si des circonstances le justifient, le département peut, sur proposition de
 la direction de l'école, organiser une session extraordinaire.
 3
@@ -374,7 +373,7 @@ a)
 b)
 c)
 d)
-e)
+e) *
 
 2
 
@@ -382,11 +381,10 @@ la langue I;
 la langue II;
 l'anglais;
 les mathématiques;
-l'option:
-1.
-la psychologie pour l'option "social et pédagogie",
-2.
-la chimie pour l'option "santé et pédagogie".
+la branche:
+1. * projet social pour le domaine travail social,
+2. * chimie pour le domaine santé,
+3. * psychologie et pédagogie pour le domaine pédagogie.
 
 Il est accordé au candidat:
 
@@ -408,30 +406,29 @@ Les examens oraux portent sur les disciplines suivantes:
 a)
 b)
 c)
-d)
+d) *
 
 la langue I;
 la langue II;
 l'anglais;
-l'option:
-1.
-l'économie/droit et la sociologie pour l'option "social et pédagogie",
-2.
-la biologie et la sociologie pour l'option "santé et pédagogie".
+la branche:
+1. * économie et société pour le domaine travail social,
+2. * biologie pour le domaine santé,
+3. * sociologie pour le domaine pédagogie.
 
-Chaque candidat dispose de dix à 15 minutes pour chaque branche, durant lesquelles le candidat suivant se prépare.
+Pour chaque branche, le candidat dispose de 10 à 15 minutes de préparation et 10 à 15 minutes d’examen. *
 2
-
-Art. 25
-
-Moyens auxiliaires
-
-Les moyens auxiliaires autorisés aux examens sont fixés par le département.
-1
 
 7
 
 413.108
+Art. 25
+1
+
+Moyens auxiliaires
+
+Les moyens auxiliaires autorisés aux examens sont fixés par le service. *
+
 Art. 26
 
 Abandon en cours d'examen
@@ -486,14 +483,14 @@ perte de tout droit au certificat.
 
 3
 
+8
+
 Pendant les examens écrits, il est interdit aux candidats de quitter la salle.
 
+413.108
 Les dispositions du présent article et la liste des moyens auxiliaires autorisés sont expressément communiquées aux candidats avant la session.
 4
 
-8
-
-413.108
 Art. 29
 
 Présence de tiers
@@ -548,22 +545,24 @@ Le certificat de l'ECG, délivré par le département, porte les indications sui
 a)
 b)
 c)
-d)
-e)
 
 la dénomination de l'école et du canton où l'école a son siège;
 la mention du ou des domaines professionnels choisis;
 les données personnelles du ou de la titulaire du certificat;
+
+9
+
+413.108
+d)
+e)
+
+f)
+g)
+
 la mention de la reconnaissance à l'échelon national du certificat de
 l'école de culture générale;
 l'appréciation des disciplines de la formation générale et de celles en
 relation avec le ou les domaines professionnels définis à l'article 3 alinea 1 ou alinea 3;
-9
-
-413.108
-f)
-g)
-
 le sujet et l'évaluation du travail personnel;
 la signature de la direction de l'école et de l'instance cantonale compétente ainsi que le lieu et la date.
 
@@ -571,41 +570,28 @@ Art. 33
 
 Disciplines figurant sur le certificat
 
-Formation générale: Une note est attribuée à chacune des branches suivantes:
+Formation générale: une note est attribuée à chacune des branches suivantes: *
 1
 
 a)
-b)
-c)
-d)
-e)
-f)
-
 domaine langues et communication: langue I, langue II, anglais;
-domaine des mathématiques et des sciences naturelles: mathématiques, biologie ou sciences naturelles;
-domaine des sciences humaines: psychologie, sociologie, histoire;
-domaine des activités artistiques et du sport: éducation physique,
-éducation artistique;
+b) * domaine des mathématiques et des sciences expérimentales: mathématiques;
+c) * domaine des sciences humaines: histoire;
+d) * domaine des activités artistiques et du sport: éducation physique;
+e)
 travail personnel;
+f)
 branche à option d'école.
-
 Formation en lien avec les domaines professionnels: une note est attribuée à chacune des branches suivantes:
 2
 
-a)
-b)
+a) * option travail social et pédagogie: économie et société, projet social,
+sciences de la vie, éducation artistique, psychologie et pédagogie, sociologie;
+b) * option santé et pédagogie: chimie, physique, biologie, psychologie et
+pédagogie, sociologie.
+Art. 34 *
 
-option "social et pédagogie": économie et droit, projet social;
-option "santé et pédagogie": chimie, physique.
-
-Art. 34
-
-Procès-verbal accompagnant le certificat
-
-Le procès-verbal qui accompagne le certificat contient le nom de l'élève et
-la signature du directeur de l'école. Il fait état des notes annuelles et de
-celles des examens finaux obtenues selon l'article 33.
-1
+…
 
 6 Procédure de recours
 Art. 35
@@ -617,18 +603,19 @@ de l'autorité du département et sont susceptibles de recours au Conseil
 d'Etat dans les 30 jours.
 1
 
+10
+
+413.108
 2
 
 Peuvent aussi faire l'objet de recours les décisions concernant:
 
 a)
 b)
-10
 
 l'admission à l'examen final;
 les sanctions en cas de fraude.
 
-413.108
 7 Dispositions transitoires et finales
 Art. 36
 
@@ -655,19 +642,19 @@ d'échec aux examens finaux pour les élèves soumis au règlement du 30
 janvier 2002.
 3
 
+T1 Disposition transitoire de la modification du 28.02.2018 *
+Art. T1-1 *
+Les élèves ayant commencé leurs études avant l'entrée en vigueur de la
+présente modification restent soumis jusqu’à la fin de leur cursus aux dispositions du règlement de l’école de culture générale du 3 juin 2008 dans
+sa teneur au 31 juillet 2018.
+1
+
 11
 
 413.108
 
 Tableau des modifications par date de décision
 Décision
-03.06.2008
-
-12
-
-Entrée en
-vigueur
-01.09.2008
 
 Elément
 
@@ -675,12 +662,189 @@ Modification
 
 Source publication
 
+03.06.2008
+
+Entrée en
+vigueur
+01.09.2008
+
 Acte législatif
+
+BO/Abl. 24/2008
+
+28.02.2018
+28.02.2018
+28.02.2018
+28.02.2018
+28.02.2018
+28.02.2018
+28.02.2018
+28.02.2018
+28.02.2018
+28.02.2018
+28.02.2018
+28.02.2018
+28.02.2018
+28.02.2018
+28.02.2018
+28.02.2018
+28.02.2018
+28.02.2018
+28.02.2018
+28.02.2018
+28.02.2018
+28.02.2018
+28.02.2018
+28.02.2018
+28.02.2018
+28.02.2018
+28.02.2018
+28.02.2018
+28.02.2018
+28.02.2018
+28.02.2018
+28.02.2018
+28.02.2018
+
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+
+Art. 2 al. 1, e)
+Art. 2 al. 1, f)
+Art. 3
+Art. 3 al. 1
+Art. 3 al. 2
+Art. 4 al. 2
+Art. 4 al. 3
+Art. 5 al. 1, a)
+Art. 8 al. 2
+Art. 12 al. 4
+Art. 13 al. 1
+Art. 20 al. 1
+Art. 20 al. 1, a)
+Art. 20 al. 1, b)
+Art. 23 al. 1, e)
+Art. 23 al. 1, e), 1.
+Art. 23 al. 1, e), 2.
+Art. 23 al. 1, e), 3.
+Art. 24 al. 1, d)
+Art. 24 al. 1, d), 1.
+Art. 24 al. 1, d), 2.
+Art. 24 al. 1, d), 3.
+Art. 24 al. 2
+Art. 25 al. 1
+Art. 33 al. 1
+Art. 33 al. 1, b)
+Art. 33 al. 1, c)
+Art. 33 al. 1, d)
+Art. 33 al. 2, a)
+Art. 33 al. 2, b)
+Art. 34
+Titre T1
+Art. T1-1
 
 première
 version
+modifié
+introduit
+titre modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+abrogé
+abrogé
+modifié
+modifié
+modifié
+introduit
+modifié
+modifié
+modifié
+introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+abrogé
+introduit
+introduit
 
-BO/Abl. 24/2008
+12
+
+BO/Abl. 10/2018
+BO/Abl. 10/2018
+BO/Abl. 10/2018
+BO/Abl. 10/2018
+BO/Abl. 10/2018
+BO/Abl. 10/2018
+BO/Abl. 10/2018
+BO/Abl. 10/2018
+BO/Abl. 10/2018
+BO/Abl. 10/2018
+BO/Abl. 10/2018
+BO/Abl. 10/2018
+BO/Abl. 10/2018
+BO/Abl. 10/2018
+BO/Abl. 10/2018
+BO/Abl. 10/2018
+BO/Abl. 10/2018
+BO/Abl. 10/2018
+BO/Abl. 10/2018
+BO/Abl. 10/2018
+BO/Abl. 10/2018
+BO/Abl. 10/2018
+BO/Abl. 10/2018
+BO/Abl. 10/2018
+BO/Abl. 10/2018
+BO/Abl. 10/2018
+BO/Abl. 10/2018
+BO/Abl. 10/2018
+BO/Abl. 10/2018
+BO/Abl. 10/2018
+BO/Abl. 10/2018
+BO/Abl. 10/2018
+BO/Abl. 10/2018
 
 413.108
 
@@ -697,13 +861,181 @@ Entrée en
 vigueur
 01.09.2008
 
+Art. 2 al. 1, e)
+Art. 2 al. 1, f)
+Art. 3
+Art. 3 al. 1
+Art. 3 al. 2
+Art. 4 al. 2
+Art. 4 al. 3
+Art. 5 al. 1, a)
+Art. 8 al. 2
+Art. 12 al. 4
+Art. 13 al. 1
+Art. 20 al. 1
+Art. 20 al. 1, a)
+Art. 20 al. 1, b)
+Art. 23 al. 1, e)
+Art. 23 al. 1, e), 1.
+Art. 23 al. 1, e), 2.
+Art. 23 al. 1, e), 3.
+Art. 24 al. 1, d)
+Art. 24 al. 1, d), 1.
+Art. 24 al. 1, d), 2.
+Art. 24 al. 1, d), 3.
+Art. 24 al. 2
+Art. 25 al. 1
+Art. 33 al. 1
+Art. 33 al. 1, b)
+Art. 33 al. 1, c)
+Art. 33 al. 1, d)
+Art. 33 al. 2, a)
+Art. 33 al. 2, b)
+Art. 34
+Titre T1
+Art. T1-1
+
+28.02.2018
+28.02.2018
+28.02.2018
+28.02.2018
+28.02.2018
+28.02.2018
+28.02.2018
+28.02.2018
+28.02.2018
+28.02.2018
+28.02.2018
+28.02.2018
+28.02.2018
+28.02.2018
+28.02.2018
+28.02.2018
+28.02.2018
+28.02.2018
+28.02.2018
+28.02.2018
+28.02.2018
+28.02.2018
+28.02.2018
+28.02.2018
+28.02.2018
+28.02.2018
+28.02.2018
+28.02.2018
+28.02.2018
+28.02.2018
+28.02.2018
+28.02.2018
+28.02.2018
+
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+
 Modification
 
 Source publication
 
 première
 version
+modifié
+introduit
+titre modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+abrogé
+abrogé
+modifié
+modifié
+modifié
+introduit
+modifié
+modifié
+modifié
+introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+abrogé
+introduit
+introduit
 
 BO/Abl. 24/2008
+BO/Abl. 10/2018
+BO/Abl. 10/2018
+BO/Abl. 10/2018
+BO/Abl. 10/2018
+BO/Abl. 10/2018
+BO/Abl. 10/2018
+BO/Abl. 10/2018
+BO/Abl. 10/2018
+BO/Abl. 10/2018
+BO/Abl. 10/2018
+BO/Abl. 10/2018
+BO/Abl. 10/2018
+BO/Abl. 10/2018
+BO/Abl. 10/2018
+BO/Abl. 10/2018
+BO/Abl. 10/2018
+BO/Abl. 10/2018
+BO/Abl. 10/2018
+BO/Abl. 10/2018
+BO/Abl. 10/2018
+BO/Abl. 10/2018
+BO/Abl. 10/2018
+BO/Abl. 10/2018
+BO/Abl. 10/2018
+BO/Abl. 10/2018
+BO/Abl. 10/2018
+BO/Abl. 10/2018
+BO/Abl. 10/2018
+BO/Abl. 10/2018
+BO/Abl. 10/2018
+BO/Abl. 10/2018
+BO/Abl. 10/2018
+BO/Abl. 10/2018
 
 13
