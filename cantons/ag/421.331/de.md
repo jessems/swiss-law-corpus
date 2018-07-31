@@ -3,17 +3,19 @@ jurisdiction: "AG"
 number: "421.331"
 title: "Verordnung über die Förderung von Kindern und Jugendlichen mit besonderen schulischen Bedürfnissen"
 lang: "de"
-version: "2017-08-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/421.331/versions/2412/show_as_json"
+version: "2018-08-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/421.331/versions/2602/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/290"
 format: "lexwork"
 ---
 
 421.331
 
-Verordnung<br>über die Förderung von Kindern und Jugendlichen mit besonderen schulischen Bedürfnissen
+Verordnung<br>über die Förderung von Kindern und Jugendlichen mit besonderen schulischen Bedürfnissen \*
 
-Vom 28.06.2000 (Stand 01.08.2017)
+(V Förderung bei besonderen schulischen Bedürfnissen)
+
+Vom 28.06.2000 (Stand 01.08.2018)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -57,7 +59,7 @@ beschliesst:
 
 <sup>2</sup> Für das Werkjahr erlässt der Regierungsrat einen speziellen Lehrplan.
 
-# 2. Integrierte Heilpädagogik \*
+# 2. Regelklassen mit integrierter heilpädagogischer Unterstützung \*
 
 ###### § 6 Zweck
 
@@ -69,7 +71,7 @@ beschliesst:
 
 ###### § 8 Zuteilung von Ressourcen
 
-<sup>1</sup> Pro Schülerin oder Schüler des Kindergartens, der Primar-, Real- und Sekundarschule werden zur Förderung bei Lernschwierigkeiten 0,15 Wochenlektionen zugeteilt. \*
+<sup>1</sup> Pro Schülerin oder Schüler des Kindergartens, der Primar-, Real- und Sekundarschule werden zur Förderung bei Lernschwierigkeiten 0,15 Lektionen zugeteilt. \*
 
 - a) \* …
 - b) \* …
@@ -77,13 +79,15 @@ beschliesst:
 - d) \* …
 - e) \* …
 
-<sup>1<sup>bis</sup></sup> Pro Schülerin oder Schüler der Primarschule werden zur Förderung bei Minderleistungen von besonders begabten Schülerinnen und Schülern 0,02 Wochenlektionen zugeteilt. \*
+<sup>1<sup>bis</sup></sup> Pro Schülerin oder Schüler der Primarschule werden zur Förderung bei Minderleistungen von besonders begabten Schülerinnen und Schülern 0,02 Lektionen zugeteilt. \*
 
 <sup>2</sup> … \*
 
 <sup>3</sup> Bei paralleler Führung von Regelklassen mit heilpädagogischer Unterstützung und Kleinklassen dürfen die vom Kanton zugeteilten Lektionen insgesamt nicht höher sein als bei Führung von Regelklassen mit heilpädagogischer Unterstützung allein. \*
 
 <sup>4</sup> Das Departement Bildung, Kultur und Sport formuliert Standards für die heilpädagogische Unterstützung von Regelklassen. \*
+
+<sup>5</sup> Anstelle von Förderunterricht mit schulischer Heilpädagogik können zur Beaufsichtigung und zur Begleitung Assistenzpersonen eingesetzt werden. Dabei entspricht der Wert einer Jahreslektion Förderunterricht 110 Arbeitsstunden einer Assistenzperson. \*
 
 ###### § 9 Lehrplan
 
@@ -93,11 +97,11 @@ beschliesst:
 
 <sup>1</sup> Schulpflegen von Gemeinden und Gemeindeverbänden, die sich zur Führung von Regelklassen mit heilpädagogischer Unterstützung entschieden haben, werden bei Bedarf vom Departement Bildung, Kultur und Sport begleitet. Dieses kann jeweils am Ende jedes zweiten Schuljahrs einen Bericht verlangen. \*
 
-# 3. Integration fremdsprachiger Kinder und Jugendlicher
+# 3. Massnahmen für fremdsprachige Kinder und Jugendliche \*
 
 ###### § 11 Zweck
 
-<sup>1</sup> Die Massnahmen zur Integration fremdsprachiger Kinder und Jugendlicher schaffen die Voraussetzungen, die Einschulung in die Regelklassen ohne Schwierigkeiten sicherzustellen, sprachlich bedingte Rückstände in rund 3 Jahren ohne Repetition aufzuholen und allfällige im fremdsprachlichen Umfeld begründete Schulschwierigkeiten zu überwinden.
+<sup>1</sup> Die Massnahmen für fremdsprachige Kinder und Jugendliche schaffen die Voraussetzungen, die Einschulung in die Regelklassen ohne Schwierigkeiten sicherzustellen, sprachlich bedingte Rückstände in rund drei Jahren ohne Repetition aufzuholen und allfällige im fremdsprachlichen Umfeld begründete Schulschwierigkeiten zu überwinden. \*
 
 <sup>2</sup> Die Zusammenarbeit von Kanton und Gemeinden mit diplomatischen Vertretungen und privaten Institutionen ergänzt die entsprechenden Massnahmen und verfolgt das Ziel, dass fremdsprachige Schülerinnen und Schüler parallel zur Integration in ihrer Muttersprache und der Kultur ihres Heimatlandes verwurzelt bleiben.
 
@@ -221,7 +225,7 @@ beschliesst:
 
 ###### § 26 Bewilligung kostenwirksamer Massnahmen
 
-<sup>1</sup> Das Departement Bildung, Kultur und Sport kann auf Gesuch der Schulpflege heilpädagogische oder andere unterstützende Massnahmen im Einzelfall gewähren, wo schulpflichtige, in den Regelklassenunterricht integrierte Kinder und Jugendliche auf Grund einer erheblichen gesundheitlichen Beeinträchtigung auf zusätzliche Hilfe angewiesen sind. Nicht unter solche Massnahmen fallen Therapien. \*
+<sup>1</sup> Das Departement Bildung, Kultur und Sport kann auf Gesuch der Schulpflege für schulpflichtige Kinder und Jugendliche, die aufgrund einer erheblichen gesundheitlichen Beeinträchtigung auf zusätzliche Hilfe angewiesen sind, heilpädagogische oder andere unterstützende Massnahmen bewilligen. Nicht unter solche Massnahmen fallen Therapien. \*
 
 <sup>2</sup> Die Schulpflege hat dem Gesuch folgende Unterlagen beizulegen:
 
@@ -397,18 +401,29 @@ Pfirter
 | 11.01.2017 | 01.08.2017 | § 13 Abs. 2<sup>bis</sup> | eingefügt | 2017/5-16 |
 | 11.01.2017 | 01.08.2017 | § 13 Abs. 2<sup>ter</sup> | eingefügt | 2017/5-16 |
 | 11.01.2017 | 01.08.2017 | § 13 Abs. 2<sup>quater</sup> | eingefügt | 2017/5-16 |
+| 25.10.2017 | 01.08.2018 | Erlasstitel | geändert | 2018/4-03 |
+| 25.10.2017 | 01.08.2018 | Titel 2. | geändert | 2018/4-03 |
+| 25.10.2017 | 01.08.2018 | § 8 Abs. 1 | geändert | 2018/4-03 |
+| 25.10.2017 | 01.08.2018 | § 8 Abs. 1<sup>bis</sup> | geändert | 2018/4-03 |
+| 25.10.2017 | 01.08.2018 | § 8 Abs. 5 | eingefügt | 2018/4-03 |
+| 25.10.2017 | 01.08.2018 | Titel 3. | geändert | 2018/4-03 |
+| 25.10.2017 | 01.08.2018 | § 11 Abs. 1 | geändert | 2018/4-03 |
+| 25.10.2017 | 01.08.2018 | § 26 Abs. 1 | geändert | 2018/4-03 |
 
 # Änderungstabelle - Nach Paragraph
 
 | Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 28.06.2000 | 01.10.2000 | Erstfassung | 2000 S. 112 |
+| Erlasstitel | 25.10.2017 | 01.08.2018 | geändert | 2018/4-03 |
 | Ingress | 27.06.2012 | 01.08.2013 | geändert | 2012/7-14 |
 | Ingress | 20.11.2013 | 01.08.2014 | geändert | 2014/3-07 |
 | § 5 Abs. 1 | 27.06.2012 | 01.08.2013 | geändert | 2012/7-14 |
 | Titel 2. | 20.06.2006 | 01.01.2007 | geändert | 2006 S. 137 |
+| Titel 2. | 25.10.2017 | 01.08.2018 | geändert | 2018/4-03 |
 | § 8 Abs. 1 | 27.06.2012 | 01.08.2013 | geändert | 2012/7-14 |
 | § 8 Abs. 1 | 26.03.2014 | 01.08.2014 | geändert | 2014/3-15 |
+| § 8 Abs. 1 | 25.10.2017 | 01.08.2018 | geändert | 2018/4-03 |
 | § 8 Abs. 1, lit. a) | 20.06.2006 | 01.01.2007 | geändert | 2006 S. 137 |
 | § 8 Abs. 1, lit. a) | 27.06.2012 | 01.08.2013 | aufgehoben | 2012/7-14 |
 | § 8 Abs. 1, lit. b) | 20.06.2006 | 01.01.2007 | geändert | 2006 S. 137 |
@@ -418,14 +433,18 @@ Pfirter
 | § 8 Abs. 1, lit. d) | 27.06.2012 | 01.08.2013 | aufgehoben | 2012/7-14 |
 | § 8 Abs. 1, lit. e) | 27.06.2012 | 01.08.2013 | aufgehoben | 2012/7-14 |
 | § 8 Abs. 1<sup>bis</sup> | 26.03.2014 | 01.08.2014 | eingefügt | 2014/3-15 |
+| § 8 Abs. 1<sup>bis</sup> | 25.10.2017 | 01.08.2018 | geändert | 2018/4-03 |
 | § 8 Abs. 2 | 20.06.2006 | 01.01.2007 | aufgehoben | 2006 S. 137 |
 | § 8 Abs. 3 | 25.11.2009 | 01.08.2010 | geändert | 2010 S. 73 |
 | § 8 Abs. 3 | 27.04.2011 | 01.08.2011 | geändert | 2011/3-22 |
 | § 8 Abs. 3 | 27.06.2012 | 01.08.2013 | geändert | 2012/7-14 |
 | § 8 Abs. 4 | 27.06.2012 | 01.08.2013 | eingefügt | 2012/7-14 |
+| § 8 Abs. 5 | 25.10.2017 | 01.08.2018 | eingefügt | 2018/4-03 |
 | § 9 Abs. 1 | 27.04.2011 | 01.08.2011 | geändert | 2011/3-22 |
 | § 10 Abs. 1 | 20.06.2006 | 01.01.2007 | geändert | 2006 S. 137 |
 | § 10 Abs. 1 | 26.10.2016 | 01.01.2017 | geändert | 2016/7-31 |
+| Titel 3. | 25.10.2017 | 01.08.2018 | geändert | 2018/4-03 |
+| § 11 Abs. 1 | 25.10.2017 | 01.08.2018 | geändert | 2018/4-03 |
 | § 12 | 20.06.2006 | 01.01.2007 | totalrevidiert | 2006 S. 137 |
 | § 12 Abs. 1 | 27.06.2012 | 01.08.2013 | geändert | 2012/7-14 |
 | § 12 Abs. 1 | 26.03.2014 | 01.08.2014 | geändert | 2014/3-15 |
@@ -455,6 +474,7 @@ Pfirter
 | § 17 Abs. 3 | 20.06.2006 | 01.01.2007 | eingefügt | 2006 S. 137 |
 | § 18 Abs. 1 | 19.06.2002 | 01.08.2002 | geändert | 2002 S. 193 |
 | § 26 Abs. 1 | 08.11.2006 | 01.01.2007 | geändert | 2006 S. 233 |
+| § 26 Abs. 1 | 25.10.2017 | 01.08.2018 | geändert | 2018/4-03 |
 | § 26 Abs. 2, lit. c) | 08.11.2006 | 01.01.2007 | eingefügt | 2006 S. 233 |
 | § 26 Abs. 3 | 20.06.2006 | 01.01.2007 | eingefügt | 2006 S. 137 |
 | § 26 Abs. 3 | 26.10.2016 | 01.01.2017 | geändert | 2016/7-31 |
