@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "172.11"
 title: "Verordnung über die Organisation des Regierungsrates und der kantonalen Verwaltung"
 lang: "de"
-version: "2018-07-01"
-source: "https://www.lexfind.ch/tolv/123579/de"
+version: "2018-08-01"
+source: "https://www.lexfind.ch/tolv/123587/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22227"
 format: "pdf"
 ---
@@ -42,7 +42,7 @@ leitet und koordiniert das Verfahren.
 § 3. 1 Vor Ablauf der Legislatur erstellt der Regierungsrat einen c. Legislaturbericht
 Legislaturbericht.
 
-1. 7. 18 - 101
+1. 10. 18 - 102
 
 1
 
@@ -138,7 +138,7 @@ laufenden Jahres erforderlichen Korrekturmassnahmen.
 4 Die Staatskanzlei stellt die Berichtsentwürfe der Finanzdirektion
 zur Besonderen Stellungnahme zu.
 
-1. 7. 18 - 101
+1. 10. 18 - 102
 
 3
 
@@ -234,7 +234,7 @@ c. Beziehungspflege mit Regierungen des In- und Auslands,
 d. Mitwirkung bei aussenpolitischen Entscheiden des Bundes im
 Rahmen des Bundesrechts.
 
-1. 7. 18 - 101
+1. 10. 18 - 102
 
 5
 
@@ -322,7 +322,7 @@ des Regierungsrates die Öffentlichkeit.
 Regierungsrates teil.
 3 Sie oder er leitet die Kommunikationsabteilung des Regierungsrates und ist der Staatsschreiberin oder dem Staatsschreiber unterstellt.
 
-1. 7. 18 - 101
+1. 10. 18 - 102
 
 7
 
@@ -412,7 +412,7 @@ Vorstössen, zu Initiativen und zu Ergebnissen von Kommissionsberatungen, ausgen
 d. Erlass, Änderung und Aufhebung von Verordnungen,
 e.35 Vernehmlassungen zu eidgenössischen Verfassungs- und Gesetzesvorlagen,
 
-1. 7. 18 - 101
+1. 10. 18 - 102
 
 9
 
@@ -503,7 +503,7 @@ Vorlage ab, kann auf die Antragsbereinigung verzichtet werden.
 Personalgeschäften, die gemäss Personalrecht das Einvernehmen mit
 dem Personalamt oder dessen Begutachtung erfordern, ist die Finanzdirektion immer zur Antragsbereinigung einzuladen.
 
-1. 7. 18 - 101
+1. 10. 18 - 102
 
 11
 
@@ -601,7 +601,7 @@ tragen die Namen der Regierungspräsidentin oder des Regierungspräsidenten und 
 oder des Staatsschreibers und werden unterzeichnet, soweit sie verwaltungsextern zugestellt werden.
 4 Für die Unterzeichnung von Verträgen kann der Regierungsrat
 besondere Vollmachten erteilen.
-1. 7. 18 - 101
+1. 10. 18 - 102
 
 13
 
@@ -698,7 +698,7 @@ Einheiten aus.
 4 Sie gewährleisten die Aufgabenerfüllung der in ihrem Zuständigkeitsbereich liegenden Anstalten und die zweckmässige Verwendung
 der Mittel von Fonds.
 
-1. 7. 18 - 101
+1. 10. 18 - 102
 
 15
 
@@ -784,7 +784,7 @@ b. in den Aufgabenbereichen gemäss Anhang 3 dieser Verordnung.
 2 Die Direktionsvorsteherin oder der Direktionsvorsteher kann Verwaltungseinheiten und Mitarbeitende ermächtigen, in bestimmten
 Aufgabenbereichen namens der Direktion zu entscheiden.
 
-1. 7. 18 - 101
+1. 10. 18 - 102
 
 17
 
@@ -870,7 +870,7 @@ Regierungsrates und der Staatskanzlei.
 2 Die Mitglieder bezeichnen ihre Stellvertretung.
 3 Vertretungen der obersten kantonalen Gerichte und der Finanzkontrolle werden zu den Sitzungen des Forums eingeladen.
 
-1. 7. 18 - 101
+1. 10. 18 - 102
 
 19
 
@@ -966,12 +966,11 @@ seit 1. Januar 2013.
 seit 1. Januar 2013.
 2
 
-1. 7. 18 - 101
+1. 10. 18 - 102
 
 21
 
 172.11
-
 23
 
 VOG RR
@@ -1017,6 +1016,8 @@ Kraft seit 1. Juni 2018.
 Kraft seit 1. Juli 2018.
 43 Aufgehoben durch RRB vom 25. April 2018 (OS 73, 191; ABl 2018-05-18). In
 Kraft seit 1. Juli 2018.
+44 Eingefügt durch RRB vom 6. Juni 2018 (OS 73, 295; ABl 2018-06-15). In Kraft
+seit 1. August 2018.
 
 22
 
@@ -1052,7 +1053,7 @@ je unter Vorbehalt der Zuständigkeit anderer Direktionen
 22. Rechtsetzungstechnik
 23. Übertretungsstrafrecht und Aufsicht über die Statthalterämter
 
-1. 7. 18 - 101
+1. 10. 18 - 102
 
 23
 
@@ -1144,7 +1145,7 @@ AVIG)
 19. Weiterbildungs- und Beschäftigungsprogramme für Personen ohne AVIGAnspruch (EG AVIG)
 20. Vollzug der Heimarbeitsgesetzgebung des Bundes
 21. Fachstelle für Selbstständigkeit
-1. 7. 18 - 101
+1. 10. 18 - 102
 
 25
 
@@ -1247,7 +1248,7 @@ Beiträge)
 28.31 Bergregal
 29.31 Aufsicht über das Zweitwohnungswesen
 
-1. 7. 18 - 101
+1. 10. 18 - 102
 
 27
 
@@ -1312,7 +1313,7 @@ b. Amt für Verkehr
 4.2 Administrativ angegliederte Einheiten
 a. Zürcher Verkehrsverbund ZVV
 
-1. 7. 18 - 101
+1. 10. 18 - 102
 
 29
 
@@ -1407,7 +1408,7 @@ Verordnungen
 4. Volkswirtschaftsdirektion11
 4.1 Amt für Wirtschaft und Arbeit
 
-1. 7. 18 - 101
+1. 10. 18 - 102
 
 Gesamter Aufgabenbereich, einschliesslich
 Anordnungen betreffend die Erwerbstätigkeit
@@ -1517,7 +1518,9 @@ f. Bewilligung von Lehrerstellen an Durchgangszentren für Asylsuchende gestütz
 auf § 62 Abs. 3 VSG,
 g.32 Beitragsberechtigung von Sonderschulen
 und Schulheimen gemäss § 65 Abs. 1
-VSG.
+VSG,
+h.44 Aufsicht sowie aufsichtsrechtliche Anordnungen und Massnahmen gegenüber den
+Gemeinden gestützt auf § 73 VSG.
 a. Ausrichtung und Rückforderung von
 Ausbildungsbeiträgen,
 b. Aufsicht über die Adoptionsvermittlung.
@@ -1528,7 +1531,7 @@ b. Aufsicht über die Adoptionsvermittlung.
 7.231 Amt für Abfall, Wasser, Energie
 und Luft
 
-1. 7. 18 - 101
+1. 10. 18 - 102
 
 a. Anordnungen im Bereich Bodenschutz,
 b. Anordnungen im Bereich Direktzahlungen,
