@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 1 50.37"
 title: "Convention collective de travail de la mécatronique"
 lang: "fr"
-version: "2017-04-01"
-source: "https://www.lexfind.ch/tolv/180454/fr"
+version: "2018-08-01"
+source: "https://www.lexfind.ch/tolv/180456/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32027"
 format: "pdf"
 ---
@@ -783,150 +783,198 @@ Entrée en vigueur et durée de la convention
 Cette convention entre en vigueur le 1 er juillet 2013 et viendra à échéance le 31 décembre 2019. Sans opposition d’une des deux parties, elle sera automatiquement prorogée d’une
 année.
 
-Annexe
+Annexe(1)
 Grille des salaires minima
 Salaires minima versés 13 fois/an sur la base de la durée hebdomadaire de travail de 40 h 00.
-Annuel Mensuel
+Annuel
 
-Horaire
+Mensuel
+
+Horaire*
 (Salaires de base sans suppléments jours fériés/chômés, vacances et 13 e salaire)
 
 1.
 
 Travailleurs et travailleuses sans CFC
-50 050 F 3 850 F
+50 050 fr.
 
-22,21 F
+3 850 fr.
 
-53 950 F 4 150 F
+22,21 fr.
 
-23,94 F
+53 950 fr.
 
-55 250 F 4 250 F
+4 150 fr.
 
-24,52 F
+23,94 fr.
 
-57 850 F 4 450 F
+55 575 fr.
 
-25,67 F
+4 275 fr.
+
+24,66 fr.
+
+58 175 fr.
+
+4 475 fr.
+
+25,82 fr.
 
 Moins d’une année d’expérience professionnelle
 Entre 1 à 4 ans d’expérience professionnelle
 De 5 à 10 ans d’expérience professionnelle
-Avec plus de 10 ans d’expérience professionnelle
+Avec plus de 10 ans d’expérience
+professionnelle
 2.
 
-Travailleurs et travailleuses avec CFC (ou diplôme étranger équivalent)*
-57 850 F 4 450 F
+Travailleurs et travailleuses avec CFC (ou diplôme étranger équivalent)
+58 175 fr.
 
-25,67 F
+4 475 fr.
 
-61 100 F 4 700 F
+25,82 fr.
 
-27,12 F
+61 425 fr.
 
-63 700 F 4 900 F
+4 725 fr.
 
-28,27 F
+27,26 fr.
 
-67 600 F 5 200 F
+64 025 fr.
 
-30,00 F
+4 925 fr.
+
+28,41 fr.
+
+67 925 fr.
+
+5 225 fr.
+
+30,14 fr.
 
 Moins d’une année d’expérience professionnelle
 Entre 1 à 4 ans d’expérience professionnelle
 De 5 à 10 ans d’expérience professionnelle
-Avec plus de 10 ans d’expérience professionnelle
+Avec plus de 10 ans d’expérience
+professionnelle
 3.
 
-Techniciens et techniciennes, niveau ET ou maturité professionnelle (ou diplôme étranger équivalent)*
-67 600 F 5 200 F
+Techniciens et techniciennes, niveau ET ou maturité professionnelle (ou diplôme étranger équivalent)
+67 925 fr.
 
-30,00 F
+5 225 fr.
 
-70 850 F 5 450 F
+30,14 fr.
 
-31,44 F
+71 175 fr.
 
-76 700 F 5 900 F
+5 475 fr.
 
-34,04 F
+31,59 fr.
 
-82 550 F 6 350 F
+77 025 fr.
 
-36,64 F
+5 925 fr.
+
+34,18 fr.
+
+82 875 fr.
+
+6 375 fr.
+
+36,78 fr.
 
 Moins d’une année d’expérience professionnelle
 Entre 1 à 4 ans d’expérience professionnelle
 De 5 à 10 ans d’expérience professionnelle
-Avec plus de 10 ans d’expérience professionnelle
+Avec plus de 10 ans d’expérience
+professionnelle
 4.
 
 Ingénieurs et ingénieures
 
 a.
 
-Niveau HES (ou diplôme étranger équivalent)*
-70 200 F 5 400 F
+Niveau HES (ou diplôme étranger équivalent)
+70 525 fr.
 
 Moins d’une année d’expérience professionnelle
 
-31,15 F
+5 425 fr.
 
-76 700 F 5 900 F
+31,30 fr.
 
-34,04 F
+77 025 fr.
 
-83 200 F 6 400 F
+5 925 fr.
 
-36,92 F
+34,18 fr.
 
-91 000 F 7 000 F
+83 525 fr.
 
-40,39 F
+6 425 fr.
+
+37,07 fr.
+
+91 325 fr.
+
+7 025 fr.
+
+40,53 fr.
 
 Entre 1 à 4 ans d’expérience professionnelle
 De 5 à 10 ans d’expérience professionnelle
-Avec plus de 10 ans d’expérience professionnelle
+Avec plus de 10 ans d’expérience
+professionnelle
 b.
 
-Niveau EPF (ou diplôme étranger équivalent)*
-78 000 F 6 000 F
+Niveau EPF (ou diplôme étranger équivalent)
+78 325 fr.
 
-34,62 F
+6 025 fr.
 
-81 900 F 6 300 F
+34,76 fr.
 
-36,35 F
+82 225 fr.
 
-89 700 F 6 900 F
+6 325 fr.
 
-39,81 F
+36,49 fr.
 
-96 200 F 7 400 F
+90 025 fr.
 
-42,69 F
+6 925 fr.
+
+39,95 fr.
+
+96 525 fr.
+
+7 425 fr.
+
+42,84 fr.
 
 Moins d’une année d’expérience professionnelle
 Entre 1 à 4 ans d’expérience professionnelle
 De 5 à 10 ans d’expérience professionnelle
-Avec plus de 10 ans d’expérience professionnelle
-Salaire mensuel : le salaire minimum mensuel doit être respecté, et ce indépendamment de l'octroi d'un éventuel bonus ou d'une éventuelle gratification. Demeure réservée l’analyse
-de situations particulières par la CPC.
-Salaire horaire : les indemnités suivantes s’ajoutent au salaire horaire de base :
+Avec plus de 10 ans d’expérience
+professionnelle
+Ex. de calcul pour le premier salaire horaire :
+[3 850 / nombre d’heures travaillées par mois] = [3 850 / (260/12*8)] = [3 850 / 173,33] = 22,21
+Salaire mensuel : le salaire minimum mensuel doit être respecté, et ce indépendamment de l'octroi d'un éventuel bonus ou d'une éventuelle gratification (art. 322d CO). Demeure
+réservée l’analyse de situations particulières par la CPC.
+*Salaire horaire : les indemnités suivantes s’ajoutent au salaire horaire de base :
 –
 
-l’indemnité jours fériés/chômés (sur le salaire de base)
+l’indemnité jours fériés/chômés (sur le salaire de base);
 
 –
 
-l’indemnité vacances (sur le salaire de base, avec l’indemnité jours fériés/chômés)
+l’indemnité vacances (sur le salaire de base, avec l’indemnité jours fériés/chômés);
 
 –
 
 le 13 e salaire (sur le salaire de base, avec les indemnités vacances et jours fériés/chômés).
 
-* La commission paritaire conventionnelle (CPC) est compétente pour la définition des équivalences.
 5.
 
 Apprentis et apprenties
@@ -938,43 +986,43 @@ Vacances
 Techniques
 1 re année
 
-325 F
+325 fr.
 
 13
 
 2 e année
 
-850 F
+850 fr.
 
 6
 
 3 e année
 
-1 175 F
+1 175 fr.
 
 5
 
 4 e année
 
-1 600 F
+1 600 fr.
 
 5
 
 1 re année
 
-670 F
+670 fr.
 
 8
 
 2 e année
 
-875 F
+875 fr.
 
 6
 
 3 e année
 
-1 200 F
+1 200 fr.
 
 5
 
@@ -990,33 +1038,33 @@ Vacances incluses
 
 Dès 15 ans révolus
 
-15,74 F
+15,74 fr.
 
-17,40 F
+17,40 fr.
 
 Dès 16 ans révolus
 
-16,54 F
+16,54 fr.
 
-18,30 F
+18,30 fr.
 
 Dès 17 ans révolus
 
-17,44 F
+17,44 fr.
 
-19,30 F
+19,30 fr.
 
 Dès 18 ans révolus
 
-18,62 F
+18,62 fr.
 
-20,60 F
+20,60 fr.
 
 Dès 19 ans révolus
 
-19,25 F
+19,25 fr.
 
-21,30 F
+21,30 fr.
 
 Conditions de travail requises pour les emplois d’été :
 Il est convenu qu’une attention toute particulière sera apportée aux conditions de travail des jeunes employé-e-s dans la mécatronique durant les vacances scolaires. L’on veillera
@@ -1043,7 +1091,7 @@ Pas de travail qui ne soit pas en conformité avec les aptitudes physiques;
 
 –
 
-Interdiction légale, pour les jeunes de moins de 18 ans révolus, de pratiquer toute activité dangereuse au sens de l’ordonnance DEFR.
+Interdiction légale, pour les jeunes de moins de 18 ans révolus, de pratiquer toute activité dangereuse au sens de l’ordonnance du DEFR.
 
 RSG
 
@@ -1052,16 +1100,22 @@ Intitulé
 Date
 d'adoption
 
+Entrée en
+vigueur
+
 J 1 50.37
 
 Convention collective de travail de la mécatronique
 
 30.06.2013
 
+01.04.2017
+
+16.05.2018
+
+01.08.2018
+
 a. ad 17/a : le Jeûne genevois est fixé au jeudi qui suit le premier dimanche du mois de septembre (loi additionnelle à la loi du 28.12.1821 sur les jours de fête légale
 et les jours fériés du 10.05.1844)
-Modification : néant
-
-Entrée en
-vigueur
-01.04.2017
+Modification :
+1. n.t. : annexe
