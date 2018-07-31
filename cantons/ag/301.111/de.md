@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "301.111"
 title: "Verordnung zum Gesundheitsgesetz"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/5449/de"
+version: "2018-08-01"
+source: "https://www.lexfind.ch/tolv/5452/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1454"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Verordnung
 zum Gesundheitsgesetz (GesV)
-Vom 11. November 2009 (Stand 1. Januar 2018)
+Vom 11. November 2009 (Stand 1. August 2018)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf die §§ 2 Abs. 1, 3 Abs. 1 lit. b, 37 Abs. 3, 38 Abs. 5, 40 Abs. 3, 40b
@@ -157,8 +157,7 @@ Begutachtungen für kantonale Behörden in zahnmedizinischen Fragen,
 c)
 Aufsicht über Berufe im Bereich der Zahnmedizin gemäss den Vorgaben des
 Departements Gesundheit und Soziales,
-d)
-zahnmedizinische Überwachung des schulzahnärztlichen Diensts.
+d) * fachliche Beratung der Personen, die in der Schulzahnpflege tätig sind.
 § 8*
 
 …
@@ -368,10 +367,11 @@ Ein Raucherbetrieb darf erst geführt werden, wenn die Bewilligung vorliegt.
 Veränderungen an den Lüftungsanlagen und den Räumlichkeiten sowie der Wechsel der betriebsleitenden Person erfordern eine neue Bewilligung.
 § 25
 Rechtsmittel
-1
 Der Rechtsmittelweg gegen die gestützt auf die eidgenössische Gesetzgebung zum
 Schutz vor Passivrauchen ergangenen Verfügungen des Amts für Verbraucherschutz
 richtet sich nach § 11 Abs. 2 und 3 der Lebensmittelverordnung.
+1
+
 1)
 
 SAR 361.111
@@ -484,8 +484,8 @@ Ausbildungsverpflichtung, aber mit anrechenbaren Ausbildungsleistungen gemäss
 
 Das Departement Gesundheit und Soziales ist die zuständige kantonale Behörde
 zum Vollzug der §§ 40b–i und 56b GesG.
-
 § 29b * Festlegung der Soll-Ausbildungspunkte
+1
 Die von einem Leistungserbringer zu erreichenden Ausbildungspunkte (SollAusbildungspunkte) ergeben sich aus der Summe der Ausbildungspunkte aller Gesundheitsberufe gemäss Absatz 2. Das Departement Gesundheit und Soziales verfügt die Soll-Ausbildungspunkte pro Kalenderjahr im Vorjahr.
 2
 Pro Gesundheitsberuf werden multipliziert:
@@ -504,8 +504,6 @@ der Vollzeitäquivalente gemäss Absatz 2 lit. a die jährliche Anzahl Stunden g
 Art. 7a Abs. 1 der Verordnung des EDI über Leistungen in der obligatorischen
 Krankenpflegeversicherung (Krankenpflege-Leistungsverordnung, KLV) vom
 29. September 1995 1) geteilt durch 1'000 verwendet.
-1
-
 § 29c * Berechnung der Ist-Ausbildungspunkte
 1
 Die in einem Kalenderjahr von einem Leistungserbringer erreichten Ausbildungspunkte (Ist-Ausbildungspunkte) ergeben sich aus der Summe der Ausbildungspunkte
@@ -593,8 +591,8 @@ b)
 Periodische Überprüfung der Gesundheitsberufe mit Ausbildungsverpflichtung und der Berechnungswerte gemäss den Anhängen 1 bis 3 sowie bei Bedarf Antragstellung zur Änderung an den Regierungsrat,
 c)
 Antragstellung an das Departement Gesundheit und Soziales über die Gewährung weiterer Beiträge gemäss § 29f.
-
 § 29h * Mitwirkungspflichten der Leistungserbringer
+1
 Die Leistungserbringer sind verpflichtet, dem Departement Gesundheit und Soziales nach dessen Vorgaben die zum Vollzug der Ausbildungsverpflichtung notwendigen Daten unentgeltlich zur Verfügung zu stellen. Sie haben insbesondere folgende
 Datensätze einzureichen:
 a)
@@ -608,18 +606,11 @@ Erfüllt ein Leistungserbringer trotz Mahnung seine Mitwirkungspflichten nicht
 oder können die zur Berechnung der Soll- beziehungsweise Ist-Ausbildungspunkte
 gemäss § 29b–c notwendigen Daten nicht einwandfrei ermittelt werden, wird eine
 Berechnung nach pflichtgemässem Ermessen vorgenommen. Dabei können Erfahrungszahlen und die Entwicklung in den Vorjahren berücksichtigt werden.
-1
-
 § 29i * Datenbearbeitung
 1
 Das Departement Gesundheit und Soziales kann für die Erhebung und Bearbeitung
 von Daten der Leistungserbringer Dritte beauftragen. Es schliesst mit dem Dritten eine Leistungsvereinbarung ab.
-
-12
-
-301.111
 2
-
 Das Departement Gesundheit und Soziales und der beauftragte Dritte können zur
 Überprüfung der Angaben eines Leistungserbringers insbesondere folgende Daten
 unentgeltlich beiziehen:
@@ -629,15 +620,25 @@ Stellenpläne und Daten aus den Qualitätsreportings der stationären Pflegeeinr
 vom 21. November 2012 1),
 b)
 vom Departement Bildung, Kultur und Sport: Anonymisierte Liste der Lernenden der Sekundarstufe II pro Leistungserbringer,
+
+1)
+
+12
+
+SAR 301.215
+
+301.111
 c)
+d)
+
 von der Berufsfachschule Gesundheit und Soziales: Anonymisierte Liste der
 Lernenden der Sekundarstufe II pro Leistungserbringer inklusive Schultag,
-d)
 von der Höheren Fachschule Gesundheit: Anonymisierte Liste der Studierenden der Tertiärstufe pro Leistungserbringer.
+
 § 29j * Datentransparenz
-1
 Das Departement macht die Ausbildungsdaten und Ausbildungsleistungen der
 einzelnen Leistungserbringer der Öffentlichkeit und weiteren Interessierten in geeigneter Weise zugänglich.
+1
 
 5. Übergangs- und Schlussbestimmungen
 § 30
@@ -652,10 +653,6 @@ Landammann
 BROGLI
 Staatsschreiber
 DR. GRÜNENFELDER
-
-1)
-
-SAR 301.215
 
 13
 
@@ -698,6 +695,7 @@ Beschluss
 15.03.2017
 15.03.2017
 15.03.2017
+03.05.2017
 08.11.2017
 
 14
@@ -738,6 +736,7 @@ Inkrafttreten
 01.05.2017
 01.05.2017
 01.05.2017
+01.08.2018
 01.01.2018
 
 Element
@@ -776,6 +775,7 @@ Anhang 3
 § 28 Abs. 3
 § 28 Abs. 4
 § 28 Abs. 6
+§ 7 Abs. 2, lit. d)
 § 29j
 
 Änderung
@@ -814,6 +814,7 @@ geändert
 geändert
 geändert
 eingefügt
+geändert
 eingefügt
 
 AGS Fundstelle
@@ -852,6 +853,7 @@ AGS 2017/4-6
 AGS 2017/4-6
 AGS 2017/4-6
 AGS 2017/4-6
+AGS 2017/8-3
 AGS 2017/9-25
 
 301.111
@@ -868,6 +870,7 @@ Ingress
 § 2 Abs. 1, lit. o)
 § 2 Abs. 1, lit. p)
 § 3 Abs. 3
+§ 7 Abs. 2, lit. d)
 §8
 § 14
 § 14a
@@ -906,6 +909,7 @@ Beschluss
 02.11.2016
 02.11.2016
 02.11.2016
+03.05.2017
 02.11.2016
 06.11.2013
 02.11.2016
@@ -944,6 +948,7 @@ Inkrafttreten
 01.01.2017
 01.01.2017
 01.01.2017
+01.08.2018
 01.01.2017
 01.01.2014
 01.01.2017
@@ -981,6 +986,7 @@ aufgehoben
 eingefügt
 eingefügt
 eingefügt
+geändert
 geändert
 aufgehoben
 aufgehoben
@@ -1020,6 +1026,7 @@ AGS 2016/7-37
 AGS 2016/7-37
 AGS 2016/7-37
 AGS 2016/7-37
+AGS 2017/8-3
 AGS 2016/7-37
 AGS 2013/7-21
 AGS 2016/7-37
