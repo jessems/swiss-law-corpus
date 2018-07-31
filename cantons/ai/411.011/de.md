@@ -3,192 +3,188 @@ jurisdiction: "AI"
 number: "411.011"
 title: "Standeskommissionsbeschluss zum Schulgesetz"
 lang: "de"
-version: "2017-06-14"
-source: "https://www.lexfind.ch/tolv/2402/de"
+version: "2018-08-01"
+source: "https://www.lexfind.ch/tolv/2419/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/809"
 format: "pdf"
 ---
 
-Gesetzessammlung Appenzell I. Rh. – Dezember 2016
-1
+Kanton Appenzell Innerrhoden
 
 411.011
 
-Standeskommissionsbeschluss
-zum Schulgesetz
-vom 16. August 20051
-
+Standeskommissionsbeschluss zum
+Schulgesetz
+vom 16. August 2005 (Stand 1. August 2018)
 Die Standeskommission des Kantons Appenzell I.Rh.,
-gestützt auf Art. 39 des Schulgesetzes vom 25. April 2004 (SchG) sowie Art. 11 und
-Art. 11a der Schulverordnung vom 21. Juni 2004 (SchV),2
+gestützt auf Art. 39 des Schulgesetzes vom 25. April 2004 (SchG) sowie Art.
+11 und Art. 11a der Schulverordnung vom 21. Juni 2004 (SchV), *
 beschliesst:
-A. Besoldung der Lehrpersonen3
 
-Art.14
-1
-
-Dieser Beschluss gilt für die Besoldung der Lehrpersonen des Kindergartens, der
-Vorschulklassen, der Einführungsklassen, des textilen Werkens und der Hauswirtschaft, des Deutschunterrichts als Zweitsprache, der Primarschule, der Sekundarstufe l, der Kleinklassen, der schulischen Heilpädagogik und des Sports.
+A. Besoldung der Lehrpersonen
+Art. 1
 
 Geltungsbereich
 
-2
-
-Für die Lehrpersonen des Gymnasiums gelten die Bestimmungen der Gymnasialverordnung sowie der ergänzenden Standeskommissionsbeschlüsse.
-3
-
-Hinsichtlich gemeinsam geführter Bildungseinrichtungen im Sinne von Art. 5 Abs. 1
-SchG können die Schulgemeinden die personalrechtlichen Bestimmungen frei festlegen.
-Art. 25
+Dieser Beschluss gilt für die Besoldung der Lehrpersonen des Kindergartens, der Primarschule, der Sekundarstufe l, der Kleinklassen, der Vorschulund Einführungsklassen, des Textilen und Technischen Gestaltens, des Faches Deutsch als Zweitsprache sowie der schulischen Heilpädagogik und
+des Sports. *
 1
 
-Für die Lehrpersonen gelten nach Kategorie und Stufen unterteilte Besoldungsskalen. Bei der Festlegung der Besoldungsskalen werden das Ausbildungsniveau, die
-Ausbildungsdauer, das Verhältnis von Unterrichtszeit und unterrichtsfreier Arbeitszeit sowie die Verhältnisse in den übrigen, namentlich in den benachbarten Kantonen, berücksichtigt.
+Für die Lehrpersonen des Gymnasiums gelten die Bestimmungen der
+Gymnasialverordnung sowie der ergänzenden Standeskommissionsbeschlüsse. *
+2
 
-1 Mit Revisionen vom 16. Mai 2006, 14. August 2006, 21. November 2006, 26. Mai 2008, 17. März
-2009, 20. September 2011, 26. Juni 2012, 16. Februar 2016 und 6. Dezember 2016.
-2 Ingress abgeändert durch StKB vom 14. August 2006 und 26. Juni 2012 (Inkrafttreten: 1. Januar
-2013).
-3 Abgeändert durch StKB vom 16. Februar 2016 (Inkrafttreten: 1. August 2016).
-4 Abgeändert (Abs. 1) durch StKB vom 26. Juni 2012 (Inkrafttreten: 1. Januar 2013). Abgeändert
-(Abs. 1 und 2) durch StKB vom 16. Februar 2016 (Inkrafttreten: 1. August 2016).
-5 Abgeändert durch StKB vom 16. Februar 2016 (Inkrafttreten: 1. August 2016).
+Hinsichtlich gemeinsam geführter Bildungseinrichtungen im Sinne von Art.
+5 Abs. 1 SchG können die Schulgemeinden die personalrechtlichen Bestimmungen frei festlegen.
+3
+
+Art. 2 *
 
 Besoldung
 
-Gesetzessammlung Appenzell I. Rh. – Dezember 2016
+Für die Lehrpersonen gilt die nach Kategorie und Stufen unterteilte Besoldungstabelle. Bei der Festlegung der Besoldungstabelle werden insbesondere das Ausbildungsniveau, die Ausbildungsdauer, das Verhältnis von Unterrichtszeit und unterrichtsfreier Arbeitszeit sowie die Besoldungsverhältnisse in den benachbarten Kantonen berücksichtigt. *
+1
+
+Für die Turn- und Sportlehrpersonen mit Fachdiplom ETH, Universität oder
+Fachhochschule gilt die Besoldung der Sekundarstufe l.
+2
+
+1
+* vgl. Änderungstabelle am Schluss des Erlasses
 
 411.011
 
-2
+Kanton Appenzell Innerrhoden
 
-2
-
-Für die Turn- und Sportlehrpersonen mit Fachdiplom ETH, Universität oder Fachhochschule gilt die Besoldung der Sekundarstufe l.
+Fachlehrpersonen, welche die nötige Qualifikation zum Unterrichten auf
+der entsprechenden Stufe vorweisen, erhalten das Gehalt der Stufe, in welcher sie unterrichten. Das Volksschulamt stellt die Qualifikation anhand der
+Ausbildungsabschlüsse und den bisherigen beruflichen Tätigkeiten fest. *
 3
 
-Fachlehrpersonen, welche die nötige Qualifikation zum Unterrichten der entsprechenden Stufe vorweisen, erhalten das Gehalt der Stufe, in welcher sie unterrichten. Das Schulamt stellt die Qualifikation in der Regel anhand der Ausbildungsabschlüsse bzw. der Diplome fest.
+Die Hausaufgabenhilfen sowie die Lehrpersonen für den Unterricht in
+Deutsch als Zweitsprache werden nach den Ansätzen gemäss der Besoldungstabelle entschädigt. Die Schulgemeinden können weitere Punkte im
+Arbeitsvertrag regeln. *
 4
 
-Die Hausaufgabenhilfen sowie die Lehrpersonen für den Deutschunterricht für
-Fremdsprachige werden nach den Ansätzen gemäss Tabelle entschädigt. Die
-Schulgemeinden können weitere Punkte mittels Arbeitsvertrag regeln. Die Ansätze
-für Förderlehrpersonen und die Legasthenietherapeuten* werden im Arbeitsvertrag
-geregelt.
-Art. 31
+Art. 3 *
+
 Besoldungstabelle
 
 Die Besoldungstabelle der Lehrpersonen gemäss Beschluss der Schulrätekonferenz wird diesem Beschluss als Anhang beigefügt.
-Art. 42
+1
+
+Art. 4 *
+1
 
 Zulagen
 
 Es gilt das Gesetz über die Familienzulagen vom 27. April 2008 (FZG).
-Art. 53
 
-Entschädigung
-bei drei Klassen
+Art. 5 *
 
-Lehrpersonen, die drei nicht parallele Klassen mit mindestens 16 Schülern unterrichten, erhalten eine Zulage in der Höhe einer zusätzlichen Lektion, sofern die Unterrichtszeit nach Art. 23 dieses Beschlusses eingehalten wird.
-Art. 64
+Entschädigung bei Mehrklassen *
 
-Zulagen bei
-grossen Schülerzahlen
+Für den Unterricht von Mehrklassen der ersten bis sechsten Primarklassen, welche aus mindestens zwei Klassenzügen bestehen und bei Schuljahresbeginn mindestens 18 Schüler umfassen, wird der zusätzliche Aufwand
+der Lehrperson mit einer Lektion abgegolten, sofern die Unterrichtszeit nach
+Art. 23 dieses Beschlusses eingehalten wird. *
+1
 
-Lehrpersonen, die vorübergehend Klassen mit Beständen über den Normen von
-Art. 12 SchV führen, erhalten für diese Zeit eine Zulage in der Höhe von Fr. 1'920.--.
+2
 
-* Die Verwendung der männlichen Bezeichnungen gilt sinngemäss für beide Geschlechter.
-1 Neue Fassung durch StKB vom 26. Juni 2012 (Inkrafttreten: 1. Januar 2013). Abgeändert durch
-StKB vom 16. Februar 2016 (Inkrafttreten: 1. August 2016).
-2 Abgeändert (Abs. 2) durch StKB vom 17. März 2009 (Inkrafttreten: 1. Januar 2009). Neue Fassung
-durch StKB vom 26. Juni 2012 (Inkrafttreten: 1. Januar 2013).
-3 Abgeändert durch StKB vom 16. Februar 2016 (Inkrafttreten: 1. August 2016).
-4 Abgeändert durch StKB vom 16. Februar 2016 (Inkrafttreten: 1. August 2016).
+Der Anspruch gilt für das gesamte Schuljahr. *
 
-Gesetzessammlung Appenzell I. Rh. – Dezember 2016
-3
+Art. 6 *
+
+Zulagen bei grossen Schülerzahlen
+
+Lehrpersonen, die vorübergehend Klassen mit Beständen über den Normen von Art. 12 SchV führen, erhalten für diese Zeit eine Zulage in der
+Höhe von Fr. 1'920.--.
+1
+
+Art. 7
+
+Anrechnung der Dienstjahre
+
+Für die Einstufung in die Besoldungstabelle zählen die Jahre der Lehrtätigkeit. Bei Dienstantritt im ersten Schulsemester wird das betreffende Schuljahr voll als Dienstjahr angerechnet. Bei Dienstantritt während des zweiten
+Schulsemesters wird der Rest dieses Schuljahres nicht mehr als Dienstjahr
+angerechnet; erst das nachfolgende Schuljahr gilt als erstes Dienstjahr. *
+1
+
+2
+
+Kanton Appenzell Innerrhoden
+2
 
 411.011
 
-Art. 71
-1
+Die Stufenerhöhung wird gewährt: *
 
-Für die Einstufung in die Gehaltsskalen zählen die Jahre der Lehrtätigkeit. Bei
-Dienstantritt im ersten Schulsemester wird das betreffende Schuljahr voll als Dienstjahr angerechnet. Bei Dienstantritt während des 2. Schulsemesters wird der Rest
-dieses Schuljahres nicht mehr als Dienstjahr angerechnet. Erst das nachfolgende
-Schuljahr gilt als 1. Dienstjahr.
+a)
+b)
 
-Anrechnung der
-Dienstjahre
+bei einem Pflichtpensum von 31 Lektionen ab 15 Lektionen
+bei einem Pflichtpensum von 29 Lektionen ab 14 Lektionen
 
-2
-
-Die Stufenerhöhung wird gewährt:
-a) bei einem Pflichtpensum von 31 Lektionen ab 15 Lektionen
-b) bei einem Pflichtpensum von 29 Lektionen ab 14 Lektionen
 Bei tieferen Pensen wird die Stufenerhöhung jedes zweite Jahr gewährt.
+Bei Neuanstellungen werden geleistete Lehrtätigkeiten den Pensen und
+der Dauer entsprechend als Dienstjahre angerechnet. *
 3
 
-Bei Neuanstellungen werden in der Regel nur Tätigkeiten im Schulbereich voll als
-Dienstjahre angerechnet. Ausnahmsweise kann der Schulrat mit Einverständnis des
-Schulamtes Tätigkeiten im erzieherischen Bereich oder in Bereichen, die in besonderem Masse für die Schule dienlich sein können (z.B. Kindererziehung), zu 25 %
-an den Dienstjahren anrechnen.
+Die Erziehung von Kindern bis zum vollendeten 18. Altersjahr in der Familie und Tätigkeiten in anderen Berufen nach Abschluss der Erstausbildung
+werden zur Hälfte angerechnet. Die beiden Tätigkeiten sind nicht kumulierbar. *
 4
 
-Sind die Leistungen einer Lehrperson ungenügend, kann der Schulrat nach Rücksprache mit dem Schulamt bzw. auf dessen Antrag eine Stufenerhöhung verweigern.
-Art. 82
+Sind die Leistungen einer Lehrperson ungenügend, kann der Schulrat nach
+Rücksprache mit dem Volksschulamt eine vorgesehene Stufenerhöhung
+verweigern. In den geleiteten Schulen entscheidet der Schulrat auf Antrag
+der Schulleitung. *
+5
+
+Art. 8 *
+
+Treueprämie
+
+Lehrpersonen erhalten nach 10, 20, 30 und 40 Dienstjahren als Treueprämie je ein zusätzliches Monatsgehalt. *
 1
 
-Lehrpersonen erhalten nach 10, 20, 30 und 40 Dienstjahren als Treueprämie je ein
-zusätzliches Monatsgehalt.
+Für die Bemessung der Treueprämie wird auf den durchschnittlichen Beschäftigungsgrad während den letzten fünf anrechenbaren Dienstjahren vor
+Ausrichtung der Treueprämie abgestellt. Massgeblich ist das Lohnniveau
+zum Zeitpunkt der Ausrichtung der Treueprämie.
 2
 
-Für die Bemessung der Treueprämie wird auf den durchschnittlichen Beschäftigungsgrad während den letzten fünf anrechenbaren Dienstjahren vor Ausrichtung
-der Treueprämie abgestellt. Massgeblich ist das Lohnniveau zum Zeitpunkt der
-Ausrichtung der Treueprämie.
 3
 
 Für die Berechnung der Dienstzeit gilt:
 
 1.
-
-Unbezahlte oder bezahlte Urlaube von je mehr als einem Monat werden nicht
-an die Dienstzeit angerechnet.
-
 2.
-
-Dienstzeiten in verschiedenen Schulgemeinden im Kanton werden zusammengezählt.
-
 3.
 
-Die früher in einer Schulgemeinde im Kanton geleistete Dienstzeit wird an die
-laufende Dienstzeit angerechnet, sofern sie insgesamt mindestens ein halbes
-Jahr ausmacht.
+Unbezahlte oder bezahlte Urlaube von je mehr als einem Monat werden nicht an die Dienstzeit angerechnet.
+Dienstzeiten in verschiedenen Schulgemeinden im Kanton werden
+zusammengezählt.
+Die früher in einer Schulgemeinde im Kanton geleistete Dienstzeit
+wird an die laufende Dienstzeit angerechnet, sofern sie insgesamt
+mindestens ein halbes Jahr ausmacht.
 
-1 Abgeändert (Abs. 2) durch StKB vom 26. Mai 2008 (Inkrafttreten: 1. August 2008). Abgeändert
-(Abs. 4) durch StKB vom 16. Februar 2016 (Inkrafttreten: 1. August 2016).
-2 Neue Fassung durch StKB vom 26. Juni 2012 (Inkrafttreten: 1. Januar 2013). Abgeändert (Abs. 1)
-durch StKB vom 16. Februar 2016 (Inkrafttreten: 1. August 2016). Abgeändert (Abs. 1) durch StKB
-vom 6. Dezember 2016 (Inkrafttreten: 1. Januar 2017)
+Art. 9 *
 
-Treueprämie
+Bezug der Treueprämie
 
-Gesetzessammlung Appenzell I. Rh. – Dezember 2016
+Die Treueprämie kann mit Einwilligung des Schulrates ganz oder teilweise
+in Ferien umgewandelt werden, wobei eine Ferienwoche einem Viertel eines
+Monatsgehaltes entspricht. Eine Umwandlung ist nur mit ganzen Ferienwochen möglich. *
+1
+
+3
 
 411.011
 
-4
-
-Art. 91
-Bezug der Treueprämie
-
-1
-
-Die Treueprämie kann mit Einwilligung des Schulrats höchstens zur Hälfte in Ferien umgewandelt werden, wobei eine Ferienwoche einem Viertel eines Monatsgehalts entspricht. Eine Umwandlung ist nur mit ganzen Ferienwochen möglich.
-2
+Kanton Appenzell Innerrhoden
 
 Ein Gesuch um Bezug in Ferien ist dem Schulrat ein halbes Jahr im Voraus einzureichen.
+2
+
 3
 
 Die Auszahlung erfolgt in der Regel mit dem Juli-Gehalt.
@@ -196,409 +192,2232 @@ Die Auszahlung erfolgt in der Regel mit dem Juli-Gehalt.
 4
 
 Die Treueprämie ist nicht pensionskassenversichert.
-Art. 102
 
-Vergütungen bei
-Stellvertretungen
+Art. 10
 
+Vergütungen bei Stellvertretungen
+
+Lehrpersonen mit stufenentsprechender Ausbildung erhalten für Stellvertretungen den ihren Dienstjahren entsprechenden Lohn der unterrichteten
+Stufe inkl. 13. Monatsgehalt. *
 1
 
-Lehrpersonen mit stufenentsprechender Ausbildung erhalten für Stellvertretungen
-den ihren Dienstjahren entsprechenden Lohn der unterrichteten Stufe inkl. 13. Monatsgehalt.
+Lehrpersonen ohne entsprechende Ausbildung erhalten für Stellvertretungen den Lohn entsprechend der ersten Stufe gemäss Besoldungstabelle
+ohne 13. Monatsge-halt; der Schulrat kann Ausnahmen vorsehen. *
 2
 
-Lehrpersonen ohne entsprechende Ausbildung erhalten für Stellvertretungen das
-Gehalt der 1. Stufe der entsprechenden Klasse ohne 13. Monatsgehalt; der Schulrat kann Ausnahmen vorsehen.
-Art. 113
+Art. 11
+
 Lohn bei Teilpensen
 
+Der Wochenlohn beträgt für alle Lehrpersonen nach Art. 10 dieses Beschlusses 1/46 des genannten Jahresgehaltes. *
 1
 
-Der Wochenlohn beträgt für alle Lehrpersonen nach Art. 10 dieses Beschlusses
-1/46 des genannten Jahresgehaltes.
+Für Teilpensen wird der anteilsmässige Lohn gemäss Pflichtstundenzahl
+der entsprechenden Stufe ausgerichtet.
 2
 
-Für Teilpensen wird der anteilsmässige Lohn gemäss Pflichtstundenzahl der entsprechenden Stufe ausgerichtet.
+Es werden die effektiv gehaltenen Lektionen nach den Ansätzen gemäss
+Art. 10 dieses Beschlusses ausbezahlt.
 3
 
-Es werden die effektiv gehaltenen Lektionen nach den Ansätzen gemäss Art. 10
-dieses Beschlusses ausbezahlt.
+Mit den erwähnten Ansätzen sind die gesetzlich vorgeschriebenen Ferienanteile abgegolten. In der Lohnabrechnung ist der Ferienanteil separat auszuweisen.
 4
 
-Mit den erwähnten Ansätzen sind die gesetzlich vorgeschriebenen Ferienanteile
-abgegolten. In der Lohnabrechnung ist der Ferienanteil separat auszuweisen.
+Dauert die Stellvertretung mehr als drei Monate werden Monatsgehälter
+nach den Ansätzen von Art. 10 dieses Beschlusses ausgerichtet. *
 5
 
-Dauert die Stellvertretung mehr als drei Monate werden Monatsgehälter nach den
-Ansätzen von Art. 10 dieses Beschlusses ausgerichtet.
 Art. 12
+
 Unterricht auf einer anderen Stufe
 
-Lehrpersonen, die auf einer höheren Stufe Unterricht erteilen, als dies ihrer Ausbildung entspricht, erhalten den um 10 % gekürzten Lohn der betreffenden Stufe.
+Lehrpersonen, die auf einer höheren Stufe Unterricht erteilen, als dies ihrer
+Ausbildung entspricht, erhalten den um 10% gekürzten Lohn der betreffenden Stufe.
+1
 
-1 Eingefügt durch StKB vom 26. Juni 2012 (Inkrafttreten: 1. Januar 2013). Abgeändert (Abs. 1) durch
-StKB vom 6. Dezember 2016 (Inkrafttreten: 1. Januar 2017).
-2 Abgeändert (Abs. 1 und 2) durch StKB vom 16. Februar 2016 (Inkrafttreten: 1. August 2016).
-3 Abgeändert (Abs. 5) durch StKB vom 14. August 2006. Abgeändert (Abs. 1) durch StKB vom
-16. Februar 2016 (Inkrafttreten: 1. August 2016).
-
-Gesetzessammlung Appenzell I. Rh. – Dezember 2016
-5
+4
 
 411.011
 
-Art. 131
+Kanton Appenzell Innerrhoden
+Art. 13 *
+
+Lohnfortzahlung bei Unfall / Krankheit
+
+Bei Unfall und Krankheit hat die arbeitsunfähige Lehrperson Anspruch auf
+das volle Gehalt während *
 1
 
-Bei Unfall und Krankheit hat die arbeitsunfähige Lehrperson Anspruch auf das volle
-Gehalt während
-4 Wochen
-im 1. und 2. Dienstjahr
-8 Wochen
-ab 3. Dienstjahr
-12 Wochen
-ab 5. Dienstjahr
-16 Wochen
-ab 11. Dienstjahr
-20 Wochen
-ab 15. Dienstjahr
-24 Wochen
-ab 20. Dienstjahr.
-
-Lohnfortzahlung
-bei Unfall/
-Krankheit
-
+a)
+b)
+c)
+d)
+e)
+f)
 2
+
+4 Wochen
+8 Wochen
+12 Wochen
+16 Wochen
+20 Wochen
+24 Wochen
 
 Allfällige Taggelder oder Renten sind vom Gehalt abzuziehen.
-Art. 142
 
+Art. 14 *
 1
 
-Lehrerinnen haben einen bezahlten Mutterschaftsurlaub von 14 Wochen.
-
-2
-
-Der Urlaub beginnt mit dem Tag der Niederkunft. Bei längerem Spitalaufenthalt
-des neu geborenen Kindes kann die Mutter beantragen, dass der Urlaub erst mit
-der Heimkehr des Kindes beginnt.
+im 1. und 2. Dienstjahr
+ab 3. Dienstjahr
+ab 5. Dienstjahr
+ab 11. Dienstjahr
+ab 15. Dienstjahr
+ab 20. Dienstjahr.
 
 Mutterschaftsurlaub
 
+Lehrerinnen haben einen bezahlten Mutterschaftsurlaub von 14 Wochen.
+
+Der Urlaub beginnt mit dem Tag der Niederkunft. Bei längerem Spitalaufenthalt des neu geborenen Kindes kann die Mutter beantragen, dass der Urlaub erst mit der Heimkehr des Kindes beginnt.
+2
+
+Nach fünf Dienstjahren hat die Lehrerin Anspruch auf Verlängerung des
+Mutterschaftsurlaubes um drei Monate unbezahlten Urlaub, sofern die schulischen Verhältnisse dies zulassen und das Arbeitsverhältnis fortgesetzt
+wird.
 3
 
-Nach fünf Dienstjahren hat die Lehrerin Anspruch auf Verlängerung des Mutterschaftsurlaubes um drei Monate unbezahlten Urlaub, sofern die schulischen Verhältnisse dies zulassen und das Arbeitsverhältnis fortgesetzt wird.
-Art. 14a3
-Den Lehrern wird bei Vaterschaft eine Woche bezahlter Urlaub gewährt.
-
-Vaterschaftsurlaub
-
-Art. 15
-Während des Besuchs der Intensivfortbildungskurse wird der Lohn ausbezahlt, der
-dem durchschnittlichen Pensum der letzten fünf Jahre entspricht, maximal das Gehalt eines Vollpensums.
-
-Lohnfortzahlung
-bei Intensivweiterbildung
-
-Art. 164
+Art. 14a * Vaterschaftsurlaub
 1
 
-Für den obligatorischen und freiwilligen Militärdienst, Rotkreuzdienst, Zivilschutz
-und Zivildienst gelten die entsprechenden Regelungen für das Staatspersonal sinngemäss.
+Den Lehrern wird bei Vaterschaft eine Woche bezahlter Urlaub gewährt.
+
+Art. 15
+
+Lohn bei Langzeitweiterbildung *
+
+Während des Besuches der Langzeitweiterbildung wird der Lohn ausbezahlt, der dem durchschnittlichen Pensum der letzten fünf Jahre entspricht,
+maximal das Gehalt eines Vollpensums. *
+1
+
+Art. 16 *
+
+Obligatorische und freiwillige Dienste
+
+Für den obligatorischen und freiwilligen Militärdienst, Rotkreuzdienst, Zivilschutz und Zivildienst gelten die entsprechenden Regelungen für das
+Staatspersonal sinngemäss.
+1
+
 2
 
 Die Rückzahlung von Dienstlohn ist an die Schulgemeinde vorzunehmen.
-
-1 Abgeändert und in zwei Absätze aufgeteilt durch StKB vom 14. August 2006. Abgeändert (Abs. 1)
-durch StKB vom 16. Februar 2016 (Inkrafttreten: 1. August 2016).
-2 Abgeändert durch StKB vom 16. Februar 2016 (Inkrafttreten: 1. August 2016). Abgeändert durch
-StKB vom 6. Dezember 2016 (Inkrafttreten: 1. Januar 2017).
-3 Eingefügt durch StKB vom 6. Dezember 2016 (Inkrafttreten: 1. Januar 2017).
-4 Abgeändert (Abs. 1 Ziff. 2.) durch StKB vom 16. Februar 2016 (Inkrafttreten: 1. August 2016). Abgeändert durch StKB vom 6. Dezember 2016 (Inkrafttreten: 1. Januar 2017).
-
-Obligatorische
-und freiwillige
-Dienste
-
-Gesetzessammlung Appenzell I. Rh. – Dezember 2016
+5
 
 411.011
+Art. 17 *
 
-6
-
-Art. 171
+Kanton Appenzell Innerrhoden
 Urlaub
 
+Grundsätzlich gilt für Urlaube die Regelung für das Staatspersonal sinngemäss.
 1
 
-Grundsätzlich gilt für Urlaube die Regelung für das Staatspersonal sinngemäss.
-
+Zeitlich nicht gebundene Urlaube sind zeitnah zum Ereignis zu beziehen.
+Für den Bezug solcher Urlaube während der Unterrichtszeit ist die Einwilligung der örtlich für das Personalwesen zuständigen Stelle einzuholen.
 2
 
-Zeitlich nicht gebundene Urlaube sind zeitnah zum Ereignis zu beziehen. Für den
-Bezug solcher Urlaube während der Unterrichtszeit ist die Einwilligung der örtlich für
-das Personalwesen zuständigen Stelle einzuholen.
+Fallen Urlaube in die Schulferien oder in die unterrichtsfreie Zeit, besteht
+kein Anspruch auf eine zeitliche Nachgewährung in der Unterrichtszeit.
 3
 
-Fallen Urlaube in die Schulferien oder in die unterrichtsfreie Zeit, besteht kein Anspruch auf eine zeitliche Nachgewährung in der Unterrichtszeit.
 4
 
 Für die Gewährung zusätzlicher Urlaube ist der Schulrat zuständig.
-Art. 182
 
-Lohnfortzahlung
-im Todesfall
+Art. 18
 
+Lohnfortzahlung im Todesfall
+
+Im Todesfall von Lehrpersonen besteht während dem Sterbemonat Anspruch auf die volle Besoldung. *
 1
 
-Im Todesfall von Lehrpersonen besteht während dem Sterbemonat Anspruch auf
-die volle Besoldung.
+Sind minderjährige Kinder oder andere unterstützungsbedürftige Personen
+vorhanden, wird für weitere zwei Monate die Rente der Pensionskasse auf
+die Höhe des bisherigen Lohnes ergänzt.
 2
 
-Sind minderjährige Kinder oder andere unterstützungsbedürftige Personen vorhanden, wird für weitere zwei Monate die Rente der Pensionskasse auf die Höhe
-des bisherigen Lohnes ergänzt.
+Von den Sozialversicherungen ausgerichtete Renten und Leistungen im
+Todesfall werden an die Lohnfortzahlung angerechnet, so dass den Angehörigen der Lehrpersonen höchstens 100% des letzten Lohnes ausgerichtet
+wird. *
 3
 
-Von den Sozialversicherungen ausgerichtete Renten und Leistungen im Todesfall
-werden an die Lohnfortzahlung angerechnet, so dass den Angehörigen der Lehrpersonen höchstens 100 % des letzten Lohnes ausgerichtet wird.
-Art. 193
-Versicherungen/Prämienanteile
+Art. 19
 
+Versicherungen / Prämienanteile
+
+Die Schulgemeinden versichern die Lehrpersonen gegen die Folgen von
+Unfällen gemäss Bundesgesetz vom 20. März 1981 über die Unfallversicherung (UVG) und schliessen eine Krankentaggeldversicherung ab. *
 1
 
-Die Schulgemeinden versichern die Lehrpersonen gegen die Folgen von Unfällen
-gemäss Bundesgesetz vom 20. März 1981 über die Unfallversicherung (UVG) und
-schliessen eine Krankentaggeldversicherung ab.
+Die Lehrpersonen zahlen die Hälfte an die Prämien der Nichtbetriebsunfallversicherung des AHV-pflichtigen Gehaltes. *
 2
 
-Die Lehrpersonen zahlen die Hälfte an die Prämien der Nichtbetriebsunfallversicherung des AHV-pflichtigen Gehaltes.
+Sofern die Schulgemeinde für die Lehrpersonen eine Krankentaggeldversicherung mit Leistungen in der Höhe von 80% abgeschlossen hat, zahlen die
+Lehrpersonen die Hälfte an die Prämien des AHV-pflichtigen Gehaltes. *
 3
 
-Sofern die Schulgemeinde für die Lehrpersonen eine Krankentaggeldversicherung
-mit Leistungen in der Höhe von 80 % abgeschlossen hat, zahlen die Lehrpersonen
-die Hälfte an die Prämien des AHV-pflichtigen Gehaltes.
+Entsteht zwischen der Lohnfortzahlung und der Leistung der Krankentaggeldversicherung nach Abs. 3 eine zeitliche Lücke, zahlt der Arbeitgeber
+während dieser Zeit den Lohn zu 80%. *
 4
 
-Entsteht zwischen der Lohnfortzahlung und der Leistung der Krankentaggeldversicherung nach Abs. 3 eine zeitliche Lücke, zahlt der Arbeitgeber während dieser Zeit
-den Lohn zu 80%.
+6
 
-1 Bisheriger Artikel in zwei Absätze aufgeteilt durch StKB vom 14. August 2006. Abgeändert durch
-StKB vom 6. Dezember 2016 (Inkrafttreten: 1. Januar 2017).
-2 Abgeändert (Abs. 1 und 3) durch StKB vom 16. Februar 2016 (Inkrafttreten: 1. August 2016).
-3 Abgeändert (Abs. 1 bis 3) durch StKB vom 16. Februar 2016 (Inkrafttreten: 1. August 2016). Eingefügt (Abs. 4) durch StKB vom 6. Dezember 2016 (Inkrafttreten: 1. Januar 2017).
-
-Gesetzessammlung Appenzell I. Rh. – Dezember 2016
-7
+Kanton Appenzell Innerrhoden
+Art. 20
 
 411.011
-
-Art. 20
-Die berufliche Vorsorge richtet sich nach den Bestimmungen über die Kantonale
-Versicherungskasse. Überpensen können nicht versichert werden.
 
 Berufliche Vorsorge
 
-B. Arbeitszeit der Lehrpersonen1
+Die berufliche Vorsorge richtet sich nach den Bestimmungen über die
+Kantonale Versicherungskasse. Überpensen können nicht versichert werden.
+1
 
-Art. 212
-Die jährliche Arbeitszeit für Lehrpersonen aller Schulstufen umfasst die vergleichbare Arbeitszeit der öffentlichen Verwaltung, nämlich:
-a) 42.5 Stunden pro Woche;
-b) fünf Wochen Ferien;
-c) der Anspruch auf eine zusätzliche Ferienwoche, wie sie das Staatspersonal erhält, richtet sich nach Art. 10 der Schulverordnung.
+B. Arbeitszeit der Lehrpersonen *
+Art. 21 *
 
 Gesamtarbeitszeit
 
+Die jährliche Arbeitszeit für Lehrpersonen aller Schulstufen umfasst die
+vergleichbare Arbeitszeit der öffentlichen Verwaltung, nämlich:
+1
+
+a)
+b)
+c)
+
+42.5 Stunden pro Woche;
+fünf Wochen Ferien;
+der Anspruch auf eine zusätzliche Ferienwoche, wie sie das Staatspersonal erhält, richtet sich nach Art. 10 der Schulverordnung.
+
 Art. 22
-Die Arbeitszeit gliedert sich in zwei Hauptelemente:
-a) die Unterrichtszeit;
-b) die unterrichtsfreie Arbeitszeit.
+1
 
 Definition
 
-Art. 233
-1
+Die Arbeitszeit gliedert sich in zwei Hauptelemente:
 
-Zur Unterrichtszeit gehören die Lektionen gemäss Lehrplan, die nach Stufen differenziert sind:
-a) Kindergartenlehrpersonen:
-28 Lektionen à 45 Minuten
-resp. 26 Lektionen + 1 Lektion Pausenbetreuung und
-1 Lektion für Funktion als
-Klassenlehrperson
-b) Handarbeits- u. Hauswirtschaftslehrpersonen Primar: 31 Lektionen à 45 Minuten
-c) Handarbeits- u. Hauswirtschaftslehrpersonen Sek I: 29 Lektionen à 45 Minuten
-d) Lehrpersonen für Deutschunterricht für
-Fremdsprachige:
-31 Lektionen à 45 Minuten
+a)
+b)
 
-1 Abgeändert durch StKB vom 16. Februar 2016 (Inkrafttreten: 1. August 2016).
-2 Abgeändert (lit. c) durch StKB vom 26. Juni 2012 (Inkrafttreten: 1. Januar 2013). Abgeändert durch
-StKB vom 16. Februar 2016 (Inkrafttreten: 1. August 2016). Abgeändert durch StKB vom 6. Dezember 2016 (Inkrafttreten: 1. Januar 2017).
-3 Abgeändert (Abs. 1) durch StKB vom 26. Mai 2008 (Inkrafttreten: 1. August 2008). Abgeändert
-(Abs. 1 lit. a, b, c, d, e, f, g und i) durch StKB vom 16. Februar 2016 (Inkrafttreten: 1. August 2016).
+die Unterrichtszeit;
+die unterrichtsfreie Arbeitszeit.
+
+Art. 23
 
 Unterrichtszeit
 
-Gesetzessammlung Appenzell I. Rh. – Dezember 2016
+Zur Unterrichtszeit gehören die Lektionen gemäss Lehrplan, die nach Stufen differenziert sind: *
+1
+
+a) *
+b) *
+c) *
+d) *
+e) *
+
+Kindergartenlehrpersonen: 28 Lektionen à 45 Minuten resp. 26 Lektionen + 1 Lektion Pausenbetreuung und 1 Lektion für Funktion als
+Klassenlehrperson
+Handarbeits- u. Hauswirtschaftslehrpersonen Primar: 31 Lektionen à
+45 Minuten
+Handarbeits- u. Hauswirtschaftslehrpersonen Sek I: 29 Lektionen à
+45 Minuten
+Lehrpersonen für Deutschunterricht für Fremdsprachige: 31 Lektionen à 45 Minuten
+Primarlehrpersonen: 31 Lektionen à 45 Minuten resp. 30 Lektionen +
+1 Lektion für Funktion als Klassenlehrperson
+7
 
 411.011
+f) *
+g) *
+h)
+i) *
+
+Kanton Appenzell Innerrhoden
+
+Lehrpersonen der Sekundarstufe I: 29 Lektionen à 45 Minuten resp.
+28 Lektionen + 1 Lektion für Funktion als Klassenlehrperson
+Lehrpersonen für Kleinklassen: gemäss der entsprechenden Stufe
+Schulische Heilpädagogen: 29 Lektionen à 45 Minuten
+Lehrpersonen für Bewegung und Sport: 29 Lektionen à 45 Minuten
+
+Die Überwachung der Einhaltung der Unterrichtszeit obliegt dem Schulrat.
+Er befindet über die Kompensation ausgefallener Lektionen.
+2
+
+Art. 24
+1
+
+Unterrichtsfreie Zeit
+
+Die unterrichtsfreie Arbeitszeit enthält folgende Elemente:
+
+a)
+b)
+c)
+d)
+e)
+f)
+g)
+h) *
+
+Unterrichtsplanung: Jahresplanung, Semester- und / oder Quartalsplanung sowie Lektionsplanung;
+Vor- und Nachbereitung des Unterrichts mit Korrekturen, Bereitstellung von Materialien, Vorbereitung und Organisation von Projekten,
+Schulreisen, Sporttagen usw.;
+Betreuung und Beratung von Schülern, Zusammenarbeit mit den Eltern, Schülergespräche, Einzelberatung, Elterngespräche, Zusammenarbeit mit den Schulbehörden und den schulischen Diensten;
+Fort- und Weiterbildung: Besuch von Kursen, Studium von Fachliteratur, persönliche Standortbestimmung;
+Administrative Aufgaben, Erstellen von Zeugnissen und Schulberichten etc.;
+Gemeinschaftsaufgaben: Stufenkonferenzen, Teamsitzungen, Mitarbeit in Arbeitsgruppen;
+Die für die jeweilige Stufe notwendige Präsenz in den Pausen, vor
+und nach der Unterrichtszeit;
+Die durch das Volksschulamt organisierte obligatorische Weiterbildung.
+
+Die unterrichtsfreie Arbeitszeit kann dort, wo es sich um individuelle und
+klassenbezogene Aufgaben handelt, im Rahmen des Berufsethos in eigener
+Verantwortung individuell frei gestaltet werden.
+2
+
+Die Erfüllung der Gemeinschaftsaufgaben setzt teilweise zwangsläufig
+gemeinsame Regelungen und gemeinsame Termine mit entsprechender
+gemeinsamer Präsenzzeit voraus.
+3
 
 8
 
-e) Primarlehrpersonen:
-
-31 Lektionen à 45 Minuten
-resp. 30 Lektionen + 1 Lektion für Funktion als Klassenlehrperson
-29 Lektionen à 45 Minuten
-resp. 28 Lektionen + 1 Lektion für Funktion als Klassenlehrperson
-gemäss der entsprechenden Stufe
-29 Lektionen à 45 Minuten
-29 Lektionen à 45 Minuten
-
-f) Lehrpersonen der Sekundarstufe I:
-
-g) Lehrpersonen für Kleinklassen:
-h) Schulische Heilpädagogen:
-i) Lehrpersonen des Sports:
-2
-
-Die Überwachung der Einhaltung der Unterrichtszeit obliegt dem Schulrat. Er befindet über die Kompensation ausgefallener Lektionen.
-Art. 24
-Unterrichtsfreie
-Zeit
-
-1
-
-Die unterrichtsfreie Arbeitszeit enthält folgende Elemente:
-a) Unterrichtsplanung: Jahresplanung, Semester- und/oder Quartalsplanung sowie Lektionsplanung;
-b) Vor- und Nachbereitung des Unterrichts mit Korrekturen, Bereitstellung von Materialien, Vorbereitung und Organisation von Projekten, Schulreisen, Sporttagen usw.;
-c) Betreuung und Beratung von Schülern, Zusammenarbeit mit den Eltern, Schülergespräche, Einzelberatung, Elterngespräche, Zusammenarbeit mit den
-Schulbehörden und den schulischen Diensten;
-d) Fort- und Weiterbildung: Besuch von Kursen, Studium von Fachliteratur, persönliche Standortbestimmung;
-e) Administrative Aufgaben, Erstellen von Zeugnissen und Schulberichten etc.;
-f) Gemeinschaftsaufgaben: Stufenkonferenzen, Teamsitzungen, Mitarbeit in Arbeitsgruppen;
-g) Die für die jeweilige Stufe notwendige Präsenz in den Pausen, vor und nach
-der Unterrichtszeit;
-h) Die durch das Schulamt organisierte, obligatorische Weiterbildung.
-2
-
-Die unterrichtsfreie Arbeitszeit kann dort, wo es sich um individuelle und klassenbezogene Aufgaben handelt, im Rahmen des Berufsethos in eigener Verantwortung
-individuell frei gestaltet werden.
-3
-
-Die Erfüllung der Gemeinschaftsaufgaben setzt teilweise zwangsläufig gemeinsame Regelungen und gemeinsame Termine mit entsprechender gemeinsamer Präsenzzeit voraus.
-
-Gesetzessammlung Appenzell I. Rh. – Dezember 2016
-9
+Kanton Appenzell Innerrhoden
+Art. 25
 
 411.011
-
-Art. 251
-1
-
-Aufgaben, die über den Berufsauftrag hinausgehen, werden vom Schulrat in Absprache mit den Schulhausteams geregelt.
 
 Sonderaufgaben
 
-2
-
-Der Schulrat erlässt für die Sonderaufgaben Pflichtenhefte. Er kann diese Aufgaben mit einer Zulage oder einer entsprechenden Pensenreduktion entschädigen.
-Art. 262
+Aufgaben, die über den Berufsauftrag hinausgehen, werden vom Schulrat
+in Absprache mit den Schulhausteams geregelt. *
 1
 
-Eine Weiterbildungsveranstaltung während der Unterrichtszeit ist nur mit Bewilligung der Landesschulkommission durchführbar.
+Der Schulrat erlässt für die Sonderaufgaben Pflichtenhefte. Er kann diese
+Aufgaben mit einer Zulage oder einer entsprechenden Pensenreduktion entschädigen.
+2
+
+Art. 26
 
 Weiterbildungsveranstaltungen
 
-2
-
-Der Schulrat kann eine schulhausinterne Weiterbildung oder eine Weiterbildung für
-alle Lehrpersonen der Schulgemeinde während der Unterrichtszeit ansetzen. Der
-Schulausfall darf maximal 50 % der normalen Unterrichtszeit betragen. Er hat dies
-vorgängig der Landesschulkommission zu melden.
-Art. 26a3
-Wer Studenten in der Lehrerausbildung für ein Praktikum betreut, bedarf hiezu der
-vorgängigen Erlaubnis des Schulamtes. Der Kanton übernimmt keine Entschädigungen.
-
-Praktikumsleitung
-
-C. Pensionierung
-
-Art. 274
+Eine Weiterbildungsveranstaltung während der Unterrichtszeit ist nur mit
+Bewilligung der Landesschulkommission durchführbar.
 1
 
-Das Arbeitsverhältnis gilt mit Ablauf des Schulsemesters, in dem das AHVRentenalter erreicht wird, als aufgelöst. In Ausnahmefällen kann der Schulrat das
-Arbeitsverhältnis um höchstens zwei Jahre verlängern.
+Der Schulrat kann eine schulhausinterne Weiterbildung oder eine Weiterbildung für alle Lehrpersonen der Schulgemeinde während der Unterrichtszeit
+ansetzen. Der Schulausfall darf maximal 50% der normalen Unterrichtszeit
+betragen. Er hat dies vorgängig der Landesschulkommission zu melden. *
 2
 
-Mit Bewilligung des Schulrates kann ab dem vollendeten 60. Altersjahr ein Altersrücktritt vorgenommen werden, gegebenenfalls mit einem gestaffelt abnehmenden
-Anstellungsumfang.
-3
+Art. 26a * Praktikumsleitung
+Wer Studenten in der Lehrerausbildung für ein Praktikum betreut, bedarf
+der vorgängigen Erlaubnis des Volksschulamtes. Der Kanton übernimmt keine Entschädigungen. *
+1
 
-Der Schulrat kann im Falle einer Frühpensionierung eine Einlage in die Versicherungskasse leisten.
-4
-
-Die Rentenleistungen werden durch die Kantonale Versicherungskasse geregelt.
-
-1 Abgeändert (Abs. 1) durch StKB vom 6. Dezember 2016 (Inkrafttreten: 1. Januar 2017).
-2 Abgeändert (Abs. 2) durch StKB vom 16. Februar 2016 (Inkrafttreten: 1. August 2016).
-3 Eingefügt durch StKB vom 16. Mai 2006.
-4 Abgeändert durch StKB vom 21. November 2006. Abgeändert durch StKB vom 16. Februar 2016
-(Inkrafttreten: 1. August 2016). Abgeändert durch StKB vom 6. Dezember 2016 (Inkrafttreten: 1. Januar 2017).
+C. Pensionierung
+Art. 27 *
 
 Altersrücktritt
 
-Gesetzessammlung Appenzell I. Rh. – Dezember 2016
+Das Arbeitsverhältnis gilt mit Ablauf des Schulsemesters, in dem das AHVRentenalter erreicht wird, als aufgelöst. In Ausnahmefällen kann der Schulrat das Arbeitsverhältnis um höchstens zwei Jahre verlängern.
+1
+
+Mit Bewilligung des Schulrates kann ab dem vollendeten 60. Altersjahr ein
+Altersrücktritt vorgenommen werden, gegebenenfalls mit einem gestaffelt
+abnehmenden Anstellungsumfang.
+2
+
+Der Schulrat kann im Falle einer Frühpensionierung eine Einlage in die
+Versicherungskasse leisten.
+3
+
+Die Rentenleistungen werden durch die Kantonale Versicherungskasse geregelt.
+4
+
+9
 
 411.011
+Art. 28 *
 
-10
-
-Art. 281
+Kanton Appenzell Innerrhoden
+…
 
 D. Schlussbestimmungen
+Art. 29 *
 
-Art. 292
 Übergang
 
-Lehrpersonen erhalten die Treueprämien noch bis Ende 2018 nach bisherigem
-Recht.
-Art. 303
+Lehrpersonen erhalten die Treueprämien noch bis Ende 2018 nach bisherigem Recht.
+1
+
+Art. 30
 
 Inkrafttreten
 
+Dieser Beschluss tritt unter Vorbehalt von Abs. 2 dieses Artikels nach Annahme durch die Standeskommission rückwirkend auf den 1. August 2005 in
+Kraft.
 1
 
-Dieser Beschluss tritt unter Vorbehalt von Abs. 2 dieses Artikels nach Annahme
-durch die Standeskommission rückwirkend auf den 1. August 2005 in Kraft.
+Art 19 Abs. 2 und 3 dieses Beschlusses treten am 1. Januar 2006 in
+Kraft. *
 2
 
-Art 19 Abs. 2 und 3 dieses Beschlusses treten am 1. Januar 2006 in Kraft.
+3
 
-1 Abgeändert (Abs. 2) durch StKB vom 14. August 2006. Abgeändert (Abs. 1) durch StKB vom
-16. Februar 2016 (Inkrafttreten: 1. August 2016). Aufgehoben durch StKB vom 6. Dezember 2016
-(Inkrafttreten: 1. Januar 2017).
-2 Abgeändert (Abs. 2) durch StKB vom 14. August 2006. Aufgehoben durch StKB vom 20. September
-2011. Abgeändert durch StKB vom 6. Dezember 2016 (Inkrafttreten: 1. Januar 2017).
-3 Abs. 2 abgeändert und bisheriger Abs. 3 aufgehoben durch StKB vom 14. August 2006.
+10
 
-Gesetzessammlung Appenzell I. Rh. – Dezember 2016
+…*
 
 411.011
 
+Kanton Appenzell Innerrhoden
+
+Änderungstabelle – Nach Beschluss
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+cGS Publikation
+
+16.08.2005
+
+01.08.2005
+
+Erlass
+
+Erstfassung
+
+-
+
+16.05.2006
+
+16.05.2006
+
+Art. 26a
+
+eingefügt
+
+-
+
+14.08.2006
+
+14.08.2006
+
+Ingress
+
+geändert
+
+-
+
+14.08.2006
+
+14.08.2006
+
+Art. 11 Abs. 5
+
+geändert
+
+-
+
+14.08.2006
+
+14.08.2006
+
+Art. 13
+
+geändert
+
+-
+
+14.08.2006
+
+14.08.2006
+
+Art. 17
+
+geändert
+
+-
+
+14.08.2006
+
+14.08.2006
+
+Art. 28 Abs. 2
+
+geändert
+
+-
+
+14.08.2006
+
+14.08.2006
+
+Art. 29
+
+geändert
+
+-
+
+14.08.2006
+
+14.08.2006
+
+Art. 30 Abs. 2
+
+geändert
+
+-
+
+14.08.2006
+
+14.08.2006
+
+Art. 30 Abs. 3
+
+aufgehoben
+
+-
+
+21.11.2006
+
+21.11.2006
+
+Art. 27
+
+geändert
+
+-
+
+26.05.2008
+
+01.08.2008
+
+Art. 7 Abs. 2
+
+geändert
+
+-
+
+26.05.2008
+
+01.08.2008
+
+Art. 23 Abs. 1
+
+geändert
+
+-
+
+17.03.2009
+
+01.01.2009
+
+Art. 4
+
+geändert
+
+-
+
+20.09.2011
+
+20.09.2011
+
+Art. 29
+
+aufgehoben
+
+-
+
+26.06.2012
+
+01.01.2013
+
+Ingress
+
+geändert
+
+-
+
+26.06.2012
+
+01.01.2013
+
+Art. 1 Abs. 1
+
+geändert
+
+-
+
+26.06.2012
+
+01.01.2013
+
+Art. 3
+
+geändert
+
+-
+
+26.06.2012
+
+01.01.2013
+
+Art. 4
+
+geändert
+
+-
+
+26.06.2012
+
+01.01.2013
+
+Art. 8
+
+geändert
+
+-
+
+26.06.2012
+
+01.01.2013
+
+Art. 9
+
+eingefügt
+
+-
+
+26.06.2012
+
+01.01.2013
+
+Art. 21
+
+geändert
+
+-
+
+16.02.2016
+
+01.08.2016
+
+Art. 1 Abs. 1
+
+geändert
+
+-
+
+16.02.2016
+
+01.08.2016
+
+Art. 1 Abs. 2
+
+geändert
+
+-
+
+16.02.2016
+
+01.08.2016
+
+Art. 2
+
+geändert
+
+-
+
+16.02.2016
+
+01.08.2016
+
+Art. 3
+
+geändert
+
+-
+
+16.02.2016
+
+01.08.2016
+
+Art. 5
+
+geändert
+
+-
+
+16.02.2016
+
+01.08.2016
+
+Art. 6
+
+geändert
+
+-
+
+16.02.2016
+
+01.08.2016
+
+Art. 7 Abs. 4
+
+geändert
+
+-
+
+16.02.2016
+
+01.08.2016
+
+Art. 8 Abs. 1
+
+geändert
+
+-
+
+16.02.2016
+
+01.08.2016
+
+Art. 10 Abs. 1
+
+geändert
+
+-
+
 11
 
-Besoldung der Lehrpersonen für das Schuljahr 2017/2018
-(Entscheid der Schulrätekonferenz vom 14. Juni 2017)
+411.011
+
+Kanton Appenzell Innerrhoden
+
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+cGS Publikation
+
+16.02.2016
+
+01.08.2016
+
+Art. 10 Abs. 2
+
+geändert
+
+-
+
+16.02.2016
+
+01.08.2016
+
+Art. 11 Abs. 1
+
+geändert
+
+-
+
+16.02.2016
+
+01.08.2016
+
+Art. 13 Abs. 1
+
+geändert
+
+-
+
+16.02.2016
+
+01.08.2016
+
+Art. 14
+
+geändert
+
+-
+
+16.02.2016
+
+01.08.2016
+
+Art. 16
+
+geändert
+
+-
+
+16.02.2016
+
+01.08.2016
+
+Art. 18 Abs. 1
+
+geändert
+
+-
+
+16.02.2016
+
+01.08.2016
+
+Art. 18 Abs. 3
+
+geändert
+
+-
+
+16.02.2016
+
+01.08.2016
+
+Art. 19 Abs. 1
+
+geändert
+
+-
+
+16.02.2016
+
+01.08.2016
+
+Art. 19 Abs. 2
+
+geändert
+
+-
+
+16.02.2016
+
+01.08.2016
+
+Art. 19 Abs. 3
+
+geändert
+
+-
+
+16.02.2016
+
+01.08.2016
+
+Titel B.
+
+geändert
+
+-
+
+16.02.2016
+
+01.08.2016
+
+Art. 21
+
+geändert
+
+-
+
+16.02.2016
+
+01.08.2016
+
+Art. 23 Abs. 1, a)
+
+geändert
+
+-
+
+16.02.2016
+
+01.08.2016
+
+Art. 23 Abs. 1, b)
+
+geändert
+
+-
+
+16.02.2016
+
+01.08.2016
+
+Art. 23 Abs. 1, c)
+
+geändert
+
+-
+
+16.02.2016
+
+01.08.2016
+
+Art. 23 Abs. 1, d)
+
+geändert
+
+-
+
+16.02.2016
+
+01.08.2016
+
+Art. 23 Abs. 1, e)
+
+geändert
+
+-
+
+16.02.2016
+
+01.08.2016
+
+Art. 23 Abs. 1, f)
+
+geändert
+
+-
+
+16.02.2016
+
+01.08.2016
+
+Art. 23 Abs. 1, g)
+
+geändert
+
+-
+
+16.02.2016
+
+01.08.2016
+
+Art. 23 Abs. 1, i)
+
+geändert
+
+-
+
+16.02.2016
+
+01.08.2016
+
+Art. 26 Abs. 2
+
+geändert
+
+-
+
+16.02.2016
+
+01.08.2016
+
+Art. 27
+
+geändert
+
+-
+
+16.02.2016
+
+01.08.2016
+
+Art. 28 Abs. 1
+
+geändert
+
+-
+
+06.12.2016
+
+01.01.2017
+
+Art. 8 Abs. 1
+
+geändert
+
+-
+
+06.12.2016
+
+01.01.2017
+
+Art. 9 Abs. 1
+
+geändert
+
+-
+
+06.12.2016
+
+01.01.2017
+
+Art. 14
+
+geändert
+
+-
+
+06.12.2016
+
+01.01.2017
+
+Art. 14a
+
+eingefügt
+
+-
+
+06.12.2016
+
+01.01.2017
+
+Art. 16
+
+geändert
+
+-
+
+06.12.2016
+
+01.01.2017
+
+Art. 17
+
+geändert
+
+-
+
+06.12.2016
+
+01.01.2017
+
+Art. 19 Abs. 4
+
+eingefügt
+
+-
+
+06.12.2016
+
+01.01.2017
+
+Art. 21
+
+geändert
+
+-
+
+06.12.2016
+
+01.01.2017
+
+Art. 25 Abs. 1
+
+geändert
+
+-
+
+06.12.2016
+
+01.01.2017
+
+Art. 27
+
+geändert
+
+-
+
+06.12.2016
+
+01.01.2017
+
+Art. 28
+
+aufgehoben
+
+-
+
+12
+
+411.011
+
+Kanton Appenzell Innerrhoden
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+cGS Publikation
+
+06.12.2016
+
+01.01.2017
+
+Art. 29
+
+geändert
+
+-
+
+14.06.2017
+
+14.06.2017
+
+Anhang 1
+
+Name und Inhalt geändert
+
+03.07.2018
+
+01.08.2018
+
+Anhang 1
+
+Name und Inhalt --geändert
+
+18.09.2018
+
+01.08.2018
+
+Art. 1 Abs. 1
+
+geändert
+
+2019-11
+
+18.09.2018
+
+01.08.2018
+
+Art. 2 Abs. 1
+
+geändert
+
+2019-11
+
+18.09.2018
+
+01.08.2018
+
+Art. 2 Abs. 3
+
+geändert
+
+2019-11
+
+18.09.2018
+
+01.08.2018
+
+Art. 2 Abs. 4
+
+geändert
+
+2019-11
+
+18.09.2018
+
+01.08.2018
+
+Art. 5
+
+Titel geändert
+
+2019-11
+
+18.09.2018
+
+01.08.2018
+
+Art. 5 Abs. 1
+
+geändert
+
+2019-11
+
+18.09.2018
+
+01.08.2018
+
+Art. 5 Abs. 2
+
+eingefügt
+
+2019-11
+
+18.09.2018
+
+01.08.2018
+
+Art. 7 Abs. 1
+
+geändert
+
+2019-11
+
+18.09.2018
+
+01.08.2018
+
+Art. 7 Abs. 3
+
+geändert
+
+2019-11
+
+18.09.2018
+
+01.08.2018
+
+Art. 7 Abs. 4
+
+geändert
+
+2019-11
+
+18.09.2018
+
+01.08.2018
+
+Art. 7 Abs. 5
+
+eingefügt
+
+2019-11
+
+18.09.2018
+
+01.08.2018
+
+Art. 9 Abs. 1
+
+geändert
+
+2019-11
+
+18.09.2018
+
+01.08.2018
+
+Art. 10 Abs. 2
+
+geändert
+
+2019-11
+
+18.09.2018
+
+01.08.2018
+
+Art. 15
+
+Titel geändert
+
+2019-11
+
+18.09.2018
+
+01.08.2018
+
+Art. 15 Abs. 1
+
+geändert
+
+2019-11
+
+18.09.2018
+
+01.08.2018
+
+Art. 23 Abs. 1, i)
+
+geändert
+
+2019-11
+
+18.09.2018
+
+01.08.2018
+
+Art. 24 Abs. 1, h)
+
+geändert
+
+2019-11
+
+18.09.2018
+
+01.08.2018
+
+Art. 26a Abs. 1
+
+geändert
+
+2019-11
+
+18.09.2018
+
+01.08.2018
+
+Anhang 1
+
+Name und Inhalt 2019-11
+geändert
+
+13
+
+411.011
+
+Kanton Appenzell Innerrhoden
+
+Änderungstabelle – Nach Artikel
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+cGS Publikation
+
+Erlass
+
+16.08.2005
+
+01.08.2005
+
+Erstfassung
+
+-
+
+Ingress
+
+14.08.2006
+
+14.08.2006
+
+geändert
+
+-
+
+Ingress
+
+26.06.2012
+
+01.01.2013
+
+geändert
+
+-
+
+Art. 1 Abs. 1
+
+26.06.2012
+
+01.01.2013
+
+geändert
+
+-
+
+Art. 1 Abs. 1
+
+16.02.2016
+
+01.08.2016
+
+geändert
+
+-
+
+Art. 1 Abs. 1
+
+18.09.2018
+
+01.08.2018
+
+geändert
+
+2019-11
+
+Art. 1 Abs. 2
+
+16.02.2016
+
+01.08.2016
+
+geändert
+
+-
+
+Art. 2
+
+16.02.2016
+
+01.08.2016
+
+geändert
+
+-
+
+Art. 2 Abs. 1
+
+18.09.2018
+
+01.08.2018
+
+geändert
+
+2019-11
+
+Art. 2 Abs. 3
+
+18.09.2018
+
+01.08.2018
+
+geändert
+
+2019-11
+
+Art. 2 Abs. 4
+
+18.09.2018
+
+01.08.2018
+
+geändert
+
+2019-11
+
+Art. 3
+
+26.06.2012
+
+01.01.2013
+
+geändert
+
+-
+
+Art. 3
+
+16.02.2016
+
+01.08.2016
+
+geändert
+
+-
+
+Art. 4
+
+17.03.2009
+
+01.01.2009
+
+geändert
+
+-
+
+Art. 4
+
+26.06.2012
+
+01.01.2013
+
+geändert
+
+-
+
+Art. 5
+
+16.02.2016
+
+01.08.2016
+
+geändert
+
+-
+
+Art. 5
+
+18.09.2018
+
+01.08.2018
+
+Titel geändert
+
+2019-11
+
+Art. 5 Abs. 1
+
+18.09.2018
+
+01.08.2018
+
+geändert
+
+2019-11
+
+Art. 5 Abs. 2
+
+18.09.2018
+
+01.08.2018
+
+eingefügt
+
+2019-11
+
+Art. 6
+
+16.02.2016
+
+01.08.2016
+
+geändert
+
+-
+
+Art. 7 Abs. 1
+
+18.09.2018
+
+01.08.2018
+
+geändert
+
+2019-11
+
+Art. 7 Abs. 2
+
+26.05.2008
+
+01.08.2008
+
+geändert
+
+-
+
+Art. 7 Abs. 3
+
+18.09.2018
+
+01.08.2018
+
+geändert
+
+2019-11
+
+Art. 7 Abs. 4
+
+16.02.2016
+
+01.08.2016
+
+geändert
+
+-
+
+Art. 7 Abs. 4
+
+18.09.2018
+
+01.08.2018
+
+geändert
+
+2019-11
+
+Art. 7 Abs. 5
+
+18.09.2018
+
+01.08.2018
+
+eingefügt
+
+2019-11
+
+Art. 8
+
+26.06.2012
+
+01.01.2013
+
+geändert
+
+-
+
+Art. 8 Abs. 1
+
+16.02.2016
+
+01.08.2016
+
+geändert
+
+-
+
+Art. 8 Abs. 1
+
+06.12.2016
+
+01.01.2017
+
+geändert
+
+-
+
+Art. 9
+
+26.06.2012
+
+01.01.2013
+
+eingefügt
+
+-
+
+Art. 9 Abs. 1
+
+06.12.2016
+
+01.01.2017
+
+geändert
+
+-
+
+14
+
+411.011
+
+Kanton Appenzell Innerrhoden
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+cGS Publikation
+
+Art. 9 Abs. 1
+
+18.09.2018
+
+01.08.2018
+
+geändert
+
+2019-11
+
+Art. 10 Abs. 1
+
+16.02.2016
+
+01.08.2016
+
+geändert
+
+-
+
+Art. 10 Abs. 2
+
+16.02.2016
+
+01.08.2016
+
+geändert
+
+-
+
+Art. 10 Abs. 2
+
+18.09.2018
+
+01.08.2018
+
+geändert
+
+2019-11
+
+Art. 11 Abs. 1
+
+16.02.2016
+
+01.08.2016
+
+geändert
+
+-
+
+Art. 11 Abs. 5
+
+14.08.2006
+
+14.08.2006
+
+geändert
+
+-
+
+Art. 13
+
+14.08.2006
+
+14.08.2006
+
+geändert
+
+-
+
+Art. 13 Abs. 1
+
+16.02.2016
+
+01.08.2016
+
+geändert
+
+-
+
+Art. 14
+
+16.02.2016
+
+01.08.2016
+
+geändert
+
+-
+
+Art. 14
+
+06.12.2016
+
+01.01.2017
+
+geändert
+
+-
+
+Art. 14a
+
+06.12.2016
+
+01.01.2017
+
+eingefügt
+
+-
+
+Art. 15
+
+18.09.2018
+
+01.08.2018
+
+Titel geändert
+
+2019-11
+
+Art. 15 Abs. 1
+
+18.09.2018
+
+01.08.2018
+
+geändert
+
+2019-11
+
+Art. 16
+
+16.02.2016
+
+01.08.2016
+
+geändert
+
+-
+
+Art. 16
+
+06.12.2016
+
+01.01.2017
+
+geändert
+
+-
+
+Art. 17
+
+14.08.2006
+
+14.08.2006
+
+geändert
+
+-
+
+Art. 17
+
+06.12.2016
+
+01.01.2017
+
+geändert
+
+-
+
+Art. 18 Abs. 1
+
+16.02.2016
+
+01.08.2016
+
+geändert
+
+-
+
+Art. 18 Abs. 3
+
+16.02.2016
+
+01.08.2016
+
+geändert
+
+-
+
+Art. 19 Abs. 1
+
+16.02.2016
+
+01.08.2016
+
+geändert
+
+-
+
+Art. 19 Abs. 2
+
+16.02.2016
+
+01.08.2016
+
+geändert
+
+-
+
+Art. 19 Abs. 3
+
+16.02.2016
+
+01.08.2016
+
+geändert
+
+-
+
+Art. 19 Abs. 4
+
+06.12.2016
+
+01.01.2017
+
+eingefügt
+
+-
+
+Titel B.
+
+16.02.2016
+
+01.08.2016
+
+geändert
+
+-
+
+Art. 21
+
+26.06.2012
+
+01.01.2013
+
+geändert
+
+-
+
+Art. 21
+
+16.02.2016
+
+01.08.2016
+
+geändert
+
+-
+
+Art. 21
+
+06.12.2016
+
+01.01.2017
+
+geändert
+
+-
+
+Art. 23 Abs. 1
+
+26.05.2008
+
+01.08.2008
+
+geändert
+
+-
+
+Art. 23 Abs. 1, a)
+
+16.02.2016
+
+01.08.2016
+
+geändert
+
+-
+
+Art. 23 Abs. 1, b)
+
+16.02.2016
+
+01.08.2016
+
+geändert
+
+-
+
+Art. 23 Abs. 1, c)
+
+16.02.2016
+
+01.08.2016
+
+geändert
+
+-
+
+Art. 23 Abs. 1, d)
+
+16.02.2016
+
+01.08.2016
+
+geändert
+
+-
+
+Art. 23 Abs. 1, e)
+
+16.02.2016
+
+01.08.2016
+
+geändert
+
+-
+
+Art. 23 Abs. 1, f)
+
+16.02.2016
+
+01.08.2016
+
+geändert
+
+-
+
+15
+
+411.011
+
+Kanton Appenzell Innerrhoden
+
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+cGS Publikation
+
+Art. 23 Abs. 1, g)
+
+16.02.2016
+
+01.08.2016
+
+geändert
+
+-
+
+Art. 23 Abs. 1, i)
+
+16.02.2016
+
+01.08.2016
+
+geändert
+
+-
+
+Art. 23 Abs. 1, i)
+
+18.09.2018
+
+01.08.2018
+
+geändert
+
+2019-11
+
+Art. 24 Abs. 1, h)
+
+18.09.2018
+
+01.08.2018
+
+geändert
+
+2019-11
+
+Art. 25 Abs. 1
+
+06.12.2016
+
+01.01.2017
+
+geändert
+
+-
+
+Art. 26 Abs. 2
+
+16.02.2016
+
+01.08.2016
+
+geändert
+
+-
+
+Art. 26a
+
+16.05.2006
+
+16.05.2006
+
+eingefügt
+
+-
+
+Art. 26a Abs. 1
+
+18.09.2018
+
+01.08.2018
+
+geändert
+
+2019-11
+
+Art. 27
+
+21.11.2006
+
+21.11.2006
+
+geändert
+
+-
+
+Art. 27
+
+16.02.2016
+
+01.08.2016
+
+geändert
+
+-
+
+Art. 27
+
+06.12.2016
+
+01.01.2017
+
+geändert
+
+-
+
+Art. 28
+
+06.12.2016
+
+01.01.2017
+
+aufgehoben
+
+-
+
+Art. 28 Abs. 1
+
+16.02.2016
+
+01.08.2016
+
+geändert
+
+-
+
+Art. 28 Abs. 2
+
+14.08.2006
+
+14.08.2006
+
+geändert
+
+-
+
+Art. 29
+
+14.08.2006
+
+14.08.2006
+
+geändert
+
+-
+
+Art. 29
+
+20.09.2011
+
+20.09.2011
+
+aufgehoben
+
+-
+
+Art. 29
+
+06.12.2016
+
+01.01.2017
+
+geändert
+
+-
+
+Art. 30 Abs. 2
+
+14.08.2006
+
+14.08.2006
+
+geändert
+
+-
+
+Art. 30 Abs. 3
+
+14.08.2006
+
+14.08.2006
+
+aufgehoben
+
+-
+
+Anhang 1
+
+14.06.2017
+
+14.06.2017
+
+Name und Inhalt geändert
+
+Anhang 1
+
+03.07.2018
+
+01.08.2018
+
+Name und Inhalt --geändert
+
+Anhang 1
+
+18.09.2018
+
+01.08.2018
+
+Name und Inhalt 2019-11
+geändert
+
+16
+
+Kanton Appenzell Innerrhoden
+
+411.011-A1
+
+Anhang 1: Besoldung der Lehrpersonen für
+das Schuljahr 2019/2020
+(Stand 12. Juni 2019)
+
+Besoldung der Lehrpersonen für das Schuljahr 2019/2020
+(Entscheid der Schulrätekonferenz vom 12. Juni 2019)
 Stufe
-
-Kindergarten /
-Primarstufe
-Grundgehalt bei 31 Lektionen
-
-Sekundarstufe I und
-Schulische Heilpädagogik
-Grundgehalt bei 29 Lektionen
 
 1
 2
@@ -631,80 +2450,100 @@ Grundgehalt bei 29 Lektionen
 29
 30
 
-75'798
-75'798
-78'487
-81'176
-83'830
-86'778
-89'458
-92'003
-94'551
-97'111
-99'659
-103'099
-103'819
-105'416
-107'031
-108'645
-110'243
-111'859
-113'453
-115'070
-115'299
-115'299
-115'299
-115'299
-115'299
-115'299
-115'299
-116'784
-118'268
-120'108
+Kindergarten / Primarstufe
+Grundgehalt bei 31 Lektionen
+76’978
+76’978
+79’708
+82’439
+85’135
+88’128
+90’850
+93’435
+96’022
+98’622
+101’210
+104’703
+105’434
+107’056
+108’697
+110’336
+111’959
+113’599
+115’219
+116’860
+117’093
+117’093
+117’093
+117’093
+117’093
+117’093
+117’093
+118’601
+120’108
+121’977
 
-93'620
-93'620
-97'605
-101'575
-105'580
-109'881
-113'881
-116'957
-120'029
-123'072
-126'143
-129'200
-130'211
-131'235
-132'258
-133'267
-134'275
-135'283
-137'299
-137'299
-137'573
-137'573
-137'573
-137'573
-137'573
-137'573
-137'573
-138'370
-139'197
-140'410
+Sekundarstufe I und
+Schulische Heilpädagogik
+Grundgehalt bei 29 Lektionen
+95’077
+95’077
+99’124
+103’155
+107’223
+111’591
+115’653
+118’777
+121’897
+124’987
+128’106
+131’211
+132’237
+133’277
+134’316
+135’341
+136’364
+137’388
+139’435
+139’435
+139’714
+139’714
+139’714
+139’714
+139’714
+139’714
+139’714
+140’523
+141’362
+142’595
 
-Stundenansatz für Hausaufgabenhilfe pro Stunde Fr. 34.– (inkl. Ferienentschädigung)
-HW/TW
+1
 
-Primarstufe
+411.011-A1
+
+Kanton Appenzell Innerrhoden
+
+Stundenansatz für Hausaufgabenhilfe
+
+pro Stunde Fr. 34.– (inkl. Ferienentschädigung)
+
+WHA/TTG: Primarstufe
 Sekundarstufe I
 
-Deutschlehrkräfte
-Englischlehrkräfte für Neuzuzüger
+Gehalt wie Primarlehrpersonen
+Gehalt wie Sekundarlehrpersonen
+
+Lehrpersonen für DaZ
+
+Gehalt wie Primarlehrlehrpersonen
+
+Englischlehrpersonen für Neuzuzüger
+
+Gehalt entsprechend der zu unterrichtenden
+Stufe
+
 BBSS-Ausweis
 
-Gehalt wie Primarlehrkräfte
-Gehalt wie Sekundarlehrkräfte
-Gehalt wie Primarlehrlehrkräfte
-Gehalt entsprechend der zu unterrichtenden Stufe
-berechtigt zu einem Lohnzuschlag von 2%
+Der BBSS-Ausweis berechtigt zu einem Lohnzuschlag von 2%.
+
+2
