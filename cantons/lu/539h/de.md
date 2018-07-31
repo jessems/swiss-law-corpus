@@ -1,19 +1,19 @@
 ---
 jurisdiction: "LU"
 number: "539h"
-title: "Reglement über die Anstellung von Assistenzprofessorinnen und Assistenzprofessoren sowie SNF-Förderprofessorinnen und SNF-Förderprofessoren"
+title: "Reglement über die Anstellung von Assistenzprofessorinnen und Assistenzprofessoren"
 lang: "de"
-version: "2006-06-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/539h/versions/2663/show_as_json"
+version: "2018-08-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/539h/versions/3286/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9898"
 format: "lexwork"
 ---
 
 539h
 
-Reglement<br>über die Anstellung von Assistenzprofessorinnen und Assistenzprofessoren sowie SNF-Förderprofessorinnen und SNF-Förderprofessoren
+Reglement<br>über die Anstellung von Assistenzprofessorinnen und Assistenzprofessoren
 
-vom 21.09.2005 (Stand 01.06.2006)
+vom 25.04.2018 (Stand 01.08.2018)
 
 Der Universitätsrat der Universität Luzern,
 
@@ -27,98 +27,94 @@ beschliesst:
 
 ###### § 1 Gegenstand und Geltungsbereich
 
-<sup>1</sup> Das vorliegende Reglement regelt Grundsätze über die Anstellung der Assistenzprofessorinnen und Assistenzprofessoren sowie Förderprofessorinnen und Förderprofessoren des Schweizerischen Nationalfonds.
+<sup>1</sup> Das vorliegende Reglement regelt Grundsätze über die Anstellung von Assistenzprofessorinnen und Assistenzprofessoren mit und ohne Tenure Track.
 
-###### § 2 Nachwuchsstellen
+<sup>2</sup> Assistenzprofessuren sind befristete Stellen, die der Förderung des wissenschaftlichen Nachwuchses dienen. Sie eröffnen jungen Akademikerinnen und Akademikern die Möglichkeit einer weiteren wissenschaftlichen Qualifikation mit dem Ziel, eine unbefristete Professur (Ordinariat oder Extraordinariat) zu erlangen.
 
-<sup>1</sup> Assistenzprofessuren und SNF-Förderprofessuren sind befristete Stellen, die der Förderung des wissenschaftlichen Nachwuchses dienen. Sie eröffnen jungen Akademikerinnen und Akademikern die Möglichkeit einer weiteren wissenschaftlichen Qualifikation mit dem Ziel, sich für eine unbefristete Professur bewerben zu können.
+<sup>3</sup> Assistenzprofessuren können von der Universität Luzern oder mit Drittmitteln finanziert sein. Zu den drittmittelfinanzierten Assistenzprofessuren gehören insbesondere die Eccellenza Professorial Fellowships des Schweizerischen Nationalfonds (SNF).
 
-<sup>2</sup> Für Assistenzprofessorinnen und Assistenzprofessoren gilt die Freiheit von Forschung und Lehre.
+###### § 2 Begriffe
 
-<sup>3</sup> Zur Erhöhung des Frauenanteils auf der Ebene der Professuren ist der Förderung des weiblichen Nachwuchses besonders Rechnung zu tragen.
+<sup>1</sup> Als Assistenzprofessorinnen und Assistenzprofessoren mit Tenure Track gelten solche, die einen Anspruch auf Umwandlung der Stelle in eine unbefristete Professur haben, wenn bestimmte Voraussetzungen erfüllt sind.
 
-###### § 3 Befristung der Anstellung
+<sup>2</sup> Die Umwandlung der Stelle von Assistenzprofessorinnen und Assistenzprofessoren mit Tenure Track setzt mindestens die Habilitation oder einen mit der Habilitation gleichwertigen Forschungsausweis voraus. Weitere Voraussetzungen werden von den Fakultäten in Wegleitungen festgelegt und in geeigneter Weise publiziert. Der Anspruch auf Umwandlung der Stelle wird im Anstellungsvertrag bzw. in der Anstellungsverfügung festgelegt.
 
-<sup>1</sup> Assistenzprofessorinnen und Assistenzprofessoren der Universität Luzern werden auf eine Dauer von 5 Jahren ernannt.
+<sup>3</sup> Assistenzprofessuren ohne Tenure Track haben keinen Anspruch auf Umwandlung der Stelle in eine unbefristete Professur. Eine Umwandlung der Stelle ist nur ausnahmsweise unter den in § 9 genannten Voraussetzungen möglich.
 
-<sup>2</sup> Bei SNF-Förderungsprofessorinnen und -professoren ergeben sich Dauer und Verlängerungsmöglichkeiten aus dem Reglement des Schweizerischen Nationalfonds zur Ausrichtung von Beiträgen im Rahmen der SNF-Förderungsprofessuren.
+###### § 3 Grundsätze
 
-<sup>3</sup> Assistenzprofessorinnen und Assistenzprofessoren haben das Recht, die Universität auf das Ende eines akademischen Semesters zu verlassen. Dabei gilt eine Kündigungsfrist von vier Monaten. Das Anstellungsverhältnis ist beiderseits kündbar.
+<sup>1</sup> Für Assistenzprofessorinnen und Assistenzprofessoren gilt die Freiheit von Forschung und Lehre.
 
-###### § 4 Berufungsverfahren
-
-<sup>1</sup> Für das Verfahren der Berufung von Assistenzprofessorinnen und Assistenzprofessoren der Universität gelten die Bestimmungen gemäss den Vorgaben des Berufungsreglements.
-
-<sup>2</sup> Assistenzprofessuren sind öffentlich auszuschreiben.
-
-<sup>3</sup> Für SNF-Förderungsprofessuren gelten die Regelungen des Schweizerischen Nationalfonds.
-
-###### § 5 Voraussetzungen
-
-<sup>1</sup> Voraussetzung für die Assistenzprofessur ist entweder die Habilitation oder die Promotion und ein ausgeprägtes wissenschaftliches Potenzial. Hiervon kann zur Förderung des wissenschaftlichen Nachwuchses abgewichen werden.
-
-###### § 6 Auswahlkriterien
-
-<sup>1</sup> Bewerbungen sollen besonders nach folgenden Kriterien geprüft werden:
-
-- a. Wissenschaftliche Qualifikation im Bereich der Forschung: Forschungserfahrung mit entsprechenden Publikationen; Auslandtätigkeit und internationale Kontakte; eingeworbene Forschungsmittel.
-- b. Wissenschaftliche Qualifikation im Bereich der Lehre: Lehrerfahrung mit entsprechenden Leistungsausweisen; Betreuung von Semesterarbeiten, von Lizentiats- oder Diplom- und gegebenenfalls von Promotionsarbeiten.
-- c. Eignung für eine akademische Forschungs- und Lehrtätigkeit: Integrität, Kollegialität, kommunikative Kompetenz, Teamfähigkeit und Führungserfahrung, Mobilitätsbereitschaft.
-
-<sup>2</sup> Weitere Qualifikationen im Hinblick auf spezifische Rahmenbedingungen der Anstellung oder geplante Forschungsprojekte.
-
-###### § 7 Ressourcen
-
-<sup>1</sup> Assistenzprofessorinnen und Assistenzprofessoren erhalten im Rahmen der fachspezifischen Erfordernisse eine Grundfinanzierung zur Ermöglichung von Forschung und Lehre.
-
-<sup>2</sup> Assistenzprofessorinnen und Assistenzprofessoren sollen Drittmittel einwerben, um die Forschungsmöglichkeiten zu erweitern.
+<sup>2</sup> Zur Erhöhung des Frauenanteils auf der Ebene der Professuren ist der Förderung des weiblichen Nachwuchses besonders Rechnung zu tragen.
 
 # 2 Besondere Bestimmungen
 
-###### § 8 Beförderung und Stellenumwandlung
+###### § 4 Befristung der Anstellung
 
-<sup>1</sup> Bei hervorragender Qualifikation kann mit der Ernennung zur Assistenzprofessorin oder zum Assistenzprofessor eine spätere Beförderung auf eine unbefristete Professur (Ordinariat oder ausserordentliche Professur) in Aussicht gestellt werden.
+<sup>1</sup> Assistenzprofessorinnen und Assistenzprofessoren der Universität Luzern werden für eine Dauer von bis zu fünf Jahren ernannt. Auf begründeten Antrag der zuständigen Fakultät kann diese Dauer um höchstens zwei Jahre verlängert werden.
 
-<sup>2</sup> Kandidatinnen und Kandidaten, die ihre akademischen Grade nicht an der Universität Luzern erworben haben, sind bei gleichwertiger Qualifikation vorzuziehen.
+<sup>2</sup> Bei drittmittelfinanzierten Assistenzprofessuren ergeben sich Dauer und Verlängerungsmöglichkeiten aus den massgebenden Regelungen des Drittmittelgebers.
 
-<sup>3</sup> Beförderungen auf ein Ordinariat und auf eine ausserordentliche Professur werden durch den Senat ausgesprochen und bedürfen der Zustimmung des Universitätsrates. Sie setzen eine vakante Stelle oder gute Gründe (externer Ruf, dringender Bedarf der Universität) für die Schaffung einer solchen Stelle voraus.
+<sup>3</sup> Assistenzprofessorinnen und Assistenzprofessoren haben das Recht, die Universität auf das Ende eines akademischen Semesters zu verlassen. Dabei gilt eine Kündigungsfrist von vier Monaten. Das Anstellungsverhältnis ist beiderseits kündbar.
 
-<sup>4</sup> Im Fall der Habilitation an der Universität Luzern ist bei Beförderungen auf ein Ordinariat und auf eine ausserordentliche Professur eine Evaluation der Stelleninhaberin oder des Stelleninhabers erforderlich. Die Evaluation soll die wissenschaftliche Qualifikation und die Eignung für die jeweilige Stelle erweisen, wobei die Habilitation als zentrales Kriterium berücksichtigt wird. Zuständig für die Evaluierung ist die jeweilige Fakultät. Sie bezieht externe Gutachterinnen und Gutachter ein. \*
+###### § 5 Berufungsverfahren
 
-###### § 9 Assistenzprofessur aus Drittmitteln
+<sup>1</sup> Für das Verfahren der Berufung von Assistenzprofessorinnen und Assistenzprofessoren gelten die Bestimmungen des Berufungsreglementes der Universität Luzern vom 10. April 2002[^2].
 
-<sup>1</sup> Die Finanzierung einer Assistenzprofessur aus Drittmitteln wird vertraglich zwischen der Universität und dem Drittmittelgeber vereinbart. Den akademischen Grundsätzen der Freiheit von Forschung und Lehre sowie der wissenschaftlichen Qualifizierung der Nachwuchskräfte ist Rechnung zu tragen.
+<sup>2</sup> Assistenzprofessuren sind öffentlich auszuschreiben.
 
-<sup>2</sup> Eine Assistenzprofessur aus Drittmitteln muss für mindestens fünf Jahre finanziert sein. Eine Auflösung der Vereinbarung ist für beide Parteien nach frühestens drei Jahren möglich.
+<sup>3</sup> Vorbehalten bleiben die Regelungen des SNF für die Vergabe von Eccellenza Professorial Fellowships oder anderer durch den SNF finanzierter Assistenzprofessuren.
 
-<sup>3</sup> Die Schaffung und Besetzung einer Assistenzprofessur aus Drittmitteln hat nach dem üblichen Verfahren auf Antrag der Fakultät zu erfolgen.
+###### § 6 Auswahlkriterien
 
-<sup>4</sup> Die Auswahl von Bewerberinnen und Bewerbern richtet sich allein nach der akademischen Qualifikation der Person und dem wissenschaftlichen Profil des eingereichten Forschungsprojekts.
+<sup>1</sup> Voraussetzung für eine Assistenzprofessur sind mindestens die Promotion und ein ausgeprägtes wissenschaftliches Potenzial.
 
-# 3 Schlussbestimmungen
+<sup>2</sup> Bewerbungen auf eine Assistenzprofessur sollen insbesondere anhand der nachfolgenden Kriterien geprüft werden:
 
-###### § 10 Übergangsbestimmungen
+- a. wissenschaftliche Qualifikation im Bereich der Forschung: Forschungserfahrung mit entsprechenden Publikationen, Auslandtätigkeit und internationale Kontakte, eingeworbene Forschungsmittel;
+- b. wissenschaftliche Qualifikation im Bereich der Lehre: Lehrerfahrung mit entsprechenden Leistungsausweisen, Betreuung von Semesterarbeiten, Bachelor-, Master- oder gegebenenfalls Promotionsarbeiten;
+- c. Eignung für eine akademische Forschungs- und Lehrtätigkeit: Integrität, Kollegialität, kommunikative Kompetenz, Teamfähigkeit und Führungserfahrung, Mobilitätsbereitschaft;
+- d. weitere Qualifikationen im Hinblick auf spezifische Rahmenbedingungen der Anstellung oder geplante Forschungsprojekte.
 
-<sup>1</sup> Wer bei Inkrafttreten dieses Reglementes der Universität Luzern als Assistenzprofessorin oder als Assistenzprofessor angehört, gilt als berufen im Sinne von § 4 Absatz 1 und gegebenenfalls im Sinne von § 4 Absatz 3. Eine früher erteilte Beförderungszusage unter Verzicht auf Evaluation gemäss § 8 bleibt gültig.
+###### § 7 Assistenzprofessur aus privaten Drittmitteln
 
-###### § 11 Inkrafttreten
+<sup>1</sup> Die Finanzierung einer Assistenzprofessur aus Drittmitteln privater Organisationen oder Personen wird vertraglich zwischen der Universität und dem Drittmittelgeber vereinbart. Den akademischen Grundsätzen der Freiheit von Forschung und Lehre sowie der wissenschaftlichen Qualifizierung der Nachwuchskräfte ist Rechnung zu tragen.
 
-<sup>1</sup> Das Reglement tritt am 1. Oktober 2005 in Kraft. Es ist zu veröffentlichen.
+<sup>2</sup> Eine Assistenzprofessur aus privaten Drittmitteln muss für mindestens fünf Jahre finanziert sein. Eine Auflösung der Vereinbarung ist für beide Parteien nach frühestens drei Jahren möglich.
 
-G 2005 321
+<sup>3</sup> Für die Schaffung und Besetzung einer Assistenzprofessur aus privaten Drittmitteln gelten die §§ 5 und 6.
+
+###### § 8 Ressourcen
+
+<sup>1</sup> Assistenzprofessorinnen und Assistenzprofessoren erhalten im Rahmen der fachspezifischen Erfordernisse eine Grundfinanzierung zur Ermöglichung von Forschung und Lehre.
+
+###### § 9 Stellenumwandlung
+
+<sup>1</sup> Die Stelle von Assistenzprofessorinnen und Assistenzprofessoren mit Tenure Track wird ohne Ausschreibung in eine unbefristete Professur (Ordinariat oder Extraordinariat) umgewandelt, wenn die im Anstellungsvertrag bzw. in der Anstellungsverfügung festgelegten Voraussetzungen erfüllt sind.
+
+<sup>2</sup> Die Stelle von Assistenzprofessorinnen und Assistenzprofessoren ohne Tenure Track kann unter den nachfolgenden Voraussetzungen ohne Ausschreibung in eine unbefristete Professur umgewandelt werden:
+
+- a. Es liegt mindestens eine Habilitation oder ein Forschungsausweis vor, der mit der Habilitation gleichwertig ist,
+- b. die in § 6 Absatz 2 genannten Kriterien sind erfüllt und
+- c. es liegen eine vakante Stelle oder dringender Bedarf für die Schaffung einer solchen Stelle sowie die dafür erforderlichen finanziellen Mittel vor.
+
+<sup>3</sup> Die Fakultäten legen Kriterien und Verfahren für Stellenumwandlungen in Wegleitungen fest.
+
+<sup>4</sup> Über Stellenumwandlungen entscheidet der Senat auf begründeten Antrag der Fakultät; der Entscheid bedarf der Genehmigung durch den Universitätsrat.
+
+G 2018-030
 
 # Änderungstabelle - nach Paragraf
 
 | Element | Beschlussdatum | Inkrafttreten | Änderung | Fundstelle G |
 |---|---|---|---|---|
-| Erlass | 21.09.2005 | 01.10.2005 | Erstfassung | G 2005 321 |
-| § 8 Abs. 4 | 03.05.2006 | 01.06.2006 | geändert | G 2006 162 |
+| Erlass | 25.04.2018 | 01.08.2018 | Erstfassung | G 2018-030 |
 
 # Änderungstabelle - nach Beschlussdatum
 
 | Beschlussdatum | Inkrafttreten | Element | Änderung | Fundstelle G |
 |---|---|---|---|---|
-| 21.09.2005 | 01.10.2005 | Erlass | Erstfassung | G 2005 321 |
-| 03.05.2006 | 01.06.2006 | § 8 Abs. 4 | geändert | G 2006 162 |
+| 25.04.2018 | 01.08.2018 | Erlass | Erstfassung | G 2018-030 |
 
 [^1]: SRL Nr. 539
+[^2]: SRL Nr. 539d
