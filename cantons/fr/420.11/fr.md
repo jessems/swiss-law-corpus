@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "420.11"
 title: "Reglement über die Berufsbildung"
 lang: "fr"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/22811/fr"
+version: "2018-08-01"
+source: "https://www.lexfind.ch/tolv/22813/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5190"
 format: "pdf"
 ---
 
 420.11
 Règlement sur la formation professionnelle (RFP)
-du 23.03.2010 (version entrée en vigueur le 01.01.2016)
+du 23.03.2010 (version entrée en vigueur le 01.08.2018)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu la loi du 13 décembre 2007 sur la formation professionnelle (LFP);
@@ -827,7 +827,7 @@ Art. 60
 
 Forfaits versés (art. 71 LFP) – Prestataires des cours interentreprises
 1
-Le financement des cours interentreprises ne peut excéder 90 % du plafond déterminé par les accords intercantonaux.
+Le financement des cours interentreprises ne peut excéder le plafond déterminé par les accords intercantonaux.
 2
 Le nombre de jours de cours interentreprises subventionnés ne peut pas dépasser le nombre de jours de cours fixés dans les ordonnances fédérales sur
 la formation.
@@ -929,14 +929,17 @@ Elément touché
 23.03.2010
 11.11.2013
 07.12.2015
+03.07.2018
 
 Acte
 Art. 60
 Art. 43
+Art. 60 al. 1
 
 Type de
 modification
 acte de base
+modifié
 modifié
 modifié
 
@@ -945,6 +948,7 @@ vigueur
 01.01.2010
 01.01.2014
 01.01.2016
+01.08.2018
 
 Source (ROF depuis 2002)
 
@@ -953,22 +957,26 @@ vigueur
 01.01.2010
 01.01.2016
 01.01.2014
+01.08.2018
 
 Source (ROF depuis 2002)
 
 2010_043
 2013_114
 2015_133
+2018_053
 
 Tableau des modifications – Par article
 Elément touché
 Acte
 Art. 43
 Art. 60
+Art. 60 al. 1
 
 Type de
 modification
 acte de base
+modifié
 modifié
 modifié
 
@@ -976,9 +984,11 @@ Adoption
 23.03.2010
 07.12.2015
 11.11.2013
+03.07.2018
 
 20
 
 2010_043
 2015_133
 2013_114
+2018_053

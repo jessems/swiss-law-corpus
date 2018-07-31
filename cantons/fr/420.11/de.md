@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "420.11"
 title: "Reglement über die Berufsbildung"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/22811/de"
+version: "2018-08-01"
+source: "https://www.lexfind.ch/tolv/22813/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5190"
 format: "pdf"
 ---
 
 420.11
 Reglement über die Berufsbildung (BBiR)
-vom 23.03.2010 (Fassung in Kraft getreten am 01.01.2016)
+vom 23.03.2010 (Fassung in Kraft getreten am 01.08.2018)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf das Gesetz vom 13. Dezember 2007 über die Berufsbildung
@@ -805,8 +805,7 @@ Art. 60
 
 Pauschalbeiträge (Art. 71 BBiG) – Anbieter von überbetrieblichen Kursen
 1
-Die Finanzierung der überbetrieblichen Kurse darf nicht mehr als 90 % der
-Höchstbeträge gemäss den interkantonalen Vereinbarungen ausmachen.
+Die Finanzierung der überbetrieblichen Kurse darf die Höchstbeträge gemäss den interkantonalen Vereinbarungen nicht überschreiten.
 2
 Die Zahl der subventionierten überbetrieblichen Kurstage kann die Zahl
 der in den Bildungsverordnungen des Bundes festgelegten Kurstage nicht
@@ -900,45 +899,54 @@ Beschluss
 23.03.2010
 11.11.2013
 07.12.2015
+03.07.2018
 
 Berührtes Element
 Erlass
 Art. 60
 Art. 43
+Art. 60 Abs. 1
 
 Änderungstyp
 Grunderlass
 geändert
 geändert
+geändert
 
 Inkrafttreten
 01.01.2010
 01.01.2014
 01.01.2016
+01.08.2018
 
 Quelle (ASF seit 2002)
 2010_043
 2013_114
 2015_133
+2018_053
 
 Inkrafttreten
 01.01.2010
 01.01.2016
 01.01.2014
+01.08.2018
 
 Quelle (ASF seit 2002)
 2010_043
 2015_133
 2013_114
+2018_053
 
 Änderungstabelle – Nach Artikel
 Berührtes Element
 Erlass
 Art. 43
 Art. 60
+Art. 60 Abs. 1
 
 Änderungstyp
 Grunderlass
+geändert
 geändert
 geändert
 
@@ -946,5 +954,6 @@ Beschluss
 23.03.2010
 07.12.2015
 11.11.2013
+03.07.2018
 
 20
