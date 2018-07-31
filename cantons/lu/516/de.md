@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "516"
 title: "Statut der Pädagogischen Hochschule Luzern"
 lang: "de"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/53206/de"
+version: "2018-08-01"
+source: "https://www.lexfind.ch/tolv/184721/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10004"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ Nr. 516
 Statut
 der Pädagogischen Hochschule Luzern
 (PH-Statut)
-vom 20. September 2013 (Stand 1. August 2013)
+vom 20. September 2013 (Stand 1. August 2018)
 
 Der Rat der Pädagogischen Hochschule Luzern,
 gestützt auf § 14 Absatz 1a des Gesetzes über die Lehrerinnen- und Lehrerbildung und
@@ -227,8 +227,8 @@ Kommissionen sind für ihre Tätigkeit der Rektorin oder dem Rektor verantwortli
 Art. 10
 
 Hochschulleitung
-Die Hochschulleitung setzt sich aus der Rektorin oder dem Rektor, der stellvertretenden Rektorin oder dem stellvertretenden Rektor, den Leitenden der Leistungsbereiche
-und dem Leiter oder der Leiterin Verwaltung zusammen.
+Die Hochschulleitung setzt sich aus der Rektorin oder dem Rektor, den Leitenden der
+Leistungsbereiche und der Leiterin oder dem Leiter Verwaltung zusammen. *
 1
 
 Nr. 516
@@ -255,7 +255,8 @@ berät die Rektorin oder den Rektor bei der Erstellung des Budgetentwurfes.
 Die Rektorin oder der Rektor steht der Hochschulleitung vor.
 5
 
-Die Rektorin oder der Rektor kann der stellvertretenden Rektorin oder dem stellvertretenden Rektor Aufgaben zur selbständigen Erledigung übertragen.
+Die Rektorin oder der Rektor kann seiner Stellvertreterin oder seinem Stellvertreter
+Aufgaben zur selbständigen Erledigung übertragen. *
 6
 
 Die Hochschulleitung regelt ihre Organisation und Geschäftstätigkeit.
@@ -412,13 +413,14 @@ Studierende werden vom Studium an der PH Luzern ausgeschlossen, wenn sie die Bed
 
 Sie können aus der PH Luzern ausgeschlossen werden, wenn sie in schwerwiegender
 Weise gegen die Ordnung der PH Luzern verstossen.
-3
-
-Ausgeschlossene Studierende werden durch die Rektorin oder den Rektor exmatrikuliert.
 
 8
 
 Nr. 516
+
+3
+
+Ausgeschlossene Studierende werden durch die Rektorin oder den Rektor exmatrikuliert.
 
 3.3 Gemeinsame Bestimmungen
 Art. 23
@@ -477,13 +479,13 @@ Die Hochschulangehörigen haben nach Massgabe der jeweiligen Benutzungsordnungen
 Die PH Luzern kann von den Studierenden für die Einrichtungen eine Abgabe erheben.
 Dazu regelt sie das Nähere durch Reglement oder Beschluss.
 
+Nr. 516
+
 Art. 27
 1
 
 Studienberatung
 Die PH Luzern kann für die Studierenden eine Studienberatung führen.
-
-Nr. 516
 
 4 Schlussbestimmung
 Art. 28
@@ -501,18 +503,28 @@ Nr. 516
 Änderungstabelle - nach Paragraf
 Element
 Erlass
+Art. 10 Abs. 1
+Art. 10 Abs. 5
 
 Beschlussdatum
 20.09.2013
+11.06.2018
+11.06.2018
 
 Inkrafttreten
 01.08.2013
+01.08.2018
+01.08.2018
 
 Änderung
 Erstfassung
+geändert
+geändert
 
 Fundstelle G
 G 2013 443
+G 2018-044
+G 2018-044
 
 Nr. 516
 
@@ -521,15 +533,25 @@ Nr. 516
 Änderungstabelle - nach Beschlussdatum
 Beschlussdatum
 20.09.2013
+11.06.2018
+11.06.2018
 
 Inkrafttreten
 01.08.2013
+01.08.2018
+01.08.2018
 
 Element
 Erlass
+Art. 10 Abs. 1
+Art. 10 Abs. 5
 
 Änderung
 Erstfassung
+geändert
+geändert
 
 Fundstelle G
 G 2013 443
+G 2018-044
+G 2018-044
