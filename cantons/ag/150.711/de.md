@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "150.711"
 title: "Verordnung zum Gesetz über die Information der Öffentlichkeit, den Datenschutz und das Archivwesen"
 lang: "de"
-version: "2008-07-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/150.711/versions/306/show_as_json"
+version: "2018-08-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/150.711/versions/2631/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/934"
 format: "lexwork"
 ---
@@ -15,11 +15,11 @@ Verordnung<br>zum Gesetz über die Information der Öffentlichkeit, den Datensch
 
 (VIDAG)
 
-Vom 26.09.2007 (Stand 01.07.2008)
+Vom 26.09.2007 (Stand 01.08.2018)
 
 Der Regierungsrat des Kantons Aargau,
 
-gestützt auf § 13 Abs. 4 des Gesetzes über die Organisation des Regierungsrates und der kantonalen Verwaltung (Organisationsgesetz) vom 26. März 1985[^1] und die §§ 12, 27, 30, 40, 43 und 45 des Gesetzes über die Information der Öffentlichkeit, den Datenschutz und das Archivwesen (IDAG) vom 24. Oktober 2006[^2],
+gestützt auf § 13 Abs. 4 des Gesetzes über die Organisation des Regierungsrates und der kantonalen Verwaltung (Organisationsgesetz) vom 26. März 1985[^1] und die §§ 12, 21, 27, 30, 40, 43 und 45 des Gesetzes über die Information der Öffentlichkeit, den Datenschutz und das Archivwesen (IDAG) vom 24. Oktober 2006[^2], \*
 
 beschliesst:
 
@@ -33,7 +33,7 @@ beschliesst:
 
 <sup>3</sup> Das öffentliche Organ kann verlangen, dass die Gesuchstellerin oder der Gesuchsteller das Gesuch präzisiert.
 
-<sup>4</sup> Das öffentliche Organ weist die Gesuchstellerin oder den Gesuchsteller darauf hin, dass auf das Gesuch nicht eingetreten wird, wenn sie oder er innert einer Frist von 20 Tagen nicht die für die Identifizierung des verlangten Dokuments erforderliche Präzisierung macht oder die beauftragte Person für Öffentlichkeit und Datenschutz um Schlichtung anruft (§ 36 Abs. 1 IDAG).
+<sup>4</sup> Das öffentliche Organ weist die Gesuchstellerin oder den Gesuchsteller darauf hin, dass auf das Gesuch nicht eingetreten wird, wenn sie oder er innert einer Frist von 20 Tagen nicht die für die Identifizierung des verlangten Dokuments erforderliche Präzisierung macht (§ 36 Abs. 1 IDAG). \*
 
 <sup>5</sup> Bleibt die verlangte Präzisierung dennoch aus, teilt das öffentliche Organ der Gesuchstellerin oder dem Gesuchsteller schriftlich mit, dass auf das Gesuch nicht eingetreten wird.
 
@@ -43,7 +43,7 @@ beschliesst:
 
 <sup>2</sup> Gesuche um Zugang zu amtlichen Dokumenten des Grossen Rats sind vom Büro zu behandeln. Wird Einsicht in Akten einer Kommission verlangt, behandelt diese die Gesuche selbst. Besteht die Kommission nicht mehr, werden die Gesuche vom Büro behandelt.
 
-<sup>3</sup> Die Gerichte regeln selbst, wer die Gesuche um Zugang zu ihren amtlichen Dokumenten behandelt.
+<sup>3</sup> … \*
 
 <sup>4</sup> Gesuche, die bei einer unzuständigen Stelle eingereicht werden, sind an das zuständige öffentliche Organ weiterzuleiten.
 
@@ -57,47 +57,103 @@ beschliesst:
 
 ###### § 4 Technische und organisatorische Massnahmen
 
-<sup>1</sup> Die öffentlichen Organe haben bei der elektronischen Bearbeitung von Personendaten im Hinblick auf den Datenschutz insbesondere gegen folgende Risiken technische und organisatorische Massnahmen zu ergreifen
+<sup>1</sup> Die öffentlichen Organe haben bei der elektronischen Bearbeitung von Personendaten zur Einhaltung der Vertraulichkeit, Integrität, Verfügbarkeit, Zurechenbarkeit und Nachvollziehbarkeit sowie der Löschfristen insbesondere folgende Massnahmen zu ergreifen: \*
 
-- a) unbefugte oder zufällige Vernichtung,
-- b) zufälligen Verlust,
-- c) technische Fehler,
-- d) Fälschung, Diebstahl oder widerrechtliche Verwendung,
-- e) unbefugtes Ändern, Kopieren, Zugreifen oder andere unbefugte Bearbeitungen,
-- f) unbefugte Einsichts- und Kenntnisnahme.
+- a) \* Zugangskontrolle: unbefugten Personen ist der Zugang zu Einrichtungen, in denen Personendaten verarbeitet werden, zu verwehren,
+- b) \* Datenträgerkontrolle: unbefugten Personen ist das Lesen, Kopieren, Verändern oder Entfernen von Datenträgern zu verunmöglichen,
+- c) \* Transportkontrolle: bei der Bekanntgabe von Personendaten sowie beim Transport von Datenträgern ist zu verhindern, dass die Daten unbefugt gelesen, kopiert, verändert oder gelöscht werden können,
+- d) \* Bekanntgabekontrolle: Datenempfänger, denen Personendaten mittels Einrichtungen zur Datenübertragung bekannt gegeben werden, müssen identifiziert werden können,
+- e) \* Speicherkontrolle: unbefugte Eingabe in den Speicher sowie unbefugte Einsichtnahme, Veränderung oder Löschung gespeicherter Personendaten sind zu verhindern,
+- f) \* Benutzerkontrolle: die Benutzung von automatisierten Datenverarbeitungssystemen mittels Einrichtungen zur Datenübertragung durch unbefugte Personen ist zu verhindern,
+- g) \* Zugriffskontrolle: der Zugriff der berechtigten Personen ist auf diejenigen Personendaten zu beschränken, die sie für die Erfüllung ihrer Aufgabe benötigen,
+- h) \* Eingabekontrolle: in elektronischen Systemen muss nachträglich überprüft werden können, welche Personendaten zu welcher Zeit und von welcher Person eingegeben wurden,
+- i) \* Wiederherstellung: Gewährleistung, dass eingesetzte Systeme im Störungsfall wiederhergestellt werden können,
+- j) \* Zuverlässigkeit, Integrität: Gewährleistung, dass alle Funktionen des Systems zur Verfügung stehen, auftretende Fehlfunktionen gemeldet werden und gespeicherte Personendaten nicht durch Fehlfunktionen des Systems beschädigt werden können.
 
 <sup>2</sup> Die Massnahmen orientieren sich nach dem Zweck, der Art und dem Umfang der Datenbearbeitung sowie den möglichen Gefahren für die Persönlichkeitsrechte betroffener Personen. Sie sind periodisch auf ihre Zweck- und Verhältnismässigkeit hin zu überprüfen und den technischen Entwicklungen anzupassen.
 
-<sup>3</sup> Öffentliche Organe legen in Reglementen ihr Datensicherheitskonzept fest und bestimmen die minimalen Aufbewahrungsfristen der von ihnen bearbeiteten Daten unter Beachtung der Anbietepflicht gemäss § 45 IDAG.
+<sup>3</sup> Öffentliche Organe legen ihr Datensicherheitskonzept fest und bestimmen die Aufbewahrungsfristen der von ihnen bearbeiteten Daten unter Beachtung der Anbietepflichten gemäss Archivgesetzgebung. \*
 
-###### § 5 Automatisierte Bearbeitung
+<sup>4</sup> Spätestens ein Jahr nach Ablauf einer befristeten Anbietepflicht gemäss Archivgesetzgebung oder zehn Jahre nach ihrer Anlage sind vom Archiv nicht übernommene Personendaten zu löschen, ausser sie werden aufgrund einer nachweisbaren Überprüfung für die Aufgabenerfüllung oder zu Beweiszwecken weiterhin benötigt. Die Überprüfung ist spätestens nach zehn Jahren zu wiederholen. Sonderbestimmungen in anderen Erlassen bleiben vorbehalten. \*
 
-<sup>1</sup> Die öffentlichen Organe stellen durch geeignete organisatorische und/oder technische Massnahmen sicher, dass bei der automatisierten Bearbeitung von besonders schützenswerten Personendaten und von Persönlichkeitsprofilen der Datenschutz gewährleistet ist.
+###### § 5 Elektronische Systeme \*
 
-<sup>2</sup> Die von den Datenverarbeitungssystemen ausgegebenen Protokolle über Art, Grund und Zeitpunkt des Zugriffs sowie die Berechtigung dazu sind der beauftragten Person für Öffentlichkeit und Datenschutz während eines Jahres zur Verfügung zu halten.
+<sup>1</sup> Öffentliche Organe dokumentieren beim Betrieb eines elektronischen Systems zur Bearbeitung von Personendaten die zur Gewährleistung der Datensicherheit getroffenen Massnahmen sowie deren Überprüfung und Aktualisierung. \*
 
-<sup>3</sup> Öffentliche Organe melden der beauftragten Person für Öffentlichkeit und Datenschutz jede automatisierte Bearbeitung von Personendaten oder die beabsichtigte Einführung einer neuen Software oder Vernetzung.
+<sup>2</sup> Zugriffe auf Personendaten sind wie folgt zu protokollieren, wenn die Einhaltung der Schutzziele nicht auf andere Art gewährleistet wird: \*
+
+- a) \* Zugriffe von Systemadministratoren
+- b) \* Zugriffe von Nutzenden zur
+  -  Authentifizierung und Autorisierung,
+  -  Dateneingabe und -veränderung,
+  -  Dateneinsicht,
+  -  Datenübermittlung,
+  -  Datenlöschung.
+
+<sup>2<sup>bis</sup></sup> Die Protokolle sind während eines Jahres revisionsgerecht festzuhalten. Sie dürfen ausschliesslich zur Überprüfung der Rechtmässigkeit der Datenbearbeitung und der Sicherstellung der Informations- und Informatiksicherheit verwendet werden. \*
+
+<sup>3</sup> … \*
 
 ## 2.2. Übrige Bestimmungen
 
-###### § 6 Besondere Risiken; Vorabkontrolle
+###### § 6 Erhöhte Risiken; Datenschutz-Folgenabschätzung \*
 
-<sup>1</sup> Die öffentlichen Organe haben der beauftragten Person für Öffentlichkeit und Datenschutz Datenbearbeitungen vorab zur Kontrolle zu unterbreiten, wenn diese geeignet sind
+<sup>1</sup> Öffentliche Organe führen bei jeder Einführung und Erweiterung einer informatikgestützten Anwendung mit Personendaten oder bei Veränderungen der Technologie, die vorausichtlich zu einem erhöhten Risiko für die Persönlichkeit und die Grundrechte der betroffenen Person führt, eine Datenschutz-Folgenabschätzung durch. Ein erhöhtes Risiko ist insbesondere anzunehmen, wenn \*
 
-- a) die Freiheitsrechte Betroffener zu verletzen,
-- b) deren Handlungs- und/oder Entfaltungsmöglichkeiten einzuschränken oder
-- c) technikbedingte Fehler und/oder Missbräuche zu fördern.
+- a) \* das System Profiling ermöglicht,
+- b) \* besonders schützenswerte Personendaten bearbeitet werden,
+- c) \* Bearbeitungen von Personendaten durch Auftragnehmende durchgeführt werden,
+- d) \* zwei oder mehrere öffentliche Organe Personendaten in einem gemeinsamen elektronischen System bearbeiten.
 
-<sup>2</sup> Besteht für die Datenverarbeitung eine gesetzliche Grundlage, ist auch bei besonderen Risiken keine Vorabkontrolle notwendig.
+<sup>2</sup> Auf die Datenschutz-Folgenabschätzung kann verzichtet werden, sofern und soweit die Datenbearbeitungen in der gesetzlichen Grundlage ausdrücklich geregelt werden. \*
+
+<sup>3</sup> Öffentliche Organe halten das Ergebnis der Datenschutz-Folgenabschätzung schriftlich fest (§ 17a Abs. 2 IDAG). Der beauftragten Person für Öffentlichkeit und Datenschutz ist eine Kopie zuzustellen, wenn die Anwendung nicht zur Vorab-Konsultation unterbreitet wird. \*
+
+###### § 6a \* Mindestinhalt der Datenschutz-Folgenabschätzung
+
+<sup>1</sup> Die Datenschutz-Folgenabschätzung enthält mindestens:
+
+- a) das verantwortliche öffentliche Organ, die rechtliche Grundlage, den Zweck und eine systematische Beschreibung der geplanten Datenbearbeitungen,
+- b) eine Bewertung der Notwendigkeit und Verhältnismässigkeit der Datenbearbeitungen in Bezug auf den Zweck,
+- c) eine Bewertung der Risiken für die Persönlichkeit und die Grundrechte der betroffenen Personen unter Beachtung der Schutzziele gemäss § 4 Abs. 1 und
+- d) die technischen und organisatorischen Massnahmen, die zur Bewältigung der Risiken geplant sind (§ 4 Abs. 1), unter anderem in Bezug auf Datenbearbeitungen durch beauftragte Dritte.
+
+###### § 6b \* Vorab-Konsultation; Ablauf
+
+<sup>1</sup> Mit dem Gesuch um Vorab-Konsultation (§ 17b IDAG) reicht das verantwortliche öffentliche Organ die Dokumentation der Datenschutz-Folgenabschätzung ein.
+
+<sup>2</sup> Das öffentliche Organ führt die geplanten Datenverarbeitungen nicht durch, bis die Konsultation abgeschlossen ist.
+
+<sup>3</sup> Die Konsultation ist abgeschlossen, wenn die beauftragte Person für Öffentlichkeit und Datenschutz die Anwendung für unbedenklich erklärt oder eine Empfehlung gemäss § 17b Abs. 2 IDAG abgegeben hat.
+
+###### § 6c \* Verletzung der Datensicherheit; Ausnahme der Meldepflicht
+
+<sup>1</sup> Verletzungen der Datensicherheit sind insbesondere Sicherheitsverletzungen, die zur Vernichtung, zum Verlust, zur Veränderung oder zum unbefugten Zugang zu Personendaten führen.
+
+<sup>2</sup> Der Schutz der betroffenen Person erfordert keine Meldung, wenn
+
+- a) die technischen und organisatorischen Massnahmen des öffentlichen Organs eine Kenntnisnahme der Personendaten durch Unbefugte verhindert haben oder
+- b) das öffentliche Organ durch nachfolgende Massnahmen sichergestellt hat, dass aller Wahrscheinlichkeit nach kein erhöhtes Risiko für die Persönlichkeit und die Grundrechte betroffener Personen mehr besteht oder
+- c) dies mit einem unverhältnismässigen Aufwand verbunden wäre und stattdessen eine öffentliche Bekanntmachung oder eine andere wirksame Informationsmassnahme erfolgt.
 
 ###### § 7 Besonders schützenswerte Personendaten
 
-<sup>1</sup> Besonders schützenswerte Personendaten sind insbesondere Daten über
+<sup>1</sup> Besonders schützenswerte Personendaten sind insbesondere Daten über: \*
 
 - a) die religiösen, weltanschaulichen, politischen oder gewerkschaftlichen Tätigkeiten,
 - b) die Gesundheit, die Intimsphäre oder die ethnische Zugehörigkeit,
 - c) Massnahmen der sozialen Hilfe,
 - d) administrative oder strafrechtliche Verfolgungen und Sanktionen.
+- e) \* die ererbten oder erworbenen genetischen Eigenschaften einer Person, die eindeutige Informationen über deren Physiologie oder deren Gesundheit liefern und insbesondere aus der Analyse einer biologischen Probe der betreffenden Person gewonnen wurden (genetische Daten),
+- f) \* die physischen, physiologischen oder verhaltenstypischen Merkmale einer Person, die mit speziellen technischen Verfahren gewonnen werden und die eindeutige Identifizierung dieser Person ermöglichen oder bestätigen (biometrische Daten).
+
+###### § 7a \* Informationspflicht; Ausnahmen
+
+<sup>1</sup> Bei Datenbekanntgaben für nicht personenbezogene Zwecke, insbesondere für Forschung, Planung und Statistik kann eine Information der betroffenen Personen unterbleiben. Anderslautende gesetzliche Bestimmungen bleiben vorbehalten.
+
+<sup>2</sup> Werden Daten ausschliesslich zur Einhaltung und Kontrolle der Datensicherheit erhoben und gespeichert, besteht keine Pflicht zur Information der betroffenen Personen.
+
+<sup>3</sup> Werden Daten ausschliesslich zur Einhaltung der Aufbewahrungs- und Archivierungsvorschriften erhoben und gespeichert, besteht keine Pflicht zur Information der betroffenen Personen.
 
 ###### § 8 Bestätigung der Datensperre
 
@@ -137,15 +193,24 @@ beschliesst:
 
 <sup>4</sup> Das Reglement ist der beauftragten Person für Öffentlichkeit und Datenschutz mit dem Bewilligungsgesuch (§ 20 Abs. 1 Satz 2 IDAG) einzureichen.
 
-###### § 12 Zentrales abgekürztes Register; Meldepflicht
+###### § 12 \* …
 
-<sup>1</sup> Das von der beauftragen Person für Öffentlichkeit und Datenschutz zu führende Register gemäss § 22 Abs. 4 IDAG enthält Angaben über
+###### § 12a \* Datenverarbeitung im Auftrag
 
-- a) die für die Anlage verantwortliche Behörde,
-- b) den Zweck und die Art der Bearbeitung,
-- c) den Kreis der Zugriffsberechtigten.
+<sup>1</sup> Auftragnehmende für die Bearbeitung von Personendaten sind vom öffentlichen Organ unter besonderer Berücksichtigung der von jenen getroffenen technischen und organisatorischen Massnahmen sorgfältig auszuwählen. Durch Vertrag oder Auflagen sind festzulegen:
 
-<sup>2</sup> Öffentliche Organe stellen der beauftragten Person für Öffentlichkeit und Datenschutz jährlich per 1. Januar eine vollständige Kopie des Registers ihrer Datensammlungen zu. Die im Vorjahr eingetretenen Änderungen heben sie hervor.
+- a) Gegenstand und Dauer des Auftrags,
+- b) Umfang, Art und Zweck der vorgesehenen Datenbearbeitung, die Art der Daten und der Kreis der Betroffenen,
+- c) die zur Einhaltung der Datensicherheit zu treffenden technischen und organisatorischen Massnahmen, deren Kontrolle und Dokumentation,
+- d) Durchsetzung von Ansprüchen betroffener Personen,
+- e) Verpflichtung zur Verschwiegenheit und Überbindung dieser Pflicht auf alle Datenbearbeitenden,
+- f) allfällige Berechtigung zur Vergabe von Unteraufträgen,
+- g) Kontrollrechte des auftraggebenden öffentlichen Organs und entsprechende Duldungs- und Mitwirkungspflichten des Auftragnehmenden,
+- h) Mitteilungspflicht des Auftragnehmenden bei Verletzungen der Datensicherheit,
+- i) Weisungsbefugnis des öffentlichen Organs,
+- j) die Rückgabe überlassener Datenträger und die Löschung beim Auftragnehmenden gespeicherter Daten.
+
+<sup>2</sup> Stellt die Bearbeitung von Personendaten nicht die Hauptpflicht des Auftragnehmenden dar, haben sich die Vereinbarung oder die Auflagen sinngemäss am Inhalt gemäss Abs. 1 zu orientieren.
 
 ###### § 13 Nahe Verwandtschaft
 
@@ -163,51 +228,37 @@ beschliesst:
 
 <sup>2</sup> Die beauftragte Person für Öffentlichkeit und Datenschutz stellt ihr Personal an. Sie kann Sachverständige beiziehen, wenn die Erfüllung ihrer Aufgaben besondere Fachkenntnisse erfordert.
 
-###### § 16 Schlichtungsverfahren 1. Einleitung
+###### § 16 \* …
 
-<sup>1</sup> Das Begehren um Durchführung des Schlichtungsverfahrens ist schriftlich einzureichen. Die Eingabe muss den Sachverhalt darlegen sowie einen Antrag und eine Begründung enthalten.
+###### § 17 \* …
 
-###### § 17 2. Sachverhaltsfeststellung; Beweismittel
-
-<sup>1</sup> Die Parteien haben die für die Behandlung des Streitfalles notwendigen Unterlagen einzureichen.
-
-<sup>2</sup> Die beauftragte Person für Öffentlichkeit und Datenschutz stellt den Sachverhalt von Amtes wegen fest. Sie würdigt die eingereichten Unterlagen nach freiem Ermessen. Sie kann die Parteien und von diesen bezeichnete Personen formlos befragen, schriftliche Auskünfte einholen und einen Augenschein durchführen. Sie gibt den Beteiligten Gelegenheit zur schriftlichen Stellungnahme.
-
-<sup>3</sup> Die Schlichtungsverhandlung ist nicht öffentlich.
-
-###### § 18 3. Empfehlung
-
-<sup>1</sup> Kommt im Schlichtungsverfahren keine umfassende Einigung zustande, eröffnet die beauftragte Person für Öffentlichkeit und Datenschutz den Parteien die Empfehlung mit folgenden Angaben
-
-- a) Datum,
-- b) Parteien,
-- c) Anträge und Begründung,
-- d) Erwägungen der beauftragten Person für Öffentlichkeit und Datenschutz,
-- e) Ergebnis,
-- f) Bezeichnung der den Parteien zur Verfügung stehenden Rechtsmittel,
-- g) Unterschrift der beauftragten Person für Öffentlichkeit und Datenschutz.
+###### § 18 \* …
 
 ###### § 19 Fristen
 
-<sup>1</sup> Gesuche um Auskunft und/oder Zugang zu amtlichen Dokumenten sind nach Möglichkeit innert 10 Tagen, Gesuche um Durchführung des Schlichtungsverfahrens innert 30 Tagen zu erledigen.
+<sup>1</sup> Gesuche um Auskunft und/oder Zugang zu amtlichen Dokumenten sind nach Möglichkeit innert 10 Tagen zu erledigen. \*
 
-<sup>2</sup> Empfehlungen sind den Parteien innert 20 Tagen abzugeben.
+<sup>2</sup> … \*
+
+<sup>3</sup> Öffentliche Organe geben innert 30 Tagen nach Erhalt einer Empfehlung gemäss § 32 Abs. 3 IDAG schriftlich eine Erklärung ab, ob sie die Empfehlung annehmen. \*
 
 ###### § 20 Publikation
 
 <sup>1</sup> Die beauftragte Person für Öffentlichkeit und Datenschutz sorgt für eine geeignete Publikation der Empfehlungen und Entscheide gemäss § 32 Abs. 3–5 IDAG in anonymisierter Form, vorzugsweise im Internet.
 
-###### § 21 Zusammenarbeit; Zustellung
+###### § 21 Zusammenarbeit; Behördenbeschwerde \*
 
-<sup>1</sup> Stellen sich Fragen zur Informatiksicherheit oder andere die Informatik betreffende Fragen, holt die beauftragte Person für Öffentlichkeit und Datenschutz die Stellungnahme der Staatskanzlei ein.
+<sup>1</sup> Stellen sich Fragen zur Informatiksicherheit oder andere die Informatik betreffende Fragen, holt die beauftragte Person für Öffentlichkeit und Datenschutz die Stellungnahme des Departements Finanzen und Ressourcen ein. \*
 
-<sup>2</sup> Die öffentlichen Organe holen vor dem Erlass von Richtlinien, Reglementen oder Weisungen im Anwendungsbereich des IDAG die Stellungnahme der beauftragten Person für Öffentlichkeit und Datenschutz ein.
+<sup>2</sup> Die öffentlichen Organe holen vor dem Erlass von Gesetzen, Verordnungen, Richtlinien, Reglementen oder Weisungen im Anwendungsbereich des IDAG die Stellungnahme der beauftragten Person für Öffentlichkeit und Datenschutz ein. \*
 
-<sup>3</sup> Entwürfe zu Erlassen und Entscheide im Anwendungsbereich des IDAG sind der beauftragten Person für Öffentlichkeit und Datenschutz zuzustellen, soweit sie nicht ohnehin Partei ist.
+<sup>3</sup> Entscheide im Anwendungsbereich des IDAG sind der beauftragten Person für Öffentlichkeit und Datenschutz zuzustellen, soweit sie nicht ohnehin Partei ist. Sie ist zur Erhebung von Verwaltungs- und von Verwaltungsgerichtsbeschwerden befugt. \*
+
+<sup>4</sup> Hatte die beauftragte Person für Öffentlichkeit und Datenschutz die Möglichkeit zur Erhebung der Beschwerde, erlässt sie weder Empfehlungen noch Verfügungen in der gleichen Sache, sofern nicht Wiedererwägungsgründe gemäss § 39 Abs. 2 des Gesetzes über die Verwaltungsrechtspflege (Verwaltungsrechtspflegegesetz, VRPG) vom 4. Dezember 2007[^3] vorliegen. \*
 
 ###### § 22 Gebühren; aufwändiges Verfahren
 
-<sup>1</sup> Die Höhe der gemäss § 40 Abs. 2 IDAG von den öffentlichen Organen zu beziehenden Gebühren bemisst sich nach den Ansätzen der Verordnung über die Kanzleigebühren vom 14. Oktober 1991[^3].
+<sup>1</sup> Die Höhe der gemäss § 40 Abs. 2 IDAG von den öffentlichen Organen zu beziehenden Gebühren bemisst sich nach den Ansätzen der Verordnung über die Kanzleigebühren vom 14. Oktober 1991[^4].
 
 <sup>2</sup> Ein Verfahren ist aufwendig gemäss § 40 Abs. 2 lit. a IDAG, wenn das öffentliche Organ durch das Verfahren insgesamt eine halbe Stunde und mehr beschäftigt wird.
 
@@ -231,9 +282,7 @@ beschliesst:
 
 <sup>3</sup> Der Fristenlauf wird ab Datum des jüngsten Dokuments eines Geschäfts berechnet.
 
-###### § 25 Dokumente der Untersuchungs-, Strafbefehls- und Gerichtsbehörden
-
-<sup>1</sup> Die nach Massgabe des Gerichtsorganisationsrechts und des IDAG bestehende Ablieferungspflicht für Dokumente der Gerichte, der Bezirksämter (für strafbefehlsrichterliche und vormundschaftsrechtliche Akten) und des Untersuchungsamts richtet sich nach den Fristen des Archivierungsreglements der Justizbehörden.
+###### § 25 \* …
 
 ###### § 26 Von der Anbietepflicht ausgenommene Dokumente
 
@@ -324,13 +373,118 @@ Dr. Grünenfelder
 | Beschluss | Inkrafttreten | Element | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | 26.09.2007 | 01.07.2008 | Erlass | Erstfassung | 2008 S. 75 |
+| 23.05.2018 | 01.08.2018 | Ingress | geändert | 2018/4-21 |
+| 23.05.2018 | 01.08.2018 | § 1 Abs. 4 | geändert | 2018/4-21 |
+| 23.05.2018 | 01.08.2018 | § 2 Abs. 3 | aufgehoben | 2018/4-21 |
+| 23.05.2018 | 01.08.2018 | § 4 Abs. 1 | geändert | 2018/4-21 |
+| 23.05.2018 | 01.08.2018 | § 4 Abs. 1, lit. a) | geändert | 2018/4-21 |
+| 23.05.2018 | 01.08.2018 | § 4 Abs. 1, lit. b) | geändert | 2018/4-21 |
+| 23.05.2018 | 01.08.2018 | § 4 Abs. 1, lit. c) | geändert | 2018/4-21 |
+| 23.05.2018 | 01.08.2018 | § 4 Abs. 1, lit. d) | geändert | 2018/4-21 |
+| 23.05.2018 | 01.08.2018 | § 4 Abs. 1, lit. e) | geändert | 2018/4-21 |
+| 23.05.2018 | 01.08.2018 | § 4 Abs. 1, lit. f) | geändert | 2018/4-21 |
+| 23.05.2018 | 01.08.2018 | § 4 Abs. 1, lit. g) | eingefügt | 2018/4-21 |
+| 23.05.2018 | 01.08.2018 | § 4 Abs. 1, lit. h) | eingefügt | 2018/4-21 |
+| 23.05.2018 | 01.08.2018 | § 4 Abs. 1, lit. i) | eingefügt | 2018/4-21 |
+| 23.05.2018 | 01.08.2018 | § 4 Abs. 1, lit. j) | eingefügt | 2018/4-21 |
+| 23.05.2018 | 01.08.2018 | § 4 Abs. 3 | geändert | 2018/4-21 |
+| 23.05.2018 | 01.08.2018 | § 4 Abs. 4 | eingefügt | 2018/4-21 |
+| 23.05.2018 | 01.08.2018 | § 5 | Titel geändert | 2018/4-21 |
+| 23.05.2018 | 01.08.2018 | § 5 Abs. 1 | geändert | 2018/4-21 |
+| 23.05.2018 | 01.08.2018 | § 5 Abs. 2 | geändert | 2018/4-21 |
+| 23.05.2018 | 01.08.2018 | § 5 Abs. 2, lit. a) | eingefügt | 2018/4-21 |
+| 23.05.2018 | 01.08.2018 | § 5 Abs. 2, lit. b) | eingefügt | 2018/4-21 |
+| 23.05.2018 | 01.08.2018 | § 5 Abs. 2<sup>bis</sup> | eingefügt | 2018/4-21 |
+| 23.05.2018 | 01.08.2018 | § 5 Abs. 3 | aufgehoben | 2018/4-21 |
+| 23.05.2018 | 01.08.2018 | § 6 | Titel geändert | 2018/4-21 |
+| 23.05.2018 | 01.08.2018 | § 6 Abs. 1 | geändert | 2018/4-21 |
+| 23.05.2018 | 01.08.2018 | § 6 Abs. 1, lit. a) | geändert | 2018/4-21 |
+| 23.05.2018 | 01.08.2018 | § 6 Abs. 1, lit. b) | geändert | 2018/4-21 |
+| 23.05.2018 | 01.08.2018 | § 6 Abs. 1, lit. c) | geändert | 2018/4-21 |
+| 23.05.2018 | 01.08.2018 | § 6 Abs. 1, lit. d) | eingefügt | 2018/4-21 |
+| 23.05.2018 | 01.08.2018 | § 6 Abs. 2 | geändert | 2018/4-21 |
+| 23.05.2018 | 01.08.2018 | § 6 Abs. 3 | eingefügt | 2018/4-21 |
+| 23.05.2018 | 01.08.2018 | § 6a | eingefügt | 2018/4-21 |
+| 23.05.2018 | 01.08.2018 | § 6b | eingefügt | 2018/4-21 |
+| 23.05.2018 | 01.08.2018 | § 6c | eingefügt | 2018/4-21 |
+| 23.05.2018 | 01.08.2018 | § 7 Abs. 1 | geändert | 2018/4-21 |
+| 23.05.2018 | 01.08.2018 | § 7 Abs. 1, lit. e) | eingefügt | 2018/4-21 |
+| 23.05.2018 | 01.08.2018 | § 7 Abs. 1, lit. f) | eingefügt | 2018/4-21 |
+| 23.05.2018 | 01.08.2018 | § 7a | eingefügt | 2018/4-21 |
+| 23.05.2018 | 01.08.2018 | § 12 | aufgehoben | 2018/4-21 |
+| 23.05.2018 | 01.08.2018 | § 12a | eingefügt | 2018/4-21 |
+| 23.05.2018 | 01.08.2018 | § 16 | aufgehoben | 2018/4-21 |
+| 23.05.2018 | 01.08.2018 | § 17 | aufgehoben | 2018/4-21 |
+| 23.05.2018 | 01.08.2018 | § 18 | aufgehoben | 2018/4-21 |
+| 23.05.2018 | 01.08.2018 | § 19 Abs. 1 | geändert | 2018/4-21 |
+| 23.05.2018 | 01.08.2018 | § 19 Abs. 2 | aufgehoben | 2018/4-21 |
+| 23.05.2018 | 01.08.2018 | § 19 Abs. 3 | eingefügt | 2018/4-21 |
+| 23.05.2018 | 01.08.2018 | § 21 | Titel geändert | 2018/4-21 |
+| 23.05.2018 | 01.08.2018 | § 21 Abs. 1 | geändert | 2018/4-21 |
+| 23.05.2018 | 01.08.2018 | § 21 Abs. 2 | geändert | 2018/4-21 |
+| 23.05.2018 | 01.08.2018 | § 21 Abs. 3 | geändert | 2018/4-21 |
+| 23.05.2018 | 01.08.2018 | § 21 Abs. 4 | eingefügt | 2018/4-21 |
+| 23.05.2018 | 01.08.2018 | § 25 | aufgehoben | 2018/4-21 |
 
 # Änderungstabelle - Nach Paragraph
 
 | Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 26.09.2007 | 01.07.2008 | Erstfassung | 2008 S. 75 |
+| Ingress | 23.05.2018 | 01.08.2018 | geändert | 2018/4-21 |
+| § 1 Abs. 4 | 23.05.2018 | 01.08.2018 | geändert | 2018/4-21 |
+| § 2 Abs. 3 | 23.05.2018 | 01.08.2018 | aufgehoben | 2018/4-21 |
+| § 4 Abs. 1 | 23.05.2018 | 01.08.2018 | geändert | 2018/4-21 |
+| § 4 Abs. 1, lit. a) | 23.05.2018 | 01.08.2018 | geändert | 2018/4-21 |
+| § 4 Abs. 1, lit. b) | 23.05.2018 | 01.08.2018 | geändert | 2018/4-21 |
+| § 4 Abs. 1, lit. c) | 23.05.2018 | 01.08.2018 | geändert | 2018/4-21 |
+| § 4 Abs. 1, lit. d) | 23.05.2018 | 01.08.2018 | geändert | 2018/4-21 |
+| § 4 Abs. 1, lit. e) | 23.05.2018 | 01.08.2018 | geändert | 2018/4-21 |
+| § 4 Abs. 1, lit. f) | 23.05.2018 | 01.08.2018 | geändert | 2018/4-21 |
+| § 4 Abs. 1, lit. g) | 23.05.2018 | 01.08.2018 | eingefügt | 2018/4-21 |
+| § 4 Abs. 1, lit. h) | 23.05.2018 | 01.08.2018 | eingefügt | 2018/4-21 |
+| § 4 Abs. 1, lit. i) | 23.05.2018 | 01.08.2018 | eingefügt | 2018/4-21 |
+| § 4 Abs. 1, lit. j) | 23.05.2018 | 01.08.2018 | eingefügt | 2018/4-21 |
+| § 4 Abs. 3 | 23.05.2018 | 01.08.2018 | geändert | 2018/4-21 |
+| § 4 Abs. 4 | 23.05.2018 | 01.08.2018 | eingefügt | 2018/4-21 |
+| § 5 | 23.05.2018 | 01.08.2018 | Titel geändert | 2018/4-21 |
+| § 5 Abs. 1 | 23.05.2018 | 01.08.2018 | geändert | 2018/4-21 |
+| § 5 Abs. 2 | 23.05.2018 | 01.08.2018 | geändert | 2018/4-21 |
+| § 5 Abs. 2, lit. a) | 23.05.2018 | 01.08.2018 | eingefügt | 2018/4-21 |
+| § 5 Abs. 2, lit. b) | 23.05.2018 | 01.08.2018 | eingefügt | 2018/4-21 |
+| § 5 Abs. 2<sup>bis</sup> | 23.05.2018 | 01.08.2018 | eingefügt | 2018/4-21 |
+| § 5 Abs. 3 | 23.05.2018 | 01.08.2018 | aufgehoben | 2018/4-21 |
+| § 6 | 23.05.2018 | 01.08.2018 | Titel geändert | 2018/4-21 |
+| § 6 Abs. 1 | 23.05.2018 | 01.08.2018 | geändert | 2018/4-21 |
+| § 6 Abs. 1, lit. a) | 23.05.2018 | 01.08.2018 | geändert | 2018/4-21 |
+| § 6 Abs. 1, lit. b) | 23.05.2018 | 01.08.2018 | geändert | 2018/4-21 |
+| § 6 Abs. 1, lit. c) | 23.05.2018 | 01.08.2018 | geändert | 2018/4-21 |
+| § 6 Abs. 1, lit. d) | 23.05.2018 | 01.08.2018 | eingefügt | 2018/4-21 |
+| § 6 Abs. 2 | 23.05.2018 | 01.08.2018 | geändert | 2018/4-21 |
+| § 6 Abs. 3 | 23.05.2018 | 01.08.2018 | eingefügt | 2018/4-21 |
+| § 6a | 23.05.2018 | 01.08.2018 | eingefügt | 2018/4-21 |
+| § 6b | 23.05.2018 | 01.08.2018 | eingefügt | 2018/4-21 |
+| § 6c | 23.05.2018 | 01.08.2018 | eingefügt | 2018/4-21 |
+| § 7 Abs. 1 | 23.05.2018 | 01.08.2018 | geändert | 2018/4-21 |
+| § 7 Abs. 1, lit. e) | 23.05.2018 | 01.08.2018 | eingefügt | 2018/4-21 |
+| § 7 Abs. 1, lit. f) | 23.05.2018 | 01.08.2018 | eingefügt | 2018/4-21 |
+| § 7a | 23.05.2018 | 01.08.2018 | eingefügt | 2018/4-21 |
+| § 12 | 23.05.2018 | 01.08.2018 | aufgehoben | 2018/4-21 |
+| § 12a | 23.05.2018 | 01.08.2018 | eingefügt | 2018/4-21 |
+| § 16 | 23.05.2018 | 01.08.2018 | aufgehoben | 2018/4-21 |
+| § 17 | 23.05.2018 | 01.08.2018 | aufgehoben | 2018/4-21 |
+| § 18 | 23.05.2018 | 01.08.2018 | aufgehoben | 2018/4-21 |
+| § 19 Abs. 1 | 23.05.2018 | 01.08.2018 | geändert | 2018/4-21 |
+| § 19 Abs. 2 | 23.05.2018 | 01.08.2018 | aufgehoben | 2018/4-21 |
+| § 19 Abs. 3 | 23.05.2018 | 01.08.2018 | eingefügt | 2018/4-21 |
+| § 21 | 23.05.2018 | 01.08.2018 | Titel geändert | 2018/4-21 |
+| § 21 Abs. 1 | 23.05.2018 | 01.08.2018 | geändert | 2018/4-21 |
+| § 21 Abs. 2 | 23.05.2018 | 01.08.2018 | geändert | 2018/4-21 |
+| § 21 Abs. 3 | 23.05.2018 | 01.08.2018 | geändert | 2018/4-21 |
+| § 21 Abs. 4 | 23.05.2018 | 01.08.2018 | eingefügt | 2018/4-21 |
+| § 25 | 23.05.2018 | 01.08.2018 | aufgehoben | 2018/4-21 |
 
 [^1]: SAR 153.100
 [^2]: SAR 150.700
-[^3]: SAR 661.113
+[^3]: SAR 271.200
+[^4]: SAR 661.113
