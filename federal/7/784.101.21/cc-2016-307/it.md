@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/307"
 title: "Ordinanza dell'UFCOM sugli impianti di telecomunicazione (OOIT)"
 short: "OOIT"
 lang: "it"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/307/20180101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2016-307-20180101-it-pdf-a.pdf"
+version: "2018-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/307/20180801/it/pdf-a/fedlex-data-admin-ch-eli-cc-2016-307-20180801-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sugli impianti di telecomunicazione
 784.101.21
 
 (OOIT)
-del 26 maggio 2016 (Stato 1° gennaio 2018)
+del 26 maggio 2016 (Stato 1° agosto 2018)
 
 L’Ufficio federale delle comunicazioni (UFCOM),
 visto l’articolo 31 capoverso 5 della legge del 30 aprile 19971 sulle
@@ -311,7 +311,7 @@ Allegato 29
 
 Prescrizioni tecniche applicabili alle interfacce di cui
 all’articolo 3 capoverso 1 OIT10
-Numero
+N.
 
 Titolo del documento
 
@@ -386,40 +386,40 @@ Applicazioni senza filo nel settore sanitario
 
 Edizione
 
-8
-6
-6
-5
-2
-1
-11
-17
-8
-22
-14
-6
-7
-7
-16
-4
-7
-7
-8
-5
-5
-4
-11
-12
-2
-10
 9
+7
+7
+6
+3
+2
+12
+18
+9
+23
+15
+7
+9
+8
+17
+5
+8
+8
+9
+6
+6
+5
+12
+13
+3
+11
+10
+14
 13
 12
-11
-14
+15
 
-Aggiornato dal n. I dell’O dell’UFCOM del 15 mag. 2017 (RU 2017 3201) e dal n. II cpv.
-2 dell’O dell’UFCOM del 21 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 7137).
+Nuovo testo giusta il n. I cpv. 1 dell’O dell’UFCOM del 3 lug. 2018, in vigore dal 1° ago.
+2018 (RU 2018 2685).
 Le prescrizioni applicabili alle interfacce sono ottenibili presso l’Ufficio federale delle
 comunicazioni, rue de l’Avenir 44, casella postale, 2501 Bienne oppure consultabili
 in rete al seguente indirizzo: www.ufcom.ch > L’UFCOM > Basi legali > Prassi
@@ -427,7 +427,7 @@ d’esecuzione > Apparecchi e impianti > Prescrizioni tecniche delle interfacce 
 
 Impianti di telecomunicazione. O dell’UFCOM
 
-Numero
+N.
 
 Titolo del documento
 
@@ -461,18 +461,18 @@ Radiolocalizzazione (civile)
 
 Edizione
 
-7
-16
-21
-13
+8
+17
+22
+14
+10
+12
+14
+11
 9
 11
-13
-10
 8
-10
-7
-7
+8
 
 7
 
@@ -617,21 +617,19 @@ b) iiii: numero individuale a quattro cifre.
 Impianti di telecomunicazione. O dell’UFCOM
 
 784.101.21
-Allegato 5
+Allegato 514
 (art. 4 cpv. 2 e art. 6)
 
 Prescrizioni tecniche e amministrative varie
 N.
 
-Titolo del documento14
+Titolo del documento15
 
 PTA 5.1
-(art.6)
+(art. 6)
 
 Prescrizioni tecniche e amministrative concernenti gli impianti
-terminali di telecomunicazione collegati per filo basati sulla tecnologia delle correnti portanti in linea (CPL) nell’ambito dei servizi di
-telecomunicazione e delle reti private che si estendono a diversi
-edifici non contigui.
+terminali di telecomunicazione collegati per filo basati sulla tecnologia delle correnti portanti in linea (CPL).
 Prescrizioni tecniche e amministrative applicabili agli impianti di
 radiocomunicazione previsti per garantire la sicurezza pubblica da
 parte delle autorità: impianti che provocano interferenze nei penitenziari.
@@ -653,17 +651,19 @@ PTA 5.4
 (art. 4 cpv. 2)
 
 14
+15
 
 Edizione
 
-3
-
+4
 1
 
 1
 
 1
 
+Aggiornato dal n. I cpv. 2 dell’O dell’UFCOM del 3 lug. 2018, in vigore dal 1° ago. 2018
+(RU 2018 2685).
 Queste prescrizioni tecniche e amministrative sono ottenibili presso l’UFCOM, rue de
 l’Avenir 44, casella postale, 2501 Bienne, oppure consultabili in rete all’indirizzo:
 www.ufcom.ch > L’UFCOM > Basi legali > Prassi d’esecuzione > Apparecchi e impianti
@@ -673,6 +673,86 @@ www.ufcom.ch > L’UFCOM > Basi legali > Prassi d’esecuzione > Apparecchi e im
 
 784.101.21
 
+Telecomunicazioni
+
+Allegato 616
+(art. 2a)
+
+Pittogramma
+1 Il pittogramma si presenta sotto forma di tabella.
+2 Include il seguente simbolo:
+
+3 Per un impianto di radiocomunicazione recante il marchio di conformità svizzero
+
+secondo l’allegato 1 numero 1 OIT riporta, sotto o accanto al simbolo di cui al
+capoverso 2, l’abbreviazione della Svizzera (CH).
+4 Per un impianto di radiocomunicazione recante il marchio di conformità estero
+
+secondo l’allegato 1 numero 2 OIT riporta, sotto o accanto al simbolo di cui al
+capoverso 2, le abbreviazioni dei Paesi in cui esistono restrizioni d’esercizio.
+5 Le abbreviazioni di cui al capoverso 4 sono definite nell’allegato II del regolamen-
+
+to di esecuzione (UE) 2017/135417; sono completate dai Paesi seguenti:
+a.
+
+Svizzera: CH;
+
+b.
+
+Liechtenstein: LI;
+
+c.
+
+Norvegia: NO;
+
+d.
+
+Islanda: IS.
+
+6 Variazioni nella presentazione del pittogramma e del suo contenuto (per esempio
+
+colore, forma vuota o piena, spessore del tratto) sono autorizzate, a condizione che il
+pittogramma resti visibile e leggibile.
+
+16
+17
+
 12
+
+Introdotto dal n. II cpv. 3 dell’O dell’UFCOM del 21 nov. 2017, in vigore dal 9 ago. 2018
+(RU 2017 7137 7787).
+Regolamento di esecuzione (UE) 2017/1354 della Commissione, del 20 luglio 2017,
+che specifica le modalità di presentazione delle informazioni di cui all’articolo 10, paragrafo 10, della direttiva 2014/53/UE del Parlamento europeo e del Consiglio,
+versione GU L 190 del 21.7.2017, pag. 7.
+
+784.101.21
+
+Impianti di telecomunicazione. O dell’UFCOM
+
+7 Esempio a carattere informativo:
+
+CH
+
+FR
+
+ES
+
+IT
+
+DK
+
+DE
+
+CH
+
+IT
+
+DE
+
+13
+
+784.101.21
+
+14
 
 Telecomunicazioni
