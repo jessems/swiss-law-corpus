@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "215.1"
 title: "Mittelschulgesetz"
 lang: "de"
-version: "2016-08-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/215.1/versions/2128/show_as_json"
+version: "2018-08-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/215.1/versions/2410/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14310"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Mittelschulgesetz
 
 (MSG)
 
-vom 12.06.1980 (Stand 01.08.2016)
+vom 12.06.1980 (Stand 01.08.2018)
 
 Der Grosse Rat des Kantons St.Gallen
 
@@ -142,6 +142,12 @@ als Gesetz:[^3]
 <sup>1</sup> Die Fachmittelschule bereitet auf eine höhere Ausbildung, insbesondere in den Bereichen Pädagogik, Soziales, Musik, Gestaltung und Gesundheit, vor.
 
 <sup>2</sup> Sie schliesst an die dritte Sekundarklasse an, umfasst drei bis vier Jahreskurse und führt zur Abschluss- und zur Fachmaturitätsprüfung nach den Vorschriften über den Fachmittelschulabschluss und die Fachmaturität.
+
+###### Art. 11<sup>bis</sup>\* Freiwilliger Instrumental- und Vokalunterricht
+
+<sup>1</sup> Die Mittelschulen bieten für Schülerinnen und Schüler freiwilligen Instrumental- und Vokalunterricht an. Sie ermöglichen den Zugang zum freiwilligen Instrumental- und Vokalunterricht auch Schülerinnen und Schülern der kantonalen Berufsfachschulen mit Wohnsitz im Kanton St.Gallen.
+
+<sup>2</sup> Die Gebühr richtet sich nach Art. 12a des Bundesgesetzes über die Kulturförderung vom 11. Dezember 2009[^4].
 
 ###### Art. 12\* …
 
@@ -384,7 +390,7 @@ als Gesetz:[^3]
 
 ###### Art. 55\* Ergänzende Vorschriften
 
-<sup>1</sup> Für das Arbeitsverhältnis der Lehrpersonen sowie der Inhaberinnen und der Inhaber von Schulämtern gilt das Personalgesetz vom 25. Januar 2011[^4], soweit dieses Gesetz nichts anderes bestimmt.
+<sup>1</sup> Für das Arbeitsverhältnis der Lehrpersonen sowie der Inhaberinnen und der Inhaber von Schulämtern gilt das Personalgesetz vom 25. Januar 2011[^5], soweit dieses Gesetz nichts anderes bestimmt.
 
 ## (4.2.) 2. Rechte und Pflichten
 
@@ -510,13 +516,13 @@ als Gesetz:[^3]
 
 ###### Art. 75 Stellung und Aufgaben
 
-<sup>1</sup> Das zuständige Departement[^5] erfüllt die Aufgaben, die ihm durch Gesetz, Verordnung oder Beschluss der Regierung übertragen werden.\*
+<sup>1</sup> Das zuständige Departement[^6] erfüllt die Aufgaben, die ihm durch Gesetz, Verordnung oder Beschluss der Regierung übertragen werden.\*
 
 # (7.) VII. Verwaltungsverfahren und Rechtsschutz
 
 ###### Art. 76 Grundsatz
 
-<sup>1</sup> Verwaltungsverfahren und Rechtsschutz richten sich nach den Vorschriften des Gesetzes über die Verwaltungsrechtspflege[^6], soweit dieses Gesetz nichts anderes bestimmt.
+<sup>1</sup> Verwaltungsverfahren und Rechtsschutz richten sich nach den Vorschriften des Gesetzes über die Verwaltungsrechtspflege[^7], soweit dieses Gesetz nichts anderes bestimmt.
 
 ###### Art. 77\* Beschwerden
 
@@ -599,9 +605,9 @@ als Gesetz:[^3]
 - d) die Fortbildung und die Beurlaubung der Lehrpersonen;
 - e) die Disziplinarordnung für Schülerinnen und Schüler.
 
-###### Art. 86 [^7]
+###### Art. 86 [^8]
 
-###### Art. 87 [^8]
+###### Art. 87 [^9]
 
 ###### Art. 88\* Übergangsbestimmung
 
@@ -609,7 +615,7 @@ als Gesetz:[^3]
 
 ###### Art. 89 Vollzugsbeginn
 
-<sup>1</sup> Dieses Gesetz wird gleichzeitig mit dem Gesetz über die Pädagogische Hochschule[^9] in Vollzug gesetzt. Die Regierung bestimmt den Vollzugsbeginn.\*
+<sup>1</sup> Dieses Gesetz wird gleichzeitig mit dem Gesetz über die Pädagogische Hochschule[^10] in Vollzug gesetzt. Die Regierung bestimmt den Vollzugsbeginn.\*
 
 nGS 16-17
 
@@ -635,6 +641,7 @@ nGS 16-17
 | Art. 10 | geändert | 34–60 | 17.06.1999 | *keine Angabe* |
 | Art. 10<sup>bis</sup> | eingefügt | 2016-069 | 09.08.2016 | 01.08.2016 |
 | Art. 11 | geändert | 47–38 | 29.11.2011 | *keine Angabe* |
+| Art. 11<sup>bis</sup> | eingefügt | 2018-043 | 15.08.2017 | 01.08.2018 |
 | Art. 12 | aufgehoben | 34–61 | 17.06.1999 | *keine Angabe* |
 | Gliederungstitel 2.1.2. | aufgehoben | 34-61 | 17.06.1999 | *keine Angabe* |
 | Art. 13 | aufgehoben | 34–61 | 17.06.1999 | *keine Angabe* |
@@ -844,13 +851,15 @@ nGS 16-17
 | 09.08.2016 | 01.08.2016 | Art. 2, Abs. 1, b<sup>bis</sup>) | eingefügt | 2016-069 |
 | 09.08.2016 | 01.08.2016 | Art. 7, Abs. 1, b<sup>bis</sup>) | eingefügt | 2016-069 |
 | 09.08.2016 | 01.08.2016 | Art. 10<sup>bis</sup> | eingefügt | 2016-069 |
+| 15.08.2017 | 01.08.2018 | Art. 11<sup>bis</sup> | eingefügt | 2018-043 |
 
 [^1]: ABl 1979, 1537.
 [^2]: Aufgehoben; nGS 25–61 (sGS 111.1).
 [^3]: Abgekürzt MSG. nGS 16–17; nGS 25–24; nGS 32–89; nGS 37–68; nGS 43–112. Vom Grossen Rat erlassen am 22. April 1980; nach unbenützter Referendumsfrist rechtsgültig geworden am 12. Juni 1980; in Vollzug ab Beginn des Schuljahres 1981/82.
-[^4]: sGS 143.1.
-[^5]: Bildungsdepartement, Art. 23 GeschR, sGS 141.3.
-[^6]: sGS 951.1.
-[^7]: Überholt.
+[^4]: SR 442.1.
+[^5]: sGS 143.1.
+[^6]: Bildungsdepartement, Art. 23 GeschR, sGS 141.3.
+[^7]: sGS 951.1.
 [^8]: Überholt.
-[^9]: sGS 215.2.
+[^9]: Überholt.
+[^10]: sGS 215.2.
