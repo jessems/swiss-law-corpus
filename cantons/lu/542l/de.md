@@ -1,10 +1,10 @@
 ---
 jurisdiction: "LU"
 number: "542l"
-title: "Reglement über den Zertifikatsstudiengang (Certificate of Advanced Studies) Philosphie + Medizin an der Fakultät II für Kultur- und Sozialwissenschaften der Universität Luzern"
+title: "Reglement über den Zertifikatsstudiengang (Certificate of Advanced Studies) Philosophie + Medizin an der Kultur- und Sozialwissenschaftlichen Fakultät der Universität Luzern"
 lang: "de"
-version: "2015-02-01"
-source: "https://www.lexfind.ch/tolv/62416/de"
+version: "2018-08-01"
+source: "https://www.lexfind.ch/tolv/62418/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11798"
 format: "pdf"
 ---
@@ -13,27 +13,14 @@ Nr. 542l
 Reglement
 über den Zertifikatsstudiengang (Certificate of
 Advanced Studies) Philosophie + Medizin an der
-Fakultät II für Kultur- und Sozialwissenschaften der
-Universität Luzern
-vom 17. Dezember 2010 (Stand 1. Februar 2015)
+Kultur- und Sozialwissenschaftlichen Fakultät der
+Universität Luzern *
+vom 17. Dezember 2010 (Stand 1. August 2018)
 
 Der Universitätsrat der Universität Luzern,
 gestützt auf § 16 Absatz 1g des Universitätsgesetzes vom 17. Januar 2000 1,
 auf Antrag des Senats,
 beschliesst:
-
-1
-
-*
-
-SRL Nr. 539
-Siehe Tabellen mit Änderungsinformationen am Schluss des Erlasses.
-
-G 2010 465
-
-2
-
-Nr. 542l
 
 1 Allgemeine Bestimmungen
 § 1
@@ -51,11 +38,27 @@ an Spitalkader und im Gesundheitswesen tätige Fachleute.
 
 Soweit dieses Reglement keine besonderen Bestimmungen aufstellt, gilt das Rahmenreglement für die Weiterbildung an der Universität Luzern 2.
 
+1
+2
+
+*
+
+SRL Nr. 539
+SRL Nr. 539i
+Siehe Tabellen mit Änderungsinformationen am Schluss des Erlasses.
+
+G 2010 465
+
+2
+
+Nr. 542l
+
 § 2
 
 Organisation
-Der CAS Philosophie + Medizin wird im Auftrag der Fakultät II für Kultur- und Sozialwissenschaften unter der Verantwortung eines ordentlichen Professors oder einer ordentlichen Professorin der Fakultät (wissenschaftliche Gesamtleitung) sowie eines CoLeiters oder einer Co-Leiterin (operative Studienleitung) durchgeführt. Diese werden
-von der Fakultät eingesetzt und bilden gemeinsam die Studienleitung.
+Der CAS Philosophie + Medizin wird im Auftrag der Kultur- und Sozialwissenschaftlichen Fakultät unter der Verantwortung eines ordentlichen Professors oder einer ordentlichen Professorin der Fakultät (wissenschaftliche Gesamtleitung) sowie eines Co-Leiters
+oder einer Co-Leiterin (operative Studienleitung) durchgeführt. Diese werden von der
+Fakultät eingesetzt und bilden gemeinsam die Studienleitung. *
 1
 
 2
@@ -71,17 +74,17 @@ Der Studiengang wird berufsbegleitend durchgeführt.
 
 2
 
-Der Studiengang ist modular aufgebaut. Jedes Modul enthält eine oder mehrere thematische Einheiten (Seminare). Der gesamte Studiengang umfasst 12 Seminare. Ein Seminar besteht aus Präsenzstunden (jeweils 1 Kurstag) sowie Vor- und Nachbereitungszeit.
+Der Studiengang ist modular aufgebaut. Jedes Modul enthält vier thematische Einheiten (Seminare). Der gesamte Studiengang umfasst 3 frei wählbare Module plus 2 Methodikseminare. Ein Seminar besteht aus Präsenzstunden (jeweils 1 Kurstag) sowie Vorund Nachbereitungszeit. *
 3
 
 Zusätzlich zur Absolvierung der Module muss eine schriftliche Arbeit (Zertifikatsarbeit) erstellt werden.
 4
 
-Im Studiengang sind Studienleistungen im Umfang von 15 CP wie folgt zu erbringen:
-a.
-10 CP durch die erfolgreiche Absolvierung von 12 Seminaren,
-b.
-5 CP durch die Abfassung der Zertifikatsarbeit.
+Im Studiengang sind Studienleistungen im Umfang von 13 ECTS-Punkten wie folgt zu
+erbringen: *
+a. * 12 ECTS-Punkte durch die erfolgreiche Absolvierung von 3 Modulen und den jeweils geforderten Leistungsnachweis,
+b. * 1 ECTS-Punkt durch die erfolgreiche Absolvierung von zwei Methodikseminaren,
+wovon eines ein Basisseminar sein muss.
 
 § 4
 
@@ -91,61 +94,50 @@ Voraussetzung für die Zulassung sind einschlägige Berufserfahrungen und ein Un
 
 2
 
-SRL Nr. 539i
-
-Nr. 542l
-
-3
-
-2
-
 Über die Zulassung entscheidet die Studienleitung, vorbehaltlich der Genehmigung
 durch die Zulassungsstelle der Universität.
 3
 
 Pro Kurs werden in der Regel 15 bis maximal 25 Teilnehmende zugelassen. Bei weniger als 15 zugelassenen Teilnehmerinnen und Teilnehmern entscheidet die Studienleitung über die Durchführung des Kurses.
 
+Nr. 542l
+
+3
+
 § 5
 
 Module und Zertifikatsarbeit
-Die Module sind erfolgreich absolviert durch ein Referat oder eine schriftliche Arbeit,
-durch bestätigte Teilnahme am Unterricht oder den Nachweis von im Selbststudium erbrachten Studienleistungen. Zudem müssen 80 Prozent des erforderlichen Präsenzunterrichts besucht werden. Absenzen, die über 20 Prozent der Präsenzzeiten hinausgehen,
-müssen kompensiert werden.
+Die Module sind erfolgreich absolviert durch bestätigte Teilnahme am Unterricht und
+den jeweils geforderten Leistungsanachweis. Für die Leistungsnachweise werden die
+Wertungen «bestanden» oder «nicht bestanden» erteilt. Zudem müssen 80 Prozent des
+erforderlichen Präsenzunterrichts besucht werden. Absenzen, die über 20 Prozent der
+Präsenzzeiten hinausgehen, müssen kompensiert werden. *
 1
 
 2
 
-Die Zertifikatsarbeit soll die Befähigung zur Integration des Unterrichtsstoffes in die
-eigene Berufspraxis anhand eines konkreten Praxisfalls im Sinne von § 1 Absatz 1 nachweisen.
+…*
+
 3
 
-Die Anmeldung zur Zertifikatsarbeit erfolgt über die Studienleitung und setzt die erfolgreiche Absolvierung der einzelnen Module voraus. Die Bearbeitungszeit beträgt ab
-Datum der Anmeldung maximal ein Jahr. Nach Anmeldung der Zertifikatsarbeit ist ein
-Rückzug oder die Verlängerung der Abgabefrist um ein weiteres Jahr nur unter Angabe
-von triftigen Gründen zulässig. Über einen entsprechenden Antrag entscheidet die Studienleitung.
+…*
+
 4
 
-Die Begutachtung der Zertifikatsarbeiten obliegt der Studienleitung. Für Zertifikatsarbeiten werden die Wertungen «bestanden» oder «nicht bestanden» erteilt. Die Zertifikatsarbeit gilt auch dann als nicht bestanden, wenn die Bearbeitungsfrist überschritten
-wurde.
+…*
+
 5
 
-Eine nicht bestandene Zertifikatsarbeit kann einmal wiederholt werden. Für die Wiederholung gilt eine Bearbeitungszeit von maximal 6 Monaten ab Kenntnis des Nichtbestehens. Die Zertifikatsarbeit gilt als endgültig nicht bestanden, wenn die Wiederholung
-als nicht bestanden bewertet oder die Bearbeitungszeit der Wiederholung überschritten
-wurde.
+…*
 
 2 Weitere Regelungen
 § 6
 
 Lehrkörper
 Der Lehrkörper setzt sich zusammen aus Dozentinnen und Dozenten der Universität
-Luzern, vornehmlich der Fakultät II für Kultur- und Sozialwissenschaften, sowie aus
-beigezogenen Dozentinnen und Dozenten, die an anderen Universitäten und Hochschulen oder in der Praxis tätig sind. Die Studienleitung ist für die Auswahl des Lehrkörpers
-verantwortlich, die nach wissenschaftlichen und didaktischen Kriterien erfolgt.
+Luzern, vornehmlich der Kultur- und Sozialwissenschaftlichen Fakultät, sowie aus beigezogenen Dozentinnen und Dozenten, die an anderen Universitäten und Hochschulen
+oder in der Praxis tätig sind. Die Studienleitung ist für die Auswahl des Lehrkörpers verantwortlich, die nach wissenschaftlichen und didaktischen Kriterien erfolgt. *
 1
-
-4
-
-Nr. 542l
 
 2
 
@@ -176,11 +168,15 @@ fortlaufenden Planung und Entwicklung sowie bei der Verpflichtung von Lehrperson
 
 Die Studienleitung erstattet der Fakultätsversammlung jährlich Bericht.
 
+4
+
+Nr. 542l
+
 § 9
 
 Zertifikat
-Wer den Studiengang erfolgreich abschliesst, erwirbt ein Zertifikat, das von der Studienleitung ausgestellt und zusätzlich vom Dekan oder von der Dekanin der Fakultät II
-für Kultur- und Sozialwissenschaften unterzeichnet wird.
+Wer den Studiengang erfolgreich abschliesst, erwirbt ein Zertifikat, das von der Studienleitung ausgestellt und zusätzlich vom Dekan oder von der Dekanin der Kultur- und
+Sozialwissenschaftlichen Fakultät unterzeichnet wird. *
 1
 
 2
@@ -204,62 +200,188 @@ beim Bildungs- und Kulturdepartement des Kantons Luzern schriftlich und begründ
 Beschwerde geführt werden.
 1
 
-Nr. 542l
-
 § 12
 1
 
 Inkrafttreten
 Das Reglement tritt am 1. Januar 2011 in Kraft. Es ist zu veröffentlichen.
 
+Nr. 542l
+
 5
+
+Änderungstabelle - nach Paragraf
+Element
+Erlass
+Erlasstitel
+§ 2 Abs. 1
+§ 3 Abs. 2
+§ 3 Abs. 4
+§ 3 Abs. 4, a.
+§ 3 Abs. 4, b.
+§ 4 Abs. 1
+§ 5 Abs. 1
+§ 5 Abs. 2
+§ 5 Abs. 3
+§ 5 Abs. 4
+§ 5 Abs. 5
+§ 6 Abs. 1
+§ 9 Abs. 1
+
+Beschlussdatum
+17.12.2010
+25.04.2018
+25.04.2018
+25.04.2018
+25.04.2018
+25.04.2018
+25.04.2018
+23.01.2015
+25.04.2018
+25.04.2018
+25.04.2018
+25.04.2018
+25.04.2018
+25.04.2018
+25.04.2018
+
+Inkrafttreten
+01.01.2011
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.02.2015
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+
+Änderung
+Erstfassung
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+geändert
+
+Fundstelle G
+G 2010 465
+G 2018-032
+G 2018-032
+G 2018-032
+G 2018-032
+G 2018-032
+G 2018-032
+G 2015 80
+G 2018-032
+G 2018-032
+G 2018-032
+G 2018-032
+G 2018-032
+G 2018-032
+G 2018-032
 
 6
 
 Nr. 542l
 
-Änderungstabelle - nach Paragraf
-Element
-Erlass
-§ 4 Abs. 1
-
-Beschlussdatum
-17.12.2010
-23.01.2015
-
-Inkrafttreten
-01.01.2011
-01.02.2015
-
-Änderung
-Erstfassung
-geändert
-
-Fundstelle G
-G 2010 465
-G 2015 80
-
-Nr. 542l
-
-7
-
 Änderungstabelle - nach Beschlussdatum
 Beschlussdatum
 17.12.2010
 23.01.2015
+25.04.2018
+25.04.2018
+25.04.2018
+25.04.2018
+25.04.2018
+25.04.2018
+25.04.2018
+25.04.2018
+25.04.2018
+25.04.2018
+25.04.2018
+25.04.2018
+25.04.2018
 
 Inkrafttreten
 01.01.2011
 01.02.2015
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
 
 Element
 Erlass
 § 4 Abs. 1
+Erlasstitel
+§ 2 Abs. 1
+§ 3 Abs. 2
+§ 3 Abs. 4
+§ 3 Abs. 4, a.
+§ 3 Abs. 4, b.
+§ 5 Abs. 1
+§ 5 Abs. 2
+§ 5 Abs. 3
+§ 5 Abs. 4
+§ 5 Abs. 5
+§ 6 Abs. 1
+§ 9 Abs. 1
 
 Änderung
 Erstfassung
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
 geändert
 
 Fundstelle G
 G 2010 465
 G 2015 80
+G 2018-032
+G 2018-032
+G 2018-032
+G 2018-032
+G 2018-032
+G 2018-032
+G 2018-032
+G 2018-032
+G 2018-032
+G 2018-032
+G 2018-032
+G 2018-032
+G 2018-032
