@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 1 20.01"
 title: "Règlement d'application de la loi sur les bourses et prêts d'études"
 lang: "fr"
-version: "2015-12-19"
-source: "https://www.lexfind.ch/tolv/176339/fr"
+version: "2018-08-01"
+source: "https://www.lexfind.ch/tolv/176341/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31502"
 format: "pdf"
 ---
@@ -70,7 +70,7 @@ e) des besoins d’autres personnes à charge faisant ménage commun.
 2 Sont intégrés dans le budget de la personne en formation tous les revenus réalisés par la personne pendant son année de formation, ainsi que ceux des personnes définies à l'alinéa
 1.
 Art. 11 Franchise
-Une franchise de 7 800 F est déduite du revenu annuel réalisé par la personne en formation dans le cadre d'une activité lucrative.
+Une franchise de 7 800 francs est déduite du revenu annuel réalisé par la personne en formation dans le cadre d'une activité lucrative.
 Art. 12 Calcul des frais résultant de l'entretien
 1 Le montant de base défini à l'article 20, alinéa 1, lettre a, de la loi couvre notamment les besoins de base en nourriture, vêtements et loisirs. Il correspond au montant de base
 mensuel des normes d'insaisissabilité en vigueur dans le canton de Genève.
@@ -78,15 +78,15 @@ mensuel des normes d'insaisissabilité en vigueur dans le canton de Genève.
 pièces. Il n'est pas fait de différence selon que les parents ou les personnes en formation sont locataires ou propriétaires. Lorsque la formation est suivie dans un autre canton ou à
 l'étranger, les frais de logement correspondent aux frais effectifs, mais au maximum à la somme qui serait prise en compte à Genève pour une personne seule.
 3 Les forfaits d'assurance-maladie sont basés sur les primes faisant référence à Genève selon la législation sur l’aide sociale.
-4 Le supplément d'intégration s'élève à 1 200 F. Il est octroyé dans le budget de la famille pour chaque personne en formation.
+4 Le supplément d'intégration s'élève à 1 200 francs. Il est octroyé dans le budget de la famille pour chaque personne en formation.
 5 Les frais de déplacement et de repas liés à la formation sont pris en compte dans le budget de la personne en formation, conformément aux principes appliqués par l'administration
 fiscale cantonale dans le cadre du calcul de l'impôt cantonal et communal.
 Art. 13 Forfait de formation
-1 Les frais annuels de formation sont fixés à 2 000 F pour le degré secondaire II, classes préparatoires qui lui sont rattachées comprises, et à 3 000 F pour le degré tertiaire, classes
-préparatoires qui lui sont rattachées comprises, quel que soit le lieu de formation.
+1 Les frais annuels de formation sont fixés à 2 000 francs pour le degré secondaire II, classes préparatoires qui lui sont rattachées comprises, et à 3 000 francs pour le degré tertiaire,
+classes préparatoires qui lui sont rattachées comprises, quel que soit le lieu de formation.
 2 Les taxes d'immatriculation et d'inscription aux examens sont incluses dans le forfait de formation.
-3 Si les frais de formation dans un établissement de formation non universitaire en Suisse sont supérieurs de 500 F par année de formation aux montants forfaitaires indiqués à l'alinéa
-1, la partie non couverte par la bourse peut être prise en considération dans le cas de l’octroi d'un prêt jusqu'à concurrence du montant maximum d'une bourse d'études.
+3 Si les frais de formation dans un établissement de formation non universitaire en Suisse sont supérieurs de 500 francs par année de formation aux montants forfaitaires indiqués à
+l'alinéa 1, la partie non couverte par la bourse peut être prise en considération dans le cas de l’octroi d'un prêt jusqu'à concurrence du montant maximum d'une bourse d'études.
 Art. 14 Modifications relatives aux données personnelles
 1 Sont considérés comme données personnelles nouvelles dont la déclaration est obligatoire au sens de l'article 21 de la loi :
 a) l'interruption ou la cessation de la formation;
@@ -142,9 +142,9 @@ accords intercantonaux.
 Art. 22(1) Nominations et composition
 1 La commission comprend 11 membres nommés pour 5 ans par le Conseil d'Etat. (2)
 2 Elle est composée des personnes suivantes :
-a) le secrétaire général ou la secrétaire générale du département de l'instruction publique, de la culture et du sport qui la préside (ci-après : la présidence);
+a) le secrétaire général ou la secrétaire générale du département de la cohésion sociale qui la préside (ci-après : la présidence); (3)
 b) la personne représentant la direction générale de l'office pour l'orientation, la formation professionnelle et continue;
-c) la personne représentant la direction générale de l'enseignement postobligatoire;
+c) la personne représentant la direction générale de l’enseignement secondaire II; (3)
 d) la personne représentant la direction générale des Hautes écoles spécialisées;
 e) la personne représentant le rectorat de l'Université de Genève;
 f) la personne représentant la Conférence universitaire des associations d'étudiantEs;
@@ -183,10 +183,13 @@ Entrée en vigueur
 
 15.01.2014
 16.12.2015
+25.07.2018
 
 22.01.2014
 19.12.2015
+01.08.2018
 
 Modifications :
 1. n. : (d. : chap. V >> chap. VI) chap. V, ( d. : 20 >> 24) 20, ( d. : 21 >> 25) 21, 22, 23
 2. n.t. : 22/1
+3. n.t. : 22/2a, 22/2c
