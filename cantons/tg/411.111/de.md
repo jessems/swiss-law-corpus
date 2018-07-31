@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "411.111"
 title: "Verordnung des Regierungsrates über die Volksschule"
 lang: "de"
-version: "2018-01-20"
-source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/411.111/versions/1501/show_as_json"
+version: "2018-08-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/411.111/versions/1510/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18316"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung des Regierungsrates über die Volksschule
 
-vom 11.12.2007 (Stand 20.01.2018)
+vom 11.12.2007 (Stand 01.08.2018)
 
 # 1. Aufsicht und kantonale Leistungen
 
@@ -256,7 +256,7 @@ vom 11.12.2007 (Stand 20.01.2018)
 
 <sup>3</sup> Die für die Sekundarschule verantwortliche Gemeinde nimmt die Zuteilung vor. \*
 
-<sup>4</sup> Das Departement erlässt ergänzende Bestimmungen, insbesondere zur Zuteilung in Fächern mit Niveauführung, mit denen erst in der Sekundarschule begonnen wird.
+<sup>4</sup> Das Departement erlässt ergänzende Bestimmungen. \*
 
 ###### § 25 Niveauunterricht in der Sekundarschule
 
@@ -346,9 +346,13 @@ vom 11.12.2007 (Stand 20.01.2018)
 
 ###### § 35b \* Dispensationen
 
-<sup>1</sup> Ist ein Schüler oder eine Schülerin nicht in der Lage, individuelle minimale Lernziele zu erreichen, und ist er oder sie einer besonders hohen schulischen Belastung ausgesetzt, kann mit dem Einverständnis der Erziehungsberechtigten eine Dispensation von einem Fach erfolgen. Die Dispensation ist der Schulaufsicht vorgängig zur Kenntnis zu bringen.
+<sup>1</sup> Ist ein Schüler oder eine Schülerin nicht in der Lage, individuelle minimale Lernziele zu erreichen, und ist er oder sie einer besonders hohen schulischen Belastung ausgesetzt, kann eine Dispensation von einem Fach erfolgen. \*
 
-<sup>2</sup> Nicht besuchte Lektionen sind durch geeignete fördernde Massnahmen zu kompensieren.
+<sup>1<sup>bis</sup></sup> In den Fremdsprachen entscheidet die Schulleitung auf Antrag der Erziehungsberechtigten oder auf Antrag der Lehrperson nach Rücksprache mit den Erziehungsberechtigten über eine Dispensation. \*
+
+<sup>1<sup>ter</sup></sup> In den übrigen Fällen entscheidet die Schulbehörde oder die Schulleitung mit dem Einverständnis der Erziehungsberechtigten. Die Dispensation ist der Schulaufsicht vorgängig zur Kenntnis zu bringen. \*
+
+<sup>2</sup> Dispensierte Schüler und Schülerinnen sind durch geeignete Massnahmen zu fördern. \*
 
 <sup>3</sup> § 35a Absätze 2 und 3 gelten sinngemäss.
 
@@ -506,6 +510,7 @@ ABl. 50/2007
 | § 23b | 28.05.2013 | 01.01.2014 | eingefügt | 22/2013 |
 | § 24 Abs. 1 | 03.05.2016 | 01.08.2016 | geändert | 19/2016 |
 | § 24 Abs. 3 | 03.05.2016 | 01.08.2016 | geändert | 19/2016 |
+| § 24 Abs. 4 | 06.03.2018 | 01.08.2018 | geändert | 10/2018 |
 | § 26 Abs. 2 | 03.05.2016 | 01.08.2016 | geändert | 19/2016 |
 | § 28 Abs. 2 | 28.09.2010 | 01.01.2011 | geändert | 39/2010 |
 | § 28 Abs. 2, 1. | 28.09.2010 | 01.01.2011 | eingefügt | 39/2010 |
@@ -529,6 +534,10 @@ ABl. 50/2007
 | § 35 | 03.05.2016 | 01.08.2016 | aufgehoben | 19/2016 |
 | § 35a | 03.05.2016 | 01.08.2016 | eingefügt | 19/2016 |
 | § 35b | 03.05.2016 | 01.08.2016 | eingefügt | 19/2016 |
+| § 35b Abs. 1 | 06.03.2018 | 01.08.2018 | geändert | 10/2018 |
+| § 35b Abs. 1<sup>bis</sup> | 06.03.2018 | 01.08.2018 | eingefügt | 10/2018 |
+| § 35b Abs. 1<sup>ter</sup> | 06.03.2018 | 01.08.2018 | eingefügt | 10/2018 |
+| § 35b Abs. 2 | 06.03.2018 | 01.08.2018 | geändert | 10/2018 |
 | § 36 Abs. 4 | 28.09.2010 | 01.01.2011 | aufgehoben | 39/2010 |
 | § 37 | 28.05.2013 | 01.01.2014 | Titel geändert | 22/2013 |
 | § 37 Abs. 3 | 03.05.2016 | 01.08.2016 | eingefügt | 19/2016 |
