@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "613.131"
 title: "Weisungen über das sonderpädagogische Angebot"
 lang: "de"
-version: "2015-08-01"
-source: "https://www.lexfind.ch/tolv/85423/de"
+version: "2018-08-01"
+source: "https://www.lexfind.ch/tolv/85425/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17368"
 format: "pdf-layout"
 ---
@@ -157,15 +157,13 @@ Die Kleinklasse zur Förderung und Integration fremdsprachiger Schülerinnen und
 
 <sup>2</sup> Für die Werkschule bzw. Stammklasse C auf der Sekundarstufe I gilt die folgende Lektionentafel:
 
-| 1.-3. Klasse der Sekundarstufe I |  | Minimum | Maximum |
+| 1. - 3. Klasse der Sekundarstufe I |  | Minimum | Maximum |
 |---|---|---|---|
-| Sprachen | Deutsch, Französisch, Englisch | 6 | 9 |
+| Sprachen | Deutsch; Französisch; Englisch | 6 | 9 |
 | Mathematik | Mathematik | 6 | 9 |
-| Mensch und Umwelt\* | Lebenskunde, Klassenlehrerstunde\*, Naturlehre, Geografie/Geschichte, Tastaturschreiben/Informatik | 7\* | 11\* |
-| Musik, Gestalten und Sport | Musik, Bildnerisches und Technisches Gestalten, Hauswirtschaft, Turnen und Sport | 8 | 12 |
-|  | Total Lektionen | 32-34\* |  |
-
-\*3. Klasse Sekundarstufe I: keine Klassenlehrerstunde; Total: 31-33 Lektionen.
+| Natur, Mensch, Gesellschaft | Lebenskunde; Natur und Technik; Räume, Zeiten, Gesellschaften; Medien und Informatik | 7 | 11 |
+| Musik, Gestalten und Sport | Musik; Bildnerisches Gestalten; Textiles und Technisches Gestalten; Wirtschaft, Arbeit, Haushalt; Bewegung und Sport | 8 | 12 |
+|  | Total Lektionen | 32 – 34 |  |
 
 <sup>3</sup> Englisch und/oder Französisch werden nach den Voraussetzungen der Schülerinnen und Schüler individuell angepasst unterrichtet.
 
@@ -197,7 +195,7 @@ Die Schulträger erstellen das Konzept zur Förderung von Schülerinnen und Sch�
 
 <sup>3</sup> Die Weisungen werden im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 
-[^1]: GS 21-84 mit Änderungen vom 2. Juli 2008 (GS 22-23a), vom 25. Februar 2010 (GS 22-98), vom 4. Juli 2012 (GS 23-51), vom 12. Dezember 2013 (ERB Anpassung an neue Kantonsverfassung, GS 23-98), vom 18. September 2014 (ERB Entlastungspaket 2014-2017, GS 24-26b) und vom 24. April 2015 (Weisungen für das kantonale Schulcontrolling, GS 24-42d).
+[^1]: GS 21-84 mit Änderungen vom 2. Juli 2008 (GS 22-23a), vom 25. Februar 2010 (GS 22-98), vom 4. Juli 2012 (GS 23-51), vom 12. Dezember 2013 (ERB Anpassung an neue Kantonsverfassung, GS 23-98), vom 18. September 2014 (ERB Entlastungspaket 2014-2017, GS 24-26b), vom 24. April 2015 (Weisungen für das kantonale Schulcontrolling, GS 24-42d) und vom 17. September 2015 (GS 24-95).
 [^2]: SRSZ 611.210.
 [^3]: SRSZ 611.211.
 [^4]: Abs. 2 in der Fassung vom 2. Juli 2008.
@@ -209,7 +207,7 @@ Die Schulträger erstellen das Konzept zur Förderung von Schülerinnen und Sch�
 [^10]: Fassung vom 24. April 2015.
 [^11]: Abs. 3 in der Fassung vom 24. April 2015.
 [^12]: Fassung vom 4. Juli 2012.
-[^13]: Abs. 2 in der Fassung vom 18. September 2014; Abs. 4 in der Fassung vom 24. April 2015.
+[^13]: Abs. 4 in der Fassung vom 24. April 2015; Abs. 2 in der Fassung vom 17. September 2015.
 [^14]: Fassung vom 12. Dezember 2013.
-[^15]: 1. August 2006 (Abl 2006 1227); Änderungen vom 2. Juli 2008 am 1. Juli 2008 (Abl 2008 1512), vom 25. Februar 2010 am 1. April 2010 (Abl 2010 754), vom 4. Juli 2012 am 1. August 2013 (Abl 2012 1908), vom 12. Dezember 2013 am 1. Januar 2014 (Abl 2014 10), vom 18. September 2014 am 1. August 2015 (Abl 2015 228) und vom 24. April 2015 am 1. August 2015 (Abl 2015 1190) in Kraft getreten.
+[^15]: 1. August 2006 (Abl 2006 1227); Änderungen vom 2. Juli 2008 am 1. Juli 2008 (Abl 2008 1512), vom 25. Februar 2010 am 1. April 2010 (Abl 2010 754), vom 4. Juli 2012 am 1. August 2013 (Abl 2012 1908), vom 12. Dezember 2013 am 1. Januar 2014 (Abl 2014 10), vom 18. September 2014 am 1. August 2015 (Abl 2015 228), vom 24. April 2015 am 1. August 2015 (Abl 2015 1190) und vom 17. September 2015 am 1. August 2018 (Abl 2017 531) in Kraft getreten.
 [^16]: GS 17-17.
