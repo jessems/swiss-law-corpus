@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "432"
 title: "Verordnung zum Gesetz über die Berufsbildung und die Weiterbildung"
 lang: "de"
-version: "2017-08-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/432/versions/3100/show_as_json"
+version: "2018-08-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/432/versions/3280/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10095"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>zum Gesetz über die Berufsbildung und die Weiterbildung
 
-vom 06.06.2006 (Stand 01.08.2017)
+vom 06.06.2006 (Stand 01.08.2018)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -331,6 +331,10 @@ beschliesst:
 
 ### 2.6.2 Betriebliche Bestimmungen
 
+###### § 32a \* Zweisprachiger Unterricht an den Berufsfachschulen
+
+<sup>1</sup> Die Schulleitung kann den zweisprachigen Unterricht an der Berufsfachschule in Absprache mit der Dienststelle Berufs- und Weiterbildung und den Organisationen der Arbeitswelt für Lernende bestimmter Berufe für obligatorisch erklären, sofern die entsprechende Bildungsverordnung des Bundes den zweisprachigen Unterricht empfiehlt.
+
 ###### § 33 Lehrmittel und Schulmaterial
 
 <sup>1</sup> In der beruflichen Grundbildung tragen die Lernenden die Kosten für persönliche Lehrmittel, wie Bücher und Kopien, und persönliches Schulmaterial, soweit dafür gemäss Lehrvertrag nicht der Anbieter der Bildung in beruflicher Praxis aufkommt. Das Bildungs- und Kulturdepartement legt einen Höchstbetrag fest.
@@ -638,7 +642,7 @@ beschliesst:
 
 <sup>2</sup> Sie prüft die Voraussetzungen, welche die Lernenden mitbringen, und legt die noch zu erbringenden Lernleistungen fest.
 
-<sup>3</sup> Für Lernende auf der Sekundarstufe II ist die Nachholbildung kostenlos. \*
+<sup>3</sup> Wer in der Nachholbildung eine Berufsfachschule besucht, hat ein Schulgeld zu entrichten. Lernende mit Wohnsitz im Kanton Luzern, die eine ausserkantonale Berufsfachschule besuchen, leisten eine Kostenbeteiligung in der Höhe jenes Schulgeldes, welches sie beim Besuch eines entsprechenden Angebotes im Kanton Luzern entrichten würden. \*
 
 # 7 Beratungsangebote \*
 
@@ -684,7 +688,7 @@ beschliesst:
 
 <sup>1</sup> Abschlüsse privater Anbieterinnen können anerkannt werden, wenn diese die gesetzlichen Vorgaben und die erforderlichen Qualitätsstandards erfüllen.
 
-<sup>2</sup> Anbieterinnen anerkannter Abschlüsse unterliegen der Aufsicht der Dienststelle Berufs- und Weiterbildung. Diese kann die Anerkennung entziehen, wenn der Leistungsauftrag ungenügend erfüllt wird.
+<sup>2</sup> Anbieterinnen anerkannter Abschlüsse unterliegen der Aufsicht der zuständigen Dienststelle. Diese kann die Anerkennung entziehen, wenn der Leistungsauftrag ungenügend erfüllt wird. \*
 
 ###### § 74a \* Zulassung zu Qualifikationsverfahren
 
@@ -779,7 +783,7 @@ Die Beiträge decken höchstens 50 Prozent der Kosten.
 
 ###### § 85 Beiträge an Projekte
 
-<sup>1</sup> Die Dienststelle Berufs- und Weiterbildung kann im Rahmen der verfügbaren Mittel Pilotprojekte und Lehrstellenförderungsprojekte unterstützen, wenn
+<sup>1</sup> Die zuständige Dienststelle kann im Rahmen der verfügbaren Mittel Pilotprojekte und Lehrstellenförderungsprojekte unterstützen, wenn \*
 
 - a. die Ziele des Projektes mittel- und langfristig der Berufsbildung oder der Weiterbildung dienen,
 - b. das Projekt den inhaltlichen und formalen Anforderungen zur Erreichung der Projektziele genügt,
@@ -798,6 +802,10 @@ Die Beiträge decken höchstens 50 Prozent der Kosten.
 <sup>1</sup> Die vom Kanton zu erhebenden Schulgelder und Gebühren richten sich nach der Schulgeldverordnung des Kantons Luzern[^11].
 
 # 10 Schlussbestimmungen
+
+###### § 87a \* Übergangsbestimmung der Änderung vom 19. September 2017
+
+<sup>1</sup> Für Lernende, welche die Nachholbildung vor dem 1. August 2018 an einer Berufsfachschule begonnen haben, gilt § 69 Absatz 3 in der Fassung vom 1. August 2017.
 
 ###### § 88 Aufhebung von Erlassen
 
@@ -855,6 +863,7 @@ G 2006 116
 | § 29 | 13.11.2012 | 01.08.2010 | geändert | G 2012 272 |
 | § 30 Abs. 3 | 27.06.2017 | 01.08.2017 | eingefügt | G 2017-072 |
 | § 32 Abs. 3 | 13.11.2012 | 01.08.2010 | geändert | G 2012 272 |
+| § 32a | 27.02.2018 | 01.08.2018 | eingefügt | G 2018-017 |
 | § 37 Abs. 2 | 27.09.2011 | 01.01.2012 | aufgehoben | G 2011 276 |
 | § 37 Abs. 3 | 27.09.2011 | 01.01.2012 | aufgehoben | G 2011 276 |
 | § 38 Abs. 1 | 05.07.2013 | 01.08.2013 | geändert | G 2013 305 |
@@ -893,11 +902,13 @@ G 2006 116
 | § 68 Abs. 2, b. | 19.06.2009 | 01.08.2009 | geändert | G 2009 189 |
 | § 68 Abs. 3 | 20.12.2016 | 01.08.2017 | eingefügt | G 2016-70 |
 | § 69 Abs. 3 | 19.06.2009 | 01.08.2009 | geändert | G 2009 189 |
+| § 69 Abs. 3 | 19.09.2017 | 01.08.2018 | geändert | G 2017-095 |
 | Titel 7 | 19.06.2009 | 01.08.2009 | geändert | G 2009 189 |
 | Titel 7.1 | 19.06.2009 | 01.08.2009 | eingefügt | G 2009 189 |
 | § 71 | 05.07.2013 | 01.01.2014 | geändert | G 2013 305 |
 | Titel 7.2 | 19.06.2009 | 01.08.2009 | eingefügt | G 2009 189 |
 | § 73a | 19.06.2009 | 01.08.2009 | eingefügt | G 2009 189 |
+| § 74 Abs. 2 | 05.06.2018 | 01.08.2018 | geändert | G 2018-037 |
 | § 74a | 15.01.2008 | 20.01.2008 | eingefügt | G 2008 10 |
 | § 76 Abs. 1 | 27.11.2009 | 01.01.2010 | geändert | G 2009 423 |
 | § 76 Abs. 2 | 15.01.2008 | 20.01.2008 | geändert | G 2008 10 |
@@ -905,6 +916,8 @@ G 2006 116
 | § 83 Abs. 1 | 19.06.2009 | 01.08.2009 | geändert | G 2009 189 |
 | § 84 | 17.01.2012 | 01.02.2012 | geändert | G 2012 6 |
 | § 84 Abs. 3 | 23.05.2017 | 01.08.2017 | geändert | G 2017-058 |
+| § 85 Abs. 1 | 05.06.2018 | 01.08.2018 | geändert | G 2018-037 |
+| § 87a | 19.09.2017 | 01.08.2018 | eingefügt | G 2017-095 |
 
 # Änderungstabelle - nach Beschlussdatum
 
@@ -997,6 +1010,11 @@ G 2006 116
 | 23.05.2017 | 01.08.2017 | § 67 Abs. 1 | geändert | G 2017-058 |
 | 23.05.2017 | 01.08.2017 | § 84 Abs. 3 | geändert | G 2017-058 |
 | 27.06.2017 | 01.08.2017 | § 30 Abs. 3 | eingefügt | G 2017-072 |
+| 19.09.2017 | 01.08.2018 | § 69 Abs. 3 | geändert | G 2017-095 |
+| 19.09.2017 | 01.08.2018 | § 87a | eingefügt | G 2017-095 |
+| 27.02.2018 | 01.08.2018 | § 32a | eingefügt | G 2018-017 |
+| 05.06.2018 | 01.08.2018 | § 74 Abs. 2 | geändert | G 2018-037 |
+| 05.06.2018 | 01.08.2018 | § 85 Abs. 1 | geändert | G 2018-037 |
 
 [^1]: SRL Nr. 430
 [^2]: SR 412.10. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
