@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 2 06"
 title: "Accord intercantonal sur les contributions dans le domaine de la formation professionnelle initiale (accord sur les écoles professionnelles)"
 lang: "fr"
-version: "2017-08-01"
-source: "https://www.lexfind.ch/tolv/179269/fr"
+version: "2018-08-01"
+source: "https://www.lexfind.ch/tolv/179270/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31791"
 format: "pdf"
 ---
@@ -127,12 +127,15 @@ dénonciation de l'accord.
 Art. 14 Principauté du Liechtenstein
 La principauté du Liechtenstein peut adhérer au présent accord sur la base de sa propre législation. Elle a alors les mêmes droits et les mêmes obligations que les cantons signataires.
 
-Annexe pour l’année scolaire 2017/2018(4)
+Annexe pour l’année scolaire 2018/2019(5)
 1. Offres et tarifs
 Offres
-Passerelles
+Formations transitoires
 
 Ecole professionnelle2
+
+Maturité professionnelle post
+CFC
 
 Volume
 
@@ -142,39 +145,39 @@ Tarif 1 annuel
 
 1 à 2,5 jours d'école par semaine
 
-7 700 F
+7 700 francs
 
 3 à 5 jours d'école par semaine
 
-14 700 F
+14 500 francs
 
 Leçons hebdomadaires par an, à l'unité 3
 
 1 à 7 leçon(s)
 
-950 F la leçon
+950 francs
+la leçon
 
 Temps partiel 4
 
-Apprentissage dual (1 à 2 jours) ou formation de rattrapage relevant de
-l’art. 32 OFPr
+Apprentissage dual (1 à 2 jours) ou formation de rattrapage relevant de l’art. 32
+OFPr
 
-7 700 F
+7 700 francs
 
 Plein temps
 
 Ecoles de métiers, ESC, année d'apprentissage de base
 
-14 700 F
+14 500 francs
 
-Maturité professionnelle post Plein temps sur 1 an 5
-CFC
+Plein temps sur un an 5
 
-14 700 F
+14 500 francs
 
 En emploi, sur 2 ans 5
 
-7 700 F
+7 700 francs
 
 Cours interentreprises (CIE)
 
@@ -199,20 +202,27 @@ http://www.
 sbbk.ch/dyn/
 20866.php
 
-Procédures de qualification 7 Forfait pour dépenses administratives
-Forfaits partiels par phase8
+Procédures de qualification 7
+
+Forfait pour dépenses administratives
 
 Procédure de qualification ordinaire relevant de l'art. 30 OFPr
 
-150 F par procédure
+150 francs
+par procédure
+
+Forfaits partiels par phase8
 
 Procédure de validation des acquis relevant de l'art. 31 OFPr
 
-max. 7 700 F par
-procédure
+max.
+7 700 francs
+par procédure
 
 2. Date de référence
-La date de référence pour la détermination du nombre d'élèves est fixée au 15 novembre.
+La date de référence pour la détermination du nombre de personnes en formation est fixée au 15 novembre. Les personnes en formation qui, en cas de rupture de leur contrat
+d'apprentissage avant la date de référence, font usage de la possibilité de continuer à suivre les cours de l'école professionnelle durant une période déterminée par le canton siège, ne
+sont pas prises en compte dans le calcul des contributions intercantonales.
 __________________
 1 Les contributions se fondent sur les résultats du relevé du SEFRI et de l’OFS pour les années 2012 à 2014. Ces contributions incluent pour les frais d'infrastructure un forfait correspondant à 10% du
 montant net des frais d'exploitation (conformément à l'art. 5, al. 2, lettre b).
@@ -227,10 +237,10 @@ formation :
 4 Dans les cas où l'enseignement professionnel et l'enseignement de la culture générale ont lieu dans deux endroits différents, en dehors des frontières cantonales, est exigible tout au plus le tarif
 ordinaire. Les cantons concernés règlent la répartition des contributions.
 
-5 Autres types de formation : contribution au prorata de la durée (contribution pour toute la durée : 14 700 F).
+5 Autres types de formation : contribution au prorata de la durée (contribution pour toute la durée : 14 500 francs).
 6 Décision de la Conférence des cantons signataires de l’AEPr du 26 octobre 2007.
-7 Décision de la Conférence des cantons signataires de l’AEPr du 26 octobre 2012, entrée en vigueur au 1 er août 2013.
-8 Conformément à la recommandation du Comité de la CSFP concernant l'indemnisation intercantonale des procédures de validation des acquis du 15 mars 2012.
+7 Décision de la Conférence des cantons signataires de l’AEPr du 26 octobre 2012, entrée en vigueur le 1 er août 2013.
+8 Conformément à la recommandation du Comité de la CSFP du 15 mars 2012 concernant l'indemnisation intercantonale des procédures de validation des acquis.
 
 RSG
 
@@ -251,16 +261,19 @@ voir art. 10
 2. n.t. : annexe pour l’année scolaire 2015/2016
 3. n.t. : annexe pour l’année scolaire 2016/2017
 4. n.t. : annexe pour l’année scolaire 2017/2018
+5. n.t. : annexe pour l’année scolaire 2018/2019
 
 13.03.2008
 25.10.2013
 30.10.2014
 30.10.2015
+28.10.2016
 
 01.08.2009
 01.08.2015
 01.08.2016
 01.08.2017
+01.08.2018
 
 1. Zoug
 2. Neuchâtel
