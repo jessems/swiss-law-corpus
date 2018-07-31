@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "421.313"
 title: "Verordnung über die Volksschule"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/6284/de"
+version: "2018-08-01"
+source: "https://www.lexfind.ch/tolv/6289/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1651"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Verordnung
 über die Volksschule
-Vom 27. Juni 2012 (Stand 1. Januar 2018)
+Vom 27. Juni 2012 (Stand 1. August 2018)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf die §§ 4 Abs. 4, 7 Abs. 5, 13 Abs. 2 und 3, 16 Abs. 3, 38 Abs. 3, 38e
@@ -338,12 +338,6 @@ Absenzen der Lehrperson
 1
 Bei Absenzen von Lehrpersonen dürfen Schülerinnen und Schüler nur unter vorgehender Information der Eltern vorzeitig nach Hause geschickt werden.
 
-2.5. Kantonale Leistungstests
-§ 26
-Durchführung und Verwendungszweck
-1
-Im 5., 8., 10. und 11. Schuljahr können Leistungstests durchgeführt werden. *
-
 1)
 
 SR 210
@@ -351,8 +345,13 @@ SR 210
 7
 
 421.313
-2
 
+2.5. Kantonale Leistungstests
+§ 26
+Durchführung und Verwendungszweck
+1
+Im 5., 8., 10. und 11. Schuljahr können Leistungstests durchgeführt werden. *
+2
 Die Ergebnisse von Leistungstests dienen
 a)
 der individuellen Förderung der Schülerinnen und Schüler,
@@ -392,16 +391,17 @@ Information des zuständigen Departements
 1
 Das BKS erhält die anonymisierten Testergebnisse aller teilnehmenden Klassen
 sowie aller teilnehmenden Schulen und informiert die Öffentlichkeit in angemessener Weise.
-§ 31
-Sicherungsmassnahmen und Veröffentlichung von Testergebnissen
-1
-Das BKS trifft die geeigneten und notwendigen Sicherungsmassnahmen zur Vermeidung eines unbefugten Zugriffs durch Dritte auf Daten, die bei den Leistungstests anfallen.
-2
-Die Veröffentlichung von Testergebnissen, die Rückschlüsse auf einzelne Schülerinnen und Schüler, Lehrpersonen und Schulen ermöglichen, ist unzulässig.
 
 8
 
 421.313
+§ 31
+Sicherungsmassnahmen und Veröffentlichung von Testergebnissen
+Das BKS trifft die geeigneten und notwendigen Sicherungsmassnahmen zur Vermeidung eines unbefugten Zugriffs durch Dritte auf Daten, die bei den Leistungstests anfallen.
+2
+Die Veröffentlichung von Testergebnissen, die Rückschlüsse auf einzelne Schülerinnen und Schüler, Lehrpersonen und Schulen ermöglichen, ist unzulässig.
+1
+
 § 31a * Rechtsstreitigkeiten
 Bei Rechtsstreitigkeiten steht den zuständigen Schulbehörden auch in Einzelfällen ein umfassendes Einsichtsrecht zu.
 1
@@ -430,8 +430,11 @@ Ausgangslage und der konkreten Umstände über die Ausstellung des Abschlusszert
 1
 Das Abschlusszertifikat umfasst in der Regel die Ergebnisse der Leistungstests des
 10. und 11. Schuljahrs, die Zeugnisnoten der Fächer Deutsch, Mathematik, Fremdsprachen, Natur und Technik im letzten Schuljahr sowie das Ergebnis einer Projektarbeit im letzten Jahr.
+
+9
+
+421.313
 § 32c * Projektarbeit
-1
 Mit der Projektarbeit wird ausgewiesen, wie gut die Schülerinnen und Schüler über
 eine längere Zeit hinweg ein Thema vertieft und eigenständig erarbeiten können.
 Dokumentiert und beurteilt werden damit insbesondere die Schlüsselqualifikationen
@@ -442,10 +445,8 @@ Verfügung.
 3
 In Bezug auf den Umgang mit der Projektarbeit gelten sinngemäss die Regelungen
 der §§ 26–31a dieser Verordnung zu den kantonalen Leistungstests.
+1
 
-9
-
-421.313
 § 32d * Form
 1
 Das BKS macht verbindliche Vorgaben zur Form des Abschlusszertifikats.
@@ -480,7 +481,12 @@ c)
 auf der Kindergarten- und Primarstufe höchstens zwei Kinder mindestens
 zwei Stunden oder eine Gruppe von drei bis fünf Kindern mindestens drei
 Stunden täglich fünf Mal pro Woche strukturierten Unterricht erhalten,
+
+10
+
+421.313
 d)
+
 auf der Oberstufe höchstens zwei Kinder mindestens drei Stunden oder eine
 Gruppe von drei bis fünf Kindern mindestens vier Stunden täglich fünf Mal
 pro Woche strukturierten Unterricht erhalten,
@@ -493,12 +499,7 @@ sich die auf der Oberstufe unterrichtende Person über ausreichende Fähigkeiten
 Ausnahmsweise kann auf die Voraussetzungen von Absatz 1 lit. e und f verzichtet
 werden, wenn der Unterricht mittels geeignetem Fernstudium erfolgt, wobei ein
 entsprechender Vertragsabschluss vorzulegen ist.
-
-10
-
-421.313
 3
-
 Planung, Umsetzung und Zielerreichung des Unterrichts werden von einer durch
 das Departement Bildung, Kultur und Sport beauftragten Person regelmässig überprüft. Erweist sich der Unterricht als ungenügend, beantragt es der Schulpflege die
 Zuweisung des Kinds oder Jugendlichen in die öffentliche Schule. *
@@ -536,7 +537,12 @@ Beitragsgesuche
 1
 Gemeinden und Kirchgemeinden können pro Kalenderjahr ein Beitragsgesuch
 einreichen.
+
+11
+
+421.313
 2
+
 Nach der Beitragszusicherung kann ein neuerliches Beitragsgesuch für dasselbe
 Leitbild frühestens nach acht Jahren, für dasselbe Konzept oder dieselbe Infrastruktur einer Jugendeinrichtung frühestens nach vier Jahren eingereicht werden.
 3
@@ -550,12 +556,7 @@ werden. Ein Anspruch auf Beiträge des Kantons besteht nicht.
 2
 Beitragszusicherungen gelten für die Dauer von drei Jahren und verfallen, wenn
 nicht innert dieser Frist mit dem Vorhaben begonnen wird.
-
-11
-
-421.313
 3
-
 Die Beiträge betragen für
 a)
 Leitbilder und Konzepte, Infrastruktur von Jugendeinrichtungen, Angebote
@@ -644,6 +645,7 @@ Beschluss
 02.11.2016
 03.05.2017
 03.05.2017
+20.12.2017
 
 Inkrafttreten
 01.08.2014
@@ -693,6 +695,7 @@ Inkrafttreten
 01.08.2017
 01.01.2018
 01.01.2018
+01.08.2018
 
 Element
 §4
@@ -742,6 +745,7 @@ Anhang 3
 Anhang 3
 Titel 4.
 § 35
+Anhang 5
 
 Änderung
 Titel geändert
@@ -791,6 +795,7 @@ eingefügt
 Inhalt geändert
 aufgehoben
 aufgehoben
+Inhalt geändert
 
 AGS Fundstelle
 AGS 2014/3-13
@@ -840,6 +845,7 @@ AGS 2016/7-30
 AGS 2017/5-11
 AGS 2017/8-3
 AGS 2017/8-3
+AGS 2018/4-7
 
 13
 
@@ -894,6 +900,7 @@ Anhang 4
 Anhang 5
 Anhang 5
 Anhang 5
+Anhang 5
 
 14
 
@@ -945,6 +952,7 @@ Beschluss
 26.03.2014
 11.02.2015
 27.01.2016
+20.12.2017
 
 Inkrafttreten
 01.08.2014
@@ -994,6 +1002,7 @@ Inkrafttreten
 01.08.2014
 01.08.2015
 01.08.2016
+01.08.2018
 
 Änderung
 Titel geändert
@@ -1041,6 +1050,7 @@ Inhalt geändert
 eingefügt
 Inhalt geändert
 eingefügt
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 
@@ -1092,6 +1102,7 @@ AGS 2015/3-3
 AGS 2014/3-13
 AGS 2015/3-6
 AGS 2016/2-12
+AGS 2018/4-7
 
 421.313
 Anhang 1 1 (Stand 1. August 2013) 2
@@ -34900,162 +34911,90 @@ einhalten
 
 0000000000000Bewegung und Sport0000034==0
 
-Anhang 5
-
-DEPARTEMENT
-BILDUNG, KULTUR UND SPORT
-Abteilung Volksschule
-
-Lehrmittel Volksschule *
-
-Verzeichnis über die obligatorischen und alternativ-obligatorischen Lehrmittel
-
-Inkrafttreten 1. August 2016
-
-Anhang 5 zur Verordnung über die Volksschule vom 27. Juni 2012 (SAR 421.313)
-
 421.313
+Anhang 5 1 (Stand 1. August 2018)
 
+Lehrmittel Volksschule
+Verzeichnis über die obligatorischen und alternativ-obligatorischen
+Lehrmittel
 Hinweis
-Im Anhang zur Verordnung über die Volksschule sind die Titel der obligatorischen und alternativ-obligatorischen
-Lehrmittel aufgeführt. Die Regelung bezüglich der einzelnen Lehrwerksteile ist dem detaillierten
-Lehrmittelverzeichnis zu entnehmen, welches im Schulportal unter www.schulen-aargau.ch publiziert wird.
+Im Anhang zur Verordnung über die Volksschule sind die Titel der obligatorischen
+und alternativ-obligatorischen Lehrmittel aufgeführt. Die Regelung bezüglich der
+einzelnen Lehrwerksteile ist dem detaillierten Lehrmittelverzeichnis zu entnehmen,
+welches im Schulportal unter www.schulen-aargau.ch publiziert wird.
 Statuskategorien
 a = alternativ-obligatorisch (es kann aus zwei oder mehreren Lehrmitteln ausgewählt werden)
 v = obligatorisch (das Lehrmittel muss verbindlich eingesetzt werden)
-
 Primarschule
 Deutsch
 Die Buchstabenreise
+Leseschlau
+Tobi Fibel
+Lara und ihre Freunde
+Die Welt ist reich
+Sprachfenster
+Sprachland
+Die Sprachstarken 2
+Die Sprachstarken 3
+Die Sprachstarken 4
+Die Sprachstarken 5
+1
 
+Autorenteam
+Ursula Rickli
+Autorenteam
+Jürg Reichen &
+Autorenteam
+Max Muntwyler,
+Josef Rennhard
+Elsbeth Büchel,
+Dieter Isler
+Elisabeth Büchel,
+Ursina Gloor
+Autorenteam
+Autorenteam
+Autorenteam
 Autorenteam
 
 Klett und Balmer
-
-a
-
-Leseschlau
-
-Ursula Rickli
-
 LMV Solothurn /
-ILZ
-
-a
-
-Tobi Fibel
-
-Autorenteam
-
+ilz
 Cornelsen Verlag
-
-a
-
-Lara und ihre Freunde
-
-Jürg Reichen & Autorenteam
-
 Scola Verlag
 
 a
-
-Knuddeldaddelwu
-
-Autorinnenteam
-
-Schulverlag plus /
-ILZ
-
-v
-
-Platsch, Lesebuch
-
-Gabi Fricker, Regula Schenkel
-
-Schulverlag plus /
-ILZ
-
-v
-
-Federleicht und vogelfrei
-
-Walter Loeliger, Regula
-Wenzinger
-
-Schulverlag plus /
-ILZ
-
-v
-
-Anderswie und anderswo
-
-Walter Loeliger, Regula
-Wenzinger
-
-Schulverlag plus /
-ILZ
-
-v
-
-Die Welt ist reich
-
-Max Muntwyler, Josef
-Rennhard
-
-Schulverlag plus /
-ILZ
-
-v
-
-Sprachfenster
-
-Elsbeth Büchel, Dieter Isler
-
-LMV Zürich / ILZ
-
 a
 
-Sprachland
+Schulverlag plus /
+ilz
+LMV Zürich / ilz
 
-Elisabeth Büchel, Ursina Gloor
+v
 
 Schulverlag plus /
-LMV Zürich / ILZ
-
-a
-
-Die Sprachstarken 2
-
-Autorenteam
-
+LMV Zürich / ilz
+Klett und Balmer
+Klett und Balmer
+Klett und Balmer
 Klett und Balmer
 
 a
 
-Die Sprachstarken 3
-
-Autorenteam
-
-Klett und Balmer
+a
+a
 
 a
 
-Die Sprachstarken 4
-
-Autorenteam
-
-Klett und Balmer
-
+a
+a
+a
 a
 
-Die Sprachstarken 5
+Anhang 5 zur Verordnung über die Volksschule vom 20. Dezember 2017 (SAR 421.313)
 
-Autorenteam
+1
 
-Klett und Balmer
-
-a
-
+421.313
 Die Sprachstarken 6
 
 Autorenteam
@@ -35064,260 +35003,261 @@ Klett und Balmer
 
 a
 
-2 von 7
+Macmillan
+Education
+
+v
+
+Macmillan
+Education
+
+v
+
+Macmillan
+Education
+
+v
+
+Macmillan
+Education
+Macmillan
+Education
+Macmillan
+Education
+
+v
+
+Brigitta Gubler,
+Martine C. TchangGeorge
+
+LMV Zürich / ilz
+
+v
+
+Autorenteam
+Autorenteam
+Autorenteam
+Autorenteam
+Autorenteam
+Autorenteam
+Autorenteam
+
+Klett und Balmer
+Klett und Balmer
+Klett und Balmer
+Klett und Balmer
+Klett und Balmer
+Klett und Balmer
+LMV Zürich
+
+a
+a
+a
+a
+a
+a
+a
+
+Autorenteam
+
+LMV Zürich
+
+a
 
 Englisch
-Here Comes Super Bus 1
-
-María José, Pepita Subirà
-
-Macmillian
-Education
-
-v
-
-Here Comes Super Bus 2
-
-María José, Pepita Subirà
-
-Macmillian
-Education
-
-v
-
-Here Comes Super Bus 3
-
-María José, Pepita Subirà
-
-Macmillian
-Education
-
-v
-
+Here Comes Super Bus 1 María José, Pepita
+Subirà
+bis Schuljahr 2017/18
+Here Comes Super Bus 2 María José, Pepita
+Subirà
+bis Schuljahr 2017/18
+(Teil 1)
+bis Schuljahr 2018/19
+(Teil 2)
+Double Decker 1
+Nicole Taylor,
+Michael Watts
+ab Schuljahr 2018/19
+Here Comes Super Bus 3 María José, Pepita
+Subirà
 Top Deck 1
-
-María José, Pepita Subirà
-
-Macmillian
-Education
-
-v
-
+María José, Pepita
+Subirà
 Top Deck 2
-
-María José, Pepita Subirà
-
-Macmillian
-Education
-
-v
-
-Brigitta Gubler, Martine C.
-Tchang-George
-
-LMV Zürich / ILZ
-
-v
-
-Schweizer Zahlenbuch 1
-
-Autorenteam
-
-Klett und Balmer
-
-v
-
-Schweizer Zahlenbuch 2
-
-Autorenteam
-
-Klett und Balmer
-
-v
-
-Schweizer Zahlenbuch 3
-
-Autorenteam
-
-Klett und Balmer
-
-v
-
-Schweizer Zahlenbuch 4
-
-Autorenteam
-
-Klett und Balmer
-
-v
-
-Schweizer Zahlenbuch 5
-
-Autorenteam
-
-Klett und Balmer
-
-v
-
-Schweizer Zahlenbuch 6
-
-Autorenteam
-
-Klett und Balmer
-
-v
-
-Schulverlag plus
-
-v
-
+María José, Pepita
+Subirà
 Französisch
 Envol prélude
 
 Mathematik
+Schweizer Zahlenbuch 1
+Schweizer Zahlenbuch 2
+Schweizer Zahlenbuch 3
+Schweizer Zahlenbuch 4
+Schweizer Zahlenbuch 5
+Schweizer Zahlenbuch 6
+Mathematik 1
+Primarstufe
+Mathematik 2
+Primarstufe
+
+2
+
+v
+v
+
+421.313
+Mathematik 3
+Primarstufe
+Mathematik 4
+Primarstufe
+Mathematik 5
+Primarstufe
+Mathematik 6
+Primarstufe
+Mathwelt 1
+Mathwelt 2
+
+Autorenteam
+
+LMV Zürich
+
+a
+
+Autorenteam
+
+LMV Zürich
+
+a
+
+Autorenteam
+
+LMV Zürich
+
+a
+
+Autorenteam
+
+LMV Zürich
+
+a
+
+Autorenteam
+Autorenteam
+
+Schulverlag Plus
+Schulverlag Plus
+
+a
+a
 
 Realien
-Schülerkarte des Kantons Aargau,
-gefalzt
+Schulverlag plus
+Schülerkarte des Kantons
+Aargau, gefalzt
 Leben im Aargau
-
-Beat Guthauser, Andrea John,
-Felix Boller
-
 Schulverlag plus
-
-v
-
-Die Gemeindewappen des Kantons
-Aargau
-
-Max Schibli, Wilfried Hochuli
-
+Beat Guthauser,
+Andrea John, Felix
+Boller
+Die Gemeindewappen
+Max Schibli, Wilfried Schulverlag plus
+des Kantons Aargau
+Hochuli
 Schulverlag plus
-
-v
-
-Menschen, Geister, Fabeltiere
-
-Josef Geissmann, Andrea
-John, Heinz Erismann
-
-Schulverlag plus
-
-v
-
+Menschen, Geister,
+Josef Geissmann,
+Fabeltiere
+Andrea John, Heinz
+Erismann
 Schülerkarte der Schweiz
-
-Kümmerly+Frey
-
-a
-
+Kümmerly + Frey
 Schulkarte Schweiz
-
 Orell Füssli
-Kartographie / LMV
-Zürich
-
-a
-
-3 von 7
-
+Kartographie /
+LMV Zürich
 Realschule
 Deutsch
 Sprachwelt Deutsch
-
-Autorenteam
-
-Schulverlag plus /
-LMV Zürich / ILZ
-
-a
-
 Die Sprachstarken 7
-
-Thomas Lindauer, Werner
-Senn (Hrsg.)
-
-Klett und Balmer
-
-a
-
 Die Sprachstarken 8
-
-Thomas Lindauer, Werner
-Senn (Hrsg.)
-
-Klett und Balmer
-
-a
-
 Die Sprachstarken 9
 
-Thomas Lindauer, Werner
-Senn (Hrsg.)
+Autorenteam
+Thomas Lindauer,
+Werner Senn (Hrsg.)
+Thomas Lindauer,
+Werner Senn (Hrsg.)
+Thomas Lindauer,
+Werner Senn (Hrsg.)
+
+v
+v
+v
+v
+a
+a
+
+Schulverlag plus /
+LMV Zürich / ilz
+Klett und Balmer
+
+a
 
 Klett und Balmer
 
 a
 
+Klett und Balmer
+
+a
+
+a
+
+3
+
+421.313
+Englisch
 New Inspiration 2
 
-Judy Garton-Sprenger, Philip
+Judy GartonSprenger, Philip
+Prowse
+Judy GartonSprenger, Philip
 Prowse
 
-Macmillian
+Macmillan
 Education
 
 v
 
-New Inspiration 3
-
-Judy Garton-Sprenger, Philip
-Prowse
-
-Macmillian
+Macmillan
 Education
 
 v
 
-Envol 7
-
+Autorenteam
 Autorenteam
 
-LMV Zürich / ILZ
+LMV Zürich / ilz
+LMV Zürich / ilz
 
 v
-
-Envol 8
-
-Autorenteam
-
-LMV Zürich / ILZ
-
 v
 
-Buongiorno!
-
 Autorenteam
+Luciana Ziglio,
+Giovanna Rizzo
 
 Klett und Balmer
-
-a
-
-Espresso 1
-
-Luciana Ziglio, Giovanna Rizzo
-
 Max Hueber
 
 a
+a
 
+Mathematik
 Mathbu.ch 7
 
 Autorenteam
-
-Schulverlag plus /
-Klett und Balmer
 
 a
 
@@ -35325,153 +35265,130 @@ Mathbu.ch 8
 
 Autorenteam
 
-Schulverlag plus /
-Klett und Balmer
-
-a
-
 Mathbu.ch 9
 
 Autorenteam
 
+Mathematik
+Sekundarstufe I Band 1
+Mathematik
+Sekundarstufe I Band 2
+Mathematik
+Sekundarstufe I Band 3
+
+Autorenteam
+
 Schulverlag plus /
+Klett und Balmer
+Schulverlag plus /
+Klett und Balmer
+Schulverlag plus /
+Klett und Balmer
+LMV Zürich / ilz
+
+Autorenteam
+
+LMV Zürich / ilz
+
+a
+
+Autorenteam
+
+LMV Zürich / ilz
+
+a
+
+Autorenteam
+
+Schulverlag plus /
+LMV Zürich / ilz
 Klett und Balmer
 
 a
 
-Mathematik Sekundarstufe I
-Band 1
-
-Autorenteam
-
-LMV Zürich / ilz
+Klett und Balmer
 
 a
 
-Mathematik Sekundarstufe I
-Band 2
-
-Autorenteam
-
-LMV Zürich / ilz
-
-a
-
-Mathematik Sekundarstufe I
-Band 3
-
-Autorenteam
-
-LMV Zürich / ilz
-
-a
-
-Englisch
+New Inspiration 3
 
 Französisch
-
+Envol 7
+Envol 8
 Italienisch
-
-Mathematik
-
-4 von 7
+Buongiorno!
+Espresso 1
 
 Sekundarschule
 Deutsch
 Sprachwelt Deutsch
-
-Autorenteam
-
-Schulverlag plus /
-LMV Zürich / ILZ
-
-a
-
 Die Sprachstarken 7
 
-Thomas Lindauer, Werner
-Senn (Hrsg.)
-
-Klett und Balmer
-
-a
+Thomas Lindauer,
+Werner Senn (Hrsg.)
 
 Die Sprachstarken 8
 
-Thomas Lindauer, Werner
-Senn (Hrsg.)
+Thomas Lindauer,
 
-Klett und Balmer
+4
 
 a
+a
+a
+
+a
+
+421.313
 
 Die Sprachstarken 9
 
-Thomas Lindauer, Werner
-Senn (Hrsg.)
+Werner Senn (Hrsg.)
+Thomas Lindauer,
+Werner Senn (Hrsg.)
 
 Klett und Balmer
 
 a
 
-New Inspiration 2
-
-Judy Garton-Sprenger, Philip
+Judy GartonSprenger, Philip
+Prowse
+Judy GartonSprenger, Philip
 Prowse
 
-Macmillian
+Macmillan
 Education
 
 v
 
-New Inspiration 3
-
-Judy Garton-Sprenger, Philip
-Prowse
-
-Macmillian
+Macmillan
 Education
 
 v
 
-Envol 7
-
+Autorenteam
 Autorenteam
 
-LMV Zürich / ILZ
+LMV Zürich / ilz
+LMV Zürich / ilz
 
 v
-
-Envol 8
-
-Autorenteam
-
-LMV Zürich / ILZ
-
 v
 
-Buongiorno!
-
 Autorenteam
+Luciana Ziglio,
+Giovanna Rizzo
 
 Klett und Balmer
-
-a
-
-Espresso 1
-
-Luciana Ziglio, Giovanna Rizzo
-
 Max Hueber
 
 a
+a
 
+Mathematik
 Mathbu.ch 7
 
 Autorenteam
-
-Schulverlag plus /
-Klett und Balmer
 
 a
 
@@ -35479,40 +35396,32 @@ Mathbu.ch 8
 
 Autorenteam
 
-Schulverlag plus /
-Klett und Balmer
-
-a
-
 Mathbu.ch 9
 
 Autorenteam
 
+Mathematik
+Sekundarstufe I Band 1
+Mathematik
+Sekundarstufe I Band 2
+Mathematik
+Sekundarstufe I Band 3
+
+Autorenteam
+
 Schulverlag plus /
 Klett und Balmer
-
-a
-
-Mathematik Sekundarstufe I
-Band 1
+Schulverlag plus /
+Klett und Balmer
+Schulverlag plus /
+Klett und Balmer
+LMV Zürich / ilz
 
 Autorenteam
 
 LMV Zürich / ilz
 
 a
-
-Mathematik Sekundarstufe I
-Band 2
-
-Autorenteam
-
-LMV Zürich / ilz
-
-a
-
-Mathematik Sekundarstufe I
-Band 3
 
 Autorenteam
 
@@ -35521,136 +35430,135 @@ LMV Zürich / ilz
 a
 
 Englisch
+New Inspiration 2
+New Inspiration 3
 
 Französisch
-
+Envol 7
+Envol 8
 Italienisch
+Buongiorno!
+Espresso 1
 
-Mathematik
+a
+a
+a
 
-5 von 7
+5
 
+421.313
 Bezirksschule
 Deutsch
 Sprachwelt Deutsch
+Die Sprachstarken 7
+Die Sprachstarken 8
+Die Sprachstarken 9
+Welt der Wörter 1
+Welt der Wörter 2
+Welt der Wörter 3
+
+Englisch
+New Inspiration 2
+New Inspiration 3
+
+Französisch
+Envol 7
+Envol 8
+Italienisch
+Buongiorno!
+Espresso 1
+
+Latein
+prima.nova
+
+6
 
 Autorenteam
 
 Schulverlag plus /
-LMV Zürich / ILZ
+LMV Zürich / ilz
+Klett und Balmer
 
 a
-
-Die Sprachstarken 7
-
-Thomas Lindauer, Werner
-Senn (Hrsg.)
 
 Klett und Balmer
 
 a
 
-Die Sprachstarken 8
-
-Thomas Lindauer, Werner
-Senn (Hrsg.)
-
 Klett und Balmer
 
 a
 
-Die Sprachstarken 9
-
-Thomas Lindauer, Werner
-Senn (Hrsg.)
-
-Klett und Balmer
+LMV Zürich / ilz
 
 a
 
-Welt der Wörter 1
-
-Walter Flückiger, Max Huwyler
-
-LMV Zürich / ILZ
+LMV Zürich / ilz
 
 a
 
-Welt der Wörter 2
-
-Walter Flückiger, Max Huwyler
-
-LMV Zürich / ILZ
+LMV Zürich / ilz
 
 a
 
-Welt der Wörter 3
-
-Walter Flückiger, Max Huwyler
-
-LMV Zürich / ILZ
-
-a
-
-New Inspiration 2
-
-Judy Garton-Sprenger, Philip
+Judy GartonSprenger, Philip
+Prowse
+Judy GartonSprenger, Philip
 Prowse
 
-Macmillian
+Macmillan
 Education
 
 v
 
-New Inspiration 3
-
-Judy Garton-Sprenger, Philip
-Prowse
-
-Macmillian
+Macmillan
 Education
 
 v
 
-Envol 7
-
+Autorenteam
 Autorenteam
 
-LMV Zürich / ILZ
+LMV Zürich / ilz
+LMV Zürich / ilz
 
 v
-
-Envol 8
-
-Autorenteam
-
-LMV Zürich / ILZ
-
 v
 
-Buongiorno!
-
 Autorenteam
+Luciana Ziglio,
+Giovanna Rizzo
 
 Klett und Balmer
-
-a
-
-Espresso 1
-
-Luciana Ziglio, Giovanna Rizzo
-
 Max Hueber
 
 a
+a
 
-Hrsg. Clement Utz, Andrea
-Kammerer
+Hrsg. Clement Utz,
+Andrea Kammerer
 
 C. C. Buchner
 
 v
 
+Thomas Lindauer,
+Werner Senn (Hrsg.)
+Thomas Lindauer,
+Werner Senn (Hrsg.)
+Thomas Lindauer,
+Werner Senn (Hrsg.)
+Walter Flückiger,
+Max Huwyler
+Walter Flückiger,
+Max Huwyler
+Walter Flückiger,
+Max Huwyler
+
+a
+
+421.313
+Mathematik
 Mathbu.ch 7
 
 Autorenteam
@@ -35664,35 +35572,26 @@ Mathbu.ch 8
 
 Autorenteam
 
-Schulverlag plus /
-Klett und Balmer
-
 a
 
 Mathbu.ch 9
 
 Autorenteam
 
+Mathematik
+Sekundarstufe I Band 1
+Mathematik
+Sekundarstufe I Band 2
+Mathematik
+Sekundarstufe I Band 3
+
+Autorenteam
+
 Schulverlag plus /
 Klett und Balmer
-
-a
-
-Englisch
-
-Französisch
-
-Italienisch
-
-Latein
-prima.nova
-
-Mathematik
-
-6 von 7
-
-Mathematik Sekundarstufe I
-Band 1
+Schulverlag plus /
+Klett und Balmer
+LMV Zürich / ilz
 
 Autorenteam
 
@@ -35700,22 +35599,13 @@ LMV Zürich / ilz
 
 a
 
-Mathematik Sekundarstufe I
-Band 2
-
 Autorenteam
 
 LMV Zürich / ilz
 
 a
 
-Mathematik Sekundarstufe I
-Band 3
-
-Autorenteam
-
-LMV Zürich / ilz
-
+a
 a
 
-7 von 7
+7
