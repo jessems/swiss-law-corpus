@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "414.110"
 title: "Regolamento delle scuole medie superiori"
 lang: "it"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/124773/it"
+version: "2018-08-01"
+source: "https://www.lexfind.ch/tolv/124775/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22386"
 format: "pdf"
 ---
@@ -455,7 +455,6 @@ Cpv. modificato dal R 13.12.2017; in vigore dal 1.1.2018 - BU 2017, 464.
 
 414.110
 2Ogni allievo ha diritto a una valutazione individuale; anche qualora l’oggetto della valutazione sia
-
 frutto della collaborazione di più allievi, il docente deve essere in grado di accertare l’apporto
 individuale dei singoli partecipanti.
 3Le prove di verifica devono essere tali da garantire la fondatezza del giudizio relativo al periodo
@@ -477,6 +476,7 @@ l’impegno globale richiesto sia comunque compatibile con le esigenze di una pr
 ciascun allievo.
 9Nello scrutinio di metà secondo semestre si esprime, con comunicazione scritta alla famiglia, un
 giudizio per ogni disciplina.
+
 Note e pagelle
 1Le note vengono assegnate alla fine di ogni semestre.
 Art. 40
@@ -704,7 +704,9 @@ f) spagnolo;
 g) fisica e applicazioni della matematica;
 h) biologia e chimica;
 i)
-economia e diritto.
+economia e diritto;
+j)
+musica.12
 4L’opzione complementare è scelta tra le discipline seguenti:
 a) fisica;
 b) chimica;
@@ -735,6 +737,7 @@ delle lezioni settimanali per tutte le classi.
 due corsi: francese 1, per gli allievi che alla scuola media non hanno seguito il corso opzionale di
 francese e francese 2, per gli allievi che hanno concluso il corso opzionale di francese in IV media
 indipendentemente dalla nota conseguita.
+9La musica come opzione specifica è offerta solo nei licei di Bellinzona e di Lugano 1.13
 Discipline obbligatorie
 1In base all’O/RRM, è istituito un corso obbligatorio di introduzione all’economia e al diritto.
 Art. 56
@@ -751,20 +754,19 @@ b) di attività corali e di musica d’insieme di due ore settimanali per tutti 
 c) di teatro di due ore settimanali per tutti gli allievi.
 Capitolo secondo
 Contenuto degli esami di ammissione
-Casistica
-Art. 5812
+12
+13
+
 12
 
-12
-
-1Gli allievi di cui all’art. 43 cpv. 1 lett. a):
-
-Art. modificato dal R 13.12.2017; in vigore dal 1.1.2018 - BU 2017, 464.
+Cpv. modificato dal R 30.5.2018; in vigore dal 1.8.2018 - BU 2018, 243.
+Cpv. introdotto dal R 305.2018; in vigore dal 1.8.2018 - BU 2018, 243.
 
 414.110
-a)
 
-devono sostenere un esame di ammissione scritto e orale in italiano, tedesco e matematica;
+Casistica
+Art. 5814 1Gli allievi di cui all’art. 43 cpv. 1 lett. a):
+a) devono sostenere un esame di ammissione scritto e orale in italiano, tedesco e matematica;
 l’esame è superato con la sufficienza in tutte le discipline;
 b) se intendono seguire il latino oppure l’opzione specifica francese o spagnolo con francese
 seconda o terza lingua, devono superare un esame scritto e orale di latino rispettivamente di
@@ -813,33 +815,48 @@ media e in I classe.
 6Possono scegliere l’opzione specifica spagnolo con francese 2 come seconda o terza lingua oppure
 latino come terza lingua gli allievi che hanno seguito i corsi di spagnolo e francese 2 o latino in I
 classe.
-7La scelta dell’opzione specifica fisica e applicazioni della matematica o biologia e chimica comporta
-un corso di matematica di livello approfondito e la differenziazione dell’insegnamento nelle scienze
-sperimentali a partire dalla II classe.
-8La scelta definitiva tra le due opzioni specifiche del cpv. 7 deve essere fatta al momento
-dell’iscrizione alla III classe.
 
+14
+
+Art. modificato dal R 13.12.2017; in vigore dal 1.1.2018 - BU 2017, 464.
 13
 
 414.110
-9Ogni anno scolastico la direzione di istituto stabilisce quali corsi organizzare sulla base del piano di
+7Possono scegliere l'opzione specifica musica gli allievi che hanno seguito il corso opzionale di
+educazione musicale alla scuola media e che al liceo hanno scelto musica come disciplina
+fondamentale e seguono un corso di musica strumentale o di tecnica del canto.15
+8La scelta dell’opzione specifica fisica e applicazioni della matematica o biologia e chimica comporta
+un corso di matematica di livello approfondito e la differenziazione dell’insegnamento nelle scienze
+sperimentali a partire dalla II classe.16
+9La scelta definitiva tra le due opzioni specifiche del cpv. 8 deve essere fatta al momento
+dell’iscrizione alla III classe.17
+10Ogni anno scolastico la direzione di istituto stabilisce quali corsi organizzare sulla base del piano di
+studio di sede, delle iscrizioni e della DOI.18
 
-studio di sede, delle iscrizioni e della DOI.
 Opzione complementare
 1L’allievo al momento dell’iscrizione alla III classe sceglie l’opzione complementare.
 Art. 62
 2Ogni anno scolastico la direzione di istituto stabilisce quali corsi organizzare sulla base del piano di
 studio di sede, delle iscrizioni e della DOI.
+Insegnamento bilingue italiano-tedesco al Liceo di Locarno
+Art. 62a19 1A partire dalla II classe al Liceo di Locarno è offerta la possibilità di seguire un percorso
+bilingue italiano-tedesco.
+2Il percorso bilingue prevede l’insegnamento delle discipline matematica, storia e geografia in lingua
+tedesca.
+3L’allievo decide di frequentare l’insegnamento bilingue entro la fine della I classe.
+4La direzione di istituto stabilisce, d’intesa con la Sezione, il numero delle classi e i criteri di
+ammissione.
 Quarta lingua
 1L’allievo che si iscrive alla I classe può seguire una quarta lingua. Tale scelta è
 Art. 63
 obbligatoria per chi intende seguire dalla II classe un’opzione specifica nel settore delle lingue.
 2La quarta lingua può essere scelta tra francese, tedesco, inglese, spagnolo, latino e greco.
 Limitazioni
-Art. 64
-Una lingua studiata come disciplina fondamentale non può essere scelta come opzione
-specifica. La stessa disciplina non può essere scelta come opzione specifica e come opzione
-complementare.
+Art. 6420 1Una lingua studiata come disciplina fondamentale non può essere scelta come opzione
+specifica.
+2La stessa disciplina non può essere scelta come opzione specifica e come opzione complementare.
+3La scelta della musica quale opzione specifica esclude quella della musica, delle arti visive o dello
+sport quale opzione complementare.
 Lavoro di maturità
 a) caratteristiche
 1Il lavoro di maturità consiste in una ricerca su un tema anche a carattere interdisciplinare,
@@ -852,6 +869,19 @@ parte di ogni allievo.
 3L’allievo sceglie il tema del suo lavoro di maturità entro la fine del primo semestre della III classe tra i
 progetti offerti dall’istituto; la direzione di istituto assicura un’equilibrata ripartizione dei temi tra i settori
 di studio.
+
+Cpv. modificato dal R 30.5.2018; in vigore dal 1.8.2018 - BU 2018, 243.
+Cpv. modificato dal R 30.5.2018; in vigore dal 1.8.2018 - BU 2018, 243.
+17 Cpv. modificato dal R 30.5.2018; in vigore dal 1.8.2018 - BU 2018, 243.
+18 Cpv. introdotto dal R 30.5.2018; in vigore dal 1.8.2018 - BU 2018, 243.
+19 Art. introdotto dal R 30.5.2018; in vigore dal 1.8.2018 - BU 2018, 243.
+20 Art. modificato dal R 30.5.2018; in vigore dal 1.8.2018 - BU 2018, 243.
+15
+16
+
+14
+
+414.110
 b) organizzazione e valutazione
 1Il lavoro di maturità è organizzato in forma seminariale sotto la guida di un docente.
 Art. 66
@@ -874,10 +904,6 @@ cambiare la seconda e/o la terza lingua.
 2Nelle discipline non seguite in I classe o seguite con una dotazione oraria inferiore, i cambiamenti
 sono possibili a condizione che l’allievo superi un esame integrativo scritto e orale.
 3La scelta tra arti visive e musica come disciplina fondamentale non può essere modificata.
-
-14
-
-414.110
 b) nelle classi ulteriori
 1Passando dalla II alla III classe i cambiamenti dell’opzione specifica, della seconda o della
 Art. 68
@@ -891,7 +917,7 @@ chimica e biologia per il recupero delle note di maturità.
 c) modalità
 1La domanda di cambiamento deve essere presentata alla direzione di istituto entro il
 Art. 69
-termine stabilito dalla Sezione, di regola il 30 giugno.13
+termine stabilito dalla Sezione, di regola il 30 giugno.21
 2La direzione di istituto può subordinare l’accettazione del cambiamento alle possibilità organizzative
 relative alle opzioni specifiche e all’insegnamento delle lingue.
 3Gli esami integrativi hanno luogo entro l’inizio dell’anno scolastico successivo.
@@ -909,9 +935,16 @@ applicazioni della matematica, la fisica, la chimica, la biologia.
 e il diritto, la filosofia, la pedagogia e la psicologia, l’insegnamento religioso.
 5Il settore di studio delle arti comprende le arti visive, la musica, l’introduzione alla storia dell’arte.
 Educazione fisica, opzione complementare informatica
+21
+
+Cpv. modificato dal R 13.12.2017; in vigore dal 1.1.2018 - BU 2017, 464.
+15
+
+414.110
 1L’educazione fisica e l’opzione complementare sport costituiscono un settore specifico.
 Art. 71
 2L’opzione complementare informatica è disciplina trasversale ai settori di studio.
+
 Insegnamento delle scienze sperimentali
 1Le scienze sperimentali comprendono le discipline fisica, chimica e biologia insegnate in
 Art. 72
@@ -932,26 +965,25 @@ c) in III classe storia, filosofia e geografia;
 d) in IV classe storia, filosofia, geografia e introduzione all’economia e al diritto.
 2Alla fine di ogni semestre e alla fine dell’anno scolastico viene assegnata una nota nelle singole
 discipline insegnate.
-
-13
-
-Cpv. modificato dal R 13.12.2017; in vigore dal 1.1.2018 - BU 2017, 464.
-15
-
-414.110
 3Nel secondo biennio, alla fine dell’anno, viene concordata dai docenti delle discipline insegnate una
-
 nota unica di scienze umane.
-4Le discipline delle scienze umane comprendono parzialmente anche l’insegnamento della civica e
-dell’educazione alla cittadinanza, per le quali la valutazione attestante il raggiungimento degli obiettivi
-è inserita nelle note semestrali e finali:
-a) di introduzione all’economia e al diritto in I classe;
-b) di storia e geografia in II classe;
-c) di storia, geografia e filosofia in III classe;
-d) di storia, geografia, filosofia e di introduzione all’economia e al diritto in IV classe.
-5L’insegnamento della civica e dell’educazione alla cittadinanza si completa, in particolare in II classe,
-con l’organizzazione di alcune giornate o mezze giornate riservate a queste tematiche in base all’art.
-33.
+4Il settore delle scienze umane comprende parzialmente l’insegnamento dell’educazione civica, alla
+cittadinanza e alla democrazia; le discipline incaricate di questo insegnamento sono:
+a) introduzione all’economia e al diritto in I classe;
+b) storia e geografia in II classe;
+c) storia, geografia e filosofia in III classe;
+d) storia, geografia, filosofia e introduzione all’economia e al diritto in IV classe.22
+5La nota dell’insegnamento dell’educazione civica, alla cittadinanza e alla democrazia è assegnata
+dalle discipline:
+a) introduzione all’economia e al diritto in I classe;
+b) storia in II classe;
+c) storia in III classe;
+d) introduzione all’economia e al diritto in IV classe.23
+6La dotazione oraria complessiva attribuita all’insegnamento dell’educazione civica, alla cittadinanza e
+alla democrazia è definita dall’art. 23a cpv. 2 della legge della scuola del 1° febbraio 1990.24
+7L’insegnamento dell’educazione civica, alla cittadinanza e alla democrazia si completa, in particolare
+in II classe, con l’organizzazione di alcune giornate o mezze giornate riservate a queste tematiche in
+base all’art. 33.25
 Insegnamento delle arti
 1Le arti comprendono in I e II classe un insegnamento di arti visive o di musica e in II
 Art. 74
@@ -962,7 +994,19 @@ Opzione specifica
 1Le opzioni specifiche fisica e applicazioni della matematica, biologia e chimica, economia
 Art. 75
 e diritto vengono insegnate da uno o due docenti in forma coordinata.
+
+Cpv. modificato dal R 30.5.2018; in vigore dal 1.8.2018 - BU 2018, 243.
+Cpv. modificato dal R 30.5.2018; in vigore dal 1.8.2018 - BU 2018, 243.
+24 Cpv. introdotto dal R 30.5.2018; in vigore dal 1.8.2018 - BU 2018, 243.
+25 Cpv. introdotto dal R 30.5.2018; in vigore dal 1.8.2018 - BU 2018, 243.
+22
+23
+
+16
+
+414.110
 2Alla fine di ogni semestre e alla fine dell’anno viene assegnata una nota unica; se l’insegnamento è
+
 impartito da due docenti la nota è concordata.
 Opzione complementare pedagogia/psicologia
 Art. 76
@@ -984,23 +1028,18 @@ facoltativi.
 II classe è concordata dai docenti delle discipline insegnate.
 3La nota del lavoro di maturità è assegnata al termine del primo semestre della IV classe.
 Note di maturità
-1Nel calcolo della nota di maturità delle materie con esame, i risultati dell’ultimo anno
+1Nel calcolo della nota di maturità delle discipline con esame, i risultati dell’ultimo anno
 Art. 79
-d’insegnamento e quelli ottenuti all’esame hanno il medesimo peso. La nota di maturità è la media
-aritmetica tra la nota di fine anno, assegnata secondo i disposti dell’art. 51, e la nota dell’esame,
-arrotondata verso l’alto se la sua parte decimale è uguale o superiore rispettivamente a 0.25 o 0.75.
+d’insegnamento e quelli ottenuti all’esame hanno il medesimo peso.26
 2La nota dell’esame di scienze umane indirizzo storia fa media con la nota di fine anno di storia; la
 nota dell’esame di scienze umane indirizzo geografia fa media con la nota di fine anno di geografia; la
 nota dell’esame di scienze umane indirizzo filosofia fa media con la nota di fine anno di filosofia.
-3Per gli allievi che hanno scelto un’opzione specifica in lingue antiche o moderne o in economia e
-diritto, nel calcolo delle note di maturità di biologia, chimica e fisica la nota finale conseguita al termine
-della II classe nelle singole materie e la nota di scienze sperimentali, conseguita al termine della III
-
-16
-
-414.110
-classe, hanno il medesimo peso. Le note di maturità sono arrotondate verso l’alto se la loro parte
-decimale è uguale o superiore rispettivamente a 0.25 e 0.75.
+3Per gli allievi che hanno scelto le opzioni specifiche fisica e applicazioni della matematica o biologia e
+chimica le note finali di II classe di biologia, chimica e fisica sono note di maturità.27
+4Per tutti gli altri allievi nel calcolo delle note di maturità di biologia, chimica e fisica la nota finale
+conseguita al termine della II classe nelle singole discipline e la nota di scienze sperimentali,
+conseguita al termine della III classe, hanno il medesimo peso. Le note di maturità sono arrotondate
+verso l’alto se la loro parte decimale è uguale o superiore rispettivamente a 0.25 e 0.75.28
 Condizioni di promozione
 1Nei primi due anni la promozione alla classe successiva è ottenuta:
 Art. 80
@@ -1018,12 +1057,23 @@ condizione che la media delle note sia almeno pari al 4; nel computo del numero 
 insufficienze non conta la nota unica di scienze umane, mentre nel calcolo della media contano la
 nota di scienze sperimentali e la nota unica di scienze umane, ma non contano le singole note di
 storia, filosofia, geografia.
+
+Cpv. modificato dal R 30.5.2018; in vigore dal 1.8.2018 - BU 2018, 243.
+Cpv. modificato dal R 30.5.2018; in vigore dal 1.8.2018 - BU 2018, 243.
+28 Cpv. introdotto dal R 30.5.2018; in vigore dal 1.8.2018 - BU 2018, 243.
+26
+27
+
+17
+
+414.110
 3La nota della disciplina seguita in I classe come quarta lingua conta ai fini della promozione
 unicamente per il computo della media.
 4Le note dell’insegnamento religioso cattolico o evangelico e dei corsi facoltativi non contano ai fini
 della promozione.
 5La mancata assegnazione della nota finale in una disciplina di maturità o obbligatoria comporta la
 mancata promozione. Fa eccezione il caso in cui sia stato concesso l’esonero dall’educazione fisica.
+
 Condizioni di ottenimento dell’attestato di maturità
 1Per ottenere l’attestato di maturità è necessario che nelle discipline di maturità:
 Art. 81
@@ -1037,6 +1087,8 @@ c) educazione fisica;
 d) insegnamento religioso;
 e) corsi facoltativi.
 3Sull’attestato è pure iscritto il titolo del lavoro di maturità.
+4Per gli allievi che hanno seguito l’insegnamento bilingue, sull’attestato figura la menzione «maturità
+bilingue italiano-tedesco».29
 Esami di maturità
 Art. 82
 Sono oggetto di un esame scritto e orale:
@@ -1055,10 +1107,6 @@ Art. 83
 formazione impiegata/impiegato di commercio AFC per la formazione di base organizzata dalla
 scuola.
 2Il piano di studio della Scuola cantonale di commercio è approvato dal Consiglio di Stato.
-17
-
-414.110
-
 Discipline obbligatorie
 1L’insieme delle discipline obbligatorie è costituito dalle discipline fondamentali e da
 Art. 84
@@ -1076,6 +1124,13 @@ la matematica;
 j)
 le scienze naturali;
 k) la storia;
+29
+
+18
+
+Cpv. introdtto dal R 30.5.2018; in vigore dal 1.8.2018 - BU 2018, 243.
+
+414.110
 l)
 la geografia;
 m) l’educazione fisica;
@@ -1092,7 +1147,7 @@ francese e francese 2, per gli allievi che hanno concluso il corso opzionale di 
 indipendentemente dalla nota conseguita.
 4L’opzione scienze umane riunisce le discipline diritto, economia politica, geografia e storia.
 Economia aziendale
-Art. 8514 La direzione di istituto definisce d’intesa con la Sezione il numero di corsi tematici tenuto
+Art. 8530 La direzione di istituto definisce d’intesa con la Sezione il numero di corsi tematici tenuto
 conto della DOI.
 Progetto interdisciplinare
 1Il progetto interdisciplinare è organizzato secondo i seguenti criteri:
@@ -1115,29 +1170,32 @@ Art. 88
 Insegnamento religioso e corsi complementari
 1L’insegnamento religioso cattolico o evangelico è facoltativo.
 Art. 89
-
-14
-
-18
-
-Art. modificato dal R 13.12.2017; in vigore dal 1.1.2018 - BU 2017, 464.
-
-414.110
 2A tutti gli allievi è offerto un corso complementare di teatro di due ore settimanali. La direzione di
-
 istituto, d’intesa con la Sezione, può organizzare nell’ambito della DOI corsi complementari ai fini di
-estendere l’offerta formativa nei settori di studio delle scienze umane e delle lingue.15
+estendere l’offerta formativa nei settori di studio delle scienze umane e delle lingue.31
 Capitolo secondo
 Contenuto degli esami di ammissione
 Contenuti
-Art. 9016 1Gli allievi di cui all’art. 43 cpv. 1 lett. a):
+Art. 9032 1Gli allievi di cui all’art. 43 cpv. 1 lett. a):
 a) devono sostenere un esame di ammissione scritto e orale in italiano, tedesco e matematica;
 l’esame è superato con la sufficienza in tutte le discipline;
 b) se intendono seguire il corso di francese 2 devono superare un esame scritto e orale; sono
 esonerati gli allievi che hanno seguito il corso opzionale di francese alla scuola media ottenendo
 la sufficienza.
+Art. modificato dal R 13.12.2017; in vigore dal 1.1.2018 - BU 2017, 464.
+Cpv. modificato dal R 13.12.2017; in vigore dal 1.1.2018 - BU 2017, 464.
+32 Art. modificato dal R 13.12.2017; in vigore dal 1.1.2018 - BU 2017, 464.
+30
+31
+
+19
+
+414.110
 2Gli allievi di cui all’art. 43 cpv. 1 lett. b):
-a) devono sostenere un esame di ammissione scritto e orale in italiano, francese 1, tedesco,
+
+a)
+
+devono sostenere un esame di ammissione scritto e orale in italiano, francese 1, tedesco,
 inglese, matematica e un esame orale in storia e geografia; l’esame è superato con la sufficienza
 in tutte le discipline o con al massimo due insufficienze non inferiori al 3, di cui non più di una
 nelle quattro discipline con esame scritto;
@@ -1173,23 +1231,13 @@ Art. 92
 2Ogni anno scolastico la direzione di istituto stabilisce quali corsi organizzare sulla base del piano di
 studio, delle iscrizioni e della DOI.
 3È escluso il cambiamento dell’opzione nel passaggio dalla III alla IV classe.
-
-15
-16
-
-Cpv. modificato dal R 13.12.2017; in vigore dal 1.1.2018 - BU 2017, 464.
-Art. modificato dal R 13.12.2017; in vigore dal 1.1.2018 - BU 2017, 464.
-19
-
-414.110
 4Possono iscriversi all’opzione di francese gli allievi che hanno seguito il corso di francese 2 o che
-
 hanno superato un esame di ammissione.
 Insegnamento bilingue
 1L’allievo decide di frequentare l’insegnamento bilingue entro la fine della II classe.
 Art. 93
 2La direzione di istituto stabilisce, d’intesa con la Sezione, il numero dei corsi e i criteri di
-ammissione.17
+ammissione.33
 3L’allievo che ha scelto l’insegnamento bilingue è tenuto a frequentarlo anche in IV classe.
 Corsi tematici
 1Nei casi in cui l’insegnamento di una disciplina preveda la possibilità di scelta fra diversi
@@ -1198,26 +1246,38 @@ corsi tematici, l’allievo esprime le proprie preferenze entro la fine dell’a
 2Ogni anno scolastico la direzione di istituto stabilisce quali corsi tematici organizzare, sulla base del
 piano degli studi, delle iscrizioni e della DOI.
 Capitolo quinto
+33
+
+20
+
+Cpv. modificato dal R 13.12.2017; in vigore dal 1.1.2018 - BU 2017, 464.
+
+414.110
 Insegnamenti coordinati
 Settori di studio
-1I settori di studio costituiscono ambiti di collaborazione interdisciplinare e definiscono un
-Art. 95
+Art. 9534 1I settori di studio costituiscono ambiti di collaborazione interdisciplinare e definiscono un
 primo livello di obiettivi interdisciplinari dell’insegnamento.
 2Il settore di studio delle lingue comprende l’italiano e le lingue francese, tedesco e inglese.
 3Il settore di studio delle scienze umane ed economiche comprende il diritto, l’economia aziendale,
-l’economia politica, la geografia, la storia. Esso comprende parzialmente anche l’insegnamento della
-civica e dell’educazione alla cittadinanza, per la quale la valutazione attestante il raggiungimento degli
-obiettivi è inserita nelle note semestrali e finali:
-a) di economia aziendale, geografia e storia in I classe;
-b) di economia aziendale, diritto, geografia e storia in II classe;
-c) di economia aziendale, diritto, economia politica, geografia e storia in III classe;
-d) di economia aziendale e del progetto interdisciplinare in IV classe.
-4Il settore di studio della matematica e delle scienze sperimentali comprende la matematica, la
+l’economia politica, la geografia, la storia. Esso comprende parzialmente anche l’insegnamento
+dell’educazione civica, alla cittadinanza e alla democrazia; le discipline incaricate di questo
+insegnamento sono:
+a) economia aziendale, geografia e storia in I classe;
+b) economia aziendale, diritto, geografia e storia in II classe;
+c) economia aziendale, diritto, economia politica, geografia e storia in III classe.
+4La nota dell’insegnamento dell’educazione civica, alla cittadinanza e alla democrazia è assegnata in
+I, II e III classe dalle seguenti discipline:
+a) economia aziendale in I classe;
+b) diritto in II classe;
+c) diritto in III classe.
+5La dotazione oraria complessiva attribuita all’insegnamento dell’educazione civica, alla cittadinanza e
+alla democrazia è definita dall’art. 23a cpv. 2 della legge della scuola del 1° febbraio 1990.
+6Il settore di studio della matematica e delle scienze sperimentali comprende la matematica, la
 matematica applicata all’economia e le scienze naturali.
-5Il settore di studio teorie, strumenti e pratiche della comunicazione comprende la comunicazione e il
+7Il settore di studio teorie, strumenti e pratiche della comunicazione comprende la comunicazione e il
 corso di grafica.
-6L’insegnamento della civica e dell’educazione alla cittadinanza si completa con l’organizzazione di
-alcune giornate o mezze giornate riservate a queste tematiche in base all’art. 33.
+8L’insegnamento dell’educazione civica, alla cittadinanza e alla democrazia si completa con
+l’organizzazione di alcune giornate o mezze giornate riservate a queste tematiche in base all’art. 33.
 Capitolo sesto
 Note finali e condizioni di promozione e di ottenimento dei titoli
 Note finali
@@ -1225,9 +1285,9 @@ Art. 96
 Le note finali riguardano le discipline obbligatorie, l’insegnamento religioso e i corsi
 complementari.
 Note di maturità
-1Nel computo delle note di maturità per le materie con esame i risultati dei due semestri
+1Nel computo delle note di maturità per le discipline con esame i risultati dei due semestri
 Art. 97
-dell’ultimo anno e quelli ottenuti all’esame hanno lo stesso peso.
+dell’ultimo anno e quelli ottenuti all’esame hanno lo stesso peso.35
 2Le note di maturità delle altre discipline sono assegnate sulla base dei risultati dell’ultimo anno
 d’insegnamento tenendo conto delle note semestrali e dei progressi dell’allievo.
 Condizioni di promozione
@@ -1236,15 +1296,7 @@ Art. 98
 a) con la sufficienza in tutte le discipline obbligatorie;
 b) alla condizione che nelle discipline di cui alla lettera a) sussistano al massimo due insufficienze
 non inferiori al 3 e che la media delle note finali sia almeno pari al 4.
-17
-
-20
-
-Cpv. modificato dal R 13.12.2017; in vigore dal 1.1.2018 - BU 2017, 464.
-
-414.110
 2La promozione alla IV classe è data se le condizioni del cpv. 1 sono adempiute e se i risultati
-
 conseguiti agli esami di cui all’art. 102 permettono l’ottenimento dell’attestato federale di capacità alla
 fine della IV classe.
 3Nel computo della media contano doppio le note di italiano, tedesco, economia aziendale,
@@ -1252,6 +1304,14 @@ matematica e inglese.
 4La mancata assegnazione della nota finale in una disciplina o obbligatoria comporta la mancata
 promozione. Fa eccezione il caso in cui sia stato concesso l’esonero dall’educazione fisica.
 Condizioni di ottenimento dell’attestato
+34
+35
+
+Art. modificato dal R 30.5.2018; in vigore dal 1.8.2018 - BU 2018, 243.
+Cpv. modificato dal R 30.5.2018; in vigore dal 1.8.2018 - BU 2018, 243.
+21
+
+414.110
 di maturità commerciale
 1Per ottenere l’attestato di maturità commerciale è necessario che nelle discipline
 Art. 99
@@ -1262,7 +1322,7 @@ moltiplicate per due;
 b) non figurino più di tre note inferiori al 4, di cui al massimo due nelle discipline italiano, tedesco,
 inglese, economia aziendale e progetto interdisciplinare.
 2L’attestato di maturità reca:
-a) le note delle seguenti materie:
+a) le note delle seguenti discipline:
 1. italiano
 2. tedesco
 3. inglese
@@ -1277,11 +1337,11 @@ a) le note delle seguenti materie:
 12.educazione fisica e sportiva
 13.progetto interdisciplinare
 14.opzione
-15.area di sperimentazione;
+15.area di sperimentazione;36
 b) il titolo del progetto interdisciplinare;
 c) il titolo dei corsi tematici di economia aziendale della IV classe;
 d) la nota di francese conseguita al termine del II anno.
-3Sull’attestato di maturità bilingue sono segnalate le materie seguite nella lingua seconda.
+3Sull’attestato di maturità bilingue sono segnalate le discipline seguite nella lingua seconda.37
 4Sono pure iscritte separatamente le note finali dell’insegnamento religioso e dei corsi complementari
 seguiti dall’allievo.
 Provvedimento eccezionale di concessione
@@ -1289,26 +1349,32 @@ dell’attestato di maturità
 Art. 100 1Se il consiglio di classe giudica un allievo idoneo all’ottenimento dell’attestato di maturità
 benché non abbia raggiunto i risultati prescritti dall’art. 99, può decidere di concedergli l’attestato nel
 caso in cui sussistano almeno 83 punti, 79 per gli allievi che sono dispensati dall’educazione fisica, al
-massimo 3 insufficienze, di cui 2 al massimo nelle materie italiano, tedesco, inglese, economia
-aziendale, progetto interdisciplinare e le condizioni per l’ottenimento dell’AFC.
+massimo 3 insufficienze, di cui 2 al massimo nelle discipline italiano, tedesco, inglese, economia
+aziendale, progetto interdisciplinare e le condizioni per l’ottenimento dell’AFC.38
 2La decisione, che non modifica il totale dei punti né le singole note, è iscritta nella tabella della scuola
 e nella pagella dell’allievo.
 3Ai consigli di classe nei quali si discute questo provvedimento partecipano obbligatoriamente e con
-diritto di voto tutti i docenti delle materie obbligatorie le cui note figurano nell’attestato di maturità e il
+diritto di voto tutti i docenti delle discipline obbligatorie le cui note figurano nell’attestato di maturità e il
 cui insegnamento è stato impartito fino all’ultimo anno; qualora, per motivi di forza maggiore, si
 verifichino assenze, la discussione avrà luogo solo nel caso in cui, a giudizio della direzione di istituto,
-sussistano le condizioni per una decisione.
-
-21
-
-414.110
+sussistano le condizioni per una decisione.39
 4La discussione nel consiglio di classe è introdotta dal docente di classe, il quale redige il verbale
-
 della seduta; ogni docente avente diritto di voto deve intervenire presentando tutti gli elementi di
 giudizio a sua conoscenza.
-5Ogni docente che ne abbia diritto esprime un solo voto, indipendentemente dal numero delle materie
-che insegna. Il voto deve essere espresso in forma aperta; non è ammessa l’astensione. La decisione
-è presa a maggioranza dei votanti. In caso di parità, l’attestato di maturità è concesso.
+5Ogni docente che ne abbia diritto esprime un solo voto, indipendentemente dal numero delle
+discipline che insegna.40
+Cpv. modificato dal R 30.5.2018; in vigore dal 1.8.2018 - BU 2018, 243.
+Cpv. modificato dal R 30.5.2018; in vigore dal 1.8.2018 - BU 2018, 243.
+38 Cpv. modificato dal R 30.5.2018; in vigore dal 1.8.2018 - BU 2018, 243.
+39 Cpv. modificato dal R 30.5.2018; in vigore dal 1.8.2018 - BU 2018, 243.
+40 Cpv. modificato dal R 30.5.2018; in vigore dal 1.8.2018 - BU 2018, 243.
+36
+37
+
+22
+
+414.110
+
 Esami di maturità
 Art. 101 1Sono oggetto di un esame scritto e orale:
 a) l’italiano;
@@ -1351,10 +1417,9 @@ leggi ed entra in vigore il 1° agosto 2016.
 
 Pubblicato nel BU 2016, 282.
 
-22
+23
 
 414.110
-
 Allegato A
 Liceo - Piano settimanale opzione specifica OS greco
 I
@@ -1480,6 +1545,8 @@ D.
 
 E.
 
+24
+
 2
 2
 2
@@ -1504,8 +1571,6 @@ i laboratori nelle discipline fondamentali delle scienze
 sperimentali si svolgono nel primo biennio, di regola con metà
 classe; il totale delle ore di laboratorio per disciplina deve
 essere equivalente a 1 ora settimanale per un anno scolastico.
-
-23
 
 414.110
 Allegato B
@@ -1658,8 +1723,6 @@ D.
 
 E.
 
-24
-
 cfr. art. 65 del regolamento delle scuole medie superiori.
 2 ore nel secondo semestre di III classe, 2 ore nel primo
 semestre di IV classe.
@@ -1671,6 +1734,8 @@ i laboratori nelle discipline fondamentali delle scienze
 sperimentali si svolgono nel primo biennio, di regola con metà
 classe; il totale delle ore di laboratorio per disciplina deve
 essere equivalente a 1 ora settimanale per un anno scolastico.
+
+25
 
 414.110
 Allegato C
@@ -1830,6 +1895,8 @@ E.
 
 F.
 
+26
+
 cfr. art. 65 del regolamento delle scuole medie superiori.
 2 ore nel secondo semestre di III classe, 2 ore nel primo
 semestre di IV classe.
@@ -1845,8 +1912,6 @@ Le esercitazioni pratiche di laboratorio nelle opzioni specifiche
 fisica e applicazioni della matematica nonché biologia e
 chimica sono organizzate nell’ambito delle ore previste nel
 piano delle lezioni settimanali.
-
-25
 
 414.110
 Allegato D
@@ -1999,8 +2064,6 @@ D.
 
 E.
 
-26
-
 cfr. art. 65 del regolamento delle scuole medie superiori.
 2 ore nel secondo semestre di III classe, 2 ore nel primo
 semestre di IV classe.
@@ -2013,148 +2076,269 @@ sperimentali si svolgono nel primo biennio, di regola con metà
 classe; il totale delle ore di laboratorio per disciplina deve
 essere equivalente a 1 ora settimanale per un anno scolastico.
 
+27
+
 414.110
-Allegato E
-Scuola cantonale di commercio – Piano settimanale
+Allegato E41
+Liceo - Piano settimanale opzione specifica OS musica
 I
 II
 III
+IV
 Italiano
-5
+4C
+4C
 4
 4
-Francese
-2
-3
-Tedesco
+Seconda lingua: francese 2 o tedesco 3
 3
 3
 3
-Inglese
+Terza lingua: francese 1 o francese 2
+o tedesco o inglese
 3
-3A
 3
-Comunicazione
 3
-2
-2
-Economia aziendale
+3
+Terza lingua: latino
 4
 3
 3
-Diritto
-2
-2
-Economia politica
-2
+3
+Quarta linguaB: francese 1 o francese
+2 o tedesco o inglese o spagnolo
+3
+–
+–
+–
+Quarta linguaB: latino
+4
+–
+–
+–
+D
 Matematica
+4
 3
 3
-3
-Scienze naturali
+4
+Fisica
 2
-3
 2
-Storia
 1
+–
+Laboratorio di fisica
+1E
+–
+–
+Chimica
 2
+2
+1
+–
+E
+Laboratorio di chimica
+1
+–
+–
+Biologia
+2
+2
+1
+–
+Laboratorio di biologia
+1E
+–
+–
+Storia
+2
+2
+3
 2
 Geografia
+–
 1
 2
+2
+Filosofia
+–
+–
+2
+2
+Arti: musica
+2
+2
+–
+–
+Arti: introduzione alla storia dell’arte
+–
+2
+–
+–
+Opzione specifica
+–
+3
+4
+5
+Opzione complementare
+–
+–
+2
+2
+Lavoro di maturitàA
+–
+–
+1
+1
+Introduzione all’economia e al diritto
+1
+–
+–
 2
 Educazione fisica
 3
-2
-2
-Progetto interdisciplinare
-Area di sperimentazione
-5.5
-4.5
-5
-Opzione
+3
+3
 2
 Totale ore
-35.5
-36.5
-37
+33/34 35
+33
+32
 Insegnamento religioso
 (1)
 (1)
 (1)
-A
-
-A
-
-IV
-4
-
-A
-A
-
-3
-3
-
-B
-
-C
-
-6
-
-D
-
-C
-
-C
-
-E
-
-F
-
-4
-3
-3
-5
-
-G
-
-H
-
-A.
-
-B.
-C.
-D.
-
-E.
-
-F.
-
-G.
-H.
-
-2
-33
 (1)
+A. cfr. art. 65 del regolamento delle scuole medie superiori.
+B. 2 ore nel secondo semestre di III classe, 2 ore nel primo semestre di IV classe.
+C. il laboratorio di italiano, 1 ora in I e II classe, è integrato nella disciplina e si svolge di regola con
+metà classe.
+D. il laboratorio di matematica, di 1 ora in I classe, è integrato nella disciplina e si svolge di regola
+con metà classe.
+E. i laboratori nelle discipline fondamentali delle scienze sperimentali si svolgono nel primo biennio,
+di regola con metà classe; il totale delle ore di laboratorio per disciplina deve essere equivalente
+a 1 ora settimanale per un anno scolastico.
 
-Di cui laboratorio 2 ore in I classe e 1 ora in II classe in
-italiano, 1 ora in II classe in francese, inglese e tedesco. I
-laboratori fanno parte dell’area ICA.
-Fa parte dell’area ICA.
-Fanno parte dell’area economia e società.
-Comprende un corso di 4 ore tenuto a classe intera e un corso
-tematico di due ore per ciascun semestre.
-Le esercitazioni pratiche di laboratorio di scienze naturali sono
-integrati nella disciplina e si svolgono di regola con metà
-classe; il totale delle ore deve essere equivalente a 1 ora
+41
+
+28
+
+Allegato modificato dal R 30.5.2018; in vigore dal 1.8.2018 - BU 2018, 243.
+
+414.110
+ALLEGATO F42
+Scuola cantonale di commercio – Piano settimanale
+I
+II
+III
+IV
+A
+A
+Italiano
+5
+4
+4
+4
+Francese
+2
+3A
+–
+–
+Tedesco
+3
+3A
+3
+3
+A
+Inglese
+3
+3
+3
+3
+ComunicazioneB
+3
+2
+2
+–
+Economia aziendaleC
+4
+3
+3
+6D
+DirittoC
+–
+2
+2
+–
+C
+Economia politica
+–
+–
+2
+–
+Matematica
+3
+3
+3
+4
+Scienze naturaliE
+2
+3
+2
+3
+Storia
+1
+2
+2
+–
+Geografia
+1
+2
+2
+–
+Educazione fisica
+3
+2
+2
+3
+Progetto interdisciplinareF
+–
+–
+–
+5
+Area di sperimentazioneG
+5.5 4.5 5
+–
+H
+Opzione
+–
+–
+2
+2
+Totale ore
+35.5 36.5 37
+33
+Insegnamento religioso
+(1)
+(1)
+(1)
+(1)
+A. Di cui laboratorio 2 ore in I classe e 1 ora in II classe in italiano, 1 ora in II classe in francese,
+inglese e tedesco. I laboratori fanno parte dell’area ICA.
+B. Fa parte dell’area ICA.
+C. Fanno parte dell’area economia e società.
+D. Comprende un corso di 4 ore tenuto a classe intera e un corso tematico di due ore per ciascun
+semestre.
+E. Le esercitazioni pratiche di laboratorio di scienze naturali sono integrate nella disciplina e si
+svolgono di regola con metà classe; il totale delle ore deve essere equivalente a 1 ora
 settimanale per un anno scolastico.
-Riunisce le discipline diritto, economia aziendale, economia
-politica, geografia e storia. Il lavoro autonomo e l’unità di
-formazione vengono svolte nell’ambito del progetto
-interdisciplinare.
-Comprende le parti pratiche integrate (PPI).
-L’insegnamento dell’opzione comunicazione, dell’opzione
-matematica applicata all’economia e dell’opzione scienze
-umane può essere organizzato per blocchi tematici.
+F. Riunisce le discipline diritto, economia aziendale, economia politica, geografia e storia. Il lavoro
+autonomo e l’unità di formazione vengono svolte nell’ambito del progetto interdisciplinare.
+G. Comprende le parti pratiche integrate (PPI).
+H. L’insegnamento dell’opzione comunicazione, dell’opzione matematica applicata all’economia e
+dell’opzione scienze umane può essere organizzato per blocchi tematici.
 
-27
+42
+
+Allegato introdotto dal R 30.5.2018; in vigore dal 1.8.2018 - BU 2018, 243.
+29
