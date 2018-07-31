@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "423.342"
 title: "Verordnung über die Informatikmittelschule"
 lang: "de"
-version: "2017-08-01"
-source: "https://www.lexfind.ch/tolv/5665/de"
+version: "2018-08-01"
+source: "https://www.lexfind.ch/tolv/5666/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1494"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Verordnung
 über die Informatikmittelschule (V IMS)
-Vom 19. Mai 2010 (Stand 1. August 2017)
+Vom 19. Mai 2010 (Stand 1. August 2018)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf § 24 Abs. 2 des Gesetzes über die Berufs- und Weiterbildung (GBW)
@@ -241,16 +241,13 @@ Abschlussprüfung als Prüfungsnote angerechnet werden soll. *
 § 18
 Verstösse gegen die Prüfungsordnung
 1
-Das BKS erklärt die Abschlussprüfung für ungültig, wenn unredliche Handlungen
-begangen werden, insbesondere wenn unerlaubte Hilfsmittel verwendet werden. Die
-Kandidatinnen und Kandidaten sind vor Beginn der Abschlussprüfung von der
-Schulleitung darauf aufmerksam zu machen. *
+Das BKS erklärt die ganze Abschlussprüfung für ungültig, wenn unredliche Handlungen begangen, insbesondere wenn unerlaubte Hilfsmittel mitgeführt werden, sowie bei unentschuldigtem Nichterscheinen zu einer der Prüfungen. Die Kandidatinnen und Kandidaten sind vor Beginn der Abschlussprüfung von der Schulleitung darauf aufmerksam zu machen. *
 2
-Die Abschlussprüfung kann am nächsten Prüfungstermin wiederholt werden, sofern es sich bei der ungültig erklärten Prüfung um den ersten Versuch gehandelt
+Die Abschlussprüfung kann am nächsten Prüfungstermin wiederholt werden, sofern es sich bei der für ungültig erklärten Prüfung um den ersten Versuch gehandelt
 hat. *
 3
-Auf Gesuch hin kann das letzte Schuljahr wiederholt werden. In diesem Fall zählen
-die Zeugnisnoten des Wiederholungsjahrs für die Abschlussprüfung. *
+Das letzte Schuljahr muss wiederholt werden. Erst danach darf ein Eintritt in den
+betrieblichen Praxisaufenthalt (Langzeitpraktikum) erfolgen. Es zählen die Zeugnisnoten des Wiederholungsjahrs für die Abschlussprüfung. *
 § 19 *
 
 …
@@ -330,9 +327,9 @@ erworben wurden. *
 Für Schülerinnen und Schüler, die ihre Ausbildung im Schuljahr 2015/16 begonnen haben, gilt hinsichtlich der Fremdsprachen das bisherige Recht. *
 § 29
 Publikation und Inkrafttreten
-1
 Diese Verordnung ist in der Gesetzessammlung zu publizieren. Sie tritt am
 1. August 2010 in Kraft.
+1
 
 Aarau, 19. Mai 2010
 
@@ -680,6 +677,9 @@ Beschluss
 03.05.2017
 03.05.2017
 03.05.2017
+09.05.2018
+09.05.2018
+09.05.2018
 
 Inkrafttreten
 01.08.2015
@@ -691,6 +691,9 @@ Inkrafttreten
 01.08.2017
 01.08.2017
 01.08.2017
+01.08.2018
+01.08.2018
+01.08.2018
 
 Element
 § 26 Abs. 1
@@ -702,6 +705,9 @@ Element
 § 16 Abs. 1
 § 16 Abs. 2
 § 28 Abs. 5
+§ 18 Abs. 1
+§ 18 Abs. 2
+§ 18 Abs. 3
 
 Änderung
 geändert
@@ -713,6 +719,9 @@ eingefügt
 geändert
 eingefügt
 eingefügt
+geändert
+geändert
+geändert
 
 AGS Fundstelle
 AGS 2015/3-16
@@ -724,6 +733,9 @@ AGS 2015/3-16
 AGS 2017/5-20
 AGS 2017/5-20
 AGS 2017/5-20
+AGS 2018/4-18
+AGS 2018/4-18
+AGS 2018/4-18
 
 9
 
@@ -779,7 +791,10 @@ Titel 4.1.
 § 16 Abs. 2
 § 17
 § 18 Abs. 1
+§ 18 Abs. 1
 § 18 Abs. 2
+§ 18 Abs. 2
+§ 18 Abs. 3
 § 18 Abs. 3
 § 19
 Titel 4.2.
@@ -790,9 +805,6 @@ Titel 4.2.
 § 24 Abs. 1
 § 25
 § 25 Abs. 1
-§ 25 Abs. 2
-§ 25 Abs. 2, lit. a)
-§ 25 Abs. 2, lit. b)
 
 10
 
@@ -845,11 +857,11 @@ Beschluss
 03.05.2017
 20.05.2015
 20.05.2015
+09.05.2018
 20.05.2015
+09.05.2018
 20.05.2015
-20.05.2015
-20.05.2015
-20.05.2015
+09.05.2018
 20.05.2015
 20.05.2015
 20.05.2015
@@ -909,11 +921,11 @@ Inkrafttreten
 01.08.2017
 01.08.2015
 01.08.2015
+01.08.2018
 01.08.2015
+01.08.2018
 01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
+01.08.2018
 01.08.2015
 01.08.2015
 01.08.2015
@@ -975,6 +987,9 @@ aufgehoben
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
 aufgehoben
 geändert
 aufgehoben
@@ -984,9 +999,6 @@ aufgehoben
 geändert
 Titel geändert
 aufgehoben
-geändert
-eingefügt
-eingefügt
 
 AGS Fundstelle
 AGS 2015/3-16
@@ -1037,11 +1049,11 @@ AGS 2017/5-20
 AGS 2017/5-20
 AGS 2015/3-16
 AGS 2015/3-16
+AGS 2018/4-18
 AGS 2015/3-16
+AGS 2018/4-18
 AGS 2015/3-16
-AGS 2015/3-16
-AGS 2015/3-16
-AGS 2015/3-16
+AGS 2018/4-18
 AGS 2015/3-16
 AGS 2015/3-16
 AGS 2015/3-16
@@ -1054,6 +1066,9 @@ AGS 2015/3-16
 
 423.342
 Element
+§ 25 Abs. 2
+§ 25 Abs. 2, lit. a)
+§ 25 Abs. 2, lit. b)
 § 25 Abs. 3
 § 25 Abs. 4
 § 26 Abs. 1
@@ -1073,9 +1088,15 @@ Beschluss
 20.05.2015
 20.05.2015
 20.05.2015
+20.05.2015
+20.05.2015
+20.05.2015
 03.05.2017
 
 Inkrafttreten
+01.08.2015
+01.08.2015
+01.08.2015
 01.08.2015
 01.08.2015
 01.08.2015
@@ -1089,6 +1110,9 @@ Inkrafttreten
 Änderung
 geändert
 eingefügt
+eingefügt
+geändert
+eingefügt
 geändert
 aufgehoben
 aufgehoben
@@ -1098,6 +1122,9 @@ eingefügt
 eingefügt
 
 AGS Fundstelle
+AGS 2015/3-16
+AGS 2015/3-16
+AGS 2015/3-16
 AGS 2015/3-16
 AGS 2015/3-16
 AGS 2015/3-16
