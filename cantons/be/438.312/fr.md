@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "438.312"
 title: "Verordnung über die Ausbildungsbeiträge"
 lang: "fr"
-version: "2017-08-01"
-source: "https://www.lexfind.ch/tolv/113222/fr"
+version: "2018-08-01"
+source: "https://www.lexfind.ch/tolv/113225/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20931"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Ordonnance
 sur l'octroi de subsides de formation (OSF)
-du 05.04.2006 (état au 01.08.2017)
+du 05.04.2006 (état au 01.08.2018)
 
 Le Conseil-exécutif du canton de Berne,
 vu l’article 24 de la loi du 18 novembre 2004 sur l’octroi de subsides de forma tion (LSF)1),
@@ -143,8 +143,7 @@ de formation si celui-ci est intervenu pour des raisons de santé qu’il convie
 de justifier par une expertise médicale.
 3
 
-Pour la fréquentation d’une formation préparant à une formation professionnelle initiale conformément à l’article 1, alinéa 1, lettre a, le montant des
-bourses est limité à 3000 francs par an. *
+…*
 
 4 Conditions d’octroi des prêts
 Art. 9
@@ -345,7 +344,7 @@ mentionné en annexe. *
 3
 
 Le supplément d’intégration et la franchise sur les revenus ne peuvent pas
-dépasser 12 000 francs par an et par ménage. *
+dépasser 13'200 francs par an et par ménage. *
 Art. 22
 Frais circonstanciels
 1
@@ -809,7 +808,7 @@ Jeunes adultes (19–25 ans): CHF 4'600
 Enfants (0–18 ans): CHF 1'400
 8
 Franchise sur les revenus (budget de la famille):
-Par famille et par année: CHF 4'800 *
+Par famille et par année: CHF 6'000 *
 9
 
 Franchise sur la fortune (budget de la famille):
@@ -819,7 +818,7 @@ Franchise sur la fortune imposable pour les personnes exerçant une activité lu
 
 Franchise sur le revenu provenant d'une activité lucrative (budget personnel):
 
-Pour les étudiants et étudiantes du degré tertiaire, par année: CHF 4'800 *
+Pour les étudiants et étudiantes du degré tertiaire, par année: CHF 6'000 *
 
 Berne, le 5 avril 2006
 
@@ -1036,8 +1035,43 @@ modifié
 17-028
 
 17
+Décision
+23.05.2018
+23.05.2018
+23.05.2018
+23.05.2018
 
 438.312
+Entrée en vigueur
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+
+Elément
+
+Modification
+
+Référence ROB
+
+Art. 8 al. 3
+Art. 21 al. 3
+Art. A1-1 al. 8
+Art. A1-1 al. 10
+
+abrogé
+modifié
+modifié
+modifié
+
+18-039
+18-039
+18-039
+18-039
+
+438.312
+
+18
 
 Tableau des modifications par disposition
 Elément
@@ -1056,6 +1090,7 @@ Référence ROB
 24.05.2017
 14.05.2008
 24.05.2017
+23.05.2018
 24.10.2012
 14.05.2008
 14.05.2008
@@ -1068,6 +1103,7 @@ Référence ROB
 14.05.2008
 14.05.2008
 14.05.2008
+23.05.2018
 14.05.2008
 14.05.2008
 14.05.2008
@@ -1088,6 +1124,7 @@ Entrée en vigueur
 01.08.2017
 01.08.2008
 01.08.2017
+01.08.2018
 01.01.2013
 01.08.2008
 01.08.2008
@@ -1100,6 +1137,7 @@ Entrée en vigueur
 01.08.2008
 01.08.2008
 01.08.2008
+01.08.2018
 01.08.2008
 01.08.2008
 01.08.2008
@@ -1119,6 +1157,7 @@ Art. 1 al. 4
 Art. 2 al. 2
 Art. 8 al. 3
 Art. 8 al. 3
+Art. 8 al. 3
 Art. 9 al. 1
 Art. 15 al. 2
 Art. 15 al. 6
@@ -1130,6 +1169,7 @@ Art. 16 al. 1
 Art. 21
 Art. 21 al. 1
 Art. 21 al. 2
+Art. 21 al. 3
 Art. 21 al. 3
 Art. 26 al. 3
 Art. 29
@@ -1147,8 +1187,6 @@ Art. A1-1 al. 6
 Art. A1-1 al. 6
 Art. A1-1 al. 7
 Art. A1-1 al. 8
-Art. A1-1 al. 9
-Art. A1-1 al. 10
 
 première version
 modifié
@@ -1158,6 +1196,7 @@ introduit
 modifié
 introduit
 modifié
+abrogé
 modifié
 modifié
 modifié
@@ -1170,6 +1209,7 @@ titre modifié
 modifié
 introduit
 introduit
+modifié
 introduit
 modifié
 modifié
@@ -1189,6 +1229,7 @@ modifié
 17-028
 08-61
 17-028
+18-039
 12-97
 08-61
 08-61
@@ -1201,6 +1242,7 @@ modifié
 08-61
 08-61
 08-61
+18-039
 08-61
 08-61
 08-61
@@ -1218,8 +1260,6 @@ modifié
 13.06.2012
 13.06.2012
 14.05.2008
-14.05.2008
-14.05.2008
 
 01.08.2012
 01.08.2008
@@ -1227,16 +1267,12 @@ modifié
 01.08.2012
 01.08.2012
 01.08.2008
-01.08.2008
-01.08.2008
 
 modifié
 modifié
 modifié
 modifié
 modifié
-introduit
-introduit
 introduit
 
 12-51
@@ -1245,9 +1281,41 @@ introduit
 12-51
 12-51
 08-61
-08-61
-08-61
+
+19
 
 438.312
 
-18
+Elément
+
+Décision
+
+Art. A1-1 al. 8
+Art. A1-1 al. 9
+Art. A1-1 al. 10
+Art. A1-1 al. 10
+
+23.05.2018
+14.05.2008
+14.05.2008
+23.05.2018
+
+Entrée en vigueur
+01.08.2018
+01.08.2008
+01.08.2008
+01.08.2018
+
+Modification
+
+Référence ROB
+
+modifié
+introduit
+introduit
+modifié
+
+18-039
+08-61
+08-61
+18-039
