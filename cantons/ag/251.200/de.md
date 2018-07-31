@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "251.200"
 title: "Einführungsgesetz zur Schweizerischen Strafprozessordnung"
 lang: "de"
-version: "2017-12-31"
-source: "https://www.lexfind.ch/tolv/5780/de"
+version: "2018-08-01"
+source: "https://www.lexfind.ch/tolv/5783/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1522"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Einführungsgesetz zur Schweizerischen
 Strafprozessordnung (EG StPO)
-Vom 16. März 2010 (Stand 31. Dezember 2017)
+Vom 16. März 2010 (Stand 1. August 2018)
 
 Der Grosse Rat des Kantons Aargau,
 gestützt auf § 78 Abs. 1 der Kantonsverfassung,
@@ -131,6 +131,7 @@ eines Staatsanwalts die Umsetzung der Weisungen der Oberstaatsanwaltschaft, die
 interne Geschäftszuteilung, die Geschäftskontrolle sowie die administrative Aufsicht.
 § 6
 Staatsanwaltschaften für die Bezirke
+1
 Den Staatsanwaltschaften für die Bezirke stehen je eine leitende Staatsanwältin
 oder ein leitender Staatsanwalt und deren oder dessen Stellvertretung vor. Der Regierungsrat kann für zwei Staatsanwaltschaften für die Bezirke eine gemeinsame
 Leitung und Stellvertretung beschliessen.
@@ -146,8 +147,6 @@ und das Anwaltspatent erworben hat sowie stimmberechtigt ist.
 Der Leitung obliegen neben den ordentlichen Tätigkeiten einer Staatsanwältin oder
 eines Staatsanwalts die Umsetzung der Weisungen der Oberstaatsanwaltschaft, die
 interne Geschäftszuteilung, die Geschäftskontrolle sowie die administrative Aufsicht.
-1
-
 1)
 
 SAR 253.050
@@ -294,25 +293,25 @@ Grundsatz
 Der Regierungsrat beaufsichtigt die Strafverfolgungsbehörden.
 2
 Die ernennende Behörde gemäss § 7 Abs. 3, 4 und 4bis beaufsichtigt die ausserordentlichen Staatsanwältinnen und Staatsanwälte. § 18 gilt sinngemäss. *
+
+6
+
+251.200
+
 § 18
 Staatsanwaltschaften
-1
 Die Aufsicht des Regierungsrats über die Staatsanwaltschaften umfasst insbesondere folgende Aufgaben:
 a)
 Erlass administrativer Weisungen betreffend die Amtsführung der Staatsanwaltschaften,
 b)
 Vorgaben betreffend Schwerpunkte der Tätigkeiten der Staatsanwaltschaften,
-6
-
-251.200
 c)
-d)
-e)
-f)
-
 Kontrolle des Geschäftsgangs,
+d)
 Entgegennahme des Jahresberichts,
+e)
 Behandeln von Aufsichtsbeschwerden betreffend die Amtsführung,
+f)
 Durchführung von Disziplinarverfahren gegen die Oberstaatsanwältinnen und
 Oberstaatsanwälte sowie gegen die Staatsanwältinnen und Staatsanwälte.
 2
@@ -322,6 +321,7 @@ Er kann eine in der Strafrechtspflege erfahrene Person mit der Instruktion des A
 4
 Anordnungen oder Weisungen betreffend die Führung einzelner Strafverfahren
 sind unzulässig.
+1
 
 3. Zuständigkeiten und Gerichtsstand
 § 19
@@ -345,22 +345,22 @@ Zuständigkeitsstreitigkeiten zur Entscheidung zu unterbreiten.
 Geltungsbereich
 Für die innerkantonale und die internationale Rechtshilfe gelten die Vorschriften
 des Bunds über die nationale Rechtshilfe sinngemäss.
-2
-Die Strafbehörden können anderen Kantonen in Strafsachen des kantonalen Rechts
-Rechtshilfe gewähren, wenn der Tatbestand auch im Kanton Aargau mit Strafe bedroht ist und Gegenrecht gehalten wird.
 1
 
+7
+
+251.200
+2
+
+Die Strafbehörden können anderen Kantonen in Strafsachen des kantonalen Rechts
+Rechtshilfe gewähren, wenn der Tatbestand auch im Kanton Aargau mit Strafe bedroht ist und Gegenrecht gehalten wird.
 § 22
 Zuständigkeiten
 1
 Gesuche um Rechtshilfe gemäss Art. 46 StPO und Inanspruchnahme der Polizei
 gemäss Art. 53 StPO sowie die Benachrichtigung über Verfahrenshandlungen von
 Behörden anderer Kantone gemäss Art. 52 Abs. 2 StPO sind an die Oberstaatsanwaltschaft zu richten.
-7
-
-251.200
 2
-
 Die Oberstaatsanwaltschaft informiert die betroffenen Staatsanwaltschaften und
 leitet die Rechtshilfegesuche zur Behandlung an die zuständige Staatsanwaltschaft
 weiter.
@@ -379,6 +379,7 @@ bezahlen sind, dürfen nur im Einverständnis mit dem zuständigen Departement a
 Der Regierungsrat kann dafür Weisungen erlassen.
 § 24
 Mitteilung an andere Behörden
+1
 Die urteilende Behörde teilt rechtskräftige Entscheide, die gestützt auf die Strafbestimmungen in der Tier- und Umweltschutzgesetzgebung ergangen sind, den dafür
 zuständigen Vollzugsbehörden mit.
 2
@@ -390,17 +391,10 @@ Die Staatsanwaltschaften informieren andere Behörden über Strafverfahren und
 verfahrensabschliessende Entscheide, wenn diese für die Erfüllung ihrer Aufgaben
 darauf angewiesen sind und dieser Mitteilung kein überwiegendes privates Interesse
 entgegensteht.
-1
-
 § 25
 Bekanntmachung von Entscheiden
 1
 Die öffentliche Bekanntmachung von Gerichtsentscheiden erfolgt im Amtsblatt.
-§ 26
-Fristenlauf
-1
-Als Feiertage gemäss Art. 90 Abs. 2 StPO gelten Neujahr, Berchtoldstag, Karfreitag, Ostermontag, 1. Mai, Auffahrt, Pfingstmontag, Fronleichnam, 1. August, Mariä
-Himmelfahrt, Allerheiligen, Mariä Empfängnis, Weihnachtstag und Stephanstag.
 
 1)
 
@@ -409,6 +403,12 @@ Himmelfahrt, Allerheiligen, Mariä Empfängnis, Weihnachtstag und Stephanstag.
 SAR 531.200
 
 251.200
+§ 26
+Fristenlauf
+Als Feiertage gemäss Art. 90 Abs. 2 StPO gelten Neujahr, Berchtoldstag, Karfreitag, Ostermontag, 1. Mai, Auffahrt, Pfingstmontag, Fronleichnam, 1. August, Mariä
+Himmelfahrt, Allerheiligen, Mariä Empfängnis, Weihnachtstag und Stephanstag.
+1
+
 6. Beweismittel
 § 27
 Einvernahmen; Zuständigkeit
@@ -440,6 +440,10 @@ haben.
 Er regelt die Durchführung der ärztlichen Untersuchung, der Legalinspektion und
 der Legalobduktion durch Verordnung.
 
+9
+
+251.200
+
 7. Zwangsmassnahmen
 § 30
 Zuständigkeit der Polizei
@@ -459,12 +463,7 @@ Anordnung der Observation im Ermittlungsverfahren gemäss den Art. 282 f.
 StPO,
 e)
 Führung einer verdeckt ermittelnden Person gemäss Art. 291 StPO.
-
-9
-
-251.200
 2
-
 Der Regierungsrat bezeichnet durch Verordnung die polizeilichen Kaderfunktionen, welchen die Zuständigkeiten gemäss Absatz 1 zukommen.
 § 31
 Entschädigung von Privatpersonen
@@ -488,6 +487,9 @@ Schutz von Berufsgeheimnissen bei Überwachung
 Das Zwangsmassnahmengericht, das die geheime Überwachung genehmigt hat,
 leitet die Aussonderung der Berufsgeheimnisse gemäss Art. 271 Abs. 1 StPO.
 
+10
+
+251.200
 8. Vorverfahren
 § 34
 Melde- und Anzeigepflicht
@@ -507,14 +509,10 @@ Bei kinderschutzrelevanten Straftaten können die meldepflichtigen Mitarbeitende
 des Kantons und der Gemeinden auf die Meldung verzichten, wenn kein klarer Tatverdacht besteht und sie eine vom Regierungsrat bezeichnete Fachstelle für Kinderschutz informieren. Die Fachstelle berät die anfragende Person auch in der Frage der
 Notwendigkeit und des Zeitpunkts einer Meldung. Die Mitglieder der Fachstelle
 unterstehen in diesen Fällen nicht der Meldepflicht.
-
-10
-
-251.200
 § 35
 Abschluss des Vorverfahrens
-1
 Verfügungen der Staatsanwältinnen und Staatsanwälte betreffend Nichtanhandnahme, Sistierung und Einstellung des Verfahrens sind von der Oberstaatsanwaltschaft zu genehmigen.
+1
 
 9. Besondere Verfahren
 § 36
@@ -522,7 +520,8 @@ Strafbefehlsverfahren; Zuständigkeit
 1
 Die Staatsanwältinnen und Staatsanwälte erlassen die Strafbefehle.
 2
-Die Leitung der Oberstaatsanwaltschaft bezeichnet die Assistenz-Staatsanwältinnen und Assistenz-Staatsanwälte, die namens einer Staatsanwaltschaft Strafbefehle für Übertretungen oder Vergehen erlassen können.
+Die Leitung der Oberstaatsanwaltschaft bezeichnet die AssistenzStaatsanwältinnen und Assistenz-Staatsanwälte, die namens einer Staatsanwaltschaft
+Strafbefehle für Übertretungen oder Vergehen erlassen können.
 3
 Die Oberstaatsanwaltschaft kann Einsprachen gegen Strafbefehle erheben.
 § 37
@@ -531,8 +530,12 @@ Für Strafbefehle der Gemeinderäte und anderer Verwaltungsbehörden für Zuwide
 Spezialbestimmung abweichende Regeln festlegt.
 1
 
+11
+
+251.200
 § 38
 Bussenerhebung durch die Polizei
+1
 Der Regierungsrat kann durch Verordnung Polizeiorgane ermächtigen, bei bestimmten, geringfügigen Übertretungen von Polizeivorschriften eine Busse von
 maximal Fr. 300.– unter Einräumung einer Bedenkfrist zu verhängen oder, wenn die
 betroffene Person einverstanden ist, sofort gegen Quittung zu erheben.
@@ -543,12 +546,6 @@ betroffene Person einverstanden ist, sofort gegen Quittung zu erheben. Die maxim
 Sind mehrere geringfügige Übertretungen gleichzeitig zu ahnden, beträgt die maximale Bussenhöhe für alle Übertretungen höchstens Fr. 600.–.
 4
 Die Einleitung eines ordentlichen Strafverfahrens bleibt in allen Fällen vorbehalten.
-1
-
-11
-
-251.200
-
 § 39
 Nachträgliche Entscheide
 Das Präsidium des Gerichts, welches das erstinstanzliche Urteil gefällt hat, ist für
@@ -579,6 +576,9 @@ diese nicht bezahlt und ist sie auf dem Betreibungsweg uneinbringlich, überweis
 sie die Akten der Staatsanwaltschaft. Diese beantragt dem Einzelgericht die Ausfällung einer Ersatzfreiheitsstrafe.
 1
 
+12
+
+251.200
 10. Rechtsmittel
 § 40
 Legitimation der Staatsanwaltschaft
@@ -593,9 +593,6 @@ schriftliche Urteilsbegründung, wenn das Gericht eine stationäre oder ambulant
 therapeutische Massnahme ausgesprochen hat und die Vollzugsbehörde für den
 korrekten Vollzug der Massnahme und die Beurteilung der Gefährlichkeit der verurteilten Person Kenntnis von den Überlegungen des Gerichts haben muss.
 
-12
-
-251.200
 11. Kosten
 § 41
 Verfahrens- und Parteikosten
@@ -625,7 +622,11 @@ Der Aufschub oder der Unterbruch des Vollzugs ist ausgeschlossen bei Gemeingefä
 Bedingte Entlassung
 1
 Die Prüfung der bedingten Entlassung erfolgt von Amtes wegen.
+13
+
+251.200
 2
+
 Die Leitung der Anstalt oder Einrichtung unterbreitet der Entlassungsbehörde
 rechtzeitig und unaufgefordert Bericht und Antrag über die bedingte Entlassung.
 § 44
@@ -638,11 +639,7 @@ Straf- oder Massnahmenvollzug beziehungsweise eine entsprechende Anordnung
 ernsthaft zu erwarten ist.
 2
 Die Vollzugsbehörde übergibt der Staatsanwaltschaft zusammen mit dem begründeten Antrag alle notwendigen Vollzugsakten.
-13
-
-251.200
 3
-
 Im Übrigen gelten die Vorschriften über die Untersuchungs- und Sicherheitshaft
 gemäss den Art. 220–240 StPO sinngemäss.
 § 45
@@ -661,6 +658,15 @@ von Rückerstattungsansprüchen und das Einlegen von Rechtsmitteln.
 4
 Die Verwertung von Gegenständen kann auf dem Weg des freihändigen Verkaufs
 oder der öffentlichen Versteigerung erfolgen.
+
+1)
+
+14
+
+SR 312.4
+
+251.200
+
 § 46
 Verordnung über den Vollzug
 1
@@ -685,15 +691,7 @@ d)
 Schuldhafte Pflichtverletzungen der eingewiesenen Person werden mit Arrest
 bis zu 20 Tagen oder anderen durch Verordnung festgelegten Disziplinarstrafen oder Disziplinarmassnahmen geahndet. Die disziplinarische Bestrafung ist
 auf die Erreichung des Vollzugszwecks auszurichten. Die Frist für Beschwerden gegen Disziplinarentscheide beträgt drei Tage.
-1)
-
-14
-
-SR 312.4
-
-251.200
 2
-
 Der Regierungsrat kann durch Verordnung vom Bund zugelassene Vollzugsformen
 einführen und regeln.
 § 47
@@ -714,7 +712,11 @@ auf andere Weise nicht gewährleistet werden kann.
 3
 Der Entscheid über die Durchführung von Zwangsmassnahmen obliegt ausschliesslich der Fachärztin oder dem Facharzt. Die ermächtigten Personen sind vom
 zuständigen Departement namentlich zu bezeichnen.
+15
+
+251.200
 4
+
 Vor dem Entscheid ist die gefangene Person von der ermächtigten Person anzuhören, wenn keine Gefahr im Verzug liegt. Der Entscheid ist der gefangenen Person
 auch nach mündlicher Mitteilung von der Fachärztin oder vom Facharzt mit Begründung und Rechtsmittelbelehrung schriftlich zu eröffnen, unter Mitteilung an die
 einweisende Behörde und an die Kantonsärztin oder den Kantonsarzt. Die Kantonsärztin oder der Kantonsarzt führt ein entsprechendes Verzeichnis.
@@ -734,20 +736,23 @@ Verhältnisse.
 2
 Der Regierungsrat regelt durch Verordnung die Ausgestaltung von Organisation
 und Ausübung der Bewährungshilfe und der freiwilligen sozialen Betreuung.
-
-15
-
-251.200
 § 49
 Information am Vollzug mitwirkender Dritter und anderer Behörden
-1
-Die Vollzugsbehörde und die Bewährungshilfe informieren Personen, Institutionen
-und Amtsstellen, die mit der Behandlung, Betreuung oder Kontrolle von Personen
-im Straf- oder Massnahmenvollzug oder mit dem Schutz der Öffentlichkeit vor
-Straftätern betraut sind, soweit diese für die korrekte Aufgabenerfüllung darauf angewiesen sind.
+Die mit der Behandlung, Betreuung oder Kontrolle von Personen im Straf- oder
+Massnahmenvollzug oder mit dem Schutz der Öffentlichkeit vor Straftätern und täterinnen betrauten Personen, Institutionen und Amtsstellen *
+a) * erhalten von der Vollzugsbehörde und der Bewährungshilfe Informationen
+über diese Personengruppen, soweit sie für die korrekte Aufgabenerfüllung
+darauf angewiesen sind. In diesem Rahmen sind ihnen die erforderlichen Akten zur Verfügung zu stellen,
+b) * sind verpflichtet, die Vollzugsbehörde und die Bewährungshilfe umgehend
+über wichtige Erkenntnisse und Ereignisse im Zusammenhang mit den Personen im Straf- oder Massnahmenvollzug zu informieren.
 2
 Der Regierungsrat bezeichnet durch Verordnung diejenige vorgesetzte Person, die
 für die schriftliche Ermächtigung zur Information zuständig ist.
+1
+
+16
+
+251.200
 § 50
 Information an Private
 1
@@ -785,11 +790,12 @@ Person einen vom Regierungsrat festzulegenden, von der Vollzugsinstitution unabh
 
 1)
 
-16
-
 SR 312.5
 
+17
+
 251.200
+
 § 52
 Massnahmen (Art. 59-61 und 63 StGB)
 1
@@ -820,6 +826,32 @@ Der Regierungsrat regelt durch Verordnung die Zusammenarbeit der kantonalen
 Behörden, die gemäss Art. 367 Abs. 1 StGB im Strafregister Personendaten über
 Verurteilungen bearbeiten, und die Aufgaben der Koordinationsstelle.
 
+12.bis Bearbeitung von Personendaten *
+§ 55b * Register über Datenbearbeitungstätigkeiten
+Die Strafverfolgungs- und die Gerichtsbehörden führen ein Register über die Datenbearbeitungstätigkeiten in ihrem Zuständigkeitsbereich.
+1
+
+§ 55c * Datenschutzberatung
+1
+Die Strafverfolgungsbehörden benennen innerhalb ihrer Organisationseinheit eine
+für den Datenschutz zuständige Person.
+
+18
+
+251.200
+2
+
+Die für den Datenschutz zuständige Person hat folgende Aufgaben:
+a)
+sie berät und unterstützt die Mitarbeitenden der Organisationseinheit bei der
+Bearbeitung von Personendaten hinsichtlich der Einhaltung der Datenschutzvorschriften und der Datensicherheit,
+b)
+sie nimmt Datenschutz-Folgenabschätzungen gemäss § 17a des Gesetzes über
+die Information der Öffentlichkeit, den Datenschutz und das Archivwesen
+(IDAG) vom 24. Oktober 2006 1) vor,
+c)
+sie ist Ansprechperson der beauftragten Person für Öffentlichkeit und Datenschutz.
+
 13. Übergangs- und Schlussbestimmungen
 § 56
 Organisation
@@ -829,12 +861,8 @@ Tätigkeit sind sie organisatorisch Teil der Staatsanwaltschaften für die Bezir
 Der Regierungsrat bestimmt die Dauer der organisatorischen Übergangslösung.
 1
 
-17
-
-251.200
 § 57
 Personal
-1
 Die im Zeitpunkt des Inkrafttretens dieses Gesetzes in der Strafverfolgung tätigen
 Personen können bei entsprechender Eignung folgende Funktionen ausüben:
 a)
@@ -851,18 +879,27 @@ Untersuchungsrichterin und Untersuchungsrichter der Bezirke: AssistenzStaatsanw�
 Die vom Volk oder vom Grossen Rat gewählten Amtspersonen haben für die Dauer der im Zeitpunkt des Inkrafttretens dieses Gesetzes laufenden Amtsperiode Anspruch auf die gleiche Entlöhnung wie nach altem Recht, wenn für die von ihnen
 neu übernommene Funktion neurechtlich ein tieferer Lohn vorgesehen ist. Ist der
 Lohn für die neu übernommene Funktion höher, gilt dieser.
+1
+
+1)
+
+SAR 150.700
+
+19
+
+251.200
 § 57a * Konkordate
 1
 Der Regierungsrat ist zuständig, den Beitritt zu interkantonalen Konkordaten, welche die Strafrechtspflege betreffen, zu erklären.
 § 58
 Publikation und Inkrafttreten
-1
 Dieses Gesetz ist nach unbenütztem Ablauf der Referendumsfrist beziehungsweise
 nach Annahme durch das Volk in der Gesetzessammlung zu publizieren. Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.
 2
 § 4 dieses Gesetzes ist in der Gesetzessammlung zu publizieren und tritt am 1. Mai
 2010 in Kraft. Er untersteht nach den Voraussetzungen der Kantonsverfassung der
 nachträglichen Volksabstimmung.
+1
 
 Aarau, 16. März 2010
 
@@ -871,18 +908,15 @@ SCHOLL
 Protokollführer
 SCHMID
 
-18
-
-251.200
 Datum der Veröffentlichung: 26. April 2010
 Ablauf der Referendumsfrist: 26. Juli 2010
 Inkrafttreten: 1. Januar 2011 1)
 
 1)
 
-RRB vom 23. Juni 2010
+20
 
-19
+RRB vom 23. Juni 2010
 
 251.200
 
@@ -900,8 +934,12 @@ Beschluss
 06.12.2011
 06.12.2011
 01.03.2016
-
-20
+09.01.2018
+09.01.2018
+09.01.2018
+09.01.2018
+09.01.2018
+09.01.2018
 
 Inkrafttreten
 01.01.2013
@@ -916,6 +954,12 @@ Inkrafttreten
 01.01.2013
 01.01.2013
 31.12.2017
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
 
 Element
 § 6 Abs. 3
@@ -930,6 +974,12 @@ Element
 § 17 Abs. 2
 § 57a
 § 45 Abs. 1
+§ 49 Abs. 1
+§ 49 Abs. 1, lit. a)
+§ 49 Abs. 1, lit. b)
+Titel 12.bis
+§ 55b
+§ 55c
 
 Änderung
 geändert
@@ -944,6 +994,12 @@ aufgehoben
 eingefügt
 eingefügt
 geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
 
 AGS Fundstelle
 AGS 2012/5-2
@@ -958,6 +1014,14 @@ AGS 2012/5-2
 AGS 2012/5-2
 AGS 2012/5-2
 AGS 2017/9-2
+AGS 2018/4-9
+AGS 2018/4-9
+AGS 2018/4-9
+AGS 2018/4-9
+AGS 2018/4-9
+AGS 2018/4-9
+
+21
 
 251.200
 
@@ -974,7 +1038,15 @@ Element
 § 13 Abs. 2
 § 17 Abs. 2
 § 45 Abs. 1
+§ 49 Abs. 1
+§ 49 Abs. 1, lit. a)
+§ 49 Abs. 1, lit. b)
+Titel 12.bis
+§ 55b
+§ 55c
 § 57a
+
+22
 
 Beschluss
 06.12.2011
@@ -988,6 +1060,12 @@ Beschluss
 06.12.2011
 06.12.2011
 01.03.2016
+09.01.2018
+09.01.2018
+09.01.2018
+09.01.2018
+09.01.2018
+09.01.2018
 06.12.2011
 
 Inkrafttreten
@@ -1002,6 +1080,12 @@ Inkrafttreten
 01.01.2013
 01.01.2013
 31.12.2017
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
 01.01.2013
 
 Änderung
@@ -1016,6 +1100,12 @@ aufgehoben
 aufgehoben
 eingefügt
 geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
 eingefügt
 
 AGS Fundstelle
@@ -1030,6 +1120,10 @@ AGS 2012/5-2
 AGS 2012/5-2
 AGS 2012/5-2
 AGS 2017/9-2
+AGS 2018/4-9
+AGS 2018/4-9
+AGS 2018/4-9
+AGS 2018/4-9
+AGS 2018/4-9
+AGS 2018/4-9
 AGS 2012/5-2
-
-21
