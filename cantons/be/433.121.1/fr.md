@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "433.121.1"
 title: "Mittelschuldirektionsverordnung"
 lang: "fr"
-version: "2017-08-01"
-source: "https://www.lexfind.ch/tolv/131847/fr"
+version: "2018-08-01"
+source: "https://www.lexfind.ch/tolv/131852/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23441"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Ordonnance de Direction
 sur les écoles moyennes (ODEM)
-du 16.06.2017 (état au 01.08.2017)
+du 16.06.2017 (état au 01.08.2018)
 
 La Direction de l’instruction publique du canton de Berne,
 vu l’article 88, alinéa 1 de l’ordonnance du 7 novembre 2007 sur les écoles
@@ -638,9 +638,9 @@ Art. 29
 1
 L’évaluation et les décisions d’orientation en deuxième et troisième années du
 degré secondaire I d’une école publique du canton de Berne se fondent sur
-l’ordonnance de Direction du 14 mai 2013 concernant l’évaluation et les décisions d’orientation à l’école obligatoire (ODED)1) et définissent pour la «section
+l’ordonnance de Direction du 6 mars 2018 concernant l’évaluation et les décisions d’orientation à l’école obligatoire (ODED)1) et définissent pour la «section
 préparant aux écoles de maturité (section p)» les conditions d’admission à la
-formation gymnasiale au début de la troisième année du degré secondaire I.
+formation gymnasiale au début de la troisième année du degré secondaire I. *
 
 2.1.4 Admission des élèves de troisième année du degré secondaire I
 des écoles publiques du canton de Berne en deuxième année de la
@@ -3506,14 +3506,14 @@ Examen écrit
 
 1
 
-Première langue (français)3)
+Première langue (français)1)
 
 90 min
 
 2
 
 Deuxième langue nationale (al- 60 min
-lemand)4)
+lemand)2)
 
 3
 
@@ -3551,9 +3551,9 @@ Discipline d’examen
 Première langue (fran- 240 min
 çais ou allemand)
 
-3)
+1)
 
-4)
+2)
 
 Examen écrit
 
@@ -3970,9 +3970,11 @@ Les réglementations spéciales s’appliquant aux examens au sens de l’articl
 Tableau des modifications par date de décision
 Décision
 16.06.2017
+06.03.2018
 
 Entrée en vigueur
 01.08.2017
+01.08.2018
 
 Elément
 
@@ -3981,10 +3983,13 @@ Modification
 Référence ROB
 
 Texte législatif
+Art. 29 al. 1
 
 première version
+modifié
 
 17-033
+18-033
 
 433.121.1
 
@@ -3996,16 +4001,21 @@ Elément
 Décision
 
 Texte législatif
+Art. 29 al. 1
 
 16.06.2017
+06.03.2018
 
 Entrée en vigueur
 01.08.2017
+01.08.2018
 
 Modification
 
 Référence ROB
 
 première version
+modifié
 
 17-033
+18-033
