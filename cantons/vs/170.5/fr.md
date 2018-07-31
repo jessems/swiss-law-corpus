@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "170.5"
 title: "Reglement über das Amtsblatt"
 lang: "fr"
-version: "2000-01-01"
-source: "https://www.lexfind.ch/tolv/96747/fr"
+version: "2018-08-01"
+source: "https://www.lexfind.ch/tolv/96748/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19059"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Règlement
 sur le Bulletin officiel
 (RBO)
-du 27.10.1999 (état 01.01.2000)
+du 27.10.1999 (état 01.08.2018)
 
 Le Conseil d'Etat du canton du Valais
 vu les articles 95 et 141 de la loi sur l'organisation des Conseils et les rapports entre les pouvoirs du 28 mars 1996;
@@ -38,17 +38,23 @@ Dans la mesure du possible les actes publiés sont rendus accessibles
 aussi sous forme électronique. Seule la version papier fait cependant foi.
 3
 
-Art. 2
-Si la tâche est confiée à l'extérieur de l'administration cantonale, le contrat
-posera toutes les conditions de fiabilité et de confidentialité utiles, et veillera
-à ce que les publications officielles des autorités ne puissent être confondues avec d'autres, en particulier de type privé et publicitaire.
-1
+Les actes législatifs cantonaux sont publiés de manière centralisée sur
+une plate-forme en ligne accessible au public sur le site officiel du canton
+du Valais (plate-forme). Seule la version électronique publiée dans le recueil officiel du canton du Valais sur la plate-forme est réputée connue et lie
+les particuliers. *
+4
 
 * Tableaux des modifications à la fin du document
 
 1
 
 170.5
+Art. 2
+Si la tâche est confiée à l'extérieur de l'administration cantonale, le contrat
+posera toutes les conditions de fiabilité et de confidentialité utiles, et veillera
+à ce que les publications officielles des autorités ne puissent être confondues avec d'autres, en particulier de type privé et publicitaire.
+1
+
 Toutes mesures seront prises pour éviter la diffusion d'informations incorrectes ou blessantes. En cas de doute l'avis de la Chancellerie d'Etat est
 seul décisif.
 2
@@ -77,11 +83,6 @@ Il entre en vigueur le 1er janvier 2000.
 
 Tableau des modifications par date de décision
 Décision
-27.10.1999
-
-Entrée en
-vigueur
-01.01.2000
 
 Elément
 
@@ -89,13 +90,27 @@ Modification
 
 Source publication
 
+27.10.1999
+
+Entrée en
+vigueur
+01.01.2000
+
 Acte législatif
+
+21.06.2017
+
+01.08.2018
+
+Art. 1 al. 4
 
 première
 version
+introduit
 
 RO/AGS 1999 f 281 | d
 289
+BO/Abl. 25/2018
 
 3
 
@@ -110,11 +125,17 @@ Acte législatif
 
 27.10.1999
 
-4
-
 Entrée en
 vigueur
 01.01.2000
+
+Art. 1 al. 4
+
+21.06.2017
+
+01.08.2018
+
+4
 
 Modification
 
@@ -122,6 +143,8 @@ Source publication
 
 première
 version
+introduit
 
 RO/AGS 1999 f 281 | d
 289
+BO/Abl. 25/2018

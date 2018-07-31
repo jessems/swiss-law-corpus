@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "170.5"
 title: "Reglement über das Amtsblatt"
 lang: "de"
-version: "2000-01-01"
-source: "https://www.lexfind.ch/tolv/96747/de"
+version: "2018-08-01"
+source: "https://www.lexfind.ch/tolv/96748/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19059"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Reglement
 über das Amtsblatt
 (RAbl)
-vom 27.10.1999 (Stand 01.01.2000)
+vom 27.10.1999 (Stand 01.08.2018)
 
 Der Staatsrat des Kantons Wallis
 eingesehen die Artikel 95 und 141 des Gesetzes über die Organisation der
@@ -38,6 +38,13 @@ wird grundsätzlich mittels Abonnement vertrieben.
 
 Nach Möglichkeit werden die veröffentlichten Erlasse auch in elektronischer Form zugänglich gemacht. Einzig die gedruckte Version ist massgebend.
 3
+
+Die Veröffentlichung der kantonalen gesetzgeberischen Erlasse erfolgt
+zentral über eine Online-Plattform, die auf der offiziellen Website des
+Kantons Wallis öffentlich zugänglich ist (Publikationsplattform). Lediglich die
+in der Amtlichen Gesetzessammlung des Kantons Wallis auf der Publikationsplattform veröffentlichte elektronische Fassung gilt als bekannt und ist
+für Einzelpersonen bindend. *
+4
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -86,9 +93,18 @@ Erlass
 Änderung
 Erstfassung
 
+21.06.2017
+
+01.08.2018
+
+Art. 1 Abs. 4
+
+eingefügt
+
 Quelle Publikation
 RO/AGS 1999 f 281 | d
 289
+BO/Abl. 25/2018
 
 3
 
@@ -97,8 +113,6 @@ RO/AGS 1999 f 281 | d
 Änderungstabelle - Nach Artikel
 Element
 Erlass
-
-4
 
 Beschluss
 27.10.1999
@@ -109,6 +123,17 @@ Inkrafttreten
 Änderung
 Erstfassung
 
+Art. 1 Abs. 4
+
+21.06.2017
+
+01.08.2018
+
+eingefügt
+
+4
+
 Quelle Publikation
 RO/AGS 1999 f 281 | d
 289
+BO/Abl. 25/2018
