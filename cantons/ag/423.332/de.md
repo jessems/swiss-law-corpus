@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "423.332"
 title: "Verordnung über die Fachmittelschule"
 lang: "de"
-version: "2017-08-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/423.332/versions/2427/show_as_json"
+version: "2018-08-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/423.332/versions/2630/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1496"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über die Fachmittelschule
 
 (V FMS)
 
-Vom 19.05.2010 (Stand 01.08.2017)
+Vom 19.05.2010 (Stand 01.08.2018)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -57,15 +57,21 @@ beschliesst:
 
 ###### § 4 Promotionsfächer
 
-<sup>1</sup> Promotionsfächer in der 1. Klasse sind die Grundlagenfächer gemäss Stundentafel.
+<sup>1</sup> Promotionsfächer in allen Klassen sind die Grundlagenfächer gemäss Stundentafel. \*
 
-<sup>2</sup> Promotionsfächer in der 2. Klasse sind die Grundlagenfächer und die berufsfeldbezogenen Fächer der einzelnen Ausbildungsbereiche gemäss Stundentafel.
+<sup>2</sup> Promotionsfächer in der 2. und 3. Klasse sind neben den Grundlagenfächern die berufsfeldbezogenen Fächer der einzelnen Ausbildungsbereiche gemäss Stundentafel. \*
 
 <sup>3</sup> Für die Promotion zählt in der 2. Klasse bei den Grundlagenfächern Biologie und Chemie das Mittel der beiden Noten, gebildet aus der Note Chemie des 1. Semesters und der Note Biologie des 2. Semesters.
 
-<sup>4</sup> Im Bereich Erziehung und Gestaltung zählt in der 1., 2. und 3. Klasse von den Grundlagenfächern Bildnerisches Gestalten und Musik letzteres für die Promotion, zusammen mit dem berufsfeldbezogenen Fach Instrument (Mittel der beiden Noten). \*
+<sup>3<sup>bis</sup></sup> Die Note im Grundlagenfach Musik wird aus der Note des Fachs Musik und derjenigen des Fachs Instrument gebildet (Mittel der beiden Noten). \*
 
-<sup>5</sup> Ergibt das Mittel der Noten gemäss Absatz 3 und 4 einen Viertelswert, wird auf die nächsthöhere halbe oder ganze Note gerundet.
+<sup>3<sup>ter</sup></sup> Die berufsfeldbezogene Note im Fach Gestaltung wird aus der Note des berufsfeldbezogenen Fachs Gestalterisches Werken und derjenigen des berufsfeldbezogenen Fachs Bildnerisches Gestalten gebildet (Mittel der beiden Noten). \*
+
+<sup>4</sup> … \*
+
+<sup>4<sup>bis</sup></sup> Die Note im Grundlagenfach Bildnerisches Gestalten wird in der 2. und 3. Klasse aus der Note des Fachs Bildnerisches Gestalten und derjenigen des berufsfeldbezogenen Fachs Gestalterisches Werken gebildet (Mittel der beiden Noten). \*
+
+<sup>5</sup> Ergibt das Mittel der Noten gemäss Absatz 3, 3<sup>bis</sup>, 3<sup>ter</sup> und 4<sup>bis</sup> einen Viertelswert, wird auf die nächsthöhere halbe oder ganze Note gerundet. \*
 
 ###### § 5 Definitive Aufnahme, Beförderung
 
@@ -112,7 +118,7 @@ beschliesst:
 
 <sup>1</sup> Die Abschlussprüfung findet am Ende des Lehrgangs statt.
 
-<sup>2</sup> Die Zulassung zur Prüfung setzt den Besuch des letzten Schuljahrs in der Regel an derjenigen Mittelschule voraus, an welcher die Prüfung abgelegt wird.
+<sup>2</sup> Die Zulassung zur Prüfung setzt den Besuch des letzten Schuljahrs in der Regel an derjenigen Mittelschule, an welcher die Prüfung abgelegt wird sowie die fristgerechte Abgabe der selbstständigen Arbeit und deren Präsentation voraus. \*
 
 ###### § 12 Prüfungsziel, Inhalte und Anforderungen
 
@@ -132,17 +138,19 @@ beschliesst:
   -  Medienkunde und Informatik im Ausbildungsbereich Kommunikation,
   -  Psychologie/Pädagogik und Naturwissenschaften mit Praktikum im Ausbildungsbereich Gesundheit,
   -  Psychologie/Pädagogik und Individuum und Gesellschaft im Ausbildungsbereich Soziale Arbeit,
-  -  Psychologie/Pädagogik, Gestalten und Instrument im Ausbildungsbereich Erziehung und Gestaltung.
+  -  Psychologie/Pädagogik, Gestalterisches Werken, Bildnerisches Gestalten oder Musik im Ausbildungsbereich Erziehung und Gestaltung.
 
-<sup>2</sup> Die Fächer Musik und Instrument schliessen sich als Prüfungsfächer gegenseitig aus.
+<sup>2</sup> … \*
+
+<sup>2<sup>bis</sup></sup> Das Grundlagenfach Musik und das berufsfeldbezogene Fach Musik sowie das Grundlagenfach Bildnerisches Gestalten und das berufsfeldbezogene Fach Bildnerisches Gestalten schliessen sich als Prüfungsfächer gegenseitig aus. \*
 
 <sup>3</sup> Die Schülerinnen und Schüler teilen der Schulleitung bis spätestens sechs Monate vor Prüfungsbeginn die Prüfungsfächer ihrer Wahl gemäss Absatz 1 mit.
 
 ###### § 14 Art und Dauer der Prüfungen
 
-<sup>1</sup> Die Prüfungsfächer Deutsch, Französisch, Italienisch sowie Englisch werden schriftlich und mündlich, Mathematik schriftlich, Bildnerisches Gestalten, Sport, Informatik sowie Gestalten praktisch und Instrument praktisch-mündlich geprüft. Die übrigen Prüfungsfächer werden mündlich geprüft.
+<sup>1</sup> Die Prüfungsfächer Deutsch, Französisch, Italienisch sowie Englisch werden schriftlich und mündlich, Mathematik schriftlich, Bildnerisches Gestalten, Sport, Informatik sowie Gestalterisches Werken praktisch und Instrument (im Rahmen des Grundlagenfachs Musik) praktisch-mündlich geprüft. Die übrigen Prüfungsfächer werden mündlich geprüft. \*
 
-<sup>2</sup> Die schriftlichen sowie die praktischen Prüfungen in den Fächern Bildnerisches Gestalten, Informatik und Gestalten dauern drei Stunden. Im Fach Sport wird die Prüfungsdauer, soweit erforderlich, von der Prüfungskommission Fachmittelschule (Prüfungskommission FMS) festgelegt. Die übrigen Prüfungen dauern 15 Minuten.
+<sup>2</sup> Die schriftlichen sowie die praktischen Prüfungen in den Fächern Bildnerisches Gestalten, Informatik und Gestalterisches Werken dauern drei Stunden. Im Fach Sport wird die Prüfungsdauer, soweit erforderlich, von der Prüfungskommission Fachmittelschule (Prüfungskommission FMS) festgelegt. Die übrigen Prüfungen dauern 15 Minuten. \*
 
 ###### § 15 Prüfungsnoten
 
@@ -152,9 +160,9 @@ beschliesst:
 
 ###### § 16 Verstösse gegen die Prüfungsordnung
 
-<sup>1</sup> Bei nachgewiesenen unredlichen Handlungen wird die ganze Abschlussprüfung auf Antrag der Prüfungskommission FMS durch das Departement Bildung, Kultur und Sport für ungültig erklärt. Die Kandidatinnen und Kandidaten sind vor Beginn der Prüfung von der Schulleitung darauf aufmerksam zu machen.
+<sup>1</sup> Das BKS erklärt die ganze Abschlussprüfung für ungültig, wenn unredliche Handlungen begangen, insbesondere wenn unerlaubte Hilfsmittel mitgeführt werden, sowie bei unentschuldigtem Nichterscheinen zu einer der Prüfungen. Die Kandidatinnen und Kandidaten sind vor Beginn der Abschlussprüfung von der Schulleitung darauf aufmerksam zu machen. \*
 
-<sup>2</sup> Die Prüfung kann am nächsten Prüfungstermin wiederholt werden, sofern es sich bei der ungültig erklärten Prüfung um den ersten Versuch gehandelt hat.
+<sup>2</sup> Die Prüfung kann am nächsten Prüfungstermin wiederholt werden, sofern es sich bei der für ungültig erklärten Prüfung um den ersten Versuch gehandelt hat. \*
 
 <sup>3</sup> Auf Gesuch kann das letzte Schuljahr wiederholt werden. In diesem Fall zählen die Zeugnisnoten des Wiederholungsjahrs für den Abschluss.
 
@@ -309,9 +317,9 @@ beschliesst:
 
 ###### § 33 Verstösse gegen die Prüfungsordnung
 
-<sup>1</sup> Bei nachgewiesenen unredlichen Handlungen wird die ganze Fachmaturitätsprüfung auf Antrag der Prüfungskommission FMS durch das Departement Bildung, Kultur und Sport für ungültig erklärt. Die Kandidatinnen und Kandidaten sind vor Beginn der Prüfung von der Schulleitung darauf aufmerksam zu machen.
+<sup>1</sup> Das BKS erklärt die ganze Fachmaturitätsprüfung für ungültig, wenn unredliche Handlungen begangen, insbesondere wenn unerlaubte Hilfsmittel mitgeführt werden, sowie bei unentschuldigtem Nichterscheinen zu einer der Prüfungen. Die Kandidatinnen und Kandidaten sind vor Beginn der Fachmaturitätsprüfung von der Schulleitung darauf aufmerksam zu machen. \*
 
-<sup>2</sup> Die Prüfung kann am nächsten Prüfungstermin wiederholt werden, sofern es sich bei der ungültig erklärten Prüfung um den ersten Versuch gehandelt hat.
+<sup>2</sup> Die Prüfung kann am nächsten Prüfungstermin wiederholt werden, sofern es sich bei der für ungültig erklärten Prüfung um den ersten Versuch gehandelt hat. \*
 
 <sup>3</sup> Auf Gesuch kann der Fachmaturitätslehrgang wiederholt werden.
 
@@ -429,6 +437,10 @@ beschliesst:
 
 <sup>2</sup> Schülerinnen und Schüler, welche die Fachmaturität Pädagogik im Schuljahr 2012/13 nicht bestehen, wiederholen den Fachmaturitätslehrgang und die Fachmaturitätsprüfung nach bisherigem Recht. \*
 
+<sup>3</sup> Für Schülerinnen und Schüler des Bereichs Erziehung und Gestaltung, die ihre Ausbildung im Schuljahr 2017/18 begonnen haben, gelten die Bestimmungen des bisherigen Rechts, sofern sie dies wünschen. \*
+
+<sup>4</sup> Für Schülerinnen und Schüler, die ihre Ausbildung vor dem Schuljahr 2018/19 begonnen haben, gelten die Bestimmungen des bisherigen Rechts. \*
+
 ###### § 46 Publikation und Inkrafttreten
 
 <sup>1</sup> Diese Verordnung ist in der Gesetzessammlung zu publizieren. Sie tritt am 1. August 2010 in Kraft.
@@ -487,6 +499,25 @@ Dr. Grünenfelder
 | 28.10.2015 | 01.08.2016 | § 35 | aufgehoben | 2016/3-03 |
 | 28.10.2015 | 01.08.2016 | § 42 | aufgehoben | 2016/3-03 |
 | 03.05.2017 | 01.08.2017 | § 4 Abs. 4 | geändert | 2017/5-21 |
+| 09.05.2018 | 01.08.2018 | § 4 Abs. 1 | geändert | 2018/4-19 |
+| 09.05.2018 | 01.08.2018 | § 4 Abs. 2 | geändert | 2018/4-19 |
+| 09.05.2018 | 01.08.2018 | § 4 Abs. 3<sup>bis</sup> | eingefügt | 2018/4-19 |
+| 09.05.2018 | 01.08.2018 | § 4 Abs. 3<sup>ter</sup> | eingefügt | 2018/4-19 |
+| 09.05.2018 | 01.08.2018 | § 4 Abs. 4 | aufgehoben | 2018/4-19 |
+| 09.05.2018 | 01.08.2018 | § 4 Abs. 4<sup>bis</sup> | eingefügt | 2018/4-19 |
+| 09.05.2018 | 01.08.2018 | § 4 Abs. 5 | geändert | 2018/4-19 |
+| 09.05.2018 | 01.08.2018 | § 11 Abs. 2 | geändert | 2018/4-18 |
+| 09.05.2018 | 01.08.2018 | § 13 Abs. 1, lit. c), 4. | geändert | 2018/4-19 |
+| 09.05.2018 | 01.08.2018 | § 13 Abs. 2 | aufgehoben | 2018/4-19 |
+| 09.05.2018 | 01.08.2018 | § 13 Abs. 2<sup>bis</sup> | eingefügt | 2018/4-19 |
+| 09.05.2018 | 01.08.2018 | § 14 Abs. 1 | geändert | 2018/4-19 |
+| 09.05.2018 | 01.08.2018 | § 14 Abs. 2 | geändert | 2018/4-19 |
+| 09.05.2018 | 01.08.2018 | § 16 Abs. 1 | geändert | 2018/4-18 |
+| 09.05.2018 | 01.08.2018 | § 16 Abs. 2 | geändert | 2018/4-18 |
+| 09.05.2018 | 01.08.2018 | § 33 Abs. 1 | geändert | 2018/4-18 |
+| 09.05.2018 | 01.08.2018 | § 33 Abs. 2 | geändert | 2018/4-18 |
+| 09.05.2018 | 01.08.2018 | § 45a Abs. 3 | eingefügt | 2018/4-19 |
+| 09.05.2018 | 01.08.2018 | § 45a Abs. 4 | eingefügt | 2018/4-19 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -494,7 +525,22 @@ Dr. Grünenfelder
 |---|---|---|---|---|
 | Erlass | 19.05.2010 | 01.08.2010 | Erstfassung | 2010 S. 166 |
 | § 2a | 25.09.2013 | 01.01.2014 | eingefügt | 2013/7-16 |
+| § 4 Abs. 1 | 09.05.2018 | 01.08.2018 | geändert | 2018/4-19 |
+| § 4 Abs. 2 | 09.05.2018 | 01.08.2018 | geändert | 2018/4-19 |
+| § 4 Abs. 3<sup>bis</sup> | 09.05.2018 | 01.08.2018 | eingefügt | 2018/4-19 |
+| § 4 Abs. 3<sup>ter</sup> | 09.05.2018 | 01.08.2018 | eingefügt | 2018/4-19 |
 | § 4 Abs. 4 | 03.05.2017 | 01.08.2017 | geändert | 2017/5-21 |
+| § 4 Abs. 4 | 09.05.2018 | 01.08.2018 | aufgehoben | 2018/4-19 |
+| § 4 Abs. 4<sup>bis</sup> | 09.05.2018 | 01.08.2018 | eingefügt | 2018/4-19 |
+| § 4 Abs. 5 | 09.05.2018 | 01.08.2018 | geändert | 2018/4-19 |
+| § 11 Abs. 2 | 09.05.2018 | 01.08.2018 | geändert | 2018/4-18 |
+| § 13 Abs. 1, lit. c), 4. | 09.05.2018 | 01.08.2018 | geändert | 2018/4-19 |
+| § 13 Abs. 2 | 09.05.2018 | 01.08.2018 | aufgehoben | 2018/4-19 |
+| § 13 Abs. 2<sup>bis</sup> | 09.05.2018 | 01.08.2018 | eingefügt | 2018/4-19 |
+| § 14 Abs. 1 | 09.05.2018 | 01.08.2018 | geändert | 2018/4-19 |
+| § 14 Abs. 2 | 09.05.2018 | 01.08.2018 | geändert | 2018/4-19 |
+| § 16 Abs. 1 | 09.05.2018 | 01.08.2018 | geändert | 2018/4-18 |
+| § 16 Abs. 2 | 09.05.2018 | 01.08.2018 | geändert | 2018/4-18 |
 | § 17 Abs. 1, lit. c) | 27.03.2013 | 01.08.2013 | geändert | 2013/3-15 |
 | § 17 Abs. 2, lit. f) | 28.10.2015 | 01.08.2016 | geändert | 2016/3-03 |
 | § 17 Abs. 2, lit. g) | 28.10.2015 | 01.08.2016 | eingefügt | 2016/3-03 |
@@ -511,6 +557,8 @@ Dr. Grünenfelder
 | § 31 Abs. 2 | 27.03.2013 | 01.08.2013 | aufgehoben | 2013/3-15 |
 | § 31 Abs. 3 | 27.03.2013 | 01.08.2013 | aufgehoben | 2013/3-15 |
 | § 31a | 27.03.2013 | 01.08.2013 | eingefügt | 2013/3-15 |
+| § 33 Abs. 1 | 09.05.2018 | 01.08.2018 | geändert | 2018/4-18 |
+| § 33 Abs. 2 | 09.05.2018 | 01.08.2018 | geändert | 2018/4-18 |
 | § 34 Abs. 1 | 27.03.2013 | 01.08.2013 | geändert | 2013/3-15 |
 | § 34 Abs. 2 | 27.03.2013 | 01.08.2013 | geändert | 2013/3-15 |
 | § 35 | 28.10.2015 | 01.08.2016 | aufgehoben | 2016/3-03 |
@@ -528,6 +576,8 @@ Dr. Grünenfelder
 | § 45a | 02.11.2011 | 01.01.2012 | eingefügt | 2011/6-19 |
 | § 45a | 27.03.2013 | 01.08.2013 | Titel geändert | 2013/3-15 |
 | § 45a Abs. 2 | 27.03.2013 | 01.08.2013 | eingefügt | 2013/3-15 |
+| § 45a Abs. 3 | 09.05.2018 | 01.08.2018 | eingefügt | 2018/4-19 |
+| § 45a Abs. 4 | 09.05.2018 | 01.08.2018 | eingefügt | 2018/4-19 |
 
 [^1]: SAR 423.120
 [^2]: Gemeinsamer Europäischer Referenzrahmen
