@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "453.151"
 title: "Verordnung über die Promotion, die Maturitätsprüfung und die Erlangung der Maturität an der Aargauischen Maturitätsschule für Erwachsene"
 lang: "de"
-version: "2016-08-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/453.151/versions/2241/show_as_json"
+version: "2018-08-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/453.151/versions/2624/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/227"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über die Promotion, die Maturitätsprüfung und die Erlangung der
 
 (VPAME)
 
-Vom 07.01.1998 (Stand 01.08.2016)
+Vom 07.01.1998 (Stand 01.08.2018)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -98,11 +98,11 @@ beschliesst:
 
 <sup>2</sup> In Fächern, in denen schriftlich und mündlich geprüft wird, entspricht die Prüfungsnote dem Mittel der beiden Noten.
 
-###### § 12 Verstösse gegen die Prüfungsordnung und die Weisungen
+###### § 12 Verstösse gegen die Prüfungsordnung \*
 
-<sup>1</sup> Bei nachgewiesener unselbständiger Arbeitsweise oder Benützung unerlaubter Hilfsmittel wird die Maturitätsprüfung durch das Departement Bildung, Kultur und Sport für ungültig erklärt. \*
+<sup>1</sup> Das Departement Bildung, Kultur und Sport erklärt die ganze Maturitätsprüfung für ungültig, wenn unredliche Handlungen begangen, insbesondere wenn unerlaubte Hilfsmittel mitgeführt werden, sowie bei unentschuldigtem Nichterscheinen zu einer der Prüfungen. Die Kandidatinnen und Kandidaten sind vor Beginn der Maturitätsprüfung von der Schulleitung darauf aufmerksam zu machen. \*
 
-<sup>2</sup> Die Kandidatinnen und Kandidaten sind vor Beginn der Prüfung vom Rektorat auf die Folgen von Unredlichkeit und unselbstständiger Arbeitsweise hinzuweisen.
+<sup>2</sup> … \*
 
 ###### § 13 Wiederholung bei Ungültigerklärung
 
@@ -254,6 +254,9 @@ Pfirter
 | 20.10.2010 | 01.08.2011 | § 10 Abs. 3 | geändert | 2011/3-15 |
 | 28.10.2015 | 01.08.2016 | § 18 | aufgehoben | 2016/3-03 |
 | 28.10.2015 | 01.08.2016 | § 19 | aufgehoben | 2016/3-03 |
+| 09.05.2018 | 01.08.2018 | § 12 | Titel geändert | 2018/4-18 |
+| 09.05.2018 | 01.08.2018 | § 12 Abs. 1 | geändert | 2018/4-18 |
+| 09.05.2018 | 01.08.2018 | § 12 Abs. 2 | aufgehoben | 2018/4-18 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -275,7 +278,10 @@ Pfirter
 | § 10 Abs. 3 | 19.05.2010 | 01.08.2010 | geändert | 2010 S. 194 |
 | § 10 Abs. 3 | 20.10.2010 | 01.08.2011 | geändert | 2011/3-15 |
 | § 10 Abs. 4 | 02.05.2007 | 01.08.2007 | eingefügt | 2007 S. 73 |
+| § 12 | 09.05.2018 | 01.08.2018 | Titel geändert | 2018/4-18 |
 | § 12 Abs. 1 | 02.05.2007 | 01.08.2007 | geändert | 2007 S. 73 |
+| § 12 Abs. 1 | 09.05.2018 | 01.08.2018 | geändert | 2018/4-18 |
+| § 12 Abs. 2 | 09.05.2018 | 01.08.2018 | aufgehoben | 2018/4-18 |
 | § 13 Abs. 1 | 02.05.2007 | 01.08.2007 | geändert | 2007 S. 73 |
 | § 14 | 14.05.2008 | 01.08.2008 | totalrevidiert | 2008 S. 167 |
 | § 15 Abs. 2 | 14.05.2008 | 01.08.2008 | geändert | 2008 S. 167 |
