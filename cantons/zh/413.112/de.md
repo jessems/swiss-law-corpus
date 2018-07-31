@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "413.112"
 title: "Mittel- und Berufsschullehrervollzugsverordnung"
 lang: "de"
-version: "2017-08-01"
-source: "https://www.lexfind.ch/tolv/122001/de"
+version: "2018-08-01"
+source: "https://www.lexfind.ch/tolv/122003/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22028"
 format: "pdf"
 ---
@@ -42,7 +42,7 @@ lich.
 nehmen mit dem Personalamt die Abfindung gemäss § 26 des Personalgesetzes2 fest.
 § 8. Der Altersrücktritt erfolgt auf Ende eines Semesters.
 
-1. 10. 17 - 98
+1. 7. 18 - 101
 
 Altersrücktritt
 
@@ -105,16 +105,19 @@ Normallektion
 
 Kurzlektion
 
-a. an Mittelschulen:
-– Deutsch, Moderne Fremdsprachen;
-22
-24
-– Alte Sprachen, Mathematik/Angewandte
+17
+
+a.
+
+an Mittelschulen:
+– Deutsch, Moderne Fremdsprachen,
 23
 25
-Mathematik, Informatik, Naturwissenschaften, Geschichte/Staatskunde, Geografie,
-Wirtschaft und Recht sowie alle nicht in einer
-andern Kategorie aufgeführten Fächer;
+Alte Sprachen, Mathematik/Angewandte
+Mathematik, Informatik, Naturwissenschaften, Geschichte/Staatskunde,
+Geografie, Wirtschaft und Recht sowie
+alle nicht in einer anderen Kategorie
+aufgeführten Fächer;
 – Musik (Klassenunterricht), Chor, Orchester;
 25
 28
@@ -143,7 +146,7 @@ Reduktion der Pflichtlektionenzahl um zwei Lektionen pro Woche
 ohne Besoldungskürzung. Bei einem Teilpensum erfolgt die Reduktion
 anteilmässig.
 
-1. 10. 17 - 98
+1. 7. 18 - 101
 
 3
 
@@ -234,7 +237,7 @@ dem Umfang ihres Pensums und beträgt bei einem Vollpensum Fr. 100.
 § 26. Die Schulleitungen bewilligen die dienstlichen Reisen von Auslandreisen
 Lehrpersonen ins Ausland.
 
-1. 10. 17 - 98
+1. 7. 18 - 101
 
 5
 
@@ -245,26 +248,30 @@ Mittel- und Berufsschullehrervollzugsverordnung (MBVVO)
 VI. Schulleitungen
 Lektionenverpflichtung
 
-§ 27. Die Mitglieder der Schulleitungen und die Abteilungsleiterinnen und Abteilungsleiter sowie deren Stellvertretungen erteilen
-mindestens folgende Anzahl Normallektionen in der Woche:
-Rektorin und Rektor
+§ 27.18 1 Die Mitglieder der Schulleitungen, die Abteilungsleiterinnen und Abteilungsleiter sowie deren Stellvertretungen erteilen durchschnittlich mindestens folgende Anzahl Normallektionen pro Woche:
+a. Rektorin und Rektor
 6
-Prorektorin und Prorektor
+b. Prorektorin und Prorektor
 10
-Abteilungsleiterin und Abteilungsleiter
+c. Abteilungsleiterin und Abteilungsleiter
 10
-Stellvertreterin und Stellvertreter
-der Abteilungsleitungen an GewerblichIndustriellen Berufsschulen
+d. Stellvertreterin und Stellvertreter
+der Abteilungsleitungen an GewerblichIndustriellen Berufsfachschulen
 12
+2 Massgebend für die Berechnung des Durchschnittes ist:
+a. die Amtszeit,
+b. bei Funktionen ohne Amtszeit ein Zeitraum von vier Jahren ab
+Funktionsantritt.
+3 Pro Woche muss mindestens eine Normallektion Unterricht erteilt
+werden.
 
 Entlastungen
-für Präsidien
-und Aktuariate
 
-§ 28.13 Das Mittelschul- und Berufsbildungsamt gewährt für die
-Präsidien der Schulleiterkonferenzen und der Lehrerinnen- und Lehrerkonferenzen Entlastungen bis zu je vier Wochenlektionen. Für die
-Vizepräsidien sowie die Aktuariate beträgt die Entlastung je bis zu
-einer Wochenlektion.
+§ 28.18 1 Das Mittelschul- und Berufsbildungsamt bewilligt Entlastungen für
+a. Präsidien der Schulleiterkonferenzen und der Lehrpersonenkonferenz bis zu je vier Normallektionen pro Woche,
+b. Vizepräsidien und Aktuariate der Schulleiterkonferenzen und der
+Lehrpersonenkonferenz bis zu einer Normallektion pro Woche.
+2 Die Schulkommission bewilligt für besondere Aufgaben in begründeten Fällen Entlastungen nach Bedarf. Verursacht die Entlastung Mehrkosten, entscheidet das Mittelschul- und Berufsbildungsamt.
 
 VII. Übergangs- und Schlussbestimmungen
 § 29.7
@@ -276,17 +283,14 @@ bei einer unbefristeten Anstellung die auf den Zeitpunkt der Überführung gült
 werden in der frankenmässig gleichen Stufe eingereiht.
 3 Die Lehrpersonen, die in eine höhere Lohnklasse aufsteigen, werden in die frankenmässig nächst höhere Stufe eingereiht.
 
-Mitarbeiterbeurteilung
-
-§ 31. Die Bildungsdirektion regelt für die Schuljahre 1999/2000
-bis 2001/2002 das Verfahren für die Mitarbeiterbeurteilung.
-
 6
 
 Mittel- und Berufsschullehrervollzugsverordnung (MBVVO)
 
 413.112
 
+§ 31. Die Bildungsdirektion regelt für die Schuljahre 1999/2000 Mitarbeiterbeurteilung
+bis 2001/2002 das Verfahren für die Mitarbeiterbeurteilung.
 § 32. Diese Verordnung tritt unter Vorbehalt der Genehmigung Inkrafttreten
 der MBVO13, 5 durch den Kantonsrat6 auf Beginn des Herbstsemesters
 1999/2000 in Kraft.
@@ -319,8 +323,12 @@ Kraft seit 1. August 2012.
 Kraft seit 1. Januar 2017.
 16 Eingefügt durch RRB vom 7. Juni 2016 (OS 72, 386; ABl 2016-06-24). In Kraft
 seit 1. August 2017.
+17 Fassung gemäss RRB vom 7. Juni 2016 (OS 72, 386; ABl 2016-06-24). In Kraft
+seit 1. August 2018.
+18 Fassung gemäss RRB vom 17. Januar 2018 (OS 73, 126; ABl 2018-01-26). In
+Kraft seit 1. August 2018.
 2
 
-1. 10. 17 - 98
+1. 7. 18 - 101
 
 7
