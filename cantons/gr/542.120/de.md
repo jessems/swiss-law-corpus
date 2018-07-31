@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "542.120"
 title: "Verordnung zum Gesetz über die Krankenversicherung und die Prämienverbilligung"
 lang: "de"
-version: "2016-07-01"
-source: "https://www.lexfind.ch/tolv/44897/de"
+version: "2018-08-01"
+source: "https://www.lexfind.ch/tolv/44899/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8347"
 format: "pdf"
 ---
@@ -13,9 +13,9 @@ format: "pdf"
 
 Verordnung zum Gesetz über die Krankenversicherung
 und die Prämienverbilligung (VOzKPVG)
-Vom 22. November 2011 (Stand 1. Juli 2016)
+Vom 22. November 2011 (Stand 1. August 2018)
 
-Gestützt auf Art. 20 des Gesetzes über die Krankenversicherung und die Prämienverbilligung1)
+Gestützt auf Art. 45 Abs. 1 der Kantonsverfassung1) *
 von der Regierung erlassen am 22. November 2011
 
 1. Versicherungspflicht
@@ -40,19 +40,17 @@ Arbeitsortes zuständig.
 Die Gemeinden informieren ihre Wohnbevölkerung und die ihr aufgrund einer Erwerbstätigkeit in der Schweiz oder eines Bezuges von Leistungen der schweizeri schen Arbeitslosenversicherung gemeldeten versicherungspflichtigen Personen, die
 sich in einem Mitgliedstaat der Europäischen Gemeinschaft oder der EFTA aufhalten, periodisch über die Versicherungspflicht. Sie achten insbesondere darauf, dass
 neu zuziehende Personen, Eltern von Neugeborenen sowie in einen EG- oder EFTAMitgliedstaat wegziehende Rentnerinnen und Rentner rechtzeitig über die Versicherungspflicht informiert werden.
-
+4
+Die Gemeinden haben die Daten der von der Versicherungspflicht befreiten Personen jeweils per 30. Juni und per 31. Dezember in elektronischer Form dem Gesundheitsamt (Amt) zuzustellen.
 1)
 
-BR 542.100
+BR 110.100
 
 * Änderungstabellen am Schluss des Erlasses
 
 1
 
 542.120
-4
-
-Die Gemeinden haben die Daten der von der Versicherungspflicht befreiten Personen jeweils per 30. Juni und per 31. Dezember in elektronischer Form dem Gesundheitsamt (Amt) zuzustellen.
 Art. 2
 2. Kanton
 1
@@ -148,53 +146,18 @@ SR 281.1
 
 Meldungen der Versicherer, die nicht den Vorgaben des Bundes oder der SVA entsprechen, werden zurückgewiesen. Die Bearbeitung wird wieder aufgenommen,
 wenn die Meldung entsprechend den Weisungen der SVA ergänzt wurde.
-Art. 7
+Art. 7 *
 
-5. Liste säumiger Personen
-a) Eintragung
-1
-Der Kanton führt eine Liste der versicherten Personen, die ihren Zahlungspflichten
-im Rahmen der obligatorischen Krankenpflegeversicherung trotz Betreibung nicht
-nachkommen und für welche ein Leistungsaufschub im Sinne von Artikel 64a Absatz 7 KVG1) gelten soll. *
-2
-Auf der Liste werden versicherte Personen eingetragen, die im Sinne von Artikel 3 Absatz 2 dieser Verordnung als betrieben gelten. *
-3
-Auf der Liste nicht eingetragen werden Personen:
-a) * …
-b) * die Unterstützungshilfe, Ergänzungsleistungen oder Mutterschaftsbeiträge erhalten.
-c) * …
-4
-Mit der Führung der Liste wird die SVA beauftragt.
-Art. 8
-b) Löschung
-1
-Der Eintrag wird innert zehn Arbeitstagen von der Liste gelöscht:
-a) * nach Meldung des Versicherers über die Begleichung sämtlicher Forderungen.
-b) * …
-2
-Die versicherungspflichtige Person kann eine Löschung beantragen, sofern sie
-nachweist, dass die Forderungen vollumfänglich beglichen sind. *
-3
-Der Kanton kann bei Vorliegen der Voraussetzungen von Absatz 1 von sich aus Löschungen vornehmen.
-Art. 9
-c) Zugang und Kosten
-1
-Die Liste ist den zulasten der obligatorischen Krankenpflegeversicherung zugelassenen Leistungserbringern zugänglich.
-2
-Der Zugang erfolgt auf einfache und zweckmässige Art in Form von Einzelabfra gen auf Grundlage der AHV-Nummer.
-3
-Die Kosten für den Aufbau und die Führung der Liste trägt der Kanton.
-4
-Die SVA kann für die Bearbeitung von Anfragen von den zugangsberechtigten
-Leistungserbringern die Erhebung einer Nutzungsgebühr vorsehen. *
+…
 
-1)
+Art. 8 *
 
-4
+…
 
-SR 832.10
+Art. 9 *
 
-542.120
+…
+
 Art. 10
 6. Revisionsstelle
 1
@@ -214,6 +177,18 @@ Erweiterung des Personenkreises
 1
 Personen im Sinne von Artikel 1 Absatz 2 Litera c der Verordnung über die Krankenversicherung3) haben für die Dauer ihres Aufenthaltes im Kanton Anspruch auf
 Prämienverbilligung, sofern der Bund dem Kanton für diese Personen nicht die Prämie für die obligatorische Krankenpflegeversicherung vergütet.
+
+1)
+2)
+3)
+
+4
+
+SR 832.10
+SR 832.10
+SR 832.102
+
+542.120
 Art. 13
 Anspruch von Personen in Ausbildung
 1
@@ -224,18 +199,6 @@ Steuerveranlagung kein Kinder- oder Unterstützungsabzug nach kantonalem Steuerg
 Erhebt eine steuerpflichtige Person in Ausbildung, die dem Gesamtanspruch unterliegt, einen Anspruch auf Prämienverbilligung, wird nicht darauf eingetreten.
 3
 Junge Erwachsene in Ausbildung mit selbstständigem Anspruch auf Prämienverbilligung haben den Nachweis der Ausbildung einzureichen.
-
-1)
-2)
-3)
-
-SR 832.10
-SR 832.10
-SR 832.102
-
-5
-
-542.120
 Art. 14
 
 Anmeldung des Anspruchs
@@ -270,7 +233,12 @@ des Vorjahres als anspruchsberechtigt führte, von Amtes wegen die Vorschusszahl
 Vorschusszahlung zu.
 3
 Bei gegenüber dem Vorjahr unveränderten persönlichen, familiären und wirtschaftlichen Verhältnissen beträgt die Vorschusszahlung mindestens 60 Prozent der Prämienverbilligung oder der Vorschusszahlung des Vorjahres.
+
+5
+
+542.120
 4
+
 In denjenigen Fällen, in denen die Vorschusszahlungen nicht gemäss den Absätzen 1 bis 3 berechnet werden können, legt die SVA die Vorschusszahlung nach
 pflichtgemässem Ermessen fest.
 Art. 17
@@ -281,9 +249,6 @@ die vom Bund pro Personenkategorie und Region festgelegten monatlichen Durchschn
 2
 Bei der Ermittlung des Gesamtanspruchs ergibt sich die massgebende Prämie als
 Summe der einzelnen massgebenden Prämien.
-6
-
-542.120
 Art. 18
 Quellenbesteuerte Personen
 1
@@ -310,6 +275,13 @@ dem ersten Tag des Folgemonats nach Feststellung des Anspruchs auf Ergänzungsle
 2
 Bei Meldung des Weiterbestehens des Anspruchs auf Ergänzungsleistungen durch
 die Durchführungsstelle wird die Prämie jeweils für ein weiteres Jahr vollumfänglich verbilligt.
+1)
+
+6
+
+BR 720.000
+
+542.120
 Art. 20 *
 3. Personen mit Mutterschaftsbeiträgen
 1
@@ -321,14 +293,6 @@ Zeitpunkt der Berechnung
 Nach Eingang der vollständigen Unterlagen und der definitiven Steuerdaten des
 Vorjahres hat die AHV-Ausgleichskasse die Verfügung über die Prämienverbilligung
 innert drei Monaten zu erlassen.
-
-1)
-
-BR 720.000
-
-7
-
-542.120
 Art. 22 *
 Modalitäten der Auszahlung
 1
@@ -355,6 +319,10 @@ Sind der AHV-Ausgleichskasse Änderungen der familiären oder wirtschaftlichen
 Verhältnisse bekannt, kann diese eine Neuberechnung von Amtes wegen vornehmen. *
 4
 …*
+
+7
+
+542.120
 Art. 24
 Rückforderung
 1
@@ -368,15 +336,6 @@ familiären Verhältnisse nicht oder nur teilweise vorgeherrscht haben. *
 3
 …*
 
-1)
-2)
-
-8
-
-SR 831.10
-SR 830.1
-
-542.120
 4.2. ORGANISATION UND VERFAHREN
 Art. 25
 Zuständigkeit
@@ -403,7 +362,18 @@ Krankenversicherung erforderlich sind.
 Art. 28
 Aufhebung von Erlassen
 1
-Die Verordnung vom 17. Dezember 2002 zum Gesetz über die Krankenversicherung und die Prämienverbilligung1) wird aufgehoben.
+Die Verordnung vom 17. Dezember 2002 zum Gesetz über die Krankenversicherung und die Prämienverbilligung3) wird aufgehoben.
+1)
+2)
+3)
+
+8
+
+SR 831.10
+SR 830.1
+AGS 2002, 3954; AGS 2003, 2082; AGS 2006, 5104; AGS 2007, 4702
+
+542.120
 Art. 29
 Inkrafttreten
 1
@@ -412,11 +382,9 @@ Diese Verordnung tritt zusammen mit der Teilrevision des Gesetzes über die Kran
 Die Artikel 5, 7, 8 und 9 dieser Verordnung treten zusammen mit der Inkraftset zung der Artikel 2a und 11a sowie der Aufhebung von Artikel 11 der Teilrevision des
 Gesetzes über die Krankenversicherung und die Prämienverbilligung vom 26. November 1995 in Kraft3).
 
-1)
 2)
 3)
 
-AGS 2002, 3954; AGS 2003, 2082; AGS 2006, 5104; AGS 2007, 4702
 1. Januar 2012
 Mit RB vom 17. Dezember 2013 auf den 1. Januar 2014 in Kraft gesetzt.
 
@@ -454,6 +422,10 @@ Beschluss
 13.06.2016
 13.06.2016
 13.06.2016
+19.06.2018
+19.06.2018
+19.06.2018
+19.06.2018
 
 10
 
@@ -486,6 +458,10 @@ Inkrafttreten
 01.07.2016
 01.07.2016
 01.07.2016
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
 
 Element
 Erlass
@@ -516,6 +492,10 @@ Art. 7 Abs. 3, c)
 Art. 8 Abs. 1, a)
 Art. 8 Abs. 1, b)
 Art. 8 Abs. 2
+Ingress
+Art. 7
+Art. 8
+Art. 9
 
 Änderung
 Erstfassung
@@ -546,6 +526,10 @@ aufgehoben
 geändert
 aufgehoben
 geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
 
 AGS Fundstelle
 2016-013
@@ -554,23 +538,31 @@ AGS Fundstelle
 2016-013
 2016-013
 2016-013
+2018-009
+2018-009
+2018-009
+2018-009
 
 542.120
 
 Änderungstabelle - Nach Artikel
 Element
 Erlass
+Ingress
 Art. 4
 Art. 5 Abs. 3
 Art. 6
+Art. 7
 Art. 7 Abs. 1
 Art. 7 Abs. 2
 Art. 7 Abs. 3, a)
 Art. 7 Abs. 3, b)
 Art. 7 Abs. 3, c)
+Art. 8
 Art. 8 Abs. 1, a)
 Art. 8 Abs. 1, b)
 Art. 8 Abs. 2
+Art. 9
 Art. 9 Abs. 4
 Art. 14 Abs. 2
 Art. 16
@@ -590,17 +582,21 @@ Art. 24 Abs. 3
 
 Beschluss
 22.11.2011
+19.06.2018
 17.12.2013
 17.12.2013
 17.12.2013
+19.06.2018
 17.12.2013
 17.12.2013
 13.06.2016
 13.06.2016
 13.06.2016
+19.06.2018
 13.06.2016
 13.06.2016
 13.06.2016
+19.06.2018
 17.12.2013
 17.12.2013
 17.12.2013
@@ -620,17 +616,21 @@ Beschluss
 
 Inkrafttreten
 01.01.2012
+01.08.2018
 01.01.2014
 01.01.2014
 01.01.2014
+01.08.2018
 01.01.2014
 01.01.2014
 01.07.2016
 01.07.2016
 01.07.2016
+01.08.2018
 01.07.2016
 01.07.2016
 01.07.2016
+01.08.2018
 01.01.2014
 01.01.2014
 01.01.2014
@@ -650,17 +650,21 @@ Inkrafttreten
 
 Änderung
 Erstfassung
-totalrevidiert
 geändert
 totalrevidiert
 geändert
+totalrevidiert
+aufgehoben
 geändert
+geändert
+aufgehoben
+geändert
+aufgehoben
 aufgehoben
 geändert
 aufgehoben
 geändert
 aufgehoben
-geändert
 geändert
 geändert
 totalrevidiert
@@ -679,12 +683,16 @@ geändert
 aufgehoben
 
 AGS Fundstelle
+2018-009
+2018-009
 2016-013
 2016-013
 2016-013
+2018-009
 2016-013
 2016-013
 2016-013
+2018-009
 -
 
 11

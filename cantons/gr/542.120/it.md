@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "542.120"
 title: "Verordnung zum Gesetz über die Krankenversicherung und die Prämienverbilligung"
 lang: "it"
-version: "2016-07-01"
-source: "https://www.lexfind.ch/tolv/44897/it"
+version: "2018-08-01"
+source: "https://www.lexfind.ch/tolv/44899/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8347"
 format: "pdf"
 ---
@@ -13,10 +13,10 @@ format: "pdf"
 
 Ordinanza relativa alla legge sull'assicurazione malattie e
 la riduzione dei premi (OLAMRP)
-del 22 novembre 2011 (stato 1 luglio 2016)
+del 22 novembre 2011 (stato 1 agosto 2018)
 
 emanata dal Governo il 22 novembre 2011
-visto l'art. 20 della legge sull'assicurazione malattie e la riduzione dei premi 1)
+visto l'art. 45 cpv. 1 della Costituzione cantonale1) *
 
 1. Obbligo di assicurazione
 Art. 1
@@ -32,11 +32,19 @@ l'evasione di domande di assoggettamento all'assicurazione svizzera;
 c)
 l'evasione di domande di esenzione dall'obbligo di assicurazione.
 2
-La verifica dell'osservanza dell'obbligo di assicurazione è di competenza del comune in cui la persona soggetta all'obbligo di assicurazione ha il domicilio o, in assenza
-di domicilio, la dimora. Per le persone senza dimora è competente il comune del luogo di lavoro.
+La verifica dell'osservanza dell'obbligo di assicurazione è di competenza del
+comune in cui la persona soggetta all'obbligo di assicurazione ha il domicilio o, in
+assenza di domicilio, la dimora. Per le persone senza dimora è competente il comune
+del luogo di lavoro.
 3
-I comuni informano periodicamente sull'obbligo di assicurazione la popolazione residente, nonché le persone soggette all'obbligo d'assicurazione sulla base di un'attività lucrativa in Svizzera o sulla base della percezione di prestazioni dell'assicurazione
-svizzera contro la disoccupazione e che dimorano in uno Stato membro della Comu nità europea o dell'AELS. I comuni provvedono in particolare affinché le persone recentemente immigrate, i genitori di neonati, nonché i beneficiari di rendite che si tra sferiscono in uno Stato membro della CE o dell'AELS, siano informati tempestiva mente sull'obbligo d'assicurazione
+I comuni informano periodicamente sull'obbligo di assicurazione la popolazione
+residente, nonché le persone soggette all'obbligo d'assicurazione sulla base di
+un'attività lucrativa in Svizzera o sulla base della percezione di prestazioni
+dell'assicurazione svizzera contro la disoccupazione e che dimorano in uno Stato
+membro della Comunità europea o dell'AELS. I comuni provvedono in particolare
+affinché le persone recentemente immigrate, i genitori di neonati, nonché i
+beneficiari di rendite che si trasferiscono in uno Stato membro della CE o
+dell'AELS, siano informati tempestivamente sull'obbligo d'assicurazione
 4
 I comuni devono trasmettere in forma elettronica all'Ufficio dell'igiene pubblica
 (Ufficio) con scadenze il 30 giugno e il 31 dicembre, i dati delle persone esentate
@@ -44,7 +52,7 @@ dall'obbligo di assicurazione.
 
 1)
 
-CSC 542.100
+CSC 110.100
 
 * Tabelle con le modifiche in fondo all'atto normativo
 
@@ -60,7 +68,8 @@ il rilascio di informazioni riguardanti questioni complesse in relazione
 all'assoggettamento all'obbligo di assicurazione o all'esenzione dall'obbligo di
 assicurazione;
 b)
-il coordinamento dell'esecuzione dell'obbligo di assicurazione con Confederazione e Cantoni;
+il coordinamento dell'esecuzione dell'obbligo di assicurazione con
+Confederazione e Cantoni;
 c)
 il chiarimento di questioni di principio in relazione all'esecuzione dell'obbligo
 di assicurazione in caso di assicuratori esteri.
@@ -75,8 +84,11 @@ Sono titoli giuridici equiparabili a un attestato di carenza di beni le decision
 versamento di prestazioni assistenziali, di prestazioni complementari o di assegni
 maternità.
 2
-I debitori di premi e partecipazioni ai costi sono considerati oggetto di una procedura esecutiva ai sensi dell'articolo 2a della legge 1), appena è stata presentata domanda di continuazione oppure se la procedura esecutiva non può essere proseguita a
-causa dell'impossibilità di notificare il precetto esecutivo, ai sensi dell'articolo 66 capoverso 4 della legge federale sulla esecuzione e sul fallimento 2).
+I debitori di premi e partecipazioni ai costi sono considerati oggetto di una
+procedura esecutiva ai sensi dell'articolo 2a della legge 1), appena è stata presentata
+domanda di continuazione oppure se la procedura esecutiva non può essere
+proseguita a causa dell'impossibilità di notificare il precetto esecutivo, ai sensi
+dell'articolo 66 capoverso 4 della legge federale sulla esecuzione e sul fallimento 2).
 
 1)
 2)
@@ -107,14 +119,26 @@ Art. 5
 3. Notifica di esecuzioni
 1
 Gli assicuratori devono notificare all'Istituto delle assicurazioni sociali del Cantone
-dei Grigioni (IAS) i debitori oggetto di una procedura esecutiva, entro 30 giorni dalla presentazione della domanda di continuazione o dall'accertamento dell'impossibilità di notificare il precetto esecutivo ai sensi dell'articolo 66 capoverso 4 della legge
-federale sulla esecuzione e sul fallimento 2) da parte dell'Ufficio esecuzioni.
+dei Grigioni (IAS) i debitori oggetto di una procedura esecutiva, entro 30 giorni
+dalla presentazione della domanda di continuazione o dall'accertamento
+dell'impossibilità
+di
+notificare
+il
+precetto
+esecutivo
+ai
+sensi
+dell'articolo 66 capoverso 4 della legge federale sulla esecuzione e sul fallimento 2)
+da parte dell'Ufficio esecuzioni.
 2
 Le notifiche devono contenere le indicazioni prescritte nell'articolo 4 lettere a – e.
 3
-Gli assicuratori hanno la possibilità di notificare all'IAS i debitori e le persone assicurate già dopo la presentazione della domanda d'esecuzione all'Ufficio esecuzioni,
-allo scopo di far esaminare la possibilità di assunzione delle pretese da parte del
-Cantone. In questi casi, la domanda di continuazione non può essere presentata prima della decisione dell'IAS. *
+Gli assicuratori hanno la possibilità di notificare all'IAS i debitori e le persone
+assicurate già dopo la presentazione della domanda d'esecuzione all'Ufficio
+esecuzioni, allo scopo di far esaminare la possibilità di assunzione delle pretese da
+parte del Cantone. In questi casi, la domanda di continuazione non può essere
+presentata prima della decisione dell'IAS. *
 4
 Al più tardi 30 giorni dopo la notifica, l'IAS comunica agli assicuratori se le pretese
 vengono assunte del tutto o in parte dal Cantone a seguito di un diritto a RIP o di
@@ -122,7 +146,12 @@ un'irrecuperabilità.
 Art. 6 *
 4. Scambio dei dati
 1
-Lo scambio di dati tra gli assicuratori e l'IAS si conforma alle specificazioni tecniche e alle modalità organizzative sullo scambio di dati relativi alla riduzione dei pre mi emanate dalla Confederazione, sia per comunicazioni secondo l'articolo 64a LAMal, sia per comunicazioni secondo l'articolo 65 LAMal. In assenza di tali specificazioni, le comunicazioni avvengono secondo le corrispondenti direttive dell'IAS.
+Lo scambio di dati tra gli assicuratori e l'IAS si conforma alle specificazioni
+tecniche e alle modalità organizzative sullo scambio di dati relativi alla riduzione dei
+premi emanate dalla Confederazione, sia per comunicazioni secondo l'articolo 64a
+LAMal, sia per comunicazioni secondo l'articolo 65 LAMal. In assenza di tali
+specificazioni, le comunicazioni avvengono secondo le corrispondenti direttive
+dell'IAS.
 2
 Su richiesta, gli assicuratori devono comunicare all'IAS se la persona in questione è
 assicurata presso di loro. L'IAS può richiedere agli assicuratori la comunicazione di
@@ -131,7 +160,6 @@ scopo di confrontare i dati.
 3
 Gli assicuratori devono inoltrare il conto annuale all'IAS al più tardi a fine gennaio
 dell'anno seguente.
-
 1)
 2)
 
@@ -146,56 +174,18 @@ RS 281.1
 Le comunicazioni degli assicuratori che non corrispondono alle specificazioni della
 Confederazione o dell'IAS vengono respinte. L'elaborazione viene ripresa quando la
 comunicazione sarà stata completata secondo le specificazioni dell'IAS.
-Art. 7
+Art. 7 *
 
-5. Elenco di persone morose:
-a) Iscrizione
-1
-Il Cantone tiene un elenco delle persone assicurate che, nonostante l'esecuzione,
-non danno seguito ai loro obblighi di pagamento nel quadro dell'assicurazione obbligatoria delle cure medico-sanitarie e per le quali deve valere una sospensione delle
-prestazioni ai sensi dell'articolo 64a capoverso 7 LAMal1). *
-2
-Sull'elenco vengono iscritte persone assicurate che sono considerate oggetto di una
-procedura esecutiva ai sensi dell'articolo 3 capoverso 2 della presente ordinanza. *
-3
-Sull'elenco non vengono iscritte persone:
-a) * …
-b) * che percepiscono prestazioni assistenziali, prestazioni complementari oppure
-assegni maternità.
-c) * …
-4
-L'IAS viene incaricato di tenere l'elenco.
-Art. 8
-b) Cancellazione
-1
-L'iscrizione viene cancellata dall'elenco entro dieci giorni lavorativi:
-a) * dopo la comunicazione da parte dell'assicuratore circa il saldo di tutte le pretese.
-b) * …
-2
-La persona assicurata può chiedere una cancellazione se dimostra di aver saldato
-integralmente le pretese. *
-3
-In presenza delle condizioni di cui al capoverso 1, il Cantone può procedere spontaneamente a cancellazioni.
-Art. 9
-c) Accesso e costi
-1
-L'elenco è accessibile ai fornitori di prestazioni ammessi a esercitare a carico
-dell'assicurazione malattie obbligatoria.
-2
-L'accesso avviene in modo semplice e razionale sotto forma di interrogazioni singole sulla base del numero AVS.
-3
-I costi per la creazione e la tenuta dell'elenco vengono assunti dal Cantone.
-4
-Per l'elaborazione di interrogazioni, l'IAS può prevedere la riscossione di una tassa
-di utilizzazione dai fornitori di prestazioni aventi diritto all'accesso. *
+…
 
-1)
+Art. 8 *
 
-4
+…
 
-RS 832.10
+Art. 9 *
 
-542.120
+…
+
 Art. 10
 6. Ufficio di revisione
 1
@@ -216,30 +206,34 @@ Art. 12
 Estensione della cerchia di persone
 1
 Le persone ai sensi dell'articolo 1 capoverso 2 lettera c dell'ordinanza federale
-sull'assicurazione malattie3) hanno diritto alla riduzione del premio per la durata della loro dimora nel Cantone, se la Confederazione non rimborsa al Cantone i premi
-per l'assicurazione malattie obbligatoria per queste persone.
-Art. 13
-Diritto delle persone in corso di formazione
-1
-Contribuenti in corso di formazione hanno autonomamente diritto alla riduzione
-dei premi, nella misura in cui per questa formazione, nel quadro della tassazione fiscale, non venga accordata a terzi alcuna deduzione per figli o persone a carico ai
-sensi della legge cantonale sulle imposte.
-2
-Se contribuenti in corso di formazione soggetti al diritto globale, rivendicano il diritto alla riduzione dei premi, non si entra in materia.
-3
-Giovani adulti in formazione con un diritto autonomo alla riduzione dei premi devono inoltrare la comprova della formazione.
+sull'assicurazione malattie3) hanno diritto alla riduzione del premio per la durata
+della loro dimora nel Cantone, se la Confederazione non rimborsa al Cantone i
+premi per l'assicurazione malattie obbligatoria per queste persone.
 
 1)
 2)
 3)
 
+4
+
 RS 832.10
 RS 832.10
 RS 832.102
 
-5
-
 542.120
+Art. 13
+Diritto delle persone in corso di formazione
+1
+Contribuenti in corso di formazione hanno autonomamente diritto alla riduzione
+dei premi, nella misura in cui per questa formazione, nel quadro della tassazione
+fiscale, non venga accordata a terzi alcuna deduzione per figli o persone a carico ai
+sensi della legge cantonale sulle imposte.
+2
+Se contribuenti in corso di formazione soggetti al diritto globale, rivendicano il
+diritto alla riduzione dei premi, non si entra in materia.
+3
+Giovani adulti in formazione con un diritto autonomo alla riduzione dei premi
+devono inoltrare la comprova della formazione.
 Art. 14
 
 Annuncio del diritto
@@ -259,7 +253,9 @@ Art. 15
 1
 Le persone senza domicilio nel Cantone devono presentare il modulo di domanda
 allo sportello AVS del comune in cui hanno dimora o dove esercitano la loro attività
-lucrativa. Le persone che ricevono prestazioni dell'Assicurazione contro la disoccupazione possono inoltrare il modulo di domanda al comune in cui sono state contribuenti l'ultima volta.
+lucrativa. Le persone che ricevono prestazioni dell'Assicurazione contro la
+disoccupazione possono inoltrare il modulo di domanda al comune in cui sono state
+contribuenti l'ultima volta.
 Art. 16 *
 Anticipo
 1
@@ -275,11 +271,18 @@ d)
 l'ultima imposizione fiscale cantonale definitiva.
 2
 La Cassa di compensazione AVS calcola d'ufficio l'anticipo per le persone che al 31
-dicembre dell'anno precedente erano gestite quali aventi diritto e recapita loro la comunicazione relativa all'anticipo entro fine marzo dell'anno in corso.
+dicembre dell'anno precedente erano gestite quali aventi diritto e recapita loro la
+comunicazione relativa all'anticipo entro fine marzo dell'anno in corso.
 3
-Se la situazione personale, familiare ed economica è invariata rispetto all'anno precedente, l'anticipo ammonta ad almeno il 60 per cento della riduzione dei premi o
+Se la situazione personale, familiare ed economica è invariata rispetto all'anno
+precedente, l'anticipo ammonta ad almeno il 60 per cento della riduzione dei premi o
 dell'anticipo dell'anno precedente.
+
+5
+
+542.120
 4
+
 Nei casi in cui gli anticipi non possono essere calcolati secondo i capoversi 1 – 3,
 l'IAS fissa l'anticipo applicando un margine discrezionale.
 Art. 17
@@ -292,10 +295,6 @@ vanno arrotondati al franco intero superiore. *
 2
 Nell'accertamento del diritto globale, il premio determinante risulta dalla somma
 dei singoli premi determinanti.
-
-6
-
-542.120
 Art. 18
 Persone soggette all'imposizione alla fonte
 1
@@ -303,7 +302,8 @@ Il reddito computabile di persone tassate alla fonte viene calcolato conformemen
 all'articolo 99 della legge sulle imposte per il Cantone dei Grigioni 1).
 2
 Per le persone senza domicilio o permesso di soggiorno in Svizzera il reddito viene
-inoltre convertito nel potere d'acquisto del Paese di domicilio conformemente al capoverso 1.
+inoltre convertito nel potere d'acquisto del Paese di domicilio conformemente al
+capoverso 1.
 3
 Per familiari che non svolgono un'attività lucrativa sono determinanti i dati fiscali o
 il reddito soggetto all'imposta alla fonte dei familiari esercitanti un'attività lucrativa
@@ -330,6 +330,14 @@ esecutivo del diritto a prestazioni complementari e fino alla fine dell'anno civ
 2
 In caso di notifica del persistere del diritto a prestazioni complementari da parte
 dell'organo esecutivo, il premio viene integralmente ridotto per un ulteriore anno.
+
+1)
+
+6
+
+CSC 720.000
+
+542.120
 Art. 20 *
 3. Persone con assegni maternità
 1
@@ -342,21 +350,16 @@ Momento del calcolo
 Dopo la ricezione della documentazione completa e dei dati fiscali definitivi
 dell'anno precedente, la Cassa di compensazione AVS deve emettere entro tre mesi
 la decisione sulla riduzione dei premi.
-
-1)
-
-CSC 720.000
-
-7
-
-542.120
 Art. 22 *
 Modalità del versamento
 1
 La Cassa di compensazione AVS versa al corrispondente assicuratore, entro la fine
-di marzo, l'anticipo calcolato secondo l'articolo 16 capoverso 2 per una persona assicurata. Essa versa all'assicuratore, entro due mesi dalla concessione, l'anticipo calcolato per una persona assicurata annunciata per la prima volta.
+di marzo, l'anticipo calcolato secondo l'articolo 16 capoverso 2 per una persona
+assicurata. Essa versa all'assicuratore, entro due mesi dalla concessione, l'anticipo
+calcolato per una persona assicurata annunciata per la prima volta.
 2
-La Cassa di compensazione AVS versa all'assicuratore, entro due mesi dalla determinazione, la riduzione dei premi calcolata per una persona assicurata.
+La Cassa di compensazione AVS versa all'assicuratore, entro due mesi dalla
+determinazione, la riduzione dei premi calcolata per una persona assicurata.
 3
 Un diritto globale viene versato agli assicuratori proporzionalmente alla somma dei
 premi di riferimento determinanti per il calcolo del diritto alla riduzione dei premi.
@@ -364,35 +367,44 @@ Art. 23
 Nuovo calcolo
 1
 La domanda per un nuovo calcolo del diritto alla riduzione dei premi a seguito di
-mutamenti nella situazione personale e familiare va inoltrata alla Cassa di compen sazione AVS o allo sportello AVS nel corso dell'anno per il quale si vuol fare valere
-il diritto.
+mutamenti nella situazione personale e familiare va inoltrata alla Cassa di
+compensazione AVS o allo sportello AVS nel corso dell'anno per il quale si vuol fare
+valere il diritto.
 2
 Sono mutamenti nella situazione personale e familiare nascite, decessi e partenze
-dal Cantone. Essi vengono considerati a partire dal primo giorno del mese successivo all'evento. *
+dal Cantone. Essi vengono considerati a partire dal primo giorno del mese
+successivo all'evento. *
 3
-Se alla Cassa di compensazione AVS sono noti mutamenti della situazione familiare o economica, essa può procedere d'ufficio a un nuovo calcolo. *
+Se alla Cassa di compensazione AVS sono noti mutamenti della situazione
+familiare o economica, essa può procedere d'ufficio a un nuovo calcolo. *
 4
 …*
 Art. 24
 Rimborso
 1
 Contributi e anticipi versati indebitamente devono essere rimborsati alla Cassa di
-compensazione AVS dall'assicuratore presso il quale la persona era assicurata al mo mento del versamento. Sono applicabili per analogia le disposizioni della legge federale sull'assicurazione per la vecchiaia e per i superstiti (LAVS) 1) e della legge federale sulla parte generale del diritto delle assicurazioni sociali (LPGA) 2) riguardo alla
-restituzione di prestazioni percepite indebitamente. *
-2
-Dei contributi e degli anticipi sono considerati percepiti indebitamente se, al momento del calcolo, la situazione economica e familiare alla base del calcolo non esi steva o esisteva solo in parte. *
-3
-…*
-
+compensazione AVS dall'assicuratore presso il quale la persona era assicurata al
+momento del versamento. Sono applicabili per analogia le disposizioni della legge
+federale sull'assicurazione per la vecchiaia e per i superstiti (LAVS) 1) e della legge
+federale sulla parte generale del diritto delle assicurazioni sociali (LPGA) 2) riguardo
+alla restituzione di prestazioni percepite indebitamente. *
 1)
 2)
-
-8
 
 RS 831.10
 RS 830.1
 
+7
+
 542.120
+2
+
+Dei contributi e degli anticipi sono considerati percepiti indebitamente se, al
+momento del calcolo, la situazione economica e familiare alla base del calcolo non
+esisteva o esisteva solo in parte. *
+3
+…*
+
 4.2. ORGANIZZAZIONE E PROCEDURA
 Art. 25
 Competenza
@@ -402,17 +414,21 @@ approvazione al Governo.
 Art. 26
 Revisione
 1
-La revisione della Cassa di compensazione AVS riguardo all'esecuzione della riduzione dei premi compete all'ufficio di revisione dell'Istituto delle assicurazioni sociali.
+La revisione della Cassa di compensazione AVS riguardo all'esecuzione della
+riduzione dei premi compete all'ufficio di revisione dell'Istituto delle assicurazioni
+sociali.
 2
 Il rapporto di revisione relativo alla riduzione dei premi deve essere inoltrato entro
 la fine di aprile dell'anno seguente all'Ufficio e al Controllo delle finanze.
 Art. 27
 Vigilanza
 1
-L'Ufficio vigila sull'impiego adeguato dei sussidi per la riduzione dei premi da parte degli assicuratori.
+L'Ufficio vigila sull'impiego adeguato dei sussidi per la riduzione dei premi da
+parte degli assicuratori.
 2
-Il rapporto al Governo comprende almeno quelle indicazioni necessarie conformemente all'ordinanza concernente il sussidio della Confederazione per la riduzione dei
-premi nell'assicurazione malattie.
+Il rapporto al Governo comprende almeno quelle indicazioni necessarie
+conformemente all'ordinanza concernente il sussidio della Confederazione per la
+riduzione dei premi nell'assicurazione malattie.
 
 5. Disposizioni finali
 Art. 28
@@ -425,16 +441,24 @@ Entrata in vigore
 1
 La presente ordinanza entra in vigore insieme alla revisione parziale della legge
 sull'assicurazione malattie e la riduzione dei premi del 26 novembre 1995 2).
-2
-Gli articoli 5, 7, 8 e 9 della presente ordinanza entrano in vigore insieme agli articoli 2a e 11a, nonché all'abrogazione dell'articolo 11 della revisione parziale della
-legge sull'assicurazione malattie e la riduzione dei premi del 26 novembre 1995. 3)
 
 1)
 2)
-3)
+
+8
 
 AGS 2002, 3954; AGS 2003, 2082; AGS 2006, 5104; AGS 2007, 4702
 1° gennaio 2012
+
+542.120
+2
+
+Gli articoli 5, 7, 8 e 9 della presente ordinanza entrano in vigore insieme agli
+articoli 2a e 11a, nonché all'abrogazione dell'articolo 11 della revisione parziale della
+legge sull'assicurazione malattie e la riduzione dei premi del 26 novembre 1995. 3)
+
+3)
+
 Conformemente al DG del 22 novembre 2011, gli articoli 2a e 11a, nonché l'abrogazione
 dell'articolo 11 della revisione parziale della legge sull'assicurazione malattie e la riduzione
 dei premi saranno posti in vigore in un secondo tempo.
@@ -473,6 +497,10 @@ Decisione
 13.06.2016
 13.06.2016
 13.06.2016
+19.06.2018
+19.06.2018
+19.06.2018
+19.06.2018
 
 10
 
@@ -505,6 +533,10 @@ Entrata in vigore
 01.07.2016
 01.07.2016
 01.07.2016
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
 
 Elemento
 atto normativo
@@ -535,6 +567,10 @@ Art. 7 cpv. 3, c)
 Art. 8 cpv. 1, a)
 Art. 8 cpv. 1, b)
 Art. 8 cpv. 2
+ingresso
+Art. 7
+Art. 8
+Art. 9
 
 Cambiamento
 prima versione
@@ -565,6 +601,10 @@ abrogazione
 modifica
 abrogazione
 modifica
+modifica
+abrogazione
+abrogazione
+abrogazione
 
 Rimando AGS
 2016-013
@@ -573,23 +613,31 @@ Rimando AGS
 2016-013
 2016-013
 2016-013
+2018-009
+2018-009
+2018-009
+2018-009
 
 542.120
 
 Tabella modifiche - Secondo articolo
 Elemento
 atto normativo
+ingresso
 Art. 4
 Art. 5 cpv. 3
 Art. 6
+Art. 7
 Art. 7 cpv. 1
 Art. 7 cpv. 2
 Art. 7 cpv. 3, a)
 Art. 7 cpv. 3, b)
 Art. 7 cpv. 3, c)
+Art. 8
 Art. 8 cpv. 1, a)
 Art. 8 cpv. 1, b)
 Art. 8 cpv. 2
+Art. 9
 Art. 9 cpv. 4
 Art. 14 cpv. 2
 Art. 16
@@ -609,17 +657,21 @@ Art. 24 cpv. 3
 
 Decisione
 22.11.2011
+19.06.2018
 17.12.2013
 17.12.2013
 17.12.2013
+19.06.2018
 17.12.2013
 17.12.2013
 13.06.2016
 13.06.2016
 13.06.2016
+19.06.2018
 13.06.2016
 13.06.2016
 13.06.2016
+19.06.2018
 17.12.2013
 17.12.2013
 17.12.2013
@@ -639,17 +691,21 @@ Decisione
 
 Entrata in vigore
 01.01.2012
+01.08.2018
 01.01.2014
 01.01.2014
 01.01.2014
+01.08.2018
 01.01.2014
 01.01.2014
 01.07.2016
 01.07.2016
 01.07.2016
+01.08.2018
 01.07.2016
 01.07.2016
 01.07.2016
+01.08.2018
 01.01.2014
 01.01.2014
 01.01.2014
@@ -669,17 +725,21 @@ Entrata in vigore
 
 Cambiamento
 prima versione
-revisione totale
 modifica
 revisione totale
 modifica
+revisione totale
+abrogazione
 modifica
+modifica
+abrogazione
+modifica
+abrogazione
 abrogazione
 modifica
 abrogazione
 modifica
 abrogazione
-modifica
 modifica
 modifica
 revisione totale
@@ -698,12 +758,16 @@ modifica
 abrogazione
 
 Rimando AGS
+2018-009
+2018-009
 2016-013
 2016-013
 2016-013
+2018-009
 2016-013
 2016-013
 2016-013
+2018-009
 -
 
 11
