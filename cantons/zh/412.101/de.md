@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "412.101"
 title: "Volksschulverordnung"
 lang: "de"
-version: "2017-08-01"
-source: "https://zh.odat.ch/cc/412.101-097.html"
+version: "2018-08-01"
+source: "https://zh.odat.ch/cc/412.101-101.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23319"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -67,10 +67,10 @@ Diese Verordnung regelt den Vollzug des Volksschulgesetzes vom 7. Februar 2005 (
 
 <sup>1</sup> Auf der Primarstufe werden die Schülerinnen und Schüler wie folgt in Halbklassen oder im Teamteaching unterrichtet:[^6]
 
-- a. in der 1. und 3. Klasse während je acht Lektionen,
-- b. in der 2. Klasse während zehn Lektionen,
-- c. in der 4. Klasse während sechs Lektionen,
-- d. in der 5. und 6. Klasse während je fünf Lektionen.
+- a. in der 1. und 2. Klasse während je zehn Lektionen,
+- b. in der 3. Klasse während acht Lektionen,
+- c. in der 4. und 5. Klasse während je fünf Lektionen,
+- d. in der 6. Klasse während vier Lektionen.
 
 <sup>2</sup> Weist eine Klasse voraussichtlich während längerer Zeit eine unterdurchschnittliche Schülerzahl auf, kann die Schulpflege den Halbklassenunterricht oder das Teamteaching verringern. Bei weniger als 16 Schülerinnen und Schülern kann darauf verzichtet werden.
 
@@ -290,7 +290,7 @@ Diese Verordnung regelt den Vollzug des Volksschulgesetzes vom 7. Februar 2005 (
 
 ###### § 23 Verantwortung für die Klasse (§ 26 Abs. 1 VSG)
 
-<sup>1</sup> Für jede Klasse trägt eine Lehrperson die Gesamtverantwortung (Klassenlehrperson). Sie erteilt in ihrer Klasse auf der Kindergartenstufe mindestens acht Wochenstunden, an der Primarstufe mindestens zehn und an der Sekundarstufe mindestens sechs Wochenlektionen.
+<sup>1</sup> Für jede Klasse trägt eine Lehrperson die Gesamtverantwortung (Klassenlehrperson). Sie erteilt in ihrer Klasse auf der Kindergartenstufe mindestens acht, auf der Primarstufe mindestens zehn und auf der Sekundarstufe mindestens sechs Wochenlektionen.[^6]
 
 <sup>2</sup> Zwei Lehrpersonen können die Gesamtverantwortung gemeinsam übernehmen, wenn beide die Bedingungen nach Abs. 1 erfüllen.
 
@@ -482,7 +482,7 @@ Ist aufgrund der Leistung und des Entwicklungsstandes einer Schülerin oder eine
 
 ###### § 46 Schulkonferenz (§ 45 VSG)
 
-<sup>1</sup> Der Schulkonferenz gehören die Schulleitung und alle Lehrpersonen mit einem Beschäftigungsgrad von wenigstens 35% an der entsprechenden Schule an.[^6]
+<sup>1</sup> Der Schulkonferenz gehören die Schulleitung und alle Lehrpersonen mit einem Beschäftigungsgrad von wenigstens 35% an der entsprechenden Schule an.[^16]
 
 <sup>2</sup> Die Schulpflege regelt die Teilnahme und das Stimmrecht weiterer Mitarbeiterinnen und Mitarbeiter an den Sitzungen der Schulkonferenz.
 
@@ -492,10 +492,10 @@ Ist aufgrund der Leistung und des Entwicklungsstandes einer Schülerin oder eine
 
 Die Qualitätssicherung erfolgt über
 
-- a. die Erhebung von Bildungsdaten an der Volksschule gemäss § 6 des Bildungsgesetzes[^16] vom 1. Juli 2002,
+- a. die Erhebung von Bildungsdaten an der Volksschule gemäss § 6 des Bildungsgesetzes[^17] vom 1. Juli 2002,
 - b. die schulinterne Qualitätssicherung,
 - c. die externe Beurteilung durch die Fachstelle für Schulbeurteilung,
-- d. die Mitarbeiterbeurteilungen gemäss der Lehrerpersonalgesetzgebung[^17][^18].
+- d. die Mitarbeiterbeurteilungen gemäss der Lehrerpersonalgesetzgebung[^18][^19].
 
 ###### § 48[^12] Schulinterne Qualitätssicherung
 
@@ -528,7 +528,7 @@ Die Qualitätssicherung erfolgt über
 
 <sup>2</sup> Die Beurteilungsteams werden so zusammengesetzt, dass die für die Beurteilung notwendigen Qualifikationen wie Erfahrung im Schulbereich, theoretisch-wissenschaftliche Kenntnisse und Evaluationserfahrung angemessen vertreten sind.
 
-###### § 51[^19] c. Berichterstattung
+###### § 51[^20] c. Berichterstattung
 
 <sup>1</sup> Die Fachstelle erstellt einen Bericht über die Ergebnisse der Schulbeurteilung. Dieser wird der Schule und der Schulpflege zugestellt.
 
@@ -542,7 +542,7 @@ Stellt die Fachstelle wesentliche Qualitätsmängel fest, informiert die Schulpf
 
 <sup>1</sup> Lehrpersonen, Schulleitung und Schulpflege arbeiten mit der Fachstelle für Schulbeurteilung zusammen. Sie halten sich insbesondere für Gespräche zur Verfügung und gewähren dem Beurteilungsteam die für die Beurteilung erforderliche Akteneinsicht.
 
-<sup>2</sup> Die Schulleitung organisiert den für die Beurteilung erforderlichen Einbezug der Eltern, Schülerinnen und Schülern und weiterer Personen. Sie wird dabei von der Fachstelle unterstützt.[^19]
+<sup>2</sup> Die Schulleitung organisiert den für die Beurteilung erforderlichen Einbezug der Eltern, Schülerinnen und Schülern und weiterer Personen. Sie wird dabei von der Fachstelle unterstützt.[^20]
 
 ## 5. Abschnitt: Stellung der Schülerinnen und Schüler sowie der Eltern
 
@@ -721,7 +721,7 @@ Anordnungen der Schulleitung gemäss § 74 VSG, nicht aber deren Begründung, m�
 
 ###### § 76[^5] Aufhebung bisherigen Rechts
 
-Die Verordnung über die Volksschule und die Vorschulstufe vom 31. März 1900[^20] wird auf den 17. August 2008 aufgehoben.
+Die Verordnung über die Volksschule und die Vorschulstufe vom 31. März 1900[^21] wird auf den 17. August 2008 aufgehoben.
 
 ###### § 77 Inkrafttreten
 
@@ -746,7 +746,7 @@ Diese Verordnung tritt wie folgt in Kraft:
 [^3]: Fassung gemäss RRB vom 3. Dezember 2008 (OS 63, 629; ABl 2008, 2292). In Kraft seit 1. Januar 2009.
 [^4]: Eingefügt durch RRB vom 5. Oktober 2011 (OS 66, 895; ABl 2011, 2886). In Kraft seit 1. Januar 2012.
 [^5]: Inkrafttreten: 18. August 2008.
-[^6]: Fassung gemäss RRB vom 18. März 2015 (OS 71, 77; ABl 2015-03-27). In Kraft seit 1. August 2017.
+[^6]: Fassung gemäss RRB vom 22. November 2017 (OS 73, 72; ABl 2017-12-01). In Kraft seit 1. August 2018.
 [^7]: Fassung gemäss RRB vom 9. Mai 2012 (OS 67, 209; ABl 2012, 1053). In Kraft seit 1. August 2012.
 [^8]: Fassung gemäss RRB vom 4. März 2015 (OS 70, 117; ABl 2015-03-13). In Kraft seit 1. Juni 2015.
 [^9]: Eingefügt durch RRB vom 4. März 2015 (OS 70, 117; ABl 2015-03-13). In Kraft seit 1. Juni 2015.
@@ -756,10 +756,11 @@ Diese Verordnung tritt wie folgt in Kraft:
 [^13]: Fassung gemäss RRB vom 2. Dezember 2015 (OS 71, 90; ABl 2015-12-11). In Kraft seit 1. August 2016.
 [^14]: Aufgehoben durch RRB vom 2. Dezember 2015 (OS 71, 90; ABl 2015-12-11). In Kraft seit 1. August 2016.
 [^15]: Eingefügt durch RRB vom 2. Dezember 2015 (OS 71, 90; ABl 2015-12-11). In Kraft seit 1. August 2016.
-[^16]: LS 410.1.
-[^17]: LS 412.31. Heute: Lehrpersonalgesetz.
-[^18]: LS 412.311. Heute: Lehrpersonalverordnung.
-[^19]: Fassung gemäss RRB vom 28. März 2012 (OS 67, 189; ABl 2012, 718). In Kraft seit 1. August 2012.
-[^20]: LS 412.111.
-[^21]: SR 210.
-[^22]: Eingefügt durch RRB vom 3. Dezember 2008 (OS 63, 629; ABl 2008, 2292). In Kraft seit 1. Januar 2009.
+[^16]: Fassung gemäss RRB vom 18. März 2015 (OS 71, 77; ABl 2015-03-27). In Kraft seit 1. August 2017.
+[^17]: LS 410.1.
+[^18]: LS 412.31. Heute: Lehrpersonalgesetz.
+[^19]: LS 412.311. Heute: Lehrpersonalverordnung.
+[^20]: Fassung gemäss RRB vom 28. März 2012 (OS 67, 189; ABl 2012, 718). In Kraft seit 1. August 2012.
+[^21]: LS 412.111.
+[^22]: SR 210.
+[^23]: Eingefügt durch RRB vom 3. Dezember 2008 (OS 63, 629; ABl 2008, 2292). In Kraft seit 1. Januar 2009.
