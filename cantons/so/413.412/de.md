@@ -3,15 +3,15 @@ jurisdiction: "SO"
 number: "413.412"
 title: "Laufbahnreglement für die Volksschule"
 lang: "de"
-version: "2016-08-01"
-source: "https://www.lexfind.ch/tolv/81222/de"
+version: "2018-08-01"
+source: "https://www.lexfind.ch/tolv/81224/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16440"
 format: "pdf"
 ---
 
 413.412
 Laufbahnreglement für die Volksschule
-Vom 18. März 2016 (Stand 1. August 2016)
+Vom 18. März 2016 (Stand 1. August 2018)
 
 Das Departement für Bildung und Kultur des Kantons Solothurn
 gestützt auf § 25 Absatz 3 des Volksschulgesetzes vom 14. September
@@ -153,8 +153,7 @@ verwenden.
 § 12
 Bestätigung
 1
-Der Besuch des Kindergartens wird am Ende jedes Kindergartenjahres
-bestätigt.
+Der Besuch des Kindergartens wird am Ende jedes Kindergartenjahres bestätigt.
 § 13
 Gespräche
 1
@@ -194,11 +193,10 @@ einmal eine Verlangsamung der Schullaufbahn bzw. die Wiederholung einer Klasse m
 Benotete Fächer und Zeugnistermine
 1
 In der ersten bis dritten Klasse der Primarschule werden die Leistungen in
-den Fächern Deutsche Sprache inkl. Schreiben/Sachunterricht/Musik und
-Mathematik am Ende des Schuljahres im Zeugnis ausgewiesen.
+den Fächern Deutsch, Natur/Mensch/Gesellschaft und Mathematik am Ende
+des Schuljahres im Zeugnis ausgewiesen.*
 2
-In der vierten Klasse der Primarschule werden die Leistungen in allen
-Fächern gemäss Anhang 2 am Ende jedes Schuljahres im Zeugnis ausgewiesen.
+In der vierten Klasse der Primarschule werden die Leistungen in allen Fächern gemäss Anhang 2 am Ende jedes Schuljahres im Zeugnis ausgewiesen.
 3
 In der fünften und sechsten Klasse der Primarschule werden die Leistungen in allen Fächern gemäss Anhang 2a am Ende jedes Schuljahres im
 Zeugnis ausgewiesen.
@@ -237,10 +235,10 @@ voraus.
 Empfehlungsgrundlagen
 1
 Grundlagen für die Zuteilungsempfehlung in ein bestimmtes Anforderungsniveau bilden:
-a)
-Die Beurteilung der fachlichen Leistungen: der ungerundete Notendurchschnitt aus den Fächern Deutsche Sprache, Mathematik und
-Sachunterricht (in Zehntelsnoten ausgedrückt) in der sechsten Klasse
-der Primarschule im Zeitraum von August bis Ende der 10. Kalenderwoche des folgenden Kalenderjahres;
+a)*
+Die Beurteilung der fachlichen Leistungen: der ungerundete Notendurchschnitt aus den Fächern Deutsch, Mathematik und Natur,
+Mensch, Gesellschaft (in Zehntelsnoten ausgedrückt) in der sechsten
+Klasse der Primarschule im Zeitraum von August bis Ende der 10. Kalenderwoche des folgenden Kalenderjahres;
 b)
 die Gesamteinschätzung der Leistungen und der Leistungsentwicklung in allen Fächern;
 c)
@@ -314,8 +312,7 @@ sich einem anderen Sekundarschulkreis an.
 § 26
 Regionale Vergleichstests
 1
-Die Schulen führen während der fünften Klasse mindestens einen regionalen Vergleichstest in den Fächern Deutsche Sprache und Mathematik
-durch.
+Die Schulen führen während der fünften Klasse mindestens einen regionalen Vergleichstest in den Fächern Deutsch und Mathematik durch.*
 2
 Die Ergebnisse dienen der Lehrperson zur Überprüfung und Anpassung
 ihres Beurteilugssmassstabes.
@@ -348,6 +345,7 @@ darauf einen Antrag.
 2
 Bei Einigkeit leitet die Schulleitung den Antrag der Klassenlehrperson an
 die Schulleitungskonferenz weiter.
+
 6
 
 413.412
@@ -359,7 +357,7 @@ nicht einverstanden, können sie ihr Kind bei der Schulleitung der Primarschule 
 Kontrollprüfung
 1
 In der Kontrollprüfung wird die Sachkompetenz der Schülerin oder des
-Schülers in den Fächern Deutsche Sprache und Mathematik geprüft.
+Schülers in den Fächern Deutsch und Mathematik geprüft.*
 2
 Für die Zuteilung zu einem der Anforderungsniveaus gelten die für das
 Übertrittsverfahren definierten Notenwerte (§ 20).
@@ -378,8 +376,7 @@ Die Schulleitungskonferenz verfügt den Übertritt bis spätestens 15. Mai.
 § 33
 Zuzug und Übertritt aus Privatschulen
 1
-Für Schüler und Schülerinnen, die erst im Verlaufe des sechsten Schuljahres in den Kanton Solothurn zuziehen, wird das Übertrittsverfahren
-sinngemäss angewendet. Die Schulleitungskonferenz verfügt den Übertrittsenscheid.
+Für Schüler und Schülerinnen, die erst im Verlaufe des sechsten Schuljahres in den Kanton Solothurn zuziehen, wird das Übertrittsverfahren sinngemäss angewendet. Die Schulleitungskonferenz verfügt den Übertrittsenscheid.
 2
 Für Schüler und Schülerinnen, die aus einer Privatschule in die erste Klasse
 einer öffentlichen Sekundarschule übertreten wollen, wird das Übertrittsverfahren sinngemäss angewendet. Die Schulleitung der Sekundarschule
@@ -441,11 +438,13 @@ Anhängen 3 und 4 am Ende jedes Semesters im Zeugnis ausgewiesen.
 Promotionsbedingungen für die Sekundarschule B und E
 1
 Für die definitive Beförderung müssen in der Sekundarschule B und E kumulativ folgende Voraussetzungen erfüllt sein:
-a)
+a)*
 Der ungerundete Durchschnitt der Zeugnisnoten in den Kernfächern
 gemäss Anhang 3 muss mindestens einen Notendurchschnitt von 4,0
-ergeben. Für die Kernfächer gilt folgende Gewichtung: Deutsche
-Sprache 20%, Fremdsprachen (ungerundeter Durchschnitt der Zeugnisnote von Französischer Sprache und Englischer Sprache) 20%, Mathematik (doppelt gezählt) 40%, Naturlehre, Geschichte/Staatskunde/Geografie (ungerundeter Durchschnitt der Zeugnisnoten) 20%.
+ergeben. Für die Kernfächer gilt folgende Gewichtung: Deutsch
+20%, Fremdsprachen (ungerundeter Durchschnitt der Zeugnisnote
+von Französisch und Englisch) 20%, Mathematik (doppelt gezählt)
+40%, Natur und Technik, Geografie,Geschichte/Staatskunde (ungerundeter Durchschnitt der Zeugnisnoten) 20%.
 b)
 Der ungerundete Durchschnitt der Zeugnisnoten in den Kern- und
 Erweiterungsfächern muss mindestens einen Notendurchschnitt von
@@ -477,12 +476,10 @@ sie die Promotionsbedingungen am Ende des Semesters nicht erfüllen, erfolgt in 
 3
 Schüler und Schülerinnen treten ohne Verlust eines Jahres von der Sekundarschule P in die Sekundarschule E und von der Sekundarschule E in die
 Sekundarschule B über. Die Aufnahme erfolgt definitiv.
-§ 44
-Beförderung in der Sekundarschule K
-1
-Am Ende des Schuljahres treten Schüler und Schülerinnen der Sekundarschule K in die nächsthöhere Klasse über.
-2
-Die Beurteilung erfolgt anhand individueller Lernziele (Anhang 3).
+§ 44*
+
+…
+
 § 45
 Zwischenberichte in der Sekundarschule
 1
@@ -506,15 +503,16 @@ Schülerinnen und Schülern der Sekundarschule B und E und den Erziehungsberecht
 verbindlicher Ziele für die Dauer der dritten Klasse der Sekundarschule.
 3
 Die Klassenlehrperson führt bei Bedarf weitere Standortgespräche durch.
+§ 47
+Repetition der Sekundarschule B, E und P
+1
+Innerhalb der Sekundarschule B, E und P kann einmal eine Klasse wieder holt werden, wenn eine günstige Entwicklungsprognose besteht. Repetierende der Sekundarschule E und P beginnen die Klasse im Provisorium.
 
 9
 
 413.412
-§ 47
-Repetition der Sekundarschule B, E und P
-1
-Innerhalb der Sekundarschule B, E und P kann einmal eine Klasse wiederholt werden, wenn eine günstige Entwicklungsprognose besteht. Repetierende der Sekundarschule E und P beginnen die Klasse im Provisorium.
 2
+
 Schüler und Schülerinnen der zweiten Klasse der Sekundarschule P, die
 die Promotionsbedingungen am Ende des zweiten Semesters erstmals nicht
 erfüllen, können die zweite Klasse der Sekundarschule P bei günstiger Entwicklungsprognose wiederholen. Ist eine Repetition nicht möglich, treten
@@ -562,19 +560,21 @@ Empfehlungsbedingungen von der Sekundarschule B in die Sekundarschule E
 Schüler und Schülerinnen der Sekundarschule B können nach der ersten
 und zweiten Klasse für den Übertritt in die Sekundarschule E empfohlen
 werden, wenn die Gesamtbeurteilung dem Anforderungsprofil entspricht.
-10
-
-413.412
 2
-
 Folgende Bedingungen müssen erfüllt sein:
 a)
 Die Notensumme in den Kernfächern muss im Zeitraum von Anfang
 Schuljahr bis Ende drittes Quartal (Mai) wenigstens 31 betragen.
+
+10
+
+413.412
 b)
+
 Die Lernziele im Arbeits- und Lernverhalten müssen mit „trifft zu“
 oder „trifft in hohem Masse zu“ beurteilt sein. Abweichungen von
 dieser Bedingung müssen begründet sein.
+
 § 52
 
 Empfehlungsbedingungen von der Sekundarschule E in die Sekundarschule P
@@ -595,22 +595,10 @@ dieser Bedingung müssen begründet sein.
 In Ausnahmefällen kann ein Übertritt von der zweiten Klasse der Sekundarschule E in die zweite Klasse der Sekundarschule P auf Empfehlung der
 Klassenlehrperson bzw. der Klassenkonferenz erfolgen. Die Schulleitung
 der aufnehmenden Schule entscheidet über die Aufnahme.
-§ 53
+§ 53*
 
-Empfehlungsbedingungen von der Sekundarschule K in die Sekundarschule B
-1
-Schüler und Schülerinnen der Sekundarschule K können nach der ersten
-und zweiten Klasse der Sekundarschule K in die Sekundarschule B übertreten, wenn die Gesamtbeurteilung dem Anforderungsprofil entspricht.
-2
-Folgende Bedingungen müssen erfüllt sein:
-a)
-Die fachlichen Leistungen müssen im Zeitraum von Anfang Schuljahr
-bis Ende drittes Quartal (Mai) eine gute bis sehr gute Beurteilung
-beinhalten.
-b)
-Die Lernziele im Arbeits- und Lernverhalten müssen mit „trifft zu“
-oder „trifft in hohem Masse zu“ beurteilt sein. Abweichungen von
-dieser Bedingung müssen begründet sein.
+…
+
 § 54
 Antragsverfahren
 1
@@ -623,14 +611,8 @@ bzw. der Schülerin ein zusätzliches Standortgespräch. Die Schulleitung entsch
 § 55
 Spezieller Förderbedarf (§ 36 VSG)
 1
-Schüler und Schülerinnen mit speziellem Förderbedarf erhalten in
-Fächern, in denen sie die Lernziele gemäss Lehrplan erfüllen, eine Note.
-
-11
-
-413.412
+Schüler und Schülerinnen mit speziellem Förderbedarf erhalten in Fächern, in denen sie die Lernziele gemäss Lehrplan erfüllen, eine Note.
 2
-
 In Fächern, in denen individuelle Lernziele festgelegt worden sind, erfolgt im Zeugnis der Eintrag „nach individuellen Lernzielen“. Die Leistungen in diesen Fächern werden in einem Lernbericht dokumentiert.
 3
 Die verantwortlichen Lehrpersonen besprechen die Ziele der Förderplanung mit den Erziehungsberechtigten.
@@ -644,14 +626,19 @@ unterstützenden Massnahmen in Deutsch als Zweitsprache entsprechend
 angepasste individuelle Lernziele mittels einer Förderplanung festgelegt.
 2
 Im Zeugnis erfolgt im entsprechenden Fach der Eintrag „nach individuellen Lernzielen“. Die Leistungen in diesen Fächern werden in einem Lernbericht dokumentiert.
+11
+
+413.412
 3
+
 In der Sekundarschule werden fremdsprachige Schüler und Schülerinnen
 ohne Deutschkenntnisse im ersten Jahr der unterstützenden Massnahmen
 von der Promotion ausgenommen.
 § 57
-Regionale Kleinklassen (§ 36 Abs. 2 Bst. f VSG)
+Zeitlich befristete Spezialangebote (§ 36septies ff. VSG)*
 1
-Schüler und Schülerinnen mit speziellem Förderbedarf, die zeitlich befristet in regionalen Kleinklassen geschult werden, erhalten in Fächern, in denen sie die Lernziele gemäss Lehrplan erfüllen, eine Note.
+Schüler und Schülerinnen mit speziellem Förderbedarf, die in einem zeitlich befristeten Spezialangebot geschult werden, erhalten in Fächern, in
+denen sie die Lernziele gemäss Lehrplan erfüllen, eine Note.*
 2
 In Fächern, in denen individuelle Lernziele festgelegt worden sind, erfolgt im Zeugnis der Eintrag „nach individuellen Lernzielen“. Die Leistungen werden in einem Lernbericht dokumentiert.
 § 58
@@ -660,8 +647,9 @@ Besondere Begabung (§ 36 Abs. 1 Bst. a VSG)
 Für Schüler und Schülerinnen, die während längerer Zeit herausragende
 Leistungen erbringen, können erweiterte individuelle Lernziele im entsprechenden Begabungsbereich festgelegt werden. Die verantwortliche Lehrperson bespricht die Förderplanung mit den Erziehungsberechtigten.
 2
-Im Zeugnis erfolgt der Eintrag im entsprechenden Fach mit einer Note
-gemäss den Lernzielen des Lehrplans und der Bemerkung „nach erweiterten individuellen Lernzielen“. Die Leistungen im entsprechenden Fach werden zusätzlich mit einem Lernbericht dokumentiert.
+Im Zeugnis erfolgt der Eintrag im entsprechenden Fach mit einer Note gemäss den Lernzielen des Lehrplans und der Bemerkung „nach erweiterten
+individuellen Lernzielen“. Die Leistungen im entsprechenden Fach werden
+zusätzlich mit einem Lernbericht dokumentiert.
 3
 Aufgrund eines schriftlichen Berichts und der Empfehlung der verantwortlichen Lehrperson können Beschleunigungsmassnahmen festgelegt
 werden. Das Departement entscheidet auf Antrag der Schulleitung.
@@ -675,42 +663,196 @@ Schüler und Schülerinnen mit einer sonderpädagogischen Massnahme erhalten im 
 Mitteilungen über die Leistungen erfolgen durch Lernbericht.
 3
 Bei besonderen Verhältnissen werden die Leistungen gemäss den Lernzielen des Lehrplans im Zeugnis mit Noten bewertet.
-12
 
 7. Rechtspflege
-
-413.412
-
 § 60
 Beschwerde
 1
 Gegen Verfügungen gestützt auf dieses Reglement kann innert 10 Tagen
 schriftlich und begründet beim Departement für Bildung und Kultur Beschwerde eingereicht werden.
 
+12
+
+413.412
+
 8. Übergangs- und Schlussbestimmungen
+
 § 61
 Übergangsbestimmungen
 1
-Das Laufbahnreglement vom 12. Juli 2010 1) und das Reglement zum Übertritt von der Primarstufe in die Sekundarstufe I vom 19. Dezember 2008 2)
-gelten im Schuljahr 2016/2017 noch für die sechste Klasse der Primarschule.
-Beschluss Departement für Bildung und Kultur vom 18. März 2016.
-Inkrafttreten am 1. August 2016.
-Publiziert im Amtsblatt vom 1. April 2016.
-
-1)
-2)
-
-BGS 413.412.
-BGS 413.451.
+Der Solothurnische Lehrplan und die dazu passende Lektionentafel sind
+für den Kindergarten und die Primarschule sowie für die erste Klasse der
+Sekundarschule ab dem Schuljahr 2018/2019 verbindlich, für die zweite
+Klasse der Sekundarschule ab dem Schuljahr 2019/2020 und für die dritte
+Klasse der Sekundarschule ab dem Schuljahr 2020/2021.*
+2
+Für die auslaufenden Sekundarschulen K gelten die Bestimmungen des
+Laufbahnreglements in der Fassung vom 18. März 2016. *
 
 13
 
 413.412
-Anhänge 1)
-Anhang 1 2) zu § 4 Abs atz 3
+* Änderungstabelle - Nach Beschluss
+Beschluss
+06.07.2018
+06.07.2018
+06.07.2018
+06.07.2018
+06.07.2018
+06.07.2018
+06.07.2018
+06.07.2018
+
+Inkrafttreten
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+
+Element
+§ 15 Abs. 1
+§ 19 Abs. 1, a)
+§ 26 Abs. 1
+§ 31 Abs. 1
+§ 41 Abs. 1, a)
+§ 44
+§ 53
+§ 57
+
+06.07.2018
+06.07.2018
+06.07.2018
+06.07.2018
+
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+
+§ 57 Abs. 1
+§ 61 Abs. 1
+§ 61 Abs. 2
+Anhang 1
+
+14
+
+Änderung
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+Sachüberschrift
+geändert
+geändert
+geändert
+eingefügt
+Name und Inhalt geändert
+
+GS Fundstelle
+GS 2018, 16
+GS 2018, 16
+GS 2018, 16
+GS 2018, 16
+GS 2018, 16
+GS 2018, 16
+GS 2018, 16
+GS 2018, 16
+GS 2018, 16
+GS 2018, 16
+GS 2018, 16
+GS 2018, 16
+
+413.412
+* Änderungstabelle - Nach Artikel
+Element
+§ 15 Abs. 1
+§ 19 Abs. 1, a)
+§ 26 Abs. 1
+§ 31 Abs. 1
+§ 41 Abs. 1, a)
+§ 44
+§ 53
+§ 57
+
+Beschluss
+06.07.2018
+06.07.2018
+06.07.2018
+06.07.2018
+06.07.2018
+06.07.2018
+06.07.2018
+06.07.2018
+
+Inkrafttreten
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+
+§ 57 Abs. 1
+§ 61 Abs. 1
+§ 61 Abs. 2
+Anhang 1
+
+06.07.2018
+06.07.2018
+06.07.2018
+06.07.2018
+
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+
+Änderung
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+Sachüberschrift
+geändert
+geändert
+geändert
+eingefügt
+Name und Inhalt geändert
+
+GS Fundstelle
+GS 2018, 16
+GS 2018, 16
+GS 2018, 16
+GS 2018, 16
+GS 2018, 16
+GS 2018, 16
+GS 2018, 16
+GS 2018, 16
+GS 2018, 16
+GS 2018, 16
+GS 2018, 16
+GS 2018, 16
+
+15
+
+413.412
+Anhänge1)
+Anhang 12) zu § 4 Absatz 3
 Lernziele zum Arbeits-, Lern- und Sozialverhalten
-Lernziele zum Arbeits - und Lern- Lernziele zum S ozialv erhalten
-v erhalten
+Lernziele zum Arbeits- und Lern- Lernziele zum Sozialverhalten
+verhalten
 Erscheint pünktlich und ordnungsgemäss zum Unterricht
 Beteiligt sich aktiv am Unterricht
 Arbeitet konzentriert und ausdauernd
@@ -725,20 +867,18 @@ Begegnet den Lehrpersonen respektvoll
 Begegnet den Mitschülerinnen und
 Mitschülern respektvoll
 
-Anhang 2 3) zu § 15 Abs atz 2
+Anhang 23) zu § 15 Absatz 2
 Primarschule
 Benotete Fächer
-Deutsche Sprache inkl. Schreiben
-Sachunterricht
-Musik
-Zeichnen
-Werken
-Französische Sprache
+Deutsch
+Französisch
 Mathematik
-Turnen
+Natur, Mensch, Gesellschaft
+Gestalten
+Musik
+Bewegung und Sport
 
-Klas s e
-4.
+Klasse
 4.
 4.
 4.
@@ -753,28 +893,27 @@ ________________
 2)
 3)
 
-Anhänge Fassung vom 18. März 2016.
-Anhang 1 Fassung vom 18. März 2016.
-Anhang 2 Fassung vom 18. März 2016.
+Anhänge Fassung vom 6. Juli 2018.
+Anhang 1 Fassung vom 6. Juli 2018.
+Anhang 2 Fassung vom 6. Juli 2018.
 
 1
 
 413.412
-Anhang 2a 1) zu § 15 Abs atz 3
+Anhang 2a1) zu § 15 Absatz 3
 Primarschule
 Benotete Fächer
 
-Klas s e
+Klasse
 
-Deutsche Sprache inkl. Schreiben
-Sachunterricht
-Musik
-Zeichnen
-Werken
-Französische Sprache
-Englische Sprache
+Deutsch
+Französisch
+Englisch
 Mathematik
-Turnen
+Natur, Mensch, Gesellschaft
+Gestalten
+Musik
+Bewegung und Sport
 
 5./6.
 5./6.
@@ -784,31 +923,30 @@ Turnen
 5./6.
 5./6.
 5./6.
-5./6.
 
-Anhang 3 2) zu den §§ 10, 40, 41 und 44 Abs atz 2
+Anhang 32) zu den §§ 10, 40
 Sekundarschule B und E
-Prom otions fächer
+Promotionsfächer
 Kernfächer
 
-Klas s e Erw eiterungs fächer
+Klasse Erweiterungsfächer
 
-Klas s e
+Klasse
 
-Deutsche Sprache
-Französische Sprache
-
-1.-3.
-1.-3.
+Deutsch
+Französisch
 
 1.-3.
+1.-3.
+
+1./2.
 2./3.
 
-Englische Sprache
+Englisch
 Mathematik
-Naturlehre
-Geschichte/ Staatskunde/
-Geografie
+Natur und Technik
+Geografie, Geschichte/
+Staatskunde
 
 1.-3.
 1.-3.
@@ -816,16 +954,12 @@ Geografie
 1.-3.
 
 Bildnerisches Gestalten
-Hauswirtschaft/Lebensgestaltung
+Hauswirtschaft: Wirtschaft,
+Arbeit, Haushalt
 Informatische Bildung
 Musik
-Sport
+Bewegung und Sport
 Technisches Gestalten
-Technisches Gestalten/
-Geometrisch-technisches
-Zeichnen
-
-3.
 
 ________________
 
@@ -834,8 +968,8 @@ ________________
 
 2
 
-Anhang 2a Fassung vom 18. März 2016.
-Anhang 3 Fassung vom 18. März 2016.
+Anhang 2a Fassung vom 6. Juli 2018.
+Anhang 3 Fassung vom 6. Juli 2018.
 
 1.-3.
 1.-3.
@@ -843,126 +977,60 @@ Anhang 3 Fassung vom 18. März 2016.
 1./2.
 
 413.412
-Keine Prom otions -, aber benotete Fächer
-
-Klas s e
-
+Keine Promotions-, aber benotete Fächer
+(Wahlfächer)
 Musik/Chor
 Technisches Gestalten/Bildnerisches Gestalten
+Italienisch
 
+Klasse
+1.-3.
 2./3.
-2./3.
-
-Italienische Sprache
-
 2./3.
 
 Im Zeugnis wird eine Note eingetragen.
 
-Keine Prom otions fächer und nicht benotete Fächer
+Keine Promotionsfächer und nicht benotete Fächer
 
-Klas s e
+Klasse
 
-Berufsorientierung
-Erweiterte Erziehungsanliegen/Selbstgesteuertes Arbeiten
-Selbstgesteuertes Arbeiten
+Berufsorientierung/Erweiterte Erziehungsanliegen
+Selbstgesteuertes Arbeiten/Projektarbeit
 
-1./2.
 1./2.
 3.
 
 Im Zeugnis wird der Vermerk „besucht“ eingetragen.
-Sekundarschule K
-
-Benotete Fächer
-Pflichtfächer
-
-Klas s e Wahlfächer
-
-Klas s e
-
-Sprachen (mit F und E)/
-Sachunterricht
-Mathematik/Geometrischtechnisches Zeichnen
-
-1.-3.
-
-Musik/Chor
-
-1.-3.
-
-1.-3.
-
-1.-3.
-
-Hauswirtschaft/ Lebensgestaltung
-Technisches Gestalten
-
-1.-3.
-
-Technisches Gestalten/
-Bildnerisches Gestalten
-Italienische Sprache
-
-Bildnerisches Gestalten
-
-1.-3.
-
-Musik
-
-1.-3.
-
-Sport
-
-1.-3.
-
-Informatische Bildung
-
-1.-3.
-
-1.-3.
-
-1.-3.
 
 3
 
 413.412
-Nicht benotete Fächer
 
-Klas s e
-
-Berufsorientierung/Kommunikation/Persönlichkeitsbildung
-Erweiterte Erziehungsanliegen/Selbstgesteuertes Arbeiten
-
-1.-3.
-1.-3.
-
-Im Zeugnis wird der Vermerk „besucht“ eingetragen.
-
-Anhang 4 1) zu den §§ 10, 40, 42 Abs atz 1
+Anhang 41) zu den §§ 10, 40
 Sekundarschule P
 
-Prom otions fächer
+Promotionsfächer
 Pflichtfächer
 
-Klas s e Wahlpflichtfächer
+Klasse Wahlpflichtfächer
 
-Klas s e
+Klasse
 
-Deutsche Sprache
-Französische Sprache
-Englische Sprache
+Deutsch
+Französisch
+Englisch
 Mathematik
 Biologie
 Chemie
-Geschichte/Staatskunde
 Geografie
-Hauswirtschaft/Lebensgestaltung
-Technisches Gestalten
-Bildnerisches Gestalten
-Musik
-Sport
+Geschichte/Staatskunde
+Hauswirtschaft: Wirtschaft,
+Arbeit, Haushalt
 Informatische Bildung
+Bildnerisches Gestalten
+Technisches Gestalten
+Musik
+Bewegung und Sport
 
 1./2.
 1./2.
@@ -979,7 +1047,7 @@ Informatische Bildung
 
 1.
 1./2.
-1./2.
+1.
 1./2.
 1./2.
 
@@ -989,7 +1057,7 @@ ________________
 
 4
 
-Anhang 4 Fassung vom 18. März 2016.
+Anhang 4 Fassung vom 6. Juli 2018.
 
 Latein
 Wissenschaft und Technik
