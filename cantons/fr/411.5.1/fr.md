@@ -1,752 +1,859 @@
 ---
 jurisdiction: "FR"
 number: "411.5.1"
-title: "Gesetz über den Sonderschulunterricht"
+title: "Gesetz über die Sonderpädagogik"
 lang: "fr"
-version: "2003-01-01"
-source: "https://www.lexfind.ch/tolv/20149/fr"
+version: "2018-08-01"
+source: "https://www.lexfind.ch/tolv/20150/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4633"
 format: "pdf"
 ---
 
 411.5.1
-Loi sur l'enseignement spécialisé (LES)
-du 22.09.1994 (version entrée en vigueur le 01.01.2003)
+Loi sur la pédagogie spécialisée (LPS)
+du 11.10.2017 (version entrée en vigueur le 01.08.2018)
 
 Le Grand Conseil du canton de Fribourg
-Vu l'article 20 al. 3 de la loi du 23 mai 1985 sur l'école enfantine, l'école
-primaire et l'école du cycle d'orientation (loi scolaire);
-Vu le message du Conseil d'Etat du 14 mars 1994;
+Vu l'accord intercantonal du 25 octobre 2007 sur la collaboration dans le
+domaine de la pédagogie spécialisée;
+Vu l'article 64 de la Constitution du canton de Fribourg du 16 mai 2004;
+Vu la loi du 9 septembre 2014 sur la scolarité obligatoire (loi scolaire, LS);
+Vu le message 2015-DICS-37 du Conseil d'Etat du 28 novembre 2016;
 Sur la proposition de cette autorité,
 
 Décrète:
 1
+1.1
 
 Dispositions générales
+Objets et principes de base
 
 Art. 1
-Objet de la loi
+Objets
 1
-La présente loi régit l'organisation, le fonctionnement et la surveillance de
-l'enseignement spécialisé.
+La présente loi définit l'offre en matière de pédagogie spécialisée et détermine les modalités de sa mise en œuvre, qui reposent sur le concept canto nal pour la pédagogie spécialisée.
 2
-L'enseignement spécialisé désigne l'ensemble des mesures spécifiques, de
-nature non médicale, coordonnées entre elles et avec les mesures thérapeutiques, que nécessitent l'éducation et l'instruction des enfants souffrant d'un
-handicap physique, psychique ou mental, ou présentant un comportement
-gravement perturbé, et qui ne peuvent fréquenter l'école ordinaire.
-3
-Les enfants handicapés ou au comportement perturbé qui peuvent fréquenter l'école ordinaire relèvent de la loi scolaire.
+Elle règle, en complément de la législation fédérale, intercantonale et cantonale existante, l'action de l'Etat et des communes en la matière.
 Art. 2
-Buts de l'enseignement spécialisé
+Buts de la pédagogie spécialisée
 1
-Outre les buts mentionnés à l'article 3 de la loi scolaire du 23 mai 1985,
-l'enseignement spécialisé a pour buts spécifiques de favoriser, en fonction
-des aptitudes et des besoins particuliers de l'enfant, le développement de sa
-personnalité, son autonomie et la meilleure intégration sociale et professionnelle possible.
-Art. 3
-Scolarité obligatoire
-1
-L'enseignement spécialisé est obligatoire pour les élèves désignés à l'ar ticle premier al. 2 de la présente loi qui ont leur domicile ou leur résidence
-habituelle sur le territoire du canton.
+La pédagogie spécialisée vise à favoriser l'autonomie, l'acquisition de
+connaissances, le développement de la personnalité et l'ouverture à autrui
+des enfants et des élèves présentant des besoins éducatifs particuliers, en
+vue de leur meilleure participation sociale et professionnelle possible.
+2
+Elle concourt à la meilleure adaptation possible du contexte de prise en
+charge et de scolarisation.
+3
+Elle contribue à la valorisation et au développement des compétences de
+l'ensemble des professionnel-le-s du système public de formation au service
+des enfants et des élèves.
 1
 
 411.5.1
 
-Enseignement spécialisé – L
+Pédagogie spécialisée – L
+
+Art. 3
+Principes de base
+1
+Les principes de base de la présente loi sont les suivants:
+a) la pédagogie spécialisée fait partie du mandat public de formation au
+sens de l'accord intercantonal sur la collaboration dans le domaine de
+la pédagogie spécialisée (ci-après: l'accord intercantonal), de la légis lation sur la scolarité obligatoire et de la législation sur l'enseignement
+secondaire supérieur; l'école ordinaire et les institutions de pédagogie
+spécialisée concourent à la réalisation de ce mandat;
+b) les solutions de scolarisation intégrative ainsi que la proximité des
+prestations avec le lieu de scolarisation sont privilégiées, cela dans le
+respect de l'intérêt, du bien-être et des possibilités de développement
+de l'élève concerné-e et compte tenu de l'environnement et de l'organisation scolaires ainsi que de la coordination avec l'ensemble des autres
+mesures; le principe de proportionnalité prévaut;
+c) le principe de gratuité prévaut dans le domaine de la pédagogie spécialisée; cependant, une participation financière peut être exigée des
+parents ou de l'élève majeur-e conformément à l'article 42;
+d) les parents, ainsi que l'élève en fonction de son âge et de sa maturité,
+sont associés à la procédure relative à l'attribution de prestations de
+pédagogie spécialisée ainsi qu'à leur suivi; l'accord des parents est nécessaire pour une prise en charge à caractère résidentiel.
+Art. 4
+Définitions
+1
+En période préscolaire, la présente loi utilise le terme «enfant» et en pé riodes scolaire et postscolaire, le terme «élève».
+2
+Sont considérées comme parents, au sens de la présente loi, les personnes
+ou la personne qui exercent, directement ou par représentation, l'autorité pa rentale à l'égard d'un ou d'une enfant, ou d'un ou d'une élève.
+1.2
+
+Offre de pédagogie spécialisée et transports scolaires
+
+Art. 5
+Période préscolaire
+1
+L'ensemble des mesures s'adressent aux enfants en âge préscolaire, en
+principe de leur naissance à l'âge d'entrée effective dans la scolarité obligatoire.
+
 2
 
-La scolarité obligatoire dure neuf ans et commence à l'âge de 6 ans révolus, à la date fixée par le Conseil d'Etat.
-3
-Des dérogations à la durée de la scolarisation et à l'âge d'entrée peuvent
-être octroyées lorsque des circonstances spéciales le justifient.
-Art. 4
-Scolarité facultative
-1
-Les enfants d'âge préscolaires, dès 4 ans, et les mineurs ayant achevé leur
-scolarité obligatoire bénéficient également de l'enseignement spécialisé si
-leur état l'exige et si les parents en font la demande.
-Art. 5
-Formes de l'enseignement spécialisé – Principe
-1
-L'enseignement spécialisé est dispensé dans des classes spéciales, en internat ou en externat, ou à domicile.
+411.5.1
+
+Pédagogie spécialisée – L
 2
+
+L'offre couvre les prestations suivantes:
+a) l'éducation précoce spécialisée, qui s'adresse aux enfants dont il est
+établi qu'ils sont en situation de handicap, présentent un retard du développement ou dont le développement est limité ou compromis par
+des facteurs de risque personnels ou environnementaux; elle consiste
+en l'évaluation des besoins spécifiques de l'enfant, le soutien préventif
+et éducatif et une stimulation adéquate dans le contexte familial de
+l'enfant ainsi que le soutien et le conseil aux parents et aux autres in tervenants et intervenantes;
+b) la logopédie, qui s'adresse aux enfants qui présentent des difficultés de
+langage et de communication, consiste en la prévention et l'évaluation
+des troubles du langage et de la communication, la conduite de
+consultations et de thérapies individuelles ou en groupe et le conseil
+aux parents et aux autres intervenants et intervenantes;
+c) la psychomotricité, qui s'adresse aux enfants qui présentent des
+troubles de l'interaction entre les domaines de développement de la
+perception, de la pensée et du comportement, ainsi que de leur expression sur le plan corporel, consiste en l'évaluation de ces troubles, la
+conduite de thérapies individuelles ou en groupe et le conseil aux parents et aux autres intervenants et intervenantes.
+3
+Les mesures de l'éducation précoce spécialisée sont dispensées sous forme
+de mesures d'aide ordinaires de pédagogie spécialisée (MAO) ou de mesures d'aide renforcées de pédagogie spécialisée (MAR). Dans des cas parti culiers, ces mesures peuvent être dispensées au maximum deux ans dès l'entrée effective dans la scolarité obligatoire.
+4
+Les mesures de logopédie et de psychomotricité, dispensées sous forme de
+mesures pédago-thérapeutiques, s'adressent aux enfants de leur naissance
+jusqu'au terme de la première année de l'école obligatoire (1H).
+5
+Dans des cas particuliers, les mesures de logopédie dispensées par des
+prestataires indépendants agréés peuvent être prolongées au-delà de la 1H.
+6
 Le Conseil d'Etat édicte les dispositions d'exécution nécessaires.
 Art. 6
-Formes de l'enseignement spécialisé – En classe spéciale
+Période scolaire
 1
-La classe spéciale accueille les élèves qui ne peuvent fréquenter l'école or dinaire.
-2
-Les élèves y reçoivent une éducation et une instruction appropriées.
+Les élèves avec des besoins éducatifs particuliers sont en principe scolari sés à l'école ordinaire. Lorsque existe une entrave aux possibilités de déve loppement de l'élève concerné-e ou que l'environnement et l'organisation
+scolaires ne permettent pas une scolarisation à l'école ordinaire sans l'enga gement de ressources disproportionnées pour répondre aux besoins de
+l'élève, celui-ci ou celle-ci est scolarisé-e dans une institution de pédagogie
+spécialisée la mieux adaptée à ses besoins.
+
 3
-La classe spéciale peut relever d'une institution privée ou dépendre d'une
-ou de plusieurs communes.
+
+411.5.1
+
+Pédagogie spécialisée – L
+2
+
+Dans le cadre de l'école ordinaire, l'offre couvre les prestations suivantes:
+a) l'offre de base, qui inclut les mesures d'aide ordinaires de pédagogie
+spécialisée (MAO) et les mesures d'aide renforcées de pédagogie spécialisée (MAR);
+b) les mesures de logopédie, de psychologie et de psychomotricité, appelées mesures pédago-thérapeutiques;
+c) les soutiens spécialisés dispensés par des centres de ressources notamment pour les handicaps visuels ou auditifs (MAR);
+d) l'accompagnement d'un ou d'une élève par un ou une auxiliaire de vie
+dans le soutien non pédagogique (MAR).
+3
+Dans le cadre des institutions de pédagogie spécialisée, l'offre couvre les
+prestations suivantes:
+a) les mesures d'aide renforcées de pédagogie spécialisée (MAR);
+b) les mesures de logopédie, de psychologie et de psychomotricité, appelées mesures pédago-thérapeutiques;
+c) la prise en charge à caractère résidentiel ou en structure de jour.
+4
+Les mesures de logopédie, de psychologie et de psychomotricité dispen sées sous forme de mesures pédago-thérapeutiques ne relèvent pas de mesures d'aide ordinaires de pédagogie spécialisée (MAO) ni de mesures d'aide
+renforcées de pédagogie spécialisée (MAR).
+5
+Le Conseil d'Etat édicte les dispositions d'exécution nécessaires.
 Art. 7
-Formes de l'enseignement spécialisé – A domicile
+Période postscolaire
 1
-Les parents ont le droit de dispenser ou de faire dispenser à leurs enfants
-un enseignements à domicile.
+Les voies de formation du degré secondaire 2 et de formation professionnelle initiale sont ouvertes aux élèves présentant des besoins éducatifs particuliers s'ils en remplissent les conditions ordinaires d'accès.
 2
-L'enseignement à domicile est soumis à l'autorisation de la Direction compétente en matière d'enseignement obligatoire 1) (ci-après: la Direction) et
-placé sous sa surveillance.
+Les mesures offertes en période postscolaire visent à une autonomie maxi male de l'élève ainsi qu'à son intégration future dans le monde du travail.
+Elles peuvent consister notamment en conseils en orientation professionnelle, en prolongation de scolarisation en institution de pédagogie spécialisée (MAR) ou en mesures pédago-thérapeutiques de logopédie et de psychomotricité.
 3
-L'autorisation est accordée si les parents ou les précepteurs sont en mesure
-d'assurer à l'enfant une instruction et une éducation appropriées.
-4
-L'autorisation est retirée si les conditions d'octroi ne sont plus remplies.
+Le Conseil d'Etat édicte les dispositions d'exécution nécessaires.
 Art. 8
-Gratuité
+Conditions-cadre en matière de transports scolaires
 1
-La fréquentation des classes spéciales, les transports, les moyens d'enseignement et les fournitures scolaires sont gratuits.
-
-1)
-
-Actuellement: Direction de l'instruction publique, de la culture et du sport.
-
-2
+Le Conseil d'Etat fixe les conditions-cadre d'organisation et de remboursement des prestations de transports nécessaires à la fréquentation d'une institution de pédagogie spécialisée.
+4
 
 411.5.1
 
-Enseignement spécialisé – L
+Pédagogie spécialisée – L
 2
 
-Les communes et les institutions spécialisées peuvent percevoir auprès des
-parents un montant couvrant tout ou partie des frais de certaines manifestations, prestations ou services particuliers.
+Les frais de transports nécessaires à la fréquentation des institutions de pédagogie spécialisée sont pris en charge par l'Etat à raison de 45 % et par les
+communes à raison de 55 %.
+1.3
+
+Autorités
+
 Art. 9
-Lieu de fréquentation de l'école
+Conseil d'Etat
 1
-Les élèves fréquentent la classe spéciale, adaptée à leurs besoins, la plus
-proche de leur domicile, sans égard au cercle scolaire au sens de la loi scolaire.
+Le Conseil d'Etat exerce la haute surveillance en matière de pédagogie
+spécialisée.
 2
-L'inspecteur de l'enseignement spécialisé (ci-après: l'inspecteur) peut, pour
-des raisons de langue, autoriser un élève à fréquenter une autre classe spéciale.
+Il exerce les compétences que lui confère la législation sur la pédagogie
+spécialisée.
 3
-L'inspecteur peut, dans d'autres cas, autoriser ou obliger un élève à fréquenter une autre institution ou une autre classe spéciale si l'intérêt de cet
-élève le commande.
+Il édicte les dispositions d'exécution nécessaires. Il peut déléguer cette
+compétence à la Direction en charge de la pédagogie spécialisée dans des
+domaines particuliers.
 4
-La décision est prise après audition des parents, du maître ou de l'équipe
-éducative; elle indique quelle institution ou quelle classe doit accueillir
-l'élève.
-2
-
-Organisation et fonctionnement
-
+Il prend les mesures utiles pour favoriser la collaboration et la coordination intercantonales.
 Art. 10
-Organes
+Directions et services
 1
-Dans les classes spéciales dépendant de communes, les commissions de
-gestion tiennent lieu de commissions scolaires et en ont les attributions.
+La Direction en charge de l'éducation précoce spécialisée, de l'enseigne ment obligatoire et du secondaire du deuxième degré 1) (ci-après: la Direction) est l'autorité compétente en matière de pédagogie spécialisée.
 2
-Dans les classes spéciales dépendant d'institutions privées, les compétences dévolues par la loi scolaire aux commissions scolaires sont exercées
-par les organes désignés par leurs statuts.
+Toutefois, pour la formation professionnelle initiale, la Direction en charge
+de la formation professionnelle 2) est l'autorité compétente en matière de pédagogie spécialisée.
 3
-La représentation des parents et des maîtres doit être assurée de façon appropriée.
+Pour exécuter leurs tâches, les Directions disposent de services.
+4
+La Direction assume la fonction de bureau cantonal de liaison pour toutes
+les questions relatives au domaine de la pédagogie spécialisée au sens de
+l'article 10 de l'accord intercantonal.
 Art. 11
-Congé hebdomadaire
+Inspectorat
 1
-Durant la préscolarité et la scolarité obligatoire, les élèves ont congé trois
-demi-jours par semaine, outre le dimanche et les jours légalement fériés.
+Le canton est divisé en arrondissements fixés par le Conseil d'Etat pour
+l'inspection des institutions de pédagogie spécialisée.
 2
-Les élèves qui fréquentent une institution spécialisée au-delà de la scolarité obligatoire ont congé deux demi-jours par semaine, outre le dimanche et
-les jours légalement fériés.
-3
-Les commissions de gestion ou l'organe directeur sont compétents pour octroyer, lorsque la nature du handicap de l'élève l'exige, des dérogations au
-nombre de jours de congé hebdomadaire.
-
-3
-
-411.5.1
-
-Enseignement spécialisé – L
-
-Art. 12
-Objectifs pédagogiques et éducatifs
-1
-Le maître ou l'équipe éducative fixe périodiquement, après consultation de
-l'équipe thérapeutique, pour chaque élève, en fonction de ses capacités, les
-objectifs éducatifs et pédagogiques à atteindre et, par branche, le nombre de
-leçons hebdomadaires à lui attribuer.
-2
-Ils tiennent compte, dans la mesure du possible, des plans d'études et des
-directives élaborées par la Direction.
-Art. 13
-Enseignement religieux et enseignement biblique
-1
-Durant la scolarité obligatoire, l'horaire hebdomadaire comprend un temps
-mis à la disposition des Eglises reconnues pour leur enseignement religieux.
-Les Eglises reconnues ont le droit d'utiliser à cet effet les locaux scolaires.
-2
-Durant la scolarité obligatoire, les élèves reçoivent également un enseignement biblique dont le contenu est fixé par les Eglises reconnues.
-3
-Les parents peuvent, sans indication de motifs, déclarer par écrit que leurs
-enfants ne suivent pas les cours d'enseignement religieux ni les cours d'en seignement biblique.
-4
-Les prérogatives accordées par la législation spéciale à d'autres commu nautés religieuses sont réservées.
-Art. 14
-Création, réunion, division et suppression de classes
-1
-La Direction décide de la création, de la réunion, de la division et de la
-suppression de classes, dans les communes, sur le préavis des commissions
-de gestion, et, dans les institutions spécialisées reconnues, sur le préavis de
-l'organe directeur de celles-ci.
-2
-Elle décide également de la dotation en personnel pédagogique et psychopédagogique.
-Art. 15
-Aménagements des locaux
-1
-Les salles de classes spéciales non attenantes à un home sont, dans la mesure du possible, intégrées dans les bâtiments scolaires ordinaires.
-Art. 16
-Renvoi à la loi scolaire
-1
-Les dispositions de la loi scolaire relatives à l'année scolaire (art. 21), aux
-congés spéciaux (art. 24) et à l'effectif des classes (art. 28) sont applicables
-par analogie.
-
-4
-
-411.5.1
-
-Enseignement spécialisé – L
-
-3
-
-Parents et élèves
-
-3.1
-
-Parents
-
-Art. 17
-Aide aux parents
-1
-Au besoin, l'Etat peut aider les parents en difficulté face au handicap de
-leur enfant par des mesures appropriées, collectives ou individuelles.
-2
-Il peut notamment participer, à titre subsidiaire, aux frais de conférences,
-rencontres, cours de formation organisés par des associations de parents
-d'élèves ou confier l'organisation de telles manifestations à un service social
-ou à une institution spécialisée.
-Art. 18
-Renvoi à la loi scolaire
-1
-Les dispositions de la loi scolaire relatives à la définition du terme «pa rents», à la collaboration entre les parents et l'école et à la violation des
-obligations scolaires (art. 30 à 32) sont applicables par analogie.
-3.2
-
-Elèves
-
-Art. 19
-Placements à l'intérieur du canton
-1
-Lorsqu'il semble qu'un enfant devrait fréquenter une classe spéciale, l'inspecteur s'entretient avec ses parents, le maître, les services auxiliaires ainsi
-que, au besoin, les médecins, afin d'arrêter une solution concertée.
-2
-Des stages d'observation ayant pour but de faciliter la décision de place ment dans une classe spéciale peuvent être organisés.
-3
-En cas de désaccord persistant, l'inspecteur tranche la difficulté dans l'inté rêt de l'enfant; un placement en internat requiert toutefois l'accord des pa rents.
-Art. 20
-Placements hors du canton
-1
-D'office ou à la demande des parents, l'inspecteur peut proposer un placement hors du canton. Ce placement n'intervient qu'en cas de nécessité.
-2
-Après avoir requis le préavis de la Direction, il transmet la proposition,
-pour décision, à la Direction chargée de l'intégration sociale des personnes
-handicapées 2).
-
+L'inspecteur ou l'inspectrice spécialisé-e est responsable, dans son arrondissement et dans le cadre des orientations décidées par les autorités cantonales, de la qualité du fonctionnement des institutions de pédagogie spécia lisée et de la formation qui y est dispensée ainsi que du conseil à l'école or dinaire dans ses aspects pédagogiques, didactiques et éducatifs spécialisés.
+1)
 2)
 
-Actuellement: Direction de la santé et des affaires sociales.
+Actuellement: Direction de l'instruction publique, de la culture et du sport.
+Actuellement: Direction de l'économie et de l'emploi.
 
 5
 
 411.5.1
 
-Enseignement spécialisé – L
-
-Art. 21
-Contrôle
-1
-Le maître ou l'équipe éducative informe les parents et l'inspecteur de l'évolution de l'élève qui suit un enseignement spécialisé.
-2
-S'il ressort de ces informations que l'état de fait déterminant au moment de
-la décision de placement s'est notablement modifié, l'inspecteur est tenu de
-réexaminer la situation.
-Art. 22
-Changement de classe ou d'école spéciale
-1
-Les connaissances scolaires, les aptitudes, le comportement et l'âge de
-l'élève déterminent le changement de classe ou d'école spéciale.
-2
-Sont compétents pour décider un changement:
-a) de classe: le maître ou la personne désignée comme responsable pédagogique, sur le préavis des équipes éducative et thérapeutique;
-b) d'école spéciale: l'inspecteur, conformément à la procédure prévue aux
-articles 19 et 20 de la présente loi.
-Art. 23
-Stages et classes de préformation professionnelle
-1
-Les stages et les classes de préformation professionnelle ont pour buts de
-faciliter le passage du milieu scolaire au monde du travail et de permettre
-l'accès à une formation professionnelle adaptée aux capacités de l'élève.
-2
-Les classes de préformation professionnelle accueillent, en principe de
-manière décentralisée, les élèves qui sont arrivés au terme de leur scolarité
-obligatoire. L'Etat encourage la création de telles classes.
+Pédagogie spécialisée – L
 3
-Lorsque les circonstances le justifient, l'inspecteur peut autoriser un élève
-à faire un stage dès la huitième année de scolarité.
-Art. 24
-Renvoi à la loi scolaire
-1
-Les dispositions de la loi scolaire relatives au droit de recevoir un ensei gnement (art. 33 al. 1, 3, 4 et 5) et aux élèves (art. 35, 36, 38, 40 à 42) sont
-applicables par analogie.
+
+L'inspecteur ou l'inspectrice spécialisé-e est soumis-e à la législation sur le
+personnel de l'Etat dans la mesure où la présente loi ou des dispositions
+d'exécution ne fixent pas de prescriptions particulières ou complémentaires.
 4
-
-Maîtres
-
-Art. 25
-Fonction
+L'inspecteur ou l'inspectrice spécialisé-e doit être titulaire d'un diplôme
+d'enseignement spécialisé reconnu par la Conférence suisse des directeurs
+cantonaux de l'instruction publique (ci-après: la CDIP) et être au bénéfice
+de plusieurs années d'expérience de l'enseignement spécialisé ainsi que
+d'une formation complémentaire adéquate.
+5
+Il ou elle accomplit sa mission conformément aux principes énoncés dans
+la présente loi et au descriptif de fonction approuvé par le Conseil d'Etat. Il
+ou elle fait partie de la Conférence des inspecteurs et inspectrices scolaires.
+Art. 12
+Direction des institutions de pédagogie spécialisée
 1
-Le maître exerce sa fonction conformément à l'article 43 de la loi scolaire.
+La direction d'une institution de pédagogie spécialisée exerce les compé tences d'une direction d'établissement pour les élèves qui la fréquentent.
+1.4
+
+Personnel de la pédagogie spécialisée
+
+Art. 13
+Formation initiale
+1
+La formation initiale du corps enseignant spécialisé et du personnel de la
+pédagogie spécialisée intervenant auprès des enfants et des élèves est défi nie dans le droit fédéral, les règlements de reconnaissance des diplômes de
+la CDIP ou par la Direction.
+Art. 14
+Engagement
+1
+Le corps enseignant spécialisé et les collaborateurs et collaboratrices pédagogiques spécialisés ainsi que les auxiliaires de vie intervenant à l'école ordinaire sont soumis à la législation sur le personnel de l'Etat dans la mesure
+où la présente loi ou des dispositions d'exécution ne fixent pas de prescriptions particulières ou complémentaires.
 2
-De plus, il collabore avec les services auxiliaires, les services pédagothéra peutiques, le médecin et le service pédopsychiatrique.
+Ils accomplissent leur mission conformément aux principes énoncés dans
+la présente loi et dans la loi scolaire ainsi qu'aux descriptifs de fonctions approuvés par le Conseil d'Etat.
+3
+La répartition des frais liés à l'engagement du corps enseignant spécialisé
+et des auxiliaires de vie est régie par les articles 66 et suivants de la loi sco laire.
 
 6
 
 411.5.1
 
-Enseignement spécialisé – L
+Pédagogie spécialisée – L
+4
 
-Art. 26
-Statut
-1
-Les maîtres qui enseignent dans une spéciale dont le support juridique est
-une personne morale de droit public sont soumis par analogie aux articles
-44 à 50 de la loi scolaire.
-2
-Les maîtres qui enseignent dans une classe spéciale dont le support juridique est une personne morale de droit privé sont soumis aux règles du code
-des obligations en matière de contrat de travail.
-3
-La Direction préavise l'engagement des maîtres par les personnes morales
-de droit privé. Les candidats doivent être titulaires d'une formation scienti fique et pédagogique adéquate. La Direction fixe les diplômes requis. Elle
-se prononce sur l'équivalence d'autres diplômes ou formations.
-Art. 27
-Renvoi à la loi scolaire
-1
-Les dispositions de la loi scolaire relatives à la consultation des maîtres
-(art. 51) et aux associations professionnelles (art. 52) sont applicables par
-analogie.
+Le corps enseignant spécialisé et le personnel de la pédagogie spécialisée
+engagés par les institutions de pédagogie spécialisée sont soumis à une
+convention collective de travail existante ou, à défaut, à la législation sur le
+personnel de l'Etat dans la mesure où la présente loi ou des dispositions
+d'exécution ne fixent pas de prescriptions particulières ou complémentaires.
+Ils accomplissent leur mission conformément aux principes énoncés dans la
+présente loi.
 5
-
-Services auxiliaires
-
-Art. 28
-
-Services de psychologie scolaire, de logopédie et de psychomotricité
+Le corps enseignant spécialisé, le personnel de la pédagogie spécialisée
+ainsi que les thérapeutes engagés par les institutions de pédagogie spécialisée doivent produire, lors de leur engagement, un extrait spécial de leur casier judiciaire, au sens de l'article 371a du code pénal suisse, ou, pour les
+ressortissants et ressortissantes étrangers, un document équivalent. Durant
+une période transitoire expirant le 31 décembre 2026, le candidat ou la can didate retenu-e doit produire en sus un extrait ordinaire de son casier judiciaire.
+Art. 15
+Autorisation d'enseigner
 1
-Les institutions spécialisées de droit privé et de droit public peuvent disposer de leurs propres services auxiliaires en matière de psychologie scolaire,
-de logopédie et de psychomotricité. Elles engagent le personnel qualifié nécessaire, sur le préavis de la Direction et de la Direction chargée de l'inté gration sociale des personnes handicapées 3).
+Lors de son engagement, l'enseignant ou l'enseignante spécialisé-e est
+mis-e au bénéfice d'une autorisation d'enseigner. Le contrat d'engagement
+vaut autorisation d'enseigner.
 2
-Elles collaborent entre elles et avec les services auxiliaires des communes,
-notamment en ce qui concerne l'engagement du personnel.
-3
-La Direction fixe, pour les psychologues, les logopédistes et les psycho motriciens, les diplômes requis. Elle se prononce sur l'équivalence d'autres
-diplômes ou formations.
-Art. 29
-Services médico-pédagogiques
+L'autorisation d'enseigner prend fin à l'échéance du contrat ou en cas de
+retrait quelle que soit l'autorité qui a prononcé la mesure.
+Art. 16
+Retrait de l'autorisation d'enseigner
 1
-Les institutions spécialisées collaborent avec des médecins expérimentés
-et peuvent avoir recours à un service pédopsychiatrique.
-
-3)
-
-Actuellement: Direction de la santé et des affaires sociales.
+L'autorisation d'enseigner peut être retirée temporairement ou définitive ment par la Direction lorsque l'enseignant ou l'enseignante spécialisé -e a
+commis des actes graves incompatibles avec la fonction ou susceptibles de
+porter gravement atteinte à la sécurité ou à la considération de l'école ou de
+l'institution de pédagogie spécialisée ou lorsqu'il ou elle n'est plus en mesure de remplir sa fonction en raison notamment de dépendances ou de
+troubles de la santé mentale.
+2
+L'autorisation d'enseigner ne peut être retirée qu'à la suite d'une procédure
+administrative conforme à la législation sur le personnel de l'Etat ou d'une
+démission résultant d'un motif mentionné à l'alinéa 1.
+3
+Le retrait de l'autorisation d'enseigner est communiqué à la CDIP, en vue
+d'une inscription sur la liste intercantonale des enseignants et enseignantes
+auxquels a été retiré le droit d'enseigner.
+4
+La procédure d'inscription et de radiation, les voies de droit et l'accès à la
+liste sont réglés par l'accord intercantonal sur la reconnaissance des di plômes de fin d'études.
 
 7
 
 411.5.1
 
-Enseignement spécialisé – L
+Pédagogie spécialisée – L
 
-Art. 30
-Services éducatifs itinérants
+1.5
+
+Protection des données et du domaine privé
+
+Art. 17
+Données collectées
 1
-Les services éducatifs itinérants ont pour buts de stimuler le développe ment de l'enfant en fonction de son handicap ainsi que de rechercher, avec
-les parents, les meilleures possibilités d'intégration dans la famille, le milieu
-social et l'école.
+La Direction et les services peuvent traiter des données personnelles, y
+compris sensibles, sur les enfants et les élèves au bénéfice de mesures de
+pédagogie spécialisée.
 2
-Les services éducatifs itinérants interviennent, à la demande des parents ou
-du médecin traitant, dès les premiers mois de la vie jusqu'à l'entrée de l'en fant dans la scolarité obligatoire.
-3
-La gratuité de ces services est assurée conformément aux critères définis
-par le règlement d'exécution.
-4
-La création de services éducatifs itinérants est soumise à l'autorisation de
-la Direction chargée de l'intégration sociale des personnes handicapées, sur
-le préavis de la Direction.
-Art. 31
-Orientation scolaire et professionnelle
+Les données ne sont traitées, en particulier s'agissant de la collecte, que
+dans la mesure nécessaire aux décisions d'octroi des mesures de pédagogie
+spécialisée, à leur mise en œuvre et à leur suivi.
+Art. 18
+Protection du domaine privé
 1
-L'orientation scolaire et professionnelle est assurée par l'organe compétent
-désigné par la loi fédérale sur l'assurance-invalidité.
-Art. 32
-
-Centre de ressources et de documentation pédagogiques et Office cantonal du matériel scolaire
+Il est interdit au corps enseignant spécialisé, au personnel de la pédagogie
+spécialisée, au personnel des services de logopédie, psychologie et psychomotricité et aux autorités scolaires de divulguer à des tierces personnes non
+autorisées des informations qu'ils ont reçues dans l'exercice de leur fonction
+sur des faits relevant du domaine privé des enfants ou des élèves, ou de
+leurs proches.
+Art. 19
+Accès aux données
 1
-Les institutions spécialisées peuvent bénéficier des services du centre de
-ressources et de documentation pédagogiques de la Haute Ecole pédagogique, ainsi que de l'Office cantonal du matériel scolaire.
-6
-
-Autorités scolaires cantonales
-
-Art. 33
-Conseil d'Etat
-1
-Le Conseil d'Etat exerce la haute surveillance sur l'enseignement spéciali sé.
+Les services gèrent un système d'information contenant les données prévues à l'article 17.
 2
-Il exerce les compétences que lui confèrent la présente loi et les règle ments.
+Le Conseil d'Etat détermine les catégories de données que les services sont
+habilités à traiter dans le système d'information et fixe les règles et les limites d'accès.
 3
-Il édicte les dispositions d'exécution nécessaires et peut déléguer à la Direction la compétence d'en prendre dans des domaines particuliers.
-Art. 34
-Direction
+Un accès par procédure d'appel peut être octroyé à d'autres autorités par
+voie réglementaire, si un intérêt prépondérant le commande en vue de la
+mise en œuvre et du suivi des mesures de pédagogie spécialisée.
+Art. 20
+Transmission des données
 1
-La Direction 4) surveille l'enseignement et l'éducation dans les classes spéciales et encourage le développement de l'enseignement spécialisé.
-4)
-
-Actuellement: Direction de l'instruction publique, de la culture et du sport.
+Lorsqu'une mesure est octroyée, les services et la cellule d'évaluation
+peuvent échanger des données personnelles, y compris sensibles, sur l'enfant
+ou l'élève, avec les professionnel-le-s intervenant auprès de l'enfant ou de
+l'élève, notamment les directions d'établissements et d'institutions de péda gogie spécialisée ainsi que le corps enseignant ordinaire et spécialisé.
+Seules les données nécessaires ou utiles à la mise en œuvre de la mesure
+peuvent être échangées, dans l'intérêt de l'enfant, même sans le consentement des parents.
+2
+Sont réservés les obligations particulières de garder le secret (art. 18) ainsi
+que les principes régissant le traitement de données personnelles selon la législation y relative.
 
 8
 
 411.5.1
 
-Enseignement spécialisé – L
-2
+Pédagogie spécialisée – L
+3
 
-Elle veille à l'accomplissement par les communes et les institutions spécia lisées des tâches qui leur incombent en vertu de la présente loi et des règlements.
-3
-Elle exerce en outre les compétences qui sont attribuées à l'Etat et que la
-loi ou les règlements ne réservent pas expressément à un autre organe.
-Art. 35
-Inspecteurs de l'enseignement spécialisé
-1
-Le canton est divisé en arrondissements d'inspection de l'enseignement
-spécialisé fixés par un arrêté du Conseil d'Etat.
+Les dispositions de la législation sur la protection de l'enfant sont égale ment réservées.
 2
-Les inspecteurs de l'enseignement spécialisé sont soumis à la législation
-sur le personnel de l'Etat et sont subordonnés au service compétent en ma tière d'enseignement obligatoire 5).
+2.1
+
+Organisation de l'offre en matière de pédagogie spécialisée
+Prestataires de services
+
+Art. 21
+Organisation de l'offre
+1
+La Direction fixe la distribution de l'offre des mesures de pédagogie spécialisée.
+Art. 22
+Collaborations intercantonales
+1
+La Direction met sur pied l'offre de pédagogie spécialisée en coordination
+avec celle des autres cantons.
+Art. 23
+Prestataires
+1
+Les prestations de pédagogie spécialisée sont dispensées par l'Etat, par les
+communes et par des institutions de pédagogie spécialisée reconnues par la
+Direction.
+2
+En périodes préscolaire et postscolaire seulement, sauf exception accordée
+par la cellule d'évaluation conformément à l'article 5 al. 5, les mesures de
+logopédie et de psychomotricité sont dispensées par des prestataires indépendants agréés par la Direction.
 3
-Les inspecteurs de l'enseignement spécialisé exercent les attributions qui
-leur sont conférées par la présente loi et, par analogie, par l'article 125 de la
-loi scolaire.
+En période préscolaire, des mandats, notamment de prévention primaire et
+secondaire, peuvent être attribués à des prestataires logopédistes indépendants agréés.
 4
-Ils font partie de la conférence des inspecteurs scolaires instituée par la loi
-scolaire (art. 126).
-7
-
-Voies de droit
-
-Art. 36
-Décision du maître ou de l'institution, réclamation
-1
-Toute décision d'un maître ou de l'organe directeur d'une institution, qui
-affecte ou est susceptible d'affecter le statut d'un élève, peut, dans les dix
-jours, faire l'objet d'une réclamation écrite des parents.
-2
-La réclamation est adressée à l'inspecteur, qui statue à bref délai.
-3
-Le Conseil d'Etat règle la procédure de réclamation.
-Art. 37
-Décision de l'inspecteur scolaire, recours
-1
-Toute décision d'un inspecteur, qui affecte ou est susceptible d'affecter le
-statut d'un élève, peut, dans les dix jours, faire l'objet d'un recours des pa rents ou de l'organe directeur de l'institution à la Direction.
-Art. 38
-Décisions communales
-1
-Les décisions rendues par les organes d'une commune ou d'une association
-de communes peuvent être attaquées conformément aux dispositions de la
-loi sur les communes.
-5)
-
-Actuellement: Service de l'enseignement obligatoire de langue française ou Service de l'enseignement obligatoire de langue allemande.
+Dans le cadre de leur demande d'agrément, les prestataires indépendants
+doivent produire un extrait spécial de leur casier judiciaire, au sens de l'article 371a du code pénal suisse, ou, pour les ressortissants et ressortissantes
+étrangers, un document équivalent. Durant une période transitoire expirant
+le 31 décembre 2026, le candidat ou la candidate retenu-e doit produire en
+sus un extrait ordinaire de son casier judiciaire.
 
 9
 
 411.5.1
 
-Enseignement spécialisé – L
+Pédagogie spécialisée – L
 
+2.2
+
+Institutions de pédagogie spécialisée et contrats de prestations
+
+Art. 24
+Institutions de pédagogie spécialisée
+1
+Dans le cadre du concept cantonal, la Direction reconnaît les institutions
+de pédagogie spécialisée qui répondent notamment aux exigences suivantes:
+a) offrir des prestations de pédagogie spécialisée au sens des articles 5, 6
+et 7 de la présente loi;
+b) être au bénéfice d'une autorisation d'exploiter délivrée par l'autorité
+cantonale compétente;
+c) disposer d'une infrastructure adaptée aux mesures offertes et répondant
+aux besoins des enfants et des élèves;
+d) respecter les standards de qualité pour les prestataires dans le domaine
+de la pédagogie spécialisée adoptés par la CDIP;
+e) respecter les dispositions d'une convention collective de travail existante ou, à défaut, la législation sur le personnel de l'Etat.
+2
+La Direction peut reconnaître, au sein des institutions de pédagogie spécialisée, des écoles spécialisées et des structures de jour ou à caractère résiden tiel. Les écoles spécialisées offrent des mesures renforcées de pédagogie
+spécialisée.
+3
+Une convention-cadre pluriannuelle et des contrats annuels de prestations
+sont conclus entre la Direction et les institutions de pédagogie spécialisée
+reconnues.
+4
+Les institutions de pédagogie spécialisée acceptent tout ou toute élève que
+leurs missions et leurs équipements permettent de prendre en charge et de
+scolariser.
+5
+La reconnaissance est limitée dans le temps. Elle peut être renouvelée.
+6
+Les dispositions générales de la loi scolaire (section 1) ainsi que ses dispositions relatives au fonctionnement général de l'école, aux parents, aux
+élèves et à l'enseignement privé sont applicables par analogie dans les
+classes spéciales des institutions de pédagogie spécialisée, demeurant réservées les règles spécifiques à la pédagogie spécialisée et aux besoins des
+élèves concernés.
+Art. 25
+Convention-cadre pluriannuelle
+1
+La convention-cadre pluriannuelle définit les principes généraux régissant
+les rapports entre la Direction et l'institution de pédagogie spécialisée
+concernée relatifs aux prestations de pédagogie spécialisée ou d'hébergement pour les enfants et les élèves présentant des besoins éducatifs particu liers.
+10
+
+411.5.1
+
+Pédagogie spécialisée – L
+2
+
+En particulier, elle s'inscrit dans le dispositif visant à promouvoir l'autonomie des enfants et des élèves à besoins éducatifs particuliers, à favoriser
+leur accès à la formation et leur participation à la vie sociale, économique et
+professionnelle ainsi qu'à leur garantir des prestations qui correspondent de
+manière adéquate à leurs besoins.
+Art. 26
+Contrat annuel de prestations
+1
+Le contrat annuel de prestations précise en particulier l'objet et le but de la
+subvention, les prestations effectivement attendues, le montant de la subvention, les bases et modalités de calcul, les charges et conditions imposées
+au ou à la bénéficiaire et les conséquences du non-respect des obligations,
+conformément à la législation cantonale en matière de subventions.
+2
+En particulier, le contrat annuel indique notamment les ressources allouées
+en tenant compte des ressources propres de l'institution de pédagogie spé cialisée et, le cas échéant, des autres subventions, publiques ou privées,
+qu'elle perçoit, à l'exception des dons.
+3
+
+Accès à l'offre en matière de pédagogie spécialisée
+
+Art. 27
+Période préscolaire
+1
+L'accès aux mesures d'aide ordinaires de pédagogie spécialisée en éducation précoce spécialisée (MAO) et en psychomotricité est demandé par les
+parents auprès de la direction du service prestataire qui en décide.
+2
+L'accès aux mesures d'aide renforcées de pédagogie spécialisée en éduca tion précoce spécialisée (MAR) est demandé par les parents conformément
+aux articles 30 à 32.
+3
+L'accès aux prestations en logopédie est demandé conjointement par les
+parents et le ou la prestataire consulté-e, au sens de l'article 23 al. 2, auprès
+du ou de la spécialiste du service chargé de la pédagogie spécialisée 3). Sur
+la base de l'évaluation du ou de la spécialiste, l'inspecteur ou l'inspectrice
+spécialisé-e décide de l'octroi d'une mesure.
+Art. 28
+
+Période scolaire – Mesures d'aide ordinaires de pédagogie spécialisée (MAO) et mesures pédago-thérapeutiques
+1
+L'élève au bénéfice de mesures d'aide ordinaires de pédagogie spécialisée
+(MAO) est scolarisé-e dans un établissement de l'école ordinaire.
+2
+L'accès aux mesures d'aide ordinaires de pédagogie spécialisée (MAO),
+ainsi qu'aux mesures pédago-thérapeutiques, est défini dans la législation
+scolaire.
+3)
+
+Actuellement: Service de l'enseignement spécialisé et des mesures d'aide.
+
+11
+
+411.5.1
+
+Pédagogie spécialisée – L
+
+Art. 29
+
+Période scolaire – Mesures d'aide renforcées de pédagogie spécialisée (MAR)
+1
+L'élève au bénéfice de mesures d'aide renforcées de pédagogie spécialisée
+(MAR) est scolarisé-e soit dans un établissement de l'école ordinaire, soit
+dans une institution de pédagogie spécialisée.
+2
+A titre exceptionnel, des mesures d'aide renforcées de pédagogie spécialisée (MAR) peuvent être octroyées à domicile ou en milieu hospitalier pour
+un temps limité.
+3
+Lorsque l'élève suit sa scolarité dans une institution de pédagogie spécialisée, le suivi est assuré par celle-ci, laquelle en informe chaque année la
+commune de domicile de l'élève.
+Art. 30
+
+Période scolaire – Accès aux mesures d'aide renforcées de pédagogie spécialisée (MAR)
+1
+L'accès aux mesures d'aide renforcées de pédagogie spécialisée (MAR) est
+demandé par les parents auprès de la cellule d'évaluation.
+2
+Les parents bénéficient des conseils de professionnel-le-s intervenant auprès de l'élève pour formuler leur demande.
+3
+Au préalable, les parents et l'enseignant ou l'enseignante établissent un bilan sur la base d'une procédure prédéfinie.
+4
+A titre exceptionnel et lorsque les besoins éducatifs particuliers de l'élève
+sont clairement avérés, la demande au sens de l'alinéa 1 peut également
+émaner des professionnel-le-s intervenant auprès de l'élève, sans le concours
+des parents. Dans ce cas, l'inspecteur ou l'inspectrice spécialisé -e peut ordonner les bilans et les diagnostics nécessaires à l'analyse par la cellule
+d'évaluation.
+Art. 31
+Période scolaire – Cellule d'évaluation
+1
+La Direction institue une cellule d'évaluation et désigne ses membres.
+2
+La cellule peut faire appel à des experts et expertes compétents dans le domaine concerné par la demande.
+3
+Sur la base du dossier préparé par le réseau, la cellule évalue le besoin en
+matière de mesures d'aide renforcées de pédagogie spécialisée (MAR) et
+donne un préavis sur leur étendue, leur nature et le lieu de leur mise en
+œuvre. Ce préavis, établi à l'intention de l'inspecteur ou de l'inspectrice spécialisé-e et porté à la connaissance des parents, s'inscrit dans le cadre de la
+procédure d'évaluation telle qu'elle est prévue à l'article 7 de l'accord intercantonal.
+4
+La cellule d'évaluation peut, le cas échéant, consulter les professionnel-le-s intervenant auprès de l'élève, y compris ceux du domaine médical.
+12
+
+411.5.1
+
+Pédagogie spécialisée – L
+
+Art. 32
+
+Période scolaire – Décision, attribution et réévaluation des mesures d'aide renforcées de pédagogie spécialisée (MAR)
+1
+Sur la base du préavis de la cellule d'évaluation, l'inspecteur ou l'inspec trice spécialisé-e décide de l'octroi de mesures d'aide renforcées de pédagogie spécialisée (MAR) auprès d'un ou d'une prestataire agréé-e ainsi que, le
+cas échéant, de mesures auxiliaires de pédagogie spécialisée, notamment
+sous forme d'octroi d'un ou d'une auxiliaire de vie (MAR).
+2
+La mesure est réévaluée en principe tous les deux ans et peut faire l'objet
+d'une procédure simplifiée.
+Art. 33
+Période scolaire – Projet pédagogique individualisé
+1
+Un projet pédagogique individualisé est déterminé pour chaque bénéfi ciaire de mesures d'aide renforcées de pédagogie spécialisée (MAR) par
+l'enseignant ou l'enseignante spécialisé-e.
+Art. 34
+Période scolaire – Plan individuel de transition
+1
+Un plan individuel de transition est déterminé deux ans avant la fin de la
+scolarité obligatoire pour chaque bénéficiaire de mesures d'aide renforcées
+de pédagogie spécialisée (MAR) par les professionnel-le-s intervenant auprès de l'élève.
+Art. 35
+
+Période scolaire – Mise en place et suivi des mesures d'aide renforcées de pédagogie spécialisée (MAR)
+1
+La direction d'établissement ou de l'institution de pédagogie spécialisée
+veille à la mise en place des mesures d'aide renforcées de pédagogie spécia lisée (MAR) et de leur suivi, en collaboration avec les professionnel-le-s intervenant auprès de l'élève.
+2
+Avant la fin de la scolarité, la direction d'établissement ou de l'institution
+de pédagogie spécialisée appuie les parents dans les démarches nécessaires
+en vue de la transition vers les formations postobligatoires, le cas échéant
+auprès de l'assurance-invalidité (AI), en collaboration avec les professionnel-le-s intervenant auprès de l'élève, y compris ceux du domaine médical.
+3
+Les représentants et représentantes du corps médical et de la protection de
+l'enfance intervenant auprès de l'élève sont associés selon les besoins aux
+réunions de réseau.
+
+13
+
+411.5.1
+
+Pédagogie spécialisée – L
+
+Art. 36
+Période postscolaire
+1
+La direction de l'établissement du secondaire supérieur veille à la mise en
+place des mesures d'aide renforcées de pédagogie spécialisée (MAR) et de
+leur suivi, en collaboration avec les professionnel-le-s intervenant auprès de
+l'élève.
+2
+Les représentants et représentantes du corps médical et de la protection de
+l'enfance intervenant auprès de l'élève sont associés selon les besoins aux
+réunions de réseau.
+3
+L'accès aux prestations en logopédie et en psychomotricité est demandé
+conjointement par les parents et le ou la prestataire consulté-e, au sens de
+l'article 23 al. 2, auprès du ou de la spécialiste du service chargé de la péda gogie spécialisée 4). Sur la base de l'évaluation de ce ou cette spécialiste,
+l'inspecteur ou l'inspectrice spécialisé-e décide de l'octroi d'une mesure.
+4
+La prolongation de scolarisation en institution de pédagogie spécialisée est
+demandée par les parents conformément aux articles 30 à 32.
+4
+
+Financement de l'offre en matière de pédagogie spécialisée
+
+Art. 37
+Institutions de pédagogie spécialisée reconnues
+1
+L'Etat et les communes prennent en charge le déficit d'exploitation des institutions de pédagogie spécialisée reconnues admis par l'Etat.
+2
+Ils participent au financement des investissements par la prise en considération, dans le compte d'exploitation, des charges d'intérêts et d'amortisse ment.
+3
+Le financement est supporté à raison de 45 % par l'Etat et 55 % par les
+communes.
+4
+Les comptes des institutions de pédagogie spécialisée sont présentés sur la
+base d'un plan comptable admis par l'Etat.
+5
+Le budget des institutions de pédagogie spécialisée est construit sur la base
+des directives en vigueur à l'Etat et du même plan comptable que celui qui
+est utilisé pour la présentation des comptes. Le Conseil d'Etat édicte des dispositions sur le mode de calcul.
+Art. 38
+Autres prestations
+1
+Les mesures d'éducation précoce spécialisées sont supportées financière ment à raison de 45 % par l'Etat et 55 % par les communes.
+
+4)
+
+Actuellement: Service de l'enseignement spécialisé et des mesures d'aide.
+
+14
+
+411.5.1
+
+Pédagogie spécialisée – L
+2
+
+Les mesures pédago-thérapeutiques de logopédie pour les périodes préscolaire, scolaire en cas d'exception accordée par la cellule d'évaluation conformément à l'article 23 al. 2 et postscolaire, dispensées par des prestataires indépendants, sont supportées financièrement à raison de 45 % par l'Etat et 55
+% par les communes.
+3
+Les mesures pédago-thérapeutiques de psychomotricité pour les périodes
+préscolaire et postscolaire, dispensées par des prestataires indépendants,
+sont supportées financièrement à raison de 45 % par l'Etat et 55 % par les
+communes.
+4
+Les mesures de soutien d'ordre professionnel dans le cadre d'une formation
+postobligatoire sont supportées par l'assurance-invalidité (AI) selon la législation spécifique, sauf pour les élèves qui prolongent leur scolarité en insti tutions de pédagogie spécialisée.
+5
+Les tarifs des mesures pédago-thérapeutiques sont fixés dans une convention passée entre les prestataires indépendants et la Direction.
 Art. 39
-Différends administratifs.
+Prestataires d'autres cantons
+1
+Les prestations fournies par d'autres cantons sont financées selon les modalités prévues conventionnellement entre les cantons.
+2
+Le financement de ces prestations est supporté à raison de 45 % par l'Etat
+et 55 % par les communes.
+Art. 40
+Répartition intercommunale
+1
+La part mise à la charge de l'ensemble des communes est répartie entre
+elles en proportion du chiffre de leur population dite légale.
+Art. 41
+Paiement
+1
+L'Etat paie tous les frais scolaires.
+2
+Il récupère périodiquement les montants dus par chaque commune.
+Art. 42
+Participation financière des parents ou de l'élève majeur–e
+1
+Une participation des parents ou de l'élève majeur-e peut être exigée pour
+les frais des fournitures scolaires et de certaines activités scolaires ou para scolaires ainsi que pour les frais des repas et/ou des nuitées dans les struc tures de jour ou à caractère résidentiel.
+
+15
+
+411.5.1
+
+Pédagogie spécialisée – L
+
+5
+
+Voies de droit
+
+Art. 43
+
+Décision du corps enseignant ou de l'institution de pédagogie
+spécialisée, réclamation
+1
+Toute décision du corps enseignant d'une institution de pédagogie spéciali sée ou de son organe directeur qui affecte ou peut affecter le statut d'un ou
+d'une élève peut, dans les dix jours dès sa notification, faire l'objet d'une ré clamation écrite des parents.
+2
+La réclamation est adressée à l'inspecteur ou à l'inspectrice spécialisé-e,
+qui statue à bref délai.
+3
+Le Conseil d'Etat règle la procédure de réclamation.
+Art. 44
+Décision de l'inspecteur ou de l'inspectrice spécialisé–e, recours
+1
+Toute décision d'un inspecteur ou d'une inspectrice spécialisé-e qui affecte
+ou peut affecter le statut d'un ou d'une élève peut, dans les dix jours dès sa
+notification, faire l'objet d'un recours des parents à la Direction.
+2
+Sauf décision contraire de la Direction, le recours n'a pas d'effet suspensif.
+Art. 45
+Décisions communales
+1
+Les décisions rendues par les organes d'une commune ou d'une association
+de communes peuvent être attaquées conformément à la législation sur les
+communes.
+Art. 46
+Différends administratifs
 1
 Les différends entre communes, entre associations de communes ou entre
 communes et associations de communes sont tranchés conformément à la
 législation sur les communes. Ils relèvent toutefois de la Direction lorsque
 les parties ne sont pas du même district.
 2
-Les différends entre une commune et un maître ou un inspecteur ou entre
-une institution et un inspecteur sont tranchés par la Direction.
-Art. 40
-Plaintes des parents
+Les différends entre une commune ou une association de communes et un
+inspecteur ou une inspectrice spécialisé-e ou entre une institution de pédagogie spécialisée et un inspecteur ou une inspectrice spécialisé-e sont tranchés par la Direction.
+Art. 47
+Plainte des parents
 1
-Lorsque la voie de la réclamation ou du recours n'est pas ouverte, les pa rents peuvent porter plainte contre les actes ou les omissions d'un maître, du
-responsable pédagogique, de l'organe directeur d'une institution ou de l'inspecteur, qui les atteignent personnellement et gravement, eux-mêmes ou
-leurs enfants, et qui violent des dispositions de la présente loi, de la loi sco laire et des règlements.
+Lorsque la voie de la réclamation ou du recours n'est pas ouverte, les pa rents peuvent porter plainte contre les actes ou les omissions d'un enseignant ou d'une enseignante spécialisé-e, de l'organe directeur d'une institution de pédagogie spécialisée ou de l'inspecteur ou de l'inspectrice spéciali sé-e, qui les atteignent personnellement et gravement, eux-mêmes ou leurs
+enfants, et qui violent des dispositions de la présente loi et des règlements.
+16
+
+411.5.1
+
+Pédagogie spécialisée – L
 2
+
 Toutefois, la plainte n'est ouverte qu'après épuisement des éventuelles
-voies de droit internes.
+voies de droit internes des institutions de pédagogie spécialisée.
 3
 L'autorité de plainte statue sur le bien-fondé de la plainte et en informe le
-plaignant.
+plaignant ou la plaignante.
 4
-Le plaignant peut, dans les dix jours, recourir à la Direction contre la déci sion qui déclare la plainte irrecevable ou mal fondée.
+Les frais de procédure peuvent être mis à la charge de l'auteur -e d'une
+plainte téméraire ou abusive.
 5
+Le plaignant ou la plaignante peut, dans les dix jours, recourir à la Direc tion contre la décision qui déclare la plainte irrecevable ou mal fondée ou
+qui met des frais de procédure à sa charge.
+6
 Le Conseil d'Etat désigne les autorités de plainte et règle la procédure.
-Art. 41
-Renvoi à la loi scolaire
-1
-Les dispositions de la loi scolaire relatives aux décisions du préfet ou de la
-Direction (art. 118) et aux plaintes des maîtres sous statut de droit public
-(art. 120) sont également applicables.
-8
+6
 
 Dispositions finales
 
-Art. 42
-Abrogation
+Art. 48
+Dispositions transitoires
 1
-La loi additionnelle du 10 mai 1904 sur l'instruction primaire [art. 3, ensei gnement spécialisé] (RSF 411.5.1) est abrogée.
-Art. 43
-Modification
-1
-La loi du 23 mai 1985 sur l'école enfantine, l'école primaire et l'école du
-cycle d'orientation (loi scolaire; RSF 411.0.1) est modifiée comme il suit:
-...
+Les articles 23 al. 2 et 3, 24 à 26 et 38 al. 5 seront mis en œuvre par la Di rection dans un délai de trois ans à compter de l'entrée en vigueur de la pré sente loi.
 
-10
+17
 
 411.5.1
 
-Enseignement spécialisé – L
+Pédagogie spécialisée – L
 
-Art. 44
+Art. 49
+Abrogations
 1
-La loi du 20 mai 1986 d'aide aux institutions spécialisées pour personnes
-handicapées ou inadaptées (RSF 834.1.2) est modifiée comme il suit:
-...
-Art. 45
-Exécution et entrée en vigueur
+Sont abrogées:
+a) la loi du 19 juin 2008 concernant le financement des mesures de nature pédago-thérapeutique dispensées par des prestataires privés agréés
+(RSF 410.6);
+b) la loi du 22 septembre 1994 sur l'enseignement spécialisé (RSF
+411.5.1).
+Art. 50
+Entrée en vigueur et referendum
 1
-Le Conseil d'Etat est chargé de l'exécution de la présente loi.
+Le Conseil d'Etat fixe la date d'entrée en vigueur de la présente loi. 5)
 2
-Il fixe la date de son entrée en vigueur. 6)
+La présente loi est soumise au referendum législatif. Elle est également
+soumise au referendum financier facultatif.
 
-6)
+5)
 
-Date d'entrée en vigueur: 1er septembre 1995 (ACE 31.01.1995).
+Date d'entrée en vigueur: 1er août 2018 (ACE 05.12.2017).
 
-11
+18
 
 411.5.1
 
-Enseignement spécialisé – L
+Pédagogie spécialisée – L
 
 Tableau des modifications – Par date d'adoption
 Adoption
 
 Elément touché
 
-22.09.1994
-17.09.1998
-14.11.2002
-14.11.2002
-14.11.2002
-14.11.2002
-14.11.2002
-14.11.2002
-14.11.2002
-14.11.2002
-14.11.2002
-14.11.2002
-14.11.2002
-14.11.2002
-14.11.2002
-14.11.2002
-14.11.2002
+11.10.2017
 
 Acte
-Art. 41
-Art. 7
-Art. 12
-Art. 14
-Art. 20
-Art. 26
-Art. 28
-Art. 30
-Art. 32
-Art. 33
-Art. 34
-Art. 35
-Art. 37
-Art. 39
-Art. 40
-Art. 41
 
 Type de
 modification
 acte de base
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
 
 Entrée en
 vigueur
-01.09.1995
-01.01.1999
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
+01.08.2018
 
 Source (ROF depuis 2002)
 
 Entrée en
 vigueur
-01.09.1995
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.1999
-01.01.2003
+01.08.2018
 
 Source (ROF depuis 2002)
 
-BL/AGS 1994 f 454 / d 458
-AGS/BL 1998 f 462 / d 469
-2002_120
-2002_120
-2002_120
-2002_120
-2002_120
-2002_120
-2002_120
-2002_120
-2002_120
-2002_120
-2002_120
-2002_120
-2002_120
-2002_120
-2002_120
+2017_084
 
 Tableau des modifications – Par article
 Elément touché
 Acte
-Art. 7
-Art. 12
-Art. 14
-Art. 20
-Art. 26
-Art. 28
-Art. 30
-Art. 32
-Art. 33
-Art. 34
-Art. 35
-Art. 37
-Art. 39
-Art. 40
-Art. 41
-Art. 41
 
 Type de
 modification
 acte de base
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
 
 Adoption
-22.09.1994
-14.11.2002
-14.11.2002
-14.11.2002
-14.11.2002
-14.11.2002
-14.11.2002
-14.11.2002
-14.11.2002
-14.11.2002
-14.11.2002
-14.11.2002
-14.11.2002
-14.11.2002
-14.11.2002
-17.09.1998
-14.11.2002
+11.10.2017
 
-12
+19
 
-BL/AGS 1994 f 454 / d 458
-2002_120
-2002_120
-2002_120
-2002_120
-2002_120
-2002_120
-2002_120
-2002_120
-2002_120
-2002_120
-2002_120
-2002_120
-2002_120
-2002_120
-AGS/BL 1998 f 462 / d 469
-2002_120
+2017_084

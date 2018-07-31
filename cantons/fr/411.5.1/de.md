@@ -1,743 +1,856 @@
 ---
 jurisdiction: "FR"
 number: "411.5.1"
-title: "Gesetz über den Sonderschulunterricht"
+title: "Gesetz über die Sonderpädagogik"
 lang: "de"
-version: "2003-01-01"
-source: "https://www.lexfind.ch/tolv/20149/de"
+version: "2018-08-01"
+source: "https://www.lexfind.ch/tolv/20150/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4633"
 format: "pdf"
 ---
 
 411.5.1
-Gesetz über den Sonderschulunterricht (SoSchG)
-vom 22.09.1994 (Fassung in Kraft getreten am 01.01.2003)
+Gesetz über die Sonderpädagogik (SPG)
+vom 11.10.2017 (Fassung in Kraft getreten am 01.08.2018)
 
 Der Grosse Rat des Kantons Freiburg
-gestützt auf Artikel 20 Abs. 3 des Gesetzes vom 23. Mai 1985 über den Kindergarten, die Primarschule und die Orientierungsschule (Schulgesetz);
-nach Einsicht in die Botschaft des Staatsrates vom 14. März 1994;
+gestützt auf die Interkantonale Vereinbarung vom 25. Oktober 2007 über die
+Zusammenarbeit im Bereich der Sonderpädagogik;
+gestützt auf Artikel 64 der Verfassung des Kantons Freiburg vom 16. Mai
+2004;
+gestützt auf das Gesetz vom 9. September 2014 über die obligatorische
+Schule (Schulgesetz, SchG);
+nach Einsicht in die Botschaft 2015-DICS-37 des Staatsrats vom 28. November 2016;
 auf Antrag dieser Behörde,
 
 beschliesst:
 1
+1.1
 
 Allgemeine Bestimmungen
+Gegenstand und Grundsätze
 
 Art. 1
 Gegenstand
 1
-Dieses Gesetz regelt die Organisation und den Betrieb des Sonderschulunterrichts sowie die Aufsicht darüber.
+In diesem Gesetz werden das sonderpädagogische Angebot definiert und
+dessen konkrete Ausgestaltung, die auf dem kantonalen SonderpädagogikKonzept beruht, bestimmt.
 2
-Der Sonderschulunterricht umfasst alle besonderen nichtmedizinischen
-Massnahmen, die untereinander und mit therapeutischen Massnahmen koordiniert, zur Ausbildung von Kindern, die aufgrund einer körperlichen,
-psychischen oder geistigen Behinderung oder wegen schweren Verhaltensstörungen keine Regelschule besuchen können, erforderlich sind.
-3
-Behinderte oder verhaltensgestörte Kinder, die die Regelschule besuchen
-können, unterstehen dem Schulgesetz.
+In ihm wird in Ergänzung zur bestehenden nationalen, interkantonalen und
+kantonalen Gesetzgebung das staatliche und kommunale Handeln in diesem
+Bereich geregelt.
 Art. 2
-Ziele des Sonderschulunterrichts
+Ziele der Sonderpädagogik
 1
-Über die in Artikel 3 des Schulgesetzes vom 23. Mai 1985 aufgeführten
-Ziele hinaus hat der Sonderschulunterricht insbesondere zum Ziel, die Ent wicklung der Persönlichkeit des Kindes, seine Selbständigkeit und die best mögliche soziale und berufliche Integration entsprechend seinen Fähigkeiten und individuellen Bedürfnissen zu fördern.
-Art. 3
-Schulpflicht
-1
-Der Sonderschulunterricht ist obligatorisch für die in Artikel 1 Abs. 2 die ses Gesetzes bezeichneten Schüler, die ihren Wohnsitz oder ständigen Aufenthaltsort auf Kantonsgebiet haben.
+Ziel der Sonderpädagogik ist es, Kinder sowie Schülerinnen und Schüler
+mit besonderem Bildungsbedarf in ihrer Autonomie, beim Erwerb von
+Kenntnissen und Fertigkeiten, in der Persönlichkeitsentwicklung und Sozialkompetenz zu fördern, damit sie so weit wie möglich am gesellschaftli chen und beruflichen Leben teilhaben können.
+
 1
 
 411.5.1
 
-Sonderschulunterricht – G
+Sonderpädagogik – G
 2
 
-Die obligatorische Schulzeit dauert neun Jahre und beginnt, wenn das
-Kind an einem vom Staatsrat festgesetzten Stichtag das sechste Lebensjahr
-vollendet hat.
+Sie trägt dazu bei, das Umfeld der Förderung und Schulung bestmöglich
+anzupassen.
 3
-Ausnahmen von der Dauer der Schulzeit und vom Eintrittsalter können bewilligt werden, wenn besondere Umstände es rechtfertigen.
+Sie setzt sich ein für die Nutzung und Förderung der Kompetenzen sämtli cher Fachpersonen des öffentlichen Bildungssystems zum Wohle der Kinder
+sowie der Schülerinnen und Schüler.
+Art. 3
+Grundsätze
+1
+Dieses Gesetz beruht auf folgenden Grundsätzen:
+a) Die Sonderpädagogik ist Bestandteil des öffentlichen Bildungsauftrags
+im Sinne der Interkantonalen Vereinbarung über die Zusammenarbeit
+im Bereich der Sonderpädagogik (das Sonderpädagogik-Konkordat),
+der Gesetzgebung über die obligatorische Schule und der Mittelschul gesetzgebung. Die Regelschule und die sonderpädagogischen Einrichtungen erfüllen diesen Auftrag gemeinsam.
+b) Integrative Lösungen sowie die Nähe des Angebots zum Schulort haben Vorrang, wobei das Kindeswohl, das Wohlbefinden und die Entwicklungsmöglichkeiten der betroffenen Schülerin oder des betroffenen Schülers, das schulische Umfeld sowie die Koordination mit sämtlichen anderen Massnahmen berücksichtigt werden. Es gilt der Grundsatz der Verhältnismässigkeit.
+c) In der Sonderpädagogik gilt der Grundsatz der Unentgeltlichkeit; jedoch kann von den Eltern oder den volljährigen Schülerinnen und
+Schülern gemäss Artikel 42 eine finanzielle Beteiligung verlangt werden.
+d) Die Eltern werden in das Abklärungsverfahren zur Gewährung und
+Überprüfung sonderpädagogischer Massnahmen einbezogen, ebenso
+die betroffenen Schülerinnen und Schüler unter Berücksichtigung ihres Alters und ihrer Reife. Für eine stationäre Unterbringung in einer
+sonderpädagogischen Einrichtung ist das Einverständnis der Eltern erforderlich.
 Art. 4
-Freiwilliger Unterricht
+Begriffsbestimmungen
 1
-Ebenfalls in den Genuss des Sonderschulunterrichts kommen Kinder im
-Vorschulalter ab vier Jahren und Minderjährige nach Abschluss ihrer obligatorischen Schulzeit, wenn ihr Zustand es erfordert und die Eltern dies beantragen.
+In diesem Gesetz wird für den Vorschulbereich der Begriff «Kind» und für
+die obligatorische sowie die nachobligatorische Schulzeit der Begriff
+«Schülerin oder Schüler» verwendet.
+2
+Eltern im Sinne dieses Gesetzes sind die Personen, welche die elterliche
+Sorge für ein Kind oder eine Schülerin oder einen Schüler unmittelbar oder
+stellvertretend ausüben.
+
+2
+
+411.5.1
+
+Sonderpädagogik – G
+
+1.2
+
+Sonderpädagogisches Angebot und Schülertransporte
+
 Art. 5
-Formen des Sonderschulunterrichts – Grundsatz
+Vorschulbereich
 1
-Der Sonderschulunterricht wird in Sonderklassen, in einem Heim oder extern, oder zu Hause erteilt.
+Sämtliche Massnahmen sind grundsätzlich für Kinder im Vorschulalter ab
+der Geburt bis zum Eintritt in die obligatorische Schule bestimmt.
 2
-Der Staatsrat erlässt die nötigen Ausführungsbestimmungen.
-Art. 6
-Formen des Sonderschulunterrichts – In der Sonderklasse
-1
-Die Sonderklasse nimmt Schüler auf, die keine Regelschule besuchen können.
-2
-Die Schüler erhalten in der Sonderklasse eine angemessene Erziehung und
-Ausbildung.
+Das Angebot umfasst folgende Leistungen:
+a) Die heilpädagogische Früherziehung richtet sich an Kinder, die nachweislich von einer Behinderung oder einer Entwicklungsverzögerung
+betroffen sind oder deren Entwicklung aufgrund von personalen oder
+Umweltfaktoren eingeschränkt oder gefährdet ist. Sie umfasst die Abklärung der spezifischen Bedürfnisse des Kindes, die präventive und
+erzieherische Unterstützung, die angemessene Förderung im familiären Kontext sowie die Unterstützung und Beratung der Eltern und die
+Beratung der beteiligten Fachpersonen.
+b) Die Logopädie richtet sich an Kinder mit Sprach- und Kommunikationsschwierigkeiten. Die logopädischen Massnahmen umfassen die
+Prävention und die Abklärung von Sprach- und Kommunikationsstörungen, die Durchführung von Einzel- und Gruppentherapien sowie
+die Beratung von Eltern und beteiligten Fachpersonen.
+c) Die Psychomotorik ist für Kinder mit Störungen in der Wechselwir kung der Entwicklungsebenen Wahrnehmung, Denken und Verhalten
+sowie in ihrem körperlichen Ausdruck bestimmt. Sie umfasst die Abklärung dieser Störungen, die Durchführung von Einzel- und Gruppentherapien und die Beratung der Eltern und beteiligten Fachpersonen.
 3
-Die Sonderklasse kann an eine private Institution angegliedert sein oder
-von einer oder mehreren Gemeinden abhängen.
-Art. 7
-Formen des Sonderschulunterrichts – Zu Hause
-1
-Die Eltern haben das Recht, ihre Kinder zu Hause zu unterrichten oder unterrichten zu lassen.
-2
-Der Unterricht zu Hause unterliegt der Bewilligung der Direktion, die für
-die obligatorische Schule zuständig ist 1) (die Direktion), und steht unter deren Aufsicht.
-3
-Die Bewilligung wird erteilt, sofern die Eltern oder die Hauslehrer in der
-Lage sind, dem Kind eine angemessene Ausbildung und Erziehung zu vermitteln.
+Heilpädagogische Früherziehung (HFE) erfolgt in Form von niederschwelligen sonderpädagogischen (NM) oder verstärkten sonderpädagogischen
+Massnahmen (VM). In besonderen Fällen können diese Massnahmen bis
+maximal zwei Jahre nach Eintritt in die obligatorische Schule erbracht werden.
 4
-Die Bewilligung wird entzogen, wenn die Voraussetzungen zur Erteilung
-nicht mehr erfüllt sind.
+Die in Form von pädagogisch-therapeutischen Massnahmen erbrachten logopädischen und psychomotorischen Massnahmen richten sich an Kinder ab
+der Geburt bis zum Ende des ersten Schuljahres (1H).
+5
+In besonderen Fällen können die von anerkannten freischaffenden Leistungsanbietern erbrachten logopädischen Massnahmen über das erste Schuljahr (1H) hinaus verlängert werden.
+6
+Der Staatsrat erlässt dazu die notwendigen Ausführungsbestimmungen.
+
+3
+
+411.5.1
+
+Sonderpädagogik – G
+
+Art. 6
+Obligatorische Schulzeit
+1
+Schülerinnen und Schüler mit besonderem Bildungsbedarf besuchen
+grundsätzlich die Regelschule. Ausnahmsweise werden sie in einer besser
+an ihre Bedürfnisse angepassten sonderpädagogischen Einrichtung unterrichtet, wenn in der Regelschule die Entwicklungsmöglichkeiten der betref fenden Schülerin oder des betreffenden Schülers gefährdet sind oder das
+schulische Umfeld und die Schulorganisation nur mit unverhältnismässigem
+Aufwand an deren oder dessen Bedürfnisse angepasst werden können.
+2
+Im Rahmen der Regelschule werden folgende Massnahmen angeboten:
+a) das Grundangebot, das die niederschwelligen sonderpädagogischen
+Massnahmen (NM) und die verstärkten sonderpädagogischen Massnahmen (VM) umfasst;
+b) die Massnahmen in den Bereichen der Logopädie, der Psychologie
+und der Psychomotorik, die sogenannten pädagogisch-therapeutischen
+Massnahmen;
+c) spezialisierte Unterstützungsmassnahmen, die von Fördereinrichtungen namentlich für Schülerinnen und Schüler mit einer Seh- oder Hörbehinderung erbracht werden (VM);
+d) die Begleitung einer Schülerin oder eines Schülers durch eine
+Assistenzperson bei nichtpädagogischen Hilfestellungen (VM).
+3
+An den Sonderpädagogischen Einrichtungen werden folgende Massnahmen angeboten:
+a) verstärkte sonderpädagogische Massnahmen (VM);
+b) Massnahmen in den Bereichen der Logopädie, der Psychologie und
+der Psychomotorik, die sogenannten pädagogisch-therapeutischen
+Massnahmen;
+c) Betreuung in einer Tagesstruktur oder interne Unterbringung.
+4
+Die in Form von pädagogisch-therapeutischen Massnahmen erbrachten logopädischen, psychologischen und psychomotorischen Massnahmen gelten
+nicht als niederschwellige sonderpädagogische (NM) oder verstärkte sonderpädagogische Massahmen (VM).
+5
+Der Staatsrat erlässt die notwendigen Ausführungsbestimmungen.
+Art. 7
+Nachschulbereich
+1
+Grundsätzlich stehen den Schülerinnen und Schülern mit besonderem Bildungsbedarf alle Bildungswege der Mittelschulen und der beruflichen
+Grundausbildung offen, sofern sie die regulären Aufnahmebedingungen erfüllen.
+
+4
+
+411.5.1
+
+Sonderpädagogik – G
+2
+
+Die im Nachschulbereich angebotenen Massnahmen sind darauf angelegt,
+dass die Schülerinnen und Schüler eine grösstmögliche Selbstständigkeit erreichen und sich später in die Arbeitswelt eingliedern können. Das Angebot
+besteht unter anderem aus Berufsberatung, Schulverlängerung in der sonderpädagogischen Einrichtung (VM) sowie aus pädagogisch-therapeutischen Massnahmen der Logopädie und Psychomotorik.
+3
+Der Staatsrat erlässt die notwendigen Ausführungsbestimmungen.
+Art. 8
+Rahmenbedingungen für die Schülertransporte
+1
+Der Staatsrat regelt die Rahmenbedingungen für die Organisation und die
+Vergütung der Schülertransporte, die für den Besuch einer sonderpädago gischen Einrichtung notwendig sind.
+2
+Die Kosten der Schülertransporte, die für den Besuch von sonderpädagogischen Einrichtungen notwendig sind, gehen zu 45 % zulasten des Staates
+und zu 55 % zulasten der Gemeinden.
+1.3
+
+Behörden
+
+Art. 9
+Staatsrat
+1
+Der Staatsrat hat die Oberaufsicht über die Sonderpädagogik.
+2
+Er übt die Befugnisse aus, die ihm von der Gesetzgebung über die Sonderpädagogik übertragen werden.
+3
+Er erlässt die notwendigen Ausführungsbestimmungen. Er kann diese Zuständigkeit in besonderen Bereichen der für die Sonderpädagogik zuständigen Direktion übertragen.
+4
+Er trifft geeignete Massnahmen zur Förderung der interkantonalen Zusammenarbeit und Koordination.
+Art. 10
+Direktionen und Ämter
+1
+Die für die heilpädagogische Früherziehung, die obligatorische Schule und
+die Mittelschulen verantwortliche Direktion 1) (die Direktion) ist für die
+Sonderpädagogik zuständig.
+2
+In der beruflichen Grundbildung ist hingegen die für die Berufsbildung
+verantwortliche Direktion 2) für die Sonderpädagogik zuständig.
+3
+Zur Erfüllung ihrer Aufgaben verfügt die Direktion über Ämter.
 
 1)
+2)
 
 Heute: Direktion für Erziehung, Kultur und Sport.
-
-2
-
-411.5.1
-
-Sonderschulunterricht – G
-
-Art. 8
-Unentgeltlichkeit
-1
-Der Besuch der Sonderklasse, die Transporte, die Lehrmittel und das übri ge Schulmaterial sind unentgeltlich.
-2
-Die Gemeinden und die Sonderschulen können bei den Eltern einen Betrag
-einfordern, der die Kosten besonderer Leistungen oder Dienste vollständig
-oder teilweise deckt.
-Art. 9
-Ort des Schulbesuchs
-1
-Die Schüler besuchen die ihren Bedürfnissen entsprechende Sonderklasse,
-die am nächsten bei ihrem Wohnsitz gelegen ist, ohne Rücksicht auf den
-Schulkreis im Sinne des Schulgesetzes.
-2
-Der Sonderschulinspektor (der Inspektor) kann einem Schüler erlauben,
-aus sprachlichen Gründen eine andere Sonderklasse zu besuchen.
-3
-Der Inspektor kann in anderen Fällen einen Schüler ermächtigen oder verpflichten, eine andere Sonderschule oder Sonderklasse zu besuchen, wenn
-das Interesse des Schülers es erfordert.
-4
-Der Entscheid wird nach Anhören der Eltern, des Lehrers oder der Erziehergruppe getroffen; darin wird vermerkt, welche Sonderschule oder
-Sonderklasse den Schüler aufzunehmen hat.
-2
-
-Organisation und Betrieb
-
-Art. 10
-Organe
-1
-In den Sonderklassen, die Gemeinden unterstehen, übernehmen die Verwaltungskommmissionen die Aufgaben der Schulkommissionen und verfügen über die entsprechenden Befugnisse.
-2
-In den Sonderklassen von privaten Institutionen werden die den Schulkommissionen vom Schulgesetz zugewiesenen Befugnisse von den Organen ausgeübt, die von deren Statuten bezeichnet werden.
-3
-Eine angemessene Vertretung der Eltern und der Lehrer muss gewährleis tet sein.
-Art. 11
-Schulfreie Tage
-1
-Während der Vorschulzeit und der obligatorischen Schulzeit haben die
-Schüler ausser am Sonntag und an den gesetzlichen Feiertagen an drei
-Halbtagen pro Woche frei.
-2
-Die Schüler, die die Sonderschule nach Abschluss der obligatorischen
-Schulzeit besuchen, haben ausser am Sonntag und an den gesetzlichen Feiertagen an zwei Halbtagen pro Woche frei.
-3
-
-411.5.1
-
-Sonderschulunterricht – G
-3
-
-Die Verwaltungskommissionen oder das leitende Organ haben die Befugnis, Ausnahmen von der Zahl der schulfreien Tage zu bewilligen, falls die
-Art der Behinderung des Schülers es erfordert.
-Art. 12
-Pädagogische und erzieherische Ziele
-1
-Der Lehrer oder die Erziehergruppe halten periodisch, nach Anhören des
-Therapeutenteams, für jeden Schüler die seinen Fähigkeiten entsprechenden
-pädagogischen und erzieherischen Ziele sowie die Anzahl Wochenstunden
-pro Fach fest, die für ihn vorzusehen sind.
-2
-Sie berücksichtigen soweit als möglich die von der Direktion erarbeiteten
-Lehrpläne und Richtlinien.
-Art. 13
-Religionsunterricht und Bibelunterricht
-1
-Während der obligatorischen Schulzeit sieht der wöchentliche Stundenplan
-eine bestimmte Zeit vor, die den anerkannten Kirchen für ihren Religionsunterricht zur Verfügung steht. Die anerkannten Kirchen haben das Recht,
-zu diesem Zweck die Schulräumlichkeiten zu benützen.
-2
-Während der obligatorischen Schulzeit wird den Schülern auch Bibel–unterricht erteilt, dessen Inhalt von den anerkannten Kirchen festgelegt wird.
-3
-Die Eltern können ohne Angabe von Gründen schriftlich erklären, dass
-ihre Kinder den Religionsunterricht und den Bibelunterricht nicht besuchen.
-4
-Die durch die Sondergesetzgebung anderen Religionsgemeinschaften
-gewährten Vorrechte bleiben vorbehalten.
-Art. 14
-
-Eröffnung, Zusammenlegung, Teilung und Aufhebung von
-Klassen
-1
-Die Direktion entscheidet über die Eröffnung, die Zusammenlegung, die
-Teilung und die Aufhebung von Klassen, in den Gemeinden auf Antrag der
-Verwaltungskommissionen und in den anerkannten Sonderschulen auf Antrag des jeweiligen leitenden Organs.
-2
-Die Direktion entscheidet auch über den Bestand an pädagogischem und
-psycho-pädagogischem Personal.
-Art. 15
-Einrichtung der Räume
-1
-Die Klassenzimmer der Sonderklassen, die nicht einem Heim angeschlossen sind, sind soweit möglich in die Gebäude der Regelschule zu integrie ren.
-
-4
-
-411.5.1
-
-Sonderschulunterricht – G
-
-Art. 16
-Verweis auf das Schulgesetz
-1
-Die Bestimmungen des Schulgesetzes über das Schuljahr (Art. 21), über
-die Sonderurlaube (Art. 24) und über die Klassenbestände (Art. 28) sind
-sinngemäss anwendbar.
-3
-3.1
-
-Eltern und Schüler
-Eltern
-
-Art. 17
-Unterstützung der Eltern
-1
-Bei Bedarf kann der Staat die Eltern, denen die Behinderung ihres Kindes
-Schwierigkeiten bereitet, mit geeigneten kollektiven oder individuellen
-Massnahmen unterstützen.
-2
-Er kann sich namentlich subsidiär an den Kosten für Konferenzen, Treffen
-und für Ausbildungskurse der Elternvereine beteiligen oder einen Sozialdienst oder eine Sonderschule mit der Organisation solcher Veranstaltungen
-beauftragen.
-Art. 18
-Verweis auf das Schulgesetz
-1
-Die Bestimmungen des Schulgesetzes über die Umschreibung des Begriffs
-«Eltern», über die Zusammenarbeit zwischen Eltern und Schule und über
-die Verletzung der Schulpflichten (Art. 30 bis 32) sind sinngemäss anwendbar.
-3.2
-
-Schüler
-
-Art. 19
-Einschulung in eine Sonderklasse innerhalb des Kantons
-1
-Scheint es angezeigt, dass ein Kind eine Sonderklasse besucht, so spricht
-sich der Inspektor mit dessen Eltern, dem Lehrer, den betreffenden Schul diensten und nötigenfalls mit den Ärzten aus, um in Übereinstimmung eine
-Lösung zu finden.
-2
-Um den Entscheid über die Einschulung in eine Sonderklasse zu erleich tern, kann das Kind einen Probeaufenthalt absolvieren.
-3
-Besteht weiterhin Uneinigkeit, so entscheidet der Inspektor im Interesse
-des Kindes; für die Einschulung in ein Heim bedarf es jedoch der Zustimmung der Eltern.
+Heute: Volkswirtschaftsdirektion.
 
 5
 
 411.5.1
 
-Sonderschulunterricht – G
+Sonderpädagogik – G
+4
 
-Art. 20
-Einschulung in eine Sonderklasse ausserhalb des Kantons
+Die Direktion amtet als kantonale Kontaktstelle im Sinne von Artikel 10
+des Sonderpädagogik-Konkordats für sämtliche Fragen der Sonderpädagogik.
+Art. 11
+Inspektorat
 1
-Der Inspektor kann von Amtes wegen oder auf Verlangen der Eltern nötigenfalls die Einschulung in eine Sonderklasse ausserhalb des Kantons beantragen. Diese kommt jedoch nur in begründeten Fällen in Frage.
+Der Kanton ist für die Inspektion der sonderpädagogischen Einrichtungen
+in Inspektoratskreise eingeteilt, die der Staatsrat festlegt.
 2
-Nach Einholen der Stellungnahme der Direktion leitet er den Antrag zum
-Entscheid an die Direktion weiter, die für die Integration behinderter Personen zuständig ist 2).
-Art. 21
-Kontrolle
-1
-Der Lehrer oder die Erziehergruppe informieren die Eltern und den Inspektor über die Entwicklung des Schülers, der den Sonderschulunterricht
-besucht.
-2
-Stellt sich dabei heraus, dass sich der Sachverhalt, der zum Entscheid ge führt hat, wesentlich geändert hat, so muss der Inspektor die Situation neu
-prüfen.
-Art. 22
-Wechsel in eine andere Sonderklasse oder Sonderschule
-1
-Für den Wechsel von einer Sonderklasse oder einer Sonderschule in eine
-andere sind die schulischen Kenntnisse, die Fähigkeiten, das Verhalten und
-das Alter des Schülers massgebend.
-2
-Über einen allfälligen Wechsel entscheiden die folgenden Personen:
-a) bei einem Klassenwechsel: der Lehrer oder die als pädagogisch verantwortlich bezeichnete Person nach Stellungnahme der Erziehergruppe und des Therapeutenteams;
-b) bei einem Schulwechsel: der Inspektor gemäss dem in den Artikeln 19
-und 20 dieses Gesetzes vorgesehenen Verfahren.
-Art. 23
-Praktika und Berufsvorbereitungsklassen
-1
-Die Praktika und Berufsvorbereitungsklassen bezwecken, den Übergang
-von der Schule in die Arbeitswelt zu erleichtern und den Antritt einer den
-Fähigkeiten des Schülers entsprechenden Berufsausbildung zu ermöglichen.
-2
-Die Berufsvorbereitungsklassen nehmen grundsätzlich dezentralisiert diejenigen Schüler auf, die ihre obligatorische Schulzeit beendet haben. Der
-Staat fördert die Eröffnung solcher Klassen.
+Die Sonderschulinspektorin oder der Sonderschulinspektor ist in ihrem
+oder seinem Kreis und im Rahmen der von den kantonalen Behörden be schlossenen Vorgaben verantwortlich für die Qualität des Betriebs der sonderpädagogischen Einrichtungen und des dort erteilten Unterrichts sowie für
+die sonderpädagogische Beratung der Regelschule in pädagogischen, didaktischen und erzieherischen Belangen.
 3
-Wenn die Umstände es rechtfertigen, kann der Inspektor einem Schüler erlauben, ab dem achten Schuljahr ein Praktikum zu absolvieren.
+Die Sonderschulinspektorin oder der Sonderschulinspektor untersteht der
+Gesetzgebung über das Staatspersonal, soweit in diesem Gesetz oder in den
+Ausführungsbestimmungen keine besonderen oder ergänzenden Vorschriften
+festgelegt werden.
+4
+Die Sonderschulinspektorin oder der Sonderschulinspektor muss über ein
+von der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren
+(EDK) anerkanntes Lehrdiplom im Bereich der Sonderpädagogik, über
+mehrere Jahre Unterrichtserfahrung in Sonderpädagogik und über eine
+angemessene Zusatzausbildung verfügen.
+5
+Sie oder er erfüllt ihre oder seine Aufgaben nach den Grundsätzen dieses
+Gesetzes und dem vom Staatsrat genehmigten Funktionsbeschrieb. Sie oder
+er ist Mitglied der Konferenz der Schulinspektorinnen und Schulinspektoren.
+Art. 12
+Leitung der sonderpädagogischen Einrichtung
+1
+Die Leitung einer sonderpädagogischen Einrichtung übt für die Schülerin nen und Schüler, die diese besuchen, die Befugnisse einer Schulleitung aus.
+1.4
 
-2)
+Sonderpädagogisches Fachpersonal
 
-Heute: Direktion für Gesundheit und Soziales.
+Art. 13
+Grundausbildung
+1
+Die Grundausbildung des heil- und sonderpädagogischen Fachpersonals,
+das Kinder sowie Schülerinnen und Schüler unterrichtet, wird im Bundesrecht, in den Diplomanerkennungsreglementen der EDK oder von der Direktion geregelt.
 
 6
 
 411.5.1
 
-Sonderschulunterricht – G
+Sonderpädagogik – G
 
-Art. 24
-Verweis auf das Schulgesetz
+Art. 14
+Anstellung
 1
-Die Bestimmungen des Schulgesetzes über das Recht auf Unterricht (Art.
-33 Abs. 1, 3, 4 und 5) und über die Schüler (Art. 35, 36, 38, 40–42) sind
-sinngemäss anwendbar.
-4
-
-Lehrer
-
-Art. 25
-Aufgabe
-1
-Der Lehrer erfüllt seine Aufgabe gemäss dem Artikel 43 des Schulgesetzes.
+Die schulischen Heilpädagoginnen und Heilpädagogen und die sonderpädagogischen Mitarbeiterinnen und Mitarbeiter sowie die Assistenzpersonen
+unterstehen der Gesetzgebung über das Staatspersonal, soweit in diesem Gesetz oder in den Ausführungsbestimmungen keine besonderen oder ergänzenden Vorschriften festgelegt werden.
 2
-Er arbeitet zudem mit den Schuldiensten, den pädagogisch-therapeutischen
-Diensten, dem Arzt und dem Kinder- und Jugendpsychiatrischen Dienst zusammen.
-Art. 26
-Dienstverhältnis
-1
-Für die Lehrer, die eine Sonderklasse unterrichten, deren Träger eine juristische Person des öffentlichen Rechts ist, gelten sinngemäss die Artikel 44–
-50 des Schulgesetzes.
-2
-Für die Lehrer, die eine Sonderklasse unterrichten, deren Träger eine juristische Person des Privatrechts ist, gelten die Vorschriften des Obligationenrechts über den Arbeitsvertrag.
+Sie erfüllen ihre Aufgaben gemäss den in diesem Gesetz und im Schulge setz festgelegten Grundsätzen und den vom Staatsrat genehmigten Funkti onsbeschrieben.
 3
-Die Direktion begutachtet die Anstellung der Lehrer durch die juristischen
-Personen des Privatrechts. Die Bewerber müssen eine angemessene wissenschaftliche und pädagogische Ausbildung vorweisen können. Die Direktion
-legt fest, welche Diplome verlangt werden. Sie entscheidet über die Gleichwertigkeit von anderen Diplomen und Ausbildungen.
-Art. 27
-Verweis auf das Schulgesetz
+Die Verteilung der Kosten für die Anstellung des heilpädagogischen Lehrpersonals und für die Anstellung der schulischen Assistenzpersonen wird in
+den Artikeln 66 ff. des Schulgesetzes geregelt.
+4
+Die von den sonderpädagogischen Einrichtungen angestellten schulischen
+Heilpädagoginnen und Heilpädagogen sowie sonderpädagogischen Fachpersonen unterstehen einem bestehenden Gesamtarbeitsvertrag oder, wenn kein
+solcher besteht, der Gesetzgebung über das Staatspersonal, soweit in diesem
+Gesetz oder in den Ausführungsbestimmungen keine besonderen oder ergänzenden Vorschriften festgelegt werden. Sie erfüllen ihre Aufgaben gemäss den in diesem Gesetz festgelegten Grundsätzen.
+5
+Die schulischen Heilpädagoginnen und Heilpädagogen, das sonderpädagogische Fachpersonal sowie die von den sonderpädagogischen Einrichtungen
+angestellten Therapeutinnen und Therapeuten müssen bei ihrer Anstellung
+einen Sonderprivatauszug aus dem Strafregister gemäss Artikel 371a des
+Schweizerischen Strafgesetzbuchs oder bei ausländischer Staatsangehörigkeit ein gleichwertiges Dokument vorlegen. Während einer Übergangsperiode bis 31. Dezember 2026 müssen die erfolgreichen Bewerberinnen und
+Bewerber zusätzlich einen ordentlichen Strafregisterauszug vorlegen.
+Art. 15
+Unterrichtsberechtigung
 1
-Die Bestimmungen des Schulgesetzes über die Anhörung der Lehrer (Art.
-51) und über die Berufsverbände (Art. 52) sind sinngemäss anwendbar.
+Bei der Anstellung erhält die schulische Heilpädagogin oder der schulische
+Heilpädagoge eine Unterrichtsberechtigung. Der Anstellungsvertrag gilt als
+Unterrichtsberechtigung.
+2
+Die Unterrichtsberechtigung endet mit dem Ablauf des Vertrags oder mit
+ihrem Entzug, unabhängig davon, welche Behörde die Massnahme ausgesprochen hat.
 
 7
 
 411.5.1
 
-Sonderschulunterricht – G
+Sonderpädagogik – G
 
-5
-
-Schuldienste
-
-Art. 28
-
-Schulpsychologische, logopädische und psychomotorische
-Dienste
+Art. 16
+Entzug der Unterrichtsberechtigung
 1
-Die Sonderschulen privaten oder öffentlichen Rechts können über eigene
-Schuldienste auf dem Gebiet der Schulpsychologie, der Logopädie und der
-Psychomotoriktherapie verfügen. Sie stellen das nötige qualifizierte Personal nach Stellungnahme der Direktion und der Direktion, die für die Integration behinderter Personen zuständig ist 3), an.
+Die Direktion kann die Unterrichtsberechtigung in folgenden Fällen vorübergehend oder endgültig entziehen: Die schulische Heilpädagogin oder
+der schulische Heilpädagoge hat folgenschwere Handlungen begangen, die
+mit ihrer oder seiner Funktion unvereinbar sind oder welche die Sicherheit
+oder den Ruf der Schule oder der sonderpädagogischen Einrichtung erheblich gefährden können, oder die betreffende Person ist namentlich infolge
+von Suchtproblemen oder psychischen Störungen nicht mehr in der Lage,
+ihre Funktion auszuüben.
 2
-Sie arbeiten untereinander und mit den Schuldiensten der Gemeinden zusammen, insbesondere im Bereich der Anstellung des Personals.
+Die Unterrichtsberechtigung kann nur im Anschluss an ein Verwaltungsverfahren nach der Gesetzgebung über das Staatspersonal oder nach einem
+Rücktritt aus einem Grund nach Absatz 1 entzogen werden.
 3
-Die Direktion legt fest, welche Diplome die Psychologen, die Logopäden
-und die Psychomotoriktherapeuten vorweisen müssen. Sie entscheidet über
-die Gleichwertigkeit von anderen Diplomen oder Ausbildungen.
-Art. 29
-Medizinisch-pädagogische Dienste
-1
-Die Sonderschulen arbeiten mit einem erfahrenen Arzt zusammen und
-können die Hilfe eines kinderpsychiatrischen Dienstes in Anspruch nehmen.
-Art. 30
-Frühberatungsdienste
-1
-Das Ziel der Frühberatungsdienste ist es, die Entwicklung des Kindes ent sprechend seiner Behinderung anzuregen und zusammen mit den Eltern zu
-versuchen, die besten Integrationsmöglichkeiten in der Familie, dem sozia len Umfeld und der Schule zu finden.
-2
-Die Frühberatungsdienste begleiten das Kind auf Antrag der Eltern oder
-des behandelnden Arztes ab den ersten Lebensmonaten bis zum Beginn der
-obligatorischen Schulzeit.
-3
-Das Ausführungsreglement regelt, unter welchen Bedingungen diese
-Dienste ihre Hilfe unentgeltlich gewähren.
+Der Entzug der Unterrichtsberechtigung wird der EDK zur Aufnahme in
+die interkantonale Liste von Lehrpersonen, denen die Unterrichtsberechtigung entzogen wurde, gemeldet.
 4
-Die Schaffung von Frühberatungsstellen unterliegt der Bewilligung der Direktion, die für die Integration behinderter Personen zuständig ist; die Direktion stellt Antrag.
-Art. 31
-Schul- und Berufsberatung
+Das Eintragen und Löschen, die Rechtsmittel und der Zugang zur Liste
+werden in der interkantonalen Vereinbarung über die Anerkennung von Ausbildungsabschlüssen geregelt.
+1.5
+
+Datenschutz und Schutz der Privatsphäre
+
+Art. 17
+Datenerhebung
 1
-Die Schul- und Berufsberatung wird vom zuständigen Organ gewährleistet, das vom Bundesgesetz über die Invalidenversicherung bezeichnet wird.
-
-3)
-
-Heute: Direktion für Gesundheit und Soziales.
+Die Direktion und die Ämter können Personendaten, einschliesslich besonders schützenswerter Daten, über Kinder sowie Schülerinnen und Schüler,
+denen sonderpädagogische Massnahmen gewährt werden, bearbeiten.
+2
+Die Daten, insbesondere was deren Erhebung betrifft, werden nur so weit
+bearbeitet, als dies für den Zweck der Verfügungen über die Gewährung von
+sonderpädagogischen Unterstützungsmassnahmen sowie deren Umsetzung
+und Überprüfung erforderlich ist.
+Art. 18
+Schutz der Privatsphäre
+1
+Den schulischen Heilpädagoginnen und Heilpädagogen, dem sonderpädagogischen Fachpersonal, dem Personal der logopädischen, psychologischen
+und psychomotorischen Dienste und den Schulbehörden ist es untersagt, Informationen aus dem Privatbereich der Kinder, der Schülerinnen und Schüler oder ihrer Angehörigen, die sie in der Ausübung ihrer Tätigkeit erhalten
+haben, an unberechtigte Dritte weiterzugeben.
 
 8
 
 411.5.1
 
-Sonderschulunterricht – G
+Sonderpädagogik – G
 
-Art. 32
-Didaktisches Zentrum und kantonale Lehrmittelverwaltung
+Art. 19
+Datenzugriff
 1
-Die Sonderschulen können die Dienste des Didaktischen Zentrums der
-Pädagogischen Hochschule und der Kantonalen Lehrmittelverwaltung in
-Anspruch nehmen.
-6
-
-Kantonale Schulbehörden
-
-Art. 33
-Staatsrat
-1
-Der Staatsrat übt die Oberaufsicht über den Sonderschulunterricht aus.
+Die Ämter führen ein Datenbearbeitungssystem mit den gemäss Artikel 17
+erhobenen Daten.
 2
-Er übt die Befugnisse aus, die ihm dieses Gesetz und die Reglemente über tragen.
+Der Staatsrat legt die Datenkategorien, welche die Ämter im Datenbear beitungssystem bearbeiten dürfen, sowie die Regeln und die Beschränkung
+der Zugriffsberechtigung fest.
 3
-Er erlässt die notwendigen Ausführungsbestimmungen; er kann der Direktion die Befugnis zum Erlass von Ausführungsbestimmungen in besonderen
-Bereichen übertragen.
-Art. 34
-Direktion
+Weiteren Behörden kann mit einer Verordnung ein Zugang durch Abrufverfahren gewährt werden, falls dies aufgrund eines überwiegenden Interesses zur Durchführung und Überprüfung von sonderpädagogischen Massnahmen nötig ist.
+Art. 20
+Datenbekanntgabe
 1
-Die Direktion 4) übt die Aufsicht über den Unterricht und die Erziehung in
-den Sonderklassen aus und fördert die Entwicklung des Sonderschulunterrichts.
+Wird eine Massnahme gewährt, so können die Ämter und die Abklärungsstelle Personendaten, auch besonders schützenswerte, zum Kind bzw. zur
+Schülerin oder zum Schüler mit den an der Betreuung beteiligten Fachper sonen, namentlich den Schulleitungen und den Leitungen der sonderpädagogischen Einrichtungen sowie den Lehrpersonen der Regelschule und der
+sonderpädagogischen Einrichtungen, austauschen. Dabei dürfen nur Daten
+ausgetauscht werden, die für die Durchführung der Massnahme nötig oder
+nützlich sind und dem Kindeswohl dienen. Dieser Datenaustausch kann
+auch ohne Zustimmung der Eltern erfolgen.
 2
-Sie sorgt dafür, dass die Gemeinden und die Sonderschulen die Aufgaben
-erfüllen, die ihnen durch dieses Gesetz und die Reglemente übertragen werden.
+Vorbehalten bleiben die besonderen Geheimhaltungspflichten (Art. 18)
+und die Regeln über das Bearbeiten von Personendaten gemäss der entsprechenden Gesetzgebung.
 3
-Sie übt im Weiteren die Befugnisse aus, die dem Staat zustehen und die
-durch das Gesetz oder die Reglemente nicht ausdrücklich einem anderen
-Organ vorbehalten sind.
-Art. 35
-Inspektoren
-1
-Der Kanton wird für die Inspektion der Sonderschulen in Kreise eingeteilt,
-die vom Staatsrat in einem Beschluss festgelegt werden.
+Die Bestimmungen der Kindesschutzgesetzgebung bleiben ebenfalls vorbehalten.
 2
-Die Inspektoren unterstehen der Gesetzgebung über das Staatspersonal und
-sind dem Amt unterstellt, das für die obligatorische Schule zuständig ist 5).
-3
-Sie üben die Befugnisse aus, die ihnen durch dieses Gesetz und sinngemäss durch den Artikel 125 des Schulgesetzes übertragen werden.
-4
-Sie sind Mitglieder der Konferenz der Schulinspektoren, die durch das
-Schulgesetz (Art. 126) eingesetzt worden ist.
-4)
-5)
+2.1
 
-Heute: Direktion für Erziehung, Kultur und Sport.
-Heute: Amt für deutschsprachigen obligatorischen Unterricht oder Amt für französischspra chigen obligatorischen Unterricht.
+Organisation des sonderpädagogischen Angebots
+Leistungsanbieter
+
+Art. 21
+Organisation des Angebots
+1
+Die Direktion regelt die Verteilung des Angebots an sonderpädagogischen
+Massnahmen.
+Art. 22
+Interkantonale Zusammenarbeit
+1
+Die Direktion baut das sonderpädagogische Angebot in Koordination mit
+den Angeboten anderer Kantone auf.
 
 9
 
 411.5.1
 
-Sonderschulunterricht – G
+Sonderpädagogik – G
 
-7
-
-Rechtsmittel
-
-Art. 36
-Entscheid des Lehrers oder der Sonderschule, Einsprache
+Art. 23
+Leistungsanbieter
 1
-Gegen jeden Entscheid eines Lehrers oder des leitenden Organs einer
-Sonderschule, der die Stellung eines Schülers beeinträchtigt oder zu beeinträchtigen vermag, kann von den Eltern innert zehn Tagen schriftlich Ein sprache erhoben werden.
+Die sonderpädagogischen Leistungen werden vom Staat, von den Gemeinden und den von der Direktion anerkannten sonderpädagogischen Einrichtungen erbracht.
 2
-Die Einsprache ist an den Inspektor zu richten; er entscheidet in kurzer
-Frist.
+Nur im Vorschul- und im Nachschulbereich werden die logopädischen und
+psychomotorischen Massnahmen von freischaffenden Leistungsanbietern,
+die von der Direktion anerkannt werden, erbracht. Die Abklärungsstelle
+kann hiervon eine Ausnahme gemäss Artikel 5 Abs. 5 genehmigen.
 3
-Das Staatsrat regelt das Einspracheverfahren.
-Art. 37
-Entscheid des Inspektors, Beschwerde
+Im Vorschulbereich können Mandate, insbesondere zur Primär- und Sekundärprävention, an anerkannte freischaffende logopädische Leistungsanbieter
+vergeben werden.
+4
+Die freischaffenden Leistungsanbieter müssen im Rahmen ihres Anerkennungsgesuchs einen Sonderprivatauszug aus dem Strafregister gemäss Artikel 371a des Schweizerischen Strafgesetzbuchs oder bei ausländischer
+Staatsangehörigkeit ein gleichwertiges Dokument vorlegen. Während einer
+Übergangsperiode bis 31. Dezember 2026 müssen die erfolgreichen Bewerberinnen und Bewerber zusätzlich einen ordentlichen Strafregisterauszug
+vorlegen.
+2.2
+
+Sonderpädagogische Einrichtungen und Leistungsverträge
+
+Art. 24
+Sonderpädagogische Einrichtungen
 1
-Gegen jeden Entscheid eines Inspektors, der die Stellung eines Schülers
-beeinträchtigt oder zu beeinträchtigen vermag, kann von den Eltern oder
-dem leitenden Organ der Sonderschule innert zehn Tagen eine Beschwerde
-bei der Direktion eingereicht werden.
-Art. 38
-Entscheide der Gemeinde
-1
-Die Entscheide, die von den Organen einer Gemeinde oder einem Gemeindeverband gefällt werden, können gemäss den Bestimmungen des Gesetzes
-über die Gemeinden angefochten werden.
-Art. 39
-Verwaltungsstreitigkeiten
-1
-Über Streitigkeiten zwischen Gemeinden, zwischen Gemeindeverbänden
-oder zwischen Gemeinden und Gemeindeverbänden wird gemäss der Gesetzgebung über die Gemeinden entschieden. Gehören die Parteien jedoch
-nicht demselben Bezirk an, so ist die Direktion zuständig.
-2
-Über Streitigkeiten zwischen einer Gemeinde und einem Lehrer oder ei nem Inspektor oder zwischen einer Sonderschule und einem Inspektor entscheidet die Direktion.
-Art. 40
-Aufsichtsbeschwerde der Eltern
-1
-Sind die Rechtsmittel der Einsprache oder der Beschwerde nicht gegeben,
-so können die Eltern Aufsichtsbeschwerde einreichen gegen Handlungen
-oder Unterlassungen eines Lehrers, des pädagogisch Verantwortlichen, des
-leitenden Organs einer Sonderschule oder des Inspektors, die sie oder ihre
-Kinder persönlich und schwerwiegend treffen und die gegen Bestimmungen
-dieses Gesetzes, des Schulgesetzes oder der Reglemente verstossen.
-2
-Die Aufsichtsbeschwerde kann nur nach Ausschöpfung aller internen
-Rechtsmittel eingereicht werden.
+Die Direktion anerkennt im Rahmen des kantonalen Konzepts sonderpädagogische Einrichtungen, die namentlich folgende Voraussetzungen erfüllen:
+a) Sie bieten sonderpädagogische Leistungen im Sinne der Artikel 5, 6
+und 7 dieses Gesetzes an.
+b) Sie sind im Besitz einer Betriebsbewilligung der zuständigen Kantonsbehörde.
+c) Sie verfügen über eine Infrastruktur, die den angebotenen Massnahmen angepasst ist und den Bedürfnissen der Kinder sowie der Schüle rinnen und Schüler gerecht wird.
+d) Sie halten die Qualitätsstandards der EDK für Leistungsanbieter im
+sonderpädagogischen Bereich ein.
+e) Sie erfüllen die Bestimmungen eines bestehenden allgemeinverbindlichen Gesamtarbeitsvertrags oder der Gesetzgebung über das Staatspersonal.
+
 10
 
 411.5.1
 
-Sonderschulunterricht – G
-3
-
-Die Beschwerdeinstanz beurteilt, ob die Aufsichtsbeschwerde begründet
-ist und teilt dies dem Beschwerdeführer mit.
-4
-Der Beschwerdeführer kann gegen den Entscheid, der die Aufsichtsbe schwerde für unzulässig oder unbegründet erklärt, innert zehn Tagen bei der
-Direktion Beschwerde erheben.
-5
-Der Staatsrat bezeichnet die Beschwerdebehörden und regelt das Verfahren.
-Art. 41
-Verweis auf das Schulgesetz
-1
-Die Bestimmungen des Schulgesetzes über die Entscheide des Oberamtmanns oder der Direktion (Art. 118) und über die Aufsichtsbeschwerde der
-Lehrer, die im öffentlich-rechtlichen Verhältnis angestellt sind (Art. 120),
-sind ebenfalls anwendbar.
-8
-
-Schlussbestimmungen
-
-Art. 42
-Aufhebung bisherigen Rechts
-1
-Das Nachtragsgesetz vom 10. Mai 1904 über den Primarunterricht [Art. 3,
-Sonderschulung] (SGF 411.5.1) wird aufgehoben.
-Art. 43
-Änderung bisherigen Rechts
-1
-Das Gesetz vom 23. Mai 1985 über den Kindergarten, die Primarschule
-und die Orientierungsschule (Schulgesetz; SGF 411.0.1) wird wie folgt geändert:
-...
-Art. 44
-1
-Das Gesetz vom 20. Mai 1986 für Hilfe an Sonderheime für Behinderte
-und Schwererziehbare (SGF 834.1.2) wird wie folgt geändert:
-...
-Art. 45
-Vollzug und Inkrafttreten
-1
-Der Staatsrat wird mit dem Vollzug dieses Gesetzes beauftragt.
+Sonderpädagogik – G
 2
-Er bestimmt das Datum des Inkrafttretens. 6)
 
-6)
-
-Datum des Inkrafttretens: 1. September 1995 (StRB 31.01.1995).
+Die Direktion kann unter diesen sonderpädagogischen Einrichtungen
+Sonderschulen und Einrichtungen mit Tagesstrukturen oder interner Unterbringung anerkennen. Die Sonderschulen bieten verstärkte sonderpädagogische Massnahmen an.
+3
+Die Direktion und die anerkannten sonderpädagogischen Einrichtungen
+schliessen eine mehrjährige Rahmenvereinbarung und jährliche Leistungsverträge ab.
+4
+Die sonderpädagogischen Einrichtungen nehmen alle Schülerinnen und
+Schüler auf, die sie im Rahmen ihrer Aufgaben und ihrer Ausstattung
+betreuen und unterrichten können.
+5
+Die Anerkennung ist befristet. Sie kann erneuert werden.
+6
+Die allgemeinen Bestimmungen des Schulgesetzes (1. Abschnitt) sowie
+dessen Bestimmungen über den allgemeinen Schulbetrieb, über die Eltern,
+über die Schülerinnen und Schüler sowie über den privaten Unterricht gelten sinngemäss für die Sonderklassen der sonderpädagogischen Einrichtungen. Vorbehalten bleiben spezifische Regelungen der Sonderpädagogik sowie diejenigen über die Bedürfnisse der betroffenen Schülerinnen und Schüler.
+Art. 25
+Mehrjährige Rahmenvereinbarung
+1
+Die mehrjährige Vereinbarung regelt die allgemeinen Grundsätze der Zusammenarbeit der Direktion und der sonderpädagogischen Einrichtung bei
+den sonderpädagogischen oder stationären Leistungen für Kinder sowie für
+Schülerinnen und Schüler mit besonderem Bildungsbedarf.
+2
+Im Besonderen stützt sie sich auf die Massnahmen, welche die Selbstständigkeit von Kindern sowie von Schülerinnen und Schülern mit besonderem
+Bildungsbedarf fördern, ihnen den Zugang zur Ausbildung und die Eingliederung in das soziale, wirtschaftliche und berufliche Leben erleichtern und
+ihnen bedürfnisgerechte Leistungen gewährleisten.
+Art. 26
+Jährlicher Leistungsvertrag
+1
+Der jährliche Leistungsvertrag bestimmt insbesondere den Gegenstand und
+den Zweck des Kantonsbeitrags, die tatsächlich erwarteten Leistungen, die
+Höhe des Kantonsbeitrags, die Berechnungsgrundlagen und -modalitäten,
+die Auflagen und Bedingungen an den Leistungsanbieter sowie die Folgen
+bei deren Nichteinhaltung gemäss der kantonalen Subventionsgesetzgebung.
+2
+Im Jahresvertrag werden namentlich die zugesprochenen Mittel angegeben, wobei die Eigenmittel der sonderpädagogischen Einrichtung sowie allfällige andere öffentliche oder private Subventionen, welche sie erhält, berücksichtigt werden, mit Ausnahme von Spenden.
 
 11
 
 411.5.1
 
-Sonderschulunterricht – G
+Sonderpädagogik – G
+
+3
+
+Zugang zum sonderpädagogischen Angebot
+
+Art. 27
+Vorschulbereich
+1
+Niederschwellige sonderpädagogische Massnahmen (NM) in der
+heilpädagogischen Früherziehung und der Psychomotorik werden von den
+Eltern bei der Leitung des betreffenden Leistungsanbieters beantragt, die
+darüber entscheidet.
+2
+Verstärkte sonderpädagogische Massnahmen (VM) in der heilpädagogischen Früherziehung werden von den Eltern gemäss den Artikeln 30–32 beantragt.
+3
+Logopädische Massnahmen werden von den Eltern und dem von ihnen
+beigezogenen Leistungsanbieter im Sinne von Artikel 23 Abs. 2 bei der zuständigen Fachperson des für die Sonderpädagogik verantwortlichen
+Amtes 3) gemeinsam beantragt. Gestützt auf die Beurteilung der Fachperson
+entscheidet die Sonderschulinspektorin oder der Sonderschulinspektor über
+die Gewährung der Massnahme.
+Art. 28
+
+Obligatorische Schulzeit – Niederschwellige sonderpädagogische Massnahmen (NM) und pädagogisch-therapeutische
+Massnahmen
+1
+Schülerinnen und Schüler, die niederschwellige sonderpädagogische Massnahmen (NM) erhalten, werden in der Regelschule unterrichtet.
+2
+Der Zugang zu niederschwelligen (NM) und zu pädagogisch-therapeutischen Massnahmen wird in der Schulgesetzgebung geregelt.
+Art. 29
+
+Obligatorische Schulzeit – Verstärkte sonderpädagogische
+Massnahmen (VM)
+1
+Schülerinnen und Schüler, die verstärkte sonderpädagogische Massnahmen
+(VM) erhalten, werden entweder in der Regelschule oder in einer sonderpädagogischen Einrichtung unterrichtet.
+2
+Verstärkte sonderpädagogische Massnahmen (VM) können ausnahmsweise
+und für befristete Zeit zuhause oder in einer Spitaleinrichtung erbracht werden.
+3
+Wird die Schülerin oder der Schüler in einer sonderpädagogischen Einrichtung unterrichtet, so sorgt diese für die Durchführung der Massnahmen und
+informiert jedes Jahr die Wohnsitzgemeinde der Schülerin oder des Schülers
+darüber.
+
+3)
+
+Heute: Amt für Sonderpädagogik.
+
+12
+
+411.5.1
+
+Sonderpädagogik – G
+
+Art. 30
+
+Obligatorische Schulzeit – Zugang zu verstärkten sonderpädagogischen Massnahmen (VM)
+1
+Verstärkte sonderpädagogische Massnahmen (VM) werden von den Eltern
+bei der Abklärungsstelle beantragt.
+2
+Die Eltern werden von den Fachpersonen, die ihr Kind betreuen, bei der
+Formulierung ihres Antrags beraten.
+3
+Vorab müssen die Eltern und die Lehrperson eine Standortbestimmung
+nach einem vorgegebenen Verfahren erstellen.
+4
+Ausnahmsweise können auch die Fachpersonen, welche die Schülerin oder
+den Schüler betreuen, ohne Einbezug der Eltern den Antrag gemäss Absatz
+1 stellen, wenn der besondere Bildungsbedarf der Schülerin oder des Schülers klar erwiesen ist. In diesem Fall kann das Sonderschulinspektorat die
+Bilanzberichte und Diagnosen, die für die Beurteilung durch die Abklärungsstelle benötigt werden, anordnen.
+Art. 31
+Obligatorische Schulzeit – Abklärungsstelle
+1
+Die Direktion schafft eine Abklärungsstelle und bestimmt ihre Mitglieder.
+2
+Die Abklärungsstelle kann für den vom Antrag betroffenen Fachbereich
+kompetente Sachverständige beiziehen.
+3
+Gestützt auf das vom interdisziplinären Netzwerk vorbereitete Dossier ermittelt die Abklärungsstelle den Bedarf an verstärkten sonderpädagogischen
+Massnahmen (VM) und gibt eine Stellungnahme zum Umfang, zur Art und
+zum Durchführungsort der Massnahmen ab. Diese Stellungnahme zuhanden
+der Sonderschulinspektorin oder des Sonderschulinspektors ist Teil des standardisierten Abklärungsverfahrens gemäss Artikel 7 des SonderpädagogikKonkordats und wird den Eltern zur Kenntnisnahme mitgeteilt.
+4
+Die Abklärungsstelle kann gegebenenfalls die Fachpersonen, welche die
+Schülerin bzw. den Schüler betreuen, konsultieren, auch diejenigen aus dem
+medizinischen Bereich.
+Art. 32
+
+Obligatorische Schulzeit – Entscheid, Verfügung und Neubeurteilung verstärkter sonderpädagogischer Massnahmen (VM)
+1
+Gestützt auf die Empfehlung der Abklärungsstelle verfügt die Sonderschu linspektorin oder der Sonderschulinspektor verstärkte sonderpädagogische
+Massnahmen (VM) durch einen anerkannten Leistungsanbieter und gegebenenfalls sonderpädagogische Unterstützungsmassnahmen, namentlich durch
+eine Assistenzperson (VM).
+2
+In der Regel wird die Massnahme alle zwei Jahre überprüft; die Überprüfung kann in einem vereinfachten Verfahren erfolgen.
+
+13
+
+411.5.1
+
+Sonderpädagogik – G
+
+Art. 33
+Obligatorische Schulzeit – Förderplan
+1
+Für jede Empfängerin und jeden Empfänger einer verstärkten sonderpäda gogischen Massnahme (VM) erstellt die schulische Heilpädagogin oder der
+schulische Heilpädagoge einen Förderplan.
+Art. 34
+Obligatorische Schulzeit – Individueller Übergangsplan
+1
+Für alle Schülerinnen und Schüler, die verstärkte sonderpädagogische
+Massnahmen (VM) erhalten, erarbeiten die beteiligten Fachpersonen zwei
+Jahre vor Ende der obligatorischen Schulzeit einen individuellen Übergangsplan.
+Art. 35
+
+Obligatorische Schulzeit – Umsetzung und Begleitung verstärkter sonderpädagogischer Massnahmen (VM)
+1
+Die Leitung der Schule oder der sonderpädagogischen Einrichtung sorgt in
+Zusammenarbeit mit den Fachpersonen, welche die Schülerin oder den
+Schüler betreuen, für die Umsetzung und Begleitung der verstärkten sonderpädagogischen Massnahmen (VM).
+2
+Vor dem Ende der obligatorischen Schulzeit unterstützt die Schulleitung
+oder die Leitung der sonderpädagogischen Einrichtung in Zusammenarbeit
+mit den Fachpersonen, welche die Schülerin oder den Schüler betreuen,
+auch denjenigen aus dem medizinischen Bereich, die Eltern bei den nötigen
+Vorkehrungen für den Übergang in die nachobligatorische Ausbildung, gegebenenfalls auch bei der Invalidenversicherung (IV).
+3
+Die Vertreterinnen und Vertreter der Ärzteschaft und der Kindesschutzbehörde, welche die Schülerin oder den Schüler betreuen, nehmen nach Bedarf ebenfalls an den Netzwerktreffen teil.
+Art. 36
+Nachschulbereich
+1
+Die Schuldirektion der Mittelschule sorgt in Zusammenarbeit mit den
+Fachpersonen, welche die Schülerin oder den Schüler betreuen, für die Umsetzung und Begleitung der verstärkten sonderpädagogischen Massnahmen
+(VM).
+2
+Die Vertreterinnen und Vertreter der Ärzteschaft und der Kindesschutzbehörde, welche die Schülerin oder den Schüler betreuen, nehmen nach Bedarf ebenfalls an den Netzwerktreffen teil.
+
+14
+
+411.5.1
+
+Sonderpädagogik – G
+3
+
+Logopädische und psychomotorische Massnahmen werden von den Eltern
+und dem von ihnen beigezogenen Leistungsanbieter im Sinne von Artikel
+23 Abs. 2 bei der zuständigen Fachperson des für die Sonderpädagogik verantwortlichen Amtes 4) gemeinsam beantragt. Gestützt auf die Beurteilung
+dieser Fachperson entscheidet die Sonderschulinspektorin oder der Sonderschulinspektor über die Gewährung der Massnahme.
+4
+Die Verlängerung der Schulzeit in einer sonderpädagogischen Einrichtung
+wird von den Eltern gemäss den Artikeln 30–32 beantragt.
+4
+
+Finanzierung des sonderpädagogischen Angebots
+
+Art. 37
+Anerkannte sonderpädagogische Einrichtungen
+1
+Der Staat und die Gemeinden übernehmen das vom Staat zugelassene
+Betriebsdefizit der anerkannten sonderpädagogischen Einrichtungen.
+2
+Sie beteiligen sich an der Finanzierung der Investitionskosten, indem sie
+den Zinsaufwand und die Abschreibungen in der Betriebsrechnung der Einrichtungen berücksichtigen.
+3
+Die Finanzierung wird zu 45 % vom Kanton und zu 55 % von den
+Gemeinden übernommen.
+4
+Die Jahresrechnungen der sonderpädagogischen Einrichtungen sind auf der
+Grundlage eines vom Staat zugelassenen Kontenplans vorzulegen.
+5
+Der Voranschlag der sonderpädagogischen Einrichtungen wird auf der
+Grundlage der geltenden Richtlinien des Staates und des gleichen Kontenplans wie für die Präsentation der Jahresrechnung erstellt. Der Staatsrat erlässt Bestimmungen über die Berechnungsmodalitäten.
+Art. 38
+Weitere Leistungen
+1
+Die Kosten der heilpädagogischen Früherziehung gehen zu 45 % zulasten
+des Staates und zu 55 % zulasten der Gemeinden.
+2
+Die Kosten der von freischaffenden Leistungsanbietern erbrachten
+pädagogisch-therapeutischen Massnahmen der Logopädie im Vorschul- und
+im Nachschulbereich sowie während der obligatorischen Schulzeit, in der
+sie gemäss Artikel 23 Abs. 2 in Ausnahmefällen von der unabhängigen Abklärungsstelle gewährt werden, werden zu 45 % vom Staat und zu 55 % von
+den Gemeinden getragen.
+
+4)
+
+Heute: Amt für Sonderpädagogik.
+
+15
+
+411.5.1
+
+Sonderpädagogik – G
+3
+
+Die Kosten der von freischaffenden Leistungsanbietern erbrachten
+pädagogisch-therapeutischen Massnahmen der Psychomotorik im Vorschulund im Nachschulbereich werden zu 45 % vom Staat und zu 55 % von den
+Gemeinden getragen.
+4
+Die beruflichen Massnahmen im Rahmen einer nachobligatorischen Ausbildung werden von der Invalidenversicherung (IV) nach Massgabe der entsprechenden Gesetzgebung übernommen, ausser für Schülerinnen und Schüler, die ihre schulische Ausbildung in einer sonderpädagogischen Einrichtung verlängern.
+5
+Die Tarife der pädagogisch-therapeutischen Massnahmen werden in einer
+Vereinbarung festgelegt, die zwischen den freischaffenden Leistungsanbietern und der Direktion abgeschlossen wird.
+Art. 39
+Ausserkantonale Leistungsanbieter
+1
+Die von anderen Kantonen erbrachten Leistungen werden gemäss den Modalitäten der interkantonalen Vereinbarungen finanziert.
+2
+Die Kosten dieser Leistungen werden zu 45 % vom Staat und zu 55 % von
+den Gemeinden getragen.
+Art. 40
+Aufteilung auf die Gemeinden
+1
+Der Anteil, der zulasten sämtlicher Gemeinden geht, wird im Verhältnis ihrer zivilrechtlichen Bevölkerung aufgeteilt.
+Art. 41
+Zahlung
+1
+Der Staat bezahlt sämtliche Schulkosten.
+2
+Er zieht periodisch die von jeder Gemeinde geschuldeten Beträge ein.
+Art. 42
+
+Finanzielle Beteiligung der Eltern oder der volljährigen Schülerinnen und Schüler
+1
+Von den Eltern oder den volljährigen Schülerinnen und Schülern kann eine
+finanzielle Beteiligung an den Kosten des Schulmaterials und bestimmter
+schulischer oder ausserschulischer Aktivitäten sowie an den Kosten der
+Mahlzeiten und/oder der Übernachtungen in Tagesstrukturen oder Strukturen zur stationären Unterbringung verlangt werden.
+
+16
+
+411.5.1
+
+Sonderpädagogik – G
+
+5
+
+Rechtsmittel
+
+Art. 43
+
+Einsprache gegen einen Entscheid der Lehrpersonen oder der
+sonderpädagogischen Einrichtung
+1
+Jeder Entscheid einer Lehrperson einer sonderpädagogischen Einrichtung
+oder ihres leitenden Organs, der die Stellung einer Schülerin oder eines
+Schülers beeinträchtigt oder zu beeinträchtigen vermag, kann von den El tern innert zehn Tagen nach der Mitteilung mit Einsprache schriftlich ange fochten werden.
+2
+Die Einsprache ist an die Sonderschulinspektorin oder den Sonderschulinspektor zu richten, die oder der in kurzer Frist entscheidet.
+3
+Der Staatsrat regelt das Einspracheverfahren.
+Art. 44
+
+Beschwerde gegen einen Entscheid der Sonderschulinspektorin
+oder des Sonderschulinspektors
+1
+Jeder Entscheid einer Sonderschulinspektorin oder eines Sonderschulinspektors, der die Stellung einer Schülerin oder eines Schülers beeinträchtigt
+oder zu beeinträchtigen vermag, kann von den Eltern innert zehn Tagen
+nach der Mitteilung mit Beschwerde an die Direktion angefochten werden.
+2
+Ohne gegenteiligen Entscheid der Direktion hat die Beschwerde keine aufschiebende Wirkung.
+Art. 45
+Entscheide der Gemeinde
+1
+Die Entscheide, die von den Organen einer Gemeinde oder eines Gemeindeverbands gefällt werden, können gemäss den Bestimmungen des Gesetzes
+über die Gemeinden angefochten werden.
+Art. 46
+Verwaltungsstreitigkeiten
+1
+Streitigkeiten zwischen Gemeinden, zwischen Gemeindeverbänden oder
+zwischen Gemeinden und Gemeindeverbänden werden nach der Gesetzgebung über die Gemeinden entschieden. Gehören die Parteien jedoch nicht
+demselben Bezirk an, so ist die Direktion zuständig.
+2
+Über Streitigkeiten zwischen einer Gemeinde oder einem Gemeindeverband und einer Sonderschulinspektorin oder einem Sonderschulinspektor
+oder zwischen einer Sonderschule und einer Sonderschulinspektorin oder einem Sonderschulinspektor entscheidet die Direktion.
+
+17
+
+411.5.1
+
+Sonderpädagogik – G
+
+Art. 47
+Aufsichtsbeschwerde der Eltern
+1
+Sind die Rechtsmittel der Einsprache oder der Beschwerde nicht gegeben,
+so können die Eltern Aufsichtsbeschwerde gegen Handlungen oder Unterlassungen einer Lehrperson, des leitenden Organs einer sonderpädagogischen Einrichtung oder der Sonderschulinspektorin bzw. des Sonderschulinspektors, die sie oder ihre Kinder persönlich und schwerwiegend treffen
+und die gegen Bestimmungen dieses Gesetzes und der Reglemente verstossen, einreichen.
+2
+Die Aufsichtsbeschwerde kann nur nach Ausschöpfung allfälliger interner
+Rechtsmittel der sonderpädagogischen Einrichtungen eingereicht werden.
+3
+Die Beschwerdeinstanz beurteilt, ob die Aufsichtsbeschwerde begründet
+ist, und teilt dies der beschwerdeführenden Partei mit.
+4
+Wird eine Aufsichtsbeschwerde leichtfertig oder missbräuchlich erhoben,
+so können die Verfahrenskosten der beschwerdeführenden Partei auferlegt
+werden.
+5
+Die beschwerdeführende Partei kann innert zehn Tagen bei der Direktion
+gegen den Entscheid, mit dem die Klage für unzulässig oder unbegründet
+erklärt wird oder Verfahrenskosten auferlegt werden, Beschwerde führen.
+6
+Der Staatsrat bezeichnet die Beschwerdebehörden und regelt das Verfahren.
+6
+
+Schlussbestimmungen
+
+Art. 48
+Übergangsbestimmungen
+1
+Die Bestimmungen der Artikel 23 Abs. 2 und 3, 24–26 sowie 38 Abs. 5
+werden von der Direktion innert einer Frist von drei Jahren nach Inkrafttre ten dieses Gesetzes umgesetzt.
+Art. 49
+Aufhebung bisherigen Rechts
+1
+Aufgehoben werden:
+a) das Gesetz vom 19. Juni 2008 über die Finanzierung der von zugelassenen privaten Anbietern ausgeführten pädagogisch-therapeutischen
+Massnahmen (SGF 410.6);
+b) das Gesetz vom 22. September 1994 über den Sonderschulunterricht
+(SGF 411.5.1).
+Art. 50
+Inkrafttreten und Referendum
+1
+Der Staatsrat bestimmt das Inkrafttreten dieses Gesetzes. 5)
+5)
+
+Datum des Inkrafttretens: 1. August 2018 (StRB 05.12.2017).
+
+18
+
+411.5.1
+
+Sonderpädagogik – G
+2
+
+Dieses Gesetz untersteht dem Gesetzesreferendum. Es untersteht zudem
+dem fakultativen Finanzreferendum.
+
+19
+
+411.5.1
+
+Sonderpädagogik – G
 
 Änderungstabelle – Nach Beschlussdatum
 Beschluss
-22.09.1994
-17.09.1998
-14.11.2002
-14.11.2002
-14.11.2002
-14.11.2002
-14.11.2002
-14.11.2002
-14.11.2002
-14.11.2002
-14.11.2002
-14.11.2002
-14.11.2002
-14.11.2002
-14.11.2002
-14.11.2002
-14.11.2002
+11.10.2017
 
 Berührtes Element
 Erlass
-Art. 41
-Art. 7
-Art. 12
-Art. 14
-Art. 20
-Art. 26
-Art. 28
-Art. 30
-Art. 32
-Art. 33
-Art. 34
-Art. 35
-Art. 37
-Art. 39
-Art. 40
-Art. 41
 
 Änderungstyp
 Grunderlass
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
 
-Inkrafttreten
-01.09.1995
-01.01.1999
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-
-Quelle (ASF seit 2002)
-BL/AGS 1994 f 454 / d 458
-AGS/BL 1998 f 462 / d 469
-2002_120
-2002_120
-2002_120
-2002_120
-2002_120
-2002_120
-2002_120
-2002_120
-2002_120
-2002_120
-2002_120
-2002_120
-2002_120
-2002_120
-2002_120
-
-Inkrafttreten
-01.09.1995
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.1999
-01.01.2003
-
-Quelle (ASF seit 2002)
-BL/AGS 1994 f 454 / d 458
-2002_120
-2002_120
-2002_120
-2002_120
-2002_120
-2002_120
-2002_120
-2002_120
-2002_120
-2002_120
-2002_120
-2002_120
-2002_120
-2002_120
-AGS/BL 1998 f 462 / d 469
-2002_120
+Inkrafttreten Quelle (ASF seit 2002)
+01.08.2018
+2017_084
 
 Änderungstabelle – Nach Artikel
 Berührtes Element
 Erlass
-Art. 7
-Art. 12
-Art. 14
-Art. 20
-Art. 26
-Art. 28
-Art. 30
-Art. 32
-Art. 33
-Art. 34
-Art. 35
-Art. 37
-Art. 39
-Art. 40
-Art. 41
-Art. 41
 
 Änderungstyp
 Grunderlass
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
 
 Beschluss
-22.09.1994
-14.11.2002
-14.11.2002
-14.11.2002
-14.11.2002
-14.11.2002
-14.11.2002
-14.11.2002
-14.11.2002
-14.11.2002
-14.11.2002
-14.11.2002
-14.11.2002
-14.11.2002
-14.11.2002
-17.09.1998
-14.11.2002
+11.10.2017
 
-12
+20
+
+Inkrafttreten Quelle (ASF seit 2002)
+01.08.2018
+2017_084
