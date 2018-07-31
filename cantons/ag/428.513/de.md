@@ -1,21 +1,21 @@
 ---
 jurisdiction: "AG"
 number: "428.513"
-title: "Verordnung über die integrative Schulung von Kindern und Jugendlichen mit Behinderungen, die Sonderschulung sowie die besonderen Förder- und Stützmassnahmen"
+title: "Verordnung über die Schulung von Kindern und Jugendlichen mit Behinderungen sowie die besonderen Förder- und Stützmassnahmen"
 lang: "de"
-version: "2018-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/428.513/versions/2459/show_as_json"
+version: "2018-08-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/428.513/versions/2600/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1242"
 format: "lexwork"
 ---
 
 428.513
 
-Verordnung<br>über die integrative Schulung von Kindern und Jugendlichen mit Behinderungen, die Sonderschulung sowie die besonderen Förder- und Stützmassnahmen
+Verordnung<br>über die Schulung von Kindern und Jugendlichen mit Behinderungen sowie die besonderen Förder- und Stützmassnahmen \*
 
-(V Sonderschulung)
+(V Schulung und Förderung bei Behinderungen)
 
-Vom 08.11.2006 (Stand 01.01.2018)
+Vom 08.11.2006 (Stand 01.08.2018)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -27,7 +27,7 @@ beschliesst:
 
 ###### § 1 Grundsätze
 
-<sup>1</sup> Integrative Schulung von Kindern und Jugendlichen mit Behinderungen, Sonderschulung sowie besondere Förder- und Stützmassnahmen sind Teil des Bildungsauftrags der Volksschule.
+<sup>1</sup> Die Schulung von Kindern und Jugendlichen mit Behinderungen sowie die besonderen Förder- und Stützmassnahmen sind Teil des Bildungsauftrags der Volksschule. \*
 
 <sup>2</sup> Ihre Wirkung ist auf soziale Integration, auf Teilhabe an Bildung, Erwerbsleben und Gesellschaft der Kinder und Jugendlichen ausgerichtet.
 
@@ -40,76 +40,76 @@ beschliesst:
 
 ###### § 2a \* Behinderung
 
-<sup>1</sup> Die Behinderung bei Kindern und Jugendlichen besteht in einer stark eingeschränkten Funktionsfähigkeit ihrer Aktivitäten und Partizipation gemäss der InternationaI Classification of Function, Disability and Health (ICF, Version 2001), die ausgelöst wird durch
+<sup>1</sup> Als Behinderung gemäss dieser Verordnung gilt bei Kindern und Jugendlichen eine stark eingeschränkte Funktionsfähigkeit ihrer Aktivitäten und Partizipation gemäss der InternationaI Classification of Function, Disability and Health (ICF, Version 2001), die ausgelöst wird durch hemmende Umweltfaktoren sowie im Regelfall zusätzlich durch ausgeprägte Beeinträchtigungen und Störungen von Körperfunktionen, wie namentlich eine \*
 
-- a) hemmende Umweltfaktoren gemäss ICF und
-- b) ausgeprägte Beeinträchtigungen und Störungen von Körperfunktionen gemäss der International Classification of Diseases (ICD-10, Version 2007) wie namentlich eine
-  -  gesundheitliche oder körperliche Beeinträchtigung in Form von umschriebenen Entwicklungsstörungen der motorischen Funktionen und weiteren bleibenden Störungen von Organen,
-  -  sensorische Beeinträchtigung des Sehens, des Hörens und der Selbstwahrnehmung in Raum und Zeit,
-  -  tiefgreifende Entwicklungsstörung,
-  -  Intelligenzminderung mit einem Intelligenzquotienten (IQ) tiefer 70,
-  -  schwere Störung des Sprechens und der Sprache,
-  -  soziale Beeinträchtigung, die die eigene Entwicklung oder diejenige von Mitmenschen gefährdet.
+- a) \* …
+- b) \* …
+- 1. \* gesundheitliche oder körperliche Beeinträchtigung in Form von umschriebenen Entwicklungsstörungen der motorischen Funktionen und weiteren bleibenden Störungen von Organen,
+- 2. \* sensorische Beeinträchtigung des Sehens, des Hörens und der Selbstwahrnehmung in Raum und Zeit,
+- 3. \* tiefgreifende Entwicklungsstörung,
+- 4. \* erhebliche kognitive Beeinträchtigung,
+- 5. \* schwere Störung des Sprechens und der Sprache,
+- 6. \* erhebliche soziale Beeinträchtigung, welche die eigene Entwicklung oder diejenige von Mitmenschen gefährdet.
 
-# 2. Integrative Schulung
+# 2. Schulung \*
 
 ###### § 3 Voraussetzungen
 
-<sup>1</sup> Die Schulung eines Kinds oder Jugendlichen mit einer Behinderung gemäss § 2a erfolgt integrativ im Regelkindergarten, in der Regel-, Einschulungs- oder Kleinklasse, sofern \*
+<sup>1</sup> Die Schulung eines Kinds oder Jugendlichen mit einer Behinderung gemäss § 2a erfolgt im Regelkindergarten, in der Regel-, Einschulungs- oder Kleinklasse, wenn \*
 
-- a) die Inhaber der elterlichen Sorge einverstanden sind,
+- a) \* …
 - b) \* das Kind oder der Jugendliche auf Grund seiner Fähigkeiten voraussichtlich in der Lage sein wird, aus dem Unterricht in der vorgesehenen Klasse einen sinnvollen Nutzen für seine weitere Entwicklung zu ziehen sowie am gemeinschaftlichen Leben der Abteilung teilzuhaben,
 - c) die Rahmenbedingungen an der Schule geeignet sind,
 - d) \* mit den verstärkten Massnahmen gemäss den §§ 5–7 eine angemessene Unterstützung gewährleistet ist,
-- e) \* die Schulleitung des Schulorts und der Schulpsychologische Dienst die integrative Schulung insgesamt positiv beurteilen.
+- e) \* die Schulleitung des Schulorts und der Schulpsychologische Dienst diese Schulungsform insgesamt positiv beurteilen.
 
 ###### § 4 Zuständigkeit und Verfahren
 
-<sup>1</sup> Die Schulpflege am Aufenthaltsort des Kinds oder Jugendlichen entscheidet über die integrative Schulung beziehungsweise deren Weiterführung.
+<sup>1</sup> Die Schulpflege am Aufenthaltsort des Kinds oder Jugendlichen entscheidet über die Zuweisung in den Regelkindergarten und in die Regel-, Einschulungs- oder Kleinklasse. \*
 
-<sup>2</sup> Der Schulpsychologische Dienst führt die notwendigen Abklärungen durch, ermittelt den Bildungs- und Förderbedarf des Kinds oder Jugendlichen mittels standardisiertem Abklärungsverfahren, erstellt einen Fachbericht und gibt eine Empfehlung zur künftigen Schulung ab. Abklärungen anderer Fachstellen und Fachpersonen können mitberücksichtigt werden. \*
-
-<sup>3</sup> … \*
-
-<sup>4</sup> Die Schulpflege überprüft jeweils rechtzeitig vor Ende des Schuljahres, ob die Voraussetzungen für die integrative Schulung auch für das folgende Schuljahr erfüllt sind. Sie kann diese Aufgabe der Schulleitung übertragen.
-
-###### § 5 Förderunterricht \*
-
-<sup>1</sup> Für Kinder und Jugendliche mit einer Intelligenzminderung oder einer sozialen Beeinträchtigung werden bis zu sechs Wochenlektionen Förderunterricht bewilligt. \*
-
-<sup>2</sup> Anstelle von Förderunterricht mit schulischer Heilpädagogik kann der Einsatz einer Assistenzperson bewilligt werden. Dabei entspricht der Wert einer Jahreslektion Förderunterricht 110 Arbeitsstunden einer Assistenzperson. \*
-
-<sup>3</sup> Zuständig für die Bewilligung ist das Departement Bildung, Kultur und Sport auf Antrag der Schulpflege am Aufenthaltsort des Kinds oder Jugendlichen.
-
-<sup>4</sup> … \*
-
-<sup>5</sup> Die Schulleitung plant den Förderunterricht in Zusammenarbeit mit den beteiligten Lehrpersonen. \*
-
-<sup>6</sup> Der Förderunterricht wird von Fachpersonen erteilt, die über eine entsprechende Ausbildung verfügen. \*
-
-###### § 6 Sprachheilunterricht
-
-<sup>1</sup> Für Kinder und Jugendliche mit einer schweren Störung des Sprechens und der Sprache werden bis zu sechs Wochenlektionen Sprachheilunterricht gemäss § 26 bewilligt. \*
-
-<sup>2</sup> Zuständig für die Bewilligung ist das Departement Bildung, Kultur und Sport auf Antrag der Schulpflege am Aufenthaltsort des Kinds oder Jugendlichen.
+<sup>2</sup> Der Schulpsychologische Dienst führt die notwendigen Abklärungen durch, ermittelt den Bildungs- und Förderbedarf des Kinds oder Jugendlichen mittels standardisiertem Abklärungsverfahren, erstellt als Grundlage für die Förderplanung einen Fachbericht und gibt eine Empfehlung zur künftigen Schulung ab. Abklärungen anderer Fachstellen und Fachpersonen können mitberücksichtigt werden. \*
 
 <sup>3</sup> … \*
 
-<sup>3<sup>bis</sup></sup> Die Schulleitung plant den Sprachheilunterricht in Zusammenarbeit mit den beteiligten Lehrpersonen. \*
+<sup>4</sup> Die Schulpflege überprüft jeweils rechtzeitig vor Ende des Schuljahres, ob die Voraussetzungen gemäss § 3 auch für das folgende Schuljahr erfüllt sind. Sie kann diese Aufgabe der Schulleitung übertragen. \*
 
-<sup>4</sup> Bezüglich Durchführung des Sprachheilunterrichts und Transportkosten sind die §§ 31 und 36 anwendbar.
+###### § 5 \* … \*
+
+###### § 5a \* Ressourcen für verstärkte Massnahmen
+
+<sup>1</sup> Das Departement Bildung, Kultur und Sport teilt für verstärkte Massnahmen zugunsten von Kindern und Jugendlichen mit einer tiefgreifenden Entwicklungsstörung, mit einer schweren Störung des Sprechens und der Sprache oder mit einer erheblichen sozialen Beeinträchtigung pauschal Lektionen zu. Die Verteilung bemisst sich nach der Schülerzahl des jeweiligen Schulträgers, einer stufenbezogenen Lektionenpauschale sowie einem auf zwei Jahre befristeten Referenzwert als Ausgleich für die bisher bezogenen Lektionen.
+
+<sup>2</sup> Die Lektionenpauschale ergibt sich aus dem Verhältnis der im Schuljahr 2016/17 insgesamt eingesetzten Lektionen für verstärkte Massnahmen zugunsten der in Absatz 1 erwähnten Schülerinnen und Schüler zur Gesamtschülerzahl. Sie beträgt 0.046 Lektionen pro Schülerin und Schüler des Kindergartens, der Einschulungsklasse, der Primarschule und der Kleinklasse Primar beziehungsweise 0.03 Lektionen pro Schülerin und Schüler der Real- und Sekundarschule, der Kleinklasse und der Sonderformen der Oberstufe.
+
+<sup>3</sup> Das Departement Bildung, Kultur und Sport kann auf Antrag der Schulpflege weitere Lektionen zuteilen, wenn strukturell bedingte Gründe für einen zusätzlichen Bedarf geltend gemacht werden können.
+
+<sup>4</sup> Es teilt für verstärkte Massnahmen zugunsten von Kindern und Jugendlichen mit einer gesundheitlichen, körperlichen, sensorischen oder erheblichen kognitiven Beeinträchtigung nach Bedarf zusätzliche Lektionen zu.
+
+<sup>5</sup> Anstelle von Förderunterricht mit schulischer Heilpädagogik können Assistenzpersonen zur Beaufsichtigung und zur Begleitung eingesetzt werden. Dabei entspricht der Wert einer Jahreslektion Förderunterricht 110 Arbeitsstunden einer Assistenzperson.
+
+###### § 5b \* Übertragbarkeit von Ressourcen
+
+<sup>1</sup> Nicht beanspruchte Ressourcen im Umfang von bis zu sechs Lektionen dürfen auf das nächste Schuljahr übertragen werden.
+
+###### § 6 \* …
+
+###### § 6a \* Planung und Durchführung
+
+<sup>1</sup> Die Schulleitung plant den Förder- und den Sprachheilunterricht in Zusammenarbeit mit den beteiligten Lehrpersonen.
+
+<sup>2</sup> Sowohl der Förder- als auch der Sprachheilunterricht werden von Fachpersonen erteilt, die über eine entsprechende Ausbildung verfügen.
 
 ###### § 7 Behinderungsspezifische Beratung und Begleitung
 
 <sup>1</sup> Für Kinder und Jugendliche mit einer gesundheitlichen oder körperlichen Beeinträchtigung, einer sensorischen Beeinträchtigung oder einer tiefgreifenden Entwicklungsstörung erfolgt die Unterstützung durch behinderungsspezifische Beratung und Begleitung gemäss den §§ 27 und 35. \*
 
-<sup>2</sup> Für Kinder und Jugendliche mit einer tiefgreifenden Entwicklungsstörung werden zusätzlich bis zu sechs Wochenlektionen Förderunterricht gemäss § 5 bewilligt. \*
+<sup>2</sup> … \*
 
 ###### § 8 \* …
 
 ###### § 9 \* Bildungsziele und Beurteilung
 
-<sup>1</sup> Grundsätzlich gelten für die integrativ geschulten Kinder und Jugendlichen mit Behinderungen die Bildungsziele des Regelkindergartens beziehungsweise der Regelschule. Je nach Behinderung wird in einzelnen Fächern oder generell davon abgewichen und es werden von der Schule Bildungsziele festgelegt, die den individuellen Möglichkeiten und Perspektiven der Kinder und Jugendlichen angepasst sind. Gestützt darauf erfolgt an den ordentlichen Promotionsterminen eine individuelle Beurteilung gemäss den Regelungen der Verordnung über die Laufbahnentscheide an der Volksschule (Promotionsverordnung) vom 19. August 2009[^3]. \*
+<sup>1</sup> Grundsätzlich gelten für Kinder und Jugendliche mit Behinderungen die Bildungsziele des Regelkindergartens beziehungsweise der Regelschule. Je nach Behinderung wird in einzelnen Fächern oder generell davon abgewichen und es werden von der Schule Bildungsziele festgelegt, die den individuellen Möglichkeiten und Perspektiven der Kinder und Jugendlichen angepasst sind. Gestützt darauf erfolgt an den ordentlichen Promotionsterminen eine individuelle Beurteilung gemäss den Regelungen der Verordnung über die Laufbahnentscheide an der Volksschule (Promotionsverordnung) vom 19. August 2009[^3]. \*
 
 # 3. Sonderschulung
 
@@ -165,7 +165,7 @@ beschliesst:
 
 <sup>1</sup> Die Zuweisung in einen Sonderkindergarten oder in eine Sonderschule setzt voraus, dass
 
-- a) die Voraussetzungen für integrative Schulung gemäss § 3 geprüft und als nicht erfüllt beurteilt wurden,
+- a) \* die Voraussetzungen gemäss § 3 geprüft und als nicht erfüllt beurteilt wurden,
 - b) \* beim Kind oder Jugendlichen ein Bedarf nach Sonderschulung ausgewiesen ist,
 - c) \* …
 - d) es sich beim vorgesehenen Sonderkindergarten beziehungsweise der vorgesehenen Sonderschule um eine kantonale oder eine vom Kanton anerkannte Einrichtung handelt,
@@ -207,7 +207,7 @@ beschliesst:
 
 <sup>1</sup> Die Pflichtlektionen für Schülerinnen und Schüler des Regelkindergartens und der Regelklasse gelten für die gleichaltrigen Schülerinnen und Schüler des Sonderkindergartens und der Sonderschule als Richtzahl.
 
-<sup>2</sup> Das wöchentliche Unterrichtspensum ist auf fünf Vormittage und mindestens zwei Nachmittage zu verteilen. Im Übrigen gelten bezüglich Stundenplangestaltung, Unterrichtszeiten und Lektionsdauer grundsätzlich die entsprechenden Bestimmungen zur Regelschule. Lektionsdauer und Lektionsinhalte können den Bedürfnissen der Schülerinnen und Schüler angepasst werden, wobei das wöchentliche Unterrichtspensum einzuhalten ist. \*
+<sup>2</sup> Bezüglich Stundenplangestaltung, Unterrichtszeiten und Lektionsdauer gelten grundsätzlich die entsprechenden Bestimmungen zur Regelschule. Lektionsdauer und Lektionsinhalte können den Bedürfnissen der Schülerinnen und Schüler angepasst werden, wobei das wöchentliche Unterrichtspensum einzuhalten ist. \*
 
 <sup>3</sup> Die Therapien im Rahmen der Sonderschulung finden während der Unterrichtszeiten statt.
 
@@ -266,19 +266,19 @@ beschliesst:
 <sup>1</sup> Sprachheilunterricht für Kinder und Jugendliche mit einer Störung des Sprechens und der Sprache umfasst \*
 
 - a) Abklärungen und Kontrollen,
-- b) Logopädie und Legasthenietherapie,
+- b) \* logopädische Therapie oder Legasthenietherapie,
 - c) fachliche Beratung und Anleitung der Lehrpersonen und der Eltern.
 
 <sup>2</sup> Der Sprachheilunterricht beginnt frühestens mit dem Eintritt in den Kindergarten und endet in der Regel spätestens mit dem Austritt aus der Volksschule. \*
 
 ###### § 27 Behinderungsspezifische Beratung und Begleitung
 
-<sup>1</sup> Behinderungsspezifische Beratung und Begleitung für Kinder und Jugendliche mit einer gesundheitlichen oder körperlichen Beeinträchtigung, einer sensorischen Beeinträchtigung oder einer tiefgreifenden Entwicklungsstörung gemäss § 2a lit. b Ziff. 1–3 umfasst \*
+<sup>1</sup> Behinderungsspezifische Beratung und Begleitung für Kinder und Jugendliche mit einer gesundheitlichen oder körperlichen Beeinträchtigung, einer sensorischen Beeinträchtigung oder einer tiefgreifenden Entwicklungsstörung umfasst \*
 
 - a) Abklärungen und Kontrollen,
 - b) fachliche Beratung und Begleitung der Kinder und Jugendlichen,
 - c) fachliche Beratung und Anleitung der Lehrpersonen und der Eltern,
-- d) notwendige Betreuung während des Unterrichts bei Pflegebedürftigkeit.
+- d) \* Betreuung während des Unterrichts.
 
 ## 4.2. Aufnahme, Zuweisung und Durchführung
 
@@ -304,9 +304,9 @@ beschliesst:
 
 ###### § 30 Sprachheilunterricht, Zuweisung und Abklärung
 
-<sup>1</sup> Die Zuweisung zum Sprachheilunterricht erfolgt mit dem Einverständnis der Inhaber der elterlichen Sorge durch die Schulpflege am Schulort. \*
+<sup>1</sup> Die Zuweisung zum Sprachheilunterricht erfolgt durch die Schulpflege am Schulort. \*
 
-<sup>2</sup> Die Zuweisung zur Logopädie setzt eine Abklärung durch eine Logopädin oder einen Logopäden voraus.
+<sup>2</sup> Die Zuweisung zur logopädischen Therapie setzt eine Abklärung durch eine Logopädin oder einen Logopäden voraus. \*
 
 <sup>3</sup> Die Zuweisung zur Legasthenietherapie setzt eine Abklärung durch eine Sprachheilfachperson voraus. \*
 
@@ -322,7 +322,7 @@ beschliesst:
 
 ###### § 32 Reihenuntersuchungen
 
-<sup>1</sup> Zur Früherkennung von sprachlichen inklusive schriftsprachlichen Beeinträchtigungen führen die Gemeinden von der Einschulung bis zum Ende der 1. Klasse der Primarschule Reihenuntersuchungen durch. \*
+<sup>1</sup> … \*
 
 ###### § 33 Pensenpool für den Sprachheilunterricht
 
@@ -340,11 +340,11 @@ beschliesst:
 
 ###### § 35 Behinderungsspezifische Beratung und Begleitung
 
-<sup>1</sup> Für die Zuweisung der integrativ geschulten Kinder und Jugendlichen zur behinderungsspezifischen Beratung und Begleitung ist die Schulpflege des Schulorts zuständig. Bei Kindern im Vorschulalter entscheidet die Leitung des Beratungs- und Begleitdiensts über deren Aufnahme.
+<sup>1</sup> Die Leitung des Beratungs- und Begleitdienstes entscheidet über die Aufnahme der Kinder und Jugendlichen zur behinderungsspezifischen Beratung und Begleitung. \*
 
-<sup>2</sup> Die Leitung des Beratungs- und Begleitdiensts entscheidet nach fachlichen Kriterien über den wirkungsvollsten Einsatz der vorhandenen Ressourcen.
+<sup>2</sup> Sie entscheidet nach fachlichen Kriterien über den wirkungsvollsten Einsatz der vorhandenen Ressourcen. \*
 
-<sup>3</sup> Für Massnahmen eines vom Kanton nicht anerkannten Beratungs- und Begleitdiensts entfällt jede Leistungspflicht von Kanton und Gemeinden.
+<sup>3</sup> … \*
 
 ###### § 36 Transportkosten
 
@@ -506,26 +506,81 @@ Dr. Grünenfelder
 | 26.10.2016 | 01.01.2017 | § 37 Abs. 3 | eingefügt | 2016/7-32 |
 | 03.05.2017 | 01.01.2018 | § 4 Abs. 2 | geändert | 2017/8-03 |
 | 03.05.2017 | 01.01.2018 | § 17 Abs. 1 | geändert | 2017/8-03 |
+| 25.10.2017 | 01.08.2018 | Erlasstitel | geändert | 2018/4-03 |
+| 25.10.2017 | 01.08.2018 | § 1 Abs. 1 | geändert | 2018/4-03 |
+| 25.10.2017 | 01.08.2018 | § 2a Abs. 1 | geändert | 2018/4-03 |
+| 25.10.2017 | 01.08.2018 | § 2a Abs. 1, lit. a) | aufgehoben | 2018/4-03 |
+| 25.10.2017 | 01.08.2018 | § 2a Abs. 1, lit. b) | aufgehoben | 2018/4-03 |
+| 25.10.2017 | 01.08.2018 | § 2a Abs. 1, lit. 1. | eingefügt | 2018/4-03 |
+| 25.10.2017 | 01.08.2018 | § 2a Abs. 1, lit. 2. | eingefügt | 2018/4-03 |
+| 25.10.2017 | 01.08.2018 | § 2a Abs. 1, lit. 3. | eingefügt | 2018/4-03 |
+| 25.10.2017 | 01.08.2018 | § 2a Abs. 1, lit. 4. | eingefügt | 2018/4-03 |
+| 25.10.2017 | 01.08.2018 | § 2a Abs. 1, lit. 5. | eingefügt | 2018/4-03 |
+| 25.10.2017 | 01.08.2018 | § 2a Abs. 1, lit. 6. | eingefügt | 2018/4-03 |
+| 25.10.2017 | 01.08.2018 | Titel 2. | geändert | 2018/4-03 |
+| 25.10.2017 | 01.08.2018 | § 3 Abs. 1 | geändert | 2018/4-03 |
+| 25.10.2017 | 01.08.2018 | § 3 Abs. 1, lit. a) | aufgehoben | 2018/4-03 |
+| 25.10.2017 | 01.08.2018 | § 3 Abs. 1, lit. e) | geändert | 2018/4-03 |
+| 25.10.2017 | 01.08.2018 | § 4 Abs. 1 | geändert | 2018/4-03 |
+| 25.10.2017 | 01.08.2018 | § 4 Abs. 2 | geändert | 2018/4-03 |
+| 25.10.2017 | 01.08.2018 | § 4 Abs. 4 | geändert | 2018/4-03 |
+| 25.10.2017 | 01.08.2018 | § 5 | aufgehoben | 2018/4-03 |
+| 25.10.2017 | 01.08.2018 | § 5a | eingefügt | 2018/4-03 |
+| 25.10.2017 | 01.08.2018 | § 5b | eingefügt | 2018/4-03 |
+| 25.10.2017 | 01.08.2018 | § 6 | aufgehoben | 2018/4-03 |
+| 25.10.2017 | 01.08.2018 | § 6a | eingefügt | 2018/4-03 |
+| 25.10.2017 | 01.08.2018 | § 7 Abs. 2 | aufgehoben | 2018/4-03 |
+| 25.10.2017 | 01.08.2018 | § 9 Abs. 1 | geändert | 2018/4-03 |
+| 25.10.2017 | 01.08.2018 | § 15 Abs. 1, lit. a) | geändert | 2018/4-03 |
+| 25.10.2017 | 01.08.2018 | § 20 Abs. 2 | geändert | 2018/4-03 |
+| 25.10.2017 | 01.08.2018 | § 26 Abs. 1, lit. b) | geändert | 2018/4-03 |
+| 25.10.2017 | 01.08.2018 | § 27 Abs. 1 | geändert | 2018/4-03 |
+| 25.10.2017 | 01.08.2018 | § 27 Abs. 1, lit. d) | geändert | 2018/4-03 |
+| 25.10.2017 | 01.08.2018 | § 30 Abs. 1 | geändert | 2018/4-03 |
+| 25.10.2017 | 01.08.2018 | § 30 Abs. 2 | geändert | 2018/4-03 |
+| 25.10.2017 | 01.08.2018 | § 32 Abs. 1 | aufgehoben | 2018/4-03 |
+| 25.10.2017 | 01.08.2018 | § 35 Abs. 1 | geändert | 2018/4-03 |
+| 25.10.2017 | 01.08.2018 | § 35 Abs. 2 | geändert | 2018/4-03 |
+| 25.10.2017 | 01.08.2018 | § 35 Abs. 3 | aufgehoben | 2018/4-03 |
 
 # Änderungstabelle - Nach Paragraph
 
 | Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 08.11.2006 | 01.01.2007 | Erstfassung | 2006 S. 217 |
+| Erlasstitel | 25.10.2017 | 01.08.2018 | geändert | 2018/4-03 |
 | Ingress | 27.06.2012 | 01.08.2013 | geändert | 2012/7-16 |
+| § 1 Abs. 1 | 25.10.2017 | 01.08.2018 | geändert | 2018/4-03 |
 | § 2 Abs. 1 | 27.06.2012 | 01.08.2013 | geändert | 2012/7-16 |
 | § 2a | 27.04.2011 | 01.08.2011 | eingefügt | 2011/3-22 |
+| § 2a Abs. 1 | 25.10.2017 | 01.08.2018 | geändert | 2018/4-03 |
+| § 2a Abs. 1, lit. a) | 25.10.2017 | 01.08.2018 | aufgehoben | 2018/4-03 |
+| § 2a Abs. 1, lit. b) | 25.10.2017 | 01.08.2018 | aufgehoben | 2018/4-03 |
+| § 2a Abs. 1, lit. 1. | 25.10.2017 | 01.08.2018 | eingefügt | 2018/4-03 |
+| § 2a Abs. 1, lit. 2. | 25.10.2017 | 01.08.2018 | eingefügt | 2018/4-03 |
+| § 2a Abs. 1, lit. 3. | 25.10.2017 | 01.08.2018 | eingefügt | 2018/4-03 |
+| § 2a Abs. 1, lit. 4. | 25.10.2017 | 01.08.2018 | eingefügt | 2018/4-03 |
+| § 2a Abs. 1, lit. 5. | 25.10.2017 | 01.08.2018 | eingefügt | 2018/4-03 |
+| § 2a Abs. 1, lit. 6. | 25.10.2017 | 01.08.2018 | eingefügt | 2018/4-03 |
+| Titel 2. | 25.10.2017 | 01.08.2018 | geändert | 2018/4-03 |
 | § 3 Abs. 1 | 27.04.2011 | 01.08.2011 | geändert | 2011/3-22 |
+| § 3 Abs. 1 | 25.10.2017 | 01.08.2018 | geändert | 2018/4-03 |
+| § 3 Abs. 1, lit. a) | 25.10.2017 | 01.08.2018 | aufgehoben | 2018/4-03 |
 | § 3 Abs. 1, lit. b) | 27.04.2011 | 01.08.2011 | geändert | 2011/3-22 |
 | § 3 Abs. 1, lit. d) | 27.04.2011 | 01.08.2011 | geändert | 2011/3-22 |
 | § 3 Abs. 1, lit. e) | 07.11.2007 | 01.01.2008 | geändert | 2007 S. 475 |
 | § 3 Abs. 1, lit. e) | 27.04.2011 | 01.08.2011 | geändert | 2011/3-22 |
+| § 3 Abs. 1, lit. e) | 25.10.2017 | 01.08.2018 | geändert | 2018/4-03 |
+| § 4 Abs. 1 | 25.10.2017 | 01.08.2018 | geändert | 2018/4-03 |
 | § 4 Abs. 2 | 07.11.2007 | 01.01.2008 | geändert | 2007 S. 475 |
 | § 4 Abs. 2 | 27.04.2011 | 01.08.2011 | geändert | 2011/3-22 |
 | § 4 Abs. 2 | 03.05.2017 | 01.01.2018 | geändert | 2017/8-03 |
+| § 4 Abs. 2 | 25.10.2017 | 01.08.2018 | geändert | 2018/4-03 |
 | § 4 Abs. 3 | 07.11.2007 | 01.01.2008 | geändert | 2007 S. 475 |
 | § 4 Abs. 3 | 27.04.2011 | 01.08.2011 | aufgehoben | 2011/3-22 |
+| § 4 Abs. 4 | 25.10.2017 | 01.08.2018 | geändert | 2018/4-03 |
 | § 5 | 27.04.2011 | 01.08.2011 | Titel geändert | 2011/3-22 |
+| § 5 | 25.10.2017 | 01.08.2018 | aufgehoben | 2018/4-03 |
 | § 5 Abs. 1 | 27.04.2011 | 01.08.2011 | geändert | 2011/3-22 |
 | § 5 Abs. 2 | 27.04.2011 | 01.08.2011 | geändert | 2011/3-22 |
 | § 5 Abs. 2 | 27.06.2012 | 01.08.2013 | geändert | 2012/7-16 |
@@ -536,6 +591,9 @@ Dr. Grünenfelder
 | § 5 Abs. 5 | 27.06.2012 | 01.08.2013 | geändert | 2012/7-16 |
 | § 5 Abs. 5 | 26.10.2016 | 01.01.2017 | geändert | 2016/7-32 |
 | § 5 Abs. 6 | 07.11.2007 | 01.01.2008 | geändert | 2007 S. 475 |
+| § 5a | 25.10.2017 | 01.08.2018 | eingefügt | 2018/4-03 |
+| § 5b | 25.10.2017 | 01.08.2018 | eingefügt | 2018/4-03 |
+| § 6 | 25.10.2017 | 01.08.2018 | aufgehoben | 2018/4-03 |
 | § 6 Abs. 1 | 27.04.2011 | 01.08.2011 | geändert | 2011/3-22 |
 | § 6 Abs. 3 | 07.11.2007 | 01.01.2008 | geändert | 2007 S. 475 |
 | § 6 Abs. 3 | 27.04.2011 | 01.08.2011 | aufgehoben | 2011/3-22 |
@@ -543,16 +601,20 @@ Dr. Grünenfelder
 | § 6 Abs. 3<sup>bis</sup> | 27.04.2011 | 01.08.2011 | geändert | 2011/3-22 |
 | § 6 Abs. 3<sup>bis</sup> | 27.06.2012 | 01.08.2013 | geändert | 2012/7-16 |
 | § 6 Abs. 3<sup>bis</sup> | 26.10.2016 | 01.01.2017 | geändert | 2016/7-32 |
+| § 6a | 25.10.2017 | 01.08.2018 | eingefügt | 2018/4-03 |
 | § 7 Abs. 1 | 27.04.2011 | 01.08.2011 | geändert | 2011/3-22 |
 | § 7 Abs. 2 | 27.04.2011 | 01.08.2011 | geändert | 2011/3-22 |
+| § 7 Abs. 2 | 25.10.2017 | 01.08.2018 | aufgehoben | 2018/4-03 |
 | § 8 | 27.04.2011 | 01.08.2011 | aufgehoben | 2011/3-22 |
 | § 8 Abs. 3 | 07.11.2007 | 01.01.2008 | geändert | 2007 S. 475 |
 | § 8 Abs. 4 | 07.11.2007 | 01.01.2008 | geändert | 2007 S. 475 |
 | § 9 | 19.08.2009 | 01.08.2010 | totalrevidiert | 2010 S. 55 |
 | § 9 Abs. 1 | 27.04.2011 | 01.08.2011 | geändert | 2011/3-22 |
+| § 9 Abs. 1 | 25.10.2017 | 01.08.2018 | geändert | 2018/4-03 |
 | § 10 | 27.04.2011 | 01.08.2011 | aufgehoben | 2011/3-22 |
 | § 13 Abs. 3 | 07.11.2007 | 01.01.2008 | eingefügt | 2007 S. 475 |
 | § 13 Abs. 4 | 07.11.2007 | 01.01.2008 | eingefügt | 2007 S. 475 |
+| § 15 Abs. 1, lit. a) | 25.10.2017 | 01.08.2018 | geändert | 2018/4-03 |
 | § 15 Abs. 1, lit. b) | 27.04.2011 | 01.08.2011 | geändert | 2011/3-22 |
 | § 15 Abs. 1, lit. c) | 27.04.2011 | 01.08.2011 | aufgehoben | 2011/3-22 |
 | § 15 Abs. 2 | 27.04.2011 | 01.08.2011 | aufgehoben | 2011/3-22 |
@@ -566,27 +628,37 @@ Dr. Grünenfelder
 | § 19 Abs. 1 | 27.04.2011 | 01.08.2011 | geändert | 2011/3-22 |
 | § 19 Abs. 2 | 19.08.2009 | 01.08.2010 | aufgehoben | 2010 S. 55 |
 | § 20 Abs. 2 | 27.06.2012 | 01.08.2013 | geändert | 2012/7-16 |
+| § 20 Abs. 2 | 25.10.2017 | 01.08.2018 | geändert | 2018/4-03 |
 | § 22 Abs. 1 | 27.04.2011 | 01.08.2012 | geändert | 2011/3-22 |
 | § 23 Abs. 1 | 07.11.2007 | 01.01.2008 | geändert | 2007 S. 475 |
 | § 23 Abs. 2 | 07.11.2007 | 01.01.2008 | geändert | 2007 S. 475 |
 | § 23 Abs. 2 | 27.06.2012 | 01.08.2013 | geändert | 2012/7-16 |
 | § 26 Abs. 1 | 27.04.2011 | 01.08.2011 | geändert | 2011/3-22 |
+| § 26 Abs. 1, lit. b) | 25.10.2017 | 01.08.2018 | geändert | 2018/4-03 |
 | § 26 Abs. 2 | 27.04.2011 | 01.08.2012 | geändert | 2011/3-22 |
 | § 27 Abs. 1 | 27.04.2011 | 01.08.2011 | geändert | 2011/3-22 |
+| § 27 Abs. 1 | 25.10.2017 | 01.08.2018 | geändert | 2018/4-03 |
+| § 27 Abs. 1, lit. d) | 25.10.2017 | 01.08.2018 | geändert | 2018/4-03 |
 | § 28 Abs. 2 | 27.04.2011 | 01.08.2011 | geändert | 2011/3-22 |
 | § 30 Abs. 1 | 27.06.2012 | 01.08.2013 | geändert | 2012/7-16 |
+| § 30 Abs. 1 | 25.10.2017 | 01.08.2018 | geändert | 2018/4-03 |
+| § 30 Abs. 2 | 25.10.2017 | 01.08.2018 | geändert | 2018/4-03 |
 | § 30 Abs. 3 | 14.03.2007 | 01.05.2007 | geändert | 2007 S. 29 |
 | § 30 Abs. 3 | 27.04.2011 | 01.08.2011 | geändert | 2011/3-22 |
 | § 30 Abs. 4 | 27.04.2011 | 01.08.2011 | geändert | 2011/3-22 |
 | § 30 Abs. 4 | 27.06.2012 | 01.08.2013 | geändert | 2012/7-16 |
 | § 31 Abs. 1 | 27.04.2011 | 01.08.2012 | geändert | 2011/3-22 |
 | § 32 Abs. 1 | 27.06.2012 | 01.08.2013 | geändert | 2012/7-16 |
+| § 32 Abs. 1 | 25.10.2017 | 01.08.2018 | aufgehoben | 2018/4-03 |
 | § 33 Abs. 1 | 27.04.2011 | 01.08.2011 | geändert | 2011/3-22 |
 | § 33 Abs. 2 | 14.03.2007 | 01.05.2007 | geändert | 2007 S. 29 |
 | § 33 Abs. 2 | 27.04.2011 | 01.08.2012 | geändert | 2011/3-22 |
 | § 33 Abs. 2 | 27.06.2012 | 01.08.2014 | geändert | 2012/7-16 |
 | § 33 Abs. 2 | 21.01.2015 | 01.08.2015 | geändert | 2015/2-03 |
 | § 33 Abs. 2<sup>bis</sup> | 27.04.2011 | 01.08.2012 | eingefügt | 2011/3-22 |
+| § 35 Abs. 1 | 25.10.2017 | 01.08.2018 | geändert | 2018/4-03 |
+| § 35 Abs. 2 | 25.10.2017 | 01.08.2018 | geändert | 2018/4-03 |
+| § 35 Abs. 3 | 25.10.2017 | 01.08.2018 | aufgehoben | 2018/4-03 |
 | § 36 Abs. 1<sup>bis</sup> | 07.11.2007 | 01.01.2008 | eingefügt | 2007 S. 475 |
 | § 36 Abs. 1<sup>bis</sup> | 27.06.2012 | 01.01.2013 | geändert | 2012/7-16 |
 | § 37 Abs. 1 | 27.04.2011 | 01.08.2011 | geändert | 2011/3-22 |
