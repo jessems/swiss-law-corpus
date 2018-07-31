@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "423.922"
 title: "Verordnung über den Instrumentalunterricht an den Mittelschulen"
 lang: "de"
-version: "2017-08-01"
-source: "https://www.lexfind.ch/tolv/6615/de"
+version: "2018-08-01"
+source: "https://www.lexfind.ch/tolv/6617/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1797"
 format: "pdf"
 ---
@@ -13,12 +13,11 @@ format: "pdf"
 
 Verordnung
 über den Instrumentalunterricht an den Mittelschulen
-Vom 3. Mai 2017 (Stand 1. August 2017)
+Vom 3. Mai 2017 (Stand 1. August 2018)
 
 Der Regierungsrat des Kantons Aargau,
-gestützt auf § 33a Abs. 4 und 5 des Schulgesetzes vom 17. März 1981 1) sowie die
-§§ 7 Abs. 1 und 50 des Dekrets über die Mittelschulen (Mittelschuldekret) vom
-20. Oktober 2009 2),
+gestützt auf § 33a Abs. 4 und 5 des Schulgesetzes vom 17. März 1981 1) sowie die §§
+7 Abs. 1 und 50 des Dekrets über die Mittelschulen (Mittelschuldekret) vom 20. Oktober 2009 2),
 beschliesst:
 
 1. Allgemeine Bestimmungen
@@ -36,7 +35,13 @@ und Sologesang zusätzliche individuelle Fördermassnahmen.
 2
 Gefördert wird, wer aufgrund seiner Leistungen von der Instrumentallehrperson für
 die Zulassungsprüfung empfohlen wird und diese besteht.
-
+§ 3
+Musikalische Formationen
+1
+Musikalische Formationen wie namentlich Chöre, Orchester, Bands, Ensembles
+und Kammermusikformationen werden von der Schulleitung in Abhängigkeit der
+Zahl der Instrumentalschülerinnen und -schüler der jeweiligen Kantonsschule
+angeboten.
 1)
 2)
 
@@ -49,32 +54,24 @@ AGS 2017/5-21
 1
 
 423.922
-§ 3
-Musikalische Formationen
-Musikalische Formationen wie namentlich Chöre, Orchester, Bands, Ensembles
-und Kammermusikformationen werden von der Schulleitung in Abhängigkeit der
-Zahl der Instrumentalschülerinnen und -schüler der jeweiligen Kantonsschule angeboten.
-1
-
 2. Obligatorischer Instrumentalunterricht
 § 4
 Instrumentalunterricht am Gymnasium
+1
 Am Gymnasium gehört zum Grundlagen-, zum Schwerpunkt- und zum Ergänzungsfach Musik eine ganze Lektion Instrumentalunterricht pro Woche auf einem
 einzelnen Instrument.
 2
 Schülerinnen und Schüler, die in der 3. Klasse Musik als Grundlagen- und als
 Schwerpunktfach belegen, erhalten insgesamt eine ganze Lektion Instrumentalunterricht pro Woche.
-1
-
 § 5
 Instrumentalunterricht an der Fachmittelschule
 1
-Im Berufsfeld Erziehung und Gestaltung gehört zum Grundlagenfach Musik eine
-ganze Lektion Instrumentalunterricht pro Woche. Diese wird ab der 2. Klasse entweder als Einzel- oder als Gruppenunterricht angeboten.
+An der Fachmittelschule gehört zum Grundlagenfach Musik eine ganze Lektion In strumentalunterricht pro Woche auf einem einzelnen Instrument. Diese wird ab der
+2. Klasse entweder als Einzel- oder als Gruppenunterricht angeboten. *
 § 6
 Persönliche Beteiligung der Schülerinnen und Schüler
-Schülerinnen und Schüler, die den obligatorischen Instrumentalunterricht besuchen, beteiligen sich in geeigneter Form am musikalischen Kulturleben der Schule.
 1
+Schülerinnen und Schüler, die den obligatorischen Instrumentalunterricht besuchen, beteiligen sich in geeigneter Form am musikalischen Kulturleben der Schule.
 
 3. Instrumentalunterricht als Freifach
 § 7
@@ -90,27 +87,27 @@ für die Schülerinnen und Schüler mit Schwerpunktfach Musik auf einem Zweitins
 3.
 für die Schülerinnen und Schüler mit Grundlagenfach Musik auf einem
 Zweitinstrument, wenn die Schulleitung deren Gesuch bewilligt hat,
-b)
-an der Fachmittelschule für die Schülerinnen und Schüler, die nicht das Berufsfeld Erziehung und Gestaltung besuchen,
+b) * an der Fachmittelschule für die Schülerinnen und Schüler, die keinen obligatorischen Instrumentalunterricht besuchen,
 c)
 an der Handels- und an der Informatikmittelschule für alle Schülerinnen und
 Schüler.
 2
-
-423.922
-2
-
 Im 2. Semester der Abschlussklasse des Gymnasiums und der Fachmittelschule,
 der Abschlussklasse der schulischen Ausbildung der Handels- und der Informatikmittelschule sowie in den Fachmaturitätslehrgängen wird das Freifach Instrumentalunterricht nicht angeboten.
 3
-Im Rahmen des Freifachunterrichts kann eine Schülerin oder ein Schüler eine halbe oder eine ganze Lektion Instrumentalunterricht pro Woche belegen. Es besteht
-keine Wahl hinsichtlich der Lehrperson, die den Instrumentalunterricht erteilt.
+Im Rahmen des Freifachunterrichts kann eine Schülerin oder ein Schüler eine halbe
+oder eine ganze Lektion Instrumentalunterricht pro Woche belegen. Es besteht keine
+Wahl hinsichtlich der Lehrperson, die den Instrumentalunterricht erteilt.
+2
+
+423.922
 § 8
 Anmeldung
 1
 Die Anmeldung für das Freifach Instrumentalunterricht erfolgt schriftlich und für
 ein ganzes Schuljahr. Sie gilt für ein halbes Schuljahr in der Abschlussklasse des
-Gymnasiums und der Fachmittelschule sowie in der Abschlussklasse der schulischen Ausbildung der Handels- und der Informatikmittelschule. Sie ist verbindlich.
+Gymnasiums und der Fachmittelschule sowie in der Abschlussklasse der schulischen
+Ausbildung der Handels- und der Informatikmittelschule. Sie ist verbindlich.
 § 9
 Kostenbeteiligung
 1
@@ -133,22 +130,26 @@ Austritt einer Schülerin oder eines Schülers aus der Schule während des
 Schuljahrs.
 § 11
 Unterrichtsausfall
+1
 Fällt eine Unterrichtslektion wegen eines Schulanlasses oder infolge Krankheit
 oder Unfall der Schülerin beziehungsweise des Schülers oder der Lehrperson aus,
 erfolgt keine teilweise Rückerstattung der Kostenbeteiligung.
+
+4. Übergangs- und Schlussbestimmungen *
+§ 11a * Übergangsbestimmung
 1
+Für Schülerinnen und Schüler, die ihre Ausbildung vor dem Schuljahr 2018/19 begonnen haben, gelten die Bestimmungen des bisherigen Rechts.
+2
+Für Schülerinnen und Schüler, die ihre Ausbildung an der Fachmittelschule im Bereich Erziehung und Gestaltung im Schuljahr 2017/18 begonnen haben, gelten die
+Bestimmungen des bisherigen Rechts, sofern sie dies wünschen.
+§ 12
+Inkrafttreten
+1
+Diese Verordnung tritt am 1. August 2017 in Kraft.
 
 3
 
 423.922
-
-4. Schlussbestimmung
-§ 12
-Inkrafttreten
-Diese Verordnung tritt am 1. August 2017 in Kraft.
-
-1
-
 Aarau, 3. Mai 2017
 
 Regierungsrat Aargau
@@ -158,3 +159,73 @@ Staatsschreiberin
 TRIVIGNO
 
 4
+
+423.922
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+09.05.2018
+09.05.2018
+09.05.2018
+09.05.2018
+
+Inkrafttreten
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+
+Element
+§ 5 Abs. 1
+§ 7 Abs. 1, lit. b)
+Titel 4.
+§ 11a
+
+Änderung
+geändert
+geändert
+geändert
+eingefügt
+
+AGS Fundstelle
+AGS 2018/4-19
+AGS 2018/4-19
+AGS 2018/4-19
+AGS 2018/4-19
+
+5
+
+423.922
+
+Änderungstabelle - Nach Paragraph
+Element
+§ 5 Abs. 1
+§ 7 Abs. 1, lit. b)
+Titel 4.
+§ 11a
+
+6
+
+Beschluss
+09.05.2018
+09.05.2018
+09.05.2018
+09.05.2018
+
+Inkrafttreten
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+
+Änderung
+geändert
+geändert
+geändert
+eingefügt
+
+AGS Fundstelle
+AGS 2018/4-19
+AGS 2018/4-19
+AGS 2018/4-19
+AGS 2018/4-19
