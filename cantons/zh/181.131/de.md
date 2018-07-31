@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "181.131"
 title: "Vollzugsverordnung zur Finanzverordnung"
 lang: "de"
-version: "2018-01-01"
-source: "https://zh.odat.ch/cc/181.131-099.html"
+version: "2018-08-01"
+source: "https://zh.odat.ch/cc/181.131-101.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23786"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -665,7 +665,8 @@ Diese Verordnung tritt am 1. Januar 2011 in Kraft[^14].
 - V. Auf im Zeitpunkt des Inkrafttretens der Teilrevision der Vollzugsverordnung zur Finanzverordnung vom 4. Oktober 2017 laufende Abschreibungen bleiben §§ 19 Abs. 4 und 48 der Vollzugsverordnung zur Finanzverordnung in der Fassung vom 19. Januar 2010 anwendbar.
 - VI. Der Anspruch von Kirchgemeinden auf im Zeitpunkt des Inkrafttretens der Teilrevision der Finanzverordnung vom 2. Mai 2017 vom Kirchenrat zugesicherte Baubeiträge bleibt bestehen. §§ 79–81 und 83 der Vollzugsverordnung zur Finanzverordnung in der Fassung vom 19. Januar 2010 bleiben auf solche Baubeiträge anwendbar.
 - VII. Auf zugesicherte oder ausbezahlte Baubeiträge bleibt § 82 der Vollzugsverordnung zur Finanzverordnung in der Fassung vom 19. Januar 2010 anwendbar.
-- VIII. Beiträge an Projektkosten, die vor dem Inkrafttreten der Teilrevision der Vollzugsverordnung zur Finanzverordnung vom 4. Oktober 2017 ausgerichtet wurden, gelten als Anschubfinanzierung gemäss § 79 Abs. 2. <sup>2226</sup>
+- VIII. Beiträge an Projektkosten, die vor dem Inkrafttreten der Teilrevision der Vollzugsverordnung zur Finanzverordnung vom 4. Oktober 2017 ausgerichtet wurden, gelten als Anschubfinanzierung gemäss § 79 Abs. 2.
+- IX. [^15] Die Kirchgemeinden können die gemäss § 18 zurückzustellenden Beiträge an die Zentralkasse und Leistungen an den Finanzausgleich in den Rechnungsjahren 2019 und 2020 als nicht erfolgswirksame Buchungen in der Bilanz erfassen (Eigenkapital an Rückstellungen). Die Kirchenpflege beschliesst darüber für beide Jahre einheitlich, spätestens zusammen mit dem Entscheid über das Budget 2019. <sup>2226</sup>
 
 [^1]: OS 65, 657.
 [^2]: LS 181.13.
@@ -681,3 +682,4 @@ Diese Verordnung tritt am 1. Januar 2011 in Kraft[^14].
 [^12]: LS 181.402.
 [^13]: Eingefügt durch B des Kirchenrates vom 9. November 2011 (OS 66, 965; ABl 2011, 3423). In Kraft seit 1. Januar 2012.
 [^14]: ABl 2010, 2204 und.
+[^15]: Eingefügt durch B des Kirchenrates vom 18. April 2018 (OS 73, 196; ABl 2018-04-27). In Kraft seit 1. August 2018.
