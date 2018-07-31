@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "425.060"
 title: "Verordnung über das Aufnahmeverfahren an den Mittelschulen"
 lang: "de"
-version: "2017-08-01"
-source: "https://www.lexfind.ch/tolv/47314/de"
+version: "2018-08-01"
+source: "https://www.lexfind.ch/tolv/47320/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8882"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Verordnung über das Aufnahmeverfahren an den
 Mittelschulen (AufnahmeV)
-Vom 2. September 2008 (Stand 1. August 2017)
+Vom 2. September 2008 (Stand 1. August 2018)
 
 Gestützt auf Art. 45 der Kantonsverfassung1) sowie Art. 19 des Mittelschulgesetzes2)
 von der Regierung erlassen am 2. September 2008
@@ -239,8 +239,8 @@ Berechnen der Übertrittsnote
 1
 Die Steuerungsgruppe berechnet die Übertrittsnote für die zur Aufnahmeprüfung
 Angemeldeten: *
-1. * bei einer Teilnahme an der kantonalen Aufnahmeprüfung in die erste Gymna sialklasse unmittelbar aus der sechsten Primarklasse einer Schule im Geltungsbereich des Gesetzes für die Volksschulen des Kantons Graubünden;
-2. * bei einer Teilnahme an der kantonalen Aufnahmeprüfung in die dritte Gymna sialklasse beziehungsweise in die erste Klasse der Handels- oder Fachmittelschule unmittelbar aus der zweiten Sekundarklasse einer Schule im Geltungsbereich des Gesetzes für die Volksschulen des Kantons Graubünden.
+1. * bei einer Teilnahme an der kantonalen Aufnahmeprüfung in die erste Gymnasialklasse unmittelbar aus der sechsten Primarklasse einer Schule im Geltungsbereich des Gesetzes für die Volksschulen des Kantons Graubünden;
+2. * bei einer Teilnahme an der kantonalen Aufnahmeprüfung in die dritte Gymnasialklasse beziehungsweise in die erste Klasse der Handels- oder Fachmittelschule unmittelbar aus der zweiten Sekundarklasse einer Schule im Geltungsbereich des Gesetzes für die Volksschulen des Kantons Graubünden.
 Art. 16
 2. aus der sechsten Primarklasse *
 1
@@ -249,8 +249,10 @@ Semesterzeugnisses der sechsten Primarklasse als auf zwei Dezimalstellen gerunde
 Art. 17
 3. aus der zweiten Sekundarklasse *
 1
-Die Übertrittsnote in die dritte Gymnasialklasse beziehungsweise die erste Klasse
-der Handels- oder Fachmittelschule berechnet sich anhand des ersten Semesterzeugnisses der zweiten Sekundarklasse als auf zwei Dezimalstellen gerundeter Durchschnitt der Noten in den Fächern Geografie, Geschichte/Staats- und Wirtschaftskunde, Naturlehre, Bildnerisches Gestalten, Singen und Musik sowie Sporterziehung. *
+Die Übertrittsnote in die dritte Gymnasialklasse beziehungsweise in die erste Klasse der Handels- oder Fachmittelschule berechnet sich anhand des ersten Semesterzeugnisses der zweiten Sekundarklasse als auf zwei Dezimalstellen gerundeter
+Durchschnitt der Noten in den Fächern Geografie, Geschichte, Natur und Technik
+sowie Bildnerisches Gestalten und in den Fachbereichen Musik sowie Bewegung
+und Sport. *
 
 4. Gegenstand der kantonalen Aufnahmeprüfungen und
 Bewertung *
@@ -264,19 +266,21 @@ der bei der Prüfungsanmeldung bezeichneten Erstsprache, in Englisch, in
 Arithmetik und Algebra sowie in Geometrie.
 2
 …*
-3
-Für die Zulassung in die vierte Gymnasialklasse wird in der bei der Prüfungsanmeldung bezeichneten Erstsprache, in Englisch, in Mathematik und in zwei weiteren
-durch das Amt auf Antrag der Schule zu bestimmenden Fächern geprüft. *
+
 6
 
 425.060
+3
+
+Für die Zulassung in die vierte Gymnasialklasse wird in der bei der Prüfungsanmeldung bezeichneten Erstsprache, in Englisch, in Mathematik und in zwei weiteren
+durch das Amt auf Antrag der Schule zu bestimmenden Fächern geprüft. *
 Art. 19 *
 Prüfungsfachnoten
 1
 Die Leistungen in den Prüfungsfächern werden mit Viertelsnoten bewertet. Mit
-Ausnahme der Prüfungsnote in der Erstsprache bei der kantonalen Aufnahmeprüfung in die erste Gymnasialklasse ergibt jedes Prüfungsfach eine Prüfungsfachno te. *
+Ausnahme der Prüfungsnote in der Erstsprache bei der kantonalen Aufnahmeprüfung in die erste Gymnasialklasse ergibt jedes Prüfungsfach eine Prüfungsfachnote. *
 2
-Die Prüfungsfachnote für die Kantonssprachen bei der kantonalen Aufnahmeprüfung in die erste Gymnasialklasse berechnet sich als auf zwei Dezimalstellen gerun deter Durchschnitt in der Regel aus der Prüfungsnote in der Erstsprache und der benoteten Schulleistung in der zweiten Kantonssprache des ersten Semesters des laufenden Schuljahres der sechsten Primarklasse. *
+Die Prüfungsfachnote für die Kantonssprachen bei der kantonalen Aufnahmeprüfung in die erste Gymnasialklasse berechnet sich als auf zwei Dezimalstellen gerundeter Durchschnitt in der Regel aus der Prüfungsnote in der Erstsprache und der benoteten Schulleistung in der zweiten Kantonssprache des ersten Semesters des laufenden Schuljahres der sechsten Primarklasse. *
 Art. 20
 Einbezug der Übertrittsnote
 1
@@ -305,18 +309,16 @@ mehr als 1.5 Notenpunkte betragen.
 3
 …*
 
+7
+
+425.060
 5. Schulwahl und Abschluss des Aufnahmeverfahrens
 Art. 23
 Schulwahl
 1
 Die bestandene kantonale Aufnahmeprüfung berechtigt Bündner Schülerinnen und
 Schüler zum Eintritt in die Mittelschule ihrer Wahl und verpflichtet die Mittelschulen zur Aufnahme. *
-
-7
-
-425.060
 2
-
 In die Bündner Kantonsschule können nur Bündner Schülerinnen und Schüler eintreten. *
 Art. 24
 Abschluss des Aufnahmeverfahrens in die erste Gymnasialklasse
@@ -347,8 +349,15 @@ Die Verordnung über die Aufnahmeprüfungen an den Bündner Mittelschulen vom
 14. September 19991) wird aufgehoben.
 Art. 28 *
 
+1)
+
+8
+
 …
 
+AGS 1999, 4531 und Änderungen gemäss Register zur AGS
+
+425.060
 Art. 28a *
 Übergangsbestimmungen
 1
@@ -359,11 +368,7 @@ Inkrafttreten
 1
 Diese Verordnung tritt rückwirkend auf den 1. September 2008 in Kraft.
 
-1)
-
-8
-
-AGS 1999, 4531 und Änderungen gemäss Register zur AGS
+9
 
 425.060
 
@@ -430,6 +435,8 @@ Beschluss
 30.06.2015
 30.06.2015
 30.06.2015
+
+10
 
 Inkrafttreten
 01.09.2008
@@ -666,8 +673,6 @@ AGS Fundstelle
 2015-029
 2015-029
 
-9
-
 425.060
 Beschluss
 30.06.2015
@@ -716,8 +721,7 @@ Beschluss
 27.06.2017
 27.06.2017
 27.06.2017
-
-10
+19.06.2018
 
 Inkrafttreten
 01.08.2015
@@ -766,6 +770,7 @@ Inkrafttreten
 01.08.2017
 01.08.2017
 01.08.2017
+01.08.2018
 
 Element
 Art. 19 Abs. 1
@@ -814,6 +819,7 @@ Titel 4.
 Art. 24 Abs. 2
 Art. 25 Abs. 1
 Art. 28a
+Art. 17 Abs. 1
 
 Änderung
 geändert
@@ -862,6 +868,7 @@ geändert
 geändert
 geändert
 eingefügt
+geändert
 
 AGS Fundstelle
 2015-029
@@ -910,6 +917,9 @@ AGS Fundstelle
 2017-027
 2017-027
 2017-027
+2018-008
+
+11
 
 425.060
 
@@ -976,6 +986,8 @@ Art. 9 Abs. 3
 Art. 10 Abs. 3
 Art. 10 Abs. 3
 Art. 11
+
+12
 
 Beschluss
 02.09.2008
@@ -1220,8 +1232,6 @@ AGS Fundstelle
 2015-029
 -
 
-11
-
 425.060
 Element
 Art. 11 Abs. 1
@@ -1241,6 +1251,7 @@ Art. 16 Abs. 1
 Art. 16 Abs. 1
 Art. 16 Abs. 1
 Art. 17
+Art. 17 Abs. 1
 Art. 17 Abs. 1
 Titel 4.
 Art. 18 Abs. 1
@@ -1271,8 +1282,6 @@ Art. 25 Abs. 2
 Art. 28
 Art. 28a
 
-12
-
 Beschluss
 30.06.2015
 30.06.2015
@@ -1292,6 +1301,7 @@ Beschluss
 09.08.2016
 30.06.2015
 30.06.2015
+19.06.2018
 27.06.2017
 30.06.2015
 12.05.2009
@@ -1340,6 +1350,7 @@ Inkrafttreten
 15.08.2016
 01.08.2015
 01.08.2015
+01.08.2018
 01.08.2017
 01.08.2015
 15.05.2009
@@ -1393,6 +1404,7 @@ geändert
 geändert
 geändert
 geändert
+geändert
 aufgehoben
 geändert
 totalrevidiert
@@ -1433,6 +1445,7 @@ AGS Fundstelle
 2016-017
 2015-029
 2015-029
+2018-008
 2017-027
 2015-029
 2015-029
@@ -1457,3 +1470,5 @@ AGS Fundstelle
 2017-027
 2015-029
 2017-027
+
+13

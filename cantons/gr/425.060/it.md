@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "425.060"
 title: "Verordnung über das Aufnahmeverfahren an den Mittelschulen"
 lang: "it"
-version: "2017-08-01"
-source: "https://www.lexfind.ch/tolv/47314/it"
+version: "2018-08-01"
+source: "https://www.lexfind.ch/tolv/47320/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8882"
 format: "pdf"
 ---
@@ -12,28 +12,30 @@ format: "pdf"
 425.060
 
 Ordinanza sulla procedura d'ammissione alle scuole medie
-(Ordinanza sull'ammissione)
-del 2 settembre 2008 (stato 1 agosto 2017)
+superiori (Ordinanza sull'ammissione)
+del 2 settembre 2008 (stato 1 agosto 2018)
 
 emanata dal Governo il 2 settembre 2008
-visti l'art. 45 della Costituzione cantonale1) e l'art. 19 della legge sulle scuole medie 2)
+visti l'art. 45 della Costituzione cantonale1) e l'art. 19 della legge sulle scuole medie2)
 
 1. Disposizioni generali
 Art. 1
 Principio
 1
 Per l'ammissione alla sezione liceale, di scuola media di commercio o di scuola
-specializzata di una scuola media, sia gli allievi grigionesi, sia gli allievi provenienti
-da fuori Cantone devono seguire una procedura d'ammissione secondo le disposizioni della presente ordinanza. *
+specializzata di una scuola media superiore, sia gli allievi grigionesi, sia gli allievi
+provenienti da fuori Cantone devono seguire una procedura d'ammissione secondo le
+disposizioni della presente ordinanza. *
 1bis
 Sono considerati come provenienti da fuori Cantone gli allievi che non soddisfano i presupposti di cui all'articolo 16 capoverso 1 della legge sulle scuole medie. *
 2
-Le scuole medie private possono stabilire ulteriori presupposti per l'ammissione oltre quelli contemplati dalla presente ordinanza.
+Le scuole medie superiori private possono stabilire ulteriori presupposti per
+l'ammissione oltre quelli contemplati dalla presente ordinanza.
 Art. 2
 Scopo della procedura d'ammissione
 1
 Con la procedura di ammissione si esamina se i candidati siano in grado di seguire
-le lezioni di una sezione di scuola media.
+le lezioni di una sezione di scuola media superiore.
 2
 A questo scopo, nell'ambito della procedura d'ammissione per gli allievi grigionesi
 viene dato molto peso ai risultati dell'esame d'ammissione. In determinati casi si tiene conto del voto di passaggio, nonché delle prestazioni nell'anno di formazione che
@@ -58,31 +60,30 @@ classe della scuola media di commercio o della scuola specializzata, gli allievi
 Art. 4
 Procedura d'ammissione senza esame *
 1
-Le scuole medie possono ammettere per l'inizio dell'anno scolastico allievi in una
-sezione di scuola media senza che questi debbano sostenere un esame d'ammissione
-cantonale: *
-1. * in caso di passaggio da una sezione di un'altra scuola media nel Cantone dei
-Grigioni o fuori Cantone alla stessa sezione, se sono dati i presupposti per la
-continuazione della formazione in questa sezione della scuola d'origine secondo le disposizioni statali ivi vigenti e se sono date conoscenze sufficienti di almeno una lingua cantonale;
+Le scuole medie superiori possono ammettere per l'inizio dell'anno scolastico allievi in una sezione di scuola media superiore senza che questi debbano sostenere un
+esame d'ammissione cantonale: *
+1. * in caso di passaggio da una sezione di un'altra scuola media superiore nel
+Cantone dei Grigioni o fuori Cantone alla stessa sezione, se sono dati i presupposti per la continuazione della formazione in questa sezione della scuola
+d'origine secondo le disposizioni statali ivi vigenti e se sono date conoscenze
+sufficienti di almeno una lingua cantonale;
 2. * …
 3. * in caso di ammissione, di norma immediata, alla sezione sulla base di una procedura d'ammissione cantonale o di una procedura d'ammissione equivalente
 riconosciuta dallo Stato superata in modo definitivo fuori Cantone, purché siano date sufficienti conoscenze in almeno una lingua cantonale;
-4. * in caso di ammissione alla quinta classe del liceo subito dopo il conseguimento del certificato di una scuola media di commercio con maturità professiona le, di un certificato di scuola specializzata o di una maturità specializzata;
+4. * in caso di ammissione alla quinta classe del liceo subito dopo il conseguimento del certificato di una scuola media di commercio con maturità professionale, di un certificato di scuola specializzata o di una maturità specializzata;
 l'opzione specifica va però scelta in base alla licenza.
 2
 Un'ammissione secondo l'articolo 4 capoverso 1 è esclusa per allievi che nell'anno
 scolastico precedente non hanno superato l'esame d'ammissione cantonale alla sezione. *
 3
-L'Ufficio decide in merito ad ammissioni durante l'anno nonché in altri casi ecce zionali in merito ad ammissioni e cambi di sezione o scuola. Esso può porre ulteriori
+L'Ufficio decide in merito ad ammissioni durante l'anno nonché in altri casi eccezionali in merito ad ammissioni e cambi di sezione o scuola. Esso può porre ulteriori
 condizioni. *
 Art. 4a *
 
 Procedura d'ammissione secondo disposizioni interne della scuola
 1. Principi *
 1
-Le scuole medie private possono ammettere allievi provenienti da fuori Cantone
-per i quali i presupposti di cui all'articolo 4 non sono soddisfatti a una sezione di
-scuola media secondo disposizioni interne se: *
+Le scuole medie superiori private possono ammettere allievi provenienti da fuori
+Cantone per i quali i presupposti di cui all'articolo 4 non sono soddisfatti a una sezione di scuola media superiore secondo disposizioni interne se: *
 1. * la prima lingua di questi allievi è una lingua cantonale oppure se essi dispongono di conoscenze di una lingua cantonale pari almeno al livello B1 del quadro comune europeo di riferimento; e se
 2. * al momento dell'ammissione gli allievi non sono di oltre due anni più giovani
 o più anziani rispetto all'anno di riferimento della classe secondo il sistema
@@ -94,7 +95,7 @@ scolastico grigionese.
 2
 
 Con la procedura d'ammissione secondo le disposizioni interne alla scuola si verifica per iscritto, in particolare nelle materie dell'esame d'ammissione cantonale, se gli
-allievi da ammettere sono in grado di seguire le lezioni in una sezione di scuola media. *
+allievi da ammettere sono in grado di seguire le lezioni in una sezione di scuola media superiore. *
 3
 Le disposizioni interne alla scuola devono essere portate a conoscenza dell'Ufficio.
 Su richiesta, a quest'ultimo deve essere concessa la consultazione degli atti correlati
@@ -108,12 +109,11 @@ La procedura d'ammissione deve essere conclusa al più tardi nel secondo semestr
 successivo all'ammissione e al più tardi prima dell'inizio del penultimo anno di for mazione.
 2
 Una volta conclusa la procedura d'ammissione, gli allievi che sono stati ammessi in
-una sezione di scuola media grigionese secondo disposizioni interne alla scuola sono
-assoggettati alle disposizioni di promozione cantonali in vigore.
+una sezione di scuola media superiore grigionese secondo disposizioni interne alla
+scuola sono assoggettati alle disposizioni di promozione cantonali in vigore.
 3
 Gli allievi che non superano la procedura d'ammissione devono lasciare la scuola
-media entro dieci giorni. Nel Cantone dei Grigioni la procedura d'ammissione può
-essere ripetuta una volta.
+media superiore entro dieci giorni. Nel Cantone dei Grigioni la procedura d'ammissione può essere ripetuta una volta.
 
 2. Organizzazione dell'esame d'ammissione cantonale *
 Art. 5
@@ -129,7 +129,7 @@ aspira e la scuola alla quale si aspira. *
 Al momento dell'iscrizione all'esame, le persone che detengono l'autorità parentale
 definiscono insieme agli allievi una delle lingue cantonali quale loro lingua prima. *
 3
-La responsabilità per l'iscrizione entro i termini previsti è delle persone che detengono l'autorità parentale. In caso di iscrizione tardiva, è esclusa una partecipazione
+La responsabilità per l'iscrizione entro i termini previsti è delle persone che deten gono l'autorità parentale. In caso di iscrizione tardiva, è esclusa una partecipazione
 all'esame d'ammissione cantonale. *
 Art. 7 *
 
@@ -171,7 +171,7 @@ insegnante della Scuola cantonale grigione vengono indennizzati secondo le dispo
 Art. 9
 Gruppo direttivo
 1
-Fanno parte del gruppo direttivo un rappresentante degli ispettorati e due rappresentanti ciascuno delle scuole medie private e dell'Ufficio.
+Fanno parte del gruppo direttivo un rappresentante degli ispettorati e due rappresentanti ciascuno delle scuole medie superiori private e dell'Ufficio.
 2
 Il gruppo direttivo è responsabile per la preparazione, lo svolgimento e la valutazione degli esami d'ammissione cantonali. Esso disciplina l'impiego dei gruppi d'esame, garantisce la traduzione e la distribuzione dei compiti d'esame, determina la scala di valutazione e di punteggio, organizza la correzione e la correzione a posteriori e
 stila l'elenco di tutti i candidati. Dispone della facoltà di dare istruzioni ai gruppi direttivi e gli compete la stesura del rapporto a destinazione dell'Ufficio. *
@@ -186,12 +186,12 @@ Art. 10
 Gruppi d'esame
 1
 Il gruppo d'esame per la prima classe del liceo è composto di regola, per ogni materia esaminata, da due insegnanti della Scuola cantonale grigione, da due insegnanti
-delle scuole medie private e da due insegnanti di scuola elementare.
+delle scuole medie superiori private e da due insegnanti di scuola elementare.
 2
 Il gruppo d'esame per la terza classe del liceo, nonché per la prima classe della
 scuola media di commercio e della scuola specializzata, è composto di regola, per
 ogni materia esaminata, da due insegnanti della Scuola cantonale grigione, da due
-insegnanti delle scuole medie private e da due insegnanti di scuola secondaria.
+insegnanti delle scuole medie superiori private e da due insegnanti di scuola secondaria.
 3
 I gruppi d'esame elaborano le definizioni dei compiti con soluzioni e istruzioni per
 la correzione vincolanti e stilano un rapporto a destinazione del gruppo direttivo. *
@@ -251,7 +251,9 @@ Art. 17
 1
 Il voto di passaggio alla terza classe del liceo, rispettivamente alla prima classe del la scuola media di commercio o della scuola specializzata si calcola sulla base della
 prima pagella semestrale della seconda classe secondaria quale media arrotondata al
-secondo decimale dei voti ottenuti nelle materie geografia, storia/civica ed economia, scienze naturali, arti visive, canto e musica, nonché educazione fisica. *
+secondo decimale dei voti ottenuti nelle materie geografia, storia, natura e tecnica
+nonché arti visive e nei settori disciplinari canto e musica nonché educazione fisica e
+sport. *
 
 4. Oggetto degli esami d'ammissione cantonali e valutazione *
 Art. 18
@@ -317,7 +319,7 @@ Art. 23
 Scelta della scuola
 1
 Il superamento dell'esame d'ammissione cantonale dà diritto agli allievi grigionesi
-di accedere alla scuola media di loro scelta e obbliga le scuole medie all'ammissione. *
+di accedere alla scuola media superiore di loro scelta e obbliga le scuole medie superiori all'ammissione. *
 2
 Alla scuola cantonale grigione possono accedere soltanto allievi grigionesi. *
 Art. 24
@@ -331,9 +333,8 @@ Una mancata promozione al termine della prima classe del liceo comporta l'esclus
 Art. 25
 Obbligo di notificare
 1
-La scuola media notifica entro dieci giorni all'Ufficio, secondo le direttive di
-quest'ultimo, le entrate, i passaggi, le uscite e i congedi a partire da cinque giornate
-di lezione autorizzati dalla direzione scolastica riferibili agli allievi. *
+La scuola media superiore notifica entro dieci giorni all'Ufficio, secondo le direttive di quest'ultimo, le entrate, i passaggi, le uscite e i congedi a partire da cinque
+giornate di lezione autorizzati dalla direzione scolastica riferibili agli allievi. *
 2
 La data di entrata e di uscita nonché la durata del congedo sono determinanti per il
 calcolo del sussidio cantonale pro rata temporis per allievi grigionesi. Se la notifica
@@ -363,9 +364,9 @@ AGS 1999, 4531 e modifiche secondo indice AGS
 Art. 28a *
 Disposizioni transitorie
 1
-Per essere ammessi definitivamente, gli allievi che sono stati ammessi provvisoriamente a una scuola media privata negli anni scolastici 2015/16 e 2016/17, devono
-superare la procedura d'ammissione secondo le disposizioni interne alla scuola entro
-la fine dell'anno scolastico 2017/18.
+Per essere ammessi definitivamente, gli allievi che sono stati ammessi provvisoriamente a una scuola media superiore privata negli anni scolastici 2015/16 e 2016/17,
+devono superare la procedura d'ammissione secondo le disposizioni interne alla
+scuola entro la fine dell'anno scolastico 2017/18.
 Art. 29
 Entrata in vigore
 1
@@ -724,6 +725,7 @@ Decisione
 27.06.2017
 27.06.2017
 27.06.2017
+19.06.2018
 
 Entrata in vigore
 01.08.2015
@@ -772,6 +774,7 @@ Entrata in vigore
 01.08.2017
 01.08.2017
 01.08.2017
+01.08.2018
 
 Elemento
 Art. 19 cpv. 1
@@ -820,6 +823,7 @@ Titolo 4.
 Art. 24 cpv. 2
 Art. 25 cpv. 1
 Art. 28a
+Art. 17 cpv. 1
 
 Cambiamento
 modifica
@@ -868,6 +872,7 @@ modifica
 modifica
 modifica
 introduzione
+modifica
 
 Rimando AGS
 2015-029
@@ -916,6 +921,7 @@ Rimando AGS
 2017-027
 2017-027
 2017-027
+2018-008
 
 11
 
@@ -1250,6 +1256,7 @@ Art. 16 cpv. 1
 Art. 16 cpv. 1
 Art. 17
 Art. 17 cpv. 1
+Art. 17 cpv. 1
 Titolo 4.
 Art. 18 cpv. 1
 Art. 18 cpv. 1, 1.
@@ -1298,6 +1305,7 @@ Decisione
 09.08.2016
 30.06.2015
 30.06.2015
+19.06.2018
 27.06.2017
 30.06.2015
 12.05.2009
@@ -1346,6 +1354,7 @@ Entrata in vigore
 15.08.2016
 01.08.2015
 01.08.2015
+01.08.2018
 01.08.2017
 01.08.2015
 15.05.2009
@@ -1399,6 +1408,7 @@ modifica
 modifica
 modifica
 modifica
+modifica
 abrogazione
 modifica
 revisione totale
@@ -1439,6 +1449,7 @@ Rimando AGS
 2016-017
 2015-029
 2015-029
+2018-008
 2017-027
 2015-029
 2015-029
