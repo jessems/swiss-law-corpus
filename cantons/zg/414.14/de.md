@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "414.14"
 title: "Reglement über die Maturitätsprüfungen an den kantonalen und an den anerkannten privaten Gymnasien"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/104874/de"
+version: "2018-08-01"
+source: "https://www.lexfind.ch/tolv/104877/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20083"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Kanton Zug
 Reglement
 über die Maturitätsprüfungen an den kantonalen und an
 den anerkannten privaten Gymnasien
-Vom 2. Mai 2008 (Stand 1. Januar 2017)
+Vom 2. Mai 2008 (Stand 1. August 2018)
 
 Die Direktion für Bildung und Kultur des Kantons Zug,
 gestützt auf die Verordnung des Bundesrates bzw. das Reglement der
@@ -72,15 +72,19 @@ nalen Mittelschulen, der Schulleitungen sowie der Hochschulen. *
 2
 Die Maturitätskommission hat insbesondere folgende Aufgaben:
 a) * Beaufsichtigung der Maturitätsprüfungen;
+a1) * Überprüfung der Umsetzung der schulischen Konzepte zum gemein­
+samen Prüfen.
 b) * Entscheid über Gesuche um einen Nachteilsausgleich;
-c) * Bestimmung der Prüfungsexpertinnen und ­experten;
+c) * Bestimmung der Prüfungsexpertinnen und ­experten für eine Amts­
+dauer von jeweils vier Jahren;
 d) * Entscheid über Sanktionen bei Unregelmässigkeiten;
 e) * Entscheid über das Bestehen der Prüfungen auf Antrag des zuständi­
 gen Schulleitungsmitglieds;
 f) * Entscheid über Einsprachen.
 3
-In besonderen Fällen bestimmt die Direktion für Bildung und Kultur die
-Prüfungsexpertinnen und ­experten. *
+Bei Rücktritten während der Amtsdauer oder bei kurzfristigen Ausfällen
+bestimmt das Amt für Mittelschulen und Pädagogische Hochschule die Prü­
+fungsexpertinnen und ­experten. *
 § 4
 Maturitätskonferenz
 1
@@ -92,14 +96,15 @@ terricht erteilt haben;
 c) * einem Mitglied der Maturitätskommission.
 1a
 Das zuständige Schulleitungsmitglied leitet die Maturitätskonferenz. *
-2
-Die Maturitätskonferenz stellt unter Würdigung der Rundungsanträge ge­
-mäss den Paragraphen 12 und 13 die Ergebnisse fest und prüft diese auf
-Korrektheit. *
 
 2
 
 414.14
+2
+
+Die Maturitätskonferenz stellt unter Würdigung der Rundungsanträge ge­
+mäss den Paragraphen 12 und 13 die Ergebnisse fest und prüft diese auf
+Korrektheit. *
 § 5
 Fachlehrpersonen und Prüfungsexpertinnen bzw. ­experten *
 1
@@ -107,6 +112,10 @@ Die Fachlehrperson nimmt als Examinierende die Prüfungen ab.
 2
 Die Prüfungsexpertinnen und ­experten sind in der Regel Fachleute des
 entsprechenden Prüfungsfachs. *
+2a
+Sie überprüfen den Verlauf und die Qualität der Abschlussprüfungen. Ihre
+Rückmeldungen erfolgen direkt an die Fachlehrpersonen. Im Bedarfsfall ist
+die Schulleitung beizuziehen. *
 3
 Fachlehrperson und Prüfungsexpertin bzw. ­experte setzen gemeinsam so­
 wohl die Prüfungsnoten als auch die Maturanote. *
@@ -140,7 +149,11 @@ Zustimmung der Aufsichtsperson verlassen werden.
 4
 Es darf nur das von der Schulleitung ausgeteilte Schreibpapier benützt
 werden.
+3
+
+414.14
 5
+
 Die Schülerinnen und Schüler sind vor der ersten Prüfung auf diese Be­
 stimmungen aufmerksam zu machen. *
 § 7
@@ -149,25 +162,31 @@ Schriftliche Prüfungen
 Die Dauer einer schriftlichen Prüfung beträgt in der Regel vier Stunden.
 Die Schulleitung kann für einzelne Fächer eine Dauer von drei Stunden
 festlegen. *
-3
-
-414.14
-1a
-
-Die Fachlehrpersonen stellen die Aufgaben und übermitteln diese den
-Prüfungsexpertinnen und ­experten. *
-2
+1aa
 Die Schulleitung genehmigt auf Antrag der Fachvorstände die zulässigen
-Hilfsmittel. Sie sind den Prüfungsexpertinnen und ­experten ebenso zur
-Kenntnis zu bringen wie notwendige Erklärungen, die vor Beginn der Prü­
-fungsarbeit abgegeben werden müssen. *
+Hilfsmittel. *
+1a
+Die Fachlehrpersonen stellen die Aufgaben und lassen diese den Prü­
+fungsexpertinnen und ­experten zusammen mit einer Information zu den
+Prüfungsanforderungen (z. B. Stoffumfang) sowie zu zulässigen Hilfsmit­
+teln und weiteren notwendigen Erklärungen mindestens zwei Wochen vor
+dem Prüfungstermin zur Kenntnisnahme zukommen. *
+2
+…*
+2a
+Die Prüfungsexpertinnen und ­experten geben den Fachlehrpersonen in
+der Regel an resp. nach den Prüfungen eine Rückmeldung zu den Aufgaben
+und Prüfungsanforderungen. *
 3
 Die Schulleitung bezeichnet diejenigen Personen, welche als Aufsichtsper­
 sonen für die korrekte Durchführung der Prüfungen verantwortlich sind. *
 4
 Die Fachlehrperson korrigiert und bewertet die schriftlichen Prüfungen.
 Sie stellt die korrigierten Prüfungen der Prüfungsexpertin bzw. dem ­exper­
-ten rechtzeitig vor den mündlichen Prüfungen zur Begutachtung zu. *
+ten rechtzeitig vor den mündlichen Prüfungen zu. Die Prüfungsexpertin
+bzw. der Prüfungsexperte begutachtet die Korrekturen und Bewertungen
+und gibt der Fachlehrperson bis spätestens an den mündlichen Prüfungen
+eine Rückmeldung. *
 § 8
 Mündliche Prüfungen
 1
@@ -176,14 +195,31 @@ Mündliche Prüfungen
 Die Prüfungen dauern pro Schülerin oder Schüler und Fach in der Regel
 15 Minuten. Die Schulleitung kann für einzelne Fächer eine Dauer von 20
 Minuten festlegen. *
+2a
+Die Fachlehrpersonen lassen den Prüfungsexpertinnen und ­experten die
+Prüfungsanforderungen (z. B. Vorgaben zur Lektüre im Fach Deutsch) so­
+wie weitere notwendige Erklärungen mindestens zwei Wochen vor dem
+Prüfungstermin zur Kenntnisnahme zukommen. *
+
+4
+
+414.14
+2b
+
+Die Prüfungsexpertinnen und ­experten geben den Fachlehrpersonen in
+der Regel an resp. nach den Prüfungen eine Rückmeldung zu den Prüfungs­
+fragen und ­anforderungen. *
 3
 Die Schülerinnen und Schüler sind in der Regel in mindestens zwei Teil­
 gebieten zu prüfen. *
 4
 Die Prüfungsexpertinnen und ­experten überwachen den ordnungsgemäs­
-sen Verlauf der mündlichen Prüfungen. Sie halten den Ablauf der Prüfung
-schriftlich fest. Die Beteiligung an den Prüfungen erfolgt in Absprache mit
-der Fachlehrperson. *
+sen Verlauf der mündlichen Prüfungen. Sie halten den Ablauf schriftlich
+fest und geben den Fachlehrpersonen nach den mündlichen Maturitätsprü­
+fungen eine Rückmeldung zu deren Verlauf und Qualität. *
+5
+Die Beteiligung an den Prüfungen erfolgt in Absprache mit der Fachlehr­
+person. *
 
 4. Anforderungen
 § 9
@@ -201,31 +237,32 @@ Dritte Sprache (Englisch oder dritte Landessprache oder Latein)
 Mathematik
 5. * Biologie1)
 6. * Chemie2)
+7. * Physik3)
+8. * Geschichte4)
+9. * Geografie5)
+10. Bildnerisches Gestalten oder Musik
+11. Schwerpunktfach
+12. Ergänzungsfach
+13. Maturaarbeit
+
 1)
 2)
+3)
+4)
 
-4
+5)
 
 Kantonsschule Menzingen: inklusive Integrationsfach Naturwissenschaften (4. Klasse)
 Kantonsschule Menzingen: inklusive Integrationsfach Naturwissenschaften (4. Klasse)
+Kantonsschule Menzingen: inklusive Integrationsfach Naturwissenschaften (4. Klasse)
+Kantonsschule Menzingen: inklusive Integrationsfach Geistes­ und Sozialwissenschaften
+(4. Klasse)
+Kantonsschule Menzingen: inklusive Integrationsfach Geistes­ und Sozialwissenschaften
+(4. Klasse)
+
+5
 
 414.14
-7. *
-8. *
-9. *
-10.
-11.
-12.
-13.
-
-Physik3)
-Geschichte2)
-Geografie3)
-Bildnerisches Gestalten oder Musik
-Schwerpunktfach
-Ergänzungsfach
-Maturaarbeit
-
 § 10
 Prüfungsfächer
 1
@@ -258,20 +295,6 @@ lichen Prüfung und der mündlichen Prüfung im Verhältnis 2:1 zu gewich­
 ten: *
 a) * Grundlagenfach Mathematik
 b) * Schwerpunktfach Biologie und Chemie
-3)
-2)
-
-3)
-
-Kantonsschule Menzingen: inklusive Integrationsfach Naturwissenschaften (4. Klasse)
-Kantonsschule Menzingen: inklusive Integrationsfach Geistes­ und Sozialwissenschaften
-(4. Klasse)
-Kantonsschule Menzingen: inklusive Integrationsfach Geistes­ und Sozialwissenschaften
-(4. Klasse)
-
-5
-
-414.14
 c) * Ergänzungsfach Anwendungen der Mathematik
 d) * Ergänzungsfach Chemie
 e) * Ergänzungsfach Biologie, Chemie und Physik1)
@@ -281,6 +304,15 @@ te und Prüfungsnote am nächsten liegt. Liegt der Durchschnitt genau in der
 Mitte zwischen zwei möglichen Maturitätsnoten, entscheiden die oder der
 Examinierende und die Prüfungsexpertin bzw. der Prüfungsexperte gemein­
 sam über Auf­ oder Abrunden. *
+
+1)
+
+6
+
+Das Ergänzungsfach Biologie, Chemie und Physik wird nur an der Kantonsschule Menzin­
+gen geführt.
+
+414.14
 § 13
 Noten für prüfungsfreie Fächer
 1
@@ -313,15 +345,6 @@ Maturitätsnote nicht, wird die massgebende Maturitätsnote auf der Basis
 des folgenden Jahreszeugnisses ermittelt. *
 5
 …*
-
-1)
-
-6
-
-Das Ergänzungsfach Biologie, Chemie und Physik wird nur an der Kantonsschule Menzin­
-gen geführt.
-
-414.14
 § 14
 Bestehensnormen
 1
@@ -337,6 +360,9 @@ Entscheid
 Das Nichtbestehen der Maturitätsprüfung wird der Schülerin oder dem
 Schüler schriftlich mit kurzer Begründung und Rechtsmittelbelehrung durch
 die Maturitätskommission mitgeteilt. *
+7
+
+414.14
 § 16 *
 Wiederholung der Maturitätsprüfung *
 1
@@ -368,9 +394,6 @@ Alle nicht speziell mit diesem Reglement aufgezeigten Fälle werden vom
 zuständigen Schulleitungsmitglied in Rücksprache mit der Präsidentin oder
 dem Präsidenten der Maturitätskommission geregelt. *
 
-7
-
-414.14
 5. Maturitätsausweis
 § 18
 Formerfordernisse
@@ -385,7 +408,13 @@ c) die Bezeichnung der Schule;
 d) den Namen, Vornamen, Heimatort (für Ausländerinnen und Auslän­
 der: Staatsangehörigkeit und Geburtsort) und das Geburtsdatum der
 Inhaberin bzw. des Inhabers;
-e) die Angabe der Zeit, während der die Inhaberin bzw. der Inhaber die
+
+8
+
+414.14
+e)
+
+die Angabe der Zeit, während der die Inhaberin bzw. der Inhaber die
 Schule besucht hat, mit Datum des Eintritts und des Austritts;
 f)
 die Noten der Maturitätsfächer nach § 10;
@@ -414,9 +443,6 @@ Auf­ oder Abrunden. *
 Die Noten für nur kantonal vorgeschriebene oder frei gewählte Fächer sind
 ausdrücklich als solche zu bezeichnen und grafisch abzutrennen. *
 
-8
-
-414.14
 6. Schlussbestimmungen
 § 19a *
 Übergangsbestimmung
@@ -434,6 +460,9 @@ gen absolvieren, gilt weiterhin die bisherige Fassung dieses Reglements
 
 …
 
+9
+
+414.14
 § 21
 Inkrafttreten
 1
@@ -444,7 +473,7 @@ ritätsprüfungen der Schülerinnen und Schüler, die im Schuljahr
 2008/09 in den Maturitätslehrgang eintreten,
 c) * § 12 Abs. 2 gilt erstmals für die Maturitätsprüfungen im Jahre 2009.
 
-9
+10
 
 414.14
 
@@ -487,8 +516,6 @@ Beschluss
 01.08.2015
 01.08.2015
 
-10
-
 Inkrafttreten
 02.05.2008
 01.05.2009
@@ -622,212 +649,6 @@ GS 2014/032
 GS 2014/032
 GS 2014/032
 GS 2014/032
-GS 2015/037
-GS 2015/037
-GS 2015/037
-GS 2015/037
-GS 2015/037
-GS 2015/037
-GS 2015/037
-GS 2015/037
-GS 2015/037
-GS 2015/037
-GS 2015/037
-GS 2015/037
-GS 2015/037
-GS 2015/037
-GS 2015/037
-GS 2015/037
-GS 2015/037
-GS 2015/037
-
-414.14
-Beschluss
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-
-Inkrafttreten
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-
-Element
-§ 5 Abs. 3
-§ 5a
-§ 6 Abs. 1
-§ 6 Abs. 1a
-§ 6 Abs. 2
-§ 6 Abs. 5
-§ 7 Abs. 1
-§ 7 Abs. 1a
-§ 7 Abs. 2
-§ 7 Abs. 3
-§ 7 Abs. 4
-§ 8 Abs. 1
-§ 8 Abs. 2
-§ 8 Abs. 3
-§ 8 Abs. 4
-§ 10 Abs. 1
-§ 10 Abs. 2
-§ 11 Abs. 1
-§ 12 Abs. 1
-§ 12 Abs. 2
-§ 12 Abs. 2, a)
-§ 12 Abs. 2, b)
-§ 12 Abs. 2, c)
-§ 12 Abs. 2, d)
-§ 12 Abs. 2, e)
-§ 12 Abs. 3
-§ 13 Abs. 1
-§ 13 Abs. 2
-§ 13 Abs. 2, a)
-§ 13 Abs. 2, b)
-§ 13 Abs. 3
-§ 13 Abs. 4
-§ 13 Abs. 5
-§ 15 Abs. 1
-§ 15 Abs. 2
-§ 16
-§ 16 Abs. 1
-§ 16 Abs. 2
-§ 16 Abs. 3
-
-Änderung
-geändert
-eingefügt
-geändert
-eingefügt
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-aufgehoben
-geändert
-aufgehoben
-aufgehoben
-geändert
-Titel geändert
-geändert
-geändert
-geändert
-
-GS Fundstelle
-GS 2015/037
-GS 2015/037
-GS 2015/037
-GS 2015/037
-GS 2015/037
-GS 2015/037
-GS 2015/037
-GS 2015/037
-GS 2015/037
-GS 2015/037
-GS 2015/037
-GS 2015/037
-GS 2015/037
-GS 2015/037
-GS 2015/037
-GS 2015/037
-GS 2015/037
-GS 2015/037
-GS 2015/037
-GS 2015/037
-GS 2015/037
 GS 2015/037
 GS 2015/037
 GS 2015/037
@@ -862,8 +683,34 @@ Beschluss
 01.08.2015
 01.08.2015
 01.08.2015
-21.11.2016
-21.11.2016
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
 
 12
 
@@ -879,26 +726,91 @@ Inkrafttreten
 01.08.2015
 01.08.2015
 01.08.2015
-01.01.2017
-01.01.2017
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
 
 Element
-§ 16 Abs. 4
-§ 16 Abs. 5
-§ 17 Abs. 1
-§ 18 Abs. 1, a)
-§ 18 Abs. 1, h)
-§ 19 Abs. 1
-§ 19 Abs. 2
-§ 19 Abs. 3
-§ 19 Abs. 4
-§ 19a
-§ 20
+§ 5 Abs. 3
+§ 5a
+§ 6 Abs. 1
+§ 6 Abs. 1a
+§ 6 Abs. 2
+§ 6 Abs. 5
+§ 7 Abs. 1
+§ 7 Abs. 1a
+§ 7 Abs. 2
+§ 7 Abs. 3
+§ 7 Abs. 4
+§ 8 Abs. 1
+§ 8 Abs. 2
+§ 8 Abs. 3
+§ 8 Abs. 4
+§ 10 Abs. 1
+§ 10 Abs. 2
+§ 11 Abs. 1
+§ 12 Abs. 1
+§ 12 Abs. 2
+§ 12 Abs. 2, a)
+§ 12 Abs. 2, b)
+§ 12 Abs. 2, c)
+§ 12 Abs. 2, d)
 § 12 Abs. 2, e)
+§ 12 Abs. 3
+§ 13 Abs. 1
+§ 13 Abs. 2
 § 13 Abs. 2, a)
+§ 13 Abs. 2, b)
+§ 13 Abs. 3
+§ 13 Abs. 4
+§ 13 Abs. 5
+§ 15 Abs. 1
+§ 15 Abs. 2
+§ 16
+§ 16 Abs. 1
+§ 16 Abs. 2
+§ 16 Abs. 3
 
 Änderung
 geändert
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -906,9 +818,22 @@ geändert
 geändert
 geändert
 eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
 eingefügt
 eingefügt
 aufgehoben
+geändert
+aufgehoben
+aufgehoben
+geändert
+Titel geändert
+geändert
 geändert
 geändert
 
@@ -924,8 +849,177 @@ GS 2015/037
 GS 2015/037
 GS 2015/037
 GS 2015/037
+GS 2015/037
+GS 2015/037
+GS 2015/037
+GS 2015/037
+GS 2015/037
+GS 2015/037
+GS 2015/037
+GS 2015/037
+GS 2015/037
+GS 2015/037
+GS 2015/037
+GS 2015/037
+GS 2015/037
+GS 2015/037
+GS 2015/037
+GS 2015/037
+GS 2015/037
+GS 2015/037
+GS 2015/037
+GS 2015/037
+GS 2015/037
+GS 2015/037
+GS 2015/037
+GS 2015/037
+GS 2015/037
+GS 2015/037
+GS 2015/037
+GS 2015/037
+
+414.14
+Beschluss
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+21.11.2016
+21.11.2016
+11.07.2018
+11.07.2018
+11.07.2018
+11.07.2018
+11.07.2018
+11.07.2018
+11.07.2018
+11.07.2018
+11.07.2018
+11.07.2018
+11.07.2018
+11.07.2018
+11.07.2018
+
+Inkrafttreten
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.01.2017
+01.01.2017
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2018
+
+Element
+§ 16 Abs. 4
+§ 16 Abs. 5
+§ 17 Abs. 1
+§ 18 Abs. 1, a)
+§ 18 Abs. 1, h)
+§ 19 Abs. 1
+§ 19 Abs. 2
+§ 19 Abs. 3
+§ 19 Abs. 4
+§ 19a
+§ 20
+§ 12 Abs. 2, e)
+§ 13 Abs. 2, a)
+§ 3 Abs. 2, a1)
+§ 3 Abs. 2, c)
+§ 3 Abs. 3
+§ 5 Abs. 2a
+§ 7 Abs. 1aa
+§ 7 Abs. 1a
+§ 7 Abs. 2
+§ 7 Abs. 2a
+§ 7 Abs. 4
+§ 8 Abs. 2a
+§ 8 Abs. 2b
+§ 8 Abs. 4
+§ 8 Abs. 5
+
+Änderung
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+aufgehoben
+geändert
+geändert
+eingefügt
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+aufgehoben
+eingefügt
+geändert
+eingefügt
+eingefügt
+geändert
+eingefügt
+
+GS Fundstelle
+GS 2015/037
+GS 2015/037
+GS 2015/037
+GS 2015/037
+GS 2015/037
+GS 2015/037
+GS 2015/037
+GS 2015/037
+GS 2015/037
+GS 2015/037
+GS 2015/037
 GS 2017/034
 GS 2017/034
+GS 2018/026
+GS 2018/026
+GS 2018/026
+GS 2018/026
+GS 2018/026
+GS 2018/026
+GS 2018/026
+GS 2018/026
+GS 2018/026
+GS 2018/026
+GS 2018/026
+GS 2018/026
+GS 2018/026
+
+13
 
 414.14
 
@@ -937,11 +1031,14 @@ Erlass
 § 3 Abs. 1
 § 3 Abs. 1
 § 3 Abs. 2, a)
+§ 3 Abs. 2, a1)
 § 3 Abs. 2, b)
+§ 3 Abs. 2, c)
 § 3 Abs. 2, c)
 § 3 Abs. 2, d)
 § 3 Abs. 2, e)
 § 3 Abs. 2, f)
+§ 3 Abs. 3
 § 3 Abs. 3
 § 4 Abs. 1
 § 4 Abs. 1, a)
@@ -951,6 +1048,7 @@ Erlass
 § 4 Abs. 2
 §5
 § 5 Abs. 2
+§ 5 Abs. 2a
 § 5 Abs. 3
 § 5a
 § 6 Abs. 1
@@ -959,14 +1057,12 @@ Erlass
 § 6 Abs. 2
 § 6 Abs. 5
 § 7 Abs. 1
+§ 7 Abs. 1aa
+§ 7 Abs. 1a
 § 7 Abs. 1a
 § 7 Abs. 2
-§ 7 Abs. 3
-§ 7 Abs. 4
-§ 8 Abs. 1
-§ 8 Abs. 2
-§ 8 Abs. 3
-§ 8 Abs. 4
+
+14
 
 Beschluss
 02.05.2008
@@ -975,6 +1071,15 @@ Beschluss
 26.02.2013
 01.08.2015
 01.08.2015
+11.07.2018
+01.08.2015
+01.08.2015
+11.07.2018
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+11.07.2018
 01.08.2015
 01.08.2015
 01.08.2015
@@ -983,12 +1088,7 @@ Beschluss
 01.08.2015
 01.08.2015
 01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
+11.07.2018
 01.08.2015
 01.08.2015
 22.10.2010
@@ -997,13 +1097,9 @@ Beschluss
 01.08.2015
 01.08.2015
 01.08.2015
+11.07.2018
 01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
+11.07.2018
 01.08.2015
 
 Inkrafttreten
@@ -1013,6 +1109,15 @@ Inkrafttreten
 01.01.2013
 01.08.2015
 01.08.2015
+01.08.2018
+01.08.2015
+01.08.2015
+01.08.2018
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2018
 01.08.2015
 01.08.2015
 01.08.2015
@@ -1021,12 +1126,7 @@ Inkrafttreten
 01.08.2015
 01.08.2015
 01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
+01.08.2018
 01.08.2015
 01.08.2015
 01.08.2011
@@ -1035,13 +1135,9 @@ Inkrafttreten
 01.08.2015
 01.08.2015
 01.08.2015
+01.08.2018
 01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
+01.08.2018
 01.08.2015
 
 Änderung
@@ -1049,6 +1145,9 @@ Erstfassung
 geändert
 geändert
 geändert
+geändert
+geändert
+eingefügt
 geändert
 geändert
 geändert
@@ -1065,6 +1164,7 @@ eingefügt
 geändert
 Titel geändert
 geändert
+eingefügt
 geändert
 eingefügt
 geändert
@@ -1074,11 +1174,7 @@ geändert
 geändert
 geändert
 eingefügt
-geändert
-geändert
-geändert
-aufgehoben
-geändert
+eingefügt
 geändert
 geändert
 
@@ -1089,6 +1185,15 @@ GS 2015/037
 GS 2013/008
 GS 2015/037
 GS 2015/037
+GS 2018/026
+GS 2015/037
+GS 2015/037
+GS 2018/026
+GS 2015/037
+GS 2015/037
+GS 2015/037
+GS 2015/037
+GS 2018/026
 GS 2015/037
 GS 2015/037
 GS 2015/037
@@ -1097,12 +1202,7 @@ GS 2015/037
 GS 2015/037
 GS 2015/037
 GS 2015/037
-GS 2015/037
-GS 2015/037
-GS 2015/037
-GS 2015/037
-GS 2015/037
-GS 2015/037
+GS 2018/026
 GS 2015/037
 GS 2015/037
 GS 30, 617
@@ -1111,19 +1211,26 @@ GS 2015/037
 GS 2015/037
 GS 2015/037
 GS 2015/037
+GS 2018/026
 GS 2015/037
+GS 2018/026
 GS 2015/037
-GS 2015/037
-GS 2015/037
-GS 2015/037
-GS 2015/037
-GS 2015/037
-GS 2015/037
-
-13
 
 414.14
 Element
+§ 7 Abs. 2
+§ 7 Abs. 2a
+§ 7 Abs. 3
+§ 7 Abs. 4
+§ 7 Abs. 4
+§ 8 Abs. 1
+§ 8 Abs. 2
+§ 8 Abs. 2a
+§ 8 Abs. 2b
+§ 8 Abs. 3
+§ 8 Abs. 4
+§ 8 Abs. 4
+§ 8 Abs. 5
 § 9 Abs. 1, 5.
 § 9 Abs. 1, 6.
 § 9 Abs. 1, 7.
@@ -1150,6 +1257,175 @@ Element
 § 13 Abs. 2, a)
 § 13 Abs. 2, a)
 § 13 Abs. 2, b)
+
+Beschluss
+11.07.2018
+11.07.2018
+01.08.2015
+01.08.2015
+11.07.2018
+01.08.2015
+01.08.2015
+11.07.2018
+11.07.2018
+01.08.2015
+01.08.2015
+11.07.2018
+11.07.2018
+24.06.2014
+24.06.2014
+24.06.2014
+24.06.2014
+24.06.2014
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+04.09.2012
+24.06.2014
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+21.11.2016
+01.08.2015
+01.08.2015
+04.09.2012
+24.06.2014
+01.08.2015
+01.08.2015
+21.11.2016
+01.08.2015
+
+Inkrafttreten
+01.08.2018
+01.08.2018
+01.08.2015
+01.08.2015
+01.08.2018
+01.08.2015
+01.08.2015
+01.08.2018
+01.08.2018
+01.08.2015
+01.08.2015
+01.08.2018
+01.08.2018
+01.08.2014
+01.08.2014
+01.08.2014
+01.08.2014
+01.08.2014
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2012
+01.08.2014
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.01.2017
+01.08.2015
+01.08.2015
+01.08.2012
+01.08.2014
+01.08.2015
+01.08.2015
+01.01.2017
+01.08.2015
+
+Änderung
+aufgehoben
+eingefügt
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
+
+GS Fundstelle
+GS 2018/026
+GS 2018/026
+GS 2015/037
+GS 2015/037
+GS 2018/026
+GS 2015/037
+GS 2015/037
+GS 2018/026
+GS 2018/026
+GS 2015/037
+GS 2015/037
+GS 2018/026
+GS 2018/026
+GS 2014/032
+GS 2014/032
+GS 2014/032
+GS 2014/032
+GS 2014/032
+GS 2015/037
+GS 2015/037
+GS 2015/037
+GS 2015/037
+GS 31, 683
+GS 2014/032
+GS 2015/037
+GS 2015/037
+GS 2015/037
+GS 2015/037
+GS 2015/037
+GS 2015/037
+GS 2017/034
+GS 2015/037
+GS 2015/037
+GS 31, 683
+GS 2014/032
+GS 2015/037
+GS 2015/037
+GS 2017/034
+GS 2015/037
+
+15
+
+414.14
+Element
 § 13 Abs. 3
 § 13 Abs. 3
 § 13 Abs. 4
@@ -1163,175 +1439,6 @@ Element
 § 16 Abs. 1
 § 16 Abs. 2
 § 16 Abs. 3
-
-14
-
-Beschluss
-24.06.2014
-24.06.2014
-24.06.2014
-24.06.2014
-24.06.2014
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-04.09.2012
-24.06.2014
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-21.11.2016
-01.08.2015
-01.08.2015
-04.09.2012
-24.06.2014
-01.08.2015
-01.08.2015
-21.11.2016
-01.08.2015
-04.09.2012
-01.08.2015
-06.05.2011
-01.08.2015
-06.05.2011
-01.08.2015
-01.08.2015
-01.08.2015
-06.05.2011
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-
-Inkrafttreten
-01.08.2014
-01.08.2014
-01.08.2014
-01.08.2014
-01.08.2014
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2012
-01.08.2014
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.01.2017
-01.08.2015
-01.08.2015
-01.08.2012
-01.08.2014
-01.08.2015
-01.08.2015
-01.01.2017
-01.08.2015
-01.08.2012
-01.08.2015
-01.08.2011
-01.08.2015
-01.08.2011
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2011
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-
-Änderung
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-eingefügt
-geändert
-aufgehoben
-eingefügt
-geändert
-eingefügt
-aufgehoben
-aufgehoben
-geändert
-totalrevidiert
-Titel geändert
-geändert
-geändert
-geändert
-
-GS Fundstelle
-GS 2014/032
-GS 2014/032
-GS 2014/032
-GS 2014/032
-GS 2014/032
-GS 2015/037
-GS 2015/037
-GS 2015/037
-GS 2015/037
-GS 31, 683
-GS 2014/032
-GS 2015/037
-GS 2015/037
-GS 2015/037
-GS 2015/037
-GS 2015/037
-GS 2015/037
-GS 2017/034
-GS 2015/037
-GS 2015/037
-GS 31, 683
-GS 2014/032
-GS 2015/037
-GS 2015/037
-GS 2017/034
-GS 2015/037
-GS 31, 683
-GS 2015/037
-GS 31, 135
-GS 2015/037
-GS 31, 135
-GS 2015/037
-GS 2015/037
-GS 2015/037
-GS 31, 135
-GS 2015/037
-GS 2015/037
-GS 2015/037
-GS 2015/037
-
-414.14
-Element
 § 16 Abs. 4
 § 16 Abs. 5
 § 17 Abs. 1
@@ -1346,7 +1453,22 @@ Element
 § 21 Abs. 1, b)
 § 21 Abs. 1, c)
 
+16
+
 Beschluss
+04.09.2012
+01.08.2015
+06.05.2011
+01.08.2015
+06.05.2011
+01.08.2015
+01.08.2015
+01.08.2015
+06.05.2011
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
 01.08.2015
 01.08.2015
 01.08.2015
@@ -1362,6 +1484,19 @@ Beschluss
 24.04.2009
 
 Inkrafttreten
+01.08.2012
+01.08.2015
+01.08.2011
+01.08.2015
+01.08.2011
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2011
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
 01.08.2015
 01.08.2015
 01.08.2015
@@ -1378,6 +1513,19 @@ Inkrafttreten
 
 Änderung
 geändert
+aufgehoben
+eingefügt
+geändert
+eingefügt
+aufgehoben
+aufgehoben
+geändert
+totalrevidiert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -1392,6 +1540,19 @@ geändert
 eingefügt
 
 GS Fundstelle
+GS 31, 683
+GS 2015/037
+GS 31, 135
+GS 2015/037
+GS 31, 135
+GS 2015/037
+GS 2015/037
+GS 2015/037
+GS 31, 135
+GS 2015/037
+GS 2015/037
+GS 2015/037
+GS 2015/037
 GS 2015/037
 GS 2015/037
 GS 2015/037
@@ -1405,5 +1566,3 @@ GS 2015/037
 GS 2015/037
 GS 30, 109
 GS 30, 109
-
-15
