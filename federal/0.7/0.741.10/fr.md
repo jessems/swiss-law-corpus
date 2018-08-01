@@ -4,8 +4,8 @@ sr: "0.741.10"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/402_402_402"
 title: "Convention du 8 novembre 1968 sur la circulation routière (avec annexes)"
 lang: "fr"
-version: "2016-09-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/402_402_402/20160919/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-402_402_402-20160919-fr-pdf-a.pdf"
+version: "2018-08-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/402_402_402/20180802/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-402_402_402-20180802-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approuvée par l’Assemblée fédérale le 15 décembre 19781
 Instrument de ratification déposé par la Suisse le 11 décembre 1991
 Entrée en vigueur pour la Suisse le 11 décembre 1992
 
-(Etat le 19 septembre 2016)
+(Etat le 2 août 2018)
 
 Les Parties contractantes,
 désireuses de faciliter la circulation routière internationale et d’accroître la sécurité
@@ -4056,7 +4056,7 @@ utilisés, toutes autres exclusions devraient être inscrites au verso.
 
 Circulation routière
 
-Champ d’application le 4 février 2016132
+Champ d’application le 2 août 2018132
 Etats parties
 
 Ratification
@@ -4067,6 +4067,7 @@ succession (S)
 Afrique du Sud*
 Albanie
 Allemagne*
+Arabie Saoudite*
 Arménie
 Autriche
 Azerbaïdjan
@@ -4077,6 +4078,7 @@ Belgique*
 Bosnie et Herzégovine
 Brésil*
 Bulgarie*
+Cabo Verde
 Congo (Kinshasa)*
 Côte d'Ivoire*
 Croatie
@@ -4091,6 +4093,7 @@ Géorgie
 Grèce
 Guyana
 Hongrie*
+Iraq
 Iran
 Israël
 Italie
@@ -4099,13 +4102,11 @@ Kenya
 Kirghizistan
 Koweït*
 Lettonie
-Libéria
-Lituanie*
-Luxembourg
 
 1er novembre
 29 juin
 3 août
+12 mai
 8 février
 11 août
 3 juillet
@@ -4116,6 +4117,7 @@ Luxembourg
 1er septembre
 29 octobre
 28 décembre
+12 juin
 25 juillet
 24 juillet
 23 novembre
@@ -4130,6 +4132,7 @@ Luxembourg
 18 décembre
 31 janvier
 16 mars
+1er février
 21 mai
 11 mai
 2 octobre
@@ -4138,9 +4141,6 @@ Luxembourg
 30 août
 14 mars
 19 octobre
-16 septembre
-20 novembre
-25 novembre
 
 132
 
@@ -4151,6 +4151,7 @@ Entrée en vigueur
 1977 A
 2000 A
 1978
+2016 A
 2005 A
 1981
 2002 A
@@ -4161,6 +4162,7 @@ Entrée en vigueur
 1993 S
 1980
 1978
+2018 A
 1977 A
 1985 A
 1992 S
@@ -4175,6 +4177,7 @@ Entrée en vigueur
 1986 A
 1973 A
 1976
+2017 A
 1976
 1971
 1996
@@ -4183,13 +4186,11 @@ Entrée en vigueur
 2006 A
 1980 A
 1992 A
-2005 A
-1991 A
-1975
 
 1er novembre
 29 juin
 3 août
+12 mai
 8 février
 11 août
 3 juillet
@@ -4200,6 +4201,7 @@ Entrée en vigueur
 6 mars
 29 octobre
 28 décembre
+12 juin
 25 juillet
 24 juillet
 8 octobre
@@ -4214,6 +4216,7 @@ Entrée en vigueur
 18 décembre
 21 mai
 21 mai
+1er février
 21 mai
 21 mai
 2 octobre
@@ -4222,13 +4225,11 @@ Entrée en vigueur
 30 août
 14 mars
 19 octobre
-16 septembre
-20 novembre
-21 mai
 
 1978
 2001
 1979
+2017
 2006
 1982
 2003
@@ -4239,6 +4240,7 @@ Entrée en vigueur
 1992
 1981
 1979
+2019
 1978
 1986
 1991
@@ -4253,6 +4255,7 @@ Entrée en vigueur
 1987
 1977
 1977
+2018
 1977
 1977
 1997
@@ -4261,11 +4264,8 @@ Entrée en vigueur
 2007
 1981
 1993
-2006
-1992
-1977
 
-RO 1993 402, 2004 4111, 2006 1881, 2007 3599, 2013 715, 2016 553.
+RO 1993 402, 2004 4111, 2006 1881, 2007 3599, 2013 715, 2016 553, 2018 3031.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (www.dfae.admin.ch/traites).
 
@@ -4280,6 +4280,9 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Libéria
+Lituanie*
+Luxembourg
 Macédoine
 Maroc*
 Moldova
@@ -4299,6 +4302,7 @@ Qatar*
 République centrafricaine
 République tchèque*
 Roumanie*
+Royaume-Uni*
 Russie
 Saint-Marin
 Sénégal
@@ -4314,8 +4318,10 @@ Turkménistan
 Turquie*
 Ukraine*
 Uruguay*
-Vietnam*
 
+16 septembre
+20 novembre
+25 novembre
 18 août
 29 décembre
 26 mai
@@ -4335,6 +4341,7 @@ Vietnam*
 3 février
 2 juin
 9 décembre
+28 mars
 7 juin
 20 juillet
 16 août
@@ -4350,10 +4357,12 @@ Vietnam*
 22 janvier
 12 juillet
 8 avril
-20 août
 
 Entrée en vigueur
 
+2005 A
+1991 A
+1975
 1993 S
 1982 A
 1993 A
@@ -4373,6 +4382,7 @@ Entrée en vigueur
 1988 A
 1993 S
 1981
+2018
 1974
 1970
 1972 A
@@ -4388,8 +4398,10 @@ Entrée en vigueur
 2013 A
 1974
 1981 A
-2014 A
 
+16 septembre
+20 novembre
+21 mai
 17 novembre
 29 décembre
 26 mai
@@ -4409,6 +4421,7 @@ Entrée en vigueur
 3 février
 1er janvier
 9 décembre
+28 mars
 21 mai
 21 mai
 21 mai
@@ -4424,8 +4437,10 @@ Entrée en vigueur
 22 janvier
 21 mai
 8 avril
-20 août
 
+2006
+1992
+1977
 1991
 1983
 1994
@@ -4445,6 +4460,7 @@ Entrée en vigueur
 1989
 1993
 1981
+2019
 1977
 1977
 1977
@@ -4460,7 +4476,6 @@ Entrée en vigueur
 2014
 1977
 1982
-2015
 
 77
 
@@ -4475,16 +4490,21 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Vietnam*
 Zimbabwe*
 
+20 août
 31 juillet
 
 Entrée en vigueur
 
+2014 A
 1981 A
 
+20 août
 31 juillet
 
+2015
 1982
 
 * Réserves et déclarations.
@@ -4492,8 +4512,7 @@ Entrée en vigueur
 internationale, selon l’art. 45, par. 4, ne figurent pas dans le champ d’application ci-dessus).
 Les réserves et déclarations, à l’exception de celles de la Suisse, ne sont pas publiées au
 RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet
-des Nations Unies: http://treaties.un.org ou obtenus à la Direction du droit international
-public (DDIP), Section des traités internationaux, 3003 Berne.
+des Nations Unies: http://treaties.un.org/ ou obtenus à la Direction du droit internationalpublic (DDIP), Section des traités internationaux, 3003 Berne.
 a La Convention ne s’applique pas aux îles Féroé et au Groenland.
 b Pour le Royaume en Europe.
 
@@ -4517,11 +4536,11 @@ remorques et ensembles de véhicules étrangers dont les poids, totaux ou par es
 ou dont les dimensions excèdent les limites fixées par sa propre législation nationale.
 C’est pourquoi la Suisse considère comme n’étant pas conforme aux principes de la
 territorialité et de la non-discrimination visés par le texte du paragraphe 1 de
-l’annexe 1 toute application de ce paragraphe par une Partie contractante n’admet133
+133
 
 Le 12 déc. 2005, la Suisse a notifié au Secrétaire général de l’Organisation des Nations
 Unies sa décision de retirer la réserve formulée lors de sa ratification à l’égard de
-l’art. 11, par. 1, let. a, avec effet au 28 mars 2006.
+l’art. 11, par. 1, let. a, avec effet au 28 mars 2006 (RO 2006 1881).
 134 RS 0.741.101
 
 78
@@ -4530,7 +4549,7 @@ Circulation routière. Conv.
 
 0.741.10
 
-tant pas en circulation internationale les automobiles, remorques et ensembles de
+l’annexe 1 toute application de ce paragraphe par une Partie contractante n’admettant pas en circulation internationale les automobiles, remorques et ensembles de
 véhicules dont les poids, totaux ou par essieu, ou dont les dimensions n’excèdent pas
 les limites fixées par sa propre législation nationale; dans ce cas, la Suisse se réserve
 le droit de prendre toute mesure utile pour défendre ses intérêts.
@@ -4599,13 +4618,15 @@ Kazakhstan
 KZ
 Kenya
 E.A.K.
+Kirghizistan
+KG
 Koweït
 KWT
 Lettonie
 LV
 Lituanie
 LT
-Luxembourt
+Luxembourg
 L
 Macédoine
 MK
@@ -4614,7 +4635,7 @@ MK
 
 80
 
-RO 2007 3615, 2013 715, 2016 553.
+RO 2007 3615, 2013 715, 2016 553, 2018 3031
 
 Maroc
 Moldova
@@ -4632,9 +4653,9 @@ République
 Centrafricaine
 République tchèque
 Roumanie
+Royaume-Uni
 Russie
 Saint-Marin
-Sénégal
 
 MA
 MD
@@ -4649,6 +4670,7 @@ NL
 RP
 PL
 
+Sénégal
 Serbie
 Seychelles
 Slovaquie
@@ -4663,6 +4685,7 @@ Uruguay
 Vietnam
 Zimbabwe
 
+SN
 SRB
 SY
 SK
@@ -4680,6 +4703,6 @@ ZW
 RCA
 CZ
 RO
+UK
 RUS
 RSM
-SN
