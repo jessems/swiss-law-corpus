@@ -4,27 +4,27 @@ sr: "0.312.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2015/644"
 title: "Emendamenti allo Statuto di Roma dell' 11 giugno 2010 della Corte penale internazionale relativi al crimine di aggressione"
 lang: "it"
-version: "2017-05-03"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/644/20170503/it/pdf-a/fedlex-data-admin-ch-eli-cc-2015-644-20170503-it-pdf-a.pdf"
+version: "2018-08-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/644/20180802/it/pdf-a/fedlex-data-admin-ch-eli-cc-2015-644-20180802-it-pdf-a.pdf"
 format: "pdf"
 ---
 
-Traduzione1
+Traduzione
 
 0.312.11
 
 Emendamenti allo Statuto di Roma
 della Corte penale internazionale relativi
 al crimine di aggressione
-Adottati a Kampala l’11 giugno 20102
-Approvati dall’Assemblea federale il 20 marzo 20153
+Adottati a Kampala l’11 giugno 20101
+Approvati dall’Assemblea federale il 20 marzo 20152
 Strumenti di ratifica depositati dalla Svizzera il 10 settembre 2015
 Entrati in vigore per la Svizzera il 10 settembre 2016
 
-(Stato 3 maggio 2017)
+(Stato 2 agosto 2018)
 
 La Conferenza di revisione,
-ricordando l’articolo 12 paragrafo 1 dello Statuto di Roma della Corte penale internazionale del 17 luglio 19984 (Statuto);
+ricordando l’articolo 12 paragrafo 1 dello Statuto di Roma della Corte penale internazionale del 17 luglio 19983 (Statuto);
 ricordando l’articolo 5 paragrafo 2 dello Statuto;
 ricordando altresì il paragrafo 7 della risoluzione F, adottata il 17 luglio 1998 dalla
 Conferenza diplomatica dei plenipotenziari delle Nazioni Unite per l’istituzione di
@@ -45,18 +45,17 @@ all’articolo 121 paragrafo 5 dello Statuto; e sottolinea che qualsiasi Stato P
 facoltà di depositare una dichiarazione come previsto dall’articolo 15bis prima della
 ratifica o dell’accettazione,
 2. decide altresì di adottare gli emendamenti agli Elementi dei crimini che figurano
-nell’allegato II5 della presente risoluzione,
+nell’allegato II4 della presente risoluzione,
+
 RU 2015 3825; FF 2014 1827
 1
-Dal testo originale francese.
-2
 Risoluzione RC/Res.6; cfr. notifica del depositario C.N.651.2010.TREATIES-8 in data
 29 novembre 2010, disponibile al seguente indirizzo: http://treaties.un.org.
-3
+2
 Art. 1 cpv. 1 lett. a del DF del 20 mar. 2015 (RU 2015 3823).
-4
+3
 RS 0.312.1
-5
+4
 L’all. II non viene pubblicato nella RU. Il testo è disponibile nelle sue lingue originali su
 www.icc-cpi.int > Français > Assemblée des Etats Parties > Résolutions > Conférence de
 révision > RC/Res.6.
@@ -67,13 +66,13 @@ révision > RC/Res.6.
 
 Repressione di taluni reati
 
-3. decide altresì di adottare gli elementi d’interpretazione degli emendamenti menzionati che figurano nell’allegato III6 della presente risoluzione,
+3. decide altresì di adottare gli elementi d’interpretazione degli emendamenti menzionati che figurano nell’allegato III5 della presente risoluzione,
 4. decide inoltre di riesaminare gli emendamenti relativi al crimine di aggressione
 sette anni dopo l’inizio dell’esercizio della competenza da parte della Corte,
 5. esorta tutti gli Stati Parte a ratificare o ad accettare gli emendamenti che figurano
 nell’allegato I.
 
-6
+5
 
 2
 
@@ -99,14 +98,14 @@ Art. 8bis
 1. Ai fini del presente Statuto, «per crimine di aggressione» s’intende la pianificazione, la preparazione, l’inizio o l’esecuzione, da parte di una persona in grado di
 esercitare effettivamente il controllo o di dirigere l’azione politica o militare di uno
 Stato, di un atto di aggressione che per carattere, gravità e portata costituisce una
-manifesta violazione della Carta delle Nazioni Unite del 26 giugno 19457.
+manifesta violazione della Carta delle Nazioni Unite del 26 giugno 19456.
 2. Ai fini del paragrafo 1, «per atto di aggressione» s’intende l’uso della forza
 armata da parte di uno Stato contro la sovranità, l’integrità territoriale o l’indipendenza politica di un altro Stato, o in qualunque altro modo contrario alla Carta delle
 Nazioni Unite. Indipendentemente dall’esistenza di una dichiarazione di guerra, in
 conformità alla risoluzione 3314 (XXIX) dell’Assemblea generale delle Nazioni
 Unite del 14 dicembre 1974, i seguenti atti sono atti di aggressione:
 
-7
+6
 
 a)
 
@@ -250,7 +249,7 @@ Corte solo se il procedimento di fronte all’altra giurisdizione:
 Crimine di aggressione.
 Em. allo Statuto di Roma della Corte penale internazionale
 
-Campo d’applicazione il 3 maggio 20178
+Campo d’applicazione il 2 agosto 20187
 Stati partecipanti
 
 Ratifica
@@ -279,9 +278,11 @@ Lussemburgo
 Macedonia
 Malta
 Paesi Bassi
+Aruba
 Parte caraibica (Bonaire,
 Sant’Eustachio e Saba)
 Palestina
+Panama
 Polonia
 Portogallo
 Samoa
@@ -316,6 +317,7 @@ Uruguay
 1° marzo
 30 gennaio
 23 settembre
+21 dicembre
 
 2013
 2017
@@ -340,6 +342,7 @@ Uruguay
 2016
 2015
 2016
+2017
 
 26 settembre
 28 aprile
@@ -364,6 +367,7 @@ Uruguay
 1° marzo
 30 gennaio
 23 settembre
+21 dicembre
 
 2014
 2018
@@ -388,9 +392,11 @@ Uruguay
 2017
 2016
 2017
+2017
 
 23 settembre
 26 giugno
+6 dicembre
 25 settembre
 11 aprile
 25 settembre
@@ -403,7 +409,8 @@ Uruguay
 26 settembre
 
 2016
-2016 A
+2016
+2017
 2014
 2017
 2012
@@ -417,6 +424,7 @@ Uruguay
 
 23 settembre
 26 giugno
+6 dicembre
 25 settembre
 11 aprile
 25 settembre
@@ -430,6 +438,7 @@ Uruguay
 
 2017
 2017
+2018
 2015
 2018
 2013
@@ -441,11 +450,11 @@ Uruguay
 2013
 2014
 
-8
+7
 
 Entrata in vigore
 
-RU 2015 3825, 2016 2849 e 2017 2893.
+RU 2015 3825, 2016 2849, 2017 2893 e 2018 3005.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet
 del DFAE (www.dfae.admin.ch/trattati).
 

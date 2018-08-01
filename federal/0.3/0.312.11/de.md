@@ -4,27 +4,27 @@ sr: "0.312.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2015/644"
 title: "Änderungen des Römer Statuts vom 11. Juni 2010 des Internationalen Strafgerichtshofs betreffend das Verbrechen der Aggression"
 lang: "de"
-version: "2017-05-03"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/644/20170503/de/pdf-a/fedlex-data-admin-ch-eli-cc-2015-644-20170503-de-pdf-a.pdf"
+version: "2018-08-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/644/20180802/de/pdf-a/fedlex-data-admin-ch-eli-cc-2015-644-20180802-de-pdf-a.pdf"
 format: "pdf"
 ---
 
-Übersetzung1
+Übersetzung
 
 0.312.11
 
 Änderungen des Römer Statuts
 des Internationalen Strafgerichtshofs betreffend
 das Verbrechen der Aggression
-Angenommen in Kampala am 11. Juni 20102
-Von der Bundesversammlung genehmigt am 20. März 20153
+Angenommen in Kampala am 11. Juni 20101
+Von der Bundesversammlung genehmigt am 20. März 20152
 Ratifikationsurkunde durch die Schweiz hinterlegt am 10. September 2015
 In Kraft getreten für die Schweiz am 10. September 2016
 
-(Stand am 3. Mai 2017)
+(Stand am 2. August 2018)
 
 Die Überprüfungskonferenz,
-unter Hinweis auf Artikel 12 Absatz 1 des Römer Statuts des Internationalen Strafgerichtshofs vom 17. Juli 19984 (Statut),
+unter Hinweis auf Artikel 12 Absatz 1 des Römer Statuts des Internationalen Strafgerichtshofs vom 17. Juli 19983 (Statut),
 unter Hinweis auf Artikel 5 Absatz 2 des Statuts,
 ausserdem unter Hinweis auf Ziffer 7 der Resolution F, die am 17. Juli 1998 von der
 Diplomatischen Bevollmächtigtenkonferenz der Vereinten Nationen zur Errichtung
@@ -41,19 +41,17 @@ entschlossen, die Gerichtsbarkeit des Gerichtshofs über das Verbrechen der Aggr
 Resolution enthaltenen Änderungen des Statuts anzunehmen, die der Ratifikation
 oder Annahme bedürfen und die gemäss Artikel 121 Absatz 5 in Kraft treten, und
 stellt fest, dass jeder Vertragsstaat vor der Ratifikation oder Annahme eine Erklärung nach Artikel 15bis hinterlegen kann;
-2. beschliesst ausserdem, die in Anhang II5 dieser Resolution enthaltenen Änderungen der «Verbrechenselemente» anzunehmen;
-
+2. beschliesst ausserdem, die in Anhang II4 dieser Resolution enthaltenen Änderungen der «Verbrechenselemente» anzunehmen;
+3. beschliesst ausserdem, die in Anhang III5 dieser Resolution enthaltenen vereinbarten Auslegungen betreffend die genannten Änderungen anzunehmen;
 AS 2015 3825; BBl 2014 2045
 1
-Übersetzung des französischen Originaltextes.
-2
 Resolution RC/Res.6; siehe Verwahrernotifikation C.N.651.2010 Treaties-8 vom
 29. November 2010, verfügbar unter http://treaties.un.org.
-3
+2
 Art. 1 Abs. 1 Bst. a des BB vom 20. März 2015 (AS 2015 3823).
-4
+3
 SR 0.312.1
-5
+4
 Anhang II wird in der AS nicht publiziert. Der Text ist in seinen Originalsprachen zugänglich unter www.icc-cpi.int > Français > Assemblée des Etats Parties > Résolutions >
 Conférence de révision > RC/Res.6.
 
@@ -63,14 +61,13 @@ Conférence de révision > RC/Res.6.
 
 Unterdrückung von bestimmten Verbrechen und Vergehen
 
-3. beschliesst ausserdem, die in Anhang III6 dieser Resolution enthaltenen vereinbarten Auslegungen betreffend die genannten Änderungen anzunehmen;
 4. beschliesst ferner, die Änderungen in Bezug auf das Verbrechen der Aggression
 sieben Jahre nach Beginn der Ausübung der Gerichtsbarkeit durch den Gerichtshof
 zu überprüfen;
 5. fordert alle Vertragsstaaten auf, die in Anhang I enthaltenen Änderungen zu
 ratifizieren oder anzunehmen.
 
-6
+5
 
 2
 
@@ -96,7 +93,7 @@ Art. 8bis
 1. Im Sinne dieses Statuts bedeutet «Verbrechen der Aggression» die Planung,
 Vorbereitung, Einleitung oder Ausführung einer Angriffshandlung, die ihrer Art,
 ihrer Schwere und ihrem Umfang nach eine offenkundige Verletzung der Charta der
-Vereinten Nationen vom 26. Juni 19457 darstellt, durch eine Person, die tatsächlich
+Vereinten Nationen vom 26. Juni 19456 darstellt, durch eine Person, die tatsächlich
 in der Lage ist, das politische oder militärische Handeln eines Staates zu kontrollieren oder zu lenken.
 2. Im Sinne des Absatzes 1 bedeutet «Angriffshandlung» die gegen die Souveränität, die territoriale Unversehrtheit oder die politische Unabhängigkeit eines Staates
 gerichtete oder sonst mit der Charta der Vereinten Nationen unvereinbare Anwendung von Waffengewalt durch einen anderen Staat. Unabhängig von dem Vorliegen
@@ -104,7 +101,7 @@ einer Kriegserklärung gilt in Übereinstimmung mit der Resolution 3314 (XXIX) d
 Generalversammlung der Vereinten Nationen vom 14. Dezember 1974 jede der
 folgenden Handlungen als Angriffshandlung:
 
-7
+6
 
 a)
 
@@ -245,7 +242,7 @@ Verhalten belangt werden, es sei denn, das Verfahren vor dem anderen Gericht:
 Verbrechen der Aggression.
 Änd. des Römer Statuts des Internationalen Strafgerichtshofs
 
-Geltungsbereich am 3. Mai 20178
+Geltungsbereich am 2. August 20187
 Vertragsstaaten
 
 Ratifikation
@@ -273,10 +270,12 @@ Luxemburg
 Malta
 Mazedonien
 Niederlande
+Aruba
 Karibische Gebiete (Bonaire,
 Sint Eustatius und Saba)
 Österreich
 Palästina
+Panama
 Polen
 Portugal
 Samoa
@@ -321,6 +320,7 @@ Zypern
 1. März
 2016
 23. September 2016
+21. Dezember 2017
 
 26. September 2014
 28. April
@@ -353,12 +353,14 @@ Zypern
 1. März
 2017
 23. September 2017
+21. Dezember 2017
 
 23. September 2016
 17. Juli
 2014
 26. Juni
-2016 B
+2016
+6. Dezember 2017
 25. September 2014
 11. April
 2017
@@ -380,6 +382,7 @@ Zypern
 2015
 26. Juni
 2017
+6. Dezember 2018
 25. September 2015
 11. April
 2018
@@ -396,9 +399,9 @@ Zypern
 26. September 2014
 25. September 2014
 
-8
+7
 
-AS 2015 3825, 2016 2849 und 2017 2893. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
+AS 2015 3825, 2016 2849, 2017 2893, 2018 3005. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
 
 7
 
