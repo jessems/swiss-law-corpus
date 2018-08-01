@@ -4,8 +4,8 @@ sr: "0.312.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2015/644"
 title: "Amendements au Statut de Rome du 11 juin 2010 de la Cour pénale internationale relatifs au crime d'agression"
 lang: "fr"
-version: "2017-05-03"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/644/20170503/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2015-644-20170503-fr-pdf-a.pdf"
+version: "2018-08-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/644/20180802/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2015-644-20180802-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approuvés par l’Assemblée fédérale le 20 mars 20152
 Instrument de ratification déposé par la Suisse le 10 septembre 2015
 Entrés en vigueur pour la Suisse le 10 septembre 2016
 
-(Etat le 3 mai 2017)
+(Etat le 2 août 2018)
 
 La Conférence de révision,
 rappelant le par. 1 de l’art. 12 du Statut de Rome de la Cour pénale internationale du
@@ -223,7 +223,7 @@ mêmes faits que si la procédure devant l’autre juridiction:
 
 Répression de certains délits
 
-Champ d’application le 3 mai 20177
+Champ d’application le 2 août 20187
 Etats parties
 
 Ratification
@@ -252,7 +252,9 @@ Luxembourg
 Macédoine
 Malte
 Palestine
+Panama
 Pays-Bas
+Aruba
 Partie caraïbe (Bonaire,
 Sint Eustatius et Saba)
 Pologne
@@ -289,7 +291,9 @@ Uruguay
 1er mars
 30 janvier
 26 juin
+6 décembre
 23 septembre
+21 décembre
 
 2013
 2013
@@ -313,8 +317,10 @@ Uruguay
 2013
 2016
 2015
-2016 A
 2016
+2017
+2016
+2017
 
 3 juin
 26 septembre
@@ -339,7 +345,9 @@ Uruguay
 1er mars
 30 janvier
 26 juin
+6 décembre
 23 septembre
+21 décembre
 
 2014
 2014
@@ -363,6 +371,8 @@ Uruguay
 2014
 2017
 2016
+2017
+2018
 2017
 2017
 
@@ -420,6 +430,6 @@ Uruguay
 
 Entrée en vigueur
 
-RO 2015 3825, 2016 2849, 2017 2893.
+RO 2015 3825, 2016 2849, 2017 2893, 2018 3005.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (www.dfae.admin.ch/traites).
