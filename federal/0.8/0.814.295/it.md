@@ -4,23 +4,23 @@ sr: "0.814.295"
 eli: "https://fedlex.data.admin.ch/eli/cc/2013/889"
 title: "Convenzione internazionale del 2001 del 5 ottobre 2001 sul controllo dei sistemi antivegetativi nocivi sulle navi (con all.)"
 lang: "it"
-version: "2016-06-29"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/889/20160629/it/pdf-a/fedlex-data-admin-ch-eli-cc-2013-889-20160629-it-pdf-a.pdf"
+version: "2018-08-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/889/20180802/it/pdf-a/fedlex-data-admin-ch-eli-cc-2013-889-20180802-it-pdf-a.pdf"
 format: "pdf"
 ---
 
-Traduzione1
+Traduzione
 
 0.814.295
 
 Convenzione internazionale del 2001
 sul controllo dei sistemi antivegetativi nocivi sulle navi
 Conclusa a Londra il 5 ottobre 2001
-Approvata dall’Assemblea federale il 22 marzo 20132
+Approvata dall’Assemblea federale il 22 marzo 20131
 Strumento di adesione depositato dalla Svizzera il 24 settembre 2013
 Entrata in vigore per la Svizzera il 24 dicembre 2013
 
-(Stato 29 giugno 2016)
+(Stato 2 agosto 2018)
 
 Le Parti contraenti la presente Convenzione,
 consapevoli che gli studi scientifici e le inchieste svolte dai governi e dalle organizzazioni internazionali competenti hanno dimostrato che alcuni sistemi antivegetativi
@@ -47,8 +47,6 @@ organismi acquatici nocivi e di agenti patogeni;
 
 RU 2013 5543; FF 2012 7595
 1
-Dal testo originale francese.
-2
 Art. 1 cpv. 1 lett. c del DF del 22 mar. 2013 (RU 2013 5523).
 
 1
@@ -105,8 +103,8 @@ dell’Organizzazione.
 4 Per «stazza lorda» si intende la stazza lorda calcolata conformemente alle norme in
 
 materia di stazzatura contenute nell’Allegato 1 della Convenzione internazionale del
-19693 sulla stazzatura delle navi, o di qualsiasi altra convenzione successiva.
-3
+19692 sulla stazzatura delle navi, o di qualsiasi altra convenzione successiva.
+2
 
 2
 
@@ -123,7 +121,7 @@ a battere la bandiera di uno Stato da o per un porto, cantiere navale o terminal
 offshore sotto la giurisdizione di un altro Stato.
 6 Per «lunghezza» si intende la lunghezza definita nella Convenzione internazionale
 
-del 19664 sulle linee di carico, nella versione del relativo Protocollo del 1988, o in
+del 19663 sulle linee di carico, nella versione del relativo Protocollo del 1988, o in
 qualsiasi altra convenzione successiva.
 7 Per «Organizzazione» si intende l’Organizzazione Marittima Internazionale.
 8 Per «Segretario generale» si intende il Segretario generale dell’Organizzazione.
@@ -166,7 +164,7 @@ capacità operativa delle suddette navi ad essa appartenenti o da essa gestite, 
 agiscano conformemente alla presente Convenzione, per quanto ragionevole e
 possibile da mettere in pratica.
 
-4
+3
 
 RS 0.747.305.411
 
@@ -395,7 +393,7 @@ porto, cantiere navale o terminale offshore di una Parte da funzionari autorizza
 dalla suddetta Parte al fine di verificare se la nave sia conforme alla presente Convenzione. Eccetto i casi in cui sussistano buone ragioni di pensare che una nave
 abbia violato la presente Convenzione, eventuali ispezioni di questo tipo si limitano a:
 
-5
+4
 
 a.
 
@@ -405,7 +403,7 @@ sistema in corso di validità; e/o
 b.
 
 una breve campionatura del sistema antivegetativo della nave che non nuoccia né all’integrità né alla struttura né al funzionamento di questo sistema,
-tenuto conto delle direttive elaborate dall’Organizzazione5. Tuttavia, il ter-
+tenuto conto delle direttive elaborate dall’Organizzazione4. Tuttavia, il ter-
 
 Direttive ancora da elaborare.
 
@@ -419,7 +417,7 @@ mine richiesto per trattare i risultati di questa campionatura non deve impedire
 2 Qualora esistano buone ragioni di ritenere che la nave violi la presente Convenzio-
 
 ne, un’ispezione approfondita può essere effettuata tenendo conto delle direttive
-elaborate dall’Organizzazione6.
+elaborate dall’Organizzazione5.
 3 Se si è constatato che la nave trasgredisce la presente Convenzione, la Parte che
 
 procede all’ispezione può prendere misure per inviare un avvertimento alla nave,
@@ -464,7 +462,7 @@ stata infrazione.
 
 articolo devono essere, per il loro rigore, di natura tale da scoraggiare le infrazioni
 alla presente Convenzione, ovunque esse avvengano.
-6
+5
 
 8
 
@@ -498,7 +496,7 @@ Rapporto con il diritto internazionale del mare
 
 Nessuna norma della presente Convenzione interferisce nei diritti e negli obblighi di
 ogni Stato in virtù delle regole del diritto internazionale consuetudinario enunciate
-dalle Nazioni Unite sul diritto del mare7.
+dalle Nazioni Unite sul diritto del mare6.
 Art. 16
 
 Emendamenti
@@ -510,7 +508,7 @@ definite nei seguenti paragrafi.
 
 2 Emendamenti dopo un esame nell’ambito dell’Organizzazione:
 
-7
+6
 
 a.
 
@@ -760,7 +758,7 @@ b.
 dal momento dell’entrata in vigore della presente Convenzione, ne trasmette
 il testo al Segretario generale dell’Organizzazione delle Nazioni Unite in
 vista della sua registrazione e della sua pubblicazione, conformemente
-all’articolo 102 della Carta delle Nazioni Unite8.
+all’articolo 102 della Carta delle Nazioni Unite7.
 
 Art. 21
 
@@ -773,7 +771,7 @@ firmato la presente Convenzione.
 Fatta a Londra, il 5 ottobre duemilauno.
 (Seguono le firme)
 
-8
+7
 
 RS 0.120
 
@@ -790,56 +788,40 @@ Sistema antivegetativo
 
 Misure di controllo
 
+Composti organostannici Le navi non devono
+che agiscono come
+applicare o riapplicare tali
+biocidi nei sistemi antive- composti
+getativi
+
 Applicazione
 
 Data alla quale le
 misure acquistano
 efficacia
 
-Composti organostannici che agiscono
-come biocidi nei
-sistemi antivegetativi
-
-Le navi non devono
-applicare o riapplicare
-tali composti
-
 Tutte le navi
 
 1° gennaio 2003
 
-Composti organostannici che agiscono
-come biocidi nei
-sistemi antivegetativi
-
-Le navi:
-1. non devono avere
-tali composti sui
-loro scafi o sulle
-parti e superfici
-esterne; o
-2. devono essere
-provviste di un
-rivestimento che
-formi una barriera
-che impedisca la
-lisciviazione dei
-composti antivegetativi sottostanti
-non conformi
-
+Composti organostannici Le navi:
 Tutte le navi
-(a eccezione delle
-piattaforme fisse e
-galleggianti, FSU e
-FPSO che sono state
-costruite prima del
-1° gennaio 2003 e che
-non sono passate nel
-bacino di carenaggio il
-1° gennaio 2003 o
-dopo tale data)
-
 1° gennaio 2008
+che agiscono come
+1. non devono avere tali (a eccezione delle
+biocidi nei sistemi antivecomposti sui loro scafi piattaforme fisse e
+getativi
+o sulle parti e superfici galleggianti, FSU e
+FPSO che sono state
+esterne; o
+costruite prima del
+2. devono essere provviste 1° gennaio 2003 e
+di un rivestimento che che non sono passate
+formi una barriera che nel bacino di
+impedisca la lisciviazio- carenaggio il
+ne dei composti antive- 1° gennaio 2003 o
+getativi sottostanti non dopo tale data)
+conformi
 
 14
 
@@ -1070,8 +1052,8 @@ sono sottoposte alle disposizioni di cui al paragrafo 1 della presente regola, a
 garantire il rispetto della presente Convenzione.
 4
 
+8
 9
-10
 
 18
 
@@ -1079,12 +1061,12 @@ a)
 
 Per quanto riguarda l’applicazione della presente Convenzione, le ispezioni
 delle navi devono essere effettuate da funzionari debitamente autorizzati
-dall’Amministrazione o come previsto dalla regola 3 paragrafo 1, in considerazione delle linee guida sulle ispezioni elaborate dall’Organizzazione9. In
+dall’Amministrazione o come previsto dalla regola 3 paragrafo 1, in considerazione delle linee guida sulle ispezioni elaborate dall’Organizzazione8. In
 alternativa l’Amministrazione può incaricare ispezioni prescritte dalla presente Convenzione sia ispettori designati a questo scopo sia organismi da essa riconosciuti.
 
 b)
 
-Un’Amministrazione che designa ispettori o organismi riconosciuti10 per effettuare le ispezioni deve almeno abilitare ogni ispettore designato o ogni
+Un’Amministrazione che designa ispettori o organismi riconosciuti9 per effettuare le ispezioni deve almeno abilitare ogni ispettore designato o ogni
 organismo riconosciuto a:
 i. esigere che una nave sottoposta ad una ispezione soddisfi le norme
 dell’allegato 1; ed
@@ -1451,7 +1433,7 @@ Tipi di sistema antivegetativo usati e date di applicazione ………………�
 
 Protezione dell’equilibrio ecologico
 
-Campo d’applicazione il 29 giugno 201611
+Campo d’applicazione il 2 agosto 201810
 Stati Parti
 
 Ratifica
@@ -1460,13 +1442,16 @@ Firmato senza riserva
 di ratifica (F)
 
 Antigua e Barbuda
+Arabia Saudita
 Australia
 Bahama
+Bangladesh
 Barbados
 Belgio
 Brasile
 Bulgaria
 Canada
+Cile
 Cina
 Hong Kong
 Macao
@@ -1481,6 +1466,7 @@ Egitto*
 Estonia
 Etiopia
 Figi
+Filippine
 Finlandia
 Francia
 Germania
@@ -1493,18 +1479,18 @@ Iran*
 Irlanda
 Italia
 Kenya
-Kiribati
-Lettonia
-Libano
 
 6 gennaio
+25 aprile
 9 gennaio
 30 gennaio
+7 giugno
 20 gennaio
 15 aprile
 20 febbraio
 3 dicembre
 8 aprile
+6 ottobre
 7 marzo
 15 febbraio
 7 marzo
@@ -1519,6 +1505,7 @@ Libano
 23 gennaio
 14 luglio
 8 marzo
+6 giugno
 9 luglio
 12 marzo
 20 agosto
@@ -1531,24 +1518,24 @@ Libano
 20 ottobre
 21 gennaio
 7 luglio
-5 febbraio
-9 dicembre
-2 dicembre
 
-11
+10
 
 26
 
 Entrata in vigore
 
 2003 A
+2018 A
 2007
 2008 A
+2018 A
 2012 A
 2009
 2012
 2004 A
 2010
+2016 A
 2011 A
 2016
 2011
@@ -1563,6 +1550,7 @@ Entrata in vigore
 2009 A
 2009 A
 2016 A
+2018 A
 2010
 2007 A
 2008
@@ -1575,18 +1563,18 @@ Entrata in vigore
 2011 A
 2013 A
 2015 A
-2007 A
-2003 A
-2010 A
 
 17 settembre
+25 luglio
 17 settembre
 17 novembre
+7 settembre
 30 aprile
 15 luglio
 20 maggio
 17 settembre
 8 luglio
+6 gennaio
 7 giugno
 15 febbraio
 7 giugno
@@ -1601,6 +1589,7 @@ Entrata in vigore
 23 aprile
 14 ottobre
 8 giugno
+6 settembre
 9 luglio
 17 settembre
 20 novembre
@@ -1613,22 +1602,22 @@ Entrata in vigore
 20 gennaio
 21 aprile
 7 ottobre
-17 settembre
-17 settembre
-2 marzo
 
-RU 2013 5543, 2016 2555.
-Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE (www.dfae.admin.ch/trattati).
+RU 2013 5543, 2016 2555 e 2018 3033.
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet
+del DFAE (www.dfae.admin.ch/trattati).
 
 2008
+2018
 2008
 2008
+2018
 2012
 2009
 2012
 2008
 2010
+2017
 2011
 2016
 2011
@@ -1643,6 +1632,7 @@ DFAE (www.dfae.admin.ch/trattati).
 2009
 2009
 2016
+2018
 2010
 2008
 2008
@@ -1655,14 +1645,13 @@ DFAE (www.dfae.admin.ch/trattati).
 2012
 2013
 2015
-2008
-2008
-2011
 
 0.814.295
 
 Controllo dei sistemi antivegetativi nocivi sulle navi.
 Conv. internazionale del 2001
+
+Entrata in vigore
 
 Stati Parti
 
@@ -1671,8 +1660,9 @@ Adesione (A)
 Firmato senza riserva
 di ratifica (F)
 
-Entrata in vigore
-
+Kiribati
+Lettonia
+Libano
 Liberia
 Lituania
 Lussemburgo
@@ -1709,14 +1699,14 @@ Stati Uniti d’America*
 Sudafrica
 Svezia
 Svizzera
+Togo
 Tonga
 Trinidad e Tobago
 Tunisia
-Tuvalu
-Ungheria
-Uruguay
-Vanuatu
 
+5 febbraio
+9 dicembre
+2 dicembre
 17 settembre
 29 gennaio
 21 novembre
@@ -1732,6 +1722,9 @@ Vanuatu
 5 settembre
 16 aprile
 
+2007 A
+2003 A
+2010 A
 2008 A
 2007 A
 2005 A
@@ -1747,6 +1740,9 @@ Vanuatu
 2003 A
 2008 A
 
+17 settembre
+17 settembre
+2 marzo
 17 dicembre
 17 settembre
 17 settembre
@@ -1762,6 +1758,9 @@ Vanuatu
 17 settembre
 17 settembre
 
+2008
+2008
+2011
 2008
 2008
 2008
@@ -1798,13 +1797,10 @@ Vanuatu
 2 luglio
 10 dicembre
 24 settembre
+6 febbraio
 16 aprile
 3 gennaio
 5 settembre
-2 dicembre
-30 gennaio
-26 marzo
-20 agosto
 
 2010
 2011 A
@@ -1827,13 +1823,10 @@ Vanuatu
 2008 A
 2003
 2013 A
+2017 A
 2014 A
 2012
 2011 A
-2005 A
-2008
-2013 A
-2008
 
 10 ottobre
 28 dicembre
@@ -1856,13 +1849,10 @@ Vanuatu
 2 ottobre
 17 settembre
 24 dicembre
+6 maggio
 16 luglio
 3 aprile
 5 dicembre
-17 settembre
-17 novembre
-26 giugno
-20 novembre
 
 2010
 2011
@@ -1885,13 +1875,10 @@ Vanuatu
 2008
 2008
 2013
+2017
 2014
 2012
 2011
-2008
-2008
-2013
-2008
 27
 
 0.814.295
@@ -1905,21 +1892,47 @@ Adesione (A)
 Firmato senza riserva
 di ratifica (F)
 
+Tuvalu
+Ucraina*
+Ungheria
+Uruguay
+Vanuatu
 Vietnam
 
+2 dicembre
+15 giugno
+30 gennaio
+26 marzo
+20 agosto
 27 novembre
 
 Entrata in vigore
 
+2005 A
+2017 A
+2008
+2013 A
+2008
 2015 A
 
+17 settembre
+15 giugno
+17 novembre
+26 giugno
+20 novembre
 27 febbraio
 
+2008
+2017
+2008
+2013
+2008
 2015
 
 * Riserve e dichiarazioni.
-Le riserve, le dichiarazioni e le obiezioni non sono pubblicate nella RU. I testi inglesi
-possono essere consultati sul sito Internet dell’Organizzazione internazionale per la navigazione marittima (IMO): www.imo.org/ o ottenuti presso la Direzione del diritto internazionale pubblico (DDIP), Sezione trattati internazionali, 3003 Berna.
-a La convenzione non si applica alla Groenlandia.
+Le riserve e dichiarazione non sono pubblicate nella RU. Il testo, in inglese, può essere
+consultato sul sito Internet dell’Organizzazione internazionale per la navigazione marittima
+(IMO): www.imo.org/ oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
+a La Conv. non si applica alla Groenlandia.
 
 28
