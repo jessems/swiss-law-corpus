@@ -4,12 +4,12 @@ sr: "0.814.295"
 eli: "https://fedlex.data.admin.ch/eli/cc/2013/889"
 title: "Internationales Übereinkommen von 2001 vom 5. Oktober 2001 über die Beschränkung des Einsatzes schädlicher Bewuchsschutzsysteme auf Schiffen (mit Anlagen)"
 lang: "de"
-version: "2016-06-29"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/889/20160629/de/pdf-a/fedlex-data-admin-ch-eli-cc-2013-889-20160629-de-pdf-a.pdf"
+version: "2018-08-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/889/20180802/de/pdf-a/fedlex-data-admin-ch-eli-cc-2013-889-20180802-de-pdf-a.pdf"
 format: "pdf"
 ---
 
-Übersetzung1
+Übersetzung
 
 0.814.295
 
@@ -17,11 +17,11 @@ Internationales Übereinkommen von 2001
 über die Beschränkung des Einsatzes schädlicher
 Bewuchsschutzsysteme auf Schiffen
 Abgeschlossen in London am 5. Oktober 2001
-Von der Bundesversammlung genehmigt am 22. März 20132
+Von der Bundesversammlung genehmigt am 22. März 20131
 Schweizerische Beitrittsurkunde hinterlegt am 24. September 2013
 In Kraft getreten für die Schweiz am 24. Dezember 2013
 
-(Stand am 29. Juni 2016)
+(Stand am 2. August 2018)
 
 Die Vertragsparteien dieses Übereinkommens,
 in Kenntnis der Tatsache, dass wissenschaftliche Studien und Untersuchungen durch
@@ -44,11 +44,10 @@ eingedenk des Vorsorgeprinzips, das in Grundsatz 15 der Erklärung von Rio über
 Umwelt und Entwicklung niedergelegt ist und auf das die am 15. September 1995
 vom Ausschuss für den Schutz der Meeresumwelt angenommene Entschliessung
 MEPC.67(37) Bezug nimmt;
+in der Erkenntnis, dass es wichtig ist, die Meeresumwelt und die menschliche Gesundheit vor den nachteiligen Auswirkungen von Bewuchsschutzsystemen zu schützen;
 
 AS 2013 5543; BBl 2012 8639
 1
-Der französische Originaltext findet sich unter der gleichen Nummer in der entsprechenden Ausgabe dieser Sammlung.
-2
 Art. 1 Abs. 1 Bst. c des BB vom 22. März 2013 (AS 2013 5523).
 
 1
@@ -57,7 +56,6 @@ Art. 1 Abs. 1 Bst. c des BB vom 22. März 2013 (AS 2013 5523).
 
 Schutz des ökologischen Gleichgewichts
 
-in der Erkenntnis, dass es wichtig ist, die Meeresumwelt und die menschliche Gesundheit vor den nachteiligen Auswirkungen von Bewuchsschutzsystemen zu schützen;
 sowie in der Erkenntnis, dass die Verwendung von Bewuchsschutzsystemen zur
 Verhütung der Anlagerung von Organismen auf Schiffsaussenflächen von entscheidender Bedeutung für einen effizienten Handel und eine effiziente Seeschifffahrt
 sowie für die Eindämmung der Ausbreitung schädlicher Wasserorganismen und
@@ -105,6 +103,11 @@ festen oder schwimmenden Plattformen, die zur Erforschung und Ausbeutung des an
 die Küste angrenzenden Meeresbodens und Meeresuntergrunds eingesetzt sind, über
 die der Küstenstaat Hoheitsrechte in Bezug auf die Erforschung und Ausbeutung
 ihrer Naturschätze ausübt, ist die Verwaltung die Regierung des betreffenden Küstenstaats.
+2 Der
+
+Ausdruck «Bewuchsschutzsystem» bezeichnet eine Beschichtung, Farbe,
+Oberflächenbehandlung, Oberfläche oder Vorrichtung, die auf einem Schiff benutzt
+
 2
 
 Beschränkung des Einsatzes schädlicher Bewuchsschutzsysteme auf Schiffen.
@@ -112,18 +115,13 @@ Internationales Übereink. von 2001
 
 0.814.295
 
-2 Der
-
-Ausdruck «Bewuchsschutzsystem» bezeichnet eine Beschichtung, Farbe,
-Oberflächenbehandlung, Oberfläche oder Vorrichtung, die auf einem Schiff benutzt
 wird, um die Anlagerung unerwünschter Organismen einzudämmen oder zu verhindern.
-
 3 Der Ausdruck «Ausschuss» bezeichnet den Ausschuss der Organisation für den
 
 Schutz der Meeresumwelt.
 4 Der Ausdruck «Bruttoraumzahl» bezeichnet die nach den Vermessungsregeln in
 
-Anlage I des Internationalen Schiffsvermessungs-Übereinkommens von 19693 oder
+Anlage I des Internationalen Schiffsvermessungs-Übereinkommens von 19692 oder
 in einem etwaigen Nachfolge-Übereinkommen berechnete Bruttoraumzahl.
 5 Der Ausdruck «Auslandfahrt» bezeichnet eine Reise eines Schiffes, das die Flagge
 
@@ -132,7 +130,7 @@ einem der Küste vorgelagerten Umschlagplatz im Hoheitsbereich eines anderen
 Staates.
 6 Der Ausdruck «Länge» bezeichnet die Länge gemäss der Begriffsbestimmung im
 
-Internationalen Freibord-Übereinkommen von 19664 in der Fassung des Protokolls
+Internationalen Freibord-Übereinkommen von 19663 in der Fassung des Protokolls
 von 1988 zu jenem Übereinkommen oder in einem etwaigen Nachfolge-Übereinkommen.
 7 Der
 
@@ -152,8 +150,8 @@ Stoffen auf die Umwelt (environmental fate and effects), toxikologische Auswirku
 Risikomanagement, internationale Schifffahrt, Beschichtungstechnik bei Bewuchsschutzsystemen oder über sonstige Fachkenntnisse verfügen, die zur objektiven
 Beurteilung der fachlichen Vor- und Nachteile eines umfassenden Vorschlags erforderlich sind.
 
+2
 3
-4
 
 SR 0.747.305.412
 SR 0.747.305.411
@@ -453,7 +451,7 @@ b)
 
 0.814.295
 
-unter Berücksichtigung der von der Organisation erarbeiteten Richtlinien5
+unter Berücksichtigung der von der Organisation erarbeiteten Richtlinien4
 auf die Entnahme einer kleinen Stichprobe des Bewuchsschutzsystems des
 Schiffes zu beschränken, durch welche die Unversehrtheit und Struktur sowie die Funktionsfähigkeit des Systems nicht beeinträchtigt werden. Der
 Zeitbedarf für die Bearbeitung der Ergebnisse dieser Probenentnahme darf
@@ -463,7 +461,7 @@ Abfahrt des Schiffes zu verhindern.
 2 Bestehen eindeutige Gründe zu der Annahme, dass das Schiff gegen dieses Über-
 
 einkommen verstösst, so kann unter Berücksichtigung der von der Organisation
-erarbeiteten Richtlinien6 eine gründliche Überprüfung durchgeführt werden.
+erarbeiteten Richtlinien5 eine gründliche Überprüfung durchgeführt werden.
 3 Wird festgestellt, dass das Schiff gegen dieses Übereinkommen verstösst, so kann
 die die Überprüfung durchführende Vertragspartei Massnahmen ergreifen, um gegen
 dieses Schiff eine Verwarnung auszusprechen, das Schiff festzuhalten, es aus seinem
@@ -497,8 +495,8 @@ hat, sowie die Organisation umgehend über die von ihr getroffenen Massnahmen.
 Hat die Verwaltung innerhalb eines Jahres nach Eingang der Unterrichtung keine
 Massnahmen getroffen, so unterrichtet sie hierüber die Vertragspartei, die den
 angeblichen Verstoss gemeldet hat.
+4
 5
-6
 
 Diese Richtlinien müssen noch erarbeitet werden.
 Diese Richtlinien müssen noch erarbeitet werden.
@@ -549,7 +547,7 @@ Verhältnis zum internationalen Seerecht
 
 Dieses Übereinkommen berührt nicht die Rechte und Pflichten eines Staates nach
 dem Völkergewohnheitsrecht, wie es im Seerechtsübereinkommen der Vereinten
-Nationen7 niedergelegt ist.
+Nationen6 niedergelegt ist.
 Art. 16
 
 Änderungen
@@ -561,7 +559,7 @@ henen Verfahren geändert werden.
 
 a)
 
-7
+6
 
 10
 
@@ -789,7 +787,7 @@ b)
 
 Er übermittelt, sobald dieses Übereinkommen in Kraft getreten ist, dessen
 Wortlaut an das Sekretariat der Vereinten Nationen zur Registrierung und
-Veröffentlichung nach Artikel 102 der Charta der Vereinten Nationen8.
+Veröffentlichung nach Artikel 102 der Charta der Vereinten Nationen7.
 
 Art. 21
 
@@ -801,7 +799,7 @@ gleichermassen verbindlich ist.
 Zu Urkund dessen haben die hierzu von ihren Regierungen gehörig befugten Unterzeichneten dieses Übereinkommen unterschrieben.
 Geschehen zu London am 5. Oktober 2001.
 (Es folgen die Unterschriften)
-8
+7
 
 14
 
@@ -818,62 +816,50 @@ Massnahmen zur Beschränkung des Einsatzes
 von Bewuchsschutzsystemen
 Bewuchsschutzsystem
 
-Beschränkungsmassnahmen
+Zinnorganische
+Verbindungen, die in
+Bewuchsschutzsystemen als Biozide wirken
 
-Anwendungsbereich
+Beschränkungsmassnahmen Anwendungsbereich
 
 Tag des
 Wirksamwerdens
 der Massnahme
 
-Zinnorganische
-Verbindungen, die in
-Bewuchsschutzsystemen als Biozide
-wirken
-
-Solche Verbindungen
+Solche Verbindungen alle Schiffe
 dürfen auf Schiffen
 nicht aufgebracht oder
 wieder aufgebracht
 werden
 
-alle Schiffe
-
 1. Januar 2003
 
 Zinnorganische
-Verbindungen, die in
-Bewuchsschutzsystemen als Biozide
-wirken
-
 Schiffe
-1. dürfen solche
-Verbindungen
-nicht auf dem
-Schiffskörper, auf
-Schiffsaussenteilen
-oder -flächen aufweisen
+Verbindungen, die in
+Bewuchsschutzsyste- 1. dürfen solche
+Verbindungen nicht
+men als Biozide wirauf dem Schiffsken
+körper, auf Schiffsaussenteilen oder
+-flächen aufweisen
 oder
-2. müssen eine Deckschicht tragen, die
-als Barriere ein
-Austreten dieser
-Verbindungen aus
-dem darunter liegenden, nicht vorschriftsmässigen
-Bewuchsschutzsystemen verhindert
 
 alle Schiffe (mit
+1. Januar 2008
 Ausnahme von festen
 und schwimmenden
 Plattformen, schwimmenden Lagereinheiten sowie schwimmenden Produktions-,
 Lager- und Verladeeinheiten, die vor dem
 1. Januar 2003 gebaut
-worden sind und am
+2. müssen eine Deckworden sind und am
+schicht tragen, die
 oder nach dem
-1. Januar 2003 noch
-nicht im Trockendock
-waren)
-
-1. Januar 2008
+als Barriere ein Aus- 1. Januar 2003 noch
+treten dieser Verbin- nicht im Trockendock
+dungen aus dem da- waren)
+runter liegenden,
+nicht vorschriftsmässigen
+Bewuchsschutzsystemen verhindert
 
 15
 
@@ -986,15 +972,14 @@ Bestandteile enthalten, der/die Gegenstand der Besorgnis ist/sind:
 
 Schmelzpunkt;
 
+–
+
+Siedepunkt;
 17
 
 0.814.295
 
 Schutz des ökologischen Gleichgewichts
-
-–
-
-Siedepunkt;
 
 –
 
@@ -1108,8 +1093,8 @@ des Schiffes in jeder Hinsicht diesem Übereinkommen entspricht.
 satz 1 fallen, um sicherzustellen, dass dieses Übereinkommen eingehalten wird.
 4
 
+8
 9
-10
 
 20
 
@@ -1117,13 +1102,13 @@ a)
 
 In Bezug auf die Anwendung dieses Übereinkommens sind Schiffsbesichtigungen entweder durch von der Verwaltung ordnungsgemäss ermächtigte
 Bedienstete oder wie in Regel 3 Absatz 1 vorgesehen durchzuführen; dabei
-sind die von der Organisation erarbeiteten Besichtigungsrichtlinien9 zu berücksichtigen. Wahlweise kann die Verwaltung stattdessen die nach diesem
+sind die von der Organisation erarbeiteten Besichtigungsrichtlinien8 zu berücksichtigen. Wahlweise kann die Verwaltung stattdessen die nach diesem
 Übereinkommen vorgeschriebenen Besichtigungen entweder für diesen
 Zweck ernannten Besichtigern oder von ihr anerkannten Stellen übertragen.
 
 b)
 
-Eine Verwaltung, die Besichtiger ernennt oder Stellen anerkennt10, die Besichtigungen durchführen sollen, ermächtigt jeden ernannten Besichtiger und
+Eine Verwaltung, die Besichtiger ernennt oder Stellen anerkennt9, die Besichtigungen durchführen sollen, ermächtigt jeden ernannten Besichtiger und
 jede anerkannte Stelle mindestens:
 i) zu verlangen, dass ein der Besichtigung unterliegendes Schiff den Bestimmungen der Anlage 1 entspricht; und
 ii) Besichtigungen durchzuführen, wenn sie von den zuständigen Behörden eines Hafenstaats, der Vertragspartei dieses Übereinkommens ist,
@@ -1515,7 +1500,7 @@ Internationales Übereink. von 2001
 
 0.814.295
 
-Geltungsbereich am 29. Juni 201611
+Geltungsbereich am 2. August 201810
 Vertragsstaaten
 
 Ratifikation
@@ -1530,10 +1515,12 @@ Antigua und Barbuda
 Äthiopien
 Australien
 Bahamas
+Bangladesch
 Barbados
 Belgien
 Brasilien
 Bulgarien
+Chile
 China
 Hongkong
 Macau
@@ -1560,8 +1547,6 @@ Kongo (Kinshasa)
 Korea (Süd-)
 Kroatien
 Lettland
-Libanon
-Liberia
 
 26. September 2012 B
 6. Januar
@@ -1572,6 +1557,8 @@ Liberia
 2007
 30. Januar
 2008 B
+7. Juni
+2018 B
 20. Januar
 2012 B
 15. April
@@ -1579,6 +1566,8 @@ Liberia
 20. Februar
 2012
 3. Dezember 2004 B
+6. Oktober
+2016 B
 7. März
 2011 B
 15. Februar
@@ -1627,8 +1616,6 @@ Liberia
 2008 B
 2. Dezember 2006 B
 9. Dezember 2003 B
-2. Dezember 2010 B
-17. September 2008 B
 
 26. Dezember 2012
 17. September 2008
@@ -1636,6 +1623,7 @@ Liberia
 2009
 17. September 2008
 17. November 2008
+7. September 2018
 30. April
 2012
 15. Juli
@@ -1643,6 +1631,8 @@ Liberia
 20. Mai
 2012
 17. September 2008
+6. Januar
+2017
 7. Juni
 2011
 15. Februar
@@ -1685,14 +1675,11 @@ Liberia
 2008
 17. September 2008
 17. September 2008
-2. März
-2011
-17. Dezember 2008
 
-11
+10
 
-AS 2013 5543 und 2016 2555. Eine aktualisierte Fassung des Geltungsbereiches findet
-sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
+AS 2013 5543, 2016 2555, 2018 3033. Eine aktualisierte Fassung des Geltungsbereiches
+findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
 
 29
 
@@ -1709,6 +1696,8 @@ Ratifikationsvorbehalt (U)
 
 Inkrafttreten
 
+Libanon
+Liberia
 Litauen
 Luxemburg
 Malaysia
@@ -1726,9 +1715,11 @@ Niue
 Norwegen
 Palau
 Panama
+Philippinen
 Polen
 Rumänien
 Russland
+Saudi-Arabien
 Schweden
 Schweiz
 Serbien
@@ -1739,19 +1730,18 @@ Spanien
 St. Kitts und Nevis
 Syrien*
 Südafrika
+Togo
 Tonga
 Trinidad und Tobago
 Tunesien
 Tuvalu
+Ukraine*
 Ungarn
 Uruguay
 Vanuatu
-Vereinigte Staaten*
-Vereinigtes Königreich
-Britische Jungferninseln
-Gibraltar
-Insel Man
 
+2. Dezember 2010 B
+17. September 2008 B
 29. Januar
 2007 B
 21. November 2005 B
@@ -1769,6 +1759,9 @@ Insel Man
 16. April
 2008 B
 
+2. März
+2011
+17. Dezember 2008
 17. September 2008
 17. September 2008
 27. Dezember 2010
@@ -1792,12 +1785,16 @@ Insel Man
 5. September 2003 B
 28. September 2011 B
 17. September 2007 B
+6. Juni
+2018 B
 9. August
 2004 B
 16. Februar
 2005 B
 19. Oktober
 2012
+25. April
+2018 B
 10. Dezember 2003
 24. September 2013 B
 8. Juli
@@ -1814,27 +1811,22 @@ Insel Man
 2009 B
 2. Juli
 2008 B
+6. Februar
+2017 B
 16. April
 2014 B
 3. Januar
 2012
 5. September 2011 B
 2. Dezember 2005 B
+15. Juni
+2017 B
 30. Januar
 2008
 26. März
 2013 B
 20. August
 2008
-21. August
-2012
-7. Juni
-2010 B
-9. September 2013
-2. Januar
-2013
-21. Mai
-2014
 
 10. Oktober
 2010
@@ -1844,10 +1836,13 @@ Insel Man
 17. September 2008
 28. Dezember 2011
 17. September 2008
+6. September 2018
 17. September 2008
 17. September 2008
 19. Januar
 2012
+25. Juli
+2018
 17. September 2008
 24. Dezember 2013
 8. Oktober
@@ -1862,23 +1857,20 @@ Insel Man
 2009
 2. Oktober
 2008
+6. Mai
+2017
 16. Juli
 2014
 3. April
 2012
 5. Dezember 2011
 17. September 2008
+15. Juni
+2017
 17. November 2008
 26. Juni
 2013
 20. November 2008
-21. November 2012
-7. September 2010
-9. September 2013
-2. Januar
-2013
-21. Mai
-2014
 
 30
 
@@ -1896,12 +1888,33 @@ Ratifikationsvorbehalt (U)
 
 Inkrafttreten
 
+Vereinigte Staaten*
+Vereinigtes Königreich
+Britische Jungferninseln
+Gibraltar
+Insel Man
 Vietnam
 Zypern
 
+21. August
+2012
+7. Juni
+2010 B
+9. September 2013
+2. Januar
+2013
+21. Mai
+2014
 27. November 2015 B
 23. Dezember 2005 B
 
+21. November 2012
+7. September 2010
+9. September 2013
+2. Januar
+2013
+21. Mai
+2014
 27. Februar
 2015
 17. September 2008

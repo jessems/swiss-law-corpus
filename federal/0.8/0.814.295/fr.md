@@ -4,8 +4,8 @@ sr: "0.814.295"
 eli: "https://fedlex.data.admin.ch/eli/cc/2013/889"
 title: "Convention internationale de 2001 du 5 octobre 2001 sur le contrôle des systèmes antisalissure nuisibles sur les navires (avec annexes)"
 lang: "fr"
-version: "2016-06-29"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/889/20160629/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2013-889-20160629-fr-pdf-a.pdf"
+version: "2018-08-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/889/20180802/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2013-889-20180802-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approuvée par l’Assemblée fédérale le 22 mars 20131
 Instrument d’adhésion déposé par la Suisse le 24 septembre 2013
 Entrée en vigueur pour la Suisse le 24 décembre 2013
 
-(Etat le 29 juin 2016)
+(Etat le 2 août 2018)
 
 Les Parties à la présente Convention,
 notant que les études scientifiques et enquêtes menées par les gouvernements et les
@@ -280,19 +280,19 @@ le rapport du groupe technique est soumis par écrit et tient compte de chacune 
 technique peut toutefois décider de ne pas procéder aux évaluations et examens décrits aux al. a) ii) à a) v) s’il juge, à l’issue de l’évaluation décrite à
 l’al. a) i), que la proposition ne mérite pas d’être examinée plus avant;
 
-5
-
-0.814.295
 c)
-
-Protection de l’équilibre écologique
 
 le rapport du groupe technique inclut entre autres une recommandation indiquant si les mesures de contrôle internationales prévues en application de la
 présente Convention sont justifiées pour le système antisalissure en question,
+5
+
+0.814.295
+
+Protection de l’équilibre écologique
+
 si les mesures de contrôle spécifiques suggérées dans la proposition détaillée
 sont appropriées ou si d’autres mesures de contrôle sont considérées par le
 Groupe comme étant plus adaptées.
-
 5 Le rapport du groupe technique est diffusé aux Parties, aux Membres de l’Orga-
 
 nisation, à l’ONU et à ses institutions spécialisées, aux organisations gouvernementales ayant conclu des accords avec l’Organisation et aux organisations non gouvernementales dotées du statut consultatif auprès de l’Organisation, avant son examen
@@ -330,24 +330,23 @@ correspondance ou voie électronique ou autre moyen approprié.
 les représentants des Parties peuvent participer à la formulation des
 recommandations à soumettre au Comité en application de l’art. 6. Un groupe technique s’efforce de parvenir à l’unanimité entre les représentants des Parties. Si cela
 n’est pas possible, il communique les vues de la minorité.
+Art. 8
+
+1 Les
+
+Recherche scientifique et technique et surveillance
+
+Parties prennent des mesures appropriées pour encourager et faciliter les
+travaux de recherche scientifiques et techniques sur les effets des systèmes antisalissure, ainsi que la surveillance de ces effets. Ces travaux de recherche devraient
+comprendre en particulier l’observation, la mesure, l’échantillonnage, l’évaluation et
+l’analyse des effets des systèmes antisalissure.
 
 6
 
 Contrôle des systèmes antisalissure nuisibles sur les navires.
 Conv. internationale de 2001
 
-Art. 8
-
 0.814.295
-
-Recherche scientifique et technique et surveillance
-
-1 Les
-
-Parties prennent des mesures appropriées pour encourager et faciliter les
-travaux de recherche scientifiques et techniques sur les effets des systèmes antisalissure, ainsi que la surveillance de ces effets. Ces travaux de recherche devraient
-comprendre en particulier l’observation, la mesure, l’échantillonnage, l’évaluation et
-l’analyse des effets des systèmes antisalissure.
 
 2 Pour promouvoir les objectifs de la présente Convention, chaque Partie facilite
 
@@ -402,18 +401,21 @@ Visite et délivrance de certificats
 
 Une Partie s’assure que les navires autorisés à battre son pavillon ou exploités sous
 son autorité font l’objet de visites et que des certificats leur sont délivrés conformément aux règles de l’Annexe 4.
-7
-
-0.814.295
 Art. 11
-
-Protection de l’équilibre écologique
 
 Inspection des navires et recherche des violations
 
 1 Un navire auquel s’applique la présente Convention peut être inspecté dans tout
 
-port, chantier naval ou terminal au large d’une Partie, par des fonctionnaires autorisés par cette Partie, aux fins de déterminer si le navire satisfait à la présente Convention. Sauf s’il existe de bonnes raisons de penser qu’un navire enfreint la présente
+port, chantier naval ou terminal au large d’une Partie, par des fonctionnaires autorisés par cette Partie, aux fins de déterminer si le navire satisfait à la présente Conven-
+
+7
+
+0.814.295
+
+Protection de l’équilibre écologique
+
+tion. Sauf s’il existe de bonnes raisons de penser qu’un navire enfreint la présente
 Convention, toute inspection de ce type se limite à:
 a)
 
@@ -457,6 +459,11 @@ l’Administration est informée d’une telle violation, elle effectue une enqu
 demander à la Partie qui l’a informée de lui fournir des preuves supplémentaires de
 la violation alléguée. Si l’Administration est convaincue qu’il existe des preuves
 suffisantes pour lui permettre d’engager des poursuites au titre de la violation alléguée, elle fait en sorte que ces poursuites soiént engagées le plus tôt possible conformément à sa législation. L’Administration informe promptement la Partie qui a
+signalé la violation alléguée ainsi que l’Organisation, des mesures prises. Si
+l’Administration n’a pris aucune mesure dans un délai d’un an à compter de la
+réception des renseignements, elle en informe la Partie qui a signalé la violation
+alléguée.
+
 4
 5
 
@@ -470,10 +477,6 @@ Conv. internationale de 2001
 
 0.814.295
 
-signalé la violation alléguée ainsi que l’Organisation, des mesures prises. Si
-l’Administration n’a pris aucune mesure dans un délai d’un an à compter de la
-réception des renseignements, elle en informe la Partie qui a signalé la violation
-alléguée.
 2 Toute violation de la présente Convention dans la juridiction d’une Partie est
 
 interdite et sanctionnée par la législation de cette Partie. Chaque fois qu’une telle
@@ -529,7 +532,9 @@ a)
 
 Toute Partie peut proposer un amendement à la présente Convention.
 L’amendement proposé est soumis au Secrétaire général qui le diffuse aux
-Parties et aux Membres de l’Organisation six mois au moins avant son exa-
+Parties et aux Membres de l’Organisation six mois au moins avant son examen. Dans le cas d’une proposition d’amendement à l’Annexe 1, celle-ci est
+traitée conformément à l’art. 6 avant d’être examinée en vertu du présent
+article.
 
 RS 0.747.305.15
 
@@ -537,13 +542,9 @@ RS 0.747.305.15
 
 0.814.295
 
-Protection de l’équilibre écologique
-
-men. Dans le cas d’une proposition d’amendement à l’Annexe 1, celle-ci est
-traitée conformément à l’art. 6 avant d’être examinée en vertu du présent
-article.
-
 10
+
+Protection de l’équilibre écologique
 
 b)
 
@@ -594,20 +595,21 @@ avoir été accepté, à l’exception des Parties qui ont notifié leur objecti
 à l’amendement conformément à l’al. e) ii) et n’ont pas retiré cette
 objection.
 
-Contrôle des systèmes antisalissure nuisibles sur les navires.
-Conv. internationale de 2001
-
 g)
 
 i)
+
+Une Partie qui a notifié une objection en vertu de l’al. f) ii) 1) ou iii)
+peut par la suite notifier au Secrétaire général qu’elle accepte
+l’amendement. Cet amendement entre en vigueur pour cette Partie six
+
+Contrôle des systèmes antisalissure nuisibles sur les navires.
+Conv. internationale de 2001
 
 ii)
 
 0.814.295
 
-Une Partie qui a notifié une objection en vertu de l’al. f) ii) 1) ou iii)
-peut par la suite notifier au Secrétaire général qu’elle accepte
-l’amendement. Cet amendement entre en vigueur pour cette Partie six
 mois après la date de la notification de son acceptation, ou la date
 d’entrée en vigueur de l’amendement, si cette dernière est postérieure.
 Si une Partie qui a adressé une notification ou a fait une déclaration
@@ -673,12 +675,6 @@ a)
 signature sans réserve quant à la ratification, l’acceptation ou l’approbation,
 ou
 
-11
-
-0.814.295
-
-Protection de l’équilibre écologique
-
 b)
 
 signature sous réserve de ratification, d’acceptation ou d’approbation, suivie
@@ -687,6 +683,11 @@ de ratification, d’acceptation ou d’approbation, ou
 c)
 
 adhésion.
+11
+
+0.814.295
+
+Protection de l’équilibre écologique
 
 3 La ratification, l’acceptation, l’approbation ou l’adhésion s’effectuent par le dépôt
 
@@ -738,21 +739,20 @@ entrée en vigueur à l’égard de cette Partie.
 
 taire général et prend effet un an après la date de la réception de la notification ou à
 l’expiration de toute période plus longue spécifiée dans la notification.
-
-12
-
-Contrôle des systèmes antisalissure nuisibles sur les navires.
-Conv. internationale de 2001
-
 Art. 20
-
-0.814.295
 
 Dépositaire
 
 1 La présente Convention est déposée auprès du Secrétaire général, qui en adresse
 
 des copies certifiées conformes à tous les Etats qui l’ont signée ou qui y ont adhéré.
+12
+
+Contrôle des systèmes antisalissure nuisibles sur les navires.
+Conv. internationale de 2001
+
+0.814.295
+
 2 Outre les fonctions spécifiées dans d’autres articles de la présente Convention, le
 
 Secrétaire général:
@@ -1383,18 +1383,17 @@ Délivrée à …………………………………………………………
 Le ……………………
 (Date de délivrance)
 
+24
+
 …………………………………………………………………….
 (Signature de l’agent autorisé qui délivre la fiche)
-
-Visa de la fiche5
-
-24
 
 Contrôle des systèmes antisalissure nuisibles sur les navires.
 Conv. internationale de 2001
 
 0.814.295
 
+Visa de la fiche5
 Il est certifié que, lors d’une visite prescrite conformément à la règle 1 1) b) de l’Annexe 4 de
 la Convention, il a été constaté que le navire satisfaisait à la Convention.
 Détails du ou des systèmes antisalissure appliqués
@@ -1495,7 +1494,7 @@ Conv. internationale de 2001
 
 0.814.295
 
-Champ d’application le 29 juin 201610
+Champ d’application le 2 août 201810
 Etats parties
 
 Ratification
@@ -1509,13 +1508,16 @@ Entrée en vigueur
 Afrique du Sud
 Allemagne
 Antigua-et-Barbuda
+Arabie Saoudite
 Australie
 Bahamas
+Bangladesh
 Barbade
 Belgique
 Brésil
 Bulgarie
 Canada
+Chili
 Chine
 Macao
 Hong Kong
@@ -1539,20 +1541,20 @@ Iles Cook
 Iles Marshall
 Inde
 Indonésie
-Iran*
-Irlande
-Italie
 
 2 juillet
 20 août
 6 janvier
+25 avril
 9 janvier
 30 janvier
+7 juin
 20 janvier
 15 avril
 20 février
 3 décembre
 8 avril
+6 octobre
 7 mars
 7 mars
 15 février
@@ -1576,20 +1578,20 @@ Italie
 9 mai
 24 avril
 11 septembre
-6 avril
-20 octobre
-21 janvier
 
 2 octobre
 20 novembre
 17 septembre
+25 juillet
 17 septembre
 17 novembre
+7 septembre
 30 avril
 15 juillet
 20 mai
 17 septembre
 8 juillet
+6 janvier
 7 juin
 7 juin
 15 février
@@ -1613,22 +1615,22 @@ Italie
 17 septembre
 27 juillet
 11 décembre
-6 juillet
-20 janvier
-21 avril
 
 10
 
 2008 A
 2008
 2003 A
+2018 A
 2007
 2008 A
+2018 A
 2012 A
 2009
 2012
 2004 A
 2010
+2016 A
 2011 A
 2011
 2016
@@ -1652,20 +1654,20 @@ Italie
 2008 A
 2015
 2014 A
-2011 A
-2011 A
-2013 A
 
 2008
 2008
 2008
+2018
 2008
 2008
+2018
 2012
 2009
 2012
 2008
 2010
+2017
 2011
 2011
 2016
@@ -1689,11 +1691,8 @@ Italie
 2008
 2015
 2014
-2011
-2012
-2013
 
-RO 2013 5543, 2016 2555.
+RO 2013 5543, 2016 2555, 2018 3033.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (www.dfae.admin.ch/traites).
 
@@ -1703,6 +1702,8 @@ Une version du champ d’application mise à jour est publiée sur le site web d
 
 Protection de l’équilibre écologique
 
+Entrée en vigueur
+
 Etats parties
 
 Ratification
@@ -1711,6 +1712,9 @@ Signature sans
 réserve de ratification
 (Si)
 
+Iran*
+Irlande
+Italie
 Japon
 Jordanie
 Kenya
@@ -1734,6 +1738,7 @@ Panama
 Pays-Bas*
 Partie caraïbe (Bonaire,
 Sint Eustatius et Saba)
+Philippines
 Pologne
 Roumanie
 Royaume-Uni
@@ -1749,12 +1754,11 @@ Slovénie
 Suède
 Suisse
 Syrie*
-Tonga
-Trinité-et-Tobago
-Tunisie
-Tuvalu
-Uruguay
+Togo
 
+6 avril
+20 octobre
+21 janvier
 8 juillet
 24 mars
 7 juillet
@@ -1777,6 +1781,9 @@ Uruguay
 17 septembre
 16 avril
 
+2011 A
+2011 A
+2013 A
 2003 A
 2010
 2015 A
@@ -1799,6 +1806,9 @@ Uruguay
 2007 A
 2008 A
 
+6 juillet
+20 janvier
+21 avril
 17 septembre
 24 juin
 7 octobre
@@ -1821,6 +1831,9 @@ Uruguay
 17 septembre
 17 septembre
 
+2011
+2012
+2013
 2008
 2010
 2015
@@ -1844,6 +1857,7 @@ Uruguay
 2008
 
 10 octobre
+6 juin
 9 août
 16 février
 7 juin
@@ -1859,13 +1873,10 @@ Uruguay
 10 décembre
 24 septembre
 24 avril
-16 avril
-3 janvier
-5 septembre
-2 décembre
-26 mars
+6 février
 
 2010
+2018 A
 2004 A
 2005 A
 2010 A
@@ -1881,13 +1892,10 @@ Uruguay
 2003
 2013 A
 2009 A
-2014 A
-2012
-2011 A
-2005 A
-2013 A
+2017 A
 
 10 octobre
+6 septembre
 17 septembre
 17 septembre
 7 septembre
@@ -1903,13 +1911,10 @@ Uruguay
 17 septembre
 24 décembre
 24 juillet
-16 juillet
-3 avril
-5 décembre
-17 septembre
-26 juin
+6 mai
 
 2010
+2018
 2008
 2008
 2010
@@ -1925,15 +1930,9 @@ Uruguay
 2008
 2013
 2009
-2014
-2012
-2011
-2008
-2013
+2017
 
 28
-
-Entrée en vigueur
 
 Contrôle des systèmes antisalissure nuisibles sur les navires.
 Conv. internationale de 2001
@@ -1946,9 +1945,21 @@ Signature sans
 réserve de ratification
 (Si)
 
+Tonga
+Trinité-et-Tobago
+Tunisie
+Tuvalu
+Ukraine*
+Uruguay
 Vanuatu
 Vietnam
 
+16 avril
+3 janvier
+5 septembre
+2 décembre
+15 juin
+26 mars
 20 août
 27 novembre
 
@@ -1956,12 +1967,30 @@ Vietnam
 
 Entrée en vigueur
 
+2014 A
+2012
+2011 A
+2005 A
+2017 A
+2013 A
 2008
 2015 A
 
+16 juillet
+3 avril
+5 décembre
+17 septembre
+15 juin
+26 juin
 20 novembre
 27 février
 
+2014
+2012
+2011
+2008
+2017
+2013
 2008
 2015
 
