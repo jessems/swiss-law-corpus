@@ -4,8 +4,8 @@ sr: "0.312.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/2015/645"
 title: "Amendements au Statut de Rome du 10 juin 2010 de la Cour pénale internationale relatifs aux crimes de guerre"
 lang: "fr"
-version: "2017-05-03"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/645/20170503/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2015-645-20170503-fr-pdf-a.pdf"
+version: "2018-08-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/645/20180802/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2015-645-20180802-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approuvés par l’Assemblée fédérale le 20 mars 20152
 Instrument de ratification déposé par la Suisse le 10 septembre 2015
 Entrés en vigueur pour la Suisse le 10 septembre 2016
 
-(Etat le 3 mai 2017)
+(Etat le 2 août 2018)
 
 La Conférence de révision,
 notant que le par. 1 de l’art. 123 du Statut de Rome de la Cour pénale internationale
@@ -121,11 +121,10 @@ ne recouvre pas entièrement le centre ou est percée d’entailles.»
 
 Répression de certains délits
 
-Champ d’application le 3 mai 20176
+Champ d’application le 2 août 20186
 Etats parties
 
 Ratification
-Adhésion (A)
 
 Allemagne
 Andorre
@@ -150,7 +149,10 @@ Macédoine
 Malte
 Maurice
 Norvège
+Palestine
+Panama
 Pays-Bas
+Aruba
 Partie caraïbe (Bonaire,
 Sint Eustatius et Saba)
 Pologne
@@ -161,8 +163,6 @@ Samoa
 Slovaquie
 Slovénie
 Suisse
-Trinité-et-Tobago
-Uruguay
 
 3 juin
 26 septembre
@@ -187,7 +187,10 @@ Uruguay
 30 janvier
 5 septembre
 10 juin
+29 décembre
+6 décembre
 23 septembre
+21 décembre
 
 2013
 2013
@@ -202,7 +205,7 @@ Uruguay
 2016
 2014
 2013
-2015 A
+2015
 2015
 2014
 2012
@@ -212,7 +215,10 @@ Uruguay
 2015
 2013
 2013
+2017
+2017
 2016
+2017
 
 3 juin
 26 septembre
@@ -237,7 +243,10 @@ Uruguay
 30 janvier
 5 septembre
 10 juin
+29 décembre
+4 décembre
 23 septembre
+21 décembre
 
 2014
 2014
@@ -262,6 +271,9 @@ Uruguay
 2016
 2014
 2014
+2018
+2018
+2017
 2017
 
 23 septembre
@@ -273,8 +285,6 @@ Uruguay
 28 avril
 25 septembre
 10 septembre
-13 novembre
-26 septembre
 
 2016
 2014
@@ -285,8 +295,6 @@ Uruguay
 2014
 2013
 2015
-2012
-2013
 
 23 septembre
 25 septembre
@@ -297,8 +305,6 @@ Uruguay
 28 avril
 25 septembre
 10 septembre
-13 novembre
-26 septembre
 
 2017
 2015
@@ -309,8 +315,6 @@ Uruguay
 2015
 2014
 2016
-2013
-2014
 
 6
 
@@ -318,20 +322,28 @@ Uruguay
 
 Entrée en vigueur
 
-RO 2015 3833, 2016 1483, 2017 2895.
+RO 2015 3833, 2016 1483, 2017 2895, 2018 3007.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (www.dfae.admin.ch/traites).
 
 Crimes de guerre. Am. au Statut de Rome de la Cour pénale internationale
 
+0.312.12
+
 Etats parties
 
 Ratification
-Adhésion (A)
-
-0.312.12
 
 Entrée en vigueur
+
+Trinité-et-Tobago
+Uruguay
+
+13 novembre 2012
+26 septembre 2013
+
+13 novembre 2013
+26 septembre 2014
 
 * Réserves et déclarations.
 Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais

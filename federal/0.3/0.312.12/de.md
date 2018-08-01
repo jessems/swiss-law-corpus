@@ -4,28 +4,28 @@ sr: "0.312.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/2015/645"
 title: "Änderungen des Römer Statuts vom 10. Juni 2010 des Internationalen Strafgerichtshofs betreffend die Kriegsverbrechen"
 lang: "de"
-version: "2017-05-03"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/645/20170503/de/pdf-a/fedlex-data-admin-ch-eli-cc-2015-645-20170503-de-pdf-a.pdf"
+version: "2018-08-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/645/20180802/de/pdf-a/fedlex-data-admin-ch-eli-cc-2015-645-20180802-de-pdf-a.pdf"
 format: "pdf"
 ---
 
-Übersetzung1
+Übersetzung
 
 0.312.12
 
 Änderungen des Römer Statuts
 des Internationalen Strafgerichtshofs betreffend
 die Kriegsverbrechen
-Angenommen in Kampala am 10. Juni 20102
-Von der Bundesversammlung genehmigt am 20. März 20153
+Angenommen in Kampala am 10. Juni 20101
+Von der Bundesversammlung genehmigt am 20. März 20152
 Ratifikationsurkunde durch die Schweiz hinterlegt am 10. September 2015
 In Kraft getreten für die Schweiz am 10. September 2016
 
-(Stand am 3. Mai 2017)
+(Stand am 2. August 2018)
 
 Die Überprüfungskonferenz,
 in Anbetracht des Artikels 123 Absatz 1 des Römer Statuts des Internationalen
-Strafgerichtshofs vom 17. Juli 19984 (Statut), in dem der Generalsekretär der Vereinten Nationen ersucht wird, sieben Jahre nach Inkrafttreten des Statuts eine Überprüfungskonferenz zur Prüfung etwaiger Änderungen des Statuts einzuberufen,
+Strafgerichtshofs vom 17. Juli 19983 (Statut), in dem der Generalsekretär der Vereinten Nationen ersucht wird, sieben Jahre nach Inkrafttreten des Statuts eine Überprüfungskonferenz zur Prüfung etwaiger Änderungen des Statuts einzuberufen,
 in Anbetracht des Artikels 121 Absatz 5 des Statuts, in dem es heisst, dass eine
 Änderung der Artikel 5, 6, 7 und 8 des Statuts für die Vertragsstaaten, welche die
 Änderung angenommen haben, ein Jahr nach Hinterlegung ihrer Ratifikations- oder
@@ -36,7 +36,7 @@ wurde, und ihr Verständnis bestätigend, dass in Bezug auf diese Änderung ders
 Grundsatz, der für einen Vertragsstaat gilt, der die Änderung nicht angenommen hat,
 auch für Staaten gilt, die nicht Vertragspartei des Statuts sind,
 bestätigend, dass im Lichte des Artikels 40 Absatz 5 des Wiener Übereinkommens
-vom 23. Mai 19695 über das Recht der Verträge Staaten, die später Vertragsstaat des
+vom 23. Mai 19694 über das Recht der Verträge Staaten, die später Vertragsstaat des
 Statuts werden, entscheiden können, ob sie die in dieser Resolution enthaltene
 Änderung zum Zeitpunkt der Ratifikation, Annahme oder Genehmigung des Statuts
 oder des Beitritts dazu annehmen,
@@ -44,18 +44,19 @@ in Anbetracht des Artikels 9 des Statuts über die «Verbrechenselemente», in d
 heisst, dass die Elemente dem Gerichtshof bei der Auslegung und Anwendung der
 Bestimmungen in Bezug auf die seiner Gerichtsbarkeit unterliegenden Verbrechen
 helfen,
-
+unter gebührender Berücksichtigung dessen, dass die Verbrechen der Verwendung
+von Gift oder vergifteten Waffen, der Verwendung erstickender, giftiger oder
+gleichartiger Gase sowie aller ähnlichen Flüssigkeiten, Stoffe oder Vorrichtungen
+und der Verwendung von Geschossen, die sich im Körper des Menschen leicht
 AS 2015 3833; BBl 2014 2045
 1
-Übersetzung des französischen Originaltextes.
+Resolution RC/Res.5; siehe Verwahrernotifikation C.N.533.2010 Treaties-6 vom
+29. November 2010, verfügbar unter http://treaties.un.org.
 2
-Resolution RC/Res.5; siehe Verwahrernotifikation C.N.533.2010 Treaties-6
-vom 29. November 2010, verfügbar unter http://treaties.un.org.
-3
 Art. 1 Abs. 1 Bst. b des BB vom 20. März 2015 (AS 2015 3823).
-4
+3
 SR 0.312.1
-5
+4
 SR 0.111
 
 1
@@ -64,10 +65,6 @@ SR 0.111
 
 Unterdrückung von bestimmten Verbrechen und Vergehen
 
-unter gebührender Berücksichtigung dessen, dass die Verbrechen der Verwendung
-von Gift oder vergifteten Waffen, der Verwendung erstickender, giftiger oder
-gleichartiger Gase sowie aller ähnlichen Flüssigkeiten, Stoffe oder Vorrichtungen
-und der Verwendung von Geschossen, die sich im Körper des Menschen leicht
 ausdehnen oder flachdrücken, beispielsweise Geschosse mit einem harten Mantel,
 der den Kern nicht ganz umschliesst oder mit Einschnitten versehen ist, als schwere
 Verstösse gegen die in einem internationalen bewaffneten Konflikt anwendbaren
@@ -94,16 +91,16 @@ verstärken, wie sich aus dem Völkergewohnheitsrecht ergibt,
 1. beschliesst, die in Anhang I dieser Resolution enthaltene Änderung des Artikels 8
 Absatz 2 Buchstabe e des Römer Statuts des Internationalen Strafgerichtshofs anzunehmen, die der Ratifikation oder Annahme bedarf und die gemäss Artikel 121
 Absatz 5 des Statuts in Kraft tritt;
-2. beschliesst, die in Anhang II dieser Resolution enthaltenen, den «Verbrechenselementen» anzufügenden relevanten Elemente anzunehmen.6
+2. beschliesst, die in Anhang II dieser Resolution enthaltenen, den «Verbrechenselementen» anzufügenden relevanten Elemente anzunehmen.5
 
-6
+5
 
 2
 
 Anhang II wird in der AS nicht publiziert. Der Text ist in seinen Originalsprachen zugänglich unter www.icc-cpi.int > Français > Assemblée des Etats Parties > Résolutions >
 Conférence de révision > RC/Res.5.
 
-Kriegsverbrechen. Römer Statut des Internationalen Strafgerichtshofs
+Kriegsverbrechen. Änd. des Römer Statuts des Internationalen Strafgerichtshofs
 
 0.312.12
 Anhang I
@@ -122,11 +119,10 @@ leicht ausdehnen oder flachdrücken, beispielsweise Geschosse mit einem harten M
 
 Unterdrückung von bestimmten Verbrechen und Vergehen
 
-Geltungsbereich am 3. Mai 20177
+Geltungsbereich am 2. Aug. 20186
 Vertragsstaaten
 
 Ratifikation
-Beitritt (B)
 
 Inkrafttreten
 
@@ -150,10 +146,13 @@ Malta
 Mauritius
 Mazedonien
 Niederlande
+Aruba
 Karibische Gebiete (Bonaire,
 Sint Eustatius und Saba)
 Norwegen
 Österreich
+Palästina
+Panama
 Polen
 Portugal
 Samoa
@@ -164,7 +163,6 @@ Slowenien
 Spanien
 Trinidad und Tobago
 Tschechische Republik*
-Uruguay
 
 26. September 2013
 28. April
@@ -181,7 +179,7 @@ Uruguay
 2016
 27. März
 2013
-30. Dezember 2015 B
+30. Dezember 2015
 3. November 2015
 20. Dezember 2013
 25. September 2014
@@ -196,6 +194,7 @@ Uruguay
 1. März
 2016
 23. September 2016
+21. Dezember 2017
 
 26. September 2014
 28. April
@@ -227,12 +226,15 @@ Uruguay
 1. März
 2017
 23. September 2017
+21. Dezember 2017
 
 23. September 2016
 10. Juni
 2013
 17. Juli
 2014
+29. Dezember 2017
+6. Dezember 2017
 25. September 2014
 11. April
 2017
@@ -246,13 +248,14 @@ Uruguay
 13. November 2012
 12. März
 2015
-26. September 2013
 
 23. September 2017
 10. Juni
 2014
 17. Juli
 2015
+29. Dezember 2018
+4. Dezember 2018
 25. September 2015
 11. April
 2018
@@ -266,29 +269,30 @@ Uruguay
 13. November 2013
 12. März
 2016
-26. September 2014
 
-7
+6
 
 4
 
-AS 2015 3833, 2016 1483 und 2017 2895. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
+AS 2015 3833, 2016 1483, 2017 2895, 2018 3007. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
+
+Kriegsverbrechen. Änd. des Römer Statuts des Internationalen Strafgerichtshofs
 
 0.312.12
-
-Kriegsverbrechen. Römer Statut des Internationalen Strafgerichtshofs
 
 Vertragsstaaten
 
 Ratifikation
-Beitritt (B)
 
 Inkrafttreten
 
+Uruguay
 Zypern
 
+26. September 2013
 25. September 2013
 
+26. September 2014
 25. September 2014
 
 * Vorbehalte und Erklärungen.
