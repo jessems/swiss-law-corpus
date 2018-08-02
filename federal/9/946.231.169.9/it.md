@@ -4,8 +4,8 @@ sr: "946.231.169.9"
 eli: "https://fedlex.data.admin.ch/eli/cc/2015/532"
 title: "Ordinanza del 12 agosto 2015 che istituisce provvedimenti nei confronti della Repubblica del Sudan del Sud"
 lang: "it"
-version: "2018-03-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/532/20180328/it/pdf-a/fedlex-data-admin-ch-eli-cc-2015-532-20180328-it-pdf-a.pdf"
+version: "2018-08-03"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/532/20180803/it/pdf-a/fedlex-data-admin-ch-eli-cc-2015-532-20180803-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ della Repubblica del Sudan del Sud
 
 946.231.169.9
 
-del 12 agosto 2015 (Stato 28 marzo 2018)
+del 12 agosto 2015 (Stato 3 agosto 2018)
 
 Il Consiglio federale svizzero,
 visto l’articolo 2 della legge del 22 marzo 20021 sugli embarghi (LEmb),
@@ -375,12 +375,13 @@ soggette alle sanzioni finanziariee.
 
 16
 
-Introdotto dal n. II cpv. 2 dell’O del 28 mar. 2018, in vigore dalle ore 18.00 del 28 mar.
-2018 (RU 2018 1213). L’all. non è pubblicato nella RU. È possibile ordinare il contenuto
-dell’allegato presso il settore Sanzioni della SECO, Holzikofenweg 36, 3003 Berna
-oppure consultarlo al seguente indirizzo Internet: www.seco.admin.ch > Politica esterna e
-cooperazione economica > Relazioni economiche > Controlli all’esportazione e sanzioni
-> Sanzioni/Embarghi > Sanzioni della Svizzera.
+Introdotto dal n. II cpv. 2 dell’O del 28 mar. 2018 (RU 2018 1213). Aggiornato dal n. I
+dell’O del DFEFR del 2 ago. 2018, in vigore dal 3 ago. 2018 alle ore 18.00 (RU 2018
+2847). Il testo dell’all. non è pubblicato nella RU. È possibile ordinarne il contenuto
+presso il settore Sanzioni della SECO, Holzikofenweg 36, 3003 Berna oppure consultarlo
+al seguente indirizzo Internet: www.seco.admin.ch > Politica esterna e cooperazione
+economica > Relazioni economiche > Controlli all’esportazione e sanzioni >
+Sanzioni/Embarghi > Sanzioni della Svizzera.
 
 7
 
