@@ -4,8 +4,8 @@ sr: "946.231.169.9"
 eli: "https://fedlex.data.admin.ch/eli/cc/2015/532"
 title: "Ordonnance du 12 août 2015 instituant des mesures à l'encontre de la République du Soudan du Sud"
 lang: "fr"
-version: "2018-03-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/532/20180328/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2015-532-20180328-fr-pdf-a.pdf"
+version: "2018-08-03"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/532/20180803/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2015-532-20180803-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ la République du Soudan du Sud
 
 946.231.169.9
 
-du 12 août 2015 (Etat le 28 mars 2018)
+du 12 août 2015 (Etat le 3 août 2018)
 
 Le Conseil fédéral suisse,
 vu l’art. 2 de la loi du 22 mars 2002 sur les embargos (LEmb)1,
@@ -403,7 +403,9 @@ par les sanctions financières
 
 8
 
-Introduite par le ch. II al. 2 de l’O du 28 mars 2018, en vigueur depuis le 28 mars 2018
-à 18h00 (RO 2018 1213). Le texte de l’annexe n’est pas publié au RO. Il peut être commandé au SECO, secteur Sanctions, Holzikofenweg 36, 3003 Berne ou consulté sur
-www.seco.admin.ch > Economie extérieure et Coopération économique > Contrôles à
-l’exportation et sanctions > Sanctions / Embargos > Sanctions de la Suisse.
+Introduite par le ch. II al. 2 de l’O du 28 mars 2018 (RO 2018 1213). Mise à jour selon le
+n. I de l’O du DATEC du 2 aout 2018, en vigueur depuis le 3 août 2018 à 18 heures (RO
+2018 2847). Le texte de l’annexe n'est pas publié au RO. Il peut être commandé au SECO,
+secteur Sanctions, Holzikofenweg 36, 3003 Berne ou consulté sur www.seco.admin.ch >
+Economie extérieure et Coopération économique > Relations économiques > Contrôles à
+l’exportation et sanction > Sanctions/Embargos > Sanctions de la Suisse.
