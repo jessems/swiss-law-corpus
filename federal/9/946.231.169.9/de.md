@@ -4,15 +4,15 @@ sr: "946.231.169.9"
 eli: "https://fedlex.data.admin.ch/eli/cc/2015/532"
 title: "Verordnung vom 12. August 2015 über Massnahmen gegenüber der Republik Südsudan"
 lang: "de"
-version: "2018-03-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/532/20180328/de/pdf-a/fedlex-data-admin-ch-eli-cc-2015-532-20180328-de-pdf-a.pdf"
+version: "2018-08-03"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/532/20180803/de/pdf-a/fedlex-data-admin-ch-eli-cc-2015-532-20180803-de-pdf-a.pdf"
 format: "pdf"
 ---
 
 946.231.169.9
 Verordnung
 über Massnahmen gegenüber der Republik Südsudan
-vom 12. August 2015 (Stand am 28. März 2018)
+vom 12. August 2015 (Stand am 3. August 2018)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 2 des Embargogesetzes vom 22. März 20021 (EmbG),
@@ -335,7 +335,7 @@ Eingefügt durch Ziff. I der V vom 28. März 2018, in Kraft seit 28. März 2018 
 
 Aussenhandel
 
-Anhang13
+Anhang 113
 (Art. 2 Abs. 1 Bst. a, Art. 4 Abs. 1 und 2 sowie Art. 8 und 8a)
 
 Natürliche Personen, gegen die sich die Finanzsanktionen und
@@ -383,9 +383,10 @@ Organisationen, gegen die sich die Finanzsanktionen richten
 
 16
 
-Eingefügt durch Ziff. II Abs. 2 der V vom 28. März 2018, in Kraft seit 28. März 2018
-um 18 Uhr (AS 2018 1213). Dieser Anhang wird in der AS nicht veröffentlicht. Der Inhalt des Anhangs kann beim SECO, Ressort Sanktionen, Holzikofenweg 36, 3003 Bern,
-bestellt werden oder unter www.seco.admin.ch > Aussenwirtschaft & Wirtschaftliche Zusammenarbeit > Wirtschaftsbeziehungen > Exportkontrollen und Sanktionen > Sanktionen/Embargos > Sanktionsmassnahmen eingesehen werden.
+Eingefügt durch Ziff. II Abs. 2 der V vom 28. März 2018 (AS 2018 1213). Bereinigt
+gemäss Ziff. I der V des UVEK vom 2. Aug. 2018, in Kraft seit 3. Aug. 2018 um 18 Uhr
+(AS 2018 2847). Dieser Anhang wird in der AS nicht veröffentlicht. Der Inhalt des Anhangs kann beim SECO, Ressort Sanktionen, Holzikofenweg 36, 3003 Bern, bestellt werden oder unter www.seco.admin.ch > Aussenwirtschaft & Wirtschaftliche Zusammenarbeit > Wirtschaftsbeziehungen > Exportkontrollen und Sanktionen >
+Sanktionen/Embargos > Sanktionsmassnahmen eingesehen werden.
 
 7
 
