@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/845"
 title: "Ordonnance du DFI du 18 novembre 2015 réglant les échanges d'importation, de transit et d'exportation d'animaux et de produits animaux avec les pays tiers (OITE-PT-DFI)"
 short: "OITE-PT-DFI"
 lang: "fr"
-version: "2018-07-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20180730/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20180730-fr-pdf-a.pdf"
+version: "2018-08-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20180804/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20180804-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ réglant les échanges d’importation, de transit
 et d’exportation d’animaux et de produits animaux
 avec les pays tiers
 (OITE-PT-DFI)
-du 18 novembre 2015 (Etat le 30 juillet 2018)
+du 18 novembre 2015 (Etat le 4 août 2018)
 
 Le Département fédéral de l’intérieur (DFI),
 vu les art. 5, al. 2 et 3, 8, al. 3, 13, al. 1, 15, al. 1, 20, al. 2, 21, al. 3, 30, al. 2,
@@ -265,12 +265,13 @@ du 14 janv. 2016 (RO 2016 55), du 30 mars 2016 (RO 2016 1045), du 27 mai 2016
 (RO 2016 1661), du 11 oct. 2016 (RO 2016 3437), du 13 oct. 2016 (RO 2016 3441),
 du 3 nov. 2016 (RO 2016 3701), du 31 oct. 2016 (RO 2016 3697), du 4 janv. 2017
 (RO 2017 107), du 30 janv. 2017 (RO 2017 471), du 9 mars 2017 (RO 2017 703),
-du 24 mars 2017 (RO 2017 1679), du 27 juin 2017 (RO 2017 3635), du 8 août 2017 (RO
-2017 3969), du 16 août 2017 (RO 2017 4039), du 28 nov. 2017 (RO 2017 6511), du 27
-nov. 2017 (RO 2017 6507), du 29 déc. 2017 (RO 2018 1), du 8 févr. 2018 (RO 2018
-557), du 20 fév. 2018 (RO 2018 861), du 22 fév. 2018 (RO 2018 867), du 7 mars 2018
-(RO 2018 997), du 24 avr. 2018 (RO 2018 1659), du 16 mai 2018 (RO 2018 1863) et du
-25 juil. 2018, en vigueur depuis le 30 juil. 2018 (RO 2018 2793).
+du 24 mars 2017 (RO 2017 1679), du 27 juin 2017 (RO 2017 3635), du 8 août 2017
+(RO 2017 3969), du 16 août 2017 (RO 2017 4039), du 28 nov. 2017 (RO 2017 6511),
+du 27 nov. 2017 (RO 2017 6507), du 29 déc. 2017 (RO 2018 1), du 8 févr. 2018
+(RO 2018 557), du 20 fév. 2018 (RO 2018 861), du 22 fév. 2018 (RO 2018 867),
+du 7 mars 2018 (RO 2018 997), du 24 avr. 2018 (RO 2018 1659), du 16 mai 2018
+(RO 2018 1863), du 25 juil. 2018 (RO 2018 2793) et du 2 août 2018, en vigueur depuis le
+4 août 2018 (RO 2018 2841).
 
 4
 
@@ -715,8 +716,7 @@ que les règles en matière de certification vétérinaire, JO L 226 du
 2008/866/CE
 
 Décision 2008/866/CE de la Commission du 12 novembre 2008
-concernant des mesures d’urgence suspendant l’importation de
-certains mollusques bivalves destinés à la consommation humaine en
+concernant des mesures d’urgence suspendant l’importation de certains mollusques bivalves destinés à la consommation humaine en
 provenance du Pérou, JO L 307 du 18.11.2008, p. 9; modifiée en
 dernier lieu par la décision d’exécution (UE) 2017/1840, JO L 261 du
 11.10.2017, p. 24.
@@ -884,7 +884,7 @@ Décision 2011/163/UE de la Commission du 16 mars 2011 relative
 à l’approbation des plans soumis par les pays tiers conformément
 à l’art. 29 de la directive 96/23/CE du Conseil, JO L 70 du 17.3.2011,
 p. 40; modifiée en dernier lieu par la décision d’exécution (UE)
-2018/233, JO L 45 du 17.2.2018, p. 33.
+2018/1067, JO L 192 du 30.7.2018, p. 36.
 
 66. Décision
 d’exécution
@@ -1229,9 +1229,7 @@ Produits animaux emportés dans le trafic voyageurs
 I. Il est interdit d’importer ou de transiter:
 a.
 
-des sous-produits animaux soumis au contrôle vétérinaire de frontière
-conformément à l’art. 6, à l’exception des denrées alimentaires spéciales
-requises pour des raisons médicales pour animaux visées au ch. III, ch. 1, et
+des sous-produits animaux soumis au contrôle vétérinaire de frontière conformément à l’art. 6, à l’exception des denrées alimentaires spéciales requises pour des raisons médicales pour animaux visées au ch. III, ch. 1, et
 
 b.
 
@@ -1322,9 +1320,7 @@ Tous
 Extraits de malt et préparations alimentaires
 de farines, gruaux, semoules, amidons, fécules
 ou extraits de malt
-Pâtes alimentaires, telles que spaghetti,
-macaroni, nouilles, lasagnes, gnocchi,
-ravioli ou cannelloni; couscous
+Pâtes alimentaires, telles que spaghetti, macaroni, nouilles, lasagnes, gnocchi, ravioli ou cannelloni; couscous
 
 Uniquement les préparations contenant de la
 viande, des produits à
@@ -1347,21 +1343,39 @@ Position tarifaire
 
 Nom
 
-Champ d’application
-
 13. ex-1905.90
 
-Pains et autres produits de boulangerie
-ordinaire, produits de la pâtisserie, de la
-biscuiterie et autres produits de boulangerie;
-hosties, cachets vides des types utilisés pour
-médicaments, pains à cacheter, pâtes séchées
-de farine, d’amidon ou de fécule en feuilles et
-produits similaires
+Pains et autres produits de boulangerie ordiUniquement les prépanaire, produits de la pâtisserie, de la biscuiterie
+rations contenant de la
+et autres produits de boulangerie; hosties, caviande, des produits à
+chets vides des types utilisés pour médicaments, base de viande, du lait
+pains à cacheter, pâtes séchées de farine, d’amidonou des produits laitiers
+ou de fécule en feuilles et produits similaires
 Légumes préparés ou conservés autrement
-qu’au vinaigre ou à l’acide acétique
-
+Uniquement les prépaqu’au vinaigre ou à l’acide acétique
+rations contenant de la
+viande, des produits à
+base de viande, du lait
+ou des produits laitiers
+Préparations pour sauces et sauces préparées;
+Uniquement les prépacondiments et assaisonnements, composés
+rations contenant de la
+viande, des produits à
+base de viande, du lait
+ou des produits laitiers
+Préparations pour soupes, potages ou bouillons; Uniquement les prépasoupes, potages ou bouillons préparés; prépara- rations contenant de la
+tions alimentaires composites homogénéisées
+viande, des produits à
+base de viande, du lait
+ou des produits laitiers
+Glaces de consommation
 Uniquement les préparations contenant de la
+viande, des produits à
+base de viande, du lait
+ou des produits laitiers
+Préparations alimentaires non dénommées ni
+Uniquement les prépacomprises ailleurs
+rations contenant de la
 viande, des produits à
 base de viande, du lait
 ou des produits laitiers
@@ -1371,43 +1385,13 @@ ex-2005
 
 15. ex-2103
 
-Préparations pour sauces et sauces préparées;
-condiments et assaisonnements, composés
-
 16. ex-2104
-
-Préparations pour soupes, potages ou bouillons;
-soupes, potages ou bouillons préparés; préparations alimentaires composites homogénéisées
 
 17. ex-2105
 
-Glaces de consommation
-
 18. ex-2106
 
-Préparations alimentaires non dénommées ni
-comprises ailleurs
-
-Uniquement les préparations contenant de la
-viande, des produits à
-base de viande, du lait
-ou des produits laitiers
-Uniquement les préparations contenant de la
-viande, des produits à
-base de viande, du lait
-ou des produits laitiers
-Uniquement les préparations contenant de la
-viande, des produits à
-base de viande, du lait
-ou des produits laitiers
-Uniquement les préparations contenant de la
-viande, des produits à
-base de viande, du lait
-ou des produits laitiers
-Uniquement les préparations contenant de la
-viande, des produits à
-base de viande, du lait
-ou des produits laitiers
+Champ d’application
 
 II. Peuvent être importés en Suisse ou peuvent transiter par celle-ci sans restrictions:
 a.
@@ -1439,8 +1423,7 @@ Production agricole
 
 autres denrées alimentaires composées, à condition qu’elles:
 – ne contiennent ni viande, ni produits à base de viande, ni lait, ni produits laitiers;
-– comportent une part d’ovoproduits ou de produits à base de poisson
-inférieure à 50 %.
+– comportent une part d’ovoproduits ou de produits à base de poisson inférieure à 50 %.
 
 III. Les produits animaux suivants ne peuvent être importés en Suisse ou transiter
 par celle-ci que dans les quantités mentionnées ci-après:
@@ -1448,38 +1431,25 @@ Produits
 
 Provenance
 
-Conditions
-
 1. Lait en poudre pour nourrissons,
-aliments pour nourrissons et denrées
+Iles Féroé, Groenaliments pour nourrissons et denrées land
 alimentaires spéciales requises pour
-des raisons médicales pour l’homme
+des raisons médicales pour l’homme autres pays tiers
 ou l’animal, à condition:
 – que les produits se conservent à
 température ambiante;
-– qu’il s’agisse de produits
-conditionnés de marque déposée
-destinés à la vente directe au
-consommateur final, et
+– qu’il s’agisse de produits conditionnés de marque déposée destinés à la vente directe au consommateur final, et
 – que le conditionnement soit intact,
 à moins que le produit ne soit en
 cours d’utilisation.
 2. Poissons frais éviscérés et produits
+Iles Féroé
 à base de poisson.
-
-Iles Féroé, Groenland
-
-au maximum 10 kg
-par personne ou par animal
-pris avec soi
-au maximum 2 kg
-par personne ou par animal
-pris avec soi
+tous les pays tiers
 
 3. Denrées alimentaires non mentionnées sous les ch. I, II ou III, ch. 1
 et 2, telles qu’œufs, miel, cuisses
-de grenouilles gélatine, escargots
-terrestres (morts), insectes (morts)
+de grenouilles gélatine, escargots terrestres (morts), insectes (morts)
 ou collagène.
 4. Denrées alimentaires mentionnées
 sous le ch. I, let. b, et sous-produits
@@ -1488,15 +1458,19 @@ des animaux de compagnie.
 
 20
 
-autres pays tiers
-
-Iles Féroé
-tous les pays tiers
-
 Iles Féroé, Groenland
 autres pays tiers
 
 Iles Féroé, Groenland
+
+Conditions
+
+au maximum 10 kg
+par personne ou par animal
+pris avec soi
+au maximum 2 kg
+par personne ou par animal
+pris avec soi
 
 sans limitation de poids
 au maximum 20 kg

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/845"
 title: "Ordinanza del DFI del 18 novembre 2015 concernente l'importazione, il transito e l'esportazione di animali e prodotti animali nel traffico con Paesi terzi (OITE-PT-DFI)"
 short: "OITE-PT-DFI"
 lang: "it"
-version: "2018-07-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20180730/it/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20180730-it-pdf-a.pdf"
+version: "2018-08-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20180804/it/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20180804-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza del DFI
 concernente l’importazione, il transito e l’esportazione
 di animali e prodotti animali nel traffico con Paesi terzi
 (OITE-PT-DFI)
-del 18 novembre 2015 (Stato 30 luglio 2018)
+del 18 novembre 2015 (Stato 4 agosto 2018)
 
 Il Dipartimento federale dell’interno (DFI),
 visti gli articoli 5 capoversi 2 e 3, 8 capoverso 3, 13 capoverso 1, 15 capoverso 1,
@@ -261,8 +261,8 @@ nov. 2016 (RU 2016 3701), del 31 ott. 2016 (RU 2016 3697), del 4 gen. 2017 (RU 2
 16 ago. 2017 (RU 2017 4039), del 28 nov. 2017 (RU 2017 6511), del 27 nov. 2017 (RU
 2017 6507), del 29 dic. 2017 (RU 2018 1), dell’8 feb. 2018 (RU 2018 557), del 20 feb.
 2018 (RU 2018 861), del 22 feb. 2018 (RU 2018 867), del 7 mar. 2018 (RU 2018 997),
-del 24 apr. 2018 (RU 2018 1659), del 16 mag. 2018 (RU 2018 1863) e del 25 lug. 2018,
-in vigore dal 30 lug. 2018 (RU 2018 2793).
+del 24 apr. 2018 (RU 2018 1659), del 16 mag. 2018 (RU 2018 1863), del 25 lug. 2018
+(RU 2018 2793) e del 2 ago. 2018, in vigore dal 4 ago. 2018 (RU 2018 2841).
 
 4
 
@@ -435,10 +435,15 @@ di Macedonia e dalla Serbia e Montenegro, versione di GU L 321 del
 Importazione, transito ed esportazione di animali
 e prodotti animali nel traffico con Paesi terzi. O del DFI
 
+916.443.106
+
+Atto normativo di base UE
+
+Titolo e data di pubblicazione dell’atto normativo di base nonché atti modificatori con
+date di pubblicazione
+
 24. Decisione
 2004/211/CE
-
-916.443.106
 
 Decisione 2004/211/CE della Commissione, del 6 gennaio 2004, che
 stabilisce l’elenco dei paesi terzi e delle parti di territorio dei paesi
@@ -493,6 +498,18 @@ correlate che modifica le direttive 64/432/CEE e 93/119/CE e il
 regolamento (CE) n. 1255/97, versione della GU L 3 del 5.1.2005,
 pag. 1.
 31. ...
+
+7
+
+916.443.106
+
+Produzione agricola
+
+Atto normativo di base UE
+
+Titolo e data di pubblicazione dell’atto normativo di base nonché atti modificatori con
+date di pubblicazione
+
 32. Decisione
 2005/290/CE
 
@@ -502,17 +519,6 @@ specie bovina e di carni fresche della specie porcina provenienti dal
 Canada e recante modifica della decisione 2004/639/CE; pag. 34;
 modificato da ultimo dalla decisione di esecuzione 2011/630/UE,
 GU L 247 del 24.9.2011, pag. 32.
-
-7
-
-916.443.106
-
-Atto normativo di base UE
-
-Produzione agricola
-
-Titolo e data di pubblicazione dell’atto normativo di base nonché atti modificatori con
-date di pubblicazione
 
 33. Regolamento (CE) Regolamento (CE) n. 2073/2005 della Commissione, del 15 novembre
 n. 2073/2005
@@ -572,16 +578,6 @@ malattie, GU L 328 del 24.11.2006, pag. 14; modificata da ultimo
 dalla direttiva di esecuzione 2014/22/UE, GU L 44 del 14.2.2014,
 pag. 45.
 
-40. Decisione
-2006/766/CE
-
-Decisione 2006/766/CE della Commissione, del 6 novembre 2006,
-che stabilisce gli elenchi dei paesi terzi e dei territori da cui sono
-autorizzate le importazioni di molluschi bivalvi, echinodermi, tunicati,
-gasteropodi marini e prodotti della pesca, GU L 320 del 18.11.2006,
-pag. 53; modificata da ultimo dalla decisione di esecuzione (UE)
-2017/1089, GU L 156 del 20.6.2017, pag. 34.
-
 8
 
 Importazione, transito ed esportazione di animali
@@ -593,6 +589,16 @@ Atto normativo di base UE
 
 Titolo e data di pubblicazione dell’atto normativo di base nonché atti modificatori con
 date di pubblicazione
+
+40. Decisione
+2006/766/CE
+
+Decisione 2006/766/CE della Commissione, del 6 novembre 2006,
+che stabilisce gli elenchi dei paesi terzi e dei territori da cui sono
+autorizzate le importazioni di molluschi bivalvi, echinodermi, tunicati,
+gasteropodi marini e prodotti della pesca, GU L 320 del 18.11.2006,
+pag. 53; modificata da ultimo dalla decisione di esecuzione (UE)
+2017/1089, GU L 156 del 20.6.2017, pag. 34.
 
 41. Decisione
 2007/25/CE
@@ -655,6 +661,17 @@ Decisione 2008/698/CE della Commissione, dell’8 agosto 2008,
 relativa all’ammissione temporanea e alle importazioni nella Comunità di cavalli registrati in provenienza dal Sudafrica, versione della GU
 L 235 del 2.9.2008, pag. 16.
 
+9
+
+916.443.106
+
+Atto normativo di base UE
+
+Produzione agricola
+
+Titolo e data di pubblicazione dell’atto normativo di base nonché atti modificatori con
+date di pubblicazione
+
 49. Regolamento (CE) Regolamento (CE) n. 798/2008 della Commissione,
 n. 798/2008
 dell’8 agosto 2008, che istituisce un elenco di paesi terzi, loro territori,
@@ -662,13 +679,6 @@ zone o compartimenti da cui sono consentiti le importazioni e il
 transito nella Comunità di pollame e prodotti a base di pollame e che
 definisce le condizioni di certificazione veterinaria, GU L 226 del
 23.8.2008, pag. 1; modificato da ultimo dal regolamento di esecuzione (UE) 2017/1414, GU L 203 del 4.8.2017, pag. 4.
-
-9
-
-916.443.106
-
-Produzione agricola
-
 50. Decisione
 2008/866/CE
 
@@ -718,22 +728,13 @@ sui sottoprodotti di origine animale), GU L 300 del 14.11.2009, pag.
 56. Direttiva
 2009/156/CE
 
+10
+
 Direttiva 2009/156/CE del Consiglio, del 30 novembre 2009, relativa
 alle condizioni di polizia sanitaria che disciplinano i movimenti di
 equidi e le importazioni di equidi in provenienza dai paesi terzi,
 GU L 192 del 23.7.2010, pag. 1; modificata da ultimo dalla decisione
 di esecuzione (UE) 2016/1840, GU L 280 del 18.10.2016, pag. 33.
-
-57. Direttiva
-2009/158/CE
-
-Direttiva 2009/158/CE del Consiglio, del 30 novembre 2009, relativa
-alle norme di polizia sanitaria per gli scambi intracomunitari e le
-importazioni in provenienza dai paesi terzi di pollame e uova da cova,
-GU L 343 del 22.12.2009, pag. 74; modificata da ultimo dalla decisione di esecuzione 2011/879/UE, GU L 343 del 23.12.2011,
-pag. 105.
-
-10
 
 Importazione, transito ed esportazione di animali
 e prodotti animali nel traffico con Paesi terzi. O del DFI
@@ -744,6 +745,15 @@ Atto normativo di base UE
 
 Titolo e data di pubblicazione dell’atto normativo di base nonché atti modificatori con
 date di pubblicazione
+
+57. Direttiva
+2009/158/CE
+
+Direttiva 2009/158/CE del Consiglio, del 30 novembre 2009, relativa
+alle norme di polizia sanitaria per gli scambi intracomunitari e le
+importazioni in provenienza dai paesi terzi di pollame e uova da cova,
+GU L 343 del 22.12.2009, pag. 74; modificata da ultimo dalla decisione di esecuzione 2011/879/UE, GU L 343 del 23.12.2011,
+pag. 105.
 
 58. Decisione
 2010/57/UE
@@ -805,14 +815,6 @@ del Consiglio per quanto riguarda taluni campioni e articoli non
 sottoposti a controlli veterinari alla frontiera, GU L 54 del 26.2.2011,
 pag. 1, modificato da ultimo dal regolamento (UE) 2017/893,
 GU L 138 del 25.5.2017, pag. 92.
-65. Decisione
-2011/163/UE
-
-Decisione 2011/163/UE della Commissione, del 16 marzo 2011,
-relativa all’approvazione dei piani presentati da paesi terzi a norma
-dell’articolo 29 della direttiva 96/23/CE del Consiglio, GU L 70 del
-17.3.2011, pag. 40; modificata da ultimo dalla decisione di esecuzione
-(UE) 2018/233, GU L 45 del 17.2.2018, pag. 33.
 
 11
 
@@ -824,6 +826,15 @@ Atto normativo di base UE
 
 Titolo e data di pubblicazione dell’atto normativo di base nonché atti modificatori con
 date di pubblicazione
+
+65. Decisione
+2011/163/UE
+
+Decisione 2011/163/UE della Commissione, del 16 marzo 2011,
+relativa all’approvazione dei piani presentati da paesi terzi a norma
+dell’articolo 29 della direttiva 96/23/CE del Consiglio, GU L 70 del
+17.3.2011, pag. 40; modificata da ultimo dalla decisione di esecuzione
+(UE) 2018/1067, GU L 192 del 30.7.2018, pag. 36.
 
 66. Decisione di
 esecuzione
@@ -893,19 +904,6 @@ importazioni a tutela della loro indennità da tale malattia, GU L 273
 del 15.10.2013, pag. 38; modificata da ultimo dalla decisione di
 esecuzione (UE) 2015/266, GU L 45 del 19.2.2015, pag. 16.
 
-73. Decisione di
-esecuzione
-2013/519/UE
-
-Decisione di esecuzione 2013/519/UE della Commissione, del
-21 ottobre 2013, che stabilisce l’elenco dei territori e dei paesi terzi da
-cui sono autorizzate le importazioni di cani, gatti e furetti e i modelli
-di certificati sanitari per tali importazioni, GU L 281 del 23.10.2013,
-pag. 20; modificata da ultimo dalla decisione di esecuzione (UE)
-2017/98, GU L 16 del 20.01.2017, pag. 37.
-
-74. a 77 ...
-
 12
 
 Importazione, transito ed esportazione di animali
@@ -918,6 +916,18 @@ Atto normativo di base UE
 Titolo e data di pubblicazione dell’atto normativo di base nonché atti modificatori con
 date di pubblicazione
 
+73. Decisione di
+esecuzione
+2013/519/UE
+
+Decisione di esecuzione 2013/519/UE della Commissione, del
+21 ottobre 2013, che stabilisce l’elenco dei territori e dei paesi terzi da
+cui sono autorizzate le importazioni di cani, gatti e furetti e i modelli
+di certificati sanitari per tali importazioni, GU L 281 del 23.10.2013,
+pag. 20; modificata da ultimo dalla decisione di esecuzione (UE)
+2017/98, GU L 16 del 20.01.2017, pag. 37.
+
+74. a 77 ...
 78. Regolamento di
 esecuzione (UE)
 2015/262
@@ -981,16 +991,6 @@ Decisione di esecuzione (UE) 2017/675 della Commissione, del
 nell’Unione del virus dell’afta epizootica dall’Algeria, GU L 97
 dell’8.4.2017, pag. 31; modificata da ultimo dalla decisione di esecuzione (UE) 2018/489; GU L 81 del 23.3.2018, pag. 20
 
-85. Decisione di
-esecuzione (UE)
-2017/2181
-
-Decisione di esecuzione (UE) 2017/2181 della Commissione, del
-21 novembre 2017, che modifica la decisione di esecuzione (UE)
-2016/1918 relativa a talune misure di salvaguardia per la malattia
-del dimagrimento cronico, versione della GU L 307 del 23.11.2017,
-pag. 58.
-
 13
 
 916.443.106
@@ -1001,6 +1001,16 @@ Atto normativo di base UE
 
 Titolo e data di pubblicazione dell’atto normativo di base nonché atti modificatori con
 date di pubblicazione
+
+85. Decisione di
+esecuzione (UE)
+2017/2181
+
+Decisione di esecuzione (UE) 2017/2181 della Commissione, del
+21 novembre 2017, che modifica la decisione di esecuzione (UE)
+2016/1918 relativa a talune misure di salvaguardia per la malattia
+del dimagrimento cronico, versione della GU L 307 del 23.11.2017,
+pag. 58.
 
 86. Decisione di
 esecuzione (UE)
