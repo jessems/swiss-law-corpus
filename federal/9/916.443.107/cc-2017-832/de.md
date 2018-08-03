@@ -4,8 +4,8 @@ sr: "916.443.107"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/832"
 title: "Verordnung des BLV vom 18. Dezember 2017 über Massnahmen gegen die Verschleppung der Afrikanischen Schweinepest im Verkehr mit den Mitgliedstaaten der Europäischen Union, Island und Norwegen"
 lang: "de"
-version: "2018-07-27"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/832/20180727/de/pdf-a/fedlex-data-admin-ch-eli-cc-2017-832-20180727-de-pdf-a.pdf"
+version: "2018-08-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/832/20180804/de/pdf-a/fedlex-data-admin-ch-eli-cc-2017-832-20180804-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Verordnung des BLV
 über Massnahmen gegen die Verschleppung der
 Afrikanischen Schweinepest im Verkehr mit den Mitgliedstaaten der Europäischen Union, Island und Norwegen1
-vom 18. Dezember 2017 (Stand am 27. Juli 2018)
+vom 18. Dezember 2017 (Stand am 4. August 2018)
 
 Das Bundesamt für Lebensmittelsicherheit und Veterinärwesen (BLV),
 gestützt auf Artikel 24 Absatz 3 Buchstabe a des Tierseuchengesetzes
@@ -221,27 +221,27 @@ Durchführungsbeschluss Durchführungsbeschluss 2014/709/EU der Kommission vom
 Bekämpfung der Afrikanischen Schweinepest in bestimmten
 Mitgliedstaaten und zur Aufhebung des Durchführungsbeschlusses
 2014/178/EU, ABl. L 295 vom 11.10.2014, S. 63; zuletzt geändert
-durch Durchführungsbeschluss (EU) 2018/1036, ABl. L 185 vom
-23.7.2018, S. 29.
+durch Durchführungsbeschluss (EU) 2018/1068, ABl. L 192 vom
+30.7.2018, S. 43.
 
 Im Anhang des obengenannten Durchführungsbeschlusses werden bestimmte Gebiete von betroffenen Mitgliedstaaten entsprechend dem Risiko der Verschleppung des
 Virus der Afrikanischen Schweinepest in die folgenden vier Teile eingeteilt:
 Teil I
 
 Gebiet geregelt aufgrund des Risikos, das von einem nahegelegenen
-Gebiet mit infizierter Wildschweinpopulation (Teil II) ausgeht
+Gebiet mit infizierter Wildschweinpopulation (Teil II) ausgeht.
 
 Teil II
 
-Gebiet geregelt aufgrund der infizierten Wildschweinpopulation
+Gebiet geregelt aufgrund der infizierten Wildschweinpopulation.
 
 Teil III
 
-Gebiet geregelt aufgrund von infizierten Schweinehaltungen und infizierter Wildschweinpopulation, bei instabiler epidemiologischer Lage
+Gebiet geregelt aufgrund von infizierten Schweinehaltungen und infizierter Wildschweinpopulation, bei instabiler epidemiologischer Lage.
 
 Teil IV
 
-Gebiet geregelt aufgrund von infizierten Schweinehaltungen und infizierter Wildschweinpopulation, bei endemischer Situation
+Gebiet geregelt aufgrund von infizierten Schweinehaltungen und infizierter Wildschweinpopulation, bei endemischer Situation.
 
 Mitgliedstaaten mit Gebieten in Teil I
 In folgenden Mitgliedstaaten der EU bestehen Gebiete nach dem Anhang Teil I des
@@ -255,8 +255,8 @@ Polen
 4
 
 Fassung gemäss Ziff. I der V des BLV vom 12. Juli 2018 (AS 2018 2575). Bereinigt
-gemäss Ziff. I der V des BLV vom 25. Juli 2018, in Kraft seit 27. Juli 2018
-(AS 2018 2795).
+gemäss Ziff. I der V des BLV vom 2. Aug. 2018, in Kraft seit 4. Aug. 2018
+(AS 2018 2843).
 
 Massnahmen gegen die Verschleppung der Afrikanischen Schweinepest
 im Verkehr mit den Mitgliedstaaten der EU, Island und Norwegen. V des BLV
