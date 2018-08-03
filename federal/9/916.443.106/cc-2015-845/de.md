@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/845"
 title: "Verordnung des EDI vom 18. November 2015 über die Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten im Verkehr mit Drittstaaten (EDAV-DS-EDI)"
 short: "EDAV-DS-EDI"
 lang: "de"
-version: "2018-07-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20180730/de/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20180730-de-pdf-a.pdf"
+version: "2018-08-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20180804/de/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20180804-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Verordnung des EDI
 über die Ein-, Durch- und Ausfuhr von Tieren und
 Tierprodukten im Verkehr mit Drittstaaten
 (EDAV-DS-EDI)
-vom 18. November 2015 (Stand am 30. Juli 2018)
+vom 18. November 2015 (Stand am 4. August 2018)
 
 Das Eidgenössische Departement des Innern (EDI),
 gestützt auf die Artikel 5 Absätze 2 und 3, 8 Absatz 3, 13 Absatz 1, 15 Absatz 1,
@@ -264,8 +264,8 @@ vom 24. März 2017 (AS 2017 1679), vom 27. Juni 2017 (AS 2017 3635), vom
 (AS 2017 6511), vom 27. Nov. 2017 (AS 2017 6507), vom 29. Dez. 2017 (AS 2018 1),
 vom 8. Febr. 2018 (AS 2018 557), vom 20. Febr. 2018 (AS 2018 861), vom
 22. Febr. 2018 (AS 2018 867), vom 7. März 2018 (AS 2018 997), vom 24. April 2018
-(AS 2018 1659), vom 16. Mai 2018 (AS 2018 1863) und vom 25. Juli 2018, in Kraft seit
-30. Juli 2018 (AS 2018 2793).
+(AS 2018 1659), vom 16. Mai 2018 (AS 2018 1863), vom 25. Juli 2018 (AS 2018 2793)
+und vom 2. Aug. 2018, in Kraft seit 4. Aug. 2018 (AS 2018 2841).
 
 4
 
@@ -890,8 +890,8 @@ vom 26.2.2011, S. 1; zuletzt geändert durch Verordnung (EU)
 Beschluss 2011/163/EU der Kommission vom 16. März 2011 zur
 Genehmigung der von Drittländern gemäss Artikel 29 der Richtlinie
 96/23/EG des Rates vorgelegten Pläne, ABl. L 70 vom 17.3.2011,
-S. 40; zuletzt geändert durch Durchführungsbeschluss (EU) 2018/233,
-ABl. L 45 vom 17.2.2018, S. 33.
+S. 40; zuletzt geändert durch Durchführungsbeschluss (EU)
+2018/1067, ABl. L 192 vom 30.7.2018, S. 36.
 
 66. Durchführungsbeschluss
 2011/630/EU
