@@ -4,12 +4,12 @@ sr: "0.822.724.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/253"
 title: "Übereinkommen Nr. 144 vom 21. Juni 1976 über dreigliedrige Beratungen zur Förderung der Durchführung internationaler Arbeitsnormen"
 lang: "de"
-version: "2015-08-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/253/20150805/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-253-20150805-de-pdf-a.pdf"
+version: "2018-08-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/253/20180808/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-253-20180808-de-pdf-a.pdf"
 format: "pdf"
 ---
 
-Übersetzung1
+Übersetzung
 
 0.822.724.4
 
@@ -17,19 +17,19 @@ format: "pdf"
 über dreigliedrige Beratungen zur Förderung
 der Durchführung internationaler Arbeitsnormen
 Abgeschlossen in Genf am 21. Juni 1976
-Von der Bundesversammlung genehmigt am 9. März 20002
+Von der Bundesversammlung genehmigt am 9. März 20001
 Ratifikationsurkunde von der Schweiz hinterlegt am 28. Juni 2000
 In Kraft getreten für die Schweiz am 28. Juni 2001
 
-(Stand am 5. August 2015)
+(Stand am 8. August 2018)
 
 Die Allgemeine Konferenz der Internationalen Arbeitsorganisation,
 Die vom Verwaltungsrat des Internationalen Arbeitsamtes nach Genf einberufen
 wurde und am 2. Juni 1976 zu ihrer einundsechzigsten Tagung zusammengetreten
 ist;
 Verweist auf die Bestimmungen bestehender internationaler Arbeitsübereinkommen
-und Empfehlungen – insbesondere das Übereinkommen über die Vereinigungsfreiheit und den Schutz des Vereinigungsrechtes3, 1948, das Übereinkommen über das
-Vereinigungsrecht und das Recht zu Kollektivverhandlungen4, 1949, und die Empfehlung betreffend die Beratung in einzelnen Wirtschaftszweigen und im gesamtstaatlichen Rahmen, 1960 –, worin das Recht der Arbeitgeber und der Arbeitnehmer
+und Empfehlungen – insbesondere das Übereinkommen über die Vereinigungsfreiheit und den Schutz des Vereinigungsrechtes2, 1948, das Übereinkommen über das
+Vereinigungsrecht und das Recht zu Kollektivverhandlungen3, 1949, und die Empfehlung betreffend die Beratung in einzelnen Wirtschaftszweigen und im gesamtstaatlichen Rahmen, 1960 –, worin das Recht der Arbeitgeber und der Arbeitnehmer
 auf die Bildung freier und unabhängiger Verbände bekräftigt wird und Massnahmen
 zur Förderung wirksamer Beratungen auf nationaler Ebene zwischen den Staatsorganen und den Verbänden der Arbeitgeber und der Arbeitnehmer gefordert werden, sowie auf die Bestimmungen zahlreicher internationaler Arbeitsübereinkommen und Empfehlungen, in denen die Anhörung der Verbände der Arbeitgeber und
 der Arbeitnehmer zu Massnahmen für deren Durchführung vorgesehen ist;
@@ -42,13 +42,10 @@ das als Übereinkommen über dreigliedrige Beratungen (internationale Arbeitsnor
 
 AS 2003 1620; BBl 2000 330
 1
-Der französische Originaltext befindet sich unter der gleichen Nummer in der
-entsprechenden Ausgabe dieser Sammlung.
-2
 Art. 1 Abs. 1 Bst. a des BB vom 9. März 2000 (AS 2003 926)
-3
+2
 SR 0.822.719.7
-4
+3
 SR 0.822.719.9
 
 1
@@ -99,7 +96,7 @@ b)
 
 die Vorschläge, die der oder den zuständigen Stellen im Zusammenhang mit
 der Vorlage von Übereinkommen und Empfehlungen gemäss Artikel 19 der
-Verfassung der Internationalen Arbeitsorganisation5 zu unterbreiten sind;
+Verfassung der Internationalen Arbeitsorganisation4 zu unterbreiten sind;
 
 c)
 
@@ -136,7 +133,7 @@ Art. 9
 von zehn Jahren, gerechnet von dem Tag, an dem es zum ersten Mal in Kraft getreten ist, durch Anzeige an den Generaldirektor des Internationalen Arbeitsamtes
 kündigen. Die Kündigung wird von diesem eingetragen. Ihre Wirkung tritt erst ein
 Jahr nach der Eintragung ein.
-5
+4
 
 SR 0.820.1
 
@@ -161,7 +158,7 @@ Eintragung der zweiten Ratifikation, die ihm mitgeteilt wird, Kenntnis gibt, auf
 Zeitpunkt aufmerksam machen, in dem dieses Übereinkommen in Kraft tritt.
 Art. 11
 Der Generaldirektor des Internationalen Arbeitsamtes übermittelt dem Generalsekretär der Vereinten Nationen zwecks Eintragung nach Artikel 102 der Charta der
-Vereinten Nationen6 vollständige Auskünfte über alle von ihm nach Massgabe der
+Vereinten Nationen5 vollständige Auskünfte über alle von ihm nach Massgabe der
 vorausgehenden Artikel eingetragenen Ratifikationen und Kündigungen.
 Art. 12
 Der Verwaltungsrat des Internationalen Arbeitsamtes hat, sooft er es für nötig erachtet, der Allgemeinen Konferenz einen Bericht über die Durchführung dieses Übereinkommens zu erstatten und zu prüfen, ob die Frage seiner gänzlichen oder teilweisen Abänderung auf die Tagesordnung der Konferenz gesetzt werden soll.
@@ -183,7 +180,7 @@ kann das vorliegende Übereinkommen von den Mitgliedern nicht mehr ratifiziert w
 2. Indessen bleibt das vorliegende Übereinkommen nach Form und Inhalt jedenfalls
 in Kraft für die Mitglieder, die dieses, aber nicht das neu gefasste Übereinkommen
 ratifiziert haben.
-6
+5
 
 4
 
@@ -197,7 +194,6 @@ internationaler Arbeitsnormen. Übereink. Nr. 144
 Art. 14
 Der französische und der englische Wortlaut dieses Übereinkommens sind in
 gleicher Weise massgebend.
-
 (Es folgen die Unterschriften)
 
 5
@@ -206,7 +202,7 @@ gleicher Weise massgebend.
 
 Arbeitnehmerschutz
 
-Geltungsbereich am 5. August 20157
+Geltungsbereich am 8. August 20186
 Vertragsstaaten
 
 Ratifikation
@@ -240,7 +236,7 @@ Burundi
 Chile
 China
 Hongkong* a
-Macaub
+Macau a
 Costa Rica
 Côte d’Ivoire
 Dänemark*
@@ -251,6 +247,8 @@ Dschibuti
 Ecuador
 El Salvador
 Estland
+Fidschi
+Finnland
 
 7. April
 2010
@@ -320,6 +318,10 @@ Estland
 1995
 22. März
 1994
+18. Mai
+1998
+2. Oktober
+1978
 
 7. April
 2011
@@ -389,12 +391,16 @@ Estland
 1996
 22. März
 1995
-
-7
+18. Mai
+1999
+2. Oktober
+1979
 
 6
 
-AS 2003 1620, 2005 4447, 2008 33, 2010 3539, 2013 409 und 2015 2735.
+6
+
+AS 2003 1620, 2005 4447, 2008 33, 2010 3539, 2013 409, 2015 2735, 2018 3039.
 Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
 EDA (www.eda.admin.ch/vertraege).
 
@@ -410,17 +416,16 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
-Fidschi
-Finnland
 Frankreich
-Französisch Guyanab
-Französisch Polynesienb
-Guadeloupeb
-Martiniqueb
-Neukaledonienb
-Réunionb
-St. Pierre und Miquelonb
+Französisch Guyana b
+Französisch Polynesien b
+Guadeloupe b
+Martinique b
+Neukaledonien b
+Réunion b
+St. Pierre und Miquelon b
 Gabun
+Georgien
 Ghana
 Grenada
 Griechenland
@@ -439,6 +444,8 @@ Jamaika
 Japan
 Jemen
 Jordanien
+Kamerun
+Kanada
 Kasachstan
 Kenia
 Kirgisistan
@@ -452,12 +459,7 @@ Laos
 Lesotho
 Lettland
 Liberia
-Litauen
 
-18. Mai
-1998
-2. Oktober
-1978
 8. Juni
 1982
 8. Juni
@@ -475,6 +477,8 @@ Litauen
 8. Juni
 1982
 6. Dezember 1988
+8. Mai
+2018
 6. Juni
 2011
 25. Oktober
@@ -510,6 +514,10 @@ Litauen
 2000
 5. August
 2003
+1. Juni
+2018
+13. Juni
+2011
 13. Dezember 2000
 6. Juni
 1990
@@ -532,12 +540,7 @@ Litauen
 1994
 25. März
 2003
-26. September 1994
 
-18. Mai
-1999
-2. Oktober
-1979
 8. Juni
 1983
 8. Juni
@@ -555,6 +558,8 @@ Litauen
 8. Juni
 1983
 6. Dezember 1989
+8. Mai
+2019
 6. Juni
 2012
 25. Oktober
@@ -590,6 +595,10 @@ Litauen
 2001
 5. August
 2004
+1. Juni
+2019
+13. Juni
+2012
 13. Dezember 2001
 6. Juni
 1991
@@ -612,7 +621,6 @@ Litauen
 1995
 25. März
 2004
-26. September 1995
 7
 
 0.822.724.4
@@ -626,6 +634,7 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Litauen
 Madagaskar
 Malawi
 Malaysia
@@ -644,6 +653,7 @@ Neuseeland*
 Nicaragua
 Niederlande
 Aruba
+Niger
 Nigeria
 Norwegen
 Österreich
@@ -653,6 +663,7 @@ Peru
 Philippinen
 Polen
 Portugal
+Ruanda
 Rumänien
 Russland
 Sambia
@@ -667,10 +678,8 @@ Sierra Leone
 Simbabwe
 Singapur
 Slowakei
-Slowenien
-Spanien
-Sri Lanka
 
+26. September 1994
 22. April
 1997
 1. Oktober
@@ -705,6 +714,8 @@ Sri Lanka
 1978
 6. August
 1986
+15. März
+2018
 3. Mai
 1994
 9. August
@@ -722,6 +733,8 @@ Sri Lanka
 1993
 9. Januar
 1981
+29. Juni
+2018
 9. Dezember 1992
 18. Dezember 2014
 4. Dezember 1978
@@ -745,13 +758,8 @@ Sri Lanka
 2010
 10. Februar
 1997
-29. Juni
-2011
-13. Februar
-1984
-17. März
-1994
 
+26. September 1995
 22. April
 1998
 1. Oktober
@@ -786,6 +794,8 @@ Sri Lanka
 1979
 6. August
 1986
+15. März
+2019
 3. Mai
 1995
 9. August
@@ -803,6 +813,8 @@ Sri Lanka
 1994
 9. Januar
 1982
+29. Juni
+2019
 9. Dezember 1993
 18. Dezember 2015
 4. Dezember 1979
@@ -826,12 +838,6 @@ Sri Lanka
 2011
 10. Februar
 1998
-29. Juni
-2012
-13. Februar
-1985
-17. März
-1995
 
 8
 
@@ -847,6 +853,9 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Slowenien
+Spanien
+Sri Lanka
 St. Kitts und Nevis
 St. Vincent und die Grenadinen
 Südafrika
@@ -866,18 +875,24 @@ Ungarn
 Uruguay
 Venezuela
 Vereinigte Staaten
-Amerikanische Jungferninselnb
-Amerikanisch-Samoab
+Amerikanische Jungferninseln b
+Amerikanisch-Samoa b
 Commonwealth der Nördlichen
-Marianenb
-Guamb
-Pazifik-Inseln unter amerikanischer Verwaltungb
-Puerto Ricob
+Marianen b
+Guam b
+Pazifik-Inseln unter amerikanischer Verwaltung b
+Puerto Rico b
 Vereinigtes Königreich
 Vietnam
 Zentralafrikanische Republik
 Zypern
 
+29. Juni
+2011
+13. Februar
+1984
+17. März
+1994
 12. Oktober
 2000
 9. November 2010
@@ -918,6 +933,12 @@ Zypern
 28. Februar
 1989
 
+29. Juni
+2012
+13. Februar
+1985
+17. März
+1995
 12. Oktober
 2001
 9. November 2011
@@ -998,28 +1019,18 @@ Zypern
 2007
 1978
 
-* Vorbehalte und Erklärungen siehe hiernach.
+* Vorbehalte und Erklärungen.
+Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen
+und englischen Texte können auf der Internetseite der Internationalen Arbeitsorganisation:
+www.ilo.org/dyn/normlex/en/f?p=1000:12001:0::NO eingesehen oder bei der Direktion für
+Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden.
 a Anwendung mit Änderungen.
 b Anwendung ohne Änderungen.
-
-Vorbehalte und Erklärungen
-Australien
-Australien erklärt, dass das Abkommen auf die Norfolkinsel nicht anwendbar ist.
 
 9
 
 0.822.724.4
 
-Arbeitnehmerschutz
-
-Dänemark
-Dänemark erklärt, dass das Abkommen auf die Färöer-Inseln und Grönland nicht anwendbar ist.
-Hongkong
-In Anwendung des Artikels 3 des Abkommens betreffend Hongkong die Besondere
-Verwaltungsregion (SAR): «während Arbeitgeber und Arbeitnehmer mit sechs Mitgliedern auf jeder Seite im Labour Advisory Board vertreten sind werden Fünf der
-Arbeitgebervertreter von ihren jeweiligen Verbänden frei benannt und Fünf der
-Arbeitnehmervertreter alle zwei Jahre von den Arbeitnehmergewerkschaften in geheimer Wahl bestimmt. Die restlichen Mitglieder werden vom Gouverneur unmittelbar benannt».
-Neuseeland
-Neuseeland erklärt, dass das Abkommen auf Tokelau nicht anwendbar ist.
-
 10
+
+Arbeitnehmerschutz
