@@ -4,12 +4,12 @@ sr: "0.822.724.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/253"
 title: "Convenzione n. 144 del 21 giugno 1976 concernente le consultazioni tripartite destinate a promuovere l'attuazione di norme internazionali del lavoro"
 lang: "it"
-version: "2015-08-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/253/20150805/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-253-20150805-it-pdf-a.pdf"
+version: "2018-08-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/253/20180808/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-253-20180808-it-pdf-a.pdf"
 format: "pdf"
 ---
 
-Traduzione1
+Traduzione
 
 0.822.724.4
 
@@ -18,18 +18,18 @@ concernente le consultazioni tripartite destinate
 a promuovere l’attuazione di norme internazionali
 del lavoro
 Conclusa a Ginevra il 21 giugno 1976
-Approvata dall’Assemblea federale il 9 marzo 20002
+Approvata dall’Assemblea federale il 9 marzo 20001
 Ratificata dalla Svizzera con strumenti scambiati il 28 giugno 2000
 Entrata in vigore per la Svizzera il 28 giugno 2001
 
-(Stato 5 agosto 2015)
+(Stato 8 agosto 2018)
 
 La Conferenza generale dell’Organizzazione internazionale del lavoro,
 convocata a Ginevra dal Consiglio d’amministrazione dell’Ufficio internazionale del
 lavoro ed ivi adunatasi il 2 giugno 1976 nella sua sessantunesima sessione;
 viste le norme delle convenzioni e raccomandazioni internazionali del lavoro
-esistenti – segnatamente la Convenzione concernente la libertà sindacale e la protezione del diritto sindacale3, 1948, la Convenzione sul diritto d’organizzazione e di
-negoziato collettivo 4 , 1949, e la Raccomandazione sulla consultazione a livello
+esistenti – segnatamente la Convenzione concernente la libertà sindacale e la protezione del diritto sindacale2, 1948, la Convenzione sul diritto d’organizzazione e di
+negoziato collettivo 3 , 1949, e la Raccomandazione sulla consultazione a livello
 industriale e nazionale, 1960 – che affermano il diritto dei datori di lavoro e dei
 lavoratori di istituire organizzazioni libere e indipendenti e che chiedono l’adozione
 di misure promozionali di consultazione efficaci a livello nazionale tra le autorità
@@ -41,17 +41,16 @@ dopo aver esaminato il quarto oggetto all’ordine del giorno della sessione, in
 internazionali del lavoro», e dopo aver deciso di adottare talune proposte concernenti
 le consultazioni tripartite destinate a promuovere l’attuazione delle norme internazionali del lavoro;
 dopo aver deciso che siffatte proposte dovrebbero assumere la forma di una Convenzione internazionale,
-adotta, questo ventunesimo giorno di giugno millenovecentosettantasei, la Convenzione seguente, denominata Convenzione sulle consultazioni tripartite destinate a
-promuovere l’attuazione di norme internazionali del lavoro, 1976.
+adotta, questo ventunesimo giorno di giugno millenovecentosettantasei, la
+Convenzione seguente, denominata Convenzione sulle consultazioni tripartite
+destinate a promuovere l’attuazione di norme internazionali del lavoro, 1976.
 
 RU 2003 1620; FF 2000 277
 1
-Dal testo originale francese.
-2
 Art. 1 cpv. 1 lett. a del DF del 9 mar. 2000 (RU 2003 926).
-3
+2
 RS 0.822.719.7
-4
+3
 RS 0.822.719.9
 
 1
@@ -87,7 +86,7 @@ partecipanti alle procedure.
 Art. 5
 1. Le procedure di cui alla presente Convenzione devono prevedere consultazioni su:
 
-5
+4
 
 2
 
@@ -102,7 +101,7 @@ b)
 le proposte da presentare all’autorità o alle autorità competenti in connessione
 con la presentazione delle convenzioni e raccomandazioni, conformemente
 all’articolo 19 della Costituzione dell’Organizzazione internazionale del
-lavoro5;
+lavoro4;
 
 RS 0.820.1
 
@@ -168,7 +167,7 @@ comunicatagli, il Direttore generale li avvertirà riguardo alla data in cui la 
 Convenzione entrerà in vigore.
 Art. 11
 Il Direttore generale dell’Ufficio internazionale del lavoro comunicherà al Segretario
-generale delle Nazioni Unite, a scopo di registrazione, conformemente all’articolo 102 dello Statuto delle Nazioni Unite6, le informazioni complete riguardo a tutte
+generale delle Nazioni Unite, a scopo di registrazione, conformemente all’articolo 102 dello Statuto delle Nazioni Unite5, le informazioni complete riguardo a tutte
 le ratifiche e a tutti gli atti di denuncia, che avrà registrato conformemente agli articoli
 precedenti.
 Art. 12
@@ -193,7 +192,7 @@ presente Convenzione cesserebbe d’essere aperta alla ratifica dei Membri.
 tenore per i Membri che l’hanno ratificata e che non ratificano la Convenzione
 emendata.
 
-6
+5
 
 4
 
@@ -214,7 +213,7 @@ I testi francese e inglese della presente Convenzione fanno parimenti fede.
 
 Tutela dei lavoratori
 
-Campo d’applicazione il 5 agosto 20157
+Campo d’applicazione l’8 agosto 20186
 Stati partecipanti
 
 Ratifica
@@ -243,12 +242,14 @@ Brasile
 Bulgaria
 Burkina Faso
 Burundi
+Camerun
+Canada
 Ceca, Repubblica
 Ciad
 Cile
 Cina
 Hong Kong* a
-Macaob
+Macao b
 Cipro
 Colombia
 Comore
@@ -258,8 +259,6 @@ Corea (Sud)
 Costa Rica
 Côte d’Ivoire
 Danimarca*
-Dominica
-Dominicana, Repubblica
 
 7 aprile
 30 giugno
@@ -283,6 +282,8 @@ Dominicana, Repubblica
 12 giugno
 25 luglio
 10 ottobre
+1° giugno
+13 giugno
 9 ottobre
 7 gennaio
 29 luglio
@@ -298,10 +299,8 @@ Dominicana, Repubblica
 29 luglio
 5 giugno
 6 giugno
-29 aprile
-15 giugno
 
-7
+6
 
 6
 
@@ -329,6 +328,8 @@ Entrata in vigore
 1998
 2001
 1997
+2018
+2011
 2000
 1998
 1992
@@ -344,8 +345,6 @@ Entrata in vigore
 1981
 1987
 1978
-2002
-1999
 
 7 aprile
 30 giugno
@@ -369,6 +368,8 @@ Entrata in vigore
 12 giugno
 25 luglio
 10 ottobre
+1° giugno
+13 giugno
 9 ottobre
 7 gennaio
 29 luglio
@@ -384,8 +385,6 @@ Entrata in vigore
 29 luglio
 5 giugno
 6 giugno
-29 aprile
-15 giugno
 
 2011
 2000
@@ -409,6 +408,8 @@ Entrata in vigore
 1999
 2002
 1998
+2019
+2012
 2001
 1999
 1993
@@ -424,10 +425,8 @@ Entrata in vigore
 1982
 1988
 1979
-2003
-2000
 
-RU 2003 1620, 2005 4447, 2008 33, 2010 3539, 2013 409 e 2015 2735.
+RU 2003 1620, 2005 4447, 2008 33, 2010 3539, 2013 409, 2015 2735 e 2018 3039.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del DFAE
 (www.dfae.admin.ch/trattati).
 
@@ -440,6 +439,8 @@ Ratifica
 Dichiarazione di
 successione (S)
 
+Dominica
+Dominicana, Repubblica
 Ecuador
 Egitto
 El Salvador
@@ -449,14 +450,15 @@ Figi
 Filippine
 Finlandia
 Francia
-Guadalupab
-Guayana franceseb
-Martinicab
-Nuova Caledoniab
-Polinesia franceseb
-Riunioneb
+Guadalupa b
+Guayana francese b
+Martinica b
+Nuova Caledonia b
+Polinesia francese b
+Riunione b
 St. Pierre e Miquelonb
 Gabon
+Georgia
 Germania
 Ghana
 Giamaica
@@ -480,10 +482,9 @@ Kazakstan
 Kenya
 Kirghizistan
 Kuwait
-Laos
-Lesotho
-Lettonia
 
+29 aprile
+15 giugno
 23 novembre
 25 marzo
 15 giugno
@@ -501,6 +502,7 @@ Lettonia
 8 giugno
 8 giugno
 6 dicembre
+8 maggio
 23 luglio
 6 giugno
 23 ottobre
@@ -524,14 +526,13 @@ Lettonia
 6 giugno
 12 gennaio
 15 agosto
-29 ottobre
-27 gennaio
-25 luglio
 
 0.822.724.4
 
 Entrata in vigore
 
+2002
+1999
 1979
 1982
 1995
@@ -549,6 +550,7 @@ Entrata in vigore
 1982
 1982
 1988
+2018
 1979
 2011
 1996
@@ -572,10 +574,9 @@ Entrata in vigore
 1990
 2007
 2000
-2010
-1998
-1994
 
+29 aprile
+15 giugno
 23 novembre
 25 marzo
 15 giugno
@@ -593,6 +594,7 @@ Entrata in vigore
 8 giugno
 8 giugno
 6 dicembre
+8 maggio
 23 luglio
 6 giugno
 23 ottobre
@@ -616,10 +618,9 @@ Entrata in vigore
 6 giugno
 12 gennaio
 15 agosto
-29 ottobre
-27 gennaio
-25 luglio
 
+2003
+2000
 1980
 1983
 1996
@@ -637,6 +638,7 @@ Entrata in vigore
 1983
 1983
 1989
+2019
 1980
 2012
 1997
@@ -660,9 +662,6 @@ Entrata in vigore
 1991
 2008
 2001
-2011
-1999
-1995
 7
 
 0.822.724.4
@@ -675,6 +674,9 @@ Ratifica
 Dichiarazione di
 successione (S)
 
+Laos
+Lesotho
+Lettonia
 Liberia
 Lituania
 Macedonia
@@ -692,6 +694,7 @@ Mozambico
 Namibia
 Nepal
 Nicaragua
+Niger
 Nigeria
 Norvegia
 Nuova Zelanda*
@@ -705,6 +708,7 @@ Portogallo
 Regno Unito
 Rep. Centrafricana
 Romania
+Ruanda
 Russia
 Saint Kitts e Nevis
 Saint Vincent e Grenadine
@@ -714,12 +718,10 @@ Seicelle
 Senegal
 Serbia
 Sierra Leone
-Singapore
-Siria
-Slovacchia
-Slovenia
-Spagna
 
+29 ottobre
+27 gennaio
+25 luglio
 25 marzo
 26 settembre
 8 dicembre
@@ -737,6 +739,7 @@ Spagna
 3 gennaio
 21 marzo
 1° ottobre
+15 marzo
 3 maggio
 9 agosto
 5 giugno
@@ -750,6 +753,7 @@ Spagna
 15 febbraio
 5 giugno
 9 dicembre
+29 giugno
 18 dicembre
 12 ottobre
 9 novembre
@@ -759,16 +763,14 @@ Spagna
 19 novembre
 13 maggio
 21 gennaio
-4 ottobre
-28 maggio
-10 febbraio
-29 giugno
-13 febbraio
 
 8
 
 Entrata in vigore
 
+2010
+1998
+1994
 2003
 1994
 2005
@@ -786,6 +788,7 @@ Entrata in vigore
 1995
 1995
 1981
+2018
 1994
 1977
 1987
@@ -799,6 +802,7 @@ Entrata in vigore
 1977
 2006
 1992
+2018
 2014
 2000
 2010
@@ -808,12 +812,10 @@ Entrata in vigore
 2004
 2005
 1985
-2010
-1985
-1997
-2011
-1984
 
+29 ottobre
+27 gennaio
+25 luglio
 25 marzo
 26 settembre
 8 dicembre
@@ -831,6 +833,7 @@ Entrata in vigore
 3 gennaio
 21 marzo
 1° ottobre
+15 marzo
 3 maggio
 9 agosto
 5 giugno
@@ -844,6 +847,7 @@ Entrata in vigore
 16 maggio
 5 giugno
 9 dicembre
+29 giugno
 18 dicembre
 12 ottobre
 9 novembre
@@ -853,12 +857,10 @@ Entrata in vigore
 19 novembre
 13 maggio
 21 gennaio
-4 ottobre
-28 maggio
-10 febbraio
-29 giugno
-13 febbraio
 
+2011
+1999
+1995
 2004
 1995
 2006
@@ -876,6 +878,7 @@ Entrata in vigore
 1996
 1996
 1982
+2019
 1995
 1978
 1988
@@ -889,6 +892,7 @@ Entrata in vigore
 1978
 2007
 1993
+2019
 2015
 2001
 2011
@@ -898,16 +902,13 @@ Entrata in vigore
 2005
 2006
 1986
-2011
-1986
-1998
-2012
-1985
 
 Consultazioni tripartite destinate a promuovere l’attuazione di norme
 internazionali del lavoro. Conv. n. 144
 
 0.822.724.4
+
+Entrata in vigore
 
 Stati partecipanti
 
@@ -915,16 +916,21 @@ Ratifica
 Dichiarazione di
 successione (S)
 
+Singapore
+Siria
+Slovacchia
+Slovenia
+Spagna
 Sri Lanka
 Stati Uniti
 Commonwealth delle Isole
-Marianne Settentrionalib
-Guamb
-Isole Vergini americaneb
-Portoricob
-Samoa americaneb
+Marianne Settentrionali b
+Guam b
+Isole Vergini americane b
+Portorico b
+Samoa americane b
 Territorio sotto tutela delle
-Isole del Pacificob
+Isole del Pacifico b
 Sudafrica
 Suriname
 Svezia
@@ -945,15 +951,35 @@ Yemen
 Zambia
 Zimbabwe
 
+4 ottobre
+28 maggio
+10 febbraio
+29 giugno
+13 febbraio
 17 marzo
 15 giugno
 
+2010
+1985
+1997
+2011
+1984
 1994
 1988
 
+4 ottobre
+28 maggio
+10 febbraio
+29 giugno
+13 febbraio
 17 marzo
 15 giugno
 
+2011
+1986
+1998
+2012
+1985
 1995
 1989
 
@@ -1066,36 +1092,22 @@ Zimbabwe
 1990
 
 *
+
 a
 b
 
-Entrata in vigore
-
-Riserve e dichiarazioni, vedi qui appresso.
+Riserve e dichiarazioni.
+Le riserve e le dichiarazioni non sono pubblicate nella RU. I testi francesi e inglesi possono
+essere consultati all’indirizzo Internet dell’Organizzazione Internazionale del Lavoro:
+www.ilo.org/dyn/normlex/en/f?p=1000:12001:0::NO o ottenuti presso la Direzione del
+diritto internazionale pubblico, Sezione trattati internazionali, 3003 Berna.
 Applicabile con mod.
 Applicabile senza mod.
-
-Riserve e dichiarazioni
-Australia
-L’Australia dichiara che la convenzione non si applica alle Isole Norfolk.
 
 9
 
 0.822.724.4
 
-Tutela dei lavoratori
-
-Hong Kong
-Per quanto concerne l’applicazione dell’articolo 3 della convenzione alla Regione
-amministrativa speciale di Hong Kong: «in seno al Consiglio di consultazione del
-lavoro (Labour Advisory Board), i datori di lavoro e i lavoratori sono rappresentati da
-sei membri per parte. Cinque rappresentanti dei datori di lavoro sono scelti liberamente dalle loro organizzazioni rappresentative e cinque rappresentanti dei lavoratori
-sono eletti ogni due anni mediante voto segreto dai sindacati dei lavoratori. I membri
-rimanenti sono scelti direttamente dal capo dell’Esecutivo».
-Danimarca
-La Danimarca dichiara che la convenzione non si applica alle Isole Färöer e alla
-Groenlandia.
-Nuova Zelanda
-La Nuova Zelanda dichiara che la convenzione non si applica alle Tokelau.
-
 10
+
+Tutela dei lavoratori
