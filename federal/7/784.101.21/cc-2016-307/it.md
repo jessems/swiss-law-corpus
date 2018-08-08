@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/307"
 title: "Ordinanza dell'UFCOM sugli impianti di telecomunicazione (OOIT)"
 short: "OOIT"
 lang: "it"
-version: "2018-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/307/20180801/it/pdf-a/fedlex-data-admin-ch-eli-cc-2016-307-20180801-it-pdf-a.pdf"
+version: "2018-08-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/307/20180809/it/pdf-a/fedlex-data-admin-ch-eli-cc-2016-307-20180809-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sugli impianti di telecomunicazione
 784.101.21
 
 (OOIT)
-del 26 maggio 2016 (Stato 1° agosto 2018)
+del 26 maggio 2016 (Stato 9 agosto 2018)
 
 L’Ufficio federale delle comunicazioni (UFCOM),
 visto l’articolo 31 capoverso 5 della legge del 30 aprile 19971 sulle
@@ -43,6 +43,63 @@ OIT figurano nell’allegato 2.
 
 gato 1 n. 4 dell’ordinanza dell’Ufficio federale delle comunicazioni del 9 dicembre
 19974 sui servizi di telecomunicazione e gli elementi d’indirizzo.
+Art. 2a5
+
+Informazione relativa alle restrizioni d’esercizio
+
+1 L’informazione relativa alle restrizioni d’esercizio che deve figurare sull’imbal-
+
+laggio conformemente all’articolo 19 capoverso 3 OIT deve essere riportata in modo
+visibile e leggibile.
+2 Per un impianto di radiocomunicazione recante il marchio svizzero di conformità
+
+secondo l’allegato 1 numero 1 OIT, l’informazione deve essere riportata in una delle
+due forme seguenti:
+RU 2016 1673
+1
+RS 784.10
+2
+RS 784.101.2
+3
+Nuovo testo giusta il n. I dell’O dell’UFCOM del 21 nov. 2017, in vigore dal
+1° gen. 2018 (RU 2017 7137).
+4
+RS 784.101.113
+5
+Introdotto dal n. I dell’O dell’UFCOM del 21 nov. 2017, in vigore dal 9 ago. 2018
+(RU 2017 7137).
+
+1
+
+784.101.21
+
+Telecomunicazioni
+
+a.
+
+pittogramma di cui all’allegato 6;
+
+b.
+
+dicitura «restrizioni d’esercizio in CH».
+
+3 Per un impianto di radiocomunicazione recante il marchio di conformità estero
+
+secondo l’allegato 1 numero 2 OIT, l’informazione deve essere riportata in una delle
+due forme seguenti:
+a.
+
+pittogramma di cui all’allegato 6;
+
+b.
+
+dicitura «restrizioni o requisiti in» in una lingua facilmente compresa dagli
+utilizzatori finali e determinata dai Paesi interessati, seguita dalle abbreviazioni di cui all’allegato 6 dei Paesi in cui esistono tali restrizioni o requisiti.
+
+4 Per
+
+un impianto di radiocomunicazione recante i due marchi di conformità,
+l’informazione deve essere riportata in una delle forme previste al capoverso 3.
 Art. 3
 
 Obblighi per gli organismi di valutazione della conformità
@@ -60,23 +117,7 @@ b.
 sottogruppi dell’ECC pertinenti per i settori contemplati dall’accreditamento
 o dalla designazione.
 
-RU 2016 1673
-1
-RS 784.10
-2
-RS 784.101.2
-3
-Nuovo testo giusta il n. I dell’O dell’UFCOM del 21 nov. 2017, in vigore dal
-1° gen. 2018 (RU 2017 7137).
-4
-RS 784.101.113
-
-1
-
-784.101.21
 Art. 4
-
-Telecomunicazioni
 
 Omologazione di impianti di radiocomunicazione destinati a essere
 impiegati dalle autorità per garantire la sicurezza pubblica
@@ -95,11 +136,21 @@ per garantire la sicurezza pubblica
 1 Per ottenere un’autorizzazione di mettere a disposizione sul mercato impianti di
 
 radiocomunicazione destinati a essere impiegati dalle autorità per garantire la sicurezza pubblica (art. 27 OIT), il richiedente deve disporre di un dirigente tecnico ai
-sensi dell’articolo 39 capoverso 2 dell’ordinanza del 9 marzo 20075 sulla gestione
+sensi dell’articolo 39 capoverso 2 dell’ordinanza del 9 marzo 20076 sulla gestione
 delle frequenze e sulle concessioni di radiocomunicazione (OGC).
 2 L’articolo 39 capoverso 3 OGC si applica per analogia.
 
+6
+
+2
+
+RS 784.102.1
+
+Impianti di telecomunicazione. O dell’UFCOM
+
 Art. 6
+
+784.101.21
 
 Impianti di telecomunicazione collegati per filo basati
 sulla tecnologia CPL
@@ -120,7 +171,7 @@ essere ceduti unicamente:
 
 a.
 
-ai titolari di una concessione per radioamatori ai sensi dell’articolo 30 OGC6
+ai titolari di una concessione per radioamatori ai sensi dell’articolo 30 OGC7
 dietro ricevuta e presentazione della concessione stessa;
 
 b.
@@ -132,19 +183,6 @@ agli operatori economici, dietro ricevuta.
 nicazione ceduti, l’indirizzo e la firma della persona a cui sono stati ceduti, nonché,
 eventualmente, il numero della concessione presentata. La ricevuta non dev’essere
 firmata se la consegna degli impianti avviene per posta.
-
-5
-6
-
-2
-
-RS 784.102.1
-RS 784.102.1
-
-Impianti di telecomunicazione. O dell’UFCOM
-
-784.101.21
-
 4 Chiunque cede un impianto di radiocomunicazione conformemente al capoverso 2
 
 lettera a deve conservare la ricevuta per due anni.
@@ -165,11 +203,21 @@ Modifica delle norme tecniche designate dall’UFCOM
 In caso di modifica di una norma tecnica designata, l’UFCOM pubblica nel Foglio
 federale la data dalla quale la presunzione di conformità viene a cadere per gli
 impianti di radiocomunicazione conformi alla versione precedente.
+
+7
+
+RS 784.102.1
+
+3
+
+784.101.21
 Art. 10
+
+Telecomunicazioni
 
 Abrogazione di un altro atto normativo
 
-L’ordinanza dell’Ufficio federale delle comunicazioni del 14 giugno 20027 sugli
+L’ordinanza dell’Ufficio federale delle comunicazioni del 14 giugno 20028 sugli
 impianti di telecomunicazione è abrogata.
 Art. 11
 
@@ -177,17 +225,17 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 13 giugno 2016.
 
-7
+8
+
+4
 
 [RU 2002 2111, 2005 2219 5139, 2007 1001 7081, 2008 1907 6471, 2009 4229 5839
 6543, 2010 959 3549 5067, 2011 1391 4339 5265, 2012 1921 4337 6565, 2013 2649
 4129, 2014 919 4357, 2015 2771 4977]
 
-3
-
 784.101.21
 
-Telecomunicazioni
+Impianti di telecomunicazione. O dell’UFCOM
 
 Allegato 1
 (art. 1)
@@ -226,7 +274,7 @@ lett. g OIT
 installati su navi marittime non
 sottoposte alla Convenzione
 internazionale del 1° novembre
-19748 per la salvaguardia della vita
+19749 per la salvaguardia della vita
 umana in mare (convenzione
 SOLAS) per partecipare al
 sistema mondiale di soccorso e
@@ -273,15 +321,15 @@ sottostanno alla convenzione SOLAS
 Versione GU L81 del 28.3.2003,
 pag. 46
 
-8
-
-4
+9
 
 RS 0.747.363.33
 
-Impianti di telecomunicazione. O dell’UFCOM
+5
 
 784.101.21
+
+Telecomunicazioni
 
 Impianti di radiocomunicazione ai quali
 essi si riferiscono
@@ -300,17 +348,16 @@ luci di localizzazione Cospas-Sarsat
 Versione GU L 225 del 31.8.2005,
 pag. 28
 
-5
+6
+
+Impianti di telecomunicazione. O dell’UFCOM
 
 784.101.21
-
-Telecomunicazioni
-
-Allegato 29
+Allegato 210
 (art. 2 cpv. 1)
 
 Prescrizioni tecniche applicabili alle interfacce di cui
-all’articolo 3 capoverso 1 OIT10
+all’articolo 3 capoverso 1 OIT11
 N.
 
 Titolo del documento
@@ -379,10 +426,8 @@ Radiodeterminazione
 Applicazioni induttive
 Applicazioni senza filo nel settore sanitario
 
-9
 10
-
-6
+11
 
 Edizione
 
@@ -425,7 +470,11 @@ comunicazioni, rue de l’Avenir 44, casella postale, 2501 Bienne oppure consult
 in rete al seguente indirizzo: www.ufcom.ch > L’UFCOM > Basi legali > Prassi
 d’esecuzione > Apparecchi e impianti > Prescrizioni tecniche delle interfacce (RIR).
 
-Impianti di telecomunicazione. O dell’UFCOM
+7
+
+784.101.21
+
+Telecomunicazioni
 
 N.
 
@@ -457,7 +506,7 @@ Impianti per radioamatori
 Impianti di radiocomunicazione CB
 Radiolocalizzazione (civile)
 
-784.101.21
+8
 
 Edizione
 
@@ -474,11 +523,9 @@ Edizione
 8
 8
 
-7
-
 784.101.21
 
-Telecomunicazioni
+Impianti di telecomunicazione. O dell’UFCOM
 
 Allegato 3
 (art. 8)
@@ -497,17 +544,18 @@ dal 1° gennaio 2008.
 
 (Soppressione dell’ampiezza di banda
 di 25 kHz nelle frequenze UHF a
-seguito della modifica della RIR 050711)
+seguito della modifica della RIR 050712)
 
-11
-
-8
+12
 
 Cfr. all. 2.
 
-Impianti di telecomunicazione. O dell’UFCOM
+9
 
 784.101.21
+
+Telecomunicazioni
+
 Allegato 4
 (art. 4 cpv. 1)
 
@@ -521,7 +569,7 @@ Domanda di omologazione
 1.1
 
 Chi vuole ottenere l’omologazione di un impianto di radiocomunicazione
-destinato ad essere impiegato dalle autorità per garantire la sicurezza pubblica deve farne domanda all’UFCOM mediante l’apposito modulo12, corredato della documentazione tecnica di cui all’articolo 14 OIT.
+destinato ad essere impiegato dalle autorità per garantire la sicurezza pubblica deve farne domanda all’UFCOM mediante l’apposito modulo13, corredato della documentazione tecnica di cui all’articolo 14 OIT.
 
 1.2
 
@@ -560,22 +608,22 @@ sua intenzione di modificare il contrassegno (art. 18 cpv. 4 OIT) o di cambiare 
 
 3.2
 
-Deve comunicare all’UFCOM, mediante l’apposito modulo13, tutte le modifiche tecniche che intende apportare all’impianto. L’UFCOM decide quanto
+Deve comunicare all’UFCOM, mediante l’apposito modulo14, tutte le modifiche tecniche che intende apportare all’impianto. L’UFCOM decide quanto
 prima se le modifiche previste necessitano di una nuova omologazione.
 
-12
 13
+14
+
+10
 
 Questo formulario è ottenibile presso l’Ufficio federale delle comunicazioni, rue de
 l’Avenir 44, casella postale, 2500 Bienne.
 Questo formulario è ottenibile presso l’Ufficio federale delle comunicazioni, rue de
 l’Avenir 44, casella postale, 2500 Bienne.
 
-9
+Impianti di telecomunicazione. O dell’UFCOM
 
 784.101.21
-
-Telecomunicazioni
 
 4
 
@@ -612,18 +660,19 @@ a) yy: le due ultime cifre dell’anno in cui è stato rilasciato il certificato
 d’omologazione;
 b) iiii: numero individuale a quattro cifre.
 
-10
-
-Impianti di telecomunicazione. O dell’UFCOM
+11
 
 784.101.21
-Allegato 514
+
+Telecomunicazioni
+
+Allegato 515
 (art. 4 cpv. 2 e art. 6)
 
 Prescrizioni tecniche e amministrative varie
 N.
 
-Titolo del documento15
+Titolo del documento16
 
 PTA 5.1
 (art. 6)
@@ -650,8 +699,10 @@ PTA 5.3
 PTA 5.4
 (art. 4 cpv. 2)
 
-14
 15
+16
+
+12
 
 Edizione
 
@@ -669,13 +720,10 @@ l’Avenir 44, casella postale, 2501 Bienne, oppure consultabili in rete all’i
 www.ufcom.ch > L’UFCOM > Basi legali > Prassi d’esecuzione > Apparecchi e impianti
 > Altre prescrizioni.
 
-11
+Impianti di telecomunicazione. O dell’UFCOM
 
 784.101.21
-
-Telecomunicazioni
-
-Allegato 616
+Allegato 617
 (art. 2a)
 
 Pittogramma
@@ -692,7 +740,7 @@ secondo l’allegato 1 numero 2 OIT riporta, sotto o accanto al simbolo di cui a
 capoverso 2, le abbreviazioni dei Paesi in cui esistono restrizioni d’esercizio.
 5 Le abbreviazioni di cui al capoverso 4 sono definite nell’allegato II del regolamen-
 
-to di esecuzione (UE) 2017/135417; sono completate dai Paesi seguenti:
+to di esecuzione (UE) 2017/135418; sono completate dai Paesi seguenti:
 a.
 
 Svizzera: CH;
@@ -714,10 +762,8 @@ Islanda: IS.
 colore, forma vuota o piena, spessore del tratto) sono autorizzate, a condizione che il
 pittogramma resti visibile e leggibile.
 
-16
 17
-
-12
+18
 
 Introdotto dal n. II cpv. 3 dell’O dell’UFCOM del 21 nov. 2017, in vigore dal 9 ago. 2018
 (RU 2017 7137 7787).
@@ -725,11 +771,15 @@ Regolamento di esecuzione (UE) 2017/1354 della Commissione, del 20 luglio 2017,
 che specifica le modalità di presentazione delle informazioni di cui all’articolo 10, paragrafo 10, della direttiva 2014/53/UE del Parlamento europeo e del Consiglio,
 versione GU L 190 del 21.7.2017, pag. 7.
 
+13
+
 784.101.21
 
-Impianti di telecomunicazione. O dell’UFCOM
+Telecomunicazioni
 
 7 Esempio a carattere informativo:
+
+14
 
 CH
 
@@ -748,11 +798,3 @@ CH
 IT
 
 DE
-
-13
-
-784.101.21
-
-14
-
-Telecomunicazioni
