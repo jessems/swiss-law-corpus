@@ -4,12 +4,12 @@ sr: "0.822.723.8"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/204"
 title: "Übereinkommen Nr. 138 vom 26. Juni 1973 über das Mindestalter für die Zulassung zur Beschäftigung"
 lang: "de"
-version: "2014-05-13"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/204/20140513/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-204-20140513-de-pdf-a.pdf"
+version: "2018-08-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/204/20180809/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-204-20180809-de-pdf-a.pdf"
 format: "pdf"
 ---
 
-Übersetzung1
+Übersetzung
 
 0.822.723.8
 
@@ -17,11 +17,11 @@ format: "pdf"
 über das Mindestalter für die
 Zulassung zur Beschäftigung
 Abgeschlossen in Genf am 26. Juni 1973
-Von der Bundesversammlung genehmigt am 18. März 19992
-Schweizerische Ratifikationsurkunde hinterlegt am 17. August 19993
-In Kraft getreten für die Schweiz am 17. August 20004
+Von der Bundesversammlung genehmigt am 18. März 19991
+Schweizerische Ratifikationsurkunde hinterlegt am 17. August 19992
+In Kraft getreten für die Schweiz am 17. August 20003
 
-(Stand am 13. Mai 2014)
+(Stand am 9. August 2018)
 
 Die Allgemeine Konferenz der Internationalen Arbeitsorganisation,
 die vom Verwaltungsrat des Internationalen Arbeitsamtes nach Genf einberufen
@@ -30,39 +30,37 @@ ist,
 hat beschlossen, verschiedene Anträge anzunehmen betreffend das Mindestalter für
 die Zulassung zur Beschäftigung, eine Frage, die den vierten Gegenstand ihrer
 Tagesordnung bildet,
-nimmt Kenntnis von den Bestimmungen des Übereinkommens über das Mindestalter in gewerblichen Betrieben, 19195, des Übereinkommens über das Mindestalter
-(Arbeit auf See), 1920, des Übereinkommens über das Mindestalter (Landwirtschaft), 1921, des Übereinkommens über das Mindestalter (Kohlenzieher und Heizer), 19216, des Übereinkommens über das Mindestalter (nichtgewerbliche Arbeiten), 1932, des Abgeänderten Übereinkommens über das Mindestalter (Arbeit auf
-See), 19367, des Abgeänderten Übereinkommens über das Mindestalter (Gewerbe),
+nimmt Kenntnis von den Bestimmungen des Übereinkommens über das Mindestalter in gewerblichen Betrieben, 19194, des Übereinkommens über das Mindestalter
+(Arbeit auf See), 1920, des Übereinkommens über das Mindestalter (Landwirtschaft), 1921, des Übereinkommens über das Mindestalter (Kohlenzieher und Heizer), 19215, des Übereinkommens über das Mindestalter (nichtgewerbliche Arbeiten), 1932, des Abgeänderten Übereinkommens über das Mindestalter (Arbeit auf
+See), 19366, des Abgeänderten Übereinkommens über das Mindestalter (Gewerbe),
 1937, des Abgeänderten Übereinkommens über das Mindestalter (nichtgewerbliche
 Arbeiten), 1937, des Übereinkommens über das Mindestalter (Fischer), 1959, und
-des Übereinkommens über das Mindestalter (Untertagearbeiten), 19658,
+des Übereinkommens über das Mindestalter (Untertagearbeiten), 19657,
+
 AS 2001 1427; BBl 1999 513
 1
-Der französische Originaltext befindet sich unter der gleichen Nummer in der
-entsprechenden Ausgabe dieser Sammlung.
-2
 AS 2001 1426
-3
+2
 Anlässlich der Ratifikation hat die Schweiz die folgenden ILO-Übereinkommen mit
 Wirkung auf den 17. August 2000 gekündigt:
 Übereinkommen Nr. 58 über das Mindestalter (Seeschifffahrt) vom 24. Oktober 1936
 [AS 1960 473, 1962 1357 1359 Art. 1];
 Übereinkommen Nr. 123 über das Mindestalter (Untertagearbeiten) vom 22. Juni 1965
 [AS 1968 166].
-4
+3
 Mit Inkrafttreten wird die Schweiz mit sofortiger Wirkung von den Verpflichtungen der
 folgenden ILO-Übereinkommen befreit:
 Übereinkommen Nr. 5 über das Mindestalter (Industrie) vom 28. November 1919
 [BS 14 9; AS 1962 1357 1359 Art. 1];
 Übereinkommen Nr. 15 über das Mindestalter (Kohlenzieher oder Heizer) vom
 11. November 1921 [AS 1960 464, 1962 1357 1359 Art. 1].
-5
+4
 [BS 14 9; AS 1962 1357 1359 Art. 1]
-6
+5
 [AS 1960 464, 1962 1357 1359 Art. 1]
-7
+6
 [AS 1960 473, 1962 1357 1359 Art. 1]
-8
+7
 [AS 1968 166]
 
 1
@@ -77,6 +75,7 @@ Kinderarbeit zu erreichen, und
 hat dabei bestimmt, dass diese Urkunde die Form eines internationalen Übereinkommens erhalten soll.
 Die Konferenz nimmt heute, am 26. Juni 1973, das folgende Übereinkommen an, das
 als Übereinkommen über das Mindestalter, 1973, bezeichnet wird.
+
 Art. 1
 Jedes Mitglied, für das dieses Übereinkommen in Kraft ist, verpflichtet sich, eine
 innerstaatliche Politik zu verfolgen, die dazu bestimmt ist, die tatsächliche Abschaffung der Kinderarbeit sicherzustellen und das Mindestalter für die Zulassung zur
@@ -96,12 +95,18 @@ dessen Wirtschaft und schulische Einrichtungen ungenügend entwickelt sind, nach
 Anhörung der beteiligten Arbeitgeber- und Arbeitnehmerverbände, soweit solche
 bestehen, anfangs ein Mindestalter von 14 Jahren angeben.
 5. Jedes Mitglied, das gemäss den Bestimmungen des vorstehenden Absatzes ein
-Mindestalter von 14 Jahren angegeben hat, hat in seinen nach Artikel 22 der Verfassung der Internationalen Arbeitsorganisation9 vorzulegenden Berichten über die
+Mindestalter von 14 Jahren angegeben hat, hat in seinen nach Artikel 22 der Verfassung der Internationalen Arbeitsorganisation8 vorzulegenden Berichten über die
 Durchführung dieses Übereinkommens anzugeben:
 
-9
+8
 
 2
+
+SR 0.820.1
+
+Mindestalter für die Zulassung zur Beschäftigung. Übereink. Nr. 138
+
+0.822.723.8
 
 a)
 
@@ -110,12 +115,6 @@ dass die Gründe hierfür weiter bestehen oder
 b)
 
 dass es von einem bestimmten Zeitpunkt an darauf verzichtet, die betreffenden Bestimmungen weiter in Anspruch zu nehmen.
-
-SR 0.820.1
-
-Mindestalter für die Zulassung zur Beschäftigung. Übereink. Nr. 138
-
-0.822.723.8
 
 Art. 3
 1. Das Mindestalter für die Zulassung zu einer Beschäftigung oder Arbeit, die
@@ -132,19 +131,16 @@ Art. 4
 1. Soweit notwendig, kann die zuständige Stelle nach Anhörung der beteiligten
 Arbeitgeber- und Arbeitnehmerverbände, soweit solche bestehen, begrenzte Kategorien der Beschäftigung oder Arbeit, bei denen im Zusammenhang mit der Durchführung besondere Probleme von erheblicher Bedeutung entstehen, von der Anwendung
 dieses Übereinkommens ausnehmen.
-2. Jedes Mitglied, das dieses Übereinkommen ratifiziert, hat in seinem ersten Bericht, den es gemäss Artikel 22 der Verfassung der Internationalen Arbeitsorganisation10 über die Durchführung des Übereinkommens vorzulegen hat, die Kategorien der Beschäftigung oder Arbeit anzugeben, die gegebenenfalls auf Grund von
-Absatz 1 dieses Artikels von der Anwendung ausgeschlossen worden sind, unter
-Angabe der Gründe für deren Ausschluss, und in den folgenden Berichten den Stand
+2. Jedes Mitglied, das dieses Übereinkommen ratifiziert, hat in seinem ersten Bericht, den es gemäss Artikel 22 der Verfassung der Internationalen Arbeitsorganisation9 über die Durchführung des Übereinkommens vorzulegen hat, die Kategorien
+der Beschäftigung oder Arbeit anzugeben, die gegebenenfalls auf Grund von Absatz 1 dieses Artikels von der Anwendung ausgeschlossen worden sind, unter Angabe der Gründe für deren Ausschluss, und in den folgenden Berichten den Stand
 seiner Gesetzgebung und Praxis in Bezug auf die ausgeschlossenen Kategorien
 anzugeben und mitzuteilen, in welchem Umfang dem Übereinkommen in Bezug auf
 diese Kategorien entsprochen wurde oder entsprochen werden soll.
 3. Dieser Artikel berechtigt nicht dazu, eine Beschäftigung oder Arbeit im Sinne des
 Artikels 3 dieses Übereinkommens von der Anwendung dieses Übereinkommens
 auszunehmen.
-Art. 5
-1. Ein Mitglied, dessen Wirtschaft und Verwaltungseinrichtungen ungenügend entwickelt sind, kann nach Anhörung der beteiligten Arbeitgeber- und Arbeitnehmerverbände, soweit solche bestehen, den Geltungsbereich dieses Übereinkommens
-anfangs begrenzen.
-10
+
+9
 
 SR 0.820.1
 
@@ -154,6 +150,9 @@ SR 0.820.1
 
 Arbeitnehmerschutz
 
+Art. 5
+1. Ein Mitglied, dessen Wirtschaft und Verwaltungseinrichtungen ungenügend entwickelt sind, kann nach Anhörung der beteiligten Arbeitgeber- und Arbeitnehmerverbände, soweit solche bestehen, den Geltungsbereich dieses Übereinkommens
+anfangs begrenzen.
 2. Jedes Mitglied, das die Bestimmungen in Absatz 1 dieses Artikels in Anspruch
 nimmt, hat in einer seiner Ratifikationsurkunde beigefügten Erklärung die Wirtschaftszweige oder Betriebsarten anzugeben, auf die es die Bestimmungen des
 Übereinkommens anwenden wird.
@@ -167,7 +166,7 @@ bestimmt sind und die nicht regelmässig Lohnarbeiter beschäftigen.
 Artikel begrenzt hat,
 a)
 
-hat in seinen nach Artikel 22 der Verfassung der Internationalen Arbeitsorganisation11 vorzulegenden Berichten die allgemeine Lage in Bezug auf
+hat in seinen nach Artikel 22 der Verfassung der Internationalen Arbeitsorganisation10 vorzulegenden Berichten die allgemeine Lage in Bezug auf
 die Beschäftigung oder Arbeit von Jugendlichen und Kindern in den Wirtschaftszweigen anzugeben, die von dem Geltungsbereich dieses Übereinkommens ausgenommen sind, sowie anzugeben, inwieweit Fortschritte im
 Hinblick auf eine umfassendere Anwendung der Bestimmungen des Übereinkommens erzielt worden sind;
 
@@ -183,14 +182,19 @@ anderen Ausbildungsanstalten oder von Personen, die mindestens 14 Jahre alt sind
 in Betrieben ausgeführt werden, sofern diese Arbeiten unter Bedingungen verrichtet
 werden, die von der zuständigen Stelle nach Anhörung der beteiligten Arbeitgeberund Arbeitnehmerverbände, soweit solche bestehen, vorgeschrieben sind und einen
 integrierenden Bestandteil bilden
+a)
 
-11
+10
 
 4
 
-a)
-
 eines Bildungs- oder Ausbildungslehrgangs, für den eine Schule oder Ausbildungsanstalt die Hauptverantwortung trägt;
+
+SR 0.820.1
+
+Mindestalter für die Zulassung zur Beschäftigung. Übereink. Nr. 138
+
+0.822.723.8
 
 b)
 
@@ -201,12 +205,6 @@ c)
 
 eines Beratungs- oder Orientierungsprogramms, das dazu bestimmt ist, die
 Wahl eines Berufs oder eines Ausbildungsganges zu erleichtern.
-
-SR 0.820.1
-
-Mindestalter für die Zulassung zur Beschäftigung. Übereink. Nr. 138
-
-0.822.723.8
 
 Art. 7
 1. Die innerstaatliche Gesetzgebung kann zulassen, dass Personen im Alter von 13
@@ -238,11 +236,6 @@ in Artikel 2 dieses Übereinkommens vorgesehenen Verbot der Beschäftigung oder
 Arbeit zulassen, beispielsweise zum Zweck der Teilnahme an künstlerischen Veranstaltungen.
 2. Derartige Genehmigungen haben die Zahl der Stunden für eine solche Beschäftigung oder Arbeit zu begrenzen und die Bedingungen vorzuschreiben, unter denen
 sie ausgeübt werden kann.
-Art. 9
-1. Die zuständige Stelle hat alle erforderlichen Massnahmen, einschliesslich geeigneter Zwangsmassnahmen, zu treffen, um die wirksame Durchführung der Bestimmungen dieses Übereinkommens zu gewährleisten.
-2. Die innerstaatliche Gesetzgebung oder die zuständige Stelle hat die Personen zu
-bezeichnen, die für die Einhaltung der zur Durchführung des Übereinkommens
-getroffenen Bestimmungen verantwortlich sind.
 
 5
 
@@ -250,6 +243,11 @@ getroffenen Bestimmungen verantwortlich sind.
 
 Arbeitnehmerschutz
 
+Art. 9
+1. Die zuständige Stelle hat alle erforderlichen Massnahmen, einschliesslich geeigneter Zwangsmassnahmen, zu treffen, um die wirksame Durchführung der Bestimmungen dieses Übereinkommens zu gewährleisten.
+2. Die innerstaatliche Gesetzgebung oder die zuständige Stelle hat die Personen zu
+bezeichnen, die für die Einhaltung der zur Durchführung des Übereinkommens
+getroffenen Bestimmungen verantwortlich sind.
 3. Die innerstaatliche Gesetzgebung oder die zuständige Stelle hat die Aufzeichnungen oder anderen Unterlagen zu bestimmen, die vom Arbeitgeber zu führen und zur
 Verfügung zu stellen sind; diese Aufzeichnungen oder Unterlagen haben Namen,
 Alter oder Geburtsdatum, soweit möglich ordnungsgemäss bescheinigt, der von ihm
@@ -272,25 +270,24 @@ mehr ratifiziert werden, in dem alle Mitglieder, die ihnen beigetreten waren, du
 die Ratifikation dieses Übereinkommens oder durch eine dem Generaldirektor des
 Internationalen Arbeitsamtes übermittelte Erklärung hierzu ihre Zustimmung gegeben haben.
 4. Die Übernahme der Verpflichtungen aus diesem Übereinkommen
+a)
 
 6
 
-a)
-
 durch ein Mitglied, das das Abgeänderte Übereinkommen über das Mindestalter (Gewerbe), 1937, ratifiziert hat und gemäss Artikel 2 dieses Übereinkommens ein Mindestalter angibt, das nicht unter 15 Jahren liegt, schliesst
+
+Mindestalter für die Zulassung zur Beschäftigung. Übereink. Nr. 138
+
+0.822.723.8
+
 ohne weiteres die sofortige Kündigung des vorgenannten Übereinkommens
 in sich,
-
 b)
 
 in Bezug auf nichtgewerbliche Arbeiten im Sinne des Übereinkommens über
 das Mindestalter (nichtgewerbliche Arbeiten), 1932, durch ein Mitglied, das
 jenes Übereinkommen ratifiziert hat, schliesst ohne weiteres die sofortige
 Kündigung des vorgenannten Übereinkommens in sich,
-
-Mindestalter für die Zulassung zur Beschäftigung. Übereink. Nr. 138
-
-0.822.723.8
 
 c)
 
@@ -336,18 +333,16 @@ in Bezug auf die Landwirtschaft schliesst die Kündigung des Übereinkommens üb
 c)
 
 in Bezug auf die Beschäftigung in der Seeschifffahrt schliesst die Kündigung des Übereinkommens über das Mindestalter (Arbeit auf See), 1920,
-gemäss Artikel 10 jenes Übereinkommens und des Übereinkommens über
-das Mindestalter (Kohlenzieher und Heizer), 1921, gemäss Artikel 12 jenes
-Übereinkommens in sich,
-
-vorausgesetzt, dass dieses Übereinkommen in Kraft getreten ist.
-
 7
 
 0.822.723.8
 
 Arbeitnehmerschutz
 
+gemäss Artikel 10 jenes Übereinkommens und des Übereinkommens über
+das Mindestalter (Kohlenzieher und Heizer), 1921, gemäss Artikel 12 jenes
+Übereinkommens in sich,
+vorausgesetzt, dass dieses Übereinkommen in Kraft getreten ist.
 Art. 11
 Die förmlichen Ratifikationen dieses Übereinkommens sind dem Generaldirektor
 des Internationalen Arbeitsamtes zur Eintragung mitzuteilen.
@@ -377,19 +372,14 @@ Eintragung der zweiten Ratifikation, die ihm mitgeteilt wird, Kenntnis gibt, auf
 Zeitpunkt aufmerksam machen, in dem dieses Übereinkommen in Kraft tritt.
 Art. 15
 Der Generaldirektor des Internationalen Arbeitsamtes übermittelt dem Generalsekretär der Vereinten Nationen zwecks Eintragung nach Artikel 102 der Charta der
-Vereinten Nationen12 vollständige Auskünfte über alle von ihm nach Massgabe der
-vorausgehenden Artikel eingetragenen Ratifikationen und Kündigungen.
-
-12
-
 8
-
-SR 0.120
 
 Mindestalter für die Zulassung zur Beschäftigung. Übereink. Nr. 138
 
 0.822.723.8
 
+Vereinten Nationen11 vollständige Auskünfte über alle von ihm nach Massgabe der
+vorausgehenden Artikel eingetragenen Ratifikationen und Kündigungen.
 Art. 16
 Der Verwaltungsrat des Internationalen Arbeitsamtes hat, sooft er es für nötig erachtet, der Allgemeinen Konferenz einen Bericht über die Durchführung dieses Übereinkommens zu erstatten und zu prüfen, ob die Frage seiner gänzlichen oder teilweisen Abänderung auf die Tagesordnung der Konferenz gesetzt werden soll.
 Art. 17
@@ -414,13 +404,17 @@ Art. 18
 Der französische und der englische Wortlaut dieses Übereinkommens sind in gleicher Weise massgebend.
 (Es folgen die Unterschriften)
 
+11
+
+SR 0.120
+
 9
 
 0.822.723.8
 
 Arbeitnehmerschutz
 
-Geltungsbereich am 13. Mai 201413
+Geltungsbereich am 9. August 201812
 Vertragsstaaten
 
 Ratifikation
@@ -428,43 +422,45 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
-Afghanistana
-Ägyptena
-Albanienb
-Algerienb
-Angolaa
-Antigua und Barbudab
-Äquatorialguineaa
-Argentiniena
-Armenienb
-Aserbaidschanb
-Äthiopiena
-Bahamasa
-Barbadosc
-Belarusb
-Belgienc
-Belizea
-Benina
-Boliviena
-Bosnien und Herzegowinac
-Botsuanaa
-Brasilienb
-Bruneib
-Bulgarienb
-Burkina Fasoc
-Burundia
-Chilec
+Afghanistan a
+Ägypten a
+Albanien b
+Algerien b
+Angola a
+Antigua und Barbuda b
+Äquatorialguinea a
+Argentinien a
+Armenien b
+Aserbaidschan b
+Äthiopien a
+Bahamas a
+Barbado sc
+Belarus b
+Belgien c
+Belize a
+Benin a
+Bolivien a
+Bosnien und Herzegowina c
+Botsuana a
+Brasilien b
+Brunei b
+Bulgarien b
+Burkina Faso c
+Burundi a
+Chile c
 China* b
 Hongkong* c d
-Macaub e
-Costa Ricac
-Côte d’Ivoirea
-Dänemarkc f
+Macau b e
+Costa Rica c
+Côte d’Ivoire a
+Dänemark c f
 Deutschlandc
-Dominicac
+Dominica c
 Dominikanische Republik* a
-Dschibutib
-Ecuadora
+Dschibuti b
+Ecuador a
+El Salvador a
+Eritrea a
 
 7. April
 2010
@@ -536,6 +532,10 @@ Ecuadora
 14. Juni
 2005
 19. September 2000
+23. Januar
+1996
+22. Februar
+2000
 
 7. April
 9. Juni
@@ -574,8 +574,10 @@ Ecuadora
 15. Juni
 14. Juni
 19. September
+23. Januar
+22. Februar
 
-13
+12
 
 10
 
@@ -616,10 +618,12 @@ Ecuadora
 2000
 2006
 2001
+1997
+2001
 
-AS 2001 1436, 2005 1751, 2006 4207, 2010 3995, 2013 407 und 2014 1225. Eine
-aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA
-(www.eda.admin.ch/vertraege).
+AS 2001 1427, 2005 1751, 2006 4207, 2010 3995, 2013 407, 2014 1225, 2018 3075.
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite
+des EDA (www.eda.admin.ch/vertraege).
 
 0.822.723.8
 
@@ -632,53 +636,51 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
-El Salvadora
-Eritreaa
-Estlandc
-Fidschic
-Finnlandc
-Frankreichb
-Gabunb
-Gambiaa
-Georgienc
-Ghanac
-Grenadab
-Griechenlandc
-Guatemalaa
-Guineab
-Guinea-Bissaua
-Guyanac
-Haitia
-Hondurasa
-Indonesienc
-Irakc
-Irlandb
-Islandc
-Israelc
-Italienc
-Jamaikac
-Japanc
-Jemena
-Jordanienb
-Kambodschaa
-Kameruna
-Kap Verdec
-Kasachstanb
-Katarb
-Keniab
-Kirgisistanb
-Kiribatia
-Kolumbiena
-Komorenc
-Kongo (Brazzaville)a
-Kongo (Kinshasa)a
-Korea (Süd-)c
-Kroatienc
+Estland c
+Fidschi c
+Finnland c
+Frankreich b
+Gabun b
+Gambia a
+Georgien c
+Ghana c
+Grenada b
+Griechenland c
+Guatemala a
+Guinea b
+Guinea-Bissau a
+Guyana c
+Haiti a
+Honduras a
+Indien a
+Indonesien c
+Irak c
+Irland b
+Island c
+Israel c
+Italien c
+Jamaika c
+Japan c
+Jemen a
+Jordanien b
+Kambodscha a
+Kamerun a
+Kap Verde c
+Kasachstan b
+Katar b
+Kenia b
+Kirgisistan b
+Kiribati a
+Kolumbien a
+Komoren c
+Kongo (Brazzaville) a
+Kongo (Kinshasa) a
+Korea (Süd-) c
+Kroatien c
+Kuba c
+Kuwait c
+Laos a
 
-23. Januar
-1996
-22. Februar
-2000
 15. März
 2007
 3. Januar
@@ -709,6 +711,8 @@ Kroatienc
 2009
 9. Juni
 1980
+13. Juni
+2017
 7. Juni
 1999
 13. Februar
@@ -755,9 +759,12 @@ Kroatienc
 1999
 8. Oktober
 1991 N
+7. März
+1975
+15. November 1999
+13. Juni
+2005
 
-23. Januar
-22. Februar
 15. März
 3. Januar
 13. Januar
@@ -774,6 +781,7 @@ Kroatienc
 15. April
 3. Juni
 9. Juni
+13. Juni
 7. Juni
 13. Februar
 22. Juni
@@ -798,9 +806,10 @@ Kroatienc
 20. Juni
 28. Januar
 8. Oktober
+7. März
+15. November
+13. Juni
 
-1997
-2001
 2008
 2004
 1977
@@ -817,6 +826,7 @@ Kroatienc
 1999
 2010
 1981
+2018
 2000
 1986
 1979
@@ -841,7 +851,9 @@ Kroatienc
 2002
 2000
 1991
-
+1976
+2000
+2006
 11
 
 0.822.723.8
@@ -855,54 +867,51 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
-Kubac
-Kuwaitc
-Laosa
-Lesothoc
-Lettlandc
-Libanona
-Libyenc
-Litauenb
-Luxemburgc
-Madagaskarc
-Malawia
-Malaysiac
-Maledivenb
-Malic
-Maltab
-Marokkoc
-Mauretaniena
-Mauritiusc
-Mazedonienc
-Moldaub
-Mongoleic
-Montenegroc
-Mosambikc
-Namibiaa
-Nepala
-Nicaraguaa
+Lesotho c
+Lettland c
+Libanon a
+Libyen c
+Litauen b
+Luxemburg c
+Madagaskar c
+Malawi a
+Malaysia c
+Malediven b
+Mali c
+Malta b
+Marokko c
+Mauretanien a
+Mauritius c
+Mazedonien c
+Mexiko c
+Moldau b
+Mongolei c
+Montenegro c
+Mosambik c
+Namibia a
+Nepal a
+Nicaragua a
 Niederlande* c
-Arubaa e
-Nigera
-Nigeriac
-Norwegenc
-Omanb
-Österreichc
-Pakistana
+Aruba a e
+Niger a
+Nigeria c
+Norwegen c
+Oman b
+Österreich c
+Pakistan a
 Panama* a
-Papua-Neuguineab
-Paraguaya
-Perua
-Philippinenc
-Polenc
+Papua-Neuguinea b
+Paraguay a
+Peru a
+Philippinen c
+Polen c
 Portugal* b
-Ruandaa
+Ruanda a
+Rumänien b
+Russland b
+Salomoninseln a
+Sambia c
 
-7. März
-1975
-15. November 1999
-13. Juni
-2005
 14. Juni
 2001
 2. Juni
@@ -931,6 +940,8 @@ Ruandaa
 30. Juli
 1990
 17. November 1991 N
+10. Juni
+2015
 21. September 1999
 16. Dezember 2002
 3. Juni
@@ -969,10 +980,14 @@ Ruandaa
 1998
 15. April
 1981
+19. November 1975
+3. Mai
+1979
+22. April
+2013
+9. Februar
+1976
 
-7. März
-15. November
-13. Juni
 14. Juni
 2. Juni
 10. Juni
@@ -989,6 +1004,7 @@ Ruandaa
 3. Dezember
 30. Juli
 17. November
+10. Juni
 21. September
 16. Dezember
 3. Juni
@@ -1012,12 +1028,13 @@ Ruandaa
 22. März
 20. Mai
 15. April
+19. November
+3. Mai
+22. April
+9. Februar
 
 12
 
-1976
-2000
-2006
 2002
 2007
 2004
@@ -1034,6 +1051,7 @@ Ruandaa
 2002
 1991
 1991
+2016
 2000
 2003
 2006
@@ -1057,6 +1075,10 @@ Ruandaa
 1979
 1999
 1982
+1976
+1980
+2014
+1977
 
 0.822.723.8
 
@@ -1069,58 +1091,50 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
-Rumänienb
-Russlandb
-Salomoninselna
-Sambiac
-Samoac
-San Marinob
-São Tomé und Príncipea
-Saudi-Arabienc
-Schwedenc
+Samoa c
+San Marino b
+São Tomé und Príncipe a
+Saudi-Arabien c
+Schweden c
 Schweiz* c
 Senegal* c
-Serbienc
-Seychellenc
-Sierra Leonec
-Simbabwe
-Singapurc
-Slowakeic
-Slowenienc
-Spanienc
-Sri Lankaa
-St. Kitts und Nevisb
-St. Vincent und die Grenadinena
-Südafrikac
-Sudana
-Südsudana
-Swasilandc
-Syrienc
-Tadschikistanb
-Tansaniaa
+Serbien c
+Seychellen c
+Sierra Leone c
+Simbabwe a
+Singapur c
+Slowakei c
+Slowenien c
+Spanien c
+Sri Lanka a
+St. Kitts und Nevis b
+St. Vincent und die Grenadinen a
+Südafrika c
+Sudan a
+Südsudan a
+Suriname b
+Swasiland c
+Syrien c
+Tadschikistan b
+Tansania a
 Thailand* c
-Togoa
-Trinidad und Tobagob
-Tschada
-Tschechische Republikc
-Tunesienb
-Turkmenistanb
-Türkeic
-Ugandaa
-Ukraineb
-Ungarnb
-Uruguayc
-Usbekistanc
-Venezuelaa
-Vereinigte Arabische Emiratec
+Togo a
+Trinidad und Tobago b
+Tschad a
+Tschechische Republik c
+Tunesien b
+Turkmenistan b
+Türkei c
+Uganda a
+Ukraine b
+Ungarn b
+Uruguay c
+Usbekistan c
+Venezuela a
+Vereinigte Arabische Emirate c
+Vereinigtes Königreich* b
+Vietnam c
 
-19. November 1975
-3. Mai
-1979
-22. April
-2013
-9. Februar
-1976
 29. Oktober
 2008
 1. Februar
@@ -1159,6 +1173,8 @@ Vereinigte Arabische Emiratec
 2003
 29. April
 2012
+15. Januar
+2018
 23. Oktober
 2002
 18. September 2001
@@ -1193,11 +1209,11 @@ Vereinigte Arabische Emiratec
 1987
 2. Oktober
 1998
+7. Juni
+2000
+24. Juni
+2003
 
-19. November
-3. Mai
-22. April
-9. Februar
 29. Oktober
 1. Februar
 4. Mai
@@ -1219,6 +1235,7 @@ Vereinigte Arabische Emiratec
 30. März
 7. März
 29. April
+15. Januar
 23. Oktober
 18. September
 26. November
@@ -1238,11 +1255,9 @@ Vereinigte Arabische Emiratec
 6. März
 15. Juli
 2. Oktober
+7. Juni
+24. Juni
 
-1976
-1980
-2014
-1977
 2009
 1996
 2006
@@ -1264,6 +1279,7 @@ Vereinigte Arabische Emiratec
 2001
 2004
 2013
+2019
 2003
 2002
 1994
@@ -1283,6 +1299,9 @@ Vereinigte Arabische Emiratec
 2009
 1988
 1999
+2001
+2004
+
 13
 
 0.822.723.8
@@ -1294,52 +1313,33 @@ Vertragsstaaten
 Ratifikation
 Nachfolgeerklärung (N)
 
-Vereinigtes Königreich* b
-Vietnamc
-Zentralafrikanische Republika
-Zypernc
+Zentralafrikanische Republik a
+Zypern c
 
-7. Juni
-24. Juni
 28. Juni
 2. Oktober
-
-*
-
-a
-b
-c
-d
-e
-f
 
 Inkrafttreten
 
 2000
-2003
-2000
 1997
 
-7. Juni
-24. Juni
 28. Juni
 2. Oktober
 
 2001
-2004
-2001
 1998
 
-Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme
-jener der Schweiz. Die französischen und englischen Texte können auf der Internetseite
-der Internationalen Arbeitsorganisation: www.ilo.org eingesehen oder bei der Direktion
-für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden.
-Das Mindestalter nach Art. 2 Abs. 1 ist auf 14 Jahre festgesetzt.
-Das Mindestalter nach Art. 2 Abs. 1 ist auf 16 Jahre festgesetzt.
-Das Mindestalter nach Art. 2 Abs. 1 ist auf 15 Jahre festgesetzt.
-Anwendung mit Abweichungen.
-Anwendung ohne Abweichungen.
-Nicht anwendbar auf die Färöer-Inseln und Grönland.
+* Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme
+jener der Schweiz. Die französischen und englischen Texte können auf der Internetseite der
+Internationalen Arbeitsorganisation: www.ilo.org eingesehen oder bei der Direktion für
+Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden.
+a Das Mindestalter nach Art. 2 Abs. 1 ist auf 14 Jahre festgesetzt.
+b Das Mindestalter nach Art. 2 Abs. 1 ist auf 16 Jahre festgesetzt.
+c Das Mindestalter nach Art. 2 Abs. 1 ist auf 15 Jahre festgesetzt.
+d Anwendung mit Abweichungen.
+e Anwendung ohne Abweichungen.
+f Nicht anwendbar auf die Färöer-Inseln und Grönland.
 
 Vorbehalte und Erklärungen
 Schweiz

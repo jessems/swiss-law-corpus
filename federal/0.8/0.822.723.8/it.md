@@ -4,67 +4,65 @@ sr: "0.822.723.8"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/204"
 title: "Convenzione n. 138 del 26 giugno 1973 concernente l'età minima di ammissione all'impiego"
 lang: "it"
-version: "2014-05-13"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/204/20140513/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-204-20140513-it-pdf-a.pdf"
+version: "2018-08-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/204/20180809/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-204-20180809-it-pdf-a.pdf"
 format: "pdf"
 ---
 
-Traduzione1
+Traduzione
 
 0.822.723.8
 
 Convenzione n. 138
 concernente l’età minima di ammissione all’impiego
 Conclusa a Ginevra il 26 giugno 1973
-Approvata dall’Assemblea federale il 18 marzo 1999 2
-Ratificata con strumenti depositati dalla Svizzera il 17 agosto 1999 3
-Entrata in vigore per la Svizzera il 17 agosto 2000 4
+Approvata dall’Assemblea federale il 18 marzo 1999 1
+Ratificata con strumenti depositati dalla Svizzera il 17 agosto 1999 2
+Entrata in vigore per la Svizzera il 17 agosto 2000 3
 
-(Stato 13 maggio 2014)
+(Stato 9 agosto 2018)
 
 La Conferenza generale dell’Organizzazione internazionale del lavoro,
 convocata a Ginevra dal Consiglio d’amministrazione dell’Ufficio internazionale del
 lavoro, e riunitasi il 6 giugno 1973, nella sua cinquantottesima sessione;
 dopo aver deciso di adottare diverse proposte concernenti l’età minima di ammissione all’impiego, questione che costituisce il quarto punto all’ordine del giorno
 della sessione;
-considerati i termini della Convenzione sull’età minima (industria), 19195, della
+considerati i termini della Convenzione sull’età minima (industria), 19194, della
 Convenzione sull’età minima (lavoro marittimo), 1920, della Convenzione sull’età
 minima (agricoltura), 1921, della Convenzione sull’età minima (carbonai e fochisti),
-19216, della Convenzione sull’età minima (lavori non industriali), 1932, la convenzione (modificata) sull’età minima (lavoro marittimo), 19367, della Convenzione
+19215, della Convenzione sull’età minima (lavori non industriali), 1932, la convenzione (modificata) sull’età minima (lavoro marittimo), 19366, della Convenzione
 (modificata) dell’età minima (industria), 1937, della Convenzione (modificata)
 sull’età minima (lavori non industriali), 1937, della Convenzione sull’età minima
 (pescatori), 1959, e della Convenzione sull’età minima (lavori in sotterraneo),
-19658;
+19657;
 considerato che è giunto il momento di adottare uno strumento generale a tale
 riguardo, che dovrebbe progressivamente sostituire gli strumenti esistenti applicabili
 a settori economici limitati, in vista dell’abolizione totale del lavoro infantile;
+
 RU 2001 1427; FF 1999 447
 1
-Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della
-presente Raccolta.
-2
 RU 2001 1426
-3
+2
 In occasione della ratifica, la Svizzera ha preannunciato le seguenti Conv. dell’OIL con
 effetto al 17 ago. 2000:
 Conv. n. 58 del 24 ott. 1936 che determina l’età minima per l’ammissione dei fanciulli al
 lavoro marittimo [RU 1960 494, 1962 1411 1413 art. 1].
 Conv. n. 123 del 22 giu. 1965 sull’età minima di ammissione ai lavori sotterranei nelle
 miniere [RU 1968 175].
-4
+3
 All’atto dell’entrata in vigore, la Svizzera è liberata con effetto immediato dagli obblighi
 che scaturiscono dalle seguenti Conv. dell’OIL:
 Conv. n. 5 del 28 nov. 1919 che fissa l’età minima per l’ammissione dei fanciulli ai lavori
 industriali [CS 14 8; RU 1962 1411 1413 art. 1].
 Conv. n. 15 dell’11 nov. 1921 concernente l’età minima per l’assunzione nel servizio
 delle stive e delle caldaia [RU 1960 484, 1962 1411 1413 art. 1].
-5
+4
 [CS 14 8; RU 1962 1411 1413 art. 1]
-6
+5
 [RU 1960 484, 1962 1411 1413 art. 1]
-7
+6
 [RU 1960 494, 1962 1411 1413 art. 1]
-8
+7
 [RU 1968 175]
 
 1
@@ -97,10 +95,10 @@ può, consultate le associazioni di datori di lavoro e di lavoratori interessati
 esistono, specificare, in una prima tappa, un’età minima di quattordici anni.
 5. Ciascun membro che ha specificato un’età minima di quattordici anni in virtù del
 paragrafo precedente deve, nei rapporti che esso è tenuto a presentare ai sensi
-dell’articolo 22 della Costituzione dell’Organizzazione internazionale del lavoro9,
+dell’articolo 22 della Costituzione dell’Organizzazione internazionale del lavoro8,
 dichiarare:
 
-9
+8
 
 2
 
@@ -137,7 +135,7 @@ applicare la presente Convenzione a categorie limitate d’impiego o di lavoro q
 l’applicazione della presente Convenzione a dette categorie comportasse difficoltà
 essenziali e speciali d’esecuzione.
 2. Ciascun Membro che ratifica la presente Convenzione deve, nel primo rapporto
-sull’applicazione della stessa che esso è tenuto a presentare conformemente all’articolo 22 della Costituzione dell’Organizzazione internazionale del lavoro10, indicare,
+sull’applicazione della stessa che esso è tenuto a presentare conformemente all’articolo 22 della Costituzione dell’Organizzazione internazionale del lavoro9, indicare,
 con motivi a sostegno, le categorie d’impiego che sarebbero state oggetto di
 un’esclusione ai sensi del paragrafo 1 del presente articolo, e esporre, nei rapporti
 ulteriori, la situazione della sua legislazione e della sua prassi in merito a tali categorie, precisando in quale misura sia stato dato seguito o sia proposto di dare seguito
@@ -150,7 +148,7 @@ d’applicazione della presente Convenzione.
 2. Ciascun Membro che si prevale del paragrafo 1 del presente articolo deve specificare, in una dichiarazione allegata alla sua ratifica, i settori di attività economica o i
 tipi di imprese cui si applicano le disposizioni della presente Convenzione.
 
-10
+9
 
 RS 0.820.1
 
@@ -170,7 +168,7 @@ locale e che non impiegano regolarmente lavoratori salariati.
 virtù del presente articolo:
 a)
 
-deve esporre, nei rapporti che esso è tenuto a presentare in virtù dell’articolo 22 della Costituzione dell’Organizzazione internazionale del lavoro11,
+deve esporre, nei rapporti che esso è tenuto a presentare in virtù dell’articolo 22 della Costituzione dell’Organizzazione internazionale del lavoro10,
 la situazione generale dell’impiego o del lavoro degli adolescenti e dei fanciulli nei settori d’attività che sono esclusi dal campo d’applicazione della
 presente Convenzione nonché tutti i progressi realizzati in vista di una più
 vasta applicazione delle disposizioni della Convenzione;
@@ -206,7 +204,7 @@ quindici anni per lavori leggeri o l’esecuzione, da parte di queste persone, d
 lavori a condizione che gli stessi:
 a)
 
-11
+10
 
 4
 
@@ -374,7 +372,7 @@ comunicata, il Direttore generale richiama l’attenzione dei Membri dell’Orga
 Art. 15
 Il Direttore generale dell’Ufficio internazionale del lavoro comunica al Segretario
 generale delle Nazioni Unite, ai fini di registrazione, conformemente all’articolo 102
-della Carta delle Nazioni Unite12, informazioni complete concernenti qualsiasi
+della Carta delle Nazioni Unite11, informazioni complete concernenti qualsiasi
 ratifica e atto di denuncia che egli ha registrato conformemente agli articoli precedenti.
 Art. 16
 Ogni volta che lo ritiene necessario, il Consiglio d’amministrazione dell’Ufficio
@@ -385,7 +383,7 @@ Art. 17
 parte la presente Convenzione, e salvo che la nuova Convenzione non disponga
 altrimenti:
 
-12
+11
 
 8
 
@@ -419,50 +417,52 @@ fede.
 
 Tutela dei lavoratori
 
-Campo d’applicazione il 13 maggio 201413
+Campo d’applicazione il 9 agosto 201812
 Stati partecipanti
 
 Ratifica
 Dichiarazione di
 successione (S)
 
-Afghanistana
-Albaniab
-Algeriab
-Angolaa
-Antigua e Barbudab
-Arabia Sauditac
-Argentinaa
-Armeniab
+Afghanistan a
+Albania b
+Algeria b
+Angola a
+Antigua e Barbuda b
+Arabia Saudita c
+Argentina a
+Armenia b
 Austriac
-Azerbaigianb
-Bahamasa
-Barbadosc
-Belarusb
-Belgioc
-Belizea
-Benina
-Boliviaa
-Bosnia e Erzegovinac
-Botswanaa
-Brasileb
-Bruneib
-Bulgariab
-Burkina Fasoc
-Burundia
-Cambogiaa
-Cameruna
-Capo Verdec
-Ceca, Repubblicac
-Ciada
-Cilec
+Azerbaigian b
+Bahamas a
+Barbados c
+Belarus b
+Belgio c
+Belize a
+Benin a
+Bolivia a
+Bosnia e Erzegovina c
+Botswana a
+Brasile b
+Brunei b
+Bulgaria b
+Burkina Faso c
+Burundi a
+Cambogia a
+Camerun a
+Capo Verde c
+Ceca, Repubblica c
+Ciad a
+Cile c
 Cina* b
 Hong Kong* c d
-Macaob e
+Macao b e
 Ciproc
-Colombiaa
-Comorec
-Congo (Brazzaville)a
+Colombia a
+Comore c
+Congo (Brazzaville) a
+Congo (Kinshasa) a
+Corea (Sud) c
 
 7 aprile
 16 febbraio
@@ -501,8 +501,10 @@ Congo (Brazzaville)a
 2 febbraio
 17 marzo
 26 novembre
+20 giugno
+28 gennaio
 
-13
+12
 
 10
 
@@ -545,6 +547,8 @@ Entrata in vigore
 2001
 2004
 1999
+2001
+1999
 
 7 aprile
 16 febbraio
@@ -583,10 +587,8 @@ Entrata in vigore
 2 febbraio
 17 marzo
 26 novembre
-
-RU 2001 1427, 2005 1751, 2006 4207, 2010 3995, 2013 407 e 2014 1225.
-Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE (www.dfae.admin.ch/trattati).
+20 giugno
+28 gennaio
 
 2011
 1999
@@ -625,6 +627,12 @@ DFAE (www.dfae.admin.ch/trattati).
 2002
 2005
 2000
+2002
+2000
+
+RU 2001 1427, 2005 1751, 2006 4207, 2010 3995, 2013 407, 2014 1225 e 2018 3075.
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet
+del DFAE (www.dfae.admin.ch/trattati).
 
 0.822.723.8
 
@@ -636,51 +644,51 @@ Ratifica
 Dichiarazione di
 successione (S)
 
-Congo (Kinshasa)a
-Corea (Sud)c
-Costa Ricac
-Côte d’Ivoirea
-Croaziac
-Cubac
-Danimarcac f
-Dominicac
+Costa Rica c
+Côte d’Ivoire a
+Croazia c
+Cuba c
+Danimarca c f
+Dominica c
 Dominicana, Repubblica* a
-Ecuadora
+Ecuador a
 Egittoa
-El Salvadora
-Emirati Arabi Unitic
-Eritreaa
-Estoniac
-Etiopiaa
-Figic
-Filippinec
-Finlandiac
-Franciab
-Gabonb
-Gambiaa
-Georgiac
-Germaniac
-Ghanab
-Giamaicac
-Giapponec
-Gibutib
-Giordaniab
-Greciac
-Grenadab
-Guatemalaa
-Guineab
-Guinea equatorialea
-Guinea-Bissaua
-Guyanac
-Haitia
-Hondurasa
-Indonesiac
-Iraqc
-Irlandab
-Islandac
+El Salvador a
+Emirati Arabi Uniti c
+Eritrea a
+Estonia c
+Etiopia a
+Figi c
+Filippine c
+Finlandia c
+Francia b
+Gabon b
+Gambia a
+Georgia c
+Germania c
+Ghana b
+Giamaica c
+Giappone c
+Gibuti b
+Giordania b
+Grecia c
+Grenada b
+Guatemala a
+Guinea equatoriale a
+Guinea b
+Guinea-Bissau a
+Guyana c
+Haiti a
+Honduras a
+India a
+Indonesia c
+Iraq c
+Irlanda b
+Islanda c
+Israele c
+Italia c
+Kazakstan b
 
-20 giugno
-28 gennaio
 11 giugno
 7 febbraio
 8 ottobre
@@ -711,21 +719,23 @@ Islandac
 14 marzo
 14 maggio
 27 aprile
-6 giugno
 12 giugno
+6 giugno
 5 marzo
 15 aprile
 3 giugno
 9 giugno
+13 giugno
 7 giugno
 13 febbraio
 22 giugno
 6 dicembre
+21 giugno
+28 luglio
+18 maggio
 
 Entrata in vigore
 
-2001
-1999
 1976
 2003
 1991 S
@@ -756,19 +766,21 @@ Entrata in vigore
 1986
 2003
 1990
-2003
 1985
+2003
 2009
 1998
 2009
 1980
+2017
 1999
 1985
 1978
 1999
+1979
+1981
+2001
 
-20 giugno
-28 gennaio
 11 giugno
 7 febbraio
 8 ottobre
@@ -799,19 +811,21 @@ Entrata in vigore
 14 marzo
 14 maggio
 27 aprile
-6 giugno
 12 giugno
+6 giugno
 5 marzo
 15 aprile
 3 giugno
 9 giugno
+13 giugno
 7 giugno
 13 febbraio
 22 giugno
 6 dicembre
+21 giugno
+28 luglio
+18 maggio
 
-2002
-2000
 1977
 2004
 1991
@@ -842,17 +856,20 @@ Entrata in vigore
 1987
 2004
 1991
-2004
 1986
+2004
 2010
 1999
 2010
 1981
+2018
 2000
 1986
 1979
 2000
-
+1980
+1982
+2002
 11
 
 0.822.723.8
@@ -865,52 +882,51 @@ Ratifica
 Dichiarazione di
 successione (S)
 
-Israelec
-Italiac
-Kazakstanb
-Kenyab
-Kirghizistanb
-Kiribatia
-Kuwaitc
-Laosa
-Lesothoc
-Lettoniac
-Libanoa
-Libiac
-Lituaniab
-Lussemburgoc
-Macedoniac
-Madagascarc
-Malawia
-Malaysiac
-Maldiveb
-Malic
-Maltab
-Maroccoc
-Mauritaniaa
-Maurizioc
-Moldovab
-Mongoliac
-Montenegroc
-Mozambicoc
-Namibiaa
-Nepala
-Nicaraguaa
-Nigera
-Nigeriac
-Norvegiac
-Omanb
+Kenya b
+Kirghizistan b
+Kiribati a
+Kuwait c
+Laos a
+Lesotho c
+Lettonia c
+Libano a
+Libia c
+Lituania b
+Lussemburgo c
+Macedonia c
+Madagascar c
+Malawi a
+Malaysia c
+Maldive b
+Mali c
+Malta b
+Marocco c
+Mauritania a
+Maurizio c
+Messico c
+Moldova b
+Mongolia c
+Montenegro c
+Mozambico c
+Namibia a
+Nepal a
+Nicaragua a
+Niger a
+Nigeria c
+Norvegia c
+Oman b
 Paesi Bassi* c
-Arubaa e
-Pakistana
+Aruba a e
+Pakistan a
 Panama* a
-Papua Nuova Guineab
-Paraguaya
-Perùa
+Papua Nuova Guinea b
+Paraguay a
+Perù a
+Polonia c
+Portogallo* b
+Qatar b
+Regno Unito* b
 
-21 giugno
-28 luglio
-18 maggio
 9 aprile
 31 marzo
 17 giugno
@@ -932,6 +948,7 @@ Perùa
 6 gennaio
 3 dicembre
 30 luglio
+10 giugno
 21 settembre
 16 dicembre
 3 giugno
@@ -950,14 +967,15 @@ Perùa
 2 giugno
 3 marzo
 13 novembre
+22 marzo
+20 maggio
+3 gennaio
+7 giugno
 
 12
 
 Entrata in vigore
 
-1979
-1981
-2001
 1979
 1992
 2009
@@ -979,6 +997,7 @@ Entrata in vigore
 2000
 2001
 1990
+2015
 1999
 2002
 2006 S
@@ -997,10 +1016,11 @@ Entrata in vigore
 2000
 2004
 2002
+1978
+1998
+2006
+2000
 
-21 giugno
-28 luglio
-18 maggio
 9 aprile
 31 marzo
 17 giugno
@@ -1022,6 +1042,7 @@ Entrata in vigore
 6 gennaio
 3 dicembre
 30 luglio
+10 giugno
 21 settembre
 16 dicembre
 3 giugno
@@ -1040,10 +1061,11 @@ Entrata in vigore
 2 giugno
 3 marzo
 13 novembre
+22 marzo
+20 maggio
+3 gennaio
+7 giugno
 
-1980
-1982
-2002
 1980
 1993
 2010
@@ -1065,6 +1087,7 @@ Entrata in vigore
 2001
 2002
 1991
+2016
 2000
 2003
 2006
@@ -1083,6 +1106,10 @@ Entrata in vigore
 2001
 2005
 2003
+1979
+1999
+2007
+2001
 
 0.822.723.8
 
@@ -1094,53 +1121,51 @@ Ratifica
 Dichiarazione di
 successione (S)
 
-Poloniac
-Portogallo* b
-Qatarb
-Regno Unito* b
-Rep. Centrafricanaa
-Romaniab
-Ruandaa
-Russiab
-Saint Kitts e Nevisb
-Saint Vincent e Grenadinea
-Salomone, Isolea
-Samoac
-San Marinob
-São Tomé e Príncipea
-Seicellec
+Rep. Centrafricana a
+Romania b
+Ruanda a
+Russia b
+Saint Kitts e Nevis b
+Saint Vincent e Grenadine a
+Salomone, Isole a
+Samoa c
+San Marino b
+São Tomé e Príncipe a
+Seicelle c
 Senegal* c
-Serbiac
-Sierra Leonec
-Singaporec
-Siriac
-Slovacchiac
-Sloveniac
-Spagnac
-Sri Lankaa
-Sudafricac
-Sudan del Suda
-Sudana
-Sveziac
+Serbia c
+Sierra Leone c
+Singapore c
+Siria c
+Slovacchia c
+Slovenia c
+Spagna c
+Sri Lanka a
+Sudafrica c
+Sudan del Sud a
+Sudan a
+Suriname b
+Svezia c
 Svizzera* c
-Swazilandc
-Tagikistanb
-Tanzaniaa
+Swaziland c
+Tagikistan b
+Tanzania a
 Thailandia* c
-Togoa
-Trinidad e Tobagob
-Tunisiab
-Turchiac
-Turkmenistanb
-Ucrainab
-Ugandaa
-Ungheriab
-Uruguayc
+Togo a
+Trinidad e Tobago b
+Tunisia b
+Turchia c
+Turkmenistan b
+Ucraina b
+Uganda a
+Ungheria b
+Uruguay c
+Uzbekistan c
+Venezuela a
+Vietnam c
+Yemen a
+Zambia c
 
-22 marzo
-20 maggio
-3 gennaio
-7 giugno
 28 giugno
 19 novembre
 15 aprile
@@ -1164,6 +1189,7 @@ Uruguayc
 30 marzo
 29 aprile
 7 marzo
+15 gennaio
 23 aprile
 17 agosto
 23 ottobre
@@ -1179,13 +1205,14 @@ Uruguayc
 25 marzo
 28 maggio
 2 giugno
+6 marzo
+15 luglio
+24 giugno
+15 giugno
+9 febbraio
 
 Entrata in vigore
 
-1978
-1998
-2006
-2000
 2000
 1975
 1981
@@ -1209,6 +1236,7 @@ Entrata in vigore
 2000
 2012
 2003
+2018
 1990
 1999
 2002
@@ -1224,11 +1252,12 @@ Entrata in vigore
 2003
 1998
 1977
+2009
+1987
+2003
+2000
+1976
 
-22 marzo
-20 maggio
-3 gennaio
-7 giugno
 28 giugno
 19 novembre
 15 aprile
@@ -1252,6 +1281,7 @@ Entrata in vigore
 30 marzo
 29 aprile
 7 marzo
+15 gennaio
 23 aprile
 17 agosto
 23 ottobre
@@ -1267,11 +1297,12 @@ Entrata in vigore
 25 marzo
 28 maggio
 2 giugno
+6 marzo
+15 luglio
+24 giugno
+15 giugno
+9 febbraio
 
-1979
-1999
-2007
-2001
 2001
 1976
 1982
@@ -1295,6 +1326,7 @@ Entrata in vigore
 2001
 2013
 2004
+2019
 1991
 2000
 2003
@@ -1310,7 +1342,11 @@ Entrata in vigore
 2004
 1999
 1978
-
+2009
+1988
+2004
+2001
+1977
 13
 
 0.822.723.8
@@ -1323,62 +1359,27 @@ Ratifica
 Dichiarazione di
 successione (S)
 
-Uzbekistanc
-Venezuelaa
-Vietnamc
-Yemena
-Zambiac
-Zimbabwe
+Zimbabwe a
 
-6 marzo
-15 luglio
-24 giugno
-15 giugno
-9 febbraio
 6 giugno
-
-*
-
-a
-b
-c
-d
-e
-f
 
 Entrata in vigore
 
-2009
-1987
-2003
-2000
-1976
 2000
 
-6 marzo
-15 luglio
-24 giugno
-15 giugno
-9 febbraio
 6 giugno
 
-2009
-1988
-2004
-2001
-1977
 2001
 
-Riserve e dichiarazioni.
+* Riserve e dichiarazioni.
 Le riserve e dichiarazioni, ad eccezione di quelle della Svizzera, non sono pubblicate nella
-RU. I testi francesi e inglesi si possono consultare sul Sito Internet dell’Organizzazione
-internazionale del lavoro: www.ilo.org od ottenere presso la Direzione del diritto internazionale pubblico (DDIP), Sezione trattati internazionali, 3003 Berna.
-L’età minima conformemente all’art. 2 par. 1 è fissata a 14 anni.
-L’età minima conformemente all’art. 2 par. 1 è fissata a 16 anni.
-L’età minima conformemente all’art. 2 par. 1 è fissata a 15 anni.
-Applicazione con deroghe.
-Applicazione senza deroghe.
-Non si applica alle Isole Faeröer né alla Groenlandia.
+RU. I testi francesi e inglesi si possono consultare sul Sito Internet dell’Organizzazione internazionale del lavoro: www.ilo.org od ottenere presso la Direzione del diritto internazionale pubblico (DDIP), Sezione trattati internazionali, 3003 Berna.
+a L’età minima conformemente all’art. 2 par. 1 è fissata a 14 anni.
+b L’età minima conformemente all’art. 2 par. 1 è fissata a 16 anni.
+c L’età minima conformemente all’art. 2 par. 1 è fissata a 15 anni.
+d Applicazione con deroghe.
+e Applicazione senza deroghe.
+f Non si applica alle Isole Faeröer né alla Groenlandia.
 
 Riserve e dichiarazioni
 Svizzera

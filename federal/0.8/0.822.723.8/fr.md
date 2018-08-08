@@ -4,8 +4,8 @@ sr: "0.822.723.8"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/204"
 title: "Convention n<sup>o</sup> 138 du 26 juin 1973 concernant l'âge minimum d'admission à l'emploi"
 lang: "fr"
-version: "2014-05-13"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/204/20140513/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-204-20140513-fr-pdf-a.pdf"
+version: "2018-08-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/204/20180809/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-204-20180809-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approuvée par l’Assemblée fédérale le 18 mars 19991
 Instrument de ratification déposé par la Suisse le 17 août 19992
 Entrée en vigueur pour la Suisse le 17 août 20003
 
-(Etat le 13 mai 2014)
+(Etat le 9 août 2018)
 
 La Conférence générale de l’Organisation internationale du Travail,
 convoquée à Genève par le Conseil d’administration du Bureau international du
@@ -37,6 +37,7 @@ sur l’âge minimum (travaux non industriels), 1937, de la convention sur l’�
 considérant que le moment est venu d’adopter un instrument général sur ce sujet, qui
 devrait graduellement remplacer les instruments existants applicables à des secteurs
 économiques limités, en vue de l’abolition totale du travail des enfants;
+après avoir décidé que cet instrument prendrait la forme d’une convention internationale,
 
 RO 2001 1427; FF 1999 475
 1
@@ -68,8 +69,8 @@ Conv. no 15 sur l’âge minimum (soutiers et chauffeurs) du 11 nov. 1921
 
 Protection des travailleurs
 
-après avoir décidé que cet instrument prendrait la forme d’une convention internationale,
 adopte, ce vingt-sixième jour de juin mil neuf cent soixante-treize, la convention ciaprès, qui sera dénommée Convention sur l’âge minimum, 1973:
+
 Art. 1
 Tout Membre pour lequel la présente Convention est en vigueur s’engage à poursuivre une politique nationale visant à assurer l’abolition effective du travail des
 enfants et à élever progressivement l’âge minimum d’admission à l’emploi ou au
@@ -103,6 +104,7 @@ Art. 3
 ou les conditions dans lesquelles il s’exerce, est susceptible de compromettre la
 santé, la sécurité ou la moralité des adolescents ne devra pas être inférieur à dix-huit
 ans.
+
 8
 
 2
@@ -410,7 +412,7 @@ RS 0.120
 
 Age minimum d’admission à l’emploi. Conv. no 138
 
-Champ d’application le 13 mai 201412
+Champ d’application le 9 août 201812
 Etats parties
 
 Ratification
@@ -621,7 +623,7 @@ Entrée en vigueur
 2002
 2000
 
-RO 2001 1436, 2005 1751, 2006 4207, 2010 3995, 2013 407, 2014 1225.
+RO 2001 1436, 2005 1751, 2006 4207, 2010 3995, 2013 407, 2014 1225, 2018 3075.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (www.dfae.admin.ch/traites).
 
@@ -669,6 +671,7 @@ Guyana b
 Haïti a
 Honduras a
 Hongrie c
+Inde a
 Indonésie b
 Iraq b
 Irlande c
@@ -680,7 +683,6 @@ Japon b
 Jordanie c
 Kazakhstan c
 Kenya c
-Kirghizistan c
 
 11 juin
 7 février
@@ -714,6 +716,7 @@ Kirghizistan c
 3 juin
 9 juin
 28 mai
+13 juin
 7 juin
 13 février
 22 juin
@@ -725,7 +728,6 @@ Kirghizistan c
 23 mars
 18 mai
 9 avril
-31 mars
 
 10
 
@@ -763,6 +765,7 @@ Entrée en vigueur
 2009
 1980
 1998
+2017
 1999
 1985
 1978
@@ -774,7 +777,6 @@ Entrée en vigueur
 1998
 2001
 1979
-1992
 
 11 juin
 7 février
@@ -808,6 +810,7 @@ Entrée en vigueur
 3 juin
 9 juin
 28 mai
+13 juin
 7 juin
 13 février
 22 juin
@@ -819,7 +822,6 @@ Entrée en vigueur
 23 mars
 18 mai
 9 avril
-31 mars
 
 1977
 2004
@@ -853,6 +855,7 @@ Entrée en vigueur
 2010
 1981
 1999
+2018
 2000
 1986
 1979
@@ -864,7 +867,6 @@ Entrée en vigueur
 1999
 2002
 1980
-1993
 
 0.822.723.8
 
@@ -876,6 +878,7 @@ Ratification
 Déclaration de
 succession (S)
 
+Kirghizistan c
 Kiribati a
 Koweït b
 Laos a
@@ -895,6 +898,7 @@ Malte c
 Maroc b
 Maurice b
 Mauritanie a
+Mexique b
 Moldova c
 Mongolie b
 Monténégro b
@@ -918,9 +922,8 @@ Pérou a
 Philippines b
 Pologne b
 Portugal* c
-Qatar c
-République centrafricaine a
 
+31 mars
 17 juin
 15 novembre
 13 juin
@@ -940,6 +943,7 @@ République centrafricaine a
 6 janvier
 30 juillet
 3 décembre
+10 juin
 21 septembre
 16 décembre
 3 juin
@@ -963,11 +967,10 @@ République centrafricaine a
 4 juin
 22 mars
 20 mai
-3 janvier
-28 juin
 
 Entrée en vigueur
 
+1992
 2009
 1999
 2005
@@ -987,6 +990,7 @@ Entrée en vigueur
 2000
 1990
 2001
+2015
 1999
 2002
 2006 S
@@ -1010,9 +1014,8 @@ Entrée en vigueur
 1998
 1978
 1998
-2006
-2000
 
+31 mars
 17 juin
 15 novembre
 13 juin
@@ -1032,6 +1035,7 @@ Entrée en vigueur
 6 janvier
 30 juillet
 3 décembre
+10 juin
 21 septembre
 16 décembre
 3 juin
@@ -1055,9 +1059,8 @@ Entrée en vigueur
 4 juin
 22 mars
 20 mai
-3 janvier
-28 juin
 
+1993
 2010
 2000
 2006
@@ -1077,6 +1080,7 @@ Entrée en vigueur
 2001
 1991
 2002
+2016
 2000
 2003
 2006
@@ -1100,8 +1104,6 @@ Entrée en vigueur
 1999
 1979
 1999
-2007
-2001
 11
 
 0.822.723.8
@@ -1114,6 +1116,8 @@ Ratification
 Déclaration de
 succession (S)
 
+Qatar c
+République centrafricaine a
 République dominicaine* a
 République tchèque b
 Roumanie c
@@ -1137,6 +1141,7 @@ Soudan a
 Soudan du Sud a
 Sri-Lanka a
 Suède b
+Suriname c
 Suisse* b
 Swaziland b
 Syrie b
@@ -1155,8 +1160,9 @@ Venezuela a
 Vietnam b
 Yémen a
 Zambie b
-Zimbabwe
 
+3 janvier
+28 juin
 15 juin
 26 avril
 19 novembre
@@ -1180,6 +1186,7 @@ Zimbabwe
 29 avril
 11 février
 23 avril
+15 janvier
 17 août
 23 octobre
 18 septembre
@@ -1198,12 +1205,13 @@ Zimbabwe
 24 juin
 15 juin
 9 février
-6 juin
 
 12
 
 Entrée en vigueur
 
+2006
+2000
 1999
 2007
 1975
@@ -1227,6 +1235,7 @@ Entrée en vigueur
 2012
 2000
 1990
+2018
 1999
 2002
 2001
@@ -1245,8 +1254,9 @@ Entrée en vigueur
 2003
 2000
 1976
-2000
 
+3 janvier
+28 juin
 15 juin
 26 avril
 19 novembre
@@ -1270,6 +1280,7 @@ Entrée en vigueur
 29 avril
 11 février
 23 avril
+15 janvier
 17 août
 23 octobre
 18 septembre
@@ -1288,8 +1299,9 @@ Entrée en vigueur
 24 juin
 15 juin
 9 février
-6 juin
 
+2007
+2001
 2000
 2008
 1976
@@ -1313,6 +1325,7 @@ Entrée en vigueur
 2013
 2001
 1991
+2019
 2000
 2003
 2002
@@ -1331,40 +1344,40 @@ Entrée en vigueur
 2004
 2001
 1977
-2001
+
+0.822.723.8
 
 Age minimum d’admission à l’emploi. Conv. no 138
 
 Etats parties
 
-*
-
-a
-b
-c
-d
-e
-f
-
 Ratification
 Déclaration de
 succession (S)
 
-0.822.723.8
+Zimbabwe a
+
+6 juin
 
 Entrée en vigueur
 
-Réserves et déclarations.
+2000
+
+6 juin
+
+2001
+
+* Réserves et déclarations.
 Les réserves et déclarations, à l’exception de celles de la Suisse, ne sont pas publiées
-au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site
-Internet de l’Organisation internationale du travail: www.ilo.org ou obtenus à la Direction
-du droit international public (DDIP), Section des traités internationaux, 3003 Berne.
-L’âge minimum spécifié en application de l’art. 2, al. 1, est de 14 ans.
-L’âge minimum spécifié en application de l’art. 2, al. 1, est de 15 ans.
-L’âge minimum spécifié en application de l’art. 2, al. 1, est de 16 ans.
-Applicable avec modification.
-Applicable sans modification.
-Non applicable aux îles Féroé et à Groenland.
+au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet
+de l’Organisation internationale du travail: www.ilo.org ou obtenus à la Direction du droit
+international public (DDIP), Section des traités internationaux, 3003 Berne.
+a L’âge minimum spécifié en application de l’art. 2, al. 1, est de 14 ans.
+b L’âge minimum spécifié en application de l’art. 2, al. 1, est de 15 ans.
+c L’âge minimum spécifié en application de l’art. 2, al. 1, est de 16 ans.
+d Applicable avec modification.
+e Applicable sans modification.
+f Non applicable aux îles Féroé et à Groenland.
 
 Réserves et déclarations
 Suisse
