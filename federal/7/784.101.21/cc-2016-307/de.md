@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/307"
 title: "Verordnung des BAKOM vom 26. Mai 2016 über Fernmeldeanlagen (VFAV)"
 short: "VFAV"
 lang: "de"
-version: "2018-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/307/20180801/de/pdf-a/fedlex-data-admin-ch-eli-cc-2016-307-20180801-de-pdf-a.pdf"
+version: "2018-08-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/307/20180809/de/pdf-a/fedlex-data-admin-ch-eli-cc-2016-307-20180809-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung des BAKOM
 784.101.21
 
 (VFAV)
-vom 26. Mai 2016 (Stand am 1. August 2018)
+vom 26. Mai 2016 (Stand am 9. August 2018)
 
 Das Bundesamt für Kommunikation (BAKOM),
 gestützt auf Artikel 31 Absatz 5 des Fernmeldegesetzes vom 30. April 19971 (FMG)
@@ -44,6 +44,63 @@ Schnittstellen sind in Anhang 2 aufgeführt.
 
 Anhang 1 Ziffer 4 der Verordnung des Bundesamtes für Kommunikation vom
 9. Dezember 19974 über Fernmeldedienste und Adressierungselemente aufgeführt.
+Art. 2a5
+
+Information zu Betriebsbeschränkungen
+
+1 Die Information zu Betriebsbeschränkungen auf der Verpackung nach Artikel 19
+
+Absatz 3 FAV muss sichtbar und lesbar angebracht werden.
+2 Für
+
+eine Funkanlage, die das schweizerische Konformitätskennzeichen gemäss
+Anhang 1 Ziffer 1 trägt, muss die Information in einer der folgenden Formen angebracht werden:
+a.
+
+Piktogramm nach Anhang 6;
+
+b.
+
+Ausdruck «Betriebsbeschränkungen in CH».
+
+AS 2016 1673
+1
+SR 784.10
+2
+SR 784.101.2
+3
+Fassung gemäss Ziff. I der V des BAKOM vom 21. Nov. 2017, in Kraft seit 1. Jan. 2018
+(AS 2017 7137).
+4
+SR 784.101.113
+5
+Eingefügt durch Ziff. I der V des BAKOM vom 21. Nov. 2017, in Kraft seit 9. Aug. 2018
+(AS 2017 7137).
+
+1
+
+784.101.21
+
+Fernmeldeverkehr
+
+3 Für
+
+eine Funkanlage, die das ausländische Konformitätskennzeichen gemäss
+Anhang 1 Ziffer 2 trägt, muss die Information in einer der folgenden Formen angebracht werden:
+a.
+
+Piktogramm nach Anhang 6;
+
+b.
+
+Ausdruck «Beschränkungen oder Anforderungen in», abgefasst in einer für
+die vom betreffenden Staat bestimmten und für die Endnutzerin oder den
+Endnutzer leicht verständlichen Sprache, gefolgt von der Abkürzung des
+Staats gemäss Anhang 6, in dem solche Beschränkungen oder Anforderungen Geltung haben.
+
+4 Für eine Funkanlage, die beide Konformitätskennzeichen trägt, muss die Informa-
+
+tion in einer der Formen gemäss Absatz 3 angebracht werden.
 Art. 3
 
 Pflicht der Konformitätsbewertungsstellen
@@ -59,23 +116,7 @@ b.
 
 die für die Bereiche Akkreditierung oder Bezeichnung zuständigen Untergruppen des ECC.
 
-AS 2016 1673
-1
-SR 784.10
-2
-SR 784.101.2
-3
-Fassung gemäss Ziff. I der V des BAKOM vom 21. Nov. 2017, in Kraft seit 1. Jan. 2018
-(AS 2017 7137).
-4
-SR 784.101.113
-
-1
-
-784.101.21
 Art. 4
-
-Fernmeldeverkehr
 
 Zulassung von Funkanlagen, die dazu bestimmt sind, zur Wahrung
 der öffentlichen Sicherheit von Behörden betrieben zu werden
@@ -96,11 +137,21 @@ von Behörden betrieben zu werden
 erhalten, die dazu bestimmt sind, zur Wahrung der öffentlichen Sicherheit von
 Behörden betrieben zu werden (Art. 27 FAV), muss die Gesuchstellerin oder der
 Gesuchsteller über eine technische Leiterin oder einen technischen Leiter nach
-Artikel 39 Absatz 2 der Verordnung vom 9. März 20075 über Frequenzmanagement
+Artikel 39 Absatz 2 der Verordnung vom 9. März 20076 über Frequenzmanagement
 und Funkkonzessionen (FKV) verfügen.
 2 Artikel 39 Absatz 3 FKV gilt sinngemäss.
 
+6
+
+2
+
+SR 784.102.1
+
+Fernmeldeanlagen. V des BAKOM
+
 Art. 6
+
+784.101.21
 
 Leitungsgebundene Fernmeldeanlagen mit PLC-Technologie
 
@@ -120,7 +171,7 @@ nahme am Amateurfunk dürfen nur abgegeben werden an:
 a.
 
 Inhaberinnen und Inhaber einer Amateurfunkkonzession nach Artikel 30
-FKV6 gegen Quittung und Vorweisung dieser Konzession;
+FKV7 gegen Quittung und Vorweisung dieser Konzession;
 
 b.
 
@@ -134,18 +185,6 @@ muss nicht unterzeichnet werden, wenn die Funkanlagen per Post zugestellt werden
 4 Wer Funkanlagen nach Absatz 2 Buchstabe a abgibt, muss die Quittung zwei Jahre
 
 aufbewahren.
-5
-6
-
-2
-
-SR 784.102.1
-SR 784.102.1
-
-Fernmeldeanlagen. V des BAKOM
-
-784.101.21
-
 5 Wer Funkanlagen nach den Artikeln 6 Absatz 2 und 25 Absatz 1 Buchstabe a FAV
 
 abgibt, muss die Belege zur Bereitstellung auf dem Markt, insbesondere Lieferschein und Rechnung, fünf Jahre aufbewahren.
@@ -165,11 +204,20 @@ Wird eine bezeichnete technische Norm geändert, so veröffentlicht das BAKOM im
 Bundesblatt, ab welchem Zeitpunkt die Vermutung der Konformität für konforme
 Funkanlagen nach der vorangehenden Fassung dahinfällt.
 
+7
+
+SR 784.102.1
+
+3
+
+784.101.21
 Art. 10
+
+Fernmeldeverkehr
 
 Aufhebung eines anderen Erlasses
 
-Die Verordnung des Bundesamts für Kommunikation vom 14. Juni 20027 über
+Die Verordnung des Bundesamts für Kommunikation vom 14. Juni 20028 über
 Fernmeldeanlagen wird aufgehoben.
 Art. 11
 
@@ -177,19 +225,19 @@ Inkrafttreten
 
 Diese Verordnung tritt am 13. Juni 2016 in Kraft.
 
-7
+8
+
+4
 
 [AS 2002 2111, 2005 2219 5139, 2007 1001 7081, 2008 1907 6471, 2009 4229 5839
 6543, 2010 959 3549 5067, 2011 1391 4339 5265, 2012 1921 4337 6565, 2013 2649
 4129, 2014 919 4357, 2015 2771 4977]
 
-3
-
 784.101.21
 
-Fernmeldeverkehr
+Fernmeldeanlagen. V des BAKOM
 
-Anhang 18
+Anhang 19
 (Art. 1)
 
 Anwendbare zusätzliche grundlegende Anforderungen nach
@@ -217,13 +265,12 @@ Fassung gemäss ABl. L 269 vom
 Seefunkanlagen, die auf nicht
 Art. 7 Abs. 3
 dem Internationalen Übereinkom- Bst. g FAV
-9
-men vom 1. November 1974 zum
-Schutz des menschlichen Lebens
-auf See (SOLAS-Übereinkommen)
-unterliegenden Schiffen zwecks
-Teilnahme am weltweiten Seenot- und Sicherheitsfunksystem
-(GMDSS) bestimmt sind
+10
+men vom 1. November 1974
+zum Schutz des menschlichen
+Lebens auf See (SOLASÜbereinkommen) unterliegenden
+Schiffen zwecks Teilnahme am
+weltweiten Seenot- und Sicherheitsfunksystem (GMDSS) bestimmt sind
 
 Beschluss 2013/638/EU der Kommission vom 12. August 2013 über
 grundlegende Anforderungen an Seefunkanlagen, die auf nicht dem
@@ -262,18 +309,18 @@ Rates auf Funkanlagen des automatischen Schiffsidentifizierungssystems
 Fassung gemäss ABl. L 22 vom
 26.01.2005, S. 14
 
-8
 9
-
-4
+10
 
 Fassung gemäss Ziff. II Abs. 1 der V des BAKOM vom 21. Nov. 2017, in Kraft seit
 1. Jan. 2018 (AS 2017 7137).
 SR 0.747.363.33
 
+5
+
 784.101.21
 
-Fernmeldeanlagen. V des BAKOM
+Fernmeldeverkehr
 
 Betreffende Funkanlagen
 
@@ -295,17 +342,16 @@ Sicherstellung des Zugangs von Cospas-Sarsat-Ortungsbaken zu Notfalldiensten
 Fassung gemäss ABl. L 225 vom
 31.8.2005, S. 28
 
-5
+6
+
+Fernmeldeanlagen. V des BAKOM
 
 784.101.21
-
-Fernmeldeverkehr
-
-Anhang 210
+Anhang 211
 (Art. 2 Abs. 1)
 
 Anwendbare technische Vorschriften nach Artikel 3 Absatz 1
-FAV für Schnittstellen11
+FAV für Schnittstellen12
 Nr.
 
 Titel der technischen Anforderung
@@ -374,10 +420,8 @@ Funkortung
 Induktive Anwendungen
 Drahtlose Anwendungen im Gesundheitswesen
 
-10
 11
-
-6
+12
 
 Ausgabe
 
@@ -419,9 +463,11 @@ Die anwendbaren Vorschriften für Schnittstellen können beim Bundesamt für Kom
 folgender Andresse abrufbar: www.bakom.ch > Das BAKOM > Rechtliche Grundlagen >
 Vollzugspraxis > Geräte und Anlagen > Technische Schnittstellenanforderungen (RIR).
 
-Fernmeldeanlagen. V des BAKOM
+7
 
 784.101.21
+
+Fernmeldeverkehr
 
 Nr.
 
@@ -453,6 +499,8 @@ Amateurfunkanlagen
 CB-Funkanlagen
 Funkortung (zivil)
 
+8
+
 Ausgabe
 
 8
@@ -468,11 +516,9 @@ Ausgabe
 8
 8
 
-7
-
 784.101.21
 
-Fernmeldeverkehr
+Fernmeldeanlagen. V des BAKOM
 
 Anhang 3
 (Art. 8)
@@ -490,17 +536,18 @@ Ohne entsprechende Konzession ist das
 Betreiben seit dem 1. Januar 2008 nicht
 mehr erlaubt.
 
-(Die Bandbreite von 25 kHz im UHFFrequenzbereich wurde infolge der Anpassung der RIR 0507 entfernt12)
+(Die Bandbreite von 25 kHz im UHFFrequenzbereich wurde infolge der Anpassung der RIR 0507 entfernt13)
 
-12
-
-8
+13
 
 Siehe Anhang 2.
 
-Fernmeldeanlagen. V des BAKOM
+9
 
 784.101.21
+
+Fernmeldeverkehr
+
 Anhang 4
 (Art. 4 Abs. 1)
 
@@ -515,7 +562,7 @@ Zulassungsgesuch
 
 Wer eine Zulassung für eine Funkanlage erhalten will, die dazu bestimmt ist,
 zur Wahrung der öffentlichen Sicherheit von Behörden betrieben zu werden,
-muss diese auf dem entsprechenden Formular13 unter Beilage aller notwendigen Dokumente nach Artikel 14 FAV beim BAKOM beantragen.
+muss diese auf dem entsprechenden Formular14 unter Beilage aller notwendigen Dokumente nach Artikel 14 FAV beim BAKOM beantragen.
 
 1.2
 
@@ -556,7 +603,7 @@ dies dem BAKOM ebenfalls vorgängig gemeldet werden.
 
 3.2
 
-Zulassungsinhaberinnen und -inhaber müssen dem BAKOM alle technischen Änderungen, die sie an der Anlage ausführen möchten, auf dem entsprechenden Formular14 melden. Das BAKOM entscheidet so rasch wie
+Zulassungsinhaberinnen und -inhaber müssen dem BAKOM alle technischen Änderungen, die sie an der Anlage ausführen möchten, auf dem entsprechenden Formular15 melden. Das BAKOM entscheidet so rasch wie
 möglich, ob die geplanten Änderungen eine neue Zulassung erfordern.
 
 4
@@ -567,19 +614,19 @@ Dauer der Zulassung
 
 In der Regel wird die Zulassung auf unbestimmte Zeit erteilt.
 
-13
 14
+15
+
+10
 
 Das Formular kann beim Bundesamt für Kommunikation, Zukunftstrasse 44, Postfach,
 2501 Biel bezogen werden.
 Das Formular kann beim Bundesamt für Kommunikation, Zukunftstrasse 44, Postfach,
 2501 Biel bezogen werden.
 
-9
+Fernmeldeanlagen. V des BAKOM
 
 784.101.21
-
-Fernmeldeverkehr
 
 4.2
 
@@ -607,18 +654,19 @@ folgende Bedeutung:
 a. yy: die beiden letzten Ziffern des Ausstellungsjahrs der Zulassung;
 b. iiii: individuelle vierstellige Zahl.
 
-10
-
-Fernmeldeanlagen. V des BAKOM
+11
 
 784.101.21
-Anhang 515
+
+Fernmeldeverkehr
+
+Anhang 516
 (Art. 4 Abs. 2 und Art. 6)
 
 Verschiedene technische und administrative Vorschriften
 Nr.
 
-Titel der technischen Anforderung16
+Titel der technischen Anforderung17
 
 TAV 5.1
 (Art. 6)
@@ -640,8 +688,10 @@ TAV 5.3
 TAV 5.4
 (Art. 4 Abs. 2)
 
-15
 16
+17
+
+12
 
 Ausgabe
 
@@ -657,13 +707,10 @@ Bereinigt gemäss Ziff. I Abs. 2 der V des BAKOM vom 3. Juli 2018, in Kraft seit
 Die technischen und administrativen Vorschriften können beim Bundesamt für Kommunikation, Zukunftstrasse 44, Postfach, 2501 Biel bezogen werden und sind im Internet unter folgender Adresse abrufbar: www.bakom.ch > Das BAKOM > Rechtliche Grundlagen
 > Vollzugspraxis > Geräte und Anlagen > Andere Anforderungen.
 
-11
+Fernmeldeanlagen. V des BAKOM
 
 784.101.21
-
-Fernmeldeverkehr
-
-Anhang 617
+Anhang 618
 (Art. 2a)
 
 Piktogramm
@@ -685,7 +732,7 @@ sind.
 
 5 Die Abkürzungen der Staaten gemäss Absatz 4 sind im Anhang II der Durchfüh-
 
-rungsverordnung (EU) 2017/135418; sie werden ergänzt durch die folgenden Staaten:
+rungsverordnung (EU) 2017/135419; sie werden ergänzt durch die folgenden Staaten:
 a.
 
 Schweiz: CH;
@@ -707,10 +754,8 @@ Island: IS.
 massive oder hohle Darstellung, Linienstärke) sind zulässig, sofern sie sichtbar und
 lesbar bleiben.
 
-17
 18
-
-12
+19
 
 Eingefügt durch Ziff. II Abs. 3 der V des BAKOM vom 21. Nov. 2017, in Kraft seit
 9. Aug. 2018 (AS 2017 7137 7787).
@@ -718,11 +763,15 @@ Durchführungsverordnung (EU) 2017/1354 der Kommission vom 20. Juli 2017 zur Fes
 2014/53/EU des Europäischen Parlaments und des Rates, Fassung gemäss ABl. L 190
 vom 21.7.2017, S. 7.
 
+13
+
 784.101.21
 
-Fernmeldeanlagen. V des BAKOM
+Fernmeldeverkehr
 
 7 Beispiel mit informativem Charakter:
+
+14
 
 CH
 
@@ -741,11 +790,3 @@ CH
 IT
 
 DE
-
-13
-
-784.101.21
-
-14
-
-Fernmeldeverkehr

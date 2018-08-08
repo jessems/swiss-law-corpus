@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/307"
 title: "Ordonnance de l'OFCOM du 26 mai 2016 sur les installations de télécommunication (OOIT)"
 short: "OOIT"
 lang: "fr"
-version: "2018-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/307/20180801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2016-307-20180801-fr-pdf-a.pdf"
+version: "2018-08-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/307/20180809/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2016-307-20180809-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur les installations de télécommunication
 784.101.21
 
 (OOIT)
-du 26 mai 2016 (Etat le 1er août 2018)
+du 26 mai 2016 (Etat le 9 août 2018)
 
 L’Office fédéral de la communication (OFCOM),
 vu l’art. 31, al. 5, de la loi du 30 avril 1997 sur les télécommunications (LTC)1,
@@ -42,6 +42,61 @@ al. 1, OIT, figurent à l’annexe 2.
 
 l’annexe 1, ch. 4, de l’ordonnance de l’Office fédéral de la communication du
 9 décembre 1997 sur les services de télécommunication et les ressources d’adressage4.
+Art. 2a5
+
+Information relative aux restrictions d’exploitation
+
+1 L’information relative aux restrictions d’exploitation devant figurer sur l’embal-
+
+lage conformément à l’art. 19, al. 3, OIT doit y être inscrite de manière visible et
+lisible.
+2 Pour une installation de radiocommunication portant la marque suisse de confor-
+
+mité selon l’annexe 1, ch. 1, OIT, l’information doit être inscrite sous l’une des deux
+formes suivantes:
+a.
+
+le pictogramme visé à l’annexe 6;
+
+RO 2016 1673
+1
+RS 784.10
+2
+RS 784.101.2
+3
+Nouvelle teneur selon le ch. I de l’O de l’OFCOM du 21 nov. 2017, en vigueur depuis le
+1er janv. 2018 (RO 2017 7137).
+4
+RS 784.101.113
+5
+Introduit par le ch. I de l’O de l’OFCOM du 21 nov. 2017, en vigueur depuis le
+9 août 2018 (RO 2017 7137).
+
+1
+
+784.101.21
+b.
+
+Télécommunications
+
+les mots «restrictions d’exploitation en CH».
+
+3 Pour une installation de radiocommunication portant la marque de conformité
+
+étrangère selon l’annexe 1, ch. 2, OIT, l’information doit être inscrite sous l’une des
+deux formes suivantes:
+a.
+
+le pictogramme visé à l’annexe 6;
+
+b.
+
+les termes «restrictions ou exigences en», dans une langue aisément compréhensible par les utilisateurs finals et déterminée par les pays concernés, suivis par les abréviations, établies à l’annexe 6, des pays dans lesquels existent
+ces restrictions ou exigences.
+
+4 Pour une installation de radiocommunication portant les deux marques de confor-
+
+mité, l’information doit être inscrite sous l’une des formes prévues à l’al. 3.
 Art. 3
 
 Obligation des organismes d’évaluation de la conformité
@@ -58,23 +113,7 @@ b.
 
 sous-groupes de l’ECC pertinents pour les domaines couverts par l’accréditation ou la désignation.
 
-RO 2016 1673
-1
-RS 784.10
-2
-RS 784.101.2
-3
-Nouvelle teneur selon le ch. I de l’O de l’OFCOM du 21 nov. 2017, en vigueur depuis le
-1er janv. 2018 (RO 2017 7137).
-4
-RS 784.101.113
-
-1
-
-784.101.21
 Art. 4
-
-Télécommunications
 
 Homologation d’installations de radiocommunication destinées
 à être exploitées pour assurer la sécurité publique par des autorités
@@ -95,10 +134,20 @@ la sécurité publique par des autorités
 de radiocommunication destinées à être exploitées pour assurer la sécurité publique
 par des autorités (art. 27 OIT), le requérant doit disposer d’un chef technique au sens
 de l’art. 39, al. 2, de l’ordonnance du 9 mars 2007 sur la gestion des fréquences et
-les concessions de radiocommunication (OGC)5.
+les concessions de radiocommunication (OGC)6.
 2 L’art. 39, al. 3, OGC s’applique par analogie.
 
+6
+
+2
+
+RS 784.102.1
+
+Installations de télécommunication. O de l’OFCOM
+
 Art. 6
+
+784.101.21
 
 Installations de télécommunication filaires utilisant
 la technologie CPL
@@ -120,7 +169,7 @@ remise doit se faire contre quittance.
 neuves ou usagées, peuvent être remises uniquement:
 a.
 
-aux titulaires d’une concession de radioamateur au sens de l’art. 30 OGC6
+aux titulaires d’une concession de radioamateur au sens de l’art. 30 OGC7
 contre quittance et présentation de ladite concession;
 
 b.
@@ -134,18 +183,6 @@ ne doit pas être signée lorsque les installations sont envoyées par la poste.
 4 Quiconque remet une installation de radiocommunication, conformément à l’al. 2,
 
 let. a, doit conserver la quittance pendant deux ans.
-5
-6
-
-2
-
-RS 784.102.1
-RS 784.102.1
-
-Installations de télécommunication. O de l’OFCOM
-
-784.101.21
-
 5 Quiconque remet des installations, conformément aux art. 6, al. 2, et 25, al. 1,
 
 let. a, OIT doit conserver pendant cinq ans les pièces justificatives concernant la
@@ -164,31 +201,41 @@ Modification des normes techniques désignées par l’OFCOM
 En cas de modification d’une norme technique désignée, l’OFCOM publie dans la
 Feuille fédérale la date à partir de laquelle la présomption de conformité cesse pour
 les installations de radiocommunication conformes à la version précédente.
+
+7
+
+RS 784.102.1
+
+3
+
+784.101.21
 Art. 10
+
+Télécommunications
 
 Abrogation d’un autre acte
 
 L’ordonnance de l’Office fédéral de la communication du 14 juin 2002 sur les
-installations de télécommunication7 est abrogée.
+installations de télécommunication8 est abrogée.
 Art. 11
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 13 juin 2016.
 
-7
+8
+
+4
 
 [RO 2002 2111, 2005 2219 5139, 2007 1001 7081, 2008 1907 6471, 2009 4229 5839
 6543, 2010 959 3549 5067, 2011 1391 4339 5265, 2012 1921 4337 6565, 2013 2649
 4129, 2014 919 4357, 2015 2771 4977]
 
-3
-
 784.101.21
 
-Télécommunications
+Installations de télécommunication. O de l’OFCOM
 
-Annexe 18
+Annexe 19
 (art. 1)
 
 Exigences essentielles additionnelles applicables visées à l’art. 7,
@@ -227,7 +274,7 @@ navires non soumis à la
 Convention internationale du
 1er novembre 1974 pour la
 sauvegarde de la vie humaine en
-mer (convention SOLAS)9, en
+mer (convention SOLAS)10, en
 vue de participer au système
 mondial de détresse et de
 sécurité en mer (SMDSM)
@@ -272,18 +319,18 @@ automatique (Automatic Identification
 System: AIS)
 Version du JO L 22 du 26.1.2005, p. 14
 
-8
 9
-
-4
+10
 
 Nouvelle teneur selon le ch. II al. 1 de l’O de l’OFCOM du 21 nov. 2017, en vigueur
 depuis le 1er janv. 2018 (RO 2017 7137).
 RS 0.747.363.33
 
+5
+
 784.101.21
 
-Installations de télécommunication. O de l’OFCOM
+Télécommunications
 
 Installations de radiocommunication
 concernées
@@ -297,6 +344,8 @@ Balises de localisation CospasSarsat (406 MHz)
 art. 7, al. 3, let. g,
 OIT
 
+6
+
 Décision 2005/631/CE de la Commission du 29 août 2005 concernant les
 exigences essentielles visées par la
 directive 1999/5/CE du Parlement
@@ -306,17 +355,14 @@ localisation Cospas-Sarsat
 Version du JO L 225 du 31.8.2005,
 p. 28
 
-5
+Installations de télécommunication. O de l’OFCOM
 
 784.101.21
-
-Télécommunications
-
-Annexe 210
+Annexe 211
 (art. 2, al. 1)
 
 Prescriptions techniques applicables aux interfaces,
-conformément à l’art. 3, al. 1, OIT11
+conformément à l’art. 3, al. 1, OIT12
 No
 
 Titre du document
@@ -383,10 +429,8 @@ Recherche, suivi et acquisition de données
 Radiorepérage
 Applications inductives
 
-10
 11
-
-6
+12
 
 Edition
 
@@ -429,9 +473,11 @@ consultées sur son site à l’adresse suivante: www.ofcom.ch > L’OFCOM > Bas
 > Pratique en matière d’exécution > Appareils et installations > Prescriptions techniques
 d’interface (RIR).
 
-Installations de télécommunication. O de l’OFCOM
+7
 
 784.101.21
+
+Télécommunications
 
 No
 
@@ -465,6 +511,8 @@ Equipements radioamateurs
 Equipements radio CB
 Radiolocalisation (civil)
 
+8
+
 Edition
 
 15
@@ -481,12 +529,9 @@ Edition
 8
 8
 
-7
+Installations de télécommunication. O de l’OFCOM
 
 784.101.21
-
-Télécommunications
-
 Annexe 3
 (art. 8)
 
@@ -504,17 +549,18 @@ depuis le 1er janvier 2008.
 
 (Suppression de la largeur de bande de
 25 kHz dans les fréquences UHF suite
-à la modification de la RIR 050712)
+à la modification de la RIR 050713)
 
-12
-
-8
+13
 
 Voir annexe 2.
 
-Installations de télécommunication. O de l’OFCOM
+9
 
 784.101.21
+
+Télécommunications
+
 Annexe 4
 (art. 4, al. 1)
 
@@ -528,7 +574,7 @@ Demande d’homologation
 1.1
 
 Toute personne qui veut obtenir l’homologation d’une installation de radiocommunication destinée à être exploitée pour assurer la sécurité publique
-par des autorités doit en faire la demande à l’OFCOM au moyen de la formule ad hoc13, accompagnée de la documentation technique prévue à
+par des autorités doit en faire la demande à l’OFCOM au moyen de la formule ad hoc14, accompagnée de la documentation technique prévue à
 l’art. 14 OIT.
 
 1.2
@@ -570,7 +616,7 @@ morale, lorsqu’elle va être dissoute.
 3.2
 
 Il doit également aviser l’OFCOM de toute modification technique qu’il
-envisage d’apporter à l’installation au moyen de la formule ad hoc14.
+envisage d’apporter à l’installation au moyen de la formule ad hoc15.
 L’OFCOM décide ensuite dans les plus brefs délais si la modification envisagée nécessite une nouvelle homologation.
 
 4
@@ -581,19 +627,19 @@ Durée de l’homologation
 
 En règle générale, l’homologation est accordée pour une durée indéterminée.
 
-13
 14
+15
+
+10
 
 Cette formule peut être obtenue à l’Office fédéral de la communication, 44, rue de
 l’Avenir, case postale, 2501 Bienne.
 Cette formule peut être obtenue à l’Office fédéral de la communication, 44, rue de
 l’Avenir, case postale, 2501 Bienne.
 
-9
+Installations de télécommunication. O de l’OFCOM
 
 784.101.21
-
-Télécommunications
 
 4.2
 
@@ -622,18 +668,19 @@ a) yy: les deux derniers chiffres de l’année où le certificat d’homologati
 a été délivré;
 b) iiii: numéro individuel à quatre chiffres.
 
-10
-
-Installations de télécommunication. O de l’OFCOM
+11
 
 784.101.21
-Annexe 515
+
+Télécommunications
+
+Annexe 516
 (art. 4, al. 2, et 6)
 
 Prescriptions techniques et administratives diverses
 No
 
-Titre du document16
+Titre du document17
 
 PTA 5.1
 (art. 6)
@@ -658,8 +705,10 @@ PTA 5.3
 PTA 5.4
 (art. 4, al. 2)
 
-15
 16
+17
+
+12
 
 Edition
 
@@ -677,13 +726,10 @@ fédéral de la communication, rue de l’Avenir 44, case postale, 2501 Bienne o
 sur son site à l’adresse suivante: www.ofcom.ch > L’OFCOM > Bases légales > Pratique
 en matière d’exécution > Appareils et installations > Autres prescriptions.
 
-11
+Installations de télécommunication. O de l’OFCOM
 
 784.101.21
-
-Télécommunications
-
-Annexe 617
+Annexe 618
 (art. 2a)
 
 Pictogramme
@@ -702,7 +748,7 @@ d’exploitation.
 5 Les
 
 abréviations prévues à l’al. 4 sont établies à l’annexe II du règlement
-d’exécution (UE) 2017/135418, complétée pour les pays suivants:
+d’exécution (UE) 2017/135419, complétée pour les pays suivants:
 a.
 
 Suisse: CH;
@@ -724,10 +770,8 @@ Islande: IS.
 couleur, aspect solide ou creux, épaisseur du trait) sont autorisées, à la condition
 qu’ils restent visibles et lisibles.
 
-17
 18
-
-12
+19
 
 Introduite par le ch. II al. 3 de l’O de l’OFCOM du 21 nov. 2017, en vigueur depuis le
 9 août 2018 (RO 2017 7137 7787).
@@ -736,11 +780,15 @@ comment présenter les informations prévues à l’art. 10, par. 10, de la dire
 2014/53/UE du Parlement européen et du Conseil, version du JO L 190 du 21.7.2017,
 p. 7.
 
+13
+
 784.101.21
 
-Installations de télécommunication. O de l’OFCOM
+Télécommunications
 
 7 Exemple, à caractère informatif:
+
+14
 
 CH
 
@@ -759,11 +807,3 @@ CH
 IT
 
 DE
-
-13
-
-784.101.21
-
-14
-
-Télécommunications
