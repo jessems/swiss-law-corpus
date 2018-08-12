@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "410.100"
 title: "Schulgesetz"
 lang: "de"
-version: "2017-11-23"
-source: "https://www.lexfind.ch/tolv/9891/de"
+version: "2018-08-13"
+source: "https://www.lexfind.ch/tolv/9892/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2736"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Schulgesetz
 410.100
 
 Schulgesetz 1)
-Vom 4. April 1929 (Stand 23. November 2017)
+Vom 4. April 1929 (Stand 13. August 2018)
 Der Grosse Rat des Kantons Basel-Stadt
 beschliesst in Ausführung der §§ 12 und 13 der Kantonsverfassung vom
 2. Dezember 1889 2) was folgt:
@@ -418,11 +418,11 @@ Schulen
 § 36 56)
 
 (I.1.) H. Das Gymnasium 57)
-§ 37
-Das Gymnasium nimmt Schüler und Schülerinnen auf, welche die Orientierungsschule mit gutem Erfolg durchlaufen haben oder sich über die
-entsprechenden Kenntnisse ausweisen.
+§ 37 58)
+Das Gymnasium nimmt Schüler und Schülerinnen auf, welche die Sekundarschule durchlaufen haben und die entsprechenden Voraussetzungen
+erfüllen oder sich über die entsprechenden Kenntnisse ausweisen.
 2
-Es dauert fünf Jahre.
+Es dauert vier Jahre.
 1
 
 52)
@@ -434,8 +434,7 @@ bleiben.
 53)
 Titel G aufgehoben durch Ziff. II des GRB vom 22. 10. 2014 (wirksam seit
 18. 8. 2014; publiziert am 29. 10. 2014; Geschäftsnr. 14.0386).
-)
-54
+54)
 § 34 aufgehoben durch GRB vom 19. 5. 2010 (wirksam seit 17. 8. 2015; Geschäftsnr. 09.2064/10.0413) unter der Massgabe, dass für die Schülerinnen und
 Schüler der WBS die bisherigen Bestimmungen bis zum Ende des Schuljahres
 2016/17 gültig bleiben.
@@ -455,6 +454,11 @@ Abschn. H (§§ 37–40): geändert durch GRB vom 20. 10. 2004, (wirksam seit
 5. 12. 2004; Ratschlag Nr. 9354) mit §§ 29–43 in der Fassung des GRB vom
 18. 2. 1988 (§§ 29–39, 41–43 wirksam seit 1. 8. 1994, § 40 wirksam seit
 11. 8. 1991).
+58)
+§ 37 in der Fassung des GRB vom 19. 10. 2010 (in Kraft seit 13. 8. 2018, publiziert am 22. 5. 2010; Geschäftsnr. 09.2064 und 10.0413), unter der Massgabe,
+dass für die Schülerinnen und Schüler mit den Schullaufbahnen nach § 1 lit. bb der
+Übergangsverordnung Schulharmonisierung vom 31. 1. 2012 die Regelung der
+Übergangsverordnung Schulharmonisierung vom 31. 1. 2012 gilt.
 
 8
 
@@ -470,76 +474,76 @@ erziehen, in die Methoden geistiger Arbeit einzuführen und auf das Hochschulstu
 § 39
 Massgebend für den Lehrplan der Gymnasien sind die Anforderungen der
 Verordnung des Bundesrates bzw. des Reglements der Erziehungsdirektorenkonferenz über die Anerkennung von gymnasialen Maturitätsausweisen
-(MAR). 58)
+(MAR). 59)
 2
-… 59)
+… 60)
 1
 
-§ 40 60)
+§ 40 61)
 
-(I.1.) I. … 61)
-§ 41 62)
-
-(I.1.) J. Die Fachmaturitätsschule 63)
+(I.1.) I. … 62)
+§ 41 63)
+(I.1.) J. Die Fachmaturitätsschule 64)
 § 42
 Die Fachmaturitätsschule nimmt Schüler und Schülerinnen auf, welche die
-Weiterbildungsschule mit Erfolg durchlaufen haben oder sich über die
-entsprechenden Kenntnisse ausweisen. 64)
+Sekundarschule durchlaufen haben und die entsprechenden Voraussetzungen erfüllen oder sich über die entsprechenden Kenntnisse ausweisen. 65)
+2
+Die Fachmaturitätsschule bereitet auf Ausbildungen an höheren Fachschulen und auf Studien an Fachhochschulen vor. 66)
 1
 
-58)
+59)
 
 § 39 Abs. 1 geändert durch Abschn. IV des GRB vom 20. 2. 2008, angenommen
 in der Volksabstimmung vom 1. 6. 2008 (wirksam seit 10. 8. 2009; Ratschlag
 Nr. 05.2062.01, Kommissionsbericht Nr. 05.2062.02).
-59)
+60)
 § 39 Abs. 2 aufgehoben durch Abschn. IV des GRB vom 20. 2. 2008, angenommen in der Volksabstimmung vom 1. 6. 2008 (wirksam seit 10. 8. 2009; Ratschlag
 Nr. 05.2062.01, Kommissionsbericht Nr. 05.2062.02).
-60)
+61)
 § 40 aufgehoben durch GRB vom 19. 5. 2010 (wirksam seit 8. 8. 2010; Ratschlag
 Nr. 09.2064.01/10.0413.01, Kommissionsbericht Nr. 09.2064.02/10.0413.02).
-61)
+62)
 Titel (I.1.) I aufgehoben durch GRB vom 22. 10. 2014 (wirksam seit 18. 8. 2014;
 Geschäftsnr. 14.0386, publiziert am 29. 10. 2014).
-)
-62
+63)
 § 41 aufgehoben durch Ziff. II des GRB vom 22. 10. 2014 (wirksam seit
 18. 8. 2014; publiziert am 29. 10. 2014; Geschäftsnr. 14.0386).
-63)
+64)
 Abschn. J (§§ 42, 43): mit §§ 29–43 in der Fassung des GRB vom 18. 2. 1988
 (§§ 29–39, 41–43 wirksam seit 1. 8. 1994, § 40 wirksam seit 11. 8. 1991).Titel
 geändert durch Abschn. IV des GRB vom 20. 2. 2008, angenommen in der Volksabstimmung vom 1. 6. 2008 (wirksam seit 10. 8. 2009; Ratschlag Nr. 05.2062.01,
 Kommissionsbericht Nr. 05.2062.02).
-64)
-§ 42 Abs. 1 geändert durch Abschn. IV des GRB vom 20. 2. 2008, angenommen
-in der Volksabstimmung vom 1. 6. 2008 (wirksam seit 10. 8. 2009; Ratschlag
-Nr. 05.2062.01, Kommissionsbericht Nr. 05.2062.02).
+65)
+§ 42 Abs. 1 in der Fassung des GRB vom 19. 5. 2010 (in Kraft seit 13. 8. 2018,
+publiziert am 22. 5. 2010; Geschäftsnr. 09.2064 und 10.0413).
+)
+66
+§ 42 Abs. 2 eingefügt durch GRB vom 22. 10. 2014 (wirksam seit 18. 8. 2014,
+publiziert am 29. 10. 2014; Geschäftsnr. 14.0386).
 
 9
 
 410.100
+3
 
 Schulen
 
-Die Fachmaturitätsschule bereitet auf Ausbildungen an höheren Fachschulen und auf Studien an Fachhochschulen vor. 65)
-3
-… 66)
-2
+… 67)
 
-§ 43 67)
+§ 43 68)
 Lehrgang und Abschlüsse entsprechen dem Reglement über die Anerkennung der Abschlüsse von Fachmittelschulen der Erziehungsdirektorenkonferenz.
 1
 
-(I.1.) K. Die Maturitätskurse für Berufstätige 68)
-§ 43a 69)
+(I.1.) K. Die Maturitätskurse für Berufstätige 69)
+§ 43a 70)
 Die Maturitätskurse für Berufstätige nehmen Erwachsene auf, die die
 entsprechenden Voraussetzungen erfüllen oder sich über die entsprechenden Kenntnisse ausweisen.
 2
 Die Maturitätskurse für Berufstätige bereiten die Schülerinnen und Schüler auf ein Hochschulstudium vor.
 1
 
-(I.1.) L. Der Passerelle-Lehrgang 70)
-§ 43b 71)
+(I.1.) L. Der Passerelle-Lehrgang 71)
+§ 43b 72)
 1
 Der Passerelle-Lehrgang nimmt Inhaberinnen und Inhaber von eidgenössischen Berufsmaturitätszeugnissen oder gesamtschweizerisch anerkannten
 Fachmaturitätszeugnissen auf, die die entsprechenden Voraussetzungen
@@ -547,33 +551,34 @@ erfüllen oder sich über die entsprechenden Kenntnisse ausweisen.
 2
 Der Passerelle-Lehrgang bereitet auf ein universitäres Hochschulstudium
 vor.
-§ 44 72)
+§ 44 73)
+§ 45 74)
 
-65)
+67)
 
-§ 42 Abs. 2 eingefügt durch GRB vom 22. 10. 2014 (wirksam seit 18. 8. 2014,
-publiziert am 29. 10. 2014; Geschäftsnr. 14.0386).
-66)
 § 42 Abs. 3 aufgehoben durch Abschn. IV des GRB vom 20. 2. 2008, angenommen in der Volksabstimmung vom 1. 6. 2008 (wirksam seit 10. 8. 2009; Ratschlag
 Nr. 05.2062.01, Kommissionsbericht Nr. 05.2062.02).
-67)
+68)
 § 43 in der Fassung von Abschn. IV des GRB vom 20. 2. 2008, angenommen in
 der Volksabstimmung vom 1. 6. 2008 (wirksam seit 10. 8. 2009; Ratschlag
 Nr. 05.2062.01, Kommissionsbericht Nr. 05.2062.02).
-68)
+69)
 Titel (I.1.)K eingefügt durch GRB vom 22. 10. 2014 (wirksam seit 18. 8. 2014,
 publiziert am 29. 10. 2014; Geschäftsnr. 14.0386).
-69)
+70)
 § 43a eingefügt durch GRB vom 22. 10. 2014 (wirksam seit 18. 8. 2014, publiziert
 am 29. 10. 2014; Geschäftsnr. 14.0386).
-70)
+71)
 Titel (I.1.)L eingefügt durch GRB vom 22. 10. 2014 (wirksam seit 18. 8. 2014,
 publiziert am 29. 10. 2014; Geschäftsnr. 14.0386).
-71)
+72)
 § 43b in der Fassung des GRB vom 10. 5. 2017 (wirksam seit 23. 11. 2017;
 Geschäftsnr. 17.0186).
-72)
+)
+73
 § 44 aufgehoben durch GRB vom 18. 2. 1988 (wirksam seit 1. 8. 1994).
+74)
+§ 45 aufgehoben durch GRB vom 18. 2. 1988 (wirksam seit 1. 8. 1994).
 
 10
 
@@ -581,57 +586,63 @@ Schulgesetz
 
 410.100
 
-§ 45 73)
-§ 46 74)
-§ 47 75)
-§ 48 76)
-§ 49 77)
-§ 50 78)
-§ 51 79)
-§ 51a 80)
-§ 51b 81)
-§ 51c 82)
-§ 51d 83)
-
-73)
-
-§ 45 aufgehoben durch GRB vom 18. 2. 1988 (wirksam seit 1. 8. 1994).
-§ 46 aufgehoben durch GRB vom 18. 2. 1988 (wirksam seit 1. 8. 1994).
-75)
-§ 47 aufgehoben durch GRB vom 18. 2. 1988 (wirksam seit 1. 8. 1994).
-76)
-§ 48 aufgehoben durch GRB vom 18. 2. 1988 (wirksam seit 1. 8. 1994).
-77)
-§ 49 aufgehoben durch GRB vom 18. 2. 1988 (wirksam seit 1. 8. 1994).
-78)
-§ 50 aufgehoben durch GRB vom 18. 2. 1988 (wirksam seit 1. 8. 1994).
-79)
-§ 51 aufgehoben durch GRB vom 18. 2. 1988 (wirksam seit 1. 8. 1994).
-80)
-§ 51a aufgehoben durch GRB vom 18. 2. 1988 (wirksam seit 1. 8. 1994).
-81)
-§ 51b aufgehoben durch GRB vom 18. 2. 1988 (wirksam seit 1. 8. 1994).
-)
-82
-§ 51c aufgehoben durch GRB vom 18. 2. 1988 (wirksam seit 1. 8. 1994).
-83)
-§ 51d aufgehoben durch GRB vom 18. 2. 1988 (wirksam seit 1. 8. 1994).
-74)
-
-11
-
-410.100
-
-Schulen
+§ 46 75)
+§ 47 76)
+§ 48 77)
+§ 49 78)
+§ 50 79)
+§ 51 80)
+§ 51a 81)
+§ 51b 82)
+§ 51c 83)
+§ 51d 84)
 
 (I.) 2. Die Schulen der beruflichen Vor- und Grundbildung und der
-höheren Berufsbildung 84)
-§ 52 85)
+höheren Berufsbildung 85)
+§ 52 86)
 Die Organisation der Allgemeinen Gewerbeschule Basel, der Berufsfachschule Basel, der Schule für Gestaltung Basel und des Bildungszentrums
 Gesundheit Basel wird durch besondere Erlasse geregelt.
 1
 
-§ 52bis 86)
+75)
+
+§ 46 aufgehoben durch GRB vom 18. 2. 1988 (wirksam seit 1. 8. 1994).
+§ 47 aufgehoben durch GRB vom 18. 2. 1988 (wirksam seit 1. 8. 1994).
+77)
+§ 48 aufgehoben durch GRB vom 18. 2. 1988 (wirksam seit 1. 8. 1994).
+78)
+§ 49 aufgehoben durch GRB vom 18. 2. 1988 (wirksam seit 1. 8. 1994).
+79)
+§ 50 aufgehoben durch GRB vom 18. 2. 1988 (wirksam seit 1. 8. 1994).
+80)
+§ 51 aufgehoben durch GRB vom 18. 2. 1988 (wirksam seit 1. 8. 1994).
+81)
+§ 51a aufgehoben durch GRB vom 18. 2. 1988 (wirksam seit 1. 8. 1994).
+82)
+§ 51b aufgehoben durch GRB vom 18. 2. 1988 (wirksam seit 1. 8. 1994).
+)
+83
+§ 51c aufgehoben durch GRB vom 18. 2. 1988 (wirksam seit 1. 8. 1994).
+84)
+§ 51d aufgehoben durch GRB vom 18. 2. 1988 (wirksam seit 1. 8. 1994).
+85)
+Titel 1, 2 und 3 umnummeriert zu 2, 3 und 4 durch GRB vom 20. 10. 2004 (wirksam seit 5. 12. 2004; Ratschlag Nr. 9354); Titel 2 in der Fassung von Abschn. IV
+des GRB vom 20. 2. 2008, angenommen in der Volksabstimmung vom 1. 6. 2008
+(wirksam seit 10. 8. 2009; Ratschlag Nr. 05.2062.01, Kommissionsbericht
+Nr. 05.2062.02); geändert durch GRB vom 22. 10. 2014 (wirksam seit 18. 8. 2014,
+publiziert am 29. 10. 2014; Geschäftsnr. 14.0386).
+)
+86
+§ 52 in der Fassung des GRB vom 19. 5. 2010 (wirksam seit 8. 8. 2010; Ratschlag
+Nr. 09.2064.01/10.0413.01, Kommissionsbericht Nr. 09.2064.02/10.0413.02).
+76)
+
+11
+
+410.100
+§ 52bis 87)
+
+Schulen
 
 Die Wirtschaftsmittelschule
 
@@ -639,7 +650,7 @@ Die Wirtschaftsmittelschule nimmt Schülerinnen und Schüler auf, welche
 die Sekundarschule durchlaufen haben und die entsprechenden Voraussetzungen erfüllen oder sich über die entsprechenden Kenntnisse ausweisen.
 1
 
-§ 52ter 87)
+§ 52ter 88)
 
 Das Zentrum für Brückenangebote
 
@@ -648,7 +659,7 @@ verbindet, die fachliche Ausrichtung auf bestimmte Berufsfelder erlaubt
 und den Übertritt in die berufliche Grundbildung unterstützt.
 1
 
-§ 52a 88)
+§ 52a 89)
 
 Zulassungsbeschränkungen
 
@@ -661,34 +672,33 @@ für schulisch organisierte Grundbildungen, sofern die Lehrbetriebe
 nicht genügend Praktikumsplätze zur Verfügung stellen;
 c)
 für die Bildungsgänge auf Niveau höhere Fachschule;
-d) 89) für die Weiterbildungsangebote der Schulen der beruflichen
+d) 90) für die Weiterbildungsangebote der Schulen der beruflichen
 Grundbildung und der höheren Berufsbildung.
 2
 Die zur Verfügung stehenden Plätze werden aufgrund eines Eignungsverfahrens zugeteilt.
 1
 
-84)
+(I.) 3. Die Universität 91)
+§ 53 92)
 
-Titel 1, 2 und 3 umnummeriert zu 2, 3 und 4 durch GRB vom 20. 10. 2004 (wirksam seit 5. 12. 2004; Ratschlag Nr. 9354); Titel 2 in der Fassung von Abschn. IV
-des GRB vom 20. 2. 2008, angenommen in der Volksabstimmung vom 1. 6. 2008
-(wirksam seit 10. 8. 2009; Ratschlag Nr. 05.2062.01, Kommissionsbericht
-Nr. 05.2062.02); geändert durch GRB vom 22. 10. 2014 (wirksam seit 18. 8. 2014,
-publiziert am 29. 10. 2014; Geschäftsnr. 14.0386).
-)
-85
-§ 52 in der Fassung des GRB vom 19. 5. 2010 (wirksam seit 8. 8. 2010; Ratschlag
-Nr. 09.2064.01/10.0413.01, Kommissionsbericht Nr. 09.2064.02/10.0413.02).
-86)
-§ 52bis eingefügt durch GRB vom 22. 10. 2014 (wirksam seit 18. 8. 2014, publiziert am 29. 10. 2014; Geschäftsnr. 14.0386).
 87)
+
+§ 52bis eingefügt durch GRB vom 22. 10. 2014 (wirksam seit 18. 8. 2014, publiziert am 29. 10. 2014; Geschäftsnr. 14.0386).
+88)
 § 52ter eingefügt durch GRB vom 22. 10. 2014 (wirksam seit 18. 8. 2014, publiziert
 am 29. 10. 2014; Geschäftsnr. 14.0386).
-88)
+89)
 § 52a eingefügt durch GRB vom 26. 6. 2013 (wirksam seit 11. 8. 2013; Geschäftsnr. 13.0334).
-)
-89
+90)
 § 52a Abs. 1 lit. d geändert durch GRB vom 22. 10. 2014 (wirksam seit
 18. 8. 2014, publiziert am 29. 10. 2014; Geschäftsnr. 14.0386).
+91)
+Titel 3: Titel 1, 2 und 3 umnummeriert zu 2, 3 und 4 durch GRB vom 20. 10. 2004
+(wirksam seit 5. 12. 2004; Ratschlag Nr. 9354).
+92)
+§ 53 aufgehoben durch Abschn. IV des GRB vom 20. 2. 2008, angenommen in der
+Volksabstimmung vom 1. 6. 2008 (wirksam seit 10. 8. 2009; Ratschlag
+Nr. 05.2062.01, Kommissionsbericht Nr. 05.2062.02).
 
 12
 
@@ -696,11 +706,8 @@ am 29. 10. 2014; Geschäftsnr. 14.0386).
 
 Schulgesetz
 
-(I.) 3. Die Universität 90)
-§ 53 91)
-
-(I.) 4. Angebote für allgemeine und berufliche Weiterbildung 92)
-§ 54 93)
+(I.) 4. Angebote für allgemeine und berufliche Weiterbildung 93)
+§ 54 94)
 Die in § 2 vorgesehenen Angebote für die allgemeine und berufliche
 Weiterbildung werden vom Erziehungsdepartement im Rahmen der bewilligten Kredite von Fall zu Fall angeordnet und durchgeführt.
 2
@@ -708,8 +715,8 @@ Weiterbildung werden vom Erziehungsdepartement im Rahmen der bewilligten Kredite
 1
 
 II. Allgemeine Bestimmungen. Schulpflicht und Schülerinnen und
-Schüler 94)
-§ 55 95)
+Schüler 95)
+§ 55 96)
 
 Schulpflicht
 
@@ -717,7 +724,7 @@ Alle Kinder und Jugendlichen mit Aufenthalt im Kanton unterstehen der
 Schulpflicht.
 1
 
-§ 56 96)
+§ 56 97)
 Mit dem Beginn jedes Schuljahres werden die Kinder schulpflichtig, die
 bis zum vorangegangenen 31. Juli das fünfte Altersjahr begonnen haben.
 2
@@ -727,48 +734,42 @@ werden.
 Bei Kindern, deren Entwicklungsstand bei Beginn der Schulpflicht noch
 nicht den Anforderungen des Kindergartens entspricht, kann die Aufnahme
 in den Kindergarten hinausgeschoben werden.
-1
-
-90)
-
-Titel 3: Titel 1, 2 und 3 umnummeriert zu 2, 3 und 4 durch GRB vom 20. 10. 2004
-(wirksam seit 5. 12. 2004; Ratschlag Nr. 9354).
-91)
-§ 53 aufgehoben durch Abschn. IV des GRB vom 20. 2. 2008, angenommen in der
-Volksabstimmung vom 1. 6. 2008 (wirksam seit 10. 8. 2009; Ratschlag
-Nr. 05.2062.01, Kommissionsbericht Nr. 05.2062.02).
-92)
-Titel 4: Titel 1, 2 und 3 umnummeriert zu 2, 3 und 4 durch GRB vom 20. 10. 2004
-(wirksam seit 5. 12. 2004; Ratschlag Nr. 9354); geändert durch GRB vom
-22. 10. 2014 (wirksam seit 18. 8. 2014, publiziert am 29. 10. 2014; Geschäftsnr. 14.0386).
-93)
-§ 54 in der Fassung des GRB vom 22. 10. 2014 (wirksam seit 18. 8. 2014, publiziert am 29. 10. 2014; Geschäftsnr. 14.0386).
-94)
-Titel II geändert durch Abschn. II des GRB vom 20. 2. 2008, angenommen in der
-Volksabstimmung vom 1. 6. 2008 (wirksam seit 11. 8. 2008; Ratschlag
-Nr. 05.2062.01, Kommissionsbericht Nr. 05.2062.02).
-95)
-§ 55 in der Fassung des GRB vom 19. 5. 2010 (wirksam seit 8. 8. 2010; Ratschlag
-Nr. 09.2064.01/10.0413.01, Kommissionsbericht Nr. 09.2064.02/10.0413.02).
-)
-96
-§ 56 in der Fassung des GRB vom 19. 5. 2010 (wirksam seit 1. 1. 2016; Geschäftsnr. 09.2064.01/10.0413.01.
-
-13
-
-410.100
-
-Schulen
-
+4
 Die Volksschulleitung oder die zuständige Stelle der Gemeinde entscheidet auf das Gesuch der Erziehungsberechtigten hin und aufgrund einer
-Empfehlung der zuständigen Abklärungsstelle.97)
+Empfehlung der zuständigen Abklärungsstelle.98)
 5
 Die Schulpflicht dauert bis zum erfolgreichen Abschluss der Volksschule,
 längstens aber bis zum Schluss des Schuljahres, in dem das 16. Altersjahr
 zurückgelegt wurde.
-4
+1
 
-§ 56a 98)
+93)
+
+Titel 4: Titel 1, 2 und 3 umnummeriert zu 2, 3 und 4 durch GRB vom 20. 10. 2004
+(wirksam seit 5. 12. 2004; Ratschlag Nr. 9354); geändert durch GRB vom
+22. 10. 2014 (wirksam seit 18. 8. 2014, publiziert am 29. 10. 2014; Geschäftsnr. 14.0386).
+94)
+§ 54 in der Fassung des GRB vom 22. 10. 2014 (wirksam seit 18. 8. 2014, publiziert am 29. 10. 2014; Geschäftsnr. 14.0386).
+95)
+Titel II geändert durch Abschn. II des GRB vom 20. 2. 2008, angenommen in der
+Volksabstimmung vom 1. 6. 2008 (wirksam seit 11. 8. 2008; Ratschlag
+Nr. 05.2062.01, Kommissionsbericht Nr. 05.2062.02).
+96)
+§ 55 in der Fassung des GRB vom 19. 5. 2010 (wirksam seit 8. 8. 2010; Ratschlag
+Nr. 09.2064.01/10.0413.01, Kommissionsbericht Nr. 09.2064.02/10.0413.02).
+97)
+§ 56 in der Fassung des GRB vom 19. 5. 2010 (wirksam seit 1. 1. 2016; Geschäftsnr. 09.2064.01/10.0413.01.
+)
+98
+§ 56 Abs. 4 in der Fassung des GRB vom 10. 5. 2017 (wirksam seit 23. 11. 2017;
+Geschäftsnr. 17.0186).
+
+13
+
+410.100
+§ 56a 99)
+
+Schulen
 
 Sprachliche Förderung in Deutsch vor der Einschulung
 
@@ -785,7 +786,7 @@ Nötigenfalls verfügt die Volksschulleitung bzw. die zuständige Stelle der
 Gemeinden den Besuch einer Einrichtung durch das Kind.
 1
 
-§ 57 99)
+§ 57 100)
 
 Überspringen eines Schuljahres
 
@@ -799,7 +800,7 @@ Bei einem Stufenwechsel ist die Schulleitung der aufnehmenden Schule
 zuständig.
 1
 
-§ 57a 100)
+§ 57a 101)
 
 Wiederholen eines Schuljahres
 
@@ -809,29 +810,36 @@ wenn es für den Schulerfolg der Schülerin oder des Schülers förderlich ist.
 Die Schulleitung entscheidet aufgrund einer Empfehlung des Lehrpersonenteams und nach Anhörung der Erziehungsberechtigten.
 1
 
-§ 57b 101)
+§ 57b 102)
 
 Übertrittsentscheide
 
 Das Lehrpersonenteam verfügt aufgrund einer Promotionsordnung in
 welchen Leistungszug der Sekundarschule oder in welche weiterführende
 Schule die Schülerin oder der Schüler übertreten kann.
+2
+Schülerinnen und Schüler, die nicht den gewünschten Übertrittsentscheid
+erhalten, können sich über eine freiwillige Aufnahmeprüfung qualifizieren.
 1
 
-97)
+§ 57c 103) Leistungstests
+Für alle Schülerinnen und Schüler bestimmter Schuljahre werden Leistungstests durchgeführt.
+1
 
-§ 56 Abs. 4 in der Fassung des GRB vom 10. 5. 2017 (wirksam seit 23. 11. 2017;
-Geschäftsnr. 17.0186).
-98)
-§ 56a eingefügt durch GRB vom 21. 10. 2009 (wirksam seit 1. 1. 2013; Geschäftsnr. 09.0409).
 99)
+
+§ 56a eingefügt durch GRB vom 21. 10. 2009 (wirksam seit 1. 1. 2013; Geschäftsnr. 09.0409).
+100)
 § 57 samt Titel in der Fassung GRB vom 19. 5. 2010 (wirksam seit 12. 8. 2013;
 Geschäftsnr. 09.2064/10.0413).
-100)
+101)
 § 57a eingefügt durch GRB vom 19. 5. 2010 (wirksam seit 12. 8. 2013; Geschäftsnr. 09.2064/10.0413).
-)
-101
+102)
 § 57b eingefügt durch GRB vom 19. 5. 2010 (wirksam seit 13. 8. 2014; Geschäftsnr. 09.2064/10.0413).
+103)
+§ 57c samt Titel eingefügt durch GRB vom 19. 5. 2010 (wirksam seit 8. 8. 2010;
+Ratschlag Nr. 09.2064.01/10.0413.01, Kommissionsbericht
+Nr. 09.2064.02/10.0413.02).
 
 14
 
@@ -839,13 +847,6 @@ Geschäftsnr. 09.2064/10.0413).
 
 Schulgesetz
 
-Schülerinnen und Schüler, die nicht den gewünschten Übertrittsentscheid
-erhalten, können sich über eine freiwillige Aufnahmeprüfung qualifizieren.
-2
-
-§ 57c 102) Leistungstests
-Für alle Schülerinnen und Schüler bestimmter Schuljahre werden Leistungstests durchgeführt.
-2
 Die Leistungstests sollen Informationen über den jeweiligen Leistungsstand der Schülerinnen und Schüler liefern.
 3
 Die Ergebnisse sind im Hinblick auf die individuelle Förderung der Schülerinnen und Schüler und auf die Weiterentwicklung des Unterrichts, der
@@ -860,9 +861,9 @@ bei den Leistungstests anfallen.
 Gegenüber der Öffentlichkeit dürfen die Ergebnisse nur in anonymisierter
 Form, ohne Nennung von Schulen, Klassen oder Schülerinnen und Schülern, als statistische Auswertung des Gesamtergebnisses bekannt gemacht
 werden.
-1
+2
 
-§ 57d 103)Volksschulabschluss
+§ 57d 104)Volksschulabschluss
 Nach der obligatorischen Schulzeit erhält jede Schülerin und jeder Schüler
 einen Volksschulabschluss, der auf vordefinierten Kriterien beruht und über
 die Fähigkeiten der Schülerin oder des Schülers sowie über seine oder ihre
@@ -873,29 +874,37 @@ Auskunft gibt.
 § 58
 
 Aufnahme von Schülerinnen und Schülern mit Aufenthalt im
-Kanton 104)
+Kanton 105)
 
 Schülerinnen und Schüler mit Aufenthalt im Kanton, die von einer staatlichen Schule in eine andere wechseln wollen, die eine Privatschule besucht
 haben oder privat unterrichtet wurden und in eine staatliche Schule übertreten wollen oder die neu zugezogen sind, werden von der Schulleitung
 aufgenommen, wenn sie die erforderlichen Leistungen und Berechtigungen
-vorweisen können. 105)
+vorweisen können. 106)
+2
+Die Schulleitung kann die Schülerin oder den Schüler provisorisch aufnehmen. 107)
+3
+Die Schulleitung kann für die Aufnahme eine Aufnahmeprüfung anordnen. 108)
 1
 
-102)
+104)
 
-§ 57c samt Titel eingefügt durch GRB vom 19. 5. 2010 (wirksam seit 8. 8. 2010;
-Ratschlag Nr. 09.2064.01/10.0413.01, Kommissionsbericht
-Nr. 09.2064.02/10.0413.02).
-103)
 § 57d eingefügt durch GRB vom 19. 5. 2010 (wirksam seit 17. 8. 2015; Geschäftsnr. 09.2064/10.0413) unter der Massgabe, dass für die Schülerinnen und
 Schüler mit den Schullaufbahnen nach § 1 lit. a und b der Übergangsverordnung
 Schulharmonisierung vom 31. Januar 2012 des bisherige Recht gilt.
-104)
+105)
 § 58 Titel in der Fassung des GRB vom 19. 5. 2010 (wirksam seit 8. 8. 2010;
 Ratschlag Nr. 09.2064.01/10.0413.01, Kommissionsbericht
 Nr. 09.2064.02/10.0413.02).
-105)
+106)
 § 58 Abs. 1 in der Fassung des GRB vom 19. 5. 2010 (wirksam seit 8. 8. 2010;
+Ratschlag Nr. 09.2064.01/10.0413.01, Kommissionsbericht
+Nr. 09.2064.02/10.0413.02).
+107)
+§ 58 Abs. 2 in der Fassung des GRB vom 19. 5. 2010 (wirksam seit 8. 8. 2010;
+Ratschlag Nr. 09.2064.01/10.0413.01, Kommissionsbericht
+Nr. 09.2064.02/10.0413.02).
+108)
+§ 58 Abs. 3 in der Fassung des GRB vom 19. 5. 2010 (wirksam seit 8. 8. 2010;
 Ratschlag Nr. 09.2064.01/10.0413.01, Kommissionsbericht
 Nr. 09.2064.02/10.0413.02).
 
@@ -905,19 +914,15 @@ Nr. 09.2064.02/10.0413.02).
 
 Schulen
 
-Die Schulleitung kann die Schülerin oder den Schüler provisorisch aufnehmen. 106)
-3
-Die Schulleitung kann für die Aufnahme eine Aufnahmeprüfung anordnen. 107)
-4
-Die Mittelchulen, die Wirtschaftsmittelschule und das Zentrum für Brückenangebote sind nicht verpflichtet, Schülerinnen und Schüler aufzunehmen, die aus einer anderen Schule wegen grober Verstösse oder fortgesetzter Übertretung der Disziplinarvorschriften entlassen worden sind. 108)
+Die Mittelchulen, die Wirtschaftsmittelschule und das Zentrum für Brückenangebote sind nicht verpflichtet, Schülerinnen und Schüler aufzunehmen, die aus einer anderen Schule wegen grober Verstösse oder fortgesetzter Übertretung der Disziplinarvorschriften entlassen worden sind. 109)
 5
 Die Volksschulleitung für die Volksschulen und die Leitung Mittelschulen
 und Berufsbildung für die weiterführenden Schulen können in Absprache
 mit den Schulleitungen Vereinbarungen mit Privatschulen abschliessen, die
-die Voraussetzungen für den Übertritt in staatliche Schulen regeln. Privatschulen mit Übertrittsvereinbarungen werden beaufsichtigt. 109)
-2
+die Voraussetzungen für den Übertritt in staatliche Schulen regeln. Privatschulen mit Übertrittsvereinbarungen werden beaufsichtigt. 110)
+4
 
-§ 59 110)
+§ 59 111)
 
 Dispens vom Besuch der Volksschulen
 
@@ -929,38 +934,9 @@ b)
 Kinder, welche in einer staatlich bewilligten Privatschule unterrichtet werden oder kantonal bewilligten Privatunterricht erhalten.
 1
 
-§ 60 111)
-
-106)
+§ 60 112)
 
 Ausschluss vom Schulbesuch
-
-§ 58 Abs. 2 in der Fassung des GRB vom 19. 5. 2010 (wirksam seit 8. 8. 2010;
-Ratschlag Nr. 09.2064.01/10.0413.01, Kommissionsbericht
-Nr. 09.2064.02/10.0413.02).
-107)
-§ 58 Abs. 3 in der Fassung des GRB vom 19. 5. 2010 (wirksam seit 8. 8. 2010;
-Ratschlag Nr. 09.2064.01/10.0413.01, Kommissionsbericht
-Nr. 09.2064.02/10.0413.02).
-108)
-§ 58 Abs. 4 geändert durch GRB vom 22. 10. 2014 (wirksam seit 18. 8. 2014,
-publiziert am 29. 10. 2014; Geschäftsnr. 14.0386).
-109)
-§ 58 Abs. 5 beigefügt durch GRB vom 22. 10. 2014 (wirksam seit 18. 8. 2014,
-publiziert am 29. 10. 2014; Geschäftsnr. 14.0386).
-110)
-§ 59 samt Titel in der Fassung des GRB vom 22. 10. 2014 (wirksam seit
-18. 8. 2014, publiziert am 29. 10. 2014; Geschäftsnr. 14.0386).
-)
-111
-§ 60 aufgehoben durch GRB vom 19. 5. 2010 (wirksam seit 8. 8. 2010; Ratschlag
-Nr. 09.2064.01/10.0413.01, Kommissionsbericht Nr. 09.2064.02/10.0413.02).
-
-16
-
-Schulgesetz
-
-410.100
 
 § 61
 Schüler und Schülerinnen, die durch ihr Betragen, durch andauernde
@@ -968,47 +944,48 @@ Widersetzlichkeit oder durch ihr sonstiges Verhalten den Unterricht oder
 die Mitschüler und Mitschülerinnen gefährden, können aus der Schule
 ausgewiesen werden. Nicht mehr schulpflichtige Schüler und Schülerinnen
 können auch bei andauerndem Verstoss gegen das Absenzenreglement aus
-der Schule ausgewiesen werden. Bei unmündigen Schülern und Schülerinnen ist vor Erlass der Verfügung der Kindes- und Erwachsenenschutzbehörde Gelegenheit zur Vernehmlassung zu geben. 112)
-2
-Über die Ausweisung entscheiden in den vom Kanton geführten Schulen
-in der Volksschule die Volksschulleitung und in den Mittelschulen, der
-Wirtschaftsmittelschule und dem Zentrum für Brückenangebote die Schulkommission 113) der Schule. In den von den Gemeinden geführten Schulen
-entscheidet die zuständige Stelle der Gemeinden. Gemeindeentscheide
-können nach den massgeblichen Bestimmungen des Gemeinderechts angefochten werden. 114)
+der Schule ausgewiesen werden. Bei unmündigen Schülern und Schülerinnen ist vor Erlass der Verfügung der Kindes- und Erwachsenenschutzbehörde Gelegenheit zur Vernehmlassung zu geben. 113)
 1
 
-112)
+109)
 
+§ 58 Abs. 4 geändert durch GRB vom 22. 10. 2014 (wirksam seit 18. 8. 2014,
+publiziert am 29. 10. 2014; Geschäftsnr. 14.0386).
+110)
+§ 58 Abs. 5 beigefügt durch GRB vom 22. 10. 2014 (wirksam seit 18. 8. 2014,
+publiziert am 29. 10. 2014; Geschäftsnr. 14.0386).
+111)
+§ 59 samt Titel in der Fassung des GRB vom 22. 10. 2014 (wirksam seit
+18. 8. 2014, publiziert am 29. 10. 2014; Geschäftsnr. 14.0386).
+112)
+§ 60 aufgehoben durch GRB vom 19. 5. 2010 (wirksam seit 8. 8. 2010; Ratschlag
+Nr. 09.2064.01/10.0413.01, Kommissionsbericht Nr. 09.2064.02/10.0413.02).
+113)
 § 61: Abs. 1 in der Fassung des GRB vom 14. 9. 2005 (wirksam seit 1. 1. 2006;
 Ratschlag Nr. 05.1079.01/02.7250.03); geändert durch Abschn. I des GRB vom
 20. 2. 2008, angenommen in der Volksabstimmung vom 1. 6. 2008 (wirksam seit
 2. 6. 2008; Ratschlag Nr. 05.2062.01, Kommissionsbericht Nr. 05.2062.02). Abschn. I des GRB vom 20. 2. 2008 enthält eine Übergangsbestimmung. Siehe diesbezüglich Anhang Ziff. 2. Erneut geändert durch GRB vom 6. 6. 2007, angenommen in der Volksabstimmung vom 23. 9. 2007 (wirksam seit 1. 8. 2009; Ratschlag
 Nr. 06.1448.01, Kommissionsbericht Nr. 06.1448.02). Abschn. II dieses GRB enthält eine Übergangsbestimmung. Siehe diesbezüglich Anhang Ziff. 1; erneut geändert durch § 27 Abs. 2 lit. 1 des Kindes- und Erwachsenenschutzgesetzes vom
 12. 9. 2012 (wirksam seit 1. 1. 2013, SG 212.400; Geschäftsnr. 11.0811).
-113)
-§ 61 Abs. 2: Wort "Inspektion" in "Schulkommission" geändert durch GRB vom
-14. 1. 2009 (wirksam seit 10. 8. 2009; Ratschlag Nr. 08.1828.01).
-114)
-§ 61 Abs. 2 in der Fassung von Abschn. VI des GRB vom 20. 2. 2008, angenommen in der Volksabstimmung vom 1. 6. 2008 (wirksam seit 10. 8. 2009, für
-die Orientierungs- und Weiterbildungsschule sowie für die Gemeinden, für die
-Kindergärten und Primarschulen der Stadt Basel seit 15. 8. 2011; Ratschlag
-Nr. 05.2062.01, Kommissionsbericht Nr. 05.2062.02). Übergangsbestimmung:
-Siehe Anhang Ziff. 1; erneut geändert durch GRB vom 26. 6. 2013 (wirksam seit
-12. 8. 2013; Geschäftsnr. 13.0334); erneut geändert durch GRB vom 22. 10. 2014
-(wirksam seit 18. 8. 2014, publiziert am 29. 10. 2014; Geschäftsnr. 14.0386).
 
-17
+16
+
+Schulgesetz
 
 410.100
 
-Schulen
-
+Über die Ausweisung entscheiden in den vom Kanton geführten Schulen
+in der Volksschule die Volksschulleitung und in den Mittelschulen, der
+Wirtschaftsmittelschule und dem Zentrum für Brückenangebote die Schulkommission 114) der Schule. In den von den Gemeinden geführten Schulen
+entscheidet die zuständige Stelle der Gemeinden. Gemeindeentscheide
+können nach den massgeblichen Bestimmungen des Gemeinderechts angefochten werden. 115)
+3
 In dringenden Fällen ist die Schulleitung berechtigt, vorsorglich von sich
 aus die auszuweisende Schülerin oder den auszuweisenden Schüler, unter
 schriftlicher Meldung an die Kindes- und Erwachsenenschutzbehörde und
-die Volksschulleitung bzw. die Schulkommission 115) bzw. die zuständige
-Stelle der Gemeinden, vorläufig vom Schulbesuch auszuschliessen. 116)
-3
+die Volksschulleitung bzw. die Schulkommission 116) bzw. die zuständige
+Stelle der Gemeinden, vorläufig vom Schulbesuch auszuschliessen. 117)
+2
 
 § 62
 
@@ -1019,15 +996,48 @@ Schülerinnen und Schüler, die nicht Aufenthalt im Kanton haben, können
 die Aufnahme in die staatlichen Schulen nicht beanspruchen. Die Schulleitung kann sie aber in die Sekundarschule und die weiterführenden Schulen
 sowie ausnahmsweise, wenn besondere Umstände vorliegen, in die Primarstufe aufnehmen, wenn an ihrem Wohnort oder in dessen Nähe eine entsprechende Schule nicht vorhanden ist oder sonstige zwingende Gründe
 dafür sprechen, wenn sie die erforderlichen Leistungen und Berechtigungen
-vorweisen können und wenn nicht infolge ihrer Aufnahme eine Vermehrung der Klassen nötig wird. 117)
+vorweisen können und wenn nicht infolge ihrer Aufnahme eine Vermehrung der Klassen nötig wird. 118)
 2
 Die Schülerin oder der Schüler kann provisorisch aufgenommen werden.
-3
-Es kann eine Aufnahmeprüfung angeordnet werden. 118)
-4
-Vorbehalten bleibt die Möglichkeit besonderer Vereinbarungen mit andern
-Kantonen oder Gemeinden. 119)
 1
+
+114)
+
+§ 61 Abs. 2: Wort "Inspektion" in "Schulkommission" geändert durch GRB vom
+14. 1. 2009 (wirksam seit 10. 8. 2009; Ratschlag Nr. 08.1828.01).
+115)
+§ 61 Abs. 2 in der Fassung von Abschn. VI des GRB vom 20. 2. 2008, angenommen in der Volksabstimmung vom 1. 6. 2008 (wirksam seit 10. 8. 2009, für
+die Orientierungs- und Weiterbildungsschule sowie für die Gemeinden, für die
+Kindergärten und Primarschulen der Stadt Basel seit 15. 8. 2011; Ratschlag
+Nr. 05.2062.01, Kommissionsbericht Nr. 05.2062.02). Übergangsbestimmung:
+Siehe Anhang Ziff. 1; erneut geändert durch GRB vom 26. 6. 2013 (wirksam seit
+12. 8. 2013; Geschäftsnr. 13.0334); erneut geändert durch GRB vom 22. 10. 2014
+(wirksam seit 18. 8. 2014, publiziert am 29. 10. 2014; Geschäftsnr. 14.0386).
+116)
+§ 61 Abs. 3: Wort "Inspektion" in "Schulkommission" geändert durch GRB vom
+14. 1. 2009 (wirksam seit 10. 8. 2009; Ratschlag Nr. 08.1828.01).
+117)
+§ 61 Abs. 3 eingefügt durch GRB vom 6. 6. 2007, angenommen in der Volksabstimmung vom 23. 9. 2007 (wirksam seit 1. 8. 2009; Ratschlag Nr. 06.1448.01,
+Kommissionsbericht Nr. 06.1448.02). Abschn. II dieses GRB enthält eine Übergangsbestimmung. Siehe diesbezüglich Anhang, Ziff. 1; geändert durch Abschn.
+VI des GRB vom 20. 2. 2008 angenommen an der Volksabstimmung vom
+1. 6. 2008 (wirksam seit 10. 8. 2008 für die Orientierungs- und Weiterbildungsschule sowie für die Gemeinden, für Kindergärten und Primarschulen der Stadt
+Basel seit 15. 8. 2011; Ratschlag Nr. 05.2062.01, Kommissionsbericht
+Nr. 05.2062.02). Erneut geändert durch § 27 Abs. 2 lit. 1 des Kindes- und Erwachsenenschutzgesetzes vom 12. 9. 2012 (wirksam seit 1. 1. 2013, SG 212.400; Geschäftsnr. 11.0811).
+118)
+§ 62 Abs. 1 geändert durch GRB vom 26. 6. 2013 (wirksam seit 12. 8. 2013;
+Geschäftsnr. 13.0334).
+
+17
+
+410.100
+
+Schulen
+
+Es kann eine Aufnahmeprüfung angeordnet werden. 119)
+Vorbehalten bleibt die Möglichkeit besonderer Vereinbarungen mit andern
+Kantonen oder Gemeinden. 120)
+3
+4
 
 § 63
 
@@ -1036,36 +1046,7 @@ Vorzeitige Schulentlassung
 Die Entlassung eines Schülers oder einer Schülerin vor beendigter Schulpflicht wird nicht gestattet, ausser wenn anderweitige Erfüllung der Schulpflicht gewährleistet ist.
 1
 
-115)
-
-§ 61 Abs. 3: Wort "Inspektion" in "Schulkommission" geändert durch GRB vom
-14. 1. 2009 (wirksam seit 10. 8. 2009; Ratschlag Nr. 08.1828.01).
-§ 61 Abs. 3 eingefügt durch GRB vom 6. 6. 2007, angenommen in der Volksabstimmung vom 23. 9. 2007 (wirksam seit 1. 8. 2009; Ratschlag Nr. 06.1448.01,
-Kommissionsbericht Nr. 06.1448.02). Abschn. II dieses GRB enthält eine Übergangsbestimmung. Siehe diesbezüglich Anhang, Ziff. 1; geändert durch Abschn.
-VI des GRB vom 20. 2. 2008 angenommen an der Volksabstimmung vom
-1. 6. 2008 (wirksam seit 10. 8. 2008 für die Orientierungs- und Weiterbildungsschule sowie für die Gemeinden, für Kindergärten und Primarschulen der Stadt
-Basel seit 15. 8. 2011; Ratschlag Nr. 05.2062.01, Kommissionsbericht
-Nr. 05.2062.02). Erneut geändert durch § 27 Abs. 2 lit. 1 des Kindes- und Erwachsenenschutzgesetzes vom 12. 9. 2012 (wirksam seit 1. 1. 2013, SG 212.400; Geschäftsnr. 11.0811).
-117)
-§ 62 Abs. 1 geändert durch GRB vom 26. 6. 2013 (wirksam seit 12. 8. 2013;
-Geschäftsnr. 13.0334).
-118)
-§ 62 Abs. 3 in der Fassung des GRB vom 19. 5. 2010 (wirksam seit 8. 8. 2010;
-Ratschlag Nr. 09.2064.01/10.0413.01, Kommissionsbericht
-Nr. 09.2064.02/10.0413.02).
-119)
-§ 62 Abs. 4 in der Fassung des GRB vom 19. 5. 2010 (wirksam seit 8. 8. 2010;
-Ratschlag Nr. 09.2064.01/10.0413.01, Kommissionsbericht
-Nr. 09.2064.02/10.0413.02).
-116)
-
-18
-
-410.100
-
-Schulgesetz
-
-§ 63a 120) Unterricht
+§ 63a 121) Unterricht
 Der Unterricht erfolgt integrativ und berücksichtigt die individuellen
 Bildungsbedürfnisse der Schülerinnen und Schüler.
 2
@@ -1075,7 +1056,7 @@ Er wird so gestaltet, dass den Schülerinnen und Schülern grundlegende
 Kenntnisse und Kompetenzen gleichzeitig in fachspezifischen und in überfachlichen Bildungsbereichen vermittelt werden.
 1
 
-§ 63b 121)Förderangebote
+§ 63b 122)Förderangebote
 Im Rahmen der Regelschule werden Förderangebote bereitgestellt, die
 Schülerinnen und Schüler mit besonderem Bildungsbedarf unterstützen und
 ihre individuellen Begabungen stärken.
@@ -1088,9 +1069,31 @@ gestellten Ressourcen, mit welchen Förderangeboten die Schülerinnen und
 Schüler unterstützt werden.
 1
 
+119)
+
+§ 62 Abs. 3 in der Fassung des GRB vom 19. 5. 2010 (wirksam seit 8. 8. 2010;
+Ratschlag Nr. 09.2064.01/10.0413.01, Kommissionsbericht
+Nr. 09.2064.02/10.0413.02).
+120)
+§ 62 Abs. 4 in der Fassung des GRB vom 19. 5. 2010 (wirksam seit 8. 8. 2010;
+Ratschlag Nr. 09.2064.01/10.0413.01, Kommissionsbericht
+Nr. 09.2064.02/10.0413.02).
+121)
+§ 63a samt Titel eingefügt durch GRB vom 19. 5. 2010 (wirksam seit 8. 8. 2010;
+Ratschlag Nr. 09.2064.01/10.0413.01, Kommissionsbericht
+Nr. 09.2064.02/10.0413.02).
+122)
+§ 63b eingefügt durch GRB vom 19. 5. 2010 (wirksam seit 1. 1. 2011; Geschäftsnr. 10.0413).
+
+18
+
+410.100
+
+Schulgesetz
+
 § 64
 
-Verstärkte Massnahmen (Sonderschulung) 122)
+Verstärkte Massnahmen (Sonderschulung) 123)
 
 Erweisen sich die Förderangebote als ungenügend, haben Kinder und
 Jugendliche mit besonderem Bildungsbedarf in der Volksschule Anspruch
@@ -1099,44 +1102,18 @@ im Rahmen der Regelschule. In begründeten Fällen kann sie auch in sonderschuli
 kantonalem Auftrag, in Privatschulen oder in anderer Weise erfolgen. Nach
 der obligatorischen Schulzeit können verstärkte Massnahmen bis längstens
 zum vollendeten 20. Altersjahr als Überbrückung zwischen Sonderschulung
-und Leistungen der Invalidenversicherung verlängert werden. 123)
+und Leistungen der Invalidenversicherung verlängert werden. 124)
 2
 Über Art und Umfang der verstärkten Massnahme entscheidet die Volksschulleitung bzw. die zuständige Stelle der Gemeinden auf Antrag der
 Schulleitung und aufgrund der Empfehlung einer Abklärungsstelle; die
 Volksschulleitung bzw. die zuständige Stelle der Gemeinden hört vor dem
-Entscheid die Erziehungsberechtigten an. 124)
+Entscheid die Erziehungsberechtigten an. 125)
 3
 Die verstärkte Massnahme wird periodisch durch die Volksschulleitung
-bzw. die zuständige Stelle der Gemeinden überprüft. 125)
+bzw. die zuständige Stelle der Gemeinden überprüft. 126)
 1
 
-120)
-
-§ 63a samt Titel eingefügt durch GRB vom 19. 5. 2010 (wirksam seit 8. 8. 2010;
-Ratschlag Nr. 09.2064.01/10.0413.01, Kommissionsbericht
-Nr. 09.2064.02/10.0413.02).
-121)
-§ 63b eingefügt durch GRB vom 19. 5. 2010 (wirksam seit 1. 1. 2011; Geschäftsnr. 10.0413).
-122)
-§ 64 Titel in der Fassung des GRB vom 19. 5. 2010 (wirksam seit 1. 1. 2011;
-Geschäftsnr. 10.0413).
-123)
-§ 64 Abs. 1 in der Fassung des GRB vom 22. 10. 2014 (wirksam seit 18. 8. 2014,
-publiziert am 29. 10. 2014; Geschäftsnr. 14.0386).
-124)
-§ 64 Abs. 2 in der Fassung des GRB vom 19. 5. 2010 (wirksam seit 1. 1. 2011;
-Geschäftsnr. 10.0413).
-)
-125
-§ 64 Abs. 3 in der Fassung des GRB vom 19. 5. 2010 (wirksam seit 1. 1. 2011;
-Geschäftsnr. 10.0413).
-
-19
-
-410.100
-§ 64a 126)
-
-Schulen
+§ 64a 127)
 
 Fördermassnahmen vor der Einschulung
 
@@ -1147,83 +1124,75 @@ Die zuständige Stelle des Erziehungsdepartements bzw. der Gemeinden
 entscheidet auf Antrag der Erziehungsberechtigten und aufgrund der Empfehlung einer Abklärungsstelle über Art und Umfang der Massnahme.
 1
 
-§ 65 127)
+§ 65 128)
 1
 
 Schulbesuch
 
 Schüler und Schülerinnen haben die Schule regelmässig zu besuchen.
 
-§ 66
-Die Schülerinnen und Schüler sind zur Teilnahme am Unterricht in allen
-obligatorischen Fächern und zur Teilnahme an den von der Schule angeordneten auswärtigen Schulanlässen verpflichtet. 128)
-2
-Verstärkte Massnahmen sind Teil des obligatorischen Unterrichts. 129)
-3
-Eine Schülerin oder ein Schüler kann zu zusätzlichem Unterricht verpflichtet werden, wenn es für das schulische Fortkommen notwendig ist.
-Dabei muss der Anspruch der Schülerin oder des Schülers auf ausreichend
-Freizeit berücksichtigt werden. 130)
-4
-Eine Schülerin oder ein Schüler kann zur Teilnahme an Förderangeboten
-verpflichtet werden, wenn es für das schulische Fortkommen notwendig ist.
-Die Förderangebote sind, wenn immer möglich, in den Regelunterricht zu
-integrieren. 131)
-5
-Eine Schülerin oder ein Schüler kann vom Unterricht, von einzelnen
-Unterrichtsfächern oder -stunden oder von auswärtigen Schulanlässen
-dispensiert werden. Der Regierungsrat regelt die Einzelheiten. 132)
-6
-Die Schulleitung entscheidet auf Antrag des Lehrpersonenteams oder auf
-Antrag der Erziehungsberechtigten. 133)
-1
+123)
 
+§ 64 Titel in der Fassung des GRB vom 19. 5. 2010 (wirksam seit 1. 1. 2011;
+Geschäftsnr. 10.0413).
+§ 64 Abs. 1 in der Fassung des GRB vom 22. 10. 2014 (wirksam seit 18. 8. 2014,
+publiziert am 29. 10. 2014; Geschäftsnr. 14.0386).
+125)
+§ 64 Abs. 2 in der Fassung des GRB vom 19. 5. 2010 (wirksam seit 1. 1. 2011;
+Geschäftsnr. 10.0413).
 126)
-
-§ 64a samt Titel eingefügt durch GRB vom 19. 5. 2010 (wirksam seit 1. 1. 2011;
+§ 64 Abs. 3 in der Fassung des GRB vom 19. 5. 2010 (wirksam seit 1. 1. 2011;
 Geschäftsnr. 10.0413).
 127)
+§ 64a samt Titel eingefügt durch GRB vom 19. 5. 2010 (wirksam seit 1. 1. 2011;
+Geschäftsnr. 10.0413).
+128)
 § 65 geändert durch Abschn. II des GRB vom 20. 2. 2008, angenommen in der
 Volksabstimmung vom 1. 6. 2008 (wirksam seit 11. 8. 2008; Ratschlag
 Nr. 05.2062.01, Kommissionsbericht Nr. 05.2062.02).Vgl. zudem hiezu § 49 des
 Kantonalen Übertretungsstrafgesetzes vom 15. 6. 1978. Zweiter Satz aufgehoben
 durch GRB vom 11. 3. 2009 (wirksam seit 10. 8. 2009; Ratschlag Nr. 09.0087.01).
-128)
-§ 66 Abs. 1 geändert durch GRB vom 26. 6. 2013 (wirksam seit 11. 8. 2013;
-Geschäftsnr. 13.0334).
-)
-129
-§ 66 Abs. 2 in der Fassung des GRB vom 19. 5. 2010 (wirksam seit 1. 1. 2011;
-Geschäftsnr. 10.0413).
-130)
-§ 66 Abs. 3 in der Fassung des GRB vom 19. 5. 2010 (wirksam seit 1. 1. 2011;
-Geschäftsnr. 10.0413).
-131)
-§ 66 Abs. 4 in der Fassung des GRB vom 19. 5. 2010 (wirksam seit 1. 1. 2011;
-Geschäftsnr. 10.0413).
-132)
-§ 66 Abs. 5 in der Fassung des GRB vom 26. 6. 2013 (wirksam seit 11. 8. 2013;
-Geschäftsnr. 13.0334).
-)
-133
-§ 66 Abs. 6 in der Fassung des GRB vom 19. 5. 2010 (wirksam seit 1. 1. 2011;
-Geschäftsnr. 10.0413).
+124)
 
-20
+19
 
 410.100
 
-Schulgesetz
+Schulen
 
-§ 67 134)
+§ 66
+Die Schülerinnen und Schüler sind zur Teilnahme am Unterricht in allen
+obligatorischen Fächern und zur Teilnahme an den von der Schule angeordneten auswärtigen Schulanlässen verpflichtet. 129)
+2
+Verstärkte Massnahmen sind Teil des obligatorischen Unterrichts. 130)
+3
+Eine Schülerin oder ein Schüler kann zu zusätzlichem Unterricht verpflichtet werden, wenn es für das schulische Fortkommen notwendig ist.
+Dabei muss der Anspruch der Schülerin oder des Schülers auf ausreichend
+Freizeit berücksichtigt werden. 131)
+4
+Eine Schülerin oder ein Schüler kann zur Teilnahme an Förderangeboten
+verpflichtet werden, wenn es für das schulische Fortkommen notwendig ist.
+Die Förderangebote sind, wenn immer möglich, in den Regelunterricht zu
+integrieren. 132)
+5
+Eine Schülerin oder ein Schüler kann vom Unterricht, von einzelnen
+Unterrichtsfächern oder -stunden oder von auswärtigen Schulanlässen
+dispensiert werden. Der Regierungsrat regelt die Einzelheiten. 133)
+6
+Die Schulleitung entscheidet auf Antrag des Lehrpersonenteams oder auf
+Antrag der Erziehungsberechtigten. 134)
+1
+
+§ 67 135)
 
 Schuljahr
 
 Das Schuljahr beginnt um Mitte August an dem vom Erziehungsrat alljährlich festzusetzenden Tage.
 1
 
-§ 67a 135)
+§ 67a 136)
 
-Unterrichtslektionen der vom Kanton geführten Schulen 136)
+Unterrichtslektionen der vom Kanton geführten Schulen 137)
 
 Für die vom Kanton geführten Schulen steht jeder einzelnen Schulleitung
 eine bestimmte Anzahl Unterrichtslektionen zur Verfügung. Vorbehalten ist
@@ -1231,6 +1200,41 @@ die gesonderte Finanzierung von verstärkten Massnahmen (§ 64).
 2
 Die Gesamtzahl der Unterrichtslektionen einer Schule ist das Ergebnis der
 Multiplikation eines für jede Schule festgelegten Faktors mit der auf Schuljahresbeginn erwarteten Zahl ihrer Schülerinnen und Schüler.
+1
+
+129)
+
+§ 66 Abs. 1 geändert durch GRB vom 26. 6. 2013 (wirksam seit 11. 8. 2013;
+Geschäftsnr. 13.0334).
+130)
+§ 66 Abs. 2 in der Fassung des GRB vom 19. 5. 2010 (wirksam seit 1. 1. 2011;
+Geschäftsnr. 10.0413).
+131)
+§ 66 Abs. 3 in der Fassung des GRB vom 19. 5. 2010 (wirksam seit 1. 1. 2011;
+Geschäftsnr. 10.0413).
+132)
+§ 66 Abs. 4 in der Fassung des GRB vom 19. 5. 2010 (wirksam seit 1. 1. 2011;
+Geschäftsnr. 10.0413).
+133)
+§ 66 Abs. 5 in der Fassung des GRB vom 26. 6. 2013 (wirksam seit 11. 8. 2013;
+Geschäftsnr. 13.0334).
+134)
+§ 66 Abs. 6 in der Fassung des GRB vom 19. 5. 2010 (wirksam seit 1. 1. 2011;
+Geschäftsnr. 10.0413).
+135)
+§ 67 in der Fassung des GRB vom 23. 4. 1987 (wirksam seit 7. 6. 1987).
+136)
+§ 67a in der Fassung des GRB vom 19. 5. 2010 (wirksam seit 15. 8. 2016, publiziert am 22. 5. 2010; Geschäftsnr. 09.2064).
+137)
+§ 67a Titel in der Fassung des GRB vom 6. 6. 2007, angenommen in der Volksabstimmung vom 23. 9. 2007 (wirksam seit 1. 8. 2009; Ratschlag Nr. 06.1448.01,
+Kommissionsbericht Nr. 06.1448.02). Abschn. II dieses GRB enthält eine Übergangsbestimmung. Siehe diesbezüglich Anhang Ziff.1.
+
+20
+
+410.100
+
+Schulgesetz
+
 3
 Der Faktor für die Berechnung der Anzahl Unterrichtslektionen wird
 aufgrund der folgenden Bestimmungsgrössen festgelegt:
@@ -1245,9 +1249,8 @@ modifiziert werden, wenn sich eine oder mehrere Bestimmungsgrössen
 ändern.
 5
 Der Regierungsrat regelt, wie der Faktor festgelegt wird und unter welchen Voraussetzungen er geändert werden darf.
-1
 
-§ 67b 137)
+§ 67b 138)
 
 Klassengrössen
 
@@ -1269,21 +1272,36 @@ Mittelschulen und Wirtschaftsmittelschulen 25
 2
 Im Zentrum für Brückenangebote und in sonderschulischen Spezialangeboten richtet sich die Zahl der Schülerinnen und Schüler pro Klasse oder
 Angebot nach dem Bildungsbedarf.
+3
+Der Regierungsrat legt fest, in welchen Fällen die Klassengrössen ausnahmsweise überschritten werden dürfen.
 1
 
-134)
+§ 68
 
-§ 67 in der Fassung des GRB vom 23. 4. 1987 (wirksam seit 7. 6. 1987).
-§ 67a in der Fassung des GRB vom 19. 5. 2010 (wirksam seit 15. 8. 2016, publiziert am 22. 5. 2010; Geschäftsnr. 09.2064).
-136)
-§ 67a Titel in der Fassung des GRB vom 6. 6. 2007, angenommen in der Volksabstimmung vom 23. 9. 2007 (wirksam seit 1. 8. 2009; Ratschlag Nr. 06.1448.01,
-Kommissionsbericht Nr. 06.1448.02). Abschn. II dieses GRB enthält eine Übergangsbestimmung. Siehe diesbezüglich Anhang Ziff.1.
-137)
+Lehrpläne 139)
+
+Der Erziehungsrat erlässt für die Volksschule und für jede Mittelschule
+den Lehrplan mit der Beschreibung der Lernziele, den obligatorischen und
+fakultativen Fächern und der Stundentafel. 140)
+2
+Die Lehrpläne richten sich nach den sprachregional harmonisierten Lehrplänen. 141)
+1
+
+138)
+
 § 67b eingefügt durch GRB vom 19. 5. 2010 (Geschäftsnr. 09.2064/10.0413);
 geändert durch GRB vom 22. 10. 2014, wirksam seit 17. 8. 2015; Geschäftsnr. 14.0386) unter der Massgabe, dass für die Schülerinnen und Schüler der
 WBS die bisherigen Bestimmungen bis zum Ende des Schuljahres 2016/17 gültig
 bleiben.
-135)
+139)
+Titel in der Fassung des GRB vom 19. 5. 2010 (wirksam seit 4. 12. 2011; Geschäftsnr. 09.2064/10.0413).
+140)
+§ 68 Abs. 1 geändert durch GRB vom 22. 10. 2014 (wirksam seit 18. 8. 2014,
+publiziert am 29. 10. 2014; Geschäftsnr. 14.0386).
+)
+141
+§ 68 Abs. 2 in der Fassung des GRB vom 19. 5. 2010 (wirksam seit 4. 12. 2011;
+Geschäftsnr. 09.2064/10.0413).
 
 21
 
@@ -1291,36 +1309,23 @@ bleiben.
 
 Schulen
 
-Der Regierungsrat legt fest, in welchen Fällen die Klassengrössen ausnahmsweise überschritten werden dürfen.
-3
-
-Lehrpläne 138)
-
-§ 68
-
-Der Erziehungsrat erlässt für die Volksschule und für jede Mittelschule
-den Lehrplan mit der Beschreibung der Lernziele, den obligatorischen und
-fakultativen Fächern und der Stundentafel. 139)
-2
-Die Lehrpläne richten sich nach den sprachregional harmonisierten Lehrplänen. 140)
-3
 In der Volksschule enthält der Lehrplan die Bereiche Sprachen, Mathematik und Naturwissenschaften, Sozial- und Geisteswissenschaften, Musik,
-Kunst und Gestaltung sowie Bewegung und Gesundheit. 141)
-1
+Kunst und Gestaltung sowie Bewegung und Gesundheit. 142)
+3
 
-§ 68a 142)
+§ 68a 143)
 Im Kindergarten enthält der Lehrplan im Bereich Sprachen für Dialekt
 und Standarddeutsch gleichwertige Lernziele.
 1
 
 )
 
-§ 68b 143
+§ 68b 144
 
 Auf der Sekundarstufe können die Schülerinnen und Schüler ihre Wahlpflichtfächer ohne Einschränkung frei wählen.
 1
 
-§ 69 144)
+§ 69 145)
 
 Erfahrungsschulen
 
@@ -1333,36 +1338,7 @@ der Schulleitung als Erfahrungsschule. Für die von den Gemeinden geführten Sch
 3
 Der Entscheid muss vom Regierungsrat genehmigt werden, wenn beim
 Konzept der Erfahrungsschule von Bestimmungen dieses Gesetzes abgewichen werden soll. Der Regierungsrat holt vor seinem Entscheid die Stellungnahme des Erziehungsrats ein.
-1
-
-138)
-
-Titel in der Fassung des GRB vom 19. 5. 2010 (wirksam seit 4. 12. 2011; Geschäftsnr. 09.2064/10.0413).
-§ 68 Abs. 1 geändert durch GRB vom 22. 10. 2014 (wirksam seit 18. 8. 2014,
-publiziert am 29. 10. 2014; Geschäftsnr. 14.0386).
-140)
-§ 68 Abs. 2 in der Fassung des GRB vom 19. 5. 2010 (wirksam seit 4. 12. 2011;
-Geschäftsnr. 09.2064/10.0413).
-141)
-§ 68 Abs. 3 in der Fassung des GRB vom 19. 5. 2010 (wirksam seit 17. 8. 2015;
-Geschäftsnr. 09.2064/10.0413).
-142)
-§ 68a eingefügt durch GRB vom 20. 10. 2010, angenommen in der Volksabstimmung vom 15. 5. 2011 (wirksam seit 10. 12. 2011; Geschäftsnr. 09.0677).
-143)
-§ 68b eingefügt durch Volksabstimmung vom 28. 2. 2016 (wirksam seit
-29. 2. 2016).
-144)
-§ 69 samt Titel in der Fassung des GRB vom 19. 5. 2010 (wirksam seit
-8. 8. 2010; Ratschlag Nr. 09.2064.01/10.0413.01, Kommissionsbericht
-Nr. 09.2064.02/10.0413.02).
-139)
-
-22
-
-410.100
-
-Schulgesetz
-
+4
 Keine Genehmigung des Regierungsrates ist erforderlich, wenn neue
 Konzepte in den folgenden Bereichen erprobt werden sollen:
 a)
@@ -1382,9 +1358,29 @@ Das zuständige Departement legt die Ausführungsbestimmungen für eine
 Erfahrungsschule in Richtlinien fest.
 8
 Die Erfahrungsschulen werden evaluiert.
-4
+1
 
-§ 70 145)
+142)
+
+§ 68 Abs. 3 in der Fassung des GRB vom 19. 5. 2010 (wirksam seit 17. 8. 2015;
+Geschäftsnr. 09.2064/10.0413).
+143)
+§ 68a eingefügt durch GRB vom 20. 10. 2010, angenommen in der Volksabstimmung vom 15. 5. 2011 (wirksam seit 10. 12. 2011; Geschäftsnr. 09.0677).
+144)
+§ 68b eingefügt durch Volksabstimmung vom 28. 2. 2016 (wirksam seit
+29. 2. 2016).
+145)
+§ 69 samt Titel in der Fassung des GRB vom 19. 5. 2010 (wirksam seit
+8. 8. 2010; Ratschlag Nr. 09.2064.01/10.0413.01, Kommissionsbericht
+Nr. 09.2064.02/10.0413.02).
+
+22
+
+410.100
+
+Schulgesetz
+
+§ 70 146)
 
 Schulbesuchstage
 
@@ -1392,18 +1388,18 @@ Jährlich finden an jeder Schule öffentliche Schulbesuchstage statt. Die
 einzelnen Schulen können einen öffentlichen Schlussakt abhalten.
 1
 
-§ 71 146)
+§ 71 147)
 1
 
 Ferien
 
 Die jährlichen Ferien betragen für alle Schulen vierzehn Wochen.
 
-§ 72 147)
+§ 72 148)
 
 Unterrichtsform
 
-§ 73 148)
+§ 73 149)
 
 Unterrichtszeit und Tagesstrukturen in der Volksschule
 
@@ -1418,31 +1414,13 @@ Bei der Festlegung der Zeitorganisation von Unterricht und Tagesstrukturen werde
 Die Betreuungsleistung in den Tagesstrukturen kann von privaten Institutionen erbracht werden.
 1
 
-145)
-
-§ 70 samt Titel geändert durch Abschn. II. des GRB vom 20. 2. 2008, angenommen in der Volksabstimmung vom 1. 6. 2008 (wirksam seit 11. 8. 2008; Ratschlag
-Nr. 05.2062.01, Kommissionsbericht Nr. 05.2062.02).
-146)
-§ 71 in der Fassung des GRB vom 14. 12. 2016 (wirksam seit 1. 8. 2017; Geschäftsnr. 16.1205).
-147)
-§ 72 aufgehoben durch GRB vom 19. 5. 2010 (wirksam seit 8. 8. 2010; Ratschlag
-Nr. 09.2064.01/10.0413.01, Kommissionsbericht Nr. 09.2064.02/10.0413.02).
-)
-148
-§ 73 in der Fassung des GRB vom 19. 5. 2010 (wirksam seit 1. 8. 2011; Geschäftsnr. 09.2064/10.0413).
-
-23
-
-410.100
 § 74
 
-Schulen
+Verordnungen 150)
 
-Verordnungen 149)
-
-Der Regierungsrat erlässt auf Antrag des Erziehungsrats die zur Ausführung des Schulgesetzes erforderlichen Verordnungen. 150)
+Der Regierungsrat erlässt auf Antrag des Erziehungsrats die zur Ausführung des Schulgesetzes erforderlichen Verordnungen. 151)
 2
-Er erlässt insbesondere Bestimmungen über 151)
+Er erlässt insbesondere Bestimmungen über 152)
 a)
 ...
 b)
@@ -1459,67 +1437,82 @@ eter)
 den Passerelle-Lehrgang (§ 45)
 f)
 das Bildungszentrum Gesundheit Basel (§ 52)
-g)
-die Förderangebote, verstärkten Massnahmen und Fördermassnahmen vor der Einschulung (§§ 63b, 64 und 64a)
-h)
-die Unterrichtslektionen (§ 67a)
-i)
-die Klassengrössen (§ 67b)
-j)
-die Tagesstrukturen (§§ 73 und 75 Abs. 5)
-k)
-die Abgabe der Lehrmittel und Verbrauchsmaterialien
-(§ 75 Abs. 3)
-kbis)
-den von den öffentlich-rechtlich und kantonal anerkannten Kirchen und Religionsgemeinschaften verantworteten Religionsunterricht (§ 77 Abs. 3)
-l)
-die Schulräte (§ 79a)
-m)
-die Schulkommissionen (§ 80ff.)
-n)
-die Volksschulleitung (§ 87a)
-o)
-die Schulleitungen (§§ 87c und 88)
-p)
-die Kooperation zwischen Schule und Erziehungsberechtigten
-(§§ 91 und 91a)
-pbis)
-die Schülerinnen und Schüler (§ 91b)
-q)
-die Konferenzen (§ 117ff.)
-r)
-die kantonale Schulkonferenz (§§ 124ff.)
-s)
-die Anerkennung von Privatschulen, die staatliche Bildungs- und
-Ausbildungsabschlüsse ausstellen dürfen (§ 134a)
 1
 
-149)
+146)
 
+§ 70 samt Titel geändert durch Abschn. II. des GRB vom 20. 2. 2008, angenommen in der Volksabstimmung vom 1. 6. 2008 (wirksam seit 11. 8. 2008; Ratschlag
+Nr. 05.2062.01, Kommissionsbericht Nr. 05.2062.02).
+147)
+§ 71 in der Fassung des GRB vom 14. 12. 2016 (wirksam seit 1. 8. 2017; Geschäftsnr. 16.1205).
+148)
+§ 72 aufgehoben durch GRB vom 19. 5. 2010 (wirksam seit 8. 8. 2010; Ratschlag
+Nr. 09.2064.01/10.0413.01, Kommissionsbericht Nr. 09.2064.02/10.0413.02).
+)
+149
+§ 73 in der Fassung des GRB vom 19. 5. 2010 (wirksam seit 1. 8. 2011; Geschäftsnr. 09.2064/10.0413).
+150)
 § 74 Titel in der Fassung des GRB vom 19. 5. 2010 (wirksam seit 8. 8. 2010;
 Ratschlag Nr. 09.2064.01/10.0413.01, Kommissionsbericht
 Nr. 09.2064.02/10.0413.02).
-150)
+151)
 § 74 Abs. 1 in der Fassung des GRB vom 19. 5. 2010 (wirksam seit 8. 8. 2010;
 Ratschlag Nr. 09.2064.01/10.0413.01, Kommissionsbericht
 Nr. 09.2064.02/10.0413.02).
-151)
+152)
 § 74 Abs. 2 in der Fassung des GRB vom 22. 10. 2014 (wirksam seit 18. 8. 2014,
 publiziert am 29. 10. 2014; Geschäftsnr. 14.0386).
 
-24
+23
 
 410.100
 
-Schulgesetz
+Schulen
 
-§ 74a 152)
+g)
+
+die Förderangebote, verstärkten Massnahmen und Fördermassnahmen vor der Einschulung (§§ 63b, 64 und 64a)
+die Unterrichtslektionen (§ 67a)
+die Klassengrössen (§ 67b)
+die Tagesstrukturen (§§ 73 und 75 Abs. 5)
+die Abgabe der Lehrmittel und Verbrauchsmaterialien
+(§ 75 Abs. 3)
+den von den öffentlich-rechtlich und kantonal anerkannten Kirchen und Religionsgemeinschaften verantworteten Religionsunterricht (§ 77 Abs. 3)
+die Schulräte (§ 79a)
+die Schulkommissionen (§ 80ff.)
+die Volksschulleitung (§ 87a)
+die Schulleitungen (§§ 87c und 88)
+die Kooperation zwischen Schule und Erziehungsberechtigten
+(§§ 91 und 91a)
+die Schülerinnen und Schüler (§ 91b)
+die Konferenzen (§ 117ff.)
+die kantonale Schulkonferenz (§§ 124ff.)
+die Anerkennung von Privatschulen, die staatliche Bildungs- und
+Ausbildungsabschlüsse ausstellen dürfen (§ 134a)
+
+h)
+i)
+j)
+k)
+kbis)
+
+l)
+m)
+n)
+o)
+p)
+pbis)
+q)
+r)
+s)
+
+§ 74a 153)
 
 Schulstandorte und Angebotsprofile
 
 Die Volksschulleitung bzw. die zuständige Stelle der Gemeinden und die
 Leitung Mittelschulen und Berufsbildung legen die Schulstandorte und im
-Rahmen der Vorgaben deren Angebotsprofile fest. 153)
+Rahmen der Vorgaben deren Angebotsprofile fest. 154)
 1
 
 § 75
@@ -1528,64 +1521,54 @@ Kosten des Schulwesens
 
 Der Unterricht an den in diesem Gesetz genannten öffentlichen Schulen ist
 grundsätzlich unentgeltlich. Vorbehalten bleiben besondere Bestimmungen
-über den Besuch der Schulen der beruflichen Grundbildung. 154)
+über den Besuch der Schulen der beruflichen Grundbildung. 155)
 2
 Die Lehrmittel und die für den Unterricht notwendigen Verbrauchsmaterialien werden in den staatlichen Schulen während der Dauer der Schulpflicht
-grundsätzlich unentgeltlich abgegeben. 155)
+grundsätzlich unentgeltlich abgegeben. 156)
 3
-Der Regierungsrat regelt die Abgabe der Lehrmittel und Verbrauchsmaterialien. 156)
-4
-… 157)
-5
-Die Erziehungsberechtigten beteiligen sich entsprechend ihrer finanziellen
-Leistungskraft an den Kosten für die Tagesstrukturen. Der Regierungsrat
-legt die Höhe und die Berechnungsmodalitäten der Beiträge fest. 158)
+Der Regierungsrat regelt die Abgabe der Lehrmittel und Verbrauchsmaterialien. 157)
 1
 
-§ 76
-Der Staat trägt innerhalb der zur Verfügung stehenden Kredite die gesamten Kosten des Schulwesens, soweit sie nach den Erlassen und Beschlüssen
-der zuständigen Behörden von der Schule bestritten werden sollen. 159)
-2
-… 160)
-1
-
-152)
+153)
 
 § 74a samt Titel eingefügt durch GRB vom 19. 5. 2010 (wirksam seit 8. 8. 2010;
 Ratschlag Nr. 09.2064.01/10.0413.01, Kommissionsbericht
 Nr. 09.2064.02/10.0413.02). Abschn. II dieses GRB enthält eine Übergangsbestimmung. Siehe diesbezüglich Anhang Ziff. 3.
-153)
+154)
 § 74 Abs. 1 geändert durch GRB vom 22. 10. 2014 (wirksam seit 18. 8. 2014,
 publiziert am 29. 10. 2014; Geschäftsnr. 14.0386).
-154)
+155)
 § 75 Abs. 1 in der Fassung GRB vom 22. 10. 2014 (wirksam seit 18. 8. 2014,
 publiziert am 29. 10. 2014; Geschäftsnr. 14.0386).
-155)
+156)
 § 75 Abs. 2 in der Fassung des GRB vom 22. 10. 2014 (wirksam seit 18. 8. 2014,
 publiziert am 29. 10. 2014; Geschäftsnr. 14.0386).
-156)
+)
+157
 § 75 Abs. 3 in der Fassung des GRB vom 19. 5. 2010 (wirksam seit 15. 8. 2016,
 publiziert am 22. 5. 2010; Geschäftsnr. 09.2064).
-157)
-§ 75 Abs. 4 (beigefügt durch GRB vom 16. 10. 1985 (wirksam seit 1. 12. 1985);
-aufgehoben durch GRB vom 26. 6. 2013 (wirksam seit 1. 8. 2015; Geschäftsnr. 13.0334).
-158)
-§ 75 Abs. 5 beigefügt durch GRB vom 19. 5. 2010 (wirksam seit 1. 8. 2011;
-Geschäftsnr. 09.2064/10.0413).
-159)
-§ 76 Abs. 1 in der Fassung des GRB vom 22. 10. 2014 (wirksam seit 18. 8. 2014,
-publiziert am 29. 10. 2014; Geschäftsnr. 14.0386).
-)
-160
-§ 76 Abs. 2 aufgehoben durch GRB vom 22. 10. 2014 (wirksam seit 18. 8. 2014,
-publiziert am 29. 10. 2014; Geschäftsnr. 14.0386).
 
-25
+24
 
 410.100
-§ 77 161)
 
-Schulen
+Schulgesetz
+
+… 158)
+Die Erziehungsberechtigten beteiligen sich entsprechend ihrer finanziellen
+Leistungskraft an den Kosten für die Tagesstrukturen. Der Regierungsrat
+legt die Höhe und die Berechnungsmodalitäten der Beiträge fest. 159)
+4
+5
+
+§ 76
+Der Staat trägt innerhalb der zur Verfügung stehenden Kredite die gesamten Kosten des Schulwesens, soweit sie nach den Erlassen und Beschlüssen
+der zuständigen Behörden von der Schule bestritten werden sollen. 160)
+2
+… 161)
+1
+
+§ 77 162)
 
 Von den öffentlich-rechtlich und kantonal anerkannten
 Kirchen und Religionsgemeinschaften verantworteter Religionsunterricht
@@ -1608,9 +1591,38 @@ der öffentlich-rechtlich und kantonal anerkannten Kirchen und Religionsgemeinsc
 Der Besuch des Religionsunterrichts ist freiwillig.
 1
 
-§ 77a 162)
+§ 77a 163)
 
 Schulgebet
+
+158)
+
+§ 75 Abs. 4 (beigefügt durch GRB vom 16. 10. 1985 (wirksam seit 1. 12. 1985);
+aufgehoben durch GRB vom 26. 6. 2013 (wirksam seit 1. 8. 2015; Geschäftsnr. 13.0334).
+159)
+§ 75 Abs. 5 beigefügt durch GRB vom 19. 5. 2010 (wirksam seit 1. 8. 2011;
+Geschäftsnr. 09.2064/10.0413).
+)
+160
+§ 76 Abs. 1 in der Fassung des GRB vom 22. 10. 2014 (wirksam seit 18. 8. 2014,
+publiziert am 29. 10. 2014; Geschäftsnr. 14.0386).
+161)
+§ 76 Abs. 2 aufgehoben durch GRB vom 22. 10. 2014 (wirksam seit 18. 8. 2014,
+publiziert am 29. 10. 2014; Geschäftsnr. 14.0386).
+162)
+§ 77 samt Titel in der Fassung des GRB vom 22. 10. 2014 (wirksam seit
+18. 8. 2014, publiziert am 29. 10. 2014; Geschäftsnr. 14.0386).
+163)
+§ 77a (beigefügt durch Gesetz vom 15. 3. 1934) aufgehoben durch Abschn. I des
+GRB vom 20. 2. 2008, angenommen in der Volksabstimmung vom 1. 6. 2008
+(wirksam seit 2. 6. 2008; Ratschlag Nr. 05.2062.01, Kommissionsbericht
+Nr. 05.2062.02).
+
+25
+
+410.100
+
+Schulen
 
 III. Schulbehörden, Schulaufsicht
 § 78
@@ -1625,114 +1637,81 @@ Die Ausführung der Schulgesetze und die Oberaufsicht über alle öffentlichen u
 Erziehungsrat
 
 Zur Mitwirkung beim Entscheid über alle wichtigen Fragen auf dem
-Gebiete des Erziehungs- und Unterrichtswesens wird dem Erziehungsdepartement ein aus neun Mitgliedern bestehender Erziehungsrat beigegeben. 163)
-1
-
-161)
-
-§ 77 samt Titel in der Fassung des GRB vom 22. 10. 2014 (wirksam seit
-18. 8. 2014, publiziert am 29. 10. 2014; Geschäftsnr. 14.0386).
-§ 77a (beigefügt durch Gesetz vom 15. 3. 1934) aufgehoben durch Abschn. I des
-GRB vom 20. 2. 2008, angenommen in der Volksabstimmung vom 1. 6. 2008
-(wirksam seit 2. 6. 2008; Ratschlag Nr. 05.2062.01, Kommissionsbericht
-Nr. 05.2062.02).
-163)
-§ 79 Abs. 1 in der Fassung des Gesetzes vom 20. 2. 1958.
-162)
-
-26
-
-Schulgesetz
-
-410.100
-
+Gebiete des Erziehungs- und Unterrichtswesens wird dem Erziehungsdepartement ein aus neun Mitgliedern bestehender Erziehungsrat beigegeben. 164)
+2
 Präsidentin bzw. Präsident ist von Amtes wegen die Departementsvorsteherin bzw. der Departementsvorsteher. Die übrigen acht Mitglieder wählt
 der Grosse Rat jeweilen zu Beginn seiner Amtsperiode auf vier Jahre.
 Dabei sollen nach Möglichkeit die Gemeinden Bettingen und Riehen,
-verschiedene Berufe und beide Geschlechter berücksichtigt werden. 164)
+verschiedene Berufe und beide Geschlechter berücksichtigt werden. 165)
 3
 Nicht mehr als die Hälfte dieser Mitglieder dürfen an einer öffentlichen
-oder privaten Schule tätig sein. Unter diese Beschränkung fallen auch Lehrund Fachpersonen und Schulleitungen im Ruhestand. 165)
+oder privaten Schule tätig sein. Unter diese Beschränkung fallen auch Lehrund Fachpersonen und Schulleitungen im Ruhestand. 166)
 4
 Nicht wählbar sind amtierende Schulleitungen, Mitglieder der Schulräte
-und der Schulkommissionen der Schulen. 166)
+und der Schulkommissionen der Schulen. 167)
 5
-Die Amtsdauer beginnt jeweils am 1. April und endet am 31. März 167)
+Die Amtsdauer beginnt jeweils am 1. April und endet am 31. März 168)
 6
-Der Erziehungsrat erlässt die Lehrpläne (§ 68) und stellt dem Regierungsrat Antrag auf Erlass der Verordnungen (§ 74). 168)
+Der Erziehungsrat erlässt die Lehrpläne (§ 68) und stellt dem Regierungsrat Antrag auf Erlass der Verordnungen (§ 74). 169)
 7
-… 169)
-8
-Er bestimmt innerhalb der zur Verfügung stehenden Kredite auf Antrag
-des Erziehungsdepartements die obligatorischen Lehrmittel. Bei der Prüfung neu einzuführender sowie bei der Überprüfung und Ersetzung bestehender Lehrmittel wirken die Lehr- und Fachpersonen mit. 170)
-9
-… 171)
-10
-… 172)
-11
-… 173)
-2
+… 170)
+1
 
 164)
 
+§ 79 Abs. 1 in der Fassung des Gesetzes vom 20. 2. 1958.
 § 79 Abs. 2 in der Fassung des Gesetzes vom 20. 2. 1958; Abs. 2 Satz 3 in der
 Fassung des GRB vom 6. 6. 2007, angenommen in der Volksabstimmung vom
 23. 9. 2007 (wirksam seit 1. 8. 2009; Ratschlag Nr. 06.1448.01, Kommissionsbericht Nr. 06.1448.02); Abs. 2 erneut geändert durch Abschn. II des GRB vom
 20. 2. 2008, angenommen in der Volksabstimmung vom 1. 6. 2008 (wirksam seit
 11. 8. 2008; Ratschlag Nr. 05.2062.01, Kommissionsbericht Nr. 05.2062.02).
-165)
+166)
 § 79 Abs. 3 in der Fassung des Gesetzes vom 20. 2. 1958; geändert durch GRB
 vom 26. 6. 2013 (wirksam seit 12. 8. 2013; Geschäftsnr. 13.0334).
-166)
+167)
 § 79 Abs. 4 in der Fassung von Abschn. II des GRB vom 20. 2. 2008, angenommen in der Volksabstimmung vom 1. 6. 2008 (wirksam seit 11. 8. 2008; Ratschlag
 Nr. 05.2062.01, Kommissionsbericht Nr. 05.2062.02); erneut geändert durch GRB
 vom 14. 1. 2009 (wirksam seit 10. 8. 2009, Ratschlag Nr. 08.1828.01).
-167)
+168)
 § 79 Abs. 5 in der Fassung des GRB vom 19. 5. 2010 (wirksam seit 8. 8. 2010;
 Ratschlag Nr. 09.2064.01/10.0413.01, Kommissionsbericht
 Nr. 09.2064.02/10.0413.02).
-168)
+169)
 § 79 Abs. 6 in der Fassung des GRB vom 19. 5. 2010 (wirksam seit 8. 8. 2010;
 Ratschlag Nr. 09.2064.01/10.0413.01, Kommissionsbericht
 Nr. 09.2064.02/10.0413.02).
-169)
+170)
 § 79 Abs. 7 aufgehoben durch GRB vom 14. 1. 2009 (wirksam seit 10. 8. 2009;
 Ratschlag Nr. 08.1828.01)
-170)
-§ 79 Abs. 8 aufgehoben durch GRB vom 9. 5. 2001 (wirksam seit 1. 8. 2001);
-dadurch wurden die bisherigen Abs. 9–14 zu Abs. 8–13; Abs. 8 (ursprünglich
-Abs. 9) in der Fassung des GRB vom 19. 5. 2010 (wirksam seit 8. 8. 2010; Ratschlag Nr. 09.2064.01/10.0413.01, Kommissionsbericht
-Nr. 09.2064.02/10.0413.02); erneut geändert durch GRB vom 26. 6. 2013 (wirksam seit 12. 8. 2013; Geschäftsnr. 13.0334).
-171)
-§ 79 Abs. 9 (ursprünglich Abs. 10) aufgehoben durch GRB vom 19. 5. 2010
-(wirksam seit 8. 8. 2010; Ratschlag Nr. 09.2064.01/10.0413.01, Kommissionsbericht Nr. 09.2064.02/10.0413.02
-172)
-§ 79 Abs. 10 aufgehoben durch GRB vom 19. 5. 2010 (wirksam seit 17. 8. 2015;
-Geschäftsnr. 09.2064/10.0413).
-)
-173
-§ 79 Abs. 11 (ursprünglich Abs. 12) aufgehoben durch GRB vom 19. 5. 2010
-(wirksam seit 12. 8. 2013; Geschäftsnr. 09.2064/10.0413).
+165)
 
-27
+26
 
 410.100
 
-Schulen
+Schulgesetz
 
+Er bestimmt innerhalb der zur Verfügung stehenden Kredite auf Antrag
+des Erziehungsdepartements die obligatorischen Lehrmittel. Bei der Prüfung neu einzuführender sowie bei der Überprüfung und Ersetzung bestehender Lehrmittel wirken die Lehr- und Fachpersonen mit. 171)
+9
+… 172)
+10
+… 173)
+11
+… 174)
+12
 Er übt überhaupt alle ihm gesetzlich zugewiesenen Befugnisse aus.
+13.
 Die vom Grossen Rat gewählten Mitglieder des Erziehungsrates erhalten
 für die Teilnahme an den Sitzungen ein Sitzungsgeld.
-12
+8
 
-13.
-
-§ 79a 174)
+§ 79a 175)
 
 Schulräte
 
 Jedem Schulstandort der Volksschule ist ein Schulrat zugeordnet. Er wird
-auf eine Amtsdauer von vier Jahren gewählt. 175)
+auf eine Amtsdauer von vier Jahren gewählt. 176)
 2
 Der Regierungsrat legt in einer Verordnung die weiteren Bestimmungen
 fest, insbesondere die Einberufung, die Entschädigung der Präsidentin oder
@@ -1741,7 +1720,7 @@ des Präsidenten und jene der schulexternen Mitglieder.
 Die Gemeinden Bettingen und Riehen bestimmen für die von den Gemeinden geführten Schulen Zusammensetzung und Aufgaben der Schulräte. §§ 79b und 79c sind nicht anwendbar.
 1
 
-§ 79b 176)
+§ 79b 177)
 
 Zusammensetzung der Schulräte
 
@@ -1749,55 +1728,56 @@ Der Schulrat besteht grundsätzlich aus sechs Mitgliedern und einer Präsidentin
 a)
 eine schulexterne Präsidentin oder ein schulexterner Präsident. Sie
 bzw. er wird vom Regierungsrat gewählt.
-b) 177) vier schulexterne Mitglieder: zwei vom Elternrat gewählte Vertretungen der Erziehungsberechtigten und zwei auf Vorschlag der
+1
+
+171)
+
+§ 79 Abs. 8 aufgehoben durch GRB vom 9. 5. 2001 (wirksam seit 1. 8. 2001);
+dadurch wurden die bisherigen Abs. 9–14 zu Abs. 8–13; Abs. 8 (ursprünglich
+Abs. 9) in der Fassung des GRB vom 19. 5. 2010 (wirksam seit 8. 8. 2010; Ratschlag Nr. 09.2064.01/10.0413.01, Kommissionsbericht
+Nr. 09.2064.02/10.0413.02); erneut geändert durch GRB vom 26. 6. 2013 (wirksam seit 12. 8. 2013; Geschäftsnr. 13.0334).
+172)
+§ 79 Abs. 9 (ursprünglich Abs. 10) aufgehoben durch GRB vom 19. 5. 2010
+(wirksam seit 8. 8. 2010; Ratschlag Nr. 09.2064.01/10.0413.01, Kommissionsbericht Nr. 09.2064.02/10.0413.02
+173)
+§ 79 Abs. 10 aufgehoben durch GRB vom 19. 5. 2010 (wirksam seit 17. 8. 2015;
+Geschäftsnr. 09.2064/10.0413).
+174)
+§ 79 Abs. 11 (ursprünglich Abs. 12) aufgehoben durch GRB vom 19. 5. 2010
+(wirksam seit 12. 8. 2013; Geschäftsnr. 09.2064/10.0413).
+175)
+§ 79a samt Titel eingefügt durch Abschn. VI des GRB vom 20. 2. 2008, angenommen in der Volksabstimmung vom 1. 6. 2008 (wirksam seit 10. 8. 2010 für die
+Stufen Orientierungs- und Weiterbildungsschule, für die Kindergärten und Primarschule seit 15. 8. 2011; Ratschlag Nr. 05.2062.01, Kommissionsbericht
+Nr. 05.2062.02).
+176)
+§ 79a Abs. 1 geändert durch GRB vom 14. 1. 2009 (wirksam seit 10. 8. 2009;
+Ratschlag Nr. 08.1828.01); erneut geändert durch GRB vom 26. 6. 2013 (wirksam
+seit 12. 8. 2013; Geschäftsnr. 13.0334).
+177)
+§ 79b samt Titel eingefügt durch Abschn. V des GRB vom 20. 2. 2008 angenommen in der Volksabstimmung vom 1. 6. 2008 (wirksam seit 10. 8. 2010 für die
+Stufen Orientierungs- und Weiterbildungsschule, für die Kindergärten und Primarschule seit 15. 8. 2011; Ratschlag Nr. 05.2062.01, Kommissionsbericht
+Nr. 05.2062.02).
+
+27
+
+410.100
+
+Schulen
+
+b) 178) vier schulexterne Mitglieder: zwei vom Elternrat gewählte Vertretungen der Erziehungsberechtigten und zwei auf Vorschlag der
 politischen Parteien vom Regierungsrat gewählte Vertretungen der
 Gesellschaft.
-c) 178) zwei schulinterne Mitglieder: eine Vertretung der Schulleitung
+c) 179) zwei schulinterne Mitglieder: eine Vertretung der Schulleitung
 und eine von der Schulkonferenz gewählte Vertretung der Lehrund Fachpersonen.
 2
-Die Schülerschaft einer Schule der Sekundarschule kann zwei Vertretungen aus ihrem Kreis als zusätzliche schulinterne Mitglieder wählen. 179)
+Die Schülerschaft einer Schule der Sekundarschule kann zwei Vertretungen aus ihrem Kreis als zusätzliche schulinterne Mitglieder wählen. 180)
 3
 Für die Zusammensetzung der Schulräte gelten folgende Vorschriften:
 a)
 Es müssen beide Geschlechter vertreten sein.
-1
-
-174)
-
-§ 79a samt Titel eingefügt durch Abschn. VI des GRB vom 20. 2. 2008, angenommen in der Volksabstimmung vom 1. 6. 2008 (wirksam seit 10. 8. 2010 für die
-Stufen Orientierungs- und Weiterbildungsschule, für die Kindergärten und Primarschule seit 15. 8. 2011; Ratschlag Nr. 05.2062.01, Kommissionsbericht
-Nr. 05.2062.02).
-175)
-§ 79a Abs. 1 geändert durch GRB vom 14. 1. 2009 (wirksam seit 10. 8. 2009;
-Ratschlag Nr. 08.1828.01); erneut geändert durch GRB vom 26. 6. 2013 (wirksam
-seit 12. 8. 2013; Geschäftsnr. 13.0334).
-176)
-§ 79b samt Titel eingefügt durch Abschn. V des GRB vom 20. 2. 2008 angenommen in der Volksabstimmung vom 1. 6. 2008 (wirksam seit 10. 8. 2010 für die
-Stufen Orientierungs- und Weiterbildungsschule, für die Kindergärten und Primarschule seit 15. 8. 2011; Ratschlag Nr. 05.2062.01, Kommissionsbericht
-Nr. 05.2062.02).
-177)
-§ 79b Abs. 1 lit. b geändert durch GRB vom 11. 03. 2009 (wirksam seit
-10. 8. 2009; Ratschlag Nr. 09.0087.01).
-178)
-§ 79b Abs. 1 lit. c geändert durch GRB vom 14. 1. 2009 (wirksam seit
-10. 8. 2009; Ratschlag Nr. 08.1828.01); erneut geändert durch GRB vom
-26. 6. 2013 (wirksam seit 12. 8. 2013; Geschäftsnr. 13.0334).
-179)
-§ 79b Abs. 2 geändert durch GRB vom 14. 1. 2009 (wirksam seit 10. 8. 2009;
-Ratschlag Nr. 08.1828.01); erneut geändert durch GRB vom 19. 5. 2010 (wirksam
-seit 17. 8. 2015; Geschäftsnr. 09.2064/10.0413).
-
-28
-
-410.100
-
-Schulgesetz
-
 b)
-
 Die verschiedenen politischen Parteien sind angemessen zu berücksichtigen.
-
-§ 79c 180)
+§ 79c 181)
 
 Aufgaben der Schulräte
 
@@ -1810,72 +1790,77 @@ Die Präsidentin bzw. der Präsident und die schulexternen Mitglieder des
 Schulrates haben zusätzlich folgende Aufgaben und Befugnisse:
 1
 
-1. 181) Sie besuchen regelmässig die Schule (Unterricht, Elternabende,
+1. 182) Sie besuchen regelmässig die Schule (Unterricht, Elternabende,
 Schulkonferenzen, Schulanlässe) und verschaffen sich dadurch einen Einblick in die Arbeit der Schule. Rückmeldungen zu ihren
 Eindrücken richten sie an die Lehr- und/oder Fachperson und die
 Schulleitung.
-2. 182) Sie genehmigen das Schulleitbild.
+2. 183) Sie genehmigen das Schulleitbild.
 3.
 Sie genehmigen die von der Schulleitung erlassene und in Zusammenarbeit mit der Schulkonferenz, der Schülerschaft und der
 Hauswartung erarbeitete Hausordnung.
 4.
 Sie können informelle Anfragen an die Schulleitung stellen.
+
+178)
+
+§ 79b Abs. 1 lit. b geändert durch GRB vom 11. 03. 2009 (wirksam seit
+10. 8. 2009; Ratschlag Nr. 09.0087.01).
+179)
+§ 79b Abs. 1 lit. c geändert durch GRB vom 14. 1. 2009 (wirksam seit
+10. 8. 2009; Ratschlag Nr. 08.1828.01); erneut geändert durch GRB vom
+26. 6. 2013 (wirksam seit 12. 8. 2013; Geschäftsnr. 13.0334).
+180)
+§ 79b Abs. 2 geändert durch GRB vom 14. 1. 2009 (wirksam seit 10. 8. 2009;
+Ratschlag Nr. 08.1828.01); erneut geändert durch GRB vom 19. 5. 2010 (wirksam
+seit 17. 8. 2015; Geschäftsnr. 09.2064/10.0413).
+181)
+§ 79c samt Titel eingefügt durch Abschn. V des GRB vom 20. 2. 2008 angenommen in der Volksabstimmung vom 1. 6. 2008 (wirksam seit 10. 8. 2010 für die
+Stufen Orientierungs- und Weiterbildungsschule, für die Kindergärten und Primarschule seit 15. 8. 2011; Ratschlag Nr. 05.2062.01, Kommissionsbericht
+Nr. 05.2062.02).
+182)
+§ 79c Abs. 2 Alinea (resp. Ziff. 1) geändert durch GRB vom 14. 1. 2009 (wirksam seit 10. 8. 2009; Ratschlag Nr. 08.1828.01); erneut geändert durch GRB vom
+26. 6. 2013 (wirksam seit 12. 8. 2013; Geschäftsnr. 13.0334).
+183)
+§ 79c Abs. 2 Alinea (resp. Ziff. 3) geändert durch GRB vom 14. 1. 2009 (wirksam seit 10. 8. 2009; Ratschlag Nr. 08.1828.01).
+
+28
+
+410.100
+
+Schulgesetz
+
 5.
+
 Sie können Anträge an die Schulleitung oder die Volksschulleitung stellen.
-6. 183) Sie können eine Schulkonferenz anordnen und die Behandlung
+6. 184) Sie können eine Schulkonferenz anordnen und die Behandlung
 eines Geschäftes verlangen. Die schulinternen Mitglieder haben
 dabei eine beratende Stimme.
 3
 Bei persönlicher Betroffenheit oder bei Befangenheit aus anderen Gründen tritt die Präsidentin bzw. der Präsident oder das Mitglied in Ausstand.
+§ 80 185)
 
-180)
-
-§ 79c samt Titel eingefügt durch Abschn. V des GRB vom 20. 2. 2008 angenommen in der Volksabstimmung vom 1. 6. 2008 (wirksam seit 10. 8. 2010 für die
-Stufen Orientierungs- und Weiterbildungsschule, für die Kindergärten und Primarschule seit 15. 8. 2011; Ratschlag Nr. 05.2062.01, Kommissionsbericht
-Nr. 05.2062.02).
-181)
-§ 79c Abs. 2 Alinea (resp. Ziff. 1) geändert durch GRB vom 14. 1. 2009 (wirksam seit 10. 8. 2009; Ratschlag Nr. 08.1828.01); erneut geändert durch GRB vom
-26. 6. 2013 (wirksam seit 12. 8. 2013; Geschäftsnr. 13.0334).
-182)
-§ 79c Abs. 2 Alinea (resp. Ziff. 3) geändert durch GRB vom 14. 1. 2009 (wirksam seit 10. 8. 2009; Ratschlag Nr. 08.1828.01).
-)
-183
-§ 79c Abs. 2 Alinea (resp. Ziff. 6) geändert durch GRB vom 14. 1. 2009 (wirksam seit 10. 8. 2009; Ratschlag Nr. 08.1828.01).
-
-29
-
-410.100
-§ 80 184)
-
-Schulen
-
-Schulkommissionen 185)
+Schulkommissionen 186)
 
 Jedem Schulstandort der Mittelschulen, der Wirtschaftsmittelschule und
-dem Zentrum für Brückenangebote ist eine Schulkommission zugeordnet. 186)
+dem Zentrum für Brückenangebote ist eine Schulkommission zugeordnet. 187)
 2
 Die Schulkommissionen und deren Präsidentinnen bzw. Präsidenten
-werden vom Regierungsrat auf seine Amtsdauer gewählt. 187)
+werden vom Regierungsrat auf seine Amtsdauer gewählt. 188)
 3
 Präsidentin bzw. Präsident und Mitglieder der Schulkommissionen erhalten ein Sitzungsgeld und eine jährliche Entschädigung, deren Höhe vom
-Regierungsrat festgesetzt wird. 188)
+Regierungsrat festgesetzt wird. 189)
 4
-… 189)
-1
-
-§ 81 190)
-Das Erziehungsdepartement hat das Recht, zur Behandlung oder zum
-Entscheid bestimmter Fragen alle Schulkommissionen oder einzelne Gruppen von Schulkommissionen zu gemeinsamen Sitzungen unter dem Vorsitz
-der Vorsteherin bzw. des Vorstehers des Erziehungsdepartements oder
-einer von dieser bzw. diesem bezeichneten Person einzuberufen.
+… 190)
 1
 
 184)
 
+§ 79c Abs. 2 Alinea (resp. Ziff. 6) geändert durch GRB vom 14. 1. 2009 (wirksam seit 10. 8. 2009; Ratschlag Nr. 08.1828.01).
 § 80 in der Fassung des Gesetzes vom 16. 10. 1980.
+186)
 § 80 Titel geändert durch GRB vom 14. 1. 2009 (wirksam seit 10. 8. 2009;
 Ratschlag Nr. 08.1828.01).
-186)
+187)
 § 80 Abs. 1 geändert durch GRB vom 6. 6. 2007 angenommen in der Volksabstimmung vom 23. 9. 2007 (wirksam seit 1. 8. 2009; Ratschlag Nr. 06.1448.01,
 Kommissionsbericht Nr. 06.1448.02; Abschn. II dieses GRB enthält eine Übergangsbestimmung: siehe diesbezüglich Anhang Ziff. 1; Abs. 1 erneut geändert
 durch GRB vom 14. 1. 2009 (wirksam seit 10. 8. 2009; Ratschlag Nr. 08.1828.01;
@@ -1885,34 +1870,36 @@ Nr. 05.2062.01, Kommissionsbericht Nr. 05.2062.02); erneut geändert durch GRB
 vom 26. 6. 2013 (wirksam seit 12. 8. 2013; Geschäftsnr. 13.0334); erneut geändert
 durch GRB vom 22. 10. 2014 (wirksam seit 18. 8. 2014, publiziert am
 29. 10. 2014; Geschäftsnr. 14.0386).
-187)
+188)
 § 80 Abs. 2 aufgehoben durch GRB vom 18. 2. 1988 (wirksam seit 1. 8. 1994);
 dadurch wurden die bisherigen Abs. 3 und 4 zu Abs. 2 und 3; Abs. 2 geändert
 durch Abschn. II des GRB vom 20. 2. 2008, angenommen in der Volksabstimmung vom 1. 6. 2008 (wirksam seit 11. 8. 2008; Ratschlag Nr. 05.2062.01, Kommissionsbericht Nr. 05.2062.02); erneut geändert durch GRB vom 14. 1. 2009
 (wirksam seit 10. 8. 2009; Ratschlag Nr. 08.1828.01).
-188)
+189)
 § 80 Abs. 3 geändert durch Abschn. II des GRB vom 20. 2. 2008, angenommen
 in der Volksabstimmung vom 1. 6. 2008 (wirksam seit 11. 8. 2008; Ratschlag
 Nr. 05.2062.01, Kommissionsbericht Nr. 05.2062.02); erneut geändert durch GRB
 vom 14. 1. 2009 (wirksam seit 10. 8. 2009; Ratschlag Nr. 08.1828.01).
-189)
+190)
 § 80 Abs. 4 aufgehoben durch Abschn. IX des GRB vom 20. 2. 2008 (Ratschlag
 Nr. 05.2062.01, Kommissionsbericht Nr. 05.2062.02), wirksam seit 10. 8. 2009
 gemäss RRB vom 16. 6. 2009; Abschn. II dieses GRB enthält eine Übergangsbestimmung. Siehe diesbezüglich Anhang, Ziff. 1.
-190)
-§ 81 geändert durch Abschn. II des GRB vom 20. 2. 2008, angenommen in der
-Volksabstimmung vom 1. 6. 2008 (wirksam seit 11. 8. 2008; Ratschlag
-Nr. 05.2062.01, Kommissionsbericht Nr. 05.2062.02); erneut geändert durch GRB
-vom 14. 1. 2009 (wirksam seit 10. 8. 2009; Ratschlag Nr. 08.1828.01).
 185)
 
-30
+29
 
 410.100
 
-Schulgesetz
+Schulen
 
-§ 82 191)
+§ 81 191)
+Das Erziehungsdepartement hat das Recht, zur Behandlung oder zum
+Entscheid bestimmter Fragen alle Schulkommissionen oder einzelne Gruppen von Schulkommissionen zu gemeinsamen Sitzungen unter dem Vorsitz
+der Vorsteherin bzw. des Vorstehers des Erziehungsdepartements oder
+einer von dieser bzw. diesem bezeichneten Person einzuberufen.
+1
+
+§ 82 192)
 
 Zusammensetzung der Schulkommissionen
 
@@ -1923,14 +1910,14 @@ Präsidentin oder einem Präsidenten.
 § 83
 1
 
-Als Mitglieder der Schulkommissionen sind wählbar: 192)
-a) 193) im Kanton niedergelassene Schweizer Bürgerinnen und Bürger,
+Als Mitglieder der Schulkommissionen sind wählbar: 193)
+a) 194) im Kanton niedergelassene Schweizer Bürgerinnen und Bürger,
 die im Besitze des Aktivbürgerrechts sind;
-b) 194) im Kanton niedergelassene Ausländerinnen und Ausländer.
+b) 195) im Kanton niedergelassene Ausländerinnen und Ausländer.
 
 § 84
-Für die Zusammensetzung der Schulkommissionen gelten folgende Vorschriften: 195)
-a) 196) Die Mehrheit der Schulkommissionsmitglieder müssen Väter oder
+Für die Zusammensetzung der Schulkommissionen gelten folgende Vorschriften: 196)
+a) 197) Die Mehrheit der Schulkommissionsmitglieder müssen Väter oder
 Mütter von Kindern sein, welche die öffentlichen Basler Schulen
 oder Kindergärten besuchen oder besucht haben.
 b)
@@ -1939,43 +1926,103 @@ c)
 Die verschiedenen politischen Parteien sind angemessen zu berücksichtigen.
 1
 
-§ 85
-Eine Vertretung der Schulleitung nimmt von Amtes wegen an den Sitzungen der Schulkommission teil. 197)
-2
-Die Schulkonferenz wählt für eine Amtsdauer von vier Jahren in geheimer
-Abstimmung aus ihrer Mitte je zwei ständige Vertretungen in die Schulkommission sowie je einen Ersatz. 198)
-1
-
 191)
 
+§ 81 geändert durch Abschn. II des GRB vom 20. 2. 2008, angenommen in der
+Volksabstimmung vom 1. 6. 2008 (wirksam seit 11. 8. 2008; Ratschlag
+Nr. 05.2062.01, Kommissionsbericht Nr. 05.2062.02); erneut geändert durch GRB
+vom 14. 1. 2009 (wirksam seit 10. 8. 2009; Ratschlag Nr. 08.1828.01).
+192)
 § 82 in der Fassung von Abschn. VII des GRB vom 20. 2. 2008 angenommen an
 der Volksabstimmung vom 1. 6. 2008 (wirksam seit 15. 8. 2011; Ratschlag
 Nr. 05.2062.01, Kommissionsbericht Nr. 05.2062.02).
-192)
+193)
 § 83 in der Fassung des Gesetzes vom 16. 10. 1980; 1. Satz geändert durch GRB
 vom 14. 1. 2009 (wirksam seit 10. 8. 2009, Ratschlag Nr. 08.1828.01); lit. a und b
 geändert durch Abschn. II des GRB vom 20. 2. 2008, angenommen in der Volksabstimmung vom 1. 6. 2008 (wirksam seit 11. 8. 2008; Ratschlag Nr. 05.2062.01,
 Kommissionsbericht Nr. 05.2062.02).
-193)
+194)
 § 83 lit. a geändert durch Abschn. II des GRB vom 20. 2. 2008, angenommen in
 der Volksabstimmung vom 1. 6. 2008 (wirksam seit 11. 8. 2008; Ratschlag
 Nr. 05.2062.01, Kommissionsbericht Nr. 05.2062.02).
-194)
+195)
 § 83 lit. b geändert durch Abschn. II des GRB vom 20. 2. 2008, angenommen in
 der Volksabstimmung vom 1. 6. 2008 (wirksam seit 11. 8. 2008; Ratschlag
 Nr. 05.2062.01, Kommissionsbericht Nr. 05.2062.02).
-195)
+196)
 § 84 in der Fassung des Gesetzes vom 16. 10. 1980; 1. Satz geändert durch GRB
 vom 14. 1. 2009 (wirksam seit 10. 8. 2009; Ratschlag Nr. 08.1828.01).
-196)
+)
+197
 § 84 lit. a geändert durch GRB vom 14. 1. 2009 (wirksam seit 10. 8. 2009; Ratschlag Nr. 08.1828.01).
-197)
+
+30
+
+410.100
+
+Schulgesetz
+
+§ 85
+Eine Vertretung der Schulleitung nimmt von Amtes wegen an den Sitzungen der Schulkommission teil. 198)
+2
+Die Schulkonferenz wählt für eine Amtsdauer von vier Jahren in geheimer
+Abstimmung aus ihrer Mitte je zwei ständige Vertretungen in die Schulkommission sowie je einen Ersatz. 199)
+3
+Die Schülerschaft kann aus ihrem Kreis zwei Vertretungen in die Schulkommission wählen. 200)
+4
+Die Vertretungen der Schulleitung, der Lehr- und Fachperson und der
+Schülerschaft haben in den Sitzungen der Schulkommission beratende
+Stimme. Die Vertretungen der Schulleitung und der Lehr- und Fachpersonen befinden sich im Ausstand, soweit ihre eigenen Dienstverhältnisse zur
+Behandlung kommen. Die Vertretungen der Schülerschaft nehmen an den
+Beratungen von Personalangelegenheiten nicht teil. 201)
+5
+Eine Vertretung der Lehr- und Fachperson kann nicht mehr als eine vollständige Amtsperiode als solche in die Schulkommission abgeordnet werden; nach vierjährigem Unterbruch ist dagegen eine frühere Vertretung
+wieder wählbar. 202)
+1
+
+§ 86 203)
+
+Aufgaben der Schulkommissionen 204)
+
+Die Schulkommissionen sind die Aufsichtsbehörde für die ihnen zugeordneten Schulstandorte. 205)
+2
+Insbesondere kommen ihnen folgende Befugnisse zu:
+1
+
+1. 206) Sie genehmigen Anstellungen von Lehr- und Fachpersonen (§§ 94
+und 97bis).
+
+198)
+
 § 85 Abs. 1 in der Fassung des GRB vom 14. 1. 2009 (wirksam seit 10. 8. 2009;
 Ratschlag Nr. 08.1828.01).
-)
-198
 § 85 Abs. 2 in der Fassung des GRB vom 14. 1. 2009 (wirksam seit 10. 8. 2009;
 Ratschlag Nr. 08.1828.01).
+200)
+§ 85 Abs. 3 in der Fassung des GRB vom 14. 1. 2009 (wirksam seit 10. 8. 2009;
+Ratschlag Nr. 08.1828.01).
+201)
+§ 85 Abs. 4 geändert durch GRB vom 26. 6. 2013 (wirksam seit 12. 8. 2013;
+Geschäftsnr. 13.0334).
+202)
+§ 85 Abs. 5 geändert durch GRB vom 26. 6. 2013 (wirksam seit 12. 8. 2013;
+Geschäftsnr. 13.0334).
+203)
+§ 86 in der Fassung des Gesetzes vom 16. 10. 1980, geändert durch GRB vom
+18. 10. 1984 (wirksam seit 11. 3. 1985) sowie § 44 lit. l des Personalgesetzes vom
+17. 11. 1999 (wirksam seit 1. 7. 2000, SG 162.100);
+204)
+§ 86 Titel geändert durch GRB vom 14. 1. 2009 (wirksam seit 10. 8. 2009;
+Ratschlag Nr. 08.1828.01).
+205)
+§ 86 Abs. 1 geändert durch GRB vom 14. 1. 2009 (wirksam seit 10. 8. 2009;
+Ratschlag Nr. 08.1828.01); erneut geändert durch GRB vom 26. 6. 2013 (wirksam
+seit 12. 8. 2013; Geschäftsnr. 13.0334).
+206)
+§ 86 Abs. 2 Alinea (resp. Ziff. 1) eingefügt durch Abschn. II des GRB vom
+20. 2. 2008, angenommen in der Volksabstimmung vom 1. 6. 2008 (wirksam seit
+11. 8. 2008; Ratschlag Nr. 05.2062.01, Kommissionsbericht Nr. 05.2062.02); erneut geändert durch GRB vom 26. 6. 2013 (wirksam seit 12. 8. 2013; Geschäftsnr. 13.0334).
+199)
 
 31
 
@@ -1983,146 +2030,81 @@ Ratschlag Nr. 08.1828.01).
 
 Schulen
 
-Die Schülerschaft kann aus ihrem Kreis zwei Vertretungen in die Schulkommission wählen. 199)
-4
-Die Vertretungen der Schulleitung, der Lehr- und Fachperson und der
-Schülerschaft haben in den Sitzungen der Schulkommission beratende
-Stimme. Die Vertretungen der Schulleitung und der Lehr- und Fachpersonen befinden sich im Ausstand, soweit ihre eigenen Dienstverhältnisse zur
-Behandlung kommen. Die Vertretungen der Schülerschaft nehmen an den
-Beratungen von Personalangelegenheiten nicht teil. 200)
-5
-Eine Vertretung der Lehr- und Fachperson kann nicht mehr als eine vollständige Amtsperiode als solche in die Schulkommission abgeordnet werden; nach vierjährigem Unterbruch ist dagegen eine frühere Vertretung
-wieder wählbar. 201)
-3
-
-§ 86 202)
-
-Aufgaben der Schulkommissionen 203)
-
-Die Schulkommissionen sind die Aufsichtsbehörde für die ihnen zugeordneten Schulstandorte. 204)
-2
-Insbesondere kommen ihnen folgende Befugnisse zu:
-1
-
-1. 205) Sie genehmigen Anstellungen von Lehr- und Fachpersonen (§§ 94
-und 97bis).
-2. 206) Sie genehmigen Massnahmen gemäss §§ 24 und 25 des Personalgesetzes sowie die Entlassung (§§ 27ff. Personalgesetz).
-3. 207) Sie stellen der Departementsvorsteherin bzw. dem Departementsvorsteher in den vom Gesetz vorgesehenen Fällen (§§ 92ff.) Antrag über die Anstellung von Lehrerinnen und Lehrern.
-
-199)
-
-§ 85 Abs. 3 in der Fassung des GRB vom 14. 1. 2009 (wirksam seit 10. 8. 2009;
-Ratschlag Nr. 08.1828.01).
-200)
-§ 85 Abs. 4 geändert durch GRB vom 26. 6. 2013 (wirksam seit 12. 8. 2013;
-Geschäftsnr. 13.0334).
-201)
-§ 85 Abs. 5 geändert durch GRB vom 26. 6. 2013 (wirksam seit 12. 8. 2013;
-Geschäftsnr. 13.0334).
-202)
-§ 86 in der Fassung des Gesetzes vom 16. 10. 1980, geändert durch GRB vom
-18. 10. 1984 (wirksam seit 11. 3. 1985) sowie § 44 lit. l des Personalgesetzes vom
-17. 11. 1999 (wirksam seit 1. 7. 2000, SG 162.100);
-203)
-§ 86 Titel geändert durch GRB vom 14. 1. 2009 (wirksam seit 10. 8. 2009;
-Ratschlag Nr. 08.1828.01).
-204)
-§ 86 Abs. 1 geändert durch GRB vom 14. 1. 2009 (wirksam seit 10. 8. 2009;
-Ratschlag Nr. 08.1828.01); erneut geändert durch GRB vom 26. 6. 2013 (wirksam
-seit 12. 8. 2013; Geschäftsnr. 13.0334).
-205)
-§ 86 Abs. 2 Alinea (resp. Ziff. 1) eingefügt durch Abschn. II des GRB vom
-20. 2. 2008, angenommen in der Volksabstimmung vom 1. 6. 2008 (wirksam seit
-11. 8. 2008; Ratschlag Nr. 05.2062.01, Kommissionsbericht Nr. 05.2062.02); erneut geändert durch GRB vom 26. 6. 2013 (wirksam seit 12. 8. 2013; Geschäftsnr. 13.0334).
-206)
-§ 86 Abs. 2 Alinea (resp. Ziff. 2) eingefügt durch Abschn. II des GRB vom
-20. 2. 2008, angenommen in der Volksabstimmung vom 1. 6. 2008 (wirksam seit
-11. 8. 2008; Ratschlag Nr. 05.2062.01, Kommissionsbericht Nr. 05.2062.02)
-207)
-§ 86 Abs. 2 Alinea (resp. Ziff. 3) (bisher Alinea 1) geändert durch GRB vom
-9. 5. 2001 (wirksam seit 1. 8. 2001); erneut geändert durch GRB vom 14. 1. 2009
-(wirksam seit 10. 8. 2009; Ratschlag Nr. 08.1828.01).
-
-32
-
-Schulgesetz
-
-410.100
-
-4. 208) Sie wirken im Rahmen des Schulgesetzes bei Anstellungen der
+2. 207) Sie genehmigen Massnahmen gemäss §§ 24 und 25 des Personalgesetzes sowie die Entlassung (§§ 27ff. Personalgesetz).
+3. 208) Sie stellen der Departementsvorsteherin bzw. dem Departementsvorsteher in den vom Gesetz vorgesehenen Fällen (§§ 92ff.) Antrag über die Anstellung von Lehrerinnen und Lehrern.
+4. 209) Sie wirken im Rahmen des Schulgesetzes bei Anstellungen der
 Mitglieder der Schulleitungen mit und äussern sich zu den in der
 Schule anzustellenden Mitarbeiterinnen und Mitarbeitern ohne
 Lehrfunktion.
-5. 209) Sie besuchen regelmässig die Schule (Unterricht, Elternabende,
+5. 210) Sie besuchen regelmässig die Schule (Unterricht, Elternabende,
 Schulkonferenzen, Schulanlässe) und verschaffen sich dadurch einen Einblick in die Arbeit der Schule. Rückmeldungen zu ihren
 Eindrücken richten sie an die Lehr- und/oder Fachperson und die
 Schulleitung.
 6.
 Sie beaufsichtigen die Amtsführung der Schulleitung.
-7. 210) …
-8. 211) Sie behandeln Aufsichtsbeschwerden gegen Schulleitungen.
-9. 212) …
-10. 213) Sie können Schülerinnen und Schüler zu Gesprächen einladen.
-11. 214) Sie verfügen Schulausschlüsse gemäss § 61.
-12. 215) Sie können bei der Leitung Mittelschulen und Berufsbildung Anträge stellen.
-13. 216) Die Mitglieder der Schulkommissionen sind befugt, mit beratender Stimme an den Schulkonferenzen teilzunehmen. Sie sind dazu
-einzuladen.
+7. 211) …
+8. 212) Sie behandeln Aufsichtsbeschwerden gegen Schulleitungen.
+9. 213) …
+10. 214) Sie können Schülerinnen und Schüler zu Gesprächen einladen.
+11. 215) Sie verfügen Schulausschlüsse gemäss § 61.
 
+207)
+
+§ 86 Abs. 2 Alinea (resp. Ziff. 2) eingefügt durch Abschn. II des GRB vom
+20. 2. 2008, angenommen in der Volksabstimmung vom 1. 6. 2008 (wirksam seit
+11. 8. 2008; Ratschlag Nr. 05.2062.01, Kommissionsbericht Nr. 05.2062.02)
 208)
-
+§ 86 Abs. 2 Alinea (resp. Ziff. 3) (bisher Alinea 1) geändert durch GRB vom
+9. 5. 2001 (wirksam seit 1. 8. 2001); erneut geändert durch GRB vom 14. 1. 2009
+(wirksam seit 10. 8. 2009; Ratschlag Nr. 08.1828.01).
+209)
 § 86 Abs. 2 Alinea (resp. Ziff. 4) (bisher Alinea 2) geändert durch Abschn. II des
 GRB vom 20. 2. 2008, angenommen in der Volksabstimmung vom 1. 6. 2008
 (wirksam seit 11. 8. 2008; Ratschlag Nr. 05.2062.01, Kommissionsbericht
 Nr. 05.2062.02);
-209)
+210)
 § 86 Abs. 2 Alinea (resp. Ziff. 5) (bisher Alinea 3) geändert durch Abschn. II des
 GRB vom 20. 2. 2008, angenommen in der Volksabstimmung vom 1. 6. 2008
 (wirksam seit 11. 8. 2008; Ratschlag Nr. 05.2062.01, Kommissionsbericht
 Nr. 05.2062.02); erneut geändert durch GRB vom 26. 6. 2013 (wirksam seit
 12. 8. 2013; Geschäftsnr. 13.0334).
-210)
+211)
 § 86 Abs. 2 Ziff. 7 aufgehoben durch GRB vom 26. 6. 2013 (wirksam seit
 12. 8. 2013; Geschäftsnr. 13.0334).
-211)
+212)
 § 86 Abs. 2 Alinea (resp. Ziff. 8) (bisher Alinea 6) geändert durch Abschn. II des
 GRB vom 20. 2. 2008, angenommen in der Volksabstimmung vom 1. 6. 2008
 (wirksam seit 11. 8. 2008; Ratschlag Nr. 05.2062.01, Kommissionsbericht
 Nr. 05.2062.02); erneut geändert durch GRB vom 26. 6. 2013 (wirksam seit
 12. 8. 2013; Geschäftsnr. 13.0334).
-212)
+213)
 § 86 Abs. 2 Ziff. 9 aufgehoben durch GRB vom 26. 6. 2013 (wirksam seit 12. 8.
 2013; Geschäftsnr. 13.0334).
-213)
+214)
 § 86 Abs. 2 Alinea (resp. Ziff. 10) (bisher Alinea 8) geändert durch Abschn. II
 des GRB vom 20. 2. 2008, angenommen in der Volksabstimmung vom 1. 6. 2008
 (wirksam seit 11. 8. 2008; Ratschlag Nr. 05.2062.01, Kommissionsbericht
 Nr. 05.2062.02);
-214)
+215)
 § 86 Abs. 2 Alinea (resp. Ziff. 11) (bisher Alinea 9) geändert durch Abschn. II
 des GRB vom 20. 2. 2008, angenommen in der Volksabstimmung vom 1. 6. 2008
 (wirksam seit 11. 8. 2008; Ratschlag Nr. 05.2062.01, Kommissionsbericht
 Nr. 05.2062.02);
-215)
-§ 86 Abs. 2 Ziff. 12 in der Fassung des GRB vom 22. 10. 2014 (wirksam seit
-18. 8. 2014, publiziert am 29. 10. 2014; Geschäftsnr. 14.0386).
-216)
-§ 86 Abs. 2 Alinea (resp. Ziff. 13) (bisher Alinea 11) geändert durch Abschn. II
-des GRB vom 20. 2. 2008, angenommen in der Volksabstimmung vom 1. 6. 2008
-(wirksam seit 11. 8. 2008; Ratschlag Nr. 05.2062.01, Kommissionsbericht
-Nr. 05.2062.02); erneut geändert durch GRB vom 14. 1. 2009 (wirksam seit
-10. 8. 2009; Ratschlag Nr. 08.1828.01).
 
-33
+32
 
 410.100
 
-Schulen
+Schulgesetz
 
-§ 87 217)
+12. 216) Sie können bei der Leitung Mittelschulen und Berufsbildung Anträge stellen.
+13. 217) Die Mitglieder der Schulkommissionen sind befugt, mit beratender Stimme an den Schulkonferenzen teilzunehmen. Sie sind dazu
+einzuladen.
+§ 87 218)
 
 Rekursrecht
 
-§ 87a 218)
+§ 87a 219)
 
 Volksschulleitung
 
@@ -2130,65 +2112,131 @@ Die Gesamtleitung der Volksschule obliegt einer Volksschulleitung. Diese
 legt für den ganzen Kanton die Ziele der Volksschule fest und überwacht
 die Zielerreichung.
 2
-… 219)
-3
 … 220)
+3
+… 221)
 1
 
 § 87b
 
-Leitung Mittelschulen und Berufsbildung 221)
+Leitung Mittelschulen und Berufsbildung 222)
 
 Die Gesamtleitung der weiterführenden Schulen obliegt einer Leitung
 Mittelschulen und Berufsbildung. Diese legt die Ziele der weiterführenden
-Schulen fest und überwacht die Zielerreichung. 222)
+Schulen fest und überwacht die Zielerreichung. 223)
 1
 
-§ 87c 223)
+216)
 
-Schulleitungen für die Schulstandorte der Volksschule 224)
-
-Die unmittelbare Leitung der einzelnen, nach § 74a eingerichteten, Schulstandorte der Volksschule obliegt einer Schulleitung. 225)
-2
-An den Standorten der Primarstufe gibt es für die zugehörigen Kindergärten und die Primarschule eine gemeinsame Schulleitung. 226)
-1
-
-217)
-
+§ 86 Abs. 2 Ziff. 12 in der Fassung des GRB vom 22. 10. 2014 (wirksam seit
+18. 8. 2014, publiziert am 29. 10. 2014; Geschäftsnr. 14.0386).
+§ 86 Abs. 2 Alinea (resp. Ziff. 13) (bisher Alinea 11) geändert durch Abschn. II
+des GRB vom 20. 2. 2008, angenommen in der Volksabstimmung vom 1. 6. 2008
+(wirksam seit 11. 8. 2008; Ratschlag Nr. 05.2062.01, Kommissionsbericht
+Nr. 05.2062.02); erneut geändert durch GRB vom 14. 1. 2009 (wirksam seit
+10. 8. 2009; Ratschlag Nr. 08.1828.01).
+218)
 § 87 aufgehoben durch GRB vom 19. 5. 2010 (wirksam seit 8. 8. 2010; Ratschlag
 Nr. 09.2064.01 / 10.0413.01, Kommissionsbericht Nr. 09.2064.02 / 10.0413.02).
 Abschn. II dieses GRB enthält folgende Übergangsbestimmung: Laufende Verfahren gemäss § 87 Schulgesetz werden nach bisherigem Recht abgeschlossen.
-218)
+219)
 § 87a samt Titel: eingefügt durch Abschn. V des GRB vom 20. 2. 2008 angenommen in der Volksabstimmung vom 1. 6. 2008 (wirksam seit 10. 8. 2010 für die
 Stufen Orientierungs- und Weiterbildungsschule, für Kindergärten und Primarschulen seit 15. 8. 2011; Ratschlag Nr. 05.2062.01, Kommissionsbericht
 Nr. 05.2062.02).
-219)
+220)
 § 87a Abs. 2 aufgehoben durch GRB vom 19. 5. 2010 (wirksam seit 8. 8. 2010;
 Ratschlag Nr. 09.2064.01/10.0413.01, Kommissionsbericht
 Nr. 09.2064.02/10.0413.02).
-220)
+221)
 § 87a Abs. 3 aufgehoben durch GRB vom 19. 5. 2010 (wirksam seit 8. 8. 2010;
 Ratschlag Nr. 09.2064.01/10.0413.01, Kommissionsbericht
 Nr. 09.2064.02/10.0413.02).
-221)
+222)
 § 87b Titel (eingefügt durch GRB vom 19. 5. 2010) geändert durch GRB vom
 22. 10. 2014 (wirksam seit 18. 8. 2014, publiziert am 29. 10. 2014; Geschäftsnr. 14.0386).
-222)
+223)
 § 87 b Abs. 1 eingefügt durch GRB vom 19. 5. 2010 (wirksam seit 8. 8. 2010;
 Ratschlag Nr. 09.2064.01/10.0413.01, Kommissionsbericht
 Nr. 09.2064.02/10.0413.02); dadurch wurde der bisherige § 87b zu § 87c; geändert
 durch GRB vom 22. 10. 2014 (wirksam seit 18. 8. 2014, publiziert am
 29. 10. 2014; Geschäftsnr. 14.0386).
-223)
+217)
+
+33
+
+410.100
+§ 87c 224)
+
+Schulen
+
+Schulleitungen für die Schulstandorte der Volksschule 225)
+
+Die unmittelbare Leitung der einzelnen, nach § 74a eingerichteten, Schulstandorte der Volksschule obliegt einer Schulleitung. 226)
+2
+An den Standorten der Primarstufe gibt es für die zugehörigen Kindergärten und die Primarschule eine gemeinsame Schulleitung. 227)
+3
+Die Schulleitung verfügt zur Erfüllung des Bildungs-, Erziehungs- und
+Betreuungsauftrags in pädagogischen, personellen, organisatorischen und
+finanziellen Bereichen über Teilautonomie. Sie kann alle Mitarbeitenden
+der Schule zu Schulsitzungen einberufen. 228)
+4
+Die Volksschulleitung bzw. die zuständige Stelle der Gemeinden kann den
+einzelnen Schulleitungsmitgliedern neben der Leitung der Schule auch die
+Erteilung von Unterricht übertragen. 229)
+1
+
+§ 88
+
+Schulleitungen für die Schulstandorte der Mittelschulen, der
+Wirtschaftsmittelschule und des Zentrums für Brückenangebote 230)
+
+Die unmittelbare Leitung der einzelnen, nach § 74a eingerichteten, Schulstandorte der Mittelschulen, der Wirtschaftsmittelschule und des Zentrums
+für Brückenangebote obliegt einer Schulleitung (Rektorat). 231)
+2
+Sie setzt sich aus Rektorinnen und Rektoren, Konrektorinnen und Konrektoren und allenfalls weiteren von den Rektorinnen und Rektoren bezeichneten Personen zusammen. 232)
+3
+Die Schulleitung verfügt zur Erfüllung des Bildungs-, Erziehungs- und
+Betreuungsauftrags in pädagogischen, personellen, organisatorischen und
+finanziellen Bereichen über Teilautonomie. Sie kann alle Mitarbeitenden
+der Schule zu Schulsitzungen einberufen. 233)
+4
+Die Leitung Mittelschulen und Berufsbildung kann der Rektorin oder dem
+Rektor neben der Leitung der Schule auch die Erteilung von Unterricht
+übertragen. 234)
+1
+
+224)
+
 § 87c (ursprünglich § 87b) samt Titel in der Fassung des GRB vom 26. 6. 2013
 (wirksam seit 12. 8. 2013; Geschäftsnr. 13.0334).
-224)
 § 87 Titel (ursprünglich § 87b) in der Fassung des GRB vom 26. 6. 2013 (wirksam seit 12. 8. 2013; Geschäftsnr. 13.0334).
-225)
+226)
 § 87 Abs. 1 (ursprünglich § 87b) in der Fassung des GRB vom 26. 6. 2013 (wirksam seit 12. 8. 2013; Geschäftsnr. 13.0334).
-)
-226
+227)
 § 87 Abs. 2 (ursprünglich § 87b) in der Fassung des GRB vom 26. 6. 2013 (wirksam seit 12. 8. 2013; Geschäftsnr. 13.0334).
+228)
+§ 87 Abs. 3 geändert durch GRB vom 22. 10. 2014 (wirksam seit 18. 8. 2014,
+publiziert am 29. 10. 2014; Geschäftsnr. 14.0386).
+229)
+§ 87 Abs. 4 (ursprünglich § 87b) in der Fassung des GRB vom 26. 6. 2013 (wirksam seit 12. 8. 2013; Geschäftsnr. 13.0334).
+230)
+§ 88 Titel geändert durch GRB vom 22. 10. 2014 (wirksam seit 18. 8. 2014,
+publiziert am 29. 10. 2014; Geschäftsnr. 14.0386).
+231)
+§ 88 Abs. 1 geändert durch GRB vom 22. 10. 2014 (wirksam seit 18. 8. 2014,
+publiziert am 29. 10. 2014; Geschäftsnr. 14.0386).
+232)
+§ 88 Abs. 2 geändert durch GRB vom 19. 5. 2010 (wirksam seit 8. 8. 2010;
+Ratschlag Nr. 09.2064.01/10.0413.01, Kommissionsbericht
+Nr. 09.2064.02/10.0413.02).
+233)
+§ 88 Abs. 3 geändert durch GRB vom 22. 10. 2014 (wirksam seit 18. 8. 2014,
+publiziert am 29. 10. 2014; Geschäftsnr. 14.0386).
+)
+234
+§ 88 Abs. 4 geändert durch GRB vom 22. 10. 2014 (wirksam seit 18. 8. 2014,
+publiziert am 29. 10. 2014; Geschäftsnr. 14.0386).
+225)
 
 34
 
@@ -2196,37 +2244,7 @@ durch GRB vom 22. 10. 2014 (wirksam seit 18. 8. 2014, publiziert am
 
 Schulgesetz
 
-Die Schulleitung verfügt zur Erfüllung des Bildungs-, Erziehungs- und
-Betreuungsauftrags in pädagogischen, personellen, organisatorischen und
-finanziellen Bereichen über Teilautonomie. Sie kann alle Mitarbeitenden
-der Schule zu Schulsitzungen einberufen. 227)
-4
-Die Volksschulleitung bzw. die zuständige Stelle der Gemeinden kann den
-einzelnen Schulleitungsmitgliedern neben der Leitung der Schule auch die
-Erteilung von Unterricht übertragen. 228)
-3
-
-§ 88
-
-Schulleitungen für die Schulstandorte der Mittelschulen, der
-Wirtschaftsmittelschule und des Zentrums für Brückenangebote 229)
-
-Die unmittelbare Leitung der einzelnen, nach § 74a eingerichteten, Schulstandorte der Mittelschulen, der Wirtschaftsmittelschule und des Zentrums
-für Brückenangebote obliegt einer Schulleitung (Rektorat). 230)
-2
-Sie setzt sich aus Rektorinnen und Rektoren, Konrektorinnen und Konrektoren und allenfalls weiteren von den Rektorinnen und Rektoren bezeichneten Personen zusammen. 231)
-3
-Die Schulleitung verfügt zur Erfüllung des Bildungs-, Erziehungs- und
-Betreuungsauftrags in pädagogischen, personellen, organisatorischen und
-finanziellen Bereichen über Teilautonomie. Sie kann alle Mitarbeitenden
-der Schule zu Schulsitzungen einberufen. 232)
-4
-Die Leitung Mittelschulen und Berufsbildung kann der Rektorin oder dem
-Rektor neben der Leitung der Schule auch die Erteilung von Unterricht
-übertragen. 233)
-1
-
-§ 88bis 234)
+§ 88bis 235)
 
 Lehrpersonen
 
@@ -2234,45 +2252,14 @@ Lehrpersonen sind Personen, die für den Regel- und Förderunterricht
 (Regellehrpersonen) oder für die Heilpädagogik (schulische Heilpädagoginnen und Heilpädagogen) zuständig sind.
 1
 
-227)
-
-§ 87 Abs. 3 geändert durch GRB vom 22. 10. 2014 (wirksam seit 18. 8. 2014,
-publiziert am 29. 10. 2014; Geschäftsnr. 14.0386).
-228)
-§ 87 Abs. 4 (ursprünglich § 87b) in der Fassung des GRB vom 26. 6. 2013 (wirksam seit 12. 8. 2013; Geschäftsnr. 13.0334).
-229)
-§ 88 Titel geändert durch GRB vom 22. 10. 2014 (wirksam seit 18. 8. 2014,
-publiziert am 29. 10. 2014; Geschäftsnr. 14.0386).
-230)
-§ 88 Abs. 1 geändert durch GRB vom 22. 10. 2014 (wirksam seit 18. 8. 2014,
-publiziert am 29. 10. 2014; Geschäftsnr. 14.0386).
-231)
-§ 88 Abs. 2 geändert durch GRB vom 19. 5. 2010 (wirksam seit 8. 8. 2010;
-Ratschlag Nr. 09.2064.01/10.0413.01, Kommissionsbericht
-Nr. 09.2064.02/10.0413.02).
-232)
-§ 88 Abs. 3 geändert durch GRB vom 22. 10. 2014 (wirksam seit 18. 8. 2014,
-publiziert am 29. 10. 2014; Geschäftsnr. 14.0386).
-233)
-§ 88 Abs. 4 geändert durch GRB vom 22. 10. 2014 (wirksam seit 18. 8. 2014,
-publiziert am 29. 10. 2014; Geschäftsnr. 14.0386).
-)
-234
-§ 88bis eingefügt durch GRB vom 26. 6. 2013 (wirksam seit 12. 8. 2013; Geschäftsnr. 13.0334).
-
-35
-
-410.100
-§ 88ter 235)
-
-Schulen
+§ 88ter 236)
 
 Fachpersonen
 
 Fachpersonen sind Personen, die für Logopädie, Psychomotorik, Tagesstrukturen, Unterrichtsassistenz oder die Mediothek zuständig sind.
 1
 
-§ 88a 236)
+§ 88a 237)
 
 Rechtsmittel
 
@@ -2282,14 +2269,14 @@ Gemeinden geführten Schulen bei der zuständigen Stelle der Gemeinden.
 2
 Entscheide der Schulkommissionen, der Volksschulleitung und der Leitung Mittelschulen und Berufsbildung können nach den Bestimmungen des
 Organisationsgesetzes bei der zuständigen Departementsvorsteherin bzw.
-dem zuständigen Departementsvorsteher angefochten werden. 237)
+dem zuständigen Departementsvorsteher angefochten werden. 238)
 1
 
-§ 89 238)
+§ 89 239)
 
 Quartierleitungen und Schulhausleitungen
 
-§ 90. 239)
+§ 90. 240)
 
 Fachinspektorate
 
@@ -2298,125 +2285,124 @@ Fachinspektorate
 Erziehungsberechtigte
 
 Schule und Erziehungsberechtigte arbeiten in Bildung und Erziehung
-zusammen. 240)
-2
-Die Schulleitung sorgt für Kontakte zu den Erziehungsberechtigten, insbesondere durch folgende Mittel:
-a) 241) Elternveranstaltungen
-b) 242) Organisation von Schulbesuchstagen;
-c) 243) Orientierung der Erziehungsberechtigten über die Ziele der Schule
-und die Rechte und Pflichten der Erziehungsberechtigten.
+zusammen. 241)
 1
 
 235)
 
-§ 88ter eingefügt durch GRB vom 26. 6. 2013 (wirksam seit 12. 8. 2013; Geschäftsnr. 13.0334).
+§ 88bis eingefügt durch GRB vom 26. 6. 2013 (wirksam seit 12. 8. 2013; Geschäftsnr. 13.0334).
 236)
+§ 88ter eingefügt durch GRB vom 26. 6. 2013 (wirksam seit 12. 8. 2013; Geschäftsnr. 13.0334).
+237)
 § 88a eingefügt durch GRB vom 19. 5. 2010 (wirksam seit 8. 8. 2010; Ratschlag
 Nr. 09.2064.01/10.0413.01, Kommissionsbericht Nr. 09.2064.02/10.0413.02).
-237)
+238)
 § 88 Abs. 2 geändert durch GRB vom 22. 10. 2014 (wirksam seit 18. 8. 2014,
 publiziert am 29. 10. 2014; Geschäftsnr. 14.0386).
-238)
+239)
 § 89 aufgehoben durch Abschn. VII des GRB vom 20. 2. 2008 angenommen an
 der Volksabstimmung vom 1. 6. 2008 (wirksam seit 15. 8. 2011; Ratschlag
 Nr. 05.2062.01, Kommissionsbericht Nr. 05.2062.02).
-239)
-§ 90 aufgehoben durch GRB vom 6. 6. 2007, angenommen in der Volksabstimmung vom 23. 9. 2007 (wirksam seit 1. 8. 2009; Ratschlag Nr. 06.1448.01, Kommissionsbericht Nr. 06.1448.02); Abschn. II dieses GRB enthält eine Übergangsbestimmung. Siehe diesbezüglich Anhang Ziff. 1.
 240)
+§ 90 aufgehoben durch GRB vom 6. 6. 2007, angenommen in der Volksabstimmung vom 23. 9. 2007 (wirksam seit 1. 8. 2009; Ratschlag Nr. 06.1448.01, Kommissionsbericht Nr. 06.1448.02); Abschn. II dieses GRB enthält eine Übergangsbestimmung. Siehe diesbezüglich Anhang Ziff. 1.
+241)
 § 91 Abs. 1 in der Fassung des GRB vom 11. 3. 2009 (wirksam seit 10. 8. 2009;
 Ratschlag Nr. 09.0087.01).
-241)
-§ 91 Abs. 2 lit. a geändert durch GRB vom 22. 10. 2014 (wirksam seit
-18. 8. 2014, publiziert am 29. 10. 2014; Geschäftsnr. 14.0386).
-242)
-§ 91 Abs. 2 lit. b in der Fassung des GRB vom 11. 3. 2009 (wirksam seit
-10. 8. 2009; Ratschlag Nr. 09.0087.01).
-)
-243
-§ 91 Abs. 2 lit. c in der Fassung des GRB vom 11. 3. 2009 (wirksam seit
-10. 8. 2009; Ratschlag Nr. 09.0087.01).
 
-36
-
-Schulgesetz
-
-410.100
-
-Die Schulleitung kann mit den Erziehungsberechtigten und den Schülerinnen und Schülern Vereinbarungen zur Erreichung gemeinsamer Bildungsund Erziehungsziele schliessen. 244)
-4
-Den Erziehungsberechtigten steht das Recht zu, von den Lehr- und Fachpersonen und der Schulleitung im Hinblick auf alle sie betreffenden Schulangelegenheiten angehört zu werden. 245)
-5
-Die Lehr- und Fachpersonen oder die Schulleitung informieren die Erziehungsberechtigten regelmässig über die Entwicklung, die Leistungen und
-das Verhalten ihrer Schülerinnen und Schüler. Die Erziehungsberechtigten
-informieren die Lehr- und Fachpersonen oder die Schulleitung von sich aus
-über Belange, die für den Schulalltag ihrer Kinder wichtig sind. 246)
-6
-Schule und Erziehungsberechtigte sorgen dafür, dass die Schülerinnen und
-Schüler unter geeigneten Bedingungen lernen können. 247)
-7
-Die Erziehungsberechtigten haben das Recht
-a) 248) in Fragen des Lernens und der Schullaufbahn beraten zu werden;
-b) 249) Elternveranstaltungen zu veranlassen.
-8
-Die Erziehungsberechtigten haben die folgenden Pflichten: 250)
-a)
-sie sorgen dafür, dass ihre Kinder den obligatorischen und fakultativen Unterricht regelmässig und ausgeruht besuchen können;
-b)
-sie dürfen ihre Kinder nicht wissentlich von der Schule fernbleiben lassen;
-c) 251) sie nehmen an Elternveranstaltungen und Gesprächen teil, die von
-einer Lehr- und Fachperson oder von der Schulleitung angeordnet
-werden;
-d)
-sie halten ihre Kinder zum Einhalten der Regeln und Weisungen
-der Schule an.
-e) 252) sie lassen ihr Vorschulkind, sofern es im Hinblick auf den Kindergarteneintritt über unzureichende Deutschkenntnisse verfügt, eine
-Einrichtung mit integrierter Sprachförderung besuchen.
-3
-
-244)
-
-§ 91 Abs. 3 in der Fassung des GRB vom 11. 3. 2009 (wirksam seit 10. 8. 2009;
-Ratschlag Nr. 09.0087.01).
-245)
-§ 91 Abs. 4 geändert durch GRB vom 22. 10. 2014 (wirksam seit 18. 8. 2014,
-publiziert am 29. 10. 2014; Geschäftsnr. 14.0386).
-246)
-§ 91 Abs. 5 geändert durch GRB vom 26. 6. 2013 (wirksam seit 12. 8. 2013;
-Geschäftsnr. 13.0334).
-247)
-§ 91 Abs. 6 in der Fassung des GRB vom 11. 3. 2009 (wirksam seit 10. 8. 2009;
-Ratschlag Nr. 09.0087.01).
-)
-248
-§ 91 Abs. 7 lit. a in der Fassung des GRB vom 11. 3. 2009 (wirksam seit
-10. 8. 2009; Ratschlag Nr. 09.0087.01).
-249)
-§ 91 Abs. 7 lit. b geändert durch GRB vom 22. 10. 2014 (wirksam seit
-18. 8. 2014, publiziert am 29. 10. 2014; Geschäftsnr. 14.0386).
-250)
-§ 91 Abs. 8 in der Fassung des GRB vom 11. 3. 2009 (wirksam seit 10. 8. 2009;
-Ratschlag Nr. 09.0087.01).
-251)
-§ 91 Abs. 8 lit. c geändert durch GRB vom 26. 6. 2013 (wirksam seit 12. 8. 2013;
-Geschäftsnr. 13.0334).
-)
-252
-§ 91 Abs. 8 lit. e beigefügt durch GRB vom 21. 10. 2009 (wirksam seit
-1. 1. 2013; Geschäftsnr. 09.0409).
-
-37
+35
 
 410.100
 
 Schulen
 
+Die Schulleitung sorgt für Kontakte zu den Erziehungsberechtigten, insbesondere durch folgende Mittel:
+a) 242) Elternveranstaltungen
+b) 243) Organisation von Schulbesuchstagen;
+c) 244) Orientierung der Erziehungsberechtigten über die Ziele der Schule
+und die Rechte und Pflichten der Erziehungsberechtigten.
+3
+Die Schulleitung kann mit den Erziehungsberechtigten und den Schülerinnen und Schülern Vereinbarungen zur Erreichung gemeinsamer Bildungsund Erziehungsziele schliessen. 245)
+4
+Den Erziehungsberechtigten steht das Recht zu, von den Lehr- und Fachpersonen und der Schulleitung im Hinblick auf alle sie betreffenden Schulangelegenheiten angehört zu werden. 246)
+5
+Die Lehr- und Fachpersonen oder die Schulleitung informieren die Erziehungsberechtigten regelmässig über die Entwicklung, die Leistungen und
+das Verhalten ihrer Schülerinnen und Schüler. Die Erziehungsberechtigten
+informieren die Lehr- und Fachpersonen oder die Schulleitung von sich aus
+über Belange, die für den Schulalltag ihrer Kinder wichtig sind. 247)
+6
+Schule und Erziehungsberechtigte sorgen dafür, dass die Schülerinnen und
+Schüler unter geeigneten Bedingungen lernen können. 248)
+7
+Die Erziehungsberechtigten haben das Recht
+a) 249) in Fragen des Lernens und der Schullaufbahn beraten zu werden;
+b) 250) Elternveranstaltungen zu veranlassen.
+8
+Die Erziehungsberechtigten haben die folgenden Pflichten: 251)
+a)
+sie sorgen dafür, dass ihre Kinder den obligatorischen und fakultativen Unterricht regelmässig und ausgeruht besuchen können;
+b)
+sie dürfen ihre Kinder nicht wissentlich von der Schule fernbleiben lassen;
+c) 252) sie nehmen an Elternveranstaltungen und Gesprächen teil, die von
+einer Lehr- und Fachperson oder von der Schulleitung angeordnet
+werden;
+2
+
+242)
+
+§ 91 Abs. 2 lit. a geändert durch GRB vom 22. 10. 2014 (wirksam seit
+18. 8. 2014, publiziert am 29. 10. 2014; Geschäftsnr. 14.0386).
+§ 91 Abs. 2 lit. b in der Fassung des GRB vom 11. 3. 2009 (wirksam seit
+10. 8. 2009; Ratschlag Nr. 09.0087.01).
+)
+244
+§ 91 Abs. 2 lit. c in der Fassung des GRB vom 11. 3. 2009 (wirksam seit
+10. 8. 2009; Ratschlag Nr. 09.0087.01).
+245)
+§ 91 Abs. 3 in der Fassung des GRB vom 11. 3. 2009 (wirksam seit 10. 8. 2009;
+Ratschlag Nr. 09.0087.01).
+246)
+§ 91 Abs. 4 geändert durch GRB vom 22. 10. 2014 (wirksam seit 18. 8. 2014,
+publiziert am 29. 10. 2014; Geschäftsnr. 14.0386).
+247)
+§ 91 Abs. 5 geändert durch GRB vom 26. 6. 2013 (wirksam seit 12. 8. 2013;
+Geschäftsnr. 13.0334).
+)
+248
+§ 91 Abs. 6 in der Fassung des GRB vom 11. 3. 2009 (wirksam seit 10. 8. 2009;
+Ratschlag Nr. 09.0087.01).
+249)
+§ 91 Abs. 7 lit. a in der Fassung des GRB vom 11. 3. 2009 (wirksam seit
+10. 8. 2009; Ratschlag Nr. 09.0087.01).
+250)
+§ 91 Abs. 7 lit. b geändert durch GRB vom 22. 10. 2014 (wirksam seit
+18. 8. 2014, publiziert am 29. 10. 2014; Geschäftsnr. 14.0386).
+251)
+§ 91 Abs. 8 in der Fassung des GRB vom 11. 3. 2009 (wirksam seit 10. 8. 2009;
+Ratschlag Nr. 09.0087.01).
+)
+252
+§ 91 Abs. 8 lit. c geändert durch GRB vom 26. 6. 2013 (wirksam seit 12. 8. 2013;
+Geschäftsnr. 13.0334).
+243)
+
+36
+
+410.100
+
+Schulgesetz
+
+d)
+
+sie halten ihre Kinder zum Einhalten der Regeln und Weisungen
+der Schule an.
+e) 253) sie lassen ihr Vorschulkind, sofern es im Hinblick auf den Kindergarteneintritt über unzureichende Deutschkenntnisse verfügt, eine
+Einrichtung mit integrierter Sprachförderung besuchen.
+9
 Erziehungsberechtigte, die ihre Pflichten gemäss Abs. 8 wiederholt verletzen, können auf Antrag der Schulleitung oder der Leitung Volksschulen
 bzw. der zuständigen Stelle der Gemeinden mit einer Ordnungsbusse bis
 CHF 1'000 belegt werden. In den vom Kanton geführten Schulen entscheidet die Departementsvorsteherin bzw. der Departementsvorsteher, in den
-von den Gemeinden geführten Schulen die zuständige Stelle der Gemeinden. 253)
-9
-
-§ 91a 254)
+von den Gemeinden geführten Schulen die zuständige Stelle der Gemeinden. 254)
+§ 91a 255)
 
 Elterndelegierte, Elternräte
 
@@ -2427,7 +2413,7 @@ a)
 die Kontakte der Erziehungsberechtigten untereinander zu fördern;
 b)
 die Elterninitiativen der Schulklasse zu koordinieren;
-c) 255) als Ansprechpersonen für die Lehr- und Fachpersonen zur Verfügung zu stehen.
+c) 256) als Ansprechpersonen für die Lehr- und Fachpersonen zur Verfügung zu stehen.
 3
 Die Elterndelegierten einer Schule bilden den Elternrat. Der Elternrat kann
 sich mit Schulthemen befassen, welche die Erziehungsberechtigten und die
@@ -2440,15 +2426,43 @@ Auf den Stufen der Mittelschulen, der Wirtschaftsmittelschule und des
 Zentrums für Brückenangebote können die Erziehungsberechtigten je
 Schulklasse zwei Elterndelegierte wählen. Die Elterndelegierten einer
 Schule bilden den Elternrat. Für die Aufgaben der Elterndelegierten und
-des Elternrates gelten die Absätze 2 und 3 sinngemäss. 256)
+des Elternrates gelten die Absätze 2 und 3 sinngemäss. 257)
 1
 
-§ 91b 257)
+§ 91b 258)
+1
 
 Schülerinnen und Schüler
 
 Der Schulbetrieb orientiert sich am Wohl der Schülerinnen und Schüler.
-2
+
+253)
+
+§ 91 Abs. 8 lit. e beigefügt durch GRB vom 21. 10. 2009 (wirksam seit
+1. 1. 2013; Geschäftsnr. 09.0409).
+)
+254
+§ 91 Abs. 9 geändert durch GRB vom 22. 10. 2014 (wirksam seit 18. 8. 2014,
+publiziert am 29. 10. 2014; Geschäftsnr. 14.0386).
+255)
+§ 91a eingefügt durch GRB vom 11. 3. 2009 (wirksam seit 10. 8. 2009; Ratschlag
+Nr. 09.0087.01).
+256)
+§ 91a Abs. 2 lit. c geändert durch GRB vom 26. 6. 2013 (wirksam seit
+12. 8. 2013; Geschäftsnr. 13.0334).
+257)
+§ 91 Abs. 5 geändert durch GRB vom 22. 10. 2014 (wirksam seit 18. 8. 2014,
+publiziert am 29. 10. 2014; Geschäftsnr. 14.0386).
+)
+258
+§ 91b eingefügt durch GRB vom 22. 10. 2014 (wirksam seit 18. 8. 2014; publiziert am 29. 10. 2014; Geschäftsnr. 14.0386).
+
+37
+
+410.100
+
+Schulen
+
 Den Schülerinnen und Schülern steht das Recht zu, von den Lehr- und
 Fachpersonen und der Schulleitung im Hinblick auf alle sie betreffenden
 Schulangelegenheiten angehört zu werden.
@@ -2459,49 +2473,18 @@ wichtige Gründe dagegen sprechen.
 4
 Die Schülerinnen und Schüler erfüllen ihre Pflichten und beteiligen sich
 aktiv am Schulbetrieb.
-1
-
-253)
-
-§ 91 Abs. 9 geändert durch GRB vom 22. 10. 2014 (wirksam seit 18. 8. 2014,
-publiziert am 29. 10. 2014; Geschäftsnr. 14.0386).
-254)
-§ 91a eingefügt durch GRB vom 11. 3. 2009 (wirksam seit 10. 8. 2009; Ratschlag
-Nr. 09.0087.01).
-255)
-§ 91a Abs. 2 lit. c geändert durch GRB vom 26. 6. 2013 (wirksam seit
-12. 8. 2013; Geschäftsnr. 13.0334).
-256)
-§ 91 Abs. 5 geändert durch GRB vom 22. 10. 2014 (wirksam seit 18. 8. 2014,
-publiziert am 29. 10. 2014; Geschäftsnr. 14.0386).
-)
-257
-§ 91b eingefügt durch GRB vom 22. 10. 2014 (wirksam seit 18. 8. 2014; publiziert am 29. 10. 2014; Geschäftsnr. 14.0386).
-
-38
-
-Schulgesetz
-
-410.100
-
+5
 Die Schulleitung kann mit den Schülerinnen und Schülern und den Erziehungsberechtigten Vereinbarungen zur Erreichung gemeinsamer Bildungsund Erziehungsziele abschliessen.
 6
 Der Regierungsrat regelt die Einzelheiten, insbesondere in Bezug auf die
 Rechte und Pflichten der Schülerinnen und Schüler.
-5
+2
 
-IV. Volksschulleitung, Leitung Mittelschulen und Berufsbildung, Schulleitungen und Lehr- und Fachpersonen 258)
+IV. Volksschulleitung, Leitung Mittelschulen und Berufsbildung, Schulleitungen und Lehr- und Fachpersonen 259)
 (IV.)1. Voraussetzungen der Anstellung, Anstellungsbehörden und Anstellungsverfahren
 1. Allgemeines
-§ 92 259)
-Das Verfahren für die durch die Schulleitung, die Volksschulleitung, die
-Leitung Mittelschulen und Berufsbildung sowie die Leitung Tagesstrukturen vorzunehmenden Anstellungen richtet sich nach den Bestimmungen der
-Personalgesetzgebung, sofern das Schulgesetz und dessen Ausführungsbestimmungen keine Abweichungen vorsehen. Für die von den Gemeinden
-geführten Schulen erlassen die Gemeinden Bettingen und Riehen die Anstellungsbestimmungen. Die §§ 92 Abs. 2, 94–97, 97bis, 97b–100 sowie
-110–112 sind nicht anwendbar. 260)
-1
 
-258)
+259)
 
 Abschnittstitel IV in der Fassung von § 44 lit. l des Personalgesetzes vom
 17. 11. 1999 (wirksam seit 1. 7. 2000, SG 162.100); geändert durch Abschn. II des
@@ -2513,10 +2496,34 @@ Nr. 05.2062.02); erneut geändert durch GRB vom 19. 5. 2010 (wirksam seit
 Kommissionsbericht
 Nr. 09.2064.02/10.0413.02); erneut geändert durch GRB vom 26. 6. 2013 (wirksam seit 12. 8. 2013; Geschäftsnr. 13.0334); erneut geändert durch GRB vom
 22. 10. 2014 (wirksam seit 18. 8. 2014; publiziert am 29. 10. 2014; Geschäftsnr. 14.0386).
-259)
+
+38
+
+Schulgesetz
+
+410.100
+
+§ 92 260)
+Das Verfahren für die durch die Schulleitung, die Volksschulleitung, die
+Leitung Mittelschulen und Berufsbildung sowie die Leitung Tagesstrukturen vorzunehmenden Anstellungen richtet sich nach den Bestimmungen der
+Personalgesetzgebung, sofern das Schulgesetz und dessen Ausführungsbestimmungen keine Abweichungen vorsehen. Für die von den Gemeinden
+geführten Schulen erlassen die Gemeinden Bettingen und Riehen die Anstellungsbestimmungen. Die §§ 92 Abs. 2, 94–97, 97bis, 97b–100 sowie
+110–112 sind nicht anwendbar. 261)
+2
+Die Ausschreibung freiwerdender oder neuer Stellen erfolgt nach den
+Bestimmungen der Personalgesetzgebung.
+1
+
+2. Lehrpersonen 262)
+§ 93 263)
+Wer den erforderlichen Fähigkeitsausweis besitzt, kann als Lehrerin oder
+Lehrer angestellt werden.
+1
+
+260)
+
 § 92 samt Titel in der Fassung von § 44 lit. l des Personalgesetzes vom
 17. 11. 1999 (wirksam seit 1. 7. 2000, SG 162.100).
-260)
 § 92 Abs. 1 Satz 1 geändert durch Abschn. II des GRB vom 20. 2. 2008, angenommen in der Volksabstimmung vom 1. 6. 2008 (wirksam seit 11. 8. 2008; Ratschlag Nr. 05.2062.01, Kommissionsbericht Nr. 05.2062.02); erneut geändert
 durch GRB vom 14. 1. 2009 (wirksam seit 10. 8. 2009; Ratschlag Nr. 08.1828.01);
 erneut geändert durch GRB vom 19. 5. 2010 (wirksam seit 8. 8. 2010; Ratschlag
@@ -2529,6 +2536,14 @@ Siehe diesbezüglich Anhang Ziff. 1; erneut geändert durch GRB vom 26. 6. 2013
 des GRB vom 20. 2. 2008, angenommen in der Volksabstimmung vom 1. 6. 2008
 (wirksam seit 11. 8. 2008; Ratschlag Nr. 05.2062.01, Kommissionsbericht
 Nr. 05.2062.02).
+262)
+Titel 2 in der Fassung des GRB vom 26. 6. 2013 (wirksam seit 12. 8. 2013;
+Geschäftsnr. 13.0334).
+)
+263
+§ 93 samt Titel in der Fassung von § 44 lit. l des Personalgesetzes vom
+17. 11. 1999 (wirksam seit 1. 7. 2000, SG 162.100)
+261)
 
 39
 
@@ -2536,74 +2551,41 @@ Nr. 05.2062.02).
 
 Schulen
 
-Die Ausschreibung freiwerdender oder neuer Stellen erfolgt nach den
-Bestimmungen der Personalgesetzgebung.
-2
-
-2. Lehrpersonen 261)
-§ 93 262)
-Wer den erforderlichen Fähigkeitsausweis besitzt, kann als Lehrerin oder
-Lehrer angestellt werden.
-2
 Die Departementsvorsteherin bzw. der Departementsvorsteher kann, auf
 Antrag der zuständigen Schulleitung und bei den weiterführenden Schulen
 zusätzlich auf Antrag der zuständigen Schulkommission, Lehrerinnen und
 Lehrern mit nicht anerkannter oder unvollständiger Ausbildung, aber Bewährung in der Praxis, die Anstellungsfähigkeit analog den Inhaberinnen
-und Inhabern von Fähigkeitsausweisen zuerkennen. 263)
+und Inhabern von Fähigkeitsausweisen zuerkennen. 264)
 2bis
 Die Departementsvorsteherin oder der Departementsvorsteher kann eine
 Lehrperson vom staatlichen und privaten Schuldienst ausschliessen, wenn
 sie ihre Berufspflichten schwer verletzt oder wenn ihre Vertrauenswürdigkeit in anderer Weise, insbesondere wegen Verurteilung zu einer Freiheitsoder Geldstrafe infolge eines Verbrechens oder Vergehens, schwer beeinträchtigt erscheint. Die Departementsvorsteherin oder der Departementsvorsteher meldet den Ausschluss vom Schuldienst der Schweizerischen
 Konferenz der kantonalen Erziehungsdirektoren (EDK) zur Aufnahme in
-die Liste über Lehrpersonen ohne Unterrichtsberechtigung. 264)
-1
+die Liste über Lehrpersonen ohne Unterrichtsberechtigung. 265)
+3
+Das zuständige Departement hat das Recht, die an einer vom Kanton
+geführten Schule angestellten Lehrerinnen und Lehrer unter Belassung ihrer
+Besoldung ganz oder teilweise an eine andere Schule der gleichen Altersstufe zu versetzen. Für Versetzungen innerhalb der vom Kanton geführten
+Volksschule ist die Volksschulleitung für Versetzungen innerhalb der
+weiterführenden Schulen die Leitung Mittelschulen und Berufsbildung
+zuständig. 266)
+4
+Das zuständige Departement kann mit anderen schweizerischen Erziehungsdirektorinnen und -direktoren über die gegenseitige Anerkennung von
+Lehrerinnen- und Lehrerdiplomen Vereinbarungen abschliessen. 267)
+2
 
-261)
+264)
 
-Titel 2 in der Fassung des GRB vom 26. 6. 2013 (wirksam seit 12. 8. 2013;
-Geschäftsnr. 13.0334).
-§ 93 samt Titel in der Fassung von § 44 lit. l des Personalgesetzes vom
-17. 11. 1999 (wirksam seit 1. 7. 2000, SG 162.100)
-263)
 § 93 Abs. 2 in der Fassung von Abschn. V des GRB vom 20. 2. 2008, angenommen in der Volksabstimmung vom 1. 6. 2008 (wirksam seit 10. 8. 2009 für die
 Orientierungs- und Weiterbildungsschule, für Kindergärten und Primarschulen seit
 15. 8. 2011; Ratschlag Nr. 05.2062.01, Kommissionsbericht Nr. 05.2062.02); erneut geändert durch GRB vom 14. 1. 2009 (wirksam seit 10. 8. 2009; Ratschlag
 Nr. 08.1828.01). Für die Schuljahre 2009/2010 und 2010/2011 lautet § 93 Abs. 2
 für Kindergärten und Primarschulen wie folgt. Siehe diesbezüglich Anhang Ziff. 4;
 erneut geändert durch GRB vom 26. 6. 2013 (wirksam seit 12. 8. 2013; Geschäftsnr. 13.0334).
-264)
+265)
 § 93 Abs. 2bis eingefügt durch GRB vom 26. 6. 2013 (wirksam seit 12. 8. 2013;
 Geschäftsnr. 13.0334).
-262)
-
-40
-
-Schulgesetz
-
-410.100
-
-Das zuständige Departement hat das Recht, die an einer vom Kanton
-geführten Schule angestellten Lehrerinnen und Lehrer unter Belassung ihrer
-Besoldung ganz oder teilweise an eine andere Schule der gleichen Altersstufe zu versetzen. Für Versetzungen innerhalb der vom Kanton geführten
-Volksschule ist die Volksschulleitung für Versetzungen innerhalb der
-weiterführenden Schulen die Leitung Mittelschulen und Berufsbildung
-zuständig. 265)
-4
-Das zuständige Departement kann mit anderen schweizerischen Erziehungsdirektorinnen und -direktoren über die gegenseitige Anerkennung von
-Lehrerinnen- und Lehrerdiplomen Vereinbarungen abschliessen. 266)
-3
-
-§ 94
-Anstellungsbehörde für die Lehrerinnen und Lehrer ist die Schulleitung. 267)
-2
-Die Anstellung hat einstimmig zu erfolgen. Bei Uneinigkeit der Schulleitung entscheiden in der Volksschule die Volksschulleitung und in den
-weiterführenden Schulen die Schulkommission. 268)
-3
-… 269)
-1
-
-265)
-
+266)
 § 93 Abs. 3 geändert durch GRB vom 6. 6. 2007, angenommen in der Volksabstimmung vom 23. 9. 2007 (wirksam seit 1. 8. 2009; Ratschlag Nr. 06.1448.01,
 Kommissionsbericht Nr. 06.1448.02. Abschn. II dieses GRB enthält eine Übergangsbestimmung. Siehe diesbezüglich Anhang Ziff.1. Abs. 3 erster Satz geändert
 durch GRB vom 14. 1. 2009 (wirksam seit 10. 8. 2009; Ratschlag Nr. 08.1828.01);
@@ -2615,41 +2597,30 @@ Primarschulen wie folgt. Siehe diesbezüglich Anhang Ziff. 5; erneut geändert
 durch GRB vom 26. 6. 2013 (wirksam seit 12. 8. 2013; Geschäftsnr. 13.0334);
 erneut geändert durch GRB vom 22. 10. 2014 (wirksam seit 18. 8. 2014; publiziert
 am 29. 10. 2014; Geschäftsnr. 14.0386).
-266)
+267)
 § 93 Abs. 4 geändert durch GRB vom 14. 1. 2009 (wirksam seit 10. 8. 2009;
 Ratschlag Nr. 08.1828.01).
-267)
-§ 94 Abs. 1 in der Fassung von § 44 lit. l des Personalgesetzes vom 17. 11. 1999
-(wirksam seit 1. 7. 2000, SG 162.100); Abs. 1 geändert durch Abschn. V des GRB
-vom 20. 2. 2008, angenommen in der Volksabstimmung vom 1. 6. 2008 (wirksam
-seit 10. 8. 2009 für Orientierungs- und Weiterbildungsschule, für Kindergärten und
-Primarschule seit 15. 8. 2011; Ratschlag Nr. 05.2062.01, Kommissionsbericht
-Nr. 05.2062.02). Abschn. II dieses GRB enthält eine Übergangsbestimmung. Siehe
-diesbezüglich Anhang Ziff. 1; erneut geändert durch GRB vom 26. 6. 2013 (wirksam seit 12. 8. 2013; Geschäftsnr. 13.0334); erneut geändert durch GRB vom
-22. 10. 2014 (wirksam seit 18. 8. 2014; publiziert am 29. 10. 2014; Geschäftsnr. 14.0386).
-268)
-§ 94 Abs. 2 in der Fassung von § 44 lit. l des Personalgesetzes vom 17. 11. 1999
-(wirksam seit 1. 7. 2000, SG 162.100); Abs. 2 Satz 2 in der Fassung von Abschnitt V des GRB vom 20. 2. 2008, angenommen in der Volksabstimmung vom
-1. 6. 2008 (wirksam seit 10. 8. 2009 für Orientierungs- und Weiterbildungsschule,
-für Kindergärten und Primarschule seit 15. 8. 2011; Ratschlag Nr. 05.2062.01,
-Kommissionsbericht Nr. 05.2062.02); Abschn. II dieses GRB enthält eine Übergangsbestimmung. Siehe diesbezüglich Anhang Ziff. 1; erneut geändert durch
-GRB vom 26. 6. 2013 (wirksam seit 12. 8. 2013; Geschäftsnr. 13.0334).
-269)
-§ 94 Abs. Abs. 3 aufgehoben durch GRB vom 14. 1. 2009 (wirksam seit
-10. 8. 2009; Ratschlag Nr. 08.1828.01).
 
-41
+40
+
+Schulgesetz
 
 410.100
 
-Schulen
-
+§ 94
+Anstellungsbehörde für die Lehrerinnen und Lehrer ist die Schulleitung. 268)
+2
+Die Anstellung hat einstimmig zu erfolgen. Bei Uneinigkeit der Schulleitung entscheiden in der Volksschule die Volksschulleitung und in den
+weiterführenden Schulen die Schulkommission. 269)
+3
+… 270)
+4
 Massnahmen gemäss §§ 24 und 25 des Personalgesetzes sowie die Beendigung des Arbeitsverhältnisses gemäss §§ 30 Abs. 2, 32 und 33 des Personalgesetzes unterliegen in der Volksschule der Genehmigung durch die
 Volksschulleitung und in den weiterführenden Schulen der Genehmigung
-durch die Präsidentin oder den Präsidenten der Schulkommission.270)
-4
+durch die Präsidentin oder den Präsidenten der Schulkommission.271)
+1
 
-§ 95 271)
+§ 95 272)
 Die Anstellung erfolgt in den ersten vier Jahren grundsätzlich mit auf ein
 Jahr befristeten Arbeitsverträgen. Die Anstellungsbehörde kann unter
 Berücksichtigung der Veränderungen im Schulbereich vor Ablauf der vier
@@ -2660,15 +2631,52 @@ Parteien drei Monate. Die Kündigung kann jeweils auf das Ende eines
 Schulsemesters erfolgen.
 1
 
-3. … 272)
-§ 96 273)
+268)
+
+§ 94 Abs. 1 in der Fassung von § 44 lit. l des Personalgesetzes vom 17. 11. 1999
+(wirksam seit 1. 7. 2000, SG 162.100); Abs. 1 geändert durch Abschn. V des GRB
+vom 20. 2. 2008, angenommen in der Volksabstimmung vom 1. 6. 2008 (wirksam
+seit 10. 8. 2009 für Orientierungs- und Weiterbildungsschule, für Kindergärten und
+Primarschule seit 15. 8. 2011; Ratschlag Nr. 05.2062.01, Kommissionsbericht
+Nr. 05.2062.02). Abschn. II dieses GRB enthält eine Übergangsbestimmung. Siehe
+diesbezüglich Anhang Ziff. 1; erneut geändert durch GRB vom 26. 6. 2013 (wirksam seit 12. 8. 2013; Geschäftsnr. 13.0334); erneut geändert durch GRB vom
+22. 10. 2014 (wirksam seit 18. 8. 2014; publiziert am 29. 10. 2014; Geschäftsnr. 14.0386).
+269)
+§ 94 Abs. 2 in der Fassung von § 44 lit. l des Personalgesetzes vom 17. 11. 1999
+(wirksam seit 1. 7. 2000, SG 162.100); Abs. 2 Satz 2 in der Fassung von Abschnitt V des GRB vom 20. 2. 2008, angenommen in der Volksabstimmung vom
+1. 6. 2008 (wirksam seit 10. 8. 2009 für Orientierungs- und Weiterbildungsschule,
+für Kindergärten und Primarschule seit 15. 8. 2011; Ratschlag Nr. 05.2062.01,
+Kommissionsbericht Nr. 05.2062.02); Abschn. II dieses GRB enthält eine Übergangsbestimmung. Siehe diesbezüglich Anhang Ziff. 1; erneut geändert durch
+GRB vom 26. 6. 2013 (wirksam seit 12. 8. 2013; Geschäftsnr. 13.0334).
+270)
+§ 94 Abs. Abs. 3 aufgehoben durch GRB vom 14. 1. 2009 (wirksam seit
+10. 8. 2009; Ratschlag Nr. 08.1828.01).
+)
+271
+§ 94 Abs. 4 in der Fassung des GRB vom 19. 5. 2010 (wirksam seit 8. 8. 2010;
+Ratschlag Nr. 09.2064.01/10.0413.01, Kommissionsbericht
+Nr. 09.2064.02/10.0413.02). Für die Schuljahre 2009/2010 und 2010/2011 lautet
+§ 94 für die Kindergärten und Primarschulen der Stadt Basel wie folgt: Siehe diesbezüglich Anhang Ziff. 6; erneut geändert durch GRB vom 26. 6. 2013 (wirksam
+seit 12. 8. 2013; Geschäftsnr. 13.0334); erneut geändert durch GRB vom
+22. 10. 2014 (wirksam seit 18. 8. 2014; publiziert am 29. 10. 2014; Geschäftsnr. 14.0386).
+272)
+§ 95 in der Fassung von § 44 lit. l des Personalgesetzes vom 17. 11. 1999 (wirksam seit 1. 7. 2000, SG 162.100); Übergangsbestimmung: Siehe Anhang Ziff. 1.
+
+41
+
+410.100
+
+Schulen
+
+3. … 273)
+§ 96 274)
 Kann ein freigewordenes oder neugeschaffenes Unterrichtspensum nicht
 sofort durch eine Lehrperson besetzt werden, welche über eine für die
 betreffende Schulstufe erforderliche Lehrberechtigung verfügt, so stellt die
 Schulleitung befristet eine Aushilfe an.
 1
 
-§ 97 274)
+§ 97 275)
 Müsste wegen Erkrankung der Lehrerin oder des Lehrers oder aus anderen
 Gründen der Unterricht voraussichtlich eingestellt werden, so stellt die
 Schulleitung befristet eine Stellvertreterin oder einen Stellvertreter an.
@@ -2677,25 +2685,41 @@ Die Vertretung darf nur aus zwingenden Gründen länger als zwei Jahre
 dauern.
 1
 
-270)
+3a. Fachpersonen 276)
+§ 97bis 277)
+Anstellungsbehörde für die Fachpersonen Logopädie, Psychomotorik,
+Unterrichtsassistenz, Mediothek und die Leitung Tagesstrukturen ist die
+Schulleitung, für die Mitarbeitenden der Tagesstrukturen die Leitung Tagesstrukturen.
+2
+Die unbefristeten Anstellungen der Fachpersonen sind in der Volksschule
+von der Volksschulleitung und in den weiterführenden Schulen von der
+Schulkommission zu genehmigen. 278)
+3
+Massnahmen gemäss §§ 24 und 25 des Personalgesetzes sowie die Beendigung des Arbeitsverhältnisses gemäss §§ 30 Abs. 2, 32 und 33 des Personalgesetzes unterliegen in der Volksschule der Genehmigung durch die
+Volksschulleitung und in den weiterführenden Schulen der Genehmigung
+durch die Präsidentin oder den Präsidenten der Schulkommission. 279)
+1
 
-§ 94 Abs. 4 in der Fassung des GRB vom 19. 5. 2010 (wirksam seit 8. 8. 2010;
-Ratschlag Nr. 09.2064.01/10.0413.01, Kommissionsbericht
-Nr. 09.2064.02/10.0413.02). Für die Schuljahre 2009/2010 und 2010/2011 lautet
-§ 94 für die Kindergärten und Primarschulen der Stadt Basel wie folgt: Siehe diesbezüglich Anhang Ziff. 6; erneut geändert durch GRB vom 26. 6. 2013 (wirksam
-seit 12. 8. 2013; Geschäftsnr. 13.0334); erneut geändert durch GRB vom
-22. 10. 2014 (wirksam seit 18. 8. 2014; publiziert am 29. 10. 2014; Geschäftsnr. 14.0386).
-271)
-§ 95 in der Fassung von § 44 lit. l des Personalgesetzes vom 17. 11. 1999 (wirksam seit 1. 7. 2000, SG 162.100); Übergangsbestimmung: Siehe Anhang Ziff. 1.
-272)
-Titel 3 aufgehoben durch GRB vom 26. 6. 2013 (wirksam seit 12. 8. 2013; Geschäftsnr. 13.0334).
 273)
+
+Titel 3 aufgehoben durch GRB vom 26. 6. 2013 (wirksam seit 12. 8. 2013; Geschäftsnr. 13.0334).
 § 96 in der Fassung des GRB vom 9. 5. 2001 (wirksam seit 1. 8. 2001); Titel in
 der Fassung von § 44 lit. l des Personalgesetzes vom 17. 11. 1999 (wirksam seit
 1. 7. 2001, SG 162.100); geändert durch GRB vom 26. 6. 2013 (wirksam seit
 12. 8. 2013; Geschäftsnr. 13.0334).
-274)
+275)
 § 97 in der Fassung von § 44 lit. l des Personalgesetzes vom 17. 11. 1999 (wirksam seit 1. 7. 2000, SG 162.100); Übergangsbestimmung: Siehe Anhang Ziff. 1.
+276)
+Titel 3a eingefügt durch GRB vom 26. 6. 2013 (wirksam seit 12. 8. 2013; Geschäftsnr. 13.0334).
+277)
+§ 97bis eingefügt durch GRB vom 26. 6. 2013 (wirksam seit 12. 8. 2013; Geschäftsnr. 13.0334).
+278)
+§ 97bis Abs. 2 geändert durch GRB vom 22. 10. 2014 (wirksam seit 18. 8. 2014;
+publiziert am 29. 10. 2014; Geschäftsnr. 14.0386).
+279)
+§ 97bis Abs. 3 geändert durch GRB vom 22. 10. 2014 (wirksam seit 18. 8. 2014;
+publiziert am 29. 10. 2014; Geschäftsnr. 14.0386).
+274)
 
 42
 
@@ -2703,51 +2727,38 @@ Schulgesetz
 
 410.100
 
-3a. Fachpersonen 275)
-§ 97bis 276)
-Anstellungsbehörde für die Fachpersonen Logopädie, Psychomotorik,
-Unterrichtsassistenz, Mediothek und die Leitung Tagesstrukturen ist die
-Schulleitung, für die Mitarbeitenden der Tagesstrukturen die Leitung Tagesstrukturen.
-2
-Die unbefristeten Anstellungen der Fachpersonen sind in der Volksschule
-von der Volksschulleitung und in den weiterführenden Schulen von der
-Schulkommission zu genehmigen. 277)
-3
-Massnahmen gemäss §§ 24 und 25 des Personalgesetzes sowie die Beendigung des Arbeitsverhältnisses gemäss §§ 30 Abs. 2, 32 und 33 des Personalgesetzes unterliegen in der Volksschule der Genehmigung durch die
-Volksschulleitung und in den weiterführenden Schulen der Genehmigung
-durch die Präsidentin oder den Präsidenten der Schulkommission. 278)
-4
 Das zuständige Departement hat das Recht, die an einer Schule angestellten Fachpersonen unter Belassung ihrer Besoldung ganz oder teilweise an
-eine andere Schule zu versetzen. Für Versetzungen innerhalb der Volksschule ist die Volksschulleitung, für Versetzungen innerhalb der weiterführenden Schulen die Leitung Mittelschulen und Berufsbildung zuständig. 279)
-1
+eine andere Schule zu versetzen. Für Versetzungen innerhalb der Volksschule ist die Volksschulleitung, für Versetzungen innerhalb der weiterführenden Schulen die Leitung Mittelschulen und Berufsbildung zuständig. 280)
+4
 
-4. Volksschulleitung und Leitung Mittelschulen und Berufsbildung 280)
-§ 97a 281)
+4. Volksschulleitung und Leitung Mittelschulen und Berufsbildung 281)
+§ 97a 282)
 Anstellungsbehörde für die Leiterin oder den Leiter der Volksschulen
 sowie der Mittelschulen und Berufsbildung ist die Departementsvorsteherin
 oder der Departementsvorsteher.
 1
 
-275)
+5. Schulleitungen für die Standorte der Volksschule 283)
+§ 97b 284)
+Anstellungsbehörde für die Schulleitungen der Volksschule ist die Volksschulleitung. Der Vorstand der Schulkonferenz sowie die Präsidentin bzw.
+der Präsident des Schulrats sind vor der Anstellung anzuhören. Sie unterstehen – als an der Anstellung Beteiligte – der Schweigepflicht.
+1
 
-Titel 3a eingefügt durch GRB vom 26. 6. 2013 (wirksam seit 12. 8. 2013; Geschäftsnr. 13.0334).
-§ 97bis eingefügt durch GRB vom 26. 6. 2013 (wirksam seit 12. 8. 2013; Geschäftsnr. 13.0334).
-277)
-§ 97bis Abs. 2 geändert durch GRB vom 22. 10. 2014 (wirksam seit 18. 8. 2014;
-publiziert am 29. 10. 2014; Geschäftsnr. 14.0386).
-278)
-§ 97bis Abs. 3 geändert durch GRB vom 22. 10. 2014 (wirksam seit 18. 8. 2014;
-publiziert am 29. 10. 2014; Geschäftsnr. 14.0386).
-279)
+280)
+
 § 97bis Abs. 4 geändert durch GRB vom 22. 10. 2014 (wirksam seit 18. 8. 2014;
 publiziert am 29. 10. 2014; Geschäftsnr. 14.0386).
-280)
+281)
 Titel 4. geändert durch GRB vom 22. 10. 2014 (wirksam seit 18. 8. 2014; publiziert am 29. 10. 2014; Geschäftsnr. 14.0386).
-)
-281
+282)
 § 97 a in der Fassung des GRB vom 22. 10. 2014 (wirksam seit 18. 8. 2014;
 publiziert am 29. 10. 2014; Geschäftsnr. 14.0386).
-276)
+283)
+Titel 5 geändert durch GRB vom 26. 6. 2013 (wirksam seit 12. 8. 2013; Geschäftsnr. 13.0334).
+)
+284
+§ 97b samt Titel in der Fassung des GRB vom 14. 1. 2009 (wirksam seit
+10. 8. 2009; Ratschlag Nr. 08.1828.01).
 
 43
 
@@ -2755,27 +2766,21 @@ publiziert am 29. 10. 2014; Geschäftsnr. 14.0386).
 
 Schulen
 
-5. Schulleitungen für die Standorte der Volksschule 282)
-§ 97b 283)
-Anstellungsbehörde für die Schulleitungen der Volksschule ist die Volksschulleitung. Der Vorstand der Schulkonferenz sowie die Präsidentin bzw.
-der Präsident des Schulrats sind vor der Anstellung anzuhören. Sie unterstehen – als an der Anstellung Beteiligte – der Schweigepflicht.
-1
-
 6. Schulleitungen für die Schulstandorte der Mittelschulen, der
-Wirtschaftsmittelschule und des Zentrums für Brückenangebote 284)
-§ 98 285)
+Wirtschaftsmittelschule und des Zentrums für Brückenangebote 285)
+§ 98 286)
 
-Rektorinnen und Rektoren 286)
+Rektorinnen und Rektoren 287)
 
 Anstellungsbehörde für die Rektorinnen und Rektoren ist die Leitung
 Mittelschulen und Berufsbildung. Der Vorstand der Schulkonferenz und die
 Präsidentin bzw. der Präsident der Schulkommission sind vor der Anstellung anzuhören. Die Anstellung unterliegt der Genehmigung der Departementsvorsteherin bzw. des Departementsvorstehers. Die Vorstandsmitglieder der Schulkonferenz und die Präsidentin bzw. der Präsident der Schulkommission unterstehen – als an der Anstellung Beteiligte – der Schweigepflicht.
 1
 
-7. … 287)
-§ 99 288)
+7. … 288)
+§ 99 289)
 
-Konrektorinnen und Konrektoren 289)
+Konrektorinnen und Konrektoren 290)
 
 Anstellungsbehörde für Konrektorinnen und Konrektoren ist – nach Genehmigung der vorgeschlagenen Person durch die Schulkommission – die
 Rektorin oder der Rektor. Wo sich mehrere Rektorinnen oder Rektoren ein
@@ -2783,38 +2788,7 @@ Rektorat teilen, hat die Anstellung einstimmig zu erfolgen. Bei Uneinigkeit
 entscheidet die Schulkommission.
 1
 
-282)
-
-Titel 5 geändert durch GRB vom 26. 6. 2013 (wirksam seit 12. 8. 2013; Geschäftsnr. 13.0334).
-283)
-§ 97b samt Titel in der Fassung des GRB vom 14. 1. 2009 (wirksam seit
-10. 8. 2009; Ratschlag Nr. 08.1828.01).
-284)
-Titel 6 geändert durch GRB vom 22. 10. 2014 (wirksam seit 18. 8. 2014; Geschäftsnr. 14.0386, publiziert am 29. 10. 2014).
-285)
-§ 98 in der Fassung des GRB vom 14. 1. 2009 (wirksam seit 10. 8. 2009; Ratschlag Nr. 08.1828.01) geändert durch GRB vom 19. 5. 2010 (wirksam seit
-8. 8. 2010; Ratschlag Nr.
-09.2064.01/10.0413.01,
-Kommissionsbericht
-Nr. 09.2064.02/10.0413.02).
-286)
-Titel eingefügt durch GRB vom 26. 6. 2013 (wirksam seit 12. 8. 2013; Geschäftsnr. 13.0334); erneut geändert durch GRB vom 22. 10. 2014 (wirksam seit
-18. 8. 2014; publiziert am 29. 10. 2014; Geschäftsnr. 14.0386).
-287)
-Titel 7 aufgehoben durch GRB vom 26. 6. 2013 (wirksam seit 12. 8. 2013; Geschäftsnr. 13.0334).
-288)
-§ 99 in der Fassung von § 44 lit. l des Personalgesetzes vom 17. 11. 1999 (wirksam seit 1. 7. 2000, SG 162.100); Übergangsbestimmung: Siehe Anhang, Ziff. 1.
-)
-289
-Titel eingefügt durch GRB vom 26. 6. 2013 (wirksam seit 12. 8. 2013; Geschäftsnr. 13.0334).
-
-44
-
-410.100
-
-Schulgesetz
-
-§ 100 290)
+§ 100 291)
 
 Jahresarbeitszeit
 
@@ -2824,23 +2798,52 @@ Für Lehrpersonen, die nach den vom Erziehungsrat erlassenen Stundentafeln unter
 Bestimmungen über die Pflichtlektionen nach § 101.
 1
 
-§ 101 291)
+285)
+
+Titel 6 geändert durch GRB vom 22. 10. 2014 (wirksam seit 18. 8. 2014; Geschäftsnr. 14.0386, publiziert am 29. 10. 2014).
+286)
+§ 98 in der Fassung des GRB vom 14. 1. 2009 (wirksam seit 10. 8. 2009; Ratschlag Nr. 08.1828.01) geändert durch GRB vom 19. 5. 2010 (wirksam seit
+8. 8. 2010; Ratschlag Nr.
+09.2064.01/10.0413.01,
+Kommissionsbericht
+Nr. 09.2064.02/10.0413.02).
+287)
+Titel eingefügt durch GRB vom 26. 6. 2013 (wirksam seit 12. 8. 2013; Geschäftsnr. 13.0334); erneut geändert durch GRB vom 22. 10. 2014 (wirksam seit
+18. 8. 2014; publiziert am 29. 10. 2014; Geschäftsnr. 14.0386).
+288)
+Titel 7 aufgehoben durch GRB vom 26. 6. 2013 (wirksam seit 12. 8. 2013; Geschäftsnr. 13.0334).
+289)
+§ 99 in der Fassung von § 44 lit. l des Personalgesetzes vom 17. 11. 1999 (wirksam seit 1. 7. 2000, SG 162.100); Übergangsbestimmung: Siehe Anhang, Ziff. 1.
+290)
+Titel eingefügt durch GRB vom 26. 6. 2013 (wirksam seit 12. 8. 2013; Geschäftsnr. 13.0334).
+)
+291
+§ 100 in der Fassung des GRB vom 22. 10. 2014 (wirksam seit 18. 8. 2014;
+publiziert am 29. 10. 2014; Geschäftsnr. 14.0386).
+
+44
+
+410.100
+
+Schulgesetz
+
+§ 101 292)
 
 Pflichtlektionen
 
 Die wöchentlichen Pflichtlektionenzahlen der Lehrpersonen betragen je
-nach Unterrichtsstufe und -art (Fach): 292)
+nach Unterrichtsstufe und -art (Fach): 293)
 1.
 Kindergärten
 32 Lekt.
 2.
 Primarschulen
 28 Lekt.
-2.1. 293)
+2.1. 294)
 3.
-4. 294) Sekundarschule
+4. 295) Sekundarschule
 25 Lekt.
-4.1. 295) Zentrum für Brückenangebote
+4.1. 296) Zentrum für Brückenangebote
 25 Lekt.
 5.
 Gymnasien und Fachmaturitätsschule
@@ -2862,38 +2865,47 @@ Bürokommunikation
 7.
 Allgemeine Gewerbeschule Basel, Berufsfachschule Basel, Schule für Gestaltung Basel
 25 Lekt.
-7.1. 296) Berufsmaturitätsschulen (inkl. Wirtschaftsmittelschule)
+7.1. 297) Berufsmaturitätsschulen (inkl. Wirtschaftsmittelschule)
 21 Lekt.
 2
-Die Pflichtlektionenzahl der Lehrpersonen der sonderschulischen Spezialangebote richtet sich nach der Stufe, an der unterrichtet wird. 297)
+Die Pflichtlektionenzahl der Lehrpersonen der sonderschulischen Spezialangebote richtet sich nach der Stufe, an der unterrichtet wird. 298)
+3
+Die Pflichtlektionenzahl von Lehrpersonen, deren Pensen aus Unterricht
+mit verschiedenen Pflichtlektionenansätzen zusammengesetzt sind, wird so
+festgesetzt, dass die grösstmögliche Annäherung an den Beschäftigungsgrad 100% entsteht. Dieser darf jedoch nicht überschritten werden. 299)
+4
+Pflichtlektionen beziehen sich auf die vom Erziehungsrat erlassenen
+Stundentafeln. Eine Pflichtlektion entspricht einem Zeitwert von 45 Minuten. Zur Pflichtlektion gehört nebst dem Unterricht die entsprechende Vorund Nachbereitung. 300)
 1
 
-290)
-
-§ 100 in der Fassung des GRB vom 22. 10. 2014 (wirksam seit 18. 8. 2014;
-publiziert am 29. 10. 2014; Geschäftsnr. 14.0386).
-291)
-§ 101 in der Fassung des GRB vom 19. 5. 2010 (wirksam seit 15. 8. 2011; Geschäftsnr. 09.2064/10.0413).
 292)
+
+§ 101 in der Fassung des GRB vom 19. 5. 2010 (wirksam seit 15. 8. 2011; Geschäftsnr. 09.2064/10.0413).
 § 101 Abs. 1 in der Fassung des GRB vom 19. 5. 2010 (wirksam seit 15. 8. 2011;
 Geschäftsnr. 09.2064/10.0413).
-293)
+294)
 § 101 Abs. 1 Ziff. 2.1. aufgehoben durch GRB vom 19. 5. 2010 (wirksam seit
 12. 8. 2013; Geschäftsnr. 09.2064/10.0413).
-294)
+295)
 § 101 Abs. 1 lit. 4 geändert durch GRB vom 19. 5. 2010 (wirksam seit
 17. 8. 2015; Geschäftsnr. 09.2064/10.0413) unter der Massgabe, dass für die Lehrpersonen der WBS § 101 Abs. 1 Ziff. 4 bis zum Ende des Schuljahres 2016/17
 gültig bleibt.
-295)
+296)
 § 101 Abs. 1 Ziff. 4.1 geändert durch GRB vom 26. 6. 2013 (wirksam seit
 1. 8. 2013; Geschäftsnr. 13.0334).
-296)
+297)
 § 101 Abs. 1 Ziff. 7.1 geändert durch GRB vom 26. 6. 2013 (wirksam seit
 1. 8. 2013; Geschäftsnr. 13.0334).
-297)
+298)
 § 101 Abs. 2 eingefügt durch GRB vom 19. 5. 2010 (wirksam seit 15. 8. 2011;
 Geschäftsnr. 09.2064/10.0413). Dadurch wurden die bisherigen Abs. 2 bis 4 zu
 Abs. 3 bis 5.
+299)
+§ 101 Abs. 3 (vormals Abs. 2) in der Fassung des GRB vom 19. 5. 2010 (wirksam seit 15. 8. 2011; Geschäftsnr. 09.2064/10.0413).
+)
+300
+§ 101 Abs. 4 (vormals Absatz 3) in der Fassung des GRB vom 13. 4. 2016 (wirksam seit 18. 8. 2014; publiziert am 29. 10. 2014; Geschäftsnr. 14.0386).
+293)
 
 45
 
@@ -2901,69 +2913,75 @@ Abs. 3 bis 5.
 
 Schulen
 
-Die Pflichtlektionenzahl von Lehrpersonen, deren Pensen aus Unterricht
-mit verschiedenen Pflichtlektionenansätzen zusammengesetzt sind, wird so
-festgesetzt, dass die grösstmögliche Annäherung an den Beschäftigungsgrad 100% entsteht. Dieser darf jedoch nicht überschritten werden. 298)
-4
-Pflichtlektionen beziehen sich auf die vom Erziehungsrat erlassenen
-Stundentafeln. Eine Pflichtlektion entspricht einem Zeitwert von 45 Minuten. Zur Pflichtlektion gehört nebst dem Unterricht die entsprechende Vorund Nachbereitung. 299)
-5
 Im Schuljahr, das der Vollendung des 57. Altersjahres folgt, ermässigen
 sich die Pflichtlektionenzahlen sämtlicher Kategorien um je zwei Lektionen
 bei einem Beschäftigungsgrad von 100%, und um eine Lektion bei einem
-Beschäftigungsgrad ab 50%. 300)
+Beschäftigungsgrad ab 50%. 301)
 6
 Die Schulleitung kann einer Lehrperson nach Vollendung des 57. Altersjahres einen bezahlten Urlaub im Umfang von einem Semester bewilligen,
 sofern es die schulorganisatorischen Möglichkeiten zulassen. Wenn der
 Urlaub bezogen wird, entfällt die Ermässigung der Pflichtlektionenzahl
-nach Abs. 5. 301)
-3
+nach Abs. 5. 302)
+5
 
-§ 102 302)
+§ 102 303)
 
 Besoldungs- und Dienstverhältnisse
 
-§ 103 303)
+§ 103 304)
 
 Disziplinarwesen
 
-§ 104 304)
+§ 104 305)
 
 Nebenbeschäftigung
 
-§ 105 305)
+§ 105 306)
 
 Rücktritt, Pensionierung
 
-§ 106 306)
-§ 107 307)
-
-298)
+§ 106 307)
+§ 107 308)
 
 Nachgenuss
 
-§ 101 Abs. 3 (vormals Abs. 2) in der Fassung des GRB vom 19. 5. 2010 (wirksam seit 15. 8. 2011; Geschäftsnr. 09.2064/10.0413).
-299)
-§ 101 Abs. 4 (vormals Absatz 3) in der Fassung des GRB vom 13. 4. 2016 (wirksam seit 18. 8. 2014; publiziert am 29. 10. 2014; Geschäftsnr. 14.0386).
-300)
+§ 108 309)
+
+Fürsorge bei Unfall und Krankheit
+
+§ 109 310)
+
+Haftpflicht
+
+§ 110 311)
+
+Zentrale Kasse für Stellvertretungen
+
+301)
+
 § 101 Abs. 5 in der Fassung des GRB vom 13. 4. 2016 (wirksam seit 1. 1. 2016;
 Geschäftsnr. 15.1315).
-301)
+302)
 § 101 Abs. 6 in der Fassung des GRB vom 13. 4. 2016 (wirksam seit 1. 1. 2016;
 Geschäftsnr. 15.1315).
-302)
-§ 102 ist heute ohne Bedeutung.
 303)
-§ 103 aufgehoben durch § 44 lit. l des Personalgesetzes vom 17. 11. 1999 (wirksam seit 1. 7. 2000, SG 162.100).
+§ 102 ist heute ohne Bedeutung.
 304)
-§ 104 aufgehoben durch § 44 lit. l des Personalgesetzes vom 17. 11. 1999 (wirksam seit 1. 7. 2000, SG 162.100).
+§ 103 aufgehoben durch § 44 lit. l des Personalgesetzes vom 17. 11. 1999 (wirksam seit 1. 7. 2000, SG 162.100).
 305)
-§ 105 aufgehoben durch § 44 lit. l des Personalgesetzes vom 17. 11. 1999 (wirksam seit 1. 7. 2000, SG 162.100).
-306)
-§ 106 aufgehoben durch § 44 lit. l des Personalgesetzes vom 17. 11. 1999 (wirksam seit 1. 7. 2000, SG 162.100).
+§ 104 aufgehoben durch § 44 lit. l des Personalgesetzes vom 17. 11. 1999 (wirksam seit 1. 7. 2000, SG 162.100).
 )
-307
+306
+§ 105 aufgehoben durch § 44 lit. l des Personalgesetzes vom 17. 11. 1999 (wirksam seit 1. 7. 2000, SG 162.100).
+307)
+§ 106 aufgehoben durch § 44 lit. l des Personalgesetzes vom 17. 11. 1999 (wirksam seit 1. 7. 2000, SG 162.100).
+308)
 § 107 aufgehoben durch § 44 lit. l des Personalgesetzes vom 17. 11. 1999 (wirksam seit 1. 7. 2000, SG 162.100).
+309)
+§ 108 aufgehoben durch § 44 lit. l des Personalgesetzes vom 17. 11. 1999 (wirksam seit 1. 7. 2000, SG 162.100).
+)
+310
+§ 109 aufgehoben durch § 44 lit. l des Personalgesetzes vom 17. 11. 1999 (wirksam seit 1. 7. 2000, SG 162.100).
 
 46
 
@@ -2971,72 +2989,74 @@ Geschäftsnr. 15.1315).
 
 Schulgesetz
 
-§ 108 308)
-
-Fürsorge bei Unfall und Krankheit
-
-§ 109 309)
-
-Haftpflicht
-
-§ 110 310)
-
-Zentrale Kasse für Stellvertretungen
-
 § 111
 
-Reiseentschädigung, Studienbeiträge 311)
+Reiseentschädigung, Studienbeiträge 312)
 
 Schulleitungsmitglieder, Lehr- und Fachpersonen der vom Kanton geführten Schulen, welche in Dienstangelegenheiten Reisen unternehmen müssen,
-haben Anspruch auf Vergütung der ihnen erwachsenden Auslagen entsprechend der vom Regierungsrat erlassenen Verordnung. 312)
+haben Anspruch auf Vergütung der ihnen erwachsenden Auslagen entsprechend der vom Regierungsrat erlassenen Verordnung. 313)
 2
 Zum Besuche von Kursen oder zur Weiterbildung können besondere
 Staatsbeiträge und Entschädigungen im Rahmen der jährlich bewilligten
-Kredite ausgerichtet werden. 313)
+Kredite ausgerichtet werden. 314)
 1
 
 § 112
 
-Urlaub 314)
+Urlaub 315)
 
 Urlaub von Lehr- und Fachpersonen sowie von Mitarbeitenden der Tagesstrukturen wird durch die Anstellungsbehörde bewilligt und der Volksschulleitung bzw. der Schulkommission zur Kenntnis gebracht. Gesuche
-um bezahlten Urlaub für schulübergreifende Aufgaben sind vom Erziehungsdepartement zu genehmigen. 315)
+um bezahlten Urlaub für schulübergreifende Aufgaben sind vom Erziehungsdepartement zu genehmigen. 316)
 2
-… 316)
+… 317)
 1
 
-308)
+V. Konferenzen 318)
+§ 113 319)
 
-§ 108 aufgehoben durch § 44 lit. l des Personalgesetzes vom 17. 11. 1999 (wirksam seit 1. 7. 2000, SG 162.100).
-309)
-§ 109 aufgehoben durch § 44 lit. l des Personalgesetzes vom 17. 11. 1999 (wirksam seit 1. 7. 2000, SG 162.100).
-310)
+Art der Konferenzen
+
+In den Volksschulen und den weiterführenden Schulen sind als periodische Konferenzen vorgesehen:
+1.
+Schulkonferenzen
+1
+
+311)
+
 § 110 aufgehoben durch Abschn. II des GRB vom 20. 2. 2008, angenommen in
 der Volksabstimmung vom 1. 6. 2008 (wirksam seit 11. 8. 2008; Ratschlag
 Nr. 05.2062.01, Kommissionsbericht Nr. 05.2062.02).
-311)
+312)
 § 111 Titel in der Fassung von § 44 lit. l des Personalgesetzes vom 17. 11. 1999
 (wirksam seit 1. 7. 2000, SG 162.100).
-312)
+313)
 § 111 Abs. 1 geändert durch GRB vom 26. 6. 2013 (wirksam seit 12. 8. 2013;
 Geschäftsnr. 13.0334).
-313)
+314)
 § 111 Abs. 2 in der Fassung von § 23 Ziff. 2 des Staatsbeitragsgesetzes vom
 11. 12. 2013 (wirksam seit 26. 1. 2014; Geschäftsnr. 11.1792).
-314)
+)
+315
 § 112 Titel in der Fassung von § 44 lit. l des Personalgesetzes vom 17. 11. 1999
 (wirksam seit 1. 7. 2000, SG 162.100).
-315)
+316)
 § 112 Abs. 1 in der Fassung von Abschn. V des GRB vom 20. 2. 2008 angenommen in der Volksabstimmung vom 1. 6. 2008 (wirksam seit 10. 8. 2009 für die
 Orientierungs- und Weiterbildungsschule, für Kindergärten und Primarschule seit
 15. 8. 2011; Ratschlag Nr. 05.2062.01, Kommissionsbericht Nr. 05.2062.02); geändert durch GRB vom 19. 5. 2010 (wirksam seit 8. 8. 2010; Ratschlag
 Nr. 09.2064.01/10.0413.01, Kommissionsbericht Nr. 09.2064.02/ 10.0413.02);
 erneut geändert durch GRB vom 22. 10. 2014 (wirksam seit 18. 8. 2014; publiziert
 am 29. 10. 2014; Geschäftsnr. 14.0386).
-316)
+317)
 § 112 Abs. 2 aufgehoben durch GRB vom 19. 5. 2010 (wirksam seit 8. 8. 2010;
 Ratschlag Nr. 09.2064.01/10.0413.01, Kommissionsbericht
 Nr. 09.2064.02/10.0413.02).
+318)
+Abschnittstitel V in der Fassung von § 44 lit. l des Personalgesetzes vom
+17. 11. 1999 (wirksam seit 1. 7. 2000, SG 162.100); geändert durch GRB vom
+26. 6. 2013 (wirksam seit 12. 8. 2013; Geschäftsnr. 13.0334).
+319)
+§ 113 in der Fassung des GRB vom 22. 10. 2014 (wirksam seit 18. 8. 2014;
+publiziert am 29. 10. 2014; Geschäftsnr. 14.0386).
 
 47
 
@@ -3044,14 +3064,6 @@ Nr. 09.2064.02/10.0413.02).
 
 Schulen
 
-V. Konferenzen 317)
-§ 113 318)
-
-Art der Konferenzen
-
-In den Volksschulen und den weiterführenden Schulen sind als periodische Konferenzen vorgesehen:
-1.
-Schulkonferenzen
 2.
 Fachgruppen
 3.
@@ -3060,9 +3072,7 @@ Kantonale Fachkonferenzen
 Der Besuch der Konferenzen ist für ihre Mitglieder obligatorisch.
 3
 …
-1
-
-§ 114 319)
+§ 114 320)
 
 Aufgabe der Konferenzen
 
@@ -3082,52 +3092,19 @@ wichtige sie betreffende Fragen einzubeziehen.
 Die Konferenzen können Anträge an ihre Schulleitung, an die Volksschulleitung und die Leitung Mittelschulen und Berufsbildung stellen.
 1
 
-§ 115 320)
+§ 115 321)
 
 Leitung der Konferenzen
 
-§ 116 321)
+§ 116 322)
 § 117
 
-Schulkonferenzen 322)
+Schulkonferenzen 323)
 
-Mitglieder der Schulkonferenz sind alle an der betreffenden Schule angestellten Lehr- und Fachpersonen sowie die Schulleitung. 323)
-1
-
-317)
-
-Abschnittstitel V in der Fassung von § 44 lit. l des Personalgesetzes vom
-17. 11. 1999 (wirksam seit 1. 7. 2000, SG 162.100); geändert durch GRB vom
-26. 6. 2013 (wirksam seit 12. 8. 2013; Geschäftsnr. 13.0334).
-318)
-§ 113 in der Fassung des GRB vom 22. 10. 2014 (wirksam seit 18. 8. 2014;
-publiziert am 29. 10. 2014; Geschäftsnr. 14.0386).
-)
-319
-§ 114 in der Fassung des GRB vom 22. 10. 2014 (wirksam seit 18. 8. 2014;
-publiziert am 29. 10. 2014; Geschäftsnr. 14.0386).
-320)
-§ 115 aufgehoben durch GRB vom 22. 10. 2014 (wirksam seit 18. 8. 2014;
-publiziert am 29. 10. 2014; Geschäftsnr. 14.0386).
-321)
-§ 116 aufgehoben durch GRB vom 22. 10. 2014 (wirksam seit 18. 8. 2014;
-publiziert am 29. 10. 2014; Geschäftsnr. 14.0386).
-322)
-§ 117 samt Titel in der Fassung des GRB vom 14. 1. 2009 (wirksam seit
-10. 8. 2009; Ratschlag Nr. 08.1828.01).
-)
-323
-§ 117 Abs. 1 geändert durch GRB vom 26. 6. 2013 (wirksam seit 12. 8. 2013;
-Geschäftsnr. 13.0334).
-
-48
-
-410.100
-
-Schulgesetz
-
+Mitglieder der Schulkonferenz sind alle an der betreffenden Schule angestellten Lehr- und Fachpersonen sowie die Schulleitung. 324)
+2
 Die Schulkonferenzen wählen aus ihrer Mitte in geheimer Abstimmung
-insbesondere: 324)
+insbesondere: 325)
 a)
 einen Vorstand mit einer oder mehreren Personen auf eine Amtsdauer von vier Jahren;
 b)
@@ -3135,20 +3112,52 @@ eine Vertretung und eine Ersatzvertretung in den Schulrat oder die
 Schulkommission ihrer Schulen.
 3
 Wählbar sind unbefristet angestellte Mitglieder der Schulkonferenz. In
-begründeten Fällen können auch befristet angestellte Lehr- und Fachpersonen gewählt werden. 325)
-4
+begründeten Fällen können auch befristet angestellte Lehr- und Fachpersonen gewählt werden. 326)
+1
+
+320)
+
+§ 114 in der Fassung des GRB vom 22. 10. 2014 (wirksam seit 18. 8. 2014;
+publiziert am 29. 10. 2014; Geschäftsnr. 14.0386).
+§ 115 aufgehoben durch GRB vom 22. 10. 2014 (wirksam seit 18. 8. 2014;
+publiziert am 29. 10. 2014; Geschäftsnr. 14.0386).
+)
+322
+§ 116 aufgehoben durch GRB vom 22. 10. 2014 (wirksam seit 18. 8. 2014;
+publiziert am 29. 10. 2014; Geschäftsnr. 14.0386).
+323)
+§ 117 samt Titel in der Fassung des GRB vom 14. 1. 2009 (wirksam seit
+10. 8. 2009; Ratschlag Nr. 08.1828.01).
+324)
+§ 117 Abs. 1 geändert durch GRB vom 26. 6. 2013 (wirksam seit 12. 8. 2013;
+Geschäftsnr. 13.0334).
+325)
+§ 117 Abs. 2 in der Fassung des GRB vom 22. 10. 2014 (wirksam seit
+18. 8. 2014; publiziert am 29. 10. 2014; Geschäftsnr. 14.0386).
+)
+326
+§ 117 Abs. 3 in der Fassung des GRB vom 22. 10. 2014 (wirksam seit
+18. 8. 2014; publiziert am 29. 10. 2014; Geschäftsnr. 14.0386).
+321)
+
+48
+
+410.100
+
+Schulgesetz
+
 Die Vertretung der Schulkonferenz kann nicht mehr als eine vollständige
 Amtsperiode als solche abgeordnet werden; nach vierjährigem Unterbruch
-ist dagegen eine frühere Vertretung wieder wählbar. 326)
-2
+ist dagegen eine frühere Vertretung wieder wählbar. 327)
+4
 
 § 118
 
-Versammlung 327)
+Versammlung 328)
 
 Die Schulkonferenzen versammeln sich jährlich wenigstens zweimal. Sie
-treten ausserdem zusammen: 328)
-1. 329) auf Anordnung der Schulleitung, der Schulräte, der Schulkommissionen oder des Erziehungsrates;
+treten ausserdem zusammen: 329)
+1. 330) auf Anordnung der Schulleitung, der Schulräte, der Schulkommissionen oder des Erziehungsrates;
 2.
 auf Anordnung des Vorstandes;
 3.
@@ -3156,39 +3165,53 @@ auf Verlangen von mindestens einem Fünftel der Mitglieder.
 2
 Die Konferenzen sollen ausserhalb der Schulzeit stattfinden.
 3
-In besonderen Fällen können mit Zustimmung der Departementsvorsteherin oder des Departementsvorstehers oder der zuständigen Stelle der Gemeinden Konferenzen auch während der Schulzeit abgehalten werden. 330)
+In besonderen Fällen können mit Zustimmung der Departementsvorsteherin oder des Departementsvorstehers oder der zuständigen Stelle der Gemeinden Konferenzen auch während der Schulzeit abgehalten werden. 331)
 4
-… 331)
+… 332)
 1
 
-324)
+§ 119 333)
 
-§ 117 Abs. 2 in der Fassung des GRB vom 22. 10. 2014 (wirksam seit
-18. 8. 2014; publiziert am 29. 10. 2014; Geschäftsnr. 14.0386).
-325)
-§ 117 Abs. 3 in der Fassung des GRB vom 22. 10. 2014 (wirksam seit
-18. 8. 2014; publiziert am 29. 10. 2014; Geschäftsnr. 14.0386).
-326)
+Schulstufenkonferenzen
+
+§ 120 334)
+
+Fachgruppen
+
+Mitglieder einer Fachgruppe sind die an der betreffenden Schule angestellten Lehrpersonen, die ein bestimmtes Fach unterrichten. Lehrpersonen, die
+mehrere Fächer unterrichten, müssen nur einer Fachgruppe angehören. Die
+Mitgliedschaft in der Fachgruppe ist in den Schulen der Primarstufe freiwillig.
+1
+
+327)
+
 § 117 Abs. 4 in der Fassung des GRB vom 14. 1. 2009 (wirksam seit 10. 8. 2009;
 Ratschlag Nr. 08.1828.01).
-327)
+328)
 § 118 Titel in der Fassung von Abschn. II des GRB vom 20. 2. 2008, angenommen in der Volksabstimmung vom 1. 6. 2008 (wirksam seit 11. 8. 2008; Ratschlag
 Nr. 05.2062.01, Kommissionsbericht Nr. 05.2062.02).
-328)
+329)
 § 118 Abs. 1 in der Fassung von Abschn. II des GRB vom 20. 2. 2008, angenommen in der Volksabstimmung vom 1. 6. 2008 (wirksam seit 11. 8. 2008; Ratschlag Nr. 05.2062.01, Kommissionsbericht Nr. 05.2062.02); erneut geändert
 durch GRB vom 14. 1. 2009 (wirksam seit 10. 8. 2009; Ratschlag Nr. 08.1828.01).
-329)
+330)
 § 118 Abs. 1 Ziff. 1 geändert durch GRB vom 14. 1. 2009 (wirksam seit 10. 8.
 2009; Ratschlag Nr. 08.1828.01).
-330)
+331)
 § 118 Abs. 3 geändert durch § 44 lit. l des Personalgesetzes vom 17. 11. 1999
 (wirksam seit 1. 7. 2000, SG 162.100); erneut geändert durch Abschn. II des GRB
 vom 20. 2. 2008, angenommen in der Volksabstimmung vom 1. 6. 2008 (wirksam
 seit 11. 8. 2008; Ratschlag Nr. 05.2062.01, Kommissionsbericht Nr. 05.2062.02;
 erneut geändert durch GRB vom 6. 6. 2007, angenommen in der Volksabstimmung
 vom 23. 9. 2007 (wirksam seit 1. 8. 2009; Ratschlag Nr. 06.1448.01, Kommissionsbericht Nr. 06.1448.02; Abschn. II dieses GRB enthält eine Übergangsbestimmung. Siehe diesbezüglich Anhang Ziff. 1.
-331)
+332)
 § 118 Abs. 4 aufgehoben durch Abschn. II des GRB vom 20. 2. 2008,, angenommen in der Volksabstimmung vom 1. 6. 2008 (wirksam seit 11. 8. 2008; Ratschlag Nr. 05.2062.01, Kommissionsbericht Nr. 05.2062.02).
+333)
+§ 119 aufgehoben durch GRB vom 19. Mai 2010 (wirksam seit 15. 8. 2011;
+Geschäftsnr. 10.0413).
+)
+334
+§ 120 in der Fassung des GRB vom 22. 10. 2014 (wirksam seit 18. 8. 2014;
+publiziert am 29. 10. 2014; Geschäftsnr. 14.0386).
 
 49
 
@@ -3196,18 +3219,6 @@ vom 23. 9. 2007 (wirksam seit 1. 8. 2009; Ratschlag Nr. 06.1448.01, Kommissionsb
 
 Schulen
 
-§ 119 332)
-
-Schulstufenkonferenzen
-
-§ 120 333)
-
-Fachgruppen
-
-Mitglieder einer Fachgruppe sind die an der betreffenden Schule angestellten Lehrpersonen, die ein bestimmtes Fach unterrichten. Lehrpersonen, die
-mehrere Fächer unterrichten, müssen nur einer Fachgruppe angehören. Die
-Mitgliedschaft in der Fachgruppe ist in den Schulen der Primarstufe freiwillig.
-2
 Die Schulleitung legt in Absprache mit den Lehrpersonen fest, welche
 Fachgruppen an ihrer Schule gebildet werden. Es können auch Fachbereichsgruppen, stufenbezogene oder standortübergreifende Fachgruppen
 gebildet werden.
@@ -3219,9 +3230,9 @@ Die Fachgruppen treffen sich mindestens einmal jährlich.
 5
 Für die entsprechenden Fachorganisationen der Fachpersonen gelten die
 Bestimmungen zu den Fachgruppen analog.
-1
+2
 
-§ 121 334)
+§ 121 335)
 
 Kantonale Fachkonferenzen
 
@@ -3242,26 +3253,27 @@ Für die entsprechenden Fachorganisationen der Fachpersonen gelten die
 Bestimmungen zu den kantonalen Fachkonferenzen analog.
 1
 
-VI. Kantonale Schulkonferenz 335)
-§ 122 336)
+VI. Kantonale Schulkonferenz 336)
+§ 122 337)
 Mitglieder der kantonalen Schulkonferenz sind die Mitglieder der Schulkonferenzen.
+2
+Mitglieder der Schulbehörden, pensionierte Schulleitungsmitglieder, Lehrund Fachpersonen sowie Lehr- und Fachpersonen, die von einer privaten
+Institution angestellt sind, können mit beratender Stimme an den Gesamtkonferenzen (§ 127) teilnehmen.
+3
+Der Besuch der Gesamtkonferenz kann vom Erziehungsdepartement je
+nach den Beratungsgegenständen für alle Mitglieder der kantonalen Schulkonferenz oder für die Mitglieder einzelner Schulkonferenzen obligatorisch
+erklärt werden.
 1
 
-332)
+335)
 
-§ 119 aufgehoben durch GRB vom 19. Mai 2010 (wirksam seit 15. 8. 2011;
-Geschäftsnr. 10.0413).
-333)
-§ 120 in der Fassung des GRB vom 22. 10. 2014 (wirksam seit 18. 8. 2014;
-publiziert am 29. 10. 2014; Geschäftsnr. 14.0386).
-334)
 § 121 in der Fassung des GRB vom 22. 10. 2014 (wirksam seit 18. 8. 2014;
 publiziert am 29. 10. 2014; Geschäftsnr. 14.0386).
-335)
 Titel VI geändert durch GRB vom 26. 6. 2013 (wirksam seit 12. 8. 2013; Geschäftsnr. 13.0334).
 )
-336
+337
 § 122 in der Fassung des GRB vom 26. 6. 2013 (wirksam seit 12. 8. 2013; Geschäftsnr. 13.0334).
+336)
 
 50
 
@@ -3269,22 +3281,14 @@ Titel VI geändert durch GRB vom 26. 6. 2013 (wirksam seit 12. 8. 2013; Geschäf
 
 Schulgesetz
 
-Mitglieder der Schulbehörden, pensionierte Schulleitungsmitglieder, Lehrund Fachpersonen sowie Lehr- und Fachpersonen, die von einer privaten
-Institution angestellt sind, können mit beratender Stimme an den Gesamtkonferenzen (§ 127) teilnehmen.
-3
-Der Besuch der Gesamtkonferenz kann vom Erziehungsdepartement je
-nach den Beratungsgegenständen für alle Mitglieder der kantonalen Schulkonferenz oder für die Mitglieder einzelner Schulkonferenzen obligatorisch
-erklärt werden.
-2
-
-§ 123 337)
+§ 123 338)
 Die kantonale Schulkonferenz behandelt Fragen der Erziehung und des
 Schulwesens, die ihr von den Schulbehörden zur Beratung zugewiesen
 worden sind oder deren Behandlung sie selbst, der leitende Ausschuss oder
 der Vorstand beschlossen hat.
 1
 
-§ 124 338)
+§ 124 339)
 
 Leitender Ausschuss
 
@@ -3311,30 +3315,13 @@ der an der Behandlung der vorliegenden Frage hauptsächlich interessierten
 Schulstufen sollen dabei möglichst gewahrt werden.
 1
 
-§ 125 339)
+§ 125 340)
 
 Vorstand
 
 Alle wichtigen, die Organisation mehrerer oder aller Schulen betreffenden
 Fragen werden dem Vorstand zur Begutachtung vorgelegt.
-1
-
-337)
-
-§ 123 in der Fassung des GRB vom 26. 6. 2013 (wirksam seit 12. 8. 2013; Geschäftsnr. 13.0334).
-§ 124 in der Fassung des GRB vom 26. 6. 2013 (wirksam seit 12. 8. 2013; Geschäftsnr. 13.0334).
-)
-339
-§ 125 in der Fassung von GRB vom 26. 6. 2013 (wirksam seit 12. 8. 2013;
-Geschäftsnr. 13.0334).
-338)
-
-51
-
-410.100
-
-Schulen
-
+2
 Der Vorstand setzt sich aus den Vertretungen der Schulkonferenzen zusammen.
 3
 Die Vertretung der einzelnen Schulkonferenz wird durch deren Vorstand
@@ -3343,13 +3330,28 @@ bestimmt.
 Der leitende Ausschuss kann höchstens fünf Schulkonferenzmitglieder als
 zusätzliche Mitglieder des Vorstands bestimmen, sofern einzelne Berufsgruppen, die den Schulkonferenzen angehören, im Vorstand nicht vertreten
 oder stark untervertreten sind.
-2
+1
 
-§ 126 340)
+§ 126 341)
 
 Lehrmittelkommission
 
-§ 127 341)
+338)
+
+§ 123 in der Fassung des GRB vom 26. 6. 2013 (wirksam seit 12. 8. 2013; Geschäftsnr. 13.0334).
+§ 124 in der Fassung des GRB vom 26. 6. 2013 (wirksam seit 12. 8. 2013; Geschäftsnr. 13.0334).
+)
+340
+§ 125 in der Fassung von GRB vom 26. 6. 2013 (wirksam seit 12. 8. 2013;
+Geschäftsnr. 13.0334).
+339)
+
+51
+
+410.100
+§ 127 342)
+
+Schulen
 
 Gesamtkonferenzen
 
@@ -3375,35 +3377,17 @@ Erziehungsdepartements eingestellt werden.
 
 § 128
 Das Erziehungsdepartement sorgt für ein passendes Versammlungslokal
-und bestreitet die ordentlichen Verwaltungskosten der kantonalen Schulkonferenz. 342)
+und bestreitet die ordentlichen Verwaltungskosten der kantonalen Schulkonferenz. 343)
 2
-... 343)
+... 344)
 1
 
-340)
-
-§ 126 aufgehoben durch GRB vom 19. 5. 2010 (wirksam seit 8. 8. 2010; Ratschlag Nr. 09.2064.01/10.0413.01, Kommissionsbericht
-Nr. 09.2064.02/10.0413.02).
-341)
-§ 127 in der Fassung des GRB vom 26. 6. 2013 (wirksam seit 12. 8. 2013; Geschäftsnr. 13.0334).
-342)
-§ 128 Abs. 1 geändert durch GRB vom 26. 6. 2013 (wirksam seit 12. 8. 2013;
-Geschäftsnr. 13.0334).
-343)
-§ 128 Abs. 2 aufgehoben durch GRB vom 16. 9. 1992 (wirksam seit 1. 1. 1993).
-
-52
-
-410.100
-
-Schulgesetz
-
-§ 129 344)
+§ 129 345)
 
 Geschäftsordnung
 
 VII. Privatschulen
-§ 130 345)
+§ 130 346)
 
 Bewilligung von Privatschulen
 
@@ -3415,7 +3399,31 @@ wollen, bedürfen dazu einer Bewilligung des zuständigen Departements.
 …
 1
 
-§ 131 346)
+341)
+
+§ 126 aufgehoben durch GRB vom 19. 5. 2010 (wirksam seit 8. 8. 2010; Ratschlag Nr. 09.2064.01/10.0413.01, Kommissionsbericht
+Nr. 09.2064.02/10.0413.02).
+342)
+§ 127 in der Fassung des GRB vom 26. 6. 2013 (wirksam seit 12. 8. 2013; Geschäftsnr. 13.0334).
+343)
+§ 128 Abs. 1 geändert durch GRB vom 26. 6. 2013 (wirksam seit 12. 8. 2013;
+Geschäftsnr. 13.0334).
+344)
+§ 128 Abs. 2 aufgehoben durch GRB vom 16. 9. 1992 (wirksam seit 1. 1. 1993).
+345)
+§ 129 aufgehoben durch GRB vom 19. 5. 2010 (wirksam seit 8. 8. 2010; Ratschlag Nr. 09.2064.01/10.0413.01, Kommissionsbericht
+Nr. 09.2064.02/10.0413.02).
+346)
+§ 130 in der Fassung des GRB vom 22. 10. 2014 (wirksam seit 18. 8. 2014;
+publiziert am 29. 10. 2014; Geschäftsnr. 14.0386).
+
+52
+
+410.100
+
+Schulgesetz
+
+§ 131 347)
 
 Voraussetzungen für die Bewilligung
 
@@ -3449,48 +3457,39 @@ g)
 Die Privatschule gewährleistet, dass für alle Schülerinnen und
 Schüler, die möglicherweise einen besonderen Bildungsbedarf haben, in ausreichender Form der Förderbedarf festgestellt wird. Sie
 werden dabei vom Kanton unterstützt.
+h)
+Die Privatschule gewährleistet, dass alle Schülerinnen und
+Schüler mit besonderem Bildungsbedarf Zugang zu Förderangeboten haben.348)
+i)
+Die Privatschule gewährleistet, dass die Lehr- und Fachpersonen
+geeignete Lehrmittel verwenden.
+j)
+Die Privatschule beschäftigt zur Mehrheit Lehrpersonen, die ein
+von der EDK anerkanntes Diplom oder einen ausländischen staatlichen oder einen privaten Abschluss haben, der dem staatlichen
+Diplom entspricht.
+k)
+Die Privatschule gewährleistet, dass ein Übertritt in inländische
+oder ausländische staatliche Schulen, in internationale Bildungsangebote oder in Ausbildungsgänge erreicht wird.
+l)
+Die Räumlichkeiten entsprechen den Mindestvorschriften des
+Kinder- und Jugendgesundheitsdiensts.
 1
 
-344)
+347)
 
-§ 129 aufgehoben durch GRB vom 19. 5. 2010 (wirksam seit 8. 8. 2010; Ratschlag Nr. 09.2064.01/10.0413.01, Kommissionsbericht
-Nr. 09.2064.02/10.0413.02).
-345)
-§ 130 in der Fassung des GRB vom 22. 10. 2014 (wirksam seit 18. 8. 2014;
-publiziert am 29. 10. 2014; Geschäftsnr. 14.0386).
-)
-346
 § 131 in der Fassung des GRB vom 22. 10. 2014 (wirksam seit 18. 8. 2014;
 publiziert am 29. 10. 2014; Geschäftsnr. 14.0386).
+)
+348
+§ 131 Abs. 1 lit. h in der Fassung des GRB vom 15. 3. 2017 (in Kraft seit
+14. 8. 2017, publiziert am 18. 3. 2017, Geschäftsnr. 16.1507).
 
 53
 
 410.100
+§ 131a 349)
 
 Schulen
-
-h)
-
-Die Privatschule gewährleistet, dass alle Schülerinnen und
-Schüler mit besonderem Bildungsbedarf Zugang zu Förderangeboten haben.347)
-Die Privatschule gewährleistet, dass die Lehr- und Fachpersonen
-geeignete Lehrmittel verwenden.
-Die Privatschule beschäftigt zur Mehrheit Lehrpersonen, die ein
-von der EDK anerkanntes Diplom oder einen ausländischen staatlichen oder einen privaten Abschluss haben, der dem staatlichen
-Diplom entspricht.
-Die Privatschule gewährleistet, dass ein Übertritt in inländische
-oder ausländische staatliche Schulen, in internationale Bildungsangebote oder in Ausbildungsgänge erreicht wird.
-Die Räumlichkeiten entsprechen den Mindestvorschriften des
-Kinder- und Jugendgesundheitsdiensts.
-
-i)
-j)
-
-k)
-
-l)
-
-§ 131a 348)
 
 Bewilligungsverfahren
 
@@ -3499,7 +3498,7 @@ Das zuständige Departement erteilt die Bewilligung auf Gesuch der Trägerschaft
 Die Bewilligung kann mit Auflagen und Bedingungen verbunden werden.
 1
 
-§ 131b 349)
+§ 131b 350)
 
 Überprüfung und Entzug von Bewilligungen
 
@@ -3517,7 +3516,7 @@ Wird die Bewilligung nicht weitergeführt, ist die Bewilligung in der Regel
 noch ein Jahr gültig.
 1
 
-§ 132 350)
+§ 132 351)
 
 Aufsichts- und Kontaktperson
 
@@ -3527,26 +3526,7 @@ Aufsichts- und Kontaktperson.
 Die Aufsichts- und Kontaktperson kann die Privatschule jederzeit besuchen und von der Trägerschaft Auskünfte verlangen, die sie für die Wahrnehmung ihrer Aufsicht benötigt.
 1
 
-347)
-
-§ 131 Abs. 1 lit. h in der Fassung des GRB vom 15. 3. 2017 (in Kraft seit
-14. 8. 2017, publiziert am 18. 3. 2017, Geschäftsnr. 16.1507).
-§ 131a eingefügt durch GRB vom 22. 10. 2014 (wirksam seit 18. 8. 2014; publiziert am 29. 10. 2014; Geschäftsnr. 14.0386).
-349)
-§ 131b eingefügt durch GRB vom 22. 10. 2014 (wirksam seit 18. 8. 2014; publiziert am 29. 10. 2014; Geschäftsnr. 14.0386).
-)
-350
-§ 132 in der Fassung des GRB vom 22. 10. 2014 (wirksam seit 18. 8. 2014;
-publiziert am 29. 10. 2014; Geschäftsnr. 14.0386).
-348)
-
-54
-
-410.100
-
-Schulgesetz
-
-§ 133 351)
+§ 133 352)
 1
 
 Pflichten der bewilligten Privatschulen
@@ -3567,13 +3547,34 @@ sie haben die Aufsichts- und Kontaktperson über die seit der Erteilung der Bewi
 e)
 sie haben umgehend der Aufsichts- und Kontaktperson besondere
 Vorkommnisse zu melden;
+
+349)
+
+§ 131a eingefügt durch GRB vom 22. 10. 2014 (wirksam seit 18. 8. 2014; publiziert am 29. 10. 2014; Geschäftsnr. 14.0386).
+§ 131b eingefügt durch GRB vom 22. 10. 2014 (wirksam seit 18. 8. 2014; publiziert am 29. 10. 2014; Geschäftsnr. 14.0386).
+351)
+§ 132 in der Fassung des GRB vom 22. 10. 2014 (wirksam seit 18. 8. 2014;
+publiziert am 29. 10. 2014; Geschäftsnr. 14.0386).
+)
+352
+§ 133 in der Fassung des GRB vom 22. 10. 2014 (wirksam seit 18. 8. 2014;
+publiziert am 29. 10. 2014; Geschäftsnr. 14.0386).
+350)
+
+54
+
+410.100
+
+Schulgesetz
+
 f)
+
 sie haben beim Austritt den Schülerinnen und Schülern eine
 schriftliche Bestätigung des Schulbesuchs und ihres Ausbildungsstandes zu geben, die Erziehungsberechtigten bei der Suche nach
 einer geeigneten Anschlusslösung und die nächste Schule bei der
 Aufnahme der Schülerinnen und Schüler zu unterstützen.
 
-§ 133a 352)
+§ 133a 353)
 
 Sonderpädagogisches Angebot für Schülerinnen und Schüler
 von Privatschulen
@@ -3587,7 +3588,7 @@ Art und Umfang der Förderangebote, einschliesslich der dafür notwendigen Fests
 3
 Über Art und Umfang der Förderangebote entscheidet die zuständige
 Stelle der Volksschulleitung.
-§ 134 353)
+§ 134 354)
 
 Zutritt zu staatlichen Museen, Sportstätten und Theatern
 
@@ -3595,24 +3596,7 @@ Die bewilligten Privatschulen haben zu denselben Bedingungen wie die
 staatlichen Schulen Anspruch auf Zutritt zu staatlichen Museen, Sportstätten und Theatern.
 1
 
-351)
-
-§ 133 in der Fassung des GRB vom 22. 10. 2014 (wirksam seit 18. 8. 2014;
-publiziert am 29. 10. 2014; Geschäftsnr. 14.0386).
-§ 133a eingefügt durch GRB vom 15. 3. 2017 (in Kraft seit 14. 8. 2017, publiziert
-am 18. 3. 2017, Geschäftsnr. 16.1507).
-)
-353
-§ 134 in der Fassung des GRB vom 22. 10. 2014 (wirksam seit 18. 8. 2014;
-publiziert am 29. 10. 2014; Geschäftsnr. 14.0386).
-352)
-
-55
-
-410.100
-§ 134a 354)
-
-Schulen
+§ 134a 355)
 
 Anerkennung von Privatschulen
 
@@ -3620,11 +3604,33 @@ Privatschulen dürfen staatliche Bildungs- und Ausbildungsabschlüsse
 ausstellen, wenn sie anerkannt sind. Der Regierungsrat regelt die Voraussetzungen für die Anerkennung, die Zuständigkeiten und die Aufsicht.
 1
 
-VIIbis. Unterricht in heimatlicher Sprache und Kultur (HSK) 355)
-§ 134b 356)
+VIIbis. Unterricht in heimatlicher Sprache und Kultur (HSK) 356)
+§ 134b 357)
 In Ergänzung zum staatlichen Unterricht können fremdsprachige Schülerinnen und Schüler Unterricht in heimatlicher Sprache und Kultur (HSK)
 besuchen.
-2
+1
+
+353)
+
+§ 133a eingefügt durch GRB vom 15. 3. 2017 (in Kraft seit 14. 8. 2017, publiziert
+am 18. 3. 2017, Geschäftsnr. 16.1507).
+354)
+§ 134 in der Fassung des GRB vom 22. 10. 2014 (wirksam seit 18. 8. 2014;
+publiziert am 29. 10. 2014; Geschäftsnr. 14.0386).
+355)
+§ 134a eingefügt durch GRB vom 22. 10. 2014 (wirksam seit 18. 8. 2014; publiziert am 29. 10. 2014; Geschäftsnr. 14.0386).
+356)
+Titel VIIbis eingefügt durch GRB vom 22. 10. 2014 (wirksam seit 18. 8. 2014;
+publiziert am 29. 10. 2014; Geschäftsnr. 14.0386).
+357)
+§ 134b eingefügt durch GRB vom 22. 10. 2014 (wirksam seit 18. 8. 2014; publiziert am 29. 10. 2014; Geschäftsnr. 14.0386).
+
+55
+
+410.100
+
+Schulen
+
 Private Trägerschaften, die schulische Einrichtungen nutzen und die von
 den Schulen vermittelt werden möchten, bedürfen einer Bewilligung des
 zuständigen Departements.
@@ -3649,42 +3655,21 @@ oder die Auflagen und Bedingungen nicht erfüllt werden.
 Die Volksschulleitung bestimmt eine Aufsichts- und Kontaktperson für
 alle bewilligten Trägerschaften für HSK-Unterricht. Die Trägerschaft
 bezeichnet eine Koordinatorin oder einen Koordinator.
-1
+2
 
 VIIter. Privatunterricht
-§ 135 357)
+§ 135 358)
 Privatunterricht für Schülerinnen und Schüler zur Erfüllung der Schulpflicht bedarf einer Bewilligung der Volksschulleitung.
 2
 Voraussetzungen für die Bewilligung sind:
 a)
 Es müssen nachweisbar besondere Gründe vorliegen, dass ein
 Unterrichtsbesuch nicht möglich ist;
-1
-
-354)
-
-§ 134a eingefügt durch GRB vom 22. 10. 2014 (wirksam seit 18. 8. 2014; publiziert am 29. 10. 2014; Geschäftsnr. 14.0386).
-Titel VIIbis eingefügt durch GRB vom 22. 10. 2014 (wirksam seit 18. 8. 2014;
-publiziert am 29. 10. 2014; Geschäftsnr. 14.0386).
-356)
-§ 134b eingefügt durch GRB vom 22. 10. 2014 (wirksam seit 18. 8. 2014; publiziert am 29. 10. 2014; Geschäftsnr. 14.0386).
-357)
-§ 135 in der Fassung des GRB vom 22. 10. 2014 (wirksam seit 18. 8. 2014;
-publiziert am 29. 10. 2014; Geschäftsnr. 14.0386).
-355)
-
-56
-
-410.100
-
-Schulgesetz
-
 b)
-c)
-d)
-
 der Privatunterricht ist mit dem Kindeswohl vereinbar;
+c)
 ein qualitativ ausreichender Unterricht wird gewährleistet;
+d)
 der Unterricht muss so gestaltet sein, dass der Anschluss an das
 nächste Bildungsangebot gesichert ist;
 e)
@@ -3704,9 +3689,21 @@ Die Volksschulleitung bezeichnet eine Aufsichts- und Kontaktperson. Die
 Aufsichts- und Kontaktperson kann für den Privatunterricht Weisungen
 erteilen und die Sachkompetenz der Schülerinnen und Schüler überprüfen
 lassen.
+1
+
+358)
+
+§ 135 in der Fassung des GRB vom 22. 10. 2014 (wirksam seit 18. 8. 2014;
+publiziert am 29. 10. 2014; Geschäftsnr. 14.0386).
+
+56
+
+410.100
+
+Schulgesetz
 
 VIII. Verwaltung
-§ 136 358)
+§ 136 359)
 
 Verwaltung
 
@@ -3715,37 +3712,19 @@ Erziehungsdepartement direkt unterstellte zentrale Schulmaterialverwaltung. Die 
 und die Lehrmittel für die von ihnen betriebenen Schulen.
 1
 
-§ 137 359)
+§ 137 360)
 
 Schulhauswartinnen und Schulhauswarte
 
 Zur Besorgung der einzelnen Schulhäuser werden für die vom Kanton
-geführten Schulen vom Erziehungsdepartement auf Vorschlag der zuständigen Schulleitungen Schulhauswartinnen und Schulhauswarte angestellt. 360)
+geführten Schulen vom Erziehungsdepartement auf Vorschlag der zuständigen Schulleitungen Schulhauswartinnen und Schulhauswarte angestellt. 361)
 2
 Die Dienstpflichten der Schulhauswartinnen und Schulhauswarte werden
 vom Erziehungsdepartement durch eine Dienstordnung geregelt, die der
 Genehmigung des Erziehungsrates unterliegt.
 1
 
-358)
-
-§ 136 bestand ursprünglich aus 5 Absätzen. Durch das Gesetz vom 16. 10. 1980
-wurden Abs. 2–5 gestrichen; 2. Satz eingefügt durch GRB vom 6. 6. 2007, angenommen in der Volksabstimmung vom 23. 9. 2007 (wirksam seit 1. 8. 2009; Ratschlag Nr. 06.1448.01, Kommissionsbericht Nr. 06.1448.02); Abschn. II dieses
-GRB enthält eine Übergangsbestimmung. Siehe diesbezüglich Anhang Ziff. 1.
-359)
-§ 137 samt Titel in der Fassung von § 44 lit. l des Personalgesetzes vom
-17. 11. 1999 (wirksam seit 1. 7. 2000, SG 162.100).
-360)
-§ 137 Abs. 1 geändert durch GRB vom 6. 6. 2007, angenommen in der Volksabstimmung vom 23. 9. 2007 (wirksam seit 1. 8. 2009; Ratschlag Nr. 06.1448.01,
-Kommissionsbericht Nr. 06.1448.02); Abschn. II dieses GRB enthält eine Übergangsbestimmung. Siehe diesbezüglich Anhang Ziff. 1. Erneut geändert durch Abschn. II des GRB vom 20. 2. 2008, angenommen in der Volksabstimmung vom
-1. 6. 2008 (wirksam seit 11. 8. 2008; Ratschlag Nr. 05.2062.01, Kommissionsbericht Nr. 05.2062.02).
-
-57
-
-410.100
 § 138
-
-Schulen
 
 Lokalbenützung
 
@@ -3753,7 +3732,7 @@ Bewilligungen zur Benützung von Schulräumlichkeiten und Schulplätzen
 durch Private, Vereine und Gesellschaften erteilt das Erziehungsdepartement aufgrund besonderer Vorschriften.
 1
 
-IX. Gesundheit der Schülerinnen und Schüler 361)
+IX. Gesundheit der Schülerinnen und Schüler 362)
 § 139
 
 Körperübung, Schulausflüge
@@ -3763,10 +3742,30 @@ Der Übung und Erziehung des Körpers sind im Rahmen des Unterrichtsplanes wöch
 Mit jeder Klasse sind jährlich öfters ganz- oder halbtägige Ausflüge auszuführen. Sie sollen in erster Linie der Gesundheitspflege dienen, sind aber
 soweit möglich auch dem Unterricht dienstbar zu machen.
 3
-… 362)
+… 363)
 1
 
-§ 139a 363)
+359)
+
+§ 136 bestand ursprünglich aus 5 Absätzen. Durch das Gesetz vom 16. 10. 1980
+wurden Abs. 2–5 gestrichen; 2. Satz eingefügt durch GRB vom 6. 6. 2007, angenommen in der Volksabstimmung vom 23. 9. 2007 (wirksam seit 1. 8. 2009; Ratschlag Nr. 06.1448.01, Kommissionsbericht Nr. 06.1448.02); Abschn. II dieses
+GRB enthält eine Übergangsbestimmung. Siehe diesbezüglich Anhang Ziff. 1.
+360)
+§ 137 samt Titel in der Fassung von § 44 lit. l des Personalgesetzes vom
+17. 11. 1999 (wirksam seit 1. 7. 2000, SG 162.100).
+361)
+§ 137 Abs. 1 geändert durch GRB vom 6. 6. 2007, angenommen in der Volksabstimmung vom 23. 9. 2007 (wirksam seit 1. 8. 2009; Ratschlag Nr. 06.1448.01,
+Kommissionsbericht Nr. 06.1448.02); Abschn. II dieses GRB enthält eine Übergangsbestimmung. Siehe diesbezüglich Anhang Ziff. 1. Erneut geändert durch Abschn. II des GRB vom 20. 2. 2008, angenommen in der Volksabstimmung vom
+1. 6. 2008 (wirksam seit 11. 8. 2008; Ratschlag Nr. 05.2062.01, Kommissionsbericht Nr. 05.2062.02).
+362)
+Titel IX geändert durch GRB vom 22. 10. 2014 (wirksam seit 18. 8. 2014; publiziert am 29. 10. 2014; Geschäftsnr. 14.0386).
+
+57
+
+410.100
+§ 139a 364)
+
+Schulen
 
 Gesundheitspflege
 
@@ -3782,25 +3781,9 @@ des Hauptschularztes besondere Bestimmungen über die Gesundheitspflege
 an den Schulen.
 1
 
-361)
-
-Titel IX geändert durch GRB vom 22. 10. 2014 (wirksam seit 18. 8. 2014; publiziert am 29. 10. 2014; Geschäftsnr. 14.0386).
-§ 139 Abs. 3 aufgehoben durch GRB vom 22. 10. 2014 (wirksam seit 18. 8. 2014;
-publiziert am 29. 10. 2014; Geschäftsnr. 14.0386).
-)
-363
-§ 139a eingefügt durch GRB vom 22. 10. 2014 (wirksam seit 18. 8. 2014; publiziert am 29. 10. 2014; Geschäftsnr. 14.0386).
-362)
-
-58
-
-410.100
-
-Schulgesetz
-
 § 140
 
-Kinder- und Jugendgesundheitsdienst 364)
+Kinder- und Jugendgesundheitsdienst 365)
 
 Zur Bekämpfung der gesundheitlichen Schäden, denen die Schuljugend
 ausgesetzt ist, und zur Überwachung der allgemeinen gesundheitlichen
@@ -3811,70 +3794,68 @@ Vertretung und Unterstützung können ihr bzw. ihm Ärztinnen und Ärzte als
 Schulärztinnen und Schulärzte beigegeben werden. Die Tätigkeit der
 Hauptschulärztin oder des Hauptschularztes und der Schulärztinnen und
 Schulärzte soll in enger Verbindung mit den Lehr- und Fachpersonen
-ausgeübt werden. 365)
+ausgeübt werden. 366)
 2
 Die Hauptschulärztin oder der Hauptschularzt sowie die Schulärztinnen
 und Schulärzte werden vom zuständigen Departement angestellt. Die
 Hauptschulärztin oder der Hauptschularzt müssen im Besitz des eidgenössischen oder eines gleichwertigen Ärztediploms sein. Die Ausübung der
-Privatpraxis ist ihnen untersagt. 366)
+Privatpraxis ist ihnen untersagt. 367)
 3
-… 367)
+… 368)
 4
 Der Kinder- und Jugendgesundheitsdienst umfasst insbesondere folgende
-Aufgaben: 368)
+Aufgaben: 369)
 a)
 die Vornahme der Eintrittsuntersuchung der Schülerinnen und
 Schüler im ersten Schuljahr;
-b)
-die Untersuchung und Beratung von Kindern, die in ihrer Gesundheit gefährdet sind;
-c)
-medizinische Abklärung und Untersuchung von Kindern und Jugendlichen mit besonderem Bildungsbedarf;
-d) 369) die Überprüfung der Dispensationsgesuche;
-e) 370) die Begutachtung von besonderen Fällen (z.B. Aufnahme in Behandlungseinrichtungen, Überweisung an die Kindes- und Erwachsenenschutzbehörde);
-f)
-die Mitwirkung bei der Bekämpfung der ansteckenden Krankheiten unter den Kindern.
 1
 
-364)
+363)
 
+§ 139 Abs. 3 aufgehoben durch GRB vom 22. 10. 2014 (wirksam seit 18. 8. 2014;
+publiziert am 29. 10. 2014; Geschäftsnr. 14.0386).
+364)
+§ 139a eingefügt durch GRB vom 22. 10. 2014 (wirksam seit 18. 8. 2014; publiziert am 29. 10. 2014; Geschäftsnr. 14.0386).
+365)
 § 140 Titel geändert durch GRB vom 22. 10. 2014 (wirksam seit 18. 8. 2014;
 publiziert am 29. 10. 2014; Geschäftsnr. 14.0386).
-365)
+366)
 § 140 Abs. 1 in der Fassung des GRB vom 19. 5. 2010 (wirksam seit 8. 8. 2010;
 Ratschlag Nr. 09.2064.01/10.0413.01, Kommissionsbericht
 Nr. 09.2064.02/10.0413.02); geändert durch GRB vom 26. 6. 2013 (wirksam seit
 12. 8. 2013; Geschäftsnr. 13.0334).
-366)
+367)
 § 140 Abs. 2 in der Fassung von § 44 lit. l des Personalgesetzes vom 17. 11. 1999
 (wirksam seit 1. 7. 2000, SG 162.100).
-367)
+368)
 § 140 Abs. 3 aufgehoben durch GRB vom 22. 10. 2014 (wirksam seit 18. 8. 2014;
 publiziert am 29. 10. 2014; Geschäftsnr. 14.0386).
-368)
+369)
 § 140 Abs. 4 in der Fassung des GRB vom 19. 5. 2010 (wirksam seit 8. 8. 2010;
 Ratschlag Nr. 09.2064.01/10.0413.01, Kommissionsbericht
 Nr. 09.2064.02/10.0413.02).
-369)
-§ 140 Abs. 4 lit. d geändert durch GRB vom 26. 6. 2013 (wirksam seit
-12. 8. 2013; Geschäftsnr. 13.0334).
-)
-370
-§ 140 Abs. 4 lit. e geändert GRB vom 26. 6. 2013 (wirksam seit 12. 8. 2013;
-Geschäftsnr. 13.0334).
 
-59
+58
 
 410.100
 
-Schulen
+Schulgesetz
 
-Die Befugnisse und Pflichten der Hauptschulärztin oder des Hauptschularztes und der Schulärztinnen und der Schulärzte werden durch Verordnungen des Regierungsrates geregelt. 371)
+b)
+
+die Untersuchung und Beratung von Kindern, die in ihrer Gesundheit gefährdet sind;
+c)
+medizinische Abklärung und Untersuchung von Kindern und Jugendlichen mit besonderem Bildungsbedarf;
+d) 370) die Überprüfung der Dispensationsgesuche;
+e) 371) die Begutachtung von besonderen Fällen (z.B. Aufnahme in Behandlungseinrichtungen, Überweisung an die Kindes- und Erwachsenenschutzbehörde);
+f)
+die Mitwirkung bei der Bekämpfung der ansteckenden Krankheiten unter den Kindern.
+5
+Die Befugnisse und Pflichten der Hauptschulärztin oder des Hauptschularztes und der Schulärztinnen und der Schulärzte werden durch Verordnungen des Regierungsrates geregelt. 372)
 6
 Der Hauptschulärztin oder dem Hauptschularzt wird das erforderliche
-Personal beigegeben. 372)
-5
-
-§ 140a 373)
+Personal beigegeben. 373)
+§ 140a 374)
 
 Schulzahnpflege
 
@@ -3882,8 +3863,8 @@ Der Staat sorgt dafür, dass die Schülerinnen und Schüler in der Zahnpflege un
 1
 
 IXbis. Unterstützung der Schülerinnen und Schüler und ihrer
-Erziehungsberechtigten 374)
-§ 141 375)
+Erziehungsberechtigten 375)
+§ 141 376)
 1
 
 Schulpsychologie
@@ -3896,10 +3877,41 @@ Psychologische Abklärung und Feststellung des besonderen Bildungsbedarfs von Sc
 c)
 Interventionen in Klassen sowie Tagesstrukturen bei Konflikten
 und Krisen;
+
+370)
+
+§ 140 Abs. 4 lit. d geändert durch GRB vom 26. 6. 2013 (wirksam seit
+12. 8. 2013; Geschäftsnr. 13.0334).
+§ 140 Abs. 4 lit. e geändert GRB vom 26. 6. 2013 (wirksam seit 12. 8. 2013;
+Geschäftsnr. 13.0334).
+372)
+§ 140 Abs. 5 in der Fassung von § 44 lit. l des Personalgesetzes vom 17. 11. 1999
+(wirksam seit 1. 7. 2000, SG 162.100); geändert durch GRB vom 19. 5. 2010
+(wirksam seit 8. 8. 2010; Ratschlag Nr. 09.2064.01/10.0413.01, Kommissionsbericht Nr. 09.2064.02/10.0413.02).
+373)
+§ 140 Abs. 6 in der Fassung von § 44 lit. l des Personalgesetzes vom 17. 11. 1999
+(wirksam seit 1. 7. 2000, SG 162.100).
+374)
+§ 140a eingefügt durch GRB vom 22. 10. 2014 (wirksam seit 18. 8. 2014; publiziert am 29. 10. 2014; Geschäftsnr. 14.0386).
+375)
+Titel IXbis eingefügt durch GRB vom 22. 10. 2014 (wirksam seit 18. 8. 2014;
+publiziert am 29. 10. 2014; Geschäftsnr. 14.0386).
+376)
+§ 141 in der Fassung des GRB vom 22. 10. 2014 (wirksam seit 18. 8. 2014;
+publiziert am 29. 10. 2014; Geschäftsnr. 14.0386).
+371)
+
+59
+
+410.100
+
+Schulen
+
 d)
+
 Beratung und Begleitung von Lehr- und Fachpersonen, Schulleitungen sowie Tagesstrukturleitungen und Empfehlung von Massnahmen zur Verbesserung der Schulsituation.
 
-§ 142 376)
+§ 142 377)
 
 Krisensituationen in den Volksschulen
 
@@ -3907,34 +3919,7 @@ Der Kanton sorgt dafür, dass in den Volksschulen Schülerinnen und Schüler in 
 die Schülerinnen und Schüler auch in ein pädagogisches Angebot ausserhalb ihrer Schule aufgenommen werden.
 1
 
-371)
-
-§ 140 Abs. 5 in der Fassung von § 44 lit. l des Personalgesetzes vom 17. 11. 1999
-(wirksam seit 1. 7. 2000, SG 162.100); geändert durch GRB vom 19. 5. 2010
-(wirksam seit 8. 8. 2010; Ratschlag Nr. 09.2064.01/10.0413.01, Kommissionsbericht Nr. 09.2064.02/10.0413.02).
-372)
-§ 140 Abs. 6 in der Fassung von § 44 lit. l des Personalgesetzes vom 17. 11. 1999
-(wirksam seit 1. 7. 2000, SG 162.100).
-373)
-§ 140a eingefügt durch GRB vom 22. 10. 2014 (wirksam seit 18. 8. 2014; publiziert am 29. 10. 2014; Geschäftsnr. 14.0386).
-374)
-Titel IXbis eingefügt durch GRB vom 22. 10. 2014 (wirksam seit 18. 8. 2014;
-publiziert am 29. 10. 2014; Geschäftsnr. 14.0386).
-375)
-§ 141 in der Fassung des GRB vom 22. 10. 2014 (wirksam seit 18. 8. 2014;
-publiziert am 29. 10. 2014; Geschäftsnr. 14.0386).
-)
-376
-§ 142 in der Fassung des GRB vom 22. 10. 2014 (wirksam seit 18. 8. 2014;
-publiziert am 29. 10. 2014; Geschäftsnr. 14.0386).
-
-60
-
-410.100
-
-Schulgesetz
-
-§ 143 377)
+§ 143 378)
 
 Abschlussgefährdete Jugendliche
 
@@ -3942,7 +3927,7 @@ Der Kanton sorgt dafür, dass Jugendliche, deren Ausbildungserfolg gefährdet is
 ihrem Weg zu einem beruflichen Abschluss unterstützt werden.
 1
 
-§ 144 378)
+§ 144 379)
 1
 
 Schulsozialarbeit
@@ -3962,7 +3947,7 @@ e)
 sie arbeitet mit den psychologischen und sozialen Diensten sowie
 mit den Behörden des Kindes- und Jugendschutzes zusammen.
 
-§ 145 379)
+§ 145 380)
 
 Weitere Unterstützungsangebote
 
@@ -3970,7 +3955,28 @@ Der Kanton sorgt an den Schulen der Volksschule und der Sekundarstufe
 II für weitere Unterstützungsangebote, welche die Schülerinnen und Schüler in ihrer Entwicklung unterstützen.
 1
 
-§ 145a 380)
+377)
+
+§ 142 in der Fassung des GRB vom 22. 10. 2014 (wirksam seit 18. 8. 2014;
+publiziert am 29. 10. 2014; Geschäftsnr. 14.0386).
+§ 143 in der Fassung des GRB vom 22. 10. 2014 (wirksam seit 18. 8. 2014;
+publiziert am 29. 10. 2014; Geschäftsnr. 14.0386).
+379)
+§ 144 in der Fassung des GRB vom 22. 10. 2014 (wirksam seit 18. 8. 2014;
+publiziert am 29. 10. 2014; Geschäftsnr. 14.0386).
+)
+380
+§ 145 in der Fassung des GRB vom 22. 10. 2014 (wirksam seit 18. 8. 2014;
+publiziert am 29. 10. 2014; Geschäftsnr. 14.0386).
+378)
+
+60
+
+410.100
+
+Schulgesetz
+
+§ 145a 381)
 
 Anmeldung zu Abklärungen, Beratungen und Behandlungen
 
@@ -3986,36 +3992,15 @@ Angeboten für Krisensituationen in den Volksschulen (§ 142) und für
 abschlussgefährdete Jugendliche (§ 143) anordnen.
 1
 
-377)
-
-§ 143 in der Fassung des GRB vom 22. 10. 2014 (wirksam seit 18. 8. 2014;
-publiziert am 29. 10. 2014; Geschäftsnr. 14.0386).
-§ 144 in der Fassung des GRB vom 22. 10. 2014 (wirksam seit 18. 8. 2014;
-publiziert am 29. 10. 2014; Geschäftsnr. 14.0386).
-379)
-§ 145 in der Fassung des GRB vom 22. 10. 2014 (wirksam seit 18. 8. 2014;
-publiziert am 29. 10. 2014; Geschäftsnr. 14.0386).
-)
-380
-§ 145a in der Fassung des GRB vom 22. 10. 2014 (wirksam seit 18. 8. 2014;
-publiziert am 29. 10. 2014; Geschäftsnr. 14.0386).
-378)
-
-61
-
-410.100
-
-Schulen
-
-§ 146 381) Anzeigepflicht
+§ 146 382) Anzeigepflicht
 Die Schulleitung sowie die Lehr- und Fachpersonen sind verpflichtet, die
 Kindes- und Erwachsenenschutzbehörde zu benachrichtigen, wenn Missstände zu ihrer Kenntnis kommen, die ein Einschreiten zum Zwecke des
 Kindesschutzes oder der Jugendfürsorge erfordern.
 1
 
 IXter. Unterstützungsangebote für die Lehr- und Fachpersonen sowie die
-Schulleitungen 382)
-§ 147 383)
+Schulleitungen 383)
+§ 147 384)
 Der Kanton sorgt dafür, dass Lehr- und Fachpersonen sowie die Schulleitungen die zur Erfüllung ihres Auftrags notwendige Unterstützung erhalten,
 insbesondere
 a)
@@ -4026,8 +4011,8 @@ c)
 Beratungen.
 1
 
-IXquater. Versicherungen 384)
-§ 147a 385)
+IXquater. Versicherungen 385)
+§ 147a 386)
 
 Haftpflichtversicherung
 
@@ -4035,7 +4020,31 @@ Das Personal der staatlichen Schulen und Einrichtungen wird zu Lasten
 des Staates gegen Haftpflicht versichert.
 1
 
-§ 147b 386)
+381)
+
+§ 145a in der Fassung des GRB vom 22. 10. 2014 (wirksam seit 18. 8. 2014;
+publiziert am 29. 10. 2014; Geschäftsnr. 14.0386).
+§ 146 in der Fassung des GRB vom 26. 6. 2013 (wirksam seit 12. 8. 2013; Geschäftsnr. 13.0334).
+383)
+Titel IXter eingefügt durch GRB vom 22. 10. 2014 (wirksam seit 18. 8. 2014;
+publiziert am 29. 10. 2014; Geschäftsnr. 14.0386).
+384)
+§ 147 in der Fassung des GRB vom 22. 10. 2014 (wirksam seit 18. 8. 2014;
+publiziert am 29. 10. 2014; Geschäftsnr. 14.0386).
+385)
+Titel IXquater eingefügt durch GRB vom GRB vom 22. 10. 2014 (wirksam seit
+18. 8. 2014; publiziert am 29. 10. 2014; Geschäftsnr. 14.0386).
+386)
+§ 147a in der Fassung des GRB vom 19. 5. 2010 (wirksam seit 8. 8. 2010; Ratschlag Nr. 09.2064.01/10.0413.01, Kommissionsbericht
+Nr. 09.2064.02/10.0413.02).
+382)
+
+61
+
+410.100
+§ 147b 387)
+
+Schulen
 
 Schulunfallversicherung
 
@@ -4047,54 +4056,52 @@ oder auf dem Schulweg.
 Es wird eine Kapitalleistung versichert.
 1
 
-§ 148 387)
-381)
+§ 148 388)
 
 Wohlfahrt der bedürftigen Jugend
-
-§ 146 in der Fassung des GRB vom 26. 6. 2013 (wirksam seit 12. 8. 2013; Geschäftsnr. 13.0334).
-Titel IXter eingefügt durch GRB vom 22. 10. 2014 (wirksam seit 18. 8. 2014;
-publiziert am 29. 10. 2014; Geschäftsnr. 14.0386).
-383)
-§ 147 in der Fassung des GRB vom 22. 10. 2014 (wirksam seit 18. 8. 2014;
-publiziert am 29. 10. 2014; Geschäftsnr. 14.0386).
-384)
-Titel IXquater eingefügt durch GRB vom GRB vom 22. 10. 2014 (wirksam seit
-18. 8. 2014; publiziert am 29. 10. 2014; Geschäftsnr. 14.0386).
-385)
-§ 147a in der Fassung des GRB vom 19. 5. 2010 (wirksam seit 8. 8. 2010; Ratschlag Nr. 09.2064.01/10.0413.01, Kommissionsbericht
-Nr. 09.2064.02/10.0413.02).
-386)
-§ 147b (eingefügt durch Gesetz vom 28. 3. 1957) in der Fassung des GRB vom
-19. 5. 2010 (wirksam seit 1. 1. 2011; Geschäftsnr. 10.0413).
-)
-387
-§ 148 aufgehoben durch GRB vom 22. 10. 2014 (wirksam seit 18. 8. 2014;
-publiziert am 29. 10. 2014; Geschäftsnr. 14.0386).
-382)
-
-62
-
-Schulgesetz
-
-410.100
 
 X. Ausbildungsbeiträge und Schulstipendienfonds
 § 149
 Die Gewährung von Beiträgen für Schülerinnen und Schüler, Lernende
-und für Ausbildungen wird durch das Gesetz betreffend Ausbildungsbeiträge vom 12. Oktober 1967 geregelt. 388)
+und für Ausbildungen wird durch das Gesetz betreffend Ausbildungsbeiträge vom 12. Oktober 1967 geregelt. 389)
 2
 Für die Verwaltung der bestehenden und eventuell künftigen Stipendienfonds der staatlichen Schulen und die Verwendung ihres Ertrages ist die im
-Gesetz betreffend Ausbildungsbeiträge genannte Kommission für Ausbildungsbeiträge zuständig. Der Regierungsrat erlässt die notwendigen Reglemente. 389)
+Gesetz betreffend Ausbildungsbeiträge genannte Kommission für Ausbildungsbeiträge zuständig. Der Regierungsrat erlässt die notwendigen Reglemente. 390)
 3
-… 390)
+… 391)
 1
 
-§ 150 391)
+§ 150 392)
 
-XI. Einführungs- und Übergangsbestimmungen 392)
+387)
+
+§ 147b (eingefügt durch Gesetz vom 28. 3. 1957) in der Fassung des GRB vom
+19. 5. 2010 (wirksam seit 1. 1. 2011; Geschäftsnr. 10.0413).
+§ 148 aufgehoben durch GRB vom 22. 10. 2014 (wirksam seit 18. 8. 2014;
+publiziert am 29. 10. 2014; Geschäftsnr. 14.0386).
+389)
+§ 149 Abs. 1 geändert durch Abschn. II des GRB vom 20. 2. 2008, angenommen
+in der Volksabstimmung vom 1. 6. 2008 (wirksam seit 11. 8. 2008; Ratschlag
+Nr. 05.2062.01, Kommissionsbericht Nr. 05.2062.02).
+390)
+§ 149 Abs. 2 in der Fassung von § 23 des Gesetzes betreffend Ausbildungsbeiträge vom 12. 10. 1967.
+391)
+§ 149 Abs. 3 aufgehoben durch GRB vom 6. 6. 2007, angenommen in der Volksabstimmung vom 23. 9. 2007 (wirksam seit 1. 8. 2009; Ratschlag Nr. 06.1448.01,
+Kommissionsbericht Nr. 06.1448.02); Abschn. II dieses GRB enthält eine Übergangsbestimmung. Siehe diesbezüglich Anhang Ziff. 1.
+392)
+§ 150 aufgehoben durch § 23 des Gesetzes betreffend Ausbildungsbeiträge vom
+12. 10. 1967.
+388)
+
+62
+
+410.100
+
+Schulgesetz
+
+XI. Einführungs- und Übergangsbestimmungen 393)
 § 151
-Die Bestimmungen der Abschnitte II–VI gelten sinngemäss für die Allgemeine Gewerbeschule und für die Berufs- und Frauenfachschule 393)
+Die Bestimmungen der Abschnitte II–VI gelten sinngemäss für die Allgemeine Gewerbeschule und für die Berufs- und Frauenfachschule 394)
 sowie für die an diesen Schulanstalten tätigen Lehrer und Lehrerinnen.
 2
 Abweichungen von den in den oben erwähnten Abschnitten aufgestellten
@@ -4103,36 +4110,8 @@ nur durch besondere gesetzliche Erlasse getroffen werden.
 1
 
 § 152
-Der Regierungsrat wird den Zeitpunkt festsetzen, auf welchen die Bestimmungen dieses Gesetzes in Wirksamkeit treten 394), und ist mit seiner Ausführung beauftragt. Er kann auch vorschreiben, dass die durch § 19 bestimmte Erhöhung des Eintrittsalters in einer Übergangszeit von vier aufeinanderfolgenden Jahren durchgeführt wird.
+Der Regierungsrat wird den Zeitpunkt festsetzen, auf welchen die Bestimmungen dieses Gesetzes in Wirksamkeit treten 395), und ist mit seiner Ausführung beauftragt. Er kann auch vorschreiben, dass die durch § 19 bestimmte Erhöhung des Eintrittsalters in einer Übergangszeit von vier aufeinanderfolgenden Jahren durchgeführt wird.
 1
-
-388)
-
-§ 149 Abs. 1 geändert durch Abschn. II des GRB vom 20. 2. 2008, angenommen
-in der Volksabstimmung vom 1. 6. 2008 (wirksam seit 11. 8. 2008; Ratschlag
-Nr. 05.2062.01, Kommissionsbericht Nr. 05.2062.02).
-389)
-§ 149 Abs. 2 in der Fassung von § 23 des Gesetzes betreffend Ausbildungsbeiträge vom 12. 10. 1967.
-)
-390
-§ 149 Abs. 3 aufgehoben durch GRB vom 6. 6. 2007, angenommen in der Volksabstimmung vom 23. 9. 2007 (wirksam seit 1. 8. 2009; Ratschlag Nr. 06.1448.01,
-Kommissionsbericht Nr. 06.1448.02); Abschn. II dieses GRB enthält eine Übergangsbestimmung. Siehe diesbezüglich Anhang Ziff. 1.
-391)
-§ 150 aufgehoben durch § 23 des Gesetzes betreffend Ausbildungsbeiträge vom
-12. 10. 1967.
-392)
-Die Änderung des Schulgesetzes vom 19. Mai 2010 enthält in Abschn. II folgende Übergangsbestimmungen: Siehe Anhang Ziff. 10.
-)
-393
-§ 151 Abs. 1: Seit 12. 10. 2005: Berufsfachschule Basel (BFS Basel).
-394)
-Wirksam seit 1. 10. 1929 bzw. 15. 4. 1930.
-
-63
-
-410.100
-
-Schulen
 
 § 153
 Mit der Durchführung dieses Gesetzes treten das Schulgesetz vom 21. Juni
@@ -4157,13 +4136,29 @@ Die bisher vom Regierungsrat erteilten Privatschulbewilligungen behalten
 ihre Gültigkeit bis zum Ende des Schuljahrs 2014/15. Ab Schuljahr
 2015/16 müssen die Privatschulen über eine Bewilligung nach den neuen
 Bestimmungen von § 130 ff. verfügen.
-2
+1
+
+393)
+
+Die Änderung des Schulgesetzes vom 19. Mai 2010 enthält in Abschn. II folgende Übergangsbestimmungen: Siehe Anhang Ziff. 10.
+)
+394
+§ 151 Abs. 1: Seit 12. 10. 2005: Berufsfachschule Basel (BFS Basel).
+395)
+Wirksam seit 1. 10. 1929 bzw. 15. 4. 1930.
+
+63
+
+410.100
+
+Schulen
+
 Für die Sonderschulen mit kantonalem Auftrag bleiben die erteilten Privatschulbewilligungen und Anerkennungen als Sonderschule bis zum
 Ablauf der in der Leistungsvereinbarung festgelegten Dauer der Vereinbarung gültig. Danach werden für die Sonderschulen mit kantonalem Auftrag
 nur noch Leistungsvereinbarungen nach § 2bis abgeschlossen.
-1
+2
 
-§ 156 395)
+§ 156 396)
 Nachqualifikation für Kindergartenlehrpersonen
 1
 Lehrpersonen mit einer Unterrichtsberechtigung für das 1. und 2. Schuljahr der Primarstufe (Kindergarten) können ausserhalb der regulären Arbeitszeit eine für sie kostenlose Nachqualifikation erwerben, welche sie in
@@ -4181,7 +4176,7 @@ Volksschulleitung entscheidet über Gleichwertigkeiten.
 Die Nachqualifikation muss spätestens Ende des Schuljahres 2021/22
 abgeschlossen sein.
 
-395)
+396)
 
 64
 
@@ -4190,12 +4185,6 @@ abgeschlossen sein.
 Schulgesetz
 
 410.100
-
-65
-
-410.100
-
-Schulen
 
 Anhang
 1.
@@ -4210,6 +4199,13 @@ Soweit und solange die Gemeinden Bettingen und Riehen keine Bestimmungen erlasse
 Übergangsbestimmung aus Abschn. I des GRB vom 20. 2. 2008, angenommen in der Volksabstimmung vom 1. 6. 2008 (wirksam seit 2. 6. 2008;
 Ratschlag Nr. 05.2062.01, Kommissionsbericht Nr. 05.2062.02),
 betr. § 61 Abs. 1
+
+65
+
+410.100
+
+Schulen
+
 Die Amtsperiode der Schulhausleitungen der Primarschule sowie der Orientierungs- und der Weiterbildungsschule, die für die Amtsdauer vom
 1. August 2005 bis zum 31. Juli 2008 gewählt wurden, wird bis zum
 31. Juli 2009 verlängert. Die Amtsperioden der übrigen Schulhausleitungen
@@ -4231,12 +4227,6 @@ anerkannter oder unvollständiger Ausbildung, aber Bewährung in der
 Praxis, die Anstellungsfähigkeit analog den Inhaberinnen und Inhabern
 von Fähigkeitsausweisen zuerkennen.
 
-66
-
-Schulgesetz
-
-410.100
-
 5.
 Zu beachten bezüglich § 93 Abs. 3:
 Für die Schuljahre 2009/2010 und 2010/2011 lautet § 93 Abs. 3 für die
@@ -4256,6 +4246,13 @@ Jede Anstellung ist der Schulkommission zur Genehmigung vorzulegen.
 2
 Die Anstellung hat einstimmig zu erfolgen. Bei Uneinigkeit der Schulleitung entscheidet die Schulkommission.
 3
+
+66
+
+Schulgesetz
+
+410.100
+
 4
 
 Massnahmen gemäss §§ 24 und 25 des Personalgesetzes sowie die Entlassung (§§ 27ff. des Personalgesetzes) unterliegen der Genehmigung
@@ -4275,12 +4272,6 @@ Bewilligungen zur Schulung und Förderung von Kindern mit Behinderungen und an b
 2
 Bisher vom Bundesamt für Sozialversicherungen anerkannte Sonderschulen werden als Privatschule und als Schulen für Kinder und Jugendliche mit Behinderungen (Sonderschulen) gemäss § 130 Abs. 3 anerkannt.
 
-67
-
-410.100
-
-Schulen
-
 9.
 Übergangsbestimmung aus Abschn. I des GRB vom 20. 2. 2008, angenommen in der Volksabstimmung vom 1. 6. 2008 (wirksam seit 2. 6. 2008;
 Ratschlag Nr. 05.2062.01, Kommissionsbericht Nr. 05.2062.02),
@@ -4295,6 +4286,13 @@ vom 19. Mai 2010, betr. Titel XI (vor § 151)
 Übergang der Schullaufbahn
 Der Regierungsrat legt fest, wie der Übergang von der bisherigen Schullaufbahn der Schülerinnen und Schüler zur neuen Schullaufbahn erfolgt.
 Entlöhnung der unbefristet angestellten Lehrpersonen
+
+67
+
+410.100
+
+Schulen
+
 Der Regierungsrat legt fest, wie die unbefristet angestellten Lehrpersonen
 entlöhnt werden, die aufgrund der grundlegenden Strukturänderung des
 Bildungssystems (Aufhebung der Orientierungs- und Weiterbildungsschule) in einer Schulstufe mit tiefer eingereihten Stellen unterrichten.
