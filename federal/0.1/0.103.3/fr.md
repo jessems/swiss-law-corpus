@@ -4,8 +4,8 @@ sr: "0.103.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/757"
 title: "Convention internationale du 20 décembre 2006 pour la protection de toutes les personnes contre les disparitions forcées"
 lang: "fr"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/757/20170101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2016-757-20170101-fr-pdf-a.pdf"
+version: "2018-08-14"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/757/20180814/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2016-757-20180814-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approuvée par l’Assemblée fédérale le 18 décembre 20151
 Instrument de ratification déposé par la Suisse le 2 décembre 2016
 Entrée en vigueur pour la Suisse le 1er janvier 2017
 
-(Etat le 1er janvier 2017)
+(Etat le 14 août 2018)
 
 Les Etats Parties à la présente Convention,
 considérant que la Charte des Nations Unies2 impose aux Etats l’obligation de
@@ -936,7 +936,7 @@ certifiée conforme de la présente Convention à tous les Etats visés à l’a
 
 Droits de l’homme et libertés fondamentales
 
-Champ d’application le 5 décembre 20167
+Champ d’application le 14 août 20187
 Etats parties
 
 Ratification
@@ -949,6 +949,7 @@ Arménie
 Autriche
 Belgique
 Belize
+Bénin
 Bolivie
 Bosnie et Herzégovine
 Brésil
@@ -970,6 +971,7 @@ Japon
 Kazakhstan
 Lesotho
 Lituanie
+Malawi
 Mali
 Malte
 Maroc*
@@ -979,8 +981,6 @@ Mongolie
 Monténégro
 Niger
 Nigéria
-Panama
-Paraguay
 
 8 novembre
 24 septembre
@@ -989,6 +989,7 @@ Paraguay
 7 juin
 2 juin
 14 août
+2 novembre
 17 décembre
 30 mars
 29 novembre
@@ -1010,6 +1011,7 @@ Paraguay
 27 février
 6 décembre
 14 août
+14 juillet
 1er juillet
 27 mars
 14 mai
@@ -1019,8 +1021,6 @@ Paraguay
 20 septembre
 24 juillet
 27 juillet
-24 juin
-3 août
 
 7
 
@@ -1035,6 +1035,7 @@ Entrée en vigueur
 2012
 2011
 2015 A
+2017
 2008
 2012
 2010
@@ -1056,6 +1057,7 @@ Entrée en vigueur
 2009 A
 2013
 2013
+2017 A
 2009
 2015
 2013
@@ -1065,8 +1067,6 @@ Entrée en vigueur
 2011
 2015
 2009 A
-2011
-2010
 
 23 décembre
 23 décembre
@@ -1075,6 +1075,7 @@ Entrée en vigueur
 7 juillet
 2 juillet
 13 septembre
+2 décembre
 23 décembre
 29 avril
 29 décembre
@@ -1096,6 +1097,7 @@ Entrée en vigueur
 23 décembre
 5 janvier
 13 septembre
+13 août
 23 décembre
 26 avril
 13 juin
@@ -1105,8 +1107,6 @@ Entrée en vigueur
 20 octobre
 23 août
 23 décembre
-24 juillet
-23 décembre
 
 2010
 2010
@@ -1115,6 +1115,7 @@ Entrée en vigueur
 2012
 2011
 2015
+2017
 2010
 2012
 2010
@@ -1136,6 +1137,7 @@ Entrée en vigueur
 2010
 2014
 2013
+2017
 2010
 2015
 2013
@@ -1145,59 +1147,77 @@ Entrée en vigueur
 2011
 2015
 2010
-2011
-2010
 
-RO 2016 4693. Une version du champ d’application mise à jour est publiée sur le site
-web du DFAE (www.dfae.admin.ch/traites).
+RO 2016 4693, 2018 3029.
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(www.dfae.admin.ch/traites).
 
 0.103.3
 
 Protection de toutes les personnes contre les disparitions forcées.
 Conv. internationale
 
+Entrée en vigueur
+
 Etats parties
 
 Ratification
 Adhésion (A)
 
-Entrée en vigueur
-
+Panama
+Paraguay
 Pays-Bas
+Aruba
 Partie caraïbe (Bonaire,
 Sint Eustatius et Saba)
 Portugal
 Pérou
 République centrafricaine
+République tchèque
 Samoa
 Serbie
 Slovaquie
 Sri Lanka
 Sénégal
-Suisse
+Seychelles
+Suisse*
 Togo
 Tunisie
 Ukraine*
 Uruguay
 Zambie
 
+24 juin
+3 août
 23 mars
+21 décembre
 
 2011
+2010
+2011
+2017
 
+24 juillet
+23 décembre
 22 avril
+21 décembre
 
 2011
+2010
+2011
+2017
 
 23 mars
 27 janvier
 26 septembre
 11 octobre
+8 février
 27 novembre
 18 mai
 15 décembre
 25 mai
 11 décembre
+18 janvier
 2 décembre
 21 juillet
 29 juin
@@ -1209,11 +1229,13 @@ Zambie
 2014
 2012 A
 2016 A
+2017
 2012
 2011
 2014
 2016
 2008
+2017 A
 2016
 2014
 2011
@@ -1225,11 +1247,13 @@ Zambie
 26 février
 26 octobre
 10 novembre
+10 mars
 27 décembre
 17 juin
 14 janvier
 24 juin
 23 décembre
+17 février
 1 janvier
 20 août
 29 juillet
@@ -1241,11 +1265,13 @@ Zambie
 2014
 2012
 2016
+2017
 2012
 2011
 2015
 2016
 2010
+2017
 2017
 2014
 2011
@@ -1254,8 +1280,8 @@ Zambie
 2011
 
 * Réserves et déclarations.
-Les réserves et déclarations ne sont pas publiées au RO, à l'exception de celles de la Suisse.
-Les textes en français et en anglais peuvent être consultés à l'adresse du site Internet des
+Les réserves et déclarations ne sont pas publiées au RO, à l’exception de celles de la Suisse.
+Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet des
 Nations Unies: http://treaties.un.org/ ou obtenus à la Direction du droit international public
 (DDIP), Section des traités internationaux, 3003 Berne.
 

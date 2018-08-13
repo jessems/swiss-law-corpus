@@ -4,30 +4,30 @@ sr: "0.103.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/757"
 title: "Internationales Übereinkommen vom 20. Dezember 2006 zum Schutz aller Personen vor dem Verschwindenlassen"
 lang: "de"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/757/20170101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2016-757-20170101-de-pdf-a.pdf"
+version: "2018-08-14"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/757/20180814/de/pdf-a/fedlex-data-admin-ch-eli-cc-2016-757-20180814-de-pdf-a.pdf"
 format: "pdf"
 ---
 
-Übersetzung1
+Übersetzung
 
 0.103.3
 
 Internationales Übereinkommen
 zum Schutz aller Personen vor dem Verschwindenlassen
 Abgeschlossen in New York am 20. Dezember 2006
-Von der Bundesversammlung genehmigt am 18. Dezember 20152
+Von der Bundesversammlung genehmigt am 18. Dezember 20151
 Ratifikationsurkunde von der Schweiz hinterlegt am 2. Dezember 2016
 In Kraft getreten für die Schweiz am 1. Januar 2017
 
-(Stand am 1. Januar 2017)
+(Stand am 14. August 2018)
 
 Die Vertragsstaaten dieses Übereinkommens,
-in der Erwägung, dass die Charta der Vereinten Nationen3 die Staaten verpflichtet,
+in der Erwägung, dass die Charta der Vereinten Nationen2 die Staaten verpflichtet,
 die allgemeine Achtung und Verwirklichung der Menschenrechte und Grundfreiheiten zu fördern,
 im Hinblick auf die Allgemeine Erklärung der Menschenrechte,
 eingedenk des Internationalen Paktes über wirtschaftliche, soziale und kulturelle
-Rechte4, des Internationalen Paktes über bürgerliche und politische Rechte5 und der
+Rechte3, des Internationalen Paktes über bürgerliche und politische Rechte4 und der
 anderen einschlägigen internationalen Übereinkünfte auf dem Gebiet der Menschenrechte, des humanitären Völkerrechts und des internationalen Strafrechts,
 eingedenk ferner der von der Generalversammlung der Vereinten Nationen in ihrer
 Resolution 47/133 vom 18. Dezember 1992 angenommenen Erklärung über den
@@ -47,14 +47,12 @@ sind wie folgt übereingekommen:
 
 AS 2016 4693; BBl 2014 453
 1
-Übersetzung des französischen Originaltextes
-2
 AS 2016 4687
-3
+2
 SR 0.120
-4
+3
 SR 0.103.1
-5
+4
 SR 0.103.2
 
 1
@@ -86,22 +84,24 @@ Verbrechen gegen die Menschlichkeit im Sinne des anwendbaren Völkerrechts dar
 und zieht die nach diesem Recht vorgesehenen Konsequenzen nach sich.
 Art. 6
 (1) Jeder Vertragsstaat trifft die erforderlichen Massnahmen, um zumindest folgende Personen strafrechtlich verantwortlich zu machen:
-a)
 
 2
 
+a)
+
 jede Person, die ein Verschwindenlassen begeht, anordnet, dazu auffordert,
 dazu anstiftet, es zu begehen versucht, Mittäter oder Gehilfe an einem Verschwindenlassen ist oder an ihm teilnimmt;
-
-Schutz aller Personen vor dem Verschwindenlassen. Internationales Übereink.
-
-0.103.3
 
 b)
 
 einen Vorgesetzten, der:
 i) wusste, dass Untergebene unter seiner tatsächlichen Führungsgewalt
 und Kontrolle ein Verbrechen des Verschwindenlassens begingen oder
+
+Schutz aller Personen vor dem Verschwindenlassen. Internationales Übereink.
+
+0.103.3
+
 zu begehen im Begriff waren, oder eindeutig darauf hinweisende Informationen bewusst ausser Acht liess,
 ii) die tatsächliche Verantwortung und Kontrolle über Tätigkeiten ausübte,
 die mit dem Verbrechen des Verschwindenlassens zusammenhingen,
@@ -110,7 +110,6 @@ iii) nicht alle in seiner Macht stehenden erforderlichen und angemessenen
 Massnahmen ergriff, um die Begehung eines Verschwindenlassens zu
 verhindern oder zu unterbinden oder die Angelegenheit den zuständigen
 Behörden zur Ermittlung und Strafverfolgung vorzulegen.
-
 c)
 
 Buchstabe b) lässt die strengeren Normen in Bezug auf die Verantwortlichkeit, die nach dem einschlägigen Völkerrecht für einen militärischen Befehlshaber oder eine tatsächlich als militärischer Befehlshaber handelnde
@@ -141,18 +140,19 @@ a)
 
 von langer Dauer ist und im Verhältnis zur ausserordentlichen Schwere dieser Straftat steht;
 
-3
-
-0.103.3
 b)
-
-Menschenrechte und Grundfreiheiten
 
 mit dem Zeitpunkt der Beendigung der Straftat des Verschwindenlassens
 beginnt, wobei zu berücksichtigen ist, dass die Straftat von Dauer ist.
 
 (2) Jeder Vertragsstaat gewährleistet das Recht der Opfer von Verschwindenlassen
 auf einen wirksamen Rechtsbehelf vor Ablauf der Verjährungsfrist.
+3
+
+0.103.3
+
+Menschenrechte und Grundfreiheiten
+
 Art. 9
 (1) Jeder Vertragsstaat trifft die erforderlichen Massnahmen, um seine Zuständigkeit zur Ausübung der Gerichtsbarkeit über die Straftat des Verschwindenlassens in
 folgenden Fällen zu begründen:
@@ -187,6 +187,10 @@ des Sachverhalts durch. Er zeigt den in Artikel 9 Absatz 1 bezeichneten Vertrags
 der Haft sowie der sie rechtfertigenden Umstände, und unterrichtet sie über das
 Ergebnis seiner vorläufigen Untersuchung oder seiner Ermittlungen und teilt ihnen
 mit, ob er seine Gerichtsbarkeit auszuüben beabsichtigt.
+(3) Eine auf Grund des Absatzes 1 in Haft befindliche Person kann unverzüglich
+mit dem nächsten zuständigen Vertreter des Staates, dessen Staatsangehörigkeit sie
+besitzt, oder, wenn sie staatenlos ist, mit dem Vertreter des Staates, in dem sie sich
+gewöhnlich aufhält, verkehren.
 
 4
 
@@ -194,10 +198,6 @@ Schutz aller Personen vor dem Verschwindenlassen. Internationales Übereink.
 
 0.103.3
 
-(3) Eine auf Grund des Absatzes 1 in Haft befindliche Person kann unverzüglich
-mit dem nächsten zuständigen Vertreter des Staates, dessen Staatsangehörigkeit sie
-besitzt, oder, wenn sie staatenlos ist, mit dem Vertreter des Staates, in dem sie sich
-gewöhnlich aufhält, verkehren.
 Art. 11
 (1) Der Vertragsstaat, der die Hoheitsgewalt über das Gebiet ausübt, in dem der
 einer Straftat des Verschwindenlassens Verdächtige aufgefunden wird, unterbreitet
@@ -228,19 +228,20 @@ a)
 über die notwendigen Befugnisse und Mittel verfügen, um die Untersuchung
 wirksam durchzuführen, einschliesslich des Zugangs zu den für ihre Untersuchung einschlägigen Unterlagen und Informationen;
 
-5
-
-0.103.3
 b)
-
-Menschenrechte und Grundfreiheiten
 
 falls erforderlich mit vorheriger Genehmigung eines Gerichts, das umgehend
 entscheidet, Zugang zu jedem Ort der Freiheitsentziehung oder zu jedem anderen Ort haben, sofern es hinreichende Gründe für die Annahme gibt, dass
 sich die verschwundene Person dort befindet.
 
 (4) Jeder Vertragsstaat trifft die erforderlichen Massnahmen, um alle Handlungen
-zu verhindern und zu ahnden, welche die Durchführung der Untersuchung behindern. Er stellt insbesondere sicher, dass die einer Straftat des Verschwindenlassens
+zu verhindern und zu ahnden, welche die Durchführung der Untersuchung behin5
+
+0.103.3
+
+Menschenrechte und Grundfreiheiten
+
+dern. Er stellt insbesondere sicher, dass die einer Straftat des Verschwindenlassens
 Verdächtigen nicht in der Lage sind, den Verlauf der Untersuchung durch die Ausübung von Druck oder durch Einschüchterungs- oder Vergeltungsmassnahmen
 gegenüber dem Beschwerdeführer, den Zeugen, den Verwandten der verschwundenen Person, ihrem Rechtsbeistand oder den an der Untersuchung Beteiligten zu
 beeinflussen.
@@ -270,14 +271,15 @@ kann.
 Vertragsstaat zur Auslieferung, wenn er stichhaltige Gründe für die Annahme hat,
 dass das Ersuchen gestellt worden ist, um eine Person wegen ihres Geschlechts,
 ihrer Rasse, ihrer Religion, ihrer Staatsangehörigkeit, ihrer ethnischen Herkunft,
-ihrer politischen Anschauungen oder ihrer Zugehörigkeit zu einer bestimmten sozia6
+ihrer politischen Anschauungen oder ihrer Zugehörigkeit zu einer bestimmten sozialen Gruppe zu verfolgen oder zu bestrafen, oder dass dieser Person aus einem dieser
+Gründe Schaden zugefügt werden könnte, wenn dem Ersuchen stattgegeben würde.
+
+6
 
 Schutz aller Personen vor dem Verschwindenlassen. Internationales Übereink.
 
 0.103.3
 
-len Gruppe zu verfolgen oder zu bestrafen, oder dass dieser Person aus einem dieser
-Gründe Schaden zugefügt werden könnte, wenn dem Ersuchen stattgegeben würde.
 Art. 14
 (1) Die Vertragsstaaten gewähren einander im grösstmöglichen Umfang Rechtshilfe
 im Zusammenhang mit Strafverfahren in Bezug auf die Straftat des Verschwindenlassens, einschliesslich der Überlassung aller ihnen zur Verfügung stehenden und für
@@ -311,12 +313,6 @@ b)
 
 die Behörden bezeichnen, die befugt sind, eine Freiheitsentziehung anzuordnen;
 
-7
-
-0.103.3
-
-Menschenrechte und Grundfreiheiten
-
 c)
 
 gewährleisten, dass jede Person, der die Freiheit entzogen ist, ausschliesslich
@@ -326,9 +322,14 @@ d)
 
 gewährleisten, dass jeder Person, der die Freiheit entzogen ist, gestattet wird,
 mit ihrer Familie, ihrem Rechtsbeistand oder jeder anderen Person ihrer
+7
+
+0.103.3
+
+Menschenrechte und Grundfreiheiten
+
 Wahl vorbehaltlich allein der gesetzlich vorgesehenen Bedingungen zu verkehren und von diesen besucht zu werden, oder, sofern es sich um eine Ausländerin oder einen Ausländer handelt, im Einklang mit dem anwendbaren
 Völkerrecht mit ihren Konsularbehörden zu verkehren;
-
 e)
 
 allen zuständigen und gesetzlich befugten Behörden und Einrichtungen Zugang zu den Orten der Freiheitsentziehung gewährleisten, falls erforderlich
@@ -348,9 +349,6 @@ Gerichten oder anderen zuständigen Behörden oder Einrichtungen zur Verfügung
 gestellt werden, die dazu nach dem Recht des betreffenden Vertragsstaats oder den
 einschlägigen internationalen Übereinkommen, deren Vertragsstaat der betreffende
 Staat ist, befugt sind. Zu den darin enthaltenen Informationen gehören zumindest:
-
-8
-
 a)
 
 die Identität der Person, der die Freiheit entzogen ist;
@@ -389,13 +387,16 @@ der Tag und die Uhrzeit der Freilassung oder Verlegung an einen anderen
 Ort der Freiheitsentziehung, der Bestimmungsort und die für die Verlegung
 zuständige Behörde.
 
+Art. 18
+(1) Vorbehaltlich der Artikel 19 und 20 gewährleistet jeder Vertragsstaat allen
+Personen, die ein berechtigtes Interesse an diesen Informationen haben, wie etwa
+
+8
+
 Schutz aller Personen vor dem Verschwindenlassen. Internationales Übereink.
 
 0.103.3
 
-Art. 18
-(1) Vorbehaltlich der Artikel 19 und 20 gewährleistet jeder Vertragsstaat allen
-Personen, die ein berechtigtes Interesse an diesen Informationen haben, wie etwa
 den Verwandten der Person, der die Freiheit entzogen ist, ihren Vertretern oder
 ihrem Rechtsbeistand, zumindest den Zugang zu folgenden Informationen:
 a)
@@ -443,14 +444,15 @@ Art. 20
 und den Zielen dieses Übereinkommens ausnahmsweise eingeschränkt werden,
 soweit dies unbedingt erforderlich und gesetzlich vorgesehen ist und sofern die
 Informationsübermittlung die Privatsphäre oder die Sicherheit der Person beeinträchtigen oder eine laufende strafrechtliche Untersuchung behindern würde oder
+andere gesetzlich vorgesehene gleichwertige Gründe dem entgegenstehen. Diese
+Einschränkungen des in Artikel 18 bezeichneten Informationsrechts sind nicht
+
 9
 
 0.103.3
 
 Menschenrechte und Grundfreiheiten
 
-andere gesetzlich vorgesehene gleichwertige Gründe dem entgegenstehen. Diese
-Einschränkungen des in Artikel 18 bezeichneten Informationsrechts sind nicht
 zulässig, wenn sie ein Verhalten im Sinne des Artikels 2 oder eine Verletzung des
 Artikels 17 Absatz 1 darstellen.
 (2) Unbeschadet der Prüfung, ob einer Person die Freiheit rechtmässig entzogen
@@ -485,22 +487,23 @@ Art. 23
 Angehörigen des öffentlichen Dienstes und anderer Personen, die mit dem Gewahrsam oder der Behandlung einer Person, der die Freiheit entzogen ist, befasst werden
 können, den erforderlichen Unterricht und die erforderliche Aufklärung über die
 einschlägigen Bestimmungen dieses Übereinkommens umfasst, um:
-a)
 
 10
 
+a)
+
 die Beteiligung dieser Bediensteten an Fällen von Verschwindenlassen zu
 verhüten;
-
-Schutz aller Personen vor dem Verschwindenlassen. Internationales Übereink.
-
-0.103.3
 
 b)
 
 die Bedeutung der Verhütung und der Ermittlungen in Bezug auf das Verschwindenlassen zu unterstreichen;
 
+Schutz aller Personen vor dem Verschwindenlassen. Internationales Übereink.
+
 c)
+
+0.103.3
 
 sicherzustellen, dass die Dringlichkeit der Aufklärung der Fälle von Verschwindenlassen anerkannt wird.
 
@@ -546,6 +549,8 @@ die Garantie der Nichtwiederholung.
 Schicksals der verschwundenen Person fortzuführen, trifft jeder Vertragsstaat die
 geeigneten Massnahmen in Bezug auf die Rechtsstellung verschwundener Personen,
 deren Schicksal noch nicht aufgeklärt worden ist, und die ihrer Verwandten, unter
+anderem hinsichtlich der sozialen Sicherung, finanzieller Angelegenheiten, des
+Familienrechts und der Eigentumsrechte.
 
 11
 
@@ -553,8 +558,6 @@ deren Schicksal noch nicht aufgeklärt worden ist, und die ihrer Verwandten, unt
 
 Menschenrechte und Grundfreiheiten
 
-anderem hinsichtlich der sozialen Sicherung, finanzieller Angelegenheiten, des
-Familienrechts und der Eigentumsrechte.
 (7) Jeder Vertragsstaat gewährleistet das Recht auf Bildung von Organisationen
 oder Vereinen, deren Ziel es ist, dazu beizutragen, die Umstände der Fälle von
 Verschwindenlassen und das Schicksal der verschwundenen Personen aufzuklären
@@ -585,15 +588,15 @@ berücksichtigen, und ein Kind, das fähig ist, sich eine eigene Meinung zu bild
 das Recht, diese Meinung frei zu äussern, die entsprechend seinem Alter und seiner
 Reife gebührend zu berücksichtigen ist.
 
-12
+Teil II
+Art. 26
+(1) Es wird ein Ausschuss über das Verschwindenlassen (im Folgenden als «Ausschuss» bezeichnet) errichtet, um die in diesem Übereinkommen festgelegten Auf12
 
 Schutz aller Personen vor dem Verschwindenlassen. Internationales Übereink.
 
 0.103.3
 
-Teil II
-Art. 26
-(1) Es wird ein Ausschuss über das Verschwindenlassen (im Folgenden als «Ausschuss» bezeichnet) errichtet, um die in diesem Übereinkommen festgelegten Aufgaben wahrzunehmen. Der Ausschuss besteht aus zehn unabhängigen und unparteiischen Sachverständigen von hohem sittlichen Ansehen und anerkannter Sachkenntnis auf dem Gebiet der Menschenrechte, die in ihrer persönlichen Eigenschaft
+gaben wahrzunehmen. Der Ausschuss besteht aus zehn unabhängigen und unparteiischen Sachverständigen von hohem sittlichen Ansehen und anerkannter Sachkenntnis auf dem Gebiet der Menschenrechte, die in ihrer persönlichen Eigenschaft
 tätig sind. Die Mitglieder des Ausschusses werden von den Vertragsstaaten auf der
 Grundlage einer gerechten geografischen Verteilung gewählt. Die Zweckmässigkeit
 der Beteiligung von Personen mit einschlägiger juristischer Erfahrung an der Arbeit
@@ -624,17 +627,16 @@ Amtszeit vorbehaltlich der Zustimmung der Mehrheit der Vertragsstaaten angehört
 Diese Zustimmung gilt als erteilt, sofern sich nicht mindestens die Hälfte der Vertragsstaaten binnen sechs Wochen, nachdem sie vom Generalsekretär der Vereinten
 Nationen von der vorgeschlagenen Ernennung unterrichtet wurde, dagegen ausspricht.
 (6) Der Ausschuss gibt sich eine Geschäftsordnung.
-
+(7) Der Generalsekretär der Vereinten Nationen stellt dem Ausschuss die Mittel, das
+Personal und die Einrichtungen zur Verfügung, die dieser zur wirksamen Durchführung der ihm obliegenden Aufgaben benötigt. Der Generalsekretär der Vereinten
+Nationen beruft die erste Sitzung des Ausschusses ein.
+(8) Die Mitglieder des Ausschusses haben Anspruch auf die Erleichterungen, Vorrechte und Immunitäten, die in den einschlägigen Abschnitten des Übereinkommens
 13
 
 0.103.3
 
 Menschenrechte und Grundfreiheiten
 
-(7) Der Generalsekretär der Vereinten Nationen stellt dem Ausschuss die Mittel, das
-Personal und die Einrichtungen zur Verfügung, die dieser zur wirksamen Durchführung der ihm obliegenden Aufgaben benötigt. Der Generalsekretär der Vereinten
-Nationen beruft die erste Sitzung des Ausschusses ein.
-(8) Die Mitglieder des Ausschusses haben Anspruch auf die Erleichterungen, Vorrechte und Immunitäten, die in den einschlägigen Abschnitten des Übereinkommens
 über die Vorrechte und Immunitäten der Vereinten Nationen für die im Auftrag der
 Organisation der Vereinten Nationen tätigen Sachverständigen vorgesehen sind.
 (9) Jeder Vertragsstaat verpflichtet sich, mit dem Ausschuss zusammenzuarbeiten
@@ -662,16 +664,15 @@ Art. 29
 Nationen innerhalb von zwei Jahren nach Inkrafttreten dieses Übereinkommens für
 den betreffenden Vertragsstaat einen Bericht über die Massnahmen vor, die er zur
 Erfüllung seiner Verpflichtungen aus dem Übereinkommen getroffen hat.
-
+(2) Der Generalsekretär der Vereinten Nationen stellt diesen Bericht allen Vertragsstaaten zur Verfügung.
+(3) Der Ausschuss prüft jeden Bericht; er kann die ihm geeignet erscheinenden
+Bemerkungen, Stellungnahmen oder Empfehlungen dazu abgeben. Diese Bemerkungen, Stellungnahmen oder Empfehlungen werden dem betreffenden Vertragsstaat zugeleitet, der von sich aus oder auf Ersuchen des Ausschusses auf sie antworten kann.
 14
 
 Schutz aller Personen vor dem Verschwindenlassen. Internationales Übereink.
 
 0.103.3
 
-(2) Der Generalsekretär der Vereinten Nationen stellt diesen Bericht allen Vertragsstaaten zur Verfügung.
-(3) Der Ausschuss prüft jeden Bericht; er kann die ihm geeignet erscheinenden
-Bemerkungen, Stellungnahmen oder Empfehlungen dazu abgeben. Diese Bemerkungen, Stellungnahmen oder Empfehlungen werden dem betreffenden Vertragsstaat zugeleitet, der von sich aus oder auf Ersuchen des Ausschusses auf sie antworten kann.
 (4) Der Ausschuss kann die Vertragsstaaten zudem um zusätzliche Angaben über
 die Durchführung dieses Übereinkommens ersuchen.
 Art. 30
@@ -714,6 +715,11 @@ Vertragsstaat mitgeteilt wurden, sobald diese verfügbar sind.
 (4) Der Ausschuss setzt seine Bemühungen, mit dem betreffenden Vertragsstaat
 zusammenzuarbeiten, so lange fort, wie das Schicksal der gesuchten Person nicht
 aufgeklärt ist. Er hält die den Antrag stellende Person auf dem Laufenden.
+Art. 31
+(1) Ein Vertragsstaat kann bei der Ratifizierung dieses Übereinkommens oder zu
+jedem späteren Zeitpunkt erklären, dass er die Zuständigkeit des Ausschusses zur
+Entgegennahme und Prüfung von Mitteilungen einzelner Personen oder im Namen
+einzelner Personen anerkennt, die der Hoheitsgewalt des betreffenden Staates unterstehen und die geltend machen, Opfer einer Verletzung dieses Übereinkommens
 
 15
 
@@ -721,11 +727,6 @@ aufgeklärt ist. Er hält die den Antrag stellende Person auf dem Laufenden.
 
 Menschenrechte und Grundfreiheiten
 
-Art. 31
-(1) Ein Vertragsstaat kann bei der Ratifizierung dieses Übereinkommens oder zu
-jedem späteren Zeitpunkt erklären, dass er die Zuständigkeit des Ausschusses zur
-Entgegennahme und Prüfung von Mitteilungen einzelner Personen oder im Namen
-einzelner Personen anerkennt, die der Hoheitsgewalt des betreffenden Staates unterstehen und die geltend machen, Opfer einer Verletzung dieses Übereinkommens
 durch diesen Vertragsstaat zu sein. Der Ausschuss nimmt keine Mitteilung entgegen,
 die einen Vertragsstaat betrifft, der keine derartige Erklärung abgegeben hat.
 (2) Der Ausschuss erklärt jede Mitteilung für unzulässig, wenn:
@@ -764,19 +765,18 @@ anerkennt, in denen ein Vertragsstaat geltend macht, ein anderer Vertragsstaat
 komme seinen Verpflichtungen aus dem Übereinkommen nicht nach. Der Ausschuss
 nimmt keine Mitteilungen entgegen, die einen Vertragsstaat betreffen, der keine
 derartige Erklärung abgegeben hat, und auch keine Mitteilungen von einem Vertragsstaat, der keine derartige Erklärung abgegeben hat.
-
-16
-
-Schutz aller Personen vor dem Verschwindenlassen. Internationales Übereink.
-
-0.103.3
-
 Art. 33
 (1) Erhält der Ausschuss zuverlässige Informationen, die darauf hinweisen, dass ein
 Vertragsstaat die Bestimmungen dieses Übereinkommens in schwerwiegender
 Weise verletzt, so kann er nach Konsultation des betreffenden Vertragsstaats eines
 oder mehrere seiner Mitglieder auffordern, einen Besuch durchzuführen und ihm
 unverzüglich zu berichten.
+16
+
+Schutz aller Personen vor dem Verschwindenlassen. Internationales Übereink.
+
+0.103.3
+
 (2) Der Ausschuss setzt den betreffenden Vertragsstaat schriftlich von seiner Absicht, einen Besuch durchzuführen, in Kenntnis und gibt die Zusammensetzung und
 den Zweck des Besuchs an. Der Vertragsstaat antwortet dem Ausschuss innerhalb
 einer angemessenen Frist.
@@ -803,16 +803,15 @@ so betreffen seine Verpflichtungen gegenüber dem Ausschuss nur Fälle von Versc
 Staat begonnen haben.
 Art. 36
 (1) Der Ausschuss legt den Vertragsstaaten und der Generalversammlung der Vereinten Nationen einen Jahresbericht über seine Tätigkeit auf Grund dieses Übereinkommens vor.
+(2) Bevor eine Stellungnahme über einen Vertragsstaat im Jahresbericht veröffentlicht wird, ist dieser Vertragsstaat vorab darüber zu unterrichten und ihm eine angemessene Frist einzuräumen, in der er darauf reagieren kann. Der Vertragsstaat kann
+die Veröffentlichung seiner Bemerkungen oder Stellungnahmen in dem Bericht
+beantragen.
 
 17
 
 0.103.3
 
 Menschenrechte und Grundfreiheiten
-
-(2) Bevor eine Stellungnahme über einen Vertragsstaat im Jahresbericht veröffentlicht wird, ist dieser Vertragsstaat vorab darüber zu unterrichten und ihm eine angemessene Frist einzuräumen, in der er darauf reagieren kann. Der Vertragsstaat kann
-die Veröffentlichung seiner Bemerkungen oder Stellungnahmen in dem Bericht
-beantragen.
 
 Teil III
 Art. 37
@@ -845,9 +844,6 @@ Art. 40
 Der Generalsekretär der Vereinten Nationen notifiziert allen Mitgliedstaaten der
 Vereinten Nationen und allen Staaten, die dieses Übereinkommen unterzeichnet
 haben oder ihm beigetreten sind,
-
-18
-
 a)
 
 die eingegangenen Unterzeichnungen, Ratifikationen und Beitritte nach Artikel 38;
@@ -856,12 +852,15 @@ b)
 
 den Zeitpunkt des Inkrafttretens dieses Übereinkommens nach Artikel 39.
 
+Art. 41
+Die Bestimmungen dieses Übereinkommens gelten ohne Einschränkung oder Ausnahme für alle Teile eines Bundesstaats.
+
+18
+
 Schutz aller Personen vor dem Verschwindenlassen. Internationales Übereink.
 
 0.103.3
 
-Art. 41
-Die Bestimmungen dieses Übereinkommens gelten ohne Einschränkung oder Ausnahme für alle Teile eines Bundesstaats.
 Art. 42
 (1) Jede Streitigkeit zwischen zwei oder mehr Vertragsstaaten über die Auslegung
 oder Anwendung dieses Übereinkommens, die nicht durch Verhandlungen oder die
@@ -878,8 +877,8 @@ gerichtete Notifikation zurücknehmen.
 Art. 43
 Dieses Übereinkommen lässt die Bestimmungen des humanitären Völkerrechts
 einschliesslich der Verpflichtungen der Hohen Vertragsparteien aus den vier Genfer
-Abkommen vom 12. August 19496 und ihren zwei Zusatzprotokollen vom 8. Juni
-19777 sowie die Möglichkeit jedes Vertragsstaats, dem Internationalen Komitee vom
+Abkommen vom 12. August 19495 und ihren zwei Zusatzprotokollen vom 8. Juni
+19776 sowie die Möglichkeit jedes Vertragsstaats, dem Internationalen Komitee vom
 Roten Kreuz in Situationen, die nicht vom humanitären Völkerrecht erfasst werden,
 den Besuch an Orten der Freiheitsentziehung zu gestatten, unberührt.
 Art. 44
@@ -889,8 +888,12 @@ Befürwortet innerhalb von vier Monaten nach dem Datum der Übermittlung wenigst
 (2) Jede Änderung, die mit Zweidrittelmehrheit der auf der Konferenz anwesenden
 und abstimmenden Vertragsstaaten beschlossen wird, wird vom Generalsekretär der
 Vereinten Nationen allen Vertragsstaaten zur Annahme vorgelegt.
+(3) Eine nach Absatz 1 beschlossene Änderung tritt in Kraft, wenn zwei Drittel der
+Vertragsstaaten dieses Übereinkommens sie nach Massgabe der in ihrer Verfassung
+vorgesehenen Verfahren angenommen haben.
+
+5
 6
-7
 
 SR 0.518.12; 0.518.23; 0.518.42; 0.518.51
 SR 0.518.521; 0.518.522
@@ -901,9 +904,6 @@ SR 0.518.521; 0.518.522
 
 Menschenrechte und Grundfreiheiten
 
-(3) Eine nach Absatz 1 beschlossene Änderung tritt in Kraft, wenn zwei Drittel der
-Vertragsstaaten dieses Übereinkommens sie nach Massgabe der in ihrer Verfassung
-vorgesehenen Verfahren angenommen haben.
 (4) Treten die Änderungen in Kraft, so sind sie für die Vertragsstaaten, die sie
 angenommen haben, verbindlich, während für die anderen Vertragsstaaten weiterhin
 die Bestimmungen dieses Übereinkommens und alle früher von ihnen angenommenen Änderungen gelten.
@@ -920,7 +920,7 @@ Schutz aller Personen vor dem Verschwindenlassen. Internationales Übereink.
 
 0.103.3
 
-Geltungsbereich am 5. Dezember 20168
+Geltungsbereich am 14. August 20187
 Vertragsstaaten
 
 Ratifikation
@@ -933,6 +933,7 @@ Argentinien
 Armenien
 Belgien
 Belize
+Benin
 Bolivien
 Bosnien und Herzegowina
 Brasilien
@@ -954,6 +955,7 @@ Kolumbien
 Kuba*
 Lesotho
 Litauen
+Malawi
 Mali
 Malta
 Marokko*
@@ -962,12 +964,10 @@ Mexiko
 Mongolei
 Montenegro
 Niederlande
+Aruba
 Karibische Gebiete (Bonaire,
 Sint Eustatius und Saba)
 Niger
-Nigeria
-Österreich
-Panama
 
 8. November 2007
 14. Dezember 2007
@@ -977,6 +977,7 @@ Panama
 2011
 14. August
 2015 B
+2. November 2017
 17. Dezember 2008
 30. März
 2012
@@ -1011,6 +1012,8 @@ Panama
 6. Dezember 2013
 14. August
 2013
+14. Juli
+2017 B
 1. Juli
 2009
 27. März
@@ -1026,6 +1029,7 @@ Panama
 20. September 2011
 23. März
 2011
+21. Dezember 2017
 
 23. Dezember 2010
 23. Dezember 2010
@@ -1034,6 +1038,7 @@ Panama
 2. Juli
 2011
 13. September 2015
+2. Dezember 2017
 23. Dezember 2010
 29. April
 2012
@@ -1062,6 +1067,8 @@ Panama
 5. Januar
 2014
 13. September 2013
+13. August
+2017
 23. Dezember 2010
 26. April
 2015
@@ -1075,33 +1082,24 @@ Panama
 2011
 22. April
 2011
+21. Dezember 2017
 
 23. März
 24. Juli
-27. Juli
-7. Juni
-24. Juni
 
 22. April
-2011
 23. August
-2015
-23. Dezember 2010
-7. Juli
-2012
-24. Juli
-2011
 
-8
+7
 
 2011
 2015
-2009 B
-2012
-2011
 
-Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (www.eda.admin.ch/vertraege).
+2011
+2015
+
+AS 2016 4693, 2018 3029. Eine aktualisierte Fassung des Geltungsbereiches findet sich
+auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
 
 21
 
@@ -1116,23 +1114,34 @@ Beitritt (B)
 
 Inkrafttreten
 
+Nigeria
+Österreich
+Panama
 Paraguay
 Peru
 Portugal
 Sambia
 Samoa
-Schweiz
+Schweiz*
 Senegal
 Serbien
+Seychellen
 Slowakei
 Spanien
 Sri Lanka
 Togo
+Tschechische Republik
 Tunesien
 Ukraine*
 Uruguay
 Zentralafrikanische Republik
 
+27. Juli
+2009 B
+7. Juni
+2012
+24. Juni
+2011
 3. August
 2010
 26. September 2012 B
@@ -1145,12 +1154,16 @@ Zentralafrikanische Republik
 11. Dezember 2008
 18. Mai
 2011
+18. Januar
+2017 B
 15. Dezember 2014
 24. September 2009
 25. Mai
 2016
 21. Juli
 2014
+8. Februar
+2017
 29. Juni
 2011
 14. August
@@ -1160,6 +1173,11 @@ Zentralafrikanische Republik
 11. Oktober
 2016 B
 
+23. Dezember 2010
+7. Juli
+2012
+24. Juli
+2011
 23. Dezember 2010
 26. Oktober
 2012
@@ -1173,6 +1191,8 @@ Zentralafrikanische Republik
 23. Dezember 2010
 17. Juni
 2011
+17. Februar
+2017
 14. Januar
 2015
 23. Dezember 2010
@@ -1180,6 +1200,8 @@ Zentralafrikanische Republik
 2016
 20. August
 2014
+10. März
+2017
 29. Juli
 2011
 13. September 2015
@@ -1189,7 +1211,7 @@ Zentralafrikanische Republik
 * Vorbehalte und Erklärungen.
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme
 jener der Schweiz. Die französischen und englischen Texte können auf der Internetseite der
-Vereinten Nationen: http://treaties.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
+Vereinten Nationen: http://treaties.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden.
 
 Erklärungen
 Schweiz

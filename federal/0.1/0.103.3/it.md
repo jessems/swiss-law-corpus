@@ -4,12 +4,12 @@ sr: "0.103.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/757"
 title: "Convenzione internazionale del 20 dicembre 2006 per la protezione di tutte le persone dalla sparizione forzata"
 lang: "it"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/757/20170101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2016-757-20170101-it-pdf-a.pdf"
+version: "2018-08-14"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/757/20180814/it/pdf-a/fedlex-data-admin-ch-eli-cc-2016-757-20180814-it-pdf-a.pdf"
 format: "pdf"
 ---
 
-Traduzione1
+Traduzione
 
 0.103.3
 
@@ -17,17 +17,17 @@ Convenzione internazionale
 per la protezione di tutte le persone
 dalla sparizione forzata
 Conclusa a New York il 20 dicembre 2006
-Approvata dall’Assemblea federale il 18 dicembre 20152
+Approvata dall’Assemblea federale il 18 dicembre 20151
 Strumento di ratifica depositato dalla Svizzera il 2 dicembre 2016
 Entrata in vigore per la Svizzera il 1° gennaio 2017
 
-(Stato 1° gennaio 2017)
+(Stato 14 agosto 2018)
 
 Gli Stati Parte alla presente Convenzione,
-considerato l’obbligo degli Stati secondo la Carta delle Nazioni Unite3 di promuovere l’universale rispetto e l’osservanza dei diritti dell’uomo e delle libertà fondamentali;
+considerato l’obbligo degli Stati secondo la Carta delle Nazioni Unite2 di promuovere l’universale rispetto e l’osservanza dei diritti dell’uomo e delle libertà fondamentali;
 in considerazione della Dichiarazione universale dei diritti dell’uomo;
-richiamati il Patto internazionale sui diritti economici, sociali e culturali4, il Patto
-internazionale sui diritti civili e politici5 e gli altri strumenti internazionali rilevanti
+richiamati il Patto internazionale sui diritti economici, sociali e culturali3, il Patto
+internazionale sui diritti civili e politici4 e gli altri strumenti internazionali rilevanti
 in materia di diritti dell’uomo, diritto umanitario e diritto internazionale penale;
 richiamata altresì la Dichiarazione sulla protezione di tutte le persone dalla sparizione forzata, adottata dall’Assemblea Generale delle Nazioni Unite con risoluzione
 47/133 del 18 dicembre 1992;
@@ -44,14 +44,12 @@ hanno convenuto quanto segue:
 
 RU 2016 4693; FF 2014 417
 1
-Dal testo originale francese.
-2
 RU 2016 4687
-3
+2
 RS 0.120
-4
+3
 RS 0.103.1
-5
+4
 RS 0.103.2
 
 1
@@ -864,8 +862,8 @@ generale delle Nazioni Unite.
 Art. 43
 La presente Convenzione non pregiudica le disposizioni del diritto internazionale
 umanitario, compresi gli obblighi delle Alte Parti Contraenti in virtù delle quattro
-Convenzioni di Ginevra del 12 agosto 19496 e dei due Protocolli addizionali
-dell’8 giugno 19777, né pregiudica la possibilità di cui dispone ogni Stato di autorizzare il Comitato internazionale della Croce Rossa a visitare i luoghi di detenzione in
+Convenzioni di Ginevra del 12 agosto 19495 e dei due Protocolli addizionali
+dell’8 giugno 19776, né pregiudica la possibilità di cui dispone ogni Stato di autorizzare il Comitato internazionale della Croce Rossa a visitare i luoghi di detenzione in
 situazioni non regolate dal diritto internazionale umanitario.
 Art. 44
 1. Ogni Stato Parte alla presente Convenzione può proporre un emendamento alla
@@ -889,8 +887,8 @@ spagnolo fanno egualmente fede, è depositata presso il Segretario generale dell
 Nazioni Unite.
 2. Il Segretario generale delle Nazioni Unite trasmette una copia certificata conforme della presente Convenzione a tutti gli Stati menzionati nell’articolo 38.
 (Seguono le firme)
+5
 6
-7
 
 18
 
@@ -901,7 +899,7 @@ Protezione di tutte le persone dalla sparizione forzata. Conv. internazionale
 
 0.103.3
 
-Campo d’applicazione il 5 dicembre 20168
+Campo d’applicazione il 14 agosto 20187
 Stati partecipanti
 
 Ratifica
@@ -913,11 +911,13 @@ Armenia
 Austria
 Belgio
 Belize
+Benin
 Bolivia
 Bosnia ed Erzegovina
 Brasile
 Burkina Faso
 Cambogia
+Ceca, Repubblica
 Cile
 Colombia
 Costa Rica
@@ -934,6 +934,7 @@ Italia
 Kazakistan
 Lesotho
 Lituania
+Malawi
 Mali
 Malta
 Marocco*
@@ -943,10 +944,6 @@ Mongolia
 Montenegro
 Niger
 Nigeria
-Paesi Bassi
-Parte caraibica (Bonaire,
-Sant’Eustachio e Saba)
-Panama
 
 8 novembre
 14 dicembre
@@ -954,11 +951,13 @@ Panama
 7 giugno
 2 giugno
 14 agosto
+2 novembre
 17 dicembre
 30 marzo
 29 novembre
 3 dicembre
 27 giugno
+8 febbraio
 8 dicembre
 11 luglio
 16 febbraio
@@ -975,6 +974,7 @@ Panama
 27 febbraio
 6 dicembre
 14 agosto
+14 luglio
 1° luglio
 27 marzo
 14 maggio
@@ -984,7 +984,10 @@ Panama
 20 settembre
 24 luglio
 27 luglio
-23 marzo
+
+7
+
+Entrata in vigore
 
 2007
 2007
@@ -992,11 +995,13 @@ Panama
 2012
 2011
 2015 A
+2017
 2008
 2012
 2010
 2009
 2013 A
+2017
 2009
 2012
 2012
@@ -1013,6 +1018,7 @@ Panama
 2009 A
 2013
 2013
+2017 A
 2009
 2015
 2013
@@ -1022,7 +1028,6 @@ Panama
 2011
 2015
 2009 A
-2011
 
 23 dicembre
 23 dicembre
@@ -1030,11 +1035,13 @@ Panama
 7 luglio
 2 luglio
 13 settembre
+2 dicembre
 23 dicembre
 29 aprile
 29 dicembre
 23 dicembre
 27 luglio
+10 marzo
 23 dicembre
 10 agosto
 17 marzo
@@ -1051,6 +1058,7 @@ Panama
 23 dicembre
 5 gennaio
 13 settembre
+13 agosto
 23 dicembre
 26 aprile
 13 giugno
@@ -1060,7 +1068,6 @@ Panama
 20 ottobre
 23 agosto
 23 dicembre
-22 aprile
 
 2010
 2010
@@ -1068,11 +1075,13 @@ Panama
 2012
 2011
 2015
+2017
 2010
 2012
 2010
 2010
 2013
+2017
 2010
 2012
 2012
@@ -1089,6 +1098,7 @@ Panama
 2010
 2014
 2013
+2017
 2010
 2015
 2013
@@ -1098,26 +1108,10 @@ Panama
 2011
 2015
 2010
-2011
 
-23 marzo
-24 giugno
-
-2011
-2011
-
-22 aprile
-24 luglio
-
-2011
-2011
-
-8
-
-Entrata in vigore
-
-Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE (www.dfae.admin.ch/trattati).
+RU 2016 4693 e 2018 3029.
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet
+del DFAE (www.dfae.admin.ch/trattati).
 
 19
 
@@ -1125,33 +1119,56 @@ DFAE (www.dfae.admin.ch/trattati).
 
 Diritti dell’uomo e libertà fondamentali
 
+Entrata in vigore
+
 Stati partecipanti
 
 Ratifica
 Adesione (A)
 
+Paesi Bassi
+Aruba
+Parte caraibica (Bonaire,
+Sant’Eustachio e Saba)
+Panama
 Paraguay
 Perù
 Portogallo
 Rep. Centrafricana
 Samoa
+Seicelle
 Senegal
 Serbia
 Slovacchia
 Spagna
 Sri Lanka
-Svizzera
+Svizzera*
 Togo
 Tunisia
 Ucraina*
 Uruguay
 Zambia
 
+23 marzo
+21 dicembre
+
+2011
+2017
+
+22 aprile
+21 dicembre
+
+2011
+2017
+
+23 marzo
+24 giugno
 3 agosto
 26 settembre
 27 gennaio
 11 ottobre
 27 novembre
+18 gennaio
 11 dicembre
 18 maggio
 15 dicembre
@@ -1164,13 +1181,14 @@ Zambia
 4 marzo
 4 aprile
 
-Entrata in vigore
-
+2011
+2011
 2010
 2012 A
 2014
 2016 A
 2012
+2017 A
 2008
 2011
 2014
@@ -1183,11 +1201,14 @@ Entrata in vigore
 2009
 2011
 
+22 aprile
+24 luglio
 23 dicembre
 26 ottobre
 26 febbraio
 10 novembre
 27 dicembre
+17 febbraio
 23 dicembre
 17 giugno
 14 gennaio
@@ -1200,11 +1221,14 @@ Entrata in vigore
 23 dicembre
 4 maggio
 
+2011
+2011
 2010
 2012
 2014
 2016
 2012
+2017
 2010
 2011
 2015
@@ -1254,10 +1278,8 @@ Germania
 Giappone (art. 32)
 Lituania
 Mali
-
 Montenegro
-Paesi Bassi e Parte caraibica
-(Bonaire, Sant’Eustachio e Saba)
+Paesi Bassi e Parte caraibica (Bonaire, Sant’Eustachio e Saba)
 Perù (art. 31)
 Portogallo
 Serbia
