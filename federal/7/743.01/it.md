@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/853"
 title: "Legge federale del 23 giugno 2006 sugli impianti a fune adibiti al trasporto di persone (Legge sugli impianti a fune, LIFT)"
 short: "LIFT"
 lang: "it"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/853/20180101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-853-20180101-it-pdf-a.pdf"
+version: "2018-08-14"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/853/20180814/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-853-20180814-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sugli impianti a fune adibiti al trasporto di persone
 743.01
 
 (Legge sugli impianti a fune, LIFT)
-del 23 giugno 2006 (Stato 1° gennaio 2018)
+del 23 giugno 2006 (Stato 14 agosto 2018)
 
 L’Assemblea federale della Confederazione Svizzera,
 visto l’articolo 87 della Costituzione federale1;
@@ -891,7 +891,8 @@ Art. 29a32
 Disposizione transitoria della modifica del 17 marzo 2017
 
 Le autorizzazioni d’esercizio degli impianti a fune che beneficiano di una concessione rilasciate prima della modifica del 17 marzo 2017 sono considerate di durata
-indeterminata se sono state rilasciate o rinnovate prima della scadenza della concessione.
+indeterminata se sono state rilasciate o rinnovate con una scadenza uguale a quella
+della concessione.
 Art. 30
 
 Referendum ed entrata in vigore
@@ -903,12 +904,14 @@ Data dell’entrata in vigore: 1° gennaio 200733
 
 31
 32
+
 33
 
 Abrogato dal n. I 8 della LF del 17 mar. 2017 sul programma di stabilizzazione 2017–
 2019, con effetto dal 1° gen. 2018 (RU 2017 5205; FF 2016 4135).
 Introdotto dal n. I 8 della LF del 17 mar. 2017 sul programma di stabilizzazione 2017–
-2019, in vigore dal dal 1° gen. 2018 (RU 2017 5205; FF 2016 4135).
+2019 (RU 2017 5205; FF 2016 4135). Correzione della CdR dell’AF del 16 lug. 2018,
+pubbligato il 14 ago. 2018 (RU 2018 3017).
 DCF del 21 dic. 2006.
 
 13
