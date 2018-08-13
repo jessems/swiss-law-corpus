@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/853"
 title: "Bundesgesetz vom 23. Juni 2006 über Seilbahnen zur Personenbeförderung (Seilbahngesetz, SebG)"
 short: "SebG"
 lang: "de"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/853/20180101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-853-20180101-de-pdf-a.pdf"
+version: "2018-08-14"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/853/20180814/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-853-20180814-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz
 743.01
 
 (Seilbahngesetz, SebG)
-vom 23. Juni 2006 (Stand am 1. Januar 2018)
+vom 23. Juni 2006 (Stand am 14. August 2018)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf Artikel 87 der Bundesverfassung1,
@@ -882,10 +882,12 @@ Datum des Inkrafttretens: 1. Januar 200732
 
 30
 31
+
 32
 
 Aufgehoben durch Ziff. I 8 des BG vom 17. März 2017 über das Stabilisierungsprogramm 2017–2019, mit Wirkung seit 1. Jan. 2018 (AS 2017 5205; BBl 2016 4691).
-Eingefügt durch Ziff. I 8 des BG vom 17. März 2017 über das Stabilisierungsprogramm 2017–2019, in Kraft seit 1. Jan. 2018 (AS 2017 5205; BBl 2016 4691).
+Eingefügt durch Ziff. I 8 des BG vom 17. März 2017 über das Stabilisierungsprogramm 2017–2019, in Kraft seit 1. Jan. 2018 (AS 2017 5205; BBl 2016 4691). Die Berichtigung der Redaktionskommission der BVers vom 16. Juli 2018, publiziert am
+14. Aug. 2018, betrifft nur den französischen und italienischen Text (AS 2018 3017).
 BRB vom 21. Dez. 2006
 
 13
