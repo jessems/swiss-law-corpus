@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/853"
 title: "Loi fédérale du 23 juin 2006 sur les installations à câbles transportant des personnes (Loi sur les installations à câbles, LICa)"
 short: "LICa"
 lang: "fr"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/853/20180101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-853-20180101-fr-pdf-a.pdf"
+version: "2018-08-14"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/853/20180814/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-853-20180814-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Loi fédérale
 sur les installations à câbles transportant des personnes*
 (Loi sur les installations à câbles, LICa)
-du 23 juin 2006 (Etat le 1er janvier 2018)
+du 23 juin 2006 (Etat le 14 août 2018)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu l’art. 87 de la Constitution1,
@@ -924,8 +924,8 @@ Disposition transitoire relative à la modification du 17 mars 2017
 
 Les autorisations d’exploiter des installations à câbles au bénéfice d’une concession
 qui ont été délivrées avant la modification du 17 mars 2017 sont considérées de
-durée illimitée lorsqu’elles ont été octroyées ou renouvelées avant l’échéance de la
-concession.
+durée illimitée lorsqu’elles ont été octroyées ou renouvelées avec une échéance
+identique à celle de la concession.
 Art. 30
 
 Référendum et entrée en vigueur
@@ -937,12 +937,14 @@ Date de l’entrée en vigueur: 1er janvier 200732
 
 30
 31
+
 32
 
 Abrogé par le ch. I 8 de la LF du 17 mars 2017 sur le programme de stabilisation
 2017-2019, avec effet au 1er janv. 2018 (RO 2017 5205; FF 2016 4519).
 Introduit par le ch. I 8 de la LF du 17 mars 2017 sur le programme de stabilisation
-2017-2019, en vigueur depuis le 1er janv. 2018 (RO 2017 5205; FF 2016 4519).
+2017-2019, en vigueur depuis le 1er janv. 2018 (RO 2017 5205; FF 2016 4519). Erratum
+de la CdR de l’Ass. féd. du 16 juil. 2018, publié le 14 août 2018 (RO 2018 3017).
 ACF du 21 déc. 2006
 
 13
