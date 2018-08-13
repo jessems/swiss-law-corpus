@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "941.100"
 title: "Legge sul turismo"
 lang: "it"
-version: "2018-04-13"
-source: "https://www.lexfind.ch/tolv/111154/it"
+version: "2018-08-14"
+source: "https://www.lexfind.ch/tolv/111161/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20697"
 format: "pdf"
 ---
@@ -74,8 +74,8 @@ e delle associazioni di categoria del settore turistico.
 
 941.100
 3I consiglieri di amministrazione delle OTR possono rimanere in carica per un periodo massimo di
-
 12 anni.
+
 Funzionamento
 1Le OTR registrano la contabilità seguendo il piano contabile definito dal Consiglio di
 Art. 6
@@ -156,8 +156,8 @@ Il Consiglio di Stato ha i seguenti compiti:
 a) sostenere la politica turistica cantonale e seguirne regolarmente lo sviluppo;
 b) coordinare la politica turistica con le altre politiche settoriali cantonali;
 c) sottoporre al Gran Consiglio, ogni quattro anni, la richiesta del credito quadro destinato a
-finanziare l’attività dell’ATT e del credito quadro per la concessione di sussidi agli investimenti
-e alle attività turistiche;
+finanziare l’attività dell’ATT e del credito quadro per la concessione di misure in favore degli
+investimenti e delle attività turistiche;3
 d) stanziare ed erogare annualmente il contributo all’ATT in base al piano strategico e finanziario
 quadriennale, aggiornato annualmente, per lo svolgimento delle attività di cui all’art. 15;
 e) formulare i criteri per l’elaborazione dei piani strategici e dei piani contabili;
@@ -201,16 +201,19 @@ h) raccogliere e gestire le informazioni sull’offerta turistica nel proprio co
 i)
 curare la rete dei sentieri escursionistici come previsto dalla legge sui percorsi pedonali ed i
 sentieri escursionistici del 9 febbraio 1994 (LCPS);
-j)
-fissare l’aliquota per gli importi annuali fissi secondo l’offerta turistica esistente nel
-comprensorio di cui all’art. 21 cpv. 5 e la percentuale per il calcolo dei contributi comunali di
-cui all’art. 24 cpv. 4;
+
+3
+
+Lett. modificata dalla L 21.6.2018; in vigore dal 14.8.2018 - BU 2018, 319.
 3
 
 941.100
-k)
+j)
 
-fatturare, incassare e amministrare la tassa di soggiorno, la tassa di promozione sull’alloggio
+fissare l’aliquota per gli importi annuali fissi secondo l’offerta turistica esistente nel
+comprensorio di cui all’art. 21 cpv. 5 e la percentuale per il calcolo dei contributi comunali di
+cui all’art. 24 cpv. 4;
+k) fatturare, incassare e amministrare la tassa di soggiorno, la tassa di promozione sull’alloggio
 e il contributo comunale;
 l)
 assicurare il riversamento all’ATT del 20% della tassa di promozione;
@@ -270,11 +273,12 @@ non dispongono dei mezzi finanziari sufficienti per svolgere i compiti di animaz
 informazione, sviluppo e coordinamento dei prodotti turistici, debitamente comprovati nei piani
 strategici e finanziari regionali.
 2Il fondo è alimentato da un prelevamento del 5% massimo della tassa di soggiorno.
-3Il fondo è gestito dall’ATT, che valuta annualmente la percentuale di prelevamento, tenendo
-conto del fabbisogno del fondo.
 4
 
 941.100
+3Il fondo è gestito dall’ATT, che valuta annualmente la percentuale di prelevamento, tenendo
+
+conto del fabbisogno del fondo.
 4Le OTR possono ricorrere al fondo soltanto per far fronte a bisogni reali corrispondenti agli
 
 obiettivi della strategia turistica regionale e cantonale.
@@ -334,11 +338,12 @@ Tassa di promozione
 1La tassa di promozione è destinata al finanziamento delle attività di promozione del
 Art. 23
 prodotto turistico.
-2Sono soggetti al pagamento della tassa tutti i datori di alloggio e gli esercizi pubblici senza
-alloggio.
 5
 
 941.100
+2Sono soggetti al pagamento della tassa tutti i datori di alloggio e gli esercizi pubblici senza
+
+alloggio.
 3L’importo della tassa, differenziato in funzione delle categorie di alloggio, è di fr. 0.20 al minimo e
 
 di fr. 2.– al massimo per pernottamento assoggettato alla tassa di soggiorno.
@@ -362,33 +367,47 @@ Art. 25
 obblighi.
 2La tassazione d’ufficio si basa sugli elementi conosciuti e sul confronto con situazioni analoghe.
 TITOLO III
-Sussidi cantonali
+Misure cantonali4
 In generale
-1Lo Stato può concedere sussidi per investimenti e attività, che non siano di
+1Lo Stato può adottare misure che consistono nell’aggiudicazione di commesse
 Art. 26
-competenza abituale degli enti pubblici e che, di norma, abbiano dimensioni e carattere strategici
-e/o sovraregionali, destinati a migliorare l’offerta turistica e a facilitare la sua gestione.
-2I sussidi sono finanziati mediante un credito quadro quadriennale, stanziato dal Gran Consiglio
-con decreto legislativo sottoposto a referendum finanziario facoltativo.
+pubbliche e nella concessione di sussidi per investimenti e attività, che non siano di competenza
+abituale degli enti pubblici e che, di norma, abbiano dimensioni e carattere strategici e/o
+sovraregionali, destinati a migliorare l’offerta turistica e a facilitare la sua gestione.5
+2Le misure sono finanziate mediante un credito quadro quadriennale, stanziato dal Gran Consiglio
+con decreto legislativo sottoposto a referendum finanziario facoltativo.6
 3La ripartizione del credito quadro sui singoli anni è stabilita dal Consiglio di Stato nel Piano
 finanziario degli investimenti.
-4Il sussidio massimo per progetto è pari a un milione di franchi.
+4Possono essere concesse misure fino a un massimo di un milione di franchi per progetto.7
 Categorie di progetti
-Art. 27
-Gli investimenti e le attività sussidiate si suddividono principalmente nelle seguenti
-categorie:
+Art. 278 Gli investimenti e le attività oggetto di misure si suddividono principalmente nelle
+seguenti categorie:
 a) investimenti strutturali;
 b) studi, iniziative, attività e progetti speciali;
 c) progetti interdipartimentali, intercantonali e federali;
-d) contratti e mandati di prestazione.
+d) altri contratti e mandati;
+e) quote di membro ad associazioni nazionali a sostegno del turismo.
 Percentuale del sussidio
 1Il sussidio per progetti di cui all’art 27, lett. a non può superare il 30% del costo
 Art. 28
 preventivato del progetto.
 2Il sussidio per progetti di cui all’art 27, lett. b e c non può superare il 90% del costo preventivato
 del progetto.
-3Il Consiglio di Stato può finanziare fino al 100% specifici contratti o mandati di prestazione a
-favore del turismo cantonale, di cui all’art. 27 lett. d.
+3Il Consiglio di Stato può finanziare fino al 100% specifici contratti o mandati a favore del turismo
+cantonale, di cui all’art. 27 lett. d.9
+Titolo modificato dalla L 21.6.2018; in vigore dal 14.8.2018 - BU 2018, 319.
+Cpv. modificato dalla L 21.6.2018; in vigore dal 14.8.2018 - BU 2018, 319.
+6 Cpv. modificato dalla L 21.6.2018; in vigore dal 14.8.2018 - BU 2018, 319.
+7 Cpv. modificato dalla L 21.6.2018; in vigore dal 14.8.2018 - BU 2018, 319.
+8 Art. modificato dalla L 21.6.2018; in vigore dal 14.8.2018 - BU 2018, 319 e 333.
+9 Cpv. modificato dalla L 21.6.2018; in vigore dal 14.8.2018 - BU 2018, 319 e 333.
+4
+5
+
+6
+
+941.100
+
 Forma del sussidio
 Art. 29
 Lo Stato può concedere sussidi nelle seguenti forme:
@@ -400,9 +419,6 @@ Art. 30
 a) la concordanza del progetto con gli obiettivi della strategia turistica cantonale;
 b) l’importanza del progetto per il turismo ticinese;
 c) la sostenibilità finanziaria del progetto;
-6
-
-941.100
 d) il piano di finanziamento;
 e) la disponibilità finanziaria.
 2I criteri sono di regola cumulativi. Le eccezioni sono stabilite dal regolamento.
@@ -413,8 +429,7 @@ Art. 31
 3Se necessario, il Consiglio di Stato può concedere l’esenzione al rimborso durante i primi 5 anni.
 4I rapporti giuridici relativi ai mutui concessi ai richiedenti sono retti da contratti di diritto pubblico.
 Autorità competenti
-Art. 32
-I sussidi vengono concessi dal Consiglio di Stato che ne stabilisce la forma, le
+Art. 3210 Le misure vengono concesse dal Consiglio di Stato che ne stabilisce la forma, le
 condizioni, gli oneri, l’ammortamento e le eventuali garanzie e/o contropartite richieste al
 beneficiario.
 Obbligo di informazione
@@ -429,7 +444,8 @@ alienato con lucro, il Consiglio di Stato può decretare la restituzione totale 
 2L’obbligo di restituzione si estingue dopo un periodo di 20 anni dalla data dell’assegnazione del
 sussidio.
 3A garanzia dell’obbligo di restituzione compete allo Stato un diritto di ipoteca legale ai sensi
-dell’art. 836 del Codice civile svizzero. Esso è di rango prevalente agli altri pegni immobiliari.
+dell’art. 836 del Codice civile svizzero, che richiede per la sua validità l’iscrizione nel registro
+fondiario.11
 Diritto suppletorio
 Art. 35
 Per il resto sono applicabili le disposizioni di cui al capitolo III della legge sui sussidi
@@ -447,10 +463,19 @@ La decisione di tassazione cresciuta in giudicato costituisce titolo di rigetto 
 dell’opposizione ai sensi dell’art. 80 della legge federale sulla esecuzione e sul fallimento dell’11
 aprile 1889.
 Rimedi di diritto
+10
+11
+
+Art. modificato dalla L 21.6.2018; in vigore dal 14.8.2018 - BU 2018, 319.
+Cpv. modificato dalla L 21.6.2018; in vigore dal 14.8.2018 - BU 2018, 319.
+7
+
+941.100
 1Contro le decisioni di diritto amministrativo degli enti è dato ricorso al Tribunale
 Art. 38
 cantonale amministrativo.
 2Le controversie riguardanti i rapporti di lavoro sottostanno alla giurisdizione civile.
+
 Capitolo secondo
 Disposizioni transitorie e finali
 Costituzione ATT
@@ -461,12 +486,7 @@ Contratti e rapporti d’impiego
 Art. 40
 2Allo scioglimento dell’ETT, il Cantone riprende gli attivi e i passivi dell’ETT, fatti salvi i rapporti di
 cui ai cpv. 3 e 4.
-
-7
-
-941.100
 3L’ATT subentra, alla data fissata dal Consiglio di Stato, nei contratti sottoscritti dall’ETT per le
-
 attività previste dalla legge.
 4L’ATT, entro i limiti imposti dalle necessità aziendali, s’impegna ad assumere la continuazione dei
 rapporti d’impiego con i dipendenti dell’ETT.
@@ -483,11 +503,11 @@ Entrata in vigore
 1Trascorsi i termini per l’esercizio del diritto di referendum, la presente legge, con il suo
 Art. 43
 allegato, è pubblicata nel Bollettino ufficiale delle leggi e degli atti esecutivi.
-2Il Consiglio di Stato ne fissa la data di entrata in vigore.3
+2Il Consiglio di Stato ne fissa la data di entrata in vigore.12
 
 Pubblicata nel BU 2014, 431.
 
-3
+12
 
 8
 
