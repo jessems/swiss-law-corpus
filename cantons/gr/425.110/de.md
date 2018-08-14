@@ -1,49 +1,53 @@
 ---
 jurisdiction: "GR"
 number: "425.110"
-title: "Schulordnung für die Bündner Kantonsschule Chur"
+title: "Schulordnung der Bündner Kantonsschule"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/47257/de"
+version: "2018-08-15"
+source: "https://www.lexfind.ch/tolv/47258/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8874"
 format: "pdf"
 ---
 
 425.110
 
-Schulordnung für die Bündner Kantonsschule Chur
-Vom 29. Januar 1973 (Stand 1. Januar 2013)
+Schulordnung der Bündner Kantonsschule (Schulordnung
+BKS)
+Vom 7. August 2018 (Stand 15. August 2018)
 
-Auf Grund von Art. 19 des Mittelschulgesetzes1)
-von der Regierung erlassen am 29. Januar 1973
+Gestützt auf Art. 45 Abs. 1 der Kantonsverfassung 1) sowie Art. 19 des Mittelschulgesetzes2)
+von der Regierung erlassen am 7. August 2018
 
 1. Allgemeine Bestimmungen
 Art. 1
-Stellung
+Geltungsbereich
 1
-Die Bündner Kantonsschule ist die oberste öffentliche Landesschule des Kantons
-Graubünden.
-Art. 2 *
-
-…
-
-Art. 3
-Aufgabe
-1
-Die Kantonsschule vermittelt eine abgeschlossene Mittelschulbildung als Vorbereitung auf ein Hochschulstudium oder eine berufliche Ausbildung und fördert auf
-christlicher Grundlage die geistig-seelische und körperliche Entwicklung der Schüler. Sie betont über der kulturellen, sprachlichen und konfessionellen Mannigfaltigkeit des Landes das Einigende und Gemeinsame und soll von den Angehörigen aller
-Bekenntnisse ohne Beeinträchtigung der Glaubens- und Gewissensfreiheit besucht
-werden können.
+Die Schulordnung regelt den Schulbetrieb der Bündner Kantonsschule und gilt für
+die Schulleitung, die Lehrpersonen, die Mitarbeitenden sowie die Schülerinnen und
+Schüler.
 2
-Im Rahmen dieser Aufgabe trägt die Schule dazu bei, die Schüler zu selbständigen
-und verantwortungsbewussten Gliedern des Gemeinwesens zu erziehen.
-Art. 4
-Unterrichtssprache
+Das Areal der Bündner Kantonsschule umfasst die Schulliegenschaften an den
+Standorten Halde, Plessur, Sportanlage Sand, Mensa und Mediothek sowie die Verbindungswege zwischen diesen Schulliegenschaften und dem kantonalen Wohnheim
+Konvikt.
+Art. 2
+Reglemente der Schulleitung
 1
-Die Schule nimmt bei der Gestaltung des Lehrplanes Rücksicht auf die Dreisprachigkeit des Kantons; Unterrichtssprache ist in der Regel das Deutsche.
+Die Schulleitung reglementiert insbesondere:
+a)
+die Absenz vom Unterricht und die Gewährung von Urlauben;
+b)
+die Dispensation von Turnen und Sport sowie anderweitige Dispensationen
+nach Rücksprache mit der betroffenen Fachlehrperson;
+c)
+die Organisation von Themenwochen, Fachexkursionen, Klassenanlässen sowie die Ergänzung des Unterrichts mit Fachvorträgen oder fachbezogenen
+Darbietungen;
+d)
+die Gründung von Schulvereinen mit Bezug zur Bündner Kantonsschule sowie von Schülerorganisationen;
 
 1)
+2)
 
+BR 110.100
 BR 425.000
 
 * Änderungstabellen am Schluss des Erlasses
@@ -51,816 +55,272 @@ BR 425.000
 1
 
 425.110
+e)
+
+den Umgang mit Instrumenten, Notenmaterial und Uniformen der Musik- und
+Chorformationen;
+f)
+den Aufenthalt von Austauschschülerinnen und -schülern.
+2
+Die Schulleitung erlässt unter Einbezug der Lehrpersonen ein Leitbild, welches auf
+einem Qualitätskonzept basiert, und eine Hausordnung, welche den allgemeinen
+Schulbetrieb regelt.
+Art. 3
+Verhalten
+1
+Schulleitung, Lehrpersonen, Mitarbeitende sowie Schülerinnen und Schüler verhalten sich respektvoll und unterlassen verletzende Äusserungen.
+2
+Die Schülerinnen und Schüler erhalten einen persönlichen Schulausweis und haben
+sich während des Schulbetriebs auf dem Areal der Bündner Kantonsschule jederzeit
+damit auszuweisen.
+3
+Sie haben Weisungen der Schulleitung, der Lehrpersonen sowie der Mitarbeitenden
+zu befolgen.
+Art. 4
+Informationsaustausch
+1
+Die Inhaberinnen und Inhaber der elterlichen Sorge, die Schulleitung und die Klas senlehrperson informieren sich gegenseitig sachlich und transparent über schulische
+Angelegenheiten zum Wohl der Schülerin oder des Schülers.
+2
+Die Klassenlehrperson weist ihre Klasse zu Beginn des Schuljahrs auf die Schulordnung und auf die Reglemente der Schulleitung hin.
 Art. 5
-Schuljahr
+Unterrichtssprache
 1
-Das Schuljahr beginnt in der Regel Ende August/Anfang September und dauert bis
-Ende Juni des folgenden Jahres.
+Unterrichtssprache ist die jeweilige Standardsprache. Diese wird in den Lehrplänen
+festgelegt.
+2
+Die kantonale Dreisprachigkeit wird besonders gefördert.
 Art. 6
-Abgaben
+Austauschschülerinnen und -schüler
 1
-Von jedem Schüler werden Schulgeld, Grundtaxe und Gebühren erhoben.
+Austauschschülerinnen und -schüler sind Jugendliche, welche im Rahmen eines
+Austauschprogramms während maximal eines Schuljahrs den Unterricht an der
+Bündner Kantonsschule besuchen.
 2
-Das Nähere regelt eine Verordnung der Regierung. 1)
-Art. 7 *
-Unfallversicherung
+Austauschschülerinnen und -schüler haben die Schulordnung und die Reglemente
+der Schulleitung einzuhalten. Sie unterstehen nicht den Promotionsbestimmungen.
+Art. 7
+Obligatorischer Versicherungsschutz
 1
-Es ist Sache des Inhabers der elterlichen Sorge beziehungsweise der volljährigen
-Schülerinnen, Schüler und Hospitanten, eine Versicherung gegen Unfälle während
-des Schulunterrichts, der Freizeit und der Ferien abzuschliessen.
+Der Versicherungsschutz ist Sache der Inhaberinnen und Inhaber der elterlichen
+Sorge beziehungsweise der volljährigen Schülerin oder des volljährigen Schülers.
+
+2
+
+425.110
 Art. 8
-Haftung
+Haftungsausschluss
 1
-Die Schule haftet nicht für Eigentum und Besitz der Schüler.
-2
-Besonders wertvolle Gegenstände können beim Schulsekretariat oder vor Turnstunden beim Turnlehrer hinterlegt werden.
-
-2. Verpflegung und Unterkunft
+Die Schule haftet nicht bei Verlust oder Beschädigung von Gegenständen der Schülerinnen und Schüler, der Lehrpersonen, der Schulleitung und der Mitarbeitenden.
 Art. 9
-Konvikt
+Wohnortswechsel
 1
-Der Kanton führt ein Konvikt.
-2
-Das Nähere regelt eine Verordnung der Regierung.
+Wechseln die Inhaberinnen und Inhaber der elterlichen Sorge beziehungsweise die
+volljährige Schülerin oder der volljährige Schüler den Wohnort, ist dies der Schulleitung innert 14 Tagen mitzuteilen.
 Art. 10
-Andere Wohn- und Kostorte
+Abteilungswechsel
 1
-Wechselt ein Schüler die Wohnadresse, hat er dies der Schulleitung mitzuteilen.
-2
-Die Schulleitung kann ungeeignete Wohn- und Kostorte verbieten.
+Der Abteilungswechsel muss von den Inhaberinnen und Inhabern der elterlichen
+Sorge beziehungsweise von der volljährigen Schülerin oder dem volljährigen Schüler schriftlich begründet bei der Schulleitung beantragt werden.
+
+2. Schulbetrieb
 Art. 11
-Gemeinsame Erziehung
+Schulveranstaltungen
 1
-Die Eltern und die Wohnungs- und Kostgeber haben gemeinsam mit den Schulorganen bei der Erziehung der Schüler mitzuwirken und sie zur Beachtung der Schul ordnung anzuhalten. Sie wenden sich dabei an den zuständigen Klassenlehrer.
-
-1)
-
+Schulveranstaltungen sind Themenwochen, Fachexkursionen und Klassenanlässe.
+Der Unterricht kann mit Fachvorträgen und fachbezogenen Darbietungen ergänzt
+werden.
 2
-
-Siehe dazu RV über das Schulgeld und die Gebühren, BR 425.120
-
-425.110
-3. Eintritt und Austritt
+Zur Durchführung eines Klassenanlasses stehen innerhalb von drei Schuljahren
+maximal zwei Unterrichtstage pro Klasse zur Verfügung. Für Themenwochen können maximal zehn Unterrichtstage pro Schuljahr verwendet werden.
+3
+Die Schulleitung kann in begründeten Fällen Ausnahmen bewilligen.
 Art. 12
-Eintritt
+Anwesenheit
 1
-Jeder neu eintretende Schüler hat eine Aufnahmeprüfung zu bestehen. Das Nähere
-regelt eine Verordnung der Regierung.
+Der Unterricht und die Schulveranstaltungen sind pünktlich und vollständig zu besuchen.
+Art. 13
+Fakultative Unterrichtsfächer
+1
+Der Besuch eines fakultativen Unterrichtsfachs bedarf einer schriftlichen Anmeldung durch die Schülerin oder den Schüler. Die Schulleitung legt die Anmeldetermine und Modalitäten fest.
 2
-Der Eintritt während des Schuljahres ist nur aus wichtigen Gründen möglich. Die
-Schulleitung prüft die Gründe, entscheidet über die Zulassung und bestimmt das Datum der Aufnahmeprüfung.
-3
-Die Schulleitung kann in besonderen Fällen von der Aufnahmeprüfung absehen.
-Insbesondere kann sie für Schüler, welche bis anhin eine gleichartige Mittelschule
-besucht haben, eine Probezeit ansetzen. *
-Art. 13 *
-Hospitanten
-1
-Hospitanten werden nur für die Zeit ab 1. Februar bis zum Ende des Schuljahres
-aufgenommen. Für fremdsprachige Schüler, welche dem Unterricht ihrer Klasse aus
-sprachlichen Gründen nicht folgen können, sind Ausnahmen zulässig.
-2
-Die Schulleitung entscheidet, ob und wieviel Hospitanten aufzunehmen sind. Sie
-berücksichtigt dabei vor allem die Klassenstärke.
-3
-…*
-4
-Die Hospitanten unterstehen der Schulordnung.
-Art. 14
-Austritt
-1
-Wer vorzeitig aus der Schule austreten oder in eine andere Abteilung übertreten
-will, hat eine schriftliche Erklärung der Eltern beizubringen. Ein volljähriger Schüler
-unterzeichnet die schriftliche Erklärung selber. *
-2
-Der Austritt wird erst bewilligt, wenn der Schüler alle Leihgegenstände der Schule
-(Bücher, Instrumente, Unterrichtsmaterial, Schlüssel, Kadettenuniform usw.) erstattet und die nötigen Bescheinigungen vorgewiesen hat.
-3
-Für ein unvollständiges Semester wird kein Zeugnis ausgestellt.
-
-4. Schulbesuch
-Art. 15
-Anwesenheit1)
-1
-Die obligatorischen und fakultativen Unterrichtsfächer sind regelmässig und pünktlich zu besuchen.
-
-1)
-
-Für die Schuljahre 1992/93 und 1993/94 für die Gymnasialabteilungen, die HMS und die
-DMS der Bündner Kantonsschule durch Absenzenordnung ersetzt. RB vom 8. September
-1992; AGS 1992, 2680; mit RB vom 12. Juli 1994 bis auf weiteres verlängert; AGS 1994,
-3059; mit RB vom 19. Dezember 1995 teilrevidiert; AGS 1995, 3547
+Eine Abmeldung während des Schuljahrs ist nur aus wichtigen Gründen möglich
+und bedarf eines schriftlich begründeten Gesuchs der Inhaberinnen und Inhaber der
+elterlichen Sorge beziehungsweise der volljährigen Schülerin oder des volljährigen
+Schülers an die Schulleitung. Diese entscheidet abschliessend über das Gesuch.
 
 3
 
 425.110
-Art. 16
-Freifächer
+Art. 14
+Absenzen vom Unterricht
 1
-Wer ein fakultatives Fach besuchen will, hat sich schriftlich anzumelden. Die Anmeldung verpflichtet für ein volles Schuljahr.
+Absenzen vom Unterricht von der ersten bis zur dritten Klasse des Gymnasiums erfordern eine schriftlich begründete Entschuldigung, welche von den Inhaberinnen
+und Inhabern der elterlichen Sorge zu unterzeichnen ist.
 2
-Eine Abmeldung während des Schuljahres ist nur aus wichtigen Gründen möglich.
-Sie ist schriftlich durch die Eltern beziehungsweise den volljährigen Schüler zu be antragen. Die Schulleitung entscheidet endgültig. *
-Art. 17 *
-Urlaub
-1
-Für ein voraussehbares Versäumnis hat der Schüler in der Regel zehn Tage zum
-Voraus beim Abteilungsvorsteher die Erlaubnis einzuholen.
-Art. 18 *
+Für die letzten drei Jahre vor den schulischen Abschlussprüfungen gilt ein Kontingentsystem.
+Art. 15
 Meldepflicht bei Abwesenheit
 1
-Bleibt ein Schüler mehr als drei Tage dem Unterricht fern, ist der zuständige Abteilungsvorsteher unverzüglich zu benachrichtigen.
+Bleibt eine Schülerin oder ein Schüler mehr als drei Tage dem Unterricht fern, ist
+das Schulsekretariat unverzüglich zu benachrichtigen.
 2
-Bei Erkrankung während einer Abschlussprüfung ist ein ärztliches Zeugnis beizubringen. *
+Bei Erkrankung während einer Abschlussprüfung ist ein ärztliches Zeugnis beizubringen.
+3
+Nichterscheinen zur Abschlussprüfung ohne vorgängig eingereichtes Arztzeugnis
+oder Bewilligung des Amts hat für den nicht absolvierten Prüfungsteil die Bewertung mit der Note 1 zur Folge.
+Art. 16
+Urlaub und Dispensationen
+1
+Urlaubs- sowie Dispensationsgesuche sind von den Inhaberinnen und Inhabern der
+elterlichen Sorge beziehungsweise von der volljährigen Schülerin oder dem volljährigen Schüler schriftlich begründet beim zuständigen Schulleitungsmitglied einzureichen.
+Art. 17
+Schulaustritt
+1
+Der Schulaustritt muss von den Inhaberinnen und Inhabern der elterlichen Sorge
+beziehungsweise von der volljährigen Schülerin oder dem volljährigen Schüler der
+Schulleitung schriftlich mitgeteilt werden.
+2
+Über die Ausstellung eines Austrittszeugnisses entscheidet die Schulleitung.
+Art. 18
+Öffentliche Veranstaltungen
+1
+Öffentliche Veranstaltungen und Kundgebungen auf dem Schulareal bedürfen einer
+Bewilligung durch die Schulleitung.
+
+4
+
+425.110
+3. Schulvereine und Schülerorganisationen
 Art. 19
-
-Absenzenregelung für die erste bis dritte Gymnasialklasse
-1. Entschuldigtes Versäumnis *
+Schulvereine
 1
-Eltern oder Pensionsgeber haben das Versäumnis des Schülers im Versäumnisbüchlein zu bescheinigen und zu begründen. 1)2)
-2
-Ein volljähriger Schüler kann sein Versäumnisbüchlein selbst ausfüllen. 3)4)
-3
-…*
-4
-…*
-Art. 19a *
-
-1)
-
-2)
-
-3)
-
-4)
-
-4
-
-…
-
-Für die Schuljahre 1992/93 und 1993/94 für die Gymnasialabteilungen, die HMS und die
-DMS der Bündner Kantonsschule durch Absenzenordnung ersetzt. RB vom 8. September
-1992; AGS 1992, 2680; mit RB vom 12. Juli 1994 bis auf weiteres verlängert; AGS 1994,
-3059; mit RB vom 19. Dezember 1995 teilrevidiert; AGS 1995, 3547
-Für die 2. OS und die Maturi/ae am Bündner Lehrerseminar bis auf weiteres durch Absenzenordnung ersetzt. RB vom 12. Juli 1994; AGS 1994, 3060
-Für die Schuljahre 1992/93 und 1993/94 für die Gymnasialabteilungen, die HMS und die
-DMS der Bündner Kantonsschule durch Absenzenordnung ersetzt. RB vom 8. September
-1992; AGS 1992, 2680; mit RB vom 12. Juli 1994 bis auf weiteres verlängert; AGS 1994,
-3059; mit RB vom 19. Dezember 1995 teilrevidiert; AGS 1995, 3547
-Für die 2. OS und die Maturi/ae am Bündner Lehrerseminar bis auf weiteres durch Absenzenordnung ersetzt. RB vom 12. Juli 1994; AGS 1994, 3060
-
-425.110
+Gründen Schülerinnen und Schüler einen Verein im Sinne von Artikel 60 ff. des
+Schweizerischen Zivilgesetzbuchs 1), welcher einen direkten Bezug zur Bündner
+Kantonsschule hat, sind die Statuten vor der Vereinsgründung der Schulleitung zur
+Prüfung vorzulegen.
 Art. 20
-2. Unentschuldigtes Versäumnis1) *
-1
-Als Unentschuldigt gilt jedes Versäumnis, für welches keine Erlaubnis eingeholt
-oder keine hinreichende Entschuldigung vorgebracht wurde.
-2
-Die Schulleitung ist von unentschuldigten Versäumnissen zu unterrichten. Sie lässt
-das Versäumte nachholen und kann Sanktionen verfügen. 2)
-Art. 20a *
-Absenzenregelung für alle anderen Klassen
-1
-Schüler ab der vierten Gymnasialklasse sowie Schüler der Fach- oder Handelsmit telschule dürfen pro Fach und Semester nicht mehr als zwei Lektionen pro Wochenlektion versäumen.
-2
-Die Lehrpersonen halten für jede Unterrichtslektion schriftlich fest, welche Schüler
-nicht am Unterricht teilgenommen haben.
-3
-Wird das Kontingent überschritten, kann die Schulleitung Sofortmassnahmen zur
-Sicherstellung eines vorschriftsgemässen Schulbesuches ergreifen, die regelmässige
-Berichterstattung der betroffenen Person über aktuelle Absenzen anordnen und das
-Kontingent für das folgende Semester kürzen. Bei fortgesetzter oder wiederholter
-Kontingentsüberschreitung kann die Schulleitung das Ultimatum androhen oder aussprechen.
-4
-Die Schulleitung legt das Kontrollverfahren fest und stellt den Zeugniseintrag ver säumter Lektionen sicher. Sie regelt die Modalitäten betreffend die Anrechnung und
-Nichtanrechnung von Absenzen an das Kontingent und sorgt für den Vollzug der Absenzenregelung.
-Art. 21
-Kontrolle der Versäumnisse
-1
-Jede Abteilung führt eine Kontrolle der Versäumnisse durch.
-Art. 22
-Dispens
-1
-Dispensgesuche sind von den Eltern einzureichen und zu begründen. Werden gesundheitliche Gründe geltend gemacht, ist ein ärztliches Zeugnis beizulegen.
-2
-Ein volljähriger Schüler kann sein Dispensgesuch selber stellen.
-3
-Das Dispensgesuch ist zu Beginn des Schuljahres oder bei Empfang des ersten
-Zeugnisses vorzulegen. Ausgenommen ist ein Dispensgesuch aus gesundheitlichen
-Gründen oder ein Gesuch um Befreiung vom fakultativen Unterricht wegen ungenügender Leistungen in den obligatorischen Fächern.
-4
-Die Schulleitung entscheidet nach Rücksprache mit den Fachlehrern.
-5
-Über die Befreiung vom Turnunterricht oder von Sportübungen in einzelnen Stunden entscheidet der Turnlehrer. Im Zweifel ist der Schularzt beizuziehen.
-
-1)
-2)
-
-Ersetzt durch Absenzenordnung, vgl. FN zu Art. 15
-Vgl. dazu Art. 45 ff. dieser Schulordnung
-
-5
-
-425.110
-Art. 23
-Suspension
-1
-Bei schweren Krankheits- oder Disziplinarfällen kann die Schulleitung Schüler für
-bestimmte Zeit vom Unterricht ausschliessen.
-Art. 24
-Verkehrsordnung
-1
-Die Schulleitung ordnet das Parkieren von Fahrzeugen. Sie trifft zudem Massnahmen, welche für die Sicherheit von Lehrern und Schülern erforderlich sind.
-2
-Schüler haben keinen Anspruch auf Parkplätze im Schulareal.
-
-5. Promotion und Zeugnis
-Art. 25
-Promotionsentscheid
-1
-Am Ende des Schuljahres entscheidet die Lehrerkonferenz auf Grund der Leistun gen über die Promotion jedes einzelnen Schülers. Das Nähere regelt eine Verordnung der Regierung.1)
-2
-…*
-Art. 26 *
-Zeugnis
-1
-Das Zeugnis bewertet Leistung, Fleiss und Betragen des Schülers. Es dient der Orientierung von Eltern und Schülern und ist von den Eltern beziehungsweise vom
-volljährigen Schüler zu unterzeichnen.
-
-6. Klassenlehrer
-Art. 27
-Bezeichnung
-1
-Die Schulleitung bezeichnet zu Beginn des Schuljahres für jede Klasse einen Klassenlehrer.
-Art. 28
-Aufgaben
-1
-Der Klassenlehrer widmet sich seiner Klasse mit besonderer Sorgfalt. Er ist ihr Berater und Helfer. Er führt Aussprachen durch und hält mindestens einmal im Monat
-eine Sprechstunde ab. Er nimmt die Anliegen der Schüler entgegen und unterbreitet
-sie nötigenfalls der Schulleitung.
-2
-Er erkundigt sich bei den anderen Lehrern über Leistungen und Verhalten der
-Schüler. Ist der Schulerfolg eines Schülers gefährdet, so klärt er die Ursachen ab. In
-schweren Straffällen wird er von der Schulleitung beigezogen.
-3
-Er gibt den Eltern Auskunft über Leistungen, Fleiss und Betragen des nicht volljährigen Schülers. *
-1)
-
-6
-
-Siehe RV über das Gymnasium im Kanton Graubünden, BR 425.050
-
-425.110
-4
-
-Er führt seine Klasse auf Ausflügen und Reisen.
-
-7. Schulanlässe
-Art. 29
-Veranstaltungen
-1
-Der Schulunterricht ist mit Vorträgen, Filmvorführungen, dramatischen und musikalischen Darbietungen zu ergänzen.
-Art. 30
-Ausflüge und Sportanlässe
-1
-Ausflüge und Sportanlässe dürfen höchstens fünf Tage im Jahr beanspruchen. Davon ausgenommen sind Fachexkursionen und Arbeitswochen, welche von der Schulleitung im Einvernehmen mit den Fachlehrern bewilligt werden.
-
-8. Kadettenmusik
-Art. 31
-Wesen, Leitung und Unterhalt
-1
-Die Kadettenmusik ist eine aus Schülern bestehende Blasmusik samt Tambourengruppe.
-2
-Sie wird von einem Musiklehrer der Kantonsschule geleitet. Sie trägt eine Uni form.
-3
-Der Kanton regelt Anschaffung und Unterhalt von Instrumenten, Notenmaterial
-und Uniformen.1)
-
-9. Schülerorganisationen
-Art. 32
-Aufgaben
+Schülerorganisationen
 1
 Zur Förderung der Schülergemeinschaft und zur Vertretung besonderer Anliegen
-der Schüler kann an den Mittelschulabteilungen eine Schülerorganisation geschaffen
-werden. *
-2
-Die Schülerorganisation kann im Einvernehmen mit der Schulleitung besondere
-Aufgaben übernehmen. Ihre Vertreter können von Schulleitung und Lehrerkonferenz
-zu Beratungen beigezogen werden.
-Art. 33
-Reglement
+der Schülerinnen und Schüler können Schülerorganisationen gegründet werden. Diese können von der Schulleitung zur Beratung beigezogen werden.
+
+4. Musik- und Chorformationen
+Art. 21
+Wesen und Leitung
 1
-Jede Schülerorganisation hat ein Reglement aufzustellen und darin insbesondere zu
-umschreiben:
+Zu den schulinternen Musik- und Chorformationen gehören insbesondere die Kadettenmusik, der Kanti-Chor, das Schülerorchester und die Kanti-s-wings Band.
+2
+Die Musik- und Chorformationen werden von einer Musiklehrperson der Bündner
+Kantonsschule oder einer externen Fachperson geleitet.
+
+5. Disziplinarische Sanktionen
+Art. 22
+Strafarbeit und Verwarnung
+1
+Leichtere Verstösse gegen die Schulordnung oder die Reglemente der Schulleitung
+sowie die Missachtung von Weisungen der Schulleitung, der Lehrpersonen und der
+Mitarbeitenden können durch die Lehrpersonen mit einer Strafarbeit bis maximal
+vier Stunden bestraft werden. Die Schulleitung kann schriftliche Verwarnungen aussprechen.
+Art. 23
+Ultimatum, befristeter und definitiver Schulausschluss
+1
+Die Schulleitung kann den Schulausschluss androhen (Ultimatum) oder einen befristeten oder definitiven Schulausschluss verfügen, falls eine Schülerin oder ein
+Schüler:
 a)
-den Zweck;
+in schwerwiegender Weise gegen die Schulordnung oder die Reglemente der
+Schulleitung verstösst;
+b)
+die Schulgemeinschaft, Schülerinnen und Schüler, Lehrpersonen oder Mitarbeitende belästigt, beleidigt oder gefährdet;
 1)
 
-Siehe dazu Reglement für die Kadettenmusik, BR 425.450
+SR 210
 
-7
-
-425.110
-b)
-
-die verschiedenen Organe und die Abgrenzung ihrer Befugnisse und Verpflichtungen;
-c)
-das Wahl- und Abstimmungsverfahren;
-d)
-den Tätigkeitsbereich;
-e)
-die Beschaffung und Verwaltung eigener Mittel.
-2
-Das Reglement tritt nach Genehmigung durch die Schulleitung in Kraft.
-Art. 34
-Wahl der Organe
-1
-Die Organe sind zu Beginn jedes Schuljahres nach demokratischen Grundsätzen
-und durch geordnete Wahlen zu bestellen.
-2
-Jede Klasse bildet für sich einen Wahlkreis und bestimmt ihren Klassenvertreter.
-3
-Jeder Schüler kann wählen und gewählt werden.
-Art. 35
-Allgemeine Abstimmungen
-1
-Beschlüsse über Anträge von aussergewöhnlicher Tragweite können nur in geheimer Abstimmung unter sämtlichen Schülern gefasst werden.
-
-10. Vereinswesen
-Art. 36
-Zulässigkeit von Vereinen
-1
-Vereinsgründungen und Erlass der Statuten sind von der Schulleitung zu genehmi gen.
-Art. 37
-Mitgliedschaft
-1
-Der Vereinsbeitritt wird nach Erfüllung des 16. Altersjahrs gestattet.
-2
-Hospitanten, Mitturner und Mitspieler gelten nicht als Vereinsmitglieder.
-3
-Die Schulleitung kann die Vereinstätigkeit von Schülern, welche die Promotionsbedingungen in einem Semesterzeugnis oder anlässlich der Schülerbesprechungen
-nicht erfüllen, vorübergehend einschränken.
-Art. 38
-Tätigkeit
-1
-Die Turn- und Sportvereine können wöchentlich zwei obligatorische Stunden abhalten und dabei die Sportanlagen der Schule benützen. Mit Einwilligung der Schulleitung darf die Zahl der obligatorischen Stunden erhöht werden.
-2
-Mit Bewilligung der Schulleitung dürfen alle Vereine ihre Kurse in den Schulräumen durchführen.
-3
-Die Leiter sorgen für Ordnung in den benützten Räumen und Anlagen.
-4
-Vereinssitzungen dürfen höchstens alle 14 Tage abgehalten werden und sind der
-Schulleitung im voraus anzuzeigen. Sie sind um 23.00 Uhr zu schliessen.
-
-8
-
-425.110
 5
 
-Bei Veranstaltungen an Wochenenden ist der Besuch des Gottesdienstes zu ermöglichen.
-6
-Der Stundenplan der Schule darf durch die Vereinstätigkeit nicht berührt werden.
-Art. 39
-Kontrolle
-1
-Die Vereinsleitung sorgt für die Einhaltung der Bestimmungen über das Vereinsleben und die geordnete Durchführung der Vereinsanlässe.
-2
-Sie reicht der Schulleitung zu Beginn jedes Schuljahres ein Verzeichnis der Vorstands- und Vereinsmitglieder samt Mitturnern oder Mitspielern ein. Änderungen im
-Vorstand und im Mitgliederbestand sind für jedes Semester zu melden.
-3
-Die Leiterkonferenz kann einen Verein, welcher sich nicht an die Vorschriften hält,
-einschränken und in schweren Fällen aufheben.
-Art. 40
-Vereinigungen ohne Rechtspersönlichkeit
-1
-Schliessen sich Schüler zu Vereinigungen ohne eigene Rechtspersönlichkeit zusammen, gelten die Bestimmungen über das Vereinswesen sinngemäss.
-Art. 41
-Schulfremde Vereine
-1
-Für die Mitgliedschaft bei schulfremden Vereinen gelten Artikel 37, und Artikel 38 Absätze 4 und 6 sinngemäss.
-2
-Die Schulleitung kann die Mitgliedschaft bei einem Verein, dessen Tätigkeit das
-Ziel der Schule gefährdet, untersagen.
-
-11. Schuldisziplin
-Art. 42
-Verhaltensregeln
-1
-Lehrer und Schüler haben sich gegenseitig taktvoll und tolerant zu verhalten und
-vor allem verletzende Äusserungen zu vermeiden.
-2
-Die Schüler sind verpflichtet, die Weisungen von Schulleitung und Lehrern zu befolgen.
-Art. 43
-Bestimmung für alle Schüler
-1
-Es ist verboten, auf dem Schulareal Alkohol zu geniessen und zu rauchen. Die
-Schulleitung kann Ausnahmen gestatten.
-2
-Besitz, Handel und Genuss von Drogen sind untersagt.
-3
-Wer Demonstrationen beliebiger Art auf dem Schulareal durchführen will, hat die
-Bewilligung der Schulleitung einzuholen.
-4
-Die von der Schule ausgestellte Legitimationskarte ist stets mitzutragen.
-
-9
-
 425.110
-Art. 44
-Bestimmung für Schüler unter 16 Jahren
-1
-Für Schüler unter 16 Jahren ist der Alkoholgenuss und das Rauchen auch bei
-Schulanlässen untersagt. Auf Schulausflügen können die Lehrer für Schüler der dritten Klasse des Gymnasiums Ausnahmen bestimmen, falls eine Kontrolle gewährleistet ist. *
-2
-Für den Besuch von Wirtschaften, Tanz- und Vergnügungslokalen, Film- und Theatervorführungen sowie abendlichen Sportveranstaltungen gelten die polizeilichen
-Vorschriften.
-3
-Klassenabende, Hausfeste und ähnliche Anlässe bedürfen der Genehmigung durch
-die Schulleitung.
-
-12. Strafen und andere Massnahmen
-Art. 45
-Strafen
-1
-Verstösst ein Schüler gegen die Schulordnung oder missachtet er Weisungen von
-Schulleitung oder Lehrern, so wird er mit Verweis, Strafarbeit oder Arrest bestraft.
-2
-Im Arrest und bei Strafarbeit ist der Schüler sinnvoll zu beschäftigen.
-3
-Die Schulleitung ordnet die Arrestkontrolle.
-Art. 46
-Massnahmen
-1
-Der Ausschluss aus der Schule kann angedroht (Ultimatum) oder verfügt werden,
-wenn ein Schüler:
-a)
-in schwerer Weise gegen die Schuldisziplin verstösst;
-b)
-die Schulgemeinschaft oder einzelne Schüler gefährdet;
 c)
-Schuleinrichtungen und Schulmaterial böswillig beschädigt;
+
+unerlaubte digitale Daten besitzt oder digitale Daten von Drittpersonen missbraucht;
 d)
-in Drogenfälle verwickelt ist.
-Art. 47
-Obligatorisches Ultimatum
-1
-Jedem Schüler, der während eines Schuljahres von der Schulleitung mit mehr als
-zwölf Arreststunden bestraft wird, ist der Ausschluss anzudrohen.
-Art. 48
-Folgen des Ultimatums
-1
-Wird ein Schüler trotz Androhung des Ausschlusses nochmals vor der Schulleitung
-bestraft, erfolgt der Antrag auf Ausschluss.
-Art. 49
-Bewährungsfrist
-1
-Wird einem Schüler der Ausschluss angedroht, hat er sich während sechs Monaten
-zu bewähren. Die Sommerferien werden nicht angerechnet.
-
-10
-
-425.110
-Art. 50
-Wiederaufnahme
-1
-Wer aus der Schule ausgeschlossen wird, kann im laufenden Schuljahr nicht wieder
-aufgenommen werden.
+Schuleinrichtungen oder Schulmaterial mutwillig beschädigt;
+e)
+Diebstahl auf dem Schulareal begeht;
+f)
+ohne Erlaubnis Suchtmittel auf dem Schulareal oder an Schulveranstaltungen
+konsumiert;
+g)
+Drogen auf dem Schulareal besitzt, erwirbt oder veräussert.
 2
-Über eine allfällige spätere Wiederaufnahme entscheidet die Schulleitung. *
-Art. 51
-Kompetenzen
-1
-Die Strafen werden von Schulleitung oder Lehrern gefällt. Die Lehrer dürfen Arreststrafen bis zu drei Stunden aussprechen.
-2
-Das Ultimatum und der Schulausschluss werden von der Schulleitung verfügt. *
+Beim Ultimatum beträgt die Bewährungsfrist mindestens sechs Monate, wobei die
+Sommerferien nicht angerechnet werden. Bei einer erneuten Zuwiderhandlung im
+Sinne von Artikel 22 Absatz 1 während der Bewährungsfrist verfügt die Schulleitung in der Regel den definitiven Schulausschluss.
 3
-…*
-Art. 52
-Bekanntgabe
+Der befristete Schulausschluss kann für maximal 39 Unterrichtswochen verfügt
+werden.
+Art. 24
+Drogenkonsum
 1
-Die Schulleitung unterrichtet in der Regel Eltern, Klassenlehrer und Lehrerkonferenz von jeder schweren Bestrafung oder Massnahme.
+Bei dringendem Verdacht auf Drogenkonsum kann die Schulleitung einen Drogentest durch den schulärztlichen Dienst anordnen.
+Art. 25
+Aussprache
+1
+Vor der Anordnung eines Ultimatums oder eines befristeten oder definitiven
+Schulausschlusses findet unter der Leitung der Rektorin oder des Rektors mit der
+betroffenen Schülerin oder dem betroffenen Schüler eine Aussprache statt, an wel cher das zuständige Schulleitungsmitglied und die Klassenlehrperson anwesend
+sind. Im Falle minderjähriger Schülerinnen und Schüler sind die Inhaberinnen und
+Inhaber der elterlichen Sorge beizuziehen.
+Art. 26
+Mitteilung disziplinarischer Sanktionen
+1
+Die Inhaberinnen und Inhaber der elterlichen Sorge und die Klassenlehrperson
+werden von der Schulleitung über die Verwarnung, das Ultimatum oder den befristeten beziehungsweise den definitiven Schulausschluss schriftlich informiert.
 2
-Der Schulausschluss ist dem Amt mitzuteilen. *
-Art. 53
-Rechtliches Gehör
+Ein Ultimatum, ein befristeter und ein definitiver Schulausschluss sind dem Amt
+mitzuteilen.
+Art. 27
+Rechtsweg
 1
-Das rechtliche Gehör ist in jedem Fall gewährleistet.
-2
-Ein Schüler, welcher bestraft wird, kann eine persönliche Aussprache mit seinem
-Klassenlehrer oder mit dem Abteilungsvorsteher verlangen. *
-3
-Wer den Ausschluss androhen oder verfügen will, hat dem Schüler die Möglichkeit
-zur Verteidigung zu geben und dessen Klassenlehrer zur Verhandlung beizuziehen.
-Art. 54
-Rechtsmittel
-1
-Ein Schüler kann gegen Strafen und Massnahmen bei der Schulleitung Beschwerde
-einlegen.
-2
-Verfügungen der Schulleitung können mit Verwaltungsbeschwerde beim Departement angefochten werden. *
+Verfügungen der Schulleitung können innert zehn Tagen mit Verwaltungsbeschwerde beim Departement angefochten werden.
 
-13. Schlussbestimmungen
-Art. 55
-Bekanntgabe
-1
-Die Schulordnung ist zu Beginn jedes Schuljahres den neu eintretenden Schülern
-abzugeben und zu erläutern.
-2
-Der Klassenlehrer ist verpflichtet, seine Klasse auf die wichtigsten Bestimmungen
-der Schulordnung hinzuweisen.
-
-11
-
-425.110
-Art. 56
-Aufhebung bisherigen Rechts
-1
-Diese Schulordnung tritt am 1. März 1973 in Kraft und ersetzt diejenige vom
-18. September 1953.1)
-Art. 57 *
-
-1)
-
-12
-
-…
-
-aRB 667, mit Änderung gemäss chronologischem Register zum BR
+6
 
 425.110
 
 Änderungstabelle - Nach Beschluss
 Beschluss
-29.01.1973
-13.04.1981
-14.12.1987
-19.12.1995
-19.12.1995
-19.12.1995
-19.12.1995
-23.08.2005
-23.08.2005
-23.08.2005
-23.08.2005
-23.08.2005
-23.08.2005
-23.08.2005
-23.08.2005
-27.09.2005
-27.09.2005
-27.09.2005
-27.09.2005
-27.09.2005
-27.09.2005
-27.09.2005
-27.09.2005
-27.09.2005
-27.09.2005
-27.09.2005
-27.09.2005
-21.12.2006
-11.12.2012
+07.08.2018
 
 Inkrafttreten
-01.03.1973
-01.08.1981
-01.01.1988
-01.01.1996
-01.01.1996
-01.01.1996
-01.01.1996
-01.09.2005
-01.09.2005
-01.09.2005
-01.09.2005
-01.09.2005
-01.09.2005
-01.09.2005
-01.09.2005
-15.08.2005
-15.08.2005
-15.08.2005
-15.08.2005
-15.08.2005
-15.08.2005
-15.08.2005
-15.08.2005
-15.08.2005
-15.08.2005
-15.08.2005
-15.08.2005
-01.01.2007
-01.01.2013
+15.08.2018
 
 Element
 Erlass
-Art. 25 Abs. 2
-Art. 13
-Art. 14 Abs. 1
-Art. 16 Abs. 2
-Art. 26
-Art. 28 Abs. 3
-Art. 2
-Art. 12 Abs. 3
-Art. 13 Abs. 3
-Art. 17
-Art. 18
-Art. 32 Abs. 1
-Art. 44 Abs. 1
-Art. 53 Abs. 2
-Art. 18 Abs. 2
-Art. 19
-Art. 19 Abs. 3
-Art. 19 Abs. 4
-Art. 19a
-Art. 20
-Art. 20a
-Art. 50 Abs. 2
-Art. 51 Abs. 2
-Art. 51 Abs. 3
-Art. 52 Abs. 2
-Art. 57
-Art. 54 Abs. 2
-Art. 7
 
 Änderung
 Erstfassung
-aufgehoben
-totalrevidiert
-geändert
-geändert
-totalrevidiert
-geändert
-aufgehoben
-geändert
-aufgehoben
-totalrevidiert
-totalrevidiert
-geändert
-geändert
-geändert
-eingefügt
-Titel geändert
-aufgehoben
-aufgehoben
-aufgehoben
-Titel geändert
-eingefügt
-geändert
-geändert
-aufgehoben
-geändert
-aufgehoben
-geändert
-totalrevidiert
 
 AGS Fundstelle
-2005, 2725
-2005, 2725
-2005, 2725
-2005, 2725
-2005, 2725
-2005, 2725
-2006, 5027
--
+2018-013
 
-13
+7
 
 425.110
 
 Änderungstabelle - Nach Artikel
 Element
 Erlass
-Art. 2
-Art. 7
-Art. 12 Abs. 3
-Art. 13
-Art. 13 Abs. 3
-Art. 14 Abs. 1
-Art. 16 Abs. 2
-Art. 17
-Art. 18
-Art. 18 Abs. 2
-Art. 19
-Art. 19 Abs. 3
-Art. 19 Abs. 4
-Art. 19a
-Art. 20
-Art. 20a
-Art. 25 Abs. 2
-Art. 26
-Art. 28 Abs. 3
-Art. 32 Abs. 1
-Art. 44 Abs. 1
-Art. 50 Abs. 2
-Art. 51 Abs. 2
-Art. 51 Abs. 3
-Art. 52 Abs. 2
-Art. 53 Abs. 2
-Art. 54 Abs. 2
-Art. 57
 
-14
+8
 
 Beschluss
-29.01.1973
-23.08.2005
-11.12.2012
-23.08.2005
-14.12.1987
-23.08.2005
-19.12.1995
-19.12.1995
-23.08.2005
-23.08.2005
-27.09.2005
-27.09.2005
-27.09.2005
-27.09.2005
-27.09.2005
-27.09.2005
-27.09.2005
-13.04.1981
-19.12.1995
-19.12.1995
-23.08.2005
-23.08.2005
-27.09.2005
-27.09.2005
-27.09.2005
-27.09.2005
-23.08.2005
-21.12.2006
-27.09.2005
+07.08.2018
 
 Inkrafttreten
-01.03.1973
-01.09.2005
-01.01.2013
-01.09.2005
-01.01.1988
-01.09.2005
-01.01.1996
-01.01.1996
-01.09.2005
-01.09.2005
-15.08.2005
-15.08.2005
-15.08.2005
-15.08.2005
-15.08.2005
-15.08.2005
-15.08.2005
-01.08.1981
-01.01.1996
-01.01.1996
-01.09.2005
-01.09.2005
-15.08.2005
-15.08.2005
-15.08.2005
-15.08.2005
-01.09.2005
-01.01.2007
-15.08.2005
+15.08.2018
 
 Änderung
 Erstfassung
-aufgehoben
-totalrevidiert
-geändert
-totalrevidiert
-aufgehoben
-geändert
-geändert
-totalrevidiert
-totalrevidiert
-eingefügt
-Titel geändert
-aufgehoben
-aufgehoben
-aufgehoben
-Titel geändert
-eingefügt
-aufgehoben
-totalrevidiert
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-geändert
-geändert
-geändert
-aufgehoben
 
 AGS Fundstelle
-2005, 2725
-2005, 2725
-2005, 2725
-2005, 2725
-2005, 2725
-2005, 2725
-2006, 5027
--
+2018-013
