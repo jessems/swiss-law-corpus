@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/854"
 title: "Ordinanza del 25 novembre 2015 sulle infrastrutture del mercato finanziario e il comportamento sul mercato nel commercio di valori mobiliari e derivati (Ordinanza sull'infrastruttura finanziaria, OInFi)"
 short: "OInFi"
 lang: "it"
-version: "2017-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/854/20170801/it/pdf-a/fedlex-data-admin-ch-eli-cc-2015-854-20170801-it-pdf-a.pdf"
+version: "2018-08-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/854/20180816/it/pdf-a/fedlex-data-admin-ch-eli-cc-2015-854-20180816-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,7 +18,7 @@ di valori mobiliari e derivati
 958.11
 
 (Ordinanza sull’infrastruttura finanziaria, OInFi)
-del 25 novembre 2015 (Stato 1° agosto 2017)
+del 25 novembre 2015 (Stato 16 agosto 2018)
 
 Il Consiglio federale svizzero,
 vista la legge del 19 giugno 20151 sull’infrastruttura finanziaria (LInFi),
@@ -69,10 +69,6 @@ a.
 
 valori patrimoniali come azioni, obbligazioni, materie prime e metalli preziosi;
 
-b.
-
-valori di riferimento come valute, saggi di interesse e indici.
-
 RU 2015 5413
 1
 RS 958.1
@@ -80,8 +76,11 @@ RS 958.1
 1
 
 958.11
+b.
 
 Infrastrutture finanziarie
+
+valori di riferimento come valute, saggi di interesse e indici.
 
 3 Non sono considerati derivati:
 
@@ -132,6 +131,12 @@ dei rischi, dell’amministrazione dei dati di base e della contabilità, del pe
 delle tecnologie dell’informazione, del commercio e del regolamento, nonché del
 diritto e della «compliance».
 
+2
+
+O sull’infrastruttura finanziaria
+
+958.11
+
 Titolo secondo: Infrastrutture del mercato finanziario
 Capitolo 1: Disposizioni comuni
 Sezione 1:
@@ -146,10 +151,6 @@ Richiesta di autorizzazione
 
 sui mercati finanziari (FINMA) una richiesta di autorizzazione. Questa contiene tutte
 le indicazioni necessarie alla sua valutazione, in particolare informazioni su:
-2
-
-O sull’infrastruttura finanziaria
-
 a.
 
 il campo di attività (art. 6);
@@ -182,8 +183,6 @@ h.
 
 la società di audit (art. 71).
 
-958.11
-
 2 L’infrastruttura del mercato finanziario allega alla richiesta di autorizzazione i
 
 documenti necessari, in particolare gli statuti o il contratto di società, nonché i
@@ -213,7 +212,12 @@ cambiamento della società di audit o della competente autorità estera di vigil
 dell’iscrizione e mettere in vigore le modificazioni dei regolamenti soltanto se la
 FINMA le ha approvate.
 
+3
+
+958.11
 Art. 6
+
+Infrastrutture finanziarie
 
 Campo di attività
 (art. 8 cpv. 2 LInFi)
@@ -235,13 +239,6 @@ Luogo della direzione
 
 Svizzera. Sono fatte salve le istruzioni generali e le decisioni riguardanti la vigilanza
 sui gruppi, sempre che l’infrastruttura del mercato finanziario faccia parte di un
-
-3
-
-958.11
-
-Infrastrutture finanziarie
-
 gruppo finanziario sottoposto ad un’adeguata vigilanza su base consolidata da parte
 di un’autorità estera di vigilanza sui mercati finanziari.
 2 Le persone incaricate della gestione dell’infrastruttura del mercato finanziario devono avere il loro domicilio in un luogo dal quale possono esercitare effettivamente
@@ -282,7 +279,13 @@ tire una politica delle retribuzioni che promuova una gestione dei rischi solida
 efficace e che non incentivi ad allentare le norme relative ai rischi.
 5 Essa deve disporre di meccanismi che consentono di rilevare le esigenze dei partecipanti in relazione ai servizi dell’infrastruttura del mercato finanziario.
 
+4
+
+O sull’infrastruttura finanziaria
+
 Art. 9
+
+958.11
 
 Gestione dei rischi
 (art. 8 cpv. 3 LInFi)
@@ -291,9 +294,6 @@ Gestione dei rischi
 
 una strategia finalizzata all’identificazione, alla misurazione, al controllo e alla
 sorveglianza su base integrata, in particolare in relazione a:
-
-4
-
 a.
 
 i rischi legali;
@@ -321,10 +321,6 @@ i rischi di reputazione; e
 g.
 
 i rischi aziendali generali.
-
-O sull’infrastruttura finanziaria
-
-958.11
 
 2 Essa deve mettere a disposizione strumenti e creare incentivi affinché i partecipanti
 
@@ -362,10 +358,18 @@ per le persone fisiche:
 1. indicazioni riguardanti nazionalità, domicilio, partecipazioni qualificate
 in altre società, procedimenti giudiziari e amministrativi pendenti,
 2. un curriculum vitae firmato dalla persona interessata,
-3. referenze,
-4. un estratto del casellario giudiziale;
+5
 
+958.11
+
+Infrastrutture finanziarie
+
+3.
+4.
 b.
+
+referenze,
+un estratto del casellario giudiziale;
 
 per le società:
 1. gli statuti,
@@ -378,13 +382,6 @@ per le società:
 FINMA una dichiarazione nella quale precisano se detengono la partecipazione per
 proprio conto o a titolo fiduciario per conto di terzi e se su questa partecipazione
 hanno concesso opzioni o diritti simili.
-
-5
-
-958.11
-
-Infrastrutture finanziarie
-
 3 Entro 60 giorni dalla chiusura dell’esercizio, l’infrastruttura del mercato finanziario inoltra alla FINMA un elenco delle partecipazioni qualificate. L’elenco contiene
 indicazioni sull’identità dei titolari di partecipazioni qualificate e sulla quota detenuta il giorno di chiusura dell’esercizio, nonché eventuali cambiamenti rispetto all’anno precedente. Le indicazioni e i documenti secondo il capoverso 1 devono essere
 forniti inoltre per i titolari di partecipazioni qualificate che non erano stati notificati
@@ -400,6 +397,8 @@ Esternalizzazione
 struttura del mercato finanziario incarica un fornitore di servizi di assumere in modo
 autonomo e durevole un servizio essenziale per l’infrastruttura stessa ai sensi dell’articolo 12.
 2 In un accordo con il fornitore di servizi occorre disciplinare, in particolare:
+
+6
 
 a.
 
@@ -426,6 +425,10 @@ il diritto di consultazione e di accesso dell’organo di audit interno, della
 società di audit e della FINMA e, per le infrastrutture del mercato finanziario
 di rilevanza sistemica, della Banca nazionale svizzera (BNS).
 
+O sull’infrastruttura finanziaria
+
+958.11
+
 3 L’infrastruttura del mercato finanziario seleziona, istruisce e controlla accurata-
 
 mente il fornitore di servizi. Essa integra il servizio esternalizzato nel proprio sistema di controllo interno e sorveglia in modo continuativo le prestazioni del fornitore
@@ -445,13 +448,7 @@ dei propri servizi o delle proprie attività a una piattaforma tecnica che in qu
 servizio pubblico collega sistemi di regolamento delle operazioni in titoli. Questo
 tipo di esternalizzazione deve essere disciplinato da un proprio quadro giuridico e
 operativo. Quest’ultimo richiede l’approvazione della FINMA.
-6
-
-O sull’infrastruttura finanziaria
-
 Art. 12
-
-958.11
 
 Servizi essenziali
 (art. 11 cpv. 1 LInFi)
@@ -484,8 +481,17 @@ c.
 
 nel caso dei depositari centrali:
 1. l’esercizio di un ente di custodia centrale o di un sistema di regolamento delle operazioni in titoli,
-2. la prima registrazione di valori mobiliari su un conto titoli,
-3. la riconciliazione dei portafogli;
+7
+
+958.11
+
+Infrastrutture finanziarie
+
+2.
+3.
+
+la prima registrazione di valori mobiliari su un conto titoli,
+la riconciliazione dei portafogli;
 
 d.
 
@@ -519,11 +525,6 @@ per le controparti centrali a 10 milioni di franchi;
 c.
 
 per i depositari centrali a 5 milioni di franchi;
-7
-
-958.11
-
-Infrastrutture finanziarie
 
 d.
 
@@ -563,6 +564,13 @@ il rendiconto, la comunicazione e la formazione.
 che stabilisce il livello e il tempo di ripristino dei processi operativi necessari
 all’esercizio.
 3 Essa determina le opzioni per il ripristino dei processi operativi necessari all’esercizio.
+
+8
+
+O sull’infrastruttura finanziaria
+
+958.11
+
 4 La strategia di cui all’articolo 13 capoverso 1 LInFi deve essere approvata dall’or-
 
 gano di alta direzione, vigilanza e controllo.
@@ -598,13 +606,6 @@ Operazioni estere
 1 La comunicazione che l’infrastruttura del mercato finanziario deve trasmettere alla
 
 FINMA prima di avviare la propria attività all’estero deve contenere tutte le indicazioni e i documenti necessari alla valutazione dell’attività, segnatamente:
-
-8
-
-O sull’infrastruttura finanziaria
-
-958.11
-
 a.
 
 un piano d’attività che descriva in particolare il tipo di affari prospettati e le
@@ -653,6 +654,13 @@ Accesso non discriminatorio e aperto
 
 adempiuti requisiti troppo severi o non oggettivamente giustificati oppure se sono
 pretesi prezzi eccessivi per l’utilizzo dei servizi offerti. Le strutture degli emolumenti non devono favorire perturbazioni del mercato.
+
+9
+
+958.11
+
+Infrastrutture finanziarie
+
 2 L’infrastruttura del mercato finanziario può subordinare l’accesso all’adempimento
 
 di determinati requisiti operativi, tecnici, finanziari e giuridici.
@@ -674,6 +682,9 @@ Pubblicazione delle informazioni essenziali
 
 Oltre alle informazioni di cui all’articolo 21 LInFi, l’infrastruttura del mercato
 finanziario pubblica regolarmente:
+
+10
+
 a.
 
 le regole e le procedure per l’esercizio dell’infrastruttura del mercato finanziario, ivi compresi i diritti e gli obblighi dell’infrastruttura del mercato finanziario e dei partecipanti;
@@ -686,11 +697,6 @@ mercato finanziario, nonché le condizioni per la concessione di riduzioni;
 c.
 
 i rischi legati ai servizi prestati ai quali i partecipanti potrebbero essere esposti;
-9
-
-958.11
-
-Infrastrutture finanziarie
 
 d.
 
@@ -716,6 +722,10 @@ accentrata;
 i.
 
 ulteriori informazioni secondo standard internazionali riconosciuti.
+
+O sull’infrastruttura finanziaria
+
+958.11
 
 Sezione 2:
 Requisiti particolari per le infrastrutture del mercato finanziario di
@@ -753,21 +763,11 @@ Misure volte a migliorare le possibilità di risanamento e liquidazione
 Le misure volte a migliorare le possibilità di risanamento e liquidazione dell’infrastruttura del mercato finanziario possono comprendere in particolare:
 a.
 
-10
-
 miglioramento e decentramento strutturali:
 1. struttura giuridica orientata alle unità («business-aligned legal entities»),
 2. creazione di unità di servizi giuridicamente autonome,
-
-O sull’infrastruttura finanziaria
-
-3.
-4.
-
-958.11
-
-soppressione o attenuazione dell’obbligo di fatto di assistenza, in particolare mediante la creazione di una struttura direttiva autonoma,
-riduzione delle asimmetrie geografiche o di bilancio;
+3. soppressione o attenuazione dell’obbligo di fatto di assistenza, in particolare mediante la creazione di una struttura direttiva autonoma,
+4. riduzione delle asimmetrie geografiche o di bilancio;
 
 b.
 
@@ -779,7 +779,12 @@ giuridiche dello stesso livello all’interno del gruppo finanziario,
 3. creazione di una struttura volta a incentivare un finanziamento interno
 al gruppo possibilmente vicino al mercato;
 
+11
+
+958.11
 c.
+
+Infrastrutture finanziarie
 
 decentramento operativo per la protezione dei dati e il mantenimento di importanti prestazioni dell’esercizio:
 1. garanzia dell’accesso a raccolte di dati, banche dati e mezzi informatici
@@ -814,13 +819,6 @@ Organismo di autodisciplina e sorveglianza
 1 Un organismo di autodisciplina e sorveglianza adeguato comprende in particolare i
 
 seguenti organi:
-
-11
-
-958.11
-
-Infrastrutture finanziarie
-
 a.
 
 un organo che svolge i compiti di autodisciplina;
@@ -842,6 +840,12 @@ un’autorità di ricorso.
 indipendenti rispetto alla direzione della sede di negoziazione sotto il profilo del
 personale e dell’organizzazione. Tali organi devono disporre di sufficienti risorse
 organizzative, finanziarie e di personale.
+12
+
+O sull’infrastruttura finanziaria
+
+958.11
+
 3 Nell’organo competente per l’ammissione di valori mobiliari al commercio devono
 essere rappresentati equamente gli emittenti e gli investitori.
 4 La sede di negoziazione stabilisce nei suoi regolamenti i compiti e le competenze
@@ -893,12 +897,6 @@ vendita e il volume degli ordini.
 negoziazione.
 4 La sede di negoziazione può prevedere nei propri regolamenti deroghe per:
 
-12
-
-O sull’infrastruttura finanziaria
-
-958.11
-
 a.
 
 i sistemi dei corsi di riferimento, se i corsi di riferimento hanno un’ampia
@@ -915,6 +913,12 @@ gli ordini conservati in un sistema di gestione degli ordini della sede di negoz
 d.
 
 gli ordini di volume elevato rispetto alle normali dimensioni del mercato.
+
+13
+
+958.11
+
+Infrastrutture finanziarie
 
 Art. 28
 
@@ -963,6 +967,11 @@ Deroghe alla trasparenza pre-negoziazione e post-negoziazione
 
 negoziazione le operazioni in valori mobiliari che sono effettuate nell’ambito di
 compiti pubblici e non a scopo di investimento da:
+
+2
+
+14
+
 a.
 
 la Confederazione, i Cantoni o i Comuni;
@@ -970,11 +979,6 @@ la Confederazione, i Cantoni o i Comuni;
 b.
 
 la BNS;
-13
-
-958.11
-
-Infrastrutture finanziarie
 
 c.
 
@@ -984,6 +988,12 @@ d.
 
 le banche multilaterali di sviluppo secondo l’articolo 63 capoverso 2 lettera c
 dell’ordinanza del 1° giugno 20122 sui fondi propri (OFoP).
+
+RS 952.03
+
+O sull’infrastruttura finanziaria
+
+958.11
 
 2 Possono
 
@@ -1030,11 +1040,6 @@ processi tecnici e l’esercizio dei suoi sistemi.
 2 La sede di negoziazione deve disporre di sistemi, procedure e dispositivi efficaci
 
 per assicurare in particolare che i suoi sistemi di negoziazione:
-
-2
-
-14
-
 a.
 
 siano resilienti e abbiano capacità sufficienti per gestire picchi di volume di
@@ -1060,12 +1065,6 @@ siano in grado di sospendere o limitare temporaneamente la negoziazione
 qualora in un lasso di tempo breve si registri un’oscillazione significativa del
 prezzo di un valore mobiliare su questo mercato o su un mercato correlato;
 
-RS 952.03
-
-O sull’infrastruttura finanziaria
-
-958.11
-
 f.
 
 siano in grado, in casi eccezionali, di correggere, modificare o annullare
@@ -1075,6 +1074,12 @@ g.
 
 siano sottoposti a controlli regolari volti a garantire che i requisiti di cui alle
 lettere a–f siano soddisfatti.
+
+15
+
+958.11
+
+Infrastrutture finanziarie
 
 3 La sede di negoziazione deve disporre di accordi scritti con tutti i partecipanti che
 
@@ -1135,6 +1140,9 @@ che possono essere inserite nel sistema da un partecipante,
 3 Per tenere conto dello sfruttamento aggiuntivo della capacità del sistema, la sede di
 
 negoziazione può prevedere emolumenti più elevati per:
+
+16
+
 a.
 
 il conferimento di ordini annullati successivamente;
@@ -1146,20 +1154,18 @@ i partecipanti cha hanno una quota elevata di ordini annullati;
 c.
 
 i partecipanti con:
-15
+1. un’infrastruttura volta a ridurre al minimo i ritardi nella trasmissione
+degli ordini,
 
-958.11
+O sull’infrastruttura finanziaria
 
-Infrastrutture finanziarie
-
-1.
 2.
 3.
 
 Art. 32
 
-un’infrastruttura volta a ridurre al minimo i ritardi nella trasmissione
-degli ordini,
+958.11
+
 un sistema che determina l’inizializzazione, la generazione, la trasmissione o l’esecuzione di un ordine, e
 un numero elevato di offerte di prezzo, di ordini o di annullamenti
 infragiornalieri.
@@ -1205,14 +1211,7 @@ cio di derivati consentano una formazione ordinata dei corsi.
 
 lare l’osservanza dei requisiti di ammissione per i valori mobiliari da esso ammessi
 al commercio.
-
-16
-
-O sull’infrastruttura finanziaria
-
 Art. 35
-
-958.11
 
 Autorità di ricorso
 (art. 37 cpv. 1–3 LInFi)
@@ -1220,6 +1219,12 @@ Autorità di ricorso
 1 Nella sua attività giurisdizionale l’autorità di ricorso è indipendente e sottostà al
 
 solo diritto.
+17
+
+958.11
+
+Infrastrutture finanziarie
+
 2 I suoi membri non possono far parte dell’organo per l’ammissione di valori mobi-
 
 liari al commercio né avere un rapporto di lavoro o un altro rapporto contrattuale
@@ -1227,9 +1232,8 @@ con la sede di negoziazione che generi conflitti di interessi.
 3 Ai membri dell’autorità indipendente di ricorso si applicano le disposizioni sulla
 
 ricusazione della legge del 17 giugno 20053 sul Tribunale federale.
-4 Il regolamento dell’autorità indipendente di ricorso contiene prescrizioni concer-
+4 Il regolamento dell’autorità indipendente di ricorso contiene prescrizioni concernenti la composizione, la nomina, l’organizzazione e le procedure di tale autorità.
 
-nenti la composizione, la nomina, l’organizzazione e le procedure di tale autorità.
 Art. 36
 
 Obbligo di registrazione dei partecipanti
@@ -1279,21 +1283,21 @@ valori mobiliari ammessi al commercio in una sede di negoziazione.
 conto sia a quelle effettuate per conto di clienti.
 4 Non devono essere comunicate le seguenti operazioni effettuate all’estero:
 
+a.
+
 3
 
-RS 173.110
-
-17
-
-958.11
-
-Infrastrutture finanziarie
-
-a.
+18
 
 le operazioni in valori mobiliari ammessi al commercio in una sede di negoziazione in Svizzera e le operazioni in derivati relativi a tali valori, purché
 alla sede di negoziazione siano regolarmente comunicati i fatti soggetti
 all’obbligo di comunicazione in virtù di un accordo ai sensi dell’articolo 32
+RS 173.110
+
+O sull’infrastruttura finanziaria
+
+958.11
+
 capoverso 3 LInFi o nell’ambito di uno scambio di informazioni tra la
 FINMA e la competente autorità estera di vigilanza, se:
 1. le operazioni sono effettuate dalla succursale di un commerciante di
@@ -1301,7 +1305,6 @@ valori mobiliari svizzero o da un partecipante estero ammesso a una sede di nego
 2. la succursale o il partecipante estero sono autorizzati al commercio
 dalla competente autorità estera di vigilanza e sono soggetti all’obbligo
 di comunicazione nello Stato interessato o nello Stato di origine;
-
 b.
 
 le operazioni in valori mobiliari esteri ammessi al commercio in una sede di
@@ -1334,24 +1337,23 @@ eseguiti nell’ambito del sistema organizzato di negoziazione.
 
 goziazioni «matched principal» soltanto se è possibile garantire l’esecuzione alle
 migliori condizioni. Deroghe sono ammesse soltanto se i clienti interessati rinunciano esplicitamente a un’esecuzione alle migliori condizioni.
-
-4
-
-18
-
-RS 956.1
-
-O sull’infrastruttura finanziaria
-
 Art. 40
-
-958.11
 
 Garanzia di un commercio ordinato
 (art. 45 LInFi)
 
 Il gestore di un sistema organizzato di negoziazione fissa regole e procedure trasparenti per un commercio equo, efficiente e ordinato e definisce criteri oggettivi per
 un’esecuzione efficace degli ordini. Esso deve adottare dispositivi per garantire una
+4
+
+RS 956.1
+
+19
+
+958.11
+
+Infrastrutture finanziarie
+
 gestione solida dei processi tecnici e l’esercizio dei suoi sistemi secondo l’articolo 30 capoversi 2–4.
 Art. 41
 
@@ -1402,11 +1404,12 @@ Organizzazione, continuità operativa e sistemi informatici
 rappresentanti dei partecipanti, dei partecipanti indiretti e dell’organo di alta direzione, vigilanza e controllo. Il comitato fornisce consulenza alla controparte centrale in
 tutti gli ambiti che possono ripercuotersi sulla gestione del rischio della controparte
 centrale.
-19
+
+20
+
+O sull’infrastruttura finanziaria
 
 958.11
-
-Infrastrutture finanziarie
 
 2 La controparte centrale deve prevedere procedure, una pianificazione delle capaci-
 
@@ -1456,22 +1459,23 @@ almeno al 25 per cento dei fondi propri necessari secondo il titolo terzo dell�
 
 dell’attività o della ristrutturazione volontarie. Nel caso di controparti centrali di
 rilevanza sistemica tali fondi devono permettere di attuare il piano ai sensi dell’articolo 72, coprendo tuttavia almeno i costi di esercizio correnti durante sei mesi.
-4 In casi particolari la FINMA può allentare o inasprire i requisiti di cui ai capover-
 
-si 1–3.
 5
 6
-
-20
 
 RS 952.03
 Nuovo testo giusta il n. 2 dell’appendice all’O dell’11 mag. 2016, in vigore dal
 1° lug. 2016 (RU 2016 1725).
 
-O sull’infrastruttura finanziaria
+21
 
 958.11
 
+Infrastrutture finanziarie
+
+4 In casi particolari la FINMA può allentare o inasprire i requisiti di cui ai capover-
+
+si 1–3.
 5 La controparte centrale deve disporre di un piano che indichi come reperire altri
 
 fondi propri qualora i suoi fondi propri non soddisfino più i requisiti di cui ai capoversi 1–4. Il piano deve essere approvato dall’organo di alta direzione, vigilanza e
@@ -1527,20 +1531,21 @@ finanziarie solvibili mediante linee di credito garantito o linee di pronti cont
 colo 52 capoverso 1 LInFi sulla base di diversi scenari di stress. A tal fine, applica
 alla liquidità scarti di garanzia adeguati anche in condizioni di mercato estreme ma
 plausibili. Essa diversifica i suoi fornitori di liquidità.
-3 La strategia d’investimento della controparte centrale deve essere in linea con la
-
-sua strategia di gestione dei rischi. La controparte è tenuta a evitare i rischi di concentrazione.
 
 7
 
+22
+
 RS 952.03
 
-21
+O sull’infrastruttura finanziaria
 
 958.11
-Art. 51
 
-Infrastrutture finanziarie
+3 La strategia d’investimento della controparte centrale deve essere in linea con la
+
+sua strategia di gestione dei rischi. La controparte è tenuta a evitare i rischi di concentrazione.
+Art. 51
 
 Trasferibilità
 (art. 55 LInFi)
@@ -1599,19 +1604,19 @@ Garanzie
 1 Il depositario centrale deve disporre di sufficienti garanzie per coprire interamente
 
 i suoi rischi di credito correnti.
+
+23
+
+958.11
+
+Infrastrutture finanziarie
+
 2 Esso evita i rischi di concentrazione connessi con le garanzie e si assicura di poter
 
 disporre delle garanzie in modo tempestivo.
 3 Esso prevede procedure sulla base delle quali può verificare i modelli e i parametri
 
 impiegati per la gestione dei rischi ed effettua regolarmente tali verifiche.
-
-22
-
-O sull’infrastruttura finanziaria
-
-958.11
-
 4 Il depositario centrale riduce al minimo i rischi connessi con i propri valori patri-
 
 moniali o con le garanzie e i valori patrimoniali dei partecipanti affidandoli in custodia a una parte terza. In particolare, esso affida in custodia le garanzie e i valori
@@ -1651,14 +1656,24 @@ Liquidità
 
 1 Per liquidità in una valuta secondo l’articolo 67 capoverso 1 LInFi si intendono:
 
+a.
+
 8
 9
 10
 
-a.
+24
 
 il contante in detta valuta detenuto presso una banca centrale o un’istituzione
 finanziaria solvibile;
+RS 952.03
+Nuovo testo giusta il n. 2 dell’appendice all’O dell’11 mag. 2016, in vigore dal
+1° lug. 2016 (RU 2016 1725).
+RS 952.03
+
+O sull’infrastruttura finanziaria
+
+958.11
 
 b.
 
@@ -1669,17 +1684,6 @@ c.
 
 le linee di credito non garantito in detta valuta concordate contrattualmente,
 approvate e utilizzabili presso un’istituzione finanziaria solvibile senza ulteriore decisione creditizia;
-
-RS 952.03
-Nuovo testo giusta il n. 2 dell’appendice all’O dell’11 mag. 2016, in vigore dal
-1° lug. 2016 (RU 2016 1725).
-RS 952.03
-
-23
-
-958.11
-
-Infrastrutture finanziarie
 
 d.
 
@@ -1747,7 +1751,12 @@ d.
 
 una descrizione chiara della modifica.
 
+25
+
+958.11
 Art. 61
+
+Infrastrutture finanziarie
 
 Pubblicazione dei dati
 (art. 76 LInFi)
@@ -1755,9 +1764,6 @@ Pubblicazione dei dati
 1 Il repertorio di dati sulle negoziazioni pubblica almeno settimanalmente le posizio-
 
 ni aperte, il volume delle transazioni e i valori per le seguenti categorie di derivati:
-
-24
-
 a.
 
 derivati su merci;
@@ -1765,8 +1771,6 @@ derivati su merci;
 b.
 
 derivati su crediti;
-
-O sull’infrastruttura finanziaria
 
 c.
 
@@ -1783,8 +1787,6 @@ derivati su tassi d’interesse;
 f.
 
 altri derivati.
-
-958.11
 
 2 I dati devono essere facilmente accessibili al pubblico.
 
@@ -1837,6 +1839,13 @@ Accesso ai dati da parte di autorità estere
 
 mercati finanziari l’accesso ai dati relativi alle transazioni esclusivamente ai fini
 dell’esecuzione di loro competenza delle leggi sui mercati finanziari.
+
+26
+
+O sull’infrastruttura finanziaria
+
+958.11
+
 2 Il repertorio di dati sulle negoziazioni respinge le domande che concernono transa-
 
 zioni e posizioni delle banche centrali.
@@ -1849,13 +1858,6 @@ Procedura
 
 alle norme sullo scambio di dati e ai dati di riferimento di uso comune a livello
 internazionale.
-
-25
-
-958.11
-
-Infrastrutture finanziarie
-
 2 Le autorità devono garantire attraverso misure adeguate che ai dati abbiano accesso
 
 unicamente i collaboratori che ne necessitano direttamente per l’adempimento della
@@ -1912,6 +1914,12 @@ la descrizione dei dati richiesti.
 
 2 I dati trasmessi non devono permettere di identificare le parti contrattuali.
 
+27
+
+958.11
+
+Infrastrutture finanziarie
+
 Capitolo 6: Sistemi di pagamento
 Art. 66
 
@@ -1936,16 +1944,10 @@ un pagamento è regolato.
 fissano momenti identici per:
 a.
 
-26
-
 l’immissione degli ordini di pagamento nel sistema dell’infrastruttura di
 regolamento comune;
 
-O sull’infrastruttura finanziaria
-
 b.
-
-958.11
 
 l’irrevocabilità degli ordini di pagamento.
 
@@ -1983,6 +1985,13 @@ Adempimento delle obbligazioni di pagamento
 1 Il sistema di pagamento permette il regolamento di pagamenti mediante trasferi-
 
 mento di depositi a vista detenuti presso una banca centrale.
+
+28
+
+O sull’infrastruttura finanziaria
+
+958.11
+
 2 Qualora questo sia impossibile o non praticabile, utilizza un mezzo di pagamento
 
 con rischi di credito e di liquidità nulli o bassi. Il sistema di pagamento riduce al
@@ -2006,12 +2015,6 @@ Liquidità
 1 Il sistema di pagamento deve disporre di liquidità di cui all’articolo 58 capoverso 1
 
 sufficienti per:
-27
-
-958.11
-
-Infrastrutture finanziarie
-
 a.
 
 far fronte alle proprie obbligazioni di pagamento in tutte le valute anche in
@@ -2045,6 +2048,13 @@ Verifica
 
 tima adempie le obbligazioni risultanti dalla legge, dalla presente ordinanza e dalle
 proprie basi contrattuali.
+
+29
+
+958.11
+
+Infrastrutture finanziarie
+
 2 La società di audit della sede di negoziazione coordina le sue verifiche con l’or-
 
 gano di sorveglianza del commercio e gli sottopone il rapporto di audit.
@@ -2070,12 +2080,6 @@ Protezione del sistema
 (art. 89 LInFi)
 
 1 Sono istruzioni impartite da partecipanti segnatamente le istruzioni che:
-
-28
-
-O sull’infrastruttura finanziaria
-
-958.11
 
 a.
 
@@ -2107,7 +2111,14 @@ posizione seguita dalla riapertura di una posizione equivalente.
 sotto forma di valori mobiliari o di altri valori patrimoniali il cui valore può essere
 determinato in modo oggettivo passano, con il trasferimento di una posizione, al
 partecipante assuntore.
+
+30
+
+O sull’infrastruttura finanziaria
+
 Art. 75
+
+958.11
 
 Differimento della disdetta di contratti
 (art. 92 LInFi)
@@ -2142,12 +2153,6 @@ tratti o apportate modifiche a contratti esistenti che sottostanno al diritto es
 prevedono un foro estero soltanto se la controparte riconosce il differimento della
 disdetta di contratti di cui all’articolo 30a LBCR.
 
-29
-
-958.11
-
-Infrastrutture finanziarie
-
 Titolo terzo: Comportamento sul mercato
 Capitolo 1: Commercio di derivati
 Sezione 1: Disposizioni generali
@@ -2172,7 +2177,13 @@ come unità giuridica.
 
 personalità giuridica secondo il diritto ad esse applicabile nonché i trust e altre
 strutture analoghe.
+
+31
+
+958.11
 Art. 78
+
+Infrastrutture finanziarie
 
 Succursali
 (art. 93 cpv. 5 LInFi)
@@ -2190,9 +2201,6 @@ Eccezioni per altre istituzioni pubbliche
 
 comunicazione di cui all’articolo 104 LInFi ma non agli altri obblighi relativi al
 commercio di derivati:
-
-30
-
 a.
 
 banche centrali estere;
@@ -2219,10 +2227,6 @@ istituti finanziari istituiti da un Governo centrale o dal Governo di un ente
 territoriale di diritto pubblico subordinato, allo scopo di assegnare prestiti
 con finalità di incentivazione su mandato statale, su base non concorrenziale
 e senza scopo di lucro.
-
-O sull’infrastruttura finanziaria
-
-958.11
 
 2 Le operazioni in derivati con banche centrali estere e con enti di cui al capoverso 1
 
@@ -2253,6 +2257,12 @@ Adempimento di obblighi secondo il diritto estero
 
 commercio di derivati e le disposizioni sulla vigilanza sono paragonabili a quelle
 svizzere nei loro effetti sostanziali.
+32
+
+O sull’infrastruttura finanziaria
+
+958.11
+
 2 Questa condizione è soddisfatta in riferimento a:
 
 a.
@@ -2292,12 +2302,7 @@ Se incarica società del gruppo e succursali in Svizzera e all’estero di ademp
 suoi obblighi secondo gli articoli 93–117 LInFi, la controparte può scambiare con
 esse tutte le informazioni richieste a tal fine, compresi i dati dei clienti, senza che sia
 necessario il consenso del cliente.
-31
-
-958.11
 Art. 83
-
-Infrastrutture finanziarie
 
 Dichiarazione circa le caratteristiche della controparte
 (art. 97 cpv. 3 LInFi)
@@ -2317,6 +2322,12 @@ Sono considerati swap su valute e contratti in cambi a termine esclusi dall’ob
 compensazione (art. 97 LInFi), dagli obblighi di riduzione dei rischi (art. 107–111
 LInFi) e dall’obbligo di negoziazione su una piattaforma (art. 112 LInFi) indipendentemente dal metodo di regolamento impiegato tutte le operazioni di scambio di
 valute per le quali è garantita la conclusione effettiva.
+
+33
+
+958.11
+
+Infrastrutture finanziarie
 
 Sezione 2: Compensazione per il tramite di una controparte centrale
 Art. 85
@@ -2353,17 +2364,6 @@ Operazioni non considerate
 le operazioni con controparti che secondo l’articolo 98 capoverso 2 o 99 capoverso 2
 LInFi sottostanno a tale obbligo non devono essere compensate per il tramite di una
 controparte centrale.
-11
-
-32
-
-Nuovo testo giusta il n. I dell’O del 5 lug. 2017, in vigore dal 1° ago. 2017
-(RU 2017 3715).
-
-O sull’infrastruttura finanziaria
-
-958.11
-
 2 Le operazioni in derivati con controparti che hanno sede o domicilio in Svizzera ai
 
 quali non si applicano le disposizioni relative al commercio di derivati non devono
@@ -2371,6 +2371,10 @@ essere compensate per il tramite di una controparte centrale.
 3 Le operazioni in derivati a cui partecipa l’emittente di un titolo di credito coperto o
 il soggetto giuridico di un aggregato di copertura per i titoli di credito coperti non
 devono essere compensate per il tramite di una controparte centrale se sono soddisfatte le seguenti condizioni:
+
+11
+
+34
 
 a.
 
@@ -2383,6 +2387,13 @@ b.
 l’operazione in derivati non cessa in caso di apertura di una procedura di
 risanamento o di fallimento nei confronti dell’emittente del titolo di credito
 coperto o del soggetto giuridico dell’aggregato di copertura;
+
+Nuovo testo giusta il n. I dell’O del 5 lug. 2017, in vigore dal 1° ago. 2017
+(RU 2017 3715).
+
+O sull’infrastruttura finanziaria
+
+958.11
 
 c.
 
@@ -2408,10 +2419,6 @@ Operazioni in derivati volte a ridurre i rischi
 Le operazioni in derivati volte a ridurre i rischi sono direttamente correlate
 all’attività aziendale oppure alla gestione del patrimonio o della liquidità della
 controparte non finanziaria se:
-
-12
-13
-
 a.
 
 servono a coprire i rischi derivanti da una variazione del valore degli attivi o
@@ -2431,18 +2438,9 @@ norme contabili riconosciute; o
 d.
 
 sono concluse, secondo standard internazionali riconosciuti, come operazioni di copertura forfettarie nell’ambito di una gestione dei rischi aziendali
-
-Introdotto dal n. I dell’O del 5 lug. 2017, in vigore dal 1° ago. 2017 (RU 2017 3715).
-RS 221.432
-
-33
-
-958.11
-
-Infrastrutture finanziarie
-
 («portfolio hedging» o «macro hedging») o mediante copertura indiretta
 («proxy hedging»).
+
 Art. 88
 
 Valori soglia
@@ -2451,6 +2449,10 @@ Valori soglia
 1 Alle medie delle posizioni lorde nelle operazioni in derivati OTC in corso delle
 
 controparti non finanziarie si applicano i valori soglia seguenti:
+
+12
+13
+
 a.
 
 1,1 miliardi di franchi per i derivati su crediti;
@@ -2467,7 +2469,15 @@ d.
 
 3,3 miliardi di franchi per i derivati su valute;
 
+Introdotto dal n. I dell’O del 5 lug. 2017, in vigore dal 1° ago. 2017 (RU 2017 3715).
+RS 221.432
+
+35
+
+958.11
 e.
+
+Infrastrutture finanziarie
 
 3,3 miliardi di franchi per i derivati su materie prime e altri derivati.
 
@@ -2482,9 +2492,6 @@ Media di una posizione lorda
 
 Per il calcolo della media di una posizione lorda nelle operazioni in derivati OTC in
 corso si applicano le regole seguenti:
-
-34
-
 a.
 
 nel calcolo si utilizzano tassi di cambio attuali;
@@ -2523,17 +2530,16 @@ g.
 
 i derivati che secondo l’articolo 101 capoverso 3 lettera b LInFi non sottostanno all’obbligo di compensazione non sono considerati nel calcolo.
 
-O sull’infrastruttura finanziaria
-
 Art. 90
-
-958.11
 
 Operazioni transfrontaliere
 (art. 94 cpv. 2 e art. 102 LInFi)
 
 Nelle operazioni transfrontaliere non occorre effettuare la compensazione per il
 tramite di una controparte centrale, se la controparte estera:
+
+36
+
 a.
 
 ha la propria sede in uno Stato il cui diritto è stato riconosciuto equivalente
@@ -2544,7 +2550,11 @@ b.
 non è soggetta all’obbligo di compensazione secondo il diritto di questo
 Stato.
 
+O sull’infrastruttura finanziaria
+
 Art. 91
+
+958.11
 
 Operazioni infragruppo
 (art. 103 lett. b LInFi)
@@ -2581,12 +2591,6 @@ Contenuto della comunicazione
 
 La comunicazione contiene le indicazioni di cui all’allegato 2.
 
-35
-
-958.11
-
-Infrastrutture finanziarie
-
 Sezione 4: Riduzione dei rischi
 Art. 94
 
@@ -2600,7 +2604,13 @@ tra imprese.
 
 stabilisce che un’operazione in derivati non deve più essere assoggettata
 all’obbligo di compensazione, la FINMA lo comunica tempestivamente alle controparti e accorda loro un termine appropriato per gli adeguamenti necessari.
+
+37
+
+958.11
 Art. 95
+
+Infrastrutture finanziarie
 
 Conferma delle condizioni contrattuali
 (art. 108 lett. a LInFi)
@@ -2651,14 +2661,7 @@ una volta ogni trimestre se tra le controparti sono in corso 50 o meno operazion
 5 I derivati che secondo l’articolo 101 capoverso 3 lettera b LInFi non sono soggetti
 
 all’obbligo di compensazione non vengono inclusi nella determinazione delle operazioni in corso secondo il capoverso 4.
-
-36
-
-O sull’infrastruttura finanziaria
-
 Art. 97
-
-958.11
 
 Risoluzione di controversie
 (art. 108 lett. c LInFi)
@@ -2670,17 +2673,22 @@ cordati al più tardi all’atto della conclusione di un’operazione in derivat
 
 a.
 
+38
+
 l’accertamento, la registrazione e la sorveglianza di controversie relative al
 riconoscimento o alla valutazione dell’operazione e allo scambio di garanzie
+
+O sull’infrastruttura finanziaria
+
+958.11
+
 tra le controparti; la registrazione deve comprendere almeno il tempo durante il quale la controversia è pendente, la controparte e l’importo contestato;
-
 b.
-
-la risoluzione tempestiva delle controversie e per un processo specifico alle
-controversie che non sono risolte entro cinque giorni operativi.
 
 Art. 98
 
+la risoluzione tempestiva delle controversie e per un processo specifico alle
+controversie che non sono risolte entro cinque giorni operativi.
 Compressione del portafoglio
 (art. 108 lett. d LInFi)
 
@@ -2735,12 +2743,6 @@ regolarmente e nel rispetto delle usuali condizioni di mercato.
 3 Se è consentita una valutazione in base a prezzi risultanti da un modello, il modello
 
 deve:
-37
-
-958.11
-
-Infrastrutture finanziarie
-
 a.
 
 tenere conto di tutti i fattori che le controparti considererebbero nella definizione di un prezzo, utilizzando, per quanto possibile, anche le informazioni
@@ -2750,6 +2752,12 @@ b.
 
 essere conforme ai modelli economici riconosciuti per la determinazione dei
 prezzi degli strumenti finanziari;
+
+39
+
+958.11
+
+Infrastrutture finanziarie
 
 c.
 
@@ -2804,27 +2812,29 @@ Deroghe all’obbligo di scambiare garanzie
 1 È possibile rinunciare a uno scambio di margini iniziali e di variazione se:
 
 a.
-14
-15
-
-38
 
 la garanzia da scambiare è inferiore a 500 000 franchi;
-Nuovo testo giusta il n. I dell’O del 5 lug. 2017, in vigore dal 1° ago. 2017
-(RU 2017 3715).
-Introdotto dal n. I dell’O del 5 lug. 2017, in vigore dal 1° ago. 2017 (RU 2017 3715).
-
-O sull’infrastruttura finanziaria
 
 b.
-
-958.11
 
 all’operazione partecipano piccole controparti non finanziarie.
 
 2 È possibile rinunciare a uno scambio di margini iniziali se questi devono essere
 
 versati per la componente valutaria dei derivati su valute per i quali, a una data
+14
+15
+
+40
+
+Nuovo testo giusta il n. I dell’O del 5 lug. 2017, in vigore dal 1° ago. 2017
+(RU 2017 3715).
+Introdotto dal n. I dell’O del 5 lug. 2017, in vigore dal 1° ago. 2017 (RU 2017 3715).
+
+O sull’infrastruttura finanziaria
+
+958.11
+
 prestabilita e secondo un metodo predefinito, il valore nominale e gli interessi in una
 valuta sono scambiati contro il valore nominale e gli interessi in un’altra valuta.
 3 Se una delle controparti di un’operazione in derivati è un emittente di un titolo di
@@ -2873,26 +2883,27 @@ orario in cui le ore 16 scoccano prima.
 3 Il margine iniziale deve essere versato il giorno del calcolo secondo il capoverso 1.
 
 Per il regolamento si applicano i termini usuali sul mercato.
-
-16
-17
-
-Introdotto dal n. I dell’O del 5 lug. 2017, in vigore dal 1° ago. 2017 (RU 2017 3715).
-Nuovo testo giusta il n. I dell’O del 5 lug. 2017, in vigore dal 1° ago. 2017
-(RU 2017 3715).
-
-39
-
-958.11
-
-Infrastrutture finanziarie
-
 Art. 101a18
 
 Momento del calcolo e del versamento del margine di variazione
 (art. 110 LInFi)
 
 1 I margini di variazione devono essere ricalcolati almeno ogni giorno operativo.
+16
+17
+18
+
+Introdotto dal n. I dell’O del 5 lug. 2017, in vigore dal 1° ago. 2017 (RU 2017 3715).
+Nuovo testo giusta il n. I dell’O del 5 lug. 2017, in vigore dal 1° ago. 2017
+(RU 2017 3715).
+Introdotto dal n. I dell’O del 5 lug. 2017, in vigore dal 1° ago. 2017 (RU 2017 3715).
+
+41
+
+958.11
+
+Infrastrutture finanziarie
+
 2 La valutazione dell’operazione in corso di cui all’articolo 109 LInFi funge da base
 
 di calcolo. Per il resto si applica per analogia l’articolo 101 capoverso 2.
@@ -2939,13 +2950,15 @@ estera indipendente che sottostà a una regolamentazione e vigilanza adeguate.
 
 controparte beneficiaria o da un terzo da essa incaricato. Il terzo può essere la
 controparte che versa il margine iniziale.
+4 Un riutilizzo dei margini iniziali non è consentito. È fatto salvo il riutilizzo, da
 
-18
+parte di un terzo depositario, dei margini iniziali versati in contanti se un contratto
+assicura che il riutilizzo non pregiudica la garanzia né la realizzazione.
+
 19
 
-40
+42
 
-Introdotto dal n. I dell’O del 5 lug. 2017, in vigore dal 1° ago. 2017 (RU 2017 3715).
 Nuovo testo giusta il n. I dell’O del 5 lug. 2017, in vigore dal 1° ago. 2017
 (RU 2017 3715).
 
@@ -2953,10 +2966,6 @@ O sull’infrastruttura finanziaria
 
 958.11
 
-4 Un riutilizzo dei margini iniziali non è consentito. È fatto salvo il riutilizzo, da
-
-parte di un terzo depositario, dei margini iniziali versati in contanti se un contratto
-assicura che il riutilizzo non pregiudica la garanzia né la realizzazione.
 5 La controparte beneficiaria e il terzo depositario devono separare i margini iniziali
 
 non ricevuti in contanti dai propri valori patrimoniali e concludere un accordo di
@@ -3033,7 +3042,7 @@ questione.
 
 4 Il margine iniziale per un «netting set» è calcolato secondo l’allegato 3.
 
-41
+43
 
 958.11
 
@@ -3093,9 +3102,6 @@ h.24 le quote di fondi in valori mobiliari secondo l’articolo 53 della legge d
 23 giugno 200625 sugli investimenti collettivi se:
 1. le quote sono valutate quotidianamente, e
 2. i fondi in valori mobiliari investono esclusivamente in valori patrimoniali secondo le lettere a–g o in derivati che coprono tali valori patrimoniali.
-2 Sono garanzie di elevata qualità le garanzie altamente liquide caratterizzate da
-
-un’elevata stabilità del valore anche in periodi di stress e che possono essere monetizzate entro un termine appropriato.
 
 20
 21
@@ -3104,7 +3110,7 @@ un’elevata stabilità del valore anche in periodi di stress e che possono esse
 24
 25
 
-42
+44
 
 RS 952.03
 RS 961.011
@@ -3117,6 +3123,9 @@ O sull’infrastruttura finanziaria
 
 958.11
 
+2 Sono garanzie di elevata qualità le garanzie altamente liquide caratterizzate da
+
+un’elevata stabilità del valore anche in periodi di stress e che possono essere monetizzate entro un termine appropriato.
 3 Le posizioni di ricartolarizzazione non sono consentite quali garanzie.
 4 Le garanzie devono essere rivalutate giornalmente.
 
@@ -3170,6 +3179,9 @@ svizzera soggetta all’obbligo di scambio sarebbe soggetta a tale obbligo se av
 sua sede in Svizzera.27
 2 Non occorre scambiare garanzie, se la controparte estera:
 
+26
+27
+
 a.
 
 ha la propria sede in uno Stato il cui diritto è stato riconosciuto equivalente
@@ -3179,24 +3191,20 @@ b.
 
 non è tenuta allo scambio di garanzie secondo il diritto di questo Stato.
 
-2bis La controparte svizzera può rinunciare al versamento di margini iniziali e di
-
-variazione a favore della controparte estera se un esame giuridico da parte di un
-organo indipendente ha dimostrato che:
-
-26
-27
-
 Nuovo testo giusta il n. I dell’O del 5 lug. 2017, in vigore dal 1° ago. 2017
 (RU 2017 3715).
 Nuovo testo giusta il n. I dell’O del 5 lug. 2017, in vigore dal 1° ago. 2017
 (RU 2017 3715).
 
-43
+45
 
 958.11
 
 Infrastrutture finanziarie
+
+2bis La controparte svizzera può rinunciare al versamento di margini iniziali e di
+variazione a favore della controparte estera se un esame giuridico da parte di un
+organo indipendente ha dimostrato che:
 
 a.
 
@@ -3247,23 +3255,24 @@ Inizio dell’obbligo
 
 L’obbligo di negoziare un derivato presso una sede di negoziazione o un sistema
 organizzato di negoziazione (obbligo di negoziazione su una piattaforma) secondo
-l’articolo 112 LInFi si applica, a partire dalla data in cui la FINMA rende noto tale
-obbligo per l’operazione in derivati in questione:
-a.
-
 28
 29
 
-44
+46
 
-dopo la scadenza di un termine di sei mesi, per le nuove operazioni in derivati che i partecipanti a una controparte centrale autorizzata o riconosciuta
-concludono tra loro;
 Introdotto dal n. I dell’O del 5 lug. 2017, in vigore dal 1° ago. 2017 (RU 2017 3715).
 Introdotto dal n. I dell’O del 5 lug. 2017, in vigore dal 1° ago. 2017 (RU 2017 3715).
 
 O sull’infrastruttura finanziaria
 
 958.11
+
+l’articolo 112 LInFi si applica, a partire dalla data in cui la FINMA rende noto tale
+obbligo per l’operazione in derivati in questione:
+a.
+
+dopo la scadenza di un termine di sei mesi, per le nuove operazioni in derivati che i partecipanti a una controparte centrale autorizzata o riconosciuta
+concludono tra loro;
 
 b.
 
@@ -3315,18 +3324,18 @@ b.
 
 non è soggetta all’obbligo di negoziazione su una piattaforma secondo il diritto di questo Stato.
 
+47
+
+958.11
+
+Infrastrutture finanziarie
+
 Art. 112
 
 Operazioni infragruppo
 (art. 94 cpv. 2 e art. 115 LInFi)
 
 Alle operazioni infragruppo si applica l’articolo 91.
-
-45
-
-958.11
-
-Infrastrutture finanziarie
 
 Sezione 6: Documentazione e verifica
 Art. 113
@@ -3380,18 +3389,10 @@ secondo l’articolo 728b capoverso 1 CO.
 4 L’ufficio di revisione di cui all’articolo 727a CO informa del risultato della verifi-
 
 ca l’organo responsabile dell’impresa sottoposta a verifica.
-5 Se l’ufficio di revisione riscontra infrazioni alle disposizioni in materia di commer-
-
-cio di derivati, le registra nel rendiconto secondo i capoversi 3 e 4. Esso fissa un
-termine per l’eliminazione delle infrazioni comunicate.
-6 Se durante il periodo di verifica la società sottoposta a verifica non ha effettuato
-
-operazioni in derivati e al termine di tale periodo non sono in corso operazioni in
-derivati, il rendiconto secondo i capoversi 3 e 4 può essere tralasciato.
 
 30
 
-46
+48
 
 RS 220
 
@@ -3399,6 +3400,12 @@ O sull’infrastruttura finanziaria
 
 958.11
 
+5 Se l’ufficio di revisione riscontra infrazioni alle disposizioni in materia di commercio di derivati, le registra nel rendiconto secondo i capoversi 3 e 4. Esso fissa un
+termine per l’eliminazione delle infrazioni comunicate.
+6 Se durante il periodo di verifica la società sottoposta a verifica non ha effettuato
+
+operazioni in derivati e al termine di tale periodo non sono in corso operazioni in
+derivati, il rendiconto secondo i capoversi 3 e 4 può essere tralasciato.
 7 Se la società non elimina entro il termine stabilito secondo il capoverso 5 le infra-
 
 zioni che le sono state comunicate o se queste si ripetono, l’ufficio di revisione
@@ -3447,6 +3454,11 @@ b.
 c.
 
 0,1 per mille per la parte che supera 625 milioni di franchi.
+49
+
+958.11
+
+Infrastrutture finanziarie
 
 3 L’emolumento
 
@@ -3457,12 +3469,6 @@ transazione, l’emolumento può essere ridotto o aumentato del 50 per cento al 
 4 Se vengono offerti valori mobiliari in permuta che sono quotati in una borsa,
 
 l’importo complessivo dell’offerta è determinato sulla base del corso medio ponderato in funzione del volume delle chiusure borsistiche degli ultimi 60 giorni che
-47
-
-958.11
-
-Infrastrutture finanziarie
-
 precedono la sottomissione dell’offerta o l’annuncio preliminare alla Commissione
 delle offerte pubbliche di acquisto. Per valori mobiliari illiquidi o non quotati,
 l’emolumento è determinato sulla base della valutazione effettuata dal controllore.
@@ -3504,9 +3510,15 @@ LInFi è stata superata o meno, oltre che delle azioni detenute direttamente si 
 conto:
 a.
 
+50
+
 delle azioni i cui diritti di voto sono in sospeso;
 
+O sull’infrastruttura finanziaria
+
 b.
+
+958.11
 
 delle azioni che l’offerente detiene indirettamente o d’intesa con terzi al
 momento della richiesta di annullamento dei titoli restanti.
@@ -3522,12 +3534,6 @@ restanti
 titoli restanti, il tribunale ne informa il pubblico e comunica agli altri azionisti che
 possono partecipare alla procedura. A tale scopo fissa un termine minimo di tre mesi
 a contare dal giorno della prima pubblicazione.
-48
-
-O sull’infrastruttura finanziaria
-
-958.11
-
 2 La pubblicazione prevista viene effettuata tre volte nel Foglio ufficiale svizzero di
 
 commercio. Il tribunale può prescrivere in via eccezionale altre forme adeguate di
@@ -3571,6 +3577,11 @@ c.
 
 il volume dei riacquisti non supera al giorno il 25 per cento del volume giornaliero medio trattato sulla linea ordinaria di negoziazione nei trenta giorni
 precedenti la pubblicazione del programma di riacquisto;
+51
+
+958.11
+
+Infrastrutture finanziarie
 
 d.
 
@@ -3583,12 +3594,6 @@ e.
 
 durante le interruzioni della negoziazione e all’asta di apertura e di chiusura
 non vengono fissati corsi;
-
-49
-
-958.11
-
-Infrastrutture finanziarie
 
 f.
 
@@ -3635,13 +3640,16 @@ i singoli riacquisti sono pubblicati dall’emittente al più tardi il giorno di
 
 re riacquisti di un volume superiore a quello previsto dai capoversi 1 lettere b e c e 2
 lettera b, se ciò è conciliabile con gli interessi degli investitori.
+52
+
+O sull’infrastruttura finanziaria
+
+958.11
+
 4 Si presume che gli articoli 142 capoverso 1 lettera a e 143 capoverso 1 LInFi non
 
 siano violati se il prezzo di acquisto pagato su una linea separata di negoziazione
 supera al massimo del 2 per cento:
-
-50
-
 a.
 
 l’ultimo prezzo di chiusura realizzato sulla linea ordinaria di negoziazione; o
@@ -3651,18 +3659,14 @@ b.
 il miglior prezzo corrente offerto sulla linea ordinaria di negoziazione, per
 quanto quest’ultimo sia inferiore al prezzo di cui alla lettera a.
 
-O sull’infrastruttura finanziaria
-
 Art. 124
-
-958.11
 
 Periodi di blackout
 (art. 142 cpv. 2 e art. 143 cpv. 2 LInFi)
 
 1 L’articolo 123 capoversi 1 e 2 non si applica al riacquisto di titoli di partecipazione
-
 propri, se il programma di riacquisto è annunciato o se il riacquisto di titoli di partecipazione propri è effettuato:
+
 a.
 
 mentre l’emittente rinvia la notifica di un fatto che potrebbe influenzare i
@@ -3713,7 +3717,12 @@ b.
 
 il tipo, lo scopo e l’oggetto del programma di riacquisto;
 
+53
+
+958.11
 c.
+
+Infrastrutture finanziarie
 
 il calendario.
 
@@ -3727,12 +3736,6 @@ Le operazioni in valori mobiliari volte a stabilizzare il corso di un valore mob
 ammesso al commercio in una borsa in Svizzera e che rientrano nel campo
 d’applicazione degli articoli 142 capoverso 1 lettera a e 143 capoverso 1 LInFi sono
 ammesse se:
-51
-
-958.11
-
-Infrastrutture finanziarie
-
 a.
 
 sono effettuate entro 30 giorni dal collocamento pubblico dei valori mobiliari da stabilizzare;
@@ -3767,6 +3770,9 @@ Altre operazioni in valori mobiliari ammesse
 
 campo d’applicazione degli articoli 142 capoverso 1 lettera a e 143 capoverso 1
 LInFi:
+
+54
+
 a.
 
 operazioni in valori mobiliari per attuare la propria decisione di effettuare
@@ -3781,7 +3787,14 @@ operazioni in valori mobiliari se sono effettuate nell’ambito di compiti pubbl
 1. la Confederazione, i Cantoni o i Comuni,
 2. la BNS,
 3. la BRI, e
-4. le banche multilaterali di sviluppo secondo l’articolo 63 capoverso 2
+
+O sull’infrastruttura finanziaria
+
+4.
+
+958.11
+
+le banche multilaterali di sviluppo secondo l’articolo 63 capoverso 2
 lettera c OFoP31.
 
 2 È possibile stabilire che il capoverso 1 venga applicato anche a operazioni in valori
@@ -3789,11 +3802,6 @@ lettera c OFoP31.
 mobiliari effettuate dagli organismi elencati di seguito, a condizione che le operazioni siano effettuate nell’ambito di compiti pubblici e non a scopo di investimento,
 che sia concessa la reciprocità e che una deroga non sia contraria allo scopo della
 legge:
-
-31
-
-52
-
 a.
 
 banche centrali estere;
@@ -3801,12 +3809,6 @@ banche centrali estere;
 b.
 
 la BCE;
-
-RS 952.03
-
-O sull’infrastruttura finanziaria
-
-958.11
 
 c.
 
@@ -3850,9 +3852,23 @@ Infrastrutture del mercato finanziario
 1 Gli obblighi di cui agli articoli 27, 28 capoversi 2–4, 30 capoversi 2 e 3, 31, 40
 
 secondo periodo e 41–43 devono essere adempiuti al più tardi dal 1° gennaio 2018.33
-1bis Gli obblighi di registrazione e di comunicazione secondo gli articoli 36 capover-
+31
+32
+33
 
-so 2 e 37 capoversi 1 lettera d e 2 devono essere adempiuti al più tardi dal 1° ottobre
+RS 952.03
+Nuovo testo giusta il n. I dell’O del 29 giu. 2016, in vigore dal 1° ago. 2016
+(RU 2016 2703).
+Nuovo testo giusta il n. I dell’O del 5 lug. 2017, in vigore dal 1° ago. 2017
+(RU 2017 3715).
+
+55
+
+958.11
+
+Infrastrutture finanziarie
+
+1bis Gli obblighi di registrazione e di comunicazione secondo gli articoli 36 capoverso 2 e 37 capoversi 1 lettera d e 2 devono essere adempiuti al più tardi dal 1° ottobre
 2018. I fatti che si verificano tra il 1° gennaio 2018 e il 30 settembre 2018 e che
 sono soggetti a questi obblighi devono essere registrati e comunicati retroattivamente entro il 31 dicembre 2018.34
 1ter Le succursali estere di commercianti svizzeri di valori mobiliari e i partecipanti
@@ -3860,25 +3876,6 @@ sono soggetti a questi obblighi devono essere registrati e comunicati retroattiv
 esteri di una sede di negoziazione devono adempiere i loro obblighi di cui agli
 articoli 36 capoverso 2 e 37 capoversi 1 lettera d e 2 al più tardi dal 1° gennaio
 2019.35
-
-32
-33
-34
-35
-
-Nuovo testo giusta il n. I dell’O del 29 giu. 2016, in vigore dal 1° ago. 2016
-(RU 2016 2703).
-Nuovo testo giusta il n. I dell’O del 5 lug. 2017, in vigore dal 1° ago. 2017
-(RU 2017 3715).
-Introdotto dal n. I dell’O del 5 lug. 2017, in vigore dal 1° ago. 2017 (RU 2017 3715).
-Introdotto dal n. I dell’O del 5 lug. 2017, in vigore dal 1° ago. 2017 (RU 2017 3715).
-
-53
-
-958.11
-
-Infrastrutture finanziarie
-
 2 Fino al 31 dicembre 2017 la deroga all’obbligo di comunicazione di cui all’articolo
 
 37 capoverso 4 può essere fatta valere senza un accordo secondo l’articolo 32 capoverso 3 LInFi o uno scambio di informazioni tra la FINMA e la competente autorità
@@ -3921,6 +3918,19 @@ Obblighi di riduzione dei rischi
 portafoglio, alla risoluzione di controversie e alla compressione del portafoglio
 secondo l’articolo 108 lettere a–d LInFi si applicano, a partire dall’entrata in vigore
 della presente ordinanza:
+
+34
+35
+
+56
+
+Introdotto dal n. I dell’O del 5 lug. 2017, in vigore dal 1° ago. 2017 (RU 2017 3715).
+Introdotto dal n. I dell’O del 5 lug. 2017, in vigore dal 1° ago. 2017 (RU 2017 3715).
+
+O sull’infrastruttura finanziaria
+
+958.11
+
 a.
 
 dopo 12 mesi, per le operazioni in derivati in corso a tale data tra controparti
@@ -3937,17 +3947,6 @@ LInFi si applica, a partire dall’entrata in vigore della presente ordinanza, d
 3 L’obbligo di scambiare garanzie di cui all’articolo 110 LInFi si applica soltanto
 alle operazioni in derivati concluse dopo l’insorgere degli obblighi di cui ai capoversi 4–5bis.36
 4 L’obbligo di scambiare margini di variazione si applica:
-
-36
-
-54
-
-Nuovo testo giusta il n. I dell’O del 5 lug. 2017, in vigore dal 1° ago. 2017
-(RU 2017 3715).
-
-O sull’infrastruttura finanziaria
-
-958.11
 
 a.
 
@@ -3994,7 +3993,23 @@ su panieri di azioni, l’obbligo di scambiare garanzie si applica dal 4 gennaio
 6 La FINMA può prorogare i termini di cui al presente articolo per tenere conto degli
 
 standard internazionali riconosciuti e dell’evoluzione del diritto estero.
+
+36
+37
+38
+
+Nuovo testo giusta il n. I dell’O del 5 lug. 2017, in vigore dal 1° ago. 2017
+(RU 2017 3715).
+Nuovo testo giusta il n. I dell’O del 5 lug. 2017, in vigore dal 1° ago. 2017
+(RU 2017 3715).
+Introdotto dal n. I dell’O del 5 lug. 2017, in vigore dal 1° ago. 2017 (RU 2017 3715).
+
+57
+
+958.11
 Art. 132
+
+Infrastrutture finanziarie
 
 Verifica
 
@@ -4006,26 +4021,7 @@ Istituti di previdenza e fondazioni d’investimento
 1 Per gli istituti di previdenza e le fondazioni d’investimento secondo gli articoli 48–
 
 60a della legge federale del 25 giugno 198240 sulla previdenza professionale per la
-vecchiaia, i superstiti e l’invalidità, l’obbligo di compensazione secondo l’articolo 97 LInFi non si applica fino al 16 agosto 2018 alle operazioni in derivati effettuate ai fini della riduzione dei rischi secondo l’articolo 87.
-
-37
-38
-39
-40
-
-Nuovo testo giusta il n. I dell’O del 5 lug. 2017, in vigore dal 1° ago. 2017
-(RU 2017 3715).
-Introdotto dal n. I dell’O del 5 lug. 2017, in vigore dal 1° ago. 2017 (RU 2017 3715).
-Nuovo testo giusta il n. I dell’O del 5 lug. 2017, in vigore dal 1° ago. 2017
-(RU 2017 3715).
-RS 831.40
-
-55
-
-958.11
-
-Infrastrutture finanziarie
-
+vecchiaia, i superstiti e l’invalidità, l’obbligo di compensazione secondo l’articolo 97 LInFi non si applica fino al 31 agosto 2019 alle operazioni in derivati effettuate ai fini della riduzione dei rischi secondo l’articolo 87.41
 2 Il Dipartimento federale dell’interno può prorogare il termine di cui al capoverso 1
 
 per tenere conto degli standard internazionali riconosciuti e dell’evoluzione del
@@ -4041,7 +4037,17 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2016.
 
-56
+39
+40
+41
+
+58
+
+Nuovo testo giusta il n. I dell’O del 5 lug. 2017, in vigore dal 1° ago. 2017
+(RU 2017 3715).
+RS 831.40
+Nuovo testo giusta il n. I dell’O del DFI del 26 lug. 2018, in vigore dal 16 ago. 2018
+(RU 2018 2995).
 
 O sull’infrastruttura finanziaria
 
@@ -4051,13 +4057,13 @@ Allegato 1
 
 Modifica di altri atti normativi
 Gli atti normativi qui appresso sono modificati come segue:
-...41
+...42
 
-41
+42
 
 Le mod. possono essere consultate alla RU 2015 5413.
 
-57
+59
 
 958.11
 
@@ -4068,8 +4074,8 @@ Allegato 2
 
 Indicazioni da comunicare ai repertori di dati sulle negoziazioni
 Legenda relativa alla colonna «Convalida per T / P / V»:
-T: Comunicazione di una transazione singola42
-P: Comunicazione di una posizione43
+T: Comunicazione di una transazione singola43
+P: Comunicazione di una posizione44
 V: Comunicazione di una valutazione
 Campo
 
@@ -4085,10 +4091,10 @@ Parti contraenti
 controparte soggetta
 all’obbligo di comunicazione
 
-42
 43
+44
 
-58
+60
 
 Codice unico identificativo
 della controparte soggetta
@@ -4204,18 +4210,16 @@ N
 
 Per controparti finanziarie:
 – A = banche secondo l’articolo 1 capoverso 1 della legge dell’8 novembre
-193444 sulle banche
+193445 sulle banche
 – B = commercianti di valori mobiliari
 secondo l’articolo 2 lettera d della legge
-federale del 24 marzo 199545 sulle
+federale del 24 marzo 199546 sulle
 borse
-– C = imprese di assicurazione e di
-riassicurazione secondo l’articolo 2 ca-
 
-44
 45
+46
 
-59
+61
 
 RS 952.0
 RS 954.1
@@ -4237,34 +4241,31 @@ per T/ P / V
 
 Valori ammessi
 
-poverso 1 della legge del 17 dicembre
-200446 sulla sorveglianza degli assicuratori
+– C = imprese di assicurazione e di
+riassicurazione secondo l’articolo 2 capoverso 1 della legge del 17 dicembre
+200447 sulla sorveglianza degli assicuratori
 – D = società madri di un gruppo finanziario o assicurativo o di un conglomerato finanziario o assicurativo
 – E = direzioni dei fondi e gestori patrimoniali di investimenti collettivi di capitale secondo l’articolo 13 capoverso 2
 lettere a e f della legge del 23 giugno
-200647 sugli investimenti collettivi
+200648 sugli investimenti collettivi
 (LICol)
 – F = investimenti collettivi di capitale ai
 sensi della LICol
 – G = istituti di previdenza e fondazioni
 d’investimento secondo gli articoli 48
 segg. della legge federale del 25 giugno
-198248 sulla previdenza professionale
+198249 sulla previdenza professionale
 per la vecchiaia, i superstiti e
 l’invalidità
 Per controparti non finanziarie:
 – H = petrolio e gas naturale
 – I = sostanze di base (chimica, materie
 prime)
-– J = aziende industriali (edilizia, elettronica, tecnica di produzione, trasporti
-ecc.)
-– K = beni di consumo (generi alimentari,
-elettrodomestici ecc.)
-46
 47
 48
+49
 
-60
+62
 
 RS 961.01
 RS 951.31
@@ -4285,8 +4286,10 @@ per T/ P / V
 
 Valori ammessi
 
-Indicazioni aggiuntive
-
+– J = aziende industriali (edilizia, elettronica, tecnica di produzione, trasporti
+ecc.)
+– K = beni di consumo (generi alimentari,
+elettrodomestici ecc.)
 – L = sanità
 – M = servizio alla clientela (viaggi,
 media ecc.)
@@ -4299,6 +4302,8 @@ Per controparti centrali:
 6 Statuto della controparte
 soggetta all’obbligo di
 comunicazione
+
+63
 
 Indicare se la controparte
 soggetta all’obbligo di comunicazione è una controparte
@@ -4324,6 +4329,23 @@ considerata piccola controparte non finanziaria secondo l’articolo 98 LInFi
 NM = controparte non finanziaria secondo
 l’articolo 93 capoverso 3 LInFi
 Q = controparte centrale
+
+Indicazioni aggiuntive
+
+958.11
+
+Infrastrutture finanziarie
+
+Campo
+
+Indicazioni da comunicare
+
+Convalida
+per T/ P / V
+
+Valori ammessi
+
+Indicazioni aggiuntive
 
 7 Identificativo del soggetto che effettua la comunicazione
 
@@ -4357,29 +4379,8 @@ N
 «Legal Entity Identifier» (LEI) composto
 di 20 caratteri, anche già scaduto
 
-61
-
-Se non fosse disponibile un codice LEI:
-«Business Identifier Code» (BIC) conforme alla norma ISO 9362:2014 composto di
-
-Deve essere indicato obbligatoriamente se la controparte soggetta
-all’obbligo di comunicazione non è
-un partecipante diretto e se si tratta di
-una transazione compensata central-
-
-958.11
-
-Infrastrutture finanziarie
-
-Campo
-
 9 Valore soglia per la
 compensazione
-
-Indicazioni da comunicare
-
-Convalida
-per T/ P / V
 
 Indicare se la controparte
 O
@@ -4388,14 +4389,6 @@ comunicazione supera il valore
 soglia secondo gli articoli 98 o
 99 LInFi che comporta
 l’obbligo di compensazione
-
-Valori ammessi
-
-Indicazioni aggiuntive
-
-11 caratteri
-
-mente.
 
 O
 
@@ -4412,31 +4405,28 @@ O
 
 N
 
-U = identificativo unico del prodotto
 L’ordine di successione dei valori
+U = identificativo unico del prodotto
 («Unique Product Identifier», UPI) secon- ammessi corrisponde al valore
-do gli standard internazionali riconosciuti
 previsto in base alla sua disponibilità.
+do gli standard internazionali riconosciuti
 Se non fosse disponibile un codice UPI: I =
 «International Securities Identification
 Number» (ISIN) conforme alla norma
 ISO 6166:2013
 Se non fossero disponibili né un codice
-UPI né un codice ISIN: A = «Alternative
-Instrument Identifier» (AII) secondo le
-direttive ESMA
-Se non fossero disponibili né un codice
-UPI né un codice ISIN né un codice AII: E
-= «Exchange Product Code» (EPC) assegnato dalla sede di negoziazione rilevante
-Se non fosse disponibile nessuno di tali
-codici: N = non disponibile
-C = «Classification of Financial Instruments» (CFI) secondo la norma ISO
-10962:2015
+
+Deve essere indicato obbligatoriamente se la controparte soggetta
+all’obbligo di comunicazione non è
+Se non fosse disponibile un codice LEI:
+un partecipante diretto e se si tratta di
+«Business Identifier Code» (BIC) conforuna transazione compensata centralme alla norma ISO 9362:2014 composto di mente.
+11 caratteri
 
 Sezione 2a — Tipo di contratto
 10 Tassonomia del prodotto
 
-62
+64
 
 Tassonomia del codice unico
 identificativo del prodotto
@@ -4455,6 +4445,18 @@ Indicazioni da comunicare
 Convalida
 per T/ P / V
 
+Valori ammessi
+
+UPI né un codice ISIN: A = «Alternative
+Instrument Identifier» (AII) secondo le
+direttive ESMA
+Se non fossero disponibili né un codice
+UPI né un codice ISIN né un codice AII: E
+= «Exchange Product Code» (EPC) assegnato dalla sede di negoziazione rilevante
+Se non fosse disponibile nessuno di tali
+codici: N = non disponibile
+C = «Classification of Financial Instruments» (CFI) secondo la norma ISO
+10962:2015
 11 Identificativo del prodotto
 
 Indicazione del codice unico
@@ -4501,11 +4503,30 @@ FR = operazione a termine su tassi
 d’interesse
 FU = «future»
 FW = «forward»
+
+65
+
+Indicazioni aggiuntive
+
+958.11
+
+Infrastrutture finanziarie
+
+Campo
+
+Indicazioni da comunicare
+
+Convalida
+per T/ P / V
+
+Valori ammessi
+
+Indicazioni aggiuntive
+
 OP = opzione
 SW = «swap»
 SB = «spreadbet»
 ES = prodotto esotico
-
 14 Tassonomia del sottostante
 
 Tassonomia del sottostante del
@@ -4517,11 +4538,19 @@ O
 
 N
 
-63
+15 Identificativo del sottostante
 
-Valori ammessi
+Indicazione del codice unico
+identificativo del sottostante
+del contratto
 
-Indicazioni aggiuntive
+O
+
+O
+
+O
+
+66
 
 ISIN conforme alla norma ISO 6166:2013 L’ordine di successione dei valori
 ammessi corrisponde al valore
@@ -4532,28 +4561,6 @@ uno Stato
 Se non fosse disponibile né un codice ISIN
 né un Codice del Paese: UPI secondo
 standard internazionali riconosciuti
-
-958.11
-
-Infrastrutture finanziarie
-
-Campo
-
-15 Identificativo del sottostante
-
-Indicazioni da comunicare
-
-Indicazione del codice unico
-identificativo del sottostante
-del contratto
-
-Convalida
-per T/ P / V
-
-Valori ammessi
-
-Indicazioni aggiuntive
-
 Se non fossero disponibili né un codice
 ISIN, né un Codice del Paese, né un codice
 UPI: Identificativo del paniere dei sottostanti oppure, se non disponibile, valore
@@ -4564,12 +4571,22 @@ In tutti gli altri casi: il valore «NA»
 Codici identificativi validi secondo la
 tassonomia impiegata
 
-O
+958.11
 
-O
+O sull’infrastruttura finanziaria
 
-O
+Campo
 
+Indicazioni da comunicare
+
+Convalida
+per T/ P / V
+
+Valori ammessi
+
+Indicazioni aggiuntive
+
+Sezione 2b — Dettagli sulla transazione
 O
 
 O
@@ -4607,6 +4624,12 @@ a seguito di una compensazione
 («netting») di operazioni, questo
 campo rimane vuoto.
 
+Prezzo di ogni derivato,
+escluse ev. commissioni e
+interessi maturati
+Modo in cui è espresso il
+prezzo
+
 O
 
 F
@@ -4615,7 +4638,31 @@ N
 
 Valore decimale
 
-Sezione 2b — Dettagli sulla transazione
+O
+
+F
+
+N
+
+U = il prezzo è indicato quale valore
+assoluto
+P = il prezzo è indicato quale valore
+percentuale
+
+La valuta in cui è espresso il
+prezzo, se applicabile
+
+R
+
+F
+
+N
+
+Nel caso di prezzi indicati quali valori
+assoluti, occorre indicare la valuta del
+prezzo conformemente alla norma
+ISO 4217:2008 o ad altri standard internazionali riconosciuti
+
 16 Identificativo della
 transazione
 
@@ -4634,15 +4681,15 @@ contratti in essere («com- da una simile riduzione
 pressione»)
 
 19 Prezzo/tasso
+20 Notazione del prezzo
 
-64
+21 Valuta del prezzo
 
-Prezzo di ogni derivato,
-escluse ev. commissioni e
+67
 
 958.11
 
-O sull’infrastruttura finanziaria
+Infrastrutture finanziarie
 
 Campo
 
@@ -4650,39 +4697,6 @@ Indicazioni da comunicare
 
 Convalida
 per T/ P / V
-
-20 Notazione del prezzo
-
-interessi maturati
-Modo in cui è espresso il
-prezzo
-
-O
-
-F
-
-N
-
-U = il prezzo è indicato quale valore
-assoluto
-P = il prezzo è indicato quale valore
-percentuale
-
-21 Valuta del prezzo
-
-La valuta in cui è espresso il
-prezzo, se applicabile
-
-R
-
-F
-
-N
-
-Nel caso di prezzi indicati quali valori
-assoluti, occorre indicare la valuta del
-prezzo conformemente alla norma
-ISO 4217:2008 o ad altri standard internazionali riconosciuti
 
 22 Valore nominale 1
 
@@ -4692,10 +4706,6 @@ del contratto
 O
 
 R
-
-N
-
-Valore decimale
 
 23 Valore nominale 2
 
@@ -4707,15 +4717,33 @@ del contratto
 
 F
 
-F
+24 Valuta nominale 1
+
+Valuta del valore nominale
+
+25 Valuta nominale 2
+
+26 Valuta di consegna
+
+68
+
+Valori ammessi
+
+Indicazioni aggiuntive
 
 N
 
 Valore decimale
 
-24 Valuta nominale 1
+Da indicare obbligatoriamente se nel
+campo «Quantità» figura il valore
+«1».
 
-Valuta del valore nominale
+F
+
+N
+
+Valore decimale
 
 O
 
@@ -4731,8 +4759,6 @@ alla valuta del «valore nominale 1».
 Per i contratti derivati su tassi di
 interesse esso corrisponde alla valuta
 nominale del «leg» 1.
-
-25 Valuta nominale 2
 
 Valuta del valore nominale.
 Per i contratti derivati su tassi
@@ -4753,20 +4779,28 @@ stato comunicato il valore nominale
 2.
 Per i derivati su tassi di interesse
 corrisponde alla valuta nominale del
+«leg» 2.
+Per i contratti su valute corrisponde
+alla seconda valuta.
 
-65
+Valuta da consegnare, se
+applicabile
 
-Valori ammessi
+R
 
-Indicazioni aggiuntive
+R
 
-Da indicare obbligatoriamente se nel
-campo «Quantità» figura il valore
-«1».
+N
+
+Valuta secondo la norma ISO 4217:2008 o
+altri standard internazionali riconosciuti
+
+Da indicare obbligatoriamente se il
+pagamento avviene in contanti.
 
 958.11
 
-Infrastrutture finanziarie
+O sull’infrastruttura finanziaria
 
 Campo
 
@@ -4778,20 +4812,6 @@ per T/ P / V
 Valori ammessi
 
 Indicazioni aggiuntive
-
-«leg» 2.
-Per i contratti su valute corrisponde
-alla seconda valuta.
-26 Valuta di consegna
-
-R
-
-R
-
-N
-
-Valuta secondo la norma ISO 4217:2008 o
-altri standard internazionali riconosciuti
 
 27 Moltiplicatore del prezzo Numero di unità dello strumen- O
 to finanziario contenute in un
@@ -4869,28 +4889,6 @@ N
 Formato della data conforme alla norma
 ISO 8601:2004
 
-66
-
-Valuta da consegnare, se
-applicabile
-
-Da indicare obbligatoriamente se il
-pagamento avviene in contanti.
-
-Il valore «0» è ammesso soltanto nel
-caso in cui il campo «Tipo di comunicazione» riporti il valore «C».
-
-958.11
-
-O sull’infrastruttura finanziaria
-
-Campo
-
-Indicazioni da comunicare
-
-Convalida
-per T/ P / V
-
 32 Data di scadenza
 
 Data originaria di scadenza del
@@ -4907,6 +4905,23 @@ N
 Formato della data conforme alla norma
 ISO 8601:2004
 
+69
+
+Il valore «0» è ammesso soltanto nel
+caso in cui il campo «Tipo di comunicazione» riporti il valore «C».
+
+958.11
+
+Infrastrutture finanziarie
+
+Campo
+
+Indicazioni da comunicare
+
+Valori ammessi
+
+Indicazioni aggiuntive
+
 33 Data di cessazione
 
 Data di cessazione del contrat- R
@@ -4918,6 +4933,14 @@ N
 
 Formato della data conforme alla norma
 ISO 8601:2004
+
+Questo campo va utilizzato in caso di
+cessazione anticipata (comunicato
+mediante «Tipo di comunicazione» =
+«C») oppure in caso di compressione
+(comunicato mediante «Tipo di
+comunicazione» = «Z»). In tutti gli
+altri casi deve essere lasciato vuoto.
 
 34 Scadenza per il computo
 
@@ -5003,39 +5026,23 @@ comunica una valutazione.
 L’indicazione può essere fornita in
 formato tempo coordinato universale
 (UTC) o in ora locale svizzera.
+Se l’indicazione non è fornita in
+formato UTC, occorre segnalarlo al
+repertorio di dati sulle negoziazioni.
 
-67
+70
 
-Valori ammessi
-
-Indicazioni aggiuntive
-
-Questo campo va utilizzato in caso di
-cessazione anticipata (comunicato
-mediante «Tipo di comunicazione» =
-«C») oppure in caso di compressione
-(comunicato mediante «Tipo di
-comunicazione» = «Z»). In tutti gli
-altri casi deve essere lasciato vuoto.
+Convalida
+per T/ P / V
 
 958.11
 
-Infrastrutture finanziarie
+O sull’infrastruttura finanziaria
 
 Campo
 
 Indicazioni da comunicare
 
-Convalida
-per T/ P / V
-
-Valori ammessi
-
-Indicazioni aggiuntive
-
-Se l’indicazione non è fornita in
-formato UTC, occorre segnalarlo al
-repertorio di dati sulle negoziazioni.
 39 Tipo di valutazione
 
 Indicare se la valutazione è
@@ -5046,6 +5053,24 @@ modello
 
 F
 
+40 Livello di collateralizzazione
+
+Indicare se è stata operata una
+collateralizzazione
+
+O
+
+71
+
+Convalida
+per T/ P / V
+
+O
+
+Valori ammessi
+
+Indicazioni aggiuntive
+
 O
 
 M = prezzo di mercato
@@ -5053,13 +5078,6 @@ O = prezzo standard
 
 Da indicare obbligatoriamente se si
 comunica una valutazione.
-
-40 Livello di collateralizzazione
-
-Indicare se è stata operata una
-collateralizzazione
-
-O
 
 F
 
@@ -5089,14 +5107,12 @@ controparti debbano predisporre un
 margine iniziale e regolarmente
 margini di variazione.
 Per derivati compensati da una
-
-68
-
-O
+controparte centrale va impiegato il
+valore «PL».
 
 958.11
 
-O sull’infrastruttura finanziaria
+Infrastrutture finanziarie
 
 Campo
 
@@ -5109,8 +5125,6 @@ Valori ammessi
 
 Indicazioni aggiuntive
 
-controparte centrale va impiegato il
-valore «PL».
 41 Tipo di collateralizzazione
 
 Se è stata operata una collate- R
@@ -5187,7 +5201,7 @@ N = il valore «Y» non è pertinente
 Sezione 2c — Compensazione («clearing»)
 44 Obbligo di compensazione
 
-69
+72
 
 Indicare se per il contratto
 oggetto della comunicazione e
@@ -5197,7 +5211,7 @@ segg. LInFi
 
 958.11
 
-Infrastrutture finanziarie
+O sull’infrastruttura finanziaria
 
 Campo
 
@@ -5319,7 +5333,7 @@ di riferimento» (ad es.
 
 Sezione 2d — Tassi di interesse
 
-70
+73
 
 Indicare il tasso fisso applicabile al «leg» 1 o il tasso di
 riferimento utilizzato per la
@@ -5328,7 +5342,7 @@ variabile, se applicabile
 
 958.11
 
-O sull’infrastruttura finanziaria
+Infrastrutture finanziarie
 
 Campo
 
@@ -5362,7 +5376,7 @@ periodo di calcolo considerato,
 se applicabile
 54 Frequenza del pagamento, «leg» 1
 
-71
+74
 
 Valori ammessi
 
@@ -5431,7 +5445,7 @@ intero più piccolo (ad es. «1M» e non
 
 958.11
 
-Infrastrutture finanziarie
+O sull’infrastruttura finanziaria
 
 Campo
 
@@ -5554,11 +5568,11 @@ internazionale riconosciuto, separate da
 Esempi: «USD/CHF», «CHF/EUR».
 una barra obliqua
 
-72
+75
 
 958.11
 
-O sull’infrastruttura finanziaria
+Infrastrutture finanziarie
 
 Campo
 
@@ -5620,14 +5634,12 @@ NG = gas naturale
 CO = carbone
 EL = energia elettrica
 IE = interenergia
-PR = metalli preziosi
-NP = metalli non preziosi
 
-73
+76
 
 958.11
 
-Infrastrutture finanziarie
+O sull’infrastruttura finanziaria
 
 Campo
 
@@ -5640,6 +5652,8 @@ Valori ammessi
 
 Indicazioni aggiuntive
 
+PR = metalli preziosi
+NP = metalli non preziosi
 WE= clima
 EM = emissioni
 OT = altro
@@ -5686,7 +5700,7 @@ SH = «shaped»
 GD = «gas day»
 OT = altro
 
-74
+77
 
 Identificazione dell’ultimo
 profilo di consegna corrispondente ai periodi di consegna
@@ -5701,7 +5715,7 @@ consegna si trova in Europa e «Dettagli sulle materie prime» = «NG» o
 
 958.11
 
-O sull’infrastruttura finanziaria
+Infrastrutture finanziarie
 
 Campo
 
@@ -5739,7 +5753,7 @@ consegnata, in MWh o kWh/d
 secondo la materia prima
 sottostante
 
-75
+78
 
 Valori ammessi
 
@@ -5795,12 +5809,10 @@ GW
 GWh/h
 GWh/d
 Therm/d
-KTherm/d
-MTherm/d
 
 958.11
 
-Infrastrutture finanziarie
+O sull’infrastruttura finanziaria
 
 Campo
 
@@ -5813,6 +5825,8 @@ Valori ammessi
 
 Indicazioni aggiuntive
 
+KTherm/d
+MTherm/d
 cm/d
 mcm/d
 69 Prezzo per quantità per
@@ -5877,11 +5891,11 @@ corrispondente valuta di
 riferimento o quantità di
 riferimento
 
-76
+79
 
 958.11
 
-O sull’infrastruttura finanziaria
+Infrastrutture finanziarie
 
 Campo
 
@@ -6000,18 +6014,15 @@ pertinente.
 Un’operazione su derivati OTC che
 dopo la chiusura viene compensata il
 giorno stesso da una controparte
-centrale deve essere comunicata
-almeno come transazione compensata
-centralmente. La comunicazione delle
 
 Sezione 2i — Modifiche della comunicazione
 78 Tipo di comunicazione
 
-77
+80
 
 958.11
 
-Infrastrutture finanziarie
+O sull’infrastruttura finanziaria
 
 Campo
 
@@ -6024,6 +6035,9 @@ Valori ammessi
 
 Indicazioni aggiuntive
 
+centrale deve essere comunicata
+almeno come transazione compensata
+centralmente. La comunicazione delle
 transazioni dello stesso giorno e
 precedenti la compensazione è
 ammessa ma non obbligatoria.
@@ -6046,7 +6060,7 @@ Le ripartizioni devono essere comunicate in entrambi i casi.
 Indicare se la comunicazione si
 riferisce a un singola transazione o posizione
 
-78
+81
 
 X = la transazione viene comunicata per la
 prima volta ed è previsto di trasferirla il
@@ -6057,15 +6071,10 @@ delle transazioni deve essere comunicata come posizione tramite il campo
 «Level» = «P». In tal modo non è più
 necessario comunicare le singole
 transazioni in forma compressa.
-Questo tipo di comunicazione è
-previsto innanzitutto per i derivati
-negoziati in borsa («Exchange Traded
-Derivatives», ETDs) e i «Contracts
-for Difference» (CFDs).
 
 958.11
 
-O sull’infrastruttura finanziaria
+Infrastrutture finanziarie
 
 Campo
 
@@ -6078,6 +6087,11 @@ Valori ammessi
 
 Indicazioni aggiuntive
 
+Questo tipo di comunicazione è
+previsto innanzitutto per i derivati
+negoziati in borsa («Exchange Traded
+Derivatives», ETDs) e i «Contracts
+for Difference» (CFDs).
 I derivati negoziati in borsa e compensanti mediante una controparte
 centrale sottostanno all’obbligo di
 comunicazione soltanto nella fase
@@ -6087,7 +6101,7 @@ passaggi precedenti non sottostanno
 ancora all’obbligo di comunicazione.
 M = rettifica di indicazioni errate, integrazione di indicazioni mancanti o aggiornamento di posizioni
 
-79
+82
 
 E = la comunicazione è stata effettuata per
 sbaglio e dovrebbe essere cancellata
@@ -6107,9 +6121,26 @@ indicato «Tipo di segnalazione» =
 «M».
 
 Z = compressione di un’operazione su
-derivati OTC
 
 Per le compressioni giusta l’art. 108
+
+958.11
+
+O sull’infrastruttura finanziaria
+
+Campo
+
+Indicazioni da comunicare
+
+Convalida
+per T/ P / V
+
+Valori ammessi
+
+Indicazioni aggiuntive
+
+derivati OTC
+
 lettera d LInFi.
 La transazione è con ciò terminata.
 
@@ -6119,6 +6150,34 @@ Comunicazione continua delle
 valutazioni di cui all’art. 109 LInFi.
 La prima comunicazione di una
 valutazione può avvenire tramite
+«Tipo di comunicazione» = «N»
+oppure in una comunicazione successiva tramite «Tipo di comunicazione»
+= «V».
+Per le operazioni compensate da una
+controparte centrale va impiegata la
+valutazione della controparte centrale.
+Per le operazioni che secondo la
+legge non devono essere valutate non
+va comunicata alcuna valutazione.
+
+D = adeguamento dell’«Identificativo della
+conclusione della transazione», se al
+momento della comunicazione non era
+ancora definita
+L = adeguamenti risultanti da determinati
+eventi verificatisi durante il periodo di
+validità del contratto e per i quali non vi
+sono altri valori pertinenti (cosiddetti
+«lifecycle event»)
+
+83
+
+Tutti gli eventi verificatisi durante il
+periodo di validità di derivati negoziati in borsa vanno sempre segnalati
+a livello di posizione.
+Uno di questi eventi è ad esempio
+l’esercizio parziale di un’opzione che
+riduce l’intera posizione in questa
 
 958.11
 
@@ -6135,43 +6194,16 @@ Valori ammessi
 
 Indicazioni aggiuntive
 
-«Tipo di comunicazione» = «N»
-oppure in una comunicazione successiva tramite «Tipo di comunicazione»
-= «V».
-Per le operazioni compensate da una
-controparte centrale va impiegata la
-valutazione della controparte centrale.
-Per le operazioni che secondo la
-legge non devono essere valutate non
-va comunicata alcuna valutazione.
-D = adeguamento dell’«Identificativo della
-conclusione della transazione», se al
-momento della comunicazione non era
-ancora definita
-
+opzione.
 79 Livello della comunicazione
 
-80
+84
 
 O
 
 O
 
 N
-
-L = adeguamenti risultanti da determinati
-eventi verificatisi durante il periodo di
-validità del contratto e per i quali non vi
-sono altri valori pertinenti (cosiddetti
-«lifecycle event»)
-
-Tutti gli eventi verificatisi durante il
-periodo di validità di derivati negoziati in borsa vanno sempre segnalati
-a livello di posizione.
-Uno di questi eventi è ad esempio
-l’esercizio parziale di un’opzione che
-riduce l’intera posizione in questa
-opzione.
 
 T = transazione
 P = posizione
@@ -6223,20 +6255,20 @@ per valore lordo di sostituzione di un «netting set» si intende la somma dei
 valori di mercato di tutte le operazioni di cui agli articoli 109 LInFi e
 99 OInFi indicati con valori positivi nel «netting set».
 
-81
+85
 
 958.11
 
 Infrastrutture finanziarie
 
-Allegato 449
+Allegato 450
 (art. 105 cpv. 1)
 
 Riduzioni di valore applicabili alle garanzie
 Classe di rating
 secondo gli
 allegati 2–4
-OFoP50
+OFoP51
 
 Durata
 residua
@@ -6364,10 +6396,10 @@ ammessa
 I titoli che rientrerebbero nelle classi di rating 6 o 7 secondo l’allegato 2 OFoP di
 regola non sono riconosciuti come garanzie.
 
-49
 50
+51
 
-82
+86
 
 Nuovo testo giusta il n. II dell’O del 5 lug. 2017, in vigore dal 1° ago. 2017
 (RU 2017 3715).
@@ -6387,8 +6419,7 @@ Standard quantitativi minimi
 
 1.1
 
-Se la solvibilità dei titoli di credito è valutata da un’agenzia di rating autorizzata, si possono indicare le stime della volatilità per ogni categoria di
-titoli.
+Se la solvibilità dei titoli di credito è valutata da un’agenzia di rating autorizzata, si possono indicare le stime della volatilità per ogni categoria di titoli.
 
 1.2
 
@@ -6438,18 +6469,19 @@ Nei casi in cui la durata di detenzione fissata risulta eccessivamente ridotta
 rispetto alla liquidità delle garanzie, la durata di detenzione deve essere aumentata. Le banche devono riconoscere i casi in cui dati storici sottovalutano
 la potenziale volatilità, in particolare nel caso di un regime di ancoraggio valutario. In questi casi i dati devono essere sottoposti a uno stress test.
 
-1.5.5
-
-Il periodo campione scelto per il calcolo delle riduzioni di valore deve
-ammontare ad almeno un anno. Se le singole osservazioni giornaliere sono
-ponderate in modo diverso, il periodo campione medio ponderato deve am83
+87
 
 958.11
 
 Infrastrutture finanziarie
 
-montare ad almeno un anno (vale a dire che i singoli valori devono risalire,
+1.5.5
+
+Il periodo campione scelto per il calcolo delle riduzioni di valore deve
+ammontare ad almeno un anno. Se le singole osservazioni giornaliere sono
+ponderate in modo diverso, il periodo campione medio ponderato deve ammontare ad almeno un anno (vale a dire che i singoli valori devono risalire,
 nella media ponderata, almeno a un anno prima).
+
 1.5.6
 
 I dati devono essere aggiornati almeno ogni tre mesi. Se le condizioni di
@@ -6501,4 +6533,4 @@ utilizzate per i modelli interni nonché dell’indipendenza di tali fonti; e
 
 l’esattezza e la congruità delle ipotesi di volatilità.
 
-84
+88
