@@ -4,15 +4,15 @@ sr: "946.231.149.82"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/203"
 title: "Ordonnance du 30 mars 2011 instituant des mesures à l'encontre de la Libye"
 lang: "fr"
-version: "2017-05-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/203/20170509/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-203-20170509-fr-pdf-a.pdf"
+version: "2018-08-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/203/20180816/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-203-20180816-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
 946.231.149.82
 Ordonnance
 instituant des mesures à l’encontre de la Libye
-du 30 mars 2011 (Etat le 9 mai 2017)
+du 30 mars 2011 (Etat le 16 août 2018)
 
 Le Conseil fédéral suisse,
 vu l’art. 2 de la loi du 22 mars 2002 sur les embargos (LEmb)1,
@@ -530,12 +530,19 @@ compétent17.
 2. En règle générale, les listes sont saisies par le SECO dans la banque de données
 SESAM (SECO Sanctions Management) le jour ouvré qui suit leur communication
 par les Nations Unies18.
+Annexe 319
+(art. 2, al. 1)
+
+Personnes physiques, entreprises et entités visées par les
+sanctions financières
 
 16
 
 17
 
 18
+
+19
 
 Nouvelle teneur selon le ch. I 13 de l’O du 4 mars 2016 sur la reprise automatique des
 listes de sanctions du Conseil de sécurité des Nations Unies, en vigueur depuis le
@@ -547,6 +554,10 @@ La banque de données SESAM est librement accessible Internet: www.seco.admin.ch
 Economie extérieure et Coopération économique > Contrôles à l’exportation et sanctions
 > Sanctions / Embargos. Une version imprimée de la liste peut être commandée auprès du
 SECO, secteur Sanctions, Holzikofenweg 36, 3003 Berne.
+Cette annexe n’est pas publiée au RO (RO 2013 255 957 2073, 2014 541, 2015 985 2971,
+2016 477, 2017 2805, 2018 3023). Elle peut être commandée au SECO, secteur
+Sanctions, Holzikofenweg 36, 3003 Berne ou consultée sur www.seco.admin.ch >
+Thèmes > Politique économique extérieure > Sanctions / Embargos.
 
 9
 
@@ -554,24 +565,6 @@ SECO, secteur Sanctions, Holzikofenweg 36, 3003 Berne.
 
 Commerce extérieur
 
-Annexe 319
-(art. 2, al. 1)
-
-Personnes physiques, entreprises et entités visées par les
-sanctions financières
-
-19
-
-10
-
-Cette annexe n’est pas publiée au RO (RO 2013 255 957 2073, 2014 541, 2015 985 2971,
-2016 477, 2017 2805). Elle peut être commandée au SECO, secteur Sanctions,
-Holzikofenweg 36, 3003 Berne ou consultée sur www.seco.admin.ch > Economie extérieure et Coopération économique > Contrôles à l’exportation et sanctions > Sanctions /
-Embargos.
-
-Mesures à l’encontre de la Libye. O
-
-946.231.149.82
 Annexe 420
 (art. 4, al. 1 et 2, 9a et 9b)
 
@@ -584,12 +577,21 @@ compétent21.
 2. En règle générale, les listes sont saisies par le SECO dans la banque de données
 SESAM (SECO Sanctions Management) le jour ouvré qui suit leur communication
 par les Nations Unies22.
+Annexe 523
+(art. 4)
+
+Personnes physiques visées par l’interdiction d’entrée et de
+transit
 
 20
 
 21
 
 22
+
+23
+
+10
 
 Nouvelle teneur selon le ch. I 13 de l’O du 4 mars 2016 sur la reprise automatique des
 listes de sanctions du Conseil de sécurité des Nations Unies, en vigueur depuis le
@@ -601,24 +603,6 @@ La banque de données SESAM est librement accessible Internet: www.seco.admin.ch
 Economie extérieure et Coopération économique > Contrôles à l’exportation et sanctions
 > Sanctions / Embargos. Une version imprimée de la liste peut être commandée auprès du
 SECO, secteur Sanctions, Holzikofenweg 36, 3003 Berne.
-
-11
-
-946.231.149.82
-
-Commerce extérieur
-
-Annexe 523
-(art. 4)
-
-Personnes physiques visées par l’interdiction d’entrée et de
-transit
-
-23
-
-12
-
 Cette annexe n’est pas publiée au RO (RO 2013 255 2073, 2015 985 2971, 2016 477,
-2017 2805). Elle peut être commandée au SECO, secteur Sanctions, Holzikofenweg 36,
-3003 Berne ou consultée sur www.seco.admin.ch > Economie extérieure et Coopération
-économique > Contrôles à l’exportation et sanctions > Sanctions / Embargos.
+2017 2805, 2018 3023). Elle peut être commandée au SECO, secteur Sanctions,
+Holzikofenweg 36, 3003 Berne ou consultée sur www.seco.admin.ch > Thèmes > Politique économique extérieure > Sanctions / Embargos.

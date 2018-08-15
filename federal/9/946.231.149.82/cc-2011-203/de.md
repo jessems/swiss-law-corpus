@@ -4,8 +4,8 @@ sr: "946.231.149.82"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/203"
 title: "Verordnung vom 30. März 2011 über Massnahmen gegenüber Libyen"
 lang: "de"
-version: "2017-05-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/203/20170509/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-203-20170509-de-pdf-a.pdf"
+version: "2018-08-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/203/20180816/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-203-20180816-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung
 
 946.231.149.82
 
-vom 30. März 2011 (Stand am 9. Mai 2017)
+vom 30. März 2011 (Stand am 16. August 2018)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 2 des Embargogesetzes vom 22. März 20021 (EmbG),
@@ -537,11 +537,18 @@ Anmerkung
 bezeichneten natürlichen Personen, Unternehmen und Organisationen.17
 2. Die Listen werden vom SECO in der Regel einen Werktag nach der Mitteilung
 durch die Vereinten Nationen in die Datenbank SESAM (SECO Sanctions Management) aufgenommen.18
+Anhang 319
+(Art. 2 Abs. 1)
+
+Natürliche Personen, Unternehmen und Organisationen,
+gegen die sich die Finanzsanktionen richten
 
 16
 
 17
 18
+
+19
 
 Fassung gemäss Ziff. I 13 der V vom 4. März 2016 über die automatische Übernahme
 von Sanktionslisten des Sicherheitsrats der Vereinten Nationen, in Kraft seit 4. März 2016
@@ -551,31 +558,18 @@ Die Datenbank SESAM ist im Internet frei zugänglich unter: www.seco.admin.ch >
 Aussenwirtschaft & Wirtschaftliche Zusammenarbeit > Exportkontrollen und Sanktionen
 > Sanktionen/Embargos. Ein Ausdruck der Liste kann beim SECO, Ressort Sanktionen,
 Holzikofenweg 36, 3003 Bern, bestellt werden.
+Dieser Anhang wird in der AS nicht veröffentlicht (AS 2013 255 957 2073, 2014 541,
+2015 985 2971, 2016 477, 2017 2805, 2018 3023). Der Inhalt des Anhangs kann beim
+SECO, Ressort Sanktionen, Holzikofenweg 36, 3003 Bern, bestellt oder unter
+www.seco.admin.ch > Aussenwirtschaft & Wirtschaftliche Zusammenarbeit >
+Wirtschaftsbeziehungen > Exportkontrollen und Sanktionen > Sanktionen/Embargos >
+Sanktionsmassnahmen eingesehen werden.
 
 9
 
 946.231.149.82
 
 Aussenhandel
-
-Anhang 319
-(Art. 2 Abs. 1)
-
-Natürliche Personen, Unternehmen und Organisationen,
-gegen die sich die Finanzsanktionen richten
-
-19
-
-10
-
-Dieser Anhang wird in der AS nicht veröffentlicht (AS 2013 255 957 2073, 2014 541,
-2015 985 2971, 2016 477, 2017 2805). Der Inhalt des Anhangs kann beim SECO,
-Ressort Sanktionen, Holzikofenweg 36, 3003 Bern, bestellt werden oder unter
-www.seco.admin.ch > Aussenwirtschaft & Wirtschaftliche Zusammenarbeit > Exportkontrollen und Sanktionen > Sanktionen/Embargos eingesehen werden.
-
-946.231.149.82
-
-Massnahmen gegenüber Libyen. V
 
 Anhang 420
 (Art. 4 Abs. 1 und 2 sowie Art. 9a und 9b)
@@ -587,10 +581,19 @@ Anmerkung
 bezeichneten natürlichen Personen.21
 2. Die Listen werden vom SECO in der Regel einen Werktag nach der Mitteilung
 durch die Vereinten Nationen in die Datenbank SESAM (SECO Sanctions Management) aufgenommen.22
+Anhang 523
+(Art. 4)
+
+Natürliche Personen, gegen die sich das Ein- und
+Durchreiseverbot richtet
 
 20
 21
 22
+
+23
+
+10
 
 Fassung gemäss Ziff. I 13 der V vom 4. März 2016, in Kraft seit 4. März 2016
 (AS 2016 671).
@@ -599,24 +602,7 @@ Die Datenbank SESAM ist im Internet frei zugänglich unter: www.seco.admin.ch >
 Aussenwirtschaft & Wirtschaftliche Zusammenarbeit > Exportkontrollen und Sanktionen
 > Sanktionen/Embargos. Ein Ausdruck der Liste kann beim SECO, Ressort Sanktionen,
 Holzikofenweg 36, 3003 Bern, bestellt werden.
-
-11
-
-946.231.149.82
-
-Aussenhandel
-
-Anhang 523
-(Art. 4)
-
-Natürliche Personen, gegen die sich das Ein- und
-Durchreiseverbot richtet
-
-23
-
-12
-
 Dieser Anhang wird in der AS nicht veröffentlicht (AS 2013 255 2073, 2015 985 2971,
-2016 477, 2017 2805). Der Inhalt des Anhangs kann beim SECO, Ressort Sanktionen,
-Holzikofenweg 36, 3003 Bern, bestellt werden oder unter www.seco.admin.ch > Aussenwirtschaft & Wirtschaftliche Zusammenarbeit > Exportkontrollen und Sanktionen >
-Sanktionen/Embargos eingesehen werden.
+2016 477, 2017 2805, 2018 3023). Der Inhalt des Anhangs kann beim SECO, Ressort
+Sanktionen, Holzikofenweg 36, 3003 Bern, bestellt werden oder unter
+www.seco.admin.ch > Aussenwirtschaft & Wirtschaftliche Zusammenarbeit > Exportkontrollen und Sanktionen > Sanktionen/Embargos eingesehen werden.
