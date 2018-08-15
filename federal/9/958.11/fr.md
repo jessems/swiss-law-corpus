@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/854"
 title: "Ordonnance du 25 novembre 2015 sur les infrastructures des marchés financiers et le comportement sur le marché en matière de négociation de valeurs mobilières et de dérivés (Ordonnance sur l'infrastructure des marchés financiers, OIMF)"
 short: "OIMF"
 lang: "fr"
-version: "2017-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/854/20170801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2015-854-20170801-fr-pdf-a.pdf"
+version: "2018-08-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/854/20180816/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2015-854-20180816-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur les infrastructures des marchés financiers et
 le comportement sur le marché en matière de négociation
 de valeurs mobilières et de dérivés
 (Ordonnance sur l’infrastructure des marchés financiers, OIMF)
-du 25 novembre 2015 (Etat le 1er août 2017)
+du 25 novembre 2015 (Etat le 16 août 2018)
 
 Le Conseil fédéral suisse,
 vu la loi du 19 juin 2015 sur l’infrastructure des marchés financiers (LIMF)1,
@@ -4115,7 +4115,7 @@ Institutions de prévoyance et fondations de placement
 1 En ce qui concerne les institutions de prévoyance et les fondations de placement au
 
 sens des art. 48 à 60a de la loi fédérale du 25 juin 1982 sur la prévoyance professionnelle vieillesse, survivants et invalidité40, l’obligation de compenser énoncée à
-l’art. 97 LIMF n’est pas applicable, jusqu’au 16 août 2018, aux opérations sur dérivés qu’elles concluent, au sens de l’art. 87, en vue de réduire les risques.
+l’art. 97 LIMF n’est pas applicable, jusqu’au 31 août 2019, aux opérations sur dérivés qu’elles concluent, au sens de l’art. 87, en vue de réduire les risques.41
 2 Le Département fédéral de l’intérieur peut prolonger le délai fixé à l’al. 1 pour
 
 tenir compte des normes internationales reconnues et de l’évolution du droit étranger.
@@ -4134,6 +4134,7 @@ La présente ordonnance entre en vigueur le 1er janvier 2016.
 38
 39
 40
+41
 
 56
 
@@ -4144,6 +4145,8 @@ Introduit par le ch. I de l’O du 5 juil. 2017, en vigueur depuis le 1er août 
 Nouvelle teneur selon le ch. I de l’O du 5 juil. 2017, en vigueur depuis le 1er août 2017
 (RO 2017 3715).
 RS 831.40
+Nouvelle teneur selon le ch. I de l’O du DFI du 26 juil. 2018, en vigueur depuis le
+16 août 2018 (RO 2018 2995).
 
 O sur l’infrastructure des marchés financiers
 
@@ -4153,9 +4156,9 @@ Annexe 1
 
 Modification d’autres actes
 Les actes mentionnés ci-après sont modifiés comme suit:
-…41
+…42
 
-41
+42
 
 Les mod. peuvent être consultées au RO 2015 5413.
 
@@ -4170,8 +4173,8 @@ Annexe 2
 
 Indications à déclarer aux référentiels centraux
 Légende de la colonne «validation pour T / P / E»:
-T: déclaration d’une transaction unique42
-P: déclaration d’une position43
+T: déclaration d’une transaction unique43
+P: déclaration d’une position44
 E: déclaration d’une évaluation
 Champ
 
@@ -4241,8 +4244,8 @@ Si le LEI et le BIC ne sont pas disponibles:
 identifiant interne composé au maximum
 de 50 caractères
 
-42
 43
+44
 
 Le champ «niveau de la déclaration» présente la valeur «T»
 Le champ «niveau de la déclaration» présente la valeur «P»
@@ -4316,14 +4319,14 @@ N
 Pour les contreparties financières:
 – A = banques au sens de l’art. 1, al. 1,
 de la loi du 8 novembre 1934 sur les
-banques44
+banques45
 – B = négociants en valeurs mobilières
 au sens de l’art. 2, let. d, de la loi du
-24 mars 1995 sur les bourses45
+24 mars 1995 sur les bourses46
 – C = entreprises d’assurance et de
 réassurance au sens de l’art. 2, al. 1,
 let. a, de la loi du 17 décembre 2004
-sur la surveillance des assurances46
+sur la surveillance des assurances47
 – D = sociétés-mères à la tête d’un
 groupe financier ou d’assurance ou
 d’un conglomérat financier ou
@@ -4332,9 +4335,9 @@ d’assurances
 de placements collectifs de capitaux au
 sens de l’art. 13, al. 2, let. a et f, de la
 
-44
 45
 46
+47
 
 RS 952.0
 RS 954.1
@@ -4360,14 +4363,14 @@ pour T / P / E
 Valeurs autorisées
 
 loi du 23 juin 2006 sur les placements
-collectifs47
+collectifs48
 – F = placements collectifs de capitaux
 au sens de la loi sur les placements collectifs
 – G = institutions de prévoyance et
 fondations de placement au sens des
 art. 48 ss de la loi fédérale du 25 juin
 1982 sur la prévoyance professionnelle
-vieillesse, survivants et invalidité48
+vieillesse, survivants et invalidité49
 Pour les contreparties non financières:
 – H = pétrole & gaz naturel
 – I = substances de base (chimie, matières premières)
@@ -4384,8 +4387,8 @@ etc.)
 Pour les contreparties centrales:
 – Q = contrepartie centrale
 
-47
 48
+49
 
 60
 
@@ -6372,14 +6375,14 @@ et à l’art. 99 OIMF avec des valeurs positives dans l’ensemble de compensat
 
 O sur l’infrastructure des marchés financiers
 
-Annexe 449
+Annexe 450
 (art. 105, al. 1)
 
 Décotes sur les garanties
 Classe de
 notation selon
 les annexes
-2 à 4 OFR50
+2 à 4 OFR51
 
 Échéance
 résiduelle
@@ -6487,8 +6490,8 @@ court terme ≤ 5 ans
 Par principe, les titres qui relèveraient des classes de notation 6 ou 7 selon
 l’annexe 2 OFR ne sont pas reconnus comme des garanties.
 
-49
 50
+51
 
 Nouvelle teneur selon le ch. II de l’O du 5 juil. 2017, en vigueur depuis le 1er août 2017
 (RO 2017 3715).
