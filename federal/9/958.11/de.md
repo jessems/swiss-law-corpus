@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/854"
 title: "Verordnung vom 25. November 2015 über die Finanzmarktinfrastrukturen und das Marktverhalten im Effekten- und Derivatehandel (Finanzmarktinfrastrukturverordnung, FinfraV)"
 short: "FinfraV"
 lang: "de"
-version: "2017-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/854/20170801/de/pdf-a/fedlex-data-admin-ch-eli-cc-2015-854-20170801-de-pdf-a.pdf"
+version: "2018-08-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/854/20180816/de/pdf-a/fedlex-data-admin-ch-eli-cc-2015-854-20180816-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Verordnung
 über die Finanzmarktinfrastrukturen und
 das Marktverhalten im Effekten- und Derivatehandel
 (Finanzmarktinfrastrukturverordnung, FinfraV)
-vom 25. November 2015 (Stand am 1. August 2017)
+vom 25. November 2015 (Stand am 16. August 2018)
 
 Der Schweizerische Bundesrat,
 gestützt auf das Finanzmarktinfrastrukturgesetz vom 19. Juni 20151 (FinfraG),
@@ -72,6 +72,8 @@ b.
 
 Referenzwerten wie Währungen, Zinsen und Indizes.
 
+3 Nicht als Derivate gelten:
+
 AS 2015 5413
 1
 SR 958.1
@@ -81,8 +83,6 @@ SR 958.1
 958.11
 
 Finanzmarktinfrastrukturen
-
-3 Nicht als Derivate gelten:
 
 a.
 
@@ -144,14 +144,13 @@ Bewilligungsgesuch
 Finanzmarktinfrastruktur reicht der Eidgenössischen Finanzmarktaufsicht
 (FINMA) ein Bewilligungsgesuch ein. Dieses enthält alle Angaben, die zu seiner
 Beurteilung erforderlich sind, namentlich Angaben über:
+a.
 
 2
 
-Finanzmarktinfrastrukturverordnung
-
-a.
-
 den Geschäftsbereich (Art. 6);
+
+Finanzmarktinfrastrukturverordnung
 
 b.
 
@@ -233,6 +232,7 @@ den. Ausgenommen sind allgemeine Weisungen und Entscheide im Rahmen der
 Konzernüberwachung, sofern die Finanzmarktinfrastruktur Teil einer Finanzgruppe
 bildet, die einer angemessenen konsolidierten Aufsicht durch eine ausländische
 Finanzmarktaufsichtsbehörde untersteht.
+
 3
 
 958.11
@@ -1317,6 +1317,9 @@ Vorschriften sowie den Ablauf des Handels.
 2 Er führt chronologische Aufzeichnungen über sämtliche im Rahmen des organi-
 
 sierten Handelssystems getätigten Aufträge und Geschäfte.
+3 Bei Vertragsabschlüssen nach diskretionären Regeln dürfen sich deckende Kun-
+
+denaufträge nur zusammengeführt werden, wenn die bestmögliche Erfüllung ge-
 
 4
 
@@ -1328,9 +1331,7 @@ Finanzmarktinfrastrukturverordnung
 
 958.11
 
-3 Bei Vertragsabschlüssen nach diskretionären Regeln dürfen sich deckende Kun-
-
-denaufträge nur zusammengeführt werden, wenn die bestmögliche Erfüllung gewährt werden kann. Ausnahmen sind nur zulässig, sofern die betroffenen Kundinnen
+währt werden kann. Ausnahmen sind nur zulässig, sofern die betroffenen Kundinnen
 und Kunden ausdrücklich auf eine bestmögliche Erfüllung verzichtet haben.
 Art. 40
 
@@ -3993,16 +3994,16 @@ Vorsorgeeinrichtungen und Anlagestiftungen
 1 Für Vorsorgeeinrichtungen und Anlagestiftungen nach den Artikeln 48–60a des
 
 Bundesgesetzes vom 25. Juni 198240 über die berufliche Alters-, Hinterlassenenund Invalidenvorsorge gilt die Abrechnungspflicht nach Artikel 97 FinfraG bis zum
-16. August 2018 nicht für Derivatgeschäfte, die sie im Sinne von Artikel 87 zur
-Reduzierung von Risiken eingehen.
+31. August 2019 nicht für Derivatgeschäfte, die sie im Sinne von Artikel 87 zur
+Reduzierung von Risiken eingehen.41
 2 Das Eidgenössische Departement des Innern kann die Frist nach Absatz 1 erstre-
 
 cken, um anerkannten internationalen Standards und der ausländischen Rechtsentwicklung Rechnung zu tragen.
-
 37
 38
 39
 40
+41
 
 56
 
@@ -4013,6 +4014,8 @@ Eingefügt durch Ziff. I der V vom 5. Juli 2017, in Kraft seit 1. Aug. 2017
 Fassung gemäss Ziff. I der V vom 5. Juli 2017, in Kraft seit 1. Aug. 2017
 (AS 2017 3715).
 SR 831.40
+Fassung gemäss Ziff. I der V des EDI vom 26. Juli 2018, in Kraft seit 16. Aug. 2018
+(AS 2018 2995).
 
 Finanzmarktinfrastrukturverordnung
 
@@ -4040,9 +4043,9 @@ Anhang 1
 
 Änderung anderer Erlasse
 Die nachstehenden Erlasse werden wie folgt geändert:
-…41
+…42
 
-41
+42
 
 58
 
@@ -4057,9 +4060,10 @@ Anhang 2
 
 Transaktionsregistern zu meldende Angaben
 Legende für Kolonne «Validierung für T / P / B»:
-T: Meldung einer einzelnen Transaktion42
-P: Meldung einer Position43
+T: Meldung einer einzelnen Transaktion43
+P: Meldung einer Position44
 B: Meldung einer Bewertung
+N:
 Feld
 
 Zu meldende Angaben
@@ -4067,15 +4071,12 @@ Zu meldende Angaben
 Kontraktparteien
 
 Z:
-U:
-O:
-N:
-
 Zwingend
+U:
 Unter Vorbehalt
+O:
 Optional
 Nicht anwendbar
-
 Validierung
 für T / P / B
 
@@ -4127,8 +4128,8 @@ Wenn weder LEI noch BIC verfügbar:
 Interne Kennziffer bestehend aus maximal
 50 Zeichen
 
-42
 43
+44
 
 Feld «Ebene der Meldung» weist den Wert «T» auf
 Feld «Ebene der Meldung» weist den Wert «P» auf
@@ -4200,21 +4201,21 @@ N
 Für Finanzielle Gegenparteien:
 – A = Banken nach Artikel 1 Absatz 1
 des Bankengesetzes vom 8. November
-193444
+193445
 – B = Effektenhändler nach Artikel 2
 Buchstabe d des Börsengesetzes vom
-24. März 199545
+24. März 199546
 – C = Versicherungs- und Rückversicherungsunternehmen nach Artikel 2 Absatz 1 Buchstabe a des Versicherungsaufsichtsgesetzes vom 17. Dezember
-200446
+200447
 – D = Konzernobergesellschaften einer
 Finanz- oder Versicherungsgruppe oder
 eines Finanz- oder Versicherungskonglomerats
 – E = Fondsleitungen und Vermögensverwalter kollektiver Kapitalanlagen
 nach Artikel 13 Absatz 2 Buchstaben a
 
-44
 45
 46
+47
 
 SR 952.0
 SR 954.1
@@ -4238,11 +4239,11 @@ für T / P / B
 Erlaubte Werte
 
 und f des Kollektivanlagengesetzes
-vom 23. Juni 200647
+vom 23. Juni 200648
 – F = kollektive Kapitalanlagen nach
 dem Kollektivanlagengesetz
 – G = Vorsorgeeinrichtungen und Anlagestiftungen nach Artikel 48 ff. des
-Bundesgesetzes vom 25. Juni 198248
+Bundesgesetzes vom 25. Juni 198249
 über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge
 Für Nichtfinanzielle Gegenparteien:
 – H = Erdöl & Erdgas
@@ -4261,8 +4262,8 @@ etc.)
 Für zentrale Gegenparteien:
 – Q = Zentrale Gegenpartei
 
-47
 48
+49
 
 61
 
@@ -6141,14 +6142,14 @@ Marktwerte aller Geschäfte gemäss Artikel 109 FinfraG und Artikel 99 FinfraV m
 
 Finanzmarktinfrastrukturverordnung
 
-Anhang 449
+Anhang 450
 (Art. 105 Abs. 1)
 
 Wertabschläge auf Sicherheiten
 Ratingklasse
 gemäss
 Anhängen 2–4
-ERV50
+ERV51
 
 Restlaufzeit
 
@@ -6265,8 +6266,8 @@ und
 Wertschriften, die in die Ratingklassen 6 oder 7 nach Anhang 2 ERV fallen würden,
 sind generell nicht als Sicherheiten anerkannt.
 
-49
 50
+51
 
 Fassung gemäss Ziff. II der V vom 5. Juli 2017, in Kraft seit 1. Aug. 2017
 (AS 2017 3715).
