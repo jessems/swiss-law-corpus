@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "412.121.31"
 title: "Reglement über die Ausstellung der Schulzeugnisse"
 lang: "de"
-version: "2013-08-19"
-source: "https://www.lexfind.ch/tolv/121362/de"
+version: "2018-08-20"
+source: "https://www.lexfind.ch/tolv/121363/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21941"
 format: "pdf"
 ---
@@ -25,10 +25,10 @@ beschliesst:
 A. Allgemeine Bestimmungen
 § 1. 1 Dieses Reglement regelt die Ausstellung der Zeugnisse auf Geltungsbereich
 Kindergarten-, Primar- und Sekundarstufe.
-2 Es gilt für die Regelschule. Die Sonderschulen beurteilen die
-Schülerinnen und Schüler gemäss ihrem Schulkonzept.
-§ 2. In den Zeugnissen erfolgt die Notengebung in den Fächern Grundsatz
-des Lehrplans (Pflicht-, Frei- und Wahlfächer).
+2 Es gilt für die Regelschule und die integrierte Sonderschulung. In
+den Sonderschulen erfolgt die Beurteilung der Schülerinnen und Schüler gemäss Rahmenkonzept.9
+§ 2.9 In den Zeugnissen erfolgt die Notengebung in den Fach- Grundsatz
+bereichen, Frei- und Wahlfächern des Lehrplans.
 § 3.7 Die Klassenlehrpersonen der 2. bis 6. Klasse der Primarstufe Zeugnistermine
 und der Sekundarstufe stellen zweimal jährlich ein Zeugnis aus, je auf
 Ende Januar und auf Ende des Schuljahres.
@@ -42,36 +42,34 @@ wird die Durchführung der Elterngespräche bestätigt.
 2 Auf der Kindergartenstufe kann auf die Durchführung eines zweiten Gesprächs verzichtet werden, wenn die Eltern bzw. die Erziehungsberechtigten dies ausdrücklich wünschen und die verantwortliche Kindergartenlehrperson damit einverstanden ist. Der Verzicht ist schriftlich
 festzuhalten.
 
-1. 10. 13 - 82
+1. 10. 18 - 102
 
 1
 
 412.121.31
+Fachbereiche
+ohne Noten
+in der 2. und
+3. Klasse der
+Primarstufe
 
 Zeugnisreglement
 
-Fächer ohne
-Noten in der
-2. und 3. Klasse
-der Primarstufe
-
-§ 5. 1 In der 2. und 3. Klasse der Primarstufe werden keine Noten
-erteilt in Englisch, Realien, Lebenskunde, Handarbeit, Zeichnen, Musik,
-Sport sowie in Religion und Kultur.
-2 In Englisch werden die Leistungen in zwei Teilbereichen ausgewiesen.
-
-Religion
-und Kultur
-
-§ 6. Das Fach Religion und Kultur wird ab der 4. Klasse der Primarstufe benotet.
+§ 5.9 1 In der 2. und 3. Klasse der Primarstufe werden keine Noten
+erteilt in Englisch, Bildnerisches Gestalten, Textiles und Technisches
+Gestalten, Musik, Bewegung und Sport, in Natur, Mensch, Gesellschaft
+sowie Religionen, Kulturen, Ethik.
+2 In Englisch werden die Leistungen in zwei Kompetenzbereichen
+ausgewiesen.
+§ 6.10
 
 Besonderheiten
 
-§ 7.6 1 In der 2. und 3. Klasse der Primarstufe wird in Deutsch, ab
+§ 7. 1 In der 2. und 3. Klasse der Primarstufe wird in Deutsch, ab
 der 4. Klasse zusätzlich in Englisch und ab der 5. Klasse in Französisch
 je eine Gesamtnote erteilt. Diese beruht auf der Beurteilung von je
-vier Teilbereichen, die im Zeugnis am Ende des Schuljahres abgebildet
-werden.
+vier Kompetenzbereichen, die im Zeugnis am Ende des Schuljahres
+abgebildet werden.9
 2 Auf der Sekundarstufe wird die Notengebung in Mathematik und
 in Realien differenziert. In den Sprachen wird je eine Gesamtnote
 erteilt. Diese beruht auf der Beurteilung von je vier Teilbereichen, die
@@ -87,24 +85,19 @@ Note wird durch die Klassenlehrperson ab der 2. Klasse der Primarstufe ins Zeugn
 
 Benotung
 
-§ 9. 1 Die Beurteilung der Gesamtleistungen in den einzelnen
-Fächern wird mit den Noten 6–1 ausgedrückt: 6 = sehr gut, 5 = gut,
-4 = genügend, 3 = ungenügend, 2 = schwach, 1 = sehr schwach. Zur
-besseren Abstufung der Bewertung über die Leistungen der Schülerinnen und Schüler in den einzelnen Fächern können auch Halbnoten
+§ 9.9 1 Die Beurteilung der Gesamtleistungen in den einzelnen
+Fachbereichen wird mit den Noten 6–1 ausgedrückt: 6 = sehr gut, 5 = gut,
+4 = genügend, 3 = ungenügend, 2 = schwach, 1 = sehr schwach. Zur besseren Abstufung der Bewertung über die Leistungen der Schülerinnen
+und Schüler in den einzelnen Fachbereichen können auch Halbnoten
 verwendet werden (z.B. 5–6, 4–5). Andere Notenbezeichnungen sind
 unzulässig.
 2 Einzelne Noten und auffällige Veränderungen in den Leistungen
-einer Schülerin oder eines Schülers können in einer besonderen
-Rubrik (Bemerkungen) näher begründet werden.
-3 Dem Zeugnis kann ein Lernbericht beigelegt werden. Dieser
-kann die Leistungen unabhängig von den Noten in mehreren Fächern
+einer Schülerin oder eines Schülers können in einer besonderen Rubrik
+(Bemerkungen) näher begründet werden. Sonderpädagogische Massnahmen und Massnahmen zum Nachteilsausgleich werden im Zeugnis
+nicht vermerkt.
+3 Dem Zeugnis kann ein Lernbericht beigelegt werden. Dieser kann
+die Leistungen unabhängig von den Noten in mehreren Fachbereichen
 beschreiben. Der Lernbericht wird nicht im Zeugnis vermerkt.
-
-Verzicht
-auf Beurteilung
-
-§ 10. Ist eine Beurteilung einer Schülerin oder eines Schülers aus
-besonderen Gründen nicht möglich, kann auf eine Beurteilung verzichtet werden. Der Verzicht wird im Zeugnis begründet.
 
 2
 
@@ -112,10 +105,14 @@ Zeugnisreglement
 
 412.121.31
 
-§ 11. 1 Ab der zweiten Klasse werden das Arbeits- und Lern- Verhalten von
-Schülerinnen
-verhalten sowie das Sozialverhalten beurteilt.
+§ 10. 1 Ist eine Beurteilung einer Schülerin oder eines Schülers Verzicht
+aus besonderen Gründen nicht möglich, kann auf eine Beurteilung auf Beurteilung
+verzichtet werden. Der Verzicht wird im Zeugnis begründet.
+2 Aufgrund angepasster Lernziele kann im Schulischen Standortgespräch ein Verzicht auf Benotung beschlossen werden. Die angepassten Lernziele werden in einem Lernbericht beurteilt.8
+§ 11. 1 Ab der 2. Klasse werden als Teil der überfachlichen Kom- Verhalten von
+petenzen das Arbeits- und Lernverhalten sowie das Sozialverhalten Schülerinnen
 und Schülern
+beurteilt.9
 2 Die Darstellung erfolgt in vier Abstufungen: erste Spalte von
 links = sehr gut, zweite Spalte von links = gut (Regelfall), dritte Spalte
 von links = genügend und vierte Spalte von links = ungenügend.
@@ -138,31 +135,34 @@ Absenzenliste. Darin sind die Absenzen als entschuldigt oder unentschuldigt und 
 2 Fachlehrpersonen melden die Absenzen.
 3 Die Absenzen werden in Halbtagen erfasst. Sie werden in die
 Zeugnisse der Sekundarstufe als entschuldigt oder unentschuldigt eingetragen.
-§ 16. 1 Die Zeugnisse werden am Ende der Kindergartenstufe, Aushändigung
-der Primarstufe, der Sekundarstufe oder beim Schulaustritt ausgehän- und
-Archivierung
-digt.
-2 Zeugnisse, Lernberichte und Absenzenlisten werden in Kopie
-archiviert.
-§ 17. 1 Bis zur Einführung des Fachs Religion und Kultur wird bei Übergangserfolgtem Besuch des Unterrichts in Biblischer Geschichte (Primar- bestimmungen
-stufe) oder im Religionsunterricht (Sekundarstufe) anstelle einer Note
-die Bemerkung «besucht» eingetragen.
 
-1. 10. 13 - 82
+1. 10. 18 - 102
 
 3
 
 412.121.31
+Aushändigung
+und
+Archivierung
 
 Zeugnisreglement
 
-2 § 8 des Reglements über die Ausstellung der Schulzeugnisse an
-der Volksschule vom 30. Mai 1989 bleibt bis 15. August 2010 in Kraft.
+§ 16. 1 Die Zeugnisse werden am Ende der Kindergartenstufe,
+der Primarstufe, der Sekundarstufe oder beim Schulaustritt ausgehändigt.
+2 Zeugnisse, Lernberichte und Absenzenlisten werden in Kopie
+archiviert.
+§ 17.10
 
 Inkrafttreten
 
 § 18. Dieses Reglement tritt rückwirkend auf den 16. August 2008
 in Kraft.
+
+Übergangsbestimmung zur Änderung vom 4. Dezember 2017
+(OS 73, 164)
+Für die 6. Klasse der Primarstufe und die Sekundarstufe gelten bis
+zum 18. August 2019 die §§ 2, 7 Abs. 1, 9 Abs. 1 und 3 sowie 11 Abs. 1
+in der am 19. August 2013 gültigen Fassung.
 
 1
 
@@ -175,6 +175,12 @@ LS 412.100.
 seit 19. August 2013 (OS 68, 256).
 7 Fassung gemäss B vom 18. April 2013 (OS 68, 256; ABl 2013-05-17). In Kraft
 seit 19. August 2013.
+8 Eingefügt durch B vom 4. Dezember 2017 (OS 73, 164; ABl 2018-02-02). In
+Kraft seit 20. August 2018.
+9 Fassung gemäss B vom 4. Dezember 2017 (OS 73, 164; ABl 2018-02-02). In
+Kraft seit 20. August 2018.
+10 Aufgehoben durch B vom 4. Dezember 2017 (OS 73, 164; ABl 2018-02-02). In
+Kraft seit 20. August 2018.
 2
 
 4
