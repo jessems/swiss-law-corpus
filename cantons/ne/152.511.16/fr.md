@@ -1,10 +1,10 @@
 ---
 jurisdiction: "NE"
 number: "152.511.16"
-title: "Arrêté relatif à la rémunération des étudiants ayant l'obligation légale ou réglementaire d'effectuer un stage dans le cadre de leur formation"
+title: "Arrêté relatif à la rémunération des étudiants ayant l'obligation légale ou réglementaire d'effectuer un stage dans le cadre de leur formation de niveau tertiaire"
 lang: "fr"
-version: "2015-04-01"
-source: "https://www.lexfind.ch/tolv/60182/fr"
+version: "2018-08-20"
+source: "https://www.lexfind.ch/tolv/60183/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11385"
 format: "pdf"
 ---
@@ -17,42 +17,32 @@ octobre
 Arrêté
 relatif à la rémunération des étudiants ayant l'obligation
 légale ou réglementaire d'effectuer un stage dans le cadre
-de leur formation
+de leur formation de niveau tertiaire1)
 
-Etat au
-er
-1 avril 2015
+Etat en
+août 2018
 
 Le Conseil d’Etat de la République et Canton de Neuchâtel,
-vu la loi sur le statut de la fonction publique (LSt), du 28 juin 19951);
+vu la loi sur le statut de la fonction publique (LSt), du 28 juin 19952);
 vu le règlement général d'application de la loi sur le statut de la fonction
-publique (RSt), du 9 mars 20052);
+publique (RSt), du 9 mars 20053);
 vu le règlement concernant les traitements de la fonction publique (RTFP), du
-9 mars 20053);
+9 mars 20054);
 sur la proposition du conseiller d'Etat, chef du Département de la justice, de la
 sécurité et de la culture,
 arrête:
 
-Article premier4) 1Seuls peuvent être rémunérés les stages obligatoires
+Article premier5) 1Seuls peuvent être rémunérés les stages obligatoires
 effectués dans le cadre d'une formation dont le titre est délivré par l'Etat, sauf
 exceptions expressément mentionnées.
 2Les
 
 stages préparatoires d'information ou de sensibilisation ne sont pas
 rémunérés.
-Art. 25) La rémunération mensuelle brute (base 2013) des stagiaires de
+Art. 26) La rémunération mensuelle brute (base 2013) des stagiaires de
 l'administration cantonale est la suivante:
-a) stagiaires préparant une maturité
-professionnelle (3ème année)
-
-........................ Fr. 1.210.-–
-
-b) stagiaires préparant une maturité
-professionnelle (4ème année) ou un diplôme
-d’assistant en gestion
-
-........................ Fr. 1.355.-–
-
+a) abrogée
+b) abrogée
 c) stagiaires des HES du domaine social;
 stagiaire titulaire d’un bachelor préparant un
 master auprès de l'Institut de police
@@ -68,21 +58,24 @@ brevet d’avocat, un diplôme postgrade, etc.
 
 ........................ Fr. 1.770.–
 
-o
-
-FO 2013 N 43
 1)
-RSN 152.510
+
+Teneur selon A du 22 janvier 2018 (FO 2018 N° 4) avec effet à la rentrée scolaire 2018-2019
+o
+FO 2013 N 43
 2)
-RSN 152.511
+RSN 152.510
 3)
-RSN 152.511.10
+RSN 152.511
 4)
-er
-Teneur selon A du 15 avril 2015 (FO 2015 N° 15) avec effet au 1 avril 2015
+RSN 152.511.10
 5)
 er
 Teneur selon A du 15 avril 2015 (FO 2015 N° 15) avec effet au 1 avril 2015
+6)
+er
+Teneur selon A du 15 avril 2015 (FO 2015 N° 15) avec effet au 1 avril 2015 et A du 22
+janvier 2018 (FO 2018 N° 4) avec effet à la rentrée scolaire 2018-2019
 
 1
 
@@ -104,12 +97,12 @@ Art. 4
 2Il abroge l'arrêté fixant la rémunération des personnes ayant l’obligation légale
 
 ou réglementaire d’effectuer un stage dans le cadre de leurs études, du 10 mai
-20066).
+20067).
 3Il sera publié
 
 neuchâteloise.
 
-6)
+7)
 
 2
 
