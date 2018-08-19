@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "414.110.1"
 title: "Règlement général des filières de maturité professionnelle"
 lang: "fr"
-version: "2018-03-20"
-source: "https://www.lexfind.ch/tolv/57536/fr"
+version: "2018-08-20"
+source: "https://www.lexfind.ch/tolv/57537/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10888"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ Règlement
 général des filières de maturité professionnelle
 
 Etat au
-20 mars 2018
+20 août 2018
 
 La cheffe du Département de l'éducation et de la famille,
 vu la loi fédérale sur la formation professionnelle (LFPr), du 13 décembre
@@ -469,19 +469,22 @@ a) remplir, pour les filières en école à plein temps, les conditions de la
 formation CFC;
 b) obtenir en principe, pour les filières en dual, une moyenne égale ou
 supérieure à 4.0 sur les moyennes semestrielles des branches théoriques;
+sont réservées les conditions de promotion particulières prévues à l’article
+53 du présent règlement pour les employé-e-s de commerce;
 c) obtenir dans les branches maturité professionnelle:
-- une moyenne générale égale ou supérieure à 4.0;
-- pas plus de deux moyennes de branche inférieures à 4.0;
 13)
 
 6
 
 er
 
-Teneur selon A du 29 juin 2016 (FO 2016 N° 28) avec effet au 1 août 2016 et A du 30 août
-2017 (FO 2017 N° 39) avec effet à la rentrée scolaire 2017-2018
+Teneur selon A du 29 juin 2016 (FO 2016 N° 28) avec effet au 1 août 2016, A du 30 août
+2017 (FO 2017 N° 39) avec effet à la rentrée scolaire 2017-2018 et A du 26 juin 2018 (FO
+2018 N° 28) avec effet au 20 août 2018
 
 414.110.1
+- une moyenne générale égale ou supérieure à 4.0;
+- pas plus de deux moyennes de branche inférieures à 4.0;
 - une somme des écarts entre les notes insuffisantes et la note 4.0
 inférieure ou égale à 2.0.
 2
@@ -530,12 +533,12 @@ insuffisants.
 Exclusion
 de la filière
 
-Art. 28 Est exclue de l'enseignement menant à la maturité professionnelle la
-personne:
-– qui est non promue et qui ne peut bénéficier d'une promotion conditionnelle
-ou répéter l'année;
-– qui suit l'enseignement menant à la maturité professionnelle post-CFC et
-qui ne remplit pas les conditions de promotion.
+Art. 2814) Est exclue de l’enseignement menant à la maturité professionnelle
+la personne:
+- qui est non promue et qui ne peut bénéficier d’une promotion conditionnelle
+ou répéter l’année;
+- qui suit l’enseignement menant à la maturité professionnelle post-CFC en
+un an et qui ne remplit pas les conditions de promotion.
 
 Changement
 de filière
@@ -545,16 +548,17 @@ un changement de filière.
 
 Exceptions
 
-Art. 3014) La direction peut accorder une promotion conditionnelle en maturité
+Art. 3015) La direction peut accorder une promotion conditionnelle en maturité
 post-CFC à temps complet ou une promotion conditionnelle supplémentaire en
 maturité intégrée et en maturité post-CFC à temps partiel lorsque, pour cause
 de maladie, ou de circonstances particulières, les résultats ne répondraient
 pas aux conditions de promotion.
 
 14)
+15)
 
+Teneur selon A du 26 juin 2018 (FO 2018 N° 28) avec effet au 20 août 2018
 er
-
 Teneur selon A du 29 juin 2016 (FO 2016 N° 28) avec effet au 1 août 2016
 
 7
@@ -637,10 +641,10 @@ d'examen selon l'article 17 et selon la directive du service.
 Travail
 interdisciplinaire
 
-Art. 3815) 1Le travail interdisciplinaire constitue une branche de la maturité
+Art. 3816) 1Le travail interdisciplinaire constitue une branche de la maturité
 professionnelle.
 
-15)
+16)
 
 8
 
@@ -670,7 +674,7 @@ Le dossier relatif au TIP remis après le délai imparti est sanctionné par la 
 sanctionné par la note 1.0.
 Calcul des notes
 
-Art. 3916) 1La note d'école correspond à la moyenne des notes de tous les
+Art. 3917) 1La note d'école correspond à la moyenne des notes de tous les
 bulletins semestriels. Elle est arrondie au demi-point ou à l'entier.
 2
 
@@ -687,7 +691,7 @@ première décimale.
 Conditions de
 réussite
 
-Art. 4017) 1Pour obtenir la maturité professionnelle, les candidats doivent
+Art. 4018) 1Pour obtenir la maturité professionnelle, les candidats doivent
 satisfaire aux conditions cumulatives suivantes:
 a) remplir les conditions d'obtention du CFC;
 b) obtenir dans les branches de maturité professionnelle:
@@ -721,8 +725,8 @@ Art. 42 1La personne qui échoue à l'examen de maturité professionnelle
 reçoit le CFC pour autant qu'elle remplisse les conditions requises pour
 l'obtenir.
 
-16)
 17)
+18)
 
 er
 
@@ -798,11 +802,11 @@ CHAPITRE PREMIER
 Maturité arts visuels et arts appliqués
 Admission
 
-Art. 4718) En dérogation aux articles 6 à 7, sont admis les élèves qui ont
+Art. 4719) En dérogation aux articles 6 à 7, sont admis les élèves qui ont
 réussi le concours d'entrée et l'examen d'admission en maturité
 professionnelle arts visuels et arts appliqués.
 
-18)
+19)
 
 10
 
@@ -879,15 +883,15 @@ fixées dans des directives de l'école.
 414.110.1
 CHAPITRE 2
 Maturité économie et services, type "économie"
-Art. 5119)
+Art. 5120)
 Formation en
 école à plein
 temps
 
 Art. 52 Les filières maturité économie et services, type "économie" en école à
 plein temps font l'objet de deux règlements cantonaux séparés:
-a) filière selon le modèle 3i (intégré)20);
-b) filière selon le modèle 3+1 (concentré)21).
+a) filière selon le modèle 3i (intégré)21);
+b) filière selon le modèle 3+1 (concentré)22).
 
 Promotion dans la
 filière CFC/MP
@@ -896,14 +900,16 @@ d'employé de
 commerce voie
 duale
 
-Art. 53 1L'élève qui, au terme du 2ème ou 3ème semestre, est en situation de
+Art. 5323) 1L'élève qui, au terme du 2ème ou 3ème semestre, est en situation de
 non-promotion pour les branches CFC et qui n'a bénéficié d'aucune promotion
 conditionnelle dans le profil M, est soit promu conditionnellement dans le profil
 M ou soit recommandé pour un passage en profil E.
 2
 
-L'élève qui, au terme du 2ème ou 3ème semestre, est en situation de nonpromotion pour les branches CFC et qui a déjà bénéficié d'une promotion
-conditionnelle en profil M, peut :
+L'élève qui, au terme du 2ème ou 3ème semestre, est en situation de nonpromotion pour les branches CFC selon l'Ordonnance du SEFRI sur la
+formation professionnelle initiale d'Employée de commerce/employé de
+commerce avec certificat fédéral de capacité (CFC), du 26 septembre 2011, et
+qui a déjà bénéficié d'une promotion conditionnelle en profil M, peut:
 - redoubler dans le profil M;
 - redoubler dans le profil E;
 - poursuivre dans le profil E s'il a une moyenne générale de 4.0 et un écart à
@@ -937,33 +943,29 @@ Economie et droit
 écrit
 écrit
 
-Prise en compte
-Art. 54a22) En précision à l'article 44, alinéa 2 de l'Ordonnance du SEFRI sur
-des notes de
-la formation professionnelle initiale d'Employée de commerce/employé de
-branche de
-commerce avec certificat fédéral de capacité (CFC), du 26 septembre 201123),
-maturité dans le
-CFC d'employé de les prestations CFC pour les branches communes (français, allemand, italien)
-commerce profil E, sont arrondies au demi-point ou à l'entier.
-voie duale
-
-19)
+20)
 
 Abrogé par A du 20 mars 2018 (FO 2018 N° 14) avec effet immédiat
 RSN 414.110.15.1
-21)
-RSN 414.110.15.2
 22)
-er
-Introduit par A du 16 mars 2016 (FO 2016 N° 13) avec effet au 1 avril 2016
+RSN 414.110.15.2
 23)
-RS 412.101.221.73
-20)
+Teneur selon A du 26 juin 2018 (FO 2018 N° 28) avec effet au 20 août 2018
+21)
 
 12
 
 414.110.1
+Prise en compte
+Art. 54a24) En précision à l'article 44, alinéa 2 de l'Ordonnance du SEFRI sur
+des notes de
+la formation professionnelle initiale d'Employée de commerce/employé de
+branche de
+commerce avec certificat fédéral de capacité (CFC), du 26 septembre 201125),
+maturité dans le
+CFC d'employé de les prestations CFC pour les branches communes (français, allemand, italien)
+commerce profil E, sont arrondies au demi-point ou à l'entier.
+voie duale
 Articulation de la
 maturité
 professionnelle
@@ -1012,7 +1014,7 @@ CHAPITRE 3
 Maturité santé et maturité travail social
 Admission
 
-Art. 5724) En dérogation à l’article 6, sont admis les élèves qui ont réussi le
+Art. 5726) En dérogation à l’article 6, sont admis les élèves qui ont réussi le
 cours de maturité et sensibilisation à la profession.
 
 Promotion pour le
@@ -1046,6 +1048,19 @@ promotion dans le semestre subséquent de la formation CFC sont:
 supérieure ou égale à 4.0;
 – une évaluation du stage accompli durant le semestre, s'il a lieu, supérieure
 ou égale à 4.0.
+24)
+
+er
+
+Introduit par A du 16 mars 2016 (FO 2016 N° 13) avec effet au 1 avril 2016
+RS 412.101.221.73
+26)
+Teneur selon A du 20 mars 2018 (FO 2018 N° 14) avec effet immédiat
+25)
+
+13
+
+414.110.1
 2
 
 Un stage interrompu, sauf cas exceptionnel, est sanctionné par la note 1.0.
@@ -1054,13 +1069,6 @@ Un stage interrompu, sauf cas exceptionnel, est sanctionné par la note 1.0.
 
 Un stage insuffisant peut être répété une seule fois.
 
-24)
-
-Teneur selon A du 20 mars 2018 (FO 2018 N° 14) avec effet immédiat
-
-13
-
-414.110.1
 Examen de
 maturité
 
@@ -1111,8 +1119,8 @@ Forme
 
 CHAPITRE 5
 Maturité technique, architecture et sciences de la vie
-Art. 6225)
-Art. 6326)
+Art. 6227)
+Art. 6328)
 Examen de
 maturité
 
@@ -1125,6 +1133,11 @@ Mathématiques (branche fondamentale)
 Sciences naturelles (physique, chimie)
 Mathématiques (branche spécifique)
 
+27)
+28)
+
+14
+
 Forme
 écrit et oral
 écrit et oral
@@ -1133,6 +1146,10 @@ Forme
 écrit
 écrit
 
+Abrogé par A du 20 mars 2018 (FO 2018 N° 14) avec effet immédiat
+Abrogé par A du 30 août 2017 (FO 2017 N° 39) avec effet à la rentrée scolaire 2017-2018
+
+414.110.1
 TITRE III
 Dispositions finales
 Entrée en vigueur
@@ -1143,15 +1160,6 @@ Art. 65 1Le présent règlement entre en vigueur au début de l'année scolaire
 
 Des dispositions transitoires sont prévues pour les élèves soumis à l'ancien
 droit qui redoublent ou qui répètent une année.
-25)
-26)
-
-14
-
-Abrogé par A du 20 mars 2018 (FO 2018 N° 14) avec effet immédiat
-Abrogé par A du 30 août 2017 (FO 2017 N° 39) avec effet à la rentrée scolaire 2017-2018
-
-414.110.1
 3
 
 Il sera publié dans la Feuille officielle et sera inséré au Recueil de la
@@ -1160,7 +1168,7 @@ Abrogation
 
 Art. 66 Le présent règlement abroge:
 – le règlement organique des lycées d'enseignement professionnel, du 12 mai
-199927).
+199929).
 
 Recours
 
@@ -1170,10 +1178,10 @@ Château, 2001 Neuchâtel.
 2
 
 Le recours doit être adressé par écrit conformément à la loi sur la procédure
-et la juridiction administratives (LPJA), du 27 juin 197928).
+et la juridiction administratives (LPJA), du 27 juin 197930).
 
-27)
-28)
+29)
+30)
 
 FO 1999 N° 37
 RSN 152.130
